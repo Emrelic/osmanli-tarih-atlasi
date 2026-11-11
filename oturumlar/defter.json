@@ -52,8 +52,8 @@
  ],
  "_olcum": {
   "kaynak": "kutu/emeklilik.py",
-  "kosan": 14,
-  "z": "2026-10-16 01:01"
+  "kosan": 1,
+  "z": "2026-11-11 14:08"
  },
  "oturumlar": {
   "local_00691593-a2d5-460f-8d58-77df71e4dca9": {
@@ -9648,6 +9648,27 @@
    "takma_adlar": [
     "OPUS HAZIR KITA 5"
    ]
+  },
+  "local_b3752137-a0ff-491f-b1a7-9a1e1f6804a8": {
+   "ad": "Yerleşimler haritada sahneleniyor mu (ölçüm)",
+   "dizin": "C:\\atlas\\.claude\\worktrees\\yerlesim-sahne-1108-89e91f",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_b3752137-a0ff-491f-b1a7-9a1e1f6804a8",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 180777,
+    "bosta_dk": 53,
+    "hukum": "✅ çalışıyor",
+    "istek": 411,
+    "rol": "isci",
+    "sebep": "bağlam 181 K · 411 istek",
+    "z": "2026-11-11 14:08"
+   },
+   "olcum_zamani": "2026-11-11 14:08"
   },
   "local_b549b37f-09ad-4cc3-8b1b-45e266543eff": {
    "acilis": "2026-08-15 00:39",
