@@ -1,7 +1,6 @@
 /* ÇEVİRİ de · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("de","olay",{
-"OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1155-01-01:0":{"b": ["Die Dynastie der Hazaraspiden gründete das Atabegat", "646c9a49"], "d": ["Die Dynastie der Hazaraspiden gründete das Atabegat", "646c9a49"]},
 "OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1157-02-13:0":{"b": ["Der Bavandide Ghazi Rüstem belagerte Alamut; die Burg wurde nicht eingenommen", "100eee01"], "d": ["Der Bavandidenherrscher von Tabaristan Ghazi Rüstem b. Ali b. Şehriyâr belagerte im Jahr 552 (1157) Alamut; die Burg fiel nicht.", "9503c5da"]},
 "OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1159-08-01:0":{"b": ["Ali b. Mehdî zog in Zabīd ein, die Herrschaft der Nadschahiden endete", "c9710aa2"], "d": ["Ali b. Mehdî zog in Zabīd ein, die Herrschaft der Nadschahiden endete", "c9710aa2"]},
 "OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB:1166-01-01:0":{"b": ["Hasan Alâ Zikrihisselâm wird getötet (561/1166).", "1c937657"], "d": ["Hasan Alâ Zikrihisselâm wird getötet (561/1166).", "1c937657"]},

@@ -1,7 +1,6 @@
 /* ÇEVİRİ nl · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("nl","olay",{
-"OLAYLAR_EK16:1944-01-20:0":{"b": ["Novgorod door het Rode Leger bevrijd", "52962012"], "d": ["Tijdens de operatie Leningrad-Novgorod werd Veliki Novgorod op 20 januari 1944 heroverd.", "75ea1a61"]},
 "OLAYLAR_EK16:1944-06-26:0":{"b": ["Vitebsk door het Rode Leger bevrijd — Operatie Bagration", "b06be69c"], "d": ["Het 1e Baltische en het 3e Wit-Russische Front omsingelden en namen Vitebsk in; het was de eerste grote stadsbevrijding van Operatie Bagration.", "9b4d6042"]},
 "OLAYLAR_EK16:1944-06-28:0":{"b": ["Mogilev door het Rode Leger bevrijd — Operatie Bagration", "52fa985d"], "d": ["Het 2e Wit-Russische Front nam Mogilev in en overschreed de Dnjepr-lijn.", "22c05c20"]},
 "OLAYLAR_EK16:1944-07-03:0":{"b": ["Het Rode Leger heroverde Minsk — Operatie Bagration", "87dc1fb5"], "d": ["In Operatie Bagration, die op 22 juni begon, doorbraken de Wit-Russische fronten Legergroep Midden en omsingelden Minsk; de stad werd op 3 juli heroverd en bijna 50 duizend Duitse soldaten bleven in het oosten omsingeld. Het Duitse civiele bestuur van Wit-Rusland (Generalbezirk Weißruthenien) stortte in.", "1c35549f"]},
