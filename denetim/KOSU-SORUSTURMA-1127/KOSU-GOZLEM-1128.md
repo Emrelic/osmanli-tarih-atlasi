@@ -328,6 +328,23 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
     işçi başına çalışma kümesi 1,33–1,40 GB / özel 1,75–1,83 GB; boş RAM 11,3 GB; `[yavas]` 0, `DUVAR AŞILDI` 0,
     `isci_*.err` ve `dolgu.err` 0 bayt. Ağır dilim: 13/215 (MÖ 62 – MS 5) 314 sn / 142 devlet hesabı.
     Önbellek 12.444 MB, WAL 4 MB (dört yazar çekişmiyor).
+  - **29.11 00:43 nöbeti** [ÖLÇÜLDÜ]: dilim 85/215 tamam, 89 alınmış (kesit ≈1.700/4.290; hesap 1519'a geldi).
+    Dört işçi canlı, her biri 6.524–6.527 sn işlemci (1 sa 49 dk duvarda kesintisiz tam çekirdek). İşçi
+    günlükleri toplamı: 25.711 işçi-saniyesi, 28.364 devlet hesabı (ortalama 0,91 sn/hesap). Son saatte hız
+    19 dilim/sa (23:39 → 00:39, 65 → 84); dilim süresi 15. yüzyılda 440–950 sn (dilim başına 430–790 hesap).
+    `[yavas]` 7 satır: 6'sı OSMANLI (20,0–20,6 sn; çekişme 14,5–15,1 sn · komşu gövde 15–17 · talep 22–23 ·
+    parça 34–36), 1'i inuit. Osmanlı her kesitte yeniden hesaplandığı için kesit başına 22–48 sn'nin kabaca
+    yarısı tek devletin çekişme döngüsü [TAHMİN: eşik 20 sn, eşiğin hemen altındaki hesaplar günlükte yok].
+    `DUVAR AŞILDI` 0; bütün `.err` 0 bayt; WAL 4,6 MB; önbellek 13.048 MB (22:53'te 12.444 MB).
+    Bellek: işçi başına çalışma kümesi 1,79–1,82 GB, özel 2,22–2,26 GB (23:00'te 1,33–1,40 / 1,75–1,83);
+    boş RAM 10,3 GB (23:00'te 11,3), boş commit 32,8 GB. Büyüme işçi başına ≈0,15–0,25 GB/sa; kaynağı
+    ölçülmedi. Bu hızla boş RAM 11–17 saat yeter; nöbetlerde izlenecek, boş RAM < 4 GB olursa aynı komutla
+    durdur-sürdür (işçiler 1,3 GB'tan yeniden başlar, iş önbellekte kalır).
+    Kalan [TAHMİN, güvenilmez]: son saatin hızıyla 130 dilim ≈ 6,8 sa (≈07:30); sonraki yüzyıllarda devlet
+    sayısı ve Osmanlı/sömürge imparatorluklarının gövdesi büyüdüğü için daha uzun sürmesi beklenir (Pazar
+    öğleden sonra–akşam). Pazartesi 09:00'a pay var. Karar: müdahale yok. 6 işçiye çıkarmak değerlendirildi,
+    yapılmadı: 4 fiziksel çekirdek dolu, eşzamanlı iş parçacığı kazancı [TAHMİN] ≈ %12, bellek büyümesi riski
+    artar. Çekişme döngüsünü düzeltmek `_DEVLET_ADLAR` tuzunu değiştirir (Ⓑ sıfırdan); koşu sonrasına.
   - ⚠️ Mesai (Pazartesi): nöbetçi yalnız eşgüdümcüyü (PID 1756) görür; askı/IDLE işçilere uygulanmaz.
     Ⓑ Pazartesi 09:00'da hâlâ koşuyorsa 08:43 nöbetinde işçi sayısı düşürülüp her işçiye tavan konmalı.
 - **Pazartesi 30.11 09:00 için:** nöbetçi yine askıya alabilir (boş RAM < 2,5 GB); 08:43 nöbetinde, mesai başlamadan `mesai_kisik.py` başlatılırsa askıya hiç gerek kalmaz.
