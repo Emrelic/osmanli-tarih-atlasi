@@ -223,3 +223,7 @@ anında ingiltere gün 1192/1317 (1921) idi (son kalp 09:00:51); özel 16,3 GB.
 
 - Değişiklik yok: PID 2340 ASKIDA (18/18, Idle, işlemci 24.859 sn sabit), özel 16,35 GB, çalışma kümesi 0,00 GB; nöbetçi PID 8588 canlı. Boş RAM 9,0 GB. `motor.err` 0 bayt. [ÖLÇÜLDÜ]
 
+## 28.11 14:43 nöbeti
+
+- Değişiklik yok: PID 2340 ASKIDA (18/18, Idle, işlemci 24.859 sn sabit), özel 16,35 GB, çalışma kümesi 0,00 GB; nöbetçi PID 8588 canlı. Boş RAM 7,8 GB. `motor.err` 0 bayt. [ÖLÇÜLDÜ]
+
