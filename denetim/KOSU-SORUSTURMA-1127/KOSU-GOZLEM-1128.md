@@ -252,5 +252,14 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
   - **Yakalanan kusur — "tahminî kalan" yakınsamıyor:** 16:49'da 35 dk, 18:43'te 23–27 dk; iki saatte 10 dk indi. İş ağırlığı modeli (iş %96–97) kalan devletlerin gerçek maliyetini (yeni epok başına 15–25 sn) saymıyor. Kalan süre için bu sayıya güvenilmez; gövde bitişi 21:00–23:00 [TAHMİN, hız 55 devlet/saat ve kalan 234 devletin çoğunun küçük olduğu varsayımıyla].
   - **Düzeltme listesinden düşen:** "(c) DEVAM pkl'i her devlet bitince yazılsın" — tek süreçte zaten her devlet bitince yazılıyor (bugün 113 dosya, 293,6 MB). Koşu 40'ta yazılmayanlar havuz yolundandı.
   - 18:57'de bekçi tavanı kaldırıp çıkacak, 19:00'da nöbetçi önceliği NORMAL'e alacak; 20:43 nöbetinde doğrulanacak.
+- **18:57 — bekçi kapandı** [ÖLÇÜLDÜ, `mesai_kisik.log`]: tavan kaldırıldı, bellek önceliği normale döndü;
+  16:44:05–18:57:05 arası 7.941 sn işlemci / 7.980 sn duvar saati = 1,00 çekirdek, askı yok.
+  **19:00:23** nöbetçi önceliği NORMAL'e aldı ve "SÜRDÜRÜLDÜ (mesai bitti)" yazdı (`nobet.log` satır 212–213).
+- **20:20 (Emre sordu: "koşu devam ediyor mu bitti mi")** [ÖLÇÜLDÜ]: devam ediyor, hâlâ gövde aşamasında
+  (aşama süresi 16 sa 32 dk, koşu 18 sa 14 dk). Devlet 2046/2274 (graubunden); devam dizininde 2.164 dosya
+  (18:43'te 2.040 ⇒ 96 dakikada 124 devlet). Tavan kalkınca çalışma kümesi 0,75 → 5,2 GB'a çıktı, özel 23,3 GB,
+  boş RAM 6,5–7,2 GB, boş commit ~32 GB; `motor.err` 0 bayt; Ⓑ henüz başlamadı (`dolgu.out` yok).
+  Yavaş devletler: xingu-halklari (2022, 257 gün) ~19:25–20:04 arası ~40 dk sürdü (gün başına ~24 sn: her gün
+  yeni epok). "Tahminî kalan 6 dk" yine güvenilmez (kusur (i)); kalan hesaplanacak devlet ~110 [TAHMİN].
 - **Pazartesi 30.11 09:00 için:** nöbetçi yine askıya alabilir (boş RAM < 2,5 GB); 08:43 nöbetinde, mesai başlamadan `mesai_kisik.py` başlatılırsa askıya hiç gerek kalmaz.
 
