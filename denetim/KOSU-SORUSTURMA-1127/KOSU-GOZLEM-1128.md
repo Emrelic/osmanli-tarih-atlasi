@@ -323,6 +323,11 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
   - İlk ilerleme satırı (22:58:56, 5 dk): "dilim 23/215 tamam (alınan 27) ≈ kesit 460/4290 · canlı işçi 4/4 ·
     işçi belleği toplam 5,4 GB". Hesaplanan dilimler (MS 618–692) 42–84 sn / 20 kesit, dilim başına ~100 devlet
     hesabı; `[yavas]` satırı 0, `isci_*.err` 0 bayt. "Tahminî kalan 0,7 sa" iyimser: sonraki yüzyıllar daha yoğun.
+  - **23:00 nöbeti** (22:43 görevi gecikmeli ateşledi) [ÖLÇÜLDÜ]: dilim 28/215 tamam, 32 alınmış (MS 900'e
+    gelindi). Dört işçi 10 sn'de 9,9–10,0 sn işlemci, işçi başına toplam 366 sn (6 dk'da 6 dk: hiç boşta kalmamış);
+    işçi başına çalışma kümesi 1,33–1,40 GB / özel 1,75–1,83 GB; boş RAM 11,3 GB; `[yavas]` 0, `DUVAR AŞILDI` 0,
+    `isci_*.err` ve `dolgu.err` 0 bayt. Ağır dilim: 13/215 (MÖ 62 – MS 5) 314 sn / 142 devlet hesabı.
+    Önbellek 12.444 MB, WAL 4 MB (dört yazar çekişmiyor).
   - ⚠️ Mesai (Pazartesi): nöbetçi yalnız eşgüdümcüyü (PID 1756) görür; askı/IDLE işçilere uygulanmaz.
     Ⓑ Pazartesi 09:00'da hâlâ koşuyorsa 08:43 nöbetinde işçi sayısı düşürülüp her işçiye tavan konmalı.
 - **Pazartesi 30.11 09:00 için:** nöbetçi yine askıya alabilir (boş RAM < 2,5 GB); 08:43 nöbetinde, mesai başlamadan `mesai_kisik.py` başlatılırsa askıya hiç gerek kalmaz.
