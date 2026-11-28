@@ -261,5 +261,23 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
   boş RAM 6,5–7,2 GB, boş commit ~32 GB; `motor.err` 0 bayt; Ⓑ henüz başlamadı (`dolgu.out` yok).
   Yavaş devletler: xingu-halklari (2022, 257 gün) ~19:25–20:04 arası ~40 dk sürdü (gün başına ~24 sn: her gün
   yeni epok). "Tahminî kalan 6 dk" yine güvenilmez (kusur (i)); kalan hesaplanacak devlet ~110 [TAHMİN].
+- **20:43 nöbeti — GÖVDE AŞAMASI BİTTİ (20:37:38)** [ÖLÇÜLDÜ, `uretim_canli.log` satır 3657–3677]:
+  - "⏱ Yabancı devlet gövdeleri — 16 sa 50 dk 51 sn (işlemci 10 sa 30 dk 03 sn) (koşu 18 sa 32 dk 35 sn)".
+    Duvar saatinin 6 sa 17 dk'sı askı (09:01–14:57 mesai askısı 5 sa 56 dk + 16:23–16:44 bekçi askısı 21 dk);
+    çalışılan süre ≈ 10 sa 34 dk ⇒ ortalama 0,99 çekirdek. Devam dizini 2.274/2.274 dosya; 1.752 devlet,
+    11.384 dönem.
+  - Bellek (aşama sonu): özel 23,8–23,9 GB (koşunun tepesi), çalışma kümesi 5,1 GB (tepe 13,9 GB, sabah 09:00),
+    boş RAM 6,6 GB, boş commit 31,8 GB. `_VARLIK_ONBELLEK`: 965 epok · 4.420.013 geometri · 222,7 M köşe
+    (20:17'de 927 / 4.243.978 / 214,9 M).
+  - Uyarılar: SINIR-KISIT **hata 16** (öngörü 0): hepsi aynı noktada `TopologyException: side location conflict at
+    -29.0198 -18.6572`, günlükte görünen 5'i avusturya-cumhuriyet 1920-07-16…1920-10-10. YENİ DEĞİL: Koşu 40'ta
+    aynı noktada 34 hata vardı (cekoslovakya 1920). O gövde-dönemlerde sınır kısıtı uygulanmadı; koşuyu durdurmaz.
+    Kusur listesine **(l)**: 1920 Avusturya–Çekoslovakya hattının geometrisi geçersiz, kısıt öncesi onarım yok.
+    NOKTA-HAT ÇELİŞKİSİ 4 yer (Taba × 3 hat, Ayn el-Arab/Kobani × d1923-tr-sy-dogu): veri işi, kaynakla bakılacak.
+    `motor.err` 0 bayt. Askı yok (19:00'dan beri NORMAL öncelik).
+  - **Dönemler kuruluyor** 20:37:38'de başladı: 5 dk 32 sn'de kırılma 100/765. Günlüğün "tahminî kalan 3 sa 06 dk"sı
+    yine iş ağırlığı modelinden; Koşu 40'ta bu aşama 1 sa 06 dk 52 sn sürdü ⇒ bitiş ~21:45 [TAHMİN]. Sonra
+    seyreltme, çıktı yazımı, anlık görüntü, Ⓑ (hepsi bu koşuda ilk kez): motor çıkışını / `dolgu.out`u bekleyen
+    arka plan beklemesi kuruldu.
 - **Pazartesi 30.11 09:00 için:** nöbetçi yine askıya alabilir (boş RAM < 2,5 GB); 08:43 nöbetinde, mesai başlamadan `mesai_kisik.py` başlatılırsa askıya hiç gerek kalmaz.
 
