@@ -1809,11 +1809,10 @@ def anlik_yaz(dizin, araliklar, kara, cikti, tarihler, ufuk_gun, izgara_fn, duva
     return sum(os.path.getsize(os.path.join(dizin, x)) for x in os.listdir(dizin))
 
 
-def anlik_kos(dizin, cikti=None, kesit_sinir=0):
-    """Anlık görüntüden dolguyu hesaplar ve `cikti`yi (verilmezse görüntüdeki yolu) yazar."""
+def _anlik_ac(dizin, kesit_sinir=0):
+    """Anlık görüntüyü açar ve doğrular. Döner: (başlık, aralıklar, meta, ızgara sahip dizisi, tarihler)."""
     import pickle
     import numpy as np
-    t0 = time.time()
     if not os.path.exists(os.path.join(dizin, "TAMAM")):
         raise SystemExit("anlık görüntü TAMAMLANMAMIŞ (TAMAM yok): %s" % dizin)
     with open(os.path.join(dizin, "govde.pkl"), "rb") as f:
@@ -1830,9 +1829,16 @@ def anlik_kos(dizin, cikti=None, kesit_sinir=0):
         meta = pickle.load(f)
     sahip = np.load(os.path.join(dizin, "izgara.npy")) if meta["sabit"] is not None else None
     tarihler = bas["tarihler"][:kesit_sinir] if kesit_sinir else bas["tarihler"]
-    cikti = cikti or bas["cikti"]
-    print("  Ⓑ dolgu (ayrı süreç): %d aralık · %d kesit · görüntü %s (%.0f sn'de okundu) → %s" % (
-        len(araliklar), len(tarihler), dizin, time.time() - t0, cikti), flush=True)
+    return bas, araliklar, meta, sahip, tarihler
+
+
+def _anlik_baglam(dizin, meta, sahip):
+    """`kesit.pkl` akışını okuyan bağlam işlevi. Döner: (dosya, `_baglam(n, a)` → (ızgara, duvar, engel)).
+
+    Akış FARK zinciridir (yerleşim→devlet haritası ilk kesitte tam, sonra fark; duvar ilk geçtiği yerde):
+    `_baglam` kesitleri SIRAYLA, atlamadan ister. Bir kesidi hesaplamadan geçmek isteyen (ısıtma işçisi)
+    yine çağırır, dönen bağlamı kullanmaz."""
+    import pickle
     kf = open(os.path.join(dizin, "kesit.pkl"), "rb")
     durum = {"kim": None, "duvar": {}}
 
@@ -1857,6 +1863,17 @@ def anlik_kos(dizin, cikti=None, kesit_sinir=0):
             izg = {"sahip": sahip, "x0": x0, "y0": y0, "adim": ad, "kim": durum["kim"],
                    "grid_oz": goz, "devlet_oz": ip[-1]}
         return izg, (durum["duvar"][di] if di is not None else None), en
+    return kf, _baglam
+
+
+def anlik_kos(dizin, cikti=None, kesit_sinir=0):
+    """Anlık görüntüden dolguyu hesaplar ve `cikti`yi (verilmezse görüntüdeki yolu) yazar."""
+    t0 = time.time()
+    bas, araliklar, meta, sahip, tarihler = _anlik_ac(dizin, kesit_sinir)
+    cikti = cikti or bas["cikti"]
+    print("  Ⓑ dolgu (ayrı süreç): %d aralık · %d kesit · görüntü %s (%.0f sn'de okundu) → %s" % (
+        len(araliklar), len(tarihler), dizin, time.time() - t0, cikti), flush=True)
+    kf, _baglam = _anlik_baglam(dizin, meta, sahip)
     try:
         sonuc = _kesit_dongusu(araliklar, bas["kara"], cikti, tarihler, bas["ufuk_gun"], _baglam, None, t0)
     finally:
@@ -1874,6 +1891,177 @@ def anlik_kos(dizin, cikti=None, kesit_sinir=0):
                                         if YUTMA else "0 (hiçbiri tetiklenmedi)"))
     print("  Ⓑ dolgu sayaçları: " + " · ".join("%s %d" % kv for kv in sorted(ILERLEME.items())), flush=True)
     return sonuc
+
+
+# ═══════════════════════════════════════════════════════════════════════════
+# ⑥c ÇOK İŞÇİ — Ⓑ'nin birden çok çekirdekte koşması (Emre, 28.11.2026: "Ⓑ'yi 4 çekirdeğe böl")
+# ═══════════════════════════════════════════════════════════════════════════
+# ÖLÇÜLEN KUSUR (28.11 22:26, HAVVA): mesai dışında makinenin 4 çekirdeğinden 1'i çalışıyordu; Ⓑ ayrı
+# süreci de tek çekirdekti.
+# TASARIM — hesap bölünür, YAZIM bölünmez:
+#   · Kesit sonucu yalnız o kesidin girdisinin fonksiyonudur ve içerik adresli önbelleğe yazılır
+#     (`dolgu2_kesit` → `dolgu2_devlet` → `dolgu2_talep`; SQLite WAL, birden çok yazar süreç güvenli:
+#     Koşu 40'ın işçileri aynı depoya böyle yazdı).
+#   · N ISITMA işçisi kesitleri `blok`luk ardışık dilimler hâlinde paylaşır (dilimi dosya yaratarak alır:
+#     atomik, iki işçi aynı dilimi alamaz), her kesit için `kesit_dolgu`yu çağırır ve sonucu ATAR;
+#     geriye yalnız önbellek kayıtları kalır. İşçiler çıktı dosyasına DOKUNMAZ.
+#   · Sonra `anlik_kos` — DEĞİŞMEMİŞ tek süreçli yol — baştan sona bir kez koşar: bütün kesitleri
+#     önbellekte hazır bulur, havuzu ve `dolgu.js`i kendi sırasıyla yazar.
+#   ⇒ Çıktının tek süreçli koşuyla AYNI olması, önbelleğin zaten dayandığı sözleşmeye ("okunan sonuç
+#     hesaplananla bit bit aynı") indirgenir; ayrı bir birleştirme mantığı yoktur. Bir işçi düşerse ya da
+#     bir dilim yarım kalırsa son geçiş eksik kesidi kendisi hesaplar: yavaşlar, YANLIŞ olmaz.
+#   Sınav: `denetim/KOSU-SORUSTURMA-1127/anlik_esitlik.py` (D bacağı: A = D bayt bayt).
+def _blok_al(is_dizin, b):
+    """`b` numaralı dilimi BU süreç için ayırır; başka işçi almışsa False."""
+    try:
+        fd = os.open(os.path.join(is_dizin, "blok_%05d.al" % b), os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+    except FileExistsError:
+        return False
+    try:
+        os.write(fd, ("%d\n" % os.getpid()).encode("ascii"))
+    finally:
+        os.close(fd)
+    return True
+
+
+def anlik_isit(dizin, is_dizin, blok=20, kesit_sinir=0):
+    """ISITMA işçisi: boşta bulduğu kesit dilimlerini hesaplar, sonucu önbelleğe bırakır. Çıktı YAZMAZ."""
+    t0 = time.time()
+    bas, araliklar, meta, sahip, tarihler = _anlik_ac(dizin, kesit_sinir)
+    # `_kesit_dongusu` ile AYNI yarıçap: farklı olsaydı kesit anahtarı tutmaz, son geçiş her şeyi yeniden
+    # hesaplardı (sınavın "son geçişte hazır kesit = kesit sayısı" şartı bunu yakalar).
+    _ug = UFUK_GUN if bas["ufuk_gun"] is None else float(bas["ufuk_gun"])
+    _r_km = (YARICAP_KM if bas["ufuk_gun"] is None else _ug * KM_GUN / 2.0)
+    kara = bas["kara"]
+    kara_hazir = KaraIndeks(kara) if kara is not None else None
+    _ar_gun = [(_gk(f), _gk(t)) for f, t, _k, _g in araliklar]
+    try:
+        import psutil as _ps
+        _surec = _ps.Process()
+    except Exception:
+        _surec = None
+    n_top = len(tarihler)
+    n_blok = (n_top + blok - 1) // blok
+    print("  Ⓑ ısıtma işçisi PID %d: %d aralık · %d kesit · %d dilim (%d'lik) · görüntü %.0f sn'de okundu" % (
+        os.getpid(), len(araliklar), n_top, n_blok, blok, time.time() - t0), flush=True)
+    kf, _baglam = _anlik_baglam(dizin, meta, sahip)
+    okunan, yapilan_blok, yapilan_kesit = 0, 0, 0
+    try:
+        for b in range(n_blok):
+            if not _blok_al(is_dizin, b):
+                continue
+            lo, hi = b * blok, min(n_top, (b + 1) * blok)
+            _tb, _h0, _d0 = time.time(), ILERLEME["devlet_hesap"], ILERLEME["kesit_disk"]
+            while okunan < lo:                      # atlanan kesitlerin bağlam farkları yine uygulanır
+                _baglam(okunan + 1, tarihler[okunan])
+                okunan += 1
+            for n0 in range(lo, hi):
+                a = tarihler[n0]
+                _izg, _dv, _en = _baglam(n0 + 1, a)
+                okunan += 1
+                _ag = _gk(a)
+                govdeler = [(araliklar[_ai][2], araliklar[_ai][3], _ai)
+                            for _ai, (_gf, _gt) in enumerate(_ar_gun) if _gf <= _ag < _gt]
+                kesit_dolgu(govdeler, kara, kara_hazir, r_km=_r_km, izgara=_izg, duvar=_dv, engel=_en)
+            yapilan_blok += 1
+            yapilan_kesit += hi - lo
+            with io.open(os.path.join(is_dizin, "blok_%05d.tamam" % b), "w", encoding="utf-8") as f:
+                f.write("%d %d %.1f %d\n" % (lo, hi, time.time() - _tb, os.getpid()))
+            try:
+                _bel = " · bellek %.1f GB" % (_surec.memory_info().rss / 2.0 ** 30) if _surec else ""
+            except Exception:
+                _bel = ""
+            print("    Ⓑ ısıtma dilim %d/%d (kesit %d–%d, %s … %s) %.0f sn · devlet hesap %d · hazır kesit %d"
+                  " · bu işçi toplam %d kesit, geçen %.2f sa%s" % (
+                      b + 1, n_blok, lo + 1, hi, tarihler[lo], tarihler[hi - 1], time.time() - _tb,
+                      ILERLEME["devlet_hesap"] - _h0, ILERLEME["kesit_disk"] - _d0, yapilan_kesit,
+                      (time.time() - t0) / 3600.0, _bel), flush=True)
+    finally:
+        kf.close()
+    print("  Ⓑ ısıtma işçisi PID %d BİTTİ: %d dilim · %d kesit · %.0f sn" % (
+        os.getpid(), yapilan_blok, yapilan_kesit, time.time() - t0))
+    print("  Ⓑ ısıtma SESSİZ YUTMA: " + (", ".join("%s=%s" % kv for kv in sorted(YUTMA.items()))
+                                         if YUTMA else "0 (hiçbiri tetiklenmedi)"))
+    print("  Ⓑ ısıtma sayaçları: " + " · ".join("%s %d" % kv for kv in sorted(ILERLEME.items())), flush=True)
+    return yapilan_blok, yapilan_kesit
+
+
+def anlik_cok(dizin, isci, cikti=None, kesit_sinir=0, blok=20):
+    """`isci` ısıtma işçisini başlatır, bitmelerini bekler, sonra `anlik_kos` ile çıktıyı yazar."""
+    import pickle
+    import subprocess
+    t0 = time.time()
+    if not os.path.exists(os.path.join(dizin, "TAMAM")):
+        raise SystemExit("anlık görüntü TAMAMLANMAMIŞ (TAMAM yok): %s" % dizin)
+    with open(os.path.join(dizin, "meta.pkl"), "rb") as f:
+        n_top = pickle.load(f)["kesit"]
+    if kesit_sinir:
+        n_top = min(n_top, kesit_sinir)
+    n_blok = (n_top + blok - 1) // blok
+    is_dizin = os.path.join(dizin, "_isit", "%s-%d" % (time.strftime("%m%d-%H%M%S"), os.getpid()))
+    os.makedirs(is_dizin)
+    komut = [sys.executable, "-u", os.path.abspath(__file__), "--anlik", dizin, "--isit", is_dizin,
+             "--blok", str(blok)] + (["--kesit", str(kesit_sinir)] if kesit_sinir else [])
+    alt = []
+    for k in range(isci):
+        so = open(os.path.join(is_dizin, "isci_%d.out" % k), "w", encoding="utf-8", errors="replace")
+        se = open(os.path.join(is_dizin, "isci_%d.err" % k), "w", encoding="utf-8", errors="replace")
+        p = subprocess.Popen(komut, env=dict(os.environ, PYTHONIOENCODING="utf-8"),
+                             stdin=subprocess.DEVNULL, stdout=so, stderr=se)
+        alt.append((k, p, so, se))
+    print("  Ⓑ dolgu ÇOK İŞÇİ: %d işçi (PID %s) · %d kesit · %d dilim (%d'lik) · iş dizini %s" % (
+        isci, " ".join(str(p.pid) for _k, p, _o, _e in alt), n_top, n_blok, blok, is_dizin), flush=True)
+    _il_sn = float(os.environ.get("DOLGU_ILERLEME_SN", "300") or "300")
+    _il_son = time.time()
+    try:
+        import psutil as _ps
+    except Exception:
+        _ps = None
+    try:
+        while True:
+            time.sleep(5.0)
+            canli = [p for _k, p, _o, _e in alt if p.poll() is None]
+            if canli and time.time() - _il_son < _il_sn:
+                continue
+            _il_son = time.time()
+            adlar = os.listdir(is_dizin)
+            tamam = sum(1 for x in adlar if x.endswith(".tamam"))
+            alinan = sum(1 for x in adlar if x.endswith(".al"))
+            gecen = time.time() - t0
+            kalan = (gecen / tamam * (n_blok - tamam) / 3600.0) if tamam else float("nan")
+            bel = 0.0
+            if _ps is not None:
+                for p in canli:
+                    try:
+                        bel += _ps.Process(p.pid).memory_info().rss / 2.0 ** 30
+                    except Exception:
+                        pass
+            print("    Ⓑ ısıtma: dilim %d/%d tamam (alınan %d) ≈ kesit %d/%d · canlı işçi %d/%d · geçen %.2f sa"
+                  " · dilim hızıyla tahminî kalan %.1f sa · işçi belleği toplam %.1f GB" % (
+                      tamam, n_blok, alinan, min(n_top, tamam * blok), n_top, len(canli), isci,
+                      gecen / 3600.0, kalan, bel), flush=True)
+            if not canli:
+                break
+    except BaseException:
+        for _k, p, _o, _e in alt:                   # eşgüdümcü düşerse işçiler yetim kalmasın
+            if p.poll() is None:
+                try:
+                    p.terminate()
+                except Exception:
+                    pass
+        raise
+    finally:
+        for _k, _p, so, se in alt:
+            so.close()
+            se.close()
+    kodlar = [p.returncode for _k, p, _o, _e in alt]
+    tamam = sum(1 for x in os.listdir(is_dizin) if x.endswith(".tamam"))
+    print("  Ⓑ ısıtma BİTTİ: işçi çıkış kodları %s · dilim %d/%d · %.2f sa%s" % (
+        kodlar, tamam, n_blok, (time.time() - t0) / 3600.0,
+        "" if (tamam == n_blok and not any(kodlar)) else
+        " · ⚠️ EKSİK/DÜŞEN VAR (ayrıntı: %s\\isci_*.err) — eksik kesitleri son geçiş kendisi hesaplar" % is_dizin),
+        flush=True)
+    return anlik_kos(dizin, cikti, kesit_sinir)
 
 
 # ═══════════════════════════════════════════════════════════════════════════
@@ -2140,7 +2328,18 @@ if __name__ == "__main__":
         _ap.add_argument("--anlik", required=True, help="anlık görüntü dizini (`kosudan` yazar)")
         _ap.add_argument("--cikti", default="", help="dolgu.js yolu (boşsa görüntüdeki yol)")
         _ap.add_argument("--kesit", type=int, default=0, help="yalnız ilk N kesit (sınama)")
+        # Ad BİLEREK `DOLGU_` (bkz. `_DEVLET_TAVAN` notu): `MOTOR_*` olsaydı A'nın önbellek tuzuna girerdi.
+        _ap.add_argument("--isci", type=int, default=int(os.environ.get("DOLGU_ISCI", "1") or "1"),
+                         help="ısıtma işçisi sayısı (1 = tek süreç, eski davranış)")
+        _ap.add_argument("--blok", type=int, default=int(os.environ.get("DOLGU_BLOK", "20") or "20"),
+                         help="işçilerin paylaştığı ardışık kesit dilimi")
+        _ap.add_argument("--isit", default="", help="(iç kullanım) ısıtma işçisi kipi: iş dizini")
         _a = _ap.parse_args()
-        anlik_kos(_a.anlik, _a.cikti or None, _a.kesit)
+        if _a.isit:
+            anlik_isit(_a.anlik, _a.isit, max(1, _a.blok), _a.kesit)
+        elif _a.isci > 1:
+            anlik_cok(_a.anlik, _a.isci, _a.cikti or None, _a.kesit, max(1, _a.blok))
+        else:
+            anlik_kos(_a.anlik, _a.cikti or None, _a.kesit)
     else:
         _ana()
