@@ -293,5 +293,37 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
     Kusur listesine **(m)**: anlık görüntünün kesit bağlamı tek çekirdekte ≥ 2,5 saat sürüyor ve 6 GB ek bellek istiyor.
     Ⓑ ayrı süreci de tek çekirdek (`dolgu.py` yalnız `--anlik/--cikti/--kesit` alıyor); kesit aralığına bölüp
     3–4 süreçle koşturmak Ⓑ başlayıp kesit başı süre ve bellek ölçülünce karara bağlanacak.
+- **22:52 — MOTOR BİTTİ (çıkış kodu 0, 20,79 sa)** [ÖLÇÜLDÜ, `nobet.log`, `uretim_canli.log` satır 3713–3850]:
+  - Ⓑ anlık görüntü aşaması 21:22:22–22:45:14 = **1 sa 22 dk 53 sn** (işlemci 1 sa 22 dk 40 sn): 876 MB,
+    11.962 aralık, 4.290 kesit (`govde.pkl` 668 MB · `izgara.npy` 84 MB · `kesit.pkl` 167 MB · `TAMAM`).
+  - Çıktı yazımı 22:45:14'te 8 sn + `donemler.js` 2 sn. Çıktılar: `data\donemler.js` **48,3 MB** ·
+    `data\petek_govde.js` **12,4 MB** (14.228 eşsiz parça) · `data\devletler_harita.js` **411,3 MB** (21:22) ·
+    `data\dolgu.js` henüz YOK (Ⓑ ayrı süreçte). Bu koşuda ilk kez denenen "A çıktıları Ⓑ'yi beklemeden
+    yazılır" ÇALIŞTI.
+  - Motor kapanırken: DEVAM dizini silindi; önbellek budandı (46.808 kayıt, 21 günden eski; dosya 12.444 MB).
+    Özel bellek 29,8 → 17,9 GB (22:51) → süreç çıktı; boş RAM 15,7 GB.
+  - 22:52:29 nöbetçi Ⓑ'yi TEK süreçle başlattı (PID 23192; 1 dk'da çalışma kümesi 1,3 GB, özel 1,7 GB).
+- **22:53 — Ⓑ 4 İŞÇİYE BÖLÜNDÜ (Emre 22:3x: "Ⓑ'yi 4 çekirdeğe böl")**:
+  - Kod: `arac/dolgu.py` `--isci N` (commit 686653ef4). Hesap bölünür, yazım bölünmez: N ısıtma işçisi
+    20'lik ardışık kesit dilimlerini dosya yaratarak alır (atomik), `kesit_dolgu`yu çağırır, sonuç içerik
+    adresli önbellekte kalır; ardından değişmemiş tek süreçli geçiş bütün kesitleri hazır bulup `dolgu.js`i
+    yazar. Önbellek tuzu DEĞİŞMEDİ (kaynak özetleri aynı) ⇒ önceki kayıtlar geçerli.
+  - Sınav [ÖLÇÜLDÜ] `cok_isci_esitlik.py` (0800 dilimi, 7 kesit, 3 işçi, dilim 1): **A = T = D bayt bayt aynı**
+    (sha256 dd3dc96f…); işçiler 329 devlet hesabı yaptı, son geçiş 7/7 kesidi hazır buldu, hesap 0.
+    Sınanmayan: gerçek görüntüde tek süreç ↔ çok işçi kıyası (tek süreçli tam koşu yok); güvence, son geçişin
+    "hazır kesit = 4.290, devlet hesap 0" satırı ve önbellek sözleşmesidir.
+  - Uygulama: kendi nöbetçi ağacım durduruldu (`taskkill /T /PID 19128`: 19128 → 8588 → 23192), yeni `dolgu.py`
+    koşu ağacına kopyalandı (eskisi `olcum\dolgu_tekisci_yedek-1128.py`, motorun bayrakları
+    `olcum\bayraklar-motor-1128.log`), nöbetçi `--yalniz-dolgu --ortam DOLGU_ISCI=4 --ortam DOLGU_BLOK=20` ile
+    yeniden başlatıldı: **nöbetçi PID 13660 · eşgüdümcü PID 1756 · işçiler 17092, 13484, 19068, 5488** ·
+    iş dizini `_dolgu_anlik\_isit\1128-225353-1756\` (`isci_K.out/.err`, `blok_*.al/.tamam`).
+  - İlk ölçüm (22:54:45): dört işçi de 10 sn'de 9,9–10,0 sn işlemci (4 tam çekirdek; makine yükü %46 = 8 mantıksal
+    çekirdeğin yarısı), işçi başına çalışma kümesi 1,3 GB / özel 1,7 GB, boş RAM 11,8 GB. İlk 11 dilim (220 kesit,
+    MÖ 12000 – MÖ 167) önbellekte hazırdı.
+  - İlk ilerleme satırı (22:58:56, 5 dk): "dilim 23/215 tamam (alınan 27) ≈ kesit 460/4290 · canlı işçi 4/4 ·
+    işçi belleği toplam 5,4 GB". Hesaplanan dilimler (MS 618–692) 42–84 sn / 20 kesit, dilim başına ~100 devlet
+    hesabı; `[yavas]` satırı 0, `isci_*.err` 0 bayt. "Tahminî kalan 0,7 sa" iyimser: sonraki yüzyıllar daha yoğun.
+  - ⚠️ Mesai (Pazartesi): nöbetçi yalnız eşgüdümcüyü (PID 1756) görür; askı/IDLE işçilere uygulanmaz.
+    Ⓑ Pazartesi 09:00'da hâlâ koşuyorsa 08:43 nöbetinde işçi sayısı düşürülüp her işçiye tavan konmalı.
 - **Pazartesi 30.11 09:00 için:** nöbetçi yine askıya alabilir (boş RAM < 2,5 GB); 08:43 nöbetinde, mesai başlamadan `mesai_kisik.py` başlatılırsa askıya hiç gerek kalmaz.
 
