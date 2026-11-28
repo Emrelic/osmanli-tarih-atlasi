@@ -345,6 +345,26 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
     öğleden sonra–akşam). Pazartesi 09:00'a pay var. Karar: müdahale yok. 6 işçiye çıkarmak değerlendirildi,
     yapılmadı: 4 fiziksel çekirdek dolu, eşzamanlı iş parçacığı kazancı [TAHMİN] ≈ %12, bellek büyümesi riski
     artar. Çekişme döngüsünü düzeltmek `_DEVLET_ADLAR` tuzunu değiştirir (Ⓑ sıfırdan); koşu sonrasına.
+  - **29.11 02:43 nöbeti** [ÖLÇÜLDÜ]: dilim 103/215 tamam, 107 alınmış (kesit ≈2.060/4.290; hesap 1622'ye
+    geldi). Dört işçi canlı, her biri 13.683–13.686 sn işlemci (3 sa 49 dk duvarda %99,6). **Yavaşlama:** hız
+    00:39 → 02:39 arasında 9,5 dilim/sa (önceki saatte 19); dilim süresi 16. yüzyıl sonu–17. yüzyıl başında
+    1.120–2.025 sn (dilim başına 439–634 hesap). Toplam 56.776 işçi-saniyesi, 39.272 devlet hesabı; son iki
+    saatte 10.908 hesap 31.065 sn = **2,85 sn/hesap** (ilk 1 sa 49 dk'da 0,91). `[yavas]` (≥ 20 sn) 239
+    satır: OSMANLI 157, danimarka 39, rusya 38, ispanya 4, inuit 1; örnek OSMANLI 25,5 sn (çekişme 17,2 ·
+    cins 3,6 · kalan 4,7 · komşu gövde 22 · talep 24 · parça 53), rusya 21,9 sn (çekişme 12,2 · cins 6,0).
+    Yavaş satırların toplamı son iki saatin ≈ %17'si [TAHMİN: 232 × ~23 sn]; yavaşlamanın çoğu eşiğin
+    altındaki orta boy devletlerde (ortalama ≈ 2,4 sn/hesap), ayrıntısı günlükte yok.
+    `DUVAR AŞILDI` 0; bütün `.err` 0 bayt. Bellek: işçi başına çalışma kümesi 1,75–1,83 GB (00:43'te
+    1,79–1,82: BÜYÜMÜYOR), özel 2,44–2,49 GB (2,22–2,26 idi); boş RAM 9,6 GB, boş commit 31,9 GB.
+    Önbelleğe yazım sürüyor: WAL değişim saati 02:44:53; salt okuma dizin sayımı (02:44:53) `dolgu2_kesit`
+    4.588 · `dolgu2_devlet` 166.498 · `dolgu2_talep` 12.011 (eski koşuların kayıtları dahil; sonraki nöbette
+    fark alınıp işçilerin "devlet hesap" toplamıyla kıyaslanacak: aynı devleti iki işçinin hesaplama payı
+    böyle ölçülür, şimdilik ölçülmedi).
+    Kalan [TAHMİN, güvenilmez]: 112 dilim × 2.000–4.000 sn / 4 işçi ≈ 16–31 sa ⇒ Pazar 19:00 – Pazartesi
+    10:00 arası; ardından tek süreçli son geçiş. Pazartesi 09:00 mesaisine taşma olasılığı var; Pazar akşamı
+    nöbetlerinde netleşir, taşarsa 08:43'te işçi sayısı düşürülür. Karar: müdahale yok. Hızlandırmanın gerçek
+    yolu çekişme döngüsü; onu değiştirmek devlet kayıtlarının tuzunu değiştirir (Ⓑ sıfırdan + eşitlik kanıtı),
+    kalan süreye göre bu koşuda değmez. Bu koşunun `[yavas]` satırları o düzeltmenin profilidir.
   - ⚠️ Mesai (Pazartesi): nöbetçi yalnız eşgüdümcüyü (PID 1756) görür; askı/IDLE işçilere uygulanmaz.
     Ⓑ Pazartesi 09:00'da hâlâ koşuyorsa 08:43 nöbetinde işçi sayısı düşürülüp her işçiye tavan konmalı.
 - **Pazartesi 30.11 09:00 için:** nöbetçi yine askıya alabilir (boş RAM < 2,5 GB); 08:43 nöbetinde, mesai başlamadan `mesai_kisik.py` başlatılırsa askıya hiç gerek kalmaz.
