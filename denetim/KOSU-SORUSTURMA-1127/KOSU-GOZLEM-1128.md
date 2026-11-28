@@ -279,5 +279,19 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
     yine iş ağırlığı modelinden; Koşu 40'ta bu aşama 1 sa 06 dk 52 sn sürdü ⇒ bitiş ~21:45 [TAHMİN]. Sonra
     seyreltme, çıktı yazımı, anlık görüntü, Ⓑ (hepsi bu koşuda ilk kez): motor çıkışını / `dolgu.out`u bekleyen
     arka plan beklemesi kuruldu.
+- **22:26 (Emre sordu: "mesai sonrası tüm kaynakları seferber ettin mi")** [ÖLÇÜLDÜ]:
+  - Aşamalar: Dönemler 20:37:38–21:14:44 = **37 dk 06 sn** (işlemci 36 dk 07 sn; Koşu 40'ta 1 sa 07 dk) ·
+    Seyreltme 21:14:44–21:22:22 = **7 dk 38 sn** (işlemci 7 dk 31 sn) · `data\devletler_harita.js` 392,3 MB 21:22:22'de
+    yazıldı · **Ⓑ dolgu katmanı 21:22:22'de başladı**; motor şu an ANLIK GÖRÜNTÜ yazıyor: `_dolgu_anlik\`
+    `govde.pkl` 637,5 MB + `izgara.npy` 79,7 MB (21:27), `kesit.pkl` açık (0 bayt); "kesit bağlamı 1743/4290"
+    (63 dakikada; bu hızla bitiş ~00:00 [TAHMİN], kesitler sıklaşırsa daha geç).
+  - Bellek: özel **29,7 GB** (yeni tepe; 21:36'dan beri sabit), çalışma kümesi 14,9–16,1 GB (tepe 16,3 GB),
+    boş RAM **0,7–1,0 GB** (23,7 GB'ın tamamı kullanımda), boş commit 25,4 GB, sayfa dosyası 5,5 GB.
+  - İşlemci: makine 4 çekirdek / 8 mantıksal; motor 10 sn'de 9,89 sn işlemci = **1 çekirdek**, makine yükü %17.
+    Bellek tam kullanılıyor, işlemcinin 3 çekirdeği BOŞ. Neden: bu koşu tek süreçli başlatıldı (bellek ölçümü),
+    dönemler / seyreltme / anlık görüntü zaten tek iş parçacıklı; koşu ortasında değiştirilemez.
+    Kusur listesine **(m)**: anlık görüntünün kesit bağlamı tek çekirdekte ≥ 2,5 saat sürüyor ve 6 GB ek bellek istiyor.
+    Ⓑ ayrı süreci de tek çekirdek (`dolgu.py` yalnız `--anlik/--cikti/--kesit` alıyor); kesit aralığına bölüp
+    3–4 süreçle koşturmak Ⓑ başlayıp kesit başı süre ve bellek ölçülünce karara bağlanacak.
 - **Pazartesi 30.11 09:00 için:** nöbetçi yine askıya alabilir (boş RAM < 2,5 GB); 08:43 nöbetinde, mesai başlamadan `mesai_kisik.py` başlatılırsa askıya hiç gerek kalmaz.
 
