@@ -227,3 +227,15 @@ anında ingiltere gün 1192/1317 (1921) idi (son kalp 09:00:51); özel 16,3 GB.
 
 - Değişiklik yok: PID 2340 ASKIDA (18/18, Idle, işlemci 24.859 sn sabit), özel 16,35 GB, çalışma kümesi 0,00 GB; nöbetçi PID 8588 canlı. Boş RAM 7,8 GB. `motor.err` 0 bayt. [ÖLÇÜLDÜ]
 
+## 28.11 14:56 — mesai içinde KISIK sürdürme (Emre'nin önerisi)
+
+Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini düşük desek, arka planda çakılıp dursa."
+
+- **Ölçüm (karar öncesi):** makine 23,75 GB, 8 mantıksal çekirdek, disk SSD, sayfa dosyası 30,7 GB. Sabah 09:00'da koşu 13,7 GB tutarken boş RAM 1,4 GB idi ⇒ 16 GB tavan eczaneyi sıkıştırır; tavan 5 GB seçildi.
+- **Araç:** `denetim/KOSU-SORUSTURMA-1127/mesai_kisik.py` — sert çalışma kümesi tavanı (`SetProcessWorkingSetSizeEx` + `QUOTA_LIMITS_HARDWS_MAX_ENABLE`), bellek önceliği en düşük, G/Ç önceliği en düşük, IDLE; boş RAM < 3 GB ⇒ yeniden askı + çalışma kümesi boşaltma; 18:57'de tavan/öncelik geri alınır. Günlük: `C:\atlas-olcum-1128\olcum\mesai_kisik.log`.
+- **Uygulama:** 14:56:55 PID 2340 tavanlı SÜRDÜRÜLDÜ. Nöbetçinin (`olcum_kos.py`) `askida` bayrağı True kaldığı için `nobet.log` 19:00'a kadar "ASKIDA" yazmaya devam eder (yanıltıcı); mesai bellek kuralını bu sürede bekçi betiği uygular. 19:00'da nöbetçinin `resume` çağrısı zararsızdır (askı sayacı 0).
+- **Sonuç (ilk 10 dk) [ÖLÇÜLDÜ]:** işlemci 0,99 çekirdek; ingiltere gün 1194 (14:57:16) → 1213 (15:02:45) = **17,3 sn/gün** (sabah tavansız 19–24 sn/gün: yavaşlama YOK); çalışma kümesi **0,73–1,15 GB** (tavan 5 GB hiç bağlamıyor); özel 16,6 GB; boş RAM 6,7–7,5 GB; sıkıştırılmış bellek 4,8 GB; sayfa dosyası kullanımı 1,9 → 2,6 GB; makine toplam işlemci yükü %24.
+- **Bulgu:** motorun gövde aşamasındaki SICAK kümesi 1 GB'ın altında; 16 GB'ın gerisi bir daha okunmayan soğuk bellek (`_VARLIK_ONBELLEK` epokları ingiltere döngüsünde yeniden kullanılmıyor). Sabah 09:00'da 13,7 GB RAM tutması ihtiyaçtan değil, Windows'un geri almamasındandı. Sonraki devletler eski epokları bellekten okursa sayfa geri okuması başlar — hız etkisi o zaman ÖLÇÜLECEK.
+- **Derin örnek tuzağı:** `bellek_olc2.py --derin` 30 dk'da bir `_VARLIK_ONBELLEK`in bütün geometrilerini dolaşır ⇒ 16 GB soğuk belleğin tamamını geri okutur (14:57:03 örneğinde çalışma kümesi 2,3 GB'a çıktı, işlemci 1,45 çekirdek). Tavan altında her yarım saatte bir kısa sayfalama dalgası beklenir.
+- **Pazartesi 30.11 09:00 için:** nöbetçi yine askıya alabilir (boş RAM < 2,5 GB); 08:43 nöbetinde, mesai başlamadan `mesai_kisik.py` başlatılırsa askıya hiç gerek kalmaz.
+
