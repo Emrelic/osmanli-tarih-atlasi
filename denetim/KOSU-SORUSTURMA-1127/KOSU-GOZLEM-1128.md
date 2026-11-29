@@ -733,7 +733,32 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
     GÖREVLENDİR." ⇒ görev tanımı `DEVIR-KRONOLOJI-SIRA-1129.md` (commit fdbdff5b2); aynı dakikalarda "EMRELİC 29 KASIM"
     oturumuna iletildi, koordinatöre ("MACBOOK AIR 29 KASIM") bilgi verildi. **AÇIK:** iki mesaj da "okundu"
     teyidi vermedi; oturumun açıldığı DOĞRULANMADI (cevap gelmezse sonraki nöbette Emre'ye bildirilecek).
+    → EMRELİC cevabı (23:1x, ölçülmedi): oturum AÇILMADI; EMRELİC Emre'nin önüne başlatma kartı koydu (kısa ad
+    `kronoloji-sira`, task_b024b10e); Emre'nin karta tıklaması ya da EMRELİC oturumuna "başlat" demesi gerekiyor.
+    Emre'ye bildirildi.
     ② yeni motor prototipi iniş sonrası **Kafkasya**'da (petek birimli, artımlı; eski haritayla yan yana).
+  - **29.11 23:16–23:19 — KAYNAK TEMİZLİĞİ + EŞİK 1,2 GB (Emre: "bilgisayarın temel çalışması, koşu ve koşuyu
+    izleyen Claude oturumu haricinde hiçbir işlemci ve ram harcayan yapı olmasın… gereksiz … tüm yapıları kapat"):**
+    - Ölçüm [23:16, HAVVA, özel bellek]: python (koşu) 18,6 GB · claude ×19 4,0 GB (uygulama + 5 oturum süreci;
+      bu oturum PID 7056; öteki dört oturum 908 · 17252 · 4872 · 20056, toplam özel 1,74 GB, çalışma kümesi
+      0,87 GB, işlemci ≈ 0) · msedgewebview2 ×15 0,98 GB · MsMpEng (Defender) 0,38 · copilotapp ×9 0,36 +
+      copilotapphost 0,11 · msedge ×5 0,20 · WhatsApp 0,18 · OneDrive 0,09 · tailscale 0,14 · remoting_network
+      0,14 (işlemci %22/çekirdek). Eczane programı açık değil (listede yok).
+    - **Kapatıldı (23:17):** Microsoft Copilot (kök 13692), WhatsApp (9104 + WebView ağacı), arka plan Edge (9652).
+      **Kapatılmadı:** Defender (güvenlik), Windows kabuğu (explorer, arama, başlat), Tailscale ve
+      `remoting_network` (uzaktan erişim yolu olabilir), OneDrive, `EDUSBAgent` (ne olduğu ölçülmedi), öteki dört
+      Claude oturumu (Emre'ye soruldu).
+    - **Bulgu:** kapatılanların fiziksel bellekteki payı küçüktü (çoğu zaten sayfalanmıştı); kullanılabilir bellek
+      2,36 → 2,76 GB. Belleğin tamamına yakını zaten koşuda. İşlemci: koşu dışı toplam < %1 çekirdek eşdeğeri
+      (uzaktan erişim hariç).
+    - **8 işçinin ölçülen kazancı [aynı devlet, [yavas] ortalaması; 6 işçili turun son 40 hesabı ↔ 8 işçili tur]:**
+      ingiltere 72,4 → 84,7 sn · sovyet-rusya 74,8 → 84,1 · fransa-cumhuriyet 34,5 → 41,8 ⇒ işçi başına %12–21
+      yavaşlama, toplam iş (8/6) ÷ 1,12–1,21 = **+%10–19**. Sayfa girişi 94/sn, sayfa dosyası 515 MB: boğulma yok.
+    - **Eşik sorunu:** 8 işçi 20 dakikada toplam özel 18 GB'a ulaştı, kullanılabilir 2,4–2,8 GB'ta gezdi; eşik 2,5
+      ile döngü 20 dakikada bir boşuna yeniden başlatacaktı ⇒ 23:18:57'de kendi ağaçlarım durduruldu, 23:19:05'te
+      **`--esik-gb 1.2`** ile yeniden başladı (`dongu6.log`, görev bg6m0wfpi, kök python PID 16904, nöbetçi 11192,
+      iş dizini `1129-231906-18984`); bekçi 23:19:24'te yeni köke bağlandı (görev bvaqwsw0l). 22:57–23:19 arası
+      iki yeniden başlatmanın toplam kaybı ≈ 3 dk + yarıda kalan hesaplar. 187/215 dilim.
   - ⚠️ Mesai (Pazartesi): nöbetçi yalnız eşgüdümcüyü görür; askı/IDLE işçilere uygulanmaz. Döngü (`dongu_kos.py`)
     mesaide 6 işçiyle yeniden başlatır ⇒ 08:43 nöbetinde döngü durdurulup mesai ayarıyla yeniden kurulacak.
     Ⓑ Pazartesi 09:00'da hâlâ koşuyorsa 08:43 nöbetinde işçi sayısı düşürülüp her işçiye tavan konmalı.
