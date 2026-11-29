@@ -10219,6 +10219,7 @@ function olaylarGuncelle(t) {
       olaylar[suankiOlayI] && olaylar[suankiOlayI].gi === olaylar[yeni].gi &&
       !(olayDom[suankiOlayI] && olayDom[suankiOlayI].classList.contains("suzuldu")))
     vurgu = suankiOlayI;
+  var sira = vurgu;                           // sayaçtaki sıra TARİHE göredir, süzgeçten etkilenmez
   // Süzgeçle gizlenen satır vurgulanmaz: panel ve damga gibi önceki GÖRÜNEN maddeye düşülür.
   if (vurgu >= 0 && window.ZAMAN && olayDom[vurgu].classList.contains("suzuldu"))
     vurgu = window.ZAMAN.suankiOlay(olaylar, t, function (k) {
@@ -10239,7 +10240,7 @@ function olaylarGuncelle(t) {
     // listede 905 satır görünür ve aradaki fark sessiz kalır — kullanıcı
     // eksikliği kusur sanar. Görünen her değişikliğin sayısı da görünmeli.
     var gizli = +(sayacEl.dataset.gizli || 0);
-    sayacEl.textContent = (vurgu + 1) + " / " + olaylar.length + " başlık" +
+    sayacEl.textContent = (sira + 1) + " / " + olaylar.length + " başlık" +
                           (gizli ? "  ·  " + gizli + " gizli" : "");
   }
   if (vurgu >= 0) {
