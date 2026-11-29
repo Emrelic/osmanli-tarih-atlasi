@@ -485,7 +485,29 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
       işçi başına çalışma kümesi 1,36–1,45 GB, özel 1,59–1,90 GB, boş RAM 7,7 GB. Yedek:
       `olcum\dolgu_6isci-1129-0845.out`, `olcum\nobet_6isci-1129-0845.log`; günlük `olcum\kos4.out/.err`.
     - **Kalan süre [TAHMİN]:** 86 dilim; 4,5 dilim/sa ile ≈ 19 sa (Pazartesi ≈ 04:00), çağ pahalılaşırsa 25–30 sa.
-  - ⚠️ Mesai (Pazartesi): nöbetçi yalnız eşgüdümcüyü (PID 1960) görür; askı/IDLE işçilere uygulanmaz.
+  - **29.11 10:43 nöbeti (6 işçi, 6 saat).** [ÖLÇÜLDÜ] Dilim **138/215** tamam (kesit ≈ 2.760/4.290), hesap 1803'te;
+    iki saatte yine 9 dilim (4,5 dilim/sa). Dilim 131–138: 1.416–5.626 sn, 193–868 hesap, 4,1–8,4 sn/hesap.
+    Altı işçi 7.130 sn'de 7.079–7.081 sn işlemci (%99); `.err` 0 bayt. `[yavas]` (2 saatte): ingiltere 122 ·
+    ispanya 96 · danimarka 86 · rusya 78 · fransa-cumhuriyet 65 · ingiliz-kuzey-amerika 62 · abd 47 · isvec 43 ·
+    qing-hanedani 39 · inuit 35; en uzun: rusya 112,5 sn (çekişme 79,1 · komşu gövde 21 · talep 28 · parça 106).
+    - **Kusur (p) genel çıktı:** `DUVAR AŞILDI` artık yalnız Danimarka–İsveç değil. 2 saatteki satırlar:
+      danimarka 1,2 km² ×214 · isvec 14,8 ×178 · isvec 16,7 ×36 · danimarka 2,8 ×36 · fransa-cumhuriyet 14,0 ×36 ·
+      fransa-cumhuriyet 12,2 ×4 · fransa-cumhuriyet 3,3 ×6 · habsburg 2,7 ×12. Hepsi `paylasim` cinsi, en büyüğü
+      16,7 km². Karar değişmedi: not et, sürdür; düzeltme iniş sonrası (duvarı sadeleştirmeden sonra yeniden çıkar).
+    - **Bellek: `DOLGU_DEVLET_ONB=2000` yetmedi ⇒ ikinci durdur-sürdür (10:43:30 → 10:43:47).** İki saatte işçi
+      başına özel 1,6 → 2,63–2,90 GB (≈ +0,55 GB/sa; önceki dört saatte +0,3 GB/sa), boş RAM 7,7 → 3,3 GB.
+      Sınama SONUÇSUZ: bir işçi iki saatte ≈ 1.100–1.500 kayıt ekliyor [TAHMİN: 26 kesit × yeni anahtarlar], tavan
+      2000'e hiç ulaşılmadı. Kayıt başına ≈ 0,8 MB [TAHMİN] ⇒ varsayılan 6000 tavanı işçi başına ≈ 5 GB demek
+      (**kusur (o)'nun olası kaynağı**). [KOD] `dolgu.py:991–1003` gerçek LRU (`move_to_end`); bir kesitte ≈ 310–350
+      gövde var ⇒ **`DOLGU_DEVLET_ONB=500`** ile yeniden başlatıldı (o anki kesitin tamamı bellekte kalır, hız
+      kaybı beklenmez). Yeni nöbetçi PID **12220**, eşgüdümcü **5356**, işçiler **21776, 12928, 9624, 7656, 2532,
+      2568**; iş dizini `_isit\1129-104349-5356\`; hazır 138 dilim 50 sn'de geçildi. 10:44:44: işçi başına özel
+      1,49–1,54 GB, boş RAM 8,0 GB. Tavan 500 ≈ 1 saatte dolar; bellek 12:43'te düzleşmişse kaynak bu LRU'dur,
+      büyüme sürüyorsa değildir (öteki adaylar: `_OZ_ONB`, `_CIFT_G`, `_CIFT_T`, `_DELIK_ONB`, `_GEO_ONB`).
+      Ara güvence: boş RAM 4 GB altına inerse haber veren arka plan bekçisi kuruldu (model çalışmaz, yalnız bekler).
+      Yedek: `olcum\dolgu_6isci-1129-1045.out`, `olcum\nobet_6isci-1129-1045.log`; günlük `olcum\kos5.out/.err`.
+    - **Kalan süre [TAHMİN]:** 77 dilim; 4,5 dilim/sa ile ≈ 17 sa (Pazartesi ≈ 04:00).
+  - ⚠️ Mesai (Pazartesi): nöbetçi yalnız eşgüdümcüyü (PID 5356) görür; askı/IDLE işçilere uygulanmaz.
     Ⓑ Pazartesi 09:00'da hâlâ koşuyorsa 08:43 nöbetinde işçi sayısı düşürülüp her işçiye tavan konmalı.
 - **Pazartesi 30.11 09:00 için:** nöbetçi yine askıya alabilir (boş RAM < 2,5 GB); 08:43 nöbetinde, mesai başlamadan `mesai_kisik.py` başlatılırsa askıya hiç gerek kalmaz.
 
