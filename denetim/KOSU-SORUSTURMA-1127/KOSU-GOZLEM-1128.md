@@ -728,6 +728,12 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
     4 fiziksel çekirdekte 6 → 8 iş parçacığı ≈ +%10–15 iş; bellek 8 işçiyle saatte ≈ +3 GB büyür ⇒ döngü
     ~3 saatte bir kendiliğinden durdur-sürdür yapar. Tam yeniden başlatma komutu: yukarıdaki 17:31 notundaki
     komut, `dongu5.log` · `--esik-gb 2.5` · `DOLGU_ISCI=8` ile.
+  - **29.11 23:12 — Emre'nin iki kararı (koşu dışı, iniş sonrası işler):** ① kronoloji: "MANTIKSAL SIRA AYRI
+    ALANDA TUTULSUN TARİH ALANI KAYNAKDAKİ GİBİ KALSIN. BU SIRALAMAYI ARAŞTIRMAK VE TAYİN ETMEK İÇİNDE BİR OTURM
+    GÖREVLENDİR." ⇒ görev tanımı `DEVIR-KRONOLOJI-SIRA-1129.md` (commit fdbdff5b2); aynı dakikalarda "EMRELİC 29 KASIM"
+    oturumuna iletildi, koordinatöre ("MACBOOK AIR 29 KASIM") bilgi verildi. **AÇIK:** iki mesaj da "okundu"
+    teyidi vermedi; oturumun açıldığı DOĞRULANMADI (cevap gelmezse sonraki nöbette Emre'ye bildirilecek).
+    ② yeni motor prototipi iniş sonrası **Kafkasya**'da (petek birimli, artımlı; eski haritayla yan yana).
   - ⚠️ Mesai (Pazartesi): nöbetçi yalnız eşgüdümcüyü görür; askı/IDLE işçilere uygulanmaz. Döngü (`dongu_kos.py`)
     mesaide 6 işçiyle yeniden başlatır ⇒ 08:43 nöbetinde döngü durdurulup mesai ayarıyla yeniden kurulacak.
     Ⓑ Pazartesi 09:00'da hâlâ koşuyorsa 08:43 nöbetinde işçi sayısı düşürülüp her işçiye tavan konmalı.
