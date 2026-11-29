@@ -759,7 +759,7 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
       **`--esik-gb 1.2`** ile yeniden başladı (`dongu6.log`, görev bg6m0wfpi, kök python PID 16904, nöbetçi 11192,
       iş dizini `1129-231906-18984`); bekçi 23:19:24'te yeni köke bağlandı (görev bvaqwsw0l). 22:57–23:19 arası
       iki yeniden başlatmanın toplam kaybı ≈ 3 dk + yarıda kalan hesaplar. 187/215 dilim.
-  - **29.11 23:3x — boşta oturumların emekliliği (Emre: "işlerini bitirmişler veya bugünkü oturuma devretmişler
+  - **29.11 23:29 — boşta oturumların emekliliği (Emre: "işlerini bitirmişler veya bugünkü oturuma devretmişler
     ise … emekli edebilirsin"):** süreci canlı dört öteki oturumun son raporları okundu, alt süreçleri ölçüldü
     (hiçbirinin alt süreci yok; eczane sunucusu bu oturumlara bağlı değil). **HAVVA 26 KASIM:** HAVVA 29 KASIM'a
     devir cevabı vermiş, arka plan işi/zamanlanmış görevi/itilmemiş commit'i yok ⇒ emekli edilebilir.
@@ -769,6 +769,12 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
     var (3 KASA dalı, 14 başarısız test, öteki makinelerde ekran denemesi) ⇒ dokunulmadı. **MAC 29 KASIM:**
     koordinatörlük devri için Emre'nin "evet"ini bekliyor ⇒ dokunulmadı. **HAVVA 29 KASIM:** bugünün oturumu,
     kalır. Kazanılacak bellek ≈ 0,35 GB (iki oturum). Süreci olmayan eski 25 oturum kaynak tüketmiyor, bakılmadı.
+  - **29.11 23:33 — emeklilik sonucu:** Emre "Evet, kapat arşivle" dedi ⇒ "HAVVA 26 KASIM" ve "HAVVA 21 KASIM"
+    oturumlarının Remote Control'ü kapatıldı, ikisi ARŞİVLENDİ; süreçleri (4872, 20056) gitti [ÖLÇÜLDÜ]. Kalan
+    oturum süreçleri: bu oturum (7056), HAVVA 29 KASIM (908), Eczasist (17252). Emre: "BU MAC 29 KASIM OTURUMU
+    HAVVA DA AÇILMIŞ İSE YANLIŞ AÇILMIŞ DURUMDADIR BEN ONU MACBOOK AIR MAKİNASINDA AÇMAK İSTEMİŞTİM" ⇒ arşivleme
+    denendi, uygulama REDDETTİ ("pinned or in use"); süreci yok, kaynak tüketmiyor; Emre'ye bildirildi.
+    Koşu 23:30: 8/8 işçi, 187/215, TUR 1 sürüyor (yeniden başlatma yok), kullanılabilir 2,2 GB (eşik 1,2).
   - ⚠️ Mesai (Pazartesi): nöbetçi yalnız eşgüdümcüyü görür; askı/IDLE işçilere uygulanmaz. Döngü (`dongu_kos.py`)
     mesaide 6 işçiyle yeniden başlatır ⇒ 08:43 nöbetinde döngü durdurulup mesai ayarıyla yeniden kurulacak.
     Ⓑ Pazartesi 09:00'da hâlâ koşuyorsa 08:43 nöbetinde işçi sayısı düşürülüp her işçiye tavan konmalı.
