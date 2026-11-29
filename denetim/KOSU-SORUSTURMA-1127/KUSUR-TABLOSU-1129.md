@@ -1,7 +1,7 @@
 # KUSUR TABLOSU — 28–29 Kasım 2026 koşusu ve Koşu 40 soruşturması
 
 Bu dosya iki kaynak belgeden derlenmiştir: `KOSU-GOZLEM-1128.md` ("defter") ve `../KOSU-SORUSTURMA-1127.md` ("rapor"). Belgede yazmayan hiçbir şey eklenmemiştir.
-Derleme bir alt ajanla yapıldı (29.11.2026 21:30), koşu oturumu baştan sona okuyup onayladı; (d)–(h), (j), (k), (n) harfleri yalnız oturum yazışmasında kullanılmış, deftere tanımıyla yazılmamıştır (içerikleri bu tabloda harfsiz satırlarda durur). İniş öncesi açık noktalar (dolgu.js'in zincirdeki yeri, koşu tabanı ↔ `main` farkı) defterin 29.11 21:50 notundadır.
+Derleme bir alt ajanla yapıldı (29.11.2026 ≈ 21:20), koşu oturumu baştan sona okuyup onayladı; (d)–(h), (j), (k), (n) harfleri yalnız oturum yazışmasında kullanılmış, deftere tanımıyla yazılmamıştır (içerikleri bu tabloda harfsiz satırlarda durur). İniş öncesi açık noktalar (dolgu.js'in zincirdeki yeri, koşu tabanı ↔ `main` farkı) defterin 29.11 21:23 "İNİŞ ÖN DENETİMİ" notundadır.
 Satır numaraları 29.11.2026 21:20 hâline göredir. Durum değerleri: `tespit` · `düzeltildi` · `düzeltildi+sınandı` · `açık`. Etiketler ([ÖLÇÜLDÜ], [TAHMİN], [KOD], [LOG], [HESAP]) belgedeki gibidir.
 
 ## 1. Doğruluk / isabet

@@ -659,7 +659,7 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
     - **Yavaş:** en uzun tek hesap rusya 89,2 sn, sovyet-rusya 85,6.
     - **Kalan [TAHMİN]:** 34 dilim ÷ 4,0 ≈ 8,5 sa ⇒ bitiş Pazartesi ≈ 05:15; 1914–1923 yoğunluğu ile 07:00–09:00'a
       kayabilir.
-  - **29.11 21:50 İNİŞ ÖN DENETİMİ** (genel koordinatör "MACBOOK AIR 29 KASIM" sordu; yalnız git okuması, koşuya
+  - **29.11 21:23 İNİŞ ÖN DENETİMİ** (genel koordinatör "MACBOOK AIR 29 KASIM" sordu; yalnız git okuması, koşuya
     dokunulmadı) [ÖLÇÜLDÜ, HAVVA, worktree `kosu-sorusturma-1127`, `origin/main` = ab9a9f535]:
     - **Taban:** koşu ağacı HEAD be618bf23, `origin/main`in atası; main 1.053 commit ileride.
     - **Motor kodu:** `uret_petek.py`, `renkler.py`, `girdi.py`, `motor_onbellek.py`, `gun.py`, `dolgu.py` taban ↔
