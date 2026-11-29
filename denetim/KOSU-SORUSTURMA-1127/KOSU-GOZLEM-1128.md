@@ -516,7 +516,29 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
     fransa: bugünkü `[yavas]` listesinin başı) kendiliğinden böler; Avrupa ise Afrika-Avrasya parçasının içindedir,
     ayrılması için dikiş hattı gerekir (rusya, OSMANLI hattı aşar). D2 (önbellek birimini devletten parçaya indir)
     ile aynı yönde; iniş sonrası işi.
-  - ⚠️ Mesai (Pazartesi): nöbetçi yalnız eşgüdümcüyü (PID 5356) görür; askı/IDLE işçilere uygulanmaz.
+  - **29.11 12:13 bellek bekçisi uyandırdı; ÜÇÜNCÜ durdur-sürdür, artık OTOMATİK.** [ÖLÇÜLDÜ] Boş RAM 12:13:23'te
+    3,94 GB; `DOLGU_DEVLET_ONB=500` ile 1,5 saatte işçi başına özel 1,5 → 2,42–2,79 GB (≈ +0,73 GB/sa; önceki
+    turdan da hızlı). **Sonuç: devlet LRU'su büyümenin kaynağı DEĞİL** (tavan 500 ilk yarım saatte dolar, eğim
+    düşmedi). [KOD] elenen bir aday daha: `_OZ_ONB` yalnız gövde/duvar/kara nesneleriyle çağrılıyor, bunlar anlık
+    görüntüden paylaşılan nesneler (11.962 aralık), kesit başına yeni nesne üretmiyor. Kalan adaylar (ölçülmedi):
+    `_TALEP_ONB` (1.200 kapanış geometrisi), `_BOLGE_ONB` (1.200 hazırlanmış bölge), `_DELIK_ONB` (20.000'e kadar
+    hazırlanmış delik birleşimi), `_CIFT_G`/`_CIFT_T` (3'er milyon çifte kadar), GEOS/yığın parçalanması. Kusur (o)
+    AÇIK; asıl ölçüm iniş sonrası (`tracemalloc` + önbellek boyları tek işçide).
+    - İlerleme: dilim **144/215** (hesap 1818'de); 1,5 saatte 6 dilim (139–144: 1.900–3.471 sn; 196–537 hesap;
+      4,7–13,3 sn/hesap; 139–141'de hesap az ama süre uzun: sebebi ölçülmedi, tavan 500'ün diskten okuma payı olabilir
+      ⇒ tavan 2000'e geri alındı).
+    - **Yeni araç `denetim/KOSU-SORUSTURMA-1127/dongu_kos.py`:** nöbetçi komutunu sarar; 30 sn'de bir kullanılabilir
+      belleğe bakar; art arda 3 ölçüm 3,5 GB'ın altındaysa (ve tur en az 20 dk sürdüyse) YALNIZ kendi başlattığı
+      ağacı durdurur, aynı komutu yeniden başlatır; nöbetçi kendiliğinden biterse (koşu bitti/hata) çıkış koduyla
+      biter, yeniden başlatmaz. Günlük `olcum\dongu.log` (+ tur başına `dongu.log.turNN.out/.err`).
+      12:15:15 eski ağaç (12220) durduruldu, 12:15:23 döngü başladı: döngü görevi `bglor5y99`, tur 1 nöbetçi
+      (py başlatıcı) PID 23304 → olcum_kos PID 1296 → eşgüdümcü **11268**; iş dizini `_isit\1129-121524-11268\`;
+      hazır 144 dilim 50 sn'de geçildi (150 dilim alınmış), `.err` 0 bayt. Ortam: 6 işçi, blok 20,
+      `DOLGU_DEVLET_ONB=2000`. Yedek: `olcum\dolgu_6isci-1129-1225.out`, `olcum\nobet_6isci-1129-1225.log`.
+    - Bedel hesabı: tur ≈ 1,5 sa, yeniden başlatma ≈ 1 dk ⇒ kayıp ≈ %1 (yarım kalan devlet hesapları hariç,
+      ölçülmedi). ⚠️ Eşgüdümcü ve işçi PID'leri artık her turda değişir; güncel PID `olcum\nobet.log`dan okunur.
+  - ⚠️ Mesai (Pazartesi): nöbetçi yalnız eşgüdümcüyü görür; askı/IDLE işçilere uygulanmaz. Döngü (`dongu_kos.py`)
+    mesaide 6 işçiyle yeniden başlatır ⇒ 08:43 nöbetinde döngü durdurulup mesai ayarıyla yeniden kurulacak.
     Ⓑ Pazartesi 09:00'da hâlâ koşuyorsa 08:43 nöbetinde işçi sayısı düşürülüp her işçiye tavan konmalı.
 - **Pazartesi 30.11 09:00 için:** nöbetçi yine askıya alabilir (boş RAM < 2,5 GB); 08:43 nöbetinde, mesai başlamadan `mesai_kisik.py` başlatılırsa askıya hiç gerek kalmaz.
 
