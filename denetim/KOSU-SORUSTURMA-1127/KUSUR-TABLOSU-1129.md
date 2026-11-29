@@ -1,7 +1,7 @@
 # KUSUR TABLOSU — 28–29 Kasım 2026 koşusu ve Koşu 40 soruşturması
 
 Bu dosya iki kaynak belgeden derlenmiştir: `KOSU-GOZLEM-1128.md` ("defter") ve `../KOSU-SORUSTURMA-1127.md` ("rapor"). Belgede yazmayan hiçbir şey eklenmemiştir.
-Derleme bir alt ajanla yapıldı (29.11.2026 ≈ 21:20), koşu oturumu baştan sona okuyup onayladı; (d)–(h), (j), (k), (n) harfleri yalnız oturum yazışmasında kullanılmış, deftere tanımıyla yazılmamıştır (içerikleri bu tabloda harfsiz satırlarda durur). İniş öncesi açık noktalar (dolgu.js'in zincirdeki yeri, koşu tabanı ↔ `main` farkı) defterin 29.11 21:23 "İNİŞ ÖN DENETİMİ" notundadır.
+Derleme bir alt ajanla yapıldı (29.11.2026 ≈ 21:20), koşu oturumu baştan sona okuyup onayladı; (d)–(h), (j), (k), (n) harfleri yalnız oturum yazışmasında kullanılmış, deftere tanımıyla yazılmamıştır (içerikleri bu tabloda harfsiz satırlarda durur). **30.11 00:34 eki:** bu sekiz harfin tanımı oturum dökümündeki 28.11 özet listelerinden bulundu ve §4'e alıntısıyla yazıldı (alt ajan aradı, tablo satırı eşlemeleri koşu oturumunca doğrulandı). İniş öncesi açık noktalar (dolgu.js'in zincirdeki yeri, koşu tabanı ↔ `main` farkı) defterin 29.11 21:23 "İNİŞ ÖN DENETİMİ" notundadır.
 Satır numaraları 29.11.2026 21:20 hâline göredir. Durum değerleri: `tespit` · `düzeltildi` · `düzeltildi+sınandı` · `açık`. Etiketler ([ÖLÇÜLDÜ], [TAHMİN], [KOD], [LOG], [HESAP]) belgedeki gibidir.
 
 ## 1. Doğruluk / isabet
@@ -81,17 +81,17 @@ Defter başka yerde "kusur" harflerini topluca listelemiyor; harf yalnız yazıl
 | (a) | "Sonraki tam inşa listesine: (a) anahtar `petek_epok`un girdisinden kurulsun, çıktısından değil" (tablo 11). Not: bu (a)/(b)/(c) "kusur" harfi olarak değil, tam inşa listesi maddesi olarak yazılmış | defter:126 |
 | (b) | "(b) komşu çıkarma + sınır kısıtı sonrası gövde de önbelleğe girsin" (tablo 12) | defter:127 |
 | (c) | "(c) DEVAM pkl'i her devlet bitince yazılsın"; 18:43 nöbetinde listeden düşürüldü (tek süreçte zaten yazılıyor) (tablo 37) | defter:128-130, 253 |
-| (d) | tanımı belgelerde bulunamadı | — |
-| (e) | tanımı belgelerde bulunamadı | — |
-| (f) | tanımı belgelerde bulunamadı | — |
-| (g) | tanımı belgelerde bulunamadı | — |
-| (h) | tanımı belgelerde bulunamadı | — |
+| (d) | "`_VARLIK_ONBELLEK`: epok = taban + yalnız değişen petekler (paylaşımlı) ya da köşe dizisi, kazanç ~15 GB" (tablo 29) | oturum dökümü, 28.11 özet listesi |
+| (e) | "iki A/B ölçüm Dijkstra'sı (3 dk 52 sn), ada kuralı (9 dk 25 sn)": her koşuda koşuyor, üretim çıktısına girmiyor (tablo 17; ada kuralı kısmının ayrı satırı yok) | oturum dökümü, 28.11 özet listesi |
+| (f) | "`denetim/EPOK-ONGORU.md` bayat (875/~990 satır '✗ BEKLENMEDİK — İNCELE')" (tablo 7) | oturum dökümü, 28.11 özet listesi |
+| (g) | "nöbetçi askıya alınca çalışma kümesini de boşaltsın" (tablo 42) | oturum dökümü, 28.11 özet listesi |
+| (h) | "nöbetçi mesaide askı yerine sert tavan + düşük bellek/G-Ç önceliği uygulasın (mesai_kisik mantığı nöbetçiye girsin)" (tablo 44; "nöbetçiye girsin" kısmı tablo 47 ile ilgili, nöbetçinin kendisine girmedi) | oturum dökümü, 28.11 özet listesi |
 | (i) | "Tahminî kalan 6 dk yine güvenilmez (kusur (i))"; kusurun içeriği 16:49/18:43 satırında "Yakalanan kusur — tahminî kalan yakınsamıyor" olarak harfsiz tanımlı (tablo 48) | defter:263 (içerik: 252) |
-| (j) | tanımı belgelerde bulunamadı | — |
-| (k) | tanımı belgelerde bulunamadı | — |
+| (j) | "derin örnek 30 dk'da bir tüm soğuk belleği geri okutuyor" (tablo 45) | oturum dökümü, 28.11 özet listesi |
+| (k) | "nöbetçinin `nobet.log`u elle sürdürmeden sonra da 'ASKIDA' yazıyor (bayrak yanıltıcı)" (tablo 43) | oturum dökümü, 28.11 özet listesi |
 | (l) | "Kusur listesine (l): 1920 Avusturya–Çekoslovakya hattının geometrisi geçersiz, kısıt öncesi onarım yok" (tablo 2) | defter:275 |
 | (m) | "Kusur listesine (m): anlık görüntünün kesit bağlamı tek çekirdekte ≥ 2,5 saat sürüyor ve 6 GB ek bellek istiyor" (tablo 25) | defter:293 |
-| (n) | tanımı belgelerde bulunamadı | — |
+| (n) | "nöbetçi çok işçili Ⓑ'de yalnız eşgüdümcüyü görüyor (mesai kuralları işçilere uygulanmıyor); motor tek süreçli koştuğu için mesai dışında 3 çekirdek boş kaldı" (tablo 47; "3 çekirdek boş" kısmının ayrı satırı yok) | oturum dökümü, 28.11 özet listesi |
 | (o) | "kusur (o)'nun olası kaynağı" (işçi başına bellek büyümesi); "Kusur (o) AÇIK" (tablo 31) | defter:501, 525 |
 | (p) | "KUSUR (p): `DUVAR AŞILDI` ilk kez görüldü (kabul ölçütü 0)" (tablo 1) | defter:467 |
 
