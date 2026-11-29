@@ -16,6 +16,23 @@
       kronoatlas.com.tr) bağlanınca DEĞİŞECEK — index.html'de "ALAN-ADI" notu. */
 (function () {
   "use strict";
+  // ⓪ DEPOLAMA ENGELLİYSE (site verisi kapalı) `localStorage`a dokunmak SecurityError atar; app.js'te
+  // korumasız okumalar açılışı yarıda kesiyordu (kronoloji ve zaman denetimleri hiç kurulmuyordu).
+  // Erişilemiyorsa sayfa boyunca yaşayan bellek içi bir yedek konur. Bu dosya HER ŞEYDEN ÖNCE yüklenir.
+  ["localStorage", "sessionStorage"].forEach(function (ad) {
+    try { window[ad].getItem("dil"); return; } catch (e) { /* engelli: aşağıda yedek */ }
+    var m = Object.create(null);
+    try {
+      Object.defineProperty(window, ad, { configurable: true, value: {
+        getItem: function (k) { return k in m ? m[k] : null; },
+        setItem: function (k, v) { m[k] = String(v); },
+        removeItem: function (k) { delete m[k]; },
+        clear: function () { m = Object.create(null); },
+        key: function (i) { return Object.keys(m)[i] || null; },
+        get length() { return Object.keys(m).length; }
+      } });
+    } catch (e2) { /* yeniden tanımlanamadı: eski davranış */ }
+  });
   var ARAMA = location.search || "";
   var GELISTIRICI = /[?&](gelistirici=1|tani=)/.test(ARAMA);
   window.GELISTIRICI_KIPI = GELISTIRICI;
