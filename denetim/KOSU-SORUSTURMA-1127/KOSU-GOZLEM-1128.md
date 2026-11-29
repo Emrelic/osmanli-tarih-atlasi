@@ -459,7 +459,33 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
       durdur-sürdür (1 dk, iş kaybı yok).
     - **Kalan süre [TAHMİN]:** kalan 95 dilim; bugünkü hızla (≈ 3,8 dilim/sa) ≥ 25 sa, çağ pahalılaştıkça
       30–40 sa olası. Pazartesi 09:00 mesaisine taşması beklenir; günlüğün "tahminî kalan 1,5 sa"i yanlıştır.
-  - ⚠️ Mesai (Pazartesi): nöbetçi yalnız eşgüdümcüyü (PID 15600) görür; askı/IDLE işçilere uygulanmaz.
+  - **29.11 08:43 nöbeti (6 işçi, 4 saat).** [ÖLÇÜLDÜ] Dilim **129/215** tamam (113–130, 128 hariç; kesit ≈ 2.580/4.290),
+    hesap 1775'te; iki saatte 9 dilim (4,5 dilim/sa). Dilim 122–130: 3.404–6.731 sn, 623–1.034 hesap,
+    5,4–7,4 sn/hesap. Altı işçi 14.330 sn'de 14.238–14.241 sn işlemci (%99); `.err` 0 bayt. `[yavas]` 1.188 satır:
+    ispanya 246 · rusya 203 · ingiltere 187 · fransa 168 · danimarka 165 · isvec 86 · inuit 71 · OSMANLI 42 ·
+    qing-hanedani 20 (yeni).
+    - 🔴 **KUSUR (p): `DUVAR AŞILDI` ilk kez görüldü (kabul ölçütü 0).** Dilim 126'dan (kesit ≈ 2.517, 1751) itibaren
+      HER kesitte iki satır: `danimarka paylasim 1.2 km²` ve `isvec paylasim 14.8 km²` (08:43'e kadar 104'er satır;
+      dilim 126: 8, dilim 127/129/130: 40'ar). Eski 4 işçi günlüklerinde 0. [KOD] sayaç `dolgu.py:1405–1423`:
+      duvar `_devlet_hesap`ta atamalardan çıkarılıyor (1166–1183), ama parça SONRADAN yakınlaştırma + sadeleştirme
+      + koridor kırpmadan geçiyor; sayaç bu son hâli ölçüyor. Tarih 1751 Strömstad sınır antlaşmasına (Norveç–İsveç
+      hattı) denk geliyor [TAHMİN: hat kimliği ölçülmedi]. Büyüklük: ~1.600 km'lik hat boyunca toplam 16 km²
+      (ortalama ≈ 10 m genişlik) ⇒ haritada görünmez mertebede; koşuyu anlamsız kılmaz. **Karar: not et, sürdür.**
+      Düzeltme (duvarı sadeleştirmeden SONRA bir kez daha çıkar) `_devlet_hesap` kaynağını, dolayısıyla devlet tuzunu
+      değiştirir (Ⓑ baştan) ⇒ D1/D2 ile aynı partide, iniş sonrası. Son geçişin "Ⓑ dolgu DUVAR: aşan N parça"
+      satırı 0 ÇIKMAYACAK; iniş raporuna beyan edilecek.
+    - **Bellek eşiği aşıldı ⇒ durdur-sürdür (08:43:50 → 08:44:16).** İşçi başına çalışma kümesi 2,24–2,38 GB, özel
+      2,72–2,87 GB (4 saatte +1,2 GB; ≈ +0,3 GB/sa, 06:43 tahmininden hızlı); boş RAM 3,0 GB (eşik 4). Yalnız kendi
+      ağacım durduruldu (`taskkill /T /F /PID 15184`: 15184, 15600 ve altı işçi); kalan süreç 0, boş RAM 16,1 GB.
+      Aynı komutla yeniden başlatıldı + **`--ortam DOLGU_DEVLET_ONB=2000`** (bellek içi devlet önbelleği tavanı
+      6000 → 2000; [KOD] `dolgu.py:854–860` "yalnız hız; sonucu etkilemez", tuzda değil). Amaç: büyümenin kaynağı
+      bu LRU mu, sınamak (kusur o); tavan dolunca bellek düzleşirse kaynak odur. Yeni nöbetçi PID **9756**,
+      eşgüdümcü **1960**, işçiler **17556, 5132, 2336, 12736, 21204, 10936**; iş dizini
+      `_isit\1129-084417-1960\`; hazır 129 dilim 40 sn'de geçildi (08:44:58'de 135 dilim alınmış). 08:45:25:
+      işçi başına çalışma kümesi 1,36–1,45 GB, özel 1,59–1,90 GB, boş RAM 7,7 GB. Yedek:
+      `olcum\dolgu_6isci-1129-0845.out`, `olcum\nobet_6isci-1129-0845.log`; günlük `olcum\kos4.out/.err`.
+    - **Kalan süre [TAHMİN]:** 86 dilim; 4,5 dilim/sa ile ≈ 19 sa (Pazartesi ≈ 04:00), çağ pahalılaşırsa 25–30 sa.
+  - ⚠️ Mesai (Pazartesi): nöbetçi yalnız eşgüdümcüyü (PID 1960) görür; askı/IDLE işçilere uygulanmaz.
     Ⓑ Pazartesi 09:00'da hâlâ koşuyorsa 08:43 nöbetinde işçi sayısı düşürülüp her işçiye tavan konmalı.
 - **Pazartesi 30.11 09:00 için:** nöbetçi yine askıya alabilir (boş RAM < 2,5 GB); 08:43 nöbetinde, mesai başlamadan `mesai_kisik.py` başlatılırsa askıya hiç gerek kalmaz.
 
