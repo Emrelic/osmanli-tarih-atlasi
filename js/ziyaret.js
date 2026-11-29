@@ -87,10 +87,13 @@
   var kisiNo = LS.get("ka_kisi");
   if (/[?&]verilerimi_sil=1/.test(q)) {
     var f = rpc("ziyaret_sil", { p_kisi: kisiNo || null });
-    LS.del("ka_kisi"); LS.del("ka_cerez");
-    (f && f.then ? f : Promise.resolve()).then(function () {
+    LS.del("ka_cerez");                             // toplama hemen durur
+    f.then(function (r) {
+      // fetch 401/500'de reddetmez. Numara yalnız silme başarılıysa bırakılır; yoksa yeniden denenemezdi.
+      if (!r || !r.ok) throw new Error("silme " + (r && r.status));
+      LS.del("ka_kisi");
       try { alert(T("Kayıtlarınız silindi.")); } catch (e) {}
-    }, function () {
+    }).catch(function () {
       try { alert(T("Silme isteği gönderilemedi, sonra yeniden deneyin.")); } catch (e) {}
     });
     return;
@@ -135,7 +138,8 @@
 
   function kalmaYaz() {
     var simdi = Date.now();
-    if (gorunurBas) { gorunurMs += simdi - gorunurBas; gorunurBas = simdi; }
+    // Sekme gizliyken sayaç durur: yoksa gizli geçen süre sonraki pagehide'da "kalma" sayılırdı.
+    if (gorunurBas) { gorunurMs += simdi - gorunurBas; gorunurBas = document.visibilityState === "hidden" ? 0 : simdi; }
     var sn = Math.round(gorunurMs / 1000);
     gorunurMs = 0;
     if (sn > 0) ekle("kalma", null, sn);

@@ -121,7 +121,8 @@
   //    başlıkta, öteki detayda geçse de madde TUTAR. Kullanıcının "bu iki
   //    kelimenin geçtiği maddeyi bul" beklentisi budur.
   function basitAyristir(sorgu) {
-    var ham = String(sorgu == null ? "" : sorgu);
+    // Telefon klavyesinin "akıllı noktalama"sı düz tırnağı kıvrık yapar: hepsi ifade tırnağıdır.
+    var ham = String(sorgu == null ? "" : sorgu).replace(/[“”„‟«»]/g, '"');
     var terimler = [], m;
     var re = /"([^"]*)"|(\S+)/g;
     while ((m = re.exec(ham)) !== null) {
