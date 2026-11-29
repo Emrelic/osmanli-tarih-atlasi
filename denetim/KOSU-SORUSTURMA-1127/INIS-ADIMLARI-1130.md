@@ -2,7 +2,7 @@
 
 Hazırlayan: HAVVA "Koşu kodu analizi". Dayanak: `KOSU-YAYIN.md` "TAM İNİŞ SIRASI" (taban ↔ `origin/main`
 arasında bu belge ve iniş araçları değişmedi; değişen yalnız `arac/denetle.py` +56/−14 ve
-`arac/denetle_yayin.py` +12/−1 — 30.11 00:35 ölçümü, `origin/main` = f3cddadc5, taban be618bf23'ten 1.054
+`arac/denetle_yayin.py` +12/−1 — 30.11 00:30 ölçümü, `origin/main` = f3cddadc5, taban be618bf23'ten 1.054
 commit ileride). Emre 29.11: "Koşu bitince iniş ve yayın yap" (onay beklenmez). HAVVA `push_kapisi`
 koşturmaz, `main`e itmez: iniş dalı origin'e itilir, KASA'ya ve koordinatöre bildirilir.
 
@@ -16,7 +16,7 @@ koşturmaz, `main`e itmez: iniş dalı origin'e itilir, KASA'ya ve koordinatöre
 
 ## 1. Koşu ağacından alınacak HAM çıktılar (yalnız bunlar kopyalanır)
 
-| Dosya | Boyut (30.11 00:35) | Not |
+| Dosya | Boyut (30.11 00:30) | Not |
 |---|---|---|
 | `data/devletler_harita.js` | 411.316.293 | 28.11 21:22 |
 | `data/donemler.js` | 48.316.720 | 28.11 22:45 |
