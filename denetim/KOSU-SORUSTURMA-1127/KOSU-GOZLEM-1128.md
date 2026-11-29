@@ -714,6 +714,20 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
       1923 sonrası kesitler seyrekse daha erken; kalan dilimlerin tarih aralığı ÖLÇÜLMEDİ (`kesit.pkl` 167 MB,
       koşu sürerken yüklenmedi). Önceki "Pazartesi 05:00–09:00" tahmini düştü. Son geçişin (tek süreç, `dolgu.js`
       yazımı) süresi ölçülmedi.
+  - **29.11 22:57 — 8 İŞÇİYE GEÇİŞ (Emre, 29.11 ~22:55: "havva bilgisayarında yarın sabah 09:00'a kadar maksimum
+    işlemci ve ram kullanımı yapabiliriz. 24 gb belleğin bilgisayar çalışması için gerekli olan kısmı haricindeki
+    tüm belleği bu işe ayıralım"):** geçişten önce [ÖLÇÜLDÜ] 6 işçi 8 mantıksal çekirdeğin 6'sını dolduruyordu,
+    işçi özel 2,9–3,3 GB (çalışma kümesi 1,2–1,6 GB; 3,5 GB'ı "Memory Compression"da sıkışık), boş RAM 3,9 GB ⇒
+    bağlayan kaynak işlemciydi, bellek değil. Yapılan: bekçi (9636/19512) ve döngü (17488/15724 ağacı, 11 süreç)
+    `taskkill /T` ile durduruldu (22:57:31, kalan koşu süreci 0, boş RAM 14,0 GB); döngü `dongu5.log` altında
+    **`DOLGU_ISCI=8`, `--esik-gb 2.5`** ile yeniden başladı (22:57:38; arka plan görevi b3fo3n255, kök python
+    PID 16440, nöbetçi 15852, iş dizini `1129-225739-23412`); bekçi yeni köke bağlandı (22:58:00, görev
+    bbrdvqtw1; geçiş 30.11 08:40, mesai komutu değişmedi: 2 işçi, `dongu4-mesai.log`). Kayıp ≈ 1 dk + yarıda
+    kalan devlet hesapları. 22:58'de 8/8 işçi canlı, hazır dilimleri geçiyor (136 tamam), işçi başına özel
+    1,45 GB. Önbellek tavanları değişmedi (600: tavan 1200 hız kazandırmadığı ölçülmüştü). **Beklenti [TAHMİN]:**
+    4 fiziksel çekirdekte 6 → 8 iş parçacığı ≈ +%10–15 iş; bellek 8 işçiyle saatte ≈ +3 GB büyür ⇒ döngü
+    ~3 saatte bir kendiliğinden durdur-sürdür yapar. Tam yeniden başlatma komutu: yukarıdaki 17:31 notundaki
+    komut, `dongu5.log` · `--esik-gb 2.5` · `DOLGU_ISCI=8` ile.
   - ⚠️ Mesai (Pazartesi): nöbetçi yalnız eşgüdümcüyü görür; askı/IDLE işçilere uygulanmaz. Döngü (`dongu_kos.py`)
     mesaide 6 işçiyle yeniden başlatır ⇒ 08:43 nöbetinde döngü durdurulup mesai ayarıyla yeniden kurulacak.
     Ⓑ Pazartesi 09:00'da hâlâ koşuyorsa 08:43 nöbetinde işçi sayısı düşürülüp her işçiye tavan konmalı.
