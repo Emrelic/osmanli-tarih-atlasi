@@ -1193,6 +1193,7 @@ function rotusCizimKur() {
 }
 
 var devletImza = null;
+var devletSonVeri = null;       // devletGuncelle'nin "devlet" kaynağına son yazdığı veri
 var devletEtiketleri = [];      // aktif DOM işaretleri
 var etiketAdaylari = [];        // {ad, c, alan} — dönem başına bir kez kurulur
 
@@ -1354,8 +1355,10 @@ function devletGuncelle(t) {
   imza += "|r:" + rotusImza(t);           // P84-ROTUS — rötuş kümesi değişince yeniden çiz
   if (imza === devletImza) return;
   devletImza = imza;
-  harita.getSource("devlet").setData(rotusUygula({ type: "FeatureCollection", features: cakismaGider(fs) }, t,
-    function (f) { return f.properties && f.properties.id; }, "devlet"));
+  // Kaynağa yazılan SON hâl (tâbi tonu + çakışma giderme + rötuş): d_katman yaslaması bunu taban alır.
+  devletSonVeri = rotusUygula({ type: "FeatureCollection", features: cakismaGider(fs) }, t,
+    function (f) { return f.properties && f.properties.id; }, "devlet");
+  harita.getSource("devlet").setData(devletSonVeri);
   try { rotusKonturGuncelle(t); } catch (e) { /* kaynak henüz yok */ }
   // Büyük gövde önce yerleşsin: çakışmada küçük olan elenir
   et.sort(function (a, b) { return b.alan - a.alan; });
