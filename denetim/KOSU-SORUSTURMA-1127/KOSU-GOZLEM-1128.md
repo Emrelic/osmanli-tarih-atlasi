@@ -735,7 +735,8 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
     teyidi vermedi; oturumun açıldığı DOĞRULANMADI (cevap gelmezse sonraki nöbette Emre'ye bildirilecek).
     → EMRELİC cevabı (23:1x, ölçülmedi): oturum AÇILMADI; EMRELİC Emre'nin önüne başlatma kartı koydu (kısa ad
     `kronoloji-sira`, task_b024b10e); Emre'nin karta tıklaması ya da EMRELİC oturumuna "başlat" demesi gerekiyor.
-    Emre'ye bildirildi.
+    Emre'ye bildirildi. → **KAPANDI (29.11 gece, EMRELİC'in mesajı; kendim ölçmedim):** Emre onayladı, oturum
+    açıldı: "Kronoloji mantıksal sıralaması (EMRELİC)"; önce ölçüm ve şema, veriye yazmadan önce Emre teyidi.
     ② yeni motor prototipi iniş sonrası **Kafkasya**'da (petek birimli, artımlı; eski haritayla yan yana).
   - **29.11 23:16–23:19 — KAYNAK TEMİZLİĞİ + EŞİK 1,2 GB (Emre: "bilgisayarın temel çalışması, koşu ve koşuyu
     izleyen Claude oturumu haricinde hiçbir işlemci ve ram harcayan yapı olmasın… gereksiz … tüm yapıları kapat"):**
@@ -775,6 +776,24 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
     HAVVA DA AÇILMIŞ İSE YANLIŞ AÇILMIŞ DURUMDADIR BEN ONU MACBOOK AIR MAKİNASINDA AÇMAK İSTEMİŞTİM" ⇒ arşivleme
     denendi, uygulama REDDETTİ ("pinned or in use"); süreci yok, kaynak tüketmiyor; Emre'ye bildirildi.
     Koşu 23:30: 8/8 işçi, 187/215, TUR 1 sürüyor (yeniden başlatma yok), kullanılabilir 2,2 GB (eşik 1,2).
+  - **30.11 00:27 nöbeti [ÖLÇÜLDÜ, HAVVA]:** canlı, `dongu6.log` TUR 1 (23:19'dan beri, yeniden başlatma yok),
+    8/8 işçi, işlemci 732/800, hata dosyaları boş, bekçi canlı (PID 19980). **Dilim 195/215** (alınan 203).
+    **Hız ≈ 7 dilim/sa** (23:19'da 187 → 00:25'te 195). Sebep çağ: dilim 188–195 süreleri 1.746 · 2.790 ·
+    1.509 · 3.225 · 3.744 · 3.729 · 1.951 · 2.404 sn; dilim başına hesap 62–320 (182–186'da 624–787); dilim 194
+    = 1924-10 → 1934-10, 195 = → 1938-10 (kesitler seyrekleşti). sn/hesap 8,8–28 (az hesaplı dilimde sabit
+    yük payı büyüyor). Aynı devlet, 8 işçili tur: ingiltere 86,5 sn (n=37), sovyet-rusya 68,0 (n=117),
+    fransa-cumhuriyet 39,7 (n=56). Bellek: işçi özel toplam 20,5 GB, çalışma kümesi 6,5 GB, kullanılabilir
+    4,55 GB (eşik 1,2), sayfa girişi 0/sn, sayfa dosyası 256 MB. Duvar: en büyük yine arjantin 161,2 km².
+    - **Bitiş tahmini yenilendi [TAHMİN]:** kalan 20 dilim (1938 sonrası; yoğunluğu ölçülmedi) ⇒ ısıtma bitişi
+      02:30–04:30; tek süreçli son geçişin süresi hiç ölçülmedi (20–90 dk varsayımı) ⇒ Ⓑ bitişi 03:30–06:00,
+      yani 08:40 mesai geçişinden önce. 22:43'teki "Pazartesi öğleden sonra–akşam" tahmini 1914–1918 hızına
+      dayanıyordu, düştü.
+    - Koordinatör ("MACBOOK AIR 29 KASIM") Emre'nin sözlerini aktardı (30.11 00:25: "SABAHA KADAR ÇALIŞ, YARIM
+      İŞLERİ BİTİR" · "20 DAKİKADA BİR … HATIRLATICI" · "KOŞU İNİŞ YAYIN BİTİNCE HAVVA BİLGİSAYARININ DA
+      KAPANMASINI SAĞLA"; bu sözleri Emre'den doğrudan duymadım). Yapılan: durum cevabı gönderildi; bitişi
+      kaçırmamak için 20 dk'lık hafif denetim kuruldu (cron 588cf24e, yalnız 30.11 00–08; iniş "koşu biter
+      bitmez" kuralının gereği). HAVVA kapatma: YAPILMAYACAK; iniş+yayın sonrası koordinatöre "kapanmaya hazır"
+      raporu, kapatma için Emre'nin kendi teyidi.
   - ⚠️ Mesai (Pazartesi): nöbetçi yalnız eşgüdümcüyü görür; askı/IDLE işçilere uygulanmaz. Döngü (`dongu_kos.py`)
     mesaide 6 işçiyle yeniden başlatır ⇒ 08:43 nöbetinde döngü durdurulup mesai ayarıyla yeniden kurulacak.
     Ⓑ Pazartesi 09:00'da hâlâ koşuyorsa 08:43 nöbetinde işçi sayısı düşürülüp her işçiye tavan konmalı.
