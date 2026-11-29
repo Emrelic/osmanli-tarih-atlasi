@@ -643,6 +643,22 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
     - **Yavaş:** en uzun tek hesap kanada 83,1 sn, ingiltere 81,4.
     - **Kalan [TAHMİN]:** 42 dilim ÷ 4,5 ≈ 9–10 sa ⇒ bitiş Pazartesi 04:00–05:00; 1914–1923 yoğun olduğundan
       mesaiye taşma olasılığı sürüyor (bekçi 08:40'ta hazır).
+  - **29.11 20:43 nöbeti** [ÖLÇÜLDÜ, HAVVA, `olcum\nobet.log` + iş dizini `1129-172412-1380`]: Ⓑ **dilim 181/215**
+    (hesap 1913'te; işçiler 182–187'de, sovyet-rusya göründü ⇒ 1917 sonrası başladı), 6/6 işçi canlı, her biri
+    10 sn'de 9,9–10,0 sn işlemci, `.err` 0 bayt, uyarı yok. İki saatte 173 → 181 = **4,0 dilim/sa**. Döngü hâlâ
+    TUR 2 (3 sa 19 dk), yeni durdurma yok; mesai bekçisi canlı (PID 19512).
+    - **Hız tur yaşlandıkça düşüyor:** 169–173 4,60–6,74 → 174–177 7,26–9,38 → 178–181 8,42–11,16 sn/hesap. Çağın
+      payı ile şişmiş sürecin payı ayrıştırılamıyor; 17:24 yeniden başlatmasından sonraki düşüş ikincisini
+      düşündürüyor. Elle erken yenileme DÜŞÜNÜLDÜ, YAPILMADI: döngü kökünü öldürmeden turu yenilemenin yolu yok
+      (nöbetçiyi öldürürsem döngü "kendiliğinden bitti" sayıp çıkar, bekçi de kökü kaybeder); boş RAM 3,9 GB ile
+      eşiğe (3,0) yakın, döngü ≈ 1–2 saatte kendisi yapacak; kazanç ≈ 25 dk, üç elle adımın riskine değmez.
+      İniş sonrası `dongu_kos.py`ye "en çok N saat" yenilemesi eklenebilir.
+    - **Bellek:** işçi özel 2,73–3,27 GB (çalışma kümesi 1,2–1,8), boş RAM 3,9 GB, commit boşu 22,6 / 53,7 GB.
+    - **Kusur (p):** bu turda 15.998 DUVAR AŞILDI satırı; en büyük arjantin-cumhuriyeti `bosluk` 161,3, rusya
+      `bosluk` 105,1, sovyet-rusya `bosluk` 97,7 km². Sürdür; iniş sonrası.
+    - **Yavaş:** en uzun tek hesap rusya 89,2 sn, sovyet-rusya 85,6.
+    - **Kalan [TAHMİN]:** 34 dilim ÷ 4,0 ≈ 8,5 sa ⇒ bitiş Pazartesi ≈ 05:15; 1914–1923 yoğunluğu ile 07:00–09:00'a
+      kayabilir.
   - ⚠️ Mesai (Pazartesi): nöbetçi yalnız eşgüdümcüyü görür; askı/IDLE işçilere uygulanmaz. Döngü (`dongu_kos.py`)
     mesaide 6 işçiyle yeniden başlatır ⇒ 08:43 nöbetinde döngü durdurulup mesai ayarıyla yeniden kurulacak.
     Ⓑ Pazartesi 09:00'da hâlâ koşuyorsa 08:43 nöbetinde işçi sayısı düşürülüp her işçiye tavan konmalı.
