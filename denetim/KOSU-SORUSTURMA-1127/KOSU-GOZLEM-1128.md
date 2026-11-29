@@ -600,6 +600,33 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
     - **Kusur (p):** bu turda 4.331 DUVAR AŞILDI satırı; en büyük rusya `bosluk` 110,8 km² (107,3'ten). Sürdür.
     - **Kalan [TAHMİN]:** 51 dilim ÷ 4 dilim/sa ≈ 13 sa ⇒ bitiş Pazartesi ≈ 05:30; çağ daha da pahalılaşırsa
       mesaiye taşar.
+  - **29.11 17:24 döngünün ilk OTOMATİK durdur-sürdürü** [ÖLÇÜLDÜ, `olcum\dongu3.log`]: "TUR 1: kullanılabilir
+    2.70 GB < 3.0 ⇒ ağaç durduruldu (9 süreç) · 4.56 sa sürdü · durdurma sonrası 12.7 GB", aynı saniyede "TUR 2
+    BAŞLADI: nöbetçi PID 19864". Yeni iş dizini `1129-172412-1380`, eşgüdümcü 1380, 6/6 işçi; hazır **167 dilim**
+    geçildi, `.err` 0 bayt. `dongu_kos.py`nin yeniden başlatma yolu ilk kez gerçek koşuda sınandı: çalıştı.
+    Tavan 600'lü tur 4,56 sa dayandı (tavan 1200'lü turlar 1,5–2 sa).
+  - **29.11 17:31 MESAİ GEÇİŞ BEKÇİSİ kuruldu** (soru HAVVA sorumlu oturumundan geldi: 08:43 mesai ayarı yalnız
+    bu oturumun uyanmasına bağlıydı). `mesai_gecis.py` (bu klasörde; arka plan görevi b37h8adx2; günlük
+    `olcum\mesai_gecis.log`): **30.11 08:40**'ta döngü kökünün (python PID 15724, imza `dongu_kos.py`) ağacında
+    2'den çok ağır süreç (özel > 500 MB) varsa ağacı durdurur, aynı komutu `DOLGU_ISCI=2` ve
+    `dongu4-mesai.log` ile başlatır; 18:57'ye kadar 30 sn'de bir izlediği ağacın bütün süreçlerini IDLE işlemci +
+    en düşük G/Ç önceliğine çeker; ≤ 2 ağır süreç varsa (tek süreçli son geçiş) yalnız önceliği düşürür; koşu
+    önce bittiyse hiçbir şey yapmaz; 18:57'de öncelikleri Normal'e alıp çıkar (6 işçiye dönüş 18:43/20:43
+    nöbetinde elle). **Sınama [ÖLÇÜLDÜ, sahte ağaçla iki yön]:** 3 ağır > 2 ⇒ eski ağaç (4 süreç) durdu, mesai
+    komutu başladı, yeni ağaç IDLE (64), bitişte Normal (32); 2 ağır ≤ 2 ⇒ ağaca dokunulmadı, 3 süreç IDLE,
+    bitişte Normal. Gerçek koşuda henüz tetiklenmedi. Ek güvence: tek seferlik cron 6149d2bf (30.11 08:47)
+    geçişi denetler; HAVVA oturumundan 08:50'de salt okuma bakış istendi.
+    - Oturum/uygulama kapanırsa: cron'lar ölür; döngü, işçiler ve bekçi aynı claude.exe (7056) ağacındadır,
+      birlikte ölür ya da birlikte yaşarlar (hangisi, ölçülmedi). Ölürlerse ısıtma durumu diskte kalır.
+    - **Yeniden başlatma komutu (mesai dışı, 6 işçi; mesaide `DOLGU_ISCI=2`):** `py <bu klasör>\dongu_kos.py
+      --cwd C:/atlas-olcum-1128/olcum --log C:/atlas-olcum-1128/olcum/dongu5.log --esik-gb 3.0 --en-az-dk 20 --
+      py C:/atlas-olcum-1128/olcum/olcum_kos.py --kok C:\atlas-olcum-1128 --olcer
+      C:\atlas-olcum-1128\olcum\bellek_olc2.py --onbellek C:\atlas-onbellek --basla simdi --son 2026-12-02T08:00
+      --dolgu-son 2026-12-02T08:00 --yalniz-dolgu --ortam
+      DOLGU_MIRAS_MODUL=da2eb1500380ddd9776062a70fea4dc95e1347f73ed9d6d98b137517a3cb27c6 --ortam
+      DOLGU_MIRAS_TALEP_KAYNAK=cb995dd67fc56079fdb99115ac0acd390e93feff0534fa12761fcf904a7c07d6 --ortam
+      DOLGU_ISCI=6 --ortam DOLGU_BLOK=20 --ortam DOLGU_DEVLET_ONB=1000 --ortam DOLGU_BOLGE_ONB=600 --ortam
+      DOLGU_TALEP_ONB=600`
   - ⚠️ Mesai (Pazartesi): nöbetçi yalnız eşgüdümcüyü görür; askı/IDLE işçilere uygulanmaz. Döngü (`dongu_kos.py`)
     mesaide 6 işçiyle yeniden başlatır ⇒ 08:43 nöbetinde döngü durdurulup mesai ayarıyla yeniden kurulacak.
     Ⓑ Pazartesi 09:00'da hâlâ koşuyorsa 08:43 nöbetinde işçi sayısı düşürülüp her işçiye tavan konmalı.
