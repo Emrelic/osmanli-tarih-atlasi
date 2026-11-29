@@ -507,6 +507,15 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
       Ara güvence: boş RAM 4 GB altına inerse haber veren arka plan bekçisi kuruldu (model çalışmaz, yalnız bekler).
       Yedek: `olcum\dolgu_6isci-1129-1045.out`, `olcum\nobet_6isci-1129-1045.log`; günlük `olcum\kos5.out/.err`.
     - **Kalan süre [TAHMİN]:** 77 dilim; 4,5 dilim/sa ile ≈ 17 sa (Pazartesi ≈ 04:00).
+  - **Emre, 29.11 ~10:50 (tasarım talimatı, mesaj yarım geldi):** "haritanın en doğru en etkili en verimli ve en
+    hızlı çizimini sağlayabilmek için gereken ne var ise yapacaz. 1 mümkünse tüm dünyayı karalara göre parçalara
+    bölelim. avrupa" (liste "avrupa"da kesildi; devamı bekleniyor). İlk ölçüm [ÖLÇÜLDÜ, `motor_kara.geojson`,
+    koşu ağacı, salt okuma]: 8.372 bağlı kara parçası, toplam 103,2 milyon km²; en büyük üçü Afrika-Avrasya
+    54,0 milyon (%52,3) · Amerika 27,3 milyon (%26,5) · Avustralya 6,8 milyon (%6,6); 100.000 km²'den büyük 42,
+    10.000'den büyük 128 parça. ⇒ Deniz, kıtalar arası sömürge imparatorluklarını (ispanya, ingiltere, danimarka,
+    fransa: bugünkü `[yavas]` listesinin başı) kendiliğinden böler; Avrupa ise Afrika-Avrasya parçasının içindedir,
+    ayrılması için dikiş hattı gerekir (rusya, OSMANLI hattı aşar). D2 (önbellek birimini devletten parçaya indir)
+    ile aynı yönde; iniş sonrası işi.
   - ⚠️ Mesai (Pazartesi): nöbetçi yalnız eşgüdümcüyü (PID 5356) görür; askı/IDLE işçilere uygulanmaz.
     Ⓑ Pazartesi 09:00'da hâlâ koşuyorsa 08:43 nöbetinde işçi sayısı düşürülüp her işçiye tavan konmalı.
 - **Pazartesi 30.11 09:00 için:** nöbetçi yine askıya alabilir (boş RAM < 2,5 GB); 08:43 nöbetinde, mesai başlamadan `mesai_kisik.py` başlatılırsa askıya hiç gerek kalmaz.
