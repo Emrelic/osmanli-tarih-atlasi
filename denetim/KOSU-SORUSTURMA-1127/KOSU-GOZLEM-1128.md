@@ -692,6 +692,28 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
       açılışta tek parça inmesi siteyi ağırlaştırır; ikisinde de dolgu için zaman dilimli parça gerekir (kod
       yok) ⇒ o durumda dolgu yayını ayrı iş olur, A haritası dolgusuz iner, karar Emre'ye sorulur.
     - Kusur/iyileştirme durum tablosu ayrı dosyaya derlendi: `KUSUR-TABLOSU-1129.md` (53 satır).
+  - **29.11 22:43 nöbeti [ÖLÇÜLDÜ, HAVVA]:** canlı, TUR 2 (17:24'ten beri, 5,3 sa), 6/6 işçi %98–100, Normal öncelik;
+    hata dosyaları boş; bekçi (PID 19512) ve döngü kökü (15724) canlı. **Dilim 186/215** (22:43'te 185, nöbet sürerken 186 tamamlandı;
+    alınan 191; hesap 1918-10'da). **Hız yarıya düştü: 20:43 → 22:43 arası 4 dilim (2 dilim/sa; önceki 4,0–4,5).**
+    Dilim süreleri 182–186: 6.918 · 7.096 · 7.912 · 8.867 · 7.970 sn (174–181: 4.199–6.265 sn); dilim başına hesap
+    624–787 (179–181: 437–513); sn/hesap 9,9–14,2. En yavaş: sovyet-rusya 134,8 sn; ingiltere 81–84, rusya 81.
+    - **Sebep ayrıştırması (aynı devlet, aynı işçi, isci_1):** ingiltere TUR 1'in son 6 hesabı 34–73 sn, TUR 2'nin
+      ilk 6'sı 35–71 sn (yeniden başlatma aynı devleti HIZLANDIRMADI), ortası 66–76, sonu 81–84; rusya 72 → 81.
+      ⇒ yavaşlamanın büyük kısmı **çağ** (1914–1918: dilim başına daha çok hesap, daha çok komşu/parça), süreç
+      yaşlanmasının payı en çok ~%15–20 [aynı devletin tur içi artışı; çağ payından tam ayrılamaz]. 18:43'te
+      yazdığım "yeniden başlatma sn/hesabı 7,0–15,5 → 4,6–6,7'ye indirdi" okuması bu ölçümle zayıfladı: o düşüş
+      büyük ölçüde dilim karışımıydı. **Karar: elle yenileme yok** (kazanç küçük, döngü kökü + bekçi yeniden
+      kurulur); `dongu_kos.py`ye "en çok N saat" eklemek de bu ölçümle önceliğini yitirdi.
+    - Bellek: işçi özel 2,87–3,29 GB (toplam 18,1), çalışma kümesi 1,20–1,60 GB (toplam 8,2); boş RAM 4,25 GB,
+      boş sanal 21,5 GB. Çalışma kümeleri kırpık kaldığı için "kullanılabilir" 3,0 GB eşiğinin üstünde duruyor ⇒
+      otomatik durdur-sürdür tetiklenmedi. İşçiler %98–100 işlemcide: sayfa hatasına boğulma belirtisi yok.
+    - Duvar: bu turda 25.982 `[DUVAR AŞILDI]` satırı; en büyük yine arjantin-cumhuriyeti `bosluk` 161,3 km²;
+      sovyet-rusya `bosluk` 98,1; rusya 105,1. Yeni en büyük yok.
+    - **Bitiş tahmini kaydı [TAHMİN]:** kalan 29 dilim. 2–2,6 dilim/sa sürerse 08:40'a kadar ≈ 20–25 dilim biter
+      (≈ 206–211/215); kalan 4–9 dilim mesaide 2 işçi + IDLE ile sürer ⇒ ısıtma bitişi Pazartesi öğleden sonra–akşam.
+      1923 sonrası kesitler seyrekse daha erken; kalan dilimlerin tarih aralığı ÖLÇÜLMEDİ (`kesit.pkl` 167 MB,
+      koşu sürerken yüklenmedi). Önceki "Pazartesi 05:00–09:00" tahmini düştü. Son geçişin (tek süreç, `dolgu.js`
+      yazımı) süresi ölçülmedi.
   - ⚠️ Mesai (Pazartesi): nöbetçi yalnız eşgüdümcüyü görür; askı/IDLE işçilere uygulanmaz. Döngü (`dongu_kos.py`)
     mesaide 6 işçiyle yeniden başlatır ⇒ 08:43 nöbetinde döngü durdurulup mesai ayarıyla yeniden kurulacak.
     Ⓑ Pazartesi 09:00'da hâlâ koşuyorsa 08:43 nöbetinde işçi sayısı düşürülüp her işçiye tavan konmalı.
