@@ -144,7 +144,20 @@
   }
 
   // ③ BETA düğmesi + Hakkında penceresi (DOM kurulunca)
+  // Ülke diliyle (kaydedilmeyen otomatik seçim) ya da ?dil=auto ile açılışta bu dosya dili bilemez:
+  // js/ceviri.js sonradan yüklenir. DOM kurulunca onun seçtiği dil esas alınır.
+  function dilEsitle() {
+    var cd = window.Ceviri && window.Ceviri.dil;
+    if (!cd || cd === dil) return;
+    dil = cd; T = M[dil] || M.tr;
+    window.MARKA = { ad: AD, dil: M[dil] ? dil : "tr", metin: T, tum: M };
+    baslik = AD + " — " + T.alt;
+    window.MARKA_BASLIK = baslik;
+    try { document.title = baslik; } catch (e) { /* başlık yazılamadı */ }
+  }
+
   function kur() {
+    dilEsitle();
     metaYaz();
     var atla = document.getElementById("atla-baglanti");
     if (atla) atla.textContent = T.atla;
