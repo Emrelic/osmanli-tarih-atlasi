@@ -416,7 +416,31 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
     `motor_onbellek` · `gun` · `dolgu`) taban ile `main` arasında AYNI. Çıktı bayat doğacak (kural: yine de
     yayınlanır); rebase çatışması beklenir (`altlik.js`, `paket_kunye.json`, `index.html`: zincirdeki çözüm).
     Ölçülmedi: `dolgu.js`in iniş zincirindeki yeri (hangi `yay` hedefi / paket), koşu numarası (Koşu 41?).
-  - ⚠️ Mesai (Pazartesi): nöbetçi yalnız eşgüdümcüyü (PID 1756) görür; askı/IDLE işçilere uygulanmaz.
+  - **29.11 04:43 nöbeti** [ÖLÇÜLDÜ]: dilim 112/215 tamam, 116 alınmış (kesit ≈2.240/4.290; hesap 1676'ya geldi).
+    Dört işçi canlı, her biri 20.825–20.829 sn işlemci (5 sa 49 dk'da %99,4). Yavaşlama sürüyor: 02:39 → 04:39
+    arasında 9 dilim (4,5 dilim/sa); dilim süresi 17. yüzyıl ortasında 1.477–3.599 sn (dilim başına 499–835
+    hesap). Toplam 86.632 işçi-saniyesi, 46.218 devlet hesabı; son iki saatte 6.946 hesap 29.856 sn =
+    **4,3 sn/hesap** (0,91 → 2,85 → 4,3), toplam verim 0,96 hesap/sn. `[yavas]` 695 satır: OSMANLI 228,
+    danimarka 134, rusya 124, ispanya 76, ingiltere 52, isvec 34, fransa 34, inuit 13. `DUVAR AŞILDI` 0;
+    bütün `.err` 0 bayt. Bellek: işçi başına çalışma kümesi 1,96–2,01 GB (≈ +0,1 GB/sa), özel 2,64–2,68 GB;
+    boş RAM 8,9 GB, boş commit 31,4 GB.
+  - **04:44 İŞÇİ SAYISI 4 → 6** (karar bende; koşu kesilmedi, sürdürüldü). Gerekçe: 4 fiziksel çekirdek dolu
+    ama 8 mantıksal çekirdeğin 4'ü boş (yük %37–54); dilim süresi 45–60 dk'ya çıktı, bu hızla kalan 103 dilim
+    ≈ 26 sa ve Pazartesi mesaisine taşıyor. Profil süreci beşinci süreç olarak koşarken OSMANLI hesabı 31–37 sn
+    sürdü, işçilerde 25 sn: paylaşılan çekirdekte süreç başına hız ≈ %70–80 ⇒ mantıksal çekirdeklerin toplam
+    verime katkısı beklenir [TAHMİN, doğrudan ölçülmedi]. 8 işçi belleğe sığmaz (8 × 2 GB + büyüme).
+    Uygulama [ÖLÇÜLDÜ]: 04:43:5x kendi nöbetçi ağacım durduruldu (PID 13660 → 1756 → 4 işçi; `taskkill /T`),
+    04:44:19 aynı komut `DOLGU_ISCI=6` ile başlatıldı: nöbetçi PID **15184**, eşgüdümcü PID **15600**, işçiler
+    **22324, 23348, 9384, 3256, 7772, 21612**, iş dizini `_dolgu_anlik\_isit\1129-044420-15600\`. İşçiler hazır
+    112 dilimi (2.240 kesit) **30 saniyede** geçti (dilim başına 2–3 sn, devlet hesap 0, hazır kesit 20) ve
+    04:44:50'de 113–118. dilimlere başladı: durdur-sürdür bedeli ≈ 1 dk; yarım kalan dilimlerin devlet
+    kayıtları önbellekte. 10 sn'lik örnek: altı işçi 9,6–10,0 sn işlemci (makine yükü %68); işçi başına
+    çalışma kümesi 1,35–1,38 GB; boş RAM 8,0 GB. Eski günlükler: `olcum\dolgu_4isci-1129-0445.out`,
+    `olcum\nobet_4isci-1129-0445.log`; eski iş dizini `_isit\1128-225353-1756\` yerinde.
+    Kazanç sonraki nöbette ölçülecek: yeni iş dizinindeki "devlet hesap" toplamı / geçen süre, 0,96 hesap/sn
+    ile kıyaslanır; %10'dan az kazanç çıkarsa 4 işçiye dönülür. Yan bulgu: 2.240 hazır kesit 30 sn'de
+    okunduğuna göre tek süreçli son geçiş dakikalar sürer.
+  - ⚠️ Mesai (Pazartesi): nöbetçi yalnız eşgüdümcüyü (PID 15600) görür; askı/IDLE işçilere uygulanmaz.
     Ⓑ Pazartesi 09:00'da hâlâ koşuyorsa 08:43 nöbetinde işçi sayısı düşürülüp her işçiye tavan konmalı.
 - **Pazartesi 30.11 09:00 için:** nöbetçi yine askıya alabilir (boş RAM < 2,5 GB); 08:43 nöbetinde, mesai başlamadan `mesai_kisik.py` başlatılırsa askıya hiç gerek kalmaz.
 
