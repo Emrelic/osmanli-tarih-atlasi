@@ -794,6 +794,8 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
       kaçırmamak için 20 dk'lık hafif denetim kuruldu (cron 588cf24e, yalnız 30.11 00–08; iniş "koşu biter
       bitmez" kuralının gereği). HAVVA kapatma: YAPILMAYACAK; iniş+yayın sonrası koordinatöre "kapanmaya hazır"
       raporu, kapatma için Emre'nin kendi teyidi.
+  - **30.11 00:43 nöbeti:** değişiklik yok; canlı, 8/8 işçi, TUR 1, **196/215** (alınan 204; dilim 196 = 1938-10 →
+    1939-10, 2.743 sn, 261 hesap), boş RAM 4,4 GB, hata dosyaları boş, `dolgu.js` henüz yok.
   - ⚠️ Mesai (Pazartesi): nöbetçi yalnız eşgüdümcüyü görür; askı/IDLE işçilere uygulanmaz. Döngü (`dongu_kos.py`)
     mesaide 6 işçiyle yeniden başlatır ⇒ 08:43 nöbetinde döngü durdurulup mesai ayarıyla yeniden kurulacak.
     Ⓑ Pazartesi 09:00'da hâlâ koşuyorsa 08:43 nöbetinde işçi sayısı düşürülüp her işçiye tavan konmalı.
