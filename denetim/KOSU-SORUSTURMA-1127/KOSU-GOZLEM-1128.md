@@ -796,6 +796,11 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
       raporu, kapatma için Emre'nin kendi teyidi.
   - **30.11 00:43 nöbeti:** değişiklik yok; canlı, 8/8 işçi, TUR 1, **196/215** (alınan 204; dilim 196 = 1938-10 →
     1939-10, 2.743 sn, 261 hesap), boş RAM 4,4 GB, hata dosyaları boş, `dolgu.js` henüz yok.
+  - **30.11 02:43 nöbeti [ÖLÇÜLDÜ]:** canlı, TUR 1 (yeniden başlatma yok), **213/215 dilim**, 215'i de alınmış;
+    süren iki dilim 213 ve 214 (1983-11 sonrası; işçi 16784 ve 7976, ikisi de ilerliyor: son [yavas] satırları
+    02:41–02:42), altı işçi işi kalmadığı için çıktı (boş RAM 12,1 GB). Son kesit tarihi **2000-12-31** (dilim 215,
+    1.086 sn). Dilim süreleri 205–212: 2.382 · 3.640 · 3.215 · 2.513 · 1.560 · 1.127 · 872 · 728 sn. Hata dosyası
+    boş. `dolgu.js` henüz yok (ısıtma bitince tek süreçli son geçiş yazacak). 00:27–02:10 arası 16 dilim ≈ 9,3 dilim/sa.
   - ⚠️ Mesai (Pazartesi): nöbetçi yalnız eşgüdümcüyü görür; askı/IDLE işçilere uygulanmaz. Döngü (`dongu_kos.py`)
     mesaide 6 işçiyle yeniden başlatır ⇒ 08:43 nöbetinde döngü durdurulup mesai ayarıyla yeniden kurulacak.
     Ⓑ Pazartesi 09:00'da hâlâ koşuyorsa 08:43 nöbetinde işçi sayısı düşürülüp her işçiye tavan konmalı.
