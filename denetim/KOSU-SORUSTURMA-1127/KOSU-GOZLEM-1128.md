@@ -365,6 +365,46 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
     nöbetlerinde netleşir, taşarsa 08:43'te işçi sayısı düşürülür. Karar: müdahale yok. Hızlandırmanın gerçek
     yolu çekişme döngüsü; onu değiştirmek devlet kayıtlarının tuzunu değiştirir (Ⓑ sıfırdan + eşitlik kanıtı),
     kalan süreye göre bu koşuda değmez. Bu koşunun `[yavas]` satırları o düzeltmenin profilidir.
+  - **29.11 03:05–04:11 Ⓑ YAVAŞLIK TESPİTİ** (Emre: "sıkıntıları hataları tespit et, sonra giderelim").
+    Yöntem: koşuya dokunmadan beşinci bir süreçte kesit 2041 (1617-02-27, 311 gövde) önbelleğe yazmadan
+    yeniden hesaplandı (`profil_b.py`, `profil_dev.py`; günlükler `PROFIL-B-2041-1129.log`,
+    `PROFIL-DEV-2041-1129.log`). Ölçüm boş bir mantıksal çekirdekte, işçilerle yan yana alındı: mutlak
+    süreler işçilerinkinden uzun olabilir, oranlar geçerlidir. Hepsi [ÖLÇÜLDÜ].
+    - **Zaman nereye gidiyor:** soğuk kesitte 307 devlet hesabı 368,5 sn; çekişme 256,1 sn (%70), cins
+      26,2 sn, kalan 86,2 sn. GEOS çağrısına göre: kesişim 176,5 sn (2.866 çağrı), birleşim 103,9 sn
+      (2.149), fark 67,4 sn (1.229); üçü toplam sürenin %91'i. Kesit başı sabit yük 0,17 sn (ihmal).
+    - **Yoğunlaşma:** 4 devlet (OSMANLI 37,0 · danimarka 24,4 · ispanya 22,9 · rusya 22,3 sn) sürenin %29'u;
+      12 devlet %54'ü; 59 devlet %86'sı. Kalan 248 devlet toplam 52 sn.
+    - **Kusur 1 — dev devlet her kesitte baştan hesaplanıyor.** Ardışık 7 kesitte (2042–2048) kesit başına
+      5–67 hesap (ortalama 26), 0,4–239 sn (ortalama 104 sn). Ağır kesitlerin hepsinde aynı devler yeniden
+      hesaplandı (OSMANLI 31–32 sn, danimarka 24–25, rusya 22–24, ispanya 23, isvec 20). Sebep: önbellek birimi
+      BÜTÜN devlet; anahtarında 1 sıçrama komşuların hepsi var (OSMANLI: 21 gövde + 23 talep komşusu).
+      Komşulardan biri değişince devletin 50 parçasının hepsi yeniden üretiliyor, değişiklik tek köşede olsa da.
+    - **Kusur 2 — boşa giden kesişimler.** Talep komşularının yarısından çoğu çekişme üretmiyor ama tam
+      fiyatı ödeniyor: OSMANLI 23 komşunun 12'si boş/eşik altı (9,8 sn boşa, dolu olanlar 9,3 sn); ispanya
+      40'ın 30'u (10,7 sn boşa, dolu 4,1 sn); almanya 42'nin 34'ü (4,5 / 2,1 sn); lehistan 19'un 18'i (2,8 /
+      0,1 sn). Her `t ∩ ham_j` çağrısı, sonuç ne olursa olsun iki geometrinin BÜTÜNÜNÜ işliyor (OSMANLI'da
+      çağrı başına ≈0,8 sn; t 30.822 köşe).
+    - **Kusur 3 — küçük devlet dev komşusunun bedelini ödüyor.** kartli-kralligi: kendi talebi 707 köşe, hesap
+      3,9 sn; bunun 1,65 sn'si çekişen komşu taleplerinin (58.579 köşe) tümünün birleşimi, 1,24 sn'si o
+      birleşimin çıkarılması, 0,72 sn'si dev taleplerle 4 kesişim. Aynı kalıp: yupik 4,0 sn (1.612 köşe),
+      don-kazak 3,7 sn (1.239 köşe). Seçenek S1 (özel = t − ∪ort_j; ort_j zaten hesaplı ve küçük) aynı adımı
+      kartli'de 2,89 → 0,04 sn, don-kazak'ta 2,56 → 0,09 sn, rusya'da 7,25 → 2,05 sn yapıyor.
+    - **Sonuç eşitliği:** S1 ve S2 (çift cebiri: ham_i ∩ ham_j − yerel B) eski sonuçla alan olarak aynı
+      (simetrik fark 0,000000 km², 12 devlet), ama köşe dizisi bit bit aynı DEĞİL (yalnız yupik aynı). Yani
+      bu yeniden yazımlar `dolgu.js` eşitliğini kendiliğinden garanti etmez; dilim sınavı şart.
+    - **Çürüyen şüphe:** işçiler aynı devleti iki kez hesaplıyor olabilir diye bakıldı. Tek süreçli ardışık
+      hesapta kesit başına 26 hesap; işçilerde dilim 103 (kesit 2041–2060) 439 hesap = 22/kesit. Mükerrer
+      hesap görünmüyor; yavaşlık paylaşımdan değil, hesabın kendisinden.
+    - **Kalan süre güncellendi** [TAHMİN, güvenilmez]: 02:39 → 04:09 arasında 7 dilim (4,7 dilim/sa; profil
+      süreci bir mantıksal çekirdek kullandı, etkisi ölçülmedi). 04:09'da 110/215. Bu hızla kalan 105 dilim
+      ≈ 22 sa; sonraki yüzyıllar daha ağırsa 2 günü bulur ve Pazartesi mesaisine taşar.
+    - **Düzeltme sırası (öneri):** (D1) çekişme adımını parça ölçeğine indir: talepleri poligon parçalarına
+      ayırıp yalnız kutusu değen parçaları kesiştir, özel alanı ∪ort_j ile çıkar; kusur 2 ve 3'ü kapatır,
+      beklenen kazanç toplam sürede ≈2 kat [TAHMİN: çekişme %70'in çoğu]. (D2) önbellek birimini devletten
+      parçaya indir; kusur 1'i kapatır, artımlı kesitte asıl kazanç buradadır, daha büyük iş. İkisi de devlet
+      kayıtlarının tuzunu değiştirir (kapanış kayıtları kalır) ⇒ Ⓑ baştan; kabul ölçütü dilim sınavında
+      `dolgu.js` bayt eşitliği, tutmazsa farkın büyüklüğü beyan edilir.
   - ⚠️ Mesai (Pazartesi): nöbetçi yalnız eşgüdümcüyü (PID 1756) görür; askı/IDLE işçilere uygulanmaz.
     Ⓑ Pazartesi 09:00'da hâlâ koşuyorsa 08:43 nöbetinde işçi sayısı düşürülüp her işçiye tavan konmalı.
 - **Pazartesi 30.11 09:00 için:** nöbetçi yine askıya alabilir (boş RAM < 2,5 GB); 08:43 nöbetinde, mesai başlamadan `mesai_kisik.py` başlatılırsa askıya hiç gerek kalmaz.
