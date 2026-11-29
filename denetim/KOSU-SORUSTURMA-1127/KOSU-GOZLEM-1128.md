@@ -627,6 +627,22 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
       DOLGU_MIRAS_TALEP_KAYNAK=cb995dd67fc56079fdb99115ac0acd390e93feff0534fa12761fcf904a7c07d6 --ortam
       DOLGU_ISCI=6 --ortam DOLGU_BLOK=20 --ortam DOLGU_DEVLET_ONB=1000 --ortam DOLGU_BOLGE_ONB=600 --ortam
       DOLGU_TALEP_ONB=600`
+  - **29.11 18:43 nöbeti** [ÖLÇÜLDÜ, HAVVA, `olcum\nobet.log` + iş dizini `1129-172412-1380`]: Ⓑ **dilim 173/215**
+    (hesap 1897'de), 6/6 işçi canlı, her biri 10 sn'de 9,9–10,0 sn işlemci, `.err` 0 bayt, uyarı yok. 16:41 → 18:40
+    arası 164 → 173 = **4,5 dilim/sa** (17:24 yeniden başlatması dahil). Döngü TUR 2'de, yeni durdurma yok;
+    mesai bekçisi canlı (python PID 19512).
+    - **Hız yeniden başlatmadan sonra arttı:** 169–173. dilimler 4,60–6,74 sn/hesap; aynı turun öncesinde
+      157–164 7,0–15,5 idi. Çağ daha pahalı olduğu hâlde süre düştü ⇒ önceki turun sonundaki yavaşlamanın bir
+      kısmı çağ değil, şişmiş süreçti (çalışma kümesi kırpılmış, sayfa dosyasından okuyan işçi) [TAHMİN; sayfa
+      hatası sayılmadı]. Sonuç: durdur-sürdür yalnız bellek için değil hız için de yararlı; eşiği beklemeden
+      2–3 saatte bir yenilemek denenebilir (şimdi dokunmuyorum, döngü zaten yapıyor).
+    - **Bellek:** tur başından 79 dk sonra işçi özel 2,60–2,84 GB (çalışma kümesi 1,1–1,4), boş RAM 5,0 GB,
+      commit boşu 24,4 / 53,7 GB.
+    - **Kusur (p):** bu turda 4.120 DUVAR AŞILDI satırı; yeni en büyük **arjantin-cumhuriyeti `bosluk` 161,3 km²**,
+      rusya `bosluk` 94,2. Sürdür; iniş sonrası.
+    - **Yavaş:** en uzun tek hesap kanada 83,1 sn, ingiltere 81,4.
+    - **Kalan [TAHMİN]:** 42 dilim ÷ 4,5 ≈ 9–10 sa ⇒ bitiş Pazartesi 04:00–05:00; 1914–1923 yoğun olduğundan
+      mesaiye taşma olasılığı sürüyor (bekçi 08:40'ta hazır).
   - ⚠️ Mesai (Pazartesi): nöbetçi yalnız eşgüdümcüyü görür; askı/IDLE işçilere uygulanmaz. Döngü (`dongu_kos.py`)
     mesaide 6 işçiyle yeniden başlatır ⇒ 08:43 nöbetinde döngü durdurulup mesai ayarıyla yeniden kurulacak.
     Ⓑ Pazartesi 09:00'da hâlâ koşuyorsa 08:43 nöbetinde işçi sayısı düşürülüp her işçiye tavan konmalı.
