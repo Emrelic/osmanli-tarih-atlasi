@@ -659,6 +659,39 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
     - **Yavaş:** en uzun tek hesap rusya 89,2 sn, sovyet-rusya 85,6.
     - **Kalan [TAHMİN]:** 34 dilim ÷ 4,0 ≈ 8,5 sa ⇒ bitiş Pazartesi ≈ 05:15; 1914–1923 yoğunluğu ile 07:00–09:00'a
       kayabilir.
+  - **29.11 21:50 İNİŞ ÖN DENETİMİ** (genel koordinatör "MACBOOK AIR 29 KASIM" sordu; yalnız git okuması, koşuya
+    dokunulmadı) [ÖLÇÜLDÜ, HAVVA, worktree `kosu-sorusturma-1127`, `origin/main` = ab9a9f535]:
+    - **Taban:** koşu ağacı HEAD be618bf23, `origin/main`in atası; main 1.053 commit ileride.
+    - **Motor kodu:** `uret_petek.py`, `renkler.py`, `girdi.py`, `motor_onbellek.py`, `gun.py`, `dolgu.py` taban ↔
+      main FARKSIZ (diff boş). Koşu ağacındaki `dolgu.py` ise bu dalın sürümü (main'de yok).
+    - **Girdi verisi tabandan beri değişti (haritaya bu koşuyla YANSIMAYACAK):** `yerlesimler*.js` 62 dosya,
+      +742 / −727 satır; `s:[` taşıyan değişen satır 427 eklenen / 426 silinen (kaba üst sınır ≈ 427 yerleşimin
+      sahiplik zinciri); `devletler.js` +726 / −724; kronoloji/olay/sınır dosyaları 159 dosya, +4.237 / −3.148.
+      Bunların `denetle`deki karşılığı (Değişmez 2/3/8) ÖLÇÜLMEDİ: ölçüm ancak koşu çıktısı güncel main üstünde
+      açılınca (iniş worktree'sinde `coz-c` sonrası) yapılabilir; iniş raporunda verilecek.
+    - **Yayındaki harita daha eski:** `data/parca_manifest.js` son kez 16.11'de değişti (a0ad3e51a, Koşu 39
+      inişi). Bu koşunun girdisi 19.11 ⇒ yayın veri bakımından geriye gitmez, ama 19.11–29.11 değişikliklerini
+      de içermez.
+    - **Ezmeme yöntemi (KARAR):** iniş koşu ağacında (eski taban) commit edilip rebase EDİLMEYECEK; **güncel
+      `origin/main`den açılan ayrı bir iniş worktree'sinde** yapılacak: koşu ağacından yalnız ham çıktılar
+      (`devletler_harita.js`, `donemler.js`, `petek_govde.js`, varsa `ufuk_bantlari.js`, `dolgu.js`) kopyalanır,
+      zincirin bütün türev adımları (devirler, bölge pencere, renk, altlık, bekleyenler, paketle, damga) güncel
+      main girdisiyle orada koşar. Kabul: `git diff --name-only origin/main HEAD` listesinde elle yazılan tek
+      dosya olmayacak (yalnız üretilmiş dosyalar + `kosu_damga.js` + aşağıdaki tek satırlık `app.js` işareti);
+      liste iniş bildiriminde KASA'ya ve koordinatöre verilecek. Elle yazılan bir dosya listede çıkarsa itmeden
+      önce Emre'ye sorulur.
+    - **`data/dolgu.js`in yeri [KOD]:** `KOSU-YAYIN.md` iniş zincirinde dolgu adımı YOK; `kodla.py yay` türleri
+      devlet/donem/govde/bant, dolgu için parçalama yok; `paketle.py`de dolgu geçmiyor. `data/dolgu.js` main'de
+      hiç olmadı (git log boş); main'de yalnız `data/dolgu_once1281.js` var (3.044.190 bayt, 319 kesit, 22 Ekim
+      tanımıyla). Site (main `js/app.js:918`) dolgu katmanını HEP AÇIK tutuyor (`dolguHepAcik`, 5GUN-B) ve açılışta
+      `DOLGU_TEMBEL_DOSYA = "data/dolgu_once1281.js"`i tek dosya olarak indiriyor. ⇒ İnişte üç iş var:
+      ① `data/dolgu.js` commit'e girer; ② `app.js:918` işareti `data/dolgu.js`e çevrilir (yoksa yeni haritanın
+      üstüne 1281 öncesinde ESKİ tanımlı dolgu çizilir, 1281 sonrası dolgusuz kalır); ③ `dolgu_once1281.js`
+      artık okunmaz (silme kararı KASA/Emre). **Boyut ÖLÇÜLMEDİ** (dosya henüz yok; 7 kesitlik sınav 847.688
+      bayt idi, 4.290 kesite doğrusal taşınamaz). Risk: > 95 MiB ise push kapısı reddeder; onlarca MB ise
+      açılışta tek parça inmesi siteyi ağırlaştırır; ikisinde de dolgu için zaman dilimli parça gerekir (kod
+      yok) ⇒ o durumda dolgu yayını ayrı iş olur, A haritası dolgusuz iner, karar Emre'ye sorulur.
+    - Kusur/iyileştirme durum tablosu ayrı dosyaya derlendi: `KUSUR-TABLOSU-1129.md` (53 satır).
   - ⚠️ Mesai (Pazartesi): nöbetçi yalnız eşgüdümcüyü görür; askı/IDLE işçilere uygulanmaz. Döngü (`dongu_kos.py`)
     mesaide 6 işçiyle yeniden başlatır ⇒ 08:43 nöbetinde döngü durdurulup mesai ayarıyla yeniden kurulacak.
     Ⓑ Pazartesi 09:00'da hâlâ koşuyorsa 08:43 nöbetinde işçi sayısı düşürülüp her işçiye tavan konmalı.
