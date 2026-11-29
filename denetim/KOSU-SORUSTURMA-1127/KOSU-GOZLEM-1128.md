@@ -440,6 +440,25 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
     Kazanç sonraki nöbette ölçülecek: yeni iş dizinindeki "devlet hesap" toplamı / geçen süre, 0,96 hesap/sn
     ile kıyaslanır; %10'dan az kazanç çıkarsa 4 işçiye dönülür. Yan bulgu: 2.240 hazır kesit 30 sn'de
     okunduğuna göre tek süreçli son geçiş dakikalar sürer.
+  - **29.11 06:43 nöbeti (6 işçi, 2 saat).** [ÖLÇÜLDÜ] Dilim **120/215** tamam (alınan 126; kesit ≈ 2.400/4.290),
+    hesap 1715'te. Altı işçi canlı, her biri 7.130 sn'de 7.081–7.083 sn işlemci (%99); makine yükü %68.
+    `.err` dosyalarının hepsi 0 bayt, `DUVAR AŞILDI` 0, `data\dolgu.js` henüz yok.
+    - **6 işçinin kazancı ≈ +%15–17 (4'e dönülmedi).** Aynı çağda kıyas: (a) dilim başına sn/hesap, 4 işçi
+      dilim 109–112 = 4,38 · 3,99 · 4,60 · 4,21 (ort. 4,30); 6 işçi dilim 116 (ilk tam dilim) = 5,49 ⇒ işçi başına
+      yavaşlama ×1,28, toplam verim 1,5/1,28 = ×1,17. (b) Aynı dilimlerde (113–116) `[yavas]` ortalamaları, 4 işçinin
+      yarım bıraktığı kısım → 6 işçinin tamamladığı kısım: danimarka 33,6 → 41,2 · fransa 25,3 → 34,4 ·
+      ingiltere 29,2 → 41,0 · ispanya 24,8 → 31,8 · rusya 23,6 → 30,0 · isvec 29,4 → 34,6 · OSMANLI 26,7 → 31,7 sn
+      (×1,2–1,4; 20 sn eşiği ortalamaları yukarı çeker, oran yaklaşıktır). Mutlak verim: 6 işçi ≈ 1,0 hesap/sn.
+    - **Çağ pahalılaşıyor.** 6 işçi dilimleri: 113: 1.209 sn/171 hesap (11 hazır) · 114: 1.065/180 (13 hazır) ·
+      115: 1.964/343 (9 hazır) · 116: 3.672/669 · 117: 4.165/712 · 118: 5.858/1.111 · 119: 5.075/782 ·
+      120: 5.746/946. Dilim başına hesap 669 → 946–1.111 (ortalama 413'tü), sn/hesap 5,3–6,5. `[yavas]` 568 satır:
+      ispanya 127 · rusya 119 · fransa 83 · danimarka 76 · ingiltere 66 · isvec 49 · inuit 34 · OSMANLI 12;
+      dilim 117–120'de fransa ort. 62,3 sn, ingiltere 50,3 sn (en uzun görülen: fransa 80,2 sn, çekişme 67,2).
+    - **Bellek:** işçi başına çalışma kümesi 1,70–1,78 GB (04:45'te 1,35–1,38; ≈ +0,18 GB/sa), özel 2,13–2,23 GB;
+      boş RAM 8,0 → 6,6 GB (≈ −0,7 GB/sa). Bu eğimle 4 GB eşiğine ≈ 10:15'te iner ⇒ 08:43 nöbetinde önleyici
+      durdur-sürdür (1 dk, iş kaybı yok).
+    - **Kalan süre [TAHMİN]:** kalan 95 dilim; bugünkü hızla (≈ 3,8 dilim/sa) ≥ 25 sa, çağ pahalılaştıkça
+      30–40 sa olası. Pazartesi 09:00 mesaisine taşması beklenir; günlüğün "tahminî kalan 1,5 sa"i yanlıştır.
   - ⚠️ Mesai (Pazartesi): nöbetçi yalnız eşgüdümcüyü (PID 15600) görür; askı/IDLE işçilere uygulanmaz.
     Ⓑ Pazartesi 09:00'da hâlâ koşuyorsa 08:43 nöbetinde işçi sayısı düşürülüp her işçiye tavan konmalı.
 - **Pazartesi 30.11 09:00 için:** nöbetçi yine askıya alabilir (boş RAM < 2,5 GB); 08:43 nöbetinde, mesai başlamadan `mesai_kisik.py` başlatılırsa askıya hiç gerek kalmaz.
