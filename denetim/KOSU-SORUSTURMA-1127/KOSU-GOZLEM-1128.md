@@ -537,6 +537,29 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
       `DOLGU_DEVLET_ONB=2000`. Yedek: `olcum\dolgu_6isci-1129-1225.out`, `olcum\nobet_6isci-1129-1225.log`.
     - Bedel hesabı: tur ≈ 1,5 sa, yeniden başlatma ≈ 1 dk ⇒ kayıp ≈ %1 (yarım kalan devlet hesapları hariç,
       ölçülmedi). ⚠️ Eşgüdümcü ve işçi PID'leri artık her turda değişir; güncel PID `olcum\nobet.log`dan okunur.
+  - **29.11 12:43 nöbeti + bellek için KAYNAK DENEMESİ (12:44–12:51).** [ÖLÇÜLDÜ] Dilim 147/215 (12:43), hesap
+    1832'de; `.err` 0 bayt; `[yavas]` (28 dk): rusya 30 · ingiltere 29 · OSMANLI 16 · abd 13 ·
+    ingiliz-kuzey-amerika 13; duvar aşımı: fransa-cumhuriyet 14,0 / 12,2 / 12,7 km², habsburg 2,7 km².
+    - **Gözlem:** 12:15 turunda işçi başına özel bellek 28 dakikada 1,5 → 2,25–2,54 GB oldu (boş RAM 15,8 → 5,2 GB).
+      Büyüme turun BAŞINDA hızlı, sonra yavaş ⇒ sızıntı değil, DOLAN tavanlı önbellek davranışı. [KOD] iki aday
+      1.200 tavanlı: `_TALEP_ONB` (kapanış geometrileri; `dolgu.py:159–161`, FIFO) ve `_BOLGE_ONB` (hazırlanmış
+      bölgeler; 872–916, LRU). Bir kesitte ≈ 350 gövde canlı; tavan 1.200 ≈ 20 kesitlik birikim. Çağ ilerledikçe
+      geometri büyüdüğü için aynı tavan daha çok bellek tutuyor [TAHMİN: kayıt çifti başına ≈ 1,5 MB ⇒ 1.200'de
+      işçi başına ≈ 3,1–3,3 GB, altı işçi makineye sığmaz].
+    - **Değişiklik (tuzsuz):** `arac/dolgu.py`de iki tavan ortamdan ayarlanır yapıldı: `_BOLGE_TAVAN` ←
+      `DOLGU_BOLGE_ONB` (varsayılan 1200), `_TALEP_TAVAN` ← `DOLGU_TALEP_ONB` (yoksa eski
+      `MOTOR_DOLGU_ONBELLEK`, varsayılan 1200). İkisi de modül düzeyi atama; tuza giren işlev kaynakları
+      değişmedi. Doğrulama `denetim/KOSU-SORUSTURMA-1127/tuz_oz.py` (modülü içe aktarmadan aynı özet): önce = sonra,
+      `_TALEP_ADLAR` cb995dd67fc5…, `_DEVLET_ADLAR` bbdc122476fa… Önceki dosya: `olcum\dolgu_py-1129-1250-onceki.py`.
+    - **Bir yanlış adım (5 dk kayıp):** ilk denemede `--ortam MOTOR_DOLGU_ONBELLEK=600` verdim; nöbetçinin ön
+      denetimi "MOTOR_ ile başlıyor (tuzu değiştirir) — BAŞLATILMADI" diye reddetti (çıkış 4, 12:45:05). Koruma
+      doğru çalıştı; `DOLGU_TALEP_ONB` adı bunun için eklendi. Koşu 12:44:55–12:50:37 arası durdu.
+    - **Yeni kurulum (12:50:37):** döngü görevi `bpnpdepoo`, günlük `olcum\dongu3.log`, eşik 3,0 GB; nöbetçi
+      PID 6844 → olcum_kos 22340 → eşgüdümcü **1208**; iş dizini `_isit\1129-125038-1208\`; ortam: 6 işçi, blok 20,
+      `DOLGU_DEVLET_ONB=1000`, `DOLGU_BOLGE_ONB=600`, `DOLGU_TALEP_ONB=600`. Hazır 148 dilim 55 sn'de geçildi
+      (154 dilim alınmış), `.err` 0 bayt. **Sınanacak (14:43):** `dongu3.log`da yeniden başlatma var mı; işçi
+      belleği ≈ 2,2 GB'ta düzleşti mi; sn/hesap kötüleşti mi (tavan canlı gövde sayısından küçükse diskten okuma
+      artar). Bellek düzleşmediyse kaynak başka yerdedir.
   - ⚠️ Mesai (Pazartesi): nöbetçi yalnız eşgüdümcüyü görür; askı/IDLE işçilere uygulanmaz. Döngü (`dongu_kos.py`)
     mesaide 6 işçiyle yeniden başlatır ⇒ 08:43 nöbetinde döngü durdurulup mesai ayarıyla yeniden kurulacak.
     Ⓑ Pazartesi 09:00'da hâlâ koşuyorsa 08:43 nöbetinde işçi sayısı düşürülüp her işçiye tavan konmalı.

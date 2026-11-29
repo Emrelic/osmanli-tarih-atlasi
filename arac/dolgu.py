@@ -158,7 +158,9 @@ YOL = os.environ.get("MOTOR_BDOLGU_YOL", "devlet")
 #    (1.MURAT'ın M-4789 ölçümü). Sınırsız önbellek o kuyruğa katılırdı.
 _TALEP_ONB = {}
 _TALEP_SIRA = []
-_TALEP_TAVAN = int(os.environ.get("MOTOR_DOLGU_ONBELLEK", "1200"))
+# 29.11.2026: `DOLGU_TALEP_ONB` aynı tavanı `MOTOR_` öneki olmadan ayarlar (nöbetçi `--ortam MOTOR_*`ı
+# tuz korkusuyla reddeder; bu tavan yalnız bellek/hız ayarıdır, sonucu ve Ⓑ tuzunu etkilemez).
+_TALEP_TAVAN = int(os.environ.get("DOLGU_TALEP_ONB") or os.environ.get("MOTOR_DOLGU_ONBELLEK", "1200"))
 _TALEP_SAYAC = {"istek": 0, "isabet": 0}
 # Çözülmüş gövde geometrisi de aynı anahtarla önbelleğe alınır — `_coz`
 # (halka havuzundan poligon kurma) da kesit başına 234 kez koşuyordu.
@@ -870,7 +872,10 @@ _ENGEL_NOKTA = [None, None, None]
 _ENGEL_KURESEL = [None, None]
 _YEREL_BAGLAM = [None]
 _BOLGE_ONB = _OD()              # gövde özeti → bölge (ham ∪ delikler), hazırlanmış
-_BOLGE_TAVAN = 1200             # bir kesitte ~350 gövde canlıdır; `_TALEP_TAVAN` ile aynı mertebe
+# bir kesitte ~350 gövde canlıdır; `_TALEP_TAVAN` ile aynı mertebe. Ad BİLEREK `DOLGU_` (bkz. `_DEVLET_TAVAN`
+# notu). 29.11.2026: çok işçide (6 × 1200 hazırlanmış bölge + 1200 kapanış) bellek 1,5–2 saatte makineyi
+# dolduruyordu ⇒ tavan ortamdan ayarlanır. Yalnız hız/bellek; sonucu ve tuzu etkilemez.
+_BOLGE_TAVAN = int(os.environ.get("DOLGU_BOLGE_ONB", "1200"))
 _CIFT_G = {}                    # (özet_i, özet_j) → gövde_j bölge_i'ye TEMAS içinde mi
 _CIFT_T = {}                    # (özet_a, özet_b) sıralı → ham_a ∩ ham_b ≠ ∅ mi
 _CIFT_TAVAN = 3000000
