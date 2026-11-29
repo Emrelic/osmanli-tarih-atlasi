@@ -405,13 +405,13 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
       parçaya indir; kusur 1'i kapatır, artımlı kesitte asıl kazanç buradadır, daha büyük iş. İkisi de devlet
       kayıtlarının tuzunu değiştirir (kapanış kayıtları kalır) ⇒ Ⓑ baştan; kabul ölçütü dilim sınavında
       `dolgu.js` bayt eşitliği, tutmazsa farkın büyüklüğü beyan edilir.
-  - 🔴 **Emre, 29.11 ~04:30: "Koşu bitince iniş ve yayın yap."** Koşu kesilmez; D1/D2 düzeltmeleri koşu ve iniş
+  - 🔴 **Emre, 29.11 ~04:13: "Koşu bitince iniş ve yayın yap."** Koşu kesilmez; D1/D2 düzeltmeleri koşu ve iniş
     bitene kadar BAŞLATILMAZ (işçilerden çekirdek çalmasın). Ⓑ bitip `data\dolgu.js` yazılınca aynı oturum
     onay beklemeden `KOSU-YAYIN.md` iniş zincirini koşu ağacında yürütür (yay ×4 + on-dilim → `coz-c` ×2 →
     `uret_devirler` · `uret_bolge_pencere` · `renk_olc` · `uret_altlik` → `uret_bekleyenler` · `paketle yenile` ·
     `surum_damgala` · `kosu_damga.js` → dosyaları adıyla commit). HAVVA `push_kapisi` koşturmaz (Emre, 16.11):
     iniş dalı `origin`e itilir, dal + commit + denetim özeti KASA'ya bildirilir; yayın KASA'nın kapısından geçince
-    olur. Ön denetim [ÖLÇÜLDÜ, 04:30]: koşu tabanı be618bf23 `origin/main`in atası; `main` 1.053 commit ileride
+    olur. Ön denetim [ÖLÇÜLDÜ, 04:14]: koşu tabanı be618bf23 `origin/main`in atası; `main` 1.053 commit ileride
     (`data/` altında 641 dosya değişmiş) ama motor tuz dosyaları (`uret_petek` · `renkler` · `girdi` ·
     `motor_onbellek` · `gun` · `dolgu`) taban ile `main` arasında AYNI. Çıktı bayat doğacak (kural: yine de
     yayınlanır); rebase çatışması beklenir (`altlik.js`, `paket_kunye.json`, `index.html`: zincirdeki çözüm).
