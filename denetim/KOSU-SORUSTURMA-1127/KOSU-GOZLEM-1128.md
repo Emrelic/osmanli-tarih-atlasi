@@ -584,6 +584,22 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
       dene 42, qing-hanedani 37, inuit 31, OSMANLI 30. En uzun tek hesap rusya **142,6 sn** (önceki 112,5).
     - **Kalan [TAHMİN]:** 59 dilim; dilim başına 550–600 hesap × 8,5 sn ÷ 6 işçi ≈ 13 sa, çağ pahalılaşırsa 18 sa
       ⇒ bitiş Pazartesi 04:00–09:00 arası. Mesaiye taşma olasılığı gerçek; 08:43 nöbetinde mesai ayarı kurulacak.
+  - **29.11 16:43 nöbeti** [ÖLÇÜLDÜ, HAVVA, `olcum\nobet.log` + iş dizini `1129-125038-1208`]: Ⓑ **dilim 164/215**
+    (hesap 1877'de), 6/6 işçi canlı, her biri 10 sn'de 9,9–10,0 sn işlemci, öncelik Normal, `.err` 0 bayt, uyarı
+    yok. İki saatte 156 → 164 = **4,0 dilim/sa**. `dongu3.log`da hâlâ yalnız "TUR 1 BAŞLADI" (yeniden başlatma yok;
+    tur 3 sa 53 dk'dır kesintisiz, önceki turlar 1,5–2 saatte eşiğe varıyordu).
+    - **Bellek: tavan 600 büyümeyi yavaşlattı ama DURDURMADI.** İşçi özel belleği 2,51–2,74 GB (14:43) →
+      2,91–3,36 GB (16:43) = işçi başına **+0,25 GB/sa** (tavan 1200'de +0,55–0,73). Boş RAM 4,9 GB, commit boşu
+      23,9 / 53,7 GB; çalışma kümesi kırpılmış kalıyor (işçi başına 1,4–1,9 GB). ⇒ İki önbellek kaynağın bir
+      parçasıydı, tek kaynak değil; kalan büyüme başka yerde (adaylar `_DELIK_ONB`, `_CIFT_G/T`, yığın
+      parçalanması; ölçülmedi, iniş sonrası tek işçide `tracemalloc`). Bu eğimle eşiğe ≈ 1,5–2 saatte varılır;
+      o zaman döngü kendiliğinden durdur-sürdür yapar (otomatik yol ilk kez sınanacak).
+    - **Hız:** 157–164. dilimler 7,0–15,5 sn/hesap (ortalama ≈ 10,5; 148–156'da 7,7–8,9). İşçiler %100 işlemcide
+      (bekleme yok) ve abd kapanışı 14,5 sn (1818) → 24,1 (1845) → 47,1 sn (1877) ⇒ artış çağın pahalılaşması
+      görünüyor [TAHMİN; tavan 600'ün payı ayrıştırılamadı, sayaç yok].
+    - **Kusur (p):** bu turda 4.331 DUVAR AŞILDI satırı; en büyük rusya `bosluk` 110,8 km² (107,3'ten). Sürdür.
+    - **Kalan [TAHMİN]:** 51 dilim ÷ 4 dilim/sa ≈ 13 sa ⇒ bitiş Pazartesi ≈ 05:30; çağ daha da pahalılaşırsa
+      mesaiye taşar.
   - ⚠️ Mesai (Pazartesi): nöbetçi yalnız eşgüdümcüyü görür; askı/IDLE işçilere uygulanmaz. Döngü (`dongu_kos.py`)
     mesaide 6 işçiyle yeniden başlatır ⇒ 08:43 nöbetinde döngü durdurulup mesai ayarıyla yeniden kurulacak.
     Ⓑ Pazartesi 09:00'da hâlâ koşuyorsa 08:43 nöbetinde işçi sayısı düşürülüp her işçiye tavan konmalı.
