@@ -560,6 +560,30 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
       (154 dilim alınmış), `.err` 0 bayt. **Sınanacak (14:43):** `dongu3.log`da yeniden başlatma var mı; işçi
       belleği ≈ 2,2 GB'ta düzleşti mi; sn/hesap kötüleşti mi (tavan canlı gövde sayısından küçükse diskten okuma
       artar). Bellek düzleşmediyse kaynak başka yerdedir.
+  - **29.11 14:43 nöbeti** [ÖLÇÜLDÜ, HAVVA, `olcum\nobet.log` + iş dizini `1129-125038-1208`]: Ⓑ **dilim 156/215**
+    (hesap 1855'te), 6/6 işçi canlı, her biri 12 sn'de 12,0 sn işlemci (askı yok, öncelik Normal), `.err` 0 bayt,
+    uyarı/Traceback yok. İki saatte 148 → 156 = **4,2 dilim/sa** (öncekiyle aynı).
+    - **Tavan 600 sınaması, hız:** bu turun dilimleri 7,70–8,89 sn/hesap (151–156; dilim başına 233–582 hesap);
+      önceki turun kuyruğu (tavan 1200) 8,28–9,13 sn/hesap (147, 149). **Yavaşlama yok.**
+    - **Tavan 600 sınaması, bellek: KESİN DEĞİL.** `dongu3.log`da yalnız "TUR 1 BAŞLADI": döngü yeniden
+      başlatmadı (boş RAM en düşük 3,2 GB, 14:26; eşik 3,0). İşçi çalışma kümesi toplamı 9,5 (12:56) → 11,0 (13:16)
+      → 11,9 (13:36) → 12,3 (13:51) → 12,8 (14:11) → 13,1 (14:21) → 13,0 GB (14:31): artış giderek yavaşlayıp son
+      15 dakikada durdu (düzleşme görüntüsü). İşçi özel belleği 14:43'te 2,51–2,74 GB (113 dk'da; tavan 1200'lü
+      10:43 turu 90 dk'da 2,4–2,8 idi). Yani aynı düzeye daha geç varıldı ve eğim sıfıra yaklaştı, ama bir tur
+      daha görmeden "çözüldü" denmez.
+    - **Çalışma kümesi kırpıldı (14:31–14:36):** işçi çalışma kümesi toplamı 13,0 → 7,3 GB, boş RAM 3,8 → 7,1 GB;
+      özel bellek değişmedi (2,5–2,7 GB) ⇒ Windows sayfaları sayfa dosyasına aldı, süreç küçülmedi. Kimin
+      tetiklediği ölçülmedi. İşçiler kırpmadan sonra da %100 işlemcide; hıza etkisi görülmedi.
+    - **Kusur (p) DUVAR AŞILDI büyüdü:** bu turda 1.763 satır. En büyükler: rusya `bosluk` **107,3** ve 99,4 km²,
+      rusya `paylasim` 67,1 ve 50,4, sardinya-piyemonte `paylasim` 35,8 / 34,0, nikaragua-cumhuriyeti 17,7,
+      abd `bosluk` 14,5, fransa-cumhuriyet 14,0 (437 kesitte), habsburg 2,7 (398 kesitte), qing-hanedani 12,5.
+      Önceki en büyük 16,7 km² idi; artık hem `paylasim` hem `bosluk` cinsinde. Harita ölçeğinde hâlâ küçük
+      (107 km² ≈ 10 × 10 km), koşuyu anlamsız kılmıyor ⇒ **sürdür**; düzeltme `_devlet_hesap`ı (tuzu) değiştirdiği
+      için iniş sonrası. İniş raporunda beyan edilecek.
+    - **Yavaş devletler (bu tur):** ingiltere 93, rusya 72, abd 70, fransa-cumhuriyet 65, ingiliz-kuzey-amerika 61,
+      dene 42, qing-hanedani 37, inuit 31, OSMANLI 30. En uzun tek hesap rusya **142,6 sn** (önceki 112,5).
+    - **Kalan [TAHMİN]:** 59 dilim; dilim başına 550–600 hesap × 8,5 sn ÷ 6 işçi ≈ 13 sa, çağ pahalılaşırsa 18 sa
+      ⇒ bitiş Pazartesi 04:00–09:00 arası. Mesaiye taşma olasılığı gerçek; 08:43 nöbetinde mesai ayarı kurulacak.
   - ⚠️ Mesai (Pazartesi): nöbetçi yalnız eşgüdümcüyü görür; askı/IDLE işçilere uygulanmaz. Döngü (`dongu_kos.py`)
     mesaide 6 işçiyle yeniden başlatır ⇒ 08:43 nöbetinde döngü durdurulup mesai ayarıyla yeniden kurulacak.
     Ⓑ Pazartesi 09:00'da hâlâ koşuyorsa 08:43 nöbetinde işçi sayısı düşürülüp her işçiye tavan konmalı.
