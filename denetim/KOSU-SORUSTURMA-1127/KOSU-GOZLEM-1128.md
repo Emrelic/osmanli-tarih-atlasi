@@ -909,6 +909,17 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
       1 sa 22 dk (28,7–29,8 GB) · 31 kısa aşama 44 dk 57 sn. **Ⓑ dolgu (ayrı süreç):** 28 sa 15 dk; 4 işçi
       22:53–04:44 · 6 işçi 04:44–22:57 · 8 işçi 22:57–02:55 (son 3,6 saatte 28 dilim) · son geçiş 12,4 dk;
       işçi başına özel bellek 1,5 → 3,3 GB; 7 durdur-sürdür.
+  - **30.11 08:23–08:33 — 8a/8k KÖK NEDEN (koordinatörün isteği; Emre "bugün yayın yok" demiş, aktarıldı).**
+    Ayrıntı: `D8-KOK-NEDEN-1130.md`. [ÖLÇÜLDÜ] 8a'nın 45 yeni biriminin 31'i motorun sınır kısıtı
+    hatasından: `motor.out` 3665 "SINIR-KISIT … hata 16" (Koşu 39: hata 0), örnekler
+    avusturya-cumhuriyet 1920-07-16…10-10 `TopologyException`; hata olunca gövde hiç kesilmiyor.
+    Gövde ölçümü: 1920-07-16'dan 1923-10-28'e Avusturya–Almanya 13.216 km², Çekoslovakya–Polonya
+    14.685 km² binme (Koşu 39'da 0; 1920-07-15'te 0). Kalan 14 birim ölçülmedi (15 eski birim düştü).
+    8k: 9 hattın hepsinde bir yakanın gövdesi kutuda yok (5 gün tavanı + merkez kuralı + ekleyici
+    kapalı; denetim dolguyu okumuyor). Yan bulgu: 12 devletin yeni gövdede hiç kaydı yok; karadag
+    1700/1900'de, urdun-emirligi 1923'te gövdesiz. Duvar şeritleriyle doğrudan ilişki yok
+    (Avusturya 2 km², Çekoslovakya 16 km²). Ölçümler düşük öncelikte, her biri ≈35 sn; 08:33'te bitti.
+    Tavan açılmadı, motor dosyasına dokunulmadı.
   - ⚠️ Mesai (Pazartesi): nöbetçi yalnız eşgüdümcüyü görür; askı/IDLE işçilere uygulanmaz. Döngü (`dongu_kos.py`)
     mesaide 6 işçiyle yeniden başlatır ⇒ 08:43 nöbetinde döngü durdurulup mesai ayarıyla yeniden kurulacak.
     Ⓑ Pazartesi 09:00'da hâlâ koşuyorsa 08:43 nöbetinde işçi sayısı düşürülüp her işçiye tavan konmalı.
