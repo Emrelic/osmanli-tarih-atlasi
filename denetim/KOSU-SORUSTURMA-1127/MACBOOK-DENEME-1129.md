@@ -103,7 +103,9 @@ Notlar:
   üretim koşusundan, bu değer boş önbellekten ve düşük öncelikten.
 - Çıktı dosyasında tarih damgası ya da makine yolu aranıp bulunmadı (başlık yorum satırları sabit).
 - HAVVA ikinci koşu (aynı komut, yeni boş önbellek; makine kendi içinde aynı özeti veriyor mu):
-  _ölçülüyor, 30.11 23:36'da başladı._
+  **AYNI** [ÖLÇÜLDÜ 30.11 23:33–23:50]: çıkış 0, 990 sn, 5.922.825 bayt, sha256 yine
+  `61d80df785f38fa88e81f4133361db2ba086d1c0643576866c008a3270b92545`. Yani çıktı HAVVA'da koşudan
+  koşuya değişmiyor; Mac'te farklı özet çıkarsa neden makine/derleme farkıdır, rastlantı değil.
 
 ### Deneme 3: tam motor — ŞİMDİ DEĞİL
 
