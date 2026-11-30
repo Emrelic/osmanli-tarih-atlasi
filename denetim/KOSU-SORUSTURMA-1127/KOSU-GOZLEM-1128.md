@@ -819,6 +819,35 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
     - **Ⓑ toplamı:** 28.11 22:53 → 30.11 03:08 = 28 sa 15 dk duvar saati (4 işçi 22:53–04:44, 6 işçi 04:44–22:57,
       8 işçi 22:57–02:55; durdur-sürdürler 08:44, 10:43, 12:15, 12:44, 17:24, 22:57, 23:19).
     - Nöbet görevleri kaldırıldı (cron be863e10, 588cf24e, 6149d2bf). İNİŞ BAŞLIYOR (03:10): `INIS-ADIMLARI-1130.md`.
+  - **30.11 03:10–03:25 — İNİŞ BAŞLADI + ÜÇ BULGU [ÖLÇÜLDÜ, HAVVA]:**
+    - İniş worktree'si `C:\atlas-inis-1130` (`origin/main` f3cddadc5, dal `inis/olcum-1128`). Kopyalanan ham
+      çıktılar: `devletler_harita.js`, `donemler.js`, `petek_govde.js`, `bolgeler.js` (main'dekinden 292 bayt
+      farklı), `veri-kaynak/motor_kara.geojson` (1.833 bayt farklı) — son ikisi Koşu 39 inişinde (47d12da7f) de
+      commit'lenmişti. `yay devlet` 03:10:59–03:19:57, çıkış 0 (538 sn; 377 dilim parçası). Sonraki adımlar
+      `inis_kos.py` ile (grup `yay2`, günlük `olcum\inis-02-yay2.log`).
+    - **① DUVAR dağılımı** (`dolgu.py:1171,1410`: duvar = antlaşma hattı C/D/E/F; sayaç, duvar uygulandıktan sonra
+      hâlâ karşı yakada kalan ≥1 km² dolgu): 42.237 = kesit × parça; **tekil parça 491, tekil toplam 15.164 km²**;
+      1–10 km² 172 · 10–50 km² 211 · 50–100 km² 78 · >100 km² 30; cins: bosluk 11.633 · paylasim 3.527 · koridor
+      4 km²; en çok aşan rusya 6.930 · sovyet-rusya 2.428 · brezilya-cumhuriyeti 810 · arjantin-cumhuriyeti 504 ·
+      cin-cumhuriyeti 420 · qing-hanedani 380 km². Kesit başına ≈10 parça, ≈161 km². Gözle bakılmadı.
+    - **② YENİ GÖVDE TEK BAŞINA DAHA KÜÇÜK — "dolgusuz iniş" bugünkü yayının aynısı DEĞİL.** Koşu 39 (yayında):
+      ekleyici kapı AÇIK (20.097 petek-gün), puanlama kapısı açık, Ⓑ dolgu KAPALI; bayraklarında `MOTOR_B_DOLGU`,
+      `MOTOR_DOLGU_KAPALI`, `MOTOR_PUAN_KAPALI`, `MOTOR_MO_*`, `MOTOR_TARIH_BASI_MERKEZ` YOK
+      (`C:\atlas-kosu39\kosu39-20261115-084204-bayraklar.log`). Bu koşu: ikisi KAPALI, boşluğu Ⓑ dolduruyor.
+      `boyali_alan_olc.py` (iki ham `devletler_harita.js`, aynı yöntem, örtüşme ayıklanmadan):
+      900: toplam 10,12 M → 5,35 M km² (−%47; bizans 502 → 441 bin, peçenek 413 → 241 bin, tang 387 → 214 bin) ·
+      1300: yuan 3,99 → 3,58 M, altınorda 3,99 → 3,80 M · 1500: ming 3,04 → 2,62 M · 1700: qing 4,57 → 3,93 M
+      (−%14), babür 2,39 → 2,12 M, rusya 7,47 → 7,25 M · 1850: qing 6,06 → 5,39 M · 1914: rusya 13,22 → 12,57 M
+      (−%5), fransa 7,60 → 7,44 M. (Toplamlar 1300 sonrası artıyor: devlet kaydı 1.718 → 1.752.)
+      ⇒ 29.11 21:23 notundaki "yayın geriye gitmez" hükmü YANLIŞTI (yalnız veri tarihine bakmıştım, kural
+      değişimine değil). `donemler.js` 82,7 MB → 48,3 MB (Osmanlı gövdesi alanı ölçülmedi).
+    - **③ `dolgu.js` yapısı:** halka havuzu 144,2 MB (5 ondalık), parça haritası 1,3 MB, kayıt 33,3 MB (zaten
+      f/t aralıklı), şema `donemler.js` ile aynı ⇒ `kodla.py`ye `dolgu` hedefi (ikili kodlama + ≤45 MiB parça +
+      zaman dilimi) eklenerek yayınlanabilir; `kodla.py`de bugün dolgu hedefi YOK.
+    - **Karar (bende olan kısım):** zincir `denetle`ye kadar sürer, iniş dalı origin'e "YAYINA HAZIR DEĞİL — dolgu
+      kararı bekliyor" notuyla itilir; `main`e gitmez. Yayın biçimi Emre'nin (seçenekler A–D koordinatöre yazıldı:
+      A yayın yok · B önce dolgu yayınlanabilir olsun, birlikte insin [önerim] · C dolgusuz + eski dolgu ·
+      D dolgusuz + dolgu kapalı).
   - ⚠️ Mesai (Pazartesi): nöbetçi yalnız eşgüdümcüyü görür; askı/IDLE işçilere uygulanmaz. Döngü (`dongu_kos.py`)
     mesaide 6 işçiyle yeniden başlatır ⇒ 08:43 nöbetinde döngü durdurulup mesai ayarıyla yeniden kurulacak.
     Ⓑ Pazartesi 09:00'da hâlâ koşuyorsa 08:43 nöbetinde işçi sayısı düşürülüp her işçiye tavan konmalı.
