@@ -422,7 +422,24 @@ def nabiz(etiket):
             return
         _NABIZ_SON[0] = simdi
     print(f"    💓 [{_dt.datetime.now():%H:%M:%S}] koşu {_sure(simdi - _T0)} · "
-          f"{_ASAMA_AD} {_sure(simdi - _ASAMA_T)} · {etiket}", flush=True)
+          f"{_ASAMA_AD} {_sure(simdi - _ASAMA_T)} · {etiket}{_nabiz_bellek()}", flush=True)
+
+
+def _nabiz_bellek():
+    """BELLEK-OLCUM-1130: nabız satırına bellek ve dönem önbelleği durumu. Yalnız okur; çıktıyı
+    değiştirmez. Koşu ortasında tekilleştirmenin oranı ve bellek eğimi ölçülebilsin diye."""
+    try:
+        import psutil as _ps
+        _m = _ps.Process().memory_info()
+        _s = f" · 🧠 rss {_m.rss / 2**30:.2f} GB"
+    except Exception:
+        _s = ""
+    _ts = globals().get("_TEKIL_SAYAC")
+    _vo = globals().get("_VARLIK_ONBELLEK")
+    if _ts is not None and _vo is not None:
+        _s += (f" · dönem {len(_vo)} · hücre yeni {_ts['yeni']:,} / kopya atılan {_ts['tekil']:,} "
+               f"({_ts['yeni_bayt'] / 2**30:.2f} / {_ts['tekil_bayt'] / 2**30:.2f} GB WKB)")
+    return _s
 
 
 def asama_ozet():

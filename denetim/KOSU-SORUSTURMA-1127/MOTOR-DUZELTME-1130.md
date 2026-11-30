@@ -125,3 +125,38 @@ tüketicili (seyreltme, yazıcılar, dolgu `_coz`), bu turda yapılmadı.
    (4–8 işçi); Mac'te 4–6 işçi ile 10–20 sa; işçi başına 2–3,5 GB ⇒ 16 GB'ta en çok 4 işçi güvenli.
    Önce kısa ölçüm önerim: `_dolgu_anlik` ile 400 kesitlik dolgu denemesi (eski/yeni kod, LAB ölçütü +
    süre + işçi belleği) — tam koşudan önce yeni paylaşımın hızını gösterir.
+
+## Ek — 30.11 gece: Mac eksikleri ve bellek ölçümü (koordinatörün ikinci işi)
+
+**Mac eksikleri [ÖLÇÜLDÜ 30.11, bu Mac]:** Python 3.13.5 · numpy 2.5.3 · shapely 2.1.2 · scipy 1.18.1 ·
+rasterio 1.5.2 · psutil 7.2.2 (HAVVA sürümleriyle aynı). `pyproj`, `rtree`, `networkx`, `PIL` YOK — ama motor
+zincirinde (`uret_petek.py`, `dolgu.py`, `girdi.py`, `motor_onbellek.py`, `renkler.py`, `gun.py`, `kodla.py`,
+`paketle.py`, `denetle.py`) hiçbiri içe aktarılmıyor [KOD, grep]; `PIL` yalnız açılış görseli araçlarında
+(`acilis_*.py`, `kutu_serit.py`). ⇒ Koşu için kurulum GEREKMEZ. PATH: `~/.zprofile` yok, satır `~/.zshrc`
+3. satırda (`$HOME/.local/bin`) — terminalde `py` çalışıyor. Bellek 16 GB, 10 çekirdek, boş disk 373 GB.
+DEM iki tif bu worktree'ye sembolik bağla bağlandı (kopya değil; `.gitignore`da). `_dolgu_anlik` hâlâ yok.
+
+**Bellek ölçüm koşusu YAPILAMADI:** gövde aşamasına kadar kısmi ölçüm koşusu (bayraklar 28.11 ile aynı +
+`MOTOR_PARALEL_ISCI=1`, önbellek/devam `~/atlas-olcum-mac/`, gövde aşamasında elle durdurulacaktı) otomatik izin
+denetçisince reddedildi (koşu yasağı). Etrafından dolaşılmadı; Emre'nin açık sözü gerekir. Hazırlık:
+nabız satırına bellek eklendi (`_nabiz_bellek`: rss · dönem sayısı · tekilleştirmede yeni / atılan hücre ve
+WKB baytı) ⇒ ölçüm koşusu 2 dk'da bir satırla tekilleştirme oranını koşu ORTASINDA gösterir. Yalnız okur.
+
+**Bellek tepesi — koddan hesap [KOD + HAVVA ölçümleri, TAHMİN]:**
+- 30,1 GB tepe seyreltme + anlık görüntüdeydi; o an dönem önbelleği (~15,5 GB) hâlâ bellekteydi.
+  `_varlik_bosalt` tek bantta (28.11 bayrakları: `MOTOR_UFUK_BANT=40` tek bant) seyreltmeden önce boşaltır ⇒
+  bu aşamanın tepesi ≈ 30,1 − 15,5 ≈ 14,6 GB [TAHMİN].
+- Gövde aşaması sonu 23,9 GB: dönem önbelleği 965 dönem · 4,42 M geometri; HAVVA ölçümü "bir kırılmada birkaç
+  petek değiştiği hâlde ~%84'ü yeniden kuruluyor". Tekilleştirme bu yeniden kurulanların içerikçe aynı olanlarını
+  atar. Oran ölçülmedi; %84'ün tamamı aynıysa önbellek ~15,5 → ~2,5 GB, tepe ≈ 11 GB [TAHMİN]. Oran düşük
+  çıkarsa 16 GB'a sığmaz ve sıradaki kalem (dönem = taban + değişen hücreler WKB olarak) gerekir.
+- **Öteki CPU kalemi (kod değişikliği gerekmez):** A/B ölçüm Dijkstra'ları (kusur 17, 3 dk 52 sn) yalnız ekrana
+  basılıyor [KOD: `_kvsahip0`/`_kvsahipN` yalnız `print` ve `_ab_parca`/`_abn_parca` sayaçlarında okunuyor,
+  `_kv_dijkstra` yerel dizilerle çalışıyor] ⇒ koşuda `MOTOR_EGIM_AB_KAPALI=1 MOTOR_NEHIR_AB_KAPALI=1` verilir;
+  çıktı aynı kalır [KOD], iki ızgara boyu dizi bellekten de düşer.
+
+**Ölçüm koşusu önerim (Emre onaylarsa):** yukarıdaki bayraklarla motoru başlat, gövde aşamasında ~300 dönem
+birikince (HAVVA'da ~3–4 sa; Mac'te daha kısa olabilir) durdur. Okunacak: nabız satırındaki yeni/atılan oranı +
+rss eğimi (HAVVA: dönem başına 8 → 15,8 MB). Oran yüksekse tam koşu 16 GB'ta güvenli; düşükse WKB saklama
+yapılır ve aynı ölçüm tekrarlanır. Yazdığı tek şey `~/atlas-olcum-mac/` (önbellek, devam, günlük); `data/`ya
+dokunmadan durdurulur.
