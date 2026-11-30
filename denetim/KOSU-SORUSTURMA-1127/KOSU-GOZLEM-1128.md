@@ -801,6 +801,24 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
     02:41–02:42), altı işçi işi kalmadığı için çıktı (boş RAM 12,1 GB). Son kesit tarihi **2000-12-31** (dilim 215,
     1.086 sn). Dilim süreleri 205–212: 2.382 · 3.640 · 3.215 · 2.513 · 1.560 · 1.127 · 872 · 728 sn. Hata dosyası
     boş. `dolgu.js` henüz yok (ısıtma bitince tek süreçli son geçiş yazacak). 00:27–02:10 arası 16 dilim ≈ 9,3 dilim/sa.
+  - **30.11 03:08 — KOŞU BİTTİ [ÖLÇÜLDÜ, HAVVA]:** `dongu6.log`: "TUR 1: nöbetçi KENDİLİĞİNDEN bitti, çıkış kodu 0 ·
+    3.83 sa"; `nobet.log`: "Ⓑ SÜREÇ BİTTİ: çıkış kodu 0". Isıtma BİTTİ ≈02:55 (23:19:06 + 3,59 sa): işçi çıkış kodları
+    [0,0,0,0,0,0,0,0], dilim 215/215, bu turda 3,59 sa. **Son geçiş (tek süreç): 744 sn (12,4 dk)**, 4.290
+    kesitin hepsi diskten (`kesit_disk 4290`, hesap 0), bellek 3,0 GB. Hata dosyaları boş. Mesai bekçisi
+    03:08:55'te kendiliğinden çıktı ("kök süreç geçişten önce bitti"); kalan koşu süreci 0.
+    - **Çıktılar:** `data\dolgu.js` **178.814.089 bayt (170,5 MiB)**, 412.194 kayıt (bosluk 91.383 · koridor 4.421
+      · enklav-bag 44 · paylasim 316.346), kesit aralığı −11999-01-01 … 2000-12-31, yarıçap 201,6 km ·
+      `devletler_harita.js` 411.316.293 · `donemler.js` 48.316.720 · `petek_govde.js` 12.364.496 ·
+      `bolgeler.js` 466.336.
+    - **⚠️ DUVAR (kabul 0): aşan 42.237 parça / 692.735 km².** Sessiz yutma 0. Duvarın kestiği 0 km², devlet-içi
+      delik 0 (ezberden gelen hesaplarda bu son üçü sayılmıyor — sayaç notu). Kusur (p) koşu boyunca büyüdü;
+      düzeltme `_devlet_hesap`ı (tuz) değiştirir.
+    - **⚠️ `dolgu.js` > 95 MiB ⇒ push kapısı reddeder; tek dosya olarak yayınlanamaz.** İniş planı gereği harita
+      DOLGUSUZ iner (`app.js` işareti `dolgu_once1281.js`te kalır, bugünkü yayındaki davranış); dolgu yayını
+      ayrı iş (zaman dilimli parça + duvar düzeltmesi). Emre'ye bildirilecek.
+    - **Ⓑ toplamı:** 28.11 22:53 → 30.11 03:08 = 28 sa 15 dk duvar saati (4 işçi 22:53–04:44, 6 işçi 04:44–22:57,
+      8 işçi 22:57–02:55; durdur-sürdürler 08:44, 10:43, 12:15, 12:44, 17:24, 22:57, 23:19).
+    - Nöbet görevleri kaldırıldı (cron be863e10, 588cf24e, 6149d2bf). İNİŞ BAŞLIYOR (03:10): `INIS-ADIMLARI-1130.md`.
   - ⚠️ Mesai (Pazartesi): nöbetçi yalnız eşgüdümcüyü görür; askı/IDLE işçilere uygulanmaz. Döngü (`dongu_kos.py`)
     mesaide 6 işçiyle yeniden başlatır ⇒ 08:43 nöbetinde döngü durdurulup mesai ayarıyla yeniden kurulacak.
     Ⓑ Pazartesi 09:00'da hâlâ koşuyorsa 08:43 nöbetinde işçi sayısı düşürülüp her işçiye tavan konmalı.
