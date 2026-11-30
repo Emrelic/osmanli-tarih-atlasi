@@ -10505,6 +10505,11 @@ if os.environ.get("MOTOR_B_DOLGU") == "1":
               f"paylaşım: sürtünmeli {_dgs['surtunme']} / Voronoi'ye düşen {_dgs['voronoi']} · "
               f"devlet-içi delik: {_dgs['delik_n']} devlet-kesit / {_dgs['delik_km2']:.0f} km² "
               f"(engelli delik {_dgs['delik_engelli_n']})  [önbellekten gelen kesitlerde son üçü 0 sayılır]")
+        # DOLGU-PAYLASIM-1130: dolgu × dolgu çakışması (kabul: 0). Ayrı süreç yolunda (DOLGU_AYRI_SUREC=1)
+        # bu satır 0 basar; asıl sayı `dolgu.py --anlik` çıktısında ve onun çıkış kodunda (6).
+        print(f"  Ⓑ dolgu ÇAKIŞMA (dolgu × dolgu, kabul: 0): {_dgs.get('cakisma_n', 0)} çift / "
+              f"{_dgs.get('cakisma_km2', 0.0):.0f} km²")
+        _B_KABUL = (_dgs.get("duvar_gecen_n", 0), _dgs.get("cakisma_n", 0))
         print("  Ⓑ dolgu SESSİZ YUTMA: "
               + (", ".join(f"{k}={v}" for k, v in sorted(_bdolgu.YUTMA.items()))
                  if _bdolgu.YUTMA else "0 (hiçbiri tetiklenmedi)"))
@@ -10839,3 +10844,9 @@ if SINIR_KISIT and _ISCI_NO is None and _SK_SAYAC["hata"]:
     print(f"🔴 SINIR-KISIT HATA {_SK_SAYAC['hata']} — çıktılar yazıldı ama İNİŞ YAPILMAZ (çıkış kodu 5)")
     sys.stdout.flush()
     sys.exit(5)
+# DOLGU-PAYLASIM-1130: süreç içi Ⓑ dolgunun kabul ölçütleri (duvar aşımı 0 · dolgu × dolgu çakışma 0).
+if _ISCI_NO is None and any(globals().get("_B_KABUL", (0, 0))):
+    print(f"🔴 Ⓑ dolgu KABUL DIŞI: duvar aşımı {_B_KABUL[0]} · çakışma {_B_KABUL[1]} — çıktılar yazıldı ama "
+          f"İNİŞ YAPILMAZ (çıkış kodu 6)")
+    sys.stdout.flush()
+    sys.exit(6)
