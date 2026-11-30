@@ -239,6 +239,96 @@ def _incelt(yol, metin):
         return metin
 
 
+# ---------------------------------------------------------------------------
+# İÇ NOT SİLME — JSON'a çevrilemeyen dosyalarda da `ic_not*` yayına gitmez
+# ---------------------------------------------------------------------------
+# SITE-HIZ-1130: `_incelt` yalnız tek atamalı yerleşim/kronoloji dosyasını
+# işliyordu; en büyük açılış verisi `devletler.js` (JSON'a çevrilemiyor) iç
+# notlarını yayına taşıyordu (ölçüldü: gzip 1,80 MB → ~1,48 MB).
+# Bu adım dosyayı yeniden YAZMAZ: yalnız nesne anahtarı `ic_not` / `ic_not_*`
+# olan çiftleri metinden keser; geri kalan bayt bayt aynıdır. Emin olamadığı
+# her durumda (kapanmayan dizgi, `${` taşıyan şablon, tanınmayan değer) dosyayı
+# OLDUĞU GİBİ bırakır. Eşdeğerlik sınavı: denetim/SITE-HIZ-1130/esdeger_sina.js
+_BELIRTEC = re.compile(
+    r"""(?P<yorum>//[^\n]*|/\*[\s\S]*?\*/)"""
+    r"""|(?P<dizge>"(?:[^"\\\n]|\\[\s\S])*"|'(?:[^'\\\n]|\\[\s\S])*'|`(?:[^`\\]|\\[\s\S])*`)"""
+    r"""|(?P<bosluk>\s+)"""
+    r"""|(?P<ad>[^\W\d][\w$]*|\$[\w$]*)"""
+    r"""|(?P<sayi>\d[\w.]*)"""
+    r"""|(?P<im>[\s\S])""")
+_IC_NOT_ADI = re.compile(r"ic_not(_\w*)?\Z")
+
+
+def _belirtecle(metin):
+    """[(tur, bas, son, yazi)] — yorum ve boşluk ATILMIŞ; şüphede ValueError."""
+    sonuc, i, n = [], 0, len(metin)
+    while i < n:
+        m = _BELIRTEC.match(metin, i)
+        tur, yazi = m.lastgroup, m.group(0)
+        if tur == "im":
+            if yazi in "\"'`":
+                raise ValueError("kapanmayan dizge")
+            if yazi == "/":
+                # Yorum değilse bölme ya da düzenli ifadedir. Düzenli ifadeyi
+                # güvenle ayıramayız ⇒ veri dosyasında görülürse vazgeç.
+                onceki = sonuc[-1] if sonuc else None
+                if not onceki or not (onceki[0] in ("ad", "sayi") or onceki[3] in ")]"):
+                    raise ValueError("düzenli ifade olabilir")
+        if tur == "dizge" and yazi[0] == "`" and "${" in yazi:
+            raise ValueError("şablon ifadesi")
+        if tur not in ("yorum", "bosluk"):
+            sonuc.append((tur, m.start(), m.end(), yazi))
+        i = m.end()
+    return sonuc
+
+
+def _ic_not_sil(metin):
+    if "ic_not" not in metin:
+        return metin
+    try:
+        b = _belirtecle(metin)
+        kesilecek, i, n = [], 0, len(b)
+        while i < n:
+            tur, bas, _son, yazi = b[i]
+            ad = yazi[1:-1] if tur == "dizge" else yazi if tur == "ad" else None
+            if (ad is None or not _IC_NOT_ADI.match(ad) or i == 0
+                    or b[i - 1][3] not in "{," or i + 2 >= n or b[i + 1][3] != ":"):
+                i += 1
+                continue
+            j, derin = i + 2, 0
+            while j < n:
+                y = b[j][3]
+                if y in ("{", "[", "("):
+                    derin += 1
+                elif y in ("}", "]", ")"):
+                    if derin == 0:
+                        break
+                    derin -= 1
+                elif y == "," and derin == 0:
+                    break
+                j += 1
+            if j >= n or j == i + 2 or b[j][3] not in (",", "}"):
+                raise ValueError("değerin sonu bulunamadı")
+            # Değer yalnız veri olabilir: tek dizge/dizi/nesne/sayı ya da "a" + "b".
+            if b[i + 2][0] not in ("dizge", "sayi") and b[i + 2][3] not in ("[", "{") \
+                    and b[i + 2][3] not in ("null", "true", "false"):
+                raise ValueError("beklenmeyen değer")
+            if b[j][3] == ",":
+                kesilecek.append((bas, b[j][2]))
+                i = j + 1
+            else:                       # son alan: önceki virgül kalır (JS'te geçerli)
+                kesilecek.append((bas, b[j - 1][2]))
+                i = j
+        parca, once = [], 0
+        for bas, son in kesilecek:
+            parca.append(metin[once:bas])
+            once = son
+        parca.append(metin[once:])
+        return "".join(parca)
+    except ValueError:
+        return metin
+
+
 def _govde_kur(no, kaynaklar):
     """Paketin gövdesini üret — TEK kaynak, hem yazma hem birebir denetim için.
 
@@ -248,7 +338,7 @@ def _govde_kur(no, kaynaklar):
     parca = []
     for y in kaynaklar:
         parca.append("/* ==== %s ==== */\n" % y)
-        parca.append(_incelt(y, _oku_ham(y).decode("utf-8", "replace")))
+        parca.append(_ic_not_sil(_incelt(y, _oku_ham(y).decode("utf-8", "replace"))))
         parca.append(AYIRAC)
     return ("/* PAKET %02d — arac/paketle.py ile ÜRETİLDİ, ELLE DÜZENLENMEZ.\n"
             "   %d kaynak dosya, sırası index.html'deki sıradır.\n"

@@ -7,14 +7,14 @@
 // Portre görseli: assets/portreler/<id>.jpg (yoksa baş harfli rozet gösterilir)
 window.PADISAHLAR = [
   { id: "osman1",      ad: "Osman Gazi (I. Osman)",        from: "1299-01", to: "1324-03",
-    ic_not_to:"eski: 1326-04 = Bursa'nın teslimi (TDV orhan: \"2 Cemâziyelevvel 726 / 6 Nisan 1326\"), saltanat devri DEĞİL. TDV orhan: \"Orhan'ın beyliğe geliş tarihi Rebîülevvel 724'tür (Mart 1324).\" · osman-i künye \"(1302-1324)\". Gün yok, AY var (Rebîülevvel 724 ≈ 27 Şubat–27 Mart 1324 Jülyen) — UMIT-W4-DALGA3-1006",
+    
     dogum:"1257 (dolayı, kesin değil)",
-    olum:"1324", ic_not_olum:"eski: 1324-08-01 — ay/gün hiçbir TDV cümlesinde yok ve TDV orhan'ın beyliğe geliş tarihinden (Rebîülevvel 724 / Mart 1324) SONRAYA düşüyordu. TDV osman-i: \"Osman 724'te (1324) ölmüştür\" · orhan: Asporça vakfiyesi (Ramazan 723 / Eylül 1323) ile Rebîülevvel 724 (Mart 1324) arası. Yalnız yıl yazıldı (D210/D213) — UMIT-W4-DALGA2-1006",
+    olum:"1324", 
     olum_yer:"Bursa yakını",
     olum_sebep:"hastalık (nikris/gut, Osmanlı rivayetine göre)",
     baba:"Ertuğrul Gazi",
     tahta:"1299 (dolayı)",
-    saltanat_yil:25, ic_not_saltanat_yil:"TDV `osman-i` \"yirmi yedi yıl\" der; bu süre ~1297 tahta çıkışı gerektirir, kayıt \"1299 (dolayı)\" diyor — ÇELİŞKİ BEYANLI, çözülmedi. `saltanat_yil` türetilmiş alandır (ölçüldü: eski 27 = 1326 − 1299), `to:` düzeltilince 25'tir. ‖ eski: 27 — TDV osman-i \"Osmanlı rivayetine göre … yirmi yedi yıl hükümdarlık yapmıştı\" (RİVAYET sayısı). Dosya saltanat_yil'ı kaydın kendi from/to'sundan yazar (P3 kuralı): 1299-01 → 1324-03 = 25,2. TDV künyesi (1302-1324) ile 22 olurdu; from:1299-01 bu yamada DEĞİŞMEDİ",
+    saltanat_yil:25, 
     lakap:["Gazi"],
     esler:["Mal Hatun (Şeyh Edebâli'nin kızı)"],
     cocuk:{oglan:2},
@@ -22,7 +22,7 @@ window.PADISAHLAR = [
     + "zafer Osmanlı hanedanının 'kuruluş tarihi' sayılır; küçük bir "
     + "uc beyliğini, oğlu Orhan'ın devralacağı kalıcı bir devlete "
     + "dönüştürdü.",
-    yergi:"Kaynak azlığı yüzünden kişisel eleştiri/yergi bu döneme dair neredeyse hiç aktarılmamış.", ic_not_yergi:"eski: «Bulunamadı — …» · «TDV maddesi de bir değerlendirme sunmuyor»",
+    yergi:"Kaynak azlığı yüzünden kişisel eleştiri/yergi bu döneme dair neredeyse hiç aktarılmamış.", 
     tartisma:"Kuruluş dönemi TDV'nin kendi ifadesiyle kaynak "
     + "sıkıntılıdır: kronikler arasında soy kütükleri bile "
     + "tutarsızdır, kesin tarihler tartışmalıdır. 'Osman'ın rüyası' "
@@ -35,26 +35,26 @@ window.PADISAHLAR = [
     + "güvenilirliklerini sorgular.",
     kaynak:"TDV: osman-i" },
   { id: "orhan",       ad: "Orhan Gazi",                   from: "1324-03", to: "1362-03",
-    ic_not_from:"eski: 1326-04 — Bursa'nın teslimiyle (6 Nisan 1326) karıştırılmıştı. TDV orhan: \"Orhan'ın beyliğe geliş tarihi Rebîülevvel 724'tür (Mart 1324).\" · künye \"(1324-1362)\" — UMIT-W4-DALGA3-1006",
-    dogum:"1281 dolayı", ic_not_dogum:"çıkarılan: (TDV'de müstakil madde yok, tarih akademik icmâ)",
+    
+    dogum:"1281 dolayı", 
     dogum_yer:"Söğüt",
     olum:"1362-03-01",
     olum_yer:"Bursa",
-    olum_sebep:"kaynaklarda yaşlılıkla vefat dışında ayrıntı yok", ic_not_olum_sebep:"eski: bulunamadı — kaynaklarda yaşlılıkla vefat dışında ayrıntı yok",
+    olum_sebep:"kaynaklarda yaşlılıkla vefat dışında ayrıntı yok", 
     baba:"Osman Gazi",
     anne:"Mal Hatun",
-    tahta:"1324-03 (Rebîülevvel 724 — TDV orhan: \"Mart 1324\")", ic_not_tahta:"eski: 1326-04 (Bursa'nın fethiyle örtüşür)",
-    saltanat_yil:38, ic_not_saltanat_yil:"eski: 36 (1326-04'ten sayılmıştı); 1324-03 → 1362-03 = 38,0 · TDV künye (1324-1362)",
+    tahta:"1324-03 (Rebîülevvel 724 — TDV orhan: \"Mart 1324\")", 
+    saltanat_yil:38, 
     lakap:["Gazi"],
     esler:["Nilüfer Hatun (Bizanslı, Murad I'in annesi)","Theodora (Bizans prensesi, siyasi evlilik)"],
     cocuk:{oglan:5},
-    skandal:"", ic_not_skandal:"eski skandal: bulunamadı — kaynaklar bu denli erken dönem için kişisel skandal değil kurumsal genişleme kaydediyor.",
+    skandal:"", 
     ovgu:"Bursa'yı (1326) ve İznik'i (1331) fethederek beyliği devlete "
     + "dönüştürdü; ilk divan teşkilatını, ilk gümüş akçeyi ve ilk Osmanlı "
     + "külliyesini (Bursa) kurdu; Rumeli'ye ilk Osmanlı ayak basışı "
     + "(Çimpe Kalesi, 1352) onun döneminde oldu.",
-    yergi:"Dönem kaynaklarının azlığı yüzünden eleştirel bir değerlendirme aktarılmaz.", ic_not_yergi:"eski yergi: bulunamadı — TDV'nin türbe/câmi maddelerinde eleştirel bir değerlendirme yok, dönem kaynaklarının azlığı bunu zaten sınırlıyor.",
-    tartisma:"Doğum tarihi kesin değil; saltanatının başlangıcı da Bursa'nın fethiyle (1326) mi yoksa babasının 1324'teki vefatıyla mı başladığı kaynaklarda net ayrışmıyor.", ic_not_tartisma:"çıkarılan (ve bayat — `orhan` maddesi canlı): (TDV'de müstakil madde bulunmadığı için akademik icmâya dayanıyor)",
+    yergi:"Dönem kaynaklarının azlığı yüzünden eleştirel bir değerlendirme aktarılmaz.", 
+    tartisma:"Doğum tarihi kesin değil; saltanatının başlangıcı da Bursa'nın fethiyle (1326) mi yoksa babasının 1324'teki vefatıyla mı başladığı kaynaklarda net ayrışmıyor.", 
     tarihciler:"Erken dönem kaynak kıtlığı yüzünden Orhan Gazi genelde "
     + "'kurumsallaşmanın mimarı' olarak özetlenir; modern araştırmalar "
     + "onu babasının fetih hamlesini DEVLETE çeviren isim sayar.",
@@ -78,7 +78,7 @@ window.PADISAHLAR = [
     ovgu:"Osmanlı kaynakları onu âdil, hayır sever ve ömrünü gazâya adamış "
     + "bir hükümdar olarak anar; Rumeli'nin büyük bölümünü fethedip "
     + "devleti bir uc beyliğinden imparatorluğa taşıdı.",
-    yergi:"Kaynaklarda olumsuz bir değerlendirme aktarılmaz; çağdaş Bizans kaynakları bile onu övgüyle anar.", ic_not_yergi:"eski: Bulunamadı — TDV maddesinde olumsuz bir değerlendirmeye rastlanmadı;",
+    yergi:"Kaynaklarda olumsuz bir değerlendirme aktarılmaz; çağdaş Bizans kaynakları bile onu övgüyle anar.", 
     tartisma:"Kosova'da suikastin tam nasıl gerçekleştiği belirsiz: "
     + "Gazânâme'ye göre Murad cesetler arasında dolaşırken saklanan "
     + "Miloš Kobilović tarafından hançerlendi, ama olayın savaş "
@@ -106,7 +106,7 @@ window.PADISAHLAR = [
     + "için idam ettirdi. Aşırı hızlı ve saldırgan genişlemesi "
     + "çevresindeki beyleri Timur'a sığınmaya itti — bu da devletin "
     + "neredeyse sonunu getiren Ankara bozgununu hazırladı.",
-    tartisma:"TDV maddesi Ankara yenilgisinin sebebini derinlemesine açıklamıyor, yalnız bazı Anadolu beylerinin Timur'a sığındığını belirtiyor. Ölümü de tartışmalı: TDV 'esarette doğal sebeple' der; halk arasında yaygın zehirlenme ya da intihar rivayeti ise kaynaklarca desteklenmez.", ic_not_tartisma:"eski: ama halk arasında yaygın zehirlenme/intihar rivayeti maddede YOK — ikisi karıştırılmamalı.",
+    tartisma:"TDV maddesi Ankara yenilgisinin sebebini derinlemesine açıklamıyor, yalnız bazı Anadolu beylerinin Timur'a sığındığını belirtiyor. Ölümü de tartışmalı: TDV 'esarette doğal sebeple' der; halk arasında yaygın zehirlenme ya da intihar rivayeti ise kaynaklarca desteklenmez.", 
     tarihciler:"Klasik anlatı Ankara'yı Bayezid'in kendi aşırı "
     + "genişlemesine bağlar; bazı değerlendirmeler Timur'un "
     + "askerî-siyasi üstünlüğünü (beyleri kendi safına çekmesini) öne "
@@ -114,9 +114,9 @@ window.PADISAHLAR = [
     kaynak:"TDV: bayezid-i" },
   { id: "fetret",      ad: "Fetret Devri (taht mücadelesi)", from: "1402-07", to: "1413-07", ozel: true },
   { id: "mehmed1",     ad: "I. Mehmed (Çelebi)",           from: "1413-07", to: "1421-06",
-    ic_not_to:"eski to 1421-05 (Mayıs) TDV ile çelişiyordu: TDV «Mehmed I» ve «Murad II» ölüm ve cülûsu 23 Cemâziyelâhir 824 / 25 Haziran 1421 verir (ham metin 14 Ekim 2026 okundu); murad2.from 1421-06 ile bitiştirildi — TEYIT-KARAR-1014, Emre kararı.",
-    dogum:"788 (1386) veya 789 (1387) (iki rivayet)", ic_not_dogum:"eski: — TDV iki rivayeti de veriyor",
-    dogum_yer:"", ic_not_dogum_yer:"eski dogum_yer: bulunamadı — TDV maddesi doğum yeri belirtmiyor",
+    
+    dogum:"788 (1386) veya 789 (1387) (iki rivayet)", 
+    dogum_yer:"", 
     olum:"1421-06-25",
     olum_yer:"Edirne",
     olum_sebep:"hastalık (son yılında hastalanmıştı, doğal ölüm)",
@@ -126,7 +126,7 @@ window.PADISAHLAR = [
     + "1402'den beri Anadolu'da Tokat-Amasya-Bursa'ya hâkimdi)",
     saltanat_yil:8,
     lakap:["Çelebi","Kirişçi (Yunanca 'genç efendi'den)"],
-    esler:[], ic_not_esler:"eski esler: bulunamadı — TDV maddesinde eş adı geçmiyor, yalnız çocukları sayılıyor",
+    esler:[], 
     cocuk:{oglan:6,kiz:7},
     skandal:"Kardeşi Mûsâ Çelebi'yi Fetret'in son safhasında bertaraf etti; "
     + "yeğeni Orhan'ı (rakip taht iddiacısı) kör ettirip zindana attırdı; "
@@ -135,7 +135,7 @@ window.PADISAHLAR = [
     + "yeniden birleştirdi (1413); Bizans ve Balkan vasallarıyla barışı "
     + "sağladı, tımar-tahrir sistemini yeniden kurumsallaştırdı; Bursa'da "
     + "Yeşil Cami külliyesini, Edirne'de Eski Cami'yi tamamlattı.",
-    yergi:"Tahtı ele geçirme sürecinde Neşrî'ye göre kardeşi Îsâ Çelebi'yi yakalayıp Eskişehir'de öldürdü (Zachariadou ise Îsâ'yı Süleyman Çelebi'nin öldürdüğünü yazar); yeğeni Orhan kör edilip zindanda tutuldu; eski kazasker ve önemli bir tasavvuf hareketinin öncüsü olan Şeyh Bedreddin'i idam ettirdi.", ic_not_yergi:"KUTU-P1-1015: TDV mehmed-i Îsâ'nın katlini Neşrî'ye dayandırır ve Zachariadou'nun itirazını da verir; Orhan'ın körlüğünü edilgen anlatır, failini söylemez. Eski metin 'öldürttü / kör ettirdi … TDV bunu doğrudan kaydeder' diyordu — yumuşatıldı. ‖ çıkarılan: — TDV bunu doğrudan kaydeder.",
+    yergi:"Tahtı ele geçirme sürecinde Neşrî'ye göre kardeşi Îsâ Çelebi'yi yakalayıp Eskişehir'de öldürdü (Zachariadou ise Îsâ'yı Süleyman Çelebi'nin öldürdüğünü yazar); yeğeni Orhan kör edilip zindanda tutuldu; eski kazasker ve önemli bir tasavvuf hareketinin öncüsü olan Şeyh Bedreddin'i idam ettirdi.", 
     tartisma:"Şeyh Bedreddin isyanının niteliği tartışmalıdır: dinî-"
     + "toplumsal bir ihtilâl hareketi mi, yoksa taht rakipliği mi olduğu "
     + "tarihçiler arasında tartışılır. Ayrıca kardeşi Mustafa'nın gerçek "
@@ -157,7 +157,7 @@ window.PADISAHLAR = [
     anne:"cariye (bazı kaynaklarda Şehzade Hatun)",
     tahta:"1421-06-25 (ilk saltanat); 1446-05 (ikinci saltanat)",
     saltanat_yil:23,   // yalnız 1. saltanat (1421-06 → 1444-08); 2. saltanat kendi kaydında (5) — dosya saltanat BAŞINA yazar
-    lakap:[], ic_not_lakap:"eski lakap: bulunamadı — TDV maddesinde 'Hüdavendigâr' (dedesi I. Murad'ın lakabı) dışında kendine özgü bir lakap zikredilmiyor",
+    lakap:[], 
     esler:["Hatice Halime Hatun (İsfendiyaroğlu)","Mara Branković (Sırp "
     + "prensesi, 1435 — siyasi evlilik, kaynaklara göre gerdek yapılmadı)",
     "Hüma Hatun (II. Mehmed'in annesi)"],
@@ -180,19 +180,19 @@ window.PADISAHLAR = [
     + "Osmanlı veraset sisteminin esnekliğine örnek gösterir.",
     kaynak:"TDV: murad-ii" },
   { id: "mehmed2",     ad: "II. Mehmed (1. saltanatı)",    from: "1444-08", to: "1446-05",
-    ic_not_to:"eski: 1446-09 — dosya içinde 1446-05/08/09 üç ay çelişiyordu. Buçuktepe Vak'ası: II. Murad 8 Safer 850 (5 Mayıs 1446) Manisa'dan yola çıkıp ikinci saltanatına başladı (TDV murad-ii, TDV bucuktepe-vakasi; OLAYLAR_EK5 1446-05-05).",
+    
     dogum:"1432-03-30",
     dogum_yer:"Edirne",
     olum:"1481-05-03",
     olum_yer:"Hünkârçayırı, Gebze yakını",
-    olum_sebep:"sefer yolunda ani ölüm (nikris/gut; zehirlenme iddiası belgeyle desteklenmez)", ic_not_olum_sebep:"eski: zehirlenme iddiası TDV'de doğrulanmadı",
+    olum_sebep:"sefer yolunda ani ölüm (nikris/gut; zehirlenme iddiası belgeyle desteklenmez)", 
     baba:"II. Murad",
     anne:"Hüma Hatun",
     tahta:"1444-08 (babası II. Murad tahttan çekilip onu 'kaymakam ederek' "
     + "12 yaşında tahta oturttu; henüz 'Fâtih' değil, resmî unvanı "
     + "'Mehmed Çelebi Sultan'dı)",
     saltanat_yil:2,
-    lakap:["henüz yok ('Fâtih' lakabını 1453 fethinden sonra kazandı)"], ic_not_lakap:"eski lakap: bulunamadı — 'Fâtih' lakabını 1453 fetihten SONRA kazandı, bu dönemde henüz kullanılmıyordu",
+    lakap:["henüz yok ('Fâtih' lakabını 1453 fethinden sonra kazandı)"], 
     esler:["yok — bu dönemde henüz evli değildi (Sitti Hatun ile evliliği "
     + "Kasım-Aralık 1450'de, ikinci saltanatından hemen önce)"],
     cocuk:{oglan:"yok — bu dönemde çocuğu yoktu"},
@@ -222,7 +222,7 @@ window.PADISAHLAR = [
     + "karşı) güçlendirme kararı burada oluşmuştur.",
     kaynak:"TDV: mehmed-ii" },
   { id: "murad2",      ad: "II. Murad (2. saltanatı)",     from: "1446-05", to: "1451-02",
-    ic_not_from:"eski: 1446-09 — TDV murad-ii: 8 Safer 850 (5 Mayıs 1446) Manisa'dan acele yola çıktı (Buçuktepe Vak'ası).",
+    
     dogum:"1404-06 dolayı",
     dogum_yer:"Amasya",
     olum:"1451-02-03",
@@ -234,7 +234,7 @@ window.PADISAHLAR = [
     + "Mehmed'in devleti idare edemediği anlaşılınca, yeniçerilerin "
     + "desteğiyle ikinci kez tahta çıktı)",
     saltanat_yil:5,
-    lakap:[], ic_not_lakap:"eski lakap: bulunamadı — TDV maddesinde 'Hüdavendigâr' (dedesi I. Murad'ın lakabı) dışında kendine özgü bir lakap zikredilmiyor",
+    lakap:[], 
     esler:["Hatice Halime Hatun (İsfendiyaroğlu)","Mara Branković (Sırp "
     + "prensesi, 1435 — siyasi evlilik, kaynaklara göre gerdek yapılmadı)",
     "Hüma Hatun (II. Mehmed'in annesi)"],
@@ -263,7 +263,7 @@ window.PADISAHLAR = [
     dogum_yer:"Edirne",
     olum:"1481-05-03",
     olum_yer:"Hünkârçayırı, Gebze yakını",
-    olum_sebep:"sefer yolunda ani ölüm (nikris/gut; zehirlenme iddiası belgeyle desteklenmez)", ic_not_olum_sebep:"eski: zehirlenme iddiası TDV'de doğrulanmadı",
+    olum_sebep:"sefer yolunda ani ölüm (nikris/gut; zehirlenme iddiası belgeyle desteklenmez)", 
     baba:"II. Murad",
     anne:"Hüma Hatun",
     tahta:"1451-02-18",
@@ -327,7 +327,7 @@ window.PADISAHLAR = [
     + "seferlerini finanse ettiğini savunur.",
     kaynak:"TDV: bayezid-ii" },
   { id: "selim1",      ad: "I. Selim (Yavuz)",             from: "1512-04", to: "1520-09",
-    dogum:"1470 dolayı (rivayetler 1467-68 ya da 1470 der)", ic_not_dogum:"eski dogum: 1470 (dolayı — TDV iki rivayet verir: 1467-68 ya da 1470)",
+    dogum:"1470 dolayı (rivayetler 1467-68 ya da 1470 der)", 
     dogum_yer:"Amasya",
     olum:"1520-09-21",
     olum_yer:"Çorlu",
@@ -349,7 +349,7 @@ window.PADISAHLAR = [
     yergi:"Tahta çıkışı babasına ve kardeşlerine karşı bir güç "
     + "mücadelesiyle oldu; sert mizacı yüzünden 'Yavuz' lakabını aldı, "
     + "devlet güvenliği için şiddeti tereddütsüz kullandığı anlatılır.",
-    tartisma:"Kızılbaş kırımının '40.000' rakamı TDV'ye göre ABARTILI — kovuşturulanlar çoğunlukla propagandacı ve tekke mensubuydu, çoğu idam değil sürgün edildi. Halifeliği Memlük'ten devraldığı iddiası da güvenilir bir belgeye dayanmaz, sonraki dönemin bir anlatısı olabilir.", ic_not_tartisma:"eski: TDV'de güvenilir belgeye dayanmıyor",
+    tartisma:"Kızılbaş kırımının '40.000' rakamı TDV'ye göre ABARTILI — kovuşturulanlar çoğunlukla propagandacı ve tekke mensubuydu, çoğu idam değil sürgün edildi. Halifeliği Memlük'ten devraldığı iddiası da güvenilir bir belgeye dayanmaz, sonraki dönemin bir anlatısı olabilir.", 
     tarihciler:"Klasik anlatı onu kısa sürede en büyük toprak kazanan "
     + "padişah sayar; modern araştırmalar Kızılbaş politikasının "
     + "rakamlarını ve halifelik efsanesinin ne zaman/nasıl oluştuğunu "
@@ -398,7 +398,7 @@ window.PADISAHLAR = [
     anne:"Hürrem Sultan",
     tahta:"1566-09-24",
     saltanat_yil:8,
-    lakap:["resmî lakabı yok (popüler 'Sarı Selim' ve 'Sarhoş Selim' adlandırmaları resmî lakap değildir)"], ic_not_lakap:"eski lakap: bulunamadı — popüler 'Sarı Selim' (saç rengi) ve 'Sarhoş Selim' adlandırmaları TDV maddesinde resmî bir lakap olarak geçmiyor (bkz. tartışma)",
+    lakap:["resmî lakabı yok (popüler 'Sarı Selim' ve 'Sarhoş Selim' adlandırmaları resmî lakap değildir)"], 
     esler:["Nurbanu Sultan"],
     cocuk:{oglan:"en az 8 (yalnız III. Murad hayatta kaldı, kardeşleri "
     + "onun cülûsunda boğduruldu)",kiz:4},
@@ -423,14 +423,14 @@ window.PADISAHLAR = [
   { id: "murad3",      ad: "III. Murad",                   from: "1574-12", to: "1595-01",
     dogum:"1546-07-04",
     dogum_yer:"Bozdağ yaylağı (Manisa yakını)",
-    olum:"1595-01-17", ic_not_olum:"KUTU-P1-1015: eski 1595-01-16. TDV murad-iii (Bekir Kütükoğlu): '6 Cemâziyelevvel 1003 / 17 Ocak 1595'.",
+    olum:"1595-01-17", 
     olum_yer:"İstanbul",
     olum_sebep:"soğuk algınlığı sonrası hastalık",
     baba:"II. Selim",
     anne:"Nurbânû Sultan (Venedikli, asıl adı Cecilia Baffo)",
     tahta:"1574-12-22",
     saltanat_yil:20,
-    lakap:[], ic_not_lakap:"eski lakap: bulunamadı — TDV maddesinde kendine özgü bir lakap zikredilmiyor",
+    lakap:[], 
     esler:["Safiye Sultan (hasekisi, III. Mehmed'in annesi)"],
     cocuk:{oglan:"en az 20 (kaynaklarda 49 çocuk rivayeti de var)"},
     skandal:"49 çocuğu ve yedi hamile cariyesi olduğu rivayet edilir — "
@@ -452,14 +452,14 @@ window.PADISAHLAR = [
   { id: "mehmed3",     ad: "III. Mehmed",                  from: "1595-01", to: "1603-12",
     dogum:"1566-05-26",
     dogum_yer:"Manisa",
-    olum:"1603-12-20", ic_not_olum:"Emre kararı 15 Ekim 2026 (KARARLAR-EMRE-1015 #2): vefat 20 Aralık 1603. TDV KENDİYLE ÇELİŞİR: mehmed-iii \"14 Receb'de (18 Aralık) hastalığı iyice artmış ve 16 Receb'de (20 Aralık) vefat etmiştir\" · ahmed-i \"Babasının 18 Receb 1012'de (22 Aralık 1603) ölümü üzerine on dört yaşında tahta geçti\". Padişahın kendi maddesi esas alındı; eski değer 1603-12-22 (ahmed-i) — KUTU-VERI-1015",
+    olum:"1603-12-20", 
     olum_yer:"İstanbul",
     olum_sebep:"mide rahatsızlığı / kalp krizi (kaynaklar netleşmiyor)",
     baba:"III. Murad",
     anne:"Safiye Sultan (Arnavut asıllı)",
-    tahta:"1595-01-27", ic_not_tahta:"KUTU-P1-1015: eski 1595-01-16 (babasının vefat günü sanılmıştı). TDV mehmed-iii: İstanbul'a ulaşıp 16 Cemâziyelevvel 1003 / 27 Ocak 1595 Cuma günü tahta çıktı (kronoloji olaylar_ek7 1595-01-27 maddesiyle aynı).",
+    tahta:"1595-01-27", 
     saltanat_yil:9,
-    lakap:[], ic_not_lakap:"eski lakap: bulunamadı — TDV maddesinde kendine özgü bir lakap zikredilmiyor",
+    lakap:[], 
     esler:["Handan Sultan (I. Ahmed'in annesi)","Halime Sultan (Şehzade "
     + "Mahmud'un annesi)"],
     cocuk:{oglan:"en az 2 (I. Ahmed hayatta kalıp tahta çıktı; Şehzade "
@@ -489,7 +489,7 @@ window.PADISAHLAR = [
     olum_sebep:"mide hastalığı, 28 yaşında",
     baba:"III. Mehmed",
     anne:"Handan Sultan",
-    tahta:"1603-12-22", ic_not_tahta:"Cülus günü TDV'de ayrıca verilmez; ahmed-i \"Babasının 18 Receb 1012'de (22 Aralık 1603) ölümü üzerine … tahta geçti\" der. III. Mehmed'in vefatı Emre kararıyla 20 Aralık (TDV mehmed-iii) alındı; cülus günü bu yüzden kaynakta tek başına tanıklı değil, eski değer korundu — çelişki beyanlı (KUTU-VERI-1015)",
+    tahta:"1603-12-22", 
     saltanat_yil:14,
     lakap:["Bahtî (şiirlerinde kullandığı mahlası)"],
     esler:["Kösem Sultan (Mahpeyker)","Mahfiruz Hatun"],
@@ -516,13 +516,13 @@ window.PADISAHLAR = [
     dogum_yer:"Manisa",
     olum:"1639-01-20",
     olum_yer:"Topkapı Sarayı (kafeste, kapalı tutulduğu oda)",
-    olum_sebep:"TDV'nin aktardığı çağdaş kayıt 'ecel-i tabîî' (doğal ölüm) der; IV. Murad'ın (yeğeni) rolü olduğuna dair bir rivayet de vardır ancak bu rivayet belgeyle desteklenmez.", ic_not_olum_sebep:"eski: ama TDV bunu doğrulamaz, yalnız aktarır.",
+    olum_sebep:"TDV'nin aktardığı çağdaş kayıt 'ecel-i tabîî' (doğal ölüm) der; IV. Murad'ın (yeğeni) rolü olduğuna dair bir rivayet de vardır ancak bu rivayet belgeyle desteklenmez.", 
     baba:"III. Mehmed",
     anne:"Abaza asıllı bir câriye; adı TDV'de bilinmiyor",
     tahta:"1617-11-22",
     saltanat_yil:0.3,
-    lakap:["resmî lakabı yok (halk ve tekke çevreleri onu 'pâdişâh-ı velî' diye anıyordu; bu, aklî durumuna yüklenen dinî-mânevî bir yakıştırmaydı)"], ic_not_lakap:"eski lakap: bulunamadı — …",
-    esler:["adları bilinmiyor; bazı Batı kaynaklarına göre kadınlara hiç yaklaşmadı"], ic_not_esler:"eski esler: bulunamadı — TDV'de eş adı geçmiyor; bazı Batı kaynaklarına göre kadınları yatağına hiç yaklaştırmadı.",
+    lakap:["resmî lakabı yok (halk ve tekke çevreleri onu 'pâdişâh-ı velî' diye anıyordu; bu, aklî durumuna yüklenen dinî-mânevî bir yakıştırmaydı)"], 
+    esler:["adları bilinmiyor; bazı Batı kaynaklarına göre kadınlara hiç yaklaşmadı"], 
     cocuk:{oglan:"yok — TDV: 'çocuğu olmamıştır'."},
     skandal:"Şeyhülislâm Hocazâde Esad Efendi ve kaymakam Sofu Mehmed "
     + "Paşa, geçerli veraset usulünün (baba-oğul) dışına çıkarak I. "
@@ -561,7 +561,7 @@ window.PADISAHLAR = [
     tahta:"1618-02-26",
     saltanat_yil:4,
     lakap:["Genç"],
-    esler:[], ic_not_esler:"eski esler: bulunamadı — TDV maddesinde eş adı geçmiyor",
+    esler:[], 
     cocuk:{oglan:"yok — 17-18 yaşında öldürüldüğü için çocuğu olmadı"},
     skandal:"Osmanlı tarihinde bir padişahın kendi yeniçerileri tarafından "
     + "resmen tahttan indirilip öldürüldüğü İLK örnektir — bu olay "
@@ -589,14 +589,14 @@ window.PADISAHLAR = [
     dogum_yer:"Manisa",
     olum:"1639-01-20",
     olum_yer:"Topkapı Sarayı (kafeste, kapalı tutulduğu oda)",
-    olum_sebep:"TDV'nin aktardığı çağdaş kayıt 'ecel-i tabîî' (doğal ölüm) der; IV. Murad'ın (yeğeni) rolü olduğuna dair bir rivayet de vardır ancak bu rivayet belgeyle desteklenmez.", ic_not_olum_sebep:"eski: ama TDV bunu doğrulamaz, yalnız aktarır.",
+    olum_sebep:"TDV'nin aktardığı çağdaş kayıt 'ecel-i tabîî' (doğal ölüm) der; IV. Murad'ın (yeğeni) rolü olduğuna dair bir rivayet de vardır ancak bu rivayet belgeyle desteklenmez.", 
     baba:"III. Mehmed",
     anne:"Abaza asıllı bir câriye; adı TDV'de bilinmiyor",
     tahta:"1622-05-20 (yeniçeri ve sipahilerin, yeğeni II. Osman'ı "
     + "katlettiği isyanın ardından onu tekrar tahta çıkarmasıyla)",
     saltanat_yil:1.3,
-    lakap:["resmî lakabı yok (halk ve tekke çevreleri onu 'pâdişâh-ı velî' diye anıyordu; bu, aklî durumuna yüklenen dinî-mânevî bir yakıştırmaydı)"], ic_not_lakap:"eski lakap: bulunamadı — …",
-    esler:[], ic_not_esler:"eski esler: bulunamadı — TDV'de eş adı geçmiyor",
+    lakap:["resmî lakabı yok (halk ve tekke çevreleri onu 'pâdişâh-ı velî' diye anıyordu; bu, aklî durumuna yüklenen dinî-mânevî bir yakıştırmaydı)"], 
+    esler:[], 
     cocuk:{oglan:"yok — TDV: 'çocuğu olmamıştır'."},
     skandal:"Yeğeni II. Osman'ın yeniçeriler tarafından katledilmesinin "
     + "('Genç Osman'ın Şehadeti') hemen ardından tahta çıkarıldı. Annesi "
@@ -635,15 +635,15 @@ window.PADISAHLAR = [
     anne:"Kösem Sultan",
     tahta:"1623-09-10",
     saltanat_yil:17,
-    lakap:[], ic_not_lakap:"eski lakap: bulunamadı — TDV maddesinde kendine özgü bir lakap zikredilmiyor",
-    esler:[], ic_not_esler:"eski esler: bulunamadı — TDV maddesinde eş adı verilmiyor",
+    lakap:[], 
+    esler:[], 
     cocuk:{oglan:"5 bilinen (Süleyman, Mehmed, Alâeddin, Ahmed, Mahmud — "
     + "hepsi kendisinden ÖNCE öldü, bu yüzden taht son sağ kalan erkek "
     + "olan kardeşi İbrahim'e kaldı; Evliya Çelebi toplam çocuk sayısını "
     + "32 verir ama TDV bunu abartılı bulup 'tesbit edilebilenler' "
     + "toplamını ~16 olarak sayar)",kiz:"en az 3 (Kaya İsmihan, Rukiye, "
     + "Hafize Sultan)"},
-    skandal:"Tütün, kahve ve içkiyi halka yasaklarken kendisi 'aşırı içki düşkünü' olarak anılır.", ic_not_skandal:"çıkarılan: — TDV bu çelişkiyi doğrudan kaydeder.",
+    skandal:"Tütün, kahve ve içkiyi halka yasaklarken kendisi 'aşırı içki düşkünü' olarak anılır.", 
     ovgu:"11 yaşında tahta çıktığı yılların otorite boşluğunu 20'li "
     + "yaşlarında sert bir disiplinle kapattı; Revan (1635) ve "
     + "Bağdat'ı (1638) fethetti, yeniçeri ocağını ıslah etti, devlette "
@@ -652,7 +652,7 @@ window.PADISAHLAR = [
     + "idam ettirdi; bir şeyhülislamı idam ettiren ilk padişahtı. "
     + "Tütün-kahve-içki yasağını, kendisi içki düşkünüyken, ölümle "
     + "cezalandıracak sertlikte uyguladı.",
-    tartisma:"Sertliği tarihçiler arasında ikiye ayrılan bir konu: kimileri keyfî şiddet sayar, kimileri o dönemin kaosunu bitiren TEK etkili yöntem olduğunu, düzeni ve güvenliği getirdiğini savunur.", ic_not_tartisma:"çıkarılan: — TDV ikisini de kaydeder, taraf tutmaz.",
+    tartisma:"Sertliği tarihçiler arasında ikiye ayrılan bir konu: kimileri keyfî şiddet sayar, kimileri o dönemin kaosunu bitiren TEK etkili yöntem olduğunu, düzeni ve güvenliği getirdiğini savunur.", 
     tarihciler:"Klasik anlatı onu güçlü iradeli, zeki ama aşırı sert bir "
     + "hükümdar sayar; modern değerlendirmeler yasaklarının kendi "
     + "alışkanlıklarıyla çelişkisini ve idamların ölçeğini eleştirel "
@@ -667,7 +667,7 @@ window.PADISAHLAR = [
     anne:"Kösem Sultan",
     tahta:"1640-02-09",
     saltanat_yil:8,
-    lakap:["resmî lakabı yok (popüler 'Deli İbrahim' adlandırması kişisel yazışmalarıyla örtüşmediği için sorgulanır)"], ic_not_lakap:"eski lakap: bulunamadı — popüler 'Deli İbrahim' adlandırması TDV maddesinde resmî bir lakap olarak geçmiyor, tam tersine TDV bu nitelemeyi kişisel yazışmalarıyla örtüşmediği için sorguluyor (bkz. tartışma)",
+    lakap:["resmî lakabı yok (popüler 'Deli İbrahim' adlandırması kişisel yazışmalarıyla örtüşmediği için sorgulanır)"], 
     esler:["Turhan Hatice Sultan (IV. Mehmed'in annesi)","Sâliha Dilâşûb "
     + "Sultan (II. Süleyman'ın annesi)","Muazzez Sultan (II. Ahmed'in "
     + "annesi)"],
@@ -746,8 +746,8 @@ window.PADISAHLAR = [
     + "yaklaşık 40 yıl kapalı tutulduğu Şimşirlik'ten çıkarılarak — "
     + "önce öldürüleceğini sanıp direnmişti)",
     saltanat_yil:3.7,
-    lakap:[], ic_not_lakap:"eski lakap: bulunamadı",
-    esler:["altı kadını olduğu belirtilir; adları bilinmiyor"], ic_not_esler:"eski: TDV isim vermiyor",
+    lakap:[], 
+    esler:["altı kadını olduğu belirtilir; adları bilinmiyor"], 
     cocuk:{oglan:"yok — TDV: 'çocuğu olmayan veya yaşamayan'"},
     skandal:"Tahta çıkarılacağı bildirildiğinde öldürüleceğini sanıp "
     + "'kırk yıldır her gün ölmektense bir gün evvel ölmek yeğdir' diyerek "
@@ -778,7 +778,7 @@ window.PADISAHLAR = [
     kaynak:"TDV: suleyman-ii" },
   { id: "ahmed2",      ad: "II. Ahmed",                    from: "1691-06", to: "1695-02",
     dogum:"1643-02-25",
-    dogum_yer:"", ic_not_dogum_yer:"eski dogum_yer: bulunamadı — TDV maddesi doğum yeri belirtmiyor",
+    dogum_yer:"", 
     olum:"1695-02-06",
     olum_yer:"Edirne",
     olum_sebep:"istiskā (ödem), 52 yaşında",
@@ -787,8 +787,8 @@ window.PADISAHLAR = [
     tahta:"1691-06-23 (49 yaşında, Edirne'de, kardeşi II. Süleyman'ın "
     + "ölümü üzerine)",
     saltanat_yil:3.7,
-    lakap:[], ic_not_lakap:"eski lakap: bulunamadı",
-    esler:[], ic_not_esler:"eski esler: bulunamadı — TDV maddesinde eş adı geçmiyor",
+    lakap:[], 
+    esler:[], 
     cocuk:{oglan:"bulunamadı — TDV maddesinde çocuk bilgisi geçmiyor"},
     skandal:"Reâyâyı sık değişen mültezimlerin keyfî davranışlarından "
     + "korumak için 1695'te ihdas ettiği 'mâlikâne' (ömür boyu iltizam) "
@@ -817,7 +817,7 @@ window.PADISAHLAR = [
   { id: "mustafa2",    ad: "II. Mustafa",                  from: "1695-02", to: "1703-08",
     dogum:"1664-06-02",
     dogum_yer:"Edirne",
-    olum:"1703-12-29 (muhtemelen)", ic_not_olum:"eski: (muhtemelen — TDV kesin tarihte 'muhtemelen' der)",
+    olum:"1703-12-29 (muhtemelen)", 
     olum_yer:"Edirne",
     olum_sebep:"istiskā ve mesane hastalıkları, tahttan indirilmenin "
     + "verdiği üzüntüyle ağırlaşarak",
@@ -828,7 +828,7 @@ window.PADISAHLAR = [
     saltanat_yil:8.5,
     lakap:["Gazi (1695'teki Lippa fethi ve Buldur zaferinin ardından "
     + "verildi)"],
-    esler:[], ic_not_esler:"eski esler: bulunamadı — TDV maddesinde eş adı geçmiyor",
+    esler:[], 
     cocuk:{oglan:"bulunamadı — TDV maddesinde çocuk bilgisi geçmiyor"},
     skandal:"Hocası Şeyhülislâm Feyzullah Efendi'nin devlet işlerine "
     + "aşırı karışması ve sadrazam atamalarını yönlendirmesi, 1703 "
@@ -873,7 +873,7 @@ window.PADISAHLAR = [
     tahta:"1703-08-22 (Edirne Vak'ası'nda ağabeyi II. Mustafa'nın tahttan "
     + "indirilmesi üzerine)",
     saltanat_yil:27,
-    lakap:["resmî lakabı yok (dönemi 'Lâle Devri' diye anılır; bu kişisel bir lakap değil, dönem adıdır)"], ic_not_lakap:"eski lakap: bulunamadı — …",
+    lakap:["resmî lakabı yok (dönemi 'Lâle Devri' diye anılır; bu kişisel bir lakap değil, dönem adıdır)"], 
     esler:["Mihrişah Emine Sultan (III. Mustafa'nın annesi)","Rabia Şermi "
     + "Kadın (I. Abdülhamid'in annesi)"],
     cocuk:{oglan:"en az 10 (çoğu çocuk yaşta öldü; yalnız III. Mustafa ve "
@@ -912,7 +912,7 @@ window.PADISAHLAR = [
     tahta:"1730-10-02 (Patrona Halil İsyanı sonrası)",
     saltanat_yil:24,
     lakap:["Gazi (Tebriz'in geri alınmasının ardından verildi)"],
-    esler:[], ic_not_esler:"eski esler: bulunamadı — TDV maddesinde eş adı geçmiyor",
+    esler:[], 
     cocuk:{oglan:"yok — TDV'de çocuk bilgisi yok; hayatta kalan çocuğu olmadığı, "
     + "tahtın kardeşi III. Osman'a geçtiği bilinir"},
     skandal:"27 yıl kafeste (şehzade hapsinde) geçirdikten sonra tahta "
@@ -943,7 +943,7 @@ window.PADISAHLAR = [
     anne:"Şehsuvar Vâlide Sultan",
     tahta:"1754-12-13",
     saltanat_yil:3,
-    lakap:["resmî lakabı yok (hutbelerde yalnız 'sultânü'l-berreyn ve'l-bahreyn' unvanı okundu)"], ic_not_lakap:"eski lakap: bulunamadı — …",
+    lakap:["resmî lakabı yok (hutbelerde yalnız 'sultânü'l-berreyn ve'l-bahreyn' unvanı okundu)"], 
     esler:["Leylâ (başkadınefendi)","Zevki (üçüncü kadınefendi)","Ferhunde "
     + "Emine (dördüncü kadınefendi)"],
     cocuk:{oglan:"yok — TDV: 'çocuğu olmamış, böylece yaklaşık otuz yıl sarayda "
@@ -951,7 +951,7 @@ window.PADISAHLAR = [
     skandal:"Tahta çıkmadan önce yaklaşık elli yıl Şimşirlik Dairesi'nde "
     + "kaldı; TDV'ye göre Osmanlı tarihinde en uzun süre Şimşirlik'te kalan "
     + "şehzadedir — elli beş yaşında tahta çıktı.",
-    ic_not_skandal:"KUTU-P1-1015: eski '53 yıl … 58 yaşında' TDV osman-iii'nin kendi sayılarıydı ama aynı maddenin verdiği doğum (3 Ocak 1699) ve cülûs (13 Aralık 1754) günleriyle hesap 55 yaş eder; Şimşirlik süresi 1703'ten sayılınca ~51 yıldır. TDV'nin iç çelişkisi yüzünden sayı yerine yaklaşık ifade yazıldı, yaş tarihlerden hesaplandı.",
+    
     ovgu:"Nuruosmaniye Camii külliyesini tamamlatıp açtırdı (1755), "
     + "Üsküdar'da İhsaniye mahallesini kurdurdu, ilk Osmanlı-Danimarka "
     + "antlaşmasını imzaladı (1756).",
@@ -1007,7 +1007,7 @@ window.PADISAHLAR = [
     anne:"Rabia Şermi Sultan",
     tahta:"1774-01-21 (ağabeyi III. Mustafa'nın ölümü üzerine)",
     saltanat_yil:15,
-    lakap:[], ic_not_lakap:"eski lakap: bulunamadı — TDV maddesinde kendine özgü bir lakap zikredilmiyor",
+    lakap:[], 
     esler:["Nakşidil Sultan (II. Mahmud'un annesi)","Ayşe Sineperver "
     + "Sultan (IV. Mustafa'nın annesi)"],
     cocuk:{oglan:7,kiz:12},
@@ -1042,7 +1042,7 @@ window.PADISAHLAR = [
     tahta:"1789-04-07",
     saltanat_yil:18,
     lakap:["İlhâmî (şiirlerinde kullandığı mahlası)"],
-    esler:[], ic_not_esler:"eski esler: bulunamadı — TDV maddesinde eş adı geçmiyor",
+    esler:[], 
     cocuk:{oglan:"fiilen yok — Ahmed adını verdiği bir oğlu doğdu ama kısa "
     + "sürede öldü; TDV 'çocuğu olmamasından kaynaklanan bir sevgiyle "
     + "yeğenlerine yumuşak davrandığını' yazar"},
@@ -1054,7 +1054,7 @@ window.PADISAHLAR = [
     + "olmadığı, 'su gibi' bir mizaç sergilediği aktarılır; "
     + "yeniçerilerin direnişini kıramadı, 1806 Edirne Vakası'nda "
     + "askere alım girişimi başarısız oldu.",
-    tartisma:"Sık karıştırılan iki tarih: tahttan indirilmesi (Mayıs 1807, Kabakçı Mustafa isyanı) ile öldürülmesi (Temmuz 1808, Alemdar Mustafa Paşa'nın onu yeniden tahta çıkarma girişimi sırasında) iki ayrı olaydır, aralarında bir yıldan fazla var.", ic_not_tartisma:"eski: ⚠️ ve büyük harfli vurgular",
+    tartisma:"Sık karıştırılan iki tarih: tahttan indirilmesi (Mayıs 1807, Kabakçı Mustafa isyanı) ile öldürülmesi (Temmuz 1808, Alemdar Mustafa Paşa'nın onu yeniden tahta çıkarma girişimi sırasında) iki ayrı olaydır, aralarında bir yıldan fazla var.", 
     tarihciler:"Klasik anlatı onu reformların 'öncü şehidi' sayar; "
     + "modern değerlendirmeler reform vizyonunun gücünü kabul edip "
     + "uygulama zaafını (yeniçeri direnişini yönetememe) ayrı bir "
@@ -1072,8 +1072,8 @@ window.PADISAHLAR = [
     tahta:"1807-05-29 (Kabakçı Mustafa isyanıyla III. Selim'in tahttan "
     + "indirilmesi üzerine)",
     saltanat_yil:1,
-    lakap:[], ic_not_lakap:"eski lakap: bulunamadı — TDV maddesinde kendine özgü bir lakap zikredilmiyor",
-    esler:[], ic_not_esler:"eski esler: bulunamadı — TDV maddesinde eş adı geçmiyor",
+    lakap:[], 
+    esler:[], 
     cocuk:{oglan:"bulunamadı — TDV maddesinde çocuk bilgisi yok"},
     skandal:"1808'de Alemdar Mustafa Paşa III. Selim'i yeniden tahta "
     + "çıkarmak için İstanbul'a yürüyünce, Mustafa hem III. Selim'i hem "
@@ -1099,14 +1099,14 @@ window.PADISAHLAR = [
     kaynak:"TDV: mustafa-iv" },
   { id: "mahmud2",     ad: "II. Mahmud",                   from: "1808-07", to: "1839-07",
     dogum:"1785-07-20",
-    olum:"1839-06-28", ic_not_olum:"KUTU-P1-1015: eski 1839-07-01 = cenazenin Topkapı'ya getirildiği ve Abdülmecid'in cülûs günü. TDV mahmud-ii--osmanli (Kemal Beydilli, Münch'e dayanarak): 28 Haziran'da vefat etti, ölüm 30 Haziran'a kadar gizlendi, 1 Temmuz'da cenaze Topkapı'ya getirildi.",
+    olum:"1839-06-28", 
     olum_yer:"İstanbul",
-    olum_sebep:"teşhisi konulamamış hastalık; TDV son yıllarda aşırı içki kullanımının onu ölümcül sağlık sorunlarıyla karşı karşıya bıraktığını yazar", ic_not_olum_sebep:"KUTU-P1-1015: eski 'kaynaklarda belirtilmez (yaygın anlatıya göre verem)' — TDV'de verem geçmez; TDV hastalığa isabetli teşhis konulamadığını ve Avrupa'dan getirilen doktorların geç kaldığını yazar (Akyıldız'a atıfla). ‖ eski: bulunamadı — TDV özeti sebep belirtmiyor (yaygın anlatı verem der, doğrulanmamış)",
+    olum_sebep:"teşhisi konulamamış hastalık; TDV son yıllarda aşırı içki kullanımının onu ölümcül sağlık sorunlarıyla karşı karşıya bıraktığını yazar", 
     baba:"I. Abdülhamid",
     anne:"Nakşidil Sultan",
     tahta:"1808-07-28",
     saltanat_yil:31,
-    lakap:["resmî lakabı yok (muhalif çevrelerce reformları yüzünden 'Gâvur Padişah' diye anıldığı rivayet edilir)"], ic_not_lakap:"eski lakap: bulunamadı — …",
+    lakap:["resmî lakabı yok (muhalif çevrelerce reformları yüzünden 'Gâvur Padişah' diye anıldığı rivayet edilir)"], 
     esler:["Bezmiâlem Vâlide Sultan (Abdülmecid'in annesi)","Pertevniyal "
     + "Vâlide Sultan (Abdülaziz'in annesi)","Hoşyar Kadın"],
     cocuk:{oglan:"en az 8 (36 çocuğunun çoğu küçük yaşta öldü; yalnız "
@@ -1141,7 +1141,7 @@ window.PADISAHLAR = [
     anne:"Bezmiâlem Vâlide Sultan",
     tahta:"1839-07-01",
     saltanat_yil:22,
-    lakap:[], ic_not_lakap:"eski lakap: bulunamadı — TDV maddesinde kendine özgü bir lakap zikredilmiyor",
+    lakap:[], 
     esler:["Tîrimüjgân Kadınefendi (II. Abdülhamid'in annesi)","Şevkiefser "
     + "Kadınefendi (V. Murad'ın annesi — TDV: 'Şevkiefser')","Gülcemal "
     + "Kadınefendi (V. Mehmed'in annesi)","Gülüstü Kadınefendi (VI. "
@@ -1179,8 +1179,8 @@ window.PADISAHLAR = [
     anne:"Pertevniyal Vâlide Sultan",
     tahta:"1861-06-25 (ağabeyi Abdülmecid'in ölümü üzerine)",
     saltanat_yil:15,
-    lakap:[], ic_not_lakap:"eski lakap: bulunamadı — TDV maddesinde kendine özgü bir lakap zikredilmiyor",
-    esler:[], ic_not_esler:"eski esler: bulunamadı — TDV maddesinde ayrıntılı eş listesi verilmiyor",
+    lakap:[], 
+    esler:[], 
     cocuk:{oglan:"en az 2 bilinen (Yûsuf İzzeddin Efendi -veliaht- ve "
     + "Abdülmecid Efendi -imparatorluğun son halifesi olacaktı-)",
     kiz:"bulunamadı"},
@@ -1221,8 +1221,8 @@ window.PADISAHLAR = [
     tahta:"1876-05-30 (amcası Abdülaziz'in bir darbeyle tahttan "
     + "indirilmesi üzerine)",
     saltanat_yil:0.25,
-    lakap:[], ic_not_lakap:"eski lakap: bulunamadı — TDV maddesinde kendine özgü bir lakap zikredilmiyor",
-    esler:[], ic_not_esler:"eski esler: bulunamadı — TDV maddesinde eş adı geçmiyor",
+    lakap:[], 
+    esler:[], 
     cocuk:{oglan:"bulunamadı — TDV maddesinde çocuk bilgisi yer almıyor"},
     skandal:"1878'de Ali Suavi'nin önderliğinde bir grup, onu Çırağan "
     + "Sarayı'ndan çıkarıp yeniden tahta çıkarmak için baskın düzenledi "
@@ -1249,20 +1249,20 @@ window.PADISAHLAR = [
     + "heyeti iyileşme ihtimalini çok az buldu, İngiliz elçisinin tavsiyesiyle "
     + "muayene eden Viyanalı doktor Leidesdorf da olumsuz rapor verince hal'i "
     + "gündeme geldi. Ardından yirmi sekiz yıl Çırağan'da mahpus yaşadı.",
-    ic_not_tarihciler:"KUTU-P1-1015: eski metin 'modern değerlendirmeler bugünkü tıp diliyle akut stres bozukluğu ya da bipolar krize benzeyebilecek durum … II. Abdülhamid'in iktidarını sağlamlaştırmasına yaradı' diyordu; TDV murad-v (Cevdet Küçük) böyle bir tıbbî yorum ve hüküm içermez, kaynağı gösterilmemişti — TDV'nin kendi anlatımıyla değiştirildi.",
+    
     kaynak:"TDV: murad-v" },
   { id: "abdulhamid2", ad: "II. Abdülhamid",               from: "1876-08", to: "1909-04",
     dogum:"1842-09-21",
     dogum_yer:"İstanbul",
     olum:"1918-02-10",
     olum_yer:"Beylerbeyi Sarayı, İstanbul",
-    olum_sebep:"", ic_not_olum_sebep:"eski: bulunamadı — TDV maddesi sebep belirtmiyor",
+    olum_sebep:"", 
     baba:"Sultan Abdülmecid",
     anne:"Tîrimüjgân Kadınefendi",
     tahta:"1876-08-31",
     saltanat_yil:33,
     lakap:["Ulu Hakan (taraftarlarınca)"],
-    esler:[], ic_not_esler:"eski esler: bulunamadı — TDV maddesinde ayrıntılı eş listesi verilmiyor",
+    esler:[], 
     cocuk:{oglan:"8 (TDV bu ayrıntıyı vermiyor; standart Osmanlı hanedan "
     + "kaynağı esas alındı — A. D. Alderson, The Structure of the Ottoman "
     + "Dynasty)",kiz:"7 (biri, anılarıyla tanınan Ayşe Osmanoğlu'dur)"},
@@ -1293,10 +1293,10 @@ window.PADISAHLAR = [
     anne:"Gülcemal Kadınefendi",
     tahta:"1909-04-27 (31 Mart Vak'ası'nda II. Abdülhamid'in hal'i sonrası)",
     saltanat_yil:9,
-    lakap:["resmî lakabı yok ('Reşad' doğum adının parçasıdır; 'Sultan Reşad' diye anılır)"], ic_not_lakap:"eski lakap: bulunamadı — …",
-    esler:[], ic_not_esler:"eski esler: bulunamadı — TDV maddesi kişisel/aile ayrıntılarına girmiyor, yalnız siyasi rolüne odaklanıyor",
+    lakap:["resmî lakabı yok ('Reşad' doğum adının parçasıdır; 'Sultan Reşad' diye anılır)"], 
+    esler:[], 
     cocuk:{oglan:"bulunamadı — TDV maddesinde çocuk bilgisi yer almıyor"},
-    skandal:"", ic_not_skandal:"eski skandal: bulunamadı — meşrutiyet sisteminde yürütme yetkisi büyük ölçüde İttihat ve Terakki'deydi, kendisi kişisel iktidar iddiasında bulunmadı.",
+    skandal:"", 
     ovgu:"'Meşrutiyetle idare edeceksem her işe karışırsam kardeşimin "
     + "suçu neydi' diyerek anayasal sınırlara bilerek uydu; sembolik "
     + "rolüyle geçiş dönemini istikrarsızlığa sürüklemeden atlattı.",
@@ -1322,7 +1322,7 @@ window.PADISAHLAR = [
     anne:"Gülüstü Kadınefendi",
     tahta:"1918-07-03",
     saltanat_yil:4,
-    lakap:["resmî lakabı yok ('Vahideddin' doğum adının parçasıdır; 'Sultan Vahdeddin' diye anılır)"], ic_not_lakap:"eski lakap: bulunamadı — …",
+    lakap:["resmî lakabı yok ('Vahideddin' doğum adının parçasıdır; 'Sultan Vahdeddin' diye anılır)"], 
     esler:["Nevzad Hanım (Çerkez asıllı, 19 yaşında evlendiği câriyesi — "
     + "TDV'nin isim verdiği tek eşi)"],
     cocuk:{oglan:"bulunamadı — TDV maddesi tam bir çocuk listesi vermiyor, "
