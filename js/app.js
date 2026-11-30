@@ -916,38 +916,100 @@ var TABI_RENK = acikTon("#8e0b22");
 // index.html'de değil: kutu ilk açıldığında indirilir, sonra `_dolguKur` kayıtları
 // çözer. Veri sözü (`DOLGU_TEMBEL_DOSYA`) varken kutu "veri yok" diye pasifleşmez.
 var DOLGU_TEMBEL_DOSYA = "data/dolgu_once1281.js";
+// DOLGU-YAYIN-1130 — TAM dolgu (bütün zamanlar) `arac/kodla.py yay data/dolgu.js data dolgu`
+// çıktısından iner: dolgu_ust.js (DOLGU · DOLGU_PARCA_HALKA · DOLGU_IZI, düz JS) →
+// dolgu_parcalar.js (`__DG_B64`, 5 hane ⇒ `__DG_B64_OLCEK`) → `__DG_B64_PARCA` kadar ek dilim
+// (ufukYukle deseni). Kodlu dosyalar YOKSA eski tembel dosyaya (1281 öncesi) düşülür.
+var DOLGU_KODLU = ["data/dolgu_ust.js", "data/dolgu_parcalar.js"];
 var _dolguYuk = { durum: window.DOLGU ? "hazir" : "yok", bekleyen: [] };   // yok · iniyor · hazir · hata
 var dolgular = [];
+// Geometri TEMBEL: kayıt o gün ilk kez görününce çözülür (`dolguGuncelle`; 412.194 kayıt).
+function _dolguFt(r) {
+  return { type: "Feature",
+           properties: { renk: DOLGU_RENK[r.k] || "#8e0b22", kim: r.k, cins: r.c },
+           geometry: parcaCoz(r.p, DOLGU_PARCALAR, DOLGU_PARCA_HALKA) };
+}
 function _dolguKur() {
   DOLGU_PARCALAR = window.DOLGU_PARCALAR || [];
   DOLGU_PARCA_HALKA = window.DOLGU_PARCA_HALKA || [];
   dolgular = (window.DOLGU || []);
-  dolgular.forEach(function (r) {
-    r.fi = gunIdx(r.f); r.ti = gunIdx(r.t);
-    r.ft = { type: "Feature",
-             properties: { renk: DOLGU_RENK[r.k] || "#8e0b22", kim: r.k, cins: r.c },
-             geometry: parcaCoz(r.p, DOLGU_PARCALAR, DOLGU_PARCA_HALKA) };
-  });
+  dolgular.forEach(function (r) { r.fi = gunIdx(r.f); r.ti = gunIdx(r.t); r.ft = null; });
 }
 if (window.DOLGU) _dolguKur();
+function _dolguBetik(yol, ok, hata) {
+  var s = document.createElement("script");
+  s.src = yol + "?v=" + (window.SURUM || "");
+  s.onload = function () { if (s.parentNode) s.parentNode.removeChild(s); ok(); };
+  s.onerror = function () { if (s.parentNode) s.parentNode.removeChild(s); hata(); };
+  document.head.appendChild(s);
+}
 function dolguVerisiYukle(cb) {
   if (_dolguYuk.durum === "hazir") { cb(true); return; }
   if (_dolguYuk.durum === "hata") { cb(false); return; }
   _dolguYuk.bekleyen.push(cb);
   if (_dolguYuk.durum === "iniyor") return;
   _dolguYuk.durum = "iniyor";
-  var s = document.createElement("script");
-  s.src = DOLGU_TEMBEL_DOSYA + "?v=" + (window.SURUM || "");
   function bitti(ok) {
     if (ok) { try { _dolguKur(); } catch (e) { ok = false; console.error("[dolgu] çözülemedi:", e); } }
     _dolguYuk.durum = ok && dolgular.length ? "hazir" : "hata";
     var b = _dolguYuk.bekleyen; _dolguYuk.bekleyen = [];
     b.forEach(function (f) { try { f(_dolguYuk.durum === "hazir"); } catch (e) { console.error(e); } });
   }
-  s.onload = function () { bitti(true); };
-  s.onerror = function () { console.error("[dolgu] " + DOLGU_TEMBEL_DOSYA + " indirilemedi"); bitti(false); };
-  document.head.appendChild(s);
+  function eski() {
+    _dolguBetik(DOLGU_TEMBEL_DOSYA, function () { bitti(true); }, function () {
+      console.error("[dolgu] " + DOLGU_TEMBEL_DOSYA + " indirilemedi"); bitti(false);
+    });
+  }
+  // ZAMAN DİLİMLİ PARÇA kipi (geo_coz `__DOLGU_PARCA_KIP`, manifestte `dolgu`): yalnız
+  // kayıtlar (ust) iner; halkalar ekrandaki yılın parçalarıyla gelir (`__dolguYenile`).
+  var parcaKip = !!window.__DOLGU_PARCA_KIP;
+  var dosyalar = parcaKip ? DOLGU_KODLU.slice(0, 1) : DOLGU_KODLU.slice(), ekEklendi = false;
+  function sonraki(i) {
+    if (i >= dosyalar.length) { if (parcaKip) bitti(true); else coz(); return; }
+    _dolguBetik(dosyalar[i], function () {
+      var n = window.__DG_B64_PARCA;
+      if (!ekEklendi && i === dosyalar.length - 1 && n > 1) {
+        ekEklendi = true;
+        for (var k = 2; k <= n; k++) dosyalar.push("data/dolgu_parcalar_" + k + ".js");
+      }
+      sonraki(i + 1);
+    }, function () {
+      if (i === 0) { console.debug("[dolgu] " + dosyalar[0] + " yok — eski tembel dosya"); eski(); }
+      else { console.error("[dolgu] " + dosyalar[i] + " indirilemedi"); bitti(false); }
+    });
+  }
+  // Dilimler 3 baytın katında kesildi ⇒ base64 dizgileri UÇ UCA eklenir; eksik dilim HATA.
+  function coz() {
+    try {
+      var n = window.__DG_B64_PARCA || 1, p = [window.__DG_B64];
+      if (typeof p[0] !== "string") throw new Error("__DG_B64 YOK");
+      if (!window.__DG_B64_OLCEK) throw new Error("__DG_B64_OLCEK YOK — ölçek bilinmeden çözülmez");
+      for (var k = 2; k <= n; k++) {
+        var d = window["__DG_B64_" + k];
+        if (typeof d !== "string") throw new Error("ek dilim " + k + "/" + n + " YOK");
+        p.push(d); window["__DG_B64_" + k] = null;
+      }
+      window.__DG_B64 = null;
+      var t0 = performance.now();
+      window.geoCoz.dilimliCoz(p.join(""), function (havuz) {
+        window.DOLGU_PARCALAR = havuz;
+        window.__DG_COZUM_MS = Math.round(performance.now() - t0);
+        bitti(true);
+      }, function (e) { console.error("[dolgu] kodlu havuz ÇÖZÜLEMEDİ:", e); bitti(false); },
+      window.__DG_B64_OLCEK);
+    } catch (e) { console.error("[dolgu] kodlu havuz ÇÖZÜLEMEDİ:", e); bitti(false); }
+  }
+  sonraki(0);
 }
+// geo_coz parça kancası: yeni dolgu halkaları seyrek havuza yerleşti ⇒ çözülmüş geometriler
+// bırakılır (tembel yeniden kurulur) ve o günün kesiti yeniden yazılır.
+window.__dolguYenile = function () {
+  DOLGU_PARCALAR = window.DOLGU_PARCALAR || DOLGU_PARCALAR;
+  if (!dolgular.length) return;
+  for (var i = 0; i < dolgular.length; i++) dolgular[i].ft = null;
+  dolguImza = null;
+  try { dolguGuncelle(suanki); } catch (e) { /* harita/stil henüz hazır değil */ }
+};
 // ---------- Devlet etiketleri ----------
 // ⚠️ Eskiden her devlete TEK etiket veriliyor ve üretimden gelen tek bir
 // ağırlık merkezine (p.c) konuyordu. Sonuçları kullanıcı raporladı:
@@ -1819,6 +1881,7 @@ function dolguGuncelle(t) {
   for (var i = 0; i < dolgular.length; i++) {
     var r = dolgular[i];
     if (!aktifAralik(r.fi, r.ti, t)) continue;
+    if (!r.ft) r.ft = _dolguFt(r);
     if (!r.ft.geometry || !r.ft.geometry.coordinates.length) continue;
     imza += i + ";";
     fs.push(r.ft);

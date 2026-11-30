@@ -40,9 +40,9 @@ KULLANIM
     py arac/kodla.py kodla   <girdi.js> <cikti.bin>  sınavı geçerse yaz
     py arac/kodla.py coz     <girdi.bin> <cikti.js>  özgün metni geri üret
     py arac/kodla.py secenek <girdi.js>              yayın seçeneklerini ölç
-  ZAMAN DİLİMLİ PARÇA (P1 ②; `yay` devlet/donem için kendiliğinden koşar):
-    py arac/kodla.py dilim-yaz   data <devlet|donem>         parçalar + manifest (+ sınav)
-    py arac/kodla.py dilim-sina  data <devlet|donem> [N]     bayt bayt + N tarih kapsama
+  ZAMAN DİLİMLİ PARÇA (P1 ②; `yay` devlet/donem/dolgu için kendiliğinden koşar):
+    py arac/kodla.py dilim-yaz   data <devlet|donem|dolgu>   parçalar + manifest (+ sınav)
+    py arac/kodla.py dilim-sina  data <devlet|donem|dolgu> [N]  bayt bayt + N tarih kapsama
     py arac/kodla.py dilim-coz   data <cikti.js> <hedef>     coz-c EŞDEĞERİ (yalnız parçalardan)
     py arac/kodla.py dilim-liste data <liste.txt>            commit yol listesi (silinenler dâhil)
 
@@ -613,6 +613,28 @@ HEDEFLER = {
         "ust": "ufuk_bantlari_ust.js", "on": "ufuk_bantlari_on.js",
         "ne": "Ⓑ ufuk bantlarının", "bol_mib": 45,
     },
+    # 🔴 BEŞİNCİ HEDEF — Ⓑ DOLGU KATMANI (30 Kasım 2026, dal dolgu-yayin-1130).
+    # ÖLÇÜLDÜ (C:\atlas-olcum-1128\data\dolgu.js, 178.814.089 bayt): GitHub'ın
+    # 100 MiB/dosya ve push kapısının 95 MiB sınırının üstünde.
+    #   window.DOLGU_PARCALAR    halka havuzu 144,2 MB  — `devlet`/`bant` ile AYNI
+    #                            derinlik ([halka,...], halka=[[lon,lat],...]) ⇒ yuva YOK
+    #   window.DOLGU_PARCA_HALKA 1,3 MB · window.DOLGU 33,3 MB · window.DOLGU_IZI  → ust
+    # 🔴 HASSASİYET FARKLI: koordinatlar 5 ONDALIK HANE (ilk 5 MB örneği: 5 hane
+    #    330.703 · 4 hane 31.552 …) ⇒ OLCEK=1000 KAYIPLI olurdu. `olcek` alanı bu
+    #    hedefte 100000; öteki hedefler alanı taşımaz ⇒ 1000 (davranışları AYNI).
+    #    JS çözücü (`js/geo_coz.js` havuzCoz) ölçeği ikinci argümanla alır.
+    # ⚠️ AÇILIŞTA YÜKLENMEZ (index.html anmaz): `js/app.js dolguVerisiYukle` ust →
+    #    parçalar sırasıyla indirir (ufukYukle deseni).
+    "dolgu": {
+        "kaynak": "dolgu.js", "havuz": "window.DOLGU_PARCALAR = ",
+        "onek": "window.__DG_ONEK", "b64": "window.__DG_B64",
+        "sha": "window.__DG_SHA", "parca": "dolgu_parcalar.js",
+        "ust": "dolgu_ust.js", "on": "dolgu_on.js",
+        "ne": "Ⓑ dolgu katmanının", "bol_mib": 45, "olcek": 100000,
+        # ZAMAN DİLİMLİ PARÇA: data/dilim/dg_<k>_<w>.js — dönem kaydı DOLGU[] (f, t, p →
+        # DOLGU_PARCA_HALKA); manifest kaydı `olcek` taşır (geo_coz seyrekCoz okur).
+        "dilim": "dg",
+    },
 }
 
 # 🔴 PARÇA BÖLME — `bol_mib` (14 Ekim 2026, Emre: "bant bölme işini başlat").
@@ -953,6 +975,11 @@ def _dilim_donem_halkalari(dizin, hedef):
         for dev in harita:
             for p in dev.get("dnm", []):
                 sonuc.append((_dilim_yil(p["f"]), _dilim_yil(p["t"]), halkalar(p.get("g"), ph)))
+    elif hedef == "dolgu":
+        # dolgu: DOLGU[].p → DOLGU_PARCA_HALKA (app.js _dolguFt / parcaCoz)
+        dolgu, ph = _ust_degerleri(dizin, hedef, ["DOLGU", "DOLGU_PARCA_HALKA"])
+        for r in dolgu:
+            sonuc.append((_dilim_yil(r["f"]), _dilim_yil(r["t"]), halkalar(r.get("p"), ph)))
     else:
         donemler, ph = _ust_degerleri(dizin, hedef, ["DONEMLER", "PARCA_HALKA"])
         for d in donemler:
@@ -1166,6 +1193,8 @@ def dilim_yaz(dizin, hedef, l0=DILIM_L0):
     man["kok"] = "data/%s/" % DILIM_DIZIN
     man[hedef] = {"onek": onek_ad, "l0": l0, "kat": _dilim_katlar(l0),
                   "ozgun_sha": ozgun_sha, "halka": n, "p": kayit}
+    if OLCEK != 1000:                     # dolgu (5 hane); 1000'de alan YOK ⇒ eski kayıtlar aynı
+        man[hedef]["olcek"] = OLCEK
     _manifest_yaz(dizin, man)
     kul_say = len(kul)
     print("dilim %s: halka %d (kullanılan %d) · parça %d · eski parça silindi %d · %.0f sn"
@@ -1398,9 +1427,10 @@ def hedef_sec(ad):
     HEDEF, HAVUZ_ADI = ad, h["havuz"]
     ONEK_ADI, B64_ADI, SHA_ADI = h["onek"], h["b64"], h["sha"]
     DP_JS, UST_JS, ACIKLAMA, ON_JS = h["parca"], h["ust"], h["ne"], h["on"]
-    global YUVA, BOL_MIB
+    global YUVA, BOL_MIB, OLCEK
     YUVA = h.get("yuva", 0)          # 0 = halka dizisi · 1 = poligon dizisi
     BOL_MIB = h.get("bol_mib", 0)
+    OLCEK = h.get("olcek", 1000)     # 1000 = 3 hane (ilk dört hedef) · dolgu 100000
 
 
 def _ek_ad(k):
@@ -1465,6 +1495,10 @@ def _yaz_c(dizin, onek, havuz_b, sonek, ozgun_sha=""):
         f.write("%s=\"%s\";\n" % (SHA_ADI, ozgun_sha))
         f.write("%s=\"%s\";\n" % (ONEK_ADI,
                                   base64.b64encode(onek.encode("utf-8")).decode()))
+        # Ölçek 1000 DEĞİLSE çözücüye dosyanın kendisi söyler (dolgu: 100000).
+        # 1000'de satır YAZILMAZ ⇒ ilk dört hedefin çıktısı bayt bayt aynı kalır.
+        if OLCEK != 1000:
+            f.write("%s_OLCEK=%d;\n" % (B64_ADI, OLCEK))
         dilimler = _dilimle(havuz_b)
         f.write("%s=\"%s\";\n" % (B64_ADI, dilimler[0]))
         if len(dilimler) > 1:
@@ -1508,6 +1542,7 @@ def _oku_c(dizin):
     onek = b64 = None
     sha = ""
     n_dilim = 1
+    olcek_satiri = None
     for s in satirlar:
         if s.startswith(ONEK_ADI + "="):
             onek = base64.b64decode(s[len(ONEK_ADI) + 2:-2]).decode("utf-8")
@@ -1515,8 +1550,17 @@ def _oku_c(dizin):
             b64 = s[len(B64_ADI) + 2:-2]
         elif s.startswith(B64_ADI + "_PARCA="):
             n_dilim = int(s[len(B64_ADI) + 7:].rstrip(";"))
+        elif s.startswith(B64_ADI + "_OLCEK="):
+            o = int(s[len(B64_ADI) + 7:].rstrip(";"))
+            if o != OLCEK:
+                raise ValueError("%s ölçeği %d, hedefin ölçeği %d — YANLIŞ çözülürdü"
+                                 % (DP_JS, o, OLCEK))
+            olcek_satiri = o
         elif s.startswith(SHA_ADI + "="):
             sha = s[len(SHA_ADI) + 2:-2]
+    if OLCEK != 1000 and olcek_satiri != OLCEK:
+        raise ValueError("%s içinde %s_OLCEK satırı YOK (hedef ölçeği %d)"
+                         % (DP_JS, B64_ADI, OLCEK))
     if onek is None or b64 is None:
         raise ValueError("%s içinde %s / %s bulunamadı" % (DP_JS, ONEK_ADI, B64_ADI))
     # 🔴 Ek dilimler: biri eksikse ya da adı tutmuyorsa HATA — eksik havuzla
