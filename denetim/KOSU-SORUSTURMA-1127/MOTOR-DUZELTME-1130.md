@@ -108,8 +108,11 @@ tüketicili (seyreltme, yazıcılar, dolgu `_coz`), bu turda yapılmadı.
 ## Tam koşu için gerekenler (Emre'nin açık sözü olmadan BAŞLATILMAZ)
 
 1. DEM: iki tif ana klasörün `veri-kaynak/yukseklik/`inde var → koşu ağacına kopyalanır (indirme gerekmez;
-   `yukseklik_indir.py` Mac'te başarısız oldu ve KAYNAK.md'yi ezer). Eksik: HAVVA koşu ağacındaki
-   `motor_kara.geojson` (commit'ten farklı) — ya getirilir ya depodaki sürümle koşulduğu beyan edilir.
+   `yukseklik_indir.py` Mac'te başarısız oldu ve KAYNAK.md'yi ezer). sha256 [ÖLÇÜLDÜ 30.11, HAVVA devir
+   notuyla]: `atlas.tif` 4d660c82…1121 ve `dunya.tif` 7bb4779f…ed13 BİREBİR. `motor_kara.geojson`: ana
+   klasördeki (= be618bf23 = bu dal) 633774d6…a15 koşu ağacınınkinden FARKLI; koşu ağacının sürümü
+   (9f69be87…73fd, 11.892.762 bayt) `origin/inis/olcum-1128`de commit'li ve özeti birebir ⇒ USB gerekmez,
+   `git show origin/inis/olcum-1128:veri-kaynak/motor_kara.geojson` ile alınır.
    Betiklerde `~/atlas-venv/bin/python` tam yolu (uygulamanın PATH'inde `py` yok olabilir).
 2. Girdi tabanı kararı: dal `motor-b-dolgu-yerel-1127` tabanlı; verinin `main`in hangi hâlinden alınacağı
    (28.11 koşusu `be618bf23`) koordinatörün kararı. Motor tuzu değişti ⇒ önbellek boş başlar (tam inşa).
