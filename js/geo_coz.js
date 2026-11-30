@@ -23,6 +23,7 @@
 // SAYI GÜVENLİĞİ: en büyük mutlak değer 180.000 (boylam×1000). Zigzag onu
 // 360.000 yapar — 2^19'un altında. Yani 32 bitlik JS bit işleçleri (`<<`,
 // `|`) TAŞMAZ. Bu bir varsayım değil sınırdır: boylam ±180, enlem ±90.
+// Ⓑ dolgu (olcek 100000): 180×10^5 zigzag 3,6e7 < 2^26 — yine 32 bitte güvenli.
 
 (function (kok) {
   "use strict";
@@ -58,13 +59,17 @@
   // paylaşılıyordu, bu aynı sözleşmenin nokta düzeyidir).
   // Anahtar px·2^20 + py: |py| ≤ 90.000 < 2^19 olduğundan çakışmaz ve 2^53
   // altında tamdır. Sınır dışı (olmaması gereken) değer paylaşılmaz.
-  function noktaTablosu() {
-    var m = new Map();
+  // ÖLÇEK (30 Kasım 2026, Ⓑ dolgu): `olcek` verilmezse 1000 ve davranış AYNEN
+  // eskisi. Dolgu havuzu 5 hane taşır (olcek 100000, `__DG_B64_OLCEK`):
+  // |py| ≤ 9.000.000 < 2^24 ⇒ anahtar px·2^25 + py, en çok 1,8e7·2^25 ≈ 6e14 < 2^53.
+  function noktaTablosu(olcek) {
+    var m = new Map(), O = olcek || 1000;
+    var SINIR = (O === 1000) ? 524288 : 16777216, CARP = 2 * SINIR;
     return function (px, py) {
-      if (py >= 524288 || py <= -524288) return [px / 1000, py / 1000];
-      var k = px * 1048576 + py, n = m.get(k);
+      if (py >= SINIR || py <= -SINIR) return [px / O, py / O];
+      var k = px * CARP + py, n = m.get(k);
       if (n === undefined) {
-        n = [px / 1000, py / 1000];   // 🔴 BÖLME — aşağıdaki gerekçe
+        n = [px / O, py / O];   // 🔴 BÖLME — aşağıdaki gerekçe
         m.set(k, n);
       }
       return n;
@@ -72,8 +77,8 @@
   }
 
   // ── varint akışı → halka havuzu ────────────────────────────────────
-  function havuzCoz(u8) {
-    var i = 0, nokta = noktaTablosu();
+  function havuzCoz(u8, olcek) {
+    var i = 0, nokta = noktaTablosu(olcek);
 
     function v() {                            // zigzag varint oku
       var z = 0, k = 0, c;
@@ -161,7 +166,7 @@
   // Aynı iki çözücünün BİREBİR eşi, yalnız ~30 ms'lik dilimlerle ve aralarda ana
   // iş parçacığını bırakarak koşar. Biçim, sınavlar (artakalan bayt, eksi
   // kuyruğu) ve çıktı AYNI — b64Coz/havuzCoz değişirse bu da birlikte değişir.
-  function dilimliCoz(s, bitti, hata) {
+  function dilimliCoz(s, bitti, hata, olcek) {   // olcek: havuzCoz'daki gibi (yoksa 1000)
     var BUTCE = 30;
     var simdi = function () { return kok.performance ? kok.performance.now() : Date.now(); };
     // Dilimler arası geçiş MessageChannel ile: zincirleme setTimeout(0) 5. halkadan sonra
@@ -190,7 +195,7 @@
       else { s = null; sonraki(havuzBasla); }
     }
     // 2) varint akışı → halka havuzu (havuzCoz ile aynı)
-    var i = 0, nHalka, havuz, h = 0, nokta = noktaTablosu();
+    var i = 0, nHalka, havuz, h = 0, nokta = noktaTablosu(olcek);
     function v() {
       var z = 0, k = 0, c;
       do { c = u8[i++]; z |= (c & 0x7F) << k; k += 7; } while (c & 0x80);
@@ -254,7 +259,7 @@
   //   (çökmez), katman 2 gelince tam hâli çizilir.
   // `hedef` verilirse (zaman dilimli parça) halkalar o MEVCUT seyrek havuza
   // ÖZGÜN indeksleriyle yerleştirilir; verilmezse yeni bir seyrek dizi döner.
-  function seyrekCoz(u8, hedef) {
+  function seyrekCoz(u8, hedef, olcek) {          // olcek: havuzCoz'daki gibi (yoksa 1000)
     var i = 0;
     function v() {
       var z = 0, k = 0, c;
@@ -263,7 +268,7 @@
     }
     var n = v(), idx = new Array(n), onc = 0;
     for (var j = 0; j < n; j++) { onc += v(); idx[j] = onc; }
-    var halkalar = havuzCoz(u8.subarray(i));
+    var halkalar = havuzCoz(u8.subarray(i), olcek);
     if (halkalar.length !== n) {
       throw new Error("geo_coz: seyrek katmanda " + n + " indeks ama " +
                       halkalar.length + " halka");
@@ -367,11 +372,18 @@
     devlet: { m: MAN && MAN.devlet, kuresel: "DEVLET_PARCALAR", kanca: "__govdeYenile",
               ad: "devlet", zaman: null },
     donem:  { m: MAN && MAN.donem, kuresel: "PARCALAR", kanca: "__donemYenile",
-              ad: "dönem", zaman: null }
+              ad: "dönem", zaman: null },
+    // Ⓑ dolgu (DOLGU-YAYIN-1130): 5 hane ⇒ manifest kaydı `olcek` taşır. Kayıtlar
+    // (dolgu_ust.js) app.js `dolguVerisiYukle` ile iner; parçalar burada.
+    dolgu:  { m: MAN && MAN.dolgu, kuresel: "DOLGU_PARCALAR", kanca: "__dolguYenile",
+              ad: "dolgu", zaman: null }
   };
   var PARCA_KIP = !!(MAN && MAN.kok && !parcaKapali && kok.document &&
                      (PD.devlet.m || PD.donem.m));
-  if (!PARCA_KIP) { PD.devlet.m = null; PD.donem.m = null; }
+  if (!PARCA_KIP) { PD.devlet.m = null; PD.donem.m = null; PD.dolgu.m = null; }
+  // app.js: dolgu parça kipinde tam dolgu havuzu (dolgu_parcalar.js) İSTENMEZ.
+  kok.__DOLGU_PARCA_KIP = !!PD.dolgu.m;
+  if (PD.dolgu.m && !kok.DOLGU_PARCALAR) kok.DOLGU_PARCALAR = [];
   var pDurum = {};          // ad → 0 inmekte · 1 indi
   var pKuyruk = [], pUcta = 0, P_ESZAMAN = 4;
   var pSayfaHazir = false, pBekleyenYil = null, pSonYil = null;
@@ -425,7 +437,7 @@
                           String(d.sha).slice(0, 12) + " ≠ " + kayit[3] + ")");
         }
         if (!kok[H.kuresel]) kok[H.kuresel] = [];
-        seyrekCoz(b64Coz(d.b64), kok[H.kuresel]);
+        seyrekCoz(b64Coz(d.b64), kok[H.kuresel], H.m.olcek);
         pDurum[ad] = 1;
         kok.__PARCA_OLCUM.inen++;
         kok.__PARCA_OLCUM.bayt += kayit[4];
