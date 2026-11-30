@@ -881,9 +881,33 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
     2s ✓ (3.966 yabancı kırılma, 261 açık, tavan inf) · 2i ✓ · 2t ✓ (kırılmasız madde 114) · 3b ✓ (46/51 gün,
     153.481 km²; tavan 742.663) · 7e ✓ (2.202 kopuk Osmanlı parçası). İhlal SAYILMAYAN tavan uyarıları: 2sk
     yalnız-taraf kapanış 6.095 > 5.938 · yıl-temsilî borç 552 > 436 · "BEKLENEN_SAHIPSIZ = 200 yapılmalı".
-    Süre 13 dk 34 sn. Kaynağı ölçmek için `denetle --ayrinti` 03:5x'te başlatıldı
+    Süre 13 dk 34 sn. Kaynağı ölçmek için `denetle --ayrinti` 03:57:36'da başlatıldı
     (`olcum\inis-07-denetle-ayrinti.log`). Önceki inişlerde 8a tavanı "sorulmaz + sonradan rapor" ile açılmıştı
     (Koşu 35 +4, Koşu 38 +7; `denetle.py:5221` notu); bu kez +30 ve kural rejimi değişti.
+  - **30.11 04:10–04:25 — 8a KAYNAĞI + İNİŞ ADAYI İTİLDİ [ÖLÇÜLDÜ]:**
+    - `denetle --ayrinti` (03:57–04:10, çıkış 1; `olcum\inis-07-denetle-ayrinti.log`): **8a'da 45 YENİ birim, 22
+      hat** (net +30 ⇒ 15 birim düştü): d1923-at-cs 6 (Brno, Freistadt, Gmünd; 1920-07-16 ve 1923-10-28) ·
+      d1923-hu-cs-1 4 (Komárom, Léva) · d1923-bg-shs-1 3 (İştip, Vidin) · d1923-hu-cs-2/-3, d1919-hu-cs-fiili-1/-2/-3,
+      d1923-at-cs-morava (Bratislava), d1923-at-hu-1, d1923-at-yu-stiriya/-karintiya, d1923-de-at, d1923-it-at-1/-2,
+      d1923-ch-at-2, d1923-gr-bg-bati, d1890-de-lu-lorraine / d1918-fr-lu-lorraine-isgal / d1923-fr-lu-lorraine
+      (Lüksemburg), d1913-osm-ir-1 (Şeyhrumi), d1923-necid-kuveyt-bati. Bu hatlar koşu tabanında (be618bf23) da
+      vardı (`git grep`) ⇒ yeni birimler yeni GÖVDEDEN geliyor; hangi kuralın (5 gün yaması, tarih başı merkez,
+      kapıların kapanması) yol açtığı ÖLÇÜLMEDİ. 8m: 460 hat = 408 ölçülen + 46 tam kör + 6 atlanan.
+      **Karar: tavan AÇILMADI, defterler yazılmadı** (yayın zaten Emre'nin dolgu kararını bekliyor; +30 önceki
+      inişlerin +4/+7'sinden büyük ve tek bölgede toplanmış; kök neden ölçülmeden açmak gerilemeyi gizler).
+      Açmak gerekirse: `py arac/denetle.py --d8-defter-yaz --d8-kor-defter-yaz` + `BEKLENEN_D8A = 313`.
+    - **İniş adayı:** dal `origin/inis/olcum-1128`, commit **e0d8c235a** (504 dosya: 17 üretilmiş dosya +
+      `parca_manifest.js` + 486 dilim; `main`e göre `data/` dışında yalnız `index.html` damgası ve
+      `veri-kaynak/motor_kara.geojson`). Commit başlığı "YAYINA HAZIR DEĞİL". `kosu_damga.js` yazılmadı (koşu
+      numarası kararı yok). `denetle_yayin.py` KOŞTURULMADI (denetle 1 verdiği için).
+    - **Koşu istatistiği (motor, `kosu_istatistik.py`, 1.720 örnek):** duvar 20 sa 44 dk · işlemci 14 sa 18 dk ⇒
+      ortalama 0,69 çekirdek (makinenin %9'u) · özel bellek ortalama 16,3 GB, **en çok 30,1 GB** (28.11 21:16,
+      uzak coğrafya seyreltme) · çalışma kümesi ortalama 6,2 / en çok 16,2 GB · boş RAM en az 0,4 GB (20:56) ·
+      aşamalar: varlık epokları 1 sa 08 dk (1,00 çekirdek, 2,6–3,0 GB) · yabancı devlet gövdeleri 16 sa 50 dk
+      (işlemci 10 sa 30 dk, 0,62 çekirdek, 2,8–23,9 GB) · dönemler 37 dk 07 sn (23,7–24,8 GB) · Ⓑ anlık görüntü
+      1 sa 22 dk (28,7–29,8 GB) · 31 kısa aşama 44 dk 57 sn. **Ⓑ dolgu (ayrı süreç):** 28 sa 15 dk; 4 işçi
+      22:53–04:44 · 6 işçi 04:44–22:57 · 8 işçi 22:57–02:55 (son 3,6 saatte 28 dilim) · son geçiş 12,4 dk;
+      işçi başına özel bellek 1,5 → 3,3 GB; 7 durdur-sürdür.
   - ⚠️ Mesai (Pazartesi): nöbetçi yalnız eşgüdümcüyü görür; askı/IDLE işçilere uygulanmaz. Döngü (`dongu_kos.py`)
     mesaide 6 işçiyle yeniden başlatır ⇒ 08:43 nöbetinde döngü durdurulup mesai ayarıyla yeniden kurulacak.
     Ⓑ Pazartesi 09:00'da hâlâ koşuyorsa 08:43 nöbetinde işçi sayısı düşürülüp her işçiye tavan konmalı.
