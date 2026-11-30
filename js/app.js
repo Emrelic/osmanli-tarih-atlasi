@@ -924,9 +924,39 @@ var DOLGU_TEMBEL_DOSYA = "data/dolgu_once1281.js";
 // dolgu_parcalar.js (`__DG_B64`, 5 hane ⇒ `__DG_B64_OLCEK`) → `__DG_B64_PARCA` kadar ek dilim
 // (ufukYukle deseni). Kodlu dosyalar YOKSA eski tembel dosyaya (1281 öncesi) düşülür.
 var DOLGU_KODLU = ["data/dolgu_ust.js", "data/dolgu_parcalar.js"];
-var _dolguYuk = { durum: window.DOLGU ? "hazir" : "yok", bekleyen: [] };   // yok · iniyor · hazir · hata
+var _dolguYuk = { durum: window.DOLGU || window.DOLGU_SIKI ? "hazir" : "yok", bekleyen: [] };   // yok · iniyor · hazir · hata
 var dolgular = [];
 // Geometri TEMBEL: kayıt o gün ilk kez görününce çözülür (`dolguGuncelle`; 412.194 kayıt).
+// DOLGU-SIKI (LAB, 30 Kasım 2026): kayıtlar nesne dizisi değil SÜTUN olarak tutulur
+// (`arac/kodla.py` "DOLGU ÜST: SIKI BİÇİM"). `dolgular` = { length, fi, ti, kayit(i) };
+// kayıt nesnesi yalnız o gün çizilirken kurulur. Eski dizi biçimi (dolgu_once1281.js,
+// sıkıştırılmamış dolgu_ust.js) aynı yapıya çevrilir.
+function _dolguSutun(bayt64, Tur) {
+  var s = atob(bayt64), b = new Uint8Array(s.length);
+  for (var i = 0; i < s.length; i++) b[i] = s.charCodeAt(i);
+  return Tur === Uint8Array ? b : new Tur(b.buffer);     // dosya küçük-uçlu
+}
+function _dolguDepoSiki(d) {
+  if (d.bicim !== 1) throw new Error("bilinmeyen DOLGU_SIKI biçimi: " + d.bicim);
+  var n = d.n, f = _dolguSutun(d.f, Uint16Array), t = _dolguSutun(d.t, Uint16Array),
+      k = _dolguSutun(d.k, Uint16Array), c = _dolguSutun(d.c, Uint8Array),
+      p = _dolguSutun(d.p, Uint32Array), kim = d.kim, cins = d.cins, cok = d.cok;
+  if (f.length !== n || t.length !== n || k.length !== n || c.length !== n || p.length !== n) {
+    throw new Error("DOLGU_SIKI sütun boyu n ile tutmuyor");
+  }
+  var gunler = d.gun.map(function (g) { return gunIdx(g); });   // gün başına BİR kez
+  var fi = new Int32Array(n), ti = new Int32Array(n);
+  for (var i = 0; i < n; i++) { fi[i] = gunler[f[i]]; ti[i] = gunler[t[i]]; }
+  return { length: n, fi: fi, ti: ti, kayit: function (j) {
+    return { k: kim[k[j]], c: cins[c[j]], p: p[j] === 0xFFFFFFFF ? cok[j] : [p[j]] };
+  } };
+}
+function _dolguDepoDizi(dizi) {
+  var n = dizi.length, fi = new Int32Array(n), ti = new Int32Array(n);
+  for (var i = 0; i < n; i++) { fi[i] = gunIdx(dizi[i].f); ti[i] = gunIdx(dizi[i].t); }
+  return { length: n, fi: fi, ti: ti, kayit: function (j) { return dizi[j]; } };
+}
+var _dolguOnbellek = new Map();                           // kayıt sırası → çözülmüş Feature
 function _dolguFt(r) {
   return { type: "Feature",
            properties: { renk: DOLGU_RENK[r.k] || "#8e0b22", kim: r.k, cins: r.c },
@@ -935,10 +965,12 @@ function _dolguFt(r) {
 function _dolguKur() {
   DOLGU_PARCALAR = window.DOLGU_PARCALAR || [];
   DOLGU_PARCA_HALKA = window.DOLGU_PARCA_HALKA || [];
-  dolgular = (window.DOLGU || []);
-  dolgular.forEach(function (r) { r.fi = gunIdx(r.f); r.ti = gunIdx(r.t); r.ft = null; });
+  dolgular = window.DOLGU_SIKI ? _dolguDepoSiki(window.DOLGU_SIKI)
+                               : _dolguDepoDizi(window.DOLGU || []);
+  window.DOLGU_SIKI = null;                               // base64 dizgileri bırakılır
+  _dolguOnbellek.clear();
 }
-if (window.DOLGU) _dolguKur();
+if (window.DOLGU || window.DOLGU_SIKI) _dolguKur();
 function _dolguBetik(yol, ok, hata) {
   var s = document.createElement("script");
   s.src = yol + "?v=" + (window.SURUM || "");
@@ -1009,7 +1041,7 @@ function dolguVerisiYukle(cb) {
 window.__dolguYenile = function () {
   DOLGU_PARCALAR = window.DOLGU_PARCALAR || DOLGU_PARCALAR;
   if (!dolgular.length) return;
-  for (var i = 0; i < dolgular.length; i++) dolgular[i].ft = null;
+  _dolguOnbellek.clear();
   dolguImza = null;
   try { dolguGuncelle(suanki); } catch (e) { /* harita/stil henüz hazır değil */ }
 };
@@ -1884,13 +1916,14 @@ function dolguGuncelle(t) {
     return;
   }
   var fs = [], imza = "";
+  var fi = dolgular.fi, ti = dolgular.ti;
   for (var i = 0; i < dolgular.length; i++) {
-    var r = dolgular[i];
-    if (!aktifAralik(r.fi, r.ti, t)) continue;
-    if (!r.ft) r.ft = _dolguFt(r);
-    if (!r.ft.geometry || !r.ft.geometry.coordinates.length) continue;
+    if (!aktifAralik(fi[i], ti[i], t)) continue;
+    var ft = _dolguOnbellek.get(i);
+    if (!ft) { ft = _dolguFt(dolgular.kayit(i)); _dolguOnbellek.set(i, ft); }
+    if (!ft.geometry || !ft.geometry.coordinates.length) continue;
     imza += i + ";";
-    fs.push(r.ft);
+    fs.push(ft);
   }
   if (imza === dolguImza) return;
   dolguImza = imza;

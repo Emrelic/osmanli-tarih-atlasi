@@ -942,10 +942,126 @@ def _dilim_yil(s):
     return _g.yil(_g.gun(s))
 
 
+# ── DOLGU ÜST: SIKI BİÇİM (LAB, 30 Kasım 2026) ─────────────────────────
+# ÖLÇÜLDÜ (node, iniş verisi): `window.DOLGU` 412.194 küçük nesne ≈ 33,3 MB metin,
+# tarayıcıda ≈ 170 MiB yığın. Yayınlanan `dolgu_ust.js` bu yüzden SÜTUN biçiminde
+# yazılır (`window.DOLGU_SIKI`: ortak gün/kim/cins sözlüğü + küçük-uçlu tamsayı
+# sütunları, base64). 🔴 KAYIPSIZ ve GERİ ÇEVRİLEBİLİR: okuyan her yol (`_oku_c`,
+# `_ust_degerleri`, `kapi`) özgün `window.DOLGU = [...];` metnini BAYT BAYT kurar,
+# bu yüzden özgün sha, manifest ve halka parçaları DEĞİŞMEZ. Kayıt sırası korunur.
+DOLGU_SIKI_ADI = "window.DOLGU_SIKI = "
+DOLGU_ADI = "window.DOLGU = "
+DOLGU_COKLU = 0xFFFFFFFF                # p tek halka değilse: değer "cok" sözlüğünde
+
+
+def _dolgu_json(v):
+    import json
+    return json.dumps(v, ensure_ascii=False, separators=(",", ":"))
+
+
+def _dolgu_sikistir(metin):
+    """Üst dosya metnindeki `window.DOLGU = [...];` → `window.DOLGU_SIKI = {...};`."""
+    import array
+    import base64
+    import json
+    i = metin.index(DOLGU_ADI)
+    kayitlar, son = json.JSONDecoder().raw_decode(metin, i + len(DOLGU_ADI))
+    if DOLGU_ADI + _dolgu_json(kayitlar) != metin[i:son]:
+        raise ValueError("DOLGU metni yeniden kurulamıyor — sıkı biçim KAYIPLI olurdu")
+    sozluk = {"gun": {}, "kim": {}, "cins": {}}
+
+    def kod(ad, v):
+        return sozluk[ad].setdefault(v, len(sozluk[ad]))
+
+    f, t, k, c = array.array("H"), array.array("H"), array.array("H"), array.array("B")
+    p, cok = array.array("I"), {}
+    for n, r in enumerate(kayitlar):
+        if list(r) != ["f", "t", "k", "c", "p"]:
+            raise ValueError("DOLGU[%d] alanları beklenenden farklı: %s" % (n, list(r)))
+        f.append(kod("gun", r["f"]))            # 65.535'i aşarsa array OverflowError atar
+        t.append(kod("gun", r["t"]))
+        k.append(kod("kim", r["k"]))
+        c.append(kod("cins", r["c"]))
+        h = r["p"]
+        if len(h) == 1 and type(h[0]) is int and 0 <= h[0] < DOLGU_COKLU:
+            p.append(h[0])
+        else:
+            p.append(DOLGU_COKLU)
+            cok[str(n)] = h
+    if sys.byteorder != "little":
+        for a in (f, t, k, p):
+            a.byteswap()
+    d = {"bicim": 1, "n": len(kayitlar)}
+    for ad in sozluk:
+        d[ad] = list(sozluk[ad])
+    for ad, a in (("f", f), ("t", t), ("k", k), ("c", c), ("p", p)):
+        d[ad] = base64.b64encode(a.tobytes()).decode("ascii")
+    d["cok"] = cok
+    yeni = metin[:i] + DOLGU_SIKI_ADI + _dolgu_json(d) + metin[son:]
+    if _dolgu_ac(yeni) != metin:
+        raise ValueError("sıkı biçim gidiş-dönüş sınavı GEÇMEDİ")
+    return yeni
+
+
+def _dolgu_ac(metin):
+    """Sıkı üst metni → özgün metin (bayt bayt). Sıkı değilse AYNEN döner."""
+    import array
+    import base64
+    import json
+    if DOLGU_SIKI_ADI not in metin:
+        return metin
+    i = metin.index(DOLGU_SIKI_ADI)
+    d, son = json.JSONDecoder().raw_decode(metin, i + len(DOLGU_SIKI_ADI))
+    if d.get("bicim") != 1:
+        raise ValueError("bilinmeyen DOLGU_SIKI biçimi: %r" % d.get("bicim"))
+    s = {}
+    for ad, tur in (("f", "H"), ("t", "H"), ("k", "H"), ("c", "B"), ("p", "I")):
+        a = array.array(tur)
+        a.frombytes(base64.b64decode(d[ad]))
+        if sys.byteorder != "little" and tur != "B":
+            a.byteswap()
+        if len(a) != d["n"]:
+            raise ValueError("DOLGU_SIKI.%s boyu %d ≠ n %d" % (ad, len(a), d["n"]))
+        s[ad] = a
+    gun, kim, cins, cok = d["gun"], d["kim"], d["cins"], d["cok"]
+    kayitlar = [{"f": gun[s["f"][n]], "t": gun[s["t"][n]], "k": kim[s["k"][n]],
+                 "c": cins[s["c"][n]],
+                 "p": cok[str(n)] if s["p"][n] == DOLGU_COKLU else [s["p"][n]]}
+                for n in range(d["n"])]
+    return metin[:i] + DOLGU_ADI + _dolgu_json(kayitlar) + metin[son:]
+
+
+def ust_siki(dizin):
+    """Var olan `dolgu_ust.js`i (ham `dolgu.js` GEREKMEDEN) sıkı biçime çevirir.
+    Yazdıktan sonra kapı (özgün sha + manifest) geçmezse eski dosya geri konur."""
+    hedef_sec("dolgu")
+    yol = os.path.join(dizin, UST_JS)
+    with open(yol, encoding="utf-8", newline="") as f:
+        eski = f.read()
+    if DOLGU_SIKI_ADI in eski:
+        print("zaten sıkı biçimde: %s" % yol)
+        return 0
+    yeni = _dolgu_sikistir(eski)
+    with open(yol, "w", encoding="utf-8", newline="") as f:
+        f.write(yeni)
+    ihlal, satirlar = kapi(dizin, "dolgu")
+    for x in satirlar:
+        print("  " + x)
+    if ihlal:
+        with open(yol, "w", encoding="utf-8", newline="") as f:
+            f.write(eski)
+        print("🔴 kapı geçmedi — eski dosya GERİ KONDU")
+        return 1
+    print("✓ %s: %d → %d bayt" % (yol, len(eski.encode("utf-8")), len(yeni.encode("utf-8"))))
+    return 0
+
+
 def _ust_degerleri(dizin, hedef, adlar):
     import json
     with open(os.path.join(dizin, HEDEFLER[hedef]["ust"]), encoding="utf-8") as f:
         s = f.read()
+    if hedef == "dolgu":
+        s = _dolgu_ac(s)
     out = []
     for ad in adlar:
         b = s.index("window." + ad + " = ") + len("window." + ad + " = ")
@@ -1512,7 +1628,8 @@ def _yaz_c(dizin, onek, havuz_b, sonek, ozgun_sha=""):
             f.write("%s_%d=\"%s\";\n" % (B64_ADI, k, dilimler[k - 1]))
     _ek_temizle(dizin, len(dilimler))
     with open(u_yol, "w", encoding="utf-8", newline="") as f:
-        f.write(sonek)
+        # dolgu üstü SIKI biçimde yayınlanır ("DOLGU ÜST: SIKI BİÇİM"); `_oku_c` özgün metni geri kurar
+        f.write(_dolgu_sikistir(sonek) if HEDEF == "dolgu" else sonek)
 
     # 🔴 ÖNEKİN ÇALIŞTIRILABİLİR KISMI — bkz. dosya başındaki ÖNEK DOSYASI notu.
     # Önek `...window.PARCALAR = ` ile biter; o son parça yarım bir atamadır ve
@@ -1576,6 +1693,8 @@ def _oku_c(dizin):
     havuz = base64.b64decode("".join(dilimler))
     with open(os.path.join(dizin, UST_JS), encoding="utf-8", newline="") as f:
         sonek = f.read()
+    if HEDEF == "dolgu":
+        sonek = _dolgu_ac(sonek)            # sıkı üst → özgün metin (sha bunun üstünden)
     return onek, havuz, sonek, sha
 
 
@@ -1649,7 +1768,10 @@ def kapi(dizin, hedef=None):
                 y = os.path.join(dizin, ad)
                 if os.path.isfile(y):
                     with open(y, encoding="utf-8") as f:
-                        var |= set(KURESEL.findall(f.read()))
+                        okunan = f.read()
+                    if hedef == "dolgu" and ad == UST_JS:
+                        okunan = _dolgu_ac(okunan)   # app.js DOLGU_SIKI'yi kendisi açar
+                    var |= set(KURESEL.findall(okunan))
             kayip = sorted(bekl - var)
             if kayip:
                 s.append("✗  KODLAMA KAPISI — YAYINLANMAYAN KÜRESEL: %s"
@@ -1841,6 +1963,8 @@ if __name__ == "__main__":
         if len(a) == 4:
             kodla_hedef_sec(a[3])
         sys.exit(coz_c(a[1], a[2]))
+    if a[0] == "ust-siki" and len(a) == 2:
+        sys.exit(ust_siki(a[1]))
     if a[0] == "on-dilim" and len(a) in (2, 3):
         sys.exit(on_dilim(a[1], a[2] if len(a) == 3 else "1281-01-01"))
     if a[0] == "on-dilim-donem" and len(a) in (2, 3):
