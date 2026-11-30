@@ -21,6 +21,10 @@ Etiketler: [ÖLÇÜLDÜ] bu Mac'te ölçüldü · [KOD] koddan okundu · [TAHMİ
   olunca gövde değişmeden çıktığı için kısıtın girdisi, yuvarlanmış) gövdeye özgü adımlar hatasız geçti
   ⇒ düşen adım büyük olasılıkla iki tarafın ORTAK çağırdığı `_sk_pay` içindeki `_sk_degiyor` [TAHMİN];
   bu, Çekoslovakya'nın da aynı günlerde kısıtsız kalmasını açıklıyor.
+- Ek ölçüm (HAVVA devir notu §5.3 önerisi, `SK_GECERLILIK=1 sk_dene.py`) [ÖLÇÜLDÜ]: 1920-07-16,
+  07-28, 10-10 ve 1921-07-26'da geçerli BÜTÜN hatların bölge, koridor (derece ve km), kuyruk, ortak ve
+  değme geometrileri geçerli (geçersiz 0) ⇒ bozuk girdi hattan değil, peteklerden/gövdeden geliyor;
+  şüphe `_sk_pay` içindeki petek birleşimi `U ∩ T` ve onun km'ye çevrilmiş parçalarına daralır.
 - **Bulunamadı:** hatayı atan hat ve parça — `_sk_pay` dönem peteklerini (`petek_epok`) ister, onlar
   yalnız motor koşusunda var. "Denenmedi" değil: gövde adımları denendi, hata üretmedi.
 - Düzeltme: her ikili işlem `_sk_onarli` (düz → `make_valid` → 1e-7 ızgarada OverlayNG); kısıt hat hat
@@ -38,7 +42,9 @@ Etiketler: [ÖLÇÜLDÜ] bu Mac'te ölçüldü · [KOD] koddan okundu · [TAHMİ
   k0 en alt) noktası merkez sayılır. **Eşitlikte o kademedeki bütün noktalar merkez sayılır** (tek seçim
   indekse bağlı keyfî karar olurdu ve öteki noktaların peteği en yakın sahne merkezine — çoğu zaman
   başka devlete — giderdi). Sahiplik `devir_kumesi`nin merkez dışı kısmı hariç tutularak doğrudan
-  okunur (`_gun_sahipleri` özyineleme yapardı). `MOTOR_MERKEZ_ISTISNA=0` eski kural.
+  okunur (`_gun_sahipleri` özyineleme yapardı). `MOTOR_MERKEZ_ISTISNA=0` eski kural. Eşitlik kuralı Emre'ye
+  soruluyor: `MOTOR_MERKEZ_ESIT=tek` yalnız girdi sırasındaki ilk noktayı merkez sayar (sınandı: Taceddin
+  → yalnız Niksar, Ürdün → yalnız Amman); varsayılan `hepsi`.
 - Sınama `merkez_dene.py` [ÖLÇÜLDÜ, gerçek girdi, sahne dışı yaklaşık = kur/bit]: 13 devlet ESKİ'de
   merkezsiz, YENİ'de merkezli (Ceneviz → Taşoz; Taceddin → Niksar, Terme, Çarşamba; Karadağ → Cetinje;
   Ürdün → Amman, Kerak; Yemen → Kevkebân …). Hacıemir 1400: o gün Osmanlı'ya tâbi (`v`) ⇒ sahibi
@@ -88,7 +94,11 @@ Yapılan (çıktıyı değiştirmez):
 3. `_VARLIK_DEVIR` hiç okunmuyordu ⇒ saklanmıyor.
 4. Dolgu: `_DELIK_ONB` 2.400'lük LRU; çift ezberi tavanı `DOLGU_CIFT_ONB` ile ayarlanır.
 
-Sonra: **ÖLÇÜLMEDİ.** Motorun gövde aşaması DEM ister (`veri-kaynak/yukseklik/*.tif` bu Mac'te yok).
+Sonra: **ÖLÇÜLMEDİ.** Motorun gövde aşaması DEM ister. Düzeltme (Mac kurulumu oturumu, 30.11): iki
+`etopo2022_30s_*.tif` ana klasörde VAR (sha256 kayıtla birebir), yalnız worktree'lerde yok (gitignored);
+ölçüm koşusu teknik olarak mümkün ama saatler sürer ve bu turda başlatılmadı. HAVVA koşu ağacındaki
+`motor_kara.geojson` ve `_dolgu_anlik` gelmedi. venv'de pyproj, rtree, networkx, pillow kurulu değil
+(motorun bunlara ihtiyacı sınanmadı).
 Beklenti [TAHMİN]: seyreltme/anlık tepesi 30,1 → ~14–15 GB; gövde aşaması tepesi tekilleşme oranına bağlı
 (oran koşu sonunda basılacak). 16 GB'lık Mac'te güvenli sınır için bu yeterli olmayabilir — ölçmeden
 söyleyemem. Sıradaki büyük kalem: halka havuzu (`DEV_HALKA`/`OSM_HALKA` hem liste hem tam JSON metni
@@ -97,8 +107,10 @@ tüketicili (seyreltme, yazıcılar, dolgu `_coz`), bu turda yapılmadı.
 
 ## Tam koşu için gerekenler (Emre'nin açık sözü olmadan BAŞLATILMAZ)
 
-1. DEM: `etopo2022_30s_atlas.tif` + `etopo2022_30s_dunya.tif` (780 MB; USB ya da `arac/yukseklik_indir.py`
-   — indirme Emre onayı ister) + koşu ağacındaki `motor_kara.geojson` (HAVVA, commit'ten farklı).
+1. DEM: iki tif ana klasörün `veri-kaynak/yukseklik/`inde var → koşu ağacına kopyalanır (indirme gerekmez;
+   `yukseklik_indir.py` Mac'te başarısız oldu ve KAYNAK.md'yi ezer). Eksik: HAVVA koşu ağacındaki
+   `motor_kara.geojson` (commit'ten farklı) — ya getirilir ya depodaki sürümle koşulduğu beyan edilir.
+   Betiklerde `~/atlas-venv/bin/python` tam yolu (uygulamanın PATH'inde `py` yok olabilir).
 2. Girdi tabanı kararı: dal `motor-b-dolgu-yerel-1127` tabanlı; verinin `main`in hangi hâlinden alınacağı
    (28.11 koşusu `be618bf23`) koordinatörün kararı. Motor tuzu değişti ⇒ önbellek boş başlar (tam inşa).
 3. Bayraklar: `olcum_kos.py` BAYRAK kümesi (28.11 ile aynı) — yeni düğmeler varsayılan açık:

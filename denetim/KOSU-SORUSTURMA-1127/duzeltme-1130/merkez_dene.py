@@ -25,6 +25,7 @@ gn = lambda s: _G[s] if s in _G else _G.setdefault(s, gun.gun(s))
 
 def ns_kur(istisna):
     ns = dict(YERLER=Y, gn=gn, MERKEZ_KURALI="1", MERKEZ_K0=True, MERKEZ_ISTISNA=istisna,
+              MERKEZ_ESIT=os.environ.get("MOTOR_MERKEZ_ESIT", "hepsi"),
               _mo_gunu=lambda g: False)
     for ad in ("_merkez_degil", "_kademe", "_merkez_disi"):
         if ad in fn:

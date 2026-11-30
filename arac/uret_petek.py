@@ -1278,6 +1278,11 @@ MERKEZ_K0 = os.environ.get("MOTOR_MERKEZ_K0", "1") != "0"
 # MERKEZ-ISTISNA-1130 (Emre 30.11.2026 seçenek b; ayrıntı `_merkez_disi`): merkezi olmayan devletin en
 # yüksek kademeli noktaları merkez sayılır. "0" eski kural (yalnız karşılaştırma için).
 MERKEZ_ISTISNA = os.environ.get("MOTOR_MERKEZ_ISTISNA", "1") != "0"
+# Eşit kademede seçim (Emre'ye soruluyor): "hepsi" (varsayılan) o kademedeki bütün noktalar · "tek" yalnız
+# girdi sırasındaki ilk nokta (öteki noktaların peteği en yakın sahne merkezine devredilir).
+MERKEZ_ESIT = os.environ.get("MOTOR_MERKEZ_ESIT", "hepsi")
+if MERKEZ_ESIT not in ("hepsi", "tek"):
+    raise SystemExit(f"MOTOR_MERKEZ_ESIT 'hepsi'|'tek' olmalı — gelen: {MERKEZ_ESIT!r}")
 MO_PUAN = os.environ.get("MOTOR_MO_PUAN_KAPISI", "0") == "1"      # 1: yoğunluk kapısı MÖ'de de açık
 if MERKEZ_KURALI not in ("0", "1", "mo"):
     raise SystemExit(f"MOTOR_TARIH_BASI_MERKEZ '0'|'1'|'mo' olmalı — gelen: {MERKEZ_KURALI!r}")
@@ -5817,6 +5822,8 @@ def _merkez_disi(g, sahne_disi=frozenset()):
     for sahip, js in grup.items():
         en = min(_kademe(YERLER[j]) for j in js)
         sec = [j for j in js if _kademe(YERLER[j]) == en]
+        if MERKEZ_ESIT == "tek":
+            sec = sec[:1]
         out.difference_update(sec)
         _MERKEZ_ISTISNA_SAYAC["devlet_gun"] += 1
         _MERKEZ_ISTISNA_SAYAC["nokta_gun"] += len(sec)

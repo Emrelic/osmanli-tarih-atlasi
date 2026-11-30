@@ -111,6 +111,36 @@ exec(blok, ns)
 print("hat kuruldu: %d hat · %.1f sn" % (len(ns["_SK_HATLAR"]), time.time() - t0))
 print("devletin hatları:", [ns["_SK_HATLAR"][i]["id"] for i in ns["_SK_TARAF"].get(did, [])])
 
+if os.environ.get("SK_GECERLILIK"):
+    # HAVVA devir notu §5.3: o gün geçerli hatların bölge / koridor / kuyruk / değme geometrileri geçerli mi
+    from shapely.validation import explain_validity
+    gn = ns["gn"]
+    for a in gunler:
+        kotu = 0
+        for L in ns["_SK_HATLAR"]:
+            if not (gn(L["f"]) <= gn(a) < gn(L["t"])):
+                continue
+            parca = {"degme": L["degme"], "ortak": L["ortak"]}
+            for k, v in L["yaka"].items():
+                parca["yaka:" + k] = v
+            for k, v in L["kuyruk"].items():
+                parca["kuyruk:" + k] = v
+            try:
+                b = ns["_sk_bolge"](L, a)
+                parca["bolge"] = b
+                for k, v in L["yaka"].items():
+                    t = ns["_sk_kis"](v, b)
+                    parca["T:" + k] = t
+                    parca["T_km:" + k] = ns["_sk_aff"](t, L["M"])
+            except Exception as e:
+                print("  %s %s bölge HATA %s" % (a, L["id"], e))
+                kotu += 1
+            for ad, g in parca.items():
+                if g is not None and not g.is_empty and not g.is_valid:
+                    kotu += 1
+                    print("  %s %-28s %-22s GEÇERSİZ: %s" % (a, L["id"], ad, explain_validity(g)[:90]))
+        print("%s: geçersiz geometri %d" % (a, kotu))
+    sys.exit(0)
 # gövde
 import dolgu
 d = dolgu._js_oku(os.path.join(kok, "data", "devletler_harita.js"),
