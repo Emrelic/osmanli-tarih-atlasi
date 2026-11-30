@@ -1,0 +1,112 @@
+# Motorun dört kusuru + bellek — düzeltme ve sınama (30.11.2026, MacBook Air M5)
+
+Dal: `claude/motor-4-kusur-1130` (taban `origin/motor-b-dolgu-yerel-1127` 72a361792; yalnız yerel commit).
+Ortam: macOS · Python 3.13.5 · shapely 2.1.2 / GEOS 3.13.1 · numpy 2.5.3 (HAVVA ile aynı sürümler).
+Sınama betikleri: `duzeltme-1130/` (hepsi motor koşturmadan; işlevler dosyadan `ast` ile çıkarılır,
+eski kod `origin/motor-b-dolgu-yerel-1127`den alınır ⇒ aynı betik iki yönde koşar).
+Etiketler: [ÖLÇÜLDÜ] bu Mac'te ölçüldü · [KOD] koddan okundu · [TAHMİN] ölçülmedi.
+
+| # | Kusur | Commit | Sınama sonucu (ESKİ → YENİ) |
+|---|---|---|---|
+| 1 | SINIR-KISIT hatası gövdeyi kısıtsız bırakıyor | 0cb4eed60 | Avusturya 1920-07-16, bozuk geometri vekili: 91.826 km² (hiç kesilmedi, hata 1) → 73.822 km² (onarıldı, arızasızla aynı) |
+| 2 | Dolgu duvarı aşıyor | a0f7fb503 | kıvrımlı duvar: 76,9 km² → 0 · rastgele 20 tohum: 305,7 km² → 0 |
+| 3 | Merkezsiz devlet gövdesiz | 672e929a8 | 15 devletin 13'ü merkezsiz → merkezli (kalan 2 kusur değil, aşağıda) |
+| 4 | Dolgu çift başına paylaşım | a0f7fb503 | üçlü çekişme 6 çift-türü çakışma → 0 · duvar yüzünden boş 10.252 km² → 0 · delik talebi çakışması 31.988 km² → 0 · rastgele 22.558 km² → 0 |
+| 5 | Bellek | 230507460 | çıktıyı değiştirmeyen üç önlem; **ölçülmedi** (DEM yok, aşağıda) |
+
+## 1 — SINIR-KISIT hatası (`uret_petek.py`)
+
+- Teşhis [KOD + ÖLÇÜLDÜ]: hata koordinatı (-29,02 / -18,66) derece değil hattın km uzayı; km uzayındaki
+  tek ikili işlem `_sk_degiyor` (parça × değme bandı). Avusturya'nın iniş adayındaki gövdesiyle (hata
+  olunca gövde değişmeden çıktığı için kısıtın girdisi, yuvarlanmış) gövdeye özgü adımlar hatasız geçti
+  ⇒ düşen adım büyük olasılıkla iki tarafın ORTAK çağırdığı `_sk_pay` içindeki `_sk_degiyor` [TAHMİN];
+  bu, Çekoslovakya'nın da aynı günlerde kısıtsız kalmasını açıklıyor.
+- **Bulunamadı:** hatayı atan hat ve parça — `_sk_pay` dönem peteklerini (`petek_epok`) ister, onlar
+  yalnız motor koşusunda var. "Denenmedi" değil: gövde adımları denendi, hata üretmedi.
+- Düzeltme: her ikili işlem `_sk_onarli` (düz → `make_valid` → 1e-7 ızgarada OverlayNG); kısıt hat hat
+  (pay düşerse o hat iki tarafta da bırakılır ⇒ binme yok; gövde adımı düşerse komşunun eklediği pay yine
+  kesilir); bütün hatalar `_SK_HATA`da adıyla (devlet · gün · hat · adım); süreç işçilerinin sayaçları
+  toplanır; koşu sonunda **hata > 0 ⇒ çıkış kodu 5** (çıktılar yazılır, iniş zinciri durur).
+- Sınama `sk_dene.py` [ÖLÇÜLDÜ]: arıza yok ESKİ = YENİ (73.822 / 73.660 km²) · geçici arıza (hattın km
+  parçasına kendini kesen halka; GEOS aynı "side location conflict"i verdi) ESKİ 91.826 km² hata 1 →
+  YENİ 73.822 km² hata 0 onarım 1 · kalıcı arıza ESKİ 91.826 → YENİ 75.958 (yalnız o hat) + hata adıyla.
+- Sınanmadı: `_sk_pay`ın gerçek petekle yolu; işçi sayaç toplama yolu.
+
+## 3 — Merkez kuralı istisnası (`uret_petek.py`, Emre 30.11 seçenek b)
+
+- Kural: devletin o gün sahnedeki noktalarının hiçbiri merkez değilse en yüksek kademeli (en küçük `k`;
+  k0 en alt) noktası merkez sayılır. **Eşitlikte o kademedeki bütün noktalar merkez sayılır** (tek seçim
+  indekse bağlı keyfî karar olurdu ve öteki noktaların peteği en yakın sahne merkezine — çoğu zaman
+  başka devlete — giderdi). Sahiplik `devir_kumesi`nin merkez dışı kısmı hariç tutularak doğrudan
+  okunur (`_gun_sahipleri` özyineleme yapardı). `MOTOR_MERKEZ_ISTISNA=0` eski kural.
+- Sınama `merkez_dene.py` [ÖLÇÜLDÜ, gerçek girdi, sahne dışı yaklaşık = kur/bit]: 13 devlet ESKİ'de
+  merkezsiz, YENİ'de merkezli (Ceneviz → Taşoz; Taceddin → Niksar, Terme, Çarşamba; Karadağ → Cetinje;
+  Ürdün → Amman, Kerak; Yemen → Kevkebân …). Hacıemir 1400: o gün Osmanlı'ya tâbi (`v`) ⇒ sahibi
+  OSMANLI, kusur değil (1406'da istisna çalışıyor). İdrisi 1920: Ebha k3 zaten merkez ⇒ 28.11
+  koşusundaki gövdesizliğinin nedeni bu kural DEĞİL (**bulunamadı**). 25 yılda bir 26 günde istisna
+  alan devlet 19 (akkoyunlu 1356, aydın, dulkadir 1381, gvalyar 1806, hersek 1481, kefalonya-palatin,
+  nogay dahil). Çağrı başına 1,3 ms.
+- Sınanmadı: gövde düzeyinde etki (tam koşu ister). İkiz anahtarlar (ceneviz/cenova, yemen/yemen-zeydi)
+  veri işi olarak bırakıldı.
+
+## 2 + 4 — Dolgu (`dolgu.py`, KURAL_SURUM dolgu-kural-5)
+
+- Talebim `t = (ham − B) ∪ delik − kendi duvarım` (duvar artık bölmeden ÖNCE). Adayın talebi
+  `(ham_j ∪ delik_j) − duvar_j`; aday komşuluğu bölge (ham ∪ delikler) kesişimiyle — simetrik.
+  `t` aday kümesine göre YÜZLERE ayrılır; adaylı yüz `_paylas_hucre`: hücre sahibi (sürtünme ızgarası)
+  adaylardan biriyse ona, değilse hücre merkezine EN YAKIN aday gövdeye (pencereden bağımsız ⇒ yüzü
+  hangi aday hesaplarsa hesaplasın aynı karar; köşeler `x0 + i·adım` ⇒ ortak kenar bit bit aynı).
+- Sadeleştirmeden sonra duvar yeniden çıkarılır (aşımın kod nedeni buydu).
+- Kesit sonu `_cakisma_denetle`: iki parçanın ortak alanı ≥ 1 km² ve 1,5×SADE_TOL içe tamponla da
+  kalıyorsa adıyla basılır; `rapor`la taşınır (önbellekten gelen kesitte de sayılır). `--anlik` yolu
+  kabul dışında (duvar aşımı > 0 ya da çakışma > 0) **çıkış kodu 6**; süreç içi Ⓑ'de motor çıkış 6.
+- Delik talebinin engeli artık deliğin kendisine değen gövdeler (aynı alan); ESIK altı gövde talepten
+  çıkarılır. Talep yüzlere bölününce koridor kuralının "ağız"ı yalnız talebin DIŞ sınırında aranır
+  (iç kesim çizgisi ağız değil; çekişmesiz talepte eskisiyle aynı). **Sonuç değişikliği:** çekişmeli
+  bölgelerde bazı parçalar eskiden kesim çizgileri yüzünden "boşluk" sayılıp kırpılmıyordu; şimdi
+  talebin kendi biçimine göre sınıflanıyor (S1'de a'nın dolgusu 40.813 → 26.151 km²).
+- Anahtar: + adayların deliklerine değen gövdeler, adayların duvar ve delik-engel özeti.
+- Yan düzeltme: talepsiz kesitte `_yol_devlet` `[]` döndürüyordu (çağıran ikili açıyor ⇒ ValueError).
+- "butun" yolu değişmedi; artık devlet yoluyla aynı sonucu VERMEZ (eşitlik sınavının karşı tarafı olamaz).
+- Sınama [ÖLÇÜLDÜ]: `dolgu_senaryo.py` (S1–S4), `dolgu_rastgele_sik.py` (20 tohum), `dolgu_onb.py`
+  (soğuk = sıcak ayrı süreç = önbelleksiz bayt bayt aynı; uzak gövde eklenince komşu devletler
+  ezberden gelir, sonuç aynı).
+- **Sınanmadı:** gerçek veri (`_dolgu_anlik` 877 MB, USB bekleniyor) — LAB ölçütüyle 1453 ve 1914 kesitleri;
+  hız (yüz bölme + en yakın gövde ağacı eskisinden pahalı olabilir) ve işçi belleği.
+
+## 5 — Bellek ve işlemci
+
+Önce [ÖLÇÜLDÜ, HAVVA, 28.11 koşusu]: motor duvar 20 sa 44 dk · ortalama 0,69 çekirdek · özel bellek tepe
+30,1 GB (seyreltme, 21:16) · çalışma kümesi tepe 16,2 GB · aşamalar: gövde 2,8–23,9 GB, dönemler
+23,7–24,8 GB, Ⓑ anlık görüntü 28,7–29,8 GB. `_VARLIK_ONBELLEK` 965 dönem / 4.420.013 geometri (~15,5 GB).
+Ⓑ dolgu 28 sa 15 dk (4→6→8 işçi), işçi başına özel 1,5 → 3,3 GB.
+
+Yapılan (çıktıyı değiştirmez):
+1. `_hucre_tekille` — dönem hücreleri WKB özetiyle tekilleşir; sayaç koşu sonunda basılır.
+2. `_varlik_bosalt` — dönem önbelleği + `_ONB_OZ` seyreltmeden önce (çok bantta Ⓑ'den önce) boşaltılır;
+   tepenin ölçüldüğü iki aşama (seyreltme, anlık görüntü) artık bu ~15,5 GB'ı taşımaz.
+3. `_VARLIK_DEVIR` hiç okunmuyordu ⇒ saklanmıyor.
+4. Dolgu: `_DELIK_ONB` 2.400'lük LRU; çift ezberi tavanı `DOLGU_CIFT_ONB` ile ayarlanır.
+
+Sonra: **ÖLÇÜLMEDİ.** Motorun gövde aşaması DEM ister (`veri-kaynak/yukseklik/*.tif` bu Mac'te yok).
+Beklenti [TAHMİN]: seyreltme/anlık tepesi 30,1 → ~14–15 GB; gövde aşaması tepesi tekilleşme oranına bağlı
+(oran koşu sonunda basılacak). 16 GB'lık Mac'te güvenli sınır için bu yeterli olmayabilir — ölçmeden
+söyleyemem. Sıradaki büyük kalem: halka havuzu (`DEV_HALKA`/`OSM_HALKA` hem liste hem tam JSON metni
+anahtar, ~6 GB [HESAP, kusur tablosu satır 30]); metin tek kopya tutulursa ~4–5 GB [TAHMİN] — çok
+tüketicili (seyreltme, yazıcılar, dolgu `_coz`), bu turda yapılmadı.
+
+## Tam koşu için gerekenler (Emre'nin açık sözü olmadan BAŞLATILMAZ)
+
+1. DEM: `etopo2022_30s_atlas.tif` + `etopo2022_30s_dunya.tif` (780 MB; USB ya da `arac/yukseklik_indir.py`
+   — indirme Emre onayı ister) + koşu ağacındaki `motor_kara.geojson` (HAVVA, commit'ten farklı).
+2. Girdi tabanı kararı: dal `motor-b-dolgu-yerel-1127` tabanlı; verinin `main`in hangi hâlinden alınacağı
+   (28.11 koşusu `be618bf23`) koordinatörün kararı. Motor tuzu değişti ⇒ önbellek boş başlar (tam inşa).
+3. Bayraklar: `olcum_kos.py` BAYRAK kümesi (28.11 ile aynı) — yeni düğmeler varsayılan açık:
+   `MOTOR_MERKEZ_ISTISNA` (1). Nöbetçi/mesai betikleri Windows'a özgü; Mac'te `caffeinate -i` + basit
+   bellek kaydı (`~/atlas-deneme/deneme1.py` deseni) gerekir.
+4. Kabul: motor çıkışı 0 (5 = SINIR-KISIT hatası, 6 = Ⓑ kabul dışı); dolgu `--anlik` çıkışı 0 (6 = kabul dışı).
+5. Süre/bellek [TAHMİN, ölçülmedi]: motor tek iş parçacığında HAVVA'da 20 sa 44 dk; M5 tek çekirdekte
+   2–2,5 kat hızlı varsayımıyla 8–14 sa (fansız kasada ısınma yavaşlatabilir). Ⓑ dolgu HAVVA'da 28 sa
+   (4–8 işçi); Mac'te 4–6 işçi ile 10–20 sa; işçi başına 2–3,5 GB ⇒ 16 GB'ta en çok 4 işçi güvenli.
+   Önce kısa ölçüm önerim: `_dolgu_anlik` ile 400 kesitlik dolgu denemesi (eski/yeni kod, LAB ölçütü +
+   süre + işçi belleği) — tam koşudan önce yeni paylaşımın hızını gösterir.
