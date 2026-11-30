@@ -279,4 +279,62 @@ parça sayısı 3 çıkarsa aynı kusurdur.
 
 **Borç:** öngörünün ölçümle sınanması (parça sayısı 3 mü) — **denenmedi**; yayındaki (Koşu 39)
 dolguda aynı çakışmanın olup olmadığı — **ölçülmedi**; üçten fazla talepli alanın toplam km²'si —
-**ölçülmedi**.
+**ölçülmedi**. *(İlk ikisini LAB ölçtü; bkz. EK 3.)*
+
+---
+
+# EK 3 — Öngörünün sınanması (LAB) ve uymayan 104 nokta (30.11.2026 20:32, HAVVA)
+
+**LAB sınaması (benim değil; iniş denemesi, 0,25° dünya ızgarası, iç noktalar):**
+
+| | Nokta |
+|---|---|
+| `n·(n−1)/2` sayısına **uyan** | 2.514 |
+| uymayan | 104 (1800: 3 · 1914: 101 · 900, 1300, 1453: 0) |
+| uyanlarda görünen devlet sayısı `n−1` olan | 2.503 |
+| yayındaki `dolgu_once1281.js`te uyan | 101 / 101 |
+
+- Öngörü büyük ölçüde tuttu; kusur yayındaki dolguda da var (EK 2'deki "tasarımda var" hükmüyle uyumlu).
+- Uymayan örnekler: 1800 ~54,1°D 41,6°K 4 parça (`hive` + `kazak-hanligi` + `turkmen` ×2) ·
+  1914 ~17°D 65°K (`finlandiya` + `isvec` ×3, 35 nokta) · ~28,6°D 70,6°K (`finlandiya` ×3 +
+  `norvec`, 18) · ~142°D 8,9°G (`avustralya` ×2, 17) · Guyana ve Şili'de aynı devlet ×2.
+
+## Uymayanlar için aday neden: duvar, çakışan parçaların bir kısmını kesiyor [KODDAN OKUNDU, sınanmadı]
+
+- Paylaşım **önce** yapılıyor, duvar **sonra** uygulanıyor ve yalnız o devletin kendi parçalarını
+  kesiyor (`dolgu.py:1171-1188`). Üç talepli noktadaki üç boyadan biri, parçanın sahibi o noktada
+  antlaşma hattının karşı yakasındaysa siliniyor. Sayı `n·(n−1)/2`den **küçük** çıkıyor:
+  3 − 1 = **2** (aynı devlet ×2), 6 − 2 = **4** (bir devlet ×3 + bir başkası).
+- Örneklerle uyum:
+  - ~142°D 8,9°G, 1914 = Papua güney kıyısı. Talep sahipleri Avustralya, Almanya, Hollanda olmalı
+    [TAHMİN]; sınırların ikisi de antlaşma hattı. `avustralya` iki çiftini kazanıyor (×2), üçüncü
+    çiftin parçası kendi duvarında kesiliyor ⇒ 2.
+  - ~17°D 65°K, 1914 = İsveç'in iç kesimi. `isvec` ×3 (dört talepli, üç çifti kazanmış) +
+    `finlandiya`; kalan iki parça duvarda kesilmiş ⇒ 6 − 2 = 4.
+  - ~28,6°D 70,6°K = Varanger; aynı desen (`finlandiya` ×3 + `norvec`).
+- Tarih dağılımı da bunu destekliyor: duvar kesit gününe göre kuruluyor (`duvar_fn(a)`,
+  `dolgu.py:1662, 1779`) ve yalnız antlaşma hatlarından oluşuyor. Antlaşma hattının az olduğu
+  900 / 1300 / 1453'te uymayan 0; 1800'de 3; 1914'te 101. `dolgu_once1281.js`te 101/101 uyması da
+  aynı yöne bakıyor (1281 öncesinde hat yok).
+- **Açıklanmayan:** 1800'deki 3 nokta (`hive` + `kazak-hanligi` + `turkmen` ×2 = 4 parça). Duvar
+  kesmesi tek başına bu bileşimi vermiyor (dört talepte asıl sahip ×3 görünmeliydi). LAB'ın öteki
+  adayı — delik talebi `t`de var, `ham_j`de yok (`dolgu.py:1099-1102` ile `1115`) — burada geçerli
+  olabilir: delik yalnız sahibinin hesabına girdiği için komşu o alanı "çekişmesiz" sayar ve kendi
+  özel payına da yazar. **Sınanmadı.**
+
+**Sınanabilir öngörü (LAB için):** uymayan 101 noktanın (1914) her birinde eksik parçanın sahibi,
+o noktayı kendi tarafından ayıran bir antlaşma hattının karşı yakasında olmalı; duvarı o noktayı
+kesmeyen bir devletin parçası eksikse bu açıklama yanlıştır.
+
+## Düzeltmeye etkisi
+
+- Kusur aynı (ikişerli paylaşım); EK 2'deki düzeltme uymayanları da kapatır.
+- **Tasarım notu:** tek bölmeye geçerken duvar **bölmeden önce** hesaba katılmalı — bir hücrenin
+  adayları yalnız duvarı o hücreyi kesmeyen talepler olmalı. Bugünkü sırayla (önce böl, sonra kes)
+  iki talepli yerde de kazanan devlet duvarın karşı yakasındaysa parçası silinir ve hücre **boş**
+  kalır; öteki devlet orayı istediği hâlde alamaz. [KODDAN OKUNDU; bu yüzden kaç km² boş kaldığı
+  **ölçülmedi**.]
+- Delik talebi de komşunun gördüğü talebe (`ham`) eklenmeli; yoksa tek bölmede de aynı asimetri kalır.
+
+**Borç:** 1914 öngörüsünün sınanması — **denenmedi** (LAB'da yapılabilir, hafif). 1800'deki 3
+noktanın nedeni — **bulunamadı**. Duvar yüzünden boş kalan çekişmeli toprağın alanı — **ölçülmedi**.
