@@ -230,3 +230,53 @@ aynı aile: sorun sayılıp geçiliyor).
 - Kuralın bu 15 dışındaki etkisi (kaç devlet kısmen küçüldü) — **ölçülmedi**.
 - `MOTOR_TARIH_BASI_MERKEZ`in önbellek tuzuna girip girmediği — **okunmadı**.
 - 4. kademe peteklerin hangi merkeze devredildiği (o toprak şimdi kimin renginde) — **ölçülmedi**.
+
+---
+
+# EK 2 — Dolguda üst üste boya: paylaşım ikişerli yapılıyor (30.11.2026 20:26, HAVVA)
+
+**LAB ölçümü (benim değil):** 1453, Karadeniz Ereğli–Devrek kutusu (30,6–33°D / 40,7–41,75°K):
+`candar` + `candar` (özdeş değil) + `osmanli`, üçü de cins `paylasim`; 483 çoklu boyalı noktanın
+482'si bu üçlü. Geniş tarama (−10..135°D, 5..60°K, 0,5° adım): 14.301 boyalı noktanın 20'sinde
+farklı devletlerin dolguları çakışıyor. Çemişgezek 1300 (`ilhanli` + `memluk`) aynı aileden olabilir.
+
+**Neden [KODDAN OKUNDU, koşuyla sınanmadı]:** çekişmeli toprak **devlet çifti başına** bölünüyor;
+üç devletin birden istediği yerde üç ayrı bölme yapılıyor ve sonuçlar birbirinden habersiz yazılıyor.
+
+- `dolgu.py:1107-1143` (`_devlet_hesap`, bu koşunun yolu: `MOTOR_BDOLGU_YOL` yazılmamış ⇒ varsayılan
+  `"devlet"`, `dolgu.py:140`): her komşu talep `j` için `ort = t_i ∩ ham_j` alınır, `_paylas(ort,
+  [i, j])` çağrılır, `i`nin payı "paylasim" diye eklenir. Başka bir çiftin sonucu hiç çıkarılmaz.
+- Eski "butun" yolu da aynı: `dolgu.py:1498-1505`. Yani kusur bu koşuda doğmadı, tasarımda var.
+- `_paylas_surtunme` (`dolgu.py:499-545`) yalnız iki adayla çalışır (`len(adaylar) == 2`, satır 566).
+  "Boşluk/bindirme yok" vaadi (satır 506) **tek bir çift için** doğru; üç talepte tutmuyor.
+- Sonuç: `n` devletin istediği bir nokta `n·(n−1)/2` kez boyanır (2 → 1, **3 → 3**, 4 → 6).
+  Üçlüde: hücrenin sürtünmeli sahibi A ise A, hem (A,B) hem (A,C) çiftini kazanır ⇒ **iki ayrı A
+  parçası** (kesişim alanları farklı olduğu için özdeş değil); (B,C) çifti de o hücreyi "en yakın
+  etiketli hücre"ye göre B ya da C'ye verir ⇒ üçüncü boya. LAB'ın gördüğü `candar + candar +
+  osmanli` tam bu desen (üçüncü talep sahibi pay alamamış).
+- Bu koşuda daha görünür olmasının olası nedeni [TAHMİN]: 5 gün tavanı sahipsiz toprağı büyüttü,
+  10 günlük dolgu ufku (`MOTOR_DOLGU_UFUK_GUN=10`) üç talebin kesiştiği alanı artırdı.
+
+**Sınanabilir öngörü:** çakışma noktalarında parça sayısı 3 (ya da 6) olmalı; yalnız 2 parçalı
+çakışma bu açıklamaya uymaz (eşik altı kırpma ya da duvar kesmesi dışında). Çemişgezek 1300'de
+parça sayısı 3 çıkarsa aynı kusurdur.
+
+**Düzeltme önerisi (sonraki koşunun listesi):**
+1. Paylaşımı çift başına değil **hücre başına bir kez** yap: `_paylas_surtunme` `n` adayla çalışsın;
+   hücrenin sürtünmeli sahibi adaylardan biriyse ona, değilse **bütün adaylar** arasında en yakın
+   etiketli hücreye gitsin. Her devlet aynı ızgarayı okuduğu için "devlet" yolunun yerelliği ve
+   önbelleği bozulmaz (devlet `i`nin payı = `t_i` içinde etiketi `i` olan hücreler).
+2. Kesit sonunda denetim: dolgu parçaları ikişer ikişer kesişmemeli (alan ≥ eşik). Kesişen sayılıp
+   adıyla basılsın; sayı > 0 ise iniş dursun. (Duvar aşımı ve sınır kısıtı hatasıyla aynı ders:
+   sayılıp geçilen sorun yayına kadar görünmüyor.)
+3. `dolgu.py` değişir ⇒ en az Ⓑ dolgu yeniden koşar (bu koşuda 28 sa 15 dk). Motor düzeltmeleriyle
+   aynı koşuya bindirilmeli.
+- Koşusuz geçici çare (önermiyorum): iniş adımında `dolgu.js` parçalarını öncelik sırasıyla
+  birbirinden çıkarmak. Kazananı keyfî seçer; yalnız yayın acilse.
+
+**Sonraki koşunun düzeltme listesi (bu belgedeki dört kalem):** ① sınır kısıtı hatası (8a) ·
+② duvar aşımı · ③ merkez kuralı istisnası (Emre kararı bekliyor) · ④ dolgu paylaşımı üçlü çakışma.
+
+**Borç:** öngörünün ölçümle sınanması (parça sayısı 3 mü) — **denenmedi**; yayındaki (Koşu 39)
+dolguda aynı çakışmanın olup olmadığı — **ölçülmedi**; üçten fazla talepli alanın toplam km²'si —
+**ölçülmedi**.
