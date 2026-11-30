@@ -848,6 +848,42 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
       kararı bekliyor" notuyla itilir; `main`e gitmez. Yayın biçimi Emre'nin (seçenekler A–D koordinatöre yazıldı:
       A yayın yok · B önce dolgu yayınlanabilir olsun, birlikte insin [önerim] · C dolgusuz + eski dolgu ·
       D dolgusuz + dolgu kapalı).
+  - **30.11 03:29–03:52 — İNİŞ ZİNCİRİ + DOLGU YAYIN HAZIRLIĞI:**
+    - Zincir [ÖLÇÜLDÜ, günlükler `olcum\inis-0N-*.log`]: `yay donem` 03:20–03:24 · `on-dilim-donem` · `on-dilim` ·
+      `yay govde` 03:25–03:29 · `denetle_dilim` hata 0 (03:29:31) · `coz-c` ×2 03:29–03:31 (çıkan dosyalar hamdan
+      7 ve 17 bayt kısa; neden ölçülmedi, `yay` gidiş-dönüş sınavı geçmişti) · `uret_devirler` 03:31–03:34 ·
+      `uret_bolge_pencere` –03:39 · `renk_olc` –03:41 · `uret_altlik` –03:42 · `uret_bekleyenler` · `paketle
+      yenile` –03:43:04 · `surum_damgala` –03:43:17 ("175 etiket · 9 değişti"). **Hepsi çıkış 0.** `denetle.py`
+      03:43:23'te başladı (03:52'de sürüyor).
+    - İniş ağacında değişenler (`git status`): `altlik.js`, `bekleyenler.js`, `bolge_pencere.js`, `bolgeler.js`,
+      `devirler.js`, `devlet_harita_ust.js`, `devlet_parca_on.js`, `devlet_parcalar.js`, `donem_parca_on.js`,
+      `donem_parcalar.js`, `donemler_on.js`, `donemler_ust.js`, `paket_kunye.json`, `parca_manifest.js`,
+      `petek_govde_parca.js`, `petek_govde_ust.js`, `index.html`, `veri-kaynak/motor_kara.geojson` + `data/dilim/`
+      altında 486 dosya. **Elle yazılan dosya YOK.** `paket_NN.js` dosyaları yalnız satır sonu farkıyla `M`
+      görünüyor (gerçek fark 2 dosyada +8/−8).
+    - **Dolgu yayın hazırlığı (koordinatörün isteği, alt ajan, ayrı dal — YAYIN YOK):** dal
+      `origin/dolgu-yayin-1130`, commit b6f186901 (03:51), taban f3cddadc5. Kendim doğruladığım: main'e göre fark
+      `arac/kodla.py` +48/−4, `js/app.js` +74/−11, `js/geo_coz.js` +26/−14, `data/dolgu_parcalar.js`,
+      `dolgu_parcalar_2.js`, `dolgu_ust.js`, `parca_manifest.js`, 394 dilim dosyası, bir devir notu
+      (`denetim/DOLGU-YAYIN-HAZIRLIK-1130.md`); motor tuzu dosyası 0. **Alt ajanın raporu (kendim ölçmedim):**
+      `dolgu` hedefi ölçek 100000 (5 ondalık kayıpsız), gidiş-dönüş BİREBİR (ham dosyanın LF hâliyle), düz
+      parçalar 45,00 + 2,13 MiB + üst 32,99 MiB = 80,12 MiB, zaman dilimli 393 parça 47,40 MiB (en büyük
+      2,47 MiB); eski dört hedefin kapısı önce/sonra aynı sha; Node'da 147.564 halka fark 0; tarayıcıda
+      (yerel sunucu) 900/1700/1914'te çizim görüldü, MÖ 3000'de bakılan pencerede çizim yoktu; açılışta inen
+      dolgu 3,0 MB → 33 MiB (`dolgu_ust.js`, gzip 2,04 MiB) + yılın parçaları; **depo 1021 MiB → 1149 MiB (Pages
+      sınırı ≈1 GB; taban bile sınırda)**. Kalan: damga/paket, `dolgu_ust.js` kayıtlarının dilimlenmesi,
+      `dolguGuncelle` performansı ölçülmedi, LAB'ın js düzeltmeleriyle çatışma olası.
+  - **30.11 03:57 — `denetle.py` (iniş ağacı) ÇIKIŞ 1 [ÖLÇÜLDÜ, günlük `olcum\inis-06-denetle.log`]:**
+    **8a ✗** şehir peteği D hattını aşıyor: **313 birim (tavan 283, +30)**, ≥5 km, 798 (hat,gün) ölçüldü ·
+    **8k ✗** defterde olmayan **16 (hat,gün) körleşti, 9 hat** (d1899-sudan-misir-kavalali,
+    d1914-sudan-misir-sultanligi, d1917-no-sov-petsamo, d1923-cad-libya, d1923-filistin-u… ; 46 tam kör, 18 yarım,
+    110 (hat,gün), defter 109 üye; defterde olup artık ölçülen 15) · 8b ✓ 0 · 1c ✓ (belgeli sahipsiz 200) ·
+    2s ✓ (3.966 yabancı kırılma, 261 açık, tavan inf) · 2i ✓ · 2t ✓ (kırılmasız madde 114) · 3b ✓ (46/51 gün,
+    153.481 km²; tavan 742.663) · 7e ✓ (2.202 kopuk Osmanlı parçası). İhlal SAYILMAYAN tavan uyarıları: 2sk
+    yalnız-taraf kapanış 6.095 > 5.938 · yıl-temsilî borç 552 > 436 · "BEKLENEN_SAHIPSIZ = 200 yapılmalı".
+    Süre 13 dk 34 sn. Kaynağı ölçmek için `denetle --ayrinti` 03:5x'te başlatıldı
+    (`olcum\inis-07-denetle-ayrinti.log`). Önceki inişlerde 8a tavanı "sorulmaz + sonradan rapor" ile açılmıştı
+    (Koşu 35 +4, Koşu 38 +7; `denetle.py:5221` notu); bu kez +30 ve kural rejimi değişti.
   - ⚠️ Mesai (Pazartesi): nöbetçi yalnız eşgüdümcüyü görür; askı/IDLE işçilere uygulanmaz. Döngü (`dongu_kos.py`)
     mesaide 6 işçiyle yeniden başlatır ⇒ 08:43 nöbetinde döngü durdurulup mesai ayarıyla yeniden kurulacak.
     Ⓑ Pazartesi 09:00'da hâlâ koşuyorsa 08:43 nöbetinde işçi sayısı düşürülüp her işçiye tavan konmalı.

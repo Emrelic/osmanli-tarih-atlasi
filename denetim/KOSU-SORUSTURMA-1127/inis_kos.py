@@ -35,6 +35,9 @@ GRUPLAR = {
     "denetle": [
         ["arac/denetle.py"],
     ],
+    "denetle_ayrinti": [
+        ["arac/denetle.py", "--ayrinti"],
+    ],
     "denetle_yayin": [
         ["arac/denetle_yayin.py"],
     ],
