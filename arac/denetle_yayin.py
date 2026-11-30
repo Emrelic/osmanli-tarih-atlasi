@@ -411,6 +411,12 @@ def iz_kapsami():
             #   bu yüzden düşüyordu. Ham tutmazsa CRLF→LF özeti de denenir; içerik değiştiyse yine bayat.
             if simdi != ozet and b"\r\n" in _b:
                 simdi = hashlib.sha256(_b.replace(b"\r\n", b"\n")).hexdigest()
+            # 🔴 30 Kasım 2026 (MacBook, ölçüldü): TERS yön — iz CRLF makinede (Windows) yazılmış,
+            #   girdi LF çalışma kopyasında (Mac). bekleyenler.js'teki BEKLEYENLER.md izi 94eb9cfd…
+            #   LF dosyanın LF→CRLF özetiyle birebir tutuyor; içerik aynı, yalnız satır sonu.
+            if simdi != ozet and b"\r\n" not in _b and b"\n" in _b:
+                if hashlib.sha256(_b.replace(b"\n", b"\r\n")).hexdigest() == ozet:
+                    simdi = ozet
             if simdi != ozet:
                 fark.append(ad)
         # ─── ÜÇ KOVA (Emre onayı, 1 Ekim 2026) — eskiden hepsi "BAYAT"tı ──────
