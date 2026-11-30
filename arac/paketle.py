@@ -347,6 +347,44 @@ def _govde_kur(no, kaynaklar):
             % (no, len(kaynaklar))) + "".join(parca)
 
 
+# ---------------------------------------------------------------------------
+# NEHİR DİLİMİ — data/altlik.js'ten türeyen küçük dosya (SITE-HIZ-1130)
+# ---------------------------------------------------------------------------
+# Açılışın varsayılan görünümü ("Esri fotoğrafı") altlıktan YALNIZ nehirleri
+# çizer; `altlik.js`in tamamı (gzip ~4,2 MB) yerine bu dilim (~0,6 MB) iner.
+# Tamamı ancak "Bizim coğrafyamız" ya da motor tanısı istenince yüklenir.
+# TÜRETİLMİŞ dosyadır: `yenile` yazar, `sina` bayatlığı yakalar.
+ALTLIK_TAM = "data/altlik.js"
+ALTLIK_NEHIR = "data/altlik_nehir.js"
+
+
+def _altlik_nehir_govde():
+    metin = _oku_ham(ALTLIK_TAM).decode("utf-8")
+    anahtar = "window.ALTLIK = "
+    # raw_decode: atamanın ardında `window.URETIM_IZI = …` satırı durur.
+    veri, _son = json.JSONDecoder().raw_decode(metin, metin.index(anahtar) + len(anahtar))
+    return ("// ÜRETİLMİŞ — arac/paketle.py yenile (kaynak: data/altlik.js, yalnız nehir). "
+            "ELLE DÜZENLEME.\nwindow.ALTLIK_NEHIR = %s;\n"
+            % json.dumps(veri["nehir"], ensure_ascii=False, separators=(",", ":")))
+
+
+def _altlik_nehir_taze_mi():
+    if not os.path.exists(os.path.join(KOK, ALTLIK_TAM.replace("/", os.sep))):
+        return True
+    if not os.path.exists(os.path.join(KOK, ALTLIK_NEHIR.replace("/", os.sep))):
+        return False
+    return _duzle(_altlik_nehir_govde().encode("utf-8")) == _duzle(_oku_ham(ALTLIK_NEHIR))
+
+
+def _altlik_nehir_yaz():
+    if _altlik_nehir_taze_mi():
+        return False
+    with io.open(os.path.join(KOK, ALTLIK_NEHIR.replace("/", os.sep)), "w",
+                 encoding="utf-8", newline="\n") as f:
+        f.write(_altlik_nehir_govde())
+    return True
+
+
 def _paket_yaz(no, kaynaklar):
     """Paketi diske yaz, künye kaydını döndür."""
     # 🔴 "bayt" da sha gibi DÜZLENMİŞ içerikten (`_duzle`) sayılır (6 Ekim 2026):
@@ -475,6 +513,8 @@ def yenile():
     _kunye_yaz(k["paketler"])
     print("✓ %d paket yeniden üretildi · değişen kaynak: %d"
           % (len(k["paketler"]), degisen))
+    if _altlik_nehir_yaz():
+        print("  %s yeniden üretildi" % ALTLIK_NEHIR)
     return 0
 
 
@@ -831,7 +871,11 @@ def sina():
         print("   ÇARE: py arac/paketle.py yenile")
     if baglanmamis:
         print("✗  paket index.html'e BAĞLANMAMIŞ: " + ", ".join(baglanmamis))
-    if not (bayat or eksik or yok or baglanmamis or ihlal):
+    nehir_taze = _altlik_nehir_taze_mi()
+    if not nehir_taze:
+        print("✗  %s BAYAT ya da YOK (data/altlik.js değişmiş)" % ALTLIK_NEHIR)
+        print("   ÇARE: py arac/paketle.py yenile")
+    if not (bayat or eksik or yok or baglanmamis or ihlal) and nehir_taze:
         n = sum(len(p["kaynak"]) for p in k["paketler"])
         print("✓  paketleme TAZE — %d paket, %d kaynak, hepsi birebir"
               % (len(k["paketler"]), n))

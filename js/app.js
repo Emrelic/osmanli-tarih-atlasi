@@ -2725,7 +2725,8 @@ function altlikKur() {
   if (!window.ALTLIK) return;
   ["a", "b"].forEach(function (grup) {
     ALTLIK_KATMAN[grup].forEach(function (k) {
-      if (!window.ALTLIK[k.kaynak]) return;
+      // İkinci çağrı (tam altlık sonradan gelince) kurulu katmanı atlar.
+      if (!window.ALTLIK[k.kaynak] || harita.getSource(k.id)) return;
       // 🔴 `data/altlik.js` 5,3 MB (Natural Earth kara·göl·nehir·dağ) ve bu
       // kaynaklar KATMANLARI GİZLİ olsa da açılışta ekleniyor. Aynı
       // `maxzoom`/`buffer` sınırı burada da geçerli: atlasın yakınlık tavanı
@@ -2874,6 +2875,8 @@ var ALTLIK_KIP = "esri";
 function altlikKip(kip) {
   if (["esri", "bizim", "yok"].indexOf(kip) < 0) kip = "esri";
   ALTLIK_KIP = kip;
+  // Kara·göl·dağ açılışta inmez; ilk "Bizim coğrafyamız" seçiminde gelir.
+  if (kip === "bizim" && !altlikTamMi()) altlikTamYukle(altlikTamKurVeUygula);
   var acikSayi = 0;
   ALTLIK_KATMAN.a.forEach(function (k) {
     if (!harita.getLayer(k.id)) return;
@@ -2897,6 +2900,10 @@ function altlikKip(kip) {
 window.atlasTani = function (ac) {
   var a = (ac === undefined) ? true : !!ac;
   var n = 0;
+  if (a && !altlikTamMi()) {
+    altlikTamYukle(function () { altlikTamKurVeUygula(); window.atlasTani(true); });
+    return "altlık yükleniyor — motor tanı hatları birazdan açılacak";
+  }
   ALTLIK_KATMAN.b.forEach(function (k) {
     if (!harita.getLayer(k.id)) return;
     harita.setLayoutProperty(k.id, "visibility", a ? "visible" : "none");
@@ -2914,15 +2921,45 @@ window.atlasTani = function (ac) {
 // çizilmeden gelmesi gerekmiyor. Artık harita `load`undan SONRA arka planda gelir,
 // katmanlar o zaman kurulur ve seçici kipi o anda uygulanır.
 // ⚠️ Grup B (tanı hatları, varsayılan kapalı) artık tüm katmanların ÜSTÜNE eklenir.
-function altlikYukle(bitti) {
-  if (window.ALTLIK) { bitti(); return; }
+// SITE-HIZ-1130: açılışta yalnız nehir dilimi (`data/altlik_nehir.js`, gzip ~0,6 MB;
+// `paketle.py yenile` üretir) iner; tamamı (~4,2 MB) `altlikTamYukle` ile istenince.
+function altlikBetik(dosya, bitti, hata) {
   var s = document.createElement("script");
-  s.src = "data/altlik.js" + (window.SURUM ? "?v=" + window.SURUM : "");
+  s.src = dosya + (window.SURUM ? "?v=" + window.SURUM : "");
   s.onload = bitti;
   s.onerror = function () {
-    console.warn("Atlas: data/altlik.js yüklenemedi — nehir/altlık katmanları kurulmadı.");
+    s.remove();
+    console.warn("Atlas: " + dosya + " yüklenemedi.");
+    if (hata) hata();
   };
   document.head.appendChild(s);
+}
+function altlikTamMi() { return !!(window.ALTLIK && window.ALTLIK.kara); }
+var _altlikTamBekleyen = null;
+function altlikTamYukle(bitti) {
+  if (altlikTamMi()) { bitti(); return; }
+  if (_altlikTamBekleyen) {            // iniyor: aynı iş iki kez sıraya girmesin
+    if (_altlikTamBekleyen.indexOf(bitti) < 0) _altlikTamBekleyen.push(bitti);
+    return;
+  }
+  _altlikTamBekleyen = [bitti];
+  altlikBetik("data/altlik.js", function () {
+    var b = _altlikTamBekleyen; _altlikTamBekleyen = null;
+    b.forEach(function (f) { f(); });
+  }, function () { _altlikTamBekleyen = null; });   // sonraki seçim yeniden dener
+}
+function altlikTamKurVeUygula() {
+  altlikKur();
+  nehriUsteAl();
+  altlikKip(ALTLIK_KIP);               // kullanıcı beklerken kipi değiştirmiş olabilir
+  veriSiniriDogrula();
+}
+function altlikYukle(bitti) {
+  if (window.ALTLIK) { bitti(); return; }
+  altlikBetik("data/altlik_nehir.js", function () {
+    if (!window.ALTLIK) window.ALTLIK = { nehir: window.ALTLIK_NEHIR };
+    bitti();
+  }, function () { altlikTamYukle(bitti); });       // dilim yoksa eski yol
 }
 function altlikKurVeUygula() {
   altlikKur();
