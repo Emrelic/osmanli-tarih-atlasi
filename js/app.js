@@ -957,6 +957,7 @@ function _dolguDepoDizi(dizi) {
   return { length: n, fi: fi, ti: ti, kayit: function (j) { return dizi[j]; } };
 }
 var _dolguOnbellek = new Map();                           // kayıt sırası → çözülmüş Feature
+var _dolguAnahtar = new Map();                            // kayıt sırası → "devlet|halkalar" (tekrar ayıklama)
 function _dolguFt(r) {
   return { type: "Feature",
            properties: { renk: DOLGU_RENK[r.k] || "#8e0b22", kim: r.k, cins: r.c },
@@ -969,6 +970,7 @@ function _dolguKur() {
                                : _dolguDepoDizi(window.DOLGU || []);
   window.DOLGU_SIKI = null;                               // base64 dizgileri bırakılır
   _dolguOnbellek.clear();
+  _dolguAnahtar.clear();
 }
 if (window.DOLGU || window.DOLGU_SIKI) _dolguKur();
 function _dolguBetik(yol, ok, hata) {
@@ -1917,12 +1919,33 @@ function dolguGuncelle(t) {
   }
   var fs = [], imza = "";
   var fi = dolgular.fi, ti = dolgular.ti;
+  var gorulen = new Set(), tabiTon = {};
   for (var i = 0; i < dolgular.length; i++) {
     if (!aktifAralik(fi[i], ti[i], t)) continue;
     var ft = _dolguOnbellek.get(i);
     if (!ft) { ft = _dolguFt(dolgular.kayit(i)); _dolguOnbellek.set(i, ft); }
     if (!ft.geometry || !ft.geometry.coordinates.length) continue;
-    imza += i + ";";
+    // Verideki birebir tekrar (aynı devlet + aynı halkalar) BİR kez çizilir:
+    // yarı saydam iki özdeş dolgu o yeri devletin renginden koyu gösterirdi.
+    var anahtar = _dolguAnahtar.get(i);
+    if (anahtar === undefined) {
+      var kyt = dolgular.kayit(i);
+      anahtar = kyt.k + "|" + kyt.p.join(",");
+      _dolguAnahtar.set(i, anahtar);
+    }
+    if (gorulen.has(anahtar)) continue;
+    gorulen.add(anahtar);
+    // Dolgu gövdenin rengini izler: yabancı süzerene tâbi devlette gövde açık
+    // tona döner (`tabiGovdeRengi`, devletGuncelle ile aynı), dolgu da döner.
+    var kim = ft.properties.kim, asil = ft.properties.renk;
+    if (!(kim in tabiTon)) tabiTon[kim] = kim === "OSMANLI" ? asil : tabiGovdeRengi(kim, t, asil);
+    imza += i;
+    if (tabiTon[kim] !== asil) {
+      imza += "=" + tabiTon[kim];
+      ft = { type: "Feature", geometry: ft.geometry,
+             properties: Object.assign({}, ft.properties, { renk: tabiTon[kim] }) };
+    }
+    imza += ";";
     fs.push(ft);
   }
   if (imza === dolguImza) return;
@@ -20929,7 +20952,26 @@ function siyasiKipUygula(yumusakMi) {
     try { harita.setPaintProperty(id, "fill-opacity", t[id]); n++; }
     catch (e) { /* katman henüz yok — styledata gelince yeniden denenir */ }
   }
+  _siyasiYumusak = !!yumusakMi;
+  dolguGorunumUygula();
   return n;
+}
+
+// Ⓑ DOLGU GÖRÜNÜMÜ (Emre, 30 Kasım 2026: "dolgu alanları devletin renginden koyu
+// görünmemeli; aynı renk olmalı. Ayarlarda 'dolgu alanlarını koyu göster' seçeneği
+// olsun."). Varsayılan: dolgu, GÖVDENİN saydamlığını taşır (kip ne ise) ve kesikli
+// iç kenar çizilmez. Seçenek açıksa eski ayırt edici görünüm: 0,72 + kesikli kenar.
+var _siyasiYumusak = true, _dolguKoyu = false;
+function dolguGorunumUygula() {
+  var y = SIYASI_KIP.yumusak;
+  var alan = _dolguKoyu ? 0.72
+    : _siyasiYumusak ? ["match", ["get", "kim"], "OSMANLI", y["osmanli-dolgu"], y["devlet-dolgu"]]
+    : SIYASI_KIP.sert["devlet-dolgu"];
+  try {
+    harita.setPaintProperty("dolgu-b-alan", "fill-opacity", alan);
+    harita.setPaintProperty("dolgu-b-kenar", "line-opacity", _dolguKoyu ? 0.55 : 0);
+    return true;
+  } catch (e) { return false; /* katman henüz yok — styledata gelince yeniden denenir */ }
 }
 
 // ═══════════════════════════════════════════════════════════════════════
@@ -21246,6 +21288,12 @@ function katmanSeciciKur() {
         var kac = siyasiKipUygula(acik);
         var sy = document.getElementById("kat-sayi-yumusak");
         if (sy) sy.textContent = kac ? kac : "⏳";
+        return;
+      }
+      if (a === "dolgukoyu") {
+        // Dolgunun ÜSLUBU — görünürlük değil; kova aranmaz.
+        _dolguKoyu = acik;
+        dolguGorunumUygula();
         return;
       }
       if (a === "kure") {
