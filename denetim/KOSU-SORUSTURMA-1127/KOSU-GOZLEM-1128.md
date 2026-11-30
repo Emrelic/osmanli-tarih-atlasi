@@ -884,7 +884,8 @@ Emre (14:53): "Max RAM miktarını 16 GB olarak ayarlasak, işlemci önceliğini
     Süre 13 dk 34 sn. Kaynağı ölçmek için `denetle --ayrinti` 03:57:36'da başlatıldı
     (`olcum\inis-07-denetle-ayrinti.log`). Önceki inişlerde 8a tavanı "sorulmaz + sonradan rapor" ile açılmıştı
     (Koşu 35 +4, Koşu 38 +7; `denetle.py:5221` notu); bu kez +30 ve kural rejimi değişti.
-  - **30.11 04:10–04:25 — 8a KAYNAĞI + İNİŞ ADAYI İTİLDİ [ÖLÇÜLDÜ]:**
+  - **30.11 04:10–04:14 — 8a KAYNAĞI + İNİŞ ADAYI İTİLDİ [ÖLÇÜLDÜ]** (commit mesajındaki "04:25" yanlış, saat
+    ölçülmeden yazıldı; doğrusu 04:14)**:**
     - `denetle --ayrinti` (03:57–04:10, çıkış 1; `olcum\inis-07-denetle-ayrinti.log`): **8a'da 45 YENİ birim, 22
       hat** (net +30 ⇒ 15 birim düştü): d1923-at-cs 6 (Brno, Freistadt, Gmünd; 1920-07-16 ve 1923-10-28) ·
       d1923-hu-cs-1 4 (Komárom, Léva) · d1923-bg-shs-1 3 (İştip, Vidin) · d1923-hu-cs-2/-3, d1919-hu-cs-fiili-1/-2/-3,
