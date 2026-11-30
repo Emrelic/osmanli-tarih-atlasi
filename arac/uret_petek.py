@@ -1275,11 +1275,15 @@ MO_YURUYUS_GUN = float(os.environ.get("MOTOR_MO_YURUYUS_GUN", "10"))
 MO_SAAT = MO_YURUYUS_GUN * 8.0
 MERKEZ_KURALI = os.environ.get("MOTOR_TARIH_BASI_MERKEZ", "mo")
 MERKEZ_K0 = os.environ.get("MOTOR_MERKEZ_K0", "1") != "0"
+# MERKEZ-ISTISNA-1130 (Emre 30.11.2026 seçenek b; ayrıntı `_merkez_disi`): merkezi olmayan devletin en
+# yüksek kademeli noktaları merkez sayılır. "0" eski kural (yalnız karşılaştırma için).
+MERKEZ_ISTISNA = os.environ.get("MOTOR_MERKEZ_ISTISNA", "1") != "0"
 MO_PUAN = os.environ.get("MOTOR_MO_PUAN_KAPISI", "0") == "1"      # 1: yoğunluk kapısı MÖ'de de açık
 if MERKEZ_KURALI not in ("0", "1", "mo"):
     raise SystemExit(f"MOTOR_TARIH_BASI_MERKEZ '0'|'1'|'mo' olmalı — gelen: {MERKEZ_KURALI!r}")
 print(f"  🏺 MÖ katmanı: sınır {MO_SINIR} · tavan {MO_YURUYUS_GUN:g} gün ({MO_SAAT:g} saat) · "
-      f"merkez kuralı '{MERKEZ_KURALI}' · k0 merkez {'SAYILIR' if MERKEZ_K0 else 'sayılmaz'}")
+      f"merkez kuralı '{MERKEZ_KURALI}' · k0 merkez {'SAYILIR' if MERKEZ_K0 else 'sayılmaz'} · "
+      f"merkezsiz devlet istisnası {'AÇIK' if MERKEZ_ISTISNA else 'KAPALI'}")
 # MOTOR-YAMA-5GUN-B-1118: "MÖ tavanı bant listesinde OLMALI" şartı KOŞUNUN BAŞINDA sınanır (eskiden
 # yalnız ilk MÖ günü işlenirken, saatler sonra patlardı). MO_SAAT = YURUYUS_SAAT (tek harita: 5 gün) ise
 # ayrı bant gerekmez; farklıysa MOTOR_UFUK_BANT'ta bulunmak ZORUNDA.
@@ -5722,13 +5726,72 @@ def _mo_sahne_disi(g):
     return out
 
 
-def _merkez_disi(g):
+def _merkez_degil(y):
+    k = y.get("k") or 0
+    return k >= 4 or (k == 0 and not MERKEZ_K0)
+
+
+def _kademe(y):
+    """Merkezlik sırası: küçük sayı = yüksek kademe (k1 eyalet … k4 alt kademe); k0 (kademe yazılmamış)
+    en alttadır."""
+    k = y.get("k") or 0
+    return k if k > 0 else 99
+
+
+_MERKEZ_DISI_TUM = None
+_MERKEZ_ISTISNA_SAYAC = {"gun": 0, "devlet_gun": 0, "nokta_gun": 0}
+
+
+def _merkez_disi(g, sahne_disi=frozenset()):
     """🏺 Tarih başı merkez kuralı: k≥4 (ve MERKEZ_K0 kapalıysa k:0) noktalar kendi
-    bölgesini almaz. Kapsam MERKEZ_KURALI: '0' hiç · 'mo' yalnız MÖ günleri · '1' her gün."""
+    bölgesini almaz. Kapsam MERKEZ_KURALI: '0' hiç · 'mo' yalnız MÖ günleri · '1' her gün.
+
+    MERKEZ-ISTISNA-1130 (Emre 30.11.2026, seçenek b): bir devletin o gün SAHNEDEKİ noktalarının
+    hiçbiri merkez değilse en yüksek kademeli noktası merkez sayılır. EŞİTLİKTE o kademedeki BÜTÜN
+    noktalar merkez sayılır — tek nokta seçmek sıraya/indekse bağlı keyfî bir karar olurdu ve devletin
+    öteki noktalarının peteği en yakın sahne merkezine (çoğu zaman BAŞKA bir devlete) devredilirdi.
+    KUSUR (ölçüldü, 28.11 koşusu, D8-KOK-NEDEN-1130 EK): bütün noktaları k4 olan 15 devlet (Ceneviz
+    4 nokta, Hacıemir 5, Taceddin 3, Hürmüz 3, Karadağ 1700-1912, Ürdün Emirliği 1921-1948 …)
+    gövdesiz kaldı; dolgu da yalnız var olan gövdeyi büyüttüğü için onlar haritadan silindi.
+    Sahiplik burada `_gun_sahipleri`nden OKUNMAZ (o `devir_kumesi`ni çağırır ⇒ özyineleme): aynı
+    kural — d/v ⇒ OSMANLI, yoksa ilk açık `s:` — `sahne_disi` (devir kümesinin merkez kuralı
+    dışındaki kısmı) hariç tutularak doğrudan uygulanır. `MOTOR_MERKEZ_ISTISNA=0` eski kural."""
+    global _MERKEZ_DISI_TUM
     if MERKEZ_KURALI == "0" or (MERKEZ_KURALI == "mo" and not _mo_gunu(g)):
         return set()
-    return {i for i, y in enumerate(YERLER)
-            if (y.get("k") or 0) >= 4 or ((y.get("k") or 0) == 0 and not MERKEZ_K0)}
+    if _MERKEZ_DISI_TUM is None:
+        _MERKEZ_DISI_TUM = frozenset(i for i, y in enumerate(YERLER) if _merkez_degil(y))
+    if not MERKEZ_ISTISNA:
+        return set(_MERKEZ_DISI_TUM)
+    n = gn(g)
+    merkezli, grup = set(), {}
+    for i, y in enumerate(YERLER):
+        if i in sahne_disi:
+            continue
+        if (any(gn(dn["f"]) <= n < gn(dn["t"]) for dn in y["d"])
+                or any(gn(dn["f"]) <= n < gn(dn["t"]) for dn in y["v"])):
+            sahip = "OSMANLI"
+        else:
+            sahip = next((sp["d"] for sp in y["s"] if gn(sp["f"]) <= n < gn(sp["t"])), None)
+            if sahip is None:
+                continue
+        if sahip in merkezli:
+            continue
+        if i not in _MERKEZ_DISI_TUM:
+            merkezli.add(sahip)
+            grup.pop(sahip, None)
+        else:
+            grup.setdefault(sahip, []).append(i)
+    out = set(_MERKEZ_DISI_TUM)
+    if grup:
+        _MERKEZ_ISTISNA_SAYAC["gun"] += 1
+    for sahip, js in grup.items():
+        en = min(_kademe(YERLER[j]) for j in js)
+        sec = [j for j in js if _kademe(YERLER[j]) == en]
+        out.difference_update(sec)
+        _MERKEZ_ISTISNA_SAYAC["devlet_gun"] += 1
+        _MERKEZ_ISTISNA_SAYAC["nokta_gun"] += len(sec)
+    return out
 
 
 # 📌 post-it #51 (İbrail eksklavı): `kur:` ilk yazılı tanık olan ama 1445 öncesi SAHİPSİZ
@@ -5762,7 +5825,7 @@ def devir_kumesi(g):
     #    ikisi de boş küme ⇒ CE devir kümesi BİREBİR aynı).
     if _mo_gunu(g):
         v = v | frozenset(_mo_sahne_disi(g))
-    _md = _merkez_disi(g)
+    _md = _merkez_disi(g, v)
     if _md:
         v = v | frozenset(_md)
     _DEVIR_EZBER[g] = v
@@ -9490,6 +9553,10 @@ def _osm_govde_hesap(dogrudan, tabi, aktif, _pe, _sira_d, _sira_t, engel=None):
     return g, gt
 
 
+# MERKEZ-ISTISNA-1130 bilanço — SIFIR OLSA BİLE basılır (devir ezberi ıskası başına sayılır; rapor sayısı)
+print(f"  🏺 MERKEZ İSTİSNASI ({'AÇIK' if MERKEZ_ISTISNA else 'KAPALI'}): merkezsiz devletin en yüksek "
+      f"kademesi merkez sayıldı · hesap {_MERKEZ_ISTISNA_SAYAC['gun']} gün · "
+      f"{_MERKEZ_ISTISNA_SAYAC['devlet_gun']} devlet-gün · {_MERKEZ_ISTISNA_SAYAC['nokta_gun']} nokta-gün")
 if SINIR_KISIT:                        # 🆕 MOTOR-SINIR-KISIT-1015 — bilanço (rapor sayısı)
     print(f"  🧭 SINIR-KISIT: {_SK_SAYAC['hat_gun']} (gövde-dönem × hat) uygulandı · "
           f"kesilen ≈{_SK_SAYAC['kesilen_km2']:,.0f} km² · eklenen ≈{_SK_SAYAC['eklenen_km2']:,.0f} km² · "
