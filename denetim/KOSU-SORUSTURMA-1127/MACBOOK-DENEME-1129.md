@@ -79,7 +79,31 @@ sha256'sını bu dosyaya yazar. MacBook `shasum -a 256 ~/atlas-deneme/dolgu_mac_
 - Farklıysa: fark sayıların son hanelerinde mi, geometride mi ölçülür (iki dosya da saklanır).
   Bu durumda MacBook yalnız kendi başına tam koşu yapabilir; HAVVA ile karışık çalışamaz.
 
-HAVVA sha256 (`--kesit 400`): _HAVVA oturumu Ⓑ bitince dolduracak._
+**HAVVA karşılaştırma çıktısı [ÖLÇÜLDÜ, HAVVA 30.11.2026 23:16–23:32]:**
+
+| Kalem | Değer |
+|---|---|
+| sha256 (`dolgu_havva_400.js`) | `61d80df785f38fa88e81f4133361db2ba086d1c0643576866c008a3270b92545` |
+| Boyut | 5.922.825 bayt (günlükte 5.784 KB, 5.857 kayıt) |
+| Kod | dal `motor-b-dolgu-yerel-1127` @ `11dae772d`; `arac/dolgu.py` sha256 `7834de23a760baada4389bc905ba9f79c5792f3fe24c944cf3ffcf60f6bc3ca1`, `arac/motor_onbellek.py` `b9f36f427dc285cee3accadb3eabe5c5e662d9a4a7dea03b1c59d5e567b8df2c` (çalışma kopyası temiz) |
+| Komut | `py -B arac/dolgu.py --anlik <kopya>\_dolgu_anlik --cikti dolgu_havva_400.js --kesit 400 --isci 4 --blok 20` |
+| Ortam | yalnız `MOTOR_ONBELLEK_DIZIN=<yeni boş dizin>` ve `PYTHONUTF8=1`; başka `MOTOR_*` / `DOLGU_*` bayrağı YOK |
+| Sürümler | Python 3.13.5 · numpy 2.5.3 · shapely 2.1.2 · GEOS 3.13.1 |
+| Süre | toplam 973 sn (16 dk 13 sn): ısıtma 0,27 sa, son geçiş 9 sn. Öncelik BelowNormal |
+| İş | 400 kesit (-11999-01-01 … 0581-03-04), 1.361 devlet hesabı, 3.455 işçi-saniyesi ⇒ **2,54 sn/hesap** (soğuk önbellek) |
+| Bellek | işçi başına özel tepe 1,9–2,2 GB (günlükte çalışma kümesi 1,3–1,7 GB); son geçiş süreci 1,5 GB; beş sürecin toplam özel tepesi 8,5 GB (5 sn'lik örnekleme, yalnız 23:29 sonrası; ilk 13 dk örneklenmedi) |
+| Sayaçlar | bosluk 3.055 · koridor 42 · paylasim 2.760 · "DUVAR: aşan 0 parça" · "SESSİZ YUTMA: 0" · işçi çıkış kodları [0, 0, 0, 0] |
+| Girdi | anlık görüntünün kopyası `C:\atlas-mac-tasima\_dolgu_anlik` (5 dosyanın sha256'ı asıllarıyla aynı; `DEVIR-MOTOR-DUZELTMELERI-1130.md` 6. bölüm) |
+
+Notlar:
+- Mac kıyası için AYNI ortam şart: komutun önüne başka bayrak konmaz, önbellek dizini boş başlar,
+  kod aynı commit'ten (ya da `dolgu.py` özeti aynı) olur. Düzeltme dalındaki (`claude/motor-4-kusur-1130`)
+  `dolgu.py` ile koşulursa çıktı BİLEREK farklıdır; eşitlik sınavı eski `dolgu.py` ile yapılır.
+- Buradaki 2,54 sn/hesap, bölüm 4'teki 0,91 sn/hesap ile kıyaslanamaz: o değer ısınmış önbellekli
+  üretim koşusundan, bu değer boş önbellekten ve düşük öncelikten.
+- Çıktı dosyasında tarih damgası ya da makine yolu aranıp bulunmadı (başlık yorum satırları sabit).
+- HAVVA ikinci koşu (aynı komut, yeni boş önbellek; makine kendi içinde aynı özeti veriyor mu):
+  _ölçülüyor, 30.11 23:36'da başladı._
 
 ### Deneme 3: tam motor — ŞİMDİ DEĞİL
 
