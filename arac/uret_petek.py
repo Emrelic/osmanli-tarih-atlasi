@@ -5330,6 +5330,35 @@ else:
 # verinin bilerek boş bıraktığı alana dokunmaz.
 _VARLIK_ONBELLEK = {}
 _VARLIK_DEVIR = {}
+# ═══ BELLEK-TEKIL-1130 — DÖNEM HÜCRELERİ İÇERİKLE TEKİLLEŞTİRİLİR ═════════════════════════════════
+# KUSUR (ölçüldü, 28.11 koşusu, KOSU-GOZLEM-1128): `_VARLIK_ONBELLEK` 965 dönem · 4.420.013 geometri ·
+# 222,7 M köşe; dönem başına ~4.730 YENİ geometri (~15,8 MB), özel bellek tepe 30,1 GB. `petek_epok`
+# her dönemde ölü peteklerin payını BAŞTAN dağıtır: iki dönem arasında değişmeyen bölgedeki alıcı
+# petek aynı girdiyle aynı hesaptan geçer ve bit bit AYNI geometriyi YENİ bir nesne olarak üretir.
+# `_onb_oz` da özetlediği her nesneyi canlı tutar ⇒ kopya hiç ölmez.
+# ÇARE: dönem listesine girmeden önce tabandan farklı her hücre WKB özetine bakılır; aynı içerik daha
+# önce görüldüyse ESKİ nesne kullanılır (aynı WKB = aynı koordinat, aynı halka yapısı ⇒ sonraki her
+# işlem bit bit aynı; çıktı DEĞİŞMEZ). Kopya nesne kimse özetlemeden bırakılır ve ölür.
+# Sayaç koşu sonunda basılır: yeni / tekilleşen hücre ve WKB baytı (tekilleşme oranı ölçülür).
+_HUCRE_TEKIL = {}
+_TEKIL_SAYAC = {"yeni": 0, "tekil": 0, "yeni_bayt": 0, "tekil_bayt": 0}
+
+
+def _hucre_tekille(hucre, taban):
+    for j, h in enumerate(hucre):
+        if h is None or h is taban[j]:
+            continue
+        w = b"BOS" if h.is_empty else shapely.to_wkb(h, output_dimension=2)
+        k = _hlo.sha1(w).digest()
+        v = _HUCRE_TEKIL.get(k)
+        if v is None:
+            _HUCRE_TEKIL[k] = h
+            _TEKIL_SAYAC["yeni"] += 1
+            _TEKIL_SAYAC["yeni_bayt"] += len(w)
+        else:
+            hucre[j] = v
+            _TEKIL_SAYAC["tekil"] += 1
+            _TEKIL_SAYAC["tekil_bayt"] += len(w)
 # ② paylaştırma sayacı — İŞ 2'nin KABUL ÖLÇÜTÜ. Anahtar `devir` frozenset'i,
 # yani önbellekle AYNI anahtar: bir epok iki kez hesaplanmaz, sayaç da
 # şişmez. (Sayacı çağrı başına tutmak, önbellek isabetlerini iki kez sayardı.)
@@ -6485,8 +6514,10 @@ def petek_epok(g, bant=None):
             _pay["enklav_kirp_hata"] = str(_e)[:120]
             print(f"  🔴 ENKLAV KIRPMA DÜŞTÜ ({g}) — bu gün kırpmasız: {str(_e)[:120]}")
 
+    _hucre_tekille(hucre, _taban)
     _VARLIK_ONBELLEK[_anah] = hucre
-    _VARLIK_DEVIR[_anah] = kayit
+    # BELLEK-TEKIL-1130: `_VARLIK_DEVIR` hiçbir yerde OKUNMUYOR (yalnız yazılıyor ve bant temizliğinde
+    # siliniyordu; ölçüldü: grep) ⇒ dönem başına ~1.000 satırlık kayıt artık saklanmıyor.
     _VARLIK_PAY[_anah] = _pay
     sayac("varlık devri (petek_epok)", time.time() - _t_pe)
     return hucre
@@ -9553,6 +9584,10 @@ def _osm_govde_hesap(dogrudan, tabi, aktif, _pe, _sira_d, _sira_t, engel=None):
     return g, gt
 
 
+# BELLEK-TEKIL-1130 bilanço — tekilleşme oranı bir sonraki bellek kararının ölçüsüdür
+print(f"  🧠 DÖNEM HÜCRESİ TEKİLLEŞTİRME: yeni {_TEKIL_SAYAC['yeni']:,} hücre "
+      f"({_TEKIL_SAYAC['yeni_bayt'] / 2**30:.2f} GB WKB) · kopyası atılan {_TEKIL_SAYAC['tekil']:,} hücre "
+      f"({_TEKIL_SAYAC['tekil_bayt'] / 2**30:.2f} GB WKB) · dönem {len(_VARLIK_ONBELLEK)}")
 # MERKEZ-ISTISNA-1130 bilanço — SIFIR OLSA BİLE basılır (devir ezberi ıskası başına sayılır; rapor sayısı)
 print(f"  🏺 MERKEZ İSTİSNASI ({'AÇIK' if MERKEZ_ISTISNA else 'KAPALI'}): merkezsiz devletin en yüksek "
       f"kademesi merkez sayıldı · hesap {_MERKEZ_ISTISNA_SAYAC['gun']} gün · "
@@ -10024,6 +10059,27 @@ else:
           f"kabile · veri-yok · insansiz KATILMAZ (Emre, 18 Ağustos 2026) · "
           f"ÖRTME açık, {ORTME_DILIM_SAYISI} dilim (Emre, 21 Ağustos 2026)")
 
+# ═══ BELLEK-TEKIL-1130 — DÖNEM ÖNBELLEĞİ İŞİ BİTİNCE BOŞALTILIR ═══════════════════════════════════
+# KUSUR (ölçüldü, 28.11 koşusu, KOSU-GOZLEM-1128 istatistik): özel bellek tepesi 30,1 GB gövde aşamasında
+# DEĞİL, sonrasında — uzak coğrafya seyreltme (21:16) ve Ⓑ anlık görüntü (28,7–29,8 GB). O an dönem
+# önbelleği (~15,5 GB) hâlâ bellekteydi, oysa bu satırdan sonra `petek_epok` yalnız ÇOKLU ufuk bandı
+# açıksa çağrılır (bant aşaması); seyreltme, Ⓑ ve çıktı yazımı okumaz (ölçüldü: grep `petek_epok(`).
+# ÇARE: tek bantta (bu koşu: MOTOR_UFUK_BANT=40) seyreltmeden ÖNCE, çok bantta bant aşamasından SONRA
+# boşaltılır. Önbellek saf ezberdir (anahtar = devir kümesi): sonradan çağrı olursa aynı sonucu yeniden
+# hesaplar ⇒ çıktı DEĞİŞMEZ. `_ONB_OZ` da boşaltılır: özetlediği her dönem hücresini canlı tutuyordu.
+def _varlik_bosalt(nerede):
+    import gc as _gc
+    _n, _t = len(_VARLIK_ONBELLEK), len(_HUCRE_TEKIL)
+    _VARLIK_ONBELLEK.clear()
+    _HUCRE_TEKIL.clear()
+    _ONB_OZ.clear()
+    _gc.collect()
+    print(f"  🧠 dönem önbelleği boşaltıldı ({nerede}): {_n} dönem · {_t:,} tekil hücre · _ONB_OZ")
+
+
+if not (_BANT_HAM and len(_BANT_HAM) > 1):
+    _varlik_bosalt("seyreltmeden önce")
+
 asama("Uzak coğrafya seyreltme (yabancı havuz)")
 _don = don_kose_kur(
     (DEV_HALKA, DEV_PARCA, [(d["id"], p["f"], p["t"], p["g"])
@@ -10474,6 +10530,8 @@ def _dg_engel(a):
     return MultiPoint(pts) if pts else None
 
 
+if _VARLIK_ONBELLEK:                    # BELLEK-TEKIL-1130: çok bantlı koşuda bant aşamasından sonra
+    _varlik_bosalt("Ⓑ'den önce")
 if os.environ.get("MOTOR_B_DOLGU") == "1":
     asama("Ⓑ dolgu katmanı (B görünümü)")
     try:

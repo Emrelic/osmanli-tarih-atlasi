@@ -813,9 +813,11 @@ def _delik_birlesim(g):
         du = unary_union(dl) if dl else None
         if du is not None:
             shapely.prepare(du)
-        if len(_DELIK_ONB) > 20000:
-            _DELIK_ONB.clear()
         _DELIK_ONB[oz_g] = du
+        while len(_DELIK_ONB) > _DELIK_TAVAN:
+            _DELIK_ONB.popitem(last=False)
+    else:
+        _DELIK_ONB.move_to_end(oz_g)
     return du
 
 
@@ -912,7 +914,10 @@ ILERLEME = {"devlet_hesap": 0, "devlet_bellek": 0, "devlet_disk": 0,
 # bir gövdenin ham talebi yalnız o gövdenin fonksiyonudur ⇒ (gövde_i, gövde_j) çiftinin yakınlık ve
 # kesişim cevabı ikisi de değişmedikçe aynıdır. Kesitten kesite çiftlerin çoğu değişmez; gerçek
 # geometri sorgusu yalnız YENİ çift için yapılır.
-_DELIK_ONB = {}                 # gövde özeti → deliklerin (hazırlanmış) birleşimi | None
+_DELIK_ONB = _OD()              # gövde özeti → deliklerin (hazırlanmış) birleşimi | None (LRU, `_DELIK_TAVAN`)
+# BELLEK-TEKIL-1130: eskiden 20.000 hazırlanmış geometriye kadar büyüyüp topluca boşalıyordu (kusur
+# tablosu satır 31'in aday kaynaklarından); bir kesitte ~350 gövde canlı ⇒ LRU 2.400 yeter. Yalnız hız.
+_DELIK_TAVAN = int(os.environ.get("DOLGU_DELIK_ONB", "2400"))
 _ENGEL_NOKTA = [None, None, None]
 _ENGEL_KURESEL = [None, None]
 _YEREL_BAGLAM = [None]
@@ -923,7 +928,9 @@ _BOLGE_ONB = _OD()              # gövde özeti → bölge (ham ∪ delikler), h
 _BOLGE_TAVAN = int(os.environ.get("DOLGU_BOLGE_ONB", "1200"))
 _CIFT_G = {}                    # (özet_i, özet_j) → gövde_j bölge_i'ye TEMAS içinde mi
 _CIFT_T = {}                    # (özet_a, özet_b) sıralı → ham_a ∩ ham_b ≠ ∅ mi
-_CIFT_TAVAN = 3000000
+# BELLEK-TEKIL-1130: çift ezberlerinin tavanı ortamdan ayarlanır (iki sözlük × 3 M girdi ≈ 0,5-1 GB/işçi
+# [HESAP: girdi başına ~100-160 B]; kusur tablosu satır 31'in aday kaynağı). Yalnız hız; sonucu etkilemez.
+_CIFT_TAVAN = int(os.environ.get("DOLGU_CIFT_ONB", "3000000"))
 
 
 def _yol_devlet(govdeler, ham, rapor, kara_oz, r_km, g_agac, g_liste):
