@@ -135,4 +135,98 @@ Doğrudan ilişki **yok**:
 
 - 8a'yı gerçekten düzeltmek için **evet** (A). Aynı koşuya duvar düzeltmesi ve D kararı da
   bindirilebilir; üçü de motor/dolgu kodunu değiştirir, ayrı ayrı koşmak üç tam inşa demektir.
-- 8k ve gövdesiz devletler tek başına koşu gerektirmez; önce karar ister.
+- 8k tek başına koşu gerektirmez; önce karar ister.
+- **DÜZELTME (30.11 13:44):** bu satırda "gövdesiz devletler de koşu gerektirmez" yazmıştım; yanlıştı.
+  Gövdesiz devletlerin her çaresi A gövdesini değiştirir, yani koşu ister (aşağıdaki ek).
+
+---
+
+# EK — Gövdesiz kalan 15 devletin nedeni (30.11.2026 13:40–13:44, HAVVA)
+
+Koordinatörün sorusu: LAB'ın ölçtüğü 12 devlet (yeni gövdede de dolguda da 0 kayıt) ile Karadağ
+(1700, 1900), Ürdün Emirliği (1923), Yemen (1300) neden boyanmıyor; düzeltme ne ister.
+
+**Sonuç:** 15'inin hepsi aynı nedenden: **merkez kuralı**. Bu anahtarları taşıyan bütün noktalar
+4. kademe (`k:4`); kural 4. kademeye bölge vermiyor; dolgu yalnız var olan gövdeyi büyüttüğü için
+dolguda da yoklar. Yürüyüş tavanı ve kapalı ekleyici bu 15'in nedeni değil.
+
+Ölçüm: salt okuma, IDLE öncelik, mesai içinde hafif iş. Girdi `C:\atlas-olcum-1128` (taban
+`be618bf23`), noktalar `girdi.yukle()` ile (motorun okuduğu 5.649 nokta); gövdeler
+`C:\atlas-kosu39` ve `C:\atlas-olcum-1128` ham `devletler_harita.js`. Motor çalıştırılmadı.
+Betikler: `govdesiz_girdi_olc.py`, `govdesiz_ikiz_anahtar_olc.py`, `govdesiz_devlet_olc.py`.
+
+## Neden zinciri
+
+1. **Bayrak [ÖLÇÜLDÜ]:** bu koşuda `MOTOR_TARIH_BASI_MERKEZ=1` (`motor.out:1649`: "merkez kuralı
+   '1' · k0 merkez SAYILIR"). Koşu 39 bayrak dosyasında bu bayrak yok; varsayılan `"mo"` yalnız
+   MÖ günlerinde çalışır.
+2. **Kod [OKUNDU]:** `uret_petek.py:5725-5731` `_merkez_disi`: `k ≥ 4` her nokta, her gün devir
+   kümesine girer (`5765-5767`); peteği en yakın merkeze devredilir ve o merkezin sahibiyle boyanır.
+3. **Veri [ÖLÇÜLDÜ]:** girdide k dağılımı k0 2.731 · k1 389 · k2 260 · k3 1.499 · **k4 770**.
+   `k` alanı **Osmanlı idarî kademesidir** (`VERI-YAPISI.md:142`: "1-2 eyalet/sancak merkezi, 3-4 alt
+   kademe"), zamansızdır; motor `kd:` okumaz. Başka bir devletin başkenti Osmanlı idaresinde alt
+   kademe ise (Cetinje, Amman, Çemişgezek, Beyşehir) bölge alamıyor.
+4. **Dolgu [OKUNDU]:** Ⓑ dolgunun girdisi "kesitteki A gövdeleri"dir (`dolgu.py:1263-1293`,
+   `kesit_dolgu(govdeler…)`; liste boşsa çıktı boş). Gövdesi olmayan devletin dolgusu olamaz.
+5. Yürüyüş tavanı ve ekleyici: noktanın kendi peteği bile verilmediği için bu 15'te etken değil.
+   Koddan okundu; karşı-olgu koşusuyla **sınanmadı**.
+
+## Devlet devlet
+
+| Boya anahtarı | Bu anahtarı taşıyan girdi noktaları | Yeni gövde | Koşu 39 |
+|---|---|---|---|
+| arnavutluk-iskenderbey | Mat (Mati) k4, 1443–1478 | kayıt yok | vardı |
+| cemisgezek-beyligi | Çemişgezek k4, 1281–1420 | kayıt yok | vardı |
+| ceneviz | Semadirek, Taşoz, Yalta, Aluşta (4 nokta, hepsi k4) | kayıt yok | 1281-01-01..1475-06-06 |
+| esrefogullari | Beyşehir, Seydişehir k4, 1281–1326 | kayıt yok | vardı |
+| fezzan | el-Katrûn k4, 1550–1577 | kayıt yok | vardı |
+| haciemir | Ordu, Ünye, Mesudiye, Gölköy, Reşadiye (5 nokta, hepsi k4), 1350–1427 | kayıt yok | vardı |
+| hurmuz-sultanligi | Hürmüz Adası, Kişm, Kiş (3 nokta, hepsi k4), 1281–1510 | kayıt yok | vardı |
+| idrisi-asir | Kunfüze k4 (1916), Ferasan k4 (1918–1930) | kayıt yok | 1916-07-18..08-13, 1918-10-30..1930-11-20 |
+| libya-fransiz-fizan | el-Katrûn k4, 1943–1951 | kayıt yok | vardı |
+| mahra-sultanligi | Sokotra k4, 1511–1967 | kayıt yok | 1511-01-01..1967-11-30 |
+| samtshe-atabegligi | Ardahan k4, 1467–1551 | kayıt yok | vardı |
+| taceddin | Niksar, Terme, Çarşamba k4, 1379–1427 | kayıt yok | vardı |
+| karadag | Cetinje, Podgorica, Bar k4; İşkodra k2 (1913), Peç k0 (1913–1918) | yalnız 1913-04-23..05-14 ve 1913-05-30..1918-11-26 | 1697-01-01..1918-11-26 |
+| urdun-emirligi | Amman, Kerak, Maan k4; Nablus k3 (1948–1967) | yalnız 1948-05-14..1967-06-05 | 1921-02-01..2000-12-31 |
+| yemen | Kevkebân k4 (1281–1872), Lahic k0 (1635–1729) | yalnız 1635-01-01..1729-01-01 | 1281-01-01..1872-04-01 |
+
+- **İkiz anahtar [ÖLÇÜLDÜ]:** üçünde devlet haritadan silinmiyor, aynı devlet başka anahtarla boyalı:
+  - Ceneviz: asıl gövde `cenova` anahtarında (17 nokta; Cenova k1, Kefe k2), iki gövdede de
+    1099-01-01..1797-06-14.
+  - Yemen: asıl gövde `yemen-zeydi` anahtarında (13 nokta; Sana k2), iki gövdede aynı aralıklar.
+  - İskender Bey Arnavutluğu: `arnavutluk` anahtarı iki gövdede de 1443-01-01..1478-06-16.
+- Kalan **12 devlet gerçekten siliniyor** (10'u hiç kaydı kalmayan, 2'si kısmen: Karadağ 216 yıl,
+  Ürdün Emirliği 1921–1948 ve 1967 sonrası).
+- Veri notu (kaynakla sorgulanmadı): Murzuk (k2) 1943–1951'de `libya-ingiliz-askeri-idaresi`,
+  Ahıska (k3) 1281–1578'de `gurcistan` yazılı; Fransız Fizanı ve Samtshe bu yüzden tek kasabaya
+  kalıyor.
+
+## Düzeltme seçenekleri
+
+Hepsi A gövdesini değiştirir ⇒ **yeni koşu şart**; koşusuz çare yok (dolgu da gövdeye bağlı).
+
+- **(a) Kural ayarı:** `MOTOR_TARIH_BASI_MERKEZ=mo`. 15'i de döner, ama Emre'nin 19 Ekim kuralı
+  (post-it #126) MS çağında kapanır.
+- **(b) Motor kodu (önerim):** kurala tek istisna — bir devletin o gün sahnedeki noktalarının hiçbiri
+  merkez değilse en yüksek kademeli noktası merkez sayılır. `uret_petek.py` tuz ⇒ tam inşa;
+  SINIR-KISIT düzeltmesiyle aynı koşuya biner. **Emre'nin kararını bekliyor.**
+- **(c) Veri:** başkentlerin `k`'sini yükseltmek — önermiyorum; `k` Osmanlı idarî kademesi ve başka
+  tüketicileri var. Doğru veri yolu ayrı bir "devlet merkezi" alanı olur (şema + motor). İkiz
+  anahtarların birleştirilmesi (ceneviz → cenova 4 nokta, yemen → yemen-zeydi 2 nokta) ayrı veri
+  işi, kaynak kontrolüyle.
+
+## Çemişgezek 1300: dolgu üstüne dolgu (LAB gözlemi)
+
+LAB, Çemişgezek çevresinde 1300'de `ilhanli` ve `memluk` dolgularının üst üste bindiğini gördü.
+**Ben ölçmedim.** Bağlam: Çemişgezek'in kendi gövdesi yok. `dolgu.py:506` (`_paylas_surtunme`)
+"boşluk/bindirme yok" vaat ediyor; gözlem doğruysa bu ayrı bir dolgu hatasıdır (duvar aşımıyla
+aynı aile: sorun sayılıp geçiliyor).
+
+## Borç
+
+- Dolgu × dolgu üst üste tarama (`dolgu.js`te kesit başına kesişim) — **denenmedi**; ağır, mesai
+  dışı HAVVA ya da LAB.
+- Kuralın bu 15 dışındaki etkisi (kaç devlet kısmen küçüldü) — **ölçülmedi**.
+- `MOTOR_TARIH_BASI_MERKEZ`in önbellek tuzuna girip girmediği — **okunmadı**.
+- 4. kademe peteklerin hangi merkeze devredildiği (o toprak şimdi kimin renginde) — **ölçülmedi**.
