@@ -896,8 +896,22 @@
            Ekvator'da 2 kat geniş görünür. Ölçüldü — 1500 km ayarı 41°K'de
            zoom 6,01 · 15°K'de 6,37 · 50°K'de 5,78 veriyor. Düzeltme olmasa
            ayar KULLANICIYA YALAN SÖYLERDİ. -->
+      <!-- KAMERA-YUKSEKLIK-1201 (Emre, 1 Aralık 2026): madde başına otomatik yükseklik (js/kamera_km.js) ya da
+           kullanıcının kendi tercihi. "Benim tercihim"de aşağıdaki km sürgüsü HER maddeye uygulanır. -->
       <div class="ayar-satir">
-        <label for="ayar-genislik-km">Görüş genişliği <span class="ayar-ipucu">(ekranda sağdan sola kaç km — orta enlemde)</span></label>
+        <label for="ayar-kamera-kip">Kamera yüksekliği</label>
+        <select id="ayar-kamera-kip">
+          <option value="oto" selected>Otomatik varsayılan</option>
+          <option value="benim">Benim tercihim</option>
+        </select>
+      </div>
+      <div class="ayar-satir">
+        <label for="ayar-kamera-kaydir">Yakın ↔ Uzak</label>
+        <input type="range" id="ayar-kamera-kaydir" min="-3" max="3" step="1" value="0">
+        <span id="ayar-kamera-kaydir-deger" class="ayar-deger"></span>
+      </div>
+      <div class="ayar-satir">
+        <label for="ayar-genislik-km">Görüş genişliği<span class="ayar-ipucu">(ekranda sağdan sola kaç km — orta enlemde)</span></label>
         <input type="range" id="ayar-genislik-km" min="100" max="8000" step="50" value="750">
         <span id="ayar-genislik-km-deger" class="ayar-deger"></span>
       </div>
@@ -2483,6 +2497,7 @@
 <script src="js/kaynak_damga.js?v=r261291561"></script>
 <!-- ODAK-ZOOM-1016 — saf hesap (DOM'suz), app.js'ten ÖNCE: `window.ODAK_ZOOM`. -->
 <script src="js/odak_zoom.js?v=r126728536"></script>
+<script src="js/kamera_km.js?v=r126728536"></script>
 <script src="data/kronoloji_sinir_italya_1115b.js?v=r226649659"></script>
 <script src="data/kronoloji_sinir_maritim_1115b.js?v=r219253349"></script>
 <script src="data/kronoloji_sinir_sehir_kuzey_avrupa_1116.js?v=r126623943"></script>
