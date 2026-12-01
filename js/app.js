@@ -12032,6 +12032,8 @@ var YA_AZAMI = 30;
     kapat();
     giris.value = e.ad;
     giris.blur();
+    // GEZINME-TARIH-SEHIR-1201: tarih kutusu da yazılıysa şehrin O TARİHTEKİ hâline gidilir (js/gezinme.js)
+    if (e.tip === "yer" && window.GEZINME && window.GEZINME.sehirSecildi(e)) return;
     if (e.tip === "yer") {
       // Dizin sekmesinin şehir tıklamasıyla AYNI sıra (tarih HARİÇ: bu kutu
       // o günde kalır) — otoZoom kilidi + `dizindenUc`.
@@ -12045,7 +12047,8 @@ var YA_AZAMI = 30;
   function ciz() {
     var q = giris.value;
     if (!yerAraNorm(q)) { kapat(); return; }
-    var t = suanki, bul = yerAraBul(q, t);
+    // GEZINME-TARIH-SEHIR-1201: tarih kutusuna yazılmış (uygulanmamış) tarih varsa liste O GÜNE göre süzülür.
+    var t = window.GEZINME ? window.GEZINME.listeGunu(suanki) : suanki, bul = yerAraBul(q, t);
     liste.innerHTML = "";
     _YA.satirlar = [];
     var bas = document.createElement("div");
@@ -18154,6 +18157,8 @@ function enYakinOlayBul(gi) {
     var hedefGi = sonuc.gi, kirpildi = null;
     if (hedefGi < BASLANGIC) { kirpildi = "önce"; hedefGi = BASLANGIC; }
     else if (hedefGi > BITIS) { kirpildi = "sonra"; hedefGi = BITIS; }
+    // GEZINME-TARIH-SEHIR-1201: yazılı şehir varsa ya da seçili kronoloji o tarihte yoksa js/gezinme.js işi alır.
+    if (window.GEZINME && window.GEZINME.tarihGit(sonuc, hedefGi, giris)) return;
     // H-79:8 — odakta başka devlet varsa ONUN kronolojisinde ara.
     if (odakGezintiAktif()) {
       var og = ODAK_GEZINTI.enYakin(hedefGi);
@@ -18203,6 +18208,8 @@ function enYakinOlayBul(gi) {
       _durumYaz("✓ " + (sonuc.not ? sonuc.not + " · " : "") + olayTarihYazi(o) + " — " + o.b);
     }
   }
+  // GEZINME-TARIH-SEHIR-1201: js/gezinme.js eski yolu (metni kutuya yazıp calistir) bu kapıdan çağırır.
+  window.TARIHE_GIT_CALISTIR = function (metin) { giris.value = metin; calistir(); return durum.textContent; };
   // 14 Eylül 2026 — "📅 Git" butonu kaldırıldı; tek tetik Enter.
   giris.addEventListener("keydown", function (e) {
     // ARAYUZ-0077 H-0034: uzak tarihe sıçrama da ağır adımdır — göstergeyle koşar.
@@ -18220,6 +18227,8 @@ function enYakinOlayBul(gi) {
       tek.addEventListener("keydown", function (e) {
         if (e.key !== "Enter" || !/\d/.test(tek.value)) return;
         e.stopImmediatePropagation(); e.preventDefault();
+        // GEZINME-TARIH-SEHIR-1201: "1500 Tebriz" gibi tarih + şehir tek kutuda → js/gezinme.js
+        if (window.GEZINME && window.GEZINME.tekKutu(tek.value)) { tek.value = ""; tek.blur(); return; }
         giris.value = tek.value;
         agirAdim(e, calistir);
         tek.value = ""; tek.blur();
@@ -19611,6 +19620,8 @@ function kronoTemsilEdiliyor(k, derin) {
   // yoldan kurulur (satırTikla: panel, kart, vurgu, liste birlikte); ikinci bir
   // odak mekanizması yok. "osmanli" = ana kronoloji.
   window.ODAK_AYARLA = function (id) { satirTikla(id); };
+  // GEZINME-TARIH-SEHIR-1201 (js/gezinme.js): seçili kronolojiyi okur — odak devlet ("osmanli" = ana) + ek devletler.
+  window.ODAK_DURUM = function () { return { odak: odakSahibiId(), ek: EK_SECILI.slice() }; };
   function birlesikCiz() {
     birlesikListe = birlesikTopla();
     gezI = -1;                                  // liste yeniden kuruldu: eski indeks bayat
