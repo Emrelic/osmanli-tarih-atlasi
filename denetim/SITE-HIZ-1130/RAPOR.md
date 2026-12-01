@@ -123,6 +123,12 @@ Dolgu küçültme ve dilimleme (`origin/dolgu-yayin-1130`, LAB'ın dolgu işi) y
 3. `uret_altlik.py` koşturan herkes (HAVVA inişi dâhil) ardından `py arac/paketle.py yenile`
    koşturup `altlik_nehir.js`i de commit'lemeli (`yayin_listesi.py` onu kendiliğinden eklemez;
    unutulursa `paketle.py sina` yayını durdurur).
+   **`yayin_listesi.py` ölçümü (01.12):** dosya listenin yayın (Y) kümesinde **görünüyor**
+   (`app.js`teki tırnaklı sabit); `altlik.js` ile birlikte "yayında ama bu zincir üretmiyor
+   (commitlenmez)" bölümünde. Sebep: üretim (Ü) kümesi yalnız `uret_petek.py` / `uret_devirler.py`
+   çıktılarıdır, `uret_altlik.py` zincirde değil. **Değiştirmedim; öneri: değiştirilmesin.**
+   Eksik olan yalnız 2. maddedeki `PAKET_DESEN` (öneri; `push_kapisi.py`ye dokunulmadı).
+   (Aynı koşuda araç Mac'te çıkış 2 verdi: 4 türevin ham kaynağı bu worktree'de yok.)
 4. `py arac/paketle.py sina` · `node denetim/SITE-HIZ-1130/nehir_sina.js` ·
    `node denetim/SITE-HIZ-1130/esdeger_sina.js <rebase tabanı>` (veri de değiştiyse bu sonuncusu
    rebase **öncesi** paketlerle anlamlıdır).
@@ -130,10 +136,32 @@ Dolgu küçültme ve dilimleme (`origin/dolgu-yayin-1130`, LAB'ın dolgu işi) y
 6. Boyut: sitenin izlenen `data/` + `js/` değişen dosyaları 13,31 → 13,59 MB (+0,28 MB).
    Pages 1 GB meselesi ayrı; ayara dokunulmadı.
 
+## KASA kuru turu reddi ve düzeltme (01.12)
+
+KASA'nın bildirimi (koordinatör aracılığıyla): `05a68ad4c` için üç sınav ve `denetle` 0,
+`denetle_yayin` 1; tek ihlal çeviri tavanı (21 dilde arayüz eksik 1, tavan 0).
+
+- **Ölçüm:** `ceviri_cikar.js` tabana (`1c584c282`) göre tek yeni arayüz dizgesi sayıyordu:
+  `atlasTani()`nin "altlık yükleniyor…" dönüşü. Eklenen 1, silinen 0.
+- **Düzeltme:** metin yalnız geliştirici konsoluna ait (tek çağıran `?tani=1`, o da konsola yazar).
+  Artık `console.info` ile yazılıyor, işlev `""` döndürüyor. Çıkarıcının mevcut kuralı
+  `console.` içeren satırı saymaz. **Tavan ve denetim değişmedi, çeviri eklenmedi.**
+  Yükleme bitince "AÇIK · 2 katman" satırı yine konsola yazılır.
+- **Sonra:** eklenen/silinen dizge 0/0 · `ceviri.py denetim` çıkış 0 · `denetle_yayin` içindeki
+  ÇEVİRİ TAVANI ✓ (açık borç 0) · `paketle.py sina`, `nehir_sina`, `esdeger_sina 1c584c282` 0.
+  Başsız Chrome: konsoldan `atlasTani()` ve `?tani=1` iki tanı katmanını açtı, iki mesaj sırayla
+  yazıldı, `atlasTani(false)` kapattı. Dört senaryolu `sina.js` bu düzeltmeden sonra
+  **yeniden koşulmadı**.
+- **Mac'te `denetle_yayin` çıkış 1:** hüküm bayraklarından yalnız `iz_bayat` dolu:
+  `data/altlik.js` (girdiler `uret_petek.py`, `goller.js`, `veri-kaynak/ne_10m_*`) ve
+  `data/bekleyenler.js` (`BEKLEYENLER.md`). Bu dosyalar ve girdileri tabana göre **değişmedi**
+  (`git diff` boş). KASA'nın turunda neden görünmediği **ölçülmedi**; tabanda Mac'te ayrıca
+  tam tur **koşulmadı**. `_ceviri_ihlali` boş.
+
 ## Borçlar
 
-- BORÇ: `denetle.py` ve `denetle_yayin.py` bu dalda **koşulmadı** (kaynak veri değişmedi; Mac'te
-  numpy yok). Bekleyen: KASA push kapısı.
+- BORÇ: `denetle.py` Mac'te **koşulmadı** (KASA `05a68ad4c` için 0 bildirdi; doğrulamadım).
+  `denetle_yayin.py`nin Mac sonucu temiz **değil** (aşağıda). Bekleyen: KASA push kapısı.
 - BORÇ: gerçek telefon, Safari/Firefox, canlı Pages ve sıcak önbellek (ikinci ziyaret) **ölçülmedi**.
 - BORÇ: açılıştaki `reading 'points'` konsol hatası (önceden var) **araştırılmadı**.
 - BORÇ: inemeyen betikte yeniden deneme yok (503 / `ERR_FAILED`) — **yapılmadı**.

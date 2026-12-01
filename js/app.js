@@ -2901,8 +2901,9 @@ window.atlasTani = function (ac) {
   var a = (ac === undefined) ? true : !!ac;
   var n = 0;
   if (a && !altlikTamMi()) {
-    altlikTamYukle(function () { altlikTamKurVeUygula(); window.atlasTani(true); });
-    return "altlık yükleniyor — motor tanı hatları birazdan açılacak";
+    altlikTamYukle(function () { altlikTamKurVeUygula(); console.info("Atlas: " + window.atlasTani(true)); });
+    console.info("Atlas: altlık yükleniyor — motor tanı hatları birazdan açılacak"); // yalnız konsol: çevrilmez
+    return "";
   }
   ALTLIK_KATMAN.b.forEach(function (k) {
     if (!harita.getLayer(k.id)) return;
@@ -2973,7 +2974,7 @@ function altlikKurVeUygula() {
   // ateşlemiyor, ölçüldü). Öteki kapı konsol: `atlasTani()` / `atlasTani(false)`.
   var p = new URLSearchParams(location.search).get("tani");
   if (p === "1" || p === "acik") {
-    try { console.info("Atlas: " + window.atlasTani(true)); } catch (e) { }
+    try { var sonuc = window.atlasTani(true); if (sonuc) console.info("Atlas: " + sonuc); } catch (e) { }
   }
   veriSiniriDogrula();
 }
