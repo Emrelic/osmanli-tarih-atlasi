@@ -14,7 +14,7 @@
 // ---------------------------------------------------------------------------
 window.OLAYLAR_EK18 = [
 
-{ t:"1455-06-20",
+{ kimlik:"m-009760", t:"1455-06-20",
   b:"Prizren'in fethi — Kosova'da Osmanlı sancak merkezi",
   tur:"fetih",
   onem:3, dunya:2, kapsam:"ic",
