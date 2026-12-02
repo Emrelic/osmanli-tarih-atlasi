@@ -1595,6 +1595,7 @@ Ceviri.ekle("az","arayuz",{
 "arşive gönderilsin mi? Geliştirici kipinde artık görünmez.":["arxivə göndərilsin mi? Tərtibatçı rejimində artıq görünməz.", "1f892cc2"],
 "ay kesinliğindeki sınırlar ayın #'ine kodlanmıştır. Ayrıntı ve iç kırılmalar satırın ipucunda.":["ay dəqiqliyindəki sərhədlər ayın #-nə kodlanmışdır. Təfərrüat və daxili qırılmalar sətrin ipucunda.", "d02c7ed3"],
 "aydınlatma metnini ve gizlilik politikasını":["məlumatlandırma mətnini və məxfilik siyasətini", "824c6bc9"],
+"ayrıntısız":["təfsilatsız", "2e544575"],
 "açık":["açıq", "c5df7322"],
 "açık not":["açıq qeyd", "45cea133"],
 "açık not yok":["açıq qeyd yoxdur", "90e10f92"],

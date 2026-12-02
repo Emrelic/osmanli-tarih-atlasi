@@ -1595,6 +1595,7 @@ Ceviri.ekle("id","arayuz",{
 "arşive gönderilsin mi? Geliştirici kipinde artık görünmez.":["dikirim ke arsip? Tidak akan terlihat lagi dalam mode pengembang.", "1f892cc2"],
 "ay kesinliğindeki sınırlar ayın #'ine kodlanmıştır. Ayrıntı ve iç kırılmalar satırın ipucunda.":["batas berpresisi bulan dikodekan pada # bulan. Rincian dan patahan dalam di petunjuk baris.", "d02c7ed3"],
 "aydınlatma metnini ve gizlilik politikasını":["pemberitahuan privasi dan kebijakan privasi", "824c6bc9"],
+"ayrıntısız":["tanpa rincian", "2e544575"],
 "açık":["terbuka", "c5df7322"],
 "açık not":["catatan terbuka", "45cea133"],
 "açık not yok":["tidak ada catatan terbuka", "90e10f92"],

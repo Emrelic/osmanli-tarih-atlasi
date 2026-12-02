@@ -1595,6 +1595,7 @@ Ceviri.ekle("ur","arayuz",{
 "arşive gönderilsin mi? Geliştirici kipinde artık görünmez.":["کیا آرکائیو بھیجا جائے؟ ڈویلپر موڈ میں اب نظر نہیں آئے گا۔", "1f892cc2"],
 "ay kesinliğindeki sınırlar ayın #'ine kodlanmıştır. Ayrıntı ve iç kırılmalar satırın ipucunda.":["ماہ کی درستی والی سرحدیں مہینے کی #. تاریخ پر کوڈ کی گئی ہیں۔ تفصیل اور اندرونی ٹوٹنے والے مقامات سطر کے اشارے میں۔", "d02c7ed3"],
 "aydınlatma metnini ve gizlilik politikasını":["معلوماتی نوٹس اور رازداری کی پالیسی", "824c6bc9"],
+"ayrıntısız":["تفصیل کے بغیر", "2e544575"],
 "açık":["کھلا", "c5df7322"],
 "açık not":["کھلا نوٹ", "45cea133"],
 "açık not yok":["کوئی کھلا نوٹ نہیں", "90e10f92"],

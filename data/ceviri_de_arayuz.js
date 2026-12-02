@@ -1635,6 +1635,7 @@ Ceviri.ekle("de","arayuz",{
 "arşive gönderilsin mi? Geliştirici kipinde artık görünmez.":["ins Archiv schicken? Im Entwicklermodus nicht mehr sichtbar.", "1f892cc2"],
 "ay kesinliğindeki sınırlar ayın #'ine kodlanmıştır. Ayrıntı ve iç kırılmalar satırın ipucunda.":["Grenzen mit Monatsgenauigkeit sind auf den #. des Monats kodiert. Einzelheiten und innere Brüche im Tooltip der Zeile.", "d02c7ed3"],
 "aydınlatma metnini ve gizlilik politikasını":["den Datenschutzhinweis und die Datenschutzerklärung", "824c6bc9"],
+"ayrıntısız":["ohne Detail", "2e544575"],
 "açık":["offen", "c5df7322"],
 "açık not":["offene Notiz", "45cea133"],
 "açık not yok":["keine offene Notiz", "90e10f92"],

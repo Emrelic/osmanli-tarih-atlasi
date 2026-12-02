@@ -1598,6 +1598,7 @@ Ceviri.ekle("zh","arayuz",{
 "arşive gönderilsin mi? Geliştirici kipinde artık görünmez.":["是否归档？开发者模式下将不再显示。", "1f892cc2"],
 "ay kesinliğindeki sınırlar ayın #'ine kodlanmıştır. Ayrıntı ve iç kırılmalar satırın ipucunda.":["月份精度的边界编码为当月#日。详情与内部断裂见该行的提示。", "d02c7ed3"],
 "aydınlatma metnini ve gizlilik politikasını":["告知声明和隐私政策", "824c6bc9"],
+"ayrıntısız":["无细节", "2e544575"],
 "açık":["开", "c5df7322"],
 "açık not":["未结便笺", "45cea133"],
 "açık not yok":["无未结便笺", "90e10f92"],

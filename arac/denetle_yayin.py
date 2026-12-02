@@ -1447,6 +1447,8 @@ def main():
         # yuklendi ve gercek bir olaya baglandi. ⇒ Yetim DEGIL, TEMBEL.
         "data/merak.js": "index.html:125 — tembel yukleme, ekOkumaMerakYukle() ilk gerektiginde ceker",
         "data/ekokuma.js": "index.html:125 — tembel yukleme, ayni mekanizma",
+        "data/kaynakca.js": "js/kaynakca.js tembel yükler (app.js kaynakcaModulYukle, ilk tıklamada) — "
+                            "üretici arac/kaynakca_uret.js; index.html'e bilerek EKLENMEZ",
         "data/petek_govde.js": "uret_devirler.py:294-296 okur — motor ara "
                                "çıktısı, tarayıcıya bilerek gitmez",
     }
