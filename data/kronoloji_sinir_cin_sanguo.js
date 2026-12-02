@@ -3,7 +3,7 @@
 // Her madde bir yerleşimin s: kırılmasını (Değişmez 2) kapatır; gün ve alıntı kaynak gövdesinden (San Guo Zhi, Hou Han shu, Jin shu, Zizhi tongjian — zh.wikisource neşirleri); atlas dayanak DEĞİL.
 // Ay-güneş günleri ganzhi gün adından JDN ile Jülyen'e çevrildi (sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13).
 window.KRONOLOJI_SINIR_CIN_SANGUO = [
- {
+ { "kimlik":"m-001074",
   "t": "0025-08-05",
   "devlet": "dogu-han",
   "taraflar": [
@@ -29,7 +29,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "ic_not": "Changsha'nın Han'a girdiği tanıksız (en geç tanık): merkezî olay günü. Önceki Xin dönemi bu pakette yazılmadı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 己未 (建武元年 6. ay) → Jülyen 0025-08-05 (JDN hesabı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0025-08-03; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-001075",
   "t": "0025-11-05",
   "devlet": "dogu-han",
   "taraflar": [
@@ -56,7 +56,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "ic_not": "KIRILMA-TASIMA 3 Kasım 2026 (DUNYA-1102 2. geçiş kalemi): Luoyang ucu 0025-01-01'den taşındı; gengshi künye t ve dogu-han künye f ile birlikte.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 辛卯 (建武元年 9. ay) → Jülyen 0025-11-05 (arac/cin_gun.py); 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-001079",
   "t": "0030-05-28",
   "devlet": "dogu-han",
   "taraflar": [
@@ -82,7 +82,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "ic_not": "f 'en geç tanıktan' (Hou Han shu 1b); gerçek ele geçiriş günü okunmadı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 丙子 (建武六年 4. ay) → Jülyen 0030-05-28 (JDN hesabı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0030-05-26; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-001172",
   "t": "0196-01-01",
   "devlet": "dogu-han",
   "taraflar": [
@@ -107,7 +107,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "sinir_id": [],
   "ic_not": "Yalnız yıl teyitli: 196-01-01 (Doğu Han künye aralığında, Han sahibi)."
  },
- {
+ { "kimlik":"m-001179",
   "t": "0212-01-01",
   "devlet": "sun-wu",
   "taraflar": [
@@ -132,7 +132,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "sinir_id": [],
   "ic_not": "Yıl: 建安16 = 211, ertesi yıl 212; hâkim Sun Quan (Han adıyla). Künye sun-wu f=0222-01-01 bu paketle 0212-01-01'e genişletildi (aynı polity)."
  },
- {
+ { "kimlik":"m-001182",
   "t": "0215-01-01",
   "devlet": "sun-wu",
   "taraflar": [
@@ -158,7 +158,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "sinir_id": [],
   "ic_not": "Yalnız yıl teyitli: 215-01-01. Wu künyesi 222'de başlar; sun-wu künye f 0212-01-01'e genişletildi."
  },
- {
+ { "kimlik":"m-001190",
   "t": "0220-11-25",
   "devlet": "sun-wu",
   "taraflar": [
@@ -185,7 +185,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "ic_not": "Fuzhou'ya özgü devir günü yok: merkezî gün 'en geç tanıktan'. Wu künyesi 222'de başlar; sun-wu künye f bu paketle 0212-01-01'e genişletildi (aynı polity: Sun'ların Jiangdong rejimi).",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 乙卯 (延康元年 10. ay) → Jülyen 0220-11-25 (JDN hesabı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0220-11-25; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-001191",
   "t": "0220-12-10",
   "devlet": "cao-wei",
   "taraflar": [
@@ -212,7 +212,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "ic_not": "Ana metin 庚午 (220-12-10) verir; Xiandi zhuan alıntısı 辛未 (220-12-11). AKADEMİK ÇAPRAZ KONTROL (KAYNAK-DOGRULA, 24 Ekim 2026): Rafe de Crespigny, 'The Three Kingdoms and Western Jin: A History of China in the Third Century AD, I', East Asian History 1 (1991), s. 1-36 (eastasianhistory.org EAH01_01.pdf): 'on 11 December 220 by Western reckoning, the new ruler of Wei received the abdication of the last emperor of Han' — yani akademik anlatı 辛未 (Xiandi zhuan / Zizhi tongjian) okumasını izler, birincil metin neşri (zh.wikisource Sanguozhi ana metni) 庚午'dur; ikisi 1 gün ayrışır. Atlasın 220-12-10'u birincil ana metne dayanır, 1 günlük varyant bu iki kaynakla beyan edilmiştir (Değişmez 2 ±30 gün etkilenmez); Emre isterse 11 Aralık'a çekilir. Feragat fermanı günü 乙卯 = 220-11-25. Künye dogu-han t ve cao-wei f bu paketle 0220-12-10'a çekildi (önceki 0220-01-01 yıl düzeyiydi).",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 庚午 (延康元年 10. ay) → Jülyen 0220-12-10 (JDN hesabı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0220-12-10; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-001192",
   "t": "0220-12-10",
   "devlet": "cao-wei",
   "taraflar": [
@@ -239,7 +239,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "ic_not": "Ana metin 庚午 (220-12-10) verir; Xiandi zhuan alıntısı 辛未 (220-12-11). AKADEMİK ÇAPRAZ KONTROL (KAYNAK-DOGRULA, 24 Ekim 2026): Rafe de Crespigny, 'The Three Kingdoms and Western Jin: A History of China in the Third Century AD, I', East Asian History 1 (1991), s. 1-36 (eastasianhistory.org EAH01_01.pdf): 'on 11 December 220 by Western reckoning, the new ruler of Wei received the abdication of the last emperor of Han' — yani akademik anlatı 辛未 (Xiandi zhuan / Zizhi tongjian) okumasını izler, birincil metin neşri (zh.wikisource Sanguozhi ana metni) 庚午'dur; ikisi 1 gün ayrışır. Atlasın 220-12-10'u birincil ana metne dayanır, 1 günlük varyant bu iki kaynakla beyan edilmiştir (Değişmez 2 ±30 gün etkilenmez); Emre isterse 11 Aralık'a çekilir. Feragat fermanı günü 乙卯 = 220-11-25. Künye dogu-han t ve cao-wei f bu paketle 0220-12-10'a çekildi (önceki 0220-01-01 yıl düzeyiydi).",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 庚午 (延康元年 10. ay) → Jülyen 0220-12-10 (JDN hesabı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0220-12-10; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-001193",
   "t": "0220-12-10",
   "devlet": "cao-wei",
   "taraflar": [
@@ -266,7 +266,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "ic_not": "Ana metin 庚午 (220-12-10) verir; Xiandi zhuan alıntısı 辛未 (220-12-11). AKADEMİK ÇAPRAZ KONTROL (KAYNAK-DOGRULA, 24 Ekim 2026): Rafe de Crespigny, 'The Three Kingdoms and Western Jin: A History of China in the Third Century AD, I', East Asian History 1 (1991), s. 1-36 (eastasianhistory.org EAH01_01.pdf): 'on 11 December 220 by Western reckoning, the new ruler of Wei received the abdication of the last emperor of Han' — yani akademik anlatı 辛未 (Xiandi zhuan / Zizhi tongjian) okumasını izler, birincil metin neşri (zh.wikisource Sanguozhi ana metni) 庚午'dur; ikisi 1 gün ayrışır. Atlasın 220-12-10'u birincil ana metne dayanır, 1 günlük varyant bu iki kaynakla beyan edilmiştir (Değişmez 2 ±30 gün etkilenmez); Emre isterse 11 Aralık'a çekilir. Feragat fermanı günü 乙卯 = 220-11-25. Künye dogu-han t ve cao-wei f bu paketle 0220-12-10'a çekildi (önceki 0220-01-01 yıl düzeyiydi).",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 庚午 (延康元年 10. ay) → Jülyen 0220-12-10 (JDN hesabı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0220-12-10; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-001194",
   "t": "0220-12-10",
   "devlet": "cao-wei",
   "taraflar": [
@@ -293,7 +293,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "ic_not": "Ana metin 庚午 (220-12-10) verir; Xiandi zhuan alıntısı 辛未 (220-12-11). AKADEMİK ÇAPRAZ KONTROL (KAYNAK-DOGRULA, 24 Ekim 2026): Rafe de Crespigny, 'The Three Kingdoms and Western Jin: A History of China in the Third Century AD, I', East Asian History 1 (1991), s. 1-36 (eastasianhistory.org EAH01_01.pdf): 'on 11 December 220 by Western reckoning, the new ruler of Wei received the abdication of the last emperor of Han' — yani akademik anlatı 辛未 (Xiandi zhuan / Zizhi tongjian) okumasını izler, birincil metin neşri (zh.wikisource Sanguozhi ana metni) 庚午'dur; ikisi 1 gün ayrışır. Atlasın 220-12-10'u birincil ana metne dayanır, 1 günlük varyant bu iki kaynakla beyan edilmiştir (Değişmez 2 ±30 gün etkilenmez); Emre isterse 11 Aralık'a çekilir. Feragat fermanı günü 乙卯 = 220-11-25. Künye dogu-han t ve cao-wei f bu paketle 0220-12-10'a çekildi (önceki 0220-01-01 yıl düzeyiydi).",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 庚午 (延康元年 10. ay) → Jülyen 0220-12-10 (JDN hesabı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0220-12-10; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-001230",
   "t": "0266-02-08", "kaynak": "Fang Xuanling vd., Jin shu juan 3 (Wudi ji) — birincil metin, Wikisource neşri (basılı neşir künyesi doğrulanamadı); Chen Shou, Sanguozhi, Wei zhi juan 4 (Chenliu Wang ji) (https://zh.wikisource.org/wiki/晉書/卷003) — «「冬十二月丙寅，設壇于南郊」 ; 「禮畢，即洛陽宮幸太極前殿」 ; Wei zhi: 「十二月壬戌，天祿永終，歷數在晉」» (KASA SALI kuyruğu 51; KASA PAZAR 4 Kasım 2026)",
   "devlet": "bati-jin",
   "taraflar": [
@@ -320,7 +320,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "ic_not": "BEYAN: Britannica 'Jin 265' der — Çin yıl adı (咸熙二年); 12. ay Jülyen 266 Şubat'ına düşer. AKADEMİK: de Crespigny (East Asian History 2, 1991, s. 143-165) Batı Jin'i Çin yıl sayımıyla '265-317' diye başlıklandırır; Batı takvimi günü 266-02-08 (丙寅) Jin shu ana metninden ve ganzhi hesabından gelir — 265/266 çelişki değil takvim farkıdır (de Crespigny'nin metninde gün verilmez, doğrulanamadı). Künye cao-wei t ve bati-jin f bu paketle 0266-02-08'e çekildi (önceki 0265-01-01).",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 丙寅 (泰始元年 12. ay) → Jülyen 0266-02-08 (JDN hesabı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0266-02-08; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-001231",
   "t": "0266-02-08",
   "devlet": "bati-jin",
   "taraflar": [
@@ -347,7 +347,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "ic_not": "BEYAN: Britannica 'Jin 265' der — Çin yıl adı (咸熙二年); 12. ay Jülyen 266 Şubat'ına düşer. AKADEMİK: de Crespigny (East Asian History 2, 1991, s. 143-165) Batı Jin'i Çin yıl sayımıyla '265-317' diye başlıklandırır; Batı takvimi günü 266-02-08 (丙寅) Jin shu ana metninden ve ganzhi hesabından gelir — 265/266 çelişki değil takvim farkıdır (de Crespigny'nin metninde gün verilmez, doğrulanamadı). Künye cao-wei t ve bati-jin f bu paketle 0266-02-08'e çekildi (önceki 0265-01-01).",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 丙寅 (泰始元年 12. ay) → Jülyen 0266-02-08 (JDN hesabı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0266-02-08; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-001232",
   "t": "0266-02-08",
   "devlet": "bati-jin",
   "taraflar": [
@@ -374,7 +374,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "ic_not": "BEYAN: Britannica 'Jin 265' der — Çin yıl adı (咸熙二年); 12. ay Jülyen 266 Şubat'ına düşer. AKADEMİK: de Crespigny (East Asian History 2, 1991, s. 143-165) Batı Jin'i Çin yıl sayımıyla '265-317' diye başlıklandırır; Batı takvimi günü 266-02-08 (丙寅) Jin shu ana metninden ve ganzhi hesabından gelir — 265/266 çelişki değil takvim farkıdır (de Crespigny'nin metninde gün verilmez, doğrulanamadı). Künye cao-wei t ve bati-jin f bu paketle 0266-02-08'e çekildi (önceki 0265-01-01).",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 丙寅 (泰始元年 12. ay) → Jülyen 0266-02-08 (JDN hesabı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0266-02-08; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-001233",
   "t": "0266-02-08",
   "devlet": "bati-jin",
   "taraflar": [
@@ -401,7 +401,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "ic_not": "BEYAN: Britannica 'Jin 265' der — Çin yıl adı (咸熙二年); 12. ay Jülyen 266 Şubat'ına düşer. AKADEMİK: de Crespigny (East Asian History 2, 1991, s. 143-165) Batı Jin'i Çin yıl sayımıyla '265-317' diye başlıklandırır; Batı takvimi günü 266-02-08 (丙寅) Jin shu ana metninden ve ganzhi hesabından gelir — 265/266 çelişki değil takvim farkıdır (de Crespigny'nin metninde gün verilmez, doğrulanamadı). Künye cao-wei t ve bati-jin f bu paketle 0266-02-08'e çekildi (önceki 0265-01-01).",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 丙寅 (泰始元年 12. ay) → Jülyen 0266-02-08 (JDN hesabı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0266-02-08; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-001234",
   "t": "0266-02-08",
   "devlet": "bati-jin",
   "taraflar": [
@@ -428,7 +428,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "ic_not": "BEYAN: Britannica 'Jin 265' der — Çin yıl adı (咸熙二年); 12. ay Jülyen 266 Şubat'ına düşer. AKADEMİK: de Crespigny (East Asian History 2, 1991, s. 143-165) Batı Jin'i Çin yıl sayımıyla '265-317' diye başlıklandırır; Batı takvimi günü 266-02-08 (丙寅) Jin shu ana metninden ve ganzhi hesabından gelir — 265/266 çelişki değil takvim farkıdır (de Crespigny'nin metninde gün verilmez, doğrulanamadı). Künye cao-wei t ve bati-jin f bu paketle 0266-02-08'e çekildi (önceki 0265-01-01).",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 丙寅 (泰始元年 12. ay) → Jülyen 0266-02-08 (JDN hesabı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0266-02-08; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-001248",
   "t": "0280-05-01",
   "devlet": "bati-jin",
   "taraflar": [
@@ -455,7 +455,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "ic_not": "Tarihçe: Sinica sinocal 280/3 壬寅 = 0280-05-01 (Jülyen). Fuzhou/Changsha'ya özgü teslim günü yok: merkezî gün. AKADEMİK TEYİT: R. de Crespigny, East Asian History 2 (1991), s. 143-165 (eah.anu.edu.au EAH02_07.pdf): 'On 1 May 280, deserted by his last troops, Sun Hao came to …' — gün birebir aynı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 壬寅 (太康元年 3. ay) → Jülyen 0280-05-01 (JDN hesabı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0280-05-01; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-001249",
   "t": "0280-05-01",
   "devlet": "bati-jin",
   "taraflar": [
@@ -482,7 +482,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "ic_not": "Tarihçe: Sinica sinocal 280/3 壬寅 = 0280-05-01 (Jülyen). Fuzhou/Changsha'ya özgü teslim günü yok: merkezî gün. AKADEMİK TEYİT: R. de Crespigny, East Asian History 2 (1991), s. 143-165 (eah.anu.edu.au EAH02_07.pdf): 'On 1 May 280, deserted by his last troops, Sun Hao came to …' — gün birebir aynı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 壬寅 (太康元年 3. ay) → Jülyen 0280-05-01 (JDN hesabı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0280-05-01; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-001250",
   "t": "0280-05-01",
   "devlet": "bati-jin",
   "taraflar": [
@@ -509,7 +509,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "ic_not": "Tarihçe: Sinica sinocal 280/3 壬寅 = 0280-05-01 (Jülyen). Fuzhou/Changsha'ya özgü teslim günü yok: merkezî gün. AKADEMİK TEYİT: R. de Crespigny, East Asian History 2 (1991), s. 143-165 (eah.anu.edu.au EAH02_07.pdf): 'On 1 May 280, deserted by his last troops, Sun Hao came to …' — gün birebir aynı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 壬寅 (太康元年 3. ay) → Jülyen 0280-05-01 (JDN hesabı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0280-05-01; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-001277",
   "t": "0308-08-04",
   "devlet": "han-zhao",
   "taraflar": [
@@ -536,7 +536,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "ic_not": "BEYANLI YAKLAŞIKLIK: fiilî Han-Zhao yönetimi 309'dan; dönem başı vali kaçışı gününe bağlandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 甲辰 (永嘉二年 7. ay) → Jülyen 0308-08-04 (JDN hesabı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0308-08-05; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-001280",
   "t": "0311-07-13",
   "devlet": "han-zhao",
   "taraflar": [
@@ -563,7 +563,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "ic_not": "Jin shu 5 dipnotu: Tongjian 癸未'yi 5. aya alır; 丁酉 iki kaynakta aynı. AKADEMİK TEYİT: R. de Crespigny, East Asian History 2 (1991) s. 143-165: 'On 13 July, after a massive defeat of the defending army, Shi Le stormed Luoyang, sacked the city, and took Sima Zhi, Emperor Huai, as a prisoner' (311, Temmuz 13) — gün aynı; de Crespigny şehri alan olarak Shi Le'yi anar (kayıttaki Han-Zhao yönetimiyle uyumlu, Shi Le Liu Cong'un generali). Han-Zhao şehri yağmaladı, kalıcı sahiplik kaynaklanmadı (devletler.js han-zhao kronolojisi 'Luoyang'ı ele geçirdi' der).",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 丁酉 (永嘉五年 6. ay) → Jülyen 0311-07-13 (JDN hesabı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0311-07-14; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-001282",
   "t": "0313-01-01",
   "devlet": "bati-jin",
   "taraflar": [
@@ -588,7 +588,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "sinir_id": [],
   "ic_not": "Yalnız yıl teyitli (ay/gün yok): 313-01-01. Sonraki Zhao künyesi yok."
  },
- {
+ { "kimlik":"m-001287",
   "t": "0316-12-11",
   "devlet": "dogu-jin",
   "taraflar": [
@@ -615,7 +615,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "ic_not": "Künye geçişi (Batı Jin → Doğu Jin): Doğu Jin künyesi f=0317-01-01. Nanjing için Sima Rui 317-04-06 (Jin shu 6).",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 乙未 (建興四年 11. ay) → Jülyen 0316-12-11 (JDN hesabı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0316-12-12; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-001288",
   "t": "0316-12-11",
   "devlet": "dogu-jin",
   "taraflar": [
@@ -642,7 +642,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "ic_not": "Künye geçişi (Batı Jin → Doğu Jin): Doğu Jin künyesi f=0317-01-01. Nanjing için Sima Rui 317-04-06 (Jin shu 6).",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 乙未 (建興四年 11. ay) → Jülyen 0316-12-11 (JDN hesabı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0316-12-12; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-001289",
   "t": "0316-12-11",
   "devlet": "dogu-jin",
   "taraflar": [
@@ -669,7 +669,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "ic_not": "Künye geçişi (Batı Jin → Doğu Jin): Doğu Jin künyesi f=0317-01-01. Nanjing için Sima Rui 317-04-06 (Jin shu 6).",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 乙未 (建興四年 11. ay) → Jülyen 0316-12-11 (JDN hesabı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0316-12-12; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-001290",
   "t": "0316-12-11",
   "devlet": "han-zhao",
   "taraflar": [
@@ -696,7 +696,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "ic_not": "Jin shu 5'te 乙末 yazılmış; Zizhi tongjian 89 ve ay-gün tutarlılığı ile 乙未 okundu (Sinica: 316-12-11 Jülyen).",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 乙未 (建興四年 11. ay) → Jülyen 0316-12-11 (JDN hesabı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0316-12-12; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-001292",
   "t": "0318-01-01",
   "devlet": "han-zhao",
   "taraflar": [
@@ -721,7 +721,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "sinir_id": [],
   "ic_not": "Yalnız yıl teyitli (8-10. aylar arası olaylar; gün yok): 318-01-01. Sonrası Shi Le garnizonu, Sonraki Zhao künyesi yok."
  },
- {
+ { "kimlik":"m-001301",
   "t": "0329-04-14",
   "devlet": "sonraki-zhao",
   "taraflar": [
