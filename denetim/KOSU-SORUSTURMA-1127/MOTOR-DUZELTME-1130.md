@@ -189,6 +189,23 @@ kaldığı yerden sürdü). `caffeinate -i` yalnız boşta uyumayı önler, **ka
 Mac **prize takılı** + kapak açık (ya da harici ekran) + `caffeinate -dims`. Dönem hızı (uyanık sürede): ~306 dönem /
 ~5,5 sa.
 
+**🔴 DÜZELTME (02.12) — bu ölçüm gerçek koşuyu TEMSİL ETMİYOR:** ölçüm koşusu yalnız DEVIR §1'deki "önemli"
+bayraklarla başlatıldı. 28.11 koşusunun tam listesi (INIS-ADIMLARI-1130 §6, 25 bayrak) ile kıyasla şu 10 bayrak EKSİKTİ
+(koddaki varsayılanları KAPALI [KOD, `os.environ.get(...) == "1"`]): `MOTOR_YURUYUS` · `MOTOR_YAKA_KILIDI` ·
+`MOTOR_KISTAK_KOPRU` · `MOTOR_KOMSU_KUR_BOL` · `MOTOR_KUR_DEVIR` · `MOTOR_KUSATMA_BILESEN` · `MOTOR_TOHUM_YAKA` ·
+`MOTOR_ENKLAV_KIRP_KM=10` · `MOTOR_COL_GIRINTI_KAPALI` · `MOTOR_DEVAM` (+ `MOTOR_EZBER_TAVAN_PUAN=2000`). KUR_DEVIR
+tek başına günlük devir kümesini 4 → 1.703 yerleşime çıkarır (KOSU-YAYIN) ⇒ dönem başına değişen hücre ve
+tekilleştirme oranı farklı olabilir. ⇒ "%98,6 / 3 GB" yalnız eksik bayraklı koşu için geçerlidir; gerçek koşunun
+bellek eğrisi ÖLÇÜLMEDİ. Ders: bayrak listesi "önemlileri" özetinden değil koşunun kendi bayrak dosyasından alınır.
+Gerçek koşu başlatıcısı tam listeyle hazırlandı ve bayrakları koşu klasörüne `bayraklar.txt` olarak yazar.
+
+**02.12 eklenenler (çıktıyı değiştirmez):** ① nabıza macOS `phys_footprint` ve ömür boyu tepesi
+(`proc_pid_rusage` v4; `footprint` aracıyla birebir sınandı: 1510 / 1510 MB) — rss sıkıştırılmış sayfayı saymaz,
+HAVVA'nın "özel bellek" rakamına yakın olan budur. ② her yeni dönemde `🔏 dönem-öz #n <gün> bant <b> <öz16> zincir
+<z16>` satırı: hücre başına tabanla-aynı "T" / yok "N" / WKB sha1 ⇒ aynı kodla iki makinede koşulan iki koşu gün gün
+kıyaslanır (28.11 HAVVA koşusunda bu satır YOK ⇒ kıyas ancak aynı kodla bir HAVVA koşusuyla olur). Sınav: aynı içerik
+aynı öz, farklı içerik farklı öz, tekilleştirme sayacı değişmedi (`donemoz_sina.py`, motorsuz).
+
 **Yan etki [ÖLÇÜLDÜ]:** koşu ön aşamada worktree'deki iki izlenen dosyayı yeniden yazdı:
 `data/bolgeler.js` (2 satır) ve `veri-kaynak/motor_kara.geojson` (1 satır); ayrıca `.petek.kilit` (ölü PID 30235)
 kaldı. Üçü de commit'lenmedi, dala girmedi. Yukarıdaki "`data/`ya dokunmadan" cümlesi yanlıştı.

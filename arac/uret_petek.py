@@ -425,6 +425,20 @@ def nabiz(etiket):
           f"{_ASAMA_AD} {_sure(simdi - _ASAMA_T)} · {etiket}{_nabiz_bellek()}", flush=True)
 
 
+def _ayak_izi():
+    """macOS: (anlık phys_footprint, ömür boyu tepe) bayt; başka sistemde ya da hata olursa None."""
+    if sys.platform != "darwin":
+        return None
+    try:
+        import ctypes as _ct
+        _b = (_ct.c_uint64 * 64)()
+        if _ct.CDLL("/usr/lib/libproc.dylib").proc_pid_rusage(os.getpid(), 4, _ct.byref(_b)) != 0:
+            return None
+        return _b[2 + 7], _b[2 + 28]   # rusage_info_v4: uuid(2) + ri_phys_footprint(7) / lifetime_max(28)
+    except Exception:
+        return None
+
+
 def _nabiz_bellek():
     """BELLEK-OLCUM-1130: nabız satırına bellek ve dönem önbelleği durumu. Yalnız okur; çıktıyı
     değiştirmez. Koşu ortasında tekilleştirmenin oranı ve bellek eğimi ölçülebilsin diye."""
@@ -434,6 +448,11 @@ def _nabiz_bellek():
         _s = f" · 🧠 rss {_m.rss / 2**30:.2f} GB"
     except Exception:
         _s = ""
+    # MAC-AYAKIZI-1202: macOS'ta rss sıkıştırılmış sayfaları saymaz ⇒ phys_footprint (Etkinlik
+    # İzleyicisi'nin "Bellek" sütunu; `footprint` aracıyla birebir sınandı) ve ömür boyu tepesi.
+    _ai = _ayak_izi()
+    if _ai:
+        _s += f" · ayak izi {_ai[0] / 2**30:.2f} GB (tepe {_ai[1] / 2**30:.2f})"
     _ts = globals().get("_TEKIL_SAYAC")
     _vo = globals().get("_VARLIK_ONBELLEK")
     if _ts is not None and _vo is not None:
@@ -5366,12 +5385,21 @@ _HUCRE_TEKIL = {}
 _TEKIL_SAYAC = {"yeni": 0, "tekil": 0, "yeni_bayt": 0, "tekil_bayt": 0}
 
 
+# DONEM-OZ-1202: her dönemin hücre içeriğinin özeti (çıktıyı DEĞİŞTİRMEZ; yalnız basılır). Tabanla
+# aynı nesne "T", boş "N", ötekiler WKB sha1'i ⇒ dönem özeti. Zincir = sırayla birikimli sha256.
+# Aynı kodla iki makinede koşulan iki koşu, gün gün (`🔏 dönem-öz` satırları) kıyaslanabilsin diye.
+_DONEM_OZ = {"n": 0, "zincir": _hlo.sha256()}
+
+
 def _hucre_tekille(hucre, taban):
+    _oz = _hlo.sha256()
     for j, h in enumerate(hucre):
         if h is None or h is taban[j]:
+            _oz.update(b"N" if h is None else b"T")
             continue
         w = b"BOS" if h.is_empty else shapely.to_wkb(h, output_dimension=2)
         k = _hlo.sha1(w).digest()
+        _oz.update(k)
         v = _HUCRE_TEKIL.get(k)
         if v is None:
             _HUCRE_TEKIL[k] = h
@@ -5381,6 +5409,7 @@ def _hucre_tekille(hucre, taban):
             hucre[j] = v
             _TEKIL_SAYAC["tekil"] += 1
             _TEKIL_SAYAC["tekil_bayt"] += len(w)
+    return _oz.digest()
 # ② paylaştırma sayacı — İŞ 2'nin KABUL ÖLÇÜTÜ. Anahtar `devir` frozenset'i,
 # yani önbellekle AYNI anahtar: bir epok iki kez hesaplanmaz, sayaç da
 # şişmez. (Sayacı çağrı başına tutmak, önbellek isabetlerini iki kez sayardı.)
@@ -6538,7 +6567,11 @@ def petek_epok(g, bant=None):
             _pay["enklav_kirp_hata"] = str(_e)[:120]
             print(f"  🔴 ENKLAV KIRPMA DÜŞTÜ ({g}) — bu gün kırpmasız: {str(_e)[:120]}")
 
-    _hucre_tekille(hucre, _taban)
+    _doz = _hucre_tekille(hucre, _taban)
+    _DONEM_OZ["n"] += 1
+    _DONEM_OZ["zincir"].update(_doz)
+    print(f"    🔏 dönem-öz #{_DONEM_OZ['n']} {g} bant {bant if bant is not None else '-'} "
+          f"{_doz.hex()[:16]} zincir {_DONEM_OZ['zincir'].hexdigest()[:16]}", flush=True)
     _VARLIK_ONBELLEK[_anah] = hucre
     # BELLEK-TEKIL-1130: `_VARLIK_DEVIR` hiçbir yerde OKUNMUYOR (yalnız yazılıyor ve bant temizliğinde
     # siliniyordu; ölçüldü: grep) ⇒ dönem başına ~1.000 satırlık kayıt artık saklanmıyor.
