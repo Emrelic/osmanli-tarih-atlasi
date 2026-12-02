@@ -117,7 +117,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Liu Xu vd., Jiu Tang shu (945), juan 7 «Zhongzong ji»: «二月甲寅，復國號，依舊為唐。社稷、宗廟 … 神都依舊為東都» — https://zh.wikisource.org/wiki/舊唐書/卷7 | gün: 甲寅 = 705-03-03 ‖ Jiu Tang shu juan 7 «神都依舊為東都»; bitiş Tang t=907-06-01 | BÖLÜNDÜ (kuyrukcin): cin1'in tek parça 'tang 705→907' dilimi, cin2'nin an-lushan-yan dilimleriyle ÇAKIŞIYORDU; Tang dilimi 756-01-18'de kesildi (Jiu Tang shu 9: 「丁酉，祿山陷東京」).",
   "sinir_id": []
  },
- { "kimlik":"m-001684",
+ { "kimlik":"m-001684", "sonra":["m-001695"], "sira_dayanak":"mantıksal (kaynaksız) — maddenin kendi metni: «Xiaowu'nun ölümü üzerine Yuwen Tai Yuan Baoju'yu tahta çıkardı»",
   "t": "0535-01-01",
   "devlet": "bati-wei",
   "taraflar": [
@@ -6853,7 +6853,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "Tilimsân’ın Fâtımî’ye geri dönüşü TDV’de açık söylenmez; Ya‘lâ’nın ölümü ve «Mağrib’in Fâtımîler’in elinden çıkması» (TDV) arasında Fâtımî nominal üstünlüğü BEYANLI YAKLAŞIKLIK; AH 347 kesişimi alt sınır || ic_not_takvim: Hicrî 347 yılı (Jülyen 0958-03-25 … 0959-03-13; sivil tablo hesabı, ±1-2 gün) ∩ kaynağın miladî yılı 958 → kesişimin ilk günü 0958-03-25; gün KAYNAKTA YOK, alt sınırdır"
  },
- { "kimlik":"m-003898",
+ { "kimlik":"m-003898", "sonra":["m-003906"], "sira_dayanak":"mantıksal (kaynaksız) — maddenin kendi metni: «Fâtımîler’in Mısır’a intikalinden sonra Trablus Zîrîler’in hâkimiyetine girdi»",
   "t": "0972-01-01",
   "devlet": "ziriler",
   "taraflar": [
