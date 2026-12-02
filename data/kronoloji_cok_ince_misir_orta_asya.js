@@ -62,7 +62,7 @@ window.KRONOLOJI_COK_INCE_MISIR_ORTA_ASYA = [
     kaynak:"TDV: darfur (DÂRFÛR, Hamdunallah Mustafa Hasan) — '…Dârfûr Sultanlığı'nın ikinci kurucusu sayılan Ahmed Bekir b. Mûsâ (1726-1746)…'",
     ic_not_t:"Yıl saltanat aralığının başıdır; gün bilinmiyor.",
     taraflar:["darfur"], etiket:["konu-siyasi"] },
-  { kimlik:"m-016263", onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"1883-01-01", yer_id:"El-Fâşir", k:"siyasi",tur:"siyasi", b:"Dârfûr, Mısır valisince Mehdî kuvvetlerine teslim edildi",
+  { kimlik:"m-016263", sonra:["m-016275"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «Hicks ordusunun Şeyhân'da yok edilmesinin (5 Kasım 1883) ardından Dârfûr ve Bahrülgazâl'de Mısır idaresi çöktü»", onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"1883-01-01", yer_id:"El-Fâşir", k:"siyasi",tur:"siyasi", b:"Dârfûr, Mısır valisince Mehdî kuvvetlerine teslim edildi",
     gun:"Aralık 1883 (gün bilinmiyor)", yer:"Fâşir", kisiler:"Muhammed Ahmed el-Mehdî",
     d:"Hicks ordusunun Şeyhân'da yok edilmesinin (5 Kasım 1883) ardından Dârfûr ve Bahrülgazâl'de Mısır idaresi çöktü; Dârfûr Aralık 1883'te Avrupalı valisince Mehdî kuvvetlerine teslim edildi. Keira soyundan Dûd Bence taht iddiasıyla Mehdî'nin yanına gitti.",
     kaynak:"TDV: muhammed-ahmed-el-mehdi — 'Dârfûr ve Bahrülgazâl de Aralık 1883 ve Nisan 1884'te Avrupalı valilerce Mehdî kuvvetlerine teslim edildi.' · TDV: darfur",
