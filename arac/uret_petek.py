@@ -453,6 +453,10 @@ def _nabiz_bellek():
     _ai = _ayak_izi()
     if _ai:
         _s += f" · ayak izi {_ai[0] / 2**30:.2f} GB (tepe {_ai[1] / 2**30:.2f})"
+        # 16 GB'lık Mac: 13 GB üstü uyarı. macOS süreci öldürmez, takasa (disk) yazar ⇒ koşu YAVAŞLAR;
+        # uyarı görülünce durdur-sürdür kararı nabızdan verilir (MOTOR_DEVAM ile gövde diskten okunur).
+        if _ai[0] >= 13 * 2**30:
+            _s += " · ⚠️ BELLEK EŞİĞİ (≥13 GB)"
     _ts = globals().get("_TEKIL_SAYAC")
     _vo = globals().get("_VARLIK_ONBELLEK")
     if _ts is not None and _vo is not None:

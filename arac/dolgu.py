@@ -130,7 +130,12 @@ SAYAC = {"duvar_kesilen_km2": 0.0, "duvar_gecen_n": 0, "duvar_gecen_km2": 0.0,
          "delik_km2": 0.0, "delik_n": 0, "delik_engelli_n": 0, "surtunme": 0, "voronoi": 0,
          # DOLGU-PAYLASIM-1130: kesit sonu dolgu × dolgu denetimi (kabul: 0) — iki parçanın ortak alanı
          # ≥ 1 km² VE 1,5×SADE_TOL içe tamponlandıktan sonra da kalıyorsa (sadeleştirme kırıntısı değil).
-         "cakisma_n": 0, "cakisma_km2": 0.0}
+         "cakisma_n": 0, "cakisma_km2": 0.0,
+         # DOLGU-OLCUM-1202: düzeltme ④'ün gerçek veride ilk ölçümü — `_paylas_hucre`ye giren yüz sayısı ve
+         # hücrelerin kaçı ① sahibine (sürtünmeli ızgara), kaçı ② EN YAKIN aday gövdeye gitti. Kesit
+         # raporuyla taşınır ⇒ ısıtma işçisinin hesapladığı ve önbellekten gelen kesit de sayılır.
+         "yuz_n": 0, "hucre_sahip": 0, "hucre_en_yakin": 0}
+_AKTIF = {}   # o an hesaplanan kesidin `rapor`u (`kesit_dolgu` koyar; `_paylas_hucre` sayaçlarını ona yazar)
 
 CINSLER =("bosluk", "koridor", "enklav-bag", "paylasim")
 # Hesap yolu: "devlet" (birim = tek devlet + 1 sıçrama, ÖNBELLEKLİ) ·
@@ -1527,6 +1532,12 @@ def _paylas_hucre(alan, adaylar, govdeler):
                             for j in u], dtype=np.int32)
             lab = lut[np.searchsorted(u, win)]
     bil = dok & (lab < 0)
+    _r = _AKTIF.get("rapor")
+    if _r is not None:
+        _ey = int(bil.sum())
+        _r["yuz_n"] = _r.get("yuz_n", 0) + 1
+        _r["hucre_en_yakin"] = _r.get("hucre_en_yakin", 0) + _ey
+        _r["hucre_sahip"] = _r.get("hucre_sahip", 0) + int(dok.sum()) - _ey
     if bil.any():
         rr, cc = np.nonzero(bil)
         px = x0 + (i0 + cc + 0.5) * ad
@@ -1612,6 +1623,7 @@ def kesit_dolgu(govdeler, kara=None, kara_hazir=None, r_km=None, izgara=None, du
     rapor = {"engellendi": [], "talep_km2": 0.0, "yazilan_km2": 0.0,
              "cekismeli_km2": 0.0,
              "sn_kapanis": 0.0, "sn_cekisme": 0.0, "sn_cins": 0.0}
+    _AKTIF["rapor"] = rapor
     if not govdeler:
         return [], rapor
 
@@ -2048,6 +2060,8 @@ def _kesit_dongusu(araliklar, kara, cikti, tarihler, ufuk_gun, baglam_fn, ilerle
         SAYAC["duvar_gecen_km2"] += _rapor.get("duvar_gecen_km2", 0.0)
         SAYAC["cakisma_n"] += _rapor.get("cakisma_n", 0)
         SAYAC["cakisma_km2"] += _rapor.get("cakisma_km2", 0.0)
+        for _k in ("yuz_n", "hucre_sahip", "hucre_en_yakin"):
+            SAYAC[_k] += _rapor.get(_k, 0)
         bitis = tarihler[n] if n < len(tarihler) else "9999-12-31"
         yeni = []
         for pc in parcalar:
@@ -2222,6 +2236,10 @@ def anlik_kos(dizin, cikti=None, kesit_sinir=0):
               SAYAC["delik_engelli_n"]))
     print("  Ⓑ dolgu ÇAKIŞMA (dolgu × dolgu, kabul: 0): %d çift / %.0f km²" % (
         SAYAC["cakisma_n"], SAYAC["cakisma_km2"]))
+    _hs, _he = SAYAC["hucre_sahip"], SAYAC["hucre_en_yakin"]
+    print("  Ⓑ dolgu YÜZ BÖLME (düzeltme ④): %d yüz · hücre sahibine %d / en yakın gövdeye %d (%%%.1f)  "
+          "[devlet ezberinden gelen hesaplar sayılmaz]" % (
+              SAYAC["yuz_n"], _hs, _he, 100.0 * _he / max(1, _hs + _he)))
     print("  Ⓑ dolgu SESSİZ YUTMA: " + (", ".join("%s=%s" % kv for kv in sorted(YUTMA.items()))
                                         if YUTMA else "0 (hiçbiri tetiklenmedi)"))
     print("  Ⓑ dolgu sayaçları: " + " · ".join("%s %d" % kv for kv in sorted(ILERLEME.items())), flush=True)
