@@ -209,3 +209,19 @@ aynı öz, farklı içerik farklı öz, tekilleştirme sayacı değişmedi (`don
 **Yan etki [ÖLÇÜLDÜ]:** koşu ön aşamada worktree'deki iki izlenen dosyayı yeniden yazdı:
 `data/bolgeler.js` (2 satır) ve `veri-kaynak/motor_kara.geojson` (1 satır); ayrıca `.petek.kilit` (ölü PID 30235)
 kaldı. Üçü de commit'lenmedi, dala girmedi. Yukarıdaki "`data/`ya dokunmadan" cümlesi yanlıştı.
+
+**02.12 akşam — HAVVA'nın yeni dolgu ölçümüyle kıyas** (HAVVA belgesi `origin/motor-b-dolgu-yerel-1127` 073a125c9,
+`DOLGU-YENI-OLCUM-1202.md`; ölçen: bu oturum, Mac, yalnız git okuması — koşuya dokunulmadı):
+- HAVVA'nın sınadığı `dolgu.py` (sha256 15678c53…ac4e) = **a9a6475de'nin CRLF (Windows) hâli** [ÖLÇÜLDÜ: LF 29bd1ee4…,
+  CRLF 15678c53…]. Koşu ağacı 6c4647eb7 (CRLF özeti 2bb0d857…, LF e9118ca2…) bunun **üstüne biner**, iki commit fazlası:
+  d02e7f8d4 — yalnız sayaç (`_paylas_hucre`de yüz başına iki dizi toplamı, rapor satırı; çıktıya girmez) ·
+  6c4647eb7 — ısıtma işçisi bellek sınırında yenilenir (30 kesitte tek süreç ile zorunlu yenilemeli 2 işçi bit bit aynı).
+  ⇒ Beklenti: koşu ağacının dolgu çıktısı HAVVA'nınkiyle aynı; hız farkı sayaç maliyeti kadar (ölçülmedi, ihmal edilir sanılıyor).
+- **BORÇ:** Mac'te eşleşme sınavı koşu bitene kadar YAPILMAYACAK (CPU yarışır). Koşudan sonra:
+  `py -B arac/dolgu.py --anlik ~/atlas-deneme/_dolgu_anlik --cikti <dosya> --kesit 400 --isci 4 --blok 20` (bayraksız,
+  boş `MOTOR_ONBELLEK_DIZIN`) ⇒ sha256 **846df2c4…11e4**, 4.773.148 bayt, 4.546 kayıt olmalı. Not: koşunun kendi dolgu
+  çıktısı BAŞKA anlık görüntüden (Mac koşusu) gelir, bu özetle kıyaslanamaz.
+- HAVVA'nın yavaşlama bulgusu (iş 1,29×, ağır dilimde 1,7–1,8×) koşu ağacına da geçerli: Mac dolgu tahmini 13–21 sa.
+  Hız düzeltmesi dolgu aşamasından önce girebilir: `dolgu.py` tuzda değil, `kosu_bas.sh` onu motor bittikten sonra
+  diskten yükler ⇒ motor bitmeden koşu ağacına commit'lenirse kullanılır. Koşul: çıktı bit bit aynı (HAVVA'da 400 kesit
+  sınavıyla 846df2c4…), commit + `AGAC-DEGISIKLIKLERI.txt` kaydı, motor bitmeden. Sınav HAVVA'da yapılmalı (Mac koşuda).
