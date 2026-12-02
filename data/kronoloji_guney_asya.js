@@ -90,7 +90,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { taraflar:["sind"], t:"1524-01-01", ic_not_t:"TDV İslâm Ansiklopedisi 'Hüseyin Şah Argun': 'Şah Bey'in 1524'te ölümü üzerine yerine ... oğlu Hüseyin Şah geçti' (Şah Hasan = Hüseyin Şah). Eski yıl 1522 Bâbür'ün Kandehar'ı alışıdır. Yalnız yıl (gün yok). (KASA SALI kuyruğu L2-31; KASA PAZAR 4 Kasım 2026)", b:"Şah Beg Ergun öldü, yerine oğlu Şah Hasan geçti", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
   etiket:["hukumdar","konu-kisiler","konu-hanedan"], yer_id:"Tatta (Thatta)",
   d:"[Sind — Ergunlu] Şah Hasan Ergun, babasının kurduğu idareyi Bakkar ve Tatta arasında iki merkezli biçimde sürdürdü. Onun döneminde Sind, Bâbürlü ile Safevî arasındaki güç boşluğunda dengede durmayı becerdi.",
-  kaynak:"bulunamadı — dayanak: Cambridge History of India, III; Ma'sumi, Ta'rikh-i Sind" },
+  kaynak:"Cambridge History of India III: Turks and Afghans (ed. W. Haig, 1928), archive.org/details/cambridgehistory0000wols, s.502 (Sind ve Multan, Sammas and Arghuns): \"Shah Beg Arghun died in 1524, and was succeeded by his son Shah Husain\"" },
 
 { taraflar:["sind","babur-imparatorlugu"], t:"1541-01-01", b:"Hümâyun, Şîr Şah'a yenildikten sonra Sind'e sığındı", tur:"kriz", onem:4, dunya:3, kapsam:"dis",
   etiket:["surgun","siyaset","konu-siyasi","konu-demografi"], yer_id:"Tatta (Thatta)",
@@ -135,7 +135,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { taraflar:["sind"], t:"1701-01-01", b:"Kalhora hânedanı Sind'de fiilî iktidara yükseldi", tur:"kurulus", onem:4, dunya:1, kapsam:"ic",
   etiket:["hanedan","kurulus","konu-siyasi","konu-hanedan"], yer_id:"Haydarâbâd (Sind)",
   d:"[Sind — Kalhora] Bir sûfî-toprak ağası ailesi olarak yükselen Kalhoralar, Bâbürlü merkezinin zayıflamasıyla İndus vadisinde vergi ve asker toplama yetkisini eline aldı. Dinî önderlikle toprak sahipliğini birleştiren bu model, Sind'de bir asır sürecek yeni bir siyasî düzenin temeli oldu.",
-  kaynak:"bulunamadı — TDV'de Kalhora maddesi yok (`kalhoralar` 302). Dayanak: Cambridge History of India, IV; Ansar Zahid Khan, History and Culture of Sind" },
+  kaynak:"Imperial Gazetteer of India (1908 Oxford baskısı) c.22 (Sind maddesi, History) s.398: \"about 1701, Yar Muhammad Kalhora ... seized Shikarpur, ... grant from Aurangzeb\"; archive.org/details/imperialgazettee22grea" },
 
 { taraflar:["sind"], t:"1740-01-01", b:"Nâdir Şah Sind'i hâkimiyeti altına aldı", tur:"isgal", onem:4, dunya:3, kapsam:"dis",
   etiket:["isgal","askeri","konu-askeri"], yer_id:"Tatta (Thatta)",
@@ -170,7 +170,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { taraflar:["sind"], t:"1839-02-01", b:"İngiliz kuvvetleri Karaçi'yi işgal etti", tur:"isgal", onem:4, dunya:3, kapsam:"dis",
   etiket:["isgal","liman","konu-askeri","konu-ulastirma"], yer_id:"Karaçi",
   d:"[Sind — Talpur] Birinci Afgan Savaşı'na giden ordunun ikmal hattını güvenceye almak için donanma Karaçi'yi topa tuttu ve şehri aldı. Talpur mîrleri, İndus'un serbest seyrüseferini ve İngiliz garnizonunu kabul eden bir antlaşmaya zorlandı.",
-  kaynak:"bulunamadı — TDV `sind` maddesi bu ayrıntıyı vermiyor. Dayanak: Cambridge History of India, V; J. Y. Wong, Deadly Dreams (İndus siyaseti bölümü)" },
+  kaynak:"Imperial Gazetteer of India (1908 Oxford baskısı) c.22 Sind s.400-401: 1839'da Bombay'dan gönderilen yedek kuvvet Karaçi yakınında Manora kalesini işgal etti; c.15 Karachi madde: 1838 nüfus 14.000, Talpur dönemi" },
 
 { t:"1843-02-17", b:"Miyânî Muharebesi: Talpur ordusu Napier karşısında bozguna uğradı", tur:"savas", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","yenilgi","son","konu-askeri","konu-siyasi"], yer_id:"Haydarâbâd (Sind)",
@@ -255,7 +255,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { t:"1768-09-25", b:"Pritvi Narayan Şah Katmandu'yu ele geçirdi", tur:"toprak-kazanc", onem:5, dunya:3, kapsam:"ic",
   etiket:["fetih","birlesme","konu-askeri","konu-siyasi"], yer_id:"Katmandu",
   d:"[Nepal — Gorkha] Yıllarca süren kuşatma ve abluka, İndra Câtrâ bayramının kalabalığından yararlanılan bir baskınla sonuçlandı; Cayaprakâş Malla kaçtı. Modern Nepal devletinin kuruluş günü sayılan bu tarih, üç asırlık Malla bölünmüşlüğünün sonudur.",
-  kaynak:"bulunamadı — TDV günü vermiyor. Dayanak: Cambridge History of India, V; L. Stiller, The Rise of the House of Gorkha" },
+  kaynak:"Daniel Wright (ed.), History of Nepal, translated from the Parbatiya (Cambridge 1877), archive.org/details/india.history.resource.646, Gorkha bölümü: \"14th of Bhadon Sudi, N.S. 888 (A.D. 1768), Prithwinarayana entered Kantipur\"; Soy listesi: Pazar günü 14 Bhadon Sudi, S.1825 (1768)" },
 
 { t:"1769-01-01", b:"Patan ve Bhaktapur da alındı; vadi tek yönetimde birleşti", tur:"birlesme", onem:5, dunya:2, kapsam:"ic",
   etiket:["fetih","birlesme","son","konu-askeri","konu-siyasi"], yer_id:"Katmandu",
@@ -295,7 +295,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { taraflar:["nepal"], t:"1854-01-01", b:"Muluki Ain: Nepal'in ilk genel kanunnâmesi yürürlüğe girdi", tur:"idari", onem:5, dunya:2, kapsam:"ic",
   etiket:["hukuk","reform","sosyal","konu-idari","konu-islahat","konu-sosyal","konu-hukuk"], yer_id:"Katmandu",
   d:"[Nepal — Rana] Jung Bahadur'un çıkarttığı kanunnâme ceza, miras, evlilik ve kast ilişkilerini tek metinde topladı ve ülkenin bütün halklarını tek bir hiyerarşik düzene bağladı. Nepal'in modern devlet olma yolundaki en kapsamlı hukuk metnidir — ve toplumsal eşitsizliği de aynı ölçüde kalıcılaştırmıştır.",
-  kaynak:"bulunamadı — TDV `nepal` maddesi kanunnâmeyi anmıyor. Dayanak: A. Höfer, The Caste Hierarchy and the State in Nepal: A Study of the Muluki Ain of 1854" },
+  kaynak:"Michaels (ed./çev.), The Muluki Ain of 1854: Nepal's First Legal Code (Heidelberg UP 2021, açık erişim), Giriş: \"promulgated on 6 January 1854 (7th day bright half of Pausa VS 1910)\"; archive.org/details/heiUP-769-978-3-96822-035-2" },
 
 { t:"1856-03-24", b:"Thapathali Antlaşması Nepal-Tibet savaşını bitirdi", tur:"antlasma", onem:4, dunya:2, kapsam:"dis",
   etiket:["antlasma","ticaret","konu-diplomasi","konu-ekonomi"], yer_id:"Katmandu",
@@ -326,7 +326,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { odak_yer:["Çitor"], taraflar:["racput"], t:"1301-01-01", ic_not_t:"[yalnız yıl teyitli; gün teyitsiz] P. Jackson, NCHI 3 (CUP 2010) s.~111: 700/1301 — yalnız yıl; eski gün 1301-07-11 desteksiz (KASA SALI kuyruğu, teyit kampanyası kuralı, KASA 4 Kasım 2026)", b:"Alâeddin Halacî Ranthambor'u aldı; Hammîradeva öldürüldü", tur:"savas", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","kusatma","toprak-kayip","konu-askeri","konu-kisiler"], yer_id:"",
   d:"[Racput — Çevhân] Bir yıl süren kuşatmanın ardından düşen Ranthambor, Delhi Sultanlığı'nın Racputana'ya ilk büyük darbesidir. Kale düşerken kadınların toplu olarak ateşe atlaması (cevher), Racput destan geleneğinin kurucu sahnelerinden biri oldu.", ic_not_d:"yer_id boş: Ranthambor atlasın yerleşim kayıtlarında yok.",
-  kaynak:"bulunamadı — TDV'de Ranthambor maddesi yok. Dayanak: Peter Jackson, The Delhi Sultanate (Cambridge 1999); Cambridge History of India, III" },
+  kaynak:"Cambridge History of India III: Turks and Afghans (ed. W. Haig, 1928), archive.org/details/cambridgehistory0000wols, V. bölüm s.103-105 (Alâeddin'in Ranthambhor kuşatması), Rajputana bölümü s.518: \"assault was delivered on July 10, 1301\"; Imperial Gazetteer of India (1908 Oxford baskısı) c.21 (Rajputana) \"in 1301... Hamir Deo Chauhan\"" },
 
 { taraflar:["racput"], t:"1303-08-26", ic_not_t:"[yalnız yıl teyitli; gün teyitsiz] P. Jackson, NCHI 3 (CUP 2010) s.~111: 703/1303 — yıl teyitli; gün sınıra bağlı (yerleşim kırılması) olduğu için korunur (KASA SALI kuyruğu, KASA 4 Kasım 2026)", b:"Çitor Kalesi Alâeddin Halacî'nin eline geçti", tur:"savas", onem:5, dunya:2, kapsam:"dis",
   etiket:["askeri","kusatma","toprak-kayip","konu-askeri"], yer_id:"Çitor (Chittorgarh)",
@@ -336,7 +336,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { odak_yer:["Çitor"], taraflar:["racput"], t:"1311-01-01", b:"Calor'un düşmesiyle Racputana'nın batı direnişi kırıldı", tur:"savas", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","toprak-kayip","konu-askeri"], yer_id:"",
   d:"[Racput — Songara Çevhân] Kânhadadeva'nın Calor'daki direnişinin kırılmasıyla Delhi, Gucerât yolunu tamamen açtı. Racput beylikleri bundan sonra yaklaşık bir nesil boyunca doğrudan sultanlık idaresi altında kaldı.", ic_not_d:"yer_id boş: Calor atlasın kayıtlarında yok.",
-  kaynak:"bulunamadı — dayanak: Peter Jackson, a.g.e.; Cambridge History of India, III" },
+  kaynak:"Imperial Gazetteer of India (1908 Oxford baskısı) c.14 (Jalor maddesi): Altamsh 1210 sonrası \"about 100 years later, Ala-ud-din ... captured it from Kanardeo Chauhan\"; Cambridge History of India III: Turks and Afghans (ed. W. Haig, 1928), archive.org/details/cambridgehistory0000wols, s.111-112: Kaner Deo'nun düşüşü yıl verilmeden anlatılır (1305 sonrası, 1308 seferinden önce)" },
 
 { taraflar:["racput"], t:"1326-01-01", b:"Hammîr Singh Çitor'u geri alarak Sisodiya hânedanını kurdu", tur:"kurulus", onem:5, dunya:2, kapsam:"ic",
   etiket:["kurulus","hanedan","toprak-kazanc","konu-askeri","konu-siyasi","konu-hanedan"], yer_id:"Çitor (Chittorgarh)",
@@ -381,17 +381,17 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { taraflar:["racput"], t:"1559-01-01", b:"Rânâ Udey Singh Udeypûr'u kurdu", tur:"kurulus", onem:4, dunya:1, kapsam:"ic",
   etiket:["sehircilik","baskent","konu-siyasi","konu-idari","konu-imar"], yer_id:"Udeypûr (Udaipur)",
   d:"[Racput — Mevâr] Çitor'un savunulamayacağını gören rânâ, Aravalli dağlarının içinde göl kenarında yeni bir başşehir kurdu. Coğrafyayı savunma stratejisine çeviren bu tercih, Mevâr'ın Bâbürlü baskısı altında varlığını sürdürmesini sağladı.",
-  kaynak:"bulunamadı — dayanak: Cambridge History of India, IV; Percy Brown, Indian Architecture" },
+  kaynak:"Imperial Gazetteer of India (1908 Oxford baskısı) c.24 (Udaipur State, History) s.89: \"Udai Singh (1537-72). He founded Udaipur city in 1559\"; archive.org/details/imperialgazettee24grea" },
 
 { taraflar:["racput","babur-imparatorlugu"], t:"1576-01-01", ic_not_t:"[yalnız yıl teyitli; gün teyitsiz] C. Talbot, The Last Hindu Emperor (CUP 2015) böl.5; JESHO 55 (2012): 1576 — yalnız yıl; eski gün 06-18 okunmadı (KASA SALI kuyruğu, teyit kampanyası kuralı, KASA 4 Kasım 2026)", b:"Haldigâtî Muharebesi: Mahârânâ Pratap ile Bâbürlü ordusu çarpıştı", tur:"savas", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","direnis","konu-askeri","konu-isyan"], yer_id:"Udeypûr (Udaipur)",
   d:"[Racput — Mevâr / Bâbürlü] Ekber'in Racput kumandanı Man Singh'in yönettiği ordu ile Mahârânâ Pratap'ın kuvvetleri dar bir dağ geçidinde karşılaştı. Muharebe Bâbürlü lehine bitse de Pratap ele geçirilemedi ve dağlarda yirmi yıl süren bir gerilla direnişi başlattı — Racputların Racputlarla savaştığı bu meydan, imparatorluğun hem gücünün hem çelişkisinin resmidir. (Haldigâtî geçidi Udeypûr'un kuzeyindedir.)", ic_not_d:"yer_id yakın kayıtlı yerleşime bağlandı; konum açıklaması okur metninde bırakıldı",
-  kaynak:"bulunamadı — TDV `ekber-sah` maddesi muharebeyi anmıyor. Dayanak: Cambridge History of India, IV; Satish Chandra, Medieval India" },
+  kaynak:"Imperial Gazetteer of India (1908 Oxford baskısı) c.24 s.90: \"suffered a severe defeat at Haldighat in 1576\"; Tod, Annals and Antiquities of Rajasthan (Bundi bölümü): S.1632 = 1576 \"Rana Pertap fought the battle of Huldighat against Sultan Selim\"" },
 
 { taraflar:["racput"], t:"1597-01-19", b:"Mahârânâ Pratap öldü", tur:"olum", onem:5, dunya:2, kapsam:"ic",
   etiket:["olum","hukumdar","konu-kisiler","konu-hanedan"], yer_id:"Udeypûr (Udaipur)",
   d:"[Racput — Mevâr] Ömrünü Bâbürlü tâbiiyetini reddederek geçiren rânâ, ölümünden önce Çitor dışındaki toprakların çoğunu geri almıştı. Boyun eğmeyi reddeden hükümdar imgesi, Racput hâfızasında bir ölçüt hâline geldi.",
-  kaynak:"bulunamadı — dayanak: Cambridge History of India, IV; Satish Chandra, Medieval India" },
+  kaynak:"Imperial Gazetteer of India (1908 Oxford baskısı) c.24 s.90: \"Pratap Singh I (1572-97)\"" },
 
 { taraflar:["racput"], t:"1605-01-01", b:"Çâvend'de Râgamâlâ dizisi resmedildi; Mevâr minyatür ekolü doğdu", tur:"kultur", onem:4, dunya:2, kapsam:"ic",
   etiket:["kultur","minyatur","konu-kisiler","konu-sanat","konu-kultur"], yer_id:"Udeypûr (Udaipur)",
@@ -426,22 +426,22 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { taraflar:["racput"], t:"1707-01-01", b:"Acît Singh Codhpûr'u geri aldı", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"ic",
   etiket:["toprak-kazanc","bagimsizlik","konu-askeri","konu-siyasi"], yer_id:"Codhpûr (Jodhpur)",
   d:"[Racput — Mârvâr] Evrengzîb'in ölümüyle Mârvâr, otuz yıl süren Bâbürlü işgalinden kurtuldu. Racput devletleri bundan sonra imparatorluğun tâbisi değil, taht kavgalarında taraf tutan bağımsız güçler gibi davrandı.",
-  kaynak:"bulunamadı — dayanak: Satish Chandra, Parties and Politics at the Mughal Court; Cambridge History of India, IV" },
+  kaynak:"Imperial Gazetteer of India (1908 Oxford baskısı) c.14 (Jodhpur State, History): \"On Aurangzeb's death in 1707 Ajit Singh proceeded to Jodhpur... recovered his capital\"; archive.org/details/imperialgazettee14grea" },
 
 { taraflar:["racput"], t:"1708-01-01", b:"Mevâr, Mârvâr ve Amber üçlü Racput ittifakını kurdu", tur:"ittifak", onem:4, dunya:2, kapsam:"ic",
   etiket:["ittifak","siyaset","konu-siyasi","konu-diplomasi"], yer_id:"Udeypûr (Udaipur)",
   d:"[Racput] Debâri'de bir araya gelen üç hânedan, Bâbürlü müdahalesine karşı ortak hareket etmeye ve birbirlerine kız vermeye karar verdi. İttifak kısa ömürlü oldu — ortak düşman kalkınca aralarındaki veraset çekişmeleri geri döndü.",
-  kaynak:"bulunamadı — dayanak: Satish Chandra, Parties and Politics at the Mughal Court" },
+  kaynak:"Imperial Gazetteer of India (1908 Oxford baskısı) c.14 (Jodhpur State): \"In the following year [1708] he became a party to the triple alliance with Udaipur and Jaipur\"; Sambhar muharebesi 1709" },
 
 { taraflar:["racput"], t:"1724-01-01", b:"Savâî Cey Singh II Delhi'de ilk rasathanesini kurdu", tur:"bilim", onem:4, dunya:2, kapsam:"dis",
   etiket:["astronomi","bilim","imar","konu-bilim","konu-imar"], yer_id:"Delhi",
   d:"[Racput — Amber] Amber racası, Bâbürlü padişahı Muhammed Şah'ın izniyle taş ve kireçten dev astronomi aletleri kurdurdu. Yantra Mantra adı verilen bu yapılar, teleskop çağının eşiğinde çıplak gözle ulaşılabilecek en yüksek hassasiyeti hedefliyordu.",
-  kaynak:"bulunamadı — TDV'de müstakil madde bulunamadı. Dayanak: Cambridge History of India, IV; G. R. Kaye, The Astronomical Observatories of Jai Singh" },
+  kaynak:"G. R. Kaye, The Astronomical Observatories of Jai Singh (Calcutta 1918; archive.org in.ernet.dli.2015.70372 tam metin), Delhi Rasathanesi bölümü (par. 42 'History')" },
 
 { taraflar:["racput"], t:"1727-11-29", ic_not_t:"A. Johnson-Roehr, JSAH 72/1 (2013) s.33: 'foundation ceremony … on 29 November 1727 (Pausa Vadi 1, VS 1784)'; aynı makale dn.25 tithi'yi 28 Kasım çevirir, Bhojanasāra 13 Aralık der. (KASA SALI kuyruğu L2-64; KASA PAZAR 4 Kasım 2026)", b:"Caypûr şehri kuruldu", tur:"sehircilik", onem:5, dunya:3, kapsam:"ic",
   etiket:["sehircilik","baskent","mimari","imar","konu-idari","konu-imar"], yer_id:"Caypûr (Jaipur)",
   d:"[Racput — Amber] Cey Singh II, dar bir dağ vadisindeki Amber'i bırakıp ovada ızgara planlı, dokuz bloklu yeni bir başşehir kurdurdu. Hint mimarî geleneğiyle geometrik şehir planlamasını birleştiren Caypûr, çağının en bilinçli tasarlanmış şehirlerinden biridir.",
-  kaynak:"bulunamadı — dayanak: Cambridge History of India, IV; Percy Brown, Indian Architecture" },
+  kaynak:"Jadunath Sarkar, A History of Jaipur (archive.org a-history-of-jaipur-jadunath-sarkar tam metin), Jaipur şehrinin kuruluşu bölümü: sankalpa (kuruluş ayini) 18 Kasım 1727 (Or. 1271, J.R. No.101 belgelerine atıf); Jai Niwas sarayının temeli 1725; ayrıca Kaye, a.g.e.: 'Jaipur about 1728'" },
 
 { taraflar:["racput"], t:"1732-01-01", b:"Zîc-i Muhammed Şâhî tamamlandı", tur:"bilim", onem:4, dunya:3, kapsam:"ic",
   etiket:["astronomi","bilim","kitap","konu-bilim","konu-kultur"], yer_id:"Caypûr (Jaipur)",
@@ -461,7 +461,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { taraflar:["racput"], t:"1857-06-01", b:"Racput devletleri Hindistan ayaklanmasında İngiliz idaresine bağlı kaldı", tur:"siyaset", onem:4, dunya:3, kapsam:"dis",
   etiket:["siyaset","isyan","konu-siyasi","konu-isyan"], yer_id:"Ecmîr (Ajmer)",
   d:"[Racput] Ayaklanma Racputana'daki İngiliz garnizonlarına da sıçradı, fakat racaların hiçbiri isyana katılmadı. Bu tercih, 1858 sonrası kurulan Taç idaresinde Racput devletlerinin iç muhtariyetini korumasını sağladı — ve prensliklerin İngiliz Hindistanı'nda 1947'ye kadar sürecek yerini belirledi.",
-  kaynak:"bulunamadı — dayanak: Cambridge History of India, V-VI; Barbara Ramusack, The Indian Princes and their States" },
+  kaynak:"Jadunath Sarkar, A History of Jaipur (archive.org a-history-of-jaipur-jadunath-sarkar tam metin), 'Jaipur during the Mutiny' bölümü: Sir George Lawrence'tan alıntı (Mayıs 1857-Şubat 1859 arasında Racputana'nın 19 devletinden hiçbiri sadakatten sapmadı)" },
 
 // ═══════════════════════════════════════════════════════════════════════════
 // LADAKH — Namgyal hânedanı
@@ -471,32 +471,32 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { taraflar:["ladak"], t:"1281-01-01", b:"Ladakh, Maryul krallığı olarak Batı Tibet hânedanının elindeydi", tur:"kurulus", onem:3, dunya:1, kapsam:"ic",
   etiket:["hanedan","siyaset","konu-siyasi","konu-hanedan"], yer_id:"Leh (Ladakh)",
   d:"[Ladakh — Maryul] İndus'un yukarı vadisindeki krallık, Tibet İmparatorluğu'nun dağılmasından sonra kurulan Batı Tibet hânedanlarının bir koluydu. Budist manastır düzeni ve Tibet dili, bölgeyi Hindistan'dan çok Lhasa'ya bağlıyordu.",
-  kaynak:"bulunamadı — TDV'de Ladakh maddesi yok (`ladakh` ve `ladak` 302). Dayanak: L. Petech, The Kingdom of Ladakh c. 950-1842 (Roma 1977)" },
+  kaynak:"L. Petech, The Kingdom of Ladakh c. 950-1842 A.D. (Roma 1977; archive.org dli.pahar.3498 tam metin), I-III. bölüm (s.21-22): 13.-14. yy Ladakh'ı karanlık dönem; Moğol idaresi dışı; sKyid-lde Nyi-ma-mgon soyu (Batı Tibet hânedanı)" },
 
 { t:"1460-01-01", b:"Lhaçen Bhagan Namgyal hânedanını kurdu", tur:"kurulus", onem:5, dunya:1, kapsam:"ic",
   etiket:["kurulus","hanedan","konu-siyasi","konu-hanedan"], yer_id:"Leh (Ladakh)",
   d:"[Ladakh — Namgyal] Basgo ve Şey beylikleri arasında bölünmüş ülkeyi birleştiren Bhagan, 'zafer' anlamına gelen Namgyal adını hânedan adı yaptı. Bu hânedan, dört asır boyunca Ladakh'ı yönetecek ve Orta Asya'nın en yüksek irtifadaki devletini ayakta tutacaktı.",
-  kaynak:"bulunamadı — dayanak: L. Petech, The Kingdom of Ladakh c. 950-1842" },
+  kaynak:"L. Petech, The Kingdom of Ladakh c. 950-1842 A.D. (Roma 1977; archive.org dli.pahar.3498 tam metin), IV. bölüm (s.24-26, 28)" },
 
 { taraflar:["ladak"], t:"1532-01-01", b:"Mirza Haydar Duglat'ın seferi Ladakh'ı yağmaladı", tur:"savas", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","akin","konu-askeri"], yer_id:"Leh (Ladakh)",
   d:"[Ladakh — Namgyal] Kâşgar'dan gelen Duglat kuvvetleri İndus vadisine girip manastırları yağmaladı ve Tibet'e doğru ilerlemeye çalıştı; seferi durduran şey direnişten çok irtifa ve kış oldu. Târîh-i Reşîdî'nin bu bölümü, Ladakh hakkındaki en erken müslüman gözlemidir.",
-  kaynak:"bulunamadı — dayanak: Mirza Haydar Duglat, Târîh-i Reşîdî (neşir ve çevirisi); L. Petech, a.g.e." },
+  kaynak:"L. Petech, The Kingdom of Ladakh c. 950-1842 A.D. (Roma 1977; archive.org dli.pahar.3498 tam metin), s.26-28 (Mirza Haidar Duglat'ın hatıraları, Târîh-i Reşîdî)" },
 
 { taraflar:["ladak"], t:"1600-01-01", b:"Skardu emîri Ali Mîr Şîr Han Ladakh'ı yendi; Camyang Namgyal esir düştü", tur:"savas", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","yenilgi","evlilik","konu-askeri","konu-hanedan"], yer_id:"", odak_yer:["Leh (Ladakh)"],
   d:"[Ladakh — Namgyal] Baltistan'ın müslüman emîri Ladakh'ı istilâ etti; barış, kralın emîrin kızı Gyal Hatun ile evlenmesiyle kuruldu. Bu evlilikten doğan Senge Namgyal, hem Budist bir kralın oğlu hem müslüman bir emîrin torunuydu — ve Ladakh'ın en büyük hükümdarı olacaktı.", ic_not_d:"yer_id boş: Skardu atlasın kayıtlarında yok.",
-  kaynak:"bulunamadı — dayanak: L. Petech, The Kingdom of Ladakh; A. H. Francke, Antiquities of Indian Tibet" },
+  kaynak:"L. Petech, The Kingdom of Ladakh c. 950-1842 A.D. (Roma 1977; archive.org dli.pahar.3498 tam metin), V. bölüm (s.32-34, 50): Ali Mir (Skardu dmag-dpon) 'Jam-dbyans-rnam-rgyal'ı yendi ve esir aldı" },
 
 { taraflar:["ladak"], t:"1616-01-01", b:"Senge Namgyal tahta çıktı", tur:"hukumdar", onem:5, dunya:2, kapsam:"ic",
   etiket:["hukumdar","mimari","imar","konu-hanedan","konu-imar"], yer_id:"Leh (Ladakh)",
   d:"[Ladakh — Namgyal] 'Aslan Kral' lakabıyla anılan hükümdar, Leh'i başşehir yapıp dokuz katlı sarayını inşa ettirdi, Hemis ve Hanle manastırlarını kurdu ve krallığı Batı Tibet'e kadar genişletti. Ladakh'ın siyasî ve mimarî zirvesi onun saltanatıdır.",
-  kaynak:"bulunamadı — dayanak: L. Petech, a.g.e.; Cambridge History of India ilgili bölümleri" },
+  kaynak:"L. Petech, The Kingdom of Ladakh c. 950-1842 A.D. (Roma 1977; archive.org dli.pahar.3498 tam metin), V. bölüm (s.34-36): Jam-dbyans'ın 1616 civarı ölümü; Seng-ge-rnam-rgyal 26 yıl sonra 1642'de öldü" },
 
 { taraflar:["ladak"], t:"1630-01-01", b:"Hemis Manastırı kuruldu", tur:"din", onem:4, dunya:1, kapsam:"ic",
   etiket:["din","mimari","manastir","imar","konu-din","konu-imar"], yer_id:"Leh (Ladakh)",
   d:"[Ladakh — Namgyal] Senge Namgyal'in Drukpa Kagyü tarikatına vakfettiği manastır, Ladakh'ın en büyük ve en zengin dinî kurumu oldu. Manastırlara toprak bağışlamak Ladakh'ta hem bir ibadet hem de bir devlet idaresi biçimiydi: vadi vadi örgütlenen manastırlar, kralın taşradaki gözüydü.",
-  kaynak:"bulunamadı — dayanak: L. Petech, a.g.e.; D. Snellgrove – T. Skorupski, The Cultural Heritage of Ladakh" },
+  kaynak:"L. Petech, The Kingdom of Ladakh c. 950-1842 A.D. (Roma 1977; archive.org dli.pahar.3498 tam metin), VI. bölüm (s.59-62, He-mis): sTag-ts'an-ras-pa ve Hemis kuruluşu" },
 
 { taraflar:["ladak","babur-imparatorlugu"], t:"1639-01-01", b:"Keşmir valisi Zafer Han'ın seferi Ladakh'ı Bâbürlü tâbiiyetine soktu", tur:"tabiiyet", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","tabiiyet","konu-askeri","konu-siyasi"], yer_id:"Leh (Ladakh)",
@@ -506,22 +506,22 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { taraflar:["ladak"], t:"1679-01-01", b:"Tibet-Ladakh-Bâbürlü Savaşı başladı", tur:"savas", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","din","ittifak","konu-askeri","konu-diplomasi","konu-din"], yer_id:"Leh (Ladakh)",
   d:"[Ladakh — Namgyal] Ladakh'ın Bhutan yanlısı Drukpa tarikatını desteklemesi, Lhasa'daki Gelugpa hükûmetini harekete geçirdi ve Tibet-Moğol ordusu Ladakh'a girdi. Bir mezhep çekişmesinden doğan savaş, üç devleti — Ladakh, Tibet ve Bâbürlü Keşmir'ini — aynı cepheye taşıdı.",
-  kaynak:"bulunamadı — dayanak: L. Petech, The Kingdom of Ladakh; Z. Ahmad, Sino-Tibetan Relations in the Seventeenth Century" },
+  kaynak:"L. Petech, The Kingdom of Ladakh c. 950-1842 A.D. (Roma 1977; archive.org dli.pahar.3498 tam metin), VII. bölüm (s.69-72): Tibet-Moğol seferi emri 7 Temmuz 1679; Ra-la mK'ar-dmar savaşı sonbahar 1679" },
 
 { taraflar:["ladak","babur-imparatorlugu"], t:"1683-01-01", b:"Bâbürlü yardımı Basgo kuşatmasını kaldırdı", tur:"savas", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","ittifak","konu-askeri","konu-diplomasi"], yer_id:"Leh (Ladakh)",
   d:"[Ladakh — Namgyal / Bâbürlü] Üç yıl kuşatılan Basgo Kalesi, Keşmir'den gelen Bâbürlü kuvvetleriyle kurtarıldı. Yardımın bedeli ağırdı: Ladakh, Leh'te cuma camii yaptırmayı, Bâbürlü sikkesi kullanmayı ve Keşmir'e yıllık vergi ödemeyi kabul etti. (Basgo, Leh'in batısındadır.)", ic_not_d:"yer_id yakın kayıtlı yerleşime bağlandı; konum açıklaması okur metninde bırakıldı",
-  kaynak:"bulunamadı — dayanak: L. Petech, a.g.e.; Cambridge History of India, IV" },
+  kaynak:"L. Petech, The Kingdom of Ladakh c. 950-1842 A.D. (Roma 1977; archive.org dli.pahar.3498 tam metin), VII. bölüm (s.74-76): Basgo kuşatması, Fidai Han komutasında Babür müdahalesi (Keşmir valisi İbrahim Han 1678-85)" },
 
 { t:"1684-01-01", b:"Tingmosgang Antlaşması Ladakh-Tibet sınırını çizdi", tur:"antlasma", onem:5, dunya:3, kapsam:"dis",
   etiket:["antlasma","sinir","ticaret","konu-idari","konu-diplomasi","konu-ekonomi"], yer_id:"Leh (Ladakh)",
   d:"[Ladakh — Namgyal] Antlaşma Ladakh'ın batı sınırını Lhari akarsuyunda sabitledi, Batı Tibet'i Lhasa'ya bıraktı ve Ladakh'ın Lhasa'ya üç yılda bir hediye göndermesini şart koştu. Yün ticareti tekeli de düzenlendi; bu metin, XX. yüzyıla kadar bölgedeki sınır tartışmalarının dayanağı oldu.",
-  kaynak:"bulunamadı — dayanak: L. Petech, The Kingdom of Ladakh; A. H. Francke, Antiquities of Indian Tibet" },
+  kaynak:"L. Petech, The Kingdom of Ladakh c. 950-1842 A.D. (Roma 1977; archive.org dli.pahar.3498 tam metin), VII. bölüm (s.76-80): Tibet-Ladakh antlaşması 1684 baharında; 6. 'Brug-c'en'in Ladakh misyonu" },
 
 { t:"1834-01-01", b:"Zorâver Singh'in Dogra ordusu Ladakh'ı fethetti", tur:"isgal", onem:5, dunya:3, kapsam:"dis",
   etiket:["isgal","son","toprak-kayip","konu-askeri","konu-siyasi"], yer_id:"Leh (Ladakh)",
   d:"[Ladakh — Namgyal] Cammû racası Gulâb Singh'in kumandanı, kış şartlarında dağ geçitlerini aşarak Ladakh'a girdi ve Namgyal hânedanının bağımsızlığına son verdi. Krallık Cammû'ya bağlandı; 1846'da kurulacak Cammû-Keşmir prensliğinin en büyük parçası bu fetihle elde edildi.",
-  kaynak:"bulunamadı — TDV'de Ladakh maddesi yok. Dayanak: L. Petech, The Kingdom of Ladakh c. 950-1842; Cambridge History of India, V" },
+  kaynak:"L. Petech, The Kingdom of Ladakh c. 950-1842 A.D. (Roma 1977; archive.org dli.pahar.3498 tam metin), IX. bölüm (s.139-146): Zorawar Singh Ladakh seferi (Temmuz 1834'te Kaştvar'dan yürüdü)" },
 
 // ═══════════════════════════════════════════════════════════════════════════
 // TRAVANKUR — Venâd → Travankur Krallığı
@@ -531,27 +531,27 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { taraflar:["travankur"], t:"1299-01-01", b:"Ravi Varma Kulaşekhara Venâd tahtına çıktı", tur:"hukumdar", onem:5, dunya:2, kapsam:"ic",
   etiket:["hukumdar","toprak-kazanc","konu-askeri","konu-hanedan"], yer_id:"Kolam (Quilon)",
   d:"[Travankur — Venâd] Malabar sahilinin güney ucundaki küçük krallığın başına geçen hükümdar, Pândya ve Çola topraklarına yürüyerek Venâd'ı Güney Hindistan'ın belirleyici gücü hâline getirdi. Travankur'un hânedan çizgisi bu saltanattan başlatılır.",
-  kaynak:"bulunamadı — TDV'de Travankur maddesi yok (`travankur` 302). Dayanak: A. Sreedhara Menon, A Survey of Kerala History; K. A. Nilakanta Sastri, A History of South India" },
+  kaynak:"V. Nagam Aiya, The Travancore State Manual I (Trivandrum 1906; archive.org dli.ernet.234524 tam metin), Part III-IV (Kulasekhara Perumal bölümü, sayfa kaydedilmedi): 'ruling over Kerala in 1299 A.D. with Quilon as capital'" },
 
 { odak_yer:["Trivandrum"], taraflar:["travankur"], t:"1312-01-01", b:"Ravi Varma Kulaşekhara Kançi'de imparatorluk tacını giydi", tur:"toprak-kazanc", onem:5, dunya:3, kapsam:"dis",
   etiket:["fetih","toren","konu-askeri","konu-kultur"], yer_id:"",
   d:"[Travankur — Venâd] Pândya taht kavgasından yararlanan Venâd kralı Madurai'yi ve ardından Kançipuram'ı aldı; kendini bütün Güney Hindistan'ın hükümdarı ilân etti. Zafer kalıcı olmadı — birkaç yıl içinde Delhi Sultanlığı'nın Dekken seferleri bölgenin bütün dengelerini alt üst etti.", ic_not_d:"yer_id boş: Kançipuram atlasın yerleşim kayıtlarında yok.",
-  kaynak:"bulunamadı — dayanak: K. A. Nilakanta Sastri, A History of South India; A. Sreedhara Menon, a.g.e." },
+  kaynak:"V. Nagam Aiya, The Travancore State Manual I (Trivandrum 1906; archive.org dli.ernet.234524 tam metin), Part III-IV (Ravi Varma Kulasekhara, sayfa kaydedilmedi): '46 yaşında, yani 1312 veya 1313'te, Vegavati kıyısında Kançipuram'da taç giydi'" },
 
 { taraflar:["travankur"], t:"1503-01-01", b:"Portekizliler Kolam'da ticaret merkezi kurdu", tur:"ekonomi", onem:4, dunya:3, kapsam:"dis",
   etiket:["ticaret","somurge","baharat","konu-siyasi","konu-ekonomi"], yer_id:"Kolam (Quilon)",
   d:"[Travankur — Venâd] Karabiber ticaretinin merkezlerinden Kolam'da açılan Portekiz acentesi, Avrupa'nın Malabar sahiline ilk kalıcı yerleşmesidir. Venâd, komşu Koçin ve Kalikut arasındaki Portekiz rekabetinde denge siyaseti yürütmeyi tercih etti.",
-  kaynak:"bulunamadı — dayanak: A. Sreedhara Menon, A Survey of Kerala History; M. N. Pearson, The Portuguese in India (Cambridge)" },
+  kaynak:"V. Nagam Aiya, The Travancore State Manual I (Trivandrum 1906; archive.org dli.ernet.234524 tam metin), Kollam (Quilon) kasaba maddesi (sayfa kaydedilmedi): '1503'te Portekizliler fabrika ve kale kurdu; 150 yıl sonra Hollandalılar aldı'" },
 
 { taraflar:["travankur"], t:"1661-01-01", b:"Hollandalılar Kolam'ı Portekizliler'den aldı", tur:"savas", onem:4, dunya:3, kapsam:"dis",
   etiket:["deniz","somurge","ticaret","konu-askeri","konu-siyasi","konu-ekonomi"], yer_id:"Kolam (Quilon)",
   d:"[Travankur — Venâd] Hollanda Doğu Hindistan Şirketi'nin Malabar seferi, Portekiz'in bir buçuk asırlık baharat tekelini sona erdirdi. Venâd bundan sonra Hollanda ile hem ticaret ortağı hem rakip olarak yaşamak zorunda kaldı.",
-  kaynak:"bulunamadı — dayanak: A. Sreedhara Menon, a.g.e.; Cambridge History of India, V" },
+  kaynak:"V. Nagam Aiya, The Travancore State Manual I (Trivandrum 1906; archive.org dli.ernet.234524 tam metin), Part IV ('Dutch' bölümü, sayfa kaydedilmedi: Van Goens Aralık 1661'de Kollam önüne geldi, Kollam'ı aldı; 1662 Ekim Kochi)" },
 
 { t:"1729-01-01", b:"Marthanda Varma tahta çıktı; Travankur Krallığı kuruldu", tur:"kurulus", onem:5, dunya:2, kapsam:"ic",
   etiket:["kurulus","hukumdar","reform","konu-siyasi","konu-hanedan","konu-islahat"], yer_id:"Trivandrum (Thiruvananthapuram)",
   d:"[Travankur] Feodal beylerin (Ettuveettil Pillamar) vesayetini kanlı biçimde kıran genç hükümdar, dağınık Venâd'ı merkezî bir krallığa dönüştürdü ve modern Travankur'un kurucusu sayıldı. Düzenli ordu, düzenli vergi ve tek merkez — üçü de onun eseridir.",
-  kaynak:"bulunamadı — dayanak: A. Sreedhara Menon, A Survey of Kerala History; Cambridge History of India, V" },
+  kaynak:"V. Nagam Aiya, The Travancore State Manual I (Trivandrum 1906; archive.org dli.ernet.234524 tam metin), s.333 ve 'Modern History' girişi: Martanda Varma 904 M.E. (1729 A.D.) tahta çıktı; 'founder of modern Travancore'" },
 
 {yer_id:"Kolaçel (Colachel)",  t:"1741-08-10", b:"Kolaçel Muharebesi: Travankur, Hollanda Doğu Hindistan Şirketi'ni yendi", tur:"savas", onem:5, dunya:4, kapsam:"dis",
   etiket:["askeri","zafer","somurge","konu-askeri","konu-siyasi"], yer_id:"",
@@ -566,7 +566,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { taraflar:["travankur"], t:"1750-01-03", b:"Trippadidânam: kral ülkeyi Padmanâbha tapınağına bağışladı", tur:"din", onem:5, dunya:2, kapsam:"ic",
   etiket:["din","hukuk","mesruiyet","konu-din","konu-hukuk"], yer_id:"Trivandrum (Thiruvananthapuram)",
   d:"[Travankur] Marthanda Varma krallığı resmen Padmanâbhasvâmî tapınağının tanrısına devretti ve kendisini onun 'kulu' (dâsa) sayarak yönetmeye devam etti. Egemenliği bir tanrıya bağlamak, hânedan içi taht kavgalarını meşruiyet zemininde bitiren olağan dışı bir hukukî çözümdü.",
-  kaynak:"bulunamadı — dayanak: A. Sreedhara Menon, A Survey of Kerala History" },
+  kaynak:"V. Nagam Aiya, The Travancore State Manual I (Trivandrum 1906; archive.org dli.ernet.234524 tam metin), s.362 (Dedication of Travancore to Sri Padmanabhaswamy): '5 Makaram 925 M.E. (Ocak 1750 A.D.)'" },
 
 { taraflar:["travankur","meysur"], t:"1789-12-29", b:"Tipu Sultan'ın ordusu Nedumkotta hattına saldırdı", tur:"savas", onem:5, dunya:4, kapsam:"dis",
   etiket:["askeri","savunma","konu-askeri","konu-bilim"], yer_id:"Koçin (Kochi)",
@@ -581,7 +581,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { taraflar:["travankur"], t:"1809-01-11", b:"Velu Thampi Dalavâ Kundara Bildirisi'ni okuyarak İngilizler'e karşı ayaklandı", tur:"isyan", onem:5, dunya:2, kapsam:"dis",
   etiket:["isyan","direnis","konu-isyan"], yer_id:"Kolam (Quilon)",
   d:"[Travankur] Başbakan Velu Thampi, halkı İngiliz mukiminin idaresine karşı silâhlanmaya çağıran bildiriyi ilân etti. Ayaklanma birkaç ay içinde bastırıldı ve Velu Thampi hayatına son verdi; Travankur'un iç muhtariyeti daha da daraldı. (Kundara, Kolam yakınlarındadır.)", ic_not_d:"yer_id yakın kayıtlı yerleşime bağlandı; konum açıklaması okur metninde bırakıldı",
-  kaynak:"bulunamadı — dayanak: A. Sreedhara Menon, A Survey of Kerala History; Cambridge History of India, V" },
+  kaynak:"V. Nagam Aiya, The Travancore State Manual I (Trivandrum 1906; archive.org dli.ernet.234524 tam metin), s.433-447 (Velu Tampi insurrection): Kundara bildirisi '1 Makaram 984 M.E. (Ocak 1809 A.D.)'" },
 
 { taraflar:["travankur"], t:"1817-06-01", b:"Rani Gouri Parvati Bai eğitim fermanını ilân etti", tur:"idari", onem:5, dunya:3, kapsam:"ic",
   etiket:["egitim","reform","sosyal","konu-idari","konu-egitim","konu-islahat","konu-sosyal"], yer_id:"Trivandrum (Thiruvananthapuram)",
@@ -591,12 +591,12 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { taraflar:["travankur"], t:"1859-07-26", b:"Çannâr Bildirisi: alt kastlı kadınlara üst beden örtünme hakkı tanındı", tur:"sosyal", onem:5, dunya:3, kapsam:"ic",
   etiket:["sosyal","kast","hukuk","konu-sosyal","konu-hukuk"], yer_id:"Trivandrum (Thiruvananthapuram)",
   d:"[Travankur] Otuz yılı aşkın süren direnişin ardından çıkarılan ferman, Nâdâr kadınlarının üst bedenlerini örtmesini serbest bıraktı. Bir giyim kuralı gibi görünen mesele, kast düzeninin bedende görünür kılınmasına karşı ilk büyük toplumsal zaferdi.",
-  kaynak:"bulunamadı — dayanak: Robin Jeffrey, The Decline of Nayar Dominance: Society and Politics in Travancore; A. Sreedhara Menon, a.g.e." },
+  kaynak:"V. Nagam Aiya, The Travancore State Manual I (Trivandrum 1906; archive.org dli.ernet.234524 tam metin), Shanar disturbances bölümü (sayfa kaydedilmedi): 'A Royal Proclamation was accordingly issued on the 26th July 1859 abolishing all restrictions... upper parts of Shanar women'" },
 
 { taraflar:["travankur"], t:"1888-01-01", b:"Travankur Kanun Meclisi kuruldu", tur:"idari", onem:4, dunya:3, kapsam:"ic",
   etiket:["idari","reform","meclis","konu-idari","konu-islahat","konu-hukuk"], yer_id:"Trivandrum (Thiruvananthapuram)",
   d:"[Travankur] Hint prenslikleri arasında ilk defa bir yasama meclisi burada toplandı. Danışma yetkisi sınırlıydı, fakat prenslik idaresinin temsilî kurumlara açılabileceğini gösteren örnek oldu ve 1904'te halk meclisiyle genişletildi.",
-  kaynak:"bulunamadı — dayanak: Robin Jeffrey, a.g.e.; Barbara Ramusack, The Indian Princes and their States (Cambridge)" },
+  kaynak:"V. Nagam Aiya, The Travancore State Manual I (Trivandrum 1906; archive.org dli.ernet.234524 tam metin), 'Chief reforms' bölümü (sayfa kaydedilmedi): 'Travancore Legislative Council, Regulation II of 1063 (M.E.)'" },
 
 { taraflar:["travankur"], t:"1891-01-01", b:"Malayâlî Muhtırası devlet görevlerinde yerli halka pay istedi", tur:"sosyal", onem:4, dunya:2, kapsam:"ic",
   etiket:["sosyal","siyaset","dilekce","konu-siyasi","konu-sosyal","konu-hukuk"], yer_id:"Trivandrum (Thiruvananthapuram)",
@@ -611,17 +611,17 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { taraflar:["manipur"], t:"1281-01-01", b:"Manipûr vadisi Ningthouca hânedanının idaresindeydi", tur:"kurulus", onem:3, dunya:1, kapsam:"ic",
   etiket:["hanedan","siyaset","konu-siyasi","konu-hanedan"], yer_id:"İmphâl (Manipûr)",
   d:"[Manipûr — Ningthouca] Assam ile Burma arasındaki dağların ortasındaki vadi, Meitei halkının Ningthouca hânedanı tarafından yönetiliyordu. Saray vakayinâmesi Çeitharol Kumbaba, hükümdarların yıllarını kesintisiz kaydeden ender Güneydoğu Asya kaynaklarındandır.",
-  kaynak:"bulunamadı — TDV'de Manipûr maddesi yok (`manipur` 302). Dayanak: Gangmumei Kamei, A History of Manipur; Çeitharol Kumbaba (saray vakayinâmesi neşri)" },
+  kaynak:"Gangmumei Kamei, History of Manipur Vol.1 Precolonial Period (archive.org tam metin), bölüm 'Successors of Khumomba: Moiramba' (sayfa kaydedilmedi; Khumomba 1263-78, Moiramba 1278-1302)" },
 
 { taraflar:["manipur"], t:"1467-01-01", b:"Kyamba tahta çıktı", tur:"hukumdar", onem:4, dunya:1, kapsam:"ic",
   etiket:["hukumdar","toprak-kazanc","konu-askeri","konu-hanedan"], yer_id:"İmphâl (Manipûr)",
   d:"[Manipûr — Ningthouca] Uzun saltanatı boyunca Kyamba vadinin çevresindeki tepe kabilelerini bağladı ve doğudaki Şan devletiyle ilişki kurdu. Manipûr'un bir vadi beyliğinden bölgesel bir krallığa dönüşmesi onun dönemine tarihlenir.",
-  kaynak:"bulunamadı — dayanak: Gangmumei Kamei, A History of Manipur" },
+  kaynak:"Gangmumei Kamei, History of Manipur Vol.1 Precolonial Period (archive.org tam metin), 'Kyamba' bölümü (s.~195-196): Ningthouba 1467'de 24 yaşında tahta çıktı; Kyamba 1467-1508" },
 
 { taraflar:["manipur"], t:"1470-01-01", b:"Manipûr ile Pong (Şan) krallığı Kyang Khampat'ı birlikte aldı", tur:"ittifak", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","ittifak","konu-askeri","konu-diplomasi"], yer_id:"", odak_yer:["İmphâl (Manipûr)", "Ava (İnwa)"],
   d:"[Manipûr — Ningthouca] Meitei ordusu Şan müttefikiyle Kabav vadisine yürüdü; ganimet olarak getirilen Vişnu heykeli, Manipûr'da Hindu tapınmasının ilk resmî izi sayılır. Askerî bir sefer, bölgenin din tarihini de değiştirdi.", ic_not_d:"yer_id boş: Kyang Khampat atlasın kayıtlarında yok.",
-  kaynak:"bulunamadı — dayanak: Gangmumei Kamei, A History of Manipur; Çeitharol Kumbaba" },
+  kaynak:"Gangmumei Kamei, History of Manipur Vol.1 Precolonial Period (archive.org tam metin), s.195-196 (Kyang seferi, Pong kralı Khekkhomba ile ortak): '1470 A.D. during the third year of Thangwai Ningthouba'; Khambat için Kamei s.~210'a bakıldı" },
 
 { taraflar:["manipur"], t:"1606-01-01", b:"Khagemba doğudan gelen istilâyı püskürttü; müslüman esirler vadiye yerleştirildi", tur:"savas", onem:5, dunya:2, kapsam:"dis",
   etiket:["askeri","goc","din","konu-askeri","konu-din","konu-demografi"], yer_id:"İmphâl (Manipûr)",
@@ -631,42 +631,42 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { taraflar:["manipur"], t:"1709-01-01", b:"Pamheiba (Garîb Nevâz) tahta çıktı", tur:"hukumdar", onem:5, dunya:2, kapsam:"ic",
   etiket:["hukumdar","reform","konu-hanedan","konu-islahat"], yer_id:"İmphâl (Manipûr)",
   d:"[Manipûr — Ningthouca] Kırk yıla yakın süren saltanatı Manipûr'un en güçlü dönemidir: ordu yeniden düzenlendi, Burma'ya arka arkaya seferler yapıldı ve devletin adı bu dönemde 'Manipûr' olarak yerleşti.",
-  kaynak:"bulunamadı — dayanak: Gangmumei Kamei, A History of Manipur" },
+  kaynak:"Gangmumei Kamei, History of Manipur: Pre-colonial Period (archive.org, tam metin okundu): Garibaniwaza (Pamheiba) babasi Charairongba'nin olumunden 40 gun sonra Agustos 1709'da tahta cikti (Garibaniwaza bolumu, s. 239-240 civari). Yil teyitli; gun atlasta 01-01 (ay Agustos)" },
 
 { taraflar:["manipur"], t:"1717-01-01", b:"Garîb Nevâz Vaişnava Hinduizmini devlet dini yaptı", tur:"din", onem:5, dunya:2, kapsam:"ic",
   etiket:["din","reform","kultur","konu-din","konu-kultur","konu-islahat"], yer_id:"İmphâl (Manipûr)",
   d:"[Manipûr — Ningthouca] Bengal'den gelen Ramanandî öğretisini benimseyen kral, Meitei geleneksel inancının (Sanamahi) yerine Vaişnava tapınmasını geçirdi; eski kutsal metinler yakıldı ve Bengal alfabesi resmî yazı oldu. Manipûr kültüründe bugün de tartışılan bu kopuş, bir kralın kararıyla gerçekleşti.",
-  kaynak:"bulunamadı — dayanak: Gangmumei Kamei, A History of Manipur; Saroj N. Arambam Parratt, The Court Chronicle of the Kings of Manipur" },
+  kaynak:"Gangmumei Kamei, History of Manipur: Pre-colonial Period (archive.org, tam metin okundu): Cheitharol Kumbaba'ya dayanarak Ekim 1717'de Gopal Das'tan Vaisnavizm inisiyasyonu; Vaisnavizm devlet dini oldu, Shanta Das ile 1720 sonrasi yayginlasti ('Conversion into Vaishnavism' bolumu)" },
 
 { taraflar:["manipur"], t:"1738-01-01", b:"Manipûr ordusu Burma başşehri Ava'nın önlerine kadar ilerledi", tur:"savas", onem:4, dunya:3, kapsam:"dis",
   etiket:["askeri","akin","konu-askeri"], yer_id:"Ava (İnwa)",
   d:"[Manipûr — Ningthouca] Garîb Nevâz'ın süvari akınları Çindvin'i geçip Burma başşehrinin eteklerine ulaştı. Küçük bir vadi krallığının Toungoo hânedanını bu ölçüde sarsması, Burma'da hânedan değişimine giden çözülmenin sebeplerinden sayılır.",
-  kaynak:"bulunamadı — dayanak: Gangmumei Kamei, a.g.e.; Cambridge History of Southeast Asia" },
+  kaynak:"Gangmumei Kamei, History of Manipur: Pre-colonial Period (archive.org, tam metin okundu): 'Sack of Sagaing, 1738' bolumu: Garibaniwaza 1738'de Chindwin'i gecip Ava onlerine/Sagaing'e ulasti (G. E. Harvey'den alinti)" },
 
 { taraflar:["manipur"], t:"1758-01-01", b:"Konbaung hânedanının karşı seferleri Manipûr'u yıprattı", tur:"savas", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","yagma","konu-askeri","konu-hanedan"], yer_id:"İmphâl (Manipûr)",
   d:"[Manipûr — Ningthouca] Burma'da yeni kurulan Konbaung hânedanı, önceki akınların hesabını sormak üzere vadiye girdi. Bu tarihten sonra Manipûr, Burma'nın tekrarlanan seferleri ve iç taht kavgaları arasında sıkışıp kaldı.",
-  kaynak:"bulunamadı — dayanak: Gangmumei Kamei, a.g.e.; Cambridge History of Southeast Asia" },
+  kaynak:"Gangmumei Kamei, History of Manipur: Pre-colonial Period (archive.org, tam metin okundu): 'Burmese Invasions, 1758' bolumu: Konbaung (Alaungpaya sonrasi) 1758 istilasi, kral ve halk daglara kacti" },
 
 { taraflar:["manipur"], t:"1762-09-14", b:"Manipûr, İngilizler'le ilk antlaşmasını imzaladı", tur:"antlasma", onem:4, dunya:3, kapsam:"dis",
   etiket:["antlasma","diplomasi","konu-diplomasi"], yer_id:"İmphâl (Manipûr)",
   d:"[Manipûr — Ningthouca] Burma baskısı karşısında yardım arayan Raca Cey Singh, Doğu Hindistan Şirketi ile bir ittifak metni imzaladı. Vaad edilen kuvvet gelmedi, ama antlaşma Manipûr'u İngiliz Hindistanı'nın siyasî ufkuna soktu.",
-  kaynak:"bulunamadı — dayanak: C. U. Aitchison, Treaties, Engagements and Sanads; Gangmumei Kamei, a.g.e." },
+  kaynak:"Gangmumei Kamei, History of Manipur: Pre-colonial Period (archive.org, tam metin okundu): 'Treaty with the East India Company, 1762' bolumu: antlasma 14 Eylul 1762'de yapildi, Bengal Hukumeti 4 Ekim 1762'de onayladi (Verelst-Gourashyam); ayrica Gangmumei Kamei, A History of Modern Manipur (1826-2000) (archive.org, tam metin okundu): 14 Eylul 1762 Chittagong" },
 
 { t:"1819-01-01", b:"Yedi Yıllık Yıkım (Çahi Taret Khuntakpa) başladı: Burma işgali", tur:"isgal", onem:5, dunya:3, kapsam:"dis",
   etiket:["isgal","yikim","goc","konu-askeri","konu-demografi"], yer_id:"İmphâl (Manipûr)",
   d:"[Manipûr — Ningthouca] Burma kralının cülûs törenine katılmayı reddeden Manipûr'a yürüyen ordu vadiyi işgal etti; yedi yıl süren yağma ve sürgün, nüfusun büyük bölümünün Kaçâr ve Assam'a kaçmasına yol açtı. Manipûr tarihinin en ağır yıkımı bu dönemdir.",
-  kaynak:"bulunamadı — dayanak: Gangmumei Kamei, A History of Manipur; Cambridge History of Southeast Asia" },
+  kaynak:"Gangmumei Kamei, A History of Modern Manipur (1826-2000) (archive.org, tam metin okundu): 'The Seven Years Devastation (1819-1826)' - Chahi Taret Khuntakpa" },
 
 { t:"1826-02-24", b:"Yandabo Antlaşması Manipûr'un bağımsızlığını tanıdı", tur:"antlasma", onem:5, dunya:4, kapsam:"dis",
   etiket:["antlasma","bagimsizlik","konu-siyasi","konu-diplomasi"], yer_id:"İmphâl (Manipûr)",
   d:"[Manipûr — Ningthouca] Birinci İngiliz-Burma Savaşı'nı bitiren antlaşmayla Burma, Manipûr ve Assam üzerindeki iddialarından vazgeçti; Gambhîr Singh tahta döndü. Bir Himalaya-Burma sınır krallığının kaderi, iki büyük gücün masasında belirlendi.",
-  kaynak:"bulunamadı — TDV'de müstakil madde bulunamadı. Dayanak: C. U. Aitchison, Treaties, Engagements and Sanads; Cambridge History of Southeast Asia" },
+  kaynak:"Gangmumei Kamei, A History of Modern Manipur (1826-2000) (archive.org, tam metin okundu): 'Treaty of Yandabo, 24 February 1826' - Gambhir Singh'in bagimsizligi tanindi" },
 
 { taraflar:["manipur"], t:"1834-01-01", b:"Kabav vadisi İngiliz hakemliğiyle Burma'ya bırakıldı", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis",
   etiket:["sinir","toprak-kayip","konu-askeri","konu-idari"], yer_id:"", odak_yer:["İmphâl (Manipûr)", "Ava (İnwa)"],
   d:"[Manipûr — Ningthouca] Manipûr'un doğusundaki verimli vadi, İngiliz hakemliğiyle Burma'ya devredildi ve karşılığında krallığa yıllık ödeme bağlandı. Sınır çizen tarafın kendisi olmadığı bir kararla toprak kaybetmek, tâbi devlet olmanın bedeliydi.", ic_not_d:"yer_id boş: Kabav vadisi atlasın kayıtlarında yok.",
-  kaynak:"bulunamadı — dayanak: C. U. Aitchison, a.g.e.; Gangmumei Kamei, A History of Manipur" },
+  kaynak:"Gangmumei Kamei, A History of Modern Manipur (1826-2000) (archive.org, tam metin okundu): 'Cession of Kabaw Valley, 1834': Grant ve Pemberton 9 Ocak 1834'te Kabaw'i Ava'ya devretti" },
 
 { taraflar:["manipur"], t:"1891-03-24", b:"Saray darbesi İngiliz müdahalesini tetikledi", tur:"kriz", onem:4, dunya:2, kapsam:"ic",
   etiket:["darbe","kriz","darbe-siyasi","konu-siyasi","konu-darbe","konu-imar"], yer_id:"İmphâl (Manipûr)",
@@ -681,7 +681,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { t:"1891-08-13", b:"Tikendracît Singh ve Thangal General idam edildi", tur:"olum", onem:4, dunya:2, kapsam:"dis",
   etiket:["idam","direnis","konu-kisiler","konu-isyan"], yer_id:"İmphâl (Manipûr)",
   d:"[Manipûr — Ningthouca] Direnişin iki önderi İmphâl'de halka açık biçimde asıldı. İdam günü Manipûr'da bugün de anılır; Meitei siyasî hâfızasının en güçlü sembollerinden biridir.",
-  kaynak:"bulunamadı — dayanak: Gangmumei Kamei, A History of Manipur; Cambridge History of India, VI" },
+  kaynak:"Gangmumei Kamei, A History of Modern Manipur (1826-2000) (archive.org, tam metin okundu): Thangal General ve Tikendrajit 13 Agustos 1891'de 17.00'de Imphal pazarinda halk onunde asildi (s. 181)" },
 
 { taraflar:["manipur"], t:"1904-10-01", b:"Birinci Nupi Lan: kadınların angarya isyanı", tur:"sosyal", onem:4, dunya:2, kapsam:"ic",
   etiket:["isyan","sosyal","kadin","konu-isyan","konu-sosyal"], yer_id:"İmphâl (Manipûr)",
@@ -691,7 +691,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { taraflar:["manipur"], t:"1917-01-01", b:"Kuki ayaklanması başladı", tur:"isyan", onem:4, dunya:2, kapsam:"ic",
   etiket:["isyan","kabile","konu-isyan"], yer_id:"İmphâl (Manipûr)",
   d:"[Manipûr] I. Dünya Savaşı için Fransa'ya işçi taburu toplanmasına direnen tepe kabileleri iki yıl süren bir ayaklanma başlattı. İsyanın bastırılmasından sonra tepe bölgeleri vadiden ayrı bir idarî düzene bağlandı — Manipûr'un XX. yüzyıl boyunca sürecek vadi-tepe ayrımı buradan doğdu.",
-  kaynak:"bulunamadı — dayanak: Gangmumei Kamei, A History of Manipur; Cambridge History of India, VI" },
+  kaynak:"Gangmumei Kamei, A History of Modern Manipur (1826-2000) (archive.org, tam metin okundu): 'The Kuki Rebellion (1917-1919)': isyan 19 Aralik 1917'de Ithai'ye saldiriyla basladi (Ekim 1917'de huzursuzluk)" },
 
 // ═══════════════════════════════════════════════════════════════════════════
 // KÜLTÜR · BİLİM · SOSYAL · İKTİSAT DENGELEMESİ
@@ -728,7 +728,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { taraflar:["racput"], t:"1488-01-01", b:"Rao Bîka Bîkâner'i kurdu", tur:"sehircilik", onem:4, dunya:1, kapsam:"ic",
   etiket:["sehircilik","kurulus","konu-siyasi","konu-imar"], yer_id:"Bikaner",
   d:"[Racput — Bîkâner] Mârvâr hânedanından ayrılan Rao Bîka, Thar çölünün kuzeyinde kendi devletini kurdu. Çöl ortasında bir başşehir kurmak, su ve kervan yolu denetimini elinde tutmakla mümkündü; Bîkâner iki asır boyunca Multan-Delhi kervan hattının anahtarı oldu.",
-  kaynak:"bulunamadı — TDV'de Bîkâner maddesi yok (`bikaner` 302). Dayanak: Cambridge History of India, IV; R. C. Majumdar (ed.), The Delhi Sultanate" },
+  kaynak:"Imperial Gazetteer of India, Provincial Series: Rajputana (1908) (archive.org in.ernet.dli.2015.207013, tam metin okundu), Bikaner State bolumu s. 402: Bika 1485'te kaleyi kurdu, sehrin insasina 1488'de baslandi" },
 
 { taraflar:["racput"], t:"1547-01-01", b:"Mîrâ Bâî'nin bhakti şiiri Racputana'da yayıldı", tur:"din", onem:4, dunya:2, kapsam:"ic",
   etiket:["edebiyat","din","kadin","konu-din","konu-kultur","konu-sosyal"], yer_id:"Çitor (Chittorgarh)",
@@ -748,7 +748,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { taraflar:["racput"], t:"1868-01-01", b:"Racputana'da büyük kıtlık yaşandı", tur:"sosyal", onem:4, dunya:2, kapsam:"ic",
   etiket:["kitlik","salgin","demografi","konu-sosyal","konu-demografi","afet","afet-kitlik","afet-salgin"], yer_id:"Codhpûr (Jodhpur)",
   d:"[Racput] Musonun iki yıl üst üste gelmemesi çöl kuşağında ağır bir kıtlığa yol açtı; Mârvâr ve Bîkâner'de nüfusun önemli bir bölümü öldü ya da göç etti. Kıtlık, prensliklerin sınırlı maliyesinin böyle bir felâketi tek başına karşılayamadığını gösterdi ve İngiliz idaresinin iç işlere müdahalesini artırdı.",
-  kaynak:"bulunamadı — dayanak: Cambridge History of India, VI; B. M. Bhatia, Famines in India" },
+  kaynak:"Imperial Gazetteer of India, Provincial Series: Rajputana (1908) (archive.org in.ernet.dli.2015.207013, tam metin okundu): 1868-9 Rajputana kitligi (triple famine, 1868 yagmurlari gec/az, Agustos'ta kesildi)" },
 
 // ── LADAKH ─────────────────────────────────────────────────────────────────
 
@@ -760,7 +760,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { taraflar:["ladak"], t:"1666-01-01", b:"Leh'te Cuma Camii yapıldı", tur:"din", onem:3, dunya:1, kapsam:"ic",
   etiket:["mimari","cami","din","imar","konu-din","konu-imar"], yer_id:"Leh (Ladakh)",
   d:"[Ladakh — Namgyal] Bâbürlü tâbiiyetinin şartlarından biri olarak başşehrin meydanında yükselen cami, Budist bir krallığın merkezine yerleşen müslüman cemaatin de ibadet yeri oldu. Leh çarşısı bundan sonra Keşmirli, Baltî ve Orta Asyalı tüccarların ortak mekânıydı.",
-  kaynak:"bulunamadı — dayanak: L. Petech, The Kingdom of Ladakh; J. Rizvi, Ladakh: Crossroads of High Asia" },
+  kaynak:"Luciano Petech, The Kingdom of Ladakh c. 950-1842 AD (Roma 1977) (archive.org dli.pahar.3498, tam metin okundu): Leh Camii Seyh Muhyiddin tarafindan H.1077 (1666/7)'de yapildi, cami kitabesi; Aurangzeb karsiligi 1666 basi" },
 
 // ── NEPAL ──────────────────────────────────────────────────────────────────
 
@@ -777,12 +777,12 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { taraflar:["nepal"], t:"1889-01-01", b:"Bîr Hastahanesi kuruldu: Nepal'in ilk modern hastahanesi", tur:"bilim", onem:4, dunya:2, kapsam:"ic",
   etiket:["tip","saglik","kurum","islahat","imar","konu-burokrasi","konu-bilim","konu-imar","konu-islahat"], yer_id:"Katmandu",
   d:"[Nepal — Rana] Başvezir Bîr Şemşer'in kurdurduğu hastahane, ülkeye modern cerrahi ve aşı uygulamasını getirdi. Rana idaresinin dışa kapalı siyasetine rağmen tıp ve mühendislik alanında Hindistan'dan bilgi aktarımı sürdü.",
-  kaynak:"bulunamadı — dayanak: John Whelpton, A History of Nepal" },
+  kaynak:"John Whelpton, A History of Nepal (Cambridge 2005) (archive.org, tam metin okundu): 'In 1889, Bir Shamsher established the Bir Hospital' (Rana infrastructure bolumu)" },
 
 { taraflar:["nepal"], t:"1901-05-06", b:"Gorkhapatra gazetesi çıkmaya başladı", tur:"kultur", onem:4, dunya:2, kapsam:"ic",
   etiket:["basin","dil","kultur","konu-kultur"], yer_id:"Katmandu",
   d:"[Nepal — Rana] Nepalce yayımlanan ilk gazete, aynı zamanda ülkenin ilk süreli yayınıydı. Sıkı denetim altında çıkmasına rağmen Nepalce'nin standart yazı dili hâline gelmesinde belirleyici rol oynadı.",
-  kaynak:"bulunamadı — dayanak: John Whelpton, A History of Nepal; Pratyoush Onta, Nepali basın tarihi üzerine çalışmaları" },
+  kaynak:"John Whelpton, A History of Nepal (Cambridge 2005) (archive.org, tam metin okundu): Dev Shamsher (1901) Nepal'in ilk gazetesi Gorkhapatra'yi kurdu; Chandra Shamsher 1901'den itibaren maharaja" },
 
 { taraflar:["nepal"], t:"1918-01-01", b:"Tri-Chandra Koleji açıldı: Nepal'in ilk yüksek öğretim kurumu", tur:"bilim", onem:4, dunya:2, kapsam:"ic",
   etiket:["egitim","kurum","konu-burokrasi","konu-bilim","konu-egitim"], yer_id:"Katmandu",
@@ -809,7 +809,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { taraflar:["travankur"], t:"1813-01-01", b:"Travankur'da çiçek aşısı uygulaması başladı", tur:"bilim", onem:4, dunya:3, kapsam:"ic",
   etiket:["tip","saglik","reform","konu-bilim","konu-islahat"], yer_id:"Trivandrum (Thiruvananthapuram)",
   d:"[Travankur] Krallık, hânedan üyelerinden başlayarak yaygın aşılama programı yürüttü. Jenner'in yönteminin bulunuşundan sadece on beş yıl sonra bir Hint prensliğinde devlet eliyle uygulanması, Travankur'un XIX. yüzyıl boyunca sağlık ve eğitimde öne çıkmasının ilk işaretidir.",
-  kaynak:"bulunamadı — dayanak: Robin Jeffrey, The Decline of Nayar Dominance; David Arnold, Colonizing the Body (Hindistan'da aşı politikaları)" },
+  kaynak:"T. K. Velu Pillai, The Travancore State Manual, IV (Trivandrum 1940) (archive.org in.ernet.dli.2015.93848, tam metin okundu): Travancore Regenti Gouri Parvathi Bayi cicek asisi bolumunu 988 M.E. (~1812/13)'de kurdu" },
 
 { taraflar:["travankur"], t:"1821-10-01", b:"Kottayam'da matbaa kuruldu; Malayalam basılı kitapla tanıştı", tur:"kultur", onem:5, dunya:3, kapsam:"ic",
   etiket:["matbaa","dil","egitim","imar","islahat","konu-bilim","konu-kultur","konu-imar","konu-egitim","konu-islahat"], yer_id:"Koçin (Kochi)",
