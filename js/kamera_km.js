@@ -32,20 +32,27 @@ var VARSAYILAN_TABAN = 400;
 var GOVDE_CARPAN = 1.25, GOVDE_TAVAN_KM = 2200;
 var ALT_KM = 250, UST_KM = 6000;
 
-// Elle/YZ ile verilen istisnalar: { "t|başlık24": km }.
+// Elle/YZ ile verilen istisnalar: { "t|fnv(baslik ilk 24 harf)": km }.
+// Anahtar KARMADIR (Turkce metin degil): ceviri cikarici Turkce harfli dizgeleri arayuz metni sanip
+// kuyruga aliyordu. Anahtar: KAMERA_KM.anahtar(madde) (tarayici konsolu ya da node).
 var ISTISNA = {
-  // Kural "kendi-devlet" sayıp devlet gövdesine açıyor ama olay yerel/bölgesel (ölçüm: kamera-yukseklik-olcum.md)
-  "1914-08-15|Panama Kanalı açıldı": 700,
-  "1581-04-16|Tomar Cortes'i — II. Fel": 1200,
-  "1521-01-01|Ali Mugâyet Şah Portekiz": 1500,
-  "1945-09-02|Japonya Tokyo Körfezi'nd": 600,
-  "1788-01-26|Vali Arthur Phillip Yeni": 1200,
-  "1801-01-01|İrlanda Birlik Yasası — ": 900,
-  "1873-02-11|Birinci İspanya Cumhuriy": 1500,
-  "1847-12-23|Emîr Abdülkādir Fransızl": 900
+  // Kural "kendi-devlet" sayip devlet govdesine aciyor ama olay yerel/bolgesel (olcum: kamera-yukseklik-olcum.md)
+  "1914-08-15|31572a99": 700,    // Panama Kanali
+  "1581-04-16|f7c32a97": 1200,   // Tomar Cortes
+  "1521-01-01|8d942e49": 1500,   // Ali Mugayet Sah / Portekiz
+  "1945-09-02|4e468103": 600,    // Japonya teslimi
+  "1788-01-26|6b9a287a": 1200,   // Yeni Guney Galler
+  "1801-01-01|67301c3e": 900,    // Irlanda Birlik Yasasi
+  "1873-02-11|399b2a01": 1500,   // Ispanya Cumhuriyeti
+  "1847-12-23|3fa03dd2": 900     // Abdulkadir teslimi
 };
 
-function anahtar(m) { return (m && m.t ? m.t : "") + "|" + String((m && m.b) || "").slice(0, 24); }
+function fnv(s) {
+  var h = 0x811c9dc5;
+  for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; }
+  return h.toString(16);
+}
+function anahtar(m) { return (m && m.t ? m.t : "") + "|" + fnv(String((m && m.b) || "").slice(0, 24)); }
 
 // m: madde ({t,b,tur,dunya}) · govdeKm: o günkü sahip devletin gövde genişliği (km) ya da null.
 // Dönüş: { km, kaynak } — kaynak "istisna" | "kendi-devlet" | "tur".
