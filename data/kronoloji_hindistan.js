@@ -520,7 +520,7 @@ window.KRONOLOJI_HINDISTAN = [
   etiket:["deniz","ticaret","konu-askeri","konu-ekonomi"],
   yer_id:"Diu",
   d:"[Gucerât] Gucerât Sultanlığı'nın, Memlûk Devleti'nin ve Kalikut Zamorini'nin birleşik donanması, Hint Okyanusu ticaret tekelini kurmaya çalışan Portekizlilere karşı Diu açıklarında ağır bir yenilgi aldı; bu zafer Portekiz'in bölgedeki deniz üstünlüğünü perçinledi ve on yıllar sürecek bir çekişmenin ilk büyük perdesiydi.",
-  kaynak:"diu (kaynak: data/savaslar.js, data/olaylar_ek2.js — zaten doğrulanmış)" },
+  kaynak:"TDV İslâm Ansiklopedisi, «gucerat» (islamansiklopedisi.org.tr/gucerat) [yalnız yıl teyitli; gün teyitsiz]" },
 { taraflar:["gucerat-sultanligi"], t:"1538-09-04", b:"Osmanlı-Gucerât ittifakı Diu'yu kuşattı", tur:"savas", onem:3, dunya:3, kapsam:"dis",
   etiket:["askeri","ittifak","osmanli","konu-askeri","konu-diplomasi"],
   yer_id:"Diu",

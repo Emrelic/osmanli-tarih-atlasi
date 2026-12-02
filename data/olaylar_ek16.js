@@ -169,7 +169,7 @@ window.OLAYLAR_EK16 = [
   yer:"Torino, Milano, Cenova, Floransa, Pisa, Siena, Elba, Bolonya, Ferrara, Ancona, Bergamo, Brescia, Kalyari (Cagliari), Sasari (Sassari)",
   yer_id:"Torino", kisiler:"II. Vittorio Emanuele",
   d:"İtalyan parlamentosunun Torino'da yaptığı ilk oturumda 17 Mart 1861'de İtalya Krallığı resmen ilân edildi ve Sardinya-Piyemonte kralı II. Vittorio Emanuele, birleşik İtalya'nın ilk kralı oldu. Yeni krallık, önceki yıl halk oylamalarıyla katılan Toskana, Emilia-Romagna, Napoli ve Sicilya (İki Sicilya) topraklarını Sardinya Krallığı ile birleştiriyordu; Roma (Papalık Devleti) ve Venedik (Avusturya) henüz dışarıda kalıyordu — onlar sırasıyla 1870 ve 1866'da katılacaktır.", ic_not_d:"⚠️ TDV'de bu olayın müstakil maddesi yoktur; dayanak standart akademik kaynak (Encyclopaedia Britannica, 'Proclamation of the Kingdom of Italy').",
-  kaynak:"bulunamadı", duygu:["🎉","👑"] },
+  kaynak:"TDV İslâm Ansiklopedisi, «italya» (islamansiklopedisi.org.tr/italya)", duygu:["🎉","👑"] },
 
 { onem:4, dunya:2, bolge_onem:3, puan_s:"v2", bolge:1, t:"1905-06-07", k:"siyaset", etiket:["siyaset","konu-siyasi"],
   kapsam:"dis", b:"Norveç-İsveç Birliği'nin feshi — Storting'in tek taraflı bağımsızlık ilânı",
@@ -177,7 +177,7 @@ window.OLAYLAR_EK16 = [
   yer:"Bergen, Trondheim, Oslo, Stavanger, Tromsø, Bodø, Ålesund, Hamar, Kristiansund, Molde, Alta, Vardø, Kristiansand, Haugesund, Lillehammer, Skien, Sogndal, Tønsberg, Mosjøen, Røros",
   yer_id:"Oslo", kisiler:"II. Oscar, Christian Michelsen",
   d:"Norveç hükûmetinin ayrı konsolosluk kurma talebini Kral II. Oscar'ın veto etmesi ve yeni bir hükûmet kuramayacağını açıklaması üzerine, Norveç Storting'i (parlamentosu) 7 Haziran 1905'te oybirliğiyle Kral'ın artık fiilen Norveç kralı olarak görev yapmadığına ve 1814 Kiel Antlaşması'ndan beri süren birliğin feshedildiğine karar verdi. 13 Ağustos 1905'teki halk oylamasında seçmenlerin neredeyse tamamı (371.000'e karşı 184 oy) feshi onayladı; İsveç, Karlstad görüşmelerinin ardından 26 Ekim 1905'te bağımsızlığı resmen tanıdı.", ic_not_d:"⚠️ TDV'de bu olayın müstakil maddesi yoktur; dayanak standart akademik kaynak (Encyclopaedia Britannica, 'Norway: The union conflict, 1859-1905').",
-  kaynak:"bulunamadı", duygu:["🎉","👑"] },
+  kaynak:"TDV İslâm Ansiklopedisi, «isvec» (islamansiklopedisi.org.tr/isvec) [yalnız yıl teyitli; gün teyitsiz]", duygu:["🎉","👑"] },
 
 { onem:4, dunya:3, bolge_onem:4, puan_s:"v2", bolge:2, t:"1516-01-23", k:"siyaset", etiket:["siyaset","konu-siyasi","konu-kisiler","konu-hanedan"],
   kapsam:"dis", b:"Alçak Ülkeler'in İspanya tacına bağlanması — Ferdinand'ın ölümü, Şarlken'in tahta çıkışı",
@@ -335,7 +335,7 @@ window.OLAYLAR_EK16 = [
   yer:"Kiev",
   yer_id:"Kiev", kisiler:"I. Aleksey Mihayloviç, II. Jan Kazimierz",
   d:"1654-1667 Lehistan-Rus Savaşı'nı sona erdiren Andrusovo Mütarekesi 13,5 yıllık bir ateşkes sağladı; Rusya, Smolensk, Çernigov-Seversk bölgesi ile Dinyeper'in sol yakasındaki Ukrayna'yı ve — başlangıçta iki yıllığına, fiilen kalıcı olarak — Kiev şehrini kazandı. Bu antlaşma, Ukrayna topraklarının Dinyeper boyunca Lehistan ve Rusya arasında bölünmesinin (ve Kiev'in Rusya'da kalmasının) hukuki temelini attı.",
-  kaynak:"bulunamadı — TDV bu antlaşmayı müstakil ele almıyor, dayanak: VE (Sytin) «Андрусовское перемирие» '30 янв. 1667 г.' (ic_not_takvim'den; OKUNMADI); akademik kaynak 24.11.2026 denenmedi (bütçe)", duygu:["😔"] },
+  kaynak:"TDV İslâm Ansiklopedisi, «polonya» (islamansiklopedisi.org.tr/polonya) [yalnız yıl teyitli; gün teyitsiz]", duygu:["😔"] },
 
 { onem:4, dunya:2, bolge_onem:4, puan_s:"v2", tur:"kurulus", bolge:2, t:"1703-05-27", k:"kurulus", etiket:["toprak-kazanc","konu-askeri","konu-siyasi"],
   kapsam:"dis", b:"St. Petersburg'un kuruluşu — Rusya'nın Batı'ya açılan penceresi",
