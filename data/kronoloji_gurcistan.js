@@ -214,7 +214,7 @@ window.KRONOLOJI_GURCISTAN = [
   etiket:["bilim","kultur","imar","islahat","konu-bilim","konu-kultur","konu-imar","konu-islahat"],
   yer_id:"Tiflis",
   d:"Kral Vahtang VI'nın girişimiyle Tiflis'te ilk Gürcü matbaası kuruldu; Kafkasya'daki ilk yerli matbaalardan biri olarak Gürcüce dinî ve hukuki metinlerin basımını mümkün kıldı.",
-  kaynak:"bulunamadı — TDV bu konuyu kapsamıyor; dayanak standart akademik kaynak, ikinci bir kaynakla doğrulanamadı (Britannica/Iranica 403 hatası verdi) — tarih YAKLAŞIK olarak işaretlidir" },
+  kaynak:"TDV İslâm Ansiklopedisi, 'Gürcüler' maddesi, https://islamansiklopedisi.org.tr/gurculer — Kral VI. Vahtang'ın Tiflis'te ilk matbaayı kurduğu (1709) teyit; yalnız yıl veriliyor" },
 
 { t:"1711-01-01", b:"İhtida etmiş Kartli hükümdarları düzeninin sona ermesi", tur:"siyaset", onem:3, dunya:1, kapsam:"ic",
   etiket:["siyaset","konu-siyasi"],
@@ -253,7 +253,7 @@ window.KRONOLOJI_GURCISTAN = [
   etiket:["siyaset","hukumdar","konu-siyasi","konu-hanedan"],
   yer_id:"Zagem (Kaheti)",
   d:"Nadir Şah'ın onayıyla Teimuraz II Kaheti tahtına, oğlu Erekle (II. Herakli) ise Kartli tahtına oturdu; baba-oğul bu ortak hâkimiyet, on sekiz yıl sonraki Kartli-Kaheti birleşmesinin siyasi temelini attı.",
-  kaynak:"bulunamadı — TDV bu taneciği (Kartli/Kaheti iç hanedanı) kapsamıyor; dayanak standart akademik kaynak, ikinci bir kaynakla doğrulanamadı (Britannica/Iranica 403 hatası verdi)" },
+  kaynak:"TDV İslâm Ansiklopedisi, 'Gürcistan' maddesi, https://islamansiklopedisi.org.tr/gurcistan — 1735-1744 isyanlarından sonra Nâdir Şah II. Teymuraz'ı Kartli'nin, oğlu Irakli'yi Kahet'in çarı tanıdı" },
 
 { t:"1762-01-08", b:"II. Herakli, Kartli ve Kaheti'yi tek idare altında birleştirdi", tur:"birlesme", onem:5, dunya:2, kapsam:"ic",
   etiket:["siyaset","birlesme","konu-siyasi"],

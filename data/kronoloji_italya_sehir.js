@@ -793,7 +793,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["muzik","kultur","konu-sanat","konu-kultur"],
   yer_id:"Cenova",
   d:"Keman tekniğini kökten değiştirecek olan Paganini, cumhuriyetin son on beş yılında Cenova'da doğdu. Şehir bugün onun 'Il Cannone' adlı Guarneri kemanını belediye mülkü olarak saklar. Siyasî olarak sönen cumhuriyet, kültürel olarak son büyük ismini yetiştirdi.",
-  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: standart müzik tarihi el kitapları (New Grove Dictionary of Music, 'Paganini' maddesi)" },
+  kaynak:"Niccolo Paganini: celebre violinista genovese (Italyanca biyografi, archive.org tam metin, ~1903) https://archive.org/details/niccolopaganini00brungoog - kitapta Vico Fosse del Colle 38 Cenova'daki dogum evi kitabesi: 'il giorno XXVII di ottobre dell'anno MDCCLXXXII nacque Niccolo Paganini' - 27 Ekim 1782 teyit (yazar adi okunmadi; kitabe alintisi)" },
 
 { t:"1797-06-14",
   b:"Cumhuriyetin ilgası — Ligurya Cumhuriyeti'nin kurulması",
@@ -894,7 +894,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["din","sosyal","saglik","konu-kisiler","konu-bilim","konu-din","konu-sosyal"],
   yer_id:"Cenova",
   d:"Soylu bir aileden gelen Caterina Fieschi Adorno, hayatının otuz yılını Pammatone Hastanesi'nde veba hastalarına bakarak geçirdi ve hastanenin yöneticiliğini yaptı. 'Arafa Dair İnceleme' adlı mistik risalesi Katolik ilâhiyatında etkili oldu. Cenova'nın ürettiği en tanınmış dinî şahsiyettir; 1737'de aziz ilan edildi.",
-  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Catherine of Genoa, Purgation and Purgatory (Paulist Press neşri, 1979) ve Epstein, Genoa and the Genoese" },
+  kaynak:"Friedrich von Huegel, The Mystical Element of Religion as Studied in Saint Catherine of Genoa and Her Friends (London 1908/1909 baski) https://archive.org/details/mysticalelement01heuguoft - 'Catherine's death, dawn of September 15, 1510' ve 'her day of death, Sunday, September 15' - 15 Eylul 1510 teyit" },
 
 { taraflar:["cenova"], t:"1528-10-01",
   b:"Yirmi sekiz 'albergo' — soyluluğun mühendislikle yeniden kurulması",
