@@ -90,7 +90,7 @@ window.KRONOLOJI_COK_ANADOLU2 = [
   ic_not_d:"Harita aynı gün Tosya'yı Osmanlı→candar çeviriyor; Çankırı ve Kalecik için ayrı kırılma yok (ölçülmedi). Kastamonu şubesinin 1392'de Osmanlı'ya geçişi çekirdekte (olaylar_ek.js 1392-11-01).",
   kaynak:"TDV candarogullari ('Ankara Savaşı'nda (1402) Yıldırım Bayezid'in yenilmesi üzerine Kastamonu dahil beyliğin eski topraklarına tekrar sahip olan İsfendiyar Bey'e … Timur Çankırı ve Kalecik'i de vermişti. Böylece İsfendiyar Bey Timur'a tâbi olarak Candaroğulları Beyliği'nin başına geçti')" },
 
-{ kimlik:"m-009103", t:"1402-07-28", devlet:"mentese", devletler:["mentese","timurlu"],
+{ kimlik:"m-009103", sonra:["m-009096"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «Ankara Savaşı'ndan sonra Menteşeoğulları Milas'ı yeniden ele geçirdi»", t:"1402-07-28", devlet:"mentese", devletler:["mentese","timurlu"],
   b:"Ankara Savaşı'ndan sonra Menteşeoğulları Milas'ı yeniden ele geçirdi", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"dis",
   etiket:["siyaset","toprak-kazanc","konu-siyasi"],
   yer_id:"Milas", gun:"'Ankara Savaşı'ndan sonra' (TDV mentese) — gün YOK; gün komşudan: Ankara Savaşı (28 Temmuz 1402). Değer EN ERKEN sınırdır",
