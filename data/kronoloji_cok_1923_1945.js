@@ -17,7 +17,7 @@
 
 window.KRONOLOJI_COK_1923_1945 = [
 
-{ t:"1923-12-21",
+{ kimlik:"m-017765", t:"1923-12-21",
   b:"İngiltere-Nepal Dostluk Antlaşması: Nepal'in bağımsızlığı teyit edildi",
   tur:"bagimsizlik",
   onem:4,
@@ -32,7 +32,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"The Gurkha Museum (Winchester), 'The Anglo-Nepal Treaty of 1923' https://thegurkhamuseum.co.uk/blog/the-anglo-nepal-treaty-of-1923/ : \"The Treaty of Friendship was signed with the UK on 21 December 1923 at the Singha Durbar (Lion's Palace) in Kathmandu.\" · LOC Nepal 'The Ranas' http://countrystudies.us/nepal/15.htm : \"A Treaty of Perpetual Peace and Friendship signed in 1923 confirmed the independence of Nepal and its special relationship with British India.\" · TDV 'Nepal' https://islamansiklopedisi.org.tr/nepal : \"Nepal I. Dünya Savaşı'nın ardından tam bağımsızlığını ilân etti (1923).\"",
   ic_not_d:"Kaynak: Gurkha Müzesi (kurumsal müze, sayfa 'blog' bölümünde ama müzenin kendi yayını)." },
 
-{ t:"1924-01-11",
+{ kimlik:"m-017768", t:"1924-01-11",
   b:"İtalya Lozan'ı onayladı, Oniki Ada'yı 'İtalyan Ege Adaları' olarak topraklarına kattı",
   tur:"ilhak",
   onem:4,
@@ -47,7 +47,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İA 'Oniki Ada' https://islamansiklopedisi.org.tr/oniki-ada : \"Antlaşmayı 11 Ocak 1924’te tasdik eden İtalya resmen egemenliğine aldığı Rodos, Oniki Ada ve Meis’i “İtalyan Ege adaları” ismiyle idarî bir birlik haline getirerek topraklarına kattı.\"",
   ic_not_d:"Lozan'ın genel yürürlük günü (1924) bu kaynakta yok; TDV İtalya'nın tasdik gününü verir. Künye notundaki 'işgal → egemenlik' dönüşümü bu maddedir." },
 
-{ t:"1924-01-22",
+{ kimlik:"m-017770", t:"1924-01-22",
   b:"Baldwin hükûmeti istifa etti; Ramsay MacDonald ile ilk İşçi Partisi hükûmeti",
   tur:"rejim",
   onem:3,
@@ -62,7 +62,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Hansard, 'Mr. Baldwin's Announcement' (HC Deb 22 Jan 1924) https://api.parliament.uk/historic-hansard/commons/1924/jan/22/mr-baldwins-announcement : “As the result of the vote which took place in this House last night, the Government have tendered their resignation to the King, and His Majesty has been graciously pleased to accept it.”",
   ic_not_d:"MacDonald'ın atanma günü kaynakta açıkça yazılmıyor; aynı tartışmada 'sworn to the Privy Council this morning' denir." },
 
-{ t:"1924-03-03",
+{ kimlik:"m-017772", t:"1924-03-03",
   b:"TBMM hilâfeti kaldırdı, Osmanlı hânedanı yurt dışına çıkarıldı",
   tur:"rejim",
   onem:4,
@@ -77,7 +77,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'TÜRKİYE' https://islamansiklopedisi.org.tr/turkiye : \"“Matbuat davası” diye anılan yargılamalarla basına ve muhalefete gözdağı verildikten sonra hilâfet kaldırıldı (3 Mart 1924).\" · TDV 'HİLÂFET' https://islamansiklopedisi.org.tr/hilafet",
   ic_not_d:"Hânedanın sürgünü aynı kanunla; ayrıntısı TDV Hilâfet'te, sürgün günü ayrıca ölçülmedi." },
 
-{ t:"1924-03-06",
+{ kimlik:"m-017773", t:"1924-03-06",
   b:"Şerif Hüseyin kendini halife ilân etti",
   tur:"siyaset",
   onem:3,
@@ -92,7 +92,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'ŞERÎF HÜSEYİN' https://islamansiklopedisi.org.tr/serif-huseyin : \"6 Mart 1924’te Türkiye’de halifeliğin kaldırılmasının ardından kendini halife ilân ettiyse de bu hareketi yakın çevresi dışında İslâm dünyasının her yerinde tepkiyle karşılandı.\"",
   ic_not_d:"TDV cümlesi ilânın yerini vermiyor; ilân Mekke dışında (Ürdün, Şûne) yapılmış olabilir — ölçülmedi, kamera Hicaz'ın merkezi Mekke'ye kondu." },
 
-{ t:"1924-05-03",
+{ kimlik:"m-017774", t:"1924-05-03",
   b:"Amapala Paktı: Honduras iç savaşı ABD aracılığıyla sona erdi",
   tur:"ic-savas",
   onem:3,
@@ -106,7 +106,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"1923 seçiminde çoğunluğu alamayan Carías'ın kuvvetlerinin Tegucigalpa'yı ele geçirmesiyle büyüyen iç savaş, ABD temsilcisi Sumner Welles'in aracılığı ve Guatemala, El Salvador, Nikaragua ve Kosta Rika delegelerinin tanıklığında Amapala'da imzalanan paktla bitti. General Vicente Tosta geçici başkan ilan edildi; kurucu meclis seçimi ve genel af öngörüldü.",
   kaynak:"FRUS 1924 c. II d261 'The Pact of Amapala' (Amapala, 3 Mayıs 1924) https://history.state.gov/historicaldocuments/frus1924v02/d261 (özet) · ELAHC 'Carías Andino, Tiburcio' : 1924'te kuvvetleri Tegucigalpa'yı aldı (özet)" },
 
-{ t:"1924-05-08",
+{ kimlik:"m-017775", t:"1924-05-08",
   b:"Klaipeda Sözleşmesi: Memel bölgesi üzerinde Litvanya egemenliği tanındı",
   tur:"toprak-kazanc",
   onem:4,
@@ -121,7 +121,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Thomas G. Chase, The Story of Lithuania (New York: Stratford House, 1946), bölüm XXVIII https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Europe/Lithuania/_Topics/history/_Texts/CHASOL/28*.html (özet: Klaipeda Sözleşmesi 8 Mayıs 1924'te Paris'te imzalandı) · LOC Lithuania http://countrystudies.us/lithuania/2.htm : \"In 1923 Lithuanians organized an insurrection and took over the Klaipeda region.\"",
   ic_not_d:"Chase 1946 bir sürgün dönemi genel tarih kitabıdır (akademik değil ama yayımlanmış monografi); gün yalnız ondan. Taraflara Büyükelçiler Konferansı güçleri yazıldı — sözleşmeyi imzalayan devletler açılan sayfada tek tek sayılmadı, gözden geçirin." },
 
-{ t:"1924-09-08",
+{ kimlik:"m-017776", t:"1924-09-08",
   b:"Suudi kuvvetleri Tâif'i baskınla ele geçirdi",
   tur:"toprak-kayip",
   onem:4,
@@ -135,7 +135,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Şerif Hüseyin'in halifelik ilânı üzerine Abdülazîz b. Suûd Hicaz'a yürüdü ve Tâif'i âni bir baskınla aldı. Hicaz Krallığı'nın yıkılış süreci başladı.",
   kaynak:"TDV İslâm Ansiklopedisi 'ABDÜLAZÎZ b. SUÛD' https://islamansiklopedisi.org.tr/abdulaziz-b-suud : \"Türkiye’de hilâfetin ilgasından sonra, 6 Mart 1924’te Şerif Hüseyin’in kendisini halife ilân etmesi üzerine de 8 Eylül’de Tâif’i âni bir baskınla ele geçirdi.\"" },
 
-{ t:"1924-09-08",
+{ kimlik:"m-017777", t:"1924-09-08",
   b:"Şili'de ordunun baskısıyla Cumhurbaşkanı Alessandri istifa etti",
   tur:"rejim",
   onem:4,
@@ -150,7 +150,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1924 v01, belge 299 (Büyükelçi Collier'den Dışişleri Bakanına, 9 Eylül 1924) https://history.state.gov/historicaldocuments/frus1924v01/d299 (özet)",
   ic_not_d:"Telgraf 9 Eylül tarihli ve istifayı 'last night' olarak veriyor → 8 Eylül gecesi." },
 
-{ t:"1924-10-16",
+{ kimlik:"m-017779", t:"1924-10-16",
   b:"Mekke Suudiler'e geçti, Şerif Hüseyin'in krallığı sona erdi",
   tur:"toprak-kayip",
   onem:4,
@@ -165,7 +165,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'ABDÜLAZÎZ b. SUÛD' https://islamansiklopedisi.org.tr/abdulaziz-b-suud : \"Ardından 16 Ekim’de Mekke kan dökülmeden alındı.\" · TDV 'ŞERÎF HÜSEYİN' https://islamansiklopedisi.org.tr/serif-huseyin : \"Suûd tarafından krallığına ve halifelik iddialarına son verildi (16 Ekim 1924).\"",
   ic_not_d:"Hüseyin'in oğlu Ali lehine tahttan feragati (Ekim 1924 başı) kaynakta günüyle bulunamadı; yazılmadı. Hicaz Krallığı Ali ile Cidde'de 1925 sonuna kadar sürdü." },
 
-{ t:"1924-10-27",
+{ kimlik:"m-017780", t:"1924-10-27",
   b:"Orta Asya'da millî sınır ayrımı tamamlandı; Özbek ve Türkmen SSC'leri kuruldu",
   tur:"toprak-kazanc",
   onem:4,
@@ -180,7 +180,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'Türkmenistan' https://islamansiklopedisi.org.tr/turkmenistan : \"Bu çalışmalar 27 Ekim'de tamamlandı ve Türkistan'da Özbek, Kazak, Kırgız, Karakalpak, Tacik gibi sosyalist cumhuriyetler ortaya çıktı.\" · TDV 'Özbekistan' https://islamansiklopedisi.org.tr/ozbekistan (özet: 1924'te Özbekistan SSC kuruldu, emirlik ve hanlıklar tasfiye edildi)",
   ic_not_d:"Alıntılar WebFetch özetleyicisinin aktardığı Türkçe cümlelerdir; kelimesi kelimesine TDV gövdesinden olduğu varsayıldı. Buhara ve Harezm künyeleri 1924-01-01'de kapanıyor (künye ucu); TDV tasfiyeyi 1924 ayrımına bağlıyor — künye sorunları notuna bakın." },
 
-{ t:"1924-12-01",
+{ kimlik:"m-017781", t:"1924-12-01",
   b:"Tallinn'de komünist darbe girişimi bastırıldı",
   tur:"ic-savas",
   onem:3,
@@ -195,7 +195,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LOC Estonia 'Interwar Independence, 1918-40' http://countrystudies.us/estonia/2.htm : \"On the morning of December 1, some 300 party activists moved to take over key government outposts in Tallinn.\"",
   ic_not_d:"Yıl bir önceki cümleden: \"The country's first big political challenge came in 1924 during an attempted communist takeover.\"" },
 
-{ t:"1924-12-24",
+{ kimlik:"m-017782", t:"1924-12-24",
   b:"Ahmed Zogu Yugoslav desteğiyle geri döndü, Noli hükümeti düştü",
   tur:"rejim",
   onem:4,
@@ -210,7 +210,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İA 'Arnavutluk' https://islamansiklopedisi.org.tr/arnavutluk : \"Zogu 24 Aralık 1924’te Yugoslav desteği ile tekrar ülkesine döndü\" · LoC Country Study Albania 'Government and Politics' http://countrystudies.us/albania/27.htm : \"On December 13, 1924, Zogu's Yugoslav-backed army crossed into Albanian territory.\"",
   ic_not_d:"13 Aralık = sınırı geçiş (LoC), 24 Aralık = dönüş/iktidar (TDV) — çelişki değil, sürecin iki ucu. Noli ayaklanması LoC'de 'July 1924' (gün yok) — yazılmadı." },
 
-{ t:"1925-01-01",
+{ kimlik:"m-017783", t:"1925-01-01",
   b:"Suriye'de Sultan Atraş önderliğinde Büyük Dürzî İsyanı başladı",
   tur:"ic-savas",
   onem:4,
@@ -225,7 +225,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'SURİYE' https://islamansiklopedisi.org.tr/suriye : \"Ancak Sultan Atraş liderliğinde Temmuz 1925’te Cebelidürûz’da başlayan isyan sonunda Fransızlar mağlûp oldu.\" ; \"İlk zamanlar kontrolü kaybeden Fransızlar, Ekim 1925’te Şam’ı havadan ve karadan bombalamalarına rağmen isyan 1927 baharına kadar sürdü.\"",
   ic_not_d:"Ay kaynakta (Temmuz), gün yok → 1925-01-01. TDV cümlesi 'Fransızlar mağlûp oldu' diyor, sonraki cümle isyanın 1927'de bastırıldığını söylüyor — TDV'nin kendi içindeki gerilim (ilk evre / sonuç), bildirildi." },
 
-{ t:"1925-01-01",
+{ kimlik:"m-017784", t:"1925-01-01",
   b:"İmam Yahyâ Hudeyde'yi ele geçirdi",
   tur:"toprak-kazanc",
   onem:3,
@@ -240,7 +240,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'MÜTEVEKKİL-ALELLAH YAHYÂ HAMÎDÜDDİN' https://islamansiklopedisi.org.tr/mutevekkil-alellah-yahya-hamiduddin : \"Yahyâ, 1923 yılında Muhammed el-İdrîsî’nin ölümünden sonra ortaya çıkan taht kavgasından yararlanarak Aden’in batısında kalan bölgeye saldırılar düzenledi ve 1925’te Hudeyde’yi ele geçirdi.\" · TDV 'YEMEN' https://islamansiklopedisi.org.tr/yemen",
   ic_not_d:"Gün bulunamadı → YYYY-01-01. Karşı taraf (İdrîsî Asîr emirliği) GEÇERLİ KİMLİKLER listesinde yok; taraflara konmadı." },
 
-{ t:"1925-01-31",
+{ kimlik:"m-017785", t:"1925-01-31",
   b:"Arnavutluk cumhuriyet oldu, Zogu cumhurbaşkanı seçildi",
   tur:"rejim",
   onem:4,
@@ -255,7 +255,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İA 'Arnavutluk': \"anayasa meclisinin cumhuriyet idaresini kabul etmesi üzerine cumhurbaşkanı seçildi (31 Ocak 1925)\" · LoC Albania 27.htm: \"On January 31, Zogu was elected president for a seven-year term.\"",
   ic_not_d:"Cumhuriyetin ilân günü ayrıca verilmiyor; tek madde." },
 
-{ t:"1925-02-13",
+{ kimlik:"m-017786", t:"1925-02-13",
   b:"Şeyh Said isyanı başladı",
   tur:"siyaset",
   onem:4,
@@ -269,7 +269,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'ŞEYH SAİD' (Zekeriya Kurşun) https://islamansiklopedisi.org.tr/seyh-said : \"13 Şubat 1925 tarihinde başlayan Şeyh Said isyanı, Türkiye’nin iç siyasî yapılanması yanında uluslararası ilişkilerine de yansıyacak sonuçlar doğurdu.\" · \"Şeyh Said geri çekildiyse de 15 Nisan’da Muş ile Varto arasındaki Çarınçur köyünde yakalandı.\"",
   ic_not_d:"Z7 (ZAMAN-Z7-1008) ekledi. Başlangıç yeri Piran: TDV 'Diyarbakır yakınlarındaki Piran köyüne (bugünkü Dicle ilçesi) misafir oldu ve ilk rivayette bahsedilen olaylar meydana geldi'; Piran yerleşimi atlasta yok, yer_id en yakın merkez Diyarbakır. Toprak etiketi KASTEN yok (iç isyan, sınır değişmedi)." },
 
-{ t:"1925-03-12",
+{ kimlik:"m-017787", t:"1925-03-12",
   b:"Sun Yat-sen öldü; Guomindang'da halef mücadelesi başladı",
   tur:"siyaset",
   onem:3,
@@ -284,7 +284,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Encyclopedia.com 'Chiang Kai-shek' (Encyclopedia of World Biography bölümü) https://www.encyclopedia.com/people/history/chinese-and-taiwanese-history-biographies/chiang-kai-shek : Sun Yat-sen'in 12 Mart 1925'te öldüğü (özet)",
   ic_not_d:"Ölüm yeri (Pekin) kaynakta okunmadı; yer_kon genel bilgiyle konuldu." },
 
-{ t:"1925-06-25",
+{ kimlik:"m-017788", t:"1925-06-25",
   b:"General Pangalos darbeyle iktidarı ele geçirdi",
   tur:"rejim",
   onem:3,
@@ -299,7 +299,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Foundation of the Hellenic World, Hellenic History on the Internet, 'The Dictatorship of Pangalos' https://www.ime.gr/chronos/14/en/1923_1940/domestic_policy/facts/06.html : \"Theodoros Pangalos seized power by coup, on 25 June1925\"",
   ic_not_d:"Columbia Encyclopedia (encyclopedia.com 'Pangalos, Theodore') yalnız 'June, 1925' der; gün FHW'dan." },
 
-{ t:"1925-07-09",
+{ kimlik:"m-017789", t:"1925-07-09",
   b:"Ekvador'da Temmuz (Juliana) Devrimi: genç subaylar hükûmeti devirdi",
   tur:"rejim",
   onem:4,
@@ -313,7 +313,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Genç subayların 9 Temmuz 1925 darbesi, ordunun kurumsal olarak siyasete girdiği ilk müdahaleydi. Guayaquil banker oligarşisinin hâkimiyetine son verilerek siyasal ağırlık Quito'ya kaydı; ardından Kemmerer heyetinin önerileriyle bankacılık ve maliye yeniden düzenlendi.",
   kaynak:"Encyclopedia.com — 'Revolution of 1925' (Encyclopedia of Latin American History and Culture) https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/revolution-1925 (özet)" },
 
-{ t:"1925-07-30",
+{ kimlik:"m-017790", t:"1925-07-30",
   b:"Saint Naum ve sınır toprakları Yugoslavya'ya bırakıldı",
   tur:"toprak-kayip",
   onem:3,
@@ -328,7 +328,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Study Albania 'Italian Penetration' http://countrystudies.us/albania/28.htm : \"On July 30, 1925, the two nations signed an agreement returning the town of Saint Naum on Lake Ohrid and other disputed borderlands to Yugoslavia.\"",
   ic_not_d:"TDV'de bu anlaşma bulunamadı." },
 
-{ t:"1925-08-14",
+{ kimlik:"m-017791", t:"1925-08-14",
   b:"Svalbard Yasası yürürlüğe girdi: Svalbard Norveç Krallığı'na katıldı",
   tur:"toprak-kazanc",
   onem:4,
@@ -343,7 +343,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Sysselmesteren på Svalbard, 'Celebrating the 100th anniversary of the Svalbard Act on 14 August' https://www.sysselmesteren.no/en/news/2025/07/celebrating-the-100th-anniversary-of-the-svalbard-act-on-14-august : “The incorporation of Svalbard as part of the Kingdom of Norway occurred through the entry into force of the Svalbard Act on 14 August 1925.”",
   ic_not_d:"Valiliğin kuruluşu ve 1920 antlaşması bu sayfada ayrıntılı değil; genel bilgi." },
 
-{ t:"1925-09-01",
+{ kimlik:"m-017792", t:"1925-09-01",
   b:"Şili, Tarata bölgesini Peru'ya teslim etti",
   tur:"toprak-kayip",
   onem:3,
@@ -358,7 +358,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"US Dept. of State, Office of the Geographer, International Boundary Study No. 65 'Chile – Peru Boundary' (1966) https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs065.pdf : \"On September 1, 1925, in the presence of a plebiscitary commission presided over by General Pershing, Chile delivered Tarata over to Peru in accordance with an arbitral decision.\"",
   ic_not_d:"Alıntı PDF'ten metin çıkarıcıyla birebir alındı." },
 
-{ t:"1925-10-16",
+{ kimlik:"m-017793", t:"1925-10-16",
   b:"Locarno Antlaşması: Almanya'nın batı sınırları karşılıklı güvenceye bağlandı",
   tur:"antlasma",
   onem:4,
@@ -373,7 +373,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Avalon Project, 'Treaty of Mutual Guarantee between Germany, Belgium, France, Great Britain and Italy (The Locarno Pact)' https://avalon.law.yale.edu/20th_century/locarno_001.asp : imza satırı 16 Ekim 1925, Locarno (özet)",
   ic_not_d:" · İkinci tanıklık (ORTA-AVRUPA): Avalon 'Treaty of Mutual Guarantee between Germany, Belgium, France, Great Britain and Italy' https://avalon.law.yale.edu/20th_century/locarno_001.asp : \"Done at Locarno, October 16, 1925.\"" },
 
-{ t:"1925-10-19",
+{ kimlik:"m-017794", t:"1925-10-19",
   b:"Fransızlar Şam'ı top ve uçakla bombaladı (Suriye isyanı)",
   tur:"savas",
   onem:3,
@@ -388,7 +388,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Office of the Historian, FRUS 1925 Vol. II doc. 77 (Knabenshue, 'Beirut , October 19, 1925—1 p.m.') https://history.state.gov/historicaldocuments/frus1925v02/d77 : \"Keeley has just reported by telephone that French are bombarding city of Damascus with field guns and aeroplanes and that city is on fire.\" · FRUS 1925 Vol. II doc. 81 (23 Ekim 1925) https://history.state.gov/historicaldocuments/frus1925v02/d81 (özet: 100.000 altın lira ve 3.000 tüfek cezası, aksi hâlde bombardımanın yeniden başlayacağı) · TDV 'SURİYE' https://islamansiklopedisi.org.tr/suriye : \"İlk zamanlar kontrolü kaybeden Fransızlar, Ekim 1925’te Şam’ı havadan ve karadan bombalamalarına rağmen isyan 1927 baharına kadar sürdü.\"",
   ic_not_d:"19 Ekim bombardımanın sürdüğü gün (telgraf saat 13.00); başlangıç bir gün önce olabilir — ölçülmedi. Yeni madde (ek turda eklendi); isyan maddesinden bombardıman cümlesi çıkarıldı, çift görünüm yok." },
 
-{ t:"1925-12-03",
+{ kimlik:"m-017796", t:"1925-12-03",
   b:"İrlanda sınır anlaşması: Kuzey İrlanda sınırı mevcut hâliyle sabitlendi",
   tur:"antlasma",
   onem:4,
@@ -402,7 +402,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"İngiliz hükûmeti, İrlanda Serbest Devleti ve Kuzey İrlanda hükûmeti temsilcileri üçlü bir anlaşma imzaladı. 1921 antlaşmasının XII. maddesindeki sınır komisyonu yetkileri kaldırıldı ve Kuzey İrlanda'nın sınırı 1920 yasasındaki hâliyle sabitlendi. Serbest Devlet, antlaşmanın V. maddesinden doğan bir mali yükümlülükten de kurtuldu.",
   kaynak:"Hansard, 'Prime Minister's Announcement' (HC Deb 3 Dec 1925) https://api.parliament.uk/historic-hansard/commons/1925/dec/03/prime-ministers-announcement : anlaşma bir saat önce imzalandı, 3 Aralık 1925 tarihli (özet)" },
 
-{ t:"1925-12-05",
+{ kimlik:"m-017797", t:"1925-12-05",
   b:"Medine Suudiler'e teslim oldu",
   tur:"toprak-kayip",
   onem:3,
@@ -416,7 +416,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Ürdün ve Irak sınırları konusunda İngilizler'le anlaştıktan sonra Abdülazîz, Hâşimîler'in elinde kalan Medine'yi aldı.",
   kaynak:"TDV İslâm Ansiklopedisi 'ABDÜLAZÎZ b. SUÛD' https://islamansiklopedisi.org.tr/abdulaziz-b-suud : \"Ürdün ve Irak sınırları ile ilgili olarak İngilizler’le anlaşmalar yaptıktan sonra, Hâşimîler’in elinde kalan şehirlerden Medine (5 Aralık 1925) ve Cidde’yi de (22 Aralık) aldı.\"" },
 
-{ t:"1925-12-17",
+{ kimlik:"m-017798", t:"1925-12-17",
   b:"Türk-Sovyet Dostluk ve Saldırmazlık Antlaşması imzalandı",
   tur:"antlasma",
   onem:3,
@@ -431,7 +431,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'TÜRKİYE' https://islamansiklopedisi.org.tr/turkiye : \"Türk-Sovyet Dostluk ve Saldırmazlık Antlaşması imzalandı (17 Aralık 1925).\"",
   ic_not_d:"İmza yeri (Paris) TDV cümlesinde yok; kamera odağı için yazıldı, kaynakla ölçülmedi." },
 
-{ t:"1925-12-22",
+{ kimlik:"m-017800", t:"1925-12-22",
   b:"Cidde'nin teslimiyle Hicaz Krallığı sona erdi",
   tur:"son",
   onem:5,
@@ -446,7 +446,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'ABDÜLAZÎZ b. SUÛD' https://islamansiklopedisi.org.tr/abdulaziz-b-suud : \"Ürdün ve Irak sınırları ile ilgili olarak İngilizler’le anlaşmalar yaptıktan sonra, Hâşimîler’in elinde kalan şehirlerden Medine (5 Aralık 1925) ve Cidde’yi de (22 Aralık) aldı.\" ; \"Bu zaferlerden sonra 10 Ocak 1926’da Hicaz kralı ilân edildi.\"",
   ic_not_d:"Künye t=1925-12-31 yıl-düzeyi üst sınır; TDV gün veriyor (22 Aralık) → künye_sorunlari'na yazıldı. Kral Ali'nin feragat günü ayrıca bulunamadı." },
 
-{ t:"1926-01-01",
+{ kimlik:"m-017801", t:"1926-01-01",
   b:"Birinci Tiran Antlaşması: Arnavutluk İtalya'nın nüfuzuna girdi",
   tur:"antlasma",
   onem:3,
@@ -461,7 +461,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Albania 28.htm : \"Zogu resisted until an uprising in the northern mountains pressured the Albanian leader to conclude the First Treaty of Tiranë with the Italians in November 1926.\" · Columbia Encyclopedia 'Zog' https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/zog (özet)",
   ic_not_d:"GÜN BULUNAMADI (Kasım 1926) — YYYY-01-01 kuralı." },
 
-{ t:"1926-01-01",
+{ kimlik:"m-017802", t:"1926-01-01",
   b:"İtalyanlar Senûsî merkezi Cağbûb'u ele geçirdi",
   tur:"toprak-kayip",
   onem:3,
@@ -476,7 +476,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'SENÛSİYYE' https://islamansiklopedisi.org.tr/senusiyye : \"iktidarı ele geçiren faşist idare 1926 yılı Şubat ayında Cağbûb’u, 1931 yılı Ocak ayında Kufra’yı ele geçirdi.\"",
   ic_not_d:"Kaynak yalnız AY veriyor (Şubat 1926); kural gereği t=1926-01-01. ÇELİŞKİ (TDV içi): 'BERKA' maddesi \"Senûsî merkezlerinden Cağbûb ve Câlû’yu 1927’de işgal ettiler\" [TDV: berka] der." },
 
-{ t:"1926-01-01",
+{ kimlik:"m-017803", t:"1926-01-01",
   b:"Yemen İtalya ile dostluk ve ticaret antlaşması imzaladı",
   tur:"antlasma",
   onem:2,
@@ -491,7 +491,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'MÜTEVEKKİL-ALELLAH YAHYÂ HAMÎDÜDDİN' https://islamansiklopedisi.org.tr/mutevekkil-alellah-yahya-hamiduddin : \"1926’da İtalyanlar’la on yıl süreli bir dostluk ve ticaret antlaşması imzalayarak İtalya’dan silâh ve teknik yardım almayı başaran Yahyâ, Mayıs 1934’te İngilizler’le yaptığı bir dostluk akdiyle ülkesinin güneyindeki İngiliz himaye bölgesinin sınırlarını kabul etmesinin karşılığında devletinin İngiltere tarafından resmen tanınmasını sağladı.\"",
   ic_not_d:"Gün bulunamadı → YYYY-01-01. İmza yeri kaynakta yok." },
 
-{ t:"1926-05-12",
+{ kimlik:"m-017804", t:"1926-05-12",
   b:"Mayıs Darbesi: Piłsudski yönetimi ele geçirdi",
   tur:"rejim",
   onem:4,
@@ -505,7 +505,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Piłsudski'nin Witos hükûmetine karşı başlattığı silahlı gösteri Varşova'da, Piłsudski yanlısı birliklerle Cumhurbaşkanı Wojciechowski'ye bağlı birlikler arasında üç günlük çatışmaya dönüştü. Hükûmet ve cumhurbaşkanı çekildi; Piłsudski 1935'e dek ülkenin fiilî hâkimi oldu (sanacja rejimi).",
   kaynak:"Muzeum Józefa Piłsudskiego w Sulejówku 'Józef Piłsudski 1867–1935' https://muzeumpilsudski.pl/en/jozef-pilsudski-1867-1935-2/ : \"The demonstration turned – unfortunately – on May 12, 1926 in Warsaw, into a three-day struggle between soldiers who sided with Piłsudski and soldiers loyal to President Stanislaw Wojciechowski and the Constitution.\"" },
 
-{ t:"1926-05-23",
+{ kimlik:"m-017806", t:"1926-05-23",
   b:"Anayasa kabul edildi, Lübnan Cumhuriyeti ilân edildi",
   tur:"rejim",
   onem:4,
@@ -519,7 +519,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Fransız mandası altında Büyük Lübnan için anayasa kabul edildi ve Lübnan Cumhuriyeti ilân edildi. Manda idaresi sürdü; Lübnan Suriye'den ayrı bir siyasî birim olarak kurumsallaştı.",
   kaynak:"TDV İslâm Ansiklopedisi 'LÜBNAN' https://islamansiklopedisi.org.tr/lubnan : \"23 Mayıs 1926’da anayasa kabul edilip Lübnan Cumhuriyeti ilân edildi.\"" },
 
-{ t:"1926-05-28",
+{ kimlik:"m-017807", t:"1926-05-28",
   b:"28 Mayıs darbesi: Portekiz Birinci Cumhuriyeti sona erdi, askerî diktatörlük başladı",
   tur:"rejim",
   onem:5,
@@ -534,7 +534,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Library of Congress Country Studies, 'Portugal — Military Dictatorship' http://countrystudies.us/portugal/42.htm : “The coup d'état was bloodless because no military units came to the aid of the government. On May 30, the president of the republic, Bernardino Machado, turned the reins of power over to Commander José Mendes Cabeçadas” · “the May 28 Movement, as the coup was called”",
   ic_not_d:"28 Mayıs günü kaynakta yalnız hareketin adında geçer; 30 Mayıs yetki devri açık tarihtir. Yer (Braga) kaynakta yok — genel bilgi, ölçülemedi; editör Lizbon'a çevirebilir." },
 
-{ t:"1926-06-05",
+{ kimlik:"m-017809", t:"1926-06-05",
   b:"Ankara Antlaşması: Musul Irak'a bırakıldı",
   tur:"toprak-kayip",
   onem:4,
@@ -549,7 +549,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'TÜRKİYE' https://islamansiklopedisi.org.tr/turkiye : \"İç ve dış destekten mahrum kalan Türkiye, Musul meselesinde daha fazla direnemedi; İngiltere ve Irak ile imzaladığı Ankara Antlaşması’yla (5 Haziran 1926) Musul’un Türkiye’den ayrılmasını kabul etti.\" · TDV 'MUSTAFA KEMAL ATATÜRK' https://islamansiklopedisi.org.tr/mustafa-kemal-ataturk",
   ic_not_d:"Musul 1923'ten beri fiilen İngiliz/Irak idaresindeydi; haritada Türk toprağı değildi — bu madde hukukî kesinleşmedir, sınır çizgisi değişmeyebilir." },
 
-{ t:"1926-07-09",
+{ kimlik:"m-017810", t:"1926-07-09",
   b:"Çan Kay-şek Kuzey Seferi başkomutanı oldu; sefer Kanton'dan başladı",
   tur:"ic-savas",
   onem:4,
@@ -563,7 +563,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Guomindang ordusu, savaş ağalarını devirip Çin'i birleştirmek için Kanton'dan kuzeye yürüdü. Başlangıçta yalnız Guangdong ve Guangxi'yi tutan Milliyetçiler 1928'e kadar büyük şehirlerin çoğunu aldı.",
   kaynak:"Encyclopedia.com 'Chiang Kai-shek' (Korean War Reference Library bölümü) https://www.encyclopedia.com/people/history/chinese-and-taiwanese-history-biographies/chiang-kai-shek (özet); Library of Congress Country Studies 'China — Nationalism and Communism' http://countrystudies.us/china/21.htm : Kuzey Seferi Temmuz 1926'da Guangzhou'dan başlatıldı (özet)" },
 
-{ t:"1926-08-22",
+{ kimlik:"m-017811", t:"1926-08-22",
   b:"Pangalos diktatörlüğü devrildi",
   tur:"rejim",
   onem:2,
@@ -577,7 +577,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Pangalos rejimi General Kondilis'in hareketiyle devrildi; Kunduriotis cumhurbaşkanlığına geri çağrıldı ve parlamenter cumhuriyete dönüldü.",
   kaynak:"FHW, 'The Dictatorship of Pangalos' https://www.ime.gr/chronos/14/en/1923_1940/domestic_policy/facts/06.html : \"remained in power as prime minister and later as President of the Republic until 22 August 1926\" · Columbia Encyclopedia 'Pangalos, Theodore' (encyclopedia.com): \"Pangalos was overthrown in turn (Aug., 1926) by George Kondylis, who recalled Kondouriotis.\"" },
 
-{ t:"1926-10-02",
+{ kimlik:"m-017812", t:"1926-10-02",
   b:"Liberya, Firestone şirketine bir milyon akrelik kauçuk imtiyazı verdi",
   tur:"siyaset",
   onem:3,
@@ -592,7 +592,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1935 vol. I, No. 811, Agreement Between the Government of Liberia and the Firestone Plantations Company https://history.state.gov/historicaldocuments/frus1935v01/d811 (özet: Planting Agreement 2 Ekim 1926 tarihli, Liberya Meclisi'nin 18 Kasım 1926'da onayladığı yasa) · TDV 'LİBERYA' https://islamansiklopedisi.org.tr/liberya : \"Ancak Amerikan Firestone Tire and Rubber Company’nin 1926’da hükümetten kopardığı bir dizi tâvizle ülkeye gelmesi Avrupalılar’ın etkisini sona erdirdi.\"",
   ic_not_d:"'bir milyon akre' başlıkta: FRUS belgesinden okunmadı (arama sonucu özetinde geçti) — editör başlığı sadeleştirebilir." },
 
-{ t:"1926-11-19",
+{ kimlik:"m-017813", t:"1926-11-19",
   b:"Balfour Raporu: dominyonlar Britanya ile eşit statülü özerk topluluklar sayıldı",
   tur:"siyaset",
   onem:4,
@@ -607,7 +607,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"National Archives of Australia / Museum of Australian Democracy, Documenting a Democracy 'Balfour Declaration 1926' https://www.foundingdocs.gov.au/item-sdid-95.html : komite 15 toplantıda 27 Ekim–19 Kasım arasında çalıştı; rapor 1926 konferansında tümüyle kabul edildi (özet)",
   ic_not_d:"Gün: kaynak komitenin son toplantısını 19 Kasım (Cuma) veriyor; raporun resmî imza/kabul günü ayrıca ölçülmedi. Birleşik Krallık/İrlanda grubu aynı olayı yazmış olabilir — birleştirmede mükerrer denetlenmeli." },
 
-{ t:"1926-12-17",
+{ kimlik:"m-017814", t:"1926-12-17",
   b:"Litvanya'da askerî darbe: Smetona yönetimi ele geçirdi",
   tur:"rejim",
   onem:4,
@@ -622,7 +622,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Chase, The Story of Lithuania (1946), bölüm XXVIII https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Europe/Lithuania/_Topics/history/_Texts/CHASOL/28*.html : \"On the night of December 16‑17, 1926, dispersed the Seimas while still in session\" · LOC Lithuania http://countrystudies.us/lithuania/2.htm : \"In 1926 the Socialist-Populist coalition government was removed by a military coup.\"",
   ic_not_d:"Alıntı parça hâlinde (özne cümle başında)." },
 
-{ t:"1927-01-01",
+{ kimlik:"m-017815", t:"1927-01-01",
   b:"İtalya Mâcerteyn ve Obbia (Hobyo) sultanlıklarının topraklarını işgal etti",
   tur:"son",
   onem:5,
@@ -637,7 +637,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'SOMALİ' https://islamansiklopedisi.org.tr/somali : \"Ülkenin iç kısımlarında hüküm süren Mâcerteyn ve Obbia emirliklerine ait topraklar ise 1927’de İtalyanlar tarafından işgal edildi.\"",
   ic_not_d:"TDV yalnız YIL veriyor; kurumsal kaynakta gün bulunamadı (LoC Somalia 11.htm tarih vermiyor). Sefer 1925'te başlamış olabilir (De Vecchi) — kaynaklı değil, yazılmadı." },
 
-{ t:"1927-02-18",
+{ kimlik:"m-017816", t:"1927-02-18",
   b:"Kanada Washington'a ilk elçisini gönderdi; ABD Kanada'nın dış işlerindeki özerkliğini tanıdı",
   tur:"diplomasi",
   onem:3,
@@ -651,7 +651,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Vincent Massey'in Kanada'nın ilk büyükelçi düzeyindeki temsilcisi (Envoy Extraordinary) olarak güven mektubunu sunmasıyla ABD, Kanada'yı dış ilişkilerinde özerk bir devlet olarak tanıdı; 1 Haziran 1927'de Ottawa'da ABD elçiliği açıldı. 1926 Balfour Raporu'nun ilk somut dış yansımalarındandır.",
   kaynak:"OH 'Canada — Countries' https://history.state.gov/countries/canada : 18 Şubat 1927 Massey; ABD elçiliği Ottawa 1 Haziran 1927 (özet)" },
 
-{ t:"1927-04-12",
+{ kimlik:"m-017817", t:"1927-04-12",
   b:"Şanghay tasfiyesi: Çan Kay-şek komünistlere saldırdı, Birinci Birleşik Cephe çöktü",
   tur:"ic-savas",
   onem:4,
@@ -665,7 +665,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Milliyetçi birlikler Şanghay'daki komünist işçi örgütlenmesini ezdi. Çan aynı ay Nanking'de komünist karşıtı bir hükûmet kurdu; Guomindang ile Çin Komünist Partisi arasındaki ittifak sona erdi.",
   kaynak:"Encyclopedia.com 'Chiang Kai-shek Purges Communists' (St. James Encyclopedia of Labor History Worldwide) https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/chiang-kai-shek-purges-communists (özet); LoC Country Studies China http://countrystudies.us/china/21.htm : Nanjing'de Nisan 1927'de komünist karşıtı hükûmet (özet)" },
 
-{ t:"1927-05-04",
+{ kimlik:"m-017818", t:"1927-05-04",
   b:"Tipitapa anlaşması: Stimson aracılığıyla Nikaragua iç savaşı durduruldu",
   tur:"ic-savas",
   onem:3,
@@ -679,7 +679,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"ABD elçisi Henry L. Stimson ile Liberal komutan José María Moncada, Managua'nın doğusundaki Tipitapa'da görüşerek 'Anayasacı Savaş'ı bitiren düzenlemeye vardı: Díaz 1928 seçimlerine dek başkan kalacak, seçimler ABD denetiminde yapılacak, ABD'li subaylar komutasında Ulusal Muhafız kurulacaktı. Moncada'nın generallerinden yalnız Sandino silah bırakmayı reddetti.",
   kaynak:"Encyclopedia of Latin American History and Culture 'Tipitapa Agreements' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/tipitapa-agreements : 4 Mayıs 1927 (özet)" },
 
-{ t:"1927-05-09",
+{ kimlik:"m-017819", t:"1927-05-09",
   b:"Avustralya Parlamentosu yeni başkent Canberra'da toplandı",
   tur:"siyaset",
   onem:3,
@@ -693,7 +693,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Federal Parlamento Canberra'daki Geçici Parlamento Binası'nda toplanmaya başladı; bina 1988'e dek kullanıldı. Canberra fiilen federal başkent oldu.",
   kaynak:"Parliamentary Education Office (Avustralya Parlamentosu) 'Australian Parliament history timeline — Provisional Parliament House opens' https://peo.gov.au/understand-our-parliament/history-of-parliament/history-milestones/australian-parliament-history-timeline/ : 9 Mayıs 1927 (özet)" },
 
-{ t:"1927-07-15",
+{ kimlik:"m-017820", t:"1927-07-15",
   b:"Viyana'da Temmuz ayaklanması: Adalet Sarayı yakıldı",
   tur:"ic-savas",
   onem:3,
@@ -708,7 +708,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Wien Geschichte Wiki (Viyana Belediyesi) 'Justizpalastbrand' https://www.geschichtewiki.wien.gv.at/Justizpalastbrand : \"Das Urteil im Schattendorfer Prozess führte am 15. Juli 1927 zu Massendemonstrationen in Wien und schließlich zum Justizpalastbrand.\"",
   ic_not_d:"Ölü sayısı kaynağın bu satırında yok; yazılmadı." },
 
-{ t:"1927-11-18",
+{ kimlik:"m-017821", t:"1927-11-18",
   b:"Mevlây Yûsuf'un ölümü üzerine V. Muhammed Fas sultanı oldu",
   tur:"hanedan",
   onem:4,
@@ -723,7 +723,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'MUHAMMED V' https://islamansiklopedisi.org.tr/muhammed-v : \"Mevlây Yûsuf’un âni ölümü üzerine Fransızlar genç ve tecrübesiz Muhammed’in tahta çıkmasını sağladılar (18 Kasım 1927).\"",
   ic_not_d:"TDV fas maddesi yalnız yıl verir ('1927’de ölen Mevlây Yûsuf’un yerine küçük oğlu Sîdî Muhammed'). Gün TDV muhammed-v'den." },
 
-{ t:"1928-09-01",
+{ kimlik:"m-017830", t:"1928-09-01",
   b:"Arnavutluk krallık oldu, Zogu 'I. Zog' adıyla kral ilân edildi",
   tur:"rejim",
   onem:4,
@@ -738,7 +738,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İA 'Arnavutluk': \"üç yıl sonra ise kral ilân edildi (Eylül 1928)\" · LoC Albania 29.htm : \"A new constituent assembly amended the constitution, making Albania a kingdom and transforming Zogu into Zog I\"",
   ic_not_d:"Gün 1 Eylül 1928 (Britannica «Zog I»; FRUS 1928 v.I d705) — kron-balkan 28 Eki 2026. Eski not: Ay çelişkisi: TDV Eylül, LoC kronoloji tablosu (4.htm) 'August' (meclisin dağılması ve krallık ilânı aynı cümlede). TDV esas alındı. Künyede 'Prenslik' adı bu tarihten sonra 'Krallık'tır — künye adı sorusu koordinatöre." },
 
-{ t:"1928-01-01",
+{ kimlik:"m-017822", t:"1928-01-01",
   b:"Milliyetçiler Pekin'i aldı; başkent Nanking'e taşındı, Kuzey Seferi tamamlandı",
   tur:"toprak-kazanc",
   onem:4,
@@ -753,7 +753,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Encyclopedia.com 'Northern Expedition' (The Columbia Encyclopedia, 6th ed.) https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/northern-expedition : Pekin Haziran 1928'de alındı, millî hükûmet Nanjing'e taşındı (özet)",
   ic_not_d:"Kaynak yalnız AY veriyor (Haziran 1928); gün bulunamadı, kural gereği t YYYY-01-01. Haziran günü akademik kaynakla ölçülürse düzeltilmeli — senkron sırası bu yüzden yanlış olabilir." },
 
-{ t:"1928-03-25",
+{ kimlik:"m-017824", t:"1928-03-25",
   b:"General Carmona cumhurbaşkanı seçildi",
   tur:"rejim",
   onem:3,
@@ -767,7 +767,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Askerî rejimin lideri General Óscar Carmona 25 Mart 1928'de cumhurbaşkanlığına seçildi ve cumhuriyetçi Albay Vicente de Freitas'ı başbakan atadı. Bu atama, askerî diktatörlük döneminde monarşinin geri gelmeyeceğini fiilen güvenceye aldı.",
   kaynak:"LoC Country Studies, 'Portugal — Military Dictatorship' http://countrystudies.us/portugal/42.htm : “On March 25, 1928, General Carmona was elected to the presidency of the republic”" },
 
-{ t:"1928-04-27",
+{ kimlik:"m-017825", t:"1928-04-27",
   b:"Salazar Maliye Bakanı oldu",
   tur:"siyaset",
   onem:3,
@@ -781,7 +781,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Coimbra Üniversitesi ekonomi profesörü António de Oliveira Salazar, bütün bakanlıkların harcamaları üzerinde tam denetim şartıyla 27 Nisan 1928'de Maliye Bakanlığı'nı kabul etti. İlk yılında bütçe fazlası vererek rejimin güçlü adamı hâline geldi.",
   kaynak:"LoC Country Studies, 'Portugal — Military Dictatorship' http://countrystudies.us/portugal/42.htm : “Salazar accepted the post on April 27, 1928, only after he had demanded and had been granted complete control over the expenditures of all government ministries.”" },
 
-{ t:"1928-05-26",
+{ kimlik:"m-017826", t:"1928-05-26",
   b:"Smetona kararnameyle yeni Litvanya anayasasını ilân etti",
   tur:"rejim",
   onem:2,
@@ -796,7 +796,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Chase, The Story of Lithuania (1946), bölüm XXVIII https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Europe/Lithuania/_Topics/history/_Texts/CHASOL/28*.html : \"On May 26, 1928, he promulgated by decree a new Constitution, which referred to Vilnius as the Lithuanian capital.\"",
   ic_not_d:"'yetkileri genişletti' kısmı kaynakta açıkça yok — silinebilir." },
 
-{ t:"1928-07-17",
+{ kimlik:"m-017827", t:"1928-07-17",
   b:"Seçilmiş devlet başkanı Obregón suikastle öldürüldü",
   tur:"rejim",
   onem:3,
@@ -811,7 +811,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Encyclopedia of Latin American History and Culture 'Obregón Salido, Álvaro (1880–1928)' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/obregon-salido-alvaro-1880-1928 : ölüm 17 Temmuz 1928; göreve başlamadan suikast (özet)",
   ic_not_d:"Yer (San Ángel) ELAHC maddesinde yok; encyclopedia.com'daki başka bir biyografi özetinde geçiyor ve orada gün '17 Ağustos' diye bozuk görünüyordu — ELAHC günü esas alındı." },
 
-{ t:"1928-08-02",
+{ kimlik:"m-017828", t:"1928-08-02",
   b:"Habeşistan ile İtalya dostluk, uzlaşma ve tahkim antlaşması imzaladı",
   tur:"antlasma",
   onem:2,
@@ -826,7 +826,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"UN, Reports of International Arbitral Awards vol. III, 'L’incident de Walwal (Italie contre Éthiopie), 3 septembre 1935', s. 1657-1667 https://legal.un.org/riaa/cases/vol_III/1657-1667.pdf : \"COMPROMIS : Traité d'amitié, de conciliation et d'arbitrage du 2 août 1928.\" · LoC Country Study Ethiopia 'The Interregnum' http://countrystudies.us/ethiopia/16.htm (özet: 1928 yirmi yıllık dostluk antlaşması, Asab serbest bölgesi)",
   ic_not_d:"İmza yeri kaynakta yok; yer_kon temsilî (Addis Ababa)." },
 
-{ t:"1928-08-27",
+{ kimlik:"m-017829", t:"1928-08-27",
   b:"Kellogg-Briand Paktı Paris'te imzalandı: savaş ulusal politika aracı olmaktan çıkarıldı",
   tur:"antlasma",
   onem:2,
@@ -841,7 +841,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"OH Milestones 'The Kellogg-Briand Pact, 1928' https://history.state.gov/milestones/1921-1936/kellogg : “The Kellogg-Briand Pact was an agreement to outlaw war signed on August 27, 1928” · Avalon https://avalon.law.yale.edu/20th_century/kbpact.asp (imza tarihi, özet)",
   ic_not_d:"OH sayfası 'retired' (bakımsız) olarak işaretli; tarih Avalon metniyle teyitli." },
 
-{ t:"1928-12-10",
+{ kimlik:"m-017831", t:"1928-12-10",
   b:"MHDP 7. Kurultayı: sol kanat kazandı, Moğolistan'da kollektifleştirme dönemi başladı",
   tur:"rejim",
   onem:3,
@@ -856,7 +856,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LOC Mongolia 'Purges of the Opposition, 1928-32' http://countrystudies.us/mongolia/29.htm : \"A decisive clash between leftists and rightists occurred at the Seventh Party Congress from late October to December 10, 1928.\"",
   ic_not_d:"Madde günü kurultayın kapanışıdır." },
 
-{ t:"1929-01-01",
+{ kimlik:"m-017832", t:"1929-01-01",
   b:"Fizan'daki son direniş kırıldı",
   tur:"toprak-kayip",
   onem:2,
@@ -871,7 +871,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'LİBYA' https://islamansiklopedisi.org.tr/libya : \"Aynı yıl Tunus sınırı bölgesinde ve 1929’da Fizan’daki bütün direnç kırıldı.\"",
   ic_not_d:"YIL hassasiyeti. Fizan direnişinin doğrudan Senûsî olduğu TDV cümlesinde açık değil — senusi künyesine bağlanması editör kararı; gerekirse taraflardan 'senusi' çıkarılsın." },
 
-{ t:"1929-01-06",
+{ kimlik:"m-017833", t:"1929-01-06",
   b:"Kral Aleksandar anayasayı kaldırdı, kral diktatörlüğü kuruldu",
   tur:"rejim",
   onem:4,
@@ -886,7 +886,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İA 'Yugoslavya' https://islamansiklopedisi.org.tr/yugoslavya : \"Kral Aleksandar tarafından 6 Ocak 1929’da anayasa kaldırıldı ve kral diktatörlüğü kuruldu\"",
   ic_not_d:"Künyedeki 1929-10-03 ad değişikliği maddeleri (iki kez yazılmış — MÜKERRER, künye sahibine bildirilmeli) ile karışmaz: bu madde diktatörlük ilânıdır." },
 
-{ t:"1929-01-14",
+{ kimlik:"m-017834", t:"1929-01-14",
   b:"Emânullah Han tahttan feragat etti; Kâbil isyancılara düştü",
   tur:"rejim",
   onem:4,
@@ -901,7 +901,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'EMÂNULLAH HAN' https://islamansiklopedisi.org.tr/emanullah-han : \"Beççe-i Saka adlı bir eşkıya Kâbil’i kuşattı (Ocak 1929) ve Emânullah Kandehar’a kaçmak zorunda kaldı.\" ; \"14 Ocak 1929’da ağabeyi İnâyetullah Han lehine tahttan feragat etti.\" · LOC Country Studies Afghanistan 'Reform, Popular Reaction, and Forced Abdication' http://countrystudies.us/afghanistan/19.htm (özet: İnâyetullah üç gün hüküm sürdü)",
   ic_not_d:"Beççe-i Sakā'nın (Habîbullah Kelekânî) Kâbil'de emîr ilânının günü açılan kaynaklarda yok; ayrı madde yazılmadı. Künye 'Bârekzâyî Emirliği' — 1929 Ocak-Ekim arası Kelekânî yönetimi künye içinde hanedan kesintisidir (künye sorunu olarak bildirildi)." },
 
-{ t:"1929-02-11",
+{ kimlik:"m-017836", t:"1929-02-11",
   b:"Laterano Antlaşmaları: İtalya Vatikan Şehri Devleti'nin egemenliğini tanıdı",
   tur:"antlasma",
   onem:4,
@@ -916,7 +916,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Santa Sede 'Patti lateranensi, 11 febbraio 1929' https://www.vatican.va/roman_curia/secretariat_state/archivio/documents/rc_seg-st_19290211_patti-lateranensi_it.html : \"L’Italia riconosce alla Santa Sede la piena proprietà e la esclusiva ed assoluta potestà e giurisdizione sovrana sul Vaticano\"",
   ic_not_d:"Vatikan Şehri Devleti için künye listede yok; taraflara konmadı. Onay belgeleri 7 Haziran 1929'da değişildi (aynı kaynak)." },
 
-{ t:"1929-05-23",
+{ kimlik:"m-017837", t:"1929-05-23",
   b:"Emânullah Han geri dönüş harekâtını bırakıp Hindistan'a kaçtı",
   tur:"hanedan",
   onem:3,
@@ -931,7 +931,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'EMÂNULLAH HAN' https://islamansiklopedisi.org.tr/emanullah-han : \"Bazı kabilelerin desteğini sağladıysa da Rusya ve İngiltere’den istediği yardımı elde edemeyince harekâtını yarıda kesip geri döndü ve 23 Mayıs 1929’da Hindistan’a kaçtı.\"",
   ic_not_d:"Konum Kandehar (harekât üssü) — çıkış noktası kaynakta yok." },
 
-{ t:"1929-06-03",
+{ kimlik:"m-017838", t:"1929-06-03",
   b:"Lima Antlaşması: Tacna Peru'ya, Arika Şili'ye bırakıldı",
   tur:"antlasma",
   onem:4,
@@ -946,7 +946,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"International Boundary Study No. 65 https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs065.pdf : \"In a treaty signed at Lima on June 3, 1929, Article 2 delimited the international boundary dividing the disputed territory of Tacna and Arica between Peru and Chile.\" · Encyclopedia.com 'Lima, Treaty of (1929)' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/lima-treaty-1929 (özet)",
   ic_not_d:"ÇELİŞKİ: Encyclopedia of Latin American History and Culture imza tarihini 16 Nisan 1929 veriyor; ABD Coğrafyacılık Ofisi (IBS 65) antlaşma metnine dayanarak 3 Haziran 1929. IBS esas alındı." },
 
-{ t:"1929-06-21",
+{ kimlik:"m-017839", t:"1929-06-21",
   b:"Cristero Savaşı sona erdi: Katolik ibadeti yeniden başladı",
   tur:"ic-savas",
   onem:3,
@@ -961,7 +961,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Encyclopedia of Latin American History and Culture 'Cristero Rebellion' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/cristero-rebellion : 21 Haziran 1929'da ibadet yeniden başladı (özet)",
   ic_not_d:"İsyanın başlangıç günü (Temmuz 1926 ibadet grevi) kaynakta gün olarak yok; ayrı madde yazılmadı." },
 
-{ t:"1929-08-28",
+{ kimlik:"m-017841", t:"1929-08-28",
   b:"Tacna, Şili'den Peru'ya fiilen teslim edildi",
   tur:"toprak-kazanc",
   onem:4,
@@ -975,7 +975,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Lima Antlaşması uyarınca Şili ve Peru delegeleri Tacna'da toprak teslim tutanağını imzaladı ve Tacna Peru idaresine geçti. Sınır taşlarının dikilmesi ertesi yıl tamamlandı; 5 Ağustos 1930'da Lima'da işaretleme protokolü imzalandı.",
   kaynak:"International Boundary Study No. 65 https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs065.pdf : \"...pursuant to the agreement contained in the Act Regarding the Delivery of Territories, signed at Tacna by Delegates of Chile and Peru on August 28, 1929...\"" },
 
-{ t:"1929-10-12",
+{ kimlik:"m-017842", t:"1929-10-12",
   b:"Nâdir Han Kâbil'i isyancılardan geri aldı",
   tur:"ic-savas",
   onem:4,
@@ -989,7 +989,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Fransa'dan dönen eski ordu kumandanı Nâdir Han ve kardeşleri Peşâver üzerinden Afganistan'a girip topladıkları kuvvetlerle Kâbil'i Beççe-i Sakā yönetiminden kurtardı.",
   kaynak:"TDV İslâm Ansiklopedisi 'AFGANİSTAN' https://islamansiklopedisi.org.tr/afganistan : \"Başşehir Kâbil’in isyancıların eline geçmesi üzerine, daha önce Emânullah Han tarafından Fransa’ya sürgüne gönderilmiş olan ordu kumandanı Nâdir Han ve kardeşleri derhal geri dönerek Peşâver üzerinden Afganistan’a girdiler ve topladıkları kuvvetlerle kısa zamanda Kâbil’i kurtardılar (12 Ekim 1929).\"" },
 
-{ t:"1929-10-16",
+{ kimlik:"m-017843", t:"1929-10-16",
   b:"Nâdir Han Afganistan hükümdarı ilân edildi (Musâhibân kolu)",
   tur:"hanedan",
   onem:4,
@@ -1003,7 +1003,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Kabile reislerinin katıldığı bir mecliste, hânedanın kurucusu Dost Muhammed Han'ın kardeşinin torunu Nâdir Han hükümdar ilân edildi. Bârekzâyî soyunun Musâhibân kolu tahta geçti; ilân Eylül 1930'da bir loya cirgeyle onaylandı.",
   kaynak:"TDV İslâm Ansiklopedisi 'AFGANİSTAN' https://islamansiklopedisi.org.tr/afganistan : \"Bu başarı halk tarafından memnuniyetle karşılandı ve kabile reislerinin iştirak ettiği bir mecliste, hânedanın kurucusu Dost Muhammed Han’ın kardeşinin torunu olan Nâdir Han Afganistan hükümdarı ilân edildi (16 Ekim 1929).\" · LOC Country Studies Afghanistan 'Muhammad Nadir Shah, 1929-33' http://countrystudies.us/afghanistan/21.htm (özet: Eylül 1930 loya cirgesi tahta çıkışı onayladı)" },
 
-{ t:"1929-10-29",
+{ kimlik:"m-017844", t:"1929-10-29",
   b:"Kara Salı: New York borsası çöktü, Büyük Buhran başladı",
   tur:"siyaset",
   onem:3,
@@ -1017,7 +1017,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"28 Ekim 'Kara Pazartesi'de Dow Jones yaklaşık %13, ertesi gün 'Kara Salı'da yaklaşık %12 düştü. Çöküş dünya çapındaki Büyük Buhran'ın başlangıç halkasıdır; Latin Amerika'da ihracat fiyatlarının çöküşü 1930-32 darbeler dalgasını besledi.",
   kaynak:"Federal Reserve History 'Stock Market Crash of 1929' https://www.federalreservehistory.org/essays/stock-market-crash-of-1929 : Kara Pazartesi 28 Ekim 1929 ~%13, Kara Salı ~%12 (özet)" },
 
-{ t:"1930-01-01",
+{ kimlik:"m-017845", t:"1930-01-01",
   b:"Fransız Guyanası'nın iç kesimi ayrı 'İnini Toprağı' olarak örgütlendi",
   tur:"siyaset",
   onem:3,
@@ -1032,7 +1032,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Edenz Maurice, 'Une école malgré tout dans le Territoire de l'Inini (1930-1960)', Cahiers des Amériques latines 93 (2020) https://journals.openedition.org/cal/10573 (özet) · Gérard Thabouillot, 'Être chef de poste en Inini (1930-1969)', Outre-Mers 370 (2011) https://www.persee.fr/doc/outre_1631-0438_2011_num_98_370_4532 (özet)",
   ic_not_d:"HASSASİYET: Akademik kaynaklarda yalnız yıl (1930) okundu. Vikipedi (fr) kuruluş kararnamesini 6 Haziran 1930 veriyor (JO de la Guyane 2 Ağustos 1930'a atıfla) ama bu gün akademik/kurumsal bir kaynakta doğrulanamadı → yıl-başı yazıldı." },
 
-{ t:"1930-01-28",
+{ kimlik:"m-017846", t:"1930-01-28",
   b:"Primo de Rivera diktatörlüğü sona erdi: general istifa etti",
   tur:"rejim",
   onem:4,
@@ -1046,7 +1046,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"1923'ten beri İspanya'yı yöneten General Miguel Primo de Rivera, yalnız ve hasta biçimde 28 Ocak 1930'da istifa etti. Ardından gelen Berenguer ve Aznar hükûmetleri anayasal düzeni yeniden kuramadı ve monarşinin sonu yaklaştı.",
   kaynak:"Congreso de los Diputados, 'II República Española 1931-1939' https://www.congreso.es/es/cem/iirepesp : “Tras la dimisión de Primo de Rivera el 28 de enero de 1930, los sucesivos gobiernos de Berenguer y Aznar no consiguen restablecer un orden constitucional”" },
 
-{ t:"1930-02-24",
+{ kimlik:"m-017847", t:"1930-02-24",
   b:"Dominik'te Vásquez'e karşı ayaklanma; Trujillo iktidar yolunu açtı",
   tur:"rejim",
   onem:4,
@@ -1061,7 +1061,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1930 c. II d815 (Curtis'ten Dışişleri'ne) https://history.state.gov/historicaldocuments/frus1930v02/d815 : elçilik ayaklanmayı 24 Şubat sabahı öğrendi; Vásquez'in istifası anlaşması (özet) · LoC Country Studies 'The Era of Trujillo' http://countrystudies.us/dominican-republic/11.htm : Şubat'ta Estrella Ureña ayaklanması, Ağustos'ta Trujillo'nun göreve başlaması (özet) · FRUS 1930 c. II d825 (19 Mayıs 1930) seçim sonuçları https://history.state.gov/historicaldocuments/frus1930v02/d825 (özet)",
   ic_not_d:"24 Şubat 'başlangıç' değil 'en geç' günüdür (ayaklanma 23 Şubat gecesi başlamış olabilir). Trujillo'nun yemin günü (yaygın: 16 Ağustos 1930) yalnız Vikipedi'de görüldü; ayrı madde yazılmadı. Kamera: Santiago." },
 
-{ t:"1930-05-16",
+{ kimlik:"m-017848", t:"1930-05-16",
   b:"Fransız himaye idaresi 'Berberî Zahiri'ni çıkardı",
   tur:"siyaset",
   onem:3,
@@ -1076,7 +1076,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Joseph Luccioni, 'L'élaboration du dahir berbère du 16 mai 1930', Revue des mondes musulmans et de la Méditerranée 38 (1984), Persée https://www.persee.fr/doc/remmm_0035-1474_1984_num_38_1_2046 (özet: makale zahiri Fas milliyetçiliğinin 'vaftiz belgesi' sayar)",
   ic_not_d:"Gün makale başlığından. TDV fas/muhammed-v maddelerinde Berberî zahiri adıyla geçmiyor (bulunamadı)." },
 
-{ t:"1930-08-25",
+{ kimlik:"m-017849", t:"1930-08-25",
   b:"Peru'da Leguía'nın on bir yıllık iktidarı darbeyle sona erdi",
   tur:"rejim",
   onem:4,
@@ -1090,7 +1090,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Arequipa'da Yarbay Sánchez Cerro'nun başlattığı ayaklanma üzerine Cumhurbaşkanı Augusto Leguía 25 Ağustos 1930 sabahı istifa etti; yönetime askerî cunta geçti. Büyük Buhran'ın vurduğu 'Oncenio' (1919-30) böylece kapandı ve Sánchez Cerro ülkenin yeni güçlü adamı oldu.",
   kaynak:"FRUS 1930 v03, belge 645 (Maslahatgüzar Mayer'den, Lima, 25 Ağustos 1930) https://history.state.gov/historicaldocuments/frus1930v03/d645 (özet) · Encyclopedia.com 'Oncenio' (özet)" },
 
-{ t:"1930-09-06",
+{ kimlik:"m-017850", t:"1930-09-06",
   b:"Arjantin'de Uriburu darbesi: Yrigoyen devrildi",
   tur:"rejim",
   onem:4,
@@ -1104,7 +1104,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Emekli General José Félix Uriburu'nun önderliğindeki askerî-sivil darbe, ikinci döneminde olan Cumhurbaşkanı Hipólito Yrigoyen'i devirdi. Arjantin'in 1930-43 'uğursuz on yılı' ve ordunun siyasete düzenli müdahalesi bu darbeyle başladı; Uriburu Şubat 1932'ye dek fiilî cumhurbaşkanı kaldı.",
   kaynak:"Encyclopedia.com — 'Uriburu, José Félix (1868–1932)' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/uriburu-jose-felix-1868-1932 ve 'Irigoyen, Hipólito (1852–1933)' (özet)" },
 
-{ t:"1930-10-03",
+{ kimlik:"m-017852", t:"1930-10-03",
   b:"Brezilya'da 1930 Devrimi başladı",
   tur:"ic-savas",
   onem:3,
@@ -1118,7 +1118,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"1 Mart 1930 seçimini kaybeden Getúlio Vargas'ın taraftarları Rio Grande do Sul, Minas Gerais ve Paraíba'da eşzamanlı ayaklandı. 24 Ekim'e kadar ülke isyancıların eline geçti; askerî cunta Cumhurbaşkanı Washington Luís'i görevden alıp sürgüne gönderdi.",
   kaynak:"Encyclopedia.com — 'Revolution of 1930' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/revolution-1930 (özet)" },
 
-{ t:"1930-10-30",
+{ kimlik:"m-017853", t:"1930-10-30",
   b:"Türk-Yunan dostluk antlaşması Ankara'da imzalandı",
   tur:"antlasma",
   onem:3,
@@ -1133,7 +1133,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İA 'Yunanistan' https://islamansiklopedisi.org.tr/yunanistan : \"Türkiye ile Yunanistan arasında mübadeleyle ilgili sorunlar çözülerek 30 Ekim 1930’da bir dostluk antlaşması imzalandı\"",
   ic_not_d:"Türkiye grubu da aynı olayı yazabilir — birleştirmede mükerrer denetimi yapılmalı." },
 
-{ t:"1930-11-02",
+{ kimlik:"m-017854", t:"1930-11-02",
   b:"Ras Tafari, Hâile Selâsiye adıyla Habeş imparatoru olarak taç giydi",
   tur:"hanedan",
   onem:4,
@@ -1148,7 +1148,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Shumet Sishagne, 'Haile Selassie Is Crowned Emperor of Ethiopia', EBSCO Research Starters https://www.ebsco.com/research-starters/history/haile-selassie-crowned-emperor-ethiopia (özet: 2 Kasım 1930'da resmen taç giydi) · TDV 'ETİYOPYA' https://islamansiklopedisi.org.tr/etiyopya : \"1930’da imparatoriçe ölünce Ras Tafari Hâile Selâsiye adıyla tahta çıktı\"",
   ic_not_d:"Zevditu'nun ölüm günü kaynakta verilmedi (LoC: Nisan 1930; EBSCO: Gugsa'nın ölümünden iki gün sonra) — ayrı madde yazılmadı, türetilmedi." },
 
-{ t:"1930-11-03",
+{ kimlik:"m-017855", t:"1930-11-03",
   b:"Getúlio Vargas geçici hükûmetin başına geçti; Eski Cumhuriyet sona erdi",
   tur:"rejim",
   onem:4,
@@ -1162,7 +1162,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Cunta iktidarı başkente ulaşan devrim önderine devretti; Vargas süresi ve yetkisi sınırsız geçici hükûmet başkanı oldu. São Paulo-Minas Gerais dönüşümlü iktidarına dayanan 'Eski Cumhuriyet' (1889-1930) böylece kapandı ve Vargas dönemi (1930-45) başladı.",
   kaynak:"Encyclopedia.com — 'Vargas, Getúlio Dornelles (1883–1954)' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/vargas-getulio-dornelles-1883-1954 (özet)" },
 
-{ t:"1930-12-03",
+{ kimlik:"m-017856", t:"1930-12-03",
   b:"Zorla çalıştırma skandalı üzerine Liberya Devlet Başkanı King istifa etti",
   tur:"rejim",
   onem:3,
@@ -1177,7 +1177,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1930 vol. III, No. 349 (882.001/54), The Chargé in Liberia (Reber) to the Secretary of State, Monrovia 3 Aralık 1930 https://history.state.gov/historicaldocuments/frus1930v03/d349 (özet: King aynı öğleden sonra saat 3'te istifa edeceğini bildirdi; halefi Dışişleri Bakanı Edwin Barclay)",
   ic_not_d:"Belge istifayı 'bu öğleden sonra saat 3'te' diye önceden bildirir; gerçekleşme ayrıca teyit edilmedi. Belgede istifa gerekçesi 'reform programına muhalefet'; Milletler Cemiyeti komisyonu bağlamı 'International Commission' ibaresinden." },
 
-{ t:"1931-01-01",
+{ kimlik:"m-017857", t:"1931-01-01",
   b:"Srinagar'da polis ateşi: Keşmir Müslümanlarının Dogra yönetimine karşı hareketi başladı",
   tur:"siyaset",
   onem:3,
@@ -1192,7 +1192,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'Keşmir' https://islamansiklopedisi.org.tr/kesmir : \"1931'de Srinagar halkı polisin ateş açarak yirmi bir kişiyi öldürmesini protesto etmek için sokaklara döküldü.\"",
   ic_not_d:"HASSASİYET: yaygın gün 13 Temmuz 1931 yalnız Vikipedi ve basın/köşe yazılarında görüldü (kırmızı çizgi) — kullanılmadı; kural gereği t=1931-01-01." },
 
-{ t:"1931-01-01",
+{ kimlik:"m-017858", t:"1931-01-01",
   b:"Hâile Selâsiye Habeşistan'ın ilk yazılı anayasasını ilân etti",
   tur:"rejim",
   onem:3,
@@ -1207,7 +1207,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Study Ethiopia 'Haile Selassie: The Prewar Period, 1930-36' http://countrystudies.us/ethiopia/17.htm (özet: Temmuz 1931'de anayasa) · TDV 'ETİYOPYA' https://islamansiklopedisi.org.tr/etiyopya : \"1931’de de meşrutiyet ilân edilerek parlamenter hayata geçildi.\"",
   ic_not_d:"Kaynak yalnız AY veriyor (Temmuz 1931); kural gereği t=1931-01-01. 16 Temmuz 1931 yalnız Vikipedi'de görüldü — kullanılmadı." },
 
-{ t:"1931-01-01",
+{ kimlik:"m-017859", t:"1931-01-01",
   b:"İtalyanlar Kufra vahasını ele geçirdi",
   tur:"son",
   onem:5,
@@ -1223,7 +1223,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'SENÛSİYYE' https://islamansiklopedisi.org.tr/senusiyye : \"iktidarı ele geçiren faşist idare 1926 yılı Şubat ayında Cağbûb’u, 1931 yılı Ocak ayında Kufra’yı ele geçirdi.\"",
   ic_not_d:"Kaynak yalnız AY veriyor (Ocak 1931); kural gereği t=1931-01-01 = künye t. Kesin gün (19/20 Ocak) yalnız Vikipedi düzeyinde — kullanılmadı." },
 
-{ t:"1931-04-14",
+{ kimlik:"m-017860", t:"1931-04-14",
   b:"İspanya'da İkinci Cumhuriyet ilan edildi, Kral XIII. Alfonso ülkeyi terk etti",
   tur:"rejim",
   onem:5,
@@ -1237,7 +1237,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"12 Nisan 1931 belediye seçimlerinde cumhuriyetçiler büyük şehirlerin çoğunu kazandı; seçimden iki gün sonra Cumhuriyet ilan edildi ve Kral XIII. Alfonso İspanya'yı terk etti. Niceto Alcalá Zamora başkanlığında geçici hükûmet kuruldu.",
   kaynak:"Congreso de los Diputados, 'II República Española 1931-1939' https://www.congreso.es/es/cem/iirepesp : “Así, dos días después de celebrarse los comicios, se proclama la República y el rey Alfonso XIII sale de España.” · “La misma noche del 14 de abril, el Gobierno decreta una amnistía” · FRUS 1931 vol. II doc. 1056 https://history.state.gov/historicaldocuments/frus1931v02/d1056 (geçici hükûmetin bileşimi, özet)" },
 
-{ t:"1931-07-10",
+{ kimlik:"m-017862", t:"1931-07-10",
   b:"Norveç Doğu Grönland'da 'Eirik Raudes Land'i işgal ettiğini ilan etti",
   tur:"toprak-kazanc",
   onem:3,
@@ -1252,7 +1252,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"PCIJ Series A/B No. 53 (WorldCourts kopyası) https://www.worldcourts.com/pcij/eng/decisions/1933.04.05_greenland.htm : “According to the royal Norwegian proclamation of July 10th, 1931, which gave rise to the present dispute, the \"country\" the \"taking possession\" of which \"is officially confirmed\" and which is \"placed under Norwegian sovereignty\" is \"situated between Carlsberg Fjord on the South and Bessel Fjord on the North\"” · “The Danish Application instituting proceedings was filed with the Registry, as already stated, on July 12th, 1931.”",
   ic_not_d:"'Eirik Raudes Land' adı karar metninin okunan kısımlarında görülmedi — başlıktaki ad genel bilgi; editör silebilir. Bölge hiçbir zaman fiilen Norveç haritasına geçmedi (1933 kararı)." },
 
-{ t:"1931-07-26",
+{ kimlik:"m-017863", t:"1931-07-26",
   b:"Şili'de Ibáñez diktatörlüğü çöktü; Ibáñez ülkeyi terk etti",
   tur:"rejim",
   onem:4,
@@ -1267,7 +1267,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1931 v01, belge 780 (Büyükelçi Culbertson'dan, 26 Temmuz 1931) https://history.state.gov/historicaldocuments/frus1931v01/d780 (özet) · Library of Congress Country Studies 'Chile' http://countrystudies.us/chile/21.htm (özet)",
   ic_not_d:"Country Studies yalnız 'Temmuz 1931' diyor; gün FRUS telgrafının tarihinden." },
 
-{ t:"1931-09-16",
+{ kimlik:"m-017864", t:"1931-09-16",
   b:"Ömer el-Muhtâr idam edildi, Berka'daki Senûsî direnişi sona erdi",
   tur:"son",
   onem:4,
@@ -1282,7 +1282,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'LİBYA' https://islamansiklopedisi.org.tr/libya : \"Ömer el-Muhtâr’ın sürdürdüğü Sirte’deki son direniş de onun esir alınıp 16 Eylül 1931’de idam edilmesiyle sona erdi.\"",
   ic_not_d:"senusi künyesi 1931-01-01'de bitiyor, bu madde künye penceresinin DIŞINDA → taraflara 'senusi' KONMADI (görünmez olurdu). kunye_sorunlari'na bak. İdam yeri (Sulûk) kaynakta yok; TDV 'Sirte’deki son direniş' der — yer_kon temsilî." },
 
-{ t:"1931-09-21",
+{ kimlik:"m-017865", t:"1931-09-21",
   b:"İngiltere altın standardını askıya aldı",
   tur:"siyaset",
   onem:3,
@@ -1296,7 +1296,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Büyük Buhran'ın baskısı altında hükûmet, İngiltere Bankası'nın altın satma yükümlülüğünü askıya alan Gold Standard (Amendment) yasasını Parlamento'ya getirdi. Sterlinin altın standardına bağı kesildi ve borsa o gün kapalı tutuldu.",
   kaynak:"Hansard, 'The Gold Standard' (HL Deb 21 Sep 1931) https://api.parliament.uk/historic-hansard/lords/1931/sep/21/the-gold-standard : “means that we are off the gold standard for the time being. The Stock Exchange has been closed for this day”" },
 
-{ t:"1931-10-31",
+{ kimlik:"m-017866", t:"1931-10-31",
   b:"Nâdir Şah'ın anayasası yürürlüğe girdi",
   tur:"rejim",
   onem:3,
@@ -1310,7 +1310,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Nâdir Şah döneminin anayasası yürürlüğe girdi; küçük değişikliklerle 1964'e kadar geçerli kaldı.",
   kaynak:"TDV İslâm Ansiklopedisi 'AFGANİSTAN' https://islamansiklopedisi.org.tr/afganistan : \"31 Ekim 1931 tarihinde yürürlüğe giren anayasa, küçük ilâvelerle 1964 yılına kadar geçerliliğini korudu.\"" },
 
-{ t:"1931-12-02",
+{ kimlik:"m-017867", t:"1931-12-02",
   b:"El Salvador'da askerî darbe Araujo'yu devirdi, Hernández Martínez iktidara geldi",
   tur:"rejim",
   onem:4,
@@ -1324,7 +1324,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"1 Mart 1931'den beri başkan olan Arturo Araujo, genç subayların darbesiyle devrildi; anayasal sırada sonraki kişi olan başkan yardımcısı Maximiliano Hernández Martínez 5 Aralık'ta geçici başkanlığa getirildi; Martínez 1944'e dek iktidarda kaldı.",
   kaynak:"Encyclopedia of Latin American History and Culture 'Hernández Martínez, Maximiliano (1882–1966)' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hernandez-martinez-maxi-miliano-1882-1966 : 2 Aralık 1931 darbe, 5 Aralık geçici başkan (özet) · ELAHC 'Araujo, Arturo' : başkanlık 1 Mart–2 Aralık 1931 (özet)" },
 
-{ t:"1931-12-09",
+{ kimlik:"m-017868", t:"1931-12-09",
   b:"İkinci Cumhuriyet anayasası ilan edildi",
   tur:"rejim",
   onem:3,
@@ -1338,7 +1338,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Kurucu Meclis Başkanı Julián Besteiro, İkinci Cumhuriyet'in anayasasını 9 Aralık 1931'de ilan etti. Anayasa İspanya'yı 'her sınıftan emekçilerin demokratik cumhuriyeti' olarak tanımladı ve bölgelere özerklik yolunu açtı.",
   kaynak:"Congreso de los Diputados, 'Constitución de 1931' https://www.congreso.es/es/cem/const1931 : “El 9 de diciembre de 1931, el Presidente de las Cortes, Julián Besteiro, promulgó la Constitución de la Segunda República española.”" },
 
-{ t:"1931-12-11",
+{ kimlik:"m-017869", t:"1931-12-11",
   b:"Westminster Statüsü: dominyonlar yasama bakımından bağımsızlaştı",
   tur:"siyaset",
   onem:4,
@@ -1353,7 +1353,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"legislation.gov.uk, 'Statute of Westminster 1931' https://www.legislation.gov.uk/ukpga/Geo5/22-23/4/enacted : “[11th December 1931.]” · s.1: “the Dominion of Canada, the Commonwealth of Australia, the Dominion of New Zealand, the Union of South Africa, the Irish Free State and Newfoundland”",
   ic_not_d:"s.10 gereği Avustralya, Yeni Zelanda ve Newfoundland için 2-6. bölümler ancak kendi parlamentoları benimserse yürürlüğe girecekti. · İkinci tanıklık (KUZEY-ORTA-AMERIKA-OKYANUSYA): legislation.gov.uk 'Statute of Westminster 1931' (22 & 23 Geo. 5 c. 4) https://www.legislation.gov.uk/ukpga/Geo5/22-23/4/enacted : Royal Assent 11 Aralık 1931; md. 4 dominyonun rızası olmadan yasa uzanamaz (özet)" },
 
-{ t:"1932-01-01",
+{ kimlik:"m-017870", t:"1932-01-01",
   b:"Bahreyn'de ticarî petrol bulundu",
   tur:"siyaset",
   onem:2,
@@ -1368,7 +1368,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'BAHREYN' https://islamansiklopedisi.org.tr/bahreyn : \"1932 yılında çıkarılmaya ve 1934 yılında da ihraç edilmeye başlanmış olan petrolün üretimi 1935’te 1 milyon ton, 1948-1956 arasında 1,5 milyon ton ve 1970’te de 3,8 milyon tona ulaşmış, fakat son yıllarda mevcut rezervlerin azalması sebebiyle düşmüştür.\" · LOC Country Studies 'Discovery of Oil' http://countrystudies.us/persian-gulf-states/14.htm (özet: 1932 Socal ticarî keşif)",
   ic_not_d:"Gün bulunamadı (Bapco sitesi bot korumalı, açılamadı). 'İlk keşif' nitelemesi yardımcı bilgi, kaynak cümlesinde yok. Konum Cebel Duhân yardımcı bilgi." },
 
-{ t:"1932-01-01",
+{ kimlik:"m-017871", t:"1932-01-01",
   b:"Bahreyn'de Şeyh Îsâ b. Ali öldü, Hamed b. Îsâ emir oldu",
   tur:"hanedan",
   onem:3,
@@ -1383,7 +1383,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'BAHREYN' https://islamansiklopedisi.org.tr/bahreyn — 'BAHREYN EMÎR AİLESİ; ÂL-İ HALÎFE' cetveli: \"Îsâ b. Ali (ö. 1932) Hamed (ö. 1942) Selmân (ö. 1961)\"",
   ic_not_d:"Cetvel yalnız ölüm yılı veriyor; halefin tahta çıkışı çıkarımdır. Hamed 1923'ten beri İngiliz baskısıyla fiilî yönetimdeydi (bu bilgi açılan kaynakta yok, ölçülmedi)." },
 
-{ t:"1932-01-01",
+{ kimlik:"m-017872", t:"1932-01-01",
   b:"Cammû-Keşmir Müslüman Konferansı kuruldu",
   tur:"siyaset",
   onem:2,
@@ -1398,7 +1398,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'Keşmir' https://islamansiklopedisi.org.tr/kesmir : \"mihracelik yönetimine karşı Ekim 1932'de Cammû-Keşmir Müslüman Konferansı'nın kurulduğu açıklandı ve başkanlığına Şeyh Abdullah seçildi.\"",
   ic_not_d:"HASSASİYET: ay Ekim, gün yok; kural gereği t=1932-01-01." },
 
-{ t:"1932-01-01",
+{ kimlik:"m-017873", t:"1932-01-01",
   b:"Cuddha Şumşer Rana Nepal başbakanı oldu",
   tur:"rejim",
   onem:2,
@@ -1413,7 +1413,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LOC Nepal 'The Ranas' http://countrystudies.us/nepal/15.htm (özet: Bhim Shamsher 1929-32, Juddha Shamsher 1932-45) · LOC Nepal 'The Growth of Political Parties' http://countrystudies.us/nepal/16.htm : \"By 1935 the first Nepalese political party, the Praja Parishad (People's Council), began among Nepalese exiles and set up cells within the country.\"",
   ic_not_d:"HASSASİYET: yıl yalnız; gün bulunamadı (kural gereği 1932-01-01). Görev tarihleri WebFetch özetinden, alıntılanamadı." },
 
-{ t:"1932-01-01",
+{ kimlik:"m-017874", t:"1932-01-01",
   b:"Maskat'ta Sultan Teymûr tahttan çekildi, oğlu Saîd b. Teymûr sultan oldu",
   tur:"hanedan",
   onem:3,
@@ -1428,7 +1428,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Library of Congress Country Studies 'Persian Gulf States — Oman: Taimur ibn Faisal, 1913-32' http://countrystudies.us/persian-gulf-states/59.htm (özet: 'When Sultan Taimur ibn Faisal abdicated for financial reasons in 1932, the twenty-two-year-old Said ibn Taimur inherited an administration that was in debt.') · TDV 'UMMAN' https://islamansiklopedisi.org.tr/uman (sultanlık süresi 1932-1970)",
   ic_not_d:"Gün bulunamadı (Şubat 1932 olarak bilinir, açılan kaynakta yok) → YYYY-01-01." },
 
-{ t:"1932-01-04",
+{ kimlik:"m-017875", t:"1932-01-04",
   b:"Türk-İtalyan itilafnamesi: Meis çevresindeki adacıklar paylaşıldı",
   tur:"antlasma",
   onem:2,
@@ -1443,7 +1443,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İA 'Oniki Ada': \"iki devlet arasında 4 Ocak 1932’de Anadolu sahilleriyle Meis adası arasındaki ada ve adacıkların ... antlaşma daha imzalandı\" ve \"Meis adasına bağlı otuz adacıktan on dokuzu Türkiye’ye, on biri İtalya’ya verildi\"",
   ic_not_d:"Türkiye grubu da yazabilir — mükerrer denetimi." },
 
-{ t:"1932-01-22",
+{ kimlik:"m-017876", t:"1932-01-22",
   b:"La Matanza: köylü ayaklanması ve binlerce kişinin öldürüldüğü bastırma",
   tur:"ic-savas",
   onem:3,
@@ -1458,7 +1458,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Encyclopedia of Latin American History and Culture 'Martí, Agustín Farabundo (1893–1932)' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/marti-agustin-farabundo-1893-1932 : ayaklanma 22 Ocak 1932'ye planlandı, Martí 1 Şubat'ta idam edildi (özet) · ELAHC 'Hernández Martínez' : Ocak 1932 köylü ayaklanması (özet)",
   ic_not_d:"Ölü sayısı açılan kaynaklarda sayı olarak yok; d'de 'binlerce' yazıldı. Yer (Izalco) kaynakta yok — batı kahve bölgesi genel bilgisi; kamera için yaklaşık." },
 
-{ t:"1932-05-15",
+{ kimlik:"m-017877", t:"1932-05-15",
   b:"15 Mayıs Olayı: Başbakan Inukai öldürüldü, Japonya'da parti hükûmetleri dönemi bitti",
   tur:"rejim",
   onem:3,
@@ -1473,7 +1473,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Studies 'Japan — The Rise of the Militarists' http://countrystudies.us/japan/32.htm : parti hükûmeti sistemi 1932'deki 15 Mayıs Olayı ile, Başbakan Inukai'nin öldürülmesiyle sona erdi (özet)",
   ic_not_d:"Gün olayın adından (May 15th Incident) okunur." },
 
-{ t:"1932-06-04",
+{ kimlik:"m-017878", t:"1932-06-04",
   b:"Şili'de 'Yüz Günlük Sosyalist Cumhuriyet' ilan edildi",
   tur:"rejim",
   onem:3,
@@ -1488,7 +1488,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Encyclopedia.com — 'Chile, Socialist Republic of 100 Days' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/chile-socialist-republic-100-days (özet)",
   ic_not_d:"Rejimin sonu (13 Eylül 1932) aynı maddede anıldı; ayrı madde yazılmadı." },
 
-{ t:"1932-07-05",
+{ kimlik:"m-017879", t:"1932-07-05",
   b:"Salazar başbakan oldu: Estado Novo'ya geçiş",
   tur:"rejim",
   onem:4,
@@ -1503,7 +1503,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Studies, 'Portugal — The New State' http://countrystudies.us/portugal/43.htm : “on July 5, 1932, after the collective resignation of the government of General Júlio Domingos de Oliveira, which had come to power two years earlier, he was appointed prime minister.”",
   ic_not_d:"1933 anayasasının günü LoC'de yok (yalnız yıl) — ayrı madde yazılmadı." },
 
-{ t:"1932-09-01",
+{ kimlik:"m-017880", t:"1932-09-01",
   b:"Leticia bunalımı: Perulu silahlı grup Kolombiya'nın Leticia kasabasını ele geçirdi",
   tur:"toprak-kayip",
   onem:4,
@@ -1518,7 +1518,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Encyclopedia.com — 'Leticia Dispute' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/leticia-dispute (özet) · FRUS 1933 v04 belge 535 (Peru Büyükelçiliği notası, 16 Mart 1933) https://history.state.gov/historicaldocuments/frus1933v04/d535 (özet)",
   ic_not_d:"Peru resmî notası baskını 'hükûmetin bilgisi dışında' sivil hareket olarak sunuyor; iki anlatım da aynı günü veriyor." },
 
-{ t:"1932-09-15",
+{ kimlik:"m-017881", t:"1932-09-15",
   b:"Japonya Mançukuo'yu tanıdı: Japonya–Mançukuo Protokolü imzalandı",
   tur:"diplomasi",
   onem:4,
@@ -1532,7 +1532,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Hsinking'de imzalanan protokolle Japonya Mançukuo'yu resmen tanıdı. Mançukuo, Japonya'nın Çin antlaşmalarından doğan bütün haklarını tanıyıp Japon askerî varlığını kabul etti; kukla devletin dış dayanağı böylece kuruldu.",
   kaynak:"FRUS 1932 c. IV d. 271 'The Japan-\"Manchoukuo\" Protocol of September 15, 1932' https://history.state.gov/historicaldocuments/frus1932v04/d271 : Hsinking'de Showa 7 / Ta-tung 1 yılı 9. ayın 15'inde imzalandı (özet)" },
 
-{ t:"1932-09-29",
+{ kimlik:"m-017883", t:"1932-09-29",
   b:"Chaco Savaşı: Paraguay Boquerón kalesini Bolivya'dan aldı",
   tur:"savas",
   onem:3,
@@ -1547,7 +1547,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Encyclopedia.com — 'Chaco War' (Encyclopedia of Latin American History and Culture) https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/chaco-war (özet) · LoC Country Studies 'Bolivia — The Chaco War' http://countrystudies.us/bolivia/15.htm (özet)",
   ic_not_d:"Savaşın başlangıç günü (Haziran 1932 karakol çatışması) kaynakta gün olarak yok; savaş Boquerón'la temsil edildi." },
 
-{ t:"1932-10-03",
+{ kimlik:"m-017884", t:"1932-10-03",
   b:"Irak Milletler Cemiyeti'ne kabul edildi; İngiliz mandası sona erdi",
   tur:"bagimsizlik",
   onem:3,
@@ -1561,7 +1561,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'FAYSAL I' https://islamansiklopedisi.org.tr/faysal-i : \"30 Haziran 1930’da İngiltere ile imzaladığı yeni bir antlaşma ile de Irak’ın bağımsızlığına kavuşmasını sağladı. 3 Ekim 1932’de ülkesinin Milletler Cemiyeti’ne kabul edilmesini temin eden Faysal, İngiltere’ye giderken uğradığı İsviçre’nin Bern şehrinde 8 Eylül 1933 tarihinde kalp sektesinden öldü.\"",
   ic_not_d:"Z7 (ZAMAN-Z7-1008) ekledi. Başlıktaki 'İngiliz mandası sona erdi' TDV'nin 'Irak’ın bağımsızlığına kavuşmasını sağladı' cümlesinin karşılığıdır. Taraf yalnız irak-kralligi: başlıkta İngiltere adı geçtiği için ingiltere tarafı eklenmedi (2s TARAF sahte kapanış tuzağı, ONCE1281-2I-MADDE-1005)." },
 
-{ t:"1933-01-01",
+{ kimlik:"m-017885", t:"1933-01-01",
   b:"Nâdir Şah öldürüldü, oğlu Zâhir Şah tahta çıktı",
   tur:"hanedan",
   onem:4,
@@ -1576,7 +1576,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'AFGANİSTAN' https://islamansiklopedisi.org.tr/afganistan : \"Kasım 1933’te şahsî bir düşmanı tarafından öldürülen Nâdir Şah’ın yerine, ülkede kargaşalık çıkmasına fırsat vermeyen kardeşlerinin desteğiyle, oğlu Zâhir Şah geçti.\"",
   ic_not_d:"Ay kaynakta (Kasım), gün hiçbir açılan kaynakta yok (LOC yalnız '1933'); ay biçimi yasak → 1933-01-01. Gün bulunursa düzeltilmeli; 01-01 kaydı Sâdâbâd/1931 sıralamasını bozmaz ama yıl içi sıralama yanlış." },
 
-{ t:"1933-01-01",
+{ kimlik:"m-017886", t:"1933-01-01",
   b:"Cimma Sultanlığı'nın özerkliği sona erdi, bölge Habeş valilerine bağlandı",
   tur:"son",
   onem:5,
@@ -1591,7 +1591,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'CİMMÂ' https://islamansiklopedisi.org.tr/cimma : \"Etiyopya (Habeşistan) kralı 1933’ten sonra Cimmâ bölgesini tayin ettiği valilerle idare etmiştir.\"",
   ic_not_d:"TDV yalnız YIL veriyor ve '1933’ten sonra' der — kesin gün/ay bulunamadı. Abbâ Cifâr'ın ölümü ve Abbâ Cevbir'in azli TDV'de tarihsiz; kurumsal kaynakta tarihli olarak okunamadı. Künye t=1933-01-01 ile aynı gün (künyenin sonu)." },
 
-{ t:"1933-01-01",
+{ kimlik:"m-017887", t:"1933-01-01",
   b:"Carías Andino göreve başladı; Honduras'ta 16 yıllık tek adam dönemi",
   tur:"rejim",
   onem:4,
@@ -1606,7 +1606,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Encyclopedia of Latin American History and Culture 'Carías Andino, Tiburcio (1876–1969)' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/carias-andino-tiburcio-1876-1969 : 1932 seçimi, 1933'te göreve başladı (özet) · LoC Country Studies 'Honduras — The Era of Tiburcio Carías Andino, 1932-54' http://countrystudies.us/honduras/19.htm (özet)",
   ic_not_d:"ÇELİŞKİ: LoC 'On November 16, 1932, Carías assumed office' diyor; ELAHC 'took office in 1933'. İki kaynak birleştirilmedi; en kaba güvenli düzey (yıl) yazıldı → 1933-01-01. Genel bilinen 1 Şubat 1933 akademik kaynakta açılıp okunamadı." },
 
-{ t:"1933-01-01",
+{ kimlik:"m-017888", t:"1933-01-01",
   b:"Suudi Arabistan petrol imtiyazını Amerikan şirketine (SOCAL) verdi",
   tur:"siyaset",
   onem:2,
@@ -1621,7 +1621,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'SUUDİ ARABİSTAN' https://islamansiklopedisi.org.tr/suudi-arabistan (özet: 1933'te petrol imtiyazı Amerikan şirketine verildi) · Saudi Aramco 'Our history' https://www.aramco.com/en/about-us/our-history (özet: 1933 imtiyaz antlaşması, SOCAL)",
   ic_not_d:"Gün hiçbir açılan kaynakta yok → YYYY-01-01. TDV Abdülazîz maddesi imtiyazları '1936 ve 1939' diye veriyor — TDV iki maddesi arasında çelişki (1933 imtiyaz, 1936/1939 ek imtiyazlar olabilir), bildirildi. İmza yeri (Cidde) kaynakta yok." },
 
-{ t:"1933-01-01",
+{ kimlik:"m-017889", t:"1933-01-01",
   b:"13. Dalai Lama öldü; Reting Rinpoçe naip oldu",
   tur:"hanedan",
   onem:4,
@@ -1636,7 +1636,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Pitt Rivers Museum (Oxford), The Tibet Album, 'Reting Rinpoche Biography' https://tibet.prm.ox.ac.uk/biography_291.html : \"In 1934 after the death of the Dalai Lama he was appointed Regent.\" · Office of His Holiness the Dalai Lama, 'Chronology of Events' https://www.dalailama.com/the-dalai-lama/events-and-awards/chronology-of-events (özet: 13. Dalai Lama Aralık 1933'te öldü) · PRM '13th Dalai Lama Biography' https://tibet.prm.ox.ac.uk/biography_336.html (ölüm yılı 1933)",
   ic_not_d:"HASSASİYET: ay (Aralık) biliniyor, gün yalnız arama özetlerinde (17 Aralık 1933) — açılan sayfada yok. Kural gereği t=1933-01-01. Naip ataması 1934 (gün yok) aynı maddede." },
 
-{ t:"1933-01-02",
+{ kimlik:"m-017890", t:"1933-01-02",
   b:"ABD deniz piyadeleri Nikaragua'dan çekildi",
   tur:"kurtulus",
   onem:5,
@@ -1651,7 +1651,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1933 c. V d763, 'Press Release Issued by the Department of State, January 2, 1933' https://history.state.gov/historicaldocuments/frus1933v05/d763 (özet)",
   ic_not_d:"ÇELİŞKİ: ELAHC 'Sandino' maddesi çekilmeyi '1 Şubat' diye veriyor ve 23 Ocak 1933 barışından sonraya koyuyor; birincil belge (FRUS basın bildirisi) 2 Ocak 1933 der — FRUS esas alındı." },
 
-{ t:"1933-02-24",
+{ kimlik:"m-017891", t:"1933-02-24",
   b:"Milletler Cemiyeti Lytton Raporu'nu kabul etti; Mançukuo tanınmadı",
   tur:"diplomasi",
   onem:3,
@@ -1665,7 +1665,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Milletler Cemiyeti Genel Kurulu, Mançurya işgalini kınayan Lytton Raporu'nu 46'ya 1 oyla kabul etti; Siyam çekimser kaldı. Japon heyeti salonu terk etti. Mançukuo uluslararası tanınma alamadı.",
   kaynak:"EBSCO Research Starters 'Japan Withdraws from the League of Nations' https://www.ebsco.com/research-starters/history/japan-withdraws-league-nations : 24 Şubat 1933'te Genel Kurul raporu 46'ya 1 oyla kabul etti, Siyam çekimser (özet)" },
 
-{ t:"1933-02-28",
+{ kimlik:"m-017892", t:"1933-02-28",
   b:"Reichstag Yangını Kararnamesi: temel haklar askıya alındı, olağanüstü yetki verildi",
   tur:"rejim",
   onem:4,
@@ -1679,7 +1679,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"27 Şubat gecesi Reichstag binasının yanmasının ertesi günü Cumhurbaşkanı Hindenburg 'Halkın ve Devletin Korunması' kararnamesini imzaladı. Hükûmete olağanüstü yetkiler tanındı, temel haklar askıya alındı; Nazi rejiminin hukukî zemini buradan başladı.",
   kaynak:"USHMM '1933: Key Dates' https://encyclopedia.ushmm.org/content/en/article/1933-key-dates : \"February 28 In the Decree of the Reich President for the Protection of People and State, President von Hindenburg grants emergency powers to the Nazi/DNVP coalition government under Adolf Hitler.\"" },
 
-{ t:"1933-03-04",
+{ kimlik:"m-017893", t:"1933-03-04",
   b:"Avusturya parlamentosu devre dışı bırakıldı; Dollfuss kararnameyle yönetime geçti",
   tur:"rejim",
   onem:4,
@@ -1693,7 +1693,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Bir oylamadaki usul hatası üzerine Millî Meclis'in üç başkanı da istifa etti ve oturum kesildi. Başbakan Dollfuss oturumun yeniden toplanmasını polisle engelleyerek parlamentosuz, kararnameyle yönetime geçti; Birinci Cumhuriyet diktatörlüğe dönüştü.",
   kaynak:"Parlament Österreich '4. März 1933: Österreichs Parlament wird ausgeschaltet' https://www.parlament.gv.at/aktuelles/news/4.-Maerz-1933-Oesterreichs-Parlament-wird-ausgeschaltet : \"Bundeskanzler Engelbert Dollfuß nutzte eine Abstimmungspanne im Parlament aus und machte aus der Ersten Republik eine Diktatur.\" · Haus der Geschichte Österreich https://hdgoe.at/dsd_themensammlung : \"Alle drei Nationalratspräsidenten waren zurückgetreten\"" },
 
-{ t:"1933-03-04",
+{ kimlik:"m-017894", t:"1933-03-04",
   b:"Japon ordusu Rehe (Jehol) başkenti Chengde'yi aldı; Rehe Mançukuo'ya katıldı",
   tur:"toprak-kazanc",
   onem:4,
@@ -1708,7 +1708,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1933 c. III, Bölüm II (1 Şubat–19 Mart 1933) https://history.state.gov/historicaldocuments/frus1933v03/ch2 : Japonların Rehe sınırını geçişi 21 Şubat, başkentin işgali 4 Mart, Sur geçitlerinin işgali 10 Mart 1933 (özet)",
   ic_not_d:"FRUS bölüm özeti diplomatik yazışma dizinidir; Rehe'nin Mançukuo'ya resmen katılış günü ayrıca ölçülmedi." },
 
-{ t:"1933-03-23",
+{ kimlik:"m-017895", t:"1933-03-23",
   b:"Yetki Kanunu: Reichstag yasama yetkisini Hitler hükûmetine devretti",
   tur:"rejim",
   onem:4,
@@ -1722,7 +1722,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Alman parlamentosu 'Halkın ve Reich'ın Sıkıntısını Giderme Kanunu'nu, yaygın adıyla Yetki Kanunu'nu kabul etti. Hükûmet parlamentoya danışmadan kanun çıkarma yetkisi kazandı; Weimar anayasal düzeni fiilen sona erdi.",
   kaynak:"USHMM '1933: Key Dates' https://encyclopedia.ushmm.org/content/en/article/1933-key-dates : \"March 23 The German parliament passes the Law for Rectification of the Distress of Nation and Reich ... commonly known as the Enabling Act\"" },
 
-{ t:"1933-03-27",
+{ kimlik:"m-017896", t:"1933-03-27",
   b:"Japonya Milletler Cemiyeti'nden çekildiğini bildirdi",
   tur:"diplomasi",
   onem:4,
@@ -1736,7 +1736,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Lytton Raporu'nun kabulünden bir ay sonra Japon hükûmeti Milletler Cemiyeti'ne çekilme bildirimini gönderdi. Japonya uluslararası denetimden kopup Çin'de yayılma yoluna girdi.",
   kaynak:"EBSCO Research Starters 'Japan Withdraws from the League of Nations' https://www.ebsco.com/research-starters/history/japan-withdraws-league-nations : Japon hükûmeti 27 Mart 1933'te çekilme niyetini resmen bildirdi (özet); USHMM 'World War II in the Pacific' https://encyclopedia.ushmm.org/content/en/article/world-war-ii-in-the-pacific : Mart 1933 (özet)" },
 
-{ t:"1933-03-31",
+{ kimlik:"m-017897", t:"1933-03-31",
   b:"Uruguay'da Terra meclisi dağıttı: 'Terra dönemi' başladı",
   tur:"rejim",
   onem:4,
@@ -1751,7 +1751,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Studies 'Uruguay — The Terra Era, 1931-38' http://countrystudies.us/uruguay/14.htm (özet) · Encyclopedia.com 'Gabriel Terra' (Encyclopedia of World Biography) https://www.encyclopedia.com/people/history/uruguay-history-biographies/gabriel-terra (özet)",
   ic_not_d:"ÇELİŞKİ: Encyclopedia of Latin American History and Culture ('Terra, Gabriel') darbe gününü 13 Mart 1933 veriyor; iki bağımsız kaynak 31 Mart diyor → 31 Mart esas alındı (13/31 rakam yer değiştirmesi olası)." },
 
-{ t:"1933-04-05",
+{ kimlik:"m-017898", t:"1933-04-05",
   b:"Uluslararası Daimî Adalet Divanı Doğu Grönland'ı Danimarka'ya verdi",
   tur:"toprak-kazanc",
   onem:4,
@@ -1765,7 +1765,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Norveç'in 10 Temmuz 1931'de Doğu Grönland'ın bir kesimini işgal ettiğini ilan etmesi üzerine Danimarka davayı Uluslararası Daimî Adalet Divanı'na taşıdı. Divan on ikiye karşı iki oyla Norveç'in işgal bildirisinin mevcut hukuki durumu ihlal ettiğine ve geçersiz olduğuna karar verdi. Bütün Grönland üzerindeki Danimarka egemenliği tescil edildi.",
   kaynak:"PCIJ, 'Legal Status of Eastern Greenland (Denmark v. Norway)', Series A/B No. 53, karar metni (WorldCourts kopyası) https://www.worldcourts.com/pcij/eng/decisions/1933.04.05_greenland.htm : “The Court, by twelve votes to two, (1) decides that the declaration of occupation promulgated by the Norwegian Government on July 10th, 1931, and any steps taken in this respect by that Government, constitute a violation of the existing legal situation” · “this fifth day of April, one thousand nine hundred and thirty-three”" },
 
-{ t:"1933-05-10",
+{ kimlik:"m-017899", t:"1933-05-10",
   b:"Paraguay Bolivya'ya resmen savaş ilan etti",
   tur:"savas",
   onem:3,
@@ -1779,7 +1779,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Bir yıldır ilansız süren Chaco çatışması, Paraguay'ın Bolivya'ya resmî savaş ilanıyla hukuken savaş hâline geldi. Paraguay elçisi aynı gün ABD Dışişleri Bakanlığı'na ve Tarafsızlar Komisyonu'na notayla bildirdi.",
   kaynak:"FRUS 1933 v04, belge 257 (Tarafsızlar Komisyonu Başkanı Francis White'ın muhtırası, 10 Mayıs 1933) https://history.state.gov/historicaldocuments/frus1933v04/d257 (özet)" },
 
-{ t:"1933-05-31",
+{ kimlik:"m-017900", t:"1933-05-31",
   b:"Tanggu Mütarekesi: Çin, Büyük Sur'un güneyinde askerden arındırılmış bölgeyi kabul etti",
   tur:"antlasma",
   onem:4,
@@ -1794,7 +1794,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1936 c. IV d. 177 (3 Haziran 1936 tarihli belge) https://history.state.gov/historicaldocuments/frus1936v04/d177 : 31 Mayıs 1933'te Tangku'da imzalanan Çin-Japon Mütareke Antlaşması (özet)",
   ic_not_d:"Askerden arındırılmış bölgenin 'Doğu Hebei, Sur'un güneyi' konumu FRUS belgesinin bağlamından ve arama özetinden; sınırların ayrıntısı ölçülmedi." },
 
-{ t:"1933-06-23",
+{ kimlik:"m-017901", t:"1933-06-23",
   b:"Milletler Cemiyeti komisyonu Leticia'nın yönetimini devraldı",
   tur:"diplomasi",
   onem:3,
@@ -1809,7 +1809,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1933 v04, belge 589 (Maslahatgüzar Dawson, Bogotá, 23 Haziran 1933) https://history.state.gov/historicaldocuments/frus1933v04/d589 (özet) · FRUS 1934 v04, belge 405 (Elçi Whitehouse, 19 Şubat 1934) https://history.state.gov/historicaldocuments/frus1934v04/d405 (özet)",
   ic_not_d:"Haritada: Leticia bu tarihten 19 Haziran 1934'e dek ne Peru ne Kolombiya — Cemiyet idaresi. Künye listesinde MC idaresi yok; kodlama koordinatörün kararı." },
 
-{ t:"1933-07-14",
+{ kimlik:"m-017902", t:"1933-07-14",
   b:"Yeni Parti Kurulmasını Yasaklama Kanunu: Almanya tek partili devlet oldu",
   tur:"rejim",
   onem:3,
@@ -1823,7 +1823,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Çıkarılan kanunla Nazi Partisi (NSDAP) Almanya'daki tek yasal parti ilan edildi, başka parti kurmak ve sürdürmek suç sayıldı. Almanya resmen tek partili bir diktatörlüğe dönüştü.",
   kaynak:"USHMM '1933: Key Dates' https://encyclopedia.ushmm.org/content/en/article/1933-key-dates : \"July 14 The German parliament issues the Law against the Founding of New Political Parties, which establishes the Nazi Party as the sole legal political party in Germany.\" · Avalon IMT Judgment 'The Nazi Regime in Germany' https://avalon.law.yale.edu/imt/judnazi.asp : \"On the 14th July, 1933, a law was passed declaring the NSDAP to be the only political party\"" },
 
-{ t:"1933-08-12",
+{ kimlik:"m-017903", t:"1933-08-12",
   b:"Küba'da Machado diktatörlüğü genel grev ve ordu hareketiyle devrildi",
   tur:"rejim",
   onem:4,
@@ -1837,7 +1837,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"1925'ten beri iktidarda olan ve 20 Mayıs 1929'da ikinci dönemine başlayan Gerardo Machado, ABD elçisi Sumner Welles'in arabuluculuğunun tıkanması ve ülkeyi felç eden genel grevin ardından, ABD müdahalesinden çekinen silahlı kuvvetlerin kendisine karşı harekete geçmesiyle ülkeyi terk etti.",
   kaynak:"Encyclopedia of Latin American History and Culture 'Machado y Morales, Gerardo (1871–1939)' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/machado-y-morales-gerardo-1871-1939 : 12 Ağustos 1933 silahlı kuvvetler harekete geçti (özet) · ELAHC 'Revolution of 1933' (özet)" },
 
-{ t:"1933-09-04",
+{ kimlik:"m-017904", t:"1933-09-04",
   b:"Çavuşlar ayaklanması: Batista ve öğrenci önderleri yönetimi ele geçirdi",
   tur:"rejim",
   onem:4,
@@ -1852,7 +1852,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Encyclopedia of Latin American History and Culture 'Batista y Zaldívar, Fulgencio (1901–1973)' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/batista-y-zaldivar-fulgencio-1901-1973 : 4 Eylül 1933 (özet) · ELAHC 'Revolution of 1933' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/revolution-1933 (özet)",
   ic_not_d:"Yer: Camp Columbia kaynakta geçmiyor; genel bilgiye dayalı kamera odağı — Havana merkezine çekilebilir." },
 
-{ t:"1933-11-16",
+{ kimlik:"m-017906", t:"1933-11-16",
   b:"ABD Sovyetler Birliği'ni tanıdı",
   tur:"diplomasi",
   onem:3,
@@ -1867,7 +1867,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"ABD Dışişleri Office of the Historian, Milestones 'Recognition of the Soviet Union, 1933' https://history.state.gov/milestones/1921-1936/ussr : \"On November 16, 1933, President Franklin Roosevelt ended almost 16 years of American non-recognition of the Soviet Union\"",
   ic_not_d:" · İkinci tanıklık (KUZEY-ORTA-AMERIKA-OKYANUSYA): OH 'Recognition of the Soviet Union, 1933' https://history.state.gov/milestones/1921-1936/ussr : 16 Kasım 1933 (özet)" },
 
-{ t:"1933-12-26",
+{ kimlik:"m-017907", t:"1933-12-26",
   b:"Montevideo Sözleşmesi: Amerika devletleri müdahale etmeme ilkesini imzaladı",
   tur:"antlasma",
   onem:3,
@@ -1882,7 +1882,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Avalon Project 'Convention on Rights and Duties of States (inter-American); December 26, 1933' https://avalon.law.yale.edu/20th_century/intam03.asp : md. 8 müdahale yasağı; 20 imzacı (özet) · OH 'Good Neighbor Policy, 1933' https://history.state.gov/milestones/1921-1936/good-neighbor (özet)",
   ic_not_d:"Kosta Rika imzacılar arasında değil (Avalon listesi)." },
 
-{ t:"1934-01-01",
+{ kimlik:"m-017908", t:"1934-01-01",
   b:"Kuveyt petrol imtiyazı Anglo-Amerikan Kuwait Oil Co.'ya verildi",
   tur:"siyaset",
   onem:2,
@@ -1897,7 +1897,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'KUVEYT' https://islamansiklopedisi.org.tr/kuveyt : \"İlk petrol arama ve üretme imtiyazı 1934’te Anglo-Amerikan Kuwait Oil Co.\" (cümle çıkarıcıda 'şirketine verilmiş' ile bölünmüş)",
   ic_not_d:"Gün bulunamadı → YYYY-01-01. taraflar'a ingiltere/abd şirketlerin uyruğu için kondu; devletlerarası antlaşma değil — ana oturum isterse yalnız 'kuveyt' bıraksın." },
 
-{ t:"1934-01-01",
+{ kimlik:"m-017909", t:"1934-01-01",
   b:"Zengibar'da Afrika Derneği (African Association) kuruldu",
   tur:"siyaset",
   onem:1,
@@ -1912,7 +1912,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'ZENGİBAR' https://islamansiklopedisi.org.tr/zengibar : \"1934’te Afrika Derneği (African Association), 1939’da Şîrâzî Derneği (Shirazi Association) faaliyete geçti.\"",
   ic_not_d:"YIL hassasiyeti; kırılma değil, künyenin kuşakta başka kaynaklı olayı bulunamadığı için yazıldı." },
 
-{ t:"1934-01-01",
+{ kimlik:"m-017910", t:"1934-01-01",
   b:"Yemen-İngiltere antlaşması: Aden himaye sınırı kabul edildi, Yemen tanındı",
   tur:"antlasma",
   onem:3,
@@ -1927,7 +1927,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'YEMEN' https://islamansiklopedisi.org.tr/yemen : \"1934’te İngiltere ile gerçekleştirdiği anlaşmayla Aden’de İngiliz himaye bölgesinin sınırlarını kabul etti ve kurduğu krallığın İngiltere tarafından tanınmasını sağladı.\" · TDV 'MÜTEVEKKİL-ALELLAH YAHYÂ HAMÎDÜDDİN' (Mayıs 1934)",
   ic_not_d:"TDV Mütevekkil 'Mayıs 1934' diyor; yaygın literatür Şubat 1934 (San'a Antlaşması) verir — açılmış kaynakla doğrulanamadı, çelişki bildirildi. Ay yasak biçim olduğundan YYYY-01-01 yazıldı." },
 
-{ t:"1934-01-15",
+{ kimlik:"m-017911", t:"1934-01-15",
   b:"Grau hükûmeti istifa etti; Küba devriminin radikal evresi kapandı",
   tur:"rejim",
   onem:3,
@@ -1942,7 +1942,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Encyclopedia of Latin American History and Culture 'Revolution of 1933' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/revolution-1933 : 15 Ocak 1934 Grau istifa etti (özet)",
   ic_not_d:"Mendieta'nın göreve başlama günü kaynakta yok." },
 
-{ t:"1934-01-26",
+{ kimlik:"m-017912", t:"1934-01-26",
   b:"ABD, Hernández Martínez hükûmetini tanıdı",
   tur:"diplomasi",
   onem:2,
@@ -1956,7 +1956,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"1923 Orta Amerika antlaşmasının darbe hükûmetlerini tanımama ilkesine dayanarak Martínez yönetimini tanımayan ABD, Dışişleri Bakanı Hull'un telgrafıyla bu siyasetten vazgeçti. Tanıma, 1923 tanımama düzeninin çöküşü ve Martínez'in uluslararası meşruiyet kazanması demekti.",
   kaynak:"OH 'El Salvador — Countries' https://history.state.gov/countries/el-salvador : 26 Ocak 1934'te Hull'un telgrafıyla tanındı (özet)" },
 
-{ t:"1934-01-26",
+{ kimlik:"m-017913", t:"1934-01-26",
   b:"Alman-Polonya saldırmazlık bildirisi imzalandı",
   tur:"antlasma",
   onem:3,
@@ -1971,7 +1971,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Avalon British War Blue Book No. 1 'Text of German-Polish Agreement of January 26, 1934' https://avalon.law.yale.edu/wwii/blbk01.asp : \"The declaration is valid for a period of ten years, reckoned from the day of the exchange of the instruments of ratification.\"",
   ic_not_d:"Fesih günü (28 Nisan 1939) Blue Book No. 14 başlığından; metni açılmadı, d'de yalnız anıldı. IMT judviol aynı bildiriyi '26th January, 1930' diye anıyor — IMT metnindeki yıl hatası (celiskiler)." },
 
-{ t:"1934-02-09",
+{ kimlik:"m-017914", t:"1934-02-09",
   b:"Balkan Antantı imzalandı (Türkiye, Yugoslavya, Yunanistan, Romanya)",
   tur:"antlasma",
   onem:3,
@@ -1986,7 +1986,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İA 'Mustafa Kemal Atatürk' https://islamansiklopedisi.org.tr/mustafa-kemal-ataturk : \"Türkiye, Yugoslavya, Yunanistan ve Romanya arasında Balkan Antantı imzalandı (9 Şubat 1934)\" · LoC Country Study Bulgaria 'The Crises of the 1930s' http://countrystudies.us/bulgaria/16.htm (özet: pakt Bulgaristan'ı yalnızlaştırdı)",
   ic_not_d:"TDV 'Yunanistan' maddesi '1933'te bir antlaşma' ile Balkan Paktı'nı yıl vermeden anar; gün TDV Atatürk maddesinden. İmza yeri (Atina) kaynakta yazmıyor — yer_kon temsilîdir. Türkiye grubu da yazabilir, mükerrer denetimi. · İkinci tanıklık (ORTADOGU): TDV İslâm Ansiklopedisi 'MUSTAFA KEMAL ATATÜRK' https://islamansiklopedisi.org.tr/mustafa-kemal-ataturk : \"1930’dan başlayarak birbiri arkasına gerçekleştirilen Balkan konferanslarından sonra Türkiye, Yugoslavya, Yunanistan ve Romanya arasında Balkan Antantı imzalandı (9 Şubat 1934).\"" },
 
-{ t:"1934-02-12",
+{ kimlik:"m-017915", t:"1934-02-12",
   b:"Avusturya iç savaşı (Şubat Çarpışmaları): Schutzbund ezildi, sosyal demokrasi yasaklandı",
   tur:"ic-savas",
   onem:4,
@@ -2001,7 +2001,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Wien Geschichte Wiki 'Februarkämpfe 1934' https://www.geschichtewiki.wien.gv.at/Februark%C3%A4mpfe_1934 : \"die vom 12. bis zum 15. Februar 1934 andauerten und zu mehreren Hundert Toten führten\" · LoC Country Study Austria https://countrystudies.us/austria/36.htm (Linz'de silah araması, özet)",
   ic_not_d:"Wiki'nin olay kutusu bitişi 14 Şubat, metni 15 Şubat diyor; başlangıç günü yazıldı." },
 
-{ t:"1934-02-21",
+{ kimlik:"m-017916", t:"1934-02-21",
   b:"Sandino, Ulusal Muhafız tarafından kaçırılıp öldürüldü",
   tur:"siyaset",
   onem:3,
@@ -2015,7 +2015,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"23 Ocak 1933'te hükûmetle barış yapan gerilla önderi Augusto César Sandino, Başkan Sacasa ile görüştükten sonra Managua'da Somoza'nın komutasındaki Ulusal Muhafız tarafından kaçırılıp öldürüldü; naaşı hiç bulunamadı. Olay, Muhafız'ın ve Somoza'nın ülkedeki fiilî üstünlüğünü gösterdi.",
   kaynak:"Encyclopedia of Latin American History and Culture 'Sandino, Augusto César (1895–1934)' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/sandino-augusto-cesar-1895-1934 : 23 Ocak 1933 anlaşma; 21 Şubat 1934 ölüm (özet)" },
 
-{ t:"1934-02-23",
+{ kimlik:"m-017917", t:"1934-02-23",
   b:"Kral I. Albert'in ölümü üzerine III. Leopold Belçika tahtına çıktı",
   tur:"hanedan",
   onem:3,
@@ -2030,7 +2030,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"monarchie.be 'King Albert I' https://www.monarchie.be/en/royal-family/history/king-albert-i : “On 17 February, the King died tragically following a fatal fall in the rocks of Marche-les-Dames.” · 'King Leopold III' https://www.monarchie.be/en/royal-family/history/king-leopold-iii : “On 23 February, Leopold III succeeded Albert I.”",
   ic_not_d:"monarchie.be Belçika'nın tarafsızlık politikasını '1939' başlığı altında verir; bu politika yaygın olarak 1936'ya tarihlenir — çelişki, madde yazılmadı." },
 
-{ t:"1934-03-12",
+{ kimlik:"m-017918", t:"1934-03-12",
   b:"Päts'in önleyici darbesi: Estonya'da otoriter yönetim başladı",
   tur:"rejim",
   onem:4,
@@ -2044,7 +2044,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"1933 referandumuyla başkanlık sistemini getiren Kurtuluş Savaşı Gazileri Birliği'nin seçimi kazanıp faşist bir yönetim kurmasından çekinen geçici başbakan Konstantin Päts önleyici bir darbe yaptı. Estonya 1940'a kadar Päts'in otoriter yönetiminde kaldı; 1936'dan itibaren sınırlı bir serbestleşme ve yeni anayasa geldi.",
   kaynak:"LOC Estonia 'Interwar Independence, 1918-40' http://countrystudies.us/estonia/2.htm : \"Alarmed by the prospect of a league victory and possible fascist rule, the caretaker prime minister, Konstantin Päts, organized a pre-emptive coup d'état on March 12, 1934.\"" },
 
-{ t:"1934-05-01",
+{ kimlik:"m-017920", t:"1934-05-01",
   b:"Mayıs Anayasası: Avusturya otoriter korporatist devlete dönüştü",
   tur:"rejim",
   onem:4,
@@ -2058,7 +2058,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Rejim yeni bir anayasa ilan etti; demokrasi resmen sona erdi ve Vatan Cephesi tek yasal siyasî örgüt oldu. Devletin adı 'Avusturya Federal Devleti' olarak korporatist ve Katolik bir çerçeveye oturtuldu.",
   kaynak:"Haus der Geschichte Österreich 'Die Dollfuß-Schuschnigg-Diktatur' https://hdgoe.at/dsd_themensammlung : \"Am 1. Mai 1934 erließ das Regime eine neue Verfassung. Mit dieser endete auch offiziell die Demokratie.\"" },
 
-{ t:"1934-05-15",
+{ kimlik:"m-017921", t:"1934-05-15",
   b:"Ulmanis darbesi: Letonya'da Saeima feshedildi, otoriter yönetim kuruldu",
   tur:"rejim",
   onem:4,
@@ -2072,7 +2072,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Başbakan Kārlis Ulmanis yönetimi kendi eline aldı; 4. Saeima feshedildi ve yasama yetkisi Bakanlar Kurulu'na geçti, siyasî partilerin faaliyeti durduruldu. Letonya 1940'a kadar Ulmanis'in otoriter yönetiminde kaldı.",
   kaynak:"Latvijas Republikas Saeima 'History of the legislature' https://www.saeima.lv/en/about-saeima/history-of-the-legislature : 4. Saeima \"was dissolved after the coup of 15 May 1934\" · LOC Latvia http://countrystudies.us/latvia/2.htm : \"Ulmanis, a centrist, to take the reins of power into his own hands in May 1934.\"" },
 
-{ t:"1934-05-19",
+{ kimlik:"m-017922", t:"1934-05-19",
   b:"Zveno ve askerler darbe yaptı, partiler kapatıldı",
   tur:"rejim",
   onem:3,
@@ -2087,7 +2087,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İA 'Bulgaristan' https://islamansiklopedisi.org.tr/bulgaristan : \"19 Mayıs 1934’te ... Zveno adlı faşizan kuruluşla birlikte eyleme geçerek bir darbe yaptı\" · LoC Country Study Bulgaria 'The Crises of the 1930s' http://countrystudies.us/bulgaria/16.htm (özet)",
   ic_not_d:"1935 kraliyet diktatörlüğü yalnız YIL olarak var (USHMM 'In 1935, Boris established a royal dictatorship') — ayrı madde yazılmadı." },
 
-{ t:"1934-05-20",
+{ kimlik:"m-017923", t:"1934-05-20",
   b:"Tâif Antlaşması: Suudi-Yemen savaşı bitti, Necran ve Cîzân Suudi kaldı",
   tur:"antlasma",
   onem:4,
@@ -2102,7 +2102,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"UN Treaty Collection 'Treaty of Islamic friendship and Arab brotherhood (Treaty of Taif) between the Kingdom of Saudi Arabia and the Kingdom of Yemen' https://treaties.un.org/Pages/showDetails.aspx?objid=08000002800667a7 (özet: 'Jeddah, 20 May 1934'; yürürlük '22 June 1934') · TDV 'SUUDİ ARABİSTAN' https://islamansiklopedisi.org.tr/suudi-arabistan (özet: 1934 Tâif Antlaşması'yla Necran ve Cîzân Suudi topraklarına katıldı) · Encyclopedia of the Modern Middle East and North Africa, 'Ta'if, Treaty of al-' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/taif-treaty-al (özet: Hudeyde'den çekilme, Mayıs 1934)",
   ic_not_d:"UNTC kaydı akit yerini 'Jeddah' veriyor; antlaşmanın adı ve Encyclopedia.com Tâif diyor — yer çelişkisi, kamera Tâif'e kondu. Savaşın başlama günü kaynakta bulunamadı, ayrı madde yazılmadı." },
 
-{ t:"1934-05-24",
+{ kimlik:"m-017924", t:"1934-05-24",
   b:"Rio Protokolü: Peru, Leticia'da Kolombiya egemenliğini tanıdı",
   tur:"antlasma",
   onem:3,
@@ -2117,7 +2117,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Studies 'Peru — Impact of the Depression and World War II' http://countrystudies.us/peru/19.htm (özet) · International Boundary Study No. 172 'Ecuador – Peru Boundary' (1980) https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs172.pdf : \"SIGNED AT RIO DE JANEIRO, MAY 24TH, 1934\"",
   ic_not_d:"Gün, IBS 172 eklerinde alıntılanan belge başlığından okundu (Rio Protokolü 1942'nin atıf yaptığı 1934 protokolü bağlamında). Country Studies yalnız 'May 1934'. Brezilya taraflarda arabulucu olarak." },
 
-{ t:"1934-05-29",
+{ kimlik:"m-017925", t:"1934-05-29",
   b:"ABD-Küba antlaşması Platt Değişikliği'ne dayalı müdahale hakkını kaldırdı",
   tur:"antlasma",
   onem:4,
@@ -2131,7 +2131,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Washington'da imzalanan İlişkiler Antlaşması, ABD'ye Küba'ya müdahale hakkı veren 22 Mayıs 1903 antlaşmasını yürürlükten kaldırdı; Küba'nın yarı-himaye statüsü sona erdi. Guantánamo deniz üssüne ilişkin kira hükümleri ise yürürlükte kaldı — haritada Guantánamo ABD üssü olarak sürer.",
   kaynak:"Avalon Project 'Treaty Between the United States of America and Cuba; May 29, 1934' https://avalon.law.yale.edu/20th_century/dip_cuba001.asp : md. I 1903 antlaşması kaldırıldı, md. III Guantánamo sürer (özet) · OH Good Neighbor https://history.state.gov/milestones/1921-1936/good-neighbor (özet)" },
 
-{ t:"1934-06-19",
+{ kimlik:"m-017926", t:"1934-06-19",
   b:"Leticia, Milletler Cemiyeti'nden Kolombiya'ya teslim edildi",
   tur:"toprak-kazanc",
   onem:3,
@@ -2145,7 +2145,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Bir yıllık yetkisinin dolmasıyla Milletler Cemiyeti komisyonu Leticia toprağını Kolombiya makamlarına devretti. Teslim günü, Cemiyet'in görüşüyle komisyonun ilk toplantısının yıldönümü olan 19 Haziran olarak belirlendi; Leticia o tarihten beri Kolombiya'dadır.",
   kaynak:"Encyclopedia.com — 'Leticia Dispute' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/leticia-dispute (özet) · FRUS 1934 v04, belge 405 https://history.state.gov/historicaldocuments/frus1934v04/d405 (özet)" },
 
-{ t:"1934-06-30",
+{ kimlik:"m-017927", t:"1934-06-30",
   b:"Röhm tasfiyesi (Uzun Bıçaklar Gecesi): SA önderliği öldürüldü",
   tur:"siyaset",
   onem:3,
@@ -2160,7 +2160,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"USHMM '1934: Key Dates' https://encyclopedia.ushmm.org/content/en/article/1934-key-dates : \"June 30-July 2 In the “Röhm Affair,” also known as “Night of the Long Knives,” Hitler orders the purge of the top leadership of the Nazi Party paramilitary formation, the SA\"",
   ic_not_d:"Olay 30 Haziran–2 Temmuz; başlangıç günü yazıldı." },
 
-{ t:"1934-07-17",
+{ kimlik:"m-017928", t:"1934-07-17",
   b:"Kurucu Meclis Vargas'ı anayasal cumhurbaşkanı seçti",
   tur:"rejim",
   onem:3,
@@ -2175,7 +2175,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Encyclopedia.com — 'Vargas, Getúlio Dornelles' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/vargas-getulio-dornelles-1883-1954 (özet) · 'Brazil, Constitutions' (özet)",
   ic_not_d:"1934 Anayasası'nın ilan günü kaynakta yok (yalnız yıl); madde seçim gününe bağlandı." },
 
-{ t:"1934-07-25",
+{ kimlik:"m-017929", t:"1934-07-25",
   b:"Temmuz darbe girişimi: Avusturyalı Naziler Başbakan Dollfuss'u öldürdü",
   tur:"siyaset",
   onem:4,
@@ -2189,7 +2189,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Asker kılığındaki yasadışı Naziler devlet radyosunu ve Başbakanlık binasını bastı; Dollfuss ağır yaralanarak öldü. Darbe başarısız oldu, yerine Kurt von Schuschnigg başbakan oldu.",
   kaynak:"Wien Geschichte Wiki 'Juliputsch' https://www.geschichtewiki.wien.gv.at/Juliputsch : \"Am 25. Juli 1934 versuchten die österreichischen Nationalsozialisten ... durch einen Putsch gegen die Regierung Dollfuß an die Macht zu kommen.\" · hdgö https://hdgoe.at/dsd_themensammlung (özet)" },
 
-{ t:"1934-08-02",
+{ kimlik:"m-017930", t:"1934-08-02",
   b:"Hindenburg öldü; Hitler cumhurbaşkanlığı yetkilerini de üstlendi",
   tur:"rejim",
   onem:4,
@@ -2203,7 +2203,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Cumhurbaşkanı Paul von Hindenburg'un ölümüyle Hitler, ordunun desteğiyle devlet başkanlığını da üstlendi. Şansölyelik ile cumhurbaşkanlığı tek elde birleşti; 19 Ağustos'ta kendini 'Führer' ilan etti.",
   kaynak:"USHMM '1934: Key Dates' https://encyclopedia.ushmm.org/content/en/article/1934-key-dates : \"August 2 German President von Hindenburg dies. With the support of the German armed forces, Hitler becomes President of Germany.\"" },
 
-{ t:"1934-08-15",
+{ kimlik:"m-017931", t:"1934-08-15",
   b:"ABD deniz piyadeleri Haiti'den çekildi; 1915'ten beri süren işgal bitti",
   tur:"kurtulus",
   onem:5,
@@ -2218,7 +2218,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1934 c. V, 'Withdrawal of American Marines from Haiti' https://history.state.gov/historicaldocuments/frus1934v05/ch17 — d318 (24 Temmuz 1934 anlaşması: Jandarma devri 1 Ağustos, tugay 'iki hafta sonra') https://history.state.gov/historicaldocuments/frus1934v05/d318 ; d320 dipnotu: çekilme 15 Ağustos 1934 https://history.state.gov/historicaldocuments/frus1934v05/d320 (özet) · LoC Country Studies 'Haiti — The United States Occupation, 1915-34' http://countrystudies.us/haiti/15.htm : son birlik Ağustos ortasında ayrıldı (özet)",
   ic_not_d:"Künyede işgal ayrı katman olarak (isg:) işlenmişse bu madde onun kapanış kırılmasıdır." },
 
-{ t:"1934-09-12",
+{ kimlik:"m-017932", t:"1934-09-12",
   b:"Baltık Antantı: Estonya, Letonya ve Litvanya Cenevre'de iş birliği antlaşması imzaladı",
   tur:"antlasma",
   onem:3,
@@ -2233,7 +2233,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Eero Medijainen, 'The 1934 Treaty of the Baltic Entente: perspectives for understanding', Ajalooline Ajakiri 2012, 1/2 (139/140), 183-200 https://ojs.utlib.ee/index.php/EAA/article/download/588/573/1294 : \"Estonia, Latvia, and Lithuania signed the Treaty of Understanding and Cooperation in Geneva on 12 September 1934.\"",
   ic_not_d:"Üç künyeye ortak madde; sayımda letonya'ya yazıldı." },
 
-{ t:"1934-10-09",
+{ kimlik:"m-017933", t:"1934-10-09",
   b:"Kral Aleksandar Marsilya'da suikastla öldürüldü",
   tur:"hanedan",
   onem:4,
@@ -2247,7 +2247,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Ustaşa ve Makedon VMRO radikallerinin düzenlediği suikastta Kral Aleksandar ile Fransa Dışişleri Bakanı Marsilya'da öldürüldü. Küçük veliaht II. Petar adına Knez Pavle başkanlığında üçlü naiplik kuruldu.",
   kaynak:"TDV İA 'Yugoslavya': \"Kral Aleksandar Karacorceviç’e 9 Ekim 1934’te Marsilya’da bir suikast düzenlendi, kral ve Fransa Dışişleri bakanı öldürüldü\"" },
 
-{ t:"1934-11-27",
+{ kimlik:"m-017935", t:"1934-11-27",
   b:"Bolivya'da ordu, cephede Cumhurbaşkanı Salamanca'yı devirdi",
   tur:"rejim",
   onem:3,
@@ -2262,7 +2262,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Encyclopedia.com — 'Chaco War' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/chaco-war (özet) · LoC Country Studies http://countrystudies.us/bolivia/15.htm (özet)",
   ic_not_d:"Yer: kaynak 'cepheye gittiğinde' diyor; olay Villamontes karargâhında geçti — yer adı kaynakta okunmadı, konum yaklaşık (Chaco cephe karargâhı)." },
 
-{ t:"1934-11-27",
+{ kimlik:"m-017936", t:"1934-11-27",
   b:"Moğolistan ile SSCB arasında karşılıklı yardım 'centilmenlik anlaşması'",
   tur:"diplomasi",
   onem:3,
@@ -2277,7 +2277,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LOC Mongolia 'Economic Gradualism and National Defense, 1932-45' http://countrystudies.us/mongolia/30.htm : \"On November 27, 1934, a Mongolian-Soviet 'gentlemen's agreement' was reached that provided for mutual assistance in the face of Japanese advances in Manchuria and Inner Mongolia.\"",
   ic_not_d:"İmza yeri açılan sayfada yok." },
 
-{ t:"1934-12-05",
+{ kimlik:"m-017937", t:"1934-12-05",
   b:"Velvel (Walwal) olayı: Ogaden'de İtalyan-Habeş çatışması",
   tur:"savas",
   onem:3,
@@ -2292,7 +2292,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"UN RIAA vol. III, 'L’incident de Walwal (Italie contre Éthiopie)', sentence Paris 3 septembre 1935 https://legal.un.org/riaa/cases/vol_III/1657-1667.pdf : \"les circonstances de fait de l'incident de Walwal des 5 et 6 décembre 1934 et les responsabilités qui en découlent\" · LoC Country Study Ethiopia 19.htm (özet: Aralık 1934 Welwel olayı)",
   ic_not_d:"Velvel konumu yaklaşık (Ogaden, bugünkü Etiyopya-Somali sınırı yakını)." },
 
-{ t:"1935-01-01",
+{ kimlik:"m-017938", t:"1935-01-01",
   b:"Katar-İngiltere antlaşması ve Anglo-Persian'a petrol imtiyazı",
   tur:"antlasma",
   onem:3,
@@ -2307,7 +2307,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Library of Congress Country Studies 'Persian Gulf States — Qatar: Historical Background' http://countrystudies.us/persian-gulf-states/68.htm (özet: 'In a 1935 treaty, Britain made more specific promises of assistance than in earlier treaties in return for the granting of a concession to the Anglo-Persian Oil Company.')",
   ic_not_d:"Gün bulunamadı → YYYY-01-01." },
 
-{ t:"1935-03-02",
+{ kimlik:"m-017939", t:"1935-03-02",
   b:"Kral Prajadhipok tahttan çekildi; Ananda Mahidol Siyam kralı oldu",
   tur:"hanedan",
   onem:4,
@@ -2322,7 +2322,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1935 c. III d. 271 (Baker'dan Dışişleri Bakanı'na, Bangkok, 18 Temmuz 1935) https://history.state.gov/historicaldocuments/frus1935v03/d271 : Prajadhipok'un tahttan çekilişi 2 Mart 1935'te gerçekleşti (özet); LoC Country Studies Thailand http://countrystudies.us/thailand/19.htm : Mart 1935'te halef göstermeden çekildi, Ananda Mahidol kral seçildi (özet)",
   ic_not_d:"Çekilme İngiltere'de gerçekleşti (kaynakta yer okunmadı); yer_kon kabul edildiği başkent Bangkok'a konuldu." },
 
-{ t:"1935-03-16",
+{ kimlik:"m-017940", t:"1935-03-16",
   b:"Almanya zorunlu askerliği geri getirdi, Versay'ın askerî hükümlerini çiğnedi",
   tur:"siyaset",
   onem:3,
@@ -2337,7 +2337,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Avalon IMT Judgment 'The Nazi Regime in Germany' https://avalon.law.yale.edu/imt/judnazi.asp : \"on the 16th March, 1935, a law was passed ... instituting compulsory military service\" · USHMM '1935 Key Dates' https://encyclopedia.ushmm.org/content/en/article/1935-key-dates (özet: 17 Mart)",
   ic_not_d:"ÇELİŞKİ: IMT kararı kanunu 16 Mart 1935'e, USHMM 1935 Key Dates 17 Mart'a tarihliyor (USHMM satırı WebFetch özetinden okundu). Kanunun tarihi olarak IMT'nin 16 Mart'ı esas alındı." },
 
-{ t:"1935-03-23",
+{ kimlik:"m-017941", t:"1935-03-23",
   b:"Sovyetler Çin Doğu Demiryolu'ndaki payını Mançukuo'ya sattı",
   tur:"antlasma",
   onem:3,
@@ -2352,7 +2352,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1935 c. III d. 92 (Grew'den Dışişleri Bakanı'na, Tokyo, 5 Nisan 1935) https://history.state.gov/historicaldocuments/frus1935v03/d92 : 23 Mart 1935 sabahı Japon Dışişleri Bakanlığı'nda devir belgeleri imzalandı (özet)",
   ic_not_d:"İşletmenin Güney Mançurya Demiryolu Şirketi'ne verilmesi arama özetinden; belgede ayrıca doğrulanmadı." },
 
-{ t:"1935-05-12",
+{ kimlik:"m-017942", t:"1935-05-12",
   b:"Mareşal Piłsudski öldü",
   tur:"rejim",
   onem:3,
@@ -2367,7 +2367,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Muzeum Józefa Piłsudskiego 'Józef Piłsudski 1867–1935' https://muzeumpilsudski.pl/en/jozef-pilsudski-1867-1935-2/ : \"Józef Piłsudski passed away on May 12, 1935 at the Belvedere.\" · LoC Country Study Poland https://countrystudies.us/poland/14.htm (özet: halefleri otoriterliğe kaydı)",
   ic_not_d:"1935 anayasası kaynakta yalnız 'April 1935'; gün ölçülemedi, ayrı madde yazılmadı." },
 
-{ t:"1935-06-12",
+{ kimlik:"m-017943", t:"1935-06-12",
   b:"Chaco Savaşı'nda ateşkes: Bolivya ile Paraguay Buenos Aires'te anlaştı",
   tur:"antlasma",
   onem:4,
@@ -2382,7 +2382,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Encyclopedia.com — 'Chaco War' (özet) · International Boundary Study No. 165 'Bolivia – Paraguay Boundary' (1978) https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs165.pdf : \"From mid-1932 until a cease-fire on June 12, 1935, Bolivia and Paraguay were engaged in the Gran Chaco War.\" · LoC Country Studies http://countrystudies.us/bolivia/15.htm (özet)",
   ic_not_d:"Country Studies (Bolivia) 'On June 14, 1935 ... declared an armistice' diyor (yürürlük günü); tutarlı." },
 
-{ t:"1935-08-20",
+{ kimlik:"m-017944", t:"1935-08-20",
   b:"Ekvador'da Velasco Ibarra diktatörlük denemesi başarısız olup devrildi",
   tur:"rejim",
   onem:2,
@@ -2396,7 +2396,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Eylül 1934'te göreve gelen José María Velasco Ibarra, oligarşi ve Kongre'nin engellemesi karşısında diktatörlükle yönetmeye kalktı ve on bir ay sonra devrildi. Ekvador'un 1931-40 arasındaki yoğun hükûmet değişimlerinin halkalarından biridir.",
   kaynak:"Encyclopedia.com — 'Jose Maria Velasco Ibarra' (Encyclopedia of World Biography) https://www.encyclopedia.com/people/history/ecuador-history-biographies/jose-maria-velasco-ibarra (özet) · LoC Country Studies 'Ecuador' http://countrystudies.us/ecuador/11.htm (özet)" },
 
-{ t:"1935-08-31",
+{ kimlik:"m-017945", t:"1935-08-31",
   b:"ABD Kongresi ilk Tarafsızlık Yasası'nı çıkardı",
   tur:"siyaset",
   onem:2,
@@ -2410,7 +2410,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Kongre, savaşan devletlere 'silah, cephane ve savaş gereçleri' ihracatını yasaklayan ilk Tarafsızlık Yasası'nı kabul etti; 29 Şubat 1936'da uzatılıp borç verme yasağı eklendi. 1930'ların ABD yalnızcılığının hukukî çerçevesidir; 1939'da 'nakit öde-kendin taşı' düzenine geçildi.",
   kaynak:"OH 'The Neutrality Acts, 1930s' https://history.state.gov/milestones/1921-1936/neutrality-acts : 31 Ağustos 1935; 29 Şubat 1936 yenileme (özet)" },
 
-{ t:"1935-10-03",
+{ kimlik:"m-017946", t:"1935-10-03",
   b:"İtalya savaş ilânı olmadan Habeşistan'ı istilâya başladı",
   tur:"savas",
   onem:5,
@@ -2425,7 +2425,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Study Ethiopia 'Mussolini's Invasion and the Italian Occupation' http://countrystudies.us/ethiopia/19.htm (özet: 3 Ekim 1935'te Eritre ve İtalyan Somalisi'nden savaş ilânsız saldırı) · TDV 'ETİYOPYA' https://islamansiklopedisi.org.tr/etiyopya : \"Ekim 1935’te İtalyan kuvvetleri sınırı geçerek Adigrat-Adve hattına kadar Etiyopya topraklarını işgal ettiler.\"",
   ic_not_d:" · İkinci tanıklık (ORTA-AVRUPA): USHMM 'Axis Powers in World War II' https://encyclopedia.ushmm.org/content/en/article/axis-powers-in-world-war-ii : \"Italy invaded Ethiopia (then also known as Abyssinia) on October 3, 1935.\"" },
 
-{ t:"1935-10-07",
+{ kimlik:"m-017947", t:"1935-10-07",
   b:"Milletler Cemiyeti İtalya'yı saldırgan ilân etti, ekonomik yaptırım kararlaştırıldı",
   tur:"diplomasi",
   onem:3,
@@ -2440,7 +2440,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Study Ethiopia 19.htm http://countrystudies.us/ethiopia/19.htm (özet: 7 Ekim'de oybirliğiyle saldırgan ilânı, etkili eylem yok) · Steven K. Paulson, 'League of Nations Applies Economic Sanctions Against Italy', EBSCO Research Starters https://www.ebsco.com/research-starters/history/league-nations-applies-economic-sanctions-against-italy (özet: 11 Ekim 1935 yaptırım)",
   ic_not_d:"'petrolü kapsamadı' cümlesi kaynakta okunmadı — metinden ÇIKARILABİLİR; editör isterse sil." },
 
-{ t:"1935-11-23",
+{ kimlik:"m-017949", t:"1935-11-23",
   b:"Brezilya'da Natal'da komünist ayaklanma başladı",
   tur:"ic-savas",
   onem:2,
@@ -2455,7 +2455,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Encyclopedia.com — 'Communist Revolts of 1935' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/communist-revolts-1935 (özet)",
   ic_not_d:"Estado Novo bağlantısı ELAHC 'Estado Novo' maddesiyle birlikte okundu (özet)." },
 
-{ t:"1935-12-17",
+{ kimlik:"m-017950", t:"1935-12-17",
   b:"Venezuela diktatörü Juan Vicente Gómez öldü; López Contreras dönemi başladı",
   tur:"rejim",
   onem:4,
@@ -2469,7 +2469,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"1908'den beri Venezuela'yı yöneten Juan Vicente Gómez Maracay'da yatağında öldü. Savaş Bakanı Eleázar López Contreras düzeni sağlayıp cumhurbaşkanı oldu, sürgünlere genel af ilan etti ve 1936 anayasasıyla sınırlı bir açılım başlattı.",
   kaynak:"Encyclopedia.com — 'Juan Vicente Gomez' (Encyclopedia of World Biography) https://www.encyclopedia.com/people/history/venezuelan-history-biographies/juan-vicente-gomez (özet) · 'López Contreras, Eleázar' (özet) · LoC Country Studies http://countrystudies.us/venezuela/6.htm (özet)" },
 
-{ t:"1936-01-01",
+{ kimlik:"m-017952", t:"1936-01-01",
   b:"Kuveyt'te petrol yatakları bulundu",
   tur:"siyaset",
   onem:2,
@@ -2484,7 +2484,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'KUVEYT' https://islamansiklopedisi.org.tr/kuveyt : \"Bu durum, 1936 yılında petrol yataklarının bulunması ve 1946’dan itibaren petrol ihracatının başlamasıyla kökünden değişmiş, Küveyt hızla zengin ve bayındır bir refah devleti haline gelmiştir.\"",
   ic_not_d:"ÇELİŞKİ: yaygın literatür Burgan keşfini Şubat 1938'e koyar; TDV 1936 diyor (üç ayrı cümlede). TDV birincil olduğu için 1936 yazıldı; açılmış ikinci kaynak yok. Burgan konumu yardımcı bilgi." },
 
-{ t:"1936-02-16",
+{ kimlik:"m-017953", t:"1936-02-16",
   b:"Genel seçimleri Halk Cephesi kazandı",
   tur:"siyaset",
   onem:3,
@@ -2499,7 +2499,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Congreso de los Diputados, 'II República Española 1931-1939' https://www.congreso.es/es/cem/iirepesp : “Las elecciones celebradas el 16 de febrero de 1936 dan la victoria a las fuerzas agrupadas en el Frente Popular , que obtienen 257 diputados.”",
   ic_not_d:"17 Temmuz 1936 ayaklanması künyede mevcut; tekrarlanmadı." },
 
-{ t:"1936-02-17",
+{ kimlik:"m-017954", t:"1936-02-17",
   b:"Paraguay'da Şubat Devrimi: Albay Rafael Franco iktidara geldi",
   tur:"rejim",
   onem:4,
@@ -2513,7 +2513,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Chaco gazisi birlikler Cumhurbaşkanlığı sarayını kuşatıp Eusebio Ayala'yı istifaya zorladı ve Albay Rafael Franco'yu iktidara getirdi. Liberal dönemi kesintiye uğratan 'febrerista' rejim toprak reformu ve işçi hakları programı ilan etti.",
   kaynak:"LoC Country Studies 'Paraguay — The Chaco War and the February Revolution' http://countrystudies.us/paraguay/15.htm (özet) · Encyclopedia.com 'Franco, Rafael (1897–1973)' (özet)" },
 
-{ t:"1936-02-26",
+{ kimlik:"m-017955", t:"1936-02-26",
   b:"26 Şubat Olayı: Tokyo'da genç subay ayaklanması bastırıldı",
   tur:"rejim",
   onem:3,
@@ -2528,7 +2528,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Studies 'Japan — The Rise of the Militarists' http://countrystudies.us/japan/32.htm : 1936'daki 26 Şubat Olayı'nda yaklaşık 1.500 asker suikast girişimine kalkıştı (özet)",
   ic_not_d:"Gün olayın adından (February 26th Incident) okunur." },
 
-{ t:"1936-03-02",
+{ kimlik:"m-017956", t:"1936-03-02",
   b:"Hull-Alfaro Antlaşması: ABD Panama üzerindeki himaye hakkından vazgeçti",
   tur:"antlasma",
   onem:4,
@@ -2542,7 +2542,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Dışişleri Bakanı Cordell Hull ve Panamalı müzakereciler Washington'da yeni antlaşmayı imzaladı: ABD, 1903 düzenindeki himaye rolünü ve toprak edinme yetkisini bıraktı, kanal kira bedelini artırdı. ABD Senatosu antlaşmayı ancak 1939'da onayladı; Kanal Bölgesi ABD idaresinde kaldı.",
   kaynak:"LoC Country Studies 'Panama — A New Accommodation' http://countrystudies.us/panama/11.htm : 2 Mart 1936 imza (özet) · ELAHC 'Hull-Alfaro Treaty (1936)' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hull-alfaro-treaty-1936 : himaye rolünden vazgeçildi (özet)" },
 
-{ t:"1936-03-07",
+{ kimlik:"m-017957", t:"1936-03-07",
   b:"Alman birlikleri askerden arındırılmış Ren bölgesine girdi",
   tur:"toprak-kazanc",
   onem:4,
@@ -2557,7 +2557,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Avalon IMT Judgment 'The Nazi Regime in Germany' https://avalon.law.yale.edu/imt/judnazi.asp : \"On the 7th March, 1936, in defiance of that Treaty, the demilitarised zone of the Rhineland was entered by German troops.\"",
   ic_not_d:"Toprak zaten Alman egemenliğindeydi; kazanılan askerî egemenliktir, sınır değişmedi." },
 
-{ t:"1936-03-12",
+{ kimlik:"m-017958", t:"1936-03-12",
   b:"Moğol-Sovyet Dostluk Antlaşması ve karşılıklı savunma protokolü imzalandı",
   tur:"antlasma",
   onem:3,
@@ -2571,7 +2571,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"1934 anlaşması, karşılıklı savunma protokolü içeren on yıllık Moğol-Sovyet Dostluk Antlaşması'na yükseltildi. Aynı yıl Moğolistan'ın askerî harcamaları iki katına çıktı; ülke Japonya'ya karşı bir Sovyet tampon devleti hâline geldi.",
   kaynak:"LOC Mongolia http://countrystudies.us/mongolia/30.htm : \"On March 12, 1936, the 1934 agreement was upgraded when the ten-year Mongolian-Soviet Treaty of Friendship--which included a mutual defense protocol--was signed.\"" },
 
-{ t:"1936-03-31",
+{ kimlik:"m-017959", t:"1936-03-31",
   b:"Maychew savaşı: Habeş ordusunun son büyük karşı saldırısı yenildi",
   tur:"savas",
   onem:3,
@@ -2585,7 +2585,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Habeş ordusu Maychew'de ana İtalyan kuvvetine saldırdı ve yenildi. Nisan başında İtalyanlar kuzeyde Dese'ye, doğuda Harar'a ulaştı.",
   kaynak:"LoC Country Study Ethiopia 19.htm http://countrystudies.us/ethiopia/19.htm (özet: 31 Mart 1936 Maychew karşı saldırısı ve yenilgi; Nisan başı Dese ve Harar)" },
 
-{ t:"1936-05-02",
+{ kimlik:"m-017960", t:"1936-05-02",
   b:"Hâile Selâsiye Addis Ababa'dan ayrılıp sürgüne gitti",
   tur:"siyaset",
   onem:3,
@@ -2599,7 +2599,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"İmparator başkenti bırakıp Fransız Somalisi'ne (Cibuti) geçti, oradan İngiltere'ye gitti ve beş yıl sürgünde kaldı.",
   kaynak:"LoC Country Study Ethiopia 19.htm http://countrystudies.us/ethiopia/19.htm (özet: 2 Mayıs'ta Fransız Somalisi'ne ve sürgüne gitti) · TDV 'ETİYOPYA' https://islamansiklopedisi.org.tr/etiyopya : \"1936’da Cibuti’ye kaçarak arkasından İngiltere’ye geçen ve beş yıl orada kalan Hâile Selâsiye\"" },
 
-{ t:"1936-05-05",
+{ kimlik:"m-017961", t:"1936-05-05",
   b:"İtalyan kuvvetleri Addis Ababa'ya girdi",
   tur:"isgal",
   onem:4,
@@ -2614,7 +2614,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Study Ethiopia 19.htm http://countrystudies.us/ethiopia/19.htm (özet: İtalyan kuvvetleri 5 Mayıs'ta Addis Ababa'ya girdi) · OH 'Ethiopia' https://history.state.gov/countries/ethiopia : \"The Italians invaded Ethiopia and occupied Addis Ababa on May 6, 1936.\"",
   ic_not_d:"ÇELİŞKİ: LoC 5 Mayıs, OH 6 Mayıs. LoC'nin günü seçildi. 1936-05-09 ilhak maddesi künyede MEVCUT; bu madde ayrı olay (başkentin işgali). 'Badoglio komutası' LoC'de 'had commanded the Italian forces in the war' olarak geçer." },
 
-{ t:"1936-05-06",
+{ kimlik:"m-017962", t:"1936-05-06",
   b:"İtalyan kuvvetleri Addis Ababa'yı işgal etti",
   tur:"isgal",
   onem:5,
@@ -2629,7 +2629,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"U.S. Department of State, Office of the Historian 'Ethiopia' https://history.state.gov/countries/ethiopia : \"The Italians invaded Ethiopia and occupied Addis Ababa on May 6, 1936.\"",
   ic_not_d:"ÇELİŞKİ olasılığı: Addis Ababa'ya giriş yaygın olarak 5 Mayıs 1936 diye bilinir; OH 6 Mayıs diyor, bu oturumda ikinci kaynakla ölçülmedi. İtalyan Doğu Afrikası künyesi 1936-06-01'de başlıyor. İşgal Habeşistan künyesini öldürmez." },
 
-{ t:"1936-05-17",
+{ kimlik:"m-017963", t:"1936-05-17",
   b:"Bolivya'da Albay Toro darbeyle iktidara geldi: 'askerî sosyalizm'",
   tur:"rejim",
   onem:3,
@@ -2643,7 +2643,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Albay David Toro, Germán Busch ile birlikte sivil Cumhurbaşkanı Tejada Sorzano'yu askerî darbeyle devirdi. Toro 'devlet sendikalizmi' ve 'askerî sosyalizm' adıyla vergi, bankacılık ve sendika reformlarına girişti.",
   kaynak:"LoC Country Studies 'Bolivia — Radical Military Government' http://countrystudies.us/bolivia/16.htm (özet) · Encyclopedia.com 'Toro, David (1898–1977)' (özet)" },
 
-{ t:"1936-06-09",
+{ kimlik:"m-017966", t:"1936-06-09",
   b:"Somoza baskısıyla Başkan Sacasa istifa etti",
   tur:"rejim",
   onem:4,
@@ -2658,7 +2658,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1936 c. V d719 (Nikaragua elçisi Long'dan Dışişleri'ne telgraf, 9 Haziran 1936) https://history.state.gov/historicaldocuments/frus1936v05/d719 (özet) · ELAHC 'Somoza García, Anastasio' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/somoza-garcia-anastasio-1896-1956 : 1936'da Sacasa'yı devirdi, Aralık 1936'da 'seçildi' (özet)",
   ic_not_d:"Gün = telgraf günü; istifanın kesin günü telgrafta yok. Somoza'nın yemin günü (1 Ocak 1937) yalnız Vikipedi'de görüldü; yazılmadı." },
 
-{ t:"1936-06-30",
+{ kimlik:"m-017967", t:"1936-06-30",
   b:"Hâile Selâsiye Milletler Cemiyeti kürsüsünden dünyaya seslendi",
   tur:"diplomasi",
   onem:2,
@@ -2672,7 +2672,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Sürgündeki imparator Cenevre'de Milletler Cemiyeti Genel Kurulu'na hitap ederek ya ortak güvenliğin desteklenmesini ya da uluslararası kanunsuzluğu seçmek gerektiğini söyledi. Çağrı sonuçsuz kaldı; yaptırımlar Temmuz'da kaldırıldı.",
   kaynak:"LoC Country Study Ethiopia 19.htm http://countrystudies.us/ethiopia/19.htm (özet: 30 Haziran'da Cenevre'de ortak güvenlik ya da uluslararası kanunsuzluk konuşması)" },
 
-{ t:"1936-07-11",
+{ kimlik:"m-017968", t:"1936-07-11",
   b:"Temmuz Antlaşması: Almanya Avusturya'nın egemenliğini tanıdı, Naziler hükûmete alındı",
   tur:"antlasma",
   onem:3,
@@ -2686,7 +2686,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Almanya, Avusturya'nın tam egemenliğini tanıdığını ilan ederken Schuschnigg 'millî muhalefet' temsilcilerini hükûmete almayı kabul etti. Antlaşma Avusturya'yı diplomatik olarak yalnızlaştırdı ve Nazi etkisinin içeriden büyümesine yol açtı.",
   kaynak:"Avalon IMT Judgment 'The Invasion of Austria' https://avalon.law.yale.edu/imt/judaus.asp : \"On the 11th July, 1936, an agreement was entered into between the two countries, Article 1 of which stated: \"The German Government recognises the full sovereignty of the Federated State of Austria\" · LoC Country Study Austria https://countrystudies.us/austria/37.htm (özet)" },
 
-{ t:"1936-07-15",
+{ kimlik:"m-017969", t:"1936-07-15",
   b:"Milletler Cemiyeti İtalya'ya karşı yaptırımları kaldırdı",
   tur:"diplomasi",
   onem:2,
@@ -2700,7 +2700,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Koordinasyon komitesinin 6 Temmuz kararıyla İtalya'ya uygulanan ekonomik yaptırımlar 15 Temmuz'da resmen sona erdi; Habeşistan'ın fethi fiilen kabullenilmiş oldu.",
   kaynak:"Steven K. Paulson, 'League of Nations Applies Economic Sanctions Against Italy', EBSCO Research Starters https://www.ebsco.com/research-starters/history/league-nations-applies-economic-sanctions-against-italy (özet: 6 Temmuz 1936 komite kararı, 15 Temmuz 1936'da yürürlükten kalktı)" },
 
-{ t:"1936-07-20",
+{ kimlik:"m-017972", t:"1936-07-20",
   b:"Montrö Boğazlar Sözleşmesi: Boğazlar'da Türk egemenliği yeniden tanındı",
   tur:"antlasma",
   onem:4,
@@ -2715,7 +2715,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'MONTRÖ BOĞAZLAR SÖZLEŞMESİ' https://islamansiklopedisi.org.tr/montro-bogazlar-sozlesmesi : \"Türkiye’yi Dışişleri Bakanı Tevfik Rüştü Aras başkanlığında bir heyetin temsil ettiği konferans Montrö Sözleşmesi adını alan yeni Boğazlar Sözleşmesi’yle sona erdi (20 Temmuz 1936).\"",
   ic_not_d:"İtalya sözleşmeyi 2 Mayıs 1938'de imzaladı (TDV) — taraflara konmadı. Türkiye yeni rejimi 15 Ağustos 1936'da uygulamaya başladı." },
 
-{ t:"1936-08-04",
+{ kimlik:"m-017973", t:"1936-08-04",
   b:"Metaksas parlamentoyu dağıttı, 4 Ağustos diktatörlüğü kuruldu",
   tur:"rejim",
   onem:4,
@@ -2730,7 +2730,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Columbia Encyclopedia 6th ed. 'Metaxas, John' https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/metaxas-john : \"With the support of King George II, Metaxas dissolved parliament on Aug. 4, 1936, and established a dictatorship\" · FHW Metaksas bildirisi https://www.ime.gr/chronos/14/en/1923_1940/domestic_policy/sources/metaxas.html (\"Athens 4 August 1936\")",
   ic_not_d:"TDV 'Yunanistan' yalnız '1936’da ... faşist bir diktatörlük kurdu' der." },
 
-{ t:"1936-09-09",
+{ kimlik:"m-017974", t:"1936-09-09",
   b:"Fransa-Suriye Antlaşması imzalandı (Fransa onaylamadı)",
   tur:"antlasma",
   onem:3,
@@ -2745,7 +2745,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Office of the Historian, FRUS 1938 Vol. II doc. 828 https://history.state.gov/historicaldocuments/frus1938v02/d828 : \"the Franco-Syrian Treaty of Friendship and Alliance, signed at Paris on September 9, 1936\" · TDV İslâm Ansiklopedisi 'LÜBNAN' https://islamansiklopedisi.org.tr/lubnan : \"Eylül 1936’da Fransa-Suriye Antlaşması’nın imzalanması Lübnan’ın bağımsızlık arayışlarını hızlandırdı.\" · TDV 'SURİYE' https://islamansiklopedisi.org.tr/suriye : \"1936’da Suriye meclisince onaylanan antlaşma Fransa tarafından tasdik edilmeyince Suriye’nin bağımsızlık yolunda ilerlemesi sağlanamadı.\"",
   ic_not_d:"İmza yeri Paris FRUS 828'de. FRUS 1938 belge 830 aynı antlaşmayı 'Franco-Syrian Treaty of December 22, 1936' diye anıyor (ek mektuplar/son metin günü olabilir) — iki gün arasındaki fark ölçülmedi; imza günü 9 Eylül kabul edildi." },
 
-{ t:"1936-10-25",
+{ kimlik:"m-017975", t:"1936-10-25",
   b:"Almanya ile İtalya dostluk antlaşması: Roma-Berlin Mihveri",
   tur:"antlasma",
   onem:4,
@@ -2760,7 +2760,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"USHMM 'Axis Powers in World War II' https://encyclopedia.ushmm.org/content/en/article/axis-powers-in-world-war-ii : \"On October 25, 1936, Germany and Italy entered into a treaty of friendship in which they pledged to pursue a common foreign policy.\"",
   ic_not_d:"İmza yeri kaynak satırında yok; yer_kon Berlin temsilî." },
 
-{ t:"1936-11-18",
+{ kimlik:"m-017976", t:"1936-11-18",
   b:"Almanya ve İtalya Franco hükûmetini tanıdı",
   tur:"diplomasi",
   onem:4,
@@ -2775,7 +2775,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1936 vol. II, doc. 512 (Dodd'dan, Berlin 19 Kasım 1936) https://history.state.gov/historicaldocuments/frus1936v02/d512 : “The action by Italian and German Governments yesterday appears a step in the direction toward which we have for some time feared the two countries were tending.” · “Having recognized Franco as conqueror when this is yet to be proved”",
   ic_not_d:"Gün, 19 Kasım telgrafındaki 'yesterday'den çıkarıldı (= 18 Kasım)." },
 
-{ t:"1936-11-25",
+{ kimlik:"m-017977", t:"1936-11-25",
   b:"Japonya ile Almanya Anti-Komintern Paktı'nı imzaladı",
   tur:"antlasma",
   onem:3,
@@ -2789,7 +2789,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Berlin'de imzalanan anlaşmayla Japonya ve Almanya Komünist Enternasyonal'e karşı bilgi paylaşımı ve iş birliği taahhüt etti. İtalya bir yıl sonra katıldı; Mihver bloğunun ilk halkası kuruldu.",
   kaynak:"Avalon Project 'Agreement Guarding Against the Communistic International' https://avalon.law.yale.edu/wwii/tri1.asp : Berlin'de Showa 11 / 25 Kasım 1936'da çift nüsha imzalandı (özet); USHMM https://encyclopedia.ushmm.org/content/en/article/world-war-ii-in-the-pacific : İtalya Kasım 1937'de katıldı (özet)" },
 
-{ t:"1936-12-10",
+{ kimlik:"m-017979", t:"1936-12-10",
   b:"Kral VIII. Edward tahttan feragat etti",
   tur:"hanedan",
   onem:3,
@@ -2804,7 +2804,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Hansard, 'Message from His Majesty' (HL Deb 10 Dec 1936) https://api.parliament.uk/historic-hansard/lords/1936/dec/10/message-from-his-majesty : feragat belgesi 'tenth day of December, nineteen hundred and thirty-six' tarihli (özet) · Hansard 'His Majesty's Declaration of Abdication Bill' (HL Deb 11 Dec 1936) https://api.parliament.uk/historic-hansard/lords/1936/dec/11/his-majestys-declaration-of-abdication (özet)",
   ic_not_d:"Feragat yasasının kraliyet onayı günü (11 Aralık) incelenen sayfalarda açıkça görülmedi; t = feragat belgesinin günü." },
 
-{ t:"1936-12-11",
+{ kimlik:"m-017980", t:"1936-12-11",
   b:"Anayasa değişikliği ile Kral ve Genel Vali İrlanda iç yönetiminden çıkarıldı",
   tur:"rejim",
   onem:4,
@@ -2819,7 +2819,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Irish Statute Book, 'Constitution (Amendment No. 27) Act, 1936' https://www.irishstatutebook.ie/eli/1936/act/57/enacted/en/print.html : “AN ACT TO EFFECT CERTAIN AMENDMENTS OF THE CONSTITUTION IN RELATION TO THE EXECUTIVE AUTHORITY AND POWER” · “[11 th December, 1936.]”",
   ic_not_d:"Değişikliğin Kral/Genel Vali'yi çıkardığı içeriği yasanın ekindeki tabloda; tablo satır satır okunmadı, başlık ve kaynak birlikte değerlendirildi (D211 ⑧ uyarısı)." },
 
-{ t:"1936-12-12",
+{ kimlik:"m-017981", t:"1936-12-12",
   b:"Xi'an Olayı: Çan Kay-şek kaçırıldı, Japonya'ya karşı İkinci Birleşik Cephe'ye zorlandı",
   tur:"siyaset",
   onem:4,
@@ -2834,7 +2834,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Encyclopedia.com 'Chiang Kai-shek' https://www.encyclopedia.com/people/history/chinese-and-taiwanese-history-biographies/chiang-kai-shek : 12 Aralık 1936'da Sian'da kaçırıldı (özet); LoC Country Studies 'China — Anti-Japanese War' http://countrystudies.us/china/22.htm : Aralık 1936'da Xi'an'da isyan (özet)",
   ic_not_d:"ÇELİŞKİ: OH Milestones 'Chinese Revolution' olayı 1937'ye koyar (https://history.state.gov/milestones/1945-1952/chinese-rev); iki kaynak Aralık 1936 der, 1936 tutuldu." },
 
-{ t:"1936-12-12",
+{ kimlik:"m-017982", t:"1936-12-12",
   b:"Dış İlişkiler Yasası: Kral yalnız diplomatik atamalar ve antlaşmalarda araç olarak bırakıldı",
   tur:"siyaset",
   onem:3,
@@ -2848,7 +2848,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Executive Authority (External Relations) Act ile Serbest Devlet, diplomatik temsilci atamaları ve antlaşma yapımında İngiliz Tacı'nı yalnız bir araç olarak kullanmaya devam etti. Böylece iç yönetimden çıkarılan Kral'ın dış ilişkilerdeki rolü sınırlı biçimde tanımlandı.",
   kaynak:"Irish Statute Book, 'Executive Authority (External Relations) Act, 1936' https://www.irishstatutebook.ie/eli/1936/act/58/enacted/en/print.html : “FOR THE EXERCISE OF THE EXECUTIVE AUTHORITY OF SAORSTÁT EIREANN IN RELATION TO CERTAIN MATTERS IN THE DOMAIN OF EXTERNAL RELATIONS” · “[12 th December , 1936.]”" },
 
-{ t:"1937-01-01",
+{ kimlik:"m-017983", t:"1937-01-01",
   b:"Bahreyn-Katar Zübare anlaşmazlığı",
   tur:"siyaset",
   onem:2,
@@ -2863,7 +2863,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Library of Congress Country Studies 'Persian Gulf States — Qatar: Historical Background' http://countrystudies.us/persian-gulf-states/68.htm (özet: 'Triggered by a dispute involving the Naim, the Bahrainis once again laid claim to the deserted town of Az Zubarah in 1937.')",
   ic_not_d:"Gün bulunamadı. Toprak el değiştirmedi (Katar'da kaldı) — 'Zübare Katar'da kaldı' ifadesi kaynaktaki 'claim' kelimesinden çıkarımdır." },
 
-{ t:"1937-01-01",
+{ kimlik:"m-017984", t:"1937-01-01",
   b:"Dominik ordusu sınır bölgesinde binlerce Haitiliyi katletti",
   tur:"siyaset",
   onem:4,
@@ -2878,7 +2878,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Studies 'Dominican Republic — The Era of Trujillo' http://countrystudies.us/dominican-republic/11.htm : Ekim 1937 katliam emri (özet) · E. Paulino, Berkeley Review of Latin American Studies 2016 https://clacs.berkeley.edu/node/962 : Eylül sonu–Ekim 1937, ~15.000 (özet) · ELAHC 'Trujillo Molina' ~25.000 (özet)",
   ic_not_d:"Gün bilinmiyor → kural gereği YYYY-01-01. Yaygın gösterilen 2-8 Ekim yalnız Vikipedi/popüler sitelerde görüldü, yazılmadı. Kurban sayısı kaynaklar arasında farklı (15.000/25.000)." },
 
-{ t:"1937-02-19",
+{ kimlik:"m-017985", t:"1937-02-19",
   b:"Graziani'ye suikast girişimi ve ardından Addis Ababa katliamı",
   tur:"siyaset",
   onem:3,
@@ -2893,7 +2893,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Study Ethiopia 19.htm http://countrystudies.us/ethiopia/19.htm (özet: 19 Şubat 1937 suikast girişiminden sonra 30.000 kişi idam edildi)",
   ic_not_d:"Kayıp sayısı tartışmalı; LoC rakamı aktarıldı." },
 
-{ t:"1937-03-13",
+{ kimlik:"m-017986", t:"1937-03-13",
   b:"Bolivya Standard Oil'in imtiyazını iptal edip mallarına el koydu",
   tur:"siyaset",
   onem:3,
@@ -2908,7 +2908,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1937 v05, belge 293 ('Executive Resolution Cancelling Standard Oil Company Concession', 13 Mart 1937) https://history.state.gov/historicaldocuments/frus1937v05/d293 (özet) · Encyclopedia.com 'Bolivian State Petroleum Corporation (YPFB)' (özet)",
   ic_not_d:"Gerekçe (1925-26 üretimi, 1928 beyanı) FRUS d293 kararname metninden (özet)." },
 
-{ t:"1937-03-18",
+{ kimlik:"m-017987", t:"1937-03-18",
   b:"Fas milliyetçi hareketleri yasaklandı, önderleri sürgüne gönderildi",
   tur:"siyaset",
   onem:2,
@@ -2922,7 +2922,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Allâl el-Fâsî'nin el-Hizbü'l-vatanî'si ile Muhammed Hasan el-Vezzânî'nin el-Hareketü'l-kavmiyye'si Fransız idaresince yasaklandı. Vezzânî Sahrâ'ya, Allâl el-Fâsî Gabon'a sürgün edildi.",
   kaynak:"TDV İslâm Ansiklopedisi 'MUHAMMED V' https://islamansiklopedisi.org.tr/muhammed-v : \"Bu hareketler 18 Mart 1937 tarihinde yasaklandı; Vezzânî Sahrâ’ya, Allâl el-Fâsî de Gabon’a sürgüne gönderildi.\"" },
 
-{ t:"1937-05-29",
+{ kimlik:"m-017989", t:"1937-05-29",
   b:"Milletler Cemiyeti Sancak'ın (İskenderun) statü ve anayasasını onayladı",
   tur:"diplomasi",
   onem:3,
@@ -2937,7 +2937,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'ANTAKYA' https://islamansiklopedisi.org.tr/antakya : \"Ocak 1937’de Paris ve Ankara’da yapılan görüşmelerden sonra iki devletin garantisinde Hatay adıyla bir devlet teşkili kararlaştırıldı.\" ; \"Anayasası Milletler Cemiyeti’nde hazırlandı ve 29 Mayıs 1937’de onaylandı.\" · TDV 'TÜRKİYE' https://islamansiklopedisi.org.tr/turkiye (özet: iç işlerinde bağımsız, dış işlerinde Suriye'ye bağlı statü kararı)",
   ic_not_d:"Hatay-devleti künyesi 1938-09-02'de başlıyor; bu madde künye öncesi olduğundan Türkiye/manda künyelerine bağlandı. TDV İskenderun maddesi 'bağımsız Hatay Devleti' kuruluşunu 1937'ye yazıyor — TDV Antakya ve Atatürk maddeleri devleti Eylül 1938'e koyuyor (iç çelişki, bildirildi)." },
 
-{ t:"1937-06-19",
+{ kimlik:"m-017990", t:"1937-06-19",
   b:"Bilbao Franco kuvvetlerince ele geçirildi",
   tur:"toprak-kazanc",
   onem:4,
@@ -2952,7 +2952,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Hansard, 'Spain' (HC Deb 21 Jun 1937) https://api.parliament.uk/historic-hansard/commons/1937/jun/21/spain : “The House will be aware that the city of Bilbao was occupied by General Franco's troops on Saturday last.”",
   ic_not_d:"Gün, 21 Haziran 1937 (pazartesi) oturumundaki 'Saturday last'ten çıkarıldı (= 19 Haziran). Guernica'nın günü incelenen Hansard sayfalarında geçmedi, ayrı madde yazılmadı. 'Santander ve Asturias kaldı' cümlesi LoC 21.htm'deki Ekim 1937 düşüşünden çıkarım." },
 
-{ t:"1937-07-07",
+{ kimlik:"m-017991", t:"1937-07-07",
   b:"Marco Polo Köprüsü çatışması; İkinci Çin-Japon Savaşı başladı",
   tur:"savas",
   onem:5,
@@ -2966,7 +2966,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Pekin yakınındaki Marco Polo Köprüsü'nde Çin ve Japon birlikleri çatıştı; olay hızla topyekûn savaşa dönüştü. 1945'e kadar sürecek İkinci Çin-Japon Savaşı başladı ve Japonya Kuzey Çin'e yayıldı.",
   kaynak:"OH Milestones 'Japan, China, the United States and the Road to Pearl Harbor, 1937–41' https://history.state.gov/milestones/1937-1945/pearl-harbor : 7 Temmuz 1937'de Marco Polo Köprüsü'nde çatışma, topyekûn savaş (özet); LoC Country Studies Japan http://countrystudies.us/japan/32.htm (özet)" },
 
-{ t:"1937-07-08",
+{ kimlik:"m-017992", t:"1937-07-08",
   b:"Sâdâbâd Paktı imzalandı (Türkiye, İran, Irak, Afganistan)",
   tur:"antlasma",
   onem:3,
@@ -2980,7 +2980,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Türkiye, İran, Irak ve Afganistan Tahran'da bölgesel iş birliği ve saldırmazlık antlaşması imzaladı. Irak'ın Şattülarap ve İran'ın Bahreyn meselesi müzakereyle aşılmıştı; pakt 25 Haziran 1938'de yürürlüğe girdi.",
   kaynak:"TDV İslâm Ansiklopedisi 'SÂDÂBÂD PAKTI' https://islamansiklopedisi.org.tr/sadabad-pakti : \"Irak’ın Şattülarap problemiyle İran’ın Bahreyn’i ilhak meselesi müzakereler sonucunda aşıldı ve Afganistan’ın da katılımıyla dört ülke Tahran’da Amerika Birleşik Devletleri ve İngiltere temsilcileriyle beraber bir araya gelerek 8 Temmuz 1937 tarihinde antlaşma metnini imzaladılar.\"" },
 
-{ t:"1937-07-13",
+{ kimlik:"m-017993", t:"1937-07-13",
   b:"Bolivya'da Toro devrildi, iktidar Germán Busch'a geçti",
   tur:"rejim",
   onem:3,
@@ -2994,7 +2994,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Genelkurmay Başkanı Yarbay Germán Busch ile Toro arasındaki çekişme, gaziler, öğrenciler ve genç subayların desteğiyle kansız bir darbeye dönüştü; Toro 13 Temmuz gecesi istifa etti. Busch 15 Temmuz'da Askerî Cunta Başkanı olarak resmen göreve başladı.",
   kaynak:"FRUS 1937 v05, belge 266 (Maslahatgüzar Muccio, La Paz, 16 Temmuz 1937) https://history.state.gov/historicaldocuments/frus1937v05/d266 (özet) · Encyclopedia.com 'Busch Becerra, Germán' (özet)" },
 
-{ t:"1937-08-13",
+{ kimlik:"m-017995", t:"1937-08-13",
   b:"Şanghay'da Çin ve Japon kuvvetleri arasında çatışmalar başladı",
   tur:"savas",
   onem:3,
@@ -3009,7 +3009,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1937 c. III, Bölüm IV (13–31 Ağustos 1937) https://history.state.gov/historicaldocuments/frus1937v03/ch1subch4 : Şanghay'da Çin ve Japon kuvvetleri arasında çatışmaların başlaması, 13 Ağustos (özet)",
   ic_not_d:"Nanking'in düşüşü (Aralık 1937) için gün ölçülemedi; ayrı madde yazılmadı." },
 
-{ t:"1937-08-13",
+{ kimlik:"m-017996", t:"1937-08-13",
   b:"Paraguay'da Franco rejimi Chaco birliklerinin ayaklanmasıyla devrildi",
   tur:"rejim",
   onem:3,
@@ -3024,7 +3024,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1937 v05, belge 715 (Maslahatgüzar Muccio, 20 Ağustos 1937) https://history.state.gov/historicaldocuments/frus1937v05/d715 (özet) · LoC Country Studies http://countrystudies.us/paraguay/15.htm (özet)",
   ic_not_d:"Paiva adı FRUS bölüm başlığından ('Revolution in Paraguay; recognition of the Paiva Government', frus1937v05/ch43)." },
 
-{ t:"1937-11-06",
+{ kimlik:"m-017997", t:"1937-11-06",
   b:"İtalya Anti-Komintern Paktı'na katıldı",
   tur:"antlasma",
   onem:3,
@@ -3038,7 +3038,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"İtalya, Almanya ile Japonya'nın 1936'da imzaladığı Anti-Komintern Paktı'na Roma'da imzalanan protokolle katıldı. Üç devlet arasındaki üçlü blokun ilk resmî çerçevesi kuruldu.",
   kaynak:"USHMM 'Axis Powers in World War II' https://encyclopedia.ushmm.org/content/en/article/axis-powers-in-world-war-ii : \"Italy joined the Anti-Comintern Pact on November 6, 1937.\" · Avalon 'Tripartite Pact and Associated Documents' https://avalon.law.yale.edu/subject_menus/trimenu.asp : \"Protocol Concluded by Italy, Germany, and Japan, at Rome, November 6, 1937\"" },
 
-{ t:"1937-11-10",
+{ kimlik:"m-017998", t:"1937-11-10",
   b:"Brezilya'da Estado Novo: Vargas anayasal düzeni kaldırdı",
   tur:"rejim",
   onem:4,
@@ -3052,7 +3052,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Uydurma 'Cohen Planı'nı komünist darbe kanıtı olarak öne süren Vargas, kurulmasına yardım ettiği 1934 anayasal düzenini devirip 'Yeni Devlet'i (Estado Novo) ilan etti. Partiler, seçimler ve Kongre kaldırıldı; Vargas 1945'e kadar 8.000'den fazla kanun hükmünde kararnameyle yönetti.",
   kaynak:"Encyclopedia.com — 'Estado Novo' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/estado-novo (özet)" },
 
-{ t:"1937-12-29",
+{ kimlik:"m-018000", t:"1937-12-29",
   b:"Yeni İrlanda Anayasası yürürlüğe girdi: devletin adı Éire oldu",
   tur:"rejim",
   onem:4,
@@ -3067,7 +3067,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Irish Statute Book, 'Constitution of Ireland' https://www.irishstatutebook.ie/eli/cons/en/html : “Enacted by the People 1st July, 1937 In operation as from 29th December, 1937” · Madde 48: Saorstát Éireann anayasası “are hereby repealed”",
   ic_not_d:"Künye adı 'İrlanda Serbest Devleti' ve penceresi 1945'e uzanıyor; 1937 sonrası Éire için ayrı künye yok — kunye_sorunlari'na bak." },
 
-{ t:"1938-01-01",
+{ kimlik:"m-018001", t:"1938-01-01",
   b:"Kuveyt'te Meclis Hareketi: seçilmiş yasama meclisi kuruldu",
   tur:"rejim",
   onem:3,
@@ -3082,7 +3082,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Library of Congress Country Studies 'Persian Gulf States — Kuwait: Government and Politics' http://countrystudies.us/persian-gulf-states/26.htm (özet: 'In 1938 a rebellion, known locally as the Majlis Movement, developed' … 'In June the merchants … holding elections for a legislative assembly' … 'ruled for six months')",
   ic_not_d:"Ay kaynakta (Haziran), gün yok → 1938-01-01. Dağıtılma günü bulunamadı." },
 
-{ t:"1938-01-01",
+{ kimlik:"m-018002", t:"1938-01-01",
   b:"Dammam 7 numaralı kuyuda ticarî petrol üretimi başladı",
   tur:"siyaset",
   onem:2,
@@ -3097,7 +3097,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Saudi Aramco 'Our history' https://www.aramco.com/en/about-us/our-history (özet: 1938'de Dammam No. 7 ile ticarî üretim) · Library of Congress Country Studies 'Persian Gulf States — Discovery of Oil' http://countrystudies.us/persian-gulf-states/14.htm (özet: Socal 1933 imtiyaz, 1938 ticarî keşif)",
   ic_not_d:"Gün (Mart 1938 olduğu bilinir) açılan kaynaklarda yok → YYYY-01-01." },
 
-{ t:"1938-01-31",
+{ kimlik:"m-018003", t:"1938-01-31",
   b:"Dominik-Haiti uzlaşma protokolü Washington'da imzalandı",
   tur:"antlasma",
   onem:2,
@@ -3112,7 +3112,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1938 c. V d183 (Norweb'den Dışişleri'ne, 9 Şubat 1938) https://history.state.gov/historicaldocuments/frus1938v05/d183 : 'Signed at Washington, January 31, 1938' (özet) · FRUS 1937 c. V bölüm 5 'Tender of good offices…' https://history.state.gov/historicaldocuments/frus1937v05/ch5",
   ic_not_d:"Tazminat miktarı bu belgede okunmadı; d'de sayı verilmedi." },
 
-{ t:"1938-02-12",
+{ kimlik:"m-018004", t:"1938-02-12",
   b:"Berchtesgaden görüşmesi: Hitler, Schuschnigg'e Nazi bakan dayattı",
   tur:"siyaset",
   onem:3,
@@ -3126,7 +3126,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Hitler, Berchtesgaden'de Schuschnigg'i askerî işgal tehdidiyle sıkıştırdı. Schuschnigg Nazilere af tanımayı ve Nazi Seyss-Inquart'ı polis yetkisiyle İçişleri Bakanı yapmayı kabul etti.",
   kaynak:"Avalon IMT Judgment 'The Invasion of Austria' https://avalon.law.yale.edu/imt/judaus.asp : \"a conference with Hitler, which took place at Berchtesgaden on the 12th February, 1938\"" },
 
-{ t:"1938-03-11",
+{ kimlik:"m-018005", t:"1938-03-11",
   b:"Almanya'nın ültimatomuyla Schuschnigg halk oylamasını iptal edip istifa etti",
   tur:"rejim",
   onem:4,
@@ -3140,7 +3140,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Schuschnigg'in 13 Mart'a koyduğu bağımsızlık halk oylamasına karşı Göring, işgal tehdidiyle art arda talepler dayattı. Schuschnigg oylamayı iptal etti ve istifa etti; yerine Seyss-Inquart geçti.",
   kaynak:"Avalon IMT Judgment 'The Invasion of Austria' https://avalon.law.yale.edu/imt/judaus.asp : \"In the afternoon and evening of the 11th March, 1938, the defendant Goering made a series of demands upon the Austrian Government, each backed up by the threat of invasion.\" · USHMM '1938: Key Dates' (özet: Austrian Chancellor Resigns Under German Pressure)" },
 
-{ t:"1938-03-12",
+{ kimlik:"m-018006", t:"1938-03-12",
   b:"Alman birlikleri direnişle karşılaşmadan Avusturya'ya girdi",
   tur:"isgal",
   onem:4,
@@ -3155,7 +3155,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Avalon IMT Judgment 'The Invasion of Austria' https://avalon.law.yale.edu/imt/judaus.asp : \"At daybreak on the 12th March, 1938, German troops marched into Austria, and met with no resistance.\"",
   ic_not_d:"13 Mart birleşme kanunu künye-içi mevcut; bu madde askerî girişi (bir gün önce) ayırır." },
 
-{ t:"1938-03-18",
+{ kimlik:"m-018009", t:"1938-03-18",
   b:"Cárdenas yabancı petrol şirketlerini kamulaştırdı",
   tur:"siyaset",
   onem:4,
@@ -3169,7 +3169,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Devlet Başkanı Lázaro Cárdenas, Meksika'da faaliyet gösteren yabancı petrol şirketlerinin neredeyse tamamının varlıklarını kamulaştıran kararnameyi imzaladı. Gelişmekte olan bir ülkenin ilk büyük petrol kamulaştırmasıdır; ABD 'İyi Komşu' siyaseti gereği askerî baskıya başvurmadı.",
   kaynak:"OH 'Mexican Expropriation of Foreign Oil, 1938' https://history.state.gov/milestones/1937-1945/mexican-oil : 18 Mart 1938 (özet) · ELAHC 'Cárdenas del Río, Lázaro' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/cardenas-del-rio-lazaro-1895-1970 (özet)" },
 
-{ t:"1938-03-19",
+{ kimlik:"m-018010", t:"1938-03-19",
   b:"Litvanya Polonya ültimatomunu kabul edip diplomatik ilişki kurdu",
   tur:"diplomasi",
   onem:3,
@@ -3183,7 +3183,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Almanya'nın Avusturya'yı ilhakının hemen ardından Polonya Litvanya'ya ültimatom verdi. Vilnius meselesi yüzünden ilişkiyi reddeden Litvanya, 19 Mart'ta diplomatik ilişki kurmayı kabul etti; bu, Vilnius üzerindeki fiilî Polonya hâkimiyetine boyun eğmekti.",
   kaynak:"Chase, The Story of Lithuania (1946), bölüm XXVIII (özet: 'March 19th' diplomatik ilişki kabulü) https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Europe/Lithuania/_Topics/history/_Texts/CHASOL/28*.html · LOC Lithuania http://countrystudies.us/lithuania/2.htm : \"Lithuania refused to have diplomatic relations with Poland until 1938 on the grounds that Poland illegally held the Vilnius region.\"" },
 
-{ t:"1938-04-25",
+{ kimlik:"m-018011", t:"1938-04-25",
   b:"İngiliz-İrlanda anlaşmaları: 'antlaşma limanları' Éire'ye devredildi",
   tur:"toprak-kazanc",
   onem:4,
@@ -3197,7 +3197,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Londra'da imzalanan savunma, maliye ve ticaret anlaşmalarıyla İngiltere, Berehaven'daki Amirallik mülk ve haklarını ve Berehaven, Cobh (Queenstown) ve Lough Swilly liman savunmalarını Éire hükûmetine devretmeyi kabul etti. Devir en geç 31 Aralık 1938'de tamamlanacaktı. Böylece 1921 antlaşmasından kalan son İngiliz askerî varlığı İrlanda topraklarından çekildi.",
   kaynak:"Documents on Irish Foreign Policy (RIA), vol. 5, doc. 2321 https://www.difp.ie/volume-5/1938/british-irish-tripartite-agreement-on-trade-finance-and-defence/2321/ : “The transfer will take place not later than the 31st December, 1938.” · “Done in duplicate at London, this 25th day of April, 1938.”" },
 
-{ t:"1938-05-14",
+{ kimlik:"m-018012", t:"1938-05-14",
   b:"İsviçre Milletler Cemiyeti onayıyla 'tam tarafsızlığa' döndü",
   tur:"diplomasi",
   onem:3,
@@ -3211,7 +3211,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"İtalya'ya karşı Habeşistan yaptırımları ve Almanya ile İtalya'nın Cemiyet'ten çekilmesinin ardından İsviçre, Milletler Cemiyeti Konseyi'nin onayıyla 1920'den beri uyguladığı 'ayırıcı' tarafsızlığı bırakıp tam tarafsızlığa döndü. Böylece ekonomik yaptırımlara katılma yükümlülüğünden kurtuldu.",
   kaynak:"Historisches Lexikon der Schweiz 'Neutralität' https://hls-dhs-dss.ch/de/articles/016572/ : \"kehrte die Schweiz mit Billigung des Völkerbundsrats am 14. Mai 1938 zur «integralen Neutralität» zurück.\"" },
 
-{ t:"1938-06-25",
+{ kimlik:"m-018013", t:"1938-06-25",
   b:"Douglas Hyde İrlanda'nın ilk cumhurbaşkanı olarak göreve başladı",
   tur:"rejim",
   onem:3,
@@ -3225,7 +3225,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"1937 anayasasının öngördüğü cumhurbaşkanlığı makamına ilk kez Douglas Hyde getirildi. Hyde 25 Haziran 1938'de Dublin Şatosu'nda yemin ederek göreve başladı ve 1945'e kadar görevde kaldı.",
   kaynak:"president.ie, 'Douglas Hyde' https://president.ie/en/the-president/douglas-hyde : “was the first President of Ireland from 25 June, 1938 to 24 June, 1945.”" },
 
-{ t:"1938-07-05",
+{ kimlik:"m-018014", t:"1938-07-05",
   b:"Türk askerî birlikleri garantör sıfatıyla Hatay'a girdi",
   tur:"diplomasi",
   onem:4,
@@ -3240,7 +3240,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'ANTAKYA' https://islamansiklopedisi.org.tr/antakya : \"Türkiye garantör sıfatıyla 5 Temmuz 1938’de Hatay’a askerî birliklerini soktu.\"",
   ic_not_d:"Bir gün önceki Türk-Fransız askerî anlaşması (3/4 Temmuz 1938) kaynakta görülmedi, yazılmadı. Toprak sahipliği bu tarihte değişmez (işgal değil, ortak garanti)." },
 
-{ t:"1938-07-21",
+{ kimlik:"m-018015", t:"1938-07-21",
   b:"Chaco Barış Antlaşması Buenos Aires'te imzalandı",
   tur:"antlasma",
   onem:4,
@@ -3255,7 +3255,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"International Boundary Study No. 165 https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs165.pdf : \"On July 21, 1938, a Treaty of Peace, Friendship and Boundaries between the Republics of Bolivia and Paraguay was signed at Buenos Aires.\" · LoC Country Studies http://countrystudies.us/paraguay/15.htm (özet)",
   ic_not_d:"Arjantin taraflarda ev sahibi/arabulucu olarak." },
 
-{ t:"1938-09-29",
+{ kimlik:"m-018017", t:"1938-09-29",
   b:"Münih Anlaşması: Südet bölgesinin Almanya'ya devri kararlaştırıldı",
   tur:"antlasma",
   onem:5,
@@ -3270,7 +3270,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Avalon Project, 'Munich Pact' https://avalon.law.yale.edu/imt/munich1.asp : tarih satırı 'Munich, September 29, 1938'; boşaltma 1-10 Ekim (özet)",
   ic_not_d:"Çekoslovakya imzacı değil, etkilenen taraf olarak taraflara yazıldı. Başka grup Almanya/Çekoslovakya künyesinde aynı olayı yazmış olabilir: çok taraflı TEK madde kuralı gereği birleştirmede mükerrer kontrolü gerekli." },
 
-{ t:"1938-10-01",
+{ kimlik:"m-018019", t:"1938-10-01",
   b:"Alman birlikleri Münih kararıyla Südet bölgesini işgal etti",
   tur:"toprak-kayip",
   onem:4,
@@ -3285,7 +3285,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"USHMM '1938: Key Dates' https://encyclopedia.ushmm.org/content/en/article/1938-key-dates : \"October 1 German Troops Occupy the Sudetenland In accordance with the Munich agreement, German troops occupy the Sudetenland.\"",
   ic_not_d:"Münih'in imzası (29-30 Eylül) künye-içi mevcut; bu madde fiilî toprak devrini ayırır." },
 
-{ t:"1938-10-05",
+{ kimlik:"m-018020", t:"1938-10-05",
   b:"Žilina'da Tiso başkanlığında özerk Slovak hükûmeti kuruldu",
   tur:"siyaset",
   onem:4,
@@ -3300,7 +3300,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Study Czech Republic 'Second Republic, 1938-39' https://countrystudies.us/czech-republic/29.htm : \"The executive committee of the Slovak Populist Party met at Zilina on October 5, 1938, and ... formed an autonomous Slovak government under Tiso.\"",
   ic_not_d:"Žilina bildirisi başka kaynaklarda 6 Ekim olarak geçer; bu oturumda ikinci kaynakla ölçülemedi — LoC'nin 5 Ekim'i yazıldı (celiskiler)." },
 
-{ t:"1938-10-05",
+{ kimlik:"m-018021", t:"1938-10-05",
   b:"Cumhurbaşkanı Beneš Münih'in ardından istifa etti",
   tur:"rejim",
   onem:3,
@@ -3314,7 +3314,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Münih dayatmasından sonra Edvard Beneš cumhurbaşkanlığından istifa etti ve yurt dışına çıktı. Ülke özerkliklerle dağılan 'İkinci Cumhuriyet' dönemine girdi; Beneš sonra Londra'da sürgün hükûmetini örgütledi.",
   kaynak:"LoC Country Study Czech Republic 'Government-in-Exile' https://countrystudies.us/czech-republic/31.htm : \"Benes had resigned as president of the Czechoslovak Republic on October 5, 1938.\"" },
 
-{ t:"1938-10-08",
+{ kimlik:"m-018023", t:"1938-10-08",
   b:"Karpat Rutenyası'nda özerk hükûmet kuruldu",
   tur:"siyaset",
   onem:3,
@@ -3328,7 +3328,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Rusofil ve Ukraynofil gruplar anlaşarak Karpat Rutenyası'nda özerk bir hükûmet kurdu. Ukraynacı kanat denetimi aldı ve bölge 'Karpat-Ukrayna' adını aldı.",
   kaynak:"LoC Country Study Czech Republic 'Second Republic, 1938-39' https://countrystudies.us/czech-republic/29.htm : \"agreed on the establishment of an autonomous government, which was constituted on October 8, 1938.\"" },
 
-{ t:"1938-10-10",
+{ kimlik:"m-018024", t:"1938-10-10",
   b:"Chaco hakem kararı: Chaco Boreal'in büyük kısmı Paraguay'a verildi",
   tur:"toprak-kazanc",
   onem:5,
@@ -3343,7 +3343,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"International Boundary Study No. 165 https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs165.pdf : \"Representatives of the Presidents of the mediator countries, meeting in the Arbitral College in Buenos Aires, announced their decision on the delimitation of the Bolivia-Paraguay boundary on October 10, 1938.\" · LoC Country Studies (Bolivia 15, Paraguay 15) (özet)",
   ic_not_d:"HARİTA KIRILMASI: Chaco Boreal yerleşimlerinin Bolivya→Paraguay devri 1935 ateşkes hattı ile 1938 kararı arasında; fiilî kontrol 1935'ten, hukukî sınır bu günden. Oran ('dörtte üç') kaynakta okunmadı, yazılmadı." },
 
-{ t:"1938-11-02",
+{ kimlik:"m-018027", t:"1938-11-02",
   b:"I. Viyana Hakemliği: Güney Slovakya Macaristan'a verildi",
   tur:"toprak-kazanc",
   onem:4,
@@ -3358,7 +3358,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"USHMM '1938 Key Dates' https://encyclopedia.ushmm.org/content/en/article/1938-key-dates : \"Hungary acquires southern Slovakia and a small part of southern Subcarpathian Rus from Czechoslovakia in an international agreement. This agreement is known as the First Vienna Award.\" · Avalon 'Armistice Agreement with Hungary' https://avalon.law.yale.edu/wwii/hungary.asp : \"The Vienna Arbitration Award of November 2, 1938\"",
   ic_not_d:"Hakemlik Viyana'da verildi; yer_kon kazanılan bölgenin merkezi (temsilî). Çekoslovakya grubu da yazabilir — mükerrer denetimi. · İkinci tanıklık (ORTA-AVRUPA): USHMM '1938: Key Dates' https://encyclopedia.ushmm.org/content/en/article/1938-key-dates (özet: \"First Vienna Award Grants Czechoslovak Territory to Hungary\" başlığı) · USHMM 'Czechoslovakia' https://encyclopedia.ushmm.org/content/en/article/czechoslovakia : \"Hungary annexed territory in southern Slovakia\"" },
 
-{ t:"1938-11-09",
+{ kimlik:"m-018028", t:"1938-11-09",
   b:"Kristallnacht: Almanya ve ilhak topraklarında Yahudilere karşı kitlesel şiddet",
   tur:"siyaset",
   onem:3,
@@ -3372,7 +3372,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Goebbels'in kışkırtmasıyla Almanya ve ilhak edilmiş topraklarda Nazi grupları sinagogları yaktı, Yahudi dükkânlarını ve evlerini yağmaladı. Olay devlet eliyle Yahudi karşıtı politikanın şiddete dönüştüğü eşik oldu.",
   kaynak:"USHMM '1938: Key Dates' https://encyclopedia.ushmm.org/content/en/article/1938-key-dates : \"November 9–10 Kristallnacht: Anti-Jewish Riots Spread Throughout Nazi Germany\"" },
 
-{ t:"1938-11-10",
+{ kimlik:"m-018029", t:"1938-11-10",
   b:"Mustafa Kemal Atatürk İstanbul'da vefat etti",
   tur:"siyaset",
   onem:4,
@@ -3387,7 +3387,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'MUSTAFA KEMAL ATATÜRK' https://islamansiklopedisi.org.tr/mustafa-kemal-ataturk : \"17 Ekim’de girdiği ilk komadan iki gün sonra çıktı, ancak 8 Kasım’da başlayan ikinci komayı atlatamadı ve 10 Kasım 1938 Perşembe sabahı 9.05’te hayata gözlerini kapadı.\"",
   ic_not_d:"Yer (Dolmabahçe) TDV cümlesinde yok. İnönü'nün cumhurbaşkanı seçilme günü (11 Kasım) kaynakta ölçülmedi, yazılmadı. Kişi katmanında vefat kaydı varsa çift görünüm riski — ana oturum kontrol etsin." },
 
-{ t:"1939-01-01",
+{ kimlik:"m-018030", t:"1939-01-01",
   b:"İngiltere Hawar Adaları'nın Bahreyn'e ait olduğuna hükmetti",
   tur:"toprak-kazanc",
   onem:3,
@@ -3402,7 +3402,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LOC Country Studies 'Persian Gulf States — Bahrain: Foreign Relations' http://countrystudies.us/persian-gulf-states/44.htm (özet: '1939, when both countries were still dependencies of Britain, London ruled that the islands belonged to Bahrain') · LOC 'Qatar: Historical Background' http://countrystudies.us/persian-gulf-states/68.htm (özet: 'In 1936, for example, Bahrain claimed rule over a group of islands, the largest of which is Hawar')",
   ic_not_d:"Gün (11 Temmuz 1939 olarak bilinir; UAD 2001 kararı) açılamadı — ICJ sitesi 403. Haritada Hawar'da yerleşim noktası yoksa değişiklik görünmez." },
 
-{ t:"1939-01-01",
+{ kimlik:"m-018031", t:"1939-01-01",
   b:"Keşmir Millî Konferansı kuruldu",
   tur:"siyaset",
   onem:2,
@@ -3417,7 +3417,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'Keşmir' https://islamansiklopedisi.org.tr/kesmir : \"1939'da Keşmir Millî Konferansı teşekkül etti.\"",
   ic_not_d:"HASSASİYET: yıl yalnız. 'Müslüman Konferansı'nın dönüşümüyle' ifadesi TDV cümlesinde yok — gerekirse çıkarın." },
 
-{ t:"1939-01-01",
+{ kimlik:"m-018032", t:"1939-01-01",
   b:"Katar'da petrol bulundu",
   tur:"siyaset",
   onem:2,
@@ -3432,7 +3432,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LOC Country Studies 'Qatar: Historical Background' http://countrystudies.us/persian-gulf-states/68.htm (özet: 'Oil was discovered in Qatar in 1939, but its exploitation was halted between 1942 and 1947 because of World War II and its aftermath.') · TDV 'KATAR' https://islamansiklopedisi.org.tr/katar : \"Bu tarihten bölgede petrolün bulunduğu 1940 yılına kadar milletlerarası politikada gündeme gelmeyen Katar, komşuları Bahreyn ve Suudi Arabistan ile arasında çıkan bazı küçük anlaşmazlıkların dışında önemli bir olayla karşılaşmadı.\"",
   ic_not_d:"ÇELİŞKİ: LOC 1939, TDV 1940. TDV birincil olmakla birlikte cümlesi keşfi tarihlemek için değil dönem sınırı için yazılmış (tuzak ⑧); LOC doğrudan keşfi tarihliyor → 1939 yazıldı, fark bildirildi. Duhân konumu yardımcı bilgi." },
 
-{ t:"1939-01-01",
+{ kimlik:"m-018033", t:"1939-01-01",
   b:"Macaristan Karpat-Ukrayna'yı (Karpat-Rusya) ilhak etti",
   tur:"toprak-kazanc",
   onem:4,
@@ -3447,7 +3447,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"USHMM 'The Holocaust in Hungary' https://encyclopedia.ushmm.org/content/en/article/the-holocaust-in-hungary : tablo satırı \"Subcarpathian Rus Czechoslovakia March 1939\" · LoC Country Study Hungary 34.htm: \"It regained parts of southern Slovakia in 1938, Carpatho-Ukraine in 1939\"",
   ic_not_d:"GÜN BULUNAMADI (Mart 1939). Toprak kırılması — Değişmez 2 için gün aranmalı." },
 
-{ t:"1939-01-01",
+{ kimlik:"m-018034", t:"1939-01-01",
   b:"Zengibar'da Şîrâzî Derneği (Shirazi Association) kuruldu",
   tur:"siyaset",
   onem:1,
@@ -3462,7 +3462,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'ZENGİBAR' https://islamansiklopedisi.org.tr/zengibar : \"1934’te Afrika Derneği (African Association), 1939’da Şîrâzî Derneği (Shirazi Association) faaliyete geçti.\"",
   ic_not_d:"YIL hassasiyeti." },
 
-{ t:"1939-01-14",
+{ kimlik:"m-018035", t:"1939-01-14",
   b:"Norveç Antarktika'da Kraliçe Maud Toprağı'nı ilhak etti",
   tur:"toprak-kazanc",
   onem:3,
@@ -3477,7 +3477,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Norsk Polarinstitutt, 'Did you know that Dronning Maud Land was completely unexplored until just 80 years ago?' https://sorpolen2011.npolar.no/en/did-you-know/2011-10-23-dronning-maud-land-unexplored-until-recently.html : “Dronning Maud Land is the Norwegian claim sector in Antarctica, annexed 14 January 1939.”",
   ic_not_d:"Harita penceresi box(-180,-60,180,85): Antarktika pencere dışında — madde harita odağına düşmez; yer_kon Oslo (karar yeri). Editör kapsam dışı sayabilir." },
 
-{ t:"1939-02-27",
+{ kimlik:"m-018037", t:"1939-02-27",
   b:"İngiltere ve Fransa Franco hükûmetini İspanya hükûmeti olarak tanıdı",
   tur:"diplomasi",
   onem:4,
@@ -3492,7 +3492,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Hansard, 'Recognition of General Franco's Government' (HC Deb 27 Feb 1939) https://api.parliament.uk/historic-hansard/commons/1939/feb/27/recognition-of-general-francos-government : “they have decided to inform General Franco of their decision to recognise his Government as the Government of Spain and formal action has been taken in this sense to-day. I understand that the French Government also will be announcing their decision on this question to-day.” · “the recognition is unconditional”",
   ic_not_d:"Fransa'nın tanıma günü Hansard'da beklenti olarak geçer ('will be announcing ... to-day'); FRUS 1939 vol. II doc. 722 Bérard-Jordana görüşmesini anlatır, Fransız kararının gününü ayrıca teyit etmedim." },
 
-{ t:"1939-03-15",
+{ kimlik:"m-018040", t:"1939-03-15",
   b:"Alman birlikleri Slovakya'ya yerleştirildi; bakanlıklara Alman danışman heyetleri",
   tur:"siyaset",
   onem:3,
@@ -3507,7 +3507,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Study Czech Republic 'Slovak Republic' https://countrystudies.us/czech-republic/33.htm : \"German \"advisory missions\" were appointed to all Slovak ministries, and German troops were stationed in Slovakia beginning March 15, 1939.\"",
   ic_not_d:"Bu bir işgal değil, anlaşmalı konuşlanmadır; tur siyaset." },
 
-{ t:"1939-03-22",
+{ kimlik:"m-018043", t:"1939-03-22",
   b:"Litvanya Klaipeda (Memel) bölgesini Almanya'ya bıraktı",
   tur:"toprak-kayip",
   onem:4,
@@ -3522,7 +3522,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"USHMM Holocaust Encyclopedia 'Lithuania' https://encyclopedia.ushmm.org/content/en/article/lithuania : \"The following day the German and Lithuanian foreign ministers signed a treaty that returned the Memel territory back to Germany and included a non-aggression pact between the two parties.\" (önceki cümle: \"On March 21, the Lithuanian government agreed to the German terms.\")",
   ic_not_d:" · İkinci tanıklık (ORTA-AVRUPA): Avalon IMT Judgment 'Violations of International Treaties' https://avalon.law.yale.edu/imt/judviol.asp : \"The incorporation of the district of Memel on the 22nd March, 1939, in violation of Article 99\"" },
 
-{ t:"1939-03-23",
+{ kimlik:"m-018044", t:"1939-03-23",
   b:"Romanya-Almanya ekonomik antlaşması imzalandı",
   tur:"diplomasi",
   onem:2,
@@ -3536,7 +3536,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Münih sonrası yalnızlaşan Romanya, Almanya ile on yıllık bir ekonomik kalkınma planı imzaladı; Alman ekonomisi Romanya'nın doğal kaynaklarını, özellikle petrolünü işletme imkânı elde etti.",
   kaynak:"LoC Country Study Romania 'The Agrarian Crisis and the Rise of the Iron Guard' http://countrystudies.us/romania/21.htm : \"On March 23, 1939, Romania and Germany signed a ten-year scheme for Romanian economic development that allowed Germany to exploit the country's natural resources.\"" },
 
-{ t:"1939-03-25",
+{ kimlik:"m-018045", t:"1939-03-25",
   b:"İtalya Arnavutluk'a işgali kabul ültimatomu verdi",
   tur:"diplomasi",
   onem:3,
@@ -3551,7 +3551,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Study Albania 'Italian Occupation' http://countrystudies.us/albania/30.htm : \"Rome, however, delivered Tiranë an ultimatum on March 25, 1939, demanding that it accede to Italy's occupation of Albania.\"",
   ic_not_d:"LoC işgal gününü 7 Nisan verir (künye ile uyumlu); OH Tiran'ın işgalini 8 Nisan, TDV 6 Nisan der — çelişki künyede zaten bildirilmiş." },
 
-{ t:"1939-03-31",
+{ kimlik:"m-018047", t:"1939-03-31",
   b:"İngiltere Polonya'nın bağımsızlığına güvence verdi",
   tur:"diplomasi",
   onem:3,
@@ -3566,7 +3566,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Avalon British War Blue Book No. 17 https://avalon.law.yale.edu/wwii/blbk17.asp : \"His Majesty's Government would feel themselves bound at once to lend the Polish Government all support in their power.\" · \"the French Government have authorise[d]\" (aynı tutum)",
   ic_not_d:"Fransa'nın aynı tutumu Blue Book 17'nin devam cümlesinden (ham metin kesik okundu)." },
 
-{ t:"1939-04-06",
+{ kimlik:"m-018049", t:"1939-04-06",
   b:"İtalya Arnavutluk'u işgal etti; Kral Zogu ülkeden kaçtı",
   tur:"isgal",
   onem:5,
@@ -3581,7 +3581,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'Arnavutluk' https://islamansiklopedisi.org.tr/arnavutluk : \"İtalyanlar’ın 6 Nisan 1939’da ülkesini işgal etmelerinden bir gün önce yurt dışına kaçan Ahmed Zogu\" · OH 'Albania' https://history.state.gov/countries/albania : \"Italian forces invaded Albania in 1939 and occupied Tirana on April 8, 1939.\"",
   ic_not_d:"ÇELİŞKİ: TDV işgali 6 Nisan 1939'a tarihliyor; OH Tiran'ın işgalini 8 Nisan veriyor; künye arnavutluk-bagimsiz t=1939-04-07. Yaygın bilgi çıkarmanın 7 Nisan olduğu yönündedir, ama kaynak kuralı gereği TDV'nin günü yazıldı. Koordinatör künye t'si ile birlikte karara bağlamalı (kunye_sorunlari)." },
 
-{ t:"1939-04-13",
+{ kimlik:"m-018051", t:"1939-04-13",
   b:"İngiltere ve Fransa Romanya'nın bağımsızlığını güvence altına aldı",
   tur:"diplomasi",
   onem:2,
@@ -3596,7 +3596,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Study Romania 'World War II' http://countrystudies.us/romania/22.htm : \"On April 13, 1939, France and Britain pledged to ensure the independence of Romania\"",
   ic_not_d:"Aynı gün Yunanistan'a da güvence verildiği bilinir ama açılan kaynakta yok — Yunanistan'a eklenmedi." },
 
-{ t:"1939-04-24",
+{ kimlik:"m-018052", t:"1939-04-24",
   b:"Bolivya'da Busch kendini diktatör ilan etti",
   tur:"rejim",
   onem:3,
@@ -3611,7 +3611,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Encyclopedia.com — 'Busch Becerra, Germán (1903–1939)' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/busch-becerra-german-1903-1939 (özet) · LoC Country Studies http://countrystudies.us/bolivia/16.htm (özet)",
   ic_not_d:"İntihar: Country Studies 'Busch committed suicide in 1939'; ölüm günü (23 Ağustos 1939) ELAHC künyesinden. Ayrı madde yazılmadı." },
 
-{ t:"1939-05-22",
+{ kimlik:"m-018053", t:"1939-05-22",
   b:"Çelik Paktı: Almanya ile İtalya askerî ittifak kurdu",
   tur:"antlasma",
   onem:4,
@@ -3626,7 +3626,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"USHMM 'Axis Powers in World War II' https://encyclopedia.ushmm.org/content/en/article/axis-powers-in-world-war-ii : \"On May 22, 1939, Germany and Italy expanded their political alliance into a military one by signing the Pact of Friendship and Alliance. Dubbed the Pact of Steel by Mussolini\"",
   ic_not_d:"İmza yeri (Berlin) kaynak satırında yok; genel bilgi." },
 
-{ t:"1939-06-05",
+{ kimlik:"m-018054", t:"1939-06-05",
   b:"Siyam'ın adı Tayland olarak değiştirildi",
   tur:"rejim",
   onem:3,
@@ -3641,7 +3641,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"EBSCO Research Starters 'Siam Changes Its Name to Thailand' https://www.ebsco.com/research-starters/history/siam-changes-its-name-thailand : ad ilk kez 5 Haziran 1939'da Tayland olarak değişti (özet); LoC Country Studies Thailand http://countrystudies.us/thailand/20.htm : 1939'da ad resmen Muang Thai olarak değişti (özet)",
   ic_not_d:"Yaygın anılan gün 24 Haziran 1939'dur (ulusal bayram/devlet buyruğu); açılan akademik kaynaklardan yalnız EBSCO gün verdi (5 Haziran). Doğrulanmadı — bkz. çelişkiler." },
 
-{ t:"1939-08-20",
+{ kimlik:"m-018056", t:"1939-08-20",
   b:"Halhin Gol: Sovyet-Moğol karşı taarruzu Japon-Mançukuo kuvvetlerini kuşattı",
   tur:"savas",
   onem:3,
@@ -3656,7 +3656,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"EBSCO Research Starters 'Battle of Khalkin-Gol' https://www.ebsco.com/research-starters/military-history-and-science/battle-khalkin-gol/ : 28 Mayıs 1939 Japon taarruzu, 20 Ağustos 1939 Jukov'un çift kuşatması, Eylül'de ateşkes (özet); FRUS 1939 c. III d. 75 https://history.state.gov/historicaldocuments/frus1939v03/d75 : 19 Kasım'da Molotov ile Togo sınır tahdit komisyonu anlaşmasını imzaladı (özet)",
   ic_not_d:"Ateşkesin günü (Eylül 1939) açılan kaynaklarda yok. 'Sınır Moğol hattında kaldı' yargısı kaynakta açık cümle olarak okunmadı; editör doğrulasın." },
 
-{ t:"1939-08-23",
+{ kimlik:"m-018057", t:"1939-08-23",
   b:"Molotov-Ribbentrop Paktı ve gizli protokol: Doğu Avrupa nüfuz alanlarına bölündü",
   tur:"antlasma",
   onem:5,
@@ -3671,7 +3671,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Avalon Project 'Secret Additional Protocol', Moscow, August 23, 1939 https://avalon.law.yale.edu/20th_century/addsepro.asp : \"the spheres of influence of Germany and the U.S.S.R. shall be bounded approximately by the line of the rivers Narew, Vistula, and San.\" · Avalon 'Treaty of Nonaggression' https://avalon.law.yale.edu/20th_century/nonagres.asp",
   ic_not_d:"Litvanya'nın 28 Eylül 1939'da Sovyet alanına aktarılması ayrı bir anlaşmadır (LOC Latvia 'Within five weeks...'), burada yazılmadı. · İkinci tanıklık (ORTA-AVRUPA): Avalon British War Blue Book No. 61 'Non-Aggression Pact between Germany and the USSR' https://avalon.law.yale.edu/wwii/blbk61.asp : \"The Agreement takes effect immediately after it has been signed. ... Moscow, August 23, 1939.\" · LoC Country Study Poland https://countrystudies.us/poland/15.htm : \"A secret provision of the treaty essentially divided all of Eastern Europe into Soviet and German\" (spheres)" },
 
-{ t:"1939-08-25",
+{ kimlik:"m-018058", t:"1939-08-25",
   b:"İngiliz-Polonya Karşılıklı Yardım Antlaşması imzalandı",
   tur:"antlasma",
   onem:3,
@@ -3686,7 +3686,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Avalon British War Blue Book No. 19 'Agreement of Mutual Assistance between the United Kingdom and Poland' https://avalon.law.yale.edu/wwii/blbk19.asp : \"the other Contracting Party will at once give the Contracting Party engaged in hostilities all the support and assistance in its power.\"",
   ic_not_d:"ÇELİŞKİ: Avalon Blue Book dizini belgeyi 'August 25, 1939' diye tarihliyor; belge metninin kapanışı ise 'Done in English in duplicate, at London, the 15th August, 1939.' diyor (dizgi hatası olmalı: 15 Ağustos'ta Molotov-Ribbentrop'tan önceye düşer ve dizinle çelişir). Dizindeki 25 Ağustos yazıldı; ikinci kaynakla doğrulanmadı." },
 
-{ t:"1939-08-26",
+{ kimlik:"m-018059", t:"1939-08-26",
   b:"Cvetković-Maček anlaşmasıyla Hırvatistan Banlığı kuruldu",
   tur:"rejim",
   onem:3,
@@ -3700,7 +3700,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Sırp-Hırvat uzlaşması (Sporazum) ile özerk Hırvatistan Banlığı ilân edildi, ilk banı Ivan Šubašić oldu. Bosna-Hersek'in bir kısmı banlığa katıldı; anlaşma hem Sırp hem Hırvat radikallerini ve Boşnakları hoşnutsuz bıraktı.",
   kaynak:"TDV İA 'Yugoslavya': \"Cvetković-Maček anlaşması neticesinde 26 Ağustos 1939’da Hırvatistan Banlığı ilân edildi ve ilk banı Ivan Šubašić oldu\" · USHMM 'Yugoslavia' https://encyclopedia.ushmm.org/content/en/article/yugoslavia (özet: Sporazum)" },
 
-{ t:"1939-08-30",
+{ kimlik:"m-018060", t:"1939-08-30",
   b:"İsviçre Guisan'ı başkomutan seçti ve genel seferberlik ilan etti",
   tur:"siyaset",
   onem:3,
@@ -3715,7 +3715,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Historisches Lexikon der Schweiz 'Zweiter Weltkrieg' https://hls-dhs-dss.ch/de/articles/008927/ : \"Am 30. August wählte die Bundesversammlung Henri Guisan zum Oberbefehlshaber und Jakob Labhart zum Chef des Generalstabs\" · \"der vom Bundesrat am 31. August 1939 bekräftigten Neutralitätspolitik\"",
   ic_not_d:"Genel seferberliğin fiilen başladığı gün (HLS: birlikler 2 Eylül'e dek toplandı) bu satırda ayrıca ölçülmedi; madde seçim gününe tarihlendi." },
 
-{ t:"1939-09-03",
+{ kimlik:"m-018063", t:"1939-09-03",
   b:"Avustralya, Britanya'nın ardından Almanya ile savaş hâline girdi",
   tur:"savas",
   onem:4,
@@ -3729,7 +3729,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Başbakan Robert Menzies, Britanya'nın Almanya'ya savaş ilan etmesinin sonucu olarak Avustralya'nın da savaşta olduğunu duyurdu. Avustralya Westminster Statüsü'nü henüz benimsememişti; 1942 benimseme yasası bu tarihe geriye yürütüldü.",
   kaynak:"Parliamentary Education Office 'Australia declares war' (zaman çizelgesi) https://peo.gov.au/understand-our-parliament/history-of-parliament/history-milestones/australian-parliament-history-timeline/ : 3 Eylül 1939 (özet) · foundingdocs.gov.au 'Statute of Westminster Adoption Act 1942' https://www.foundingdocs.gov.au/item-sdid-96.html (özet)" },
 
-{ t:"1939-09-03",
+{ kimlik:"m-018064", t:"1939-09-03",
   b:"İngiltere ve Fransa, Polonya'nın işgali üzerine Almanya'ya savaş ilan etti",
   tur:"savas",
   onem:5,
@@ -3744,7 +3744,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Hansard, 'Prime Minister's Announcement' (HC Deb 3 Sep 1939) https://api.parliament.uk/historic-hansard/commons/1939/sep/03/prime-ministers-announcement (özet: saat 11.00 ültimatomu dolunca savaş hâli) · Avalon, 'Statement by Edouard Daladier, Premier, to the Nation, September 3, 1939' https://avalon.law.yale.edu/wwii/fr3.asp : “We are waging war because it has been thrust on us.”",
   ic_not_d:"Fransa'nın savaş hâlinin saati Avalon metninde yok; yalnız gün teyitli." },
 
-{ t:"1939-09-03",
+{ kimlik:"m-018065", t:"1939-09-03",
   b:"İrlanda Olağanüstü Hâl Yetkileri Yasası: savaşta tarafsızlık dönemi başladı",
   tur:"siyaset",
   onem:3,
@@ -3759,7 +3759,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Irish Statute Book, 'Emergency Powers Act, 1939' https://www.irishstatutebook.ie/eli/1939/act/28/enacted/en/print.html : “AN ACT TO MAKE PROVISION FOR SECURING THE PUBLIC SAFETY AND THE PRESERVATION OF THE STATE IN TIME OF WAR” · “[3 rd September , 1939.]”",
   ic_not_d:"Tarafsızlık beyanının kendisi bu kaynakta yok; yasa metni savaş hâlinde olmayan bir devletin olağanüstü yetkilerini düzenler. 'Emergency' adı ve tarafsızlık genel bilgi — kaynakla teyit edilemedi." },
 
-{ t:"1939-09-10",
+{ kimlik:"m-018066", t:"1939-09-10",
   b:"Kanada, Almanya'ya kendi parlamento kararıyla savaş ilan etti",
   tur:"savas",
   onem:4,
@@ -3774,7 +3774,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"The Canadian Encyclopedia (Historica Canada) 'Second World War (WWII)' https://www.thecanadianencyclopedia.ca/en/article/second-world-war-wwii : \"Declaration of war was postponed for a week, during which Canada was formally neutral.\" … \"On September 9 the address was approved without a recorded vote, and war was declared the following day.\"",
   ic_not_d:"Alıntı sayfanın ham metninden (py ile çekildi), WebFetch özeti değil." },
 
-{ t:"1939-09-16",
+{ kimlik:"m-018067", t:"1939-09-16",
   b:"Halha Irmağı (Halhin Gol) çatışmaları sona erdi",
   tur:"savas",
   onem:4,
@@ -3789,7 +3789,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LOC Mongolia http://countrystudies.us/mongolia/30.htm : \"Between May and September 1939, there was large-scale ground and aerial fighting along the Khalkhyn Gol.\" \"Hostilities ended on September 16, 1939.\"",
   ic_not_d:"Başlangıç günü kaynakta yalnız 'May 1939'; madde sonuç gününe yazıldı. 'Sovyet-Moğol üstünlüğü' ifadesi sayfada açıkça geçmiyor olabilir — gerekirse çıkarın." },
 
-{ t:"1939-09-17",
+{ kimlik:"m-018069", t:"1939-09-17",
   b:"Kızıl Ordu doğu Polonya'ya girdi",
   tur:"isgal",
   onem:5,
@@ -3804,7 +3804,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"USHMM Holocaust Encyclopedia 'Invasion of Poland, Fall 1939' https://encyclopedia.ushmm.org/content/en/article/invasion-of-poland-fall-1939 : \"The Soviet Union invaded eastern Poland\" (17 Eylül 1939)",
   ic_not_d:"Polonya künyesinin kapanışı (1939-10-06) ayrı madde olabilir; bu madde yalnız Sovyet işgalidir." },
 
-{ t:"1939-09-21",
+{ kimlik:"m-018071", t:"1939-09-21",
   b:"Başbakan Armand Călinescu Demir Muhafızlarca öldürüldü",
   tur:"siyaset",
   onem:2,
@@ -3819,7 +3819,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Study Romania 22.htm : \"Romania's premier, Armand Calinescu, proclaimed neutrality, but Iron Guards assassinated him on September 21.\"",
   ic_not_d:"Kraliyet diktatörlüğünün ilânı LoC'de 'April 1938' (anayasanın askıya alınması) — gün yok ve yaygın bilinen Şubat 1938 ile çelişiyor; madde yazılmadı." },
 
-{ t:"1939-09-28",
+{ kimlik:"m-018073", t:"1939-09-28",
   b:"Estonya Sovyetlerle karşılıklı yardım paktı imzaladı; Sovyet üsleri kabul edildi",
   tur:"antlasma",
   onem:4,
@@ -3834,7 +3834,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1933-39, d752, Steinhardt (Moskova) telgrafı, 29 Eylül 1939 https://history.state.gov/historicaldocuments/frus1933-39/d752 : \"A Soviet-Estonian treaty of mutual assistance for 10 years was signed last night and appears to provide for what amounts to a Soviet military protectorate over Estonia\" · FRUS d751 (Wiley, Tallinn, 28 Eylül 1939 gece yarısı) https://history.state.gov/historicaldocuments/frus1933-39/d751",
   ic_not_d:"'last night' = 28 Eylül gecesi (telgraf 29 Eylül sabahı)." },
 
-{ t:"1939-10-05",
+{ kimlik:"m-018074", t:"1939-10-05",
   b:"Letonya Sovyetlerle Karşılıklı Yardım Paktı'nı imzalamaya zorlandı",
   tur:"antlasma",
   onem:4,
@@ -3849,7 +3849,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LOC Latvia 'Independence, 1918-40' http://countrystudies.us/latvia/2.htm : \"On October 5, 1939, soon after the Nazi-Soviet Nonagression Pact was signed, the Soviet Union coerced Latvia into signing the Pact of Defense and Mutual Assistance.\" · Latvijas Okupācijas muzejs 'History' https://okupacijasmuzejs.lv/en/history",
   ic_not_d:"İmza yeri Moskova açılan sayfalarda yazılı değil; yer_kon imza yeri varsayımıdır." },
 
-{ t:"1939-10-08",
+{ kimlik:"m-018077", t:"1939-10-08",
   b:"14. Dalai Lama Amdo'dan Lhasa'ya ulaştı",
   tur:"siyaset",
   onem:2,
@@ -3864,7 +3864,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Office of His Holiness the Dalai Lama, 'Chronology of Events' https://www.dalailama.com/the-dalai-lama/events-and-awards/chronology-of-events : \"Enters Lhasa after three-month journey from Amdo\" (8 Ekim 1939)",
   ic_not_d:"İkinci cümlenin 'Amdo Çin denetiminde / teslim koşulu' kısmı açılan kaynakta YOK — yayından önce çıkarın ya da kaynaklayın. Kaynak resmî ama taraf kurum (sürgündeki Dalai Lama ofisi)." },
 
-{ t:"1939-10-10",
+{ kimlik:"m-018078", t:"1939-10-10",
   b:"Sovyet-Litvanya paktı: Vilnius Litvanya'ya bırakıldı, Sovyet üsleri kabul edildi",
   tur:"antlasma",
   onem:4,
@@ -3879,7 +3879,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Chase, The Story of Lithuania (1946), bölüm XXIX https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Europe/Lithuania/_Topics/history/_Texts/CHASOL/29*.html : \"the Lithuanian delegation agreed to a Soviet-Lithuanian Pact on October 10, 1939.\" · Avalon, Schulenburg telgrafı 3 Ekim 1939 https://avalon.law.yale.edu/20th_century/ns097.asp : \"the Soviet Government was willing to cede the city of Vilna and its environs to Lithuania\"",
   ic_not_d:"Üs kısmı Chase metninden özet; Avalon yalnız Vilna devri niyetini belgeler." },
 
-{ t:"1939-10-19",
+{ kimlik:"m-018080", t:"1939-10-19",
   b:"Türkiye, İngiltere ve Fransa ile Üçlü İttifak (Ankara Antlaşması) imzaladı",
   tur:"antlasma",
   onem:3,
@@ -3893,7 +3893,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Savaşın başlamasının ardından Türkiye İngiltere ve Fransa ile karşılıklı yardım antlaşması imzaladı; ancak 'Sovyet Çekincesi' adlı ek protokole dayanarak müttefiklerinin yanında savaşa girmedi.",
   kaynak:"TDV İslâm Ansiklopedisi 'TÜRKİYE' https://islamansiklopedisi.org.tr/turkiye : \"Bunun üzerine Türkiye 19 Ekim 1939’da Fransa ve İngiltere ile bir üçlü ittifak (Karşılıklı Yardım Antlaşması veya Ankara Antlaşması) imzaladı, fakat Rusya ile çatışmaya girmemek için aynı zamanda imzalanan ve “Sovyet Çekincesi” adı verilen ek protokole dayanarak müttefiklerinin yanında savaşa girmedi.\"" },
 
-{ t:"1939-10-26",
+{ kimlik:"m-018081", t:"1939-10-26",
   b:"Almanya batı Polonya topraklarını ve Danzig'i Reich'a kattı",
   tur:"ilhak",
   onem:4,
@@ -3908,7 +3908,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"USHMM '1939: Key Dates' https://encyclopedia.ushmm.org/content/en/article/1939-key-dates : \"October 26 Germany annexes the former Polish regions of Upper Silesia, West Prussia, Pomerania, Poznan, Ciechanow (Zichenau), part of Lodz, and the Free City of Danzig (Gdansk).\"",
   ic_not_d:"Polonya künyesi 1939-10-06'da kapanıyor; bu yüzden taraflara polonya konmadı. IMT kararı Danzig'in katılışını 1 Eylül 1939'a tarihliyor (judviol) — iki ayrı hukukî adım." },
 
-{ t:"1939-10-28",
+{ kimlik:"m-018083", t:"1939-10-28",
   b:"Litvanya kuvvetleri Vilnius bölgesine girdi",
   tur:"toprak-kazanc",
   onem:4,
@@ -3923,7 +3923,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Chase, The Story of Lithuania (1946), bölüm XXIX https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Europe/Lithuania/_Topics/history/_Texts/CHASOL/29*.html : \"On October 28th, Lithuanian forces entered the designated areas of the Vilnius province and assumed the administration of this territory.\"",
   ic_not_d:"Toprak kırılmasının günü budur (pakt 10 Ekim)." },
 
-{ t:"1939-11-30",
+{ kimlik:"m-018084", t:"1939-11-30",
   b:"Kış Savaşı: Sovyetler Birliği savaş ilan etmeden Finlandiya'ya saldırdı",
   tur:"savas",
   onem:5,
@@ -3938,7 +3938,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Library of Congress Country Studies, 'Finland — The Winter War' http://countrystudies.us/finland/19.htm : Sovyetler 30 Kasım 1939'da savaş ilanı olmadan saldırdı; Kuusinen kukla hükûmeti (özet)",
   ic_not_d:"Kukla hükûmetin kuruluş günü kaynakta yok. · İkinci tanıklık (DOGU-AVRUPA-IC-ASYA): Library of Congress, Finland: A Country Study 'The Winter War' http://countrystudies.us/finland/19.htm : \"The Soviets attacked on November 30, 1939, without a declaration of war.\"" },
 
-{ t:"1939-12-17",
+{ kimlik:"m-018086", t:"1939-12-17",
   b:"Graf Spee Montevideo açıklarında batırıldı: savaş Río de la Plata'ya ulaştı",
   tur:"savas",
   onem:3,
@@ -3953,7 +3953,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Encyclopedia.com — 'Graf Spee' (Encyclopedia of Latin American History and Culture) https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/graf-spee (özet) · LoC Country Studies 'Uruguay — Baldomir and the End of Dictatorship' http://countrystudies.us/uruguay/15.htm (özet)",
   ic_not_d:"Muharebe günü (13 Aralık) arama özetinde ve Country Studies'te 'that December' olarak; madde batırılma gününe bağlandı." },
 
-{ t:"1940-09-07",
+{ kimlik:"m-018132", t:"1940-09-07",
   b:"Craiova Antlaşması: Güney Dobruca Bulgaristan'a geçti",
   tur:"toprak-kazanc",
   onem:4,
@@ -3968,7 +3968,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"USHMM 'Romania' https://encyclopedia.ushmm.org/content/en/article/romania : \"In September, Romania ceded southern Dobruja to Bulgaria.\" · Columbia Encyclopedia 'Dobruja' https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/dobruja : \"In 1940, however, the German-imposed Treaty of Craiova forced Romania to transfer S Dobruja to Bulgaria.\" · TDV İA 'Bulgaristan': \"Romanya’dan da Güney Dobruca alındı\"",
   ic_not_d:"GÜN BULUNAMADI: açılan kaynakların hiçbiri imza gününü vermiyor; ay Eylül (USHMM). t kuralı gereği YYYY-01-01. Senkron için gün mutlaka aranmalı (Değişmez 2 riski: toprak kırılması)." },
 
-{ t:"1940-02-22",
+{ kimlik:"m-018087", t:"1940-02-22",
   b:"14. Dalai Lama Lhasa'da tahta çıkarıldı",
   tur:"hanedan",
   onem:3,
@@ -3983,7 +3983,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Office of His Holiness the Dalai Lama, 'Chronology of Events' https://www.dalailama.com/the-dalai-lama/events-and-awards/chronology-of-events : \"Enthronement Ceremony\" (22 Şubat 1940) · Encyclopedia.com 'Dalai Lama' (Encyclopedia of Religion) https://www.encyclopedia.com/people/philosophy-and-religion/buddhism-biographies/dalai-lama : \"he was enthroned in the Potala at Lhasa in 1940.\"",
   ic_not_d:"ÇELİŞKİ: aynı Encyclopedia.com sayfasında UXL Encyclopedia of World Biography 'February 2, 1940' der; resmî kronoloji 22 Şubat — 22 esas alındı." },
 
-{ t:"1940-03-12",
+{ kimlik:"m-018089", t:"1940-03-12",
   b:"Moskova Barışı: Finlandiya Karelya ve Viipuri'yi Sovyetlere bıraktı",
   tur:"toprak-kazanc",
   onem:4,
@@ -3998,7 +3998,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1940 v.I, d287, Steinhardt (Moskova) telgrafı, 13 Mart 1940 https://history.state.gov/historicaldocuments/frus1940v01/d287 : \"The protocol attached to the treaty provides for the cessation of hostilities at 12 noon March 13 Leningrad time.\" (dipnot: imza 12 Mart 1940, Moskova) · LOC Finland 'The Winter War' http://countrystudies.us/finland/19.htm (toprak şartları, özet)",
   ic_not_d:"ÇELİŞKİ: LOC Finland 'signed on March 13, 1940' der; FRUS dipnotu imzayı 12 Mart, ateşkesi 13 Mart öğlen verir. İmza günü (FRUS) esas alındı. · İkinci tanıklık (BATI-KUZEY-AVRUPA): FRUS 1946 vol. IV, doc. 5 (Finlandiya barış taslağı) https://history.state.gov/historicaldocuments/frus1946v04/d5 : 'the Peace Treaty between the Soviet Union and Finland concluded in Moscow on March 12, 1940' (özet) · LoC 'The Winter War' http://countrystudies.us/finland/19.htm : toprak kayıpları (özet)" },
 
-{ t:"1940-04-10",
+{ kimlik:"m-018091", t:"1940-04-10",
   b:"Faroe Adaları İngiliz korumasına girdi, adalara İngiliz kuvveti çıkarıldı",
   tur:"isgal",
   onem:3,
@@ -4013,7 +4013,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Hansard, 'Iceland, Greenland and Faroe Islands' (HC Deb 16 Apr 1940) https://api.parliament.uk/historic-hansard/commons/1940/apr/16/iceland-greenland-and-faroe-islands : “On 10th April the Governor of the Faröe Islands, in reply to a communication from His Majesty's Government, agreed under present circumstances to grant such facilities as His Majesty's Government might require to prevent German forces from establishing themselves in the Faröe Islands. A British force has been landed.”",
   ic_not_d:"t = valinin mutabakat günü (10 Nisan). İngiliz çıkarmasının günü kaynakta yok ('has been landed', 16 Nisan itibarıyla) — gün uydurulmadı." },
 
-{ t:"1940-04-10",
+{ kimlik:"m-018092", t:"1940-04-10",
   b:"İzlanda Parlamentosu kraliyet yetkisini ve dış ilişkileri devraldı",
   tur:"rejim",
   onem:4,
@@ -4027,7 +4027,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Danimarka'nın işgaliyle Kral ve Kopenhag'daki hükûmetle bağlantı kopunca Althing iki karar aldı: kraliyet yetkisi geçici olarak Reykjavik'teki kabineye devredildi ve İzlanda dış işlerini kendisi yürütmeye başladı. İzlanda Dışişleri Teşkilatı bu tarihten başlar.",
   kaynak:"Government of Iceland, 'Iceland and the US' https://www.government.is/ministries/diplomatic-missions/washington-d-c-united-states-of-america/iceland-and-the-us/ : “Royal power was provisionally transferred to the cabinet in Reykjavík and Iceland assumed the conduct of its foreign affairs. Accordingly, the Foreign Service of Iceland dates from 10 April 1940.” · OH 'Iceland' https://history.state.gov/countries/iceland : “Iceland had taken over full control of its foreign relations on April 10, 1940”" },
 
-{ t:"1940-05-10",
+{ kimlik:"m-018094", t:"1940-05-10",
   b:"Almanya Batı seferini başlattı: Fransa, Belçika ve Hollanda saldırıya uğradı",
   tur:"isgal",
   onem:5,
@@ -4042,7 +4042,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"USHMM 'France' https://encyclopedia.ushmm.org/content/en/article/france : “German forces invaded France on May 10, 1940.” · USHMM 'The Netherlands' https://encyclopedia.ushmm.org/content/en/article/the-netherlands : “Germany invaded the Netherlands on May 10, 1940.” · monarchie.be 'King Leopold III' https://www.monarchie.be/en/royal-family/history/king-leopold-iii : “On 10 May, Nazi Germany invaded Belgium nevertheless.”",
   ic_not_d:"Lüksemburg'un aynı günkü işgali künyede zaten mevcut olduğundan taraflara YAZILMADI. OH 'France' sayfası Fransa'nın işgalini 15 Mayıs diye verir (ana cephenin Fransız topraklarına geçişi); USHMM 10 Mayıs der — sefer başlangıcı olarak 10 Mayıs seçildi. · İkinci tanıklık (ORTA-AVRUPA): USHMM '1940: Key Dates' https://encyclopedia.ushmm.org/content/en/article/1940-key-dates : \"May 10 German forces invade the Netherlands, Belgium, Luxembourg, and France. By June 22, Germany will occupy all of these regions except for southern (Vichy) France.\"" },
 
-{ t:"1940-05-10",
+{ kimlik:"m-018095", t:"1940-05-10",
   b:"Winston Churchill başbakan oldu, tüm partilerin koalisyon hükûmeti kuruldu",
   tur:"rejim",
   onem:4,
@@ -4057,7 +4057,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Hansard, 'His Majesty's Government' (HC Deb 13 May 1940) https://api.parliament.uk/historic-hansard/commons/1940/may/13/his-majestys-government-1 : Churchill, görevi 'geçen cuma akşamı' aldığını söyler (özet)",
   ic_not_d:"Gün, 13 Mayıs 1940 (pazartesi) konuşmasındaki 'Friday evening last' ifadesinden çıkarıldı (= 10 Mayıs); kaynak günü rakamla vermez." },
 
-{ t:"1940-05-10",
+{ kimlik:"m-018096", t:"1940-05-10",
   b:"İngiltere, tarafsız İzlanda'yı hükûmetin rızası olmadan işgal etti",
   tur:"isgal",
   onem:4,
@@ -4071,7 +4071,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Norveç ve Danimarka'nın işgalinden sonra Almanya'nın İzlanda'yı ele geçirmesinden çekinen İngiltere, 10 Mayıs 1940'ta adayı İzlanda hükûmetinin rızası olmadan işgal etti. İzlanda böylece Kuzey Atlantik'te Müttefik stratejisinin kilit noktası oldu.",
   kaynak:"Government of Iceland, 'Iceland and the US' (Milestones) https://www.government.is/ministries/diplomatic-missions/washington-d-c-united-states-of-america/iceland-and-the-us/ : “05/10/1940 British forces occupy Iceland” · Dictionary of American History (encyclopedia.com), 'Iceland, U.S. Forces in' https://www.encyclopedia.com/history/dictionaries-thesauruses-pictures-and-press-releases/iceland-us-forces : “on 10 May 1940 the British occupied the island without the consent of the Icelandic government.”" },
 
-{ t:"1940-06-10",
+{ kimlik:"m-018106", t:"1940-06-10",
   b:"İtalya İngiltere ve Fransa'ya savaş ilan etti",
   tur:"savas",
   onem:4,
@@ -4085,7 +4085,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Almanya Fransa'yı yenmek üzereyken İtalya onun müttefiki olarak savaşa girdi. Fransız-İtalyan sınırında dar bir şeridi işgal etti, ardından Kuzey ve Doğu Afrika'da İngiliz çıkarlarına saldırdı.",
   kaynak:"USHMM 'Axis Powers in World War II' https://encyclopedia.ushmm.org/content/en/article/axis-powers-in-world-war-ii : \"On June 10, 1940, shortly before Germany defeated France, Italy joined the war as Germany’s ally.\" · HLS 'Zweiter Weltkrieg' https://hls-dhs-dss.ch/de/articles/008927/ : \"Nach dem Kriegseintritt Italiens am 10. Juni 1940\"" },
 
-{ t:"1940-06-14",
+{ kimlik:"m-018107", t:"1940-06-14",
   b:"Alman ordusu Paris'e girdi",
   tur:"isgal",
   onem:4,
@@ -4099,7 +4099,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Fransız hükûmeti 10 Haziran'da Paris'i terk ederek Bordeaux'ya çekildi; Alman kuvvetleri 14 Haziran 1940'ta başkente girdi. Paris dört yıl boyunca Alman işgalinde kalacaktı.",
   kaynak:"USHMM 'France' https://encyclopedia.ushmm.org/content/en/article/france : “German forces entered Paris on June 14, 1940.” · OH 'France' https://history.state.gov/countries/france : “the French Government left Paris on June 10 to make its way to Bordeaux”" },
 
-{ t:"1940-06-14",
+{ kimlik:"m-018108", t:"1940-06-14",
   b:"İspanya Tanca Uluslararası Bölgesi'ni askerî olarak işgal etti",
   tur:"toprak-kazanc",
   onem:3,
@@ -4114,7 +4114,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1940 vol. III, doc. 713 (Blake'ten, Tanca 14 Haziran 1940) https://history.state.gov/historicaldocuments/frus1940v03/d713 : “At 7:30 military forces entered International Zone and simultaneously Soviet [ Spanish ] naval vessel arrived in the port.”",
   ic_not_d:" · İkinci tanıklık (AFRIKA): FRUS, Conference of Berlin (Potsdam) 1945, vol. I, No. 651, Briefing Book Paper (29 Haziran 1945) https://history.state.gov/historicaldocuments/frus1945Berlinv01/d651 (özet: bölgenin 14 Haziran 1940'ta İspanyol askerî kuvvetlerince işgal edildiği belirtiliyor) · TDV 'TANCA' https://islamansiklopedisi.org.tr/tanca : \"Dünya Savaşı sırasında İspanya denetimine geçen şehir 1945’te tekrar ülkelerarası bölge ilân edildi.\"" },
 
-{ t:"1940-06-15",
+{ kimlik:"m-018109", t:"1940-06-15",
   b:"Sovyet ültimatomunun ardından Kızıl Ordu Litvanya'yı işgal etti",
   tur:"isgal",
   onem:5,
@@ -4128,7 +4128,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Molotov 14 Haziran gece yarısından hemen önce Litvanya'ya ültimatom verdi; 15 Haziran öğleden itibaren yeni Sovyet birlikleri ülkeye girdi. Cumhurbaşkanı Smetona ve bazı devlet adamları Alman sınırından ülkeyi terk etti.",
   kaynak:"LOC Lithuania 'The Soviet Republic' http://countrystudies.us/lithuania/3.htm : \"On June 15, 1940, Lithuania was overrun by the Red Army.\" · Chase (1946) bölüm XXIX : \"Molotov, presented the Lithuanian Minister, Urbsys, with an ultimatum on June 14th, a few minutes before midnight.\"" },
 
-{ t:"1940-06-16",
+{ kimlik:"m-018110", t:"1940-06-16",
   b:"Reynaud istifa etti, Mareşal Pétain başbakan oldu ve ateşkes istedi",
   tur:"rejim",
   onem:4,
@@ -4143,7 +4143,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"OH 'France' https://history.state.gov/countries/france : “On June 16, 1940, French Prime Minister Paul Reynaud resigned in favor of Marshal Henri Philippe Pétain , who requested terms for an armistice from Germany”",
   ic_not_d:"Yer: hükûmetin o sırada Bordeaux'da olduğu OH metninden (10 Haziran'da Bordeaux'ya yöneldi) çıkarıldı." },
 
-{ t:"1940-06-17",
+{ kimlik:"m-018111", t:"1940-06-17",
   b:"Sovyet ültimatomu sonrası Kızıl Ordu Estonya'yı işgal etti",
   tur:"isgal",
   onem:5,
@@ -4158,7 +4158,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1940 v.I, d365, Leonard (Tallinn) telgrafı, 16 Haziran 1940 https://history.state.gov/historicaldocuments/frus1940v01/d365 : \"Estonia was confronted today by demands from the Soviet Union to permit Soviet troops to march into Estonia tomorrow, namely on June 17.\" · LOC Estonia http://countrystudies.us/estonia/3.htm : \"In June 1940, Soviet forces completely occupied the country, alleging that Estonia had \\\"violated\\\" the terms of the mutual assistance treaty.\"",
   ic_not_d:"HASSASİYET: açılan kaynaklar girişin PLANLANDIĞI günü (17 Haziran) ve ayı (Haziran) verir; fiilî giriş günü ayrıca belgelenmedi. Aynı gün Letonya için İşgal Müzesi tarafından doğrulanıyor." },
 
-{ t:"1940-06-17",
+{ kimlik:"m-018112", t:"1940-06-17",
   b:"Kızıl Ordu Letonya'yı işgal etti",
   tur:"isgal",
   onem:5,
@@ -4173,7 +4173,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Latvijas Okupācijas muzejs 'History' https://okupacijasmuzejs.lv/en/history : \"June 17, 1940: The armed forces of the USSR occupy the entire territory of Latvia.\" · USHMM 'Latvia' https://encyclopedia.ushmm.org/content/en/article/latvia : \"In June 1940 the Soviet Union occupied Latvia.\"",
   ic_not_d:"Kaynak: Letonya İşgal Müzesi (kurumsal müze)." },
 
-{ t:"1940-06-22",
+{ kimlik:"m-018113", t:"1940-06-22",
   b:"Compiègne Ateşkesi: Fransa'nın kuzeyi ve Atlantik kıyısı Alman işgaline bırakıldı",
   tur:"isgal",
   onem:5,
@@ -4188,7 +4188,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Avalon, 'Franco-German Armistice' https://avalon.law.yale.edu/wwii/frgearm.asp : imza Compiègne Ormanı, 22 Haziran 1940; Madde II işgal hattı (özet) · USHMM 'France' https://encyclopedia.ushmm.org/content/en/article/france : “On June 22, 1940, France signed an armistice with Germany which went into effect on June 25, 1940. Under the terms of the armistice, Germany annexed the provinces of Alsace and Lorraine”",
   ic_not_d:"USHMM Alsas-Loren ilhakını 'ateşkes şartları gereği' diye yazar; ateşkes metninin kendisinde ilhak maddesi yoktur (fiilî ilhak). Metin 'fiilen' diye yazıldı." },
 
-{ t:"1940-06-28",
+{ kimlik:"m-018115", t:"1940-06-28",
   b:"Romanya Besarabya ve Kuzey Bukovina'yı Sovyetlere bıraktı",
   tur:"toprak-kazanc",
   onem:4,
@@ -4202,7 +4202,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Sovyetler Birliği'nin talebi üzerine Romanya Besarabya ile kuzey Bukovina'yı teslim etti. Molotov-Ribbentrop gizli protokolünde Sovyet ilgi alanı sayılan Besarabya böylece Sovyet haritasına katıldı.",
   kaynak:"USHMM Holocaust Encyclopedia 'Romania' https://encyclopedia.ushmm.org/content/en/article/romania : \"The Soviet Union demanded and received Bessarabia and northern Bukovina from Romania on June 28, 1940.\"" },
 
-{ t:"1940-07-03",
+{ kimlik:"m-018116", t:"1940-07-03",
   b:"Mers-el-Kébir: İngiliz filosu Oran'daki Fransız savaş gemilerine ateş açtı",
   tur:"savas",
   onem:3,
@@ -4216,7 +4216,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Fransız donanmasının Almanya'nın eline geçmesini önlemek isteyen İngiltere, 3 Temmuz sabahı Fransız filosunun büyük bölümünü denetimine aldı. Oran ve Mers-el-Kébir'deki gemilere seçenekler sunuldu; reddedilince Amiral Somerville komutasındaki İngiliz filosu ateş açtı. Olay, İngiltere ile Pétain hükûmeti arasındaki ilişkileri kopma noktasına getirdi.",
   kaynak:"Hansard, 'French Fleet' (HC Deb 4 Jul 1940) https://api.parliament.uk/historic-hansard/commons/1940/jul/04/french-fleet : “Accordingly early yesterday morning, 3rd July, after all preparations had been made, we took the greater part of the French Fleet under our control”" },
 
-{ t:"1940-07-14",
+{ kimlik:"m-018118", t:"1940-07-14",
   b:"Letonya'da işgal altında tek listeli Saeima seçimi yapıldı",
   tur:"siyaset",
   onem:3,
@@ -4231,7 +4231,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Latvijas Okupācijas muzejs 'History' https://okupacijasmuzejs.lv/en/history : \"July 14–15, 1940: In violation of the Constitution of Latvia, illegal elections to the Saeima (Parliament) are held.\"",
   ic_not_d:"İki günlük seçim; ilk gün yazıldı." },
 
-{ t:"1940-07-21",
+{ kimlik:"m-018119", t:"1940-07-21",
   b:"Estonya meclisi Sovyet cumhuriyeti ilân edip SSCB'ye katılma talebinde bulundu",
   tur:"rejim",
   onem:4,
@@ -4246,7 +4246,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LOC Estonia 'The Soviet Era, 1940-85' http://countrystudies.us/estonia/3.htm : \"On July 21, the new parliament declared Estonia a Soviet republic and \\\"requested\\\" admission into the Soviet Union.\"",
   ic_not_d:"İlhak (6 Ağustos) sovyet-rusya künyesinde mevcut, tekrarlanmadı." },
 
-{ t:"1940-07-21",
+{ kimlik:"m-018120", t:"1940-07-21",
   b:"Letonya Sovyet Sosyalist Cumhuriyeti ilân edildi",
   tur:"rejim",
   onem:4,
@@ -4261,7 +4261,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LOC Latvia 'The Soviet Period' http://countrystudies.us/latvia/3.htm : \"On July 21, 1940, the newly elected delegates proclaimed the Latvian Soviet Socialist Republic and voted to petition the Soviet Union to allow Latvia to join as a constituent republic.\"",
   ic_not_d:"Müze 5 Ağustos 1940'ı ilhak günü verir (künye t: 1940-08-06, USHMM 3-6 Ağustos) — ilhakın kendisi sovyet-rusya künyesinde mevcut, tekrarlanmadı." },
 
-{ t:"1940-07-21",
+{ kimlik:"m-018121", t:"1940-07-21",
   b:"Litvanya 'Halk Seimas'ı Sovyet yönetimini ilân etti",
   tur:"rejim",
   onem:4,
@@ -4276,7 +4276,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LOC Lithuania 'The Soviet Republic' http://countrystudies.us/lithuania/3.htm : \"The parliament met on July 21, declared Soviet rule, and \\\"joined\\\" the Soviet Union as the Lithuanian Soviet Socialist Republic on August 6, 1940.\" · Chase (1946): \"The so‑called elections took place on July 14‑15th\"",
   ic_not_d:"ÇELİŞKİ: LOC katılımı 6 Ağustos, Chase 3 Ağustos verir (künye ic_not_t de 3 Ağustos'u anıyor). İlhakın kendisi sovyet-rusya künyesinde mevcut, burada yazılmadı." },
 
-{ t:"1940-07-25",
+{ kimlik:"m-018122", t:"1940-07-25",
   b:"Rütli Raporu: Guisan 'Réduit' savunma stratejisini açıkladı",
   tur:"siyaset",
   onem:3,
@@ -4290,7 +4290,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Fransa'nın yenilgisiyle Mihver kuşatmasında kalan İsviçre'de General Guisan, Rütli çayırında toplanan komutanlara yeni savunma düzenini açıkladı: sınır savunması, zaman kazanma ve Alp merkezinde (Réduit) direniş. Saldırı hâlinde Alp geçitlerinin tahrip edileceği tehdidi caydırıcılığın özüydü.",
   kaynak:"Historisches Lexikon der Schweiz 'Zweiter Weltkrieg' https://hls-dhs-dss.ch/de/articles/008927/ : \"Am 25. Juli 1940 eröffnete er beim Rütli-Rapport den auf der Rütliwiese versammelten Kommandanten seine Entschlüsse.\"" },
 
-{ t:"1940-08-18",
+{ kimlik:"m-018127", t:"1940-08-18",
   b:"Ogdensburg Anlaşması: Kanada-ABD Daimî Ortak Savunma Kurulu",
   tur:"antlasma",
   onem:3,
@@ -4304,7 +4304,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Almanya'nın 1940 zaferlerinin yarattığı kaygıyla Mackenzie King ve Roosevelt, Ogdensburg'da buluşup ortak savunma sorunlarını görüşecek Daimî Ortak Savunma Kurulu'nun kurulacağını açıkladı (resmî antlaşma değil). Kanada'nın savunmasında Britanya'dan ABD'ye yönelişin başlangıcı sayılır.",
   kaynak:"The Canadian Encyclopedia 'Second World War (WWII)' https://www.thecanadianencyclopedia.ca/en/article/second-world-war-wwii : \"On 18 August 1940, King and Roosevelt, meeting at Ogdensburg, New York, announced an agreement (not a formal treaty) to set up a Permanent Joint Board on Defence\"" },
 
-{ t:"1940-08-19",
+{ kimlik:"m-018128", t:"1940-08-19",
   b:"İtalya İngiliz Somalisi'ni ele geçirdi, İngilizler Berbera'dan çekildi",
   tur:"toprak-kazanc",
   onem:4,
@@ -4319,7 +4319,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Glenn S. Hamilton, 'Italy Invades British Somaliland', EBSCO Research Starters https://www.ebsco.com/research-starters/history/italy-invades-british-somaliland (özet: 3 Ağustos 1940 istilâ; 19 Ağustos 1940 İngiliz birlikleri Aden'e tahliye) · LoC Country Study Somalia 'Somalia During World War II' http://countrystudies.us/somalia/12.htm (özet: 1940-41 işgalinde Ogaden, güney ve kuzey Somali birleştirildi)",
   ic_not_d:"İngiliz Somalisi künyesi GEÇERLİ KİMLİKLER listesinde yok; taraflara konmadı." },
 
-{ t:"1940-09-02",
+{ kimlik:"m-018129", t:"1940-09-02",
   b:"Muhrip karşılığı üs anlaşması: ABD, Britanya'ya 50 muhrip verip Batı Atlantik'te üs aldı",
   tur:"antlasma",
   onem:3,
@@ -4334,7 +4334,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"OH 'Lend-Lease and Military Aid to the Allies in the Early Years of World War II' https://history.state.gov/milestones/1937-1945/lend-lease : 2 Eylül 1940 'Destroyers for Bases' (özet)",
   ic_not_d:"Üslerin tek tek yerleri (Newfoundland, Bermuda, Karayipler) bu kaynakta sayılmadı; haritaya işlenecekse ayrı kaynak gerekir." },
 
-{ t:"1940-09-06",
+{ kimlik:"m-018130", t:"1940-09-06",
   b:"Kral II. Carol tahttan çekildi, Mihai kral oldu; Antonescu iktidarda",
   tur:"hanedan",
   onem:4,
@@ -4348,7 +4348,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Besarabya, Kuzey Bukovina ve Kuzey Erdel kayıplarının ardından II. Carol Demir Muhafız ve General Ion Antonescu'nun baskısıyla tahttan çekildi; yerine oğlu Mihai geçti. Gerçek iktidar Antonescu ile Demir Muhafız koalisyonuna geçti.",
   kaynak:"USHMM '1940 Key Dates' https://encyclopedia.ushmm.org/content/en/article/1940-key-dates : \"on September 6, Romanian King Carol II abdicates his throne over this issue\" · LoC Romania 22.htm: \"On September 6, 1940, the Iron Guard, with the support of Germany and renegade military officers led by the premier, General Ion Antonescu, forced the king to abdicate.\"" },
 
-{ t:"1940-09-07",
+{ kimlik:"m-018133", t:"1940-09-07",
   b:"Paraguay Cumhurbaşkanı Estigarribia uçak kazasında öldü; Morínigo iktidara geldi",
   tur:"rejim",
   onem:3,
@@ -4363,7 +4363,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Encyclopedia.com — 'Higinio Morínigo' (Encyclopedia of World Biography) https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/higinio-morinigo (özet) · LoC Country Studies http://countrystudies.us/paraguay/16.htm (özet)",
   ic_not_d:"ÇELİŞKİ: Encyclopedia of Latin American History and Culture ('Estigarribia, José Félix') ölüm gününü 5 Eylül 1940 veriyor; Encyclopedia of World Biography 7 Eylül 1940. Country Studies yalnız 'September 1940'. 7 Eylül seçildi, çözülmedi." },
 
-{ t:"1940-09-24",
+{ kimlik:"m-018134", t:"1940-09-24",
   b:"Hull-Trujillo sözleşmesi: ABD'nin Dominik gümrük denetimi kaldırıldı",
   tur:"antlasma",
   onem:3,
@@ -4378,7 +4378,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1940 c. V bölüm 41 'Convention between the United States and the Dominican Republic modifying the convention of December 27, 1924, concerning collection and application of the customs revenue…, signed September 24, 1940' https://history.state.gov/historicaldocuments/frus1940v05/ch41 (özet) · ELAHC 'Trujillo Molina' : 1940'ta Trujillo-Hull Antlaşması yürürlüğe girdi (özet)",
   ic_not_d:"Sözleşmenin içeriği yalnız FRUS bölüm başlığından ve ELAHC'nin tek cümlesinden okundu; belgeler (d929-958) tek tek açılmadı." },
 
-{ t:"1940-09-27",
+{ kimlik:"m-018135", t:"1940-09-27",
   b:"Üçlü Pakt: Almanya, İtalya ve Japonya Mihver ittifakını resmîleştirdi",
   tur:"antlasma",
   onem:4,
@@ -4393,7 +4393,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Avalon 'Tripartite Pact and Associated Documents' https://avalon.law.yale.edu/subject_menus/trimenu.asp : \"Three-Power Pact Between Germany, Italy, and Japan, Signed at Berlin, September 27, 1940.\" · USHMM 'Axis Powers in World War II' (özet)",
   ic_not_d:" · İkinci tanıklık (DOGU-GD-ASYA): OH Milestones 'Road to Pearl Harbor' https://history.state.gov/milestones/1937-1945/pearl-harbor : Japonya 27 Eylül 1940'ta Üçlü Pakt'ı imzaladı (özet); USHMM 'World War II in the Pacific' https://encyclopedia.ushmm.org/content/en/article/world-war-ii-in-the-pacific (özet)" },
 
-{ t:"1940-10-08",
+{ kimlik:"m-018136", t:"1940-10-08",
   b:"Alman birlikleri Romanya'ya girmeye başladı",
   tur:"siyaset",
   onem:3,
@@ -4408,7 +4408,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Romania 22.htm : \"Nazi troops, who began crossing into Romania on October 8, soon numbered over 500,000\" · USHMM 'Romania' (özet: Antonescu Alman askerî heyeti istedi)",
   ic_not_d:"yer_kon temsilî (petrol bölgesi); kaynak giriş noktası vermiyor." },
 
-{ t:"1940-10-18",
+{ kimlik:"m-018137", t:"1940-10-18",
   b:"Vichy'nin Yahudiler Statüsü Journal Officiel'de yayımlandı",
   tur:"siyaset",
   onem:3,
@@ -4423,7 +4423,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1940 vol. II, doc. 631 (Matthews'tan, Vichy 18 Ekim 1940) https://history.state.gov/historicaldocuments/frus1940v02/d631 : “The long anticipated statute on Jews is published in today’s Journal Officiel .”",
   ic_not_d:"Yasanın imza günü (3 Ekim 1940) bu kaynakta yok; t = yayım günü (FRUS)." },
 
-{ t:"1940-10-28",
+{ kimlik:"m-018138", t:"1940-10-28",
   b:"İtalya Arnavutluk üzerinden Yunanistan'a saldırdı",
   tur:"savas",
   onem:4,
@@ -4437,7 +4437,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Metaksas İtalyan ültimatomunu reddedince İtalyan ordusu Arnavutluk'taki üslerinden Yunanistan'a girdi. Yunan ordusu kısa sürede İtalyanları Arnavutluk dağlarına geri sürdü; cephe Nisan 1941'e kadar orada kaldı.",
   kaynak:"USHMM 'Greece' https://encyclopedia.ushmm.org/content/en/article/greece : \"On October 28, 1940, Fascist Italy invaded Greece from bases in Albania\" · TDV İA 'Yunanistan': \"28 Ekim 1940’ta Yunanistan’a saldırdı\"" },
 
-{ t:"1940-11-03",
+{ kimlik:"m-018139", t:"1940-11-03",
   b:"İspanya Tanca'nın uluslararası yönetim organlarını kaldırdı",
   tur:"toprak-kazanc",
   onem:3,
@@ -4451,7 +4451,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Tanca işgal kolonu komutanı Albay Antonio Yuste, Denetim Komitesi, Yasama Meclisi ve karma istihbarat bürosunun faaliyetine son verdiğini ve bölgeyi İspanya Fas Yüksek Komiserliği adına genel vali olarak yöneteceğini ilan etti. Tanca fiilen İspanyol Fası'na bağlandı.",
   kaynak:"FRUS 1940 vol. III, doc. 716 (White'tan, Tanca 4 Kasım 1940) https://history.state.gov/historicaldocuments/frus1940v03/d716 : “the Committee of Control, the Legislative Assembly and the Mixed Bureau of Information (mixed Franco-Spanish Secret Service) shall cease to function. As a result I assume charge of the Tangier Zone as Governor General” · “Tangier, November 3, 1940.”" },
 
-{ t:"1940-11-20",
+{ kimlik:"m-018140", t:"1940-11-20",
   b:"Macaristan Üçlü Pakt'a katıldı",
   tur:"diplomasi",
   onem:3,
@@ -4466,7 +4466,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Study Hungary 'Radical Right in Power' http://countrystudies.us/hungary/34.htm : \"on November 20, 1940, Hungary signed the Tripartite Pact, which allied Germany, Italy, and Japan.\" · USHMM '1940 Key Dates': \"Hungary (November 20)\"",
   ic_not_d:"İmza yeri Viyana açılan kaynaklarda yok — yer_kon temsilî." },
 
-{ t:"1940-11-23",
+{ kimlik:"m-018141", t:"1940-11-23",
   b:"Romanya Üçlü Pakt'a katıldı",
   tur:"diplomasi",
   onem:3,
@@ -4481,7 +4481,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"USHMM '1940 Key Dates': \"Hungary (November 20), Romania (November 23), and Slovakia (November 24) sign the Tripartite Pact\" · LoC Romania 22.htm: \"on November 23 Romania joined the Axis Powers\"",
   ic_not_d:"ÇELİŞKİ: USHMM 'Romania' maddesi \"On November 20, 1940, Romania formally joined the Axis alliance\" der; aynı sayfadaki fotoğraf künyesi 23 Kasım. 23 Kasım seçildi (USHMM Key Dates + LoC)." },
 
-{ t:"1940-11-24",
+{ kimlik:"m-018142", t:"1940-11-24",
   b:"Slovakya Üçlü Pakt'a katılarak Mihver'e girdi",
   tur:"antlasma",
   onem:3,
@@ -4496,7 +4496,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"USHMM '1941: Key Dates' https://encyclopedia.ushmm.org/content/en/article/1941-key-dates : \"Hungary (November 20), Romania (November 23), and Slovakia (November 24) signed the Tripartite Pact and became Axis partners in 1940.\" · USHMM 'The Holocaust in Slovakia' https://encyclopedia.ushmm.org/content/en/article/the-holocaust-in-slovakia (özet)",
   ic_not_d:"İmza yeri kaynakta yok; yer_kon Berlin temsilî." },
 
-{ t:"1940-11-30",
+{ kimlik:"m-018143", t:"1940-11-30",
   b:"Japonya, Wang Jingwei'nin Nanking hükûmetini temel ilişkiler antlaşmasıyla tanıdı",
   tur:"antlasma",
   onem:4,
@@ -4510,7 +4510,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"General Nobuyuki Abe ile Wang Jingwei Nanking'de Japonya-Çin Temel İlişkiler Antlaşması'nı ve ek anlaşmaları imzaladı. Japonya işgal altındaki Çin'deki kukla hükûmeti resmen tanıdı ve askerî varlığını antlaşmaya bağladı.",
   kaynak:"FRUS Japan 1931–1941 c. II d. 73 'Treaty and Agreements Between Japan and the Wang Ching-wei Regime in Japanese-occupied China, Signed at Nanking, November 30, 1940' https://history.state.gov/historicaldocuments/frus1931-41v02/d73 (özet)" },
 
-{ t:"1941-01-01",
+{ kimlik:"m-018144", t:"1941-01-01",
   b:"Bulgaristan Batı Trakya ve Yugoslav Makedonyası'nı işgal etti",
   tur:"isgal",
   onem:4,
@@ -4525,7 +4525,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"USHMM 'Bulgaria' https://encyclopedia.ushmm.org/content/en/article/bulgaria : \"Bulgaria received German authorization to occupy most of Greek Thrace, Yugoslav Macedonia, and Pirot County in eastern Serbia.\" · LoC Country Study Bulgaria 'World War II' http://countrystudies.us/bulgaria/19.htm : \"Bulgarian occupation (but not accession) of Thrace and Macedonia, which Bulgarian troops took from Greece and Yugoslavia respectively in April 1941.\"",
   ic_not_d:"GÜN BULUNAMADI (Nisan 1941). LoC 'occupation (but not accession)' der, Avalon Bulgar mütarekesi ise 'legislative and administrative provisions relating to the annexation' der — hukukî statü tartışmalı, tur 'isgal' seçildi." },
 
-{ t:"1941-01-01",
+{ kimlik:"m-018145", t:"1941-01-01",
   b:"İngilizler Aden'den çıkarmayla İngiliz Somalisi'ni geri aldı",
   tur:"toprak-kayip",
   onem:3,
@@ -4540,7 +4540,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Glenn S. Hamilton, 'Italy Invades British Somaliland', EBSCO Research Starters https://www.ebsco.com/research-starters/history/italy-invades-british-somaliland (özet: Mart 1941 Aden'den geri alma seferi) · LoC Country Study Somalia 12.htm http://countrystudies.us/somalia/12.htm (özet: Mart 1941 İngiliz karşı saldırısı kuzey Somali'yi yeniden işgal etti)",
   ic_not_d:"Kaynak yalnız AY veriyor (Mart 1941); kural gereği t=1941-01-01 — sıralamada 20 Ocak ve Keren maddelerinden ÖNCE görünür, editör dikkat." },
 
-{ t:"1941-01-01",
+{ kimlik:"m-018146", t:"1941-01-01",
   b:"Macaristan Bačka ve Baranja'yı ilhak etti",
   tur:"toprak-kazanc",
   onem:4,
@@ -4555,7 +4555,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"USHMM 'Axis Invasion of Yugoslavia' https://encyclopedia.ushmm.org/content/en/article/axis-invasion-of-yugoslavia : \"Hungary annexed the Backa and Baranja regions in northeastern Yugoslavia.\" · USHMM 'The Holocaust in Hungary' tablo: \"Bačka, parts of Baranja, Međimurje, and Prekmurje Yugoslavia April 1941\" · LoC Hungary 35.htm (özet)",
   ic_not_d:"GÜN BULUNAMADI (Nisan 1941). Toprak kırılması — gün aranmalı." },
 
-{ t:"1941-01-01",
+{ kimlik:"m-018147", t:"1941-01-01",
   b:"Panama'da Arnulfo Arias, ülke dışındayken polis tarafından görevden düşürüldü",
   tur:"rejim",
   onem:3,
@@ -4570,7 +4570,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Studies 'Panama — The War Years' http://countrystudies.us/panama/12.htm : Ekim 1941'de Ulusal Polis Arias'ı devirdi; 1941 anayasası (özet) · ELAHC 'Arias Madrid, Arnulfo' (özet)",
   ic_not_d:"Gün bilinmiyor → kural gereği YYYY-01-01 (sıralamada 1 Mayıs 1941 sınır antlaşmasının önüne düşer — birleştirmede farkında olunsun). Yaygın 9 Ekim 1941 akademik kaynakta okunamadı." },
 
-{ t:"1941-01-20",
+{ kimlik:"m-018148", t:"1941-01-20",
   b:"Hâile Selâsiye Gocam'a girerek ülkesine döndü",
   tur:"kurtulus",
   onem:3,
@@ -4585,7 +4585,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Study Ethiopia 'Ethiopia in World War II' http://countrystudies.us/ethiopia/20.htm (özet: imparator 20 Ocak 1941'de Gocam'a vardı ve direniş gruplarını denetimine almaya girişti)",
   ic_not_d:"Sınır geçiş noktası (Um Idla) kaynakta yok; yer_kon Gocam merkezi (Debre Markos) temsilî." },
 
-{ t:"1941-01-21",
+{ kimlik:"m-018149", t:"1941-01-21",
   b:"Demir Muhafız ayaklanması Antonescu tarafından bastırıldı",
   tur:"ic-savas",
   onem:3,
@@ -4599,7 +4599,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Demir Muhafız Antonescu rejimine karşı ayaklandı; üç günlük iç çatışmayı Antonescu Alman ordusunun desteğiyle kazandı. Ayaklanma sırasında Bükreş'te yahudilere karşı kanlı bir pogrom yapıldı; Demir Muhafız iktidardan uzaklaştırıldı.",
   kaynak:"USHMM 'Romania' https://encyclopedia.ushmm.org/content/en/article/romania : \"The Iron Guard rose against the regime on January 21, 1941. During a three-day civil war, eventually won by Antonescu with support from the German army\"" },
 
-{ t:"1941-01-31",
+{ kimlik:"m-018150", t:"1941-01-31",
   b:"Fransız-Tay Savaşı'nda Japon arabuluculuğuyla ateşkes imzalandı",
   tur:"antlasma",
   onem:3,
@@ -4614,7 +4614,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1945 c. VI d. 946 (6 Ağustos 1945) https://history.state.gov/historicaldocuments/frus1945v06/d946 : 31 Ocak 1941'de Saygon açığında Natori kruvazöründe ateşkes imzalandı (özet); EBSCO Research Starters 'Thai Forces Attack French Troops Near Battambang' https://www.ebsco.com/research-starters/history/thai-forces-attack-french-troops-near-battambang/ : 28 Ocak'ta genel ateşkes ilan edildi (özet)",
   ic_not_d:"28 Ocak (ilan) ile 31 Ocak (imza) iki ayrı adımdır; imza günü tutuldu." },
 
-{ t:"1941-02-25",
+{ kimlik:"m-018153", t:"1941-02-25",
   b:"Şubat Grevi: Amsterdam'da Yahudi tutuklamalarına karşı genel grev",
   tur:"siyaset",
   onem:3,
@@ -4628,7 +4628,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Birkaç yüz genç Yahudi'nin tutuklanıp Buchenwald ve Mauthausen'e gönderilmesi üzerine Hollandalı işçiler 25 Şubat 1941'de genel greve gitti. Alman işgal makamları grevi sert biçimde bastırdı ve ardından Yahudilere yönelik politika ağırlaştı.",
   kaynak:"USHMM 'The Netherlands' https://encyclopedia.ushmm.org/content/en/article/the-netherlands : “led to a general strike by Dutch workers on February 25, 1941. German officials brutally suppressed the strike.”" },
 
-{ t:"1941-03-01",
+{ kimlik:"m-018154", t:"1941-03-01",
   b:"Bulgaristan Üçlü Pakt'a katıldı",
   tur:"diplomasi",
   onem:4,
@@ -4643,7 +4643,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İA 'Bulgaristan': \"B. Filov başkanlığında kurulan hükümet, 1 Mart 1941’de “Üçlü İttifak”a (Almanya, İtalya ve Japonya) girme kararı aldı\" · USHMM '1941 Key Dates' https://encyclopedia.ushmm.org/content/en/article/1941-key-dates : \"Bulgaria follows suit on March 1, 1941\"",
   ic_not_d:"İmza yeri (Viyana) açılan kaynaklarda yazmıyor — yer_kon temsilî; istenirse Sofya'ya çevrilebilir." },
 
-{ t:"1941-03-02",
+{ kimlik:"m-018155", t:"1941-03-02",
   b:"Alman birlikleri Bulgaristan'a girmeye başladı",
   tur:"siyaset",
   onem:3,
@@ -4658,7 +4658,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İA 'Bulgaristan': \"1 Mart 1941’de “Üçlü İttifak”a ... girme kararı aldı ve ertesi gün Alman askerleri Bulgaristan’a gelmeye başladılar\"",
   ic_not_d:"Gün 'ertesi gün' ifadesinden türetildi (1 Mart + 1)." },
 
-{ t:"1941-03-11",
+{ kimlik:"m-018156", t:"1941-03-11",
   b:"Ödünç Verme ve Kiralama (Lend-Lease) Yasası yürürlüğe girdi",
   tur:"siyaset",
   onem:4,
@@ -4673,7 +4673,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"U.S. National Archives, Milestone Documents 'Lend-Lease Act (1941)' https://www.archives.gov/milestone-documents/lend-lease-act : \"Approved, March 11, 1941.\" · OH lend-lease https://history.state.gov/milestones/1937-1945/lend-lease (özet)",
   ic_not_d:"Alıntı WebFetch çıktısından; metnin onay satırı olduğu için tırnak korundu — birleştirmede istenirse (özet)e çevrilebilir." },
 
-{ t:"1941-03-25",
+{ kimlik:"m-018157", t:"1941-03-25",
   b:"Yugoslavya Viyana'da Üçlü Pakt'a katıldı",
   tur:"diplomasi",
   onem:4,
@@ -4687,7 +4687,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Cvetković-Maček hükümeti Viyana'daki Belvedere Sarayı'nda Üçlü Pakt'a katılma protokolünü imzaladı ve Alman birliklerinin Yunanistan'a geçişine izin verdi. Karar Sırbistan ve Karadağ'da büyük tepki doğurdu.",
   kaynak:"TDV İA 'Yugoslavya': \"Viyana’nın Belvedere Kalesi’nde 25 Mart 1941 tarihinde Üçlü Pakta Katılma Protokolü’nü imzaladı\" · USHMM 'Axis Invasion of Yugoslavia' https://encyclopedia.ushmm.org/content/en/article/axis-invasion-of-yugoslavia : \"On March 25, 1941, Yugoslavia joined the Axis\"" },
 
-{ t:"1941-03-26",
+{ kimlik:"m-018158", t:"1941-03-26",
   b:"Keren muharebesi İngilizlerin zaferiyle bitti",
   tur:"savas",
   onem:3,
@@ -4701,7 +4701,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Eritre'deki Keren geçidi çevresindeki çetin muharebe İtalyan savunmasının çökmesiyle sona erdi. Eritre'nin düşüşünün yolu açıldı.",
   kaynak:"Andrew Stewart, 'Forgotten Fights: The Battle of Amba Alagi 1941', The National WWII Museum https://www.nationalww2museum.org/war/articles/battle-amba-alagi-1941 (özet: Keren geçidi muharebesi 26 Mart'a kadar sürdü) · LoC Country Study Ethiopia 20.htm (özet: kuzey harekâtı Şubat-Mart 1941'de Keren muharebesiyle bitti)" },
 
-{ t:"1941-03-27",
+{ kimlik:"m-018159", t:"1941-03-27",
   b:"Belgrad'da askerî darbe: naiplik devrildi, II. Petar tahta çıktı",
   tur:"rejim",
   onem:4,
@@ -4716,7 +4716,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"USHMM 'Axis Invasion of Yugoslavia': \"On March 27, Serb military officers overthrew the regency, placed the 17-year-old King Peter on the throne and denounced the previous government's decision to join the Axis.\" · TDV İA 'Yugoslavya': \"27 Mart sabahında General Dušan Simović başkanlığında yeni bir hükümet kuruldu\"",
   ic_not_d:"TDV 'Ertesi gün hükümet darbesi yapıldı ve 27 Mart sabahında' [TDV: yugoslavya] der (darbe 26/27 gecesi); USHMM ve LoC 27 Mart." },
 
-{ t:"1941-04-03",
+{ kimlik:"m-018161", t:"1941-04-03",
   b:"Başbakan Pál Teleki intihar etti",
   tur:"siyaset",
   onem:2,
@@ -4730,7 +4730,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Aralık 1940'ta Yugoslavya ile 'Ebedî Dostluk' antlaşması imzalayan Başbakan Teleki, Macaristan'ın Yugoslavya'nın işgaline katılmasını önleyemeyince intihar etti. Yerine Almanya'ya yakın László Bárdossy getirildi.",
   kaynak:"LoC Country Study Hungary 'World War II' http://countrystudies.us/hungary/35.htm : \"Unable to prevent the invasion, Teleki committed suicide on April 3.\"" },
 
-{ t:"1941-04-06",
+{ kimlik:"m-018162", t:"1941-04-06",
   b:"Addis Ababa İtalyan işgalinden kurtarıldı",
   tur:"kurtulus",
   onem:4,
@@ -4745,7 +4745,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Andrew Stewart, 'Forgotten Fights: The Battle of Amba Alagi 1941', The National WWII Museum https://www.nationalww2museum.org/war/articles/battle-amba-alagi-1941 (özet: 6 Nisan'da Addis Ababa kurtarılmıştı)",
   ic_not_d:"İmparatorun 5 Mayıs 1941 dönüşü künyede MEVCUT; bu madde ayrı olay (başkentin düşüşü)." },
 
-{ t:"1941-04-09",
+{ kimlik:"m-018165", t:"1941-04-09",
   b:"Alman birlikleri Selanik'e girdi",
   tur:"isgal",
   onem:3,
@@ -4758,7 +4758,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Metaksas hattının çökmesiyle Selanik Alman ordusunun eline geçti; Yunan Makedonyası Selanik'le birlikte Alman işgal bölgesinde kaldı.",
   kaynak:"Yad Vashem, Salonika ders planı https://www.yadvashem.org/education/educational-materials/lesson-plans/salonika.html (arama özeti: «occupied Thessaloniki on 9 April»); USHMM Holocaust in Greece PDF: Alman bölgesi Yunan Makedonyası, Selanik." },
 
-{ t:"1941-04-20",
+{ kimlik:"m-018170", t:"1941-04-20",
   b:"Bulgar ordusu Doğu Makedonya ve Batı Trakya'ya girdi",
   tur:"isgal",
   onem:4,
@@ -4772,7 +4772,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Xanthippi Kotzageorgi, Balkan Studies (https://ojs.lib.uom.gr/index.php/BalkanStudies/article/download/2796/2820): «invasion of the Bulgarian army in the region from 20 April 1941 on»; USHMM Greece: «Bulgaria occupied western Thrace in 1941 in the hope of eventually annexing the territory».",
   ic_not_d:"Vikipedi Bulgar yönetimi 19 Nisan 1941 başlangıcı verir; hakemli makale 20 Nisan, o esas alındı." },
 
-{ t:"1941-04-27",
+{ kimlik:"m-018171", t:"1941-04-27",
   b:"Alman birlikleri Atina'ya girdi",
   tur:"isgal",
   onem:4,
@@ -4785,7 +4785,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Yunan anakarasındaki direniş çökerken öncü Alman motorlu birlikleri Atina'ya direnişsiz girdi; Atina Alman ve İtalyan kuvvetlerinin ortak işgaline girdi.",
   kaynak:"U.S. Army CMH, The German Campaign in the Balkans (Spring 1941), DA Pam 20-260, Part IV https://www.history.army.mil/books/wwii/balkan/20_260_4.htm (arama özetinden: first Germans entered the Greek capital on the morning of 27 April; sayfa açılamadı); USHMM Greece: Germany and Italy jointly occupied Athens." },
 
-{ t:"1944-10-25",
+{ kimlik:"m-018392", t:"1944-10-25",
   b:"Bulgar işgal kuvvetlerinin Yunan topraklarından çekilişi tamamlandı",
   tur:"toprak-kayip",
   onem:3,
@@ -4799,7 +4799,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"«The Usual Bulgarian Stratagems», European History Quarterly 29(3), 1999 (https://library.fes.de/libalt/journals/swetsfulltext/6224173.pdf): «The evacuation was reported complete by 25 October 1944, a day before the fortnight prescribed»; mütareke 28 Ekim 1944.",
   ic_not_d:"Vikipedi 26 Ekim 1944 verir; hakemli makale 25 Ekim, o esas alındı." },
 
-{ t:"1941-04-06",
+{ kimlik:"m-018163", t:"1941-04-06",
   b:"Almanya Bulgaristan üzerinden Yunanistan'ı işgale başladı",
   tur:"isgal",
   onem:5,
@@ -4814,7 +4814,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"USHMM 'Greece' https://encyclopedia.ushmm.org/content/en/article/greece : \"On April 6, 1941, the Germans and Italians, supported by Bulgarian and Hungarian units, attacked\" ve \"By April 28, Axis troops had pacified most of the Greek mainland\"",
   ic_not_d:"Yugoslavya künyesindeki 1941-04-06 maddesi Yugoslavya cephesidir; bu madde Yunan cephesi. Bölge taksiminin günü kaynakta yok (USHMM: 'After the Greeks surrendered'). Girit'in düşüşü TDV'de yalnız 'Mayıs ayında' — yazılmadı." },
 
-{ t:"1941-04-08",
+{ kimlik:"m-018164", t:"1941-04-08",
   b:"Massava limanı İngilizlere teslim oldu",
   tur:"toprak-kayip",
   onem:3,
@@ -4829,7 +4829,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Andrew Stewart, 'Forgotten Fights: The Battle of Amba Alagi 1941', The National WWII Museum https://www.nationalww2museum.org/war/articles/battle-amba-alagi-1941 (özet: Massava limanı 8 Nisan'da 40.000 kişilik garnizonuyla teslim olmuştu)",
   ic_not_d:"Asmara'nın düşüş günü kaynakta yok — yazılmadı." },
 
-{ t:"1941-04-09",
+{ kimlik:"m-018166", t:"1941-04-09",
   b:"Grönland savunma anlaşması: ABD'ye Grönland'da üs hakkı tanındı",
   tur:"antlasma",
   onem:3,
@@ -4844,7 +4844,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1941 vol. II, doc. 37 (Berle memorandumu, 9 Nisan 1941) https://history.state.gov/historicaldocuments/frus1941v02/d37 : “He and Secretary Hull signed the text of the agreement regarding landing fields in Greenland, which had previously been agreed upon.”",
   ic_not_d:"Kopenhag'ın tanımaması FRUS bölüm başlığından: 'refusal by United States to recognize actions of Danish Government deemed to be under German duress' (frus1941v02/ch3). Yer Washington (imza yeri); harita etkisi Grönland'dadır." },
 
-{ t:"1941-04-13",
+{ kimlik:"m-018169", t:"1941-04-13",
   b:"Sovyet-Japon Tarafsızlık Paktı imzalandı",
   tur:"antlasma",
   onem:3,
@@ -4859,7 +4859,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Avalon Project 'Soviet-Japanese Neutrality Pact, April 13, 1941' https://avalon.law.yale.edu/wwii/s1.asp (özet) · LOC Mongolia http://countrystudies.us/mongolia/30.htm : \"Moreover, the Soviets, on the occasion of the April 13, 1941, Soviet-Japanese Neutrality Pact, obtained a commitment from Japan to respect Mongolia's territorial integrity.\"",
   ic_not_d:"Mançukuo'nun karşılıklı tanınması (sınır bildirisi) açılan Avalon sayfasında YOK — paktın dört maddesi var; bildiri ayrı belge. Mançukuo cümlesi yumuşatılabilir ya da taraflardan 'mancukuo' çıkarılabilir. · İkinci tanıklık (DOGU-GD-ASYA): Avalon Project 'Pact of Neutrality Between USSR and Japan' https://avalon.law.yale.edu/wwii/s1.asp ve 'Declaration Regarding Mongolia' https://avalon.law.yale.edu/wwii/s2.asp : Moskova, 13 Nisan 1941 (özet)" },
 
-{ t:"1941-05-01",
+{ kimlik:"m-018172", t:"1941-05-01",
   b:"Echandi-Fernández Antlaşması: Kosta Rika-Panama sınırı kesinleşti",
   tur:"antlasma",
   onem:4,
@@ -4874,7 +4874,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Archivo Nacional de Costa Rica, 'Un momento con la historia — Mayo' https://www.archivonacional.go.cr/index.php/component/content/article/117-un-momento-con-la-historia/317-mayo-2023?Itemid=437 : \"El 01 de mayo de 1941 se firma el Tratado de Límites Echandi Montero-Fernández Jaén\" … \"que establece la frontera definitiva entre Costa Rica y Panamá y pone fin a una prolongada disputa\" (WebFetch çıktısı; özet olarak da okunabilir)",
   ic_not_d:"İmza yeri (San José) ve imzacıların sıfatları yalnız Vikipedi/arama özetinde; Archivo Nacional sayfası yer vermiyor. Sınır hattının adları (Sixaola, Burica) kaynakta yok — genel bilgi; haritaya işlenecekse hat ayrıca kaynaklanmalı. Tür: iki taraf için de 'toprak' kesinleşmesi — 'toprak-kazanc' etiketi yaklaşık." },
 
-{ t:"1941-05-09",
+{ kimlik:"m-018175", t:"1941-05-09",
   b:"Tokyo Barış Sözleşmesi: Fransa Laos ve Kamboçya'dan toprakları Tayland'a bıraktı",
   tur:"toprak-kazanc",
   onem:4,
@@ -4889,7 +4889,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1945 c. VI d. 946 https://history.state.gov/historicaldocuments/frus1945v06/d946 : 9 Mayıs 1941'de Tokyo'da Fransa ile Tayland arasında barış sözleşmesi; 11 Mart 1941 protokolü Japon Dışişleri'nde imzalandı (özet); EBSCO 'Thai Forces Attack French Troops Near Battambang' https://www.ebsco.com/research-starters/history/thai-forces-attack-french-troops-near-battambang/ : Mekong'un batısındaki Laos toprakları ve iki batı Kamboçya eyaleti (özet)",
   ic_not_d:"Eyalet adları (Battambang, Siem Reap) FRUS 1946 c. VIII d. 867 ve arama özetinden; LoC CS Thailand 'Mart 1941'de 54.000 km² Laos toprağı' der." },
 
-{ t:"1941-05-18",
+{ kimlik:"m-018176", t:"1941-05-18",
   b:"Roma Antlaşmaları: Dalmaçya kıyısının büyük kısmı İtalya'ya bırakıldı",
   tur:"toprak-kayip",
   onem:4,
@@ -4904,7 +4904,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Journal of Military and Strategic Studies 14/1 (2011), N. G. Virtue, 'Occupation Duty in the Dysfunctional Coalition' https://jmss.org/article/download/58010/43657/157857 : \"The Independent State of Croatia was formally created by the Rome Agreements of 18 May 1941\" ve \"the Croats were forced to accept the Italian annexation of large tracts of land along the Dalmatian coast, including Split, Croatia’s second city.\"",
   ic_not_d:"TDV 'Yugoslavya' Split, Šibenik ve adaların İtalya'ya geçtiğini tarih vermeden yazar." },
 
-{ t:"1941-05-19",
+{ kimlik:"m-018177", t:"1941-05-19",
   b:"Aosta Dükü Amba Alagi'de teslim oldu, örgütlü İtalyan direnişi bitti",
   tur:"toprak-kayip",
   onem:4,
@@ -4919,7 +4919,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Andrew Stewart, 'Forgotten Fights: The Battle of Amba Alagi 1941', The National WWII Museum https://www.nationalww2museum.org/war/articles/battle-amba-alagi-1941 (özet: 19 Mayıs saat 11.00'de yaklaşık 5.000 kişilik garnizon silah bıraktı) · Hansard HC 20 May 1941 'War Situation' https://api.parliament.uk/historic-hansard/commons/1941/may/20/war-situation (özet: Amba Alagi zaferi Aosta Dükü ve kalan bütün kuvvetlerin teslimiyle sonuçlandı, büyük örgütlü İtalyan direnişi sona erdi)",
   ic_not_d:"Gondar teslimi (1941-11-27, NWW2M) künyede 1941-11-30 olarak MEVCUT — yazılmadı. ÇELİŞKİ: LoC Ethiopia 20.htm Gondar teslimini Ocak 1942 verir." },
 
-{ t:"1941-06-08",
+{ kimlik:"m-018179", t:"1941-06-08",
   b:"İngiliz ve Hür Fransız kuvvetleri Suriye ve Lübnan'ı Vichy'den aldı",
   tur:"isgal",
   onem:4,
@@ -4934,7 +4934,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Office of the Historian, FRUS 1941 Vol. III doc. 769 (Kirk, Kahire, 8 Haziran 1941) https://history.state.gov/historicaldocuments/frus1941v03/d769 : \"The following is the text of a proclamation to be made by General Catroux on entering Syria this morning accompanied by a supporting declaration by the British Ambassador\" · FRUS 1941 Vol. III doc. 771 (Leahy, Vichy, 8 Haziran 1941) https://history.state.gov/historicaldocuments/frus1941v03/d771 : \"Syrian territory was attacked this morning on the Nerdjayoun front south of the Djebeldruze\" · UK Parliament Hansard, Commons 10 June 1941 https://api.parliament.uk/historic-hansard/commons/1941/jun/10/defence-of-crete : \"Now I come to the operations which have begun in Syria.\"",
   ic_not_d:"Gün iki bağımsız FRUS telgrafından (Kahire ve Vichy kaynaklı, ikisi de 8 Haziran 1941 tarihli, 'this morning'). Akkâ mütarekesinin günü bulunamadı. Catroux bildirisinin bağımsızlık vaadi FRUS 769'daki metinden özetlendi." },
 
-{ t:"1941-06-18",
+{ kimlik:"m-018180", t:"1941-06-18",
   b:"Türk-Alman Saldırmazlık Paktı imzalandı",
   tur:"antlasma",
   onem:3,
@@ -4949,7 +4949,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'TÜRKİYE' https://islamansiklopedisi.org.tr/turkiye : \"Aksine kısa bir süre sonra Türk-Alman Saldırmazlık Paktı imzalandı (18 Haziran 1941).\"",
   ic_not_d:"'Dört gün önce' ifadesi 22 Haziran 1941 Barbarossa'ya göre hesaplandı; Barbarossa günü bu kaynakta yok (yardımcı bilgi)." },
 
-{ t:"1941-06-22",
+{ kimlik:"m-018181", t:"1941-06-22",
   b:"Romanya SSCB'ye savaş açtı; Besarabya ve Kuzey Bukovina geri alındı",
   tur:"savas",
   onem:4,
@@ -4964,7 +4964,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Romania 22.htm : \"On June 22, 1941, German armies with Romanian support attacked the Soviet Union.\" · USHMM 'Romania': \"Following the invasion of the Soviet Union, Romania reannexed Bessarabia and northern Bukovina\"",
   ic_not_d:"Besarabya'nın yeniden ilhakının ve Transnistria'nın kuruluşunun GÜNÜ açılan kaynaklarda yok (USHMM: 'July and August 1941'). Toprak kırılması için ayrı gün aranmalı." },
 
-{ t:"1941-06-22",
+{ kimlik:"m-018182", t:"1941-06-22",
   b:"Almanya Sovyetler Birliği'ne saldırdı (Barbarossa Harekâtı)",
   tur:"savas",
   onem:5,
@@ -4979,7 +4979,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"USHMM Holocaust Encyclopedia 'Invasion of the Soviet Union, June 1941' https://encyclopedia.ushmm.org/content/en/article/invasion-of-the-soviet-union-june-1941 : \"Nazi Germany launched a surprise attack against the Soviet Union, its ally in the war against Poland.\" · LOC Lithuania http://countrystudies.us/lithuania/3.htm : \"Germany interrupted the Stalinist terror by attacking the Soviet Union on June 22, 1941.\"",
   ic_not_d:"Mihver ortaklarının (Finlandiya 26 Haziran, Romanya, İtalya, Macaristan) katılım günleri farklıdır; tarafa yazıldılar ama günleri bu maddede ölçülmedi. Finlandiya savaş ilanı: LOC 'war was declared on June 26'. · İkinci tanıklık (ORTA-AVRUPA): USHMM '1941: Key Dates' https://encyclopedia.ushmm.org/content/en/article/1941-key-dates : \"June 22 Nazi Germany invades the Soviet Union in \"Operation Barbarossa.\"\"" },
 
-{ t:"1941-06-26",
+{ kimlik:"m-018185", t:"1941-06-26",
   b:"Devam Savaşı: Finlandiya Sovyetler Birliği'ne savaş ilan etti",
   tur:"savas",
   onem:5,
@@ -4993,7 +4993,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Almanya'nın SSCB'ye saldırısının ardından Sovyet hava saldırıları Finlandiya hükûmetine gerekçe verdi ve 26 Haziran 1941'de savaş ilan edildi. Fin ordusu Ağustos sonunda 1939 sınırlarına ulaştı, Aralık'ta Leningrad yakınlarına ve Svir Irmağı'na kadar ilerledi.",
   kaynak:"LoC Country Studies, 'Finland — The Continuation War' http://countrystudies.us/finland/20.htm : Sovyet hava saldırıları gerekçe oldu, savaş 26 Haziran'da ilan edildi; Ağustos 1941 sonunda eski sınıra, Aralık 1941'de Svir'e ulaşıldı (özet)" },
 
-{ t:"1941-07-07",
+{ kimlik:"m-018189", t:"1941-07-07",
   b:"Amerikan kuvvetleri İzlanda'ya geldi, adanın korunmasını üstlenmeye başladı",
   tur:"isgal",
   onem:3,
@@ -5007,7 +5007,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"1 Temmuz 1941'de mesaj teatisiyle kurulan savunma anlaşması uyarınca ilk Amerikan birlikleri 7 Temmuz 1941'de İzlanda'ya ulaştı. ABD henüz savaşa girmemişken İngiliz kuvvetlerini destekleyip zamanla onların yerini aldı; Althing anlaşmayı 10 Temmuz'da onayladı.",
   kaynak:"OH 'Iceland' https://history.state.gov/countries/iceland : “occupied Iceland on July 7, 1941.” · Government of Iceland https://www.government.is/ministries/diplomatic-missions/washington-d-c-united-states-of-america/iceland-and-the-us/ : “concluded by a Exchange of Messages July 1, 1941. This agreement was ratified by the Parliament of Iceland on July 10, 1941”" },
 
-{ t:"1941-07-23",
+{ kimlik:"m-018195", t:"1941-07-23",
   b:"Peru Ekvador'u işgal etti: El Oro ili Peru ordusunun eline geçti",
   tur:"isgal",
   onem:4,
@@ -5022,7 +5022,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"International Boundary Study No. 172 https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs172.pdf : \"Alleging Ecuadorean incursions, the Peruvian military took the bit in its teeth and on July 23, 1941, launched a full-scale invasion of Ecuador.\" · Encyclopedia.com 'Zarumilla, Battle of' (özet)",
   ic_not_d:"ÇELİŞKİ: LoC Country Studies (Ecuador) 'the July 5 Peruvian invasion' diyor (sınır çatışmalarının başlangıcı olabilir); IBS 172 tam ölçekli işgali 23 Temmuz'a, ELAHC Zarumilla'yı 25 Temmuz'a koyuyor. İŞGAL künye öldürmez; El Oro Ekvador künyesinde kalır, işgal olarak işlenmeli." },
 
-{ t:"1941-08-14",
+{ kimlik:"m-018198", t:"1941-08-14",
   b:"Atlantik Bildirgesi: Roosevelt ve Churchill savaş sonrası ilkeleri açıkladı",
   tur:"diplomasi",
   onem:3,
@@ -5037,7 +5037,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"OH 'The Atlantic Conference & Charter, 1941' https://history.state.gov/milestones/1937-1945/atlantic-conf : görüşme 9-10 Ağustos, bildirge 14 Ağustos 1941 (özet) · Avalon 'Atlantic Charter' https://avalon.law.yale.edu/wwii/atlantic.asp",
   ic_not_d:"Avalon metni ayrıca açılmadı; yalnız dizinde görüldü — dayanak OH. · İkinci tanıklık (BATI-KUZEY-AVRUPA): Avalon, 'Atlantic Charter' https://avalon.law.yale.edu/wwii/atlantic.asp : tarih 14 Ağustos 1941, imzacılar Roosevelt ve Churchill (özet)" },
 
-{ t:"1941-08-25",
+{ kimlik:"m-018202", t:"1941-08-25",
   b:"İngiliz ve Sovyet birlikleri İran'ı işgal etti",
   tur:"isgal",
   onem:4,
@@ -5051,7 +5051,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'İRAN' https://islamansiklopedisi.org.tr/iran : \"Şahın reddetmesi üzerine 25 Ağustos 1941’de İngiliz ve Rus askerî birlikleri İran’ı işgal ederek şahı tahttan indirdiler.\"",
   ic_not_d:"Z7 (ZAMAN-Z7-1008) ekledi. Tahttan çekilme ayrı madde olarak künye-içi kronolojide var (iran 1941-09-16) — mükerrer değil, işgal günü o maddeden 22 gün önce. Haritada işgal bölgeleri (`isg:`) bugün YOK: madde, Z5'in 1941 işgal kırılmasını bekler (2t isg aynası yok — SONRA1923-KAPI-EVREN-1004 §3)." },
 
-{ t:"1941-10-10",
+{ kimlik:"m-018213", t:"1941-10-10",
   b:"Lüksemburg nüfus sayımı: halk Alman kimliğini reddetti",
   tur:"siyaset",
   onem:2,
@@ -5065,7 +5065,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"İşgalciler ilhakı meşrulaştırmak için milliyet, etnik köken ve dil soran bir sayım düzenledi. Halkın önemli bölümü 'Lüksemburglu' yanıtı verince ya da soruları boş bırakınca Alman sivil idaresi formların toplanmasını iptal etti. Gün bugün Ulusal Anma Günü olarak anılır.",
   kaynak:"Luxembourg hükûmeti, 'The Second World War' https://luxembourg.public.lu/en/society-and-culture/history/second-world-war.html : “To this day, the census day on 10 October 1941 is celebrated as National Commemoration Day .”" },
 
-{ t:"1941-11-24",
+{ kimlik:"m-018216", t:"1941-11-24",
   b:"Terezín'de Theresienstadt gettosu kuruldu",
   tur:"siyaset",
   onem:3,
@@ -5079,7 +5079,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Alman makamları Protektora'daki Terezín garnizon kasabasında Theresienstadt gettosunu kurdu; aynı gün Prag'dan ilk 342 Çek Yahudisi geldi. Getto Çek Yahudilerinin toplu sürgününde bir geçiş noktası oldu.",
   kaynak:"USHMM 'Theresienstadt' https://encyclopedia.ushmm.org/content/en/article/theresienstadt : \"The ghetto was officially established on November 24, 1941. That day, the first 342 Czech Jews arrived at Theresienstadt from Prague.\"" },
 
-{ t:"1941-12-06",
+{ kimlik:"m-018218", t:"1941-12-06",
   b:"Kızıl Ordu Moskova önünde karşı taarruza geçti",
   tur:"savas",
   onem:3,
@@ -5094,7 +5094,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"USHMM Holocaust Encyclopedia 'Invasion of the Soviet Union, June 1941' https://encyclopedia.ushmm.org/content/en/article/invasion-of-the-soviet-union-june-1941 : \"The Soviet Union launched a major offensive against the center of the front. This drove the Germans back from Moscow in chaos.\" (6 Aralık 1941)",
   ic_not_d:"Alıntı WebFetch özetinden; günün (6 Aralık) sayfada yazılı olduğu özetleyicinin bildirimidir." },
 
-{ t:"1941-12-07",
+{ kimlik:"m-018219", t:"1941-12-07",
   b:"Pearl Harbor baskını; ertesi gün ABD Japonya'ya savaş ilan etti",
   tur:"savas",
   onem:5,
@@ -5109,7 +5109,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"OH 'Japan, China, the United States and the Road to Pearl Harbor, 1937–41' https://history.state.gov/milestones/1937-1945/pearl-harbor : baskın 7 Aralık 1941, ertesi gün savaş ilanı (özet) · Avalon 'Declarations of a State of War with Japan, Germany, and Italy' https://avalon.law.yale.edu/subject_menus/decmenu.asp : Japonya ile savaş hâli 8 Aralık 1941 (özet)",
   ic_not_d:"Japonya grubu aynı olayı yazmış olabilir — mükerrer denetimi. Orta Amerika ülkelerinin tek tek savaş ilan günleri akademik kaynakta doğrulanamadı; ayrı madde yazılmadı. · İkinci tanıklık (DOGU-GD-ASYA): OH Milestones 'Road to Pearl Harbor' https://history.state.gov/milestones/1937-1945/pearl-harbor : Japon uçakları 7 Aralık 1941'de Pearl Harbor'daki ABD filosunu bombaladı (özet); USHMM https://encyclopedia.ushmm.org/content/en/article/world-war-ii-in-the-pacific (özet)" },
 
-{ t:"1941-12-07",
+{ kimlik:"m-018220", t:"1941-12-07",
   b:"İngiltere Finlandiya, Macaristan ve Romanya'ya savaş ilan etti",
   tur:"savas",
   onem:3,
@@ -5124,7 +5124,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Hansard, 'Finland, Hungary and Rumania' (HC Deb 10 Dec 1941) https://api.parliament.uk/historic-hansard/commons/1941/dec/10/finland-hungary-and-rumania : savaş ilanı '7 Aralık gece yarısından bir dakika sonra, GMT' itibarıyla; ültimatom 28 Kasım, süre 5 Aralık (özet)",
   ic_not_d:"Bazı kaynaklar 6 Aralık der; Hansard metni 7 Aralık 00.01 GMT verir. 'ABD savaşa girmedi' LoC 20.htm'den." },
 
-{ t:"1941-12-08",
+{ kimlik:"m-018221", t:"1941-12-08",
   b:"Japonya Filipinler'e saldırdı",
   tur:"savas",
   onem:4,
@@ -5139,7 +5139,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Studies 'Philippines — World War II' http://countrystudies.us/philippines/21.htm : Japonya 8 Aralık 1941'de Pearl Harbor'dan on saat sonra Filipinler'e saldırdı (özet); EBSCO 'Japan Invades the Philippines' https://www.ebsco.com/research-starters/history/japan-invades-philippines/ : 24 Aralık'a kadar Luzon'un çoğu alındı, 23 Aralık'ta Bataan-Corregidor'a çekilme emri (özet)",
   ic_not_d:"yer_kon ilk hava saldırısının hedefi (Clark sahası) yakınına konuldu; kaynakta belirli yer okunmadı." },
 
-{ t:"1941-12-08",
+{ kimlik:"m-018222", t:"1941-12-08",
   b:"İngiltere, Malaya ve Hong Kong saldırıları üzerine Japonya'ya savaş ilan etti",
   tur:"savas",
   onem:4,
@@ -5153,7 +5153,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Japon kuvvetlerinin 7 Aralık akşamı Malaya kıyısına çıkarma girişimi ve Singapur ile Hong Kong'u bombalaması üzerine İngiltere 8 Aralık'ta Japonya'ya savaş ilan etti. Savaş böylece Güneydoğu Asya'daki İngiliz sömürgelerine yayıldı.",
   kaynak:"Hansard, 'Prime Minister's Declaration' (HC Deb 8 Dec 1941) https://api.parliament.uk/historic-hansard/commons/1941/dec/08/prime-ministers-declaration : Japon kuvvetlerinin Malaya'ya çıkarma girişimi ve Singapur-Hong Kong bombardımanı; savaş bildirimi aynı gün (özet)" },
 
-{ t:"1941-12-08",
+{ kimlik:"m-018223", t:"1941-12-08",
   b:"Japonya Tayland'a girdi; Phibun direnişi durdurup geçiş izni verdi",
   tur:"isgal",
   onem:4,
@@ -5168,7 +5168,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Studies 'Thailand — World War II' http://countrystudies.us/thailand/21.htm : 8 Aralık 1941'de Chumphon'da birkaç saatlik çatışmanın ardından (özet)",
   ic_not_d:"İşgal künye öldürmez; Tayland bağımsız devlet olarak sürdü." },
 
-{ t:"1941-12-11",
+{ kimlik:"m-018224", t:"1941-12-11",
   b:"Almanya ve İtalya ABD'ye savaş ilan etti; ABD karşılık verdi",
   tur:"savas",
   onem:4,
@@ -5183,7 +5183,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Avalon 'German Declaration of War with the United States : December 11, 1941' https://avalon.law.yale.edu/wwii/gerdec41.asp (özet) · Avalon decmenu: Declaration of State of War with Germany / with Italy, Dec. 11, 1941 https://avalon.law.yale.edu/subject_menus/decmenu.asp (özet)",
   ic_not_d:"Almanya/İtalya grubu da yazmış olabilir — mükerrer denetimi. · İkinci tanıklık (ORTA-AVRUPA): USHMM '1941: Key Dates' https://encyclopedia.ushmm.org/content/en/article/1941-key-dates : \"December 11 Germany and Italy declare war on the United States.\" · Avalon 'German Declaration of War with the United States : December 11, 1941' https://avalon.law.yale.edu/wwii/gerdec41.asp · OH 'Italy' https://history.state.gov/countries/italy : \"the American Embassy in Rome was closed on December 11, 1941, after Italy declared war on the United States.\"" },
 
-{ t:"1941-12-12",
+{ kimlik:"m-018225", t:"1941-12-12",
   b:"Romanya ABD'ye savaş ilân etti",
   tur:"savas",
   onem:2,
@@ -5197,7 +5197,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Almanya'nın ABD'ye savaş ilânının ardından Romanya da ABD'ye savaş ilân etti ve diplomatik ilişkiler kesildi.",
   kaynak:"Office of the Historian 'Romania' https://history.state.gov/countries/romania : \"Diplomatic relations were severed when Romania declared war on the United States on December 12, 1941.\"" },
 
-{ t:"1941-12-13",
+{ kimlik:"m-018226", t:"1941-12-13",
   b:"Bulgaristan ABD ve İngiltere'ye savaş ilân etti",
   tur:"savas",
   onem:2,
@@ -5212,7 +5212,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Office of the Historian 'Bulgaria' https://history.state.gov/countries/bulgaria : \"Bulgaria declared war on the United States on December 13, 1941.\" · LoC Country Study Bulgaria 19.htm (özet: İngiltere ve ABD'ye savaş ilânı)",
   ic_not_d:"İngiltere'ye ilânın günü OH'da yok; LoC yalnız sırayı verir." },
 
-{ t:"1941-12-13",
+{ kimlik:"m-018227", t:"1941-12-13",
   b:"Macaristan ABD'ye savaş ilân etti",
   tur:"savas",
   onem:2,
@@ -5227,7 +5227,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Office of the Historian 'Hungary' https://history.state.gov/countries/hungary : \"Hungary severed diplomatic relations with the United States on December 11, 1941. A declaration of war followed on December 13.\"",
   ic_not_d:"SSCB'ye karşı savaşa girişin günü LoC'de yok ('June 1941') — ayrı madde yazılmadı." },
 
-{ t:"1941-12-21",
+{ kimlik:"m-018228", t:"1941-12-21",
   b:"Tayland ile Japonya Bangkok'ta ittifak antlaşması imzaladı",
   tur:"antlasma",
   onem:3,
@@ -5241,7 +5241,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Phibun hükûmeti Japonya ile Bangkok'ta ittifak antlaşması imzaladı. Tayland Japonya'nın Güneydoğu Asya savaşında resmî müttefiki oldu.",
   kaynak:"FRUS 1942 c. I d. 803 (19 Ocak 1942 aide-mémoire) https://history.state.gov/historicaldocuments/frus1942v01/d803 : Tay-Japon ittifak antlaşması, dipnot: Bangkok'ta 21 Aralık 1941'de imzalandı (özet)" },
 
-{ t:"1942-01-01",
+{ kimlik:"m-018229", t:"1942-01-01",
   b:"Birleşmiş Milletler Beyannamesi: Mihver'e karşı 26 devlet Washington'da imzaladı",
   tur:"antlasma",
   onem:4,
@@ -5256,7 +5256,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Avalon Project 'Declaration by the United Nations, January 1, 1942' https://avalon.law.yale.edu/20th_century/decade03.asp : 26 imzacı listesi (özet) · OH 'The Formation of the United Nations, 1945' https://history.state.gov/milestones/1937-1945/un (özet)",
   ic_not_d:"Polonya künyesi (polonya) 1939-10-06'da bittiği için taraflara yazılmadı; metinde anıldı." },
 
-{ t:"1942-01-01",
+{ kimlik:"m-018230", t:"1942-01-01",
   b:"Bahreyn'de Şeyh Hamed öldü, Selmân b. Hamed emir oldu",
   tur:"hanedan",
   onem:2,
@@ -5271,7 +5271,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'BAHREYN' https://islamansiklopedisi.org.tr/bahreyn — emîr ailesi cetveli: \"Hamed (ö. 1942) Selmân (ö. 1961)\"",
   ic_not_d:"Cetvel yalnız yıl veriyor; tahta çıkış çıkarımdır." },
 
-{ t:"1942-01-01",
+{ kimlik:"m-018231", t:"1942-01-01",
   b:"İngiliz-Habeş antlaşması Habeşistan'ın egemenliğini yeniden tanıdı",
   tur:"antlasma",
   onem:3,
@@ -5286,7 +5286,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Study Ethiopia 20.htm http://countrystudies.us/ethiopia/20.htm (özet: geçici İngiliz-Habeş düzenlemesi Ocak 1942'de askerî sözleşme içeren yeni antlaşmayla değiştirildi)",
   ic_not_d:"Kaynak yalnız AY veriyor (Ocak 1942); kural gereği t=1942-01-01. 'bağımsız devlet olarak yeniden tanındı' ifadesi kaynağın özetinde açıkça yok — editör yumuşatabilir." },
 
-{ t:"1942-01-02",
+{ kimlik:"m-018233", t:"1942-01-02",
   b:"Japonlar açık şehir ilan edilen Manila'yı işgal etti",
   tur:"isgal",
   onem:4,
@@ -5301,7 +5301,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Studies 'Philippines — World War II' http://countrystudies.us/philippines/21.htm : Manila 2 Ocak 1942'de Japonlarca işgal edildi (özet)",
   ic_not_d:"ÇELİŞKİ: Encyclopedia of Western Colonialism since 1450 (encyclopedia.com 'Southeast Asia, Japanese Occupation of') '4 Ocak 1942'ye kadar' der; Country Studies günü tutuldu." },
 
-{ t:"1942-01-23",
+{ kimlik:"m-018234", t:"1942-01-23",
   b:"Japonya, Avustralya mandası Yeni Gine'nin başkenti Rabaul'u işgal etti",
   tur:"isgal",
   onem:4,
@@ -5316,7 +5316,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Australian War Memorial 'Fall of Rabaul' https://www.awm.gov.au/articles/blog/fallofrabaul : Japon birlikleri 23 Ocak 1942 sabaha karşı çıktı; Rabaul Avustralya Yeni Gine Manda Toprağı'nın başkenti (özet)",
   ic_not_d:"İŞGAL maddesidir, künye öldürmez. Manda toprağı ayrı künye olarak yoksa işgal katmanı avustralya kimliği üzerinden işlenmeli." },
 
-{ t:"1942-01-25",
+{ kimlik:"m-018235", t:"1942-01-25",
   b:"Tayland İngiltere ve ABD'ye savaş ilan etti",
   tur:"savas",
   onem:3,
@@ -5330,7 +5330,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Japon baskısıyla Phibun hükûmeti İngiltere ve ABD'ye savaş ilan etti. İngiltere karşılık olarak Tayland'la savaş hâline girdi; ABD ilanı görmezden gelmeyi seçti.",
   kaynak:"FRUS 1942 c. I d. 804 (Berle memorandumu, 28 Ocak 1942) https://history.state.gov/historicaldocuments/frus1942v01/d804 : Tayland'ın savaş ilanı 25 Ocak, resmî bildirim 2 Şubat; Roosevelt görmezden gelmeyi onayladı (özet); FRUS 1945 c. VI d. 921 : İngiltere ile Tayland arasında savaş hâli var, ABD ilan etmedi (özet)" },
 
-{ t:"1942-01-28",
+{ kimlik:"m-018236", t:"1942-01-28",
   b:"Rio Konferansı: Brezilya, Peru, Ekvador, Paraguay ve Uruguay Mihver'le ilişkileri kesti",
   tur:"diplomasi",
   onem:3,
@@ -5345,7 +5345,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Library of Congress Research Guides, 'Brazil in World War II' https://guides.loc.gov/brazil-us-relations/brazil-world-war-ii (özet) · Encyclopedia.com 'Rio Conference (1942)' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/rio-conference-1942 (özet)",
   ic_not_d:"ÇELİŞKİ: ELAHC 'Rio Conference' Arjantin ve Şili'nin ilişkiyi 1943 ve 1945'te kestiğini yazıyor; FRUS (Ríos'un mektubu) Şili için 20 Ocak 1943, OH Arjantin için 26 Ocak 1944 veriyor → ELAHC'deki sıralama hatalı görünüyor." },
 
-{ t:"1942-01-29",
+{ kimlik:"m-018238", t:"1942-01-29",
   b:"Rio Protokolü: Ekvador tartışmalı Amazon topraklarının büyük kısmını Peru'ya bıraktı",
   tur:"antlasma",
   onem:5,
@@ -5360,7 +5360,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"International Boundary Study No. 172 https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs172.pdf : \"PROTOCOL BETWEEN PERU AND ECUADOR (SIGNED ALSO BY REPRESENTATIVES OF THE UNITED STATES OF AMERICA, ARGENTINA, BRAZIL, AND CHILE) Signed at Rio de Janeiro, January 29, 1942.\" · Encyclopedia.com 'Ecuador–Peru Boundary Disputes' (özet)",
   ic_not_d:"Alan rakamları ELAHC'den (özet). Ecuador daha sonra (1960) protokolü tanımadı — kuşak dışı." },
 
-{ t:"1942-02-01",
+{ kimlik:"m-018239", t:"1942-02-01",
   b:"Almanlar Vidkun Quisling'i Norveç başbakanı yaptı",
   tur:"rejim",
   onem:4,
@@ -5375,7 +5375,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Encyclopedia of World Biography (encyclopedia.com), 'Vidkun Quisling' https://www.encyclopedia.com/people/history/scandinavian-history-biographies/vidkun-quisling : “The Germans installed Quisling as prime minister on February 1, 1942.” · USHMM 'Norway' https://encyclopedia.ushmm.org/content/en/article/norway : “King Haakon VII and the Norwegian government escaped to London.”",
   ic_not_d:"Aynı encyclopedia.com maddesi Quisling'i 25 Eylül 1940'ta 'sole head of Norway' yaptığını yazar — bu hatalı/abartılı görünür (o gün Terboven'in komiserler konseyi kuruldu); o bilgi KULLANILMADI." },
 
-{ t:"1942-02-16",
+{ kimlik:"m-018240", t:"1942-02-16",
   b:"ABD, Yeni Zelanda'yı dış ilişkilerinde özerk bağımsız devlet olarak tanıdı",
   tur:"diplomasi",
   onem:3,
@@ -5389,7 +5389,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Yeni Zelanda'nın ilk Washington elçisi Walter Nash'in güven mektubunu Başkan Roosevelt'e sunmasıyla ABD, Yeni Zelanda'yı dış ilişkilerini kendi yöneten bağımsız devlet olarak tanıdı. Yeni Zelanda Westminster Statüsü'nü ancak 1947'de benimsedi; savaş, dış temsilde özerkliği bundan önce fiilen getirdi.",
   kaynak:"OH 'New Zealand — Countries' https://history.state.gov/countries/new-zealand : 16 Şubat 1942 Nash güven mektubu, bağımsız devlet olarak tanıma (özet) · Encyclopedia.com (Worldmark) 'New Zealand' : Statü 1947'de benimsendi (özet)" },
 
-{ t:"1942-02-19",
+{ kimlik:"m-018241", t:"1942-02-19",
   b:"Japon uçakları Darwin'i bombaladı: Avustralya anakarasına ilk saldırı",
   tur:"savas",
   onem:3,
@@ -5403,7 +5403,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Dört Japon uçak gemisinden kalkan 188 uçak, gemilerle dolu Darwin limanına saldırdı; aynı gün ikinci bir baskın daha yapıldı. Bunlar Darwin bölgesine yapılan 64 hava saldırısının ilk ikisiydi; Avustralya anakarası ilk kez doğrudan saldırıya uğradı.",
   kaynak:"Australian War Memorial 'Darwin Air Raids' https://www.awm.gov.au/articles/encyclopedia/air_raids/darwin : 19 Şubat 1942, 188 uçak; 64 baskının ilk ikisi (özet)" },
 
-{ t:"1942-02-21",
+{ kimlik:"m-018242", t:"1942-02-21",
   b:"Uruguay'da Baldomir'in 'iyi darbesi': meclis kapatıldı, anayasa değişikliğine gidildi",
   tur:"rejim",
   onem:3,
@@ -5417,7 +5417,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Cumhurbaşkanı Alfredo Baldomir Mart seçimlerini erteleyip Genel Meclis'i dağıttı ve yerine Devlet Konseyi kurdu; amaç Terra-Herrera döneminin Senato paylaşımını kaldırmaktı. 19 Kasım 1942'de kabul edilen değişiklik tam anayasal demokrasiyi geri getirdi.",
   kaynak:"Encyclopedia.com — 'Baldomir, Alfredo (1894–1948)' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/baldomir-alfredo-1894-1948 (özet) · LoC Country Studies http://countrystudies.us/uruguay/15.htm (özet)" },
 
-{ t:"1942-02-26",
+{ kimlik:"m-018243", t:"1942-02-26",
   b:"Paria Körfezi Antlaşması: Venezuela ile Britanya deniz altı alanlarını paylaştı",
   tur:"antlasma",
   onem:2,
@@ -5432,7 +5432,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"US Dept. of State, Office of the Geographer, Limits in the Seas No. 11 'Continental Shelf Boundary: Trinidad and Tobago – Venezuela' http://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ls011.pdf (özet)",
   ic_not_d:"PDF taranmış (OCR hatalı) — alıntı verilmedi. 'İlk' niteliği arama özetinde geçti, PDF'te okunmadı → d'de ihtiyatla 'ilklerden' yazıldı. Kara toprağı değişmez." },
 
-{ t:"1942-03-26",
+{ kimlik:"m-018245", t:"1942-03-26",
   b:"Slovak makamları Yahudilerin toplu sürgününe başladı",
   tur:"siyaset",
   onem:3,
@@ -5447,7 +5447,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"USHMM '1942: Key Dates' https://encyclopedia.ushmm.org/content/en/article/1942-key-dates : \"March 26 Slovak authorities begin systematic deportations of Jews from Slovakia. Between March and October 1942, Slovak authorities deport nearly 58,000 Slov[ak Jews]\"",
   ic_not_d:"İlk trenin kalkış yeri kaynak satırında yok; yer_kon temsilî." },
 
-{ t:"1942-03-31",
+{ kimlik:"m-018246", t:"1942-03-31",
   b:"ABD ile Liberya savunma antlaşması imzaladı",
   tur:"antlasma",
   onem:3,
@@ -5461,7 +5461,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Monrovia'da imzalanan savunma antlaşmasıyla Amerikan birlikleri Liberya'ya geldi. Hava alanı, liman ve yol inşaatı ABD finansmanıyla yapıldı; Liberya ordusunun eğitimi Amerikan subaylarına bırakıldı.",
   kaynak:"FRUS 1942 vol. IV, No. 451, The Chargé in Liberia (Wharton) to the Secretary of State, Monrovia 31 Mart 1942 https://history.state.gov/historicaldocuments/frus1942v04/d451 (özet: 'antlaşma bugün imzalandı'; metin Executive Agreement Series No. 275) · TDV 'LİBERYA' https://islamansiklopedisi.org.tr/liberya : \"1942’de iki devlet arasında imzalanan bir savunma antlaşmasından sonra Amerikan birlikleri ülkeye geldi.\"" },
 
-{ t:"1942-04-09",
+{ kimlik:"m-018247", t:"1942-04-09",
   b:"Bataan'daki Amerikan-Filipin kuvvetleri teslim oldu",
   tur:"savas",
   onem:3,
@@ -5475,7 +5475,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Bataan yarımadasında direnen Amerikan ve Filipin birlikleri teslim oldu. Esir alınan yaklaşık 80.000 asker 'Ölüm Yürüyüşü'ne sürüldü.",
   kaynak:"EBSCO 'Japan Invades the Philippines' https://www.ebsco.com/research-starters/history/japan-invades-philippines/ : Bataan'daki birlikler 9 Nisan sabahı teslim oldu (özet); LoC Country Studies Philippines http://countrystudies.us/philippines/21.htm : 80.000 esir, Ölüm Yürüyüşü (özet)" },
 
-{ t:"1942-04-18",
+{ kimlik:"m-018248", t:"1942-04-18",
   b:"Cooke-Zevada anlaşması: Meksika kamulaştırılan petrol için tazminata bağlandı",
   tur:"antlasma",
   onem:2,
@@ -5489,7 +5489,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"ABD ve Meksika hükûmetleri, Meksika'nın Jersey Standard ve Socal dahil ABD şirketlerine yaklaşık 29 milyon dolar tazminat ödemesini öngören anlaşmayı imzaladı; 1938 kamulaştırmasının yol açtığı ihtilaf savaş işbirliği içinde kapandı.",
   kaynak:"OH 'Mexican Expropriation of Foreign Oil, 1938' https://history.state.gov/milestones/1937-1945/mexican-oil : 18 Nisan 1942 Cooke-Zevada, ~29 milyon $ (özet)" },
 
-{ t:"1942-04-27",
+{ kimlik:"m-018249", t:"1942-04-27",
   b:"ABD İzlanda'daki komutayı tamamen devraldı",
   tur:"isgal",
   onem:2,
@@ -5503,7 +5503,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Washington'da 27 Nisan 1942'de ABD'nin İzlanda'daki askerî komutayı tamamen devraldığı açıklandı. Adadaki Amerikan asker sayısı 1943'te yaklaşık 47.000 ile zirveye ulaştı.",
   kaynak:"Government of Iceland, 'Iceland and the US' https://www.government.is/ministries/diplomatic-missions/washington-d-c-united-states-of-america/iceland-and-the-us/ : “On April 27, 1942, it was announced in Washington D.C. that the US had fully taken over command in Iceland.”" },
 
-{ t:"1942-05-06",
+{ kimlik:"m-018250", t:"1942-05-06",
   b:"Corregidor düştü; Filipinler'de örgütlü Amerikan direnişi sona erdi",
   tur:"isgal",
   onem:4,
@@ -5518,7 +5518,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"EBSCO 'Japan Invades the Philippines' https://www.ebsco.com/research-starters/history/japan-invades-philippines/ : Wainwright 6 Mayıs'ta teslim olmaya karar verdi (özet); LoC Country Studies Philippines http://countrystudies.us/philippines/21.htm : Corregidor'da Mayıs'ta son teslim (özet)",
   ic_not_d:"İşgal künye öldürmez; Commonwealth sürgünde sürdü." },
 
-{ t:"1942-05-27",
+{ kimlik:"m-018251", t:"1942-05-27",
   b:"Prag'da Reich Protektörü Heydrich'e suikast; 4 Haziran'da öldü",
   tur:"siyaset",
   onem:3,
@@ -5533,7 +5533,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"USHMM 'Lidice' https://encyclopedia.ushmm.org/content/en/article/lidice : \"On May 27, 1942, two members of the Czechoslovak resistance mortally wounded Reinhard Heydrich, a top Nazi leader. Heydrich died on June 4, 1942.\" · LoC Country Study Czech Republic https://countrystudies.us/czech-republic/30.htm : \"On June 4, 1942, Heydrich died after being wounded by an assassin.\"",
   ic_not_d:"USHMM ve LoC ölüm gününde uyuşuyor (ham metin)." },
 
-{ t:"1942-06-05",
+{ kimlik:"m-018252", t:"1942-06-05",
   b:"Meksika Birleşmiş Milletler Beyannamesi'ne katıldı",
   tur:"diplomasi",
   onem:3,
@@ -5548,7 +5548,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Avalon 'Declaration by the United Nations, January 1, 1942' https://avalon.law.yale.edu/20th_century/decade03.asp : sonradan katılanlar — Mexico (June 5, 1942) (özet)",
   ic_not_d:"Meksika'nın savaş ilanı gününü akademik kaynakta açıp okuyamadım (ELAHC arama özeti 'Haziran 1942'); d'de ay verilmedi. 'Sonradan katılan ilk devlet' Avalon listesinin sırasından okunmuştur. Rio maddesi açılmadı." },
 
-{ t:"1942-06-10",
+{ kimlik:"m-018253", t:"1942-06-10",
   b:"Lidice köyü misilleme olarak yok edildi",
   tur:"siyaset",
   onem:3,
@@ -5563,7 +5563,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"USHMM 'Lidice' https://encyclopedia.ushmm.org/content/en/article/lidice : \"Beginning on the night of June 9 – 10, 1942, German police and SS officials destroyed the Czech town of Lidice\" · \"the Germans shot 173 men and boys at a local farmstead. They then razed the town to the ground.\"",
   ic_not_d:"Gece 9–10 Haziran; infazların yapıldığı 10 Haziran yazıldı." },
 
-{ t:"1942-06-19",
+{ kimlik:"m-018254", t:"1942-06-19",
   b:"Zagreb anlaşması: İtalyan birlikleri III. Bölge'den çekildi",
   tur:"toprak-kazanc",
   onem:3,
@@ -5578,7 +5578,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"JMSS 2011, Virtue https://jmss.org/article/download/58010/43657/157857 : \"On 19 June 1942, Roatta and Pavelić signed an accord in Zagreb, which called for the withdrawal of Italian troops from Zone III.\"",
   ic_not_d:"İtalyan II./III. bölge sınırlarının haritası kaynakta yok; atlasta bu bölgeler çiziliyorsa ölçülmeli." },
 
-{ t:"1942-06-24",
+{ kimlik:"m-018255", t:"1942-06-24",
   b:"Ležáky köyü yok edildi, yetişkin sakinleri kurşuna dizildi",
   tur:"siyaset",
   onem:2,
@@ -5592,7 +5592,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Heydrich suikastı soruşturması kapsamında Ležáky köyünün kadın erkek bütün yetişkin sakinleri kurşuna dizildi ve köy yok edildi.",
   kaynak:"USHMM 'Lidice' https://encyclopedia.ushmm.org/content/en/article/lidice : \"On June 24, 1942, Ležáky’s adult residents, both men and women, were shot.\"" },
 
-{ t:"1942-08-13",
+{ kimlik:"m-018256", t:"1942-08-13",
   b:"NDH makamları Hırvatistan yahudilerini Alman gözetimine sürmeye başladı",
   tur:"siyaset",
   onem:2,
@@ -5607,7 +5607,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"USHMM '1942 Key Dates' https://encyclopedia.ushmm.org/content/en/article/1942-key-dates : \"Croat authorities begin deporting Jews in Croatia into German custody.\" · USHMM 'Jasenovac' https://encyclopedia.ushmm.org/content/en/article/jasenovac (özet)",
   ic_not_d:"NDH'nin bitiş günü bulunamadı (USHMM: Jasenovac 'Late April–early May' 1945 kurtarıldı) — yıkılış maddesi yazılmadı." },
 
-{ t:"1942-08-19",
+{ kimlik:"m-018257", t:"1942-08-19",
   b:"Dieppe Baskını: Kanada tümeninin ağır kayıpla sonuçlanan çıkarması",
   tur:"savas",
   onem:3,
@@ -5622,7 +5622,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"The Canadian Encyclopedia 'Second World War (WWII)' https://www.thecanadianencyclopedia.ca/en/article/second-world-war-wwii : \"Until summer 1943 the force in England was engaged only in the unsuccessful Dieppe Raid (19 August 1942)\"",
   ic_not_d:"Kayıp sayısı bu kaynakta yok; d'ye sayı yazılmadı." },
 
-{ t:"1942-08-22",
+{ kimlik:"m-018258", t:"1942-08-22",
   b:"Brezilya Almanya ve İtalya'ya karşı savaş hâlini tanıdı",
   tur:"savas",
   onem:4,
@@ -5636,7 +5636,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"15-16 Ağustos gecesi Sergipe açıklarında beş Brezilya yolcu gemisinin torpillenmesi üzerine Brezilya hükûmeti, Almanya ve İtalya'nın kendisine karşı savaş eylemlerinde bulunduğunu ve tanımak zorunda kaldığı bir savaş hâli yarattığını bildirdi. Brezilya böylece Müttefiklerin yanında savaşa giren başlıca Güney Amerika devleti oldu.",
   kaynak:"FRUS 1942 v05, belge 624 (Brezilya Büyükelçisi Martins'ten ABD Dışişleri Bakanına, 22 Ağustos 1942) https://history.state.gov/historicaldocuments/frus1942v05/d624 (özet)" },
 
-{ t:"1942-08-30",
+{ kimlik:"m-018260", t:"1942-08-30",
   b:"Almanya Lüksemburg'u zorla Reich'a kattı",
   tur:"ilhak",
   onem:4,
@@ -5651,7 +5651,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Luxembourg hükûmeti, 'The Second World War' https://luxembourg.public.lu/en/society-and-culture/history/second-world-war.html : “On 30 August 1942, Germany established the forced annexation of Luxembourg into Germany .” · USHMM 'Luxembourg' https://encyclopedia.ushmm.org/content/en/article/luxembourg : “In August 1942, Germany formally annexed Luxembourg.”",
   ic_not_d:"Genel grev (31 Ağustos 1942) sayfada ayrıntısız; grev günü bu kaynakla ölçülemedi, metinde gün verilmedi. tur 'ilhak' işgal altındaki fiilî ilhaktır, künye ÖLDÜRMEZ." },
 
-{ t:"1942-10-09",
+{ kimlik:"m-018261", t:"1942-10-09",
   b:"Avustralya Westminster Statüsü'nü benimsedi (1939'a geriye yürürlü)",
   tur:"siyaset",
   onem:3,
@@ -5665,7 +5665,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Westminster Statüsü Benimseme Yasası imzalandığı gün yürürlüğe girdi ve hükümleri 'Majestelerinin Almanya ile savaşının başladığı' 3 Eylül 1939'a geriye yürütüldü. Böylece Avustralya ile Britanya arasındaki siyasî ve hukukî bağların çoğu koptu.",
   kaynak:"Documenting a Democracy 'Statute of Westminster Adoption Act 1942 (Cth)' https://www.foundingdocs.gov.au/item-sdid-96.html : 9 Ekim 1942 imza ve yürürlük, 1939'a geriye (özet) · PEO zaman çizelgesi (özet)" },
 
-{ t:"1942-11-08",
+{ kimlik:"m-018262", t:"1942-11-08",
   b:"Meşale Harekâtı: Müttefikler Fas ve Cezayir kıyılarına çıktı",
   tur:"isgal",
   onem:4,
@@ -5680,7 +5680,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Stephen E. Ambrose & James J. Cooke, '1942 North Africa Invasion', EBSCO Research Starters https://www.ebsco.com/research-starters/history/1942-north-africa-invasion (özet: 8 Kasım 1942 sabahı Kazablanka, Oran ve Cezayir'e çıkarma) · OH 'The Casablanca Conference, 1943' https://history.state.gov/milestones/1937-1945/casablanca (özet: Kasım 1942 çıkarmaları)",
   ic_not_d:"Fas'taki ateşkes günü (10/11 Kasım) kurumsal kaynakta okunamadı — yazılmadı." },
 
-{ t:"1942-11-08",
+{ kimlik:"m-018263", t:"1942-11-08",
   b:"Müttefiklerin Kuzey Afrika çıkarması; Vichy ABD ile ilişkilerini kesti",
   tur:"toprak-kayip",
   onem:4,
@@ -5695,7 +5695,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"OH 'France' https://history.state.gov/countries/france : “Vichy France severed diplomatic relations with the United States on November 8, 1942, when Prime Minister Pierre Laval informed the U.S. Chargé in Vichy, S. Pinkney Tuck , of his government’s decision. This French decision followed the Anglo-American invasion of French North Africa.”",
   ic_not_d:"Çıkarmanın günü OH'de ayrıca verilmez; ilişkilerin kesildiği gün = 8 Kasım. 11 Kasım işgali künyede mevcut, tekrarlanmadı." },
 
-{ t:"1942-11-27",
+{ kimlik:"m-018264", t:"1942-11-27",
   b:"Toulon'da Fransız filosu Alman ele geçirmesini önlemek için batırıldı",
   tur:"savas",
   onem:3,
@@ -5709,7 +5709,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Alman birlikleri Toulon'a girerken Fransız komutanlar filonun büyük kısmını batırdı; yalnız birkaç gemi Kuzey Afrika limanlarına kaçabildi. Vichy'nin elinde kalan son askerî güç de böylece ortadan kalktı.",
   kaynak:"FRUS 1942 vol. III, doc. 418, dipnot https://history.state.gov/historicaldocuments/frus1942v03/d418 : “Most of the French Fleet was scuttled on November 27, 1942, as German troops entered Toulon.”" },
 
-{ t:"1943-01-01",
+{ kimlik:"m-018265", t:"1943-01-01",
   b:"Kahire Konferansı: Mançurya, Tayvan ve Peskadorlar'ın Çin'e iadesi kararlaştırıldı",
   tur:"diplomasi",
   onem:4,
@@ -5724,7 +5724,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Avalon Project 'Cairo Conference 1943' https://avalon.law.yale.edu/wwii/cairo.asp : 'November, 1943'; Mançurya, Formoza ve Peskadorlar Çin Cumhuriyeti'ne iade edilecek (özet); OH Milestones 'Wartime Conferences' https://history.state.gov/milestones/1937-1945/war-time-conferences : Kasım 1943'te Mısır'da Çan Kay-şek ile görüşme (özet)",
   ic_not_d:"Bildirinin yayın günü (yaygın: 1 Aralık 1943) açılan kaynaklarda yok. Kural gereği t YYYY-01-01; gün ölçülürse düzeltilmeli." },
 
-{ t:"1943-01-01",
+{ kimlik:"m-018266", t:"1943-01-01",
   b:"Wang Jingwei'nin Nanking hükûmeti ABD ve İngiltere'ye savaş ilan etti",
   tur:"savas",
   onem:2,
@@ -5739,7 +5739,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1943 China d. 1 (Gauss'tan, Çungking, 11 Ocak 1943) https://history.state.gov/historicaldocuments/frus1943China/d1 : Çin basını Nanking kukla rejiminin ABD ve İngiltere'ye savaş ilanını 'farcical performance' diye niteledi (özet); FRUS 1943 China dizini : imtiyazların iadesi anlaşması (özet)",
   ic_not_d:"Gün açılan kaynaklarda yok; 11 Ocak 1943 telgrafı ilanın o tarihten önce olduğunu gösterir. Yaygın anılan gün 9 Ocak 1943 — akademik kaynakla doğrulanamadı. Kural gereği t YYYY-01-01." },
 
-{ t:"1943-01-14",
+{ kimlik:"m-018267", t:"1943-01-14",
   b:"Kazablanka Konferansı: Roosevelt ve Churchill Fas'ta toplandı",
   tur:"diplomasi",
   onem:3,
@@ -5754,7 +5754,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"OH 'The Casablanca Conference, 1943' https://history.state.gov/milestones/1937-1945/casablanca (özet: konferans 14-24 Ocak 1943) · TDV 'MUHAMMED V' https://islamansiklopedisi.org.tr/muhammed-v : \"II. Dünya Savaşı esnasında müttefik ülkelerin Dârülbeyzâ’da (Kazablanka) düzenlediği konferans sırasında Amerika Birleşik Devletleri Başkanı Franklin D. Roosevelt ile görüştü\"",
   ic_not_d:"t = konferansın açılış günü; sultan-Roosevelt görüşmesinin günü okunmadı." },
 
-{ t:"1943-01-20",
+{ kimlik:"m-018268", t:"1943-01-20",
   b:"Şili Mihver devletleriyle diplomatik ilişkileri kesti",
   tur:"diplomasi",
   onem:3,
@@ -5769,7 +5769,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1945 v09, belge 622 (Cumhurbaşkanı Ríos'tan Roosevelt'e, 14 Şubat 1945) https://history.state.gov/historicaldocuments/frus1945v09/d622 (özet) · LoC Country Studies 'Chile — Juan Antonio Ríos's Presidency' http://countrystudies.us/chile/25.htm (özet)",
   ic_not_d:"Country Studies 'January 1943'; gün FRUS'taki Ríos mektubundan. 'Tek büyük devlet Arjantin' çıkarımı OH Arjantin sayfasıyla (ilişki kesimi 26 Ocak 1944) tutarlı." },
 
-{ t:"1943-02-02",
+{ kimlik:"m-018270", t:"1943-02-02",
   b:"Stalingrad'da Alman 6. Ordusu teslim oldu",
   tur:"savas",
   onem:4,
@@ -5783,7 +5783,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Kasım 1942'de başlayan Sovyet karşı taarruzuyla kuşatılan Alman ordusunun geriye kalan yaklaşık 91.000 askeri Volga kıyısında teslim oldu. Savaşın dönüm noktası sayılan bu zaferden sonra Kızıl Ordu 1943 boyunca Ukrayna'nın çoğunu ve Rusya'yı geri aldı.",
   kaynak:"USHMM Holocaust Encyclopedia, zaman çizelgesi 'German Defeat at Stalingrad' (February 02, 1943) https://encyclopedia.ushmm.org/content/en/timeline-event/holocaust/1942-1945/german-defeat-at-stalingrad : \"After months of fierce fighting and heavy casualties, German forces (numbering now only about 91,000 surviving soldiers) surrender at Stalingrad on the Volga.\"" },
 
-{ t:"1943-03-17",
+{ kimlik:"m-018274", t:"1943-03-17",
   b:"Fransız Guyanası Vichy'den koptu, Giraud'nun Kuzey Afrika yönetimine katıldı",
   tur:"rejim",
   onem:4,
@@ -5798,7 +5798,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1943 v02, belge 216 (Konsolos LaMont, Cayenne, 17 Mart 1943) https://history.state.gov/historicaldocuments/frus1943v02/d216 (özet) · belge 222 (özet) · belge 233 (23 Mart 1943) https://history.state.gov/historicaldocuments/frus1943v02/d233 (özet)",
   ic_not_d:"Künye listesinde Giraud/Özgür Fransa yönetimi yok; Vichy'den kopuş olarak kodlandı. Vichy dönemine geçiş (1940) için kurumsal kaynak bulunamadı." },
 
-{ t:"1943-03-22",
+{ kimlik:"m-018275", t:"1943-03-22",
   b:"Fransız Guyanası'na Giraud yönetimince yeni vali (Le Bel) atandı",
   tur:"siyaset",
   onem:2,
@@ -5813,7 +5813,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1943 v02, belge 233 (Konsolos LaMont'un 93 sayılı raporu, 23 Mart 1943) https://history.state.gov/historicaldocuments/frus1943v02/d233 (özet)",
   ic_not_d:"Küçük kırılma; künyenin en az 3 madde kuralı için yazıldı, istenirse önceki maddeye katılabilir." },
 
-{ t:"1943-04-07",
+{ kimlik:"m-018276", t:"1943-04-07",
   b:"Bolivya Mihver'e karşı savaş hâli kararnamesi çıkardı",
   tur:"savas",
   onem:3,
@@ -5828,7 +5828,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1943 v05, belge 493 (Büyükelçi Boal, 5 Nisan 1943) https://history.state.gov/historicaldocuments/frus1943v05/d493 (özet) · belge 497 (Dışişleri Bakanı'ndan Boal'a, 16 Nisan 1943) https://history.state.gov/historicaldocuments/frus1943v05/d497 (özet) · FRUS 1944 v07 belge 399 (özet)",
   ic_not_d:"BELİRSİZLİK: d497'de ABD, Bolivya notasının 7 Nisan kararnamesini yalnız fiilî savaşa 'bir adım' saydığını not ediyor. 'Savaş ilanı' yerine 'savaş hâli kararnamesi' yazıldı." },
 
-{ t:"1943-06-03",
+{ kimlik:"m-018277", t:"1943-06-03",
   b:"Cezayir'de Fransız Millî Kurtuluş Komitesi (CFLN) kuruldu",
   tur:"rejim",
   onem:3,
@@ -5842,7 +5842,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"De Gaulle ve Giraud'nun eş başkanlığında Fransız Millî Kurtuluş Komitesi Cezayir'de kuruldu. Komite, Vichy'ye karşı Müttefik saflarındaki Fransız otoritesini tek çatıda topladı ve 1944'te Fransa Cumhuriyeti Geçici Hükûmeti adını aldı.",
   kaynak:"OH 'France' https://history.state.gov/countries/france : “On June 3, 1943, the French Committee of National Liberation (FCNL) was established in Algiers under the leadership of co-Presidents Charles de Gaulle and Henri Giraud .”" },
 
-{ t:"1943-06-04",
+{ kimlik:"m-018278", t:"1943-06-04",
   b:"Arjantin'de 1943 askerî darbesi: Castillo devrildi, GOU iktidarı aldı",
   tur:"rejim",
   onem:4,
@@ -5857,7 +5857,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Encyclopedia.com — 'Ramírez, Pedro Pablo (1884–1962)' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/ramirez-pedro-pablo-1884-1962 (özet) · 'United Officers Group (GOU)' (özet) · 'Castillo, Ramón' (özet)",
   ic_not_d:"ÇELİŞKİ: ELAHC 'GOU' maddesi 'On June 6, 1943, three days after a coup' diyerek darbeyi 3 Haziran'a koyuyor; aynı ansiklopedinin 'Ramírez' maddesi 'the June 4 coup'. OH Arjantin sayfası ise darbeyi '1942' yılına koyuyor (açık hata). 4 Haziran seçildi." },
 
-{ t:"1943-07-10",
+{ kimlik:"m-018280", t:"1943-07-10",
   b:"Müttefikler Sicilya'ya çıktı",
   tur:"isgal",
   onem:4,
@@ -5872,7 +5872,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"USHMM 'Italy' https://encyclopedia.ushmm.org/content/en/article/italy : \"the successful Allied landings in Sicily on July 10 induced the Fascist Grand Council to issue a vote of no-confidence on Mussolini's leadership on July 25, 1943.\"",
   ic_not_d:"Çıkarma noktası kaynakta yok; yer_kon temsilî." },
 
-{ t:"1943-07-25",
+{ kimlik:"m-018281", t:"1943-07-25",
   b:"Faşist Büyük Konsey Mussolini'yi düşürdü; Kral onu tutuklatıp Badoglio'yu atadı",
   tur:"rejim",
   onem:5,
@@ -5887,7 +5887,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"USHMM 'Italy' https://encyclopedia.ushmm.org/content/en/article/italy : \"King Victor Emmanuel III used the Council vote as an excuse to arrest Mussolini and appoint Marshall Pietro Badoglio, a former Fascist general, as prime minister.\"",
   ic_not_d:"Salò Cumhuriyeti'nin (RSI) kuruluşu USHMM'de günsüz; ayrı madde yazılmadı." },
 
-{ t:"1943-08-17",
+{ kimlik:"m-018283", t:"1943-08-17",
   b:"Azor Anlaşması: Portekiz, Azorlar'daki tesisleri İngiltere'nin kullanımına açtı",
   tur:"antlasma",
   onem:3,
@@ -5902,7 +5902,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1943 vol. II, doc. 484 (Winant, Londra 31 Ağustos 1943) https://history.state.gov/historicaldocuments/frus1943v02/d484 : “Agreement is dated August 17 and use of facilities specified will begin as from 8th October, 1943.”",
   ic_not_d:"ABD'nin sonraki üs imkânı LoC 43.htm'den ('granted bases in the Azores after 1943')." },
 
-{ t:"1943-08-20",
+{ kimlik:"m-018284", t:"1943-08-20",
   b:"İsveç, Alman askerlerinin topraklarından transit geçişine son verdi",
   tur:"diplomasi",
   onem:3,
@@ -5917,7 +5917,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1943 vol. II, doc. 721 (Winant, Londra 9 Ağustos 1943) https://history.state.gov/historicaldocuments/frus1943v02/d721 : “have learnt with satisfaction of the Swedish Government’s announcement that the transit traffic through Sweden of German war materials and troops on leave will cease finally on August 15th and August 20th, respectively.”",
   ic_not_d:"Transitin başlangıcı (Temmuz 1940): Hansard 17 Temmuz 1940 'Swedish Government's decision to permit soldiers passing from Norway to Germany to travel through Swedish territory' der ama karar gününü vermez — '1940 transit anlaşması' maddesi gün bulunamadığı için yazılmadı." },
 
-{ t:"1943-08-20",
+{ kimlik:"m-018285", t:"1943-08-20",
   b:"Japonya dört Malay eyaletini ve iki Şan eyaletini Tayland'a devretti",
   tur:"toprak-kazanc",
   onem:4,
@@ -5932,7 +5932,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1945 c. VI d. 921 (Dışişleri Bakanı'ndan Hurley'e, 10 Ocak 1945) https://history.state.gov/historicaldocuments/frus1945v06/d921 : 20 Ağustos 1943'te Japonya antlaşmayla dört Malay eyaletini ve Kengtung ile Mong Pan Şan eyaletlerini Tayland'a devretti (özet)",
   ic_not_d:"İmza yeri (Bangkok) kaynakta yok; yer_kon Tayland başkentine konuldu. Burma'nın künyesi geçerli kimlikler listesinde olmadığı için taraflara konmadı." },
 
-{ t:"1943-08-28",
+{ kimlik:"m-018287", t:"1943-08-28",
   b:"Kral III. Boris öldü, naipler konseyi kuruldu",
   tur:"hanedan",
   onem:3,
@@ -5946,7 +5946,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Kral III. Boris ani ölümüyle altı yaşındaki oğlu II. Simeon'u bıraktı; ülkeyi üç kişilik naipler konseyi yönetmeye başladı. Fiilî devlet başkanı Başbakan Bogdan Filov oldu.",
   kaynak:"USHMM 'Bulgaria' https://encyclopedia.ushmm.org/content/en/article/bulgaria : \"a Regency, which had governed the country since King Boris’s sudden death on August 28, 1943, leaving his son Simeon, a six year old, as heir\" · TDV İA 'Bulgaristan' (özet: Boris esrarengiz şekilde öldü, üç kişilik nâibler konseyi)" },
 
-{ t:"1943-08-29",
+{ kimlik:"m-018288", t:"1943-08-29",
   b:"Danimarka hükûmeti görevi bıraktı, Almanlar sıkıyönetim ilan etti",
   tur:"isgal",
   onem:4,
@@ -5960,7 +5960,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Sabotajlar ve Ağustos ayaklanması üzerine Almanya, sabotaja ölüm cezası getirilmesini istedi; Danimarka hükûmeti bunu reddetti. İşgalciler olağanüstü hâl ilan etti ve hükûmet 29 Ağustos 1943'te işlevini yitirdi. Almanlar Danimarka ordusunu silahsızlandırdı; donanma gemilerini kendisi batırdı.",
   kaynak:"Nationalmuseet 'German occupation (1940-1945)' https://en.natmus.dk/historical-knowledge/denmark/german-occupation-1940-1945/ : “the German occupiers imposed a state of emergency and on 29 August 1943 the government ceased to function.” · USHMM 'Denmark' https://encyclopedia.ushmm.org/content/en/article/denmark : “The Danish government resigned on August 29, 1943”" },
 
-{ t:"1943-09-08",
+{ kimlik:"m-018290", t:"1943-09-08",
   b:"İtalya teslim oldu; İtalyan işgal bölgelerini Almanya devraldı",
   tur:"isgal",
   onem:4,
@@ -5975,7 +5975,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"USHMM 'Italy' https://encyclopedia.ushmm.org/content/en/article/italy : \"On September 8, 1943, Badoglio announced Italy's unconditional surrender to the Allies.\" ve \"German forces also occupied the Italian zones in Yugoslavia, Greece, and France.\" · USHMM 'Greece': \"After Italy surrendered to the Allies on September 8, 1943, Germany occupied all of Greece.\" · TDV İA 'Oniki Ada': \"İtalyan egemenliğindeki adalar savaş sırasında önce Almanlar’ın, ardından İngilizler’in eline geçti.\"",
   ic_not_d:"Çok taraflı tek madde (Yunanistan, NDH, Oniki Ada). Rodos'un Almanlarca fiilen alındığı gün açılan kaynaklarda yok; TDV 'Rodos' yalnız '1943’te Mussolini’nin düşmesiyle birlikte İtalyan işgali sona erdi' der." },
 
-{ t:"1943-10-01",
+{ kimlik:"m-018294", t:"1943-10-01",
   b:"Danimarka Yahudileri toplamaya başlandı; binlercesi İsveç'e kaçırıldı",
   tur:"siyaset",
   onem:3,
@@ -5989,7 +5989,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Alman polisi 1 Ekim 1943 gecesi Danimarka Yahudilerini toplamaya başladığında çok azını buldu. Direniş ve halkın yardımıyla yaklaşık bir ay içinde 7.200 Yahudi ile 700 Yahudi olmayan yakını balıkçı tekneleriyle tarafsız İsveç'e geçirildi; İsveç mültecileri kabul etti. Almanlar 470 kişiyi Theresienstadt'a sürebildi.",
   kaynak:"USHMM 'Denmark' https://encyclopedia.ushmm.org/content/en/article/denmark : “When German police began the roundup on the night of October 1, 1943, they found few Jews.” · “some 7,200 Jews and 700 of their non-Jewish relatives traveled to safety in Sweden, which accepted the Danish refugees.”" },
 
-{ t:"1943-10-15",
+{ kimlik:"m-018295", t:"1943-10-15",
   b:"Japon himayesinde 'Filipin Cumhuriyeti' ilan edildi, Laurel cumhurbaşkanı oldu",
   tur:"rejim",
   onem:3,
@@ -6004,7 +6004,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1943 c. III d. 984 (Karl L. Rankin raporu, 25 Kasım 1943) https://history.state.gov/historicaldocuments/frus1943v03/d984 : Laurel ve Aquino'nun 15 Ekim 1943'teki resmî açılışa katılacağı (özet); LoC Country Studies Philippines http://countrystudies.us/philippines/21.htm : Ekim 1943'te bağımsız cumhuriyet ilanı (özet)",
   ic_not_d:"ÇELİŞKİ: Filipin resmî kaynakları (Official Gazette, Presidential Museum) açılışı 14 Ekim 1943 verir — sayfalar 403/ECONNREFUSED verdi, AÇILAMADI. Açılan tek gün kaynağı FRUS (15 Ekim) olduğu için o yazıldı; Tokyo saati farkı olabilir. Editör doğrulamalı." },
 
-{ t:"1943-10-30",
+{ kimlik:"m-018296", t:"1943-10-30",
   b:"Japonya ile Nanking (Wang) hükûmeti ittifak paktı imzaladı",
   tur:"antlasma",
   onem:2,
@@ -6019,7 +6019,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1943 China dizini, 'Occupied areas of China' https://history.state.gov/historicaldocuments/frus1943China/in36 : Japonya ile Nanking rejimi arasında ittifak paktı (30 Ekim), s. 157–158 (özet)",
   ic_not_d:"Kaynak dizin girdisidir; belge metni açılamadı. '1940 antlaşmasının yerini aldı' yargısı kaynakta okunmadı — editör silebilir. İmza yeri doğrulanmadı." },
 
-{ t:"1943-11-08",
+{ kimlik:"m-018298", t:"1943-11-08",
   b:"Lübnan Meclisi manda kısıtlamalarını anayasadan kaldırdı",
   tur:"bagimsizlik",
   onem:3,
@@ -6034,7 +6034,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'LÜBNAN' https://islamansiklopedisi.org.tr/lubnan : \"8 Kasım 1943’te Lübnan Meclisi manda yönetiminin getirdiği kısıtlamaları kaldıran bir kanun kabul etti.\" ; \"21 Eylül 1943’te toplanan meclis kırk dört oyla Hûrî’yi cumhurbaşkanlığına seçti.\"",
   ic_not_d:"Tutuklama günü (11 Kasım) TDV'de açıkça yok; 'tutukladı' bilgisi TDV'nin 22 Kasım 'serbest bırakılarak' cümlesinden çıkarım." },
 
-{ t:"1943-11-22",
+{ kimlik:"m-018300", t:"1943-11-22",
   b:"Lübnan'da cumhurbaşkanı ve başbakan serbest bırakıldı — bağımsızlık fiilen kazanıldı",
   tur:"bagimsizlik",
   onem:4,
@@ -6049,7 +6049,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'LÜBNAN' https://islamansiklopedisi.org.tr/lubnan : \"22 Kasım 1943’te cumhurbaşkanı ve başbakan serbest bırakılarak görevlerine döndüler.\" · TDV 'BEYRUT' https://islamansiklopedisi.org.tr/beyrut : \"Lübnan Cumhuriyeti 1943’te Fransa’dan bağımsızlığını alınca Beyrut başşehir olarak kaldı.\"",
   ic_not_d:"Künye 'suriye-lubnan-mandasi' 1945 ufkuna kadar sürüyor; Lübnan'ın 1943'te ayrı bağımsız devlet olması künye tasarımı sorusudur → künye_sorunlari." },
 
-{ t:"1943-11-26",
+{ kimlik:"m-018302", t:"1943-11-26",
   b:"Kolombiya Almanya ile 'savaş hâli' bulunduğunu ilan etti",
   tur:"savas",
   onem:3,
@@ -6063,7 +6063,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Kolombiya yelkenlisi Ruby'nin bir Alman denizaltısınca batırılması üzerine Kolombiya hükûmeti resmî bildiriyle Almanya'nın bir dizi kışkırtmasız savaş eylemiyle kendisini Kolombiya'ya karşı 'savaş hâli'ne soktuğunu açıkladı. Senato ve Temsilciler Meclisi bu tutumu onayladı.",
   kaynak:"FRUS 1943 v06, belge 15 (Kolombiya Maslahatgüzarı Vargas Nariño'dan, 11 Aralık 1943) https://history.state.gov/historicaldocuments/frus1943v06/d15 (özet) · LoC Country Studies http://countrystudies.us/colombia/20.htm (özet)" },
 
-{ t:"1943-11-29",
+{ kimlik:"m-018303", t:"1943-11-29",
   b:"Avnoj ikinci toplantısı: Tito yönetimi yeni Yugoslavya'nın temelini attı",
   tur:"rejim",
   onem:4,
@@ -6078,7 +6078,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İA 'Yugoslavya': \"29 Kasım 1943’te krallığa son verilerek Federatif Yugoslavya Halk Cumhuriyeti ... ilân edildi\"",
   ic_not_d:"ÇELİŞKİ (künyede zaten bildirildi): TDV bu tarihte 'krallığa son verildi' der; Columbia Tito maddesi (encyclopedia.com) 'November 1945' der ('Tito proclaimed the area as the Federal People's Republic of Yugoslavia in November 1945'). Toplantı yeri Jajce açılan kaynakta YOK — yer_kon temsilî; kaynak bulunursa doğrulanmalı. Harita kimliği değiştirilmemeli; madde rejim beyanıdır." },
 
-{ t:"1943-12-20",
+{ kimlik:"m-018304", t:"1943-12-20",
   b:"Bolivya'da Villarroel-MNR darbesi: Peñaranda devrildi",
   tur:"rejim",
   onem:4,
@@ -6092,7 +6092,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Gizli subay örgütü RADEPA ile Milliyetçi Devrimci Hareket (MNR) ittifakı General Enrique Peñaranda hükûmetini devirdi; Binbaşı Gualberto Villarroel cumhurbaşkanı oldu, Paz Estenssoro dahil üç MNR'li kabineye girdi. ABD ve İngiltere cuntayı Mihver yanlısı saydıkları için bir süre tanımadı.",
   kaynak:"FRUS 1944 v07, belge 399 (Büyükelçi Winant, 25 Ocak 1944) https://history.state.gov/historicaldocuments/frus1944v07/d399 (özet) · LoC Country Studies 'Bolivia — The Rise of New Political Groups' http://countrystudies.us/bolivia/17.htm (özet)" },
 
-{ t:"1944-01-11",
+{ kimlik:"m-018307", t:"1944-01-11",
   b:"Fas milliyetçileri Bağımsızlık Manifestosu'nu yayımladı",
   tur:"siyaset",
   onem:3,
@@ -6107,7 +6107,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Digithèque MJP (Université de Perpignan), 'Manifeste pour l'indépendance du Maroc (11 janvier 1944)' https://mjp.univ-perp.fr/constit/ma1944.htm (özet) · TDV 'MUHAMMED V' https://islamansiklopedisi.org.tr/muhammed-v : \"Bağımsızlık taleplerini bir bildiriyle ortaya koyan parti, Fas’ın bağımsızlığının V. Muhammed’in sultanlığı döneminde gerçekleşmesini istiyordu.\"",
   ic_not_d:"TDV içi çelişki: muhammed-v partinin kuruluşunu 1943, fas maddesi 1944 verir; manifesto günü MJP'den." },
 
-{ t:"1944-01-26",
+{ kimlik:"m-018309", t:"1944-01-26",
   b:"Arjantin Almanya ve Japonya ile diplomatik ilişkilerini kesti",
   tur:"diplomasi",
   onem:3,
@@ -6121,7 +6121,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Bolivya darbesine karışması ve Almanya ile silah pazarlığının ortaya çıkması üzerine ABD baskısıyla Ramírez hükûmeti Almanya ve Japonya ile ilişkilerini kesti. Arjantin, Batı Yarımküre'de Mihver'le ilişkisini koparan son büyük devlet oldu; karar orduda Ramírez'in düşüşünü hazırladı.",
   kaynak:"US Dept. of State, Office of the Historian, 'Argentina' https://history.state.gov/countries/argentina (özet) · Encyclopedia.com 'Ramírez, Pedro Pablo' (özet)" },
 
-{ t:"1944-01-27",
+{ kimlik:"m-018311", t:"1944-01-27",
   b:"Liberya Mihver devletlerine savaş ilân ederek Müttefiklere katıldı",
   tur:"savas",
   onem:3,
@@ -6136,7 +6136,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'LİBERYA' https://islamansiklopedisi.org.tr/liberya : \"arkasından yeni seçilen devlet başkanı William S. Tubman müttefiklerin safında yer alan Liberya’nın 27 Ocak 1944’te savaşa girdiğini açıkladı.\"",
   ic_not_d:"Savaş ilân edilen devletler TDV cümlesinde adıyla yok; Almanya ve Japonya taraflara ÇIKARIMLA kondu — editör onaylamazsa taraflardan çıkarılsın. Tubman'ın yemin günü (Ocak 1944) EBSCO'da yalnız ay — ayrı madde yazılmadı." },
 
-{ t:"1944-02-15",
+{ kimlik:"m-018312", t:"1944-02-15",
   b:"Romanya Transnistria valiliğini kaldırdı",
   tur:"toprak-kayip",
   onem:3,
@@ -6150,7 +6150,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Sovyet ordusu yaklaşırken Romanya Transnistria valiliğini kaldırıp yerine askerî yönetim kurdu; Mart 1944'te bölge kısa süreliğine Alman denetimine bırakıldı, ardından Sovyetler bölgeyi geri aldı.",
   kaynak:"USHMM '1944 Key Dates' https://encyclopedia.ushmm.org/content/en/article/1944-key-dates : \"On February 15, 1944, the Romanians abolish the governorate and put a military administration in its place.\"" },
 
-{ t:"1944-02-25",
+{ kimlik:"m-018313", t:"1944-02-25",
   b:"Arjantin'de Ramírez yetkiyi Farrell'e bıraktı; ABD yeni rejimi tanımadı",
   tur:"rejim",
   onem:3,
@@ -6165,7 +6165,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"US Dept. of State, Office of the Historian, 'Argentina' https://history.state.gov/countries/argentina (özet) · Encyclopedia.com 'Ramírez, Pedro Pablo' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/ramirez-pedro-pablo-1884-1962 (özet) · 'United Officers Group (GOU)' (GOU 23 Şubat 1944'te dağıldı) (özet)",
   ic_not_d:"ÇELİŞKİ: OH '25 Şubat 1944'te istifa edip Farrell lehine çekildi'; ELAHC '24 Şubat'ta yetkiyi devretti, 9 Mart'ta istifa'. OH günü seçildi." },
 
-{ t:"1944-04-01",
+{ kimlik:"m-018318", t:"1944-04-01",
   b:"Müttefik uçakları yanlışlıkla Schaffhausen'i bombaladı",
   tur:"savas",
   onem:2,
@@ -6180,7 +6180,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Historisches Lexikon der Schweiz 'Zweiter Weltkrieg' https://hls-dhs-dss.ch/de/articles/008927/ : \"Der gravierendste Zwischenfall war die Bombardierung von Schaffhausen am 1. April 1944 mit 40 Toten, über 100 Verletzten und dem Verlust von Kulturgütern.\"",
   ic_not_d:"HLS satırı bombardıman eden gücü adlandırmıyor, yalnız 'Die Alliierten vergüteten' diyor; abd taraflara konmadı. 'Yanlışlıkla' nitelemesi genel bilgidir, HLS satırında yok — koordinatör başlıktan çıkarabilir." },
 
-{ t:"1944-05-08",
+{ kimlik:"m-018319", t:"1944-05-08",
   b:"Beneš-Sovyet anlaşması: Kızıl Ordu'nun kurtardığı topraklar Çekoslovak sivil yönetimine",
   tur:"antlasma",
   onem:2,
@@ -6195,7 +6195,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Study Czech Republic 'Soviet Annexation of Subcarpathian Ruthenia' https://countrystudies.us/czech-republic/35.htm : \"On May 8, 1944, Benes signed an agreement with Soviet leaders stipulating that Czechoslovak territory liberated by Soviet armies would be placed under Czechoslovak civilian control.\"",
   ic_not_d:"İmza yeri kaynakta yok; yer_kon Moskova temsilî." },
 
-{ t:"1944-05-08",
+{ kimlik:"m-018320", t:"1944-05-08",
   b:"Genel grev Hernández Martínez'i iktidardan düşürdü",
   tur:"rejim",
   onem:4,
@@ -6209,7 +6209,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"1935'te anayasaya aykırı biçimde yeniden seçilip 1944'e dek yöneten Hernández Martínez, genel grevle görevden çekilmek zorunda kaldı. Aynı yıl Guatemala'da Ubico'nun düşüşü de benzer bir kitle hareketiyle geldi.",
   kaynak:"Encyclopedia of Latin American History and Culture 'Hernández Martínez, Maximiliano (1882–1966)' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/hernandez-martinez-maxi-miliano-1882-1966 : 8 Mayıs 1944 genel grevle görevden (özet)" },
 
-{ t:"1944-05-28",
+{ kimlik:"m-018321", t:"1944-05-28",
   b:"Ekvador'da 'Şanlı Mayıs' devrimi: Arroyo del Río devrildi",
   tur:"rejim",
   onem:4,
@@ -6223,7 +6223,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Rio Protokolü'yle toprak kaybından sorumlu tutulan Arroyo del Río yönetimine karşı Guayaquil'de başlayan kanlı ayaklanma, ordunun bir kısmının desteklediği Demokratik İttifak eliyle hükûmeti devirdi. Sürgündeki José María Velasco Ibarra dönüp cumhurbaşkanlığını üstlendi.",
   kaynak:"Encyclopedia.com — 'Jose Maria Velasco Ibarra' (Encyclopedia of World Biography) https://www.encyclopedia.com/people/history/ecuador-history-biographies/jose-maria-velasco-ibarra (özet) · LoC Country Studies http://countrystudies.us/ecuador/11.htm (özet)" },
 
-{ t:"1944-06-04",
+{ kimlik:"m-018322", t:"1944-06-04",
   b:"Müttefik kuvvetler Roma'yı aldı",
   tur:"kurtulus",
   onem:4,
@@ -6237,7 +6237,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Müttefik kuvvetler Alman işgalindeki Roma'ya girdi ve şehirde saklanan binlerce Yahudiyi kurtardı. İtalya'nın başkenti Alman denetiminden çıktı; cephe kuzeye kaydı.",
   kaynak:"USHMM '1944: Key Dates' https://encyclopedia.ushmm.org/content/en/article/1944-key-dates : \"June 4, 1944: Allied Forces Capture Rome Allied forces capture Rome, the capital of Fascist Italy.\"" },
 
-{ t:"1944-06-06",
+{ kimlik:"m-018323", t:"1944-06-06",
   b:"Normandiya çıkarması: Fransa'nın kurtuluşu başladı",
   tur:"kurtulus",
   onem:5,
@@ -6251,7 +6251,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Müttefik kuvvetleri 6 Haziran 1944'te Normandiya kıyılarına geniş bir cephede çıkarma yaptı. Churchill aynı gün Avam Kamarası'na harekâtın başarıyla sürdüğünü bildirdi. Çıkarma, Ağustos'ta Paris'in kurtuluşuyla sonuçlanacak Fransa'nın kurtuluşunu başlattı.",
   kaynak:"USHMM 'France' https://encyclopedia.ushmm.org/content/en/article/france : “The Allied landing in Normandy on June 6, 1944, initiated the liberation of France.” · Hansard 'Landings in France' / 'War Situation' (HC Deb 6 Jun 1944) https://api.parliament.uk/historic-hansard/commons/1944/jun/06/war-situation (özet)" },
 
-{ t:"1944-06-06",
+{ kimlik:"m-018324", t:"1944-06-06",
   b:"Normandiya çıkarması: Kanada 3. Tümeni Juno sahiline çıktı",
   tur:"savas",
   onem:4,
@@ -6266,7 +6266,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"The Canadian Encyclopedia 'Second World War (WWII)' https://www.thecanadianencyclopedia.ca/en/article/second-world-war-wwii : \"beginning with the Normandy Invasion (code name Operation Overlord) on 6 June 1944\" · Juno Beach paragrafı (özet)",
   ic_not_d:"Normandiya çıkarması ABD/Fransa/Almanya gruplarınca da yazılmış olabilir — mükerrerse bu madde Kanada ayrıntısı olarak birleştirilsin. Kamera Juno kesimine odaklı." },
 
-{ t:"1944-06-07",
+{ kimlik:"m-018325", t:"1944-06-07",
   b:"Kral III. Leopold ve ailesi Almanlarca Almanya'ya sürüldü",
   tur:"isgal",
   onem:3,
@@ -6280,7 +6280,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Müttefiklerin Normandiya'ya çıkmasının ertesi günü, 1940'tan beri Belçika'da tutsak konumundaki Kral III. Leopold ve ailesi Almanya'ya, sonra Avusturya'ya götürüldü. Kral 7 Mayıs 1945'te Amerikan birliklerince kurtarıldı; ülkeye hemen dönmemesi 'Kraliyet Meselesi'ni doğurdu.",
   kaynak:"monarchie.be 'King Leopold III' https://www.monarchie.be/en/royal-family/history/king-leopold-iii : “On 7 June, the day after Allied troops landed on the Continent, the King and his family were deported to Germany and later Austria. They were liberated on 7 May 1945 by American troops.”" },
 
-{ t:"1944-06-30",
+{ kimlik:"m-018330", t:"1944-06-30",
   b:"ABD, Finlandiya ile diplomatik ilişkilerini kesti",
   tur:"diplomasi",
   onem:2,
@@ -6294,7 +6294,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Fin hükûmetinin Nazi Almanyası ile askerî ortaklığını resmen kabul etmesi üzerine ABD 30 Haziran 1944'te Finlandiya ile diplomatik ilişkilerini kesti ve Helsinki elçiliğini kapattı. İlişkiler ancak Eylül 1945'te yeniden kuruldu.",
   kaynak:"OH 'Finland' https://history.state.gov/countries/finland : “The United States severed diplomatic relations with Finland on June 30, 1944, and closed the legation on the same day.”" },
 
-{ t:"1944-07-01",
+{ kimlik:"m-018332", t:"1944-07-01",
   b:"Ubico istifa etti, yönetimi General Ponce Vaides başkanlığında cuntaya bıraktı",
   tur:"rejim",
   onem:4,
@@ -6308,7 +6308,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"1931'den beri yöneten ve anayasal dönem sınırını aşan Jorge Ubico, öğrenci gösterileri ve genel grevin baskısıyla iktidarı General Federico Ponce Vaides'in başındaki cuntaya teslim etti.",
   kaynak:"OH, FRUS 1952–1954 Guatemala 'Introduction' https://history.state.gov/historicaldocuments/frus1952-54Guat/intro : 1 Temmuz 1944 Ubico iktidarı Ponce cuntasına bıraktı (özet) · ELAHC 'Ubico y Castañeda, Jorge' (özet)" },
 
-{ t:"1944-07-10",
+{ kimlik:"m-018334", t:"1944-07-10",
   b:"Kolombiya'da Pasto isyanı: Cumhurbaşkanı López Pumarejo askerlerce alıkonuldu",
   tur:"rejim",
   onem:2,
@@ -6323,7 +6323,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1944 v07, belge 773 (Büyükelçi Lane, 14 Temmuz 1944) https://history.state.gov/historicaldocuments/frus1944v07/d773 (özet) · LoC Country Studies 'Colombia — The Reformist Period' http://countrystudies.us/colombia/20.htm (özet)",
   ic_not_d:"d773'ün tarihi (14 Temmuz) ile 'divanıharp' ifadesi zamansal olarak dar — belge tarihi FRUS özetinden; yeniden okunabilir." },
 
-{ t:"1944-07-23",
+{ kimlik:"m-018338", t:"1944-07-23",
   b:"Rodos yahudileri Auschwitz'e sürüldü",
   tur:"siyaset",
   onem:2,
@@ -6338,7 +6338,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"USHMM '1944 Key Dates' https://encyclopedia.ushmm.org/content/en/article/1944-key-dates : \"Nazi German authorities deport approximately 1,600 Jews from occupied Rhodes to Auschwitz-Birkenau. The transport leaves the island of Rhodes by ship on July 23.\"",
   ic_not_d:"Kırılma değil, künyenin işgal dönemi kanıtı; onem düşük tutuldu." },
 
-{ t:"1944-08-01",
+{ kimlik:"m-018348", t:"1944-08-01",
   b:"Commonwealth Başkanı Quezon sürgünde öldü; yerine Osmeña geçti",
   tur:"siyaset",
   onem:3,
@@ -6353,7 +6353,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Studies 'Philippines — World War II' http://countrystudies.us/philippines/21.htm : Osmeña, 1 Ağustos 1944'te Quezon'un ölümüyle Commonwealth başkanlığına geçmişti (özet)",
   ic_not_d:"Ölüm yeri kaynakta yok; yer_kon genel bilgiyle konuldu." },
 
-{ t:"1944-08-04",
+{ kimlik:"m-018349", t:"1944-08-04",
   b:"Ryti istifa etti; Mareşal Mannerheim özel yasayla cumhurbaşkanı oldu",
   tur:"rejim",
   onem:4,
@@ -6367,7 +6367,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Cumhurbaşkanı Risto Ryti görev süresinin ortasında istifa etti; Parlamento çıkardığı istisnai bir yasayla Mareşal Mannerheim'ı tam dönem için cumhurbaşkanı yaptı. Mannerheim 4 Ağustos 1944'te Parlamento'da yemin etti ve savaşı sona erdirme sorumluluğunu üstlendi.",
   kaynak:"Tasavallan Presidentti, 'Election of the President' https://www.presidentti.fi/en/presidency/election-of-the-president/ : Mannerheim görev yeminini 4 Ağustos 1944'te Parlamento'da etti (özet) · presidentti.fi 'Presidential elections 1919-1994' https://www.presidentti.fi/ahtisaari/eng/institution/stat.html : “President Ryti resigned. Parliament enacted a law of exception that designated Mannerheim President for full term of office.”" },
 
-{ t:"1944-08-31",
+{ kimlik:"m-018353", t:"1944-08-31",
   b:"Kızılordu Bükreş'e girdi",
   tur:"isgal",
   onem:4,
@@ -6381,7 +6381,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"23 Ağustos darbesinden sonra ilerleyen Kızılordu Bükreş'i işgal etti. Sovyet askerî varlığı ülkenin savaş sonrası siyasetini belirledi.",
   kaynak:"LoC Country Study Romania 'Armistice Negotiations and Soviet Occupation' http://countrystudies.us/romania/23.htm : \"The Red Army occupied Bucharest on August 31, 1944.\"" },
 
-{ t:"1944-09-04",
+{ kimlik:"m-018358", t:"1944-09-04",
   b:"Finlandiya Sovyetler Birliği'ne karşı çatışmaları durdurdu, Almanya ile ilişkiyi kesti",
   tur:"savas",
   onem:4,
@@ -6395,7 +6395,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Finlandiya 4 Eylül 1944'te Sovyetler Birliği'ne karşı askerî harekâtı tamamen durdurdu, Birleşmiş Milletlere karşı savaştan çekildi ve Almanya ile ilişkilerini kesti. Ateşkes, iki hafta sonra Moskova'da imzalanacak mütarekenin yolunu açtı.",
   kaynak:"FRUS 1946 vol. IV, doc. 5 (Finlandiya barış taslağı, önsöz) https://history.state.gov/historicaldocuments/frus1946v04/d5 : 'Finland on September 4, 1944, entirely ceased military operation against the U.S.S.R., withdrew from the war against the United Nations, broke off relations with Germany' (özet)" },
 
-{ t:"1944-09-05",
+{ kimlik:"m-018359", t:"1944-09-05",
   b:"Sovyetler Birliği Bulgaristan'a savaş ilân etti",
   tur:"savas",
   onem:4,
@@ -6409,7 +6409,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Bulgaristan tam Mihver'den çekilirken Sovyetler Birliği savaş ilân etti ve Kızılordu ülkeye girdi. Sovyet askerî varlığı ülkenin savaş sonrası rejimini belirledi.",
   kaynak:"TDV İA 'Bulgaristan': \"5 Eylül 1944’te Sovyetler Birliği Bulgaristan’a savaş ilân ederek askerlerini bu ülkeye soktu\" · OH 'Bulgaria' https://history.state.gov/countries/bulgaria : \"The Soviet Union declared war on Bulgaria on September 5, 1944, and occupied the country despite Bulgaria’s acceptance of an armistice on September 8, 1944.\"" },
 
-{ t:"1944-09-08",
+{ kimlik:"m-018363", t:"1944-09-08",
   b:"ABD Suriye ve Lübnan'ı bağımsız devlet olarak tanıdı",
   tur:"diplomasi",
   onem:3,
@@ -6424,7 +6424,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Office of the Historian 'Syria' https://history.state.gov/countries/syria : \"The United States recognized Syria as an independent state on September 8, 1944.\" · Office of the Historian 'Lebanon' https://history.state.gov/countries/lebanon : \"The United States recognized Lebanon as an independent state on September 8, 1944, when the Lebanese Minister of Foreign Affairs informed the United States that Lebanon fully recognized and would protect existing rights of the United States and its nationals.\"",
   ic_not_d:"Alıntılar WebFetch özetleyicisinin 'verbatim' dediği cümlelerdir; birebirlik ikinci çıkarıcıyla doğrulanmadı." },
 
-{ t:"1944-09-09",
+{ kimlik:"m-018364", t:"1944-09-09",
   b:"Vatan Cephesi darbesi; Bulgaristan Almanya'ya savaş ilân etti",
   tur:"rejim",
   onem:5,
@@ -6439,7 +6439,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Study Bulgaria http://countrystudies.us/bulgaria/19.htm : \"On September 9, 1944, five days after the Soviet declaration of war, a Fatherland Front coalition deposed the temporary government in a bloodless coup.\" · TDV İA 'Bulgaristan': \"9 Eylül’de de Bulgaristan Almanya’ya savaş ilân etti\"",
   ic_not_d:"USHMM 'Bulgaria' Almanya'ya savaş ilânını 'in October 1944' der — ÇELİŞKİ; TDV (birincil) 9 Eylül." },
 
-{ t:"1944-09-10",
+{ kimlik:"m-018366", t:"1944-09-10",
   b:"Lüksemburg Amerikan ordusunca kurtarıldı",
   tur:"kurtulus",
   onem:4,
@@ -6453,7 +6453,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Amerikan birlikleri 10 Eylül 1944'te Lüksemburg'u kurtardı. Almanlar cepheyi Moselle boyunca tutunca Aralık 1944'te karşı taarruza geçtiler; Ardenler Muharebesi ülkenin kuzey ve doğusunu yeniden savaş alanına çevirdi.",
   kaynak:"Luxembourg hükûmeti, 'The Second World War' https://luxembourg.public.lu/en/society-and-culture/history/second-world-war.html : “On 10 September 1944, Luxembourg was liberated by the American army.”" },
 
-{ t:"1944-09-12",
+{ kimlik:"m-018370", t:"1944-09-12",
   b:"Moskova mütarekesi: Besarabya-K. Bukovina SSCB'ye, Viyana Hakemliği geçersiz",
   tur:"antlasma",
   onem:4,
@@ -6468,7 +6468,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Avalon Project 'Armistice Agreement with Rumania; September 12, 1944' https://avalon.law.yale.edu/wwii/rumania.asp : \"The Allied Governments regard the decision of the Vienna award regarding Transylvania as and void\" · LoC Romania 23.htm: \"In Moscow on September 12, Romania and the Soviet Union signed an armistice\"",
   ic_not_d:"Avalon metnindeki alıntı sitedeki haliyle ('as and void' — 'null' eksik) kopyalandı." },
 
-{ t:"1944-09-15",
+{ kimlik:"m-018372", t:"1944-09-15",
   b:"Brezilya Seferî Kuvveti İtalya cephesinde muharebeye girdi",
   tur:"savas",
   onem:3,
@@ -6483,7 +6483,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Encyclopedia.com — 'Brazilian Expeditionary Force (FEB)' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/brazilian-expeditionary-force-feb (özet) · Library of Congress Research Guides 'Brazil in World War II' (özet)",
   ic_not_d:"LoC rehberi 'Beginning on July 18, 1944 ... joined the Italian campaign' diyor (ilk kafilenin varışı olabilir); ELAHC 'August 1944' ve cepheye giriş 15 Eylül. Cepheye giriş günü seçildi." },
 
-{ t:"1944-09-19",
+{ kimlik:"m-018375", t:"1944-09-19",
   b:"Almanlar Danimarka polisini lağvetti",
   tur:"isgal",
   onem:2,
@@ -6498,7 +6498,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Nationalmuseet 'German occupation (1940-1945)' https://en.natmus.dk/historical-knowledge/denmark/german-occupation-1940-1945/ : “On 19 September 1944 the Germans dissolved the Danish police, which was seen as a potential military threat.”",
   ic_not_d:"'Son silahlı kamu gücü' yorumu editörün; kaynak yalnız 'potansiyel askerî tehdit olarak görülen polis dağıtıldı' der." },
 
-{ t:"1944-09-19",
+{ kimlik:"m-018376", t:"1944-09-19",
   b:"Moskova Mütarekesi: Petsamo Sovyetlere geçti, Porkkala kiralandı",
   tur:"toprak-kayip",
   onem:5,
@@ -6513,7 +6513,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1946 vol. IV, doc. 5 https://history.state.gov/historicaldocuments/frus1946v04/d5 : 'having concluded on September 19, 1944, an Armistice with the Governments of the Union of Soviet Socialist Republics and the United Kingdom'; Petsamo ve Porkkala-Udd hükümleri (özet) · LoC 'The Continuation War' http://countrystudies.us/finland/20.htm (tazminat, özet)",
   ic_not_d:"Petsamo/Porkkala hükümleri 1947 barış taslağında 'mütareke gereği' teyit edilir; mütarekenin kendi metni açılmadı." },
 
-{ t:"1944-09-20",
+{ kimlik:"m-018378", t:"1944-09-20",
   b:"Belçika kurtarıldı; Prens Charles naip olarak yemin etti",
   tur:"kurtulus",
   onem:4,
@@ -6528,7 +6528,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"monarchie.be 'Prince Regent Charles' https://www.monarchie.be/en/royal-family/history/prince-regent-charles : “On 20 September 1944, Prince Charles took the constitutional oath.” · USHMM 'Belgium' https://encyclopedia.ushmm.org/content/en/article/belgium : kurtuluş Eylül 1944 (özet) · OH 'Belgium' https://history.state.gov/countries/belgium : “The U.S. Embassy in Brussels was reestablished on September 14, 1944”",
   ic_not_d:"Brüksel'in kurtuluş günü (3 Eylül) incelenen kaynaklarda bulunamadı; madde naiplik yeminine tarihlendi. 'Sürgündeki hükûmet döndü' cümlesinin günü kaynakta yok." },
 
-{ t:"1944-10-01",
+{ kimlik:"m-018380", t:"1944-10-01",
   b:"İsviçre her türlü savaş malzemesi ihracatını yasakladı",
   tur:"siyaset",
   onem:2,
@@ -6542,7 +6542,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Müttefik baskısı altında İsviçre, Mihver'e de giden savaş malzemesi ihracatını tümüyle yasakladı. Bunu Aralık 1944 ve Şubat 1945 anlaşmalarıyla Müttefik taleplerine daha fazla uyum izledi.",
   kaynak:"Historisches Lexikon der Schweiz 'Zweiter Weltkrieg' https://hls-dhs-dss.ch/de/articles/008927/ : \"Am 1. Oktober 1944 verbot die Schweiz jeglichen Kriegsmaterialexport\"" },
 
-{ t:"1944-10-11",
+{ kimlik:"m-018384", t:"1944-10-11",
   b:"Tuva Halk Cumhuriyeti Sovyetler Birliği'ne katıldı",
   tur:"ilhak",
   onem:4,
@@ -6557,7 +6557,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'Tuva' (Ahmet Taşağıl) https://islamansiklopedisi.org.tr/tuva : \"11 Ekim 1944 tarihinde alınan bir kararla Bağımsız Tuva Halk Cumhuriyeti, Sovyetler Birliği Muhtar Bölgesi haline dönüştürüldü.\"",
   ic_not_d:"Tuva için devletler.js'te künye yok (GEÇERLİ KİMLİKLER listesinde bulunmuyor) — taraflara yazılmadı. Bazı kaynaklar 14 Ekim der (yalnız arama özetinde görüldü)." },
 
-{ t:"1944-10-12",
+{ kimlik:"m-018385", t:"1944-10-12",
   b:"Atina Alman işgalinden kurtuldu",
   tur:"kurtulus",
   onem:4,
@@ -6572,7 +6572,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Greek National Documentation Centre (EKT) searchculture.gr 'Liberation' https://www.searchculture.gr/aggregator/portal/thematicCollections/liberation?language=en : \"On October 12, 1944, at 11 a.m., Athens was liberated from the German Occupation.\" · TDV İA 'Yunanistan': \"Alman orduları Ekim 1944’te Yunanistan’ı terketti\"",
   ic_not_d:"Anakaranın tamamen boşaltılma günü açılan akademik kaynakta yok." },
 
-{ t:"1944-10-18",
+{ kimlik:"m-018387", t:"1944-10-18",
   b:"Papandreu hükümeti Atina'ya döndü, Akropolis'e bayrak çekildi",
   tur:"siyaset",
   onem:2,
@@ -6587,7 +6587,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"EKT searchculture.gr 'Liberation' https://www.searchculture.gr/aggregator/portal/thematicCollections/liberation?language=en : fotoğraf künyesi (özet): 18 Ekim, Papandreu Akropolis'e bayrak çekiyor",
   ic_not_d:"Hükümetin dönüş günü yalnız fotoğraf künyesinden; ayrı akademik teyit bulunamadı." },
 
-{ t:"1944-10-19",
+{ kimlik:"m-018388", t:"1944-10-19",
   b:"Ekim Devrimi: genç subaylar Ponce'yi devirdi, Guatemala'da demokratik dönem açıldı",
   tur:"rejim",
   onem:4,
@@ -6602,7 +6602,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"OH, FRUS 1952–1954 Guatemala 'Introduction' https://history.state.gov/historicaldocuments/frus1952-54Guat/intro : 19 Ekim 1944 darbe (özet) · ELAHC 'Arana, Francisco J.' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/arana-francisco-j-1905-1949 (özet)",
   ic_not_d:"Gün farkı: OH 19 Ekim diyor; Guatemala'da resmî anma 20 Ekim'dir (gece başlayan hareketin sabahı). OH günü yazıldı." },
 
-{ t:"1944-10-20",
+{ kimlik:"m-018389", t:"1944-10-20",
   b:"MacArthur'un kuvvetleri Leyte'ye çıktı; Filipinler'in kurtuluşu başladı",
   tur:"kurtulus",
   onem:4,
@@ -6617,7 +6617,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Studies 'Philippines — World War II' http://countrystudies.us/philippines/21.htm : MacArthur'un kuvvetleri 20 Ekim 1944'te Osmeña ile Leyte'ye çıktı (özet)",
   ic_not_d:"Manila'nın kurtuluş günü (Şubat–Mart 1945) açılan kaynakla ölçülemedi (history.army.mil 403)." },
 
-{ t:"1944-10-23",
+{ kimlik:"m-018391", t:"1944-10-23",
   b:"ABD, İngiltere, SSCB ve Kanada, De Gaulle'ün Geçici Hükûmetini tanıdı",
   tur:"diplomasi",
   onem:4,
@@ -6631,7 +6631,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"ABD Dışişleri Bakanlığı 23 Ekim 1944'te De Gaulle önderliğindeki Fransa Cumhuriyeti Geçici Hükûmeti'ni tanıdığını açıkladı. Aynı gün ABD, İngiliz, Sovyet ve Kanada temsilcileri Paris'te Dışişleri Bakanı Bidault'ya tanıma mektuplarını sundu. Kurtarılmış Fransa'da yeni yönetim uluslararası meşruiyet kazandı.",
   kaynak:"OH 'France' https://history.state.gov/countries/france : “On October 23, 1944, the Department of State issued a press release announcing the recognition of the PGFR by the U.S. Government”" },
 
-{ t:"1944-10-27",
+{ kimlik:"m-018393", t:"1944-10-27",
   b:"Banská Bystrica düştü; Alman ordusu Slovak Millî Ayaklanması'nı bastırdı",
   tur:"isgal",
   onem:3,
@@ -6646,7 +6646,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Study Czech Republic 'Slovak Resistance' https://countrystudies.us/czech-republic/34.htm : \"the German Wehrmacht occupied Slovakia, and Banska Bystrica fell on October 27.\"",
   ic_not_d:"Ayaklanmanın başlangıcı (29 Ağustos) künye-içi mevcut." },
 
-{ t:"1944-10-28",
+{ kimlik:"m-018394", t:"1944-10-28",
   b:"Moskova mütarekesi: Bulgaristan Yunan ve Yugoslav topraklarından çekildi",
   tur:"toprak-kayip",
   onem:4,
@@ -6661,7 +6661,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Avalon Project 'Armistice Agreement with Bulgaria; October 28, 1944' https://avalon.law.yale.edu/wwii/bulgaria.asp : \"Bulgarian armed forces and officials must be withdrawn within the specified time limit from the territory of Greece and Yugoslavia\" · TDV İA 'Bulgaristan': \"28 Ekim 1944’te Sovyetler Birliği, Amerika Birleşik Devletleri ve İngiltere ile mütareke yapıldı\"",
   ic_not_d:"OH 8 Eylül 1944'te mütareke 'kabulü'nden söz eder; Avalon ön şartın 11 Ekim'de kabul edildiğini yazar. İmza 28 Ekim — çelişki değil, süreç." },
 
-{ t:"1944-11-02",
+{ kimlik:"m-018395", t:"1944-11-02",
   b:"Sovyet ordusu Budapeşte'ye saldırıya başladı",
   tur:"savas",
   onem:3,
@@ -6675,7 +6675,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Eylül'de Macar sınırını geçen Kızılordu Budapeşte'ye saldırıya başladı; 1944-45 kışında şehir kuşatıldı. Alman ve Macar kuvvetleri başkenti savunurken Ok-Haç milisleri yahudilere şiddeti sürdürdü.",
   kaynak:"USHMM '1944 Key Dates' https://encyclopedia.ushmm.org/content/en/article/1944-key-dates : \"November 2, 1944: Soviets Begin an Attack on Budapest\"" },
 
-{ t:"1944-12-22",
+{ kimlik:"m-018403", t:"1944-12-22",
   b:"Debrecen'de Geçici Millî Hükûmet kuruldu",
   tur:"rejim",
   onem:4,
@@ -6689,7 +6689,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Sovyet denetimindeki doğu Macaristan'da Geçici Millî Meclis ve komünistlerin ağırlıkta olduğu bir geçici hükümet kuruldu. Budapeşte'de Ok-Haç yönetimi sürerken ülkede iki hükümet oluştu; geçici hükümet Ocak 1945'te mütareke imzaladı.",
   kaynak:"LoC Country Study Hungary 'Postwar Hungary' http://countrystudies.us/hungary/36.htm : \"On December 22, 1944, a provisional government emerged in Debrecen\"" },
 
-{ t:"1945-01-01",
+{ kimlik:"m-018404", t:"1945-01-01",
   b:"Toprak reformu başladı, kilise mülkleri devletleştirildi",
   tur:"rejim",
   onem:2,
@@ -6704,7 +6704,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Albania 4.htm : \"August Sweeping agricultural reforms begin; about half of arable land eventually redistributed to peasants from large landowners; most church properties nationalized.\"",
   ic_not_d:"GÜN BULUNAMADI (Ağustos 1945). Künye kısa ömürlü (pencere 1944-11-29 → 1945-09-02); günlü kırılma bulunamadı — üç madde de ay hassasiyetinde." },
 
-{ t:"1945-01-01",
+{ kimlik:"m-018405", t:"1945-01-01",
   b:"Geçici hükümet Kosova'nın Yugoslavya'ya iadesini kabul etti",
   tur:"toprak-kayip",
   onem:4,
@@ -6719,7 +6719,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Study Albania 'Table A. Chronology' http://countrystudies.us/albania/4.htm : \"1945 January Communist provisional government agrees to restore Kosovo to Yugoslavia as an autonomous region\" · USHMM 'Axis Invasion of Yugoslavia' (1941'de Kosova-Metohija'nın Arnavutluk'a bağlanması)",
   ic_not_d:"GÜN BULUNAMADI (Ocak 1945). Toprak kırılması: Kosova'nın fiilî devri 1944 sonu Partizan harekâtıyla da ilgili — senkron için gün aranmalı." },
 
-{ t:"1945-01-01",
+{ kimlik:"m-018406", t:"1945-01-01",
   b:"Yugoslavya Arnavutluk'taki komünist hükümeti tanıdı",
   tur:"diplomasi",
   onem:2,
@@ -6734,7 +6734,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Albania 4.htm : \"April Yugoslavia recognizes communist government in Albania.\" ve \"November Soviet Union recognizes provisional government\"",
   ic_not_d:"GÜN BULUNAMADI (Nisan 1945)." },
 
-{ t:"1945-01-20",
+{ kimlik:"m-018409", t:"1945-01-20",
   b:"Moskova mütarekesi: Macaristan 1937 sınırlarına döndü",
   tur:"toprak-kayip",
   onem:5,
@@ -6748,7 +6748,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Geçici hükümet Moskova'da mütareke imzaladı: Macaristan 31 Aralık 1937 sınırlarının dışında Çekoslovakya, Yugoslavya ve Romanya'dan aldığı bütün toprakları boşaltmayı ve ilhak mevzuatını kaldırmayı kabul etti. İki Viyana Hakemliği geçersiz ilân edildi.",
   kaynak:"Avalon Project 'Armistice Agreement with Hungary; January 20, 1945' https://avalon.law.yale.edu/wwii/hungary.asp : \"Hungary has accepted the obligation to evacuate all Hungarian troops and officials from the territory of Czechoslovakia, Yugoslavia, and Rumania occupied by her within the limits of the frontiers of Hungary existing on December 31, 1937\" · OH 'Hungary': \"On January 20, 1945, a Hungarian Provisional National Government signed an armistice agreement with the Allies in Moscow.\"" },
 
-{ t:"1945-02-02",
+{ kimlik:"m-018413", t:"1945-02-02",
   b:"Ekvador Japonya ile 7 Aralık 1941'den beri savaş hâlinde olduğunu ilan etti",
   tur:"savas",
   onem:2,
@@ -6762,7 +6762,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Cumhurbaşkanı ve kabine tarafından imzalanan bildiriyle Ekvador, Pearl Harbor saldırısının günü olan 7 Aralık 1941'den beri Japonya ile savaş hâlinde bulunduğunu ilan etti; bildiri Galápagos ve Salinas'ın ABD'ye geçici kullandırılmasını da hatırlattı. Ekvador 14 Şubat'ta Birleşmiş Milletler Bildirisi'ni imzaladı.",
   kaynak:"FRUS 1945 v09, belge 820 (Büyükelçi Scotten, Quito, 5 Şubat 1945) https://history.state.gov/historicaldocuments/frus1945v09/d820 (özet) · belge 821 (özet)" },
 
-{ t:"1945-02-04",
+{ kimlik:"m-018415", t:"1945-02-04",
   b:"Yalta Konferansı: Sovyetlerin Japonya'ya karşı savaşa girme şartları belirlendi",
   tur:"diplomasi",
   onem:4,
@@ -6777,7 +6777,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"OH Milestones 'The Yalta Conference, 1945' https://history.state.gov/milestones/1937-1945/yalta-conf : \"The Yalta Conference took place in a Russian resort town in the Crimea from February 4–11, 1945, during World War Two.\" · Avalon 'Yalta (Crimea) Conference' https://avalon.law.yale.edu/wwii/yalta.asp : \"the Soviet Union shall enter into war against Japan on the side of the Allies on condition that:\"",
   ic_not_d:"Madde günü konferansın açılışıdır (4 Şubat); Uzak Doğu anlaşmasının imza günü (11 Şubat) açılan sayfada tarih olarak yazılı değil ('February, 1945')." },
 
-{ t:"1945-02-07",
+{ kimlik:"m-018416", t:"1945-02-07",
   b:"Paraguay kararname-kanunla Mihver'e savaş ilan etti",
   tur:"savas",
   onem:2,
@@ -6792,7 +6792,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1945 v09, belge 1038 (Büyükelçi Beaulac, 6 Şubat 1945) ve dipnotu https://history.state.gov/historicaldocuments/frus1945v09/d1038 (özet) · belge 1039 (Roosevelt'ten Morínigo'ya, 8 Şubat 1945) (özet)",
   ic_not_d:"LoC Country Studies yalnız 'February 1945' diyor." },
 
-{ t:"1945-02-13",
+{ kimlik:"m-018417", t:"1945-02-13",
   b:"Budapeşte düştü, son Alman-Macar birlikleri teslim oldu",
   tur:"isgal",
   onem:4,
@@ -6806,7 +6806,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Aylar süren kuşatmanın sonunda kuşatılmış Budapeşte'de savaşan son Alman ve Macar birlikleri Sovyet ordusuna teslim oldu. Başkent Sovyet denetimine geçti.",
   kaynak:"USHMM '1945 Key Dates' https://encyclopedia.ushmm.org/content/en/article/1945-key-dates : \"Soviet troops accept the surrender of the last German and Hungarian units fighting in encircled Budapest , Hungary.\"" },
 
-{ t:"1945-02-14",
+{ kimlik:"m-018418", t:"1945-02-14",
   b:"Şili Japonya ile savaş hâlini ilan etti",
   tur:"savas",
   onem:2,
@@ -6821,7 +6821,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1945 v09, belge 622 (Cumhurbaşkanı Ríos'tan Roosevelt'e, 14 Şubat 1945) https://history.state.gov/historicaldocuments/frus1945v09/d622 (özet)",
   ic_not_d:"Mektup 14 Şubat tarihli; ilanın mektupla aynı gün mü önce mi yapıldığı okunmadı." },
 
-{ t:"1945-02-14",
+{ kimlik:"m-018419", t:"1945-02-14",
   b:"Kral Abdülazîz ile Başkan Roosevelt USS Quincy'de görüştü",
   tur:"diplomasi",
   onem:3,
@@ -6836,7 +6836,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Office of the Historian, FRUS 1945 Vol. VIII doc. 2 'Memorandum of Conversation Between the King of Saudi Arabia (Abdul Aziz Al Saud) and President Roosevelt, February 14, 1945, Aboard the U.S.S. \"Quincy\"' https://history.state.gov/historicaldocuments/frus1945v08/d2 (özet)",
   ic_not_d:"Geminin Büyük Acı Göl'de olduğu belge başlığında yok; konum yardımcı bilgi." },
 
-{ t:"1945-02-15",
+{ kimlik:"m-018421", t:"1945-02-15",
   b:"Venezuela Almanya ve Japonya ile savaş hâlini tanıdı",
   tur:"savas",
   onem:2,
@@ -6851,7 +6851,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1945 v09, belge 1196 (Büyükelçi Corrigan, Caracas, 16 Şubat 1945) https://history.state.gov/historicaldocuments/frus1945v09/d1196 (özet)",
   ic_not_d:"Telgraf 16 Şubat tarihli ve yayını 'last night' diyor → 15 Şubat. İkincil derlemeler 16 Şubat veriyor." },
 
-{ t:"1945-02-16",
+{ kimlik:"m-018422", t:"1945-02-16",
   b:"Currie-Foot anlaşması: İsviçre Müttefik ekonomik taleplerine uydu",
   tur:"antlasma",
   onem:2,
@@ -6866,7 +6866,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Historisches Lexikon der Schweiz 'Zweiter Weltkrieg' https://hls-dhs-dss.ch/de/articles/008927/ : \"in weiteren Abkommen vom 19. Dezember 1944 und vom 16. Februar 1945 (Mission Currie-Foot) kam sie den alliierten Forderungen weiter entgegen.\"",
   ic_not_d:"Heyetin ABD-İngiltere bileşimi ve anlaşmanın içeriği ayrıntısı HLS satırında yok (genel bilgi); taraflar koordinatörce daraltılabilir." },
 
-{ t:"1945-02-21",
+{ kimlik:"m-018423", t:"1945-02-21",
   b:"Brezilya kuvvetleri Monte Castello'yu ele geçirdi",
   tur:"savas",
   onem:2,
@@ -6880,7 +6880,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"24 Kasım-12 Aralık 1944 arasındaki dört başarısız saldırının ardından Brezilya Seferî Kuvveti beşinci hücumda Apeninler'deki Alman mevzii Monte Castello'yu aldı. Feb'in savaştaki en tanınmış zaferidir.",
   kaynak:"Encyclopedia.com — 'Brazilian Expeditionary Force (FEB)' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/brazilian-expeditionary-force-feb (özet)" },
 
-{ t:"1945-02-22",
+{ kimlik:"m-018424", t:"1945-02-22",
   b:"Vianden'in kurtuluşuyla Lüksemburg toprakları Alman kuvvetlerinden temizlendi",
   tur:"kurtulus",
   onem:3,
@@ -6895,7 +6895,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Luxembourg hükûmeti, 'The Second World War' https://luxembourg.public.lu/en/society-and-culture/history/second-world-war.html : “The liberation of Vianden on 22 February, the return from exile of Grand Duchess Charlotte on 14 April and finally the unconditional surrender of Germany on 8 May 1945 marked the end of the war.”",
   ic_not_d:"Başlıktaki 'toprakları temizlendi' yorumu kaynakta açıkça yok (kaynak 'savaşın sonunu işaret eden adımlar' der). Editör başlığı 'Vianden kurtarıldı' diye daraltabilir." },
 
-{ t:"1945-02-22",
+{ kimlik:"m-018425", t:"1945-02-22",
   b:"Uruguay Almanya ve Japonya'ya savaş ilan etti",
   tur:"savas",
   onem:2,
@@ -6910,7 +6910,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1945 v09, belge 1129 (Büyükelçi Dawson, Montevideo, 22 Şubat 1945) ve editör notu https://history.state.gov/historicaldocuments/frus1945v09/d1129 (özet)",
   ic_not_d:"HASSASİYET: Senato onayını bildiren basın telgrafı 145 dosya numarasıyla 22 Şubat 1945 tarihli (2-2245); kanunun yürürlük/ilan günü okunmadı. 22 Şubat en erken güvenli gün olarak yazıldı; ikincil derlemeler de 22 Şubat veriyor." },
 
-{ t:"1945-02-23",
+{ kimlik:"m-018427", t:"1945-02-23",
   b:"Türkiye Almanya ve Japonya'ya savaş ilân etti",
   tur:"savas",
   onem:3,
@@ -6924,7 +6924,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Türkiye, San Francisco Konferansı'na katılıp Birleşmiş Milletler'in kurucu üyesi olabilmek için Almanya ve Japonya'ya savaş ilân etti; ertesi gün (24 Şubat) Birleşmiş Milletler Beyannamesi'ne katıldı. Fiilî çatışmaya girilmedi.",
   kaynak:"TDV İslâm Ansiklopedisi 'TÜRKİYE' https://islamansiklopedisi.org.tr/turkiye : \"Türkiye, San Francisco Konferansı’na katılmak ve Birleşmiş Milletler’in kurucu üyesi olmak için Almanya ve Japonya’ya savaş ilân etti (23 Şubat 1945).\" · Avalon Project 'Declaration by United Nations' https://avalon.law.yale.edu/20th_century/decade03.asp (özet: katılanlar listesinde 'Turkey Feb. 24, 1945')" },
 
-{ t:"1945-03-01",
+{ kimlik:"m-018428", t:"1945-03-01",
   b:"Suudi Arabistan, Suriye ve Lübnan Birleşmiş Milletler Beyannamesi'ne katıldı",
   tur:"diplomasi",
   onem:3,
@@ -6939,7 +6939,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Avalon Project (Yale Law School) 'Declaration by United Nations; January 1, 1942' https://avalon.law.yale.edu/20th_century/decade03.asp (özet: katılanlar listesinde 'Saudi Arabia Mar. 1, 1945', 'Syria Mar. 1, 1945', 'Lebanon Mar. 1, 1945')",
   ic_not_d:"Savaş ilânlarının kendi günleri (Suriye ve Lübnan için Şubat 1945 sonu) açılan kaynaklarda yok; beyannameye katılım günü yazıldı. Konum: beyanname emanetçisi ABD hükümeti." },
 
-{ t:"1945-03-09",
+{ kimlik:"m-018429", t:"1945-03-09",
   b:"Japon darbesi: Çinhindi'ndeki Fransız sömürge yönetimi dağıtıldı",
   tur:"isgal",
   onem:4,
@@ -6954,7 +6954,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Studies 'Cambodia — The Emergence of Nationalism' http://countrystudies.us/cambodia/13.htm : Japonlar 9 Mart 1945'te Fransız sömürge yönetimini dağıttı (özet)",
   ic_not_d:"Olay bütün Çinhindi'ni kapsar; fransiz-cinhindi / nguyen-hanedani gruplarında aynı olay ayrıca yazılmış olabilir — birleştirmede mükerrer denetlensin. yer_kon Kamboçya odağına göre konuldu." },
 
-{ t:"1945-03-09",
+{ kimlik:"m-018430", t:"1945-03-09",
   b:"Kuzey Erdel'de Romen egemenliği yeniden kuruldu",
   tur:"toprak-kazanc",
   onem:4,
@@ -6969,7 +6969,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Study Romania 'Petru Groza's Premiership' http://countrystudies.us/romania/25.htm : \"On March 9, 1945, Groza announced that Romania had regained sovereignty over northern Transylvania\"",
   ic_not_d:"Groza hükümetinin kuruluş günü (6 Mart 1945) açılan kaynakta yok." },
 
-{ t:"1945-03-13",
+{ kimlik:"m-018432", t:"1945-03-13",
   b:"Kral Sihanouk Kamboçya'nın (Kampuchea) bağımsızlığını ilan etti",
   tur:"bagimsizlik",
   onem:4,
@@ -6984,7 +6984,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Studies Cambodia http://countrystudies.us/cambodia/13.htm : dört gün sonra Kral Sihanouk bağımsız Kampuchea'yı ilan etti (özet); Encyclopedia.com 'Prince Norodom Sihanouk' https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/prince-norodom-sihanouk : Mart 1945'te bağımsızlık ilanı (özet)",
   ic_not_d:"Gün '9 Mart + dört gün' ile okundu, kaynak rakamı açıkça yazmıyor. Yaygın anılan gün 12 Mart 1945 — akademik kaynakla ölçülemedi. İşgal/himaye altı ilan: künye kamboc-kralligi zaten sürüyor." },
 
-{ t:"1945-03-15",
+{ kimlik:"m-018434", t:"1945-03-15",
   b:"Arévalo göreve başladı; yeni demokratik anayasa yürürlükte",
   tur:"rejim",
   onem:3,
@@ -6999,7 +6999,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Encyclopedia of Latin American History and Culture 'Arévalo Bermejo, Juan José (1904–1990)' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/arevalo-bermejo-juan-jose-1904-1990 : 15 Mart 1945 göreve başladı (özet) · ELAHC 'Guatemala, Constitutions' : Mart 1945 anayasa (özet)",
   ic_not_d:"Anayasanın yürürlük günü (arama özetinde 13 Mart) açılan sayfada gün olarak yok; d'de yalnız 'Mart 1945' yazıldı." },
 
-{ t:"1945-03-22",
+{ kimlik:"m-018435", t:"1945-03-22",
   b:"Arap Birliği Antlaşması imzalandı",
   tur:"antlasma",
   onem:4,
@@ -7014,7 +7014,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'ARAP BİRLİĞİ' https://islamansiklopedisi.org.tr/arap-birligi : \"Birliğin amacı 25 Eylül 1944’te imzalanan İskenderiye Protokolü ile ortaya konulmuş ve 22 Mart 1945’te yirmi esas ve üç ek maddeden oluşan Arap Birliği Antlaşması imzalanmıştır.\" ; kurucu üyeler TDV Lübnan maddesinin ilişkili madde künyesinden (özet)",
   ic_not_d:"İmza yeri (Kahire) TDV cümlesinde yok. Yemen imzayı Mayıs 1945'te atmış olabilir — ölçülmedi; TDV Yemen maddesi yalnız '1945'te üye oldu' der." },
 
-{ t:"1945-03-27",
+{ kimlik:"m-018436", t:"1945-03-27",
   b:"Arjantin Almanya ve Japonya'ya savaş ilan etti",
   tur:"savas",
   onem:3,
@@ -7028,7 +7028,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Farrell hükûmeti 6.945 sayılı kararnameyle Almanya ve Japonya'ya karşı savaş hâli ilan etti; 31 Mart'taki ek kararname düşmanla ticaret yapan firmalara uygulanacak tedbirleri belirledi. Mexico City Amerikalar Konferansı kararına uyan bu adımla Arjantin'in yarımküredeki yalnızlığı sona erdi.",
   kaynak:"FRUS 1945 v09, belge 319 (Arjantin Dışişleri Bakanlığı'ndan ABD Büyükelçiliğine, 11 Nisan 1945) https://history.state.gov/historicaldocuments/frus1945v09/d319 (özet) · Office of the Historian 'Argentina' (özet)" },
 
-{ t:"1945-04-04",
+{ kimlik:"m-018441", t:"1945-04-04",
   b:"Košice'de Çekoslovak geçici hükûmeti kuruldu",
   tur:"kurtulus",
   onem:4,
@@ -7043,7 +7043,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Study Czech Republic 'Czech Resistance' https://countrystudies.us/czech-republic/32.htm : \"Guerrilla activity intensified after the formation of a provisional Czechoslovak government in Kosice on April 4, 1945.\"",
   ic_not_d:"Košice Programı'nın ilanı 5 Nisan olarak bilinir; bu oturumda kaynakla ölçülmedi, yazılmadı." },
 
-{ t:"1945-04-04",
+{ kimlik:"m-018442", t:"1945-04-04",
   b:"Son Alman birlikleri Macaristan'dan çıkarıldı",
   tur:"isgal",
   onem:4,
@@ -7058,7 +7058,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Study Hungary 35.htm : \"on April 4, 1945, the last German troops were driven out of Hungary.\" · USHMM 'The Holocaust in Hungary': \"By April 1945, the Soviets had completely taken over Hungary.\"",
   ic_not_d:"yer_kon temsilî (batı sınır bölgesi)." },
 
-{ t:"1945-04-13",
+{ kimlik:"m-018444", t:"1945-04-13",
   b:"Kızıl Ordu Viyana'yı ele geçirdi",
   tur:"kurtulus",
   onem:4,
@@ -7072,7 +7072,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"30 Mart'ta Avusturya topraklarına giren Kızıl Ordu, Viyana'yı Alman kuvvetlerinden aldı. Başkent ve doğu Avusturya Sovyet denetimine girdi; Renner geçici hükûmeti bu bölgede kuruldu.",
   kaynak:"LoC Country Study Austria 'The Anschluss and World War II' https://countrystudies.us/austria/41.htm : \"On March 30, 1945, the Red Army entered Austrian territory and captured Vienna on April 13.\"" },
 
-{ t:"1945-04-14",
+{ kimlik:"m-018447", t:"1945-04-14",
   b:"Büyük Düşes Charlotte sürgünden Lüksemburg'a döndü",
   tur:"kurtulus",
   onem:3,
@@ -7086,7 +7086,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"1940'ta hükûmetiyle birlikte İngiltere'ye kaçan Büyük Düşes Charlotte 14 Nisan 1945'te ülkesine döndü. Sürgündeki meşru yönetimin başkente dönüşü, işgal döneminin siyasal olarak kapanması anlamına geldi.",
   kaynak:"Luxembourg hükûmeti, 'The Second World War' https://luxembourg.public.lu/en/society-and-culture/history/second-world-war.html : “the return from exile of Grand Duchess Charlotte on 14 April” · USHMM 'Luxembourg': “After the occupation, the Grand Duchess of Luxembourg and her government fled to Great Britain.”" },
 
-{ t:"1945-04-19",
+{ kimlik:"m-018450", t:"1945-04-19",
   b:"ABD Farrell hükûmetini tanıdı, Arjantin ile normal ilişkiler yeniden kuruldu",
   tur:"diplomasi",
   onem:2,
@@ -7100,7 +7100,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Mexico City'deki Amerikalar Konferansı katılımcılarının, Arjantin'in Mihver'e savaş ilanının ardından ilişkileri yeniden kurma kararı üzerine ABD Farrell hükûmetini resmen tanıdı. Haziran 1944'ten beri süren diplomatik tecrit sona erdi.",
   kaynak:"US Dept. of State, Office of the Historian, 'Argentina' https://history.state.gov/countries/argentina (özet)" },
 
-{ t:"1945-04-27",
+{ kimlik:"m-018453", t:"1945-04-27",
   b:"Geçici hükûmet Anschluss'u geçersiz sayıp bağımsız Avusturya Cumhuriyeti'ni ilan etti",
   tur:"bagimsizlik",
   onem:5,
@@ -7115,7 +7115,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Study Austria 'Foundation of the Second Republic' https://countrystudies.us/austria/42.htm : \"On April 27, 1945, the provisional government issued a decree nullifying the Anschluss and reestablishing an independent, democratic Republic of Austria under the 1920 constitution as amended in 1929.\"",
   ic_not_d:"Künye f=1945-04-01 'gün kaynaklarda çelişkili' notlu; LoC'nin ölçtüğü ilan günü 27 Nisan'dır — künye koordinatörce gözden geçirilebilir (kunye_sorunlari)." },
 
-{ t:"1945-04-30",
+{ kimlik:"m-018456", t:"1945-04-30",
   b:"Hitler Berlin'deki sığınağında intihar etti",
   tur:"rejim",
   onem:4,
@@ -7129,7 +7129,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Sovyet kuvvetleri Berlin'i kuşatmışken Hitler sığınağında intihar etti. Nazi rejiminin başı ortadan kalktı; bir hafta sonra Alman silahlı kuvvetleri koşulsuz teslim oldu.",
   kaynak:"USHMM '1945: Key Dates' https://encyclopedia.ushmm.org/content/en/article/1945-key-dates : \"April 30 Hitler commits suicide in his bunker in Berlin.\"" },
 
-{ t:"1945-04-30",
+{ kimlik:"m-018457", t:"1945-04-30",
   b:"ABD kuvvetleri batıdan Avusturya'ya girmeye başladı",
   tur:"isgal",
   onem:3,
@@ -7144,7 +7144,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Study Austria https://countrystudies.us/austria/41.htm : \"United States forces began entering Austria on April 30, and French and British troops soon followed.\"",
   ic_not_d:"Giriş noktası kaynakta yok; yer_kon temsilî (Tirol batı sınırı) — kamera odağı için." },
 
-{ t:"1945-05-02",
+{ kimlik:"m-018458", t:"1945-05-02",
   b:"İtalya'daki Alman kuvvetlerinin teslimi yürürlüğe girdi",
   tur:"kurtulus",
   onem:4,
@@ -7159,7 +7159,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"USHMM 'Italy' https://encyclopedia.ushmm.org/content/en/article/italy : \"Representatives of the German command in Italy signed the surrender on April 29, and it became effective on May 2, 1945.\"",
   ic_not_d:"İmza yeri (Caserta) USHMM satırında yok; genel bilgi, yer_kon ona göre." },
 
-{ t:"1945-05-04",
+{ kimlik:"m-018459", t:"1945-05-04",
   b:"Hollanda, Kuzeybatı Almanya ve Danimarka'daki Alman kuvvetleri teslim oldu",
   tur:"kurtulus",
   onem:5,
@@ -7174,7 +7174,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Nationalmuseet 'German occupation (1940-1945)' https://en.natmus.dk/historical-knowledge/denmark/german-occupation-1940-1945/ : “On 4 May 1945 at 20.35 it was announced on British radio that the German troops in Holland, North-West Germany and Denmark had surrendered.” · Frihedsmuseet https://frihedsmuseet.dk/en/knowledge/the-danish-occupation : “But Bornholm is not liberated until 5 April 1946.”",
   ic_not_d:"Teslimin imza yeri/günü (Lüneburg) kaynaklarda yok; t = BBC duyurusu. Yer koordinatı Kopenhag (duyurunun alındığı başkent) — ölçülmüş olay yeri değil." },
 
-{ t:"1945-05-08",
+{ kimlik:"m-018464", t:"1945-05-08",
   b:"Norveç'teki Alman kuvvetleri Müttefiklere teslim oldu",
   tur:"kurtulus",
   onem:5,
@@ -7188,7 +7188,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Norveç'teki Alman kuvvetleri 8 Mayıs 1945'te Müttefiklere teslim oldu ve beş yıllık işgal sona erdi. Quisling tutuklandı, vatana ihanetten yargılanarak 24 Ekim 1945'te idam edildi.",
   kaynak:"USHMM 'Norway' https://encyclopedia.ushmm.org/content/en/article/norway : “On May 8, 1945, German forces in Norway surrendered to the Allies. Quisling was arrested and found guilty of treason.”" },
 
-{ t:"1945-05-08",
+{ kimlik:"m-018465", t:"1945-05-08",
   b:"Oniki Ada'da İngiliz askerî idaresi kuruldu",
   tur:"isgal",
   onem:4,
@@ -7203,7 +7203,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İA 'Oniki Ada': \"Adalarda 8 Mayıs 1945’te kurulan İngiliz askerî idaresi Rodos ve Oniki Ada’ya hâkim görünmekle birlikte yönetimin her kademesinde Yunanlılar bulunuyordu.\"",
   ic_not_d:"TDV 'Rodos' 'Almanlar 1945 Mayısına kadar Oniki Ada’yı ele geçirdi' der — uyumlu. Künye t=1945-09-02 pencere ucu: künye kimliği (İtalyan) bu tarihten sonra fiilen İngiliz idaresidir — koordinatöre: 8 Mayıs sonrası için ayrı işgal kimliği gerekebilir (künyeye dokunulmadı)." },
 
-{ t:"1945-05-09",
+{ kimlik:"m-018468", t:"1945-05-09",
   b:"Manş Adaları beş yıllık Alman işgalinden kurtuldu",
   tur:"kurtulus",
   onem:3,
@@ -7218,7 +7218,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Hansard, 'Victory in Europe' (HL Deb 8 May 1945) https://api.parliament.uk/historic-hansard/lords/1945/may/08/victory-in-europe : “Our dear Channel Islands will be free to-morrow.” (özet) · işgal için: Hansard, 'The Channel Islands' (HL Deb 9 Jul 1940) https://api.parliament.uk/historic-hansard/lords/1940/jul/09/the-channel-islands (adaları 'occupy the islands to-day—that is, the Germans')",
   ic_not_d:"İşgalin günü (1940 Haziran sonu/Temmuz başı) incelenen kaynaklarda bulunamadı; yalnız kurtuluş maddesi yazıldı. t, 8 Mayıs konuşmasındaki 'to-morrow'dan çıkarıldı (= 9 Mayıs)." },
 
-{ t:"1945-05-29",
+{ kimlik:"m-018470", t:"1945-05-29",
   b:"Fransızlar Şam'ı top ve uçakla bombaladı; İngiliz müdahalesiyle ateşkes geldi",
   tur:"savas",
   onem:3,
@@ -7233,7 +7233,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Office of the Historian, FRUS 1945 Vol. VIII doc. 1082 (Wadsworth, 'Beirut , May 29, 1945—9 p.m.') https://history.state.gov/historicaldocuments/frus1945v08/d1082 : \"At 8 p.m. Satterthwaite phoned from Brit Leg that French airplane had just dropped bombs on and machine-gunned city.\" · FRUS 1945 Vol. VIII doc. 1086 (Churchill'den Truman'a, 30 Mayıs 1945) https://history.state.gov/historicaldocuments/frus1945v08/d1086 : \"Here the French have been shelling the town and causing serious loss of life and destruction of property.\" · TDV İslâm Ansiklopedisi 'SURİYE' https://islamansiklopedisi.org.tr/suriye : \"Bir taraftan ülkedeki etkinliğini devam ettirecek antlaşmaları imzalatmaya çalışıyor, diğer taraftan Mayıs 1945’te savaşın sona ermesinin hemen ardından bölgedeki askerî varlığını arttırıyordu.\" ; \"Çatışmaların yoğunlaşması üzerine İngiltere’nin müdahalesiyle ateşkes sağlandı, Fransa antlaşma taleplerinden vazgeçti ve 1946 baharında Suriye’yi terketmek zorunda kaldı.\"",
   ic_not_d:"Bombardıman günü FRUS 1082'den (29 Mayıs akşamı, Şam'dan telefonla bildirilen top ve uçak saldırısı). Ateşkesin günü ölçülmedi; d'deki ateşkes/çekilme bilgisi TDV'den." },
 
-{ t:"1945-06-10",
+{ kimlik:"m-018472", t:"1945-06-10",
   b:"Avustralya 9. Tümeni Brunei Körfezi'ne çıktı; Brunei Japon işgalinden kurtarıldı",
   tur:"kurtulus",
   onem:4,
@@ -7248,7 +7248,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Australian War Memorial, Ooi Keat Gin, 'Prelude to invasion: covert operations before the re-occupation of Northwest Borneo, 1944-45' https://www.awm.gov.au/articles/journal/j37/borneo : 10 Haziran 1945 çıkarmalarından sonraki dört gün içinde OBOE 6'nın ilk hedeflerine ulaşıldı (özet)",
   ic_not_d:"Brunei kasabasının alınış günü ayrıca ölçülmedi." },
 
-{ t:"1945-07-04",
+{ kimlik:"m-018474", t:"1945-07-04",
   b:"Avusturya'da dört güçlü Müttefik denetim mekanizması ve işgal bölgeleri kuruldu",
   tur:"isgal",
   onem:4,
@@ -7263,7 +7263,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Avalon 'Agreement on Control Machinery in Austria' https://avalon.law.yale.edu/wwii/waust01.asp : \"The Allied Control Machinery in Austria will consist of an Allied Council, an Executive Committee and staffs appointed by the four Governments concerned\" · LoC Country Study Austria https://countrystudies.us/austria/43.htm (özet: bölge sınırları 'early July 1945')",
   ic_not_d:"yer_kon Viyana (uygulama yeri); imza Londra'da." },
 
-{ t:"1945-07-17",
+{ kimlik:"m-018477", t:"1945-07-17",
   b:"Potsdam (Berlin) Konferansı toplandı",
   tur:"diplomasi",
   onem:3,
@@ -7278,7 +7278,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Avalon 'The Berlin (Potsdam) Conference, July 17-August 2, 1945' https://avalon.law.yale.edu/20th_century/decade17.asp : \"The Berlin Conference of the Three Heads of Government of the U. S. S. R., U. S. A., and U. K., which took place from July 17 to August 2, 1945\"",
   ic_not_d:"Kısa ömürlü künye (1945-06-05→09-02): 3 kırılma bulunamadı; bu madde ile 2 Ağustos protokolü yazıldı." },
 
-{ t:"1945-08-02",
+{ kimlik:"m-018479", t:"1945-08-02",
   b:"Potsdam kararları: Oder-Neisse doğusu Polonya'ya, Königsberg SSCB'ye; işgal ilkeleri",
   tur:"toprak-kayip",
   onem:5,
@@ -7293,7 +7293,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Avalon 'The Berlin (Potsdam) Conference' https://avalon.law.yale.edu/20th_century/decade17.asp : \"including the area of the former free city of Danzig, shall be under the administration of the Polish State\" · \"the ultimate transfer to the Soviet Union of the City of Koenigsberg and the area adjacent to it\"",
   ic_not_d:"Avalon'da protokol başlığı 'Protocol of the Proceedings, August l, 1945'; konferans 2 Ağustos'ta kapandı. Kapanış günü yazıldı. Hüküm 'yönetim'dir, nihai sınır barış antlaşmasına bırakıldı." },
 
-{ t:"1945-08-06",
+{ kimlik:"m-018480", t:"1945-08-06",
   b:"ABD Hiroşima'ya atom bombası attı",
   tur:"savas",
   onem:4,
@@ -7307,7 +7307,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"ABD Ordu Hava Kuvvetleri Hiroşima'ya ilk atom bombasını attı. Potsdam Bildirisi'ni reddeden Japonya'nın teslimiyetine giden son haftalar başladı.",
   kaynak:"USHMM 'World War II in the Pacific' https://encyclopedia.ushmm.org/content/en/article/world-war-ii-in-the-pacific : 6 Ağustos 1945 Hiroşima (özet); LoC Country Studies Japan http://countrystudies.us/japan/33.htm (özet)" },
 
-{ t:"1945-08-08",
+{ kimlik:"m-018481", t:"1945-08-08",
   b:"Sovyetler Birliği Japonya'ya savaş ilan etti",
   tur:"savas",
   onem:4,
@@ -7322,7 +7322,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Avalon Project 'Soviet Declaration of War on Japan; August 8, 1945' https://avalon.law.yale.edu/wwii/s4.asp : \"On Aug. 8, People's Commissar for Foreign Affairs of the U.S.S.R. Molotoff received the Japanese Ambassador, Mr. Sato, and gave him, on behalf of the Soviet Government, the following for transmission to the Japanese Government\"",
   ic_not_d:"Kızıl Ordu'nun Mançurya'ya girişi açılan kaynakta ayrıca tarihlenmedi; metinde ilan edilen savaş başlangıcı (9 Ağustos) ile ilişkilendirildi." },
 
-{ t:"1945-08-09",
+{ kimlik:"m-018482", t:"1945-08-09",
   b:"ABD Nagazaki'ye ikinci atom bombasını attı",
   tur:"savas",
   onem:3,
@@ -7337,7 +7337,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"USHMM 'World War II in the Pacific' https://encyclopedia.ushmm.org/content/en/article/world-war-ii-in-the-pacific : ABD 9 Ağustos 1945'te Nagazaki'ye atom bombası attı (özet)",
   ic_not_d:"ÇELİŞKİ: LoC Country Studies Japan (http://countrystudies.us/japan/33.htm) Nagazaki'yi 8 Ağustos diye verir; USHMM günü tutuldu." },
 
-{ t:"1945-08-09",
+{ kimlik:"m-018483", t:"1945-08-09",
   b:"SSCB Japonya'ya savaş ilan etti ve Mançurya'ya girdi",
   tur:"savas",
   onem:4,
@@ -7352,7 +7352,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Avalon Project 'Soviet Declaration of War on Japan' (8 Ağustos 1945) https://avalon.law.yale.edu/wwii/s4.asp : Sovyet hükûmeti yarından, yani 9 Ağustos'tan itibaren Japonya ile savaş hâlinde sayılacak (özet); Avalon 'Soviet Denunciation of Pact with Japan' 5 Nisan 1945 (başlık); LoC Country Studies China http://countrystudies.us/china/22.htm : Yalta'da Sovyet birliklerini Mançurya'ya getiren anlaşma (özet)",
   ic_not_d:"Mançukuo'nun işgali ve Puyi'nin esareti künyede 1945-08-19 maddesi olarak MEVCUT (MANCURYA-ISG-1014: eski 1945-08-31 ay üst sınırıydı, Yamakawa / Jilin kronolojisine göre düzeltildi); şehir şehir Sovyet işgali data/kronoloji_sinir_nokta2.js'te; mancukuo taraflara bilerek konmadı (çift görünmesin)." },
 
-{ t:"1945-08-10",
+{ kimlik:"m-018484", t:"1945-08-10",
   b:"Moğolistan Japonya'ya savaş ilan etti",
   tur:"savas",
   onem:3,
@@ -7367,7 +7367,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LOC Mongolia http://countrystudies.us/mongolia/30.htm : \"On August 10, 1945, two days after the Soviet Union had declared war on Japan, Mongolia also declared war on Japan.\"",
   ic_not_d:"İkinci cümledeki harekât ayrıntısı kaynakta yok — gerekirse çıkarın." },
 
-{ t:"1945-08-14",
+{ kimlik:"m-018485", t:"1945-08-14",
   b:"Japonya teslim olmayı kabul etti",
   tur:"savas",
   onem:5,
@@ -7382,7 +7382,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"USHMM 'World War II in the Pacific' https://encyclopedia.ushmm.org/content/en/article/world-war-ii-in-the-pacific : 14 Ağustos 1945 Japonya teslim olmayı kabul etti (özet); LoC Country Studies Japan http://countrystudies.us/japan/33.htm : imparatorun teslimiyet çağrısı (özet)",
   ic_not_d:"LoC Country Studies Indonesia teslimiyeti 15 Ağustos diye verir (Japonya saatiyle yayın günü); USHMM günü tutuldu." },
 
-{ t:"1945-08-14",
+{ kimlik:"m-018486", t:"1945-08-14",
   b:"Çin-Sovyet antlaşmasıyla Çin, Moğolistan'ın bağımsızlığını tanımayı kabul etti",
   tur:"diplomasi",
   onem:4,
@@ -7397,7 +7397,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LOC Mongolia http://countrystudies.us/mongolia/30.htm : \"On August 14, 1945, in the Sino-Soviet Treaty of Friendship and Alliance, China agreed to recognize the independence of Mongolia.\"",
   ic_not_d:"İmza yeri Moskova açılan sayfada yazılı değil." },
 
-{ t:"1945-08-15",
+{ kimlik:"m-018487", t:"1945-08-15",
   b:"Kamboçya'da Son Ngoc Thanh başbakanlığında yeni hükûmet kuruldu",
   tur:"siyaset",
   onem:2,
@@ -7411,7 +7411,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Japonya'nın teslim olduğu gün Kamboçya'da Son Ngoc Thanh'ın başbakan vekili olduğu yeni hükûmet kuruldu. Müttefikler Ekim'de Phnom Penh'e girince Thanh Japonlarla iş birliğinden tutuklanıp Fransa'ya sürüldü.",
   kaynak:"LoC Country Studies Cambodia http://countrystudies.us/cambodia/13.htm : 15 Ağustos 1945'te, Japonya'nın teslim olduğu gün, Son Ngoc Thanh başbakan vekili olarak yeni hükûmet kuruldu (özet)" },
 
-{ t:"1945-08-16",
+{ kimlik:"m-018488", t:"1945-08-16",
   b:"Tayland barış bildirisi: savaş ilanı geçersiz sayıldı, Malay ve Şan eyaletleri iade edilecek",
   tur:"toprak-kayip",
   onem:4,
@@ -7426,7 +7426,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"FRUS 1945 c. VI d. 957 (Moffat görüşme notu, 24 Ağustos 1945) https://history.state.gov/historicaldocuments/frus1945v06/d957 : 16 Ağustos 1945 Tay barış bildirisinin Malay ve Şan eyaletlerinin İngiltere'ye iadesini öngördüğü (özet); FRUS 1945 c. VI d. 924 : Naip savaş ilanını anayasaya aykırı ve hükümsüz ilan eder (özet)",
   ic_not_d:"d. 924 Ocak 1945 tarihli bir öneri metnidir; hükümsüzlük ifadesinin 16 Ağustos bildirisinde yer aldığı arama özetinden. Fiilî iade günü kuşak dışında." },
 
-{ t:"1945-08-18",
+{ kimlik:"m-018492", t:"1945-08-18",
   b:"Endonezya anayasası ilan edildi; Sukarno cumhurbaşkanı, Hatta yardımcısı oldu",
   tur:"rejim",
   onem:4,
@@ -7441,7 +7441,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Studies 'Indonesia — The National Revolution, 1945-50' http://countrystudies.us/indonesia/16.htm : 17 Ağustos ilanını izleyen gün yeni bir anayasa ilan edildi; Müttefikler Eylül sonuna kadar Cava'ya çıkmadı (özet); FRUS 1945 c. VI d. 852 https://history.state.gov/historicaldocuments/frus1945v06/d852 : Soekarno cumhuriyeti kendisi başkan, Hatta başkan yardımcısı olarak ilan etti (özet)",
   ic_not_d:"ÇELİŞKİ: FRUS d. 852 (8 Ekim 1945 memorandumu) Sukarno-Hatta ilanını 19 Ağustos 1945 diye verir; Country Studies anayasayı 18 Ağustos'a koyar ama başkanlık seçimine gün vermez. Başkanlık seçiminin 18 Ağustos olduğu Endonezya resmî kaynaklarıyla doğrulanamadı (dpr.go.id 403, mpr.go.id 500)." },
 
-{ t:"1945-09-02",
+{ kimlik:"m-018497", t:"1945-09-02",
   b:"Japonya Tokyo Körfezi'nde USS Missouri'de teslimiyet belgesini imzaladı",
   tur:"son",
   onem:5,
