@@ -949,6 +949,10 @@ function dolguVerisiYukle(cb) {
   _dolguYuk.bekleyen.push(cb);
   if (_dolguYuk.durum === "iniyor") return;
   _dolguYuk.durum = "iniyor";
+  // Zaman dilimli parça kipinde halka parçaları da şimdi istenir (geo_coz açılışta dolgu parçası istemez).
+  if (window.__DOLGU_PARCA_KIP && typeof window.__dolguParcaAc === "function") {
+    try { window.__dolguParcaAc(idxTarih(suanki).y); } catch (eD) { /* kayıtlar yine iner */ }
+  }
   function bitti(ok) {
     if (ok) { try { _dolguKur(); } catch (e) { ok = false; console.error("[dolgu] çözülemedi:", e); } }
     _dolguYuk.durum = ok && dolgular.length ? "hazir" : "hata";
@@ -1856,7 +1860,12 @@ function bVeriKapisi() {
 
 var dolguImza = null;
 function dolguGuncelle(t) {
-  if (!dolgular.length) return;
+  if (!dolgular.length) {
+    // DOLGU-YAYIN-1202: `main`de dolgu yalnız 1281 öncesini çiziyordu ve açılışta iniyordu. Açılış
+    // tablosunda 14 satır 1281 öncesine düşer (Eyyubi, Tang…) ⇒ o günlerde bekleme: hemen yükle.
+    if (_dolguYuk.durum === "yok" && t < gunIdx("1281-01-01")) { try { dolguHepAcik(); } catch (e) { /* sonraki gün yeniden dener */ } }
+    return;
+  }
   var acik = true;
   try {
     // Katman stil yüklenmeden önce yoktur; `getLayoutProperty` o hâlde konsola
@@ -1895,6 +1904,19 @@ function dolguGuncelle(t) {
   // dolgu bütün zamanlar için aynı katmandır; anahtar da rozet de yok (index.html).
 }
 
+// DOLGU-YAYIN-1202 — AÇILIŞTA DOLGU İNMEZ. Tam dolgu (dolgu_ust.js gzip 2,1 MB + açılış yılının
+// parçaları ~1,7 MB) açılışta indirilince her ziyaret +3,1 MB oluyordu (ölçüldü, taban 20,4 → 23,5 MB).
+// Kullanıcı sayfayla ilk etkileşime girene (tıklama · dokunma · tuş · tekerlek) kadar beklenir;
+// açılış günü (1 Ocak 1281) `main`de de dolgusuzdu (aktif kayıt 0), yani ilk görünüm değişmez.
+function dolguIlkEtkilesimdeAc() {
+  if (window.DOLGU) { dolguHepAcik(); return; }
+  var olaylar = ["pointerdown", "keydown", "wheel", "touchstart"];
+  function ac() {
+    olaylar.forEach(function (o) { document.removeEventListener(o, ac, true); });
+    try { dolguHepAcik(); } catch (e) { console.error("Ⓑ dolgu yüklenemedi:", e); }
+  }
+  olaylar.forEach(function (o) { document.addEventListener(o, ac, true); });
+}
 // MOTOR-YAMA-5GUN-B-1118 — dolgu katmanı HEP AÇIK: kutu yok, bu yüzden veri açılışta (tembel dosya)
 // indirilir ve inince o günün kesiti yazılır. Dosya yoksa/inmezse atlas A görünümünde çalışır
 // (`window.DOLGU || []`); konsola `dolguVerisiYukle` yazar.
@@ -4017,7 +4039,7 @@ harita.on("load", function () {
   // kusuru siteyi açılmaz kılmamalı.
   try { ufukSeciciKur(); } catch (e) { console.error("Ⓑ ufuk seçicisi kurulamadı:", e); }
   try { bVeriKapisi(); } catch (e) { console.error("Ⓑ veri kapısı kurulamadı:", e); }
-  try { dolguHepAcik(); } catch (e) { console.error("Ⓑ dolgu yüklenemedi:", e); }   // 5GUN-B-1118: dolgu hep açık
+  try { dolguIlkEtkilesimdeAc(); } catch (e) { console.error("Ⓑ dolgu yüklenemedi:", e); }   // 5GUN-B-1118: dolgu hep açık (veri ilk etkileşimde iner)
 
   var lejant = document.createElement("div");
   lejant.className = "lejant";

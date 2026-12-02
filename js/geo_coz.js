@@ -393,6 +393,9 @@
   function pGerekenler(H, yil) {
     var m = H.m, out = [];
     if (!m) return out;
+    // DOLGU-YAYIN-1202: dolgu parçaları, app.js dolguyu isteyene kadar (`__dolguParcaAc`) istenmez —
+    // açılışta ~1,7 MB gzip inmesin (ölçüldü). devlet/dönem etkilenmez.
+    if (H.ad === "dolgu" && !kok.__DOLGU_PARCA_ISTE) return out;
     for (var k = 0; k < m.kat.length; k++) {
       var W = m.kat[k], w = Math.floor(yil / W);
       for (var j = w - 1; j <= w; j++) {
@@ -513,6 +516,12 @@
     return true;
   }
   kok.parcaGerek = parcaGerek;
+  // app.js `dolguVerisiYukle` çağırır: dolgu parçaları o andan sonra (mevcut yıl için hemen) istenir.
+  kok.__dolguParcaAc = function (yil) {
+    kok.__DOLGU_PARCA_ISTE = true;
+    pSonYil = null;                       // aynı yıl için yeniden planla
+    return parcaGerek(yil);
+  };
   // Teşhis: o yıl için GEREKEN parçaların hepsi indi mi?
   kok.parcaHazirMi = function (yil) {
     if (!PARCA_KIP) return true;
