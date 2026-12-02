@@ -7,7 +7,7 @@
 // =====================================================================
 
 window.OLAYLAR_ORTAASYA1115B = [
-{ t:"1918-07-14",
+{ kimlik:"m-017326", t:"1918-07-14",
   k:"siyaset",
   onem:3,
   dunya:1,
@@ -21,7 +21,7 @@ window.OLAYLAR_ORTAASYA1115B = [
   d:"12 Temmuz 1918'de Kızıl Arvat'ta demiryolcular Taşkent Çeka'sının başkanı Frolov'u ve muhafızlarını öldürdükten iki gün sonra Aşkabat'ta Sosyal Devrimci işçi Funtikov önderliğinde bir hükûmet kuruldu; Krasnovodsk ve Merv'de ayaklanmalar izledi. Hükûmet kendini Aşkabat Komitesi diye adlandırdı.",
   kaynak:"M. Sargent, British Military Involvement in Transcaspia (1918-1919), ARAG Caucasus Series 04/02, 2004, s. 9-10 (files.ethz.ch/isn/87659/04_apr.pdf): «Two days later a government was formed in Ashkhabad, with Funtikov, a Socialist-Revolutionary worker as the leader» · hassasiyet: GÜN (12 Temmuz + 2 gün)." },
 
-{ t:"1919-07-15",
+{ kimlik:"m-017480", t:"1919-07-15",
   k:"savas",
   onem:3,
   dunya:1,
