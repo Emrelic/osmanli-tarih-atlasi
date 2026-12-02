@@ -1252,7 +1252,10 @@ def _devlet_hesap(i, kim, g, ham, govdeler, kb, kt, g_liste, rapor, g_agac=None)
     # DOLGU-HIZ-1202 (HAVVA cProfile: +268 sn, kesişim 6.312 → 22.323 çağrı) — c adayın BÜTÜN talebidir
     # (büyük komşuda kıta boyu); yüzler t'nin içindedir ⇒ c, t'nin kutusunun (pay _KIRP_PAY) dışında
     # yüzlere değemez. clip_by_rect kutu içindeki köşeleri olduğu gibi bırakır. Kırpma bozulursa c kalır.
-    if iddia:
+    # ⚠️ KAPALI (02.12 HAVVA sınavı, 400 kesit × 4 işçi): çıktı DEĞİŞTİ — 1.685 anahtardan 3'ü, 5,39 km²
+    # (vizigot/bosluk 0476–0480: 5,37 km²). Sebep bilinmiyor (geçersiz c'de clip_by_rect şüpheli) ⇒
+    # bit bit eşit bir kırpma bulunana kadar `DOLGU_ADAY_KIRP=1` ile yalnız deneme için açılır.
+    if iddia and _KIRP_ACIK:
         _tx0, _ty0, _tx1, _ty1 = t.bounds
         _kr = []
         for j, c in iddia:
@@ -1441,6 +1444,7 @@ def _delik_talebi(g, engel_govde, sayac=False):
 # ═══════════════════════════════════════════════════════════════════════════
 _YUZ_TOL = 1e-10            # derece² (~1 m²): bundan küçük yüz kayan nokta artığıdır, bölünmez
 _KIRP_PAY = 0.01            # derece: aday talebi t kutusunun bu kadar dışından kırpılır (DOLGU-HIZ-1202)
+_KIRP_ACIK = os.environ.get("DOLGU_ADAY_KIRP") == "1"   # varsayılan KAPALI: çıktıyı değiştirdi (02.12 HAVVA)
 _ADAY_DELIK = {}            # kesit başına aday delik talebi ezberi {"agac": g_agac, j: parça} (DOLGU-HIZ-1202)
 _RIO_ENV = []               # süreç başına TEK rasterio ortamı (DOLGU-HIZ-1202: defenv 23.094 kez kuruluyordu)
 
