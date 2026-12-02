@@ -62,15 +62,24 @@ function sinifla(o) {
   if (p.m === 1 && p.d === 1) return "yil"; // açıklamasız 1 Ocak: yıl gibi ele alınır (yer tutucu olabilir)
   return "gun";
 }
+// Ay hassasiyetli maddede ay: `gun` metninde Miladî ay adı varsa O (çoğu kayıtta t=YYYY-01-01 yer tutucudur,
+// ay yalnız gun metnindedir: "2 H. Şevval / 624 Nisan (günü bilinmiyor)"); yoksa t'nin ayı.
+const AYNO = { ocak: 1, "şubat": 2, mart: 3, nisan: 4, "mayıs": 5, haziran: 6, temmuz: 7, "ağustos": 8, "eylül": 9, ekim: 10, "kasım": 11, "aralık": 12 };
+function aydan(o, p) {
+  const ana = kucuk(o.gun).replace(/\([^)]*\)|\[[^\]]*\]/g, " "), bul = [...ana.matchAll(new RegExp(AY, "g"))].map(m => AYNO[m[1]]);
+  return bul.length ? bul[bul.length - 1] : p.m;
+}
 // pencere [lo, hi] gün sayısı; kaba/okunamadı → null (pencere denetimi yapılmaz)
 function pencere(o) {
   const p = tparca(o.t); if (!p) return null; const s = sinifla(o);
   if (s === "gun") return p.d ? [gunSayisi(p.y, p.m, p.d), gunSayisi(p.y, p.m, p.d)] : [gunSayisi(p.y, p.m, 1), gunSayisi(p.y, p.m, 1)];
-  if (s === "ay") return [gunSayisi(p.y, p.m, 1), aySonu(p.y, p.m)];
+  if (s === "ay") { const m = aydan(o, p); return [gunSayisi(p.y, m, 1), aySonu(p.y, m)]; }
   if (s === "yil") return [gunSayisi(p.y, 1, 1), gunSayisi(p.y, 12, 31)];
   return null;
 }
-function tabanGun(o) { const p = tparca(o.t); return p ? gunSayisi(p.y, p.m, p.d || 1) : 0; }
+// Taban sıra anahtarı: pencereli maddede pencerenin ilk günü (ay bilinen madde, yer tutucu 1 Ocak'a yığılmaz);
+// diğerlerinde t.
+function tabanGun(o) { const w = pencere(o); if (w) return w[0]; const p = tparca(o.t); return p ? gunSayisi(p.y, p.m, p.d || 1) : 0; }
 
 // ── öncelikli kuyruk ────────────────────────────────────────────────────────
 class Yigin { constructor() { this.a = []; }
@@ -206,7 +215,7 @@ function sinav() {
 // girdi: [{ kimlik, sonra:[…], dayanak:"…" }]. Yalnız o iki alan eklenir; yazmadan önce yeniden yüklenip
 // maddenin geri kalanının AYNI olduğu doğrulanır. İdempotent (zaten bağı olan madde atlanır).
 function bagYaz(girdi, yaz) {
-  const liste = K.yuklemeSirasi().filter(y => !/devletler\.js$/.test(y)), yerleri = new Map(), rapor = { yazilan: [], atlanan: [], hata: [] };
+  const liste = K.yuklemeSirasi(), yerleri = new Map(), rapor = { yazilan: [], atlanan: [], hata: [] };
   for (const yol of liste) { const d = K.dosyaDizileri(fs.readFileSync(path.join(KOK, yol), "utf8"), yol); for (const ad of Object.keys(d)) for (const o of d[ad]) if (o && o.kimlik) yerleri.set(o.kimlik, yol); }
   const dosyaIs = {}; for (const g of girdi) { const yol = yerleri.get(g.kimlik); if (!yol) { rapor.hata.push(g.kimlik + ": madde bulunamadı"); continue; } (dosyaIs[yol] = dosyaIs[yol] || []).push(g); }
   for (const yol of Object.keys(dosyaIs)) {

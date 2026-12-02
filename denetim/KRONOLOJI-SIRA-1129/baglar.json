@@ -280,7 +280,8 @@
  {
   "kimlik": "m-007042",
   "sonra": [
-   "m-007050"
+   "m-007050",
+   "m-007052"
   ],
   "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Kösedağ Savaşı'ndan sonra Anadolu'yu işgal eden Moğollar Amasya'yı zaptetti»",
   "kaynak": "elle"
@@ -288,7 +289,8 @@
  {
   "kimlik": "m-007043",
   "sonra": [
-   "m-007050"
+   "m-007050",
+   "m-007052"
   ],
   "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Kösedağ Savaşı'nın (1243) ardından Kayseri on günlük bir direnişten sonra Moğollar'ın eline geçti»",
   "kaynak": "elle"
@@ -296,9 +298,49 @@
  {
   "kimlik": "m-007045",
   "sonra": [
-   "m-007050"
+   "m-007050",
+   "m-007052"
   ],
   "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Kösedağ Savaşı'ndan sonra Anadolu Selçuklu Devleti'ne egemen olan İlhanlılar Tokat Emirliği'ni»",
+  "kaynak": "elle"
+ },
+ {
+  "kimlik": "m-022085",
+  "sonra": [
+   "m-004768",
+   "m-004769",
+   "m-004770",
+   "m-022088",
+   "m-022089"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Malazgirt'ten sonra Ebû Nasr Memlân'ın Tebriz hâkimiyetine son verildi»",
+  "kaynak": "elle"
+ },
+ {
+  "kimlik": "m-022552",
+  "sonra": [
+   "m-005577",
+   "m-005580"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Katvân'dan sonra III. İbrâhim Karahıtay himayesinde Semerkant tahtına geçti»",
+  "kaynak": "elle"
+ },
+ {
+  "kimlik": "m-006162",
+  "sonra": [
+   "m-006160",
+   "m-022860"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Hıttîn Savaşı'ndan sonra Selâhaddin Taberiye'yi fethetti»",
+  "kaynak": "elle"
+ },
+ {
+  "kimlik": "m-025198",
+  "sonra": [
+   "m-011143",
+   "m-025201"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Mühlberg'den sonra Philipp Halle'de İmparator V. Karl'a teslim oldu»",
   "kaynak": "elle"
  },
  {
