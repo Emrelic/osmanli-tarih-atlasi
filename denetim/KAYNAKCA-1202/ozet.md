@@ -7,18 +7,18 @@
  "halka": 0,
  "bos": 2,
  "bulunamadi": 686,
- "guvensiz": 66,
- "taninmayan": 2352,
- "guvenli": 12752,
- "ikincil": 3225,
+ "guvensiz": 67,
+ "taninmayan": 2386,
+ "guvenli": 12686,
+ "ikincil": 3256,
  "kaynakliMadde": 0,
- "madde": 18068,
- "kaynak": 12145,
+ "madde": 18066,
+ "kaynak": 12144,
  "hashCarpisma": 1,
- "cipak": 760,
- "tdv": 1385,
+ "cipak": 759,
+ "tdv": 1383,
  "okunmadi": 197,
- "kaynaksizBorc": 1065
+ "kaynaksizBorc": 1067
 }
 ```
 
