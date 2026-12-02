@@ -242,7 +242,7 @@ window.KRONOLOJI_COK_OKYANUSYA = [
   ic_not_d:"Doğrulama 28 Ekim 2026: gün MoAD ile doğrulandı. Ondalıklı oran (%90,77) NAA/AEC sayfalarından alınamadı (NAA zaman aşımı) — MoAD'ın «90 per cent»i yazıldı. 127. ve 51. madde ayrıntıları açılan sayfada okunmadı (yardımcı cümle)." },
 
 { t:"1992-06-03", b:"Mabo kararı: Avustralya Yüksek Mahkemesi 'terra nullius' doktrinini reddedip yerli mülkiyet hakkını (native title) tanıdı", tur:"reform", onem:4, dunya:2, kapsam:"ic",
-  etiket:["konu-siyasi","reform","avustralya"], yer_id:"", taraflar:["avustralya"],
+  etiket:["konu-siyasi","reform","avustralya"], yer_id:"Canberra", taraflar:["avustralya"],
   d:"Mabo v Queensland (No 2) kararı 3 Haziran 1992'de Eddie Koiki Mabo ve Murray Adaları halkının davasını kabul etti; 1788'de kıtanın 'sahipsiz' sayılması hukuken geçersiz sayıldı. Karar 1993 tarihli Native Title Act'in zeminini hazırladı.",
   kaynak:"Museum of Australian Democracy, «Milestones in Australian democracy» zaman çizelgesi (explore.moadoph.gov.au/timelines/milestones-in-australian-democracy.html) — sayfa AÇILDI: «Mabo Case, 03-06-1992 ... native land title was not extinguished by British occupation».",
   gun:"3 Haziran 1992 (MoAD zaman çizelgesi)",
