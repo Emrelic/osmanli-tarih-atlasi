@@ -858,27 +858,27 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"sardinya-piyemonte", t:"1855-01-10", b:"Kırım Savaşı'na katılım kararı", tur:"diplomasi", onem:4, dunya:3, kapsam:"dis", yer_id:"Torino",
   etiket:["piyemonte","diplomasi","askeri","konu-askeri","konu-diplomasi"],
   d:"Cavour, doğrudan bir çıkarı olmamasına rağmen küçük bir kolordu göndererek Osmanlı-İngiliz-Fransız ittifakı yanında Kırım Savaşı'na katıldı; hesap, savaş sonrası Paris Barış Kongresi'nde Piyemonte'ye \"İtalyan meselesi\"ni büyük güçlerin önüne getirme fırsatı vermekti — ve tam da öyle oldu.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı" },
+  kaynak:"W. R. Thayer, The Life and Times of Cavour, c. I (Boston 1914), archive.org lifetimescavour01thayuoft, s.327 (Kırım ittifakı bölümü): 'Early that very evening (January 10) the preliminary papers were signed' — 10 Ocak 1855 akşamı ön protokol imzalandı" },
 
 { devlet:"sardinya-piyemonte", t:"1858-07-21", b:"Plombières görüşmesi — Cavour-Napolyon III gizli anlaşması", tur:"diplomasi", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["piyemonte","diplomasi","konu-diplomasi"],
   d:"Cavour, Fransa İmparatoru III. Napolyon ile gizlice buluşup Avusturya'ya karşı ortak bir savaş ve savaş sonrası toprak paylaşımı (Piyemonte Lombardiya-Venedik'i alacak, Fransa karşılığında Savoy ve Nice'i alacak) üzerinde anlaştı; bu gizli pazarlık, bir yıl sonraki II. Bağımsızlık Savaşı'nın diplomatik zeminini kurdu.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı", yer_kon:[47.965,6.458] },
+  kaynak:"W. R. Thayer, The Life and Times of Cavour, c. I (Boston 1914), archive.org lifetimescavour01thayuoft, s.528: 'It was Wednesday, July 21, 1858. At eleven o'clock Cavour was shown ... into the Emperor's cabinet' (Cavour 20 Temmuz akşamı Plombières'e ulaştı)", yer_kon:[47.965,6.458] },
 
 { devlet:"sardinya-piyemonte", t:"1859-04-29", b:"II. Bağımsızlık Savaşı'nın başlaması", tur:"savas", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["piyemonte","askeri","milliyetcilik","konu-askeri","konu-siyasi"],
   d:"Avusturya, Piyemonte'nin seferberliğini durdurmasını isteyen bir ültimatom verip reddedilince savaş ilan etti — tam olarak Cavour'un Plombières'te tasarladığı senaryoydu. Fransız-Piyemonte ordusu birkaç ay içinde Lombardiya'yı ele geçirecekti.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı", yer_id:"Torino" },
+  kaynak:"W. R. Thayer, The Life and Times of Cavour, c. II (Boston 1914), archive.org lifetimesofcavou02thay, Austrian ultimatum bölümü: 'At last, on the 29th, the vanguard and three army corps crossed the Ticino at Gravellone and two other corps at Bereguardo' (Gyulai, 29 Nisan 1859)", yer_id:"Torino" },
 
 { devlet:"sardinya-piyemonte", t:"1859-06-04", b:"Magenta Savaşı", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["piyemonte","askeri","konu-askeri"],
   d:"Fransız-Piyemonte kuvvetleri Avusturya ordusunu Magenta'da yenip Milano yolunu açtı; savaş sırasında kullanılan koyu mor-kırmızı boya rengine bu zaferin adı verildi (magenta rengi).",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı", yer_kon:[45.465,8.879] },
+  kaynak:"W. R. Thayer, The Life and Times of Cavour, c. II (Boston 1914), archive.org lifetimesofcavou02thay, Magenta bölümü: 'At eight o'clock on the morning of June 4 Mellinet's division of the Guard left Trecate, reached San Martino ... crossed' (savaş 4 Haziran 1859)", yer_kon:[45.465,8.879] },
 
 { devlet:"sardinya-piyemonte", t:"1859-06-24", b:"Solferino Savaşı", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["piyemonte","askeri","konu-askeri"],
   d:"On dokuzuncu yüzyılın en büyük çaplı savaşlarından biri olan Solferino'da Fransız-Piyemonte ordusu Avusturya'yı kesin biçimde yendi. Savaş alanındaki korkunç manzarayı gören İsviçreli işadamı Henry Dunant'ın tanıklığı, birkaç yıl sonra Uluslararası Kızılhaç Komitesi'nin kurulmasına doğrudan yol açacaktı — savaşın İtalyan birleşmesi dışındaki en kalıcı mirası budur.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı", yer_kon:[45.373,10.567] },
+  kaynak:"W. R. Thayer, The Life and Times of Cavour, c. II (Boston 1914), archive.org lifetimesofcavou02thay, Solferino bölümü: 'the 24th of June, 1859'; 'at 6 A. M. on June 24, when the great battle began'", yer_kon:[45.373,10.567] },
 
 { devlet:"sardinya-piyemonte", t:"1859-07-11", b:"Villafranca Ateşkesi", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["piyemonte","antlasma","diplomasi","konu-diplomasi"],
@@ -888,7 +888,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"sardinya-piyemonte", t:"1860-03-24", b:"Torino Antlaşması — Nice ve Savoy'un Fransa'ya devri", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis", yer_id:"Torino",
   etiket:["piyemonte","toprak-kayip","antlasma","konu-askeri","konu-diplomasi"],
   d:"Plombières'teki gizli sözün gereği yerine getirildi: Piyemonte, Fransız desteğinin karşılığı olarak hanedanın kadim beşiği Savoy'u ve Nice'i (Garibaldi'nin doğum yeri) Fransa'ya devretti — birleşme sürecinin İtalya'nın kendi eski topraklarından ödediği tek büyük bedeldi.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı" },
+  kaynak:"W. R. Thayer, The Life and Times of Cavour, c. II (Boston 1914), archive.org lifetimesofcavou02thay, Nice-Savoy bölümü: Torino Antlaşması'nın 24 Mart'ta imzalandığı ('the Treaty on March 24'); Nice plebisiti 15 Nisan; ayrıca Bolton King, A History of Italian Unity 1814-1871 (London 1899), archive.org rshistoryofitali02kinguoft, s.~120 plebisitler 15-22 Nisan" },
 
 { devlet:"sardinya-piyemonte", t:"1860-11-04", b:"Orta İtalya plebisitlerinin sonuçlanması", tur:"birlesme", onem:4, dunya:4, kapsam:"ic", yer_id:"Torino",
   etiket:["piyemonte","milliyetcilik","anayasa","konu-siyasi","konu-islahat","konu-hukuk"],
@@ -903,7 +903,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"italya", t:"1861-06-06", b:"Cavour'un ölümü", tur:"olum", onem:4, dunya:2, kapsam:"ic", yer_id:"Torino",
   etiket:["italya-birlik","siyaset","konu-siyasi","konu-kisiler"],
   d:"Birleşmenin mimarı Cavour, krallığın ilanından yalnızca üç ay sonra ateşli bir hastalıktan öldü; Roma ve Venedik'in henüz krallığa katılmadığı, \"işin bittiği\" bir anda liderini kaybeden genç devlet, birleşmeyi tamamlama görevini onsuz üstlenecekti.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı" },
+  kaynak:"W. R. Thayer, The Life and Times of Cavour, c. II (Boston 1914), archive.org lifetimesofcavou02thay, Cavour'un ölümü: 'he died at a quarter to seven in the morning. It was Thursday, June 6, 1861'" },
 
 { devlet:"italya", t:"1862-08-29", b:"Aspromonte — Garibaldi'nin Roma seferinin durdurulması", tur:"kriz", onem:3, dunya:2, kapsam:"ic", yer_id:"",
   etiket:["italya-birlik","askeri","kriz","konu-askeri","konu-siyasi"],
@@ -933,17 +933,17 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"italya", t:"1882-05-20", b:"Üçlü İttifak'ın imzalanması", tur:"ittifak", onem:5, dunya:5, kapsam:"dis", yer_id:"",
   etiket:["italya-birlik","ittifak","diplomasi","konu-diplomasi"],
   d:"İtalya, Fransa ile Tunus üzerine yaşadığı sömürge rekabetinin ardından Almanya ve Avusturya-Macaristan ile savunma amaçlı bir ittifak imzaladı — ironik biçimde, Avusturya'ya karşı üç bağımsızlık savaşı vermiş bir devlet, şimdi o devletle aynı ittifak masasındaydı. Bu ittifak sistemi, otuz iki yıl sonra I. Dünya Savaşı'nın patlak vermesindeki blok yapısının kurucu taşlarından biri olacaktı.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI, standart akademik konsensüs", yer_id:"Viyana" },
+  kaynak:"A. F. Pribram, The Secret Treaties of Austria-Hungary 1879-1914, c. I (Harvard UP 1920), s.64 ve sonrası: 'The Triple Alliance of 1882 ... Vienna, May 20, 1882'; ayrıca The Background of the War (1918) 'signed at Vienna, May 20, 1882, by Count Kalnoky ... and Count Robilant'", yer_id:"Viyana" },
 
 { devlet:"italya", t:"1896-03-01", b:"Adwa Savaşı yenilgisi", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["italya-birlik","askeri","kolonyalizm","konu-askeri","konu-siyasi"],
   d:"İtalya'nın Habeşistan'ı sömürgeleştirme girişimi, İmparator II. Menelik'in ordusuna Adwa'da ağır bir yenilgiyle sonuçlandı — bir Afrika devletinin bir Avrupa sömürgeci gücünü açık savaşta yenip bağımsızlığını koruduğu, dönemin nadir örneklerinden biri. Yenilgi İtalya'da hükümetin düşmesine yol açtı ve sömürge hırslarını on beş yıl geciktirdi.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı", yer_id:"Adua" },
+  kaynak:"TDV İslâm Ansiklopedisi, 'İtalya' maddesi (islamansiklopedisi.org.tr/italya): 'İtalya, Adova'da utanç verici bir hezimet yaşamış (1 Mart 1896)'", yer_id:"Adua" },
 
 { devlet:"italya", t:"1900-07-29", b:"I. Umberto'nun suikastı", tur:"olum", onem:3, dunya:1, kapsam:"ic", yer_id:"",
   etiket:["italya-birlik","kriz","suikast","konu-siyasi","konu-kisiler"],
   d:"Kral I. Umberto, anarşist Gaetano Bresci tarafından Monza'da tabancayla öldürüldü; suikast, Bresci'nin bir yıl önce hükümetin işçi gösterilerine ateş açtırmasının (Bava-Beccaris Katliamı) intikamıydı. Tahta oğlu III. Vittorio Emanuele geçti.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı", yer_kon:[45.584,9.274] },
+  kaynak:"TDV İslâm Ansiklopedisi, 'İtalya' maddesi (islamansiklopedisi.org.tr/italya): '29 Temmuz 1900 tarihinde Umberto öldürülünce yerine III. Vittorio Emanuele kral oldu'", yer_kon:[45.584,9.274] },
 
 { devlet:"italya", t:"1908-12-28", b:"Messina Depremi", tur:"felaket", onem:4, dunya:2, kapsam:"ic", yer_id:"Messina",
   etiket:["italya-birlik","kriz","konu-siyasi","afet","afet-deprem","afet-volkan-firtina"],
@@ -988,17 +988,17 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"italya", t:"1917-10-24", b:"Caporetto Bozgunu", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["italya-birlik","askeri","konu-askeri"],
   d:"Alman takviyeli Avusturya-Macaristan kuvvetleri, yeni sızma taktikleriyle İtalyan cephesini Caporetto'da yardı; İtalyan ordusu yüz kilometreden fazla geri çekilmek zorunda kaldı, yüz binlerce asker esir düştü. Bozgun, İtalyan siyasî hafızasında ulusal utancın simgesi olarak kaldı (\"Caporetto\" kelimesi İtalyancada hâlâ \"büyük felaket\" anlamında kullanılır).",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı", yer_kon:[46.246,13.579] },
+  kaynak:"John Buchan, A History of the Great War, c. IV (London 1922), archive.org historyofgreatwa0004john_y6r0, 'Caporetto and the Piave' bölümü: 'Dawn broke on the 24th in thick mist and driving rain' (24 Ekim 1917 saldırı)", yer_kon:[46.246,13.579] },
 
 { devlet:"italya", t:"1918-10-24", b:"Vittorio Veneto Zaferi'nin başlaması", tur:"savas", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["italya-birlik","askeri","konu-askeri"],
   d:"Caporetto'nun tam bir yıl dönümünde başlatılan büyük İtalyan taarruzu, çökmekte olan Avusturya-Macaristan ordusunu kesin biçimde dağıttı; zafer, İtalya'nın savaştan galip çıkmasını sağladı ve Caporetto'nun utancını simgesel olarak sildi.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı", yer_kon:[45.977,12.302] },
+  kaynak:"John Buchan, A History of the Great War, c. IV (London 1922), archive.org historyofgreatwa0004john_y6r0, Piave bölümü: 'Meantime, on Thursday, the 24th, the Grappa battle had begun'; Piave geçişi 26 Ekim civarı", yer_kon:[45.977,12.302] },
 
 { devlet:"italya", t:"1918-11-03", b:"Villa Giusti Mütarekesi — Avusturya-Macaristan'ın teslimi", tur:"antlasma", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["italya-birlik","antlasma","son","konu-siyasi","konu-diplomasi"],
   d:"Vittorio Veneto zaferinin ardından Avusturya-Macaristan, İtalya ile ateşkes imzalayıp savaştan çekildi; mütareke, çok uluslu imparatorluğun dağılma sürecini de hızlandırdı. Trentino ve Trieste böylece fiilen İtalyan kontrolüne geçti.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı", yer_id:"Padova" },
+  kaynak:"John Buchan, A History of the Great War, c. IV (London 1922), archive.org historyofgreatwa0004john_y6r0, ekler, s.450: 'Terms of Armistice with Austria-Hungary (Signed on November 3, 1918)'", yer_id:"Padova" },
 
 { devlet:"italya", t:"1919-04-28", b:"Antalya ve çevresinin işgali", tur:"isgal", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["italya-birlik","isgal","kolonyalizm","konu-askeri","konu-siyasi"],
