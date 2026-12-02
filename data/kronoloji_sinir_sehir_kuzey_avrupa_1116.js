@@ -12,7 +12,7 @@
 //   bu dosyada yalnız KARŞILIĞI OLMAYAN iki madde var.
 window.KRONOLOJI_SEHIR_KUZEY_AVRUPA_1116 = [
 
-{ t:"1536-10-01", kesinlik:"ay", gun:"Ekim 1536 (gün kaynakta yok)",
+{ kimlik:"m-010986", t:"1536-10-01", kesinlik:"ay", gun:"Ekim 1536 (gün kaynakta yok)",
   b:"III. Christian'ın håndfestning'i (Norgesparagrafı) — Norveç artık ayrı bir krallık olmayacak, Danimarka'nın parçası sayıldı",
   tur:"birlesme", onem:4, dunya:2, kapsam:"dis", yer_id:"Trondheim", odak_yer:["Trondheim"],
   devlet:"norvec-kralligi", devletler:["norvec-kralligi","danimarka"],
@@ -21,7 +21,7 @@ window.KRONOLOJI_SEHIR_KUZEY_AVRUPA_1116 = [
   ic_not_d:"Gün: snl.no kaynağında YOK (yalnız 1536). 'norvec-kralligi' künyesinin t'si 1537-01-01 (devletler.js) bu madde ile uyumludur. İkinci akademik kaynak (Norsk historisk leksikon / Imsen) bulunamadı: tek ulusal ansiklopedi dayanağı, borç.",
   kaynak:"Store norske leksikon, «Christian 3.» https://snl.no/Christian_3. — «Norge skal heretter ikke være eller hete et kongerike for seg»." },
 
-{ t:"1645-01-01", kesinlik:"yil", gun:"1645 (gün kaynakta yok)",
+{ kimlik:"m-012459", t:"1645-01-01", kesinlik:"yil", gun:"1645 (gün kaynakta yok)",
   b:"İsveç Gotland'ı Danimarka'dan devraldı (1361'de Danimarka'ya geçen ada 284 yıl sonra İsveç'in oldu)",
   tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"Visby", odak_yer:["Visby"],
   devlet:"isvec", devletler:["isvec","danimarka"],
