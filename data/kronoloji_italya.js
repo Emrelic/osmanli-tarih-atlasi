@@ -313,7 +313,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"napoli", t:"1734-05-25", b:"Bitonto Muharebesi — Bourbon Napoli Krallığı'nın kuruluşu", tur:"kurulus", onem:5, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["napoli","askeri","hanedan","konu-askeri","konu-siyasi","konu-hanedan"],
   d:"İspanyol Bourbon prensi Carlos, Bitonto'da Avusturya kuvvetlerini yenip Napoli'yi ele geçirdi; krallık böylece bir asır aradan sonra yeniden bağımsız bir taç olarak kuruldu ve Bourbon hanedanının Güney İtalya'daki iki asırlık hâkimiyeti başladı.",
-  kaynak:"data/devletler.js `napoli` embedded kronoloji: \"İspanyol Bourbon prensi Carlos, Bitonto Muharebesi'nde Avusturya kuvvetlerini yenip Napoli'yi ele geçirdi; bağımsız Bourbon krallığı olarak yeniden kuruldu\"", yer_kon:[41.107,16.69] },
+  kaynak:"TDV İslâm Ansiklopedisi, «napoli» (islamansiklopedisi.org.tr/napoli) [yalnız yıl teyitli; gün teyitsiz]", yer_kon:[41.107,16.69] },
 
 { devlet:"napoli", t:"1735-07-03", b:"Carlos'un Napoli ve Sicilya kralı olarak taç giymesi", tur:"hukumdar", onem:3, dunya:2, kapsam:"ic", yer_id:"Palermo",
   etiket:["napoli","hanedan","konu-hanedan"],
@@ -402,7 +402,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"cenova", t:"1261-03-13", b:"Nymphaeum Antlaşması — Karadeniz kapısının açılması", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["ceneviz","antlasma","ekonomi","konu-diplomasi","konu-ekonomi"],
   d:"Bizans İmparatoru VIII. Mihail, Latin İmparatorluğu'nu devirme mücadelesinde desteğine karşılık Cenova'ya Karadeniz'de geniş ticaret ayrıcalıkları tanıdı. Antlaşma, cumhuriyetin Kırım kıyısında (Kefe başta olmak üzere) bir asır sürecek koloni ağının hukukî temelini attı.",
-  kaynak:"data/devletler.js `cenova` embedded kronoloji: \"Nymphaeum Antlaşması ile Bizans'tan Karadeniz'de ticaret ayrıcalığı aldı — Kırım kolonizasyonunun önünü açtı\"", yer_kon:[38.427,27.415] },
+  kaynak:"TDV İslâm Ansiklopedisi, «ceneviz» (islamansiklopedisi.org.tr/ceneviz)", yer_kon:[38.427,27.415] },
 
 { devlet:"cenova", t:"1284-08-06", b:"Meloria Deniz Savaşı — Pisa'nın deniz gücü olarak sonu", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["ceneviz","askeri","konu-askeri"],
@@ -452,7 +452,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"cenova", t:"1475-06-06", b:"Kefe'nin Osmanlı'ya düşmesi", tur:"toprak-kayip", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["ceneviz","toprak-kayip","askeri","konu-askeri"],
   d:"Gedik Ahmed Paşa komutasındaki Osmanlı donanması Kefe'yi kuşatıp birkaç gün içinde teslim aldı; cumhuriyetin bir buçuk asırlık Kırım koloni ağının kalbi kayboldu. Kefe'nin düşüşü, Cenova'nın Karadeniz'deki ekonomik varlığının fiilen sonu anlamına geliyordu.",
-  kaynak:"data/devletler.js `cenova` embedded kronoloji: \"Kefe, Osmanlı'ya düştü\"", yer_id:"Kefe" },
+  kaynak:"TDV İslâm Ansiklopedisi, «kefe» (islamansiklopedisi.org.tr/kefe) [yalnız yıl teyitli; gün teyitsiz]", yer_id:"Kefe" },
 
 { devlet:"cenova", t:"1528-09-12", b:"Andrea Doria'nın anayasa reformu", tur:"anayasa", onem:5, dunya:2, kapsam:"ic", yer_id:"Cenova",
   etiket:["ceneviz","anayasa","reform","islahat","konu-islahat","konu-hukuk"],
@@ -482,7 +482,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"cenova", t:"1797-06-14", b:"Napolyon'un cumhuriyeti ilga etmesi — Ligurya Cumhuriyeti'nin kuruluşu", tur:"son", onem:5, dunya:3, kapsam:"dis", yer_id:"Cenova",
   etiket:["ceneviz","isgal","son","konu-askeri","konu-siyasi"],
   d:"Napolyon'un İtalya Seferi sırasında Cenova, aristokratik anayasası feshedilip Fransız modelinde bir Ligurya Cumhuriyeti'ne dönüştürüldü; yedi yüzyıllık bağımsız Ceneviz Cumhuriyeti böylece resmen sona erdi.",
-  kaynak:"data/devletler.js `cenova` (t:\"1797-06-14\"): \"Napolyon tarafından ilga edildi\"" },
+  kaynak:"TDV İslâm Ansiklopedisi, «ceneviz» (islamansiklopedisi.org.tr/ceneviz) [yalnız yıl teyitli; gün teyitsiz]" },
 
 { devlet:"sardinya-piyemonte", t:"1815-06-09", b:"Viyana Kongresi — Cenova'nın Sardinya-Piyemonte'ye katılması", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis", yer_id:"Cenova",
   etiket:["ceneviz","diplomasi","konu-askeri","konu-diplomasi"],
@@ -650,7 +650,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"floransa", t:"1434-09-26", b:"Cosimo de' Medici'nin sürgünden dönüp fiilî iktidarı ele geçirmesi", tur:"hukumdar", onem:5, dunya:3, kapsam:"ic", yer_id:"Floransa",
   etiket:["floransa","hanedan","kurulus","konu-siyasi","konu-hanedan","konu-demografi"],
   d:"Rakip Albizzi ailesince bir yıl önce sürgüne gönderilen Cosimo, müttefiklerinin şehirdeki yeni seçim sonuçlarıyla geri çağrılıp Floransa'ya döndü ve resmî bir unvan taşımadan, cumhuriyetin kurumlarını arkadan yöneterek fiilî hükümdar hâline geldi. Medici hanedanının altmış yıl sürecek (aralıklı) hâkimiyeti burada başlar.",
-  kaynak:"data/devletler.js `floransa` embedded kronoloji: \"Cosimo de' Medici sürgünden dönüp şehrin fiilî hâkimi oldu\" (t:\"1434-09-26\")" },
+  kaynak:"TDV İslâm Ansiklopedisi, «toskana» (islamansiklopedisi.org.tr/toskana) [yalnız yıl teyitli; gün teyitsiz]" },
 
 { devlet:"floransa", t:"1436-03-25", b:"Floransa Katedrali kubbesinin açılışı", tur:"mimari", onem:4, dunya:4, kapsam:"ic", yer_id:"Floransa",
   etiket:["floransa","mimari","kultur","imar","konu-kultur","konu-imar"],
@@ -725,7 +725,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"toskana", t:"1737-07-09", b:"Medici hanedanının sona ermesi", tur:"bolunme", onem:5, dunya:2, kapsam:"ic", yer_id:"Floransa",
   etiket:["floransa","toskana","hanedan","konu-siyasi","konu-hanedan"],
   d:"Son Medici büyük dükü Gian Gastone'nin varissiz ölümüyle, iki buçuk asırlık Medici hâkimiyeti sona erdi; taç önceden yapılan Avrupa diplomatik anlaşmaları uyarınca Habsburg-Lorraine hanedanına geçti — dükalık artık Viyana'dan atanan bir naip tarafından yönetilecekti.",
-  kaynak:"data/devletler.js `toskana` embedded kronoloji: \"Medici hanedanı sönünce taç Habsburg-Lorraine hanedanına geçti\" (t:\"1737-07-09\")" },
+  kaynak:"TDV İslâm Ansiklopedisi, «toskana» (islamansiklopedisi.org.tr/toskana) [yalnız yıl teyitli; gün teyitsiz]" },
 
 { devlet:"toskana", t:"1786-11-30", b:"Toskana'nın ölüm cezasını kaldıran ilk Avrupa devleti olması", tur:"kanun", onem:4, dunya:4, kapsam:"ic", yer_id:"Floransa",
   etiket:["floransa","toskana","hukuk","reform","konu-islahat","konu-hukuk"],
