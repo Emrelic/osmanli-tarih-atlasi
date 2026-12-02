@@ -9,7 +9,7 @@
 
 window.OLAYLAR_ALM1115B = [
 // ---------------- A · Lübeck ----------------
-{ t:"1810-12-01", kesinlik:"ay", k:"siyaset", onem:3, dunya:2, kapsam:"dis",
+{ kimlik:"m-014634", t:"1810-12-01", kesinlik:"ay", k:"siyaset", onem:3, dunya:2, kapsam:"dis",
   yer_id:"Lübeck",
   b:"Napolyon Lübeck'i Fransız İmparatorluğu'na kattı",
   gun:"Aralık 1810",
@@ -19,7 +19,7 @@ window.OLAYLAR_ALM1115B = [
   ic_not_d:"Gün kaynakta yok (ay hassasiyeti). Künye lubeck-sehri kronolojisi 1811-01-01 (yıl) yazıyor; EB1911 'December 1810' dediği ve Treccani 'nel 1810' dediği için 1810-12 alındı (iki kaynak). Fransız yönetimi sırasındaki sahip kimliği atlasın Ren sol yakası kalıbıyla fransa-cumhuriyet (imparatorluk dönemi dahil) yazıldı.",
   kaynak:"Encyclopaedia Britannica 11. basım (1911), 'Lübeck' (en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/L%C3%BCbeck): \"Napoleon annexed it to his empire in December 1810\"; \"it was made a free city of the Empire by Frederick II\" (1226) · Treccani Enciclopedia on line 'Lubecca' (treccani.it/enciclopedia/lubecca/, okundu): «nel 1810 la città fu incorporata nell'Impero francese» · hassasiyet: AY" },
 
-{ t:"1813-01-01", kesinlik:"yil", k:"siyaset", onem:2, dunya:1, kapsam:"dis",
+{ kimlik:"m-014688", t:"1813-01-01", kesinlik:"yil", k:"siyaset", onem:2, dunya:1, kapsam:"dis",
   yer_id:"Lübeck",
   b:"Lübeck Fransız egemenliğine karşı ayaklandı ve özgür şehir statüsünü geri aldı",
   gun:"1813",
@@ -29,7 +29,7 @@ window.OLAYLAR_ALM1115B = [
   ic_not_d:"YALNIZ YIL teyitli; gün ve ay kaynakta yok → YYYY-01-01 + yıl hassasiyeti (CLAUDE.md 'Tarih uydurma'). Gerçek kurtuluş ayı ayrıca araştırılacak borçtur; pencere ucu bu yüzden yıl başına konmuştur.",
   kaynak:"Encyclopaedia Britannica 11. basım (1911), 'Lübeck' (en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/L%C3%BCbeck, okundu): \"after rising against the French in 1813\" … \"recognized by the Congress of Vienna as a free and Hanse town of the German Confederation\" · Treccani 'Lubecca' (okundu): «dopo la liberazione nel 1813» · hassasiyet: YIL" },
 
-{ t:"1937-04-01", k:"siyaset", onem:3, dunya:2, kapsam:"ic",
+{ kimlik:"m-017988", t:"1937-04-01", k:"siyaset", onem:3, dunya:2, kapsam:"ic",
   yer_id:"Lübeck",
   b:"Büyük Hamburg Yasası yürürlüğe girdi — Lübeck'in bağımsız eyalet statüsü sona erdi",
   gun:"1 Nisan 1937",
@@ -40,7 +40,7 @@ window.OLAYLAR_ALM1115B = [
   kaynak:"Geschichtsbuch Hamburg (Landeszentrale für politische Bildung), «Das Groß-Hamburg-Gesetz 1937/38» (geschichtsbuch.hamburg.de/epochen/nationalsozialismus/das-gross-hamburg-gesetz-1937-38/, okundu): «das am 26. Januar 1937 erlassen wurde, ab dem 1. April 1937 wirkte»; «die Hansestadt Lübeck ihre über 700 Jahre alte Eigenständigkeit verlor» · Treccani 'Lubecca' (okundu): «nel 1937 la città cessò di essere un Land autonomo e fu aggregata allo Schleswig» · hassasiyet: GÜN" },
 
 // ---------------- A · Bremen ----------------
-{ t:"1646-01-01", kesinlik:"yil", k:"siyaset", onem:3, dunya:2, kapsam:"dis",
+{ kimlik:"m-012472", t:"1646-01-01", kesinlik:"yil", k:"siyaset", onem:3, dunya:2, kapsam:"dis",
   yer_id:"Bremen",
   b:"III. Ferdinand Bremen'e özgür imparatorluk şehri imtiyazlarını verdi",
   gun:"1646",
@@ -50,7 +50,7 @@ window.OLAYLAR_ALM1115B = [
   ic_not_d:"YALNIZ YIL teyitli. Künye bremen-sehri kronolojisi 1646-06-01 'Linz Diploması' diyor; bu gün okunamadı (verwaltungsschule.bremen.de PDF'i sıkıştırılmış akıştı, metin okunamadı) → YYYY-01-01 + yıl hassasiyeti, künye f ile aynı. Kaynaklar arasında tanıma yılı çelişkisi var: Catholic Encyclopedia 1731 (okunmadı), EB1911 1646/1720; pencere EB1911'e göre 1646'dan başlatılmıştır.",
   kaynak:"Encyclopaedia Britannica 11. basım (1911), 'Bremen (city)' (en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Bremen_(city), okundu): \"Bremen received the privileges of a free imperial city from the emperor Ferdinand III.\"; \"in 1666 attempted vainly to assert her claims over the city by arms\"; \"he recognized Bremen as a free city\" (1720) · hassasiyet: YIL" },
 
-{ t:"1810-01-01", kesinlik:"yil", k:"siyaset", onem:3, dunya:2, kapsam:"dis",
+{ kimlik:"m-014611", t:"1810-01-01", kesinlik:"yil", k:"siyaset", onem:3, dunya:2, kapsam:"dis",
   yer_id:"Bremen",
   b:"Bremen Fransız İmparatorluğu'na katıldı — Weser Ağızları departmanının merkezi oldu",
   gun:"1810",
@@ -60,7 +60,7 @@ window.OLAYLAR_ALM1115B = [
   ic_not_d:"YALNIZ YIL teyitli (EB1911 '1810 to 1813'); künye 1811-01-01 yazıyor (yıl). Hamburg/Lübeck'te ilhak Aralık 1810 olduğundan Bremen için de 1810 yılı alındı; ay okunmadı.",
   kaynak:"Encyclopaedia Britannica 11. basım (1911), 'Bremen (city)' (okundu): \"In 1806 it was taken by the French\"; \"From 1810 to 1813 was the capital of the department of the Mouths of the Weser\" · hassasiyet: YIL" },
 
-{ t:"1813-01-01", kesinlik:"yil", k:"siyaset", onem:2, dunya:1, kapsam:"dis",
+{ kimlik:"m-014689", t:"1813-01-01", kesinlik:"yil", k:"siyaset", onem:2, dunya:1, kapsam:"dis",
   yer_id:"Bremen",
   b:"Fransız egemenliği sona erdi — Bremen özgür şehir statüsünü geri aldı",
   gun:"1813",
@@ -71,7 +71,7 @@ window.OLAYLAR_ALM1115B = [
   kaynak:"Encyclopaedia Britannica 11. basım (1911), 'Bremen (city)' (okundu): \"From 1810 to 1813 was the capital of the department of the Mouths of the Weser\"; \"Restored to independence by the congress of Vienna in 1815\" · hassasiyet: YIL" },
 
 // ---------------- A · Kassel (Hessen Landgraflığı) ----------------
-{ t:"1264-01-01", kesinlik:"yil", k:"kurulus", onem:3, dunya:1, kapsam:"dis",
+{ kimlik:"m-007417", t:"1264-01-01", kesinlik:"yil", k:"kurulus", onem:3, dunya:1, kapsam:"dis",
   yer_id:"Kassel",
   b:"Hessen Landgraflığı: Brabantlı I. Heinrich ilk Hessen landgrafı oldu, Meißen'le barış 1264",
   gun:"1264",
@@ -81,7 +81,7 @@ window.OLAYLAR_ALM1115B = [
   ic_not_d:"YALNIZ YIL teyitli (ADB 'friede mit Meißen (1264)'; NDB 'gegen Ende 1264' ifadesini künyeye yazan oturum aktarmıştı, bu oturumda ADB/NDB metninde yalnız 1264 okundu). Künye f 1264-01-01 ile aynı.",
   kaynak:"Deutsche Biographie, 'Heinrich I.' (ADB/NDB; deutsche-biographie.de/sfz70067.html, okundu): «Mit H. beginnt die Geschichte des selbständigen Landes Hessen»; «Im folgenden Jahre (1264) kam der Friede mit Meißen zu Stande»; «Er baute die … Burg zu Cassel, seine gewöhnliche Residenz in seinen späteren Jahren»; «(1292) auch formal in den Reichsfürstenstand aufgenommen» · hassasiyet: YIL" },
 
-{ t:"1567-03-31", k:"hukumdar", onem:3, dunya:1, kapsam:"dis",
+{ kimlik:"m-011474", t:"1567-03-31", k:"hukumdar", onem:3, dunya:1, kapsam:"dis",
   yer_id:"Kassel",
   b:"Landgraf Philipp 'Cömert' Kassel'de öldü — Hessen dört oğlu arasında bölündü",
   gun:"31 Mart 1567",
@@ -92,7 +92,7 @@ window.OLAYLAR_ALM1115B = [
   kaynak:"Deutsche Biographie / NDB 'Philipp der Großmütige' (deutsche-biographie.de/pnd11859382X.html, okundu): '† 31.3.1567 Kassel'; «in seinem letzten Testament (1562) die Aufteilung des Landes unter seine Söhne verfügte» · Philipps-Universität Marburg, 'Landgraf Philipp' (uni-marburg.de/de/universitaet/profil/geschichte/landgraf-philipp, okundu): «Philipps Testament zog die Teilung Hessens unter die vier Söhne … nach sich» · hassasiyet: GÜN" },
 
 // ---------------- A · Schwerin (Mecklenburg Dükalığı) ----------------
-{ t:"1358-12-01", k:"antlasma", onem:3, dunya:1, kapsam:"dis",
+{ kimlik:"m-008561", t:"1358-12-01", k:"antlasma", onem:3, dunya:1, kapsam:"dis",
   yer_id:"Schwerin",
   b:"Schwerin Kontluğu anlaşmayla Mecklenburg Dükü II. Albrecht'in eline geçti",
   gun:"1 Aralık 1358",
@@ -102,7 +102,7 @@ window.OLAYLAR_ALM1115B = [
   ic_not_d:"Schwerin'in 1161'de Aslan Heinrich'çe kurulduğu ve kont merkezi olduğu Treccani'den (okundu). Kontluk döneminde atlas sahibi 'almanya' (Kutsal Roma) yazıldı; kaynakta Schwerin kontunun HRE tâbiliği ayrıca adlandırılmıyor.",
   kaynak:"ADB 'Albrecht II.' (Deutsche Biographie, deutsche-biographie.de/sfz56550.html, okundu): Albrecht «gelangte durch Vertrag vom 1. Dec. 1358, gegen Zahlung einer Summe von 10000 Mark löth. Silb. an den Grafen Nicolaus, in den Besitz derselben» · Treccani 'Schwerin' (okundu): «Capoluogo di contea … passò al Meclemburgo nel 1358» · hassasiyet: GÜN" },
 
-{ t:"1815-01-01", kesinlik:"yil", k:"siyaset", onem:2, dunya:1, kapsam:"dis",
+{ kimlik:"m-014760", t:"1815-01-01", kesinlik:"yil", k:"siyaset", onem:2, dunya:1, kapsam:"dis",
   yer_id:"Schwerin",
   b:"Mecklenburg-Schwerin dükalığı büyük dükalık unvanını aldı",
   gun:"1815",
@@ -113,7 +113,7 @@ window.OLAYLAR_ALM1115B = [
   kaynak:"Deutsche Biographie, 'Mecklenburg' (deutsche-biographie.de/sfz59704.html, okundu): «1815 nahm er die großherzogl. Würde an»; Schwerin 'erst im 16. Jh. zur festen Residenz' · hassasiyet: YIL" },
 
 // ---------------- A · Stettin (Pomeranya Dükalığı) ----------------
-{ t:"1637-03-10", k:"hukumdar", onem:3, dunya:1, kapsam:"dis",
+{ kimlik:"m-012364", t:"1637-03-10", k:"hukumdar", onem:3, dunya:1, kapsam:"dis",
   yer_id:"Stettin (Szczecin)",
   b:"Son Pomeranya Dükü XIV. Bogislaw Stettin'de öldü — Griffin hanedanı sona erdi",
   gun:"10 Mart 1637",
@@ -124,7 +124,7 @@ window.OLAYLAR_ALM1115B = [
   kaynak:"NDB 'Bogislaw XIV.' (Deutsche Biographie, deutsche-biographie.de/sfz27315.html, okundu): '† 10.3.1637 Stettin'; ADB: «und mit ihm erlosch das eingeborene pommer'sche Herrscherhaus» · Treccani 'Stettino' (okundu, mevcut yerleşim kaynağında): «nel 1243 ebbe diritti di città dal duca di Pomerania Barnim I» · hassasiyet: GÜN" },
 
 // ---------------- A · Bern ----------------
-{ t:"1218-01-01", kesinlik:"yil", k:"siyaset", onem:2, dunya:1, kapsam:"dis",
+{ kimlik:"m-006637", t:"1218-01-01", kesinlik:"yil", k:"siyaset", onem:2, dunya:1, kapsam:"dis",
   yer_id:"Bern",
   b:"Zähringen soyunun sönmesiyle Bern özgür imparatorluk şehri oldu",
   gun:"1218",
@@ -135,7 +135,7 @@ window.OLAYLAR_ALM1115B = [
   kaynak:"Encyclopaedia Britannica 11. basım (1911), 'Bern (city)' (en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Bern_(city), okundu): \"After the extinction of the Zäringen dynasty (1218) Bern became a free imperial city\"; \"in 1353 it entered the Swiss confederation as its eighth member\" · hassasiyet: YIL" },
 
 // ---------------- C · 1000-1199 Alman krallığı/imparatorluğu ----------------
-{ t:"1024-09-08", k:"siyaset", onem:3, dunya:2, kapsam:"dis",
+{ kimlik:"m-004319", t:"1024-09-08", k:"siyaset", onem:3, dunya:2, kapsam:"dis",
   yer_id:"Mainz",
   b:"II. Konrad Alman kralı seçildi ve Mainz'da taç giydi — Salier hanedanı başladı",
   gun:"8 Eylül 1024 (seçim: 4 Eylül 1024, Kamba/Reno)",
@@ -145,7 +145,7 @@ window.OLAYLAR_ALM1115B = [
   ic_not_d:"Seçim 4 Eylül, taç 8 Eylül: iki ayrı gün, aynı kaynakta okundu; madde taç gününe (yer: Mainz) bağlandı. Kamba atlasta yerleşim olarak yoktur.",
   kaynak:"NDB 'Konrad II.' (Deutsche Biographie, deutsche-biographie.de/sfz57382.html, okundu): «traten die deutschen Fürsten in Kamba im Rheingau am rechten Rheinufer» (4.9.1024); «wurde von Aribo in der herkömmlichen Weise zum König gekrönt» (Mariä Geburt, 8. Sept.) · ADB 'Konrad II.' (de.wikisource.org/wiki/ADB:Konrad_II._(deutscher_König), arama özetinde okundu; Mainz'da taç) · hassasiyet: GÜN" },
 
-{ t:"1039-06-04", k:"hukumdar", onem:2, dunya:1, kapsam:"dis",
+{ kimlik:"m-004454", t:"1039-06-04", k:"hukumdar", onem:2, dunya:1, kapsam:"dis",
   yer_id:"Utrecht",
   b:"İmparator II. Konrad Utrecht'te öldü",
   gun:"4 Haziran 1039",
@@ -155,7 +155,7 @@ window.OLAYLAR_ALM1115B = [
   ic_not_d:"Yalnız ölüm günü ve yeri kaynaklıdır; halefle ilgili bir cümle yazılmadı (okunmadı).",
   kaynak:"NDB 'Konrad II.' (Deutsche Biographie, deutsche-biographie.de/sfz57382.html, okundu): '† 4.6.1039 Utrecht'; ADB: «schon am 4. Juni» · hassasiyet: GÜN" },
 
-{ t:"1122-09-23", k:"antlasma", onem:5, dunya:3, kapsam:"dis",
+{ kimlik:"m-005369", t:"1122-09-23", k:"antlasma", onem:5, dunya:3, kapsam:"dis",
   yer_id:"Worms",
   b:"Worms Konkordatosu — Yatırım (investitür) çekişmesi sona erdi",
   gun:"23 Eylül 1122",
@@ -165,7 +165,7 @@ window.OLAYLAR_ALM1115B = [
   ic_not_d:"NDB: 'am 23.9.1122 in Worms feierlich verkündet'; ADB: 'am 23. Septbr. 1122 Rechtskraft' (imparatorluk belgesinin imzasıyla). Çift teyit değil, aynı sitedeki iki ayrı ansiklopedi (NDB 8 Schieffer; ADB 11 Arndt) — tek gün, çelişki yok.",
   kaynak:"Deutsche Biographie, 'Heinrich V.' (deutsche-biographie.de/sfz57108.html, okundu): NDB «am 23.9.1122 in Worms feierlich verkündet»; ADB «am 23. Septbr. 1122 Rechtskraft» · hassasiyet: GÜN" },
 
-{ t:"1125-05-23", k:"hukumdar", onem:3, dunya:2, kapsam:"dis",
+{ kimlik:"m-005396", t:"1125-05-23", k:"hukumdar", onem:3, dunya:2, kapsam:"dis",
   yer_id:"Utrecht",
   b:"İmparator V. Heinrich Utrecht'te öldü",
   gun:"23 Mayıs 1125",
@@ -175,7 +175,7 @@ window.OLAYLAR_ALM1115B = [
   ic_not_d:"Yalnız ölüm günü ve yeri kaynaklıdır; hanedanın sona erişi ve halef Deutsche Biographie 'Salier' girdisi okunmadığı için yazılmadı.",
   kaynak:"NDB 'Heinrich V.' (Deutsche Biographie, deutsche-biographie.de/sfz57108.html, okundu): '† 23.5.1125 Utrecht'; ADB: «In Utrecht, am 23. Mai des Jahres 1125 ging Kaiser H. heim» · hassasiyet: GÜN" },
 
-{ t:"1152-03-05", k:"siyaset", onem:4, dunya:2, kapsam:"dis",
+{ kimlik:"m-005713", t:"1152-03-05", k:"siyaset", onem:4, dunya:2, kapsam:"dis",
   yer_id:"Frankfurt",
   b:"I. Friedrich Barbarossa Frankfurt'ta Alman kralı seçildi",
   gun:"5 Mart 1152",
@@ -185,7 +185,7 @@ window.OLAYLAR_ALM1115B = [
   ic_not_d:"Arama özetleri 4 Mart ve 6 Mart (papaya bildirim) gibi komşu günler de gösterdi; NDB/Deutsche Biographie metninde okunan gün 5 Mart'tır, o seçildi. İkinci bağımsız akademik kaynak aranmadı (çift teyit YOK).",
   kaynak:"Deutsche Biographie, 'Friedrich I. Barbarossa' (deutsche-biographie.de/sfz69823.html, okundu): «zu Frankfurt am 5.3.1152 zum König»; Aachen'de 9 Mart · hassasiyet: GÜN" },
 
-{ t:"1156-09-17", k:"antlasma", onem:4, dunya:2, kapsam:"dis",
+{ kimlik:"m-005761", t:"1156-09-17", k:"antlasma", onem:4, dunya:2, kapsam:"dis",
   yer_id:"Regensburg",
   b:"Privilegium Minus — Avusturya dükalık oldu, Bavyera Aslan Heinrich'e verildi",
   gun:"17 Eylül 1156",
