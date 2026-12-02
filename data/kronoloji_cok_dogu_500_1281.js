@@ -10673,7 +10673,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Yıl astronomik çıkarımdır (Majumdar: \"appear to suggest\")."
  },
- { "kimlik":"m-003079", "odak_yer":["Mansûre"], 
+ { "kimlik":"m-003079", "sonra":["m-003081"], "sira_dayanak":"mantıksal (kaynaksız) — maddenin kendi metni: «Halife Mütevekkil'in öldürülmesinin (247/861) ardından»", "odak_yer":["Mansûre"], 
   "t": "0861-03-17",
   "b": "Abbâsî valisi Ömer b. Abdülazîz el-Hebbârî Mansûre'de bağımsızlığını ilan etti",
   "tur": "bolunme",
@@ -17065,7 +17065,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Zhenguan 12 = 638. Aynı kaynağın Gaochang bölümü (JT198 «Gaochang») bu olayı «Batı Göktürk Yibi Shad’la Yanqi’nin üç kentini yıktı» diye anlatır — kent sayısı (üç/beş) farklı; Yanqi bölümü esas alındı.",
   "ic_not_takvim": "貞觀 yıl adı → Jülyen: 627+11 = 638."
  },
- { "kimlik":"m-002137", "odak_yer":["Gaochang"], 
+ { "kimlik":"m-002137", "sonra":["m-002141"], "sira_dayanak":"mantıksal (kaynaksız) — maddenin kendi metni: «Hou Junji Gaochang’ı ele geçirince Yanqi kralı elçi gönderip»", "odak_yer":["Gaochang"], 
   "t": "0640-01-01",
   "b": "Yanqi kralı Hou Junji’nin Gaochang seferine katıldı, Tang’a bağlandı",
   "tur": "ittifak",
