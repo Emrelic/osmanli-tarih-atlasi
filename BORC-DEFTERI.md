@@ -310,3 +310,6 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 | 19.11 | HAVVA: 15 commit'siz + 14 commit'li agent-* worktree temizliği (WIP dalları origin'de) | HAVVA raporu |
 | 19.11 | Birleşik parti red kökü: LAB `yer_id='Dellis'` ↔ yerleşim adı 'Dellîs' (aksan); düzeltildi, LAB'e aksan kuralı verildi | KASA tanısı, ee20284fb |
 | 19.11 | LAB mükerrer birleştirme (99→96 silme) bağımsız doğrulandı | HAVVA: çeviri kaybı yok, taraf eksiği 2 → düzeltildi (Petersburg/Reşt) |
+
+## BORÇ — kaynakça parça 6 (kaynaksiz.tsv satır 891–1134, 244 madde) — 2 Aralık 2026
+Bulut oturumunda WebFetch/curl islamansiklopedisi.org.tr, archive.org, dergipark.org.tr, britannica.com, cambridge.org adreslerine ulaşamadı (DNS/ağ izin listesi). 244 maddenin hiçbiri okunamadı: durum `okunmadi` (çoğu "denenmedi"ye yakın; WebSearch özeti kaynak sayılmadı). Ayrıntı: denetim/KAYNAKCA-1202/sonuc-6.tsv, celiski-6.md. Ağ açık bir makinede (EMRELİC/UMIT) yeniden koşulmalı. Mevcut `kaynak:` alanları ("standart akademik kaynak" vb.) gerçek kaynak değildir; değiştirilmedi.
