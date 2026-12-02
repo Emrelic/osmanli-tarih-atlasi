@@ -237,8 +237,16 @@
     sat.appendChild(dugme("Reddet", false, function () {
       // Rıza geri alma: bu numaraya ait sunucu kayıtları da silinir (varsa), sonra numara bırakılır.
       var k = LS.get("ka_kisi");
-      if (k) { try { rpc("ziyaret_sil", { p_kisi: k }, true).catch(function () {}); } catch (e) {} }
-      LS.set("ka_cerez", "hayir"); LS.del("ka_kisi"); kisiNo = null; rizaBitti = true; kap.remove();
+      // Numara yalnız silme BAŞARILIYSA bırakılır (fetch 401/500'de reddetmez → r.ok bakılır);
+      // başarısızsa numara kalır ki sonraki ?verilerimi_sil=1 / Reddet yeniden deneyebilsin.
+      if (k) {
+        try {
+          rpc("ziyaret_sil", { p_kisi: k }, true).then(function (r) {
+            if (r && r.ok && LS.get("ka_kisi") === k) LS.del("ka_kisi");
+          }).catch(function () {});
+        } catch (e) {}
+      } else { LS.del("ka_kisi"); }
+      LS.set("ka_cerez", "hayir"); kisiNo = null; rizaBitti = true; kap.remove();
     }));
     sat.appendChild(dugme(turkceMi ? "Kabul" : "Kabul et", true, function () { LS.set("ka_cerez", "evet"); rizaBitti = true; kap.remove(); baslat(); }));
     kap.appendChild(p); kap.appendChild(sat);

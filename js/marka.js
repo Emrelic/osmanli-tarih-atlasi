@@ -138,8 +138,8 @@
       yapimMetin: "KRONOATLAS befindet sich noch im Aufbau. Wir arbeiten weiter an Karte, Chronologie und Forum; einige Teile können unvollständig oder fehlerhaft sein. Vielen Dank für Ihr Verständnis.",
       tamam: "OK", iletisim: "✉ Kontakt", iletisimIpucu: "Schreiben Sie uns", iletisimSatir: "Kontakt:" }
   };
-  var T = M[dil] || M.tr;
-  window.MARKA = { ad: AD, dil: M[dil] ? dil : "tr", metin: T, tum: M };
+  var T = M[dil] || M.en;
+  window.MARKA = { ad: AD, dil: M[dil] ? dil : "en", metin: T, tum: M };
 
   var baslik = AD + " — " + T.alt;
   try { document.title = baslik; } catch (e) { /* başlık yazılamadı */ }
@@ -166,8 +166,8 @@
   function dilEsitle() {
     var cd = window.Ceviri && window.Ceviri.dil;
     if (!cd || cd === dil) return;
-    dil = cd; T = M[dil] || M.tr;
-    window.MARKA = { ad: AD, dil: M[dil] ? dil : "tr", metin: T, tum: M };
+    dil = cd; T = M[dil] || M.en;
+    window.MARKA = { ad: AD, dil: M[dil] ? dil : "en", metin: T, tum: M };
     baslik = AD + " — " + T.alt;
     window.MARKA_BASLIK = baslik;
     try { document.title = baslik; } catch (e) { /* başlık yazılamadı */ }

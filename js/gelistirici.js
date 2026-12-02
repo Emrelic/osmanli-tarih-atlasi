@@ -823,8 +823,16 @@
   }
   function resimKutusu(url, ad) {
     var a = el("a", "gn-resim"); a.href = url; a.target = "_blank"; a.rel = "noopener"; a.title = ad || "";
-    var img = el("img"); img.src = url; img.alt = ad || "resim"; img.loading = "lazy";
-    a.appendChild(img);
+    var img = el("img"); img.alt = ad || "resim"; img.loading = "lazy";
+    // Gizlilik: depo dışı sunucudan resim kendiliğinden yüklenmez (IP/izleme);
+    // tıklayınca yüklenir. Kendi yüklediğimiz resimler (depo dalı) doğrudan.
+    var kendi = url.indexOf("https://raw.githubusercontent.com/" + DEPO + "/") === 0;
+    if (kendi) { img.src = url; a.appendChild(img); return a; }
+    var b = el("button", "gn-dis-resim", "🖼 dış resmi yükle (" + (url.split("/")[2] || "?") + ")");
+    b.type = "button";
+    b.onclick = function () { img.src = url; a.replaceChild(img, b); };
+    a.removeAttribute("href"); a.appendChild(b);
+    img.onclick = function () { window.open(url, "_blank", "noopener"); };
     return a;
   }
   // Yorum/metin: düz metin + içindeki ![..](url) resimleri küçük resim olarak.
