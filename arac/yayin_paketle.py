@@ -26,7 +26,12 @@ KOK_DOSYALAR = ["index.html", "sw.js", "manifest.webmanifest", "CNAME", "404.htm
                 "robots.txt", "sitemap.xml"]          # SEO (17 Kasım 2026)
 KLASORLER = ["css", "js", "data", "assets", "forum",   # forum/: Kahvehane F1 (17 Kasım 2026)
              # SEO-STATIK-1117: arac/statik_sayfa.js çıktısı (madde/devlet/kişi/şehir sayfaları, dizinler)
-             "m", "en", "tarih", "devlet", "kisi", "sehir"]
+             "m", "en", "tarih", "devlet", "kisi", "sehir",
+             # PAGES-ACTIONS-1202 (KASA, 2 Aralık 2026): js/auth.js + js/ziyaret.js "gizlilik/"
+             # (aydınlatma metni) ve js/album.js + js/gelistirici.js "img/" bağlıyor — listede
+             # yoktu ⇒ Actions kipine geçişte ikisi de canlıda 404 olurdu (ölçüldü).
+             # yonetim/ BİLEREK dışarıda: hiçbir sayfa bağlamıyor; yayın kararı Emre'de.
+             "gizlilik", "img"]
 ZORUNLU = ["index.html", "sw.js", "manifest.webmanifest", "css/style.css", "js/app.js", "assets/ikon.svg"]
 SINIR_MB = 900          # Pages sınırı 1 GB; 100 MB'lık pay
 TEK_DOSYA_MB = 95       # GitHub 100 MiB sert sınırı
