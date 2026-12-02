@@ -96,11 +96,59 @@ oran ölçülmedi. Aynı oran sürerse Mac'te dolgu için verdiğim 10–16 saat
 
 ## 3. Bulunamayan / ölçülmeyen
 
-- Yavaşlamanın hangi fonksiyonda olduğu: profil koşusu 02.12 19:58'de başladı (eski ve yeni kod, ilk 240
-  kesit, tek süreç, cProfile); sonucu §4'e eklenecek.
 - MS 581 sonrası dönemlerde hız oranı (ölçülmedi; tam dolgu koşusu ister).
-- Duvarlı ve ızgaralı kesitlerde yeni paylaşım: bu görüntüde sayaçlar 0 okunuyor; ızgaranın gerçekten
-  kullanılıp kullanılmadığı bu çıktıdan ayırt edilemiyor.
+- Duvarlı kesitlerde yeni kod: bu örnekte duvar hiç devreye girmedi (§4 yan bulgular); `--kesit` yalnız
+  ilk N kesiti aldığı için geç dönem kesitleri bu yolla sınanamıyor.
 - Mac–HAVVA eşitliği: Mac aynı komutu koşturup özetini yazınca kapanır (taban: 846df2c4…11e4).
 
-## 4. Profil (eklenecek)
+## 4. Profil: yavaşlama nerede (02.12 19:58–20:17) [ÖLÇÜLDÜ]
+
+Eski ve yeni kod yan yana, ilk 240 kesit, **tek süreç**, cProfile altında, her biri boş önbellekle
+(`dolgu_profil_1202.py`; döküm `dolgu_profil_dokum_1202.py`). İkisi de 701 devlet hesabı ve 328 kapanış
+hesabı yaptı; yani iş miktarı aynı, fark hesabın kendisinde.
+
+| | eski | yeni | fark |
+|---|---|---|---|
+| toplam | 709 sn | 1.139 sn | **+429 sn (1,61 kat)** |
+| kapanış (`_talep`) | 450 sn | 452 sn | 0 |
+| devlet hesabı (`_devlet_hesap`, 701 çağrı) | 245 sn | 670 sn | **+425 sn** |
+
+Fazladan sürenin tamamı `_devlet_hesap` içinde. İçindeki döküm:
+
+| `_devlet_hesap` içinde | eski | yeni | fark | not |
+|---|---|---|---|---|
+| gövdedeki doğrudan kesişim / fark işlemleri | 140 sn | 407 sn | **+268** | kesişim çağrısı 6.312 → 22.323, fark çağrısı 3.155 → 8.684 (bütün süreçte) |
+| `_delik_talebi` | 16 sn (701 çağrı) | 105 sn (929 çağrı) | **+90** | kara maskesi `kes` 115 → 343 çağrı (15 → 104 sn) |
+| paylaşım | 25 sn (`_paylas`, 1.702) | 84 sn (`_paylas_hucre`, 3.849) | **+58** | içinde: `_en_yakin_govde` 32 sn, rasterio ortam kurulumu 21 sn, `shapes` 16 sn, maske 13 sn |
+| `_cins` | 3 sn | 19 sn | +16 | yeni `_agiz` 17 sn |
+| `unary_union` (doğrudan) | 48 sn | 35 sn | −13 | |
+
+Koddan okunan karşılıkları [KOD] (`dolgu.py`, a9a6475de):
+
+1. **+268 sn — yüzlere ayırma döngüsü (satır 1239–1256).** Her aday `j` için her yüz `G`, adayın **bütün**
+   talebiyle (`c` = `ham[j]` ∪ delik talebi; büyük devlette yüz binlerce km²) kesiştirilip farkı alınıyor.
+   `c` önce `t`ye (hesaplanan devletin kendi talebine) kırpılmıyor; işlem maliyeti yüzün değil adayın
+   büyüklüğüyle ölçekleniyor. Roma gibi büyük devlet aday olduğunda komşularının hepsi bu bedeli ödüyor.
+2. **+90 sn — adayın delik talebi (satır 1218–1228).** Her devlet, her adayının delik talebini yeniden
+   hesaplıyor (228 ek çağrı); her biri kara maskesi kesimine (`kes`, ortalama 0,37 sn) giriyor. Aynı adayın
+   delik talebi aynı kesitte ve komşu kesitlerde tekrar tekrar hesaplanıyor; ezber yok.
+3. **+58 sn — `_paylas_hucre` (satır 1482).** Çağrı başına 22 ms; bunun 5 ms'si her çağrıda rasterio
+   ortamının yeniden kurulması (`env.py defenv`, 23.094 kez, 14 sn), 8 ms'si `_en_yakin_govde`
+   (her çağrıda ağaç kurup en yakın sorgusu).
+4. **+16 sn — `_agiz`** (talebin dış sınırında ağız araması; yeni).
+
+Bunlar ölçüm ve koddan okuma; düzeltme önerisi değil karar da değil. Kod sahibi (Mac "Motor düzeltmeleri"
+oturumu) için aday yerler: (1) `c`yi döngüden önce bir kez `t`ye kırpmak, (2) adayın delik talebini
+gövde özetiyle ezberlemek, (3) rasterio ortamını süreç başına bir kez açmak. Üçü de sonucu değiştirmemeli;
+değiştirmediği §1'deki özetle (846df2c4…11e4) sınanır. Tahminî kazanç bu örnekte fazlalığın çoğu
+(429 sn'nin ~350'si) [TAHMİN, uygulanmadı].
+
+**Yan bulgular [ÖLÇÜLDÜ]:**
+- Tek süreçli koşuda paylaşım sayacı okunuyor: yeni kod 3.849 paylaşımın hepsini sürtünmeli ızgarayla
+  yaptı (Voronoi'ye düşen 0); eski kodda 1.488 sürtünmeli, 214 Voronoi'ye düşmüştü. §3'teki "ızgara
+  kullanılıyor mu" sorusu kapandı.
+- "Duvarın kestiği 0 km²": bu dönemde (MÖ 11999 – MÖ 63) antlaşma hattı yok; **duvar kuralı bu örnekte hiç
+  sınanmadı.** Kusur ②'nin (duvar aşımı) kapandığı bu ölçümle söylenemez.
+- Devlet-içi delik sayacı iki kodda aynı: 115 devlet-kesit / 730 km².
+
+## 5. 4 işçi = tek süreç mi (eklenecek)
