@@ -577,8 +577,8 @@
     },
     {
      "yol": "data/kronoloji_balkan.js",
-     "sha": "6f0780c161925da9",
-     "bayt": 143937
+     "sha": "1f1ab53ccda03085",
+     "bayt": 144481
     },
     {
      "yol": "data/kronoloji_dogu_afrika.js",
@@ -701,7 +701,7 @@
      "bayt": 173288
     }
    ],
-   "bayt": 1936247
+   "bayt": 1936505
   },
   {
    "paket": "data/paket_13.js",

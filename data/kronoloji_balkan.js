@@ -380,7 +380,7 @@ window.KRONOLOJI_BALKAN = [
   yer_id:"", kapsam_genis:true, odak_yer:["Tırnova"],
   ic_not:"odak_yer YALNIZ kamera içindir, olayın yeri değildir: kaynak (TDV bulgaristan) ayaklanmanın başladığı yeri vermez ('bütün ülke'); Tırnova Bulgar başkenti ve İvaylo'nun 1278'de çar olduğu şehirdir. Atlasın gövdesi 1246-1281 arası Bulgar çarlığını boyamadığı için (ufuk 1000'e açılınca) künye sekmesi bu madde için gövdeye uçamıyordu.",
   d:"Domuz çobanı İvaylo önderliğindeki bir köylü ayaklanması, Moğol (Altın Orda) akınları ve saray zaafı karşısında bozguna uğrayan merkezi otoriteye karşı patlak verdi; İvaylo kısa süreliğine tahtı ele geçirip çar oldu (1278-1280). Ortaçağ Balkanları'nda nadir görülen bir köylü isyanı olarak Bulgar tarih yazımında özel bir yer tutar.",
-  kaynak:"bulunamadı — TDV `bulgaristan` maddesi bu olaydan bahsetmiyor; dayanak: akademik (Fine, The Late Medieval Balkans, 1994)." },
+  kaynak:"TDV İslâm Ansiklopedisi, «Bulgaristan» (Nazif Kuyucuklu), c. 6, İstanbul 1992, s. 391-396 (islamansiklopedisi.org.tr/bulgaristan): ayaklanma 1277-1280 [yalnız yıl teyitli; gün teyitsiz]." },
 
 { odak_yer:["Çirmen","Edirne","Tırnova"], taraflar:["bulgar-carligi"], t:"1371-09-26", b:"Çirmen (Meriç) Savaşı — Bulgar knezlikleri de Osmanlı vassalı oldu", tur:"savas",
   onem:4, dunya:3, kapsam:"dis", etiket:["askeri","konu-askeri"],
@@ -662,7 +662,7 @@ window.KRONOLOJI_BALKAN = [
   onem:4, dunya:2, kapsam:"ic", etiket:["siyaset","darbe-askeri","konu-siyasi","konu-darbe"],
   yer_id:"Sofya",
   d:"Savaş sonrası köylü reformlarıyla toprak sahibi elit ve orduyu karşısına alan Başbakan Aleksandır Stamboliyski, ordu subayları ve Makedon komitecilerin ortaklaştığı bir darbeyle devrildi; birkaç gün sonra öldürülecekti.",
-  kaynak:"bulunamadı — TDV `bulgaristan` maddesi bu darbeden bahsetmiyor; dayanak: akademik (Crampton, A Concise History of Bulgaria, 2005)." },
+  kaynak:"TDV İslâm Ansiklopedisi, «Bulgaristan» (Nazif Kuyucuklu), c. 6, İstanbul 1992, s. 399-401 (islamansiklopedisi.org.tr/bulgaristan): hükümet \"askerî bir darbe ile devrildi (9 Haziran 1923)\".", ic_not:"Önceki kaynak notu \"TDV bulgaristan maddesi bu darbeden bahsetmiyor\" yanlıştı; madde doğrudan okundu (EMRELİC, 2 Aralık 2026, arac/tdv_oku.py)." },
 
 // ═══════════════════════════════════════════════════════════════════
 // BOSNA KRALLIĞI (1377-1463) — Kotromanić hanedanı
@@ -1028,7 +1028,7 @@ window.KRONOLOJI_BALKAN = [
 { taraflar:["yunanistan"], t:"1920-10-25", b:"Kral Aleksandros'un ölümü", tur:"siyaset",
   onem:3, dunya:1, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-kisiler"], yer_id:"Atina",
   d:"Kral Aleksandros, Tatoi'deki kraliyet arazisinde bir maymun tarafından ısırılması sonucu gelişen kan zehirlenmesinden yirmi yedi yaşında öldü. Ani ölüm, sürgündeki babası Konstantinos'un geri çağrılmasına ve seçimlerde Venizelos'un iktidarı kaybetmesine yol açan siyasî zincirin ilk halkasıydı.",
-  kaynak:"bulunamadı — TDV `yunanistan` bu olayı anmıyor; dayanak: standart akademik/tarihsel referans (History.com)." },
+  kaynak:"TDV İslâm Ansiklopedisi, «Yunanistan» (Mehmet Hacısalihoğlu), c. 43, İstanbul 2013, s. 586-595 (islamansiklopedisi.org.tr/yunanistan): \"1920'de Kral Aleksander'in âni ölümüyle…\" [yalnız yıl teyitli; gün teyitsiz].", ic_not:"Gün (25 Ekim 1920) TDV'de yok; ikinci kaynak aranmadı. Doğrudan okuma: EMRELİC, 2 Aralık 2026, arac/tdv_oku.py." },
 
 { odak_yer:["Atina"], taraflar:["yunanistan"], t:"1922-08-26", b:"Büyük Taarruz'un başlaması", tur:"savas",
   onem:5, dunya:3, kapsam:"dis", etiket:["askeri","savas","toprak-kayip","konu-askeri"], yer_id:"",
