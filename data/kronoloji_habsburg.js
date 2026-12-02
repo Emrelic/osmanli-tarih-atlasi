@@ -310,7 +310,7 @@ window.KRONOLOJI_HABSBURG = [
 { t:"1691-08-19", b:"Salankamen zaferi", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["askeri","konu-askeri"],
   d:"Tuna ile Tisa arasında kazanılan zafer, Osmanlı'nın Macaristan'ı geri alma girişimini durdurdu. Savaş bundan sonra Sava ve Tuna hattına kaydı.",
-  kaynak:"depo savaslar.js (1691-08-19)", yer_kon:[45.13,20.28] },
+  kaynak:"TDV İslâm Ansiklopedisi, «kopruluzade-fazil-mustafa-pasa» (islamansiklopedisi.org.tr/kopruluzade-fazil-mustafa-pasa)", yer_kon:[45.13,20.28] },
 
 { t:"1697-09-11", b:"Zenta zaferi — Prens Eugen'in yükselişi", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["askeri","konu-askeri"],
@@ -373,7 +373,7 @@ window.KRONOLOJI_HABSBURG = [
 { t:"1737-08-04", b:"Banaluka bozgunu", tur:"savas", onem:2, dunya:2, kapsam:"dis", yer_id:"Banaluka",
   etiket:["askeri","konu-askeri"],
   d:"Rusya'nın yanında girilen savaşta Avusturya kuvvetleri Banaluka'da yenildi. Yenilgiler dizisi, Prens Eugen sonrası ordunun zayıflığını gösterdi.",
-  kaynak:"depo savaslar.js (1737-08-04)" },
+  kaynak:"TDV İslâm Ansiklopedisi, «banaluka» (islamansiklopedisi.org.tr/banaluka)" },
 
 { t:"1739-01-01", b:"Karlskirche'nin tamamlanması", tur:"kultur", onem:2, dunya:1, kapsam:"ic", etiket:["kultur","din","konu-din","konu-kultur"], yer_id:"Viyana",
   d:"Fischer von Erlach'ın ölümünden sonra yapıyı oğlu Joseph Emanuel tamamladı. Yirmi beş yıl süren inşaat, Viyana barokunun en görünür anıtını bıraktı.",

@@ -210,7 +210,7 @@ window.KRONOLOJI_KARAKOYUNLU = [
   onem:4, dunya:4, kapsam:"dis", etiket:["askeri","savas","timur","osmanli","konu-askeri"],
   yer_id:"Ankara",
   d:"Timur'un Yıldırım Bayezid'i Ankara'da yenmesi, Kara Yûsuf'un sığındığı gücü ortadan kaldırdı ve onu yeniden yollara düşürdü. Karakoyunlu açısından bu savaş bir yenilgi ya da zafer değil, Timurlu hâkimiyetinin artık Anadolu'yu da kapsadığının ilânıdır.", ic_not_d:"⚠️ `dunya:4` değeri var olan kronoloji dosyalarından DEVRALINDI, bu oturumda yeniden takdir edilmedi.",
-  kaynak:"karakoyunlular (Kara Yûsuf bağlamı) — savaşın kendisi için var olan atlas kaydı" },
+  kaynak:"TDV İslâm Ansiklopedisi, «ankara-savasi» (islamansiklopedisi.org.tr/ankara-savasi)" },
 
 { t:"1402-08-01", b:"Kara Yûsuf Bursa'dan Hille'ye gitti", ic_not_ham_gun:"Muharrem 805 / Ağustos 1402 — ay hassasiyeti · ay TDV'de var, gün yok (`karakoyunlular`, `cihan-sah`, `akkoyunlular`)", gun:"Muharrem 805 / Ağustos 1402 (günü bilinmiyor)", tur:"siyaset",
   onem:3, dunya:1, kapsam:"dis", etiket:["siyaset","surgun","konu-siyasi","konu-demografi"],
@@ -234,7 +234,7 @@ window.KRONOLOJI_KARAKOYUNLU = [
   onem:5, dunya:2, kapsam:"dis", etiket:["olum","siyaset","timur","konu-siyasi","konu-kisiler"],
   yer_id:"",
   d:"Timur'un ölümü, on sekiz yıldır Karakoyunlu'yu topraklarından süren baskıyı ortadan kaldırdı. Kara Yûsuf'un bir yıl içinde Azerbaycan'a dönüp iki büyük zafer kazanması doğrudan bu ölümün açtığı boşlukla mümkün olmuştur.", ic_not_d:"⚠️ `dunya:2` değeri var olan kronoloji dosyalarından DEVRALINDI.",
-  kaynak:"karakoyunlular (bağlam) — tarih için var olan atlas kaydı" },
+  kaynak:"TDV İslâm Ansiklopedisi, «timur» (islamansiklopedisi.org.tr/timur)" },
 
 { odak_yer:["Tebriz"], t:"1405-07-01", b:"Kara Yûsuf dönüş yoluna çıktı", ic_not_ham_gun:"Muharrem 808 / Temmuz 1405 — ay hassasiyeti · ay TDV'de var, gün yok (`karakoyunlular`, `cihan-sah`, `akkoyunlular`)", gun:"Muharrem 808 / Temmuz 1405 (günü bilinmiyor)", tur:"siyaset",
   onem:4, dunya:1, kapsam:"ic", etiket:["siyaset","askeri","konu-askeri","konu-siyasi"],
@@ -520,7 +520,7 @@ window.KRONOLOJI_KARAKOYUNLU = [
   onem:3, dunya:1, kapsam:"ic", etiket:["bilim","kultur","din","konu-bilim","konu-din","konu-kultur"],
   yer_id:"Tebriz",
   d:"Cihan Şah, aralarında Celâleddin ed-Devvânî'nin de bulunduğu âlimleri himaye etti ve Molla Câmî ile edebî mektuplaşmalar yürüttü, sarayında ilim meclisleri kurdu.", ic_not_d:"⚠️ TARİH HAKKINDA: `celaleddin-ed-devvani` maddesi HTTP 200 döndürdüğü hâlde GÖVDESİ ÇEKİLEMEDİ, bu yüzden Devvânî'nin Karakoyunlu sarayındaki dönemi tarihlendirilemedi; madde devletin en güçlü olduğu Bağdat fethi yılına bağlandı. Bu bir tercihtir. 'TDV'de yok' DEMİYORUM — 'çekilemedi' diyorum.",
-  kaynak:"karakoyunlular (himaye) · celaleddin-ed-devvani ÇEKİLEMEDİ" },
+  kaynak:"TDV İslâm Ansiklopedisi, «karakoyunlular» (islamansiklopedisi.org.tr/karakoyunlular) [olay teyitli; tarih teyitsiz]" },
 
 { odak_yer:["Tebriz"], t:"1438-04-19", b:"Dört halife adına para basımı — Sünnî çizginin sürdüğünün delili", gun:"Karakoyunlu devri", tur:"din",
   onem:4, dunya:1, kapsam:"ic", etiket:["din","ekonomi","sosyal","konu-ekonomi","konu-din","konu-sosyal"],
