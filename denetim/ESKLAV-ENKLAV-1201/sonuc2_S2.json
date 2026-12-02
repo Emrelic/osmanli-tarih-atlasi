@@ -1,0 +1,342 @@
+[
+ {
+  "no": "S2-001",
+  "yer": "Dekkan/Maharashtra, Hindistan",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "Genel bilgi: 1717-22'de Malwa ve Handes subalari Baburlu valilerindeydi (Nizamulmulk 1722-24'te Malwa'yi aldi); Dekkan ile Rajasthan arasindaki koridor Baburlu topragiydi.",
+  "duzeltme": "Malwa/Handes/Berar subalari koridoruna yerlesim ve Baburlu sahipligi eklenmeli",
+  "kaynak": "genel bilgi (kaynak okunmadi)",
+  "durum": "ozet"
+ },
+ {
+  "no": "S2-002",
+  "yer": "Malwa/Gucerat siniri (Dhar-Ratlam-Jhabua)",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "Genel bilgi: 1632'de Gucerat ve Malwa subalari Baburlu idi; aralarindaki Dungarpur/Banswara gibi Racput devletleri vasal/haracguzardi. Bosluk tam sahipsiz degil, Baburlu egemenliginde vasal.",
+  "duzeltme": "Koridor Baburlu (vasal Racput) olarak boyanmali ya da vasal beyani",
+  "kaynak": "genel bilgi (kaynak okunmadi)",
+  "durum": "ozet"
+ },
+ {
+  "no": "S2-003",
+  "yer": "Yenisey, Krasnoyarsk cevresi, Sibirya",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+  "neden": "Genel bilgi: Krasnoyarsk ostrogu 1628'de kuruldu (parca gercek, nokta olceginde); guneydeki Minusinsk/Hakas cevresi 1638'de Rus degildi (Abakan ostrogu 1675). Rus varligi alan degil kale agiydi.",
+  "duzeltme": "Parca kale cevresine daralmali; ana govde guneyde 1638'de Rus sayilmamali",
+  "kaynak": "genel bilgi (kaynak okunmadi)",
+  "durum": "ozet"
+ },
+ {
+  "no": "S2-004",
+  "yer": "Liaodong, Cin",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+  "neden": "Genel bilgi: Ming Liaodong komutanligini 1371'de kurdu ama Liaoxi koridoru ve kuzey Liaodong Nahacu'nun Kuzey Yuan kuvvetlerindeydi (teslim 1387). 1372'de koridor tam Ming degildi.",
+  "duzeltme": "Parca guney Liaodong'a daralmali ya da 1387'ye kadar beyanli",
+  "kaynak": "genel bilgi (kaynak okunmadi)",
+  "durum": "ozet"
+ },
+ {
+  "no": "S2-005",
+  "yer": "Katif/Ahsa (Dogu Arabistan)",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "PARCA-YOK",
+  "neden": "Genel bilgi: 1534'te Safeviler Dogu Arabistan kiyisinda hakim degildi; Katif/Ahsa yerel Cebri/Hurmuz etkisinde, 1550'de Osmanli aldi. Safevi Bahreyn'i ancak 1602'de.",
+  "duzeltme": "Parca 1524-1550 Safevi'den kaldirilmali",
+  "kaynak": "genel bilgi (kaynak okunmadi)",
+  "durum": "ozet"
+ },
+ {
+  "no": "S2-006",
+  "yer": "Dogu Kap Kolonisi, Guney Afrika",
+  "sonuc": "GERCEK",
+  "alt": "PARCA-VAR-KORIDOR-DENIZ",
+  "neden": "Genel bilgi: Kap Kolonisi 1806'da isgal, 1814'te Hollanda ile devir; 1816'da dogu siniri Fish Nehri. Anakara ile aralik deniz; 'sahipler' (Adamava vb.) olcum artefaktidir.",
+  "duzeltme": "",
+  "kaynak": "genel bilgi (kaynak okunmadi)",
+  "durum": "ozet"
+ },
+ {
+  "no": "S2-007",
+  "yer": "Cyrenaica (Barka), Libya",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "Genel bilgi: Barka 1517'den itibaren Misir'a bagli sayilir ama gercek idare yerel Arap seyhlerindeydi; Trablus 1551'de alindi. Koridor (Tobruk-Derne) nominal Osmanli.",
+  "duzeltme": "Barka nominal Osmanli beyani; koridor Osmanli ya da beyan",
+  "kaynak": "genel bilgi (kaynak okunmadi)",
+  "durum": "ozet"
+ },
+ {
+  "no": "S2-008",
+  "yer": "Lena havzasi, Yakutya",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "Genel bilgi: Yakutsk 1632'de kuruldu; Lena boyu Rus ostrog agiyla 1640'lardan beri Rus idaresinde. Parca gercek, koridor da Rus.",
+  "duzeltme": "Lena koridoruna Rus sahipligi/yerlesim eklenmeli",
+  "kaynak": "genel bilgi (kaynak okunmadi)",
+  "durum": "ozet"
+ },
+ {
+  "no": "S2-009",
+  "yer": "Misir (Iskenderiye-Bati col)",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "Genel bilgi: Sasaniler Misir'i 619-629 elde tuttu; Suriye-Filistin de 614-628 Sasani'ydi (Heraklius 628-629'da geri aldi). 628-01-01'de koridor da Sasani'dir.",
+  "duzeltme": "Suriye/Filistin/Sina koridoruna Sasani sahipligi eklenmeli",
+  "kaynak": "genel bilgi (kaynak okunmadi)",
+  "durum": "ozet"
+ },
+ {
+  "no": "S2-010",
+  "yer": "Superior Golu/Ontario",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "PARCA-YOK",
+  "neden": "Genel bilgi: 1725'te Superior Golu bolgesi Fransiz Yeni Fransa'si ve Ojibwa idi; Ingiliz varligi yalniz Hudson Korfezi ticaret postlarindaydi.",
+  "duzeltme": "Parca 1725'te Ingiltere'den kaldirilmali",
+  "kaynak": "genel bilgi (kaynak okunmadi)",
+  "durum": "ozet"
+ },
+ {
+  "no": "S2-011",
+  "yer": "Sakha (Yakutya)",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "DELIK-ATLAS-EKSIGI",
+  "neden": "Yakut OSSC 1922'den beri Sovyet; 1944'te kesinlikle Sovyet topragi. Koridor da Sovyet.",
+  "duzeltme": "Sakha koridoruna Sovyet sahipligi",
+  "kaynak": "genel bilgi (kaynak okunmadi)",
+  "durum": "ozet"
+ },
+ {
+  "no": "S2-012",
+  "yer": "Ningxia/Alasan",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "Genel bilgi: Qing Saanksi'yi 1645'te aldi, Ordos Mogollari 1636'dan beri vasal; Ningxia/Gansu tam kontrolu 1649 civari. 1646'da parca ve koridor nominal/yari Qing; kesin sinir dogrulanamadi.",
+  "duzeltme": "Parca baslangici 1649 civarina kayabilir; olculmedi",
+  "kaynak": "genel bilgi (kaynak okunmadi)",
+  "durum": "ozet"
+ },
+ {
+  "no": "S2-013",
+  "yer": "Guney Florida, ABD",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KORIDOR-DENIZ",
+  "neden": "Genel bilgi: Dogu Florida 1763-1783 Ingiliz; ama fiili yerlesim St. Augustine cevresiyle sinirli, guney Florida Seminole/Calusa idi. Deniz araligi dogal.",
+  "duzeltme": "Parca kuzey Florida'ya daralmali",
+  "kaynak": "genel bilgi (kaynak okunmadi)",
+  "durum": "ozet"
+ },
+ {
+  "no": "S2-014",
+  "yer": "Orta Ukrayna (Uman-Cerkasi)",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "Genel bilgi: Sag kiyi Ukrayna 1672-1681'de Osmanli himayesinde (Dorosenko, Hmelnitsky), 1681 Bahcesaray'dan sonra bos bolge, 1699'da Polonya'ya. 1693'te nominal/bos; Ozu-Bug koridoru Kirim/Osmanli.",
+  "duzeltme": "1693'te sahiplik beyanli; koridor Ozu eyaleti/Kirim",
+  "kaynak": "TDV Dorosenko aramasi: madde yok (yalniz rypka-jan cikti); genel bilgi",
+  "durum": "bulunamadi"
+ },
+ {
+  "no": "S2-015",
+  "yer": "Sikasso, Mali/Burkina",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "DELIK-ATLAS-EKSIGI",
+  "neden": "Sikasso 1898'de Fransa'ya gecti; 1909'da Fransiz Bati Afrikasi icinde. Delik atlas eksigi.",
+  "duzeltme": "Bolgeye Fransa sahipligi",
+  "kaynak": "genel bilgi (kaynak okunmadi)",
+  "durum": "ozet"
+ },
+ {
+  "no": "S2-016",
+  "yer": "Okhotsk, Rusya Uzak Dogu",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "Genel bilgi: Okhotsk 1647'den beri Rus; Yakutsk-Okhotsk yolu ve ostroglar. Parca gercek, koridor Rus yolu uzerinden egemen.",
+  "duzeltme": "Yakutsk-Okhotsk koridoruna yerlesim/Rus sahipligi",
+  "kaynak": "genel bilgi (kaynak okunmadi)",
+  "durum": "ozet"
+ },
+ {
+  "no": "S2-017",
+  "yer": "Shanxi guney (Linfen), Cin",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "DELIK-ATLAS-EKSIGI",
+  "neden": "Qing cekirdeginde; delik atlas eksigi.",
+  "duzeltme": "Shanxi'ye Qing sahipligi",
+  "kaynak": "genel bilgi (kaynak okunmadi)",
+  "durum": "ozet"
+ },
+ {
+  "no": "S2-018",
+  "yer": "Nijerya guneybati (Ife-Osogbo)",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "DELIK-ATLAS-EKSIGI",
+  "neden": "1914'ten beri Britanya Nijerya Koloni ve Himayesi icinde; 1923'te Ingiliz.",
+  "duzeltme": "Yoruba bolgesine Britanya sahipligi",
+  "kaynak": "genel bilgi (kaynak okunmadi)",
+  "durum": "ozet"
+ },
+ {
+  "no": "S2-019",
+  "yer": "Podolya/Uman cevresi, Ukrayna",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "Genel bilgi: 1672'de Kamenice Osmanli eyaleti; Uman cevresi Dorosenko Hetmanligi uzerinden Osmanli himayesinde (vasal, eyalet degil). Koridor Ozu/Kirim.",
+  "duzeltme": "Vasal beyani",
+  "kaynak": "genel bilgi (kaynak okunmadi)",
+  "durum": "ozet"
+ },
+ {
+  "no": "S2-020",
+  "yer": "Urmiye, Iran",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+  "neden": "Genel bilgi: Urmiye Afsar asiret hanligiydi ama 1790'da Afsari Devleti Meshed cevresinde (Sahruh); Urmiye hanligi bagimsiz, Zend/Kacar baskisi. Kayit devlet degil asiret.",
+  "duzeltme": "Parca 'Afsar asiret hanligi' olarak beyanli",
+  "kaynak": "genel bilgi (kaynak okunmadi)",
+  "durum": "ozet"
+ },
+ {
+  "no": "S2-021",
+  "yer": "Panay/Visayas, Filipinler",
+  "sonuc": "GERCEK",
+  "alt": "PARCA-VAR-KORIDOR-DENIZ",
+  "neden": "Panay 1565'ten Ispanyol; deniz araligi.",
+  "duzeltme": "",
+  "kaynak": "genel bilgi (kaynak okunmadi)",
+  "durum": "ozet"
+ },
+ {
+  "no": "S2-022",
+  "yer": "Mangislak/Kara-Bogaz, Hazar dogusu",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "Genel bilgi: Mangislak'ta Rus kalesi 1846, Krasnovodsk 1869; 1871'de Ustyurt Kazak-Adai nominal Rus. Koridor nominal.",
+  "duzeltme": "Koridor nominal Rus beyani",
+  "kaynak": "genel bilgi (kaynak okunmadi)",
+  "durum": "ozet"
+ },
+ {
+  "no": "S2-023",
+  "yer": "Calabria, Italya",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "Italya 401'de Bati Roma'ydi (Alarik 408-410 sonrasi guneye indi); Campania-Calabria koridoru Roma.",
+  "duzeltme": "Koridor Roma sahipligi",
+  "kaynak": "genel bilgi (kaynak okunmadi)",
+  "durum": "ozet"
+ },
+ {
+  "no": "S2-024",
+  "yer": "Diyarbakir cevresi",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+  "neden": "Genel bilgi: Timur 1394'te Amid/Mardin bolgesini aldi; Karakoyunlu Mardin-Musul-Van yonundeydi; Amid 1402'de Akkoyunlu Kara Yuluk'e. 1399'da Timurlu valiligi nominal.",
+  "duzeltme": "Parca sahipligi beyanli",
+  "kaynak": "genel bilgi (kaynak okunmadi)",
+  "durum": "ozet"
+ },
+ {
+  "no": "S2-025",
+  "yer": "Tebriz, Iran",
+  "sonuc": "GERCEK",
+  "alt": "PARCA-VAR",
+  "neden": "TDV Tebriz: Osmanli 28 Temmuz 1725'te aldi, 1730'da Nadir Han geri aldi, 15 Kasim 1731'de Hekimoglu Ali Pasa yeniden aldi; 1736 antlasmasiyla Iran'a birakildi. Sorgu gunu 1731-11-15 tam alinis gunu; ancak atlas t=1732-01-08 TDV'nin 1736'sindan once bitiyor ve 1730-31 arasi bosluk yok.",
+  "duzeltme": "Parca 1730-1731 araliginda bosaltilmali; bitis 1736'ya bakilmali",
+  "kaynak": "TDV Islam Ansiklopedisi, Tebriz maddesi (https://islamansiklopedisi.org.tr/tebriz)",
+  "durum": "okundu"
+ },
+ {
+  "no": "S2-026",
+  "yer": "Urfa/Birecik, Guneydogu Anadolu",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+  "neden": "Genel bilgi: 1085'te Anadolu Selcuklu/Buyuk Selcuklu ortasi; Urfa Bizans'a bagli Ermeni Toros'un elindeydi, Antakya 1084'te Suleymansah'ta. Parca Bizans'a bagli Ermeni dukaligiydi.",
+  "duzeltme": "Parca nominal/vasal beyani",
+  "kaynak": "genel bilgi (kaynak okunmadi)",
+  "durum": "ozet"
+ },
+ {
+  "no": "S2-027",
+  "yer": "Dogu Guangdong (Chaozhou)",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+  "neden": "Genel bilgi: Uc Derebeyi Isyani: Geng Fujian'da 1676 Kasim'da teslim; Chaozhou Liu Jinzhong ve Shang Zhixin arasinda el degistirdi. 1676-10'da Chaozhou Qing/belirsiz.",
+  "duzeltme": "Donem basi ve sahip olculmeli",
+  "kaynak": "genel bilgi (kaynak okunmadi)",
+  "durum": "ozet"
+ },
+ {
+  "no": "S2-028",
+  "yer": "Kilimanjaro/Arusha, Tanzanya",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "Genel bilgi: Alman Dogu Afrika'si 1885 himaye, 1890 Helgoland-Zanzibar anlasmasiyla taninmis, 1891'de Reich kolonisi; Kilimanjaro fiilen 1891-93'te. 'Mehdi' sahipleri Sudan, ilgisiz.",
+  "duzeltme": "Baslangic 1891'e cekilebilir",
+  "kaynak": "genel bilgi (kaynak okunmadi)",
+  "durum": "ozet"
+ },
+ {
+  "no": "S2-029",
+  "yer": "Lena Deltasi/Laptev kiyisi",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "Genel bilgi: Rus Bulun ostrogu (1630'lar); Lena boyu Rus. Koridor Rus.",
+  "duzeltme": "Koridor Rus sahipligi",
+  "kaynak": "genel bilgi (kaynak okunmadi)",
+  "durum": "ozet"
+ },
+ {
+  "no": "S2-030",
+  "yer": "Kuska (Serhetabat), Turkmenistan",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "Genel bilgi: Kuska 1885'ten Rus Transhazar Oblasti; Merv-Pandje-Kuska surekli Rus topragi. Koridor Rus.",
+  "duzeltme": "Transhazar koridoruna Rus sahipligi",
+  "kaynak": "genel bilgi (kaynak okunmadi)",
+  "durum": "ozet"
+ },
+ {
+  "no": "S2-031",
+  "yer": "Sind (Tatta/Haydarabad)",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "DELIK-ATLAS-EKSIGI",
+  "neden": "Sind 1591-93'te Ekber tarafindan alindi; 1601'de Baburlu subasi.",
+  "duzeltme": "Sind'e Baburlu sahipligi",
+  "kaynak": "genel bilgi (kaynak okunmadi)",
+  "durum": "ozet"
+ },
+ {
+  "no": "S2-032",
+  "yer": "Kudus/Filistin",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+  "neden": "Genel bilgi: Yermuk 636, Kudus kusatmasi 636-638; Filistin cogu 637'de musluman, Kudus ve Kayseriye hala Bizans (Kayseriye 640). Parca kucuk; koridor Musluman.",
+  "duzeltme": "Parca Kudus/Kayseriye'ye daralabilir",
+  "kaynak": "TDV Kudus (okunmadi); genel bilgi",
+  "durum": "ozet"
+ },
+ {
+  "no": "S2-033",
+  "yer": "Midilli (Lesbos), Yunanistan",
+  "sonuc": "GERCEK",
+  "alt": "PARCA-VAR-ADA",
+  "neden": "Midilli Roma eyaletinde; kara koridoru degil deniz (huküm kiyi cozunurlugu kaynakli olabilir).",
+  "duzeltme": "",
+  "kaynak": "genel bilgi (kaynak okunmadi)",
+  "durum": "ozet"
+ },
+ {
+  "no": "S2-034",
+  "yer": "Hugli/Bandel, Bengal",
+  "sonuc": "GERCEK",
+  "alt": "PARCA-VAR-KORIDOR-DENIZ",
+  "neden": "TDV (Hugli sayfasi): Hugli sehri Portekizliler'ce kurulmus, Sah Cihan yagmalamis (tarih okunan sayfada yok; 24 Haziran 1632 atlas bitisi genel bilgiyle uyumlu). 1627'de Portekiz yerlesimi gercek.",
+  "duzeltme": "",
+  "kaynak": "TDV Islam Ansiklopedisi Hugli/Sah Cihan (https://islamansiklopedisi.org.tr/hugli)",
+  "durum": "ozet"
+ }
+]

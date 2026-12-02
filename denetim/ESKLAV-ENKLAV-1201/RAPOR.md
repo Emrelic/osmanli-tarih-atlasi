@@ -78,6 +78,51 @@ DergiPark 2627458 ve 112793 (Bahreyn) yalnız özet; Eyice (Amasra, DergiPark 21
 (zaman içinde değişen) hat sahipliği — her küme tek günde (`gun`) sorgulandı.
 **Karar bekleyen (Emre):** kaynak turunun nasıl yapılacağı (aşağıdaki öneri); GitHub'a gönderme; düzeltme uygulaması.
 
+## KAYNAK TURU (1 Aralık 2026, 272 şüpheli kayıt: 229 KARA-BOSLUK + 43 DELIK-BOSLUK)
+
+Tablo: `TABLO2.md` (kayıt başına hüküm, kalite, kaynak), ham: `nihai2.json`, `sonuc2_S*.json` (1. tur), `sonuc3_R*.json` (2. tur).
+
+**Süreç dürüstlüğü:** 1. turda 8 ajan WebFetch/WebSearch'i neredeyse hiç kullanmadı (brif okuma zorunlu kılmıyordu): 272 kaydın
+4'ü okundu. Web araçları çalışıyor (TDV arama sayfası HTTP 200); sebep prompt. 2. turda (okuma zorunlu, 12 ajan, 268 kayıt)
+oran düştü ama yetmedi. Ajanların kendi "okundu" etiketi güvenilmedi: kaynak TDV/akademik ise **güçlü**, yalnız
+Vikipedi/EB1911/ansiklopedi ise **zayıf**, özet/genel bilgi/denenmedi ise **okunmadı** sayıldı.
+
+| kalite | kayıt | GERÇEK | KISMEN | ATLAS HATASI | DOĞRULANAMADI |
+|---|---|---|---|---|---|
+| güçlü | 43 | 11 | 19 | 13 | 0 |
+| zayıf | 43 | 10 | 16 | 17 | 0 |
+| okunmadı | 186 | 47 | 65 | 66 | 8 |
+
+Yalnız **güçlü** kayıtlar kesin etiket taşır; ötekiler `ön-`. Toplam ön-atlas hatası 96, kısmen 100, gerçek 68, doğrulanamadı 8.
+Deniz aşırı koloni/ada kayıtlarında "kara koridoru" kavramı anlamsız (bağ denizdendir): yanlış alarm, `DENIZASIRI-KORIDOR-ANLAMSIZ`.
+
+**Güçlü kaynaklı düzeltme adayları (UYGULANMADI; dosya/satır çıkarılmadı = borç):** Sind 1591 Babür (S2-031, S4-013) ·
+Hasa-Katif: Safevî parçası yok 1534 (S2-005), Lahsâ 1670–1830 ara (S3-005) · Hicaz 1805–13 Vehhâbî (S4-016) ·
+Suriye/Hicaz kuzey 1832–40 Mısır (S6-023, S7-003) · Dinyeper ortası 1552–1774 uzun (S2-014) · Çehrin bitişi ~1681 (S2-019) ·
+Kamaniçe/Podolya bitişi 1699-01-26 (S5-017) · Madagaskar f 1830→1890/97, Fort-Dauphin 1674 (S7-001, S8-023) · Oran 1732–92 İspanyol
+(S6-031) · Sevâkin 1846–65 Mısır (S4-004) · Fort Ross t 1867→1841 (S6-016) · Karakoyunlu delikleri Muş/Ahlat/Kirman 1452–69
+(S1-024, S6-028) · Bekaa/Baalbek Osmanlı 1516– (S6-027) · Girit Venedik 1211/12 (S4-029) · Gabon parça merkezi Cap Lopez (S4-034).
+
+**Post-it #203/#204 — TDV okundu (Taşoz, Semadirek, Mehmed II, Ceneviz, Saraybosna, Bosna-Hersek, Îsâ Bey, Fâtih Camii-Amasra);
+ikinci bağımsız akademik kaynak DENENMEDİ:**
+- **Taşoz 1453-05-29:** atlas "ceneviz 1281→1455" **hatalı**: Taşoz Cenova Cumhuriyeti'nin değil, Bizans'a bağlı Cenevizli Gattilusio
+  ailesinin elindeydi (1391–1425 timar, gelirin 2/3'ü Osmanlı'ya; TDV Taşoz). 1455 ucu TDV'de dayanaksız. Osmanlı idaresi 1456
+  (TDV Semadirek/Taşoz); 1457'de papalık donanması işgal, Ağustos 1459'da Zağanos Paşa geri aldı (TDV kendi içinde 1456/1457
+  tutarsız, çift teyit yok). Gattilusi maddesi TDV'de yok. Düzeltme: sahip Gattilusio (ayrı künye ya da Midilli/Enez zinciri), bitiş
+  1456 (gün teyitsiz), 1456–59 ara dönem beyanlı.
+- **Amasra:** TDV çelişiyor: Mehmed II maddesi 863/1459, Ceneviz ve Fâtih Camii maddeleri 1461; hiçbiri gün vermiyor.
+  Atlasın "1459-06-20" gününe TDV'de dayanak YOK; yıl çelişkisi çözülmedi (hakemli karar için üçüncü kaynak lazım).
+- **Saraybosna çevresi 1453:** TDV'ye göre Hodidjed/Saray ovası 1448'de Osmanlı idaresine girdi, Vrhbosna onun banliyösü; Îsâ Bey voyvoda
+  (1455 tahririnde Saray Ovası); Bosna fethi 1463 (Îsâ Bey Bosna sancakbeyi 1463–69). Yani 1453'te parça gerçek, 1458 bitişi TDV'de
+  dayanaksız (1463'e bağlanmalı?). Visoko TDV'de geçmiyor (bulunamadı). Ana gövdeyle arası sahipsiz koridor = petek emilimi adayı.
+
+**Ölçüm uyarıları:** (1) Bazı kayıtlarda `sahipler` alanı alakasız (Babuyan/Filipinler'de Buganda, Siyam; S7-027, S8-021'de
+OSMANLI): sahip sorgusunda hata olabilir, `esklav_sahip.py` incelenmedi = borç. (2) Ana gövde noktası bazen metropolden çok uzak
+(Paraguay, Çad): "yakın ana" seçimi deniz aşırılarda anlamsız. (3) Her küme tek günde (`gun`) sorgulandı.
+
+**Borç (bu tur):** 186 `okunmadı` + 43 `zayıf` kayıt için TDV/akademik okuma yapılmadı (Britannica, Iranica, HLS, worldhistory 403;
+okunamadı); dosya/satır eşlemesi yok; ikinci akademik kaynak yok (#203/#204 dahil); kuyruk dışı ~5.700 küme ve leke kümeleri denenmedi.
+
 ## İstediğim / önerim
 
 1. Kaynak turunu daralt: önce 114 kara-DELIK-BOSLUK + Emre'nin listesindeki devletlerin KARA-BOSLUK (≈190)
