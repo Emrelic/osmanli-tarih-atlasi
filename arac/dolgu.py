@@ -1220,15 +1220,23 @@ def _devlet_hesap(i, kim, g, ham, govdeler, kb, kt, g_liste, rapor, g_agac=None)
     # ── ② ADAY TALEPLERİ · ③ YÜZLER ───────────────────────────────────
     _sn = time.time()
     iddia = []
+    # DOLGU-HIZ-1202 (HAVVA cProfile, 240 kesit: +90 sn) — adayın delik talebi yalnız gj'ye, kesidin gövde
+    # ağacına ve _CTX'e bağlıdır (hesaplayan i'ye DEĞİL) ⇒ kesit başına aday indeksiyle bir kez hesaplanır.
+    if _ADAY_DELIK.get("agac") is not g_agac:
+        _ADAY_DELIK.clear()
+        _ADAY_DELIK["agac"] = g_agac
     for j in kt:
         kj, gj = govdeler[j]
         c = ham[j]
         if DELIK_KURALI and _delik_birlesim(gj) is not None:
-            try:
-                dj = _delik_talebi(gj, lambda h, _j=j: _engel_govde(h, _j))
-            except Exception:
-                _yut("paylasim:aday_delik (deliksiz)")
-                dj = Polygon()
+            dj = _ADAY_DELIK.get(j) if g_agac is not None else None   # ağaçsız çağrıda ezber yok (kesit kimliği yok)
+            if dj is None:
+                try:
+                    dj = _delik_talebi(gj, lambda h, _j=j: _engel_govde(h, _j))
+                except Exception:
+                    _yut("paylasim:aday_delik (deliksiz)")
+                    dj = Polygon()
+                _ADAY_DELIK[j] = dj
             if not dj.is_empty:
                 c = _temiz(unary_union([c, dj])) if not c.is_empty else dj
         dvj = _duvar.get(kj)
@@ -1241,6 +1249,20 @@ def _devlet_hesap(i, kim, g, ham, govdeler, kb, kt, g_liste, rapor, g_agac=None)
             _yut("paylasim:aday_talep (aday atlandı)")
             continue
         iddia.append((j, c))
+    # DOLGU-HIZ-1202 (HAVVA cProfile: +268 sn, kesişim 6.312 → 22.323 çağrı) — c adayın BÜTÜN talebidir
+    # (büyük komşuda kıta boyu); yüzler t'nin içindedir ⇒ c, t'nin kutusunun (pay _KIRP_PAY) dışında
+    # yüzlere değemez. clip_by_rect kutu içindeki köşeleri olduğu gibi bırakır. Kırpma bozulursa c kalır.
+    if iddia:
+        _tx0, _ty0, _tx1, _ty1 = t.bounds
+        _kr = []
+        for j, c in iddia:
+            try:
+                ck = _poli(shapely.clip_by_rect(c, _tx0 - _KIRP_PAY, _ty0 - _KIRP_PAY,
+                                                _tx1 + _KIRP_PAY, _ty1 + _KIRP_PAY))
+                _kr.append((j, c if ck.is_empty else ck))
+            except Exception:
+                _kr.append((j, c))
+        iddia = _kr
     yuz = [(t, ())]
     for j, c in iddia:
         yeni = []
@@ -1418,6 +1440,19 @@ def _delik_talebi(g, engel_govde, sayac=False):
 # DOLGU-PAYLASIM-1130 — HÜCRE BAŞINA TEK BÖLME
 # ═══════════════════════════════════════════════════════════════════════════
 _YUZ_TOL = 1e-10            # derece² (~1 m²): bundan küçük yüz kayan nokta artığıdır, bölünmez
+_KIRP_PAY = 0.01            # derece: aday talebi t kutusunun bu kadar dışından kırpılır (DOLGU-HIZ-1202)
+_ADAY_DELIK = {}            # kesit başına aday delik talebi ezberi {"agac": g_agac, j: parça} (DOLGU-HIZ-1202)
+_RIO_ENV = []               # süreç başına TEK rasterio ortamı (DOLGU-HIZ-1202: defenv 23.094 kez kuruluyordu)
+
+
+def _rio_ortam():
+    """rasterio `ensure_env` her geometry_mask/shapes çağrısında yeni ortam kurar (HAVVA cProfile +58 sn
+    payının içinde). Açık bir ortam varsa kurmaz ⇒ süreçte bir kez, `ensure_env`in kurduğu varsayılanlarla aç."""
+    if not _RIO_ENV:
+        import rasterio
+        e = rasterio.Env.from_defaults()
+        e.__enter__()
+        _RIO_ENV.append(e)
 _IZGARASIZ = (-180.0, -90.0, 0.05)      # sürtünme ızgarası yoksa aynı kurallı küresel ızgara
 _UZAK_PAY = 12.0            # derece: en yakın gövde ölçümünde gövde pencere + bu payla kırpılır (bkz. aşağısı)
 _SADE_ONB = _OD()
@@ -1497,6 +1532,7 @@ def _paylas_hucre(alan, adaylar, govdeler):
     import numpy as np
     import rasterio.features as rfe
     from rasterio.transform import Affine
+    _rio_ortam()
     izg = _CTX.get("izgara")
     if izg is not None:
         sahip, x0, y0, ad, kimj = izg["sahip"], izg["x0"], izg["y0"], izg["adim"], izg["kim"]
