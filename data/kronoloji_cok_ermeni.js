@@ -113,7 +113,7 @@ window.KRONOLOJI_COK_ERMENI = [
   ic_not_d:"Bağımsızlığın günü TDV'de yok (sevr: 'Mayıs 1918'de Erivan'da kurulan Ermenistan Cumhuriyeti' [TDV: sevr-antlasmasi]); künyede de kaynak 'bulunamadı'. Osmanlı tanıması Batum Antlaşması'dır (data/kronoloji_cok_1dunya_B.js 1918-06-04) — tekrar yazılmadı.",
   kaynak:"TDV sevr-antlasmasi ('Mayıs 1918'de Erivan'da kurulan Ermenistan Cumhuriyeti') + TDV revan ('1918 Haziranında başşehri Revan olan Ermenistan'ı tanıdı')" },
 
-{ kimlik:"m-017447", t:"1919-04-12", devlet:"ermenistan-demokratik-cumhuriyeti", devletler:["ermenistan-demokratik-cumhuriyeti","ingiltere"],
+{ kimlik:"m-017447", sonra:["m-017446"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «12 Nisan 1919'da Kars'ı işgal eden İngilizler»", t:"1919-04-12", devlet:"ermenistan-demokratik-cumhuriyeti", devletler:["ermenistan-demokratik-cumhuriyeti","ingiltere"],
   b:"İngilizler Kars'ın denetimini Ermenistan'a bıraktı", tur:"toprak-kazanc", onem:4, dunya:1, kapsam:"dis",
   etiket:["siyaset","toprak-kazanc","konu-siyasi"],
   yer_id:"Kars", gun:"Nisan 1919 (TDV kazim-karabekir) — devir günü kaynakta YOK; gün komşudan: Kars'ın İngiliz işgali · TDV kars (12 Nisan 1919). Değer EN ERKEN sınırdır",
