@@ -462,7 +462,7 @@ window.KRONOLOJI_FRANSA = [
 { t:"1751-06-28", b:"Ansiklopedi'nin ilk cildinin yayımlanması", tur:"bilim", onem:5, dunya:4, kapsam:"ic", yer_id:"Paris",
   etiket:["bilim","kultur","din","konu-bilim","konu-din","konu-kultur"],
   d:"Diderot ve d'Alembert'in editörlüğünde başlayan 'Ansiklopedi ya da Bilimler, Sanatlar ve Zanaatlar Açıklamalı Sözlüğü', Aydınlanma düşüncesinin bütün akıl-eleştiri programını tek bir başvuru eserinde topladı. Yirmi sekiz ciltlik proje, kilise ve krallık sansürüyle defalarca çatışarak 1772'de tamamlanacaktı.",
-  kaynak:"standart ders kitabı bilgisi — WebFetch ile doğrulanmadı" },
+  kaynak:"standart ders kitabı bilgisi — WebFetch ile doğrulanmadı || Diderot, Lettre sur les aveugles... (GF-Flammarion 2000, not): 'premier volume, sorti le 28 juin 1751' (archive.org lettresurlesaveu0000dide_m9l2, tam metin araması); Moureau, F., Le roman vrai de l'Encyclopédie ('En Juin 1751 le premier volume'); Grimm, Correspondance littéraire (ed. 1877): satış Haziran 1751 içinde." },
 
 { odak_yer:["Paris","Viyana","Berlin"], t:"1756-01-01", b:"Diplomatik Devrim ve Yedi Yıl Savaşları'na giriş", tur:"savas", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["askeri","diplomasi","toprak-kayip","konu-askeri","konu-diplomasi"],

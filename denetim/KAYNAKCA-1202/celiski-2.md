@@ -1,0 +1,106 @@
+# Gün/yıl çelişkileri — parça 2 (satır 179–356)
+
+Madde DEĞİŞTİRİLMEDİ; yalnız kayıt. Kaynaklar arşiv/okunan metinden.
+
+- **KRONOLOJI_COK_ITALYA** `1860-11-04` — Orta İtalya plebisitlerinin sonuçlanması
+  - kaynak: W. R. Thayer, The Life and Times of Cavour, c. II (Boston 1914), archive.org lifetimesofcavou02thay, son bölüm dipnot 82: Napoli/Sicilya plebisitinden (21 Ekim) 'bir iki hafta sonra' Marche (133.072 evet) ve Umbria (99.628 evet) oy kullandı; Bolton King, A History of Italian Unity 1814-1871 (London 1899), archive.org rshistoryofitali02kinguoft: 'a few days later' Marche ve Umbria. Toskana-Emilia plebisitleri ise 11-12 Mart 1860 (Thayer II)
+  - çelişki: Madde adındaki 'Orta İtalya' Toskana-Emilia-Romagna ise plebisit 11-12 Mart 1860; 4 Kasım Marche-Umbria plebisitine (21 Ekim + yaklaşık iki hafta) uyar ama kesin gün kaynaklarda okunmadı. Madde adı/gün eşleşmesi gözden geçirilmeli.
+- **KRONOLOJI_COK_ITALYA** `1871-07-02` — Roma'nın resmen başkent olması
+  - kaynak: TDV İslâm Ansiklopedisi, 'İtalya' maddesi (islamansiklopedisi.org.tr/italya): 'İtalyan birlikleri Roma'ya girince papa Vatikan'a çekildi. 2 Ekim 1871'de İtalya'nın başşehri olarak Roma ilân edildi'; Bolton King, A History of Italian Unity 1814-1871 (London 1899), archive.org rshistoryofitali02kinguoft, s.378-379: Roma plebisiti 2 Ekim 1870, hükûmetin Roma'ya taşınması 'sonraki yaza' ertelendi
+  - çelişki: TDV başşehir ilanını 2 Ekim 1871 verir (muhtemelen 2 Ekim 1870 plebisitinden karışma); King taşınmayı 1871 yazına koyar, 2 Temmuz günü okunmadı. Atlas günü (2 Temmuz) iki kaynakta da doğrulanmadı.
+- **KRONOLOJI_COK_ITALYA** `1911-10-05` — Trablus'un işgali
+  - kaynak: TDV İslâm Ansiklopedisi, 'Trablusgarp Savaşı' maddesi: savaş 29 Eylül'de ilân edildi; 'Trablusgarp şehri 9 Ekim'de teslim olmak zorunda kaldı'; Tobruk 8, Derne 16, Bingazi 21 Ekim; ilhak beyannamesi 5 Kasım 1911. The Italo-Turkish War (1911-12), İtalyan Genelkurmay raporlarından (Tittoni çev., 1914): 1.700 denizci şehri işgal etti, ilk kara birlikleri 11 Ekim'de indi; kale bayrak çekme resim altı 'October 5/6, 1911' (OCR belirsiz)
+  - çelişki: TDV gün olarak 9 Ekim (teslim) verir, İtalyan kaynak deniz piyadesi işgalini 5 Ekim civarına koyar (OCR 5/6 ayırt edilemedi). Atlas günü '5 Ekim' TDV ile uyuşmuyor; olayın tanımı (bombardıman 3 Ekim, işgal 5 Ekim, teslim 9 Ekim) netleştirilmeli.
+- **KRONOLOJI_COK_ITALYA** `1914-08-03` — Tarafsızlık ilanı
+  - kaynak: John Buchan, A History of the Great War, c. I (London 1922), archive.org historyofgreatwa01buch, Ağustos 1914 donanma bölümü: 'On 4th August Italy announced her neutrality'
+  - çelişki: Buchan tarafsızlık ilanını 4 Ağustos 1914 verir; atlas 3 Ağustos. (Başka kaynaklarda 2-3 Ağustos geçer, okunmadı.)
+- **KRONOLOJI_COK_ONCE1281_DOGU_ASYA** `1019-01-01` — Gwiju Savaşı — Gang Gam-chan Liao ordusunu yok etti
+  - kaynak: Michael J. Seth, A Concise History of Korea (2016; archive.org concisehistoryof0002seth, tam metin arama alintisi): 'the invasion of 1018 under the Khitan leader Xiao Paiya. The Koreans defeated this force at Kuju fortress under Kang Kam-ch'an'; Andrew C. Nahm, Korea: Tradition and Transformation (1989; archive.org koreatraditiontr0000nahm, tam metin arama alintisi): 'Battle of Kwiju' (yilsiz); Ki-baik Lee, A New History of Korea (Harvard UP, 1984; archive.org newhistoryofkore0000leek, tam metin arama alintisi, sayfa no gorulmedi): Kuju'da Khitan 'annihilated' (yilsiz)
+  - çelişki: Seth Liao istilasini 1018 veriyor; Kuju (Gwiju) zaferinin yili okunan hicbir alintida yazmiyor (tarihte 1019 basi olabilir). Olasi yil celiskisi: 1018 (istila) / 1019 (zafer). Teyit icin baska kaynak gerek.
+- **KRONOLOJI_COK_ONCE1281_DOGU_ASYA** `1084-01-01` — Kyansittha Pagan tahtına çıktı
+  - kaynak: N. Tarling (ed.), The Cambridge History of Southeast Asia, c.1 (CUP, 1992; archive.org cambridgehistory0000unse_b5l1, tam metin arama alintisi): Kyanzittha 'ruled from 1084 to around 1112' (r. c. 1084-1112); Kenneth R. Hall, A History of Early Southeast Asia (2011; archive.org a-history-of-early-southeast-asia): 'Kyanzittha (r. 1084-ca. 1120)'; Luce 'Career of Htilaing Min (Kyanzittha) ... AD 1084-1113' (Hall'un kaynakcasindaki baslik)
+  - çelişki: Kaynaklar arasi: 1084 (Tarling 1992, Hall 2011, Luce) / 1077 (Hall, Maritime Trade and State Development, 1985: 'Kyanzittha (1077-1112)'; Coedes 1968: Anawrahta 1077'de oldu, selefler arasinda gecis). 1084 coklu kaynakta daha yaygin; secim icin Luce okunmadi.
+- **KRONOLOJI_GUNEY_ASYA** `1461-01-01` — Câm Nizâmeddin (Câm Nindo) Semmâ tahtına çıktı
+  - kaynak: Cambridge History of India III: Turks and Afghans (ed. W. Haig, 1928), archive.org/details/cambridgehistory0000wols, Ek kronoloji "Kings of Sind" s.701: Jam Nizamuddin (Nanda) ~1437 (tarihler yaklaşık); Jam Firuz ~1494
+  - çelişki: Atlas 1461 / CHI III s.701 Nizâmeddin (Nanda) 1437 yaklaşık. Panhwar kitabı okunmadı. TDV sind maddesi (islamansiklopedisi.org.tr/sind) yalnız Semmâ'nın 1351'de Sind'i zaptını verir, Nizâmeddin'i anmaz. Yıl çelişkisi ~24 yıl; tarih değiştirilmedi.
+- **KRONOLOJI_GUNEY_ASYA** `1508-01-01` — Câm Nizâmeddin öldü, Semmâ hânedanı çözülmeye başladı
+  - kaynak: Cambridge History of India III: Turks and Afghans (ed. W. Haig, 1928), archive.org/details/cambridgehistory0000wols, s.501-502 ve s.701: Jam Firuz ~1494 itibarıyla Semmâ câmı; Şah Beg Argun 1521'de Câm Firûz'u çıkarır
+  - çelişki: Atlas 1508 Nizâmeddin ölümü; CHI III tablosunda Nizâmeddin'den sonra Firuz 1494'te (yaklaşık). Çelişki ~14 yıl. Kesin ölüm yılı bulunamadı.
+- **KRONOLOJI_GUNEY_ASYA** `1382-01-01` — Cayasthiti Malla vadinin tek hükümdarı oldu
+  - kaynak: Daniel Wright (ed.), History of Nepal, translated from the Parbatiya (Cambridge 1877), archive.org/details/india.history.resource.646, Mallalar bölümü: Jayasthiti Malla 43 yıl hüküm sürdü; N.S.549 (1429) ölüm; N.S.515 (1395) hukuk düzenlemesi
+  - çelişki: Atlas 1382; Wright'a göre 43 yıl + ölüm 1429 geriye ~1386 verir (çıkarım). 1382 açıkça yazılı değil. Vadi tek hükümdar iddiası okunmadı. TDV nepal maddesi (islamansiklopedisi.org.tr/nepal) anmıyor; Regmi erişilemedi (ödünç).
+- **KRONOLOJI_GUNEY_ASYA** `1390-01-01` — Cayasthiti Malla kast ve hukuk düzenini kanunlaştırdı
+  - kaynak: Daniel Wright (ed.), History of Nepal, translated from the Parbatiya (Cambridge 1877), archive.org/details/india.history.resource.646, Jayasthiti Malla bölümü: "Nepal Sambat 515 (A.D. 1395)... Brahmanların meslek edinmesi, arazi/ev satışı kuralları"
+  - çelişki: Atlas 1390; Wright kanunlaştırma eylemini 1395 verir (5 yıl fark). Regmi/Whelpton erişilemedi.
+- **KRONOLOJI_GUNEY_ASYA** `1428-01-01` — Yakşa Malla tahta çıktı; Nepal en geniş sınırlarına ulaştı
+  - kaynak: Daniel Wright (ed.), History of Nepal, translated from the Parbatiya (Cambridge 1877), archive.org/details/india.history.resource.646, Mallalar: Jayasthiti, N.S.549 Kartik Badi 5 (1429)'da öldü; ardından oğlu Yaksha Malla
+  - çelişki: Atlas 1428 / Wright'a göre selef 1429'da öldü (1 yıl fark). 'Nepal en geniş sınırlarına ulaştı' iddiası okunmadı.
+- **KRONOLOJI_GUNEY_ASYA** `1767-01-01` — Kinloch kumandasındaki İngiliz seferi Gorkha kuvvetleri karşısında geri püskürtüldü
+  - kaynak: Daniel Wright (ed.), History of Nepal, translated from the Parbatiya (Cambridge 1877), archive.org/details/india.history.resource.646, Giriş bölümü: Kinloch seferi "in 1765"; Imperial Gazetteer of India (1908 Oxford baskısı) c.19 Nepal s.33: yıl yok ("yağmur mevsimi ortası"), archive.org/details/imperialgazettee19grea
+  - çelişki: Atlas 1767; Wright 1765 yazar. IGI yıl vermez. Pemble kitabı erişilemedi (ödünç). Yıl çelişkisi 2 yıl.
+- **KRONOLOJI_GUNEY_ASYA** `1792-10-02` — Betravati Antlaşması: Çin ordusu Nepal'i barışa zorladı
+  - kaynak: Imperial Gazetteer of India (1908 Oxford baskısı) c.19 Nepal s.33-34: Kirkpatrick heyeti 1792 başında Nayakot'a vardığında "Gurkhas had concluded a peace" ve Çin üstünlüğünü kabul etti; Wright, giriş bölümü aynı
+  - çelişki: Atlas 1792-10-02; iki kaynak barışın Kirkpatrick'in varışından (1792 başı; IGI: Mart 1793'te ayrıldı) önce yapıldığını söyler. Tarih çelişkisi ay/yıl. Betrâvati adı açık kaynakta geçmedi.
+- **KRONOLOJI_GUNEY_ASYA** `1856-03-24` — Thapathali Antlaşması Nepal-Tibet savaşını bitirdi
+  - kaynak: Daniel Wright (ed.), History of Nepal, translated from the Parbatiya (Cambridge 1877), archive.org/details/india.history.resource.646, Giriş: "a treaty of peace was signed on the 25th of March 1856"
+  - çelişki: Atlas 24 Mart, Wright 25 Mart 1856 (1 gün). Başka kaynak okunmadı; hakemli teyit yok.
+- **KRONOLOJI_GUNEY_ASYA** `1303-08-26` — Çitor Kalesi Alâeddin Halacî'nin eline geçti
+  - kaynak: Cambridge History of India III: Turks and Afghans (ed. W. Haig, 1928), archive.org/details/cambridgehistory0000wols, V. bölüm s.108-109: "During the winter of 1302-03 Ala-ud-din ... captured Chitor ... Ratan Singh a prisoner"; Rajputana bölümü s.525: "took Chitor in 1303"; IGI c.24 Udaipur: "besieged Chitor in 1303"
+  - çelişki: Yıl 1303; CHI III V. bölüm kışı 1302-03 diyor, 26 Ağustos günü hiçbir okunan kaynakta yok (atlas günü teyitsiz).
+- **KRONOLOJI_GUNEY_ASYA** `1326-01-01` — Hammîr Singh Çitor'u geri alarak Sisodiya hânedanını kurdu
+  - kaynak: Cambridge History of India III: Turks and Afghans (ed. W. Haig, 1928), archive.org/details/cambridgehistory0000wols, s.525-526: "bards assign no date"; "recovered about 1312" rivayeti; Chitor yazıtına göre fort Muhammed Tuğluk (1325-1351) zamanında geri alındı; Imperial Gazetteer of India (1908 Oxford baskısı) c.24 s.88: Hamir Singh 1364'te öldü
+  - çelişki: 1326 kesin teyit edilemedi; aralık 1325-51 veya ~1312. 'Sisodiya hânedanını kurdu' ifadesi Rahup (Rana unvanı, Sesoda) ile bağlantılı, Hamir'e atfı IGI'de farklı.
+- **KRONOLOJI_GUNEY_ASYA** `1437-01-01` — Rânâ Kumbha, Mâlvâ sultanını Sârangpûr'da yendi
+  - kaynak: Imperial Gazetteer of India (1908 Oxford baskısı) c.17 Malwa s.103-104: Mahmud Khilji Kumbha'ya 1440'ta saldırdı; Cambridge History of India III: Turks and Afghans (ed. W. Haig, 1928), archive.org/details/cambridgehistory0000wols, s.355 ve s.360-361: Mahmud 1442'de Kumbha'ya sefer; Mahmud kuleyi 1443 (Mandu) yaptı
+  - çelişki: Atlas 1437 (Sarangpur); Müslüman kaynaklı iki eser 1440/1442. Sarangpur 1437 savaşı hiçbir kaynakta geçmedi. Tod okunamadı.
+- **KRONOLOJI_GUNEY_ASYA** `1732-01-01` — Zîc-i Muhammed Şâhî tamamlandı
+  - kaynak: G. R. Kaye, The Astronomical Observatories of Jai Singh (Calcutta 1918; archive.org in.ernet.dli.2015.70372 tam metin), Zij-i Muhammed Şâhî (dipnotlar: 'finished c.1728', ön söz 1734'ten sonra yazıldı)
+  - çelişki: Çelişki: atlas 1732; Kaye gelenekte tabloların 1728'de tamamlandığını (Jaipur MS ile kısmen teyit) ve ön sözün 1734 sonrası yazıldığını belirtir; 1732 yılını doğrulayan kaynak bulunmadı. Delhi rasathanesi 1724 + 7 yıl hesabı da 1731 civarını verir. Önerilen: 1728 (gelenek) veya yıl belirsiz beyanı.
+- **KRONOLOJI_GUNEY_ASYA** `1734-07-17` — Hurda Konferansı: Racput devletleri Maratha baskısına karşı birleşme kararı aldı
+  - kaynak: Jadunath Sarkar, A History of Jaipur (archive.org a-history-of-jaipur-jadunath-sarkar tam metin) (Hurda kongresi: 'second half of October, 1734'); J. Tod, Annals and Antiquities of Rajasthan (archive.org dli.ernet.231282): Racput antlaşma metni 'Sawun sood 13, S. 1791 (A.D. 1735), Camp Hurlah'
+  - çelişki: Çelişki: atlas 1734-07-17; Sarkar 1734 Ekim'in ikinci yarısı; Tod belge tarihi Savan sudi 13 Vikram 1791 (Tod bunu 1735 yazmış). Vikram 1791 (Mart 1734 başı) Savan = Temmuz-Ağustos 1734'e düşer, atlas gününü destekler ama Tod'un kendi 1735 çevirisi ile Sarkar'ın Ekim'i çelişir. Çevrim ve üçüncü bağımsız kaynakla hakem kararı yapılmadı.
+- **KRONOLOJI_GUNEY_ASYA** `1741-08-10` — Kolaçel Muharebesi: Travankur, Hollanda Doğu Hindistan Şirketi'ni yendi
+  - kaynak: V. Nagam Aiya, The Travancore State Manual I (Trivandrum 1906; archive.org dli.ernet.234524 tam metin), s.343 (Battle of Colachel): '15 Karkadagam 916 M.E. (31 Temmuz 1741 A.D.)'
+  - çelişki: Nagam Aiya Kolaçel savaşını 31 Temmuz 1741 (Jülyen) verir; atlas 1741-08-10. 1582 sonrası Gregoryen çevrimde 31 Temmuz Jülyen = 11 Ağustos Gregoryen (1 gün fark); popüler 10 Ağustos anma tarihi Menon'da var, okunmadı. Atlas günü için ikinci bağımsız kaynak yok.
+- **KRONOLOJI_GUNEY_ASYA** `1606-01-01` — Khagemba doğudan gelen istilâyı püskürttü; müslüman esirler vadiye yerleştirildi
+  - kaynak: Gangmumei Kamei, History of Manipur Vol.1 Precolonial Period (archive.org tam metin), s.213-215 (Kachari-Muslim Invasion, 1606)
+  - çelişki: Çelişki yön/nitelik: yıl 1606 teyitli, ancak Kamei (Çeitharol Kumbaba'ya dayanarak) Kachari ve Müslüman paralı askerlerin ortak istilâsını (Kachari kralı Praseng adlı Müslüman lider ile) bildirir; istilâ batıdan (Kachar tarafı) gelmiştir, 'doğudan' DEĞİL; Müslüman esirler vadiye yerleştirildi (Meitei Pangan). Atlas metnindeki 'doğudan' ifadesi düzeltilmeli.
+- **KRONOLOJI_GUNEY_ASYA** `1891-03-24` — Saray darbesi İngiliz müdahalesini tetikledi
+  - kaynak: Gangmumei Kamei, A History of Modern Manipur (1826-2000) (archive.org, tam metin okundu): Saray darbesi (Palace Revolution) 21 Eylul 1890'da oldu; 24 Mart 1891 ise Quinton heyetinin Jubraj Tikendrajit evine saldirisi/Manipur karsi saldirisi gunudur (Anglo-Manipur War bolumleri)
+  - çelişki: Atlastaki baslik 'saray darbesi' 24 Mart 1891 ile uyusmuyor: darbe 21 Eylul 1890, 24 Mart 1891 Ingiliz heyetinin Jubraj evine baskini. Tarih degistirilmedi; baslik/gun sahibi gozden gecirilmeli.
+- **KRONOLOJI_GUNEY_ASYA** `1891-04-23` — Khongcom Muharebesi: Manipûr direnişi kırıldı
+  - kaynak: Gangmumei Kamei, A History of Modern Manipur (1826-2000) (archive.org, tam metin okundu): 'The Battle of Khongjom, 25 April 1891'; 23 Nisan Ingiliz kolunun Khoupum'dan ayrilis gunu (s. 181 civari)
+  - çelişki: Khongjom Muharebesi 25 Nisan 1891; 23 Nisan teyit edilmedi. Tarih degistirilmedi.
+- **KRONOLOJI_GUNEY_ASYA** `1904-10-01` — Birinci Nupi Lan: kadınların angarya isyanı
+  - kaynak: Gangmumei Kamei, A History of Modern Manipur (1826-2000) (archive.org, tam metin okundu): 'First Women's Movement of 1904': 30 Eylul 1904'te Cheirap Court yaninda 5000 kisilik toplanti, 6 kisi tutuklandi; olaylar Temmuz-Agustos 1904'te basladi
+  - çelişki: Yil teyit; atlasin 1 Ekim gunu teyit edilmedi (kaynakta 30 Eylul 1904 toplantisi). Tarih degistirilmedi.
+- **KRONOLOJI_GUNEY_ASYA** `1592-01-01` — Man Singh Amber Sarayı'nı inşa ettirdi
+  - kaynak: Imperial Gazetteer of India, Provincial Series: Rajputana (1908) (archive.org in.ernet.dli.2015.207013, tam metin okundu), Amber maddesi: eski saray 'yaklasik 1600'de Raja Man Singh tarafindan baslatildi', Mirza Raja Jai Singh I ve Sawai Jai Singh II tamamladi
+  - çelişki: IGI ~1600 diyor, atlas 1592; tarih degistirilmedi. Yontem farki olabilir (kale 1592 vs saray).
+- **KRONOLOJI_GUNEY_ASYA** `1650-01-01` — Ladakh, Tibet yünü ile Keşmir şal sanayii arasındaki tekeli elinde tuttu
+  - kaynak: Luciano Petech, The Kingdom of Ladakh c. 950-1842 AD (Roma 1977) (archive.org dli.pahar.3498, tam metin okundu): pashm tekeli Ladakh devletinindi (Kashmir'e satiyordu); Kashmir'e yun ihracat ve transit tekeli taninmasi 1683 Tingmosgang antlasmasindadir (Ağustos-Sonbahar 1683)
+  - çelişki: 1650 teyit edilmedi; tekel kurumsallasmasi 1683 antlasmasi. Tarih degistirilmedi.
+- **KRONOLOJI_GUNEY_ASYA** `1918-01-01` — Tri-Chandra Koleji açıldı: Nepal'in ilk yüksek öğretim kurumu
+  - kaynak: John Whelpton, A History of Nepal (Cambridge 2005) (archive.org, tam metin okundu): Trichandra College 1919'da kuruldu ('1919 foundation of Trichandra College', Key events: WWI sonrasi)
+  - çelişki: Whelpton 1919, atlas 1918; tarih degistirilmedi.
+- **KRONOLOJI_GUNEY_ASYA** `1650-01-01` — Kottârakkara'da Râmanâttam doğdu: Kathakali'nin başlangıcı
+  - kaynak: T. K. Velu Pillai, The Travancore State Manual, IV (Trivandrum 1940) (archive.org in.ernet.dli.2015.93848, tam metin okundu) (Kottarakkara maddesi): Kathakali 'Kottarakkara Rajasi tarafindan 8. yuzyil M.E.'nin ilk yarisinda' baslatildi (~1525-1575 M.S.)
+  - çelişki: Kaynak 8. yuzyil M.E. ilk yarisi (~1525-75) diyor, atlas 1650; tarih degistirilmedi.
+- **KRONOLOJI_GUNEY_ASYA** `1837-01-01` — Trivandrum Rasathanesi kuruldu
+  - kaynak: T. K. Velu Pillai, The Travancore State Manual, IV (Trivandrum 1940) (archive.org in.ernet.dli.2015.93848, tam metin okundu): Trivandrum Gozlemevi 1011 M.E. (1836 M.S.) Swathi Thirunal doneminde kuruldu, John Caldecott ilk astronom
+  - çelişki: Kaynak 1836, atlas 1837; tarih degistirilmedi.
+- **KRONOLOJI_COK_LEHISTAN** `1505-01-01` — Nıhıl novi — kral tek başına kanun koyamaz
+  - kaynak: Pawiński, Adolf, Sejmiki ziemskie (Warszawa 1895): 'Sejm radomski 1505 r. ustawą Nihil novi' (archive.org sejmikiziemskie01pawigoog, okundu); Kronika Sejmowa nr 61 (2003, Sejm Kancelarisi): '3 maja 1505 r. Sejm w Radomiu...Nihil novi'; Mirek, F., Le Pouvoir législatif dans l'ancienne Pologne (1924): 'le 7 avril 1505'.
+  - çelişki: Yıl 1505 teyitli (Radom Sejmi). Atlasın 1505-01-01 değeri yıl-hassasiyetli yer tutucu. Gün: Kronika Sejmowa 3 Mayıs 1505, Mirek 1924 7 Nisan 1505 verir; çelişki hakemlenmedi (üçüncü bağımsız akademik kaynak bulunamadı).
+- **KRONOLOJI_DOGU_AFRIKA** `1529-03-09` — Şimbra Kure Muharebesi — Habeş ordusunun bozguna uğratılması
+  - kaynak: Cambridge Encyclopedia of Africa (Oliver/Crowder ed., 1981): 'great cavalry battle on 7 March 1529 at Shimbra-Kure' (archive.org tam metin araması); Great Events from History: Renaissance & Early Modern (Salem 2005): 'March 7, 1529, Battle of Shimbra-Kure'; Stapleton, Encyclopedia of African Colonial Conflicts (2017): 'March 1529'. TDV ahmed-el-mucahid/etiyopya günü vermiyor.
+  - çelişki: Atlas 9 Mart; iki referans yayında 7 Mart 1529, üçüncüsü yalnız Mart. Arab-Faqih Futuh al-Habasha (Strong ed. 1894) ayrıntılı tarihi Arapça metinde, OCR okunamadı (okunmadı) — hakem olabilir; hicrî tarih çevrilmeli.
+- **KRONOLOJI_FRANSA** `1347-08-03` — Calais'nin İngilizlere düşmesi
+  - kaynak: Lulvès, Jean, Calais sous la domination anglaise 1347-1558 (Berne 1918): kuşatma '3 sept. 1346 - 4 août 1347' (archive.org calaissousladomi00lulvuoft, okundu); Duby, Atlas historique (1992) ve Duplessy, Monnaies françaises royales: 4 Ağustos 1347; karşı: Fryde, Some business transactions of York merchants (1966) ve Jarrassé, Rodin: a passion for movement (1995) '3 August 1347'; Dag'Naud, Histoire de France (2006) '3 août 1347'.
+  - çelişki: Kaynaklar bölünmüş: 3 Ağustos (Fryde 1966, Jarrassé 1995, Esposito 2025, Dag'Naud 2006) / 4 Ağustos (Lulvès 1918, Duby 1992, Duplessy). Lulvès Philip VI'nın 2 Ağustos'ta çekildiğini yazar. Yıl/ay aynı; gün hakemlenmedi.
+- **KRONOLOJI_FRANSA** `1648-01-30` — Fronde isyanının başlaması
+  - kaynak: Melchior-Bonnet, B., Vers la monarchie absolue 1610-1661 (1986): Fronde parlementaire, 'arrêt d'union' 13 mai 1648; Courteault, H., Un journal inédit du Parlement de Paris pendant la Fronde (1917): 'arrêt d'union du 13 mai 1648'; Sismondi, Histoire des Français: aynı gün; XVIIe Siècle 1949: Paris barikat günleri 26-28 Ağustos 1648.
+  - çelişki: 30 Ocak 1648 Fronde'un başlangıcı olarak bulunamadı: bu gün Münster'de İspanya-Birleşik Eyaletler barış antlaşmasının tarihi (Vast, Les grands traités du règne de Louis XIV, 1893; Linguet). Fronde parlementaire için 13 Mayıs 1648 (arrêt d'union) ve 26-28 Ağustos barikatlar. Atlas maddesi yeniden değerlendirilmeli.
+- **KRONOLOJI_FRANSA** `1889-05-06` — Eyfel Kulesi'nin açılışı
+  - kaynak: Les merveilles de l'exposition de 1889 (1889, archive.org lesmerveillesdel00expo, okundu): Fuarın açılışı 6 Mayıs 1889; kulede Eiffel'in kutlaması 31 Mart 1889; Lemoine, La tour de Monsieur Eiffel (1989): 'La Tour est ouverte au public le 15 mai 1889'; Conte, La Tour Eiffel (1980): '15 mai 1889. La Tour ouvre ses portes au public', 31 mars resmî doğum günü.
+  - çelişki: Üç ayrı olay: 31 Mart 1889 (kule tamamlanma/tören), 6 Mayıs 1889 (Fuar açılışı, kule kapalı), 15 Mayıs 1889 (kulenin halka açılışı). Atlas 'kulenin açılışı' için 6 Mayıs diyor; kulenin halka açılışı 15 Mayıs.
