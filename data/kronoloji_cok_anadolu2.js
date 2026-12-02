@@ -26,7 +26,7 @@
 
 window.KRONOLOJI_COK_ANADOLU2 = [
 
-{ t:"1300-01-01", devlet:"germiyan", devletler:["germiyan"],
+{ kimlik:"m-007872", t:"1300-01-01", devlet:"germiyan", devletler:["germiyan"],
   b:"Germiyanoğulları Yâkub Bey idaresinde bağımsızlaştı", tur:"kurulus", onem:5, dunya:1, kapsam:"ic",
   etiket:["siyaset","kurulus","konu-siyasi"],
   yer_id:"Kütahya", gun:"'1300 yıllarında' (TDV germiyanogullari) — gün ve kesin yıl yok",
@@ -34,7 +34,7 @@ window.KRONOLOJI_COK_ANADOLU2 = [
   ic_not_d:"Harita aynı gün Alaşehir, Emet, Simav, Sivrihisar, Tavşanlı, Uşak ve Kütahya'yı selcuklu→germiyan çeviriyor (yıl temsilî). Künye germiyan f:1300-01-01 aynı yıl hassasiyetini taşıyor.",
   kaynak:"TDV germiyanogullari ('Beyliğin ilk müstakil idarecisi olan Yâkub Bey devri (1300-1340) Germiyanoğulları'nın en güçlü dönemini oluşturur'; '1300 yıllarında bağımsızlığını kazandığı anlaşılan Yâkub Bey')" },
 
-{ t:"1338-01-01", devlet:"dulkadir", devletler:["dulkadir","eretna"],
+{ kimlik:"m-008276", t:"1338-01-01", devlet:"dulkadir", devletler:["dulkadir","eretna"],
   b:"Dulkadiroğulları Karaca Bey Darende'yi Eretna Beyliği'nden aldı", tur:"toprak-kazanc", onem:4, dunya:1, kapsam:"dis",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   yer_id:"Darende", gun:"1338 (TDV dulkadirogullari gün vermez)",
@@ -42,7 +42,7 @@ window.KRONOLOJI_COK_ANADOLU2 = [
   ic_not_d:"Harita aynı gün Gürün'ü de eretna→dulkadir çeviriyor; TDV bu cümlede yalnız Darende'yi anar, Gürün'ü beyliğin genel sınır tarifinde sayar ('Sivas'ın güneyinde Gemerek ve Gürün'den' [TDV: dulkadirogullari]) — Gürün'ün 1338'de alındığı ÖLÇÜLEMEDİ. Kuruluş (1337) data/kronoloji_anadolu.js'te duruyor.",
   kaynak:"TDV dulkadirogullari ('1338'de İlhanlı şehzadeleri arasında başlayan kanlı mücadeleler sonucunda Anadolu'da Moğol hâkimiyetinin çökmesinden faydalanan Karaca Bey, bir baskınla Eretnaoğulları'nın elinde bulunan Dârende'yi işgal etti')" },
 
-{ t:"1341-01-01", devlet:"sahibata", devletler:["sahibata","germiyan"],
+{ kimlik:"m-008318", t:"1341-01-01", devlet:"sahibata", devletler:["sahibata","germiyan"],
   b:"Sâhib Ataoğulları'nın toprakları Germiyanoğulları'na geçti", tur:"son", onem:4, dunya:1, kapsam:"dis",
   etiket:["siyaset","son","toprak-kayip","konu-siyasi"],
   yer_id:"Karahisâr-ı Sâhib (Afyon)", gun:"'742'den (1341) sonra' (TDV sahib-ataogullari) — kesin yıl YOK, değer EN ERKEN sınırdır",
@@ -50,7 +50,7 @@ window.KRONOLOJI_COK_ANADOLU2 = [
   ic_not_d:"Harita Afyon'u 1327-01-01'de sahibata→germiyan çeviriyor; TDV 1327'yi yalnız Eretna'nın Karahisar kuşatmasından geri çekilişi için veriyor ('Timurtaş'ın emriyle Karahisarıdevle kuşatması kaldırıldı (727/1327)' [TDV: sahib-ataogullari]) — yani 1327 bir el değiştirme DEĞİL. Öneri: YERLESIM-ONERI Ö3. Bu madde 1327 kırılmasını KAPATMAZ (bilerek).",
   kaynak:"TDV sahib-ataogullari ('742'den (1341) sonra öldüğü tahmin edilen Nusretüddevle Ahmed'in ardından Sâhib Ataoğulları'nın toprakları Germiyanoğulları tarafından ilhak edildi')" },
 
-{ t:"1350-01-01", devlet:"haciemir", devletler:["haciemir","trabzon-rum"],
+{ kimlik:"m-008454", t:"1350-01-01", devlet:"haciemir", devletler:["haciemir","trabzon-rum"],
   b:"Hacıemîroğulları Ordu çevresinde Trabzon Rum topraklarına doğru genişledi", tur:"toprak-kazanc", onem:4, dunya:1, kapsam:"dis",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   yer_id:"Ordu (Bayramlı)", gun:"'1350 yıllarında' (TDV ordu--sehir) — gün ve kesin yıl yok",
@@ -58,7 +58,7 @@ window.KRONOLOJI_COK_ANADOLU2 = [
   ic_not_d:"TDV genişlemenin hangi kaleleri kapsadığını saymıyor; harita aynı gün Gölköy, Mesudiye ve Reşadiye'yi trabzon-rum→haciemir çeviriyor — tek tek yerleşim ÖLÇÜLEMEDİ.",
   kaynak:"TDV ordu--sehir ('Ordu çevresinde Bayram Bey idaresinde bir Türkmen beyliği kuruldu, oğlu Hacı Emîr 1350 yıllarında beyliği genişletti'; '1270-1380 sürecinde … özellikle Hacı Emîroğulları'nın mücadeleleri neticesinde Türkler tarafından fethedildi'; 'Hacıemîroğulları Beyliği 1427'de Osmanlılar tarafından ilhak edildi')" },
 
-{ t:"1398-06-01", devlet:"haciemir", devletler:["haciemir","osmanli"],
+{ kimlik:"m-009031", t:"1398-06-01", devlet:"haciemir", devletler:["haciemir","osmanli"],
   b:"Hacıemîroğulları (Ordu emîri Süleyman) Yıldırım Bayezid'e tâbi oldu — Ordu, Ünye ve çevre kaleleri Osmanlı tâbiliğine girdi", tur:"toprak-kazanc", onem:4, dunya:1, kapsam:"dis",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   yer_id:"Ordu (Bayramlı)", ic_not_ham_gun:"'800 (1398) baharında' (TDV ordu--sehir) — gün yok; 06-01 ay kodudur [yalnız yıl/mevsim teyitli; gün teyitsiz]", gun:"800 (1398) baharı (günü bilinmiyor)",
@@ -66,7 +66,7 @@ window.KRONOLOJI_COK_ANADOLU2 = [
   ic_not_d:"TDV Ordu emîri Süleyman'ın tâbiliğini söylüyor; Mesudiye, Gölköy, Reşadiye'yi bu olayda adıyla saymıyor — atlas bunları beyliğin kaleleri olarak aynı tâbilik penceresine koyuyor (yerleşim kayıtları TDV ordu--sehir kale adlarına dayanıyor). Mevsim 'bahar' → 06-01 seçildi; Samsun maddesi 1398-07-01.",
   kaynak:"TDV ordu--sehir ('I. Bayezid 800 (1398) baharında büyük bir orduyla Canik bölgesine girince … Ordu yöresi emîri Süleyman da ona tâbi oldu'; 'Hacıemîroğulları Beyliği 1427'de Osmanlılar tarafından ilhak edildi')" },
 
-{ t:"1391-01-01", devlet:"hamid", devletler:["hamid"],
+{ kimlik:"m-008927", t:"1391-01-01", devlet:"hamid", devletler:["hamid"],
   b:"Hamîdoğulları Beyliği sona erdi — Eğirdir, Isparta, Burdur ve Uluborlu Osmanlı'ya geçti", tur:"son", onem:5, dunya:1, kapsam:"dis",
   etiket:["siyaset","son","toprak-kayip","konu-siyasi"],
   yer_id:"Eğirdir", gun:"1390-1391 seferi (TDV hamidogullari) — gün yok",
@@ -74,7 +74,7 @@ window.KRONOLOJI_COK_ANADOLU2 = [
   ic_not_d:"TDV'ye göre 1381-82'deki satışta Osmanlı'ya geçen yerler Akşehir, Beyşehir, Seydişehir, Yalvaç ve Karaağaç'tır — ISPARTA DEĞİL. Çekirdek madde (olaylar_ek.js 1381-06-01 'Hamîd ilinin satın alınışı: Isparta'nın katılışı') bu yüzden TDV ile çelişiyor — DUZELTME O2.",
   kaynak:"TDV hamidogullari ('Yıldırım Bayezid … Karamanoğlu Alâeddin Bey'in Hamîd-ili topraklarına saldırması ve Hamîd halkının da şikâyetleri üzerine yeniden sefere çıkarak 1390-1391'de onun üzerine yürüdü'; 'Hüseyin Bey'in … bu sefer sırasında 1391 yılında öldüğü ve oğlu Mustafa Çelebi'nin Yıldırım Bayezid'in hizmetine girdiği kaydedilmiştir')" },
 
-{ t:"1402-07-28", devlet:"germiyan", devletler:["germiyan","timurlu"],
+{ kimlik:"m-009101", t:"1402-07-28", devlet:"germiyan", devletler:["germiyan","timurlu"],
   b:"Germiyanoğlu Yâkub Bey Timur'dan eski topraklarını geri aldı", tur:"toprak-kazanc", onem:4, dunya:1, kapsam:"dis",
   etiket:["siyaset","toprak-kazanc","konu-siyasi"],
   yer_id:"Kütahya", gun:"'1402'de Ankara Savaşı'ndan sonra' (TDV germiyanogullari) — gün YOK; gün komşudan: Ankara Savaşı (28 Temmuz 1402, çekirdek). Değer EN ERKEN sınırdır",
@@ -82,7 +82,7 @@ window.KRONOLOJI_COK_ANADOLU2 = [
   ic_not_d:"Harita Germiyan topraklarını iki ayrı günde çeviriyor: Osmanlı→germiyan 1402-07-28 (Alaşehir, Emet, Afyon, Simav, Tavşanlı, Uşak) ve timurlu→germiyan 1402-09-15 (Denizli) — ikisi aynı iade sürecidir. Çekirdek 1402-09-15 'Timur Anadolu beyliklerini yeniden kurdu' maddesi var; bu madde yalnız Germiyan'ı anlatır.",
   kaynak:"TDV germiyanogullari ('1399'da bir yolunu bulup kaçan Yâkub Bey Timur'un yanına gitti'; '1402'de Ankara Savaşı'ndan sonra eski toprakları kendilerine verilen Anadolu beylerinden biri de Yâkub Bey idi')" },
 
-{ t:"1402-07-28", devlet:"candar", devletler:["candar","timurlu"],
+{ kimlik:"m-009102", t:"1402-07-28", devlet:"candar", devletler:["candar","timurlu"],
   b:"Candaroğlu İsfendiyar Bey Kastamonu'yu geri aldı, Timur ona Çankırı ve Kalecik'i verdi", tur:"toprak-kazanc", onem:4, dunya:1, kapsam:"dis",
   etiket:["siyaset","toprak-kazanc","konu-siyasi"],
   yer_id:"Kastamonu", gun:"'Ankara Savaşı'nda (1402) … yenilmesi üzerine' (TDV candarogullari) — gün YOK; gün komşudan: Ankara Savaşı (28 Temmuz 1402). Değer EN ERKEN sınırdır",
@@ -90,7 +90,7 @@ window.KRONOLOJI_COK_ANADOLU2 = [
   ic_not_d:"Harita aynı gün Tosya'yı Osmanlı→candar çeviriyor; Çankırı ve Kalecik için ayrı kırılma yok (ölçülmedi). Kastamonu şubesinin 1392'de Osmanlı'ya geçişi çekirdekte (olaylar_ek.js 1392-11-01).",
   kaynak:"TDV candarogullari ('Ankara Savaşı'nda (1402) Yıldırım Bayezid'in yenilmesi üzerine Kastamonu dahil beyliğin eski topraklarına tekrar sahip olan İsfendiyar Bey'e … Timur Çankırı ve Kalecik'i de vermişti. Böylece İsfendiyar Bey Timur'a tâbi olarak Candaroğulları Beyliği'nin başına geçti')" },
 
-{ t:"1402-07-28", devlet:"mentese", devletler:["mentese","timurlu"],
+{ kimlik:"m-009103", t:"1402-07-28", devlet:"mentese", devletler:["mentese","timurlu"],
   b:"Ankara Savaşı'ndan sonra Menteşeoğulları Milas'ı yeniden ele geçirdi", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"dis",
   etiket:["siyaset","toprak-kazanc","konu-siyasi"],
   yer_id:"Milas", gun:"'Ankara Savaşı'ndan sonra' (TDV mentese) — gün YOK; gün komşudan: Ankara Savaşı (28 Temmuz 1402). Değer EN ERKEN sınırdır",
