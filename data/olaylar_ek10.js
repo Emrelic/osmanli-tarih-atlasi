@@ -422,7 +422,7 @@ window.OLAYLAR_EK10 = [
   d:"Sırp kuvvetleri savaşın ilk haftasında Yenipazar'ı aldı ve batıdan gelen Karadağ kuvvetleriyle birleşti. Sırbistan ile Karadağ'ı yüz yıldır ayıran Yenipazar sancağı böylece iki müttefik arasında köprüye dönüştü.",
   kaynak:"Sinan Koçak, JUHIS 2(1), 2019, s.5 (dergipark 741217), Çalık 2015'e atıfla: '23 Ekimde Prens Aleksandr Yenipazarı ele geçirdikten sonra batıdan gelen Karadağ ve doğudan gelen Bulgar kuvvetleriyle birleşti'" },
 
-{ kimlik:"m-016861", tur:"savas", kapsam:"ic", t:"1912-10-24", k:"kayip", onem:3, dunya:2, yer_id:"Kırklareli",
+{ kimlik:"m-016861", sonra:["m-016862"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «Kırkkilise muharebesinin ardından Kırklareli elden çıktı»", tur:"savas", kapsam:"ic", t:"1912-10-24", k:"kayip", onem:3, dunya:2, yer_id:"Kırklareli",
   b:"Kırkkilise muharebesinin ardından Kırklareli elden çıktı",
   gun:"24 Ekim 1912", yer:"Kırklareli (Kırkkilise)", kisiler:"Kölemen Abdullah Paşa",
   etiket:["savas","toprak-kayip","konu-askeri"],
@@ -598,7 +598,7 @@ window.OLAYLAR_EK10 = [
   fethedilen:["Srebrenik"],
   kaynak:"bosna-hersek", duygu:["🎉"] },
 
-{ kimlik:"m-009097", onem:2, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"ic", t:"1402-07-28", k:"kayip", etiket:["toprak-kayip","konu-askeri"],
+{ kimlik:"m-009097", sonra:["m-009096"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «Ankara bozgununun ardından Eflak Voyvodası Mircea Dobruca'yı yeniden aldı»", onem:2, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"ic", t:"1402-07-28", k:"kayip", etiket:["toprak-kayip","konu-askeri"],
   b:"Ankara bozgununun ardından Eflak Voyvodası Mircea Dobruca'yı yeniden aldı — Silistre, Köstence, Babadağı, İshakçı",
   gun:"1402 (Ankara Savaşı'nın ardından; gün kaynakta yok)", yer:"Dobruca (Silistre, Köstence, Babadağı, İshakçı)", yer_id:"Silistre",
   kisiler:"Eflak Voyvodası I. Mircea",
