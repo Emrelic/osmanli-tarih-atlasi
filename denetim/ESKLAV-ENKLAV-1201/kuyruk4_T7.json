@@ -1,0 +1,362 @@
+[
+{
+"devlet": "ingiltere",
+"ad": "Britanya",
+"sinif": "KARA-ESKLAV",
+"f": "1000-01-01",
+"t": "1013-01-01",
+"km2": 26842.8,
+"merkez": [
+-1.987,
+54.802
+],
+"uzaklik_km": 20.4,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1000-01-01",
+"yakin_ana": [
+-1.346,
+53.353
+],
+"yakin_parca": [
+-1.154,
+53.497
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S5-015",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "1000-1013 arası Northumbria Æthelred'in İngiltere'sinin parçası (ealdormen/earller); 954'ten beri York ve kuzey İngiliz krallığına bağlı. 20 km koridor (Yorkshire) sahipsiz olamaz. Swein 1013'te işgale başladı (t=1013 uyumlu). Genel bilgi.",
+"duzeltme": "Northumbria petekleri 1000-1013 İngiltere'ye bağlanmalı, koridor Yorkshire doldurulmalı."
+}
+},
+{
+"devlet": "ingiltere",
+"ad": "Britanya",
+"sinif": "KARA-ESKLAV",
+"f": "1824-06-01",
+"t": "1863-01-01",
+"km2": 37643.7,
+"merkez": [
+30.131,
+-29.634
+],
+"uzaklik_km": 222.4,
+"kara_orani": 0.88,
+"kayit": 2,
+"gun": "1838-10-01",
+"yakin_ana": [
+26.904,
+-30.714
+],
+"yakin_parca": [
+29.145,
+-30.201
+],
+"sahipler": {
+"basuto": 3
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S5-013",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-DONEM-KAYIK",
+"neden": "Port Natal'da 1824'ten Ingiliz tuccar yerlesimi var ama Natal'in resmen ilhaki 1843'tedir (genel bilgi); 1824-1843 icin Britanya hakimiyeti tartismali. Koridor Basuto sahipli.",
+"duzeltme": "f degeri 1843 civarina cekilmeli (kaynakla teyit edilmedi)"
+}
+},
+{
+"devlet": "ingiltere",
+"ad": "Britanya",
+"sinif": "KARA-ESKLAV",
+"f": "1884-01-01",
+"t": "1884-07-18",
+"km2": 6209.3,
+"merkez": [
+43.394,
+10.972
+],
+"uzaklik_km": 4358.9,
+"kara_orani": 0.88,
+"kayit": 1,
+"gun": "1884-01-01",
+"yakin_ana": [
+29.702,
+-26.495
+],
+"yakin_parca": [
+43.207,
+10.554
+],
+"sahipler": {
+"somali": 1,
+"hehe": 1,
+"kenya-kuzey-halklari": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S7-025",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-BASLANGIC-KAYIK",
+"neden": "Arama ozeti: Britanya kuzey Somali kiyisini 1884'te Misir'dan devraldi; 1 Ocak 1884 baslangici erken gorunuyor, kesin gun teyit edilemedi.",
+"duzeltme": "Baslangic gunu kaynakla teyit edilmeli (1884 icinde)"
+}
+},
+{
+"devlet": "ingiltere",
+"ad": "Britanya",
+"sinif": "KARA-ESKLAV",
+"f": "1895-01-01",
+"t": "1899-01-01",
+"km2": 25956.3,
+"merkez": [
+33.441,
+-10.245
+],
+"uzaklik_km": 1238.5,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1898-01-01",
+"yakin_ana": [
+32.88,
+-20.133
+],
+"yakin_parca": [
+33.425,
+-11.202
+],
+"sahipler": {
+"ingiltere": 2,
+"ingiliz-guney-rodezya": 1,
+"portekiz-mozambik": 2
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S1-016",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "PARCA-VAR-KORIDOR-BSAC-EKSIGI",
+"neden": "Protektora 1889 ilan, Mayis 1891 onay; Aralik 1895'te Karonga alindi. Ana govde (Rodezya) ile arasinda Kuzey-Dogu Rodezya (BSAC) var, 1900'e dek BSAC idaresi; koridor atlasta kismen Ingiliz/BSAC sahipli olmali.",
+"duzeltme": "Koridorda Kuzey Rodezya (BSAC) donemi eklenmeli (genel bilgi)"
+}
+},
+{
+"devlet": "ingiltere",
+"ad": "Britanya",
+"sinif": "KARA-ESKLAV",
+"f": "1899-01-01",
+"t": "1901-01-01",
+"km2": 73184.0,
+"merkez": [
+-1.618,
+8.712
+],
+"uzaklik_km": 3811.4,
+"kara_orani": 0.52,
+"kayit": 1,
+"gun": "1900-06-26",
+"yakin_ana": [
+22.122,
+-18.664
+],
+"yakin_parca": [
+0.337,
+8.005
+],
+"sahipler": {
+"ovimbundu": 2,
+"portekiz-angola": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S3-008",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-STATU-KAYIK",
+"neden": "Kuzey Topraklari 1896 antlasmalari, 1897 bolge; protektora resmi olarak 1901 Order in Council (1 Ocak 1902 yururluk). 1899-1901 fiilen Ingiliz idaresinde ama resmi protektora yok; Ovimbundu/Angola koridoru anlamsiz.",
+"duzeltme": ""
+}
+},
+{
+"devlet": "ingiltere",
+"ad": "Britanya",
+"sinif": "KARA-ESKLAV",
+"f": "1899-04-09",
+"t": "1911-01-01",
+"km2": 80536.1,
+"merkez": [
+30.985,
+0.37
+],
+"uzaklik_km": 2014.7,
+"kara_orani": 0.92,
+"kayit": 4,
+"gun": "1902-02-12",
+"yakin_ana": [
+24.701,
+-18.945
+],
+"yakin_parca": [
+30.349,
+-1.605
+],
+"sahipler": {
+"kongo-serbest-devleti": 2,
+"ingiltere": 3,
+"burundi": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S1-007",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "PARCA-VAR-KORIDOR-ANLAMSIZ",
+"neden": "Uganda Protektorasi 18 Haziran 1894; Toro anlasmasi 1900. Bolge Ingiliz himayesinde; Kongo Serbest Devleti/Alman DA koridorda baskasinda.",
+"duzeltme": ""
+}
+},
+{
+"devlet": "ingiltere",
+"ad": "Britanya",
+"sinif": "DELIK",
+"f": "1900-01-01",
+"t": "1960-10-01",
+"km2": 19077.9,
+"merkez": [
+4.859,
+7.393
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1923-10-29",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S2-018",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "Ingiliz Ijebu'yu 1892'de yendi ve Yoruba topraklarini kademeli ilhak etti; Guney Nijerya Protektorasi 1900 (genel bilgi, 1893 Ibadan/Oyo antlasmalari). Delik Britanya'nin icinde, sahipsiz birakilamaz.",
+"duzeltme": "Bu bolge 1900-1960 arasi Britanya (Nijerya) olarak boyanmali"
+}
+},
+{
+"devlet": "ingiltere",
+"ad": "Britanya",
+"sinif": "DELIK",
+"f": "1902-05-31",
+"t": "1910-05-31",
+"km2": 355.8,
+"merkez": [
+28.271,
+-26.976
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1902-05-31",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {
+"ingiltere": 1
+},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S7-032",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "Orange River Colony 31 Mayis 1902 - 31 Mayis 1910 tamamen Ingiliz; 28.27E,-26.98 civari bu kolonide veya Transvaal Kolonisi'nde (ikisi de Ingiliz). 355 km2'lik delik atlas eksigi.",
+"duzeltme": "Delik Britanya'ya boyanmali (yerlesim eksigi)"
+}
+},
+{
+"devlet": "ingiltere",
+"ad": "Britanya",
+"sinif": "KARA-ESKLAV",
+"f": "1910-05-31",
+"t": "1964-10-24",
+"km2": 523018.1,
+"merkez": [
+23.767,
+-22.888
+],
+"uzaklik_km": 2908.0,
+"kara_orani": 0.84,
+"kayit": 1,
+"gun": "1962-10-09",
+"yakin_ana": [
+22.467,
+-17.628
+],
+"yakin_parca": [
+22.782,
+-18.392
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-001",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-BITIS-KAYIK",
+"neden": "Protektora 31 Mart 1885-30 Eylul 1966; atlas t=1964-10-24 erken. Koridor (Rodezya-Namibya) sahipsiz degil.",
+"duzeltme": "t 1966-09-30 olmali (bu parca Bechuanaland ise)"
+}
+},
+{
+"devlet": "ispanya",
+"ad": "İspanya",
+"sinif": "KARA-ESKLAV",
+"f": "1528-01-01",
+"t": "1597-01-01",
+"km2": 16767.9,
+"merkez": [
+6.885,
+52.73
+],
+"uzaklik_km": 1000.6,
+"kara_orani": 1.0,
+"kayit": 2,
+"gun": "1592-01-01",
+"yakin_ana": [
+-53.072,
+-23.029
+],
+"yakin_parca": [
+6.397,
+51.696
+],
+"sahipler": {
+"ispanya": 1,
+"sadi": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-018",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KISMEN-ERKEN-BITIS",
+"neden": "Overijssel 1528'de Habsburg; 1580 Rennenberg donusuyle Ispanya kontrolu Dogu Overijssel'de 1597'ye dek (Oldenzaal). Merkez 52.7N Drenthe: Coevorden 1594'te kurtarildi/Ispanya kaybi. Bati Overijssel 1579-80'de isyancida.",
+"duzeltme": "Bati Overijssel ve Drenthe icin 1579-1594 civari kisaltma"
+}
+}
+]

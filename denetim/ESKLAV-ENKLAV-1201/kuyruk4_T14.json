@@ -1,0 +1,305 @@
+[
+{
+"devlet": "rusya",
+"ad": "Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1869-01-01",
+"t": "1917-03-15",
+"km2": 10986.6,
+"merkez": [
+53.188,
+42.219
+],
+"uzaklik_km": 240.6,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1871-07-04",
+"yakin_ana": [
+55.098,
+44.495
+],
+"yakin_parca": [
+54.14,
+42.435
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S2-022",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Krasnovodsk 1869'da kuruldu (f=1869 uyumlu); Kazak bozkiri ve Ural/Orenburg hatti Rus'tu, 240 km koridor sahipsiz olmamali.",
+"duzeltme": "Hazar kuzey-dogu bozkir koridoruna Rusya eklenmeli."
+}
+},
+{
+"devlet": "safevi",
+"ad": "Safevî İran",
+"sinif": "DELIK",
+"f": "1503-01-01",
+"t": "1622-04-23",
+"km2": 2335.8,
+"merkez": [
+55.978,
+27.948
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1611-01-01",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S7-028",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "Allahverdi Han 1601-02'de Lar'i ve Bahreyn'i aldi (arama ozeti); Safevi 1611'de Fars kiyi iclerinde egemendi; Hurmuz adasi 1622'ye dek Portekiz'de ama ic kara delik olmamali.",
+"duzeltme": "Delik Safevi'ye (Lar hanligi) boyanmali."
+}
+},
+{
+"devlet": "safevi",
+"ad": "Safevî İran",
+"sinif": "KARA-ESKLAV",
+"f": "1509-01-01",
+"t": "1510-12-02",
+"km2": 20874.3,
+"merkez": [
+66.082,
+36.839
+],
+"uzaklik_km": 810.7,
+"kara_orani": 0.52,
+"kayit": 1,
+"gun": "1509-01-01",
+"yakin_ana": [
+62.044,
+29.354
+],
+"yakin_parca": [
+65.99,
+35.878
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S4-017",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-DONEM-KAYIK",
+"neden": "Herat 1507'de Seybani'de; Safeviler Merv'i Aralik 1510'da aldi (t=1510-12-02 ile uyumlu); Belh'te Safevi komutan Biram Han Karamanli daha sonra gorunuyor. 1509'da Safevi Belh'i yalniz ihtimal; koridor (Herat-Horasan) Ozbek'te idi, sahipsiz degil.",
+"duzeltme": "Parca f 1510-12 sonrasina kaymali; koridor Seybani/Ozbek'e."
+}
+},
+{
+"devlet": "sasani",
+"ad": "Sâsânî İmparatorluğu",
+"sinif": "KARA-ESKLAV",
+"f": "0557-01-01",
+"t": "0651-01-01",
+"km2": 22792.0,
+"merkez": [
+66.032,
+36.86
+],
+"uzaklik_km": 39.0,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "0614-01-01",
+"yakin_ana": [
+64.405,
+37.85
+],
+"yakin_parca": [
+64.845,
+37.899
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S7-016",
+"onceki_hukum": {
+"sonuc": "DOGRULANAMADI",
+"alt": "BELH-DURUMU-BELIRSIZ",
+"neden": "Sasani Belh'e ne zaman/ne olcude hakimdi dogrulanamadi; genel bilgi: dogu sinir Amu Derya, Turk Hakanligi etkisi. Sayfa okuma sonucu yok.",
+"duzeltme": ""
+}
+},
+{
+"devlet": "sovyet-rusya",
+"ad": "Sovyet Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1917-11-07",
+"t": "2000-12-31",
+"km2": 1875.5,
+"merkez": [
+137.717,
+54.939
+],
+"uzaklik_km": 507.8,
+"kara_orani": 0.52,
+"kayit": 1,
+"gun": "1991-09-09",
+"yakin_ana": [
+129.785,
+53.426
+],
+"yakin_parca": [
+137.221,
+54.777
+],
+"sahipler": {
+"sovyet-rusya": 5
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-029",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "1991'de Ohotsk kıyısı Sovyet topraklarıydı; parça ve ana gövde arası aynı devlet. Atlas sahibi olarak sovyet-rusya gösteriyor, boşluk yerleşim eksiğidir (genel bilgi).",
+"duzeltme": "Ohotsk kıyı şeridine yerleşim ekleyin, bölge Sovyet sahipli olsun."
+}
+},
+{
+"devlet": "sovyet-rusya",
+"ad": "Sovyet Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1917-11-07",
+"t": "2000-12-31",
+"km2": 224.2,
+"merkez": [
+161.307,
+69.106
+],
+"uzaklik_km": 2354.6,
+"kara_orani": 0.52,
+"kayit": 3,
+"gun": "1991-10-18",
+"yakin_ana": [
+129.478,
+54.127
+],
+"yakin_parca": [
+161.137,
+69.085
+],
+"sahipler": {
+"sovyet-rusya": 3
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-033",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "1991'de Kolıma-Çukotka Sovyet egemenliğindeydi; Yakutya/Magadan ile arası sahipsiz değildi (genel bilgi, ayrıntı okunmadı).",
+"duzeltme": "Kuzeydoğu Sibirya kıyısına yerleşim ekleyin; koridor Sovyet sahipli olmalı."
+}
+},
+{
+"devlet": "timurlu",
+"ad": "Timurlu valiliği",
+"sinif": "DELIK",
+"f": "1387-11-01",
+"t": "1405-01-01",
+"km2": 10899.2,
+"merkez": [
+47.466,
+34.982
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1404-03-01",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S3-022",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "1404'te Timur imparatorluğu Anadolu ve Suriye'den Orta Asya'ya uzanıyordu; Batı İran Timurlu hâkimiyetindeydi (genel bilgi + TDV genel cümle). Delik sahipsiz bir güç değil, Timurlu içi atlas eksiğidir.",
+"duzeltme": "Batı İran yerleşimleri 1387-1405 Timurlu sahipli olmalı."
+}
+},
+{
+"devlet": "timurlu",
+"ad": "Timurlu valiliği",
+"sinif": "DELIK",
+"f": "1393-01-01",
+"t": "1452-01-01",
+"km2": 2335.8,
+"merkez": [
+55.978,
+27.948
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1442-01-16",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S8-028",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "1442'de Kirman Şahruh'un Timurlu devletinde idi; Hürmüz bağımlı ilişkisi genel bilgi, kaynak okunamadı.",
+"duzeltme": "Kirman çevresine Timurlu sahipli yerleşim ekleyin."
+}
+},
+{
+"devlet": "timurlu",
+"ad": "Timurlu valiliği",
+"sinif": "KARA-ESKLAV",
+"f": "1394-04-25",
+"t": "1405-02-18",
+"km2": 8887.4,
+"merkez": [
+40.178,
+38.032
+],
+"uzaklik_km": 30.0,
+"kara_orani": 1.0,
+"kayit": 2,
+"gun": "1399-01-01",
+"yakin_ana": [
+40.896,
+38.648
+],
+"yakin_parca": [
+40.604,
+38.502
+],
+"sahipler": {
+"karakoyunlu": 2
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S2-024",
+"onceki_hukum": {
+"sonuc": "DOGRULANAMADI",
+"alt": "PARCA-VAR-KORIDOR-DOGRULANAMADI",
+"neden": "1399-1400 kışı Timur Karabağ'daydı; 1399 başında Güneydoğu Anadolu'da kalıcı Timurlu hâkimiyetine dair okunan kaynak yok. Karakoyunlu Kara Yusuf Timurlulara karşıydı, koridorun Karakoyunlu olması makul ama kanıtsız.",
+"duzeltme": "Timurlu parçası 1399 için kaynakla teyit edilmeli; teyit yoksa kısalt."
+}
+}
+]

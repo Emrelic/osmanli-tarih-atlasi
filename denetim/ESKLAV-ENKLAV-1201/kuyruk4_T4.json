@@ -1,0 +1,356 @@
+[
+{
+"devlet": "bizans",
+"ad": "Bizans",
+"sinif": "KARA-ESKLAV",
+"f": "1164-01-01",
+"t": "1180-01-01",
+"km2": 1657.2,
+"merkez": [
+16.535,
+43.615
+],
+"uzaklik_km": 389.3,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1172-08-23",
+"yakin_ana": [
+21.695,
+44.1
+],
+"yakin_parca": [
+16.855,
+43.8
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S3-030",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+"neden": "1167 antlasmasiyla Dalmaçya, Bosna ve Srem Bizans'a devredildi; 1168'de Dogu Adriyatik kiyisi Bizans, Manuel olunceye kadar (1180) surdu. 1172 icin parca gercek, aradaki Sirbistan/Macaristan elindeydi.",
+"duzeltme": ""
+}
+},
+{
+"devlet": "bizans",
+"ad": "Bizans",
+"sinif": "KARA-ESKLAV",
+"f": "1201-03-01",
+"t": "1410-06-15",
+"km2": 7547.4,
+"merkez": [
+28.247,
+43.928
+],
+"uzaklik_km": 83.6,
+"kara_orani": 0.76,
+"kayit": 2,
+"gun": "1206-01-01",
+"yakin_ana": [
+22.055,
+42.001
+],
+"yakin_parca": [
+27.595,
+43.599
+],
+"sahipler": {
+"bulgar-carligi": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S3-025",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-YOK",
+"neden": "Varna 1201'de Kaloyan tarafindan alindi (Moesia'daki son Bizans kalesi); 1206 sorgusunda Bizans'a ait olmamali, Bulgar.",
+"duzeltme": "Parca 1201'de bitmeli (Varna'nin dusmesi)."
+}
+},
+{
+"devlet": "bizans",
+"ad": "Bizans",
+"sinif": "KARA-ESKLAV",
+"f": "1204-04-13",
+"t": "1424-02-22",
+"km2": 37614.6,
+"merkez": [
+27.934,
+39.766
+],
+"uzaklik_km": 34.6,
+"kara_orani": 1.0,
+"kayit": 8,
+"gun": "1214-01-01",
+"yakin_ana": [
+22.405,
+40.599
+],
+"yakin_parca": [
+26.148,
+39.944
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-013",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+"neden": "1214 Nymphaion antlasmasiyla Nikaia Misya ve Marmara kiyisini Latin Imparatorlugu'na verdi; 'Bizans' kimligi ardil devlet Nikaia olarak okunmali, kuzeybati Anadolu ile Trakya arasi Latin elinde.",
+"duzeltme": "Etiket Nikaia Imparatorlugu olmali; Misya kiyisi Latin."
+}
+},
+{
+"devlet": "bizans",
+"ad": "Bizans",
+"sinif": "KARA-ESKLAV",
+"f": "1209-01-01",
+"t": "1349-01-01",
+"km2": 8613.9,
+"merkez": [
+22.45,
+37.168
+],
+"uzaklik_km": 114.5,
+"kara_orani": 0.88,
+"kayit": 6,
+"gun": "1345-09-25",
+"yakin_ana": [
+23.848,
+40.777
+],
+"yakin_parca": [
+22.452,
+37.854
+],
+"sahipler": {
+"bizans": 1,
+"katalan": 1,
+"atinadukaligi": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S4-024",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+"neden": "Mora despotlugu 1349'da Kantakuzenos tarafindan teskilatlandi; Bizans Morasi Achaea Prensligi ile cevrili. 1345 icin parca gercek, aradaki Teselya/Atina/Katalan Bizans disi (kismi kaynak).",
+"duzeltme": "1209-1349 arasi Atina dukaligi ile ortusen alan gozden gecirilmeli."
+}
+},
+{
+"devlet": "celayirli",
+"ad": "Celâyirliler",
+"sinif": "KARA-ESKLAV",
+"f": "1386-01-01",
+"t": "1387-11-01",
+"km2": 32245.9,
+"merkez": [
+49.255,
+35.055
+],
+"uzaklik_km": 56.5,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1386-01-01",
+"yakin_ana": [
+47.654,
+34.253
+],
+"yakin_parca": [
+48.047,
+34.646
+],
+"sahipler": {
+"lur-i-kucek": 3
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-014",
+"onceki_hukum": {
+"sonuc": "DOGRULANAMADI",
+"alt": "",
+"neden": "Celayirli-Timur 1386 ve Luristan hanedanlari okunan sayfada yok; yalniz Timur'un 1386'da Tebriz'i aldigi okundu.",
+"duzeltme": ""
+}
+},
+{
+"devlet": "cin-cumhuriyeti",
+"ad": "Çin Cumhuriyeti",
+"sinif": "KARA-ESKLAV",
+"f": "1911-10-10",
+"t": "1912-02-12",
+"km2": 4570.3,
+"merkez": [
+101.497,
+21.612
+],
+"uzaklik_km": 405.2,
+"kara_orani": 0.8,
+"kayit": 1,
+"gun": "1911-10-31",
+"yakin_ana": [
+111.04,
+26.299
+],
+"yakin_parca": [
+101.755,
+21.818
+],
+"sahipler": {
+"qing-hanedani": 3
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S7-026",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-YOK",
+"neden": "1911-10-31'de Cin Cumhuriyeti henuz kurulmamisti (Wuchang 10 Ekim; Cumhuriyet 1 Ocak 1912); Guney Yunnan Qing/yerel beylik (genel bilgi).",
+"duzeltme": "Cin Cumhuriyeti baslangici 1912'ye ayarlanmali ya da parca Qing'e verilmeli."
+}
+},
+{
+"devlet": "cin-cumhuriyeti",
+"ad": "Çin Cumhuriyeti",
+"sinif": "DELIK",
+"f": "1912-02-12",
+"t": "1949-10-01",
+"km2": 21306.9,
+"merkez": [
+111.504,
+35.655
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1933-11-12",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S3-017",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "Shanxi 1912-1949 Yan Xishan'in fiili hakimiyetinde ama Cin Cumhuriyeti'ne nominal bagli; sahipsiz degil (genel bilgi).",
+"duzeltme": "Delik Cin Cumhuriyeti'ne boyanmali."
+}
+},
+{
+"devlet": "cin-cumhuriyeti",
+"ad": "Çin Cumhuriyeti",
+"sinif": "KARA-ESKLAV",
+"f": "1912-02-12",
+"t": "1949-10-01",
+"km2": 49226.8,
+"merkez": [
+105.884,
+38.593
+],
+"uzaklik_km": 133.0,
+"kara_orani": 0.68,
+"kayit": 1,
+"gun": "1922-12-10",
+"yakin_ana": [
+107.699,
+36.708
+],
+"yakin_parca": [
+106.856,
+37.703
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S4-012",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Ningxia-Gansu 1922'de Ma klik'in fiili, nominal Cumhuriyet alti; koridor sahipsiz degil (genel bilgi).",
+"duzeltme": "Koridora Cin Cumhuriyeti yerlesimi eklenmeli."
+}
+},
+{
+"devlet": "cin-cumhuriyeti",
+"ad": "Çin Cumhuriyeti",
+"sinif": "KARA-ESKLAV",
+"f": "1912-02-12",
+"t": "1949-10-01",
+"km2": 77270.8,
+"merkez": [
+102.999,
+36.421
+],
+"uzaklik_km": 165.1,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1919-11-22",
+"yakin_ana": [
+106.904,
+35.611
+],
+"yakin_parca": [
+105.239,
+36.232
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S5-007",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "1919'da Gansu/Qinghai nominal Cumhuriyet altinda Ma klik/Gansu valisi; koridor sahipsiz degil (genel bilgi).",
+"duzeltme": "Koridor Cin Cumhuriyeti'ne baglanmali."
+}
+},
+{
+"devlet": "cin-cumhuriyeti",
+"ad": "Çin Cumhuriyeti",
+"sinif": "KARA-ESKLAV",
+"f": "1919-11-22",
+"t": "1921-07-11",
+"km2": 70915.3,
+"merkez": [
+100.842,
+46.412
+],
+"uzaklik_km": 24.3,
+"kara_orani": 0.6,
+"kayit": 1,
+"gun": "1919-11-22",
+"yakin_ana": [
+101.575,
+48.696
+],
+"yakin_parca": [
+101.535,
+48.478
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S5-008",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+"neden": "Cin 1919-11 Xu Shuzheng ile ozerkligi kaldirip 1921'e kadar isgal etti; 1919-11-22 baslangici tutarli; Tannu Uriankhai 1914'ten Rus himayesinde.",
+"duzeltme": "Tuva (Tannu Uriankhai) kismi Rus himayesi olarak ayrilmali."
+}
+}
+]

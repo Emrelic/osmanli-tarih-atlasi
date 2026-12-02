@@ -1,0 +1,347 @@
+[
+{
+"devlet": "cin-cumhuriyeti",
+"ad": "Çin Cumhuriyeti",
+"sinif": "KARA-ESKLAV",
+"f": "1944-11-12",
+"t": "1949-10-01",
+"km2": 26563.7,
+"merkez": [
+80.231,
+44.022
+],
+"uzaklik_km": 2184.1,
+"kara_orani": 0.72,
+"kayit": 1,
+"gun": "1945-10-25",
+"yakin_ana": [
+107.87,
+40.926
+],
+"yakin_parca": [
+81.623,
+44.8
+],
+"sahipler": {
+"mogolistan-halk-cumhuriyeti": 1,
+"cin-cumhuriyeti": 5
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-015",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+"neden": "Dogu Turkistan Cumhuriyeti 12/15 Kasim 1944'te Ili, Tarbagatay, Altay'da kuruldu; Dihua (Urumci) KMT'de; 1945 cephe Manas nehri. Parca ayri devlete aittir, Cin Cumhuriyeti'ne degil; 1946'da Koalisyon Hukumeti'ne cevrildi, 1949'da PLA'ya katildi.",
+"duzeltme": "Ili parcasi 1944-1946 Dogu Turkistan Cumhuriyeti'ne verilmeli; Cin Cumhuriyeti etiketi kaldirilmali."
+}
+},
+{
+"devlet": "fransa",
+"ad": "Fransa",
+"sinif": "KARA-ESKLAV",
+"f": "1204-01-01",
+"t": "1418-09-29",
+"km2": 4335.8,
+"merkez": [
+-1.069,
+49.324
+],
+"uzaklik_km": 33.8,
+"kara_orani": 1.0,
+"kayit": 2,
+"gun": "1278-09-08",
+"yakin_ana": [
+-0.009,
+48.585
+],
+"yakin_parca": [
+-0.247,
+48.846
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S1-027",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Normandiya 1204'te Philippe II tarafindan Fransa'ya katildi; 1278'de Cotentin Fransa'ydi, aradaki koridor sahipsiz olamaz.",
+"duzeltme": "Normandiya yerlesimleri (Caen/Bayeux/Cotentin) Fransa'ya eklenmeli."
+}
+},
+{
+"devlet": "fransa",
+"ad": "Fransa",
+"sinif": "KARA-ESKLAV",
+"f": "1229-01-01",
+"t": "1281-01-01",
+"km2": 19948.2,
+"merkez": [
+2.135,
+43.437
+],
+"uzaklik_km": 209.8,
+"kara_orani": 1.0,
+"kayit": 4,
+"gun": "1271-01-01",
+"yakin_ana": [
+0.352,
+45.845
+],
+"yakin_parca": [
+0.998,
+44.005
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-017",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "1229 Paris Antlasmasi ile Toulouse kontlugu Capet hanedanindan Alphonse de Poitiers'e gecti; Alphonse 1241'den beri Poitou, Auvergne ve Saintonge'u da elinde tutuyordu. Dolayisiyla Toulouse parcasi ile Fransa govdesi arasi (Poitou/Auvergne) Fransiz kraliyet ailesinin elindeydi, sahipsiz degil; kontluk Agustos 1271'de kralliga katildi. Parca gercek, koridor atlas eksigi.",
+"duzeltme": "Poitou/Auvergne/Saintonge koridoru Fransa (Capet apanaji) olarak boyanmali; 1271-01-01 sorgusunda Toulouse parcasi Alphonse (Capet) elinde."
+}
+},
+{
+"devlet": "fransa",
+"ad": "Fransa",
+"sinif": "KARA-ESKLAV",
+"f": "1643-01-01",
+"t": "1792-09-22",
+"km2": 8883.5,
+"merkez": [
+46.993,
+-24.448
+],
+"uzaklik_km": 8633.3,
+"kara_orani": 0.6,
+"kayit": 1,
+"gun": "1762-11-03",
+"yakin_ana": [
+6.683,
+43.198
+],
+"yakin_parca": [
+47.183,
+-23.743
+],
+"sahipler": {
+"bunyoro": 1,
+"nyamvezi": 1,
+"vaday": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S3-024",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-YOK",
+"neden": "Fort-Dauphin (Faradofay) 1643'te Societe de l'Orient ile kuruldu; TDV 1686'da devlete devredildigini ama adayla resmi iliski olmadigini soyler. Arama ozetleri Antanosy saldirisi ve 1674'te tahliyeyi bildirir; 1762'de yerlesim yok. Atlas 1792'ye kadar uzatiyor.",
+"duzeltme": "Donem 1643-1674 (tahliye) ile kisalmali; 1762'de Madagaskar guneydogusu Fransiz degil."
+}
+},
+{
+"devlet": "fransa-cumhuriyet",
+"ad": "Fransa Cumhuriyeti",
+"sinif": "KARA-ESKLAV",
+"f": "1814-05-20",
+"t": "1814-05-24",
+"km2": 46744.7,
+"merkez": [
+11.459,
+43.15
+],
+"uzaklik_km": 23.4,
+"kara_orani": 0.52,
+"kayit": 1,
+"gun": "1814-05-20",
+"yakin_ana": [
+8.222,
+44.054
+],
+"yakin_parca": [
+8.347,
+44.246
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S7-012",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-YOK",
+"neden": "Napolyon 6 Nisan 1814'te feragat etti, 23 Nisan mutarekesiyle Fransa Italya'yi bosaltti; 30 Mayis 1814 Paris Antlasmasi Fransa'yi 1792 sinirlarina dondurdu, Italya egemenligine dair madde yok. 20-24 Mayis 1814'te Toskana'da Fransiz egemenligi yok.",
+"duzeltme": "1814-05-20/24 Toskana (Fransa) parcasi silinmeli; govde 1792 sinirlarina donmus olmali."
+}
+},
+{
+"devlet": "fransa-cumhuriyet",
+"ad": "Fransa Cumhuriyeti",
+"sinif": "DELIK",
+"f": "1898-09-29",
+"t": "1958-10-02",
+"km2": 28593.1,
+"merkez": [
+-8.063,
+11.34
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1909-01-01",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S2-015",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "1898'de Sikasso (1 Mayis) dustu, Samori 29 Eylul 1898'de yakalandi (atlas f bu tarih); 1909'da bolge Fransiz Sudan/Fildisi/Gine somurgelerinin icindeydi, sahipsiz degil (genel bilgi).",
+"duzeltme": "Delik Fransa Cumhuriyeti olarak boyanmali."
+}
+},
+{
+"devlet": "fransa-cumhuriyet",
+"ad": "Fransa Cumhuriyeti",
+"sinif": "KARA-ESKLAV",
+"f": "1899-12-29",
+"t": "1900-01-01",
+"km2": 85875.0,
+"merkez": [
+2.681,
+27.139
+],
+"uzaklik_km": 592.5,
+"kara_orani": 0.52,
+"kayit": 1,
+"gun": "1899-12-29",
+"yakin_ana": [
+1.526,
+20.102
+],
+"yakin_parca": [
+2.402,
+25.398
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-006",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+"neden": "In Salah/Tidikelt Aralik 1899'da isgal edildi, Tuat 1900'e kadar; guney (Ahaggar-Tuareg, Niger'e kadar) Fransiz degildi. Parca dogru yerde; koridorun sahipsizligi Tuareg bolgesi icin uygun. Isgal tarihi kaynaklarda 1899/1900 arasi degisiyor.",
+"duzeltme": ""
+}
+},
+{
+"devlet": "fransa-cumhuriyet",
+"ad": "Fransa Cumhuriyeti",
+"sinif": "KARA-ESKLAV",
+"f": "1900-01-01",
+"t": "1901-02-21",
+"km2": 611049.0,
+"merkez": [
+3.725,
+32.699
+],
+"uzaklik_km": 589.0,
+"kara_orani": 0.52,
+"kayit": 1,
+"gun": "1900-01-01",
+"yakin_ana": [
+1.526,
+20.102
+],
+"yakin_parca": [
+2.455,
+25.358
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S3-001",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+"neden": "Kuzey Cezayir Sahrasi Fransiz; Tuat/Tidikelt 1900'de kuruluyor, guneyde Tuareg ulkesi bagimsiz. Poligon 611.000 km2 ve t=1901-02-21 kaynaklanmadi.",
+"duzeltme": "t ve alan icin kaynak bulunmali."
+}
+},
+{
+"devlet": "fransa-cumhuriyet",
+"ad": "Fransa Cumhuriyeti",
+"sinif": "KARA-ESKLAV",
+"f": "1906-01-01",
+"t": "1960-08-03",
+"km2": 156126.2,
+"merkez": [
+12.356,
+18.45
+],
+"uzaklik_km": 49.2,
+"kara_orani": 1.0,
+"kayit": 2,
+"gun": "1918-10-13",
+"yakin_ana": [
+12.563,
+16.091
+],
+"yakin_parca": [
+12.204,
+16.326
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-003",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Britannica ozeti: Borkou 1899 anlasmayla Fransa'ya ayrildi ama Senusi egemenligi 1913-14'te kirildi; tek kaynakli ozete gore 1916 isyaninda Fransizlar cekildi. 1918'de parca var ama f 1906 cok erken; kuzey-guney arasi 49 km bosluk Fransiz Cad'i icinde, atlas eksigi.",
+"duzeltme": "f 1913-14'e cekilmeli; 49 km bosluk Fransa'ya boyanmali."
+}
+},
+{
+"devlet": "fransa-cumhuriyet",
+"ad": "Fransa Cumhuriyeti",
+"sinif": "DELIK",
+"f": "1916-02-18",
+"t": "1923-01-01",
+"km2": 26484.5,
+"merkez": [
+16.184,
+8.542
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1922-07-20",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S7-015",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "Vadai 1909-11'de, Cad ic bolgesi 1917'ye dek Fransizlarca fethedilmisti (Wikipedia French Chad ipucu); 1922'de delik olarak sahipsiz degil, Fransiz Ekvator Afrikasi/Cad.",
+"duzeltme": "Delik Fransa Cumhuriyeti olarak boyanmali."
+}
+}
+]

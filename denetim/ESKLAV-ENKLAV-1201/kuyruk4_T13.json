@@ -1,0 +1,364 @@
+[
+{
+"devlet": "rusya",
+"ad": "Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1635-07-27",
+"t": "1740-01-01",
+"km2": 52434.3,
+"merkez": [
+120.695,
+60.049
+],
+"uzaklik_km": 1216.5,
+"kara_orani": 0.72,
+"kayit": 2,
+"gun": "1643-07-30",
+"yakin_ana": [
+98.609,
+56.286
+],
+"yakin_parca": [
+118.249,
+59.574
+],
+"sahipler": {
+"rusya": 4
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S5-011",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "1643'te Lena ve Yakutsk Rus; Aldan seferleri 1630-40'larda (Moskvitin 1639-41 Aldan-Ulya yolu, EBSCO). Parça makul, koridor Rus.",
+"duzeltme": "Lena-Aldan hattına yerleşim eklenmeli"
+}
+},
+{
+"devlet": "rusya",
+"ad": "Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1636-01-01",
+"t": "1644-01-01",
+"km2": 132653.0,
+"merkez": [
+144.507,
+67.725
+],
+"uzaklik_km": 3112.4,
+"kara_orani": 0.6,
+"kayit": 3,
+"gun": "1643-07-30",
+"yakin_ana": [
+98.609,
+56.286
+],
+"yakin_parca": [
+139.838,
+67.274
+],
+"sahipler": {
+"rusya": 3
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S5-004",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Kolıma'ya inişler 1640'lar, Deşnyov Haziran 1648 (EBSCO); 1636-1644 aralığında kısmen erken olabilir. Koridor Rus yolu üzerindedir.",
+"duzeltme": "Parça başlangıcı ~1643-44'e kaydırılabilir"
+}
+},
+{
+"devlet": "rusya",
+"ad": "Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1638-01-01",
+"t": "1917-03-15",
+"km2": 67888.1,
+"merkez": [
+133.462,
+67.585
+],
+"uzaklik_km": 2653.0,
+"kara_orani": 0.56,
+"kayit": 1,
+"gun": "1858-01-01",
+"yakin_ana": [
+125.546,
+63.778
+],
+"yakin_parca": [
+129.904,
+67.472
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-008",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Yakutsk 1632 üssünden Yana'ya ilerleme 1630'lar (Verhoyansk 1638, genel bilgi). Parça gerçek, koridor Rus.",
+"duzeltme": "Yakutsk-Verhoyansk koridoruna yerleşim eklenmeli"
+}
+},
+{
+"devlet": "rusya",
+"ad": "Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1641-01-01",
+"t": "1917-03-15",
+"km2": 32649.7,
+"merkez": [
+106.77,
+53.888
+],
+"uzaklik_km": 478.0,
+"kara_orani": 1.0,
+"kayit": 2,
+"gun": "1641-01-01",
+"yakin_ana": [
+98.605,
+56.198
+],
+"yakin_parca": [
+104.895,
+53.852
+],
+"sahipler": {
+"rusya": 5
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S5-014",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Baykal'a Ruslar 1643'te ulaştı (genel bilgi); 1641 parça biraz erken. Koridor Rus (Bratsk, Ilimsk).",
+"duzeltme": "Parça başlangıcı ~1643-45'e kaydırılmalı"
+}
+},
+{
+"devlet": "rusya",
+"ad": "Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1642-01-01",
+"t": "1644-01-01",
+"km2": 86404.8,
+"merkez": [
+154.267,
+68.624
+],
+"uzaklik_km": 2962.7,
+"kara_orani": 0.6,
+"kayit": 2,
+"gun": "1643-01-01",
+"yakin_ana": [
+98.609,
+56.286
+],
+"yakin_parca": [
+149.721,
+68.524
+],
+"sahipler": {
+"rusya": 2
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S5-006",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Kolıma'ya Rus ilerleyişi 1640'lar (EBSCO'da 1648 inişi); 1642-44 parçası kısmen erken olabilir. Koridorda Rus ostrogları vardı.",
+"duzeltme": "Parça ~1644-48'e kaydırılabilir"
+}
+},
+{
+"devlet": "rusya",
+"ad": "Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1644-01-01",
+"t": "1917-03-15",
+"km2": 141.5,
+"merkez": [
+161.363,
+69.066
+],
+"uzaklik_km": 3493.1,
+"kara_orani": 0.56,
+"kayit": 2,
+"gun": "1807-01-01",
+"yakin_ana": [
+125.547,
+63.776
+],
+"yakin_parca": [
+161.129,
+69.097
+],
+"sahipler": {
+"rusya": 3
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-034",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Kolyma bolgesi 1644'ten beri Rus; Chukotka'nin resmi ilhaki 1778. 141 km2'lik parca Rus Sibiryasi'nin surekli bir parcasi, 1807'de kopuk eksklav olmamali.",
+"duzeltme": "Yakutsk-Kolyma koridoru Rusya'ya boyanmali; parcayi ana govdeye bagla."
+}
+},
+{
+"devlet": "rusya",
+"ad": "Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1651-01-01",
+"t": "1683-01-01",
+"km2": 61394.2,
+"merkez": [
+128.098,
+50.546
+],
+"uzaklik_km": 997.4,
+"kara_orani": 0.64,
+"kayit": 1,
+"gun": "1668-01-01",
+"yakin_ana": [
+118.755,
+51.699
+],
+"yakin_parca": [
+126.195,
+50.501
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S1-010",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Albazin 1650-51'de Khabarov tarafindan kuruldu, Rus karakolu 1685-86'da Qing tarafindan iki kez ele gecirildi; Nerchinsk 1689. Parca 1668'de gercek, Transbaykal (Nerchinsk) koridoru Rus'tu. Atlas t=1683 erken olabilir (Albazin 1685'e dek).",
+"duzeltme": "Nerchinsk-Argun koridoru Rusya'ya; parca t ~1685-89'a uzatilmali."
+}
+},
+{
+"devlet": "rusya",
+"ad": "Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1651-01-01",
+"t": "1689-09-06",
+"km2": 54944.2,
+"merkez": [
+124.342,
+53.663
+],
+"uzaklik_km": 645.8,
+"kara_orani": 0.88,
+"kayit": 1,
+"gun": "1653-01-01",
+"yakin_ana": [
+118.655,
+52.402
+],
+"yakin_parca": [
+121.876,
+53.573
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-010",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Rus Amur ilerlemesi 1640-50'ler; t=1689-09-06 Nerchinsk ile uyumlu. Transbaykal koridoru Rus elindeydi, sahipsiz degil.",
+"duzeltme": "Transbaykal-Nerchinsk bolgesine Rusya petegi eklenmeli."
+}
+},
+{
+"devlet": "rusya",
+"ad": "Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1653-01-01",
+"t": "1875-05-07",
+"km2": 2026.3,
+"merkez": [
+128.289,
+72.624
+],
+"uzaklik_km": 1444.7,
+"kara_orani": 0.6,
+"kayit": 2,
+"gun": "1793-01-23",
+"yakin_ana": [
+125.338,
+63.946
+],
+"yakin_parca": [
+128.074,
+72.336
+],
+"sahipler": {
+"rusya": 2
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S2-029",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Lena havzasi Yakutsk'tan (1632) beri Rus yonetiminde; 1793'te Lena deltasina dek surekli Rus alani, kopuk parca olmamali.",
+"duzeltme": "Yakutsk-Lena kusagi Rusya'ya boyanmali."
+}
+},
+{
+"devlet": "rusya",
+"ad": "Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1679-01-01",
+"t": "1844-01-01",
+"km2": 53893.3,
+"merkez": [
+134.234,
+54.493
+],
+"uzaklik_km": 920.3,
+"kara_orani": 0.56,
+"kayit": 1,
+"gun": "1792-01-01",
+"yakin_ana": [
+123.446,
+60.272
+],
+"yakin_parca": [
+132.111,
+54.278
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S3-011",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Okhotsk kiyisinda Rus varligi 1647'den; Shantar kiyisinin fiili egemenligi zayif, 1792 icin dogrudan kaynak bulunamadi. Koridor Rus (Okhotsk-Yakutsk).",
+"duzeltme": "Okhotsk-Yakutsk koridoru Rusya'ya."
+}
+}
+]

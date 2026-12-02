@@ -87,13 +87,20 @@ Tablo: `TABLO2.md` (kayıt başına hüküm, kalite, kaynak), ham: `nihai2.json`
 oran düştü ama yetmedi. Ajanların kendi "okundu" etiketi güvenilmedi: kaynak TDV/akademik ise **güçlü**, yalnız
 Vikipedi/EB1911/ansiklopedi ise **zayıf**, özet/genel bilgi/denenmedi ise **okunmadı** sayıldı.
 
+**3. tur (küçük gruplar, sıkı kural: 139 kayıt, 14 ajan, deniz aşırı 47 kayıt hariç; `AJAN-BRIFI-4.md`, `sonuc4_T*.json`) sonrası güncel sayım:**
+
 | kalite | kayıt | GERÇEK | KISMEN | ATLAS HATASI | DOĞRULANAMADI |
 |---|---|---|---|---|---|
-| güçlü | 43 | 11 | 19 | 13 | 0 |
-| zayıf | 43 | 10 | 16 | 17 | 0 |
-| okunmadı | 186 | 47 | 65 | 66 | 8 |
+| güçlü | 70 | 12 | 33 | 25 | 0 |
+| zayıf | 56 | 10 | 23 | 23 | 0 |
+| okunmadı | 146 (47 deniz aşırı + 99) | 42 | 44 | 39 | 21 |
 
-Yalnız **güçlü** kayıtlar kesin etiket taşır; ötekiler `ön-`. Toplam ön-atlas hatası 96, kısmen 100, gerçek 68, doğrulanamadı 8.
+(Ajanlar kendi "okundu" sayılarını şişirdi; güçlü/zayıf ayrımını ben `kaynak` alanına ve ajan notlarına göre yaptım. T13'ün 6 Yakutya kaydı, S4-026 ve S7-010 zayıf sayıldı.)
+Yalnız **güçlü** kayıtlar kesin etiket taşır; ötekiler `ön-`. Bu turda yaklaşık 476 arama/sayfa açma yapıldı (ajanların kayıt başı toplamı, ortak okumalar çift sayılmış olabilir).
+
+**PDF metin çıkarma:** makinede `pdftotext`/`pypdf` yok; WebFetch sıkıştırılmış PDF'i okuyamıyor. İki ajan (T5, T8) macOS Swift PDFKit ya da
+küçük bir betikle PDF'i metne çevirebildi; bu yolla Urbina 2005, Aguirre-Nacuzzi 2024, Buscaglia 2011, van Dalen 2021, Korkut Ata 2024 okundu.
+Ajanlara yöntemi toplu vermek, kalan PDF-engelli kayıtların bir kısmını `okundu`ya çıkarabilir (denenmedi).
 Deniz aşırı koloni/ada kayıtlarında "kara koridoru" kavramı anlamsız (bağ denizdendir): yanlış alarm, `DENIZASIRI-KORIDOR-ANLAMSIZ`.
 
 **Güçlü kaynaklı düzeltme adayları (UYGULANMADI; dosya/satır çıkarılmadı = borç):** Sind 1591 Babür (S2-031, S4-013) ·

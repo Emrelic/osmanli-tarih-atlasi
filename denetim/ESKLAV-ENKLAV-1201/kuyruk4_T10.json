@@ -1,0 +1,347 @@
+[
+{
+"devlet": "qing-hanedani",
+"ad": "Qing Hanedanı (Mançu)",
+"sinif": "KARA-ESKLAV",
+"f": "1644-06-06",
+"t": "1691-05-30",
+"km2": 283801.1,
+"merkez": [
+101.749,
+41.249
+],
+"uzaklik_km": 265.4,
+"kara_orani": 0.56,
+"kayit": 3,
+"gun": "1679-03-24",
+"yakin_ana": [
+109.796,
+40.603
+],
+"yakin_parca": [
+107.51,
+42.272
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S7-002",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "İç Moğolistan 17. yy boyunca Qing banner/lig düzenindeydi (kaynak: Qing Inner Asia özeti); iki parça arası 265 km Qing alanı olma ihtimali yüksek, atlas koridorunu sahipsiz bırakmış olabilir.",
+"duzeltme": "Banner/lig yerleşimleri koridora eklenmeli."
+}
+},
+{
+"devlet": "qing-hanedani",
+"ad": "Qing Hanedanı (Mançu)",
+"sinif": "KARA-ESKLAV",
+"f": "1644-10-01",
+"t": "1912-02-12",
+"km2": 49379.3,
+"merkez": [
+105.881,
+38.593
+],
+"uzaklik_km": 275.5,
+"kara_orani": 0.6,
+"kayit": 1,
+"gun": "1646-11-10",
+"yakin_ana": [
+107.699,
+36.708
+],
+"yakin_parca": [
+106.856,
+37.703
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S2-012",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Genel bilgi: Qing Ningxia'yı 1645-46'da aldı; Ordos ve Yulin hattı da Qing/müttefik banner elindeydi; 275 km koridor sahipsiz olmamalı. Kaynak okuması yapılamadı.",
+"duzeltme": "Yulin-Ordos koridoruna Qing/banner yerleşimleri eklenmeli."
+}
+},
+{
+"devlet": "qing-hanedani",
+"ad": "Qing Hanedanı (Mançu)",
+"sinif": "KARA-ESKLAV",
+"f": "1644-10-01",
+"t": "1912-02-12",
+"km2": 77168.3,
+"merkez": [
+102.999,
+36.421
+],
+"uzaklik_km": 165.1,
+"kara_orani": 0.56,
+"kayit": 2,
+"gun": "1729-01-01",
+"yakin_ana": [
+106.904,
+35.611
+],
+"yakin_parca": [
+105.239,
+36.232
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-007",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "KORIDOR-ATLAS-EKSIGI",
+"neden": "1729'da Gansu Qing eyaletiydi (Xining 1724'ten Qing amban yönetiminde, Gansu'ya bağlı); 165 km boşluk iç alandır, sahipsiz olması atlas eksiği.",
+"duzeltme": "Gansu içi koridora Qing yerleşimleri eklenmeli."
+}
+},
+{
+"devlet": "qing-hanedani",
+"ad": "Qing Hanedanı (Mançu)",
+"sinif": "DELIK",
+"f": "1645-01-18",
+"t": "1912-02-12",
+"km2": 21556.0,
+"merkez": [
+111.499,
+35.647
+],
+"uzaklik_km": 1000000000.0,
+"kara_orani": 1.0,
+"kayit": 2,
+"gun": "1910-02-12",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S2-017",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "1910'da bölge Qing'in iç eyaleti (Shanxi); sahipsiz delik olamaz. Genel bilgi.",
+"duzeltme": "Delik Qing'e boyanmalı (yerleşim/petek eksiği)."
+}
+},
+{
+"devlet": "qing-hanedani",
+"ad": "Qing Hanedanı (Mançu)",
+"sinif": "DELIK",
+"f": "1645-06-08",
+"t": "1912-02-12",
+"km2": 62708.9,
+"merkez": [
+114.39,
+32.226
+],
+"uzaklik_km": 1000000000.0,
+"kara_orani": 1.0,
+"kayit": 2,
+"gun": "1645-06-08",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S6-009",
+"onceki_hukum": {
+"sonuc": "DOGRULANAMADI",
+"alt": "DELIK-ATLAS-EKSIGI?",
+"neden": "Haziran 1645'te Henan büyük ölçüde Qing eline geçmişti, Huai hattı Güney Ming sınırıydı; deliğin tam sahibi okunan kaynakta teyit edilmedi. Genel bilgi.",
+"duzeltme": "Qing fetih takvimi (Henan/Huai) kaynağı gerekir."
+}
+},
+{
+"devlet": "qing-hanedani",
+"ad": "Qing Hanedanı (Mançu)",
+"sinif": "KARA-ESKLAV",
+"f": "1653-01-01",
+"t": "1860-11-14",
+"km2": 91822.1,
+"merkez": [
+134.998,
+48.479
+],
+"uzaklik_km": 290.2,
+"kara_orani": 0.88,
+"kayit": 3,
+"gun": "1755-01-01",
+"yakin_ana": [
+131.477,
+47.141
+],
+"yakin_parca": [
+132.696,
+48.047
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S1-006",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Ningguta garnizonu 1652'den beri Alt Amur'u denetledi; Nerchinsk (1689) Qing'e Amur kuzeyini bıraktı, ama 1755'te fiilî idare zayıf/haraç düzeyindeydi. Koridor (Ussuri-Songhua) Qing'e ait olmalı.",
+"duzeltme": "Heilongjiang/Ningguta çevresi Qing'e boyanmalı; kıyı kısmı 'nominal' beyanlı."
+}
+},
+{
+"devlet": "qing-hanedani",
+"ad": "Qing Hanedanı (Mançu)",
+"sinif": "KARA-ESKLAV",
+"f": "1653-01-01",
+"t": "1860-11-14",
+"km2": 30227.2,
+"merkez": [
+139.486,
+49.189
+],
+"uzaklik_km": 1244.6,
+"kara_orani": 0.76,
+"kayit": 1,
+"gun": "1715-01-01",
+"yakin_ana": [
+131.674,
+46.877
+],
+"yakin_parca": [
+138.277,
+48.973
+],
+"sahipler": {
+"qing-hanedani": 5
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S1-015",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Kıyı Qing'e haraç ödeyen yerlilerle nominal Qing iddiasıydı; fiilî garnizon yoktu. Genel bilgi.",
+"duzeltme": "Parça 'nominal/haraç' beyanlı; koridor Qing'e doldurulmalı."
+}
+},
+{
+"devlet": "qing-hanedani",
+"ad": "Qing Hanedanı (Mançu)",
+"sinif": "KARA-ESKLAV",
+"f": "1653-01-01",
+"t": "1860-11-14",
+"km2": 154.4,
+"merkez": [
+137.029,
+50.227
+],
+"uzaklik_km": 1210.7,
+"kara_orani": 0.88,
+"kayit": 3,
+"gun": "1858-05-17",
+"yakin_ana": [
+131.632,
+46.964
+],
+"yakin_parca": [
+136.847,
+50.032
+],
+"sahipler": {
+"rusya": 3,
+"qing-hanedani": 2
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S5-034",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-TARIH-KAYIK",
+"neden": "Aigun Antlaşması 28 Mayıs 1858'de Amur sol yakasını Rusya'ya verdi; sorgu günü 17 Mayıs hemen öncesi. Parçanın Qing aidiyeti 1858-05-28'de bitmeli (Ussuri doğusu ortak, 1860'a kadar). Genel bilgi.",
+"duzeltme": "Parça 1858-05-28'de bitmeli."
+}
+},
+{
+"devlet": "qing-hanedani",
+"ad": "Qing Hanedanı (Mançu)",
+"sinif": "KARA-ESKLAV",
+"f": "1653-01-01",
+"t": "1912-02-12",
+"km2": 114799.7,
+"merkez": [
+130.106,
+44.056
+],
+"uzaklik_km": 210.9,
+"kara_orani": 1.0,
+"kayit": 2,
+"gun": "1658-01-01",
+"yakin_ana": [
+125.005,
+42.652
+],
+"yakin_parca": [
+127.295,
+43.548
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S7-004",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Ningguta 1652'de garnizon aldı; 1658'de bölge Ningguta merkezli Qing idaresindeydi, Jilin ile parça arası da Qing. Koridor sahipsiz olamaz.",
+"duzeltme": "Jilin-Ningguta-Mudanjiang koridoru Qing'e boyanmalı."
+}
+},
+{
+"devlet": "qing-hanedani",
+"ad": "Qing Hanedanı (Mançu)",
+"sinif": "KARA-ESKLAV",
+"f": "1676-04-05",
+"t": "1676-10-01",
+"km2": 70575.2,
+"merkez": [
+114.536,
+25.249
+],
+"uzaklik_km": 85.7,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1676-04-05",
+"yakin_ana": [
+116.505,
+27.245
+],
+"yakin_parca": [
+116.251,
+26.505
+],
+"sahipler": {
+"san-fan": 3
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S7-008",
+"onceki_hukum": {
+"sonuc": "DOGRULANAMADI",
+"alt": "PARCA-VAR-KORIDOR-SAHIBI-SAN-FAN",
+"neden": "1676 başında güney Jiangxi isyancı kontrolünde olabilir; Qing parçası ve koridor kaydı kaynakla doğrulanamadı.",
+"duzeltme": ""
+}
+}
+]

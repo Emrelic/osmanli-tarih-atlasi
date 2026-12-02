@@ -1,0 +1,336 @@
+[
+{
+"devlet": "rusya",
+"ad": "Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1555-01-01",
+"t": "1574-01-01",
+"km2": 77117.5,
+"merkez": [
+57.989,
+52.086
+],
+"uzaklik_km": 260.4,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1556-01-01",
+"yakin_ana": [
+54.703,
+55.396
+],
+"yakin_parca": [
+56.547,
+53.304
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S7-007",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Başkurtlar 1554-1557 arası Rus yönetimine girdi (1557 anlaşması); Kazan 1552'de alınmıştı, aradaki Kama-Kazan hattı Rus. 1556 gün erken olabilir, Ufa 1574.",
+"duzeltme": "Kazan-Başkurdistan arası koridora Rusya yerleşimi; parça başlangıcı 1557'ye çekilebilir"
+}
+},
+{
+"devlet": "rusya",
+"ad": "Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1592-01-01",
+"t": "1598-08-20",
+"km2": 95062.2,
+"merkez": [
+73.401,
+61.396
+],
+"uzaklik_km": 748.0,
+"kara_orani": 0.96,
+"kayit": 1,
+"gun": "1594-01-01",
+"yakin_ana": [
+67.066,
+61.881
+],
+"yakin_parca": [
+69.745,
+61.351
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-005",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Sürgüt 1594'te kuruldu, Tobolsk 1587, Tara 1594; Ob-İrtiş boyunca Rus ostrog zinciri vardı, ancak aradaki yerli (Hanty-Mansi) beylikler kısmen bağımsızdı.",
+"duzeltme": "Tobolsk-Sürgüt arasına ostrog zinciri yerleşimleri eklenebilir"
+}
+},
+{
+"devlet": "rusya",
+"ad": "Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1596-01-01",
+"t": "1598-08-20",
+"km2": 95484.5,
+"merkez": [
+81.469,
+58.296
+],
+"uzaklik_km": 684.2,
+"kara_orani": 0.6,
+"kayit": 1,
+"gun": "1598-01-01",
+"yakin_ana": [
+67.933,
+61.78
+],
+"yakin_parca": [
+78.224,
+58.377
+],
+"sahipler": {
+"rusya": 2
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S7-005",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Ob boyunca Rus ostrog zinciri 1590'larda uzanıyordu (Narım yaklaşık 1596 kurulmuş, genel bilgi); Ketsk 1602, Tomsk 1604 sonra. Koridor kısmen Rus ostrogları.",
+"duzeltme": "Sürgüt-Narım arasına yerleşim eklenmeli; sahipsizlik yerli beylikler yüzünden kısmen gerçek"
+}
+},
+{
+"devlet": "rusya",
+"ad": "Rusya",
+"sinif": "DELIK",
+"f": "1598-01-01",
+"t": "1648-01-01",
+"km2": 12626.3,
+"merkez": [
+56.975,
+57.715
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1598-08-20",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S5-020",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "Bu bölge 1558'den beri Stroganov mülkü ve Rus Perm toprağı; 1598-1648'de Rusya içinde sahipsiz delik olamaz.",
+"duzeltme": "Kama-Çusovaya-Kungur çevresine Rusya yerleşimi eklenmeli"
+}
+},
+{
+"devlet": "rusya",
+"ad": "Rusya",
+"sinif": "DELIK",
+"f": "1598-08-20",
+"t": "1637-01-01",
+"km2": 324.2,
+"merkez": [
+70.643,
+59.51
+],
+"uzaklik_km": 1000000000.0,
+"kara_orani": 1.0,
+"kayit": 2,
+"gun": "1636-04-27",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S1-033",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "1636'da Ob orta havzası Rus ostrogları (Sürgüt 1594, Berezov 1593) etkisindeydi; 324 km2 küçük delik büyük olasılıkla atlas eksiği, ama bölgede yerli ülkelerin fiilî özerkliği olabilir.",
+"duzeltme": "Komşu petekler Rusya'ya boyanmalı ya da yerleşim eklenmeli"
+}
+},
+{
+"devlet": "rusya",
+"ad": "Rusya",
+"sinif": "DELIK",
+"f": "1598-08-20",
+"t": "1723-11-18",
+"km2": 24771.3,
+"merkez": [
+60.592,
+56.619
+],
+"uzaklik_km": 1000000000.0,
+"kara_orani": 1.0,
+"kayit": 3,
+"gun": "1723-09-23",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S3-016",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "1723'te Orta Uralda Rus maden/kale ağı vardı (Yekaterinburg Kasım 1723'te kuruldu, genel bilgi); Verhoturye 1598'den beri Rus. Delik atlas eksiği.",
+"duzeltme": "Orta Ural'a Rusya yerleşimi (Verhoturye, Nevyansk, Yekaterinburg) eklenmeli"
+}
+},
+{
+"devlet": "rusya",
+"ad": "Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1628-01-01",
+"t": "1641-01-01",
+"km2": 214257.2,
+"merkez": [
+93.486,
+57.043
+],
+"uzaklik_km": 173.0,
+"kara_orani": 0.6,
+"kayit": 2,
+"gun": "1638-01-01",
+"yakin_ana": [
+89.179,
+54.265
+],
+"yakin_parca": [
+90.446,
+55.646
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S2-003",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Krasnoyarsk 1628'de kuruldu, Yeniseysk 1619 (genel bilgi, EBSCO Turuhansk 1607'yi doğrular); parça gerçek. Koridor 173 km, ana gövde olarak atlasın gösterdiği Hakasya ucu o tarihte Rus değildi.",
+"duzeltme": "Ob-Ket-Yenisey arasına ostrog zinciri; ana gövde ucu gözden geçirilmeli"
+}
+},
+{
+"devlet": "rusya",
+"ad": "Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1630-01-01",
+"t": "1648-10-01",
+"km2": 319750.6,
+"merkez": [
+106.38,
+55.817
+],
+"uzaklik_km": 21.5,
+"kara_orani": 0.96,
+"kayit": 4,
+"gun": "1648-01-01",
+"yakin_ana": [
+98.647,
+56.256
+],
+"yakin_parca": [
+98.995,
+56.256
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S5-002",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Angara yolu 1620'lerde açıldı (EBSCO), Bratsk 1631, Baykal'a 1643'te ulaşıldı (genel bilgi); 21 km sahipsiz koridor Rus ostrog hattıdır.",
+"duzeltme": "Angara boyuna (Ilimsk, Bratsk) yerleşim eklenmeli"
+}
+},
+{
+"devlet": "rusya",
+"ad": "Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1631-01-01",
+"t": "1648-01-01",
+"km2": 53500.3,
+"merkez": [
+110.267,
+52.947
+],
+"uzaklik_km": 1244.7,
+"kara_orani": 0.52,
+"kayit": 1,
+"gun": "1631-01-01",
+"yakin_ana": [
+89.355,
+53.65
+],
+"yakin_parca": [
+107.982,
+52.812
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S4-011",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-YOK",
+"neden": "1631'de Ruslar Transbaykalya'da yoktu; Baykal'a 1643'te ulaşıldı, Transbaykalya ostrogları 1640'larda (Barguzin 1648, Nercinsk 1658). Parça 1631'de erken.",
+"duzeltme": "Parça 1640'ların sonu/1650'lere kaydırılmalı"
+}
+},
+{
+"devlet": "rusya",
+"ad": "Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1634-01-01",
+"t": "1740-01-01",
+"km2": 75208.2,
+"merkez": [
+121.35,
+63.464
+],
+"uzaklik_km": 1948.8,
+"kara_orani": 0.56,
+"kayit": 1,
+"gun": "1718-01-01",
+"yakin_ana": [
+114.332,
+60.585
+],
+"yakin_parca": [
+117.746,
+63.746
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S2-008",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Yakutsk 1632'den itibaren Lena havzası Rus kontrolünde (EBSCO); Viluy kolu Yakutsk'tan erişilirdi. 1718'de parça gerçek, koridor Rus.",
+"duzeltme": "Lena-Viluy arasına Rusya yerleşimi/dönemi eklenmeli"
+}
+}
+]
