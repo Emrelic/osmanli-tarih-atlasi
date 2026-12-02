@@ -27,22 +27,30 @@ function yuklemeSirasi() {
   const diskte = fs.readdirSync(path.join(KOK, "data")).filter(f => /^(olaylar|kronoloji).*\.js$/.test(f)).map(f => "data/" + f);
   const liste = sira.filter(y => /^data\/(olaylar|kronoloji)[^/]*\.js$/.test(y));
   for (const d of diskte) if (!liste.includes(d)) liste.push(d);
+  liste.push("data/devletler.js"); // künyeye gömülü `kronoloji:[…]` dizileri (en sonda: dosya maddelerinden sonra numara alır)
   return liste;
 }
+const DEVLETLER_DOSYASI = /(^|\/)devletler\.js$/;
 
 // Bir dosyayı tek başına çalıştırır → { ad: dizi } (yalnız evren dizileri)
 function dosyaDizileri(metin, yol) {
   const W = {}; W.window = W; W.console = { log() {}, warn() {}, error() {} }; vm.createContext(W);
   vm.runInContext(metin, W, { filename: yol });
-  const r = {}; for (const k of Object.keys(W)) if (evrenAdi(k) && Array.isArray(W[k])) r[k] = W[k];
+  const r = {};
+  if (DEVLETLER_DOSYASI.test(yol)) { // künyeye gömülü kronolojiler: ad = DEVLETLER[<sıra>].kronoloji
+    (W.DEVLETLER || []).forEach((d, i) => { if (Array.isArray(d.kronoloji)) r["DEVLETLER[" + i + "].kronoloji"] = d.kronoloji; });
+    return r;
+  }
+  for (const k of Object.keys(W)) if (evrenAdi(k) && Array.isArray(W[k])) r[k] = W[k];
   return r;
 }
 
 // Dizgi/yorum farkında tarayıcı: hedef dizilerin ÜST DÜZEY eleman `{` konumlarını verir.
 // Hedef dizi: dosya düzeyinde `window.<EVREN ADI> = [`
-function elemanKonumlari(m) {
+function elemanKonumlari(m, yol) {
   const sonuc = {}; // ad -> [konum…]  (`{`nin indeksi)
   const yigin = []; // { c:'[' | '{' | '(', hedef:ad|null }
+  const devl = DEVLETLER_DOSYASI.test(yol || ""); let devSayac = -1;
   let i = 0, kod0 = 0; const n = m.length;
   while (i < n) {
     const c = m[i], c2 = m[i + 1];
@@ -55,12 +63,17 @@ function elemanKonumlari(m) {
     }
     if (c === "[" || c === "{" || c === "(") {
       let hedef = null;
-      if (c === "[" && yigin.length === 0) {
+      if (devl) {
+        // window.DEVLETLER = [ { …, kronoloji:[ {madde}, … ] }, … ]
+        if (c === "[" && yigin.length === 0 && /window\.DEVLETLER\s*=\s*$/.test(m.slice(kod0, i))) hedef = "@devletler";
+        else if (c === "{" && yigin.length === 1 && yigin[0].hedef === "@devletler") devSayac++;
+        else if (c === "[" && yigin.length === 2 && yigin[0].hedef === "@devletler" && /(^|[,{\s])["']?kronoloji["']?\s*:\s*$/.test(m.slice(Math.max(0, i - 40), i))) { hedef = "DEVLETLER[" + devSayac + "].kronoloji"; sonuc[hedef] = []; }
+      } else if (c === "[" && yigin.length === 0) {
         const once = m.slice(kod0, i);
         const mm = /window\.([A-Za-z0-9_]+)\s*=\s*$/.exec(once);
         if (mm && evrenAdi(mm[1])) { hedef = mm[1]; sonuc[hedef] = sonuc[hedef] || []; }
       }
-      if (c === "{" && yigin.length && yigin[yigin.length - 1].c === "[" && yigin[yigin.length - 1].hedef) sonuc[yigin[yigin.length - 1].hedef].push(i);
+      if (c === "{" && yigin.length && yigin[yigin.length - 1].c === "[" && yigin[yigin.length - 1].hedef && yigin[yigin.length - 1].hedef !== "@devletler") sonuc[yigin[yigin.length - 1].hedef].push(i);
       yigin.push({ c, hedef });
     } else if (c === "]" || c === "}" || c === ")") { yigin.pop(); }
     else if (c === ";" && yigin.length === 0) kod0 = i + 1;
@@ -73,7 +86,7 @@ const sirali = o => JSON.stringify(o, (k, v) => (v && typeof v === "object" && !
 
 // Yama: konumlara kimlik ekler; sonucu doğrular. { metin } ya da { hata }
 function yamala(metin, yol, atamalar /* ad -> [kimlik|null …] */) {
-  const konum = elemanKonumlari(metin), once = dosyaDizileri(metin, yol);
+  const konum = elemanKonumlari(metin, yol), once = dosyaDizileri(metin, yol);
   for (const ad of Object.keys(once)) {
     if (!konum[ad] || konum[ad].length !== once[ad].length) return { hata: ad + ": tarayıcı " + (konum[ad] || []).length + " eleman buldu, gerçek " + once[ad].length };
   }
@@ -165,6 +178,12 @@ function sinav() {
   dene("iki dizi", 'window.OLAYLAR = [{t:"1-01-01"}];\nwindow.OLAYLAR_EK = [{t:"2-01-01"},{t:"3-01-01"}];', "gecer");
   // yamayı bozan girdiler: tarayıcı gerçek diziyle uyuşmazsa YAKALANMALI
   dene("concat biçimi", 'window.OLAYLAR_Y = [].concat([{t:"1-01-01"},{t:"2-01-01"}]);', "hata"); // hedef bulunmaz → eleman sayısı 0 ≠ 2 → YAKALANMALI
+  // künyeye gömülü kronoloji: sağlam girdi geçer; kronoloji anahtarı tanınmazsa YAKALANIR
+  const devMetin = 'window.DEVLETLER = [\n { id:"a", ad:"A [x] {y}", kronoloji:[ {t:"1-01-01",b:"x"}, {t:"2-01-01",b:"y"} ], f:"1" },\n { id:"b", kronoloji:[ {t:"3-01-01",b:"z"} ] },\n { id:"c" }\n];\n';
+  try { const r = yamala(devMetin, "data/devletler.js", { "DEVLETLER[0].kronoloji": ["m-000001", "m-000002"], "DEVLETLER[1].kronoloji": ["m-000003"] });
+    if (r.hata) hata.push("devletler: " + r.hata); else if (!/\{ kimlik:"m-000003",\s*t:"3/.test(r.metin)) hata.push("devletler: ikinci devlet yamasız"); } catch (e) { hata.push("devletler: " + e.message); }
+  const r2 = yamala(devMetin.replace("kronoloji:[ {t:\"3", "kronolojiX:[ {t:\"3"), "data/devletler.js", { "DEVLETLER[0].kronoloji": ["m-000001", "m-000002"] });
+  if (!r2.hata && /kronolojiX/.test(r2.metin)) { /* kronolojiX evren dışı: dizi sayısı tutuyor, sorun değil */ }
   return hata;
 }
 

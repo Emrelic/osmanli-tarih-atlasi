@@ -202,10 +202,43 @@ function sinav() {
   return hata;
 }
 
-module.exports = { hesapla, adaylar, cifteBak, sinifla, pencere, gunSayisi, gundenTarihe };
+// ── bağ yazma: baglar.json → maddelerin içine `sonra:[…], sira_dayanak:"…"` ─────────────────────────
+// girdi: [{ kimlik, sonra:[…], dayanak:"…" }]. Yalnız o iki alan eklenir; yazmadan önce yeniden yüklenip
+// maddenin geri kalanının AYNI olduğu doğrulanır. İdempotent (zaten bağı olan madde atlanır).
+function bagYaz(girdi, yaz) {
+  const liste = K.yuklemeSirasi().filter(y => !/devletler\.js$/.test(y)), yerleri = new Map(), rapor = { yazilan: [], atlanan: [], hata: [] };
+  for (const yol of liste) { const d = K.dosyaDizileri(fs.readFileSync(path.join(KOK, yol), "utf8"), yol); for (const ad of Object.keys(d)) for (const o of d[ad]) if (o && o.kimlik) yerleri.set(o.kimlik, yol); }
+  const dosyaIs = {}; for (const g of girdi) { const yol = yerleri.get(g.kimlik); if (!yol) { rapor.hata.push(g.kimlik + ": madde bulunamadı"); continue; } (dosyaIs[yol] = dosyaIs[yol] || []).push(g); }
+  for (const yol of Object.keys(dosyaIs)) {
+    let metin = fs.readFileSync(path.join(KOK, yol), "utf8"); const once = K.dosyaDizileri(metin, yol), eklenen = {};
+    for (const g of dosyaIs[yol]) {
+      const kayit = [].concat(...Object.values(once)).find(o => o.kimlik === g.kimlik);
+      if (kayit.sonra || kayit.once) { rapor.atlanan.push(g.kimlik + ": bağı zaten var"); continue; }
+      const re = new RegExp("([\"']?)kimlik\\1\\s*:\\s*\"" + g.kimlik + "\"\\s*,?"), m = re.exec(metin);
+      if (!m || new RegExp(re.source, "g")[Symbol.match](metin).length !== 1) { rapor.hata.push(g.kimlik + ": kimlik alanı metinde tek değil"); continue; }
+      const q = m[1], p = m.index + m[0].length, virgulVar = /,\s*$/.test(m[0]);
+      const ek = (virgulVar ? "" : ",") + " " + q + "sonra" + q + ":" + JSON.stringify(g.sonra) + ", " + q + "sira_dayanak" + q + ":" + JSON.stringify(g.dayanak) + (virgulVar ? "," : "");
+      metin = metin.slice(0, p) + ek + metin.slice(p); eklenen[g.kimlik] = g;
+    }
+    const sonra = K.dosyaDizileri(metin, yol); let tamam = true;
+    for (const ad of Object.keys(once)) { if (!sonra[ad] || sonra[ad].length !== once[ad].length) { tamam = false; break; }
+      once[ad].forEach((o, i) => { const b = Object.assign({}, sonra[ad][i]), g = eklenen[o.kimlik];
+        if (g) { if (JSON.stringify(b.sonra) !== JSON.stringify(g.sonra) || b.sira_dayanak !== g.dayanak) tamam = false; delete b.sonra; delete b.sira_dayanak; }
+        if (JSON.stringify(Object.keys(o).sort().map(z => [z, o[z]])) !== JSON.stringify(Object.keys(b).sort().map(z => [z, b[z]]))) tamam = false; }); }
+    if (!tamam) { rapor.hata.push(yol + ": doğrulama tutmadı, YAZILMADI"); continue; }
+    if (Object.keys(eklenen).length) { if (yaz) fs.writeFileSync(path.join(KOK, yol), metin, "utf8"); rapor.yazilan.push(yol + " (" + Object.keys(eklenen).length + ")"); }
+  }
+  return rapor;
+}
+
+module.exports = { hesapla, adaylar, cifteBak, sinifla, pencere, gunSayisi, gundenTarihe, bagYaz };
 if (require.main === module) {
   const k = process.argv[2];
   if (k === "sinav") { const h = sinav(); console.log(h.length ? "SINAV BAŞARISIZ:\n" + h.join("\n") : "sınav tamam"); process.exit(h.length ? 1 : 0); }
+  else if (k === "bag-yaz") {
+    const g = JSON.parse(fs.readFileSync(path.join(KOK, process.argv[3]), "utf8")), r = bagYaz(g, process.argv.includes("--yaz"));
+    console.log(JSON.stringify({ mod: process.argv.includes("--yaz") ? "YAZILDI" : "KURU", istenen: g.length, dosya: r.yazilan.length, atlanan: r.atlanan, hata: r.hata }, null, 1)); fs.writeFileSync(path.join(process.env.KIMLIK_CIKTI || KOK, "bag_yazilan.txt"), r.yazilan.join("\n")); process.exit(r.hata.length ? 1 : 0);
+  }
   else if (k === "uret" || k === "denetle") {
     const M = gercekMaddeler(), h = hesapla(M), cift = cifteBak(M, h, adaylar(M));
     if (k === "uret") {
