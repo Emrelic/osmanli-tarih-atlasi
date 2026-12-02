@@ -9,13 +9,18 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 
 1. Bir iş **bulunamadığı, okunamadığı, doğrulanamadığı, mesai/RAM yüzünden durdurulduğu, hata verdiği,
    sırası gelmediği ya da Emre'den cevap beklediği** an, o iş bu deftere yazılır. Sessiz geçmek yasaktır.
-2. Yazım yolu: oturum, koordinatör oturuma (**EMRELİC 19 KASIM**, ondan sonra devralan koordinatör)
-   `SendMessage` ile **`BORÇ:`** önekli mesaj gönderir; koordinatör ilgili bölüme işler. Koordinatör
+2. Yazım yolu: oturum, koordinatör oturuma (**MACBOOK AIR 29 KASIM**, 2 Aralık 2026'dan beri genel
+   koordinatör; eskiden EMRELİC 19 KASIM / KASA) `SendMessage` ile **`BORÇ:`** önekli mesaj gönderir; koordinatör ilgili bölüme işler. Koordinatör
    yoksa oturum bu dosyayı kendi worktree'sinde düzenler (aynı satıra iki oturum yazmasın diye yalnız
    kendi bölümüne satır ekler) ve dalı KASA'ya bildirir. Defter `main`e yalnız KASA kapısından girer.
 3. Satır biçimi: `| No | Tarih | Makine/oturum | Başlık | Ayrıntı | Bekleyen (kişi/koşul) | Durum |`.
+3b. **"Tık diye" kuralı (Emre, 2 Aralık 2026):** cevaplanmayan karar ve ertelenen iş **hemen**
+   deftere yazılır, iş sonuna bırakılmaz. Yalnız KRİTİK kararlar Emre'ye sorulur (geri alınamaz,
+   yayın/dışa dönük, büyük token/süre bedeli, kişiye özel tercih); basit/teknik karar oturumun
+   kendisinindir. Emre cevap vermeden ilerleyen iş seçtiği varsayılanı satıra yazar. Kaynak
+   çelişkileri bu deftere değil `CELISKI-DEFTERI.md`ye yazılır (`ÇELİŞKİ:` mesajı).
 4. Emre'ye sorulup cevaplanmayan her soru **A bölümüne** girer, **sorulan tarih ve soran oturumla**.
-   Emre cevaplayana ya da "gerek yok" diyene kadar satır açık kalır; koordinatör **her gün başında**
+   Emre cevaplayana ya da "gerek yok" diyene kadar satır açık kalır; MAC koordinatörü **her gün başında**
    A bölümünü Emre'ye kısa liste olarak yeniden sunar.
 5. Mesai yüzünden durdurulan ağır iş (tam denetle, koşu, ajan turu, paketle, push kapısı) **C bölümüne**
    "mesai sonrası" etiketiyle yazılır; mesai bitince koordinatör ilgili makineye yeniden başlatma emri verir.
