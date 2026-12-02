@@ -168,8 +168,10 @@ function sinav() {
   return hata;
 }
 
-const k = process.argv[2];
-if (k === "ver") {
+module.exports = { yuklemeSirasi, dosyaDizileri, evrenAdi, sayiyaAyir, KIMLIK };
+const k = require.main === module ? process.argv[2] : "modul";
+if (k === "modul") { /* başka araç içe aldı: komut çalıştırma */ }
+else if (k === "ver") {
   const yaz = process.argv.includes("--yaz"), di = process.argv.indexOf("--dosya");
   const r = ver(yaz, di > 0 ? process.argv[di + 1].split(",") : null);
   console.log(JSON.stringify({ mod: yaz ? "YAZILDI" : "KURU", dosya: r.dosya, madde: r.madde, ilk: "m-" + String(r.ilk).padStart(6, "0"), son: "m-" + String(r.son).padStart(6, "0"), yazilan: r.yazilan.length, hata: r.hata }, null, 1));
