@@ -4,7 +4,7 @@
 // Ad alanı: YALNIZ window.OLAYLAR_LAB19_BOS_1119_D. index.html'e <script> satırı gerekir.
 // =====================================================================
 window.OLAYLAR_LAB19_BOS_1119_D = [
-{ t:"1665-01-01",
+{ kimlik:"m-012667", t:"1665-01-01",
   kesinlik:"yil",
   k:"kurulus",
   tur:"kurulus",
@@ -22,7 +22,7 @@ window.OLAYLAR_LAB19_BOS_1119_D = [
   ic_not_d:"LAB19-F2 (19 Kasım 2026): Nesterov yıl verir, gün yok; 1651 Rus ilk kuruluşu değil, mevcut kışlıkların yıkım yılıdır (kaynakta öyle). Tek makale, ikinci kaynak aranmadı (çift teyit yok). Takvim beyanı kaynakta yok.",
   kaynak:"S. P. Nesterov, «Albazin, a Russian Town on the Amur: Population Size in the Late 1600s», Archaeology, Ethnology and Anthropology of Eurasia 45(2), 2017, s. 113–122, DOI 10.17746/1563-0110.2017.45.2.113-122 (https://journal.archaeology.nsc.ru/jour/article/download/274/359; PDF metni 19.11.2026 okundu): «Fort Albazin was built in 1665 by the Cossack ataman N.R. Chernigovsky, at the site of fortified winter quarters destroyed in 1651 (by a detachment commanded by E.P. Khabarov)…» · dil: İngilizce · hassasiyet: YIL" },
 
-{ t:"1685-06-01",
+{ kimlik:"m-012861", t:"1685-06-01",
   kesinlik:"ay",
   k:"savas",
   tur:"savas",
@@ -40,7 +40,7 @@ window.OLAYLAR_LAB19_BOS_1119_D = [
   ic_not_d:"LAB19-F2 (19 Kasım 2026): Nesterov ay verir, gün vermez; kuşatmanın başlangıç/bitiş günü ve takvim (Jülyen/Gregoryen) kaynakta beyan edilmemiştir: Rus kaynak takvimi Jülyen olduğundan Gregoryen karşılığı 1685'te +10 gün farkla Haziran sonu-Temmuz başına kayabilir (gün yazılmadı). Kuşatma günü okunmadı.",
   kaynak:"S. P. Nesterov, «Albazin, a Russian Town on the Amur: Population Size in the Late 1600s», Archaeology, Ethnology and Anthropology of Eurasia 45(2), 2017, s. 113–122, DOI 10.17746/1563-0110.2017.45.2.113-122 (https://journal.archaeology.nsc.ru/jour/article/download/274/359; PDF metni 19.11.2026 okundu): «…the fortress burned out in June 1685, after the first Manchu siege» ‖ «the fort, newly built in 1685–1686» · dil: İngilizce · hassasiyet: AY" },
 
-{ t:"1739-01-01",
+{ kimlik:"m-013526", t:"1739-01-01",
   kesinlik:"yil",
   k:"kurulus",
   tur:"kurulus",
