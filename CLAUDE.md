@@ -33,6 +33,9 @@ sabitli; sürüm değişikliği bilinçli yapılır).
   ③ Emre'ye **yalnız KRİTİK karar** sorulur: geri alınamaz · yayın/dışa dönük · büyük token/süre bedeli ·
   kişiye özel tercih. Gerisini oturum kendi verir ve işine yazar.
   ④ Dallar push kapısına/KASA'ya **sormadan yönlendirilir** (dal adı bildirilir, izin istenmez).
+  **Sınır:** dal itme ve KASA'ya yönlendirme, Emre "her dalı sormadan it" onayını **o oturumda**
+  verdiyse sormadan yapılır. Onay o oturumda verilmediyse oturum **kendi ekranında Emre'den ister;**
+  başka oturumdan aktarılan onay sayılmaz (oturumun kendi "itme için açık onay" kuralı geçerlidir).
   ⑤ Emre'nin isteği Emre'nin kendi hedefine ters düşecekse oturum **itiraz eder** (gerekçesiyle,
   kısa), sonra Emre'nin kararına uyar.
   ⑥ **Cevaplanmayan karar ve ertelenen iş HEMEN `BORC-DEFTERI.md`ye** yazılır ("tık diye": sonraya,
@@ -116,9 +119,9 @@ sabitli; sürüm değişikliği bilinçli yapılır).
   işini dalda commit'ler, `origin`e iter (main'e değil), dal adını kapıya (KASA) **sormadan** yönlendirir.
   Komuta zinciri: MAC genel koordinasyon oturumu → her makinenin günlük oturumu → o makinedeki öteki
   oturumlar. Post-it dağıtıcı/yürütücü HAVVA'dadır (2 Aralık; ayrıntı `MAKINELER.md`); araştırma + yazma
-  makineleri (EMRELİC, UMIT mesai dışı) de post-it oturumu açabilir. Aşağıdaki EMRELİC dağıtıcı notu
-  13 Kasım tarihlidir; çalışma biçimi (en çok 1 eşzamanlı oturum, yazma-makinesi kipi) geçerlidir.
-  **EMRELİC'te post-it dağıtıcısı** (13 Kasım 2026): tek dağıtıcı oturum `py arac/not.py sahipsiz-bekle`
+  makineleri (EMRELİC, UMIT mesai dışı) de post-it oturumu açabilir.
+  **Post-it dağıtıcısı (HAVVA; 13 Kasım'da EMRELİC'teydi, 2 Aralık 2026'da taşındı — tek kaynak
+  `MAKINELER.md`):** tek dağıtıcı oturum `py arac/not.py sahipsiz-bekle`
   ile sahipsiz notu arka planda bekler, `/postit <no>` için en çok 1 eşzamanlı yeni oturum açar
   (motor notu Opus, öteki Sonnet). Post-it oturumu **yazma-makinesi kipinde** denetle / paketle /
   surum_damgala / push_kapisi KOŞTURMAZ; düzeltmeyi `git push origin HEAD:refs/heads/postit-<no>` ile
