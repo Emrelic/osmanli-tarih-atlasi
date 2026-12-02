@@ -20807,7 +20807,66 @@ function kaynakcaGuncelle(o) {
   });
   kap.appendChild(ozet);
   kap.appendChild(ol);
+  // KAYNAKCA-1202: kaynak numaraları + indekse bağ. Veri (2-3 MB) yalnız kaynakça AÇILINCA iner.
+  var nm = document.createElement("p");
+  nm.className = "kc-numaralar";
+  kap.appendChild(nm);
+  kap.ontoggle = function () {
+    if (!kap.open || nm.getAttribute("data-dolu")) return;
+    nm.setAttribute("data-dolu", "1");
+    kaynakcaModulYukle(function (ok) {
+      if (!ok) return;
+      window.KaynakcaIndeks.numaralar(o, function (idler) {
+        if (!idler.length) return;
+        idler.forEach(function (id) {
+          var b = document.createElement("button");
+          b.type = "button"; b.className = "kc-no"; b.textContent = "K" + (id + 1);
+          b.addEventListener("click", function () { window.KaynakcaIndeks.ac({ kaynak: id }); });
+          nm.appendChild(b);
+        });
+        var t = document.createElement("button");
+        t.type = "button"; t.className = "kc-no kc-no-indeks"; t.textContent = "📖 Kaynakça indeksi";
+        t.addEventListener("click", function () { window.KaynakcaIndeks.ac({ madde: o }); });
+        nm.appendChild(t);
+      });
+    });
+  };
 }
+// KAYNAKCA-1202 — js/kaynakca.js TEMBEL yüklenir (index.html'de <script> satırı yok; açılış hızı).
+var _kcModul = { durum: "bos", bekleyen: [] };
+function kaynakcaModulYukle(cb) {
+  if (_kcModul.durum === "hazir") { cb(true); return; }
+  if (_kcModul.durum === "hata") { cb(false); return; }
+  _kcModul.bekleyen.push(cb);
+  if (_kcModul.durum === "iniyor") return;
+  _kcModul.durum = "iniyor";
+  var s = document.createElement("script");
+  s.src = "js/kaynakca.js?v=" + (window.SURUM || "");
+  function bitti(ok) {
+    ok = ok && !!window.KaynakcaIndeks;
+    _kcModul.durum = ok ? "hazir" : "hata";
+    var b = _kcModul.bekleyen; _kcModul.bekleyen = [];
+    b.forEach(function (f) { try { f(ok); } catch (e) { console.error(e); } });
+  }
+  s.onload = function () { bitti(true); };
+  s.onerror = function () { console.error("[kaynakça] js/kaynakca.js indirilemedi"); bitti(false); };
+  document.head.appendChild(s);
+}
+// İndeksten madde açma: Osmanlı listesindeyse olayaGit, değilse yalnız o güne git.
+window.KaynakcaGit = function (t, b) {
+  for (var j = 0; j < olaylar.length; j++) {
+    var x = olaylar[j];
+    if (x.t === t && (x.b_tr || x.b) === b) { olayaGit(x, true, true); return; }
+  }
+  if (/^[+-]?\d+(-\d{2}){0,2}$/.test(t)) tarihAyarla(gunIdx(t));
+};
+(function () {
+  var d = document.getElementById("btn-kaynakca");
+  if (!d) return;
+  d.addEventListener("click", function () {
+    kaynakcaModulYukle(function (ok) { if (ok) window.KaynakcaIndeks.ac({}); });
+  });
+})();
 function _kaynakcaEski(o) {
   var ob = document.getElementById("olay-bilgi");
   if (!ob) return;
