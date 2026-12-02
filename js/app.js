@@ -18311,7 +18311,12 @@ document.addEventListener("keydown", function (e) {
   if (e.altKey || e.ctrlKey || e.metaKey) return;   // tarayıcı kısayolu (Alt+← geri) bizim değil
   if (e.key === "ArrowRight") { tarihAyarla(suanki + (e.shiftKey ? 365 : 1)); e.preventDefault(); }
   else if (e.key === "ArrowLeft") { tarihAyarla(suanki - (e.shiftKey ? 365 : 1)); e.preventDefault(); }
-  else if (e.key === " ") { oynatDurdur(); e.preventDefault(); }
+  else if (e.key === " ") {
+    // Odaktaki düğme/bağlantı/özet Boşlukla kendi işini yapar (erişilebilirlik):
+    // oynat/durdur'a çevirmek klavye kullanıcısının düğmesini çalmaz.
+    if (t.closest && t.closest("button, a[href], summary, [role=button]")) return;
+    oynatDurdur(); e.preventDefault();
+  }
 });
 
 // ═══════════════════════════════════════════════════════════════════════
