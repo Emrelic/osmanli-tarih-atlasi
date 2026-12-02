@@ -1,0 +1,261 @@
+[
+{
+"devlet": "ingiltere",
+"ad": "Britanya",
+"sinif": "KARA-ESKLAV",
+"f": "1899-04-09",
+"t": "1911-01-01",
+"km2": 80536.1,
+"merkez": [
+30.985,
+0.37
+],
+"uzaklik_km": 2014.7,
+"kara_orani": 0.92,
+"kayit": 4,
+"gun": "1902-02-12",
+"yakin_ana": [
+24.701,
+-18.945
+],
+"yakin_parca": [
+30.349,
+-1.605
+],
+"sahipler": {
+"kongo-serbest-devleti": 2,
+"ingiltere": 3,
+"burundi": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S1-007",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+"neden": "Arama özeti (Britannica Uganda): Johnston Toro ile 1900, Ankole ile 1901 anlaşma yaptı; Buganda 1894'te himaye, 1896'da Bunyoro/Toro/Ankole/Busoga kapsandı. Parça gerçek; ana gövde (Güney Afrika/Rodezya) ile arası Kongo Serbest Devleti, Alman Doğu Afrikası ve Burundi gibi başkalarında. Atlasın 1899-04-09 başlangıcı ve 1911 bitişi teyit edilemedi.",
+"duzeltme": "",
+"onceki_kaynak": "Arama sonucu: britannica.com/place/Uganda/Bunyoro-and-Buganda (açılmadı); Cambridge Core 7D0280173C35AC6DD9B71EF6EBFD41B5 (Uganda 20-30 krallık; içerik özet, ilgili tarih yok)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Cambridge sayfası yalnız Uganda'nın 1890'larda 20-30 krallıkla oluştuğunu ve içindekileri verdi; 1894/1900/1901 tarihleri sayfada yok."
+}
+},
+{
+"devlet": "ingiltere",
+"ad": "Britanya",
+"sinif": "DELIK",
+"f": "1900-01-01",
+"t": "1960-10-01",
+"km2": 19077.9,
+"merkez": [
+4.859,
+7.393
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1923-10-29",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S2-018",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "Arama özetleri (Dialnet akademik makale, Britannica): Lagos 1861, Ijebu fethi Mayıs 1892, Ibadan 1893 Resident, Güney Nijerya Himayesi 1 Ocak 1900; iç sınırlar ~1905'e dek yerleşti. 1923'te bu bölge Britanya'ya bağlıydı; delik atlas eksiği. Dialnet PDF bağlantı koptu, okunamadı.",
+"duzeltme": "1900-1960 arası bu petek(ler) Britanya (Güney Nijerya) olarak boyanmalı; sahipsizlik kaynaksız.",
+"onceki_kaynak": "Arama sonuçları: dialnet.unirioja.es/descarga/articulo/3670740.pdf (okunamadı); britannica.com/place/Nigeria/The-arrival-of-the-British (açılmadı)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Dialnet PDF isteği 'Socket is closed' ile düştü; yalnız arama özeti."
+}
+},
+{
+"devlet": "ingiltere",
+"ad": "Britanya",
+"sinif": "DELIK",
+"f": "1902-05-31",
+"t": "1910-05-31",
+"km2": 355.8,
+"merkez": [
+28.271,
+-26.976
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1902-05-31",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {
+"ingiltere": 1
+},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S7-032",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "Arama özetleri (Vikipedi, EBSCO; ikisi okundu sayılmaz): Orange River Colony 6 Ekim 1900'de ilhak (Vereeniging 31 Mayıs 1902 ile resmen kolonide), 1907 öz yönetim, 31 Mayıs 1910 Birliğe katıldı. Nokta Vaal'e yakın, hangi koloni olursa olsun İngiliz; 356 km2 delik atlas eksiği. Önceki hükümdeki 'ORC 31.5.1902-31.5.1910' aralığı doğru (egemenlik 1900'den).",
+"duzeltme": "Delik Britanya'ya boyanmalı (yerleşim/petek eksiği).",
+"onceki_kaynak": "Arama sonuçları: wikipedia Orange_River_Colony; ebsco research-starters (okundu sayılmaz); akademik kaynak bulunamadı",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Hiçbir sayfa açılmadı; yalnız arama özeti."
+}
+},
+{
+"devlet": "ingiltere",
+"ad": "Britanya",
+"sinif": "KARA-ESKLAV",
+"f": "1910-05-31",
+"t": "1964-10-24",
+"km2": 523018.1,
+"merkez": [
+23.767,
+-22.888
+],
+"uzaklik_km": 2908.0,
+"kara_orani": 0.84,
+"kayit": 1,
+"gun": "1962-10-09",
+"yakin_ana": [
+22.467,
+-17.628
+],
+"yakin_parca": [
+22.782,
+-18.392
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-001",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-BITIS-KAYIK",
+"neden": "Arama özetleri (Vikipedi/Britannica ilgili sayfa 403): Himaye 31 Mart 1885, bağımsızlık 30 Eylül 1966; 1891'den Yüksek Komiser yönetimi. Atlas t=1964-10-24 (Zambiya bağımsızlığı günü) ile 1966-09-30 uyuşmuyor; f=1910-05-31 ise 1885'e göre geç. Koridor sahipsiz değil. Ana gövdeye en yakın nokta 17.6S 22.5E (Caprivi/Zambezi) da uyumsuz: yakın_ana Britanya toprağı olabilir mi doğrulanamadı.",
+"duzeltme": "t 1966-09-30 olmalı; f için 1885-03-31 değerlendirilmeli (kaynakla teyit edilmedi).",
+"onceki_kaynak": "Britannica Botswana 403 verdi; journals.ub.bw/index.php/bnr/article/view/2479 PDF metni çıkarılamadı; arama özetleri (Vikipedi, historyworld) okundu sayılmaz",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Britannica 403; UB PDF sıkıştırılmış okunamadı."
+}
+},
+{
+"devlet": "ispanya",
+"ad": "İspanya",
+"sinif": "KARA-ESKLAV",
+"f": "1528-01-01",
+"t": "1597-01-01",
+"km2": 16767.9,
+"merkez": [
+6.885,
+52.73
+],
+"uzaklik_km": 1000.6,
+"kara_orani": 1.0,
+"kayit": 2,
+"gun": "1592-01-01",
+"yakin_ana": [
+-53.072,
+-23.029
+],
+"yakin_parca": [
+6.397,
+51.696
+],
+"sahipler": {
+"ispanya": 1,
+"sadi": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-018",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-ERKEN-BITIS",
+"neden": "DBNL (Stenvert anıt kitabı, akademik değil): Overijssel Prens Maurits tarafından 1591-1592'de fethedildi; Oldenzaal 1606-1626 Spanyol elinde. Arama özetleri: Rennenberg Mart 1580'de Spanya'ya geçti, Steenwijk 1582 Spanya, 1592'de Hollanda Cumhuriyeti Steenwijk'i ve Coevorden'i aldı. Yani bu nokta için Spanya egemenliği ~1592'de bitmiş; atlas t=1597 geç, f=1528 (Habsburg) ise 1580'e dek Habsburg idi. 1597 için dayanak bulunamadı.",
+"duzeltme": "t ~1592'ye çekilmeli (Coevorden/Steenwijk 1592; Oldenzaal'in 1597 ve 1606 durumları ayrıca incelenmeli).",
+"onceki_kaynak": "DBNL https://dbnl.org/tekst/sten009monu03_01/sten009monu03_01_0006.php (kısmen okundu); BMGN-LCHR PDF (okunamadı, ikili); Vikipedi Steenwijk/Coevorden 1592 (yalnız ipucu)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "DBNL sayfası: Overijssel Maurits tarafından 1591-92'de fethedildi; Oldenzaal bestandtan kısa önce Spanyol elinde; Drenthe/Coevorden sayfada yok. BMGN PDF okunamadı."
+}
+},
+{
+"devlet": "ispanya",
+"ad": "İspanya",
+"sinif": "DELIK",
+"f": "1748-01-01",
+"t": "1810-05-25",
+"km2": 52051.5,
+"merkez": [
+-62.862,
+-29.52
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1779-09-21",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S7-011",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "DELIK-KISMEN-GERCEK",
+"neden": "Lucaioli (2017): 18. yy'da Santa Fe, Santiago del Estero ve Cordoba sehir cevreleri ve 1743-1750 arasi Abipon/Mocovi reduksiyonlari (San Javier 1743, San Geronimo 1748, Concepcion 1749) Ispanyol jurisdiksiyonundaydi; ama 'tierra adentro' Chaco hala yerli denetimindeydi. Deligin tam konumu bu iki bolgenin arasina dusuyor: yerlesik kisim atlas eksigi, kuzey Chaco kismi gercekten yerli. Kesin koordinatin hangi katmana dustugu makalede yok.",
+"duzeltme": "Santa Fe/Cordoba/Santiago yerlesim ve donemleri eklenmeli; yalniz kuzey Chaco beyanli sinir/yerli bolge kalmali",
+"onceki_kaynak": "Lucaioli, C. (2017) Revista TEFROS 15(2):8-28 (https://dialnet.unirioja.es/descarga/articulo/6242007.pdf)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Ayni PDF: Santa Fe/Santiago/Cordoba sehirleri ve reduksiyonlari (1743 San Javier, 1748 San Jeronimo, 1749 Concepcion) Ispanyol jurisdiksiyon; 'tierra adentro' yerli denetiminde. Deligin tam koordinati metinde gecmiyor."
+}
+},
+{
+"devlet": "ming-hanedani",
+"ad": "Ming Hanedanı",
+"sinif": "KARA-ESKLAV",
+"f": "1368-04-01",
+"t": "1644-10-01",
+"km2": 49374.0,
+"merkez": [
+105.882,
+38.593
+],
+"uzaklik_km": 133.0,
+"kara_orani": 0.68,
+"kayit": 1,
+"gun": "1644-06-06",
+"yakin_ana": [
+105.075,
+32.212
+],
+"yakin_parca": [
+104.925,
+37.431
+],
+"sahipler": {
+"ming-hanedani": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S3-012",
+"onceki_hukum": {
+"sonuc": "DOGRULANAMADI",
+"alt": "PARCA-SAHIPLIGI-BELIRSIZ",
+"neden": "Arama ve Wikipedia 'Shun dynasty' sayfasi Shun'un Ningxia/Gansu'yu 1644'te ne zaman aldigini soylemiyor; Shun'un Sian'da 8 Subat 1644'te kuruldugu ve Pekin'in Nisan 1644'te alindigi, Shanhai Gecidi yenilgisinin Mayis sonu oldugu dogrulandi. 6 Haziran 1644'te Ningxia/Gansu koridorunun Ming'de mi Shun'da mi oldugu okunabilen bir akademik kaynakta bulunamadi. Genel bilgi: Shun KB seferi (Ningxia, Gansu) 1644 ilkbahar, yani Ming isareti suphe.",
+"duzeltme": "Wakeman, The Great Enterprise (1985) ya da Shun interregnum (1981) ile teyit edilmeli; teyitte parca/koridor Shun veya bosluk yazilmali",
+"onceki_kaynak": "https://en.wikipedia.org/wiki/Shun_dynasty (yalniz ipucu, sayfa Ningxia'yi soylemiyor); Wakeman 1985 s.313 yalniz atifla goruldu, okunmadi",
+"onceki_durum": "bulunamadi",
+"onceki_okuma_kaniti": "Wikipedia Shun sayfasi acildi: Ningxia/Gansu gecmiyor; sayfa Pekin 1644 Nisan, Shanhai Mayis sonu ve Shun'un 1649'da bitisini veriyor. Akademik kaynak (Wakeman, Cambridge History of China 8) acilamadi/bulunamadi."
+}
+}
+]

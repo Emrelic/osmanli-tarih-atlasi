@@ -1,0 +1,272 @@
+[
+{
+"devlet": "ispanya",
+"ad": "İspanya",
+"sinif": "KARA-ESKLAV",
+"f": "1668-06-16",
+"t": "1899-11-17",
+"km2": 535.9,
+"merkez": [
+144.761,
+13.442
+],
+"uzaklik_km": 14213.1,
+"kara_orani": 0.6,
+"kayit": 2,
+"gun": "1811-01-01",
+"yakin_ana": [
+-54.797,
+-22.801
+],
+"yakin_parca": [
+144.619,
+13.43
+],
+"sahipler": {
+"lunda-imparatorlugu": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S1-032",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "DENIZASIRI-KORIDOR-ANLAMSIZ",
+"neden": "Guam 1668'de Ispanyol; 1898'de ABD'ye gecti. Deniz asiri; atlasta t=1899-11-17 Guam icin 1898 olmali (diger Marianalar 1899).",
+"onceki_kaynak": "genel bilgi; arama yok",
+"onceki_durum": "ozet"
+}
+},
+{
+"devlet": "ispanya",
+"ad": "İspanya",
+"sinif": "KARA-ESKLAV",
+"f": "1762-08-13",
+"t": "1898-06-21",
+"km2": 90265.5,
+"merkez": [
+-78.194,
+21.449
+],
+"uzaklik_km": 4971.8,
+"kara_orani": 0.72,
+"kayit": 2,
+"gun": "1762-08-13",
+"yakin_ana": [
+-64.201,
+-23.745
+],
+"yakin_parca": [
+-74.266,
+20.063
+],
+"sahipler": {
+"yeni-granada-valiligi": 1,
+"ispanya": 1,
+"ispanyol-peru": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S3-006",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "DENIZASIRI-KORIDOR-ANLAMSIZ",
+"neden": "Kuba Ispanyol; Havana 13 Agustos 1762'de Britanya'ya teslim oldu, adanin dogusu Ispanyol kaldi. Kaydin f tarihi bu gune denk.",
+"onceki_kaynak": "genel bilgi (WebSearch ile dogrudan teyit yok)",
+"onceki_durum": "ozet"
+}
+},
+{
+"devlet": "isvec",
+"ad": "İsveç",
+"sinif": "KARA-ESKLAV",
+"f": "1648-10-24",
+"t": "1815-06-09",
+"km2": 908.0,
+"merkez": [
+13.419,
+54.429
+],
+"uzaklik_km": 177.1,
+"kara_orani": 0.6,
+"kayit": 1,
+"gun": "1658-03-08",
+"yakin_ana": [
+13.381,
+55.341
+],
+"yakin_parca": [
+13.419,
+54.693
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S5-031",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "DENIZASIRI-KORIDOR-ANLAMSIZ",
+"neden": "Vestfalya 1648 ile Isvec'e gecti, Rugen 1815'e dek Isvec (1715-20 Danimarka isgali); Baltik denizi ayirir.",
+"onceki_kaynak": "https://www.historyatlas.com/groups/pomerania-swedish-1/ ; WebSearch Swedish Pomerania",
+"onceki_durum": "ozet"
+}
+},
+{
+"devlet": "italya",
+"ad": "İtalya",
+"sinif": "KARA-ESKLAV",
+"f": "1885-02-05",
+"t": "1936-06-01",
+"km2": 100397.2,
+"merkez": [
+38.155,
+15.488
+],
+"uzaklik_km": 3115.2,
+"kara_orani": 0.56,
+"kayit": 4,
+"gun": "1905-01-01",
+"yakin_ana": [
+18.371,
+39.793
+],
+"yakin_parca": [
+37.661,
+17.368
+],
+"sahipler": {
+"ingiliz-sudani": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S5-005",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "DENIZASIRI-KORIDOR-ANLAMSIZ",
+"neden": "Italya 1885'te Massawa'ya cikti, 1890'da Eritre somurgesi ilan etti; 1905'te koloni var. Deniz asiri.",
+"onceki_kaynak": "WebSearch Italian Eritrea; Britannica Eritrea (403); worldhistory.org (403)",
+"onceki_durum": "ozet"
+}
+},
+{
+"devlet": "portekiz",
+"ad": "Portekiz",
+"sinif": "KARA-ESKLAV",
+"f": "1472-01-01",
+"t": "1778-03-11",
+"km2": 1951.3,
+"merkez": [
+8.708,
+3.485
+],
+"uzaklik_km": 4058.8,
+"kara_orani": 0.6,
+"kayit": 1,
+"gun": "1762-01-01",
+"yakin_ana": [
+-7.749,
+37.029
+],
+"yakin_parca": [
+8.7,
+3.766
+],
+"sahipler": {
+"fas": 1,
+"jukun-kvararafa": 1,
+"tuareg-ivellemmedan": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S3-029",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "DENIZASIRI-KORIDOR-ANLAMSIZ",
+"neden": "Adanın Portekiz'den İspanya'ya devri 1778 El Pardo antlaşmasıyla (t=1778-03-11 uyumlu; genel bilgi).",
+"onceki_kaynak": "genel bilgi",
+"onceki_durum": "denenmedi"
+}
+},
+{
+"devlet": "portekiz",
+"ad": "Portekiz",
+"sinif": "KARA-ESKLAV",
+"f": "1482-01-01",
+"t": "1637-01-01",
+"km2": 43260.0,
+"merkez": [
+-1.563,
+5.701
+],
+"uzaklik_km": 3432.7,
+"kara_orani": 0.6,
+"kayit": 1,
+"gun": "1534-12-23",
+"yakin_ana": [
+-7.903,
+36.961
+],
+"yakin_parca": [
+-2.351,
+6.355
+],
+"sahipler": {
+"songhay-imparatorlugu": 1,
+"merini": 2
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S3-013",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "DENIZASIRI-KORIDOR-ANLAMSIZ",
+"neden": "São Jorge da Mina 1482'de kuruldu, 1637'de Hollanda'ya geçti (genel bilgi); dönem uyumlu.",
+"onceki_kaynak": "genel bilgi",
+"onceki_durum": "denenmedi"
+}
+},
+{
+"devlet": "portekiz",
+"ad": "Portekiz",
+"sinif": "KARA-ESKLAV",
+"f": "1500-01-01",
+"t": "1698-12-13",
+"km2": 62499.5,
+"merkez": [
+39.812,
+-2.622
+],
+"uzaklik_km": 3361.1,
+"kara_orani": 0.76,
+"kayit": 3,
+"gun": "1687-01-01",
+"yakin_ana": [
+-7.452,
+37.176
+],
+"yakin_parca": [
+39.065,
+-2.147
+],
+"sahipler": {
+"tunciler": 1,
+"fas": 2
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S7-009",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "DENIZASIRI-KORIDOR-ANLAMSIZ",
+"neden": "Portekiz Mombasa ve Swahili kıyısında 1500'den 1698'e (Fort Jesus düşüşü) vardı; dönem uyumlu (genel bilgi).",
+"onceki_kaynak": "genel bilgi",
+"onceki_durum": "denenmedi"
+}
+}
+]

@@ -1,0 +1,266 @@
+[
+{
+"devlet": "cin-cumhuriyeti",
+"ad": "Çin Cumhuriyeti",
+"sinif": "KARA-ESKLAV",
+"f": "1912-02-12",
+"t": "1949-10-01",
+"km2": 77270.8,
+"merkez": [
+102.999,
+36.421
+],
+"uzaklik_km": 165.1,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1919-11-22",
+"yakin_ana": [
+106.904,
+35.611
+],
+"yakin_parca": [
+105.239,
+36.232
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S5-007",
+"onceki_hukum": {
+"sonuc": "DOGRULANAMADI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "1919'da Qinghai/Gansu Ma kliği ve Gansu valisi altında Pekin'e isimsel bağlı; bu kayıt için arama/okuma yapılmadı.",
+"duzeltme": "",
+"onceki_kaynak": "yok (denenmedi)",
+"onceki_durum": "denenmedi",
+"onceki_okuma_kaniti": "Bu kayıt için arama/okuma yapılmadı."
+}
+},
+{
+"devlet": "cin-cumhuriyeti",
+"ad": "Çin Cumhuriyeti",
+"sinif": "KARA-ESKLAV",
+"f": "1919-11-22",
+"t": "1921-07-11",
+"km2": 70915.3,
+"merkez": [
+100.842,
+46.412
+],
+"uzaklik_km": 24.3,
+"kara_orani": 0.6,
+"kayit": 1,
+"gun": "1919-11-22",
+"yakin_ana": [
+101.575,
+48.696
+],
+"yakin_parca": [
+101.535,
+48.478
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S5-008",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+"neden": "Arama özetine göre Tuva 1914'te Rus himayesine girdi; 1919'da Xu Shuzheng döneminde Pekin hükümeti işgalini Tuva'ya genişletti, Eylül 1919'da Kızıl Ordu çekilince Çinli ve Moğol birlikleri ilerledi; Dış Moğolistan özerkliği 17 Kasım 1919'da kaldırıldı, işgal Mart 1921'e kadar sürdü. 1919-11-22 başlangıcı tutarlı. Ancak sadece Wikipedia türevi sayfalar; akademik kaynak okunamadı (de Gruyter 405).",
+"duzeltme": "Tuva'nın Çin altında olduğu dönem kaynaklı değil; kısmi Rus himayesi/Moğol-Çin ortak varlığı beyan edilmeli (Tuva 1914-1919 Rus himayesi).",
+"onceki_kaynak": "Arama özeti: Wikipedia Occupation of Mongolia, Tannu Uriankhai (ipucu); degruyterbrill modi-2025-0006 (405, okunamadı)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "de Gruyter PDF 405 verdi, okunamadı. Yalnız WebSearch özeti: 1919'da Çin-Moğol birliklerinin Tuva'yı işgali, 1921 Mart'a kadar."
+}
+},
+{
+"devlet": "fransa",
+"ad": "Fransa",
+"sinif": "KARA-ESKLAV",
+"f": "1204-01-01",
+"t": "1418-09-29",
+"km2": 4335.8,
+"merkez": [
+-1.069,
+49.324
+],
+"uzaklik_km": 33.8,
+"kara_orani": 1.0,
+"kayit": 2,
+"gun": "1278-09-08",
+"yakin_ana": [
+-0.009,
+48.585
+],
+"yakin_parca": [
+-0.247,
+48.846
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S1-027",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Philip II 1204'te Normandiya'yi Plantagenet'ten aldi: Rigord'un kronigine gore Coutances, Bayeux, Lisieux, Avranches teslim oldu, Caen ve Falaise ele gecirildi, Rouen 24 Haziran 1204'te teslim oldu. Yani 1278'de Cotentin ile Orne arasi koridor da kraliyet toprağıydi (Channel Islands haric); sahipsiz degil. Akademik monograf (Powicke, Baldwin, Power) arama ozetinde anildi ama okunamadi (Heidelberg dergisi Anubis engeli, HRI Sheffield 403, Caen sitesi baglanti reddi).",
+"duzeltme": "Normandiya (Caen, Bayeux, Cotentin, Avranches) yerlesimleri 1204 sonrasi Fransa'ya eklenmeli; koridor boyanmali. Adaların haric tutulmasi korunmali.",
+"onceki_kaynak": "Rigord, Gesta Philippi Augusti ceviri alintisi (https://deremilitari.org/?p=1777); arama ozetleri: Powicke 1961, Baldwin 1986, Power 2007 (okunmadi)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "https://deremilitari.org/?p=1777 acildi: Rigord'a gore Coutances, Bayeux, Lisieux ve Avranches kaleleri ve banliyolerini Philip'e teslim etti; Philip Falaise, Domfront ve Caen'i aldi; Rouen St Jean bayraminda teslim oldu. Sayfa ceviri/web yayini oldugundan 'okundu' yazilmadi."
+}
+},
+{
+"devlet": "fransa",
+"ad": "Fransa",
+"sinif": "KARA-ESKLAV",
+"f": "1643-01-01",
+"t": "1792-09-22",
+"km2": 8883.5,
+"merkez": [
+46.993,
+-24.448
+],
+"uzaklik_km": 8633.3,
+"kara_orani": 0.6,
+"kayit": 1,
+"gun": "1762-11-03",
+"yakin_ana": [
+6.683,
+43.198
+],
+"yakin_parca": [
+47.183,
+-23.743
+],
+"sahipler": {
+"bunyoro": 1,
+"nyamvezi": 1,
+"vaday": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S3-024",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-YOK",
+"neden": "TDV Madagaskar maddesi: Societe Francaise de l'Orient 1643'te Fort-Dauphin cevresinde arazi aldi, 1686'da devlete devretti ama 'Fransa'nin o donemde adayla resmi iliskisi olmadi'; maddede 1674 ve 1792 oncesine dair bilgi yok. Arama ozetleri (Wikipedia/Britannica, Larson 2007 anilir, okunamadi) 1674'te Antanosy saldirisi ve tahliyeyi bildiriyor. Bu yuzden 1762'de Fransiz yerlesimi yok gorunuyor, ama kesin kaynak okunmadi.",
+"duzeltme": "Donem 1643-1674 ile kisaltilmali (1768-71 Modave denemesi ayrica kaynaklanmadikca yazilmamali); 1762 sorgusunda GD Madagaskar Fransa degil.",
+"onceki_kaynak": "TDV Islam Ansiklopedisi, Madagaskar (https://islamansiklopedisi.org.tr/madagaskar); Larson, Colonies Lost, CSSAAME 2007 (jscholarship.library.jhu.edu, 403, okunamadi)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "https://islamansiklopedisi.org.tr/madagaskar acildi: 1643 Fort-Dauphin cevresi arazi; 1686 devlete devir; 'o donemde adayla resmi iliski yok'; 1750 Sainte-Marie. Sayfa 1674 tahliyesini ve 1762 durumunu soylemiyor; bu yuzden ozet."
+}
+},
+{
+"devlet": "fransa-cumhuriyet",
+"ad": "Fransa Cumhuriyeti",
+"sinif": "KARA-ESKLAV",
+"f": "1814-05-20",
+"t": "1814-05-24",
+"km2": 46744.7,
+"merkez": [
+11.459,
+43.15
+],
+"uzaklik_km": 23.4,
+"kara_orani": 0.52,
+"kayit": 1,
+"gun": "1814-05-20",
+"yakin_ana": [
+8.222,
+44.054
+],
+"yakin_parca": [
+8.347,
+44.246
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S7-012",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-YOK",
+"neden": "30 Mayis 1814 Paris Antlasmasi Fransa'yi 1 Ocak 1792 sinirlarina (Avignon, Comtat, Montbeliard, Mulhouse, Savoy kismi, bazi kaleler eklenerek) dondurdu; italyan toprak yok (Fondation Napoleon sayfalari). Toskana'da Fransiz yonetimi Nisan 1814'te cokmus, Ferdinand III donusu arama ozetinde 30 Mayis veya Eylul olarak tutarsiz, tek akademik kaynak okunamadi. 20-24 Mayis'ta Toskana Fransa'ya ait gorunmuyor ancak Fransiz kuvvetlerin tahliye gunu dogrudan kaynaklanmadi.",
+"duzeltme": "1814-05-20/24 Toskana parcasi silinmeli veya Fransa Imparatorlugu'nun cokus tarihi (Nisan 1814) oncesine cekilmeli; gerekirse Toskana icin ayri 'Nisan-Mayis 1814 gecis' kaydi acilmali.",
+"onceki_kaynak": "Fondation Napoleon, Mars-avril-mai 1814 kronolojisi (https://www.napoleon.org/histoire-des-2-empires/chronologies/mars-avril-mai-1814-de-la-capitulation-au-traite-de-paris); napoleon.org 'D'Elbe a Wat",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "napoleon.org kronoloji sayfasi acildi: 23 Nisan mutarekesi, 30 Mayis 1814 antlasmasi, Fransa'nin elinde tuttugu toprak listesi (Avignon, Comtat, Montbeliard, Mulhouse, Savoy kismi, Philippeville, Mariembourg, Sarrelouis, Landau); Italya/Toskana'dan soz etmiyor. Tahliye gunune dair satir yok."
+}
+},
+{
+"devlet": "fransa-cumhuriyet",
+"ad": "Fransa Cumhuriyeti",
+"sinif": "DELIK",
+"f": "1898-09-29",
+"t": "1958-10-02",
+"km2": 28593.1,
+"merkez": [
+-8.063,
+11.34
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1909-01-01",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S2-015",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "TDV Samori Ture maddesi: Samori 29 Eylul 1898'de Fransiz birligine esir dustu, 1897'den beri topraklarini hizla kaybediyordu; yani atlasin f tarihi dogru. Kendi devleti kalmadigina gore 1909'da bolge delik degil, Fransiz Bati Afrika sömürgelerinin (Gine/Sudan/Fildisi) icindedir (bu son kisim genel bilgi; 1909 idari sinirlari okunmadi).",
+"duzeltme": "Delik Fransa Cumhuriyeti (Fransiz Gine/Sudan/Fildisi) olarak boyanmali; hangi kolonye oldugu ayri kaynaklanmali.",
+"onceki_kaynak": "TDV Islam Ansiklopedisi, Samori Ture (https://islamansiklopedisi.org.tr/samori-ture); Peterson, JAH 2008 (Cambridge, yalniz ozet)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "https://islamansiklopedisi.org.tr/samori-ture acildi: 29 Eylul 1898'de yakalandi, Ndjole'ye gotürüldü; 1897'den itibaren topraklarini kaybetti; hakimiyet alani Mali, Burkina, Gine, Gana ve Fildisi'nin bir kismini kapsiyordu. 1909'da bolgenin kimin yonetiminde oldugunu soylemiyor."
+}
+},
+{
+"devlet": "fransa-cumhuriyet",
+"ad": "Fransa Cumhuriyeti",
+"sinif": "KARA-ESKLAV",
+"f": "1899-12-29",
+"t": "1900-01-01",
+"km2": 85875.0,
+"merkez": [
+2.681,
+27.139
+],
+"uzaklik_km": 592.5,
+"kara_orani": 0.52,
+"kayit": 1,
+"gun": "1899-12-29",
+"yakin_ana": [
+1.526,
+20.102
+],
+"yakin_parca": [
+2.402,
+25.398
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-006",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+"neden": "Arama ozetlerindeki Fransiz askeri tarih kaynaklari Yzb. Pein'in In Salah'i 29 Aralik 1899'da ele gecirdigini, Touat-Gourara-Tidikelt'in 1900'de (kolonlar Subat-Nisan 1900) boyun egdirildigini bildirir: atlas f=1899-12-29 ile ortusuyor. Guneyde Ahaggar Tuareg alani o tarihte Fransiz degil. Kaynak sayfasi acilarak okunmadi (servicehistorique PDF'i ve Gutenberg okunamadi).",
+"duzeltme": "",
+"onceki_kaynak": "arama ozeti: Service historique de la Defense (V. Sahara), Gutenberg 'La penetration saharienne', Vincennes arsiv kaydi; sayfa okunmadi",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Kaynak sayfa okunamadi (PDF metni cikarilamadi, Gutenberg 503). Tarih yalniz arama sonucu ozetinden: In Salah 29 Aralik 1899."
+}
+}
+]

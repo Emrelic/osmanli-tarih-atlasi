@@ -1,0 +1,279 @@
+[
+{
+"devlet": "ingiliz-hindistani",
+"ad": "İngiliz Hindistanı (Şirket ve Taç Dönemi)",
+"sinif": "KARA-ESKLAV",
+"f": "1757-06-23",
+"t": "1947-08-15",
+"km2": 100.2,
+"merkez": [
+90.539,
+22.089
+],
+"uzaklik_km": 56.6,
+"kara_orani": 0.6,
+"kayit": 1,
+"gun": "1937-04-01",
+"yakin_ana": [
+90.939,
+22.582
+],
+"yakin_parca": [
+90.616,
+22.168
+],
+"sahipler": {
+"ingiliz-hindistani": 5
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-034",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Sorgu gunu 1937'de Bakarganj Bengal Baskanligi'nin bir ilcesiydi (ilce 1797/1760 kurulus tarihi kaynakta celisik; Vikipedi aynalari, Barisal govt portal). Sahipler alani 5 Ingiliz Hindistani yerlesimi gosteriyor, yani koridor ayni devletin ici; kopuk parca degil petek bosluğu. Dayanak hakemli degil, genel bilgi.",
+"duzeltme": "Bhola-Bakarganj ile ana govde arasi (Gangetik Bengal) petekleri tek bir Ingiliz Hindistani bolgesine baglanmali; esklav olusumu yerlesim eksigi.",
+"onceki_kaynak": "barisal.gov.bd (arama sonucu); wiki.fibis.org/w/Barisal (arama sonucu); Beveridge 1876 ve J.C. Jack Bakarganj Gazetteer (okunmadi)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Hicbir sayfa acilmadi, yalniz arama sonuc listesi gorulur. Okuma yok."
+}
+},
+{
+"devlet": "ingiliz-hindistani",
+"ad": "İngiliz Hindistanı (Şirket ve Taç Dönemi)",
+"sinif": "KARA-ESKLAV",
+"f": "1759-04-08",
+"t": "1800-10-12",
+"km2": 96913.7,
+"merkez": [
+81.968,
+17.568
+],
+"uzaklik_km": 402.5,
+"kara_orani": 0.8,
+"kayit": 2,
+"gun": "1772-11-18",
+"yakin_ana": [
+84.624,
+23.302
+],
+"yakin_parca": [
+83.764,
+19.752
+],
+"sahipler": {
+"maratha": 3
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-005",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+"neden": "Marshman'in Hindistan tarihi (ibiblio, XII. bolum) okundu: Clive 1765'te Circarlar icin imparatorluk fermani aldi; Kasim 1766 antlasmasiyla Madras Circarlari Nizam'in haracgüzar tutani olarak elinde tutuyor; Subat 1768 antlasmasi ile Guntur Basalut Jung olene dek ertelendi. Triveni Journal (wisdomlib): Masulipatam 1759'da dustu, Rajahmundry 1769, Guntur 1788. Yani 1759'dan 1772'ye parcanin tamami Sirket eli degil; 1772 sorgu gunu icin Masulipatam-Godavari kismi Sirket'te (Nizam'a haracla). Oriss",
+"duzeltme": "Parca baslangici 1759-04-08 yalniz Masulipatam icin; Godavari deltasi icin ~1766-1769; Guntur 1788; Nizam haraci beyani ic_not'a yazilmali.",
+"onceki_kaynak": "https://ibiblio.org/britishraj/Marshman1/chapter12.html (J.C. Marshman, 19. yy; hakemli degil); https://www.wisdomlib.org/history/compilation/triveni-journal/d/doc67083.html",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "ibiblio Marshman ch.12 acildi: 'Circarlar Kasim 1766 antlasmasiyla Nizam'in tributary holding'i; Subat 1768'de Guntur Basalut Jung'a birakildi.' Triveni: Kennaway Guntur devir belgesi 18.9.1788. Kaynaklar 19. yy tarih / edebi dergi; kabul listesinde degil -> ozet."
+}
+},
+{
+"devlet": "ingiliz-hindistani",
+"ad": "İngiliz Hindistanı (Şirket ve Taç Dönemi)",
+"sinif": "KARA-ESKLAV",
+"f": "1843-02-17",
+"t": "1947-08-15",
+"km2": 228.1,
+"merkez": [
+64.623,
+25.276
+],
+"uzaklik_km": 586.9,
+"kara_orani": 0.64,
+"kayit": 1,
+"gun": "1937-04-01",
+"yakin_ana": [
+65.757,
+25.376
+],
+"yakin_parca": [
+64.715,
+25.18
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S5-033",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-YOK",
+"neden": "Cambridge Iranian Studies makale ozeti (1860'larda Mekran telgraf hatti): Ingiltere hat ve istasyonlar icin yerel reislerle antlasma yapti, Kalat Hani'nin bilgisi ve izniyle; Gwadar ise Umman enklavi; Ingiltere Iran suzereninligine karsi cikti ama Mekran'da ayri egemenlik ilan etmedi. TDV Belucistan: Belucistan 1843'te Ingiliz idaresine girdi, genel; kiyi detayi yok. Dolayisiyla 228 km2 'Ingiliz Hindistani' parcasi kiyidaki telgraf istasyonu cevresi icin dayanaksiz; direct egemenlik degil.",
+"duzeltme": "Mekran parcasi Ingiliz Hindistani'ndan cikarilip Kalat Hanligi'na (Gwadar Umman'a) verilmeli; ya da 'telgraf istasyonu, Kalat himayesinde' beyanli boyama.",
+"onceki_kaynak": "Iranian Studies, Makran Coast Telegraph (cambridge.org D878156348A57447605865FCABB3A0B6, yalniz ozet); https://islamansiklopedisi.org.tr/belucistan (TDV)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "TDV Belucistan acildi: Belucistan 1843'te Ingiliz idaresine girdi; Gwadar/Pasni/Ormara anilmiyor. Cambridge sayfasi paywall (yalniz abstract): Britanya Gwadar'i Iran'a ait saymiyor; Mekran'da fetih hakkini kabul ediyor. Kiyi egemenligi sorusu okunan metinlerde dogrudan cevaplanmiyor."
+}
+},
+{
+"devlet": "ingiltere",
+"ad": "Britanya",
+"sinif": "KARA-ESKLAV",
+"f": "0927-01-01",
+"t": "1000-01-01",
+"km2": 11813.1,
+"merkez": [
+-1.64,
+52.667
+],
+"uzaklik_km": 72.4,
+"kara_orani": 1.0,
+"kayit": 2,
+"gun": "0954-01-01",
+"yakin_ana": [
+-1.079,
+54.328
+],
+"yakin_parca": [
+-1.349,
+53.355
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S1-021",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Arama ozetleri: Edward ve Aethelflaed Danelaw'in Mercia kismini 910'lardan 918'e fethetti, Aethelflaed 918'de Leicester'i aldi, 918'de Edward Mercia'yi dogrudan yonetime baglad; 954'te Eadred York'u son kez aldi ve Eirik Kanli Balta kovuldu. Dolayisiyla 954 sorgu gunu, parca (Midlands) ve Yorkshire (York'a yakin ana nokta) arasi sahipsiz degil: Midlands Ingiliz Kralligi, York ise 954'te alindi. ASC metni 503 verdi; kaynaklar Vikipedi aynalari ve popüler siteler, ozettir.",
+"duzeltme": "Midlands/Five Boroughs 918 sonrasi Ingiltere'ye bagli kalmali; 939-942 Olaf kopusu ve York'un 954'e dek baska elde oluşu ayri beyan; atlas f=927/t=1000 sinirlari ic_not'ta aciklanmali.",
+"onceki_kaynak": "Anglo-Saxon Chronicle (gutenberg.org 657: HTTP 503, okunamadi); Britannica Eadred (403); Wikipedia aynalari (yalniz ipucu)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Gutenberg ASC iki kez 503; britannica.com 403. Hicbir akademik sayfa okunamadi; hukum arama ozetlerine ve genel bilgiye dayanir."
+}
+},
+{
+"devlet": "ingiltere",
+"ad": "Britanya",
+"sinif": "KARA-ESKLAV",
+"f": "0927-01-01",
+"t": "1000-01-01",
+"km2": 10478.7,
+"merkez": [
+0.835,
+51.664
+],
+"uzaklik_km": 100.1,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "0927-01-01",
+"yakin_ana": [
+-0.646,
+52.547
+],
+"yakin_parca": [
+0.296,
+51.853
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-022",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Arama ozetleri: Edward Dogu Anglia ve Essex'i 917-918'de Danlardan aldi, Aethelflaed'in oluyle Mercia 918'de Edward'a gecti; 927'de (sorgu gunu) bu bolgeler Ingiltere Kralligi'nin icindeydi, Athelstan'la birlikte. Parca ile Mercia (ana nokta -0.65,52.55) arasi 100 km sahipsiz olamaz. ASC metni 503 oldugundan birincil metin okunamadi; kaynaklar Vikipedi aynalari ve popüler siteler.",
+"duzeltme": "Essex/Dogu Anglia petekleri 927-1000 Ingiltere'ye (Wessex/Mercia hanedani) bagli boyanmali; aradaki koridor yerlesimi eksigi giderilmeli.",
+"onceki_kaynak": "Anglo-Saxon Chronicle 917-918 (gutenberg 657, okunamadi); worldhistory.org Edward the Elder (kabul disi); Wikipedia aynalari (yalniz ipucu)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Okuma yok: Gutenberg 503, Britannica 403. Hukum arama ozeti + genel bilgi."
+}
+},
+{
+"devlet": "ingiltere",
+"ad": "Britanya",
+"sinif": "KARA-ESKLAV",
+"f": "1895-01-01",
+"t": "1899-01-01",
+"km2": 25956.3,
+"merkez": [
+33.441,
+-10.245
+],
+"uzaklik_km": 1238.5,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1898-01-01",
+"yakin_ana": [
+32.88,
+-20.133
+],
+"yakin_parca": [
+33.425,
+-11.202
+],
+"sahipler": {
+"ingiltere": 2,
+"ingiliz-guney-rodezya": 1,
+"portekiz-mozambik": 2
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S1-016",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-DOGRULANAMADI",
+"neden": "Arama özetleri (Britannica Karonga, Vikipedi türevleri): Johnston 1895'te Karonga'yı aldı, African Lakes Co. kuzey Nyasa'da 2,75 milyon dönüm hak iddia ediyordu. Britanya Orta Afrika Himayesi bölgede 1890'lardan beri; ana gövde (Rodezya) ile arasındaki koridorda Portekiz-Mozambik ve BSAC alanı var, atlasın 'ingiltere/guney-rodezya/portekiz-mozambik' sahipleri bununla uyumlu. Hiçbir akademik sayfa okunamadı.",
+"duzeltme": "Doğrulanamadı; Britanya Orta Afrika himayesi f/t tarihleri ve kuzey sınırı akademik kaynakla (Johnston 1897 'British Central Africa', archive.org) teyit edilmeli.",
+"onceki_kaynak": "Arama sonuçları (okunmadı): britannica.com/place/Karonga; archive.org britishcentral00john PDF (açılmadı)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Hiçbir sayfa açılmadı; yalnız WebSearch özeti. Johnston'ın kitabı archive.org PDF'i aday olarak çıktı, açılmadı."
+}
+},
+{
+"devlet": "ingiltere",
+"ad": "Britanya",
+"sinif": "KARA-ESKLAV",
+"f": "1899-01-01",
+"t": "1901-01-01",
+"km2": 73184.0,
+"merkez": [
+-1.618,
+8.712
+],
+"uzaklik_km": 3811.4,
+"kara_orani": 0.52,
+"kayit": 1,
+"gun": "1900-06-26",
+"yakin_ana": [
+22.122,
+-18.664
+],
+"yakin_parca": [
+0.337,
+8.005
+],
+"sahipler": {
+"ovimbundu": 2,
+"portekiz-angola": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S3-008",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-STATU-KAYIK",
+"neden": "Arama özetleri: Gambaga vb. antlaşmalar 1896; Kuzey Bölgeler-Ashanti sınırı 6 Aralık 1897/1898; resmi 'Northern Territories Order in Council' 26 Eylül 1901, yürürlük 1 Ocak 1902; Ashanti 1901 ilhak. Atlas 1899-01-01/1901-01-01 aralığı fiilen İngiliz nüfuz alanı ama resmi statü 1901/1902'de. Ovimbundu/Angola koridoru deniz aşırı anlamsız. London Gazette PDF sayfası boş döndü, Ghana PDF'i ilgili bölümü içermiyordu.",
+"duzeltme": "t=1901-01-01 yerine resmi himaye 1901-09-26 / 1902-01-01 olarak değerlendirilmeli (gün teyidi Gazette 27360 s.6381 ile yapılmalı, okunamadı).",
+"onceki_kaynak": "Arama sonuçları: thegazette.co.uk/London/issue/27360/page/6381 (içerik boş döndü); ugspace.ug.edu.gh Gana tarihi PDF (ilgili bölüm okunmadı)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Gazette sayfası boş içerik; ugspace PDF'i yalnız 1820 öncesi Ashanti-kuzey ilişkisini ve içindekileri (Ch. XI 1896-1901) gösterdi, metni kesik. Cambridge Sierra Leone sayfası Prempeh'in Ocak 1896'da tutuklandığını verdi (Gold Coast kuzeyiyle doğrudan ilgisiz)."
+}
+}
+]

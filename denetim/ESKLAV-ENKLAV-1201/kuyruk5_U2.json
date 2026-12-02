@@ -1,0 +1,250 @@
+[
+{
+"devlet": "babur-imparatorlugu",
+"ad": "Bâbürlü (Timurlu-Hint) İmparatorluğu",
+"sinif": "KARA-ESKLAV",
+"f": "1717-01-01",
+"t": "1722-01-01",
+"km2": 774073.6,
+"merkez": [
+77.847,
+19.431
+],
+"uzaklik_km": 67.1,
+"kara_orani": 1.0,
+"kayit": 2,
+"gun": "1717-01-01",
+"yakin_ana": [
+76.847,
+25.246
+],
+"yakin_parca": [
+76.46,
+24.752
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S2-001",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Gordon (Marathas 1600-1818, Cambridge, Bolum 5) 1720-1740 icin Mughal subelerin kendi basina ozerklestigini ve Racput devletlerinin 1720'lerde ic ozerk oldugunu, Baji Rao'nun 1719 Delhi seferini ve 1720'de Maratha'nin kuzeye yoneldigini soyler: 1717'de Dekan ve Malva hala Mughal, Racput bolgesi nominal tabi. Ikram (Columbia UP) Husain Ali Seyyid'in 1715'te Dekan valisi oldugunu, 1718'de Maratha askeriyle Delhi'ye donduguni ve Marathalara Dekan gelirinin ceyregi vaadini (1719'da onaylandi) soyler",
+"duzeltme": "1717 icin Malva-Bundelkhand koridoruna Mughal (nominal-Racput tabi) sahipligi verilmeli; Dekan bolumunde Maratha swaraj 1719'dan once beyan gerekmez.",
+"onceki_kaynak": "S. Gordon, 'Baji Rao I's northern expansion (1720-1740)', The Marathas 1600-1818 (New Cambridge History of India II.4), CUP 1993, s.114-131, https://www.cambridge.org/core/product/identifier/CBO978113",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Cambridge Gordon excerpt acildi: Mughal subeler 1720'lerde ozerklesti, Racputlar ic ozerk, 1719 Delhi seferi. franpritchett Ikram: 1715 Husain Ali Dekan valisi, 1718 Delhi, 1719 Farrukhsiyar oldurulur, 1720 Seyyidler yok edilir; Malva/Racputana 1717-24 anlatilmiyor. Bu iki okuma 1717'yi dogrudan Malva icin belirtmiyor."
+}
+},
+{
+"devlet": "babur-imparatorlugu",
+"ad": "Bâbürlü (Timurlu-Hint) İmparatorluğu",
+"sinif": "KARA-ESKLAV",
+"f": "1722-01-01",
+"t": "1724-10-11",
+"km2": 595759.8,
+"merkez": [
+74.015,
+30.792
+],
+"uzaklik_km": 76.6,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1722-01-01",
+"yakin_ana": [
+76.453,
+24.654
+],
+"yakin_parca": [
+76.847,
+25.246
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-001",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Gordon (Cambridge) Pencap valisi Abdus Samed Han'in 1713'te atandigini ve Delhi'ye yalniz yillik haraç gonderdigini, 1726'ya dek fiilen bagimsizlastigini soyler; Awadh'ta Sadat Han 1722'de vali olur. Ikram (Columbia UP) Nizamulmulk'un 1722'de vezir oldugunu, 1723 sonunda Delhi'den ayrilip 1724'te Dekan'a dondugunu soyler. 1722'de Pencap-Malva-Racputana hattinin hepsi Mughal-nominal; koridorun sahipsiz birakilmasi atlas eksigi. Malva 1720-60 Maratha makalesi (Cambridge, paywall) 1722'ye dair okun",
+"duzeltme": "1722-1724 icin Malva-Racputana koridoruna Mughal (nominal, Racput ozerk) sahipligi eklenmeli.",
+"onceki_kaynak": "S. Gordon, Marathas 1600-1818, CUP 1993 s.114-131; Ikram, Muslim Civilization in India (Columbia UP 1964) Part II ch.19 (franpritchett.com); Modern Asian Studies Malva makalesi paywall",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Gordon excerpt (Pencap 1713/1726, Awadh 1722, Racput ozerkligi 1720'ler); Ikram (Nizamulmulk 1722 vezir, 1724 Dekan). Malva 1722 icin cumle yok."
+}
+},
+{
+"devlet": "bati-roma",
+"ad": "Batı Roma İmparatorluğu",
+"sinif": "DELIK",
+"f": "0395-01-17",
+"t": "0476-09-04",
+"km2": 10023.3,
+"merkez": [
+-7.562,
+37.7
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "0476-08-28",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S1-023",
+"onceki_hukum": {
+"sonuc": "DOGRULANAMADI",
+"alt": "DELIK-SAHIPLIK-KAYNAKTA-BULUNAMADI",
+"neden": "Okunan kaynaklar 476'da Hispania'nın Vizigot yönetiminde olduğunu doğrudan söylemiyor; Kulikowski'ye göre imparatorluk memurları 461'de Majorian'ın ölümüne kadar görevdeydi, sonrasında 'yarım yüzyıllık kaos'. Haritadaki delik 'sahipsiz' değil bir Vizigot/Roma-sonrası kontrol alanı olmalı ama 476 günü için okunmuş kaynak yok. Önceki hüküm (Euric 470'ler) arama özetinde kısmen destek buldu (472-475 Tarraconensis fethi, zayıf kaynak), okunmuş doğrulama yok.",
+"duzeltme": "Delik 476'da 'Vizigot (Euric) krallığı' ya da beyanlı boşluk olmalı; kaynak: Kulikowski 2004 ch.8, Hydatius/Burgess edisyonu okunmalı.",
+"onceki_kaynak": "BMCR, Kulikowski 'Late Roman Spain and its Cities' (2004) incelemesi https://bmcr.brynmawr.edu/?p=24348 ; 472-475 tarihi yalnız WebSearch özetinde (Vikipedi türevi), kaynak olarak sayılmaz",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "https://bmcr.brynmawr.edu/?p=24348 okundu: 409 işgali Roma İspanya'sının sonu sayılsa da Kulikowski sonu bürokrasiyle tanımlar; memurlar 461'e (Majorian'ın ölümü) kadar görevde; sonrası kaos. Euric'i ve 476'yı söylemiyor. estudiosgallegos.csic.es PDF'i sertifika hatası verdi; ora.ox.ac.uk 403 verdi."
+}
+},
+{
+"devlet": "bati-roma",
+"ad": "Batı Roma İmparatorluğu",
+"sinif": "KARA-ESKLAV",
+"f": "0395-01-17",
+"t": "0476-09-04",
+"km2": 9614.0,
+"merkez": [
+16.216,
+38.838
+],
+"uzaklik_km": 121.8,
+"kara_orani": 0.8,
+"kayit": 2,
+"gun": "0401-01-01",
+"yakin_ana": [
+15.153,
+40.846
+],
+"yakin_parca": [
+15.773,
+39.852
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S2-023",
+"onceki_hukum": {
+"sonuc": "DOGRULANAMADI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI-GENEL-BILGI",
+"neden": "Genel bilgi: 401'de Bruttium Batı Roma'nın İtalya diocesesindeydi, Alaric'in 401 saldırısı kuzey İtalya'daydı. Arama sonuçları (Pollentia, 401-402 Alaric) bunu doğrulamadı ama güneyi de anlatmadı. Okunmuş kaynak yok: Cambridge PDF'i okunamadı (sıkıştırılmış akış). Hüküm: büyük olasılıkla atlas yerleşim eksiği, ama kaynak kanıtı yok.",
+"duzeltme": "Lucania-Bruttium koridoruna Batı Roma sahipliği (kaynak bulunduğunda).",
+"onceki_kaynak": "bulunamadi (okunmuş kaynak yok); WebSearch özeti: Alaric 400/401 kuzey İtalya, Stilicho Pollentia",
+"onceki_durum": "bulunamadi",
+"onceki_okuma_kaniti": "https://assets.cambridge.org/97805218/46332/excerpt/9780521846332_excerpt.pdf açıldı ama PDF akışı metne çevrilemedi, okunamadı. WebSearch (cambridge/oup/persee/jstor) Bruttium/Lucania hakkında hiçbir şey vermedi."
+}
+},
+{
+"devlet": "bati-roma",
+"ad": "Batı Roma İmparatorluğu",
+"sinif": "DELIK",
+"f": "0395-01-17",
+"t": "0409-01-01",
+"km2": 11493.9,
+"merkez": [
+-7.735,
+42.23
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "0401-01-01",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S5-021",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI-GENEL-BILGI",
+"neden": "401'de Gallaecia Roma eyaletiydi; Suevi 409 girişinden sonra (arama özeti: 411 paylaşımı Suebi/Asding Vandallarına Gallaecia) yerleşti. 395-409 delik atlas eksiği. Okunan kaynak yalnız 409 girişini ve Roma memurlarının 461'e kadar sürdüğünü söylüyor, Gallaecia'yı adıyla anmıyor.",
+"duzeltme": "Gallaecia 395-409 Batı Roma; 409/411'den sonra Suebi.",
+"onceki_kaynak": "BMCR Kulikowski incelemesi https://bmcr.brynmawr.edu/?p=24348 ; estudiosgallegos.csic.es PDF'i okunamadı (sertifika hatası)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "BMCR'da Gallaecia/Suevi geçmiyor; Suevi'nin 409 girişi ve 411 paylaşımı WebSearch özetinden (okunmadı)."
+}
+},
+{
+"devlet": "bati-roma",
+"ad": "Batı Roma İmparatorluğu",
+"sinif": "DELIK",
+"f": "0395-01-17",
+"t": "0476-09-04",
+"km2": 11262.8,
+"merkez": [
+3.015,
+49.152
+],
+"uzaklik_km": 1000000000.0,
+"kara_orani": 1.0,
+"kayit": 3,
+"gun": "0464-10-01",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S7-021",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "DELIK-DEVLET-ARTIGI-AEGIDIUS-SYAGRIUS",
+"neden": "Aegidius Majorian'ın ölümünden (461) sonra kuzey Galya'da bağımsız kaldı ve 464/465'te öldü; oğlu Syagrius Soissons çevresini 486'ya kadar elinde tuttu (MacGeorge'a göre isyancı savaş lordu, 'krallık' etiketi modern). 464'te bölge Batı İmparatorluğu'nun ele geçirilmiş toprağı değil, ona bağlı olmayan Gallo-Roma savaş lordu bölgesiydi: sahipsiz değil. Delik 'GERCEK ayrı güç' ama haritada sahibi (Aegidius/Soissons) olmalı. Güçlü doğrulama yok: kaynaklar ayrıntılı tarih vermedi.",
+"duzeltme": "Bölgeye 'Soissons Roma devleti (Aegidius/Syagrius)' sahibi ya da beyanlı boşluk; 461-486 aralığı.",
+"onceki_kaynak": "P. MacGeorge, Late Roman Warlords (OUP 2002) - BMCR incelemesi https://bmcr.brynmawr.edu/2003/2003.09.44 ; Aegidius ölüm tarihi 464/465 yalnız arama özetinde",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "BMCR incelemesi okundu: Aegidius imparatora isyan edip kuzey Galya'da kendi başına kaldı; Syagrius açıkça bir savaş lorduydu; kitabın ikinci bölümü Soissons krallığını ele alır; tarih vermez. 461/464/486 tarihleri WebSearch özetinden."
+}
+},
+{
+"devlet": "bati-roma",
+"ad": "Batı Roma İmparatorluğu",
+"sinif": "KARA-ESKLAV",
+"f": "0395-01-17",
+"t": "0476-09-04",
+"km2": 1212.9,
+"merkez": [
+11.901,
+42.312
+],
+"uzaklik_km": 26.6,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "0401-01-01",
+"yakin_ana": [
+12.297,
+42.054
+],
+"yakin_parca": [
+12.104,
+42.247
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-030",
+"onceki_hukum": {
+"sonuc": "DOGRULANAMADI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI-GENEL-BILGI",
+"neden": "Genel bilgi: 401'de Viterbo-Roma hattı Batı Roma'nın çekirdek İtalya'sıydı (Alaric 401'de kuzey İtalya'ya girdi, Roma'yı 410'da kuşattı/yağmaladı). 27 km'lik sahipsiz boşluk yerleşim eksiğidir. Okunmuş akademik kaynak yok; Roma-Etruria egemenliğini doğrudan söyleyen bir sayfa açılamadı.",
+"duzeltme": "Roma-Viterbo koridoruna Batı Roma sahipliği (yerleşim eksiği); kaynak bulunduğunda kesinleşir.",
+"onceki_kaynak": "bulunamadi (okunmuş kaynak yok); WebSearch özeti: Alaric 400/401 kuzey İtalya, Roma 408-410 kuşatma/yağma",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Cambridge PDF'i okunamadı; WebSearch özeti 401-402 Alaric kuzey İtalya ve 410 Roma yağması; Etruria/Latium durumu söylenmedi."
+}
+}
+]

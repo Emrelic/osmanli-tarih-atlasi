@@ -1,0 +1,266 @@
+[
+{
+"devlet": "bizans",
+"ad": "Bizans",
+"sinif": "KARA-ESKLAV",
+"f": "1095-01-01",
+"t": "1372-01-01",
+"km2": 60010.4,
+"merkez": [
+21.057,
+40.784
+],
+"uzaklik_km": 28.7,
+"kara_orani": 1.0,
+"kayit": 5,
+"gun": "1201-03-01",
+"yakin_ana": [
+24.897,
+41.146
+],
+"yakin_parca": [
+23.214,
+39.383
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S3-010",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Wikipedia kaynakli arama ozetlerine gore Kaloyan'in Mart 1201 seferi Konstantia ve Varna'yi aldi (Trakya Karadeniz kesimi); Dobromir Chrysos Strumica'da asi, 'Makedonya'nin cogu' 1202'de Bulgar'a gecti. 1201'de Makedonya-Trakya ic kesimi hala Bizans (III. Aleksios) idi; koridor sahipsiz birakilamaz. Yalniz Wikipedia ozeti goruldu, akademik kaynak bulunamadi.",
+"duzeltme": "Makedonya-Trakya koridoru 1201 icin Bizans'a yerlesimle baglanmali; Chrysos/Kaloyan'in ele gecirdigi yerler ayri dilimlenmeli (Varna-Konstantia 1201, Makedonya 1202).",
+"onceki_kaynak": "WebSearch ozeti: Wikipedia 'Kaloyan of Bulgaria', 'Siege of Varna (1201)', 'Dobromir Chrysos' (kaynak DEGIL, yalniz ipucu); TDV BIZANS (Kaloyan gecmiyor)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "https://islamansiklopedisi.org.tr/bizans : 1204'te Haclilar Istanbul'u aldi; Kaloyan/1201 gecmiyor. Arama ozeti (Wikipedia turevi): Kaloyan Mart 1201'de Konstantia'yi yikti, Varna 21-24 Mart 1201'de dustu, 1202'de Slav Makedonya'sinin cogu alindi. Akademik sayfa acilamadi."
+}
+},
+{
+"devlet": "bizans",
+"ad": "Bizans",
+"sinif": "KARA-ESKLAV",
+"f": "1164-01-01",
+"t": "1180-01-01",
+"km2": 1657.2,
+"merkez": [
+16.535,
+43.615
+],
+"uzaklik_km": 389.3,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1172-08-23",
+"yakin_ana": [
+21.695,
+44.1
+],
+"yakin_parca": [
+16.855,
+43.8
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S3-030",
+"onceki_hukum": {
+"sonuc": "DOGRULANAMADI",
+"alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+"neden": "Arama özetlerine göre (akademik olmayan/derleme sayfalar) Manuel I 1167 Sirmium zaferi sonrası Dalmaçya, Hırvatistan (Krka güneyi), Bosna ve Frugska Gora üzerinde Bizans hâkimiyeti elde etti ve 1180-81'den sonra Béla III geri aldı; yani 1172'de parça tarihe uygun görünüyor, arada Sırbistan/Macar etkisi. Ancak TDV Dalmaçya maddesi 12. yüzyıl Bizans'ını hiç anmıyor; akademik metin okunamadı. Önceki hükmü çürütmedim ama kaynaklı doğrulayamadım.",
+"duzeltme": "",
+"onceki_kaynak": "TDV https://islamansiklopedisi.org.tr/dalmacya (okundu, ilgili dönemi içermiyor); arama özetleri: Wikipedia Battle of Sirmium / Béla III (ipucu, kaynak sayılmaz); https://search.library.wisc.edu/digit",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "TDV /dalmacya açıldı: Bizans'ı yalnız VII. yy'da anıyor, 1167-1180 yok. Wisconsin dijital kütüphane sayfası yalnız site menüsü döndü, gövde metni okunamadı. WebSearch özeti: 1167 barışında Bizans'ın Bosna/Dalmaçya/Hırvatistan'ı tuttuğu, Béla III'ün 1180-81'de geri aldığı (ikincil, Wikipedia türevi)."
+}
+},
+{
+"devlet": "bizans",
+"ad": "Bizans",
+"sinif": "KARA-ESKLAV",
+"f": "1204-04-13",
+"t": "1424-02-22",
+"km2": 37614.6,
+"merkez": [
+27.934,
+39.766
+],
+"uzaklik_km": 34.6,
+"kara_orani": 1.0,
+"kayit": 8,
+"gun": "1214-01-01",
+"yakin_ana": [
+22.405,
+40.599
+],
+"yakin_parca": [
+26.148,
+39.944
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-013",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+"neden": "Arama özetine göre Aralık 1214 Nymphaion antlaşmasıyla Latin İmparatorluğu Misya'nın büyük kısmını (Kalamos/Gelembe sınırına kadar) elde etti, İznik ardıl devlet olarak tanındı. Parça gün 1214-01-01 (antlaşmadan önce) için Nikaia elinde Misya henüz tamamen Latin değildi (Rhyndakos 1211'den sonra Latin ilerleyişi). Bu bölgede 'Bizans' etiketi Nikaia (Laskaris) olarak okunmalı. Akademik kaynak okunamadı, yalnız arama özeti.",
+"duzeltme": "Etiket Nikaia/İznik İmparatorluğu ardıl künyesi olmalı; 1214-12 sonrası Misya kıyısı Latin. Kaynakla doğrulanmadı.",
+"onceki_kaynak": "Arama özeti: Wikipedia Treaty of Nymphaeum (1214), Nicaean-Latin wars (ipucu); akademik sayfa açılamadı",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Bu kayıt için yalnızca WebSearch yapıldı (Nymphaion 1214); sonuç sayfaları Wikipedia/worldhistory türevi, akademik metin açılmadı. Özet: antlaşma Aralık 1214, Latinler Misya'yı Kalamos'a kadar aldı."
+}
+},
+{
+"devlet": "celayirli",
+"ad": "Celâyirliler",
+"sinif": "KARA-ESKLAV",
+"f": "1386-01-01",
+"t": "1387-11-01",
+"km2": 32245.9,
+"merkez": [
+49.255,
+35.055
+],
+"uzaklik_km": 56.5,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1386-01-01",
+"yakin_ana": [
+47.654,
+34.253
+],
+"yakin_parca": [
+48.047,
+34.646
+],
+"sahipler": {
+"lur-i-kucek": 3
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-014",
+"onceki_hukum": {
+"sonuc": "DOGRULANAMADI",
+"alt": "",
+"neden": "TDV Celâyirliler'de 1382'de Ahmed'e Azerbaycan ve Irak, kardeşi Bayezid'e Irak-ı Acem verildi, 1384'te Ahmed Bayezid'i yakaladı; 1386-87 Irak-ı Acem'in kimde olduğu sayfada yok. TDV Timur: 1386-88 'üç yıllık sefer' Mazenderan-Luristan-Gürcistan-Azerbaycan güzergâhı. Arama özeti (Wikipedia Khorshidi, ipucu): Timur 1386'da Küçük Luristan (Horremabad, Burucerd) üzerine yürüdü. Bu veri Celâyirli parçasının 1386'da gerçekten Celâyirli elinde olup olmadığını ve 1386-87 bitişini kesinleştirmiyor.",
+"duzeltme": "",
+"onceki_kaynak": "TDV https://islamansiklopedisi.org.tr/celayirliler (okundu, 1386-87 yok); TDV https://islamansiklopedisi.org.tr/timur (okundu, ayrıntı yok); TDV arama Lur-i Küçük (yalnız Salgurlular/Sungur maddesi); ",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "TDV Celâyirliler açıldı: 1382 bölüşüm, 1384 Ahmed-Bayezid, 1393 Bağdat; 1386-87 yok. TDV Timur açıldı: Timur'un 788/1386 üç yıllık seferi Luristan üzerinden Azerbaycan'a, Hemedan geçmiyor. Iranica 403."
+}
+},
+{
+"devlet": "cin-cumhuriyeti",
+"ad": "Çin Cumhuriyeti",
+"sinif": "KARA-ESKLAV",
+"f": "1911-10-10",
+"t": "1912-02-12",
+"km2": 4570.3,
+"merkez": [
+101.497,
+21.612
+],
+"uzaklik_km": 405.2,
+"kara_orani": 0.8,
+"kayit": 1,
+"gun": "1911-10-31",
+"yakin_ana": [
+111.04,
+26.299
+],
+"yakin_parca": [
+101.755,
+21.818
+],
+"sahipler": {
+"qing-hanedani": 3
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S7-026",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-YOK",
+"neden": "Arama özetlerine göre Kunming ayaklanması 30-31 Ekim 1911'de oldu, Yunnan Askerî Hükümeti 1-3 Kasım'da Cai E başkanlığında kuruldu; 1911-10-31 sorgu gününde Çin Cumhuriyeti yoktu (Wuchang 10 Ekim, Cumhuriyet ilanı 1 Ocak 1912). Sipsong Panna o tarihte Qing'e bağlı tusi (yerel beylik) idi. Kaynak okunamadı; yalnız arama özeti ve genel bilgi.",
+"duzeltme": "Çin Cumhuriyeti'nin bu parçası 1911-10-10'dan değil 1912-01-01 (ya da 1912-02-12) tarihinden başlamalı; 1911 sonuna kadar parça Qing'e kalmalı.",
+"onceki_kaynak": "Arama özeti: Wikipedia Cai E, Yunnan clique (ipucu); Taylor&Francis OA chapter ch08 Diana Duan (özet sayfası, Sipsong Panna içermiyor)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Duan bölümü özeti açıldı: Tengyue ayaklanması ve Yunnan savaş ağaları, Sipsong Panna yok. Manifold sayfası yalnız menü. WebSearch özeti: Kunming 30-31 Ekim 1911, Cai E askerî vali 1-3 Kasım."
+}
+},
+{
+"devlet": "cin-cumhuriyeti",
+"ad": "Çin Cumhuriyeti",
+"sinif": "DELIK",
+"f": "1912-02-12",
+"t": "1949-10-01",
+"km2": 21306.9,
+"merkez": [
+111.504,
+35.655
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1933-11-12",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S3-017",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "Arama özetleri (Wikipedia/Britannica türevleri): Yan Xishan Shanxi'yi 1911-1949 fiilen yönetti, 1927-29 ve 1930'dan sonra Nanjing hükümetine bağlı; 1933'te Shanxi Nanjing çerçevesinde bir eyaletti, sahipsiz değil. Akademik (Gillin) metin açılamadı. Delik gerçek bir devletsizlik değil, Çin Cumhuriyeti içinde.",
+"duzeltme": "Deliğin Çin Cumhuriyeti'ne boyanması (Shanxi çekirdeği); kaynakla tam teyit yok.",
+"onceki_kaynak": "Arama özeti: Britannica Yan Xishan, Wikipedia Shanxi clique (ipucu); Gillin 'Warlord' (açılmadı)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Yalnız WebSearch yapıldı (Yan Xishan Shanxi); okunan akademik sayfa yok. Özet: Yan Xishan 1917'den beri Shanxi'de tartışmasız, Nanjing hükümetine isimsel bağlı."
+}
+},
+{
+"devlet": "cin-cumhuriyeti",
+"ad": "Çin Cumhuriyeti",
+"sinif": "KARA-ESKLAV",
+"f": "1912-02-12",
+"t": "1949-10-01",
+"km2": 49226.8,
+"merkez": [
+105.884,
+38.593
+],
+"uzaklik_km": 133.0,
+"kara_orani": 0.68,
+"kayit": 1,
+"gun": "1922-12-10",
+"yakin_ana": [
+107.699,
+36.708
+],
+"yakin_parca": [
+106.856,
+37.703
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S4-012",
+"onceki_hukum": {
+"sonuc": "DOGRULANAMADI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Ma kliği (Ma Hongkui/Ma Qi) Ningxia-Gansu'da fiilî hâkimdi; 1922'de Pekin'e isimsel bağlı. Bu doğrulama için hiçbir arama/okuma yapılmadı, yalnız önceki genel bilgi hükmü akla yatkın.",
+"duzeltme": "",
+"onceki_kaynak": "yok (denenmedi)",
+"onceki_durum": "denenmedi",
+"onceki_okuma_kaniti": "Bu kayıt için arama/okuma yapılmadı (zaman/araç sınırı)."
+}
+}
+]

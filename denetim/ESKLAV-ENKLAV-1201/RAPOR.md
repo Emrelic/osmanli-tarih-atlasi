@@ -95,6 +95,17 @@ Vikipedi/EB1911/ansiklopedi ise **zayıf**, özet/genel bilgi/denenmedi ise **ok
 | zayıf | 56 | 10 | 23 | 23 | 0 |
 | okunmadı | 146 (47 deniz aşırı + 99) | 42 | 44 | 39 | 21 |
 
+**SON DURUM (4. tur: kalan 99 kara kaydı PDF çeviriciyle `pdf2txt` + 47 deniz aşırı kayıt; `AJAN-BRIFI-5/6.md`, `sonuc5_U*`, `sonuc6_V*`):**
+
+| kalite | kayıt | GERÇEK | KISMEN | ATLAS HATASI | DOĞRULANAMADI |
+|---|---|---|---|---|---|
+| güçlü | 119 | 15 | 58 | 46 | 0 |
+| zayıf | 80 | 16 | 32 | 32 | 0 |
+| okunmadı | 73 (28 deniz aşırı + 45 kara) | 5 | 33 | 21 | 14 |
+
+Güçlü 119 kaydın 104'ü KISMEN/ATLAS HATASI: `DUZELTME-ONERILERI.md` (UYGULANMADI). Çift teyit yalnız birkaç kayıtta var (Madagaskar/Fort-Dauphin, Orissa 1738, Pannonia 429, Ningguta 1658, Sind, Taşoz, Amasra, Saraybosna).
+PDF çevirici: macOS PDFKit (`swift` ile derlenmiş `pdf2txt`, scratchpad'de); WebFetch'in okuyamadığı akademik PDF'ler bununla okundu. Taranmış (görüntü) PDF'ler yine boş çıkıyor.
+
 (Ajanlar kendi "okundu" sayılarını şişirdi; güçlü/zayıf ayrımını ben `kaynak` alanına ve ajan notlarına göre yaptım. T13'ün 6 Yakutya kaydı, S4-026 ve S7-010 zayıf sayıldı.)
 Yalnız **güçlü** kayıtlar kesin etiket taşır; ötekiler `ön-`. Bu turda yaklaşık 476 arama/sayfa açma yapıldı (ajanların kayıt başı toplamı, ortak okumalar çift sayılmış olabilir).
 
@@ -123,7 +134,26 @@ ikinci bağımsız akademik kaynak DENENMEDİ:**
   (1455 tahririnde Saray Ovası); Bosna fethi 1463 (Îsâ Bey Bosna sancakbeyi 1463–69). Yani 1453'te parça gerçek, 1458 bitişi TDV'de
   dayanaksız (1463'e bağlanmalı?). Visoko TDV'de geçmiyor (bulunamadı). Ana gövdeyle arası sahipsiz koridor = petek emilimi adayı.
 
-**Ölçüm uyarıları:** (1) Bazı kayıtlarda `sahipler` alanı alakasız (Babuyan/Filipinler'de Buganda, Siyam; S7-027, S8-021'de
+**#203/#204 — İKİNCİ BAĞIMSIZ AKADEMİK KAYNAK (`sonuc_203_204.json`, PDF çeviriciyle):**
+- **Taşoz 1453-05-29:** Miller, *The Gattilusj of Lesbos 1355–1462*, Byzantinische Zeitschrift 22/2 (1913), DOI 10.1515/byzs.1913.22.2.406 (Zenodo PDF): Taşoz
+  Gattilusio'nundu (Osmanlı haraçlısı), Cenova Cumhuriyeti'nin değil. Dorino I 30.06.1455'te öldü, Domenico adayı devraldı; 1455 sonunda Sultan adayı istedi (gün yok);
+  Scarampi'nin papalık filosu 1456 sonbaharında aldı; Zağanos 1459 sonbaharında geri aldı (gün yok, "Ağustos" teyitsiz). Miller Osmanlı devrini 1455 sonuna koyar, TDV 1456 der: `ic_not`ta beyan.
+  Atlas `ceneviz 1281→1455` hatalı (`data/yerlesimler.js:689`). Wright 2014 (Brill) okunamadı.
+- **Amasra:** Eyice (Belleten, DergiPark 3102478), 1. dipnot: farklara rağmen fethin 1461'de olduğu "artık kabul edilmiştir" (Hammer, Danişmend, Babinger REB 7, 1950). TDV Ceneviz ve
+  Fâtih Camii maddeleri de 1461; yalnız TDV Mehmed II maddesi ve zayıf bir 2025 yüksek lisans tezi 1459 der. Atlasın 1459-06-20 günü hiçbir kaynakta yok → yıl 1461'e, gün için
+  "yalnız yıl teyitli; gün teyitsiz". Babinger REB 7 okunmadı.
+- **Saraybosna/Visoko 1453:** Oruç, "15. Yüzyılda Bosna Sancağı ve İdarî Dağılımı", DergiPark 114116, s.252 ve B.2: "Bosna uç bölgesi / Hodidede–Saray ovası" 1455 tahririne (MM.544)
+  göre İsa Bey idaresinde ve Üsküp ucuna bağlıydı; Bosna sancağına 1463 fethinden sonra katıldı. Šabanović "Bosansko Krajište 1448-1463" da aynı yönde. Atlasın "1448–1458" bitişi için
+  dayanak yok → 1463'e uzatılmalı. Visoko 1468/69 defterinde "Kral vilayeti"nde, yani 1463'e kadar Osmanlı dışında → Visoko'yu Osmanlı yapma (tek makale).
+
+**Çelişkili kalanlar (hakemli karar gerekir):** Sofya 1014: Ivanov, Studia Ceranea 1 (2011) Sofya/Vidin/Üsküp'ün 1001–1004'te Bizans'a geçtiğini söylerken başka kaynaklar 1018 der (S3-009). Varna/Dobruca: TDV Varna 1201, Özdemir 2024 (MJH XIV) Kaloyan'ın ilk saldırısını Mart 1202 verir (S3-025 / S3-010).
+
+**Ölçüm uyarıları (güncel):** `sahipler` alanı çok sayıda kayıtta alakasız (Filipinler'de Buganda/Siyam, Kilikya'da Mısır, Kalküta'da Osmanlı, Seyşeller'de Mozambik, Mayotte'de Osmanlı...):
+sahip sorgusu (`esklav_sahip.py`) hatalı; bu, hükmü etkilemese de KARA-BOSLUK/DELIK-BOSLUK sınıflamasının güvenilirliğini düşürür → önce bu düzeltilmeli. Ayrıca büyük
+metropol devletlerde "ana gövde" noktası uzağa (Afrika, Paraguay, Çad) seçiliyor (ör. Moselle, Lorraine): `yakin_ana` seçimi gözden geçirilmeli. İki atlas hatası ortak desen: koridor
+sahipsiz görünüyor ama devlet o aralıkta da egemen (Sind, Malva, Roma 401, Sovyet Sibirya...) = petek emilimi / eksik yerleşim; devlet ömrü uçları kayık (Fort Ross, Madagaskar, Seyşeller, Kilikya).
+
+**Ölçüm uyarıları (önceki):** (1) Bazı kayıtlarda `sahipler` alanı alakasız (Babuyan/Filipinler'de Buganda, Siyam; S7-027, S8-021'de
 OSMANLI): sahip sorgusunda hata olabilir, `esklav_sahip.py` incelenmedi = borç. (2) Ana gövde noktası bazen metropolden çok uzak
 (Paraguay, Çad): "yakın ana" seçimi deniz aşırılarda anlamsız. (3) Her küme tek günde (`gun`) sorgulandı.
 

@@ -1,0 +1,260 @@
+[
+{
+"devlet": "bizans",
+"ad": "Bizans",
+"sinif": "DELIK",
+"f": "0395-01-17",
+"t": "1321-04-01",
+"km2": 49807.5,
+"merkez": [
+30.703,
+38.556
+],
+"uzaklik_km": 1000000000.0,
+"kara_orani": 1.0,
+"kayit": 3,
+"gun": "0642-01-01",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S8-011",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "640'lardaki Arap akinlari (Arabissus 643, Amorium seferi 644-647) yagma/akin niteligindeydi; Cambridge makalesi Amorium'un o zamanki durumunu 'belirsiz' sayar ama kalici Arap hakimiyeti kurulmadigini gosteren bir kayit yok; TDV Bizans maddesi 640'larda Anadolu'da themalarin kuruldugunu ve Arap akinlarinin Kapadokya'ya vardigini yazar. 642 icin ic Anadolu'nun sahipsiz olmasi icin kaynak yok. Hukum agirlikla genel bilgi ve dolayli kaynaga dayanir.",
+"duzeltme": "642 icin bu delik Bizans'a (yerlesim/petek eksigi) baglanmali; 'sahipsiz' beyani icin kaynak bulunamadi.",
+"onceki_kaynak": "TDV Islam Ansiklopedisi, BIZANS (https://islamansiklopedisi.org.tr/bizans); Cambridge, Byzantine and Modern Greek Studies, 'The First Arab Expedition against Amorium' (cambridge.org/core/journals/byza",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "https://islamansiklopedisi.org.tr/bizans : 634 Ecnadeyn, 636 Yermuk ile Suriye-Filistin kaybi, Konstans II doneminde Arap akinlari Kapadokya'ya ulasti, themalar Herakleios doneminde kuruldu (ic Anadolu'nun 642'de Arap eline gectigine dair cumle yok). Cambridge sayfasi: 643 Arabissus, 644 Euchaita, 644-647 Amorium seferleri; Amorium'un statusu 'obscure'. Sayfalar 642 ic Anadolu sahibini dogrudan so"
+}
+},
+{
+"devlet": "bizans",
+"ad": "Bizans",
+"sinif": "KARA-ESKLAV",
+"f": "0534-01-01",
+"t": "0591-01-01",
+"km2": 383035.8,
+"merkez": [
+10.263,
+32.785
+],
+"uzaklik_km": 939.1,
+"kara_orani": 0.72,
+"kayit": 1,
+"gun": "0584-01-01",
+"yakin_ana": [
+26.095,
+30.9
+],
+"yakin_parca": [
+16.255,
+31.15
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S3-002",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Justinianus doneminde Kirenaika ve Tripolitanya Bizans eline gecmis, kaleler (Ptolemais, Taucheira, Berenike, Sabratha, Lepcis Magna) onarilmistir; Arap fetihleri 642'den sonra baslar. 584'te Kartaca ve Misir arasindaki kara Bizans'tir, koridor sahipsiz birakilmamali. Kaynaklar ikinci derece (Livius, Cambridge makale ozeti).",
+"duzeltme": "584 icin Kirenaika-Trablus kiyi hatti Bizans'a yerlesimle baglanmali (koridor 642'ye kadar Bizans).",
+"onceki_kaynak": "Livius.org, Cyrenaica/Ananeosis maddeleri (Procopius'a dayanir; popüler/akademik karisik); Williams-Penn-Jacobs, Taucheira (Reading Univ. eprint, 2023; PDF metni cikarilamadi); Cambridge Libyan Studie",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "https://www.cambridge.org/core/journals/libyan-studies/article/gis-of-the-chora-of-cyrene-fortifications-and-christian-buildings-in-late-antiquity/B1617D7C73A2A4C6BC7A922D89AD96C5 : ozet gec antik limes ve bazilikalar; 6. yuzyil Bizans tarihi dogrudan yok, kaynakcada Procopius/Libya inferior-superior. TDV Afrika: Bati Roma Afrika'sinin 6. yuzyilda Bizans'ca alindigi; Misir 642'de fethedildi. Arama"
+}
+},
+{
+"devlet": "bizans",
+"ad": "Bizans",
+"sinif": "DELIK",
+"f": "0553-01-01",
+"t": "0568-01-01",
+"km2": 12498.2,
+"merkez": [
+11.11,
+44.909
+],
+"uzaklik_km": 1000000000.0,
+"kara_orani": 1.0,
+"kayit": 2,
+"gun": "0553-01-01",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {
+"bizans": 1
+},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S6-020",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "Got Savasi sonrasi (Narses, 552-553) Italya Bizans yonetimine girmis, Lombard istilasi 568'de baslamistir; 553-568 arasi Po vadisi/Ravenna Bizans'tir. Kaynak olarak yalniz ikincil/ansiklopedik sayfalar (Britannica Italy, EBSCO research starter, Wikipedia) arama ozetinde gorulebildi, akademik tam metin okunamadi.",
+"duzeltme": "553-568 icin bu delik Ravenna petegi/Bizans'a boyanmali; yerlesim eksigi.",
+"onceki_kaynak": "WebSearch ozeti: Britannica 'Italy: Lombards and Byzantines'; EBSCO Lombard conquest research starter (okundu DEGIL); Paulus Diaconus, Historia Langobardorum II (birincil, okunmadi)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Arama ozeti: Alboin 568'de Italya'ya girdi, Milano 569, Pavia 572; Ravenna ve Roma Bizans'ta kaldi. Sayfa acilmadi; 553-568 icin Po vadisi Bizans'ti sonucu genel bilgi + ozet."
+}
+},
+{
+"devlet": "bizans",
+"ad": "Bizans",
+"sinif": "KARA-ESKLAV",
+"f": "0591-01-01",
+"t": "0643-01-01",
+"km2": 140027.4,
+"merkez": [
+13.165,
+31.314
+],
+"uzaklik_km": 939.1,
+"kara_orani": 0.72,
+"kayit": 1,
+"gun": "0642-09-22",
+"yakin_ana": [
+26.231,
+38.271
+],
+"yakin_parca": [
+16.254,
+31.247
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S3-004",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Kaynaklara gore Misir 641-642'de Arap eline gecti (TDV: Amr b. As 642'de Misir'i fethetti), Barka 642'de teslim oldu ama Taucheira 'hala Bizans'ti; Trablus ~643, Kartaca ekzarkligi 698'e kadar surdu. 22.9.642 itibariyla koridorun bati kismi Bizans, dogu kismi Arap olmali; sahipsiz birakilmamali. Kesin gun kaynakta yok.",
+"duzeltme": "Koridorun dogusu (Misir, Barka) 642'den itibaren Rasidun halifeligi, batisi (Pentapolis kalintilari, Trablus) 643'e kadar Bizans/Kartaca ekzarkligi olarak baglanmali.",
+"onceki_kaynak": "TDV AFRIKA (https://islamansiklopedisi.org.tr/afrika); Livius.org Cyrenaica (arama ozeti); Williams-Penn-Jacobs Taucheira (eprint, metin okunamadi)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "https://islamansiklopedisi.org.tr/afrika : 'Amr b. As Hz. Omer doneminde Misir'i fethetti (642)'; Kuzey Afrika'nin Bizans'tan cikisi 705-715 olarak anlatilir (Barka/Trablus gunleri sayfada yok). Livius arama ozeti: 642'de Barka teslim, Taucheira sonra da Bizans."
+}
+},
+{
+"devlet": "bizans",
+"ad": "Bizans",
+"sinif": "KARA-ESKLAV",
+"f": "1000-01-01",
+"t": "1172-08-23",
+"km2": 11603.2,
+"merkez": [
+35.173,
+37.023
+],
+"uzaklik_km": 51.7,
+"kara_orani": 1.0,
+"kayit": 8,
+"gun": "1067-01-01",
+"yakin_ana": [
+33.254,
+37.748
+],
+"yakin_parca": [
+34.146,
+37.203
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S3-021",
+"onceki_hukum": {
+"sonuc": "DOGRULANAMADI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI-OLASI",
+"neden": "1067 icin Toros gecitlerinin sahibini dogrudan soyleyen okunmus bir kaynak yok. TDV Kilikya aramasi yalniz 969'da Bizans'in Kilikya'yi ele gecirdigini gosterdi; Selcuklu/Turkmen akinlari 1067 civarinda Kayseri-Konya cevresine ulasiyordu. Genel bilgi: bolge hala Bizans themalariydi, ancak okunmus kaynak yok.",
+"duzeltme": "",
+"onceki_kaynak": "TDV KILIKYA arama sonucu (islamansiklopedisi.org.tr/kilikya, yalniz arama ozet cumleleri); dogrudan makale bulunamadi",
+"onceki_durum": "bulunamadi",
+"onceki_okuma_kaniti": "https://islamansiklopedisi.org.tr/kilikya : arama ozetinde BAGRAS maddesi 969'da Kilikya'nin Bizans'ca alindigini soyluyor; 1067 icin ilgili cumle yok. Baska akademik kaynak (Beihammer, Belleten) PDF olarak acilamadi/metin cikarilamadi."
+}
+},
+{
+"devlet": "bizans",
+"ad": "Bizans",
+"sinif": "KARA-ESKLAV",
+"f": "1001-01-01",
+"t": "1373-01-01",
+"km2": 63365.0,
+"merkez": [
+23.339,
+43.15
+],
+"uzaklik_km": 69.0,
+"kara_orani": 1.0,
+"kayit": 7,
+"gun": "1014-01-01",
+"yakin_ana": [
+24.895,
+41.251
+],
+"yakin_parca": [
+24.14,
+41.503
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S3-009",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-YOK",
+"neden": "Roman-emperors (Loyola) sayfasi Bulgaristan'in 1018'de ilhak edildigini soyler; 1014'te bati Makedonya kaleleri Bulgar elindeydi (Skylitzes). Sofya'nin 1014-1018 sahibi sayfada yok; Britannica/diger ozetler Sofya'nin Bizans yonetimine 1018'de girdigini gosterir. TDV Bizans 1014 Kleidion'dan sonra Bulgar devletinin yikildigini ve ilhak edildigini yazar (1018 gunu vermez). 1014-01-01 icin Kuzeybati Bulgaristan parcasi Bizans degil Samuil devleti olmali.",
+"duzeltme": "Parca 1018'e kadar (veya en gec 1014 Temmuz Kleidion sonrasi kismen) Bulgar devletine verilmeli; Bizans donemi bu bolgede 1018'den baslatilmali.",
+"onceki_kaynak": "Loyola Univ. Chicago, De Imperatoribus Romanis, Basil II (https://roman-emperors.sites.luc.edu/basilii.htm); TDV BIZANS; WebSearch ozeti: Hupchick 2017 Springer (PDF 403)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "https://roman-emperors.sites.luc.edu/basilii.htm : Bulgaristan 1018'de ilhak edildi; 1014'te Berrhoia/Servia gibi bati Makedonya kaleleri Bulgar eline geri gecti; Sofya'nin 1014-1018 sahibi sayfada yer almiyor (yalniz 986 Sofya kusatmasi). TDV Bizans: 1014 sonrasi Bulgar devleti yikildi, topraklar ilhak edildi."
+}
+},
+{
+"devlet": "bizans",
+"ad": "Bizans",
+"sinif": "KARA-ESKLAV",
+"f": "1030-01-01",
+"t": "1087-01-01",
+"km2": 5259.5,
+"merkez": [
+38.995,
+37.441
+],
+"uzaklik_km": 111.8,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1085-01-01",
+"yakin_ana": [
+31.704,
+40.798
+],
+"yakin_parca": [
+38.596,
+37.502
+],
+"sahipler": {
+"buyuk-selcuklu": 3
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S2-026",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+"neden": "Arama sonucunda gorulen DergiPark/Belleten ozetlerine gore Suleymansah Antakya'ya Aralik 1084'te girdi, ic kale 12 Ocak 1085'te dustu; Filaretos o sirada Urfa'daydi ve 1086'da Melikshah Urfa'ya atama yapti. Filaretos Bizans adina vali olarak anilir ama 1071 sonrasi fiilen yari-bagimsizdi (Botaneiates 1078'de Antakya dukasi atadi). 1085'te Maras bolgesi Bizans parcasi olarak boyanmasi zayif: Selcuklu/Ermeni beylik hakimiyeti.",
+"duzeltme": "Bizans parcasi 1071-1078 sonrasi icin Filaretos (yari-bagimsiz Ermeni beyligi) olarak ayrilmali ya da en gec 1084'te bitirilmeli; 1085 Bizans etiketi kaldirilmali.",
+"onceki_kaynak": "WebSearch ozeti: DergiPark makale dosyalari 424107, 780857, 1214466 (metin cikarilamadi); Belleten 'Selcuklularin Anadolu'ya gelislerinden...' tam metin PDF 2028 (okunamadi, FlateDecode); TDV filareto",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "https://dergipark.org.tr/en/download/article-file/1214466 ve https://belleten.gov.tr/tam-metin-pdf/2028/tur : PDF metni cikarilamadi (sikistirilmis akis). TDV arama 'filaretos' sonuc vermedi. Tarihler yalniz arama ozetinden: Antakya 12 Aralik 1084 / ic kale 12 Ocak 1085; Suleyman'in olumu 5 Haziran 1086."
+}
+}
+]

@@ -1,0 +1,260 @@
+[
+{
+"devlet": "rusya",
+"ad": "Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1679-01-01",
+"t": "1844-01-01",
+"km2": 53893.3,
+"merkez": [
+134.234,
+54.493
+],
+"uzaklik_km": 920.3,
+"kara_orani": 0.56,
+"kayit": 1,
+"gun": "1792-01-01",
+"yakin_ana": [
+123.446,
+60.272
+],
+"yakin_parca": [
+132.111,
+54.278
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S3-011",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "EBSCO özeti: Okhotsk 1647'de kuruldu, Pasifik'in ana Rus limanı; Moskvitin 1639-41 Ulya yoluyla kıyıya ulaştı. 1792'de Okhotsk-Yakutsk yolu Rus idaresindeydi; parça 1679'dan itibaren Rus Udsk ostrogu çevresi olabilir (genel bilgi, okunmadı). Koridorun sahipsiz kalması atlas eksiği olasıdır. Hakemli sayfa bulunamadı, 1679/1792 için doğrudan kaynak yok.",
+"duzeltme": "Okhotsk-Yakutsk koridoruna Rusya eklenmeli; parça f=1679 için Udsk ostrogu kaynağı aranmalı.",
+"onceki_kaynak": "https://www.ebsco.com/research-starters/history/russian-explorations-17th-century (ozet); TDV 'Yakutlar' https://islamansiklopedisi.org.tr/yakutlar (Okhotsk geçmiyor)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "EBSCO sayfası okundu (research starter, okundu sayılmaz): Okhotsk 1647, Moskvitin 1639-41. TDV Yakutlar'da Okhotsk yok. Udsk 1679 doğrulanamadı."
+}
+},
+{
+"devlet": "rusya",
+"ad": "Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1869-01-01",
+"t": "1917-03-15",
+"km2": 10986.6,
+"merkez": [
+53.188,
+42.219
+],
+"uzaklik_km": 240.6,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1871-07-04",
+"yakin_ana": [
+55.098,
+44.495
+],
+"yakin_parca": [
+54.14,
+42.435
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S2-022",
+"onceki_hukum": {
+"sonuc": "DOGRULANAMADI",
+"alt": "PARCA-OLASI-KORIDOR-DOGRULANAMADI",
+"neden": "Önceki hüküm Krasnovodsk'u gerekçe gösteriyor ama Krasnovodsk (~52.9E 40N) bu parçanın (53.2E 42.2N, Mangışlak) dışındadır; gerekçe uyuşmuyor. TDV Hîve Hanlığı: Ruslar Güney Kazakistan'ı işgal edip Aral kuzey kıyısına indi ve Orenburg üssünden hareket etti; Mangışlak/Üstyurt'ün 1871'de Rus idaresindeki ayrıntısı okunamadı. Arama özetleri (okunmadı) Mangışlak'ta Rus kolonileri/kaleleri 1840-60'lar der; Üstyurt'ün Hîve iddiası altında olup olmadığı belirsiz. Genel bilgi: parça gerçek olma ihtimali",
+"duzeltme": "",
+"onceki_kaynak": "TDV İslâm Ansiklopedisi, HÎVE HANLIĞI https://islamansiklopedisi.org.tr/hive-hanligi ; arama özetleri (okunmadı): Mangystau/Russian conquest sayfaları",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "https://islamansiklopedisi.org.tr/hive-hanligi açıldı: 1839 Perovski seferi Üstyurt'te Beş-Tumak'ta yenildi, Orenburg'a çekildi; Ruslar Güney Kazakistan'ı işgal edip Aral kuzey kıyısına indi; Hîve 1873'te Rus vasalı oldu. Sayfa Krasnovodsk 1869'u, Mangışlak'ın 1871 idaresini ve Hazar doğu kıyısını söylemiyor. İkinci kaynak denemesi: dspace.spbu.ru PDF 404; uderbaeva PDF metni çıkarılamadı (sıkıştı"
+}
+},
+{
+"devlet": "safevi",
+"ad": "Safevî İran",
+"sinif": "DELIK",
+"f": "1503-01-01",
+"t": "1622-04-23",
+"km2": 2335.8,
+"merkez": [
+55.978,
+27.948
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1611-01-01",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S7-028",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "Olası ama tam doğrulanmadı: TDV Abbas I, Şah Abbas'ın Lâr ve Luristan'daki mahallî emirliklere son verdiğini söyler (tarihsiz); TDV Hürmüz, Portekiz işgalinin 1514'ten 23 Nisan 1622'ye sürdüğünü ve adadaki sultanın Portekiz vasalı olduğunu söyler. Delik kara içi (ada değil) ve Lâr 1601 (arama özeti) sonrası Safevî; Portekiz yalnız ada/kıyı kalelerinde. Hürmüz sultanlığının anakara iç kısmında nüfuzu 1611 için kaynaksız. Genel bilgi, durum ozet.",
+"duzeltme": "Delik Safevî'ye (Lâr/Fars) boyanmalı; Hürmüz adası ve kıyı noktası ayrı Portekiz/Hürmüz kaydı ise 1622'ye dek kalabilir.",
+"onceki_kaynak": "TDV HÜRMÜZ (İran) https://islamansiklopedisi.org.tr/hurmuz--iran ; TDV ABBAS I https://islamansiklopedisi.org.tr/abbas-i ; Iranica Allāhverdī Khan (403, okunamadı)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "TDV hurmuz--iran: 'Hürmüz, Portekizliler'in işgalinden 108 yıl sonra Şah I. Abbas zamanında geri alındı (23 Nisan 1622)'; 1514'te sultan Portekiz'e bağlandı. TDV abbas-i: Abbas Lâr ve Luristan emirliklerine son verdi (tarih yok), Bahreyn Allahverdi Han'ca fethedildi (tarih yok). Iranica ?p=8863/11717 403 verdi."
+}
+},
+{
+"devlet": "sasani",
+"ad": "Sâsânî İmparatorluğu",
+"sinif": "KARA-ESKLAV",
+"f": "0557-01-01",
+"t": "0651-01-01",
+"km2": 22792.0,
+"merkez": [
+66.032,
+36.86
+],
+"uzaklik_km": 39.0,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "0614-01-01",
+"yakin_ana": [
+64.405,
+37.85
+],
+"yakin_parca": [
+64.845,
+37.899
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S7-016",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-614-BELIRSIZ",
+"neden": "TDV BELH: Sâsânîler döneminde (226-651) Horasan merzübânlarından biri burada otururdu. Akademik bir bölüm özeti (Cambridge, kitap/yazar kimliği okunmadı): Eftalit devleti 560'ta yıkıldıktan sonra Toharistan Sâsânî'ye düştü, ama Sâsânî hâkimiyeti 'yalnız birkaç on yıl' sürdü; Hürmüz IV (579-90) sikkeleri Hulm/Semerkant'ta. 614 için doğrudan kanıt yok; koridor 39 km, parça fiilen ana gövdeye bitişik, ayrı sorun değil. Atlas 557-651 boyunca sürekli gösteriyorsa 600 sonrası için Köktürk/Toharistan Y",
+"duzeltme": "Belh parçası için 614 civarı hâkimiyet ikinci kaynakla (Zeev Rubin/Bosworth, Iranica 'Balkh' vb.) teyit edilmeden değişiklik önerilmez; yalnız 560-~600 desteklenir.",
+"onceki_kaynak": "TDV BELH https://islamansiklopedisi.org.tr/belh ; Cambridge Core book part CBO9781474400305A019 (başlık/yazar okunmadı) https://www.cambridge.org/core/product/identifier/CBO9781474400305A019/type/BOOK",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "TDV belh: Sâsânîler döneminde (226-651) merzübân otururdu; 614 tarihi yok. Cambridge bölüm girişi: 560'tan sonra Toharistan Sâsânî'ye düştü, hâkimiyet birkaç on yıl sürdü; 614 söylenmiyor. Arama özetleri (Wikipedia yansıları, kaynak sayılmaz): Oxus sınırı 571, Sâsânî zaferi 588-89."
+}
+},
+{
+"devlet": "sovyet-rusya",
+"ad": "Sovyet Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1917-11-07",
+"t": "2000-12-31",
+"km2": 1875.5,
+"merkez": [
+137.717,
+54.939
+],
+"uzaklik_km": 507.8,
+"kara_orani": 0.52,
+"kayit": 1,
+"gun": "1991-09-09",
+"yakin_ana": [
+129.785,
+53.426
+],
+"yakin_parca": [
+137.221,
+54.777
+],
+"sahipler": {
+"sovyet-rusya": 5
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-029",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "1991-09-09'da SSCB bütün Uzak Doğu'yu (Habarovsk, Magadan) yönetiyordu; SSCB Aralık 1991'e dek sürdü (TDV: 1922-1991). Kayıtta 'sovyet-rusya' sahibi 5 nokta bile var, yani 'sahipsiz koridor' hükmü atlasın iç tutarsızlığına işaret eder (yerleşim eksik/dönem kopuk). Habarovsk/Ohotsk idari ayrıntısı kaynaktan okunamadı; genel bilgi.",
+"duzeltme": "Ohotsk kıyı şeridine Sovyet sahipli yerleşim/dönem eklenmeli ya da mevcut Sovyet-Rusya noktalarının petekleri koridoru kapatmalı; sahiplerin neden boşluk bıraktığı motor tarafında incelenmeli.",
+"onceki_kaynak": "TDV SOVYETLER BİRLİĞİ https://islamansiklopedisi.org.tr/sovyetler-birligi ; arama özeti (okunmadı): Magadan Oblastı",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "TDV sovyetler-birligi: '1922-1991 yılları arasında varlığını sürdüren sosyalist cumhuriyetler birliği'; Uzak Doğu bölgelerini ya da Aralık 1991'i adıyla söylemiyor."
+}
+},
+{
+"devlet": "sovyet-rusya",
+"ad": "Sovyet Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1917-11-07",
+"t": "2000-12-31",
+"km2": 224.2,
+"merkez": [
+161.307,
+69.106
+],
+"uzaklik_km": 2354.6,
+"kara_orani": 0.52,
+"kayit": 3,
+"gun": "1991-10-18",
+"yakin_ana": [
+129.478,
+54.127
+],
+"yakin_parca": [
+161.137,
+69.085
+],
+"sahipler": {
+"sovyet-rusya": 3
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-033",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Çukotka 1923'ten beri Sovyet idaresinde (Études/Inuit 2007 makalesi okundu: 'Soviet authority was established in Chukotka in 1923'); 1953'ten Magadan Oblastı'na bağlı, 1991-92'de Rusya Federasyonu öznesi olarak ayrıldı (arama özeti, okunmadı). 1991-10-18'de bölge hâlâ SSCB. Atlasın 3 Sovyet noktası var ama ana gövdeyle koridor boş; yerleşim eksiği.",
+"duzeltme": "Kolıma-Çukotka hattına Sovyet sahipli yerleşim/dönem eklenmeli; koridor Sovyet-Rusya olmalı.",
+"onceki_kaynak": "Études/Inuit/Studies 31(1-2) 2007 makalesi https://erudit.org/fr/revue/etudinuit/2007/v31/n1-2/019735ar.html ; TDV SOVYETLER BİRLİĞİ",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "erudit etudinuit 2007 v31: 'Soviet authority was established in Chukotka in 1923', 'crash of the Soviet system'; 1991 tarihi ve Magadan bağı sayfada yok. TDV 1922-1991."
+}
+},
+{
+"devlet": "timurlu",
+"ad": "Timurlu valiliği",
+"sinif": "DELIK",
+"f": "1387-11-01",
+"t": "1405-01-01",
+"km2": 10899.2,
+"merkez": [
+47.466,
+34.982
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1404-03-01",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S3-022",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "Olası ama 1404 için doğrudan kanıt yok: TDV Timur 1393'te Luristan yoluyla Şîraz'a varıp Muzafferîler'i bitirdi; TDV Şahruh 1413-14'te Luristan'ı Baykara'ya, İsfahan'ı Rüstem'e verdi (Timurlu iç idare); TDV Karakoyunlular Timur'un Musul'u Pîr Hasan oğluna verdiğini söyler. Batı İran'ın 1404'te Timur'un (Mîrânşah/torunlar) elinde olması en makul; sahipsiz/ayrı güç kanıtı yok. Hemedan'ı adıyla söyleyen kaynak okunamadı.",
+"duzeltme": "Deliği 1387-1405 Timurlu'ya bağla; Hemedan/Kirmanşah için ikinci kaynak aranmalı.",
+"onceki_kaynak": "TDV TİMUR https://islamansiklopedisi.org.tr/timur ; TDV ŞAHRUH https://islamansiklopedisi.org.tr/sahruh ; TDV KARAKOYUNLULAR https://islamansiklopedisi.org.tr/karakoyunlular",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "timur: 1393 Luristan yoluyla Şîraz, 1399-1404 yedi yıllık sefer; sahruh: 1413-14 Irak-ı Acem/Luristan paylaşımı; karakoyunlular: Musul Timur'un verdiği Hüseyin'de. Hemedan/Kirmanşah/1404 için sayfa bilgi vermiyor."
+}
+}
+]

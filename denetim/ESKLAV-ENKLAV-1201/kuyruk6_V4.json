@@ -1,0 +1,270 @@
+[
+{
+"devlet": "ingiltere",
+"ad": "Britanya",
+"sinif": "KARA-ESKLAV",
+"f": "1855-01-01",
+"t": "1859-06-06",
+"km2": 56412.1,
+"merkez": [
+150.138,
+-23.636
+],
+"uzaklik_km": 174.0,
+"kara_orani": 1.0,
+"kayit": 2,
+"gun": "1855-01-01",
+"yakin_ana": [
+152.448,
+-25.996
+],
+"yakin_parca": [
+151.752,
+-24.554
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-010",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "DENIZASIRI-KORIDOR-ANLAMSIZ",
+"neden": "Bolge 1854'te NSW'nin Port Curtis ve Leichhardt bolgeleri olarak ilan edilmis (NSW = Britanya); Queensland 1859'da ayrilir (Letters Patent 6 Haz, ilan 10 Ara 1859). Atlas f=1855 t=1859-06-06 uyumlu.",
+"onceki_kaynak": "WebSearch ozeti: Wikipedia Rockhampton/Separation_of_Queensland; qld.gov.au; Britannica sayfasi 403 verdi",
+"onceki_durum": "ozet"
+}
+},
+{
+"devlet": "ingiltere",
+"ad": "Britanya",
+"sinif": "KARA-ESKLAV",
+"f": "1884-07-18",
+"t": "1960-06-26",
+"km2": 190433.8,
+"merkez": [
+46.124,
+9.588
+],
+"uzaklik_km": 3710.6,
+"kara_orani": 0.72,
+"kayit": 3,
+"gun": "1884-07-18",
+"yakin_ana": [
+32.052,
+-27.295
+],
+"yakin_parca": [
+45.836,
+7.595
+],
+"sahipler": {
+"umman-zengibar": 1,
+"somali": 1,
+"portekiz-mozambik": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S4-003",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "DENIZASIRI-KORIDOR-ANLAMSIZ",
+"neden": "Britanya 1884'te kuzey Somali kiyisini devraldi, 1887 himaye, 1888 Fransa siniri, 1894/1897 Habesistan siniri; 1960'ta sona erer. Koridor sahipleri tarihe uygun.",
+"onceki_kaynak": "WebSearch ozeti: worldhistory.org/British_Somaliland (403 verdi); Wikipedia British_Somaliland",
+"onceki_durum": "ozet"
+}
+},
+{
+"devlet": "ingiltere",
+"ad": "Britanya",
+"sinif": "KARA-ESKLAV",
+"f": "1901-01-01",
+"t": "1962-10-09",
+"km2": 11509.0,
+"merkez": [
+33.466,
+0.785
+],
+"uzaklik_km": 2234.8,
+"kara_orani": 0.68,
+"kayit": 2,
+"gun": "1901-10-25",
+"yakin_ana": [
+32.88,
+-20.133
+],
+"yakin_parca": [
+33.818,
+0.149
+],
+"sahipler": {
+"alman-dogu-afrikasi": 2,
+"ingiltere": 2,
+"portekiz-mozambik": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S4-021",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "DENIZASIRI-KORIDOR-ANLAMSIZ",
+"neden": "Uganda 9 Ekim 1962'de bagimsiz (atlas t ile birebir); 1894'ten beri protektora.",
+"onceki_kaynak": "Wikipedia Uganda_Protectorate (ipucu)",
+"onceki_durum": "ozet"
+}
+},
+{
+"devlet": "ingiltere",
+"ad": "Britanya",
+"sinif": "KARA-ESKLAV",
+"f": "1922-12-06",
+"t": "2000-12-31",
+"km2": 15419.6,
+"merkez": [
+-6.813,
+54.667
+],
+"uzaklik_km": 6713.2,
+"kara_orani": 0.76,
+"kayit": 2,
+"gun": "1963-09-16",
+"yakin_ana": [
+21.942,
+-12.191
+],
+"yakin_parca": [
+-6.039,
+54.031
+],
+"sahipler": {
+"kongo-kinsasa": 1,
+"nijerya": 1,
+"kamerun": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-019",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "DENIZASIRI-KORIDOR-ANLAMSIZ",
+"neden": "Irlanda Serbest Devleti ayrilinca Kuzey Irlanda Britanya'da kalir; deniz asiri enklav.",
+"onceki_kaynak": "Genel bilgi; arama yapilmadi",
+"onceki_durum": "denenmedi"
+}
+},
+{
+"devlet": "ispanya",
+"ad": "İspanya",
+"sinif": "KARA-ESKLAV",
+"f": "1573-01-01",
+"t": "1898-08-13",
+"km2": 10535.6,
+"merkez": [
+124.996,
+12.037
+],
+"uzaklik_km": 12297.0,
+"kara_orani": 0.52,
+"kayit": 3,
+"gun": "1762-01-01",
+"yakin_ana": [
+-54.345,
+-27.062
+],
+"yakin_parca": [
+124.271,
+12.532
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S5-022",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "DENIZASIRI-KORIDOR-ANLAMSIZ",
+"neden": "Filipinler 1762'de Ispanyol; Britanya isgali yalniz Manila-Cavite ile sinirli, Samar Ispanyol kaldi (genel bilgi + kaynak cercevesi). Deniz asiri.",
+"onceki_kaynak": "https://www.cambridge.org/core/product/455FADCE6A78311CF5C7223863CE10C4 (Cambridge makalesi, Seven Years War Indo-Pacific); WebSearch Filipinler 1762",
+"onceki_durum": "ozet"
+}
+},
+{
+"devlet": "ispanya",
+"ad": "İspanya",
+"sinif": "KARA-ESKLAV",
+"f": "1581-01-01",
+"t": "1898-08-13",
+"km2": 215.6,
+"merkez": [
+121.459,
+19.337
+],
+"uzaklik_km": 11561.3,
+"kara_orani": 0.68,
+"kayit": 2,
+"gun": "1824-12-09",
+"yakin_ana": [
+-58.245,
+-19.249
+],
+"yakin_parca": [
+121.345,
+19.369
+],
+"sahipler": {
+"buganda": 1,
+"siyam-chakri": 1,
+"ingiliz-hindistani": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S7-033",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "DENIZASIRI-KORIDOR-ANLAMSIZ",
+"neden": "Kuzey Luzon 1824'te Ispanyol; deniz asiri. Sahipler listesindeki Buganda/Siyam/Ingiliz Hindistani bu bolgede anlamsiz, atlas yerlesim sahipligi gurultusu olabilir.",
+"onceki_kaynak": "https://www.cambridge.org/core/product/455FADCE6A78311CF5C7223863CE10C4",
+"onceki_durum": "ozet"
+}
+},
+{
+"devlet": "ispanya",
+"ad": "İspanya",
+"sinif": "KARA-ESKLAV",
+"f": "1592-01-01",
+"t": "1717-05-27",
+"km2": 4827.4,
+"merkez": [
+-61.28,
+10.433
+],
+"uzaklik_km": 3699.4,
+"kara_orani": 0.64,
+"kayit": 1,
+"gun": "1685-01-01",
+"yakin_ana": [
+-7.555,
+37.248
+],
+"yakin_parca": [
+-60.903,
+10.839
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-026",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "DENIZASIRI-KORIDOR-ANLAMSIZ",
+"neden": "Trinidad Mayis 1592'de San Jose de Oruna ile kuruldu, 18 Subat 1797'ye dek Ispanyol; deniz asiri.",
+"onceki_kaynak": "WebSearch Trinidad (Newson 1976 Aboriginal and Spanish Colonial Trinidad atfi; sidestone.com acik erisim cilt aday)",
+"onceki_durum": "ozet"
+}
+}
+]

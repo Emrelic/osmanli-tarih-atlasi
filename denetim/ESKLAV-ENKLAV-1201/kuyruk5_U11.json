@@ -1,0 +1,263 @@
+[
+{
+"devlet": "qing-hanedani",
+"ad": "Qing Hanedanı (Mançu)",
+"sinif": "DELIK",
+"f": "1645-06-08",
+"t": "1912-02-12",
+"km2": 62708.9,
+"merkez": [
+114.39,
+32.226
+],
+"uzaklik_km": 1000000000.0,
+"kara_orani": 1.0,
+"kayit": 2,
+"gun": "1645-06-08",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S6-009",
+"onceki_hukum": {
+"sonuc": "DOGRULANAMADI",
+"alt": "DELIK-MUHTEMELEN-ATLAS-EKSIGI",
+"neden": "Arama sonuçları Dodo'nun 1645 güney seferini, Yangzhou'nun Mayıs'ta, Nanjing'in 8 Haziran 1645'te (diğer kaynak 6 Haziran) düştüğünü veriyor. Henan'ın o tarihte Qing ya da Güney Ming elinde olduğuna dair doğrudan kaynak okunamadı; kuzey Henan'ın 1645 başında Qing eline geçtiği genel bilgidir, güney Henan (Xinyang) belirsiz.",
+"duzeltme": "Qing fetih takvimi (Henan/Huai) kaynaklı bulunmalı; bulunana kadar delik beyanlı kalmalı.",
+"onceki_kaynak": "Britannica 'Yangzhou Massacre'; Wikipedia Hongguang Emperor (yalnız arama özeti); Henan için kaynak bulunamadı",
+"onceki_durum": "bulunamadi",
+"onceki_okuma_kaniti": "WebSearch: 1645 Mayıs'ta Yangzhou, 8 Haziran'da Nanjing teslim. Bu özetler Henan'ı söylemiyor; Xinyang/Zhumadian için akademik sayfa açılmadı."
+}
+},
+{
+"devlet": "qing-hanedani",
+"ad": "Qing Hanedanı (Mançu)",
+"sinif": "KARA-ESKLAV",
+"f": "1653-01-01",
+"t": "1860-11-14",
+"km2": 91822.1,
+"merkez": [
+134.998,
+48.479
+],
+"uzaklik_km": 290.2,
+"kara_orani": 0.88,
+"kayit": 3,
+"gun": "1755-01-01",
+"yakin_ana": [
+131.477,
+47.141
+],
+"yakin_parca": [
+132.696,
+48.047
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S1-006",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Vikipedi Ning'an maddesine göre Ningguta Yarbay-Vali'si Japon Denizi'ne kadar uzanan bölgenin en üst resmî makamıydı (Tunguz halkları, Nanai). Bu, 1755'te Ningguta ile parça arasının Qing idare alanı sayıldığını destekler ama fiilî kontrol düzeyi (haraç/kayıt) bu kaynakta anlatılmıyor. Akademik kaynak okunamadı.",
+"duzeltme": "Ningguta-Ussuri koridoru Qing'e boyanabilir, 'fiilî değil haraç/kayıt düzeyi' beyanıyla.",
+"onceki_kaynak": "Wikipedia 'Ning'an' (yalnız ipucu); Elliott & Chia 'Limits of Tartary' (Harvard, 403, okunamadı)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Wikipedia Ning'an sayfası WebFetch ile açıldı: 1652 Ningguta garnizonu, 1662 askerî vali, 1676 vali Jilin'e taşındı, yarbay-vali Ningguta'da kaldı; bölgenin doğuda Japon Denizi'ne uzandığı. Vikipedi olduğu için okundu sayılmaz. Harvard Elliott PDF'i 403."
+}
+},
+{
+"devlet": "qing-hanedani",
+"ad": "Qing Hanedanı (Mançu)",
+"sinif": "KARA-ESKLAV",
+"f": "1653-01-01",
+"t": "1860-11-14",
+"km2": 30227.2,
+"merkez": [
+139.486,
+49.189
+],
+"uzaklik_km": 1244.6,
+"kara_orani": 0.76,
+"kayit": 1,
+"gun": "1715-01-01",
+"yakin_ana": [
+131.674,
+46.877
+],
+"yakin_parca": [
+138.277,
+48.973
+],
+"sahipler": {
+"qing-hanedani": 5
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S1-015",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-NOMINAL",
+"neden": "Ningguta yarbay-valisi bölgenin Japon Denizi'ne kadarını yöneten en üst makam sayılıyor (Vikipedi Ning'an). Aynı kaynak Primorye'nin Jilin genel-valiliğine bağlandığını ve Ningguta'dan denetlendiğini söylüyor. 1715'te kıyıda fiilî garnizon olup olmadığı okunamadı. Önceki 'nominal/haraç' hükmü doğrulanamadı.",
+"duzeltme": "Kıyı parçası nominal/haraç beyanlı kalmalı; koridora Qing yerleşimi eklemek için Ningguta-kıyı kaynağı bulunmalı.",
+"onceki_kaynak": "Wikipedia 'Ning'an' (ipucu); Harvard Elliott PDF 403",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Wikipedia Ning'an: doğuda Japon Denizi'ne uzanan bölgenin en üst resmî makamı Ningguta. 1715 için kayda özgü bir cümle yok; kıyıda garnizon bilgisi bulunamadı."
+}
+},
+{
+"devlet": "qing-hanedani",
+"ad": "Qing Hanedanı (Mançu)",
+"sinif": "KARA-ESKLAV",
+"f": "1653-01-01",
+"t": "1860-11-14",
+"km2": 154.4,
+"merkez": [
+137.029,
+50.227
+],
+"uzaklik_km": 1210.7,
+"kara_orani": 0.88,
+"kayit": 3,
+"gun": "1858-05-17",
+"yakin_ana": [
+131.632,
+46.964
+],
+"yakin_parca": [
+136.847,
+50.032
+],
+"sahipler": {
+"rusya": 3,
+"qing-hanedani": 2
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S5-034",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "PARCA-VAR-ONCEKI-HUKUM-CURUTULDU",
+"neden": "Aigun Antlaşması 28 Mayıs 1858'de Amur'un sol kıyısını Rusya'ya verdi ama Qing sarayı onaylamayı reddetti. Ussuri-deniz arası (parçanın yeri, 50,2K 137D) ortak idare idi ve Rusya'ya ancak 14 Kasım 1860 Pekin Sözleşmesi ile geçti. Bu, atlasın parça bitişi 1860-11-14 ile uyumlu; önceki hüküm (1858-05-28'de bitmeli) büyük olasılıkla yanlış. Not: nokta Aigun'un devrettiği sol kıyı değil, Ussuri-deniz bölgesi.",
+"duzeltme": "",
+"onceki_kaynak": "Britannica 'Treaty of Peking' (arama özeti); Wikipedia 'Treaty of Aigun' (ipucu); tapatalk forumu kullanılmadı",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "WebSearch özetleri: Aigun 28 Mayıs 1858, Qing onaylamadı; 1860 Pekin Sözleşmesi Ussuri doğusunu Rusya'ya verdi, 14 Kasım 1860. Sayfaların kendisi WebFetch ile okunmadı; kıyı konumu benim koordinat yorumumdur, hakemli kaynakla teyit edilmedi."
+}
+},
+{
+"devlet": "qing-hanedani",
+"ad": "Qing Hanedanı (Mançu)",
+"sinif": "KARA-ESKLAV",
+"f": "1653-01-01",
+"t": "1912-02-12",
+"km2": 114799.7,
+"merkez": [
+130.106,
+44.056
+],
+"uzaklik_km": 210.9,
+"kara_orani": 1.0,
+"kayit": 2,
+"gun": "1658-01-01",
+"yakin_ana": [
+125.005,
+42.652
+],
+"yakin_parca": [
+127.295,
+43.548
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S7-004",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Wikipedia Ning'an: Ningguta'da 1652'de garnizon, Haziran 1653'te yarbay-vali, 1658'de Sarhuda Ningguta'dan Hurka ve Sungari ile inip Rus Cossack filosunu yendi; yani 1658'de Ningguta Qing karargâhıydı ve çevresi Qing idaresindeydi. Parça ile Jilin arası sahipsiz olamaz. Akademik kaynak okunamadı.",
+"duzeltme": "Jilin-Ningguta-Mudanjiang koridoruna Qing yerleşimi/dönemi eklenmeli.",
+"onceki_kaynak": "Wikipedia 'Ning'an' (ipucu, okundu sayılmaz); Toyo Bunko Memoirs 68 (yönlendirme, açılmadı)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Wikipedia Ning'an sayfası WebFetch ile açıldı: 1652 garnizon, 1658 Sarhuda zaferi, 1662 askerî vali. Vikipedi; ikinci bağımsız akademik kaynak bulunamadı."
+}
+},
+{
+"devlet": "qing-hanedani",
+"ad": "Qing Hanedanı (Mançu)",
+"sinif": "KARA-ESKLAV",
+"f": "1676-04-05",
+"t": "1676-10-01",
+"km2": 70575.2,
+"merkez": [
+114.536,
+25.249
+],
+"uzaklik_km": 85.7,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1676-04-05",
+"yakin_ana": [
+116.505,
+27.245
+],
+"yakin_parca": [
+116.251,
+26.505
+],
+"sahipler": {
+"san-fan": 3
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S7-008",
+"onceki_hukum": {
+"sonuc": "DOGRULANAMADI",
+"alt": "PARCA-VAR-KORIDOR-SAHIBI-SAN-FAN",
+"neden": "Arama: Mart-Nisan 1676'da Jiangxi'ye Shang Zhixin'in güney (Guangdong) birlikleri girmişti; Wang Fuchen kuzeybatıda; Ganzhou 1676'da kimdeydi kaynak bulunamadı. Qing parçasının varlığı ve koridor sahibi (San-fan) doğrulanamadı. Önceki hüküm de doğrulanamadı.",
+"duzeltme": "",
+"onceki_kaynak": "Wikipedia 'Revolt of the Three Feudatories' (ipucu; Ganzhou geçmiyor, Spence 1991 pp. 56 ff. atfı); EBSCO research starter (okundu sayılmaz)",
+"onceki_durum": "bulunamadi",
+"onceki_okuma_kaniti": "Wikipedia Üç Feodal İsyanı sayfası WebFetch ile açıldı: 1676'da Shang Zhixin Guangdong'u elinde tutup Jiangxi'ye asker gönderdi; Ganzhou veya güney Jiangxi sahibi hakkında cümle yok. Ayrı WebSearch Ganzhou için sonuç vermedi."
+}
+},
+{
+"devlet": "roma-imp",
+"ad": "Roma İmparatorluğu (Prinkipat-Dominat, birleşik)",
+"sinif": "DELIK",
+"f": "-0014-01-01",
+"t": "0395-01-17",
+"km2": 7951.7,
+"merkez": [
+5.376,
+47.227
+],
+"uzaklik_km": 1000000000.0,
+"kara_orani": 1.0,
+"kayit": 2,
+"gun": "0355-01-01",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S1-025",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "Vesontio Diocletianus sonrası Maxima Sequanorum metropolisi; 355'te Roma eyaletinin içinde, sahipsiz delik olamaz. Bu hüküm genel bilgi + arama özetidir; Leiza sayfası yalnız 2. yy'a kadar anlatıyor, HLS 403 verdi.",
+"duzeltme": "Delik Roma'ya boyanmalı (Vesontio/Maxima Sequanorum yerleşimi eklenmeli ya da komşu petekler Roma'ya).",
+"onceki_kaynak": "https://www1.leiza.de/transformation/deutschland/staedteobergermanienbilder/besancon/besanconvesontio_engl.htm (4. yy'ı kapsamıyor); https://hls-dhs-dss.ch/fr/articles/008422/2009-10-29/ (403); arama ",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Leiza sayfası açıldı: yalnız 2. yy sonu terk/gerileme anlatıyor, 4. yy'a değinmiyor. HLS Besançon 403 verdi (okunamadi). 4. yy Maxima Sequanorum başkenti bilgisi yalnız arama özetlerinde ve genel bilgide."
+}
+}
+]

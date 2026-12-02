@@ -1,0 +1,195 @@
+[
+{
+"devlet": "portekiz",
+"ad": "Portekiz",
+"sinif": "KARA-ESKLAV",
+"f": "1521-01-01",
+"t": "1524-01-01",
+"km2": 11085.4,
+"merkez": [
+96.994,
+4.881
+],
+"uzaklik_km": 11280.8,
+"kara_orani": 0.56,
+"kayit": 1,
+"gun": "1521-01-01",
+"yakin_ana": [
+-7.095,
+38.049
+],
+"yakin_parca": [
+96.145,
+5.251
+],
+"sahipler": {
+"kanem-bornu": 1,
+"zeyyani": 1,
+"OSMANLI": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-021",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "DENIZASIRI-KORIDOR-ANLAMSIZ",
+"neden": "Portekiz Pasai kalesi 1521-1524 (genel bilgi); dönem uyumlu. Atlas sahipleri arasındaki OSMANLI girdisi şüpheli.",
+"onceki_kaynak": "genel bilgi",
+"onceki_durum": "denenmedi"
+}
+},
+{
+"devlet": "portekiz",
+"ad": "Portekiz",
+"sinif": "KARA-ESKLAV",
+"f": "1554-01-01",
+"t": "1622-04-23",
+"km2": 2889.3,
+"merkez": [
+79.652,
+10.6
+],
+"uzaklik_km": 9267.6,
+"kara_orani": 0.76,
+"kayit": 1,
+"gun": "1580-01-01",
+"yakin_ana": [
+-7.095,
+38.049
+],
+"yakin_parca": [
+79.445,
+10.901
+],
+"sahipler": {
+"OSMANLI": 3
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S7-027",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "DENIZASIRI-KORIDOR-ANLAMSIZ",
+"neden": "Portekiz Nagapattinam'da 1554 civarında vardı, 1658'de Hollanda aldı (genel bilgi); atlas t=1622 erken görünüyor. Sahipler listesindeki OSMANLI de şüpheli.",
+"onceki_kaynak": "genel bilgi",
+"onceki_durum": "denenmedi"
+}
+},
+{
+"devlet": "portekiz",
+"ad": "Portekiz",
+"sinif": "KARA-ESKLAV",
+"f": "1580-01-01",
+"t": "1632-06-24",
+"km2": 203.6,
+"merkez": [
+88.365,
+22.91
+],
+"uzaklik_km": 9127.8,
+"kara_orani": 0.64,
+"kayit": 1,
+"gun": "1627-01-01",
+"yakin_ana": [
+41.806,
+-1.319
+],
+"yakin_parca": [
+88.3,
+22.852
+],
+"sahipler": {
+"bicapur": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S2-034",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "DENIZASIRI-KORIDOR-ANLAMSIZ",
+"neden": "Portekiz Hugli'si 1632'de Şah Cihan tarafından alındı (t=1632-06-24 uyumlu; genel bilgi).",
+"onceki_kaynak": "genel bilgi",
+"onceki_durum": "denenmedi"
+}
+},
+{
+"devlet": "portekiz",
+"ad": "Portekiz",
+"sinif": "KARA-ESKLAV",
+"f": "1588-01-01",
+"t": "1879-01-01",
+"km2": 48391.8,
+"merkez": [
+-15.116,
+12.217
+],
+"uzaklik_km": 2683.2,
+"kara_orani": 0.76,
+"kayit": 7,
+"gun": "1809-01-14",
+"yakin_ana": [
+-8.947,
+37.003
+],
+"yakin_parca": [
+-14.632,
+13.297
+],
+"sahipler": {
+"fas": 1,
+"futa-toro": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S5-012",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "DENIZASIRI-KORIDOR-ANLAMSIZ",
+"neden": "Cacheu 1588'de kuruldu; Gine ayrı koloni 1879 (genel bilgi); dönem uyumlu.",
+"onceki_kaynak": "genel bilgi",
+"onceki_durum": "denenmedi"
+}
+},
+{
+"devlet": "roma-imp",
+"ad": "Roma İmparatorluğu (Prinkipat-Dominat, birleşik)",
+"sinif": "KARA-ESKLAV",
+"f": "-0014-01-01",
+"t": "0395-01-17",
+"km2": 315.7,
+"merkez": [
+26.482,
+39.09
+],
+"uzaklik_km": 968.3,
+"kara_orani": 0.6,
+"kayit": 1,
+"gun": "0356-01-01",
+"yakin_ana": [
+26.199,
+40.051
+],
+"yakin_parca": [
+26.408,
+39.262
+],
+"sahipler": {
+"roma-imp": 5
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S2-033",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "DENIZASIRI-KORIDOR-ANLAMSIZ",
+"neden": "Ada/kıyı parçası; sahipler Roma. Kara koridoru anlamsız.",
+"onceki_kaynak": "",
+"onceki_durum": "denenmedi"
+}
+}
+]

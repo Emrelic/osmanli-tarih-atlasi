@@ -1,0 +1,260 @@
+[
+{
+"devlet": "akkoyunlu",
+"ad": "Akkoyunlular",
+"sinif": "DELIK",
+"f": "1469-01-01",
+"t": "1503-01-01",
+"km2": 2335.8,
+"merkez": [
+55.978,
+27.948
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1502-01-01",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S5-028",
+"onceki_hukum": {
+"sonuc": "DOGRULANAMADI",
+"alt": "DELIK-BELIRSIZ",
+"neden": "Delik Fars/Kirman ic bolgesi degil, Hurmuz (Ormus) krallik kiyisidir. TDV Akkoyunlular maddesi Kirman'in 1469'da alindigini, Irak-i Acem/Kirman/Fars'in 1500'de Murad'a kaldigini ve 1503'te Safevi Sah Ismail'in Murad'i yendigini soyler; Hurmuz'e ya da Basra Korfezi hakimiyetine hic deginmez. TDV Hurmuz (ada) maddesi Hurmuz sultaninin Iran'in vasali oldugunu soyler (Safevi donemi icin; Akkoyunlular ve Timurlular maddede gecmiyor), Portekiz 1507-1514. Delik sahibi bu nedenle 'Akkoyunlu' olmayabilir",
+"duzeltme": "1469-1503 Akkoyunlu icin bu delik 'Akkoyunlu ic bolge' diye doldurulmamali; Hurmuz Krallik kiyi petegi (vasal-beyanli, sahibi Hurmuz) tanimlanmali ya da Akkoyunlu kaydi bu kiyidan geri cekilmeli. Hurm",
+"onceki_kaynak": "TDV Islam Ansiklopedisi 'Akkoyunlular' (https://islamansiklopedisi.org.tr/akkoyunlular); TDV 'Hurmuz' (ada) maddesi (https://islamansiklopedisi.org.tr/hurmuz--iran); Iranica 'Hormuz II' 403",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "TDV Akkoyunlular acildi: Kirman 1469, Fars 1497-1500 Murad, 1503 Safevi yenilgisi; Hurmuz gecmiyor. TDV hurmuz--iran acildi: sultan Iran vasali (Safevi cagi), 1507 ve 1514 Albuquerque; Akkoyunlu gecmiyor. Iranica 403. DergiPark 5017174 PDF okunamadi."
+}
+},
+{
+"devlet": "almanya",
+"ad": "Kutsal Roma / Almanya",
+"sinif": "KARA-ESKLAV",
+"f": "0962-02-02",
+"t": "1098-01-01",
+"km2": 4232.0,
+"merkez": [
+9.105,
+47.612
+],
+"uzaklik_km": 48.5,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1051-01-01",
+"yakin_ana": [
+8.123,
+48.04
+],
+"yakin_parca": [
+8.595,
+47.901
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S3-027",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Konstanz piskoposlugu Svabya'nin merkezi; Svabya dukaligi 1051'de Reich icindeydi: NDB'ye gore Heinrich III 1048'de Ulm'daki Landtag'da Otto III'e (1048-1057) dukaligi verdi ve imparator orada 'vieles selbst anordnete'. Dolayisiyla Bodensee parcasi gercek Alman Krallik toprag; Kara Orman-Ust Ren koridorunun sahipsiz birakilmasi atlas eksigi (genel bilgi: ayni Svabya). NDB metni Bodensee/Konstanz'i ayrica anmadi; HLS Svabya 403 verdi.",
+"duzeltme": "1051 civarinda Oberrhein/Kara Orman-Hochrhein koridoruna Svabya/Almanya sahipli yerlesim ya da donem eklenmeli; ayrica Bodensee parcasi (Konstanz) icin Svabya yerlesimi dogrulanmali.",
+"onceki_kaynak": "Deutsche Biographie (NDB), 'Otto III. Herzog von Schwaben', https://www.deutsche-biographie.de/sfz74192.html; HLS Schwaben 403; Heidelberg Maissen 2009 (Anubis engeli)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "NDB sfz74192 acildi: Otto III Schweinfurt 1048-1057 Svabya dugu, Ulm Landtag, imparator Svabya'da kendisi duzenleme yapar; Bodensee/Konstanz gecmiyor. HLS 403; Heidelberg 11754 Anubis ile engelli; BLB Buhlmann PDF okunamadi."
+}
+},
+{
+"devlet": "almanya",
+"ad": "Kutsal Roma / Almanya",
+"sinif": "DELIK",
+"f": "0962-02-02",
+"t": "1945-04-27",
+"km2": 24088.2,
+"merkez": [
+8.551,
+48.787
+],
+"uzaklik_km": 1000000000.0,
+"kara_orani": 1.0,
+"kayit": 6,
+"gun": "1276-11-21",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S5-016",
+"onceki_hukum": {
+"sonuc": "DOGRULANAMADI",
+"alt": "DELIK-ATLAS-EKSIGI-GENEL-BILGI",
+"neden": "1276'da bu bolge Baden Markgraflarinin (Hermann/Rudolf I) elindeydi ve Reich icindeydi (aramada Kral Rudolf'un 1276 duzenlemesine atifla Hermann Baden Herrenalb vakfi; Landvogtei Ortenau Reich kurumu). Bunun disinda 1276 icin okunabilir akademik metin bulunamadi: leo-bw WUB-4731 ve BLB PDF'leri sikistirilmis, okunamadi. Delik sahipsiz olamaz (Reich/Baden) - genel bilgi.",
+"duzeltme": "962-1945 delik: Karlsruhe-Kara Orman'a Baden (Reich) sahipli yerlesim/donem eklenmeli; 1276'da Markgrafschaft Baden.",
+"onceki_kaynak": "WebSearch ozetleri (Wuerttembergisches Urkundenbuch 4731, BLB Ortenau); leo-bw WUB-4731 PDF okunamadi",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Arama sonucu ozeti: Baden Markgrafi Hermann 23 Subat 1276'da Kral Rudolf duzenlemesi uyarinca Herrenalb'a baglilik. leo-bw PDF ve BLB Buhlmann PDF acıldı ama FlateDecode, okunamadi. Hic sayfa metni okunmadi."
+}
+},
+{
+"devlet": "almanya",
+"ad": "Kutsal Roma / Almanya",
+"sinif": "KARA-ESKLAV",
+"f": "0962-02-02",
+"t": "1536-05-21",
+"km2": 15543.4,
+"merkez": [
+7.233,
+44.753
+],
+"uzaklik_km": 58.7,
+"kara_orani": 1.0,
+"kayit": 4,
+"gun": "0971-01-01",
+"yakin_ana": [
+7.2,
+49.245
+],
+"yakin_parca": [
+7.2,
+45.655
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S7-019",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Arduinici Torino markliginin 964'te Otto I tarafindan Arduin Glaber'e verildigi ve hanedanin 1091'de Adelaide'nin olumune dek imparatorun vasali oldugu soyleniyor (arama ozeti; metin okunamadi, Wikipedia duzeyi + dipnot atiflari). Yani Piyemonte 971'de Alman-Roma kral/imparatorlugu (Italya Krallik) icinde ve ana govdeyle ayni cati altinda: 49.2N Lorraine/Elsass kismina uzanan koridor Alpler-Burgundy-Savoy; Aosta/Savoy-Burgundy 971'de Arles Krallik (bagimsiz 933-1032) idi, dolayisiyla Alp arasi s",
+"duzeltme": "971 civarinda Piyemonte-Almanya arasi koridora Arles/Yukari Burgundy Krallik (Rudolfinger) sahipligi beyan edilmeli; parca Italya Krallik/Reich Marka Torino sahipli kalir. Bitis 1536'ya ayrica kaynak ",
+"onceki_kaynak": "Arama ozetleri: March of Turin / Arduin Glaber (Wikipedia, ipucu); Encyclopedia.com 'Arles, kingdom of'; museotorino.it Einaudi PDF okunamadi",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Hic akademik sayfa metni okunamadi. museotorino PDF sikistirilmis. Encyclopedia.com Arles maddesi (ikincil ansiklopedi) acildi: 1034'te Arles Krallik Imparatorluga eklendi, sonrasi zayif denetim. 971 icin akademik teyit yok."
+}
+},
+{
+"devlet": "almanya",
+"ad": "Kutsal Roma / Almanya",
+"sinif": "KARA-ESKLAV",
+"f": "0962-02-02",
+"t": "1803-02-25",
+"km2": 34449.9,
+"merkez": [
+10.4,
+45.36
+],
+"uzaklik_km": 77.0,
+"kara_orani": 1.0,
+"kayit": 8,
+"gun": "0971-01-01",
+"yakin_ana": [
+10.596,
+47.742
+],
+"yakin_parca": [
+10.899,
+46.455
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-013",
+"onceki_hukum": {
+"sonuc": "DOGRULANAMADI",
+"alt": "PARCA-VAR-KORIDOR-BEYANSIZ",
+"neden": "962'den itibaren Italya Krallik Alman Kral/Imparator Otto I altindaydi (genel bilgi, kaynak okunmadi): Lombardiya parcasi gercek. Brenner/Trento-Tirol koridorunu kimin tuttugu bu turda kaynaklanamadi; Trento piskoposlugu 1027'de Konrad II ile imparatorluk piskoposlugu oldu (genel bilgi, okunmadi) - 971'de koridor Bavyera dukaligi/Verona marki tarafindan; her halde Reich icinde, sahipsiz degil. Bitis 1803 (Reichsdeputationshauptschluss 25 Subat 1803) atlasin kendi bilgisi; okunmadi.",
+"duzeltme": "Brenner-Tirol koridoruna 971 icin Bavyera dukaligi/Verona marki (Reich) sahipligi eklenmeli; kaynak: TDV/akademik Italya-Almanya monografisi aranmali.",
+"onceki_kaynak": "Okunabilir kaynak bulunamadi; Heidelberg/BLB/leo-bw PDF'leri erisilemez ya da okunamaz",
+"onceki_durum": "bulunamadi",
+"onceki_okuma_kaniti": "Bu kayit icin dogrudan Lombardiya/Tirol akademik sayfa okunmadi; NDB sfz74192 yalniz Svabya'yi sagladi. Arama yapildi ama sonuc cikmadi."
+}
+},
+{
+"devlet": "almanya",
+"ad": "Kutsal Roma / Almanya",
+"sinif": "KARA-ESKLAV",
+"f": "1032-09-06",
+"t": "1251-04-30",
+"km2": 2216.0,
+"merkez": [
+4.669,
+43.574
+],
+"uzaklik_km": 332.1,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1098-01-01",
+"yakin_ana": [
+5.998,
+46.695
+],
+"yakin_parca": [
+4.678,
+43.848
+],
+"sahipler": {
+"almanya": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S1-029",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Encyclopedia.com 'Arles, kingdom of' (ikincil ansiklopedi) Burgonya-Arles Krallik'in 1034'te (baska kaynaklarda 1032) Imparatorluga eklendigini, halefleri arasinda taç giymeyi bile onemsemeyenlerin cok oldugunu ve Provence gibi parcalarin zamanla koptugunu soyler; 1098'e ozel bilgi yok. Arama ozetleri Provence kontlarinin ad olarak vasal, fiilen ozerk oldugunu soyluyor. Yani Provence parcasi nominal, kopuk bir Reich parcasi; arasindaki Dauphine-Savoy-Burgonya koridoru da nominal Reich ama fiilen",
+"duzeltme": "1098 icin Provence parcasi 'nominal Reich' beyanli (fiilen ozerk kontluk) yapilmali ya da koridora yerel kontluk/Almanya(nominal) yerlesimleri eklenmeli.",
+"onceki_kaynak": "Encyclopedia.com 'Arles, kingdom of' https://encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/arles-kingdom (ikincil, ozet); Wolfram, Conrad II (PSU 2006) archive.org PDF 403",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "encyclopedia.com acildi: Arles 1034'te Imparatorluga eklendi, zayif denetim, Provence gibi parcalar zamanla kopar, 1378'e dek. 1098 icin kesin cumle yok. Wolfram PDF 403."
+}
+},
+{
+"devlet": "babur-imparatorlugu",
+"ad": "Bâbürlü (Timurlu-Hint) İmparatorluğu",
+"sinif": "KARA-ESKLAV",
+"f": "1561-03-29",
+"t": "1803-09-11",
+"km2": 419722.0,
+"merkez": [
+74.26,
+22.154
+],
+"uzaklik_km": 55.5,
+"kara_orani": 1.0,
+"kayit": 13,
+"gun": "1632-06-24",
+"yakin_ana": [
+68.692,
+24.389
+],
+"yakin_parca": [
+68.814,
+24.43
+],
+"sahipler": {
+"racput": 2
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S2-002",
+"onceki_hukum": {
+"sonuc": "DOGRULANAMADI",
+"alt": "KORIDOR-GERCEKTEN-BASKASINDA-OLASI",
+"neden": "Arama ozetleri (Thatta Subah, Gujarat Subah; Wikipedia, yalniz ipucu) Thatta'nin 1629'da ayri Mughal subah oldugunu, Gujarat'ta 1632-35'te hiz kurulamadigini, Kutch'un Jadeja Racput hanedaninca yonetildigini soyluyor. Boylece Gujarat ve Sind (Mughal) ile arasindaki Kutch Racput'a aittir (nominal tabi). Hukum ('Racput 2' sahip) onceki turla uyumlu ama akademik kaynakla teyit edilemedi.",
+"duzeltme": "Racput koridoru 'Mughal tabi' beyanli yazilmali; teyit icin Cambridge/akademik Mughal-Gujarat kaynagi gerek.",
+"onceki_kaynak": "Okunabilir akademik kaynak yok; Wikipedia ipuclari (Thatta Subah, Cutch State) sonuc kaynagi degildir",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "UNESCO Silk Road PDF yonlendirmeye dustu, okunamadi. Wikipedia ozetleri yalniz ipucu."
+}
+}
+]
