@@ -20822,7 +20822,7 @@ function kaynakcaGuncelle(o) {
         if (!idler.length) return;
         idler.forEach(function (id) {
           var b = document.createElement("button");
-          b.type = "button"; b.className = "kc-no"; b.textContent = "K" + (id + 1);
+          b.type = "button"; b.className = "kc-no"; b.textContent = "K" + window.KaynakcaIndeks.kid(id);
           b.addEventListener("click", function () { window.KaynakcaIndeks.ac({ kaynak: id }); });
           nm.appendChild(b);
         });

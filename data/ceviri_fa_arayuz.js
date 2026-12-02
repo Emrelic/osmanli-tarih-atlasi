@@ -1631,6 +1631,7 @@ Ceviri.ekle("fa","arayuz",{
 "arşive gönderilsin mi? Geliştirici kipinde artık görünmez.":["به بایگانی فرستاده شود؟ در حالت توسعه‌دهنده دیگر دیده نمی‌شود.", "1f892cc2"],
 "ay kesinliğindeki sınırlar ayın #'ine kodlanmıştır. Ayrıntı ve iç kırılmalar satırın ipucunda.":["مرزهای با دقت ماه به روز # ماه کدگذاری شده‌اند. جزئیات و شکستگی‌های درونی در راهنمای سطر است.", "d02c7ed3"],
 "aydınlatma metnini ve gizlilik politikasını":["اطلاعیه شفاف‌سازی و سیاست حریم خصوصی را", "824c6bc9"],
+"ayrıntısız":["بدون جزئیات", "2e544575"],
 "açık":["باز", "c5df7322"],
 "açık not":["یادداشت باز", "45cea133"],
 "açık not yok":["یادداشت بازی نیست", "90e10f92"],

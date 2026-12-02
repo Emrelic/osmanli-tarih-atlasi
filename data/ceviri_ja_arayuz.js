@@ -1631,6 +1631,7 @@ Ceviri.ekle("ja","arayuz",{
 "arşive gönderilsin mi? Geliştirici kipinde artık görünmez.":["アーカイブしますか？開発者モードではもう表示されなくなる。", "1f892cc2"],
 "ay kesinliğindeki sınırlar ayın #'ine kodlanmıştır. Ayrıntı ve iç kırılmalar satırın ipucunda.":["月単位の精度の境界は、その月の # 日にコード化されている。詳細と内部の区切りは行のヒントにある。", "d02c7ed3"],
 "aydınlatma metnini ve gizlilik politikasını":["情報提供文書およびプライバシーポリシーに", "824c6bc9"],
+"ayrıntısız":["詳細なし", "2e544575"],
 "açık":["開", "c5df7322"],
 "açık not":["未解決のメモ", "45cea133"],
 "açık not yok":["未解決のメモはない", "90e10f92"],

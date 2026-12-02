@@ -1668,6 +1668,7 @@ Ceviri.ekle("ru","arayuz",{
 "arşive gönderilsin mi? Geliştirici kipinde artık görünmez.":["отправить в архив? В режиме разработчика больше не будет видно.", "1f892cc2"],
 "ay kesinliğindeki sınırlar ayın #'ine kodlanmıştır. Ayrıntı ve iç kırılmalar satırın ipucunda.":["границы с точностью до месяца закодированы на # число месяца. Подробности и внутренние разломы — в подсказке строки.", "d02c7ed3"],
 "aydınlatma metnini ve gizlilik politikasını":["уведомление об обработке данных и политику конфиденциальности", "824c6bc9"],
+"ayrıntısız":["без уточнений", "2e544575"],
 "açık":["включено", "c5df7322"],
 "açık not":["открытая заметка", "45cea133"],
 "açık not yok":["открытых заметок нет", "90e10f92"],

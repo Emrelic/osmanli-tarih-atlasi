@@ -1628,6 +1628,7 @@ Ceviri.ekle("it","arayuz",{
 "arşive gönderilsin mi? Geliştirici kipinde artık görünmez.":["inviare all'archivio? In modalità sviluppatore non sarà più visibile.", "1f892cc2"],
 "ay kesinliğindeki sınırlar ayın #'ine kodlanmıştır. Ayrıntı ve iç kırılmalar satırın ipucunda.":["i confini a precisione di mese sono codificati al # del mese. Dettaglio e rotture interne nel suggerimento della riga.", "d02c7ed3"],
 "aydınlatma metnini ve gizlilik politikasını":["l'informativa e la normativa sulla privacy", "824c6bc9"],
+"ayrıntısız":["senza dettaglio", "2e544575"],
 "açık":["aperto", "c5df7322"],
 "açık not":["nota aperta", "45cea133"],
 "açık not yok":["nessuna nota aperta", "90e10f92"],

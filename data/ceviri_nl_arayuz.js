@@ -1628,6 +1628,7 @@ Ceviri.ekle("nl","arayuz",{
 "arşive gönderilsin mi? Geliştirici kipinde artık görünmez.":["naar het archief verzenden? Het is dan niet meer zichtbaar in de ontwikkelaarsmodus.", "1f892cc2"],
 "ay kesinliğindeki sınırlar ayın #'ine kodlanmıştır. Ayrıntı ve iç kırılmalar satırın ipucunda.":["Grenzen met maandnauwkeurigheid zijn gecodeerd op de #e van de maand. Details en interne breuken in de tooltip van de regel.", "d02c7ed3"],
 "aydınlatma metnini ve gizlilik politikasını":["de informatieverklaring en het privacybeleid", "824c6bc9"],
+"ayrıntısız":["zonder detail", "2e544575"],
 "açık":["open", "c5df7322"],
 "açık not":["open notitie", "45cea133"],
 "açık not yok":["geen open notitie", "90e10f92"],

@@ -1735,6 +1735,7 @@ Ceviri.ekle("en","arayuz",{
 "arşive gönderilsin mi? Geliştirici kipinde artık görünmez.":["Send to the archive? It will no longer be visible in developer mode.", "1f892cc2"],
 "ay kesinliğindeki sınırlar ayın #'ine kodlanmıştır. Ayrıntı ve iç kırılmalar satırın ipucunda.":["borders of month precision are coded to day # of the month. Details and internal breaks are in the row's tooltip.", "d02c7ed3"],
 "aydınlatma metnini ve gizlilik politikasını":["the privacy notice and privacy policy", "824c6bc9"],
+"ayrıntısız":["no detail", "2e544575"],
 "açık":["open", "c5df7322"],
 "açık not":["open note", "45cea133"],
 "açık not yok":["no open notes", "90e10f92"],
