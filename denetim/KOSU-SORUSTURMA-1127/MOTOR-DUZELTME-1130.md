@@ -225,3 +225,16 @@ kaldı. Üçü de commit'lenmedi, dala girmedi. Yukarıdaki "`data/`ya dokunmada
   Hız düzeltmesi dolgu aşamasından önce girebilir: `dolgu.py` tuzda değil, `kosu_bas.sh` onu motor bittikten sonra
   diskten yükler ⇒ motor bitmeden koşu ağacına commit'lenirse kullanılır. Koşul: çıktı bit bit aynı (HAVVA'da 400 kesit
   sınavıyla 846df2c4…), commit + `AGAC-DEGISIKLIKLERI.txt` kaydı, motor bitmeden. Sınav HAVVA'da yapılmalı (Mac koşuda).
+
+**02.12 öğle — Mac koşusu bayrakları × HAVVA `bayraklar-motor-1128.log`** (diff: koordinatör; etki değerlendirmesi: bu oturum,
+yalnız kod okuması [KOD] — hiçbiri koşturularak sınanmadı):
+| Fark | Çıktı | Tuz / önbellek | Kıyaslanabilirlik |
+|---|---|---|---|
+| `MOTOR_EGIM_AB_KAPALI=1`, `MOTOR_NEHIR_AB_KAPALI=1` (yalnız Mac) | değişmemeli: ikinci Dijkstra yalnız ölçüm satırı üretir, `_kvsahip0`/`_kvsahipN` hiçbir karara girmez (`uret_petek.py` 2178, 2203, 4609–4620: "ÜRETİME KARIŞMAZ") | **TUZA GİRER**: `_ONB_TUZ["ortam"]` `_ONB_ISLETIM` dışındaki bütün `MOTOR_*`ları alır (`uret_petek.py` 682–697) ⇒ Mac ile HAVVA motor önbelleği birbirini okuyamaz | çıktı kıyaslanabilir; önbellek paylaşımı için iki tarafta aynı bayrak gerekir. HAVVA'da A/B ölçüm satırları ("ızgarada sahibi değişen hücre", `_ab_parca`) Mac'te YOK |
+| `DOLGU_MIRAS_MODUL`, `DOLGU_MIRAS_TALEP_KAYNAK` (yalnız HAVVA) | değişmez: eski tuzla yazılmış kapanış kayıtlarını, kapanış kodu aynıysa (`_mk == _TALEP_KAYNAK`) okuma izni; değilse kendini kapatır (`dolgu.py` 489–508) | Mac'in dolgu önbelleği boş ⇒ Mac'te anlamsız | etkisiz |
+| `DOLGU_IZ_SN=20` (yalnız HAVVA) | değişmez: yalnız `[yavas]` günlük eşiği; varsayılan zaten 20 (`dolgu.py` 915) | — | etkisiz |
+| `DOLGU_BLOK=20`, `DOLGU_BOLGE_ONB/DEVLET_ONB/TALEP_ONB` (yalnız Mac) | değişmemeli: işçi dilim boyu ve bellek içi LRU tavanları; son geçiş her kesidi önbellekten okur (işçi/blok değişimi 30 kesitte bit bit sınandı; ONB tavanları için 2396965358 "tuz aynı") | dolgu tuzuna girmez [KOD, 2396965358] | etkisiz |
+| `MOTOR_NABIZ_SN=120`, yollar (yalnız Mac) | değişmez | `_ONB_ISLETIM`te ⇒ tuza girmez | etkisiz |
+**BORÇ:** (a) A/B bayraklarının çıktıyı değiştirmediği yalnız kod okumasıyla söylendi; ölçmenin yolu aynı commit'le bayraklı/bayraksız
+koşu ya da Mac × HAVVA dönem-öz kıyası (HAVVA koşusunda dönem-öz satırı yok). (b) HAVVA'da Mac'le önbellek paylaşacak ya da gün gün
+kıyaslanacak bir koşu bu iki bayrakla verilmeli. (c) Mac koşusunda eğim/nehir A/B ölçüm satırları yok — o kabul ölçütleri bu koşudan okunamaz.
