@@ -286,7 +286,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"Yıldırım Bayezid, esir aldığı Alâeddin Bey'i idam ettirdi ve beyliğin topraklarının büyük bölümünü doğrudan ilhak etti; yalnızca İç İl bölgesi Şeyh Hasan yönetiminde bağımsızlığını bir süre daha korudu.",
   kaynak:"karamanogullari" },
 
-{ kimlik:"m-009107", t:"1402-07-28", b:"Ankara Savaşı sonrası Timur, Alâeddin'in oğullarına toprakları geri verdi", tur:"kurulus",
+{ kimlik:"m-009107", sonra:["m-009096"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «Ankara Savaşı sonrası Timur, Alâeddin'in oğullarına toprakları geri verdi»", t:"1402-07-28", b:"Ankara Savaşı sonrası Timur, Alâeddin'in oğullarına toprakları geri verdi", tur:"kurulus",
   onem:4, dunya:1, kapsam:"ic", etiket:["kurulus","ittifak","konu-siyasi","konu-diplomasi"],
   yer_id:"",
   d:"Timur, Ankara Savaşı'nda Yıldırım Bayezid'i yenip esir aldıktan sonra, ölçülü bir siyasetle Alâeddin Bey'in oğulları Mehmed ve Ali Bey'e babalarının topraklarını iade etti; beylik böylece yeniden kuruldu.", ic_not_d:"⚠️ Ankara Savaşı'nın kendisi bu dosyada ayrı bir madde olarak TEKRARLANMADI — bkz. `kronoloji_timurlu.js`; bu madde yalnız Karamanoğulları'nın kendi restorasyonunu anlatır.",
@@ -486,7 +486,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"Halep'i kuşatan I. Süleyman Şah'ın ordusu, Suriye Selçuklu Hükümdarı Tutuş'un kuvvetleriyle Aynüseylem'de karşılaştı; Emîr Çubuk'un saf değiştirmesi ve Artuk Bey'in manevralarıyla bozguna uğradı (18 Safer 479 / 4 Haziran 1086). Süleyman Şah bir rivayete göre savaşta öldü, diğerine göre intihar etti; Halep Mezarlığı'na defnedildi.",
   kaynak:"selcuklular" },
 
-{ kimlik:"m-005010", taraflar:["selcuklu"], t:"1092-01-01", b:"I. Kılıcarslan'ın İznik'e dönüp tahta çıkışı", tur:"hukumdar",
+{ kimlik:"m-005010", sonra:["m-005015"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «Melikşah'ın ölümü üzerine serbest bırakılan Kılıcarslan»", taraflar:["selcuklu"], t:"1092-01-01", b:"I. Kılıcarslan'ın İznik'e dönüp tahta çıkışı", tur:"hukumdar",
   onem:3, dunya:2, kapsam:"ic", etiket:["Kılıcarslan", "tahta çıkış", "konu-hanedan"],
   yer_id:"İznik",
   d:"Melikşah'ın ölümü üzerine serbest bırakılan Kılıcarslan, Yâvegiyye Türkmenleri'nden kalabalık bir topluluğu yanına alarak İznik'e döndü ve 1092 sonu - 1093 başında şehri Ebü'l-Kāsım'ın kardeşi Ebü'l-Gāzî'den teslim aldı.",
@@ -1596,7 +1596,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"Bayezid'e tabi olduktan sonra İsa Bey'e beyliğin eski topraklarından yalnızca Tire ve çevresinin yönetimi bırakıldı. Bu düzenleme, beyliğin siyasi varlığını sınırlı biçimde 1390 sonrasına taşıyan idari çerçeveyi oluşturdu.",
   kaynak:"aydinogullari" },
 
-{ kimlik:"m-009108", t:"1402-07-28", b:"Ankara Savaşı sonrası Timur'un toprakları iadesi, yeniden kuruluş", tur:"kurulus",
+{ kimlik:"m-009108", sonra:["m-009096"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «Ankara Savaşı sonrası Timur'un toprakları iadesi, yeniden kuruluş»", t:"1402-07-28", b:"Ankara Savaşı sonrası Timur'un toprakları iadesi, yeniden kuruluş", tur:"kurulus",
   onem:5, dunya:1, kapsam:"ic", etiket:["Timur", "Ankara Savaşı", "yeniden kuruluş", "konu-siyasi"],
   yer_id:"", kapsam_genis:true,
   d:"Timur'un Ankara Savaşı'nda Yıldırım Bayezid'i yenilgiye uğratmasının ardından, Anadolu beylikleri arasında Aydınoğulları toprakları da eski hânedan mensuplarına iade edildi. Bu, beyliğin kısa süreli ikinci varlık döneminin başlangıcıdır.",
