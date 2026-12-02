@@ -12228,8 +12228,10 @@ function kapsamSeridiGuncelle(t) {
   if (disi) {
     // sürüm 5 — Emre'nin Sümer kararı: "Sümer'de olan şehirler boyanır, gerisi boş
     // görünse de olur." ⇒ şerit bir EKSİKLİK itirafı değil, bir GÖSTERİM KURALIDIR.
-    _kapsamSerit.textContent = "Bu çağda yalnız kaynaklı şehirler boyanır — boş görünen yer " +
-      "kaynağı olmayan yerdir, devletsiz değil.";
+    // 2 Aralık 2026 (Emre): kaynaklı şehirler kendi bölgesini çizer; aradaki boşluklar dolguyla
+    // tamamlanır; dolgu henüz sahneye çıkmamış şehirlerin yerini geçici örtebilir (kaynaksız değil).
+    _kapsamSerit.textContent = "Bu çağda kaynaklı şehirler kendi bölgesini çizer, aradaki boşluklar dolguyla tamamlanır. " +
+      "Dolgu, henüz sahneye çıkmamış şehirlerin yerini geçici olarak örtebilir; boş görünen yer devletsiz değil.";
   }
 }
 
@@ -12265,7 +12267,7 @@ function guncelle() {
     // sonraki bütün günlerde takılı kalıyordu. Tek yazan: tepeEtiketGuncelle().
     var alanBos = document.getElementById("ustbar-alan"); // 0046/H-0005: haritadan üst çubuğa taşındı
     if (alanBos) alanBos.textContent = di === -3
-      ? "📐 yalnız kaynaklı şehirler"
+      ? "📐 kaynaklı şehirler + dolgu"
       : "📐 tek gövde yok — paylar ayrı ayrı";
   } else if (haritaHazir && di >= 0 && di !== aktifDonem) {
     aktifDonem = di;
@@ -12504,7 +12506,7 @@ function tepeEtiketGuncelle() {
     // ZAMAN-GENİŞ-1008 — boş harita "veri yok"tur, "devlet yok" DEĞİL; etiket
     // bunu söylemezse kullanıcı boşluğu tarihî bir iddia sanar.
     // (Yıl sonrası ek YOK: "1281'den"/"1923'te" eki yıla göre değişir.)
-    tepeDegisim.textContent = "Bu çağda yalnız kaynaklı şehirler boyanır";
+    tepeDegisim.textContent = "Bu çağda kaynaklı şehirler bölgesini çizer; boşluklar dolguyla tamamlanır";
   } else if (di >= 0 && donemler[di].fi === suanki) {
     tepeDegisim.textContent = donemler[di].ad || "";
   } else {
