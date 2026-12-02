@@ -2274,6 +2274,14 @@ def kabul_kodu():
 #     hesaplananla bit bit aynı") indirgenir; ayrı bir birleştirme mantığı yoktur. Bir işçi düşerse ya da
 #     bir dilim yarım kalırsa son geçiş eksik kesidi kendisi hesaplar: yavaşlar, YANLIŞ olmaz.
 #   Sınav: `denetim/KOSU-SORUSTURMA-1127/anlik_esitlik.py` (D bacağı: A = D bayt bayt).
+# İŞÇİ YENİLEME (DOLGU-ISCI-YENILE-1202): ısıtma işçisinin belleği kesitten kesite büyüyor (29.11 HAVVA: 1,5–2
+# saatte makineyi dolduruyordu; kusur tablosu 31). İşçi her dilim sonunda rss'ine bakar; sınırı aştıysa dilim
+# sınırında düzgünce çıkar (yarım dilim bırakmaz), eşgüdümcü boşta dilim kaldıkça yerine yenisini başlatır.
+# Çıktıya etkisi YOK: son geçiş her kesidi önbellekten okur (yukarıdaki sözleşme). 0 = kapalı (eski davranış).
+# Ad BİLEREK `DOLGU_` (bkz. `_DEVLET_TAVAN` notu).
+_ISCI_BELLEK_GB = float(os.environ.get("DOLGU_ISCI_BELLEK_GB", "3") or "0")
+
+
 def _blok_al(is_dizin, b):
     """`b` numaralı dilimi BU süreç için ayırır; başka işçi almışsa False."""
     try:
@@ -2331,14 +2339,20 @@ def anlik_isit(dizin, is_dizin, blok=20, kesit_sinir=0):
             with io.open(os.path.join(is_dizin, "blok_%05d.tamam" % b), "w", encoding="utf-8") as f:
                 f.write("%d %d %.1f %d\n" % (lo, hi, time.time() - _tb, os.getpid()))
             try:
-                _bel = " · bellek %.1f GB" % (_surec.memory_info().rss / 2.0 ** 30) if _surec else ""
+                _rss = _surec.memory_info().rss / 2.0 ** 30 if _surec else 0.0
+                _bel = " · bellek %.1f GB" % _rss if _surec else ""
             except Exception:
-                _bel = ""
+                _rss, _bel = 0.0, ""
             print("    Ⓑ ısıtma dilim %d/%d (kesit %d–%d, %s … %s) %.0f sn · devlet hesap %d · hazır kesit %d"
                   " · bu işçi toplam %d kesit, geçen %.2f sa%s" % (
                       b + 1, n_blok, lo + 1, hi, tarihler[lo], tarihler[hi - 1], time.time() - _tb,
                       ILERLEME["devlet_hesap"] - _h0, ILERLEME["kesit_disk"] - _d0, yapilan_kesit,
                       (time.time() - t0) / 3600.0, _bel), flush=True)
+            if _ISCI_BELLEK_GB > 0 and _rss >= _ISCI_BELLEK_GB:
+                print("  Ⓑ ısıtma işçisi PID %d: bellek %.1f GB ≥ %.1f GB (DOLGU_ISCI_BELLEK_GB) — dilim sınırında "
+                      "ÇIKIYOR; eşgüdümcü yerine yenisini başlatır" % (os.getpid(), _rss, _ISCI_BELLEK_GB),
+                      flush=True)
+                break
     finally:
         kf.close()
     print("  Ⓑ ısıtma işçisi PID %d BİTTİ: %d dilim · %d kesit · %.0f sn" % (
@@ -2365,13 +2379,18 @@ def anlik_cok(dizin, isci, cikti=None, kesit_sinir=0, blok=20):
     os.makedirs(is_dizin)
     komut = [sys.executable, "-u", os.path.abspath(__file__), "--anlik", dizin, "--isit", is_dizin,
              "--blok", str(blok)] + (["--kesit", str(kesit_sinir)] if kesit_sinir else [])
-    alt = []
-    for k in range(isci):
-        so = open(os.path.join(is_dizin, "isci_%d.out" % k), "w", encoding="utf-8", errors="replace")
-        se = open(os.path.join(is_dizin, "isci_%d.err" % k), "w", encoding="utf-8", errors="replace")
+    def _baslat(k, kusak):
+        _ek = "" if not kusak else "_y%d" % kusak
+        so = open(os.path.join(is_dizin, "isci_%d%s.out" % (k, _ek)), "w", encoding="utf-8", errors="replace")
+        se = open(os.path.join(is_dizin, "isci_%d%s.err" % (k, _ek)), "w", encoding="utf-8", errors="replace")
         p = subprocess.Popen(komut, env=dict(os.environ, PYTHONIOENCODING="utf-8"),
                              stdin=subprocess.DEVNULL, stdout=so, stderr=se)
-        alt.append((k, p, so, se))
+        return (k, p, so, se)
+
+    alt = [_baslat(k, 0) for k in range(isci)]
+    biten = []                                      # yerine yenisi başlatılan (çıkmış) işçiler
+    kusak = [0] * isci
+    yenilenen = 0
     print("  Ⓑ dolgu ÇOK İŞÇİ: %d işçi (PID %s) · %d kesit · %d dilim (%d'lik) · iş dizini %s" % (
         isci, " ".join(str(p.pid) for _k, p, _o, _e in alt), n_top, n_blok, blok, is_dizin), flush=True)
     _il_sn = float(os.environ.get("DOLGU_ILERLEME_SN", "300") or "300")
@@ -2383,6 +2402,19 @@ def anlik_cok(dizin, isci, cikti=None, kesit_sinir=0, blok=20):
     try:
         while True:
             time.sleep(5.0)
+            # İŞÇİ YENİLEME: düzgün çıkan (0) işçinin yerine, alınmamış dilim kaldıkça yenisi başlar.
+            if _ISCI_BELLEK_GB > 0:
+                _alinan = sum(1 for x in os.listdir(is_dizin) if x.endswith(".al"))
+                for _i, (k, p, so, se) in enumerate(alt):
+                    if p.poll() == 0 and _alinan < n_blok:
+                        so.close()
+                        se.close()
+                        biten.append((k, p, so, se))
+                        kusak[k] += 1
+                        yenilenen += 1
+                        alt[_i] = _baslat(k, kusak[k])
+                        print("    Ⓑ ısıtma: işçi %d yenilendi (kuşak %d, PID %d → %d) · alınan dilim %d/%d" % (
+                            k, kusak[k], p.pid, alt[_i][1].pid, _alinan, n_blok), flush=True)
             canli = [p for _k, p, _o, _e in alt if p.poll() is None]
             if canli and time.time() - _il_son < _il_sn:
                 continue
@@ -2417,10 +2449,11 @@ def anlik_cok(dizin, isci, cikti=None, kesit_sinir=0, blok=20):
         for _k, _p, so, se in alt:
             so.close()
             se.close()
-    kodlar = [p.returncode for _k, p, _o, _e in alt]
+    kodlar = [p.returncode for _k, p, _o, _e in biten + alt]
     tamam = sum(1 for x in os.listdir(is_dizin) if x.endswith(".tamam"))
-    print("  Ⓑ ısıtma BİTTİ: işçi çıkış kodları %s · dilim %d/%d · %.2f sa%s" % (
-        kodlar, tamam, n_blok, (time.time() - t0) / 3600.0,
+    print("  Ⓑ ısıtma BİTTİ: işçi çıkış kodları %s · yenilenen işçi %d (DOLGU_ISCI_BELLEK_GB %.1f) · dilim %d/%d"
+          " · %.2f sa%s" % (
+        kodlar, yenilenen, _ISCI_BELLEK_GB, tamam, n_blok, (time.time() - t0) / 3600.0,
         "" if (tamam == n_blok and not any(kodlar)) else
         " · ⚠️ EKSİK/DÜŞEN VAR (ayrıntı: %s\\isci_*.err) — eksik kesitleri son geçiş kendisi hesaplar" % is_dizin),
         flush=True)
