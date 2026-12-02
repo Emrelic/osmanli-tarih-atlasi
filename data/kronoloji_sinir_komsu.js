@@ -183,7 +183,7 @@ window.KRONOLOJI_SINIR_KOMSU = [
   d:"Bizans idaresindeki Üsküp, II. Milutin'in saltanatının başında (1282) Sırplar'ın eline geçti ve Sırp devletinin merkezi oldu. TDV'ye göre şehirde 110 yıl sürecek Sırp hâkimiyeti böyle başladı (Osmanlı fethi 1392). Gün bilinmiyor; madde yıl hassasiyetindedir.",
   kaynak:"TDV uskup ('Sırp Kralı II. Milutin (1282-1321) Üsküp şehrini ele geçirerek devletinin merkezi yaptı. Böylece Üsküp’te 110 yıl devam edecek Sırp hâkimiyeti başladı')" },
 
-{ kimlik:"m-008180", t:"1330-01-01", kesinlik:"yil", devlet:"sirbistan-nemanjic", devletler:["sirbistan-nemanjic","bizans"], sinir_id:null,
+{ kimlik:"m-008180", sonra:["m-008184"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «TDV iki şehir için de yalnız yılı verir, olayı Velbujd Savaşı'nın ardına koyar»", t:"1330-01-01", kesinlik:"yil", devlet:"sirbistan-nemanjic", devletler:["sirbistan-nemanjic","bizans"], sinir_id:null,
   b:"Velbujd'un ardından İştip ve Köprülü (Veles) Bizans'tan Sırp Krallığı'na geçti", tur:"fetih", onem:3, dunya:2, kapsam:"dis", yer_id:"İştip (Štip)",
   etiket:["sinir","toprak-kazanc","konu-askeri","sirbistan-nemanjic","bizans"],
   gun:"1330 (yıl; gün yok — Velbujd 28 Temmuz 1330'dan sonra olabilir)",
