@@ -160,3 +160,35 @@ birikince (HAVVA'da ~3–4 sa; Mac'te daha kısa olabilir) durdur. Okunacak: nab
 rss eğimi (HAVVA: dönem başına 8 → 15,8 MB). Oran yüksekse tam koşu 16 GB'ta güvenli; düşükse WKB saklama
 yapılır ve aynı ölçüm tekrarlanır. Yazdığı tek şey `~/atlas-olcum-mac/` (önbellek, devam, günlük); `data/`ya
 dokunmadan durdurulur.
+
+## Ek — 01–02.12: bellek ölçüm koşusu sonucu [ÖLÇÜLDÜ, bu Mac, worktree f0838cf43]
+
+Emre "Evet, başlat" dedi (01.12). Bayraklar yukarıdaki gibi (28.11 + `MOTOR_PARALEL_ISCI=1` +
+`MOTOR_EGIM_AB_KAPALI=1 MOTOR_NEHIR_AB_KAPALI=1`). Başlangıç 01.12 11:51; 306 dönemde (gövde aşaması, devlet
+433/2274 `bulgar-carligi`) 02.12 00:08'de süreç elle durduruldu (`kill`, yalnız kendi PID'im). Günlük:
+`~/atlas-olcum-mac/motor.out` (128 nabız satırı) ve `olcum_izle.log` (5 dk'da bir `ps` rss).
+
+**Tekilleştirme oranı:** 306 dönemde hücre **yeni 23.386 / kopya atılan 1.656.080** ⇒ kurulan hücrelerin
+**%98,6'sı** içerikçe öncekinin aynısı çıktı ve atıldı. WKB olarak saklanan 0,40 GB, atılan 1,15 GB.
+(HAVVA'nın "%84 yeniden kuruluyor" ölçümüyle uyumlu; yeniden kurulanın neredeyse tamamı aynı.)
+
+**rss (tek süreç, `ps`):** dönem 20 → 2,69 GB · 77 → 3,79 · 131 → 5,58 · 210 → 3,82 · 306 → 3,04 GB.
+Nabız satırlarındaki tepe **5,39 GB**, `ps` örneklerindeki tepe 5,58 GB (dönem 131). Dönemle birlikte sürekli
+artış YOK; inip çıkıyor (GC/ayırıcı dalgası). Kaba eğim (20 → 306) ≈ 1–2 MB/dönem; HAVVA 28.11: **8 → 15,8
+MB/dönem**. ⇒ Dönem önbelleği sorunu (kusur 29) bu ölçümle **giderilmiş görünüyor**; WKB saklama kalemi
+şimdilik GEREKMİYOR.
+
+**Ölçülmedi:** dönem 306'dan 965'e kadarki kısım · seyreltme + anlık görüntü aşaması (eski 30,1 GB tepe burada) ·
+dolgu süreçleri (`DOLGU_AYRI_SUREC`) · tam koşunun toplam süresi. Gövde aşamasında 306 dönemde 3 GB, eğim düz
+ise 965 dönemde de birkaç GB beklenir [TAHMİN]; seyreltme tepesi için yukarıdaki ≈14,6 GB tahmini
+dönem önbelleğinin boşaltılmasına dayanıyordu, artık önbellek zaten küçük olduğundan daha düşük olmalı [TAHMİN].
+
+**Mac bulgusu — kapak kapanınca koşu durur [ÖLÇÜLDÜ, `pmset -g log`]:** 01.12 15:49:52 "Clamshell Sleep" (pilde,
+%70) ⇒ Mac uyudu; 21:09 / 22:31 kapak açılınca uyandı. Arada nabız yok, koşu ~6,5 saat durdu (veri bozulmadı,
+kaldığı yerden sürdü). `caffeinate -i` yalnız boşta uyumayı önler, **kapak kapanmasını önlemez**. Tam koşu için:
+Mac **prize takılı** + kapak açık (ya da harici ekran) + `caffeinate -dims`. Dönem hızı (uyanık sürede): ~306 dönem /
+~5,5 sa.
+
+**Yan etki [ÖLÇÜLDÜ]:** koşu ön aşamada worktree'deki iki izlenen dosyayı yeniden yazdı:
+`data/bolgeler.js` (2 satır) ve `veri-kaynak/motor_kara.geojson` (1 satır); ayrıca `.petek.kilit` (ölü PID 30235)
+kaldı. Üçü de commit'lenmedi, dala girmedi. Yukarıdaki "`data/`ya dokunmadan" cümlesi yanlıştı.
