@@ -671,7 +671,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"29 Nisan 1091’de Levunion’da yapılan kanlı bir savaş sonunda Peçenekler’i ağır bir yenilgiye uğrattı.",
   ic_not:"taraf künyesi başka oturumdan bekleniyor (Peçenekler) — künyesi hiç olmayabilir; kapıda ayıklanabilir. · taraf \"pecenekler\" çıkarıldı: künyesi yok" },
 
-{ kimlik:"m-005007", t:"1092-01-01",
+{ kimlik:"m-005007", sonra:["m-005015"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «Melikşah'ın ölümü üzerine Berkyaruk, Süleyman Şah'ın oğulları Kılıcarslan ve Dâvud'u serbest bıraktı»", t:"1092-01-01",
   tur:"hanedan",
   b:"I. Kılıcarslan İznik'e dönerek Anadolu Selçuklu tahtını yeniden kurdu",
   gun:"485 sonları (1092 sonu - 1093 başı; gün bilinmiyor)",
