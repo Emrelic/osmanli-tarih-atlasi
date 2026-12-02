@@ -112,7 +112,7 @@ window.KRONOLOJI_COK_GURCISTAN = [
   d:"Kartli Kralı Simon'un kardeşi David 1564'te Kazvin'de Şah Tahmasb'ın huzuruna çıkıp Müslüman olmuş ve Dâvud Han adını almıştı. Şah, Dâvud Han'ı desteklemek için ordu gönderdi ve 1569'da Simon esir düştü. Simon dokuz yıl sonra, Osmanlı'nın Kafkasya'ya girişine karşı Kartli'yi karıştırmak için şah tarafından serbest bırakılacaktı.",
   kaynak:"TDV tiflis ('Simon'un kardeşi David 1564'te maiyetiyle birlikte Kazvin'e gidip şahın huzuruna çıktı ve müslüman oldu … 1569'da Simon esir alındı') + TDV gurcistan 3. bölüm (Simon'un 1569'dan beri esir tutulup serbest bırakılması)" },
 
-{ kimlik:"m-011651", t:"1578-08-09", devlet:"megrelya-prensligi", devletler:["megrelya-prensligi","guria-prensligi","gurcistan"],
+{ kimlik:"m-011651", sonra:["m-011652"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «Çıldır zaferinin ardından Lala Mustafa Paşa'nın gönderdiği itaat mektubunu»", t:"1578-08-09", devlet:"megrelya-prensligi", devletler:["megrelya-prensligi","guria-prensligi","gurcistan"],
   b:"Dadyan (Megrel) ve Güryel melikleri Osmanlı'ya tâbiliklerini bildirdi", tur:"siyaset", onem:3, dunya:1, kapsam:"dis",
   etiket:["siyaset","diplomasi","konu-siyasi","konu-diplomasi"],
   yer_id:"", odak_yer:"Kutaisi", ic_not_odak:"Megrelya (Zugdidi) ve Guria için atlas yerleşimi yok; kamera en yakın Batı Gürcistan noktasına (Kutaisi) bakar — olay yeri iddiası DEĞİL",
