@@ -73,6 +73,8 @@ KRONOLOJI_ARABISTAN	1680-01-01	I. Sultân b. Seyf'in ölümü, Bel'arab yönetim
 KRONOLOJI_ARABISTAN	1711-01-01	Seyf b. Sultân vefat etti, II. Sultân tahta çıktı	oğlu II. Sultân yönetimi devraldı.
 KRONOLOJI_ARABISTAN	1720-01-01	II. Sultân'ın ölümü — on iki yaşındaki II. Seyf döneminde veraset krizi	on iki yaşındaki oğlu II. Seyf'in yönetimi tartışmalar başlattı.
 KRONOLOJI_ARABISTAN	1743-01-01	II. Seyf'in ölümü — Ahmed b. Saîd iktidarı ele geçirdi	damadı Ahmed b. Saîd iktidarı ele geçirerek Bû Saîd hanedanı dönemini başlattı.
+KRONOLOJI_ARABISTAN	1749-06-10	Bû Saîd hanedanı resmen kuruldu	devletler.js `umman` künyesi: '{ t:"1749-06-10", tur:"hukumdar", b:"Bû Saîd hanedanı kuruldu" }' — TDV `uman` maddesiyle
+KRONOLOJI_ARABISTAN	1670-01-01	Berrâk b. Guraybir, Hufuf'u alarak Benî Hâlid emirliğini kurdu	devletler.js `benihalid` künyesi (TDV `lahsa`
 KRONOLOJI_ARABISTAN	1670-01-01	Berrâk b. Guraybir, Hufuf'u alarak Benî Hâlid emirliğini kurdu	akademik kaynak karışımı, künyenin kendi notunda belirtilmiş)
 KRONOLOJI_ARABISTAN	1691-01-01	Muhammed b. Berrâk, Necid'e akınlarını sürdürdü	devletler.js `benihalid` künyesi (devralındı, bkz. yukarıdaki not).
 KRONOLOJI_ARABISTAN	1744-01-01	Muhammed b. Abdülvehhâb'ın Dir'iye'ye sığınması — Suûdîlerle husumet başladı	devletler.js `benihalid` künyesi
@@ -123,8 +125,12 @@ KRONOLOJI_BALKAN	1910-08-28	I. Nikola kral ilan edildi — prenslik krallığa d
 KRONOLOJI_BALKAN	1912-10-08	Osmanlı'ya savaş ilan eden ilk Balkan devleti oldu — I. Balkan Savaşı başladı	yerel veri (data/devletler.js `karadag`, data/olaylar_ek10.js). dunya: kronoloji_sirbistan.js ile hizalandı.
 KRONOLOJI_BALKAN	1918-11-26	Podgorica Meclisi Sırbistan'la birleşmeyi oyladı — Karadağ Krallığı sona erdi	kronoloji_sirbistan.js (1918-12-01, dunya:3) ile hizalandı.
 KRONOLOJI_BALKAN	1230-03-09	Klokotnitsa Zaferi — II. İvan Asen döneminde en geniş sınırlara ulaşıldı	devletler.js `bulgar-carligi` künyesi
+KRONOLOJI_BALKAN	1371-09-26	Çirmen (Meriç) Savaşı — Bulgar knezlikleri de Osmanlı vassalı oldu	kronoloji_sirbistan.js (1371-09-26, dunya:3) — TDV `sirbistan`: '1371 Çirmen ve 1389 Kosova savaşları ile Osmanlı ordula
+KRONOLOJI_BALKAN	1371-01-01	İvan Aleksandır'ın ölümü — devlet Tırnova ve Vidin çarlıklarına bölündü	devletler.js `bulgar-carligi` künyesi: 'İvan Aleksandır'ın ölümüyle devlet Tırnova ve Vidin çarlıklarına bölündü.' Dikka
+KRONOLOJI_BALKAN	1885-11-14	Sırp-Bulgar Savaşı başladı	kronoloji_sirbistan.js (1885-11-14, dunya:2) — TDV `sirbistan`: 'Bulgaristan 1885'te Doğu Rumeli eyaletini ilhak edince 
 KRONOLOJI_BALKAN	1912-10-24	Kırkkilise (Kırklareli) Savaşı — Bulgar ordusunun büyük zaferi	yerlesimler.js Kırklareli kaydı (1912-10-24)
 KRONOLOJI_BALKAN	1913-03-26	Edirne'nin düşüşü — Bulgar-Sırp ortak kuşatması sonuçlandı	yerlesimler.js Edirne kaydı (1913-03-26)
+KRONOLOJI_BALKAN	1913-06-29	İkinci Balkan Savaşı başladı — Bulgaristan eski müttefiklerine saldırdı	devletler.js `bulgaristan-kralligi` künyesi: 'II. Balkan Savaşı'nda eski müttefiklerine yenilip toprak kaybetti.' Gün: a
 KRONOLOJI_BALKAN	1913-07-21	Edirne Osmanlı tarafından geri alındı	yerlesimler.js Edirne kaydı (1913-07-21)
 KRONOLOJI_BALKAN	1377-01-01	Tvrtko I'in taç giymesi — Bosna Krallığı'nın ilanı	gün akademik kaynaklarda tartışmalı (Ekim 1377 civarı öne sürülüyor ama kesin gün birincil doğrulanamadı) — bu yüzden pr
 KRONOLOJI_BALKAN	1382-01-01	Herseknovi'nin kuruluşu — Adriyatik kıyısına açılış	veri (data/yerlesimler_ek.js, kur:'1382-01-01')
@@ -261,17 +267,48 @@ KRONOLOJI_CIN	1898-03-27	Rusya, Port Arthur (Lüshun) ve Dalian Körfezi'ni 25 y
 KRONOLOJI_CIN	1898-07-01	Britanya, Weihaiwei'yi Rusya'nın Port Arthur'da kaldığı süre boyunca kiraladı	açıldı, okundu): «光緒二十四年五月十三日，即西曆1898年7月1日»
 KRONOLOJI_CIN	1898-07-01	Britanya, Weihaiwei'yi Rusya'nın Port Arthur'da kaldığı süre boyunca kiraladı	kira süresi «租期應按照俄國駐守旅順之期相同»
 KRONOLOJI_CIN	1900-06-20	Alman elçisi von Ketteler öldürüldü; Pekin'de elçilik mahallesi kuşatması başladı	açıldı, okundu): 光緒二十六年五月 «甲子，拳匪戕德使克林德於崇文門內» → 甲子 = Gregoryen 1900-06-20 (JDN)
+KRONOLOJI_CIN_MING_1115B	1369-01-09	Xu Da Taiyuan'ı aldı; Kuokuo Temür Gansu'ya kaçtı, Shanxi Ming denetimine girdi	WebFetch aracıyla okundu)
+KRONOLOJI_CIN_MING_1115B	1369-04-12	Xu Da Fengyuan'a (Xi'an) ulaştı, Yuan komutanı Zhang Sidao kaçtı	WebFetch aracıyla okundu)
+KRONOLOJI_CIN_MING_1115B	1369-07-20	Chang Yuchun Kaiping'i (Shangdu) aldı, Yuan imparatoru kuzeye kaçtı	WebFetch aracıyla okundu)
 KRONOLOJI_CIN_MING_1115B	1369-07-20	Chang Yuchun Kaiping'i (Shangdu) aldı, Yuan imparatoru kuzeye kaçtı	koordinat: Shangdu kalıntıları (standart coğrafî değer)
+KRONOLOJI_CIN_MING_1115B	1369-09-22	Xu Da Qingyang'ı aldı, Zhang Liangchen idam edildi, Shaanxi'nin geri kalanı Ming'e geçti	WebFetch aracıyla okundu)
 KRONOLOJI_CIN_MING_1115B	1369-09-22	Xu Da Qingyang'ı aldı, Zhang Liangchen idam edildi, Shaanxi'nin geri kalanı Ming'e geçti	koordinat: Qingyang (standart coğrafî değer)
+KRONOLOJI_CIN_MING_1115B	1370-05-23	Yuan imparatoru Toghon Temür Yingchang'da öldü, oğlu Ayushiridara geçti	WebFetch aracıyla okundu)
+KRONOLOJI_CIN_MING_1115B	1371-08-08	Tang He Chongqing'e vardı, Xia hükümdarı Ming Sheng teslim oldu	WebFetch aracıyla okundu)
+KRONOLOJI_CIN_MING_1115B	1371-08-21	Fu Youde Chengdu'yu aldı, Sichuan Ming denetimine girdi	WebFetch aracıyla okundu)
+KRONOLOJI_CIN_MING_1115B	1381-09-18	Fu Youde Yunnan seferinin komutanı atandı; Lan Yu ve Mu Ying yardımcı komutan	WebFetch aracıyla okundu)
+KRONOLOJI_CIN_MING_1115B	1382-01-02	Fu Youde Baishi Nehri'nde Yuan ordusunu bozdu, Qujing'i aldı	WebFetch aracıyla okundu)
 KRONOLOJI_CIN_MING_1115B	1382-01-02	Fu Youde Baishi Nehri'nde Yuan ordusunu bozdu, Qujing'i aldı	koordinat: Qujing (standart coğrafî değer)
+KRONOLOJI_CIN_MING_1115B	1382-01-16	Qujing, Zhongqing (Kunming), Chengjiang ve Wuding Ming'e teslim oldu; Ming shi «Yunnan pasifize edildi» der	WebFetch aracıyla okundu)
 KRONOLOJI_CIN_MING_1115B	1382-01-16	Qujing, Zhongqing (Kunming), Chengjiang ve Wuding Ming'e teslim oldu; Ming shi «Yunnan pasifize edildi» der	aynı yöntemle okundu)
+KRONOLOJI_CIN_MING_1115B	1399-08-06	Yan Prensi Zhu Di Beiping'de ayaklandı (Jingnan Seferi başladı)	WebFetch aracıyla okundu)
+KRONOLOJI_CIN_MING_1115B	1421-02-02	Yongle Pekin'de Fengtian Salonu'nda yeni yıl törenini ilk kez kabul etti	WebFetch aracıyla okundu)
+KRONOLOJI_CIN_MING_1115B	1421-05-09	Pekin'de Fengtian, Huagai ve Jinshen salonları yandı	WebFetch aracıyla okundu)
+KRONOLOJI_CIN_MING_1115B	1422-04-11	Yongle Arughtai'ye karşı şahsen sefere çıktı, veliaht naip bırakıldı	WebFetch aracıyla okundu)
+KRONOLOJI_CIN_MING_1115B	1423-08-25	Yongle Arughtai'ye karşı yeniden sefere çıktı	WebFetch aracıyla okundu)
+KRONOLOJI_CIN_MING_1115B	1550-09-26	Altan Han Gubeikou'dan Ming sınırını yardı; Jizhen ordusu dağıldı (Gengxu olayı)	WebFetch aracıyla okundu)
 KRONOLOJI_CIN_MING_1115B	1550-09-26	Altan Han Gubeikou'dan Ming sınırını yardı; Jizhen ordusu dağıldı (Gengxu olayı)	koordinat: Gubeikou (standart coğrafî değer)
+KRONOLOJI_CIN_MING_1115B	1562-06-20	Başbakan Yan Song görevden alındı	WebFetch aracıyla okundu)
+KRONOLOJI_CIN_MING_1115B	1563-05-11	Qi Jiguang Pinghai Karakolu'nda Japon korsanlarını bozdu	WebFetch aracıyla okundu)
+KRONOLOJI_CIN_MING_1115B	1566-02-20	Hai Rui imparatora yazdığı sert uyarı yüzünden zindana atıldı	WebFetch aracıyla okundu)
+KRONOLOJI_CIN_MING_1115B	1567-01-23	Jiajing İmparatoru öldü, Yu Prensi (Longqing) tahta geçti	WebFetch aracıyla okundu)
+KRONOLOJI_CIN_MING_1115B	1592-04-19	Ningxia'da emekli komutan Bo Bai isyan edip şehri ele geçirdi	WebFetch aracıyla okundu)
 KRONOLOJI_CIN_MING_1115B	1592-04-19	Ningxia'da emekli komutan Bo Bai isyan edip şehri ele geçirdi	koordinat: Yinchuan/Ningxia (standart coğrafî değer)
+KRONOLOJI_CIN_MING_1115B	1598-12-14	Japonlar Ulsan'ı terk etti, Ming kuvvetleri iki koldan ilerledi	WebFetch aracıyla okundu)
 KRONOLOJI_CIN_MING_1115B	1598-12-14	Japonlar Ulsan'ı terk etti, Ming kuvvetleri iki koldan ilerledi	koordinat: Ulsan (standart coğrafî değer)
+KRONOLOJI_CIN_MING_1115B	1618-05-09	Nurhaci Fushun'u aldı	WebFetch aracıyla okundu)
 KRONOLOJI_CIN_MING_1115B	1618-05-09	Nurhaci Fushun'u aldı	koordinat: Fushun (standart coğrafî değer)
+KRONOLOJI_CIN_MING_1115B	1619-07-26	Mançular Kaiyuan'ı aldı, Ma Lin savaşta öldü	WebFetch aracıyla okundu)
 KRONOLOJI_CIN_MING_1115B	1619-07-26	Mançular Kaiyuan'ı aldı, Ma Lin savaşta öldü	koordinat: Kaiyuan (Liaoning
 KRONOLOJI_CIN_MING_1115B	1619-07-26	Mançular Kaiyuan'ı aldı, Ma Lin savaşta öldü	standart coğrafî değer)
+KRONOLOJI_CIN_MING_1115B	1620-08-18	Wanli İmparatoru öldü	WebFetch aracıyla okundu)
+KRONOLOJI_CIN_MING_1115B	1626-02-19	Mançu ordusu Ningyuan'ı kuşattı; Man Gui ve Yuan Chonghuan savundu	WebFetch aracıyla okundu)
 KRONOLOJI_CIN_MING_1115B	1626-02-19	Mançu ordusu Ningyuan'ı kuşattı; Man Gui ve Yuan Chonghuan savundu	koordinat: Ningyuan/Xingcheng (yaklaşık standart coğrafî değer)
+KRONOLOJI_CIN_MING_1115B	1627-09-30	Tianqi İmparatoru öldü	WebFetch aracıyla okundu)
+KRONOLOJI_CIN_MING_1115B	1628-08-13	Chongzhen, Yuan Chonghuan'ı Pingtai'da bakanlarla birlikte kabul etti	WebFetch aracıyla okundu)
+KRONOLOJI_CIN_MING_1115B	1629-12-11	Mançu ordusu Daan Geçidi'nden Ming sınırına girdi	WebFetch aracıyla okundu)
+KRONOLOJI_CIN_MING_1115B	1630-01-13	Yuan Chonghuan Pingtai'da yeniden çağrıldı ve zindana atıldı	WebFetch aracıyla okundu)
+KRONOLOJI_CIN_MING_1115B	1630-09-22	Yuan Chonghuan idam edildi	WebFetch aracıyla okundu)
 KRONOLOJI_COK_1923_1945	1925-01-01	Suriye'de Sultan Atraş önderliğinde Büyük Dürzî İsyanı başladı	"İlk zamanlar kontrolü kaybeden Fransızlar, Ekim 1925’te Şam’ı havadan ve karadan bombalamalarına rağmen isyan 1927 baha
 KRONOLOJI_COK_1923_1945	1925-02-13	Şeyh Said isyanı başladı	"Şeyh Said geri çekildiyse de 15 Nisan’da Muş ile Varto arasındaki Çarınçur köyünde yakalandı."
 KRONOLOJI_COK_1923_1945	1925-12-22	Cidde'nin teslimiyle Hicaz Krallığı sona erdi	"Bu zaferlerden sonra 10 Ocak 1926’da Hicaz kralı ilân edildi."
@@ -520,8 +557,12 @@ KRONOLOJI_COK_DOGU_500_1281	0636-01-01	Kaan hanedanı merkezini Calakmul'a taş�
 KRONOLOJI_COK_DOGU_500_1281	0686-01-01	Yuknoom Yich'aak K'ahk' Kaanul tahtına resmen çıkıyor	alıntılar OCR metninde birebir sınandı), «Calakmul»: "Yich'aak K'ahk's formal enthronement in 686 was duly recorded by" 
 KRONOLOJI_COK_DOGU_500_1281	0292-01-01	Tikal Stela 29: ilk çağdaş tarihli anıt (8.12.14.8.15)	alıntılar OCR metninde birebir sınandı), «Tikal»: "the first contemporary date, on Stela 29, does not appear until 292" 
 KRONOLOJI_COK_DOGU_500_1281	0431-03-10	K'uk' Bahlam I Palenque hanedanını başlatıyor	alıntılar OCR metninde birebir sınandı), «Palenque»: "His reign began in 431" … "K'uk' Bahlam I" … "431-435"
+KRONOLOJI_COK_DOGU_500_1281	0800-01-01	Cerro Baúl Wari kolonisi: iki evreli işgal, mimari yeniden düzenleme (≈800)	WebFetch ile okundu) | «Radiocarbon dates suggest a two-phase colonial occupation divided at ca. A.D. 800.»
+KRONOLOJI_COK_DOGU_500_1281	1000-01-01	Wari ve Tiwanaku gerilemeye girer (≈1000)	WebFetch ile okundu) | «For unknown reasons, Wari and Tiwanaku entered decline ca. A.D. 1000.»
 KRONOLOJI_COK_DOGU_500_1281	1000-01-01	Wari ve Tiwanaku gerilemeye girer (≈1000)	«Before the Inca reigned, two empires held sway over the central Andes from anno Domini 600 to 1000.»
 KRONOLOJI_COK_DOGU_500_1281	0850-01-01	Pueblo Bonito, Una Vida ve Peñasco Blanco büyük evleri inşa edilir (800'lerin ortası-sonu)	«The cultural flowering of the Chacoan people began in the mid 800s and lasted more than 300 years.»
+KRONOLOJI_COK_DOGU_500_1281	0735-01-01	Dos Pilas-Aguateca hanedanı Ceibal'i yener (735)	WebFetch ile okundu) | «the Classic-Period decline of Ceibal started with its defeat by the Dos Pilas-Aguateca dynasty i
+KRONOLOJI_COK_DOGU_500_1281	0810-01-01	Güneybatı Maya ovalarında siyasi çözülme dalgası: Aguateca terk edilir (≈810)	WebFetch ile okundu) | «a major wave of political disintegration occurred around AD 810.»
 KRONOLOJI_COK_DOGU_500_1281	0810-01-01	Güneybatı Maya ovalarında siyasi çözülme dalgası: Aguateca terk edilir (≈810)	«Following the defeat of Ceibal in AD 735, Dos Pilas was also vanquished in AD 761.»
 KRONOLOJI_COK_DOGU_500_1281	0950-01-01	Toltekler orta Meksika'ya hâkim olur (950–1150/1200)	sayfa okundu): "The evidence suggests the existence of a Toltec empire, but its extent and duration are unknown."
 KRONOLOJI_COK_DOGU_500_1281	1101-01-01	Tula'nın terki: kıtlık ve iç savaş (12. yüzyıl)	sayfa okundu): "The reasons for Tula's demise are not clear. Aztec legends attribute it to drought, famine, and civil un
@@ -674,8 +715,29 @@ KRONOLOJI_COK_HOLLANDA	1944-12-16	Ardenler Taarruzu başladı	ikincil kaynak
 KRONOLOJI_COK_HOLLANDA	1945-05-05	Hollanda'daki Alman kuvvetleri Wageningen'de teslim oldu	ikincil kaynak
 KRONOLOJI_COK_HOLLANDA	1948-01-01	Benelüks Gümrük Birliği yürürlüğe girdi	ikincil kaynak
 KRONOLOJI_COK_HOLLANDA	-0057-01-01	Caesar Sabis'te Belgae'yi yendi — Gallia Belgica'nın fethi	yıl hassasiyeti
+KRONOLOJI_COK_HOLLANDA	-0057-01-01	Caesar Sabis'te Belgae'yi yendi — Gallia Belgica'nın fethi	ikincil
 KRONOLOJI_COK_HOLLANDA	0069-01-01	Batav isyanı (Civilis) başladı	yıl hassasiyeti
+KRONOLOJI_COK_HOLLANDA	0069-01-01	Batav isyanı (Civilis) başladı	ikincil
+KRONOLOJI_COK_HOLLANDA	0406-12-31	Vandal, Alan ve Süevler Ren'i geçti — Galya (Belgica dâhil) çöktü	ikincil
+KRONOLOJI_COK_HOLLANDA	0695-11-22	Willibrord Frizyalıların başpiskoposu oldu — Utrecht piskoposluğunun temeli	ikincil
 KRONOLOJI_COK_HOLLANDA	0834-01-01	Vikinglerin Dorestad baskınları başladı	yıl hassasiyeti
+KRONOLOJI_COK_HOLLANDA	0834-01-01	Vikinglerin Dorestad baskınları başladı	ikincil
+KRONOLOJI_COK_HOLLANDA	1302-07-11	Altın Mahmuz Muharebesi (Kortrijk)	ikincil
+KRONOLOJI_COK_HOLLANDA	1428-07-03	Delft Barışı — Philip Hollanda'nın vârisi	ikincil
+KRONOLOJI_COK_HOLLANDA	1500-02-24	Gent'te V. Karl doğdu	ikincil
+KRONOLOJI_COK_HOLLANDA	1567-08-22	Alba Dükü Brüksel'e girdi	ikincil
+KRONOLOJI_COK_HOLLANDA	1576-11-04	İspanyol Öfkesi — Anvers yağmalandı	ikincil
+KRONOLOJI_COK_HOLLANDA	1629-09-14	's-Hertogenbosch Frederik Hendrik'e teslim oldu	ikincil
+KRONOLOJI_COK_HOLLANDA	1706-05-23	Ramillies Muharebesi — Marlborough Güney Hollanda'yı aldı	ikincil
+KRONOLOJI_COK_HOLLANDA	1708-07-11	Oudenaarde Muharebesi	ikincil
+KRONOLOJI_COK_HOLLANDA	1709-09-11	Malplaquet Muharebesi	ikincil
+KRONOLOJI_COK_HOLLANDA	1745-05-11	Fontenoy Muharebesi — Fransa Avusturya Hollandası'na girdi	ikincil
+KRONOLOJI_COK_HOLLANDA	1806-06-05	Louis Bonaparte Holland Kralı oldu	ikincil
+KRONOLOJI_COK_HOLLANDA	1831-08-02	On Gün Seferi — Hollanda Belçika'ya girdi	ikincil
+KRONOLOJI_COK_HOLLANDA	1914-10-16	Yser Muharebesi başladı — Belçika'nın son köşesi	ikincil
+KRONOLOJI_COK_HOLLANDA	1915-04-22	İkinci Ypres Muharebesi — ilk geniş gaz saldırısı	ikincil
+KRONOLOJI_COK_HOLLANDA	1951-04-18	Paris Antlaşması: Avrupa Kömür ve Çelik Topluluğu	ikincil
+KRONOLOJI_COK_HOLLANDA	1957-03-25	Roma Antlaşması: Avrupa Ekonomik Topluluğu	ikincil
 KRONOLOJI_COK_INCE_ANADOLU_IRAN	1379-01-01	Tâceddin Bey Niksar'da Kadı Burhâneddin ile Eretna kuvvetlerini bozdu, Eretna'ya vergiyi kesip bağımsızlaştı	781'den (1379) itibaren de bağımsız hareket etmeye başladı')
 KRONOLOJI_COK_INCE_ANADOLU_IRAN	1380-01-01	Mar'aşîler Mîrândeşt'te Rüstemdâr Meliki Kubâd'ı yendi	ertesi yıl Lekter'de yapılan, Melik Kubâd'ın öldürüldüğü ikinci savaşta Rüstemdâr ordusunu tamamen dağıttılar')
 KRONOLOJI_COK_INCE_ANADOLU_IRAN	1385-01-01	Seyyid Kemâleddin Esterâbâd'da Timur'a itaat etti	arkasından da onun adına sikke bastırdı (Hâfız-ı Ebrû, II, 628)')
@@ -1422,15 +1484,22 @@ KRONOLOJI_GUNEY_ASYA	1769-01-01	Patan ve Bhaktapur da alındı; vadi tek yöneti
 KRONOLOJI_GUNEY_ASYA	1814-11-01	İngiliz-Nepal (Gorkha) Savaşı başladı	ayrıntı: John Pemble, The Invasion of Nepal
 KRONOLOJI_GUNEY_ASYA	1639-01-01	Keşmir valisi Zafer Han'ın seferi Ladakh'ı Bâbürlü tâbiiyetine soktu	ayrıntı: L. Petech, The Kingdom of Ladakh
 KRONOLOJI_GUNEY_ASYA	1805-01-01	Travankur İngilizler'le tâbilik antlaşması imzaladı	önceki: bulunamadı — dayanak: C. U. Aitchison, Treaties, Engagements and Sanads
+KRONOLOJI_GURCISTAN	1121-08-12	Didgori Savaşı — IV. David (Kurucu) büyük Selçuklu-Türkmen ordusunu yendi	devletler.js gurcistan künyesi (TDV, önceden doğrulanmış)
+KRONOLOJI_GURCISTAN	1122-01-01	Tiflis'in alınıp başkent yapılması	devletler.js gurcistan künyesi (TDV)
+KRONOLOJI_GURCISTAN	1184-01-01	Kraliçe Tamar tahta çıktı — altın çağ başladı	devletler.js gurcistan künyesi (TDV)
 KRONOLOJI_GURCISTAN	1490-01-01	Krallığın Kartli, Kaheti ve İmereti'ye bölünmesi	devletler.js gurcistan/imereti künyeleri
+KRONOLOJI_GURCISTAN	1490-01-01	İmereti Krallığı'nın ayrı krallık olarak ortaya çıkışı	devletler.js imereti künyesi (bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik kaynak)
 KRONOLOJI_GURCISTAN	1578-08-24	Tiflis'in Lala Mustafa Paşa tarafından fethi	birebirliği sınandı
 KRONOLOJI_GURCISTAN	1578-08-24	Tiflis'in Lala Mustafa Paşa tarafından fethi	daha önce künyede 1578-01-01 yazılıydı, kaynaksızdı
 KRONOLOJI_GURCISTAN	1578-08-24	Tiflis'in Lala Mustafa Paşa tarafından fethi	mükerrer olarak kaldırıldı
 KRONOLOJI_GURCISTAN	1590-03-21	Ferhad Paşa Antlaşması — Gürcistan'ın büyük kısmı Osmanlı'da kaldı	ferhad-pasa-antlasmasi slugu ÖLÜ (302). 21 Mart günü bu maddelerde YOK (yalnız 998/1590)
 KRONOLOJI_GURCISTAN	1632-01-01	İhtida eden Rostom'un Kartli'ye (Tiflis vilayeti) vali tayini	eski atıf `tiflis` — alıntı `tiflis` gövdesinde yok, `gurcistan` gövdesinde BİREBİR, UMIT-W49 6 Ekim 2026 — '1632'de Tif
 KRONOLOJI_GURCISTAN	1723-06-24	Osmanlı'nın Tiflis'i son kez alması — Tiflis Beylerbeyiliği kuruldu	aynı harekât, data/kronoloji_iran.js'in 1723-06-24 kaydıyla aynı dunya puanı)
+KRONOLOJI_GURCISTAN	1783-08-04	Georgievsk Antlaşması — Kartli-Kaheti Rusya himayesine girdi	devletler.js gurcistan künyesi (TDV, önceden doğrulanmış)
 KRONOLOJI_GURCISTAN	1810-03-04	İmereti Krallığı'nın kesin ilhakı — Kral II. Solomon tahttan indirildi	devletler.js imereti künyesi
 KRONOLOJI_GURCISTAN	1810-03-04	İmereti Krallığı'nın kesin ilhakı — Kral II. Solomon tahttan indirildi	data/olaylar_ek16.js (standart akademik kaynak, zaten doğrulanmış)
+KRONOLOJI_GURCISTAN	1921-02-25	Sovyet Rusya ordularının Tiflis'i işgali	devletler.js gurcistan-demokratik-cumhuriyeti künyesi (TDV — işgal 'Şubat 1921'de, gün TDV'de yok, atlasın kendi verisiy
+KRONOLOJI_GURCISTAN	1921-03-16	Batum'un düşüşü — Gürcistan Demokratik Cumhuriyeti'nin sonu	devletler.js gurcistan-demokratik-cumhuriyeti künyesi (TDV)
 KRONOLOJI_HABSBURG	1526-08-29	Mohaç Meydan Savaşı ve Habsburg mirasının doğuşu	depo savaslar.js
 KRONOLOJI_HABSBURG	1529-09-27	I. Viyana Kuşatması	depo savaslar.js (1529-09-27)
 KRONOLOJI_HABSBURG	1532-08-05	Güns (Kőszeg) kuşatması ve Alaman seferinin dönüşü	depo savaslar.js (1532-08-05)
@@ -1931,6 +2000,7 @@ KRONOLOJI_KUZEYAFRIKA	1576-01-01	Osmanlı desteğiyle Abdülmelik Fas'a girdi	"1
 KRONOLOJI_KUZEYAFRIKA	1578-08-04	Vâdilmehâzin (Üç Kral) Savaşı — Portekiz Haçlı ordusu imha edildi	"Abdülmelik'in hastalıktan savaş alanında ölümü"
 KRONOLOJI_KUZEYAFRIKA	1588-01-01	Ahmed el-Mansûr Osmanlı'ya vergiyi kesti	ardından elçilik heyeti gönderilmesi
 KRONOLOJI_KUZEYAFRIKA	1299-01-01	Merînî kuşatması — şehir 120.000 can pahasına düşmedi	bkz. [[merini]]
+KRONOLOJI_KUZEYAFRIKA	1551-08-15	Sinan Paşa'nın donanması Trablus'u fethetti	devletler.js'teki mevcut kayıt Turgut Reis'i öne çıkarıyordu, TDV'nin asıl kumandanı (Sinan Paşa) ile birlikte verildi
 KRONOLOJI_KUZEYAFRIKA	1556-01-01	Turgut Reis beylerbeyi atandı	dokuz yıllık yönetim dönemi başladı (Fizan'a kadar) (1556)
 KRONOLOJI_KUZEYAFRIKA	1801-05-14	ABD ile Birinci Barbary Savaşı başladı	gemi kaçırılması ve liman ablukası (1796-1805)
 KRONOLOJI_KUZEYAFRIKA	1911-10-09	Trablus şehri İtalyan işgaline düştü	"8 Ekim 1911 Tobruk işgali"
@@ -1997,6 +2067,7 @@ KRONOLOJI_MACARISTAN	1682-09-16	Thököly İmre'nin Fülek'te Osmanlı vasalı O
 KRONOLOJI_MACARISTAN	1682-09-16	Thököly İmre'nin Fülek'te Osmanlı vasalı Orta Macar kralı olarak tanınması	kaynakta o gün bulunamadı
 KRONOLOJI_MACARISTAN	1685-10-15	Thököly'nin Varad'da tutuklanması ve Orta Macar Krallığı'nın çöküşü	"2 Ocak 1686'da Belgrad'da serbest bırakıldığında Orta Macar Krallığı artık ortadan kalkmıştı"
 KRONOLOJI_MACARISTAN	1711-04-29	Szatmár Barışı	"a ratifikálásra pedig május 26-án Bécsben került sor"
+KRONOLOJI_MACARISTAN	1711-04-29	Szatmár Barışı	kronoloji_habsburg.js aynı olayı 29 Kasım'da tutuyordu — ikisi de ulusal arşivin gününe hizalandı
 KRONOLOJI_MEMLUK	1298-01-01	Sultan Lâçin toprakları yeniden ölçtürdü — er-Ravkü'l-Hüsâmî	akademik (kesin kırat oranı ve tarih için: al-Rawk al-Husami, 697/1298)
 KRONOLOJI_MEMLUK	1303-08-08	Doğu Akdeniz depremi İskenderiye Feneri'ni ve Kahire'nin minarelerini yıktı	akademik (sismolojik detay ve tsunami için: 1303 Crete earthquake, tahmini büyüklük ve İskenderiye'deki hasar)
 KRONOLOJI_MEMLUK	1315-01-01	Nâsır Muhammed büyük toprak tahririni tamamlattı — er-Ravkü'n-Nâsırî	akademik (el-Makrîzî/el-Kalkaşendî tarih ihtilafı ve idari bölünme için: Al-Ruk al-Nasiri)
@@ -2077,7 +2148,9 @@ KRONOLOJI_ORTA_ASYA	1551-06-01	Sviyajsk kalesi kuruldu — Kazan'ın karşı yak
 KRONOLOJI_ORTA_ASYA	1502-06-01	Saray'ın yıkılışından sonra Astarhan Kırım nüfuzuna girdi	olayın kendisi kronoloji_altinorda.js ve kronoloji_kirim.js'te 1502-01-01 tarihiyle ZATEN var, bu madde onun ASTARHAN'A 
 KRONOLOJI_ORTA_ASYA	1556-06-02	Astarhan hanedanı Buhara'ya sığındı — Canoğulları hânedanı doğdu	hanedanın 1599'da iktidara gelişi kronoloji_ozbek.js'te ZATEN var, tekrarlanmadı
 KRONOLOJI_ORTA_ASYA	1580-01-01	Seyfi Çelebi Kırgızları Osmanlı okuruna tanıttı	tarih YAKLAŞIK, kaynak 'XVI. yüzyılın ikinci yarısı' diyor
+KRONOLOJI_ORTA_ASYA	1347-01-02	Tuğluk Timur Çağatay ulusunun doğu kanadında han ilân edildi — Moğulistan doğdu	devletler.js mogulistan künyesi — TDV'de müstakil madde YOK, dayanak standart akademik kaynak (künyenin kendi beyanı)
 KRONOLOJI_ORTA_ASYA	1514-01-02	Sultan Said Han Yarkent (Sa'îdiyye) Hanlığı'nı kurdu	devletler.js yarkent-hanligi künyesi — künye kendi kaynak alanında 'yetersiz' damgası taşıyor, gizlenmiyor
+KRONOLOJI_ORTA_ASYA	1705-01-01	Yarkent Hanlığı fiilen sona erdi	devletler.js yarkent-hanligi künyesi — TDV müstakil madde vermiyor, dayanak standart akademik kaynak
 KRONOLOJI_ORTA_ASYA	1634-01-02	Hara Hula Cungarya'da Oyrat Hanlığı'nı yeniden canlandırdı	devletler.js cungar künyesi (1634-1758)
 KRONOLOJI_ORTA_ASYA	1733-01-01	Mahtumkulu doğdu — Türkmen edebî dilinin kurucusu	doğum yılı kaynağın kendi ifadesiyle 'genellikle kabul edildiğine göre'
 KRONOLOJI_OZBEK	1510-12-02	Şeybânî Han'ın Merv'de yenilip öldürülmesi	kronoloji_iran.js ile çapraz doğrulandı
@@ -2247,6 +2320,7 @@ KRONOLOJI_SINIR_AFRIKA	1893-07-12	İngiliz-Fransız Antlaşması — Altın Kıy
 KRONOLOJI_SINIR_AFRIKA	1533-07-22	Osmanlılar Kostantîne'ye garnizon kurarak bölgede tam hâkimiyet sağladı	hicrî: tabular, Perşembe epoch (KASA PAZAR 5 Kasım 2026)
 KRONOLOJI_SINIR_AFRIKA	1577-03-20	Fizan Osmanlı hâkimiyetine girdi	hicrî: tabular, Perşembe epoch (KASA PAZAR 5 Kasım 2026)
 KRONOLOJI_SINIR_AFRIKA	1914-08-26	Alman Togosu'nun vekil valisi kolonisini kayıtsız şartsız teslim etti — ülke İngiliz-Fransız ortak askerî yönetimine geçti	«Under this agreement Togoland was to be jointly administered, under martial law, by British and French officials. To th
+KRONOLOJI_SINIR_AFRIKA	1684-01-01	Changamire Dombo'nun Rozvi devleti kuruldu — Zimbabve platosunda Torva'nın yerini Rozvi aldı	sayfa.py oku ham, 5 Kasım 2026): «Monomutapa adıyla anılan bu imparatorluk, XVII. yüzyılın sonlarında Portekizliler’in g
 KRONOLOJI_SINIR_AFRIKA	1840-01-01	Mzilikazi'nin Ndebele (Matabele) devleti Zimbabve platosuna yerleşti — Rozvi hâkimiyeti sona erdi	sayfa.py oku ham, 5 Kasım 2026): «Bundan daha etkilisi Ndebele Devleti’ni kuran Mzilikazi güçlerinin istilâsıdır. Bölge 
 KRONOLOJI_SINIR_AFRIKA	1840-01-01	Mzilikazi'nin Ndebele (Matabele) devleti Zimbabve platosuna yerleşti — Rozvi hâkimiyeti sona erdi	«Zimbabve tarihinde etkili olan ikinci Bantu göçü 1830’larda bu defa güneyden geldi.»
 KRONOLOJI_SINIR_AKDENIZ3	-0412-01-01	Archelaos Pella’yı Makedonya’nın başkenti yaptı (MÖ 413-399 arası)	t: «Conquistata di Romani (168 a.C.)»
@@ -2791,68 +2865,104 @@ KRONOLOJI_SINIR_BENELUX	-0015-01-01	Tongeren'de Tungri civitas'ı kuruldu (Atuat
 KRONOLOJI_SINIR_BENELUX	-0019-01-01	Nijmegen'de Hunerberg ordugâhı kuruldu	yıl yaklaşık, ikincil
 KRONOLOJI_SINIR_BENELUX	-0019-01-01	Nijmegen'de Hunerberg ordugâhı kuruldu	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	0395-01-17	Gallia Belgica ve Aşağı Ren şehirleri (Maastricht, Nijmegen, Utrecht, Tournai) 395 bölüşümünde Batı Roma payına düştü	atlas künyeleri roma-imp / bati-roma
+KRONOLOJI_SINIR_BENELUX	0395-01-17	Gallia Belgica ve Aşağı Ren şehirleri (Maastricht, Nijmegen, Utrecht, Tournai) 395 bölüşümünde Batı Roma payına düştü	ikincil
 KRONOLOJI_SINIR_BENELUX	0395-01-17	Gallia Belgica ve Aşağı Ren şehirleri (Maastricht, Nijmegen, Utrecht, Tournai) 395 bölüşümünde Batı Roma payına düştü	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	0476-09-04	Batı Roma'nın sonu: Maastricht, Nijmegen, Utrecht ve Tournai künyesiz	künye bati-roma
+KRONOLOJI_SINIR_BENELUX	0476-09-04	Batı Roma'nın sonu: Maastricht, Nijmegen, Utrecht ve Tournai künyesiz	ikincil
 KRONOLOJI_SINIR_BENELUX	0476-09-04	Batı Roma'nın sonu: Maastricht, Nijmegen, Utrecht ve Tournai künyesiz	SINIR-BENELUX
+KRONOLOJI_SINIR_BENELUX	0843-08-10	Verdun Antlaşması: Maastricht, Nijmegen ve Utrecht Orta Francia'da, Tournai Batı Francia'da	ikincil
 KRONOLOJI_SINIR_BENELUX	0843-08-10	Verdun Antlaşması: Maastricht, Nijmegen ve Utrecht Orta Francia'da, Tournai Batı Francia'da	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	0862-01-01	Flandre Kontluğu'nun doğuşu: Tournai Flandre kontlarının etki alanında	«Tournai» (counts of Flanders largely controlled from the 860s)
 KRONOLOJI_SINIR_BENELUX	0862-01-01	Flandre Kontluğu'nun doğuşu: Tournai Flandre kontlarının etki alanında	yıl hassasiyeti
+KRONOLOJI_SINIR_BENELUX	0862-01-01	Flandre Kontluğu'nun doğuşu: Tournai Flandre kontlarının etki alanında	ikincil
 KRONOLOJI_SINIR_BENELUX	0862-01-01	Flandre Kontluğu'nun doğuşu: Tournai Flandre kontlarının etki alanında	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	0962-02-02	I. Otto imparator oldu: Maastricht, Nijmegen ve Utrecht Kutsal Roma'da	atlas kronolojisi 0962-02-02
+KRONOLOJI_SINIR_BENELUX	0962-02-02	I. Otto imparator oldu: Maastricht, Nijmegen ve Utrecht Kutsal Roma'da	ikincil
 KRONOLOJI_SINIR_BENELUX	0962-02-02	I. Otto imparator oldu: Maastricht, Nijmegen ve Utrecht Kutsal Roma'da	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	1000-01-01	Liège Prens-Piskoposluğu: Tongeren piskoposluk şehri	devletler.js liege-piskoposlugu f 1000
 KRONOLOJI_SINIR_BENELUX	1000-01-01	Liège Prens-Piskoposluğu: Tongeren piskoposluk şehri	yıl hassasiyeti
+KRONOLOJI_SINIR_BENELUX	1000-01-01	Liège Prens-Piskoposluğu: Tongeren piskoposluk şehri	ikincil
 KRONOLOJI_SINIR_BENELUX	1000-01-01	Liège Prens-Piskoposluğu: Tongeren piskoposluk şehri	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	1024-01-01	Utrecht Prens-Piskoposluğu dünyevî yetki kazandı	devletler.js utrecht-piskoposlugu f 1024
 KRONOLOJI_SINIR_BENELUX	1024-01-01	Utrecht Prens-Piskoposluğu dünyevî yetki kazandı	yıl hassasiyeti
+KRONOLOJI_SINIR_BENELUX	1024-01-01	Utrecht Prens-Piskoposluğu dünyevî yetki kazandı	ikincil
 KRONOLOJI_SINIR_BENELUX	1024-01-01	Utrecht Prens-Piskoposluğu dünyevî yetki kazandı	SINIR-BENELUX
+KRONOLOJI_SINIR_BENELUX	1366-09-21	Loon Kontluğu Liège Prens-Piskoposluğu ile birleşti: Hasselt	ikincil
 KRONOLOJI_SINIR_BENELUX	1366-09-21	Loon Kontluğu Liège Prens-Piskoposluğu ile birleşti: Hasselt	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	1514-01-01	Groningen Gelre Dükü Charles'ın efendiliğine geçti	yıl hassasiyeti
+KRONOLOJI_SINIR_BENELUX	1514-01-01	Groningen Gelre Dükü Charles'ın efendiliğine geçti	ikincil
 KRONOLOJI_SINIR_BENELUX	1514-01-01	Groningen Gelre Dükü Charles'ın efendiliğine geçti	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	1515-01-01	Saksonlu Georg Frizya haklarını sattı — Leeuwarden Habsburg Hollandası'na geçti	atlas sınır kronolojisi 1515-01-01 (Stavoren)
 KRONOLOJI_SINIR_BENELUX	1515-01-01	Saksonlu Georg Frizya haklarını sattı — Leeuwarden Habsburg Hollandası'na geçti	yıl hassasiyeti
+KRONOLOJI_SINIR_BENELUX	1515-01-01	Saksonlu Georg Frizya haklarını sattı — Leeuwarden Habsburg Hollandası'na geçti	ikincil
 KRONOLOJI_SINIR_BENELUX	1515-01-01	Saksonlu Georg Frizya haklarını sattı — Leeuwarden Habsburg Hollandası'na geçti	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	1528-10-20	Utrecht Prens-Piskoposluğu dünyevî yetkiyi V. Karl'a devretti (Utrecht)	bir kaynak 21 Ekim)
 KRONOLOJI_SINIR_BENELUX	1528-10-20	Utrecht Prens-Piskoposluğu dünyevî yetkiyi V. Karl'a devretti (Utrecht)	ikincil kaynak
 KRONOLOJI_SINIR_BENELUX	1528-10-20	Utrecht Prens-Piskoposluğu dünyevî yetkiyi V. Karl'a devretti (Utrecht)	SINIR-BENELUX
+KRONOLOJI_SINIR_BENELUX	1536-12-10	Grave Antlaşması: Groningen ve Ommelanden V. Karl'ın oldu	ikincil
 KRONOLOJI_SINIR_BENELUX	1536-12-10	Grave Antlaşması: Groningen ve Ommelanden V. Karl'ın oldu	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	1543-09-07	Venlo Antlaşması: Gelre Dükalığı V. Karl'a geçti (Nijmegen, Arnhem)	ikincil kaynak
 KRONOLOJI_SINIR_BENELUX	1543-09-07	Venlo Antlaşması: Gelre Dükalığı V. Karl'a geçti (Nijmegen, Arnhem)	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	1581-07-26	Vazgeçme Yasası: Leiden, Delft ve Arnhem Birleşik Eyaletler'e geçti	atlas künyesi hollanda f 1581-07-26
+KRONOLOJI_SINIR_BENELUX	1581-07-26	Vazgeçme Yasası: Leiden, Delft ve Arnhem Birleşik Eyaletler'e geçti	ikincil
 KRONOLOJI_SINIR_BENELUX	1581-07-26	Vazgeçme Yasası: Leiden, Delft ve Arnhem Birleşik Eyaletler'e geçti	SINIR-BENELUX
+KRONOLOJI_SINIR_BENELUX	1590-03-04	Breda Turfschip hilesiyle Hollanda eline geçti	ikincil
 KRONOLOJI_SINIR_BENELUX	1590-03-04	Breda Turfschip hilesiyle Hollanda eline geçti	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	1594-07-22	Groningen'in teslimi: Maurits şehri İspanyollardan alıp Birleşik Eyaletler'e kattı (Reductie van Groningen)	SINIR-BENELUX
+KRONOLOJI_SINIR_BENELUX	1625-06-05	Spinola Breda'yı aldı	ikincil
 KRONOLOJI_SINIR_BENELUX	1625-06-05	Spinola Breda'yı aldı	SINIR-BENELUX
+KRONOLOJI_SINIR_BENELUX	1629-09-14	's-Hertogenbosch Frederik Hendrik'e teslim oldu	ikincil
 KRONOLOJI_SINIR_BENELUX	1629-09-14	's-Hertogenbosch Frederik Hendrik'e teslim oldu	SINIR-BENELUX
+KRONOLOJI_SINIR_BENELUX	1637-10-10	Frederik Hendrik Breda'yı geri aldı	ikincil
 KRONOLOJI_SINIR_BENELUX	1637-10-10	Frederik Hendrik Breda'yı geri aldı	SINIR-BENELUX
+KRONOLOJI_SINIR_BENELUX	1668-05-02	Aix-la-Chapelle Antlaşması: Tournai Fransa'ya bırakıldı	ikincil
 KRONOLOJI_SINIR_BENELUX	1668-05-02	Aix-la-Chapelle Antlaşması: Tournai Fransa'ya bırakıldı	SINIR-BENELUX
+KRONOLOJI_SINIR_BENELUX	1673-07-01	Maastricht Fransız kuşatmasında teslim oldu	ikincil
 KRONOLOJI_SINIR_BENELUX	1673-07-01	Maastricht Fransız kuşatmasında teslim oldu	SINIR-BENELUX
+KRONOLOJI_SINIR_BENELUX	1678-08-10	Nijmegen Barışı: Maastricht Hollanda'ya iade edildi	ikincil
 KRONOLOJI_SINIR_BENELUX	1678-08-10	Nijmegen Barışı: Maastricht Hollanda'ya iade edildi	SINIR-BENELUX
+KRONOLOJI_SINIR_BENELUX	1678-09-17	Nijmegen Antlaşması: Ypres Fransa'ya bırakıldı	ikincil
 KRONOLOJI_SINIR_BENELUX	1678-09-17	Nijmegen Antlaşması: Ypres Fransa'ya bırakıldı	SINIR-BENELUX
+KRONOLOJI_SINIR_BENELUX	1684-06-07	Fransa Lüksemburg kalesini ve dükalığı ele geçirdi	ikincil
 KRONOLOJI_SINIR_BENELUX	1684-06-07	Fransa Lüksemburg kalesini ve dükalığı ele geçirdi	SINIR-BENELUX
+KRONOLOJI_SINIR_BENELUX	1691-04-10	Fransa Mons'u aldı	ikincil
 KRONOLOJI_SINIR_BENELUX	1691-04-10	Fransa Mons'u aldı	SINIR-BENELUX
+KRONOLOJI_SINIR_BENELUX	1692-06-30	Fransa Namur kalesini aldı	ikincil
 KRONOLOJI_SINIR_BENELUX	1692-06-30	Fransa Namur kalesini aldı	SINIR-BENELUX
+KRONOLOJI_SINIR_BENELUX	1695-09-05	Müttefikler Namur kalesini geri aldı	ikincil
 KRONOLOJI_SINIR_BENELUX	1695-09-05	Müttefikler Namur kalesini geri aldı	SINIR-BENELUX
+KRONOLOJI_SINIR_BENELUX	1709-09-03	Tournai kalesi Müttefiklere teslim oldu	ikincil
 KRONOLOJI_SINIR_BENELUX	1709-09-03	Tournai kalesi Müttefiklere teslim oldu	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	1795-01-19	Amsterdam, Rotterdam, Leiden, Delft, Utrecht, Arnhem, Groningen, Leeuwarden, Nijmegen, Middelburg, Enschede ve Stavoren Batav Cumhuriyeti'ne geçti	ikincil kaynak
 KRONOLOJI_SINIR_BENELUX	1795-01-19	Amsterdam, Rotterdam, Leiden, Delft, Utrecht, Arnhem, Groningen, Leeuwarden, Nijmegen, Middelburg, Enschede ve Stavoren Batav Cumhuriyeti'ne geçti	SINIR-BENELUX
+KRONOLOJI_SINIR_BENELUX	1795-10-01	Stavelot–Malmedy, Limburg ve Lüksemburg doğusunun ilhakı: Eupen, Malmedy, St. Vith	ikincil
 KRONOLOJI_SINIR_BENELUX	1795-10-01	Stavelot–Malmedy, Limburg ve Lüksemburg doğusunun ilhakı: Eupen, Malmedy, St. Vith	SINIR-BENELUX
+KRONOLOJI_SINIR_BENELUX	1810-07-09	Leiden, Delft ve Arnhem Napoléon'un imparatorluk yönetimine girdi	ikincil
 KRONOLOJI_SINIR_BENELUX	1810-07-09	Leiden, Delft ve Arnhem Napoléon'un imparatorluk yönetimine girdi	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	1813-11-30	Prens Willem'in Scheveningen'e çıkışı: Leiden, Delft ve Arnhem bağımsız Hollanda'ya döndü	atlas sınır kronolojisi 1813-11-30 (Arnhem, Lahey)
+KRONOLOJI_SINIR_BENELUX	1813-11-30	Prens Willem'in Scheveningen'e çıkışı: Leiden, Delft ve Arnhem bağımsız Hollanda'ya döndü	ikincil
 KRONOLOJI_SINIR_BENELUX	1813-11-30	Prens Willem'in Scheveningen'e çıkışı: Leiden, Delft ve Arnhem bağımsız Hollanda'ya döndü	SINIR-BENELUX
+KRONOLOJI_SINIR_BENELUX	1814-02-02	Müttefikler Brüksel’e girdi: Belçika’da Fransız yönetiminin sonu (Müttefik Genel Valiliği)	ikincil
 KRONOLOJI_SINIR_BENELUX	1814-02-02	Müttefikler Brüksel’e girdi: Belçika’da Fransız yönetiminin sonu (Müttefik Genel Valiliği)	SINIR-BENELUX
+KRONOLOJI_SINIR_BENELUX	1814-05-04	Carnot Anvers’i Müttefiklere teslim etti	ikincil
 KRONOLOJI_SINIR_BENELUX	1814-05-04	Carnot Anvers’i Müttefiklere teslim etti	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	1814-05-30	Paris Antlaşması: Kuzey Brabant Fransız yönetiminden çıktı	napoleon-empire.org, First Peace of Paris tam metin
 KRONOLOJI_SINIR_BENELUX	1814-05-30	Paris Antlaşması: Kuzey Brabant Fransız yönetiminden çıktı	historion.iovan.net (Blok) — «Done at Paris, the 30th of May, in the year of our Lord 1814. / Holland, placed under the 
+KRONOLOJI_SINIR_BENELUX	1830-10-04	Belçika bağımsızlığını ilan etti: Hasselt, Sint-Truiden, Huy ve Dinant Belçika'da	ikincil
 KRONOLOJI_SINIR_BENELUX	1830-10-04	Belçika bağımsızlığını ilan etti: Hasselt, Sint-Truiden, Huy ve Dinant Belçika'da	SINIR-BENELUX
+KRONOLOJI_SINIR_BENELUX	1871-01-18	Alman İmparatorluğu ilan edildi: Eupen, Malmedy ve St. Vith Alman Reich'ında	ikincil
 KRONOLOJI_SINIR_BENELUX	1871-01-18	Alman İmparatorluğu ilan edildi: Eupen, Malmedy ve St. Vith Alman Reich'ında	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	1890-11-23	III. Willem öldü — Lüksemburg, Wiltz ve Clervaux Nassau-Weilburg'lu Adolphe'un bağımsız Lüksemburg'una geçti	monarchie.lu (Luxembourg Grand-Ducal Court), 'History of the Nassau dynasty' — «until 1890, when the Grand Ducal crown r
 KRONOLOJI_SINIR_BENELUX	1914-08-20	Brüksel Alman işgaline girdi	atlas kronolojisi 1914-08-20
+KRONOLOJI_SINIR_BENELUX	1914-08-20	Brüksel Alman işgaline girdi	ikincil
 KRONOLOJI_SINIR_BENELUX	1914-08-20	Brüksel Alman işgaline girdi	SINIR-BENELUX
+KRONOLOJI_SINIR_BENELUX	1918-11-22	Brüksel Alman işgalinden kurtuldu — Belçika ordusu ve Kral Albert şehre girdi	ikincil
 KRONOLOJI_SINIR_BENELUX	1918-11-22	Brüksel Alman işgalinden kurtuldu — Belçika ordusu ve Kral Albert şehre girdi	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	1940-05-15	Hollanda ordusunun teslimi: Alman işgali kentlere yayıldı (Amsterdam, Utrecht, Leiden, Delft, Nijmegen, Arnhem, Groningen, Leeuwarden, Enschede)	atlas kronolojisi 1940
+KRONOLOJI_SINIR_BENELUX	1940-05-15	Hollanda ordusunun teslimi: Alman işgali kentlere yayıldı (Amsterdam, Utrecht, Leiden, Delft, Nijmegen, Arnhem, Groningen, Leeuwarden, Enschede)	ikincil
 KRONOLOJI_SINIR_BENELUX	1940-05-15	Hollanda ordusunun teslimi: Alman işgali kentlere yayıldı (Amsterdam, Utrecht, Leiden, Delft, Nijmegen, Arnhem, Groningen, Leeuwarden, Enschede)	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	1940-05-28	Belçika ordusunun teslimi: Alman işgali bütün Belçika’ya yerleşti (Gent, Brugge, Ypres, Namur, Mons, Tournai, Liège, Huy, Hasselt, Sint-Truiden, Arlon, Leuven)	atlas kronolojisi 1940
+KRONOLOJI_SINIR_BENELUX	1940-05-28	Belçika ordusunun teslimi: Alman işgali bütün Belçika’ya yerleşti (Gent, Brugge, Ypres, Namur, Mons, Tournai, Liège, Huy, Hasselt, Sint-Truiden, Arlon, Leuven)	ikincil
 KRONOLOJI_SINIR_BENELUX	1940-05-28	Belçika ordusunun teslimi: Alman işgali bütün Belçika’ya yerleşti (Gent, Brugge, Ypres, Namur, Mons, Tournai, Liège, Huy, Hasselt, Sint-Truiden, Arlon, Leuven)	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	1944-09-02	Alman işgalinin sonu: Mons, Tournai kurtarıldı	ikincil, akademik teyit bekler
 KRONOLOJI_SINIR_BENELUX	1944-09-02	Alman işgalinin sonu: Mons, Tournai kurtarıldı	SINIR-BENELUX
@@ -2864,9 +2974,11 @@ KRONOLOJI_SINIR_BENELUX	1944-09-07	Alman işgalinin sonu: Ypres, Huy, Hasselt ku
 KRONOLOJI_SINIR_BENELUX	1944-09-07	Alman işgalinin sonu: Ypres, Huy, Hasselt kurtarıldı	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	1944-09-08	Alman işgalinin sonu: Liège, Sint-Truiden kurtarıldı	ikincil, akademik teyit bekler
 KRONOLOJI_SINIR_BENELUX	1944-09-08	Alman işgalinin sonu: Liège, Sint-Truiden kurtarıldı	SINIR-BENELUX
+KRONOLOJI_SINIR_BENELUX	1944-09-11	Eupen kurtarıldı	ikincil
 KRONOLOJI_SINIR_BENELUX	1944-09-11	Eupen kurtarıldı	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	1944-09-12	Alman işgalinin sonu: Brugge kurtarıldı	ikincil, akademik teyit bekler
 KRONOLOJI_SINIR_BENELUX	1944-09-12	Alman işgalinin sonu: Brugge kurtarıldı	SINIR-BENELUX
+KRONOLOJI_SINIR_BENELUX	1944-09-12	Malmedy kurtarıldı	ikincil
 KRONOLOJI_SINIR_BENELUX	1944-09-12	Malmedy kurtarıldı	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	1944-09-14	Alman işgalinin sonu: Maastricht kurtarıldı	ikincil, akademik teyit bekler
 KRONOLOJI_SINIR_BENELUX	1944-09-14	Alman işgalinin sonu: Maastricht kurtarıldı	SINIR-BENELUX
@@ -2874,6 +2986,7 @@ KRONOLOJI_SINIR_BENELUX	1944-09-20	Alman işgalinin sonu: Nijmegen kurtarıldı	
 KRONOLOJI_SINIR_BENELUX	1944-09-20	Alman işgalinin sonu: Nijmegen kurtarıldı	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	1944-11-06	Alman işgalinin sonu: Middelburg kurtarıldı	ikincil, akademik teyit bekler
 KRONOLOJI_SINIR_BENELUX	1944-11-06	Alman işgalinin sonu: Middelburg kurtarıldı	SINIR-BENELUX
+KRONOLOJI_SINIR_BENELUX	1945-01-23	St. Vith kurtarıldı	ikincil
 KRONOLOJI_SINIR_BENELUX	1945-01-23	St. Vith kurtarıldı	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	1945-04-01	Alman işgalinin sonu: Enschede kurtarıldı	ikincil, akademik teyit bekler
 KRONOLOJI_SINIR_BENELUX	1945-04-01	Alman işgalinin sonu: Enschede kurtarıldı	SINIR-BENELUX
@@ -2885,9 +2998,13 @@ KRONOLOJI_SINIR_BENELUX	1945-04-16	Alman işgalinin sonu: Groningen kurtarıldı
 KRONOLOJI_SINIR_BENELUX	1945-04-16	Alman işgalinin sonu: Groningen kurtarıldı	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	1945-05-05	Alman işgalinin sonu: Rotterdam, Amsterdam, Utrecht, Leiden, Delft kurtarıldı	ikincil, akademik teyit bekler
 KRONOLOJI_SINIR_BENELUX	1945-05-05	Alman işgalinin sonu: Rotterdam, Amsterdam, Utrecht, Leiden, Delft kurtarıldı	SINIR-BENELUX
+KRONOLOJI_SINIR_BENELUX	1914-08-07	Liège Alman işgaline girdi (son fort 16 Ağustos)	ikincil
 KRONOLOJI_SINIR_BENELUX	1914-08-07	Liège Alman işgaline girdi (son fort 16 Ağustos)	SINIR-BENELUX
+KRONOLOJI_SINIR_BENELUX	1914-10-10	Anvers teslim oldu ve Alman işgaline girdi	ikincil
 KRONOLOJI_SINIR_BENELUX	1914-10-10	Anvers teslim oldu ve Alman işgaline girdi	SINIR-BENELUX
+KRONOLOJI_SINIR_BENELUX	1914-10-11	Gent Alman işgaline girdi	ikincil
 KRONOLOJI_SINIR_BENELUX	1914-10-11	Gent Alman işgaline girdi	SINIR-BENELUX
+KRONOLOJI_SINIR_BENELUX	1918-11-23	Son Alman birlikleri Belçika’dan çekildi: Liège, Anvers, Gent işgalden çıktı	ikincil
 KRONOLOJI_SINIR_BENELUX	1918-11-23	Son Alman birlikleri Belçika’dan çekildi: Liège, Anvers, Gent işgalden çıktı	SINIR-BENELUX
 KRONOLOJI_SINIR_BURGUND_SEPTIMANIA	0462-01-01	Narbonne: Vizigotlar şehre yerleşti, Roma yönetimi sona erdi (Septimania'nın başlangıcı)	castalialibrary.substack.com özeti): Theodoric II, Agrippinus'un çağrısıyla Gotları Narbonne'a yerleştirdi (462)
 KRONOLOJI_SINIR_BURGUND_SEPTIMANIA	0750-08-05	Narbonne: Emevî Hilâfeti sona erdi (750), şehir haritada boş (750-759)	künye emevi (t 0750-08-05)
@@ -3315,6 +3432,7 @@ KRONOLOJI_SINIR_DOGU_500_1281	1799-01-01	İngiliz Hindistanı (Şirket ve Taç D
 KRONOLOJI_SINIR_DOGU_500_1281	1799-01-01	İngiliz Hindistanı (Şirket ve Taç Dönemi) egemenliğine geçti — Banavasi	künye meysur t=1799-05-04.
 KRONOLOJI_SINIR_DOGU_500_1281	1947-08-15	Hindistan (Dominyon 1947; Cumhuriyet 1950-01-26) egemenliğine geçti — Banavasi	“The rulers of all the States geographically contiguous to India, with the exception of Junagadh and two small States un
 KRONOLOJI_SINIR_DOGU_500_1281	1948-04-15	Hindistan (Dominyon 1947; Cumhuriyet 1950-01-26) egemenliğine geçti — Chamba	açıldı, okundu): «These States were therefore taken over as a Chief Commissioner’s province on 15 April 1948.» (Himachal
+KRONOLOJI_SINIR_DOGU_500_1281	1948-04-15	Hindistan (Dominyon 1947; Cumhuriyet 1950-01-26) egemenliğine geçti — Chamba	WebFetch ile açıldı — özet metin, tam metin birebir sınanmadı): 15 Nisan 1948’de ~30 prenslik devletin birleşmesiyle Him
 KRONOLOJI_SINIR_DOGU_500_1281	1948-04-15	Hindistan (Dominyon 1947; Cumhuriyet 1950-01-26) egemenliğine geçti — Chamba	birleşen devletler listesinde Chamba var | BEYANLI YAKLAŞIKLIK: Menon’un metni Chamba’yı adıyla saymaz (yalnız Punjab Te
 KRONOLOJI_SINIR_DOGU_500_1281	1318-01-01	Delhi Sultanlığı Kalyani'yi Yadava Hanedanı'dan devraldı — Kalyani	“Under the Emperor of Delhi, Thana was governed by a military officer or malik” (Jordanus-Oderic 1321-24)
 KRONOLOJI_SINIR_DOGU_500_1281	1318-01-01	Delhi Sultanlığı Kalyani'yi Yadava Hanedanı'dan devraldı — Kalyani	“Under the strong rule of Muhammad Tughlik (1325-1350) the Musalmans probably maintained their supremacy in the north Ko
@@ -3423,56 +3541,104 @@ KRONOLOJI_SINIR_DOGU_500_1281	0800-01-01	El Tajín: El Tajín (Totonak) egemenli
 KRONOLOJI_SINIR_DOGU_500_1281	0800-01-01	El Tajín: El Tajín (Totonak) egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)	t=1100 ms1 künyesi (Diehl, FAMSI
 KRONOLOJI_SINIR_GUNEY_G8	1285-01-01	Ömer Veleşma'ın oğlu Ali, Şüve'yi topraklarına katarak Evfât Emirliği'ni kurdu (684)	devletler.js “evfat” künye kronolojisi (kaynak: evfat)
 KRONOLOJI_SINIR_GUNEY_G8	1287-01-01	Volof krallığı olarak teşkilatlandı	devletler.js “valo” künye kronolojisi (kaynak: bulunamadı — standart akademik el kitabı — çevrimiçi doğrulanmadı. Senega
+KRONOLOJI_SINIR_GUNEY_G8	1300-01-01	Teke(Tio) halkına ait küçük siyasi birimler 14.yy'da birleşip Anziku(Tio) Krallığı'nı oluşturdu; 1600'e gelindiğinde Kongo Krallığı'nın rakibiydi.	devletler.js “tio” künye kronolojisi (kaynak: Encyclopaedia Britannica 'Kingdom of Anziku' — WebSearch üzerinden)
+KRONOLOJI_SINIR_GUNEY_G8	1300-01-01	Nyiginya hânedanı krallığı kurdu	devletler.js “ruanda” künye kronolojisi (kaynak: ruanda — TDV gövdesi okundu. Merkezi Nyanza
+KRONOLOJI_SINIR_GUNEY_G8	1300-01-01	Kintu hanedanı Buganda Krallığı'nı kurdu	devletler.js “buganda” künye kronolojisi (kaynak: bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik k
 KRONOLOJI_SINIR_GUNEY_G8	1300-01-01	14.yy'da Büyük Zimbabve, altın bakımından zengin platoya yayılan büyük bir devletin başkenti oldu; nüfusu 10.000'i aştı, Büyük Kapalı Alan (Great Enclosure) inşa edildi (yalnız '14.yy' biliniyor).	devletler.js “zimbabve-kralligi” künye kronolojisi (kaynak: UNESCO Dünya Mirası, Büyük Zimbabve kaydı — 'About 1450, the
 KRONOLOJI_SINIR_GUNEY_G8	1332-01-01	Habeş İmparatoru Amda Sion, Zeyla' ve Evfât topraklarının büyük kısmını ele geçirdi	devletler.js “evfat” künye kronolojisi (kaynak: evfat)
+KRONOLOJI_SINIR_GUNEY_G8	1350-01-01	Njajaan Njaay geleneğine dayanan Volof birliği kuruldu	devletler.js “colof” künye kronolojisi (kaynak: senegal — TDV gövdesi okundu. TDV senegal: Volof Krallığı XIII. yüzyılda
+KRONOLOJI_SINIR_GUNEY_G8	1350-01-01	Gelvar hânedanı altında Serer krallıkları kuruldu	devletler.js “sine-salum” künye kronolojisi (kaynak: senegal — TDV gövdesi okundu. TDV senegal: 'Sine-Salum Emirliği — S
+KRONOLOJI_SINIR_GUNEY_G8	1350-01-01	Cahokia terk edildi	devletler.js “cahokia” künye kronolojisi (kaynak: EBSCO Research Starters, 'Cahokia Becomes the First North American Cit
 KRONOLOJI_SINIR_GUNEY_G8	1350-01-01	Cahokia terk edildi	künye nokta verisiyle BİREBİR örtüşüyor. 🟡 DEVRALDIM. GÜN YOK.])
 KRONOLOJI_SINIR_GUNEY_G8	1350-01-01	Batı Yerleşimi gizemli biçimde terk edildi (radyokarbon verilerine göre büyük olasılıkla ~1342).	devletler.js “norse-gronland” künye kronolojisi (kaynak: Smithsonian Magazine, 'Why Did Greenland's Vikings Vanish?' — a
+KRONOLOJI_SINIR_GUNEY_G8	1360-01-01	Vestribygð (Batı Yerleşimi) terk edildi	devletler.js “norse-gronland” künye kronolojisi (kaynak: Cambridge History of the Native Peoples of the Americas, «The A
 KRONOLOJI_SINIR_GUNEY_G8	1370-01-01	Chimu hükümdarı Nancinpinco, Chimor vadisinin yukarı kesimini ve komşu Saña, Pacasmayo, Chicama, Virú, Chao ve Santa vadilerini fethederek krallığın topraklarını genişletti.	devletler.js “chimu-krallik” künye kronolojisi (kaynak: John Howland Rowe, 'The Kingdom of Chimor', Acta Americana 6 (19
+KRONOLOJI_SINIR_GUNEY_G8	1390-01-01	Minjo hanedanı tarafından kuruldu (gelenek)	devletler.js “kaffa-kralligi” künye kronolojisi (kaynak: bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart aka
+KRONOLOJI_SINIR_GUNEY_G8	1390-01-01	Lukeni lua Nimi, Kongo Krallığı'nı kurdu	devletler.js “kongo-kralligi” künye kronolojisi (kaynak: bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart aka
+KRONOLOJI_SINIR_GUNEY_G8	1394-01-01	Nşare Bamum krallığını kurdu	devletler.js “bamum” künye kronolojisi (kaynak: kamerun — TDV gövdesi okundu. TDV kamerun Fumban'ı önemli şehir sayar, k
 KRONOLOJI_SINIR_GUNEY_G8	1394-01-01	Nşare Bamum krallığını kurdu	1394 hânedan başlangıcı akademik dayanaktır.)
+KRONOLOJI_SINIR_GUNEY_G8	1400-01-01	Oyo-Ile'de Yoruba krallığı kuruldu	devletler.js “oyo-imparatorlugu” künye kronolojisi (kaynak: bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart 
 KRONOLOJI_SINIR_GUNEY_G8	1405-01-01	Agadez sultanlığı kuruldu	devletler.js “tuareg-air” künye kronolojisi (kaynak: bulunamadı — standart akademik el kitabı — çevrimiçi doğrulanmadı. 
 KRONOLOJI_SINIR_GUNEY_G8	1415-01-01	Son sultan Sâdeddin, Zeyla adasına sığındıysa da kıstırılıp öldürüldü; emirlik sona erdi	devletler.js “evfat” künye kronolojisi (kaynak: evfat)
+KRONOLOJI_SINIR_GUNEY_G8	1428-01-01	Tenochtitlan, Texcoco ve Tlacopan Üçlü İttifak'ı kurdu	devletler.js “aztek-imparatorlugu” künye kronolojisi (kaynak: bulunamadı — TDV'de müstakil maddesi yok, dayanak: standar
+KRONOLOJI_SINIR_GUNEY_G8	1430-01-01	Lupaqa lideri Cari, İnka ile gizli ittifakı sayesinde Colla ordusunu Paucarcolla'da yendi	devletler.js “colla-krallik” künye kronolojisi (kaynak: Maria Rostworowski, History of the Inca Realm (cev. Iceland), Ca
+KRONOLOJI_SINIR_GUNEY_G8	1430-01-01	Lupaqa lideri Cari, İnka ile gizli ittifakı sayesinde Colla ordusunu Paucarcolla'da yendi	devletler.js “lupaqa-krallik” künye kronolojisi (kaynak: Maria Rostworowski, History of the Inca Realm, Cambridge Univer
 KRONOLOJI_SINIR_GUNEY_G8	1438-01-01	Pachacuti, Cusco krallığını büyük bir imparatorluğa dönüştürmeye başladı	devletler.js “inka-imparatorlugu” künye kronolojisi (kaynak: amerika)
+KRONOLOJI_SINIR_GUNEY_G8	1441-01-01	Mayapán terk edildi, bölge küçük rakip şehir devletlerine bölündü	devletler.js “maya-sehir-devletleri” künye kronolojisi (kaynak: bulunamadı — TDV'de müstakil maddesi yok, dayanak: stand
 KRONOLOJI_SINIR_GUNEY_G8	1450-01-01	İnka hükümdarı Pachacuti, Titicaca havzasındaki Colla ve Lupaqa krallıklarını fethetti	devletler.js “colla-krallik” künye kronolojisi (kaynak: EB-INCA — AYNEN: «Under Pachacuti Inca Yupanqui (1438–71) the In
 KRONOLOJI_SINIR_GUNEY_G8	1450-01-01	İnka hükümdarı Pachacuti, Titicaca havzasındaki Colla ve Lupaqa krallıklarını fethetti	kaynak yalniz 1438-71 araligi veriyor.)
+KRONOLOJI_SINIR_GUNEY_G8	1450-01-01	İnka hükümdarı Pachacuti, Titicaca havzasındaki Colla ve Lupaqa krallıklarını fethetti	devletler.js “colla-krallik” künye kronolojisi (kaynak: Rostworowski, María (2001), 'Pachacútec Inca Yupanqui', Institut
 KRONOLOJI_SINIR_GUNEY_G8	1450-01-01	İnka hükümdarı Pachacuti, Titicaca havzasındaki Colla ve Lupaqa krallıklarını fethetti	devletler.js “lupaqa-krallik” künye kronolojisi (kaynak: EB-INCA — AYNEN: «Under Pachacuti Inca Yupanqui (1438–71) the I
 KRONOLOJI_SINIR_GUNEY_G8	1450-01-01	İnka hükümdarı Pachacuti, Titicaca havzasındaki Colla ve Lupaqa krallıklarını fethetti	kaynak yalniz 1438-71 araligi veriyor.)
+KRONOLOJI_SINIR_GUNEY_G8	1450-01-01	1450 dolayında Moundville tören merkezi terk edildi	devletler.js “moundville” künye kronolojisi (kaynak: bulunamadı — Handbook of North American Indians c.14 Southeast (Smi
 KRONOLOJI_SINIR_GUNEY_G8	1450-01-01	1450 dolayında Moundville tören merkezi terk edildi	devletler.js “moundville” künye kronolojisi (kaynak: Encyclopedia of Alabama, 'Mississippian Period' — doğrudan WebFetch
 KRONOLOJI_SINIR_GUNEY_G8	1450-01-01	Hinda hânedanı Nkore'yi kurdu	devletler.js “nkore” künye kronolojisi (kaynak: bulunamadı — standart akademik el kitabı — çevrimiçi doğrulanmadı. Hinda
 KRONOLOJI_SINIR_GUNEY_G8	1450-01-01	Hinda hânedanı Nkore'yi kurdu	merkezi Mbarara.)
 KRONOLOJI_SINIR_GUNEY_G8	1450-01-01	Karagve krallığı kuruldu	devletler.js “karagve” künye kronolojisi (kaynak: bulunamadı — standart akademik el kitabı — çevrimiçi doğrulanmadı. Mer
 KRONOLOJI_SINIR_GUNEY_G8	1450-01-01	Torva krallığı Khami'de kuruldu	devletler.js “torva” künye kronolojisi (kaynak: bulunamadı — standart akademik el kitabı — çevrimiçi doğrulanmadı. Büyük
 KRONOLOJI_SINIR_GUNEY_G8	1450-01-01	Torva krallığı Khami'de kuruldu	başkenti Khami
+KRONOLOJI_SINIR_GUNEY_G8	1450-01-01	Tören merkezi kullanımdan düştü	devletler.js “spiro” künye kronolojisi (kaynak: bulunamadı — Handbook of North American Indians c.13 Plains (Smithsonian
+KRONOLOJI_SINIR_GUNEY_G8	1450-01-01	Altı Millet Konfederasyonu'nun kuruluşu — akademik çoğunluğun verdiği 15. yüzyıl ortası	devletler.js “haudenosaunee” künye kronolojisi (kaynak: Britannica, «Haudenosaunee Confederacy» (akademik çoğunluk 15. y
 KRONOLOJI_SINIR_GUNEY_G8	1450-01-01	Büyük Zimbabve'nin başşehri terk edildi ve krallık dağıldı	devletler.js “zimbabve-kralligi” künye kronolojisi (kaynak: UNESCO Dünya Mirası, Büyük Zimbabve kaydı — «About 1450, the
+KRONOLOJI_SINIR_GUNEY_G8	1450-01-01	Eystribygð (Doğu Yerleşimi) terk edildi, Grönland'daki İskandinav varlığı sona erdi	devletler.js “norse-gronland” künye kronolojisi (kaynak: Cambridge History of the Native Peoples of the Americas, «The A
+KRONOLOJI_SINIR_GUNEY_G8	1464-01-01	Sünnî Ali, Songhay'ı büyük bir imparatorluğa dönüştürmeye başladı	devletler.js “songhay-imparatorlugu” künye kronolojisi (kaynak: bulunamadı — TDV'de müstakil maddesi yok, dayanak: stand
 KRONOLOJI_SINIR_GUNEY_G8	1468-01-01	Sünnî Ali, Tuareglerin elindeki Timbuktu'yu Songhay'a kattı; bu Mali'nin bölgedeki nüfuzunun sonu oldu	'MALİ' (arama özeti) — «Tinbüktü 1430’da Tevârikler’in eline geçti ve 1468 yılına kadar onlarda kaldı. / Şehri Tevârikle
 KRONOLOJI_SINIR_GUNEY_G8	1470-01-01	Chimu, Pachacuti Inca Yupanqui doneminde Inka'ya tabi kilindi	devletler.js “chimu-krallik” künye kronolojisi (kaynak: EB-INCA — AYNEN: «Under Pachacuti Inca Yupanqui (1438–71) the In
+KRONOLOJI_SINIR_GUNEY_G8	1473-01-01	Sünnî Ali, yedi yıl süren kuşatmanın ardından Cenne'yi (Jenne) açlığa mahkûm ederek teslim aldı	devletler.js “songhay-imparatorlugu” künye kronolojisi (kaynak: bulunamadı (TDV) — standart akademik kaynak, çevrimiçi i
+KRONOLOJI_SINIR_GUNEY_G8	1480-01-01	Maravi konfederasyonu kuruldu	devletler.js “maravi” künye kronolojisi (kaynak: malavi — TDV gövdesi okundu. TDV malavi: Malavi Konfederasyonu 1480'de 
 KRONOLOJI_SINIR_GUNEY_G8	1490-01-01	Bacata (Bogota) zipasi Saguamanchica'nin guney Muisca gucleri ile Hunza (Tunja) zaquesi Michua'nin kuzey Muisca gucleri Choconta'da carpisti; her iki lider de oldu, zipazgo galip geldi.	devletler.js “muisca-konfederasyonu” künye kronolojisi (kaynak: Lucas Fernandez de Piedrahita, Historia General de las C
+KRONOLOJI_SINIR_GUNEY_G8	1498-01-01	Vasco da Gama'nın gelişiyle Portekiz baskısı başladı	devletler.js “svahili-sehirleri” künye kronolojisi (kaynak: bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart 
 KRONOLOJI_SINIR_GUNEY_G8	1500-01-01	Yönetim Muzaffer sülâlesinin eline geçti	devletler.js “makdisu-sultanligi” künye kronolojisi (kaynak: makdisu)
+KRONOLOJI_SINIR_GUNEY_G8	1500-01-01	Ecuran (Ajuran) Sultanlığı, güney Somali kıyısında ve Şebelle vadisinde hâkimiyet kurdu	devletler.js “somali” künye kronolojisi (kaynak: bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik ka
+KRONOLOJI_SINIR_GUNEY_G8	1500-01-01	Antemoro krallığı kuruldu	devletler.js “antemoro” künye kronolojisi (kaynak: madagaskar — TDV gövdesi okundu. TDV madagaskar: Antemoro — güneydoğu
 KRONOLOJI_SINIR_GUNEY_G8	1500-01-01	Antemoro krallığı kuruldu	merkezi Vohipeno
+KRONOLOJI_SINIR_GUNEY_G8	1500-01-01	Ngola hanedanı Ndongo Krallığı'nı kurdu	devletler.js “ndongo” künye kronolojisi (kaynak: bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik ka
+KRONOLOJI_SINIR_GUNEY_G8	1519-11-08	Hernán Cortés, Tenochtitlan'a girdi	devletler.js “aztek-imparatorlugu” künye kronolojisi (kaynak: bulunamadı — TDV'de müstakil maddesi yok, dayanak: standar
+KRONOLOJI_SINIR_GUNEY_G8	1521-01-01	Ponce de León'un ikinci seferi püskürtüldü	devletler.js “kalusa” künye kronolojisi (kaynak: bulunamadı — Handbook of North American Indians c.14 Southeast (Smithso
+KRONOLOJI_SINIR_GUNEY_G8	1521-08-13	Uzun kuşatma sonunda Tenochtitlan düştü, son imparator Cuauhtémoc esir alındı	devletler.js “aztek-imparatorlugu” künye kronolojisi (kaynak: bulunamadı — TDV'de müstakil maddesi yok, dayanak: standar
+KRONOLOJI_SINIR_GUNEY_G8	1522-01-01	Kenkâ halkı Bagirmi sultanlığını kurdu	devletler.js “bagirmi” künye kronolojisi (kaynak: cad — TDV gövdesi okundu. TDV cad: XVI. yüzyılda Kenkâ halkı tarafında
 KRONOLOJI_SINIR_GUNEY_G8	1522-01-01	Kenkâ halkı Bagirmi sultanlığını kurdu	merkezi Massenya
 KRONOLOJI_SINIR_GUNEY_G8	1529-03-09	Ahmed Gran'ın Şimbra Kure zaferiyle Adal'ın Habeşistan istilası başladı	devletler.js “habesistan” künye kronolojisi (kaynak: habesistan)
 KRONOLOJI_SINIR_GUNEY_G8	1529-03-09	Ahmed Gran'ın Şimbra Kure zaferiyle Adal'ın Habeşistan istilası başladı	devletler.js “adal” künye kronolojisi (kaynak: harar)
+KRONOLOJI_SINIR_GUNEY_G8	1530-01-01	Portekizli Rui Lourenço Ravasco, Zengibar'ı abluka altına alıp bombaladı	devletler.js “svahili-sehirleri” künye kronolojisi (kaynak: TDV zengibar (okundu, birebir alıntı: '1530 yılında Rui Lour
 KRONOLOJI_SINIR_GUNEY_G8	1532-11-16	Cajamarca'da Francisco Pizarro, İmparator Atahualpa'yı tuzağa düşürüp esir aldı	devletler.js “inka-imparatorlugu” künye kronolojisi (kaynak: amerika)
 KRONOLOJI_SINIR_GUNEY_G8	1533-07-26	Atahualpa Cajamarca'da idam edildi	devletler.js “inka-imparatorlugu” künye kronolojisi
 KRONOLOJI_SINIR_GUNEY_G8	1535-04-17	İlk genel vali Antonio de Mendoza atanıp Yeni İspanya resmen kuruldu	devletler.js “yeni-ispanya” künye kronolojisi (kaynak: amerika)
 KRONOLOJI_SINIR_GUNEY_G8	1536-01-01	Quesada 900 kisilik seferi Magdalena boyunca Chibcha ulkesine surdu	devletler.js “muisca-konfederasyonu” künye kronolojisi (kaynak: EB-GJQ — AYNEN: «The following year, although he had no 
 KRONOLOJI_SINIR_GUNEY_G8	1537-01-01	Quesada'nin seferi Chibcha (Muisca) siyasi yapisini cokertti	devletler.js “muisca-konfederasyonu” künye kronolojisi (kaynak: EB-GJQ — AYNEN: «the expedition succeeded in penetrating
 KRONOLOJI_SINIR_GUNEY_G8	1537-01-01	Quesada'nin seferi Chibcha (Muisca) siyasi yapisini cokertti	sefer 1536'da basladi, sekiz ay surdu ve 1538 sonunda rakipler geldi ⇒ fetih 1537 civari. Kunyenin t: degeri 1537-08-01
+KRONOLOJI_SINIR_GUNEY_G8	1539-01-01	İspanyol kuvvetleri Florida'yı alarak Yeni İspanya'nın kuzeydoğu sınırını genişletti	devletler.js “yeni-ispanya” künye kronolojisi (kaynak: TDV `amerika` (islamansiklopedisi.org.tr/amerika, HTTP 200, gövde
+KRONOLOJI_SINIR_GUNEY_G8	1540-01-01	Yatenga krallığı Vagadugu'dan ayrıldı	devletler.js “yatenga” künye kronolojisi (kaynak: burkina-faso — TDV gövdesi okundu. TDV burkina-faso: 'Naaba Kango 1757
+KRONOLOJI_SINIR_GUNEY_G8	1540-01-01	De Soto seferi bölgeden geçti	devletler.js “etowah” künye kronolojisi (kaynak: bulunamadı — Handbook of North American Indians c.14 Southeast (Smithso
 KRONOLOJI_SINIR_GUNEY_G8	1540-01-01	De Soto seferi bölgeden geçti	tek künye üçünün t:'sini yalanlardı. Emsal atlasın kendisinde: cahokia (f:1050 t:1350) TEK bir höyük merkezi için AYRI k
 KRONOLOJI_SINIR_GUNEY_G8	1540-01-01	De Soto seferi bölgeden geçti	yüzyılın ortasında terk edildi. YIL yaklaşıktır, GÜN yoktur
+KRONOLOJI_SINIR_GUNEY_G8	1540-07-07	Coronado Hawikuh'u aldı; Cíbola arayışı sona erdi	devletler.js “zuni” künye kronolojisi (kaynak: bulunamadı — Handbook of North American Indians c.9 Southwest (Smithsonia
+KRONOLOJI_SINIR_GUNEY_G8	1541-01-01	Coronado Quivira'ya ulaştı	devletler.js “wicita” künye kronolojisi (kaynak: bulunamadı — Handbook of North American Indians c.13 Plains (Smithsonia
+KRONOLOJI_SINIR_GUNEY_G8	1542-01-01	İspanyollar Tiho'yu (Mérida) alarak kuzeybatı Yucatán'daki Maya şehir-devletlerinin hâkimiyetine son verdi	devletler.js “maya-sehir-devletleri” künye kronolojisi (kaynak: escholarship.org (University of California) — «Interethn
 KRONOLOJI_SINIR_GUNEY_G8	1543-02-21	Wayna Daga'da Portekiz destekli Habeş ordusu Ahmed Gran'ı yenip öldürdü, Adal istilası çöktü	devletler.js “habesistan” künye kronolojisi (kaynak: habesistan)
 KRONOLOJI_SINIR_GUNEY_G8	1543-02-21	Wayna Daga'da Portekiz destekli Habeş ordusu Ahmed Gran'ı yenip öldürdü, Adal istilası çöktü	devletler.js “adal” künye kronolojisi (kaynak: harar)
+KRONOLOJI_SINIR_GUNEY_G8	1549-01-01	Danki Muharebesi'nde Buurba Leele Fuli Fak öldürüldü; Cayor başta olmak üzere Baol, Sine, Salum, Vuli, Niani ve Valo bağımsızlığını kazandı, Jolof küçük bir iç krallığa indirgendi	devletler.js “colof” künye kronolojisi (kaynak: bulunamadı (TDV) — standart akademik kaynak: Danki Muharebesi (1549) Bat
+KRONOLOJI_SINIR_GUNEY_G8	1549-01-01	Danki'de Colof'tan ayrılarak bağımsız oldu	devletler.js “kayor” künye kronolojisi (kaynak: senegal — TDV gövdesi okundu. TDV senegal: Lat Dior Fransız sömürgeciliğ
 KRONOLOJI_SINIR_GUNEY_G8	1549-01-01	Danki'de Colof'tan ayrılarak bağımsız oldu	1886'da öldü.)
 KRONOLOJI_SINIR_GUNEY_G8	1549-01-01	İlk genel vali Tomé de Sousa ile merkezi sömürge idaresi kuruldu	devletler.js “portekiz-brezilyasi” künye kronolojisi (kaynak: amerika)
 KRONOLOJI_SINIR_GUNEY_G8	1550-01-01	Ndewura Jakpa krallığı kurdu	devletler.js “gonja” künye kronolojisi (kaynak: bulunamadı — standart akademik el kitabı — çevrimiçi doğrulanmadı. Volta
+KRONOLOJI_SINIR_GUNEY_G8	1550-01-01	Merkez terk edildi	devletler.js “etowah” künye kronolojisi (kaynak: bulunamadı — Handbook of North American Indians c.14 Southeast (Smithso
 KRONOLOJI_SINIR_GUNEY_G8	1550-01-01	Merkez terk edildi	tek künye üçünün t:'sini yalanlardı. Emsal atlasın kendisinde: cahokia (f:1050 t:1350) TEK bir höyük merkezi için AYRI k
 KRONOLOJI_SINIR_GUNEY_G8	1550-01-01	Merkez terk edildi	yüzyılın ortasında terk edildi. YIL yaklaşıktır, GÜN yoktur
+KRONOLOJI_SINIR_GUNEY_G8	1550-01-01	Vili hanedanı Loango Krallığı'nı kurdu; Buali başkent oldu	devletler.js “loango” künye kronolojisi (kaynak: bulunamadı — TDV'de müstakil maddesi yok (`loango` slug'ı 302 döndürdü)
 KRONOLOJI_SINIR_GUNEY_G8	1553-01-01	Lautaro onderligindeki Araukanlar Valdivia'yi yenip olduruldu	devletler.js “mapuche-araukanya” künye kronolojisi (kaynak: EB-AW — AYNEN: «in 1553 he and his followers were defeated b
 KRONOLOJI_SINIR_GUNEY_G8	1558-01-01	Sef Caupolican'in idamindan sonra Ispanyollar Mapuche'yi Biobio'nun guneyine itti	devletler.js “mapuche-araukanya” künye kronolojisi (kaynak: EB-AW — AYNEN: «Another chief, Caupolicán, continued the fig
+KRONOLOJI_SINIR_GUNEY_G8	1569-01-01	Portekiz kralı Sebastian, Francisco Barreto'yu Mwene Mutapa üzerine sefere memur etti; sefer Portekiz otoritesini kurmayı, Manika altın madenlerini ele geçirmeyi ve öldürülen misyonerin öcünü almayı hedefliyordu	devletler.js “mutapa” künye kronolojisi (kaynak: Encyclopaedia Britannica, 'Francisco Barreto' — «In 1569 Barreto was en
 KRONOLOJI_SINIR_GUNEY_G8	1569-01-01	Portekiz kralı Sebastian, Francisco Barreto'yu Mwene Mutapa üzerine sefere memur etti; sefer Portekiz otoritesini kurmayı, Manika altın madenlerini ele geçirmeyi ve öldürülen misyonerin öcünü almayı hedefliyordu	sefer Zambezi vadisi yolundan 1572'de yürüdü, Barreto Sena'da öldü.)
 KRONOLOJI_SINIR_GUNEY_G8	1572-09-24	Vilcabamba düştükten (Haziran 1572) sonra Túpac Amaru Cusco'da idam edildi — son İnka direnişi sona erdi	devletler.js “inka-imparatorlugu” künye kronolojisi
 KRONOLOJI_SINIR_GUNEY_G8	1577-01-01	Devlet dağıldı, Harar emirliği ardıl kaldı	devletler.js “adal” künye kronolojisi (kaynak: harar)
+KRONOLOJI_SINIR_GUNEY_G8	1585-01-01	Kongolo Mukulu, Luba devletini kurdu	devletler.js “luba” künye kronolojisi (kaynak: bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik kayn
+KRONOLOJI_SINIR_GUNEY_G8	1591-04-13	Tondibi Savaşı'nda Fas (Sâdî) ordusuna yenilip yıkıldı	devletler.js “songhay-imparatorlugu” künye kronolojisi (kaynak: bulunamadı — TDV'de müstakil maddesi yok, dayanak: stand
 KRONOLOJI_SINIR_GUNEY_G8	1600-01-01	Tuz yolu üzerinde hâkimiyet kurdu	devletler.js “berabis” künye kronolojisi (kaynak: bulunamadı — standart akademik el kitabı — çevrimiçi doğrulanmadı. Tim
 KRONOLOJI_SINIR_GUNEY_G8	1600-01-01	Ovambo krallıkları teşekkül etti	devletler.js “ovambo” künye kronolojisi (kaynak: bulunamadı — standart akademik el kitabı — çevrimiçi doğrulanmadı. Kral
+KRONOLOJI_SINIR_GUNEY_G8	1600-01-01	Ngonde krallığı teşekkül etti	devletler.js “ngonde” künye kronolojisi (kaynak: malavi — TDV gövdesi okundu. TDV malavi: Mlozi '1887’de kendini Ngonde 
+KRONOLOJI_SINIR_GUNEY_G8	1600-01-01	Luyi (Lozi) krallığı teşekkül etti	devletler.js “lozi” künye kronolojisi (kaynak: zambiya — TDV gövdesi okundu. TDV zambiya: Lozi kralı Levanika 1890'da İn
+KRONOLOJI_SINIR_GUNEY_G8	1600-01-01	Menabe Sakalava krallığı kuruldu	devletler.js “sakalava-menabe” künye kronolojisi (kaynak: madagaskar — TDV gövdesi okundu. TDV madagaskar Sakalava'yı ba
 KRONOLOJI_SINIR_GUNEY_G8	1600-01-01	Menabe Sakalava krallığı kuruldu	merkezi Mahabo.)
 KRONOLOJI_SINIR_HALEF_1923_2000	1925-10-31	Meclis Kaçar hanedanını tahttan indirdi, geçici yönetimi Rıza Han'a verdi; Kaçar İran'ı yerini Rıza Han'ın İran'ına bıraktı (Tebriz, Hemedan, Isfahan, Tahran vd.)	gün ikincil kaynaktan, ±30 gün içinde 12 Aralık 1925 Kurucu Meclis kararı kesin)
 KRONOLOJI_SINIR_HALEF_1923_2000	1936-06-01	Habeşistan toprakları İtalyan Doğu Afrikası'na katıldı (Addis Ababa, Gondar, Harar, Aksum, Adua vd.)	1 Haziran kuruluş günü ikincil kaynaklardan
@@ -4535,6 +4701,7 @@ KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN	1258-02-10	Hülâgû’nun 1258 zafe
 KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN	1353-01-01	Gîlân'da (Lâhîcan, Bender Enzeli, Reşt) harita sahibi Kârkiyâ'dır — yerel hânedan 1353'ten itibaren (yaklaşıklık)	'Ebû Said’in vâris bırakmadan ölümü İlhanlı Devleti’nin parçalanmasına ve yerini mahallî hânedanların almasına yol açtı'
 KRONOLOJI_SINIR_ONCE1281_YERLESIM_ASYA_IRAN	1353-01-01	Mâzenderan'da (Sârî, Âmül, Bârfurûş, Eşref) 1353'ten sonra Mar'aşî seyyidleri sahip sayıldı (yaklaşıklık)	'yerini mahallî hânedanların almasına yol açtı'.
 KRONOLOJI_SINIR_ONCE1281_ZINCIR_BATI	0571-01-01	Lombard Spoleto Dukalığı kuruldu: I. Faroald ilk duka (olası 571)	'La serie dei duchi ha inizio con Faroaldo (571-591 circa)'
+KRONOLOJI_SINIR_ONCE1281_ZINCIR_BATI	0987-07-03	Hugues Capet Noyon'da kral seçilip taçlanır; Capet hanedanı başlar	devletler.js fransa künyesi: Britannica 'Hugh Capet'
 KRONOLOJI_SINIR_ONCE1281_ZINCIR_BATI	0987-07-03	Hugues Capet Noyon'da kral seçilip taçlanır; Capet hanedanı başlar	'Capetian dynasty' : 0987-07-03
 KRONOLOJI_SINIR_ONCE1281_ZINCIR_BATI	1032-09-06	Burgonya (Arles) kralı III. Rudolf öldü; Arles dahil krallık İmparator II. Konrad'a kaldı	'mit einer Krönung im Kloster Peterlingen/Payerne (2.2.1033) die Herrschaft in Burgund'
 KRONOLOJI_SINIR_ONCE1281_ZINCIR_BATI	1160-01-01	Niklot Mecklenburg kalesini yakıp çekildi; Obotrit toprağı Sakson dükü Aslan Henry'nin eline geçti	'der Sachsenherzog aber occupirte alles Land östlich bis zur ... Warnow'
@@ -4590,6 +4757,7 @@ KRONOLOJI_SIRBISTAN	1439-08-27	Semendire'nin ilk düşüşü	devletler.js `sirp-
 KRONOLOJI_SIRBISTAN	1444-08-15	Edirne-Segedin Antlaşması ile Semendire ve despotluk toprakları iade edildi	devletler.js `sirp-despotlugu` künyesi
 KRONOLOJI_SIRBISTAN	1448-10-17	II. Kosova Savaşı — despotluğun tarafsızlığı	kronoloji_macaristan.js (1448-10-17, dunya:3)
 KRONOLOJI_SIRBISTAN	1448-10-17	II. Kosova Savaşı — despotluğun tarafsızlığı	akademik (Fine) — despotluğun tarafsızlığı için.
+KRONOLOJI_SIRBISTAN	1908-10-06	Bosna-Hersek'in ilhakı — Sırbistan'ın savaş tehdidi	kronoloji_habsburg.js (1908-10-06, dunya:4) — TDV `avusturya`: 'otuz yıldır fiilen idare ettiği Bosna-Hersek'i resmen il
 KRONOLOJI_SIRBISTAN	1908-10-06	Bosna-Hersek'in ilhakı — Sırbistan'ın savaş tehdidi	Dikkat: GÜN DOĞRULANMADI (habsburg dosyasından devralındı).
 KRONOLOJI_SIRBISTAN	1918-12-01	Sırp-Hırvat-Sloven Krallığı'nın kuruluşuyla birleşme	devletler.js `sirbistan-kralligi` künyesi (t:'1918-12-01')
 KRONOLOJI_TIMURLU	1400-10-30	Halep'in düşüşü — Memlük ordusu bozguna uğradı	daha önce künyede 1400-01-01 "Halep ve Şam'ı ele geçirdi" yazılıydı, kaynaksız (yıl hassasiyeti)
@@ -5304,6 +5472,7 @@ OLAYLAR_DIN_MUSA_1120	-0596-01-01	Babil Kroniği: Nebukadnezar Yahuda şehrini (
 OLAYLAR_DIN_MUSA_1120	-0596-01-01	Babil Kroniği: Nebukadnezar Yahuda şehrini (Kudüs) aldı, kralı tutsak etti (Addaru ayı, 7. yıl; MÖ 597)	gün çevrilmedi)
 OLAYLAR_DIN_MUSA_1120	-0596-01-01	Babil Kroniği: Nebukadnezar Yahuda şehrini (Kudüs) aldı, kralı tutsak etti (Addaru ayı, 7. yıl; MÖ 597)	UMIT19-DIN
 OLAYLAR_DUNYA_BOLGE_1109	1439-07-06	Floransa birliği ilan edildi	el-kitabi
+OLAYLAR_DUNYA_BOLGE_1109	1783-08-04	Georgievsk Antlaşması — Kartli-Kaheti Rusya himayesine girdi	devletler.js gurcistan künyesi (TDV, önceden doğrulanmış)
 OLAYLAR_DUNYA_BOLGE_1109	1917-11-02	Balfour Deklarasyonu yayımlandı	el-kitabi
 OLAYLAR_DUNYA_BOLGE_1109	1400-10-30	Halep'in düşüşü — Memlük ordusu bozguna uğradı	daha önce künyede 1400-01-01 "Halep ve Şam'ı ele geçirdi" yazılıydı, kaynaksız (yıl hassasiyeti)
 OLAYLAR_DUNYA_BOLGE_1109	1400-10-30	Halep'in düşüşü — Memlük ordusu bozguna uğradı	mükerrer olarak kaldırıldı

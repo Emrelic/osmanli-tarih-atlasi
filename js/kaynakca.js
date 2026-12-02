@@ -12,7 +12,7 @@
   var D = null, durum = "bos", bekleyen = [];
   var ks = [], maddeler = [], maddeAnahtar = {}, kaynakMadde = [];
   var KADEME = { A: "Dayanak", B: "İkincil", K: "Belgeye bağlı", C: "Güvensiz", Y: "Adsız beyan", N: "Not", "": "Sınıflanmadı" };
-  var panel = null, durumKutu = {};
+  var panel = null, durumKutu = {}, aranir = [], kimIndeks = {};
 
   function katla(s) {
     return String(s).toLocaleLowerCase("tr").replace(/ı/g, "i").normalize("NFD").replace(/[̀-ͯ]/g, "");
@@ -43,8 +43,11 @@
       maddeAnahtar[m[0] + "|" + m[1]] = i;
       m[2].forEach(function (k) { kaynakMadde[k].push(i); });
     });
-    ks.forEach(function (k) { k.push(katla(k[0])); });          // k[5] = aranabilir metin
+    aranir = ks.map(function (k) { return katla(k[0] + " " + k[5]); });    // k[5] = kararlı kimlik (içerik özeti)
+    kimIndeks = {};
+    ks.forEach(function (k, i) { kimIndeks[k[5]] = i; });
   }
+  function kid(id) { return ks[id] ? ks[id][5] : String(id); }
   function maddeSrc(o) {
     var i = maddeAnahtar[o.t + "|" + (o.b_tr || o.b)];
     return i == null ? [] : maddeler[i][2];
@@ -102,7 +105,7 @@
     havuz.forEach(function (i) {
       var k = ks[i];
       if (f === "tdv" ? !k[4] : (f && k[2] !== f)) return;
-      if (q && k[5].indexOf(q) < 0 && (k[1] || "").toLowerCase().indexOf(q) < 0) return;
+      if (q && aranir[i].indexOf(q) < 0 && (k[1] || "").toLowerCase().indexOf(q) < 0) return;
       s.push(i);
     });
     if (!on) s.sort(function (a, b) { return kaynakMadde[b].length - kaynakMadde[a].length || a - b; });
@@ -125,11 +128,12 @@
   function satir(i, acik) {
     var k = ks[i], n = kaynakMadde[i].length;
     var det = el("details", "kci-satir");
-    det.id = "kci-k" + (i + 1);
+    det.id = "kci-k" + k[5];
     if (acik) det.open = true;
     var sm = el("summary");
-    sm.appendChild(el("span", "kci-no", "K" + (i + 1)));
+    sm.appendChild(el("span", "kci-no", "K" + k[5]));
     sm.appendChild(el("span", "kci-kd kci-kd-" + (k[2] || "x"), KADEME[k[2]] || KADEME[""]));
+    if (k[6]) sm.appendChild(el("span", "kci-okunmadi", "ayrıntısız"));     // sayfa/eser adı yok: yalnız yazar-yıl ya da genel ansiklopedi adı
     if (k[3]) sm.appendChild(el("span", "kci-okunmadi", "okunmadı"));
     var ad = el("span", "kci-ad");
     ad.textContent = k[0];
@@ -185,5 +189,5 @@
   }
   function numaralar(o, cb) { yukle(function (ok) { cb(ok ? maddeSrc(o) : []); }); }
 
-  window.KaynakcaIndeks = { ac: ac, numaralar: numaralar, yukle: yukle };
+  window.KaynakcaIndeks = { ac: ac, numaralar: numaralar, yukle: yukle, kid: kid };
 })();

@@ -1628,6 +1628,7 @@ Ceviri.ekle("sw","arayuz",{
 "arşive gönderilsin mi? Geliştirici kipinde artık görünmez.":["itumwe kwenye kumbukumbu? Haitaonekana tena katika hali ya msanidi.", "1f892cc2"],
 "ay kesinliğindeki sınırlar ayın #'ine kodlanmıştır. Ayrıntı ve iç kırılmalar satırın ipucunda.":["mipaka yenye usahihi wa mwezi imesimbwa kwenye # ya mwezi. Maelezo na migawanyiko ya ndani yako kwenye kidokezo cha mstari.", "d02c7ed3"],
 "aydınlatma metnini ve gizlilik politikasını":["taarifa ya ufafanuzi na sera ya faragha", "824c6bc9"],
+"ayrıntısız":["bila maelezo", "2e544575"],
 "açık":["wazi", "c5df7322"],
 "açık not":["dokezo wazi", "45cea133"],
 "açık not yok":["hakuna dokezo wazi", "90e10f92"],
