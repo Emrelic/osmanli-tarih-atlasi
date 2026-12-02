@@ -7,7 +7,7 @@ Kural (CLAUDE.md "Hakemli karar"): TDV'ye karşı birbirinden bağımsız en az 
 | 24 | Cerbe Deniz Zaferi | 1560-05-14 | **11 Mayıs 1560** (Jülyen) | Güçlü, kesin değil |
 | 27 | Sakız'ın alınışı | 1566-04-14 | **14 Nisan kalır** (17 Nisan zayıf aday) | Karar için Argenti/Turan okunmalı |
 | 89 | Bingazi işgali | 1911-10-21 | **20 Ekim 1911** | Kural sağlanıyor; dergi künyesi teyit bekliyor |
-| 100 | Tâif | 1916-09-17 | — | Ajan henüz dönmedi; aşağıda "bekliyor" |
+| 100 | Tâif | 1916-09-17 | **22 Eylül 1916** | Kural sağlanıyor; Beyoğlu künyesi teyit bekliyor |
 
 ## 24 — Cerbe (Djerba), 1560
 
@@ -44,4 +44,14 @@ Kural (CLAUDE.md "Hakemli karar"): TDV'ye karşı birbirinden bağımsız en az 
 
 ## 100 — Tâif, 1916
 
-Ajan bu dosya yazılırken henüz dönmedi; sonuç gelince bu bölüme eklenecek. Önceki durum (A-celiski.md): TDV 17 Eylül; Bostancı (Akademik Bakış 7/14) ve Yeşilyurt (Çopur'dan aktarma) 22 Eylül — bağımsızlık sınırlı.
+Olaylar ayrı: ayaklanma 10 Haziran, Tâif kuşatması başlangıcı 12 Haziran, **garnizon teslimi/Galib Paşa anlaşması ve şehre giriş 22 Eylül 1916**. Okunmuş hiçbir kaynak 17 Eylül'ü açıklamıyor.
+
+- TDV «Tâif»: "Şerîf Hüseyin'in eline geçti (17 Eylül 1916)"; TDV «Şerîf Hüseyin» (Özcan): "17 Eylül'de Tâif düştü" — OKUNDU; ikisi de atıfsız.
+- TDV «Fahreddin Paşa» (Yatak, DİA XII, s.88): "22 Eylül'de de Tâif'e girdiler" — OKUNDU. **TDV içinde çelişki var.**
+- Ünal, Karadeniz Uluslararası Bilimsel Dergi 49 (2021) s.126-153 (dergipark 1587944): "Galip Paşa'nın Şerif Abdullah ile yaptığı anlaşma gereğince 22 Eylül 1916 günü akşam saatlerinde teslim işlemlerine başlandı"; kuşatma 12 Haziran — OKUNDU.
+- Cemal Kemal, Atatürk Yolu 55 (2014) s.125-176 (dergipark 619016): "12 Haziran'da saldırmış, 22 Eylül 1916'da Taif'i ele geçirmişlerdir" (ATASE Kls.1105 Dos.239; belgeyi görmedim) — OKUNDU.
+- Beyoğlu, "Türk Arap İlişkilerinin Son Kırılma Noktası: Medine'nin Tahliyesi" (dergipark 993307; dergi/cilt metinden çıkmadı): "Taif'deki Osmanlı kuvvetleri 22 Eylül'de Şerif Abdullah'a teslim oldu" (Kral Abdullah hatıratı 2006 s.113-116) — OKUNDU.
+- Barlak, Studies of the Ottoman Domain 6/11 (2016): "21 Eylül 1916'ya kadar dayanabildi" (Rogan 2015 s.299) — OKUNDU; 17 Eylül'ü desteklemiyor.
+- Bostancı (Akademik Bakış 7/14) 22 Eylül: dn.64 Yatak-TDV'den kopya → **bağımsız sayılmaz** (A-celiski.md'deki önceki değerlendirmem düzeltildi). Yeşilyurt/Çopur: PDF taranmış görüntü, OKUNMADI, sayılmaz.
+
+**Öneri:** 22 Eylül 1916. Ünal, Cemal Kemal (ATASE) ve Beyoğlu (Abdullah hatıratı) TDV «Tâif»'e karşı aynı günü veriyor ve birbirinden/TDV'den bağımsız görünüyor; ek olarak TDV'nin kendi Fahreddin Paşa maddesi aynı günü verir. Kuşatma başlangıcı (12 Haziran) ayrı olaydır. `ic_not`: "TDV Tâif ve Şerîf Hüseyin 17 Eylül (atıfsız); TDV Fahreddin Paşa, Ünal 2021, Cemal Kemal 2014, Beyoğlu 22 Eylül; Barlak 21'e kadar direndi; seçilen 22 Eylül." Okunmadı (borç): Rogan, Teitelbaum, Arab Bulletin/FO belgeleri, Abdullah hatıratı tam metni (qdl.qa, paperspast, ttk.gov.tr, ataturkansiklopedisi hostları ağda kapalı). Beyoğlu'nun dergi künyesi teyit edilmeli.
