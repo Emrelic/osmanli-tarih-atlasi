@@ -337,7 +337,7 @@ window.KRONOLOJI_FRANSA = [
 { t:"1598-04-13", b:"Nantes Fermanı — Din Savaşları'nın hukuken sona ermesi", tur:"reform", onem:5, dunya:4, kapsam:"ic", yer_id:"Nantes",
   etiket:["din","reform","kanun","konu-din","konu-islahat","konu-hukuk"],
   d:"IV. Henri, Protestanlara belirli şehirlerde ibadet, siyasî haklar ve kalelerini koruma güvencesi vererek Avrupa'da eşi görülmemiş bir dinî tahammül düzenlemesi yaptı. Ferman, 1685'te Nantes'ın İlgası'na kadar seksen yedi yıl yürürlükte kalacak ve Fransa'yı dönemin en istikrarlı büyük devletine dönüştürecekti.",
-  kaynak:"standart ders kitabı bilgisi — Nantes Fermanı'nın tarihi (13 Nisan 1598) akademik literatürde geniş kabul görür" },
+  kaynak:"TDV İslâm Ansiklopedisi, «fransa» (islamansiklopedisi.org.tr/fransa) ve «reform» maddesi: Din savaşlarına 1598'de Nantes fermanıyla son verildi [yalnız yıl teyitli; gün teyitsiz]" },
 
 { t:"1608-07-03", b:"Samuel de Champlain'in Québec'i kurması", tur:"kesif", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["kesif","toprak-kazanc","konu-askeri","konu-kesif"],
@@ -387,7 +387,7 @@ window.KRONOLOJI_FRANSA = [
 { t:"1648-10-24", b:"Vestfalya Barışı'nın imzalanması", tur:"antlasma", onem:5, dunya:5, kapsam:"dis", yer_id:"",
   etiket:["antlasma","diplomasi","toprak-kazanc","konu-askeri","konu-diplomasi"],
   d:"Otuz Yıl Savaşları'nı bitiren antlaşmalar dizisinde Fransa, Alsace'ın büyük bölümünü kazandı ve Kutsal Roma-Germen İmparatorluğu'nun parçalanmışlığını garanti ederek kıtanın en güçlü devleti konumuna yerleşti. Vestfalya, modern devletler sisteminin egemenlik ilkesini kuran antlaşma olarak kabul edilir.",
-  kaynak:"standart ders kitabı bilgisi · dunya:5 — Habsburg kronolojisiyle birebir aynı", yer_id:"Münster" },
+  kaynak:"TDV İslâm Ansiklopedisi, «almanya» ve «devlet» maddeleri (arama özeti, islamansiklopedisi.org.tr/arama/?q=vestfalya-antlasmasi): Vestfalya Barışı 1648 [yalnız yıl teyitli; gün teyitsiz]", yer_id:"Münster" },
 
 { t:"1659-11-07", b:"Pireneler Antlaşması", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["antlasma","toprak-kazanc","evlilik","konu-askeri","konu-diplomasi","konu-hanedan"],
@@ -667,7 +667,7 @@ window.KRONOLOJI_FRANSA = [
 { t:"1804-12-02", b:"Napolyon Notre-Dame'da taç giydi", tur:"hukumdar", onem:4, dunya:5, kapsam:"ic", yer_id:"Paris",
   etiket:["hukumdar","hanedan","din","konu-hanedan","konu-din"],
   d:"Napolyon, Notre-Dame Katedrali'nde Papa VII. Pius'un huzurunda tacı kendi eliyle başına koyarak Fransızların İmparatoru unvanını aldı; jest, otoritesinin kiliseden değil kendi gücünden geldiğini simgeliyordu. Taç giyme, Cumhuriyet'in fiilen bir imparatorluğa dönüştüğü ve Avrupa'nın yeni bir hanedanla tanıştığı andır.",
-  kaynak:"standart ders kitabı bilgisi — dunya:5, Avrupa'daki bütün hanedanlar için doğrudan meşruiyet tehdidi nedeniyle · başlık düzeltildi: 2 Aralık 1804 taç giyme törenidir; imparatorluğun ilanı 18 Mayıs 1804 Senato kararıdır (ayrı madde, kronoloji_cok_fransa.js)" },
+  kaynak:"TDV İslâm Ansiklopedisi, «fransa» (islamansiklopedisi.org.tr/fransa): Napolyon'u imparator kabul eden anayasayla imparatorluk dönemi başladı (1804-1814) [yalnız yıl teyitli; taç giyme günü 2 Aralık teyitsiz]" },
 
 { t:"1805-12-02", b:"Austerlitz Savaşı — 'Üç İmparator Muharebesi'", tur:"savas", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["askeri","savas","konu-askeri"],
@@ -727,7 +727,7 @@ window.KRONOLOJI_FRANSA = [
 { t:"1815-06-09", b:"Viyana Kongresi Nihaî Senedi'nin imzalanması", tur:"antlasma", onem:4, dunya:5, kapsam:"dis", yer_id:"Viyana",
   etiket:["antlasma","diplomasi","toprak-kayip","konu-askeri","konu-diplomasi"],
   d:"Napolyon savaşlarını bitiren büyük düzenleme, Fransa'yı 1792 sınırlarına geri çekti ama büyük güç statüsünü korudu; Talleyrand'ın diplomatik becerisi, yenilen bir devletin masada tam bir taraf olarak yer almasını sağladı. Kongre'nin kurduğu 'güçler dengesi' düzeni, bir asra yakın büyük bir Avrupa savaşını önleyecekti.",
-  kaynak:"standart ders kitabı bilgisi · dunya:5 — Habsburg kronolojisiyle birebir aynı" },
+  kaynak:"TDV İslâm Ansiklopedisi, «italya» ve «rusya» maddeleri: Viyana Kongresi 1815 [yalnız yıl teyitli; gün 9 Haziran teyitsiz]" },
 
 { t:"1824-09-16", b:"X. Charles'ın tahta çıkışı", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic", yer_id:"Paris",
   etiket:["hukumdar","konu-hanedan"],
@@ -777,7 +777,7 @@ window.KRONOLOJI_FRANSA = [
 { t:"1848-02-24", b:"Şubat Devrimi — II. Cumhuriyet'in ilanı", tur:"kurulus", onem:5, dunya:5, ic_not_dunya:"KRON-BOLGE-1110 (Emre, 10 Kasım 2026, öneri listesi onayı): 4→5 — 1848 Devrimleri dalgasının kıvılcımı", kapsam:"ic", yer_id:"Paris",
   etiket:["isyan","kurulus","anayasa","konu-siyasi","konu-isyan","konu-islahat","konu-hukuk"],
   d:"Paris'teki halk ayaklanması Louis Philippe'i tahttan indirdi; geçici hükümet Cumhuriyet'i ilan etti ve erkekler için genel oy hakkını tanıdı. Devrim, aynı yıl bütün Avrupa'yı saracak devrimci dalganın (1848 Devrimleri) kıvılcımı oldu.",
-  kaynak:"data/devletler.js (fransa-cumhuriyet kaydı) · standart ders kitabı bilgisi — dunya:4, Avrupa çapındaki tetikleyici etkisi nedeniyle" },
+  kaynak:"TDV İslâm Ansiklopedisi, «fransa» (islamansiklopedisi.org.tr/fransa): Louis Philippe tahttan çekildi, cumhuriyet ilân edildi (24-25 Şubat 1848)" },
 
 { t:"1848-04-27", b:"Fransız sömürgelerinde köleliğin kaldırılması", tur:"reform", onem:4, dunya:3, kapsam:"ic", yer_id:"",
   etiket:["reform","sosyal","kanun","konu-islahat","konu-sosyal","konu-hukuk"],
@@ -792,7 +792,7 @@ window.KRONOLOJI_FRANSA = [
 { t:"1852-12-02", b:"III. Napolyon'un imparator ilan edilmesi — II. İmparatorluk", tur:"hukumdar", onem:5, dunya:3, kapsam:"ic", yer_id:"Paris",
   etiket:["hukumdar","hanedan","kurulus","konu-siyasi","konu-hanedan"],
   d:"Louis-Napoléon, bir yıl önceki askerî darbesinin ardından halkoylamasıyla kendisini III. Napolyon unvanıyla imparator ilan etti; tarih, amcasının taç giymesinin (2 Aralık 1804) yıldönümüne bilerek denk getirildi.", ic_not_d:"`data/devletler.js` bu tarihi zaten kaydediyordu; bu dosyada TDV ve akademik kaynakla doğrulanarak korundu.",
-  kaynak:"data/devletler.js (fransa-cumhuriyet kaydı) · standart ders kitabı bilgisi" },
+  kaynak:"TDV İslâm Ansiklopedisi, «fransa» (islamansiklopedisi.org.tr/fransa): Louis Napolyon III. Napolyon adıyla imparator ilân etti (2 Aralık 1852)" },
 
 { t:"1854-03-27", gun:"27 Mart 1854 (İngiltere 28 Mart); savaşın kendisi 1853'te başlamıştı", b:"Fransa Rusya'ya savaş ilan etti — Kırım Savaşı'na Osmanlı yanında giriş", tur:"savas", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["askeri","savas","ittifak","konu-askeri","konu-diplomasi"],
@@ -847,7 +847,7 @@ window.KRONOLOJI_FRANSA = [
 { t:"1870-09-04", b:"III. Cumhuriyet'in ilanı", tur:"kurulus", onem:5, dunya:3, kapsam:"ic", yer_id:"Paris",
   etiket:["kurulus","anayasa","siyaset","konu-siyasi","konu-islahat","konu-hukuk"],
   d:"Sedan bozgunu haberi üzerine Paris'te toplanan kalabalık, Meclis binasını basıp Cumhuriyet'i ilan etti; savaş sürerken kurulan geçici hükümet, işgal ve kuşatma altında görev üstlendi.", ic_not_d:"`data/devletler.js`teki 1870-09-04 kaydı bu dosyada TDV ve akademik kaynakla doğrulanarak korundu.",
-  kaynak:"data/devletler.js (fransa-cumhuriyet kaydı) · standart ders kitabı bilgisi" },
+  kaynak:"TDV İslâm Ansiklopedisi, «fransa» (islamansiklopedisi.org.tr/fransa): Paris'te cumhuriyet yeniden ilân edildi (4 Eylül 1870)" },
 
 { t:"1871-01-18", b:"Alman İmparatorluğu'nun Versay'da ilanı", tur:"kurulus", onem:4, dunya:5, kapsam:"dis", yer_id:"",
   etiket:["diplomasi","siyaset","hanedan","konu-siyasi","konu-diplomasi","konu-hanedan"],
@@ -882,7 +882,7 @@ window.KRONOLOJI_FRANSA = [
 { t:"1881-05-12", b:"Bardo Antlaşması — Tunus'un Fransız himayesine girmesi", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"Tunus",
   etiket:["antlasma","toprak-kazanc","isgal","konu-askeri","konu-diplomasi"],
   d:"Fransa, sınır çatışmasını bahane ederek Tunus'u işgal edip Bey'i bir himaye antlaşması imzalamaya zorladı. Tunus'un fiilî Osmanlı-tâbi statüsünün sona ermesi, Kuzey Afrika'da Osmanlı nüfuzunun geri çekilişinin bir başka halkasıydı.", ic_not_d:"`data/devletler.js`teki fransa-cumhuriyet kaydı bu olayı zaten işliyordu.",
-  kaynak:"data/devletler.js (fransa-cumhuriyet kaydı) — standart ders kitabı bilgisiyle çapraz doğrulandı" },
+  kaynak:"TDV İslâm Ansiklopedisi, «tunus» (islamansiklopedisi.org.tr/tunus): 12 Mayıs 1881'de Tunus beyi ile Bardo Antlaşması imzalandı" },
 
 { t:"1885-07-06", b:"Pasteur'ün ilk kuduz aşısı uygulaması", tur:"bilim", onem:4, dunya:4, kapsam:"ic", yer_id:"Paris",
   etiket:["bilim","konu-bilim"],
@@ -922,7 +922,7 @@ window.KRONOLOJI_FRANSA = [
 { t:"1904-04-08", b:"İtilâf-ı Müselles'in temeli — İngiltere-Fransa Antant Cordiale'i", tur:"ittifak", onem:5, dunya:5, kapsam:"dis", yer_id:"Londra",
   etiket:["ittifak","diplomasi","konu-diplomasi"],
   d:"Yüzyıllardır süregelen sömürge rekabetini sona erdiren antlaşmayla Fransa ve İngiltere, Mısır ve Fas'taki karşılıklı çıkar alanlarını tanıyarak bir dostluk ilişkisi kurdu. Bu yakınlaşma, on yıl sonra I. Dünya Savaşı'nda iki ülkeyi aynı safta buluşturacak ittifak sisteminin temel taşlarından biri oldu.",
-  kaynak:"standart ders kitabı bilgisi · dunya:5, I. Dünya Savaşı ittifak sisteminin doğrudan temeli olması nedeniyle" },
+  kaynak:"TDV İslâm Ansiklopedisi, arama özeti (Fas bağlamı, islamansiklopedisi.org.tr/arama/?q=antant): 1904'te Fransa İngiltere ve İspanya ile anlaştı [yalnız yıl teyitli; gün 8 Nisan teyitsiz]" },
 
 { t:"1905-12-09", b:"Kilise ve Devletin Ayrılması Yasası", tur:"din", onem:5, dunya:3, kapsam:"ic", yer_id:"Paris",
   etiket:["din","kanun","reform","konu-din","konu-islahat","konu-hukuk"],

@@ -913,7 +913,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"italya", t:"1866-06-20", b:"III. Bağımsızlık Savaşı'nın ilanı", tur:"savas", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["italya-birlik","askeri","milliyetcilik","konu-askeri","konu-siyasi"],
   d:"İtalya, Prusya ile ittifak kurup Avusturya'ya savaş açtı; amaç, Avusturya Prusya'ya karşı savaşırken Venedik'i almaktı. İtalyan ordusu Custoza'da karada, donanması Lissa'da denizde yenilse de, Prusya'nın Königgrätz'de kazandığı zafer İtalya'yı savaşın galip tarafına taşıdı.",
-  kaynak:"data/devletler.js `italya` embedded kronoloji: \"III. Bağımsızlık Savaşı ile Venedik'i kazandı\" (yıl 1866 olarak veriliyor, gün ayrıca doğrulanmadı)", yer_id:"Floransa" },
+  kaynak:"TDV İslâm Ansiklopedisi, «italya» (islamansiklopedisi.org.tr/italya): Venedik 1866'da İtalya topraklarına katıldı [yalnız yıl teyitli; gün teyitsiz]", yer_id:"Floransa" },
 
 { devlet:"italya", t:"1866-10-21", b:"Venedik plebisiti", tur:"birlesme", onem:5, dunya:4, kapsam:"ic", yer_id:"Venedik",
   etiket:["italya-birlik","milliyetcilik","venedik","konu-siyasi"],
@@ -963,7 +963,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"italya", t:"1912-05-04", b:"Rodos ve Oniki Ada'nın işgali", tur:"isgal", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["italya-birlik","askeri","kolonyalizm","konu-askeri","konu-siyasi"],
   d:"İtalya, Osmanlı'yı barışa zorlamak için Trablusgarp cephesinin dışında Ege'de bir ikinci cephe açıp Rodos ve çevresindeki on iki adayı işgal etti; adaların \"geçici\" olduğu antlaşmayla belirtilse de fiiliyatta otuz yıldan uzun süre İtalyan idaresinde kalacaktı.",
-  kaynak:"data/devletler.js `oniki-ada-italyan` embedded kronoloji: \"İtalya, Rodos ve Oniki Ada'yı işgal etti\" (t:\"1912-05-04\")", yer_id:"Rodos" },
+  kaynak:"TDV İslâm Ansiklopedisi, «oniki-ada» (islamansiklopedisi.org.tr/oniki-ada): İtalya 28 Nisan - 20 Mayıs 1912 arasında Rodos dahil adaları işgal etti [dönem teyitli; 4 Mayıs günü TDV'de yok]", yer_id:"Rodos" },
 
 { devlet:"italya", t:"1912-10-18", b:"Uşi (Ouchy/Lozan) Antlaşması", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["italya-birlik","antlasma","kolonyalizm","konu-siyasi","konu-diplomasi"],
