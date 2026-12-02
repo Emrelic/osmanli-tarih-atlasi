@@ -6,7 +6,7 @@
 // =====================================================================
 
 window.OLAYLAR_MOGOLISTAN1115B = [
-{ t:"1691-05-30",
+{ kimlik:"m-012970", t:"1691-05-30",
   k:"siyaset",
   onem:4,
   dunya:3,
@@ -22,7 +22,7 @@ window.OLAYLAR_MOGOLISTAN1115B = [
   ic_not_d:"TAKVİM: Çin ay-güneş günü Gregoryen'e çevrildi (1691 > 1582): Shilu juan 150, 5. ay 朔 = 丙戌; 干支 sayımıyla (Gregoryen) 丙戌 = 1691-05-28, 丁亥 = 05-29, 戊子 = 05-30 (bu oturumda hesaplandı). Shilu bu toplantıyı üç ayrı güne böler: 乙酉 (05-27) imparator Dolon Nor'a vardı; 丁亥 (05-29) Tüşetü Han ve Jebtsundamba huzura kabul edildi; 戊子 (05-30) ikinci ziyafet ve «49 bayrakla aynı düzende kuruldunuz» fermanı, rütbelerin ve zasakların verilmesi. Bu madde idarî düzene alınma gününü (戊子, 05-30) yazar; huzura kabul günü (05-29) ayrı bir olaydır ve bu maddeyle ÇELİŞMEZ. Qing Shi gao juan 521 aynı olayı «夏四月，駕至 … 自是始稱土謝圖汗部» diye YALNIZ ay düzeyinde yazar; gün Shilu'dan. Künye kaydı (qing-halha-aymaklari f) bu güne bağlıdır. Çift teyit YOK (iki ayrı Qing resmî metni, bağımsız akademik ikinci kaynak okunmadı: Bawden, Perdue okunmadı).",
   kaynak:"Qing Shilu (Shengzu shilu) juan 150, Kangxi 30 夏四月丙辰朔–五月丙戌朔 (Wikisource 清實錄/聖祖仁皇帝實錄/卷之150): «*戊子 … 復召喀爾喀土謝圖汗、策妄扎卜、車臣汗、澤卜尊丹巴胡土克圖及濟農台吉等三十五人賜宴 … 將爾等與朕四十九旗一例編設 … 土謝圖汗車臣汗名號俱著仍舊存留 … 去其濟農諾顏之名，皆封為多羅郡王» · Qing Shi gao juan 521 藩部四 土謝圖汗部 (Wikisource 清史稿/卷521): «尋命改所部濟農、諾顏舊號，封王、貝勒、台吉有差，各授扎薩克，編佐領 … 自是始稱土謝圖汗部» · hassasiyet: GÜN (Gregoryen çeviri)" },
 
-{ t:"1635-07-11",
+{ kimlik:"m-012343", t:"1635-07-11",
   k:"siyaset",
   onem:3,
   dunya:2,
