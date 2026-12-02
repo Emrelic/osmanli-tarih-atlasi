@@ -29,7 +29,7 @@
 window.OLAYLAR_2S0920 = [
 
 // ── 1387 · Karaferye ─────────────────────────────────────────────────
-{ t:"1387-05-08", k:"fetih", onem:3, dunya:2, kapsam:"ic", yer_id:"Karaferye (Veria)",
+{ kimlik:"m-008876", t:"1387-05-08", k:"fetih", onem:3, dunya:2, kapsam:"ic", yer_id:"Karaferye (Veria)",
   b:"Karaferye'nin (Veria) Osmanlı hâkimiyetine girmesi",
   gun:"8 Mayıs 1387", yer:"Karaferye (Veria)", kisiler:"I. Murad, Çandarlı Halil Hayreddin Paşa",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
@@ -37,7 +37,7 @@ window.OLAYLAR_2S0920 = [
   kaynak:"TDV `karaferye` — AYNEN: \"Diğer Yunan kaynakları ise şehrin Türkler tarafından alınmasının 8 Mayıs 1387'de olduğunu yazar.\" · hassasiyet: GÜN · NOT: TDV aynı maddede ÇELİŞKİLİ iki tarih daha verir (Meteora yazmasına göre 1385-86; Aya Yorgi kitâbesine göre 9 Nisan 1433) ve bunları kendisi 'zihin karıştıran' diye niteler — atlas verisi 8 Mayıs 1387'yi taşıdığı için o gün alındı" },
 
 // ── 1552 · Lugoş ─────────────────────────────────────────────────────
-{ t:"1552-08-01", k:"fetih", onem:2, dunya:2, kapsam:"ic", yer_id:"Lugos (Lugoj)",
+{ kimlik:"m-011223", t:"1552-08-01", k:"fetih", onem:2, dunya:2, kapsam:"ic", yer_id:"Lugos (Lugoj)",
   b:"Lugoş (Lugoj) ve Karánşebeş kalelerinin fethi — Temeşvar seferinin devamı",
   gun:"Ağustos 1552", yer:"Lugos (Lugoj), Karánşebeş (Caransebeş), Banat",
   kisiler:"Kara Ahmed Paşa", etiket:["askeri","toprak-kazanc","konu-askeri"],
@@ -66,7 +66,7 @@ window.OLAYLAR_2S0920 = [
    ═══════════════════════════════════════════════════════════════════ */
 
 // ── 1912 · Priştine ──────────────────────────────────────────────────
-{ t:"1912-10-22", k:"kayip", onem:3, dunya:3, kapsam:"ic", yer_id:"Priştine",
+{ kimlik:"m-016857", t:"1912-10-22", k:"kayip", onem:3, dunya:3, kapsam:"ic", yer_id:"Priştine",
   b:"Priştine'nin Sırp ordusunun eline geçmesi",
   gun:"22 Ekim 1912", yer:"Priştine, Kosova", kisiler:"Sırp ordusu",
   etiket:["askeri","toprak-kaybi","konu-askeri"],
@@ -75,7 +75,7 @@ window.OLAYLAR_2S0920 = [
   ic_not_d:"KUTU-H6-1015 (0076/H-0151): madde 2 Ekim'den 22 Ekim'e alındı. TDV `pristine` AYNEN \"2 Ekim 1912 tarihinde Sırp ordusu Priştine'yi alarak…\" der; ama Sırbistan savaşı 18 Ekim'de ilân etti ve ordusu 19 Ekim'de sınırı geçti (Ahbab, Özkan) — 2 Ekim Jülyen okunsa da (15 Ekim G) savaş öncesine düşer ⇒ TDV rakamı hatalı sayıldı, iki akademik kaynağın günü alındı. Atlas verisi zaten 1912-10-22. Eski not: 'Madde TDV'nin gününe yazıldı (atlas referans değildir)'." },
 
 // ── 1912 · Manastır ──────────────────────────────────────────────────
-{ t:"1912-11-18", k:"kayip", onem:3, dunya:3, kapsam:"ic", yer_id:"Manastır",
+{ kimlik:"m-016880", t:"1912-11-18", k:"kayip", onem:3, dunya:3, kapsam:"ic", yer_id:"Manastır",
   b:"Manastır'ın Sırp kuvvetlerince işgali",
   gun:"14-18 Kasım 1912", yer:"Manastır (Bitola)", kisiler:"Sırp kuvvetleri",
   etiket:["askeri","toprak-kaybi","konu-askeri"],
@@ -84,7 +84,7 @@ window.OLAYLAR_2S0920 = [
   ic_not_d:"Atlas kırılması 1912-11-19'da duruyor; TDV 14-18 Kasım aralığını verir. Tarih aralığın SON gününe yazıldı, kırılmanın gününe çekilmedi (1 gün fark)." },
 
 // ── 1912 · Arnavutluk'un istiklâli ───────────────────────────────────
-{ t:"1912-11-28", k:"siyaset", onem:4, dunya:4, kapsam:"ic", yer_id:"Avlonya",
+{ kimlik:"m-016886", t:"1912-11-28", k:"siyaset", onem:4, dunya:4, kapsam:"ic", yer_id:"Avlonya",
   b:"Arnavutluk'un istiklâlinin ilânı — Avlonya'da İsmâil Kemali",
   gun:"28 Kasım 1912",
   yer:"Avlonya, Akçahisar (Kruja), Ayasaranda (Sarandë), Berat, Butrint (Butrinto), Delvine, Draç, Ergiri (Ergirikasrı), Hımara (Himarë), Kanina, Leş (Alessio), Mat (Mati), İlbasan (Elbasan), Arnavutluk",
@@ -93,7 +93,7 @@ window.OLAYLAR_2S0920 = [
   kaynak:"TDV `arnavutluk` — AYNEN: \"28 Kasım 1912'de İsmâil Kemali, Avlonya'da Arnavutluk'un istiklâlini ilân etti\" · hassasiyet: GÜN" },
 
 // ── 1912 · Ohri ve Debre ─────────────────────────────────────────────
-{ t:"1912-11-29", k:"kayip", onem:3, dunya:2, kapsam:"ic", yer_id:"Ohri",
+{ kimlik:"m-016887", t:"1912-11-29", k:"kayip", onem:3, dunya:2, kapsam:"ic", yer_id:"Ohri",
   b:"Ohri ve Debre'de Osmanlı hâkimiyetinin sona ermesi",
   gun:"29 Kasım 1912", yer:"Ohri, Debre (Dibra)", kisiler:"Sırp ordusu",
   etiket:["askeri","toprak-kaybi","konu-askeri"],
@@ -101,13 +101,13 @@ window.OLAYLAR_2S0920 = [
   kaynak:"TDV `ohri` — AYNEN: \"Ohri'deki Osmanlı hâkimiyeti 29 Kasım 1912'de tamamen sona erdi ve şehir Sırp ordusunun eline geçti.\" · hassasiyet: GÜN · NOT: Debre için TDV bu maddede ayrı gün vermez; aynı harekâtın parçası olarak anıldı" },
 
 // ── 1913 · İşkodra ───────────────────────────────────────────────────
-{ t:"1913-04-23", k:"kayip", onem:3, dunya:3, kapsam:"ic", yer_id:"İşkodra",
+{ kimlik:"m-016903", t:"1913-04-23", k:"kayip", onem:3, dunya:3, kapsam:"ic", yer_id:"İşkodra",
   b:"İşkodra'nın Karadağlılar tarafından işgali",
   gun:"23 Nisan 1913", yer:"İşkodra (Shkodër)", kisiler:"Hasan Rıza Paşa, Esad Paşa (Toptanî), Karadağ ordusu",
   etiket:["askeri","toprak-kaybi","konu-askeri"],
   d:"Birinci Balkan Savaşı'nın en uzun kuşatmalarından biri İşkodra'da yaşandı; aylarca süren direnişin ardından şehir Karadağ kuvvetlerine bırakıldı. İşkodra, savaşın sonuna kadar dayanan son Osmanlı kalelerindendi.",
   kaynak:"TDV `balkan-savasi` — AYNEN: \"Karadağlılar da 23 Nisan'da İşkodra'yı işgal ettiler\" · hassasiyet: GÜN" },
-{ t:"1913-05-14", k:"kayip", onem:3, dunya:3, kapsam:"ic", yer_id:"İşkodra",
+{ kimlik:"m-016905", t:"1913-05-14", k:"kayip", onem:3, dunya:3, kapsam:"ic", yer_id:"İşkodra",
   b:"Karadağ İşkodra'yı boşalttı; büyük devletlerin uluslararası kolordusu şehre girdi",
   gun:"14 Mayıs 1913", yer:"İşkodra (Shkodër)", kisiler:"Karadağ ordusu, uluslararası kolordu",
   etiket:["askeri","toprak-kaybi","konu-askeri"],
@@ -116,7 +116,7 @@ window.OLAYLAR_2S0920 = [
   kaynak:"1914-1918-online, «Scutari Crisis» https://encyclopedia.1914-1918-online.net/article/scutari-crisis/ (gün arama özetinden; ikinci akademik teyit önerilir)" },
 
 // ── 1913 · Bükreş ────────────────────────────────────────────────────
-{ tur:"antlasma", bolge:4, t:"1913-08-10", k:"antlasma", onem:4, dunya:4, kapsam:"dis", yer_id:"Kavala",
+{ kimlik:"m-016926", tur:"antlasma", bolge:4, t:"1913-08-10", k:"antlasma", onem:4, dunya:4, kapsam:"dis", yer_id:"Kavala",
   b:"Bükreş Antlaşması — Batı Trakya ve Kavala havzası Bulgaristan'dan Yunanistan'a geçti",
   gun:"10 Ağustos 1913", yer:"Kavala, Drama, Serez, Praviște (Eleftheroupoli), Makedonya",
   kisiler:"Bulgaristan, Sırbistan, Yunanistan ve Karadağ murahhasları",
@@ -130,7 +130,7 @@ window.OLAYLAR_2S0920 = [
 // =====================================================================
 
 // ── 1913 · Lahsa ─────────────────────────────────────────────────────
-{ t:"1913-07-08", k:"kayip", onem:3, dunya:3, kapsam:"ic", yer_id:"Lahsa",
+{ kimlik:"m-016916", t:"1913-07-08", k:"kayip", onem:3, dunya:3, kapsam:"ic", yer_id:"Lahsa",
   b:"İbn Suud Lahsa'yı aldı — Osmanlı'nın Körfez kıyısındaki hâkimiyetinin sonu",
   gun:"8 Temmuz 1913", yer:"Lahsa, Hüfûf, Katîf, Ukayr (Uceyr), Cübeyl",
   kisiler:"Abdülazîz b. Suûd (İbn Suud)",
@@ -139,7 +139,7 @@ window.OLAYLAR_2S0920 = [
   kaynak:"TDV `lahsa` — AYNEN: \"merkezi Hüfûf'a yerleşti (8 Temmuz 1913)\" · hassasiyet: GÜN" },
 
 // ── 1914 · Basra ─────────────────────────────────────────────────────
-{ tur:"isgal", t:"1914-11-22", k:"isgal", onem:4, dunya:4, kapsam:"ic", yer_id:"Basra",
+{ kimlik:"m-017022", tur:"isgal", t:"1914-11-22", k:"isgal", onem:4, dunya:4, kapsam:"ic", yer_id:"Basra",
   b:"Şattülarap çıkarması — Basra'nın düşüşü ve Irak cephesinin açılması",
   gun:"22 Kasım 1914",
   yer:"Basra, Fâv, Kürne, Ammâre, Nâsıriye, Semâve, Kuveyt, Şattülarap",
@@ -148,7 +148,7 @@ window.OLAYLAR_2S0920 = [
   kaynak:"TDV `basra` — AYNEN: \"Basra bu son vali zamanında 22 Kasım 1914'te İngilizler tarafından işgal edildi.\" · hassasiyet: GÜN · NOT: TDV bu cümlede Fâv ve Kürne'yi ANMAZ; onlar aynı harekâtın parçası olarak atlasın kırılma kümesinden alındı" },
 
 // ── 1918 · Gürcistan ─────────────────────────────────────────────────
-{ bolge:4, t:"1918-05-26", k:"siyaset", onem:3, dunya:3, kapsam:"dis", yer_id:"Kutaisi",
+{ kimlik:"m-017316", bolge:4, t:"1918-05-26", k:"siyaset", onem:3, dunya:3, kapsam:"dis", yer_id:"Kutaisi",
   b:"Gürcistan bağımsızlığını ilân etti — Transkafkasya Seymi dağıldı",
   gun:"26 Mayıs 1918", yer:"Kutaisi, Tiflis, Gürcistan",
   kisiler:"Gürcistan Millî Konseyi", etiket:["siyasi","toprak-kaybi","konu-siyasi"],
@@ -156,7 +156,7 @@ window.OLAYLAR_2S0920 = [
   kaynak:"TDV `gurcistan` — AYNEN: \"26 Mayıs 1918 tarihinde bağımsızlığını ilân etti\" · hassasiyet: GÜN · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): TDV İslâm Ansiklopedisi, 'Gürcistan' (islamansiklopedisi.org.tr/gurcistan)" },
 
 // ── 1918 · Azerbaycan ────────────────────────────────────────────────
-{ bolge:4, t:"1918-05-28", k:"siyaset", onem:3, dunya:3, kapsam:"dis", yer_id:"Gence",
+{ kimlik:"m-017319", bolge:4, t:"1918-05-28", k:"siyaset", onem:3, dunya:3, kapsam:"dis", yer_id:"Gence",
   b:"Azerbaycan Demokratik Cumhuriyeti ilân edildi",
   gun:"28 Mayıs 1918", yer:"Gence, Bakü, Azerbaycan, Revan",
   kisiler:"Azerbaycan Millî Şûrası", etiket:["siyasi","toprak-kaybi","konu-siyasi"],
@@ -164,7 +164,7 @@ window.OLAYLAR_2S0920 = [
   kaynak:"TDV `azerbaycan` — AYNEN: \"28 Mayıs 1918'de Azerbaycan Demokratik Cumhuriyeti ilân edildi\" · hassasiyet: GÜN · Revan/Ermenistan kolu için TDV kaynağı BULUNAMADI: `ermenistan` slug'ı ÖLÜ (302) ve `gurcistan` maddesi Ermenistan ile Azerbaycan'ın ilân tarihlerini vermiyor. Aynı gün ilânı metinde yazıldı, TDV'ye DAYANDIRILMADI · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): TDV İslâm Ansiklopedisi, 'Azerbaycan' (islamansiklopedisi.org.tr/azerbaycan)" },
 
 // ── 1918 · Halep ─────────────────────────────────────────────────────
-{ tur:"isgal", t:"1918-10-27", k:"isgal", onem:4, dunya:4, kapsam:"ic", yer_id:"Halep",
+{ kimlik:"m-017354", tur:"isgal", t:"1918-10-27", k:"isgal", onem:4, dunya:4, kapsam:"ic", yer_id:"Halep",
   b:"Halep'in Arap ve İngiliz kuvvetlerince işgali",
   gun:"27 Ekim 1918", yer:"Halep", kisiler:"Arap kuvvetleri, İngiliz ordusu",
   etiket:["askeri","toprak-kaybi","konu-askeri"],
@@ -172,7 +172,7 @@ window.OLAYLAR_2S0920 = [
   kaynak:"TDV `halep` — AYNEN: \"şehir önce Arap kuvvetleri, ardından da İngilizler tarafından işgal edildi (27 Ekim 1918)\" · hassasiyet: GÜN" },
 
 // ── 1920 · Bakü ──────────────────────────────────────────────────────
-{ tur:"isgal", bolge:4, ic_not_bolge:"KRON-DUNYA-BOLGE-1109: 3→4 — doğrudan komşunun yıkılışı (ölçüt 4); Ankara-Moskova kara bağlantısını açtı.", t:"1920-04-27", k:"isgal", onem:3, dunya:3, kapsam:"dis", yer_id:"Bakü",
+{ kimlik:"m-017551", tur:"isgal", bolge:4, ic_not_bolge:"KRON-DUNYA-BOLGE-1109: 3→4 — doğrudan komşunun yıkılışı (ölçüt 4); Ankara-Moskova kara bağlantısını açtı.", t:"1920-04-27", k:"isgal", onem:3, dunya:3, kapsam:"dis", yer_id:"Bakü",
   b:"Kızıl Ordu Azerbaycan'ı işgal etti — Demokratik Cumhuriyet'in sonu",
   gun:"27 Nisan 1920", yer:"Bakü, Gence, Azerbaycan",
   kisiler:"Kızıl Ordu", etiket:["askeri","toprak-kaybi","konu-askeri"],
@@ -180,7 +180,7 @@ window.OLAYLAR_2S0920 = [
   kaynak:"TDV `azerbaycan` — AYNEN: \"27 Nisan 1920'de Azerbaycan'ı işgal eden Kızıl Ordu parlamento ve hükümeti feshederek Azerbaycan Demokratik Cumhuriyeti'ne son verdi\" · hassasiyet: GÜN · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): TDV İslâm Ansiklopedisi, 'Azerbaycan'" },
 
 // ── 1920 · Meyselûn ──────────────────────────────────────────────────
-{ tur:"savas", bolge:3, t:"1920-07-24", k:"savas", onem:4, dunya:4, kapsam:"dis", yer_id:"Şam", odak_yer:["Şam","İskenderun"],
+{ kimlik:"m-017573", tur:"savas", bolge:3, t:"1920-07-24", k:"savas", onem:4, dunya:4, kapsam:"dis", yer_id:"Şam", odak_yer:["Şam","İskenderun"],
   b:"Han Meyselûn — Faysal dönemi bitti, Suriye Fransız mandasına geçti",
   gun:"24 Temmuz 1920",
   yer:"Şam, Halep, Beyrut, Humus, Hama, Antakya, İskenderun, Deyrizor, Rakka, Münbiç, Cerablus, Azez (A'zâz), Ayn el-Arab (Kobani), Malikiye (Derik), Tedmür (Palmyra), Trablusşam, Sayda, Sûr (Tyre), Ba'lebek (Baalbek), Deyrülkamer (Dayr al-Kamer)",
@@ -191,7 +191,7 @@ window.OLAYLAR_2S0920 = [
   ic_not_d:"KUTU-H1-1015: GÜN TDV hasimiler--hasan'dan (24 Temmuz); eski t 1920-07-01 TDV suriye'nin ay hassasiyetiydi. Atlas kırılması zaten 1920-07-24 — artık madde ile aynı gün. `yer` alanındaki kasaba adları atlasın kırılma kümesinden; TDV bunları tek tek saymaz." },
 
 // ── 1921 · Şarkî Ürdün ───────────────────────────────────────────────
-{ tur:"kurulus", bolge:2, t:"1921-02-01", k:"kurulus", onem:3, dunya:3, kapsam:"dis", yer_id:"Amman",
+{ kimlik:"m-017620", tur:"kurulus", bolge:2, t:"1921-02-01", k:"kurulus", onem:3, dunya:3, kapsam:"dis", yer_id:"Amman",
   b:"Şarkî Ürdün Emirliği kuruldu — Abdullah b. Hüseyin emîrliğini ilân etti",
   gun:"Şubat 1921", yer:"Amman, Kerak, Şarkî Ürdün",
   kisiler:"Abdullah b. Hüseyin", etiket:["siyasi","toprak-kazanc","konu-siyasi"],
@@ -199,14 +199,14 @@ window.OLAYLAR_2S0920 = [
   kaynak:"TDV `urdun` — AYNEN: \"kardeşi Abdullah Ürdün'e gelerek Şubat 1921'de kendini Şarkī Ürdün emîri ilân etti.\" · hassasiyet: AY (Şubat 1921)",
   ic_not_d:"HASSASİYET AY: TDV gün vermez; tarih ayın 1'ine yazıldı ve atlas kırılması da 1921-02-01'de duruyor. TDV kuruluş cümlesinde Amman ile Kerak'ı ANMAZ — bu adlar atlasın kırılma kümesinden." },
 
-{ bolge:4, t:"1506-07-08", k:"siyaset", onem:3, dunya:3, kapsam:"dis", yer_id:"Münih",
+{ kimlik:"m-010439", bolge:4, t:"1506-07-08", k:"siyaset", onem:3, dunya:3, kapsam:"dis", yer_id:"Münih",
   etiket:["siyaset","konu-siyasi","konu-hanedan"],
   b:"Albrecht IV. Wittelsbach Primogenitur Nizamnamesi'ni çıkardı — Bavyera dükalıkları birleşti, bölünmez tek dükalık oldu",
   gun:"8 Temmuz 1506", yer:"Münih, Bavyera", kisiler:"IV. Albrecht (Bavyera Dükü)",
   d:"Landshut Veraset Savaşı'nın (1503-1505) ardından Bavyera dükalıklarını yeniden tek elde toplayan Dük IV. Albrecht, 8 Temmuz 1506'da ülkenin bölünmezliğini ve tahtın en büyük erkek evlada geçmesini öngören Primogenitur Nizamnamesi'ni çıkardı. 1255'ten beri süren Bavyera bölünmeleri böylece sona erdi; Münih'in merkezi olduğu Bavyera, Alman devletleri içinde bölünmez tek bir dükalık olarak sürdü.",
   ic_not_d:"D2s-ACIK-1114 (Münih 1506-07-08, almanya→bavyera): gün yerleşim kaydı ve devletler.js bavyera künyesiyle aynı; ayrıca Historisches Lexikon Bayerns arşiv atfı: Bayerische Landschaft Urkunden 1506 VII 8 (BayHStA). Kaynaklar nizamnamenin ayrıntısında (yalnız ilk doğan mı) kısmen ayrışır; atlas yalnız birleşme/bölünmezlik ve gün iddiasını taşır. Metindeki 1255 bölünme başlangıcı ve 1503-1505 Landshut Savaşı bağlamı HLB'nin ilgili maddeleriyle (Territorialentwicklung in Altbayern) teyide muhtaç — okunmadı, kaynak listesine alınmadı.",
   kaynak:"HLB (Historisches Lexikon Bayerns), Immler, 'Wittelsbachische Primogeniturordnung (1506)', https://www.historisches-lexikon-bayerns.de/Lexikon/Wittelsbachische_Primogeniturordnung_(1506) · Bayerisches Hauptstaatsarchiv, Bayerische Landschaft Urkunden 1506 VII 8", duygu:["📜"] },
-{ bolge:4, t:"1517-04-15", k:"kayip", onem:3, dunya:2, kapsam:"dis", yer_id:"Taiz",
+{ kimlik:"m-010659", bolge:4, t:"1517-04-15", k:"kayip", onem:3, dunya:2, kapsam:"dis", yer_id:"Taiz",
   etiket:["siyaset","konu-siyasi","konu-askeri","toprak-kayip"],
   b:"II. Âmir San'a yakınında öldürüldü — Tâhirî Hânedanı'nın sonu",
   gun:"15 Nisan 1517 (23 Rebîülevvel 923)", yer:"San'a yakını, Taiz", kisiler:"el-Melikü'z-Zâfir II. Âmir",
@@ -219,7 +219,7 @@ window.OLAYLAR_2S0920 = [
 // Çeviri borcu: aşağıdaki 6 madde yalnız Türkçe; en/ar/es/de/pt/ru/fr çevirisi yok.
 
 // ── 1723 · Yekaterinburg ─────────────────────────────────────────────
-{ tur:"kurulus", bolge:1, t:"1723-11-18", k:"kurulus", onem:3, dunya:2, kapsam:"dis", yer_id:"Yekaterinburg",
+{ kimlik:"m-013358", tur:"kurulus", bolge:1, t:"1723-11-18", k:"kurulus", onem:3, dunya:2, kapsam:"dis", yer_id:"Yekaterinburg",
   b:"Yekaterinburg demir fabrikası-kalesi kuruldu — Ural'ın maden bölgesinin merkezi",
   gun:"7 Kasım 1723 (Jülyen) = 18 Kasım 1723 (Gregoryen)", yer:"Yekaterinburg",
   kisiler:"Vasili Tatişçev, Wilhelm de Gennin",
@@ -229,7 +229,7 @@ window.OLAYLAR_2S0920 = [
   ic_not_d:"JÜLYEN→GREGORYEN: UrFU gün olarak 7 Kasım 1723 (eski stil) verir; 1700-1800 arası fark 11 gündür ⇒ 18 Kasım 1723. Atlas kırılması zaten 1723-11-18. TEK GÜN KAYNAĞI kurumsal üniversite sayfasıdır (hakemli gün teyidi YOK); ikinci kaynak (Desyatov) yalnız Kasım 1723'ü teyit eder. Büyük Rus Ansiklopedisi (bigenc.ru) '7 (18) Kasım 1723' demektedir (arama özeti) ama sunucu bağlantıyı reddetti — OKUNMADI, sayılmadı. Çift teyit YOK. Yerleşim Rusya künyesine bu günden bağlıdır." },
 
 // ── 1941 · Ljubljana ────────────────────────────────────────────────
-{ tur:"ilhak", bolge:2, t:"1941-05-03", k:"isgal", onem:3, dunya:2, kapsam:"dis", yer_id:"Ljubljana",
+{ kimlik:"m-018173", tur:"ilhak", bolge:2, t:"1941-05-03", k:"isgal", onem:3, dunya:2, kapsam:"dis", yer_id:"Ljubljana",
   b:"İtalya Ljubljana Eyaleti'ni Krallığa ilhak etti — Ljubljana Yugoslavya'dan koptu",
   gun:"3 Mayıs 1941", yer:"Ljubljana",
   kisiler:"III. Victor Emmanuel, Emilio Grazioli",
@@ -239,7 +239,7 @@ window.OLAYLAR_2S0920 = [
   ic_not_d:"Atlas kırılması 1941-05-03; kaynak günle UYUŞUYOR. Tek OKUNAN kaynak SIstory'dir; Gazzetta/Normattiva doğrulaması okunamadı. Başka bir kaynağın (World Statesmen) 5 Mayıs vermesi akademik değildir, dikkate alınmadı." },
 
 // ── 1941 · Habeşistan'ın dönüşü ─────────────────────────────────────
-{ tur:"kurtulus", bolge:1, t:"1941-05-05", k:"kurtulus", onem:4, dunya:3, kapsam:"dis", yer_id:"Sokota", odak_yer:["Sokota","Asella","Asosa","Ağere Maryam","Gimbî","Moyale","Negele Borana"],
+{ kimlik:"m-018174", tur:"kurtulus", bolge:1, t:"1941-05-05", k:"kurtulus", onem:4, dunya:3, kapsam:"dis", yer_id:"Sokota", odak_yer:["Sokota","Asella","Asosa","Ağere Maryam","Gimbî","Moyale","Negele Borana"],
   b:"Haile Selassie Addis Ababa'ya döndü — Habeşistan İtalyan Doğu Afrikası'ndan ayrıldı",
   gun:"5 Mayıs 1941",
   yer:"Sokota, Gimbî, Asella, Ağere Maryam, Moyale, Vukro, Negele Borana, Asosa",
@@ -250,7 +250,7 @@ window.OLAYLAR_2S0920 = [
   ic_not_d:"GÜN BAŞKENTİN DÖNÜŞ GÜNÜDÜR; `yer` alanındaki sekiz yerleşim atlasın kırılma kümesinden (Sokota, Gimbî, Asella, Ağere Maryam, Moyale, Vukro, Negele Borana, Asosa): kaynak bunları tek tek anmaz, bu yerlerin FİİLEN İtalyan elinden çıkışı farklı bir günde olmuş olabilir (Gondar son kale olarak 27 Kasım 1941'de teslim oldu). Bu bir BEYANLI YAKLAŞIKLIKTIR, yerleşim tanıklığı değil. Marcus, 'Haile Sellassie and Italians, 1941–1943', Northeast African Studies 10/3 hakemli dergidir ama sunucu 403 verdi — OKUNMADI, sayılmadı." },
 
 // ── 1955 · Cocos (Keeling) ──────────────────────────────────────────
-{ tur:"ilhak", bolge:1, t:"1955-11-23", k:"antlasma", onem:2, dunya:1, kapsam:"dis", yer_id:"Home Island (Cocos Keeling)",
+{ kimlik:"m-018617", tur:"ilhak", bolge:1, t:"1955-11-23", k:"antlasma", onem:2, dunya:1, kapsam:"dis", yer_id:"Home Island (Cocos Keeling)",
   b:"Cocos (Keeling) Adaları Singapur Kolonisi'nden çıkarılıp Avustralya'ya devredildi",
   gun:"23 Kasım 1955", yer:"Home Island (Cocos Keeling)",
   kisiler:"II. Elizabeth",
@@ -260,7 +260,7 @@ window.OLAYLAR_2S0920 = [
   ic_not_d:"Atlas kırılması 1955-11-23; kaynak günle UYUŞUYOR. Kaynak okunan metin kanunun yürürlüğe giriş notudur: kanun md. 2 yürürlük gününü 'adaların Singapur'dan ayrıldığı gün' olarak tanımlar. Britanya Order in Council'in 28 Ekim 1955'te yapılıp günü 23 Kasım olarak belirlediği arama özetinde geçer, metni OKUNMADI." },
 
 // ── 1958 · Christmas Adası ──────────────────────────────────────────
-{ tur:"ilhak", bolge:1, t:"1958-10-01", k:"antlasma", onem:2, dunya:1, kapsam:"dis", yer_id:"Flying Fish Cove (Christmas Adası)",
+{ kimlik:"m-018638", tur:"ilhak", bolge:1, t:"1958-10-01", k:"antlasma", onem:2, dunya:1, kapsam:"dis", yer_id:"Flying Fish Cove (Christmas Adası)",
   b:"Christmas Adası Britanya'dan Avustralya'ya devredildi",
   gun:"1 Ekim 1958", yer:"Flying Fish Cove (Christmas Adası)",
   kisiler:"II. Elizabeth",
@@ -270,7 +270,7 @@ window.OLAYLAR_2S0920 = [
   ic_not_d:"Atlas kırılması 1958-10-01; kaynak günle UYUŞUYOR. TEK OKUNAN kaynak birincil belgedir (Order in Council yürürlük günü); akademik ikinci kaynak okunamadı, çift teyit YOK. Christmas Island Tourism Association sayfası aynı günü verir ama akademik değildir, sayılmadı." },
 
 // ── 1991 · Vukovar ──────────────────────────────────────────────────
-{ tur:"savas", bolge:2, t:"1991-11-18", k:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Vukovar",
+{ kimlik:"m-018842", tur:"savas", bolge:2, t:"1991-11-18", k:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Vukovar",
   b:"Vukovar düştü — JNA ve Sırp birlikleri üç aylık kuşatmadan sonra şehri ele geçirdi",
   gun:"18 Kasım 1991", yer:"Vukovar",
   kisiler:"Mile Mrkšić, Veselin Šljivančanin, Mile Dedaković",
@@ -279,7 +279,7 @@ window.OLAYLAR_2S0920 = [
   kaynak:"ICTY, Savcı v. Mrkšić, Radić, Šljivančanin (IT-95-13-R61), 20 Mart 1996 duruşma tutanağı, s. 13 — AYNEN: \"The remaining Croatian defenders then surrendered on 18 November 1991\" (icty.org/x/cases/mrksic/trans/en/960320IT.htm, okundu) · Hrvatska enciklopedija, 'Vukovar' — yalnız 'Studeni 1991' (gün YOK; okundu arama özetinden) · hassasiyet: GÜN",
   ic_not_d:"Atlas kırılması 1991-11-18; kaynak günle UYUŞUYOR. UYARI: okunan kaynak savcılık açılış konuşmasıdır (yargı kaydı, akademik monografi değil); Hrvatska enciklopedija 'Slavonija' maddesi işgali '19-20 Kasım' olarak anıyor (arama özeti). 18 Kasım = savunmacıların teslimi; 19-20 Kasım = Ovčara/hastane olayları. Çift teyit YOK. ICTY Dokmanović iddianamesi ve Mrkšić hükmü aynı günü verir (okunamadı, sayılmadı)." },
 // ── 1902-03 · Zaria İngiliz idaresine girdi (Değişmez 2s, Zaria/Kano 1903 düzeltmesi) ──
-{ tur:"fetih", bolge:1, t:"1902-03-01", k:"fetih", onem:2, dunya:2, yer_id:"Zaria (Zazzau)",
+{ kimlik:"m-016638", tur:"fetih", bolge:1, t:"1902-03-01", k:"fetih", onem:2, dunya:2, yer_id:"Zaria (Zazzau)",
   b:"Zaria (Zazzau) İngiliz idarî denetimine girdi — Sokoto Halifeliği'nin Zaria emirliği Kuzey Nijerya Himayesi'ne bağlandı",
   gun:"Mart 1902", yer:"Zaria (Zazzau)",
   kisiler:"Frederick Lugard",
@@ -289,7 +289,7 @@ window.OLAYLAR_2S0920 = [
   ic_not_d:"HASSASİYET AY: gün kaynakta yok, ayın 1'ine yazıldı; atlas kırılması da 1902-03-01. Eski kayıt t 1903-01-01 idi (Kano-Sokoto seferi yılı) — Zaria Ocak 1903'te Morland seferinin ÜSSÜ olarak çıkıldı, o tarihte el değiştirmedi. Tek okunan kaynak EB 1911 (yaşlı genel ansiklopedi); Lugard 1902 Yıllık Raporu (dawodu.com, HTTP 500), Last/Adeleye okunmadı — çift teyit YOK. Kwasau'nun Temmuz-Eylül 1902 olayları araştırma sonucu özetten alındı, bu turda birincil okunmadı." },
 
 // ── 1903-02 · Kano İngilizlerce alındı ───────────────────────────────
-{ tur:"fetih", bolge:1, t:"1903-02-01", k:"fetih", onem:3, dunya:2, yer_id:"Kano",
+{ kimlik:"m-016645", tur:"fetih", bolge:1, t:"1903-02-01", k:"fetih", onem:3, dunya:2, yer_id:"Kano",
   b:"İngilizler Kano'yu aldı — Sokoto Halifeliği'nin en büyük emirliği Kuzey Nijerya Himayesi'ne geçti",
   gun:"Şubat 1903", yer:"Kano",
   kisiler:"Thomas Morland, Frederick Lugard",
@@ -299,7 +299,7 @@ window.OLAYLAR_2S0920 = [
   ic_not_d:"HASSASİYET AY: 3 Şubat 1903 günü Vikipedi künyesinde ve History Today 'The Fall of Kano'da anılıyor; Vikipedi tek dayanak olamaz, History Today HTTP 403 ile okunmadı — gün KULLANILMADI. Hogben & Kirk-Greene, Last, Adeleye bu turda okunmadı. Eski kayıt t 1903-01-01 idi." },
 
 // ── 1942-01 · Labuan'ın Japon işgali ─────────────────────────────────
-{ tur:"isgal", bolge:2, t:"1942-01-01", k:"isgal", onem:2, dunya:2, yer_id:"Labuan (Victoria)",
+{ kimlik:"m-018232", tur:"isgal", bolge:2, t:"1942-01-01", k:"isgal", onem:2, dunya:2, yer_id:"Labuan (Victoria)",
   b:"Japon kuvvetleri savunmasız Labuan Adası'nı işgal etti — İngiliz Malaya (Straits Settlements) kuzey Borneo'daki adasını yitirdi",
   gun:"Ocak 1942", yer:"Labuan (Victoria)",
   kisiler:"",
@@ -308,7 +308,7 @@ window.OLAYLAR_2S0920 = [
   kaynak:"Percival, Malaya Komutanlığı harekât raporu (London Gazette eki; 'Operations of Malaya Command', Borneo ve Christmas Adası bölümü, fepow.family aynasından okundu) — AYNEN: \"On the 3rd January, 1942, a small Japanese force took possession of the Island of Labuan, which was not defended.\" · Rosdianah Yacho & Arshad Islam, 'The Effects of Japanese Occupation in Sabah', Intellectual Discourse 28/2 (2020): 1 Ocak 1942 (BorneoHistory.net özetinden; makale okunmadı) · hassasiyet: AY",
   ic_not_d:"ÇELİŞKİ 1 Ocak ↔ 3 Ocak 1942: Percival raporu (resmî) 3 Ocak der; Yacho & Islam 1 Ocak der ve bu tarih Vichy radyosunun Berlin'e dayandırdığı duyuruya bağlanıyor (propaganda olabilir). Bağımsız ikinci akademik kaynak bulunamadığından gün seçilmedi, ay hassasiyeti. Eski kayıt (Labuan, 1942-02-15) Singapur'un düştüğü güne bağlıydı — Labuan'a özgü değildi." },
 // ── 224 · Hürmüzgân: Part → Sâsânî (Isfahan) ─────────────────────────
-{ tur:"savas", bolge:1, t:"0224-04-28", k:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Isfahan",
+{ kimlik:"m-001198", tur:"savas", bolge:1, t:"0224-04-28", k:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Isfahan",
   b:"Hürmüzgân Savaşı: Erdeşîr Part hükümdarı V. Erdevân'ı yendi — Isfahan Sâsânî çekirdeğine girdi",
   gun:"28 Nisan 224", yer:"Isfahan",
   kisiler:"Erdeşîr-i Bâbekân; V. Erdevân (Artabanus)", etiket:["siyasi","savas","konu-askeri","konu-siyasi"],
