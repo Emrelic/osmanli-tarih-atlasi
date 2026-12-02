@@ -113,7 +113,7 @@ window.KRONOLOJI_HABSBURG = [
 { t:"1532-08-05", b:"Güns (Kőszeg) kuşatması ve Alaman seferinin dönüşü", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["askeri","kusatma","konu-askeri"],
   d:"Kanûnî'nin ikinci Viyana harekâtı Güns kalesinin direnişiyle yavaşladı ve ordu Viyana'ya varmadan geri döndü. Habsburg tarafı bunu, başkenti kurtaran bir savunma başarısı olarak anar.",
-  kaynak:"depo savaslar.js (1532-08-05)", yer_kon:[47.39,16.54] },
+  kaynak:"TDV İslâm Ansiklopedisi, «macaristan» (islamansiklopedisi.org.tr/macaristan): 1532'deki harekâtta Kanûnî Köszeg'e kadar gitti [yalnız yıl teyitli; gün teyitsiz]", yer_kon:[47.39,16.54] },
 
 { t:"1538-02-24", gun:"24 Şubat 1538 — gün komşudan (Macaristan kronolojisi · Engel)", b:"Nagyvárad (Varad) Anlaşması — Macaristan'ın ikili paylaşımı", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["diplomasi","toprak-kazanc","konu-askeri","konu-diplomasi"],
@@ -178,7 +178,7 @@ window.KRONOLOJI_HABSBURG = [
 { t:"1596-10-26", b:"Haçova bozgunu", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["askeri","konu-askeri"],
   d:"Haçova'da Habsburg-Erdel ordusu ağır yenilgi aldı ve Eğri Osmanlı eline geçti. Yenilgi, Uzun Savaş'ın Habsburg tarafında beklentileri düşürdü.",
-  kaynak:"depo savaslar.js (1596-10-26)", yer_kon:[47.82,20.72] },
+  kaynak:"TDV İslâm Ansiklopedisi, «macaristan» ve «avusturya» arama özeti: Haçova meydan savaşı 1596 [yalnız yıl teyitli; gün 26 Ekim teyitsiz]", yer_kon:[47.82,20.72] },
 
 { t:"1600-01-01", b:"Tycho Brahe ve Kepler'in Prag sarayında buluşması", tur:"kultur", onem:3, dunya:4, kapsam:"ic", etiket:["bilim","kultur","konu-bilim","konu-kultur","konu-imar","konu-kesif"], yer_id:"Prag",
   d:"II. Rudolf'un Prag sarayında astronomlar Tycho Brahe ile Johannes Kepler aynı anda görevliydi. Brahe'nin gözlem verileri Kepler'in eline geçti ve gezegen hareketleri yasalarının yolunu açtı; modern astronominin doğduğu masa bir Habsburg sarayındaydı.",
@@ -260,7 +260,7 @@ window.KRONOLOJI_HABSBURG = [
 { t:"1664-08-01", b:"Sen Gotar (St. Gotthard) zaferi", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["askeri","konu-askeri"],
   d:"Montecuccoli komutasındaki imparatorluk ordusu Raab nehri kıyısında Osmanlı ordusunu yendi. Bu, Habsburg'un Osmanlı'ya karşı kazandığı ilk büyük meydan muharebesidir ve Avusturya askerî anlatısında bir dönüşün işareti sayılır.",
-  kaynak:"depo savaslar.js (1664-08-01)", yer_kon:[46.94,16.27] },
+  kaynak:"TDV İslâm Ansiklopedisi, «avusturya» ve «macaristan»: Montecuccoli St. Gotthard'da Köprülüzâde Fâzıl Ahmed Paşa'yı yendi, Vasvár Antlaşması 1664 (9 Ağustos 1664) [yalnız yıl teyitli; savaş günü 1 Ağustos teyitsiz]", yer_kon:[46.94,16.27] },
 
 { t:"1664-08-09", b:"Vasvár Antlaşması — zafere rağmen ödün", gun:"16 Muharrem 1075 (9 Ağustos 1664)", tur:"antlasma", onem:3, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["diplomasi","antlasma","konu-diplomasi"],
