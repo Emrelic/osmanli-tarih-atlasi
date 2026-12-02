@@ -21,7 +21,7 @@
 
 window.KRONOLOJI_COK_ARABISTAN2 = [
 
-{ t:"1538-01-01", devlet:"kesiri-sultanligi", devletler:["kesiri-sultanligi"],
+{ kimlik:"m-011007", t:"1538-01-01", devlet:"kesiri-sultanligi", devletler:["kesiri-sultanligi"],
   b:"Hadramut Osmanlı sancağı oldu — iç idare Kesîrî reislerinde kaldı", tur:"idari", onem:4, dunya:1, kapsam:"dis",
   etiket:["idari","siyaset","konu-idari","konu-siyasi"],
   yer_id:"Seyûn (Sayvan)", gun:"1538 (Hadım Süleyman Paşa'nın Hint seferi; TDV hadramut gün vermez)",
@@ -29,7 +29,7 @@ window.KRONOLOJI_COK_ARABISTAN2 = [
   ic_not_d:"Harita Seyûn'u aynı yıl kesiri-sultanligi→tâbi (Kesîrî reisleri) çeviriyor — kaynakla uyumlu. Tâbiliğin sonu (1635-10-22) data/kronoloji_arabistan.js 'Osmanlı çekilişi tamamlandı' maddesiyle aynı gün.",
   kaynak:"TDV hadramut ('Hadım Süleyman Paşa'nın Hindistan seferi sırasında (1538) Osmanlı Devleti'nin idaresine giren Hadramut Yemen'e bağlı bir sancak olarak teşkilâtlandırıldı. Ancak Hadramut içinde idareyi ellerinde bulunduranlar Kesîrî kabilesi reisleri idi')" },
 
-{ t:"1659-01-01", devlet:"kesiri-sultanligi", devletler:["kesiri-sultanligi","yemen-zeydi"],
+{ kimlik:"m-012605", t:"1659-01-01", devlet:"kesiri-sultanligi", devletler:["kesiri-sultanligi","yemen-zeydi"],
   b:"Zeydî İmamı Mütevekkil-Alellah Hadramut'u istila etti — Kesîrî Sultanlığı Yemen imametine bağlandı", tur:"isgal", onem:4, dunya:1, kapsam:"dis",
   etiket:["askeri","isgal","konu-askeri"],
   yer_id:"Seyûn (Sayvan)", gun:"1069 H. (1658-59) — TDV hadramut gün vermez; Miladî yıl iki yıla düşüyor, t ikincisidir",
@@ -37,7 +37,7 @@ window.KRONOLOJI_COK_ARABISTAN2 = [
   ic_not_d:"Harita Seyûn'u 1700-01-01'de yemen-zeydi→kesiri-sultanligi geri çeviriyor; TDV bunun için yalnız 'XVIII. yüzyılın ilk yarısında' diyor — YIL YOK, 1700 temsilî değer kaynaksız (YERLESIM-ONERI Ö8). Hicrî 1069 yılı 1658 sonbaharından 1659 sonbaharına uzanır; t:1659-01-01 bu aralığın içindedir (gün değil, yıl işaretidir).",
   kaynak:"TDV hadramut ('1069'da (1658-59) Zeydî imamı Mütevekkil-Alellah bir ordu gönderip Hadramut'u istilâ etti'; 'XVIII. yüzyılın ilk yarısında Yemen imamlarının ve Kesîrîler'in nüfuzunun zaafa uğramasıyla Hadramut'nın idaresi mahallî kabilelerin eline geçti')" },
 
-{ t:"1835-01-01", devlet:"sammar", devletler:["sammar","hail-ibn-ali"],
+{ kimlik:"m-015204", t:"1835-01-01", devlet:"sammar", devletler:["sammar","hail-ibn-ali"],
   b:"Abdullah b. Reşîd Hâil emirliğini İbn Ali ailesinden aldı — Şammar (Reşîdî) Emirliği kuruldu", tur:"kurulus", onem:5, dunya:1, kapsam:"ic",
   etiket:["siyaset","kurulus","konu-siyasi"],
   yer_id:"Hâil", gun:"1835 (TDV residiler gün vermez)",
