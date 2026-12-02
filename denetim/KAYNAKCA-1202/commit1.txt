@@ -1,0 +1,13 @@
+kaynak-doldur-1202 parti 1: TDV'den dogrudan okunan 3 madde + TDV okuyucu ve kaynak yazici arac
+
+- data/kronoloji_balkan.js: Ivaylo Ayaklanmasi (1277, yalniz yil teyitli), 9 Haziran 1923 Darbesi
+  (gun TDV'de), Kral Aleksandros'un olumu (1920, yalniz yil teyitli) maddelerinin kaynak: alani
+  TDV Bulgaristan c. 6 s. 391-396 / s. 399-401 ve TDV Yunanistan c. 43 s. 586-595 ile dolduruldu;
+  onceki "TDV bahsetmiyor" notlari yanlisti (madde dogrudan okundu).
+- arac/tdv_oku.py: TDV maddesini dogrudan okur; tek sabit durust kimlik, 403/429 alinirsa
+  kimlik degistirmez, yeniden denemez, "OKUNAMADI" basar.
+- arac/kaynak_yaz.py: yalniz kaynak: alanini degistirir; kesin eslesmeyen maddeyi atlar.
+- paket_12, paket_kunye, index.html damgasi yenilendi (paketle yenile + surum_damgala).
+Sinir: denetle.py bu worktree'de calistirilmadi (ham dosyalar yok); node --check temiz.
+
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
