@@ -41,7 +41,7 @@
 
 window.KRONOLOJI_COK_INGILTERE = [
 
-{ t:"1601-01-01", b:"Barton ahidnâmeyi yenilettirdi — Felemenk gemileri İngiliz bayrağı altında", tur:"antlasma",
+{ kimlik:"m-011966", t:"1601-01-01", b:"Barton ahidnâmeyi yenilettirdi — Felemenk gemileri İngiliz bayrağı altında", tur:"antlasma",
   onem:3, dunya:1, kapsam:"dis", etiket:["antlasma","ekonomi","diplomasi","konu-diplomasi","konu-ekonomi"],
   devlet:"ingiltere", devletler:["ingiltere","hollanda"], yer_id:"İstanbul",
   ic_not_ham_gun:"Aralık 1601 (TDV `hollanda` ay verir, gün yok)", gun:"Aralık 1601 (günü bilinmiyor)",
@@ -49,7 +49,7 @@ window.KRONOLOJI_COK_INGILTERE = [
   kaynak:"TDV `ingiltere`: Barton'un ahidnâmeyi \"1601 yılında yeniletmeyi başarmıştır\" · TDV `hollanda`: Felemenk gemilerinin İngiliz bayrağı altında girip çıkması hükmünü \"Aralık 1601 tarihli ahidnâmeye koydurmaya muvaffak oldular\"",
   ic_not_d:"Tek belge, iki tanıklık: TDV `ingiltere` yıl, TDV `hollanda` ay verir. Aralık 1601 İngiltere için Jülyen, Osmanlı kaydı hicrîdir; gün yazılmadı." },
 
-{ t:"1718-07-21", b:"Pasarofça Antlaşması — İngiltere ve Hollanda elçileri arabuluculuk yaptı", tur:"diplomasi",
+{ kimlik:"m-013281", t:"1718-07-21", b:"Pasarofça Antlaşması — İngiltere ve Hollanda elçileri arabuluculuk yaptı", tur:"diplomasi",
   onem:3, dunya:3, kapsam:"dis", etiket:["diplomasi","antlasma","konu-diplomasi"],
   devlet:"ingiltere", devletler:["ingiltere","hollanda"], yer_id:"",
   ic_not_ham3_gun:"21 Temmuz 1718 = 22 Şâban 1130 (TDV `pasarofca-antlasmasi`)", gun:"21 Temmuz 1718 = 22 Şâban 1130 (TDV)",
@@ -58,7 +58,7 @@ window.KRONOLOJI_COK_INGILTERE = [
   kaynak:"TDV `pasarofca-antlasmasi`: \"Aracı devletlerden İngiltere’yi fevkalâde elçi Robert Sutton ile İstanbul’daki İngiliz elçisi Stanyan, Hollanda’yı elçi Jacobus Colyer\" temsil etti; imza \"22 Şâban 1130 (21 Temmuz 1718)\" · TDV `ingiltere`: 1718 Pasarofça'da İngiliz elçilerinin ara buluculuğu",
   ic_not_d:"dunya:3 — Pasarofça'nın öteki kronoloji dosyalarındaki değeriyle AYNI. İngiltere 1718'de Jülyen takvimdeydi (İngiliz kaydında 10 Temmuz 1718); gün TDV'den, hicrî karşılığıyla." },
 
-{ t:"1801-03-08", b:"Abercromby'nin ordusu Ebûkīr'e çıktı — Mısır'daki Fransız işgaline karşı", tur:"savas",
+{ kimlik:"m-014401", t:"1801-03-08", b:"Abercromby'nin ordusu Ebûkīr'e çıktı — Mısır'daki Fransız işgaline karşı", tur:"savas",
   onem:4, dunya:2, kapsam:"dis", etiket:["savas","ittifak","konu-askeri"],
   devlet:"ingiltere", yer_id:"",
   ic_not_ham3_gun:"8 Mart 1801 çıkarma · 21 Mart 1801 Menou'nun yenilgisi (TDV `ebukir`)", gun:"8 Mart 1801 çıkarma · 21 Mart 1801 Menou'nun yenilgisi (TDV)",
@@ -67,14 +67,14 @@ window.KRONOLOJI_COK_INGILTERE = [
   kaynak:"TDV `ebukir`: \"Amiral Abercromby idaresindeki İngiliz ordusu, 8 Mart 1801’de buradan karaya çıktıktan sonra 21 Mart’ta Fransız kumandanı Menou’yu mağlûp etti\" · TDV `misir`: Fransızların \"Ağustos 1801’de Mısır’ı terketmek zorunda kaldılar\"",
   ic_not_d:"Ebûkīr yerleşim listesinde YOK (yer_yama.js'te eksik_nokta olarak zaten istenmiş) — yer_id boş. Aynı gün çekirdekte 'Kavalalı Mehmed Ali Mısır'a çıktı' maddesi var (olaylar_ek4, kronoloji_misir); bu madde İngiliz ordusunun kendisidir, tekrarı değil." },
 
-{ t:"1825-01-01", b:"Levant Company lağvedildi — Osmanlı pazarı bütün İngiliz tüccarlarına açıldı", tur:"ekonomi",
+{ kimlik:"m-014948", t:"1825-01-01", b:"Levant Company lağvedildi — Osmanlı pazarı bütün İngiliz tüccarlarına açıldı", tur:"ekonomi",
   onem:3, dunya:1, kapsam:"dis", etiket:["ekonomi","son","konu-ekonomi"],
   devlet:"ingiltere", yer_id:"Londra",
   gun:"1825 (TDV yıl verir)",
   d:"1581'den beri Osmanlı ticaretini tekelinde tutan ve İstanbul elçilerini de uzun süre besleyen Levant Company, serbest ticaret eğiliminin güçlenmesiyle kaldırıldı; Osmanlı pazarı bütün İngiliz tüccarlarına açıldı. Bu, 1838 Balta Limanı'na giden yolun ilk adımıdır.",
   kaynak:"TDV `ingiltere`: \"ekonomide beliren liberal eğilimler çerçevesinde 1825’te Levant Şirketi lağvedilmiş ve Osmanlı pazarının bütün İngiliz tüccarlara açılması öngörülmüştü\"" },
 
-{ t:"1838-08-16", b:"Balta Limanı Ticaret Antlaşması — İngiltere'ye tekelsiz serbest ticaret", tur:"antlasma",
+{ kimlik:"m-015264", t:"1838-08-16", b:"Balta Limanı Ticaret Antlaşması — İngiltere'ye tekelsiz serbest ticaret", tur:"antlasma",
   onem:4, dunya:3, kapsam:"dis", etiket:["antlasma","ekonomi","konu-ekonomi","konu-diplomasi"],
   devlet:"ingiltere", yer_id:"İstanbul",
   ic_not_ham_gun:"16 Ağustos 1838 (TDV `baltalimani-muahedesi`)", gun:"16 Ağustos 1838",
@@ -82,7 +82,7 @@ window.KRONOLOJI_COK_INGILTERE = [
   kaynak:"TDV `baltalimani-muahedesi`: \"16 Ağustos 1838 tarihinde yapılan Osmanlı-İngiliz ticaret muahedesi\"; İngiliz tarafında Bulwer ve Başkonsolos Cartwright; Fransızların \"25 Kasım 1838’de\" aynı şartlarla imzası; 1828'den beri yed-i vâhid tekelleri · TDV `ingiltere`: \"İngilizler’i bile şaşırtan acele bir kararla 1838’de\"",
   ic_not_d:"Çekirdekte Osmanlı gözünden aynı gün madde var (olaylar_ek2 'Balta Limanı Ticaret Antlaşması') — bu madde İngiltere künyesi içindir. dunya:3 önerim; çekirdek maddede dunya alanı yok, çapraz sınanamadı." },
 
-{ t:"1854-03-28", b:"Britanya Rusya'ya savaş ilân etti — Kırım Savaşı'na Osmanlı'nın yanında girdi", tur:"savas",
+{ kimlik:"m-015567", t:"1854-03-28", b:"Britanya Rusya'ya savaş ilân etti — Kırım Savaşı'na Osmanlı'nın yanında girdi", tur:"savas",
   onem:5, dunya:3, kapsam:"dis", etiket:["savas","ittifak","konu-askeri","konu-diplomasi"],
   devlet:"ingiltere", devletler:["ingiltere","rusya"], yer_id:"Londra",
   gun:"28 Mart 1854 (Britannica 'Crimean War')",
@@ -90,7 +90,7 @@ window.KRONOLOJI_COK_INGILTERE = [
   kaynak:"Britannica, 'Crimean War': \"On March 28 Britain and France declared war on Russia\" · TDV `ingiltere`: İngiltere'nin 1815'ten beri \"Kırım Savaşı hariç\" bir Avrupa devletiyle doğrudan savaşmadığı; İngiltere ve Fransa'nın bu savaşta Osmanlı ile beraber hareket ettiği",
   ic_not_d:"kronoloji_ingiltere.js'teki 1853-10-04 maddesi 'Britanya Osmanlı'nın yanında yer aldı' diyordu; Britanya'nın savaşa FİİLEN girdiği gün budur (DUZELTME.md İ-18). Çekirdekte 1854-03-12 İngiltere-Fransa-Osmanlı ittifak antlaşması (olaylar_ek5) ayrı olaydır." },
 
-{ t:"1906-05-03", b:"Akabe meselesi — İngiltere Sînâ'nın boşaltılması için ültimatom verdi", tur:"kriz",
+{ kimlik:"m-016705", t:"1906-05-03", b:"Akabe meselesi — İngiltere Sînâ'nın boşaltılması için ültimatom verdi", tur:"kriz",
   onem:3, dunya:1, kapsam:"dis", etiket:["kriz","diplomasi","konu-diplomasi","konu-askeri"],
   devlet:"ingiltere", yer_id:"",
   ic_not_ham3_gun:"3 Mayıs 1906 ültimatom · 1 Ekim 1906 sınır itilâfnâmesi (TDV `akabe-meselesi`)", gun:"3 Mayıs 1906 ültimatom · 1 Ekim 1906 sınır itilâfnâmesi (TDV)",
