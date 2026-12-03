@@ -36,8 +36,15 @@ Her düzeltme ayrıca Değişmez 2 gereği ±30 günde kronoloji maddesi ister; 
   `yerlesimler.js:689` (`kd`, `s`, `d`) + `yer_yama_1923_1945.js:257` (`s` yaması 1281→1455) + `olaylar_ek5.js:129`
   maddesinden ("Bozcaada, İmroz ve Taşoz", 1455-01-01) Taşoz'u ayırıp 1456 maddesi yazmak (Değişmez 2) + çeviri tazeleme.
 
+**Taşoz UYGULANDI (Emre: "Evet, 1456 yap"):** `yerlesimler.js` Taşoz satırı (`kd`,`s`,`d` → 1456-01-01, `s` kaynaklı),
+`olaylar_ek5.js` 1455 maddesinden Taşoz ayrıldı + 1456-01-01 maddesi. `yer_yama*.js` dosyalarını hiçbir araç/sayfa
+okumuyor (grep: girdi, paketle, denetle, index.html, uret_petek, app.js) — dokunulmadı.
+**BORÇ (ölçülmedi):** `denetle`, `paketle yenile`, `surum_damgala` KOŞTURULMADI (Mac'te koşu sürüyor; koordinatör
+talimatı 3 Aralık) · `paket_01.js` ve `kaynakca.js` eski maddeyi taşır · değişen/yeni maddenin çevirisi yok ·
+haritada HAVVA/koşu sonrası görünür. Push öncesi bunlar şart.
+
 ## Öneri
-1. Amasra ve Saraybosna kapandı; Taşoz için yukarıdaki 1456 değişikliği onay bekliyor.
+1. Amasra, Saraybosna kapandı; Taşoz uygulandı, ölçüm bekliyor.
 2. (a) türü için ortak iş: "boşluk petek yerleşimi" paketi — yeni yerleşim yazımı + `kaynak` + madde; HAVVA koşusunda
    ölçülür. Her biri ayrı küçük dal, ayrı onay.
 3. (b) türü önce araştırma işi (yerine kimin yazılacağı).
