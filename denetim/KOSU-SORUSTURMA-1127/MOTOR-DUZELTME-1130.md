@@ -238,3 +238,30 @@ yalnız kod okuması [KOD] — hiçbiri koşturularak sınanmadı):
 **BORÇ:** (a) A/B bayraklarının çıktıyı değiştirmediği yalnız kod okumasıyla söylendi; ölçmenin yolu aynı commit'le bayraklı/bayraksız
 koşu ya da Mac × HAVVA dönem-öz kıyası (HAVVA koşusunda dönem-öz satırı yok). (b) HAVVA'da Mac'le önbellek paylaşacak ya da gün gün
 kıyaslanacak bir koşu bu iki bayrakla verilmeli. (c) Mac koşusunda eğim/nehir A/B ölçüm satırları yok — o kabul ölçütleri bu koşudan okunamaz.
+
+## Ek — 03.12: yeniden koşudan önce iyileştirme (koordinatör "önce iyileştir"; ölçen: bu oturum, Mac)
+Koşu ağacı da325da33 → **212b09376** (yalnız `arac/dolgu.py`; worktree 7d76370ae). Motor tuzu **d5ddedc668b9 AYNI**
+[ÖLÇÜLDÜ: `uret_petek.py` 688–704'ün kopyası, ilk koşunun tuzunu birebir üretiyor] ⇒ gövde önbelleği isabet eder.
+- **Hız yaması koşu ağacına girdi** [ÖLÇÜLDÜ]: aynı HAVVA görüntüsü, 400 kesit, 4 işçi, boş önbellek, bayraksız — koşu
+  ağacı da325da33 = hız yamalı 050ebfa81 = son 7d76370ae = **c98476e8…8dde, 4.773.399 bayt, 4.547 kayıt** (272 / 263 / 257 sn).
+  **ÇELİŞKİ:** HAVVA'nın aynı sınavı 846df2c4…, 4.773.148 bayt, 4.546 kayıt. Fark kod değil (üç sürüm Mac'te aynı), makine:
+  Mac shapely 2.1.2 / GEOS 3.13.1 / numpy 2.5.3 / Python 3.13.5; HAVVA sürümleri **ölçülmedi**. Hangi kayıt farklı: ölçülmedi
+  (HAVVA çıktısı Mac'te yok).
+- **Hata yalıtımı** (DOLGU-HATA-1203): kapanış / devlet / kesit / anlık bağlam (duvar, engel) / `_coz` birleşimi hatası
+  adıyla `🔴 [DOLGU HATA]` + sayaç; birim boş sayılır, önbelleğe yazılmaz; dolgu çıkış **7** (dolgu.js eksik, iniş yok).
+  Sınav 8/8 [ÖLÇÜLDÜ, hata enjeksiyonu]: patlatılan devlet+kapanış sayıldı, dolgu sürdü; aynı önbellekle temiz koşu temiz
+  çıktıyla bit bit aynı (yarım sonuç miras kalmadı); `_coz` yedek yolları alanı korur; anlık duvar hatası meta ile taşındı.
+- **Ⓑ girdisi çevrimdışı, Mac A çıktısı** (yedek-A-kosu1) [ÖLÇÜLDÜ]: motorun `_b_ar` döngüsü birebir: 13.103 aralık,
+  HATA 0, make_valid onarımı 6, 110 sn; `anlik_yaz` (bağlamsız) 664 MB görüntü, 2 sn. **Bellek:** `_b_ar` ayak izine
+  **+1,89 GB** (5,97 → 7,85); gövdeler yazıldıktan sonra bırakılınca 7,85 → **4,99 GB** (bırakılmazsa 7,85 kalır).
+  Gerçek koşu tahmini [TAHMİN]: Ⓑ girişinde ayak izi ~14,0 GB ⇒ `_coz` + gövde yazımında tepe ~15,9 GB (takas artar,
+  ilk koşuda 4 GB idi), bırakmadan sonra ~13–14 GB'ta bağlam kurulur. Tepe `_b_ar`ı kuran motor döngüsündedir
+  (`uret_petek.py`, tuzda) — dolgu.py'den düşürülemez. Risk çökme değil yavaşlık (takas); durdurma ölçütü takas >10 GB.
+- **Sınanamayan** (motor durumu ister): `_dg_izgara` / `_dg_duvar` / `_dg_engel` / `_dg_duvar_hazirla` ve bağlam yazımının
+  süresi ile belleği (HAVVA'da 4.290 kesit, kesit.pkl 167 MB, 208 duvar). Duvar/engel artık yalıtılmış; ızgara değil.
+- **Başlatıcı/alarm** (git dışı, `~/atlas-kosu-mac.noindex`): `wait` ile motor biter bitmez dolgu (sınavda 0–1 sn);
+  modelsiz `siren.sh` (ses + bildirim + ALARMLAR.txt) ve `sesli_alarm.sh` (hata satırı, pil, ayak izi 14/15,5 GB, takas
+  3/10 GB, 15 dk sessizlik, başlatıcı yarıda kesildi). Sınav iki yönde: başlatıcı 7/7, izleyici 12/12; gerçek siren
+  bir kez çaldı (bildirimin ekranda göründüğü gözle doğrulanmadı).
+- **Süre tahmini** [TAHMİN]: motor önbellekle ~1 sa (gövde 12.048 kaydı diskten; ön aşamalar ~40 dk + dönemler ~13 dk +
+  seyreltme ~4 dk + Ⓑ girdisi ~2–3 dk + bağlam ölçülmedi); dolgu 13–21 sa (hız yaması 400 kesitte yalnız %3–6 hızlı).
