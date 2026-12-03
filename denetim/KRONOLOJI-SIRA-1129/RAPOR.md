@@ -13,6 +13,9 @@ kapsam: dosya maddeleri + `devletler.js` gömülü maddeler. Dal: `origin/kronol
 | Çelişki denetimi | `node arac/kronoloji_sira.js denetle`: bağ hatası 0 · aday çift 20 · **bozuk çift 0** (önce 13, bağlarla çözüldü) · sıra dosyası tutarsız 0. |
 | Betik sınavı (iki yönlü) | `… sinav` tamam: bağsız Kösedağ örneğinde ters ÇİFT YAKALANIR, bağlıda çözülür; döngü, bilinmeyen kimlik, dayanaksız bağ, kendine bağ, tarihle çelişen bağ, çift kimlik YAKALANIR; sağlam bağ GEÇER; eşitlik yok; `gs` tabanı korunur. |
 
+`py arac/denetle.py` (bu dalda, EMRELİC, `coz-c` sonrası): **SONUÇ temiz, çıkış 0**; Değişmez 2: 765 kırılma, 0 açık.
+Sitede (tarayıcıda) denenmedi: paketler yenilenmediği için sayfa henüz eski veriyi yükler.
+
 ## Öbekler: kaç tanesine dokunuldu
 
 32.324 madde üzerinde, birden çok maddeli öbekler (bağ taşıyan / toplam):
