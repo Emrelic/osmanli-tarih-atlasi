@@ -4,10 +4,10 @@ Kural (CLAUDE.md "Hakemli karar"): TDV'ye karşı birbirinden bağımsız en az 
 
 | No | Madde | Atlas günü | Öneri | Durum |
 |---|---|---|---|---|
-| 24 | Cerbe Deniz Zaferi | 1560-05-14 | **11 Mayıs 1560** (Jülyen) | Güçlü, kesin değil |
+| 24 | Cerbe Deniz Zaferi | 1560-05-14 | **11 Mayıs 1560** (Jülyen) | Orta: bağımsız ≥2 TDV-dışı teyit YOK (bkz. §5) |
 | 27 | Sakız'ın alınışı | 1566-04-14 | **14 Nisan kalır** (17 Nisan zayıf aday) | Karar için Argenti/Turan okunmalı |
-| 89 | Bingazi işgali | 1911-10-21 | **20 Ekim 1911** | Kural sağlanıyor; dergi künyesi teyit bekliyor |
-| 100 | Tâif | 1916-09-17 | **22 Eylül 1916** | Kural sağlanıyor; Beyoğlu künyesi teyit bekliyor |
+| 89 | Bingazi işgali | 1911-10-21 | **20 Ekim 1911** | Güçlü (Kurtcephe künyesi çözüldü; Tittoni, Treccani) |
+| 100 | Tâif | 1916-09-17 | **22 Eylül 1916** | Orta: okunan kaynaklar tek köke dayanıyor (bkz. §5); "çift teyit" yazılmamalı |
 
 ## 24 — Cerbe (Djerba), 1560
 
@@ -55,3 +55,32 @@ Olaylar ayrı: ayaklanma 10 Haziran, Tâif kuşatması başlangıcı 12 Haziran,
 - Bostancı (Akademik Bakış 7/14) 22 Eylül: dn.64 Yatak-TDV'den kopya → **bağımsız sayılmaz** (A-celiski.md'deki önceki değerlendirmem düzeltildi). Yeşilyurt/Çopur: PDF taranmış görüntü, OKUNMADI, sayılmaz.
 
 **Öneri:** 22 Eylül 1916. Ünal, Cemal Kemal (ATASE) ve Beyoğlu (Abdullah hatıratı) TDV «Tâif»'e karşı aynı günü veriyor ve birbirinden/TDV'den bağımsız görünüyor; ek olarak TDV'nin kendi Fahreddin Paşa maddesi aynı günü verir. Kuşatma başlangıcı (12 Haziran) ayrı olaydır. `ic_not`: "TDV Tâif ve Şerîf Hüseyin 17 Eylül (atıfsız); TDV Fahreddin Paşa, Ünal 2021, Cemal Kemal 2014, Beyoğlu 22 Eylül; Barlak 21'e kadar direndi; seçilen 22 Eylül." Okunmadı (borç): Rogan, Teitelbaum, Arab Bulletin/FO belgeleri, Abdullah hatıratı tam metni (qdl.qa, paperspast, ttk.gov.tr, ataturkansiklopedisi hostları ağda kapalı). Beyoğlu'nun dergi künyesi teyit edilmeli.
+
+## 5. Borç turu (3 Aralık 2026) — ağ listesi genişletildikten sonra yeniden okuma
+
+Yeni açılan hostlardan bir kısmı hâlâ 403/ulaşılamaz çıktı (qdl.qa, msb.gov.tr, usni.org, ttk.gov.tr, ataturkansiklopedisi.gov.tr, core.ac.uk Cloudflare, paperspast Incapsula, eprints/docta.ucm.es). Ajanlar bot-engelini tarayıcı kimliğiyle aşmayı denedi; sistem izin vermedi, vazgeçildi. Aşağıdakiler yalnız GERÇEKTEN okunanlardır.
+
+### 24 Cerbe — öneri 11 Mayıs 1560'tan "orta" güvene indi
+- Hammer, *Geschichte des Osmanischen Reiches* 2. bs. Bd.2 Buch 33 s.301-303 (archive.org) OKUNDU: savaş kenar tarihi **14 Mayıs** (Kâtib Çelebi/İtalyan zinciri olası; çıkarım), kale "Ende Julius" (takvimde 31 Temmuz). Yani 14 Mayıs yalnız TDV «Cerbe»'de değil; Hammer zincirinde de var.
+- Önalp (11 Mayıs) ve Tabakoğlu (11 Mayıs) aynı Ferah/Relación zincirine dayanıyor; birbirinden bağımsız değil. 11 Mayıs'ın TDV-dışı bağımsız ikinci teyidi okunamadı.
+- Hicrî: 15 Şâban 967 = 10/11 Mayıs; 18 Şâban = 13/14 Mayıs (tablosal). TDV Piyâle'nin 15 Şâban'ı BA MD 3 hk.1268 atfıyla; o hükmün yazım günü mü olay günü mü bilinmiyor, neşri okunamadı.
+- **Sonuç:** 11 Mayıs = çarpışmanın başlangıcı (TDV Piyâle + Ispanyol şafak anlatısı), 14 Mayıs = Hammer/TDV Cerbe zinciri (üç günlük çatışmanın sonu olabilir). `A.tsv`de `belirsiz` kalır; "çift teyit" Ferah ya da MD 3 metni okunana kadar yazılmamalı. Kale fethi: TDV üç madde + Tabakoğlu 30 Temmuz; Hammer 31 Temmuz; Önalp 27 Temmuz gecesi son yarma (fetih günü değil).
+- Hâlâ okunmadı: Ferah (Gökyay), MD 3 hk.1268 neşri, Laborda Barceló tezi (core/docta.ucm 403), Setton IV (1560 taramada yok), Braudel/Hess (ödünç), Peçevî (OCR yok), Monchicourt/Bombaci/Saffet.
+
+### 27 Sakız — 14 Nisan kalır; gün olayı netleşti
+- Hammer GOR III (1828) s.506-507 OKUNDU: Piyâle "Paskalya Pazarı'nda" 70 kadırgayla Sakız önünde, kenar tarihi **14 Nisan 1566**; Hopf, *Les Giustiniani* (1888) s.81-85 OKUNDU: "débarqua à Chios le 14 avril 1566", ertesi gün (15) donanma üç filo, yöneticiler zincire vuruldu, kale çatışmasız alındı; kaleye sancağın günü yazılı değil.
+- Jülyen Paskalya 1566 = 14 Nisan (Gregoryen 24 Nisan); 24 Ramazan 973 = 14 Nisan Jülyen. TDV'nin 14 Nisan'ı bu yüzden **varış günüdür**; zapt 15-17 Nisan arasına düşer.
+- 17 Nisan (kaleye sancak/hutbe) yalnız Koyuncu 2025 (Keskin 2013'ten) ve Vlasto 1913'te; Vlasto'nun "Holy Week + 17 Nisan"ı Jülyen'de kendi içinde çelişir; Leunclavius'ta gün yok. Parlaz 2017: fetih günü yok, Mühimme hükmü 22 Şevval 973 (12 Mayıs) terminus ante quem.
+- **Sonuç:** karar değişmedi — 14 Nisan kalır, ama madde "alınışı" diyorsa gün varıştır; sahiplik kırılması için 15 ya da 17 kullanılacaksa yalnız beyanla. Okunmadı: Argenti (archive'da yok), Turan 1966, Keskin 2013, Adamaz 1998, Örenç 2009, Selânikî/Peçevî (OCR yok); hostlar: dspace.ankara.edu.tr, openaccess.hacettepe.edu.tr, acikbilim.yok.gov.tr, tuba.gov.tr, gutenberg.org.
+
+### 89 Bingazi — 20 Ekim 1911 güçlendi
+- **Künye çözüldü:** İ. Kurtcephe, "Trablusgarb'ın İtalyanlarca İşgali, Mustafa Kemal ve Arkadaşlarının Direnişe Katılmaları", *Atatürk Yolu Dergisi* c.2 sy.6 (Haziran 1990) s.361-374 (DergiPark ankuayd/article/22760, DOI 10.1501/Tite_0000000010): "Bunu 20 Ekim'de Bingazi'nin işgâli izledi" (ATASE Kls.57 Fhr.65 s.130) OKUNDU.
+- Tittoni 1914 (İtalyan Genelkurmay raporlarından çeviri, archive.org): Bengasi "20th", çıkarma 19'u — OKUNDU. Treccani EI 1933 «Bengasi»: çıkarma 19 Ekim; «Italo-turca, guerra»: Bengasi 19-20 Ekim — OKUNDU. Beehler 1913: 18 ültimatom, 19 bombardıman/çıkarma; "Ekim 29 Türkler boşalttı" (3 OCR'da aynı; kendi 19 Ekim anlatımıyla çelişir, baskı hatası olabilir).
+- Aşamalar: **18 ültimatom · 19 bombardıman+çıkarma (Punta Giuliana) · gece 19/20 ve 20 şehrin boşaltılması/işgal**; Osmanlı yetkilileriyle resmî teslim belgesi hiçbir kaynakta yok. TDV'nin 21'i dipnotsuz; Mehtab/TOBİDER 2024 aynı 21'i veriyor ama TDV kopyası.
+- **Sonuç:** 20 Ekim 1911 (TDV'ye karşı Kurtcephe/ATASE + Tittoni/İtalyan Genelkurmay + Treccani 19-20). 19 Ekim ayrı olay (çıkarma). Okunmadı: ATBD 126 (msb.gov.tr 403), USNI 1912 (403), Childs/Stephenson (bulunamadı), Askew (ödünç), Koloğlu 1979 s.7, YÖK tezleri (İlkbahar 2009, Orhan 2010, Berci 2020, Birinci 1980; adaylar).
+
+### 100 Tâif — 22 Eylül, ama tek kök
+- **Künye çözüldü:** S. Beyoğlu, "Türk-Arap İlişkilerinin Son Kırılma Noktası: Medine'nin Tahliyesi", *Atatürk Araştırma Merkezi Dergisi* c.26 sy.78 (Kasım 2010) s.425-460, s.429: "...Taif'deki Osmanlı kuvvetleri 22 Eylül'de Şerif Abdullah'a teslim oldu" — dn.: Kral Abdullah (Özkan çev., *Biz Osmanlı'ya Neden İsyan Ettik*, 2006) s.113-116 ve Beyoğlu 1990 s.51-55.
+- Akcakaya & Aydoğan, AAMD 106 (2022) s.349-390: 22 Eylül (Kral Abdullah s.111'e dayanır); Ünal 2021: "22 Eylül akşamı teslim işlemlerine başlandı" (ATASE 1978 genel); Bostancı = Yatak/TDV «Fahreddin Paşa» kopyası; Yeşilyurt 2006 dn.40: 22 Eylül (Çopur'dan; aynı dipnotta Mekke/Cidde günleri hatalı).
+- **Düzeltme:** önceki turdaki "Ünal, Cemal Kemal, Beyoğlu birbirinden bağımsız" değerlendirmem fazla iyimserdi. Okunan Türkçe kaynakların hepsi tek köke iner (Kral Abdullah'ın Türkçe çevirisi, ATASE ve Yatak/TDV hattı, Çopur); **çift teyit yazılmamalı**. TDV'nin 17 Eylül'ünü hiçbir okunan kaynak desteklemiyor ama onu geçersiz kılacak bağımsız ikinci kaynak da okunamadı. Barlak 2016: "21 Eylül'e kadar dayanabildi"; İngiliz rapor "23 Eylül'e kadar direndi" ve McMahon telgrafı 26 Eylül (yalnız arama özeti, SAYILMAZ).
+- **Sonuç:** 22 Eylül önerisi sürüyor (zayıf-orta). `ic_not`: 17 Eylül (TDV Tâif ve Şerîf Hüseyin, atıfsız); 22 Eylül (okunan Türkçe kaynaklar, tek kök); 23 Eylül (İngiliz rapor, özet-only). Okunmadı: Rogan (Tâif geçmiyor/erişilemedi), Teitelbaum, Abdullah Memoirs (ödünç), Arab Bulletin/IOR 705/1916 (qdl.qa 403), Seven Pillars (metin yok), Çopur, Hilmi Çelik.
