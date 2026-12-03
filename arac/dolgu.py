@@ -51,6 +51,44 @@ YUTMA = {}
 
 def _yut(yer):
     YUTMA[yer] = YUTMA.get(yer, 0) + 1
+
+
+# DOLGU-HATA-1203 — TEK HATA BÜTÜN DOLGUYU DÜŞÜRMEZ. KUSUR (ölçüldü, Mac koşusu 02.12 13:58): tek aralığın
+# geometrisi (sirbistan 1918, parça 4784) `unary_union`ı patlattı ve BÜTÜN Ⓑ atlandı; ayrı süreçte de bir
+# devletin hesabı patlasa ısıtma işçisi düşer, son geçiş aynı kesidi yeniden hesaplar, yine patlar ve
+# dolgu.js HİÇ yazılmazdı. Artık hata en dar yerde (kapanış · devlet · kesit · bağlam) yakalanır:
+#   · ADIYLA basılır (`🔴 [DOLGU HATA] yer · tarih · kim: hata`) ve `HATA`ya yazılır — sessiz yutma değil;
+#   · o birimin sonucu BOŞ sayılır (o gün o devletin dolgusu yok) ve ÖNBELLEĞE YAZILMAZ (yarım sonuç
+#     sonraki koşuya miras kalmasın; son geçiş onu yeniden dener, aynı hatayı yine sayar);
+#   · dolgu sonunda sayılırsa çıkış kodu 7: dolgu.js yazılır ama EKSİKTİR, iniş yapılmaz.
+# Hata yoksa hiçbir yol değişmez (çıktı bit bit aynı — 400 kesit sınavı).
+HATA = []            # [(yer, tarih, kim, "Tür: ileti")] — ilk 500'ü
+HATA_SAY = {}        # yer → sayı
+
+
+def _hata(yer, kim, e):
+    HATA_SAY[yer] = HATA_SAY.get(yer, 0) + 1
+    _AKTIF["hata"] = _AKTIF.get("hata", 0) + 1
+    tarih = _AKTIF.get("tarih", "?")
+    ileti = "%s: %s" % (type(e).__name__, str(e)[:200])
+    if len(HATA) < 500:
+        HATA.append((yer, tarih, str(kim), ileti))
+    _n = HATA_SAY[yer]
+    if _n <= 50 or _n % 100 == 0:
+        print("      🔴 [DOLGU HATA] %s · %s · %s: %s%s" % (
+            yer, tarih, kim, ileti, "" if _n <= 50 else " (bu yerde %d. hata; arası basılmadı)" % _n),
+            flush=True)
+
+
+def hata_ozeti():
+    """Kabul satırı: yalıtılan hataların sayısı (0 da basılır) ve ilk örnekleri."""
+    if not HATA_SAY:
+        return "  Ⓑ dolgu YALITILAN HATA (kabul: 0): 0"
+    s = "  Ⓑ dolgu YALITILAN HATA (kabul: 0): %d · %s" % (
+        sum(HATA_SAY.values()), ", ".join("%s=%d" % kv for kv in sorted(HATA_SAY.items())))
+    for h in HATA[:20]:
+        s += "\n      %s · %s · %s: %s" % h
+    return s
 from shapely.geometry import (MultiPoint, MultiPolygon, Polygon, box, mapping,
                               shape)
 from shapely.ops import unary_union, voronoi_diagram
@@ -1092,8 +1130,14 @@ def _yol_devlet(govdeler, ham, rapor, kara_oz, r_km, g_agac, g_liste):
 
         _t0, _c0, _k0 = time.time(), rapor["sn_cekisme"], rapor["sn_cins"]
         ILERLEME["devlet_hesap"] += 1
-        ps, eng, km2t, kes = _devlet_hesap(i, kim, g, ham, govdeler, kb, kt,
-                                           g_liste, rapor, g_agac)
+        try:
+            ps, eng, km2t, kes = _devlet_hesap(i, kim, g, ham, govdeler, kb, kt,
+                                               g_liste, rapor, g_agac)
+        except Exception as e:
+            # DOLGU-HATA-1203: bu devletin bu kesitteki dolgusu YOK sayılır; ezbere/önbelleğe YAZILMAZ
+            # (kesit kaydı da yazılmaz ⇒ son geçiş yeniden dener ve hatayı yine sayar).
+            _hata("devlet", kim, e)
+            continue
         # YAVAŞ DEVLET SESSİZ KALMAZ (kapanıştaki `[yavas]` satırının eşi): `DOLGU_IZ_SN` saniyeyi aşan
         # her devlet hesabı adıyla, komşu sayısıyla ve sürenin dökümüyle basılır. Varsayılan 20 sn.
         if time.time() - _t0 >= _IZ_SN:
@@ -1664,6 +1708,7 @@ def kesit_dolgu(govdeler, kara=None, kara_hazir=None, r_km=None, izgara=None, du
              "cekismeli_km2": 0.0,
              "sn_kapanis": 0.0, "sn_cekisme": 0.0, "sn_cins": 0.0}
     _AKTIF["rapor"] = rapor
+    _hata0 = _AKTIF.get("hata", 0)          # DOLGU-HATA-1203: bu kesitte hata olduysa kesit kaydı yazılmaz
     if not govdeler:
         return [], rapor
 
@@ -1761,7 +1806,12 @@ def kesit_dolgu(govdeler, kara=None, kara_hazir=None, r_km=None, izgara=None, du
                     ILERLEME["kapanis_miras"] += 1
                 else:
                     _tb = time.time()
-                    t = _talep(g, kara_hazir, kara, r_km)
+                    try:
+                        t = _talep(g, kara_hazir, kara, r_km)
+                    except Exception as e:           # DOLGU-HATA-1203: bu devletin bu gün kapanışı yok
+                        _hata("kapanis", kim, e)
+                        ham.append(Polygon())
+                        continue                     # önbelleğe YAZILMAZ
                     _gec = time.time() - _tb
                     rapor["sn_kapanis"] += _gec
                     ILERLEME["kapanis_hesap"] += 1
@@ -1804,7 +1854,8 @@ def kesit_dolgu(govdeler, kara=None, kara_hazir=None, r_km=None, izgara=None, du
         # DOLGU-PAYLASIM-1130 KABUL SAYACI: dolgu × dolgu çakışması (0 olmalı). `rapor`la taşınır ⇒
         # önbellekten gelen kesitte de sayılır.
         rapor["cakisma_n"], rapor["cakisma_km2"] = _cakisma_denetle(parcalar)
-        _ONB.yaz("dolgu2_kesit", _kesit_an, ("ref-1", _anlar, rapor))
+        if _AKTIF.get("hata", 0) == _hata0:
+            _ONB.yaz("dolgu2_kesit", _kesit_an, ("ref-1", _anlar, rapor))
         return parcalar, rapor
 
     for _ix, (kim, g) in enumerate(govdeler):
@@ -1902,7 +1953,8 @@ def kesit_dolgu(govdeler, kara=None, kara_hazir=None, r_km=None, izgara=None, du
     # Kesit sonucu koşular arası önbelleğe. Değer pickle'dır ⇒ shapely
     # geometrisi WKB olarak birebir geri döner (`motor_onbellek` sözleşmesi:
     # "okunan sonuç hesaplananla BİT BİT aynı").
-    _ONB.yaz("dolgu2_kesit", _kesit_an, (parcalar, rapor))
+    if _AKTIF.get("hata", 0) == _hata0:
+        _ONB.yaz("dolgu2_kesit", _kesit_an, (parcalar, rapor))
     return parcalar, rapor
 
 
@@ -2094,8 +2146,13 @@ def _kesit_dongusu(araliklar, kara, cikti, tarihler, ufuk_gun, baglam_fn, ilerle
         govdeler = [(araliklar[_ai][2], araliklar[_ai][3], _ai)
                     for _ai, (_gf, _gt) in enumerate(_ar_gun) if _gf <= _ag < _gt]
         _izg, _dv, _en = baglam_fn(n, a)
-        parcalar, _rapor = kesit_dolgu(
-            govdeler, kara, kara_hazir, r_km=_r_km, izgara=_izg, duvar=_dv, engel=_en)
+        _AKTIF["tarih"] = a
+        try:
+            parcalar, _rapor = kesit_dolgu(
+                govdeler, kara, kara_hazir, r_km=_r_km, izgara=_izg, duvar=_dv, engel=_en)
+        except Exception as e:              # DOLGU-HATA-1203: bu günün dolgusu YOK; döngü sürer
+            _hata("kesit", "%d gövde" % len(govdeler), e)
+            parcalar, _rapor = [], {}
         SAYAC["duvar_gecen_n"] += _rapor.get("duvar_gecen_n", 0)
         SAYAC["duvar_gecen_km2"] += _rapor.get("duvar_gecen_km2", 0.0)
         SAYAC["cakisma_n"] += _rapor.get("cakisma_n", 0)
@@ -2152,14 +2209,36 @@ def anlik_yaz(dizin, araliklar, kara, cikti, tarihler, ufuk_gun, izgara_fn, duva
                      "kara": kara}, f, protocol=4)
         for ar in araliklar:
             pickle.dump(tuple(ar), f, protocol=4)
+    # DOLGU-BELLEK-1203 — TEPE DÜŞÜRME. Gövdeler diske yazıldı; bu süreçte (motor) bir daha okunmazlar:
+    # `kosudan` ayrı süreç yolunda bu işlevden sonra yalnız `len(araliklar)` basar, motor `_b_ar`a hiç
+    # dönmez. Listenin GEOMETRİLERİ burada bırakılır (aralık başına (f, t, kim) kalır) ⇒ ızgara/duvar/
+    # engel bağlamı kurulurken ve motorun kalan aşamalarında ~1 GB [ölçüm: rapor] daha az bellek.
+    # Yazılan dosya AYNIDIR (bırakma yazımdan SONRA). `DOLGU_ANLIK_BIRAK=0` eski davranış.
+    if isinstance(araliklar, list) and os.environ.get("DOLGU_ANLIK_BIRAK", "1") != "0":
+        for _i in range(len(araliklar)):
+            araliklar[_i] = tuple(araliklar[_i][:3]) + (None,)
+        import gc
+        gc.collect()
     sabit, sabit_sahip, onceki = None, None, None
     duvar_ix, duvar_tut = {}, []                    # `duvar_tut` nesneleri canlı tutar ⇒ id() kararlı
     _il = time.time()
     with open(os.path.join(dizin, "kesit.pkl"), "wb") as f:
         for n, a in enumerate(tarihler, 1):
+            _AKTIF["tarih"] = a
             izg = izgara_fn(a) if izgara_fn else None
-            dv = duvar_fn(a) if duvar_fn else None
-            en = engel_fn(a) if engel_fn else None
+            # DOLGU-HATA-1203: duvar ve engel motorun geometri işlemleridir (`_dg_duvar` unary_union kurar);
+            # biri tek günde patlarsa BÜTÜN görüntü düşmesin: o gün duvarsız/engelsiz yazılır, ADIYLA
+            # sayılır ve `meta.pkl`e geçer ⇒ dolgu süreci çıkış 7 verir (iniş yapılmaz).
+            try:
+                dv = duvar_fn(a) if duvar_fn else None
+            except Exception as e:
+                _hata("anlik:duvar (o gün duvarsız)", "kesit %d" % n, e)
+                dv = None
+            try:
+                en = engel_fn(a) if engel_fn else None
+            except Exception as e:
+                _hata("anlik:engel (o gün engelsiz)", "kesit %d" % n, e)
+                en = None
             ip = None
             if izg is not None:
                 s = (izg["x0"], izg["y0"], izg["adim"], izg.get("grid_oz", ""))
@@ -2190,7 +2269,9 @@ def anlik_yaz(dizin, araliklar, kara, cikti, tarihler, ufuk_gun, izgara_fn, duva
                 _il = time.time()
                 print("    Ⓑ anlık görüntü: kesit bağlamı %d/%d (%s)" % (n, len(tarihler), a), flush=True)
     with open(os.path.join(dizin, "meta.pkl"), "wb") as f:
-        pickle.dump({"sabit": sabit, "kesit": len(tarihler), "duvar": len(duvar_tut)}, f, protocol=4)
+        # "hata": motor sürecinde yalıtılan hatalar (`_coz` + bağlam) — dolgu süreci sayar, çıkış 7.
+        pickle.dump({"sabit": sabit, "kesit": len(tarihler), "duvar": len(duvar_tut),
+                     "hata": list(HATA), "hata_say": dict(HATA_SAY)}, f, protocol=4)
     with io.open(tamam, "w", encoding="utf-8") as f:
         f.write("%s\n%d aralık · %d kesit\n" % (ANLIK_SURUM, len(araliklar), len(tarihler)))
     return sum(os.path.getsize(os.path.join(dizin, x)) for x in os.listdir(dizin))
@@ -2260,6 +2341,15 @@ def anlik_kos(dizin, cikti=None, kesit_sinir=0):
     cikti = cikti or bas["cikti"]
     print("  Ⓑ dolgu (ayrı süreç): %d aralık · %d kesit · görüntü %s (%.0f sn'de okundu) → %s" % (
         len(araliklar), len(tarihler), dizin, time.time() - t0, cikti), flush=True)
+    # DOLGU-HATA-1203: görüntüyü yazan motor sürecinde yalıtılan hatalar bu sürecin sayacına katılır.
+    for yer, k in (meta.get("hata_say") or {}).items():
+        HATA_SAY["motor:" + yer] = HATA_SAY.get("motor:" + yer, 0) + k
+    for h in meta.get("hata") or []:
+        if len(HATA) < 500:
+            HATA.append(("motor:" + h[0],) + tuple(h[1:]))
+    if meta.get("hata_say"):
+        print("      🔴 [DOLGU HATA] görüntüyü yazan motor sürecinde %d yalıtılan hata (ayrıntı: özet satırı)" %
+              sum(meta["hata_say"].values()), flush=True)
     kf, _baglam = _anlik_baglam(dizin, meta, sahip)
     try:
         sonuc = _kesit_dongusu(araliklar, bas["kara"], cikti, tarihler, bas["ufuk_gun"], _baglam, None, t0)
@@ -2282,6 +2372,7 @@ def anlik_kos(dizin, cikti=None, kesit_sinir=0):
               SAYAC["yuz_n"], _hs, _he, 100.0 * _he / max(1, _hs + _he)))
     print("  Ⓑ dolgu SESSİZ YUTMA: " + (", ".join("%s=%s" % kv for kv in sorted(YUTMA.items()))
                                         if YUTMA else "0 (hiçbiri tetiklenmedi)"))
+    print(hata_ozeti())
     print("  Ⓑ dolgu sayaçları: " + " · ".join("%s %d" % kv for kv in sorted(ILERLEME.items())), flush=True)
     return sonuc
 
@@ -2293,6 +2384,10 @@ def kabul_kodu():
         print("🔴 Ⓑ dolgu KABUL DIŞI: duvar aşımı %d · çakışma %d — dolgu.js yazıldı ama İNİŞ YAPILMAZ "
               "(çıkış kodu 6)" % (SAYAC["duvar_gecen_n"], SAYAC["cakisma_n"]), flush=True)
         return 6
+    if HATA_SAY:                                    # DOLGU-HATA-1203
+        print("🔴 Ⓑ dolgu EKSİK: %d yalıtılan hata (DOLGU HATA satırları) — dolgu.js yazıldı ama o devlet/günler "
+              "dolgusuz; İNİŞ YAPILMAZ (çıkış kodu 7)" % sum(HATA_SAY.values()), flush=True)
+        return 7
     return 0
 
 
@@ -2373,7 +2468,11 @@ def anlik_isit(dizin, is_dizin, blok=20, kesit_sinir=0):
                 _ag = _gk(a)
                 govdeler = [(araliklar[_ai][2], araliklar[_ai][3], _ai)
                             for _ai, (_gf, _gt) in enumerate(_ar_gun) if _gf <= _ag < _gt]
-                kesit_dolgu(govdeler, kara, kara_hazir, r_km=_r_km, izgara=_izg, duvar=_dv, engel=_en)
+                _AKTIF["tarih"] = a
+                try:
+                    kesit_dolgu(govdeler, kara, kara_hazir, r_km=_r_km, izgara=_izg, duvar=_dv, engel=_en)
+                except Exception as e:      # DOLGU-HATA-1203: işçi düşmez; son geçiş bu kesidi yeniden dener
+                    _hata("kesit (ısıtma)", "%d gövde" % len(govdeler), e)
             yapilan_blok += 1
             yapilan_kesit += hi - lo
             with io.open(os.path.join(is_dizin, "blok_%05d.tamam" % b), "w", encoding="utf-8") as f:
@@ -2399,6 +2498,7 @@ def anlik_isit(dizin, is_dizin, blok=20, kesit_sinir=0):
         os.getpid(), yapilan_blok, yapilan_kesit, time.time() - t0))
     print("  Ⓑ ısıtma SESSİZ YUTMA: " + (", ".join("%s=%s" % kv for kv in sorted(YUTMA.items()))
                                          if YUTMA else "0 (hiçbiri tetiklenmedi)"))
+    print(hata_ozeti().replace("Ⓑ dolgu", "Ⓑ ısıtma", 1))
     print("  Ⓑ ısıtma sayaçları: " + " · ".join("%s %d" % kv for kv in sorted(ILERLEME.items())), flush=True)
     return yapilan_blok, yapilan_kesit
 
@@ -2521,7 +2621,7 @@ def _js_oku(yol, adlar):
 
 def _coz(idx_dizi, halka, parca_halka):
     """`parcaCoz`un Python karşılığı -> shapely geometri."""
-    ps = []
+    ps, pno = [], []
     for p in idx_dizi or []:
         if not isinstance(p, int):
             continue
@@ -2530,7 +2630,8 @@ def _coz(idx_dizi, halka, parca_halka):
         icler = [halka[h] for h in ph[1:]]
         try:
             poly = Polygon(dis, icler)
-        except Exception:
+        except Exception as e:
+            _hata("coz:parca kurulamadı (atlandı)", "parça %d" % p, e)
             continue
         if not poly.is_valid:
             poly = poly.buffer(0)
@@ -2545,9 +2646,28 @@ def _coz(idx_dizi, halka, parca_halka):
                 poly = _poli(shapely.make_valid(poly))
         if not poly.is_empty:
             ps.append(poly)
+            pno.append(p)
     if not ps:
         return Polygon()
-    return _temiz(unary_union(ps))
+    try:
+        return _temiz(unary_union(ps))
+    except Exception:
+        pass
+    # DOLGU-HATA-1203: parçalar tek tek geçerli göründüğü hâlde birleşim patladı. ① Bütün parçalar
+    # make_valid'den geçirilip yeniden denenir (alan korunur; YUTMA'da sayılır). ② O da patlarsa parça
+    # parça birleştirilir; birleşmeyen parça ADIYLA atlanır (HATA — alan kaybı, iniş durur).
+    _yut("coz:birlesim (unary_union patladı → make_valid ile yeniden)")
+    try:
+        return _temiz(unary_union([_poli(shapely.make_valid(q)) for q in ps]))
+    except Exception:
+        pass
+    acc = Polygon()
+    for q, p in zip(ps, pno):
+        try:
+            acc = acc.union(_poli(shapely.make_valid(q)))
+        except Exception as e:
+            _hata("coz:birlesim (parça atlandı)", "parça %d" % p, e)
+    return _temiz(acc)
 
 
 def _kara_yukle():
