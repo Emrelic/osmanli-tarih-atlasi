@@ -1,0 +1,446 @@
+[
+{
+"devlet": "sovyet-rusya",
+"ad": "Sovyet Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1917-11-07",
+"t": "1991-10-27",
+"km2": 11030.5,
+"merkez": [
+53.186,
+42.222
+],
+"uzaklik_km": 240.6,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1945-09-02",
+"yakin_ana": [
+52.912,
+41.087
+],
+"yakin_parca": [
+52.901,
+41.092
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S1-022"
+},
+{
+"devlet": "sovyet-rusya",
+"ad": "Sovyet Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1917-11-07",
+"t": "2000-12-31",
+"km2": 54493.1,
+"merkez": [
+122.515,
+66.996
+],
+"uzaklik_km": 126.1,
+"kara_orani": 0.96,
+"kayit": 1,
+"gun": "1944-10-13",
+"yakin_ana": [
+120.468,
+64.855
+],
+"yakin_parca": [
+120.486,
+65.992
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S2-011"
+},
+{
+"devlet": "sovyet-rusya",
+"ad": "Sovyet Rusya",
+"sinif": "DELIK",
+"f": "1917-11-07",
+"t": "2000-12-31",
+"km2": 9597.4,
+"merkez": [
+35.386,
+61.783
+],
+"uzaklik_km": 1000000000.0,
+"kara_orani": 1.0,
+"kayit": 5,
+"gun": "1991-10-27",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S3-023"
+},
+{
+"devlet": "sovyet-rusya",
+"ad": "Sovyet Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1917-11-07",
+"t": "2000-12-31",
+"km2": 1875.5,
+"merkez": [
+137.717,
+54.939
+],
+"uzaklik_km": 507.8,
+"kara_orani": 0.52,
+"kayit": 1,
+"gun": "1991-09-09",
+"yakin_ana": [
+129.785,
+53.426
+],
+"yakin_parca": [
+137.221,
+54.777
+],
+"sahipler": {
+"sovyet-rusya": 5
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-029"
+},
+{
+"devlet": "sovyet-rusya",
+"ad": "Sovyet Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1917-11-07",
+"t": "2000-12-31",
+"km2": 224.2,
+"merkez": [
+161.307,
+69.106
+],
+"uzaklik_km": 2354.6,
+"kara_orani": 0.52,
+"kayit": 3,
+"gun": "1991-10-18",
+"yakin_ana": [
+129.478,
+54.127
+],
+"yakin_parca": [
+161.137,
+69.085
+],
+"sahipler": {
+"sovyet-rusya": 3
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-033"
+},
+{
+"devlet": "timurlu",
+"ad": "Timurlu valiliği",
+"sinif": "DELIK",
+"f": "1387-11-01",
+"t": "1405-01-01",
+"km2": 10899.2,
+"merkez": [
+47.466,
+34.982
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1404-03-01",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S3-022"
+},
+{
+"devlet": "timurlu",
+"ad": "Timurlu valiliği",
+"sinif": "DELIK",
+"f": "1393-01-01",
+"t": "1452-01-01",
+"km2": 2335.8,
+"merkez": [
+55.978,
+27.948
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1442-01-16",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S8-028"
+},
+{
+"devlet": "timurlu",
+"ad": "Timurlu valiliği",
+"sinif": "KARA-ESKLAV",
+"f": "1394-04-25",
+"t": "1405-02-18",
+"km2": 8887.4,
+"merkez": [
+40.178,
+38.032
+],
+"uzaklik_km": 30.0,
+"kara_orani": 1.0,
+"kayit": 2,
+"gun": "1399-01-01",
+"yakin_ana": [
+40.896,
+38.648
+],
+"yakin_parca": [
+40.604,
+38.502
+],
+"sahipler": {
+"karakoyunlu": 2
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S2-024"
+},
+{
+"devlet": "timurlu",
+"ad": "Timurlu valiliği",
+"sinif": "KARA-ESKLAV",
+"f": "1402-07-28",
+"t": "1402-09-15",
+"km2": 3965.0,
+"merkez": [
+30.007,
+39.32
+],
+"uzaklik_km": 855.1,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1402-08-17",
+"yakin_ana": [
+40.434,
+39.949
+],
+"yakin_parca": [
+30.505,
+39.251
+],
+"sahipler": {
+"timurlu": 5,
+"mehmed-celebi": 1,
+"mutahharten": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S4-027"
+},
+{
+"devlet": "timurlu",
+"ad": "Timurlu valiliği",
+"sinif": "KARA-ESKLAV",
+"f": "1402-07-28",
+"t": "1402-08-17",
+"km2": 8450.9,
+"merkez": [
+27.852,
+38.752
+],
+"uzaklik_km": 1026.7,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1402-07-28",
+"yakin_ana": [
+40.434,
+39.949
+],
+"yakin_parca": [
+28.503,
+39.221
+],
+"sahipler": {
+"timurlu": 5,
+"mehmed-celebi": 1,
+"mutahharten": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-024"
+},
+{
+"devlet": "timurlu",
+"ad": "Timurlu valiliği",
+"sinif": "KARA-ESKLAV",
+"f": "1500-01-01",
+"t": "1504-10-01",
+"km2": 121038.4,
+"merkez": [
+67.678,
+32.879
+],
+"uzaklik_km": 201.0,
+"kara_orani": 0.72,
+"kayit": 1,
+"gun": "1504-01-01",
+"yakin_ana": [
+66.404,
+35.783
+],
+"yakin_parca": [
+67.36,
+34.145
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-004"
+},
+{
+"devlet": "venedik",
+"ad": "Venedik",
+"sinif": "KARA-ESKLAV",
+"f": "1205-01-01",
+"t": "1669-09-27",
+"km2": 1923.5,
+"merkez": [
+24.617,
+35.285
+],
+"uzaklik_km": 922.2,
+"kara_orani": 0.68,
+"kayit": 2,
+"gun": "1209-01-01",
+"yakin_ana": [
+18.503,
+42.496
+],
+"yakin_parca": [
+24.252,
+35.473
+],
+"sahipler": {
+"bizans": 2,
+"epir-despotlugu": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S4-029"
+},
+{
+"devlet": "venedik",
+"ad": "Venedik",
+"sinif": "KARA-ESKLAV",
+"f": "1209-01-01",
+"t": "1715-08-16",
+"km2": 2463.2,
+"merkez": [
+22.928,
+37.548
+],
+"uzaklik_km": 675.2,
+"kara_orani": 0.6,
+"kayit": 8,
+"gun": "1715-07-01",
+"yakin_ana": [
+13.554,
+46.046
+],
+"yakin_parca": [
+22.471,
+37.779
+],
+"sahipler": {
+"venedik": 3,
+"OSMANLI": 2
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S3-028"
+},
+{
+"devlet": "venedik",
+"ad": "Venedik",
+"sinif": "KARA-ESKLAV",
+"f": "1386-01-01",
+"t": "1797-10-17",
+"km2": 540.1,
+"merkez": [
+20.494,
+39.317
+],
+"uzaklik_km": 470.0,
+"kara_orani": 0.6,
+"kayit": 2,
+"gun": "1715-08-16",
+"yakin_ana": [
+13.554,
+46.046
+],
+"yakin_parca": [
+20.36,
+39.453
+],
+"sahipler": {
+"macaristan-habsburg": 1,
+"venedik": 1,
+"OSMANLI": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-031"
+},
+{
+"devlet": "venedik",
+"ad": "Venedik",
+"sinif": "KARA-ESKLAV",
+"f": "1540-10-02",
+"t": "1797-10-17",
+"km2": 8489.9,
+"merkez": [
+16.099,
+43.954
+],
+"uzaklik_km": 94.1,
+"kara_orani": 0.8,
+"kayit": 8,
+"gun": "1715-07-20",
+"yakin_ana": [
+13.553,
+46.046
+],
+"yakin_parca": [
+14.731,
+44.707
+],
+"sahipler": {
+"avusturya": 3,
+"venedik": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S5-024"
+}
+]

@@ -1,0 +1,704 @@
+[
+{
+"devlet": "ming-hanedani",
+"ad": "Ming Hanedanı",
+"sinif": "KARA-ESKLAV",
+"f": "1368-09-14",
+"t": "1381-01-01",
+"km2": 151699.9,
+"merkez": [
+121.838,
+41.72
+],
+"uzaklik_km": 71.7,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1372-01-01",
+"yakin_ana": [
+118.365,
+40.32
+],
+"yakin_parca": [
+118.787,
+40.883
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S2-004"
+},
+{
+"devlet": "ming-hanedani",
+"ad": "Ming Hanedanı",
+"sinif": "KARA-ESKLAV",
+"f": "1382-01-06",
+"t": "1382-01-15",
+"km2": 13513.0,
+"merkez": [
+100.39,
+25.435
+],
+"uzaklik_km": 419.7,
+"kara_orani": 0.6,
+"kayit": 1,
+"gun": "1382-01-06",
+"yakin_ana": [
+105.182,
+26.224
+],
+"yakin_parca": [
+101.022,
+25.744
+],
+"sahipler": {
+"ming-hanedani": 3,
+"kuzey-yuan": 2
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S3-020"
+},
+{
+"devlet": "ming-hanedani",
+"ad": "Ming Hanedanı",
+"sinif": "DELIK",
+"f": "1644-04-25",
+"t": "1644-06-06",
+"km2": 33578.5,
+"merkez": [
+116.421,
+37.716
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1644-05-31",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S1-014"
+},
+{
+"devlet": "portekiz",
+"ad": "Portekiz",
+"sinif": "KARA-ESKLAV",
+"f": "1147-10-24",
+"t": "1281-01-01",
+"km2": 2361.4,
+"merkez": [
+-9.213,
+38.978
+],
+"uzaklik_km": 46.6,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1147-10-24",
+"yakin_ana": [
+-8.947,
+39.672
+],
+"yakin_parca": [
+-9.244,
+39.319
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S4-028"
+},
+{
+"devlet": "portekiz",
+"ad": "Portekiz",
+"sinif": "KARA-ESKLAV",
+"f": "1472-01-01",
+"t": "1778-03-11",
+"km2": 1951.3,
+"merkez": [
+8.708,
+3.485
+],
+"uzaklik_km": 4058.8,
+"kara_orani": 0.6,
+"kayit": 1,
+"gun": "1762-01-01",
+"yakin_ana": [
+-7.749,
+37.029
+],
+"yakin_parca": [
+8.7,
+3.766
+],
+"sahipler": {
+"fas": 1,
+"jukun-kvararafa": 1,
+"tuareg-ivellemmedan": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S3-029"
+},
+{
+"devlet": "portekiz",
+"ad": "Portekiz",
+"sinif": "KARA-ESKLAV",
+"f": "1482-01-01",
+"t": "1637-01-01",
+"km2": 43260.0,
+"merkez": [
+-1.563,
+5.701
+],
+"uzaklik_km": 3432.7,
+"kara_orani": 0.6,
+"kayit": 1,
+"gun": "1534-12-23",
+"yakin_ana": [
+-7.903,
+36.961
+],
+"yakin_parca": [
+-2.351,
+6.355
+],
+"sahipler": {
+"songhay-imparatorlugu": 1,
+"merini": 2
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S3-013"
+},
+{
+"devlet": "portekiz",
+"ad": "Portekiz",
+"sinif": "KARA-ESKLAV",
+"f": "1500-01-01",
+"t": "1698-12-13",
+"km2": 62499.5,
+"merkez": [
+39.812,
+-2.622
+],
+"uzaklik_km": 3361.1,
+"kara_orani": 0.76,
+"kayit": 3,
+"gun": "1687-01-01",
+"yakin_ana": [
+-7.452,
+37.176
+],
+"yakin_parca": [
+39.065,
+-2.147
+],
+"sahipler": {
+"tunciler": 1,
+"fas": 2
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S7-009"
+},
+{
+"devlet": "portekiz",
+"ad": "Portekiz",
+"sinif": "KARA-ESKLAV",
+"f": "1502-01-01",
+"t": "1663-01-07",
+"km2": 18128.2,
+"merkez": [
+76.771,
+9.659
+],
+"uzaklik_km": 8981.1,
+"kara_orani": 0.6,
+"kayit": 3,
+"gun": "1587-07-24",
+"yakin_ana": [
+59.348,
+21.442
+],
+"yakin_parca": [
+76.091,
+10.403
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-018"
+},
+{
+"devlet": "portekiz",
+"ad": "Portekiz",
+"sinif": "KARA-ESKLAV",
+"f": "1503-01-01",
+"t": "1698-12-13",
+"km2": 1553.8,
+"merkez": [
+39.354,
+-6.126
+],
+"uzaklik_km": 6858.0,
+"kara_orani": 0.68,
+"kayit": 3,
+"gun": "1534-05-27",
+"yakin_ana": [
+-7.452,
+37.176
+],
+"yakin_parca": [
+39.309,
+-5.716
+],
+"sahipler": {
+"merini": 1,
+"bagirmi": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-030"
+},
+{
+"devlet": "portekiz",
+"ad": "Portekiz",
+"sinif": "KARA-ESKLAV",
+"f": "1505-01-01",
+"t": "1698-12-13",
+"km2": 31288.9,
+"merkez": [
+38.751,
+-8.822
+],
+"uzaklik_km": 7018.2,
+"kara_orani": 0.76,
+"kayit": 1,
+"gun": "1602-01-01",
+"yakin_ana": [
+39.456,
+-4.57
+],
+"yakin_parca": [
+39.293,
+-7.695
+],
+"sahipler": {
+"portekiz": 1,
+"svahili-sehirleri": 2
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S7-014"
+},
+{
+"devlet": "portekiz",
+"ad": "Portekiz",
+"sinif": "KARA-ESKLAV",
+"f": "1507-01-01",
+"t": "1511-01-01",
+"km2": 3794.8,
+"merkez": [
+53.883,
+12.515
+],
+"uzaklik_km": 6713.7,
+"kara_orani": 0.68,
+"kayit": 1,
+"gun": "1507-01-01",
+"yakin_ana": [
+-7.451,
+37.177
+],
+"yakin_parca": [
+53.302,
+12.545
+],
+"sahipler": {
+"yemen-zeydi": 1,
+"kanem-bornu": 1,
+"zeyyani": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S5-027"
+},
+{
+"devlet": "portekiz",
+"ad": "Portekiz",
+"sinif": "KARA-ESKLAV",
+"f": "1518-09-01",
+"t": "1656-05-12",
+"km2": 12139.4,
+"merkez": [
+80.463,
+6.494
+],
+"uzaklik_km": 9556.9,
+"kara_orani": 0.52,
+"kayit": 2,
+"gun": "1518-09-01",
+"yakin_ana": [
+-7.095,
+38.048
+],
+"yakin_parca": [
+79.826,
+7.255
+],
+"sahipler": {
+"hafsi": 1,
+"zeyyani": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S7-020"
+},
+{
+"devlet": "portekiz",
+"ad": "Portekiz",
+"sinif": "KARA-ESKLAV",
+"f": "1521-01-01",
+"t": "1602-01-01",
+"km2": 587.4,
+"merkez": [
+50.548,
+26.055
+],
+"uzaklik_km": 5580.6,
+"kara_orani": 0.72,
+"kayit": 1,
+"gun": "1593-01-01",
+"yakin_ana": [
+55.116,
+25.11
+],
+"yakin_parca": [
+50.647,
+26.127
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S7-031"
+},
+{
+"devlet": "portekiz",
+"ad": "Portekiz",
+"sinif": "KARA-ESKLAV",
+"f": "1521-01-01",
+"t": "1740-01-01",
+"km2": 12025.9,
+"merkez": [
+73.172,
+19.189
+],
+"uzaklik_km": 8018.7,
+"kara_orani": 0.6,
+"kayit": 2,
+"gun": "1723-01-01",
+"yakin_ana": [
+-7.095,
+38.049
+],
+"yakin_parca": [
+72.66,
+19.954
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-020"
+},
+{
+"devlet": "portekiz",
+"ad": "Portekiz",
+"sinif": "KARA-ESKLAV",
+"f": "1521-01-01",
+"t": "1524-01-01",
+"km2": 11085.4,
+"merkez": [
+96.994,
+4.881
+],
+"uzaklik_km": 11280.8,
+"kara_orani": 0.56,
+"kayit": 1,
+"gun": "1521-01-01",
+"yakin_ana": [
+-7.095,
+38.049
+],
+"yakin_parca": [
+96.145,
+5.251
+],
+"sahipler": {
+"kanem-bornu": 1,
+"zeyyani": 1,
+"OSMANLI": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-021"
+},
+{
+"devlet": "portekiz",
+"ad": "Portekiz",
+"sinif": "KARA-ESKLAV",
+"f": "1554-01-01",
+"t": "1622-04-23",
+"km2": 2889.3,
+"merkez": [
+79.652,
+10.6
+],
+"uzaklik_km": 9267.6,
+"kara_orani": 0.76,
+"kayit": 1,
+"gun": "1580-01-01",
+"yakin_ana": [
+-7.095,
+38.049
+],
+"yakin_parca": [
+79.445,
+10.901
+],
+"sahipler": {
+"OSMANLI": 3
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S7-027"
+},
+{
+"devlet": "portekiz",
+"ad": "Portekiz",
+"sinif": "KARA-ESKLAV",
+"f": "1580-01-01",
+"t": "1632-06-24",
+"km2": 203.6,
+"merkez": [
+88.365,
+22.91
+],
+"uzaklik_km": 9127.8,
+"kara_orani": 0.64,
+"kayit": 1,
+"gun": "1627-01-01",
+"yakin_ana": [
+41.806,
+-1.319
+],
+"yakin_parca": [
+88.3,
+22.852
+],
+"sahipler": {
+"bicapur": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S2-034"
+},
+{
+"devlet": "portekiz",
+"ad": "Portekiz",
+"sinif": "KARA-ESKLAV",
+"f": "1588-01-01",
+"t": "1879-01-01",
+"km2": 48391.8,
+"merkez": [
+-15.116,
+12.217
+],
+"uzaklik_km": 2683.2,
+"kara_orani": 0.76,
+"kayit": 7,
+"gun": "1809-01-14",
+"yakin_ana": [
+-8.947,
+37.003
+],
+"yakin_parca": [
+-14.632,
+13.297
+],
+"sahipler": {
+"fas": 1,
+"futa-toro": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S5-012"
+},
+{
+"devlet": "qing-hanedani",
+"ad": "Qing Hanedanı (Mançu)",
+"sinif": "KARA-ESKLAV",
+"f": "1636-01-01",
+"t": "1644-06-06",
+"km2": 79724.9,
+"merkez": [
+112.472,
+40.325
+],
+"uzaklik_km": 265.4,
+"kara_orani": 0.96,
+"kayit": 2,
+"gun": "1644-05-31",
+"yakin_ana": [
+107.51,
+42.272
+],
+"yakin_parca": [
+109.796,
+40.603
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S3-007"
+},
+{
+"devlet": "qing-hanedani",
+"ad": "Qing Hanedanı (Mançu)",
+"sinif": "KARA-ESKLAV",
+"f": "1636-05-15",
+"t": "1644-06-06",
+"km2": 168912.8,
+"merkez": [
+121.554,
+41.562
+],
+"uzaklik_km": 910.4,
+"kara_orani": 0.72,
+"kayit": 2,
+"gun": "1644-05-31",
+"yakin_ana": [
+107.596,
+42.474
+],
+"yakin_parca": [
+118.195,
+40.501
+],
+"sahipler": {
+"dashun": 1,
+"qing-hanedani": 1,
+"ming-hanedani": 2
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-003"
+},
+{
+"devlet": "qing-hanedani",
+"ad": "Qing Hanedanı (Mançu)",
+"sinif": "KARA-ESKLAV",
+"f": "1644-06-06",
+"t": "1691-05-30",
+"km2": 283801.1,
+"merkez": [
+101.749,
+41.249
+],
+"uzaklik_km": 265.4,
+"kara_orani": 0.56,
+"kayit": 3,
+"gun": "1679-03-24",
+"yakin_ana": [
+109.796,
+40.603
+],
+"yakin_parca": [
+107.51,
+42.272
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S7-002"
+},
+{
+"devlet": "qing-hanedani",
+"ad": "Qing Hanedanı (Mançu)",
+"sinif": "KARA-ESKLAV",
+"f": "1644-10-01",
+"t": "1912-02-12",
+"km2": 49379.3,
+"merkez": [
+105.881,
+38.593
+],
+"uzaklik_km": 275.5,
+"kara_orani": 0.6,
+"kayit": 1,
+"gun": "1646-11-10",
+"yakin_ana": [
+107.699,
+36.708
+],
+"yakin_parca": [
+106.856,
+37.703
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S2-012"
+},
+{
+"devlet": "qing-hanedani",
+"ad": "Qing Hanedanı (Mançu)",
+"sinif": "KARA-ESKLAV",
+"f": "1644-10-01",
+"t": "1912-02-12",
+"km2": 77168.3,
+"merkez": [
+102.999,
+36.421
+],
+"uzaklik_km": 165.1,
+"kara_orani": 0.56,
+"kayit": 2,
+"gun": "1729-01-01",
+"yakin_ana": [
+106.904,
+35.611
+],
+"yakin_parca": [
+105.239,
+36.232
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-007"
+}
+]
