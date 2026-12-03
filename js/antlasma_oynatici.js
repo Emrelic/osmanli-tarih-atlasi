@@ -139,7 +139,7 @@
     if (AKTIF.oncekiTarih == null && typeof suanki !== "undefined") AKTIF.oncekiTarih = suanki;
     AKTIF.donem = donem;
     AKTIF.donemKilit = Date.now() + 4000;      // obGoster sarmalayıcısı bu süre içinde paneli kapatmaz (aşağıda)
-    try { tarihAyarla(GUN.gun(donemGunu(k, donem))); AKTIF.tarihDegisti = true; }
+    try { AKTIF.donemGun = GUN.gun(donemGunu(k, donem)); tarihAyarla(AKTIF.donemGun); AKTIF.tarihDegisti = true; }
     catch (e) { console.warn("[antlaşma oynatıcı] tarih", e); }
     haritaYenidenCizGuvence();
     var p = AKTIF.panel;
@@ -374,7 +374,9 @@
       // ÖNCE|SONRA haritanın tarihini değiştirir → uygulama o güne ait maddeyi KENDİSİ açar (obGoster başka madde
       // ile çağrılır) ve eski kapat() oynatıcıyı kapatırdı (13 Kasım tarayıcı sınaması). Kilit süresince panel
       // yeni kartın #ob-ozel'ine TAŞINIR, kapatılmaz; kullanıcı ✕ ile kapatır (tarih geri yüklenir).
-      if (AKTIF && AKTIF.donemKilit && Date.now() < AKTIF.donemKilit) {
+      // Kilit yalnız harita HÂLÂ oynatıcının ayarladığı gündeyse geçerli: kullanıcı süre dolmadan
+      // başka maddeye giderse gün değişmiştir ve panel o maddenin kartına taşınmaz.
+      if (AKTIF && AKTIF.donemKilit && Date.now() < AKTIF.donemKilit && suanki === AKTIF.donemGun) {
         var oz = document.getElementById("ob-ozel");
         if (oz && AKTIF.panel) {
           var kt = document.createElement("div");

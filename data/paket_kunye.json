@@ -1845,8 +1845,8 @@
     },
     {
      "yol": "data/kronoloji_cok_okyanusya.js",
-     "sha": "ab7529d7665742d0",
-     "bayt": 52892
+     "sha": "f120c30d4eee4367",
+     "bayt": 52900
     },
     {
      "yol": "data/kronoloji_cok_orta_asya2.js",
@@ -1949,7 +1949,7 @@
      "bayt": 16289
     }
    ],
-   "bayt": 961888
+   "bayt": 961896
   },
   {
    "paket": "data/paket_38.js",

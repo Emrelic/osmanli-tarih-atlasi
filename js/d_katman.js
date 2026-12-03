@@ -1062,22 +1062,15 @@ var _dDevletDegisti = false; // devlet kaynağı bizim elimizden mi geçti?
 var _dVasDegisti = false;    // vassal (tâbi) kaynağı bizim elimizden mi geçti? (TABI-GOVDE-1004)
 var _dYaslaSon = {};        // son düzeltilmiş gövdeler {hk: MultiPolygon koordinatı}
 
-// Yabancı gövdeleri app.js'in devletGuncelle()'siyle AYNI kuralla kurar
-// (aktifAralik, ilk eşleşen dönem, properties {renk,id}); `yeni[hk]` verilmişse
-// o devletin geometrisi onunla değiştirilir.
+// Taban app.js'in kaynağa SON yazdığı veridir (`devletSonVeri`): tâbi tonu, çakışma
+// giderme ve rötuş korunur. Yalnız `yeni[hk]` verilen devletlerin geometrisi değişir.
+// (Eskiden ham `p.ft`lerden yeniden kuruluyordu ve üçü de siliniyordu.)
 function _dDevletKaynaginiYaz(gun, yeni) {
-  var fs = [];
-  devletler2.forEach(function (s) {
-    for (var i = 0; i < s.dnm.length; i++) {
-      var p = s.dnm[i];
-      if (aktifAralik(p.fi, p.ti, gun)) {
-        if (yeni[s.id]) {
-          fs.push({ type: "Feature", properties: { renk: s.renk, id: s.id },
-                    geometry: { type: "MultiPolygon", coordinates: yeni[s.id] } });
-        } else fs.push(p.ft);
-        break;
-      }
-    }
+  if (!devletSonVeri) return;
+  var fs = devletSonVeri.features.map(function (f) {
+    var id = f.properties && f.properties.id;
+    return yeni[id] ? { type: "Feature", properties: f.properties,
+                        geometry: { type: "MultiPolygon", coordinates: yeni[id] } } : f;
   });
   harita.getSource("devlet").setData({ type: "FeatureCollection", features: fs });
 }
