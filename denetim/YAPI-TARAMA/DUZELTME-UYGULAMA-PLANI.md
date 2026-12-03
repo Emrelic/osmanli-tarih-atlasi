@@ -26,8 +26,18 @@ Her düzeltme ayrıca Değişmez 2 gereği ±30 günde kronoloji maddesi ister; 
 | S7-028, S8-028 Hürmüz | delik Safevî/Timurlu | `data/yerlesimler.js:2169,2170,2173,2182` | okundu | (b) Lâr/Mînâb bir kez 1503-1736 safevi, 1393-1452 timurlu; delik Hürmüz Meliklik (tâbi) alanı → `v:` kararı. |
 | S8-017, S8-022 Memluk | Gazze-Remle-Şam | `data/yerlesimler.js:868,876,1128,1668` | okundu | (a) Remle/Yafa/Gazze 1260-81 mevcut; delik Kahire-Gazze arası Sina petekleri. |
 
+## KARAR (Emre, 3 Aralık 2026): "TDV günü kalsın"
+- Amasra: atlas 1459 = TDV Mehmed II → **değişmez**.
+- Saraybosna: atlas `kur` 1458 = TDV Saraybosna tanığı → **değişmez** (Visoko 1448 de olduğu gibi).
+- Taşoz: **atlas TDV'de DEĞİL.** TDV 'Taşoz' (S. Kızıltoprak, c.40; 3 Aralık'ta okundu): "Taşoz'un 1456 yılı içinde diğer
+  bazı adalarla birlikte Osmanlı idaresi altına girdiği anlaşılmaktadır"; aynı madde fethin kesin tarihinin tespit
+  edilemediğini, Ağustos 1459 (Zağanos Paşa) zaptını, 1466 Venedik işgalini ve 1479 antlaşmasını da yazar. Gattilusio'ya
+  veriliş II. Manuel devri (1391-1425, yıl yok). Atlas 1455-01-01 yazıyor. 1456'ya almak (UYGULANMADI, onay bekler):
+  `yerlesimler.js:689` (`kd`, `s`, `d`) + `yer_yama_1923_1945.js:257` (`s` yaması 1281→1455) + `olaylar_ek5.js:129`
+  maddesinden ("Bozcaada, İmroz ve Taşoz", 1455-01-01) Taşoz'u ayırıp 1456 maddesi yazmak (Değişmez 2) + çeviri tazeleme.
+
 ## Öneri
-1. ÇELİŞKİ olanlar (Amasra, Saraybosna, Taşoz) Emre/KASA kararı olmadan değişmez.
+1. Amasra ve Saraybosna kapandı; Taşoz için yukarıdaki 1456 değişikliği onay bekliyor.
 2. (a) türü için ortak iş: "boşluk petek yerleşimi" paketi — yeni yerleşim yazımı + `kaynak` + madde; HAVVA koşusunda
    ölçülür. Her biri ayrı küçük dal, ayrı onay.
 3. (b) türü önce araştırma işi (yerine kimin yazılacağı).
