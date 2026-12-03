@@ -2534,6 +2534,15 @@ def _coz(idx_dizi, halka, parca_halka):
             continue
         if not poly.is_valid:
             poly = poly.buffer(0)
+            # DOLGU-COZ-1202 — KUSUR (ölçüldü, Mac koşusu 02.12 13:58): sirbistan-kralligi 1918-11-11 ve
+            # yugoslavya 1918-12-01…1920-07-16 (5 aralık) parça 4784 kendini kesiyor (21.996 41.182) ve
+            # buffer(0) ONARAMIYOR (geçersiz kalıyor) ⇒ unary_union "side location conflict" verdi,
+            # istisna `kosudan`ın girdisi kurulurken yükseldi ve BÜTÜN Ⓑ atlandı (8,5 saatlik koşu dolgusuz
+            # bitti). buffer(0) yetmezse make_valid'in ALAN parçaları alınır; sayılır (SESSİZ YUTMA
+            # satırında görünür). Geçerli ya da buffer(0)'la onarılan parçada yol AYNEN kalır.
+            if not poly.is_valid:
+                _yut("coz:parca (buffer(0) onaramadı → make_valid)")
+                poly = _poli(shapely.make_valid(poly))
         if not poly.is_empty:
             ps.append(poly)
     if not ps:
