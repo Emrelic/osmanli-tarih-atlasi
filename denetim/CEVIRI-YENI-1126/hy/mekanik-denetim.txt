@@ -1,0 +1,30 @@
+taban origin/main 24bca150f
+arayuz 2034/2034
+devlet 2315/2315
+olay 5196/5196
+
+c_arayuz_02.jsonl:149 arayuz uyari: hedef yazi yok n=435
+c_arayuz_02.jsonl:150 arayuz uyari: hedef yazi yok n=436
+c_arayuz_02.jsonl:198 arayuz uyari: hedef yazi yok n=484
+c_arayuz_02.jsonl:199 arayuz uyari: hedef yazi yok n=485
+c_arayuz_04.jsonl:80 arayuz uyari: hedef yazi yok n=913
+c_arayuz_04.jsonl:91 arayuz uyari: hedef yazi yok n=924
+c_arayuz_05.jsonl:91 arayuz uyari: hedef yazi yok n=1254
+c_arayuz_05.jsonl:209 arayuz uyari: hedef yazi yok n=1372
+c_arayuz_06.jsonl:184 arayuz uyari: hedef yazi yok n=1649
+c_devlet_004.jsonl:152 devlet uyari: hedef yazi yok n=1255
+c_devlet_004.jsonl:153 devlet uyari: hedef yazi yok n=1256
+c_olay_109.jsonl uyari: paket-ici sira eslendi, yil uyumu 32/32
+c_olay_110.jsonl uyari: paket-ici sira eslendi, yil uyumu 37/37
+c_olay_111.jsonl uyari: paket-ici sira eslendi, yil uyumu 49/49
+c_olay_112.jsonl uyari: paket-ici sira eslendi, yil uyumu 35/35
+c_olay_113.jsonl uyari: paket-ici sira eslendi, yil uyumu 27/27
+c_olay_114.jsonl uyari: paket-ici sira eslendi, yil uyumu 33/33
+c_olay_115.jsonl uyari: paket-ici sira eslendi, yil uyumu 40/40
+c_olay_116.jsonl uyari: paket-ici sira eslendi, yil uyumu 34/34
+c_olay_117.jsonl uyari: paket-ici sira eslendi, yil uyumu 10/10
+c_olay_118.jsonl uyari: paket-ici sira eslendi, yil uyumu 16/16
+c_olay_119.jsonl uyari: paket-ici sira eslendi, yil uyumu 28/28
+c_olay_120.jsonl uyari: paket-ici sira eslendi, yil uyumu 41/41
+c_olay_121.jsonl uyari: paket-ici sira eslendi, yil uyumu 39/39
+c_olay_122.jsonl uyari: paket-ici sira eslendi, yil uyumu 19/19
