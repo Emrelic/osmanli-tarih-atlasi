@@ -446,7 +446,7 @@ window.KRONOLOJI_ARABISTAN = [
   onem:2, dunya:1, kapsam:"dis", etiket:["savas","konu-askeri"],
   yer_id:"",
   d:"Kurucunun oğlu Muhammed, emirliğin nüfuzunu iç Necid'e doğru akınlarla genişletmeye devam etti — Benî Hâlid'in bölgesel bir güç olarak konumunu pekiştiren bir dönem.",
-  kaynak:"devletler.js `benihalid` künyesi (devralındı, bkz. yukarıdaki not).", kapsam_genis:true },
+  kaynak:"TDV İslâm Ansiklopedisi, «halid-beni-halid» (islamansiklopedisi.org.tr/halid-beni-halid) [yalnız yıl teyitli; gün teyitsiz]", kapsam_genis:true },
 
 { kimlik:"m-013588", t:"1744-01-01", b:"Muhammed b. Abdülvehhâb'ın Dir'iye'ye sığınması — Suûdîlerle husumet başladı", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["din","siyaset","konu-askeri","konu-siyasi","konu-din"],
@@ -458,7 +458,7 @@ window.KRONOLOJI_ARABISTAN = [
   onem:3, dunya:1, kapsam:"ic", etiket:["bolunme","siyaset","taht-kavgasi","konu-siyasi","konu-darbe","konu-hanedan"],
   yer_id:"",
   d:"Emirin tahttan indirilmesiyle Benî Hâlid içinde taht kavgaları başladı; bu iç zayıflama, kırk üç yıl sonra Suûdî ilhakının önünü açan etkenlerden biri olacaktı.",
-  kaynak:"devletler.js `benihalid` künyesi (devralındı).", yer_id:"Lahsa" },
+  kaynak:"TDV İslâm Ansiklopedisi, «halid-beni-halid» (islamansiklopedisi.org.tr/halid-beni-halid) [yalnız yıl teyitli; gün teyitsiz]", yer_id:"Lahsa" },
 
 { kimlik:"m-014249", t:"1795-01-01", b:"Abdülazîz b. Suûd, Lahsa'yı alıp emirliği ilk kez tasfiye etti", tur:"toprak-kayip",
   onem:5, dunya:2, kapsam:"dis", etiket:["toprak-kayip","savas","konu-askeri"],

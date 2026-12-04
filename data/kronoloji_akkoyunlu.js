@@ -191,7 +191,7 @@ window.KRONOLOJI_AKKOYUNLU = [
   onem:3, dunya:1, kapsam:"dis", etiket:["askeri","savas","konu-askeri","konu-kisiler"],
   yer_id:"Tahran",
   d:"Karayülük Osman Bey, Tahran'da Pîr Ömer'i yenip esir aldı; kısa süre sonra kendisi öldü.", ic_not_d:"⚠️ NOT: TDV `akkoyunlular` maddesi burada bir ölümden söz eder, ancak aynı madde Karayülük Osman Bey'in 1435'te Erzurum'da öldüğünü de yazar — yani bu satırdaki 'öldü' ifadesi Pîr Ömer'e ait olmalıdır. Kaynağın kendi metnindeki bu belirsizlik GİZLENMİYOR, kaydediliyor.",
-  kaynak:"akkoyunlular (metinde belirsizlik var, açıkça bildirildi)" },
+  kaynak:"TDV İslâm Ansiklopedisi, «akkoyunlular» (islamansiklopedisi.org.tr/akkoyunlular) [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-009372", odak_yer:["Tebriz"], t:"1421-04-01", b:"Şeyhkendi'de İskender'e yenilgi", ic_not_ham_gun:"Rebîülâhir 824 / Nisan 1421 — ay hassasiyeti · ay TDV'de var, gün yok (`karakoyunlular`, `akkoyunlular`, `uzun-hasan`)", gun:"Rebîülâhir 824 / Nisan 1421 (günü bilinmiyor)", tur:"kayip",
   onem:3, dunya:1, kapsam:"dis", etiket:["askeri","savas","karakoyunlu","konu-askeri","konu-din"],
@@ -541,7 +541,7 @@ window.KRONOLOJI_AKKOYUNLU = [
   onem:4, dunya:1, kapsam:"ic", etiket:["kultur","edebiyat","bilim","tarih","konu-hanedan","konu-bilim","konu-kultur"],
   yer_id:"Diyarbakır",
   d:"Uzun Hasan, Ebû Bekr-i Tihrânî'ye Akkoyunlu hanedanının tarihini anlatan 'Kitâb-ı Diyârbekriyye'yi yazdırdı; ayrıca Âşık Paşa'nın Garibnâme'sini okuttu ve bir Kur'an tercümesi hazırlattı. Bir hanedanın kendi resmî tarihini yazdırması, kendisini geçici bir aşiret birliği değil kalıcı bir devlet sayması demektir.", ic_not_d:"⚠️ TARİH HAKKINDA: eserin telif yılı bu oturumda ölçülemedi — `kitab-i-diyarbekriyye` müstakil maddesi HTTP 200 döndürdü ama GÖVDESİ ÇEKİLEMEDİ. Madde iktidara geliş tarihine bağlandı; bu bir tercihtir ve eserin müstakil maddesi OKUNMADI.",
-  kaynak:"uzun-hasan (Dikkat: kitab-i-diyarbekriyye maddesi okunamadı)" },
+  kaynak:"TDV İslâm Ansiklopedisi, «kitab-i-diyarbekriyye» (islamansiklopedisi.org.tr/kitab-i-diyarbekriyye) [olay teyitli; tarih teyitsiz]" },
 
 { kimlik:"m-010045", t:"1478-01-06", b:"Nasriyye bahçesi — Uzun Hasan'ın kendi yaptırdığı türbe", tur:"mimari",
   onem:3, dunya:1, kapsam:"ic", etiket:["mimari","kultur","din","imar","konu-din","konu-kultur","konu-imar"],

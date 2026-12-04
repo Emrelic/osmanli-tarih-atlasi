@@ -43,7 +43,7 @@ const sade = s => kat(s).replace(/[^\p{L}\p{N}]+/gu, "");
 function fnv(s) { let h = 0x811c9dc5; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 0x01000193) >>> 0; } return h; }
 const SIRA = { A: 0, B: 1, K: 2, C: 3, Y: 4, N: 5 };
 
-const GURULTU = /^(Dikkat\b|hassasiyet\b|NOT\s*:|BEYANLI\b|KAYNAK DEĞİL|SINIR-|T\d-|D\d{2,3}\b|gün (DOĞRULANMADI|komşudan)|\[?kunye|TDV dışı kaynak|[^.]*elle doğrulama bekler)/i;
+const GURULTU = /^(Dikkat\b|hassasiyet\b|NOT\s*:|BEYANLI\b|KAYNAK DEĞİL|SINIR-|T\d-|D\d{2,3}\b|gün (DOĞRULANMADI|komşudan)|\[?kunye|TDV dışı kaynak|devletler\.js|WebFetch|[\w-]+\.(?:js|py|md)\b|[^.]*elle doğrulama bekler)/i;
 const GURULTU_KOD = /^[A-Z0-9]+(?:-[A-Z0-9]+)+$/;      // oturum/iş kodu (VERI-MS1-1281): atıf değil — HARF DUYARLI
 const SLUG_YASAK = new Set(["bu", "de", "da", "madde", "maddesi", "ikincil", "ile", "ve", "icin", "gun", "yil", "bir", "tarih", "okundu", "yok", "dis", "disi", "kapsamiyor", "ilk", "son", "ayni", "md"]);
 const BILINEN = new Set();                 // ön geçişte: TDV parçası olarak SINIFLANMIŞ slug'lar
@@ -91,7 +91,7 @@ function baslik(p) {
 const defter = new Map();                  // anahtar → {ad,url,kademe sayac,ok,top,tdv}
 function kaydet(anahtar, ad, url, kademe, okunmadi, tdv) {
   let e = defter.get(anahtar);
-  if (!e) { e = { id: -1, ad, url: url || "", kd: {}, ok: 0, top: 0, tdv: tdv ? 1 : 0, adS: {} }; defter.set(anahtar, e); }
+  if (!e) { e = { id: -1, anahtar, ad, url: url || "", kd: {}, ok: 0, top: 0, tdv: tdv ? 1 : 0, adS: {} }; defter.set(anahtar, e); }
   e.top++; if (okunmadi) e.ok++;
   e.kd[kademe || ""] = (e.kd[kademe || ""] || 0) + 1;
   e.adS[ad] = (e.adS[ad] || 0) + 1;
@@ -123,7 +123,8 @@ function maddeIsle(o, dizi, tur) {
     const p = x.p;
     if (/^bulunamad/i.test(p)) continue;
     const okn = OKUNMADI.test(p);
-    if (x.url && /^[a-z0-9]+(?:-[a-z0-9]+)*(?:--[a-z0-9]+(?:-[a-z0-9]+)*)?$/.test(p) && !SLUG_YASAK.has(p)) { m.src.add(kaydet("tdv:" + p, "TDV İslâm Ansiklopedisi, «" + p + "»", "https://islamansiklopedisi.org.tr/" + p, "A", okn, 1)); continue; }
+    if (SLUG_YASAK.has(p) || /^(?:yıl|gün|ay) hassasiyeti$/i.test(p)) { gurultu.push([dizi, t, b, p.slice(0, 120)]); continue; }   // "ikincil" gibi açıklama sözcüğü TDV slug'ı DEĞİL (sınıflayıcı yanlış bağ verir)
+    if (x.url && /^[a-z0-9]+(?:-[a-z0-9]+)*(?:--[a-z0-9]+(?:-[a-z0-9]+)*)?$/.test(p)) { m.src.add(kaydet("tdv:" + p, "TDV İslâm Ansiklopedisi, «" + p + "»", "https://islamansiklopedisi.org.tr/" + p, "A", okn, 1)); continue; }
     if (GURULTU.test(p) || GURULTU_KOD.test(p)) { gurultu.push([dizi, t, b, p.slice(0, 120)]); continue; }
     const tl = tdvler(p);
     if (tl.length) {
@@ -135,7 +136,6 @@ function maddeIsle(o, dizi, tur) {
       }
       continue;
     }
-    if (x.url && x.kademe === "A" && /^[a-z0-9-]+$/.test(p)) { m.src.add(kaydet("tdv:" + p, "TDV İslâm Ansiklopedisi, «" + p + "»", x.url, "A", okn, 1)); continue; }
     const ad = baslik(p);
     const url = (/https?:\/\/[^\s)'"»]+/.exec(p) || [""])[0].replace(/[.,;]+$/, "");
     const sk = sade(ad);
@@ -159,11 +159,17 @@ for (const k of anahtarlar) {
 // ── kimlik ata, çarpışma denetimi, yaz ────────────────────────────────────────
 const kaynaklar = [...defter.values()].sort((a, b) => b.top - a.top || (a.ad < b.ad ? -1 : 1));
 kaynaklar.forEach((e, i) => { e.id = i; });
+const cipak = [];
 const kaynakDizi = kaynaklar.map(e => {
   const kd = Object.entries(e.kd).sort((a, b) => b[1] - a[1] || (SIRA[a[0]] ?? 9) - (SIRA[b[0]] ?? 9))[0][0];
   const ad = Object.entries(e.adS).sort((a, b) => b[1] - a[1])[0][0];
-  return [ad, e.url, kd, e.ok * 2 >= e.top ? 1 : 0, e.tdv];
+  // kararlı kimlik: kaynak ANAHTARININ (normalleştirilmiş ad / tdv:slug) özeti — yeniden üretimde kaymaz
+  const kid = fnv(e.anahtar).toString(36).padStart(7, "0").slice(-6);
+  const bos = e.tdv ? 0 : ((/^[\p{L}.'’ &-]{2,40}\s*\(\d{4}\)$/u.test(ad) || (/^[\p{L}.'’ &-]{3,40}$/u.test(ad) && ad.trim().split(/\s+/).length <= 4 && !e.url)) ? 1 : 0);
+  if (bos) cipak.push([ad, e.top]);
+  return [ad, e.url, kd, e.ok * 2 >= e.top ? 1 : 0, e.tdv, kid, bos];
 });
+{ const g = new Set(); kaynakDizi.forEach(k => { while (g.has(k[5])) k[5] = (parseInt(k[5], 36) + 1).toString(36).padStart(6, "0").slice(-6); g.add(k[5]); }); }
 const hashSayac = new Map();
 const maddeDizi = [];
 for (const m of maddeler.values()) {
@@ -176,7 +182,7 @@ maddeDizi.sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : a[1] < b[1] ? -1 
 const carp = [...hashSayac.values()].filter(n => n > 1).length;
 
 say.madde = maddeDizi.length; say.kaynak = kaynakDizi.length; say.hashCarpisma = carp;
-say.tdv = kaynakDizi.filter(k => k[4]).length; say.okunmadi = kaynakDizi.filter(k => k[3]).length;
+say.cipak = cipak.length; say.tdv = kaynakDizi.filter(k => k[4]).length; say.okunmadi = kaynakDizi.filter(k => k[3]).length;
 say.kaynaksizBorc = kaynaksiz.filter(x => x[0] !== "guvensiz").length;
 const cikti = "// ÜRETİLMİŞ — elle düzenleme. Üretici: arac/kaynakca_uret.js (KAYNAKCA-1202). Tembel yüklenir (js/kaynakca.js).\n" +
   "window.KAYNAKCA=" + JSON.stringify({ surum: 1, k: kaynakDizi, o: maddeDizi, say }) + ";\n";
@@ -189,6 +195,7 @@ const od = path.join(KOK, "denetim", "KAYNAKCA-1202");
 fs.mkdirSync(od, { recursive: true });
 const tsv = r => r.map(x => x.map(c => String(c).replace(/[\t\n\r]+/g, " ")).join("\t")).join("\n") + "\n";
 fs.writeFileSync(path.join(od, "kaynaksiz.tsv"), "damga\tdizi\tt\tb\tkaynak_alani\n" + tsv(kaynaksiz));
+fs.writeFileSync(path.join(od, "cipak.tsv"), "ad\tparca_sayisi\n" + tsv(cipak));
 fs.writeFileSync(path.join(od, "gurultu.tsv"), "dizi\tt\tb\tparca\n" + tsv(gurultu));
 const ilk = kaynakDizi.slice(0, 25).map((k, i) => `${i + 1}. ${k[0]} — ${kaynaklar[i].top} parça`).join("\n");
 fs.writeFileSync(path.join(od, "ozet.md"), "# KAYNAKÇA ÜRETİMİ — ölçüm\n\n```\n" + JSON.stringify(say, null, 1) + "\n```\n\nEn çok geçen 25 kaynak:\n\n" + ilk + "\n");

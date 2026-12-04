@@ -1735,6 +1735,7 @@ Ceviri.ekle("ar","arayuz",{
 "arşive gönderilsin mi? Geliştirici kipinde artık görünmez.":["هل يُرسل إلى الأرشيف؟ لن يظهر بعد الآن في وضع المطوّر.", "1f892cc2"],
 "ay kesinliğindeki sınırlar ayın #'ine kodlanmıştır. Ayrıntı ve iç kırılmalar satırın ipucunda.":["الحدود بدقة الشهر مرمَّزة على اليوم # من الشهر. التفاصيل والانكسارات الداخلية في تلميح السطر.", "d02c7ed3"],
 "aydınlatma metnini ve gizlilik politikasını":["نص الإفصاح وسياسة الخصوصية", "824c6bc9"],
+"ayrıntısız":["بلا تفاصيل", "2e544575"],
 "açık":["مفتوح", "c5df7322"],
 "açık not":["ملاحظة مفتوحة", "45cea133"],
 "açık not yok":["لا توجد ملاحظة مفتوحة", "90e10f92"],

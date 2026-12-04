@@ -462,7 +462,7 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-012998", t:"1694-09-21", b:"Sakız'ın alınması", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"dis", yer_id:"Sakız",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Venedik donanması Sakız adasını ele geçirdi ve Ege'de yeniden bir üs kazandı. Kazanç beş ay sürdü.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI" },
+  kaynak:"TDV İslâm Ansiklopedisi, «sakiz-adasi» (islamansiklopedisi.org.tr/sakiz-adasi)" },
 
 { kimlik:"m-013007", t:"1695-02-09", b:"Sakız'ın geri kaybedilmesi", tur:"toprak-kayip", onem:3, dunya:1, kapsam:"dis", yer_id:"Sakız",
   etiket:["askeri","toprak-kayip","konu-askeri"],

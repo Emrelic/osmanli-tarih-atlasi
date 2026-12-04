@@ -1631,6 +1631,7 @@ Ceviri.ekle("hi","arayuz",{
 "arşive gönderilsin mi? Geliştirici kipinde artık görünmez.":["संग्रह में भेजा जाए? डेवलपर मोड में अब दिखाई नहीं देगा।", "1f892cc2"],
 "ay kesinliğindeki sınırlar ayın #'ine kodlanmıştır. Ayrıntı ve iç kırılmalar satırın ipucunda.":["माह की सटीकता वाली सीमाएँ माह की #वीं तारीख़ में कूटबद्ध हैं। विवरण और आंतरिक टूटन पंक्ति के संकेत-पाठ में।", "d02c7ed3"],
 "aydınlatma metnini ve gizlilik politikasını":["सूचना पाठ और गोपनीयता नीति को", "824c6bc9"],
+"ayrıntısız":["विवरण नहीं", "2e544575"],
 "açık":["खुला", "c5df7322"],
 "açık not":["खुला नोट", "45cea133"],
 "açık not yok":["कोई खुला नोट नहीं", "90e10f92"],

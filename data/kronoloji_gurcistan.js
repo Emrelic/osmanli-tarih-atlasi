@@ -68,7 +68,7 @@ window.KRONOLOJI_GURCISTAN = [
   etiket:["askeri","savas","konu-askeri"],
   yer_id:"Tiflis",
   d:"IV. David, Kıpçak müttefikleriyle birlikte Tiflis yakınlarındaki Didgori'de büyük bir Selçuklu-Türkmen koalisyon ordusunu ağır bir yenilgiye uğrattı. Gürcü tarihyazımında bu zafer \"Tanrısal Zafer\" (Dzlevai Sakvirveli) olarak anılır ve krallığın bölgesel bir güce dönüşmesinin dönüm noktasıdır.",
-  kaynak:"devletler.js gurcistan künyesi (TDV, önceden doğrulanmış)" },
+  kaynak:"TDV İslâm Ansiklopedisi, «gurcistan» (islamansiklopedisi.org.tr/gurcistan): Gürcüler 12 Ağustos 1121'de Didgori yakınında savaştı" },
 
 { kimlik:"m-005363", t:"1122-01-01", b:"Tiflis'in alınıp başkent yapılması", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
@@ -80,7 +80,7 @@ window.KRONOLOJI_GURCISTAN = [
   etiket:["siyaset","hukumdar","konu-siyasi","konu-hanedan"],
   yer_id:"Tiflis",
   d:"Kraliçe Tamar'ın tahta çıkışıyla krallık Ermenistan, Şirvan ve Doğu Anadolu'nun bir kısmına uzanan en geniş sınırlarına ve kültürel zirvesine ulaştı. Gürcü tarihyazımında bu dönem, ülkenin İslam ve Bizans dünyaları arasında bağımsız bir büyük güç olarak var olduğu tek çağ sayılır.",
-  kaynak:"devletler.js gurcistan künyesi (TDV)" },
+  kaynak:"TDV İslâm Ansiklopedisi, «gurcistan» (islamansiklopedisi.org.tr/gurcistan): 580 (1184-85) Kraliçe Tamara devrinde [yalnız yıl teyitli; tahta çıkış günü yok]" },
 
 { kimlik:"m-006320", t:"1200-01-01", b:"Şota Rustaveli'nin 'Kaplan Postlu Şövalye' destanının yazılması (yaklaşık tarih)", tur:"kultur", onem:5, dunya:1, kapsam:"ic",
   etiket:["kultur","edebiyat","konu-kultur"],
@@ -214,7 +214,7 @@ window.KRONOLOJI_GURCISTAN = [
   etiket:["bilim","kultur","imar","islahat","konu-bilim","konu-kultur","konu-imar","konu-islahat"],
   yer_id:"Tiflis",
   d:"Kral Vahtang VI'nın girişimiyle Tiflis'te ilk Gürcü matbaası kuruldu; Kafkasya'daki ilk yerli matbaalardan biri olarak Gürcüce dinî ve hukuki metinlerin basımını mümkün kıldı.",
-  kaynak:"bulunamadı — TDV bu konuyu kapsamıyor; dayanak standart akademik kaynak, ikinci bir kaynakla doğrulanamadı (Britannica/Iranica 403 hatası verdi) — tarih YAKLAŞIK olarak işaretlidir" },
+  kaynak:"TDV İslâm Ansiklopedisi, 'Gürcüler' maddesi, https://islamansiklopedisi.org.tr/gurculer — Kral VI. Vahtang'ın Tiflis'te ilk matbaayı kurduğu (1709) teyit; yalnız yıl veriliyor" },
 
 { kimlik:"m-013181", t:"1711-01-01", b:"İhtida etmiş Kartli hükümdarları düzeninin sona ermesi", tur:"siyaset", onem:3, dunya:1, kapsam:"ic",
   etiket:["siyaset","konu-siyasi"],
@@ -253,7 +253,7 @@ window.KRONOLOJI_GURCISTAN = [
   etiket:["siyaset","hukumdar","konu-siyasi","konu-hanedan"],
   yer_id:"Zagem (Kaheti)",
   d:"Nadir Şah'ın onayıyla Teimuraz II Kaheti tahtına, oğlu Erekle (II. Herakli) ise Kartli tahtına oturdu; baba-oğul bu ortak hâkimiyet, on sekiz yıl sonraki Kartli-Kaheti birleşmesinin siyasi temelini attı.",
-  kaynak:"bulunamadı — TDV bu taneciği (Kartli/Kaheti iç hanedanı) kapsamıyor; dayanak standart akademik kaynak, ikinci bir kaynakla doğrulanamadı (Britannica/Iranica 403 hatası verdi)" },
+  kaynak:"TDV İslâm Ansiklopedisi, 'Gürcistan' maddesi, https://islamansiklopedisi.org.tr/gurcistan — 1735-1744 isyanlarından sonra Nâdir Şah II. Teymuraz'ı Kartli'nin, oğlu Irakli'yi Kahet'in çarı tanıdı" },
 
 { kimlik:"m-013733", t:"1762-01-08", b:"II. Herakli, Kartli ve Kaheti'yi tek idare altında birleştirdi", tur:"birlesme", onem:5, dunya:2, kapsam:"ic",
   etiket:["siyaset","birlesme","konu-siyasi"],
@@ -265,7 +265,7 @@ window.KRONOLOJI_GURCISTAN = [
   etiket:["antlasma","diplomasi","konu-diplomasi"],
   yer_id:"Tiflis",
   d:"II. Herakli, Osmanlı ve İran baskısına karşı güvence arayışıyla Rusya ile bir himaye antlaşması imzaladı; Kartli-Kaheti dış politikasını Rusya'ya devretti ve karşılığında askerî koruma vaadi aldı. Bu antlaşma, on sekiz yıl sonraki tam ilhakın hukuki zeminini hazırladı.",
-  kaynak:"devletler.js gurcistan künyesi (TDV, önceden doğrulanmış)" },
+  kaynak:"TDV İslâm Ansiklopedisi, «gurcistan» (islamansiklopedisi.org.tr/gurcistan): Kartli Çarı II. Irakli Rusya himayesini tercih etti, anlaşma 1783 [yalnız yıl teyitli; gün 4 Ağustos teyitsiz]" },
 
 { kimlik:"m-014251", t:"1795-01-01", b:"Ağa Muhammed Han'ın Tiflis'i tamamen tahrip etmesi", tur:"savas", onem:5, dunya:2, kapsam:"dis",
   etiket:["askeri","savas","konu-askeri"],
@@ -322,7 +322,7 @@ window.KRONOLOJI_GURCISTAN = [
   etiket:["askeri","isgal","konu-askeri"],
   yer_id:"Tiflis",
   d:"Kızıl Ordu'nun Şubat 1921'de başlattığı harekât Tiflis'in işgaliyle sonuçlandı; genç cumhuriyetin bağımsızlığı fiilen sona erdi, direniş yalnızca Batum'da bir ay daha sürdü.",
-  kaynak:"devletler.js gurcistan-demokratik-cumhuriyeti künyesi (TDV — işgal 'Şubat 1921'de, gün TDV'de yok, atlasın kendi verisiyle 25 Şubat olarak sabitlenmiştir)" },
+  kaynak:"TDV İslâm Ansiklopedisi, «gurcistan» ve «tiflis»: Sovyet Rusya Şubat 1921'de Gürcistan'ı/Tiflis'i işgal etti [ay teyitli; 25 Şubat günü TDV'de yok]" },
 
 { kimlik:"m-017630", t:"1921-03-16", b:"Batum'un düşüşü — Gürcistan Demokratik Cumhuriyeti'nin sonu", tur:"son", onem:5, dunya:2, kapsam:"dis",
   etiket:["askeri","siyaset","konu-askeri","konu-siyasi"],

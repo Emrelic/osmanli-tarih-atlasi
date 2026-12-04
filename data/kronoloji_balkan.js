@@ -380,13 +380,13 @@ window.KRONOLOJI_BALKAN = [
   yer_id:"", kapsam_genis:true, odak_yer:["Tırnova"],
   ic_not:"odak_yer YALNIZ kamera içindir, olayın yeri değildir: kaynak (TDV bulgaristan) ayaklanmanın başladığı yeri vermez ('bütün ülke'); Tırnova Bulgar başkenti ve İvaylo'nun 1278'de çar olduğu şehirdir. Atlasın gövdesi 1246-1281 arası Bulgar çarlığını boyamadığı için (ufuk 1000'e açılınca) künye sekmesi bu madde için gövdeye uçamıyordu.",
   d:"Domuz çobanı İvaylo önderliğindeki bir köylü ayaklanması, Moğol (Altın Orda) akınları ve saray zaafı karşısında bozguna uğrayan merkezi otoriteye karşı patlak verdi; İvaylo kısa süreliğine tahtı ele geçirip çar oldu (1278-1280). Ortaçağ Balkanları'nda nadir görülen bir köylü isyanı olarak Bulgar tarih yazımında özel bir yer tutar.",
-  kaynak:"bulunamadı — TDV `bulgaristan` maddesi bu olaydan bahsetmiyor; dayanak: akademik (Fine, The Late Medieval Balkans, 1994)." },
+  kaynak:"TDV İslâm Ansiklopedisi, «Bulgaristan» (Nazif Kuyucuklu), c. 6, İstanbul 1992, s. 391-396 (islamansiklopedisi.org.tr/bulgaristan): ayaklanma 1277-1280 [yalnız yıl teyitli; gün teyitsiz]." },
 
 { kimlik:"m-008687", odak_yer:["Çirmen","Edirne","Tırnova"], taraflar:["bulgar-carligi"], t:"1371-09-26", b:"Çirmen (Meriç) Savaşı — Bulgar knezlikleri de Osmanlı vassalı oldu", tur:"savas",
   onem:4, dunya:3, kapsam:"dis", etiket:["askeri","konu-askeri"],
   yer_id:"", odak_kimlik:["bulgar-carligi"], kapsam_genis:true,
   d:"Osmanlı akıncı kuvvetleri, İvan Aleksandır'ın ölümünden sonra parçalanmış Bulgar topraklarının komşusu olan Sırp beyliklerini Meriç kıyısında ağır bir yenilgiye uğrattı; bu bozgun Bulgar knezliklerinin de Osmanlı'ya haraca bağlanmasının önünü açtı.", ic_not_d:"dunya puanı kronoloji_sirbistan.js'teki aynı olayla eşleştirildi (TDV `sirbistan` üzerinden).",
-  kaynak:"kronoloji_sirbistan.js (1371-09-26, dunya:3) — TDV `sirbistan`: '1371 Çirmen ve 1389 Kosova savaşları ile Osmanlı ordularına karşı yenilgiye uğrayan...'" },
+  kaynak:"TDV İslâm Ansiklopedisi, «sirbistan» (islamansiklopedisi.org.tr/sirbistan) [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-008681", t:"1371-01-01", b:"İvan Aleksandır'ın ölümü — devlet Tırnova ve Vidin çarlıklarına bölündü", tur:"bolunme",
   onem:5, dunya:2, kapsam:"ic", etiket:["siyaset","bolunme","konu-siyasi","konu-kisiler"],
@@ -662,7 +662,7 @@ window.KRONOLOJI_BALKAN = [
   onem:4, dunya:2, kapsam:"ic", etiket:["siyaset","darbe-askeri","konu-siyasi","konu-darbe"],
   yer_id:"Sofya",
   d:"Savaş sonrası köylü reformlarıyla toprak sahibi elit ve orduyu karşısına alan Başbakan Aleksandır Stamboliyski, ordu subayları ve Makedon komitecilerin ortaklaştığı bir darbeyle devrildi; birkaç gün sonra öldürülecekti.",
-  kaynak:"bulunamadı — TDV `bulgaristan` maddesi bu darbeden bahsetmiyor; dayanak: akademik (Crampton, A Concise History of Bulgaria, 2005)." },
+  kaynak:"TDV İslâm Ansiklopedisi, «Bulgaristan» (Nazif Kuyucuklu), c. 6, İstanbul 1992, s. 399-401 (islamansiklopedisi.org.tr/bulgaristan): hükümet \"askerî bir darbe ile devrildi (9 Haziran 1923)\".", ic_not:"Önceki kaynak notu \"TDV bulgaristan maddesi bu darbeden bahsetmiyor\" yanlıştı; madde doğrudan okundu (EMRELİC, 2 Aralık 2026, arac/tdv_oku.py)." },
 
 // ═══════════════════════════════════════════════════════════════════
 // BOSNA KRALLIĞI (1377-1463) — Kotromanić hanedanı
@@ -688,7 +688,7 @@ window.KRONOLOJI_BALKAN = [
 { kimlik:"m-008901", odak_yer:["Yayça"], taraflar:["bosna-kralligi"], t:"1389-06-15", b:"I. Kosova Savaşı'na katılım — Balkan ittifakının çöküşü", tur:"savas",
   onem:3, dunya:4, kapsam:"dis", etiket:["askeri","konu-askeri"], yer_id:"",
   d:"Vlatko Vuković komutasındaki Bosna kontenjanı, Knez Lazar önderliğindeki Balkan ittifakı safında I. Murad'a karşı Kosova Ovası'nda savaştı. Osmanlı zaferiyle sonuçlanan savaş, Bosna'yı da uzun vadede haraca giden yola soktu.",
-  kaynak:"veri (data/savaslar.js, t:'1389-06-15', taraf:['osmanli','bosna-kralligi']) · dunya puanı kronoloji_bizans.js ve kronoloji_sirbistan.js'teki aynı olayla (dunya:4) çapraz kontrol edilip eşleştirildi." },
+  kaynak:"TDV İslâm Ansiklopedisi, «kosova» (islamansiklopedisi.org.tr/kosova) ; TDV İslâm Ansiklopedisi, «sirbistan» (islamansiklopedisi.org.tr/sirbistan) [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-008920", odak_yer:["Split (Spalato)","Trogir","Şibenik (Sebenico)"], taraflar:["bosna-kralligi"], t:"1390-06-01", b:"Kral unvanının genişlemesi — Dalmaçya kıyı şehirlerinin alınışı", tur:"toprak-kazanc",
   onem:5, dunya:2, kapsam:"dis", etiket:["askeri","toprak-kazanc","hukumdar","konu-askeri","konu-hanedan"], yer_id:"", odak_kimlik:["bosna-kralligi"], kapsam_genis:true,
@@ -978,17 +978,17 @@ window.KRONOLOJI_BALKAN = [
 { kimlik:"m-016846", t:"1912-10-08", b:"Balkan Savaşları'na giriş", tur:"savas",
   onem:5, dunya:4, kapsam:"dis", etiket:["askeri","savas","ittifak","konu-askeri","konu-diplomasi"], yer_id:"", kapsam_genis:true,
   d:"Yunanistan, Balkan İttifakı'nın (Sırbistan, Bulgaristan, Karadağ ile birlikte) bir parçası olarak Osmanlı Devleti'ne savaş ilan etti. Venizelos'un usta siyaseti sayesinde Yunanistan, savaşlardan en kârlı çıkan devlet oldu ve toprak-nüfus bakımından yaklaşık iki katına büyüdü.",
-  kaynak:"data/olaylar_ek10.js:368 ve data/devletler.js embedded kronolojisiyle zaten doğrulanmış. dunya:4 değeri kronoloji_sirbistan.js:300 ile birebir çapraz doğrulandı." },
+  kaynak:"TDV İslâm Ansiklopedisi, «balkan-savasi» (islamansiklopedisi.org.tr/balkan-savasi)" },
 
 { kimlik:"m-016878", taraflar:["yunanistan"], t:"1912-11-08", b:"Selanik'in alınması", tur:"savas",
   onem:5, dunya:3, kapsam:"dis", etiket:["askeri","toprak-kazanc","konu-askeri"], yer_id:"Selanik",
   d:"Yunan ordusu, Bulgar kuvvetlerini bir gün farkla geride bırakarak Makedonya'nın en büyük ve en önemli liman şehri Selanik'e girdi. Şehrin ele geçirilişi, Yunanistan'ın Balkan Savaşları'ndaki en büyük kazanımı oldu.",
-  kaynak:"data/yerlesimler.js:329 ('Selanik', s: dönemi f:'1912-11-08' d:'yunanistan') — zaten doğrulanmış harita verisiyle birebir uyumlu." },
+  kaynak:"TDV İslâm Ansiklopedisi, «selanik» (islamansiklopedisi.org.tr/selanik)" },
 
 { kimlik:"m-016896", taraflar:["yunanistan"], t:"1913-03-06", b:"Yanya'nın alınması", tur:"savas",
   onem:4, dunya:2, kapsam:"dis", etiket:["askeri","toprak-kazanc","konu-askeri"], yer_id:"Yanya",
   d:"Uzun süredir Osmanlı savunmasında kalan Yanya, Yunan ordusunun kuşatması sonucunda düştü; Güney Epir'in tamamı Yunanistan'ın eline geçti.",
-  kaynak:"data/yerlesimler.js:335 ('Yanya', s: dönemi f:'1913-03-06' d:'yunanistan') — zaten doğrulanmış harita verisiyle birebir uyumlu." },
+  kaynak:"TDV İslâm Ansiklopedisi, «yanya» (islamansiklopedisi.org.tr/yanya)" },
 
 { kimlik:"m-016898", taraflar:["yunanistan"], t:"1913-03-18", b:"Kral I. Georgios'un suikastı", tur:"siyaset",
   onem:4, dunya:2, kapsam:"ic", etiket:["siyaset","suikast","konu-siyasi","konu-kisiler"], yer_id:"Selanik",
@@ -1008,7 +1008,7 @@ window.KRONOLOJI_BALKAN = [
 { kimlik:"m-016936", taraflar:["yunanistan"], t:"1913-11-14", b:"Atina Antlaşması — Yunanistan'la barış; Selanik ve Yanya'nın devri, Girit'ten feragatin teyidi", ic_not_b:"eski b: «Atina Antlaşması — Girit'in resmî ilhakı». TEK MODEL: Girit'in hukukî devri 30 Mayıs 1913 Londra (zincirler ve girit-devleti t bu günde; TDV girit: «Londra (30 Mayıs 1913) ve Bükreş (10 Ağustos 1913) muahedeleriyle Girit adası Osmanlı Devleti'nin elinden çıkmış oldu»). 14 Kasım 1913 Atina Antlaşması Osmanlı-Yunan ikili barışıdır, Girit hakkından feragati teyit eder (Yunan kaynaklarında Sultan'ın feragati 1 Kasım 1913 Jülyen = 14 Kasım Gregoryen). Fiilî birleşme 14 Aralık 1913 (1 Aralık Jülyen) bayrak töreni — ayrı madde.", tur:"antlasma",
   onem:5, dunya:2, kapsam:"dis", etiket:["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"], yer_id:"Atina",
   d:"Osmanlı Devleti ile Yunanistan arasında imzalanan antlaşma, Balkan Savaşı'nda kaybedilen Selanik, Yanya ve Güney Makedonya'nın Yunanistan'a geçişini resmen tanıdı ve Girit üzerindeki Osmanlı haklarından tamamen vazgeçildi.",
-  kaynak:"data/olaylar_ek5.js:405 ile birebir aynı olay, 1913-11-14 tarihiyle zaten doğrulanmış." },
+  kaynak:"TDV İslâm Ansiklopedisi, «balkan-savasi» (islamansiklopedisi.org.tr/balkan-savasi)" },
 
 { kimlik:"m-017227", taraflar:["yunanistan"], t:"1917-08-18", b:"Büyük Selanik Yangını", tur:"sosyal",
   onem:3, dunya:2, kapsam:"ic", etiket:["sosyal","felaket","konu-sosyal","afet","afet-yangin"], yer_id:"Selanik",
@@ -1023,12 +1023,12 @@ window.KRONOLOJI_BALKAN = [
 { kimlik:"m-017582", odak_yer:["Edirne","İzmir"], taraflar:["yunanistan"], t:"1920-08-10", b:"Sevr Antlaşması", tur:"antlasma",
   onem:5, dunya:4, kapsam:"dis", etiket:["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"], yer_id:"", odak_kimlik:["yunanistan"], kapsam_genis:true,
   d:"İtilâf devletlerinin Osmanlı hükümetiyle imzalattığı antlaşma, Doğu Trakya'yı ve İzmir bölgesini (beş yıl sonra referandumla ilhak şartıyla) Yunanistan'a bırakıyordu. Ankara'daki Millî Mücadele hareketi antlaşmayı hiç tanımadı ve metin hiçbir zaman uygulanamadı.",
-  kaynak:"data/olaylar_ek8.js:22, data/kronoloji_fransa.js:1002 ve data/kronoloji_ingiltere.js:1341 ile zaten çapraz doğrulanmış (dunya:4, üçünde de aynı)." },
+  kaynak:"TDV İslâm Ansiklopedisi, «sevr-antlasmasi» (islamansiklopedisi.org.tr/sevr-antlasmasi)" },
 
 { kimlik:"m-017596", taraflar:["yunanistan"], t:"1920-10-25", b:"Kral Aleksandros'un ölümü", tur:"siyaset",
   onem:3, dunya:1, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-kisiler"], yer_id:"Atina",
   d:"Kral Aleksandros, Tatoi'deki kraliyet arazisinde bir maymun tarafından ısırılması sonucu gelişen kan zehirlenmesinden yirmi yedi yaşında öldü. Ani ölüm, sürgündeki babası Konstantinos'un geri çağrılmasına ve seçimlerde Venizelos'un iktidarı kaybetmesine yol açan siyasî zincirin ilk halkasıydı.",
-  kaynak:"bulunamadı — TDV `yunanistan` bu olayı anmıyor; dayanak: standart akademik/tarihsel referans (History.com)." },
+  kaynak:"TDV İslâm Ansiklopedisi, «Yunanistan» (Mehmet Hacısalihoğlu), c. 43, İstanbul 2013, s. 586-595 (islamansiklopedisi.org.tr/yunanistan): \"1920'de Kral Aleksander'in âni ölümüyle…\" [yalnız yıl teyitli; gün teyitsiz].", ic_not:"Gün (25 Ekim 1920) TDV'de yok; ikinci kaynak aranmadı. Doğrudan okuma: EMRELİC, 2 Aralık 2026, arac/tdv_oku.py." },
 
 { kimlik:"m-017702", odak_yer:["Atina"], taraflar:["yunanistan"], t:"1922-08-26", b:"Büyük Taarruz'un başlaması", tur:"savas",
   onem:5, dunya:3, kapsam:"dis", etiket:["askeri","savas","toprak-kayip","konu-askeri"], yer_id:"",

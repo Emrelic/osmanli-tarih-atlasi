@@ -1,6 +1,6 @@
 # MAKİNELER — donanım ve roller
 
-Emre'nin 13 Kasım 2026 kararı; **2 Aralık 2026'da 6 makineli yeni düzene geçildi** (MAC eklendi: koşu + genel koordinasyon). Donanım her makinenin kendi 13 Kasım oturumunda ölçüldü
+Emre'nin 13 Kasım 2026 kararı; **güncel roller 4 Aralık 2026**; **2 Aralık 2026'da 6 makineli yeni düzene geçildi** (MAC eklendi: koşu + genel koordinasyon). Donanım her makinenin kendi 13 Kasım oturumunda ölçüldü
 (PowerShell `Win32_Processor`, `Win32_ComputerSystem`, `Get-PSDrive`). Donanım değişirse bu
 tablo yeniden ölçülüp güncellenir.
 
@@ -18,36 +18,25 @@ tablo yeniden ölçülüp güncellenir.
 İşlemci sırası (aynı yük): MAC > HAVVA ≈ UMIT > EMRELİC > KASA ≈ LAB. RAM sırası: HAVVA > KASA ≈
 UMIT > EMRELİC > LAB.
 
-## Roller (2 Aralık 2026)
+## Roller (Emre, 4 Aralık 2026 — az makine, dağılma yok)
 
-| Rol | Makine | Neden |
+| Rol | Makine | Not |
 |---|---|---|
-| Genel koordinasyon + izleme + **tam KOŞU** (motor + dolgu) + motor geliştirme | MAC | MACBOOK AIR 29 KASIM oturumu genel koordinatördür. Koşu yalnız prizde ve kapak açıkken; koşu sürerken yan işler ≤3 GB. Eski "koşu yalnız HAVVA" kuralının yerini aldı |
-| Yedek koşu/ölçüm + iniş + post-it dağıtıcı ve yürütücü | HAVVA | MAC çalışamazken koşuyu devralır. İnişin push'unu kendisi yapar (üretilmiş `data/*.js` koşu makinesinindir); kapıya girmeden KASA'dan sıra alır. Eczane makinesi: mesaide hafif, 19:00 sonrası tam kaynak |
-| Push kapısı + `main` birleştirme + yayın + bulut dalları | KASA | `main`e tek yol tek makinede (kilit yalnız kendi makinesini görür). Sürekli açık, sabit. İçerik yazmaz. Eczasist işiyle makineyi paylaşır: atlas dalları kapıya sırayla girer |
-| Araştırma + yazma — ana hat | EMRELİC | kısıtsız. Kronoloji, esklav doğrulama, kaynakça. Araştıran yazar: kaynağın inceliği el değiştirirken kaybolmaz |
-| Eczane ana makinesi; atlas'ta yalnız mesai dışı hafif araştırma/yazma | UMIT | SQL Server burada: mesaide atlas işi yok/≤%25; mesai bitince tam kaynak. Denetle/paketle/kapı KASA'da |
-| Bağımsız denetleme + Emre'nin mesai ekranı | LAB | yazandan bağımsız göz: dal diff'i okuma (Değişmez 2, gün, kaynak, künye) ve yayın sonrası sitede kronoloji↔harita bakışı (kullanıcı bakışı). Ağır betik koşturmaz |
+| **Koşu** (motor + dolgu) + **koordinasyon** | MAC | koordinatör: "MACAIR 4 KASIM KOORDINATÖR OTURUMU". Koşu yalnız prizde ve kapak açıkken; koşu varken yan iş ≤3 GB. Üretilmiş `data/*.js` koşu makinesinindir |
+| **Tek yazıcı** (araştırma, veri, kod, post-it) | HAVVA | eczane makinesi: mesaide hafif, 19:00 sonrası tam kaynak. Dalda commit'ler, `origin`e iter |
+| **Push kapısı + `main` birleştirme** + yayın + bulut dalları | KASA | `main`e tek yol. İçerik yazmaz. Eczasist işiyle makineyi paylaşır. `D:\atlas` (`C:\atlas` ona bağlantı) |
+| **Yalnız bakış** (kullanıcı gözü) | LAB | iş üretmez |
+| **Devre dışı** | UMIT, EMRELİC | yeni iş verilmez; origin'deki dalları KASA kapısı değerlendirir, yerel işleri silinmez |
 
-**Bildirim rutini:** dallar kapıya (KASA) sormadan yönlendirilir; `BORÇ:` / `ÇELİŞKİ:` mesajları MAC
-oturumuna gider (`CLAUDE.md` genel çalışma kuralı, `BORC-DEFTERI.md`, `CELISKI-DEFTERI.md`).
-
-**Kullanıcı bakışı:** mesaide LAB ekranı, evde EMRELİC.
-**Post-it oturumları:** HAVVA'da dağıtılır ve yürütülür (2 Aralık); araştırma + yazma makineleri (EMRELİC, UMIT mesai dışı) de açabilir. Notu
-alan oturum düzeltmeyi dalda commit'ler, `origin`e iter, KASA birleştirir.
-**Post-it dağıtıcısı (13 Kasım 2026'da EMRELİC'teydi; 2 Aralık 2026'dan beri HAVVA — çalışma biçimi aynı):** tek bir dağıtıcı oturum
-`py arac/not.py sahipsiz-bekle` ile (arka planda, 3-5 dk'da bir yalnız GitHub'a bakar, model
-çalışmaz) yeni sahipsiz notu bekler; bulunca `/postit <no>` için yeni oturum açar — **aynı anda en
-çok 1 post-it oturumu**, motor/geometri notu Opus, öteki Sonnet. Oturum "yazma-makinesi kipi"nde
-denetle/paketle/damga/kapı koşturmaz; düzeltmeyi `postit-<no>` dalına iter ve KASA'ya bildirir
-(`.claude/skills/postit/SKILL.md` 0. adım). Dizüstü kapağı kapalıyken uyumaz (Emre ayarladı).
+**Bildirim rutini:** dallar kapıya (KASA) bildirilir; `BORÇ:` / `ÇELİŞKİ:` mesajları MACAIR koordinatör
+oturumuna gider. **Post-it:** HAVVA'da dağıtılır ve yürütülür; aynı anda en çok 1 post-it oturumu
+(`.claude/skills/postit/SKILL.md` 0. adım).
 
 ## Komuta zinciri ve haberleşme
 
-MAC'in günlük koordinasyon oturumu (MACBOOK AIR 29 KASIM; genel koordinatör, 2 Aralık 2026'dan beri; öncesi KASA) → her makinenin günlük oturumu
-("<MAKİNE> 13 KASIM" gibi; o makinenin koordinatörü) → o makinedeki öteki oturumlar.
-Haberleşme: Remote Control üzerinden `SendMessage`. Her makinede `\Claude-RC-Bekci` görevi
-(`C:\eczane-rc\`) Remote Control döngüsünü ayakta tutar — **kapatılmaz**.
+MACAIR koordinatör oturumu → her makinenin günlük oturumu ("<MAKİNE> 4 KASIM OTURUMU") → o makinedeki
+öteki oturumlar. Haberleşme: Remote Control üzerinden `SendMessage`. Her makinede `\Claude-RC-Bekci`
+görevi (`C:\eczane-rc\`) Remote Control döngüsünü ayakta tutar — **kapatılmaz**.
 
 ## Emekli sistemler (Emre, 13 Kasım 2026)
 

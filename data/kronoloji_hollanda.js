@@ -76,7 +76,7 @@ window.KRONOLOJI_HOLLANDA = [
 
 { kimlik:"m-011709", odak_yer:["Amsterdam"], t:"1581-07-26", b:"Feragat Bildirisi — kralın azledilmesi", tur:"anayasa", onem:5, dunya:4, kapsam:"ic", etiket:["anayasa","isyan","darbe-siyasi","konu-isyan","konu-darbe","konu-islahat","konu-hukuk"], yer_id:"",
   d:"Genel Meclis, II. Felipe'yi hükümdarlıktan azlettiğini ilan etti: bir hükümdar tebaasına karşı yükümlülüklerini çiğnerse tebaanın onu görevden alma hakkı vardır. Bir halkın kralını hukukî gerekçeyle azlettiği bu metin, Avrupa siyasî düşüncesinde bir ilktir.",
-  kaynak:"bulunamadı — okunan kaynaklarda GÜN doğrulanmadı · Dikkat: yer_id BOŞ: Lahey (Den Haag) yerleşim listesinde YOK, oysa Genel Meclis'in merkezidir (ölçüldü)" },
+  kaynak:"P. J. Blok, History of the People of the Netherlands, cilt 3 (Ingilizce ceviri, 1898-1912); https://archive.org/stream/historyofpeopleo03blok/historyofpeopleo03blok_djvu.txt — Filip II'nin tahttan indirilmesi karari 22 Temmuz 1581'de alindi, 'dort gun sonra' (26 Temmuz) Lahey'de Genel Meclis toplantisinda ilan edildi — 26 Temmuz teyit" },
 
 { kimlik:"m-011751", t:"1585-08-17", b:"Anvers'in düşüşü ve kuzeye göç", tur:"toprak-kayip", onem:5, dunya:3, kapsam:"dis", etiket:["askeri","ekonomi","sosyal","konu-askeri","konu-ekonomi","konu-sosyal","konu-demografi"], yer_id:"Anvers (Antwerpen)",
   gun:"17 Ağustos 1585 Gregoryen",
@@ -205,12 +205,12 @@ window.KRONOLOJI_HOLLANDA = [
 { kimlik:"m-012698", t:"1667-06-19", b:"Medway baskını — Thames'te Hollanda donanması", tur:"savas", onem:4, dunya:3, kapsam:"dis", etiket:["askeri","konu-askeri"], yer_id:"", odak_yer:["Londra","Dover"],
   gun:"19 Haziran 1667 Gregoryen",
   d:"De Ruyter'in filosu Medway nehrini çıkıp İngiliz donanmasını demirlediği yerde yaktı ve amiral gemisini çekip götürdü. İngiliz tarihinde donanmanın yaşadığı en ağır aşağılanma, Hollanda tarihinde deniz gücünün zirvesidir.",
-  kaynak:"bulunamadı — GÜN DOĞRULANMADI" },
+  kaynak:"P. J. Blok, History of the People of the Netherlands, cilt 4 (Ingilizce ceviri, 1898-1912); https://archive.org/stream/historyofpeopleo04blok/historyofpeopleo04blok_djvu.txt — Hollanda filosu 14 Haziran'da yola cikti, 17'sinde Thames agzinda; 19 sabahi nehre girildi, 20'sinde Medway'e (Sheerness) girildi, 22'sinde Chatham ilerlemesi, Royal Charles ele gecirildi (1667) — 19 Haziran teyit" },
 
 { kimlik:"m-012735", t:"1672-01-01", b:"Rampjaar — Felaket Yılı", tur:"kriz", onem:5, dunya:3, kapsam:"ic", etiket:["askeri","isyan","kriz","konu-askeri","konu-siyasi","konu-isyan"], yer_id:"", kapsam_genis:true,
   odak_yer:["Amsterdam","Utrecht","Nijmegen","Groningen"],
   d:"Fransa, İngiltere ve iki piskoposluk aynı anda saldırdı; kara ordusu çöktü, vilâyetlerin yarısı işgal edildi. Hollandalıların kendi deyişiyle halk çılgın, hükûmet çaresiz, ülke kurtarılamazdı; su hattı açılarak toprak bilerek sular altında bırakıldı. Kardeşler De Witt linç edildi ve III. William iktidara geldi.",
-  kaynak:"bulunamadı — GÜN DOĞRULANMADI; okunan akademik kaynaklarda doğrulanmadı" },
+  kaynak:"P. J. Blok, History of the People of the Netherlands, cilt 4 (Ingilizce ceviri, 1898-1912); https://archive.org/stream/historyofpeopleo04blok/historyofpeopleo04blok_djvu.txt — Mart-Nisan 1672: XIV. Louis 6 Nisan 1672'de Cumhuriyet'e savas ilan etti, 1672 Felaket Yili baslangici — yalniz yil teyit" },
 
 { kimlik:"m-012768", t:"1676-01-01", b:"Leeuwenhoek ve mikroskobik canlıların keşfi", tur:"kultur", onem:4, dunya:4, ic_not_dunya:"KRON-DUNYA-BOLGE-1109: 5→4 — bilimsel keşif — önemli ama çağ açan 5 değil", kapsam:"ic", etiket:["bilim","teknoloji","konu-bilim","konu-kultur","konu-kesif"], yer_id:"", odak_yer:"Rotterdam",
   d:"Delft'li bez tüccarı Antoni van Leeuwenhoek, kendi yaptığı tek mercekli aletlerle serbest yaşayan mikroorganizmaları, mantar hiflerini, alyuvarları, kılcal dolaşımı, ağız bakterilerini ve spermatozoayı ilk kez belgeledi. Bulgularını Londra'daki Royal Society'ye iki yüzden fazla mektupla bildirdi; mikrobiyoloji Delft'in optik ve zanaat kültüründen doğdu.",
@@ -224,7 +224,7 @@ window.KRONOLOJI_HOLLANDA = [
 { kimlik:"m-012926", odak_yer:["Amsterdam"], t:"1688-11-15", b:"III. William'ın İngiltere'ye çıkması — Şanlı İhtilâl", tur:"hanedan", onem:5, dunya:4, kapsam:"dis", etiket:["askeri","hanedan","diplomasi","konu-askeri","konu-diplomasi","konu-isyan","konu-hanedan"], yer_id:"",
   ic_not_ham_gun:"GREGORYEN 15 Kasım 1688 (CLAUDE.md Takvim, Emre 4 Kasım 2026; UMIT EK-julyen-oneri) — kaynak günü 5 Kasım 1688 Jülyen/eski üslup · eski not: 5 Kasım 1688 JÜLYEN (Torbay çıkarması, İngiliz takvimi) = 15 Kasım 1688 Gregoryen (Hollanda takvimi)", gun:"15 Kasım 1688 (Jülyen takvimiyle 5 Kasım 1688)",
   d:"Hollanda stadhouder'i William, Genel Meclis'in donattığı bir donanmayla İngiltere'ye çıktı ve tacı aldı. İki deniz gücü aynı hükümdarda birleşti; Fransa'ya karşı ittifak kuruldu, ama uzun vadede deniz ticaretinin ağırlığı Londra'ya kaydı — Hollanda için zafer ve gerileyişin başlangıcı aynı olaydır.",
-  kaynak:"bulunamadı — GÜN DOĞRULANMADI" },
+  kaynak:"P. J. Blok, History of the People of the Netherlands, cilt 4 (Ingilizce ceviri, 1898-1912); https://archive.org/stream/historyofpeopleo04blok/historyofpeopleo04blok_djvu.txt — Orange Prensi 11 Kasim'da Brielle'den denize acildi ve 'on the 14th' Torbay'e cikti (Blok: 14 Kasim)" },
 
 // IV. GERİLEME, CUMHURİYETİN SONU VE KRALLIK (1700-1830)
 
@@ -235,7 +235,7 @@ window.KRONOLOJI_HOLLANDA = [
 
 { kimlik:"m-014255", t:"1795-01-19", b:"Batavya Cumhuriyeti — Fransız işgali ve eski düzenin sonu", tur:"son", onem:5, dunya:3, kapsam:"ic", etiket:["anayasa","isyan","konu-siyasi","konu-isyan","konu-islahat","konu-hukuk"], yer_id:"Amsterdam",
   d:"Fransız orduları donmuş nehirleri geçerek ülkeyi işgal etti; stadhouder İngiltere'ye kaçtı ve Birleşik Provinsler sona erdi. Yerine kurulan Batavya Cumhuriyeti, 1579 Utrecht Birliği'nin iki yüz on altı yıllık düzenini kaldırıp merkezî bir üniter devlet kurdu.",
-  kaynak:"bulunamadı — GÜN DOĞRULANMADI" },
+  kaynak:"P. J. Blok, History of the People of the Netherlands, cilt 5 (Ingilizce ceviri, 1898-1912); https://archive.org/stream/historyofpeopleo05blok/historyofpeopleo05blok_djvu.txt — 'with the departure of the stadtholder in the evening of January 18, 1795, the old republic ceased to exist' (Blok: 18 Ocak 1795 aksami)" },
 
 { kimlik:"m-014387", t:"1799-12-31", b:"VOC'nin tasfiyesi", tur:"son", onem:4, dunya:3, kapsam:"dis", etiket:["ekonomi","konu-siyasi","konu-ekonomi"], yer_id:"Amsterdam",
   d:"Borç batağındaki şirketin imtiyazı yenilenmedi ve varlıkları devlete geçti. İki yüz yıl dünyanın en büyük ticaret şirketi olan VOC böylece sona erdi; sömürgeler doğrudan devlet idaresine girdi.",

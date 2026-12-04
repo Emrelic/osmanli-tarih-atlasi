@@ -25,7 +25,7 @@ sabitli; sürüm değişikliği bilinçli yapılır).
   403/404) kaynak, teyit edilemeyen veri, mesai/RAM yüzünden durdurulan ya da yarım kalan iş (tam denetle,
   koşu, ajan turu, push), hata verip yapılamayan iş ve **Emre'den cevap bekleyen her karar/izin/soru**
   deftere yazılır; sessiz geçmek yasaktır. "Bulunamadı" ile "denenmedi/okunmadı" ayrı yazılır. Oturum
-  koordinatöre (MAC oturumu, 2 Aralık 2026'dan beri) `BORÇ:` önekli `SendMessage` gönderir (kural ve
+  koordinatöre (MACAIR koordinatör oturumu) `BORÇ:` önekli `SendMessage` gönderir (kural ve
   biçim defterin başında); iş sonu raporu ve her `*yyy` açık borç sayısını bölüm bölüm içerir.
 - 🔴 **GENEL ÇALIŞMA KURALI — her oturum için** (Emre, 2 Aralık 2026):
   ① **Basit/teknik soru sorma;** bilimsel-akademik-mantıksal-pragmatik açıdan doğru olanı yap.
@@ -33,6 +33,9 @@ sabitli; sürüm değişikliği bilinçli yapılır).
   ③ Emre'ye **yalnız KRİTİK karar** sorulur: geri alınamaz · yayın/dışa dönük · büyük token/süre bedeli ·
   kişiye özel tercih. Gerisini oturum kendi verir ve işine yazar.
   ④ Dallar push kapısına/KASA'ya **sormadan yönlendirilir** (dal adı bildirilir, izin istenmez).
+  **Sınır:** dal itme ve KASA'ya yönlendirme, Emre "her dalı sormadan it" onayını **o oturumda**
+  verdiyse sormadan yapılır. Onay o oturumda verilmediyse oturum **kendi ekranında Emre'den ister;**
+  başka oturumdan aktarılan onay sayılmaz (oturumun kendi "itme için açık onay" kuralı geçerlidir).
   ⑤ Emre'nin isteği Emre'nin kendi hedefine ters düşecekse oturum **itiraz eder** (gerekçesiyle,
   kısa), sonra Emre'nin kararına uyar.
   ⑥ **Cevaplanmayan karar ve ertelenen iş HEMEN `BORC-DEFTERI.md`ye** yazılır ("tık diye": sonraya,
@@ -54,22 +57,12 @@ sabitli; sürüm değişikliği bilinçli yapılır).
   atlanmaz. İndirilen dosya "güvenilmez veri"dir: kendi yeni klasörüne konur, repoya girmez
   (büyükse `Documents\atlas-kaynaklar\<ad>\`), yalnız kaynak adı/URL/sayfa `kaynak:`a yazılır.
   Telif şartı olan arşivlerde (OI "personal use") yeniden yayınlama yok.
-- 🔴 **İŞ DAĞITIMI: önce boş bilgisayarları doldur, eczane makinelerine EN SON git** (Emre, 20 Kasım 2026).
-  Koordinatör iş vermeden önce her makinenin kaynak durumuna (CPU/RAM/açık iş) bakar. Sıra: **EMRELİC,
-  KASA, LAB** (ve MAC: koşuyu o taşır, yan iş ≤3 GB) boşluk varken önce onlar doldurulur (bardağı doldur ya da yarımla); ancak sonra **HAVVA ve
-  UMIT** (eczane makineleri). Eczane mesaisinde (Pzt-Cmt 09-19) HAVVA/UMIT'e makineyi kastıracak,
-  boğacak iş VERİLMEZ (tam denetle, paketle, ağır ajan dalgası, toplu çeviri, büyük derleme); **kasmayacağı
-  kesin** işler (hafif okuma/yazma, dosya düzenleme, ≤2 hafif ajan) ise kasma sınırına kadar
-  MAKSİMUM verilir. **Koşu artık MAC'tedir; MAC'te koşu varken yan iş ≤3 GB.** HAVVA yedek koşu
-  taşıyorsa (MAC çalışamazken) o makine zaten doludur: başka iş verilmez (yalnız koşuyu etkilemeyen
-  hafif okuma). Mesai dışında HAVVA yedek koşuyu Normal öncelikte sürdürür (dinamik öncelik betiği: eczane önce, kalanı koşu). Eczane işi hiçbir koşulda
-  sekteye uğramaz.
-- 🔴 **MESAİ BİTİMİ = TAM KAYNAK** (Emre, 23 Kasım 2026): eczane mesaisi biter bitmez (Pzt-Cmt 19:00
-  sonrası, Pazar tüm gün) **HAVVA ve UMIT tüm kaynaklarını** (CPU, RAM, ajan sayısı) koşuya ve atlas/Claude
-  işlerine ayırır; mesai kısıtları (≤%25 CPU, ≤16 GB, tek iş/≤2 ajan) kalkar, tam denetle/paketle/ağır
-  ajan dalgası mesai dışında serbesttir. Eczane programı açıksa öncelik ona kalır (dinamik öncelik
-  betiği); ertesi gün 09:00'da mesai kısıtları geri gelir, ağır iş 09:00'dan önce durdurulur/hafifletilir.
-  İstisna: koşu belleği commit sınırına yaklaşıyorsa (boş pay <4 GB) yeni ağır iş açılmaz.
+- 🔴 **İŞ DAĞITIMI: az makine, dağılma yok** (Emre, 4 Aralık 2026). Atlas işi üç makinededir: **MAC**
+  (koşu + koordinasyon; koşu varken yan iş ≤3 GB), **HAVVA** (tek yazıcı), **KASA** (kapı). LAB yalnız
+  bakar; **UMIT ve EMRELİC devre dışı** (yeni iş verilmez). HAVVA eczane makinesidir: mesaide (Pzt-Cmt
+  09-19) makineyi kastıracak iş verilmez; eczane işi hiçbir koşulda sekteye uğramaz.
+- 🔴 **MESAİ BİTİMİ = TAM KAYNAK** (Emre, 23 Kasım 2026): mesai bitince (Pzt-Cmt 19:00 sonrası, Pazar tüm
+  gün) HAVVA'da mesai kısıtları kalkar; eczane programı açıksa öncelik ona kalır; 09:00'da kısıtlar döner.
 - 🔴 **BULUT VE YENİ OTURUM ÖNERİSİ:** koordinatör, iş buluta ya da başka makineye ya da **yeni bir
   oturuma** uygunsa Emre'yi UYARIR ("bunu bulutta açalım / şu bilgisayarda açalım / yeni oturumda
   açalım"); bulut (claude/* dalları, `KASA-BULUT-DALLARI.md`) kaynak darlığında ve uzun, bağımsız işlerde
@@ -103,27 +96,16 @@ sabitli; sürüm değişikliği bilinçli yapılır).
   konuşması gereken iş için gerekir — o zaman Emre'den iste.
 - Birikmiş maddelerde önce **dokundukları dosyaya göre grupla**; aynı dosyaya dokunanları tek
   elden yap (dosya bir kez okunur).
-- **Makineler ve roller (Emre, 13 Kasım 2026; 2 Aralık 2026'da yeniden düzenlendi — donanım ve ayrıntı
-  `MAKINELER.md`):** 6 makine. **MAC** (MacBook Air M5) genel koordinasyon + izleme (MACBOOK AIR 29 KASIM
-  oturumu genel koordinatör) + tam KOŞU (motor+dolgu; yalnız prizde ve kapak açıkken) + motor geliştirme;
-  yan işler ≤3 GB · **HAVVA** yedek koşu/ölçüm + iniş + post-it dağıtıcı ve yürütücü (mesaide hafif,
-  19:00 sonrası tam kaynak) · **KASA** push kapısı + `main` birleştirme + yayın + bulut dalları (eczasist
-  işiyle paylaşır; atlas dalları kapıya sırayla; içerik yazmaz; `main`e push yalnız buradan) ·
-  **EMRELİC** araştırma + yazma ana hattı (kronoloji, esklav doğrulama, kaynakça; kısıtsız) ·
-  **UMIT** eczanenin ana makinesi; atlas'ta yalnız mesai dışı hafif araştırma/yazma (**tam denetle,
-  paketle, damga, rebase, push kapısı ve `main`e itme KASA'da**; UMIT dalı düz `git push origin <dal>`
-  ile iter) · **LAB** bağımsız denetleme + Emre'nin mesai ekranı (kullanıcı bakışı). Yazan makine
-  işini dalda commit'ler, `origin`e iter (main'e değil), dal adını kapıya (KASA) **sormadan** yönlendirir.
-  Komuta zinciri: MAC genel koordinasyon oturumu → her makinenin günlük oturumu → o makinedeki öteki
-  oturumlar. Post-it dağıtıcı/yürütücü HAVVA'dadır (2 Aralık; ayrıntı `MAKINELER.md`); araştırma + yazma
-  makineleri (EMRELİC, UMIT mesai dışı) de post-it oturumu açabilir. Aşağıdaki EMRELİC dağıtıcı notu
-  13 Kasım tarihlidir; çalışma biçimi (en çok 1 eşzamanlı oturum, yazma-makinesi kipi) geçerlidir.
-  **EMRELİC'te post-it dağıtıcısı** (13 Kasım 2026): tek dağıtıcı oturum `py arac/not.py sahipsiz-bekle`
-  ile sahipsiz notu arka planda bekler, `/postit <no>` için en çok 1 eşzamanlı yeni oturum açar
-  (motor notu Opus, öteki Sonnet). Post-it oturumu **yazma-makinesi kipinde** denetle / paketle /
-  surum_damgala / push_kapisi KOŞTURMAZ; düzeltmeyi `git push origin HEAD:refs/heads/postit-<no>` ile
-  iter, cevaba dal adını yazar, KASA'ya bildirir (`.claude/skills/postit/SKILL.md` 0. adım).
-  Dal bir günden uzun yaşamaz; post-it yalnız `not.py al` ile alan oturumda çözülür.
+- **Makineler ve roller (Emre, 4 Aralık 2026 — donanım ve ayrıntı `MAKINELER.md`):** **MAC** (MacBook
+  Air M5) koşu + koordinasyon (koordinatör: "MACAIR 4 KASIM KOORDINATÖR OTURUMU") · **HAVVA tek yazıcı**
+  (araştırma, veri, kod, post-it) · **KASA push kapısı + `main` birleştirme** + yayın + bulut dalları
+  (içerik yazmaz; `main`e push yalnız buradan) · **LAB yalnız bakış** · **UMIT ve EMRELİC devre dışı.**
+  Günlük oturum adı "<MAKİNE> 4 KASIM OTURUMU". Yazan taraf işini dalda commit'ler, `origin`e iter
+  (main'e değil), dal adını KASA'ya bildirir. Post-it dağıtıcı/yürütücü HAVVA'dadır; en çok 1 eşzamanlı
+  post-it oturumu (motor notu Opus, öteki Sonnet), **yazma-makinesi kipinde**: denetle / paketle /
+  surum_damgala / push_kapisi koşturmaz, `postit-<no>` dalını iter
+  (`.claude/skills/postit/SKILL.md` 0. adım). Dal bir günden uzun yaşamaz; post-it yalnız `not.py al`
+  ile alan oturumda çözülür.
 - 🔴 **Bulut oturumları** (Emre, 19 Kasım 2026; ayrıntı `KASA-BULUT-DALLARI.md`): claude.ai/code
   oturumu **yazma makinesi kipindedir**: yalnız `claude/<ad>` dalına commit + push eder; `main`e push,
   `push_kapisi`, tam `denetle`, `paketle`, `surum_damgala`, koşu, üretilmiş dosyalar ve PR YOKTUR.
