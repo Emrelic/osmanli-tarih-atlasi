@@ -234,7 +234,8 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 | C-HAVVA-1205b | 05.12 | HAVVA 4 KASIM | **Kronoloji kalanı 142 açık kayıt** (çapraz sorgu 39, Değişmez 2 taraması 103); Kırım/Kefe, Ukrayna (Ebedî Barış) açık; Teselya incelenmedi; Musul/Çankırı/Kordofan TDV 403 yüzünden dal atfıyla uygulandı, yeniden açılmadı. | Kaynaklı tur | AÇIK |
 | C-HAVVA-1205c | 05.12 | HAVVA 4 KASIM | **UMIT notları:** 2s_belirsiz 36 açık; 2t_lab 9 açık; üçlü 17 karar/araştırma; Mehdî/Kordofan 1882-09 ↔ Ubeyyid maddesi 1883-01-19 (TDV sudan ↔ muhammed-ahmed-el-mehdi, hakem gerek). | Kaynaklı tur | AÇIK |
 | C-HAVVA-1205d | 05.12 | HAVVA 4 KASIM | **5 yeni dil:** teyitsiz bulgular ve 'tek kural' isteyenler uygulanmadı (ku 10, sq 10, bs 3/9/10); dil başına 392 bayat + 50 eksik (UMIT raporu, yeniden ölçülmedi). | Çeviri turu | AÇIK |
-| C-HAVVA-1205e | 05.12 | HAVVA 4 KASIM | **Başlanmayan:** #132 (Emre 10.11 'derin araştır'), #208–#213 (post-it oturumu gerekir), #207 (Opus), olay/tablo-1016 A1 aracı, #187/#188/#198 (EMRELİC bıraktı). #175 motor yaması Mac'e ait. #133'ün Venedik günleri main verisinde görülüyor. | Post-it oturumu / koordinatör | AÇIK |
+| C-HAVVA-1205e | 05.12 | HAVVA 4 KASIM | **Başlanmayan:** #132 (Emre 10.11 'derin araştır'), #209–#213 (post-it oturumu gerekir; #208 açıldı), #207 (Opus), olay/tablo-1016 A1 aracı, #187/#188/#198 (EMRELİC bıraktı). #175 motor yaması Mac'e ait. #133'ün Venedik günleri main verisinde görülüyor. | Post-it oturumu / koordinatör | AÇIK |
+| C-HAVVA-1205f | 05.12 | HAVVA 4 KASIM (#208 oturumunun raporu) | **postit-208 aa5376449:** Tanis MÖ 944–524 ve Herakleopolis MÖ 2054–524 beyanlı `__BOSLUK__`, kaynak ARANMADI. MÖ 524–30 Mısır zinciri Memphis kaydından devralındı (beyanlı yaklaşıklık). Yalnız degismez1b koştu (beyansız 0), tam denetle yok. | Kaynaklı tur / KASA kapısı | AÇIK |
 
 ## D. HATA VEREN · YAPILAMAYAN · ŞÜPHELİ/TEYİTSİZ
 
