@@ -950,7 +950,7 @@ window.CEVIRI_DIZIN = {
   "ku": [
    [
     "ceviri_ku_arayuz.js",
-    "53967311"
+    "d59f0e76"
    ],
    [
     "ceviri_ku_devlet.js",
@@ -958,23 +958,23 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_ku_olay_01.js",
-    "e817919e"
+    "b1f33167"
    ],
    [
     "ceviri_ku_olay_02.js",
-    "eaade1d0"
+    "fcce7354"
    ],
    [
     "ceviri_ku_olay_03.js",
-    "6ae5ddae"
+    "ec16eaa6"
    ],
    [
     "ceviri_ku_olay_04.js",
-    "590827e1"
+    "af5bb03f"
    ],
    [
     "ceviri_ku_olay_05.js",
-    "72d1dd42"
+    "8c1bb27e"
    ],
    [
     "ceviri_ku_olay_06.js",
