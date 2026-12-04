@@ -169,6 +169,9 @@ SAYAC = {"duvar_kesilen_km2": 0.0, "duvar_gecen_n": 0, "duvar_gecen_km2": 0.0,
          # DOLGU-PAYLASIM-1130: kesit sonu dolgu × dolgu denetimi (kabul: 0) — iki parçanın ortak alanı
          # ≥ 1 km² VE 1,5×SADE_TOL içe tamponlandıktan sonra da kalıyorsa (sadeleştirme kırıntısı değil).
          "cakisma_n": 0, "cakisma_km2": 0.0,
+         # DOLGU-HAYALET-1204: `_paylas_hucre` kırpmasında GEOS'un kıymık yüz parçasından yüzün DIŞINA
+         # ürettiği hayalet parça (onarıldı) — sayı ve km².
+         "hayalet_n": 0, "hayalet_km2": 0.0,
          # DOLGU-OLCUM-1202: düzeltme ④'ün gerçek veride ilk ölçümü — `_paylas_hucre`ye giren yüz sayısı ve
          # hücrelerin kaçı ① sahibine (sürtünmeli ızgara), kaçı ② EN YAKIN aday gövdeye gitti. Kesit
          # raporuyla taşınır ⇒ ısıtma işçisinin hesapladığı ve önbellekten gelen kesit de sayılır.
@@ -1108,8 +1111,10 @@ def _yol_devlet(govdeler, ham, rapor, kara_oz, r_km, g_agac, g_liste):
                      for j in _cevre),
             _ctx_oz(kim, [govdeler[j][0] for j in _cevre], g, [govdeler[j] for j in kt]))
         anlar.append(an)
-        deger = _DEVLET_ONB.get(an)
-        if deger is not None:
+        deger = None if _AKTIF.get("onb_atla") else _DEVLET_ONB.get(an)
+        if _AKTIF.get("onb_atla"):
+            var = False                     # DOLGU-HAYALET-1204: çakışmalı kesit — ezber/önbellek okunmaz
+        elif deger is not None:
             _DEVLET_ONB.move_to_end(an)
             ILERLEME["devlet_bellek"] += 1
             var = True
@@ -1488,6 +1493,7 @@ def _delik_talebi(g, engel_govde, sayac=False):
 # ═══════════════════════════════════════════════════════════════════════════
 _YUZ_TOL = 1e-10            # derece² (~1 m²): bundan küçük yüz kayan nokta artığıdır, bölünmez
 _KIRP_PAY = 0.01            # derece: aday talebi t kutusunun bu kadar dışından kırpılır (DOLGU-HIZ-1202)
+_CAKISMALI_YENIDEN = os.environ.get("DOLGU_CAKISMALI_YENIDEN") == "1"   # DOLGU-HAYALET-1204 (kesit_dolgu)
 _KIRP_ACIK = os.environ.get("DOLGU_ADAY_KIRP") == "1"   # varsayılan KAPALI: çıktıyı değiştirdi (02.12 HAVVA)
 _ADAY_DELIK = {}            # kesit başına aday delik talebi ezberi {"agac": g_agac, j: parça} (DOLGU-HIZ-1202)
 _RIO_ENV = []               # süreç başına TEK rasterio ortamı (DOLGU-HIZ-1202: defenv 23.094 kez kuruluyordu)
@@ -1639,6 +1645,26 @@ def _paylas_hucre(alan, adaylar, govdeler):
         u = shapely.transform(unary_union(hs),
                               lambda c: np.column_stack((x0 + c[:, 0] * ad, y0 + c[:, 1] * ad)))
         par = _poli(u.intersection(alan))
+        # DOLGU-HAYALET-1204 (Mac koşusu 03.12, dolgu çıkış 6: tikal-mutul × yaxchilan, 0420–0504, 6 kesit,
+        # 94,8 km²): yüz, alanı ~1e-17 derece² olan KIYMIK parçalar taşıyabiliyor (yüz bölmesinin artığı);
+        # GEOS `u ∩ yüz` kıymığın yanında yüzün DIŞINA 0,0175 derece²lik hayalet parça üretti — komşunun
+        # payına bindi. Çare yalnız kıymık VARSA ve kıymıksız kesişim FARKLIYSA devreye girer ⇒ kıymıksız
+        # yüzlerde ve hayaletsiz kesişimlerde çıktı BİT BİT AYNI (önbellek geçerli kalır).
+        if not par.is_empty and alan.geom_type == "MultiPolygon":
+            _kiy = [p for p in alan.geoms if p.area <= _YUZ_TOL]
+            if _kiy:
+                try:
+                    _a2 = [p for p in alan.geoms if p.area > _YUZ_TOL]
+                    par2 = _poli(u.intersection(MultiPolygon(_a2))) if _a2 else Polygon()
+                    _fark = par.area - par2.area
+                    if abs(_fark) > _YUZ_TOL:
+                        if _r is not None:          # kesit raporuyla taşınır (işçi + önbellek de sayılır)
+                            _r["hayalet_n"] = _r.get("hayalet_n", 0) + 1
+                            _r["hayalet_km2"] = _r.get("hayalet_km2", 0.0) + _km2(par) - (
+                                _km2(par2) if not par2.is_empty else 0.0)
+                        par = par2
+                except Exception:
+                    _yut("paylasim:hayalet_onarim (onarılmadı)")
         if not par.is_empty:
             out[v] = par
     return out
@@ -1727,11 +1753,21 @@ def kesit_dolgu(govdeler, kara=None, kara_hazir=None, r_km=None, izgara=None, du
         "|".join("%s=%s" % (k, _oz(v)) for k, v in sorted((duvar or {}).items())))
     _yerel_baglam(_kara_oz, r_km)
     _var, _deger = _ONB.oku("dolgu2_kesit", _kesit_an)
+    _AKTIF["onb_atla"] = False
     if _var:
         _c = _kesit_coz(_deger)
         if _c is not None:
-            ILERLEME["kesit_disk"] += 1
-            return _c
+            # DOLGU-HAYALET-1204: önbellekteki kesit ÇAKIŞMALIYSA (kabul dışı sonuç) ve
+            # DOLGU_CAKISMALI_YENIDEN=1 ise kesit — devlet ezberi ve devlet önbelleği OKUNMADAN — yeniden
+            # hesaplanır ve kayıtların üstüne yazılır. Çakışmasız kesitlere dokunmaz (bit bit aynı kalır).
+            if _CAKISMALI_YENIDEN and (_c[1] or {}).get("cakisma_n", 0) > 0:
+                ILERLEME["kesit_yeniden"] = ILERLEME.get("kesit_yeniden", 0) + 1
+                print("      [DOLGU YENİDEN] %s: önbellekteki kesit çakışmalı (%d çift) → yeniden hesap" % (
+                    _AKTIF.get("tarih", "?"), _c[1]["cakisma_n"]), flush=True)
+                _AKTIF["onb_atla"] = True
+            else:
+                ILERLEME["kesit_disk"] += 1
+                return _c
 
     # 🔴 `a_hep` (bütün dünyanın o günkü sahipli toprağı) ARTIK TEK PARÇA
     #    OLARAK KULLANILMIYOR — ve sebebi ölçüldü, tahmin edilmedi:
@@ -2157,7 +2193,7 @@ def _kesit_dongusu(araliklar, kara, cikti, tarihler, ufuk_gun, baglam_fn, ilerle
         SAYAC["duvar_gecen_km2"] += _rapor.get("duvar_gecen_km2", 0.0)
         SAYAC["cakisma_n"] += _rapor.get("cakisma_n", 0)
         SAYAC["cakisma_km2"] += _rapor.get("cakisma_km2", 0.0)
-        for _k in ("yuz_n", "hucre_sahip", "hucre_en_yakin"):
+        for _k in ("yuz_n", "hucre_sahip", "hucre_en_yakin", "hayalet_n", "hayalet_km2"):
             SAYAC[_k] += _rapor.get(_k, 0)
         bitis = tarihler[n] if n < len(tarihler) else "9999-12-31"
         yeni = []
@@ -2370,6 +2406,8 @@ def anlik_kos(dizin, cikti=None, kesit_sinir=0):
     print("  Ⓑ dolgu YÜZ BÖLME (düzeltme ④): %d yüz · hücre sahibine %d / en yakın gövdeye %d (%%%.1f)  "
           "[devlet ezberinden gelen hesaplar sayılmaz]" % (
               SAYAC["yuz_n"], _hs, _he, 100.0 * _he / max(1, _hs + _he)))
+    print("  Ⓑ dolgu HAYALET (GEOS kıymık kırpması, onarıldı): %d · %.0f km²  [ezberden gelenler sayılmaz]" % (
+        SAYAC["hayalet_n"], SAYAC["hayalet_km2"]))
     print("  Ⓑ dolgu SESSİZ YUTMA: " + (", ".join("%s=%s" % kv for kv in sorted(YUTMA.items()))
                                         if YUTMA else "0 (hiçbiri tetiklenmedi)"))
     print(hata_ozeti())
