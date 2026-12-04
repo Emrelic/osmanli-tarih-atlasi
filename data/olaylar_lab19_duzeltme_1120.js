@@ -4,7 +4,7 @@
 // Ad alanı: YALNIZ window.OLAYLAR_LAB19_DUZELTME_1120. index.html'e <script> satırı gerekir.
 // =====================================================================
 window.OLAYLAR_LAB19_DUZELTME_1120 = [
-{ t:"1814-05-01",
+{ kimlik:"m-014731", t:"1814-05-01",
   kesinlik:"ay",
   k:"kayip",
   tur:"toprak-kayip",
@@ -22,7 +22,7 @@ window.OLAYLAR_LAB19_DUZELTME_1120 = [
   ic_not_d:"LAB19 (20 Kasım 2026): gün kaynakta yok, YALNIZ AY teyitli. Nieuwpoort ADIYLA Mayıs başı tahliye yazılı değildir: s.230'da «Oostende, Diksmuide, Nieuwpoort en Yper bleven door de Franschen bezet» (Nisan ateşkesi sonrası) ve s.231'de «Het overige van ons departement werd door de Franschen ontruimd in het begin van Mei» geçer; Nieuwpoort'un Mayıs başı boşaltılması bu iki cümleden ÇIKARIMDIR. Önceki ('Şubat 1814') tarih kaynakta yok. Van Acker, Biekorf 71 (1970) s.346-349 (EMRELİC'in arşiv turu; bu oturumda ayrıca okunmadı): 18-27 Ocak 1814'te hâlâ Fransız idaresi. Yerleşim kırılma kaydı (UMIT19) aynı güne hizalıdır. Tek kaynak; 'çift teyit' yazılmaz.",
   kaynak:"Jos. De Smet, «Het einde van het Fransch bewind in West-Vlaanderen (1813-1814)», Biekorf 39 (1933), s. 225-231 (https://www.dbnl.org/tekst/_bie001193301_01/_bie001193301_01_0074.php; 20.11.2026 okundu): «Het overige van ons departement werd door de Franschen ontruimd in het begin van Mei, nog vóór den eersten vrede van Parijs (30 Mei 1814).» · hassasiyet: AY" },
 
-{ t:"1821-03-05",
+{ kimlik:"m-014877", t:"1821-03-05",
   kesinlik:"gun",
   k:"fetih",
   tur:"toprak-kazanc",
@@ -40,7 +40,7 @@ window.OLAYLAR_LAB19_DUZELTME_1120 = [
   ic_not_d:"LAB19 (20 Kasım 2026): Cailliaud'nun metni ('Le 5', ay adı yok) bağlamdan (3 Mart girişi, ertesi sayfalardaki 'Le 7 mars') 5 Mart'tır; 3 Mart Berber eyaletine GİRİŞ gününe aittir, teslim gününe değil. Önceki ortak atlas tarihi (4 Ocak 1821, Dongola maddesi) Berber'i kapsamıyordu: Merevî, Kerma, Debbe, Ebû Hamed 4 Ocak'ta kalır (Debbe ve Ebû Hamed için Cailliaud'da gün yok, bulunamadı). Cailliaud ordu hareketini ay-gün olarak yazar; yıl 1821 kitabın seferi anlatım düzeninden (Mehmed Ali'nin oğlu İsmâil'in Sennâr seferi, 1820-21) alınmıştır. TDV 'Sudan' Berber gününü vermez. Tek birincil/seyyah kaynağı; 'çift teyit' yazılmaz.",
   kaynak:"Frédéric Cailliaud, Voyage à Méroé, au fleuve Blanc, au-delà de Fâzoql..., c. II (Paris 1826-27), bölüm XXVII, s. 92-97 (archive.org b29328792_0002, 20.11.2026 okundu): «Le 3, [...] nous découvrîmes la province de Barbar : nous y entrâmes à six heures.» (s.92) · «Le mélik Nâser-A'dyn, les cheykhs, les faqyrs et les principales autorités vinrent à la rencontre d'Ismâyl pacha, le féliciter de ses succès sur les Chaykyés, et se soumettre au joug de celui qu'ils appelaient leur libérateur.» (s.97, 'Le 5' günü) · hassasiyet: GÜN" },
 
-{ t:"1918-09-23",
+{ kimlik:"m-017338", t:"1918-09-23",
   kesinlik:"gun",
   k:"kayip",
   tur:"toprak-kayip",

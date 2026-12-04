@@ -4,7 +4,7 @@
 // Ad alanı: YALNIZ window.OLAYLAR_LAB19_BOS_1119_SIBIRYA. index.html'e <script> satırı gerekir.
 // =====================================================================
 window.OLAYLAR_LAB19_BOS_1119_SIBIRYA = [
-{ t:"1709-06-29",
+{ kimlik:"m-013154", t:"1709-06-29",
   kesinlik:"gun",
   k:"kurulus",
   tur:"kurulus",
@@ -23,7 +23,7 @@ window.OLAYLAR_LAB19_BOS_1119_SIBIRYA = [
   ic_not_d:"LAB19-F2 (19 Kasım 2026): Gün Bobrov'da Jülyen: «Первое укрепление было возведено 18 июня 1709 г.»; 1582 sonrası kural gereği atlas günü Gregoryen: 18 Haziran 1709 Jülyen = 29 Haziran 1709 Gregoryen (+11 gün). Rus Çarlığı tebaası, Kuznetsk uyezdi. Bobrov listesindeki literatür sayfaları (Miller vb.) okunmadı; tek makale, ikinci bağımsız kaynak aranmadı (çift teyit yok).",
   kaynak:"Денис С. Бобров, «О роли Бийской крепости в российском колонизационном процессе на Алтае в первой половине XVIII в.», Вестник Кемеровского государственного университета 2018, № 4, s. 13 (https://sibscript.ru/jour/article/download/2566/2236; PDF metni 19.11.2026 okundu): «Первое укрепление было возведено 18 июня 1709 г., однако спустя год оно было сожжено джунгарским отрядом во главе с зайсаном Духаром» · dil: Rusça · hassasiyet: GÜN (Jülyen)" },
 
-{ t:"1710-01-01",
+{ kimlik:"m-013169", t:"1710-01-01",
   kesinlik:"yil",
   k:"savas",
   tur:"savas",
@@ -42,7 +42,7 @@ window.OLAYLAR_LAB19_BOS_1119_SIBIRYA = [
   ic_not_d:"LAB19-F2 (19 Kasım 2026): Bobrov «спустя год» (1709'dan bir yıl sonra) der; 1710 türetilmiş yıldır, gün yok (BEYANLI). Zungar (Cungar) Hanlığı tarafı kaynakta müfreze düzeyinde anılır.",
   kaynak:"Денис С. Бобров, «О роли Бийской крепости в российском колонизационном процессе на Алтае в первой половине XVIII в.», Вестник Кемеровского государственного университета 2018, № 4, s. 13 (https://sibscript.ru/jour/article/download/2566/2236; PDF metni 19.11.2026 okundu): «…спустя год оно было сожжено джунгарским отрядом во главе с зайсаном Духаром» · dil: Rusça · hassasiyet: YIL (türetilmiş: 1709+1)" },
 
-{ t:"1630-01-01",
+{ kimlik:"m-012279", t:"1630-01-01",
   kesinlik:"yil",
   k:"kurulus",
   tur:"kurulus",
@@ -60,7 +60,7 @@ window.OLAYLAR_LAB19_BOS_1119_SIBIRYA = [
   ic_not_d:"LAB19-F2 (19 Kasım 2026): Dameşek yıl verir («Илимского (1630), Киренского (1630), Братского (1631)»); gün yok. Kuran kişi bu makalede anılmıyor, yazılmadı. Tek makale, ikinci kaynak aranmadı.",
   kaynak:"Л. М. Дамешек, «Опорный край державы. К 75-летию образования Иркутской области», Известия Иркутского государственного университета, Серия «История» 2012, № 1 (2), s. 9–26 (https://izvestiahist.isu.ru/en/article/file?id=139; PDF metni 19.11.2026 okundu): «в ходе строительства Илимского (1630), Киренского (1630), Братского (1631)…» ‖ «Для подчинения тунгусов был основан Киренский острог» · dil: Rusça · hassasiyet: YIL" },
 
-{ t:"1803-01-01",
+{ kimlik:"m-014437", t:"1803-01-01",
   kesinlik:"yil",
   k:"siyaset",
   tur:"siyaset",

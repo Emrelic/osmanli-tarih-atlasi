@@ -4,7 +4,7 @@
 // Ad alanı: YALNIZ window.OLAYLAR_LAB19_BOS_1119_E. index.html'e <script> satırı gerekir.
 // =====================================================================
 window.OLAYLAR_LAB19_BOS_1119_E = [
-{ t:"1718-01-01",
+{ kimlik:"m-013274", t:"1718-01-01",
   kesinlik:"yil",
   k:"kurulus",
   tur:"kurulus",
@@ -22,7 +22,7 @@ window.OLAYLAR_LAB19_BOS_1119_E = [
   ic_not_d:"LAB19-F2 (19 Kasım 2026): Saprygin yıl verir, gün yok; takvim beyanı yok. Cümlenin öznesi kaynakta belirsiz (önceki cümlede Ступин anılır, kurucu kesin yazılmadı). Tek makale, ikincil (Putintsev 1891'e dayanır); BRE (bigenc.ru) sayfası okunamadı, kurucu/mevki farkı (BRE özeti: Çeredov, bugünkü şehre ~16 km) doğrulanmadı.",
   kaynak:"Ф. Ф. Сапрыгин, «Становление и развитие Сибирского казачьего войска (1808–1917 гг.)», Постсоветский материк 2020, № 4 (28), s. 72 vd. (alıntı PDF'in 4. sayfasında; dergi sayfa numarası okunmadı; https://cyberleninka.ru/article/n/stanovlenie-i-razvitie-sibirskogo-kazachiego-voyska-1808-1917-gg-istoricheskiy-ocherk/pdf; PDF metni 19.11.2026 okundu): «…а годом позже подполковник Ступин заложил Железинскую крепость и укрепил Ямышевскую, в 1718 г. – Семипалатинскую.» · dil: Rusça · hassasiyet: YIL" },
 
-{ t:"1720-01-01",
+{ kimlik:"m-013301", t:"1720-01-01",
   kesinlik:"yil",
   k:"kurulus",
   tur:"kurulus",

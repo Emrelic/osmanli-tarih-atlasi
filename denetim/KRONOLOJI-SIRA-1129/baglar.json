@@ -1,0 +1,402 @@
+[
+ {
+  "kimlik": "m-004749",
+  "sonra": [
+   "m-004768"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Malazgirt Muharebesi’nin ardından Merzifon, Dânişmed emîrlerinden İltegin Gazi tarafından Bizans’tan alındı»",
+  "kaynak": "sonnet-karar_1.json"
+ },
+ {
+  "kimlik": "m-004777",
+  "sonra": [
+   "m-004782"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Alparslan'ın Mâverâünnehir seferinde ölmesi üzerine Batı Karahanlı II. Nasr Selçuklular'dan Tirmiz'i»",
+  "kaynak": "sonnet-karar_1.json"
+ },
+ {
+  "kimlik": "m-005007",
+  "sonra": [
+   "m-005015"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Melikşah'ın ölümü üzerine Berkyaruk, Süleyman Şah'ın oğulları Kılıcarslan ve Dâvud'u serbest bıraktı»",
+  "kaynak": "sonnet-karar_1.json"
+ },
+ {
+  "kimlik": "m-005010",
+  "sonra": [
+   "m-005015"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Melikşah'ın ölümü üzerine serbest bırakılan Kılıcarslan»",
+  "kaynak": "sonnet-karar_1.json"
+ },
+ {
+  "kimlik": "m-005355",
+  "sonra": [
+   "m-005357",
+   "m-005358"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Didgori Savaşı'ndan (12 Ağustos 1121) sonra Tiflis ve Ani işgal edilip»",
+  "kaynak": "sonnet-karar_1.json"
+ },
+ {
+  "kimlik": "m-005952",
+  "sonra": [
+   "m-005959"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Nûreddin'in ölümünden sonra şehir Selâhaddîn-i Eyyûbî'ye geçti.»",
+  "kaynak": "sonnet-karar_1.json"
+ },
+ {
+  "kimlik": "m-006413",
+  "sonra": [
+   "m-006419",
+   "m-006421",
+   "m-006422",
+   "m-006426"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «IV. Haçlı Seferi'nin İstanbul'u almasının (1204) ardından Venedikliler ve Haçlılar ganimeti ve Bizans topraklarını paylaşmak»",
+  "kaynak": "sonnet-karar_1.json"
+ },
+ {
+  "kimlik": "m-006659",
+  "sonra": [
+   "m-006669",
+   "m-006670"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Otrar, Sığnak, Hucend ve Buhara'dan sonra Mâverâünnehir'in en güçlü savunma merkezi Semerkant da Moğollar'ın eline geçti»",
+  "kaynak": "sonnet-karar_1.json"
+ },
+ {
+  "kimlik": "m-007285",
+  "sonra": [
+   "m-007286"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Hülâgû 1258’de Bağdat’ı alınca Abbâsî elindeki Erbil de zaptedildi»",
+  "kaynak": "sonnet-karar_1.json"
+ },
+ {
+  "kimlik": "m-007323",
+  "sonra": [
+   "m-007348",
+   "m-007349"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Durbe zaferi üzerine Prus kabileleri Tarikat'a karşı ayaklandı»",
+  "kaynak": "sonnet-karar_1.json"
+ },
+ {
+  "kimlik": "m-007753",
+  "sonra": [
+   "m-007754"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Sultan Kalavun 688'de (1289) Haçlıların elindeki Trablus'u fethettikten sonra kıyıdaki eski şehri»",
+  "kaynak": "sonnet-karar_1.json"
+ },
+ {
+  "kimlik": "m-008194",
+  "sonra": [
+   "m-008193",
+   "m-008192"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Orhan Bey, İznik'i aldıktan hemen sonra Çandarlı Kara Halil'i buraya kadı tayin etti»",
+  "kaynak": "sonnet-karar_1.json"
+ },
+ {
+  "kimlik": "m-009735",
+  "sonra": [
+   "m-009724",
+   "m-009725",
+   "m-009726",
+   "m-009730"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «şehri aldıktan sonra alanı kalıcı olarak okçulara tahsis etti»",
+  "kaynak": "sonnet-karar_1.json"
+ },
+ {
+  "kimlik": "m-010565",
+  "sonra": [
+   "m-010564"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «6 Eylül'de Tebriz'e giren Yavuz Sultan Selim şehirde bir hafta kadar kaldı»",
+  "kaynak": "sonnet-karar_1.json"
+ },
+ {
+  "kimlik": "m-010619",
+  "sonra": [
+   "m-010611"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Mercidâbık'ta Memlük ordusuyla birlikte esir düşen Kahire Abbâsî halifesi III. Mütevekkil»",
+  "kaynak": "sonnet-karar_1.json"
+ },
+ {
+  "kimlik": "m-011299",
+  "sonra": [
+   "m-011305"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Hümâyun'un ölümünden sonra Safevîler Kandehar'ı Bâbürlülerden aldı»",
+  "kaynak": "sonnet-karar_1.json"
+ },
+ {
+  "kimlik": "m-012010",
+  "sonra": [
+   "m-012009"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «III. Mehmed'in ölümü üzerine durması»",
+  "kaynak": "sonnet-karar_2.json"
+ },
+ {
+  "kimlik": "m-012584",
+  "sonra": [
+   "m-012583"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Köprülü Mehmed Paşa göreve başlar başlamaz»",
+  "kaynak": "sonnet-karar_2.json"
+ },
+ {
+  "kimlik": "m-016263",
+  "sonra": [
+   "m-016275"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Hicks ordusunun Şeyhân'da yok edilmesinin (5 Kasım 1883) ardından Dârfûr ve Bahrülgazâl'de Mısır idaresi çöktü»",
+  "kaynak": "sonnet-karar_2.json"
+ },
+ {
+  "kimlik": "m-017248",
+  "sonra": [
+   "m-017240",
+   "m-017242"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Ekim Devrimi'nden sonra Tiflis'te Özel Transkafkasya Komitesi'nin yerine»",
+  "kaynak": "sonnet-karar_2.json"
+ },
+ {
+  "kimlik": "m-017447",
+  "sonra": [
+   "m-017446"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «12 Nisan 1919'da Kars'ı işgal eden İngilizler»",
+  "kaynak": "sonnet-karar_2.json"
+ },
+ {
+  "kimlik": "m-002026",
+  "sonra": [
+   "m-002031"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Hendek Gazvesi'nin hemen ardından Medine'deki Yahudi kabilelerinden Benî Kurayza'ya karşı sefer düzenlendi»",
+  "kaynak": "sonnet-karar_2.json"
+ },
+ {
+  "kimlik": "m-002066",
+  "sonra": [
+   "m-002070"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Huneyn'den kaçan Sakîf güçleri Tâif'e çekildi»",
+  "kaynak": "sonnet-karar_2.json"
+ },
+ {
+  "kimlik": "m-002137",
+  "sonra": [
+   "m-002141"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Hou Junji Gaochang’ı ele geçirince Yanqi kralı elçi gönderip»",
+  "kaynak": "sonnet-karar_2.json"
+ },
+ {
+  "kimlik": "m-001684",
+  "sonra": [
+   "m-001695"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Xiaowu'nun ölümü üzerine Yuwen Tai Yuan Baoju'yu tahta çıkardı»",
+  "kaynak": "sonnet-karar_2.json"
+ },
+ {
+  "kimlik": "m-003304",
+  "sonra": [
+   "m-003307"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Amr b. Leys'i yendikten sonra halifeden Horasan, Taberistan ve Deylem menşurlarını alan İsmâil»",
+  "kaynak": "sonnet-karar_2.json"
+ },
+ {
+  "kimlik": "m-003898",
+  "sonra": [
+   "m-003906"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Fâtımîler’in Mısır’a intikalinden sonra Trablus Zîrîler’in hâkimiyetine girdi»",
+  "kaynak": "sonnet-karar_2.json"
+ },
+ {
+  "kimlik": "m-001981",
+  "sonra": [
+   "m-001984"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Ebû Tâlib, Hatice'den yaklaşık bir ay sonra (Şevval) öldü»",
+  "kaynak": "sonnet-karar_2.json"
+ },
+ {
+  "kimlik": "m-003875",
+  "sonra": [
+   "m-003873",
+   "m-003874",
+   "m-003876"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Fustat'a giren Cevher, Halife Muiz'in talimatıyla Katâi'nin kuzeyinde saray ve sur inşaatına başlayarak»",
+  "kaynak": "sonnet-karar_2.json"
+ },
+ {
+  "kimlik": "m-002004",
+  "sonra": [
+   "m-002009"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «(Bedir'den sonra)»",
+  "kaynak": "sonnet-karar_2.json"
+ },
+ {
+  "kimlik": "m-003078",
+  "sonra": [
+   "m-003081"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Mütevekkil'in öldürülmesinden sonra Sind'de bağımsızlığını ilân eder»",
+  "kaynak": "sonnet-karar_2.json"
+ },
+ {
+  "kimlik": "m-003079",
+  "sonra": [
+   "m-003081"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Halife Mütevekkil'in öldürülmesinin (247/861) ardından»",
+  "kaynak": "sonnet-karar_2.json"
+ },
+ {
+  "kimlik": "m-003845",
+  "sonra": [
+   "m-003852",
+   "m-003853"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Muizzüddevle'nin ölümünden sonra Umân'ı alan Adudüddevle»",
+  "kaynak": "sonnet-karar_2.json"
+ },
+ {
+  "kimlik": "m-007042",
+  "sonra": [
+   "m-007050",
+   "m-007052"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Kösedağ Savaşı'ndan sonra Anadolu'yu işgal eden Moğollar Amasya'yı zaptetti»",
+  "kaynak": "elle"
+ },
+ {
+  "kimlik": "m-007043",
+  "sonra": [
+   "m-007050",
+   "m-007052"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Kösedağ Savaşı'nın (1243) ardından Kayseri on günlük bir direnişten sonra Moğollar'ın eline geçti»",
+  "kaynak": "elle"
+ },
+ {
+  "kimlik": "m-007045",
+  "sonra": [
+   "m-007050",
+   "m-007052"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Kösedağ Savaşı'ndan sonra Anadolu Selçuklu Devleti'ne egemen olan İlhanlılar Tokat Emirliği'ni»",
+  "kaynak": "elle"
+ },
+ {
+  "kimlik": "m-022085",
+  "sonra": [
+   "m-004768",
+   "m-004769",
+   "m-004770",
+   "m-022088",
+   "m-022089"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Malazgirt'ten sonra Ebû Nasr Memlân'ın Tebriz hâkimiyetine son verildi»",
+  "kaynak": "elle"
+ },
+ {
+  "kimlik": "m-022552",
+  "sonra": [
+   "m-005577",
+   "m-005580"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Katvân'dan sonra III. İbrâhim Karahıtay himayesinde Semerkant tahtına geçti»",
+  "kaynak": "elle"
+ },
+ {
+  "kimlik": "m-006162",
+  "sonra": [
+   "m-006160",
+   "m-022860"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Hıttîn Savaşı'ndan sonra Selâhaddin Taberiye'yi fethetti»",
+  "kaynak": "elle"
+ },
+ {
+  "kimlik": "m-025198",
+  "sonra": [
+   "m-011143",
+   "m-025201"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Mühlberg'den sonra Philipp Halle'de İmparator V. Karl'a teslim oldu»",
+  "kaynak": "elle"
+ },
+ {
+  "kimlik": "m-008180",
+  "sonra": [
+   "m-008184"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «TDV iki şehir için de yalnız yılı verir, olayı Velbujd Savaşı'nın ardına koyar»",
+  "kaynak": "elle"
+ },
+ {
+  "kimlik": "m-009097",
+  "sonra": [
+   "m-009096"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Ankara bozgununun ardından Eflak Voyvodası Mircea Dobruca'yı yeniden aldı»",
+  "kaynak": "elle"
+ },
+ {
+  "kimlik": "m-009103",
+  "sonra": [
+   "m-009096"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Ankara Savaşı'ndan sonra Menteşeoğulları Milas'ı yeniden ele geçirdi»",
+  "kaynak": "elle"
+ },
+ {
+  "kimlik": "m-009107",
+  "sonra": [
+   "m-009096"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Ankara Savaşı sonrası Timur, Alâeddin'in oğullarına toprakları geri verdi»",
+  "kaynak": "elle"
+ },
+ {
+  "kimlik": "m-009108",
+  "sonra": [
+   "m-009096"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Ankara Savaşı sonrası Timur'un toprakları iadesi, yeniden kuruluş»",
+  "kaynak": "elle"
+ },
+ {
+  "kimlik": "m-011651",
+  "sonra": [
+   "m-011652"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Çıldır zaferinin ardından Lala Mustafa Paşa'nın gönderdiği itaat mektubunu»",
+  "kaynak": "elle"
+ },
+ {
+  "kimlik": "m-016861",
+  "sonra": [
+   "m-016862"
+  ],
+  "dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Kırkkilise muharebesinin ardından Kırklareli elden çıktı»",
+  "kaynak": "elle"
+ }
+]

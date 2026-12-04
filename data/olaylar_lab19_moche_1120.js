@@ -4,7 +4,7 @@
 // Ad alanı: YALNIZ window.OLAYLAR_LAB19_MOCHE_1120. index.html'e <script> satırı gerekir.
 // =====================================================================
 window.OLAYLAR_LAB19_MOCHE_1120 = [
-{ t:"0850-01-01",
+{ kimlik:"m-003055", t:"0850-01-01",
   kesinlik:"yil",
   k:"kayip",
   tur:"toprak-kayip",

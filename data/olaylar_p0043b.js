@@ -29,7 +29,7 @@
 
 window.OLAYLAR_P0043B = [
 
-{ t:"1514-03-20", b:"Yavuz Sultan Selim, Çaldıran Seferi için Edirne'den yola çıktı",
+{ kimlik:"m-010557", t:"1514-03-20", b:"Yavuz Sultan Selim, Çaldıran Seferi için Edirne'den yola çıktı",
   tur:"savas", k:"askeri", onem:5, dunya:4, kapsam:"ic", etiket:["askeri","savas","konu-askeri"],
   gun:"23 Muharrem 920 (20 Mart 1514)", yer:"Edirne", yer_id:"Edirne",
   kisiler:"Yavuz Sultan Selim",
