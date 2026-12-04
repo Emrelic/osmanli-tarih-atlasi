@@ -24,31 +24,31 @@
 window.OLAYLAR_2S_0919 = [
 
 // ── 1328 ─────────────────────────────────────────────────────────────
-{ bolge:1, t:"1328-01-01", kesinlik:"yil", b:"Livonya Tarikatı Klaipėda (Memel) topraklarını Töton Tarikatı'nın Prusya koluna devretti", tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis", yer_id:"Klaipėda (Memel)",
+{ kimlik:"m-008157", bolge:1, t:"1328-01-01", kesinlik:"yil", b:"Livonya Tarikatı Klaipėda (Memel) topraklarını Töton Tarikatı'nın Prusya koluna devretti", tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis", yer_id:"Klaipėda (Memel)",
   etiket:["toprak-kazanc","konu-siyasi"],
   d:"Livonya Tarikatı, Neman ağzındaki Klaipėda (Memel) kalesi ve çevresindeki topraklarını Töton Tarikatı'nın Prusya koluna bıraktı; Kurland piskoposu da kendi payını 1392'de aynı kola devretti. Klaipėda 1411 Toruń ve 1422 Melno barışlarıyla Tarikat'ta kaldı, 1525'te Prusya Dükalığı'na geçti.",
   kaynak:"Visuotinė lietuvių enciklopedija — 'Klaipėdos istorija' (https://www.vle.lt/straipsnis/klaipedos-istorija/) — AYNEN: \"1328 Livonijos ordinas, 1392 Kuršo vyskupas perleido savo Klaipėdos valdas Vokiečių ordino Prūsijos šakai.\" · hassasiyet: YIL (gün kaynakta yok) · KUTU-VERI-1015 (0025/H-0004)" },
 
 // ── 1329 ─────────────────────────────────────────────────────────────
-{ bolge:3, t:"1329-01-01", b:"Umur Bey İzmir'in liman kalesini Cenevizlilerden aldı", tur:"fetih", onem:3, dunya:2, kapsam:"dis", yer_id:"İzmir",
+{ kimlik:"m-008174", bolge:3, t:"1329-01-01", b:"Umur Bey İzmir'in liman kalesini Cenevizlilerden aldı", tur:"fetih", onem:3, dunya:2, kapsam:"dis", yer_id:"İzmir",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Aydınoğlu Umur Bey, İzmir'in Latinlerin elinde kalan liman kalesini iki buçuk yıl kuşattı. Kalenin Cenevizli idarecisi Martino Zaccaria kaleyi teslim edip Sakız'a gitti.",
   kaynak:"TDV `umur-bey` — AYNEN: \"İki buçuk yıl süren kuşatmanın ardından kalenin Cenovalı idarecisi Martino Zaccaria burayı teslim edip Sakız'a gitti (1329 başı).\" · hassasiyet: YIL (\"1329 başı\") · TDV `aydinogullari` \"(1328 veya 1329)\" der · NOT: veride önceki sahip `bizans`, kaynağa göre liman kalesi Ceneviz (Zaccaria) elindeydi" },
 
 // ── 1348 ─────────────────────────────────────────────────────────────
-{ bolge:1, t:"1348-01-01", b:"Abdülvâdîler (Zeyyânîler) Tilimsan'da Merînî hâkimiyetinden kurtuldu", tur:"toprak-kazanc", onem:2, dunya:3, kapsam:"dis", yer_id:"Tilimsan",
+{ kimlik:"m-008421", bolge:1, t:"1348-01-01", b:"Abdülvâdîler (Zeyyânîler) Tilimsan'da Merînî hâkimiyetinden kurtuldu", tur:"toprak-kazanc", onem:2, dunya:3, kapsam:"dis", yer_id:"Tilimsan",
   etiket:["askeri","toprak-kazanc","konu-siyasi"],
   d:"Tilimsan'daki Abdülvâdîler, II. Osman ve kardeşi Ebû Sâbit önderliğinde Merînîlerin hâkimiyetinden kurtuldu. Bu bağımsızlık kısa sürdü.",
   kaynak:"TDV `abdulvadiler` (`zeyyaniler` buraya yönlenir) — AYNEN: \"Abdülvâdîler II. Osman (1348-1352) ve kardeşi Ebû Sâbit vasıtasıyla Merînîler'in hâkimiyetinden kurtuldular (1348); ancak bu bağımsızlık çok kısa sürdü.\" · hassasiyet: YIL" },
 
 // ── 1351 ─────────────────────────────────────────────────────────────
-{ bolge:3, t:"1351-01-01", b:"Bayram Hoca bağımsızlığını kazandı — Karakoyunlu Beyliği'nin doğuşu", tur:"kurulus", onem:3, dunya:3, kapsam:"dis", yer_id:"Erciş",
+{ kimlik:"m-008474", bolge:3, t:"1351-01-01", b:"Bayram Hoca bağımsızlığını kazandı — Karakoyunlu Beyliği'nin doğuşu", tur:"kurulus", onem:3, dunya:3, kapsam:"dis", yer_id:"Erciş",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"],
   d:"Karakoyunluların ilk beyi sayılan Bayram Hoca, Sutaylar hükümdarı Akçasakal Hüseyin Bey'i öldürerek bağımsızlığını kazandı. Musul'u aldı ve idaresini kardeşi Birdi Hoca'ya verdi.",
   kaynak:"TDV `karakoyunlular` — AYNEN: \"Karakoyunlular'ın ilk beyi sayılan Bayram Hoca Sutaylar Hükümdarı Akçasakal Hüseyin Bey'i 1351'de öldürerek bağımsızlığını kazandı ve Musul'u alarak buranın idaresini kardeşi Birdi Hoca'ya verdi.\" · hassasiyet: YIL · NOT: kaynak Van-Erciş çevresinin bu yıl TOPLUCA el değiştirdiğini söylemez; geçiş 'bağımsızlık' anlamında" },
 
 // ── 1356 ─────────────────────────────────────────────────────────────
-{ bolge:1, t:"1356-01-01", b:"Litvanya Büyük Dükü Algirdas (Olgerd) Bryansk'ı aldı", tur:"fetih", onem:2, dunya:3, kapsam:"dis", yer_id:"Bryansk",
+{ kimlik:"m-008530", bolge:1, t:"1356-01-01", b:"Litvanya Büyük Dükü Algirdas (Olgerd) Bryansk'ı aldı", tur:"fetih", onem:2, dunya:3, kapsam:"dis", yer_id:"Bryansk",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Litvanya Büyük Dükü Algirdas'ın ordusu Bryansk'ı aldı. Şehir 1500'e kadar Litvanya Büyük Dükalığı'na bağlı kaldı.",
   kaynak:"Visuotinė lietuvių enciklopedija (Litvanya devlet ansiklopedisi), 'Brianskas', https://www.vle.lt/straipsnis/briansk/ — AYNEN: \"1356 miestą užėmė Lietuvos didžiojo kunigaikščio Algirdo kariuomenė, iki 1500 Brianskas priklausė Lietuvos Didžiajai Kunigaikštystei.\" · hassasiyet: YIL · NOT: veride önceki sahip `altinorda`; kaynak Bryansk'ı bir Rus prensliği olarak anlatır" },
@@ -56,342 +56,342 @@ window.OLAYLAR_2S_0919 = [
 // ── 1362 ─────────────────────────────────────────────────────────────
 
 // ── 1368 ─────────────────────────────────────────────────────────────
-{ bolge:2, t:"1368-01-01", b:"İnançoğulları Germiyanoğullarının hâkimiyetini tanıdı", tur:"siyaset", onem:2, dunya:2, kapsam:"dis", yer_id:"Denizli",
+{ kimlik:"m-008639", bolge:2, t:"1368-01-01", b:"İnançoğulları Germiyanoğullarının hâkimiyetini tanıdı", tur:"siyaset", onem:2, dunya:2, kapsam:"dis", yer_id:"Denizli",
   etiket:["siyasi","toprak-kayip","konu-siyasi"],
   d:"Denizli çevresinde hüküm süren İnançoğulları Beyliği muhtemelen 1368'de Germiyanoğullarının hâkimiyetini tanıdı.",
   kaynak:"TDV `inancogullari` — AYNEN: \"İnançoğulları muhtemelen 1368'de Germiyanoğulları'nın hâkimiyetini tanımıştır.\" · hassasiyet: YIL, kaynağın kendisi 'muhtemelen' der · olay ilhak değil tâbiyet" },
 
 // ── 1371-11 (NOT2-1016, Emre notu #29) ────────────────────────────────
-{ bolge:3, t:"1371-11-01", kesinlik:"ay", b:"Selanik despotu Manuel, Serez ve Drama bölgesini Bizans idaresine aldı", tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis", yer_id:"Serez",
+{ kimlik:"m-008690", bolge:3, t:"1371-11-01", kesinlik:"ay", b:"Selanik despotu Manuel, Serez ve Drama bölgesini Bizans idaresine aldı", tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis", yer_id:"Serez",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"],
   d:"Çirmen'de (26 Eylül 1371) Kral Vukaşin ve Serez despotu Uglyeşa'nın ölmesiyle Serez bölgesindeki Sırp idaresi sona erdi. Selanik'te hüküm süren Bizans prensi II. Manuel Palaiologos, Kasım 1371'de Serez'i ve Drama'nın da içinde bulunduğu bölgeyi Bizans idaresine aldı. Bölge Eylül 1383'te Osmanlılar'a geçti.",
   kaynak:"TDV `drama` (F. Emecen) — AYNEN: \"Drama’nın da içinde bulunduğu Serez bölgesi, Bizans’ın Selânik valisi Manuel’in hâkimiyeti altına girdi (Kasım 1371)\" · TDV `serez` — AYNEN: \"1371’de Selânik’te hüküm süren II. Manuel Palaeologos tarafından tekrar Bizans idaresine alındı\" · hassasiyet: AY (gün kaynakta yok; 01 ay işaretidir)" },
 
 // ── 1379 (iki ayrı küme, iki ayrı olay) ─────────────────────────────
-{ bolge:2, t:"1379-01-01", b:"Tâceddin Bey Eretna ordusunu Niksar'da bozdu, bağımsız hareket etti", tur:"savas", onem:2, dunya:2, kapsam:"dis", yer_id:"Niksar",
+{ kimlik:"m-008753", bolge:2, t:"1379-01-01", b:"Tâceddin Bey Eretna ordusunu Niksar'da bozdu, bağımsız hareket etti", tur:"savas", onem:2, dunya:2, kapsam:"dis", yer_id:"Niksar",
   etiket:["askeri","toprak-kazanc","konu-siyasi"],
   d:"1379 ilkbaharında Niksar'a saldıran Kadı Burhâneddin ile Eretna Beyi Alâeddin Ali'nin kuvvetlerini Tâceddin Bey bozdu. Eretna Beyliği'ne vergi vermeyi kesti ve 781 (1379) yılından itibaren bağımsız hareket etti.",
   kaynak:"TDV `taceddinogullari` — AYNEN: \"1379 ilkbaharında Niksar'a saldıran Kadı Burhâneddin ile Eretna Beyi Alâeddin Ali'nin kuvvetlerini bozan Tâceddin Bey, Eretna Beyliği'ne vergi vermeyi kesti; 781'den (1379) itibaren de bağımsız hareket etmeye başladı.\" · hassasiyet: YIL ('ilkbahar' metinde)" },
-{ bolge:2, t:"1379-01-01", b:"Timur Harezm'i kesin olarak ele geçirdi", tur:"fetih", onem:3, dunya:3, kapsam:"dis", yer_id:"Köhne Ürgenç (Gürgenç)",
+{ kimlik:"m-008754", bolge:2, t:"1379-01-01", b:"Timur Harezm'i kesin olarak ele geçirdi", tur:"fetih", onem:3, dunya:3, kapsam:"dis", yer_id:"Köhne Ürgenç (Gürgenç)",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Timur, 1371'deki ilk Harezm seferinden sonra üç sefer daha düzenledi. 1379 seferinde bölgeyi kesin olarak ele geçirdi, yağmaladı ve bol ganimetle döndü.",
   kaynak:"TDV `harizm` — AYNEN: \"1379 seferinde bölgeyi kesin olarak ele geçirdi ve yağmalayıp bol ganimetlerle geri döndü.\" · hassasiyet: YIL" },
 
 // ── 1382 ─────────────────────────────────────────────────────────────
-{ bolge:1, t:"1382-01-01", b:"Bosna Kralı I. Tvrtko Herseknovi'yi kurdu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Herseknovi (Herceg Novi)",
+{ kimlik:"m-008798", bolge:1, t:"1382-01-01", b:"Bosna Kralı I. Tvrtko Herseknovi'yi kurdu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Herseknovi (Herceg Novi)",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"],
   d:"Bosna Kralı I. Tvrtko, tuz ticaretinde Dubrovnik'e rakip olsun diye Topla koyunda yeni bir kasaba kurdu; kasaba sonradan Novi (Herceg Novi) adıyla anıldı.",
   kaynak:"Herceg Novi Belediyesi (resmî site), 'The history', https://www.hercegnovi.me/en/istorija-podnoz — AYNEN: \"The Bosnian king Tvrtko I, in 1382 established a new town in the bay of Topla, as a competitor to Dubrovnik in the trade of salt.\" · hassasiyet: YIL · kurumsal kaynak (TDV'de madde yok: `herseknovi` vb. 302); akademik teyit önerilir" },
 
 // ── 1384 ─────────────────────────────────────────────────────────────
-{ bolge:2, t:"1384-01-01", b:"Dulkadıroğlu Halil Bey Elbistan'ı Memlüklerden geri aldı", tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis", yer_id:"Elbistan",
+{ kimlik:"m-008824", bolge:2, t:"1384-01-01", b:"Dulkadıroğlu Halil Bey Elbistan'ı Memlüklerden geri aldı", tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis", yer_id:"Elbistan",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"1381'de Memlüklerin eline geçen Elbistan'ı 1384'te Dulkadıroğlu Halil Bey geri aldı.",
   kaynak:"TDV `elbistan` — AYNEN: \"Şehir 1381'de Memlükler'in eline geçtiyse de 1384'te yine Dulkadıroğlu Halil Bey tarafından geri alındı.\" · hassasiyet: YIL" },
 
 // ── 1399-02 ──────────────────────────────────────────────────────────
-{ bolge:1, t:"1399-02-13", b:"Gherardo Appiani Pisa'yı Visconti'ye bıraktı, Piombino senyörlüğünü kurdu", tur:"antlasma", onem:2, dunya:2, kapsam:"dis", yer_id:"Elba",
+{ kimlik:"m-009044", bolge:1, t:"1399-02-13", b:"Gherardo Appiani Pisa'yı Visconti'ye bıraktı, Piombino senyörlüğünü kurdu", tur:"antlasma", onem:2, dunya:2, kapsam:"dis", yer_id:"Elba",
   etiket:["antlasma","toprak-kayip","konu-siyasi"],
   d:"Pisa senyörü Gherardo Appiani, şehri 200.000 florine Milano hâkimi Gian Galeazzo Visconti'ye bıraktı. Piombino, Suvereto, Scarlino ile Elba, Pianosa ve Montecristo adalarından oluşan Piombino senyörlüğünü kendine ayırdı.",
   kaynak:"O. Banti, 'APPIANI, Gherardo Leonardo', Dizionario Biografico degli Italiani 3 (1961), Treccani, https://www.treccani.it/enciclopedia/gherardo-leonardo-appiani_(Dizionario-Biografico)/ — AYNEN: \"Il 13 febbraio l'accordo era concluso: l'A. cedeva Pisa al Visconti per 200.000 fiorini riserbandosi, però, la signoria di Piombino, comprendente Piombino, Suvereto, Buriano, Scarlino e le isole Elba, Pianosa, Montecristo, Cerboli e Palmaiola.\" · hassasiyet: GÜN · veri 1399-02-19 (6 gün fark; kaynağa göre Pisa'nın teslimi anlaşmadan birkaç gün sonra)" },
 
 // ── 1410 ─────────────────────────────────────────────────────────────
-{ bolge:3, t:"1410-01-01", b:"Erzincan Karakoyunlu hâkimiyetine girdi", tur:"fetih", onem:3, dunya:2, kapsam:"dis", yer_id:"Erzincan",
+{ kimlik:"m-009231", bolge:3, t:"1410-01-01", b:"Erzincan Karakoyunlu hâkimiyetine girdi", tur:"fetih", onem:3, dunya:2, kapsam:"dis", yer_id:"Erzincan",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Mutahharten'den sonra Erzincan Karakoyunlu hükümdarı Kara Yûsuf'un eline geçti. Kara Yûsuf şehre önce güvendiği adamlarından Pîr Ömer'i vali atadı.",
   kaynak:"TDV `erzincan` — AYNEN: \"Mutahharten'den sonra Erzincan 1410 yılında Karakoyunlu hâkimiyetine girdi.\" · hassasiyet: YIL" },
 
 // ── 1500 ─────────────────────────────────────────────────────────────
-{ bolge:3, t:"1500-01-01", b:"Şeybânî Han Buhara ve Semerkant'ı aldı", tur:"fetih", onem:4, dunya:3, kapsam:"dis", yer_id:"Buhara",
+{ kimlik:"m-010336", bolge:3, t:"1500-01-01", b:"Şeybânî Han Buhara ve Semerkant'ı aldı", tur:"fetih", onem:4, dunya:3, kapsam:"dis", yer_id:"Buhara",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Muhammed Şeybânî Han, Timurlular arasındaki kargaşadan yararlanarak Buhara ve Semerkant'ı aldı ve Şeybânîler (Özbekler) hânedanını kurdu. 1500-1507 arasında Mâverâünnehir, Hârizm ve Horasan'ın hemen bütün şehirlerini ele geçirdi.",
   kaynak:"TDV `seybani-han` — AYNEN: \"Şeybânî Han, Timurlular arasındaki kargaşadan istifade ederek 905 (1500) yılında Buhara ve Semerkant'ı aldı\" · TDV `seybaniler`: \"905-913 (1500-1507) yılları arasında Mâverâünnehir, Hârizm ve Horasan'ın hemen hemen bütün şehirlerini ele geçirdi\" · hassasiyet: YIL · NOT: kümenin güney ucu (Termez, Hisar, Külâb) için 1500'ü kaynak söylemez" },
 
 // ── 1510 ─────────────────────────────────────────────────────────────
-{ bolge:3, t:"1510-01-01", b:"İspanyollar Bicâye'yi işgal etti", tur:"toprak-kayip", onem:3, dunya:3, kapsam:"dis", yer_id:"Bicâye",
+{ kimlik:"m-010495", bolge:3, t:"1510-01-01", b:"İspanyollar Bicâye'yi işgal etti", tur:"toprak-kayip", onem:3, dunya:3, kapsam:"dis", yer_id:"Bicâye",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"Gemilerle gelen 8000 kişilik İspanyol ordusu Bicâye'yi işgal etti; şehir halkı paniğe kapılarak yurdunu terk etti.",
   kaynak:"TDV `bicaye` — AYNEN: \"İspanyollar 1510'da burayı istilâ ettiler. Gemilerle gelen 8000 kişilik İspanyol ordusu karşısında şehir halkı paniğe kapılarak yurtlarını terketti.\" · hassasiyet: YIL · NOT: veride önceki sahip `zeyyani`; TDV şehri Hafsîlerle anar (kimlik ölçülmeli)" },
 
 // ── 1522 ─────────────────────────────────────────────────────────────
-{ bolge:1, t:"1522-01-01", b:"Bagirmi Sultanlığı kuruldu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Massenya",
+{ kimlik:"m-010748", bolge:1, t:"1522-01-01", b:"Bagirmi Sultanlığı kuruldu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Massenya",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"],
   d:"Kenga kabilesi Birni Besi önderliğinde Çad gölünün doğusundaki Masinya (Massenya) merkezli güçlü bir devlet kurdu. Bagirmi hânedanının kuruluşu geleneksel olarak 1522'ye tarihlenir.",
   kaynak:"TDV İslâm Ansiklopedisi, BAGİRMİ (islamansiklopedisi.org.tr/bagirmi) — ««Birni Besi liderliğinde (1522-1536) Çad gölünün 200 km. doğusunda kalan Masinya’da güçlü bir devlet kurdu.»»", ic_not_d:"DUNYA-1102 hücre 17 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (TDV `bagirmi` — AYNEN: \\\"Birni Besi liderliğinde (1522-1536) Çad gölünün 200 km.) dayanak olamaz, değiştirildi. Britannica atıfı çıkarılıp TDV konabilir. TDV 1522'yi Birni Besi'nin liderlik başlangıcı olarak verir (kuruluş yılı ≈ 1522, hassasiyet YIL, 'geleneksel'). Bağlantılı olay: TDV Vedây'ın Masinya'yı alıp yağmalamasını 1806'ya koyar (künye/Vedây kronolojisindeki 1805 ile 1 yıl fark — ayrı bakılmalı)." },
 
 // ── 1535-11 ──────────────────────────────────────────────────────────
-{ bolge:2, t:"1535-11-01", b:"Son Sforza dükü öldü, Milano V. Karl'a geçti",yer:"Como", tur:"siyaset", onem:3, dunya:4, kapsam:"dis", yer_id:"Milano",
+{ kimlik:"m-010971", bolge:2, t:"1535-11-01", b:"Son Sforza dükü öldü, Milano V. Karl'a geçti",yer:"Como", tur:"siyaset", onem:3, dunya:4, kapsam:"dis", yer_id:"Milano",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"],
   d:"Milano dükü II. Francesco Sforza 1-2 Kasım 1535 gecesi çocuksuz öldü. Dükalık İmparator V. Karl'a geçti ve bir İspanyol valisiyle yönetilmeye başlandı.",
   kaynak:"G. Benzoni, 'Francesco II Sforza', Dizionario Biografico degli Italiani, Treccani; Karl V maddesi, NDB, deutsche-biographie.de/gnd118560093.html — «Muore, infatti, a Milano, nel castello di Porta Giovia, nella notte tra il 1° e il 2 nov. 1535 | Der Tod des Herzogs von Mailand, Francesco Sforza (1.11.1535)»", ic_not_d:"DUNYA-1102 hücre 5 (KASA, 2 Kasım 2026): teyit çift teyit. Önceki kaynak (G. Benzoni, 'FRANCESCO II Sforza', Dizionario Biografico degli Italiani, Treccan) dayanak olamaz, değiştirildi. Tarih (1 Kasım 1535) dükün ölümünü tarihler; DBI 'gece 1-2 Kasım arası', NDB 1.11.1535. Milano'nun Habsburg denetimine geçişi ölümle başlar (Antonio de Leyva). Atlas tarihi korunabilir; Britannica dayanağı yerine bu iki kaynak." },
 
 // ── 1544 ─────────────────────────────────────────────────────────────
-{ bolge:2, t:"1544-01-01", b:"Cenevizliler Tabarka adasına yerleşti", tur:"toprak-kayip", onem:2, dunya:2, kapsam:"dis", yer_id:"Tabarka",
+{ kimlik:"m-011111", bolge:2, t:"1544-01-01", b:"Cenevizliler Tabarka adasına yerleşti", tur:"toprak-kayip", onem:2, dunya:2, kapsam:"dis", yer_id:"Tabarka",
   etiket:["siyasi","toprak-kayip","konu-siyasi"],
   d:"V. Karl'ın Tunus hâkimiyle yaptığı ve kıyıda kale kurma ile mercan avına izin veren antlaşma üzerine Peglili bir Ceneviz topluluğu Tabarka adasına yerleştirildi. Ada Lomellini ailesinin yönettiği bir ticaret üssü oldu.",
   kaynak:"İtalya Dışişleri Bakanlığı (MAECI), 'Tunis, a documentary on the history of the Tabarchini', https://www.esteri.it/en/sala_stampa/archivionotizie/retediplomatica/2021/12/tunisi-documentario-sulla-storia-dei-tabarchini/ — AYNEN: \"In 1544, Charles V, following a treaty signed with the then Bey of Tunis giving him permission to establish strongholds on the Tunisian coast and to fish for coral, fostered the settlement on the isle of Tabarka of a group of Genoese people\" · hassasiyet: YIL · kurumsal kaynak; TDV'de madde yok (`tabarka` 302)" },
 
 // ── 1558 ─────────────────────────────────────────────────────────────
-{ bolge:2, t:"1558-01-01", b:"Rusya Livonya'yı istilâ etti, Dorpat düştü", tur:"savas", onem:3, dunya:4, kapsam:"dis", yer_id:"Tartu (Dorpat)",
+{ kimlik:"m-011342", bolge:2, t:"1558-01-01", b:"Rusya Livonya'yı istilâ etti, Dorpat düştü", tur:"savas", onem:3, dunya:4, kapsam:"dis", yer_id:"Tartu (Dorpat)",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"IV. İvan Baltık'a çıkış için Livonya'yı istilâ ederek Livonya Savaşı'nı başlattı; Narva ve Dorpat'ı (Tartu) ele geçirip Reval'i kuşattı.",
   kaynak:"encyclopedia.com 'Livonian War' (Krom, Encyclopedia of Russian History) — «took the important harbor of Narva (May 11) and the city of Dorpat (July 19)»", ic_not_d:"DUNYA-1102 hücre 5 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (Britannica, 'Livonian War', https://www.britannica.com/event/Livonian-War — AYNE) dayanak olamaz, değiştirildi. Dorpat 19 Temmuz 1558; Narva 11 Mayıs 1558. Takvim (Jülyen) beyanı ve ikinci kaynak okunmadı." },
 
 // ── 1580-04-10 ───────────────────────────────────────────────────────
-{ bolge:1, t:"1580-04-10", b:"Zamość'ın kuruluş (lokasyon) belgesi", tur:"kurulus", onem:2, dunya:1, kapsam:"dis", yer_id:"Zamość",
+{ kimlik:"m-011687", bolge:1, t:"1580-04-10", b:"Zamość'ın kuruluş (lokasyon) belgesi", tur:"kurulus", onem:2, dunya:1, kapsam:"dis", yer_id:"Zamość",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"],
   d:"Lehistan Büyük Kançıleri Jan Zamoyski, Zamość şehrinin kuruluş (lokasyon) belgesini verdi.",
   kaynak:"Archiwum Państwowe w Zamościu (Zamość Devlet Arşivi), https://zamosc.ap.gov.pl/2026/04/10/akt-lokacyjny-zamoscia-z-10-kwietnia-1580-r-dokument-od-ktorego-zaczyna-sie-nasza-historia/ — AYNEN: \"Akt lokacyjny Zamościa z 10 kwietnia 1580 r.\" · hassasiyet: GÜN, veriyle birebir" },
 
 // ── 1582-01 ──────────────────────────────────────────────────────────
-{ bolge:2, t:"1582-01-15", b:"Yam Zapolski ateşkesi — Livonya ve Dorpat Lehistan'a geçti", tur:"antlasma", onem:3, dunya:4, kapsam:"dis", yer_id:"Tartu (Dorpat)",
+{ kimlik:"m-011720", bolge:2, t:"1582-01-15", b:"Yam Zapolski ateşkesi — Livonya ve Dorpat Lehistan'a geçti", tur:"antlasma", onem:3, dunya:4, kapsam:"dis", yer_id:"Tartu (Dorpat)",
   etiket:["antlasma","toprak-kayip","konu-siyasi"],
   d:"Lehistan-Litvanya ile Rusya arasında Yam Zapolski ateşkesi imzalandı; Moskova Livonya üzerindeki iddialarından vazgeçti ve Polotsk topraklarını iade etti. Dorpat (Tartu) 1582'den itibaren Lehistan'ın elinde kaldı.",
   kaynak:"Muzeum Historii Polski, 'Rozejm w Jamie Zapolskim', muzhp.pl/kalendarium/rozejm-w-jamie-zapolskim — «Traktat podpisano 15 stycznia 1582 r. | Moskwa zrzekła się pretensji do Inflant»", ic_not_d:"DUNYA-1102 hücre 5 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (Muzeum Historii Polski, 'Rozejm w Jamie Zapolskim', https://muzhp.pl/kalendarium) dayanak olamaz, değiştirildi. Tarih ateşkesin imzasını tarihler (Kiwerowa Horka). Akademik monografi ikinci kaynak olarak aranmadı." },
 
 // ── 1589-07-02 ───────────────────────────────────────────────────────
-{ bolge:2, t:"1589-07-02", etiket:["sehir-kronolojisi"], b:"Tsaritsyn kalesi ilk kez belgede anıldı", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Tsaritsyn",
+{ kimlik:"m-011792", bolge:2, t:"1589-07-02", etiket:["sehir-kronolojisi"], b:"Tsaritsyn kalesi ilk kez belgede anıldı", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Tsaritsyn",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Çar Fyodor İvanoviç'in 2 Temmuz 1589 tarihli fermanı, Volga'nın güney sınırını korumak için kurulan Tsaritsyn kalesini anar; bu tarih şehrin kuruluş günü kabul edilir.",
   kaynak:"Volgograd Bölge Tarih Müzesi (ВОКМ), https://vokm134.ru/muzej-onlajn/osnovanie-goroda-caricyna.html — AYNEN: \"грамота царя Федора Иоанновича от 2 июля 1589 г.\" · hassasiyet: GÜN (Jülyen; Miladî 12 Temmuz) — veriyle birebir" },
 
 // ── 1590-07-12 ───────────────────────────────────────────────────────
-{ bolge:2, t:"1590-07-12", b:"Saratov kalesi kuruldu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Saratov",
+{ kimlik:"m-011806", bolge:2, t:"1590-07-12", b:"Saratov kalesi kuruldu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Saratov",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Saratov, Volga yolunu ve devletin doğu sınırlarını göçebe akınlarına karşı korumak için Prens Zasekin tarafından kale-karakol olarak kuruldu.",
   kaynak:"Энциклопедия «Немцы России», 'Саратов', https://enc.rusdeutsch.ru/articles/77 — AYNEN: \"Город Саратов был основан 12 июля 1590 г. князем О. Засекиным как крепость-форпост для охраны Волжского пути и восточных границ государства от набегов кочевников.\" · hassasiyet: GÜN (Miladî) · NOT: veri Tsaritsyn'i Jülyen, Saratov'u Miladî günle yazmış — takvim ekseni belirsiz" },
 
 // ── 1593 ─────────────────────────────────────────────────────────────
-{ bolge:1, t:"1593-01-01", b:"Pelım kalesi kuruldu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Pelım ostrogu",
+{ kimlik:"m-011840", bolge:1, t:"1593-01-01", b:"Pelım kalesi kuruldu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Pelım ostrogu",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Voyvoda Pyotr Gorçakov, Tavda ırmağı kıyısında Pelım'i kurdu; kale Batı Sibirya'daki Rus ilerleyişinin dayanak noktalarından biri oldu.",
   kaynak:"Уральская историческая энциклопедия (UrO RAN), 'Пелым', https://ural.academic.ru/1476/ — AYNEN: \"Осн. в 1593 воеводой Петром Горчаковым.\" · hassasiyet: YIL" },
 
 // ── 1598 ─────────────────────────────────────────────────────────────
-{ bolge:1, t:"1598-01-01", b:"Verhoturye kalesi kuruldu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Verhoturye",
+{ kimlik:"m-011908", bolge:1, t:"1598-01-01", b:"Verhoturye kalesi kuruldu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Verhoturye",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Tura kıyısında, eski Neromkar yerleşiminin yerinde Verhoturye müstahkem noktası kuruldu; kuruluşu Sibirya'ya daha kısa bir yol arayışıyla bağlantılıdır.",
   kaynak:"Уральская историческая энциклопедия, 'Верхотурье', https://ural.academic.ru/360/ — AYNEN: \"В. осн. как укрепленный пункт в 1598 на месте древнего «чудского» городища Неромкара.\" · hassasiyet: YIL" },
 
 // ── 1600 ─────────────────────────────────────────────────────────────
-{ bolge:1, t:"1600-01-01", b:"Tura boyunda Turinsk kalesi kuruldu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Turinsk",
+{ kimlik:"m-011947", bolge:1, t:"1600-01-01", b:"Tura boyunda Turinsk kalesi kuruldu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Turinsk",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"1600 yılında bugünkü Turinsk bölgesinde Rus kazak-yasak kalesi (ostrog) Turinsk kuruldu; kale Rusya'nın Batı Sibirya'daki ilerleyişinin yol üstü tahkimatlarındandır.",
   kaynak:"Центр сохранения и развития уральской народной культуры (Sverdlovsk bölge kültür kurumu), 'Туринский городской округ', https://uraltradicia.ru/ethnomap/turinskiy-gorodskoy-okrug/ — AYNEN: \"Ещё в 1600 г. на земле нынешнего Туринского района возникает казачье-ясачный острог Туринск.\" · hassasiyet: YIL" },
 
 // ── 1611 ─────────────────────────────────────────────────────────────
-{ bolge:2, t:"1611-01-01", b:"Şah I. Abbas Mâzenderan'da Ferahâbâd şehrini kurdu", tur:"kurulus", onem:2, dunya:1, kapsam:"dis", yer_id:"Ferahâbâd",
+{ kimlik:"m-012105", bolge:2, t:"1611-01-01", b:"Şah I. Abbas Mâzenderan'da Ferahâbâd şehrini kurdu", tur:"kurulus", onem:2, dunya:1, kapsam:"dis", yer_id:"Ferahâbâd",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"],
   d:"Safevî hükümdarı I. Abbas, Mâzenderan'da Hazar kıyısına yakın bir yerde Ferahâbâd şehrini kurdurup ülkenin dört bir yanından halkı buraya yerleştirdi. İnşa 1020/1611'de başladı.",
   kaynak:"TDV `abbas-i` — AYNEN: \"Mâzenderan'da, kıyıya yakın bir yerde Ferahâbâd adlı bir şehir kurarak buraya ülkenin her yanından halkın gelip yerleşmesini sağladı.\" (yıl vermez) · W. Kleiss, 'Faraḥābād', Encyclopaedia Iranica, https://www.iranicaonline.org/articles/farahabad — AYNEN: \"beginning in 1020/1611\" · hassasiyet: YIL" },
 
 // ── 1631 ─────────────────────────────────────────────────────────────
-{ bolge:1, t:"1631-01-01", b:"Angara boyunda Rus Bratsk kalesi kuruldu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Bratsk ostrogu",
+{ kimlik:"m-012293", bolge:1, t:"1631-01-01", b:"Angara boyunda Rus Bratsk kalesi kuruldu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Bratsk ostrogu",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Rusya'nın Doğu Sibirya'ya ilerleyişi sırasında Angara ırmağı üzerinde Bratsk kalesi kuruldu.",
   kaynak:"Britannica, 'Bratsk', https://www.britannica.com/place/Bratsk — AYNEN: \"A fort was founded there in 1631\" · hassasiyet: YIL · ikinci okuma bot engeline takıldı (tek okuma)" },
 
 // ── 1658-02-26 ───────────────────────────────────────────────────────
-{ bolge:1, t:"1658-03-08", ic_not_takvim:"GREGORYEN 8 Mart 1658 (CLAUDE.md Takvim, Emre 4 Kasım 2026; UMIT EK-julyen-oneri) — kaynak günü 26 Şubat 1658 Jülyen/eski üslup", b:"Roskilde Antlaşması — Skåne, Halland, Blekinge ve Bornholm İsveç'e geçti", tur:"antlasma", onem:3, dunya:3, kapsam:"dis", yer_id:"Kristianstad",
+{ kimlik:"m-012598", bolge:1, t:"1658-03-08", ic_not_takvim:"GREGORYEN 8 Mart 1658 (CLAUDE.md Takvim, Emre 4 Kasım 2026; UMIT EK-julyen-oneri) — kaynak günü 26 Şubat 1658 Jülyen/eski üslup", b:"Roskilde Antlaşması — Skåne, Halland, Blekinge ve Bornholm İsveç'e geçti", tur:"antlasma", onem:3, dunya:3, kapsam:"dis", yer_id:"Kristianstad",
   etiket:["antlasma","toprak-kayip","konu-siyasi"],
   d:"Birinci Karl Gustav Savaşı'nı bitiren Roskilde Antlaşması imzalandı; Danimarka-Norveç Skåne, Halland, Blekinge ve Bornholm'u İsveç'e bıraktı.",
   kaynak:"Danmarkshistorien (lex.dk), 'Roskildefreden, 26. februar 1658', https://danmarkshistorien.lex.dk/Roskildefreden,_26._februar_1658 — AYNEN: \"Freden i Roskilde blev underskrevet 26. februar 1658\" / \"De danske besiddelser Skåne, Halland og Blekinge samt Bornholm skulle afstås til Sverige.\" · hassasiyet: GÜN, veriyle birebir" },
 
 // ── 1663 ─────────────────────────────────────────────────────────────
-{ bolge:1, t:"1663-01-01", b:"Rusya Sura boyunda Penza kalesini kurdu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Penza",
+{ kimlik:"m-012650", bolge:1, t:"1663-01-01", b:"Rusya Sura boyunda Penza kalesini kurdu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Penza",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Penza, Penza ve Sura ırmaklarının birleştiği yerde büyük bir kale olarak kuruldu; 1684'ten sonra Sızran savunma hattının batı ucunu oluşturdu.",
   kaynak:"encyclopedia.com 'Penza' (Columbia Encyclopedia) — «Founded in 1666 as a fortress, Penza was occupied by Stenka Razin in 1670»", ic_not_d:"DUNYA-1102 hücre 5 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (Britannica, 'Penza', https://www.britannica.com/place/Penza-Russia — AYNEN: \\\"Th) dayanak olamaz, değiştirildi. Columbia 1666 verir, atlas 1663. Rus yerel kaynaklarında kuruluş kararı/inşa ayrımı olabilir (açılmadı); çelişki ic_not'ta iki kaynağıyla beyan edilmeli." },
 
 // ── 1668 (iki ayrı kıta, iki ayrı olay) ─────────────────────────────
-{ bolge:1, t:"1668-01-01", b:"Marquette Sault Ste. Marie'de Fransız misyonunu kurdu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Sault Ste. Marie",
+{ kimlik:"m-012701", bolge:1, t:"1668-01-01", b:"Marquette Sault Ste. Marie'de Fransız misyonunu kurdu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Sault Ste. Marie",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"],
   d:"Cizvit Jacques Marquette, Superior ile Huron gölleri arasındaki Sault Ste. Marie çağlayanları başında bir misyon kurdu.",
   kaynak:"Britannica, 'Sault Sainte Marie (Michigan)', https://www.britannica.com/place/Sault-Sainte-Marie-Michigan — AYNEN: \"Jacques Marquette founded a mission there in 1668\" · hassasiyet: YIL", ic_not_d:"DUNYA-1102 h22-24: teyit tek kaynak. DCB: Marquette 20 Mayıs 1668'de Quebec'ten ayrıldı ve Dablon'un Sault'taki mevcut misyonuna katıldı; misyonun kurucusu olarak anılmıyor. Başlık 'Marquette ve Dablon Sault Ste. Marie'de Cizvit misyonunu kurdu' ya da 'Marquette Sault Ste. Marie misyonuna katıldı' olmalı. Kurucu adı için Canadian Encyclopedia sayfası kesilmiş geldi, okunmadı." },
-{ bolge:1, t:"1668-01-01", b:"Hudson's Bay Company'nin ilk karakolu (Waskaganish) kuruldu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Waskaganish (Rupert House)",
+{ kimlik:"m-012702", bolge:1, t:"1668-01-01", b:"Hudson's Bay Company'nin ilk karakolu (Waskaganish) kuruldu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Waskaganish (Rupert House)",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"],
   d:"James Körfezi'nde Rupert ırmağının ağzında Médard Chouart des Groseilliers, sonradan Hudson's Bay Company'nin ilk karakolu sayılan yerleşimi kurdu.",
   kaynak:"Britannica, 'Waskaganish', https://www.britannica.com/place/Waskaganish — AYNEN: \"It was founded in 1668 as the first Hudson's Bay Company post by the Médart Chouart, sieur de Groseilliers\" · hassasiyet: YIL", ic_not_d:"DUNYA-1102 h22-24: teyit çift teyit (iki sayfa, aynı kaynak kuruluşu). Nonsuch 3 Haziran 1668'de ayrıldı, 29 Eylül 1668'de Rupert Nehri ağzına demirledi; Charles Fort/Fort Charles 1668-69 kışında kuruldu. Şirket 2 Mayıs 1670'te kuruldu; yani 1668'de 'HBC karakolu' anakronizm, doğrusu 'Nonsuch seferi Rupert Nehri'nde Fort Charles'ı kurdu (sonradan HBC'nin ilk postu sayıldı). 'Waskaganish' Cree topluluğu adı; Rupert House adı sayfada yok. Gün uydurulmaz." },
 
 // ── 1700 ─────────────────────────────────────────────────────────────
-{ bolge:1, t:"1700-01-01", b:"İspanyol sömürge yönetimi Pitic'i (Hermosillo) kurdu", tur:"kurulus", onem:2, dunya:1, kapsam:"dis", yer_id:"Pitic (Hermosillo)",
+{ kimlik:"m-013069", bolge:1, t:"1700-01-01", b:"İspanyol sömürge yönetimi Pitic'i (Hermosillo) kurdu", tur:"kurulus", onem:2, dunya:1, kapsam:"dis", yer_id:"Pitic (Hermosillo)",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"],
   d:"İspanyol sömürge yönetimi eski bir yerli yerleşiminin yerinde bir kasaba kurdu; kasaba 1828'de José María González de Hermosillo'nun adını aldı.",
   kaynak:"Britannica, 'Hermosillo', https://www.britannica.com/place/Hermosillo — AYNEN: \"The Spanish colonial government founded a town in 1700 on the former site of an Indigenous settlement.\" · hassasiyet: YIL" },
 
 // ── 1716 ─────────────────────────────────────────────────────────────
-{ bolge:1, t:"1716-01-01", b:"İrtiş-Om kavşağında Rus Omsk kalesi kuruldu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Omsk",
+{ kimlik:"m-013250", bolge:1, t:"1716-01-01", b:"İrtiş-Om kavşağında Rus Omsk kalesi kuruldu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Omsk",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Omsk, Tobol ile İrtiş arasındaki İşim tahkimat hattının doğu ucunda bir kale olarak kuruldu; 1804'te şehir oldu.",
   kaynak:"Tataurov, Tikhonov, Milishchenko, Vestnik arkheologii, antropologii i etnografii (2024), 'Prehistory of the Omsk fortress' (ipdn.ru/va-en/_private/a67/enga67-3-3.htm) — «ended with the construction of the First Omsk Fortress by I.D. Bukholz in 1716.»", ic_not_d:"DUNYA-1102 hücre 11 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (Britannica, 'Omsk', https://www.britannica.com/place/Omsk-Russia — AYNEN: \\\"Omsk) dayanak olamaz, değiştirildi. Yıl 1716 teyit; gün önerilmez (Evseev 1974: birlik Omi ağzına Mayıs'ta vardı, kale güzde tamamlandı; 2 Ağustos yalnız ikincil kaynakta). Tobol-Işım hattı ifadesi doğrulanmadı." },
 
 // ── 1717 ─────────────────────────────────────────────────────────────
-{ bolge:1, t:"1717-11-30", b:"Cungarlar Lhasa'yı bastı — Lajang Han öldürüldü, Tibet Cungar işgaline girdi", tur:"fetih", onem:3, dunya:2, kapsam:"dis", yer_id:"Lhasa",
+{ kimlik:"m-013271", bolge:1, t:"1717-11-30", b:"Cungarlar Lhasa'yı bastı — Lajang Han öldürüldü, Tibet Cungar işgaline girdi", tur:"fetih", onem:3, dunya:2, kapsam:"dis", yer_id:"Lhasa",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Tsering Döndup komutasındaki Cungar ordusu, Hoşut hükümdarı Lajang Han'ın savunduğu Lhasa'ya gece yarısından sonra her yönden saldırdı; içeriden destek bulan Cungarlar şehri ele geçirip yağmaladı, Potala'yı da talan ettiler. Lajang Han kaçarken öldürüldü; Cungarlar sTag-rtse-pa başında bir kukla Tibet hükûmeti kurdu.",
   kaynak:"L. Petech, China and Tibet in the Early XVIIIth Century (2. bs., Brill 1972), bölüm 'Dsungar occupation and Tibetan risings' — AYNEN: \"after midnight on the 30th of November 1717 the Dsungars attacked Lhasa on all sides\" · archive.org tam metin · hassasiyet: GÜN · KUTU-VERI-1015 (0086/H-0006)" },
 
 // ── 1720 ─────────────────────────────────────────────────────────────
-{ bolge:1, t:"1720-09-24", b:"Qing ordusu Lhasa'ya girdi — Cungar işgali sona erdi, Qing himayesi başladı", tur:"fetih", onem:3, dunya:2, kapsam:"dis", yer_id:"Lhasa",
+{ kimlik:"m-013309", bolge:1, t:"1720-09-24", b:"Qing ordusu Lhasa'ya girdi — Cungar işgali sona erdi, Qing himayesi başladı", tur:"fetih", onem:3, dunya:2, kapsam:"dis", yer_id:"Lhasa",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Kangxi'nin Tibet'e gönderdiği iki ordudan Galbi komutasındaki Sichuan kolu zorlu bir yürüyüşle Lhasa'ya ulaştı ve şehri direnişsiz aldı; Cungarlar bütün kuvvetlerini kuzeyden gelen Kokonor ordusuna karşı Dam'da toplamıştı. Cungarların Tibet'ten çekilmesiyle Qing, Lhasa'da kalıcı bir himaye düzeni kurdu.",
   kaynak:"L. Petech, China and Tibet in the Early XVIIIth Century (2. bs., Brill 1972), s. 68 — AYNEN: \"Galbi's forces reached Lhasa, which they occupied on 23/VIII = September 24th. They had met with no opposition\" · archive.org tam metin · hassasiyet: GÜN · KUTU-VERI-1015 (0086/H-0006)" },
 
 // ── 1721 ─────────────────────────────────────────────────────────────
-{ bolge:1, t:"1721-01-01", b:"Aguayo seferi Los Adaes presidyosunu kurdu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Los Adaes",
+{ kimlik:"m-013315", bolge:1, t:"1721-01-01", b:"Aguayo seferi Los Adaes presidyosunu kurdu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Los Adaes",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Aguayo Markisi'nin seferi Los Adaes'te bir presidyo (askerî karakol) kurdu ve misyonu yeniden iskân etti; karakol Yeni İspanya'nın Fransız Louisiana'sına karşı Doğu Teksas sınır noktası oldu.",
   kaynak:"J. L. McCorkle Jr., 'Los Adaes', Handbook of Texas (Texas State Historical Association), https://www.tshaonline.org/handbook/entries/los-adaes — AYNEN: \"His expedition established the presidio and reoccupied the mission at Los Adaes in 1721.\" · hassasiyet: YIL" },
 
 // ── 1722 ─────────────────────────────────────────────────────────────
-{ bolge:1, t:"1722-01-01", b:"Baraba bozkırında Rus Kainsk karakolu kuruldu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Kainsk (Baraba)",
+{ kimlik:"m-013327", bolge:1, t:"1722-01-01", b:"Baraba bozkırında Rus Kainsk karakolu kuruldu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Kainsk (Baraba)",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Baraba bozkırına kurulan üç kalıcı Rus tahkimatından (pas) Kainsk pası, Om ırmağının orta yatağında Kainka deresinin kavuştuğu yerde kuruldu.",
   kaynak:"Novosibirsk Oblastı Tarihî-Kültürel Mirası Koruma Merkezi (НПЦ), 'Куйбышев (Каинск): исторический очерк', http://nasledie-nso.ru/node/261 — AYNEN: \"Каинский пас был поставлен в 1722 г. в среднем течении р. Оми при впадении в нее речки Каинки.\" · hassasiyet: YIL" },
 
 // ── 1743 ─────────────────────────────────────────────────────────────
-{ bolge:1, t:"1743-01-01", b:"Uy ırmağı kıyısında Rus Troitsk kalesi kuruldu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Troitsk",
+{ kimlik:"m-013581", bolge:1, t:"1743-01-01", b:"Uy ırmağı kıyısında Rus Troitsk kalesi kuruldu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Troitsk",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Troitsk, Uy ırmağına Uvelka'nın karıştığı yerde bir kale olarak kuruldu ve 1784'te şehir beratı aldı.",
   kaynak:"Britannica, 'Troitsk', https://www.britannica.com/place/Troitsk — AYNEN: \"Founded in 1743 as a fortress, it was chartered in 1784.\" · hassasiyet: YIL" },
 
 // ── 1749-12-15 ───────────────────────────────────────────────────────
-{ bolge:2, t:"1749-12-15", b:"Elizaveta'nın fermanıyla Don ağzında Temernik gümrüğü kuruldu (Rostov'un çekirdeği)", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Rostov (Don)",
+{ kimlik:"m-013629", bolge:2, t:"1749-12-15", b:"Elizaveta'nın fermanıyla Don ağzında Temernik gümrüğü kuruldu (Rostov'un çekirdeği)", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Rostov (Don)",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"],
   d:"İmparatoriçe Elizaveta Petrovna, Don üzerinde Temernik ırmağı ağzında bir gümrük kurulması fermanını çıkardı; Temernik gümrüğü Rostov-na-Donu şehrinin erken tarihinin başlangıcıdır.",
   kaynak:"Ростовский областной музей краеведения, 'Темерницкая таможня. Страница ранней истории города Ростова-на-Дону', https://www.rostovmuseum.ru/calendar/detail/?ID=4709 — AYNEN: \"15 декабря 1749 г. был издан указ Императрицы Елизаветы Петровны о сооружении таможни\" · hassasiyet: GÜN (Jülyen), veriyle birebir" },
 
 // ── 1750 ─────────────────────────────────────────────────────────────
-{ bolge:1, t:"1750-01-01", b:"Fransızlar Toronto'da Humber üzerinde ticaret karakolu kurdu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"York (Toronto)",
+{ kimlik:"m-013633", bolge:1, t:"1750-01-01", b:"Fransızlar Toronto'da Humber üzerinde ticaret karakolu kurdu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"York (Toronto)",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"],
   d:"Fransızlar Humber ırmağı üzerinde ikinci bir karakol kurdu; ertesi yıl bugünkü Exhibition Place'te Fort Rouillé'yi yaptılar.",
   kaynak:"J. H. Marsh, 'Toronto Feature: Fort Rouillé', The Canadian Encyclopedia (Historica Canada), https://www.thecanadianencyclopedia.ca/en/article/toronto-feature-fort-rouille — AYNEN: \"In 1750, they built a second post on the Humber, and in 1751 a fort, this time on the present grounds of Exhibition Place.\" · hassasiyet: YIL" },
 
 // ── 1751 ─────────────────────────────────────────────────────────────
-{ bolge:1, t:"1750-01-01", kesinlik:"yil", b:"Kaçar Muhammed Hasan Han bağımsızlığını ilân etti; Mâzenderan ve Gîlân'ı aldı", tur:"siyaset", onem:2, dunya:1, kapsam:"dis", yer_id:"Sârî",
+{ kimlik:"m-013634", bolge:1, t:"1750-01-01", kesinlik:"yil", b:"Kaçar Muhammed Hasan Han bağımsızlığını ilân etti; Mâzenderan ve Gîlân'ı aldı", tur:"siyaset", onem:2, dunya:1, kapsam:"dis", yer_id:"Sârî",
     etiket:["siyaset","toprak-kazanc","konu-siyasi"],
     d:"Afşar Süleyman Şah'ın tahttan indirilmesi üzerine Esterâbâd'daki Kaçar reisi Muhammed Hasan Han bağımsızlığını ilân etti; Esterâbâd ve Cürcân'dan başka Mâzenderan ve Gîlân'ı da idaresine aldı.",
     kaynak:"TDV `kacarlar` — «Süleyman Şah’ın tahttan indirilmesi üzerine (1750) Muhammed Hasan Han bağımsızlığını ilân etti» · hassasiyet: YIL · post-it #173" },
-{ bolge:1, t:"1751-01-01", b:"Ahmed Şah Dürrânî Belh'i ülkesine kattı", tur:"fetih", onem:2, dunya:2, kapsam:"dis", yer_id:"Belh",
+{ kimlik:"m-013643", bolge:1, t:"1751-01-01", b:"Ahmed Şah Dürrânî Belh'i ülkesine kattı", tur:"fetih", onem:2, dunya:2, kapsam:"dis", yer_id:"Belh",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Afgan hükümdarı Ahmed Şah Dürrânî Belh'i kendi egemenlik alanına kattı.",
   kaynak:"TDV `belh` — AYNEN: \"1751'de Afgan Şahı Ahmed Dürrânî Belh'i kendi egemenlik alanı içine aldı.\" · hassasiyet: YIL" },
 
 // ── 1752 ─────────────────────────────────────────────────────────────
-{ bolge:1, t:"1751-01-01", kesinlik:"ay", b:"Kerim Han Zend İsfahan'a hâkim oldu — İran'da Afşar hâkimiyeti yerini Zend idaresine bıraktı", tur:"siyaset", onem:3, dunya:2, kapsam:"dis", yer_id:"Isfahan",
+{ kimlik:"m-013644", bolge:1, t:"1751-01-01", kesinlik:"ay", b:"Kerim Han Zend İsfahan'a hâkim oldu — İran'da Afşar hâkimiyeti yerini Zend idaresine bıraktı", tur:"siyaset", onem:3, dunya:2, kapsam:"dis", yer_id:"Isfahan",
     etiket:["siyaset","toprak-kazanc","konu-siyasi"],
     d:"Nâdir Şah'ın ölümünden (1747) sonra İsfahan ve Irâk-ı Acem Afşar şahları Âdil Şah (6 Temmuz 1747) ve İbrâhim Şah (8 Aralık 1748) adına yönetildi. Kerim Han Zend 1751 Ocak'ında İsfahan'a dönerek duruma hâkim oldu. Horasan, Şâhruh idaresinde Afşarlar'da kaldı.",
     kaynak:"TDV `kerim-han-zend` — «1751 yılının Ocak ayında İsfahan’a dönerek duruma hâkim oldu» · TDV `avsarlilar` (Âdil Şah 6 Temmuz 1747, İbrâhim Şah 8 Aralık 1748) · hassasiyet: AY (gün teyitsiz) · post-it #173",
     ic_not:"Nâdir Şah'ın ölüm günü TDV maddeleri arasında çelişkili: `avsarlilar` 21 Mayıs 1747, `nadir-sah--iran` 20 Haziran 1747; atlas 20 Haziran'ı kullanır." },
-{ bolge:1, t:"1752-01-01", b:"İşim boyunda Rus Petropavlovsk kalesi kuruldu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Petropavlovsk (Kızılcar)",
+{ kimlik:"m-013653", bolge:1, t:"1752-01-01", b:"İşim boyunda Rus Petropavlovsk kalesi kuruldu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Petropavlovsk (Kızılcar)",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Petropavlovsk bir Rus kalesi olarak kuruldu ve kısa sürede Rusya ile Orta Asya ve Kazak bozkırı arasındaki ticaretin önemli merkezi oldu.",
   kaynak:"Britannica, 'Petropavlovsk' (Kazakistan), https://www.britannica.com/place/Petropavlovsk — AYNEN: \"Petropavlovsk was founded as a Russian fort in 1752 and soon became an important centre of trade between Russia and Central Asia and the Kazakh steppes.\" · hassasiyet: YIL" },
 
 // ── 1808 ─────────────────────────────────────────────────────────────
-{ bolge:2, t:"1808-01-01", b:"Sultânâbâd (Erâk) şehri kuruldu", tur:"kurulus", onem:2, dunya:1, kapsam:"dis", yer_id:"Erâk (Sultânâbâd)",
+{ kimlik:"m-014567", bolge:2, t:"1808-01-01", b:"Sultânâbâd (Erâk) şehri kuruldu", tur:"kurulus", onem:2, dunya:1, kapsam:"dis", yer_id:"Erâk (Sultânâbâd)",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"],
   d:"Kaçar döneminde General Yûsuf Han Gürcî bugünkü Erâk şehrini kurdu ve ona Sultânâbâd adını verdi.",
   kaynak:"Encyclopaedia Iranica, 'ARĀK', https://www.iranicaonline.org/articles/arak — AYNEN: \"The present town was founded in 1223/1808 by the general Yūsof Khan Gorǰī, who named it Solṭānābād\" · hassasiyet: YIL" },
 
 // ── 1818 ─────────────────────────────────────────────────────────────
-{ bolge:1, t:"1759-02-13", b:"Kaçar Muhammed Hasan Han Kerim Han Zend'in ordusuna yenildi ve öldürüldü; Esterâbâd, Mâzenderan ve Gîlân Zend idaresine geçti", tur:"savas", onem:2, dunya:1, kapsam:"dis", yer_id:"Esterâbâd (Gürgân)",
+{ kimlik:"m-013708", bolge:1, t:"1759-02-13", b:"Kaçar Muhammed Hasan Han Kerim Han Zend'in ordusuna yenildi ve öldürüldü; Esterâbâd, Mâzenderan ve Gîlân Zend idaresine geçti", tur:"savas", onem:2, dunya:1, kapsam:"dis", yer_id:"Esterâbâd (Gürgân)",
     etiket:["savas","toprak-kazanc","konu-askeri"],
     d:"Kerim Han'ın ordusu Kaçarlar'ı ağır bir yenilgiye uğrattı; Muhammed Hasan Han kaçarken öldürüldü, oğlu Ağa Muhammed Şîraz'a götürüldü. Kaçar beyliğinin Hazar kıyısındaki toprakları Zend idaresine girdi.",
     kaynak:"TDV `kacarlar` — «Yapılan savaşta Muhammed Hasan Han yenildi ve kaçarken öldürüldü (15 Cemâziyelâhir 1172 / 13 Şubat 1759)» · post-it #173",
     ic_not:"TDV `kerim-han-zend` aynı olayı 1758 yılına koyar; gün TDV `kacarlar`dan (hicrî ve mîlâdî birlikte veriliyor)." },
-{ bolge:1, t:"1818-01-01", b:"Beaufort (Beaufort West) kasabası kuruldu", tur:"kurulus", onem:1, dunya:1, kapsam:"dis", yer_id:"Beaufort West",
+{ kimlik:"m-014820", bolge:1, t:"1818-01-01", b:"Beaufort (Beaufort West) kasabası kuruldu", tur:"kurulus", onem:1, dunya:1, kapsam:"dis", yer_id:"Beaufort West",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"],
   d:"İngiliz Ümit Burnu Kolonisi'nde, Karoo'daki Hooyvlakte çiftliği üzerinde Beaufort kasabası kuruldu.",
   kaynak:"South African History Online (SAHO), 'Beaufort West', https://sahistory.org.za/place/beaufort-west-cape-town — AYNEN: \"A Town 573 km from Cape Town, established in 1818 on the Farm: ''Hooyvlakte''.\" · hassasiyet: YIL · SAHO kâr amacı gütmeyen eğitim/arşiv kurumu (akademik yayın değil)" },
 
 // ── 1826 ─────────────────────────────────────────────────────────────
-{ bolge:1, t:"1826-01-01", b:"Belh Buhara emîrinin işgaline uğradı", tur:"fetih", onem:2, dunya:2, kapsam:"dis", yer_id:"Belh",
+{ kimlik:"m-014974", bolge:1, t:"1826-01-01", b:"Belh Buhara emîrinin işgaline uğradı", tur:"fetih", onem:2, dunya:2, kapsam:"dis", yer_id:"Belh",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Dürrânî Afgan hâkimiyetindeki Belh, 1826'da Buhara emîrinin işgaline uğradı; şehir 1841'de Afganlılar tarafından yeniden alındı.",
   kaynak:"TDV `belh` — AYNEN: \"1826’da Buhara Emîri Özbek Han’ın işgaline uğrayan şehir 1841’de Afganlılar tarafından tekrar ele geçirildi\" · hassasiyet: YIL · NOT: verideki Belh `buhara` dönemi 1841'e karşı ölçülmeli" },
 
 // ── 1830 ─────────────────────────────────────────────────────────────
-{ bolge:1, t:"1830-01-01", b:"Rusya İşim üzerinde Akmola kalesini kurdu", tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis", yer_id:"Akmola (Akmolinsk)",
+{ kimlik:"m-015078", bolge:1, t:"1830-01-01", b:"Rusya İşim üzerinde Akmola kalesini kurdu", tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis", yer_id:"Akmola (Akmolinsk)",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Rusya, İşim ırmağı üzerindeki Karautkul'da Akmola kalesini inşa ederek burayı Sibirya Kırgızlarının (Kazaklarının) ülkesinin merkez kasabası yaptı.",
   kaynak:"e-history.kz (Kazakistan devlet tarih portalı), 'History of Astana', https://e-history.kz/en/history-of-kazakhstan/show/9740 — AYNEN: \"Akmola's history starts in 1830 with the construction of the Akmola fortress in Karautkul\" · hassasiyet: YIL" },
 
 // ── 1847 ─────────────────────────────────────────────────────────────
-{ bolge:1, t:"1847-01-01", b:"Kopal tahkimatı kuruldu — Kuzey Yedisu Rusya'ya bağlanmaya başladı", tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis", yer_id:"Kopal (Kapal)",
+{ kimlik:"m-015415", bolge:1, t:"1847-01-01", b:"Kopal tahkimatı kuruldu — Kuzey Yedisu Rusya'ya bağlanmaya başladı", tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis", yer_id:"Kopal (Kapal)",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Rusya, Kıdemli Cüz Kazaklarının talebiyle Yedisu Alatau'sunun eteğinde Kopal tahkimatını kurdu. Kaynağa göre bu, İli ırmağına kadar Kuzey Yedisu'nun Rusya'ya katılmasını kolaylaştırdı.",
   kaynak:"Kolesnik, Tarasov, Gergilev, Novoseltsev, 'Interethnic Relations in Russian Central Asia (19th – Early 20th Centuries)', Journal of Siberian Federal University. Humanities & Social Sciences (2018), https://pdfs.semanticscholar.org/b1ce/f0037e4e072c5bce70f3c8efce2f61f9ad9a.pdf — AYNEN: \"The foundation of the Kopal fortification at the foot of the Semirechye Alatau in 1847 by the request of the Kazakhs from the Senior zhuz favoured the accession of all the Northern Semirechye, stretching up to the Ili river, to Russia\" · hassasiyet: YIL · NOT: aynı kırılmadaki Almatı (Vernıy) için 1847 DESTEKLENMEZ (TDV `kazakistan` ilhak fermanı 1854)" },
 
 // ── 1852 ─────────────────────────────────────────────────────────────
-{ bolge:1, t:"1852-01-01", b:"Kıyı tüccarları Kazeh'e (Tabora) yerleşti", tur:"kurulus", onem:1, dunya:1, kapsam:"dis", yer_id:"Tabora (Kazeh)",
+{ kimlik:"m-015529", bolge:1, t:"1852-01-01", b:"Kıyı tüccarları Kazeh'e (Tabora) yerleşti", tur:"kurulus", onem:1, dunya:1, kapsam:"dis", yer_id:"Tabora (Kazeh)",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"],
   d:"Bir yerel hükümdarla çatışmanın ardından Doğu Afrika kıyısından gelen tüccarlar güneye göç etti; Unyanyembe reisi Fundikira onlara merkezi Itetemia yakınında yerleşme yeri verdi. Bu yerleşim Tabora kervan merkezinin çekirdeği oldu.",
   kaynak:"K. Pallaver, 'A triangle: Spatial processes of urbanization and political power in 19th-century Tabora, Tanzania', Afriques 11 (2020), https://journals.openedition.org/afriques/2871 — AYNEN: \"In 1852, however, after a conflict with a local ruler, the coastal traders moved to the south where the mtemi Fundikira offered them a place to settle close to the capital of his chiefdom, Itetemia.\" · hassasiyet: YIL · ikinci okuma bot engeline takıldı (tek okuma) · NOT: aynı makaleye göre Zengibar valisi ancak 1860'ların başında atandı — verideki `umman-zengibar` sahipliği 1852 için desteklenmiyor" },
 
 // ── 1880-06 ──────────────────────────────────────────────────────────
-{ bolge:1, t:"1880-06-13", b:"Brazza Franceville'i kurdu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Fransvil (Franceville)",
+{ kimlik:"m-016209", bolge:1, t:"1880-06-13", b:"Brazza Franceville'i kurdu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Fransvil (Franceville)",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"],
   d:"Pierre Savorgnan de Brazza, Mpassa ırmağına bakan kayalık bir çıkıntı üzerinde Fransa adına Franceville karakolunu kurdu.",
   kaynak:"R. Pourtier, 'De Franceville à Masuku, ontogenèse d'une ville centenaire', Bulletin de l'Association de géographes français 57/473 (1980), https://www.persee.fr/doc/bagf_0004-5322_1980_num_57_473_5203 — AYNEN: \"C'était le 13 juin 1880, sur un éperon rocheux dominant la rivière Mpassa.\" · hassasiyet: GÜN · veri kırılması 19 Eyl'de 06-01'den 06-13'e çekildi" },
 
 // ── 1888 ─────────────────────────────────────────────────────────────
-{ bolge:2, t:"1888-05-01", b:"Hadramut sahili (Mükellâ) İngiliz himayesine girdi", tur:"antlasma", onem:2, dunya:2, kapsam:"dis", yer_id:"Mukalla",
+{ kimlik:"m-016374", bolge:2, t:"1888-05-01", b:"Hadramut sahili (Mükellâ) İngiliz himayesine girdi", tur:"antlasma", onem:2, dunya:2, kapsam:"dis", yer_id:"Mukalla",
   ic_not_gun:"KUTU-H4-1015: yıl yer tutucusu 1888-01-01'di; gün Aitchison, A Collection of Treaties c. XI No. LXXI (himaye antlaşması metni): 1 Mayıs 1888'de Şihr'de imzalandı. TDV hadramut yalnız yılı verir. Mukalla yerleşiminin ingiltere dönemi başlangıcı da aynı güne çekildi.",
   etiket:["antlasma","toprak-kazanc","konu-siyasi"],
   d:"Şihr ve Mükellâ dahil Hadramut sahiline hâkim olan Yâfiîler (Kuaytîler) ile İngiltere arasında himaye antlaşması imzalandı; İngilizler sahildeki Yâfiî yönetiminin dış ilişkilerini tamamen üstlendi.",
   kaynak:"TDV `hadramut` — AYNEN: \"İngilizler, 1888’de imzaladıkları himaye antlaşmasıyla da sahilde hâkim olan Yâfiîler’in dış ilişkilerini tamamen üzerlerine aldılar.\" · Aitchison c. XI No. LXXI (gün: 1 Mayıs 1888) · hassasiyet: GÜN · NOT: himaye (tâbi) ilişkisi; veride doğrudan `ingiltere`" },
 
 // ── 1890 ─────────────────────────────────────────────────────────────
-{ bolge:1, t:"1890-01-01", b:"Fransızlar Colof'un tamamına hâkim oldu", tur:"toprak-kayip", onem:2, dunya:2, kapsam:"dis", yer_id:"Linguère (Colof)",
+{ kimlik:"m-016411", bolge:1, t:"1890-01-01", b:"Fransızlar Colof'un tamamına hâkim oldu", tur:"toprak-kayip", onem:2, dunya:2, kapsam:"dis", yer_id:"Linguère (Colof)",
   etiket:["siyasi","toprak-kayip","konu-siyasi"],
   d:"Kabile reisleriyle yaptıkları anlaşmalarla bölgeyi sömürgeleştiren Fransızlar 1890'da Colof'un tamamına hâkim oldu.",
   kaynak:"TDV `colof` — AYNEN: \"Kabile reisleriyle yaptıkları anlaşmalarla bölgeyi sömürgeleştirmeyi başaran Fransızlar 1890’da Colof’un tamamına hâkim olmuşlardır.\" · hassasiyet: YIL" },
 
 // ── 1893 ─────────────────────────────────────────────────────────────
-{ bolge:1, t:"1893-01-01", b:"Cenne Fransızlarca işgal edildi", tur:"fetih", onem:2, dunya:2, kapsam:"dis", yer_id:"Cenne (Djenné)",
+{ kimlik:"m-016455", bolge:1, t:"1893-01-01", b:"Cenne Fransızlarca işgal edildi", tur:"fetih", onem:2, dunya:2, kapsam:"dis", yer_id:"Cenne (Djenné)",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"El-Hâc Ömer'in kurduğu devletin elindeki Cenne, 1893'te Fransız kuvvetlerince işgal edilerek Fransız Sudanı'na katıldı.",
   kaynak:"TDV `cenne` — AYNEN: \"Cenne 1861’de Hacı Ömer el-Hadîdî yönetimindeki Fûlânîler tarafından ele geçirildi; 1893’te ise Fransız kuvvetlerince işgal edilerek Fransız Sudanı topraklarına katıldı.\" · hassasiyet: YIL" },
 
 // ── 1894 ─────────────────────────────────────────────────────────────
-{ bolge:1, t:"1894-01-01", b:"Gweru askerî karakol olarak kuruldu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Gveru",
+{ kimlik:"m-016469", bolge:1, t:"1894-01-01", b:"Gweru askerî karakol olarak kuruldu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Gveru",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"],
   d:"Bugünkü Zimbabve'nin orta kesiminde Gweru şehri askerî bir karakol olarak kuruldu; sonradan tarım merkezi oldu ve 1914'te belediye statüsü aldı.",
   kaynak:"Britannica, 'Gweru', https://www.britannica.com/place/Gweru — AYNEN: \"The modern town, founded in 1894 as a military outpost, developed as an agricultural centre and became a municipality in 1914.\" · hassasiyet: YIL" },
 
 // ── 1897 ─────────────────────────────────────────────────────────────
-{ bolge:1, t:"1897-01-01", b:"Bagirmi Sultanlığı Fransız himayesine girdi", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"Massenya",
+{ kimlik:"m-016535", bolge:1, t:"1897-01-01", b:"Bagirmi Sultanlığı Fransız himayesine girdi", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"Massenya",
   etiket:["antlasma","toprak-kayip","konu-siyasi"],
   d:"Râbih'in tehdidi karşısında Bagirmi hükümdarı Gavrang Fransa ile zorunlu bir himaye antlaşması yaptı. Buna tepki gösteren Râbih Bagirmi'yi işgale yönelince Gavrang başşehir Masinya'yı kendi eliyle yaktı.",
   kaynak:"TDV `bagirmi` — AYNEN: \"Bu durum karşısında Gavrang Fransa ile mecburen bir himaye antlaşması yaptı (1897) ve buna şiddetli tepki gösteren Râbih’in Bagirmi’yi işgale yönelmesi üzerine kendi eli ile başşehri Masinya’yı yaktı.\" · hassasiyet: YIL · NOT: himaye; bölgenin tam denetimi TDV'ye göre 1900" },
 
 // ── 1898 ─────────────────────────────────────────────────────────────
-{ bolge:1, t:"1898-01-01", b:"Gao Fransızlarca işgal edildi", tur:"fetih", onem:2, dunya:2, kapsam:"dis", yer_id:"Gao",
+{ kimlik:"m-016548", bolge:1, t:"1898-01-01", b:"Gao Fransızlarca işgal edildi", tur:"fetih", onem:2, dunya:2, kapsam:"dis", yer_id:"Gao",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Nijer kıyısındaki eski Songay başşehri Gao 1898'de Fransızlarca işgal edildi; işgalden sonra şehir yeniden büyüyerek bölgenin merkezi oldu.",
   kaynak:"TDV `gao` — AYNEN: \"Ancak Fransız işgalinden (1898) sonra burası yeniden büyüyerek bölgenin merkezi oldu.\" · hassasiyet: YIL · NOT: veride önceki sahip `fas`; 1898'de Fas sahipliğine dayanak görülmedi" },
 
 // ── 1903-07-27 ───────────────────────────────────────────────────────
-{ bolge:1, t:"1903-07-27", b:"Burmi Savaşı — Sokoto Halifeliği'nin siyasî hâkimiyeti sona erdi", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Bauci (Bauchi)",
+{ kimlik:"m-016650", bolge:1, t:"1903-07-27", b:"Burmi Savaşı — Sokoto Halifeliği'nin siyasî hâkimiyeti sona erdi", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Bauci (Bauchi)",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"İngilizlerin Sokoto'yu işgalinden sonra kaçan Halife Muhammed Tâhir, İngilizlerle yaptığı yeni bir savaşta öldürüldü; yaklaşık bir asır süren Sokoto halifeliğinin siyasî hâkimiyeti sona erdi.",
   kaynak:"TDV `sokoto` — AYNEN: \"Askerlerinin çoğunu kaybettikten sonra kaçmayı başaran Tâhir’in İngilizler’le yaptığı yeni bir savaşta öldürülmesiyle yaklaşık bir asır süren Sokoto halifeliğinin siyasî hâkimiyeti sona erdi (27 Temmuz 1903).\" · savaşın adı TDV `elfa-hasim`: \"1903’te Burmi savaşının ardından\" · hassasiyet: GÜN, veriyle birebir · NOT: Yola için TDV `adamava` 1901 der" },
 
 // ── 1904 ─────────────────────────────────────────────────────────────
-{ bolge:1, t:"1904-01-01", b:"Nakuru resmen kasaba olarak kuruldu", tur:"kurulus", onem:1, dunya:1, kapsam:"dis", yer_id:"Nakuru",
+{ kimlik:"m-016658", bolge:1, t:"1904-01-01", b:"Nakuru resmen kasaba olarak kuruldu", tur:"kurulus", onem:1, dunya:1, kapsam:"dis", yer_id:"Nakuru",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"],
   d:"Uganda Demiryolu üzerindeki konumu sayesinde Nakuru resmen kasaba olarak kuruldu ve bölgenin tarım ürünleri merkezi oldu.",
   kaynak:"Nakuru County Government, 'History', https://www.nakuru.go.ke/history/ — AYNEN: \"1904 Growth as a Railway Town Nakuru was officially established as a town due to its strategic location along the railway\" · hassasiyet: YIL" },
 
 // ── 1911 ─────────────────────────────────────────────────────────────
-{ t:"1911-01-01", b:"Fransızlar Canet'i (Djanet) işgal etti", tur:"fetih", onem:2, dunya:2, kapsam:"ic", yer_id:"Cânet (Djanet)",
+{ kimlik:"m-016789", t:"1911-01-01", b:"Fransızlar Canet'i (Djanet) işgal etti", tur:"fetih", onem:2, dunya:2, kapsam:"ic", yer_id:"Cânet (Djanet)",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Gat'a bağlı Osmanlı nahiyesi Canet 1911'de Fransızlarca işgal edildi. Nahiye müdürü Şeyh Amud bu tarihe kadar Osmanlı Devleti'nden maaş almıştı.",
   kaynak:"TDV `tevarik` — AYNEN: \"Şeyh Amud 1911 yılında Fransızlar’ın burayı işgal etmesine kadar Osmanlı Devleti’nden maaş aldı.\" · hassasiyet: YIL · UYARI: aynı madde \"3 Mayıs 1911’de Canet, Osmanlı nahiyesi olarak kayıtlıydı\" der — işgal Mayıs'tan SONRA; veride önceki sahip `tuareg-accer`, TDV'ye göre Osmanlı" },
 
 // ── 1914 ─────────────────────────────────────────────────────────────
-{ bolge:1, t:"1915-01-01", kesinlik:"yil", gun:"1915 (bahar; gün kaynakta yok)", b:"Anchorage Alaska Demiryolu merkezi olarak kuruldu", tur:"kurulus", onem:1, dunya:1, kapsam:"dis", yer_id:"Anchorage",
+{ kimlik:"m-017040", bolge:1, t:"1915-01-01", kesinlik:"yil", gun:"1915 (bahar; gün kaynakta yok)", b:"Anchorage Alaska Demiryolu merkezi olarak kuruldu", tur:"kurulus", onem:1, dunya:1, kapsam:"dis", yer_id:"Anchorage",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"],
   d:"Kongre'nin 12 Mart 1914'te Alaska Railroad Act'i kabul etmesinin ardından, 1915 baharında Alaska Mühendislik Komisyonu Ship Creek'te demiryolu şantiyesini kurdu; kıyıda çadır kent doğdu, Nisan 1915'te posta idaresi yeni kasabaya Anchorage adını verdi. Şehir kuzeyde Fairbanks'a uzanan Alaska Demiryolu'nun merkezi oldu.",
   kaynak:"Cook Inlet Historical Society, Legends & Legacies, Anchorage 1910-1940 — Anchorage Timeline (https://www.alaskahistory.org/anchorage-timeline): «1915, spring: “Tent City” develops on the north shore of Ship Creek» ; Alaska Railroad Corporation, History (alaskarailroad.com/corporate/history): 1915 «Anchorage starts off as a tent town and serves as a railroad construction community along Ship Creek»",
@@ -403,122 +403,122 @@ window.OLAYLAR_2S_0919 = [
 // ═════════════════════════════════════════════════════════════════════
 
 // ── Diyarbakır zinciri (TDV diyarbakir) ─────────────────────────────
-{ bolge:2, t:"1343-01-01", b:"Sutayoğulları'ndan İbrâhim Şah Diyarbekir'e hâkim oldu", tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis", yer_id:"Diyarbakır",
+{ kimlik:"m-008346", bolge:2, t:"1343-01-01", b:"Sutayoğulları'ndan İbrâhim Şah Diyarbekir'e hâkim oldu", tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis", yer_id:"Diyarbakır",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"],
   d:"İlhanlı Devleti dağıldıktan sonra Celâyirliler ile Çobanlılar arasında mücadelelere sahne olan Diyarbekir yöresine Sutayoğulları'ndan İbrâhim Şah hâkim oldu; hâkimiyeti 1353'e kadar sürdü.",
   kaynak:"TDV `diyarbakir` — AYNEN: \"İlhanlı Devleti’nin dağılmasından sonra Celâyirliler ve Çobanlılar arasında mücadelelere sahne olan Diyarbekir yöresine 1343-1353 yılları arasında Sutayoğulları’ndan İbrâhim Şah hâkim olduysa da\" · hassasiyet: YIL" },
-{ bolge:2, t:"1353-01-01", b:"İbrâhim Şah'ın ölümüyle Diyarbekir Celâyirlilerin idaresine girdi", tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis", yer_id:"Diyarbakır",
+{ kimlik:"m-008498", bolge:2, t:"1353-01-01", b:"İbrâhim Şah'ın ölümüyle Diyarbekir Celâyirlilerin idaresine girdi", tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis", yer_id:"Diyarbakır",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"],
   d:"Diyarbekir yöresine 1343'ten beri hâkim olan Sutayoğlu İbrâhim Şah'ın ölümü üzerine bölge Celâyirlilerin idaresine girdi.",
   kaynak:"TDV `diyarbakir` — AYNEN: \"1343-1353 yılları arasında Sutayoğulları’ndan İbrâhim Şah hâkim olduysa da onun ölümü üzerine bölge Celâyirliler’in idaresine girdi.\" · hassasiyet: YIL (1353 aralığın ucundan)" },
-{ bolge:4, t:"1394-04-25", b:"Timur Diyarbekir'i (Âmid) zaptedip yağmaladı", tur:"fetih", onem:3, dunya:3, kapsam:"dis", yer_id:"Diyarbakır",
+{ kimlik:"m-008979", bolge:4, t:"1394-04-25", b:"Timur Diyarbekir'i (Âmid) zaptedip yağmaladı", tur:"fetih", onem:3, dunya:3, kapsam:"dis", yer_id:"Diyarbakır",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Timur 25 veya 26 Nisan 1394'te Diyarbekir'i zaptetti ve şehri yağmaladı.",
   kaynak:"TDV `diyarbakir` — AYNEN: \"25 veya 26 Nisan 1394’te Timur tarafından zaptedilerek yağma edilen şehir\" · hassasiyet: GÜN (kaynak 25/26 diyor; erken uç yazıldı)" },
-{ bolge:4, t:"1401-01-01", b:"Diyarbekir Karayülük Osman Bey'e verildi — Akkoyunlu hâkimiyeti başladı", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"Diyarbakır",
+{ kimlik:"m-009083", bolge:4, t:"1401-01-01", b:"Diyarbekir Karayülük Osman Bey'e verildi — Akkoyunlu hâkimiyeti başladı", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"Diyarbakır",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"],
   d:"Timur'un 1394'te zaptettiği Diyarbekir 1401'de Karayülük Osman Bey'e verildi ve böylece bölgede Akkoyunlu hâkimiyeti başladı.",
   kaynak:"TDV `diyarbakir` — AYNEN: \"şehir 1401’de Karayülük Osman Bey’e verildi ve böylece bölgede Akkoyunlu hâkimiyeti başlamış oldu\" · hassasiyet: YIL" },
 
 // ── Enez 1355 ────────────────────────────────────────────────────────
-{ bolge:3, t:"1355-01-01", b:"Enez Ceneviz idaresine geçti (Gattilusi ailesi)", tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis", yer_id:"Enez",
+{ kimlik:"m-008518", bolge:3, t:"1355-01-01", b:"Enez Ceneviz idaresine geçti (Gattilusi ailesi)", tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis", yer_id:"Enez",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"],
   d:"Bizans devrinde önemli bir liman şehri olan Enez 1355'te Ceneviz idaresine geçti ve Gattilusi ailesince yönetildi.",
   kaynak:"TDV `ayasofya-camii--enez` — AYNEN: \"Bizans devrinde önemli bir liman şehri olan Enez 1355’te Cenova idaresine geçmiş ve Gattelusi ailesi tarafından idare edilmişti.\" · hassasiyet: YIL · (`enez` slug'ı 302/ölü)" },
 
 // ── Erzincan-Bayburt 1378 ────────────────────────────────────────────
-{ bolge:2, t:"1378-01-01", b:"Pîr Hüseyin Bey'in ölümüyle Erzincan ve Bayburt Mutahharten'e geçti", tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis", yer_id:"Erzincan",
+{ kimlik:"m-008739", bolge:2, t:"1378-01-01", b:"Pîr Hüseyin Bey'in ölümüyle Erzincan ve Bayburt Mutahharten'e geçti", tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis", yer_id:"Erzincan",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"],
   d:"Erzincan emîri Pîr Hüseyin Bey'in ölümü üzerine Erzincan ve Bayburt, Eretna emîrlerinden Mutahharten'in eline geçti; Mutahharten Erzincan emîri oldu.",
   kaynak:"TDV `akkoyunlular` — AYNEN: \"Onun da ölümü üzerine (1378), Erzincan ve Bayburt Eretna emîrlerinden Mutahharten’in eline geçti.\" · TDV `erzincan`: \"Pîr Hüseyin Bey’in vefatıyla (1378) Eretna emîrlerinden Mutahharten’in Erzincan emîri olması\" · hassasiyet: YIL" },
 
 // ── Karlovac 13 Temmuz 1579 ──────────────────────────────────────────
-{ bolge:3, t:"1579-07-13", b:"Karlovac kalesi kuruldu", tur:"kurulus", onem:3, dunya:2, kapsam:"dis", yer_id:"Karlovac",
+{ kimlik:"m-011672", bolge:3, t:"1579-07-13", b:"Karlovac kalesi kuruldu", tur:"kurulus", onem:3, dunya:2, kapsam:"dis", yer_id:"Karlovac",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Hırvatistan'ı ve Avusturya veraset topraklarını Osmanlılara karşı korumak için Kupa ile Korana arasındaki taşkın alanında Karlovac kalesi kuruldu; kaleyi Hırvatistan askerî sınırının komutanı Arşidük II. Karl yaptırdı.",
   kaynak:"Hrvatska enciklopedija (LZMK), 'Karlovac', https://www.enciklopedija.hr/clanak/karlovac — AYNEN: \"Osnovan je 13. VII. 1579. kao tvrđava za obranu Hrvatske i austrijskih nasljednih zemalja od Osmanlija\" · hassasiyet: GÜN" },
 
 // ── Zaria 1806 ───────────────────────────────────────────────────────
-{ bolge:1, t:"1806-01-01", b:"Osman b. Fûdî'nin cihad ordusu Zaria'yı aldı", tur:"fetih", onem:2, dunya:2, kapsam:"dis", yer_id:"Zaria (Zazzau)",
+{ kimlik:"m-014512", bolge:1, t:"1806-01-01", b:"Osman b. Fûdî'nin cihad ordusu Zaria'yı aldı", tur:"fetih", onem:2, dunya:2, kapsam:"dis", yer_id:"Zaria (Zazzau)",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Osman b. Fûdî'nin başlattığı cihad sırasında Gobir başşehri Alkalawa'ya yapılan ilk saldırı başarısız olduysa da 1806'da Zaria ele geçirildi.",
   kaynak:"TDV `osman-b-fudi` — AYNEN: \"Aynı yıl içinde Gobir’in başşehri Alkalawa’ya düzenlenen ilk saldırı başarısızlıkla sonuçlandıysa da 1806’da Zaria ele geçirildi.\" · hassasiyet: YIL" },
 
 // ── Cenne 1861 · Hamdullahi 16 Mayıs 1862 ────────────────────────────
-{ bolge:1, t:"1861-01-01", b:"El-Hâc Ömer'in Fûlânîleri Cenne'yi aldı", tur:"fetih", onem:2, dunya:2, kapsam:"dis", yer_id:"Cenne (Djenné)",
+{ kimlik:"m-015722", bolge:1, t:"1861-01-01", b:"El-Hâc Ömer'in Fûlânîleri Cenne'yi aldı", tur:"fetih", onem:2, dunya:2, kapsam:"dis", yer_id:"Cenne (Djenné)",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Mâsînâ Devleti'nin garnizon bulundurduğu Cenne, 1861'de el-Hâc Ömer yönetimindeki Fûlânîlerin eline geçti.",
   kaynak:"TDV `cenne` — AYNEN: \"Cenne 1861’de Hacı Ömer el-Hadîdî yönetimindeki Fûlânîler tarafından ele geçirildi\" · hassasiyet: YIL · ÇELİŞKİ: TDV `mali` Mâsînâ'nın sonunu 16 Mayıs 1862 verir (Cenne'yi ayrıca tarihlemez)" },
-{ bolge:1, t:"1862-05-16", b:"El-Hâc Ömer Hamdullahi'yi aldı — Mâsînâ Devleti'nin sonu", tur:"fetih", onem:3, dunya:2, kapsam:"dis", yer_id:"Hamdullahi",
+{ kimlik:"m-015762", bolge:1, t:"1862-05-16", b:"El-Hâc Ömer Hamdullahi'yi aldı — Mâsînâ Devleti'nin sonu", tur:"fetih", onem:3, dunya:2, kapsam:"dis", yer_id:"Hamdullahi",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Segu'dan kaçan Bina Ali'nin sığındığı Mâsînâ'nın müttefik birlikleri yenildi; Mâsînâ'nın merkezi Hamdullahi el-Hâc Ömer'in eline geçti, Bina Ali ve Ahmedü Ahmedü idam edildi.",
   kaynak:"TDV `mali` — AYNEN: \"Mâsînâ’nın merkezi Hamdallahi 16 Mayıs 1862 tarihinde el-Hâc Ömer’in eline geçti; Bina Ali ve Ahmedü Ahmedü idam edildi.\" · hassasiyet: GÜN" },
 
 // ── Kaffa Ekim 1897 ──────────────────────────────────────────────────
-{ bolge:1, t:"1897-10-01", b:"Kaffa Krallığı Habeşistan'a katıldı — son kral Gaki Şeroço esir düştü", tur:"fetih", onem:3, dunya:2, kapsam:"dis", yer_id:"Bonga (Kaffa)",
+{ kimlik:"m-016545", bolge:1, t:"1897-10-01", b:"Kaffa Krallığı Habeşistan'a katıldı — son kral Gaki Şeroço esir düştü", tur:"fetih", onem:3, dunya:2, kapsam:"dis", yer_id:"Bonga (Kaffa)",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"II. Menelik'in Ras Walda Giyorgis komutasındaki kuvvetleri Mart 1897'de Kaffa'ya girdi. Ağır çarpışmalardan sonra Kaffa fethedildi; son kral Gaki Şeroço Ekim 1897'de yakalanıp teslim oldu.",
   kaynak:"E. Haberland, 'Gaki Sherocho', Encyclopaedia Africana Dictionary of African Biography I (DACB yeniden basımı), https://dacb.org/stories/ethiopia/gaki-sherocho/ — AYNEN: \"After heavy fighting, Kaffa was conquered, and Gaki Sherocho was captured and submitted, in October 1897.\" · hassasiyet: AY (10-01 = Ekim, gün bilinmiyor)" },
 
 // ── Nairobi 1899 ─────────────────────────────────────────────────────
-{ bolge:1, t:"1899-01-01", b:"Uganda Demiryolu'nun Nairobi ikmal deposu kuruldu", tur:"kurulus", onem:2, dunya:1, kapsam:"dis", yer_id:"Nairobi",
+{ kimlik:"m-016574", bolge:1, t:"1899-01-01", b:"Uganda Demiryolu'nun Nairobi ikmal deposu kuruldu", tur:"kurulus", onem:2, dunya:1, kapsam:"dis", yer_id:"Nairobi",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"],
   d:"Bugünkü Nairobi'nin bulunduğu, o zamana kadar büyük ölçüde ıssız bataklık alanda İngilizler Mombasa'yı Uganda'ya bağlayan Uganda Demiryolu'nun ikmal deposunu kurdu.",
   kaynak:"Nairobi City County, 'History', https://nairobi.go.ke/history — AYNEN: \"The area Nairobi currently occupies was essentially uninhabited swamp until a supply depot of the Uganda Railway was built by the British in 1899 linking Mombasa to Uganda.\" · Kenya Railways Corporation broşürü: \"1899: Rail head reach Nyrobi\" · hassasiyet: YIL" },
 
 // ── Yola 1901 ────────────────────────────────────────────────────────
-{ bolge:1, t:"1901-01-01", b:"Adamava paylaşıldı — Yola İngiliz Kuzey Nijerya'sında kaldı", tur:"antlasma", onem:2, dunya:2, kapsam:"dis", yer_id:"Yola",
+{ kimlik:"m-016612", bolge:1, t:"1901-01-01", b:"Adamava paylaşıldı — Yola İngiliz Kuzey Nijerya'sında kaldı", tur:"antlasma", onem:2, dunya:2, kapsam:"dis", yer_id:"Yola",
   etiket:["antlasma","toprak-kayip","konu-siyasi"],
   d:"Adamava, İngiltere'ye bağlı Kuzey Nijerya ile Almanya'ya bağlı Kamerun arasında paylaşıldı; Adama'nın dördüncü oğlu Bobbo Ahmedü İngiliz bölgesinde Yola emîri oldu.",
   kaynak:"TDV `adamava` — AYNEN: \"1901’de Adamava, İngiltere’ye bağlı Kuzey Nijerya ile Almanya’ya bağlı Kamerun arasında paylaşılmış ve Adama’nın dördüncü oğlu Bobbo Ahmedü (Bobo Amadu), İngiliz bölgesinde Yola emîri olmuştur.\" · hassasiyet: YIL" },
 
 // ── 1905 ─────────────────────────────────────────────────────────────
-{ bolge:1, t:"1905-01-01", kesinlik:"yil", b:"Orenburg-Taşkent demiryolunda Aral Denizi istasyonu açıldı — Aralsk yerleşimi kuruldu", tur:"kurulus", onem:1, dunya:1, kapsam:"dis", yer_id:"Aralsk (Aral)",
+{ kimlik:"m-016671", bolge:1, t:"1905-01-01", kesinlik:"yil", b:"Orenburg-Taşkent demiryolunda Aral Denizi istasyonu açıldı — Aralsk yerleşimi kuruldu", tur:"kurulus", onem:1, dunya:1, kapsam:"dis", yer_id:"Aralsk (Aral)",
   etiket:["konu-ekonomi","konu-siyasi"],
   d:"Rus İmparatorluğu'nun Orenburg ile Taşkent'i bağlayan demiryolu Aral Denizi'nin kuzeydoğu ucundan geçerken kıyıda 'Aralskoye More' istasyonu açıldı; istasyonun yanında bir balıkçı yerleşimi doğdu. Yerleşim 1938'de şehir statüsü alarak Aralsk adını aldı.",
   kaynak:"Büyük Sovyet Ansiklopedisi (3. baskı) 'Аральск' (https://dic.academic.ru/dic.nsf/bse/64755/) — AYNEN: \"Основан в 1905 в связи со строительством железной дороги Оренбург — Ташкент; город — с 1938.\" · Toponimik sözlük 'Аральск' (https://dic.academic.ru/dic.nsf/enc_geo/566/): 'Возник как пос. при ст. Аральское Море (открыта в 1905 г.)' · hassasiyet: YIL · KUTU-VERI-1015 (0052/H-0103)" },
 
 // ── Vaday 2 Haziran 1909 ─────────────────────────────────────────────
-{ bolge:1, t:"1909-06-02", b:"Fransızlar Abeşe'yi aldı — Vedây Sultanlığı'nın sonu",yer:"Biltine, Fada (Ennedi), Iriba, Ounianga, Vara (Wara)", tur:"fetih", onem:3, dunya:2, kapsam:"dis", yer_id:"Abeşe (Abéché)", odak_yer:["Abeşe (Abéché)","Iriba"],
+{ kimlik:"m-016762", bolge:1, t:"1909-06-02", b:"Fransızlar Abeşe'yi aldı — Vedây Sultanlığı'nın sonu",yer:"Biltine, Fada (Ennedi), Iriba, Ounianga, Vara (Wara)", tur:"fetih", onem:3, dunya:2, kapsam:"dis", yer_id:"Abeşe (Abéché)", odak_yer:["Abeşe (Abéché)","Iriba"],
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Doğuya ilerlemesini sürdüren Fransızlar Vedây'ın başşehri Abeşe'yi (Ebîşe) ele geçirerek Vedây Sultanlığı'na son verdi; son sultan başşehrini kurtaramadan çekildi.",
   kaynak:"TDV `veday` (başlık: 1635-1909) — AYNEN: \"Doğuya ilerlemeyi sürdüren Fransızlar 2 Haziran 1909’da Ebîşe’yi ele geçirerek Vedây Sultanlığı’na son verdiler.\" · hassasiyet: GÜN" },
 
 // KUTU-VERI-1015 — Kandehar 1383 (Emre kararı 15 Ekim 2026, KARARLAR-EMRE-1015 #7): Eski Kandehar s: kert → timurlu kırılması
-{ bolge:1, t:"1383-01-01", b:"Timur Kandehar'ı Kertler'den aldı ve torunu Pîr Muhammed'e verdi", tur:"fetih", onem:2, dunya:2, kapsam:"dis", yer_id:"Eski Kandehar (Şehr-i Köhne)",
+{ kimlik:"m-008813", bolge:1, t:"1383-01-01", b:"Timur Kandehar'ı Kertler'den aldı ve torunu Pîr Muhammed'e verdi", tur:"fetih", onem:2, dunya:2, kapsam:"dis", yer_id:"Eski Kandehar (Şehr-i Köhne)",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"], taraflar:["timurlu","kert"],
   d:"1281'den beri İlhanlıların vasalı Herat Kertlerinin elinde bulunan Kandehar, Timur'un Horasan seferleri sırasında zaptedildi ve torunu Pîr Muhammed'e verildi; şehir bundan sonra Timurlu valilerince yönetildi.",
   kaynak:"TDV `kandehar` (A. Özcan) — AYNEN: \"680’de (1281) İlhanlılar’ın vasalı Herat hâkimi Şemseddin Kert’in eline geçti\" · \"785’te (1383) Timur tarafından zaptedilerek torunu Pîr Muhammed’e verilen şehir\" · hassasiyet: YIL" },
 // KARAR-UYG-1015 (G4) — Songhay: Dia (Zâgha) 1494 · Agadez 1515 tâbiliği · Bilma 1759
-{ bolge:1, t:"1494-01-01", kesinlik:"yil", b:"Askiya Muhammed Zâgha'yı (Dia) aldı", tur:"fetih", onem:2, dunya:1, kapsam:"dis", yer_kon:[14.3487, -4.9619],
+{ kimlik:"m-010253", bolge:1, t:"1494-01-01", kesinlik:"yil", b:"Askiya Muhammed Zâgha'yı (Dia) aldı", tur:"fetih", onem:2, dunya:1, kapsam:"dis", yer_kon:[14.3487, -4.9619],
   etiket:["askeri","toprak-kazanc","konu-askeri"], taraflar:["songhay-imparatorlugu"],
   d:"Songhay tahtına çıkan Askiya Muhammed, H. 899 yılının sonunda kardeşi Kurmina-Fâri Amar Komzâgho aracılığıyla Nijer iç deltasının batısındaki Zâgha (Dia) şehrini ele geçirdi.",
   kaynak:"es-Sa'dî, Tarikh es-Soudan, trc. O. Houdas (Paris 1900) s.118-119 — AYNEN: \"A la fin de l'année 899 (1494), Askia-Mohammed s'empara de Zâgha par l'intermédiaire de son frère le Kourmina-Fâri Amar-Komzâgho\" · hassasiyet: YIL" },
 
-{ bolge:1, t:"1515-01-01", kesinlik:"yil", b:"Agadez Songhay'a bağlandı", tur:"vassal", onem:2, dunya:1, kapsam:"dis", yer_id:"Agadez",
+{ kimlik:"m-010574", bolge:1, t:"1515-01-01", kesinlik:"yil", b:"Agadez Songhay'a bağlandı", tur:"vassal", onem:2, dunya:1, kapsam:"dis", yer_id:"Agadez",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"], taraflar:["songhay-imparatorlugu","agadez-sultanligi"],
   d:"Âir bölgesinin merkezi Agadez, Songhay Sultanı Askiya Muhammed tarafından Gao'ya bağlandı; şehir Songhay'ın 1591'de Tondibi'de yıkılışına kadar bu tâbiliği taşıdı.",
   kaynak:"TDV `nijer` (A. Kavas) — AYNEN: \"1515 yılında Songay Sultanı Askiya Muhammed tarafından Gao’ya bağlanan şehir\" · hassasiyet: YIL" },
 
-{ bolge:1, t:"1759-01-01", kesinlik:"yil", b:"Agadez Tuaregleri Bilma tuzluğunu Kanem-Bornu'dan aldı", tur:"fetih", onem:2, dunya:1, kapsam:"dis", yer_id:"Bilma",
+{ kimlik:"m-013706", bolge:1, t:"1759-01-01", kesinlik:"yil", b:"Agadez Tuaregleri Bilma tuzluğunu Kanem-Bornu'dan aldı", tur:"fetih", onem:2, dunya:1, kapsam:"dis", yer_id:"Bilma",
   etiket:["askeri","toprak-kazanc","konu-askeri"], taraflar:["agadez-sultanligi","kanem-bornu"],
   d:"XVIII. yüzyılda çöküş yaşayan Kanem-Bornu, 1759'da Agadez Tuaregleri Bilma tuzluğunu elinden alınca Sahra'daki birçok yerleşim yerini kaybetti.",
   kaynak:"TDV `kanim` (A. Kavas) — AYNEN: \"1759’da Agâdes Tevârikleri, Bîlmâ tuzluğunu Kânim-Bornu’nun elinden alınca Sahrâ’daki birçok yerleşim mahallini kaybettiler\" · hassasiyet: YIL" },
 
 // KARAR-UYG-1015 (Emre #13) — Güney Afrika: 37 nokta ingiltere → guney-afrika-birligi 1910-05-31
-{ bolge:1, t:"1910-05-31", b:"Güney Afrika Birliği kuruldu", tur:"kurulus", onem:3, dunya:3, kapsam:"dis", yer_id:"Kap (Cape Town)",
+{ kimlik:"m-016775", bolge:1, t:"1910-05-31", b:"Güney Afrika Birliği kuruldu", tur:"kurulus", onem:3, dunya:3, kapsam:"dis", yer_id:"Kap (Cape Town)",
   etiket:["siyasi","kurulus","konu-siyasi"], taraflar:["guney-afrika-birligi","ingiltere"],
   d:"1909 tarihli South Africa Act uyarınca Kap, Natal, Transvaal ve Oranj Nehri kolonileri 31 Mayıs 1910'da Britanya İmparatorluğu'na bağlı Güney Afrika Birliği adıyla birleşti; yürütme merkezi Pretoria, yasama merkezi Cape Town oldu. Bu birleşmeyle Kap, Natal, Transvaal ve Oranj kolonilerinin şehirleri (Kimberley, Durban, Pietermaritzburg, Potchefstroom, Port Elizabeth vd.) Güney Afrika Birliği’ne geçti.",
   kaynak:"Birlik Bildirisi, London Gazette no. 28314 (3 Aralık 1909) — AYNEN: \"the thirty-first day of May, one thousand nine hundred and ten\" · South Africa Act 1909 md. 18, 23 · TDV `guney-afrika-cumhuriyeti`: \"1910 yılında … Güney Afrika Birliği Devleti'ni kurdular\" · hassasiyet: GÜN · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): TDV İslâm Ansiklopedisi, 'Güney Afrika Cumhuriyeti' (islamansiklopedisi.org.tr/guney-afrika-cumhuriyeti); US Office of the Historian, South Africa (history.state.gov/countries/south-africa)" },
 
 // KARAR-UYG-1015 — Soyo (Kongo ağzının güney yakası) Portekiz 1885-02-14
-{ bolge:1, t:"1885-02-14", b:"Kongo Hür Devleti ile Portekiz sınır sözleşmesi — Kongo ağzının güney yakası Portekiz'e", tur:"antlasma", onem:2, dunya:2, kapsam:"dis", yer_id:"Soyo",
+{ kimlik:"m-016324", bolge:1, t:"1885-02-14", b:"Kongo Hür Devleti ile Portekiz sınır sözleşmesi — Kongo ağzının güney yakası Portekiz'e", tur:"antlasma", onem:2, dunya:2, kapsam:"dis", yer_id:"Soyo",
   etiket:["antlasma","diplomasi","konu-diplomasi"], taraflar:["portekiz-angola","kongo-serbest-devleti"],
   d:"Berlin Konferansı sürerken imzalanan sözleşmeyle Kongo Hür Devleti ile Portekiz arasındaki sınır, Kongo (Zaire) ırmağının ağzından Uango-Uango çayına kadar ırmağın kendisi olarak çizildi; Soyo'nun bulunduğu güney yaka Portekiz'de, Kabinda ise ırmağın kuzeyinde Portekiz'e kaldı.",
   kaynak:"Hertslet, The Map of Africa by Treaty, 2. bs. c.1 No.58 (14 Şubat 1885) s.232 — AYNEN: \"The course of the Congo (Zaire) from its mouth to its junction with the little River Uango-Uango\" · hassasiyet: GÜN" },
 
 // KARAR-UYG-1015 (G3) — Eski Kandehar: babur → safevi 1556 (eski 1537 kırılması kaldırıldı)
-{ bolge:2, t:"1556-01-01", kesinlik:"yil", b:"Hümâyun'un ölümünden sonra Safevîler Kandehar'ı Bâbürlülerden aldı", tur:"fetih", onem:2, dunya:2, kapsam:"dis", yer_id:"Eski Kandehar (Şehr-i Köhne)",
+{ kimlik:"m-011299", sonra:["m-011305"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «Hümâyun'un ölümünden sonra Safevîler Kandehar'ı Bâbürlülerden aldı»", bolge:2, t:"1556-01-01", kesinlik:"yil", b:"Hümâyun'un ölümünden sonra Safevîler Kandehar'ı Bâbürlülerden aldı", tur:"fetih", onem:2, dunya:2, kapsam:"dis", yer_id:"Eski Kandehar (Şehr-i Köhne)",
   etiket:["askeri","toprak-kazanc","konu-askeri"], taraflar:["safevi","babur-imparatorlugu"],
   d:"Hümâyun'un 1556'da Delhi'de ölümünden sonra Şah Tahmasb, Kandehar ve Zemindâver'deki Bâbürlü valileri arasındaki çekişmeden yararlandı; Zemindâver valisinin davetiyle gelen bir Safevî birliği Kandehar'a girdi ve Tahmasb amcazadesi Sultan Hüseyin Mirza'yı şehre vali atadı. Şehir 1595'e kadar Safevî elinde kaldı.",
   kaynak:"EIr KANDAHAR iv. From the Mongol Invasion through the Safavid Era (R. Matthee & H. Mashita, 2010) — AYNEN: \"When Homāyun died in Delhi in 1556, the Safavid Shah Ṭahmāsb took advantage of conflict among the Mughal governors of Kandahar and Zamindāvar\" · hassasiyet: YIL (alt sınır; zaptın kendi yılı metinde yok)" },
@@ -530,7 +530,7 @@ window.OLAYLAR_2S_0919 = [
 
 
 // NOT-DUZELT-1016 (Emre notu #3) — Berat 1281-1343 Bizans; Sırp fethi 1343 dolayı (Nicol)
-{ bolge:2, t:"1343-01-01", kesinlik:"yil", b:"Berat Bizans'tan Sırp eline geçti — Stefan Duşan'ın Arnavutluk fethi", tur:"fetih", onem:2, dunya:2, kapsam:"dis", yer_id:"Berat", yer:"Berat, Arnavutluk",
+{ kimlik:"m-008347", bolge:2, t:"1343-01-01", kesinlik:"yil", b:"Berat Bizans'tan Sırp eline geçti — Stefan Duşan'ın Arnavutluk fethi", tur:"fetih", onem:2, dunya:2, kapsam:"dis", yer_id:"Berat", yer:"Berat, Arnavutluk",
   etiket:["askeri","toprak-kazanc","konu-askeri"], taraflar:["sirbistan-nemanjic","bizans"],
   d:"1281'de Anjou kuşatmasını kıran ve o tarihten beri Bizans'ın Adriyatik'teki son eyaletinin merkezi olan Berat kalesi, Bizans iç savaşı sürerken Stefan Duşan'ın Arnavutluk'a ilerleyişinde Sırp eline geçti. Kroya'nın Mayıs ya da Haziran 1343'te teslim olmasının ardından Berat, Kanina ve Avlonya iki yıl içinde Sırpların oldu; eyaletin başına Duşan'ın kayınbiraderi John Komnenos Asen getirildi.",
   kaynak:"D. M. Nicol, The Despotate of Epiros 1267-1479 (Cambridge 1984), s. 127 — AYNEN: \"Berat, Kanina and Valona were all in Serbian hands within two years. Berat may have fallen by 1343. Valona fell between July and September of 1345.\" · aynı sayfa: \"The Byzantine province of Berat, Valona, Kanina and Spinaritsa, which had come into being in the years after 1281, was now held by a Slav governor.\" · TDV berat--arnavutluk: Bizans … 'tekrar Bizanslılar’ın, Sırplar’ın' (yıl yok) · hassasiyet: YIL, OLASI ('may have fallen by 1343')" },

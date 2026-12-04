@@ -74,82 +74,82 @@ window.KRONOLOJI_VENEDIK = [
 // I. DENİZ İMPARATORLUĞU VE ANAYASAL DÜZEN (1281-1400)
 // ══════════════════════════════════════════════════════════════════
 
-{ odak_yer:["Kandiye (Girit)","Modon","Koron","Eğriboz"], t:"1281-01-01", b:"Levant imparatorluğu — XIII. yüzyıl sonunda Venedik'in elindekiler", ic_not_b:"eski b: Levant imparatorluğu — atlasın açılışında Venedik'in elindekiler", tur:"kurulus", onem:4, dunya:2, kapsam:"dis", yer_id:"", kapsam_genis:true,
+{ kimlik:"m-007638", odak_yer:["Kandiye (Girit)","Modon","Koron","Eğriboz"], t:"1281-01-01", b:"Levant imparatorluğu — XIII. yüzyıl sonunda Venedik'in elindekiler", ic_not_b:"eski b: Levant imparatorluğu — atlasın açılışında Venedik'in elindekiler", tur:"kurulus", onem:4, dunya:2, kapsam:"dis", yer_id:"", kapsam_genis:true,
   etiket:["toprak-kazanc","ekonomi","konu-askeri","konu-siyasi","konu-ekonomi"],
   d:"Atlas penceresi açıldığında Venedik, Dördüncü Haçlı Seferi'nin paylaşımından doğan bir deniz imparatorluğunun sahibidir: Girit 1204'te 100.000 gümüş karşılığında devralınmıştır; Eğriboz, Modon ve Koron limanları ile Ege'deki dukalıklar ağın öteki halkalarıdır. Bu bir toprak devleti değil, bir liman ve rota zinciridir ve cumhuriyetin bütün siyaseti onu açık tutmaya dayanır.",
   kaynak:"TDV `girit` (gövdesi okundu): \"12 Ağustos 1204'te yapılan bir anlaşma ile Girit'i 100.000 gümüş karşılığında Venedikliler'e bıraktı\" · TDV `venedik`: \"Dalmaçya sahilinde ve Ege denizindeki pek çok yer Venedik'e bağlı idi\"" },
 
-{ t:"1284-10-31", b:"Duka altınının basılması", tur:"reform", onem:4, dunya:2, kapsam:"ic", yer_id:"Venedik",
+{ kimlik:"m-007714", t:"1284-10-31", b:"Duka altınının basılması", tur:"reform", onem:4, dunya:2, kapsam:"ic", yer_id:"Venedik",
   etiket:["ekonomi","reform","konu-ekonomi","konu-islahat"],
   d:"Venedik kendi altın sikkesini basmaya başladı; duka iki buçuk asır boyunca Akdeniz ticaretinin en güvenilir para birimi oldu. Cumhuriyetin gücü donanmasından önce parasının itibarına dayanıyordu.",
   kaynak:"bulunamadı — gün DOĞRULANMADI" },
 
-{ t:"1291-05-18", b:"Akkâ'nın düşüşü — Levant ticaretinin yeniden kurulması", tur:"kriz", onem:3, dunya:3, kapsam:"dis", yer_id:"Akkâ",
+{ kimlik:"m-007769", t:"1291-05-18", b:"Akkâ'nın düşüşü — Levant ticaretinin yeniden kurulması", tur:"kriz", onem:3, dunya:3, kapsam:"dis", yer_id:"Akkâ",
   etiket:["ekonomi","din","konu-siyasi","konu-ekonomi","konu-din"],
   d:"Haçlı devletlerinin son limanı düşünce Venedik'in Suriye kıyısındaki ayrıcalıklı üsleri sona erdi. Cumhuriyet ticaretini Memlük Mısır'ı ve Karadeniz üzerinden yeniden kurdu; papalık ambargolarına rağmen Müslüman devletlerle çalışma geleneği burada başlar.",
   kaynak:"bulunamadı — gün DOĞRULANMADI" },
 
-{ t:"1297-02-28", b:"Serrata — Büyük Konsey'in kapanması", tur:"reform", onem:5, dunya:1, kapsam:"ic", yer_id:"Venedik",
+{ kimlik:"m-007837", t:"1297-02-28", b:"Serrata — Büyük Konsey'in kapanması", tur:"reform", onem:5, dunya:1, kapsam:"ic", yer_id:"Venedik",
   etiket:["anayasa","reform","konu-islahat","konu-hukuk"],
   d:"Büyük Konsey üyeliği, belirlenmiş patrisyen ailelerin yirmi beş yaşını dolduran erkeklerine bağlandı. Yaygın kanaat bunu halkı dışlayan bir darbe sayar; ölçülen etki ise yönetici sınıfın genişletilmesi ve hizip kavgalarının yatıştırılmasıydı. Venedik'in beş yüz yıl sürecek anayasal düzeni bu kararla kuruldu.",
   kaynak:"Treccani, 'Serrata del maggior consiglio': \"un ampliamento della classe dirigente, attuato per moderare le lotte di fazione\"; üyelik 25 yaşını dolduran patrisyenlere ayrıldı · Dikkat: GÜN DOĞRULANMADI" },
 
-{ t:"1298-09-08", b:"Curzola deniz bozgunu — Ceneviz rekabetinin zirvesi", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-007847", t:"1298-09-08", b:"Curzola deniz bozgunu — Ceneviz rekabetinin zirvesi", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["askeri","konu-askeri"],
   d:"Dalmaçya açıklarında Ceneviz donanmasına yenilen Venedik ağır kayıp verdi; esirler arasında Marco Polo da vardı ve seyahatnâmesini Cenova zindanında yazdırdı. İki cumhuriyetin bir asır sürecek mücadelesi bu dönemde keskinleşti.",
   kaynak:"bulunamadı — gün DOĞRULANMADI · TDV `ceneviz` slug CANLI (gövdesi OKUNMADI)", yer_id:"Korçula (Kurzola)" },
 
-{ t:"1310-06-15", b:"Tiepolo-Querini tertibi ve Onlar Konseyi'nin kurulması", tur:"kurulus", onem:5, dunya:1, kapsam:"ic", yer_id:"Venedik",
+{ kimlik:"m-007987", t:"1310-06-15", b:"Tiepolo-Querini tertibi ve Onlar Konseyi'nin kurulması", tur:"kurulus", onem:5, dunya:1, kapsam:"ic", yer_id:"Venedik",
   etiket:["anayasa","isyan","konu-siyasi","konu-isyan","konu-islahat","konu-hukuk"],
   d:"14-15 Haziran 1310'da patrisyenler Baiamonte Tiepolo ve Marco Querini rejimi devirmeye kalkıştı ve başarısız oldu. Sonucunda Onlar Konseyi kuruldu, 15 Haziran Aziz Vitus günü olarak devlet bayramı ilan edildi. Konsey cumhuriyetin en korkulan ve en uzun ömürlü kurumu olacaktı.",
   kaynak:"Treccani, 'Le istituzioni della repubblica' / 'Politica e giustizia': \"congiura del 14-15 giugno 1310\"; Onlar Konseyi'nin kuruluşu ve 15 Haziran'ın devlet bayramı ilanı" },
 
-{ t:"1339-01-24", b:"Treviso'nun alınması — ilk Terraferma tecrübesi", tur:"toprak-kazanc", onem:4, dunya:1, kapsam:"dis", yer_id:"",
+{ kimlik:"m-008290", t:"1339-01-24", b:"Treviso'nun alınması — ilk Terraferma tecrübesi", tur:"toprak-kazanc", onem:4, dunya:1, kapsam:"dis", yer_id:"",
   etiket:["toprak-kazanc","konu-askeri"],
   d:"Mastino della Scala'ya karşı Floransa ile ittifak hâlinde yürütülen savaş, Treviso'nun işgaliyle sonuçlandı ve şehir Venedik'in doğal art bölgesi sayıldı. 1339-1381 arasındaki Treviso hâkimiyeti, cumhuriyetin ilk mütevazı toprak devleti tecrübesidir.",
   kaynak:"Treccani, 'La conquista della terraferma': 1336-1339 savaşı Treviso'nun işgaliyle sonuçlandı, şehir Venedik'in doğal \"contado\"su sayıldı; \"La dominazione veneziana di Treviso tra il 1339 e il 1381 rappresenta la prima modesta esperienza di dominio territoriale\" · Dikkat: GÜN DOĞRULANMADI", yer_kon:[45.6669,12.2431] },
 
-{ t:"1348-01-25", b:"Kara Ölüm", tur:"kriz", onem:4, dunya:3, kapsam:"ic", yer_id:"Venedik",
+{ kimlik:"m-008423", t:"1348-01-25", b:"Kara Ölüm", tur:"kriz", onem:4, dunya:3, kapsam:"ic", yer_id:"Venedik",
   etiket:["kriz","ekonomi","konu-siyasi","konu-ekonomi","afet","afet-salgin"],
   d:"Veba şehri vurdu ve nüfusun büyük bir bölümü öldü; salgın Venedik'in doğu ticaret ağı üzerinden Avrupa'ya taşınan yolun ucundaydı. Cumhuriyet karantina uygulamalarının ilk örneklerini bu salgınlar zincirinde geliştirdi.",
   kaynak:"bulunamadı — gün DOĞRULANMADI; nüfus kaybının ORANI doğrulanamadığı için metinde sayı VERİLMEDİ" },
 
-{ t:"1355-04-17", b:"Doge Marino Faliero'nun idamı", tur:"isyan", onem:4, dunya:1, kapsam:"ic", yer_id:"Venedik",
+{ kimlik:"m-008521", t:"1355-04-17", b:"Doge Marino Faliero'nun idamı", tur:"isyan", onem:4, dunya:1, kapsam:"ic", yer_id:"Venedik",
   etiket:["anayasa","isyan","konu-kisiler","konu-isyan","konu-islahat","konu-hukuk"],
   d:"Kişisel iktidar kurmaya kalkışan doge, Onlar Konseyi tarafından yargılanıp idam edildi; portresi Büyük Konsey salonunda siyah bir perdeyle örtüldü. Venedik anlatısında bu, hiçbir kişinin kurumların üstüne çıkamayacağının en sert kanıtıdır.",
   kaynak:"bulunamadı — gün DOĞRULANMADI" },
 
-{ t:"1358-02-18", b:"Zadar Antlaşması — Dalmaçya'nın Macaristan'a bırakılması", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis", yer_id:"Zadar (Zara)",
+{ kimlik:"m-008557", t:"1358-02-18", b:"Zadar Antlaşması — Dalmaçya'nın Macaristan'a bırakılması", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis", yer_id:"Zadar (Zara)",
   etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
   d:"Macaristan Krallığı karşısında yenilen Venedik, Dalmaçya kıyısındaki bütün şehirlerinden vazgeçti ve doge \"Dalmaçya dukası\" unvanını bıraktı. Adriyatik'in doğu kıyısı ancak elli yıl sonra geri alınabildi.",
   kaynak:"Hrvatska enciklopedija, ZADARSKI MIR (https://enciklopedija.hr/clanak/zadarski-mir) — «dana 18. II. 1358. u sakristiji crkve samostana sv. Frane u Zadru; Venecija se odrekla 'prava na Dalmaciju od polovice Kvarnera do područja Drača'» (KASA SALI kuyruğu L2-10; KASA PAZAR 4 Kasım 2026) · önceki: bulunamadı — gün DOĞRULANMADI · TDV `dalmacya` slug CANLI (gövdesi OKUNMADI)" },
 
-{ t:"1363-08-09", b:"Girit'te Aziz Titus isyanı — sömürge yönetimine karşı ayaklanma", tur:"isyan", onem:4, dunya:1, kapsam:"ic", yer_id:"Kandiye (Girit)",
+{ kimlik:"m-008609", t:"1363-08-09", b:"Girit'te Aziz Titus isyanı — sömürge yönetimine karşı ayaklanma", tur:"isyan", onem:4, dunya:1, kapsam:"ic", yer_id:"Kandiye (Girit)",
   etiket:["isyan","milliyetcilik","konu-siyasi","konu-isyan"],
   d:"Adadaki Venedikli yerleşimciler, ağırlaşan vergilere karşı yerli Rum soylularla birleşip ayaklandı ve kendi \"Azit Titus Cumhuriyeti\"ni ilan etti. Ayaklanma paralı askerlerle bastırıldı; sömürge idaresinin merkezle çatışabildiğini gösteren en açık vakadır.",
   kaynak:"bulunamadı — gün DOĞRULANMADI" },
 
-{ t:"1378-07-01", b:"Chioggia Savaşı'nın başlaması", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Venedik",
+{ kimlik:"m-008742", t:"1378-07-01", b:"Chioggia Savaşı'nın başlaması", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Venedik",
   etiket:["askeri","konu-askeri"],
   d:"Ceneviz, Macaristan ve Padova ile birleşerek Venedik'i kuşatma altına aldı. Cumhuriyetin varlığı, kurulduğundan beri hiç olmadığı kadar tehdit altındaydı.",
   kaynak:"bulunamadı — GÜN DOĞRULANMADI" },
 
-{ t:"1379-08-16", b:"Chioggia'nın düşüşü — düşman lagünün içinde", tur:"savas", onem:5, dunya:2, kapsam:"dis", yer_id:"Venedik",
+{ kimlik:"m-008758", t:"1379-08-16", b:"Chioggia'nın düşüşü — düşman lagünün içinde", tur:"savas", onem:5, dunya:2, kapsam:"dis", yer_id:"Venedik",
   etiket:["askeri","kusatma","konu-askeri"],
   d:"Ceneviz donanması Chioggia'yı alarak lagünün içine kadar girdi; Venedik tarihinde düşmanın şehre bu kadar yaklaştığı başka bir an yoktur. Cumhuriyet bütün servetini seferber edip donanmasını yeniden kurdu.",
   kaynak:"bulunamadı — GÜN DOĞRULANMADI" },
 
-{ t:"1380-06-24", b:"Chioggia'nın geri alınması — kuşatanın kuşatılması", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Venedik",
+{ kimlik:"m-008768", t:"1380-06-24", b:"Chioggia'nın geri alınması — kuşatanın kuşatılması", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Venedik",
   etiket:["askeri","konu-askeri"],
   d:"Vettor Pisani ve Carlo Zeno'nun donanmaları Chioggia'daki Ceneviz filosunu kanallara hapsedip teslim aldı. Venedik belleğinde bu, kaybedilmiş sayılan bir savaşın halkın seferberliğiyle kazanılmasının simgesidir.",
   kaynak:"bulunamadı — GÜN DOĞRULANMADI" },
 
-{ t:"1381-08-08", b:"Torino Barışı — Ceneviz rekabetinin kırılması ve otuz ailenin konseye alınması", tur:"antlasma", onem:5, dunya:2, kapsam:"dis", yer_id:"Torino",
+{ kimlik:"m-008786", t:"1381-08-08", b:"Torino Barışı — Ceneviz rekabetinin kırılması ve otuz ailenin konseye alınması", tur:"antlasma", onem:5, dunya:2, kapsam:"dis", yer_id:"Torino",
   etiket:["antlasma","anayasa","konu-diplomasi","konu-islahat","konu-hukuk"],
   d:"Ceneviz'in Doğu Akdeniz'deki üstünlük iddiası kırıldı ve Venedik rakipsiz deniz gücü hâline geldi. İçeride savaşta öne çıkan otuz aile istisnaî olarak Büyük Konsey'e alındı; bu, 1360-61 vebası ve savaşla yitirilen kırk dört ailenin yerini doldurmak içindi. Bir dış zaferin anayasal düzeni gevşetmesi Serrata'dan sonraki tek örnektir.",
   kaynak:"Treccani, 'Andamento demografico della nobiltà veneziana': \"Dopo la vittoriosa guerra di Chioggia (1381) l'accesso al Maggior Consiglio fu eccezionalmente aperto a trenta famiglie\"; 1360-61 vebası ve 44 aile kaybı · Dikkat: GÜN DOĞRULANMADI" },
 
-{ t:"1390-01-01", b:"Osmanlı ile ilk ticaret imtiyazları", tur:"antlasma", onem:4, dunya:2, kapsam:"dis", yer_id:"İstanbul",
+{ kimlik:"m-008906", t:"1390-01-01", b:"Osmanlı ile ilk ticaret imtiyazları", tur:"antlasma", onem:4, dunya:2, kapsam:"dis", yer_id:"İstanbul",
   etiket:["ekonomi","diplomasi","konu-diplomasi","konu-ekonomi"],
   d:"Venedik, yükselen Osmanlı Devleti'yle ilk ticarî imtiyaz anlaşmasını yaptı; ardından çok sayıda anlaşma geldi. Cumhuriyetin Osmanlı siyaseti baştan beri iki yönlüdür: kalelerini savunmak ve ticaretini sürdürmek. Bu ikilik dört asır boyunca hiç çözülmedi.",
   kaynak:"TDV `venedik` (gövdesi okundu): ticarî imtiyazlar ilk olarak 1390'da kuruldu, ardından çok sayıda anlaşma yapıldı · Dikkat: gün DOĞRULANMADI" },
@@ -158,52 +158,52 @@ window.KRONOLOJI_VENEDIK = [
 // II. TERRAFERMA'YA DÖNÜŞ VE İLK OSMANLI ÇATIŞMALARI (1400-1454)
 // ══════════════════════════════════════════════════════════════════
 
-{ t:"1405-01-01", b:"Padova, Verona ve Vicenza'nın alınması — Terraferma siyaseti", tur:"toprak-kazanc", onem:5, dunya:2, kapsam:"dis", yer_id:"Padova",
+{ kimlik:"m-009163", t:"1405-01-01", b:"Padova, Verona ve Vicenza'nın alınması — Terraferma siyaseti", tur:"toprak-kazanc", onem:5, dunya:2, kapsam:"dis", yer_id:"Padova",
   etiket:["toprak-kazanc","askeri","konu-askeri"],
   d:"Carrara hâkimiyetine son verilerek Padova, Verona ve Vicenza cumhuriyete katıldı. Yüzyıllardır denize dönük olan Venedik ilk kez ciddi bir kara devleti oldu; bu tercih üç yüz yıl boyunca kaynakları deniz ile kara arasında bölecek ve her Osmanlı savaşında ikilem üretecekti.",
   kaynak:"Treccani, 'La conquista della terraferma' (Terraferma genişlemesi) · Dikkat: şehirlerin ALINIŞ GÜNLERİ doğrulanmadı" },
 
-{ t:"1409-07-09", b:"Dalmaçya'nın satın alınması", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Zadar (Zara)",
+{ kimlik:"m-009223", t:"1409-07-09", b:"Dalmaçya'nın satın alınması", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Zadar (Zara)",
   etiket:["toprak-kazanc","diplomasi","konu-askeri","konu-diplomasi"],
   d:"Napoli Kralı Ladislas'tan Zadar ve Dalmaçya hakları 100.000 duka karşılığında satın alındı. Venedik, elli yıl önce savaşla kaybettiği kıyıyı parayla geri aldı; cumhuriyetin en karakteristik yöntemidir.",
   kaynak:"bulunamadı — gün DOĞRULANMADI" },
 
-{ t:"1416-05-29", b:"Gelibolu deniz savaşı — Osmanlı donanmasının imhası", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Gelibolu",
+{ kimlik:"m-009316", t:"1416-05-29", b:"Gelibolu deniz savaşı — Osmanlı donanmasının imhası", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Gelibolu",
   etiket:["askeri","konu-askeri"],
   d:"Pietro Loredan komutasındaki Venedik donanması Gelibolu önünde Osmanlı donanmasını dağıttı. İki devletin ilk büyük deniz çatışmasıdır ve Venedik'in bir asır sürecek denizdeki üstünlüğünü tescil etti.",
   kaynak:"depo `data/savaslar.js` (1416-05-29) · TDV `venedik`: ilk çatışma dönemi 1415-1419, Osmanlı donanmasının imhasıyla" },
 
-{ t:"1420-10-01", b:"Friuli'nin fethi — Aquileia patrikliğinin sonu", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Udine",
+{ kimlik:"m-009364", t:"1420-10-01", b:"Friuli'nin fethi — Aquileia patrikliğinin sonu", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Udine",
   etiket:["toprak-kazanc","askeri","konu-askeri","konu-din"],
   d:"Venedik kuvvetleri Sacile, Feltre, Belluno, Cadore, Udine, Aquileia ve Monfalcone'yi işgal etti. İki yıllık harekâtla Aquileia patriği Friuli'deki hâkimiyetinden edildi ve Macaristan kralının yukarı Adriyatik'i denetleme umudu boşa çıktı.",
   kaynak:"Treccani, 'La conquista della terraferma': \"Entro l'autunno del 1420 Arcelli aveva occupato Sacile, Feltre, Belluno, Cadore, Udine, Aquileia e Monfalcone\"; patriğin Friuli hâkimiyetinden edilmesi ve Macar kralının umudunun boşa çıkması · Dikkat: GÜN DOĞRULANMADI" },
 
-{ t:"1423-01-01", b:"Selânik'in Bizans'tan devralınması", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Selanik",
+{ kimlik:"m-009393", t:"1423-01-01", b:"Selânik'in Bizans'tan devralınması", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Selanik",
   etiket:["toprak-kazanc","askeri","konu-askeri"],
   d:"Bizans savunamadığı Selânik'i Venedik'e devretti ve cumhuriyet Osmanlı ilerleyişinin tam önüne yerleşti. Şehir yedi yıl elde tutulabildi; Venedik'in Balkan anakarasında tuttuğu tek büyük şehirdir.",
   kaynak:"TDV `venedik` (gövdesi okundu): 1423-1430 çatışma dönemi, Selânik'in ele geçirilmesi sırasında · Dikkat: gün DOĞRULANMADI" },
 
-{ t:"1428-01-01", b:"Brescia ve Bergamo'nun alınması — Terraferma'nın en geniş hâli", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Brescia",
+{ kimlik:"m-009438", t:"1428-01-01", b:"Brescia ve Bergamo'nun alınması — Terraferma'nın en geniş hâli", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Brescia",
   etiket:["toprak-kazanc","konu-askeri"],
   d:"Milano ile savaşlar sonunda Brescia ve Bergamo katıldı, kara sınırı Adda nehrine dayandı. Venedik artık İtalya'nın en büyük bölgesel devletlerinden biriydi; seksen yıl sonra bütün Avrupa'yı karşısına alacak kıskançlık burada doğdu.",
   kaynak:"bulunamadı — gün DOĞRULANMADI" },
 
-{ t:"1430-03-29", b:"Selânik'in kaybı", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis", yer_id:"Selanik",
+{ kimlik:"m-009472", t:"1430-03-29", b:"Selânik'in kaybı", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis", yer_id:"Selanik",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"II. Murad Selânik'i aldı ve Venedik'in Ege'deki en büyük kara mevzii düştü. Cumhuriyet Osmanlı ile doğrudan savaşın maliyetini ilk kez böyle ölçtü; bundan sonra bir asır boyunca çatışmadan kaçınmayı tercih etti.",
   kaynak:"TDV `venedik`: 1423-1430 dönemi ve Selânik'in ele geçirilmesi · Dikkat: GÜN DOĞRULANMADI" },
 
-{ t:"1441-11-20", b:"Cremona Barışı — Milano ile sınırın çizilmesi", tur:"antlasma", onem:3, dunya:1, kapsam:"dis", yer_id:"",
+{ kimlik:"m-009586", t:"1441-11-20", b:"Cremona Barışı — Milano ile sınırın çizilmesi", tur:"antlasma", onem:3, dunya:1, kapsam:"dis", yer_id:"",
   etiket:["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"],
   d:"Milano ile yapılan barış Venedik'in Lombardiya'daki kazanımlarını tescil etti ve Adda sınırını sabitledi. Cumhuriyet artık İtalya'nın beş büyük devletinden biriydi.",
   kaynak:"bulunamadı — gün DOĞRULANMADI", yer_kon:[45.1327,10.0227] },
 
-{ t:"1453-05-29", b:"İstanbul'un fethi — Levant düzeninin çöküşü", tur:"savas", onem:5, dunya:5, kapsam:"dis", yer_id:"İstanbul",
+{ kimlik:"m-009725", t:"1453-05-29", b:"İstanbul'un fethi — Levant düzeninin çöküşü", tur:"savas", onem:5, dunya:5, kapsam:"dis", yer_id:"İstanbul",
   etiket:["askeri","ekonomi","konu-askeri","konu-ekonomi"],
   d:"Bizans'ın sonu, Venedik'in iki buçuk asırdır üzerine kurulu olduğu Doğu Akdeniz düzenini ortadan kaldırdı; şehirdeki Venedik kolonisi ağır kayıp verdi ve balyos idam edildi. Cumhuriyet bundan sonra ticaretini imparatorluğun mirasçısıyla anlaşarak sürdürmek zorunda kalacaktı.",
   kaynak:"Dikkat: Okunan TDV `venedik` maddesi 1453'ü Venedik açısından İŞLEMİYOR; tarih ve `dunya:5` ortak çapa listesinden alındı. Venedik'e ETKİSİ için ayrı kaynak açılamadı — `bulunamadı`" },
 
-{ t:"1454-04-09", b:"Lodi Barışı — İtalya'da güçler dengesi", tur:"antlasma", onem:5, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-009751", t:"1454-04-09", b:"Lodi Barışı — İtalya'da güçler dengesi", tur:"antlasma", onem:5, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["antlasma","diplomasi","konu-diplomasi"],
   d:"Milano ve Venedik delegeleri arasında iki taraflı görüşülen barış Lombardiya'da statükoyu kurdu: Venedik Polesine'i Ferrara'ya bıraktı, Milano'dan Crema'yı aldı ve Francesco Sforza'nın dukalık unvanını tanıdı. Bu barış İtalya'da kırk yıl sürecek beş devletli denge sisteminin temeli sayılır.",
   kaynak:"Treccani, 'Venezia e la politica italiana: 1454-1530': \"La pace di Lodi fu negoziata bilateralmente tra delegati milanesi e veneziani nell'aprile 1454\"; Polesine Ferrara'ya, Crema Milano'dan, Sforza'nın unvanı tanındı · Dikkat: ayın GÜNÜ doğrulanmadı", yer_kon:[45.3142,9.5034] },
@@ -212,62 +212,62 @@ window.KRONOLOJI_VENEDIK = [
 // III. OSMANLI İLE İLK BÜYÜK SAVAŞ VE OKYANUS DARBESİ (1463-1503)
 // ══════════════════════════════════════════════════════════════════
 
-{ odak_yer:["Modon","Koron","Anabolu (Nauplion)"], t:"1463-01-01", b:"Birinci Osmanlı-Venedik Savaşı'nın başlaması", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-009849", odak_yer:["Modon","Koron","Anabolu (Nauplion)"], t:"1463-01-01", b:"Birinci Osmanlı-Venedik Savaşı'nın başlaması", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["askeri","konu-askeri"],
   d:"On altı yıl sürecek savaş, Mora'daki Venedik kalelerinin Osmanlı baskısı altına girmesiyle başladı. Cumhuriyet ilk kez bütün gücüyle Osmanlı'ya karşı savaşa girdi ve sonunda ağır bir fatura ödedi.",
   kaynak:"TDV `venedik` (gövdesi okundu): \"Osmanlı-Venedik savaşı esnasında (1463-1479) Venedikliler, Karaman ve Akkoyunlu idarecileriyle ittifak yaptı.\" · depo `savaslar.js` (savas_basi 1463-01-01) · Dikkat: gün DOĞRULANMADI", kapsam_genis:true },
 
-{ t:"1470-07-12", b:"Eğriboz'un (Negroponte) kaybı", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis", yer_id:"Eğriboz",
+{ kimlik:"m-009948", t:"1470-07-12", b:"Eğriboz'un (Negroponte) kaybı", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis", yer_id:"Eğriboz",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"Ege'deki en değerli Venedik üssü olan Eğriboz Osmanlı eline geçti. Kaybın Venedik'te yarattığı şok, bir deniz imparatorluğunun artık savunmada olduğunun ilk açık kabulüdür.",
   kaynak:"TDV `egriboz` slug CANLI (gövdesi OKUNMADI) · Dikkat: GÜN DOĞRULANMADI" },
 
-{ t:"1477-10-30", b:"Osmanlı akıncılarının Friuli'ye ulaşması", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Udine",
+{ kimlik:"m-010036", t:"1477-10-30", b:"Osmanlı akıncılarının Friuli'ye ulaşması", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Udine",
   etiket:["askeri","konu-askeri"],
   d:"Akıncı birlikleri Isonzo'yu geçip Friuli'yi yaktı; yangınlar Venedik'in çan kulesinden görüldü. Savaşın cumhuriyetin kendi kara topraklarına dayanması, barış talebini kaçınılmaz kıldı.",
   kaynak:"bulunamadı — gün DOĞRULANMADI" },
 
-{ t:"1479-01-25", b:"İstanbul Antlaşması — birinci savaşın sonu", tur:"antlasma", onem:5, dunya:3, kapsam:"dis", yer_id:"İstanbul",
+{ kimlik:"m-010071", t:"1479-01-25", b:"İstanbul Antlaşması — birinci savaşın sonu", tur:"antlasma", onem:5, dunya:3, kapsam:"dis", yer_id:"İstanbul",
   etiket:["antlasma","toprak-kayip","ekonomi","konu-askeri","konu-diplomasi","konu-ekonomi"],
   d:"Venedik İşkodra ile Arnavutluk kıyısını ve Ege'deki bazı adalarını bıraktı; karşılığında yıllık ödeme koşuluyla ticaret imtiyazlarını ve Galata'daki balyosunu geri aldı. Cumhuriyetin kalıcı formülü burada belirdi: toprak verip ticareti korumak.",
   kaynak:"depo `data/savaslar.js` (1479-01-25, 'İstanbul (Venedik)'; topraklar: İşkodra ve Arnavutluk kıyısı Osmanlı'ya, Ege'de bazı adalar) · TDV `venedik`" },
 
-{ t:"1482-05-03", b:"Ferrara Savaşı ve Polesine'in alınması", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"dis", yer_id:"Ferrara",
+{ kimlik:"m-010126", t:"1482-05-03", b:"Ferrara Savaşı ve Polesine'in alınması", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"dis", yer_id:"Ferrara",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Ferrara'ya karşı açılan savaş sonunda Polesine bölgesi Venedik'e geçti. Kazanç küçüktü ama İtalya'da Venedik'e karşı ittifak kurma alışkanlığını pekiştirdi — Cambrai'nin provası sayılır.",
   kaynak:"bulunamadı — gün DOĞRULANMADI" },
 
-{ t:"1489-02-26", b:"Kıbrıs'ın devralınması", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Lefkoşa",
+{ kimlik:"m-010188", t:"1489-02-26", b:"Kıbrıs'ın devralınması", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Lefkoşa",
   etiket:["toprak-kazanc","hanedan","konu-askeri","konu-hanedan"],
   d:"Kraliçe Caterina Cornaro'nun tahttan feragatiyle Kıbrıs'ın idaresi doğrudan cumhuriyete geçti. Ada, Girit'ten sonra Venedik'in ikinci büyük denizaşırı toprağı oldu ve seksen bir yıl elde tutuldu.",
   kaynak:"TDV `kibris` (gövdesi okundu): \"26 Şubat 1489'da tahttan feragat etmesiyle Kıbrıs'ın idaresini ellerine aldılar\"" },
 
-{ odak_yer:["Venedik","Milano","Napoli"], t:"1494-09-01", b:"İtalya Savaşları'nın başlaması", tur:"savas", onem:4, dunya:4, kapsam:"dis", yer_id:"",
+{ kimlik:"m-010259", odak_yer:["Venedik","Milano","Napoli"], t:"1494-09-01", b:"İtalya Savaşları'nın başlaması", tur:"savas", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["askeri","diplomasi","konu-askeri","konu-diplomasi"],
   d:"Fransa Kralı VIII. Charles'ın İtalya'ya inmesiyle yarımada büyük güçlerin savaş alanına döndü ve Lodi dengesi çöktü. Venedik bundan sonra kendi ölçeğindeki rakiplerle değil, kıta imparatorluklarıyla uğraşacaktı.",
   kaynak:"bulunamadı — gün DOĞRULANMADI", kapsam_genis:true },
 
-{ t:"1495-07-06", b:"Fornovo ve Venedik Ligi", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-010270", t:"1495-07-06", b:"Fornovo ve Venedik Ligi", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["askeri","ittifak","konu-askeri","konu-diplomasi"],
   d:"Venedik'in öncülük ettiği lig, Fransız ordusunu Fornovo'da karşıladı ve İtalya'dan çekilmesini sağladı. Cumhuriyet kısa bir süre için yarımadanın hakemi gibi göründü; bu görüntü on üç yıl sonra Cambrai'yi doğuracaktı.",
   kaynak:"bulunamadı — gün DOĞRULANMADI", yer_kon:[44.7075,10.1075] },
 
-{ odak_yer:["Venedik","İskenderiye","Beyrut"], t:"1498-05-20", b:"Ümit Burnu yolunun açılması — baharat tekelinin kırılması", tur:"kriz", onem:5, dunya:5, kapsam:"dis", yer_id:"", kapsam_genis:true,
+{ kimlik:"m-010297", odak_yer:["Venedik","İskenderiye","Beyrut"], t:"1498-05-20", b:"Ümit Burnu yolunun açılması — baharat tekelinin kırılması", tur:"kriz", onem:5, dunya:5, kapsam:"dis", yer_id:"", kapsam_genis:true,
   etiket:["ekonomi","kriz","konu-siyasi","konu-ekonomi"],
   d:"Portekiz gemilerinin Ümit Burnu üzerinden Hindistan'a varması, Venedik'in üzerine kurulu olduğu Levant baharat ticaretinin tekelini kırdı. Cumhuriyetin zenginliği bir savaşla değil bir deniz yolunun keşfiyle sarsıldı; Venedik tarihyazımında düşüşün başlangıcı çoğu zaman buraya konur.",
   kaynak:"bulunamadı — okunan kaynaklarda tarih DOĞRULANMADI Dikkat: `dunya:5`, '1492' çapasıyla aynı sınıfta değerlendirildi" },
 
-{ t:"1499-08-12", b:"Sapienza (Zonchio) deniz bozgunu", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Modon",
+{ kimlik:"m-010318", t:"1499-08-12", b:"Sapienza (Zonchio) deniz bozgunu", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Modon",
   etiket:["askeri","konu-askeri"],
   d:"Venedik donanması Mora açıklarında Osmanlı donanmasına yenildi; cumhuriyetin açık denizde bir Osmanlı filosuna kaybettiği ilk büyük muharebedir. Denizdeki dokunulmazlık efsanesi burada sona erdi.",
   kaynak:"depo `data/savaslar.js` (1499-08-12) · TDV `venedik`: 1499-1502 savaş dönemi" },
 
-{ t:"1500-08-10", b:"Modon ve Koron'un kaybı — \"cumhuriyetin iki gözü\"", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis", yer_id:"Modon",
+{ kimlik:"m-010355", t:"1500-08-10", b:"Modon ve Koron'un kaybı — \"cumhuriyetin iki gözü\"", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis", yer_id:"Modon",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"Mora'nın güneyindeki iki liman düştü. Venedikliler bu iki kaleye \"cumhuriyetin iki gözü\" derdi, çünkü Doğu'ya giden bütün gemiler oradan su alırdı; kayıpları Levant seferlerinin güvenliğini kalıcı olarak zayıflattı.",
   kaynak:"TDV `modon` ve `koron` slugları CANLI (gövdeleri OKUNMADI) · Dikkat: GÜN DOĞRULANMADI" },
 
-{ t:"1503-01-01", b:"İkinci savaşın sonu", tur:"antlasma", onem:4, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-010387", t:"1503-01-01", b:"İkinci savaşın sonu", tur:"antlasma", onem:4, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
   d:"Barış Mora'daki kayıpları tescil etti ve Venedik'in Osmanlı karşısındaki geri çekilişinin ikinci halkası oldu. Ticaret imtiyazları yine korundu.",
   kaynak:"TDV `venedik`: 1499-1502 savaş dönemi · Dikkat: hem GÜN hem YIL kesinliği DOĞRULANMADI (TDV 1502, yaygın adlandırma 1503)", yer_id:"İstanbul" },
@@ -276,77 +276,77 @@ window.KRONOLOJI_VENEDIK = [
 // IV. CAMBRAI LİGİ VE AKDENİZ'İN BÖLÜŞÜMÜ (1508-1573)
 // ══════════════════════════════════════════════════════════════════
 
-{ t:"1508-12-10", b:"Cambrai Ligi — bütün Avrupa'nın Venedik'e karşı ittifakı", tur:"ittifak", onem:5, dunya:4, kapsam:"dis", yer_id:"",
+{ kimlik:"m-010472", t:"1508-12-10", b:"Cambrai Ligi — bütün Avrupa'nın Venedik'e karşı ittifakı", tur:"ittifak", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["ittifak","diplomasi","konu-diplomasi"],
   d:"Papa II. Julius'un öncülüğünde Fransa, İspanya ve İmparatorluk gizlice Cambrai'de birleşti; açık amaç Venedik'in Terraferma'daki üstünlüğünü kırmaktı. Paylaşım önceden yapılmıştı: Padova, Verona, Vicenza, Treviso, Friuli ve İstriya imparatora; Brescia, Bergamo, Crema ve Cremona Fransa'ya.",
   kaynak:"Treccani, 'Cambrai, lega di': \"costituita segretamente a Cambrai il 10 dicembre 1508\"; şehir paylaşım listesi birebir", yer_kon:[50.174,3.2333] },
 
-{ t:"1509-05-14", b:"Agnadello bozgunu — Terraferma'nın bir günde kaybı", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-010483", t:"1509-05-14", b:"Agnadello bozgunu — Terraferma'nın bir günde kaybı", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"Fransız ordusu Adda'yı geçip Venedik ordusunu Vailate'de dağıttı. Tek bir muharebeyle yüz yılda kurulmuş kara imparatorluğu çözüldü; Venedik tarihyazımında Agnadello cumhuriyetin gördüğü en ağır askerî felakettir.",
   kaynak:"Treccani, 'Agnadello, battaglia di': \"Il 14 maggio 1509 le truppe veneziane subirono una clamorosa sconfitta\"; Fransız ordusu 10 Mayıs'ta Adda'yı geçti, 14'ünde Vailate'de bozguna uğrattı", yer_kon:[45.4167,9.6167] },
 
-{ t:"1509-07-17", b:"Padova'nın geri alınması — çöküşün durdurulması", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Padova",
+{ kimlik:"m-010487", t:"1509-07-17", b:"Padova'nın geri alınması — çöküşün durdurulması", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Padova",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Agnadello'dan iki ay sonra Padova geri alındı ve imparator Trentino'da püskürtüldü. Cumhuriyetin yıkılmayıp ligi diplomasiyle dağıtması, Venedik anlatısında devletin dayanıklılığının kanıtı sayılır.",
   kaynak:"Treccani, 'Cambrai, lega di': \"Nel luglio 1509 Padova tornò in mano veneziana e Massimiliano fu respinto nel Trentino (ottobre)\" · Dikkat: ayın GÜNÜ doğrulanmadı" },
 
-{ t:"1516-03-29", b:"Ghetto'nun kurulması", tur:"reform", onem:3, dunya:2, kapsam:"ic", yer_id:"Venedik",
+{ kimlik:"m-010601", t:"1516-03-29", b:"Ghetto'nun kurulması", tur:"reform", onem:3, dunya:2, kapsam:"ic", yer_id:"Venedik",
   etiket:["din","reform","konu-din","konu-islahat"],
   d:"Yahudilerin şehrin belirli bir adasında oturmasını zorunlu kılan karar alındı; \"ghetto\" kelimesi buradaki döküm ocağının adından bütün Avrupa diline geçti. Karar bir dışlama olduğu kadar, cemaati şehirde tutma tercihinin de belgesidir.",
   kaynak:"bulunamadı — gün DOĞRULANMADI" },
 
-{ t:"1516-10-01", b:"Brescia'nın geri alınması — Terraferma'nın toparlanması", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Brescia",
+{ kimlik:"m-010623", t:"1516-10-01", b:"Brescia'nın geri alınması — Terraferma'nın toparlanması", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Brescia",
   etiket:["toprak-kazanc","diplomasi","konu-askeri","konu-diplomasi"],
   d:"Marignano zaferinin ardından Venedik Brescia'yı geri aldı ve kara toprakları büyük ölçüde yeniden kuruldu. Cumhuriyet bundan sonra İtalya'da yayılmacı değil, elindekini koruyan bir güç olarak davranacaktı.",
   kaynak:"Treccani, 'Cambrai, lega di': \"nel 1516 Venezia riprese Brescia\"; Marignano zaferi Eylül 1515 · Dikkat: GÜN DOĞRULANMADI" },
 
-{ t:"1523-05-20", b:"Andrea Gritti'nin doge seçilmesi ve \"renovatio urbis\"", tur:"hanedan", onem:3, dunya:1, kapsam:"ic", yer_id:"Venedik",
+{ kimlik:"m-010770", t:"1523-05-20", b:"Andrea Gritti'nin doge seçilmesi ve \"renovatio urbis\"", tur:"hanedan", onem:3, dunya:1, kapsam:"ic", yer_id:"Venedik",
   etiket:["anayasa","kultur","konu-hanedan","konu-kultur","konu-islahat","konu-hukuk"],
   d:"Cambrai felaketinden sonra seçilen doge, cumhuriyetin itibarını mimari ve törenle yeniden kurma programını başlattı. San Marco meydanının bugünkü hâli büyük ölçüde bu programın ürünüdür; siyasî güç kaybının kültürel yatırımla telafisi Venedik'e özgü bir cevaptır.",
   kaynak:"bulunamadı — gün DOĞRULANMADI" },
 
-{ t:"1529-12-23", b:"Bologna Barışı — İtalya savaşlarından çekilme", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-010872", t:"1529-12-23", b:"Bologna Barışı — İtalya savaşlarından çekilme", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["antlasma","diplomasi","konu-diplomasi"],
   d:"Venedik, Şarlken'le anlaşarak Puglia limanlarından ve Romagna'daki iddialarından vazgeçti ve İtalya savaşlarının dışına çıktı. Cumhuriyet bundan sonra iki yüz yıl boyunca büyük güç savaşlarına katılmayacak, gücünü yalnız Osmanlı cephesinde kullanacaktı.",
   kaynak:"bulunamadı — gün DOĞRULANMADI", yer_kon:[44.4949,11.3426] },
 
-{ t:"1537-08-25", b:"Korfu kuşatması ve üçüncü savaşın başlaması", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Korfu",
+{ kimlik:"m-011002", t:"1537-08-25", b:"Korfu kuşatması ve üçüncü savaşın başlaması", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Korfu",
   etiket:["askeri","kusatma","konu-askeri"],
   d:"Osmanlı donanması Korfu'yu kuşattı; kuşatma kaldırıldı ama savaş Ege'deki Venedik adalarına yayıldı. Korfu cumhuriyetin Adriyatik kapısıydı ve elde tutulması hayatî sayılıyordu.",
   kaynak:"depo `data/savaslar.js` (1537-08-25) · TDV `venedik`: 1537-1540 çatışma dönemi · TDV `korfu` slug CANLI" },
 
-{ t:"1538-09-28", b:"Preveze deniz savaşı", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Preveze",
+{ kimlik:"m-011026", t:"1538-09-28", b:"Preveze deniz savaşı", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Preveze",
   etiket:["askeri","ittifak","konu-askeri","konu-diplomasi"],
   d:"Andrea Doria komutasındaki Haçlı donanması Preveze'de Barbaros Hayreddin Paşa karşısında bozguna uğradı. Yenilgi, Akdeniz'in doğu yarısında üstünlüğün Osmanlı'ya geçtiği an olarak okunur ve Venedik'i iki yıl içinde tek başına barışa zorladı.",
   kaynak:"depo `data/savaslar.js` (1538-09-28) · Dikkat: TDV `preveze` slug'ı ÖLÜ (302) — ölçüldü, CLAUDE.md §4'te de kayıtlı" },
 
-{ t:"1540-10-02", b:"Üçüncü savaşın sonu — Ege mevzilerinin bırakılması", tur:"antlasma", onem:4, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-011055", t:"1540-10-02", b:"Üçüncü savaşın sonu — Ege mevzilerinin bırakılması", tur:"antlasma", onem:4, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
   d:"Venedik tek başına barış yaparak Nauplia ve Malvasia ile Ege'deki son mevzilerinden bazılarını bıraktı ve tazminat ödedi. Müttefiklerinden ayrı barış yapması, ticaret çıkarını ittifak dayanışmasının önünde tutmasının açık örneğidir.",
   kaynak:"TDV `venedik`: 1537-1540 çatışma dönemi · Dikkat: GÜN DOĞRULANMADI", yer_id:"İstanbul" },
 
-{ t:"1570-09-09", b:"Lefkoşa'nın düşüşü", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis", yer_id:"Lefkoşa",
+{ kimlik:"m-011519", t:"1570-09-09", b:"Lefkoşa'nın düşüşü", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis", yer_id:"Lefkoşa",
   etiket:["askeri","kusatma","toprak-kayip","konu-askeri"],
   d:"Kıbrıs'ın fethi Lefkoşa'nın alınmasıyla başladı; şehir yağmalandı ve savunma çöktü. Ada, Girit'ten sonra Venedik'in en büyük denizaşırı varlığıydı.",
   kaynak:"TDV `kibris` (gövdesi okundu): \"8 Rebîülâhir 978'de (9 Eylül 1570) Lefkoşe'nin fethiyle başlamış\" · depo `savaslar.js` (1570-07-25 kuşatma başı)" },
 
-{ t:"1571-05-25", b:"Kutsal Birlik'in kurulması", tur:"ittifak", onem:4, dunya:3, kapsam:"dis", yer_id:"Roma",
+{ kimlik:"m-011534", t:"1571-05-25", b:"Kutsal Birlik'in kurulması", tur:"ittifak", onem:4, dunya:3, kapsam:"dis", yer_id:"Roma",
   etiket:["ittifak","diplomasi","din","konu-diplomasi","konu-din"],
   d:"Papalık, İspanya ve Venedik Osmanlı'ya karşı birleşti. Venedik ittifaka Kıbrıs'ı kurtarmak için girdi; ittifak bir deniz zaferi kazandıracak ama adayı geri getirmeyecekti.",
   kaynak:"bulunamadı — gün DOĞRULANMADI" },
 
-{ t:"1571-08-01", b:"Magosa'nın düşüşü — Kıbrıs'ın kaybı", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis", yer_id:"Magosa",
+{ kimlik:"m-011537", t:"1571-08-01", b:"Magosa'nın düşüşü — Kıbrıs'ın kaybı", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis", yer_id:"Magosa",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"On bir aylık savunmanın ardından Magosa teslim oldu ve Kıbrıs'ın fethi tamamlandı. Komutan Marcantonio Bragadin'in öldürülmesi, Venedik'te İnebahtı seferinin en güçlü propaganda gerekçesi oldu.",
   kaynak:"TDV `kibris` (gövdesi okundu): \"9 Rebîülevvel 979'da (1 Ağustos 1571) Magosa'nın iltihakıyla tamamlanmıştır\"" },
 
-{ t:"1571-10-07", b:"İnebahtı (Lepanto) deniz zaferi", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"İnebahtı",
+{ kimlik:"m-011542", t:"1571-10-07", b:"İnebahtı (Lepanto) deniz zaferi", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"İnebahtı",
   etiket:["askeri","ittifak","konu-askeri","konu-diplomasi"],
   d:"Kutsal Birlik donanması İnebahtı'da Osmanlı donanmasını imha etti; Venedik kadırgaları filonun en büyük tek unsuruydu. Zafer Avrupa'da çağ açan bir olay gibi kutlandı, ama Kıbrıs geri alınamadı ve Osmanlı donanması bir yıl içinde yeniden kuruldu — Venedik tarihyazımı bu tezadı özellikle işler.",
   kaynak:"depo `data/savaslar.js` (1571-10-07) · TDV `inebahti` slug CANLI (gövdesi OKUNMADI)" },
 
-{ t:"1573-03-07", b:"Osmanlı-Venedik Antlaşması — Kıbrıs'ın terki", tur:"antlasma", onem:5, dunya:3, kapsam:"dis", yer_id:"İstanbul",
+{ kimlik:"m-011570", t:"1573-03-07", b:"Osmanlı-Venedik Antlaşması — Kıbrıs'ın terki", tur:"antlasma", onem:5, dunya:3, kapsam:"dis", yer_id:"İstanbul",
   etiket:["antlasma","toprak-kayip","ekonomi","konu-askeri","konu-diplomasi","konu-ekonomi"],
   d:"Venedik Kıbrıs'ı Osmanlılara terk etmeyi ve 300.000 duka tazminat ödemeyi kabul etti. İnebahtı zaferinden bir buçuk yıl sonra imzalanan bu antlaşma, deniz zaferinin siyasî olarak nasıl sonuçsuz kalabildiğinin belgesidir; müttefikleri Venedik'i ayrı barış yapmakla suçladı.",
   kaynak:"TDV `kibris` (gövdesi okundu): \"3 Zilkade 980 (7 Mart 1573) tarihli Osmanlı-Venedik Antlaşması ile ... Venedik Kıbrıs'ı Osmanlılar'a terketmeyi ve 300.000 duka tazminat ödemeyi kabul etmiştir\"" },
@@ -355,42 +355,42 @@ window.KRONOLOJI_VENEDIK = [
 // V. TARAFSIZLIK, ANAYASAL AYAR VE KRİZ (1573-1645)
 // ══════════════════════════════════════════════════════════════════
 
-{ t:"1577-05-20", b:"Doge Sarayı yangını", tur:"kriz", onem:2, dunya:1, kapsam:"ic", yer_id:"Venedik",
+{ kimlik:"m-011626", t:"1577-05-20", b:"Doge Sarayı yangını", tur:"kriz", onem:2, dunya:1, kapsam:"ic", yer_id:"Venedik",
   etiket:["kriz","kultur","konu-siyasi","konu-kultur","konu-imar","afet","afet-yangin"],
   d:"Doge Sarayı'nda çıkan yangın Büyük Konsey salonunu ve içindeki resimleri yok etti. Yeniden yapım, cumhuriyetin kendini anlattığı görsel programın baştan kurulması fırsatına dönüştü.",
   kaynak:"bulunamadı — gün DOĞRULANMADI" },
 
-{ t:"1582-01-01", b:"1582 Correzione — Onlar Konseyi'nin yetkilerinin kısılması", tur:"reform", onem:5, dunya:1, kapsam:"ic", yer_id:"Venedik",
+{ kimlik:"m-011716", t:"1582-01-01", b:"1582 Correzione — Onlar Konseyi'nin yetkilerinin kısılması", tur:"reform", onem:5, dunya:1, kapsam:"ic", yer_id:"Venedik",
   etiket:["anayasa","reform","konu-islahat","konu-hukuk"],
   d:"Anayasal düzeltme, Onlar Konseyi'nin yanındaki \"zonta\"yı kaldırdı, konseyin dış siyasete müdahale imkânını elinden aldı ve onu asıl işlevine — ceza yargısına — geri döndürdü. Yetki Senato'ya kaydı; buna karşılık Devlet Engizisyoncuları güçlendi. Venedik anayasal tarihinde Serrata'dan sonraki en önemli ayardır.",
   kaynak:"Treccani, 'Le riforme' / 'Il corpo aristocratico': \"La correzione soppresse la 'zonta', tolse al Consiglio dei Dieci la possibilità di intervenire nella politica estera, e lo riportò alle sue funzioni originarie di organo della giustizia penale\"; Devlet Engizisyoncularının güç kazanması · Dikkat: GÜN DOĞRULANMADI" },
 
-{ t:"1587-04-01", b:"Banco della Piazza di Rialto — devlet bankası", tur:"reform", onem:3, dunya:2, kapsam:"ic", yer_id:"Venedik",
+{ kimlik:"m-011767", t:"1587-04-01", b:"Banco della Piazza di Rialto — devlet bankası", tur:"reform", onem:3, dunya:2, kapsam:"ic", yer_id:"Venedik",
   etiket:["ekonomi","reform","konu-ekonomi","konu-islahat"],
   d:"Özel bankaların ardarda batması üzerine cumhuriyet kendi kamu bankasını kurdu. Avrupa'da devlet güvenceli mevduat bankacılığının erken örneklerinden biridir.",
   kaynak:"bulunamadı — gün DOĞRULANMADI" },
 
-{ t:"1591-01-01", b:"Rialto Köprüsü'nün taştan yapılması", tur:"kultur", onem:2, dunya:1, kapsam:"ic", yer_id:"Venedik",
+{ kimlik:"m-011808", t:"1591-01-01", b:"Rialto Köprüsü'nün taştan yapılması", tur:"kultur", onem:2, dunya:1, kapsam:"ic", yer_id:"Venedik",
   etiket:["kultur","ekonomi","imar","konu-ekonomi","konu-kultur","konu-imar","konu-ulastirma"],
   d:"Büyük Kanal'ın tek geçidi ahşaptan taşa çevrildi. Köprü, ticaretin kalbi olan Rialto pazarının kalıcılığının simgesi sayıldı.",
   kaynak:"bulunamadı — gün DOĞRULANMADI" },
 
-{ t:"1606-04-17", b:"Aforoz krizi (Interdetto) — kilise karşısında devletin üstünlüğü", tur:"kriz", onem:5, dunya:2, kapsam:"ic", yer_id:"Venedik",
+{ kimlik:"m-012045", t:"1606-04-17", b:"Aforoz krizi (Interdetto) — kilise karşısında devletin üstünlüğü", tur:"kriz", onem:5, dunya:2, kapsam:"ic", yer_id:"Venedik",
   etiket:["din","anayasa","diplomasi","konu-siyasi","konu-diplomasi","konu-din","konu-islahat","konu-hukuk"],
   d:"Papa V. Paulus, ruhbanı devlet mahkemesinde yargılayan cumhuriyeti aforoz etti. Venedik boyun eğmedi; Paolo Sarpi'nin savunmasıyla devletin dünyevî işlerde kiliseden bağımsızlığını savundu ve kriz Venedik lehine kapandı. Avrupa'da devlet-kilise tartışmasının dönüm noktalarından biridir.",
   kaynak:"bulunamadı — Treccani'de müstakil sayfa açılamadı, GÜN DOĞRULANMADI · 📌 Sarpi'nin çevresindeki 'giovani' hizbi Treccani 'Le riforme' maddesinde \"gruppo sarpiano favorevole all'affermazione dell'autorità dello Stato\" diye anılıyor" },
 
-{ odak_yer:["Fiume (Rijeka)","Gradisca d'Isonzo","Venedik"], t:"1615-01-01", b:"Uskok Savaşı — Avusturya ile Adriyatik çatışması", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-012137", odak_yer:["Fiume (Rijeka)","Gradisca d'Isonzo","Venedik"], t:"1615-01-01", b:"Uskok Savaşı — Avusturya ile Adriyatik çatışması", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["askeri","konu-askeri"],
   d:"Adriyatik'te korsanlık yapan Uskoklar yüzünden Venedik ile Habsburg Avusturyası çatıştı. Savaş, cumhuriyetin Adriyatik'i \"kendi körfezi\" sayan iddiasını savunmak için verdiği son büyük mücadeledir.",
   kaynak:"bulunamadı — gün DOĞRULANMADI (yıl damgası)", kapsam_genis:true },
 
-{ t:"1618-05-18", b:"\"İspanya tertibi\" — gerçekliği tartışmalı bir komplo", tur:"kriz", onem:3, dunya:1, kapsam:"ic", yer_id:"Venedik",
+{ kimlik:"m-012167", t:"1618-05-18", b:"\"İspanya tertibi\" — gerçekliği tartışmalı bir komplo", tur:"kriz", onem:3, dunya:1, kapsam:"ic", yer_id:"Venedik",
   etiket:["kriz","diplomasi","konu-siyasi","konu-diplomasi"],
   d:"Onlar Konseyi, İspanyol elçiliğinin cumhuriyeti devirmeyi planladığı gerekçesiyle toplu infazlar yaptırdı. Tertibin gerçekten var olup olmadığı bugün de tartışmalıdır; vaka, Venedik'in gizli yargı düzeninin hem gücünü hem gölgesini gösterir.",
   kaynak:"bulunamadı — gün DOĞRULANMADI Dikkat: olayın GERÇEKLİĞİ literatürde tartışmalıdır ve bu, metinde açıkça yazıldı" },
 
-{ t:"1630-01-01", b:"Büyük veba", tur:"kriz", onem:5, dunya:2, kapsam:"ic", yer_id:"Venedik",
+{ kimlik:"m-012269", t:"1630-01-01", b:"Büyük veba", tur:"kriz", onem:5, dunya:2, kapsam:"ic", yer_id:"Venedik",
   etiket:["kriz","ekonomi","konu-siyasi","konu-ekonomi","afet","afet-salgin"],
   d:"1630-31 salgını şehir nüfusunun büyük bir bölümünü götürdü ve iş gücünü, denizciliği, imalatı birlikte vurdu. Salgın sonrası adanan Santa Maria della Salute kilisesi felaketin kalıcı anıtı oldu; ekonomik toparlanma bir daha eski düzeye ulaşmadı.",
   kaynak:"bulunamadı — gün DOĞRULANMADI; nüfus kaybının ORANI doğrulanamadığı için metinde SAYI VERİLMEDİ" },
@@ -399,77 +399,77 @@ window.KRONOLOJI_VENEDIK = [
 // VI. GİRİT SAVAŞI VE MORA (1645-1699)
 // ══════════════════════════════════════════════════════════════════
 
-{ t:"1645-06-23", b:"Girit Savaşı başladı — Osmanlı donanması Aya Todori önüne geldi", gun:"23 Haziran 1645 — donanmanın Aya Todori adası önüne gelişi (Menekşe 2021); adadaki iki kale iki günde alındı, karaya çıkış ertesi gün · bu madde eski 1645-08-22 maddesinin BÖLÜNMESİYLE doğdu", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"Hanya",
+{ kimlik:"m-012462", t:"1645-06-23", b:"Girit Savaşı başladı — Osmanlı donanması Aya Todori önüne geldi", gun:"23 Haziran 1645 — donanmanın Aya Todori adası önüne gelişi (Menekşe 2021); adadaki iki kale iki günde alındı, karaya çıkış ertesi gün · bu madde eski 1645-08-22 maddesinin BÖLÜNMESİYLE doğdu", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"Hanya",
   etiket:["askeri","konu-askeri"],
   d:"Malta seferi diye İstanbul'dan çıkan Osmanlı donanması Navarin'den ayrıldıktan sonra asıl hedefin Girit olduğunu açıkladı ve Hanya'nın kuzeybatısındaki Aya Todori adası önüne geldi; adadaki iki Venedik kalesi iki günde alındı. Yirmi dört yıl sürecek savaş, Venedik tarihinin en uzun ve en pahalı mücadelesi oldu.",
   kaynak:"Metin Menekşe, \"17. Yüzyılda Osmanlı Devleti’nde Makbul iken Maktul Olan Bir Devlet Adamı: Kaptan-ı Derya Silahdâr Yusuf Paşa (1604-1646)\", Stratejik ve Sosyal Araştırmalar Dergisi 5/3 (2021), DOI 10.30692/sisad.987261: \"Bundan sonra donanma, 23 Haziran günü, Hanya’nın kuzeybatısındaki Aya Todori Adası önüne gelmiş ve Girit sahiline çok yakın olan bu adadaki iki kale iki günde zapt edilmiştir\" — cümle donanmanın ada önüne gelişini tarihliyor · aynı makalede Kâtib Çelebi aktarımı: \"Rebî‘ülâhırın yirmi sekizinde (23 Haziran 1645) muhâsara etdiklerinde\" · künyedeki \"Girit (Kandiye) Savaşı başladı\" maddesinin (1645-01-01, mükerrer silmede kaldırıldı) olayı BUDUR" },
 
-{ t:"1645-08-22", b:"Hanya'nın fethi — elli dört günlük kuşatmanın sonu", ic_not_ham_gun:"22 Ağustos 1645 — Hanya Kalesi'nin fethi (Menekşe 2021) · Dikkat: aynı makalede 19 Ağustos 1645 Venedik'in TESLİM TEKLİFİ günüdür (Adıyeke 2002 aktarımı) ve makalenin İngilizce özeti fethi yanlışlıkla \"August 19, 1645\" diye veriyor — makale kendi içinde uyumsuz, BEYAN", gun:"22 Ağustos 1645", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"Hanya",
+{ kimlik:"m-012467", t:"1645-08-22", b:"Hanya'nın fethi — elli dört günlük kuşatmanın sonu", ic_not_ham_gun:"22 Ağustos 1645 — Hanya Kalesi'nin fethi (Menekşe 2021) · Dikkat: aynı makalede 19 Ağustos 1645 Venedik'in TESLİM TEKLİFİ günüdür (Adıyeke 2002 aktarımı) ve makalenin İngilizce özeti fethi yanlışlıkla \"August 19, 1645\" diye veriyor — makale kendi içinde uyumsuz, BEYAN", gun:"22 Ağustos 1645", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"Hanya",
   etiket:["askeri","kusatma","konu-askeri"],
   d:"Osmanlı ordusu elli dört gün süren bir kuşatmadan sonra Hanya Kalesi'ni aldı; Yusuf Paşa \"Hanya Fâtihi\" unvanını kazandı.",
   kaynak:"TDV `girit` (gövdesi okundu): \"elli dört gün süren bir kuşatmadan sonra Hanya Kalesi'ni aldı\" (1055/1645) · TDV `venedik`: 1645-1669 dönemi · Dikkat: GÜN DOĞRULANMADI · Dikkat: TDV `hanya` slug'ı ÖLÜ (302, ölçüldü) · daha önce künyede 1645-01-01 yazılıydı, kaynaksız (yıl hassasiyeti); mükerrer olarak kaldırıldı · gün: Metin Menekşe, \"17. Yüzyılda Osmanlı Devleti’nde Makbul iken Maktul Olan Bir Devlet Adamı: Kaptan-ı Derya Silahdâr Yusuf Paşa (1604-1646)\", Stratejik ve Sosyal Araştırmalar Dergisi 5/3 (2021), DOI 10.30692/sisad.987261: \"22 Ağustos 1645 tarihinde Hanya Kalesi’ni fethederek “Hanya Fâtihi” unvanını almıştır.\" — cümle kalenin fethini tarihliyor · madde 1006'da BÖLÜNDÜ: \"savaşın başlaması\" kısmı 1645-06-23 maddesine geçti" },
 
-{ t:"1646-03-01", b:"Patrisyenliğin satışa çıkarılması — savaşın anayasal bedeli", tur:"reform", onem:5, dunya:1, kapsam:"ic", yer_id:"Venedik",
+{ kimlik:"m-012473", t:"1646-03-01", b:"Patrisyenliğin satışa çıkarılması — savaşın anayasal bedeli", tur:"reform", onem:5, dunya:1, kapsam:"ic", yer_id:"Venedik",
   etiket:["anayasa","ekonomi","konu-ekonomi","konu-islahat","konu-hukuk"],
   d:"Girit savaşının malî yükü altında cumhuriyet, Büyük Konsey'e kabul edilme hakkını 100.000 duka karşılığında satışa çıkardı. 1646 ile 1718 arasında yüz yirmiden fazla aile bu imkândan yararlandı; Altın Kitap toptan değil, vaka vaka açıldı. Serrata'nın üç buçuk asırlık kapalılığı bir savaş masrafı yüzünden delindi.",
   kaynak:"Treccani, 'Il corpo aristocratico' / 'La società veneziana': \"la Repubblica mise in vendita per 100.000 ducati il diritto di essere accolti in Maggior Consiglio, e fra il 1646 e il 1718 più di centoventi famiglie approfittarono\"; Şubat-Mart 1646 kararnamesi Senato'da kabul, Büyük Konsey'de reddedildi, Libro d'oro vaka vaka açıldı · Dikkat: GÜN DOĞRULANMADI" },
 
-{ t:"1648-05-01", b:"Kandiye kuşatmasının başlaması", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Kandiye (Girit)",
+{ kimlik:"m-012502", t:"1648-05-01", b:"Kandiye kuşatmasının başlaması", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Kandiye (Girit)",
   etiket:["askeri","kusatma","konu-askeri"],
   d:"Girit'in başkenti Kandiye kuşatıldı; kuşatma aralıklarla yirmi bir yıl sürecek ve Avrupa tarihinin en uzun kuşatması olarak anılacaktı. Şehri savunmak için bütün Katolik Avrupa'dan gönüllü geldi.",
   kaynak:"depo `data/savaslar.js` (1648-05-01) · TDV `kandiye` slug CANLI" },
 
-{ t:"1656-06-26", b:"Çanakkale deniz zaferi — Boğaz'ın ablukası", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Çanakkale",
+{ kimlik:"m-012580", t:"1656-06-26", b:"Çanakkale deniz zaferi — Boğaz'ın ablukası", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Çanakkale",
   etiket:["askeri","konu-askeri"],
   d:"Venedik donanması Çanakkale Boğazı'nın çıkışında Osmanlı donanmasını bozguna uğrattı ve Boğaz'ı kapattı. İstanbul'da yiyecek sıkıntısı baş gösterdi; abluka, Köprülü Mehmed Paşa'nın sadrazamlığa getirilmesinin doğrudan sebeplerinden biri sayılır.",
   kaynak:"depo `data/savaslar.js` (1656-06-26, kayıtta 'Çanakkale bozgunu' — Osmanlı bakışıyla adlandırılmış)" },
 
-{ t:"1657-07-19", b:"Çanakkale'de ablukanın kırılması", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Çanakkale",
+{ kimlik:"m-012589", t:"1657-07-19", b:"Çanakkale'de ablukanın kırılması", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Çanakkale",
   etiket:["askeri","konu-askeri"],
   d:"Köprülü Mehmed Paşa'nın donanması Boğaz ablukasını kırdı ve Venedik'in İstanbul'u tehdit etme imkânı sona erdi. Girit Savaşı'nda inisiyatif kalıcı olarak Osmanlı'ya geçti.",
   kaynak:"depo `data/savaslar.js` (1657-07-19, 'Çanakkale zaferi')" },
 
-{ t:"1669-09-06", b:"Kandiye'nin teslimi — Girit'in kaybı", tur:"toprak-kayip", onem:5, dunya:3, kapsam:"dis", yer_id:"Kandiye (Girit)",
+{ kimlik:"m-012720", t:"1669-09-06", b:"Kandiye'nin teslimi — Girit'in kaybı", tur:"toprak-kayip", onem:5, dunya:3, kapsam:"dis", yer_id:"Kandiye (Girit)",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"İki buçuk yıl süren son kuşatma aşamasının ardından on sekiz maddelik bir teslim anlaşması imzalandı ve Kandiye Osmanlılara bırakıldı. Dört buçuk asırlık Girit hâkimiyeti sona erdi; Venedik'te bu, deniz imparatorluğunun bittiği tarih sayılır. Adada yalnız Suda, Spinalonga ve Granbosa kaleleri Venedik'te kaldı.",
   kaynak:"TDV `girit` (gövdesi okundu): \"9 Rebîülâhir 1080'de (6 Eylül 1669) imzalanan on sekiz maddelik bir teslim anlaşmasıyla\"; kuşatmanın \"iki buçuk yıl\" sürdüğü; Spinalonga ve Suda 1715'te, Granbosa 1692'de alındı" },
 
-{ t:"1684-03-05", b:"Kutsal İttifak'a katılma", tur:"ittifak", onem:4, dunya:4, kapsam:"dis", yer_id:"",
+{ kimlik:"m-012847", t:"1684-03-05", b:"Kutsal İttifak'a katılma", tur:"ittifak", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["ittifak","diplomasi","konu-diplomasi"],
   d:"Viyana bozgunundan sonra kurulan ittifaka Venedik de girdi ve on beş yıl sürecek son büyük taarruzuna başladı. Girit'i kaybetmiş bir cumhuriyet için bu, kayıpları telafi etmenin son fırsatıydı.",
   kaynak:"Dikkat: GÜN DOĞRULANMADI · `dunya:3` — Habsburg kronolojisindeki aynı olayla birebir aynı", yer_kon:[48.3069,14.2858] },
 
-{ t:"1685-06-01", b:"Mora seferinin başlaması — Morosini'nin taarruzu", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Koron",
+{ kimlik:"m-012860", t:"1685-06-01", b:"Mora seferinin başlaması — Morosini'nin taarruzu", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Koron",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Francesco Morosini kumandasındaki büyük donanma Mora'ya çıkarma yaptı ve iki yıl içinde bütün yarımadayı ele geçirdi. Venedik iki yüz yıl sonra ilk kez Osmanlı'dan toprak alıyordu; Morosini'ye \"Peloponnesiacus\" unvanı verildi.",
   kaynak:"TDV `mora` (gövdesi okundu): \"1095 (1684) ile 1097 (1686) yılları arasındaki savaşlar sırasında Francesco Morosini kumandasındaki büyük bir donanma Mora'ya çıkarma yaparak bütün yarımadayı ele geçirdi\" · Dikkat: GÜN DOĞRULANMADI" },
 
-{ t:"1687-09-26", b:"Atina'nın alınması ve Parthenon'un patlaması", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Atina",
+{ kimlik:"m-012902", t:"1687-09-26", b:"Atina'nın alınması ve Parthenon'un patlaması", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Atina",
   etiket:["askeri","kultur","konu-askeri","konu-kultur"],
   d:"Morosini'nin ordusu Atina'yı kuşattı; Akropolis'te cephanelik olarak kullanılan Parthenon bir Venedik humbarasıyla infilak etti. Askerî olarak küçük, kültürel olarak kalıcı bir olaydır ve Mora seferinin en çok anılan sahnesidir.",
   kaynak:"bulunamadı — kaynaktan DOĞRULANMADI, gün de doğrulanmadı" },
 
-{ t:"1688-10-20", b:"Eğriboz kuşatmasının başarısızlığı", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Eğriboz",
+{ kimlik:"m-012924", t:"1688-10-20", b:"Eğriboz kuşatmasının başarısızlığı", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Eğriboz",
   etiket:["askeri","kusatma","konu-askeri"],
   d:"Morosini'nin Eğriboz'u geri alma girişimi savunma karşısında kırıldı ve ordu salgınla eridi. Venedik'in Ege'deki en değerli kaybını telafi etme umudu burada bitti.",
   kaynak:"depo `data/savaslar.js` (1688-10-20, 'Eğriboz savunması')" },
 
-{ t:"1692-01-01", b:"Granbosa Kalesi'nin kaybı", tur:"toprak-kayip", onem:2, dunya:1, kapsam:"dis", yer_id:"",
+{ kimlik:"m-012978", t:"1692-01-01", b:"Granbosa Kalesi'nin kaybı", tur:"toprak-kayip", onem:2, dunya:1, kapsam:"dis", yer_id:"",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"Girit'in kuzeybatısındaki Granbosa Kalesi Osmanlılar tarafından alındı ve adada kalan üç Venedik mevziinden biri düştü.",
   kaynak:"TDV `girit` (gövdesi okundu): \"Granbosa Kalesi ise 1692 yılında ele geçirilmişti\" · depo `savaslar.js` (1692-01-01) · Dikkat: gün DOĞRULANMADI", yer_kon:[35.6119,23.5814] },
 
-{ t:"1694-09-21", b:"Sakız'ın alınması", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"dis", yer_id:"Sakız",
+{ kimlik:"m-012998", t:"1694-09-21", b:"Sakız'ın alınması", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"dis", yer_id:"Sakız",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Venedik donanması Sakız adasını ele geçirdi ve Ege'de yeniden bir üs kazandı. Kazanç beş ay sürdü.",
   kaynak:"TDV İslâm Ansiklopedisi, «sakiz-adasi» (islamansiklopedisi.org.tr/sakiz-adasi)" },
 
-{ t:"1695-02-09", b:"Sakız'ın geri kaybedilmesi", tur:"toprak-kayip", onem:3, dunya:1, kapsam:"dis", yer_id:"Sakız",
+{ kimlik:"m-013007", t:"1695-02-09", b:"Sakız'ın geri kaybedilmesi", tur:"toprak-kayip", onem:3, dunya:1, kapsam:"dis", yer_id:"Sakız",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"Osmanlı donanması adayı geri aldı ve Venedik çekilmek zorunda kaldı. Kaybın sorumluları Venedik'te yargılandı; cumhuriyetin komutanlarını hesaba çekme geleneğinin son örneklerindendir.",
   kaynak:"bulunamadı — gün DOĞRULANMADI" },
 
-{ t:"1699-01-26", b:"Karlofça Antlaşması — Mora'nın Venedik'e bırakılması", tur:"toprak-kazanc", onem:5, dunya:4, kapsam:"dis", yer_id:"",
+{ kimlik:"m-013052", t:"1699-01-26", b:"Karlofça Antlaşması — Mora'nın Venedik'e bırakılması", tur:"toprak-kazanc", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"],
   d:"Antlaşmayla Mora yarımadası Venedik'te kaldı; cumhuriyet iki yüz yıl sonra ilk kez Osmanlı'dan toprak kazanarak bir savaştan çıktı. Bu kazanç Venedik'te büyük gurur kaynağı oldu ama yalnız on altı yıl sürdü.",
   kaynak:"depo `data/savaslar.js` (1699-01-26) · TDV `karlofca` slug CANLI · `dunya:4` — Habsburg kronolojisiyle birebir aynı", yer_kon:[45.2019,19.9339] },
@@ -478,57 +478,57 @@ window.KRONOLOJI_VENEDIK = [
 // VII. SON SAVAŞ VE CUMHURİYETİN SONU (1700-1797)
 // ══════════════════════════════════════════════════════════════════
 
-{ t:"1714-12-08", b:"Son Osmanlı-Venedik Savaşı'nın başlaması", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-013232", t:"1714-12-08", b:"Son Osmanlı-Venedik Savaşı'nın başlaması", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["askeri","konu-askeri"],
   d:"Osmanlı Devleti Mora'yı geri almak için savaş ilan etti. Venedik bu savaşa yalnız girdi; Karlofça'nın kazancını koruyacak ne donanması ne müttefiki vardı.",
   kaynak:"depo `data/savaslar.js` (savas_basi 1714-12-08) · TDV `venedik`: 1714-1718 son çatışma dönemi", yer_id:"İstanbul" },
 
-{ t:"1715-09-07", b:"Mora'nın kaybı — Damad Ali Paşa harekâtı", gun:"26 Haziran – 7 Eylül 1715 (ordunun Mora'ya girişinden son kalenin teslimine)", ic_not_gun:"İKİ ADAY (Sarıkaya & Göger 2018): 1715-06-26 = ordunun Mora'ya GİRİŞİ (fetihnâme: \"mâh-ı Cumâdelâhıra'nın yigirmi üçüncü günü … Mora Cezîresi içine dühûl eyleyüp\", dipnot \"23 Cumâdelâhır 1127 = 26 Haziran 1715\") · 1715-09-07 = son kalenin teslimi (\"Benefşe de 7 Eylül’de teslim oldu\"). SEÇİLEN 09-07, çünkü makale yeniden hâkimiyeti bu teslimden SONRAKİ cümleye bağlıyor: \"Böylece Mora’daki Osmanlı hâkimiyeti yeniden tesis edildi\" — maddenin olayı (geri alınış/kayıp) girişi değil TAMAMLANMAYI anlatır. 06-26 bu maddenin değil, seferin BAŞLANGICININ günüdür · eski t 1715-07-01 kaynaksızdı", tur:"toprak-kayip", onem:5, dunya:2, kapsam:"dis", yer_id:"Anabolu (Nauplion)",
+{ kimlik:"m-013245", t:"1715-09-07", b:"Mora'nın kaybı — Damad Ali Paşa harekâtı", gun:"26 Haziran – 7 Eylül 1715 (ordunun Mora'ya girişinden son kalenin teslimine)", ic_not_gun:"İKİ ADAY (Sarıkaya & Göger 2018): 1715-06-26 = ordunun Mora'ya GİRİŞİ (fetihnâme: \"mâh-ı Cumâdelâhıra'nın yigirmi üçüncü günü … Mora Cezîresi içine dühûl eyleyüp\", dipnot \"23 Cumâdelâhır 1127 = 26 Haziran 1715\") · 1715-09-07 = son kalenin teslimi (\"Benefşe de 7 Eylül’de teslim oldu\"). SEÇİLEN 09-07, çünkü makale yeniden hâkimiyeti bu teslimden SONRAKİ cümleye bağlıyor: \"Böylece Mora’daki Osmanlı hâkimiyeti yeniden tesis edildi\" — maddenin olayı (geri alınış/kayıp) girişi değil TAMAMLANMAYI anlatır. 06-26 bu maddenin değil, seferin BAŞLANGICININ günüdür · eski t 1715-07-01 kaynaksızdı", tur:"toprak-kayip", onem:5, dunya:2, kapsam:"dis", yer_id:"Anabolu (Nauplion)",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"Damad Ali Paşa'nın harekâtıyla Osmanlılar bir yaz mevsiminde bütün yarımadayı geri aldı; aynı sefer sırasında Girit'te kalan Suda ve Spinalonga kaleleri de düştü. Karlofça'nın kazancı on altı yılda geri verilmiş oldu.",
   kaynak:"TDV `mora` (gövdesi okundu): \"Damad Ali Paşa'nın askerî harekâtı sonucu (1127/1715 yazı) Mora'ya geri geldiklerinde\" · TDV `girit`: \"Spinalonga ile Suda kaleleri ... 1127 (1715) yılında ... Mora seferi sırasında fethedildi\" · Dikkat: GÜN DOĞRULANMADI (kaynak '1715 yazı' diyor) · gün: Hüseyin Sarıkaya & Veysel Göger, \"Mora’nın Yeniden Fethine Dair Osmanlıların Hazırladıkları Fetihnâme (1715)\", Tarih Dergisi 67 (2018), DOI 10.26650/TurkJHist.2018.369193" },
 
-{ t:"1716-08-20", b:"Korfu savunması — son zafer", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Korfu",
+{ kimlik:"m-013257", t:"1716-08-20", b:"Korfu savunması — son zafer", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Korfu",
   etiket:["askeri","kusatma","konu-askeri"],
   d:"Osmanlı kuşatması Korfu önünde kırıldı ve ada elde kaldı. Cumhuriyetin Osmanlı'ya karşı kazandığı son askerî başarıdır; Adriyatik kapısı 1797'ye kadar Venedik'te kaldı.",
   kaynak:"depo `data/savaslar.js` (1716-08-20) · TDV `korfu` slug CANLI" },
 
-{ t:"1718-07-21", b:"Pasarofça Antlaşması — Mora'nın kesin kaybı", tur:"antlasma", onem:5, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-013280", t:"1718-07-21", b:"Pasarofça Antlaşması — Mora'nın kesin kaybı", tur:"antlasma", onem:5, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
   d:"21 Temmuz 1718'de imzalanan yirmi altı maddelik antlaşmayla Osmanlı, savaşta zaptettiği Çuha Adası'nı (Çuka/Kythira, Cerigo) Venedik'e iade etti; Ayamavra (Lefkada) da 1715'te geçtiği Osmanlı elinden Venedik'e terk edildi ve 1797'ye dek Venedik'te kaldı. Venedik ayrıca Korfu karşısındaki Butrinto sahil şehrini, İfrindos, Preveze ve Voniçe'yi aldı; karşılığında Bosna-Ragusa arasında serbest yol bırakılıp üç palanka Osmanlı sınırlarına katıldı. Mora antlaşma metninde anılmadı — 1715'te Osmanlı'ya geçmişti. Cumhuriyetin Osmanlı ile savaşları burada sona erdi.",
   kaynak:"TDV `pasarofca-antlasmasi` (gövdesi okundu): imza 22 Şâban 1130 / 21 Temmuz 1718; Çuka iadesi; Butrinto, İfrindos, Preveze, Voniçe · TDV `ayamavra`: \"1718'de Pasarofça Antlaşması ile ada Venedik'e terkedildi\" · `dunya:3` — Habsburg kronolojisiyle birebir aynı · d düzeltildi (eski metin 'Korfu bırakıldı' diyordu; TDV Korfu'dan söz etmiyor)", yer_kon:[44.62,21.19] },
 
-{ odak_yer:["Venedik"], t:"1720-01-01", b:"Silahlı tarafsızlık siyasetine geçiş", tur:"diplomasi", onem:4, dunya:1, kapsam:"dis", yer_id:"", kapsam_genis:true,
+{ kimlik:"m-013293", odak_yer:["Venedik"], t:"1720-01-01", b:"Silahlı tarafsızlık siyasetine geçiş", tur:"diplomasi", onem:4, dunya:1, kapsam:"dis", yer_id:"", kapsam_genis:true,
   etiket:["diplomasi","konu-diplomasi"],
   d:"Pasarofça'dan sonra cumhuriyet bütün Avrupa savaşlarının dışında kalmayı ilke edindi ve donanmasını yalnız Barbaresk korsanlara karşı kullandı. Bu tercih yetmiş yıl barış getirdi ama Venedik'i Avrupa siyasetinde giderek görünmez kıldı.",
   kaynak:"bulunamadı — gün DOĞRULANMADI (yıl damgası)" },
 
-{ t:"1755-01-01", b:"Angelo Querini vakası — anayasal muhalefetin bastırılması", tur:"kriz", onem:3, dunya:1, kapsam:"ic", yer_id:"Venedik",
+{ kimlik:"m-013664", t:"1755-01-01", b:"Angelo Querini vakası — anayasal muhalefetin bastırılması", tur:"kriz", onem:3, dunya:1, kapsam:"ic", yer_id:"Venedik",
   etiket:["anayasa","kriz","konu-siyasi","konu-islahat","konu-hukuk"],
   d:"Devlet Engizisyoncularının yetkilerini sınırlamak isteyen patrisyen Angelo Querini tutuklandı ve reform tartışması bastırıldı. Cumhuriyetin son yüzyılında anayasal düzeltme girişimlerinin neden sonuçsuz kaldığının tipik örneğidir.",
   kaynak:"bulunamadı — gün DOĞRULANMADI" },
 
-{ t:"1784-05-01", b:"Angelo Emo'nun Kuzey Afrika seferi — donanmanın son harekâtı", tur:"savas", onem:3, dunya:1, kapsam:"dis", yer_id:"Tunus",
+{ kimlik:"m-014040", t:"1784-05-01", b:"Angelo Emo'nun Kuzey Afrika seferi — donanmanın son harekâtı", tur:"savas", onem:3, dunya:1, kapsam:"dis", yer_id:"Tunus",
   etiket:["askeri","konu-askeri"],
   d:"Amiral Angelo Emo, Venedik ticaretine saldıran Tunus'a karşı bir bombardıman harekâtı yürüttü. Cumhuriyetin son ciddi deniz seferidir; Emo'nun ölümünden sonra donanma bir daha büyük bir harekât yapmadı.",
   kaynak:"bulunamadı — gün DOĞRULANMADI" },
 
-{ t:"1789-03-09", b:"Ludovico Manin'in doge seçilmesi — son doge", tur:"hanedan", onem:3, dunya:1, kapsam:"ic", yer_id:"Venedik",
+{ kimlik:"m-014095", t:"1789-03-09", b:"Ludovico Manin'in doge seçilmesi — son doge", tur:"hanedan", onem:3, dunya:1, kapsam:"ic", yer_id:"Venedik",
   etiket:["anayasa","konu-hanedan","konu-islahat","konu-hukuk"],
   d:"Cumhuriyetin yüz yirminci ve son dogesi seçildi. Sekiz yıl sonra cumhuriyetin feshine başkanlık edecekti.",
   kaynak:"Treccani, 'Manìn, Ludovico': cumhuriyetin Fransız silahlarıyla devrildiği anda (Mayıs 1797) doge olduğu · Dikkat: SEÇİM GÜNÜ doğrulanmadı" },
 
-{ t:"1797-04-20", b:"Lido olayı — Fransız gemisine ateş açılması", tur:"kriz", onem:4, dunya:1, kapsam:"dis", yer_id:"Venedik",
+{ kimlik:"m-014310", t:"1797-04-20", b:"Lido olayı — Fransız gemisine ateş açılması", tur:"kriz", onem:4, dunya:1, kapsam:"dis", yer_id:"Venedik",
   etiket:["askeri","kriz","konu-askeri","konu-siyasi"],
   d:"Lido'nun ağzındaki bataryalar, girmesi yasak sulara giren bir Fransız savaş gemisine ateş açtı ve kaptanı öldürdü. Napolyon bunu savaş gerekçesi saydı; olay, üç hafta sonraki feshin doğrudan bahanesi oldu.",
   kaynak:"bulunamadı — gün DOĞRULANMADI" },
 
-{ t:"1797-05-12", b:"Büyük Konsey'in kendini feshi — cumhuriyetin sonu", tur:"son", onem:5, dunya:3, kapsam:"ic", yer_id:"Venedik",
+{ kimlik:"m-014312", t:"1797-05-12", b:"Büyük Konsey'in kendini feshi — cumhuriyetin sonu", tur:"son", onem:5, dunya:3, kapsam:"ic", yer_id:"Venedik",
   etiket:["anayasa","askeri","konu-askeri","konu-siyasi","konu-islahat","konu-hukuk"],
   d:"Napolyon'un tehdidi altında Büyük Konsey son kez toplandı ve cumhuriyeti feshetme kararı aldı; son doge Ludovico Manin görevi bıraktı. Bin yıllık cumhuriyet bir muharebe verilmeden sona erdi — Venedik belleğinde bu en ağır utanç anıdır.",
   kaynak:"Treccani, 'Manìn, Ludovico': Manin, cumhuriyetin Fransız silahlarıyla devrildiği anda (Mayıs 1797) dogeydi; \"Il doge abbandonò il potere con dignitosa fermezza\" · Dikkat: GÜN DOĞRULANMADI (kaynak 'Mayıs 1797' diyor)" },
 
-{ t:"1797-10-17", b:"Campoformio Antlaşması — Venedik'in Avusturya'ya verilmesi", tur:"son", onem:5, dunya:4, kapsam:"dis", yer_id:"",
+{ kimlik:"m-014325", t:"1797-10-17", b:"Campoformio Antlaşması — Venedik'in Avusturya'ya verilmesi", tur:"son", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["antlasma","toprak-kayip","diplomasi","konu-askeri","konu-siyasi","konu-diplomasi"],
   d:"Napolyon, Venedik'i ve topraklarını Avusturya'ya bıraktı; bağımsızlık kesin olarak sona erdi ve şehir sonradan Lombardo-Veneto'nun parçası oldu. Venedik'in bir pazarlık kozu olarak devredilmesi, İtalyan tarihyazımında bağımsızlık kaybının simgesi sayılır.",
   kaynak:"Treccani, 'Manìn, Ludovico': \"Con il trattato di Campoformio (1797) Venezia fu ceduta da Napoleone all'Austria e, perduta l'indipendenza, entrò a far parte del Lombardo-Veneto\" · `dunya:4` — Habsburg dosyasında bu gün YOK; değer ötekiler için REFERANSTIR", yer_kon:[46.0167,13.1667] },

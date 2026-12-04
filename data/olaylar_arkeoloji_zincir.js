@@ -1,7 +1,7 @@
 // 🔴 ÜRETİCİ KULLANIM DIŞI (21 Ekim 2026 tek seferlik); ELLE DÜZENLENİR. Başlıktaki 'denetim/arkeoloji_devlet_zincir_1020.py' bugün ÇALIŞMIYOR (denetim/arastirma/3-*.json JSONDecodeError) ve koşu/kapı zincirinde ÇAĞRILMIYOR; çalıştırılırsa bu dosyadaki elle düzeltmeleri ezer. (13 Kasım 2026, ölçüm: EMRELIC)
 // MÖ DEVLET-ŞEHİR ZİNCİRİ — s: dönem uçlarını destekleyen maddeler (Değişmez 2). denetim/arkeoloji_devlet_zincir_1020.py üretir.
 window.OLAYLAR_ARKEOLOJI_ZINCIR = [
- { onem:4, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-001004", onem:4, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0026-01-01",
   "k": "diger",
   "b": "Roma, İskenderiye: Roma Cumhuriyeti → sahipsiz aralık",
@@ -22,7 +22,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Veii"
   ]
  },
- { onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000975", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0048-01-01",
   "k": "diger",
   "b": "Marsilya, Massalia: Massalia (Marsilya) → Roma Cumhuriyeti",
@@ -36,7 +36,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Marsilya"
   ]
  },
- { onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000920", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0112-01-01",
   "k": "diger",
   "b": "Dura-Europos: Selevkos İmparatorluğu → Part (Arsakid) İmparatorluğu",
@@ -50,7 +50,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Dura-Europos"
   ]
  },
- { onem:4, dunya:3, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000908", onem:4, dunya:3, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0132-01-01",
   "k": "diger",
   "b": "Bergama, Pergamon: Bergama (Attalos) Krallığı → Roma Cumhuriyeti",
@@ -64,7 +64,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Bergama"
   ]
  },
- { onem:4, dunya:3, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000904", onem:4, dunya:3, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0140-01-01",
   "k": "diger",
   "b": "Babil, Seleukeia (Dicle üzerinde), Uruk: Selevkos İmparatorluğu → Part (Arsakid) İmparatorluğu",
@@ -81,7 +81,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Ktesiphon"
   ]
  },
- { onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000895", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0147-01-01",
   "k": "diger",
   "b": "Ekbatana, Hemedan: Selevkos İmparatorluğu → Part (Arsakid) İmparatorluğu",
@@ -95,7 +95,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Hemedan"
   ]
  },
- { onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000829", onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0206-01-01",
   "k": "diger",
   "b": "Xi'an (Chang'an): Qin Hanedanı (birleşik İmparatorluk) → sahipsiz aralık",
@@ -109,7 +109,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Xi'an (Chang'an)"
   ]
  },
- { onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000821", onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0211-01-01",
   "k": "diger",
   "b": "Sirakuza, Syrakusai: Sirakuza (Syrakousai) → Roma Cumhuriyeti",
@@ -123,7 +123,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Sirakuza"
   ]
  },
- { onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000721", onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0310-01-01",
   "k": "diger",
   "ic_not_ham2_b":"Babil, Uruk: Buyuk Iskender Imparatorlugu (Argead nominal) → Selevkos Imparatorlugu", "b": "Babil, Uruk: Büyük İskender İmparatorluğu (Argead nominal) → Selevkos İmparatorluğu",
@@ -138,7 +138,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Uruk (Warka)"
   ]
  },
- { onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000719", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0311-01-01",
   "k": "diger",
   "b": "Ekbatana, Hemedan: Seleukos Nikator hâkimiyeti başlar (Medya)",
@@ -152,7 +152,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Hemedan"
   ]
  },
- { onem:3, dunya:3, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000723", onem:3, dunya:3, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0309-01-01",
   "k": "diger",
   "ic_not_ham2_b":"Pasargad, Susa: Buyuk Iskender Imparatorlugu (Argead nominal) → sahipsiz aralık; IV. Aleksandros öldürüldü", "b": "Pasargad, Susa: Büyük İskender İmparatorluğu (Argead nominal) → sahipsiz aralık; IV. Aleksandros öldürüldü",
@@ -167,7 +167,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Susa"
   ]
  },
- { onem:3, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", bolge:1, odak_yer:["Ur (Tell al-Muqayyar)","Hemedan"],
+ { kimlik:"m-000694", onem:3, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", bolge:1, odak_yer:["Ur (Tell al-Muqayyar)","Hemedan"],
   "t": "-0329-01-01",
   "k": "diger",
   "ic_not_ham2_b":"Ekbatana, Hemedan: Ahamenis (Pers) Imparatorlugu → Buyuk Iskender Imparatorlugu (ANTIK-ISKENDER-1113-B)", "b": "Ekbatana, Hemedan: Ahameniş (Pers) İmparatorluğu → Büyük İskender İmparatorluğu",
@@ -179,7 +179,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "kesinlik": "yil",
   "yer_id": "Ur (Tell al-Muqayyar)"
  },
- { onem:4, dunya:4, bolge_onem:5, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000691", onem:4, dunya:4, bolge_onem:5, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0330-10-22",
   "k": "diger",
   "b": "Babil, Uruk: Ahameniş (Pers) İmparatorluğu → Büyük İskender İmparatorluğu",
@@ -195,7 +195,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Susa"
   ]
  },
- { onem:4, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000639", onem:4, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0395-01-01",
   "k": "diger",
   "b": "Veii: Etrüsk Şehir Devletleri (Oniki Şehir Birliği) → Roma Cumhuriyeti",
@@ -209,7 +209,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Veii"
   ]
  },
- { onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000630", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0403-01-01",
   "k": "diger",
   "b": "Memphis (Men-nefer / Mit Rahina): Ahameniş Mısır'ı (27. Hanedan, 1. Pers egemenliği) → sahipsiz aralık",
@@ -223,7 +223,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Memphis"
   ]
  },
- { onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000480", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0677-01-01",
   "k": "diger",
   "b": "Ekbatana, Hemedan: sahipsiz aralık → Medya (Med) Krallığı",
@@ -237,7 +237,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Hemedan"
   ]
  },
- { onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000460", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0709-01-01",
   "k": "diger",
   "b": "Babil: sahipsiz aralık → Yeni Asur İmparatorluğu",
@@ -251,7 +251,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Babil"
   ]
  },
- { onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000450", onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0721-01-01",
   "k": "diger",
   "b": "Samiriye (Samaria / Sebaste): Israil Krallığı (Samiriye) → Yeni Asur İmparatorluğu",
@@ -265,7 +265,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Samiriye"
   ]
  },
- { onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000442", onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0731-01-01",
   "k": "diger",
   "b": "Şam: Aram-Sam (Dimask) Krallığı → Yeni Asur İmparatorluğu",
@@ -277,7 +277,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "kesinlik": "yil",
   "yer_id": "Şam"
  },
- { onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000390", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0910-01-01",
   "k": "diger",
   "ic_not_ham2_b":"Aşşur: sahipsiz aralık → Yeni Asur Imparatorlugu", "b": "Aşşur: sahipsiz aralık → Yeni Asur İmparatorluğu",
@@ -292,7 +292,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Ninova"
   ]
  },
- { onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000368", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-1099-01-01",
   "k": "diger",
   "b": "Susa: Orta Elam Krallığı (Kidinuid, Igehalkid, Sutrukid) → Yeni Elam Krallığı",
@@ -306,7 +306,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Susa"
   ]
  },
- { onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000362", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-1154-01-01",
   "k": "diger",
   "b": "Nippur, Uruk, Ur: Kassit Babil Krallığı → sahipsiz aralık",
@@ -318,7 +318,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "kesinlik": "yil",
   "yer_id": "Ur (Tell al-Muqayyar)"
  },
- { onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000344", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-1209-01-01",
   "k": "diger",
   "ic_not_ham2_b":"Babil: Orta Asur Imparatorlugu → sahipsiz aralık", "b": "Babil: Orta Asur İmparatorluğu → sahipsiz aralık",
@@ -332,7 +332,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Babil"
   ]
  },
- { onem:4, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000343", onem:4, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-1219-01-01",
   "k": "diger",
   "b": "Babil: Kassit Babil Krallığı → Orta Asur İmparatorluğu",
@@ -346,7 +346,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Babil"
   ]
  },
- { onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000305", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-1464-01-01",
   "k": "diger",
   "b": "Uruk, Ur: sahipsiz aralık → Kassit Babil Krallığı",
@@ -358,7 +358,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "kesinlik": "yil",
   "yer_id": "Ur (Tell al-Muqayyar)"
  },
- { onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000304", onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-1474-01-01",
   "k": "diger",
   "b": "Uruk: Birinci Deniz Ülkesi Hanedanı → sahipsiz aralık",
@@ -372,7 +372,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Uruk (Warka)"
   ]
  },
- { onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000298", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-1499-01-01",
   "k": "diger",
   "b": "Kerma (Kerma / Doukki Gel): Kerma Krallığı (Klasik Kerma) → sahipsiz aralık",
@@ -386,7 +386,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Kerma"
   ]
  },
- { onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000265", onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-1731-01-01",
   "k": "diger",
   "b": "Uruk: sahipsiz aralık → Birinci Deniz Ülkesi Hanedanı",
@@ -400,7 +400,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Uruk (Warka)"
   ]
  },
- { onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000257", onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-1760-01-01",
   "k": "diger",
   "b": "Mari: sahipsiz aralık → Eski Babil (Amorit) Krallığı",
@@ -414,7 +414,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Mari"
   ]
  },
- { onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000255", onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-1762-01-01",
   "k": "diger",
   "b": "Ur: sahipsiz aralık → Eski Babil (Amorit) Krallığı",
@@ -426,7 +426,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "kesinlik": "onyil",
   "yer_id": "Ur (Tell al-Muqayyar)"
  },
- { onem:3, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000246", onem:3, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-1801-01-01",
   "k": "diger",
   "b": "Uruk: sahipsiz aralık → Larsa Krallığı",
@@ -440,7 +440,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Uruk (Warka)"
   ]
  },
- { onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000245", onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-1807-01-01",
   "k": "diger",
   "b": "Aşşur: Eski Asur Devleti (Assur sehir devleti) → Ust Mezopotamya Krallığı (Samsi-Adad I)",
@@ -454,7 +454,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Aşşur"
   ]
  },
- { onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000236", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-1899-01-01",
   "k": "diger",
   "b": "Susa: Elam — Şimaşki Hanedanı → Elam — Sukkalmah (Eparti) Hanedanı",
@@ -468,7 +468,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Susa"
   ]
  },
- { onem:3, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000221", onem:3, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-2003-01-01",
   "k": "diger",
   "b": "Uruk, Ur: Larsa Krallığı → sahipsiz aralık",
@@ -480,7 +480,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "kesinlik": "onyil",
   "yer_id": "Ur (Tell al-Muqayyar)"
  },
- { onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000216", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-2023-01-01",
   "k": "diger",
   "b": "Susa: Ur III (Üçüncü Ur Hanedanı) → Elam — Şimaşki Hanedanı",
@@ -495,7 +495,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Aşşur"
   ]
  },
- { onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000215", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-2024-01-01",
   "k": "diger",
   "ic_not_ham2_b":"Uruk, Ur: Ur III (Ucuncu Ur Hanedani) → Larsa Krallığı", "b": "Uruk, Ur: Ur III (Üçüncü Ur Hanedanı) → Larsa Krallığı",
@@ -507,7 +507,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "kesinlik": "yil",
   "yer_id": "Ur (Tell al-Muqayyar)"
  },
- { onem:3, dunya:2, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000196", onem:3, dunya:2, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-2111-01-01",
   "k": "diger",
   "b": "Uruk: Gutium (Gutiler) Hakimiyeti → sahipsiz aralık",
@@ -524,7 +524,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Susa"
   ]
  },
- { onem:3, dunya:2, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000192", onem:3, dunya:2, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-2143-01-01",
   "k": "diger",
   "b": "Girsu (Lagaş devletinin merkezi): sahipsiz aralık → Lagaş II. Dönemi (Ur-Baba, Gudea, Ur-Ningirsu)",
@@ -538,7 +538,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Girsu (Tell Telloh)"
   ]
  },
- { onem:3, dunya:2, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000188", onem:3, dunya:2, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-2153-01-01",
   "k": "diger",
   "b": "Uruk: sahipsiz aralık → Gutium (Gutiler) Hakimiyeti",
@@ -550,7 +550,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "kesinlik": "onyil",
   "yer_id": "Ur (Tell al-Muqayyar)"
  },
- { onem:4, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000164", onem:4, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-2299-01-01",
   "k": "diger",
   "ic_not_ham2_b":"Umma, Ur: sahipsiz aralık → Akad Imparatorlugu", "b": "Umma, Ur: sahipsiz aralık → Akad İmparatorluğu",
@@ -562,7 +562,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "kesinlik": "onyil",
   "yer_id": "Ur (Tell al-Muqayyar)"
  },
- { onem:3, dunya:2, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000158", onem:3, dunya:2, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-2349-01-01",
   "k": "diger",
   "b": "Girsu (Lagaş devletinin merkezi): Lagas I. Hanedan (sehir devleti) → sahipsiz aralık",
@@ -576,7 +576,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Girsu (Tell Telloh)"
   ]
  },
- { onem:5, dunya:3, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-001061", onem:5, dunya:3, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0009-01-10",
   "k": "diger",
   "b": "Wang Mang tahta çıktı: Dunhuang ve Zhangye (Ganzhou) Batı Han'dan sahipsiz aralığa geçti",
@@ -592,7 +592,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Zhangye (Ganzhou)"
   ]
  },
- { onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-001069", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0023-01-01",
   "k": "diger",
   "b": "Luoyang, Xi'an (Chang'an): sahipsiz aralık → Gengshi Rejimi (Xuan Han / Lulin)",
@@ -607,7 +607,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Xi'an (Chang'an)"
   ]
  },
- { onem:3, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-001072", onem:3, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0025-01-01",
   "k": "diger",
   "b": "Çengdu (Chengdu): sahipsiz aralık → Chengjia (成家, Gongsun Shu)",
@@ -622,7 +622,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Xi'an (Chang'an)"
   ]
  },
- { onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-001077", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0027-01-01",
   "k": "diger",
   "b": "Xi'an (Chang'an): Kızıl Kaşlılar Rejimi (Jianshi) → sahipsiz aralık",
@@ -636,7 +636,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Xi'an (Chang'an)"
   ]
  },
- { onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-001081", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0036-01-01",
   "k": "diger",
   "b": "Çengdu (Chengdu): Chengjia (成家, Gongsun Shu) → sahipsiz aralık",
@@ -650,7 +650,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Çengdu (Chengdu)"
   ]
  },
- { onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-001136", onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0106-01-01",
   "k": "diger",
   "b": "Petra: Nabatiye Krallığı → Roma İmparatorluğu (Prinkipat-Dominat, birleşik)",
@@ -664,7 +664,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Petra"
   ]
  },
- { onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-001195", onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0221-01-01",
   "k": "diger",
   "b": "Çengdu (Chengdu): sahipsiz aralık → Shu Han",
@@ -678,7 +678,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Çengdu (Chengdu)"
   ]
  },
- { onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-001227", onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0263-01-01",
   "k": "diger",
   "b": "Çengdu (Chengdu): Shu Han → Cao Wei",
@@ -692,7 +692,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Çengdu (Chengdu)"
   ]
  },
- { onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-001273", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0304-01-01",
   "k": "diger",
   "b": "Çengdu (Chengdu): sahipsiz aralık → Cheng-Han (成漢)",
@@ -706,7 +706,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Çengdu (Chengdu)"
   ]
  },
- { onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-001315", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0351-01-01",
   "k": "diger",
   "b": "Xi'an (Chang'an): sahipsiz aralık → Önceki Qin (前秦)",
@@ -720,7 +720,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Xi'an (Chang'an)"
   ]
  },
- { onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-001319", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0356-01-01",
   "k": "diger",
   "b": "Köln (Colonia Claudia Ara Agrippinensium): sahipsiz aralık → Roma İmparatorluğu (Prinkipat-Dominat, birleşik)",
@@ -734,7 +734,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Köln"
   ]
  },
- { onem:5, dunya:4, bolge_onem:5, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-001353", onem:5, dunya:4, bolge_onem:5, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0395-01-01",
   "k": "diger",
   "b": "Roma: Roma İmparatorluğu (Prinkipat-Dominat, birleşik) → sahipsiz aralık",
@@ -751,7 +751,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Petra"
   ]
  },
- { onem:3, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-001419", onem:3, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0397-01-01",
   "k": "diger",
   "b": "Dunhuang, Zhangye (Ganzhou): sahipsiz aralık → Kuzey Liang (北涼)",
@@ -766,7 +766,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Zhangye (Ganzhou)"
   ]
  },
- { onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-001425", onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0400-01-01",
   "k": "diger",
   "b": "Dunhuang: Kuzey Liang (北涼) → sahipsiz aralık",
@@ -780,7 +780,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Dunhuang"
   ]
  },
- { onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000936", onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0085-01-01",
   "k": "diger",
   "b": "Atina: Roma Cumhuriyeti dönemi başlar",
@@ -794,7 +794,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Atina"
   ]
  },
- { onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000923", onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0110-01-01",
   "k": "diger",
   "b": "Dunhuang: Batı Han Hanedanı dönemi başlar",
@@ -808,7 +808,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Dunhuang"
   ]
  },
- { onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000917", onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0120-01-01",
   "k": "diger",
   "b": "Zhangye (Ganzhou): Batı Han Hanedanı dönemi başlar",
@@ -822,7 +822,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Zhangye (Ganzhou)"
   ]
  },
- { onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000910", onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0131-01-01",
   "k": "diger",
   "b": "Urfa (Edessa / Orhai / Vodina): Osrhoene (Edessa) Krallığı dönemi başlar",
@@ -836,7 +836,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Urfa"
   ]
  },
- { onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000898", onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0145-01-01",
   "k": "diger",
   "b": "Korint: Korint dönemi sona erer",
@@ -851,7 +851,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Karthago"
   ]
  },
- { onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000882", onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0167-01-01",
   "k": "diger",
   "b": "Petra: Nabatiye Krallığı dönemi başlar",
@@ -865,7 +865,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Petra"
   ]
  },
- { onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000875", onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0183-01-01",
   "k": "diger",
   "b": "Patna (Azîmâbâd): sahipsiz aralık dönemi sona erer",
@@ -879,7 +879,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Patna (Azîmâbâd)"
   ]
  },
- { onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000784", onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0255-01-01",
   "k": "diger",
   "b": "Luoyang: Qin Devleti dönemi başlar",
@@ -893,7 +893,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Luoyang"
   ]
  },
- { onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000756", onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0279-01-01",
   "k": "diger",
   "b": "Pasargad: sahipsiz aralık dönemi sona erer",
@@ -907,7 +907,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Pasargad"
   ]
  },
- { onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000751", onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0281-01-01",
   "k": "diger",
   "b": "Bergama, Pergamon: Bergama (Attalos) Krallığı dönemi başlar",
@@ -921,7 +921,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Bergama"
   ]
  },
- { onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000732", onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0302-01-01",
   "k": "diger",
   "b": "Dura-Europos: Selevkos İmparatorluğu dönemi başlar",
@@ -935,7 +935,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Dura-Europos"
   ]
  },
- { onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000713", onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0315-01-01",
   "k": "diger",
   "b": "Çengdu (Chengdu): Qin Devleti dönemi başlar",
@@ -949,7 +949,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Çengdu (Chengdu)"
   ]
  },
- { onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000709", onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0320-01-01",
   "k": "diger",
   "b": "Patna (Azîmâbâd): sahipsiz aralık dönemi başlar",
@@ -963,7 +963,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Patna (Azîmâbâd)"
   ]
  },
- { onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000705", onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0322-06-10",
   "k": "diger",
   "b": "İskenderiye: Ptolemai (Lagid) Krallığı dönemi başlar",
@@ -977,7 +977,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "İskenderiye"
   ]
  },
- { onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000674", onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0337-01-01",
   "k": "diger",
   "b": "Capua: Roma Cumhuriyeti dönemi başlar",
@@ -991,7 +991,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Capua"
   ]
  },
- { onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000663", onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0349-01-01",
   "k": "diger",
   "b": "Xi'an (Chang'an): Qin Devleti dönemi başlar",
@@ -1005,7 +1005,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Xi'an (Chang'an)"
   ]
  },
- { onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000635", onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0401-01-01",
   "k": "diger",
   "b": "Memphis (Men-nefer / Mit Rahina): sahipsiz aralık dönemi sona erer",
@@ -1019,7 +1019,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Memphis"
   ]
  },
- { onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000581", onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0517-01-01",
   "k": "diger",
   "b": "Persepolis: Ahameniş (Pers) İmparatorluğu dönemi başlar",
@@ -1033,7 +1033,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Persepolis"
   ]
  },
- { onem:4, dunya:3, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000572", onem:4, dunya:3, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0524-01-01",
   "k": "diger",
   "b": "Memphis (Men-nefer / Mit Rahina): Ahameniş Mısır'ı (27. Hanedan, 1. Pers egemenliği) dönemi başlar",
@@ -1047,7 +1047,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Memphis"
   ]
  },
- { onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000561", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0538-01-01",
   "k": "diger",
   "b": "Ur: Ahameniş (Pers) İmparatorluğu dönemi başlar",
@@ -1059,7 +1059,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "kesinlik": "yil",
   "yer_id": "Ur (Tell al-Muqayyar)"
  },
- { onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000555", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0545-01-01",
   "k": "diger",
   "b": "Pasargad: Ahameniş (Pers) İmparatorluğu dönemi başlar",
@@ -1073,7 +1073,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Pasargad"
   ]
  },
- { onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000539", onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0574-01-01",
   "k": "diger",
   "b": "Veii: Etrüsk Şehir Devletleri (Oniki Şehir Birliği) dönemi başlar",
@@ -1087,7 +1087,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Veii"
   ]
  },
- { onem:4, dunya:3, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000534", onem:4, dunya:3, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0585-01-01",
   "k": "diger",
   "b": "Kudüs: Yahuda Krallığı dönemi sona erer",
@@ -1101,7 +1101,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Kudüs"
   ]
  },
- { onem:4, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000532", onem:4, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0589-01-01",
   "k": "diger",
   "b": "Eski Van (Tuşpa), Tuşpa (Van Kalesi): Urartu Krallığı dönemi sona erer",
@@ -1115,7 +1115,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Eski Van (Tuşpa)"
   ]
  },
- { onem:3, dunya:2, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000522", onem:3, dunya:2, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0599-01-01",
   "k": "diger",
   "b": "Marsilya, Massalia: Massalia (Marsilya) dönemi başlar",
@@ -1129,7 +1129,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Marsilya"
   ]
  },
- { onem:4, dunya:3, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000514", onem:4, dunya:3, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0608-01-01",
   "k": "diger",
   "b": "Cerablus, Karkamış, Megiddo, Samiriye (Samaria / Sebaste), Şam: Yeni Asur İmparatorluğu dönemi sona erer",
@@ -1141,7 +1141,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "kesinlik": "yil",
   "yer_id": "Şam"
  },
- { onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000506", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0626-01-01",
   "k": "diger",
   "b": "Babil: Yeni Asur İmparatorluğu dönemi sona erer",
@@ -1155,7 +1155,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Babil"
   ]
  },
- { onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000472", onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0699-01-01",
   "k": "diger",
   "b": "Hemedan: sahipsiz aralık dönemi başlar",
@@ -1169,7 +1169,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Hemedan"
   ]
  },
- { onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000454", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0716-01-01",
   "k": "diger",
   "b": "Cerablus, Karkamış: Yeni Asur İmparatorluğu dönemi başlar",
@@ -1183,7 +1183,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Cerablus"
   ]
  },
- { onem:3, dunya:2, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000436", onem:3, dunya:2, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0733-01-01",
   "k": "diger",
   "b": "Sirakuza, Syrakusai: Sirakuza (Syrakousai) dönemi başlar",
@@ -1197,7 +1197,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Sirakuza"
   ]
  },
- { onem:4, dunya:3, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000424", onem:4, dunya:3, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0752-01-01",
   "k": "diger",
   "b": "Roma: Roma Krallığı dönemi başlar",
@@ -1211,7 +1211,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Roma"
   ]
  },
- { onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000413", onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0799-01-01",
   "k": "diger",
   "b": "Korint: Korint dönemi başlar",
@@ -1225,7 +1225,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Korint"
   ]
  },
- { onem:4, dunya:3, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000408", onem:4, dunya:3, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0813-01-01",
   "k": "diger",
   "b": "Karthago: Kartaca (Pön) Devleti dönemi başlar",
@@ -1239,7 +1239,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Karthago"
   ]
  },
- { onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000400", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0859-01-01",
   "k": "diger",
   "b": "Eski Van (Tuşpa), Tuşpa (Van Kalesi): Urartu Krallığı dönemi başlar",
@@ -1253,7 +1253,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Eski Van (Tuşpa)"
   ]
  },
- { onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000387", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0929-01-01",
   "k": "diger",
   "b": "Kudüs: Yahuda Krallığı dönemi başlar",
@@ -1267,7 +1267,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Kudüs"
   ]
  },
- { onem:3, dunya:1, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000385", onem:3, dunya:1, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0939-01-01",
   "k": "diger",
   "b": "Şam: Aram-Sam (Dimask) Krallığı dönemi başlar",
@@ -1279,7 +1279,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "kesinlik": "yil",
   "yer_id": "Şam"
  },
- { onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000363", onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-1149-01-01",
   "k": "diger",
   "b": "Nippur: sahipsiz aralık dönemi sona erer",
@@ -1294,7 +1294,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Poverty Point"
   ]
  },
- { onem:4, dunya:3, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000357", onem:4, dunya:3, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-1189-01-01",
   "k": "diger",
   "b": "Ugarit (Ras Şamra): Ugarit Krallığı dönemi sona erer",
@@ -1308,7 +1308,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Ugarit"
   ]
  },
- { onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000355", onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-1196-01-01",
   "k": "diger",
   "b": "Anyang / Yinxu (殷墟), Yinxu (Anyang): sahipsiz aralık dönemi sona erer",
@@ -1323,7 +1323,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Yinxu (Anyang)"
   ]
  },
- { onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000340", onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-1253-01-01",
   "k": "diger",
   "b": "Anyang / Yinxu (殷墟), Yinxu (Anyang): sahipsiz aralık dönemi başlar",
@@ -1338,7 +1338,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Yinxu (Anyang)"
   ]
  },
- { onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000319", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-1349-01-01",
   "k": "diger",
   "b": "Ugarit (Ras Şamra): Ugarit Krallığı dönemi başlar",
@@ -1352,7 +1352,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Ugarit"
   ]
  },
- { onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000264", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-1739-01-01",
   "k": "diger",
   "b": "Uruk: Eski Babil (Amorit) Krallığı dönemi sona erer",
@@ -1366,7 +1366,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Uruk (Warka)"
   ]
  },
- { onem:3, dunya:1, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000253", onem:3, dunya:1, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-1775-01-01",
   "k": "diger",
   "b": "Aşşur: Ust Mezopotamya Krallığı (Samsi-Adad I) dönemi sona erer",
@@ -1380,7 +1380,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Aşşur"
   ]
  },
- { onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000240", onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-1893-01-01",
   "k": "diger",
   "b": "Babil: Eski Babil (Amorit) Krallığı dönemi başlar",
@@ -1394,7 +1394,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Babil"
   ]
  },
- { onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000218", onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-2018-01-01",
   "k": "diger",
   "b": "Nippur: Ur III (Üçüncü Ur Hanedanı) dönemi sona erer",
@@ -1408,7 +1408,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Nippur (Nuffar)"
   ]
  },
- { onem:3, dunya:1, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000217", onem:3, dunya:1, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-2021-01-01",
   "k": "diger",
   "b": "Girsu (Lagaş devletinin merkezi), Umma: Ur III (Üçüncü Ur Hanedanı) dönemi sona erer",
@@ -1423,7 +1423,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Umma (Tell Jokha)"
   ]
  },
- { onem:4, dunya:3, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000189", onem:4, dunya:3, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-2153-01-01",
   "k": "diger",
   "b": "Kiş, Ur: Akad İmparatorluğu dönemi sona erer",
@@ -1435,7 +1435,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "kesinlik": "yil",
   "yer_id": "Kiş (Tell Uhaimir)"
  },
- { onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000171", onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-2294-01-01",
   "k": "diger",
   "b": "Mari: Mari Şehir Krallığı (Mari II, Erken Hanedan-Akad) dönemi sona erer",
@@ -1449,7 +1449,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Mari"
   ]
  },
- { onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000165", onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-2299-01-01",
   "k": "diger",
   "b": "Eridu, Ur: sahipsiz aralık dönemi sona erer",
@@ -1461,7 +1461,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "kesinlik": "yil",
   "yer_id": "Ur (Tell al-Muqayyar)"
  },
- { onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000162", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-2309-01-01",
   "k": "diger",
   "b": "Ebla: Ebla Birinci Krallığı dönemi sona erer",
@@ -1475,7 +1475,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Ebla"
   ]
  },
- { onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000160", onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-2323-01-01",
   "k": "diger",
   "b": "Eridu, Umma, Uruk, Ur: sahipsiz aralık dönemi başlar",
@@ -1487,7 +1487,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "kesinlik": "yil",
   "yer_id": "Ur (Tell al-Muqayyar)"
  },
- { onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000155", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-2399-01-01",
   "k": "diger",
   "b": "Ebla: Ebla Birinci Krallığı dönemi başlar",
@@ -1501,7 +1501,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Ebla"
   ]
  },
- { onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000152", onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-2449-01-01",
   "k": "diger",
   "b": "Kerma, Kerma (Kerma / Doukki Gel): sahipsiz aralık dönemi başlar",
@@ -1515,7 +1515,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Kerma"
   ]
  },
- { onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000150", onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-2474-01-01",
   "k": "diger",
   "b": "Girsu (Lagaş devletinin merkezi): Lagas I. Hanedan (sehir devleti) dönemi başlar",
@@ -1529,7 +1529,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Girsu (Tell Telloh)"
   ]
  },
- { onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000142", onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-2549-01-01",
   "k": "diger",
   "b": "Mari: Mari Şehir Krallığı (Mari II, Erken Hanedan-Akad) dönemi başlar",
@@ -1543,7 +1543,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Mari"
   ]
  },
- { onem:3, dunya:1, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-001073", onem:3, dunya:1, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0025-01-01",
   "k": "diger",
   "b": "Xi'an (Chang'an): Kızıl Kaşlılar Rejimi (Jianshi) dönemi başlar",
@@ -1557,7 +1557,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Xi'an (Chang'an)"
   ]
  },
- { onem:5, dunya:3, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-001189", onem:5, dunya:3, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0220-01-01",
   "k": "diger",
   "b": "Luoyang: Doğu Han Hanedanı dönemi sona erer",
@@ -1571,7 +1571,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Luoyang"
   ]
  },
- { onem:5, dunya:3, bolge_onem:5, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-001199", onem:5, dunya:3, bolge_onem:5, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0224-04-28",
   "k": "diger",
   "b": "Babil, Dura-Europos, Ekbatana, Hemedan, Ktesiphon, Seleukeia (Dicle üzerinde), Uruk: Part (Arsakid) İmparatorluğu dönemi sona erer",
@@ -1590,7 +1590,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Uruk (Warka)"
   ]
  },
- { onem:3, dunya:1, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-001213", onem:3, dunya:1, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0242-01-01",
   "k": "diger",
   "b": "Urfa (Edessa / Orhai / Vodina): Osrhoene (Edessa) Krallığı dönemi sona erer",
@@ -1604,7 +1604,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Urfa"
   ]
  },
- { onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-001228", onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0265-01-01",
   "k": "diger",
   "b": "Çengdu (Chengdu): Cao Wei dönemi sona erer",
@@ -1618,7 +1618,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Çengdu (Chengdu)"
   ]
  },
- { onem:3, dunya:1, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-001310", onem:3, dunya:1, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0347-01-01",
   "k": "diger",
   "b": "Çengdu (Chengdu): Cheng-Han (成漢) dönemi sona erer",
@@ -1632,7 +1632,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Çengdu (Chengdu)"
   ]
  },
- { onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-001345", onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0386-01-01",
   "k": "diger",
   "b": "Xi'an (Chang'an): Önceki Qin (前秦) dönemi sona erer",
@@ -1646,7 +1646,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Xi'an (Chang'an)"
   ]
  },
- { onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-001449", onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0423-01-01",
   "k": "diger",
   "b": "Dunhuang: sahipsiz aralık dönemi sona erer",
@@ -1660,7 +1660,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Dunhuang"
   ]
  },
- { onem:3, dunya:1, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-001473", onem:3, dunya:1, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0439-01-01",
   "k": "diger",
   "b": "Zhangye (Ganzhou): Kuzey Liang (北涼) dönemi sona erer",
@@ -1674,7 +1674,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Zhangye (Ganzhou)"
   ]
  },
- { onem:5, dunya:4, bolge_onem:5, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-001531", onem:5, dunya:4, bolge_onem:5, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0476-01-01",
   "k": "diger",
   "b": "Roma: Batı Roma İmparatorluğu dönemi sona erer",

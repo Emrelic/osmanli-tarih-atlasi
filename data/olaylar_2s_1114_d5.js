@@ -6,7 +6,7 @@
 // =====================================================================
 
 window.OLAYLAR_2S1114D5 = [
-{ t:"1923-07-24",
+{ kimlik:"m-017748", t:"1923-07-24",
   k:"antlasma",
   onem:3,
   dunya:2,
@@ -20,7 +20,7 @@ window.OLAYLAR_2S1114D5 = [
   ic_not_d:"Madde 12 ve 15'in sayılan ada adları okundu; Bozbaba ve Fornoz'un 12. maddedeki adalarla aynı grupta olduğu çıkarımdır, metinde adları yoktur — kırılma yerleşim verisinde (1923-07-24) bu iki ad için dönem bölünmesidir, devir değildir.",
   kaynak:"Lozan Barış Antlaşması, Siyasi Hükümler, md. 12 ve md. 15 (T.C. Dışişleri Bakanlığı yayımı, mfa.gov.tr 'Lausanne Peace Treaty Part I — Political Clauses'): \"Turkey renounces in favour of Italy all rights and title over the following islands: … Patmos …\" · hassasiyet: GÜN" },
 
-{ t:"1935-12-25",
+{ kimlik:"m-017951", t:"1935-12-25",
   k:"siyaset",
   onem:2,
   dunya:1,
@@ -33,7 +33,7 @@ window.OLAYLAR_2S1114D5 = [
   d:"2885 sayılı yasayla Dersim bölgesinde Tunceli adlı yeni bir vilâyet kurulması kararlaştırıldı; vilâyetin idarî merkezi Kalan yerleşimi oldu ve yerleşim sonradan Tunceli adını aldı. Bölge Türkiye Cumhuriyeti içinde kaldı; değişen şey idarî statü ve adıdır.",
   kaynak:"TDV `tunceli` — \"25 Aralık 1935 tarihinde kabul edilen 2885 sayılı yasa ile (Düstur, Üçüncü tertip, XVII, 171) Tunceli adlı yeni bir vilâyet kurulması kararlaştırıldı\" (okundu; Kalan merkez bilgisi aynı madde) · hassasiyet: GÜN" },
 
-{ t:"1956-03-02",
+{ kimlik:"m-018622", t:"1956-03-02",
   k:"kurulus",
   onem:4,
   dunya:3,
@@ -47,7 +47,7 @@ window.OLAYLAR_2S1114D5 = [
   ic_not_d:"TDV metni antlaşmanın taraflarını adıyla vermez; 'Fransız himayesinin sonu' bağlamdan okunur. Ortak bildiri (Fransa-Fas) ifadesi TDV'de geçmez, uca.edu DADM atfı bu oturumda okunmadı.",
   kaynak:"TDV `fas` — \"2 Mart 1956 tarihinde bağımsızlık antlaşması imzalandı\" (okundu; maddenin son ~21 bin karakteri okunmadı) · hassasiyet: GÜN" },
 
-{ t:"1980-07-30",
+{ kimlik:"m-018783", t:"1980-07-30",
   k:"kurulus",
   onem:3,
   dunya:2,
@@ -61,7 +61,7 @@ window.OLAYLAR_2S1114D5 = [
   ic_not_d:"Teouma için ayrı kaynak yok; Efate adasındaki yerleşim olarak başşehrin devir günü izlenir (atlas kaydı 'abi merkez' beyanlıdır).",
   kaynak:"ABD Dışişleri Bakanlığı Tarihçi Ofisi, Vanuatu (history.state.gov/countries/vanuatu): bağımsızlık 30 Temmuz 1980; öncesinde Fransa ve Birleşik Krallık'ın ortak egemenliğinde kondominyum · hassasiyet: GÜN" },
 
-{ t:"1994-03-01",
+{ kimlik:"m-018859", t:"1994-03-01",
   k:"kayip",
   onem:2,
   dunya:2,

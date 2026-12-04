@@ -9,7 +9,7 @@
 //   yazılmadı. Niğbolu'nun Rus fethi ve 1893 Katar isyanı için kronolojide karşılık YOK (tarih+anahtar sözcük taraması).
 window.KRONOLOJI_SEHIR_YAKIN_DOGU_BALKAN_1116 = [
 
-{ t:"1877-07-16", kesinlik:"gun", gun:"16 Temmuz 1877 (Gregoryen) = 4 Temmuz 1877 Jülyen",
+{ kimlik:"m-016126", t:"1877-07-16", kesinlik:"gun", gun:"16 Temmuz 1877 (Gregoryen) = 4 Temmuz 1877 Jülyen",
   ic_not_takvim:"TDV NİĞBOLU kaynak günü '4 Temmuz 1877'dir (takvim belirtmez). 1877'de Rusya Jülyen kullandığı ve Jülyen-Gregoryen farkı 12 gün olduğu için 4 Temmuz (Jülyen) = 16 Temmuz (Gregoryen): atlasın künye/sınır günü 1877-07-16 ile uyumlu. DİKKAT: 'Jülyen' varsayımı TDV'de açık değildir, tablo çevirisidir; ikinci kaynak (Rus/Bulgar akademik) borç.",
   b:"Ruslar Niğbolu'yu ağır bombardımanla ele geçirdi (93 Harbi)",
   tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis", yer_id:"Niğbolu", odak_yer:["Niğbolu"],
@@ -19,7 +19,7 @@ window.KRONOLOJI_SEHIR_YAKIN_DOGU_BALKAN_1116 = [
   ic_not_d:"Kaynak TDV tam gövdesinde okundu (tarayıcı, 16 Kas 2026): '4 Temmuz 1877’de Ruslar Niğbolu’yu ağır bir bombardıman neticesinde ele geçirdiler.' Şehir tarihçesi kaydı: denetim/SEHIR-DUNYA-1116/bolgesiz/f2_J.json (nigbolu-bg).",
   kaynak:"TDV İslâm Ansiklopedisi, NİĞBOLU maddesi (Machiel Kiel, c.33; https://islamansiklopedisi.org.tr/nigbolu) — «4 Temmuz 1877’de Ruslar Niğbolu’yu ağır bir bombardıman neticesinde ele geçirdiler»." },
 
-{ t:"1893-01-01", kesinlik:"yil", gun:"1893 (gün kaynakta yok)",
+{ kimlik:"m-016456", t:"1893-01-01", kesinlik:"yil", gun:"1893 (gün kaynakta yok)",
   b:"Katar kaymakamı Câsim Âl-i Sânî'nin Osmanlı yönetimine isyanı; Osmanlı gemileri Devha'yı topa tutarak bastırdı",
   tur:"isyan", onem:3, dunya:1, kapsam:"dis", yer_id:"Doha", odak_yer:["Doha"],
   devlet:"osmanli", devletler:["osmanli"],

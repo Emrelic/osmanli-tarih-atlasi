@@ -2,7 +2,7 @@
 // data/kronoloji_sinir_cin_1115b.js — SINIR KRONOLOJİSİ · Çin ikinci dalga (UMIT, 15 Kasım 2026)
 // Weihaiwei İngiliz kira bölgesi: yerleşimin s: kırılmalarını (1898-07-01, 1930-10-01) adlandıran maddeler.
 window.KRONOLOJI_SINIR_CIN_1115B = [
- {
+ { "kimlik":"m-016559",
   "t": "1898-07-01",
   "devlet": "weihaiwei-ingiliz",
   "taraflar": ["qing-hanedani", "weihaiwei-ingiliz"],
@@ -21,7 +21,7 @@ window.KRONOLOJI_SINIR_CIN_1115B = [
   "sinir_id": [],
   "ic_not": "CIN-1115b: tek kaynak (sözleşme metni); ikinci akademik kaynak (Atwell, Johnston) OKUNMADI. Gün sözleşmenin İMZA günüdür; İngiliz fiilî devralma günü okunmadı. Atlas yerleşim kaydı kur: = bu gün. Hong Kong 'Yeni Bölgeler' sözleşmesi (1898-06-09) ayrı bir kayıttır."
  },
- {
+ { "kimlik":"m-017851",
   "t": "1930-10-01",
   "devlet": "cin-cumhuriyeti",
   "taraflar": ["weihaiwei-ingiliz", "cin-cumhuriyeti"],

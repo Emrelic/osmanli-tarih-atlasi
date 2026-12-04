@@ -69,19 +69,19 @@
 
 window.OLAYLAR_SERHAT = [
 
-{ t:"1428-01-01", b:"II. Murad Alacahisar'ı aldı, Niş ve Şehirköy Osmanlı'ya geri döndü", tur:"fetih",
+{ kimlik:"m-009445", t:"1428-01-01", b:"II. Murad Alacahisar'ı aldı, Niş ve Şehirköy Osmanlı'ya geri döndü", tur:"fetih",
   onem:4, dunya:2, kapsam:"ic", etiket:["askeri","toprak","serhat","konu-askeri"],
   yer_id:"Alacahisar (Kruševac)",
   ic_not_ham_d:"Sırp Despotu Stefan Lazareviç'in vârissiz ölümünün (1427) ardından II. Murad, Yıldırım Bayezid'in Sırp prensesiyle evliliğine dayanarak Sırbistan'ın meşrû vârisi olduğunu ileri sürüp harekete geçti ve Alacahisar'ı aldı (1428). Aynı yıl, Lazareviç'in ölümünden sonra Osmanlılar Şehirköy kalesini de geri aldılar — şehir 1412'de Stefan tarafından alınmış ve Mûsâ Çelebi'ye karşı savunulmuştu. TDV nis maddesine göre Osmanlılar Niş'i de aynı yıl (831/1428) geri aldı. Böylece Büyük Morava ile Nişava vadilerini birbirine bağlayan hat Osmanlı denetimine girdi.", d:"Sırp Despotu Stefan Lazareviç'in vârissiz ölümünün (1427) ardından II. Murad, Yıldırım Bayezid'in Sırp prensesiyle evliliğine dayanarak Sırbistan'ın meşrû vârisi olduğunu ileri sürüp harekete geçti ve Alacahisar'ı aldı (1428). Aynı yıl, Lazareviç'in ölümünden sonra Osmanlılar Şehirköy kalesini de geri aldılar — şehir 1412'de Stefan tarafından alınmış ve Mûsâ Çelebi'ye karşı savunulmuştu. TDV'nin Niş maddesine göre Osmanlılar Niş'i de aynı yıl (831/1428) geri aldı. Böylece Büyük Morava ile Nişava vadilerini birbirine bağlayan hat Osmanlı denetimine girdi.", ic_not_d:"⚠️ TARİH HAKKINDA: TDV her iki yer için de YIL veriyor, gün vermiyor.",
   kaynak:"alacahisar + sehirkoy + nis" },
 
-{ t:"1443-01-01", b:"Haçlı ordusu Şehirköy'ü zaptetti — 'Uzun Sefer'in Nişava kolu", tur:"kayip",
+{ kimlik:"m-009599", t:"1443-01-01", b:"Haçlı ordusu Şehirköy'ü zaptetti — 'Uzun Sefer'in Nişava kolu", tur:"kayip",
   onem:3, dunya:2, kapsam:"ic", etiket:["askeri","toprak-kayip","hacli","konu-askeri"],
   yer_id:"Şehirköy (Pirot)",
   d:"Kral Vladislav ve Sırp Despotu Curac Brankoviç liderliğindeki Haçlı ordusu 1443'te Şehirköy'ü zaptetti. Aynı seferin devamında Osmanlı kuvvetleri kasım ayında İzladi geçidinde bozguna uğrayacaktır. Şehirköy, Segedin Antlaşması'nın (1444) ardından II. Murad tarafından tekrar Sırplar'a verilmiş, ancak 1456'da Curac Brankoviç'in ölümünden sonra Osmanlılar'a geçmiştir.", ic_not_d:"⚠️ TARİH HAKKINDA: TDV yıl veriyor, gün vermiyor.",
   kaynak:"sehirkoy" },
 
-{ t:"1458-01-01", b:"Alacahisar yöresinde kesin Osmanlı hâkimiyeti sağlandı", tur:"fetih",
+{ kimlik:"m-009792", t:"1458-01-01", b:"Alacahisar yöresinde kesin Osmanlı hâkimiyeti sağlandı", tur:"fetih",
   onem:4, dunya:1, kapsam:"ic", etiket:["askeri","toprak","idari","serhat","konu-askeri","konu-idari"],
   yer_id:"Alacahisar (Kruševac)",
   d:"1444'te Macar delegeleriyle yapılan antlaşma sonunda Brankoviç'e bırakılan Alacahisar, Varna zaferini izleyen yıllarda yeniden Türk hâkimiyetine girdi. Şehrin bu ikinci fethi bir savaş kaydıyla değil, bir maliye kaydıyla belgelenir: Alacahisar'a bağlı bazı köylere ait tımar kayıtları 1453 sonu/1454 başına tarihlenir; ancak bu yalnız köy tanıklığıdır — 1454'te Osmanlı kuvvetleri Alacahisar civarında bozulmuş, 1455'te Alacahisar sınır olarak Brankoviç'e bırakılmıştır. TDV'ye göre yörede kesin Osmanlı hâkimiyeti 1458'de sağlandı.", ic_not_d:"⚠️ TARİH HAKKINDA: TDV yıl veriyor (1458), gün vermiyor; gün beyandır. Madde önce 1454'e konmuştu (tımar kayıtları); Emre kararıyla (14 Ekim 2026, KARARLAR-1014 m.5) haritayla birlikte 1458'e çekildi. 📌 Bu tarihten sonra Alacahisar, TDV'nin ifadesiyle 'kesintisiz 300 sene devam eden Türk hâkimiyeti'ne girer ve ilk Avusturya işgalini ancak 1737'de görür — 1689 Habsburg ilerleyişinin Batı Morava'ya ulaşmadığının dayanağı budur.",

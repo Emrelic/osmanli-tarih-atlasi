@@ -21,7 +21,7 @@ window.KRONOLOJI_OZBEK = [
 
 // ══════════════ BUHARA — ŞEYBÂNÎ DÖNEMİ (1500-1599) ══════════════
 
-{ t:"1500-01-01",
+{ kimlik:"m-010332", t:"1500-01-01",
   b:"Şeybânî Han Buhara'yı ele geçirdi, Şeybânî devletinin kuruluşu",
   tur:"kurulus", onem:5, dunya:2, kapsam:"dis",
   etiket:["askeri","toprak-kazanc","kurulus","buhara","konu-askeri","konu-siyasi"],
@@ -29,7 +29,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Özbek boylarının başındaki Muhammed Şeybânî Han, çökmekte olan Timurlu hâkimiyetindeki Mâverâünnehir'e girip Buhara'yı aldı; 905-913/1500-1507 arasında bölgenin hemen bütün şehirleri sırayla Şeybânî hâkimiyetine geçecekti. Bu, Timurlu-sonrası Orta Asya'da üç asır sürecek Özbek hanlıkları çağının başlangıcıdır.",
   kaynak:"TDV, madde: seybaniler" },
 
-{ taraflar:["buhara"], t:"1501-01-01",
+{ kimlik:"m-010362", taraflar:["buhara"], t:"1501-01-01",
   b:"Semerkant'ın fethi — Bâbür Mirza'nın kovulması",
   tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","toprak-kazanc","buhara","konu-askeri"],
@@ -37,7 +37,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Şeybânî Han, Timurlu hânedanının son direnişçilerinden Bâbür Mirza'yı (sonraki Babür İmparatorluğu'nun kurucusu) Semerkant'tan çıkardı; şehrin bu ikinci kaybı Bâbür'ü Kâbil ve ardından Hindistan'a yönelmeye itecek zincirin ilk halkasıydı.",
   kaynak:"TDV, madde: seybaniler" },
 
-{ taraflar:["buhara"], t:"1507-01-01",
+{ kimlik:"m-010444", taraflar:["buhara"], t:"1507-01-01",
   b:"Herat'ın fethi — Horasan Şeybânî hâkimiyetine girdi",
   tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","toprak-kazanc","buhara","konu-askeri"],
@@ -45,7 +45,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Şeybânî Han, son Timurlu hükümdarı Hüseyin Baykara'nın ölümünün ardından Herat'ı alarak Horasan'ı hâkimiyetine kattı; Timurlu devletinin son kalıntısı da böylece ortadan kalktı ve Şeybânî devleti Mâverâünnehir'den Horasan'a kadar uzanan bir güç hâline geldi.",
   kaynak:"TDV, madde: seybaniler" },
 
-{ taraflar:["buhara"], t:"1510-12-02",
+{ kimlik:"m-010506", taraflar:["buhara"], t:"1510-12-02",
   b:"Şeybânî Han'ın Merv'de yenilip öldürülmesi",
   tur:"savas", onem:5, dunya:2, kapsam:"dis",
   etiket:["askeri","hukumdar","buhara","konu-askeri","konu-kisiler","konu-hanedan"],
@@ -53,7 +53,7 @@ window.KRONOLOJI_OZBEK = [
   d:"[Şeybânî/Buhara] Safevî Şahı İsmail, Şeybânî Han'ı Merv yakınında ağır bir yenilgiye uğratıp öldürdü; Horasan bir gecede Safevî'ye geçti. Bu, henüz on yıllık Şeybânî devleti için beklenmedik bir darbeydi ve ardından on yılı bulan bir hükümdar istikrarsızlığı dönemi getirdi.", ic_not_d:"`dunya` değeri kronoloji_iran.js'teki aynı olayla BİREBİR aynıdır.",
   kaynak:"TDV, madde: seybaniler + kronoloji_iran.js ile çapraz doğrulandı" },
 
-{ taraflar:["buhara"], t:"1525-01-01",
+{ kimlik:"m-010795", taraflar:["buhara"], t:"1525-01-01",
   b:"Ubeydullah Han Merv'i fethetti",
   tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"dis",
   etiket:["askeri","toprak-kazanc","buhara","konu-askeri"],
@@ -61,7 +61,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Kaşgar ve Buhara kolları arasındaki en yetenekli Şeybânî prenslerinden Ubeydullah, on beş yıl önce kaybedilen Merv'i Safevî'den geri aldı; bu, Şeybânîlerin Horasan'daki toparlanma sürecinin ilk somut adımıydı.",
   kaynak:"TDV, madde: seybaniler" },
 
-{ taraflar:["buhara"], t:"1529-01-01",
+{ kimlik:"m-010860", taraflar:["buhara"], t:"1529-01-01",
   b:"Ubeydullah Han Herat'ı fethetti",
   tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis",
   etiket:["askeri","toprak-kazanc","buhara","konu-askeri"],
@@ -69,7 +69,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Ubeydullah, Merv'in ardından Herat'ı da kısa süreliğine Şeybânî hâkimiyetine kattı; şehir birkaç kez el değiştirecek olsa da bu, Horasan üzerindeki Özbek-Safevî rekabetinin süreceğinin habercisiydi.",
   kaynak:"TDV, madde: seybaniler" },
 
-{ taraflar:["buhara"], t:"1533-01-01",
+{ kimlik:"m-010913", taraflar:["buhara"], t:"1533-01-01",
   b:"Ubeydullah Han bütün Mâverâünnehir Şeybânîlerinin lideri oldu",
   tur:"hukumdar", onem:4, dunya:1, kapsam:"ic",
   etiket:["siyaset","hukumdar","buhara","konu-siyasi","konu-hanedan"],
@@ -77,7 +77,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Ebû Saîd Han'ın ölümü üzerine Ubeydullah, dağınık Şeybânî kollarını birleştirip Buhara'yı başkent yaptı; şehrin bilim ve kültür merkezi olarak yükselişi bu dönemde hızlandı — çok sayıda cami, medrese, kervansaray ve kanal inşa ettirdi.",
   kaynak:"TDV, madde: ubeydullah-han" },
 
-{ taraflar:["buhara"], t:"1536-01-01",
+{ kimlik:"m-010978", taraflar:["buhara"], t:"1536-01-01",
   b:"Mîr-i Arab Medresesi tamamlandı",
   tur:"diger", onem:3, dunya:1, kapsam:"ic",
   etiket:["mimari","din","buhara","imar","konu-din","konu-imar","konu-egitim"],
@@ -85,7 +85,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Ubeydullah Han'ın mânevî hocası Şeyh Seyyid Abdullah el-Yemânî'nin ('Mîr-i Arab') adını taşıyan medrese, Ubeydullah'ın finansmanıyla tamamlandı; bugün de faal olan yapı, Buhara'nın Şeybânî dönemindeki en önemli dinî-ilmî kurumlarından biri oldu. İnşa tarihi kaynaklarda 1530-1536 arasında tartışmalıdır.",
   kaynak:"standart akademik kaynak (yapı tarihi literatürü) — TDV'de 'mir-i-arab' sluğu çekilemedi (302), madde 'ubeydullah-han' içinde dolaylı geçiyor" },
 
-{ taraflar:["buhara"], t:"1538-01-01",
+{ kimlik:"m-011011", taraflar:["buhara"], t:"1538-01-01",
   b:"Ubeydullah Han Harzem (Hîve) topraklarını işgal etti",
   tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis",
   etiket:["askeri","toprak-kazanc","buhara","hive","konu-askeri"],
@@ -93,7 +93,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Ubeydullah, komşu Yadigâroğulları Hanlığı'nın (Hîve) topraklarına girip bölgeyi geçici olarak ele geçirdi; işgal kalıcı olmadı ve birkaç yıl içinde Hîve hanları bölgeyi geri aldı. Bu, iki Özbek hanlığı arasında üç asır sürecek rekabetin ilk büyük çatışmasıydı.",
   kaynak:"TDV, madde: ubeydullah-han" },
 
-{ taraflar:["buhara"], t:"1539-01-01",
+{ kimlik:"m-011037", taraflar:["buhara"], t:"1539-01-01",
   b:"Ubeydullah Han'ın ölümü",
   tur:"diger", onem:3, dunya:1, kapsam:"ic",
   etiket:["hukumdar","buhara","konu-kisiler","konu-hanedan"],
@@ -101,7 +101,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Ubeydullah Han, kısa süre önce kaybettiği Harzem'in üzüntüsüyle Buhara'da öldü; kendisinden sonra Buhara'nın bilim ve kültür merkezi kimliği kalıcılaştı ama siyasi birlik zayıfladı.",
   kaynak:"TDV, madde: ubeydullah-han" },
 
-{ taraflar:["buhara"], t:"1557-05-01",
+{ kimlik:"m-011324", taraflar:["buhara"], t:"1557-05-01",
   b:"II. Abdullah Han Buhara'yı ele geçirip başkent yaptı",
   tur:"toprak-kazanc", onem:4, dunya:1, kapsam:"ic",
   etiket:["askeri","siyaset","hukumdar","buhara","konu-askeri","konu-siyasi","konu-hanedan"],
@@ -109,7 +109,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Henüz babası İskender adına savaşan genç Abdullah, Buhara'yı ele geçirip fiilî iktidarı eline aldı. Bu zaferde, Cüybârî ailesinin başındaki Hâce Sa'd Cüybârî'nin arabuluculuğu belirleyici oldu — 16. yüzyıl Buhara siyasetinin en nüfuzlu dinî-sosyal ailesi olan Cüybârîler, hanlar ile rakip beyler arasında sürekli arabuluculuk yaparak devletin gerçek iktidar dengesinde yer aldı.",
   kaynak:"Encyclopaedia Iranica, madde: JUYBARIS + TDV, madde: abdullah-han" },
 
-{ taraflar:["buhara"], t:"1561-05-01",
+{ kimlik:"m-011389", taraflar:["buhara"], t:"1561-05-01",
   b:"İskender Han nominal Şeybânî tahtına çıkarıldı",
   tur:"hukumdar", onem:2, dunya:1, kapsam:"ic",
   etiket:["siyaset","hukumdar","buhara","konu-siyasi","konu-hanedan"],
@@ -117,7 +117,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Abdullah'ın babası İskender, oğlunun fiilî iktidarı altında nominal 'ulu han' ilan edildi; bu düzenleme, Abdullah'ın kendi resmî cülûsuna (1583) kadar sürecek yirmi iki yıllık bir 'perde arkası hükümdarlık' dönemi açtı.",
   kaynak:"TDV, madde: abdullah-han" },
 
-{ taraflar:["buhara"], t:"1574-01-01",
+{ kimlik:"m-011581", taraflar:["buhara"], t:"1574-01-01",
   b:"Belh'in fethi",
   tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis",
   etiket:["askeri","toprak-kazanc","buhara","konu-askeri"],
@@ -125,7 +125,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Abdullah, güneydeki Belh'i alarak Şeybânî topraklarını genişletti; şehir sonraki yüzyıllarda Buhara hanlığının güney sınır kalesi işlevini gördü.",
   kaynak:"TDV, madde: abdullah-han" },
 
-{ taraflar:["buhara"], t:"1578-01-01",
+{ kimlik:"m-011638", taraflar:["buhara"], t:"1578-01-01",
   b:"Semerkant'ın ele geçirilmesi",
   tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"ic",
   etiket:["askeri","toprak-kazanc","buhara","konu-askeri"],
@@ -133,7 +133,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Abdullah, iç rakip Şeybânî prenslerini bertaraf ederek Semerkant'ı da doğrudan hâkimiyetine kattı; Mâverâünnehir'in iki büyük şehri (Buhara-Semerkant) artık tek elde birleşmişti.",
   kaynak:"TDV, madde: abdullah-han" },
 
-{ taraflar:["buhara"], t:"1582-01-01",
+{ kimlik:"m-011718", taraflar:["buhara"], t:"1582-01-01",
   b:"Taşkent ve kuzey Seyhun bölgesinin fethi",
   tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis",
   etiket:["askeri","toprak-kazanc","buhara","konu-askeri"],
@@ -141,7 +141,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Abdullah'ın orduları Taşkent ve Seyhun'un (Sirderya) kuzeyindeki bölgeyi ele geçirdi; hanlığın sınırları böylece bugünkü Özbekistan'ın çekirdeğini büyük ölçüde kapsar hâle geldi.",
   kaynak:"TDV, madde: abdullah-han" },
 
-{ taraflar:["buhara"], t:"1583-06-22",
+{ kimlik:"m-011730", taraflar:["buhara"], t:"1583-06-22",
   b:"II. Abdullah Han resmen tahta çıktı",
   tur:"hukumdar", onem:5, dunya:2, kapsam:"ic",
   etiket:["siyaset","hukumdar","buhara","konu-siyasi","konu-hanedan"],
@@ -149,7 +149,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Babası İskender'in ölümüyle Abdullah resmen Şeybânî tahtına çıktı; 1598'e kadar sürecek saltanatı, hanedanın en güçlü ve en geniş sınırlara ulaştığı dönem oldu. İdarî ve malî reformlar (para birimi düzenlemeleri dahil) yaptı, ticareti geliştirdi, köprü-çeşme-kervansaray inşasını destekledi.",
   kaynak:"TDV, madde: abdullah-han" },
 
-{ taraflar:["buhara"], t:"1588-01-01",
+{ kimlik:"m-011773", taraflar:["buhara"], t:"1588-01-01",
   b:"Taşkent isyanının bastırılması ve Herat'ın yeniden fethi",
   tur:"isyan", onem:3, dunya:2, kapsam:"dis",
   etiket:["askeri","isyan","toprak-kazanc","buhara","konu-askeri","konu-isyan"],
@@ -157,7 +157,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Abdullah Han aynı yıl içinde hem Taşkent'teki bir ayaklanmayı bastırdı hem de güneyde Herat'ı yeniden ele geçirdi; hanlık bu yılda en geniş sınırlarına ulaştı.",
   kaynak:"TDV, madde: abdullah-han" },
 
-{ taraflar:["buhara"], t:"1594-01-01",
+{ kimlik:"m-011855", taraflar:["buhara"], t:"1594-01-01",
   b:"Osmanlı payitahtına elçi gönderilmesi",
   tur:"diplomasi", onem:3, dunya:2, kapsam:"dis",
   etiket:["siyaset","diplomasi","osmanli-temasi","buhara","konu-siyasi","konu-diplomasi"],
@@ -165,7 +165,7 @@ window.KRONOLOJI_OZBEK = [
   d:"II. Abdullah Han, Safevî İran'ına karşı Osmanlı ile ortak doğu-batı cephesi arayışının bir parçası olarak İstanbul'a elçi gönderdi; iki Sünni gücün Şiî Safevî'ye karşı mektuplaşması, 16. yüzyıl boyunca aralıklarla süren bir diplomatik gelenekti.",
   kaynak:"TDV, madde: abdullah-han" },
 
-{ taraflar:["buhara"], t:"1596-01-01",
+{ kimlik:"m-011885", taraflar:["buhara"], t:"1596-01-01",
   b:"Harzem'in (Hîve) yeniden fethi",
   tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis",
   etiket:["askeri","toprak-kazanc","buhara","hive","konu-askeri"],
@@ -173,7 +173,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Abdullah Han, Hîve hanlarıyla süregelen rekabette Harzem'i bir kez daha ele geçirdi; ama bu da 1538'deki gibi kalıcı olmadı, bölge kısa süre içinde tekrar bağımsız Hîve hanlarının eline geçti.",
   kaynak:"TDV, madde: abdullah-han" },
 
-{ taraflar:["buhara"], t:"1598-01-01",
+{ kimlik:"m-011907", taraflar:["buhara"], t:"1598-01-01",
   b:"II. Abdullah Han'ın ölümü ve taht kavgaları",
   tur:"son", onem:5, dunya:2, kapsam:"ic",
   etiket:["siyaset","hukumdar","buhara","konu-siyasi","konu-kisiler","konu-hanedan"],
@@ -181,7 +181,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Hanedanın en güçlü hükümdarının ölümü, ardından oğlu Abdülmümin Han'ın kısa saltanatının ardından öldürülmesiyle şiddetli bir taht kavgasına dönüştü; bir yıl içinde hanedan çökecekti.",
   kaynak:"TDV, madde: abdullah-han" },
 
-{ t:"1599-01-01",
+{ kimlik:"m-011933", t:"1599-01-01",
   b:"Şeybânî hanedanının sonu — Canoğulları (Astrahanlılar) iktidara geldi",
   tur:"bolunme", onem:5, dunya:1, kapsam:"ic",
   etiket:["siyaset","hukumdar","buhara","konu-siyasi","konu-hanedan"],
@@ -191,7 +191,7 @@ window.KRONOLOJI_OZBEK = [
 
 // ══════════════ BUHARA — CANOĞULLARI / ASTRAHANLI DÖNEMİ (1599-1785) ══════════════
 
-{ taraflar:["buhara"], t:"1611-01-01",
+{ kimlik:"m-012104", taraflar:["buhara"], t:"1611-01-01",
   b:"İmam Kulı Han döneminde hanlık zirveye ulaştı",
   tur:"hukumdar", onem:4, dunya:1, kapsam:"ic",
   etiket:["siyaset","toprak-kazanc","buhara","konu-askeri","konu-siyasi","konu-hanedan"],
@@ -199,7 +199,7 @@ window.KRONOLOJI_OZBEK = [
   d:"İmam Kulı Han'ın otuz iki yıllık saltanatı (1611-1643) boyunca Canoğulları hanlığı Semerkant, Buhara, Fergana, Bedahşan ve Belh'i kapsayan geniş bir alanı denetledi; bu, Astrahanlı döneminin en istikrarlı evresiydi.",
   kaynak:"standart akademik kaynak (Cambridge History of Central Asia)" },
 
-{ taraflar:["buhara"], t:"1636-01-01",
+{ kimlik:"m-012352", taraflar:["buhara"], t:"1636-01-01",
   b:"Şîrdâr Medresesi tamamlandı (Semerkant, Registan)",
   tur:"diger", onem:2, dunya:1, kapsam:"ic",
   etiket:["mimari","kultur","buhara","imar","konu-kultur","konu-imar","konu-egitim"],
@@ -207,7 +207,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Semerkant valisi Yalangtûş Bahadır'ın himayesinde, Uluğ Bey Medresesi'nin karşısına simetrik olarak inşa edilen Şîrdâr Medresesi tamamlandı; Registan Meydanı'nın üç yapılık ünlü kompozisyonunun ikinci parçasıydı.",
   kaynak:"standart akademik kaynak (mimarlık tarihi literatürü)" },
 
-{ taraflar:["buhara"], t:"1660-01-01",
+{ kimlik:"m-012620", taraflar:["buhara"], t:"1660-01-01",
   b:"Tillâkârî Medresesi tamamlandı — Registan üçlemesi tamam",
   tur:"diger", onem:2, dunya:1, kapsam:"ic",
   etiket:["mimari","kultur","buhara","imar","konu-kultur","konu-imar","konu-egitim"],
@@ -215,7 +215,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Yine Yalangtûş Bahadır'ın himayesinde inşa edilen, altın yaldızlı iç mekânıyla ünlü Tillâkârî Medresesi tamamlanarak Registan Meydanı'nın üç anıtsal yapısı (Uluğ Bey · Şîrdâr · Tillâkârî) bir araya geldi.",
   kaynak:"standart akademik kaynak (mimarlık tarihi literatürü)" },
 
-{ taraflar:["buhara"], t:"1710-01-01",
+{ kimlik:"m-013167", taraflar:["buhara"], t:"1710-01-01",
   b:"Hokand ayrılıp bağımsız hanlık kurdu",
   tur:"bolunme", onem:3, dunya:1, kapsam:"ic",
   etiket:["siyaset","toprak-kayip","buhara","hokand","konu-askeri","konu-siyasi"],
@@ -223,7 +223,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Fergana vadisindeki Ming boyundan Şahruh Bey, merkezi zayıflayan Canoğulları hanlığından ayrılıp Hokand'ı başkent yaparak bağımsız bir hanlık kurdu (bkz. ayrı madde). Bu, Mâverâünnehir'in artık üç rakip Özbek hanlığına (Buhara, Hîve, Hokand) bölündüğü çağın başlangıcıydı.",
   kaynak:"TDV, madde: hokand-hanligi" },
 
-{ taraflar:["buhara"], t:"1740-01-01",
+{ kimlik:"m-013553", taraflar:["buhara"], t:"1740-01-01",
   b:"Nâdir Şah'ın istilası — Buhara ve Hîve nominal vassal oldu",
   tur:"vassal", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","vassal","buhara","hive","konu-askeri","konu-siyasi"],
@@ -231,7 +231,7 @@ window.KRONOLOJI_OZBEK = [
   d:"İran'da kısa sürede muazzam bir güç kuran Afşar hükümdarı Nâdir Şah, aynı yıl içinde hem Buhara Canoğulları hanlığını hem de Hîve Hanlığı'nı (İlbars Han II'yi tahttan indirip idam ettirerek) fiilen vassal hâline getirdi; iki hanlık da nominal bağımsızlığını korusa da bir süre İran'a haraç ödedi. Bu, 1707'de kendi Safevî'sini yıkan Afşar gücünün Mâverâünnehir'e kadar uzandığı andı.",
   kaynak:"standart akademik kaynak (Cambridge History of Central Asia — Canoğulları/Astarkhanid maddesi, 'Nadir Shah's 1740 conquest reduced the dynasty to nominal rulers')" },
 
-{ t:"1785-01-01",
+{ kimlik:"m-014045", t:"1785-01-01",
   b:"Canoğulları hanedanının sonu — Mangıt emirliğinin kuruluşu",
   tur:"bolunme", onem:5, dunya:1, kapsam:"ic",
   etiket:["siyaset","hukumdar","son","kurulus","buhara","konu-siyasi","konu-hanedan"],
@@ -241,7 +241,7 @@ window.KRONOLOJI_OZBEK = [
 
 // ══════════════ BUHARA — MANGIT EMİRLİĞİ (1785-1920) ══════════════
 
-{ taraflar:["buhara"], t:"1800-01-01",
+{ kimlik:"m-014389", taraflar:["buhara"], t:"1800-01-01",
   b:"Şah Murad'ın ölümü, Emir Haydar'ın tahta çıkışı",
   tur:"hukumdar", onem:2, dunya:1, kapsam:"ic",
   etiket:["siyaset","hukumdar","buhara","konu-siyasi","konu-kisiler","konu-hanedan"],
@@ -249,7 +249,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Mangıt hanedanının kurucusu Şah Murad'ın ölümüyle oğlu Emir Haydar tahta çıktı; yirmi altı yıl sürecek saltanatında emirlik nispeten istikrarlı kaldı.",
   kaynak:"standart akademik kaynak (Cambridge History of Central Asia)" },
 
-{ taraflar:["buhara"], t:"1826-01-01",
+{ kimlik:"m-014972", taraflar:["buhara"], t:"1826-01-01",
   b:"Nasrullah Han'ın kanlı taht kavgasıyla iktidara gelişi",
   tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
   etiket:["siyaset","hukumdar","buhara","konu-siyasi","konu-hanedan"],
@@ -257,7 +257,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Emir Haydar'ın ölümü üzerine oğlu Nasrullah Han, kardeşlerini bertaraf ederek tahta çıktı; acımasız yönetim tarzı ona 'Kasap' lakabını kazandırdı, otuz dört yıl sürecek saltanatı boyunca emirliği merkezîleştirdi.",
   kaynak:"standart akademik kaynak (Cambridge History of Central Asia)" },
 
-{ taraflar:["buhara"], t:"1842-06-24",
+{ kimlik:"m-015351", taraflar:["buhara"], t:"1842-06-24",
   b:"Nasrullah Han, İngiliz subayları Stoddart ve Conolly'yi idam ettirdi",
   tur:"diger", onem:4, dunya:3, kapsam:"dis",
   etiket:["siyaset","diplomasi","buhara","konu-siyasi","konu-diplomasi"],
@@ -265,7 +265,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Birinci Afgan Savaşı'ndaki İngiliz bozgunundan cesaret alan Nasrullah Han, dört yıldır tutsak tuttuğu İngiliz subayları Charles Stoddart ve Arthur Conolly'yi casusluk suçlamasıyla Registan Meydanı'nda idam ettirdi. Olay, Britanya ile Rusya arasındaki Orta Asya nüfuz mücadelesini ('Büyük Oyun') derinden etkiledi ve Buhara'yı Avrupa kamuoyunda uzun süre 'vahşet' simgesi hâline getirdi.",
   kaynak:"standart akademik kaynak (Peter Hopkirk, 'The Great Game'; olayın tarihi çok sayıda bağımsız akademik kaynakta doğrulanmıştır)" },
 
-{ taraflar:["buhara"], t:"1842-01-01",
+{ kimlik:"m-015347", taraflar:["buhara"], t:"1842-01-01",
   b:"Nasrullah Han'ın Hokand'ı geçici olarak ilhakı",
   tur:"savas", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","toprak-kazanc","buhara","hokand","konu-askeri"],
@@ -273,7 +273,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Aynı yıl Nasrullah Han, komşu Hokand Hanlığı'nı istila edip hükümdarı Muhammed Ali Han'ı idam ettirdi ve hanlığı kısa süreliğine Buhara'ya bağladı; ancak Hokandlılar aynı yıl içinde ayaklanıp bağımsızlıklarını yeniden kazandı. Bu, üç Özbek hanlığı arasındaki rekabetin en şiddetli anlarından biriydi.",
   kaynak:"E. Schuyler, Turkistan: Notes of a Journey in Russian Turkistan, Khokand, Bukhara and Kuldja, I (New York 1877), Appendix I «History of Khokand», s. 337-345 (archive.org turkistannotesof01schu; okundu 15 Kasım 2026): Nasrullah Nisan 1842 ortasında Buhara'dan 18.000 askerle çıktı, Hokand'ı aldı (aynı yıl)" },
 
-{ taraflar:["buhara"], t:"1860-01-01",
+{ kimlik:"m-015681", taraflar:["buhara"], t:"1860-01-01",
   b:"Nasrullah Han'ın ölümü, Muzafferüddin'in tahta çıkışı",
   tur:"hukumdar", onem:2, dunya:1, kapsam:"ic",
   etiket:["siyaset","hukumdar","buhara","konu-siyasi","konu-kisiler","konu-hanedan"],
@@ -281,7 +281,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Nasrullah Han'ın ölümüyle oğlu Muzafferüddin tahta çıktı; saltanatı, Rus istilasının başlayıp emirliğin bağımsızlığını kaybettiği döneme denk geldi.",
   kaynak:"standart akademik kaynak (Cambridge History of Central Asia)" },
 
-{ taraflar:["buhara"], t:"1868-07-05",
+{ kimlik:"m-015914", taraflar:["buhara"], t:"1868-07-05",
   b:"Buhara Emirliği Rus himayesine girdi",
   tur:"vassal", onem:5, dunya:2, kapsam:"dis",
   etiket:["askeri","vassal","toprak-kayip","buhara","konu-askeri","konu-siyasi"],
@@ -290,7 +290,7 @@ window.KRONOLOJI_OZBEK = [
   kaynak:"TDV, madde: buhara-hanligi + kronoloji_rusya.js ile çapraz doğrulandı · Schuyler, Turkistan II (1876) · Büyük Rus Ansiklopedisi, «Russko-bukharskii dogovor 1868» · Becker, Russia's Protectorates in Central Asia (1968) s.41-42",
   ic_not_gun:"Hakem (15 Kas 2026): atlasın eski 1868-06-02 günü Zerabulak savaşının (Jülyen 2 Haziran = Gregoryen 14 Haziran) ve ateşkes süresinin bitiş günüdür, himaye/antlaşma günü değildir (Becker 1968 s.41). Antlaşma: Schuyler, Turkistan II (1876), Bukhara bölümü, «signed on June 23 (July 5), 1868» + Büyük Rus Ansiklopedisi «Russko-bukharskii dogovor 1868» (önleyici barış, Semerkant, 23 Haziran/5 Temmuz): bağımsız iki kaynak; Jülyen 23 Haziran 1868 = Gregoryen 5 Temmuz 1868 (Rusya, 1582 sonrası: Gregoryen yazıldı). Çelişen: Becker 1968 s.42 emirin barış koşullarını Karşı'da 18 Temmuz'da imzaladığını söyler (takvim belirtilmemiş; ayrı olay: emirin kendi imzası); mooflife 18 Haziran (akademik değil, sayılmadı). TDV buhara-hanligi bu oturumda okunamadı (sayfa gövdesi çekilemedi). Seçilen gün: 1868-07-05." },
 
-{ taraflar:["buhara"], t:"1885-01-01",
+{ kimlik:"m-016316", taraflar:["buhara"], t:"1885-01-01",
   b:"Muzafferüddin'in ölümü, Abdülahad Han'ın tahta çıkışı",
   tur:"hukumdar", onem:2, dunya:1, kapsam:"ic",
   etiket:["siyaset","hukumdar","buhara","konu-siyasi","konu-kisiler","konu-hanedan"],
@@ -298,7 +298,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Muzafferüddin'in ölümüyle oğlu Abdülahad Han tahta çıktı; Rus himayesi altındaki emirlik onun döneminde de idari özerkliğini korudu.",
   kaynak:"standart akademik kaynak (Cambridge History of Central Asia)" },
 
-{ taraflar:["buhara"], t:"1900-01-01",
+{ kimlik:"m-016594", taraflar:["buhara"], t:"1900-01-01",
   b:"Buhara'da ilk usûl-i cedîd okulları açıldı",
   tur:"diger", onem:3, dunya:2, kapsam:"dis",
   etiket:["egitim","sosyal","buhara","islahat","konu-egitim","konu-islahat","konu-sosyal"],
@@ -306,7 +306,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Kırımlı Gaspıralı İsmâil Bey'in 1883'te başlattığı ve Tercüman gazetesiyle yaydığı Cedîdcilik (usûl-i cedîd) eğitim reformu hareketi, 1893'teki Türkistan gezisinin ardından Buhara'ya da ulaştı; şehirde ilk modern okullar açıldı. Bu hareket, sonraki yirmi yılda Buhara'nın genç aydın kadrosunu (Buhara Cedîdcileri) doğuracaktı.",
   kaynak:"TDV, madde: cedidcilik" },
 
-{ taraflar:["buhara"], t:"1910-01-01",
+{ kimlik:"m-016769", taraflar:["buhara"], t:"1910-01-01",
   b:"Abdülahad Han'ın ölümü — son emir Alim Han tahta çıktı",
   tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
   etiket:["siyaset","hukumdar","buhara","konu-siyasi","konu-kisiler","konu-hanedan"],
@@ -314,7 +314,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Abdülahad Han'ın ölümüyle oğlu Alim Han tahta çıktı; Buhara Emirliği'nin son hükümdarı olacaktı, 1920'de Kızıl Ordu'nun şehri almasıyla Afganistan'a kaçacaktı.",
   kaynak:"standart akademik kaynak (Cambridge History of Central Asia)" },
 
-{ taraflar:["buhara"], t:"1910-01-01",
+{ kimlik:"m-016770", taraflar:["buhara"], t:"1910-01-01",
   b:"Buhara ulemasının Osmanlı'ya yardım çağrısı",
   tur:"diplomasi", onem:2, dunya:2, kapsam:"dis",
   etiket:["din","siyaset","diplomasi","osmanli-temasi","buhara","konu-siyasi","konu-diplomasi","konu-din"],
@@ -322,7 +322,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Buhara'nın elli altı âlimi, Çarlık Rusya'sının artan baskısından kurtulmak için Osmanlı devletine özel bir mektupla başvurup yardım istedi; bu, 19. yüzyıl boyunca süregelen Buhara-İstanbul dinî-siyasi dayanışmasının son büyük örneklerinden biriydi (bkz. 1779 elçilik maddesi).",
   kaynak:"standart akademik kaynak ('Diplomatical Relations between the Emirate of Bukhara and Turkey' başlıklı akademik makalenin özeti üzerinden doğrulandı; makalenin tam metni okunmadı, yalnız özeti)" },
 
-{ t:"1920-09-02",
+{ kimlik:"m-017588", t:"1920-09-02",
   b:"Kızıl Ordu Buhara şehrine girdi, son emir tahttan uzaklaştırıldı",
   tur:"son", onem:5, dunya:2, kapsam:"dis",
   etiket:["askeri","son","buhara","konu-askeri","konu-siyasi"],
@@ -332,7 +332,7 @@ window.KRONOLOJI_OZBEK = [
 
 // ══════════════ HÎVE (HARZEM) HANLIĞI (1512-1920) ══════════════
 
-{ t:"1512-01-01",
+{ kimlik:"m-010522", t:"1512-01-01",
   b:"Yadigâroğulları Harzem'i (Hîve) fethetti — hanlığın kuruluşu",
   tur:"kurulus", onem:5, dunya:1, kapsam:"ic",
   etiket:["askeri","kurulus","hive","konu-askeri","konu-siyasi"],
@@ -340,7 +340,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Şeybânî soyundan Arabşah'ın torunları İlbars ve Bilbars, Özbek-Türkmen kuvvetleriyle Harzem'i ele geçirip 'Yadigâroğulları' ya da 'Arabşahlılar' olarak anılan yeni bir Özbek hanlığı kurdu; başkent önce Köhne Ürgenç (Gürgenç) oldu.",
   kaynak:"TDV, madde: hive-hanligi" },
 
-{ taraflar:["hive"], t:"1603-01-01",
+{ kimlik:"m-011994", taraflar:["hive"], t:"1603-01-01",
   b:"Başkentin Ürgenç'ten Hîve'ye taşınması",
   tur:"hukumdar", onem:4, dunya:1, kapsam:"ic",
   etiket:["idari","sehircilik","hive","konu-idari","konu-hanedan","konu-imar"],
@@ -348,7 +348,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Arap Muhammed Han döneminde hanlığın başkenti Ürgenç'ten (Ceyhun'un yatak değiştirmesiyle giderek elverişsizleşen bir konumdan) güneydeki Hîve şehrine taşındı; hanlık bu tarihten sonra 'Hîve Hanlığı' adıyla anılır oldu. Ebulgazi Bahadır Han'ın kendi biyografisi, bu taşınmanın 1619'dan önce tamamlanmış olduğunu doğrular.",
   kaynak:"TDV, madde: hive-hanligi + TDV, madde: ebulgazi-bahadir-han (çapraz doğrulama)" },
 
-{ taraflar:["hive"], t:"1626-01-01",
+{ kimlik:"m-012236", taraflar:["hive"], t:"1626-01-01",
   b:"Ebulgazi'nin iktidar mücadelesinde başarısızlığı",
   tur:"diger", onem:2, dunya:1, kapsam:"ic",
   etiket:["siyaset","hive","konu-siyasi"],
@@ -356,7 +356,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Genç şehzade Ebulgazi, kardeşiyle giriştiği iktidar mücadelesinde tutunamayıp Yesi'deki (Türkistan) Kazak hanı İşim Han'a sığındı; bu, onun yıllarca sürecek çalkantılı gençlik döneminin bir parçasıydı.",
   kaynak:"TDV, madde: ebulgazi-bahadir-han" },
 
-{ taraflar:["hive"], t:"1629-01-01",
+{ kimlik:"m-012257", taraflar:["hive"], t:"1629-01-01",
   b:"Ebulgazi başkent Hîve'yi geçici olarak ele geçirdi",
   tur:"diger", onem:2, dunya:1, kapsam:"ic",
   etiket:["siyaset","askeri","hive","konu-askeri","konu-siyasi"],
@@ -364,7 +364,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Ebulgazi bir baskınla Hîve'yi ele geçirdiyse de kardeşi İsfendiyar Han kısa sürede şehri geri aldı; Ebulgazi bunun ardından on yıl sürecek bir İran esaretine düşecekti.",
   kaynak:"TDV, madde: ebulgazi-bahadir-han" },
 
-{ taraflar:["hive"], t:"1639-01-01",
+{ kimlik:"m-012389", taraflar:["hive"], t:"1639-01-01",
   b:"Ebulgazi'nin on yıllık İran esaretinden kaçışı",
   tur:"diger", onem:2, dunya:1, kapsam:"ic",
   etiket:["siyaset","hive","konu-siyasi"],
@@ -372,7 +372,7 @@ window.KRONOLOJI_OZBEK = [
   d:"On yıldır Safevî İran'ında tutsak tutulan Ebulgazi, kaçarak Harzem'e döndü; birkaç yıl içinde hanlığın en etkili hükümdarlarından biri olacaktı.",
   kaynak:"TDV, madde: ebulgazi-bahadir-han" },
 
-{ taraflar:["hive"], t:"1642-01-01",
+{ kimlik:"m-012418", taraflar:["hive"], t:"1642-01-01",
   b:"Ebulgazi Bahadır Han'ın Gürgenç'te han ilan edilmesi",
   tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
   etiket:["siyaset","hukumdar","hive","konu-siyasi","konu-hanedan"],
@@ -380,7 +380,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Kardeşi İsfendiyar Han'ın aynı yıl ölümü üzerine Ebulgazi, Gürgenç'te han ilan edildi; yirmi bir yıl sürecek saltanatının başlangıcıydı.",
   kaynak:"TDV, madde: ebulgazi-bahadir-han" },
 
-{ taraflar:["hive"], t:"1645-01-01",
+{ kimlik:"m-012457", taraflar:["hive"], t:"1645-01-01",
   b:"Ebulgazi tüm Harzem'in hâkimi oldu",
   tur:"hukumdar", onem:5, dunya:1, kapsam:"ic",
   etiket:["siyaset","hukumdar","hive","konu-siyasi","konu-hanedan"],
@@ -388,7 +388,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Ebulgazi Bahadır Han, Hîve'ye girip bölgenin tamamını hâkimiyeti altına aldı; TDV'nin ifadesiyle hanlığı 'Orta Asya'nın en güçlü devletlerinden biri' hâline getirdiği dönem başladı.",
   kaynak:"TDV, madde: hive-hanligi" },
 
-{ odak_yer:["Hîve","Köhne Ürgenç (Gürgenç)"], taraflar:["hive"], t:"1648-01-01",
+{ kimlik:"m-012490", odak_yer:["Hîve","Köhne Ürgenç (Gürgenç)"], taraflar:["hive"], t:"1648-01-01",
   b:"Ebulgazi'nin Türkmen ve Kalmuklara karşı seferleri (1648-1656)",
   tur:"savas", onem:3, dunya:1, kapsam:"ic",
   etiket:["askeri","hive","konu-askeri"],
@@ -396,7 +396,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Ebulgazi Bahadır Han, saltanatı boyunca (1648, 1651, 1653, 1656) Türkmen boylarına karşı ve (1649, 1653, 1656) Kalmuk akınlarına karşı üst üste seferler düzenledi; hanlığın Harzem'deki otoritesini bu askerî üstünlükle pekiştirdi.",
   kaynak:"TDV, madde: ebulgazi-bahadir-han" },
 
-{ odak_yer:["Hîve","Buhara"], taraflar:["hive"], t:"1655-01-01",
+{ kimlik:"m-012569", odak_yer:["Hîve","Buhara"], taraflar:["hive"], t:"1655-01-01",
   b:"Ebulgazi'nin Buhara Özbek Hanlığı'na karşı akınları",
   tur:"savas", onem:2, dunya:2, kapsam:"dis",
   etiket:["askeri","hive","buhara","konu-askeri"],
@@ -404,7 +404,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Ebulgazi Bahadır Han, 1655 ve 1662'de komşu Buhara hanlığı topraklarına akınlar düzenledi; iki hanlık arasındaki sınır çatışmaları bu dönemde de sürdü.",
   kaynak:"TDV, madde: ebulgazi-bahadir-han" },
 
-{ odak_yer:["Hîve"], taraflar:["hive"], t:"1659-01-01",
+{ kimlik:"m-012610", odak_yer:["Hîve"], taraflar:["hive"], t:"1659-01-01",
   b:"Ebulgazi Bahadır Han'ın Şecere-i Terâkime'yi tamamlaması",
   tur:"diger", onem:3, dunya:1, kapsam:"ic",
   etiket:["edebiyat","kultur","hive","konu-kultur"],
@@ -412,7 +412,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Bizzat kalemiyle tarih yazan nadir Orta Asya hükümdarlarından Ebulgazi Bahadır Han, Türkmen boylarının soy kütüğünü ve tarihini anlatan Şecere-i Terâkime adlı eserini tamamladı; Çağatay Türkçesi tarih yazıcılığının en önemli örneklerinden biridir.",
   kaynak:"TDV, madde: ebulgazi-bahadir-han" },
 
-{ odak_yer:["Hîve"], taraflar:["hive"], t:"1663-01-01",
+{ kimlik:"m-012649", odak_yer:["Hîve"], taraflar:["hive"], t:"1663-01-01",
   b:"Ebulgazi Bahadır Han'ın ölümü",
   tur:"son", onem:3, dunya:1, kapsam:"ic",
   etiket:["hukumdar","hive","konu-siyasi","konu-kisiler","konu-hanedan"],
@@ -420,7 +420,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Tahtı oğluna bırakıp çekildikten kısa süre sonra Ebulgazi Bahadır Han öldü. Genel Orta Asya tarihyazımında ona atfedilen ikinci büyük eser, Cengizli soy kütüğünü anlatan Şecere-i Türk'tür; standart akademik kaynaklara göre eser Ebulgazi'nin ölümü sırasında yarım kalmış, oğlu ve halefi tarafından tamamlanmıştır (yaklaşık 1665).", ic_not_d:"Ölçmedim: Şecere-i Türk TDV'nin bu oturumda çekilen özetinde doğrudan geçmiyor",
   kaynak:"TDV, madde: ebulgazi-bahadir-han (ölüm); Şecere-i Türk'ün tamamlanması İÇİN TDV doğrulanamadı, standart akademik kaynağa (Orta Asya tarihyazımı literatürü) dayanılarak yazıldı" },
 
-{ odak_yer:["Hîve"], taraflar:["hive"], t:"1825-01-01",
+{ kimlik:"m-014951", odak_yer:["Hîve"], taraflar:["hive"], t:"1825-01-01",
   b:"Allahkulı Han döneminde hanlığın parlak çağı",
   tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
   etiket:["idari","kultur","hive","konu-idari","konu-hanedan","konu-kultur"],
@@ -428,7 +428,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Allahkulı Han'ın on yedi yıllık saltanatı (1825-1842), hanlığın imar ve ticaret bakımından en parlak dönemlerinden biri oldu; bu dönemin saray tarihçileri Munis ve devamcısı Âgehî, Ebulgazi'nin başlattığı tarih yazıcılığı geleneğini sürdürerek Firdevs-i İkbâl adlı vekayinâmeyi kaleme aldı.",
   kaynak:"standart akademik kaynak (Orta Asya tarihyazımı literatürü, Munis-Âgehî vekayinâmesi üzerine)" },
 
-{ taraflar:["hive"], t:"1855-01-01",
+{ kimlik:"m-015584", taraflar:["hive"], t:"1855-01-01",
   b:"Serahs'ta Türkmenlere yenilgi, Muhammed Emin Han'ın ölümü",
   tur:"savas", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","toprak-kayip","hive","konu-askeri","konu-kisiler"],
@@ -436,7 +436,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Hîve Hanı Muhammed Emin, Serahs yakınında Teke Türkmenlerine karşı giriştiği seferde ağır bir yenilgiye uğrayıp öldürüldü; bu yenilgi, hanlığın güneydoğu sınırındaki Türkmen boyları üzerindeki nüfuzunun kalıcı biçimde zayıflamasına yol açtı.",
   kaynak:"standart akademik kaynak (TDV 'ozbekler' maddesinde de bu olaya kısaca değiniliyor)" },
 
-{ odak_yer:["Hîve"], taraflar:["hive"], t:"1864-01-01",
+{ kimlik:"m-015796", odak_yer:["Hîve"], taraflar:["hive"], t:"1864-01-01",
   b:"Seyyid Muhammed Rahim Bahadır Han'ın tahta çıkışı",
   tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
   etiket:["siyaset","hukumdar","hive","konu-siyasi","konu-hanedan"],
@@ -444,7 +444,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Rus istilasının arifesinde tahta çıkan Seyyid Muhammed Rahim Bahadır Han, hanlığın Rus himayesine girişine (1873) ve devamında kırk altı yıl sürecek saltanatına şahitlik etti.",
   kaynak:"standart akademik kaynak (Cambridge History of Central Asia)" },
 
-{ odak_yer:["Hîve"], taraflar:["hive"], t:"1873-08-24", gun:"24 Ağustos 1873 (Jülyen 12 Ağustos)", ic_not_gun:"TAKVİM-PARTİSİ-1114-2: kaynak günü Jülyen (eski üslup; kaynak parantezde Gregoryen karşılığını da verir). 1582-10-15 sonrası atlas günü Gregoryen: 12 Ağustos 1873 Jülyen = 24 Ağustos 1873 Gregoryen (+12). Kaynak: Rusya Devlet Başkanlığı Kütüphanesi (prlib.ru/history/619484) «12 (24) августа 1873 г. … подписали мирный договор между Россией и Хивинским ханством» (cümle TAKVİM-1104 teslimindeki alıntıdan alındı, sayfa bu turda yeniden okunmadı). Hakemli ikinci kaynak OKUNMADI (kayıttaki kaynak Riasanovsky & Steinberg, sayfası okunmadı) ⇒ çift teyit yok. Gendemiyan Antlaşması imza günü. Eski atlas günü 1873-08-12 Jülyen günüydü.",
+{ kimlik:"m-016040", odak_yer:["Hîve"], taraflar:["hive"], t:"1873-08-24", gun:"24 Ağustos 1873 (Jülyen 12 Ağustos)", ic_not_gun:"TAKVİM-PARTİSİ-1114-2: kaynak günü Jülyen (eski üslup; kaynak parantezde Gregoryen karşılığını da verir). 1582-10-15 sonrası atlas günü Gregoryen: 12 Ağustos 1873 Jülyen = 24 Ağustos 1873 Gregoryen (+12). Kaynak: Rusya Devlet Başkanlığı Kütüphanesi (prlib.ru/history/619484) «12 (24) августа 1873 г. … подписали мирный договор между Россией и Хивинским ханством» (cümle TAKVİM-1104 teslimindeki alıntıdan alındı, sayfa bu turda yeniden okunmadı). Hakemli ikinci kaynak OKUNMADI (kayıttaki kaynak Riasanovsky & Steinberg, sayfası okunmadı) ⇒ çift teyit yok. Gendemiyan Antlaşması imza günü. Eski atlas günü 1873-08-12 Jülyen günüydü.",
   b:"Hîve Hanlığı Rus himayesine girdi",
   tur:"vassal", onem:5, dunya:2, kapsam:"dis",
   etiket:["askeri","vassal","toprak-kayip","hive","konu-askeri","konu-siyasi"],
@@ -452,7 +452,7 @@ window.KRONOLOJI_OZBEK = [
   d:"General Kaufmann'ın seferi Hîve'yi 10 Haziran 1873'te (Jülyen 29 Mayıs) teslim olmaya zorladı; üç ay sonra imzalanan Gendemiyan Antlaşması'yla hanlık resmen Rusya'nın himayesine girdi, dış işlerini kaybetti ama iç yönetimini 1920'ye kadar sürdürdü.", ic_not_d:"`dunya` değeri kronoloji_rusya.js'teki aynı olayla BİREBİR aynıdır.",
   kaynak:"TDV, madde: hive-hanligi + kronoloji_rusya.js ile çapraz doğrulandı" },
 
-{ taraflar:["hive"], t:"1873-01-01",
+{ kimlik:"m-016020", taraflar:["hive"], t:"1873-01-01",
   b:"Osmanlı'nın Hîve'ye ittifak girişimi",
   tur:"diplomasi", onem:2, dunya:2, kapsam:"dis",
   etiket:["siyaset","diplomasi","osmanli-temasi","hive","konu-siyasi","konu-diplomasi"],
@@ -460,7 +460,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Rus istilası sırasında Osmanlı devleti, Müslüman dünyasının önderi sıfatıyla önce Kâbil'e, ardından Buhara ve Hîve'ye elçiler göndererek Rusya'ya karşı bir ittifak kurmaya çalıştı; girişim, Rus askeri üstünlüğü karşısında sonuçsuz kaldı.",
   kaynak:"standart akademik kaynak ('Diplomatical Relations between the Emirate of Bukhara and Turkey' başlıklı akademik makalenin özeti üzerinden doğrulandı; makalenin tam metni okunmadı, yalnız özeti)" },
 
-{ odak_yer:["Hîve"], taraflar:["hive"], t:"1920-02-02",
+{ kimlik:"m-017532", odak_yer:["Hîve"], taraflar:["hive"], t:"1920-02-02",
   b:"Son Han Seyyid Abdullah'ın tahttan çekilmesi",
   tur:"son", onem:4, dunya:2, kapsam:"ic",
   etiket:["siyaset","son","hive","konu-siyasi"],
@@ -468,7 +468,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Kongirat hanedanının son hanı Seyyid Abdullah Han, Sovyet baskısı altında tahttan çekildi; hanlığın üç asırlık siyasi varlığı fiilen sona erdi.",
   kaynak:"TDV İslâm Ansiklopedisi, «Hîve Hanlığı» (islamansiklopedisi.org.tr/hive-hanligi; gövde okundu 15 Kasım 2026): Kongirat Hanı Seyyid Abdullah'ın 2 Şubat 1920'de tahttan çekildiği" },
 
-{ t:"1920-04-26",
+{ kimlik:"m-017550", t:"1920-04-26",
   b:"Harezm Halk Cumhuriyeti ilan edildi",
   tur:"son", onem:5, dunya:2, kapsam:"dis",
   etiket:["siyaset","son","hive","konu-siyasi"],
@@ -478,7 +478,7 @@ window.KRONOLOJI_OZBEK = [
 
 // ══════════════ HOKAND HANLIĞI (1710-1876) ══════════════
 
-{ t:"1710-01-01",
+{ kimlik:"m-013168", t:"1710-01-01",
   b:"Şahruh Bey Hokand'ı kurdu",
   tur:"kurulus", onem:5, dunya:1, kapsam:"ic",
   etiket:["siyaset","kurulus","hokand","konu-siyasi"],
@@ -486,7 +486,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Fergana vadisindeki yerel Ming boyu beyi Şahruh, Buhara'nın merkezi zayıflarken bağımsızlığını ilan edip Hokand'ı başkent yaptı; bu, üç Özbek hanlığından üçüncüsünün, Mâverâünnehir'in en doğu ucunda doğuşuydu.",
   kaynak:"TDV, madde: hokand-hanligi" },
 
-{ taraflar:["hokand"], t:"1721-01-01",
+{ kimlik:"m-013314", taraflar:["hokand"], t:"1721-01-01",
   b:"Şahruh Bey'in ölümü, Abdülkerim'in tahta çıkışı",
   tur:"hukumdar", onem:2, dunya:1, kapsam:"ic",
   etiket:["siyaset","hukumdar","hokand","konu-siyasi","konu-kisiler","konu-hanedan"],
@@ -495,7 +495,7 @@ window.KRONOLOJI_OZBEK = [
   kaynak:"E. Schuyler, Turkistan: Notes of a Journey in Russian Turkistan, Khokand, Bukhara and Kuldja, I (New York 1877), Appendix I «History of Khokand», s. 337-345 (archive.org turkistannotesof01schu; okundu 15 Kasım 2026), s. 338: Şahruh Bey → Rahim Bey → Abdülkerim Bey (Hokand şehrini kuran) → Erdeni sıralaması; yıl VERİLMEZ («some time in the last century»)",
   ic_not_kaynak:"UMIT-1115 ortaasya: 1721 yılı Schuyler'de YOK (okundu) → yıl teyitsiz, kaynak adlı ama tarih doğrulanamadı." },
 
-{ taraflar:["hokand"], t:"1758-01-01",
+{ kimlik:"m-013698", taraflar:["hokand"], t:"1758-01-01",
   b:"Erdene Bey döneminde sınırların genişlemesi",
   tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"ic",
   etiket:["askeri","toprak-kazanc","hokand","konu-askeri"],
@@ -504,7 +504,7 @@ window.KRONOLOJI_OZBEK = [
   kaynak:"E. Schuyler, Turkistan: Notes of a Journey in Russian Turkistan, Khokand, Bukhara and Kuldja, I (New York 1877), Appendix I «History of Khokand», s. 337-345 (archive.org turkistannotesof01schu; okundu 15 Kasım 2026), s. 338: Erdeni (Erdene) Bey; Çin kaynaklarına göre diğer Fergana beyleri onun emrindeydi, 1759'da Çin imparatoruna bağlılık bildirdi, 1762'de Oş'a saldırdı, 1770'te öldü",
   ic_not_kaynak:"UMIT-1115 ortaasya: Schuyler Erdeni dönemini 1759-1770 olarak veriyor; atlasın 1758'i yaklaşık (Taşkent'in Çin'e bağlanışı 1758 notu)." },
 
-{ t:"1808-01-01",
+{ kimlik:"m-014566", t:"1808-01-01",
   b:"Âlim Han, Taşkent'i fethetti",
   tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","toprak-kazanc","hokand","konu-askeri"],
@@ -512,7 +512,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Âlim Han, Taşkent, Çimkent ve Sayram'ı fethederek Hokand'ı bölgenin en güçlü hanlığı hâline getirdi; Taşkent'in kazanılması hanlığa hem ticari hem stratejik büyük bir avantaj sağladı.",
   kaynak:"TDV, madde: hokand-hanligi" },
 
-{ taraflar:["hokand"], t:"1812-01-01",
+{ kimlik:"m-014661", taraflar:["hokand"], t:"1812-01-01",
   b:"Muhammed Ömer Han'ın Rusya ile diplomatik ilişki başlatması",
   tur:"diplomasi", onem:2, dunya:2, kapsam:"dis",
   etiket:["siyaset","diplomasi","hokand","konu-siyasi","konu-diplomasi"],
@@ -520,7 +520,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Âlim Han'ın halefi Muhammed Ömer Han, Rusya ile ilk resmî diplomatik temasları başlattı; ertesi yıl bir Rus heyeti Hokand'a geldi. Bu, hanlığın altmış yıl sonra tamamen Rusya'ya bağlanacağı sürecin ilk uzak habercisiydi.",
   kaynak:"standart akademik kaynak (Cambridge History of Central Asia)" },
 
-{ taraflar:["hokand"], t:"1822-01-01",
+{ kimlik:"m-014904", taraflar:["hokand"], t:"1822-01-01",
   b:"Muhammed Ali Han'ın tahta çıkışı",
   tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
   etiket:["siyaset","hukumdar","hokand","konu-siyasi","konu-hanedan"],
@@ -528,7 +528,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Âlim Han'ın oğlu Muhammed Ali Han (Medeli Han) tahta çıktı; yirmi yıllık saltanatı hanlığın en geniş sınırlarına ulaştığı ama aynı zamanda Buhara ile yıkıcı bir savaşla sona ereceği dönem oldu.",
   kaynak:"E. Schuyler, Turkistan: Notes of a Journey in Russian Turkistan, Khokand, Bukhara and Kuldja, I (New York 1877), Appendix I «History of Khokand», s. 337-345 (archive.org turkistannotesof01schu; okundu 15 Kasım 2026): Ömer Han 1822'de öldü, Muhammed Ali (Madali) Han 1822'de han oldu" },
 
-{ taraflar:["hokand"], t:"1826-01-01",
+{ kimlik:"m-014973", taraflar:["hokand"], t:"1826-01-01",
   b:"Doğu Türkistan'a askerî destek gönderilmesi",
   tur:"sefer", onem:2, dunya:2, kapsam:"dis",
   etiket:["askeri","hokand","konu-askeri"],
@@ -536,7 +536,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Muhammed Ali Han, Doğu Türkistan'daki (Kaşgar bölgesi) Çin karşıtı ayaklanmalara askerî destek gönderip Gülbağ kalesini güvence altına aldı; Hokand'ın Çin sınırındaki nüfuzunu artırma girişimiydi.",
   kaynak:"E. Schuyler, Turkistan: Notes of a Journey in Russian Turkistan, Khokand, Bukhara and Kuldja, I (New York 1877), Appendix I «History of Khokand», s. 337-345 (archive.org turkistannotesof01schu; okundu 15 Kasım 2026): 1826'da Madali, Kâşgar'ı geri almak isteyen Cihangir Hoca'ya katıldı (1827'de Cihangir Pekin'de idam edildi)" },
 
-{ taraflar:["hokand"], t:"1831-01-01",
+{ kimlik:"m-015111", taraflar:["hokand"], t:"1831-01-01",
   b:"Çin (Qing) ile antlaşma — Doğu Türkistan'dan çekiliş",
   tur:"antlasma", onem:3, dunya:2, kapsam:"dis",
   etiket:["siyaset","antlasma","hokand","konu-siyasi","konu-diplomasi"],
@@ -545,7 +545,7 @@ window.KRONOLOJI_OZBEK = [
   kaynak:"E. Schuyler, Turkistan: Notes of a Journey in Russian Turkistan, Khokand, Bukhara and Kuldja, I (New York 1877), Appendix I «History of Khokand», s. 337-345 (archive.org turkistannotesof01schu; okundu 15 Kasım 2026): 1831'de Pekin'de Madali'nin elçisi Alim Paşa ile antlaşma — Hokand Kâşgar şehirlerinde gümrük alma ve aksakal bulundurma hakkı aldı",
   ic_not_kaynak:"UMIT-1115 ortaasya: madde başlığındaki «çekiliş» Schuyler'le tam örtüşmüyor (antlaşma Hokand'a ticaret ayrıcalığı ve nüfuz verdi; askerî çekiliş 1827-1829 sonrasıdır). Başlık değişimi çeviri hash'ini bayatlatacağı için yapılmadı; KASA kararı." },
 
-{ taraflar:["hokand"], t:"1840-01-01",
+{ kimlik:"m-015302", taraflar:["hokand"], t:"1840-01-01",
   b:"Buhara'ya karşı yenilgi",
   tur:"savas", onem:3, dunya:2, kapsam:"dis",
   etiket:["askeri","hokand","buhara","konu-askeri"],
@@ -554,7 +554,7 @@ window.KRONOLOJI_OZBEK = [
   kaynak:"E. Schuyler, Turkistan: Notes of a Journey in Russian Turkistan, Khokand, Bukhara and Kuldja, I (New York 1877), Appendix I «History of Khokand», s. 337-345 (archive.org turkistannotesof01schu; okundu 15 Kasım 2026): 1840 civarı Buhara Emiri'nin mektubu üzerine açılan savaşta Madali ordusu savaşmadan dağıldı",
   ic_not_kaynak:"UMIT-1115 ortaasya: Schuyler yıl vermez («up to 1840 … at that time»); 1840 yaklaşık." },
 
-{ taraflar:["hokand"], t:"1842-06-01",
+{ kimlik:"m-015350", taraflar:["hokand"], t:"1842-06-01",
   b:"Muhammed Ali Han'ın Buhara Emiri tarafından idamı",
   tur:"son", onem:5, dunya:2, kapsam:"dis",
   etiket:["askeri","hukumdar","hokand","buhara","konu-askeri","konu-siyasi","konu-kisiler","konu-hanedan"],
@@ -563,7 +563,7 @@ window.KRONOLOJI_OZBEK = [
   kaynak:"E. Schuyler, Turkistan: Notes of a Journey in Russian Turkistan, Khokand, Bukhara and Kuldja, I (New York 1877), Appendix I «History of Khokand», s. 337-345 (archive.org turkistannotesof01schu; okundu 15 Kasım 2026): Nasrullah Hokand'a girince Madali'yi, annesini ve oğlu Madamin'i idam ettirdi (Nisan 1842 ortasından sonra, ay verilmez)",
   ic_not_kaynak:"UMIT-1115 ortaasya: atlas ay hassasiyeti Haziran 1842 yazıyor; Schuyler yalnız seferin Nisan 1842 ortasında çıktığını ve şehre iki hafta sonra ulaştığını verir ⇒ idam Mayıs-Haziran; ay teyitsiz. TDV hokand-hanligi yalnız 1842 yılını verir (okundu)." },
 
-{ taraflar:["hokand"], t:"1864-01-01",
+{ kimlik:"m-015797", taraflar:["hokand"], t:"1864-01-01",
   b:"Rus ilerleyişi — Evliyaata ve Çimkent'in kaybı",
   tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis",
   etiket:["askeri","toprak-kayip","hokand","konu-askeri"],
@@ -571,7 +571,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Rus kuvvetleri Evliyaata ve Çimkent'i ele geçirerek Taşkent'e doğru son kuşatma hattını kurdu; hanlığın en değerli şehrinin düşmesine (1865) giden sürecin başlangıcıydı.",
   kaynak:"standart akademik kaynak (Cambridge History of Central Asia)" },
 
-{ taraflar:["hokand"], t:"1865-06-29",
+{ kimlik:"m-015834", taraflar:["hokand"], t:"1865-06-29",
   b:"Taşkent'in fethi",
   tur:"toprak-kazanc", onem:5, dunya:2, kapsam:"dis",
   etiket:["askeri","toprak-kayip","hokand","konu-askeri"],
@@ -580,7 +580,7 @@ window.KRONOLOJI_OZBEK = [
   ic_not_t:"UMIT-1115 ortaasya 2. tur: gün 1865-06-29 TEYİT (okundu): E. Schuyler, Turkistan I (1877; archive.org turkistannotesof01schu): Taşkent hücumu 27 Haziran 1865 (Gregoryen) sabah 3'te, 28'inde sokak çatışması, «on the following morning» (29 Haziran) şehir koşulsuz teslim oldu. Jülyen karşılığı 17 Haziran; hücum 15 Haziran Jülyen (Rusça arama özeti, okunmadı). Yerleşim penceresi (yerlesimler_ek15.js Taşkent) önceden Jülyen 1865-06-17'ydi, 1865-06-29'a çevrildi.",
   kaynak:"E. Schuyler, Turkistan: Notes of a Journey in Russian Turkistan, Khokand, Bukhara and Kuldja, I (New York 1877), Taşkent'in ele geçirilişi bölümü (hücum 27 Haziran, teslim 29 Haziran 1865) · kronoloji_rusya.js ile çapraz (atlas-içi, dayanak değil)" },
 
-{ t:"1868-01-01",
+{ kimlik:"m-015896", t:"1868-01-01",
   b:"Hudayâr Han, Rusya ile antlaşma imzaladı",
   tur:"antlasma", onem:3, dunya:2, kapsam:"dis",
   etiket:["siyaset","antlasma","toprak-kayip","hokand","konu-askeri","konu-siyasi","konu-diplomasi"],
@@ -588,7 +588,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Taşkent'in kaybından sonra tahtta kalan Hudayâr Han, Rusya ile bir antlaşma imzalayıp daha fazla toprak kaybederek fiilen bir Rus vasalı konumuna düştü; hanlığın nominal bağımsızlığı sekiz yıl daha sürecekti.",
   kaynak:"TDV, madde: hokand-hanligi" },
 
-{ taraflar:["hokand"], t:"1873-01-01",
+{ kimlik:"m-016021", taraflar:["hokand"], t:"1873-01-01",
   b:"Hokand'da büyük halk ayaklanması başladı",
   tur:"isyan", onem:4, dunya:1, kapsam:"ic",
   etiket:["siyaset","isyan","hokand","konu-siyasi","konu-isyan"],
@@ -596,7 +596,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Hudayâr Han'ın ağır vergileri ve Rus baskısına boyun eğmesi, geniş bir halk ayaklanmasını tetikledi; isyan üç yıl sürecek bir çöküş sürecini başlattı ve sonunda Rusya'nın doğrudan müdahalesine (1876 ilhakı) zemin hazırladı.",
   kaynak:"standart akademik kaynak (Cambridge History of Central Asia)" },
 
-{ t:"1876-02-19",
+{ kimlik:"m-016088", t:"1876-02-19",
   b:"Hokand Hanlığı ilhak edildi",
   tur:"son", onem:5, dunya:2, kapsam:"dis",
   etiket:["askeri","son","toprak-kayip","hokand","konu-askeri","konu-siyasi"],
@@ -606,7 +606,7 @@ window.KRONOLOJI_OZBEK = [
 
 // ══════════════ OSMANLI İLE TEMAS — ERKEN DÖNEM ══════════════
 
-{ t:"1569-01-01",
+{ kimlik:"m-011502", t:"1569-01-01",
   b:"Osmanlı'nın Astrahan/Don-Volga seferi",
   tur:"savas", onem:2, dunya:2, kapsam:"dis",
   etiket:["askeri","diplomasi","osmanli-temasi","buhara","konu-askeri","konu-diplomasi"],
@@ -614,7 +614,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Sadrazam Sokullu Mehmed Paşa'nın planladığı Don-Volga kanal seferi, Astrahan'ı kuşattı; kuşatma Eylül 1569'da terk edildi. Seferin gerekçelerinden biri, Orta Asyalı Müslümanların hac yolunu ve Osmanlı-Mâverâünnehir ticaret/diplomasi hattını Rus ilerleyişine karşı güvence altına almaktı — Şeybânî/Canoğulları Buhara'sıyla 16. yüzyıl boyunca süren mektuplaşmaların jeopolitik arka planı budur.", ic_not_d:"`dunya` değeri kronoloji_rusya.js'teki aynı olayla BİREBİR aynıdır.",
   kaynak:"kronoloji_rusya.js ile çapraz doğrulandı (aynı olay, Osmanlı-Rusya perspektifiyle orada da kayıtlı)", kunye:[] },
 
-{ t:"1779-01-01",
+{ kimlik:"m-013958", t:"1779-01-01",
   b:"Buhara'dan Osmanlı'ya ilk büyük elçilik",
   tur:"diplomasi", onem:3, dunya:2, kapsam:"dis",
   etiket:["siyaset","diplomasi","osmanli-temasi","buhara","konu-siyasi","konu-diplomasi"],
