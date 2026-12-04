@@ -339,8 +339,8 @@
     },
     {
      "yol": "data/kronoloji_hindistan.js",
-     "sha": "90a54a6b4f89fce9",
-     "bayt": 91752
+     "sha": "f7c5dc0c821adb18",
+     "bayt": 96537
     },
     {
      "yol": "data/kronoloji_sinir_polonya_1915.js",
@@ -498,7 +498,7 @@
      "bayt": 20436
     }
    ],
-   "bayt": 3654149
+   "bayt": 3656338
   },
   {
    "paket": "data/paket_10.js",
