@@ -1,0 +1,17 @@
+# -*- coding: utf-8 -*-
+"""OLCUM KOSUMU (depo disi): shapely.clip_by_rect cagrisi hata versin.
+
+dolgu.py (f9b0ce5ed) kirpmayi try/except icinde yapar; hata verince aday talebi c KIRPILMADAN kalir —
+yani degisiklik (1) tek basina devre disi kalir, (2) ezber ve (3) rasterio ortami acik kalir.
+dolgu.py'de clip_by_rect baska yerde kullanilmiyor (grep ile olculdu). Yalniz PYTHONPATH'e bu dizin
+kondugunda etkilidir; hicbir depo dosyasina dokunmaz.
+"""
+try:
+    import shapely
+
+    def _kirpma_kapali(*a, **k):
+        raise RuntimeError("olcum: clip_by_rect devre disi")
+
+    shapely.clip_by_rect = _kirpma_kapali
+except Exception:
+    pass

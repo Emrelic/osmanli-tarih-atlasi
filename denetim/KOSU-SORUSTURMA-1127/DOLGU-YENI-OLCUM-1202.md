@@ -151,4 +151,33 @@ değiştirmediği §1'deki özetle (846df2c4…11e4) sınanır. Tahminî kazanç
   sınanmadı.** Kusur ②'nin (duvar aşımı) kapandığı bu ölçümle söylenemez.
 - Devlet-içi delik sayacı iki kodda aynı: 115 devlet-kesit / 730 km².
 
-## 5. 4 işçi = tek süreç mi (eklenecek)
+## 5. 4 işçi = tek süreç (02.12 23:22–23:36) [ÖLÇÜLDÜ]
+
+Yeni kod (a9a6475de), ilk 240 kesit, boş önbellek, bayraksız: 4 işçili koşunun çıktısı tek süreçli koşunun
+(§4'teki profil koşusu) çıktısıyla **bit bit aynı** — ikisi de sha256
+`97e55f1450b688a84f17f212ac1884206eb64213070f39199a80a9d352257dfe`. 4 işçi 822 sn (düşük öncelik), çıkış 0.
+İşçi sayısı çıktıyı değiştirmiyor (`dolgu_cok_tek_esitlik_1202.py`).
+
+## 6. Hız düzeltmeli kod `f9b0ce5ed` (02.12 23:36 – 03.12 00:56) [ÖLÇÜLDÜ]
+
+Boş önbellek, bayraksız, düşük öncelik. `dolgu_f9b0_olcum_1202.py`, `dolgu_f9b0_kirpmasiz_1202.py`,
+`dolgu_f9b0_tekrar_1202.py`; günlükler `C:\atlas-mac-tasima-is\f9b0_*.log` (HAVVA, repoda değil).
+
+| | eski kod | `a9a6475de` | `f9b0ce5ed` |
+|---|---|---|---|
+| 400 kesit, 4 işçi | 973 sn | 1.558 sn | 967 sn |
+| 240 kesit, tek süreç (cProfile) | 709 sn | 1.139 sn | 806 sn |
+| devlet hesabı (240 kesit) | 245 sn | 670 sn | 302 sn |
+
+- **Özet eski tabanı tutmadı:** 400 kesit `7589e3b26d5d51b01945c853e5dfcd931f69cb307ea07ea0f90a5748768a5a6f`
+  (taban `846df2c4…11e4`). Kayıt sayısı ve tür dağılımı aynı (4.546); 1.685 kayıt anahtarından 3'ünün geometrisi
+  farklı (Vizigot boşluğu 476–480: 5,37 km²; iki Likya Birliği paylaşımı toplam 0,02 km²) — bu satır "Koşu kodu
+  analizi" oturumunun raporundan aktarıldı, burada yeniden ölçülmedi.
+- **Farkın nedeni kanıtlandı:** aynı kod, yalnız `clip_by_rect` devre dışı (PYTHONPATH'teki `sitecustomize`,
+  yama etkisi sınandı), 400 kesit 4 işçi → `846df2c4…11e4` ile **aynı** (1.505 sn). Fark yalnız rakip talebinin
+  kutuya kırpılmasından geliyor.
+- **Yinelenebilir:** 400 kesit ikinci koşu `7589e3b2…5a6f` (aynı); 240 kesit 4 işçi = tek süreç
+  `a36db2222aae11a653052a2fae7d2ee60df91a4959c5b71183cff36edad8ac54` (aynı).
+- İşçi başına özel bellek tepesi 1,9–2,0 GB; ağaç toplamı 7,58 GB (4 işçi).
+- **Karar kod sahibinde (açık):** `7589e3b2` yeni taban mı sayılacak, yoksa kırpma bit bit eşit olacak biçimde
+  mi değiştirilecek.
