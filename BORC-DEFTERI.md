@@ -65,6 +65,8 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 | A-KRONSIRA-1129 | 29.11 | EMRELİC (kronoloji sırası) | **Kronoloji mantıksal sırası: şema teyidi** | Dört soru: (1) devir belgesindeki Emre alıntıları ve "sıra ayrı alanda" kararı doğru mu; (2) üretilen sıra numarası + değişmez kimlik mi, küsuratlı numara mı; (3) yeni alan mı, `gs` mi genişlesin; (4) kapsam: 18.881 dosya maddesi + `devletler.js`teki 13.443 gömülü madde. Ayrıntı `denetim/KRONOLOJI-SIRA-1129/ONERI.md`. Cevap gelmeden veri dosyasına yazılmaz. | AÇIK |
 | A-HAVVA-1204a | 04.12 | HAVVA 4 KASIM | **#205: Roma içindeki boşluklar nasıl dolsun** | 13 Batı Avrupa şehri `postit-205` (4379e7e7d) dalında; kalan boşlukların yöntemi sorusu post-it'te. | AÇIK |
 | A-HAVVA-1204b | 04.12 | HAVVA 4 KASIM | **#206 Opus ister; HAVVA eski ağaç temizliği** | (1) #206 oturumu `/model opus` + "devam" bekliyor. (2) HAVVA'da 4 `Temp\atlas-push-*` artığı ve çok sayıda eski koşu/ölçüm ağacı duruyor; silme onayı Emre'de (commit'siz dosyaların yedeği `havva-artik-yedek-1204` 2ad8c6173; üretilmiş veri/paket farkları yedeklenmedi). | AÇIK — Emre |
+| A-HAVVA-1204c | 04.12 | HAVVA 4 KASIM (tarama ajanı) | **GitHub token sohbete düz metin yapıştırılmış** ("Uzak bilgisayar komutları" oturumunun kaydı; ajan raporu, ayrıca doğrulanmadı) | Yenilenmediyse token'ı iptal edip yenilemek gerekir. | AÇIK — Emre |
+| A-HAVVA-1204d | 04.12 | HAVVA 4 KASIM (tarama ajanı) | **Cevapsız eski sorular** | (1) 1453-1479 Limni/Bozbaba/İmroz zinciri ve Girit 1840/1841 TDV'ye göre düzeltilsin mi (sonradan yapıldı mı ölçülmedi); (2) devlet seçici gerçek ekranda doğrulaması (düşük öncelik). | AÇIK |
 
 ## B. KAYNAK / ERİŞİM ENGELİ (bulunamadı · okunamadı · paywall · şifre · hata)
 
@@ -185,6 +187,8 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 | C-HAVVA-1204a | 04.12 | HAVVA 4 KASIM | **Post-it #206–#213 ASKIDA** (MACAIR tasarruf kipi, haftalık limit %92); #193'teki 02.12 Emre yorumu da yanıtsız (yeni araştırma askıda). | Limit yenilenmesi / koordinatör emri | AÇIK |
 | C-HAVVA-1204b | 04.12 | HAVVA 4 KASIM | **postit-203 (2a9f3a7e5), -204 (d6d7ae150), -205 (4379e7e7d)**: denetle/paketle koşmadı. | KASA push kapısı | AÇIK |
 | C-HAVVA-1204c | 04.12 | HAVVA 4 KASIM | **Dolgu `f9b0ce5ed`**: özet 7589e3b2 (taban 846df2c4 değil), fark yalnız `clip_by_rect`; `motor-b-dolgu-yerel-1127` b09fe3bcb §6. | Kod sahibi: yeni taban mı, kırpma mı değişsin | AÇIK |
+| C-HAVVA-1204d | 04.12 | HAVVA 4 KASIM (tarama ajanı, son mesajlardan) | **Eski HAVVA oturumlarının yarım işleri** | (1) #101 `c2eff0c14` (worktree-postit-101) main'de değil; (2) #175 `MOTOR_YASLAMA_IKI_HUCRE` onaylı (11.11), uygulanmamış görünüyor, motor + tam koşu A/B; (3) çapraz sorgu `511edfd00` tarih düzeltmeleri main'de değil, yeniden ölçülmeli; (4) Değişmez 2 taraması `75c9f4b95`: 67 maddenin 36'sı alınmış, kalanı ölçülmeli; (5) `olay/tablo-1016` 2 commit + A1 aracı; (6) Ukrayna/Baltık şehir turu: Kovel, Rivne, Poltava, Pärnu, Cesis başlangıcı kaynaksız, kazak-hetmanligi 1764-11-21 teyitsiz, zaporizhzhia atlas_ad yanlış, Brest-Litovsk yazılamadı. | AÇIK |
+| C-HAVVA-1204e | 04.12 | HAVVA 4 KASIM | **Biten oturumların arşivlenmesi yarım** | 1 oturum arşivlendi (Koşu kodu analizi). Tarama ~60 oturumu bitmiş saydı; her arşiv çağrısı kanca yüzünden iki kez gönderildiği için tasarruf kipinde ertelendi. HAVVA 29 KASIM ve HAVVA 16 KASIM arşivlenmemeli (açık post-it alt oturumları var). | Limit yenilenmesi | AÇIK |
 
 ## D. HATA VEREN · YAPILAMAYAN · ŞÜPHELİ/TEYİTSİZ
 
