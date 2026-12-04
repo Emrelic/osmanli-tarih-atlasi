@@ -459,7 +459,8 @@ function _ahDugmeEkle(kayit) {
       if (s.eksik && s.eksik.length) {                 // beyanlı boşluk
         var e = document.createElement("small");
         e.style.opacity = "0.7";
-        e.textContent = " — bölgesi bulunamayan: " + s.eksik.join(", ");
+        e.textContent = " — bölgesi bulunamayan: ";     // ayrı düğüm: çeviri sözlüğü tam metni arar
+        e.appendChild(document.createTextNode(s.eksik.join(", ")));
         sat.appendChild(e);
       }
       lej.appendChild(sat);
