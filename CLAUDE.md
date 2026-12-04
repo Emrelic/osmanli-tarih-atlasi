@@ -73,6 +73,22 @@ sabitli; sürüm değişikliği bilinçli yapılır).
   "takip" turları yalnız bir şey değiştiyse çalışır; yoksa susar/uzun aralık. **Bir konu/iş bitince o
   oturum emekli olur** (iş sonu raporu → `archive`); ortalıkta boşta bekleyen oturum bırakılmaz. Alt ajan:
   araştırma/mekanik işte Sonnet; Opus yalnız karar/tasarım/çatışma.
+- 🔴 **TASARRUF HER ZAMAN** (Emre, 4 Aralık 2026): token bol olsa da **darboğaz varmış gibi** çalışılır;
+  hedef **en az tokenle en çok iş**. Paket yükseltmesi ya da limit sıfırlanması bu kuralı gevşetmez.
+  Önlemler (her oturum, her makine):
+  ① Makine ve oturum sayısı en azda tutulur; var olan oturum ya da tek elden yapılabilen iş için yeni
+  oturum/ajan açılmaz.
+  ② Alt ajan yalnız bağımsız ve büyük iş için; varsayılan Sonnet, aynı anda en çok 2; kısa ve net brif,
+  kısa rapor. İş akışı (Workflow) yalnız Emre isterse.
+  ③ **Yoklama yok:** "bitti mi" turları ve tekrar eden takip yasak; beklemek gerekiyorsa modelsiz arka
+  plan betiği, bitince tek uyanış.
+  ④ **Az oku:** uzun çıktı `head`/`tail`/`grep`/`cut` ile kırpılır; büyük dosya parça parça; aynı şey
+  ikinci kez ölçülmez; oturum listesi ve transkript yalnız gerekince, dar sınırla.
+  ⑤ Betikle yapılabilen iş (sayma, tarama, dönüştürme) modele yaptırılmaz.
+  ⑥ Oturumlar arası mesaj kısa; yalnız sonuç, engel ya da karar için; "aldım" mesajı yok; rapor ≤8 satır.
+  ⑦ Biten oturum emekli edilir; şişen bağlam devir notuyla temiz oturuma taşınır.
+  ⑧ Pahalı iş (toplu çeviri, geniş araştırma, tam yeniden üretim) başlamadan kapsamı daraltılır:
+  önce yayını ya da kapıyı bekleten parça.
 - Kullanıcı (Emre) işi doğrudan oturuma verir. İşçi oturum, hazır kıta, bekçi **kullanılmaz.**
   **Tahta ve kutu EMEKLİ** (Emre, 13 Kasım 2026): sunucuları kapatıldı, zamanlanmış görevleri
   devre dışı; post-it sistemiyle ilgileri yok. İş kaydı: GitHub Issues (post-it) + `origin` dalları.
