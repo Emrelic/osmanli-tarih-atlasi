@@ -1,0 +1,266 @@
+[
+{
+"devlet": "portekiz",
+"ad": "Portekiz",
+"sinif": "KARA-ESKLAV",
+"f": "1147-10-24",
+"t": "1281-01-01",
+"km2": 2361.4,
+"merkez": [
+-9.213,
+38.978
+],
+"uzaklik_km": 46.6,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1147-10-24",
+"yakin_ana": [
+-8.947,
+39.672
+],
+"yakin_parca": [
+-9.244,
+39.319
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S4-028",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Wikipedia (ipucu) ve Britannica özeti: Santarém 15 Mart 1147'de alındı, Lizbon 25 Ekim 1147'de teslim oldu; yani 24 Ekim'de Santarém Portekiz'de, Lizbon henüz değil, Coimbra-Santarém arası koridor büyük olasılıkla Portekiz'de. Akademik metin açılmadı (Porto PDF metne çevrilemedi; Britannica 403).",
+"duzeltme": "Santarém/Tagus kuzeyi koridoruna 1147-03-15'ten Portekiz; Lizbon çevresi 25 Ekim 1147'den başlamalı. Akademik kaynakla (De expugnatione Scalabis, Wilson 2021; Mattoso) teyit gerekir.",
+"onceki_kaynak": "en.wikipedia Conquest_of_Santarém (ipucu, okundu ama sayılmaz); Britannica Siege-of-Lisbon (403)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Wikipedia sayfası açıldı: Santarém 15 Mart 1147; sayfa sınırları anlatmıyor. Akademik kaynak okunamadı."
+}
+},
+{
+"devlet": "qing-hanedani",
+"ad": "Qing Hanedanı (Mançu)",
+"sinif": "KARA-ESKLAV",
+"f": "1636-01-01",
+"t": "1644-06-06",
+"km2": 79724.9,
+"merkez": [
+112.472,
+40.325
+],
+"uzaklik_km": 265.4,
+"kara_orani": 0.96,
+"kayit": 2,
+"gun": "1644-05-31",
+"yakin_ana": [
+107.51,
+42.272
+],
+"yakin_parca": [
+109.796,
+40.603
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S3-007",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Arama özetleri: Ejei Han 1635'te (bazı kaynaklarda 1635/36) Hong Taiji'ye teslim oldu, Çaharlar Sekiz Sancak'a katıldı, bölünmüş sancaklar Qing yönetiminde. Yani İç Moğolistan'ın bir kısmı Qing alanı, koridor sahipsiz değil. Ancak Datong (112.5E 40.3N) 1644-05-31'de Shun/Ming alanıydı; parçanın bu kısmı erken olabilir. Akademik sayfa okunamadı.",
+"duzeltme": "Parça Datong kısmında daraltılmalı; İç Moğolistan koridoruna Qing/müttefik boy yerleşimi eklenmeli.",
+"onceki_kaynak": "en.wikipedia Ejei_Khan / Mongolia_under_Qing_rule (ipucu, açılmadı)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Yalnız arama özeti: Ejei 1635'te teslim, Çaharlar sancaklara bölündü. Sayfa okunmadı."
+}
+},
+{
+"devlet": "qing-hanedani",
+"ad": "Qing Hanedanı (Mançu)",
+"sinif": "KARA-ESKLAV",
+"f": "1636-05-15",
+"t": "1644-06-06",
+"km2": 168912.8,
+"merkez": [
+121.554,
+41.562
+],
+"uzaklik_km": 910.4,
+"kara_orani": 0.72,
+"kayit": 2,
+"gun": "1644-05-31",
+"yakin_ana": [
+107.596,
+42.474
+],
+"yakin_parca": [
+118.195,
+40.501
+],
+"sahipler": {
+"dashun": 1,
+"qing-hanedani": 1,
+"ming-hanedani": 2
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-003",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Qing Mukden'i 1625'ten çekirdek yaptı (genel bilgi); 'parça' aslında ana gövde, sınıflama yönü ters olabilir. Koridor sahipleri atlasta Ming 2, Qing 1, Dashun 1: Shanhaiguan 1644 Mayıs sonunda (Shun/Qing/Wu Sangui) el değiştirdi. Akademik teyit yok.",
+"duzeltme": "Gövde/parça ayrımı kontrol edilmeli; Shanhaiguan hattı 1644-05-27 çevresi için Qing'e geçişi ayrı beyan edilmeli.",
+"onceki_kaynak": "Battle of Shanhai Pass (Wikipedia, ipucu; açılmadı)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Hiçbir sayfa okunmadı; arama özetinde yalnız Shanhaiguan'ın Mayıs 1644 sonu savaşı geçti."
+}
+},
+{
+"devlet": "qing-hanedani",
+"ad": "Qing Hanedanı (Mançu)",
+"sinif": "KARA-ESKLAV",
+"f": "1644-06-06",
+"t": "1691-05-30",
+"km2": 283801.1,
+"merkez": [
+101.749,
+41.249
+],
+"uzaklik_km": 265.4,
+"kara_orani": 0.56,
+"kayit": 3,
+"gun": "1679-03-24",
+"yakin_ana": [
+109.796,
+40.603
+],
+"yakin_parca": [
+107.51,
+42.272
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S7-002",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-ERKEN-QING-DEGIL",
+"neden": "Arama özeti Alxa Hoşutlarının Qing'e 1686'da bağlandığını, Alxa idaresinin 1697'de kurulduğunu söylüyor; yani 1679-03-24'te Alxa/Ejina henüz Qing alanı değil, parça erken. Ana gövde ile aradaki Ordos/Urat kesimi için doğrudan kaynak okunamadı. Önceki hükmün 'koridor Qing alanı' kısmı doğrulanamadı.",
+"duzeltme": "Parçanın Alxa-Ejina kısmı 1686/1697 öncesi Qing'e boyanmamalı olabilir; Ordos/Urat koridoru için banner kaynağı ayrıca bulunmalı.",
+"onceki_kaynak": "Atlantis Press, 'New Findings from Alxa Khoshut Mongolian Archives', DOI 10.2991/978-2-38476-092-3_207 (PDF metni çıkarılamadı, yalnız arama özeti); Britannica Alashan You Qi (yalnız arama sonucu)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "WebSearch özeti: Khoroli 1686'da Qing'e bağlandı ve Alxa'ya yerleşti; makale idarenin 1697'de (Kangxi 36) kurulduğunu söylüyor. PDF'i WebFetch ile açtım ama sıkıştırılmış akış okunamadı; bu yüzden okundu değil. Ordos/Urat banner tarihleri aramada çıkmadı."
+}
+},
+{
+"devlet": "qing-hanedani",
+"ad": "Qing Hanedanı (Mançu)",
+"sinif": "KARA-ESKLAV",
+"f": "1644-10-01",
+"t": "1912-02-12",
+"km2": 49379.3,
+"merkez": [
+105.881,
+38.593
+],
+"uzaklik_km": 275.5,
+"kara_orani": 0.6,
+"kayit": 1,
+"gun": "1646-11-10",
+"yakin_ana": [
+107.699,
+36.708
+],
+"yakin_parca": [
+106.856,
+37.703
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S2-012",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Arama sonucu: Shaan-Gan genel valiliği 1645'te yeniden kuruldu, merkezi Huamachi (bugünkü Yanchi, Ningxia) idi. Yanchi tam da iki parça arasındaki 275 km koridorda yer alır, yani 1646-11-10'da koridor Qing idaresindeydi. Ancak kaynak Vikipedi türevi; akademik sayfa okunamadı. Kısmen çift teyit yok.",
+"duzeltme": "Yanchi/Huamachi ve Shaanxi kuzey hattı Qing'e boyanmalı (yerleşim/petek eksiği).",
+"onceki_kaynak": "Wikipedia 'Viceroy of Shaan-Gan' (yalnız ipucu, arama özeti); akademik kaynak bulunamadı",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "WebSearch özeti: 'Shaan-Gan viceroy office recreated in 1645, headquarters at Huamachi, present-day Yanchi County, Ningxia'; ayrıca Ocak 1646'da Xi'an batısında Qing'in isyancıları yendiği. Vikipedi olduğu için okundu sayılmaz. Akademik teyit denemesi (ancientwarhistory) popüler site, kullanılmadı."
+}
+},
+{
+"devlet": "qing-hanedani",
+"ad": "Qing Hanedanı (Mançu)",
+"sinif": "KARA-ESKLAV",
+"f": "1644-10-01",
+"t": "1912-02-12",
+"km2": 77168.3,
+"merkez": [
+102.999,
+36.421
+],
+"uzaklik_km": 165.1,
+"kara_orani": 0.56,
+"kayit": 2,
+"gun": "1729-01-01",
+"yakin_ana": [
+106.904,
+35.611
+],
+"yakin_parca": [
+105.239,
+36.232
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-007",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "KORIDOR-ATLAS-EKSIGI",
+"neden": "1723-24 Lobsang Danjin isyanının bastırılmasından sonra Qing Xining'de Qinghai işleri için bir amban/komiser makamı kurdu (kaynaklar 1724 ya da 1725 diyor). 1729'da Xining ve çevresi dolayısıyla Qing idaresindeydi; Sullivan'a göre Qinghai ambanı doğrudan yönetir, teoride Gansu sivil idaresinden ayrıdır, ama yine Qing. Koridor sahipsiz olamaz. Tam metin okunamadı.",
+"duzeltme": "Xining-Gansu koridoruna Qing yerleşimi/dönemi eklenmeli; Xining makam tarihi (1724/1725) çelişkili, ayrıca teyit edilmeli.",
+"onceki_kaynak": "Sullivan, 'The Qing Regulation of the Sangha in Amdo', JRAS 2020 (Cambridge; WebFetch zaman aşımı, yalnız arama özeti); Atlantis Press 25893943 (PDF okunamadı)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Cambridge sayfası WebFetch'te zaman aşımına uğradı; arama özeti ambanın Gansu'dan ayrı ama Qing yönetiminde olduğunu söylüyor. HSE Soloshcheva PDF'i (Qinghai fethi steli 1725) açıldı ama sıkıştırılmış, okunamadı. Okundu değil."
+}
+},
+{
+"devlet": "qing-hanedani",
+"ad": "Qing Hanedanı (Mançu)",
+"sinif": "DELIK",
+"f": "1645-01-18",
+"t": "1912-02-12",
+"km2": 21556.0,
+"merkez": [
+111.499,
+35.647
+],
+"uzaklik_km": 1000000000.0,
+"kara_orani": 1.0,
+"kayit": 2,
+"gun": "1910-02-12",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S2-017",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "1910'da Shanxi Qing eyaletiydi; Linfen çevresinde Qing dışı güç yok. Bu hüküm genel bilgiye dayanır, kaynak sayfa okunamadı (bu spesifik delik için arama yapılmadı, bölge-sahibi tartışması gerekmeyecek kadar açık). Hüküm kaynakla teyitli değil.",
+"duzeltme": "Delik Qing'e boyanmalı (yerleşim/petek eksiği).",
+"onceki_kaynak": "Genel bilgi; TDV 'Çin' maddesi Qing'in 1644'te Çin'e hâkim olduğunu söylüyor (islamansiklopedisi.org.tr/cin--ulke) ama Shanxi'ye değinmiyor",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "TDV Çin maddesi okundu: Mançular 1644'te Çin'in başına geçti, Ch'ing dönemi 1644-1911; Shanxi/1910 için madde bir şey söylemiyor. Bu yüzden delik için doğrudan kaynak yok, hüküm genel bilgi."
+}
+}
+]

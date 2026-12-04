@@ -1,0 +1,258 @@
+[
+{
+"devlet": "roma-imp",
+"ad": "Roma İmparatorluğu (Prinkipat-Dominat, birleşik)",
+"sinif": "KARA-ESKLAV",
+"f": "-0014-01-01",
+"t": "0395-01-17",
+"km2": 1201.8,
+"merkez": [
+11.9,
+42.313
+],
+"uzaklik_km": 26.6,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "0356-01-01",
+"yakin_ana": [
+12.297,
+42.054
+],
+"yakin_parca": [
+12.104,
+42.247
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S1-031",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "26 km'lik sahipsiz koridor Roma'nın çekirdek İtalya'sında (Tuscia et Umbria, Verona Listesi'nde Roma eyaleti); sahipsiz olamaz. Doğrudan kaynak okunamadı; Verona Listesi içeriği arama özetinde, Cambridge makalesi paywall.",
+"duzeltme": "Roma-Viterbo koridoruna Roma yerleşimi/dönemi eklenmeli.",
+"onceki_kaynak": "https://www.cambridge.org/core/journals/journal-of-roman-studies/article/date-and-value-of-the-verona-list/7E656281B1427979B282892C547782F9 (Barnes 1982, JRS; paywall); arama özeti Laterculus Veronens",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Barnes JRS makalesi sayfası açıldı: gövde paywall, eyalet listesi okunamadı (okunamadi). Tuscia et Umbria'nın Verona Listesi'nde yer aldığı yalnız arama özetinde; genel bilgi."
+}
+},
+{
+"devlet": "roma-imp",
+"ad": "Roma İmparatorluğu (Prinkipat-Dominat, birleşik)",
+"sinif": "KARA-ESKLAV",
+"f": "-0014-01-01",
+"t": "0395-01-17",
+"km2": 9490.7,
+"merkez": [
+16.212,
+38.84
+],
+"uzaklik_km": 121.8,
+"kara_orani": 0.8,
+"kayit": 2,
+"gun": "0043-01-01",
+"yakin_ana": [
+15.153,
+40.846
+],
+"yakin_parca": [
+15.773,
+39.852
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S5-023",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Gövde ile Kalabriya parçası arası 121 km sahipsiz; Lucania/Bruttium Augustus'tan beri İtalya'nın (Regio III) parçası, MS 43'te Roma. Pleiades 'Lucania et Bruttii' girdisi Anubis koruması yüzünden açılamadı; bilgi arama özetinden.",
+"duzeltme": "Kampanya-Bruttium koridoru Roma'ya boyanmalı.",
+"onceki_kaynak": "https://pleiades.stoa.org/places/991362 (Anubis engeli, okunamadi); arama özeti (Pleiades özeti: Lucania et Bruttii Augustus Regio III halefi)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Pleiades sayfası açılamadı (bot koruması); içerik okunmadı. Regio III/Lucania et Bruttii bilgisi yalnız arama özeti + genel bilgi."
+}
+},
+{
+"devlet": "roma-imp",
+"ad": "Roma İmparatorluğu (Prinkipat-Dominat, birleşik)",
+"sinif": "KARA-ESKLAV",
+"f": "-0014-01-01",
+"t": "0395-01-17",
+"km2": 2619.0,
+"merkez": [
+37.352,
+36.196
+],
+"uzaklik_km": 1865.7,
+"kara_orani": 0.76,
+"kayit": 2,
+"gun": "0356-01-01",
+"yakin_ana": [
+29.054,
+41.047
+],
+"yakin_parca": [
+36.846,
+36.253
+],
+"sahipler": {
+"roma-imp": 4
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-027",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "356'da Anadolu ve Suriye'nin tamamı Roma'ya ait (Asia, Pontica, Oriens dioceseleri); parça gerçek ama aradaki boşluk atlas eksiği. Doğrudan okunmuş kaynak yok; Diocese of Asia bilgisi yalnız Vikipedi özeti, genel bilgi.",
+"duzeltme": "Anadolu iç koridoruna Roma yerleşim/dönemleri eklenmeli (Ankara, Konya, Kayseri, Tarsus hattı).",
+"onceki_kaynak": "arama özeti (Vikipedi, sayılmaz); Notitia Dignitatum okunmadı",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Hiçbir akademik sayfa açılmadı; yalnız arama özeti (Diocese of Asia). Kayıt okunmuş kaynağa dayanmıyor."
+}
+},
+{
+"devlet": "roma-imp",
+"ad": "Roma İmparatorluğu (Prinkipat-Dominat, birleşik)",
+"sinif": "KARA-ESKLAV",
+"f": "0017-01-01",
+"t": "0395-01-17",
+"km2": 312947.9,
+"merkez": [
+31.546,
+39.023
+],
+"uzaklik_km": 200.5,
+"kara_orani": 0.72,
+"kayit": 2,
+"gun": "0355-01-01",
+"yakin_ana": [
+26.381,
+40.156
+],
+"yakin_parca": [
+26.395,
+40.163
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-002",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "355'te Frigya (Pacatiana/Salutaris), Galatia, Bithynia Roma eyaletleri; 200 km aralık sahipsiz değil. Okunmuş kaynak yok; arama özeti ve genel bilgi.",
+"duzeltme": "Çanakkale-Marmara-Eskişehir hattına Roma yerleşimi/dönemi eklenmeli.",
+"onceki_kaynak": "arama özeti (Diocese of Asia, Verona Listesi); Notitia Dignitatum okunmadı",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Verona Listesi/Asia diocese bilgisi yalnız arama özetinde (Phrygia Prima/Secunda, Pisidia Asya diocese'inde). Tam metin okunamadı (Cambridge paywall)."
+}
+},
+{
+"devlet": "roma-imp",
+"ad": "Roma İmparatorluğu (Prinkipat-Dominat, birleşik)",
+"sinif": "DELIK",
+"f": "0043-01-01",
+"t": "0395-01-17",
+"km2": 49523.5,
+"merkez": [
+30.699,
+38.546
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "0356-01-01",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S1-012",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "Bölge Diocese of Asia içinde Phrygia Salutaris ve Pisidia eyaletleri; 356'da Roma. Delik atlas eksiği. Kaynak okuması yok; arama özeti + genel bilgi.",
+"duzeltme": "Bölgeye Roma yerleşimi (Synnada, Apameia, Antiocheia Pisidia) eklenmeli.",
+"onceki_kaynak": "arama özeti (Verona Listesi: Phrygia Prima/Secunda, Pisidia Asya diocese'inde; Vikipedi Diocese of Asia)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Akademik sayfa okunamadı; Cambridge Barnes makalesi paywall. Eyalet bilgisi yalnız arama özetinde."
+}
+},
+{
+"devlet": "roma-imp",
+"ad": "Roma İmparatorluğu (Prinkipat-Dominat, birleşik)",
+"sinif": "DELIK",
+"f": "0043-01-01",
+"t": "0395-01-17",
+"km2": 5848.6,
+"merkez": [
+-1.157,
+51.752
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "0356-01-01",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S8-025",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "4. yy Oxfordshire Roma Britanyası içinde; Internet Archaeology ve Britannia özeti bölgeyi Roma pazar ekonomisinde (Oxford çömlek endüstrisi, damgalı seramik ~340'tan itibaren) gösteriyor ve Dorchester'da geç Roma askerî mezar var; siyasi kontrol sorusu açıkça cevaplanmıyor (federe Sakson yerleşim önerisi 5. yy'a doğru).",
+"duzeltme": "Oxford/Dorchester-on-Thames'e Roma yerleşimi eklenmeli.",
+"onceki_kaynak": "https://intarch.ac.uk/journal/issue41/2/4.html (Internet Archaeology 41); Britannia, Dyke Hills Dorchester geç Roma askerî mezar özeti (Cambridge); Oxoniensia Booth 2020 PDF (metin çıkarılamadı)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Internet Archaeology 41 sayfası açıldı: Oxfordshire en çok damgalı çanak üretti, Alchester ve Dorchester Romanize mal pazarı, Young damgalı çanak popülerliğini ~340'a koyuyor; siyasi kontrol dolaylı. Britannia özeti: Dyke Hills mezarı erken 5. yy'a tarihleniyor. 356'da Roma kontrolü açıkça söylenmiyor ama bölge Roma Britanyası'nın iç kesiminde."
+}
+},
+{
+"devlet": "rusya",
+"ad": "Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1555-01-01",
+"t": "1574-01-01",
+"km2": 87718.0,
+"merkez": [
+58.499,
+56.098
+],
+"uzaklik_km": 44.1,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1558-07-01",
+"yakin_ana": [
+57.452,
+57.995
+],
+"yakin_parca": [
+57.598,
+57.605
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S4-006",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "1558'de Çar IV. İvan Stroganovlara Kama ve Çusovaya kıyılarını verdi (arama özetinde 4 Nisan 1558); Perm Velikaya Moskova'ya 1472'den beri bağlı (genel bilgi, kaynak okunamadı). Koridorun 'sahipsiz' kalması atlas eksiği olasılığı yüksek ama okunmuş kaynak ozet düzeyinde.",
+"duzeltme": "Vyatka-Kama-Perm hattına Rusya yerleşimleri/dönemi eklenmeli.",
+"onceki_kaynak": "https://dx.doi.org/10.22378/2313-6197.2023-11-3.693-713 (Golden Horde Review 2023, yalnız özet ve 1574 fermanı); Krokosz PDF (indirildi, metin çıkarılamadı)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Golden Horde Review sayfası açıldı: yalnız özet, 1574 Stroganov fermanı ve Takhcheya yolu; 1558 fermanını ve Perm'in Moskova'ya bağlılığını söylemiyor. Krokosz PDF indirildi ama metin çıkarılamadı. 1558 tarihi yalnız arama özetinde."
+}
+}
+]

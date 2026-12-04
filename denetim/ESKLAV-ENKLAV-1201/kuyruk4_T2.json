@@ -1,0 +1,320 @@
+[
+{
+"devlet": "babur-imparatorlugu",
+"ad": "Bâbürlü (Timurlu-Hint) İmparatorluğu",
+"sinif": "KARA-ESKLAV",
+"f": "1724-10-11",
+"t": "1751-05-17",
+"km2": 75793.0,
+"merkez": [
+85.981,
+21.098
+],
+"uzaklik_km": 803.1,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1738-01-01",
+"yakin_ana": [
+78.904,
+25.997
+],
+"yakin_parca": [
+85.346,
+21.803
+],
+"sahipler": {
+"kalacuri-ratnapura": 1,
+"babur-imparatorlugu": 2,
+"bundela-orcha": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S1-008",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+"neden": "Orissa Bengal nevvaplarının (Murshid Kuli Han, Alivardi Han) yönetimindeydi; Babür adına sikke basarlar ama fiilen bağımsızdı. Maratha (Raghuji Bhonsle) fiili hâkimiyeti 1741'den sonra, resmen 1751/52. Orta Hindistan koridorunda Bundela/Maratha vardı; parça nominal Babür.",
+"duzeltme": "Orissa 'nominal Babür, fiilen Bengal nevvapları' beyanıyla; koridor Maratha/Bundela gerçeği korunmalı."
+}
+},
+{
+"devlet": "bati-roma",
+"ad": "Batı Roma İmparatorluğu",
+"sinif": "DELIK",
+"f": "0395-01-17",
+"t": "0476-09-04",
+"km2": 10023.3,
+"merkez": [
+-7.562,
+37.7
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "0476-08-28",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S1-023",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "476'da Hispania'nın çoğu fiilen Vizigot/Suebi elindeydi (Euric 470'lerde); delik sahipsiz değil, Vizigot krallığı olmalı. Genel bilgi; sayfada Hispania kaybı için net tarih yok.",
+"duzeltme": "Bölge 468-476 aralığında Vizigot (ya da Suebi) sahipliğine bağlanmalı ya da kısa ömürlü sahipsiz bırakma beyan edilmeli."
+}
+},
+{
+"devlet": "bati-roma",
+"ad": "Batı Roma İmparatorluğu",
+"sinif": "DELIK",
+"f": "0395-01-17",
+"t": "0410-01-01",
+"km2": 5840.4,
+"merkez": [
+-1.157,
+51.753
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "0395-01-17",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S1-026",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "395-410 arasında Britanya'nın Roma yönetimi sürüyordu (Konstantin III 407'de Galya'ya geçti, ada 410'a kadar fiilen terk edildi); 395-01-17 başlangıç gününde delik olması atlas eksiğidir, Batı Roma sahipliği verilmeli.",
+"duzeltme": "Britanya 395-407/410 arası Batı Roma'ya bağlanmalı."
+}
+},
+{
+"devlet": "bati-roma",
+"ad": "Batı Roma İmparatorluğu",
+"sinif": "KARA-ESKLAV",
+"f": "0395-01-17",
+"t": "0476-09-04",
+"km2": 9614.0,
+"merkez": [
+16.216,
+38.838
+],
+"uzaklik_km": 121.8,
+"kara_orani": 0.8,
+"kayit": 2,
+"gun": "0401-01-01",
+"yakin_ana": [
+15.153,
+40.846
+],
+"yakin_parca": [
+15.773,
+39.852
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S2-023",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "401'de Güney İtalya (Campania-Bruttium) Batı Roma'nın çekirdeğiydi; arada başka güç yok. Parça-koridor ayrışması atlas yerleşim eksiği. Genel bilgi.",
+"duzeltme": "Lucania-Bruttium koridoruna Batı Roma sahipliği eklenmeli."
+}
+},
+{
+"devlet": "bati-roma",
+"ad": "Batı Roma İmparatorluğu",
+"sinif": "DELIK",
+"f": "0395-01-17",
+"t": "0418-01-01",
+"km2": 16101.9,
+"merkez": [
+0.286,
+42.222
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "0401-01-01",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S3-019",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "401'de Tarraconensis Roma eyaletiydi; Vandal/Alan/Suebi 409'da girdi, Tarraconensis büyük ölçüde 470'lere kadar Roma'da kaldı. 395-418 deliği atlas eksiği. Genel bilgi; sayfada Hispania tarihi yok.",
+"duzeltme": "Tarraconensis Batı Roma'ya bağlanmalı (en az 395-~470)."
+}
+},
+{
+"devlet": "bati-roma",
+"ad": "Batı Roma İmparatorluğu",
+"sinif": "DELIK",
+"f": "0395-01-17",
+"t": "0476-09-04",
+"km2": 18151.9,
+"merkez": [
+-3.69,
+40.753
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "0401-01-01",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S5-018",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "401'de Hispania Roma'daydı; istilalar 409 sonrası. 395-476 aralığının tümünün delik olması atlas eksiği; en azından 395-409 Roma, sonrası değişken (Suebi/Vandal/Vizigot).",
+"duzeltme": "Roma sahipliği 395-409; sonrası için Vizigot/Suebi dönemleri."
+}
+},
+{
+"devlet": "bati-roma",
+"ad": "Batı Roma İmparatorluğu",
+"sinif": "DELIK",
+"f": "0395-01-17",
+"t": "0409-01-01",
+"km2": 11493.9,
+"merkez": [
+-7.735,
+42.23
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "0401-01-01",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S5-021",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "401'de Gallaecia Roma eyaletiydi (Suebi 409'da yerleşti); 395-409 aralığındaki delik atlas eksiği. Genel bilgi.",
+"duzeltme": "Gallaecia 395-409 Batı Roma sahipliği; sonrası Suebi."
+}
+},
+{
+"devlet": "bati-roma",
+"ad": "Batı Roma İmparatorluğu",
+"sinif": "DELIK",
+"f": "0395-01-17",
+"t": "0476-09-04",
+"km2": 11262.8,
+"merkez": [
+3.015,
+49.152
+],
+"uzaklik_km": 1000000000.0,
+"kara_orani": 1.0,
+"kayit": 3,
+"gun": "0464-10-01",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S7-021",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "DELIK-GERCEK",
+"neden": "457-486 arasında Aegidius ve oğlu Syagrius'un Galya-Roma bölgesi (Soissons) fiilen Batı Roma'dan bağımsızdı; 464'te Batı Roma sahipliği tartışmalı. Delik 'ayrı bir güç' olarak kısmen doğru, ancak sahipsiz değil. Genel bilgi; sayfada yalnız Soissons Krallığı adı geçti.",
+"duzeltme": "Bölge 'Soissons Roma devleti (Aegidius/Syagrius)' sahibine verilmeli ya da beyanlı boşluk."
+}
+},
+{
+"devlet": "bati-roma",
+"ad": "Batı Roma İmparatorluğu",
+"sinif": "KARA-ESKLAV",
+"f": "0395-01-17",
+"t": "0433-01-01",
+"km2": 8240.7,
+"merkez": [
+17.637,
+47.369
+],
+"uzaklik_km": 123.0,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "0429-05-01",
+"yakin_ana": [
+15.355,
+47.251
+],
+"yakin_parca": [
+16.945,
+47.499
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S7-024",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+"neden": "Pannonia Hunlar'a 433 civarı resmen terk edildi (genel bilgi); 429'da Hun nüfuzu başlamıştı, fiilî durum karışık. Dayanak sayfada doğrulanamadı (sayfa 433 Hun devrini doğrulamıyor).",
+"duzeltme": "Gün 429-05 için sahiplik belirsiz; 433 sonrası Hun ya da boşluk beyanı."
+}
+},
+{
+"devlet": "bati-roma",
+"ad": "Batı Roma İmparatorluğu",
+"sinif": "KARA-ESKLAV",
+"f": "0395-01-17",
+"t": "0476-09-04",
+"km2": 1212.9,
+"merkez": [
+11.901,
+42.312
+],
+"uzaklik_km": 26.6,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "0401-01-01",
+"yakin_ana": [
+12.297,
+42.054
+],
+"yakin_parca": [
+12.104,
+42.247
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-030",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "401'de Roma çevresi Batı Roma'nın çekirdeğiydi; parçanın ana gövdeden 27 km ayrı olması ve sahipsizlik yerleşim eksiği. Genel bilgi.",
+"duzeltme": "Roma-Viterbo koridoruna Batı Roma sahipliği/yerleşimi eklenmeli."
+}
+}
+]

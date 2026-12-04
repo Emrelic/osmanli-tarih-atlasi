@@ -1,0 +1,34 @@
+[
+{
+"devlet": "timurlu",
+"ad": "Timurlu valiliği",
+"sinif": "DELIK",
+"f": "1393-01-01",
+"t": "1452-01-01",
+"km2": 2335.8,
+"merkez": [
+55.978,
+27.948
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1442-01-16",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S8-028",
+"onceki_hukum": {
+"sonuc": "DOGRULANAMADI",
+"alt": "DELIK-HURMUZ-OLASI-KANITSIZ",
+"neden": "Önceki hüküm 'Kirman çevresi' diyor ama delik 55.98E 27.95N (Hürmüzgan, Kirman'ın güneyi, Hürmüz anakarası). Hürmüz Krallığı bölgede özerk bir güçtü; Timurlu'ya bağımlılığı bu turda okunamadı: TDV Hürmüz 1440'ları kapsamıyor, TDV Kirman Timurlu dönemi valisi yazmıyor. Arama özetinde (Iranica alıntısı, 403 nedeniyle okunamadı) Manz s. 37: Kirman'da 1417'de Timurlu valisi Gıyaseddin Gonaşirin. 1442'de Hürmüz çevresi için 'Timurlu içi' ya da 'Hürmüz yerel' hükmü verilemez.",
+"duzeltme": "",
+"onceki_kaynak": "TDV HÜRMÜZ (İran) https://islamansiklopedisi.org.tr/hurmuz--iran ; TDV KİRMAN https://islamansiklopedisi.org.tr/kirman ; Iranica ?p=11717 (403)",
+"onceki_durum": "bulunamadi",
+"onceki_okuma_kaniti": "hurmuz--iran sayfası 1440'ları ve Şahruh'u söylemiyor (yalnız Kirman/Sistan/Horasan'ın denize açılan kapısı, 1300 öncesi); kirman sayfası Timurlu valisi vermiyor. Arama özeti: Hürmüz Kirman ile Fars arasında gidip geldi (okunmadı). Akademik kaynak (Manz 2007) erişilemedi."
+}
+}
+]

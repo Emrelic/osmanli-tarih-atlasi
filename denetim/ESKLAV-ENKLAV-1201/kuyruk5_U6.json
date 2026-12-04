@@ -1,0 +1,271 @@
+[
+{
+"devlet": "fransa-cumhuriyet",
+"ad": "Fransa Cumhuriyeti",
+"sinif": "KARA-ESKLAV",
+"f": "1900-01-01",
+"t": "1901-02-21",
+"km2": 611049.0,
+"merkez": [
+3.725,
+32.699
+],
+"uzaklik_km": 589.0,
+"kara_orani": 0.52,
+"kayit": 1,
+"gun": "1900-01-01",
+"yakin_ana": [
+1.526,
+20.102
+],
+"yakin_parca": [
+2.455,
+25.358
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S3-001",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+"neden": "Arama ozetlerine gore Touat/Gourara/Tidikelt 1900'de askeri olarak boyun egdi (Mayis 1900), resmi ilhak 1901'de (ozet), guneyde Ahaggar Tuareg alani bagimsiz. Poligonun buyuklugu (611.000 km2) ve t=1901-02-21 hicbir okunmus kaynakla dogrulanamadi.",
+"duzeltme": "Poligonun dis siniri (611.000 km2) ve t gunu kaynaklanmali; f ile Touat ilhak tarihi hizalanmali.",
+"onceki_kaynak": "arama ozetleri (Fransiz askeri tarih kaynaklari); sayfa okunmadi",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Sayfa okunamadi; yalniz arama ozeti: Tidikelt-Touat-In Salah vahalari 1900'de, resmi ilhak 1901."
+}
+},
+{
+"devlet": "fransa-cumhuriyet",
+"ad": "Fransa Cumhuriyeti",
+"sinif": "KARA-ESKLAV",
+"f": "1906-01-01",
+"t": "1960-08-03",
+"km2": 156126.2,
+"merkez": [
+12.356,
+18.45
+],
+"uzaklik_km": 49.2,
+"kara_orani": 1.0,
+"kayit": 2,
+"gun": "1918-10-13",
+"yakin_ana": [
+12.563,
+16.091
+],
+"yakin_parca": [
+12.204,
+16.326
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-003",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Britannica ozeti: Senussi egemenligi 1913-14'te kirildi; Tilho 1914 basinda Borku-Ennedi bolgesinin ilk komutani. Ancak arama ozetleri Fransizlarin 1916 Sahra isyanlarinda cekildigini ve 1920'lerin sonuna kadar donmedigini soyluyor; bu dogruysa 1918 sorgusunda Borku Fransiz degildir. f=1906 cok erken (1913-14). Hicbiri kaynak sayfasindan okunmadi (Britannica 403, Gutenberg Tilho 503, Zenodo PDF cikarilamadi).",
+"duzeltme": "f 1913-14'e cekilmeli; 1916 cekilmesi ve geri donus tarihi kaynaklanmali, 1916-1920'lerde parca atlasta bos ya da Senussi/Tubu olarak isaretlenmeli.",
+"onceki_kaynak": "arama ozetleri: Britannica Borkou, Tilho (Geographical Journal 1920) Gutenberg 77071; okunmadi",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Sayfa okunamadi; yalniz arama ozeti."
+}
+},
+{
+"devlet": "fransa-cumhuriyet",
+"ad": "Fransa Cumhuriyeti",
+"sinif": "DELIK",
+"f": "1916-02-18",
+"t": "1923-01-01",
+"km2": 26484.5,
+"merkez": [
+16.184,
+8.542
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1922-07-20",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S7-015",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "van Dalen (Die Welt des Islams, 2021, onbasim): Vadai 1909'da (Haziran) Fransizlarca ele gecirildi, Abeche Fransiz Ekvator Afrikasi icinde bir 'circonscription' oldu ve Kasim 1917'de hala Fransiz komutanin yonetimindeydi. Bu Cad'in dogusu icin Fransiz kontrolunu gosterir; ancak delik (16.2E 8.5N) guney-orta Cad'dadir ve o bolge icin dogrudan kaynak okunmadi.",
+"duzeltme": "Delik Fransa Cumhuriyeti (Fransiz Ekvator Afrikasi/Cad) olarak boyanmali; guney-orta Cad icin ayrica kaynak bulunmali.",
+"onceki_kaynak": "van Dalen, D., Sulh in Chad, Die Welt des Islams 2021 (https://ascleiden.nl/sites/default/pubfiles/sulh_in_chad_pre-published_draft.pdf)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "PDF metni yerel cikarildi: 'Abeche June 1909'da ele gecirildi; Vadai artik Fransiz Ekvator Afrikasi icinde bir circonscription ve Fransiz askeri komutanla yonetiliyor'; 15 Kasim 1917'de circonscription komutani Gerard kitle katliami emri verdi. Sayfa delik bolgesini (guney-orta Cad) soylemiyor, o yuzden ozet."
+}
+},
+{
+"devlet": "fransa-cumhuriyet",
+"ad": "Fransa Cumhuriyeti",
+"sinif": "KARA-ESKLAV",
+"f": "1918-11-11",
+"t": "1918-11-19",
+"km2": 472.6,
+"merkez": [
+6.165,
+49.435
+],
+"uzaklik_km": 3055.2,
+"kara_orani": 0.64,
+"kayit": 1,
+"gun": "1918-11-18",
+"yakin_ana": [
+15.323,
+22.723
+],
+"yakin_parca": [
+6.462,
+49.395
+],
+"sahipler": {
+"italya": 2,
+"isvicre": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S4-032",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-ANA-GOVDE-OLCUMU-SUPHELI",
+"neden": "Fransiz birlikleri Metz'e 19 Kasim 1918'de girdi (arama ozetleri: Spectator 23.11.1918, Michelin ozeti; Thionville tarihi okunamadi). Onceki hukumdeki 'Luksemburg/Alman seridi koridoru' iddiasi dayanaksiz: Moselle bolgesi savas oncesi Fransiz Lorraine'ine bitisik, yani metropol Fransa ile arasinda baska devlet yok; atlasin 'ana govde' noktasi (15.3E,22.7N, Afrika) metropolu degil somurge parcasini gosteriyor, KARA-BOSLUK olcum artefaktidir. Ayrica Fransa 19 Kasim'dan sonra da Moselle'de kalir; t",
+"duzeltme": "Fransa Cumhuriyeti'nin metropol govdesi ile Lorraine ayni polity olarak olculmeli (ayri esklav sayilmamali); Moselle donemi 19 Kasim 1918'de bitmemeli, Fransiz egemenligi surdugunden uzatilmali (Versa",
+"onceki_kaynak": "Spectator 23.11.1918 (archive.spectator.co.uk, arama ozeti); Musee de l'Armee 1918-armistices (arama ozeti); defense.gouv.fr 'liberation de l'Alsace' (WebFetch bos dondu, okunamadi)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Hicbir sayfa metni okunamadi: defense.gouv.fr bos icerik verdi; Metz 19.11.1918 girisi yalniz arama ozetlerinde (blog dahil) goruldu. Okuma yok, ozet."
+}
+},
+{
+"devlet": "fransa-cumhuriyet",
+"ad": "Fransa Cumhuriyeti",
+"sinif": "KARA-ESKLAV",
+"f": "1919-01-01",
+"t": "1919-04-01",
+"km2": 6286.4,
+"merkez": [
+30.547,
+46.698
+],
+"uzaklik_km": 2842.0,
+"kara_orani": 0.56,
+"kayit": 1,
+"gun": "1919-01-01",
+"yakin_ana": [
+17.705,
+22.679
+],
+"yakin_parca": [
+30.495,
+46.082
+],
+"sahipler": {
+"italya": 2,
+"OSMANLI": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-025",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+"neden": "Fransizlar Odessa'ya 18 Aralik 1918'de cikti (iki arama sonucu), 2 Nisan 1919'da acil tahliye ilan edildi, Hryhoriv 6 Nisan'da kente girdi; atlasin f=1919-01-01 baslangici 2 ay 'gec', t=1919-04-01 ise tahliyeden 1 hafta once bitiyor. Aradaki Romanya/Ukrayna kuşagi Fransiz degil (Besarabya Romanya'da); koridor sahipsizligi tarihe uygun. Kaynaklar Babel, Wikipedia aynalari ve Hansard; hakemli kaynak okunamadi.",
+"duzeltme": "Parca donemi 1918-12-18 .. 1919-04-06 (veya 04-07) olmali; kaynak cakismasi (2/6/7 Nisan) icin ic_not.",
+"onceki_kaynak": "Hansard HC Deb 26 Haziran 1919 vol 117 c304 (api.parliament.uk); babel.ua 'Odesa French province' (arama ozeti); Munholland (arama ozetinde atif, okunmadi)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "https://api.parliament.uk/historic-hansard/commons/1919/jun/26/evacuation-or-odessa acildi: Wedgwood, Odessa'nin tahliyesinden bahsediyor; tarih vermiyor. Tarihler yalniz arama ozetlerinden. igh.ru PDF sertifika hatasi (okunamadi)."
+}
+},
+{
+"devlet": "fransa-cumhuriyet",
+"ad": "Fransa Cumhuriyeti",
+"sinif": "KARA-ESKLAV",
+"f": "1960-08-03",
+"t": "1960-08-05",
+"km2": 606477.9,
+"merkez": [
+-3.54,
+10.029
+],
+"uzaklik_km": 1353.4,
+"kara_orani": 0.68,
+"kayit": 1,
+"gun": "1960-08-03",
+"yakin_ana": [
+9.613,
+1.672
+],
+"yakin_parca": [
+1.646,
+10.96
+],
+"sahipler": {
+"ingiltere": 2,
+"dahomey-benin": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S5-001",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+"neden": "Yukari Volta 5 Agustos 1960'ta bagimsiz oldu (FRUS 1958-60 c.XIV d66, okundu); Nijer 3 Agustos, Fildisi Sahili 7 Agustos, Dahomey 1 Agustos (BM yazismalarina ve CVCE zaman cizelgesine dayanan arama ozeti; sayfalar okunmadi). Dolayisiyla 3-5 Agustos'ta Fransa bati kismda hala egemen, Fildisi 7 Agustos'a dek Fransiz; Gabon ile arasi Kamerun/Nijerya/Togo/Gana kusagi baskasinda (genel bilgi). Parca t=1960-08-05 Fildisi icin 2 gun kisa.",
+"duzeltme": "Fildisi Sahili kismi icin Fransa donemi 1960-08-07'ye uzatilmali (Fildisi Sahili'nin ayri devlet donemi 08-07 baslamali); Yukari Volta 08-05 dogru.",
+"onceki_kaynak": "https://history.state.gov/historicaldocuments/frus1958-60v14/d66 (FRUS, Upper Volta 5.8.1960); UN yazismalari/CVCE zaman cizelgesi (arama ozeti)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "FRUS 1958-60 vol XIV d66 acildi: 'On August 5, 1960, the Republic of Upper Volta became independent' (Yukari Volta 5 Agustos). Nijer/Fildisi/Dahomey sayfa metninden okunmadi, yalniz arama ozeti."
+}
+},
+{
+"devlet": "hollanda",
+"ad": "Hollanda",
+"sinif": "KARA-ESKLAV",
+"f": "1866-01-01",
+"t": "1884-08-07",
+"km2": 47985.4,
+"merkez": [
+18.698,
+-26.249
+],
+"uzaklik_km": 91.4,
+"kara_orani": 1.0,
+"kayit": 2,
+"gun": "1883-05-01",
+"yakin_ana": [
+18.671,
+-24.183
+],
+"yakin_parca": [
+18.633,
+-25.012
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-012",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-YOK",
+"neden": "Okunan iki kaynakta (van Dijk, Germany enters colonial race; Journal of African History 1986 ozeti) bolgede Hollanda egemenligine dair hicbir iz yok: Orange Nehri Cape Colony sinirinin kuzeyinde Nama/Oorlam kaptanlari hakim, Lüderitz 1883'te Joseph Fredericks'ten kara aliyor, Almanya 24 Nisan/Agustos 1884 koruma ilan ediyor. Hollanda Cape'i 1806/1814'te kaybetmisti (genel bilgi).",
+"duzeltme": "Hollanda'nin 1866-1884 Guney Namibya dilimi kaldirilmali; bolge Nama kaptanlıkları/sahipsiz, 1884'ten sonra Alman Guneybati Afrikasi.",
+"onceki_kaynak": "Kees van Dijk, Germany Enters the Colonial Race (taylorfrancis.com 10.5117/9789089644206_CH06, acik erisim, ozet cikarimi); Journal of African History (cambridge.org 50B45AC6...) 1986 makale ozeti; Lü",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "https://www.taylorfrancis.com/chapters/oa-mono/10.5117/9789089644206_CH06/ : Angra Pequena Orange Nehri'nin (Cape siniri) kuzeyinde; Hollanda anilmiyor. cambridge JAH sayfasi: 1860'larda Afrikaner->Avrupa hegemonyasi, Hollanda yok. Metinler kisa ozet/ekstre; negatif kanit."
+}
+}
+]

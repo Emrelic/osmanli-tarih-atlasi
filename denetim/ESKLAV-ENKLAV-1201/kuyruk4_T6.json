@@ -1,0 +1,369 @@
+[
+{
+"devlet": "fransa-cumhuriyet",
+"ad": "Fransa Cumhuriyeti",
+"sinif": "KARA-ESKLAV",
+"f": "1918-11-11",
+"t": "1918-11-19",
+"km2": 472.6,
+"merkez": [
+6.165,
+49.435
+],
+"uzaklik_km": 3055.2,
+"kara_orani": 0.64,
+"kayit": 1,
+"gun": "1918-11-18",
+"yakin_ana": [
+15.323,
+22.723
+],
+"yakin_parca": [
+6.462,
+49.395
+],
+"sahipler": {
+"italya": 2,
+"isvicre": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S4-032",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+"neden": "Fransiz ordusu 19 Kasim 1918'de Metz'e girdi, Thionville toreni de bu gunlerde; Alsace-Lorraine mutarekeyle bosaltildi. Parca gercek, kisa sureli; Luksemburg/Alman seridi gercekten baskasinda.",
+"duzeltme": ""
+}
+},
+{
+"devlet": "fransa-cumhuriyet",
+"ad": "Fransa Cumhuriyeti",
+"sinif": "KARA-ESKLAV",
+"f": "1919-01-01",
+"t": "1919-04-01",
+"km2": 6286.4,
+"merkez": [
+30.547,
+46.698
+],
+"uzaklik_km": 2842.0,
+"kara_orani": 0.56,
+"kayit": 1,
+"gun": "1919-01-01",
+"yakin_ana": [
+17.705,
+22.679
+],
+"yakin_parca": [
+30.495,
+46.082
+],
+"sahipler": {
+"italya": 2,
+"OSMANLI": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-025",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+"neden": "Fransiz birlikleri Odessa'ya 18 Aralik 1918'de cikti, 2 Nisan 1919'da tahliye emri; Hryhoriv 6 Nisan'da girdi. Parca gercek, aradaki Ukrayna/Romanya koridoru Fransiz degil.",
+"duzeltme": ""
+}
+},
+{
+"devlet": "fransa-cumhuriyet",
+"ad": "Fransa Cumhuriyeti",
+"sinif": "KARA-ESKLAV",
+"f": "1960-08-03",
+"t": "1960-08-05",
+"km2": 606477.9,
+"merkez": [
+-3.54,
+10.029
+],
+"uzaklik_km": 1353.4,
+"kara_orani": 0.68,
+"kayit": 1,
+"gun": "1960-08-03",
+"yakin_ana": [
+9.613,
+1.672
+],
+"yakin_parca": [
+1.646,
+10.96
+],
+"sahipler": {
+"ingiltere": 2,
+"dahomey-benin": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S5-001",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+"neden": "Yukarı Volta 5 Ağustos 1960'ta, Fildişi Sahili 7 Ağustos'ta bağımsız oldu; Dahomey 1 Ağustos, Nijer 3 Ağustos. Yani 3-5 Ağustos'ta Fransa orada gerçekten egemen ve Gabon ile arasındaki Kamerun/Nijerya/Benin/Togo/Gana kuşağı başkasında; ancak Fildişi Sahili kısmı 7 Ağustos'a dek Fransız olduğundan parçanın bitişi 5 Ağustos ise Fildişi kısmı için kısa kalır. Fildişi Sahili günü için genel bilgi (ara",
+"duzeltme": "Fildişi Sahili bölgesi için Fransa dönemi 1960-08-07'ye uzamalı (ya da orada ayrı yerleşim/devlet dönemi kontrol edilmeli)."
+}
+},
+{
+"devlet": "hollanda",
+"ad": "Hollanda",
+"sinif": "KARA-ESKLAV",
+"f": "1866-01-01",
+"t": "1884-08-07",
+"km2": 47985.4,
+"merkez": [
+18.698,
+-26.249
+],
+"uzaklik_km": 91.4,
+"kara_orani": 1.0,
+"kayit": 2,
+"gun": "1883-05-01",
+"yakin_ana": [
+18.671,
+-24.183
+],
+"yakin_parca": [
+18.633,
+-25.012
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-012",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-YOK",
+"neden": "Hollanda 1806/1814'te Cape'i kaybetti; 1866-1884 arasında Namibya'nın güneyinde Hollanda egemenliği yok (Nama beyleri bağımsız, Walvis Bay 1878'de Cape'e katıldı, Lüderitz 1883 alımı, Almanya 1884). Atlasın bu dilimde Hollanda'ya verdiği 48 bin km2 parça dayanaksız.",
+"duzeltme": "Hollanda dönemi 1866-1884 bu bölgede kaldırılmalı (bölge Nama/bağımsız ya da 1884'ten sonra Alman Güneybatı Afrikası)."
+}
+},
+{
+"devlet": "ingiliz-hindistani",
+"ad": "İngiliz Hindistanı (Şirket ve Taç Dönemi)",
+"sinif": "KARA-ESKLAV",
+"f": "1757-06-23",
+"t": "1947-08-15",
+"km2": 100.2,
+"merkez": [
+90.539,
+22.089
+],
+"uzaklik_km": 56.6,
+"kara_orani": 0.6,
+"kayit": 1,
+"gun": "1937-04-01",
+"yakin_ana": [
+90.939,
+22.582
+],
+"yakin_parca": [
+90.616,
+22.168
+],
+"sahipler": {
+"ingiliz-hindistani": 5
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-034",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Şirket 1757 Plassey'den, doğrudan idareyi 1765'ten beri Bengal'i yönetti; 1937'de Barisal/Bhola Bengal Başkanlığı içinde. 100 km2 'parça' ve aradaki koridor aynı devletin içinde (sahipler: ingiliz-hindistani 5 yerleşim), yani bu bir kopuk parça değil petek/yerleşim eksiğidir.",
+"duzeltme": "Parça ile ana gövde arası Bengal yerleşimleri tek bütün olarak İngiliz Hindistanı'na bağlanmalı (aradaki petek boşluğu)."
+}
+},
+{
+"devlet": "ingiliz-hindistani",
+"ad": "İngiliz Hindistanı (Şirket ve Taç Dönemi)",
+"sinif": "KARA-ESKLAV",
+"f": "1759-04-08",
+"t": "1800-10-12",
+"km2": 96913.7,
+"merkez": [
+81.968,
+17.568
+],
+"uzaklik_km": 402.5,
+"kara_orani": 0.8,
+"kayit": 2,
+"gun": "1772-11-18",
+"yakin_ana": [
+84.624,
+23.302
+],
+"yakin_parca": [
+83.764,
+19.752
+],
+"sahipler": {
+"maratha": 3
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-005",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+"neden": "Şirket Kuzey Circarları 1765-66'da Nizam/Babürlüden aldı (genel bilgi); 1772'de Madras'a bağlı. Bengal ile arasındaki Orissa kıyısı 1803'e dek Berar Maratha'sındaydı; atlasın koridorda Maratha göstermesi tutarlı.",
+"duzeltme": ""
+}
+},
+{
+"devlet": "ingiliz-hindistani",
+"ad": "İngiliz Hindistanı (Şirket ve Taç Dönemi)",
+"sinif": "KARA-ESKLAV",
+"f": "1795-01-01",
+"t": "1795-10-20",
+"km2": 8132.7,
+"merkez": [
+76.913,
+9.205
+],
+"uzaklik_km": 1691.1,
+"kara_orani": 0.8,
+"kayit": 1,
+"gun": "1795-01-01",
+"yakin_ana": [
+83.848,
+23.596
+],
+"yakin_parca": [
+77.102,
+9.754
+],
+"sahipler": {
+"karnatik": 1,
+"maratha": 2,
+"ingiliz-hindistani": 2
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-024",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Şirket Malabar'ı 1792'de aldı; Travancore ise 1795'te yardımlaşma/koruma ilişkisine girdi, doğrudan Şirket toprağı değildi. 9.2K bölgesi 1795'te prenslik; atlasın 8 bin km2'lik kısmı Travancore'u Şirket sayıyor olabilir. Genel bilgi.",
+"duzeltme": "Parça yalnız Malabar/Kochi (Şirket 1792-95) ile sınırlanmalı; Travancore ayrı polity olmalı."
+}
+},
+{
+"devlet": "ingiliz-hindistani",
+"ad": "İngiliz Hindistanı (Şirket ve Taç Dönemi)",
+"sinif": "KARA-ESKLAV",
+"f": "1843-02-17",
+"t": "1947-08-15",
+"km2": 228.1,
+"merkez": [
+64.623,
+25.276
+],
+"uzaklik_km": 586.9,
+"kara_orani": 0.64,
+"kayit": 1,
+"gun": "1937-04-01",
+"yakin_ana": [
+65.757,
+25.376
+],
+"yakin_parca": [
+64.715,
+25.18
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S5-033",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-YOK",
+"neden": "Mekran Kalat Hanlığı'nın tabiiydi; İngiliz Hindistanı yalnız Kalat'a bağlı prenslik ilişkisi ve telgraf hattı vardı, doğrudan egemenlik yok. 229 km2'lik parça petek artığı gibi. Genel bilgi; EB Sind'de Hab nehri Sind-Belucistan sınırı olarak veriliyor.",
+"duzeltme": "Mekran parçası İngiliz Hindistanı'ndan çıkarılıp Kalat'a/ayrı polity'ye verilmeli (ya da prenslik dönemi beyanlı)."
+}
+},
+{
+"devlet": "ingiltere",
+"ad": "Britanya",
+"sinif": "KARA-ESKLAV",
+"f": "0927-01-01",
+"t": "1000-01-01",
+"km2": 11813.1,
+"merkez": [
+-1.64,
+52.667
+],
+"uzaklik_km": 72.4,
+"kara_orani": 1.0,
+"kayit": 2,
+"gun": "0954-01-01",
+"yakin_ana": [
+-1.079,
+54.328
+],
+"yakin_parca": [
+-1.349,
+53.355
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S1-021",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Midlands 917-918'de Edward'ın eline geçmişti; 954'te Eadred York'u geri aldı. Kısa 939-942 kopuşu hariç, parça ile Yorkshire arası İngiliz Krallığı'ydı; koridor sahipsiz olamaz. Arama özetleri popüler kaynak ağırlıklıdır.",
+"duzeltme": "Midlands/Five Boroughs 927-1000 arası Britanya (İngiltere) petekleriyle bütünleştirilmeli; 939-942 Olaf kopuşu varsa ayrı beyan."
+}
+},
+{
+"devlet": "ingiltere",
+"ad": "Britanya",
+"sinif": "KARA-ESKLAV",
+"f": "0927-01-01",
+"t": "1000-01-01",
+"km2": 10478.7,
+"merkez": [
+0.835,
+51.664
+],
+"uzaklik_km": 100.1,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "0927-01-01",
+"yakin_ana": [
+-0.646,
+52.547
+],
+"yakin_parca": [
+0.296,
+51.853
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-022",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Doğu Anglia ve Essex 917-918'de Yaşlı Edward tarafından Danlardan alındı; 927'de İngiliz Krallığı'nın içindeydi. Parça ile Mercia arasındaki 100 km sahipsiz değil.",
+"duzeltme": "Essex/Doğu Anglia petekleri 927-1000 İngiltere'ye bağlanmalı."
+}
+}
+]

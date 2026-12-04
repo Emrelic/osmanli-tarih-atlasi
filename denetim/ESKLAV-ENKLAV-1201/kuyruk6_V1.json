@@ -1,0 +1,275 @@
+[
+{
+"devlet": "almanya",
+"ad": "Kutsal Roma / Almanya",
+"sinif": "KARA-ESKLAV",
+"f": "1884-11-03",
+"t": "1914-09-17",
+"km2": 27819.4,
+"merkez": [
+141.845,
+-3.539
+],
+"uzaklik_km": 13376.6,
+"kara_orani": 0.6,
+"kayit": 3,
+"gun": "1914-08-03",
+"yakin_ana": [
+22.304,
+54.298
+],
+"yakin_parca": [
+140.995,
+-2.603
+],
+"sahipler": {
+"rusya": 1,
+"ingiliz-hindistani": 2
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S3-015",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "DENIZASIRI-KORIDOR-ANLAMSIZ",
+"neden": "Alman Yeni Gine 1884-1914 arasında Alman koloniydi; 1914'te Avustralya işgal etti. Ana gövde ile parça arası kara koridoru anlamsızdır (deniz aşırı koloni).",
+"onceki_kaynak": "https://en.wikipedia.org/wiki/German_New_Guinea (yalnız ipucu)",
+"onceki_durum": "ozet"
+}
+},
+{
+"devlet": "almanya",
+"ad": "Kutsal Roma / Almanya",
+"sinif": "KARA-ESKLAV",
+"f": "1884-11-03",
+"t": "1914-09-17",
+"km2": 18393.6,
+"merkez": [
+145.36,
+-5.212
+],
+"uzaklik_km": 14007.8,
+"kara_orani": 0.6,
+"kayit": 2,
+"gun": "1884-11-03",
+"yakin_ana": [
+22.304,
+54.298
+],
+"yakin_parca": [
+144.548,
+-5.095
+],
+"sahipler": {
+"siyam-chakri": 1,
+"ingiliz-hindistani": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S4-018",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "DENIZASIRI-KORIDOR-ANLAMSIZ",
+"neden": "Bismarck Takımadaları 1885'te Alman koruma bölgesi ilan edildi; 1884-11-03 Alman Yeni Gine başlangıcıyla uyumlu. Deniz aşırı koloni.",
+"onceki_kaynak": "https://en.wikipedia.org/wiki/German_New_Guinea (yalnız ipucu)",
+"onceki_durum": "ozet"
+}
+},
+{
+"devlet": "almanya",
+"ad": "Kutsal Roma / Almanya",
+"sinif": "KARA-ESKLAV",
+"f": "1884-11-03",
+"t": "1914-09-17",
+"km2": 4886.7,
+"merkez": [
+147.476,
+-6.465
+],
+"uzaklik_km": 14335.4,
+"kara_orani": 0.52,
+"kayit": 2,
+"gun": "1905-01-01",
+"yakin_ana": [
+22.304,
+54.298
+],
+"yakin_parca": [
+147.112,
+-6.323
+],
+"sahipler": {
+"siyam-chakri": 1,
+"ingiliz-hindistani": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S5-026",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "DENIZASIRI-KORIDOR-ANLAMSIZ",
+"neden": "Alman Yeni Gine dönemi (1884-1914) içinde; deniz aşırı koloni olduğu için kara koridoru anlamsız.",
+"onceki_kaynak": "https://en.wikipedia.org/wiki/German_New_Guinea (yalnız ipucu)",
+"onceki_durum": "ozet"
+}
+},
+{
+"devlet": "almanya",
+"ad": "Kutsal Roma / Almanya",
+"sinif": "KARA-ESKLAV",
+"f": "1890-07-01",
+"t": "1918-11-11",
+"km2": 2470.3,
+"merkez": [
+36.74,
+-2.662
+],
+"uzaklik_km": 6003.0,
+"kara_orani": 0.84,
+"kayit": 4,
+"gun": "1890-11-23",
+"yakin_ana": [
+19.402,
+49.845
+],
+"yakin_parca": [
+36.149,
+-2.207
+],
+"sahipler": {
+"sirbistan-kralligi": 1,
+"mehdi": 2
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S2-028",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "DENIZASIRI-KORIDOR-ANLAMSIZ",
+"neden": "1 Temmuz 1890 Helgoland-Zanzibar Antlaşması ile Alman Doğu Afrikası sınırı belirlendi; koloni 1918'e kadar sürdü. Deniz aşırı koloni; koridor anlamsız. Not: atlasın t=1918-11-11, kaynakta teslim 25 Kasım 1918 (Lettow-Vorbeck) ve 1920 devir; fark küçük.",
+"onceki_kaynak": "https://en.wikipedia.org/wiki/German_East_Africa (yalnız ipucu)",
+"onceki_durum": "ozet"
+}
+},
+{
+"devlet": "almanya",
+"ad": "Kutsal Roma / Almanya",
+"sinif": "KARA-ESKLAV",
+"f": "1899-10-12",
+"t": "1914-10-01",
+"km2": 358.2,
+"merkez": [
+134.579,
+7.502
+],
+"uzaklik_km": 11898.6,
+"kara_orani": 0.68,
+"kayit": 1,
+"gun": "1914-09-17",
+"yakin_ana": [
+22.305,
+54.298
+],
+"yakin_parca": [
+134.507,
+7.53
+],
+"sahipler": {
+"rusya": 1,
+"ingiliz-hindistani": 1,
+"amerikan-filipinleri": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-032",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "DENIZASIRI-KORIDOR-ANLAMSIZ",
+"neden": "Almanya Karolin Adaları ve Palau'yu 1899'da İspanya'dan satın aldı; Ekim 1914'e kadar elinde kaldı (Japonya işgali). Deniz aşırı; koridor anlamsız.",
+"onceki_kaynak": "https://en.wikipedia.org/wiki/German_New_Guinea (yalnız ipucu)",
+"onceki_durum": "ozet"
+}
+},
+{
+"devlet": "bizans",
+"ad": "Bizans",
+"sinif": "KARA-ESKLAV",
+"f": "1063-01-01",
+"t": "1071-01-01",
+"km2": 7219.3,
+"merkez": [
+17.565,
+40.567
+],
+"uzaklik_km": 361.3,
+"kara_orani": 0.76,
+"kayit": 1,
+"gun": "1067-01-01",
+"yakin_ana": [
+22.745,
+40.559
+],
+"yakin_parca": [
+18.521,
+40.139
+],
+"sahipler": {
+"bizans": 4
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S4-025",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "DENIZASIRI-KORIDOR-ANLAMSIZ",
+"neden": "Italya Katepanligi 1071'de Bari'nin Norman'a dusmesine kadar Bizans; ana govdeden denizle ayri.",
+"onceki_kaynak": "https://en.wikipedia.org/wiki/Byzantine_Italy (Vikipedi: yalniz ipucu; TDV/akademik kaynak bu turda okunmadi)",
+"onceki_durum": "ozet"
+}
+},
+{
+"devlet": "fransa",
+"ad": "Fransa",
+"sinif": "KARA-ESKLAV",
+"f": "1665-01-01",
+"t": "1792-09-22",
+"km2": 2552.1,
+"merkez": [
+55.54,
+-21.116
+],
+"uzaklik_km": 8855.7,
+"kara_orani": 0.52,
+"kayit": 1,
+"gun": "1757-03-23",
+"yakin_ana": [
+6.683,
+43.198
+],
+"yakin_parca": [
+55.284,
+-20.908
+],
+"sahipler": {
+"funj": 1,
+"kenya-kuzey-halklari": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S1-028",
+"onceki_hukum": {
+"sonuc": "GERCEK",
+"alt": "DENIZASIRI-KORIDOR-ANLAMSIZ",
+"neden": "Fransiz yerlesimi 1665'te basladi (Regnault ve 20 kisi); ada 1810'da Ingiliz isgaline kadar Fransizdi. Deniz asiri; kara koridoru anlamsiz.",
+"onceki_kaynak": "Arama ozetleri (INSEE Reunion tarihcesi PDF acilamadi, metin cikmadi); Wikipedia yalniz ipucu",
+"onceki_durum": "ozet"
+}
+}
+]

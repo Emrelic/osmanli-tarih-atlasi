@@ -1,0 +1,343 @@
+[
+{
+"devlet": "ming-hanedani",
+"ad": "Ming Hanedanı",
+"sinif": "KARA-ESKLAV",
+"f": "1368-04-01",
+"t": "1644-10-01",
+"km2": 77300.7,
+"merkez": [
+102.999,
+36.421
+],
+"uzaklik_km": 165.1,
+"kara_orani": 1.0,
+"kayit": 2,
+"gun": "1382-02-17",
+"yakin_ana": [
+106.904,
+35.611
+],
+"yakin_parca": [
+105.239,
+36.232
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S4-007",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Ming 1371-72'de Hezhou, Taozhou ve Hexi'yi aldi (Feng Sheng 1372 bati ordusu); Jiayuguan 1372'de merkeze gecti. 1382'de Pingliang-Lanzhou arasi Ming.",
+"duzeltme": "Shaanxi-Gansu koridoruna Ming yerlesimleri/donemi eklenmeli"
+}
+},
+{
+"devlet": "ming-hanedani",
+"ad": "Ming Hanedanı",
+"sinif": "KARA-ESKLAV",
+"f": "1368-04-01",
+"t": "1372-01-01",
+"km2": 62769.4,
+"merkez": [
+94.622,
+40.384
+],
+"uzaklik_km": 1037.6,
+"kara_orani": 0.8,
+"kayit": 1,
+"gun": "1368-06-29",
+"yakin_ana": [
+106.926,
+35.664
+],
+"yakin_parca": [
+96.659,
+40.323
+],
+"sahipler": {
+"ming-hanedani": 3
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S4-009",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-YOK",
+"neden": "Ming Hexi'ye 1372'de girdi; 1368 Haziranda Ming yalniz guney/orta Cin'i tutuyordu. Dunhuang-Hami Cagatay/Kuzey Yuan alanindaydi; parca yok.",
+"duzeltme": "Parca kaldirilmali (en erken 1372 ve yalniz Hexi koridoru)"
+}
+},
+{
+"devlet": "ming-hanedani",
+"ad": "Ming Hanedanı",
+"sinif": "DELIK",
+"f": "1368-04-01",
+"t": "1368-11-11",
+"km2": 62708.9,
+"merkez": [
+114.388,
+32.227
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1368-09-14",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S5-009",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "Ming 1368'de Henan, Shandong, Shanxi'yi Yuan'dan aldi; Guney Henan Zhu'nun elindeydi. Delik Ming ici.",
+"duzeltme": "Delikteki yerlesimlere Ming sahipligi eklenmeli"
+}
+},
+{
+"devlet": "ming-hanedani",
+"ad": "Ming Hanedanı",
+"sinif": "DELIK",
+"f": "1368-09-14",
+"t": "1643-10-11",
+"km2": 21750.3,
+"merkez": [
+111.495,
+35.64
+],
+"uzaklik_km": 1000000000.0,
+"kara_orani": 1.0,
+"kayit": 2,
+"gun": "1407-06-17",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S1-017",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "Shanxi 1368'de Ming'e gecti; 1407'de Ming ici, sahipsiz delik atlas eksigi (uzaklik 1e9 sentinel degeri).",
+"duzeltme": "Delikteki Shanxi yerlesimlerine Ming sahipligi eklenmeli"
+}
+},
+{
+"devlet": "ming-hanedani",
+"ad": "Ming Hanedanı",
+"sinif": "KARA-ESKLAV",
+"f": "1368-09-14",
+"t": "1381-01-01",
+"km2": 151699.9,
+"merkez": [
+121.838,
+41.72
+],
+"uzaklik_km": 71.7,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1372-01-01",
+"yakin_ana": [
+118.365,
+40.32
+],
+"yakin_parca": [
+118.787,
+40.883
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S2-004",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Liu Yi'nin 1371'de Ming'e teslimiyle Ming Liaodong'a ilerledi; yani 1372'de parça makul. Parça ile Hebei gövdesi arası (Yongping-Shanhaiguan yönü) boş değil, Ming'in elindeydi (genel bilgi: Ming 1368'de Pekin ve Hebei'yi aldı); koridor sahipsizliği atlas eksiği olabilir. Başlangıç 1368-09 ile Liaodong 1371 arasındaki parça için ise tarih kayık.",
+"duzeltme": "Parça 1371'den önce (1368-1371) Ming'e verilmemeli; Hebei-Liaoxi koridoruna Ming yerleşimleri (Yongping/Shanhaiguan hattı) eklenmeli."
+}
+},
+{
+"devlet": "ming-hanedani",
+"ad": "Ming Hanedanı",
+"sinif": "KARA-ESKLAV",
+"f": "1382-01-06",
+"t": "1382-01-15",
+"km2": 13513.0,
+"merkez": [
+100.39,
+25.435
+],
+"uzaklik_km": 419.7,
+"kara_orani": 0.6,
+"kayit": 1,
+"gun": "1382-01-06",
+"yakin_ana": [
+105.182,
+26.224
+],
+"yakin_parca": [
+101.022,
+25.744
+],
+"sahipler": {
+"ming-hanedani": 3,
+"kuzey-yuan": 2
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S3-020",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-ERKEN",
+"neden": "Dali'deki Duan hanedanı Ming kuvvetlerince 1382'de (kaynaklara göre Mart-Nisan 1382) ezildi; son kale Dengchuan Şubat 1383'te düştü. 1382-01-06'da Dali Ming parçası olamaz. Başalawarmi 6 Ocak 1382'de intihar etti, Moğol/Hui direnişi sürüyordu.",
+"duzeltme": "Dali/Yunnan batı parçası Ming'e 1382 ilkbaharından (Mart-Nisan) itibaren verilmeli; 1382-01-06..01-15 aralığında Ming parçası olmamalı, Dali Duan/Kuzey Yuan alanı olmalı."
+}
+},
+{
+"devlet": "ming-hanedani",
+"ad": "Ming Hanedanı",
+"sinif": "DELIK",
+"f": "1644-04-25",
+"t": "1644-06-06",
+"km2": 33578.5,
+"merkez": [
+116.421,
+37.716
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1644-05-31",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S1-014",
+"onceki_hukum": {
+"sonuc": "DOGRULANAMADI",
+"alt": "DELIK-BELIRSIZ",
+"neden": "Aramada Shandong'daki durumla ilgili sayfa bulunamadı. Genel bilgi: Pekin düşüşünden (25 Nisan 1644) sonra Shun'un atadığı memurlar ve Ming yanlısı yerel güçler çekişti, Qing Haziran 1644'te alanı üstlendi; dolayısıyla 'sahipsiz delik' yerine Shun/Ming-kalıntısı çekişmeli alan beyanı daha doğru olur.",
+"duzeltme": "Kaynak teyidiyle Shandong'a Shun (Li Zicheng) iddiası ya da Ming kalıntısı beyanı yazılmalı; Wakeman 'The Shun Interregnum of 1644' önerilir (okunmadı)."
+}
+},
+{
+"devlet": "portekiz",
+"ad": "Portekiz",
+"sinif": "KARA-ESKLAV",
+"f": "1147-10-24",
+"t": "1281-01-01",
+"km2": 2361.4,
+"merkez": [
+-9.213,
+38.978
+],
+"uzaklik_km": 46.6,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1147-10-24",
+"yakin_ana": [
+-8.947,
+39.672
+],
+"yakin_parca": [
+-9.244,
+39.319
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S4-028",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Afonso I Santarém'i 15 Mart 1147'de aldı; Lizbon 25 Ekim 1147'de düştü (anlaşma 24 Ekim). Yani gövde (Leiria-Tomar) ile Santarém arası 1147 Ekim'de Portekiz'indi; koridorun sahipsizliği atlas eksiği olabilir. Parçanın Lizbon çevresi 24 Ekim'de henüz Murabıt elindeydi, bir gün kayık.",
+"duzeltme": "Santarém ve Tagus kuzeyi koridoruna 1147-03-15'ten Portekiz verilmeli; Lizbon çevresi 1147-10-25'ten başlamalı."
+}
+},
+{
+"devlet": "qing-hanedani",
+"ad": "Qing Hanedanı (Mançu)",
+"sinif": "KARA-ESKLAV",
+"f": "1636-01-01",
+"t": "1644-06-06",
+"km2": 79724.9,
+"merkez": [
+112.472,
+40.325
+],
+"uzaklik_km": 265.4,
+"kara_orani": 0.96,
+"kayit": 2,
+"gun": "1644-05-31",
+"yakin_ana": [
+107.51,
+42.272
+],
+"yakin_parca": [
+109.796,
+40.603
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S3-007",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Qing 1644 öncesi İç Moğolistan'ın büyük kısmını bannerlar olarak içine aldı (Ejei Han 1635-36 teslimi); Hohhot çevresi makul. Ama Datong (112.5E 40.3N) Mayıs 1644'te Shun/Ming alanıydı; parçanın o kısmı erken. Koridor kısmı (Gobi/Moğol boyları) Qing müttefikidir, sahipsiz değil.",
+"duzeltme": "Kısmen daraltma; İç Moğolistan bannerlarına Qing yerleşimleri eklenmeli."
+}
+},
+{
+"devlet": "qing-hanedani",
+"ad": "Qing Hanedanı (Mançu)",
+"sinif": "KARA-ESKLAV",
+"f": "1636-05-15",
+"t": "1644-06-06",
+"km2": 168912.8,
+"merkez": [
+121.554,
+41.562
+],
+"uzaklik_km": 910.4,
+"kara_orani": 0.72,
+"kayit": 2,
+"gun": "1644-05-31",
+"yakin_ana": [
+107.596,
+42.474
+],
+"yakin_parca": [
+118.195,
+40.501
+],
+"sahipler": {
+"dashun": 1,
+"qing-hanedani": 1,
+"ming-hanedani": 2
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-003",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Shenyang (Mukden) Qing'in çekirdeğiydi; 'parça' aslında asıl gövdedir, gövde tanımı ters. Ming'in elindeki Shanhaiguan-Ningyuan koridoru ve Qing'e bağlı Moğol (Khorchin) ittifakları sahipsizlik değil; bu nedenle KARA-BOSLUK yanlış sınıflama.",
+"duzeltme": "Gövde/parça ayrımı ve Qing-Khorchin banner yerleşimleri kontrol edilmeli."
+}
+}
+]

@@ -1,0 +1,255 @@
+[
+{
+"devlet": "ming-hanedani",
+"ad": "Ming Hanedanı",
+"sinif": "KARA-ESKLAV",
+"f": "1368-04-01",
+"t": "1644-10-01",
+"km2": 77300.7,
+"merkez": [
+102.999,
+36.421
+],
+"uzaklik_km": 165.1,
+"kara_orani": 1.0,
+"kayit": 2,
+"gun": "1382-02-17",
+"yakin_ana": [
+106.904,
+35.611
+],
+"yakin_parca": [
+105.239,
+36.232
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S4-007",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Arama özetlerine göre Ming 1372 başında üç koldan saldırıp Lanzhou'ya ve Hexi'ye ilerledi (Feng Sheng batı ordusu); 1382'de Gansu'nun büyük kısmı Ming'de olmalı, yani koridor büyük olasılıkla atlas eksiği. Ancak akademik sayfa okunamadı; önceki hükümdeki 'Jiayuguan 1372' ayrıntısı doğrulanmadı. Parçanın Xining/Qinghai kısmı için Ming egemenliği ayrıca teyit edilmeli.",
+"duzeltme": "Pingliang-Lanzhou-Hexi koridoruna 1372 sonrası Ming sahipliği eklenmesi muhtemel; akademik kaynakla (Cambridge History of China vol.7) teyit sonrası.",
+"onceki_kaynak": "WebSearch özeti: ancientwarhistory.com (popüler, kabul değil); en.wikipedia Lanzhou Campaign (yalnız ipucu)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Hiçbir akademik sayfa metni açılamadı: Britannica Lanzhou 403; popüler siteden yalnız arama özeti (1372 üç koldan sefer, Feng Sheng Hexi'yi güvence altına aldı). Okunmadı."
+}
+},
+{
+"devlet": "ming-hanedani",
+"ad": "Ming Hanedanı",
+"sinif": "KARA-ESKLAV",
+"f": "1368-04-01",
+"t": "1372-01-01",
+"km2": 62769.4,
+"merkez": [
+94.622,
+40.384
+],
+"uzaklik_km": 1037.6,
+"kara_orani": 0.8,
+"kayit": 1,
+"gun": "1368-06-29",
+"yakin_ana": [
+106.926,
+35.664
+],
+"yakin_parca": [
+96.659,
+40.323
+],
+"sahipler": {
+"ming-hanedani": 3
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S4-009",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-YOK",
+"neden": "Ming'in Hexi'ye girişi arama özetlerinde 1372 (Feng Sheng) olarak çıkıyor; 1368 yazında Ming'in Dunhuang çevresinde hâkimiyeti beklenmez. Genel bilgi + yalnız özet; akademik sayfa okunamadı. Kuzey Yuan/Çağatay alanı olması muhtemel.",
+"duzeltme": "Parça 1368-1372 için kaldırılmalı (muhtemelen); akademik teyit gerekir.",
+"onceki_kaynak": "WebSearch özeti (ancientwarhistory.com popüler); okunmadı: Cambridge History of China vol.7",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Sayfa okunamadı; arama özeti 1372 batı ordusu Hexi'yi aldığını söylüyor, 1368 durumunu söylemiyor. Çıkarım genel bilgiye dayanır."
+}
+},
+{
+"devlet": "ming-hanedani",
+"ad": "Ming Hanedanı",
+"sinif": "DELIK",
+"f": "1368-04-01",
+"t": "1368-11-11",
+"km2": 62708.9,
+"merkez": [
+114.388,
+32.227
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1368-09-14",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S5-009",
+"onceki_hukum": {
+"sonuc": "DOGRULANAMADI",
+"alt": "DELIK-ATLAS-EKSIGI-MUHTEMEL",
+"neden": "Arama özeti Britannica'ya dayanarak 1368 seferlerinin Moğolları Shandong, Henan ve Shanxi'den çıkardığını söylüyor (Dadu 14 Eylül 1368); Kaifeng 16 Nisan 1368. Güney Henan'ın Ming içinde olduğu bu nedenle muhtemel, ama Britannica sayfası 403 ile okunamadı, akademik kaynak okunmadı. Delik büyük olasılıkla atlas eksiği.",
+"duzeltme": "Delikteki yerleşimlere Ming sahipliği muhtemelen eklenmeli; teyit gerekir.",
+"onceki_kaynak": "WebSearch özeti: Britannica history-of-China Ming; Timeline of the Ming dynasty (Wikipedia, ipucu)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Sayfa açılamadı (Britannica 403, oapen ECONNRESET). Yalnız arama özeti."
+}
+},
+{
+"devlet": "ming-hanedani",
+"ad": "Ming Hanedanı",
+"sinif": "DELIK",
+"f": "1368-09-14",
+"t": "1643-10-11",
+"km2": 21750.3,
+"merkez": [
+111.495,
+35.64
+],
+"uzaklik_km": 1000000000.0,
+"kara_orani": 1.0,
+"kayit": 2,
+"gun": "1407-06-17",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S1-017",
+"onceki_hukum": {
+"sonuc": "DOGRULANAMADI",
+"alt": "DELIK-ATLAS-EKSIGI-MUHTEMEL",
+"neden": "Arama özetleri Shanxi'nin 1368-1369'da Ming'e geçtiğini veriyor (Taiyuan Ocak 1369); 1407'de Ming içinde olması kesin gibi, delik atlas eksiği. Akademik sayfa okunamadı. uzaklik_km 1e9 sentinel değeri, gerçek ölçüm değil.",
+"duzeltme": "Shanxi yerleşimlerine 1368/69'dan itibaren Ming eklenmeli (muhtemel).",
+"onceki_kaynak": "WebSearch özeti: Timeline of the Ming dynasty (Wikipedia, ipucu)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Akademik sayfa okunamadı; özet Taiyuan 9 Ocak 1369, Shanxi Nisan 1369 diyor."
+}
+},
+{
+"devlet": "ming-hanedani",
+"ad": "Ming Hanedanı",
+"sinif": "KARA-ESKLAV",
+"f": "1368-09-14",
+"t": "1381-01-01",
+"km2": 151699.9,
+"merkez": [
+121.838,
+41.72
+],
+"uzaklik_km": 71.7,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1372-01-01",
+"yakin_ana": [
+118.365,
+40.32
+],
+"yakin_parca": [
+118.787,
+40.883
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S2-004",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Liu Yi'nin Ming'e teslimi 1371 (Koreli hakemli makale başlığı ve özet; 1370 olduğunu söyleyen popüler kaynak da var, çelişki çözülmedi); bu nedenle 1372 başında Liaodong'da Ming varlığı makul, ama Ming bunu garnizonlarla (Liaodong du si) yürüttü, yoğun idare yoktu. Koridor (Yongping-Shanhaiguan) için Ming 1368'de Hebei'yi aldığından büyük olasılıkla atlas eksiği. PDF gövdesi okunamadı.",
+"duzeltme": "Parça 1371'den önce Ming'e verilmemeli; koridora Ming eklenmeli. Gün seviyesi teyit gerekir.",
+"onceki_kaynak": "Journal of Northeast Asian History 18(2): 'Liu Yi's Surrender to the Ming and the Nature of Goryeo Missions to the Ming Dynasty' (accesson.kr/jnah/assets/pdf/57192/journal-18-2-137.pdf) - yalnız başlı",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "PDF indirildi ama metin çıkarılamadı (pdftotext/fitz/pypdf yok); yalnız bölüm başlıkları ve arama özetindeki 'Liu Yi 1371'de teslim oldu' cümlesi görüldü."
+}
+},
+{
+"devlet": "ming-hanedani",
+"ad": "Ming Hanedanı",
+"sinif": "KARA-ESKLAV",
+"f": "1382-01-06",
+"t": "1382-01-15",
+"km2": 13513.0,
+"merkez": [
+100.39,
+25.435
+],
+"uzaklik_km": 419.7,
+"kara_orani": 0.6,
+"kayit": 1,
+"gun": "1382-01-06",
+"yakin_ana": [
+105.182,
+26.224
+],
+"yakin_parca": [
+101.022,
+25.744
+],
+"sahipler": {
+"ming-hanedani": 3,
+"kuzey-yuan": 2
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S3-020",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-ERKEN",
+"neden": "Arama özetleri: Ming Yunnan'ı Nisan 1382'de fethetti (Qujing Aralık 1381); Dali'nin son kalesi Dengchuan Şubat 1383'te düştü; Duan'lar Yuan altında tusi olarak idare etti. 6-15 Ocak 1382'de Dali Ming'de değildir. Kaynaklar Wikipedia ve özet; oapen akademik bölümü ECONNRESET ile açılmadı, escholarship boş geldi.",
+"duzeltme": "Dali parçası Ming'e 1382 ilkbaharından (Duan teslimi/Dengchuan 1383) itibaren verilmeli; 1382-01-06..15 aralığında Ming parçası olmamalı.",
+"onceki_kaynak": "Ming conquest of Yunnan (Wikipedia, ipucu); oapen 9780429330780 ch.1 ve escholarship 69q75161 (okunamadı)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Akademik iki sayfa da açılamadı (ECONNRESET, boş içerik). Sonuç arama özetlerindeki tarihlere dayanıyor; çift teyit yok."
+}
+},
+{
+"devlet": "ming-hanedani",
+"ad": "Ming Hanedanı",
+"sinif": "DELIK",
+"f": "1644-04-25",
+"t": "1644-06-06",
+"km2": 33578.5,
+"merkez": [
+116.421,
+37.716
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1644-05-31",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S1-014",
+"onceki_hukum": {
+"sonuc": "DOGRULANAMADI",
+"alt": "DELIK-BELIRSIZ",
+"neden": "Özetlere göre Shun Pekin'i Nisan 1644'te aldı, Shanhaiguan'da Mayıs sonu yenildi; Shandong'un o günkü durumunu söyleyen sayfa bulunamadı. Wakeman 'The Shun Interregnum of 1644' (1981) bu iş için doğru kaynak ama metni erişilemedi. Çekişmeli alan (Shun/Ming memurları/Qing) beyanı muhtemel ama doğrulanmadı.",
+"duzeltme": "Wakeman 1981 ya da Will PDF (Collège de France) okunarak karar verilmeli; şimdilik beyanlı çekişmeli alan.",
+"onceki_kaynak": "Collège de France, P.-E. Will PDF (inen dosya metne çevrilemedi); WebSearch özetleri",
+"onceki_durum": "bulunamadi",
+"onceki_okuma_kaniti": "Will PDF'i indirildi ama metin çıkarılamadı; Shandong'a dair hiçbir cümle okunmadı."
+}
+}
+]

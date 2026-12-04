@@ -1,0 +1,656 @@
+[
+{
+"devlet": "almanya",
+"ad": "Kutsal Roma / Almanya",
+"sinif": "KARA-ESKLAV",
+"f": "1032-09-06",
+"t": "1251-04-30",
+"km2": 2216.0,
+"merkez": [
+4.669,
+43.574
+],
+"uzaklik_km": 332.1,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1098-01-01",
+"yakin_ana": [
+5.998,
+46.695
+],
+"yakin_parca": [
+4.678,
+43.848
+],
+"sahipler": {
+"almanya": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S1-029"
+},
+{
+"devlet": "almanya",
+"ad": "Kutsal Roma / Almanya",
+"sinif": "KARA-ESKLAV",
+"f": "1884-11-03",
+"t": "1914-09-17",
+"km2": 27819.4,
+"merkez": [
+141.845,
+-3.539
+],
+"uzaklik_km": 13376.6,
+"kara_orani": 0.6,
+"kayit": 3,
+"gun": "1914-08-03",
+"yakin_ana": [
+22.304,
+54.298
+],
+"yakin_parca": [
+140.995,
+-2.603
+],
+"sahipler": {
+"rusya": 1,
+"ingiliz-hindistani": 2
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S3-015"
+},
+{
+"devlet": "almanya",
+"ad": "Kutsal Roma / Almanya",
+"sinif": "KARA-ESKLAV",
+"f": "1884-11-03",
+"t": "1914-09-17",
+"km2": 18393.6,
+"merkez": [
+145.36,
+-5.212
+],
+"uzaklik_km": 14007.8,
+"kara_orani": 0.6,
+"kayit": 2,
+"gun": "1884-11-03",
+"yakin_ana": [
+22.304,
+54.298
+],
+"yakin_parca": [
+144.548,
+-5.095
+],
+"sahipler": {
+"siyam-chakri": 1,
+"ingiliz-hindistani": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S4-018"
+},
+{
+"devlet": "almanya",
+"ad": "Kutsal Roma / Almanya",
+"sinif": "KARA-ESKLAV",
+"f": "1884-11-03",
+"t": "1914-09-17",
+"km2": 4886.7,
+"merkez": [
+147.476,
+-6.465
+],
+"uzaklik_km": 14335.4,
+"kara_orani": 0.52,
+"kayit": 2,
+"gun": "1905-01-01",
+"yakin_ana": [
+22.304,
+54.298
+],
+"yakin_parca": [
+147.112,
+-6.323
+],
+"sahipler": {
+"siyam-chakri": 1,
+"ingiliz-hindistani": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S5-026"
+},
+{
+"devlet": "almanya",
+"ad": "Kutsal Roma / Almanya",
+"sinif": "KARA-ESKLAV",
+"f": "1890-07-01",
+"t": "1918-11-11",
+"km2": 2470.3,
+"merkez": [
+36.74,
+-2.662
+],
+"uzaklik_km": 6003.0,
+"kara_orani": 0.84,
+"kayit": 4,
+"gun": "1890-11-23",
+"yakin_ana": [
+19.402,
+49.845
+],
+"yakin_parca": [
+36.149,
+-2.207
+],
+"sahipler": {
+"sirbistan-kralligi": 1,
+"mehdi": 2
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S2-028"
+},
+{
+"devlet": "almanya",
+"ad": "Kutsal Roma / Almanya",
+"sinif": "KARA-ESKLAV",
+"f": "1899-10-12",
+"t": "1914-10-01",
+"km2": 358.2,
+"merkez": [
+134.579,
+7.502
+],
+"uzaklik_km": 11898.6,
+"kara_orani": 0.68,
+"kayit": 1,
+"gun": "1914-09-17",
+"yakin_ana": [
+22.305,
+54.298
+],
+"yakin_parca": [
+134.507,
+7.53
+],
+"sahipler": {
+"rusya": 1,
+"ingiliz-hindistani": 1,
+"amerikan-filipinleri": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-032"
+},
+{
+"devlet": "avusturya",
+"ad": "Avusturya (Habsburg)",
+"sinif": "KARA-ESKLAV",
+"f": "1707-01-01",
+"t": "1736-01-01",
+"km2": 4501.4,
+"merkez": [
+11.551,
+42.569
+],
+"uzaklik_km": 307.7,
+"kara_orani": 0.52,
+"kayit": 1,
+"gun": "1719-01-23",
+"yakin_ana": [
+13.597,
+45.296
+],
+"yakin_parca": [
+11.753,
+42.854
+],
+"sahipler": {
+"papalik": 2,
+"san-marino": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-026"
+},
+{
+"devlet": "babur-imparatorlugu",
+"ad": "Bâbürlü (Timurlu-Hint) İmparatorluğu",
+"sinif": "KARA-ESKLAV",
+"f": "1561-03-29",
+"t": "1803-09-11",
+"km2": 419722.0,
+"merkez": [
+74.26,
+22.154
+],
+"uzaklik_km": 55.5,
+"kara_orani": 1.0,
+"kayit": 13,
+"gun": "1632-06-24",
+"yakin_ana": [
+68.692,
+24.389
+],
+"yakin_parca": [
+68.814,
+24.43
+],
+"sahipler": {
+"racput": 2
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S2-002"
+},
+{
+"devlet": "babur-imparatorlugu",
+"ad": "Bâbürlü (Timurlu-Hint) İmparatorluğu",
+"sinif": "DELIK",
+"f": "1592-01-01",
+"t": "1615-02-05",
+"km2": 1193.6,
+"merkez": [
+68.397,
+25.01
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1601-01-01",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S2-031"
+},
+{
+"devlet": "babur-imparatorlugu",
+"ad": "Bâbürlü (Timurlu-Hint) İmparatorluğu",
+"sinif": "KARA-ESKLAV",
+"f": "1615-02-05",
+"t": "1617-01-01",
+"km2": 38687.6,
+"merkez": [
+67.578,
+25.129
+],
+"uzaklik_km": 440.6,
+"kara_orani": 0.6,
+"kayit": 1,
+"gun": "1615-02-05",
+"yakin_ana": [
+66.001,
+30.045
+],
+"yakin_parca": [
+67.199,
+26.205
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S4-013"
+},
+{
+"devlet": "babur-imparatorlugu",
+"ad": "Bâbürlü (Timurlu-Hint) İmparatorluğu",
+"sinif": "KARA-ESKLAV",
+"f": "1717-01-01",
+"t": "1722-01-01",
+"km2": 774073.6,
+"merkez": [
+77.847,
+19.431
+],
+"uzaklik_km": 67.1,
+"kara_orani": 1.0,
+"kayit": 2,
+"gun": "1717-01-01",
+"yakin_ana": [
+76.847,
+25.246
+],
+"yakin_parca": [
+76.46,
+24.752
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S2-001"
+},
+{
+"devlet": "babur-imparatorlugu",
+"ad": "Bâbürlü (Timurlu-Hint) İmparatorluğu",
+"sinif": "KARA-ESKLAV",
+"f": "1722-01-01",
+"t": "1724-10-11",
+"km2": 595759.8,
+"merkez": [
+74.015,
+30.792
+],
+"uzaklik_km": 76.6,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1722-01-01",
+"yakin_ana": [
+76.453,
+24.654
+],
+"yakin_parca": [
+76.847,
+25.246
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-001"
+},
+{
+"devlet": "babur-imparatorlugu",
+"ad": "Bâbürlü (Timurlu-Hint) İmparatorluğu",
+"sinif": "KARA-ESKLAV",
+"f": "1724-10-11",
+"t": "1751-05-17",
+"km2": 75793.0,
+"merkez": [
+85.981,
+21.098
+],
+"uzaklik_km": 803.1,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1738-01-01",
+"yakin_ana": [
+78.904,
+25.997
+],
+"yakin_parca": [
+85.346,
+21.803
+],
+"sahipler": {
+"kalacuri-ratnapura": 1,
+"babur-imparatorlugu": 2,
+"bundela-orcha": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S1-008"
+},
+{
+"devlet": "bati-roma",
+"ad": "Batı Roma İmparatorluğu",
+"sinif": "DELIK",
+"f": "0395-01-17",
+"t": "0476-09-04",
+"km2": 10023.3,
+"merkez": [
+-7.562,
+37.7
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "0476-08-28",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S1-023"
+},
+{
+"devlet": "bati-roma",
+"ad": "Batı Roma İmparatorluğu",
+"sinif": "DELIK",
+"f": "0395-01-17",
+"t": "0410-01-01",
+"km2": 5840.4,
+"merkez": [
+-1.157,
+51.753
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "0395-01-17",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S1-026"
+},
+{
+"devlet": "bati-roma",
+"ad": "Batı Roma İmparatorluğu",
+"sinif": "KARA-ESKLAV",
+"f": "0395-01-17",
+"t": "0476-09-04",
+"km2": 9614.0,
+"merkez": [
+16.216,
+38.838
+],
+"uzaklik_km": 121.8,
+"kara_orani": 0.8,
+"kayit": 2,
+"gun": "0401-01-01",
+"yakin_ana": [
+15.153,
+40.846
+],
+"yakin_parca": [
+15.773,
+39.852
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S2-023"
+},
+{
+"devlet": "bati-roma",
+"ad": "Batı Roma İmparatorluğu",
+"sinif": "DELIK",
+"f": "0395-01-17",
+"t": "0418-01-01",
+"km2": 16101.9,
+"merkez": [
+0.286,
+42.222
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "0401-01-01",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S3-019"
+},
+{
+"devlet": "bati-roma",
+"ad": "Batı Roma İmparatorluğu",
+"sinif": "DELIK",
+"f": "0395-01-17",
+"t": "0476-09-04",
+"km2": 18151.9,
+"merkez": [
+-3.69,
+40.753
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "0401-01-01",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S5-018"
+},
+{
+"devlet": "bati-roma",
+"ad": "Batı Roma İmparatorluğu",
+"sinif": "DELIK",
+"f": "0395-01-17",
+"t": "0409-01-01",
+"km2": 11493.9,
+"merkez": [
+-7.735,
+42.23
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "0401-01-01",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S5-021"
+},
+{
+"devlet": "bati-roma",
+"ad": "Batı Roma İmparatorluğu",
+"sinif": "DELIK",
+"f": "0395-01-17",
+"t": "0476-09-04",
+"km2": 11262.8,
+"merkez": [
+3.015,
+49.152
+],
+"uzaklik_km": 1000000000.0,
+"kara_orani": 1.0,
+"kayit": 3,
+"gun": "0464-10-01",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S7-021"
+},
+{
+"devlet": "bati-roma",
+"ad": "Batı Roma İmparatorluğu",
+"sinif": "KARA-ESKLAV",
+"f": "0395-01-17",
+"t": "0433-01-01",
+"km2": 8240.7,
+"merkez": [
+17.637,
+47.369
+],
+"uzaklik_km": 123.0,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "0429-05-01",
+"yakin_ana": [
+15.355,
+47.251
+],
+"yakin_parca": [
+16.945,
+47.499
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S7-024"
+},
+{
+"devlet": "bati-roma",
+"ad": "Batı Roma İmparatorluğu",
+"sinif": "KARA-ESKLAV",
+"f": "0395-01-17",
+"t": "0476-09-04",
+"km2": 1212.9,
+"merkez": [
+11.901,
+42.312
+],
+"uzaklik_km": 26.6,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "0401-01-01",
+"yakin_ana": [
+12.297,
+42.054
+],
+"yakin_parca": [
+12.104,
+42.247
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-030"
+},
+{
+"devlet": "bizans",
+"ad": "Bizans",
+"sinif": "KARA-ESKLAV",
+"f": "0395-01-17",
+"t": "0638-01-01",
+"km2": 518.8,
+"merkez": [
+35.345,
+31.72
+],
+"uzaklik_km": 403.6,
+"kara_orani": 0.88,
+"kayit": 2,
+"gun": "0637-02-02",
+"yakin_ana": [
+32.932,
+28.554
+],
+"yakin_parca": [
+35.247,
+31.596
+],
+"sahipler": {
+"bizans": 3
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S2-032"
+}
+]

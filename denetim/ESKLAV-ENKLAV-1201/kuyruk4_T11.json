@@ -1,0 +1,324 @@
+[
+{
+"devlet": "roma-imp",
+"ad": "Roma İmparatorluğu (Prinkipat-Dominat, birleşik)",
+"sinif": "DELIK",
+"f": "-0014-01-01",
+"t": "0395-01-17",
+"km2": 7951.7,
+"merkez": [
+5.376,
+47.227
+],
+"uzaklik_km": 1000000000.0,
+"kara_orani": 1.0,
+"kayit": 2,
+"gun": "0355-01-01",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S1-025",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "355'te Vesontio Roma Galyası içindeydi; Alemanni akınları olsa da Roma. Sayfa Besançon'u anmıyor, genel bilgi.",
+"duzeltme": "Delik Roma'ya boyanmalı."
+}
+},
+{
+"devlet": "roma-imp",
+"ad": "Roma İmparatorluğu (Prinkipat-Dominat, birleşik)",
+"sinif": "KARA-ESKLAV",
+"f": "-0014-01-01",
+"t": "0395-01-17",
+"km2": 1201.8,
+"merkez": [
+11.9,
+42.313
+],
+"uzaklik_km": 26.6,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "0356-01-01",
+"yakin_ana": [
+12.297,
+42.054
+],
+"yakin_parca": [
+12.104,
+42.247
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S1-031",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Roma'nın çekirdek İtalya'sı; 356'da Roma'dan 26 km'de boşluk olamaz. Genel bilgi.",
+"duzeltme": "Roma-Viterbo koridoru Roma'ya boyanmalı."
+}
+},
+{
+"devlet": "roma-imp",
+"ad": "Roma İmparatorluğu (Prinkipat-Dominat, birleşik)",
+"sinif": "KARA-ESKLAV",
+"f": "-0014-01-01",
+"t": "0395-01-17",
+"km2": 9490.7,
+"merkez": [
+16.212,
+38.84
+],
+"uzaklik_km": 121.8,
+"kara_orani": 0.8,
+"kayit": 2,
+"gun": "0043-01-01",
+"yakin_ana": [
+15.153,
+40.846
+],
+"yakin_parca": [
+15.773,
+39.852
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S5-023",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "43'te Bruttium Roma İtalya'sıydı; gövde ile Kalabriya arası sahipsiz olamaz. Genel bilgi.",
+"duzeltme": "Kampanya-Bruttium koridoru Roma'ya boyanmalı."
+}
+},
+{
+"devlet": "roma-imp",
+"ad": "Roma İmparatorluğu (Prinkipat-Dominat, birleşik)",
+"sinif": "DELIK",
+"f": "-0014-01-01",
+"t": "0395-01-17",
+"km2": 30635.7,
+"merkez": [
+16.833,
+45.149
+],
+"uzaklik_km": 1000000000.0,
+"kara_orani": 1.0,
+"kayit": 3,
+"gun": "0001-01-01",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S8-014",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "Sava vadisi (Siscia) 4. yy'da Roma'nın Pannonia Savia eyaleti; sahipsiz delik olamaz. Genel bilgi + arama özeti.",
+"duzeltme": "Siscia/Sava çevresine Roma yerleşimi (Siscia, Sirmium hattı) eklenmeli ya da komşu petekler Roma'ya boyanmalı"
+}
+},
+{
+"devlet": "roma-imp",
+"ad": "Roma İmparatorluğu (Prinkipat-Dominat, birleşik)",
+"sinif": "KARA-ESKLAV",
+"f": "-0014-01-01",
+"t": "0395-01-17",
+"km2": 2619.0,
+"merkez": [
+37.352,
+36.196
+],
+"uzaklik_km": 1865.7,
+"kara_orani": 0.76,
+"kayit": 2,
+"gun": "0356-01-01",
+"yakin_ana": [
+29.054,
+41.047
+],
+"yakin_parca": [
+36.846,
+36.253
+],
+"sahipler": {
+"roma-imp": 4
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-027",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "356'da Anadolu'nun tamamı (Asya, Pontus, Doğu diocese'leri) Roma elindeydi; parça gerçek (Antakya/Kilikya) ama ana gövdeyle arası sahipsiz değil, Roma'nın.",
+"duzeltme": "Anadolu iç koridoruna Roma yerleşim/dönemleri eklenmeli (Ankara, Konya, Kayseri, Tarsus hattı)"
+}
+},
+{
+"devlet": "roma-imp",
+"ad": "Roma İmparatorluğu (Prinkipat-Dominat, birleşik)",
+"sinif": "KARA-ESKLAV",
+"f": "0017-01-01",
+"t": "0395-01-17",
+"km2": 312947.9,
+"merkez": [
+31.546,
+39.023
+],
+"uzaklik_km": 200.5,
+"kara_orani": 0.72,
+"kayit": 2,
+"gun": "0355-01-01",
+"yakin_ana": [
+26.381,
+40.156
+],
+"yakin_parca": [
+26.395,
+40.163
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S6-002",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "355'te Frigya, Galatia, Pisidia, Bithynia Roma eyaletleridir (Diocese of Asia 314'te kurulmuş); 200 km'lik sahipsiz aralık atlas eksiğidir.",
+"duzeltme": "Çanakkale-Marmara-Eskişehir hattına Roma yerleşimi/dönemi eklenmeli"
+}
+},
+{
+"devlet": "roma-imp",
+"ad": "Roma İmparatorluğu (Prinkipat-Dominat, birleşik)",
+"sinif": "DELIK",
+"f": "0043-01-01",
+"t": "0395-01-17",
+"km2": 49523.5,
+"merkez": [
+30.699,
+38.546
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "0356-01-01",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S1-012",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "356'da bu bölge Diocese of Asia içinde Phrygia Salutaris ve Pisidia eyaletleri, yani Roma; delik atlas eksiği.",
+"duzeltme": "Bölgeye Roma yerleşimi (Synnada, Apameia, Antiocheia Pisidia) eklenmeli"
+}
+},
+{
+"devlet": "roma-imp",
+"ad": "Roma İmparatorluğu (Prinkipat-Dominat, birleşik)",
+"sinif": "DELIK",
+"f": "0043-01-01",
+"t": "0395-01-17",
+"km2": 5848.6,
+"merkez": [
+-1.157,
+51.752
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "0356-01-01",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S8-025",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "4. yy Oxfordshire Roma yönetiminde: Alchester ve Dorchester-on-Thames kasabaları, Oxford çömlek endüstrisi (3.-4. yy). Delik atlas eksiği.",
+"duzeltme": "Oxford/Dorchester-on-Thames'e Roma yerleşimi eklenmeli"
+}
+},
+{
+"devlet": "roma-imp",
+"ad": "Roma İmparatorluğu (Prinkipat-Dominat, birleşik)",
+"sinif": "DELIK",
+"f": "0201-01-01",
+"t": "0395-01-17",
+"km2": 4918.5,
+"merkez": [
+3.072,
+48.871
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "0356-01-01",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S4-026",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "356'da Gallia Belgica'nın parçası; Soissons (Augusta Suessionum) Roma şehri, Roma 486'ya dek (Syagrius) tuttu. Delik atlas eksiği.",
+"duzeltme": "Soissons ve çevresine Roma yerleşimi eklenmeli"
+}
+},
+{
+"devlet": "rusya",
+"ad": "Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1555-01-01",
+"t": "1574-01-01",
+"km2": 87718.0,
+"merkez": [
+58.499,
+56.098
+],
+"uzaklik_km": 44.1,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1558-07-01",
+"yakin_ana": [
+57.452,
+57.995
+],
+"yakin_parca": [
+57.598,
+57.605
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S4-006",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "1558'de Ivan IV Stroganovlara Kama ve Çusovaya boylarını verdi; Perm ülkesi zaten Moskova'ya bağlıydı. 44 km'lik sahipsiz koridor atlas eksiği.",
+"duzeltme": "Vyatka-Kama-Perm hattına Rusya yerleşimleri/dönemi eklenmeli"
+}
+}
+]

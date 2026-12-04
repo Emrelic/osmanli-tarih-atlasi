@@ -1,0 +1,260 @@
+[
+{
+"devlet": "rusya",
+"ad": "Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1596-01-01",
+"t": "1598-08-20",
+"km2": 95484.5,
+"merkez": [
+81.469,
+58.296
+],
+"uzaklik_km": 684.2,
+"kara_orani": 0.6,
+"kayit": 1,
+"gun": "1598-01-01",
+"yakin_ana": [
+67.933,
+61.78
+],
+"yakin_parca": [
+78.224,
+58.377
+],
+"sahipler": {
+"rusya": 2
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S7-005",
+"onceki_hukum": {
+"sonuc": "DOGRULANAMADI",
+"alt": "PARCA-BELIRSIZ-NARIM-TARIHI-TEYITSIZ",
+"neden": "Narım ostroğunun kuruluşu (1596 ya da 1598) yalnız arama özetlerinde (Wikipedia kökenli, ikincil) göründü; akademik sayfada okunamadı. TDV Küçüm Han: Ruslar 1595'te Baraba bozkırına girdi ve Küçüm'ün topraklarını aldı, 20 Ağustos 1598'de Küçüm'ü Novosibirsk yakınında yendi (atlas kaydının 1598-08-20 bitişi bununla örtüşüyor). Ketsk ostroğu ~1602 (cyberleninka). 1596-1598'de Orta Ob'da Rus varlığının ne kadarının fiilî olduğu doğrulanamadı; koridor (Sürgüt-Narım) kısmen yerli/Küçüm elindeydi.",
+"duzeltme": "Narım için akademik tarih bulunana kadar değişiklik önerilmez; parça 1598-08-20 sonrası (Küçüm yenilgisi) için sağlam, 1596-1598 için teyitsiz",
+"onceki_kaynak": "TDV KÜÇÜM HAN https://islamansiklopedisi.org.tr/kucum-han (okundu); cyberleninka Yeniseysky uyezd makalesi (okundu, Ketsk ~1602); Narım 1596/1598 için arama özeti (okunmadı, akademik sayfa çıkmadı); a",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "TDV Küçüm Han: 1595'te Rus kuvvetleri Baraba'ya girip Küçüm'ün topraklarını aldı; 4 Ağustos 1598'de Tara'dan harekât, 20 Ağustos'ta Küçüm Novosibirsk yakınında yenildi. Narım'ın kuruluş yılı bu sayfada yok. https://archaeology.nsc.ru/en/publications/jr-aeae-en/23-51-2/annot-13/ Narım ve Ketsk uyezdlerinin 17. yy sonu haritasını anıyor, kuruluş tarihi vermiyor."
+}
+},
+{
+"devlet": "rusya",
+"ad": "Rusya",
+"sinif": "DELIK",
+"f": "1598-08-20",
+"t": "1637-01-01",
+"km2": 324.2,
+"merkez": [
+70.643,
+59.51
+],
+"uzaklik_km": 1000000000.0,
+"kara_orani": 1.0,
+"kayit": 2,
+"gun": "1636-04-27",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S1-033",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "Cyberleninka makalesi Sürgüt'ten (1594) Kazakların Ob ve kollarındaki Hanty gruplarından yasak topladığını gösteriyor; Tobolsk 1586'dan beri Rus. 324 km2'lik delik büyük olasılıkla Rus-yasak bölgesinde. Ancak bu koordinatın tam hangi Rus ostroğuna bağlı olduğu sayfalarda gösterilmedi; yani hüküm genel çerçeveye dayanır.",
+"duzeltme": "Komşu petekler Rusya'ya boyanmalı ya da Tobolsk/Sürgüt/Berezov çevresine yerleşim eklenmeli",
+"onceki_kaynak": "cyberleninka Yeniseysky uyezd makalesi (okundu); TDV KÜÇÜM HAN (okundu)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Cyberleninka: Sürgüt'ten Kazaklar doğuya itip Ob ve kollarında Ostyaklardan yasak topluyor. TDV Küçüm Han: Tobolsk ve Tümen 1586'da kuruldu. Sayfalar 70,6D 59,5K noktasını anmıyor."
+}
+},
+{
+"devlet": "rusya",
+"ad": "Rusya",
+"sinif": "DELIK",
+"f": "1598-08-20",
+"t": "1723-11-18",
+"km2": 24771.3,
+"merkez": [
+60.592,
+56.619
+],
+"uzaklik_km": 1000000000.0,
+"kara_orani": 1.0,
+"kayit": 3,
+"gun": "1723-09-23",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S3-016",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "DELIK-ATLAS-EKSIGI",
+"neden": "Bölge 1581'de Stroganov Perm'inin hemen doğusunda ve 1598'de Verhoturye ostroğuyla (arama özeti) Rus nüfuz alanındaydı; Yekaterinburg'un kuruluş günü 18 Kasım 1723 (Moscow Times / arama özetleri, ikincil, okundu sayılmaz), atlas deliğinin bitişi (1723-11-18) bununla örtüşüyor. Sorgu günü 1723-09-23 kuruluştan önce, ama Uktus fabrikası (1702) ve Ural maden ağı da Rus idaresindeydi (arama özeti, okunmadı). Akademik sayfadan okunmuş kanıt yok.",
+"duzeltme": "Orta Ural'a Rusya yerleşimi (Verhoturye 1598, Kungur, Nevyansk, Uktus) eklenmeli; delik 1723'e kadar sahipsiz bırakılmamalı. Akademik teyit gerekir",
+"onceki_kaynak": "TDV SİBİR HANLIĞI (Stroganov Perm toprağı, okundu); Brumfield Persée s.317 (kısmen okundu); Moscow Times 'A short history of Yekaterinburg' ve Verhoturye 1598 için arama özetleri (akademik değil, okun",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "TDV Sibir Hanlığı: 1581'de Perm'in büyük toprak sahibi Stroganovlar Sibir'e sefer çıkardı. Yekaterinburg 1723, Verhoturye 1598, Uktus 1702 tarihleri yalnız arama sonuç özetlerinde gördüm, kaynak sayfayı akademik olarak okumadım."
+}
+},
+{
+"devlet": "rusya",
+"ad": "Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1631-01-01",
+"t": "1648-01-01",
+"km2": 53500.3,
+"merkez": [
+110.267,
+52.947
+],
+"uzaklik_km": 1244.7,
+"kara_orani": 0.52,
+"kayit": 1,
+"gun": "1631-01-01",
+"yakin_ana": [
+89.355,
+53.65
+],
+"yakin_parca": [
+107.982,
+52.812
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S4-011",
+"onceki_hukum": {
+"sonuc": "ATLAS-HATASI",
+"alt": "PARCA-YOK-1631-ERKEN",
+"neden": "Arama özetleri: Baykal'a ilk ulaşan Kurbat İvanov 1643; Barguzin ostroğu 1648; Nerçinsk 1658 (cyberleninka Nerçinsk uyezdini 1658'e koyuyor, okundu). 1631'de Transbaykalya'da Rus ostroğu yok; Bratsk bile 1631 (Baykal'ın batısı). Parça 1631'de erken, en erken 1640'ların sonu. Akademik sayfadan Transbaykalya için doğrudan okuma yapılamadı; hüküm ikincil özetlere ve cyberleninka'daki uyezd tarihine dayanır.",
+"duzeltme": "Parça başlangıcı 1648 civarına (Barguzin) ya da daha geç (Nerçinsk 1658) kaydırılmalı; akademik teyit gerekir",
+"onceki_kaynak": "cyberleninka Yeniseysky uyezd makalesi (Nerçinsk 1658, okundu); Kurbat İvanov 1643 / Barguzin 1648 için arama özetleri (Wikipedia kökenli, okunmadı); Aoyama J. Int. Politics, Economics and Communicati",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Cyberleninka: Nerçinsk uyezdi 1658'de, Irkutsk 1682'de Yeniseysk uyezdinden ayrıldı. Baykal ve Barguzin tarihlerini yalnız arama özetinde gördüm; sayfaları akademik olarak okumadım."
+}
+},
+{
+"devlet": "rusya",
+"ad": "Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1638-01-01",
+"t": "1917-03-15",
+"km2": 67888.1,
+"merkez": [
+133.462,
+67.585
+],
+"uzaklik_km": 2653.0,
+"kara_orani": 0.56,
+"kayit": 1,
+"gun": "1858-01-01",
+"yakin_ana": [
+125.546,
+63.778
+],
+"yakin_parca": [
+129.904,
+67.472
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-008",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Postnik Ivanov 1637-38'de Lena kolundan Verhoyansk sıradağlarını aşıp Yana'ya, oradan İndigirka'ya geçti (Springer Eastern Arctic Seas Encyclopedia özeti; arama özeti, tam metin açılamadı, 303 giriş yönlendirmesi); Verhoyansk ostrogu 1638 bilgisi yalnız Vikipedi'de çıktı (sayılmaz). 1858'de Yakutya Rus idaresinde bir bölgedir (TDV Yakutlar: Yakut toprağı Rus kolonisi, 1638'den Yakutsk bölgesi); yani 1858 sorgu gününde Yakutsk ile Yana arasındaki koridorun sahipsiz olması atlas eksiğidir.",
+"duzeltme": "Yakutsk-Lena-Verhoyansk koridoruna Rusya yerleşimi/petek eklenmeli; parça f 1638 makul.",
+"onceki_kaynak": "TDV 'Yakutlar' https://islamansiklopedisi.org.tr/yakutlar ; Springer, Eastern Arctic Seas Encyclopedia, Postnik Ivanov girişi (yalnız arama özeti; 10.1007/978-3-319-24237-8_228)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "https://islamansiklopedisi.org.tr/yakutlar okundu: Yakutsk bölgesi 1638'de kuruldu, Yakut toprağı Rus kolonisi oldu; ancak maddede Verhoyansk/Yana yok. Springer girişi paywall yönlendirmesi verdi, okunamadı. Yana'ya özel hakemli kaynak okunamadığından durum ozet."
+}
+},
+{
+"devlet": "rusya",
+"ad": "Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1641-01-01",
+"t": "1917-03-15",
+"km2": 32649.7,
+"merkez": [
+106.77,
+53.888
+],
+"uzaklik_km": 478.0,
+"kara_orani": 1.0,
+"kayit": 2,
+"gun": "1641-01-01",
+"yakin_ana": [
+98.605,
+56.198
+],
+"yakin_parca": [
+104.895,
+53.852
+],
+"sahipler": {
+"rusya": 5
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S5-014",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Arama sonuçları (yalnız Vikipedi 'Baikalia', 'Kurbat Ivanov' ve RGO popüler yazısı; sayılmaz): Bratsk ostrogu 1631, Verholensk 1641, Kurbat Ivanov 1643'te Baykal'a ilk Rus olarak ulaştı, Barguzin ostrogu 1648. 106.8E 53.9N Selenga bölgesidir; 1641'de bölgede Rus varlığı bulunamadı, parça f=1641 büyük olasılıkla erken (1643'ten önce Baykal bile görülmemiş). Koridor (Bratsk-İlimsk-Baykal) Rus yönetimindeki bir yoldu. Hakemli kaynak okunamadı.",
+"duzeltme": "Parça f ~1648 (Barguzin) ve sonrasına kaydırılmalı; Lena-Baykal koridoruna Bratsk/İlimsk/Verholensk yerleşimi eklenmeli.",
+"onceki_kaynak": "WebSearch sonucu: https://www.rgo.ru/en/article/lake-baikal-was-discovered-374-years-ago ; Vikipedi 'Baikalia' (ipucu, dayanak değil); Lincoln, The Conquest of a Continent (Cornell 2007) anıldı ama ok",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Akademik bir sayfa açılamadı; yalnız arama özeti: Kurbat Ivanov 1643'te Verholensk ostrogundan Baykal'a gitti. TDV 'Yakutlar' Baykal'dan söz etmez. Bu yüzden durum ozet, kesin hüküm yok."
+}
+},
+{
+"devlet": "rusya",
+"ad": "Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1651-01-01",
+"t": "1689-09-06",
+"km2": 54944.2,
+"merkez": [
+124.342,
+53.663
+],
+"uzaklik_km": 645.8,
+"kara_orani": 0.88,
+"kayit": 1,
+"gun": "1653-01-01",
+"yakin_ana": [
+118.655,
+52.402
+],
+"yakin_parca": [
+121.876,
+53.573
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-010",
+"onceki_hukum": {
+"sonuc": "KISMEN",
+"alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+"neden": "Albazin Khabarov tarafından 1649'da ele geçirildi (Harvard sayfası) ve 1689 Nerchinsk ile terk edildi; t=1689-09-06 anlaşmayla uyumlu. Ancak EBSCO özetine göre Albazin karakolu 1665'te kuruldu, yani 1651-65 arasında kalıcı varlık kesintili; f=1651 ve sürekli gösterim kısmen sorunlu. Koridor (Transbaykal, Nerchinsk 1658 EBSCO) 1653 sorgu gününde belki henüz Rus değildi; kesin kaynak okunamadı.",
+"duzeltme": "Parça kesintili tutulmalı (~1651-58, 1665-89 ayrımı doğrulanmalı); koridor ancak Nerchinsk sonrası Rusya'ya eklenir.",
+"onceki_kaynak": "https://russiaglobal.omeka.fas.harvard.edu/items/show/18 (Harvard) ; EBSCO Research Starter (ozet) ; dergipark.org.tr/tr/download/article-file/3436086 (Albazin makalesi, PDF metni okunamadı)",
+"onceki_durum": "ozet",
+"onceki_okuma_kaniti": "Harvard sayfası okundu: Albazin 1649, yıkım 1689. DergiPark PDF'i (Amur/Albazin makalesi) sıkıştırılmış akışlı PDF olarak geldi, metin çıkarılamadı (okunamadi). Nerchinsk kuruluş yılı sayfada yok. Bu yüzden durum ozet."
+}
+}
+]
