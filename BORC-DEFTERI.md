@@ -81,6 +81,8 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 | A-HAVVA-1204b | 04.12 | HAVVA 4 KASIM | **#206 Opus ister; HAVVA eski ağaç temizliği** | (1) #206 oturumu `/model opus` + "devam" bekliyor. (2) HAVVA'da 4 `Temp\atlas-push-*` artığı ve çok sayıda eski koşu/ölçüm ağacı duruyor; silme onayı Emre'de (commit'siz dosyaların yedeği `havva-artik-yedek-1204` 2ad8c6173; üretilmiş veri/paket farkları yedeklenmedi). | AÇIK — Emre |
 | A-HAVVA-1204c | 04.12 | HAVVA 4 KASIM (tarama ajanı) | **GitHub token sohbete düz metin yapıştırılmış** ("Uzak bilgisayar komutları" oturumunun kaydı; ajan raporu, ayrıca doğrulanmadı) | Yenilenmediyse token'ı iptal edip yenilemek gerekir. | AÇIK — Emre |
 | A-HAVVA-1204d | 04.12 | HAVVA 4 KASIM (tarama ajanı) | **Cevapsız eski sorular** | (1) 1453-1479 Limni/Bozbaba/İmroz zinciri ve Girit 1840/1841 TDV'ye göre düzeltilsin mi (sonradan yapıldı mı ölçülmedi); (2) devlet seçici gerçek ekranda doğrulaması (düşük öncelik). | AÇIK |
+| A-HAVVA-1204e | 05.12 | HAVVA 4 KASIM | **Kronoloji kalanı: Emre kararları** | (1) Kafkasya'da Rus dönemi başı 1878-03-03 / 07-13; (2) Sofya/Üsküp 1001 (TDV) / 1018; (3) Granada, Kandiye, Kraków 1846 gün çelişkileri; (4) Mersin 1920 modeli; (5) kaynaksız 56 yer/başlık genişletmesi toplu kabul mü. Rapor `denetim/HAVVA-KRONOLOJI-KALAN-1204.md` (dal havva-kronoloji-kalan-1204). | AÇIK |
+| A-HAVVA-1204f | 05.12 | HAVVA 4 KASIM | **#173: iki yeni boya ve eski dallar** | `dunbuli-tebriz-hoy`, `azad-han` boyaları motor dosyası (renkler.py) ister; kaynaklı taslak `denetim/HAVVA-UMIT-DEVIR-1204.md`. `postit-173-zend`/`-a` silinsin mi. | AÇIK |
 
 ## B. KAYNAK / ERİŞİM ENGELİ (bulunamadı · okunamadı · paywall · şifre · hata)
 
@@ -228,6 +230,11 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 | C-UMIT-1204-5 | 04.12 | UMIT 4 | YARIM: umit19_*.tsv (4 dosya, 19.11 araştırma notları, işlenip işlenmediği ölçülmedi) denetim/umit-devir-1204/ altına alındı | araştırma makinesi | YARIM |
 | C-UMIT-1204-6 | 04.12 | UMIT 4 | #173: Âzâd Han ve Dünbülî Tebriz künyeleri yazılmadı; origin postit-173-a / postit-173-zend silinsin mi | KASA / Emre | AÇIK |
 | C-UMIT-1204-7 | 04.12 | UMIT 4 | UMIT'te atlas worktree'leri ve 2 bozuk geçici atlas-push-* worktree'si duruyor; silme onayı istenmedi/verilmedi | Emre | AÇIK |
+| C-HAVVA-1205a | 05.12 | HAVVA 4 KASIM | **KASA kapısını bekleyen HAVVA dalları** (hiçbirinde denetle/paketle/damga koşmadı) | havva-partiB-ceviri-1204 fc4a22cb2 (taban kasa-partiB-tam; güncel main ile deneme birleştirmesi BORC + paket_kunye + index.html + üretilmiş sayfalarda çatıştı) · havva-bosluk-bizans-1204 384afc620 (Sakız atlandı, main'de çözülü) · havva-101-petek-1204 763ee0dcc (tarayıcıda sınanmadı) · havva-kronoloji-kalan-1204 0dffeec3b · havva-arayuz-ceviri-1204 f18b9f4e2 · havva-umit-devir-1204 f4e9e1c72 · havva-ceviri-bs a7c1ee960 / hy 5267e8869 / ka e344b6a84 / ku d92e2b329 / sq 11187d421 (taban ceviri-*-1126; ceviri_dizin yeniden üretilmeli). | KASA | AÇIK |
+| C-HAVVA-1205b | 05.12 | HAVVA 4 KASIM | **Kronoloji kalanı 142 açık kayıt** (çapraz sorgu 39, Değişmez 2 taraması 103); Kırım/Kefe, Ukrayna (Ebedî Barış) açık; Teselya incelenmedi; Musul/Çankırı/Kordofan TDV 403 yüzünden dal atfıyla uygulandı, yeniden açılmadı. | Kaynaklı tur | AÇIK |
+| C-HAVVA-1205c | 05.12 | HAVVA 4 KASIM | **UMIT notları:** 2s_belirsiz 36 açık; 2t_lab 9 açık; üçlü 17 karar/araştırma; Mehdî/Kordofan 1882-09 ↔ Ubeyyid maddesi 1883-01-19 (TDV sudan ↔ muhammed-ahmed-el-mehdi, hakem gerek). | Kaynaklı tur | AÇIK |
+| C-HAVVA-1205d | 05.12 | HAVVA 4 KASIM | **5 yeni dil:** teyitsiz bulgular ve 'tek kural' isteyenler uygulanmadı (ku 10, sq 10, bs 3/9/10); dil başına 392 bayat + 50 eksik (UMIT raporu, yeniden ölçülmedi). | Çeviri turu | AÇIK |
+| C-HAVVA-1205e | 05.12 | HAVVA 4 KASIM | **Başlanmayan:** #132 (Emre 10.11 'derin araştır'), #208–#213 (post-it oturumu gerekir), #207 (Opus), olay/tablo-1016 A1 aracı, #187/#188/#198 (EMRELİC bıraktı). #175 motor yaması Mac'e ait. #133'ün Venedik günleri main verisinde görülüyor. | Post-it oturumu / koordinatör | AÇIK |
 
 ## D. HATA VEREN · YAPILAMAYAN · ŞÜPHELİ/TEYİTSİZ
 
