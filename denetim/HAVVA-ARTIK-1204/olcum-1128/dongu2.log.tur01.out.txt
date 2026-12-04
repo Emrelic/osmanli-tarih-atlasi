@@ -1,0 +1,2 @@
+29.11 12:45:05 olcum_kos PID 19668 ? ba?la simdi ? son 2026-12-02T08:00 ? motor C:\atlas-olcum-1128\arac\uret_petek.py
+29.11 12:45:05 ?N DENET?M: --ortam MOTOR_DOLGU_ONBELLEK MOTOR_ ile ba?l?yor (tuzu de?i?tirir) ? BA?LATILMADI

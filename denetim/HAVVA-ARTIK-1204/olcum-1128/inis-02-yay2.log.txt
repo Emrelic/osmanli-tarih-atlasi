@@ -1,0 +1,62 @@
+30.11 03:20:22 GRUP yay2 BAŞLADI (kök C:/atlas-inis-1130)
+30.11 03:20:22 ▶ py arac/kodla.py yay data/donemler.js data donem
+hedef: donem  (donemler.js → donem_parcalar.js + donemler_ust.js)
+girdi 46.1 MB · halka 6431 · nokta 3070113 · sha 18040c5088a8  (9 sn)
+  ⚠️ önek küresel TANIMLIYOR (PETEKLER, SERBEST, SERBEST_U) → donemler_on.js yazıldı
+     🔴 index.html'e ŞU SATIR GEREKLİ: <script src="data/donemler_on.js?v=rNNNN"></script>
+  yazıldı: donem_parcalar.js 8.65 MB · donemler_ust.js 0.93 MB  (toplam 9.58 MB)
+  → DİSKTEN gidiş-dönüş sınavı
+
+  ✅ SINAV GEÇTİ — yazılan dosyalardan kurulan metin ÖZGÜNLE BİREBİR.
+  46.1 MB → 9.58 MB   ×0.208
+  → katman 1 yenileniyor (on-dilim-donem)
+açılış günü 1281-01-01 · dönem 578, etkin 1 · halka 1/6431 (0.02%) · nokta 53
+  donem_parca_on.js 0.6 KB   (tam havuz 8.65 MB)
+  gidiş-dönüş: ✓ BİREBİR  (4 sn)
+  → zaman dilimli parçalar yenileniyor (dilim-yaz donem)
+dilim donem: halka 6431 (kullanılan 6431) · parça 97 · eski parça silindi 4 · 0 sn
+  ✓ dilim sına donem: 97 parça · 6431/6431 halka BİREBİR · 40 tarih kapsandı
+  ✓  kodlama kapısı: devlet_parcalar.js + devlet_harita_ust.js → özgün metin, sha256 424c0b862f29 ✓ · 3 küresel eksiksiz
+  ✓  katman 1: devlet_parca_on.js havuzla AYNI damga (424c0b862f29)
+  ✓  dilim: 377 parça havuzla AYNI damga (424c0b862f29)
+  ✓  kodlama kapısı: donem_parcalar.js + donemler_ust.js → özgün metin, sha256 18040c5088a8 ✓ · 8 küresel eksiksiz
+  ✓  katman 1: donem_parca_on.js havuzla AYNI damga (18040c5088a8)
+  ✓  dilim: 97 parça havuzla AYNI damga (18040c5088a8)
+  ✓  kodlama kapısı: petek_govde_parca.js + petek_govde_ust.js → özgün metin, sha256 c576df601eae ✓ · 2 küresel eksiksiz
+  ✓  kodlama kapısı: ufuk_bant_parcalar.js + ufuk_bantlari_ust.js → özgün metin, sha256 49d6b3682697 ✓ · 3 küresel eksiksiz
+  süre 244 sn
+30.11 03:24:26 ◀ çıkış 0 · py arac/kodla.py yay data/donemler.js data donem
+30.11 03:24:26 ▶ py arac/kodla.py on-dilim-donem data
+açılış günü 1281-01-01 · dönem 578, etkin 1 · halka 1/6431 (0.02%) · nokta 53
+  donem_parca_on.js 0.6 KB   (tam havuz 8.65 MB)
+  gidiş-dönüş: ✓ BİREBİR  (3 sn)
+30.11 03:24:30 ◀ çıkış 0 · py arac/kodla.py on-dilim-donem data
+30.11 03:24:30 ▶ py arac/kodla.py on-dilim data
+açılış günü 1281-01-01 · dönem 11384, etkin 522 · halka 5133/157374 (3.3%) · nokta 205090
+  devlet_parca_on.js 0.65 MB   (tam havuz 71.96 MB)
+  gidiş-dönüş: ✓ BİREBİR  (38 sn)
+30.11 03:25:10 ◀ çıkış 0 · py arac/kodla.py on-dilim data
+30.11 03:25:10 ▶ py arac/kodla.py yay data/petek_govde.js data govde
+hedef: govde  (petek_govde.js → petek_govde_parca.js + petek_govde_ust.js)
+girdi 11.8 MB · halka 15015 · nokta 748883 · sha 7d243c325fb0  (3 sn)
+  yazıldı: petek_govde_parca.js 2.19 MB · petek_govde_ust.js 0.09 MB  (toplam 2.29 MB)
+  → DİSKTEN gidiş-dönüş sınavı
+
+  ✅ SINAV GEÇTİ — yazılan dosyalardan kurulan metin ÖZGÜNLE BİREBİR.
+  11.8 MB → 2.29 MB   ×0.194
+  ✓  kodlama kapısı: devlet_parcalar.js + devlet_harita_ust.js → özgün metin, sha256 424c0b862f29 ✓ · 3 küresel eksiksiz
+  ✓  katman 1: devlet_parca_on.js havuzla AYNI damga (424c0b862f29)
+  ✓  dilim: 377 parça havuzla AYNI damga (424c0b862f29)
+  ✓  kodlama kapısı: donem_parcalar.js + donemler_ust.js → özgün metin, sha256 18040c5088a8 ✓ · 8 küresel eksiksiz
+  ✓  katman 1: donem_parca_on.js havuzla AYNI damga (18040c5088a8)
+  ✓  dilim: 97 parça havuzla AYNI damga (18040c5088a8)
+  ✓  kodlama kapısı: petek_govde_parca.js + petek_govde_ust.js → özgün metin, sha256 7d243c325fb0 ✓ · 2 küresel eksiksiz
+  ✓  kodlama kapısı: ufuk_bant_parcalar.js + ufuk_bantlari_ust.js → özgün metin, sha256 49d6b3682697 ✓ · 3 küresel eksiksiz
+  süre 258 sn
+30.11 03:29:27 ◀ çıkış 0 · py arac/kodla.py yay data/petek_govde.js data govde
+30.11 03:29:27 ▶ py arac/denetle_dilim.py data
+dilim sına devlet: 377 parça · 157374/157374 halka · 40 tarih · hata 0
+dilim sına donem: 97 parça · 6431/6431 halka · 40 tarih · hata 0
+✓ dilim sınavı: hata 0
+30.11 03:29:31 ◀ çıkış 0 · py arac/denetle_dilim.py data
+30.11 03:29:31 GRUP yay2 BİTTİ: hepsi çıkış 0

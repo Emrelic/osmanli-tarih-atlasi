@@ -1,0 +1,801 @@
+30.11 03:31:26 GRUP turev BAŞLADI (kök C:/atlas-inis-1130)
+30.11 03:31:26 ▶ py arac/uret_devirler.py
+Üretilmiş harita okunuyor...
+  578 dönem, 1752 devlet
+     · Karlofça Antlaşması    Avusturya (Habsburg)   YUVARLAMA BOŞALTTI — kesişim var ama çizilebilir halka kalmadı (0 km²)
+     · Karlofça Antlaşması    Lehistan-Litvanya          37 bin km²  2 parça
+     · Karlofça Antlaşması    Venedik                    31 bin km²  4 parça
+     · Karlofça Antlaşması    Rusya                      27 bin km²  1 parça
+  ✓ Karlofça Antlaşması                3 alıcı
+     · Pasarofça Antlaşması   Avusturya (Habsburg)   YUVARLAMA BOŞALTTI — kesişim var ama çizilebilir halka kalmadı (0 km²)
+     · Pasarofça Antlaşması   Venedik                YUVARLAMA BOŞALTTI — kesişim var ama çizilebilir halka kalmadı (1 km²)
+     · Ahmed Paşa Antlaşmas   Safevî İran               164 bin km²  1 parça
+  ✓ Ahmed Paşa Antlaşması              1 alıcı
+     · İstanbul Antlaşması (1   iran: gövde yok, atlandı
+     · Küçük Kaynarca Antla   Rusya                       4 bin km²  3 parça
+  ✓ Küçük Kaynarca Antlaşması          1 alıcı
+     · Yaş Antlaşması         Rusya                      42 bin km²  2 parça
+     · Yaş Antlaşması         Avusturya (Habsburg)   YUVARLAMA BOŞALTTI — kesişim var ama çizilebilir halka kalmadı (0 km²)
+  ✓ Yaş Antlaşması                     1 alıcı
+     · Bükreş Antlaşması      Rusya                      65 bin km²  5 parça
+  ✓ Bükreş Antlaşması                  1 alıcı
+     · Edirne Antlaşması      Rusya                      17 bin km²  4 parça
+     · Edirne Antlaşması      Yunanistan                 17 bin km²  3 parça
+  ✓ Edirne Antlaşması                  2 alıcı
+     · Berlin Antlaşması      Rusya                      54 bin km²  4 parça
+     · Berlin Antlaşması      Avusturya (Habsburg)   YUVARLAMA BOŞALTTI — kesişim var ama çizilebilir halka kalmadı (0 km²)
+     · Berlin Antlaşması        sirbistan: gövde yok, atlandı
+     · Berlin Antlaşması      Romanya                   107 bin km²  2 parça
+     · Berlin Antlaşması        bulgaristan: gövde yok, atlandı
+  ✓ Berlin Antlaşması                  2 alıcı
+     · Uşi (Ouchy) Antlaşma   İtalya                    221 bin km²  3 parça
+  ✓ Uşi (Ouchy) Antlaşması             1 alıcı
+     · Londra ve Bükreş ant   Yunanistan                 16 bin km²  2 parça
+     · Londra ve Bükreş antla   sirbistan: gövde yok, atlandı
+     · Londra ve Bükreş antla   bulgaristan: gövde yok, atlandı
+     · Londra ve Bükreş ant   Karadağ                     4 bin km²  1 parça
+  ✓ Londra ve Bükreş antlaşmaları      2 alıcı
+
+İşgal örtüsü...
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #fe953f -- budjak-ordasi, buyuk-lubnan-devleti, kafkas-imamligi, karpat-ukrayna, mecklenburg-schwerin, misir-3-ara, misir-orta-krallik, orta-macar-kralligi, sirakuza, sirbistan-nedic, ur-1-hanedan. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #13985b -- esnunna, umma-erken-hanedan. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #fc6961 -- awan, cobaniler. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #3e8b32 -- anhalt-dukaligi, buyuk-bulgaristan, gdansk-kral-sehri, hayasa-azzi, hiksos-15, karakene, karintiya-dukaligi, kerma-erken, kush-25-hanedan, leontinoi, misir-21-hanedan, nijni-novgorod-suzdal, rodos-polis, touggourt. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #f04766 -- artaksiad, bar-kohba, celili-musul, ermenistan-yervantuni, isin-2, kraliyet-prusyasi, lubnan-kaymakamliklari, mari-sakkanakku, nitra-prensligi, pecenek-konfederasyonu. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #b758be -- dilmun, vidin-carligi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #08ae6f -- miken, minos, stiriya-dukaligi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #04a25c -- alamanlar, amalfi-cumhuriyeti, antalya-italyan, avar, buyuk-moravya, crnojevic-zetasi, karabag-hanligi, kefalonya-palatin, mauretania-krallik, midilli-polis, urartu. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #ff6160 -- gilan-sovyet-cumhuriyeti, manna. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #cb7d04 -- alalia-korsika, delos-birligi, ezo-cumhuriyeti, formosa-cumhuriyeti, hollanda-malaka, ikinci-atina-birligi, kiev-knezligi-litvanya, kore-gecici-hukumeti, silla, zheng-devleti. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #e13c63 -- fransiz-fas, goguryeo, guiyi-jun-dunhuang, mengjiang, nanyue, nara-japonya, qin-devleti, wu-zhou, yong-krallik, yunan-izmir-bolgesi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #48ce8d -- insubres-kabile-devleti, kyme-cumae, samo-devleti. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #fe978f -- kroton, pomeranya-dukaligi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #96794f -- baekje, balhae, chu-devleti, chu-ma, dongou, xi-wei-krallik. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #9364b8 -- etrusk-tarquinia, malta-kolonisi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #13b07e -- antigonos-krallik, lidya. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #08cdff -- berqavata, fezzan, gandhara-mahajanapada, hazar-kaganligi, jamaika-ingiliz, kyrene, maurya, nanda, nanjing-wang-jingwei, vollayta-kralligi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #f07768 -- beloozero-knezligi, sakiz-polis. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #df3f48 -- akragas, alman-isgali-karadag, delmatai-federasyon, macar-sovyet-cumhuriyeti, memel-bolgesi, yaroslavl-knezligi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #01bf8e -- garamant, konstantin-beyligi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #f24c9a -- bosporos-krallik, moravya-markgraflik, tanca-uluslararasi-bolge. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #b0a503 -- bati-wei, cheng-han, chengjia-gongsun-shu, hengshan-krallik, hubaekje, kuzey-wei, ran-wei, sui, sun-wu, tibet-imparatorlugu, zhao-devleti. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #f14a71 -- anglo-korsika-krallik, bruttii-birligi, lombardiya-venedik, ren-konfederasyonu. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #b77208 -- dian, sirp-voyvodaligi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #32a85f -- raska-buyuk-prensligi, sofene. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #619370 -- dogu-turkistan-cumhuriyeti-gulca, dogu-turkistan-islam-cumhuriyeti, hivite-afrigid, turkistan-muhtariyeti-hokand, turkistan-ossc, xianbei. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #63ad9c -- hou-zhao, kuzey-liang, kuzey-zhou, wuyue. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #8076a2 -- arap-birligi-irak-urdun, gupta, pandya-1, rus-amerikasi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #f685b2 -- cid-valensiya, suev, valensiya-kralligi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #a36675 -- palenque-baak, schleswig-holstein-1848. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #2e8a98 -- brabant-dukaligi, dublin-krallik, kent-kralligi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #828705 -- finlandiya-buyuk-dukaligi, northumbria, soissons-devleti. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #de7aed -- danelaw, empuries, sussex-kralligi, verona-scaliger. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #b86bb4 -- rastrakuta, vishnukundina. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #03a6ff -- dvaravati, ming-annam-idaresi, portekiz-malaka, sonraki-han-5hanedan, yang-wu. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #88e873 -- champagne-kontlugu, dogu-anglia. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #889f5c -- kirgiz-yenisey, xueyantuo-kaganligi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #8ec2ff -- akitanya-dukaligi, asturias, vizigot. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #11a141 -- deheubarth, lori-kralligi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #ce930b -- cezayir-ocagi, sonraki-zhou-5hanedan. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #03c78a -- italyan-libya, trablus-benihazrun. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #1385f2 -- fiji-cakobau, saudeleur, tonga-lapita. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #b66904 -- alman-ukrayna, belarus-halk-cumhuriyeti, guney-rusya-beyaz, mazovya-dukaligi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #96bf3f -- bavyera-konsey-cumhuriyeti, bern-cumhuriyeti, frankfurt-serbest-sehri, macaristan-halk-cumhuriyeti. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #6a9015 -- gilbert-ellice-kolonisi, rarotonga. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #b3737f -- avignon-venaissin, ganiyeler. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #995dc0 -- kosova-brankovic, turkana-pastoral-neolitik. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #5f872a -- harfusogullari, vladimir-suzdal. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #7aa069 -- alman-togo, fante, kaabu. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #896ba4 -- akwamu, tambralinga. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #a07159 -- paracas-kultur, ruperts-land, yeni-hollanda. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #fa748d -- essex, yeni-granada-valiligi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #ae716a -- aden-kolonisi, sabah-emirligi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #fe6064 -- birlesik-arap-devletleri, sani-emirligi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #b46389 -- fed-malay-devletleri, mogolistan-halk-cumhuriyeti. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #07c189 -- bingazi-emirligi, cezayir-gpra, tunus-krallik. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #b282fd -- afar-issa-fransiz-bolgesi, somali-ulusal-gecis-hukumeti, zengibar-halk-cumhuriyeti. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #f68af6 -- kenzu-ddevle, uygur-kaganligi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #b0ac42 -- arborea, visconti-signoria. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #de9bff -- kaminaljuyu-providencia, la-blanca-formatif. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  RENK acikma: 15 kimlik ACIKLIK_TABANI_L=59'a cekildi (hex DEGISTI, ton/doygunluk AYNI):
+    L*=56.7  norvec-kralligi              #0b1650 -> #202460
+    L*=57.0  moskova                      #0f0f9c -> #2419a6
+    L*=57.5  kutai                        #4b0f15 -> #55191d
+    L*=57.5  kert                         #0808f0 -> #1b0ff4
+    L*=57.6  cunagadh                     #3c1515 -> #451d1c
+    L*=57.6  astarhan                     #421212 -> #4c1b1a
+    L*=57.6  savoya                       #12129f -> #2119a6
+    L*=57.7  afgan-durrani                #3c1239 -> #451b41
+    L*=58.1  gova-makassar                #281098 -> #30169d
+    L*=58.1  san-fan                      #4e1218 -> #55191d
+    L*=58.3  laos-kralliklari             #421539 -> #46193d
+    L*=58.3  bhopal                       #451539 -> #49193c
+    L*=58.4  litvanya-buyuk-dukalik       #060cff -> #1310ff
+    L*=58.8  kandy                        #600f3c -> #60103c
+    L*=59.0  nebhani                      #60121b -> #61131b
+  RENK acikma IKINCI GECIS (3 kimlik) - saf L-lift komsuya cok yaklastiriyordu, ton acisi da kaydirildi (ORHANGAZI M-1848):
+    L*=55.1  fransa-cumhuriyet            #09095a -> #00297c  (<-ingiltere DE=60.7)
+    L*=57.8  ferrara                      #300c93 -> #7a005c  (<-mantua DE=19.6)
+    L*=57.8  modena                       #300c93 -> #7a005c  (<-mantua DE=19.6)
+  ✓ macaristan   1443-01-01 → 1444-08-15     1 yerleşim   taban doğrudan
+  ✓ ispanya      1538-01-01 → 1539-08-10     1 yerleşim   taban doğrudan
+  ✓ rusya        1676-09-19 → 1678-08-21     1 yerleşim   taban tâbi
+  ✓ hollanda     1702-10-06 → 1716-01-01     1 yerleşim   taban tâbi
+  ✓ cungar       1717-11-30 → 1720-09-24     1 yerleşim   taban tâbi
+  ✓ rusya        1736-06-01 → 1736-08-27     1 yerleşim   taban tâbi
+  ✓ rusya        1736-07-13 → 1739-09-18     1 yerleşim   taban doğrudan
+  ✓ rusya        1737-07-11 → 1739-12-12     1 yerleşim   taban doğrudan
+  ✓ rusya        1737-07-25 → 1737-07-26     1 yerleşim   taban tâbi
+  ✓ macaristan-habsburg 1737-07-27 → 1737-10-16     1 yerleşim   taban doğrudan
+  ✓ rusya        1739-08-30 → 1739-09-18     1 yerleşim   taban doğrudan
+  ✓ rusya        1739-09-12 → 1739-09-18     1 yerleşim   taban tâbi
+  ✓ fransa       1747-05-11 → 1749-01-28     1 yerleşim   taban tâbi
+  ✓ fransa       1747-05-16 → 1749-01-28     1 yerleşim   taban tâbi
+  ✓ rusya        1769-09-20 → 1774-07-21     1 yerleşim   taban doğrudan
+  ✓ rusya        1769-10-07 → 1774-07-21     1 yerleşim   taban tâbi
+  ✓ rusya        1770-08-12 → 1774-07-21     2 yerleşim   taban tâbi
+  ✓ rusya        1770-09-01 → 1774-07-21     1 yerleşim   taban doğrudan
+  ✓ rusya        1770-09-27 → 1774-07-21     1 yerleşim   taban doğrudan
+  ✓ rusya        1770-10-09 → 1774-07-21     1 yerleşim   taban doğrudan
+  ✓ rusya        1771-06-26 → 1774-07-21     1 yerleşim   taban tâbi
+  ✓ rusya        1771-06-29 → 1774-07-21     1 yerleşim   taban tâbi
+  ⚠️ rusya 1771-07-01: taban KARIŞIK {'d': 7, 'v': 5} — tek sahipRenk yanlış olur, bölüm ikiye ayrılmalı
+  ✓ rusya        1771-07-01 → 1774-07-21    12 yerleşim   taban doğrudan
+  ✓ rusya        1771-07-12 → 1774-07-21     4 yerleşim   taban doğrudan
+  ✓ ingiltere    1776-09-15 → 1783-11-25     1 yerleşim   taban tâbi
+  ✓ rusya        1776-12-03 → 1783-04-19     1 yerleşim   taban tâbi
+  ✓ ingiltere    1777-09-26 → 1778-06-18     1 yerleşim   taban tâbi
+  ✓ ingiltere    1778-12-29 → 1782-07-11     1 yerleşim   taban tâbi
+  ✓ ingiltere    1780-05-12 → 1782-12-14     1 yerleşim   taban tâbi
+  ✓ ingiltere    1781-01-28 → 1781-11-18     1 yerleşim   taban tâbi
+  ✓ ingiltere    1781-02-22 → 1781-02-25     1 yerleşim   taban tâbi
+  ✓ macaristan-habsburg 1788-01-01 → 1791-08-04     1 yerleşim   taban doğrudan
+  ✓ macaristan-habsburg 1788-04-24 → 1791-08-04     1 yerleşim   taban doğrudan
+  ✓ macaristan-habsburg 1788-08-26 → 1791-08-04     1 yerleşim   taban doğrudan
+  ✓ avusturya    1788-09-01 → 1792-01-09     1 yerleşim   taban doğrudan
+  ✓ macaristan-habsburg 1788-10-03 → 1791-08-04     1 yerleşim   taban doğrudan
+  ✓ rusya        1788-12-17 → 1792-01-09     1 yerleşim   taban doğrudan
+  ✓ rusya        1789-05-01 → 1792-01-09     1 yerleşim   taban tâbi
+  ✓ rusya        1789-08-01 → 1792-01-09     1 yerleşim   taban tâbi
+  ✓ rusya        1789-09-25 → 1792-01-09     1 yerleşim   taban doğrudan
+  ✓ macaristan-habsburg 1789-10-13 → 1791-08-04     4 yerleşim   taban doğrudan
+  ✓ macaristan-habsburg 1789-11-01 → 1791-08-04     4 yerleşim   taban tâbi
+  ✓ rusya        1789-11-14 → 1792-01-09     1 yerleşim   taban doğrudan
+  ✓ macaristan-habsburg 1790-01-01 → 1791-08-04     1 yerleşim   taban doğrudan
+  ✓ macaristan-habsburg 1790-04-16 → 1791-08-04     1 yerleşim   taban doğrudan
+  ✓ rusya        1790-10-24 → 1792-01-09     1 yerleşim   taban doğrudan
+  ✓ rusya        1790-12-22 → 1792-01-09     1 yerleşim   taban doğrudan
+  ✓ rusya        1791-07-26 → 1792-01-09     1 yerleşim   taban doğrudan
+  ✓ fransa-cumhuriyet 1794-10-23 → 1795-10-01     2 yerleşim   taban tâbi
+  ✓ rusya        1796-05-21 → 1797-02-16     1 yerleşim   taban tâbi
+  ✓ rusya        1796-06-26 → 1797-02-16     1 yerleşim   taban tâbi
+  ✓ rusya        1796-06-27 → 1797-02-16     2 yerleşim   taban tâbi
+  ✓ rusya        1796-10-18 → 1797-02-16     1 yerleşim   taban tâbi
+  ✓ rusya        1796-12-24 → 1797-02-16     1 yerleşim   taban tâbi
+  ✓ ingiltere    1797-02-18 → 1802-03-25     2 yerleşim   taban tâbi
+  ✓ fransa-cumhuriyet 1798-06-30 → 1801-08-31     1 yerleşim   taban doğrudan
+  ✓ fransa-cumhuriyet 1798-07-01 → 1801-05-14     1 yerleşim   taban doğrudan
+  ✓ fransa-cumhuriyet 1798-07-01 → 1801-04-19     1 yerleşim   taban doğrudan
+  ✓ fransa-cumhuriyet 1798-07-08 → 1801-05-09     1 yerleşim   taban doğrudan
+  ✓ fransa-cumhuriyet 1798-07-10 → 1801-05-09     3 yerleşim   taban doğrudan
+  ✓ fransa-cumhuriyet 1798-07-22 → 1801-06-27     2 yerleşim   taban doğrudan
+  ✓ fransa-cumhuriyet 1798-07-24 → 1801-06-27     8 yerleşim   taban doğrudan
+  ✓ fransa-cumhuriyet 1798-08-09 → 1801-06-27     1 yerleşim   taban doğrudan
+  ✓ fransa-cumhuriyet 1798-08-10 → 1801-06-27     1 yerleşim   taban doğrudan
+  ✓ fransa-cumhuriyet 1798-08-11 → 1801-06-27     2 yerleşim   taban doğrudan
+  ✓ fransa-cumhuriyet 1798-10-07 → 1801-06-27     4 yerleşim   taban doğrudan
+  ✓ fransa-cumhuriyet 1798-11-08 → 1801-06-27     1 yerleşim   taban doğrudan
+  ✓ fransa-cumhuriyet 1798-12-21 → 1801-06-27     1 yerleşim   taban doğrudan
+  ✓ fransa-cumhuriyet 1798-12-25 → 1801-06-27     1 yerleşim   taban doğrudan
+  ✓ fransa-cumhuriyet 1798-12-29 → 1801-06-27     1 yerleşim   taban doğrudan
+  ✓ fransa-cumhuriyet 1799-01-08 → 1801-06-27     1 yerleşim   taban doğrudan
+  ✓ fransa-cumhuriyet 1799-01-22 → 1801-06-27     4 yerleşim   taban doğrudan
+  ✓ fransa-cumhuriyet 1799-02-01 → 1801-06-27     4 yerleşim   taban doğrudan
+  ✓ fransa-cumhuriyet 1799-02-18 → 1799-12-28     1 yerleşim   taban doğrudan
+  ✓ fransa-cumhuriyet 1799-02-25 → 1799-05-24     2 yerleşim   taban doğrudan
+  ✓ fransa-cumhuriyet 1799-03-07 → 1799-05-24     1 yerleşim   taban doğrudan
+  ✓ fransa-cumhuriyet 1799-05-29 → 1801-06-27     1 yerleşim   taban doğrudan
+  ⚠️ rusya 1806-11-30: taban KARIŞIK {'v': 12, 'd': 4} — tek sahipRenk yanlış olur, bölüm ikiye ayrılmalı
+  ✓ rusya        1806-11-30 → 1812-05-28    16 yerleşim   taban tâbi
+  ✓ rusya        1806-12-25 → 1812-05-28    16 yerleşim   taban tâbi
+  ✓ rusya        1809-09-26 → 1812-05-28     1 yerleşim   taban doğrudan
+  ✓ rusya        1809-12-02 → 1812-05-28     1 yerleşim   taban doğrudan
+  ✓ rusya        1810-06-10 → 1811-05-01     2 yerleşim   taban doğrudan
+  ✓ rusya        1810-09-26 → 1811-07-04     1 yerleşim   taban doğrudan
+  ✓ rusya        1810-09-27 → 1812-05-28     1 yerleşim   taban doğrudan
+  ✓ rusya        1810-10-01 → 1811-04-01     1 yerleşim   taban doğrudan
+  ✓ kacar        1812-08-21 → 1813-01-13     1 yerleşim   taban tâbi
+  ✓ rusya        1827-07-08 → 1828-02-22     2 yerleşim   taban tâbi
+  ✓ rusya        1827-10-01 → 1828-02-22     1 yerleşim   taban tâbi
+  ✓ rusya        1827-10-13 → 1828-02-22     4 yerleşim   taban tâbi
+  ✓ rusya        1827-10-25 → 1828-02-22     1 yerleşim   taban tâbi
+  ✓ rusya        1828-02-01 → 1828-02-22     1 yerleşim   taban tâbi
+  ✓ rusya        1828-05-07 → 1834-01-01    18 yerleşim   taban tâbi
+  ✓ rusya        1828-06-23 → 1829-09-14     1 yerleşim   taban doğrudan
+  ✓ rusya        1828-06-24 → 1829-09-14     1 yerleşim   taban doğrudan
+  ✓ rusya        1829-06-30 → 1836-01-01     2 yerleşim   taban doğrudan
+  ✓ ispanya      1860-02-05 → 1862-01-01     1 yerleşim   taban tâbi
+  ✓ almanya      1870-09-28 → 1871-05-10     1 yerleşim   taban tâbi
+  ✓ almanya      1870-10-02 → 1871-05-10     1 yerleşim   taban tâbi
+  ✓ almanya      1870-10-12 → 1871-05-10     1 yerleşim   taban tâbi
+  ✓ almanya      1870-10-29 → 1871-05-10     1 yerleşim   taban tâbi
+  ✓ rusya        1877-04-24 → 1878-01-31    28 yerleşim   taban tâbi
+  ✓ rusya        1877-05-17 → 1878-07-13     1 yerleşim   taban doğrudan
+  ✓ rusya        1877-08-23 → 1878-07-13     1 yerleşim   taban doğrudan
+  ✓ rusya        1877-11-18 → 1878-07-13     1 yerleşim   taban doğrudan
+  ✓ karadag      1878-01-01 → 1878-07-13     1 yerleşim   taban doğrudan
+  ✓ rusya        1878-01-04 → 1878-07-13     1 yerleşim   taban doğrudan
+  ✓ avusturya    1878-07-29 → 1908-10-05    20 yerleşim   taban doğrudan
+  ✓ bosna-isgal  1878-07-29 → 1908-10-05     1 yerleşim   taban doğrudan
+  ✓ avusturya    1878-09-18 → 1908-10-05     2 yerleşim   taban doğrudan
+  ✓ sili-cumhuriyeti 1880-05-26 → 1884-10-31     1 yerleşim   taban tâbi
+  ✓ sili-cumhuriyeti 1880-06-07 → 1884-10-31     1 yerleşim   taban tâbi
+  ✓ ingiltere    1882-09-13 → 1914-12-18    57 yerleşim   taban tâbi
+  ✓ ingiltere    1882-09-13 → 1899-01-19     1 yerleşim   taban tâbi
+  ✓ ingiltere    1885-11-28 → 1886-01-01     6 yerleşim   taban tâbi
+  ✓ fransa-cumhuriyet 1911-07-19 → 1912-03-30     1 yerleşim   taban tâbi
+  ✓ italya       1911-10-09 → 1912-10-18     1 yerleşim   taban doğrudan
+  ✓ italya       1911-10-16 → 1912-10-18     1 yerleşim   taban doğrudan
+  ✓ italya       1911-10-21 → 1912-10-18     1 yerleşim   taban doğrudan
+  ✓ italya       1912-05-04 → 1923-07-24     2 yerleşim   taban doğrudan
+  ✓ italya       1912-05-12 → 1923-07-24    10 yerleşim   taban doğrudan
+  ✓ italya       1912-05-20 → 1923-07-24     1 yerleşim   taban doğrudan
+  ✓ yunanistan   1912-07-17 → 1923-07-24     2 yerleşim   taban doğrudan
+  ✓ yunanistan   1912-10-01 → 1913-11-14     1 yerleşim   taban doğrudan
+  ✓ bulgaristan-kralligi 1912-10-20 → 1913-05-30     1 yerleşim   taban doğrudan
+  ✓ yunanistan   1912-10-21 → 1923-07-24     2 yerleşim   taban doğrudan
+  ✓ yunanistan   1912-10-21 → 1913-11-14     2 yerleşim   taban doğrudan
+  ✓ sirbistan-kralligi 1912-10-22 → 1913-05-30     2 yerleşim   taban doğrudan
+  ✓ sirbistan-kralligi 1912-10-23 → 1913-05-30     1 yerleşim   taban doğrudan
+  ✓ bulgaristan-kralligi 1912-10-24 → 1913-07-21     1 yerleşim   taban doğrudan
+  ✓ sirbistan-kralligi 1912-10-26 → 1913-05-30     3 yerleşim   taban doğrudan
+  ✓ sirbistan-kralligi 1912-10-28 → 1913-05-30     1 yerleşim   taban doğrudan
+  ✓ sirbistan-kralligi 1912-10-29 → 1913-05-30     1 yerleşim   taban doğrudan
+  ✓ yunanistan   1912-10-29 → 1913-11-14     1 yerleşim   taban doğrudan
+  ✓ yunanistan   1912-10-30 → 1923-07-24     1 yerleşim   taban doğrudan
+  ✓ yunanistan   1912-10-31 → 1913-11-14     1 yerleşim   taban doğrudan
+  ✓ bulgaristan-kralligi 1912-11-01 → 1913-07-21     1 yerleşim   taban doğrudan
+  ✓ yunanistan   1912-11-01 → 1923-07-24     1 yerleşim   taban doğrudan
+  ✓ yunanistan   1912-11-02 → 1913-11-14     3 yerleşim   taban doğrudan
+  ✓ sirbistan-kralligi 1912-11-03 → 1913-05-30     1 yerleşim   taban doğrudan
+  ✓ bulgaristan-kralligi 1912-11-05 → 1913-05-30     1 yerleşim   taban doğrudan
+  ✓ yunanistan   1912-11-08 → 1913-11-14     3 yerleşim   taban doğrudan
+  ✓ yunanistan   1912-11-11 → 1923-07-24     1 yerleşim   taban doğrudan
+  ✓ sirbistan-kralligi 1912-11-19 → 1913-05-30     1 yerleşim   taban doğrudan
+  ✓ yunanistan   1912-11-21 → 1923-07-24     2 yerleşim   taban doğrudan
+  ✓ bulgaristan-kralligi 1912-11-21 → 1913-05-30     1 yerleşim   taban doğrudan
+  ✓ yunanistan   1912-11-25 → 1923-07-24     1 yerleşim   taban doğrudan
+  ✓ sirbistan-kralligi 1912-11-28 → 1913-05-30     1 yerleşim   taban doğrudan
+  ✓ sirbistan-kralligi 1912-11-29 → 1913-05-30     1 yerleşim   taban doğrudan
+  ✓ yunanistan   1912-12-20 → 1914-03-31     1 yerleşim   taban tâbi
+  ✓ yunanistan   1913-03-06 → 1913-11-14     7 yerleşim   taban doğrudan
+  ✓ bulgaristan-kralligi 1913-03-26 → 1913-07-21    13 yerleşim   taban doğrudan
+  ✓ bulgaristan-kralligi 1913-07-14 → 1913-09-29     1 yerleşim   taban doğrudan
+  ✓ almanya      1914-08-02 → 1918-11-20     1 yerleşim   taban tâbi
+  ✓ almanya      1914-08-07 → 1918-11-23     1 yerleşim   taban tâbi
+  ✓ ingiltere    1914-08-07 → 1919-06-28     1 yerleşim   taban tâbi
+  ✓ avusturya    1914-08-12 → 1914-08-13     1 yerleşim   taban tâbi
+  ✓ avusturya    1914-08-19 → 1914-09-11     1 yerleşim   taban tâbi
+  ✓ almanya      1914-08-20 → 1918-11-22     1 yerleşim   taban tâbi
+  ✓ ingiltere    1914-08-26 → 1919-06-28     4 yerleşim   taban tâbi
+  ✓ fransa-cumhuriyet 1914-08-26 → 1919-06-28     4 yerleşim   taban tâbi
+  ✓ almanya      1914-09-30 → 1914-11-02     1 yerleşim   taban tâbi
+  ✓ almanya      1914-10-10 → 1918-11-23     2 yerleşim   taban tâbi
+  ✓ almanya      1914-10-11 → 1918-11-23     1 yerleşim   taban tâbi
+  ✓ ingiltere    1914-11-01 → 1919-06-28     1 yerleşim   taban tâbi
+  ✓ ingiltere    1914-12-18 → 1922-02-28    57 yerleşim   taban tâbi
+  ✓ ingiltere    1914-12-18 → 1923-10-29     2 yerleşim   taban tâbi
+  ✓ italya       1914-12-24 → 1920-08-03     1 yerleşim   taban tâbi
+  ✓ rusya        1915-02-23 → 1917-03-15     1 yerleşim   taban doğrudan
+  ✓ bulgaristan-kralligi 1915-10-22 → 1918-09-29     2 yerleşim   taban tâbi
+  ✓ avusturya    1916-01-13 → 1918-11-26     1 yerleşim   taban tâbi
+  ✓ rusya        1916-02-16 → 1917-03-15     2 yerleşim   taban doğrudan
+  ✓ rusya        1916-02-18 → 1916-08-07     1 yerleşim   taban doğrudan
+  ✓ rusya        1916-02-24 → 1917-03-15     1 yerleşim   taban doğrudan
+  ✓ rusya        1916-03-01 → 1916-08-08     1 yerleşim   taban doğrudan
+  ✓ rusya        1916-03-08 → 1917-03-15     2 yerleşim   taban doğrudan
+  ✓ rusya        1916-04-18 → 1917-03-15     1 yerleşim   taban doğrudan
+  ✓ rusya        1916-07-16 → 1917-03-15     1 yerleşim   taban doğrudan
+  ✓ rusya        1916-07-19 → 1917-03-15     1 yerleşim   taban doğrudan
+  ✓ rusya        1916-07-22 → 1917-03-15     1 yerleşim   taban doğrudan
+  ✓ rusya        1916-07-24 → 1917-03-15     1 yerleşim   taban doğrudan
+  ✓ rusya        1916-08-25 → 1917-03-15     1 yerleşim   taban doğrudan
+  ✓ ingiltere    1916-09-01 → 1919-06-28    27 yerleşim   taban tâbi
+  ✓ bulgaristan-kralligi 1916-09-11 → 1918-09-29     1 yerleşim   taban tâbi
+  ✓ ingiltere    1916-09-19 → 1919-06-28     1 yerleşim   taban tâbi
+  ✓ rusya-gecici-hukumet 1917-03-15 → 1917-05-01     1 yerleşim   taban doğrudan
+  ✓ rusya-gecici-hukumet 1917-03-15 → 1917-11-07    11 yerleşim   taban doğrudan
+  ✓ transkafkasya 1917-11-07 → 1918-02-28     1 yerleşim   taban doğrudan
+  ✓ transkafkasya 1917-11-07 → 1918-02-24     1 yerleşim   taban doğrudan
+  ✓ transkafkasya 1917-11-07 → 1918-03-02     2 yerleşim   taban doğrudan
+  ✓ transkafkasya 1917-11-07 → 1918-02-26     1 yerleşim   taban doğrudan
+  ✓ transkafkasya 1917-11-07 → 1918-03-12     2 yerleşim   taban doğrudan
+  ✓ transkafkasya 1917-11-07 → 1918-03-14     1 yerleşim   taban doğrudan
+  ✓ transkafkasya 1917-11-07 → 1918-02-17     1 yerleşim   taban doğrudan
+  ✓ transkafkasya 1917-11-07 → 1918-03-03     1 yerleşim   taban doğrudan
+  ✓ transkafkasya 1917-11-07 → 1918-02-19     1 yerleşim   taban doğrudan
+  ✓ fransa-cumhuriyet 1918-10-30 → 1921-10-20     7 yerleşim   taban doğrudan
+  ✓ italya       1918-11-04 → 1920-11-12     1 yerleşim   taban tâbi
+  ✓ italya       1918-11-05 → 1919-09-10     1 yerleşim   taban tâbi
+  ✓ italya       1918-11-06 → 1921-06-12     1 yerleşim   taban tâbi
+  ✓ avusturya-cumhuriyet 1918-11-12 → 1918-12-20     1 yerleşim   taban tâbi
+  ✓ sirbistan-kralligi 1918-11-13 → 1918-12-01     1 yerleşim   taban tâbi
+  ✓ sirbistan-kralligi 1918-11-14 → 1918-12-01     4 yerleşim   taban tâbi
+  ✓ sirbistan-kralligi 1918-11-19 → 1918-12-01     2 yerleşim   taban tâbi
+  ✓ polonya      1918-11-22 → 1923-03-15     1 yerleşim   taban tâbi
+  ✓ yugoslavya   1918-12-01 → 1921-08-22     1 yerleşim   taban tâbi
+  ✓ yugoslavya   1918-12-01 → 1919-08-03     2 yerleşim   taban tâbi
+  ✓ yugoslavya   1918-12-01 → 1920-06-04     3 yerleşim   taban tâbi
+  ✓ yugoslavya   1918-12-01 → 1921-08-20     2 yerleşim   taban tâbi
+  ✓ yugoslavya   1918-12-01 → 1918-12-19     1 yerleşim   taban tâbi
+  ✓ romanya-kralligi 1918-12-01 → 1920-06-04     1 yerleşim   taban tâbi
+  ✓ ingiltere    1918-12-06 → 1919-10-29     1 yerleşim   taban doğrudan
+  ✓ fransa-cumhuriyet 1918-12-17 → 1921-12-27     1 yerleşim   taban doğrudan
+  ✓ ingiltere    1918-12-17 → 1919-11-05     1 yerleşim   taban doğrudan
+  ✓ italya       1918-12-19 → 1921-04-04     1 yerleşim   taban tâbi
+  ✓ fransa-cumhuriyet 1918-12-23 → 1921-12-29     1 yerleşim   taban doğrudan
+  ✓ fransa-cumhuriyet 1918-12-24 → 1922-01-05     1 yerleşim   taban doğrudan
+  ✓ romanya-kralligi 1918-12-24 → 1920-06-04     1 yerleşim   taban tâbi
+  ✓ cekoslovakya 1918-12-29 → 1920-06-04     1 yerleşim   taban tâbi
+  ✓ ingiltere    1919-01-01 → 1919-10-29     1 yerleşim   taban doğrudan
+  ✓ ingiltere    1919-01-23 → 1920-03-20     1 yerleşim   taban doğrudan
+  ✓ ingiltere    1919-02-22 → 1919-10-29     1 yerleşim   taban doğrudan
+  ✓ romanya-kralligi 1919-04-19 → 1920-06-04     1 yerleşim   taban tâbi
+  ✓ romanya-kralligi 1919-04-20 → 1920-06-04     1 yerleşim   taban tâbi
+  ✓ italya       1919-04-29 → 1921-06-01     1 yerleşim   taban doğrudan
+  ✓ italya       1919-05-11 → 1921-07-05     1 yerleşim   taban doğrudan
+  ✓ italya       1919-05-11 → 1922-04-29     1 yerleşim   taban doğrudan
+  ✓ italya       1919-05-14 → 1922-04-29     1 yerleşim   taban doğrudan
+  ✓ yunanistan   1919-05-15 → 1922-09-09     1 yerleşim   taban doğrudan
+  ✓ yunanistan   1919-05-22 → 1922-09-08     1 yerleşim   taban doğrudan
+  ✓ yunanistan   1919-05-26 → 1922-09-09     1 yerleşim   taban doğrudan
+  ✓ yunanistan   1919-05-27 → 1919-06-30     1 yerleşim   taban doğrudan
+  ✓ yunanistan   1919-05-28 → 1922-09-04     1 yerleşim   taban doğrudan
+  ✓ yunanistan   1919-06-05 → 1919-06-10     1 yerleşim   taban doğrudan
+  ✓ italya       1919-06-28 → 1921-01-01     1 yerleşim   taban doğrudan
+  ✓ yunanistan   1919-07-04 → 1922-09-07     1 yerleşim   taban doğrudan
+  ✓ romanya-kralligi 1919-07-22 → 1920-06-04     2 yerleşim   taban tâbi
+  ✓ italya       1919-07-23 → 1921-07-05     1 yerleşim   taban doğrudan
+  ✓ romanya-kralligi 1919-08-03 → 1920-06-04     2 yerleşim   taban tâbi
+  ✓ yugoslavya   1919-08-12 → 1920-06-04     2 yerleşim   taban tâbi
+  ✓ fransa-cumhuriyet 1919-10-15 → 1920-05-22     6 yerleşim   taban tâbi
+  ✓ fransa-cumhuriyet 1919-10-29 → 1920-04-10     1 yerleşim   taban doğrudan
+  ✓ fransa-cumhuriyet 1919-10-29 → 1920-02-11     1 yerleşim   taban doğrudan
+  ✓ fransa-cumhuriyet 1919-10-29 → 1921-12-23     1 yerleşim   taban doğrudan
+  ✓ fransa-cumhuriyet 1919-11-05 → 1921-12-25     1 yerleşim   taban doğrudan
+  ✓ macaristan-naiplik 1920-06-04 → 1921-11-13     1 yerleşim   taban tâbi
+  ✓ yunanistan   1920-06-20 → 1922-11-13     1 yerleşim   taban tâbi
+  ✓ yunanistan   1920-06-22 → 1922-09-06     1 yerleşim   taban tâbi
+  ✓ yunanistan   1920-06-24 → 1922-09-13     2 yerleşim   taban tâbi
+  ✓ yunanistan   1920-06-26 → 1922-09-04     1 yerleşim   taban tâbi
+  ✓ yunanistan   1920-06-30 → 1922-09-06     1 yerleşim   taban tâbi
+  ✓ yunanistan   1920-07-02 → 1922-09-14     2 yerleşim   taban tâbi
+  ✓ yunanistan   1920-07-08 → 1922-09-14     1 yerleşim   taban tâbi
+  ✓ yunanistan   1920-07-08 → 1922-09-11     3 yerleşim   taban tâbi
+  ✓ yunanistan   1920-07-20 → 1922-10-30     1 yerleşim   taban tâbi
+  ✓ yunanistan   1920-07-22 → 1922-11-08     2 yerleşim   taban tâbi
+  ✓ yunanistan   1920-07-24 → 1922-11-14     1 yerleşim   taban tâbi
+  ✓ yunanistan   1920-07-26 → 1922-11-10     2 yerleşim   taban tâbi
+  ✓ yunanistan   1920-08-04 → 1922-10-03     1 yerleşim   taban tâbi
+  ✓ yunanistan   1920-08-29 → 1922-09-01     1 yerleşim   taban tâbi
+  ✓ yunanistan   1920-10-25 → 1922-09-06     2 yerleşim   taban tâbi
+  ✓ yunanistan   1921-03-23 → 1921-04-07     1 yerleşim   taban tâbi
+  ✓ yunanistan   1921-03-25 → 1921-06-21     1 yerleşim   taban tâbi
+  ✓ yunanistan   1921-07-12 → 1922-08-27     1 yerleşim   taban tâbi
+  ✓ yunanistan   1921-07-20 → 1922-09-02     1 yerleşim   taban tâbi
+  ✓ yunanistan   1921-07-21 → 1922-08-30     1 yerleşim   taban tâbi
+  ✓ yunanistan   1921-07-22 → 1922-09-06     1 yerleşim   taban tâbi
+  ✓ paraguay-cumhuriyeti 1933-12-01 → 1938-10-10     1 yerleşim   taban tâbi
+  ✓ almanya      1939-03-14 → 1939-03-16     1 yerleşim   taban tâbi
+  ✓ almanya      1939-09-02 → 1939-10-06     1 yerleşim   taban tâbi
+  ✓ almanya      1940-05-10 → 1944-09-14     1 yerleşim   taban tâbi
+  ✓ almanya      1940-05-10 → 1944-09-10     1 yerleşim   taban tâbi
+  ✓ almanya      1940-05-14 → 1945-05-05     1 yerleşim   taban tâbi
+  ✓ almanya      1940-05-15 → 1945-05-05     5 yerleşim   taban tâbi
+  ✓ almanya      1940-05-15 → 1945-04-16     1 yerleşim   taban tâbi
+  ✓ almanya      1940-05-15 → 1945-04-15     1 yerleşim   taban tâbi
+  ✓ almanya      1940-05-15 → 1944-09-20     1 yerleşim   taban tâbi
+  ✓ almanya      1940-05-15 → 1945-04-14     2 yerleşim   taban tâbi
+  ✓ almanya      1940-05-15 → 1945-04-01     1 yerleşim   taban tâbi
+  ✓ almanya      1940-05-17 → 1944-11-06     1 yerleşim   taban tâbi
+  ✓ almanya      1940-05-17 → 1944-09-03     1 yerleşim   taban tâbi
+  ✓ almanya      1940-05-18 → 1944-09-04     2 yerleşim   taban tâbi
+  ✓ almanya      1940-05-28 → 1944-09-12     2 yerleşim   taban tâbi
+  ✓ almanya      1940-05-28 → 1944-09-06     2 yerleşim   taban tâbi
+  ✓ almanya      1940-05-28 → 1944-09-07     3 yerleşim   taban tâbi
+  ✓ almanya      1940-05-28 → 1944-09-02     2 yerleşim   taban tâbi
+  ✓ almanya      1940-05-28 → 1944-09-08     2 yerleşim   taban tâbi
+  ✓ almanya      1940-05-28 → 1944-09-10     1 yerleşim   taban tâbi
+  ✓ almanya      1940-05-28 → 1944-09-04     1 yerleşim   taban tâbi
+  ✓ almanya      1941-04-09 → 1944-10-01     1 yerleşim   taban tâbi
+  ✓ macaristan-naiplik 1941-04-11 → 1944-10-10     2 yerleşim   taban tâbi
+  ✓ bulgaristan-kralligi 1941-04-20 → 1944-10-25     6 yerleşim   taban tâbi
+  ✓ almanya      1941-04-27 → 1944-10-12     2 yerleşim   taban tâbi
+  ✓ almanya      1943-09-12 → 1945-05-05     1 yerleşim   taban tâbi
+  ✓ yugoslavya   1945-05-05 → 1945-06-09     1 yerleşim   taban tâbi
+  ✓ ingiltere    1945-06-09 → 1947-09-15     1 yerleşim   taban tâbi
+
+data/devirler.js yazıldı — 9 antlaşma, 226.2 KB
+   kaynak geometri özeti: 18040c5088a873e5…
+30.11 03:34:07 ◀ çıkış 0 · py arac/uret_devirler.py
+30.11 03:34:07 ▶ py arac/uret_bolge_pencere.py
+78 bölge · 1458 pencere · 826 ayrı geometri → data/bolge_pencere.js (3868 KB) · 309 sn
+30.11 03:39:19 ◀ çıkış 0 · py arac/uret_bolge_pencere.py
+30.11 03:39:19 ▶ py arac/renk_olc.py
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #fe953f -- budjak-ordasi, buyuk-lubnan-devleti, kafkas-imamligi, karpat-ukrayna, mecklenburg-schwerin, misir-3-ara, misir-orta-krallik, orta-macar-kralligi, sirakuza, sirbistan-nedic, ur-1-hanedan. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #13985b -- esnunna, umma-erken-hanedan. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #fc6961 -- awan, cobaniler. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #3e8b32 -- anhalt-dukaligi, buyuk-bulgaristan, gdansk-kral-sehri, hayasa-azzi, hiksos-15, karakene, karintiya-dukaligi, kerma-erken, kush-25-hanedan, leontinoi, misir-21-hanedan, nijni-novgorod-suzdal, rodos-polis, touggourt. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #f04766 -- artaksiad, bar-kohba, celili-musul, ermenistan-yervantuni, isin-2, kraliyet-prusyasi, lubnan-kaymakamliklari, mari-sakkanakku, nitra-prensligi, pecenek-konfederasyonu. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #b758be -- dilmun, vidin-carligi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #08ae6f -- miken, minos, stiriya-dukaligi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #04a25c -- alamanlar, amalfi-cumhuriyeti, antalya-italyan, avar, buyuk-moravya, crnojevic-zetasi, karabag-hanligi, kefalonya-palatin, mauretania-krallik, midilli-polis, urartu. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #ff6160 -- gilan-sovyet-cumhuriyeti, manna. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #cb7d04 -- alalia-korsika, delos-birligi, ezo-cumhuriyeti, formosa-cumhuriyeti, hollanda-malaka, ikinci-atina-birligi, kiev-knezligi-litvanya, kore-gecici-hukumeti, silla, zheng-devleti. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #e13c63 -- fransiz-fas, goguryeo, guiyi-jun-dunhuang, mengjiang, nanyue, nara-japonya, qin-devleti, wu-zhou, yong-krallik, yunan-izmir-bolgesi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #48ce8d -- insubres-kabile-devleti, kyme-cumae, samo-devleti. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #fe978f -- kroton, pomeranya-dukaligi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #96794f -- baekje, balhae, chu-devleti, chu-ma, dongou, xi-wei-krallik. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #9364b8 -- etrusk-tarquinia, malta-kolonisi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #13b07e -- antigonos-krallik, lidya. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #08cdff -- berqavata, fezzan, gandhara-mahajanapada, hazar-kaganligi, jamaika-ingiliz, kyrene, maurya, nanda, nanjing-wang-jingwei, vollayta-kralligi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #f07768 -- beloozero-knezligi, sakiz-polis. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #df3f48 -- akragas, alman-isgali-karadag, delmatai-federasyon, macar-sovyet-cumhuriyeti, memel-bolgesi, yaroslavl-knezligi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #01bf8e -- garamant, konstantin-beyligi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #f24c9a -- bosporos-krallik, moravya-markgraflik, tanca-uluslararasi-bolge. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #b0a503 -- bati-wei, cheng-han, chengjia-gongsun-shu, hengshan-krallik, hubaekje, kuzey-wei, ran-wei, sui, sun-wu, tibet-imparatorlugu, zhao-devleti. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #f14a71 -- anglo-korsika-krallik, bruttii-birligi, lombardiya-venedik, ren-konfederasyonu. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #b77208 -- dian, sirp-voyvodaligi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #32a85f -- raska-buyuk-prensligi, sofene. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #619370 -- dogu-turkistan-cumhuriyeti-gulca, dogu-turkistan-islam-cumhuriyeti, hivite-afrigid, turkistan-muhtariyeti-hokand, turkistan-ossc, xianbei. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #63ad9c -- hou-zhao, kuzey-liang, kuzey-zhou, wuyue. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #8076a2 -- arap-birligi-irak-urdun, gupta, pandya-1, rus-amerikasi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #f685b2 -- cid-valensiya, suev, valensiya-kralligi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #a36675 -- palenque-baak, schleswig-holstein-1848. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #2e8a98 -- brabant-dukaligi, dublin-krallik, kent-kralligi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #828705 -- finlandiya-buyuk-dukaligi, northumbria, soissons-devleti. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #de7aed -- danelaw, empuries, sussex-kralligi, verona-scaliger. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #b86bb4 -- rastrakuta, vishnukundina. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #03a6ff -- dvaravati, ming-annam-idaresi, portekiz-malaka, sonraki-han-5hanedan, yang-wu. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #88e873 -- champagne-kontlugu, dogu-anglia. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #889f5c -- kirgiz-yenisey, xueyantuo-kaganligi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #8ec2ff -- akitanya-dukaligi, asturias, vizigot. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #11a141 -- deheubarth, lori-kralligi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #ce930b -- cezayir-ocagi, sonraki-zhou-5hanedan. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #03c78a -- italyan-libya, trablus-benihazrun. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #1385f2 -- fiji-cakobau, saudeleur, tonga-lapita. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #b66904 -- alman-ukrayna, belarus-halk-cumhuriyeti, guney-rusya-beyaz, mazovya-dukaligi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #96bf3f -- bavyera-konsey-cumhuriyeti, bern-cumhuriyeti, frankfurt-serbest-sehri, macaristan-halk-cumhuriyeti. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #6a9015 -- gilbert-ellice-kolonisi, rarotonga. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #b3737f -- avignon-venaissin, ganiyeler. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #995dc0 -- kosova-brankovic, turkana-pastoral-neolitik. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #5f872a -- harfusogullari, vladimir-suzdal. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #7aa069 -- alman-togo, fante, kaabu. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #896ba4 -- akwamu, tambralinga. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #a07159 -- paracas-kultur, ruperts-land, yeni-hollanda. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #fa748d -- essex, yeni-granada-valiligi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #ae716a -- aden-kolonisi, sabah-emirligi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #fe6064 -- birlesik-arap-devletleri, sani-emirligi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #b46389 -- fed-malay-devletleri, mogolistan-halk-cumhuriyeti. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #07c189 -- bingazi-emirligi, cezayir-gpra, tunus-krallik. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #b282fd -- afar-issa-fransiz-bolgesi, somali-ulusal-gecis-hukumeti, zengibar-halk-cumhuriyeti. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #f68af6 -- kenzu-ddevle, uygur-kaganligi. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #b0ac42 -- arborea, visconti-signoria. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  UYARI renkler.py: BEYAN EDILMEMIS PAYLASIM #de9bff -- kaminaljuyu-providencia, la-blanca-formatif. Kasitliysa PAYLASIM'a yazilmali, tesadufse ayrilmali.
+  RENK acikma: 15 kimlik ACIKLIK_TABANI_L=59'a cekildi (hex DEGISTI, ton/doygunluk AYNI):
+    L*=56.7  norvec-kralligi              #0b1650 -> #202460
+    L*=57.0  moskova                      #0f0f9c -> #2419a6
+    L*=57.5  kutai                        #4b0f15 -> #55191d
+    L*=57.5  kert                         #0808f0 -> #1b0ff4
+    L*=57.6  cunagadh                     #3c1515 -> #451d1c
+    L*=57.6  astarhan                     #421212 -> #4c1b1a
+    L*=57.6  savoya                       #12129f -> #2119a6
+    L*=57.7  afgan-durrani                #3c1239 -> #451b41
+    L*=58.1  gova-makassar                #281098 -> #30169d
+    L*=58.1  san-fan                      #4e1218 -> #55191d
+    L*=58.3  laos-kralliklari             #421539 -> #46193d
+    L*=58.3  bhopal                       #451539 -> #49193c
+    L*=58.4  litvanya-buyuk-dukalik       #060cff -> #1310ff
+    L*=58.8  kandy                        #600f3c -> #60103c
+    L*=59.0  nebhani                      #60121b -> #61131b
+  RENK acikma IKINCI GECIS (3 kimlik) - saf L-lift komsuya cok yaklastiriyordu, ton acisi da kaydirildi (ORHANGAZI M-1848):
+    L*=55.1  fransa-cumhuriyet            #09095a -> #00297c  (<-ingiltere DE=60.7)
+    L*=57.8  ferrara                      #300c93 -> #7a005c  (<-mantua DE=19.6)
+    L*=57.8  modena                       #300c93 -> #7a005c  (<-mantua DE=19.6)
+canlı veri 5650 nokta · 2274 kimlik · altlık #e8dfc8 · opaklık 0.44
+eşikler: komşudan ΔE ≥ 12 · altlıktan ≥ 15
+
+========================================================================
+ALTLIKTAN AYRIŞMAYAN — 0 kimlik (ΔE < 15)
+========================================================================
+  yok
+  düz zemin (#e8dfc8): 0 ihlal
+  kabartma EN KÖTÜ ton (koyu kabartma #d6cf87): 74 ihlal  — ton başına: açık kabartma #f2f1c1: 14 · koyu kabartma #d6cf87: 74
+  ⚠️ kabartma satırı ÇIKIŞ KODUNU ETKİLEMEZ (rapor) — dökümü: --ayrinti
+
+========================================================================
+DENİZLE KARIŞAN — DAL1 ΔE<18: 34 · DAL2 |ΔL*|<4∧ΔE<51 (ek): 40 · birleşim 74 (deniz #c4dcea)
+========================================================================
+   15.18  ΔL*14.00  adamava                  #2484d2  Adamava Emirliği (Fumbina)
+    3.67  ΔL* 3.07  akitanya-dukaligi        #8ec2ff  Akitanya (Guyenne) Dükalığı
+   17.35  ΔL*12.90  ancona-cumhuriyeti       #7878cb  ancona-cumhuriyeti
+   23.20  ΔL* 1.73  arnavutluk-iskenderbey   #fab1cf  Arnavutluk (Kastriota Direnişi)
+   15.16  ΔL* 8.89  aro-konfederasyonu       #24aed2  Aro Konfederasyonu
+    3.67  ΔL* 3.07  asturias                 #8ec2ff  Asturias Krallığı
+   30.58  ΔL* 0.28  atropatene               #5eecb2  Atropatene (Med Atropatene) Krallığı
+   18.48  ΔL* 3.22  avad                     #deabe4  Avad (Oudh) Nevablığı
+   27.64  ΔL* 0.13  avusturya-hollandasi     #8fe5ac  Avusturya Hollandası
+   14.45  ΔL*13.27  bambara                  #248ad2  Bambara Krallıkları (Segu ve Kaarta)
+   17.04  ΔL*12.25  besalu                   #3893a2  besalu
+   35.31  ΔL* 2.96  braunschweig-luneburg-dukaligi #0be5b2  Braunschweig-Lüneburg Dükalığı (Welf)
+   16.05  ΔL* 8.15  bundu                    #24b4d2  Bundu Emirliği
+   11.30  ΔL* 8.92  cenova                   #43a3f8  Cenova Cumhuriyeti
+   11.72  ΔL* 5.56  chalandritsa-baronluk    #69bbce  chalandritsa-baronluk
+   41.41  ΔL* 0.20  champagne-kontlugu       #88e873  Champagne Kontluğu
+   38.49  ΔL* 3.04  cohor-sultanligi         #eab463  Cohor (Johor) Sultanlığı
+   22.28  ΔL* 3.57  creek-konfederasyonu     #28d8d8  Krik Konfederasyonu
+   48.03  ΔL* 0.41  derbent-hanligi          #f5d149  Derbent Hanlığı
+   41.41  ΔL* 0.20  dogu-anglia              #88e873  Doğu Anglia Krallığı (Anglosakson)
+   37.84  ΔL* 3.50  dogu-macar-kralligi      #80cf6a  Doğu Macar Krallığı (Szapolyai / Zapolya)
+   17.03  ΔL*10.01  dvaravati                #03a6ff  Dvaravati Mon Krallıkları
+    5.61  ΔL* 5.16  el-argar-kultur          #73b7fd  El Argar Kültürü (Güneydoğu İberya)
+    3.31  ΔL* 2.56  emevi                    #8dc7fc  Emevî Hilâfeti (Benî Ümeyye)
+   17.85  ΔL*14.04  endulus-emevi            #7773a2  Endülüs Emevîleri (Kurtuba Emirliği / Hilâfeti)
+   26.14  ΔL* 1.91  fetret-suleyman          #8dd5a2  Emîr Süleyman Çelebi Saltanatı (Rumeli)
+   18.89  ΔL* 3.36  floransa                 #deabd8  Floransa Cumhuriyeti
+   21.52  ΔL* 1.30  frank                    #26e8f6  Frank Krallığı/İmparatorluğu (Merovenj-Karolenj)
+   23.30  ΔL* 1.26  germiyan                 #1eeaf3  Germiyanoğulları
+   35.49  ΔL* 2.93  imereti                  #deea90  Imereti Kralligi
+   35.76  ΔL* 2.50  kaffa                    #d2ea8d  Kaffa Krallığı
+   35.76  ΔL* 2.50  kaffa-kralligi           #d2ea8d  Kaffa Krallığı
+    9.04  ΔL* 8.53  kafsa-benirend-emirligi  #60a1ea  kafsa-benirend-emirligi
+   46.69  ΔL* 0.76  karnata-mithila          #bdd84a  karnata-mithila
+   31.29  ΔL* 0.76  karnatik                 #aee499  Karnatik Nevablığı
+   25.53  ΔL* 1.26  kulasekhara-cera         #1febe6  Kulasekhara (İkinci Çera / Çera Perumallar) Krallığı
+   14.40  ΔL* 8.82  lavo                     #9991d3  lavo
+   43.44  ΔL* 0.79  liberya                  #d2de60  Liberya Cumhuriyeti
+   18.89  ΔL* 1.74  lur-i-kucek              #ffccf3  Lur-i Küçek (Hurşîdîler)
+   40.46  ΔL* 2.48  macar-prensligi          #05eba2  Macar (Magyar) Prensliği
+   17.46  ΔL*11.21  mayorka                  #7484ed  Mayorka Krallığı
+   17.03  ΔL*10.01  ming-annam-idaresi       #03a6ff  Ming Çin'i Đại Việt İdaresi (Giao Chỉ)
+   14.66  ΔL*13.61  montferrat-markizligi    #4d82a8  Montferrat Markizliği
+   43.99  ΔL* 3.33  niebla                   #bac345  niebla
+   14.17  ΔL*13.35  obotrit-prensligi        #537fc9  obotrit-prensligi
+   37.04  ΔL* 2.62  pagan                    #e1e787  Pagan Krallığı (Burma)
+   13.79  ΔL* 0.09  piacenza-komunu          #77e3ed  piacenza-komunu
+   23.97  ΔL* 1.73  poni                     #1ee7ea  Poni (Borneo)
+   24.24  ΔL* 1.50  portekiz                 #34fcfc  Portekiz
+   17.03  ΔL*10.01  portekiz-malaka          #03a6ff  Portekiz Malakası
+   44.37  ΔL* 0.01  powys                    #b0e15c  Powys Krallığı
+   17.19  ΔL*15.44  prusya                   #2478d2  Prusya
+   10.52  ΔL* 2.38  rodos-sovalyeleri        #bcbbfe  Rodos (Saint Jean/Malta Şövalyeleri)
+   36.35  ΔL* 1.91  ryazan                   #cce787  Ryazan Knezliği
+   17.45  ΔL*12.62  saksonya-dukaligi        #0397c8  saksonya-dukaligi
+   16.82  ΔL* 3.28  sardinya-piyemonte       #28d7fb  Sardinya-Piyemonte Krallığı (Savoya)
+   25.42  ΔL* 2.63  serbedariler             #a5f3c3  Serbedârîler
+   24.55  ΔL* 2.63  sicilya-emirligi         #faa4f8  Sicilya Emirliği (Kelbîler ve ardıl mahallî emirlikler)
+   36.70  ΔL* 0.31  silezya-piast            #68ec93  Silezya (Piast) Dükalıkları
+    4.92  ΔL* 4.39  sipsong-panna            #6ebffc  Sipsong Panna (Çiang Rung, Tai Lü) Krallığı
+   18.00  ΔL*13.17  sirbistan                #518790  Sırbistan
+   13.66  ΔL*12.72  sirbistan-nemanjic       #2b8dd2  Sırbistan Krallığı (Nemanjić Hanedanı)
+   20.53  ΔL* 1.04  sirp-despotlugu          #55e4db  Sırp Despotluğu
+   17.03  ΔL*10.01  sonraki-han-5hanedan     #03a6ff  Sonraki Han (Shatuo, Bes Hanedan)
+   21.30  ΔL* 3.79  sovyet-rusya             #00d9ff  Sovyet Rusya
+   26.14  ΔL* 1.91  suleyman-celebi          #8dd5a2  Emîr Süleyman Çelebi (Rumeli)
+   26.13  ΔL* 0.64  tran-hanedani            #96e7b4  Trần Hanedanı (Đại Việt)
+   17.57  ΔL*11.90  valensiya-amiriler       #3b8bfd  valensiya-amiriler
+    3.67  ΔL* 3.07  vizigot                  #8ec2ff  Vizigot (Batı Got) Krallığı (Tolosa -> Toledo)
+   17.03  ΔL*10.01  yang-wu                  #03a6ff  Wu (Yang Wu) Krallığı
+   40.80  ΔL* 0.80  yatenga                  #84e472  Yatenga Krallığı
+   29.49  ΔL* 3.02  yunanistan               #20e0c0  Yunanistan
+   16.89  ΔL* 3.13  zankle-messana           #d4adf9  Zankle (Messana)
+   26.12  ΔL* 2.77  zaragoza-hudiler         #7cd2a1  Hûdîler (Saragosa Taifası)
+
+========================================================================
+KOMŞUSUYLA ÇAKIŞAN — 6 çift (ΔE < 12)
+========================================================================
+     2.2  emevi                  ↔ vizigot
+     4.0  hawaii-seflikleri      ↔ hayda
+     5.9  amalfi-cumhuriyeti     ↔ napoli-dukaligi
+     6.9  almanya                ↔ mecklenburg-dukaligi
+    11.3  aragon                 ↔ empuries
+    11.7  almanya                ↔ bern-cumhuriyeti
+
+========================================================================
+AYNI ANAHTARI PAYLAŞIP TARİHİ ÖRTÜŞEN — 27 çift (ΔE 0!)
+  (devletler.js 2315 kayıt · 21 anahtar paylaşımlı · 13 anahtar ardışık/örtüşmesiz: susuldu)
+========================================================================
+  almanya        almanya (0962-02-02→1945-06-05) ↔ nurnberg-imparatorluk-sehri (1219-01-01→1806-01-01)
+                 örtüşme 1219-01-01 → 1806-01-01 — bu pencerede AYIRT EDİLEMEZLER
+  almanya        almanya (0962-02-02→1945-06-05) ↔ augsburg-imparatorluk-sehri (1276-01-01→1806-01-01)
+                 örtüşme 1276-01-01 → 1806-01-01 — bu pencerede AYIRT EDİLEMEZLER
+  almanya        almanya (0962-02-02→1945-06-05) ↔ mainz-elektorlugu (1356-01-01→1803-01-01)
+                 örtüşme 1356-01-01 → 1803-01-01 — bu pencerede AYIRT EDİLEMEZLER
+  almanya        almanya (0962-02-02→1945-06-05) ↔ koeln-elektorlugu (1356-01-01→1801-01-01)
+                 örtüşme 1356-01-01 → 1801-01-01 — bu pencerede AYIRT EDİLEMEZLER
+  almanya        nurnberg-imparatorluk-sehri (1219-01-01→1806-01-01) ↔ augsburg-imparatorluk-sehri (1276-01-01→1806-01-01)
+                 örtüşme 1276-01-01 → 1806-01-01 — bu pencerede AYIRT EDİLEMEZLER
+  almanya        nurnberg-imparatorluk-sehri (1219-01-01→1806-01-01) ↔ mainz-elektorlugu (1356-01-01→1803-01-01)
+                 örtüşme 1356-01-01 → 1803-01-01 — bu pencerede AYIRT EDİLEMEZLER
+  almanya        nurnberg-imparatorluk-sehri (1219-01-01→1806-01-01) ↔ koeln-elektorlugu (1356-01-01→1801-01-01)
+                 örtüşme 1356-01-01 → 1801-01-01 — bu pencerede AYIRT EDİLEMEZLER
+  almanya        augsburg-imparatorluk-sehri (1276-01-01→1806-01-01) ↔ mainz-elektorlugu (1356-01-01→1803-01-01)
+                 örtüşme 1356-01-01 → 1803-01-01 — bu pencerede AYIRT EDİLEMEZLER
+  almanya        augsburg-imparatorluk-sehri (1276-01-01→1806-01-01) ↔ koeln-elektorlugu (1356-01-01→1801-01-01)
+                 örtüşme 1356-01-01 → 1801-01-01 — bu pencerede AYIRT EDİLEMEZLER
+  almanya        mainz-elektorlugu (1356-01-01→1803-01-01) ↔ koeln-elektorlugu (1356-01-01→1801-01-01)
+                 örtüşme 1356-01-01 → 1801-01-01 — bu pencerede AYIRT EDİLEMEZLER
+  delhi-sultanligi delhi-sultanligi (1206-01-01→1526-04-21) ↔ delhi-memluk (1206-01-01→1290-06-13)
+                 örtüşme 1206-01-01 → 1290-06-13 — bu pencerede AYIRT EDİLEMEZLER
+  delhi-sultanligi delhi-sultanligi (1206-01-01→1526-04-21) ↔ delhi-halaci (1290-06-13→1320-09-06)
+                 örtüşme 1290-06-13 → 1320-09-06 — bu pencerede AYIRT EDİLEMEZLER
+  delhi-sultanligi delhi-sultanligi (1206-01-01→1526-04-21) ↔ delhi-tugluk (1320-09-06→1414-05-28)
+                 örtüşme 1320-09-06 → 1414-05-28 — bu pencerede AYIRT EDİLEMEZLER
+  delhi-sultanligi delhi-sultanligi (1206-01-01→1526-04-21) ↔ delhi-seyyid (1414-05-28→1451-01-01)
+                 örtüşme 1414-05-28 → 1451-01-01 — bu pencerede AYIRT EDİLEMEZLER
+  delhi-sultanligi delhi-sultanligi (1206-01-01→1526-04-21) ↔ delhi-ludi (1451-01-01→1526-04-21)
+                 örtüşme 1451-01-01 → 1526-04-21 — bu pencerede AYIRT EDİLEMEZLER
+  ingiltere      yeni-guney-galler (1788-01-26→1901-01-01) ↔ weihaiwei-ingiliz (1898-07-01→1930-10-01)
+                 örtüşme 1898-07-01 → 1901-01-01 — bu pencerede AYIRT EDİLEMEZLER
+  ingiltere      weihaiwei-ingiliz (1898-07-01→1930-10-01) ↔ ingiliz-tanganika-mandasi (1922-07-20→1961-12-09)
+                 örtüşme 1922-07-20 → 1930-10-01 — bu pencerede AYIRT EDİLEMEZLER
+  ispanya        ispanyol-sahra (1884-12-26→1976-02-26) ↔ ispanya-cumhuriyet-2 (1931-04-14→1939-04-01)
+                 örtüşme 1931-04-14 → 1939-04-01 — bu pencerede AYIRT EDİLEMEZLER
+  laos-kralliklari laos-kralliklari (1707-01-01→1893-10-03) ↔ luang-prabang-krallik (1707-01-01→1893-10-03)
+                 örtüşme 1707-01-01 → 1893-10-03 — bu pencerede AYIRT EDİLEMEZLER
+  laos-kralliklari laos-kralliklari (1707-01-01→1893-10-03) ↔ vientiane-krallik (1707-01-01→1828-11-01)
+                 örtüşme 1707-01-01 → 1828-11-01 — bu pencerede AYIRT EDİLEMEZLER
+  laos-kralliklari laos-kralliklari (1707-01-01→1893-10-03) ↔ champasak-krallik (1713-01-01→1778-01-01)
+                 örtüşme 1713-01-01 → 1778-01-01 — bu pencerede AYIRT EDİLEMEZLER
+  laos-kralliklari luang-prabang-krallik (1707-01-01→1893-10-03) ↔ vientiane-krallik (1707-01-01→1828-11-01)
+                 örtüşme 1707-01-01 → 1828-11-01 — bu pencerede AYIRT EDİLEMEZLER
+  laos-kralliklari luang-prabang-krallik (1707-01-01→1893-10-03) ↔ champasak-krallik (1713-01-01→1778-01-01)
+                 örtüşme 1713-01-01 → 1778-01-01 — bu pencerede AYIRT EDİLEMEZLER
+  laos-kralliklari vientiane-krallik (1707-01-01→1828-11-01) ↔ champasak-krallik (1713-01-01→1778-01-01)
+                 örtüşme 1713-01-01 → 1778-01-01 — bu pencerede AYIRT EDİLEMEZLER
+  papalik        papalik (0756-01-01→1870-09-20) ↔ rimini-malatesta (1295-01-01→1500-01-01)
+                 örtüşme 1295-01-01 → 1500-01-01 — bu pencerede AYIRT EDİLEMEZLER
+  portekiz       portekiz-timor (1702-01-01→1975-11-28) ↔ portekiz-cumhuriyet (1910-10-05→1926-05-28)
+                 örtüşme 1910-10-05 → 1926-05-28 — bu pencerede AYIRT EDİLEMEZLER
+  qing-hanedani  qing-hanedani (1616-01-01→1912-02-12) ↔ qing-halha-aymaklari (1691-05-30→1911-12-29)
+                 örtüşme 1691-05-30 → 1911-12-29 — bu pencerede AYIRT EDİLEMEZLER
+
+========================================================================
+AYNI HEX'İ PAYLAŞIP EŞZAMANLI VE 600 KM'DEN YAKIN — 0 çift (ΔE 0!)
+========================================================================
+  yok
+  i 365 çift ÖLÇÜLEMEDİ — canlı veride dönemi olmayan kimlikler ('ölçülemedi' ≠ 'temiz') — dökümü: --ayrinti
+
+========================================================================
+YAKIN AMA DEĞMEYEN — 70 İHLAL (ΔE < 12 · eşzamanlı · 600 km'den yakın)
+  (Voronoi komşusu olmayan 490 çift kuruldu; komşu olanları yukarıdaki bölüm basıyor)
+========================================================================
+    0.94    396 km  buveyhi              ↔ samani               0935-1003
+    1.25     99 km  asti-komunu          ↔ milano-dukaligi      1097-1281
+    1.67    334 km  koch-bihar           ↔ tripura-manikya      1515-1949
+    2.00    497 km  duong-dinh-nghe      ↔ linyi-champa         0931-0937
+    2.76    547 km  annazi               ↔ sunik-kralligi       1038-1045
+    2.92    403 km  lori-kralligi        ↔ suriye-selcuklu      1079-1101
+    3.62     87 km  ildenizli            ↔ sunik-kralligi       1148-1170
+    4.14    282 km  mogol-imparatorlugu  ↔ pereyaslavl-knezligi 1206-1239
+    4.22    246 km  atinadukaligi        ↔ selanik-kralligi     1205-1225
+    4.22    294 km  atina-dukaligi       ↔ selanik-kralligi     1205-1225
+    4.72    283 km  floransa             ↔ vercelli-komunu      1141-1335
+    4.77    525 km  roma-cumhuriyeti-1798 ↔ sardinya-piyemonte   1798-1799
+    4.85    560 km  macaristan-habsburg  ↔ pomeranya-dukaligi   1526-1637
+    4.97    230 km  kipcak               ↔ pecenek              1054-1091
+    5.00    595 km  empuries             ↔ muvahhidler          1130-1269
+    5.38    312 km  cenova               ↔ sirbistan-nemanjic   1183-1402
+    5.82    246 km  atinadukaligi        ↔ selanik-imparatorlugu 1225-1246
+    5.82    294 km  atina-dukaligi       ↔ selanik-imparatorlugu 1225-1246
+    6.00    402 km  roma-cumhuriyeti-1849 ↔ sardinya-piyemonte   1849-1849
+    6.21    556 km  amalfi-cumhuriyeti   ↔ raska-buyuk-prensligi 1091-1131
+    6.23    480 km  etrusk-tarquinia     ↔ kartaca              -069--028
+    6.24     88 km  ezzelino-signoria    ↔ parma-komunu         1236-1259
+    6.26    553 km  atropatene           ↔ iberya-kartli        -030-0226
+    6.27     88 km  parma-komunu         ↔ verona-komunu        1164-1277
+    6.91    594 km  cenova               ↔ prusya               1701-1797
+    7.37    323 km  akragas              ↔ bruttii-birligi      -032--020
+    7.47    399 km  besalu               ↔ endulus-tavaif       1022-1094
+    7.67    483 km  gazneli              ↔ seddadiler-gence     0971-1075
+    7.86    254 km  brabant-dukaligi     ↔ hessen-landgrafligi  1264-1430
+    7.90    568 km  napoli-dukaligi      ↔ raska-buyuk-prensligi 1091-1137
+    7.92    419 km  karintiya-dukaligi   ↔ perugia-komunu       1139-1335
+    7.99    168 km  cenova               ↔ siena                1147-1555
+    8.20    382 km  bern-cumhuriyeti     ↔ padova-carrara       1337-1345
+    8.25    446 km  karintiya-dukaligi   ↔ piza                 1000-1335
+    8.32    183 km  abhazya-krallik      ↔ tiflis-emirligi      1000-1008
+    8.35    567 km  besalu               ↔ montferrat-markizligi 1000-1111
+    8.60    326 km  dogu-anglia          ↔ powys                0850-0869
+    8.61    292 km  iznik-imparatorlugu  ↔ kefalonya-palatin    1204-1261
+    8.62    201 km  vercelli-komunu      ↔ verona-komunu        1164-1277
+    8.71    259 km  padova-carrara       ↔ perugia-komunu       1337-1345
+    8.77    115 km  bergamo-komunu       ↔ montferrat-markizligi 1112-1333
+    8.93    365 km  chalandritsa-baronluk ↔ sirbistan            1281-1429
+    9.31    408 km  bern-cumhuriyeti     ↔ bologna-komunu       1281-1353
+    9.36    187 km  floransa             ↔ verona-komunu        1164-1277
+    9.53    596 km  lori-kralligi        ↔ musafiri             0982-1029
+    9.87    284 km  cenova               ↔ teke                 1321-1423
+    9.91    490 km  akhaia-birligi       ↔ bruttii-birligi      -027--020
+    9.93    192 km  kartaca              ↔ zankle-messana       -072--028
+   10.16    359 km  fransa               ↔ powys                0987-1283
+   10.34    213 km  bern-cumhuriyeti     ↔ fransa               1218-1353
+   10.35    398 km  karintiya-dukaligi   ↔ toskana-markizligi   1000-1162
+   10.64    261 km  byzantion-polis      ↔ odessos-polis        -054--007
+   10.68    323 km  atropatene           ↔ iskender-imparatorlugu -032--030
+   10.78    294 km  bern-cumhuriyeti     ↔ champagne-kontlugu   1218-1284
+   10.79    544 km  fenike-sehirleri     ↔ iskender-imparatorlugu -033--033
+   10.85    383 km  bosna-isgal          ↔ yunanistan           1878-1908
+   10.99    447 km  ancona-cumhuriyeti   ↔ vercelli-komunu      1150-1335
+   11.07    552 km  almanya              ↔ powys                0962-1283
+   11.14    578 km  bern-cumhuriyeti     ↔ perugia-komunu       1218-1353
+   11.22    524 km  avusturya            ↔ bern-cumhuriyeti     1282-1353
+   11.23    478 km  fransa               ↔ lubeck-sehri         1226-1793
+   11.27    297 km  arles-kralligi       ↔ urgell               0933-1032
+   11.32    155 km  bergamo-komunu       ↔ cenova               1112-1333
+   11.54    205 km  hollanda-malaka      ↔ ingiltere            1641-1825
+   11.58    554 km  etrusk-tarquinia     ↔ zankle-messana       -069--028
+   11.62    578 km  bohemya              ↔ verona-komunu        1198-1277
+   11.65    282 km  batav-cumhuriyeti    ↔ lubeck-sehri         1795-1810
+   11.85    370 km  kabace               ↔ racput               1206-1228
+   11.93    312 km  bern-cumhuriyeti     ↔ luksemburg-kontlugu  1218-1353
+   11.98    474 km  avusturya            ↔ lubeck-sehri         1282-1919
+
+  🟠 KÜNYE PENCERESİYLE 4 ÇİFT DAHA — veride henüz eşzamanlı değiller ama künyeleri örtüşüyor.
+     (BORÇ, ihlal değil: nokta partisi inince gerçek olacaklar)
+       6.50    281 km  bizans-katepanlik-italya ↔ dubrovnik            0975-1071
+       8.59    375 km  ingiltere            ↔ macaristan           1000-1946
+      10.27      0 km  bogdan               ↔ rusya                1359-1859
+      11.58    209 km  mecklenburg          ↔ pomeranya-dukaligi   1167-1637
+
+  i 420 çift SINIRDA (12 ≤ ΔE < 15) — EKRAN, çıkış kodunu etkilemez — dökümü: --ayrinti
+  i 84093 çift ÖLÇÜLEMEDİ ('ölçülemedi' ≠ 'temiz') — dökümü: --ayrinti
+
+========================================================================
+  🔴 0 görünmez · 6 çakışma · 27 aynı-anahtar örtüşmesi · 0 aynı-hex çakışması · 70 yakın-ama-değmeyen
+  ℹ️ rapor (çıkış kodunu etkilemez): 74 denizle karışan (DAL1 34 + DAL2-ek 40) · kabartma açık 14 · koyu 74
+30.11 03:41:49 ◀ çıkış 0 · py arac/renk_olc.py
+30.11 03:41:49 ▶ py arac/uret_altlik.py
+uret_petek.py'den okunan sabitler:
+   BOLGE [-180.0, -60.0, 180.0, 85.0] · KARA_TOL 0.002 · SADE_TOL 0.012 · SIRT_BUFFER -0.12 · BUYUK 82 ad
+gol (motorun olcutuyle)...
+  ⓘ göl KISMİ: 'Aral Gölü (tarihî, 1960 öncesi kıyı — yaklaşık)' 1281-01-01→1923-10-29; motor statik — şu dilimlerde de UYGULANDI: -11999-01-01→1281-01-01 · 1923-10-29→2000-12-31
+  goller.js: 1 tarihî göl düzeltmesi (Aral Gölü)
+   705 gol cizildi · 135 MODERN BARAJ elendi
+kara...
+   kara: MOTORUN ORTUSUNDEN alindi (sapma insa geregi 0)
+nehir (pencere ici HEPSI)...
+dag_alan + sirt_motorun...
+
+katman            parca        bayt
+------------------------------------
+kara                  1   9092.45 KB
+gol                   1    618.99 KB
+nehir              1454   1684.53 KB
+dag_alan            205    226.53 KB
+nehir_motorun        43     65.63 KB
+sirt_motorun        205    215.81 KB
+------------------------------------
+TOPLAM                      11.62 MB
+
+data/altlik.js yazildi — 11.63 MB
+30.11 03:42:31 ◀ çıkış 0 · py arac/uret_altlik.py
+30.11 03:42:31 ▶ py arac/uret_bekleyenler.py
+data/bekleyenler.js yazıldı
+   — SENDEN BEKLENEN         0 satır
+   — KÜLLİYAT ÇÖZÜLDÜ        0 satır
+   — GÖRSEL DOĞRULAMA        0 satır
+   ✓ KARAR BEKLEYENLER      17 satır
+   ✓ KUTUDAN GELEN YENİ KALEMLER 17 satır
+   ✓ 4 EYLÜL — BEŞ KARAR    17 satır
+   — İSTERSEN                0 satır
+   — HASADI                  0 satır
+   — SIRADAKİ DALGA          0 satır
+   — EKİP ÇİZELGESİ          0 satır
+   — DEVRİ                   0 satır
+   — VERDİĞİN                0 satır
+   — KAPANANLAR              0 satır
+   açık iş: beklenen 0 · görsel 0 · karar 17  →  ROZET 17
+   (isteğe bağlı 0 — rozete girmez)
+30.11 03:42:31 ◀ çıkış 0 · py arac/uret_bekleyenler.py
+30.11 03:42:31 GRUP turev BİTTİ: hepsi çıkış 0

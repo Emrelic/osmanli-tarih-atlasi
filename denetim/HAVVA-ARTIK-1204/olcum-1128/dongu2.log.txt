@@ -1,0 +1,2 @@
+29.11 12:45:05 TUR 1 BAŞLADI: nöbetçi PID 16796 · kullanılabilir 15.6 GB
+29.11 12:45:35 TUR 1: nöbetçi KENDİLİĞİNDEN bitti, çıkış kodu 4 · 0.01 sa

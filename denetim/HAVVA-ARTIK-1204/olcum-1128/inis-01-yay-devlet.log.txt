@@ -1,0 +1,23 @@
+hedef: devlet  (devletler_harita.js → devlet_parcalar.js + devlet_harita_ust.js)
+girdi 392.3 MB · halka 157374 · nokta 25177662 · sha 424c0b862f29  (115 sn)
+  yazıldı: devlet_parcalar.js 71.96 MB · devlet_harita_ust.js 5.42 MB  (toplam 77.37 MB)
+  → DİSKTEN gidiş-dönüş sınavı
+
+  ✅ SINAV GEÇTİ — yazılan dosyalardan kurulan metin ÖZGÜNLE BİREBİR.
+  392.3 MB → 77.37 MB   ×0.197
+  → katman 1 yenileniyor (on-dilim)
+açılış günü 1281-01-01 · dönem 11384, etkin 522 · halka 5133/157374 (3.3%) · nokta 205090
+  devlet_parca_on.js 0.65 MB   (tam havuz 71.96 MB)
+  gidiş-dönüş: ✓ BİREBİR  (56 sn)
+  → zaman dilimli parçalar yenileniyor (dilim-yaz devlet)
+dilim devlet: halka 157374 (kullanılan 157374) · parça 377 · eski parça silindi 6 · 4 sn
+  ✓ dilim sına devlet: 377 parça · 157374/157374 halka BİREBİR · 40 tarih kapsandı
+  ✓  kodlama kapısı: devlet_parcalar.js + devlet_harita_ust.js → özgün metin, sha256 424c0b862f29 ✓ · 3 küresel eksiksiz
+  ✓  katman 1: devlet_parca_on.js havuzla AYNI damga (424c0b862f29)
+  ✓  dilim: 377 parça havuzla AYNI damga (424c0b862f29)
+  ✓  kodlama kapısı: donem_parcalar.js + donemler_ust.js → özgün metin, sha256 cca7d489c643 ✓ · 8 küresel eksiksiz
+  ✓  katman 1: donem_parca_on.js havuzla AYNI damga (cca7d489c643)
+  ✓  dilim: 101 parça havuzla AYNI damga (cca7d489c643)
+  ✓  kodlama kapısı: petek_govde_parca.js + petek_govde_ust.js → özgün metin, sha256 c576df601eae ✓ · 2 küresel eksiksiz
+  ✓  kodlama kapısı: ufuk_bant_parcalar.js + ufuk_bantlari_ust.js → özgün metin, sha256 49d6b3682697 ✓ · 3 küresel eksiksiz
+  süre 538 sn

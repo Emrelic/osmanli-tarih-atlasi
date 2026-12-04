@@ -1,0 +1,9 @@
+30.11 03:42:40 GRUP paket BAŞLADI (kök C:/atlas-inis-1130)
+30.11 03:42:40 ▶ py arac/paketle.py yenile
+  data/paket_05.js — 1 kaynak değişmiş: data/devirler.js
+✓ 42 paket yeniden üretildi · değişen kaynak: 1
+30.11 03:43:04 ◀ çıkış 0 · py arac/paketle.py yenile
+30.11 03:43:04 ▶ py arac/surum_damgala.py
+dosya damgası: 175 etiket · 9 değişti
+30.11 03:43:17 ◀ çıkış 0 · py arac/surum_damgala.py
+30.11 03:43:17 GRUP paket BİTTİ: hepsi çıkış 0

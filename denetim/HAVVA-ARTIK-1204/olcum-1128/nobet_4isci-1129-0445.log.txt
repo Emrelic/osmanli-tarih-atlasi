@@ -1,0 +1,336 @@
+27.11 17:26:34 olcum_kos PID 9604 · başla 2026-11-28T02:05 · son 2026-11-30T08:00 · motor C:\atlas-olcum-1128\arac\uret_petek.py
+27.11 20:15:02 olcum_kos PID 8588 · başla 2026-11-28T02:05 · son 2026-11-30T08:00 · motor C:\atlas-olcum-1128\arac\uret_petek.py
+28.11 02:05:00 BAŞLADI: ölçer PID 2340 · boş RAM 12.2 GB
+28.11 02:06:00 tuz doğrulandı: d7de80374c5d
+28.11 02:06:00   🧱 ÖNBELLEK [genel: k1 · col · kusat · dolgu]: tuz geçen koşuyla AYNI ⇒ isabet bekleniyor
+28.11 02:06:00   🧱 ÖNBELLEK [geo: govde · osm · sb]: tuz geçen koşuyla AYNI ⇒ isabet bekleniyor
+28.11 02:06:00 nöbet · Kara-kısıtlı sahiplik: eğim yüzeyi (DEM) · özel 0.9 GB · çalışma 0.6 GB · tepe 0.6 GB · boş RAM 11.6 GB · boş commit 41.6 GB
+28.11 02:11:00 nöbet · Kara-kısıtlı sahiplik: A/B ölçümü (nehirsiz ikinci Dijkstra) · özel 1.7 GB · çalışma 1.5 GB · tepe 1.6 GB · boş RAM 10.7 GB · boş commit 40.7 GB
+28.11 02:16:00 nöbet · YÜRÜYÜŞ: petekler ızgaradan (Dijkstra sahibi; karar dışında Voronoi) · özel 2.1 GB · çalışma 1.6 GB · tepe 2.3 GB · boş RAM 10.5 GB · boş commit 40.5 GB
+28.11 02:21:00 nöbet · Kıyı kesimi (her hücre × KARA) + A1 YARIÇAP TAVANI · özel 2.4 GB · çalışma 1.9 GB · tepe 2.3 GB · boş RAM 10.7 GB · boş commit 40.7 GB
+28.11 02:26:01 nöbet · Ada kuralı (petekler kendi kara parçasına) · özel 2.4 GB · çalışma 1.9 GB · tepe 2.3 GB · boş RAM 10.7 GB · boş commit 40.7 GB
+28.11 02:31:01 nöbet · Ada kuralı (petekler kendi kara parçasına) · özel 2.4 GB · çalışma 1.9 GB · tepe 2.3 GB · boş RAM 10.7 GB · boş commit 40.7 GB
+28.11 02:36:01 nöbet · Varlık epokları (kur:/bit:) — kuşatılmışlık ön geçişi · özel 2.7 GB · çalışma 2.2 GB · tepe 2.3 GB · boş RAM 10.3 GB · boş commit 40.2 GB
+28.11 02:41:01 nöbet · Varlık epokları (kur:/bit:) — kuşatılmışlık ön geçişi · özel 2.9 GB · çalışma 2.4 GB · tepe 2.5 GB · boş RAM 10.0 GB · boş commit 40.0 GB
+28.11 02:46:01 nöbet · Varlık epokları (kur:/bit:) — kuşatılmışlık ön geçişi · özel 2.9 GB · çalışma 2.4 GB · tepe 2.5 GB · boş RAM 12.2 GB · boş commit 42.1 GB
+28.11 02:51:01 nöbet · Varlık epokları (kur:/bit:) — kuşatılmışlık ön geçişi · özel 2.8 GB · çalışma 2.3 GB · tepe 2.5 GB · boş RAM 12.6 GB · boş commit 42.4 GB
+28.11 02:56:01 nöbet · Varlık epokları (kur:/bit:) — kuşatılmışlık ön geçişi · özel 2.8 GB · çalışma 2.3 GB · tepe 2.5 GB · boş RAM 12.6 GB · boş commit 42.5 GB
+28.11 03:01:01 nöbet · Varlık epokları (kur:/bit:) — kuşatılmışlık ön geçişi · özel 2.8 GB · çalışma 2.3 GB · tepe 2.5 GB · boş RAM 12.6 GB · boş commit 42.4 GB
+28.11 03:06:01 nöbet · Varlık epokları (kur:/bit:) — kuşatılmışlık ön geçişi · özel 2.8 GB · çalışma 2.3 GB · tepe 2.5 GB · boş RAM 12.6 GB · boş commit 42.5 GB
+28.11 03:11:01 nöbet · Varlık epokları (kur:/bit:) — kuşatılmışlık ön geçişi · özel 2.8 GB · çalışma 2.3 GB · tepe 2.5 GB · boş RAM 12.6 GB · boş commit 42.4 GB
+28.11 03:16:01 nöbet · Varlık epokları (kur:/bit:) — kuşatılmışlık ön geçişi · özel 2.8 GB · çalışma 2.4 GB · tepe 2.5 GB · boş RAM 12.5 GB · boş commit 42.4 GB
+28.11 03:21:02 nöbet · Varlık epokları (kur:/bit:) — kuşatılmışlık ön geçişi · özel 2.8 GB · çalışma 2.3 GB · tepe 2.5 GB · boş RAM 12.6 GB · boş commit 42.5 GB
+28.11 03:26:02 nöbet · Varlık epokları (kur:/bit:) — kuşatılmışlık ön geçişi · özel 2.8 GB · çalışma 2.4 GB · tepe 2.5 GB · boş RAM 12.6 GB · boş commit 42.5 GB
+28.11 03:31:02 nöbet · Varlık epokları (kur:/bit:) — kuşatılmışlık ön geçişi · özel 2.8 GB · çalışma 2.3 GB · tepe 2.5 GB · boş RAM 12.6 GB · boş commit 42.5 GB
+28.11 03:36:02 nöbet · Varlık epokları (kur:/bit:) — kuşatılmışlık ön geçişi · özel 2.8 GB · çalışma 2.3 GB · tepe 2.5 GB · boş RAM 12.6 GB · boş commit 42.5 GB
+28.11 03:41:02 nöbet · Varlık epokları (kur:/bit:) — kuşatılmışlık ön geçişi · özel 2.8 GB · çalışma 2.4 GB · tepe 2.5 GB · boş RAM 12.6 GB · boş commit 42.5 GB
+28.11 03:46:02 nöbet · YÜRÜYÜŞ: ekleyici kapı saat matrisi (yerel Dijkstra, 80 saat) · özel 2.8 GB · çalışma 2.3 GB · tepe 2.5 GB · boş RAM 12.5 GB · boş commit 42.4 GB
+28.11 03:51:02 nöbet · Yabancı devlet gövdeleri · özel 7.7 GB · çalışma 7.2 GB · tepe 7.3 GB · boş RAM 8.0 GB · boş commit 37.9 GB
+28.11 03:56:02 nöbet · Yabancı devlet gövdeleri · özel 7.9 GB · çalışma 7.4 GB · tepe 7.4 GB · boş RAM 7.9 GB · boş commit 37.8 GB
+28.11 04:01:02 nöbet · Yabancı devlet gövdeleri · özel 7.9 GB · çalışma 7.4 GB · tepe 7.4 GB · boş RAM 7.9 GB · boş commit 37.8 GB
+28.11 04:06:02 nöbet · Yabancı devlet gövdeleri · özel 8.0 GB · çalışma 7.4 GB · tepe 7.6 GB · boş RAM 8.0 GB · boş commit 37.8 GB
+28.11 04:11:02 nöbet · Yabancı devlet gövdeleri · özel 8.1 GB · çalışma 7.5 GB · tepe 7.7 GB · boş RAM 7.7 GB · boş commit 37.5 GB
+28.11 04:16:03 nöbet · Yabancı devlet gövdeleri · özel 8.4 GB · çalışma 7.8 GB · tepe 7.9 GB · boş RAM 7.5 GB · boş commit 37.3 GB
+28.11 04:21:03 nöbet · Yabancı devlet gövdeleri · özel 8.4 GB · çalışma 7.9 GB · tepe 8.0 GB · boş RAM 7.5 GB · boş commit 37.3 GB
+28.11 04:26:03 nöbet · Yabancı devlet gövdeleri · özel 8.4 GB · çalışma 7.9 GB · tepe 8.1 GB · boş RAM 6.9 GB · boş commit 36.7 GB
+28.11 04:31:03 nöbet · Yabancı devlet gövdeleri · özel 8.5 GB · çalışma 7.9 GB · tepe 8.2 GB · boş RAM 6.6 GB · boş commit 36.4 GB
+28.11 04:36:03 nöbet · Yabancı devlet gövdeleri · özel 8.7 GB · çalışma 8.2 GB · tepe 8.2 GB · boş RAM 6.7 GB · boş commit 36.4 GB
+28.11 04:41:03 nöbet · Yabancı devlet gövdeleri · özel 8.6 GB · çalışma 8.1 GB · tepe 8.3 GB · boş RAM 6.5 GB · boş commit 36.3 GB
+28.11 04:46:03 nöbet · Yabancı devlet gövdeleri · özel 8.7 GB · çalışma 8.2 GB · tepe 8.4 GB · boş RAM 6.1 GB · boş commit 35.9 GB
+28.11 04:51:03 nöbet · Yabancı devlet gövdeleri · özel 8.8 GB · çalışma 7.8 GB · tepe 8.5 GB · boş RAM 6.5 GB · boş commit 36.3 GB
+28.11 04:56:03 nöbet · Yabancı devlet gövdeleri · özel 9.2 GB · çalışma 8.2 GB · tepe 8.5 GB · boş RAM 6.2 GB · boş commit 36.0 GB
+28.11 05:01:03 nöbet · Yabancı devlet gövdeleri · özel 9.1 GB · çalışma 5.7 GB · tepe 8.5 GB · boş RAM 7.4 GB · boş commit 37.2 GB
+28.11 05:06:03 nöbet · Yabancı devlet gövdeleri · özel 9.4 GB · çalışma 3.5 GB · tepe 8.5 GB · boş RAM 9.0 GB · boş commit 38.8 GB
+28.11 05:11:04 nöbet · Yabancı devlet gövdeleri · özel 9.5 GB · çalışma 3.5 GB · tepe 8.5 GB · boş RAM 9.1 GB · boş commit 38.9 GB
+28.11 05:16:04 nöbet · Yabancı devlet gövdeleri · özel 9.4 GB · çalışma 3.4 GB · tepe 8.5 GB · boş RAM 9.1 GB · boş commit 38.9 GB
+28.11 05:21:04 nöbet · Yabancı devlet gövdeleri · özel 9.8 GB · çalışma 3.8 GB · tepe 8.5 GB · boş RAM 9.2 GB · boş commit 39.0 GB
+28.11 05:26:04 nöbet · Yabancı devlet gövdeleri · özel 9.9 GB · çalışma 3.9 GB · tepe 8.5 GB · boş RAM 9.1 GB · boş commit 38.8 GB
+28.11 05:31:04 nöbet · Yabancı devlet gövdeleri · özel 10.0 GB · çalışma 4.1 GB · tepe 8.5 GB · boş RAM 8.9 GB · boş commit 38.7 GB
+28.11 05:36:04 nöbet · Yabancı devlet gövdeleri · özel 10.1 GB · çalışma 4.2 GB · tepe 8.5 GB · boş RAM 8.8 GB · boş commit 38.6 GB
+28.11 05:41:04 nöbet · Yabancı devlet gövdeleri · özel 10.3 GB · çalışma 4.3 GB · tepe 8.5 GB · boş RAM 8.7 GB · boş commit 38.4 GB
+28.11 05:46:04 nöbet · Yabancı devlet gövdeleri · özel 10.2 GB · çalışma 4.3 GB · tepe 8.5 GB · boş RAM 8.7 GB · boş commit 38.5 GB
+28.11 05:51:04 nöbet · Yabancı devlet gövdeleri · özel 10.3 GB · çalışma 4.4 GB · tepe 8.5 GB · boş RAM 8.6 GB · boş commit 38.4 GB
+28.11 05:56:04 nöbet · Yabancı devlet gövdeleri · özel 10.5 GB · çalışma 4.6 GB · tepe 8.5 GB · boş RAM 8.5 GB · boş commit 38.3 GB
+28.11 06:01:04 nöbet · Yabancı devlet gövdeleri · özel 10.8 GB · çalışma 4.9 GB · tepe 8.5 GB · boş RAM 8.1 GB · boş commit 37.9 GB
+28.11 06:06:05 nöbet · Yabancı devlet gövdeleri · özel 10.9 GB · çalışma 8.7 GB · tepe 8.7 GB · boş RAM 5.4 GB · boş commit 35.2 GB
+28.11 06:11:05 nöbet · Yabancı devlet gövdeleri · özel 10.8 GB · çalışma 8.6 GB · tepe 8.8 GB · boş RAM 5.4 GB · boş commit 35.2 GB
+28.11 06:16:05 nöbet · Yabancı devlet gövdeleri · özel 10.9 GB · çalışma 8.7 GB · tepe 9.0 GB · boş RAM 5.2 GB · boş commit 35.0 GB
+28.11 06:21:05 nöbet · Yabancı devlet gövdeleri · özel 11.3 GB · çalışma 9.1 GB · tepe 9.2 GB · boş RAM 4.9 GB · boş commit 34.7 GB
+28.11 06:26:05 nöbet · Yabancı devlet gövdeleri · özel 11.2 GB · çalışma 9.1 GB · tepe 9.3 GB · boş RAM 5.0 GB · boş commit 34.8 GB
+28.11 06:31:05 nöbet · Yabancı devlet gövdeleri · özel 11.5 GB · çalışma 9.4 GB · tepe 9.4 GB · boş RAM 4.7 GB · boş commit 34.5 GB
+28.11 06:36:05 nöbet · Yabancı devlet gövdeleri · özel 11.7 GB · çalışma 9.6 GB · tepe 9.6 GB · boş RAM 4.6 GB · boş commit 34.3 GB
+28.11 06:41:05 nöbet · Yabancı devlet gövdeleri · özel 11.6 GB · çalışma 9.5 GB · tepe 9.7 GB · boş RAM 4.6 GB · boş commit 34.4 GB
+28.11 06:46:05 nöbet · Yabancı devlet gövdeleri · özel 11.7 GB · çalışma 9.6 GB · tepe 9.9 GB · boş RAM 4.4 GB · boş commit 34.2 GB
+28.11 06:51:05 nöbet · Yabancı devlet gövdeleri · özel 11.9 GB · çalışma 9.8 GB · tepe 10.0 GB · boş RAM 4.3 GB · boş commit 34.1 GB
+28.11 06:56:05 nöbet · Yabancı devlet gövdeleri · özel 12.2 GB · çalışma 10.0 GB · tepe 10.2 GB · boş RAM 4.1 GB · boş commit 33.9 GB
+28.11 07:01:06 nöbet · Yabancı devlet gövdeleri · özel 12.2 GB · çalışma 10.0 GB · tepe 10.2 GB · boş RAM 4.0 GB · boş commit 33.8 GB
+28.11 07:06:06 nöbet · Yabancı devlet gövdeleri · özel 12.4 GB · çalışma 10.1 GB · tepe 10.4 GB · boş RAM 3.9 GB · boş commit 33.7 GB
+28.11 07:11:06 nöbet · Yabancı devlet gövdeleri · özel 12.6 GB · çalışma 10.3 GB · tepe 10.5 GB · boş RAM 3.7 GB · boş commit 33.5 GB
+28.11 07:16:06 nöbet · Yabancı devlet gövdeleri · özel 12.7 GB · çalışma 10.4 GB · tepe 10.6 GB · boş RAM 3.7 GB · boş commit 33.4 GB
+28.11 07:21:06 nöbet · Yabancı devlet gövdeleri · özel 13.1 GB · çalışma 10.7 GB · tepe 10.8 GB · boş RAM 3.4 GB · boş commit 33.1 GB
+28.11 07:26:06 nöbet · Yabancı devlet gövdeleri · özel 13.2 GB · çalışma 10.9 GB · tepe 10.9 GB · boş RAM 3.2 GB · boş commit 33.0 GB
+28.11 07:31:06 nöbet · Yabancı devlet gövdeleri · özel 13.2 GB · çalışma 10.9 GB · tepe 11.1 GB · boş RAM 3.3 GB · boş commit 33.0 GB
+28.11 07:36:06 nöbet · Yabancı devlet gövdeleri · özel 13.4 GB · çalışma 11.0 GB · tepe 11.3 GB · boş RAM 3.2 GB · boş commit 32.9 GB
+28.11 07:41:06 nöbet · Yabancı devlet gövdeleri · özel 13.5 GB · çalışma 11.2 GB · tepe 11.4 GB · boş RAM 3.1 GB · boş commit 32.7 GB
+28.11 07:46:06 nöbet · Yabancı devlet gövdeleri · özel 13.9 GB · çalışma 11.5 GB · tepe 11.5 GB · boş RAM 2.8 GB · boş commit 32.4 GB
+28.11 07:51:06 nöbet · Yabancı devlet gövdeleri · özel 13.9 GB · çalışma 11.5 GB · tepe 11.8 GB · boş RAM 2.8 GB · boş commit 32.4 GB
+28.11 07:56:07 nöbet · Yabancı devlet gövdeleri · özel 14.1 GB · çalışma 11.7 GB · tepe 11.9 GB · boş RAM 3.8 GB · boş commit 32.2 GB
+28.11 08:01:07 nöbet · Yabancı devlet gövdeleri · özel 14.4 GB · çalışma 12.1 GB · tepe 12.1 GB · boş RAM 3.4 GB · boş commit 31.8 GB
+28.11 08:06:07 nöbet · Yabancı devlet gövdeleri · özel 14.6 GB · çalışma 12.2 GB · tepe 12.2 GB · boş RAM 3.4 GB · boş commit 31.7 GB
+28.11 08:11:07 nöbet · Yabancı devlet gövdeleri · özel 14.6 GB · çalışma 12.2 GB · tepe 12.4 GB · boş RAM 3.3 GB · boş commit 31.7 GB
+28.11 08:16:07 nöbet · Yabancı devlet gövdeleri · özel 14.8 GB · çalışma 12.4 GB · tepe 12.6 GB · boş RAM 3.2 GB · boş commit 31.5 GB
+28.11 08:21:07 nöbet · Yabancı devlet gövdeleri · özel 15.0 GB · çalışma 12.6 GB · tepe 12.7 GB · boş RAM 3.0 GB · boş commit 31.4 GB
+28.11 08:26:07 nöbet · Yabancı devlet gövdeleri · özel 15.2 GB · çalışma 12.8 GB · tepe 12.9 GB · boş RAM 2.8 GB · boş commit 31.1 GB
+28.11 08:31:07 nöbet · Yabancı devlet gövdeleri · özel 15.5 GB · çalışma 13.1 GB · tepe 13.1 GB · boş RAM 2.4 GB · boş commit 30.8 GB
+28.11 08:36:07 nöbet · Yabancı devlet gövdeleri · özel 15.6 GB · çalışma 13.2 GB · tepe 13.3 GB · boş RAM 2.3 GB · boş commit 30.7 GB
+28.11 08:41:07 nöbet · Yabancı devlet gövdeleri · özel 15.8 GB · çalışma 13.4 GB · tepe 13.5 GB · boş RAM 2.1 GB · boş commit 30.4 GB
+28.11 08:46:08 nöbet · Yabancı devlet gövdeleri · özel 16.0 GB · çalışma 13.6 GB · tepe 13.7 GB · boş RAM 1.6 GB · boş commit 30.0 GB
+28.11 08:51:08 nöbet · Yabancı devlet gövdeleri · özel 16.1 GB · çalışma 13.6 GB · tepe 13.8 GB · boş RAM 1.4 GB · boş commit 29.8 GB
+28.11 08:56:08 nöbet · Yabancı devlet gövdeleri · özel 16.2 GB · çalışma 13.6 GB · tepe 13.8 GB · boş RAM 1.4 GB · boş commit 29.8 GB
+28.11 09:00:08 öncelik PID 2340 → IDLE
+28.11 09:01:08 ASKIYA ALINDI (mesai): çalışma kümesi 13.7 GB · boş RAM 1.4 GB
+28.11 09:01:08 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 13.7 GB · tepe 13.9 GB · boş RAM 1.4 GB · boş commit 29.8 GB · ASKIDA · mesai
+28.11 09:06:08 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 9.1 GB · boş commit 37.1 GB · ASKIDA · mesai
+28.11 09:11:08 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.9 GB · boş commit 37.0 GB · ASKIDA · mesai
+28.11 09:16:08 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 9.2 GB · boş commit 37.1 GB · ASKIDA · mesai
+28.11 09:21:08 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 9.3 GB · boş commit 37.2 GB · ASKIDA · mesai
+28.11 09:26:08 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 9.2 GB · boş commit 37.1 GB · ASKIDA · mesai
+28.11 09:31:08 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 9.0 GB · boş commit 36.9 GB · ASKIDA · mesai
+28.11 09:36:09 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 9.1 GB · boş commit 37.0 GB · ASKIDA · mesai
+28.11 09:41:09 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.8 GB · boş commit 36.9 GB · ASKIDA · mesai
+28.11 09:46:09 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.9 GB · boş commit 37.0 GB · ASKIDA · mesai
+28.11 09:51:09 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 9.0 GB · boş commit 37.0 GB · ASKIDA · mesai
+28.11 09:56:09 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 9.1 GB · boş commit 37.1 GB · ASKIDA · mesai
+28.11 10:01:09 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.9 GB · boş commit 36.9 GB · ASKIDA · mesai
+28.11 10:06:09 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 9.1 GB · boş commit 37.1 GB · ASKIDA · mesai
+28.11 10:11:09 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 9.0 GB · boş commit 37.1 GB · ASKIDA · mesai
+28.11 10:16:09 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 9.0 GB · boş commit 37.1 GB · ASKIDA · mesai
+28.11 10:21:09 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 9.1 GB · boş commit 37.1 GB · ASKIDA · mesai
+28.11 10:26:10 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.4 GB · boş commit 36.5 GB · ASKIDA · mesai
+28.11 10:31:10 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.6 GB · boş commit 36.6 GB · ASKIDA · mesai
+28.11 10:36:10 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.7 GB · boş commit 36.7 GB · ASKIDA · mesai
+28.11 10:41:10 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.8 GB · boş commit 36.8 GB · ASKIDA · mesai
+28.11 10:46:10 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.6 GB · boş commit 36.6 GB · ASKIDA · mesai
+28.11 10:51:10 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.7 GB · boş commit 36.7 GB · ASKIDA · mesai
+28.11 10:56:10 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.7 GB · boş commit 36.7 GB · ASKIDA · mesai
+28.11 11:01:10 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.5 GB · boş commit 36.6 GB · ASKIDA · mesai
+28.11 11:06:10 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.2 GB · boş commit 36.2 GB · ASKIDA · mesai
+28.11 11:11:10 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.5 GB · boş commit 36.5 GB · ASKIDA · mesai
+28.11 11:16:11 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.5 GB · boş commit 36.6 GB · ASKIDA · mesai
+28.11 11:21:11 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.8 GB · boş commit 36.9 GB · ASKIDA · mesai
+28.11 11:26:11 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.7 GB · boş commit 36.8 GB · ASKIDA · mesai
+28.11 11:31:11 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.8 GB · boş commit 36.9 GB · ASKIDA · mesai
+28.11 11:36:11 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.7 GB · boş commit 36.8 GB · ASKIDA · mesai
+28.11 11:41:11 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.7 GB · boş commit 36.7 GB · ASKIDA · mesai
+28.11 11:46:11 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.7 GB · boş commit 36.8 GB · ASKIDA · mesai
+28.11 11:51:11 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.7 GB · boş commit 36.7 GB · ASKIDA · mesai
+28.11 11:56:11 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.9 GB · boş commit 36.9 GB · ASKIDA · mesai
+28.11 12:01:11 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.8 GB · boş commit 36.8 GB · ASKIDA · mesai
+28.11 12:06:12 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.8 GB · boş commit 36.8 GB · ASKIDA · mesai
+28.11 12:11:12 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.7 GB · boş commit 36.8 GB · ASKIDA · mesai
+28.11 12:16:12 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.8 GB · boş commit 36.8 GB · ASKIDA · mesai
+28.11 12:21:12 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 9.1 GB · boş commit 37.1 GB · ASKIDA · mesai
+28.11 12:26:12 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 9.1 GB · boş commit 37.1 GB · ASKIDA · mesai
+28.11 12:31:12 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 9.2 GB · boş commit 37.2 GB · ASKIDA · mesai
+28.11 12:36:12 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 9.2 GB · boş commit 37.2 GB · ASKIDA · mesai
+28.11 12:41:12 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 9.2 GB · boş commit 37.3 GB · ASKIDA · mesai
+28.11 12:46:12 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 9.0 GB · boş commit 37.1 GB · ASKIDA · mesai
+28.11 12:51:12 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 9.0 GB · boş commit 37.0 GB · ASKIDA · mesai
+28.11 12:56:13 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 9.2 GB · boş commit 37.3 GB · ASKIDA · mesai
+28.11 13:01:13 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 9.1 GB · boş commit 37.2 GB · ASKIDA · mesai
+28.11 13:06:13 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 9.1 GB · boş commit 37.2 GB · ASKIDA · mesai
+28.11 13:11:13 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 9.1 GB · boş commit 37.2 GB · ASKIDA · mesai
+28.11 13:16:13 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 9.3 GB · boş commit 37.3 GB · ASKIDA · mesai
+28.11 13:21:13 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 9.1 GB · boş commit 37.2 GB · ASKIDA · mesai
+28.11 13:26:13 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 9.2 GB · boş commit 37.3 GB · ASKIDA · mesai
+28.11 13:31:13 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 9.2 GB · boş commit 37.3 GB · ASKIDA · mesai
+28.11 13:36:13 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 9.0 GB · boş commit 37.1 GB · ASKIDA · mesai
+28.11 13:41:13 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.9 GB · boş commit 36.9 GB · ASKIDA · mesai
+28.11 13:46:13 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.9 GB · boş commit 37.0 GB · ASKIDA · mesai
+28.11 13:51:14 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 9.1 GB · boş commit 37.1 GB · ASKIDA · mesai
+28.11 13:56:14 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 9.2 GB · boş commit 37.3 GB · ASKIDA · mesai
+28.11 14:01:14 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 9.1 GB · boş commit 37.2 GB · ASKIDA · mesai
+28.11 14:06:14 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.9 GB · boş commit 37.0 GB · ASKIDA · mesai
+28.11 14:11:14 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.9 GB · boş commit 37.0 GB · ASKIDA · mesai
+28.11 14:16:14 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.7 GB · boş commit 36.8 GB · ASKIDA · mesai
+28.11 14:21:14 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.0 GB · boş commit 36.1 GB · ASKIDA · mesai
+28.11 14:26:14 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.2 GB · boş commit 36.3 GB · ASKIDA · mesai
+28.11 14:31:14 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.2 GB · boş commit 36.3 GB · ASKIDA · mesai
+28.11 14:36:14 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.2 GB · boş commit 36.3 GB · ASKIDA · mesai
+28.11 14:41:15 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.0 GB · boş commit 36.1 GB · ASKIDA · mesai
+28.11 14:46:15 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 7.8 GB · boş commit 35.9 GB · ASKIDA · mesai
+28.11 14:51:15 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 7.9 GB · boş commit 36.0 GB · ASKIDA · mesai
+28.11 14:56:15 nöbet · Yabancı devlet gövdeleri · özel 16.3 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 7.7 GB · boş commit 35.8 GB · ASKIDA · mesai
+28.11 15:01:15 nöbet · Yabancı devlet gövdeleri · özel 16.4 GB · çalışma 1.5 GB · tepe 13.9 GB · boş RAM 6.6 GB · boş commit 34.8 GB · ASKIDA · mesai
+28.11 15:06:15 nöbet · Yabancı devlet gövdeleri · özel 16.5 GB · çalışma 0.7 GB · tepe 13.9 GB · boş RAM 7.5 GB · boş commit 35.3 GB · ASKIDA · mesai
+28.11 15:11:15 nöbet · Yabancı devlet gövdeleri · özel 16.6 GB · çalışma 5.0 GB · tepe 13.9 GB · boş RAM 4.6 GB · boş commit 32.2 GB · ASKIDA · mesai
+28.11 15:16:16 nöbet · Yabancı devlet gövdeleri · özel 16.7 GB · çalışma 1.3 GB · tepe 13.9 GB · boş RAM 7.2 GB · boş commit 34.9 GB · ASKIDA · mesai
+28.11 15:21:16 nöbet · Yabancı devlet gövdeleri · özel 16.9 GB · çalışma 0.8 GB · tepe 13.9 GB · boş RAM 9.1 GB · boş commit 35.3 GB · ASKIDA · mesai
+28.11 15:26:16 nöbet · Yabancı devlet gövdeleri · özel 18.1 GB · çalışma 5.0 GB · tepe 13.9 GB · boş RAM 3.9 GB · boş commit 31.5 GB · ASKIDA · mesai
+28.11 15:31:16 nöbet · Yabancı devlet gövdeleri · özel 19.0 GB · çalışma 2.7 GB · tepe 13.9 GB · boş RAM 5.9 GB · boş commit 33.4 GB · ASKIDA · mesai
+28.11 15:36:16 nöbet · Yabancı devlet gövdeleri · özel 19.0 GB · çalışma 1.0 GB · tepe 13.9 GB · boş RAM 9.1 GB · boş commit 34.3 GB · ASKIDA · mesai
+28.11 15:41:16 nöbet · Yabancı devlet gövdeleri · özel 19.1 GB · çalışma 0.8 GB · tepe 13.9 GB · boş RAM 9.4 GB · boş commit 34.3 GB · ASKIDA · mesai
+28.11 15:46:17 nöbet · Yabancı devlet gövdeleri · özel 19.2 GB · çalışma 0.9 GB · tepe 13.9 GB · boş RAM 9.4 GB · boş commit 34.3 GB · ASKIDA · mesai
+28.11 15:51:17 nöbet · Yabancı devlet gövdeleri · özel 19.2 GB · çalışma 0.8 GB · tepe 13.9 GB · boş RAM 9.4 GB · boş commit 34.3 GB · ASKIDA · mesai
+28.11 15:56:17 nöbet · Yabancı devlet gövdeleri · özel 19.5 GB · çalışma 0.9 GB · tepe 13.9 GB · boş RAM 9.5 GB · boş commit 34.2 GB · ASKIDA · mesai
+28.11 16:01:17 nöbet · Yabancı devlet gövdeleri · özel 19.4 GB · çalışma 1.7 GB · tepe 13.9 GB · boş RAM 7.0 GB · boş commit 33.6 GB · ASKIDA · mesai
+28.11 16:06:17 nöbet · Yabancı devlet gövdeleri · özel 19.5 GB · çalışma 0.7 GB · tepe 13.9 GB · boş RAM 8.0 GB · boş commit 34.1 GB · ASKIDA · mesai
+28.11 16:11:17 nöbet · Yabancı devlet gövdeleri · özel 19.6 GB · çalışma 0.8 GB · tepe 13.9 GB · boş RAM 9.0 GB · boş commit 34.2 GB · ASKIDA · mesai
+28.11 16:16:17 nöbet · Yabancı devlet gövdeleri · özel 19.6 GB · çalışma 5.0 GB · tepe 13.9 GB · boş RAM 3.6 GB · boş commit 31.0 GB · ASKIDA · mesai
+28.11 16:21:18 nöbet · Yabancı devlet gövdeleri · özel 19.9 GB · çalışma 3.6 GB · tepe 13.9 GB · boş RAM 5.7 GB · boş commit 32.1 GB · ASKIDA · mesai
+28.11 16:26:18 nöbet · Yabancı devlet gövdeleri · özel 20.5 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 7.2 GB · boş commit 34.7 GB · ASKIDA · mesai
+28.11 16:31:18 nöbet · Yabancı devlet gövdeleri · özel 20.5 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 8.9 GB · boş commit 34.7 GB · ASKIDA · mesai
+28.11 16:36:18 nöbet · Yabancı devlet gövdeleri · özel 20.5 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 10.5 GB · boş commit 34.8 GB · ASKIDA · mesai
+28.11 16:41:18 nöbet · Yabancı devlet gövdeleri · özel 20.5 GB · çalışma 0.0 GB · tepe 13.9 GB · boş RAM 10.4 GB · boş commit 34.5 GB · ASKIDA · mesai
+28.11 16:46:18 nöbet · Yabancı devlet gövdeleri · özel 20.6 GB · çalışma 2.5 GB · tepe 13.9 GB · boş RAM 4.7 GB · boş commit 32.8 GB · ASKIDA · mesai
+28.11 16:51:18 nöbet · Yabancı devlet gövdeleri · özel 21.0 GB · çalışma 1.8 GB · tepe 13.9 GB · boş RAM 7.6 GB · boş commit 33.0 GB · ASKIDA · mesai
+28.11 16:56:19 nöbet · Yabancı devlet gövdeleri · özel 21.1 GB · çalışma 1.3 GB · tepe 13.9 GB · boş RAM 7.9 GB · boş commit 33.3 GB · ASKIDA · mesai
+28.11 17:01:19 nöbet · Yabancı devlet gövdeleri · özel 21.1 GB · çalışma 0.6 GB · tepe 13.9 GB · boş RAM 9.0 GB · boş commit 33.9 GB · ASKIDA · mesai
+28.11 17:06:19 nöbet · Yabancı devlet gövdeleri · özel 21.1 GB · çalışma 0.4 GB · tepe 13.9 GB · boş RAM 9.6 GB · boş commit 34.0 GB · ASKIDA · mesai
+28.11 17:11:19 nöbet · Yabancı devlet gövdeleri · özel 21.1 GB · çalışma 0.7 GB · tepe 13.9 GB · boş RAM 9.4 GB · boş commit 33.7 GB · ASKIDA · mesai
+28.11 17:16:19 nöbet · Yabancı devlet gövdeleri · özel 21.2 GB · çalışma 2.5 GB · tepe 13.9 GB · boş RAM 6.9 GB · boş commit 32.6 GB · ASKIDA · mesai
+28.11 17:21:19 nöbet · Yabancı devlet gövdeleri · özel 21.2 GB · çalışma 1.0 GB · tepe 13.9 GB · boş RAM 7.8 GB · boş commit 33.5 GB · ASKIDA · mesai
+28.11 17:26:20 nöbet · Yabancı devlet gövdeleri · özel 21.2 GB · çalışma 0.7 GB · tepe 13.9 GB · boş RAM 8.8 GB · boş commit 33.8 GB · ASKIDA · mesai
+28.11 17:31:20 nöbet · Yabancı devlet gövdeleri · özel 21.2 GB · çalışma 0.3 GB · tepe 13.9 GB · boş RAM 10.0 GB · boş commit 34.2 GB · ASKIDA · mesai
+28.11 17:36:20 nöbet · Yabancı devlet gövdeleri · özel 21.2 GB · çalışma 0.4 GB · tepe 13.9 GB · boş RAM 10.2 GB · boş commit 34.0 GB · ASKIDA · mesai
+28.11 17:41:20 nöbet · Yabancı devlet gövdeleri · özel 21.3 GB · çalışma 1.0 GB · tepe 13.9 GB · boş RAM 9.9 GB · boş commit 33.9 GB · ASKIDA · mesai
+28.11 17:46:20 nöbet · Yabancı devlet gövdeleri · özel 21.3 GB · çalışma 2.5 GB · tepe 13.9 GB · boş RAM 7.8 GB · boş commit 33.2 GB · ASKIDA · mesai
+28.11 17:51:20 nöbet · Yabancı devlet gövdeleri · özel 21.5 GB · çalışma 0.9 GB · tepe 13.9 GB · boş RAM 7.8 GB · boş commit 33.2 GB · ASKIDA · mesai
+28.11 17:56:21 nöbet · Yabancı devlet gövdeleri · özel 21.4 GB · çalışma 0.8 GB · tepe 13.9 GB · boş RAM 10.0 GB · boş commit 34.0 GB · ASKIDA · mesai
+28.11 18:01:21 nöbet · Yabancı devlet gövdeleri · özel 21.4 GB · çalışma 1.0 GB · tepe 13.9 GB · boş RAM 9.7 GB · boş commit 33.7 GB · ASKIDA · mesai
+28.11 18:06:21 nöbet · Yabancı devlet gövdeleri · özel 21.5 GB · çalışma 0.9 GB · tepe 13.9 GB · boş RAM 9.9 GB · boş commit 33.8 GB · ASKIDA · mesai
+28.11 18:11:21 nöbet · Yabancı devlet gövdeleri · özel 21.6 GB · çalışma 1.1 GB · tepe 13.9 GB · boş RAM 9.7 GB · boş commit 33.6 GB · ASKIDA · mesai
+28.11 18:16:21 nöbet · Yabancı devlet gövdeleri · özel 21.5 GB · çalışma 2.9 GB · tepe 13.9 GB · boş RAM 7.3 GB · boş commit 32.6 GB · ASKIDA · mesai
+28.11 18:21:22 nöbet · Yabancı devlet gövdeleri · özel 21.6 GB · çalışma 2.9 GB · tepe 13.9 GB · boş RAM 7.0 GB · boş commit 32.8 GB · ASKIDA · mesai
+28.11 18:26:22 nöbet · Yabancı devlet gövdeleri · özel 21.7 GB · çalışma 1.0 GB · tepe 13.9 GB · boş RAM 9.4 GB · boş commit 33.8 GB · ASKIDA · mesai
+28.11 18:31:22 nöbet · Yabancı devlet gövdeleri · özel 21.7 GB · çalışma 1.0 GB · tepe 13.9 GB · boş RAM 9.4 GB · boş commit 33.5 GB · ASKIDA · mesai
+28.11 18:36:22 nöbet · Yabancı devlet gövdeleri · özel 21.7 GB · çalışma 1.0 GB · tepe 13.9 GB · boş RAM 9.4 GB · boş commit 33.4 GB · ASKIDA · mesai
+28.11 18:41:22 nöbet · Yabancı devlet gövdeleri · özel 21.9 GB · çalışma 1.2 GB · tepe 13.9 GB · boş RAM 9.4 GB · boş commit 33.3 GB · ASKIDA · mesai
+28.11 18:46:23 nöbet · Yabancı devlet gövdeleri · özel 22.3 GB · çalışma 2.8 GB · tepe 13.9 GB · boş RAM 7.6 GB · boş commit 31.8 GB · ASKIDA · mesai
+28.11 18:51:23 nöbet · Yabancı devlet gövdeleri · özel 22.0 GB · çalışma 3.0 GB · tepe 13.9 GB · boş RAM 7.0 GB · boş commit 32.1 GB · ASKIDA · mesai
+28.11 18:56:23 nöbet · Yabancı devlet gövdeleri · özel 22.0 GB · çalışma 1.3 GB · tepe 13.9 GB · boş RAM 8.2 GB · boş commit 33.1 GB · ASKIDA · mesai
+28.11 19:00:23 öncelik PID 2340 → NORMAL
+28.11 19:00:23 SÜRDÜRÜLDÜ (mesai bitti)
+28.11 19:01:23 nöbet · Yabancı devlet gövdeleri · özel 22.0 GB · çalışma 1.0 GB · tepe 13.9 GB · boş RAM 9.9 GB · boş commit 34.0 GB
+28.11 19:06:23 nöbet · Yabancı devlet gövdeleri · özel 22.2 GB · çalışma 1.2 GB · tepe 13.9 GB · boş RAM 10.0 GB · boş commit 33.9 GB
+28.11 19:11:23 nöbet · Yabancı devlet gövdeleri · özel 22.3 GB · çalışma 1.2 GB · tepe 13.9 GB · boş RAM 10.1 GB · boş commit 33.9 GB
+28.11 19:16:24 nöbet · Yabancı devlet gövdeleri · özel 22.3 GB · çalışma 1.2 GB · tepe 13.9 GB · boş RAM 10.2 GB · boş commit 34.0 GB
+28.11 19:21:24 nöbet · Yabancı devlet gövdeleri · özel 22.3 GB · çalışma 4.0 GB · tepe 13.9 GB · boş RAM 7.5 GB · boş commit 32.7 GB
+28.11 19:26:24 nöbet · Yabancı devlet gövdeleri · özel 22.3 GB · çalışma 4.0 GB · tepe 13.9 GB · boş RAM 7.5 GB · boş commit 32.6 GB
+28.11 19:31:24 nöbet · Yabancı devlet gövdeleri · özel 22.3 GB · çalışma 4.1 GB · tepe 13.9 GB · boş RAM 7.4 GB · boş commit 32.6 GB
+28.11 19:36:24 nöbet · Yabancı devlet gövdeleri · özel 22.7 GB · çalışma 4.6 GB · tepe 13.9 GB · boş RAM 6.9 GB · boş commit 32.0 GB
+28.11 19:41:24 nöbet · Yabancı devlet gövdeleri · özel 22.6 GB · çalışma 4.5 GB · tepe 13.9 GB · boş RAM 7.2 GB · boş commit 32.2 GB
+28.11 19:46:25 nöbet · Yabancı devlet gövdeleri · özel 22.7 GB · çalışma 4.5 GB · tepe 13.9 GB · boş RAM 7.2 GB · boş commit 32.2 GB
+28.11 19:51:25 nöbet · Yabancı devlet gövdeleri · özel 22.9 GB · çalışma 4.7 GB · tepe 13.9 GB · boş RAM 6.9 GB · boş commit 31.9 GB
+28.11 19:56:25 nöbet · Yabancı devlet gövdeleri · özel 22.8 GB · çalışma 4.6 GB · tepe 13.9 GB · boş RAM 7.0 GB · boş commit 32.1 GB
+28.11 20:01:25 nöbet · Yabancı devlet gövdeleri · özel 23.0 GB · çalışma 4.9 GB · tepe 13.9 GB · boş RAM 6.8 GB · boş commit 31.8 GB
+28.11 20:06:25 nöbet · Yabancı devlet gövdeleri · özel 23.2 GB · çalışma 5.0 GB · tepe 13.9 GB · boş RAM 6.6 GB · boş commit 31.7 GB
+28.11 20:11:26 nöbet · Yabancı devlet gövdeleri · özel 23.2 GB · çalışma 5.0 GB · tepe 13.9 GB · boş RAM 6.5 GB · boş commit 31.5 GB
+28.11 20:16:26 nöbet · Yabancı devlet gövdeleri · özel 23.4 GB · çalışma 5.3 GB · tepe 13.9 GB · boş RAM 6.8 GB · boş commit 31.9 GB
+28.11 20:21:26 nöbet · Yabancı devlet gövdeleri · özel 23.4 GB · çalışma 5.3 GB · tepe 13.9 GB · boş RAM 6.7 GB · boş commit 31.7 GB
+28.11 20:26:26 nöbet · Yabancı devlet gövdeleri · özel 23.5 GB · çalışma 4.8 GB · tepe 13.9 GB · boş RAM 7.1 GB · boş commit 32.2 GB
+28.11 20:31:26 nöbet · Yabancı devlet gövdeleri · özel 23.6 GB · çalışma 4.8 GB · tepe 13.9 GB · boş RAM 7.1 GB · boş commit 32.1 GB
+28.11 20:36:26 nöbet · Yabancı devlet gövdeleri · özel 23.6 GB · çalışma 4.9 GB · tepe 13.9 GB · boş RAM 6.9 GB · boş commit 32.0 GB
+28.11 20:41:26 nöbet · Dönemler kuruluyor (delta yapısı) · özel 23.8 GB · çalışma 5.1 GB · tepe 13.9 GB · boş RAM 6.7 GB · boş commit 31.8 GB
+28.11 20:46:26 nöbet · Dönemler kuruluyor (delta yapısı) · özel 23.9 GB · çalışma 5.2 GB · tepe 13.9 GB · boş RAM 6.6 GB · boş commit 31.8 GB
+28.11 20:51:27 nöbet · Dönemler kuruluyor (delta yapısı) · özel 24.2 GB · çalışma 5.7 GB · tepe 13.9 GB · boş RAM 6.1 GB · boş commit 31.3 GB
+28.11 20:56:27 nöbet · Dönemler kuruluyor (delta yapısı) · özel 24.3 GB · çalışma 12.1 GB · tepe 13.9 GB · boş RAM 0.4 GB · boş commit 28.6 GB
+28.11 21:01:27 nöbet · Dönemler kuruluyor (delta yapısı) · özel 24.3 GB · çalışma 12.2 GB · tepe 13.9 GB · boş RAM 0.8 GB · boş commit 28.6 GB
+28.11 21:06:27 nöbet · Dönemler kuruluyor (delta yapısı) · özel 24.4 GB · çalışma 12.4 GB · tepe 13.9 GB · boş RAM 0.8 GB · boş commit 28.7 GB
+28.11 21:11:27 nöbet · Dönemler kuruluyor (delta yapısı) · özel 24.8 GB · çalışma 11.8 GB · tepe 13.9 GB · boş RAM 1.6 GB · boş commit 29.1 GB
+28.11 21:16:27 nöbet · Uzak coğrafya seyreltme (yabancı havuz) · özel 29.4 GB · çalışma 12.7 GB · tepe 13.9 GB · boş RAM 0.4 GB · boş commit 27.4 GB
+28.11 21:21:27 nöbet · Uzak coğrafya seyreltme (yabancı havuz) · özel 28.0 GB · çalışma 13.1 GB · tepe 13.9 GB · boş RAM 1.9 GB · boş commit 27.8 GB
+28.11 21:22:27 Ⓑ dolgu başladı · A kısmı 19.29 sa sürdü
+28.11 21:26:27 nöbet · Ⓑ dolgu katmanı (B görünümü) · özel 29.4 GB · çalışma 15.7 GB · tepe 15.7 GB · boş RAM 1.4 GB · boş commit 25.8 GB
+28.11 21:31:27 nöbet · Ⓑ dolgu katmanı (B görünümü) · özel 29.7 GB · çalışma 16.1 GB · tepe 16.2 GB · boş RAM 0.8 GB · boş commit 25.2 GB
+28.11 21:36:27 nöbet · Ⓑ dolgu katmanı (B görünümü) · özel 29.7 GB · çalışma 16.1 GB · tepe 16.3 GB · boş RAM 0.8 GB · boş commit 25.2 GB
+28.11 21:41:28 nöbet · Ⓑ dolgu katmanı (B görünümü) · özel 29.7 GB · çalışma 15.9 GB · tepe 16.3 GB · boş RAM 0.8 GB · boş commit 25.4 GB
+28.11 21:46:28 nöbet · Ⓑ dolgu katmanı (B görünümü) · özel 29.7 GB · çalışma 15.8 GB · tepe 16.3 GB · boş RAM 1.0 GB · boş commit 25.6 GB
+28.11 21:51:28 nöbet · Ⓑ dolgu katmanı (B görünümü) · özel 29.7 GB · çalışma 15.8 GB · tepe 16.3 GB · boş RAM 1.0 GB · boş commit 25.5 GB
+28.11 21:56:28 nöbet · Ⓑ dolgu katmanı (B görünümü) · özel 29.7 GB · çalışma 15.7 GB · tepe 16.3 GB · boş RAM 1.0 GB · boş commit 25.6 GB
+28.11 22:01:28 nöbet · Ⓑ dolgu katmanı (B görünümü) · özel 29.7 GB · çalışma 15.7 GB · tepe 16.3 GB · boş RAM 0.9 GB · boş commit 25.5 GB
+28.11 22:06:28 nöbet · Ⓑ dolgu katmanı (B görünümü) · özel 29.7 GB · çalışma 15.7 GB · tepe 16.3 GB · boş RAM 0.9 GB · boş commit 25.5 GB
+28.11 22:11:28 nöbet · Ⓑ dolgu katmanı (B görünümü) · özel 29.7 GB · çalışma 15.7 GB · tepe 16.3 GB · boş RAM 0.9 GB · boş commit 25.4 GB
+28.11 22:16:28 nöbet · Ⓑ dolgu katmanı (B görünümü) · özel 29.7 GB · çalışma 15.7 GB · tepe 16.3 GB · boş RAM 0.8 GB · boş commit 25.4 GB
+28.11 22:21:28 nöbet · Ⓑ dolgu katmanı (B görünümü) · özel 29.7 GB · çalışma 15.7 GB · tepe 16.3 GB · boş RAM 0.9 GB · boş commit 25.4 GB
+28.11 22:26:29 nöbet · Ⓑ dolgu katmanı (B görünümü) · özel 29.7 GB · çalışma 14.9 GB · tepe 16.3 GB · boş RAM 0.7 GB · boş commit 25.3 GB
+28.11 22:31:29 nöbet · Ⓑ dolgu katmanı (B görünümü) · özel 29.7 GB · çalışma 14.3 GB · tepe 16.3 GB · boş RAM 1.0 GB · boş commit 25.7 GB
+28.11 22:36:29 nöbet · Ⓑ dolgu katmanı (B görünümü) · özel 29.7 GB · çalışma 10.2 GB · tepe 16.3 GB · boş RAM 3.9 GB · boş commit 28.5 GB
+28.11 22:41:29 nöbet · Ⓑ dolgu katmanı (B görünümü) · özel 29.7 GB · çalışma 7.3 GB · tepe 16.3 GB · boş RAM 5.7 GB · boş commit 30.3 GB
+28.11 22:46:29 nöbet ·  · özel 29.8 GB · çalışma 7.9 GB · tepe 16.3 GB · boş RAM 3.5 GB · boş commit 28.1 GB
+28.11 22:51:29 nöbet ·  · özel 17.9 GB · çalışma 8.9 GB · tepe 16.3 GB · boş RAM 2.5 GB · boş commit 29.8 GB
+28.11 22:52:29 SÜREÇ BİTTİ: çıkış kodu 0 · süre 20.79 sa
+28.11 22:52:29 Ⓑ AYRI SÜREÇ BAŞLADI: PID 23192 · görüntü C:\atlas-olcum-1128\_dolgu_anlik · son 02.12 08:00
+28.11 22:53:29 Ⓑ nöbet · çalışma 1.3 GB · boş RAM 15.7 GB · Ⓑ dolgu: 4290 kesit (-11999-01-01 … 2000-12-31) · yarıçap 201.6 km
+28.11 22:53:52 olcum_kos PID 13660 · başla simdi · son 2026-12-02T08:00 · motor C:\atlas-olcum-1128\arac\uret_petek.py
+28.11 22:53:53 Ⓑ AYRI SÜREÇ BAŞLADI: PID 1756 · görüntü C:\atlas-olcum-1128\_dolgu_anlik · son 02.12 08:00
+28.11 22:54:53 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 11.8 GB · Ⓑ dolgu ÇOK İŞÇİ: 4 işçi (PID 17092 13484 19068 5488) · 4290 kesit · 215 dilim (20'lik) · iş dizini C:\atlas-olcum-1128\_dolgu_anlik\_isit\1128-225353-1756
+28.11 22:59:53 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 11.3 GB · Ⓑ ısıtma: dilim 23/215 tamam (alınan 27) ≈ kesit 460/4290 · canlı işçi 4/4 · geçen 0.08 sa · dilim hızıyla tahminî kalan 0.7 sa · işçi belleği toplam 5.4 GB
+28.11 23:04:53 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 12.1 GB · Ⓑ ısıtma: dilim 38/215 tamam (alınan 42) ≈ kesit 760/4290 · canlı işçi 4/4 · geçen 0.17 sa · dilim hızıyla tahminî kalan 0.8 sa · işçi belleği toplam 5.7 GB
+28.11 23:09:53 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 11.8 GB · Ⓑ ısıtma: dilim 47/215 tamam (alınan 51) ≈ kesit 940/4290 · canlı işçi 4/4 · geçen 0.25 sa · dilim hızıyla tahminî kalan 0.9 sa · işçi belleği toplam 6.0 GB
+28.11 23:14:53 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 11.7 GB · Ⓑ ısıtma: dilim 55/215 tamam (alınan 59) ≈ kesit 1100/4290 · canlı işçi 4/4 · geçen 0.33 sa · dilim hızıyla tahminî kalan 1.0 sa · işçi belleği toplam 6.2 GB
+28.11 23:19:53 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 11.7 GB · Ⓑ ısıtma: dilim 59/215 tamam (alınan 63) ≈ kesit 1180/4290 · canlı işçi 4/4 · geçen 0.42 sa · dilim hızıyla tahminî kalan 1.1 sa · işçi belleği toplam 6.4 GB
+28.11 23:24:53 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 11.6 GB · Ⓑ ısıtma: dilim 60/215 tamam (alınan 64) ≈ kesit 1200/4290 · canlı işçi 4/4 · geçen 0.50 sa · dilim hızıyla tahminî kalan 1.3 sa · işçi belleği toplam 6.5 GB
+28.11 23:29:53 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 11.6 GB · Ⓑ ısıtma: dilim 61/215 tamam (alınan 65) ≈ kesit 1220/4290 · canlı işçi 4/4 · geçen 0.58 sa · dilim hızıyla tahminî kalan 1.5 sa · işçi belleği toplam 6.5 GB
+28.11 23:34:53 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 11.4 GB · Ⓑ ısıtma: dilim 63/215 tamam (alınan 67) ≈ kesit 1260/4290 · canlı işçi 4/4 · geçen 0.67 sa · dilim hızıyla tahminî kalan 1.6 sa · işçi belleği toplam 6.5 GB
+28.11 23:39:53 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 11.3 GB · Ⓑ ısıtma: dilim 65/215 tamam (alınan 69) ≈ kesit 1300/4290 · canlı işçi 4/4 · geçen 0.75 sa · dilim hızıyla tahminî kalan 1.7 sa · işçi belleği toplam 6.6 GB
+28.11 23:44:53 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 11.3 GB · Ⓑ ısıtma: dilim 65/215 tamam (alınan 69) ≈ kesit 1300/4290 · canlı işçi 4/4 · geçen 0.83 sa · dilim hızıyla tahminî kalan 1.9 sa · işçi belleği toplam 6.6 GB
+28.11 23:49:53 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 11.4 GB · Ⓑ ısıtma: dilim 67/215 tamam (alınan 71) ≈ kesit 1340/4290 · canlı işçi 4/4 · geçen 0.92 sa · dilim hızıyla tahminî kalan 2.0 sa · işçi belleği toplam 6.7 GB
+28.11 23:54:53 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 11.3 GB · Ⓑ ısıtma: dilim 69/215 tamam (alınan 73) ≈ kesit 1380/4290 · canlı işçi 4/4 · geçen 1.00 sa · dilim hızıyla tahminî kalan 2.1 sa · işçi belleği toplam 6.7 GB
+28.11 23:59:53 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 11.3 GB · Ⓑ ısıtma: dilim 71/215 tamam (alınan 75) ≈ kesit 1420/4290 · canlı işçi 4/4 · geçen 1.08 sa · dilim hızıyla tahminî kalan 2.2 sa · işçi belleği toplam 6.8 GB
+29.11 00:04:53 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 11.2 GB · Ⓑ ısıtma: dilim 72/215 tamam (alınan 76) ≈ kesit 1440/4290 · canlı işçi 4/4 · geçen 1.17 sa · dilim hızıyla tahminî kalan 2.3 sa · işçi belleği toplam 6.8 GB
+29.11 00:09:53 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 11.2 GB · Ⓑ ısıtma: dilim 73/215 tamam (alınan 77) ≈ kesit 1460/4290 · canlı işçi 4/4 · geçen 1.25 sa · dilim hızıyla tahminî kalan 2.4 sa · işçi belleği toplam 6.8 GB
+29.11 00:14:53 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 11.1 GB · Ⓑ ısıtma: dilim 75/215 tamam (alınan 79) ≈ kesit 1500/4290 · canlı işçi 4/4 · geçen 1.33 sa · dilim hızıyla tahminî kalan 2.5 sa · işçi belleği toplam 6.9 GB
+29.11 00:19:53 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 11.1 GB · Ⓑ ısıtma: dilim 77/215 tamam (alınan 81) ≈ kesit 1540/4290 · canlı işçi 4/4 · geçen 1.42 sa · dilim hızıyla tahminî kalan 2.5 sa · işçi belleği toplam 6.9 GB
+29.11 00:24:53 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 10.9 GB · Ⓑ ısıtma: dilim 80/215 tamam (alınan 84) ≈ kesit 1600/4290 · canlı işçi 4/4 · geçen 1.50 sa · dilim hızıyla tahminî kalan 2.5 sa · işçi belleği toplam 7.0 GB
+29.11 00:29:53 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 10.8 GB · Ⓑ ısıtma: dilim 83/215 tamam (alınan 87) ≈ kesit 1660/4290 · canlı işçi 4/4 · geçen 1.58 sa · dilim hızıyla tahminî kalan 2.5 sa · işçi belleği toplam 7.1 GB
+29.11 00:34:53 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 10.6 GB · Ⓑ ısıtma: dilim 83/215 tamam (alınan 87) ≈ kesit 1660/4290 · canlı işçi 4/4 · geçen 1.67 sa · dilim hızıyla tahminî kalan 2.7 sa · işçi belleği toplam 7.1 GB
+29.11 00:39:53 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 10.5 GB · Ⓑ ısıtma: dilim 84/215 tamam (alınan 88) ≈ kesit 1680/4290 · canlı işçi 4/4 · geçen 1.75 sa · dilim hızıyla tahminî kalan 2.7 sa · işçi belleği toplam 7.2 GB
+29.11 00:44:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 10.2 GB · Ⓑ ısıtma: dilim 85/215 tamam (alınan 89) ≈ kesit 1700/4290 · canlı işçi 4/4 · geçen 1.83 sa · dilim hızıyla tahminî kalan 2.8 sa · işçi belleği toplam 7.2 GB
+29.11 00:49:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 10.2 GB · Ⓑ ısıtma: dilim 85/215 tamam (alınan 89) ≈ kesit 1700/4290 · canlı işçi 4/4 · geçen 1.92 sa · dilim hızıyla tahminî kalan 2.9 sa · işçi belleği toplam 7.3 GB
+29.11 00:54:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 10.3 GB · Ⓑ ısıtma: dilim 87/215 tamam (alınan 91) ≈ kesit 1740/4290 · canlı işçi 4/4 · geçen 2.00 sa · dilim hızıyla tahminî kalan 2.9 sa · işçi belleği toplam 7.3 GB
+29.11 00:59:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 10.3 GB · Ⓑ ısıtma: dilim 87/215 tamam (alınan 91) ≈ kesit 1740/4290 · canlı işçi 4/4 · geçen 2.08 sa · dilim hızıyla tahminî kalan 3.1 sa · işçi belleği toplam 7.3 GB
+29.11 01:04:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 10.2 GB · Ⓑ ısıtma: dilim 89/215 tamam (alınan 93) ≈ kesit 1780/4290 · canlı işçi 4/4 · geçen 2.17 sa · dilim hızıyla tahminî kalan 3.1 sa · işçi belleği toplam 7.4 GB
+29.11 01:09:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 10.2 GB · Ⓑ ısıtma: dilim 89/215 tamam (alınan 93) ≈ kesit 1780/4290 · canlı işçi 4/4 · geçen 2.25 sa · dilim hızıyla tahminî kalan 3.2 sa · işçi belleği toplam 7.4 GB
+29.11 01:14:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 10.2 GB · Ⓑ ısıtma: dilim 91/215 tamam (alınan 95) ≈ kesit 1820/4290 · canlı işçi 4/4 · geçen 2.33 sa · dilim hızıyla tahminî kalan 3.2 sa · işçi belleği toplam 7.5 GB
+29.11 01:19:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 10.2 GB · Ⓑ ısıtma: dilim 92/215 tamam (alınan 96) ≈ kesit 1840/4290 · canlı işçi 4/4 · geçen 2.42 sa · dilim hızıyla tahminî kalan 3.2 sa · işçi belleği toplam 7.5 GB
+29.11 01:24:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 10.1 GB · Ⓑ ısıtma: dilim 92/215 tamam (alınan 96) ≈ kesit 1840/4290 · canlı işçi 4/4 · geçen 2.50 sa · dilim hızıyla tahminî kalan 3.3 sa · işçi belleği toplam 7.5 GB
+29.11 01:29:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 10.1 GB · Ⓑ ısıtma: dilim 92/215 tamam (alınan 96) ≈ kesit 1840/4290 · canlı işçi 4/4 · geçen 2.58 sa · dilim hızıyla tahminî kalan 3.5 sa · işçi belleği toplam 7.5 GB
+29.11 01:34:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 10.1 GB · Ⓑ ısıtma: dilim 92/215 tamam (alınan 96) ≈ kesit 1840/4290 · canlı işçi 4/4 · geçen 2.67 sa · dilim hızıyla tahminî kalan 3.6 sa · işçi belleği toplam 7.6 GB
+29.11 01:39:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 10.0 GB · Ⓑ ısıtma: dilim 94/215 tamam (alınan 98) ≈ kesit 1880/4290 · canlı işçi 4/4 · geçen 2.75 sa · dilim hızıyla tahminî kalan 3.5 sa · işçi belleği toplam 7.6 GB
+29.11 01:44:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 9.8 GB · Ⓑ ısıtma: dilim 96/215 tamam (alınan 100) ≈ kesit 1920/4290 · canlı işçi 4/4 · geçen 2.83 sa · dilim hızıyla tahminî kalan 3.5 sa · işçi belleği toplam 7.6 GB
+29.11 01:49:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 9.7 GB · Ⓑ ısıtma: dilim 96/215 tamam (alınan 100) ≈ kesit 1920/4290 · canlı işçi 4/4 · geçen 2.92 sa · dilim hızıyla tahminî kalan 3.6 sa · işçi belleği toplam 7.7 GB
+29.11 01:54:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 9.6 GB · Ⓑ ısıtma: dilim 97/215 tamam (alınan 101) ≈ kesit 1940/4290 · canlı işçi 4/4 · geçen 3.00 sa · dilim hızıyla tahminî kalan 3.6 sa · işçi belleği toplam 7.7 GB
+29.11 01:59:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 9.6 GB · Ⓑ ısıtma: dilim 97/215 tamam (alınan 101) ≈ kesit 1940/4290 · canlı işçi 4/4 · geçen 3.08 sa · dilim hızıyla tahminî kalan 3.8 sa · işçi belleği toplam 7.8 GB
+29.11 02:04:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 10.2 GB · Ⓑ ısıtma: dilim 97/215 tamam (alınan 101) ≈ kesit 1940/4290 · canlı işçi 4/4 · geçen 3.17 sa · dilim hızıyla tahminî kalan 3.9 sa · işçi belleği toplam 6.9 GB
+29.11 02:09:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 10.0 GB · Ⓑ ısıtma: dilim 98/215 tamam (alınan 102) ≈ kesit 1960/4290 · canlı işçi 4/4 · geçen 3.25 sa · dilim hızıyla tahminî kalan 3.9 sa · işçi belleği toplam 6.9 GB
+29.11 02:14:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 10.0 GB · Ⓑ ısıtma: dilim 99/215 tamam (alınan 103) ≈ kesit 1980/4290 · canlı işçi 4/4 · geçen 3.33 sa · dilim hızıyla tahminî kalan 3.9 sa · işçi belleği toplam 6.9 GB
+29.11 02:19:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 10.0 GB · Ⓑ ısıtma: dilim 100/215 tamam (alınan 104) ≈ kesit 2000/4290 · canlı işçi 4/4 · geçen 3.42 sa · dilim hızıyla tahminî kalan 3.9 sa · işçi belleği toplam 7.0 GB
+29.11 02:24:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 9.9 GB · Ⓑ ısıtma: dilim 100/215 tamam (alınan 104) ≈ kesit 2000/4290 · canlı işçi 4/4 · geçen 3.50 sa · dilim hızıyla tahminî kalan 4.0 sa · işçi belleği toplam 7.0 GB
+29.11 02:29:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 9.9 GB · Ⓑ ısıtma: dilim 101/215 tamam (alınan 105) ≈ kesit 2020/4290 · canlı işçi 4/4 · geçen 3.58 sa · dilim hızıyla tahminî kalan 4.0 sa · işçi belleği toplam 7.1 GB
+29.11 02:34:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 9.9 GB · Ⓑ ısıtma: dilim 101/215 tamam (alınan 105) ≈ kesit 2020/4290 · canlı işçi 4/4 · geçen 3.67 sa · dilim hızıyla tahminî kalan 4.1 sa · işçi belleği toplam 7.1 GB
+29.11 02:39:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 9.8 GB · Ⓑ ısıtma: dilim 103/215 tamam (alınan 107) ≈ kesit 2060/4290 · canlı işçi 4/4 · geçen 3.75 sa · dilim hızıyla tahminî kalan 4.1 sa · işçi belleği toplam 7.2 GB
+29.11 02:44:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 9.7 GB · Ⓑ ısıtma: dilim 103/215 tamam (alınan 107) ≈ kesit 2060/4290 · canlı işçi 4/4 · geçen 3.83 sa · dilim hızıyla tahminî kalan 4.2 sa · işçi belleği toplam 7.2 GB
+29.11 02:49:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 9.8 GB · Ⓑ ısıtma: dilim 103/215 tamam (alınan 107) ≈ kesit 2060/4290 · canlı işçi 4/4 · geçen 3.92 sa · dilim hızıyla tahminî kalan 4.3 sa · işçi belleği toplam 7.2 GB
+29.11 02:54:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 10.0 GB · Ⓑ ısıtma: dilim 103/215 tamam (alınan 107) ≈ kesit 2060/4290 · canlı işçi 4/4 · geçen 4.00 sa · dilim hızıyla tahminî kalan 4.3 sa · işçi belleği toplam 7.3 GB
+29.11 02:59:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 9.9 GB · Ⓑ ısıtma: dilim 103/215 tamam (alınan 107) ≈ kesit 2060/4290 · canlı işçi 4/4 · geçen 4.08 sa · dilim hızıyla tahminî kalan 4.4 sa · işçi belleği toplam 7.3 GB
+29.11 03:04:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 9.9 GB · Ⓑ ısıtma: dilim 105/215 tamam (alınan 109) ≈ kesit 2100/4290 · canlı işçi 4/4 · geçen 4.17 sa · dilim hızıyla tahminî kalan 4.4 sa · işçi belleği toplam 7.4 GB
+29.11 03:09:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 9.8 GB · Ⓑ ısıtma: dilim 105/215 tamam (alınan 109) ≈ kesit 2100/4290 · canlı işçi 4/4 · geçen 4.25 sa · dilim hızıyla tahminî kalan 4.5 sa · işçi belleği toplam 7.4 GB
+29.11 03:14:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 9.8 GB · Ⓑ ısıtma: dilim 106/215 tamam (alınan 110) ≈ kesit 2120/4290 · canlı işçi 4/4 · geçen 4.33 sa · dilim hızıyla tahminî kalan 4.5 sa · işçi belleği toplam 7.4 GB
+29.11 03:19:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 9.8 GB · Ⓑ ısıtma: dilim 107/215 tamam (alınan 111) ≈ kesit 2140/4290 · canlı işçi 4/4 · geçen 4.42 sa · dilim hızıyla tahminî kalan 4.5 sa · işçi belleği toplam 7.5 GB
+29.11 03:24:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 9.7 GB · Ⓑ ısıtma: dilim 107/215 tamam (alınan 111) ≈ kesit 2140/4290 · canlı işçi 4/4 · geçen 4.50 sa · dilim hızıyla tahminî kalan 4.5 sa · işçi belleği toplam 7.5 GB
+29.11 03:29:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 9.7 GB · Ⓑ ısıtma: dilim 107/215 tamam (alınan 111) ≈ kesit 2140/4290 · canlı işçi 4/4 · geçen 4.58 sa · dilim hızıyla tahminî kalan 4.6 sa · işçi belleği toplam 7.5 GB
+29.11 03:34:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 9.7 GB · Ⓑ ısıtma: dilim 107/215 tamam (alınan 111) ≈ kesit 2140/4290 · canlı işçi 4/4 · geçen 4.67 sa · dilim hızıyla tahminî kalan 4.7 sa · işçi belleği toplam 7.6 GB
+29.11 03:39:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 9.6 GB · Ⓑ ısıtma: dilim 107/215 tamam (alınan 111) ≈ kesit 2140/4290 · canlı işçi 4/4 · geçen 4.75 sa · dilim hızıyla tahminî kalan 4.8 sa · işçi belleği toplam 7.6 GB
+29.11 03:44:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 8.2 GB · Ⓑ ısıtma: dilim 108/215 tamam (alınan 112) ≈ kesit 2160/4290 · canlı işçi 4/4 · geçen 4.83 sa · dilim hızıyla tahminî kalan 4.8 sa · işçi belleği toplam 7.6 GB
+29.11 03:49:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 8.1 GB · Ⓑ ısıtma: dilim 108/215 tamam (alınan 112) ≈ kesit 2160/4290 · canlı işçi 4/4 · geçen 4.92 sa · dilim hızıyla tahminî kalan 4.9 sa · işçi belleği toplam 7.6 GB
+29.11 03:54:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 8.1 GB · Ⓑ ısıtma: dilim 108/215 tamam (alınan 112) ≈ kesit 2160/4290 · canlı işçi 4/4 · geçen 5.00 sa · dilim hızıyla tahminî kalan 5.0 sa · işçi belleği toplam 7.7 GB
+29.11 03:59:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 8.0 GB · Ⓑ ısıtma: dilim 108/215 tamam (alınan 112) ≈ kesit 2160/4290 · canlı işçi 4/4 · geçen 5.08 sa · dilim hızıyla tahminî kalan 5.0 sa · işçi belleği toplam 7.7 GB
+29.11 04:04:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 8.1 GB · Ⓑ ısıtma: dilim 110/215 tamam (alınan 114) ≈ kesit 2200/4290 · canlı işçi 4/4 · geçen 5.17 sa · dilim hızıyla tahminî kalan 4.9 sa · işçi belleği toplam 7.7 GB
+29.11 04:09:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 8.0 GB · Ⓑ ısıtma: dilim 110/215 tamam (alınan 114) ≈ kesit 2200/4290 · canlı işçi 4/4 · geçen 5.25 sa · dilim hızıyla tahminî kalan 5.0 sa · işçi belleği toplam 7.8 GB
+29.11 04:14:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 9.1 GB · Ⓑ ısıtma: dilim 110/215 tamam (alınan 114) ≈ kesit 2200/4290 · canlı işçi 4/4 · geçen 5.33 sa · dilim hızıyla tahminî kalan 5.1 sa · işçi belleği toplam 7.8 GB
+29.11 04:19:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 9.3 GB · Ⓑ ısıtma: dilim 111/215 tamam (alınan 115) ≈ kesit 2220/4290 · canlı işçi 4/4 · geçen 5.42 sa · dilim hızıyla tahminî kalan 5.1 sa · işçi belleği toplam 7.8 GB
+29.11 04:24:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 9.3 GB · Ⓑ ısıtma: dilim 111/215 tamam (alınan 115) ≈ kesit 2220/4290 · canlı işçi 4/4 · geçen 5.50 sa · dilim hızıyla tahminî kalan 5.2 sa · işçi belleği toplam 7.9 GB
+29.11 04:29:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 9.3 GB · Ⓑ ısıtma: dilim 111/215 tamam (alınan 115) ≈ kesit 2220/4290 · canlı işçi 4/4 · geçen 5.58 sa · dilim hızıyla tahminî kalan 5.2 sa · işçi belleği toplam 7.9 GB
+29.11 04:34:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 9.3 GB · Ⓑ ısıtma: dilim 111/215 tamam (alınan 115) ≈ kesit 2220/4290 · canlı işçi 4/4 · geçen 5.67 sa · dilim hızıyla tahminî kalan 5.3 sa · işçi belleği toplam 7.9 GB
+29.11 04:39:54 Ⓑ nöbet · çalışma 0.0 GB · boş RAM 9.2 GB · Ⓑ ısıtma: dilim 112/215 tamam (alınan 116) ≈ kesit 2240/4290 · canlı işçi 4/4 · geçen 5.75 sa · dilim hızıyla tahminî kalan 5.3 sa · işçi belleği toplam 7.9 GB

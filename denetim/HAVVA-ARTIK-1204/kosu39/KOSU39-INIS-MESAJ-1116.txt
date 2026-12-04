@@ -1,0 +1,9 @@
+KOSU 39 INISI (HAVVA 16 Kasim 2026): koşu 39 ciktisi parcaya yayildi, harita/pencere/altlik uretildi
+
+Taban origin/main 418349d70; koşu 15 Kas 08:42 baslayip 22:44'te MOTOR_DEVAM ile surdurulup 16 Kas 17:16'da cikis 0 ile bitti
+(14s+ koşu; bilanço: yabanci gövde 9s00dk, dönemler 4s15dk, seyreltme 20dk, ufuk bantlari 2s31dk).
+Zincir (her cikis kodu okundu): yay x4 (0) -> coz-c x2 (0) -> uret_bolge_pencere (0) -> uret_altlik (0)
+-> denetle (0, temiz; D8a 283 tavan 283, D8b 0) -> renk_olc (0) -> paketle yenile (0) -> surum_damgala (0).
+Tavan acilmadi. sha: govde c576df601eae, bant 49d6b3682697.
+
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>

@@ -1,0 +1,2 @@
+29.11 23:19:05 TUR 1 BAŞLADI: nöbetçi PID 11192 · kullanılabilir 15.6 GB
+30.11 03:08:37 TUR 1: nöbetçi KENDİLİĞİNDEN bitti, çıkış kodu 0 · 3.83 sa
