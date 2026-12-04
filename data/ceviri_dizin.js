@@ -950,7 +950,7 @@ window.CEVIRI_DIZIN = {
   "bs": [
    [
     "ceviri_bs_arayuz.js",
-    "294dfd52"
+    "88c446cc"
    ],
    [
     "ceviri_bs_devlet.js",
@@ -958,7 +958,7 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_bs_olay_01.js",
-    "86fd2e4c"
+    "012d56c7"
    ],
    [
     "ceviri_bs_olay_02.js",
@@ -970,7 +970,7 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_bs_olay_04.js",
-    "c98dc6e7"
+    "23af3a3d"
    ],
    [
     "ceviri_bs_olay_05.js",
