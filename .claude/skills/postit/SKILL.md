@@ -9,9 +9,9 @@ Bu oturum **tek bir notun sahibidir** ve not arşive gidene kadar sahibi kalır.
 bırakmaz. Koordinatör yoktur, koordinasyonu etiketler yapar: `oturum:<id>` notun sahibini,
 `son:claude|emre` sıranın kimde olduğunu gösterir.
 
-## 0 · Yazma-makinesi kipi (EMRELİC / UMIT — 13 Kasım 2026, Emre + KASA)
+## 0 · Yazma-makinesi kipi (HAVVA / EMRELİC / UMIT — 13 Kasım 2026; 2 Aralık 2026'da post-it sahibi HAVVA)
 
-Post-it oturumları artık **yazma makinelerinde** (EMRELİC; UMIT hafif) çalışır, `main` onlarındır
+Post-it oturumları **yazma-makinesi kipinde** çalışır (dağıtıcı/yürütücü HAVVA, 2 Aralık 2026; EMRELİC ve UMIT mesai dışı da açabilir), `main` onlarındır
 değil KASA'nındır. Oturumun ilk mesajı ya da `args`ı bu makinede açılmışsa (CLAUDE.md "Makineler
 ve roller") aşağıdaki kip geçerlidir; 2. ve 4. adımlardaki "denetle/paketle/push" satırlarının
 YERİNE şunlar uygulanır:
@@ -20,11 +20,11 @@ YERİNE şunlar uygulanır:
 - Düzeltmeyi **kendi worktree'nde** (`postit-<no>`) commit'le (dosya adıyla, `git add -- <ad>`).
 - Dalı origin'e it — `main`e DEĞİL: `git push origin HEAD:refs/heads/postit-<no>`.
 - Post-it cevabına (3. adım) **dal adını ve commit kısa kimliğini** yaz; ayrıca KASA'ya
-  `SendMessage` (to: `KASA 13 KASIM OTURUMU` ya da güncel KASA koordinasyon oturumu) ile tek
+  `SendMessage` (to: güncel KASA kapı oturumu; genel koordinatör MAC oturumu "MACBOOK AIR 29 KASIM"; dal sormadan yönlendirilir) ile tek
   satır: `#<no> → postit-<no> (<commit>) · <ne düzeltildi> · denetle koşmadı`.
 - Cevap beklemesi (4. adım `bekle`) AYNEN sürer; sahiplik arşive kadar bu oturumdadır.
 - Veri değiştiyse raporda "denetle/paketle KASA kapısında ölçülecek" yaz; haritaya yansıması yine
-  HAVVA koşusunu bekler.
+  MAC koşusunu (yedekte HAVVA) bekler.
 
 ### Dağıtıcı (yazma makinesinde TEK, uzun ömürlü oturum) — yeni post-it'e yeni oturum açar
 Bu bir `/postit` oturumu DEĞİLDİR; notu kendisi çözmez, yalnız oturum açar. Döngü:
@@ -40,7 +40,7 @@ Bu bir `/postit` oturumu DEĞİLDİR; notu kendisi çözmez, yalnız oturum aça
    sahipli olduğundan listeye girmez; liste yalnız sıradaki sahipsizleri gösterir.)
 3. Yoksa `mcp__ccd_session__start_session` (yüklü değilse `ToolSearch`
    `select:mcp__ccd_session__start_session`): `initiation: "user_asked"` (Emre post-it
-   oturumlarını EMRELİC'te açtırmayı kalıcı olarak istedi) · `context: "fresh"` ·
+   oturumlarını açtırmayı kalıcı olarak istedi; dağıtıcı 2 Aralık 2026'dan beri HAVVA'dadır) · `context: "fresh"` ·
    `model:` not `model=opus` ise güncel Opus kimliği, değilse `claude-sonnet-5-5` ·
    `title: "#<no> post-it"` · `prompt:` `Skill aracıyla postit skill'ini args "<no>" ile çağır.
    Bu bir yazma makinesi oturumu: skill'in 0. adımındaki yazma-makinesi kipini uygula.`
@@ -140,7 +140,7 @@ CLAUDE.md kuralları aynen geçerlidir (kaynak kuralı, değişmezler, worktree,
   vereceksen worktree açma.
 - "Harita yanlış" notunda ilk soru: *orada yerleşim noktası var mı?* (petek motoru)
 - Veri değiştiyse: `denetle.py` → `renk_olc.py` → `paketle.py yenile` → `surum_damgala.py` →
-  `push_kapisi.py --kim "oturum-<id>"`. Haritaya yansıması HAVVA koşusunu bekler, raporda söyle.
+  `push_kapisi.py --kim "oturum-<id>"`. Haritaya yansıması MAC koşusunu (yedekte HAVVA) bekler, raporda söyle.
 - Motor dosyalarına (`uret_petek.py`, `renkler.py`, `girdi.py`, `motor_onbellek.py`) dokunma;
   motor çaresi gerekiyorsa öner ve sor.
 - Token tasarrufu: geniş tarama yok, alt ajan yok (gerçekten gerekmedikçe), dosyanın yalnız ilgili
