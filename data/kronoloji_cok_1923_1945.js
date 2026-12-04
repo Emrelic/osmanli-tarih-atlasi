@@ -3566,7 +3566,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Avalon British War Blue Book No. 17 https://avalon.law.yale.edu/wwii/blbk17.asp : \"His Majesty's Government would feel themselves bound at once to lend the Polish Government all support in their power.\" · \"the French Government have authorise[d]\" (aynı tutum)",
   ic_not_d:"Fransa'nın aynı tutumu Blue Book 17'nin devam cümlesinden (ham metin kesik okundu)." },
 
-{ t:"1939-04-06",
+{ t:"1939-04-07", ic_not_gun: "Çapraz sorgu C008 (UC-KAYNAK-SONUC): atlas 1939-04-06 → 1939-04-07; LoC açılan sayfada işgali 7 Nisan verir ve EBSCO ile Treccani aynı gün der, yalnız TDV 6 Nisan; Zog'un kaçış günü için açılmış kesin kaynak yok (arama sonuçları 8 veya 9 Nisan veriyor). [HAVVA-KRONOLOJI-1204, 4 Aralık 2026 yeniden açıldı: countrystudies.us/albania/30.htm, treccani.it/enciclopedia/albania, enciklopedija.hr/clanak/albanija: 7 Nisan 1939]",
   b:"İtalya Arnavutluk'u işgal etti; Kral Zogu ülkeden kaçtı",
   tur:"isgal",
   onem:5,
@@ -3574,10 +3574,10 @@ window.KRONOLOJI_COK_1923_1945 = [
   kapsam:"dis",
   etiket:["isgal", "toprak-kazanc", "konu-askeri"],
   taraflar:["italya", "arnavutluk-bagimsiz"],
-  gun:"6 Nisan 1939 (TDV); OH Tiran'ın işgali 8 Nisan",
+  gun:"7 Nisan 1939",
   yer:"Draç / Tiran",
   yer_kon:[41.32, 19.45],
-  d:"İtalyan kuvvetleri Arnavutluk'u işgal etti; on beş yıllık yönetimi boyunca ülkeyi antlaşmalarla İtalyan himayesine sokmuş olan Ahmed Zogu işgalden bir gün önce yurt dışına kaçtı. Tiran 8 Nisan'da işgal edildi; 1939-1944 arasında ülke İtalyanlar ve Almanlar tarafından yönetildi.",
+  d:"İtalyan kuvvetleri Arnavutluk'u işgal etti; on beş yıllık yönetimi boyunca ülkeyi antlaşmalarla İtalyan himayesine sokmuş olan Ahmed Zogu yurt dışına kaçtı. Tiran 8 Nisan'da işgal edildi; 1939-1944 arasında ülke İtalyanlar ve Almanlar tarafından yönetildi.",
   kaynak:"TDV İslâm Ansiklopedisi 'Arnavutluk' https://islamansiklopedisi.org.tr/arnavutluk : \"İtalyanlar’ın 6 Nisan 1939’da ülkesini işgal etmelerinden bir gün önce yurt dışına kaçan Ahmed Zogu\" · OH 'Albania' https://history.state.gov/countries/albania : \"Italian forces invaded Albania in 1939 and occupied Tirana on April 8, 1939.\"",
   ic_not_d:"ÇELİŞKİ: TDV işgali 6 Nisan 1939'a tarihliyor; OH Tiran'ın işgalini 8 Nisan veriyor; künye arnavutluk-bagimsiz t=1939-04-07. Yaygın bilgi çıkarmanın 7 Nisan olduğu yönündedir, ama kaynak kuralı gereği TDV'nin günü yazıldı. Koordinatör künye t'si ile birlikte karara bağlamalı (kunye_sorunlari)." },
 

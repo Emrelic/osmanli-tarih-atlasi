@@ -330,10 +330,10 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"Kardinal Fabrizio Ruffo'nun topladığı köylü milisi (Sanfedisti — \"kutsal iman ordusu\"), Parthenopean Cumhuriyeti'ni bastırıp Bourbon hanedanının dönüşünü sağladı; cumhuriyetçilere yönelik kanlı bir infaz dalgası izledi.",
   kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı" },
 
-{ devlet:"napoli", t:"1806-03-30", b:"Napolyon'un Napoli'yi işgal etmesi", tur:"isgal", onem:4, dunya:3, kapsam:"dis", yer_id:"Napoli",
+{ devlet:"napoli", t:"1806-02-15", ic_not_gun: "Çapraz sorgu C058 (UC-KAYNAK-SONUC): atlas 1806-03-30 → 1806-02-15; İşgal/giriş 15 Şubat 1806 (Treccani 16 Şubat); 30 Mart yalnızca Joseph'in kral atanma kararnamesidir, ayrı madde olmalı. [HAVVA-KRONOLOJI-1204, 4 Aralık 2026 yeniden açıldı: treccani.it/enciclopedia/pio-vii_(Enciclopedia-dei-Papi): 15 Şubat 1806]", b:"Napolyon'un Napoli'yi işgal etmesi", tur:"isgal", onem:4, dunya:3, kapsam:"dis", yer_id:"Napoli",
   etiket:["napoli","isgal","hanedan","konu-askeri","konu-hanedan"],
   d:"Napolyon'un ordusu krallığı işgal edince Bourbon hanedanı Sicilya'ya sürüldü; Napolyon önce ağabeyi Joseph Bonaparte'ı, sonra kız kardeşinin kocası Joachim Murat'ı Napoli tahtına oturttu. Krallık böylece bir Fransız vasal devletine dönüştü.",
-  kaynak:"data/devletler.js `napoli` embedded kronoloji: \"Napolyon'un ordusu krallığı işgal etti, Bourbon hanedanını Sicilya'ya sürüp ağabeyi Joseph Bonaparte'ı (sonra Joachim Murat'ı) tahta oturttu\"" },
+  kaynak:"Treccani, Enciclopedia dei Papi «Pio VII» https://www.treccani.it/enciclopedia/pio-vii_(Enciclopedia-dei-Papi)/" },
 
 { devlet:"napoli", t:"1815-05-20", b:"Joachim Murat'ın yenilgisi — Napolyoncu Napoli'nin sonu", tur:"son", onem:4, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["napoli","askeri","konu-askeri","konu-siyasi"],
@@ -1034,10 +1034,10 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"Papa II. Julius, genç Raphael'i Vatikan sarayının özel dairelerini freskle donatmakla görevlendirdi; buradaki 'Atina Okulu' (Antik filozofları Rönesans sanatçılarının yüzleriyle betimleyen kompozisyon), Batı sanatının klasik-Hristiyan sentezinin en çok yeniden üretilen imgelerinden biri oldu.",
   kaynak:"bulunamadı — gün DOĞRULANMADI, standart akademik konsensüs" },
 
-{ devlet:"papalik", t:"1582-10-04", b:"Gregoryen takviminin ilanı", tur:"bilim", onem:5, dunya:5, kapsam:"dis", yer_id:"Roma",
+{ devlet:"papalik", t:"1582-02-24", ic_not_gun: "Çapraz sorgu C060 (UC-KAYNAK-SONUC): atlas 1582-10-04 → 1582-02-24; 'İlan' bulla tarihi 24 Şubat 1582 (Jülyen); 4 Ekim ne ilan ne yürürlük günüdür, yürürlük anlamı seçilirse değer 1582-10-15 olmalı. [HAVVA-KRONOLOJI-1204, 4 Aralık 2026 yeniden açıldı: treccani.it Gregorio XIII (DBI): 24 Şubat 1582]", b:"Gregoryen takviminin ilanı", tur:"bilim", onem:5, dunya:5, kapsam:"dis", yer_id:"Roma",
   etiket:["papalik","bilim","reform","konu-bilim","konu-islahat"],
   d:"Papa XIII. Gregory, Jülyen takviminin astronomik yılla biriken sapmasını düzeltmek için hazırlanan yeni takvimi bir fermanla yürürlüğe koydu; 4 Ekim'i izleyen gün doğrudan 15 Ekim ilan edildi. Katolik Avrupa'nın çoğu birkaç yıl içinde, Protestan ve Ortodoks dünyası ise yüzyıllar sonra benimseyecekti — bugün dünyanın neredeyse tamamının kullandığı sivil takvimin kaynağı, papalığın bilimsel-idarî otoritesinin en kalıcı mirasıdır.",
-  kaynak:"bulunamadı — gün YAYGIN KABUL, standart akademik konsensüs; ikincil doğrulama yapılmadı" },
+  kaynak:"Treccani, Dizionario Biografico «Gregorio XIII» https://www.treccani.it/enciclopedia/papa-gregorio-xiii_(Dizionario-Biografico)/ (Inter gravissimas, 24 Şubat 1582)" },
 
 { devlet:"toskana", t:"1550-01-01", b:"Vasari'nin 'Sanatçıların Hayatları'nı yayımlaması", tur:"kultur", onem:4, dunya:3, kapsam:"ic", yer_id:"Floransa",
   etiket:["floransa","kultur","kultur","konu-kultur"],

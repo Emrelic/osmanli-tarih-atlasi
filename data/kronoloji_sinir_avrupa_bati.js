@@ -659,11 +659,11 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   ic_not_ham_d:"1794'ten beri süren Fransız işgali ve ilhakı 2 Şubat 1814'te bitti; Terneuzen yeniden kurulan Hollanda devletine katıldı. Komşu Hulst'un Hollanda'ya dönüşü atlasta 30 Mayıs 1814 Paris Barışı ile gösterilir.", d:"1794'ten beri süren Fransız işgali ve ilhakı 2 Şubat 1814'te bitti; Terneuzen yeniden kurulan Hollanda devletine katıldı. Komşu Hulst'un Hollanda'ya dönüşü haritada 30 Mayıs 1814 Paris Barışı ile gösterilir.",
   kaynak:"Encyclopedie van Zeeland «Terneuzen»" },
 
-{ t:"1543-09-12", devlet:"ispanya", devletler:["ispanya","almanya"], sinir_id:"",
+{ t:"1543-09-07", ic_not_gun: "Çapraz sorgu C001 (UC-KAYNAK-SONUC): atlas 1543-09-12 → 1543-09-07; LVR ve Deutsche Biographie açılan sayfalarda antlaşmayı 7 Eylül 1543 verir (1582 öncesi, takvim çevrilmez); Roermond açılan kaynaklarda geçmez, metin Gelderland ve Zutphen'den feragati anlatır. [HAVVA-KRONOLOJI-1204, 4 Aralık 2026 yeniden açıldı: rheinische-geschichte.lvr.de/chronicle/1543 ve deutsche-biographie.de/sfz75120.html: 7 Eylül 1543]", devlet:"ispanya", devletler:["ispanya","almanya"], sinir_id:"",
   b:"Venlo Antlaşması — Gelre Dükalığı ve Roermond V. Karl'a geçti", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"Roermond",
   etiket:["konu-siyasi","ispanya","almanya"],
-  d:"Kleve Dükü Wilhelm 12 Eylül 1543'te Venlo'da imzalanan antlaşmayla Gelre Dükalığı'nı İmparator V. Karl'a bıraktı. Yukarı Gelre'nin merkezi Roermond böylece Habsburg Hollandası'nın (Habsburg İspanyası'nın) parçası oldu.",
-  kaynak:"Maastricht Üniversitesi «Tractaat van Venlo» (bazı kaynaklar 7 Eylül der)" },
+  d:"Kleve Dükü Wilhelm 7 Eylül 1543'te Venlo'da imzalanan antlaşmayla Gelre Dükalığı'nı İmparator V. Karl'a bıraktı. Yukarı Gelre'nin merkezi Roermond böylece Habsburg Hollandası'nın (Habsburg İspanyası'nın) parçası oldu.",
+  kaynak:"Rheinische Geschichte (LVR) «Chronik 1543» https://www.rheinische-geschichte.lvr.de/chronicle/1543 · Deutsche Biographie (Wilhelm V.) https://www.deutsche-biographie.de/sfz75120.html" },
 
 { t:"1702-10-06", devlet:"hollanda", devletler:["hollanda","ispanya"], sinir_id:"",
   b:"Müttefik ordusu Roermond'u aldı", tur:"isgal", onem:2, dunya:1, kapsam:"dis", yer_id:"Roermond",
