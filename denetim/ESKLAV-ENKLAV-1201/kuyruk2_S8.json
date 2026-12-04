@@ -1,0 +1,1004 @@
+[
+{
+"devlet": "ingiltere",
+"ad": "Britanya",
+"sinif": "KARA-ESKLAV",
+"f": "1910-05-31",
+"t": "1964-10-24",
+"km2": 523018.1,
+"merkez": [
+23.767,
+-22.888
+],
+"uzaklik_km": 2908.0,
+"kara_orani": 0.84,
+"kayit": 1,
+"gun": "1962-10-09",
+"yakin_ana": [
+22.467,
+-17.628
+],
+"yakin_parca": [
+22.782,
+-18.392
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-001"
+},
+{
+"devlet": "fransa-cumhuriyet",
+"ad": "Fransa Cumhuriyeti",
+"sinif": "KARA-ESKLAV",
+"f": "1861-03-10",
+"t": "1881-01-01",
+"km2": 256699.0,
+"merkez": [
+-10.428,
+14.146
+],
+"uzaklik_km": 2970.3,
+"kara_orani": 0.56,
+"kayit": 1,
+"gun": "1880-10-03",
+"yakin_ana": [
+-1.436,
+43.031
+],
+"yakin_parca": [
+-9.149,
+16.855
+],
+"sahipler": {
+"ispanya": 1,
+"fas": 2
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-002"
+},
+{
+"devlet": "fransa-cumhuriyet",
+"ad": "Fransa Cumhuriyeti",
+"sinif": "KARA-ESKLAV",
+"f": "1906-01-01",
+"t": "1960-08-03",
+"km2": 156126.2,
+"merkez": [
+12.356,
+18.45
+],
+"uzaklik_km": 49.2,
+"kara_orani": 1.0,
+"kayit": 2,
+"gun": "1918-10-13",
+"yakin_ana": [
+12.563,
+16.091
+],
+"yakin_parca": [
+12.204,
+16.326
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-003"
+},
+{
+"devlet": "ispanya",
+"ad": "İspanya",
+"sinif": "KARA-ESKLAV",
+"f": "1752-03-19",
+"t": "1810-05-25",
+"km2": 114087.4,
+"merkez": [
+-58.632,
+-36.148
+],
+"uzaklik_km": 39.2,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1810-04-19",
+"yakin_ana": [
+-60.31,
+-33.245
+],
+"yakin_parca": [
+-59.989,
+-33.557
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-004"
+},
+{
+"devlet": "rusya",
+"ad": "Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1592-01-01",
+"t": "1598-08-20",
+"km2": 95062.2,
+"merkez": [
+73.401,
+61.396
+],
+"uzaklik_km": 748.0,
+"kara_orani": 0.96,
+"kayit": 1,
+"gun": "1594-01-01",
+"yakin_ana": [
+67.066,
+61.881
+],
+"yakin_parca": [
+69.745,
+61.351
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-005"
+},
+{
+"devlet": "OSMANLI",
+"ad": "OSMANLI",
+"sinif": "KARA-ESKLAV",
+"f": "1547-01-01",
+"t": "1635-01-01",
+"km2": 80778.1,
+"merkez": [
+44.611,
+14.31
+],
+"uzaklik_km": 744.0,
+"kara_orani": 0.72,
+"kayit": 2,
+"gun": "1619-11-01",
+"yakin_ana": [
+38.951,
+17.332
+],
+"yakin_parca": [
+42.997,
+14.435
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-006"
+},
+{
+"devlet": "sasani",
+"ad": "Sâsânî İmparatorluğu",
+"sinif": "KARA-ESKLAV",
+"f": "0500-01-01",
+"t": "0644-01-01",
+"km2": 75837.5,
+"merkez": [
+51.626,
+32.652
+],
+"uzaklik_km": 382.5,
+"kara_orani": 0.96,
+"kayit": 1,
+"gun": "0642-01-01",
+"yakin_ana": [
+56.945,
+33.949
+],
+"yakin_parca": [
+52.905,
+33.251
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-007"
+},
+{
+"devlet": "rusya",
+"ad": "Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1638-01-01",
+"t": "1917-03-15",
+"km2": 67888.1,
+"merkez": [
+133.462,
+67.585
+],
+"uzaklik_km": 2653.0,
+"kara_orani": 0.56,
+"kayit": 1,
+"gun": "1858-01-01",
+"yakin_ana": [
+125.546,
+63.778
+],
+"yakin_parca": [
+129.904,
+67.472
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-008"
+},
+{
+"devlet": "hollanda",
+"ad": "Hollanda",
+"sinif": "KARA-ESKLAV",
+"f": "1804-01-01",
+"t": "1806-01-01",
+"km2": 62177.1,
+"merkez": [
+24.398,
+-32.361
+],
+"uzaklik_km": 99.5,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1804-01-01",
+"yakin_ana": [
+22.095,
+-33.398
+],
+"yakin_parca": [
+22.896,
+-32.803
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-009"
+},
+{
+"devlet": "rusya",
+"ad": "Rusya",
+"sinif": "KARA-ESKLAV",
+"f": "1651-01-01",
+"t": "1689-09-06",
+"km2": 54944.2,
+"merkez": [
+124.342,
+53.663
+],
+"uzaklik_km": 645.8,
+"kara_orani": 0.88,
+"kayit": 1,
+"gun": "1653-01-01",
+"yakin_ana": [
+118.655,
+52.402
+],
+"yakin_parca": [
+121.876,
+53.573
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-010"
+},
+{
+"devlet": "bizans",
+"ad": "Bizans",
+"sinif": "DELIK",
+"f": "0395-01-17",
+"t": "1321-04-01",
+"km2": 49807.5,
+"merkez": [
+30.703,
+38.556
+],
+"uzaklik_km": 1000000000.0,
+"kara_orani": 1.0,
+"kayit": 3,
+"gun": "0642-01-01",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S8-011"
+},
+{
+"devlet": "ispanya",
+"ad": "İspanya",
+"sinif": "KARA-ESKLAV",
+"f": "1596-08-18",
+"t": "1826-01-14",
+"km2": 44890.7,
+"merkez": [
+-73.066,
+-40.661
+],
+"uzaklik_km": 999.0,
+"kara_orani": 0.8,
+"kayit": 3,
+"gun": "1709-09-03",
+"yakin_ana": [
+-7.553,
+37.246
+],
+"yakin_parca": [
+-71.897,
+-38.996
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-012"
+},
+{
+"devlet": "almanya",
+"ad": "Kutsal Roma / Almanya",
+"sinif": "KARA-ESKLAV",
+"f": "0962-02-02",
+"t": "1803-02-25",
+"km2": 34449.9,
+"merkez": [
+10.4,
+45.36
+],
+"uzaklik_km": 77.0,
+"kara_orani": 1.0,
+"kayit": 8,
+"gun": "0971-01-01",
+"yakin_ana": [
+10.596,
+47.742
+],
+"yakin_parca": [
+10.899,
+46.455
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-013"
+},
+{
+"devlet": "roma-imp",
+"ad": "Roma İmparatorluğu (Prinkipat-Dominat, birleşik)",
+"sinif": "DELIK",
+"f": "-0014-01-01",
+"t": "0395-01-17",
+"km2": 30635.7,
+"merkez": [
+16.833,
+45.149
+],
+"uzaklik_km": 1000000000.0,
+"kara_orani": 1.0,
+"kayit": 3,
+"gun": "0001-01-01",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S8-014"
+},
+{
+"devlet": "ingiltere",
+"ad": "Britanya",
+"sinif": "KARA-ESKLAV",
+"f": "1792-03-11",
+"t": "1961-04-27",
+"km2": 26057.9,
+"merkez": [
+-12.525,
+8.48
+],
+"uzaklik_km": 4531.7,
+"kara_orani": 0.64,
+"kayit": 4,
+"gun": "1830-01-01",
+"yakin_ana": [
+18.322,
+-32.361
+],
+"yakin_parca": [
+-12.003,
+7.471
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-015"
+},
+{
+"devlet": "OSMANLI",
+"ad": "OSMANLI",
+"sinif": "KARA-ESKLAV",
+"f": "1475-06-06",
+"t": "1739-09-18",
+"km2": 22700.8,
+"merkez": [
+39.279,
+47.048
+],
+"uzaklik_km": 401.2,
+"kara_orani": 0.68,
+"kayit": 2,
+"gun": "1484-07-15",
+"yakin_ana": [
+41.428,
+41.424
+],
+"yakin_parca": [
+40.051,
+46.195
+],
+"sahipler": {
+"gurcistan": 1,
+"altinorda": 2
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-016"
+},
+{
+"devlet": "memluk",
+"ad": "Memlûk",
+"sinif": "KARA-ESKLAV",
+"f": "1251-01-30",
+"t": "1516-10-01",
+"km2": 19751.2,
+"merkez": [
+36.985,
+33.638
+],
+"uzaklik_km": 121.3,
+"kara_orani": 0.68,
+"kayit": 5,
+"gun": "1277-01-01",
+"yakin_ana": [
+32.554,
+30.054
+],
+"yakin_parca": [
+35.952,
+33.444
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-017"
+},
+{
+"devlet": "ispanya",
+"ad": "İspanya",
+"sinif": "KARA-ESKLAV",
+"f": "1528-01-01",
+"t": "1597-01-01",
+"km2": 16767.9,
+"merkez": [
+6.885,
+52.73
+],
+"uzaklik_km": 1000.6,
+"kara_orani": 1.0,
+"kayit": 2,
+"gun": "1592-01-01",
+"yakin_ana": [
+-53.072,
+-23.029
+],
+"yakin_parca": [
+6.397,
+51.696
+],
+"sahipler": {
+"ispanya": 1,
+"sadi": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-018"
+},
+{
+"devlet": "ingiltere",
+"ad": "Britanya",
+"sinif": "KARA-ESKLAV",
+"f": "1922-12-06",
+"t": "2000-12-31",
+"km2": 15419.6,
+"merkez": [
+-6.813,
+54.667
+],
+"uzaklik_km": 6713.2,
+"kara_orani": 0.76,
+"kayit": 2,
+"gun": "1963-09-16",
+"yakin_ana": [
+21.942,
+-12.191
+],
+"yakin_parca": [
+-6.039,
+54.031
+],
+"sahipler": {
+"kongo-kinsasa": 1,
+"nijerya": 1,
+"kamerun": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-019"
+},
+{
+"devlet": "portekiz",
+"ad": "Portekiz",
+"sinif": "KARA-ESKLAV",
+"f": "1521-01-01",
+"t": "1740-01-01",
+"km2": 12025.9,
+"merkez": [
+73.172,
+19.189
+],
+"uzaklik_km": 8018.7,
+"kara_orani": 0.6,
+"kayit": 2,
+"gun": "1723-01-01",
+"yakin_ana": [
+-7.095,
+38.049
+],
+"yakin_parca": [
+72.66,
+19.954
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-020"
+},
+{
+"devlet": "portekiz",
+"ad": "Portekiz",
+"sinif": "KARA-ESKLAV",
+"f": "1521-01-01",
+"t": "1524-01-01",
+"km2": 11085.4,
+"merkez": [
+96.994,
+4.881
+],
+"uzaklik_km": 11280.8,
+"kara_orani": 0.56,
+"kayit": 1,
+"gun": "1521-01-01",
+"yakin_ana": [
+-7.095,
+38.049
+],
+"yakin_parca": [
+96.145,
+5.251
+],
+"sahipler": {
+"kanem-bornu": 1,
+"zeyyani": 1,
+"OSMANLI": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-021"
+},
+{
+"devlet": "memluk",
+"ad": "Memlûk",
+"sinif": "KARA-ESKLAV",
+"f": "1260-09-03",
+"t": "1281-01-01",
+"km2": 10070.5,
+"merkez": [
+34.574,
+31.511
+],
+"uzaklik_km": 113.7,
+"kara_orani": 1.0,
+"kayit": 2,
+"gun": "1277-01-01",
+"yakin_ana": [
+32.555,
+30.052
+],
+"yakin_parca": [
+33.645,
+30.448
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-022"
+},
+{
+"devlet": "fransa-cumhuriyet",
+"ad": "Fransa Cumhuriyeti",
+"sinif": "KARA-ESKLAV",
+"f": "1792-09-22",
+"t": "1897-02-28",
+"km2": 8992.1,
+"merkez": [
+46.993,
+-24.451
+],
+"uzaklik_km": 8620.3,
+"kara_orani": 0.6,
+"kayit": 2,
+"gun": "1810-11-12",
+"yakin_ana": [
+8.071,
+43.893
+],
+"yakin_parca": [
+47.183,
+-23.743
+],
+"sahipler": {
+"funj": 1,
+"bunyoro": 1,
+"nyamvezi": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-023"
+},
+{
+"devlet": "ingiliz-hindistani",
+"ad": "İngiliz Hindistanı (Şirket ve Taç Dönemi)",
+"sinif": "KARA-ESKLAV",
+"f": "1795-01-01",
+"t": "1795-10-20",
+"km2": 8132.7,
+"merkez": [
+76.913,
+9.205
+],
+"uzaklik_km": 1691.1,
+"kara_orani": 0.8,
+"kayit": 1,
+"gun": "1795-01-01",
+"yakin_ana": [
+83.848,
+23.596
+],
+"yakin_parca": [
+77.102,
+9.754
+],
+"sahipler": {
+"karnatik": 1,
+"maratha": 2,
+"ingiliz-hindistani": 2
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-024"
+},
+{
+"devlet": "roma-imp",
+"ad": "Roma İmparatorluğu (Prinkipat-Dominat, birleşik)",
+"sinif": "DELIK",
+"f": "0043-01-01",
+"t": "0395-01-17",
+"km2": 5848.6,
+"merkez": [
+-1.157,
+51.752
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "0356-01-01",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S8-025"
+},
+{
+"devlet": "avusturya",
+"ad": "Avusturya (Habsburg)",
+"sinif": "KARA-ESKLAV",
+"f": "1707-01-01",
+"t": "1736-01-01",
+"km2": 4501.4,
+"merkez": [
+11.551,
+42.569
+],
+"uzaklik_km": 307.7,
+"kara_orani": 0.52,
+"kayit": 1,
+"gun": "1719-01-23",
+"yakin_ana": [
+13.597,
+45.296
+],
+"yakin_parca": [
+11.753,
+42.854
+],
+"sahipler": {
+"papalik": 2,
+"san-marino": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-026"
+},
+{
+"devlet": "roma-imp",
+"ad": "Roma İmparatorluğu (Prinkipat-Dominat, birleşik)",
+"sinif": "KARA-ESKLAV",
+"f": "-0014-01-01",
+"t": "0395-01-17",
+"km2": 2619.0,
+"merkez": [
+37.352,
+36.196
+],
+"uzaklik_km": 1865.7,
+"kara_orani": 0.76,
+"kayit": 2,
+"gun": "0356-01-01",
+"yakin_ana": [
+29.054,
+41.047
+],
+"yakin_parca": [
+36.846,
+36.253
+],
+"sahipler": {
+"roma-imp": 4
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-027"
+},
+{
+"devlet": "timurlu",
+"ad": "Timurlu valiliği",
+"sinif": "DELIK",
+"f": "1393-01-01",
+"t": "1452-01-01",
+"km2": 2335.8,
+"merkez": [
+55.978,
+27.948
+],
+"uzaklik_km": null,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "1442-01-16",
+"yakin_ana": null,
+"yakin_parca": null,
+"sahipler": {},
+"nokta": 1,
+"hukum": "DELIK-BOSLUK",
+"ayiran": null,
+"no": "S8-028"
+},
+{
+"devlet": "fransa-cumhuriyet",
+"ad": "Fransa Cumhuriyeti",
+"sinif": "KARA-ESKLAV",
+"f": "1792-09-22",
+"t": "1810-12-03",
+"km2": 1847.4,
+"merkez": [
+57.576,
+-20.278
+],
+"uzaklik_km": 8922.4,
+"kara_orani": 0.52,
+"kayit": 1,
+"gun": "1810-11-12",
+"yakin_ana": [
+8.171,
+43.952
+],
+"yakin_parca": [
+57.525,
+-20.027
+],
+"sahipler": {
+"ingiltere": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-029"
+},
+{
+"devlet": "bati-roma",
+"ad": "Batı Roma İmparatorluğu",
+"sinif": "KARA-ESKLAV",
+"f": "0395-01-17",
+"t": "0476-09-04",
+"km2": 1212.9,
+"merkez": [
+11.901,
+42.312
+],
+"uzaklik_km": 26.6,
+"kara_orani": 1.0,
+"kayit": 1,
+"gun": "0401-01-01",
+"yakin_ana": [
+12.297,
+42.054
+],
+"yakin_parca": [
+12.104,
+42.247
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-030"
+},
+{
+"devlet": "venedik",
+"ad": "Venedik",
+"sinif": "KARA-ESKLAV",
+"f": "1386-01-01",
+"t": "1797-10-17",
+"km2": 540.1,
+"merkez": [
+20.494,
+39.317
+],
+"uzaklik_km": 470.0,
+"kara_orani": 0.6,
+"kayit": 2,
+"gun": "1715-08-16",
+"yakin_ana": [
+13.554,
+46.046
+],
+"yakin_parca": [
+20.36,
+39.453
+],
+"sahipler": {
+"macaristan-habsburg": 1,
+"venedik": 1,
+"OSMANLI": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-031"
+},
+{
+"devlet": "ingiltere",
+"ad": "Britanya",
+"sinif": "KARA-ESKLAV",
+"f": "1763-02-10",
+"t": "1796-09-01",
+"km2": 328.2,
+"merkez": [
+-84.861,
+45.715
+],
+"uzaklik_km": 596.3,
+"kara_orani": 0.6,
+"kayit": 2,
+"gun": "1781-01-01",
+"yakin_ana": [
+-5.71,
+50.052
+],
+"yakin_parca": [
+-84.649,
+45.763
+],
+"sahipler": {
+"ingiliz-kuzey-amerika": 1
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-032"
+},
+{
+"devlet": "ingiltere",
+"ad": "Britanya",
+"sinif": "KARA-ESKLAV",
+"f": "1639-08-22",
+"t": "1757-06-23",
+"km2": 212.7,
+"merkez": [
+80.245,
+13.089
+],
+"uzaklik_km": 8534.0,
+"kara_orani": 0.56,
+"kayit": 1,
+"gun": "1757-03-23",
+"yakin_ana": [
+-67.698,
+44.537
+],
+"yakin_parca": [
+80.173,
+13.093
+],
+"sahipler": {},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-033"
+},
+{
+"devlet": "ingiliz-hindistani",
+"ad": "İngiliz Hindistanı (Şirket ve Taç Dönemi)",
+"sinif": "KARA-ESKLAV",
+"f": "1757-06-23",
+"t": "1947-08-15",
+"km2": 100.2,
+"merkez": [
+90.539,
+22.089
+],
+"uzaklik_km": 56.6,
+"kara_orani": 0.6,
+"kayit": 1,
+"gun": "1937-04-01",
+"yakin_ana": [
+90.939,
+22.582
+],
+"yakin_parca": [
+90.616,
+22.168
+],
+"sahipler": {
+"ingiliz-hindistani": 5
+},
+"nokta": 7,
+"hukum": "KARA-BOSLUK",
+"ayiran": null,
+"no": "S8-034"
+}
+]
