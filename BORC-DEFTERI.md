@@ -313,3 +313,19 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 
 ## BORÇ — kaynakça parça 6 (kaynaksiz.tsv satır 891–1134, 244 madde) — 2 Aralık 2026
 Bulut oturumunda WebFetch/curl islamansiklopedisi.org.tr, archive.org, dergipark.org.tr, britannica.com, cambridge.org adreslerine ulaşamadı (DNS/ağ izin listesi). 244 maddenin hiçbiri okunamadı: durum `okunmadi` (çoğu "denenmedi"ye yakın; WebSearch özeti kaynak sayılmadı). Ayrıntı: denetim/KAYNAKCA-1202/sonuc-6.tsv, celiski-6.md. Ağ açık bir makinede (EMRELİC/UMIT) yeniden koşulmalı. Mevcut `kaynak:` alanları ("standart akademik kaynak" vb.) gerçek kaynak değildir; değiştirilmedi.
+
+## KASA 4 KASIM devri — 4 Aralık 2026
+
+| No | Tarih | Makine/oturum | Başlık | Ayrıntı | Bekleyen (kişi/koşul) | Durum |
+|---|---|---|---|---|---|---|
+| A-KASA-1204-1 | 04.12 | KASA 4 KASIM OTURUMU | **dolgu-yayin-1202 (+127,5 MiB) / dolgu-yayin-1130: Pages 1 GB kararı** | Kapıya alınmadı; karar çıkmadan indirilmez. | Emre | AÇIK |
+| A-KASA-1204-2 | 04.12 | KASA 4 KASIM OTURUMU | **KASA 16 + KASA 17 oturumlarının arşivi** | KASA 17 worktree'sindeki 21 kirli dosyanın 20'si satır sonu farkı, 1'i (mafraq-jo) bu partide alındı. Arşiv worktree'yi siler. | Emre onayı | AÇIK |
+| A-KASA-1204-3 | 04.12 | KASA 4 KASIM OTURUMU | **Uzak dal silme onayları** (kamera-yukseklik-1201, işlenmiş claude/* dalları, boş D:\d klasörü) | Hiçbir dal/dosya silinmedi. | Emre onayı | AÇIK |
+| C-KASA-1204-1 | 04.12 | KASA 4 KASIM OTURUMU | **kronoloji-sira-1129 (357 commit) inmedi** | main ile 7 veri dosyasında çatışma (olaylar_ek, olaylar_ek5, kronoloji_*). A-KRONSIRA-1204: birleştirme yerine araçlar taze main'de yeniden koşturulur. | yazıcı (HAVVA) | AÇIK |
+| C-KASA-1204-2 | 04.12 | KASA 4 KASIM OTURUMU | **emrelic-bosluk-bizans-1122 inmedi** | Sakız kaydında main'deki UMIT21 1280 zinciriyle örtüşen çatışma; elle karar ister. | yazıcı (HAVVA) | AÇIK |
+| C-KASA-1204-3 | 04.12 | KASA 4 KASIM OTURUMU | **Bekletilen dallar** | Motor: claude/motor-4-kusur-1130, claude/mac-kosu-agac-1202, motor-b-dolgu-yerel-1127 (Mac koşusu). mobil-dikey-1127: koordinatör kararı. worktree-mobil-bolme'den yalnız 20d087bdb alındı. | MAC / koordinatör | AÇIK |
+| C-KASA-1204-4 | 04.12 | KASA 4 KASIM OTURUMU | **Eski birleşmemiş dalların (~515) hükmü askıda** (token tasarrufu) | Silme listesi çıkarılmadı. Ölçülmemiş parçalar: ceviri-bs/hy/ka/ku/sq-1126, dunya-eksik-1125, devir-umit-1126, umit-rapor-1126, umit-19-din-1119, lab19-*, lab-*-1204, inis/olcum-1128, sehir-yakindogu-1116, emrelic-23 dışı eski dallar. | limit açılınca KASA | AÇIK |
+| C-KASA-1204-5 | 04.12 | KASA 4 KASIM OTURUMU | **Bulut kaynakça turlarında okunmayanlar** (ağ engeli) | kaynak-1: 178, kaynak-4: 178, kaynak-6: 244 madde okunmadı; kaynak-5: 56 okunmadı, 31 bulunamadı, 13 çelişki; kaynak-kasa: 19 okunmadı, 26 çelişki; kaynak-doldur yalnız parti 1. | yazıcı | AÇIK |
+| C-KASA-1204-6 | 04.12 | KASA 4 KASIM OTURUMU | **KASA yerel artıkları (silinmedi)** | D:\atlas yerel main bayat; 3 stash (defter.json); agent-a8ed/aa3b/ae02 worktree'lerinde satır sonu farkı + 6-7 dosyada commit'siz birer satır (main ile ve HEAD ile farklı, incelenmedi); metallica-dinlenme-tablosu.md atlas dışı. | Emre / KASA | AÇIK |
+| D-KASA-1204-1 | 04.12 | KASA 4 KASIM OTURUMU | **capraz-b kararları WebSearch özetine dayanıyor** | Teyit sayılmamalı (KASA 29 KASIM devri). Mabo yer_id 'Canberra' (29dddd605) de gözden geçirilmeli. | yazıcı | AÇIK |
+| E-KASA-1204-1 | 04.12 | KASA 4 KASIM OTURUMU | **Araç açıkları** | KASA'da arac/not.py GitHub 401 (token); ceviri_cikar.js app.js'te ~53 arayüz metnini görmüyor; push_kapisi Pages denetimi Actions kipine uyarlanmalı. | KASA / yazıcı | AÇIK |
