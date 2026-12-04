@@ -1,0 +1,5 @@
+YERLESIM-SAHNE-1108: Erdel zinciri uygulandi (Kolozsvar, Gyulafehervar, Brasso, Segesvar, Zilah)
+
+Emre onayi 12 Kasim 2026. cikti/teyit/erdel_oneri.md zinciri: 1526 dogu-macar-kralligi, 1541 erdel, 1556-1711-04-29 erdel, 1711-1867-06-20 habsburg, 1867-06-20 sonrasi macaristan-habsburg. v: vassal girdileri kaldirildi (Szaszsebes zaten bu zincirde). Degismez 2: 1699-01-26, 1711-04-29 (Szatmar), 1867-06-08 maddeleri +-30 gun icinde. denetle temiz (cikis 0). Nagyszeben/Medgyes ve dusuk guvenli adaylar EKLENMEDI (kuruluslari akademik kaynakla teyitsiz).
+
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
