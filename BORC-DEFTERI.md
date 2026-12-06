@@ -83,6 +83,7 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 | A-HAVVA-1204d | 04.12 | HAVVA 4 KASIM (tarama ajanı) | **Cevapsız eski sorular** | (1) 1453-1479 Limni/Bozbaba/İmroz zinciri ve Girit 1840/1841 TDV'ye göre düzeltilsin mi (sonradan yapıldı mı ölçülmedi); (2) devlet seçici gerçek ekranda doğrulaması (düşük öncelik). | AÇIK |
 | A-HAVVA-1204e | 05.12 | HAVVA 4 KASIM | **Kronoloji kalanı: Emre kararları** | (1) Kafkasya'da Rus dönemi başı 1878-03-03 / 07-13; (2) Sofya/Üsküp 1001 (TDV) / 1018; (3) Granada, Kandiye, Kraków 1846 gün çelişkileri; (4) Mersin 1920 modeli; (5) kaynaksız 56 yer/başlık genişletmesi toplu kabul mü. Rapor `denetim/HAVVA-KRONOLOJI-KALAN-1204.md` (dal havva-kronoloji-kalan-1204). | AÇIK |
 | A-HAVVA-1204f | 05.12 | HAVVA 4 KASIM | **#173: iki yeni boya ve eski dallar** | `dunbuli-tebriz-hoy`, `azad-han` boyaları motor dosyası (renkler.py) ister; kaynaklı taslak `denetim/HAVVA-UMIT-DEVIR-1204.md`. `postit-173-zend`/`-a` silinsin mi. | AÇIK |
+| A-MAC-1207a | 07.12 | Motor düzeltmeleri (local_94e25da6) | **Koşu izni + silme kararı** | Kutu sınavında bayrak kuralı V3 seçildi (MO_SINIR ve TARIH_BASI_MERKEZ varsayılana döner): boş yerleşim 109 → 25 (635 sahipliden). Yeni koşu izni Emre'de. Silinebilir aday ~121 MiB (ufuk bant 4 dosya 118 MiB ölü yükleme yolu, dolgu_once1281.js, olaylar_sehir_ilk.js): silme app.js, kodla.py, denetle_yayin temizliği ister; tarayıcı sınaması yapılmadı, karar Emre'de. Ayrıntı side-session-notes/local_37ddc516…/KOL2-KUTU-1207.md. | AÇIK — Emre |
 
 ## B. KAYNAK / ERİŞİM ENGELİ (bulunamadı · okunamadı · paywall · şifre · hata)
 
@@ -236,6 +237,7 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 | C-HAVVA-1205d | 05.12 | HAVVA 4 KASIM | **5 yeni dil:** teyitsiz bulgular ve 'tek kural' isteyenler uygulanmadı (ku 10, sq 10, bs 3/9/10); dil başına 392 bayat + 50 eksik (UMIT raporu, yeniden ölçülmedi). | Çeviri turu | AÇIK |
 | C-HAVVA-1205e | 05.12 | HAVVA 4 KASIM | **Başlanmayan:** #132 (Emre 10.11 'derin araştır'), #209–#213 (post-it oturumu gerekir; #208 açıldı), #207 (Opus), olay/tablo-1016 A1 aracı, #187/#188/#198 (EMRELİC bıraktı). #175 motor yaması Mac'e ait. #133'ün Venedik günleri main verisinde görülüyor. | Post-it oturumu / koordinatör | AÇIK |
 | C-HAVVA-1205f | 05.12 | HAVVA 4 KASIM (#208 oturumunun raporu) | **postit-208 aa5376449:** Tanis MÖ 944–524 ve Herakleopolis MÖ 2054–524 beyanlı `__BOSLUK__`, kaynak ARANMADI. MÖ 524–30 Mısır zinciri Memphis kaydından devralındı (beyanlı yaklaşıklık). Yalnız degismez1b koştu (beyansız 0), tam denetle yok. | Kaynaklı tur / KASA kapısı | AÇIK |
+| C-MAC-1207a | 07.12 | MAC (motor oturumu) | **V3 kutu sonucu ölçülemeyenler**: Değişmez 8 kutuda ÖLÇÜLEMEZ, 'denetle çıkış 0' ancak tam koşuda sınanır; 25 kıyı/ada noktası (Zadar, Dubrovnik, Eğriboz, Hidra vb.) hâlâ boş, kara maskesi dışında olmaları muhtemel ama ÖLÇÜLMEDİ; koşu 39'da da boş olup olmadıkları ölçülmedi. dolgu delta dalı claude/motor-4-kusur-1130 origin'de, denetle_yayin koşmadı. | motor oturumu | AÇIK |
 
 ## D. HATA VEREN · YAPILAMAYAN · ŞÜPHELİ/TEYİTSİZ
 
