@@ -915,19 +915,46 @@ var TABI_RENK = acikTon("#8e0b22");
 // (`dolgu-b-alan` visibility:none) ve açılmadıkça hiç okunmuyordu. Dosya artık
 // index.html'de değil: kutu ilk açıldığında indirilir, sonra `_dolguKur` kayıtları
 // çözer. Veri sözü (`DOLGU_TEMBEL_DOSYA`) varken kutu "veri yok" diye pasifleşmez.
-var DOLGU_TEMBEL_DOSYA = "data/dolgu_once1281.js";
+// 🔴 DOLGU-DELTA-1206 (Emre: "delta"): tam dolgu (bütün çağlar, 144 MB) artık
+//    `arac/kodla.py` `dolgu` hedefiyle KAYIPSIZ kodlanır (delta + varint + base64,
+//    ölçek 1/100000): `data/dolgu_ust.js` (DOLGU · DOLGU_PARCA_HALKA · DOLGU_IZI)
+//    + `data/dolgu_parcalar.js` (`__DG_B64` havuzu; bölünmüşse `_2.js` … `_N.js`).
+//    Sıra ZORUNLU: ust → parçalar → ek dilimler → çöz (ufukYukle deseni).
+//    Geometri kayıt başına TEMBEL kurulur (dolguGuncelle, ilk görünüşte) — 160 bin
+//    kaydın hepsini açılışta çözmek gereksiz bellek.
+var DOLGU_DOSYALAR = ["data/dolgu_ust.js", "data/dolgu_parcalar.js"];
 var _dolguYuk = { durum: window.DOLGU ? "hazir" : "yok", bekleyen: [] };   // yok · iniyor · hazir · hata
 var dolgular = [];
+function _dolguB64() {
+  var n = window.__DG_B64_PARCA || 1, p = [window.__DG_B64];
+  if (typeof p[0] !== "string") throw new Error("__DG_B64 YOK");
+  for (var k = 2; k <= n; k++) {
+    var d = window["__DG_B64_" + k];
+    if (typeof d !== "string") throw new Error("dolgu ek dilim " + k + "/" + n + " YOK");
+    p.push(d);
+    window["__DG_B64_" + k] = null;
+  }
+  return p.join("");
+}
 function _dolguKur() {
+  if (!window.DOLGU_PARCALAR && typeof window.__DG_B64 === "string") {
+    window.DOLGU_PARCALAR = window.geoCoz.havuzCoz(window.geoCoz.b64Coz(_dolguB64()),
+                                                   window.__DG_B64_OLCEK || 1000);
+    window.__DG_B64 = null;              // 45 MB'lık dizgiyi bırak
+  }
   DOLGU_PARCALAR = window.DOLGU_PARCALAR || [];
   DOLGU_PARCA_HALKA = window.DOLGU_PARCA_HALKA || [];
   dolgular = (window.DOLGU || []);
   dolgular.forEach(function (r) {
-    r.fi = gunIdx(r.f); r.ti = gunIdx(r.t);
+    r.fi = gunIdx(r.f); r.ti = gunIdx(r.t); r.ft = null;   // geometri: _dolguFt (tembel)
+  });
+}
+function _dolguFt(r) {
+  if (!r.ft)
     r.ft = { type: "Feature",
              properties: { renk: DOLGU_RENK[r.k] || "#8e0b22", kim: r.k, cins: r.c },
              geometry: parcaCoz(r.p, DOLGU_PARCALAR, DOLGU_PARCA_HALKA) };
-  });
+  return r.ft;
 }
 if (window.DOLGU) _dolguKur();
 function dolguVerisiYukle(cb) {
@@ -936,17 +963,29 @@ function dolguVerisiYukle(cb) {
   _dolguYuk.bekleyen.push(cb);
   if (_dolguYuk.durum === "iniyor") return;
   _dolguYuk.durum = "iniyor";
-  var s = document.createElement("script");
-  s.src = DOLGU_TEMBEL_DOSYA + "?v=" + (window.SURUM || "");
   function bitti(ok) {
     if (ok) { try { _dolguKur(); } catch (e) { ok = false; console.error("[dolgu] çözülemedi:", e); } }
     _dolguYuk.durum = ok && dolgular.length ? "hazir" : "hata";
     var b = _dolguYuk.bekleyen; _dolguYuk.bekleyen = [];
     b.forEach(function (f) { try { f(_dolguYuk.durum === "hazir"); } catch (e) { console.error(e); } });
   }
-  s.onload = function () { bitti(true); };
-  s.onerror = function () { console.error("[dolgu] " + DOLGU_TEMBEL_DOSYA + " indirilemedi"); bitti(false); };
-  document.head.appendChild(s);
+  var dosyalar = DOLGU_DOSYALAR.slice(), ekEklendi = false;
+  function sonraki(i) {
+    if (i >= dosyalar.length) { bitti(true); return; }
+    var s = document.createElement("script");
+    s.src = dosyalar[i] + "?v=" + (window.SURUM || "");
+    s.onload = function () {
+      var n = window.__DG_B64_PARCA;
+      if (!ekEklendi && i === dosyalar.length - 1 && n > 1) {
+        ekEklendi = true;
+        for (var k = 2; k <= n; k++) dosyalar.push("data/dolgu_parcalar_" + k + ".js");
+      }
+      sonraki(i + 1);
+    };
+    s.onerror = function () { console.error("[dolgu] " + dosyalar[i] + " indirilemedi"); bitti(false); };
+    document.head.appendChild(s);
+  }
+  sonraki(0);
 }
 // ---------- Devlet etiketleri ----------
 // ⚠️ Eskiden her devlete TEK etiket veriliyor ve üretimden gelen tek bir
@@ -1819,9 +1858,10 @@ function dolguGuncelle(t) {
   for (var i = 0; i < dolgular.length; i++) {
     var r = dolgular[i];
     if (!aktifAralik(r.fi, r.ti, t)) continue;
-    if (!r.ft.geometry || !r.ft.geometry.coordinates.length) continue;
+    var ft = _dolguFt(r);
+    if (!ft.geometry || !ft.geometry.coordinates.length) continue;
     imza += i + ";";
-    fs.push(r.ft);
+    fs.push(ft);
   }
   if (imza === dolguImza) return;
   dolguImza = imza;
