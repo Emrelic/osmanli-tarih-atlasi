@@ -45,11 +45,11 @@ from shapely.ops import unary_union as _uu  # noqa: E402
 
 
 def unary_union(geoms):
-    """INIS-1206: GEOS TopologyException'da 1e-7° ızgarayla yeniden dener (denetle._saglam_birlesim eşi)."""
+    """INIS-1206: GEOS TopologyException'da parçaları buffer(0) ile onarıp yeniden dener (denetle._saglam_birlesim eşi)."""
     try:
         return _uu(geoms)
     except shapely.errors.GEOSException:
-        return shapely.union_all(list(geoms), grid_size=1e-7)
+        return _uu([g.buffer(0) for g in geoms])
 
 KOK = B.KOK
 TAVAN_YOL = os.path.join(KOK, "denetim", "BINME-TAVAN.json")

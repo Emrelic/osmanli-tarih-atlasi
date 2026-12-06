@@ -5547,15 +5547,15 @@ class _D8Govde:
 
 
 def _saglam_birlesim(geoms):
-    """unary_union; GEOS TopologyException verirse (geçerli parçaların birleşiminde
-    sayısal çatışma — INIS-1206, Mac kosu-1203: 21.996 41.182) 1e-7° ızgarayla yeniden
-    dener. Veri 3 ondalıklıdır ⇒ ızgara ölçüme etki etmez. Hata yoksa sonuç AYNIDIR."""
+    """unary_union; GEOS TopologyException verirse parçaları buffer(0) ile onarıp yeniden
+    dener (INIS-1206, Mac kosu-1203: yugoslavya parça 96047 kendini kesiyor, 21.996 41.182;
+    1e-7° ızgara yetmedi, buffer(0) aynı alanı verdi). Hata yoksa sonuç AYNIDIR."""
     import shapely
     from shapely.ops import unary_union as _uu
     try:
         return _uu(geoms)
     except shapely.errors.GEOSException:
-        return shapely.union_all(list(getattr(geoms, "geoms", geoms)), grid_size=1e-7)
+        return _uu([g.buffer(0) for g in getattr(geoms, "geoms", geoms)])
 
 
 def _d8_izdusum(lon0, lat0):
