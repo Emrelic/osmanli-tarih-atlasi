@@ -613,6 +613,24 @@ HEDEFLER = {
         "ust": "ufuk_bantlari_ust.js", "on": "ufuk_bantlari_on.js",
         "ne": "Ⓑ ufuk bantlarının", "bol_mib": 45,
     },
+    # 🔴 BEŞİNCİ HEDEF — Ⓑ DOLGU KATMANI (6 Aralık 2026, Emre: "delta").
+    # ÖLÇÜLDÜ (kosu-1203-120140, hayalet düzeltmeli dolgu, sha a99eb553):
+    #   data/dolgu.js 151.069.044 bayt · DOLGU_PARCALAR havuzu 136,9 MB (%90,6)
+    #   biçimi `devlet`/`bant` ile AYNI derinlik: [ halka, ... ] · halka = [[lon,lat],...]
+    #   ⇒ `yuva` VERİLMEZ. Üst dosyaya kalan: DOLGU_PARCA_HALKA · DOLGU · DOLGU_IZI.
+    # Tek dosya 95 MiB kapısını aştığı için yayına inemiyordu (BORÇ C-MAC-1206a).
+    # Yükleyici: js/app.js `dolguVerisiYukle` (tembel, kutu açılınca).
+    "dolgu": {
+        "kaynak": "dolgu.js", "havuz": "window.DOLGU_PARCALAR = ",
+        "onek": "window.__DG_ONEK", "b64": "window.__DG_B64",
+        "sha": "window.__DG_SHA", "parca": "dolgu_parcalar.js",
+        "ust": "dolgu_ust.js", "on": "dolgu_on.js",
+        "ne": "Ⓑ dolgu katmanının", "bol_mib": 45,
+        # 🔴 5 ONDALIK HANE (ölçüldü, ilk 20 MB: 5 hane %50, 4 hane %5) ⇒ 1000
+        #    ölçeği KAYIPLIYDI; gidiş-dönüş sınavı 440. baytta yakaladı.
+        #    Ölçek `__DG_B64_OLCEK` satırıyla dosyaya yazılır, çözücü oradan okur.
+        "olcek": 100000,
+    },
 }
 
 # 🔴 PARÇA BÖLME — `bol_mib` (14 Ekim 2026, Emre: "bant bölme işini başlat").
@@ -1401,6 +1419,8 @@ def hedef_sec(ad):
     global YUVA, BOL_MIB
     YUVA = h.get("yuva", 0)          # 0 = halka dizisi · 1 = poligon dizisi
     BOL_MIB = h.get("bol_mib", 0)
+    global OLCEK
+    OLCEK = h.get("olcek", 1000)     # yalnız `dolgu` 100000 (5 hane); öteki hedefler 1000
 
 
 def _ek_ad(k):
@@ -1469,6 +1489,8 @@ def _yaz_c(dizin, onek, havuz_b, sonek, ozgun_sha=""):
         f.write("%s=\"%s\";\n" % (B64_ADI, dilimler[0]))
         if len(dilimler) > 1:
             f.write("%s_PARCA=%d;\n" % (B64_ADI, len(dilimler)))
+        if OLCEK != 1000:            # 1000 hedeflerinin dosyası bayt bayt eskisi gibi kalır
+            f.write("%s_OLCEK=%d;\n" % (B64_ADI, OLCEK))
     for k in range(2, len(dilimler) + 1):
         with open(os.path.join(dizin, _ek_ad(k)), "w", encoding="utf-8",
                   newline="") as f:
@@ -1517,6 +1539,9 @@ def _oku_c(dizin):
             n_dilim = int(s[len(B64_ADI) + 7:].rstrip(";"))
         elif s.startswith(SHA_ADI + "="):
             sha = s[len(SHA_ADI) + 2:-2]
+        elif s.startswith(B64_ADI + "_OLCEK="):
+            if int(s[len(B64_ADI) + 7:].rstrip(";")) != OLCEK:
+                raise ValueError("%s ölçeği %s, hedefin ölçeği %d" % (DP_JS, s, OLCEK))
     if onek is None or b64 is None:
         raise ValueError("%s içinde %s / %s bulunamadı" % (DP_JS, ONEK_ADI, B64_ADI))
     # 🔴 Ek dilimler: biri eksikse ya da adı tutmuyorsa HATA — eksik havuzla

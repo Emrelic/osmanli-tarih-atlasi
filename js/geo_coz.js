@@ -58,13 +58,19 @@
   // paylaşılıyordu, bu aynı sözleşmenin nokta düzeyidir).
   // Anahtar px·2^20 + py: |py| ≤ 90.000 < 2^19 olduğundan çakışmaz ve 2^53
   // altında tamdır. Sınır dışı (olmaması gereken) değer paylaşılmaz.
-  function noktaTablosu() {
+  // 🔴 ÖLÇEK (6 Aralık 2026): Ⓑ dolgu havuzu 5 ondalık hane taşır ⇒ `kodla.py`
+  //    onu 1/100000 ölçeğiyle yazar ve dosyaya `__DG_B64_OLCEK=100000` koyar.
+  //    Ölçek verilmezse 1000 (öteki bütün havuzlar — davranış BİREBİR eskisi).
+  //    1e5'te |py| ≤ 9.000.000 < 2^25 ⇒ anahtar px·2^26 + py; |px·2^26| ≤ 1,2e15 < 2^53.
+  function noktaTablosu(olcek) {
+    var O = olcek || 1000;
+    var S = O === 1000 ? 1048576 : 67108864, L = S / 2;
     var m = new Map();
     return function (px, py) {
-      if (py >= 524288 || py <= -524288) return [px / 1000, py / 1000];
-      var k = px * 1048576 + py, n = m.get(k);
+      if (py >= L || py <= -L) return [px / O, py / O];
+      var k = px * S + py, n = m.get(k);
       if (n === undefined) {
-        n = [px / 1000, py / 1000];   // 🔴 BÖLME — aşağıdaki gerekçe
+        n = [px / O, py / O];         // 🔴 BÖLME — aşağıdaki gerekçe
         m.set(k, n);
       }
       return n;
@@ -72,8 +78,8 @@
   }
 
   // ── varint akışı → halka havuzu ────────────────────────────────────
-  function havuzCoz(u8) {
-    var i = 0, nokta = noktaTablosu();
+  function havuzCoz(u8, olcek) {
+    var i = 0, nokta = noktaTablosu(olcek);
 
     function v() {                            // zigzag varint oku
       var z = 0, k = 0, c;
