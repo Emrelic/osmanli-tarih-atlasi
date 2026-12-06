@@ -5546,6 +5546,18 @@ class _D8Govde:
         return cik
 
 
+def _saglam_birlesim(geoms):
+    """unary_union; GEOS TopologyException verirse (geçerli parçaların birleşiminde
+    sayısal çatışma — INIS-1206, Mac kosu-1203: 21.996 41.182) 1e-7° ızgarayla yeniden
+    dener. Veri 3 ondalıklıdır ⇒ ızgara ölçüme etki etmez. Hata yoksa sonuç AYNIDIR."""
+    import shapely
+    from shapely.ops import unary_union as _uu
+    try:
+        return _uu(geoms)
+    except shapely.errors.GEOSException:
+        return shapely.union_all(list(getattr(geoms, "geoms", geoms)), grid_size=1e-7)
+
+
 def _d8_izdusum(lon0, lat0):
     """Yerel eşit-uzaklık (km) izdüşümü — 25 km şerit için yeterli."""
     import math
@@ -5581,7 +5593,7 @@ def degismez8(Y, sadece=None, hatlar=None, gv=None):
     import shapely
     from shapely.geometry import LineString, MultiLineString, Point
     from shapely.affinity import affine_transform
-    from shapely.ops import unary_union
+    unary_union = _saglam_birlesim
     from shapely import STRtree
 
     t0 = time.time()
