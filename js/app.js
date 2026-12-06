@@ -937,7 +937,10 @@ function _dolguB64() {
   return p.join("");
 }
 function _dolguKur() {
-  if (!window.DOLGU_PARCALAR && typeof window.__DG_B64 === "string") {
+  // ⚠️ Koşul YALNIZ __DG_B64'e bakar: `var DOLGU_PARCALAR = … || []` (yukarıda)
+  //    window.DOLGU_PARCALAR'ı boş diziyle önceden kurar — "!window.DOLGU_PARCALAR"
+  //    koşulu çözmeyi atlıyor, katman boş çiziliyordu (tarayıcıda ölçüldü).
+  if (typeof window.__DG_B64 === "string") {
     window.DOLGU_PARCALAR = window.geoCoz.havuzCoz(window.geoCoz.b64Coz(_dolguB64()),
                                                    window.__DG_B64_OLCEK || 1000);
     window.__DG_B64 = null;              // 45 MB'lık dizgiyi bırak
