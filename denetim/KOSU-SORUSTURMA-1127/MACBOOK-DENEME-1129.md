@@ -1,0 +1,95 @@
+# MacBook Air M5 (16 GB / 512 GB) koşu denemesi: devir belgesi
+
+Emre, 29.11.2026: "macbook air m5 16gb ram 512 ssd laptop aldık, acaba koşuyu bu pc'de mi yapsak,
+hem denemek istiyorum." Bu belge MacBook'ta açılacak Claude Code oturumu içindir. HAVVA'daki oturum
+MacBook'a erişemez; denemeyi MacBook'taki oturum yapar, sonucu bu dosyanın sonuna yazar ve dala iter.
+
+Etiketler: [ÖLÇÜLDÜ] HAVVA'da ölçüldü · [KOD] koddan okundu · [TAHMİN] ölçülmedi.
+
+## 1. Karar önerisi (HAVVA oturumu)
+
+Üretim koşusu şimdilik HAVVA'da kalsın; MacBook'ta **aşamalı deneme** yapılsın. Gerekçe:
+
+- **Bellek sığmıyor (bugünkü motor):** 28.11 koşusunda motorun özel belleği tepe 29,7 GB, çalışma kümesi
+  tepe 16,3 GB [ÖLÇÜLDÜ, HAVVA 23,7 GB]. 16 GB'lık makinede bu aşama takas alanına taşar. Bellek
+  düzeltmeleri (varlık önbelleği, Ⓑ anlık görüntü bağlamı) henüz yapılmadı; motor dosyasına dokunur,
+  tam yeniden inşa ister.
+- **Ⓑ dolgu sığıyor ve bölünebiliyor:** işçi başına özel 2,2–2,3 GB [ÖLÇÜLDÜ]; 4 işçi ≈ 9 GB. MacBook'un
+  asıl kazancı burada beklenir.
+- **Hız:** HAVVA Intel i5-1135G7 (4 çekirdek / 8 mantıksal, 2020). M5 tek çekirdekte 2–2,5 kat hızlı
+  [TAHMİN, ölçülmedi]. MacBook Air fansızdır; saatler süren tam yükte ısınıp yavaşlaması beklenir
+  [TAHMİN]. Deneme tam bunu ölçecek.
+- **Taşınabilirlik:** motor düz Python + shapely + numpy'dir; Windows'a özgü tek yer
+  (`uret_petek.py:137`, `ctypes.windll`) `os.name == "nt"` korumasındadır [KOD]. macOS'ta hiç
+  koşturulmadı. Nöbetçi (`olcum_kos.py`), `mesai_kisik.py`, `py` başlatıcısı ve `C:\` yolları
+  Windows'a göredir; deneme bunlarsız yapılır.
+- **Çıktı eşitliği bilinmiyor:** x86 (Windows) ile ARM (macOS) GEOS derlemelerinin bayt bayt aynı
+  geometri üretip üretmediği ölçülmedi. Aynı değilse HAVVA önbelleği MacBook'ta kullanılamaz ve iki
+  makinenin çıktısı karıştırılamaz. Deneme 2 bunu ölçer.
+- **Kural:** `CLAUDE.md` "üretilen `data/*.js` yalnız HAVVA'nındır" der. MacBook'u koşu makinesi
+  yapmak bu kuralı değiştirir; karar Emre'nindir, deneme sonucundan sonra verilir.
+
+## 2. Kurulum (MacBook)
+
+HAVVA'daki sürümler [ÖLÇÜLDÜ]: Python 3.13.5 · numpy 2.5.3 · shapely 2.1.2 (GEOS 3.13.1) · scipy 1.18.1 ·
+pyproj 3.8.0 · rasterio 1.5.2 · rtree 1.4.1 · networkx 3.7 · pillow 12.2.0 · psutil 7.2.2.
+Kıyas için aynı sürümler kurulur (özellikle shapely ve numpy). macOS'ta komut `py` değil `python3`.
+
+1. Python 3.13 (python.org kurucusu) ve git.
+2. Depo: `git clone` + `git checkout motor-b-dolgu-yerel-1127` (çok işçili `arac/dolgu.py` bu dalda,
+   commit 686653ef4 ve sonrası).
+3. Sanal ortam + `pip install numpy==2.5.3 shapely==2.1.2 scipy pyproj rasterio rtree networkx pillow psutil`.
+4. Önbellek dizini (boş başlar): `export MOTOR_ONBELLEK_DIZIN=~/atlas-onbellek`.
+5. Bilgisayar prize takılı; uyumasın: komutların önüne `caffeinate -i`.
+
+## 3. HAVVA'dan taşınacak dosyalar (Emre taşır: USB bellek ya da ağ paylaşımı)
+
+| Ne | HAVVA'daki yol | Boyut | Hangi deneme |
+|---|---|---|---|
+| Ⓑ anlık görüntüsü: `TAMAM`, `govde.pkl`, `izgara.npy`, `kesit.pkl`, `meta.pkl` (`_isit` alt dizini HARİÇ) | `C:\atlas-olcum-1128\_dolgu_anlik\` | 877 MB | 1, 2 |
+| Yükseklik verisi (git'te yok): `etopo2022_30s_atlas.tif`, `etopo2022_30s_dunya.tif` | `C:\atlas-olcum-1128\veri-kaynak\yukseklik\` | 780 MB | 3 |
+| `motor_kara.geojson` (koşu ağacında commit'ten farklı) | `C:\atlas-olcum-1128\veri-kaynak\` | küçük | 3 |
+
+Dosyalar depo dışına konur (örn. `~/atlas-deneme/`). 13 GB'lık HAVVA önbelleği TAŞINMAZ.
+
+## 4. Denemeler
+
+### Deneme 1: Ⓑ dolgu hızı (≈ 15–30 dk) — İLK BU
+
+```
+caffeinate -i python3 arac/dolgu.py --anlik ~/atlas-deneme/_dolgu_anlik --cikti ~/atlas-deneme/dolgu_mac_400.js --kesit 400 --isci 4 --blok 20
+```
+
+Ölç ve yaz: toplam duvar süresi · işçi günlüklerindeki (`_dolgu_anlik/_isit/<damga>/isci_K.out`) dilim
+süreleri ve "devlet hesap" sayıları · işçi başına bellek · Etkinlik Monitörü'nde bellek baskısı ve
+takas · sıcaklıkla yavaşlama (ilk ve son dilimlerin sn/hesap oranı). Sonra `--isci 8` ile yeni boş
+önbellekte tekrar (10 çekirdeğin 4'ü performans, 6'sı verim çekirdeği; kazanç ölçülecek).
+
+HAVVA kıyas değeri [ÖLÇÜLDÜ, 4 işçi, 29.11 00:43]: 28.364 devlet hesabı 25.711 işçi-saniyesinde,
+ortalama **0,91 sn/hesap**; işçi günlüklerinin tamamı HAVVA'da
+`C:\atlas-olcum-1128\_dolgu_anlik\_isit\1128-225353-1756\`. Aynı dilimin (aynı kesit aralığı) süresi
+doğrudan kıyaslanır.
+
+### Deneme 2: çıktı eşitliği (deneme 1'in çıktısıyla, ek süre yok)
+
+HAVVA oturumu aynı görüntüden `--kesit 400` çıktısını üretir (önbellekte hazır, dakikalar sürer) ve
+sha256'sını bu dosyaya yazar. MacBook `shasum -a 256 ~/atlas-deneme/dolgu_mac_400.js` ile kıyaslar.
+
+- Aynıysa: iki makine aynı sonucu üretiyor; önbellek ve çıktı paylaşılabilir.
+- Farklıysa: fark sayıların son hanelerinde mi, geometride mi ölçülür (iki dosya da saklanır).
+  Bu durumda MacBook yalnız kendi başına tam koşu yapabilir; HAVVA ile karışık çalışamaz.
+
+HAVVA sha256 (`--kesit 400`): _HAVVA oturumu Ⓑ bitince dolduracak._
+
+### Deneme 3: tam motor — ŞİMDİ DEĞİL
+
+Bellek düzeltmelerinden önce koşturulmaz: tepe 29,7 GB, 16 GB'lık makinede takasa taşar ve yeni
+makinenin diskine saatlerce yazar. Düzeltmeler HAVVA'da eşitlik kanıtıyla yapıldıktan sonra burada
+tam koşu denenir; ölçülecekler: toplam süre, tepe bellek, takas, çıktıların HAVVA ile eşitliği.
+
+## 5. Sonuç (MacBook oturumu doldurur)
+
+- Deneme 1 (4 işçi): _ölçülmedi_
+- Deneme 1 (8 işçi): _ölçülmedi_
+- Deneme 2 (sha256): _ölçülmedi_
+- Kurulumda çıkan sorunlar: _yok / …_
