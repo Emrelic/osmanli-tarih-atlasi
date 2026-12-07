@@ -987,27 +987,27 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_vi_olay_01.js",
-    "237cb754"
+    "fa553856"
    ],
    [
     "ceviri_vi_olay_02.js",
-    "b11e4603"
+    "4d7a4c8c"
    ],
    [
     "ceviri_vi_olay_03.js",
-    "2df9d9ab"
+    "8c976374"
    ],
    [
     "ceviri_vi_olay_04.js",
-    "3207a8d8"
+    "88397742"
    ],
    [
     "ceviri_vi_olay_05.js",
-    "c2f5d4a1"
+    "e4430615"
    ],
    [
     "ceviri_vi_olay_06.js",
-    "e6d0c196"
+    "115fe493"
    ]
   ],
   "sq": [
