@@ -104,7 +104,7 @@ window.KRONOLOJI_ALMANYA = [
 { t:"1419-02-12", devlet:"hansa", b:"Rostock Üniversitesi'nin kurulması", tur:"bilim", onem:2, dunya:1, kapsam:"ic", yer_id:"Rostock",
   etiket:["bilim","hansa","konu-bilim","konu-egitim"],
   d:"Kuzey Almanya'nın ilk üniversitesi olan Rostock, Mecklenburg dükleri ve şehir meclisinin ortak girişimiyle kuruldu. Baltık ticaret ağının (Hansa) kültürel omurgasını güçlendiren kurumlardan biri oldu.",
-  kaynak:"bulunamadı — standart akademik eserde müstakil doğrulama yapılmadı, kuruluş yılı (1419) genel kabul görmüş bilgidir, gün DOĞRULANMADI" },
+  kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/rostock_(Enciclopedia-Italiana)/) 'Rostock' maddesi — okunan: 1419 (yıl) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 { odak_yer:["Mainz"], t:"1440-01-01", gun:"1440", devlet:"almanya", b:"Gutenberg Mainz'da hareketli harfle basımı gerçekleştirdi — matbaa çağının başlangıcı", tur:"bilim", onem:5, dunya:5, kapsam:"ic", yer_id:"",
   etiket:["bilim","teknoloji","kultur","konu-bilim","konu-kultur"],
   d:"Johann Gutenberg'in Mainz'da müteharrik (hareketli) harfle basımı ilk kez gerçekleştirdiği kabul edilir; 1454-1455'te aynı şehirde madenî harflerle basılmış ilk kitapların örnekleri bugüne ulaşmıştır. Kitabın elle çoğaltılmasından seri basıma geçiş, Reform'dan bilimsel devrime uzanan bilgi yayılımının altyapısı oldu.",
@@ -458,12 +458,12 @@ window.KRONOLOJI_ALMANYA = [
 { t:"1847-10-12", devlet:"prusya", b:"Siemens & Halske şirketinin kurulması", tur:"ekonomi", onem:3, dunya:1, kapsam:"ic", yer_id:"Berlin",
   etiket:["ekonomi","teknoloji","brandenburg-prusya","konu-bilim","konu-ekonomi"],
   d:"Werner von Siemens ve Johann Georg Halske'nin Berlin'de kurduğu telgraf üretim şirketi, kısa sürede Avrupa'nın önde gelen elektrik-mühendislik firmalarından birine dönüştü. Almanya'nın ikinci sanayi devrimindeki (elektrik, kimya) öncü rolünün erken örneklerinden biriydi.",
-  kaynak:"bulunamadı — kuruluş tarihi 12 Ekim 1847 standart şirket tarihi kabulüdür, akademik eserde müstakil doğrulanmadı" },
+  kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/werner-von-siemens_(Enciclopedia-Italiana)/) ve Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/siemens_(Enciclopedia-Italiana)/) — okunan: 1847 (yıl; Berlin, Siemens & Halske) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
 { t:"1847-07-23", devlet:"prusya", b:"Helmholtz'un enerjinin korunumu ilkesini sunması", tur:"bilim", onem:4, dunya:2, kapsam:"ic", yer_id:"Berlin",
   etiket:["bilim","brandenburg-prusya","konu-bilim"],
   d:"Fizyolog ve fizikçi Hermann von Helmholtz, Berlin Fizik Derneği'nde sunduğu \"Kuvvetin Korunumu Üzerine\" adlı çalışmasında enerjinin yok olmadığını, yalnız biçim değiştirdiğini matematiksel olarak formüle etti. Termodinamiğin birinci yasasının en sistematik erken ifadelerinden biri, Alman bilim camiasının on dokuzuncu yüzyıl ortası fizik alanındaki öncülüğünü gösterdi.",
-  kaynak:"bulunamadı — Helmholtz'un 23 Temmuz 1847 sunumu bilim tarihinde standart kabul görmüş tarih, akademik eserde müstakil doğrulanmadı" },
+  kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/hermann-ludwig-ferdinand-helmholtz_(Enciclopedia-Italiana)/) — okunan: 1847 (yıl; Berlin Fizik Cemiyeti'ne sunulan Über die Erhaltung der Kraft) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
 { t:"1848-03-18", devlet:"prusya", b:"Berlin barikat çatışmaları — Mart Devrimi", tur:"isyan", onem:5, dunya:4, kapsam:"ic", yer_id:"Berlin",
   etiket:["siyaset","isyan","brandenburg-prusya","konu-siyasi","konu-isyan"],
@@ -557,7 +557,7 @@ window.KRONOLOJI_ALMANYA = [
 { t:"1876-08-13", devlet:"almanya", b:"Bayreuth Festspielhaus'un açılışı — Wagner'in 'Nibelung'un Yüzüğü'", tur:"kultur", onem:3, dunya:2, kapsam:"ic", yer_id:"",
   etiket:["kultur","kultur","alman-imparatorlugu","konu-kultur"],
   d:"Richard Wagner'in kendi tasarladığı Bayreuth Festival Binası, bestecinin dört operadan oluşan \"Der Ring des Nibelungen\" döngüsünün ilk tam icrasıyla açıldı. Bina ve festival, Alman romantik milliyetçiliğinin sanat alanındaki en görünür simgelerinden biri hâline geldi.",
-  kaynak:"bulunamadı — Bayreuth Festspielhaus açılışının 13 Ağustos 1876 tarihi standart müzik tarihi kabulüdür, akademik eserde doğrulanmadı. Bayreuth yerleşim kaydı yok", yer_kon:[49.9456,11.5713] },
+  kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/bayreuth_(Enciclopedia-Italiana)/) — okunan: Ağustos 1876 (resmî açılış, tüm Nibelung tetralojisi) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]", yer_kon:[49.9456,11.5713] },
 
 { t:"1878-07-13", devlet:"almanya", b:"Berlin Kongresi'nde 'dürüst simsar' rolü", tur:"diplomasi", onem:3, dunya:4, kapsam:"dis", yer_id:"Berlin",
   etiket:["diplomasi","alman-imparatorlugu","konu-diplomasi"],
@@ -612,7 +612,7 @@ window.KRONOLOJI_ALMANYA = [
 { t:"1895-11-08", devlet:"almanya", b:"Röntgen'in X-ışınlarını keşfetmesi", tur:"bilim", onem:5, dunya:4, kapsam:"ic", yer_id:"",
   etiket:["bilim","alman-imparatorlugu","konu-bilim","konu-kesif"],
   d:"Würzburg Üniversitesi'nde fizik profesörü Wilhelm Conrad Röntgen, katot ışını tüpleriyle deney yaparken bilinmeyen bir ışının opak nesnelerden geçebildiğini keşfetti ve buna \"X-ışını\" adını verdi. Keşif, tıbbi görüntülemeyi kökten değiştirdi ve Röntgen'e 1901'de ilk Nobel Fizik Ödülü'nü kazandırdı.",
-  kaynak:"bulunamadı — Röntgen'in keşif tarihi 8 Kasım 1895 bilim tarihinde standart kabuldür, akademik eserde müstakil doğrulanmadı. Würzburg yerleşim kaydı yok", yer_id:"Würzburg" },
+  kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/wilhelm-conrad-rontgen_(Enciclopedia-Italiana)/) — okunan: 8 Kasım 1895 (Würzburg; 28 Aralık 1895 ilk makale)", yer_id:"Würzburg" },
 
 { t:"1898-11-08", devlet:"almanya", b:"II. Wilhelm'in Şam ziyareti — '300 milyon Müslümanın dostu' beyanı", tur:"diplomasi", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["diplomasi","siyaset","alman-imparatorlugu","konu-siyasi","konu-diplomasi"],
@@ -627,7 +627,7 @@ window.KRONOLOJI_ALMANYA = [
 { t:"1900-12-14", devlet:"almanya", b:"Planck'ın kuantum hipotezini sunması", tur:"bilim", onem:5, dunya:4, kapsam:"ic", yer_id:"Berlin",
   etiket:["bilim","alman-imparatorlugu","konu-bilim"],
   d:"Berlin Fizik Derneği'nde konuşan Max Planck, kara cisim ışımasını açıklamak için enerjinin sürekli değil, kesikli paketler (kuvanta) hâlinde yayıldığını öne sürdü. Bu hipotez, klasik fiziğin temellerini sarsan ve yirminci yüzyıl kuantum fiziğinin doğuşunu işaretleyen dönüm noktası oldu.",
-  kaynak:"bulunamadı — Planck'ın 14 Aralık 1900 sunumu bilim tarihinde standart kabuldür, akademik eserde müstakil doğrulanmadı" },
+  kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/max-planck_(Enciclopedia-Italiana)/) — okunan: 1900 (yıl) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
 { t:"1903-03-05", devlet:"almanya", b:"Bağdat Demiryolu Antlaşması", tur:"antlasma", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["ekonomi","diplomasi","alman-imparatorlugu","islahat","konu-diplomasi","konu-ekonomi","konu-islahat","konu-ulastirma"],
@@ -637,12 +637,12 @@ window.KRONOLOJI_ALMANYA = [
 { t:"1905-03-31", devlet:"almanya", b:"Birinci Fas Krizi — Tanca çıkarması", tur:"kriz", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["diplomasi","siyaset","alman-imparatorlugu","konu-siyasi","konu-diplomasi"],
   d:"II. Wilhelm, Fransa'nın Fas üzerindeki artan nüfuzunu protesto etmek amacıyla Tanca'ya çıkarak Fas'ın bağımsızlığını destekleyen bir konuşma yaptı. Kriz, Fransa-İngiltere yakınlaşmasını (Entente Cordiale) pekiştirmesi bakımından tersine tepti ve Almanya'nın diplomatik yalnızlaşmasını derinleştirdi.",
-  kaynak:"bulunamadı — 31 Mart 1905 Tanca çıkarması standart diplomasi tarihi kabulüdür, akademik eserde müstakil doğrulanmadı", yer_id:"Tanca" },
+  kaynak:"Cambridge Modern History vol. XII (The Latest Age), Cambridge UP 1910; archive.org in.ernet.dli.2015.529903, ch. IV s.132-133; Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/marocco_(Enciclopedia-Italiana)/) (1905 tutumu) — okunan: Mart 1905 (gün yok) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]", yer_id:"Tanca" },
 
 { t:"1911-07-01", devlet:"almanya", b:"İkinci Fas Krizi — Agadir Krizi", tur:"kriz", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["diplomasi","siyaset","alman-imparatorlugu","konu-siyasi","konu-diplomasi"],
   d:"Almanya, Fransa'nın Fas'taki genişlemesine karşılık Agadir limanına Panther adlı bir savaş gemisi gönderdi. Kriz diplomatik yollarla (Almanya'nın Orta Afrika'da toprak tavizi almasıyla) çözüldü, ama İngiltere'de Almanya'ya karşı kamuoyu tepkisini keskinleştirdi ve I. Dünya Savaşı öncesi silahlanma yarışını hızlandırdı.",
-  kaynak:"bulunamadı — Panther gemisinin Agadir'e 1 Temmuz 1911'de varışı standart tarih, akademik eserde müstakil doğrulanmadı", yer_id:"Agadir" },
+  kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/marocco_(Enciclopedia-Italiana)/) 'Marocco' maddesi, tarih bölümü — okunan: 1 Temmuz 1911 (Panther gambotu Agadir'e)", yer_id:"Agadir" },
 
 { t:"1913-12-14", devlet:"almanya", b:"Liman von Sanders'in Osmanlı ordusuna atanması", tur:"askeri", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["askeri","diplomasi","alman-imparatorlugu","konu-askeri","konu-diplomasi"],
@@ -666,17 +666,17 @@ window.KRONOLOJI_ALMANYA = [
 { t:"1914-08-30", devlet:"almanya", b:"Tannenberg Muharebesi'nin sonuçlanması", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["askeri","alman-imparatorlugu","konu-askeri"],
   d:"Hindenburg ve Ludendorff komutasındaki Alman 8. Ordusu, Doğu Prusya'ya giren Rus 2. Ordusu'nu Tannenberg'de neredeyse tamamen imha etti. Zafer, savaşın en büyük Alman askerî başarılarından biri olarak Hindenburg'u ulusal kahraman ilan etti ve 1925'te onu cumhurbaşkanlığına taşıyacak itibarın temelini attı.",
-  kaynak:"bulunamadı — Tannenberg Muharebesi'nin 26-30 Ağustos 1914 seyri standart askerî tarih kabulüdür, akademik eserde müstakil doğrulanmadı", yer_kon:[53.4917,20.1889] },
+  kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/tannenberg_(Enciclopedia-Italiana)/) — okunan: 26-30 Ağustos 1914", yer_kon:[53.4917,20.1889] },
 
 { t:"1916-02-21", devlet:"almanya", b:"Verdun Muharebesi'nin başlaması", tur:"savas", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["askeri","alman-imparatorlugu","konu-askeri"],
   d:"Alman Genelkurmay Başkanı Falkenhayn'ın Fransız ordusunu \"kansız bırakma\" stratejisiyle başlattığı Verdun taarruzu, on ay süren ve yaklaşık 700.000 kayıpla sonuçlanan Batı Cephesi'nin en kanlı muharebesine dönüştü. Muharebe hiçbir tarafa kesin üstünlük sağlamadan Alman güç kaybının simgesi hâline geldi.",
-  kaynak:"bulunamadı — Verdun'ün 21 Şubat 1916'da başlaması standart askerî tarih kabulüdür, akademik eserde müstakil doğrulanmadı", yer_kon:[49.1585,5.3822] },
+  kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/verdun_(Enciclopedia-Italiana)/) — okunan: 21 Şubat 1916 (bombardıman başlangıcı)", yer_kon:[49.1585,5.3822] },
 
 { t:"1916-05-31", devlet:"almanya", b:"Skagerrak (Jutland) Deniz Muharebesi", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Kiel",
   etiket:["askeri","alman-imparatorlugu","konu-askeri"],
   d:"Alman Açık Deniz Filosu ile İngiliz Büyük Filosu, savaşın en büyük ve tek büyük donanma çarpışmasında Kuzey Denizi'nde karşılaştı; Almanya taktik olarak daha az gemi kaybetti ama stratejik üstünlüğü İngiltere'de kaldı ve Alman filosu savaşın geri kalanında limanlarda kaldı.",
-  kaynak:"bulunamadı — Skagerrak Muharebesi'nin 31 Mayıs-1 Haziran 1916 tarihleri standart askerî tarih kabulüdür, akademik eserde müstakil doğrulanmadı" },
+  kaynak:"Treccani Dizionario di Storia/Enciclopedia on line 'Jutland' (treccani.it/enciclopedia/jutland/) — okunan: Mayıs 1916 (yalnız ay) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
 { t:"1915-11-25", devlet:"almanya", b:"Einstein'ın genel görelilik alan denklemlerini sunması", tur:"bilim", onem:5, dunya:4, kapsam:"ic", yer_id:"Berlin",
   etiket:["bilim","alman-imparatorlugu","konu-bilim"],
@@ -686,12 +686,12 @@ window.KRONOLOJI_ALMANYA = [
 { t:"1917-04-06", devlet:"almanya", b:"ABD'nin Almanya'ya savaş ilanı", tur:"savas", onem:5, dunya:5, kapsam:"dis", yer_id:"",
   etiket:["askeri","siyaset","alman-imparatorlugu","konu-askeri","konu-siyasi"],
   d:"Almanya'nın sınırsız denizaltı savaşını yeniden başlatması ve Zimmermann Telgrafı'nın ifşasının ardından ABD Kongresi, Almanya'ya savaş ilan etti. Amerikan askerî ve ekonomik gücünün savaşa girişi, Almanya'nın nihai yenilgisinde belirleyici etkenlerden biri oldu.",
-  kaynak:"bulunamadı — ABD savaş ilanının 6 Nisan 1917 tarihi standart tarih, akademik eserde müstakil doğrulanmadı", yer_kon:[38.9072,-77.0369] },
+  kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/guerra-mondiale_(Enciclopedia-Italiana)/) 'Guerra mondiale' maddesi — okunan: 6 Nisan 1917", yer_kon:[38.9072,-77.0369] },
 
 { odak_yer:["Arras","Amiens"], t:"1918-03-21", devlet:"almanya", b:"Alman Bahar Taarruzu'nun (Kaiserschlacht) başlaması", tur:"savas", onem:3, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["askeri","alman-imparatorlugu","konu-askeri"],
   d:"Rusya'nın savaştan çekilmesiyle Doğu Cephesi'nden serbest kalan tümenleri Batı'ya kaydıran Ludendorff, Amerikan takviyeleri tam güce ulaşmadan kesin zafer aramak için büyük bir taarruz başlattı. İlk haftalarda önemli topraklar kazanılsa da taarruz Temmuz'da tükendi ve Müttefiklerin karşı saldırısına zemin hazırladı.",
-  kaynak:"bulunamadı — Kaiserschlacht'ın 21 Mart 1918 başlangıcı standart askerî tarih kabulüdür, akademik eserde müstakil doğrulanmadı", kapsam_genis:true },
+  kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/guerra-mondiale_(Enciclopedia-Italiana)/) 'Guerra mondiale' maddesi — okunan: 21 Mart 1918", kapsam_genis:true },
 
 { t:"1918-11-09", devlet:"almanya", b:"II. Wilhelm'in tahttan çekilmesi ve Cumhuriyet ilanı", tur:"son", onem:5, dunya:5, kapsam:"ic", yer_id:"Berlin",
   etiket:["siyaset","son","alman-imparatorlugu","konu-siyasi"],
@@ -743,17 +743,17 @@ window.KRONOLOJI_ALMANYA = [
 { t:"1697-06-15", devlet:"saksonya", b:"Sakson Elektörü'nün Katolikliğe geçip Lehistan Kralı seçilmesi", tur:"hukumdar", onem:5, dunya:3, kapsam:"dis", yer_id:"Dresden",
   etiket:["hanedan","siyaset","din","saksonya","konu-siyasi","konu-hanedan","konu-din"],
   d:"Sakson Elektörü Friedrich August I, Lehistan tacını kazanabilmek için Lutherciliği bırakıp Katolikliğe geçti ve August II ('Güçlü August') olarak Lehistan-Litvanya Krallığı'na seçildi. Saksonya-Lehistan kişisel birliği, Sakson elektörlüğünü doğrudan Osmanlı'nın kuzey komşusu bir krallığın tacıyla birleştirerek 1763'e kadar (aralıklarla) sürdü.",
-  kaynak:"bulunamadı — August der Starke'nin 1697 Lehistan seçimi standart akademik anlatı, gün DOĞRULANMADI (15 Haziran 1697 yaygın kabul gören tarih)" },
+  kaynak:"Cambridge Modern History vol. V, 1908 (Lutherci mezhebi bırakıp Lehistan tahtı); Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/polonia_(Enciclopedia-Italiana)/) — okunan: 1697 (yıl) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
 { t:"1714-08-12", ic_not_takvim:"GREGORYEN 12 Ağustos 1714 (CLAUDE.md Takvim, Emre 4 Kasım 2026; UMIT EK-julyen-oneri) — kaynak günü 1 Ağustos 1714 Jülyen/eski üslup", devlet:"hannover", b:"Hannover Elektörü'nün İngiltere Kralı I. George olarak tahta çıkışı", tur:"hukumdar", onem:5, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["hanedan","siyaset","hannover","konu-siyasi","konu-hanedan"],
   d:"İngiltere'nin 1701 Veraset Yasası, Katolik Stuart hanedanını dışlayıp en yakın Protestan varis olarak Hannover hanedanını belirlemişti; Kraliçe Anne'nin ölümüyle Hannover Elektörü Georg Ludwig, İngiltere-İskoçya-İrlanda Kralı I. George oldu. Hannover ile Britanya arasında kurulan bu kişisel birlik, 123 yıl sürecekti.",
-  kaynak:"bulunamadı — I. George'un 1714 İngiliz tahtına çıkışı standart akademik anlatı, gün DOĞRULANMADI", yer_id:"Londra" },
+  kaynak:"Cambridge Modern History vol. VI, 1909, ch. I s.18; archive.org in.ernet.dli.2015.80043; Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/hannover_(Enciclopedia-Italiana)/) — okunan: 1 Ağustos 1714 (Jülyen; kraliçenin ölümü ve kral ilanı)", yer_id:"Londra" },
 
 { odak_yer:["Hannover","Londra"], t:"1837-06-20", devlet:"hannover", b:"Hannover-Britanya kişisel birliğinin sona ermesi", tur:"bolunme", onem:4, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["hanedan","siyaset","hannover","konu-siyasi","konu-hanedan"],
   d:"Hannover'in Salic Kanunu kadın varisleri tahttan dışladığı için, Britanya tahtına çıkan Victoria Hannover Elektörlüğü'nü miras alamadı; taç, amcası Ernst August'a geçti ve 123 yıllık Hannover-Britanya kişisel birliği sona erdi. Hannover, bağımsız bir krallık olarak 1866'da Prusya tarafından ilhak edilene kadar ayrı kaldı.",
-  kaynak:"bulunamadı — birliğin 20 Haziran 1837'de sona ermesi standart akademik anlatı, gün DOĞRULANMADI", kapsam_genis:true },
+  kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/hannover_(Enciclopedia-Italiana)/) — okunan: 1837 (yıl; İngiltere-Hannover birliği 1714-1837) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]", kapsam_genis:true },
 
 { t:"1803-02-25", devlet:"dini-elektorlukler", b:"Reichsdeputationshauptschluss — dinî elektörlüklerin sekülerleşmesi", tur:"bolunme", onem:5, dunya:4, kapsam:"ic", yer_id:"Mainz", kapsam_genis:true,
   etiket:["idari","din","toprak-kayip","dini-elektorlukler","konu-askeri","konu-siyasi","konu-idari","konu-din"],
@@ -763,7 +763,7 @@ window.KRONOLOJI_ALMANYA = [
 { t:"1806-01-01", devlet:"bavyera", b:"Bavyera'nın krallığa yükseltilmesi", tur:"kurulus", onem:5, dunya:3, kapsam:"ic", yer_id:"",
   etiket:["hanedan","siyaset","bavyera","konu-siyasi","konu-hanedan"],
   d:"Napolyon'un müttefiki olan Bavyera Elektörü IV. Maximilian Joseph, Pressburg Antlaşması'nın (1805) tanıdığı hakla kendini Kral I. Maximilian I Joseph ilan etti. Bavyera'nın bir elektörlükten krallığa yükselmesi, Napolyon'un Almanya'yı yeniden düzenleme siyasetinin en görünür sonuçlarından biriydi.",
-  kaynak:"bulunamadı — Bavyera krallığının 1806 ilanı standart akademik anlatı, gün DOĞRULANMADI (yıl başı olarak kabul edilen tarih kullanıldı)", yer_id:"Bratislava" },
+  kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/baviera_(Enciclopedia-Italiana)/) — okunan: 1 Ocak 1806 (Maximilian Joseph kral unvanını aldı)", yer_id:"Bratislava" },
 
 { t:"1806-01-01", devlet:"wurttemberg", b:"Württemberg'in krallığa yükseltilmesi", tur:"kurulus", onem:5, dunya:2, kapsam:"ic", yer_id:"Stuttgart",
   etiket:["hanedan","siyaset","wurttemberg","konu-siyasi","konu-hanedan"],
@@ -773,7 +773,7 @@ window.KRONOLOJI_ALMANYA = [
 { t:"1818-08-22", devlet:"baden", b:"Baden Anayasası — dönemin en liberal metinlerinden biri", tur:"anayasa", onem:4, dunya:1, kapsam:"ic", yer_id:"",
   etiket:["idari","siyaset","baden","islahat","konu-siyasi","konu-idari","konu-islahat","konu-hukuk"],
   d:"Büyük Dukalık Baden, iki meclisli bir yasama organı ve geniş sivil hak güvenceleri içeren bir anayasa kabul etti; bu, Alman Konfederasyonu üyeleri arasında dönemin en liberal anayasal düzenlemelerinden biriydi. Baden, on dokuzuncu yüzyıl boyunca Alman liberalizminin başlıca kalelerinden biri olarak anılacaktı.",
-  kaynak:"bulunamadı — Baden Anayasası'nın 22 Ağustos 1818 kabulü standart akademik anlatı, gün DOĞRULANMADI", yer_kon:[49.0069,8.4037] },
+  kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/baden_(Enciclopedia-Italiana)/); CMoH vol. X ch. XII — okunan: 22 Ağustos 1818", yer_kon:[49.0069,8.4037] },
 
 { t:"1669-05-01", devlet:"hansa", b:"Son genel Hanse toplantısının (Hansetag) Lübeck'te yapılması", tur:"son", onem:3, dunya:2, kapsam:"ic", yer_id:"Lübeck",
   etiket:["ekonomi","son","hansa","konu-siyasi","konu-ekonomi"],

@@ -1,0 +1,44 @@
+# Çelişkiler — parça 1 (maddeler DEĞİŞTİRİLMEDİ)
+
+Tek kaynaklı çelişkiler hakemli karar için ikinci/üçüncü kaynak bekler.
+
+- **36** KRONOLOJI_BALKAN `1697-01-01` — Danilo I Petrović-Njegoš vladika seçildi — kalıtsal piskopos-prenslik başladı
+  - kaynak: TDV 'karadag' maddesi: II. Danilo (1852-1860) anılıyor, I. Danilo yok
+  - kaynağın günü: 
+  - not: Danilo I 1697 TDV'de yok; başka kaynak okunmadı. Durum: bulunamadı
+- **53** KRONOLOJI_BALKAN `1879-04-29` — Aleksandr Battenberg Bulgaristan Prensi seçildi
+  - kaynak: Cambridge Modern History vol. XII (The Latest Age), Cambridge UP 1910; archive.org in.ernet.dli.2015.529903, ch. XIV s.~405 ('Next day'); Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/bulgaria_(Enciclopedia-Italiana)/)
+  - kaynağın günü: CMoH: 29 Nisan 1879; Treccani: '16 febbraio' seçildi
+  - not: ÇELİŞKİ: atlas 1879-04-29 CMoH ile uyumlu; Treccani Enciclopedia Italiana Battenberg'in seçilişini '16 febbraio' (muhtemelen Jülyen/hata) verir, Treccani ile hizalanmıyor. Çözüm için üçüncü kaynak gerekir (TDV bulunamadı)
+- **56** KRONOLOJI_BALKAN `1888-10-01` — Sofya Yüksek Okulu kuruldu — Bulgaristan'ın ilk üniversitesi
+  - kaynak: Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/bulgaria_(Enciclopedia-Italiana)/)
+  - kaynağın günü: 1889 (üniversite kuruluşu, Treccani)
+  - not: ÇELİŞKİ: atlas 1888-10-01; Treccani 'Sofia'da 1889'da kurulan üniversite' der. Yüksek Okul/üniversite ayrımı olabilir; Sofya Yüksek Okulu açılış gününü gösteren ikinci kaynak okunmadı
+- **58** KRONOLOJI_BALKAN `1915-10-14` — Bulgaristan I. Dünya Savaşı'na Merkezi Devletler yanında girdi
+  - kaynak: Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/bulgaria_(Enciclopedia-Italiana)/)
+  - kaynağın günü: 6 Ekim ültimatom; 12 Ekim 1915 savaş ilanı; 14 Ekim taarruz başladı
+  - not: ÇELİŞKİ/ayrım: atlas 1915-10-14 'savaşa girdi'; Treccani savaş ilanını 12 Ekim, saldırıyı 14 Ekim verir
+- **77** KRONOLOJI_BIZANS `1317-01-01` — Bursa ablukası başladı — kuşatma değil, kuşatılmış şehir
+  - kaynak: TDV İslâm Ansiklopedisi 'Bursa' maddesi (islamansiklopedisi.org.tr/bursa)
+  - kaynağın günü: Kuşatma 1308'den sonra; on yıldan fazla abluka; teslim 6 Nisan 1326
+  - not: ÇELİŞKİ: atlas abluka başlangıcı 1317; TDV ablukayı 1308 kuşatmasından sonra başlatır (1326'dan on yıldan fazla önce)
+- **84** KRONOLOJI_CIN `1673-12-01` — Üç Senyörlük İsyanı (San Fan) başladı
+  - kaynak: Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/cina_(Enciclopedia-Italiana)/)
+  - kaynağın günü: 1674-1678 (Wu San-kuei isyanı)
+  - not: ÇELİŞKİ: atlas 1673-12-01; Treccani Enciclopedia Italiana isyanı 1674-1678 verir (Aralık 1673 başlangıcı kaynakta yok)
+- **129** KRONOLOJI_COK_ITALYA `1381-08-08` — Torino Barışı — Chioggia Savaşı'nın sona ermesi
+  - kaynak: archive.org tam metin arama (FTS), Browning, Guelphs and Ghibellines (1893) [id guelphsghibellin0000osca]
+  - kaynağın günü: Peace of Turin concluded on August 6, 1381
+  - not: 
+- **140** KRONOLOJI_COK_ITALYA `1512-06-01` — Massimiliano Sforza'nın dükalığa dönüşü
+  - kaynak: Treccani, DBI, Massimiliano Sforza, https://www.treccani.it/enciclopedia/massimiliano-sforza-duca-di-milano_(Dizionario-Biografico)/
+  - kaynağın günü: 20 giugno 1512 Ottaviano Sforza Milano'ya girdi (Massimiliano adına); Massimiliano kendisi 29 dic. 1512'de Milano'ya yürüdü
+  - not: atlas 1512-06-01; DBI'de 1 Haziran yok (13 Haziran Pavia, 20 Haziran Milano)
+- **141** KRONOLOJI_COK_ITALYA `1521-11-19` — İmparator-Papa ittifakının Fransızları Milano'dan çıkarması
+  - kaynak: Treccani, DBI, Francesco II Sforza, https://www.treccani.it/enciclopedia/francesco-ii-sforza-duca-di-milano_(Dizionario-Biografico)/
+  - kaynağın günü: 20 nov. 1521 Milano müttefik kuvvetlerce işgal
+  - not: atlas 1521-11-19; DBI 20 Kasım der (bir gün fark); ikinci kaynak okunmadı
+- **163** KRONOLOJI_COK_ITALYA `1537-01-06` — Cosimo I'in dük olması
+  - kaynak: Treccani, Dizionario Biografico degli Italiani (DBI), Cosimo I de' Medici, https://www.treccani.it/enciclopedia/cosimo-i-de-medici-duca-di-firenze-granduca-di-toscana_(Dizionario-Biografico)/
+  - kaynağın günü: 6 genn. 1537 Alessandro suikastı; 9 genn. 1537 Cosimo'nun seçilmesi/iktidarı
+  - not: atlas 1537-01-06 'dük olması'; DBI 6 Ocak'ı Alessandro'nun öldürülmesi, 9 Ocak'ı Cosimo'nun yetki alması olarak verir

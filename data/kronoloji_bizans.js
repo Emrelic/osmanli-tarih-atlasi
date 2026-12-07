@@ -126,7 +126,7 @@ window.KRONOLOJI_BIZANS = [
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","konu-askeri"],
   yer_id:"İstanbul",
   d:"İki İtalyan cumhuriyetinin savaşı başkentin burnunun dibinde sürdü ve imparatorluk taraf tutmak zorunda kaldı. Bizans artık kendi başkentinin sularında olan bitene karışamıyordu.",
-  kaynak:"el-kitabi" },
+  kaynak:"TDV İslâm Ansiklopedisi 'Galata' maddesi (Saint-Michel Kilisesi adı ilk kez 1296'da geçer) — okunan: 1296 (yalnız kilisenin ilk anılışı) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
 // ═══════════ II. OSMANLI'NIN DOĞUŞU ve KATALANLAR (1300-1330) ═══════════
 { odak_yer:["Karabiga"], t:"1302-07-27", b:"Koyunhisar (Bapheus) — Osman Gazi'nin ilk zaferi", tur:"savas",
@@ -510,7 +510,7 @@ window.KRONOLOJI_BIZANS = [
   onem:3, dunya:4, kapsam:"dis", etiket:["kultur","konu-siyasi","konu-kultur"],
   yer_id:"Floransa",
   d:"Birlik görüşmeleri için giden heyetteki Georgios Gemistos Plethon, Floransa'da Platon üzerine verdiği derslerle Medici çevresini derinden etkiledi ve Platon Akademisi'nin kurulmasına yol açtı. Bizans siyasî olarak biterken, taşıdığı Yunan mirası İtalyan Rönesansı'na aktarıldı — imparatorluğun dünya tarihine en kalıcı katkısı bu aktarımdır.",
-  kaynak:"el-kitabi" },
+  kaynak:"Cambridge Medieval History vol. VII (Decline of Empire and Papacy), Cambridge UP 1932; archive.org in.ernet.dli.2015.179600, Renaissance bölümü: Mart 1438'de Yunan heyeti Ferrara Konsili'ne geldi; Plethon ve Bessarion heyet üyesi, Bessarion İtalya'da kaldı — okunan: 1438 (Mart; konsil Ocak 1439'da Floransa'ya taşındı) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
 { t:"1439-07-06", b:"Floransa birliği ilan edildi", tur:"ittifak",
   onem:5, dunya:3, kapsam:"dis", etiket:["diplomasi","siyaset","konu-siyasi","konu-diplomasi"],
@@ -582,7 +582,7 @@ window.KRONOLOJI_BIZANS = [
   onem:5, dunya:2, kapsam:"ic", etiket:["savas","diplomasi","konu-askeri","konu-diplomasi"],
   yer_id:"İstanbul",
   d:"Yardım filosunu aramak için gizlice gönderilen brik, Ege'de hiçbir şey bulamadan geri döndü ve haberi imparatora bildirdi. Mürettebat dönmemeyi tartışmış, sonunda \"imparatoru bilgisiz bırakmamak\" için dönmüştü. Bizans anlatısında bu an, şehrin artık kendi başına olduğunun anlaşıldığı andır.",
-  kaynak:"el-kitabi" },
+  kaynak:"TDV İslâm Ansiklopedisi 'İstanbul' maddesi (kuşatma anlatısı) — okunan: 23 Mayıs 1453 (II. Mehmed şehre elçi gönderdi; kuşatma yedi haftadır sürüyor, yardım umudu zayıflıyor) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
 { t:"1453-05-29", b:"İstanbul'un fethi — Bizans İmparatorluğu sona erdi", tur:"son",
   onem:5, dunya:5, kapsam:"dis", etiket:["toprak-kayip","savas","konu-askeri","konu-siyasi"],

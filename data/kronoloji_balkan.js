@@ -380,7 +380,7 @@ window.KRONOLOJI_BALKAN = [
   yer_id:"", kapsam_genis:true, odak_yer:["Tırnova"],
   ic_not:"odak_yer YALNIZ kamera içindir, olayın yeri değildir: kaynak (TDV bulgaristan) ayaklanmanın başladığı yeri vermez ('bütün ülke'); Tırnova Bulgar başkenti ve İvaylo'nun 1278'de çar olduğu şehirdir. Atlasın gövdesi 1246-1281 arası Bulgar çarlığını boyamadığı için (ufuk 1000'e açılınca) künye sekmesi bu madde için gövdeye uçamıyordu.",
   d:"Domuz çobanı İvaylo önderliğindeki bir köylü ayaklanması, Moğol (Altın Orda) akınları ve saray zaafı karşısında bozguna uğrayan merkezi otoriteye karşı patlak verdi; İvaylo kısa süreliğine tahtı ele geçirip çar oldu (1278-1280). Ortaçağ Balkanları'nda nadir görülen bir köylü isyanı olarak Bulgar tarih yazımında özel bir yer tutar.",
-  kaynak:"bulunamadı — TDV `bulgaristan` maddesi bu olaydan bahsetmiyor; dayanak: akademik (Fine, The Late Medieval Balkans, 1994)." },
+  kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/bulgaria_(Enciclopedia-Italiana)/) — okunan: 1277 (yıl; İvaylo halk tarafından kral ilan edildi) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
 { odak_yer:["Çirmen","Edirne","Tırnova"], taraflar:["bulgar-carligi"], t:"1371-09-26", b:"Çirmen (Meriç) Savaşı — Bulgar knezlikleri de Osmanlı vassalı oldu", tur:"savas",
   onem:4, dunya:3, kapsam:"dis", etiket:["askeri","konu-askeri"],
@@ -453,13 +453,13 @@ window.KRONOLOJI_BALKAN = [
   onem:4, dunya:2, kapsam:"ic", etiket:["kultur","sosyal","konu-siyasi","konu-kultur","konu-sosyal"],
   yer_id:"", kapsam_genis:true,
   d:"Athos'taki Hilandar Manastırı keşişi Paisiy, 'İstoriya Slavyanobolgarskaya' adlı eserinde Bulgar halkına kendi tarihini ve dilini hatırlatarak Yunan kültürel asimilasyonuna karşı millî bilinci uyandırdı; bu eser modern Bulgar Millî Uyanışı'nın (Bılgarsko vızrazhdane) sembolik başlangıcı sayılır.", ic_not_d:"Gün belirtilmiyor, YYYY-01-01.",
-  kaynak:"bulunamadı — TDV bu ayrıntıyı kapsamıyor; dayanak: akademik (Crampton, A Concise History of Bulgaria, 2005 — 'Millî Uyanış'ın başlangıcı bölümü)." },
+  kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/bulgaria_(Enciclopedia-Italiana)/) — okunan: 1762 (yıl; Paisij 'Istorija slavenobălgarskaja') [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
 {yer_id:"Gabrovo",  t:"1835-01-02", b:"Aprilov Mektebi (Gabrovo) açıldı — ilk modern Bulgar okulu", tur:"siyaset",
   onem:3, dunya:1, kapsam:"ic", etiket:["bilim","sosyal","islahat","konu-siyasi","konu-bilim","konu-egitim","konu-islahat","konu-sosyal"],
   yer_id:"", kapsam_genis:true,
   d:"Tüccar Vasil Aprilov'un girişimiyle Gabrovo'da açılan bu okul, Bulgar dilinde ve Batı tarzı müfredatla eğitim veren ilk modern Bulgar okuludur; Millî Uyanış döneminin eğitim seferberliğinin başlangıç noktası kabul edilir ve model kısa sürede diğer Bulgar kasabalarına yayıldı.",
-  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: akademik (Crampton, A Concise History of Bulgaria, 2005)." },
+  kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/bulgaria_(Enciclopedia-Italiana)/) — okunan: 1835 (yıl; Aprilov Gabrovo'da ilk Bulgar okulu) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
 { t:"1860-04-03", b:"Bulgar-Rum kilise ayrılığı fiilen başladı", tur:"din",
   onem:4, dunya:2, kapsam:"ic", etiket:["din","sosyal","konu-din","konu-sosyal"],
@@ -502,7 +502,7 @@ window.KRONOLOJI_BALKAN = [
   onem:4, dunya:3, kapsam:"dis", etiket:["askeri","konu-askeri"],
   yer_id:"", kapsam_genis:true,
   d:"Süleyman Paşa komutasındaki Osmanlı kuvvetleri Balkan sıradağlarının stratejik Şıpka Geçidi'ni geri almak için beş gün süren yoğun saldırılar düzenledi; geçidi savunan Rus birlikleri ve Bulgar gönüllü milisleri direnişi sürdürdü ve geçit elde tutuldu. 'Şıpka Destanı' modern Bulgar millî hafızasında Osmanlı'dan kurtuluşun simge sahnelerinden biridir.",
-  kaynak:"bulunamadı — TDV `bulgaristan` maddesi bu ayrıntıya girmiyor; dayanak: akademik (Crampton, A Concise History of Bulgaria, 2005)." },
+  kaynak:"TDV İslâm Ansiklopedisi 'Doksanüç Harbi' (islamansiklopedisi.org.tr/doksanuc-harbi) — okunan: 21 Ağustos 1877 (Osmanlı taarruzu Şıpka'yı geri almak için başladı) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
 { t:"1877-12-10", b:"Plevne'nin düşüşü — Gazi Osman Paşa teslim oldu", tur:"toprak-kayip",
   onem:5, dunya:4, kapsam:"dis", etiket:["askeri","konu-askeri"],
@@ -537,7 +537,7 @@ window.KRONOLOJI_BALKAN = [
   onem:5, dunya:2, kapsam:"ic", etiket:["idari","siyaset","islahat","konu-siyasi","konu-idari","konu-islahat"],
   yer_id:"Tırnova",
   d:"Tırnova'da toplanan Kurucu Millet Meclisi, dönemin Avrupa standartlarına göre son derece liberal sayılan bir anayasa kabul etti; geniş bir Millet Meclisi (Narodno Sıbranie), evrensel erkek oy hakkı ve temel hak-özgürlükler güvence altına alındı. Bu anayasa, genç prensliğin idari-hukuki iskeletini kurdu ve 1947'ye kadar (küçük değişikliklerle) yürürlükte kaldı.",
-  kaynak:"bulunamadı — TDV `bulgaristan` maddesi bu anayasadan ayrıntılı bahsetmiyor; dayanak: akademik (Crampton, A Concise History of Bulgaria, 2005 — Tırnova Anayasası'nın kabul tarihi ve içeriği)." },
+  kaynak:"Cambridge Modern History vol. XII (The Latest Age), Cambridge UP 1910; archive.org in.ernet.dli.2015.529903, ch. XIV s.~405 — okunan: 28 Nisan 1879" },
 
 { taraflar:["bulgaristan-prensligi"], t:"1879-04-29", b:"Aleksandr Battenberg Bulgaristan Prensi seçildi", tur:"hukumdar",
   onem:4, dunya:2, kapsam:"ic", etiket:["siyaset","idari","konu-siyasi","konu-idari","konu-hanedan"],
@@ -561,13 +561,13 @@ window.KRONOLOJI_BALKAN = [
   onem:2, dunya:2, kapsam:"dis", etiket:["antlasma","konu-diplomasi"],
   yer_id:"", odak_kimlik:["bulgaristan-prensligi"], kapsam_genis:true,
   d:"Avusturya-Macaristan'ın arabuluculuğuyla imzalanan barış, savaş öncesi sınırları büyük ölçüde korudu ama Doğu Rumeli'nin fiilî birleşmesini değiştirmedi; Bulgaristan'ın askerî başarısı Avrupa'da Prens Battenberg'in prestijini artırdı ama aynı yıl içinde bir darbeyle tahttan indirilmesini engelleyemedi.",
-  kaynak:"bulunamadı — TDV bu antlaşmadan ayrıca bahsetmiyor; dayanak: akademik (Crampton, A Concise History of Bulgaria, 2005)." },
+  kaynak:"Cambridge Modern History vol. XII (The Latest Age), Cambridge UP 1910; archive.org in.ernet.dli.2015.529903, s.408; Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/bulgaria_(Enciclopedia-Italiana)/) — okunan: 3 Mart 1886" },
 
 { taraflar:["bulgaristan-prensligi"], t:"1887-07-07", b:"Ferdinand Bulgaristan Prensi seçildi", tur:"hukumdar",
   onem:5, dunya:2, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-hanedan"],
   yer_id:"Tırnova",
   d:"Battenberg'in 1886'daki zorla tahttan indirilişinin ardından bir yıl süren prenssiz dönemin sonunda, Sakson-Coburg-Gotha hanedanından Ferdinand, Millet Meclisi'nce yeni prens seçildi; Osmanlı ve büyük güçlerin resmî tanıması gecikmeli geldi. Ferdinand, 1908'de bağımsızlığı ilan edip çar olacak isimdir.",
-  kaynak:"bulunamadı — TDV tam seçim tarihini vermiyor; dayanak: akademik (Crampton, A Concise History of Bulgaria, 2005)." },
+  kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/bulgaria_(Enciclopedia-Italiana)/); Cambridge Modern History vol. XII (The Latest Age), Cambridge UP 1910; archive.org in.ernet.dli.2015.529903 s.410 (yalnız yıl) — okunan: Treccani: 25 Haziran 1887; CMoH: 1887 [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
 { taraflar:["bulgaristan-prensligi"], t:"1888-10-01", b:"Sofya Yüksek Okulu kuruldu — Bulgaristan'ın ilk üniversitesi", tur:"siyaset",
   onem:3, dunya:1, kapsam:"ic", etiket:["bilim","idari","islahat","konu-siyasi","konu-idari","konu-bilim","konu-egitim","konu-islahat"],
@@ -662,7 +662,7 @@ window.KRONOLOJI_BALKAN = [
   onem:4, dunya:2, kapsam:"ic", etiket:["siyaset","darbe-askeri","konu-siyasi","konu-darbe"],
   yer_id:"Sofya",
   d:"Savaş sonrası köylü reformlarıyla toprak sahibi elit ve orduyu karşısına alan Başbakan Aleksandır Stamboliyski, ordu subayları ve Makedon komitecilerin ortaklaştığı bir darbeyle devrildi; birkaç gün sonra öldürülecekti.",
-  kaynak:"bulunamadı — TDV `bulgaristan` maddesi bu darbeden bahsetmiyor; dayanak: akademik (Crampton, A Concise History of Bulgaria, 2005)." },
+  kaynak:"TDV 'Bulgaristan' (Bulgaristan tarihi): 'hükümet askerî bir darbe ile devrildi (9 Haziran 1923)'; Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/bulgaria_(Enciclopedia-Italiana)/) — okunan: 9 Haziran 1923" },
 
 // ═══════════════════════════════════════════════════════════════════
 // BOSNA KRALLIĞI (1377-1463) — Kotromanić hanedanı
