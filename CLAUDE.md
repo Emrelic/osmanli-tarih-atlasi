@@ -73,6 +73,12 @@ sabitli; sürüm değişikliği bilinçli yapılır).
   "takip" turları yalnız bir şey değiştiyse çalışır; yoksa susar/uzun aralık. **Bir konu/iş bitince o
   oturum emekli olur** (iş sonu raporu → `archive`); ortalıkta boşta bekleyen oturum bırakılmaz. Alt ajan:
   araştırma/mekanik işte Sonnet; Opus yalnız karar/tasarım/çatışma.
+- 🔴 **HAFTALIK TOKEN TAVANI** (Emre, 7 Aralık 2026): bütün projeler (Atlas, EczAsist…) tek hesap havuzunu
+  harcar, tavan TOPLAMDIR. Sıfırlanma Perşembe 00:00 TR. Gün sonunda haftalık kullanım en fazla: Per %25 ·
+  Cum %45 · Cmt %65 · Paz %80 · Pzt %90 · Salı %95 · Çar %100. Kullanılmayan pay devreder, birikimli tavan
+  aşılmaz. Büyük işten (alt ajan dalgası, uzun iş, yeni oturum) önce kullanım ölçülür; tavan aşılacaksa
+  başlatılmaz, başlamış parça bitirilir, kalan `BORC-DEFTERI.md`ye yazılır. Emre o gün başka tavan söylerse
+  o geçerlidir.
 - 🔴 **TASARRUF HER ZAMAN** (Emre, 4 Aralık 2026): token bol olsa da **darboğaz varmış gibi** çalışılır;
   hedef **en az tokenle en çok iş**. Paket yükseltmesi ya da limit sıfırlanması bu kuralı gevşetmez.
   Önlemler (her oturum, her makine):
