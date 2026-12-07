@@ -75,8 +75,8 @@ sabitli; sürüm değişikliği bilinçli yapılır).
   araştırma/mekanik işte Sonnet; Opus yalnız karar/tasarım/çatışma.
 - 🔴 **HAFTALIK TOKEN TAVANI** (Emre, 7 Aralık 2026): bütün projeler (Atlas, EczAsist…) tek hesap havuzunu
   harcar, tavan TOPLAMDIR. Sıfırlanma Perşembe 00:00 TR. Gün sonunda haftalık kullanım en fazla: Per %25 ·
-  Cum %45 · Cmt %65 · Paz %80 · Pzt %90 · Salı %95 · Çar %100. Kullanılmayan pay devreder, birikimli tavan
-  aşılmaz. Büyük işten (alt ajan dalgası, uzun iş, yeni oturum) önce kullanım ölçülür; tavan aşılacaksa
+  Cum %46 · Cmt %64 · Paz %79 · Pzt %90 · Salı %96 · Çar %100 (dayanak: günlük pay 7-6-5-4-3-2-1 / 28).
+  Kullanılmayan pay devreder, birikimli tavan aşılmaz. Büyük işten (alt ajan dalgası, uzun iş, yeni oturum) önce kullanım ölçülür; tavan aşılacaksa
   başlatılmaz, başlamış parça bitirilir, kalan `BORC-DEFTERI.md`ye yazılır. Emre o gün başka tavan söylerse
   o geçerlidir.
 - 🔴 **TASARRUF HER ZAMAN** (Emre, 4 Aralık 2026): token bol olsa da **darboğaz varmış gibi** çalışılır;
