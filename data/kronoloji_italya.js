@@ -908,7 +908,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"italya", t:"1862-08-29", b:"Aspromonte — Garibaldi'nin Roma seferinin durdurulması", tur:"kriz", onem:3, dunya:2, kapsam:"ic", yer_id:"",
   etiket:["italya-birlik","askeri","kriz","konu-askeri","konu-siyasi"],
   d:"Garibaldi, hükümetin onayı olmadan Roma'yı Papalık'tan almak için gönüllü topladı; kral II. Vittorio Emanuele, Fransa'yı kızdırmaktan çekinerek düzenli orduyu Garibaldi'nin üstüne gönderdi ve Aspromonte'de kısa bir çatışmada Garibaldi yaralanıp esir alındı — birleşme hareketinin kendi içindeki devlet-gönüllü gerilimini açığa çıkaran olaydır.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı", yer_kon:[38.17,15.9] },
+  kaynak:"G. Basile, Storia della ferita del generale Garibaldi toccata il 29 agosto 1862 in Aspromonte (1863; archive.org b22333538, başlık ve giriş alıntısı) (archive.org tam metin arama alıntısı; kitap gövdesi açılamadı); ayrıca Bolton King (1899) s.244 okundu", yer_kon:[38.17,15.9] },
 
 { devlet:"italya", t:"1866-06-20", b:"III. Bağımsızlık Savaşı'nın ilanı", tur:"savas", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["italya-birlik","askeri","milliyetcilik","konu-askeri","konu-siyasi"],
@@ -918,12 +918,12 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"italya", t:"1866-10-21", b:"Venedik plebisiti", tur:"birlesme", onem:5, dunya:4, kapsam:"ic", yer_id:"Venedik",
   etiket:["italya-birlik","milliyetcilik","venedik","konu-siyasi"],
   d:"Savaş alanında yenilmiş olmasına rağmen, Prusya'nın zaferinden yararlanan İtalya, Avusturya'nın Venedik'i önce Fransa'ya devretmesi (Fransa'nın ardından İtalya'ya bırakması) yoluyla bölgeyi devraldı; halkoylamasında Venedik ve çevresi ezici çoğunlukla İtalya Krallığı'na katılmayı onayladı. Beş asırlık bağımsız (sonra Avusturya idaresindeki) Venedik tarihi burada İtalya'nın bir vilayeti olarak devam etti.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı; olay data/kronoloji_venedik.js'te de (farklı açıdan) geçiyor olabilir, bu dosyada MÜKERRER yazılmadı, yalnız İtalya Krallığı perspektifinden bir kez" },
+  kaynak:"Mattern, The Employment of the Plebiscite in the Determination of Sovereignty (Johns Hopkins Press 1920), s.93 (archive.org employmentofple00matt, metin açılıp okundu): 'The vote in favor of annexation was cast in local assemblies on October 21-22'; 4 Kasım 1866 kraliyet kararnamesi '21 ve 22 Ekim' toplantılarına atıf yapar" },
 
 { devlet:"italya", t:"1867-11-03", b:"Mentana Savaşı — Garibaldi'nin ikinci Roma girişiminin durdurulması", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["italya-birlik","askeri","konu-askeri"],
   d:"Garibaldi'nin gönüllüleri yine hükümetin onayı olmadan Roma'ya yürüdü; ama Roma'yı koruyan Fransız garnizonu (yeni icat edilen Chassepot tüfekleriyle) gönüllüleri Mentana'da kesin biçimde durdurdu. Roma sorunu ancak üç yıl sonra, Fransa'nın kendi savaşıyla meşgul olmasıyla çözülecekti.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı", yer_kon:[42.032,12.643] },
+  kaynak:"J. W. Bush, Venetia Redeemed: Franco-Italian Relations 1864-1866 (1967), archive.org venetiaredeemedf0000bush: 'the battle of Mentana on November 3, 1867' (archive.org tam metin arama alıntısı; kitap gövdesi açılamadı); ayrıca Bolton King (1899) s.354 savaşı anlatır, gün yazmaz", yer_kon:[42.032,12.643] },
 
 { devlet:"italya", t:"1871-07-02", b:"Roma'nın resmen başkent olması", tur:"idari", onem:4, dunya:3, kapsam:"ic", yer_id:"Roma",
   etiket:["italya-birlik","idari","konu-idari"],
@@ -948,7 +948,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"italya", t:"1908-12-28", b:"Messina Depremi", tur:"felaket", onem:4, dunya:2, kapsam:"ic", yer_id:"Messina",
   etiket:["italya-birlik","kriz","konu-siyasi","afet","afet-deprem","afet-volkan-firtina"],
   d:"Sicilya-Kalabriya boğazını vuran 7,1 büyüklüğündeki deprem ve ardından gelen tsunami, Messina şehrinin neredeyse tamamını yıktı; tahmini yüz binin üzerinde can kaybıyla Avrupa tarihinin en yıkıcı doğal afetlerinden biri oldu.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI, standart akademik konsensüs" },
+  kaynak:"Proceedings of the American Philosophical Society 48 (1909): 'disaster that overwhelmed Messina, Reggio and vicinity on December 28, 1908'; ayrıca Historical Seismograms and Earthquakes of the World (1988) 'December 28, 1908, Messina earthquake' (archive.org tam metin arama alıntısı; kitap gövdesi açılamadı)" },
 
 { devlet:"italya", t:"1911-09-29", b:"Trablusgarp Savaşı'nın ilanı", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["italya-birlik","askeri","kolonyalizm","konu-askeri","konu-siyasi"],
@@ -1008,7 +1008,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"italya", t:"1919-09-12", b:"D'Annunzio'nun Fiume'yi işgali", tur:"isgal", onem:4, dunya:3, kapsam:"ic", yer_id:"",
   etiket:["italya-birlik","milliyetcilik","kriz","konu-askeri","konu-siyasi"],
   d:"Şair-asker Gabriele D'Annunzio, Paris Barış Konferansı'nın İtalya'ya vermediği Fiume limanını birkaç bin gönüllüyle işgal edip \"Kaptanlık\" ilan etti; on beş ay süren bu işgal, resmî hükümetin yetkisini tanımayan bir paramiliter hareketin ilk büyük örneği olarak faşizmin estetiğine ve yöntemlerine doğrudan model oldu.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı", yer_kon:[45.327,14.442] },
+  kaynak:"P. Cannistraro (ed.), Historical Dictionary of Fascist Italy (Greenwood 1982): 'D'Annunzio's coup at Fiume, on September 12, 1919'; Mussolini's Italy (1973) 'September 12. At 11 a.m. d'Annunzio entered Fiume' (archive.org tam metin arama alıntısı; kitap gövdesi açılamadı)", yer_kon:[45.327,14.442] },
 
 { devlet:"italya", t:"1922-10-28", b:"Roma Yürüyüşü — Mussolini'nin iktidara gelişi", tur:"darbe", onem:5, dunya:5, kapsam:"ic", yer_id:"Roma",
   etiket:["italya-birlik","kriz","siyaset","darbe-askeri","konu-siyasi","konu-darbe"],
@@ -1027,12 +1027,12 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"milano-dukaligi", t:"1494-01-01", b:"Luca Pacioli'nin çift girişli muhasebeyi kodifiye etmesi (Milano bağlantısı)", tur:"ekonomi", onem:4, dunya:4, kapsam:"ic", yer_id:"Milano",
   etiket:["milano","bilim","ekonomi","konu-bilim","konu-ekonomi"],
   d:"Toskanalı keşiş-matematikçi Luca Pacioli, 'Summa de Arithmetica, Geometria, Proportioni et Proportionalita' adlı eserinde Venedikli tüccarların pratikte kullandığı çift girişli muhasebe yöntemini ilk kez sistemli biçimde yazıya döktü (kitap Venedik'te basıldı). Pacioli birkaç yıl sonra Ludovico Sforza'nın Milano sarayına yerleşip Leonardo da Vinci ile aynı çatı altında çalışacak, ona geometri dersleri verecekti — modern muhasebenin kurucu metni Milano-Venedik-Floransa üçgeninin ortak ürünüdür.",
-  kaynak:"bulunamadı — standart akademik konsensüs (Pacioli literatüründe yaygın kabul); birincil metin OKUNMADI. Dikkat: Kitabın basım yeri Venedik'tir, bu madde Pacioli'nin sonraki Milano bağlantısı üzerinden bu maddeye alındı — bir sınır vakasıdır" },
+  kaynak:"Summa de arithmetica, geometria, proportioni et proportionalita (Venedik 1494): Hart, The World of Leonardo da Vinci (1962) 'Pacioli's own book, printed at Venice in 1494'; Accounting History (1995) kaynak sayfası aynı yılı verir (archive.org tam metin arama alıntısı; kitap gövdesi açılamadı)" },
 
 { devlet:"papalik", t:"1508-01-01", b:"Raphael'in Vatikan Odaları'nı (Stanze) çalışmaya başlaması", tur:"kultur", onem:4, dunya:3, kapsam:"ic", yer_id:"Roma",
   etiket:["papalik","kultur","kultur","konu-kultur"],
   d:"Papa II. Julius, genç Raphael'i Vatikan sarayının özel dairelerini freskle donatmakla görevlendirdi; buradaki 'Atina Okulu' (Antik filozofları Rönesans sanatçılarının yüzleriyle betimleyen kompozisyon), Batı sanatının klasik-Hristiyan sentezinin en çok yeniden üretilen imgelerinden biri oldu.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI, standart akademik konsensüs" },
+  kaynak:"Vatican Museums, Rome (1968): 'Raphael began painting in the Stanza della Segnatura (1508-1511)'; Raphael, Frescos (1903) 'went to Rome and began painting the Stanza della Segnatura, in 1508' (archive.org tam metin arama alıntısı; kitap gövdesi açılamadı)" },
 
 { devlet:"papalik", t:"1582-10-04", b:"Gregoryen takviminin ilanı", tur:"bilim", onem:5, dunya:5, kapsam:"dis", yer_id:"Roma",
   etiket:["papalik","bilim","reform","konu-bilim","konu-islahat"],
@@ -1042,22 +1042,22 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"toskana", t:"1550-01-01", b:"Vasari'nin 'Sanatçıların Hayatları'nı yayımlaması", tur:"kultur", onem:4, dunya:3, kapsam:"ic", yer_id:"Floransa",
   etiket:["floransa","kultur","kultur","konu-kultur"],
   d:"Ressam-mimar Giorgio Vasari, Floransa merkezli İtalyan Rönesans sanatçılarının (Giotto'dan Michelangelo'ya) biyografilerini topladığı 'Le Vite' adlı eserini yayımladı; kitap yalnız bir kaynak değil, sanat tarihi disiplininin kendisinin kurucu metni sayılır ve 'Rönesans' kavramının kendisini büyük ölçüde bu anlatı biçimlendirmiştir.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI, standart akademik konsensüs" },
+  kaynak:"Rowland & Charney, The Collector of Lives: Giorgio Vasari and the Invention of Art (2017): 'publication of the Lives in 1550' (archive.org tam metin arama alıntısı; kitap gövdesi açılamadı)" },
 
 { devlet:"toskana", t:"1581-01-01", b:"Uffizi Galerisi'nin kurulması", tur:"kultur", onem:3, dunya:2, kapsam:"ic", yer_id:"Floransa",
   etiket:["floransa","toskana","kultur","kultur","konu-kultur"],
   d:"Büyük Dük I. Francesco, babası Cosimo I'in idarî büro binası (uffizi — 'ofisler') olarak yaptırdığı yapının üst katını Medici koleksiyonunun sergilendiği bir galeriye dönüştürdü; dünyanın ilk modern sanat müzelerinden biri sayılan Uffizi, bugün hâlâ Rönesans resminin en zengin koleksiyonlarından birini barındırıyor.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI, standart akademik konsensüs" },
+  kaynak:"G. Fossi, Uffizi: Art, History, Collections (Giunti 2004/2010): 'museum in Modern Europe date back to 1581. In that year Francesco I de' Medici set up a Gallery' (archive.org tam metin arama alıntısı; kitap gövdesi açılamadı)" },
 
 { devlet:"toskana", t:"1600-10-06", b:"İlk opera 'Euridice'nin Floransa'da sahnelenmesi", tur:"kultur", onem:4, dunya:4, kapsam:"ic", yer_id:"Floransa",
   etiket:["floransa","kultur","kultur","konu-sanat","konu-kultur"],
   d:"Bestecı Jacopo Peri'nin, Floransalı hümanist bir çevrenin (Camerata) antik Yunan tragedyasını müzikle canlandırma deneylerinden doğan 'Euridice'si, Fransa Kralı IV. Henri ile Maria de' Medici'nin düğün kutlamaları vesilesiyle sahnelendi; günümüze tam metniyle ulaşan ilk opera olarak kabul edilir ve Floransa'yı bu yeni sanat formunun doğum yeri yapar — opera birkaç on yıl içinde Venedik ve sonra bütün Avrupa'ya yayılacaktı.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI, standart akademik konsensüs (temsilin 1600 Ekim'inde olduğu yaygın kabul)" },
+  kaynak:"Palisca, Studies in the History of Italian Music and Music Theory (Oxford 1994) 'performance shortly after 6 October 1600'; From Composition to Performance: Musicians at Work (1997) 'Peri and Rinuccini's Euridice in the Pitti Palace on 6 October 1600'; Classical Italian Songs (1955) aynı (archive.org tam metin arama alıntısı; kitap gövdesi açılamadı)" },
 
 { devlet:"cenova", t:"1451-01-01", b:"Kristof Kolomb'un Cenova'da doğması", tur:"kultur", onem:4, dunya:4, kapsam:"ic", yer_id:"Cenova",
   etiket:["ceneviz","kultur","kesif","konu-kultur","konu-kesif"],
   d:"Dünya tarihini değiştirecek 1492 seferinin kaptanı, bir Cenevizli dokumacı ailesinin oğlu olarak dünyaya geldi (kesin doğum günü belgelenmemiştir, yıl tarihçilerce yaygın kabul görür). Kolomb'un Cenova'da denizcilik ve haritacılık öğrenmesi, cumhuriyetin uzun deniz ticareti geleneğinin dolaylı ama en kalıcı mirası sayılır — kendisi İspanya adına sefer yapacak, doğduğu cumhuriyetin bu keşiften doğrudan payı olmayacaktı.",
-  kaynak:"bulunamadı — doğum yılı standart akademik konsensüs, kesin gün tarihçiler arasında TARTIŞMALI (belgelenmemiş); birincil metin OKUNMADI" },
+  kaynak:"Fuson, The Log of Christopher Columbus (1987/1992): 'born circa 1451, by his own testimony in Genoa'; The Truth about Columbus (1957) doğum yılı 'uncertain'; Guinness Book of Records 1492: 'probably in 1451 or early in 1452' (archive.org tam metin arama alıntısı; kitap gövdesi açılamadı)" },
 
 { devlet:"napoli", t:"1737-05-04", b:"San Carlo Operası'nın açılışı", tur:"kultur", onem:3, dunya:2, kapsam:"ic", yer_id:"Napoli",
   etiket:["napoli","kultur","kultur","konu-sanat","konu-kultur"],
@@ -1067,16 +1067,16 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"napoli", t:"1748-01-01", b:"Pompeii kazılarının başlaması", tur:"bilim", onem:4, dunya:4, kapsam:"ic", yer_id:"Napoli",
   etiket:["napoli","bilim","kultur","konu-bilim","konu-kultur"],
   d:"Bourbon Kralı Carlos'un emriyle, MS 79'da Vezüv'ün küllerinin altında kalan Roma şehri Pompeii'de sistemli kazılara başlandı (Herculaneum'da birkaç yıl önce başlamıştı); buluntular Avrupa'da neoklasik sanat akımını doğrudan besledi ve modern arkeoloji disiplininin doğuşuna zemin hazırladı — Napoli Krallığı'nın bilim tarihine en kalıcı katkısı budur.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI, standart akademik konsensüs" },
+  kaynak:"Pompeii AD 79: The Treasure of Rediscovery (1979) kronoloji: '1748 Excavation begun at Pompeii on the Via di Nola' (archive.org tam metin arama alıntısı; kitap gövdesi açılamadı)" },
 
 { devlet:"milano-dukaligi", t:"1778-08-03", b:"La Scala Operası'nın açılışı", tur:"kultur", onem:4, dunya:3, kapsam:"ic", yer_id:"Milano",
   etiket:["milano","kultur","kultur","konu-sanat","konu-kultur"],
   d:"Avusturya idaresindeki Milano'da, önceki tiyatronun yanmasının ardından inşa edilen Teatro alla Scala açıldı; bina kısa sürede dünyanın en prestijli opera sahnelerinden biri hâline geldi ve on dokuzuncu yüzyılda Verdi'nin çoğu eserinin prömiyerine ev sahipliği yapacaktı.",
-  kaynak:"bulunamadı — gün YAYGIN KABUL, standart akademik konsensüs; ikincil doğrulama yapılmadı" },
+  kaynak:"Museo Teatrale alla Scala (2010): 'La Scala opened on 3 August 1778 with Antonio Salieri's Europa riconosciuta'; Beauvert, Opera Houses of the World (1996) ve Opera in Italy Today (1995) aynı gün (archive.org tam metin arama alıntısı; kitap gövdesi açılamadı)" },
 
 { devlet:"milano-dukaligi", t:"1764-01-01", b:"Beccaria'nın 'Suçlar ve Cezalar Hakkında'yı Milano'da yayımlaması", tur:"felsefe", onem:5, dunya:4, kapsam:"ic", yer_id:"Milano",
   etiket:["milano","felsefe","hukuk","reform","konu-din","konu-islahat","konu-hukuk"],
   d:"Milanolu hukukçu Cesare Beccaria, işkenceyi ve ölüm cezasını sistemli biçimde eleştiren 'Dei Delitti e delle Pene'yi anonim yayımladı; eser hızla bütün Avrupa'ya çevrildi ve modern ceza hukukunun (suçun cezayla orantılılığı, işkencenin reddi) kurucu metni sayıldı. Yirmi iki yıl sonra komşu Toskana'nın ölüm cezasını kaldıran ilk Avrupa devleti olmasının (bkz. Floransa bölümü) doğrudan fikrî kaynağıdır.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI, standart akademik konsensüs (yayın yılı 1764 kesin, ay-gün belirsiz)" },
+  kaynak:"Gibson, Born to Crime: Cesare Lombroso and the Origins of Biological Criminology (2002): 'On Crimes and Punishments published in 1764'; Encyclopedia of Prisons & Correctional Facilities (2005) aynı yıl (archive.org tam metin arama alıntısı; kitap gövdesi açılamadı)" },
 
 ];

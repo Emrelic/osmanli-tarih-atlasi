@@ -104,3 +104,30 @@ Madde DEĞİŞTİRİLMEDİ; yalnız kayıt. Kaynaklar arşiv/okunan metinden.
 - **KRONOLOJI_FRANSA** `1889-05-06` — Eyfel Kulesi'nin açılışı
   - kaynak: Les merveilles de l'exposition de 1889 (1889, archive.org lesmerveillesdel00expo, okundu): Fuarın açılışı 6 Mayıs 1889; kulede Eiffel'in kutlaması 31 Mart 1889; Lemoine, La tour de Monsieur Eiffel (1989): 'La Tour est ouverte au public le 15 mai 1889'; Conte, La Tour Eiffel (1980): '15 mai 1889. La Tour ouvre ses portes au public', 31 mars resmî doğum günü.
   - çelişki: Üç ayrı olay: 31 Mart 1889 (kule tamamlanma/tören), 6 Mayıs 1889 (Fuar açılışı, kule kapalı), 15 Mayıs 1889 (kulenin halka açılışı). Atlas 'kulenin açılışı' için 6 Mayıs diyor; kulenin halka açılışı 15 Mayıs.
+
+## 2. deneme (07.12)
+
+- **KRONOLOJI_COK_ITALYA** `1582-10-04` — Gregoryen takviminin ilanı
+  - kaynak: Coyne ve ark. (ed.), Gregorian Reform of the Calendar: Proceedings of the Vatican Conference (Specola Vaticana 1983): bula 'Inter gravissimas' 24 Şubat 1582 tarihli; Calendar (2001, calendarhistoryl00bour) aynı gün (archive.org tam metin arama alıntısı; kitap gövdesi açılamadı)
+  - çelişki: Bula/ilan günü 24 Şubat 1582; 4 Ekim 1582 ise son Jülyen gündür (ertesi gün 15 Ekim; uygulamanın başlangıcı). Atlas 'ilan' diyorsa gün ya 24 Şubat ya da madde metni 'uygulama' olmalı; tarih değiştirilmedi.
+- **KRONOLOJI_COK_ITALYA** `1737-05-04` — San Carlo Operası'nın açılışı
+  - kaynak: The Operatic State: Cultural Policy and the Opera House (2002): 'San Carlo in Naples, opened on 4 November 1737, the feast day of both the...'; Opera! The Guide to Western Europe's Great Houses (1991): 'inaugurated on November 4, 1737' (archive.org tam metin arama alıntısı; kitap gövdesi açılamadı)
+  - çelişki: Kaynaklar 4 Kasım 1737 (Carlo'nun isim günü) diyor; atlas 4 Mayıs 1737. Gün/ay çelişkisi; tarih değiştirilmedi.
+- **KRONOLOJI_COK_ONCE1281_DOGU_ASYA** `1216-01-01` — Doğu Xia hükümdarı Puxian Wannu Moğollara geçici olarak boyun eğdi
+  - kaynak: Henthorn, Korea: The Mongol Invasions (Brill 1963), Ch. on Eastern Jurchen, archive.org koreamongolinvas00hent (metin okundu): Wan-nu 1215 baharında isyan etti, 'defeated by the Mongol forces... submitting to Muqali, he sent his son T'ieh-ke as a hostage', moğollar 1216 sonunda çekilince 1217 başında Dongxia adını aldı; Sverdrup, The Mongol Conquests (Helion 2017, metin okundu): Muqali bölümünde 'Puxian Wannu submitted to the Mongols' Ekim (1215 bölümü içinde)
+  - çelişki: Boyun eğme yılı kaynaklarda farklı: Sverdrup Ekim 1215'e, Henthorn (sıralamayla) 1216'ya koyar; atlas 1216. Dongxia adı 1217. Tarih değiştirilmedi.
+- **KRONOLOJI_GUNEY_ASYA** `1827-01-01` — Sindî şairi Sachal Sarmast öldü
+  - kaynak: Schimmel, Sindhi Literature (1974) s. Kalhora dönemi bölümü: 'Abdul Wahhab Sachal Sarmast (1739-1826)... died ... at a great age in 1826'; Kalyan B. Advani, Sachal Sarmast (Sahitya Akademi, Makers of Indian Literature; archive.org sachal-sarmast-english tam metin): 'Sachal passed away in 1829 at the age of 90', 14 Ramazan, Bedil kıtasındaki tarih-düşürme 1242 (H.)
+  - çelişki: Çelişki: Schimmel 1826, Advani 1829, aynı Advani'nin 1242 H. ebced mısrası (14 Ramazan 1242 = Nisan 1827 civarı, hesapla, okunmuş değil) atlasın 1827'siyle uyumlu; hakemli karar için üçüncü bağımsız kaynak yok.
+- **KRONOLOJI_GUNEY_ASYA** `1641-01-01` — Pratap Malla Katmandu tahtına çıktı
+  - kaynak: Percival Landon, Nepal I (London 1928; archive.org nepal01perc tam metin) bölüm 'The Mallas': 'Pratapa Malla ascended the throne in 1639'; D. R. Regmi, Medieval Nepal IV (Select Inscriptions 1524-1768) no.43: Şaka 1563/N.S.761 Aşâdha tarihli Makhantol levhası hâlâ 'Nrisimha Malla' adına, no.44 Pratapamalla Taleju steli N.S.762
+  - çelişki: Landon 1639 diyor, atlas 1641; Regmi yazıtları Haziran 1641'de (N.S.761) babasının adının hâlâ anıldığını gösterir. Heidelberg yayını 'N.S.761=1641' diyor (arama alıntısı, site erişilemedi, okunmadı). Cülus yılı kesinleşmedi.
+- **KRONOLOJI_GUNEY_ASYA** `1448-01-01` — Çitor'da Vijaya Stambha (Zafer Kulesi) tamamlandı
+  - kaynak: Har Bilas Sarda, Maharana Kumbha (Ajmer 1917; archive.org maharanakumbhaso00sardrich tam metin) 'Tower of Victory': 'It was erected in A.D. 1448 to commemorate his victory over Sultan Mahmud Khilji... before it was completed in 1458 A.D.' (Chitorgarh Kirtistambha yazıtı dipnotu)
+  - çelişki: 1448 başlangıç/anma yılı, Sarda tamamlanmayı 1458 verir; atlasın 'tamamlandı 1448' ifadesi çelişir. Percy Brown/Kirtistambha yazıtı doğrudan okunmadı.
+- **KRONOLOJI_GUNEY_ASYA** `1702-01-01` — Bhaktapur'da Nyatapola Tapınağı tamamlandı
+  - kaynak: Landon, Nepal I (1928) s.57-58: Bhupatindra Malla'nın Bhatgaon sarayı 1697'de, 'Five-Roofed Temple' (Nyatpola) 'six years later in 1703' bitti; Wolfgang Korn, Traditional Architecture of the Kathmandu Valley (archive.org tam metin) Nyatapola yılı vermez
+  - çelişki: Landon 1703, atlas 1702; 1702/N.S.822 yalnız popüler arama alıntılarında (okunmadı, kaynak sayılmaz). Slusser/Regmi doğrudan okunamadı.
+- **KRONOLOJI_GUNEY_ASYA** `1601-01-01` — Padmanâbhapuram Sarayı'nın ahşap yapıları yükseldi
+  - kaynak: Menon, History of Travancore (1878) Marthanda Varma bölümü: 'The palace at Padmanabhapuram and that at Krishnapuram... were constructed under Rama Iyen's superintendence'; Nagam Aiya TSM I (1906) aynı; 1601 (976 M.E.) yalnız Chempakaraman Dewan'ın ölümü olarak geçer
+  - çelişki: 18. yy. Marthanda Varma dönemi yapım yazar, 1601 teyitsiz; ahşap yapıların Iravi Varma dönemi (~1601) iddiası bu kaynaklarda yok, çelişki/yeniden inşa ihtimali; T. K. Velu Pillai TSM IV'te ayrıca yok.
