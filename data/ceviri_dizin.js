@@ -999,7 +999,11 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_vi_olay_04.js",
-    "cab09988"
+    "99dd647b"
+   ],
+   [
+    "ceviri_vi_olay_05.js",
+    "f08389bf"
    ]
   ],
   "sq": [
