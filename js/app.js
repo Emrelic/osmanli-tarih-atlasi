@@ -1886,6 +1886,14 @@ var DOLGU_TERCIH_ANAHTAR = "atlas-dolgu-kapali";
 function dolguKapaliTercih() {
   try { return window.localStorage.getItem(DOLGU_TERCIH_ANAHTAR) === "1"; } catch (e) { return false; }
 }
+// ⚠️ Tercih BETİK YÜKLENİRKEN uygulanır: katman seçicinin `uygula`sı (styledata) kurulumdaki
+//    `dolguHepAcik`ten ÖNCE koşabiliyor ve işaretli kutuyu görünce veriyi indiriyordu
+//    (tarayıcıda ölçüldü: kapalı tercihle 2 dolgu isteği). Kutu index.html'de bu betikten önce.
+(function () {
+  var dk0 = document.querySelector('#katman-grup input[data-katman="dolgu"]');
+  if (dolguKapaliTercih()) { if (dk0) dk0.checked = false; }
+  else window._dolguErtele = true;             // ilk idle'a kadar seçici indirmeyi başlatmasın
+})();
 function dolguHepAcik() {
   var dk = document.querySelector('#katman-grup input[data-katman="dolgu"]');
   var kapali = dolguKapaliTercih();
