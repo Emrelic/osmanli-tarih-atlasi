@@ -987,39 +987,39 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_uk_olay_01.js",
-    "b3948032"
+    "f1ec113f"
    ],
    [
     "ceviri_uk_olay_02.js",
-    "669d1b13"
+    "2f15016c"
    ],
    [
     "ceviri_uk_olay_03.js",
-    "5fc4e2da"
+    "806602e7"
    ],
    [
     "ceviri_uk_olay_04.js",
-    "760bbf54"
+    "7868b5a3"
    ],
    [
     "ceviri_uk_olay_05.js",
-    "b99d813b"
+    "49e0c703"
    ],
    [
     "ceviri_uk_olay_06.js",
-    "72c236de"
+    "2a3197ec"
    ],
    [
     "ceviri_uk_olay_07.js",
-    "9b75af60"
+    "e14b949b"
    ],
    [
     "ceviri_uk_olay_08.js",
-    "f85b977c"
+    "08c2d68e"
    ],
    [
     "ceviri_uk_olay_09.js",
-    "1f9505ca"
+    "b015a3e2"
    ]
   ],
   "sq": [
