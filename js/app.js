@@ -1863,7 +1863,10 @@ function dolguGuncelle(t) {
     if (!aktifAralik(r.fi, r.ti, t)) continue;
     var ft = _dolguFt(r);
     if (!ft.geometry || !ft.geometry.coordinates.length) continue;
-    imza += i + ";";
+    // DOLGU-AYNI-RENK-1207: renk devletin O GÜNKÜ A rengidir (tâbi günlerinde açık ton).
+    var _rk = r.k === "OSMANLI" ? "#8e0b22" : tabiGovdeRengi(r.k, t, DOLGU_RENK[r.k] || "#8e0b22");
+    if (ft.properties.renk !== _rk) ft.properties.renk = _rk;
+    imza += i + (_rk === (DOLGU_RENK[r.k] || "#8e0b22") ? ";" : "t;");
     fs.push(ft);
   }
   if (imza === dolguImza) return;
@@ -3319,15 +3322,18 @@ harita.on("load", function () {
   //    Bilerek: yumuşak kip zaten "coğrafya alttan görünsün" demek.
   harita.addSource("dolgu", agirKaynak());
   // MOTOR-YAMA-5GUN-B-1118 (Emre, karar 9): dolgu katmanı HEP AÇIK (anahtar kalktı).
+  // 🔴 DOLGU-AYNI-RENK-1207 (Emre: "A katmanı ile B dolgusu arasında renk farkı olmamalı").
+  //    Yukarıdaki "saydamlıkla ayırt et" kararı (0,72 + kesikli kenar) KALKTI. Dolgu artık:
+  //      · A'nın TAM üstünde, sınır çizgilerinin ALTINDA (beforeId `devlet-cizgi`) — devlet
+  //        hattı, tâbi/himaye/Osmanlı katmanları ve desenler dolgunun da üstünde kalır;
+  //      · renk = devletin o günkü A rengi (`dolguGuncelle`: tâbi günlerinde `tabiGovdeRengi`);
+  //      · opaklık = A ile aynı sayı (`SIYASI_KIP`: sert 1 · yumuşak yabancı 0,44 / Osmanlı 0,68);
+  //      · kenar çizgisi YOK (dikiş görünmesin).
+  //    A ile dolgu ÖRTÜŞMEZ (dolgu boşluğu doldurur) ⇒ çift saydamlık koyulaşması olmaz.
   harita.addLayer({ id: "dolgu-b-alan", type: "fill", source: "dolgu",
     layout: { visibility: "visible" },
     paint: { "fill-color": ["coalesce", ["get", "renk"], "#8e0b22"],
-             "fill-opacity": 0.72 } });
-  harita.addLayer({ id: "dolgu-b-kenar", type: "line", source: "dolgu",
-    layout: { visibility: "visible", "line-join": "round" },
-    paint: { "line-color": ["coalesce", ["get", "renk"], "#8e0b22"],
-             "line-width": 1, "line-opacity": 0.55,
-             "line-dasharray": [2, 2] } });
+             "fill-opacity": 1 } }, harita.getLayer("devlet-cizgi") ? "devlet-cizgi" : undefined);
 
   // 🆕 C ÇİZİM KATMANI (11 Eylül 2026, SEMA-C-0911.md §8) — window.HUKUKI_
   // SINIRLAR'ın antlaşma sınırları. "C üçüncü bir katman DEĞİL" (Emre) —
@@ -20853,7 +20859,7 @@ guncelle();
 var SIYASI_KIP = {
   sert:    { "devlet-dolgu": 1,    "vassal-dolgu": 1,
              "himaye-dolgu": 1,    "osmanli-dolgu": 1,
-             "ufuk-bant-alan": 1 },
+             "ufuk-bant-alan": 1, "dolgu-b-alan": 1 },
   // 🆕 5 Ekim 2026 (ARAYUZ-BANT-TAM-1005, H-0013 — Emre: "aynı renk olmalı"):
   //    ufuk bandı da opaklığını buradan alır; bant açıkken taban GİZLİDİR,
   //    yani bant TABANIN YERİDİR ve onun değerlerini taşır: OSMANLI kayıtları
@@ -20866,7 +20872,9 @@ var SIYASI_KIP = {
   //    sayılırlar — 0.44 ikinci daldır, bilinen sınırdır.
   yumusak: { "devlet-dolgu": 0.44, "vassal-dolgu": 0.60,
              "himaye-dolgu": 0.60, "osmanli-dolgu": 0.68,
-             "ufuk-bant-alan": ["match", ["get", "kim"], "OSMANLI", 0.68, 0.44] }
+             "ufuk-bant-alan": ["match", ["get", "kim"], "OSMANLI", 0.68, 0.44],
+             // DOLGU-AYNI-RENK-1207: dolgu A'nın sayısını izler (yabancı 0,44 · Osmanlı 0,68)
+             "dolgu-b-alan": ["match", ["get", "kim"], "OSMANLI", 0.68, 0.44] }
 };
 
 // Kipi uygular ve GERÇEKTEN uygulanan katman sayısını döndürür.
