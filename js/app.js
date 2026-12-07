@@ -1418,344 +1418,15 @@ function devletGuncelle(t) {
 //    ⚠️ ②'de imzayı sıfırlamamak sessiz bir kusur üretirdi: kullanıcı
 //    kutuyu açar, katman görünür olur, ama kaynakta KAPANDIĞI GÜNÜN verisi
 //    durur — yanlış tarihin dolgusu, hiçbir uyarı olmadan.
-// ═══════════════════════════════════════════════════════════════════════
-// Ⓑ UFUK BANTLARI — tembel yükleme + üç kademeli seçici
-// ═══════════════════════════════════════════════════════════════════════
-// Emre: üç bant 5 / 7 / 10 gün. A = 5 gün, yani VARSAYILAN HÂL bugünkü
-// haritadır ve o hâlde bant verisi HİÇ İNDİRİLMEZ.
-//
-// 🔴 TEMBEL YÜKLEME, ve gerekçesi ölçülmüş bir sayı: bant eki dar kutuda
-//    tabanın %3,5'i (yoğun) ile %64,3'ü (tenha) arası; site bugün zaten
-//    261 dosya / 157,6 MB ham indiriyor. `index.html` bu dosyayı YÜKLEMEZ.
-// 🔴 DOSYA YOKSA SESSİZCE A'DA KALINIR: seçici 5'e döner, konsola TEK satır
-//    düşer, kullanıcıya hata GÖSTERİLMEZ. ("ölçülemedi ≠ yok" ailesi —
-//    bant üretilmemiş olabilir, bu bir arıza değil bir DURUMdur.)
-// ⚠️ `<script>` etiketiyle yükleniyor, `eval` ile DEĞİL: dosya zaten
-//    `window.UFUK_BANT = …` yazan klasik bir betik ve tarayıcı onu kendi
-//    ayrıştırıcısıyla okumalı.
-// 🔴 30 Eylül 2026 (UFUK-DUGME-0930): `ufukGun` yalnız "HANGİ ufuk" değeridir;
-//    "bant AÇIK MI" sorusunu KATMAN cevaplar (`ufukAcik()` →
-//    `getLayoutProperty`). Eski hâlde `ufukGuncelle` açıklığı bu sayaçtan
-//    okuyordu — "iki denetleyici, biri sessizce kazanır" kusurunun aynısı;
-//    `dolguGuncelle` doğrusunu yapıyordu, bu yapmıyordu.
-var ufukGun = 5;                 // seçili ufuk (gün) — 5 = A, bant çizilmez
-var ufukVeri = null;             // yüklenmiş bant kayıtları (yoksa null)
-var ufukHavuz = null, ufukParca = null;   // tembel parcaCoz için havuzlar
-var ufukYukleniyor = false;
-var ufukBekleyen = [];           // yükleme sürerken gelen istekler
-var ufukImza = null;
-var ufukHata = null;             // "yok" | "biçim tanınmadı" | null
-
-// Tanınan biçimler (D240: okuyucunun modeli, verinin BİÇİMİ değişince
-// sessizce yanlışa geçer). Biçim dosyanın KENDİSİNDEN okunur:
-//   "kodlu" — `arac/kodla.py … bant` (30 Eylül 2026): ust.js düz JS
-//             (UFUK_BANT · UFUK_BANT_PARCA · UFUK_BANT_IZI) + parcalar.js
-//             `window.__UB_B64` (delta+varint+base64 HALKA havuzu →
-//             `geoCoz.havuzCoz`). 254,1 MB → 48,2 MB, GitHub'ın 100 MB/dosya
-//             sınırının altında.
-//   "ham"   — motorun kendi çıktısı (`UFUK_BANT_PARCALAR` düz dizi). Yayında
-//             YOK (.gitignore, 266 MB) ve ARTIK İSTENMEZ; yalnız ust.js bir gün
-//             havuzu düz taşırsa tanınsın diye.
-// `UFUK_BANT_IZI.bicim` yazılmışsa o da bu sözlükte olmalı. Tanınmayan
-// biçimde katman ÇİZİLMEZ — yanlış çizim, çizmemekten kötüdür.
-var UFUK_BICIMLER = { kodlu: true, ham: true };
-var UFUK_DOSYALAR = ["data/ufuk_bantlari_ust.js", "data/ufuk_bant_parcalar.js"];
-
-// UFUK-KATMAN-YOK-1118: MapLibre 5 olmayan katmanda HATA FIRLATMAZ — konsola
-// "Cannot get style of non-existing layer" yazar ve undefined döner; try/catch
-// yakalamaz, "undefined !== 'none'" ⇒ katman yokken "açık" derdi. Yayında ölçüldü
-// (18 Kasım 2026): stil yüklenmeden çalışan guncelle() her açılışta bu hatayı
-// defalarca basıyordu. Önce katman var mı bakılır (dolguGuncelle'deki yol).
-function _katmanGorunurluk(id, deger) {
-  if (!harita.getLayer(id)) return false;
-  try { harita.setLayoutProperty(id, "visibility", deger); return true; } catch (e) { return false; }
-}
-function ufukAcik() {
-  if (!harita.getLayer("ufuk-bant-alan")) return false;  // katman henüz yok ⇒ kapalı
-  try {
-    return harita.getLayoutProperty("ufuk-bant-alan", "visibility") !== "none";
-  } catch (e) { return false; }
-}
-
-// 🔴 UFUK-BANT-1117 (Emre): 1281 ÖNCESİ günlerde taban 10 günlük MÖ bütçesiyle kurulur
-//    (MO_YURUYUS_GUN=10) ⇒ "5 gün" seçilince tabanı göstermek 10 günü göstermekti.
-//    Bu yüzden 5/7/10 SEÇİMİ (`ufukSecim`) kullanıcıdan, "bant çizilsin mi" kararı ZAMANDAN gelir:
-//      7/10            → hep o bant (eskisi gibi)
-//      5, gün < 1281   → ≤5 bandı (motor MÖ günlerinde 40 saatlik bandı AYRI hesaplar)
-//      5, gün ≥ 1281   → taban (A) — değişmez
-//    Döner: çizilecek bandın günü (5/7/10) ya da 0 (taban).
-var ufukSecim = 5;               // kullanıcının seçimi (düğme); katmanın açıklığı DEĞİL
-function ufukEtkin(t) {
-  // 🔴 MOTOR-YAMA-5GUN-B-1118 (Emre, 18 Kasım 2026, karar 9): TEK HARİTA. 5/7/10 düğmesi kalktı;
-  //    taban her çağda 5 günlük yürüyüştür ⇒ ufuk bandı HİÇ çizilmez (0 = taban). Aşağıdaki bant
-  //    kodu (ufukYukle/ufukGuncelle) ölü ama zararsızdır: `ufukGuncelle` ilk satırda taban yoluna
-  //    çıkar, bant dosyası hiç indirilmez.
-  return 0;
-}
-
-function ufukRozet(metin) {
-  var rz = document.getElementById("kat-sayi-ufuk");
-  if (rz) rz.textContent = metin;
-}
-
+// 🔴 UFUK-BANT-SIL-1207 (Emre, 7 Aralık 2026): ufuk bandı (5/7/10 gün) 18 Kasım 2026'da kalktı
+//    (MOTOR-YAMA-5GUN-B-1118: tek harita) ve kodu o günden beri ölüydü; yükleyici, seçici,
+//    `ufuk-bant` kaynağı/katmanı ve yayındaki 118 MiB'lık bant dosyaları SİLİNDİ.
+//    `ufukSurum` yaşıyor: ad eskidir, işi genel sürüm damgasıdır (çakışma işçisi de kullanır).
 function ufukSurum() {
   // GENEL sürüm damgası (index.html'deki tek satır `window.SURUM`) — elle sayı YAZILMAZ,
   // surum_damgala.py --yayin push kapısında günceller. (Eskiden app.js'in KENDİ etiketinin
   // ?v='sinden okunurdu; etiket damgası artık dosya içeriğinden türüyor.)
   return window.SURUM ? ("?v=" + window.SURUM) : "";
-}
-
-function ufukYukle(bitti) {
-  if (ufukVeri) { bitti(true); return; }
-  if (ufukHata) { bitti(false); return; }      // bir kez denendi, sonuç belli
-  ufukBekleyen.push(bitti);
-  if (ufukYukleniyor) return;
-  ufukYukleniyor = true;
-  function bildir(ok) {
-    ufukYukleniyor = false;
-    var b = ufukBekleyen; ufukBekleyen = [];
-    b.forEach(function (f) { f(ok); });
-  }
-  // SIRA ZORUNLU: ust → parcalar (petek_govde_ust/parca deseni). Klasik
-  // <script> ile — dosyalar `window.… = …` yazan betikler.
-  // 🔴 BÖLÜNMÜŞ HAVUZ (14 Ekim 2026, `arac/kodla.py` `bol_mib`): ana parça
-  //    dosyası `__UB_B64_PARCA = N` yazmışsa ek dilimler
-  //    (`ufuk_bant_parcalar_2.js` … `_N.js`) aynı sırayla ARDINDAN yüklenir.
-  //    Satır yoksa havuz tek dosyadır (bölme öncesi biçim, aynen okunur).
-  var dosyalar = UFUK_DOSYALAR.slice();
-  var ekEklendi = false;
-  function sonraki(i) {
-    if (i >= dosyalar.length) { cozVeKur(); return; }
-    var s = document.createElement("script");
-    s.src = dosyalar[i] + ufukSurum();
-    s.onload = function () {
-      var n = window.__UB_B64_PARCA;
-      if (!ekEklendi && i === dosyalar.length - 1 && n > 1) {
-        ekEklendi = true;
-        for (var k = 2; k <= n; k++)
-          dosyalar.push("data/ufuk_bant_parcalar_" + k + ".js");
-      }
-      sonraki(i + 1);
-    };
-    s.onerror = function () {
-      ufukHata = "yok";
-      console.debug("Ⓑ ufuk: " + dosyalar[i] + " YOK — A'da kalınıyor");
-      bildir(false);
-    };
-    document.head.appendChild(s);
-  }
-  sonraki(0);
-  // Dilimler 3 baytın katında kesildiği için base64 dizgileri UÇ UCA eklenir;
-  // bir dilim eksikse HATA (eksik havuz yanlış çizer — çizmemek ondan iyidir).
-  function ufukB64() {
-    var n = window.__UB_B64_PARCA || 1, p = [window.__UB_B64];
-    for (var k = 2; k <= n; k++) {
-      var d = window["__UB_B64_" + k];
-      if (typeof d !== "string") throw new Error("ek dilim " + k + "/" + n + " YOK");
-      p.push(d);
-      window["__UB_B64_" + k] = null;
-    }
-    return p.join("");
-  }
-  function cozVeKur() {
-    var IZ = window.UFUK_BANT_IZI || {};
-    var bicim = IZ.bicim || (window.__UB_B64 ? "kodlu" :
-                             (window.UFUK_BANT_PARCALAR ? "ham" : "?"));
-    var t0 = performance.now();
-    if (UFUK_BICIMLER[bicim] && bicim === "kodlu") {
-      try {
-        window.UFUK_BANT_PARCALAR =
-          window.geoCoz.havuzCoz(window.geoCoz.b64Coz(ufukB64()));
-        window.__UB_B64 = null;          // 45 MB'lık dizgiyi bırak
-      } catch (e) {
-        ufukHata = "çözülemedi";
-        console.error("Ⓑ ufuk: kodlu havuz ÇÖZÜLEMEDİ — katman ÇİZİLMEDİ", e);
-        bildir(false);
-        return;
-      }
-    }
-    window.__UFUK_COZ_MS = Math.round(performance.now() - t0);
-    if (!UFUK_BICIMLER[bicim]) {
-      // (d) — sayılır ve BASILIR, çizilmez. Konsol ikincil; asıl yer rozet.
-      ufukHata = "biçim tanınmadı";
-      console.warn("Ⓑ ufuk: TANINMAYAN biçim '" + bicim + "' — tanınanlar: " +
-                   Object.keys(UFUK_BICIMLER).join(", ") + " · katman ÇİZİLMEDİ");
-      bildir(false);
-      return;
-    }
-    var B = window.UFUK_BANT || null;
-    if (!B || !B.length) {
-      ufukHata = "bant yok";
-      console.debug("Ⓑ ufuk: dosya yüklendi ama bant YOK — A'da kalınıyor");
-      bildir(false);
-      return;
-    }
-    ufukHavuz = window.UFUK_BANT_PARCALAR || [];
-    ufukParca = window.UFUK_BANT_PARCA || [];
-    // 🔴 TEMBEL: burada yalnız gün indeksleri kurulur. Geometri (`parcaCoz`)
-    //    `ufukGuncelle`de, kayıt o gün İLK KEZ görününce çözülür ve saklanır.
-    //    Eski hâlde 12.180 kaydın hepsi yüklemede çözülüyordu — aynı şemadaki
-    //    donemler.js (57,5 MB) yalnız ayrıştırmada 10 sn + 494 MB heap ölçüldü.
-    var n = 0;
-    B.forEach(function (b) {
-      (b.dnm || []).forEach(function (r) {
-        r.fi = gunIdx(r.f); r.ti = gunIdx(r.t); r.ft = null; n++;
-      });
-    });
-    ufukVeri = B;
-    console.debug("Ⓑ ufuk: " + B.length + " bant · " + n + " kayıt · biçim " + bicim +
-      " · havuz " + ufukHavuz.length + " halka, çözüm " + window.__UFUK_COZ_MS + " ms (" +
-      B.map(function (b) { return b.ad + ":" + (b.dnm || []).length; }).join(" · ") + ")");
-    bildir(true);
-  }
-}
-
-// 🔴 5 Ekim 2026 (ARAYUZ-BANT-TAM-1005, H-0013) — BANT TABANIN YERİNE GEÇER.
-// Motor yamasıyla (MOTOR-BANT-TAM-1005.diff) bantlar İÇ İÇE TAM BÖLGE oldu;
-// Emre: "7 seçince sanki 7 demişiz gibi parametresi 7 olan yürüyüşün bölgeleri
-// renklendirilecek." Bant açıkken A'nın siyasî ZEMİN katmanları GİZLENİR,
-// kapanınca geri gelir — üst üste binme bu yüzden YOK: aynı toprakta tek dolgu.
-// ⚠️ Liste ZEMİN katmanlarıdır (dolgu + kenar/şerit/hale + A-rengi yaması
-//    `hukuki-sinir-dolgu`); TANIKLIK katmanları (işgal, isyan, halka, C HATTI,
-//    serbest kenar, Ⓑ) bantla birlikte GÖRÜNMEYE DEVAM EDER — onlar A'nın
-//    parçası değil işaretidir. Etiketler de kalır (okunabilirlik).
-// 🔴 GERİ GETİRME kör "visible" YAZMAZ: siyasî kovasının KUTUSUNA SORAR. O
-//    kutu aynı katmanların İKİNCİ denetçisidir (`katmanSinifla`); kör
-//    "visible" yazsaydık kullanıcı Siyasî'yi kapatmışken A'yı geri açardık —
-//    "iki denetim, biri sessizce kazanır" kusurunun ta kendisi (bkz.
-//    `KATMAN_KUMESI` içindeki ufuk notu). `katmanSeciciKur.uygula()` her
-//    değişimde bizi `zorla` ile yeniden çağırır: Siyasî kutusu bant açıkken
-//    çevrilirse A geri GELMESİN.
-var UFUK_TABAN_KATMANLAR = [
-  "devlet-dolgu", "devlet-cizgi", "imparatorluk-hale",
-  "vassal-dolgu", "vassal-ic-sinir",
-  "himaye-serit-dis", "himaye-dolgu", "osmanli-dolgu",
-  "osmanli-cizgi", "himaye-serit-ic", "hukuki-sinir-dolgu"
-];
-var ufukTabanGizli = false;
-function ufukTabanDegistir(gizle, zorla) {
-  if (!zorla && gizle === ufukTabanGizli) return;  // her zaman adımında çağrılır — bedava olmalı
-  ufukTabanGizli = gizle;
-  var kutu = document.querySelector('input[data-katman="siyasi"]');
-  var siyasiAcik = !kutu || kutu.checked;          // kutu yoksa görür gibi davran
-  for (var i = 0; i < UFUK_TABAN_KATMANLAR.length; i++) {
-    // katman henüz yoksa atlanır — stil geç yüklenebilir (UFUK-KATMAN-YOK-1118)
-    _katmanGorunurluk(UFUK_TABAN_KATMANLAR[i], gizle ? "none" : (siyasiAcik ? "visible" : "none"));
-  }
-}
-
-function ufukGuncelle(t) {
-  var gEtkin = ufukEtkin(t);           // UFUK-BANT-1117: seçim + zaman ⇒ çizilecek bant (0 = taban)
-  if (!gEtkin || ufukHata) {
-    // taban: katman gizli, imza sıfır. (ufukHata: yükleme başarısız ⇒ A'da kalınır.)
-    if (ufukAcik()) {
-      _katmanGorunurluk("ufuk-bant-alan", "none");
-    }
-    ufukImza = null;
-    ufukTabanDegistir(false);          // 🔴 H-0013: bant yoksa taban AÇIKTIR
-    return;
-  }
-  if (!ufukVeri) {
-    // 5 gün + 1281 öncesine ilk girişte (ya da yükleme sürerken) bant TEMBEL yüklenir.
-    if (!ufukYukleniyor) {            // yükleme sürerken her zaman adımı ikinci geri çağrı EKLEMEZ
-      ufukRozet("yükleniyor…");
-      ufukYukle(function () { try { ufukImza = null; ufukGuncelle(suanki); } catch (e) { /* stil hazır değil */ } });
-    }
-    return;
-  }
-  if (!ufukAcik()) {
-    _katmanGorunurluk("ufuk-bant-alan", "visible");
-  }
-  ufukTabanDegistir(true);             // bant tabanın YERİNE geçer
-  var fs = [], imza = gEtkin + "|";
-  // 🔴 HARITA-ON-YUZ-1010 — bantlar BİRİKİMLİDİR, artış halkası DEĞİL.
-  //    Ölçüldü (4.902 kayıt × 3 bant, alan): adlar "<=5" "<=7" "<=10" ve
-  //    <=7 alanı <=5'in ortanca 1,052 katı (yüzdelik 10: 1,000 · 90: 1,227);
-  //    halka olsaydı <=7, <=5'ten çok KÜÇÜK olurdu. Eski yorum ("bantlar
-  //    örtüşmez, yalnız ARTIŞ") yanlıştı ve 10 seçilince <=7 ile <=10 İKİSİ
-  //    BİRDEN, üst üste çiziliyordu. Artık YALNIZ seçili ufkun kendi bandı
-  //    çizilir; A'nın üstünde kalan kısmı zaten `devlet-dolgu` örter (katman
-  //    "devlet-dolgu"nun ALTINDA), yani görünen = bant − A = ARTIŞ.
-  var secili = -1;
-  for (var q = 0; q < ufukVeri.length; q++) {
-    var gq = ufukVeri[q].gun;
-    if (gq >= 5 && gq <= gEtkin && (secili < 0 || gq > ufukVeri[secili].gun)) secili = q;
-  }
-  for (var k = 0; k < ufukVeri.length; k++) {
-    var b = ufukVeri[k];
-    // 1281 SONRASI taban bandı (<=5) A'nın kendisidir ve `ufukEtkin` onu zaten istemez;
-    // 1281 ÖNCESİ ≤5 bandı tabandan (10 günlük) AYRIDIR ve çizilir.
-    if (k !== secili) continue;
-    var dnm = b.dnm || [];
-    for (var i = 0; i < dnm.length; i++) {
-      var r = dnm[i];
-      if (!aktifAralik(r.fi, r.ti, t)) continue;
-      if (!r.ft) {
-        r.ft = { type: "Feature",
-                 // 🎨 UFUK-BANT-1117 (Emre): "renklendirme bant yüzünden DEĞİŞMEMELİ".
-                 //    Bant tabanın YERİNE geçer ve gövdesi taban hattından geçer ⇒ renk
-                 //    tabanın rengidir (`DOLGU_RENK`); `acikTon` (%20 açma) KALDIRILDI.
-                 //    Opaklık `SIYASI_KIP.*["ufuk-bant-alan"]` ifadesiyle tabanla aynı.
-                 properties: { renk: DOLGU_RENK[r.d] || "#8e0b22", kim: r.d },
-                 geometry: parcaCoz(r.g, ufukHavuz, ufukParca) };
-      }
-      if (!r.ft.geometry || !r.ft.geometry.coordinates.length) continue;
-      imza += k + ":" + i + ";";
-      fs.push(r.ft);
-    }
-  }
-  if (imza === ufukImza) return;
-  ufukImza = imza;
-  try {
-    harita.getSource("ufuk-bant").setData({ type: "FeatureCollection", features: fs });
-  } catch (e) { /* kaynak henüz kurulmadı */ }
-  ufukRozet(String(fs.length));
-}
-
-// Segment düğmesinin işaretli şıkkı KATMANDAN türetilir: katman kapalıysa
-// "5", açıksa `ufukGun`. Düğme kendi hâlini tutmaz, okur.
-function ufukSecimEsitle() {
-  var sec = document.getElementById("ufuk-segment");
-  if (!sec) return;
-  var g = ufukSecim;                   // UFUK-BANT-1117: düğme KULLANICI SEÇİMİNİ gösterir (zamana göre değişen katman açıklığını değil)
-  sec.querySelectorAll('input[name="ufuk-gun"]').forEach(function (r) {
-    r.checked = (parseInt(r.value, 10) === g);
-  });
-}
-
-// 🔴 30 Eylül 2026 (UFUK-DUGME-0930) — `<select>` yerine üç şıklı SEGMENT
-// (radyo grubu, `input[name="ufuk-gun"]`). Emre: "bir switch ile görüntüyü
-// değiştirebilmek istiyorum" — tek tık, seçili ufuk hep görünür.
-// ⚠️ Radyolarda `data-katman` YOK: `katmanSeciciKur.uygula()` yalnız
-//    `input[data-katman]` gezer, bu katmana dokunmaz ⇒ TEK denetleyici.
-function ufukSeciciKur() {
-  var sec = document.getElementById("ufuk-segment");
-  if (!sec) return;
-  sec.addEventListener("change", function (ev) {
-    var hedef = ev.target;
-    if (!hedef || hedef.name !== "ufuk-gun") return;
-    var istenen = parseInt(hedef.value, 10) || 5;
-    function uygula(varMi) {
-      // UFUK-BANT-1117: seçim KAYDEDİLİR; bandın çizilip çizilmeyeceğine (7/10 her zaman;
-      // 5 yalnız 1281 öncesinde) `ufukGuncelle` → `ufukEtkin(suanki)` karar verir ve
-      // tabanı gizleme/geri getirme de orada (bant tabanın YERİNE geçer — H-0013).
-      // Yükleme başarısızsa (varMi=false) seçim 5'e döner ve sebep rozette durur.
-      ufukSecim = (varMi || istenen <= 5) ? istenen : 5;
-      if (varMi && istenen > 5) ufukGun = istenen;
-      ufukImza = null;                 // kapanınca/açılınca kesit yeniden yazılsın
-      if (ufukEtkin(suanki) === 0) {
-        try { harita.getSource("ufuk-bant").setData(bosVeri()); } catch (e) {}
-        // Başarısız yüklemede SESSİZ geri dönüş YOK — sebep rozette durur.
-        ufukRozet(istenen > 5 && ufukHata ? ufukHata : "");
-      }
-      try { ufukGuncelle(suanki); } catch (e) { /* stil hazır değil */ }
-      ufukSecimEsitle();               // düğme SEÇİMİ göstersin
-      try { dolguImza = null; dolguGuncelle(suanki); } catch (e) { /* stil hazır değil */ }
-    }
-    if (istenen <= 5) { uygula(true); return; }
-    if (!ufukVeri && !ufukHata) ufukRozet("yükleniyor…");
-    ufukYukle(uygula);
-  });
 }
 
 // 🔴 27 Eylül 2026 — ARAYUZ-0077 · H-78:1: *"5 gün A / 7 gün / 10 gün gibi B
@@ -1785,53 +1456,7 @@ function bVeriKapisi() {
       if (em) em.textContent = NOT;
     }
   }
-  var sec = document.getElementById("ufuk-segment");
-  if (!sec) return;
-  var lb2 = sec.closest(".secici-satir");
-  function ufukDurum(varMi) {
-    sec.querySelectorAll('input[name="ufuk-gun"]').forEach(function (r) {
-      if (parseInt(r.value, 10) <= 5) return;
-      r.disabled = !varMi;
-    });
-    if (!varMi) {
-      _katmanGorunurluk("ufuk-bant-alan", "none");
-      ufukSecimEsitle();
-    }
-    // 🆕 12 Ekim 2026 — paket 0084 / H-0020 ③④ (P84-UFUK-BANT-KOD-1006 §3 BEYAN önerisi):
-    //   5/7/10 arasında fark görünmemesi çoğu yerde KUSUR DEĞİL, kuralın sonucu; beyan
-    //   edilmezse aynı soru her seferinde sorulur.
-    sec.title = varMi ? "Yürüyüş ufku — 5 gün bugünkü harita (A); 7 ve 10 gün ek bantları gösterir. " +
-                        "Çölde yürüyüş ufku 7 günde sabittir (Emre kararı), orada 5/7/10 fark etmez; " +
-                        "yoğun yerleşimde bölgeler 5 günde zaten komşuya dayanır; tek yerleşimin " +
-                        "beslediği, yerleşimden 200 km'den uzak toprak hiçbir ufukta boyanmaz."
-                      : "Yürüyüş ufku — yalnız 5 gün (A) var; 7/10 gün bantları " + NOT;
-    if (lb2) lb2.classList.toggle("b-pasif", !varMi);
-    if (!varMi) ufukRozet(NOT);
-    else if (!ufukAcik()) ufukRozet("");
-  }
-  // 🔴 VARSAYILAN PASİF, yoklama TEMBEL. İlk sürüm açılışta HEAD atıyordu ve
-  // dosya yokken HER ZİYARETÇİYE bir 404 ödetiyordu (ölçüldü, ağ kaydında
-  // `HEAD …ufuk_bantlari.js → 404`; o gün yoklanan HAM dosyaydı) — yayın
-  // kapısının 3b6c4b62'de kapattığı sınıfın ta kendisi. Artık yalnız seçiciye
-  // YAKLAŞAN kullanıcı bir kez yoklar; dosya varsa seçenekler o an açılır.
-  // Bugün HEAD `UFUK_DOSYALAR[0]` = `data/ufuk_bantlari_ust.js`e gider (6 Eki
-  // 2026, UMIT-W48). Zincir: uret_petek.py (`MOTOR_UFUK_BANT`) → ham
-  // `data/ufuk_bantlari.js` (.gitignore, yayında YOK) → `arac/kodla.py … bant`
-  // → takipli `ufuk_bantlari_ust.js` + `ufuk_bant_parcalar.js` → tembel <script>
-  // (`ufukYukle`). Ham dosya artık hiç yoklanmaz.
-  ufukDurum(false);
-  var yoklandi = false;
-  function yokla() {
-    if (yoklandi) return;
-    yoklandi = true;
-    try {
-      fetch(UFUK_DOSYALAR[0] + ufukSurum(), { method: "HEAD", cache: "no-store" })
-        .then(function (r) { ufukDurum(!!r.ok); })
-        .catch(function () { ufukDurum(false); });
-    } catch (e) { /* fetch yok — pasif kalır */ }
-  }
-  (lb2 || sec).addEventListener("pointerenter", yokla);
-  sec.addEventListener("focusin", yokla);    // radyo grubu: `focus` baloncuklanmaz
+  // (ufuk seçicisinin yarısı UFUK-BANT-SIL-1207 ile kalktı)
 }
 
 var dolguImza = null;
@@ -1845,18 +1470,6 @@ function dolguGuncelle(t) {
            harita.getLayoutProperty("dolgu-b-alan", "visibility") !== "none";
   } catch (e) { acik = false; }
   if (!acik) { dolguImza = null; return; }
-  // 🔴 UFUK-BANT-1117: ufuk bandı (7/10) tabanın YERİNE geçer ve gövdesi zaten B dolgu
-  //    hattından (kapat/B1/B2/B3) geçmiş hâlde gelir ⇒ Ⓑ dolgu katmanı bandın ÜSTÜNE
-  //    binmesin (çift boyama). Bant kapanınca imza sıfırlanıp dolgu yeniden yazılır.
-  var bantta = false;
-  try { bantta = ufukEtkin(t) > 0 && !ufukHata; } catch (e) { bantta = false; }
-  if (bantta) {
-    if (dolguImza !== "BANT") {
-      dolguImza = "BANT";
-      try { harita.getSource("dolgu").setData(bosVeri()); } catch (e) { /* kaynak yok */ }
-    }
-    return;
-  }
   var fs = [], imza = "";
   for (var i = 0; i < dolgular.length; i++) {
     var r = dolgular[i];
@@ -3094,32 +2707,6 @@ harita.on("load", function () {
   harita.addLayer({ id: "devlet-dolgu", type: "fill", source: "devlet",
     paint: { "fill-color": ["get", "renk"], "fill-opacity": 1 } });
 
-  // ═══════════════════════════════════════════════════════════════════
-  // Ⓑ UFUK BANTLARI — TABANIN YERİNE GEÇEN katman
-  // (B-GORUNUM-0072, 21 Eylül 2026 · ARAYUZ-BANT-TAM-1005, 5 Ekim 2026)
-  // ═══════════════════════════════════════════════════════════════════
-  // Emre'nin kararı: üç bant 5 / 7 / 10 gün. A = 5 gün (bugünkü harita);
-  // 7 ve 10 motorun AYNI koşuda ürettiği İÇ İÇE TAM bölgelerdir (H-0013
-  // sözleşme değişikliği; eski "artış halkası" tasarımı kalktı).
-  //
-  // 🔴 KATMAN SIRASI: `beforeId` çıpası `devlet-dolgu`dur — bant, A zemininin
-  //    eski yerinde durur; etiketlerin ve tanıklık katmanlarının (Ⓑ, C hattı,
-  //    işgal, halka…) ALTINDA kalır. Bant açıkken A zemini `ufukTabanDegistir`
-  //    ile GİZLENİR — bandı tabanın ÜSTÜNE çizip iki dolguyu bindirmeyiz
-  //    (H-0013'teki koyuluk buydu); konum artık çakışma çözümü değil, üst
-  //    katmanların bant ÜZERİNDEN okunabilmesi için bir çıpadır.
-  //    Kenar (`line`) yine YOK: bant kendi kenarını çizmez; gerekirse ayrı
-  //    bir görünüm kararı olarak eklenir.
-  // 📌 `fill-opacity` başlangıcı 1 (sert kip); YUMUŞAK kipte değer
-  //    `SIYASI_KIP`den gelir (OSMANLI 0.68 · ötekiler 0.44) — Emre: "aynı
-  //    renk olmalı." `#8e0b22` geri düşüşü BİLİNÇLİ kalır: ölçüldü, bugünkü
-  //    bant verisinde renksiz kayıt 0/12.397 — düşüş hiç atmıyordu; ileride
-  //    renksiz kimlik doğarsa görünür kırmızı BAYRAK olur, sessiz delik değil.
-  harita.addSource("ufuk-bant", agirKaynak());
-  harita.addLayer({ id: "ufuk-bant-alan", type: "fill", source: "ufuk-bant",
-    layout: { visibility: "none" },
-    paint: { "fill-color": ["coalesce", ["get", "renk"], "#8e0b22"],
-             "fill-opacity": 1 } }, "devlet-dolgu");
   harita.addLayer({ id: "devlet-cizgi", type: "line", source: "devlet",
     paint: { "line-color": ["get", "renk"], "line-width": 1.5, "line-opacity": 0.85 } });
   // 🔴 21 Ağustos — KUSUR ③, Emre (ekran görüntüsü): "odaklanan ülke belirgin
@@ -3998,7 +3585,6 @@ harita.on("load", function () {
   // `bVeriKapisi` yeni işaretlemede `sec.options`ı okuyabilirdi ⇒ TypeError,
   // kurulum yarıda, `atlas-hazir` hiç gelmez, perde kalkmaz. Bir AYARIN
   // kusuru siteyi açılmaz kılmamalı.
-  try { ufukSeciciKur(); } catch (e) { console.error("Ⓑ ufuk seçicisi kurulamadı:", e); }
   try { bVeriKapisi(); } catch (e) { console.error("Ⓑ veri kapısı kurulamadı:", e); }
   try { dolguHepAcik(); } catch (e) { console.error("Ⓑ dolgu yüklenemedi:", e); }   // 5GUN-B-1118: dolgu hep açık
 
@@ -12419,9 +12005,6 @@ function guncelle() {
   // Ⓑ DOLGU — `devletGuncelle`nin hemen ARDINDAN, aynı desende (imza kapılı).
   // Katman kapalıyken maliyeti bir `if`tir (bkz. tanım).
   agirOlc("dolguGuncelle", function () { dolguGuncelle(suanki); });
-  // Ⓑ UFUK BANTLARI — seçili ufuk 5 (A) iken maliyeti bir `if`tir
-  // (`ufukGuncelle` ilk satırda çıkar, veri de hiç indirilmemiştir).
-  agirOlc("ufukGuncelle", function () { ufukGuncelle(suanki); });
   // GÜVEN KUŞAKLARI (KITA 12 prototipi) — GUVEN_ODAK_DEVLET boşken fonksiyon
   // hemen çıkar (bkz. tanım, satır ~440), yani varsayılan durumda bu satırın
   // maliyeti bir `if` kadardır.
@@ -20859,20 +20442,9 @@ guncelle();
 var SIYASI_KIP = {
   sert:    { "devlet-dolgu": 1,    "vassal-dolgu": 1,
              "himaye-dolgu": 1,    "osmanli-dolgu": 1,
-             "ufuk-bant-alan": 1, "dolgu-b-alan": 1 },
-  // 🆕 5 Ekim 2026 (ARAYUZ-BANT-TAM-1005, H-0013 — Emre: "aynı renk olmalı"):
-  //    ufuk bandı da opaklığını buradan alır; bant açıkken taban GİZLİDİR,
-  //    yani bant TABANIN YERİDİR ve onun değerlerini taşır: OSMANLI kayıtları
-  //    `osmanli-dolgu`nun (0.68), ötekiler `devlet-dolgu`nun (0.44) değerini
-  //    alır. Tek katman iki sayı taşıyamayacağı için İFADE yazılır —
-  //    `setPaintProperty` sayı gibi ifadeyi de kabul eder (MapLibre 4.7).
-  //    Ölçülen dayanak: bantta 12.397 kayıt · 1.626'sı OSMANLI; görevli
-  //    (vassal) kimlik yalnız 14 kayıttır (eflak 6 · bogdan 3 · kirim 5) ve
-  //    bant sözleşmesi "kim ulaştı" olduğundan KENDİ renkleriyle yabancı
-  //    sayılırlar — 0.44 ikinci daldır, bilinen sınırdır.
+             "dolgu-b-alan": 1 },
   yumusak: { "devlet-dolgu": 0.44, "vassal-dolgu": 0.60,
              "himaye-dolgu": 0.60, "osmanli-dolgu": 0.68,
-             "ufuk-bant-alan": ["match", ["get", "kim"], "OSMANLI", 0.68, 0.44],
              // DOLGU-AYNI-RENK-1207: dolgu A'nın sayısını izler (yabancı 0,44 · Osmanlı 0,68)
              "dolgu-b-alan": ["match", ["get", "kim"], "OSMANLI", 0.68, 0.44] }
 };
@@ -21100,26 +20672,6 @@ var KATMAN_KUMESI = [
   //    "Siyasî yapılar"ı kapatmak dolguyu da kapatmalı (altındaki A gider),
   //    ama dolguyu kapatmak siyasî yapıları KAPATMAMALI — tek yön.
   { anahtar: "dolgu",    ad: "Ⓑ Dolgu", kalip: /^dolgu-b-/ },
-  // 🔴 Ⓑ UFUK BANDI — KOVASI VAR, KUTUSU YOK: BİLEREK DIŞARIDA.
-  // 1.MURAT ölçtü (M-4940): `ufuk-bant-alan` hiçbir kovaya girmiyordu ve
-  // seçici onu "SINIFLANMAMIŞ" diye sayıyordu — yani katman düğmesi onu
-  // açıp kapatamıyordu. İki çare vardı; ikincisi seçildi ve sebebi bu
-  // dosyanın kendi kayıtlı vakası:
-  //   ① Kutu ekle → o zaman AYNI katmanın İKİ denetimi olurdu (④c ufuk
-  //      seçicisi + katman kutusu). Bu dosyada tam olarak bunun vakası
-  //      yazılı: `altlik` ile `g-nehir` aynı kovadayken düğme rasteri
-  //      kapatıyor, sonraki herhangi bir kutuya dokunulunca seçici onu
-  //      SESSİZCE geri açıyordu. İki denetim → biri sessizce kazanır.
-  //   ② Kova aç, kutu AÇMA → katman sınıflanır (uyarı susar) ama
-  //      `uygula()` ona hiç dokunmaz, çünkü o döngü yalnız
-  //      `input[data-katman]` kutuları üzerinde gezer. Tek kapı kalır: ④c.
-  // ⇒ ②. Bandın açılıp kapanması ④c "Ⓑ Ufuk" seçicisinin işidir; 5 gün
-  //   seçmek onu zaten kapatır (A'nın kendisi).
-  // ⚠️ Buraya bir `data-katman="ufuk"` kutusu EKLENECEKSE, ④c seçicisi
-  //   aynı anda kaldırılmalı — ikisi birlikte durursa yukarıdaki ① kusuru
-  //   geri gelir ve kimse fark etmez.
-  { anahtar: "ufuk",     ad: "Ⓑ Ufuk bandı (kutusu yok — ④c seçicisi yönetir)",
-    kalip: /^ufuk-bant-/ },
   { anahtar: "yollar",   ad: "Yollar",    kalip: /^koridor-/ },
   { anahtar: "siyasi",   ad: "Siyasî",
     // 🆕 `hukuki-sinir-` — C ÇİZİM KATMANI (11 Eylül 2026). devlet/vassal/
@@ -21319,12 +20871,6 @@ function katmanSeciciKur() {
                    + " (kovalara girmedi; katman kutuları onları AÇIP KAPATAMAZ)");
     }
 
-    // 🔴 5 Ekim 2026 (ARAYUZ-BANT-TAM-1005) — bant açıkken bu `uygula` A'yı
-    //    GERİ AÇMASIN: ufuk bandı tabanın YERİNE geçer (H-0013). `zorla`
-    //    gerçek — eşik koruması bu yeniden uygulamayı atlatırdı; stil geç
-    //    yüklendiyse ilk seferde yakalanamayan katmanları da ikinci kez
-    //    yakalar (`styledata` bu `uygula`yı yeniden tetikler).
-    try { ufukTabanDegistir(ufukEtkin(suanki) > 0 && !ufukHata, true); } catch (e) { /* stil geç */ }
   }
 
   // 🔴 ALTLIK ÜÇ ŞIKLI SEÇİCİ (29 Eylül 2026) — `input[data-katman]`
