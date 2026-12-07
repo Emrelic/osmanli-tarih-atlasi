@@ -1878,10 +1878,37 @@ function dolguGuncelle(t) {
 // MOTOR-YAMA-5GUN-B-1118 — dolgu katmanı HEP AÇIK: kutu yok, bu yüzden veri açılışta (tembel dosya)
 // indirilir ve inince o günün kesiti yazılır. Dosya yoksa/inmezse atlas A görünümünde çalışır
 // (`window.DOLGU || []`); konsola `dolguVerisiYukle` yazar.
+// 🔴 DOLGU-VARSAYILAN-1207 (Emre: "varsayılan olarak dolgu açık olsun"): kutu GERİ GELDİ
+//    (index.html `data-katman="dolgu"`, işaretli). Kullanıcı kapatırsa tercih hatırlanır
+//    (localStorage `atlas-dolgu-kapali`) ve veri (~31 MB gzip) HİÇ indirilmez. Açıkken indirme
+//    haritanın ilk çizimini BEKLETMEZ: ilk `idle`dan sonra (en geç 15 sn) başlar.
+var DOLGU_TERCIH_ANAHTAR = "atlas-dolgu-kapali";
+function dolguKapaliTercih() {
+  try { return window.localStorage.getItem(DOLGU_TERCIH_ANAHTAR) === "1"; } catch (e) { return false; }
+}
 function dolguHepAcik() {
-  dolguVerisiYukle(function (ok) {
-    if (ok) { try { dolguImza = null; dolguGuncelle(suanki); } catch (e) { /* stil hazır değil */ } }
-  });
+  var dk = document.querySelector('#katman-grup input[data-katman="dolgu"]');
+  var kapali = dolguKapaliTercih();
+  if (dk) {
+    if (kapali) dk.checked = false;
+    dk.addEventListener("change", function () {
+      try { window.localStorage.setItem(DOLGU_TERCIH_ANAHTAR, dk.checked ? "0" : "1"); } catch (e) { /* gizli sekme */ }
+    });
+  }
+  if (kapali) return;
+  var basladi = false;
+  window._dolguErtele = true;                  // katman seçici ilk çizimden önce indirmeyi başlatmasın
+  function basla() {
+    if (basladi) return;
+    basladi = true;
+    window._dolguErtele = false;
+    if (dk && !dk.checked) return;             // beklerken kapatıldı
+    dolguVerisiYukle(function (ok) {
+      if (ok) { try { dolguImza = null; dolguGuncelle(suanki); } catch (e) { /* stil hazır değil */ } }
+    });
+  }
+  try { harita.once("idle", basla); } catch (e) { /* harita yok */ }
+  setTimeout(basla, 15000);
 }
 
 // ═══════════════════════════════════════════════════════════════════════
@@ -21194,7 +21221,9 @@ function katmanSeciciKur() {
       //    GÖRÜNÜR ama BOŞ kalır — ve kullanıcı "B görünümü çalışmıyor" der.
       //    Bu satır o boşluğu kapatıyor; veri yoksa rozet "—" yazar, yani
       //    "katman yok" ile "veri üretilmemiş" ayırt edilebilir kalır.
-      if (a === "dolgu" && acik && !dolgular.length && (_dolguYuk.durum === "yok" || _dolguYuk.durum === "iniyor")) {
+      if (a === "dolgu" && acik && window._dolguErtele) {
+        /* DOLGU-VARSAYILAN-1207: ilk idle bekleniyor; indirmeyi dolguHepAcik başlatacak */
+      } else if (a === "dolgu" && acik && !dolgular.length && (_dolguYuk.durum === "yok" || _dolguYuk.durum === "iniyor")) {
         // DENETIM-1111 HIZ — tembel veri: ilk açılışta indir, inince o günü çiz.
         var rdY = document.getElementById("kat-sayi-dolgu");
         if (rdY) { rdY.textContent = "…"; rdY.title = "Katman verisi yükleniyor"; }
@@ -21204,7 +21233,9 @@ function katmanSeciciKur() {
         });
       } else if (a === "dolgu") {
         var rd = document.getElementById("kat-sayi-dolgu");
-        if (!dolgular.length) {
+        if (!acik && _dolguYuk.durum === "yok") {
+          if (rd) { rd.textContent = ""; rd.title = ""; }     // kullanıcı kapattı, veri hiç istenmedi
+        } else if (!dolgular.length) {
           // 🔴 21 Eylül 2026 — DALGA-0074/H-0012 ikinci tur (M-4897): rozetin
           // "—"si KALIYOR (Emre'nin "katman yok ≠ veri üretilmemiş" ayrımını o
           // taşıyor), ama `title`daki VERİ DOSYASI + ÜRETİM ALETİ adı okura
