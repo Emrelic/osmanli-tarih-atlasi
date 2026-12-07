@@ -55,6 +55,11 @@ window.CEVIRI_DIZIN = {
    "ad": "Italiano"
   },
   {
+   "kod": "ko",
+   "ad": "한국어",
+   "gizli": true
+  },
+  {
    "kod": "pl",
    "ad": "Polski"
   },
