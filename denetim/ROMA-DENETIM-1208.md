@@ -210,3 +210,25 @@ Görsel kuralı: Emre'nin 08.12 kararı (MACAIR 8.5 aktardı) → PD, CC0, CC BY
 makine sütunu olmadığı için LAB'e ait olduğu adından anlaşılan iki çevrimdışı oturum var: "LAB"
 [653f70] ve "lab asist" [94b5e0]. Arşivlemesi Emre ya da genel koordinatöre kalır. Bu oturumu
 (atlas-b3, LAB koordinatörü) iş bitince emekli etmek uygun; devir notu `koordinasyon/LAB.md`'de.
+## Parti 7 — TDV ham eşleme: Osmanlı'nın doğu ve güney komşuları
+- **Kapsam:** 82 kaynaksız madde. Devletler: Afşar, Kaçar, Zend, Altın Orda, Kırım, Celâyirli,
+  Muzafferî, İlhanlı, Timurlu, Astarhan, Buhara, Hîve, Hokand, Yemen Zeydî, Mısır (Kavalalı), Hicaz.
+- **Ayrıntı:** `tdv_ham_esle_E.md`, birebir cümlelerle.
+- **Mekanik karar:** GÜN 6 · AY 4 · YIL 52 · ±1 YIL 8 · YOK 12. Veriye yazılmadı.
+- **Betik düzeltmesi:** TDV ölü slug'da yönlendirme yapmıyor, arama sayfasını veriyor. İlk koşuda
+  bu sayfalar madde sanıldı; artık `<title>Arama` ölü sayılıyor. Hanlık birden çok hanedan
+  maddesine bölünmüşse metinler birleştiriliyor (Buhara: Şeybânîler + Canoğulları + Mangıtlar + Buhara).
+- **Doğrudan düzeltme adayları (TDV cümlesiyle):**
+  - Yemen m-028808 `1911-10-09`: TDV İmam Yahyâ antlaşmasının gününü **13 Ekim 1911** veriyor.
+  - Zend m-026330 `1765`: TDV "Kerim Han 1180 (1766-67) yılında Şîraz'ı başşehir yaptı".
+  - Timurlu m-024262 `1398-12-17`: eşleşen cümle Hindistan seferine değil 1399-1400'e ait.
+    Mekanik "±1"dir; TDV «Timur» maddesiyle bakılmalı.
+  - Altın Orda m-023224 `1242`: TDV kuruluşu 1241 veriyor ("1241-1502").
+- **TDV ile gün teyitli:**
+  - Kırım: Küçük Kaynarca 21 Temmuz 1774.
+  - Mısır: Mehmed Ali'nin valiliği 3 Temmuz 1805; İngiliz himayesi 18 Aralık 1914.
+  - Medine'nin teslimi 10 Ocak 1919.
+  - Buhara Hanlığı'nın ilgası 6 Ekim 1920.
+  - Hîve: 26 Nisan 1920.
+- **Sınır:** metin çıkarıcı bazı hücrelere sayfa CSS'inden parça sızdırıyor (`box-shadow…`).
+  Bu görünüşle ilgili, cümleyi etkilemiyor.

@@ -18,6 +18,15 @@ SLUG = {
     "selcuklu": ["selcuklular"], "memluk": ["memluklar"], "akkoyunlu": ["akkoyunlular"],
     "karakoyunlu": ["karakoyunlular"], "safevi": ["safeviler"], "dulkadir": ["dulkadirogullari"],
     "ramazanoglu": ["ramazanogullari"], "eretna": ["eretna", "eretnaogullari"], "artuklu": ["artuklular"],
+    # doğu/güney komşuları (parti E)
+    "afsar": ["afsarlar", "afsar"], "kacar": ["kacarlar"], "kirim": ["kirim"],
+    "celayirli": ["celayirliler"], "muzafferi": ["muzafferiler"], "yemen-zeydi": ["zeydiyye", "yemen"],
+    "misir-kavalali": ["kavalali-mehmed-ali-pasa", "misir"],
+    "hicaz-kralligi": ["hicaz"], "ilhanli": ["ilhanlilar"], "timurlu": ["timurlular"], "zend": ["zendler", "zend"],
+    "astarhan": ["astarhan-hanligi", "astarhan"], "buhara": ["seybaniler", "canogullari", "mangitlar", "buhara"],
+    "hive": ["hive-hanligi", "hive"], "hokand": ["hokand-hanligi", "hokand"],
+    "altinorda": ["altin-orda-hanligi"], "mekke-serifligi": ["mekke-serifligi", "serif"],
+    "ebulhayr-ozbek-ulusu": ["ebulhayr-han", "ozbekler"],
 }
 UA = "kronoatlas-kaynak-denetimi/1.0 (egitim amacli atlas; dusuk hiz; LAB)"
 BEKLE = 4.0
@@ -35,7 +44,8 @@ def indir(slug, ham):
     yol = os.path.join(ham, slug + ".html")
     if os.path.exists(yol):
         with open(yol, encoding="utf-8") as f:
-            return f.read()
+            t = f.read()
+        return None if re.search(r"<title>\s*Arama", t) else t
     time.sleep(BEKLE)
     req = urllib.request.Request(f"https://islamansiklopedisi.org.tr/{slug}", headers={"User-Agent": UA})
     try:
@@ -43,6 +53,8 @@ def indir(slug, ham):
             if r.geturl().rstrip("/").split("/")[-1] != slug:
                 return None  # yönlendirme: ölü slug
             t = r.read().decode("utf-8", "replace")
+        if re.search(r"<title>\s*Arama", t):
+            return None  # ölü slug: site yönlendirmeden arama sayfası veriyor
     except urllib.error.HTTPError as e:
         if e.code in (403, 429, 503):
             raise Engel(f"{slug}: HTTP {e.code}")
@@ -87,11 +99,11 @@ def main():
         for dev, kim, t, b in satirlar:
             if dev not in sayfa:
                 sayfa[dev] = None
-                for s in SLUG.get(dev, []):
-                    h = indir(s, ham)
-                    if h:
-                        sayfa[dev] = (s, yazar(h), metin(h))
-                        break
+                # birden çok madde (ör. hanlığın hanedanları) metni birleştirilir
+                bulunan = [(s, h) for s in SLUG.get(dev, []) for h in [indir(s, ham)] if h]
+                if bulunan:
+                    sayfa[dev] = ("+".join(s for s, _ in bulunan), ", ".join(yazar(h) for _, h in bulunan),
+                                  " ".join(metin(h) for _, h in bulunan))
                 durum.append(f"{dev}: {sayfa[dev][0] if sayfa[dev] else 'SAYFA YOK'}")
     except Engel as e:
         durum.append(f"DURDU — engel: {e}")
@@ -129,7 +141,8 @@ def main():
                 karar = "±1 YIL"
         say[karar] = say.get(karar, 0) + 1
         hucre = " ⟂ ".join(c.replace("|", "/") for c in en) or "—"
-        out.append(f"| {kim} | {dev} ([{slug}](https://islamansiklopedisi.org.tr/{slug}), {yz}) | {t} | {karar} | {hucre} |")
+        bag = " ".join(f"[{s}](https://islamansiklopedisi.org.tr/{s})" for s in slug.split("+"))
+        out.append(f"| {kim} | {dev} ({bag}; {yz}) | {t} | {karar} | {hucre} |")
     out.insert(5, "Özet: " + " · ".join(f"{k} {v}" for k, v in sorted(say.items())))
     with open(cikti, "w", encoding="utf-8") as f:
         f.write("\n".join(out) + "\n")
