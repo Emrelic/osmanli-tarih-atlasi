@@ -53,3 +53,12 @@ havva-bosluk-bizans-1204, havva-kronoloji-kalan-1204
 ## Emre'den beklenen
 #210/#212/#213 (beklesin mi, şimdi mi) · depo büyümesi/Pages · site girişi (SMTP, Google yayını,
 gizlilik sayfası) · ~121 MiB silme · A∪dolgu sınır çizgisi ve desen · Mac dolgusunun yeniden başlatılması.
+
+## Emre'nin öncelik sırası (08.12 ~23:00) — bundan sonraki görevler buna göre
+1. Kronoloji maddelerinin tamlığı ve doğruluğu
+2. Harita uyumu ve tutarlılığı
+3. Ek okuma kartları (kişi, olay, yer, mimari eser, tartışma)
+4. En önemli dillerin çevirisi
+5. İkinci derece diller
+Çeviri şimdilik başlatılmaz. Bütün dillerin bir tur kontrolü Roma programından sonra, azar azar.
+Roma görsellerinde PD/CC0 + CC BY/BY-SA kabul (yazar + lisans gösterilir).
