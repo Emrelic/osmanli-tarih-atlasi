@@ -101,6 +101,11 @@ window.CEVIRI_DIZIN = {
    "gizli": true
   },
   {
+   "kod": "vi",
+   "ad": "Tiếng Việt",
+   "gizli": true
+  },
+  {
    "kod": "sq",
    "ad": "Shqip",
    "gizli": true
@@ -1063,6 +1068,44 @@ window.CEVIRI_DIZIN = {
    [
     "ceviri_uk_olay_09.js",
     "cd33babd"
+   ]
+  ],
+  "vi": [
+   [
+    "ceviri_vi_arayuz.js",
+    "bd4e526f"
+   ],
+   [
+    "ceviri_vi_devlet.js",
+    "e5be61ea"
+   ],
+   [
+    "ceviri_vi_olay_01.js",
+    "b5734ed1"
+   ],
+   [
+    "ceviri_vi_olay_02.js",
+    "24ca1a3d"
+   ],
+   [
+    "ceviri_vi_olay_03.js",
+    "ec7e03fd"
+   ],
+   [
+    "ceviri_vi_olay_04.js",
+    "c9f3ed49"
+   ],
+   [
+    "ceviri_vi_olay_05.js",
+    "0d831c2a"
+   ],
+   [
+    "ceviri_vi_olay_06.js",
+    "15b07d7b"
+   ],
+   [
+    "ceviri_vi_olay_07.js",
+    "53653c4c"
    ]
   ],
   "sq": [
