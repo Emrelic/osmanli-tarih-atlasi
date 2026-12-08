@@ -1,0 +1,119 @@
+[
+ {
+  "gun": "1219-01-01",
+  "odak": "İznik (Laskaris)",
+  "baslik": "podest",
+  "adim": "odak: İznik (Laskaris) İmparatorluğu1204–1261 ; madde tıklandı; panel: açık: İznik ile İstanbul'daki Venedik podestàsı arasında antlaşma",
+  "panel": [
+   {
+    "ob": {
+     "display": "block",
+     "visibility": "visible",
+     "opacity": "1",
+     "rect": [
+      924,
+      136,
+      516,
+      764
+     ],
+     "sinif": "carpti"
+    },
+    "img_rect": [
+     935,
+     307,
+     130,
+     92
+    ],
+    "loading": "lazy",
+    "src": "1219-01-01-iznik-theodoros1-sikke.jpg",
+    "yuklendi": true,
+    "alt": "I. Theodoros Laskaris dönemine atfedilen çukur İznik sikkesi",
+    "atif": "13-th century mintmasters — CC BY-SA 2.5 — Wikimedia Commons",
+    "altyazi": "Aspron trachy · 13. yüzyıl 13-th century mintmasters — CC BY-SA 2.5 — Wikimedia Commons kaynak · CC-BY-SA-2.5",
+    "baglanti": [
+     "kaynak · CC-BY-SA-2.5 → https://commons.wikimedia.org/wiki/File:Aspron_Trachy_of_Theodore_I_Laskaris_(reverse).jpg"
+    ]
+   },
+   {
+    "ob": {
+     "display": "block",
+     "visibility": "visible",
+     "opacity": "1",
+     "rect": [
+      924,
+      136,
+      516,
+      764
+     ],
+     "sinif": "carpti"
+    },
+    "img_rect": [
+     1073,
+     307,
+     130,
+     92
+    ],
+    "loading": "lazy",
+    "src": "1219-01-01-latin-kalenderhane.jpg",
+    "yuklendi": true,
+    "alt": "Kalenderhane Camii'nin güney cephesi",
+    "atif": "Dosseman — CC BY-SA 4.0 — Wikimedia Commons",
+    "altyazi": "Kalenderhane Camii · Dosseman (fotoğraf) · 2008 (fotoğraf) Dosseman — CC BY-SA 4.0 — Wikimedia Commons kaynak · CC-BY-SA-4.0",
+    "baglanti": [
+     "kaynak · CC-BY-SA-4.0 → https://commons.wikimedia.org/wiki/File:Kalenderhane_Mosque_7086.jpg"
+    ]
+   }
+  ],
+  "buyuk": {
+   "acik": true,
+   "metin": "✕ Aspron trachy · 13. yüzyıl — 13-th century mintmasters — CC BY-SA 2.5 — Wikimedia Commons — kaynak · CC-BY-SA-2.5"
+  },
+  "hatalar": [
+   "console.error [derin bağlantı] ReferenceError: zoomEsigi is not defined\n    at http://127.0.0.1:8765/js/app.js?v=r10049983:5350:30\n    at Array.forEach (<anonymous>)\n    at s"
+  ]
+ },
+ {
+  "gun": "0122-01-01",
+  "odak": "Prinkipat",
+  "baslik": "Hadrianus Britannia",
+  "adim": "odak: Roma İmparatorluğu (Prinkipat-Dominat, b; madde tıklandı; panel: açık: Hadrianus Britannia'da kuzey sınırına Duvar yapımına başladı",
+  "panel": [
+   {
+    "ob": {
+     "display": "block",
+     "visibility": "visible",
+     "opacity": "1",
+     "rect": [
+      924,
+      136,
+      516,
+      764
+     ],
+     "sinif": "carpti"
+    },
+    "img_rect": [
+     935,
+     323,
+     130,
+     92
+    ],
+    "loading": "lazy",
+    "src": "0122-01-01-hadrianus-duvari-housesteads.jpg",
+    "yuklendi": true,
+    "alt": "Kuzey İngiltere'de Housesteads kayalıkları üzerinde uzanan H",
+    "atif": "Benjamin Smith — CC BY-SA 4.0 — Wikimedia Commons",
+    "altyazi": "Hadrianus Duvarı (Britannia), Housesteads çevresi · Yapı: Roma ordusu; fotoğraf: Benjamin Smith · yapı: MS 122'den; fotoğraf: 16 Temmuz 2026 (Commons tarihi) Benjamin Smith — CC BY-SA 4.0 — Wikimedia Commons kaynak · CC-",
+    "baglanti": [
+     "kaynak · CC-BY-SA-4.0 → https://commons.wikimedia.org/wiki/File:Hadrian%27s_Wall_on_Housesteads_Crags_-_06.jpg"
+    ]
+   }
+  ],
+  "buyuk": {
+   "acik": true,
+   "metin": "✕ Hadrianus Duvarı (Britannia), Housesteads çevresi · Yapı: Roma ordusu; fotoğraf: Benjamin Smith · yapı: MS 122'den; fotoğraf: 16 Temmuz 2026 (Commons tarihi) — Benjamin Smith — CC BY-SA 4.0 — Wikimedia Commons — kaynak · CC-BY-SA-4.0"
+  },
+  "hatalar": [
+   "console.error [derin bağlantı] ReferenceError: zoomEsigi is not defined\n    at http://127.0.0.1:8765/js/app.js?v=r10049983:5350:30\n    at Array.forEach (<anonymous>)\n    at s"
+  ]
+ }
+]
