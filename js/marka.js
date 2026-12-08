@@ -248,7 +248,8 @@
     try { if (sessionStorage.getItem("yapimGoruldu") === "1") return; } catch (e) { /* özel pencere: göster */ }
     var pen = document.createElement("div");
     pen.id = "yapim-pencere";
-    pen.setAttribute("role", "dialog"); pen.setAttribute("aria-modal", "true");
+    pen.className = "serit";   // ince üst şerit (güven paketi, 9 Aralık 2026): harita engellenmez
+    pen.setAttribute("role", "status");
     pen.setAttribute("aria-labelledby", "yapim-baslik");
     var kart = document.createElement("div"); kart.className = "hakkinda-kart";
     var bs = document.createElement("h2"); bs.id = "yapim-baslik"; bs.textContent = T.yapimBaslik;
@@ -264,10 +265,9 @@
       if (pen.parentNode) pen.parentNode.removeChild(pen);
       document.removeEventListener("keydown", tus);
     }
-    function tus(ev) { if (ev.key === "Escape" || ev.key === "Enter") kapa(); }
+    function tus(ev) { if (ev.key === "Escape") kapa(); }   // Enter artık haritadaki işi çalmaz
     tm.addEventListener("click", kapa);
     document.addEventListener("keydown", tus);
-    try { tm.focus(); } catch (e) { /* odak */ }
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", kur);
   else kur();
