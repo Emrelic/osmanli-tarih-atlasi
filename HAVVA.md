@@ -6,6 +6,12 @@
   nervous-austin, sehir-atlasad-1117): HEAD'den geri getirildi. Defender kaydı yok; sebep ölçülemedi.
 - Ölçüm: 136 worktree, itilmemiş commit 0, stash 0, süren atlas süreci 0.
 
+- Post-it #211 → `postit-211` (4492b8e9a): Mauretania krallığı MÖ 25-MS 40, 7 şehir + Cicel Roma; 2 madde. Cevap yazıldı.
+- Post-it #209 → `postit-209` (a987f9ef2): Bingazi + Tobruk Roma MÖ 27-MS 395; 2 madde. Derne/Bomba/Sfakia
+  için MS 1 varlık teyidi çıkmadı, yazılmadı. Cevap yazıldı.
+  İki dal da denetle koşmadı (KASA kapısında); ikisi de `kronoloji_sinir_antik_roma.js` ve `yerlesimler.js`e
+  dokunur (farklı satırlar). (21:50 güncellemesi)
+
 ## Yarım (neden, nerede)
 - Commit'siz dosyalı 34 ağaç var, ama içerik artık yok: üretilmiş `paket_*.js` (bayat paketle çıktısı,
   commit'lenmez) + log/artık. Artıklar (KOSU38-DENETLE, KOSU39-INIS-MESAJ, kosu39-oncelik.ps1, olcum-1128
@@ -18,7 +24,8 @@
 - Sahipsiz post-it: #207 (katman üst üste binme, motor/çizim), #209 Libya, #210 G. İtalya/Sicilya,
   #211 Fas-Cezayir, #212 Balkanlar, #213 (MS 1 Roma boşlukları). #208 oturum fd496c'de.
   #209-#213, #205'in "yöntem" sorusuna (a: toplu dolgu kuralı / b: şehir şehir) bağlı; karar
-  gelmeden 5 araştırma oturumu açılmadı (TASARRUF ⑧).
+  #210/#212/#213 başlatılmadı: Emre HAVVA ekranında "hepsi", MAC'te "yalnız #211+#209" dedi;
+  netleşmesi bekleniyor.
 - Sahipsiz karar-bekleyen eski notlar: #198, #187, #132, #133 (son: emre).
 
 ## Emre'den beklenen
