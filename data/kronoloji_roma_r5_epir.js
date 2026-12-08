@@ -86,7 +86,7 @@ window.KRONOLOJI_ROMA_R5_EPIR = [
   kaynak:"Osswald-D, par. 21 ve 58 · Miller-L s. ~81-82 · Teyit: Finlay-IV s. ~124 (1217)" },
 
 { t:"1227-01-01", b:"Son Latin Selânik kralı Demetrios'un İtalya'da ölmesi", tur:"olum",
-  onem:2, bolge_onem:2, dunya:1, taraflar:["selanik-kralligi"],
+  onem:2, bolge_onem:2, dunya:1, taraflar:[],
   etiket:["siyaset"], gun:"1227", yer:"İtalya", kisiler:"Demetrios (Bonifacio'nun oğlu)",
   d:"Bonifacio'nun Selânik'i kaybeden oğlu Demetrios İtalya'ya döndü ve 1227'de orada öldü. Krallık adı bundan sonra yalnız unvan olarak yaşadı.",
   kaynak:"Miller-L s. ~85 · Teyit: Finlay-IV s. ~119 (1227) · Treccani «Demetrio re di Tessalonica» (Pavia, 1227)" },

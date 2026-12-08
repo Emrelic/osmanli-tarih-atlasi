@@ -23,11 +23,6 @@ window.SAVASLAR_ROMA_R5_IZNIK = [
 { t:"1259-01-01", tur:"meydan", ad:"Pelagonia Muharebesi", taraf_metin:"İznik – Epir, Ahaya ve Sicilya ittifakı",
   sonuc:"zafer", lat:41.03, lon:21.34, taraf:["iznik-imparatorlugu","epir-despotlugu","ahaya-prinkepsligi","sicilya-kralligi"], galip:"iznik-imparatorlugu",
   kaynak:"TDV «Bizans» (Işın Demirkent), https://islamansiklopedisi.org.tr/bizans · Malamut-A, par. 25 (1259 sonbaharı) · Gardner s. 247-248 · Encyclopædia Universalis «Michel VIII Paléologue», https://www.universalis.fr/encyclopedie/michel-viii-paleologue/",
-  ic_not:"Gün yok; t yalnız yıl, mevsim sonbahar. Muharebe yeri tartışmalıdır (Gardner Kastorya yakını der); koordinat Pelagonia ovası (Manastır) yaklaşığıdır. | Teyit: muharebe (yıl TDV’den)." },
-
-{ t:"1261-07-25", tur:"kusatma", ad:"İstanbul'un İznik kuvvetlerince geri alınması", taraf_metin:"İznik – Latin İmparatorluğu",
-  sonuc:"zafer", lat:41.01, lon:28.97, taraf:["iznik-imparatorlugu","latin-imparatorlugu"], galip:"iznik-imparatorlugu",
-  kaynak:"TDV «Bizans», https://islamansiklopedisi.org.tr/bizans · Gardner s. 255-257 · Delobette · Pravoslavnaya Entsiklopediya (PE), https://www.pravenc.ru/text/2563714.html (T. V. Kuşç, «Михаил VIII Палеолог») · C. M. Brand, «Latin Empire of Constantinople», New Catholic Encyclopedia, https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/latin-empire-constantinople",
-  ic_not:"Teyit: 25 Temmuz 1261." }
+  ic_not:"Gün yok; t yalnız yıl, mevsim sonbahar. Muharebe yeri tartışmalıdır (Gardner Kastorya yakını der); koordinat Pelagonia ovası (Manastır) yaklaşığıdır. | Teyit: muharebe (yıl TDV’den)." }
 
 ];

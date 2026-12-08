@@ -154,13 +154,6 @@ window.KRONOLOJI_ROMA_R5_IZNIK = [
   kaynak:"Malamut-A, par. 14 ve 20 · Gardner s. 188-190 · Foundation of the Hellenic World, https://fhw.gr/chronos/10/en/p/pa3/pa3a4.html (1252, Larissa) · Pravoslavnaya Entsiklopediya (PE), https://www.pravenc.ru/text/164329.html (P. İ. Javoronkov, «Георгий Акрополит»)",
   ic_not_d:"Gardner seferi 1251 ilkbaharına koyar; Malamut-A isyanı 1251, barış elçiliğini 1252 verir. | Teyit: 1252." },
 
-{ t:"1254-12-25", b:"II. Theodoros Laskaris'in taç giymesi", tur:"hukumdar",
-  onem:3, bolge_onem:2, dunya:1, taraflar:["iznik-imparatorlugu"],
-  etiket:["siyaset"], gun:"25 Aralık 1254", yer:"İznik İmparatorluğu", kisiler:"II. Theodoros Laskaris, Patrik Arsenios",
-  d:"Babasının cenazesinden sonra kalkan üzerinde hükümdar ilan edilen II. Theodoros, kısa süre sonra Patrik Arsenios eliyle meshedilip taç giydi.",
-  kaynak:"Gardner s. 212 (Noel 1254) · Stavrou, par. 42 (ilan ve taç sırası, günsüz)",
-  ic_not_d:"Gün yalnız Gardner'dan; Stavrou günü vermez. | Gün için tek kaynak; ikinci teyit bulunamadı. Arama özetinde 1255 Noel’i görüşüne rastlandı; kaynağı OKUNMADI." },
-
 { t:"1256-08-06", b:"Regina'da İznik-Bulgar barışı: Tzepaina İznik'e bırakıldı", tur:"antlasma",
   onem:3, bolge_onem:3, dunya:1, taraflar:["iznik-imparatorlugu","bulgar-carligi"],
   etiket:["antlasma","toprak-kazanc"], gun:"6 Ağustos 1256", yer:"Regina, Tzepaina", kisiler:"II. Theodoros Laskaris, Rostislav",

@@ -129,7 +129,7 @@ window.KRONOLOJI_ROMA_R5_MORA = [
   ic_not:"TEYİT (yıl): Nanetti s.101 1431 Osmanlı seferini sayar; TDV «Mora» 1431 saldırısını anar. Surların yıkılması ayrıntısı Nanetti'de yok.",
   kaynak:"TDV «Turahan Bey» (F. Emecen, c.41, s.405-407), https://islamansiklopedisi.org.tr/turahan-bey ; A. Nanetti, Venezia e il Peloponneso, 992-1718, Studi di storia 16, böl. 5, s.101, https://edizionicafoscari.it/media/pdf/books/978-88-6969-545-2/978-88-6969-545-2-ch-05.pdf" },
 
-{ t:"1432-01-01", kesinlik:"yil", devlet:"mora-despotlugu", devletler:["mora-despotlugu","ahaya-prinkepsligi"], taraflar:["mora-despotlugu","ahaya-prinkepsligi"],
+{ t:"1432-01-01", kesinlik:"yil", devlet:"mora-despotlugu", devletler:["mora-despotlugu"], taraflar:["mora-despotlugu"],
   b:"Son Ahaya prensi Centurione Zaccaria öldü", tur:"olum",
   onem:3, bolge_onem:3, dunya:1, puan_s:"v2", kapsam:"dis", etiket:["siyaset","konu-kisiler"],
   gun:"1432", kisiler:"Centurione Zaccaria, Thomas Palaiologos",
@@ -259,7 +259,7 @@ window.KRONOLOJI_ROMA_R5_MORA = [
   ic_not:"İkinci kez bağımsız teyit bulunamadı (TDV «Zağanos Paşa» bu turda yeniden okunmadı).",
   kaynak:"Miller 1921, s.106 ; TDV «Zağanos Paşa», https://islamansiklopedisi.org.tr/zaganos-pasa" },
 
-{ t:"1465-01-01", kesinlik:"yil", devlet:"mora-despotlugu", devletler:["mora-despotlugu"], taraflar:["mora-despotlugu"],
+{ t:"1465-01-01", kesinlik:"yil", devlet:"mora-despotlugu", devletler:[], taraflar:[],
   b:"Sürgündeki Despot Thomas Palaiologos İtalya'da öldü", tur:"olum",
   onem:2, bolge_onem:2, dunya:1, puan_s:"v2", kapsam:"dis", etiket:["siyaset","konu-kisiler","konu-hanedan"],
   gun:"1465", kisiler:"Thomas Palaiologos",
