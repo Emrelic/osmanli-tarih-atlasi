@@ -73,3 +73,8 @@
 - Sıra: Balkan -> 8 dil (Emre'nin doğrudan onayıyla) -> Roma. İhlal (denetle 1) geçirilmez.
 - Yayın penceresi 9 Aralık öğleden sonra kapanır (KASA ölçümü).
 - Yeni post-it dalları: postit-212 40aba0393, postit-213 a5d9bb759 (yerleşim: koşu inişine kadar bekler).
+
+## 9 Aralık ~01:45 — KASA İÇİN güncel
+- Roma KAPIYA HAZIR: origin/roma-bagla-1208-b @7022e4e57 (atıf gösterimi LAB'da doğrulandı 94f09d52c'de; sonraki fark yalnız "bulunamadı" altyazısı, tarayıcıda yeniden bakılmadı). paketle/damga koşmadı; EMRELIC'te denetle 1 (3b + Değişmez 8 ölçülemedi): kapıda ihlal çıkarsa GEÇİRME.
+- Sıra: Balkan umit-balkan-duzeltme-1208 @10a461e67 -> 8 dil umit-dil-ac-1208 @01326e0b4 (Emre'nin doğrudan onayı) -> Roma.
+- KASA'daki #175 (62d928) ve #186 (96355b) post-it'leri HAVVA'ya devredilecek (Emre emri); KASA'da post-it oturumu açılmaz.
