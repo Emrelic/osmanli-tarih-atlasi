@@ -26,6 +26,9 @@
 
 - HASSAS MADDE önerileri (Kosova 1389, fetih/işgal kuralı, Ermeni 1894-1915) + GÜVEN PAKETİ tarayıcı doğrulaması (3 kaldı: zoomEsigi, tam ekran penceresi, beta şeridi çubuğu örtüyor) → origin/lab-hassas-madde-1209 2daa6bd9b.
 
+- GÜVEN PAKETİ b410480e1 yeniden doğrulandı (tam ekran sorusu dışında geçti) → 17543d354.
+- UMIT künye kaynak çelişki denetimi: 119 satır, DOĞRU 98 / YANLIŞ 7 / BELİRSİZ 14 → lab-hassas-madde-1209 bebb53f4d.
+
 ## Yarım (neden, nerede)
 - Eski worktree silme (lab-yazilim-denetim-1130, sehir-afrika-1116, scratchpad/deneme, C:/atlas-tahta) + stash drop:
   otomatik izin sınıflandırıcısı REDDETTİ. Hepsi yedekli; Emre elle yapmalı ya da izin vermeli.
