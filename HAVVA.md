@@ -113,6 +113,16 @@ Saat düzeltmesi: önceki sürümlerdeki 21:20 / 21:50 / 23:10 saatleri ölçül
   Görsel 2'de tarihler yalnız Commons beyanı; müze sayfaları okunmadı. CC BY/BY-SA görseller alınmadı (şema RED; Emre kararı
   bu ekranda teyit edilmedi); surlar fotoğrafı kaydı gorsel dalında b974c80a5'te duruyor.
 
+- Dalga 7 (bitiş 23:22; 1 ajan ~216 bin token; yedi dalga ~3,9 milyon): roma-R3R4-1208-kisi3 → 0c37dbe21 (18 kart; 6 çift teyit,
+  3 yeni doğum yılı, TDV arandı: yalnız Sphrantzes maddesi var). Roma'da yeni dalga yok (genel koordinatörle mutabık).
+- Post-it'ler (genel koordinatör 8.75'in isteği; araç oturum başına TEK not verir, sırayla yürüdü; 23:28 ölçümü):
+  #209 ARŞİVLENDİ (Emre notta istedi) · #210 veri yok, nota soru (16 boyasız yerleşimden 6'sı antik; MS 1'e Roma yazmak 395-1000
+  arası yeni boşluk açıyor), karar-bekliyor · #212 postit-212 40aba0393 (yerlesimler_ek29.js: Vize odris 0001→0046), karar-bekliyor ·
+  #213 postit-213 a5d9bb759 (yerlesimler.js: Fethiye + Kaş likya-birligi 0001→0043), karar-bekliyor. Üçünde de cevap: motor hatası
+  değil, veri eksiği; 0001 başlangıcı yapay alt sınır (beyanlı). Ortak soru Emre'de: bölge düzeyi kaynakla beyanlı yaklaşıklık
+  uygulansın mı (#205 yöntem sorusu). #187, #188, #198 tek ajanla sırayla yürüyor. #207 alınmadı (motor notu, #206 ile aynı konu).
+  #132 (derin araştırma) ve #133 ("şimdi it" = KASA işi) alınmadı.
+
 ## Yarım (neden, nerede)
 - Commit'siz dosyalı 34 ağaç var, ama içerik artık yok: üretilmiş `paket_*.js` (bayat paketle çıktısı,
   commit'lenmez) + log/artık. Artıklar (KOSU38-DENETLE, KOSU39-INIS-MESAJ, kosu39-oncelik.ps1, olcum-1128
