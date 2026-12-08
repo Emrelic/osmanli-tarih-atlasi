@@ -1,11 +1,34 @@
-# MAC raporu — 08.12.2026 15:10 — MACAIR 8 ARALIK
-## Yapılan
-Koordinatör devri; /devir skill'i (worktree-devir-skill 5f0695553); borç satırı (worktree-borc-koord-1208 c08c51c02).
-## Yarım
-Koşu kosu-1208-132214 sürüyor. kosu-inis-1206: 9 itilmemiş commit + 534 commit'siz dosya. esklav-enklav-1201: 6; k2, k2b, k2c: 3'er; agac: 8 commit'siz dosya.
-## Yapılacak
-Dolgu, iniş (KOSU-YAYIN.md), yayın KASA kapısından.
-## Emre'den beklenen
-GENEL.md'deki liste.
-## Ölçülemeyen
-Öteki beş makine (çevrimdışı). Commit'siz dosyaların içeriği incelenmedi.
+# MAC raporu — 08.12.2026 22:00 — MACAIR 8.5 ARALIK (GENEL KOORDİNATÖR)
+
+## Dolgu: neden durdu
+- 21:04:20 WindowServer kilitlendi (watchdog 43 sn; rapor /Library/Logs/DiagnosticReports/WindowServer_2026-12-08-210437*.spin),
+  oturum yeniden açıldı (loginwindow 21:04:35) ⇒ koşu başlatıcısı, dolgu ve izleyiciler hep birlikte öldü. Mac yeniden
+  başlamadı. İzleyiciler yalnız okur; "takas 10 GB" yalnız alarmdır, hiçbir şeyi durdurmadı.
+- Kilitlenme anında termal baskı "Heavy", ekran kapalı, takas ~10 GB. Dolgunun yol açtığı OLASI, kanıtlanmadı
+  (7.12 01:28'de koşu yokken de bir WindowServer kilitlenmesi raporu var).
+- Takas niye büyüdü: işçi yenileme sınırı RSS ile ölçülüyor (DOLGU_ISCI_BELLEK_GB=3); macOS'ta sıkıştırılan bellek
+  RSS'e girmez (ölçülen 0,2-0,6 GB) ⇒ 128 dilimde 0 yenileme.
+
+## Sürdürme (21:46:30)
+- Betik ~/atlas-kosu-mac.noindex/devam_dolgu.sh (aynı bayraklar, --isci 5, DOLGU_ISCI_BELLEK_GB=0.01 = her dilimde yenile).
+  Motor koşmadı, tuz dosyalarına dokunulmadı. Önbellek quick_check ok. Eski günlük dolgu.out.1208-*.
+- 21:56: dilim 129/236 (eski ilerleme önbellekten ~5 dk'da geri geldi), işçi başı ayak izi ~1,9 GB, takas 85 MB, boş %42.
+- Bitiş saati ÖLÇÜLMEDİ (kalan dilimler yavaş; kabaca Çarşamba gündüz). Süreç bu oturumdan kopuk; Mac oturumu kapanırsa
+  yine ölür, aynı betikle sürer: caffeinate -dims zsh ~/atlas-kosu-mac.noindex/devam_dolgu.sh
+
+## Makineler
+- UMIT R5: 135 madde, 38 kişi, 22 savaş, roma-R5-1208 @ea291c7e0; teyit dalgasına devam dendi.
+- HAVVA: dalga 1 113 madde (4 dal), dalga 2 sürüyor. Saati ileri görünüyor (23:20 yazdı), bakması istendi.
+- EMRELIC: R1a 25, R2a 29 kart; R1b/R2b sürüyor.
+- KASA: ilk parti kapıda (denetle 0, denetle_yayin sürüyor 21:45); kalan 8 kaynak dalı tahminen 23:00. Kapı taşınmasın.
+- LAB: bu koordinatöre henüz rapor vermedi.
+
+## Kararlar / açık
+- Roma verisi app.js'in okumadığı ad alanlarında: bağlama sona, tek elden EMRELIC (dal roma-bagla-1208).
+- BORÇ (BORC-DEFTERI.md'ye HENÜZ işlenmedi): UMIT R5 teyitsiz/okunamayan kaynaklar (denetim/ROMA-R5-1208.md);
+  EMRELIC R1a/R2a TDV'ye bakılmadı, sayfa no yok; Roma dosyalarında denetle koşmadı.
+- Düzeltilecek (dolgu bitince): arac/dolgu.py işçi yenileme ölçütü macOS'ta ayak izine bakmalı.
+- Emre'den: #210/#212/#213 · UMIT jeton + worktree silme · LAB worktree silme · depo/Pages · site girişi · ~121 MiB · A∪dolgu çizgi/desen.
+
+## Bütçe
+- 21:46 haftalık %62; tavan %96; sıfırlama Perşembe 00:00.
