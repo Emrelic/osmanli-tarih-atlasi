@@ -154,7 +154,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"papalik", t:"1506-04-18", b:"Yeni Aziz Petrus Bazilikası'nın temelinin atılması", tur:"mimari", onem:3, dunya:3, kapsam:"ic", yer_id:"Roma",
   etiket:["papalik","mimari","kultur","imar","konu-kultur","konu-imar"],
   d:"II. Julius, Konstantin döneminden kalma eski bazilikayı yıktırıp yerine Bramante'nin tasarladığı devasa yeni yapının temelini attı. İnşaat yüz yirmi yıl sürecek, Michelangelo'nun kubbesiyle Hristiyanlığın en büyük mimari simgelerinden biri olacaktı — ve endülüjans satışlarıyla finansmanı, birkaç yıl sonra Luther'in tepkisini tetikleyen unsurlardan biri olacaktı.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI, standart akademik konsensüs" },
+  kaynak:"Enciclopedia Italiana, \"Vaticano, Stato della Citta del\", Treccani https://www.treccani.it/enciclopedia/stato-della-citta-del-vaticano_(Enciclopedia-Italiana)/ ; DBI \"Bramante, Donato\" https://www.treccani.it/enciclopedia/donato-bramante_(Dizionario-Biografico)/ — okunan: 1506-04-18" },
 
 { devlet:"papalik", t:"1512-10-31", b:"Sistine Şapeli tavan freskinin açılışı", tur:"kultur", onem:4, dunya:3, kapsam:"ic", yer_id:"Roma",
   etiket:["papalik","kultur","kultur","konu-kultur"],
@@ -204,12 +204,12 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"papalik", t:"1814-05-24", b:"Papalık Devleti'nin restorasyonu", tur:"kurulus", onem:4, dunya:2, kapsam:"dis", yer_id:"Roma",
   etiket:["papalik","diplomasi","konu-siyasi","konu-diplomasi"],
   d:"Napolyon'un düşüşünün ardından Papa VII. Pius Roma'ya döndü ve Viyana Kongresi Papalık Devleti'ni büyük ölçüde eski sınırlarıyla yeniden kurdu.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı" },
+  kaynak:"Enciclopedia dei Papi, \"L'eta contemporanea\", Treccani https://www.treccani.it/enciclopedia/l-eta-contemporanea_(Enciclopedia-dei-Papi)/ — okunan: 1814-05-24" },
 
 { devlet:"papalik", t:"1848-11-24", b:"Papa IX. Pius'un Roma'dan Gaeta'ya kaçışı", tur:"kriz", onem:4, dunya:3, kapsam:"ic", yer_id:"Roma",
   etiket:["papalik","kriz","isyan","konu-siyasi","konu-isyan"],
   d:"1848 devrimleri Roma'ya sıçrayınca ve başbakanı Pellegrino Rossi suikaste kurban gidince Papa, kılık değiştirip Napoli Krallığı topraklarındaki Gaeta'ya kaçtı. Kısa süre sonra Roma'da cumhuriyet ilan edilecekti.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı" },
+  kaynak:"Dizionario Biografico degli Italiani, \"Pio IX\", Treccani https://www.treccani.it/enciclopedia/pio-ix-papa-beato_(Dizionario-Biografico)/ — okunan: 1848-11-24" },
 
 { devlet:"papalik", t:"1849-02-09", b:"Roma Cumhuriyeti'nin ilanı (Mazzini)", tur:"kurulus", onem:4, dunya:3, kapsam:"ic", yer_id:"Roma",
   etiket:["papalik","milliyetcilik","isyan","konu-siyasi","konu-isyan"],
@@ -219,7 +219,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"papalik", t:"1849-07-03", b:"Fransız müdahalesiyle Roma Cumhuriyeti'nin sonu", tur:"son", onem:4, dunya:3, kapsam:"dis", yer_id:"Roma",
   etiket:["papalik","askeri","konu-askeri","konu-siyasi"],
   d:"Fransa Cumhurbaşkanı Louis-Napolyon Bonapart'ın gönderdiği kuvvetler, Katolik oy tabanını gözeterek Roma Cumhuriyeti'ni bastırdı ve Papa'nın dönüşünü sağladı; Fransız garnizonu 1870'e kadar Roma'da kalıp Papalık Devleti'nin fiilî güvencesi oldu.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı" },
+  kaynak:"Enciclopedia Italiana, \"Romana, Repubblica\", Treccani https://www.treccani.it/enciclopedia/repubblica-romana_(Enciclopedia-Italiana)/ — okunan: 1849-07-03" },
 
 { devlet:"papalik", t:"1870-07-18", b:"Papalık Yanılmazlığı dogmasının ilanı", tur:"din", onem:4, dunya:3, kapsam:"ic", yer_id:"Roma",
   etiket:["papalik","din","konu-din"],
@@ -288,7 +288,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"napoli", t:"1503-12-29", b:"Garigliano Savaşı — İspanya'nın Napoli'yi kesin ele geçirmesi", tur:"savas", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["napoli","askeri","toprak-kayip","konu-askeri"],
   d:"İspanyol komutan Gonzalo Fernández de Córdoba, Fransız kuvvetlerini Garigliano nehri kıyısında kesin biçimde yenerek Napoli üzerindeki Fransız iddiasına son verdi. Krallık bundan sonra iki yüzyıl boyunca İspanyol tacına bağlı bir vicekrallık olarak yönetilecekti.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı", yer_kon:[41.246,13.813] },
+  kaynak:"Dizionario Biografico degli Italiani, \"Colonna, Fabrizio\", Treccani https://www.treccani.it/enciclopedia/fabrizio-colonna_(Dizionario-Biografico)/ ; DBI \"Medici, Piero de'\" https://www.treccani.it/enciclopedia/piero-de-medici_res-18265fb6-dcdf-11df-9ef0-d5ce3506d72e_(Dizionario-Biografico)/ — okunan: 1503-12-28 [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]", yer_kon:[41.246,13.813] },
 
 { devlet:"napoli", t:"1504-01-01", b:"Napoli'nin İspanyol vicekrallığına dönüşmesi", tur:"idari", onem:4, dunya:3, kapsam:"ic", yer_id:"Napoli",
   etiket:["napoli","idari","konu-idari"],
@@ -303,7 +303,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"napoli", t:"1656-01-01", b:"Napoli vebası", tur:"salgin", onem:3, dunya:2, kapsam:"ic", yer_id:"Napoli",
   etiket:["napoli","kriz","konu-siyasi","afet","afet-salgin"],
   d:"Avrupa'nın en kalabalık şehirlerinden biri olan Napoli'de patlak veren veba salgını, nüfusun önemli bir bölümünü yok etti; şehrin demografik ve iktisadî ağırlığı yüzyıl sonuna kadar toparlanamadı.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI, standart akademik konsensüs" },
+  kaynak:"Enciclopedia Italiana, \"Napoli\", Treccani https://www.treccani.it/enciclopedia/napoli_(Enciclopedia-Italiana)/ — okunan: 1656" },
 
 { devlet:"napoli", t:"1713-04-11", b:"Utrecht Antlaşması — Napoli'nin Avusturya'ya geçmesi", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["napoli","antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
@@ -323,7 +323,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"napoli", t:"1799-01-23", b:"Parthenopean Cumhuriyeti'nin ilanı", tur:"kurulus", onem:4, dunya:2, kapsam:"ic", yer_id:"Napoli",
   etiket:["napoli","milliyetcilik","kriz","konu-siyasi"],
   d:"Fransız Devrim orduları Napoli'ye girince Bourbon kralı Sicilya'ya kaçtı, yerel cumhuriyetçiler Fransız desteğiyle kısa ömürlü Parthenopean Cumhuriyeti'ni ilan etti. Cumhuriyet beş ay bile sürmedi ama İtalyan siyasî tarihinde ilk cumhuriyetçi deneylerden biri olarak anıldı.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı" },
+  kaynak:"Enciclopedia Italiana, \"Napoletana, Repubblica\", Treccani https://www.treccani.it/enciclopedia/repubblica-napoletana_(Enciclopedia-Italiana)/ — okunan: 1799-01-23" },
 
 { devlet:"napoli", t:"1799-06-13", b:"Kardinal Ruffo'nun Napoli'yi geri alması", tur:"son", onem:4, dunya:2, kapsam:"ic", yer_id:"Napoli",
   etiket:["napoli","askeri","din","konu-askeri","konu-siyasi","konu-din"],
@@ -388,7 +388,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"napoli", t:"1860-10-21", b:"Halkoylaması — İki Sicilya'nın İtalya Krallığı'na katılımı", tur:"birlesme", onem:4, dunya:4, kapsam:"ic", yer_id:"Napoli",
   etiket:["napoli","milliyetcilik","anayasa","konu-siyasi","konu-islahat","konu-hukuk"],
   d:"Napoli ve Sicilya'da yapılan halkoylamasında ezici çoğunluk Sardinya-Piyemonte Krallığı'na (yakında İtalya Krallığı'na) katılım yönünde oy kullandı; Garibaldi fethettiği toprakları resmen Kral II. Vittorio Emanuele'ye devretti.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI, standart akademik konsensüs" },
+  kaynak:"Enciclopedia Italiana, \"Plebiscito\", Treccani https://www.treccani.it/enciclopedia/plebiscito_(Enciclopedia-Italiana)/ ; Enc.It. \"Sicilia\" https://www.treccani.it/enciclopedia/sicilia_(Enciclopedia-Italiana)/ — okunan: 1860-10-21" },
 
 { devlet:"napoli", t:"1861-02-13", b:"Gaeta'nın düşüşü — Bourbon direnişinin sonu", tur:"son", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["napoli","askeri","son","konu-askeri","konu-siyasi"],
@@ -422,7 +422,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"cenova", t:"1347-01-01", b:"Kefe kuşatması ve Kara Ölüm'ün Avrupa'ya taşınması", tur:"salgin", onem:3, dunya:4, ic_not_dunya:"KRON-DUNYA-BOLGE-1109: 5→4 — Kara Ölüm 1346 Altın Orda maddesinde 5; aynı salgının tekrarları 4", kapsam:"dis", yer_id:"",
   etiket:["ceneviz","kriz","salgin","konu-siyasi","afet","afet-salgin"],
   d:"Altın Orda kuvvetlerinin Kefe'yi kuşatması sırasında, kuşatmacıların vebadan ölen cesetleri mancınıkla surların içine atmasıyla salgının kente sıçradığı anlatılır; kaçan Cenevizli tüccar gemileri hastalığı 1347 sonunda Sicilya'ya, oradan bütün Avrupa'ya taşıdı. Kara Ölüm'ün Avrupa'ya girişinin en çok anılan öyküsü, tek bir Ceneviz kolonisinden başlar ve kıtanın nüfusunun üçte birini silecek bir felakete dönüşür.",
-  kaynak:"bulunamadı — bu anlatı (Gabriele de' Mussi'nin çağdaş tanıklığına dayanır) standart akademik salgın tarihi literatüründe yaygın kabul görür; birincil metin OKUNMADI, kesin mekanizma tarihçiler arasında hâlâ tartışmalıdır", yer_id:"Kefe" },
+  kaynak:"Vasiliev, A. A., History of the Byzantine Empire 324-1453, Univ. of Wisconsin Press 1952 (archive.org/details/vasiliev-1952-hbe, djvu tam metin), Black Death bolumu ; Enc.Italiana \"Caffa\" https://www.treccani.it/enciclopedia/caffa_(Enciclopedia-Italiana)/ — okunan: 1346-1348 [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]", yer_id:"Kefe" },
 
 { devlet:"cenova", t:"1379-08-16", b:"Chioggia'nın ele geçirilmesi — Venedik lagününe girilmesi", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["ceneviz","askeri","konu-askeri"],
@@ -467,7 +467,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"cenova", t:"1684-05-17", b:"Fransız donanmasının Cenova'yı bombalaması", tur:"kriz", onem:3, dunya:2, kapsam:"dis", yer_id:"Cenova",
   etiket:["ceneviz","askeri","kriz","konu-askeri","konu-siyasi"],
   d:"XIV. Louis, cumhuriyetin İspanya'ya kadırga satmasını bahane ederek donanmasını Cenova'ya gönderdi; şehir günlerce bombalandı, doge bizzat Versailles'a gidip özür dilemek zorunda kaldı — küçük bir cumhuriyetin büyük güçler karşısındaki kırılganlığının açık göstergesi.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı" },
+  kaynak:"Enciclopedia Italiana, \"Genova\", Treccani https://www.treccani.it/enciclopedia/genova_(Enciclopedia-Italiana)/ — okunan: 1684-05-17" },
 
 { devlet:"cenova", t:"1746-12-05", b:"Balilla İsyanı — Avusturya işgaline karşı halk ayaklanması", tur:"isyan", onem:3, dunya:1, kapsam:"ic", yer_id:"Cenova",
   etiket:["ceneviz","isyan","konu-isyan"],
@@ -526,7 +526,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"milano-dukaligi", t:"1494-10-22", b:"Ludovico 'il Moro'nun fiilen dük olması — Fransızları davet etmesi", tur:"hukumdar", onem:5, dunya:3, ic_not_dunya:"KRON-DUNYA-BOLGE-1109: 5→3 — İtalyan Savaşları'nın açılışı 1495-02-22 maddesinde (5); bu bir dük değişimi", kapsam:"dis", yer_id:"Milano",
   etiket:["milano","hanedan","diplomasi","konu-diplomasi","konu-hanedan"],
   d:"Yeğeni Gian Galeazzo'nun şüpheli ölümüyle Ludovico Sforza fiilen dük oldu; Napoli krallığının kendisine düşman olmasından çekinerek Fransa Kralı VIII. Charles'ı İtalya'ya davet etti. Bu davet, altmış beş yıl sürecek İtalyan Savaşları'nın doğrudan fitili oldu — Ludovico'nun kendisi de bu savaşların kurbanı olacaktı.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı" },
+  kaynak:"Dizionario Biografico degli Italiani, \"Gian Galeazzo Maria Sforza\", Treccani https://www.treccani.it/enciclopedia/gian-galeazzo-maria-sforza-duca-di-milano_(Dizionario-Biografico)/ — okunan: 1494-10-22" },
 
 { devlet:"milano-dukaligi", t:"1495-04-02", b:"Leonardo da Vinci'nin 'Son Akşam Yemeği'ne başlaması", tur:"kultur", onem:4, dunya:3, kapsam:"ic", yer_id:"Milano",
   etiket:["milano","kultur","kultur","konu-kultur"],
@@ -536,7 +536,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"milano-dukaligi", t:"1499-10-06", b:"Fransız Kralı XII. Louis'nin Milano'yu işgal etmesi", tur:"isgal", onem:4, dunya:4, kapsam:"dis", yer_id:"Milano",
   etiket:["milano","isgal","askeri","konu-askeri"],
   d:"Kendi Visconti soyundan gelen iddiayı öne süren XII. Louis, dükalığı işgal edip Ludovico Sforza'yı kovdu; Ludovico bir yıl sonra İsviçreli paralı askerlerle geri dönmeye çalışsa da yenilip Fransa'da esir düştü ve orada öldü.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı" },
+  kaynak:"Dizionario Biografico degli Italiani, \"Ludovico Sforza detto il Moro\", Treccani https://www.treccani.it/enciclopedia/ludovico-sforza-detto-il-moro-duca-di-milano_(Dizionario-Biografico)/ ; ayrica Treccani \"Italia\" (storia moderna) https://www.treccani.it/enciclopedia/italia/ — okunan: 1499-10-06" },
 
 { devlet:"milano-dukaligi", t:"1512-06-01", b:"Massimiliano Sforza'nın dükalığa dönüşü", tur:"hukumdar", onem:3, dunya:2, kapsam:"dis", yer_id:"Milano",
   etiket:["milano","hanedan","konu-hanedan"],
@@ -571,12 +571,12 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"milano-dukaligi", t:"1630-01-01", b:"Milano vebası", tur:"salgin", onem:3, dunya:2, kapsam:"ic", yer_id:"Milano",
   etiket:["milano","kriz","konu-siyasi","afet","afet-salgin"],
   d:"Otuz Yıl Savaşları sırasında Alp geçitlerinden bulaşan veba, Lombardiya'yı vurdu; şehir nüfusunun önemli bir bölümü öldü. Salgın, on yedinci yüzyıl İtalyan edebiyatının en tanınmış romanı Alessandro Manzoni'nin \"Nişanlılar\"ında (I Promessi Sposi) ölümsüzleştirilecekti.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI, standart akademik konsensüs" },
+  kaynak:"Enciclopedia Italiana, \"Milano\", Treccani https://www.treccani.it/enciclopedia/milano_(Enciclopedia-Italiana)/ — okunan: 1630" },
 
 { devlet:"milano-dukaligi", t:"1706-09-07", b:"Torino Savaşı — Fransızların Milano'dan çıkarılması", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["milano","askeri","konu-askeri"],
   d:"İspanyol Veraset Savaşı sırasında Savoya-Avusturya ittifakı Fransız kuşatma ordusunu Torino'da yenilgiye uğrattı; bu zafer, Fransa'nın Kuzey İtalya'daki nüfuzunu kırıp Milano'nun Avusturya Habsburglarına geçmesinin yolunu açtı.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı", yer_id:"Torino" },
+  kaynak:"Enciclopedia Italiana, \"Torino\", Treccani https://www.treccani.it/enciclopedia/torino_(Enciclopedia-Italiana)/ — okunan: 1706-09-07", yer_id:"Torino" },
 
 { devlet:"milano-dukaligi", t:"1714-01-01", b:"Milano'nun resmen Avusturya Habsburglarına geçmesi", tur:"toprak-kayip", onem:5, dunya:3, kapsam:"dis", yer_id:"Milano",
   etiket:["milano","antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
@@ -586,7 +586,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"milano-dukaligi", t:"1796-05-15", b:"Napolyon'un Milano'ya girmesi", tur:"isgal", onem:4, dunya:4, kapsam:"dis", yer_id:"Milano",
   etiket:["milano","isgal","askeri","konu-askeri"],
   d:"Genç general Napolyon Bonapart, İtalya Seferi'nin açılış zaferlerinin ardından Milano'ya muzaffer biçimde girdi; iki asırlık Avusturya yönetimi burada fiilen sona erdi ve şehir kısa süre içinde Fransız güdümündeki bir cumhuriyetin başkenti olacaktı.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı" },
+  kaynak:"Enciclopedia Italiana, \"Milano\", Treccani https://www.treccani.it/enciclopedia/milano_(Enciclopedia-Italiana)/ — okunan: 1796-05-15" },
 
 { devlet:"italya-napolyon", t:"1797-07-09", b:"Cisalpine Cumhuriyeti'nin ilanı", tur:"kurulus", onem:4, dunya:3, kapsam:"dis", yer_id:"Milano",
   etiket:["milano","kurulus","siyaset","konu-siyasi"],
@@ -606,7 +606,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"milano-dukaligi", t:"1859-06-08", b:"Piyemonte-Fransız kuvvetlerinin Milano'ya girmesi", tur:"isgal", onem:5, dunya:4, kapsam:"dis", yer_id:"Milano",
   etiket:["milano","milliyetcilik","askeri","konu-askeri","konu-siyasi"],
   d:"Magenta zaferinin ardından II. Vittorio Emanuele ve III. Napolyon, coşkuyla karşılandıkları Milano'ya birlikte girdi; Avusturya'nın kırk dört yıllık Lombardiya yönetimi burada fiilen sona erdi.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı" },
+  kaynak:"Treccani, \"Risorgimento\" https://www.treccani.it/enciclopedia/risorgimento/ — okunan: 1859-06-08" },
 
 { devlet:"milano-dukaligi", t:"1859-11-10", b:"Zürih Antlaşması — Lombardiya'nın Sardinya-Piyemonte'ye bırakılması", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["milano","antlasma","son","konu-siyasi","konu-diplomasi"],
@@ -630,7 +630,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"floransa", t:"1348-01-01", b:"Kara Ölüm'ün Floransa'yı vurması", tur:"salgin", onem:4, dunya:3, kapsam:"ic", yer_id:"Floransa",
   etiket:["floransa","kriz","kultur","konu-siyasi","konu-kultur","afet","afet-salgin"],
   d:"Veba, Floransa nüfusunun belki de yarısını birkaç ay içinde silip süpürdü. Şehirdeki yıkımın tanıklığı, Giovanni Boccaccio'nun on genç Floransalının vebadan kaçıp anlattığı yüz hikâyeyi topladığı \"Decameron\"a doğrudan ilham verecekti — İtalyan düzyazısının kurucu eserlerinden biri.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI, standart akademik konsensüs; Venedik dosyasındaki aynı yıl kaydıyla (1348-01-25) tutarlı, iki dosya ayrı şehirleri anlattığı için gün eşitlenmedi" },
+  kaynak:"Enciclopedia Italiana, \"Firenze\", Treccani https://www.treccani.it/enciclopedia/firenze_(Enciclopedia-Italiana)/ — okunan: 1348" },
 
 { devlet:"floransa", t:"1378-07-20", b:"Ciompi İsyanı — yün işçilerinin ayaklanması", tur:"isyan", onem:4, dunya:2, kapsam:"ic", yer_id:"Floransa",
   etiket:["floransa","isyan","sosyal","konu-isyan","konu-sosyal"],
@@ -640,7 +640,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"floransa", t:"1397-01-01", b:"Medici Bankası'nın kurulması", tur:"ekonomi", onem:5, dunya:3, kapsam:"ic", yer_id:"Floransa",
   etiket:["floransa","ekonomi","hanedan","konu-hanedan","konu-ekonomi"],
   d:"Giovanni di Bicci de' Medici, ailenin bankacılık işini Floransa'da kurumsallaştırdı; şube ağı kısa sürede Roma'dan Londra'ya, Bruges'e kadar uzanacak ve Medici hanedanının servetinin (dolayısıyla siyasî iktidarının) temeli olacaktı. Banka, papalık maliyesinin de fiilen kasadarı hâline geldi.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı" },
+  kaynak:"Dizionario Biografico degli Italiani, \"Medici, Giovanni di Bicci de'\", Treccani https://www.treccani.it/enciclopedia/giovanni-di-bicci-de-medici_res-0d7a7119-9b6c-11e6-9e53-00271042e8d9_(Dizionario-Biografico)/ — okunan: 1397" },
 
 { devlet:"floransa", t:"1401-01-01", b:"Vaftizhane kapı yarışması — Rönesans'ın simgesel açılışı", tur:"kultur", onem:3, dunya:3, kapsam:"ic", yer_id:"Floransa",
   etiket:["floransa","kultur","kultur","konu-kultur"],
@@ -660,12 +660,12 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"floransa", t:"1439-07-06", b:"Floransa Konsili — Doğu-Batı kilise birliği bildirisi", tur:"din", onem:4, dunya:4, kapsam:"dis", yer_id:"Floransa",
   etiket:["floransa","din","diplomasi","konu-diplomasi","konu-din"],
   d:"Bizans İmparatoru VIII. İoannis ve Ortodoks kilisesi temsilcilerinin katıldığı konsil, Katolik ve Ortodoks kiliselerini birleştiren Laetentur Caeli bildirisini imzaladı; birlik Bizans'ta halk tarafından reddedilip fiilen uygulanamasa da, konsilin Floransa'da toplanması şehri kısa süreliğine Hristiyan dünyasının diplomatik merkezine dönüştürdü ve Bizanslı bilginlerin getirdiği Yunan elyazmaları Floransa hümanizmini besledi.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI, standart akademik konsensüs" },
+  kaynak:"Enciclopedia Italiana, \"Ferrara-Firenze, Concilio di\" (P. Paschini), Treccani https://www.treccani.it/enciclopedia/concilio-di-ferrara-firenze_(Enciclopedia-Italiana)/ — okunan: 1439-07-06" },
 
 { devlet:"floransa", t:"1469-12-02", b:"Lorenzo de' Medici'nin ('Muhteşem') iktidara gelmesi", tur:"hukumdar", onem:4, dunya:3, kapsam:"ic", yer_id:"Floransa",
   etiket:["floransa","hanedan","kultur","konu-hanedan","konu-kultur"],
   d:"Babası Piero'nun ölümüyle yirmi yaşındaki Lorenzo, Medici hanedanının başına geçti; yirmi üç yıl sürecek yönetimi boyunca hem İtalya'nın diplomatik dengesinin kilit ismi hem de Botticelli, genç Michelangelo gibi sanatçıların en cömert hamisi olacaktı — Floransa Rönesansı'nın zirve dönemi onun adıyla anılır.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı" },
+  kaynak:"Dizionario Biografico degli Italiani, \"Medici, Lorenzo de'\", Treccani https://www.treccani.it/enciclopedia/lorenzo-de-medici_(Dizionario-Biografico)/ ; Enciclopedia Italiana https://www.treccani.it/enciclopedia/medici-lorenzo-de-detto-il-magnifico_(Enciclopedia-Italiana)/ — okunan: 1469-12-02 [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
 { devlet:"floransa", t:"1478-04-26", b:"Pazzi Komplosu", tur:"kriz", onem:4, dunya:3, kapsam:"ic", yer_id:"Floransa",
   etiket:["floransa","kriz","din","konu-siyasi","konu-din"],
@@ -690,17 +690,17 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"floransa", t:"1512-09-01", b:"Medicilerin İspanyol desteğiyle dönüşü", tur:"hukumdar", onem:4, dunya:2, kapsam:"dis", yer_id:"Floransa",
   etiket:["floransa","hanedan","askeri","konu-askeri","konu-hanedan"],
   d:"Kutsal İttifak'ın parçası olarak İspanyol kuvvetleri yakındaki Prato'yu acımasızca yağmalayınca Floransa direnmeden teslim oldu; Medici hanedanı on sekiz yıllık aradan sonra İspanyol süngüsünün gölgesinde şehre geri döndü.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı" },
+  kaynak:"Dizionario Biografico degli Italiani, \"Medici, Giuliano de'\", Treccani https://www.treccani.it/enciclopedia/giuliano-de-medici_(Dizionario-Biografico)/ ; DBI \"Leone X\" https://www.treccani.it/enciclopedia/papa-leone-x_(Dizionario-Biografico)/ — okunan: 1512-09-01" },
 
 { devlet:"floransa", t:"1513-01-01", b:"Machiavelli'nin 'Prens'i yazması", tur:"felsefe", onem:4, dunya:3, kapsam:"ic", yer_id:"Floransa",
   etiket:["floransa","felsefe","kultur","konu-din","konu-kultur"],
   d:"Medicilerin dönüşüyle görevinden atılan diplomat Niccolò Machiavelli, kırsaldaki sürgününde İtalyan Savaşları'nın kaotik siyasetini gözlemleyerek \"Il Principe\"yi kaleme aldı; eser (1532'de ölümünden sonra basılacak) siyaset felsefesinde ahlâkı iktidarın gerçekliğinden ayıran modern yaklaşımın kurucu metinlerinden biri sayılır.",
-  kaynak:"bulunamadı — yazım yılı standart akademik konsensüs, yayın 1532; ikincil doğrulama yapılmadı" },
+  kaynak:"Treccani, \"Machiavelli, Niccolo\" https://www.treccani.it/enciclopedia/niccolo-machiavelli/ — okunan: 1513 [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
 { devlet:"floransa", t:"1527-05-16", b:"Medicilerin ikinci kez kovulması — cumhuriyetin geri gelişi", tur:"bolunme", onem:4, dunya:2, kapsam:"ic", yer_id:"Floransa",
   etiket:["floransa","kriz","hanedan","konu-siyasi","konu-hanedan"],
   d:"Roma'nın Yağmalanması haberi Floransa'ya ulaşınca (Medici Papa VII. Clement'in başına gelen felaket, ailenin şehirdeki itibarını da sarstı) halk yeniden ayaklanıp Medicileri kovdu ve cumhuriyeti yeniden ilan etti; bu son cumhuriyet deneyi üç yıl sürecekti.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı" },
+  kaynak:"Dizionario Biografico degli Italiani, \"Capponi, Niccolo\", Treccani https://www.treccani.it/enciclopedia/niccolo-capponi_(Dizionario-Biografico)/ — okunan: 1527-05-17 [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
 { devlet:"floransa", t:"1530-08-12", b:"İmparator kuşatmasıyla cumhuriyetin düşmesi", tur:"kusatma", onem:5, dunya:2, kapsam:"dis", yer_id:"Floransa",
   etiket:["floransa","askeri","kriz","konu-askeri","konu-siyasi"],
@@ -720,7 +720,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"toskana", t:"1610-03-13", b:"Galileo'nun 'Sidereus Nuncius'unun yayımlanması", tur:"bilim", onem:4, dunya:4, kapsam:"ic", yer_id:"Floransa",
   etiket:["floransa","bilim","kultur","konu-bilim","konu-kultur"],
   d:"Padova'da teleskopla yaptığı gözlemleri (Jüpiter'in dört uydusu, Ay'ın engebeli yüzeyi) yayımlayan Galileo, kısa süre sonra Toskana Büyük Dükü'nün baş matematikçisi ve filozofu unvanıyla Floransa'ya döndü. Medici sarayının himayesi, gözlemsel astronominin kilise doktrinine meydan okumasının kurumsal zeminini oluşturdu.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI (yayın tarihi standart akademik konsensüs, Mart 1610); ikincil doğrulama yapılmadı" },
+  kaynak:"Dizionario Biografico degli Italiani, \"Galilei, Galileo\", Treccani https://www.treccani.it/enciclopedia/galileo-galilei_(Dizionario-Biografico)/ ; Enciclopedia Italiana https://www.treccani.it/enciclopedia/galileo-galilei_(Enciclopedia-Italiana)/ — okunan: 1610-03 [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
 { devlet:"toskana", t:"1737-07-09", b:"Medici hanedanının sona ermesi", tur:"bolunme", onem:5, dunya:2, kapsam:"ic", yer_id:"Floransa",
   etiket:["floransa","toskana","hanedan","konu-siyasi","konu-hanedan"],
@@ -730,12 +730,12 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"toskana", t:"1786-11-30", b:"Toskana'nın ölüm cezasını kaldıran ilk Avrupa devleti olması", tur:"kanun", onem:4, dunya:4, kapsam:"ic", yer_id:"Floransa",
   etiket:["floransa","toskana","hukuk","reform","konu-islahat","konu-hukuk"],
   d:"Büyük Dük Pietro Leopoldo (sonradan İmparator II. Leopold), Cesare Beccaria'nın \"Suçlar ve Cezalar Hakkında\" eserinden etkilenerek yeni ceza kanununda idam cezasını ve işkenceyi kaldırdı; Toskana böylece modern tarihte ölüm cezasını resmen ilga eden ilk devlet oldu — Avrupa hukuk tarihinde bir dönüm noktasıdır.",
-  kaynak:"bulunamadı — standart akademik konsensüs (Beccaria etkisi ve Toskana reformu yaygın kabul görür); birincil metin OKUNMADI" },
+  kaynak:"Dizionario Biografico degli Italiani, \"Pietro Leopoldo d'Asburgo-Lorena\", Treccani https://www.treccani.it/enciclopedia/pietro-leopoldo-d-asburgo-lorena-granduca-di-toscana-poi-imperatore-del-sacro-romano-impero-come-leopoldo-ii_(Dizionario-Biografico)/ — okunan: 1786-11-30" },
 
 { devlet:"toskana", t:"1799-03-25", b:"Fransız işgali — Etruria Krallığı'nın kurulması", tur:"isgal", onem:3, dunya:2, kapsam:"dis", yer_id:"Floransa",
   etiket:["floransa","toskana","isgal","konu-askeri"],
   d:"Fransız Devrim kuvvetleri Toskana'yı işgal edip Habsburg-Lorraine büyük dükünü kovdu, yerine kısa ömürlü bir kukla Etruria Krallığı kurdu; düzen birkaç yıl içinde doğrudan Fransız ilhakına dönüşecekti.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı" },
+  kaynak:"Enciclopedia Italiana, \"Toscana\", Treccani https://www.treccani.it/enciclopedia/toscana_(Enciclopedia-Italiana)/ ; https://www.treccani.it/enciclopedia/toscana/ — okunan: 1799-03 [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
 { devlet:"toskana", t:"1814-09-01", b:"Habsburg-Lorraine restorasyonu", tur:"kurulus", onem:3, dunya:1, kapsam:"dis", yer_id:"Floransa",
   etiket:["floransa","toskana","diplomasi","konu-siyasi","konu-diplomasi"],
@@ -755,7 +755,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"italya", t:"1865-02-03", b:"Floransa'nın İtalya Krallığı'nın geçici başkenti olması", tur:"idari", onem:3, dunya:2, kapsam:"ic", yer_id:"Floransa",
   etiket:["floransa","idari","konu-idari"],
   d:"Napolyon III'ün Roma'daki Fransız garnizonunu koruma şartıyla imzalattığı Eylül Sözleşmesi uyarınca, yeni İtalya Krallığı'nın başkenti Torino'dan Floransa'ya taşındı; Floransa 1871'de Roma'nın alınmasına kadar altı yıl boyunca ülkenin başkenti oldu.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı" },
+  kaynak:"Enciclopedia Italiana, \"Parlamento\" https://www.treccani.it/enciclopedia/parlamento_(Enciclopedia-Italiana)/ ; Treccani \"Firenze\" https://www.treccani.it/enciclopedia/firenze/ ; DBI \"Poggi, Giuseppe\" https://www.treccani.it/enciclopedia/giuseppe-poggi_(Dizionario-Biografico)/ — okunan: 1865 [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
 // ══════════════════════════════════════════════════════════════════
 // VI. SIENA CUMHURİYETİ VE ESTE DEVLETİ (FERRARA/MODENA) — küçük devletler
@@ -769,7 +769,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"siena", t:"1348-01-01", b:"Kara Ölüm'ün Siena'yı vurması — katedral genişletme projesinin terki", tur:"salgin", onem:4, dunya:2, kapsam:"ic", yer_id:"",
   etiket:["siena","kriz","mimari","konu-siyasi","konu-imar","afet","afet-salgin"],
   d:"Veba, Siena nüfusunun büyük bir bölümünü öldürdü; şehrin o dönemde Hristiyanlığın en büyük katedrali olmayı hedefleyen devasa genişletme projesi (bugün yalnız yarım kalan duvarlarıyla görülür) işçi ve kaynak kıtlığı yüzünden terk edildi. Salgın öncesi zenginliğinin zirvesindeki cumhuriyet, bu tarihten sonra bir daha eski gücüne kavuşamadı.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI, standart akademik konsensüs", yer_id:"Siena" },
+  kaynak:"Treccani \"Siena\" https://www.treccani.it/enciclopedia/siena/ ; Enciclopedia Italiana \"Siena\" https://www.treccani.it/enciclopedia/siena_(Enciclopedia-Italiana)/ — okunan: 1348 [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]", yer_id:"Siena" },
 
 { devlet:"siena", t:"1555-04-17", b:"Siena'nın Floransa-İspanyol kuvvetlerine teslimi", tur:"son", onem:5, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["siena","askeri","son","konu-askeri","konu-siyasi"],
@@ -813,7 +813,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"savoya", t:"1563-01-01", b:"Başkentin Chambéry'den Torino'ya taşınması", tur:"idari", onem:3, dunya:1, kapsam:"ic", yer_id:"Torino",
   etiket:["piyemonte","savoya","idari","konu-idari"],
   d:"II. Emanuele Filiberto, hanedanın Alp'in Fransa tarafındaki geleneksel başkenti Chambéry'den, İtalyan tarafındaki Torino'ya taşınmasına karar verdi; bu, Savoya hanedanının ağırlık merkezinin giderek İtalya'ya kaymasının simgesel başlangıcıydı.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI, standart akademik konsensüs" },
+  kaynak:"Enciclopedia Italiana, \"Torino\", Treccani https://www.treccani.it/enciclopedia/torino_(Enciclopedia-Italiana)/ ; Treccani \"Torino\" https://www.treccani.it/enciclopedia/torino/ — okunan: 1563-02-07 [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
 { devletler:["savoya","sardinya-piyemonte"], t:"1720-08-02", b:"Sardinya Krallığı unvanının alınması", tur:"kurulus", onem:5, dunya:3, kapsam:"dis", yer_id:"Torino",
   etiket:["piyemonte","savoya","hanedan","kurulus","konu-siyasi","konu-hanedan"],
@@ -853,7 +853,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { devlet:"sardinya-piyemonte", t:"1852-11-04", b:"Cavour'un başbakan olması", tur:"siyaset", onem:5, dunya:2, kapsam:"ic", yer_id:"Torino",
   etiket:["piyemonte","siyaset","diplomasi","konu-siyasi","konu-diplomasi"],
   d:"Camillo Benso di Cavour, Piyemonte hükümetinin başına geçti; ekonomik modernleşme ve büyük güçlerle dikkatli ittifaklar kurma stratejisiyle, İtalyan birleşmesini askerî değil diplomatik bir proje hâline getirecek adamdı. Sonraki dokuz yıl, esasen onun siyasetinin tarihidir.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı" },
+  kaynak:"Enciclopedia Italiana, \"Cavour\", Treccani https://www.treccani.it/enciclopedia/cavour-camillo-benso-conte-di_(Enciclopedia-Italiana)/ — okunan: 1852-11-04" },
 
 { devlet:"sardinya-piyemonte", t:"1855-01-10", b:"Kırım Savaşı'na katılım kararı", tur:"diplomasi", onem:4, dunya:3, kapsam:"dis", yer_id:"Torino",
   etiket:["piyemonte","diplomasi","askeri","konu-askeri","konu-diplomasi"],

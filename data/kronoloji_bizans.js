@@ -114,13 +114,13 @@ window.KRONOLOJI_BIZANS = [
   onem:5, dunya:2, kapsam:"ic", etiket:["siyaset","konu-siyasi"],
   yer_id:"İstanbul",
   d:"Masraflarını kısmak isteyen II. Andronikos savaş filosunu büyük ölçüde dağıttı ve deniz güvenliğini Cenevizlilere havale etti. Bizans tarihyazımında bu karar, imparatorluğun kendi denizlerinde bir daha söz sahibi olamamasının başlangıcı sayılır ve çöküşün en sık gösterilen tekil sebeplerindendir.",
-  kaynak:"el-kitabi" },
+  kaynak:"Vasiliev, A. A., History of the Byzantine Empire 324-1453, Univ. of Wisconsin Press 1952 (archive.org/details/vasiliev-1952-hbe, djvu tam metin), s. 681 (Political and Social Conditions) — okunan:  [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
 { odak_yer:["İznik","Bursa","Alaşehir"], t:"1290-01-01", b:"Anadolu sınırı çözüldü — akritai düzeninin sonu", tur:"toprak-kayip",
   onem:5, dunya:2, kapsam:"ic", etiket:["toprak-kayip","konu-askeri"],
   yer_id:"", kapsam_genis:true,
   d:"Sınır boylarını tutan asker-köylü (akritai) düzeninin vergi muafiyetleri kaldırılınca savunma hattı dağıldı ve Türkmen beylikleri Batı Anadolu'ya serbestçe yayıldı. Bizans'ın Anadolu'yu kaybetmesi askerî bir yenilgiyle değil, bu idarî çözülmeyle başladı.",
-  kaynak:"el-kitabi" },
+  kaynak:"Ostrogorsky, History of the Byzantine State (Hussey trans., 1969), \"Decline and Fall of the Byzantine Empire (1282-1453)\" bolumu (archive.org kupdf.net_george-ostrogorsky-history-of-the-byzantine-state); Vasiliev Vasiliev, A. A., History of the Byzantine Empire 324-1453, Univ. of Wisconsin Press 1952 (archive.org/details/vasiliev-1952-hbe, djvu tam metin) — okunan: 1300 [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
 { t:"1296-01-01", b:"Venedik-Ceneviz savaşı Boğaz'a taşındı, Galata yakıldı", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","konu-askeri"],
@@ -245,7 +245,7 @@ window.KRONOLOJI_BIZANS = [
   onem:4, dunya:2, kapsam:"dis", etiket:["savas","siyaset","konu-askeri","konu-siyasi","konu-ekonomi"],
   yer_id:"İstanbul",
   d:"Boğaz gümrüğünün neredeyse tamamını toplayan Galata kolonisine karşı girişilen denizcilik hamlesi yenilgiyle bitti. Bizans kaynaklarına göre Galata yılda İstanbul'un yedi katı gümrük geliri topluyordu: imparatorluk kendi boğazında kiracıydı.",
-  kaynak:"el-kitabi" },
+  kaynak:"Vasiliev, A. A., History of the Byzantine Empire 324-1453, Univ. of Wisconsin Press 1952 (archive.org/details/vasiliev-1952-hbe, djvu tam metin), Cantacuzene donemi, \"Genoa, the Black Death of 1348, and the Venetian-Genoese War\" bolumu — okunan: 1348 [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
 { t:"1351-01-01", b:"Blakhernai Sinodu — Palamas'ın öğretisi resmî akîde oldu", tur:"siyaset",
   onem:4, dunya:2, kapsam:"ic", etiket:["siyaset","kultur","konu-siyasi","konu-kultur"],
@@ -409,7 +409,7 @@ window.KRONOLOJI_BIZANS = [
   onem:3, dunya:2, kapsam:"dis", etiket:["diplomasi","konu-diplomasi"],
   yer_id:"Londra",
   d:"İmparator Noel'i IV. Henry'nin misafiri olarak Londra'da geçirdi; bir Doğu Roma imparatorunun İngiltere'ye gelişi ilk ve son kez oldu. İngiliz kronikçileri onun ağırbaşlılığını ve halkının hâline duydukları şaşkınlığı kaydettiler, ama toplanan yardım sembolik kaldı.",
-  kaynak:"el-kitabi" },
+  kaynak:"Vasiliev, A. A., History of the Byzantine Empire 324-1453, Univ. of Wisconsin Press 1952 (archive.org/details/vasiliev-1952-hbe, djvu tam metin), s. ~633-634 Manuel II seyahati (Schlumberger, Rev. des Deux Mondes 1915 ve Vasiliev 1912 makalesine atif) — okunan: 1399-1402 [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
 { t:"1402-07-28", b:"Ankara Savaşı — Bizans'a yarım asır ömür", tur:"savas",
   onem:5, dunya:4, kapsam:"dis", etiket:["savas","konu-askeri"],
@@ -428,7 +428,7 @@ window.KRONOLOJI_BIZANS = [
   onem:4, dunya:1, kapsam:"ic", etiket:["siyaset","kultur","konu-askeri","konu-siyasi","konu-kultur"],
   yer_id:"",
   d:"Despot Theodoros idaresinde Mora, imparatorluğun en canlı parçası hâline geldi ve Mistra bir düşünce merkezine dönüştü. Bizans'ın son kültürel parlaması başkentte değil burada yaşandı.",
-  kaynak:"el-kitabi" },
+  kaynak:"Vasiliev, A. A., History of the Byzantine Empire 324-1453, Univ. of Wisconsin Press 1952 (archive.org/details/vasiliev-1952-hbe, djvu tam metin), Morea/Mistra bolumu (\"The situation in the Peloponnesus\") — okunan:  [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
 { t:"1411-01-01", b:"Musa Çelebi İstanbul'u kuşattı", tur:"savas",
   onem:3, dunya:1, kapsam:"dis", etiket:["savas","konu-askeri"],

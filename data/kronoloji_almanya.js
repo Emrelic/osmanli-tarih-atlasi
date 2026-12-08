@@ -114,7 +114,7 @@ window.KRONOLOJI_ALMANYA = [
 { t:"1460-04-04", devlet:"almanya", b:"Basel Üniversitesi'nin kurulması", tur:"bilim", onem:2, dunya:1, kapsam:"ic", yer_id:"Basel",
   etiket:["bilim","kutsal-roma","konu-bilim","konu-egitim"],
   d:"Papa II. Pius'un (Basel Konsili'nde bulunmuş hümanist Enea Silvio Piccolomini) bullasıyla kurulan Basel Üniversitesi, hümanizmin Alman dünyasındaki en önemli merkezlerinden biri oldu. Basel bu tarihte Kutsal Roma İmparatorluğu'nun bir şehridir; 1501'de İsviçre Konfederasyonu'na katıldı.",
-  kaynak:"bulunamadı — kuruluş yılı 1460 genel akademik kabul, gün DOĞRULANMADI" },
+  kaynak:"Josef Stöcklin, Johann VI. von Venningen, Bischof von Basel (Basel 1902), https://archive.org/details/IA41541112_0143 (tam metin okundu) — okunan: 1460-04-04" },
 
 { t:"1474-02-28", devlet:"hansa", b:"Utrecht Barışı — Hansa'nın İngiltere'yle ticarî imtiyazları", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["ekonomi","diplomasi","hansa","konu-diplomasi","konu-ekonomi"],
@@ -681,7 +681,7 @@ window.KRONOLOJI_ALMANYA = [
 { t:"1915-11-25", devlet:"almanya", b:"Einstein'ın genel görelilik alan denklemlerini sunması", tur:"bilim", onem:5, dunya:4, kapsam:"ic", yer_id:"Berlin",
   etiket:["bilim","alman-imparatorlugu","konu-bilim"],
   d:"1914'te Prusya Bilimler Akademisi'ne üye olarak Berlin'e yerleşen Albert Einstein, genel görelilik kuramının nihai alan denklemlerini akademiye sundu. Kuram, kütleçekimini uzay-zamanın eğriliği olarak yeniden tanımlayarak Newton fiziğinden bu yana en köklü kavramsal dönüşümü gerçekleştirdi.",
-  kaynak:"bulunamadı — Einstein'ın 25 Kasım 1915 sunumu bilim tarihinde standart kabuldür, akademik eserde müstakil doğrulanmadı" },
+  kaynak:"Abraham Pais, 'Subtle is the Lord' (Oxford 1982), https://archive.org/details/subtleislordscie0000pais ; John Stachel, Einstein from B to Z (2002), https://archive.org/details/einsteinfrombtoz0000stac (FTS parçaları) — okunan: 1915-11-25" },
 
 { t:"1917-04-06", devlet:"almanya", b:"ABD'nin Almanya'ya savaş ilanı", tur:"savas", onem:5, dunya:5, kapsam:"dis", yer_id:"",
   etiket:["askeri","siyaset","alman-imparatorlugu","konu-askeri","konu-siyasi"],
@@ -768,7 +768,7 @@ window.KRONOLOJI_ALMANYA = [
 { t:"1806-01-01", devlet:"wurttemberg", b:"Württemberg'in krallığa yükseltilmesi", tur:"kurulus", onem:5, dunya:2, kapsam:"ic", yer_id:"Stuttgart",
   etiket:["hanedan","siyaset","wurttemberg","konu-siyasi","konu-hanedan"],
   d:"Napolyon'un Pressburg Antlaşması'yla tanıdığı hakla Württemberg Dükü III. Friedrich, kendini Kral I. Friedrich ilan etti. Bavyera ile birlikte Napolyon'un Ren Konfederasyonu'nun (Rheinbund) iki en büyük üyesi olan Württemberg Krallığı, 1918'e kadar ayrı bir monarşi olarak sürdü.",
-  kaynak:"bulunamadı — Württemberg krallığının 1806 ilanı standart akademik anlatı, gün DOĞRULANMADI" },
+  kaynak:"Riecke, Beiträge zur Staats- und Verfassungsgeschichte (1879), https://archive.org/details/riecke_Beitraege_zur_staats_und_verfassungsgeschichte (tam metin okundu); Uebersicht der Weltgeschichte (1873) bsb 11159095 — okunan: 1806-01-01" },
 
 { t:"1818-08-22", devlet:"baden", b:"Baden Anayasası — dönemin en liberal metinlerinden biri", tur:"anayasa", onem:4, dunya:1, kapsam:"ic", yer_id:"",
   etiket:["idari","siyaset","baden","islahat","konu-siyasi","konu-idari","konu-islahat","konu-hukuk"],

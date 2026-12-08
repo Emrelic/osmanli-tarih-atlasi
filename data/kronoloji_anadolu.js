@@ -1100,7 +1100,7 @@ window.KRONOLOJI_ANADOLU = [
   onem:4, dunya:3, kapsam:"ic", etiket:["hukumdar", "Amid", "Nasireddin Mahmud", "konu-hanedan"],
   yer_id:"Diyarbakır",
   d:"Kutbüddin II. Sökmen'in ardından Hasankeyf-Âmid Artuklu tahtına Nâsırüddin Melik Sâlih Mahmud geçti. 1222'ye kadar sürecek saltanatı, imar faaliyetleri ve El-Cezerî'nin baş mühendis olarak sarayında çalıştığı dönemle tanınır.",
-  kaynak:"bulunamadı — TDV'de Nasireddin Mahmud için müstakil madde yok; dayanak: İ.Ü. Art-Sanat Dergisi hakemli makalesi (Diyarbakır Artuklu Sultanı Nâsırüddin Melik Sâlih Mahmud, 1200-1222)" },
+  kaynak:"TDV İslâm Ansiklopedisi, 'Artuklular' (https://islamansiklopedisi.org.tr/artuklular, okundu); Marsden's Numismata Orientalia Illustrata (Baker); Moneta Imperii Romani-Byzantini (2009, sikke kataloğu) — okunan: 1200 (yıl; AH 597-619 / 1200-1222) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
 { taraflar:["artuklu"], t:"1202-01-01", b:"El-Melikü'l-Eşref'in kuşatmasıyla Mardin Eyyûbî hâkimiyetini tanıdı", tur:"vassal",
   onem:4, dunya:2, kapsam:"dis", etiket:["vassal", "Mardin", "Eyyubi", "konu-siyasi"],
@@ -1124,7 +1124,7 @@ window.KRONOLOJI_ANADOLU = [
   onem:3, dunya:2, kapsam:"ic", etiket:["mimari","burc","Diyarbakir","Nasireddin Mahmud","imar","konu-imar"],
   yer_id:"Diyarbakır",
   d:"Nâsırüddin Mahmud döneminde (1200-1222) Âmid surlarının güçlendirilmesi kapsamında Yedi Kardeş Burcu 1208-1209 yıllarında inşa edildi. Aynı dönemde Devegeçidi Köprüsü de hükümdarın imar programının bir parçası olarak yapıldı.",
-  kaynak:"bulunamadı — TDV'de müstakil madde yok; dayanak: İ.Ü. Art-Sanat Dergisi hakemli makalesi (Diyarbakır Artuklu Sultanı Nâsırüddin Melik Sâlih Mahmud, 1200-1222)" },
+  kaynak:"Gönül Öney, Anadolu Selçuklu Mimari Süslemesi ve El Sanatları (archive.org/details/anadolu-selcuklu-mimari-suslemesi-ve-el-sanatlari-gonul-oney, FTS parçası); Yaşar Çoruhlu, Türk Sanatında Hayvan Sembolizmi; TDV 'Artuklular' (Yedi Kardeş burcu Artuklu yapısı) — okunan: 1208-1209 [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
 { taraflar:["artuklu"], t:"1222-01-01", b:"Melik Mesud Hasankeyf-Âmid tahtına çıktı", tur:"hukumdar",
   onem:2, dunya:1, kapsam:"ic", etiket:["hukumdar", "Hasankeyf", "Mesud", "konu-hanedan"],
