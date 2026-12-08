@@ -78,3 +78,11 @@
 - Roma KAPIYA HAZIR: origin/roma-bagla-1208-b @7022e4e57 (atıf gösterimi LAB'da doğrulandı 94f09d52c'de; sonraki fark yalnız "bulunamadı" altyazısı, tarayıcıda yeniden bakılmadı). paketle/damga koşmadı; EMRELIC'te denetle 1 (3b + Değişmez 8 ölçülemedi): kapıda ihlal çıkarsa GEÇİRME.
 - Sıra: Balkan umit-balkan-duzeltme-1208 @10a461e67 -> 8 dil umit-dil-ac-1208 @01326e0b4 (Emre'nin doğrudan onayı) -> Roma.
 - KASA'daki #175 (62d928) ve #186 (96355b) post-it'leri HAVVA'ya devredilecek (Emre emri); KASA'da post-it oturumu açılmaz.
+
+## DEVAM NOTU (9 Aralık 02:52, MACAIR 8.75; bağlam %77) — sıkıştırma/yeni oturum buradan sürer
+- Emre'nin gece yetkisi: "sabaha kadar ... kararları sen ver ... 30 dakikada bir kendine soru sor". Silme yok; hassas tarih metni onaysız yayınlanmaz; peer'e onay aklatılmaz.
+- Takip: scratchpad bekle30.sh arka planda (dolgu, takas, main) + get_usage; %96'da herkese DUR.
+- Durum: main 55d3e97ce (Balkan indi). 8 dil kapısı KASA'da bellek yüzünden kesildi, KASA Emre'den "yeniden başlat" bekliyor. Sonra guven-paketi-1209 @b410480e1 (Roma içinde). Pencere ~15:00.
+- Dolgu 02:50 dilim 155/236; bitince çıkış kodu zaman.txt; 0 ise KOSU-YAYIN.md inişi (kosu-inis-1206 worktree'sine önce bak).
+- UMIT künye kaynak (en çok 9 parti) sürüyor; LAB çelişki listesini bağımsız doğruluyor; EMRELIC bekliyor; HAVVA oturumu requires_action (Emre ekranına bakmalı).
+- Sabah Emre'ye: KASA onayı · HAVVA ekranı · #175/#186/#193 sahipsiz bırak · tam ekran penceresi · hassas madde 6 sorusu (lab-hassas-madde-1209) · LAB/UMIT sonuçlarının veriye işlenmesi.
