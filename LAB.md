@@ -11,6 +11,8 @@
 - ROMA DENETİMİ bitti: origin/lab-roma-denetim-1208 38282214d, denetim/ROMA-DENETIM-1208.md (17 bulgu; 64 örnek: 44 teyit/13 kısmi/2 çelişki/5 açılamadı/0 uydurma). Araç: arac/roma_cek.py + arac/roma_denetle.mjs.
 - Parti 3 (4b0365cb1): Hexamilion 1446-12-10 TDV Murad II ile ÇÖZÜLDÜ; Bizans/1204 parçaları künye kronolojisinde 32 kaynaksız maddeye öneri (kaynak_oneri_A/B.md).
 
+- KÜNYE KAYNAK (TDV verimli): parti C beylikler 42 + D Selçuklu/Memlük/Akkoyunlu/Safevî vb. 51 → 9c66fff29 (lab-roma-denetim-1208). 11 gün teyit, 61 yıl, 12 çelişki, 9 bulunamadı. Alıntılar WebFetch özetinden. Verim düşük → durduruldu; öneri: curl+grep betikli ham TDV okuması.
+
 ## Yarım (neden, nerede)
 - Eski worktree silme (lab-yazilim-denetim-1130, sehir-afrika-1116, scratchpad/deneme, C:/atlas-tahta) + stash drop:
   otomatik izin sınıflandırıcısı REDDETTİ. Hepsi yedekli; Emre elle yapmalı ya da izin vermeli.
