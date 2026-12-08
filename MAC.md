@@ -51,5 +51,13 @@
 - Çeviri: BAŞLATILMAZ (Emre öncelik sırası). Diller 29/29 üç türde eksiksiz (main 94371e823).
 - Düzeltilecek: arac/dolgu.py işçi yenileme ölçütü (RSS macOS'ta yanıltıyor). BORÇ satırları BORC-DEFTERI'ye işlenmedi.
 
+## 23:10 — Emre'nin yeni kararları
+- Aday dillerde öncelik: Macarca, Rumence, İbranice (çeviri zamanı gelince; şimdi başlatılmadı).
+- 8 gizli dil: betik taramasından sonra açılsın -> UMIT'e verildi (umit-dil-ac-1208, KASA kapısı).
+- Post-it sahiplendirme: UMIT sorumlu (#210/212/213 hariç, karar bekliyor).
+- LAB: beş şapkalı (tasarımcı, akademisyen, mühendis, site tasarımcısı, tarihçi) tam site eleştirisi, bütün menü/ayar/
+  fonksiyon denemesi; dal lab-site-elestiri-1208. Rapor gelince Emre'ye sade özet + yol haritası.
+- Genel koordinatörlük "MACAIR 8.75 ARALIK"a geçiyor.
+
 ## Bütçe
 - 21:46 haftalık %62; tavan %96; sıfırlama Perşembe 00:00.
