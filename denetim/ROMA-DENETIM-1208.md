@@ -38,4 +38,42 @@ kişisel/eğitim siteleri. "Tek dayanak" olup olmadıkları parti 2'de örneklem
 Melik Hâfız, Petru Aron, 1203 ↔ 1204 Haçlı, Trabzon 1340 ↔ Bizans 1341). Bu 9 aday tabloya alınmadı.
 
 ## Parti 2 — örneklemle kaynak/gün doğrulaması
-(alt ajanlar sürüyor; sonuçlar `denetim/ROMA-DENETIM-1208/ornek_R1-R3.md`, `ornek_R4-R5.md`)
+
+İki Sonnet alt ajan çalıştı. Örneklem deterministik: her dosyadan 1., orta ve son kayıt, artı tam
+gün taşıyan bir kayıt. Ayrıntı ve alıntılar `ornek_R1-R3.md` ve `ornek_R4-R5.md` dosyalarında.
+
+| Küme | Örnek | TEYİT | KISMİ | ÇELİŞKİ | AÇILAMADI | YASAK/ZAYIF | UYDURMA |
+|---|---|---|---|---|---|---|---|
+| R1–R3 | 31 | 21 | 7 | 2 | 1 | 0 | 0 |
+| R4–R5 | 33 | 23 | 6 | 0 | 4 | 0 | 0 |
+| **Toplam** | **64** | **44 (%69)** | **13** | **2** | **5** | **0** | **0** |
+
+**Genel hüküm:** uydurma şüphesi ve yasak kaynak örneklemde çıkmadı. MÖ astronomik yıllar R1a ve
+R1b'nin tamamında doğru. Sorunlar şu dört kümede toplanıyor: mükerrerlik, iç tutarsızlık, tek
+kaynağa dayanan günler, birleştirme şeması.
+
+| # | Bulgu | Etki | Düzeltme | Dal |
+|---|---|---|---|---|
+| 9 | **`diocletianus` iki dosyada, ölüm yılları farklı.** R1a'da donem 245-313, f/t alanı yok. R2a'da `t:"311"`. Livius.org 3 Aralık 313 diyor. R2a çelişkiyi kendi notunda beyan edip 311'i korumuş. Birleşince `kisiler.js`te kimlik çakışır | yüksek | küçük: tek kayıt kalsın, ölüm yılı kaynakla seçilsin | R1a/R2a |
+| 10 | **Akroinon savaşı iki dalda iki yıl:** r3b'de 740 (TDV), R3-savas'ta 739 (Bury). Kronoloji ile savaş kartı birbirini doğrulamıyor. TDV esas kuralıyla 740 | orta | küçük | R3-b/R3-savas |
+| 11 | **Hieria konsili r3b'de 753.** Dayanak Bury 1889; güncel literatür 754 diyor (ikinci akademik kaynak okunmadı). Kayıt çelişkiyi beyan etmiş | orta | küçük: ikinci akademik kaynak bulunmalı | R3-b |
+| 12 | **Dyrrhachion 1081-10-18:** tek dayanak Anna Komnene (Dawes). Kendi notu 18 mi 19 mu olduğunu ayıramıyor. Kardeş dosya r4a ise "Anna Komnene OKUNMADI; dayanak değil" diyor. Aynı dal ailesinde iki ayrı kural uygulanmış | orta | küçük | R4-savas |
+| 13 | **Hexamilion 1446-12-10:** TDV «Gördüs» Kasım, TDV «Mora» Aralık diyor; TDV kendi içinde çelişiyor. 10. gün okunan hiçbir kaynakta yok, "gün komşudan" ile alınmış | orta | **Emre kararı** | R5 |
+| 14 | **Başlıkta kaynaksız ek iddia:** Mora 1444 "Atina dükü haraca bağlandı" atıf yapılan TDV maddelerinde yok. Mora 1380 başlığındaki "yerine kardeşi Matthaios geçti" TDV'de yok; ic_not bunu itiraf ediyor ama başlık beyansız | orta | küçük | R5 |
+| 15 | Zoe kaydı: "IX. Konstantinos 1054'e kadar yaşadı". Literatür 1055 diyor; dayanak Finlay (19. yy) | düşük | küçük | R3-kisi |
+| 16 | Kaçmış çift teyit: R4 Miryokefalon ic_not'u günün "yalnız II. Kılıçarslan'da" geçtiğini söylüyor. TDV «Bizans» da 17 Eylül 1176'yı veriyor | düşük (iyileştirme) | küçük | R4-savas |
+| 17 | Alt ajanın id önerisi (doğrulandı: bu id'ler künyede var): `ostrogot` → `dogu-got`, `Vizigotlar` → `vizigot`, `Vandallar` → `vandal`. `hun` ve `italya-krallik` için karşılık bulunmadı. Uyarı: `vizigot` künyesi 418'de başlıyor; Alaric I (öl. 410) künyenin ömrü dışında kalıyor | — | küçük | R2a/R3-a |
+
+**Ölçülemeyen:**
+- 5 kayıt açılamadı: Trabzon 1341-07-17 ve 1341-07-04 (EHW iki kez ECONNREFUSED), Atina 1307-05-11 (Treccani yalnız yönlendirme sayfası verdi, kayıtta URL yok), Dyrrhachion, bir R1–R3 kaydı.
+- Livius.org'da Cannae, Cicero, Scipio, Odoacer ve Theoderic sayfaları 404 verdi. Bu kayıtların kaynak bağlantıları ölü olabilir.
+- Okunmayan eserler: Bury 1889/1912, CAH, OCD, PLRE, Finlay, Miller 1908/1921, Gardner.
+- WebFetch sayfayı özetleyerek getirir; alıntılar tam sayfa okuması değildir.
+- Örneklem %14'tür (64/448). Kalan kayıtlar için oran tahmindir.
+
+## Önerim (birleştirmeyi yapacak olana)
+1. Bulgu 1, 2 ve 9'daki mükerrerleri birleştirmeden önce temizleyin. Yapılmazsa haritada ve kronolojide çift kayıt çıkar.
+2. r3c'deki 3 haneli 18 tarihi doldurun. Künyede olmayan 5 id'yi düzeltin (öneriler bulgu 17'de).
+3. Ortak şemayı yazın: `devlet` alanı zorunlu, `yer_id` kullanılır, kişi `f`/`t` 4 haneli. Birleştirmede `kimlik` atanır.
+4. Bulgu 5'teki künye ömrü aşımlarını CLAUDE.md "künye aşımı" sınıflandırmasıyla karara bağlayın.
+5. Bulgu 13 Emre'ye gitsin.
