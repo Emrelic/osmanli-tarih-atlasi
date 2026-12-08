@@ -40,6 +40,31 @@ Saat düzeltmesi: önceki sürümlerdeki 21:20 / 21:50 / 23:10 saatleri ölçül
   Yeni çelişkiler: Yermük 634/636 · İstanbul kuşatması 716/717 · III. Leon ölümü 740/741 · Kantakuzenos 1354/1355 ·
   Akroinon iki dosyada farklı (savaş 739, kronoloji TDV 740). Dalga 3 teyit ağırlıklı.
 
+- ROMA programı dalga 3 = TEYİT (bitiş 22:20; 4 Sonnet ajanı, ~705 bin alt ajan tokeni) + LAB denetim düzeltmeleri.
+  Güncel dal uçları (22:20, daldan ölçüldü; her dal tek dosya, 3 haneli yıl 0):
+  | Dal | Commit | Kayıt | Günlü | Yıl |
+  |---|---|---|---|---|
+  | roma-R3-1208-a | 98bbc2047 | 45 | 25 | 20 |
+  | roma-R3-1208-b | 723689222 | 29 | 18 | 11 |
+  | roma-R3-1208-c | 1bf3c1710 | 35 | 13 | 22 |
+  | roma-R4-1208-a | e4a2c85a3 | 10 | 9 | 1 |
+  | roma-R3-1208-kisi | 3be12747d | 15 kart | — | — |
+  | roma-R4-1208-kisi | 5721c24fa | 13 kart (9'unda günlü ölüm) | — | — |
+  | roma-R3-1208-savas | 3bbd6d841 | 12 | 7 | 5 |
+  | roma-R4-1208-savas | 9fa0f798b | 12 | 9 | 3 |
+  LAB bulguları: r3c 4 mükerrer çıktı + 16 tarih 4 haneye (1bf3c1710) · r3a Mısır 619 çıktı, ostrogot→dogu-got (98bbc2047) ·
+  Akroinon iki dosyada 740 · Dyrrhachion iki dosyada 18 Ekim 1081 (tek kaynak, beyanlı) · 1261 savaşı R4'te kaldı.
+  Hakem kararları (ic_not'ta gerekçeli): Henotikon 482 · İtalya 555 · savaşın bitişi 628 · Ayasofya 27 Ara 537 · Akroinon 740 ·
+  Hieria 10 Şub 754 · III. Leon ölümü 18 Haz 741 · Yermük 20 Ağu 636 · 717 kuşatması 15 Ağu 717 · Dazimon 22 Tem 838 ·
+  İznik 1078 (madde ana veride m-004846; 1075 ele geçiriliş, 1078 kuruluş: TDV İznik + Süleyman Şah I + Maynard) ·
+  Vaspurakan 1021 · Kantakuzenos 1354 · Ani 16 Ağu 1064 (TDV Alparslan; atlas doğru).
+  Hakemlik süren: I. Leon ölümü (3 Şub / 18 Oca 474) · Pragmatica Sanctio günü · Iustinianos ölüm günü (11/14 Kas 565) ·
+  Maurikios 27 Kas 602 (tek kaynak) · VI. Konstantinos'un körleştirilmesi · IV. Romanos ölümü 1072/1073 ·
+  I. Aleksios cülûsu 1/8 Nis 1081 · Kantakuzenos günü 4/10 Ara 1354 · Çaka Bey 1095/1097 (TDV 1095 kalır).
+  Ana veri için bulgu (dokunulmadı): m-007680 kaynak satırı Britannica; İtalya 553/554 sınır maddeleri 555 ile sınanmalı.
+  Bağlamaya not: kişi kartlarında şema dışı `ic_not_donem`; "çift teyit" çiftlerinden bazıları Bury+Gibbon ya da ortak
+  birincil kaynaklı (ic_not'ta beyanlı) — LAB gözden geçirsin.
+
 ## Yarım (neden, nerede)
 - Commit'siz dosyalı 34 ağaç var, ama içerik artık yok: üretilmiş `paket_*.js` (bayat paketle çıktısı,
   commit'lenmez) + log/artık. Artıklar (KOSU38-DENETLE, KOSU39-INIS-MESAJ, kosu39-oncelik.ps1, olcum-1128
