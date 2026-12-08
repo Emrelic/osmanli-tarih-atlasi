@@ -62,3 +62,10 @@ gizlilik sayfası) · ~121 MiB silme · A∪dolgu sınır çizgisi ve desen · M
 5. İkinci derece diller
 Çeviri şimdilik başlatılmaz. Bütün dillerin bir tur kontrolü Roma programından sonra, azar azar.
 Roma görsellerinde PD/CC0 + CC BY/BY-SA kabul (yazar + lisans gösterilir).
+
+## KAPI SIRASI (9 Aralık 01:55, MACAIR 8.75) — "hazır" denmeyen indirilmez
+1. HAZIR: umit-balkan-duzeltme-1208 @10a461e67 (kapıda).
+2. Emre'nin KASA ekranındaki doğrudan onayıyla: umit-dil-ac-1208 @01326e0b4.
+3. HAZIR: roma-bagla-1208-b @7022e4e57 (Roma verisi + görseller içinde; atıf LAB'da doğrulandı). Kapıda ihlal çıkarsa geçirme, bildir.
+İNDİRME: umit-balkan-kaynak-1208 (öneri/denetim), lab-roma-denetim-1208 ve lab-site-elestiri-1208 (rapor), roma-R* ve roma-gorsel dalları (bağlama dalında; ayrıca inmez), postit-212/213 ve öteki bekletilenler (koşu inişine kadar).
+Süre: site dosyası değiştiren işler ~15:00'ten önce kapıda olmalı (KASA ölçümü).
