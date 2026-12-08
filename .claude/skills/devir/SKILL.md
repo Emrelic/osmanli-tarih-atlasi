@@ -49,6 +49,23 @@ kişisel veri, başka projenin içeriği yazılmaz.
 5. Onaylanan planı `GENEL.md`ye yaz ve it: aktif makineler, görev tablosu, kapı/birleştirme sırası,
    bekletilenler, süren süreçler, Emre'den beklenenler.
 
+## Bulut oturumu mu, bilgisayar oturumu mu (Emre, 8 Aralık 2026 — KURAL)
+
+Her yeni oturumdan önce koordinatör (genel ya da makine) artı-eksiyi tartıp seçer; gerekçesini
+planda tek satır yazar.
+
+1. **Önce doğruluk:** sonuç bulutta aynı derecede doğru, sağlıklı ve isabetli üretilemeyecekse
+   bilgisayar. Bulutta olmayan ya da kapalı olan gerekiyorsa (üretilmiş dosyalar, tam `denetle`,
+   koşu, `main` kapısı, yerel dosyalar, kapalı web erişimi) bulut seçilmez.
+2. **Sonra tasarruf (en ağır ölçüt):** bulut daha tasarrufluysa, daha yavaş olsa da bulut.
+3. **Hız ve tasarruf eşitse:** bulut, çünkü bilgisayarlarımızı meşgul etmez.
+4. Bulut daha hızlı **ve** tasarrufluysa elbette bulut. Daha pahalıysa yalnız hız farkı gerçekten
+   gerekiyorsa ya da boş makine yoksa; o zaman Emre'ye söyle.
+5. Ölçülmemiş tasarruf/hız "tahmin" diye yazılır. Haftalık token tavanı bulut için de geçerlidir.
+
+Bulut oturumu yazma kipindedir (`claude/<ad>` dalı; `main`e push yok) ve bitişi bildirilmeyebilir:
+sonucu daldan ölç.
+
 ## 3 · Uyandır ve bağla
 1. `uyandir.py durum`, sonra `uyandir <yalnız seçilen adlar>`. Tailscale kapalı, kayıt yok ya da
    ulaşılamıyor: Emre'ye hangi makinede ne yapacağını söyle (o makinede `claude` açıp

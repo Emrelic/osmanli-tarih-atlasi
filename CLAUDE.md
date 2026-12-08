@@ -67,6 +67,11 @@ sabitli; sürüm değişikliği bilinçli yapılır).
   oturuma** uygunsa Emre'yi UYARIR ("bunu bulutta açalım / şu bilgisayarda açalım / yeni oturumda
   açalım"); bulut (claude/* dalları, `KASA-BULUT-DALLARI.md`) kaynak darlığında ve uzun, bağımsız işlerde
   kullanılır.
+- 🔴 **BULUT MU, BİLGİSAYAR MI** (Emre, 8 Aralık 2026): açılacak her oturum için koordinatör artı-eksiyi
+  tartıp karar verir. ① Önce doğruluk: bulut aynı derecede doğru, sağlıklı, isabetli üretemeyecekse
+  bilgisayar. ② Doğruluk tamsa tasarruflu olan: bulut tasarrufluysa daha yavaş olsa da bulut. ③ Hız ve
+  tasarruf eşitse bulut (donanımımızı meşgul etmez). Ölçülmeyen tasarruf/hız "tahmin" diye yazılır.
+  Ayrıntı: `.claude/skills/devir/SKILL.md`.
 - 🔴 **TOKEN EKONOMİSİ VE OTURUM ÖMRÜ** (Emre, 20 Kasım 2026): şişik bağlamlı oturumlar saatlik/yarım
   saatlik tur üstüne tur binmesin; bağlam şiştiyse (uzun yazışma, çok sayıda eski rapor) iş **yeni, temiz
   bir oturumda** başlatılır (devir belgesiyle: durum + açık işler + kuyruk + kurallar). Tekrar eden
