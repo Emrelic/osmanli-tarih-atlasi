@@ -182,7 +182,8 @@ window.KRONOLOJI_BIZANS_R3C = [
   onem:4, dunya:1, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-kisiler","konu-hanedan"],
   yer_id:"İstanbul",
   d:"Konstantinos'un kızı Zoe ile evlenen Romanos, imparatorun ölümünden hemen önce taç giydi ve hükümdar oldu. Hanedanın kadın varisleri artık tahtı eşler aracılığıyla elinde tutuyordu.",
-  kaynak:"L. Garland, «Zoe and Theodora (1028-1042)», De Imperatoribus Romanis, roman-emperors.sites.luc.edu/zoep.htm — Romanos III Kasım 1028'de taç giydi, VIII. Konstantinos «12 Kasım 1028»de öldü (okundu)" },
+  kaynak:"L. Garland, «Zoe and Theodora (1028-1042)», De Imperatoribus Romanis, roman-emperors.sites.luc.edu/zoep.htm — Romanos III Kasım 1028'de taç giydi, VIII. Konstantinos «12 Kasım 1028»de öldü (okundu) · Cambridge Medieval History IV (1923) — «Constantine tranquilly expired on 11 November 1028»; tablo '1028 (11 Nov.)' (okundu)",
+  ic_not:"HAKEMLİK SÜRÜYOR (1 gün): Garland (DIR, 2006) VIII. Konstantinos'un ölümünü 12 Kasım 1028, CMH IV (1923) 11 Kasım 1028 verir (CMH ayrıca 9 Kasım'da ağır hastalandığını yazar). Finlay (716-1057) ölüm günü vermez (yalnız Zoe-Romanos taç giyme 19 Kasım 1028). Üçüncü/dördüncü bağımsız akademik kaynak okunmadı; eşitlikte kaynakça sırasıyla DIR günü kalır, TDV «Bizans» yalnız yıl verir." },
 
 { t:"1034-04-11", gun:"11 Nisan 1034 (Kutsal Cuma)", b:"III. Romanos hamamda boğuldu; IV. Mikhail tahta çıktı ve Zoe ile evlendi", tur:"hukumdar",
   onem:3, dunya:1, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-kisiler"],
