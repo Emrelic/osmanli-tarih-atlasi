@@ -27,6 +27,19 @@ Saat düzeltmesi: önceki sürümlerdeki 21:20 / 21:50 / 23:10 saatleri ölçül
   Yerleşim bulgusu (yazılmadı): Abydos, Kirşehir, Hasankale atlasta yok.
   Borç: R3a'da 400'ler hâlâ ince (Chrysostomos 404, veba 541-42, Dara 530 vb. bulunamadı); R4a'da kaynaksız silinen 10 başlık.
 
+- ROMA programı dalga 2 (bitiş 21:57; 4 Sonnet ajanı, ~490 bin alt ajan tokeni; yalnız yeni dosya, bağlı değil, denetle koşmadı):
+  | Dal | Commit | Dosya | Kayıt |
+  |---|---|---|---|
+  | roma-R3-1208-kisi | 7e494ac85 | data/kisiler_bizans_r3.js | 15 imparator kartı |
+  | roma-R4-1208-kisi | 597ef14eb | data/kisiler_bizans_r4.js | 13 imparator kartı (gün teyidi yok denecek kadar az) |
+  | roma-R3-1208-savas | d84115bbb | data/savaslar_bizans_r3.js | 12 savaş (4 günlü) |
+  | roma-R4-1208-savas | 9fa0f798b | data/savaslar_bizans_r4.js | 12 savaş (9 günlü) |
+  KASA'ya not: savaş dosyalarında `sonuc` Osmanlı taraf değilse Bizans cephesinden okunur (başlıkta yazılı); R4'te iki
+  kayıt Osmanlı cephesinden. `seri` alanı yok. Haçlı ordusu için devlet id'si yok. Koordinatsız: Daras, Yermük, Akroinon,
+  Taginae, Ad Decimum, Tricamarum, Miryokefalon, Levunion, Sarısu (atlasta yerleşim yok).
+  Yeni çelişkiler: Yermük 634/636 · İstanbul kuşatması 716/717 · III. Leon ölümü 740/741 · Kantakuzenos 1354/1355 ·
+  Akroinon iki dosyada farklı (savaş 739, kronoloji TDV 740). Dalga 3 teyit ağırlıklı.
+
 ## Yarım (neden, nerede)
 - Commit'siz dosyalı 34 ağaç var, ama içerik artık yok: üretilmiş `paket_*.js` (bayat paketle çıktısı,
   commit'lenmez) + log/artık. Artıklar (KOSU38-DENETLE, KOSU39-INIS-MESAJ, kosu39-oncelik.ps1, olcum-1128
