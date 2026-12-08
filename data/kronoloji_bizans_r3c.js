@@ -20,7 +20,7 @@
 // OKUNMADI / ULAŞILAMADI: Britannica (HTTP 403), PBW (bot koruması),
 //  Oxford Dictionary of Byzantium, Treadgold, Ostrogorsky, Skylitzes, Psellos
 //  (metin açılmadı). Günü yalnız Vikipedi/arama özetinde gördüğüm tarihler
-//  (867-09-24 Michael III; 869-10-05→870-02-28 konsil; 917-08-20 Anchialos;
+//  (867-09-24 Michael III; 869-870 konsili maddesi SİLİNDİ; 917-08-20 Anchialos;
 //  941 Rus saldırısı; 1054-07-16 Humbert bulası; 1025-12-15 Basileios II ölümü)
 //  DAYANAK SAYILMADI: ya yıl yazıldı ya madde alınmadı.
 //
@@ -45,13 +45,6 @@ window.KRONOLOJI_BIZANS_R3C = [
   d:"Sarayda ortak imparator ilan edilen Basileios, III. Mikhail'in öldürülmesinin ardından tek hükümdar oldu. Kurduğu hanedan Bizans'ı yaklaşık iki yüzyıl yönetecek ve imparatorluğun en parlak çağını yaşatacaktı.",
   kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «867» (okundu; yalnız yıl)",
   ic_not:"Gün: 24 Eylül 867 yalnız Vikipedi'de görüldü (başka kaynakta 23/24 gecesi); akademik kaynakta okunmadığı için yıl yazıldı." },
-
-{ t:"869-01-01", gun:"(yıl)", b:"İstanbul Konsili (869-870): Photios mahkûm edildi, Ignatios yeniden patrik oldu", tur:"din",
-  onem:4, dunya:2, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-din"],
-  yer_id:"İstanbul",
-  d:"Roma ile uyumu arayan yeni imparator, patrik Photios'u konsille mahkûm ettirip Ignatios'u geri getirdi. Kilise bölünmesinin 1054'ten önceki ilk büyük krizi böylece geçici olarak Roma lehine kapandı.",
-  kaynak:"el-kitabi — okunmadı (konsil yılı arama özetinde görüldü; TDV «Bizans» konsili anmaz)",
-  ic_not:"Açılış/kapanış günleri (5 Ekim 869 – 28 Şubat 870) akademik kaynakta okunmadı; yalnız yıl." },
 
 { t:"886-01-01", gun:"(yıl)", b:"I. Basileios öldü, VI. Leon tahta çıktı", tur:"hukumdar",
   onem:4, dunya:1, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-kisiler","konu-hanedan"],
