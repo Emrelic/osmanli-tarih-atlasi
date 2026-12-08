@@ -2605,7 +2605,9 @@ var harita = new maplibregl.Map({
 harita.on("error", function (e) {
   try {
     var msg = String((e && e.error && e.error.message) || (e && e.message) || "");
-    if (e && e.sourceId === "devlet" && /reading 'points'/.test(msg)) return;
+    // Güven paketi (9 Aralık 2026): aynı iç yarış öteki `agirKaynak()` kaynaklarında da çıkıyor
+    // (LAB: osmanli/vassal/himaye; açılışta 9-10 console.error). Aynı koşul: yalnız bu ileti + bu kaynaklar.
+    if (e && /^(devlet|osmanli|vassal|vassal-ic|himaye|imparatorluk|ufuk-bant|dolgu)$/.test(e.sourceId || "") && /reading 'points'/.test(msg)) return;
   } catch (x) { /* süzme hatası gerçek hatayı gizlememeli */ }
   console.error((e && e.error) || e);
 });
@@ -5347,7 +5349,7 @@ function sehirGuncelle(t) {
     // p4/H-0013: "şimdiki" (anilan) her zaman "yaklaşan"dan daha güçlü — aynı
     // şehir ikisine de düşerse (art arda iki maddede geçiyorsa) önizleme
     // damgası yanlış okunur ("bu şimdi mi oldu"), o yüzden anilan öncelikli.
-    var oncedenGoruluyordu = d >= zoomEsigi();
+    var oncedenGoruluyordu = d >= window.zoomEsigi();
     var yalnizYaklasan = false;
     if (anilan[mi]) {
       d = Math.max(d, 2);
@@ -5369,7 +5371,7 @@ function sehirGuncelle(t) {
     // itmez — aynı "gelecek işaretler listenin sonunda" deseni
     // (p4/H-0013), üçüncü kullanımı.
     var asgariMi = false;
-    if (d < zoomEsigi()) {
+    if (d < window.zoomEsigi()) {
       if (m.gecici) {
         asgariMi = true;
       } else {
