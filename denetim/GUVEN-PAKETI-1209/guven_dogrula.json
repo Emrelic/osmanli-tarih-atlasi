@@ -1,0 +1,83 @@
+{
+ "masaustu": {
+  "konsol_hata": [],
+  "cdn": [
+   "200 unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.css",
+   "200 unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.js",
+   "200 cdn.jsdelivr.net/npm/polygon-clipping@0.15.7/dist/polygon-clipping.umd"
+  ],
+  "basarisiz": []
+ },
+ "telefon": {
+  "tur_acik": false,
+  "yapim_penceresi": true,
+  "beta": [],
+  "kaplayan_buyuk_katman": [],
+  "harita_ortasi_en_ustteki": "maplibregl-marker maplibregl-marker-anch",
+  "maplibre": "object",
+  "polygonClipping": "object",
+  "csp_meta": false,
+  "sri": [
+   "unpkg.com/maplibre-gl@5.24.0",
+   "unpkg.com/maplibre-gl@5.24.0",
+   "cdn.jsdelivr.net/npm"
+  ],
+  "konsol_hata": [],
+  "cdn": [
+   "200 unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.css",
+   "200 cdn.jsdelivr.net/npm/polygon-clipping@0.15.7/dist/polygon-clipping.umd",
+   "200 unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.js"
+  ],
+  "basarisiz": []
+ },
+ "derin": {
+  "?madde=OLAYLAR:1453-05-29:0": {
+   "zoomEsigi": true,
+   "hata": [
+    "console.error [derin bağlantı] TypeError: window.zoomEsigi is not a function"
+   ],
+   "gun": "KRONOATLAS — Etkileşimli Tarih Atlası"
+  },
+  "?gun=1453-05-29": {
+   "zoomEsigi": true,
+   "hata": [
+    "console.error [derin bağlantı] TypeError: window.zoomEsigi is not a function"
+   ],
+   "gun": "KRONOATLAS — Etkileşimli Tarih Atlası"
+  },
+  "?gun=0306-07-25": {
+   "zoomEsigi": true,
+   "hata": [
+    "console.error [derin bağlantı] TypeError: window.zoomEsigi is not a function"
+   ],
+   "gun": "KRONOATLAS — Etkileşimli Tarih Atlası"
+  }
+ },
+ "gelistirici": {
+  "localStorage_jeton": null,
+  "sessionStorage_jeton": "SAHTE-DENEME-JETONU",
+  "form_gorunur": true,
+  "not_isareti": 0,
+  "bildirim": [],
+  "hata": [
+   "log Failed to load resource: the server responded with a status of 401 () https://api.github.com/user",
+   "log Failed to load resource: the server responded with a status of 401 () https://api.github.com/repos/emrelic/osmanli-tarih-atlasi"
+  ]
+ },
+ "yontem": {
+  "baslik": "Yöntem ve kaynaklar — KRONOATLAS",
+  "h1": "Yöntem ve kaynaklar",
+  "uzunluk": 2526,
+  "baglantilar": [
+   "./",
+   "https://github.com/Emrelic/osmanli-tarih-atlasi/issues"
+  ],
+  "kontrol": [
+   "200 ./",
+   "200 https://github.com/Emrelic/osmanli-tarih-atlasi/issues"
+  ],
+  "hata": [
+   "log Failed to load resource: the server responded with a status of 404 (File not found) http://127.0.0.1:8766/favicon.ico"
+  ]
+ }
+}
