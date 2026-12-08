@@ -245,13 +245,6 @@ window.KRONOLOJI_BIZANS_R3A = [
   kaynak:"TDV İslâm Ansiklopedisi, «Ayasofya» (islamansiklopedisi.org.tr/ayasofya, okundu): «Ayasofya altı yıl içinde tamamlanarak 27 Aralık 537 günü büyük bir törenle açılmıştır» · J. B. Bury, History of the Later Roman Empire (1923), böl. 15B, LacusCurtius (okundu): «completed in A.D. 537. On December 26, the Emperor and Patriarch Menas held the inaugural ceremonies» · J. B. Bury (1889), kronoloji tablosu (okundu): «537 Completion and dedication of St. Sophia» (yıl)",
   ic_not:"HAKEMLİ KARAR (Ayasofya açılışı 26/27 Aralık 537). Çelişen: TDV «Ayasofya» 27 Aralık; Bury 1923 (böl. 15B) 26 Aralık. Teyit aranan kaynaklar: Gibbon (açılışı yılla geçer, gün yok), Bury 1889 (yalnız 537 yılı), Elton/DIR «Justinian» (537 açılış günü yok; yalnız 558 kubbe çökmesi), Cambridge Medieval History II (gün yok) — hiçbiri 26'yı da 27'yi de doğrulamadı. Kural: TDV'ye karşı aynı günü veren bağımsız iki kaynak çıkmadığı için TDV günü (27 Aralık) kalır. Bury'nin 26 Aralık'ı çelişen tek kaynak olarak beyan edilir. Madde 26'dan 27'ye taşındı. Menas'ın katılımı yalnız Bury'de okundu (d: 'İmparator ve Patrik Menas' o cümleye dayanır). Yıl üç kaynakta 537." },
 
-{ t:"0540-01-01", gun:"(yıl; Elton: Mayıs)", b:"Romalılar Ravenna'ya girdi", tur:"toprak-kazanc", devlet:"bizans", taraflar:["bizans","dogu-got"],
-  onem:5, dunya:3, kapsam:"dis", etiket:["toprak-kazanc","konu-askeri"],
-  yer_id:"Ravenna",
-  d:"Mayıs 540'ta Romalılar Ravenna'ya girdi.",
-  kaynak:"Hugh Elton, De Imperatoribus Romanis «Justinian» (James Allan Evans, 1998, okundu): «Thus in May, 540, the Romans entered Ravenna» · J. B. Bury (1889), c. I, kronoloji tablosu (okundu): «540 Ravenna taken. Belisarius' triumph» (yıl)",
-  ic_not:"Yıl iki bağımsız kaynakta (Evans/DIR, Bury 1889) 540; ay yalnız Evans'ta (Mayıs); gün hiçbirinde okunmadı. Bury 1923 böl. 18A'da bu gün bulunamamıştı. Gotların teslim şartları ve Belisarios'un rolü okunan cümlede yok, yazılmadı." },
-
 { t:"0542-01-01", gun:"(yıl)", b:"Büyük veba Konstantinopolis'e ulaştı", tur:"kultur", devlet:"bizans",
   onem:5, dunya:4, kapsam:"ic", etiket:["kultur","konu-siyasi"],
   yer_id:"İstanbul",
