@@ -1,0 +1,290 @@
+[
+ {
+  "devlet": "bizans",
+  "sira": 0,
+  "kimlik": "m-022982",
+  "t": "1204-04-13",
+  "b": "IV. Haçlı Seferi İstanbul'u yağmaladı; Latin İmparatorluğu kuruldu, Bizans İznik/Trabzon/Epir'e bölündü",
+  "kaynak": "",
+  "sinif": "bos"
+ },
+ {
+  "devlet": "bizans",
+  "sira": 1,
+  "kimlik": "m-023336",
+  "t": "1261-07-25",
+  "b": "VIII. Mihail Palaiologos İstanbul'u geri aldı; Palaiologos hanedanı başladı",
+  "kaynak": "",
+  "sinif": "bos"
+ },
+ {
+  "devlet": "bizans",
+  "sira": 2,
+  "kimlik": "m-023668",
+  "t": "1302-07-27",
+  "b": "Koyunhisar'da Osmanlı'ya ilk yenilgi",
+  "kaynak": "",
+  "sinif": "bos"
+ },
+ {
+  "devlet": "bizans",
+  "sira": 3,
+  "kimlik": "m-023778",
+  "t": "1326-04-06",
+  "b": "Bursa Osmanlı'ya düştü",
+  "kaynak": "",
+  "sinif": "bos"
+ },
+ {
+  "devlet": "bizans",
+  "sira": 4,
+  "kimlik": "m-023807",
+  "t": "1331-03-02",
+  "b": "İznik Osmanlı'ya düştü",
+  "kaynak": "",
+  "sinif": "bos"
+ },
+ {
+  "devlet": "bizans",
+  "sira": 6,
+  "kimlik": "m-023988",
+  "t": "1354-03-02",
+  "b": "Gelibolu depreminden yararlanan Osmanlılar Rumeli'ye ilk kez yerleşti",
+  "kaynak": "",
+  "sinif": "bos"
+ },
+ {
+  "devlet": "bizans",
+  "sira": 7,
+  "kimlik": "m-024085",
+  "t": "1373-01-01",
+  "b": "V. İoannis, I. Murad'a vasal oldu, haraç ödemeye başladı",
+  "kaynak": "",
+  "sinif": "bos"
+ },
+ {
+  "devlet": "bizans",
+  "sira": 9,
+  "kimlik": "m-024424",
+  "t": "1422-06-10",
+  "b": "II. Murad İstanbul'u kuşattı, kaldırdı",
+  "kaynak": "",
+  "sinif": "bos"
+ },
+ {
+  "devlet": "bizans",
+  "sira": 10,
+  "kimlik": "m-024502",
+  "t": "1439-07-06",
+  "b": "Floransa Konsili'nde Katolik-Ortodoks birliği ilan edildi (Batı yardımı arayışı)",
+  "kaynak": "",
+  "sinif": "bos"
+ },
+ {
+  "devlet": "bizans",
+  "sira": 11,
+  "kimlik": "m-024544",
+  "t": "1449-01-06",
+  "b": "XI. Konstantinos Palaiologos son imparator oldu",
+  "kaynak": "",
+  "sinif": "bos"
+ },
+ {
+  "devlet": "bizans",
+  "sira": 12,
+  "kimlik": "m-024587",
+  "t": "1453-05-29",
+  "b": "İstanbul'un fethi; Bizans İmparatorluğu sona erdi",
+  "kaynak": "",
+  "sinif": "bos"
+ },
+ {
+  "devlet": "bizans",
+  "sira": 14,
+  "kimlik": "m-024631",
+  "t": "1461-08-15",
+  "b": "Trabzon Rum İmparatorluğu düştü — Bizans mirasının son parçası",
+  "kaynak": "",
+  "sinif": "bos"
+ },
+ {
+  "devlet": "mora-despotlugu",
+  "sira": 0,
+  "kimlik": "m-023940",
+  "t": "1349-01-01",
+  "b": "Palaiologos hanedanı tarafından kuruldu",
+  "kaynak": "",
+  "sinif": "bos"
+ },
+ {
+  "devlet": "atina-dukaligi",
+  "sira": 4,
+  "kimlik": "m-023716",
+  "t": "1311-03-15",
+  "b": "Halmyros Savaşı'nda Katalan Kumpanyası dukayı öldürüp dukalığı ele geçirdi",
+  "kaynak": "",
+  "sinif": "bos"
+ },
+ {
+  "devlet": "atina-dukaligi",
+  "sira": 10,
+  "kimlik": "m-024615",
+  "t": "1458-06-04",
+  "b": "Fatih tarafından ilhak edildi",
+  "kaynak": "",
+  "sinif": "bos"
+ },
+ {
+  "devlet": "naksa-dukaligi",
+  "sira": 0,
+  "kimlik": "m-023006",
+  "t": "1207-01-01",
+  "b": "Venedikli Marco Sanudo tarafından kuruldu",
+  "kaynak": "",
+  "sinif": "bos"
+ },
+ {
+  "devlet": "naksa-dukaligi",
+  "sira": 4,
+  "kimlik": "m-025377",
+  "t": "1579-01-01",
+  "b": "Osmanlı tarafından tamamen ilhak edildi",
+  "kaynak": "",
+  "sinif": "bos"
+ },
+ {
+  "devlet": "trabzon-rum",
+  "sira": 0,
+  "kimlik": "m-022974",
+  "t": "1204-01-01",
+  "b": "Aleksios Komnenos, Gürcü Kraliçesi Tamar'ın desteğiyle Trabzon'da bağımsız Rum devletini kurdu",
+  "kaynak": "",
+  "sinif": "bos"
+ },
+ {
+  "devlet": "trabzon-rum",
+  "sira": 12,
+  "kimlik": "m-024629",
+  "t": "1461-01-01",
+  "b": "Akkoyunlu Uzun Hasan ile evlilik ittifakı (Despina Hatun) üzerinden Osmanlı'ya karşı destek arandı",
+  "kaynak": "",
+  "sinif": "bos"
+ },
+ {
+  "devlet": "trabzon-rum",
+  "sira": 13,
+  "kimlik": "m-024630",
+  "t": "1461-08-15",
+  "b": "Fatih'in kuşatmasıyla teslim oldu; İmparator David Komnenos ailesiyle İstanbul'a sürüldü — Bizans mirasının son parçası",
+  "kaynak": "",
+  "sinif": "bos"
+ },
+ {
+  "devlet": "latin-imparatorlugu",
+  "sira": 8,
+  "kimlik": "m-023111",
+  "t": "1224-01-01",
+  "b": "Poimanenon Savaşı'nda Latin ordusu İznik'e yenildi ve Selanik Epir'e geçti.",
+  "kaynak": "https://en.wikipedia.org/wiki/Latin_Empire (In Asia Minor; In Europe)",
+  "sinif": "yalniz-vikipedi"
+ },
+ {
+  "devlet": "latin-imparatorlugu",
+  "sira": 9,
+  "kimlik": "m-023132",
+  "t": "1228-01-01",
+  "b": "İmparator Robert öldü; Brienne'li Jean naipliğiyle Bulgaristan'la ateşkes yapıldı.",
+  "kaynak": "https://en.wikipedia.org/wiki/Latin_Empire (In Europe; Decline and fall)",
+  "sinif": "yalniz-vikipedi"
+ },
+ {
+  "devlet": "latin-imparatorlugu",
+  "sira": 10,
+  "kimlik": "m-023179",
+  "t": "1235-01-01",
+  "b": "İznik ve Bulgaristan birlikte İstanbul'u kuşattı, kuşatma sonuçsuz kaldı; Latinlerin Anadolu'daki son elleri İznik'e geçti.",
+  "kaynak": "https://en.wikipedia.org/wiki/Latin_Empire (Decline and fall; In Asia Minor)",
+  "sinif": "yalniz-vikipedi"
+ },
+ {
+  "devlet": "latin-imparatorlugu",
+  "sira": 12,
+  "kimlik": "m-023333",
+  "t": "1261-01-01",
+  "b": "Michael VIII Palaiologos Cenova ile Nymphaion ittifakını yaptı (Mart 1261); Venedik karşısında deniz desteği sağladı.",
+  "kaynak": "https://en.wikipedia.org/wiki/Latin_Empire (Decline and fall)",
+  "sinif": "yalniz-vikipedi"
+ },
+ {
+  "devlet": "selanik-kralligi",
+  "sira": 1,
+  "kimlik": "m-023011",
+  "t": "1207-09-04",
+  "b": "Boniface de Montferrat Mosynopolis yakınında Bulgar Çarı Kaloyan'ın pususunda öldürüldü; krallık küçük oğlu Demetrius'a kaldı.",
+  "kaynak": "Queller-Madden, The Fourth Crusade (1999) ve Fine, The Late Medieval Balkans (1994) [Kingdom of Thessalonica maddesinin bibliyografyası üzerinden; birincil ciltler doğrudan okunmadı]; https://en.wikipedia.org/wiki/Kingdom_of_Thessalonica",
+  "sinif": "yalniz-vikipedi"
+ },
+ {
+  "devlet": "selanik-kralligi",
+  "sira": 2,
+  "kimlik": "m-023024",
+  "t": "1209-05-01",
+  "b": "Latin İmparator Henri, Ravennika'da toplanan meclisle Selânik'teki Lombard baronların isyanını yatıştırmaya çalıştı; Atina ve Mora senyörleri ona bağlılık yemini etti.",
+  "kaynak": "https://en.wikipedia.org/wiki/Parliament_of_Ravennika_(1209) (Mayıs 1209; gün yok); Van Tricht, The Latin Renovatio of Byzantium (2011) atfıyla",
+  "sinif": "yalniz-vikipedi"
+ },
+ {
+  "devlet": "selanik-kralligi",
+  "sira": 3,
+  "kimlik": "m-023029",
+  "t": "1210-01-01",
+  "b": "Epir hükümdarı I. Mikhail ile Bulgarlar krallığa saldırdı; Henri her ikisini de yendi.",
+  "kaynak": "Fine, The Late Medieval Balkans (1994); https://en.wikipedia.org/wiki/Kingdom_of_Thessalonica (gün yok; bibliyografya üzerinden)",
+  "sinif": "yalniz-vikipedi"
+ },
+ {
+  "devlet": "selanik-kralligi",
+  "sira": 4,
+  "kimlik": "m-023074",
+  "t": "1217-01-01",
+  "b": "Latin İmparator II. Pierre de Courtenay'nin Epir'de esir düşmesi, Selânik'in Latin imparatorluğundan yardım almasını güçleştirdi; Theodoros Komnenos Doukas şehri çevreleyen toprakları ele geçirmeye başladı.",
+  "kaynak": "https://en.wikipedia.org/wiki/Kingdom_of_Thessalonica ; Van Tricht (2011) atfıyla (yıl)",
+  "sinif": "yalniz-vikipedi"
+ },
+ {
+  "devlet": "kefalonya-palatin",
+  "sira": 1,
+  "kimlik": "m-022912",
+  "t": "1195-01-01",
+  "b": "Matteo (Maio) Orsini Margaritus'un ardından Kefalonya-Zakintos kontu oldu.",
+  "kaynak": "https://en.wikipedia.org/wiki/County_palatine_of_Cephalonia_and_Zakynthos (Orsini kronolojisi; dipnot 5)",
+  "sinif": "yalniz-vikipedi"
+ },
+ {
+  "devlet": "kefalonya-palatin",
+  "sira": 2,
+  "kimlik": "m-023020",
+  "t": "1209-01-01",
+  "b": "Matteo Orsini Venedik üstünlüğünü tanıdı.",
+  "kaynak": "https://en.wikipedia.org/wiki/County_palatine_of_Cephalonia_and_Zakynthos (dipnot 6)",
+  "sinif": "yalniz-vikipedi"
+ },
+ {
+  "devlet": "kefalonya-palatin",
+  "sira": 3,
+  "kimlik": "m-023066",
+  "t": "1216-01-01",
+  "b": "Matteo Orsini papalık üstünlüğünü tanıdı.",
+  "kaynak": "https://en.wikipedia.org/wiki/County_palatine_of_Cephalonia_and_Zakynthos (dipnot 7)",
+  "sinif": "yalniz-vikipedi"
+ },
+ {
+  "devlet": "kefalonya-palatin",
+  "sira": 4,
+  "kimlik": "m-023182",
+  "t": "1236-01-01",
+  "b": "Matteo Orsini Mora (Akhaia) Prensliği'nin üstünlüğünü tanıdı.",
+  "kaynak": "https://en.wikipedia.org/wiki/County_palatine_of_Cephalonia_and_Zakynthos (dipnot 8)",
+  "sinif": "yalniz-vikipedi"
+ }
+]
