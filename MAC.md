@@ -66,3 +66,10 @@
 - Beş makineye bildirildi (okunduğu doğrulanmadı).
 - Dolgu 23:08 canlı: dilim 134/236, takas 751 MB; kaba tahmin bitiş Perşembe 00:00 dolayı.
 - Haftalık kullanım 23:08 %67.
+
+## 23:38 — KASA İÇİN (yeni KASA oturumu önce bunu okusun)
+- KASA 8 ARALIK oturumu 23:37'de erişilemez (makine açık, python süreçleri var: kapı koşuyor olabilir, ÖLDÜRME).
+- Roma: origin/roma-bagla-1208-b @cfa898f5a HENÜZ İNDİRİLMEZ: CC BY/BY-SA görsel atfı arayüzde yok; EMRELIC ekliyor.
+- Sıra: Balkan -> 8 dil (Emre'nin doğrudan onayıyla) -> Roma. İhlal (denetle 1) geçirilmez.
+- Yayın penceresi 9 Aralık öğleden sonra kapanır (KASA ölçümü).
+- Yeni post-it dalları: postit-212 40aba0393, postit-213 a5d9bb759 (yerleşim: koşu inişine kadar bekler).
