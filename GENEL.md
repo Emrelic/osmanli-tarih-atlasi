@@ -1,16 +1,55 @@
-# GENEL plan — 08.12.2026 — MACAIR 8 ARALIK
+# GENEL plan — 08.12.2026 21:35 — MACAIR 8 ARALIK
+
+## Emre'nin emri (08.12 21:28, genel koordinatör sohbetinden)
+- Perşembe 00:00 (TR) sıfırlamasına kadar kalan haftalık pay işe çevrilecek: israf yok, savurganlık yok,
+  yanan pay yok. Ağırlık araştırma ve denetleme.
+- "eski worktreelerin silinmesi gerekiyor ise silinsin bunun gerekip gerekmediğine o bilgisayarın
+  koordinatörü karar versin"
+- EMRELIC dahil bütün bilgisayarlar aktif.
+- Roma, Batı Roma, Doğu Roma (Bizans) ve 1204 sonrası parçaları Osmanlı düzeyinde doldurulacak:
+  kronoloji, harita doğrulaması, kişi kartları, ek okumalar, savaşlar, görseller (imparator, saray,
+  sikke, mozaik, yapı).
+- Eksik dil çevirisi: PLANLANACAK, BAŞLANMAYACAK (son gün paya bakılır).
+- Site denetimi (arayüz, yazılım, kaynak, materyal) kurulup raporlanacak.
+- UMIT'te GitHub jetonu yenilenecek; oturum Emre'ye adım adım yol gösterecek.
+
+## Bütçe (ölçüm 08.12 21:29: haftalık %61; kalan %39, süre ~26 saat)
+Paylar TAHMİNDİR, ilk dalga ölçülünce düzeltilir: Roma programı %26 · site denetimi %4 ·
+kapı + koordinasyon + iniş %5 · çeviri/yedek %4. Toplam %96'da bütün araştırma durur, commit + push edilir.
+Kullanımı yalnız MACAIR ölçer; "DUR" mesajı oradan gelir.
 
 ## Makine görevleri
-| Makine | Görev | Bitti ölçütü |
+| Makine | Görev | Eşzamanlı alt ajan |
 |---|---|---|
-| KASA | main dışı hazır dalları push kapısından geçir: claude/ceviri-{ko,uk,vi}-1207, claude/ceviri-{ku,sq-bs,hy-ka}-1208, claude/kaynak-*, token-kurali-1207, worktree-devir-skill, worktree-borc-koord-1208 (borc-mac-1208'i kapsar) | main'de, geri okundu |
-| HAVVA | yarım işleri ölç ve bitir; sahipsiz post-it (4.12: #207-#213) | HAVVA.md |
-| UMIT, EMRELIC | yarım işleri ölç, dala it (yalnız araştırma/yazma) | rapor |
-| LAB | yarım işleri ölç (hafif) | LAB.md |
-| MAC | koşu kosu-1208-132214 (motor oturumu), sonra dolgu ve iniş | denetle 0 |
+| EMRELIC | Roma programı BAŞI: envanter + R1 (Cumhuriyet ve Principatus) + R2 (Geç Roma, Batı Roma) | 4 |
+| HAVVA | #209/#211 bitince R3 (Bizans 395-1081) + R4 (Bizans 1081-1453) | gece 4; Çarşamba 09-19 en çok 2 |
+| UMIT | R5 (1204 parçaları: Latin İmp., İznik, Trabzon, Epir, Atina, Mora vb.) + jeton yardımı + çeviri açığı PLANI | gece 3; Çarşamba 09-19 en çok 2 |
+| LAB | Site denetimi: arayüz, yazılım, kaynak, materyal eksikleri; öncelikli rapor | 2 |
+| KASA | main kapısı; hazır dallar; araştırma dallarını sırayla indirme; KASA yük ve EczAsist ölçümü | 1 |
+| MAC | koordinasyon, kullanım ölçümü, koşu/dolgu durumu | 0 |
 
-## Bekletilen (koşu inişine kadar dokunma)
-havva-partiB-ceviri-1204, postit-203/204/205, worktree-esklav-enklav-1201, havva-bosluk-bizans-1204, havva-kronoloji-kalan-1204
+## Roma programı kuralları
+1. Önce kısa ENVANTER: depoda Roma/Bizans için ne var, Osmanlı'da olup bunlarda olmayan ne (madde,
+   kişi kartı, savaş, ek okuma, görsel). Boşluğu olmayan yere token harcanmaz.
+2. Her parça kendi dalında: roma-<R1..R5>-1208. Kendi yeni dosyaları: data/<tur>_<kisaltma>.js.
+   index.html, yerlesimler*.js (koşu inişine kadar bekletiliyor) ve motor dosyaları DEĞİŞTİRİLMEZ;
+   yerleşim/harita bulguları parça raporuna liste olarak yazılır.
+3. Küçük partiler: her parti sonunda commit + push (main'e değil). Yarım kalan token yanmasın.
+4. Kaynak kuralı CLAUDE.md'deki gibi (akademik; Vikipedi tek dayanak olamaz; tarih uydurma yok).
+   Görsel yalnız açık lisanslı; lisans + kaynak URL kayda yazılır.
+5. Araştırma alt ajanı Sonnet; Haiku yok. Aynı dosyaya iki ajan yazmaz.
+6. İlk dalga KÜÇÜK (alt ajan başına tek parti); bitince MACAIR'e "dalga bitti: kaç ajan, kaç madde"
+   yaz. Ölçüme göre dalga büyütülür ya da küçültülür.
+
+## Worktree temizliği (karar makine koordinatöründe)
+Silmeden önce: commit'siz ya da itilmemiş içerik varsa yedek dalına it. İçeriği yedeklenmemiş worktree
+zorla (--force) silinmez. Silinenleri ve geri kazanılan diski raporuna yaz. Temizlik token harcatmasın:
+toplu ve betikle, uzun inceleme yok.
+
+## Bekletilen (koşu inişine kadar)
+havva-partiB-ceviri-1204, postit-203/204/205/209/211, worktree-esklav-enklav-1201,
+havva-bosluk-bizans-1204, havva-kronoloji-kalan-1204
 
 ## Emre'den beklenen
-Depo büyümesi/Pages; site girişi (SMTP, Google yayını, gizlilik sayfası); post-it #205 yöntemi; ~121 MiB silme; A∪dolgu sınır çizgisi ve desen; uzaktan uyandırma kurulumu.
+#210/#212/#213 (beklesin mi, şimdi mi) · depo büyümesi/Pages · site girişi (SMTP, Google yayını,
+gizlilik sayfası) · ~121 MiB silme · A∪dolgu sınır çizgisi ve desen · Mac dolgusunun yeniden başlatılması.
