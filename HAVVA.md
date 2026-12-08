@@ -1,4 +1,5 @@
-# HAVVA raporu — 08.12.2026 21:20 — HAVVA 8 ARALIK
+# HAVVA raporu — 08.12.2026 21:47 (makine saati, ölçüldü) — HAVVA 8 ARALIK
+Saat düzeltmesi: önceki sürümlerdeki 21:20 / 21:50 / 23:10 saatleri ölçülmeden yazılmıştı, yanlıştı.
 
 ## Yapılan (dal + commit)
 - Yerel `main` (C:\atlas) 1302 commit gerideydi: `origin/main` 309cdd35b'ye ileri sarıldı (ff).
@@ -10,9 +11,8 @@
 - Post-it #209 → `postit-209` (a987f9ef2): Bingazi + Tobruk Roma MÖ 27-MS 395; 2 madde. Derne/Bomba/Sfakia
   için MS 1 varlık teyidi çıkmadı, yazılmadı. Cevap yazıldı.
   İki dal da denetle koşmadı (KASA kapısında); ikisi de `kronoloji_sinir_antik_roma.js` ve `yerlesimler.js`e
-  dokunur (farklı satırlar). (21:50 güncellemesi)
-
-- ROMA programı dalga 1 (23:10; 4 Sonnet ajanı, ~650 bin alt ajan tokeni; yalnız yeni dosya, index.html'e bağlı değil,
+  dokunur (farklı satırlar).
+- ROMA programı dalga 1 (bitiş ~21:40; 4 Sonnet ajanı, ~650 bin alt ajan tokeni; yalnız yeni dosya, index.html'e bağlı değil,
   `kimlik` yok, denetle koşmadı). Ölçüm daldan:
   | Dal | Commit | Dosya | Madde | Günlü | Ay | Yıl |
   |---|---|---|---|---|---|---|
