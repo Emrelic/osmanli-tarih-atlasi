@@ -245,7 +245,7 @@ window.KRONOLOJI_BIZANS_R3A = [
   kaynak:"TDV İslâm Ansiklopedisi, «Ayasofya» (islamansiklopedisi.org.tr/ayasofya, okundu): «Ayasofya altı yıl içinde tamamlanarak 27 Aralık 537 günü büyük bir törenle açılmıştır» · J. B. Bury, History of the Later Roman Empire (1923), böl. 15B, LacusCurtius (okundu): «completed in A.D. 537. On December 26, the Emperor and Patriarch Menas held the inaugural ceremonies» · J. B. Bury (1889), kronoloji tablosu (okundu): «537 Completion and dedication of St. Sophia» (yıl)",
   ic_not:"HAKEMLİ KARAR (Ayasofya açılışı 26/27 Aralık 537). Çelişen: TDV «Ayasofya» 27 Aralık; Bury 1923 (böl. 15B) 26 Aralık. Teyit aranan kaynaklar: Gibbon (açılışı yılla geçer, gün yok), Bury 1889 (yalnız 537 yılı), Elton/DIR «Justinian» (537 açılış günü yok; yalnız 558 kubbe çökmesi), Cambridge Medieval History II (gün yok) — hiçbiri 26'yı da 27'yi de doğrulamadı. Kural: TDV'ye karşı aynı günü veren bağımsız iki kaynak çıkmadığı için TDV günü (27 Aralık) kalır. Bury'nin 26 Aralık'ı çelişen tek kaynak olarak beyan edilir. Madde 26'dan 27'ye taşındı. Menas'ın katılımı yalnız Bury'de okundu (d: 'İmparator ve Patrik Menas' o cümleye dayanır). Yıl üç kaynakta 537." },
 
-{ t:"0540-01-01", gun:"(yıl; Elton: Mayıs)", b:"Romalılar Ravenna'ya girdi", tur:"toprak-kazanc", devlet:"bizans", taraflar:["bizans","ostrogot"],
+{ t:"0540-01-01", gun:"(yıl; Elton: Mayıs)", b:"Romalılar Ravenna'ya girdi", tur:"toprak-kazanc", devlet:"bizans", taraflar:["bizans","dogu-got"],
   onem:5, dunya:3, kapsam:"dis", etiket:["toprak-kazanc","konu-askeri"],
   yer_id:"Ravenna",
   d:"Mayıs 540'ta Romalılar Ravenna'ya girdi.",
@@ -259,7 +259,7 @@ window.KRONOLOJI_BIZANS_R3A = [
   kaynak:"Hugh Elton, De Imperatoribus Romanis «Justinian» (Evans, 1998, okundu): «the plague, which appeared in Constantinople in 542, for the first time in Europe» · J. B. Bury (1889), c. I, kitap IV, böl. 6 «The Great Plague» (okundu): «The great plague of 542 a.d.»; tablo: «542 The Great Plague» · Gibbon, Decline and Fall, böl. 43 (c. 7, okundu): «542 Plague — its origin and nature»",
   ic_not:"Yıl üç bağımsız kaynakta 542 (Evans/DIR, Bury 1889, Gibbon) — çift teyit (yıl). Borç listesindeki '541-542' aralığının 541 kısmı hiçbir kaynakta okunmadı (Bury: Pers'e 542 yazında geçti). Gün ve ay yok. Ölü sayısı vb. okunmadığı için yazılmadı." },
 
-{ t:"0552-01-01", gun:"(yıl)", b:"Busta Gallorum'da Totila yenildi ve öldü; Mons Lactarius'ta Gotlar bozguna uğradı", tur:"savas", devlet:"bizans", taraflar:["bizans","ostrogot"],
+{ t:"0552-01-01", gun:"(yıl)", b:"Busta Gallorum'da Totila yenildi ve öldü; Mons Lactarius'ta Gotlar bozguna uğradı", tur:"savas", devlet:"bizans", taraflar:["bizans","dogu-got"],
   onem:5, dunya:3, kapsam:"dis", etiket:["savas","konu-askeri"],
   yer_id:"Ravenna",
   d:"Narses bahar 552'de İtalya'ya hareket etti. Busta Gallorum savaşında Totila öldü; Mons Lactarius'taki yenilgi Gotların kesin yenilgisi oldu ve onlar şartlı teslim oldu.",
@@ -335,13 +335,6 @@ window.KRONOLOJI_BIZANS_R3A = [
   d:"Herakleios'un ilk yıllarında İran orduları Suriye'nin büyük şehri Antakya'yı aldı; 613'te Şam, 614'te Kudüs düştü.",
   kaynak:"TDV İslâm Ansiklopedisi, «Bizans» (okundu): «İran Antakya'yı (611) … aldı» · «Herakleios» (okundu): 613 Şam, 614 Kudüs (yıl)",
   ic_not:"Gün okunmadı; 613/614 atlasta var." },
-
-{ t:"0619-01-01", gun:"(yıl)", b:"Sâsânîler Mısır'ı işgal etti; Herakleios Avar hakanıyla barış yaptı", tur:"toprak-kayip", devlet:"bizans", taraflar:["bizans","sasani","avar"],
-  onem:5, dunya:4, kapsam:"dis", etiket:["toprak-kayip","konu-askeri","diplomasi"],
-  yer_id:"İskenderiye",
-  d:"İran Mısır'ı işgal etti; Herakleios aynı yıl Avar hakanıyla barış yaptı.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Herakleios» (okundu): «619: Sâsânîler Mısır'ı işgal etti; Herakleios aynı yıl Avar hakanıyla barış yaptı» (yıl) · «Bizans» (okundu): İran Mısır'ı (619)",
-  ic_not:"Gün okunmadı. Mısır'ın geri alınışı atlasta 628/629'da var." },
 
 { t:"0628-04-08", gun:"8 Nisan 628 (CMH II)", kesinlik:"gun", b:"Herakleios İran'la barışı kabul etti; savaşın bittiğini başkente bildirdi", tur:"antlasma", devlet:"bizans", taraflar:["bizans","sasani"],
   onem:5, dunya:4, kapsam:"dis", etiket:["diplomasi","konu-askeri"],
