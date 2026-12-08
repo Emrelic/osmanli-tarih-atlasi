@@ -96,6 +96,23 @@ Saat düzeltmesi: önceki sürümlerdeki 21:20 / 21:50 / 23:10 saatleri ölçül
   (CMH IV: şehre giriş günü) · 6 Eki 1014 Samuil'in ölümü kaynakta yok · Dorylaion 1176 "boşalttı" (TDV: yıkmadı) ·
   Bayezid ablukası 1391'den "on bir yıl" (TDV: 1394).
 
+- ROMA programı dalga 6 + LAB bulguları (bitiş 23:05; 3 Sonnet ajanı, ~544 bin alt ajan tokeni; altı dalga toplamı ~3,7 milyon).
+  GÜNCEL UÇLAR (23:05, daldan; yukarıdaki listeyi geçersiz kılar): r3a dc076163d (44 madde) · r3b 9cd430db6 (29) · r3c 074a7683c (35) ·
+  r4a e354693fb (10) · R3-kisi b36a1d95a (15) · R3-kisi2 b43026f93 (15) · R4-kisi 420355cba (13) · R3R4-kisi3 60044e1a9 (18, YENİ:
+  imparator dışı kişiler, data/kisiler_bizans_diger.js) · R3-savas 3bbd6d841 (12) · R4-savas 93257b2d7 (12) · ekokuma 031eab264 /
+  2bfd8315e / 9c8ae8c64 (6+6+7) · R3R4-gorsel ea50d3a7d (9 kayıt/11 görsel + 11 resim dosyası 3,6 MB) ·
+  R3R4-gorsel2 217b2bbd3 (YENİ: data/gorsel_bizans_2.js 10 kayıt + 10 resim dosyası 3,1 MB) · havva-ana-veri-oneri-1208 9c66ae353.
+  TOPLAM 15 roma dalı: 118 kronoloji maddesi · 61 kişi kartı · 24 savaş · 19 ek okuma · 19 görsel kaydı (21 resim dosyası dalda).
+  LAB 4600f9b60 bulguları kapandı: (1) 11 yerel resim dalda yoktu → Commons'tan 700 px indirildi, eklendi, gözle bakıldı;
+  (2) r3a Ravenna 540 maddesi ana veri m-001712 ile mükerrerdi → çıkarıldı, görsel bağı 0540-05-01'e çekildi;
+  (3) Zoe kartı: LAB'in "Finlay 21 Kasım 1028" okuması ic_not'a DOĞRULANMADAN beyan edildi (Finlay 716-1057 metni HAVVA'da bulunamadı).
+  Ayrıca gorsel_bizans.js'te 2 bağ güne çıkan maddelere çekildi (0976-01-10, 1025-12-15).
+  Dalga 6 kararları: İstanbul'a ilk saldırı 9 Nis 1204 (TDV 6 Nis'e karşı CMH IV + Choniates) · I. Aleksios cülûsu 1 Nis 1081 ·
+  15 Ağu 1261 = şehre giriş (taç giyme "çift teyit" iddiası YANLIŞTI, kartta düzeltildi) · R4 savaşlarında 6 çift teyit.
+  ZAYIF: kisi3 partisinde TDV hiç açılmadı, çift teyit yok, 7 kartta doğum/ölüm boş → teyit turu borç.
+  Görsel 2'de tarihler yalnız Commons beyanı; müze sayfaları okunmadı. CC BY/BY-SA görseller alınmadı (şema RED; Emre kararı
+  bu ekranda teyit edilmedi); surlar fotoğrafı kaydı gorsel dalında b974c80a5'te duruyor.
+
 ## Yarım (neden, nerede)
 - Commit'siz dosyalı 34 ağaç var, ama içerik artık yok: üretilmiş `paket_*.js` (bayat paketle çıktısı,
   commit'lenmez) + log/artık. Artıklar (KOSU38-DENETLE, KOSU39-INIS-MESAJ, kosu39-oncelik.ps1, olcum-1128
