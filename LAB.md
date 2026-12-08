@@ -24,6 +24,8 @@
 - GÖRSEL ATIF ölçümü (roma-bagla-1208-b @94f09d52c): atıf + kaynak + büyütme çalışıyor; R5 sikke altyazısında "bulunamadı" sızıyor (EMRELIC'e bildirildi); zoomEsigi derin bağlantı hatası yayında da var → lab-site-elestiri-1208 628c5d7c2, denetim/GORSEL-ATIF-0912/.
 - Post-it sahip oturumları (#205/206/208/193/194/203/204/186/175): LAB'de yok.
 
+- HASSAS MADDE önerileri (Kosova 1389, fetih/işgal kuralı, Ermeni 1894-1915) + GÜVEN PAKETİ tarayıcı doğrulaması (3 kaldı: zoomEsigi, tam ekran penceresi, beta şeridi çubuğu örtüyor) → origin/lab-hassas-madde-1209 2daa6bd9b.
+
 ## Yarım (neden, nerede)
 - Eski worktree silme (lab-yazilim-denetim-1130, sehir-afrika-1116, scratchpad/deneme, C:/atlas-tahta) + stash drop:
   otomatik izin sınıflandırıcısı REDDETTİ. Hepsi yedekli; Emre elle yapmalı ya da izin vermeli.
