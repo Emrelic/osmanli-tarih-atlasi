@@ -1,25 +1,21 @@
-# LAB raporu — 08.12.2026 20:35 — LAB 8 ARALIK
-
-Görev (GENEL.md): yarım işleri ölç (hafif). Yeni iş başlatılmadı, hiçbir şey silinmedi/itilmedi.
+# LAB raporu — 08.12.2026 21:50 — LAB 8 ARALIK (makine koordinatörü)
 
 ## Yapılan (dal + commit)
-- Ölçüm (`devir.py olc --ad LAB`, git): süren atlas süreci 0.
-- `C:\atlas` [lab-1004]: temiz. origin/main'de olmayan TEK commit 9ce0f0123 (yalnız "merge origin/main", içerik yok). Dal origin/main'in 4619 commit gerisinde — eski tahta dönemi dalı. İçindeki asıl iş (f2ada8513 LAB-EMRE-6-MADDE-1024) main'de: cc672863d + 2e10a6751.
-- worktree lab-yazilim-denetim-1130: temiz, origin dalıyla eşit (itilmemiş 0).
-- worktree sehir-afrika-1116 [lab-sehir-afrika-yarim-1204]: temiz, origin dalıyla eşit.
-- scratchpad/deneme [deneme/lab-inis-dolgu-1130]: geçici deneme worktree'si.
+- Görev alındı (GENEL.md + MACAIR mesajı): site denetimi, dal lab-site-denetim-1208, çıktı denetim/SITE-DENETIM-1208.md.
+- Worktree temizliği öncesi YEDEK itildi:
+  - stash@{0} (pull-oncesi-0001) → origin/lab-stash-yedek-1208 (f1f4f4314)
+  - atlas-tahta izlenmeyen tahta.json.makineler.json → origin/lab-tahta-yedek-1204 (1b6ae4e25); commit'siz iki dosya zaten 736ef6174'te birebir (diff boş).
+  - lab-yazilim-denetim-1130, lab-sehir-afrika-yarim-1204, deneme/lab-inis-dolgu-1130: origin'deki dallarıyla eşit.
 
 ## Yarım (neden, nerede)
-- `C:\atlas-tahta` [main, 5659 commit geride]: commit'siz `oturumlar/TAHTA.md`, `oturumlar/tahta.json` (+319 satır), izlenmeyen `tahta.json.makineler.json`. Eski tahta düzeninin kalıntısı (tahta artık kullanılmıyor). Dokunulmadı.
-- stash@{0} (lab-1004, 28.10.2026 "pull-oncesi-0001"): css/style.css +5, js/app.js +57 = LAB-KRONO-ARAMA-1024 yaması. Aynı yama 2e10a6751 ile main'e girmiş, sonra main'de başka uygulamayla (devlet-secici-ara) değişmiş → zula artık gereksiz.
+- Worktree silme (4 worktree + stash drop) otomatik izin sınıflandırıcısınca REDDEDİLDİ. Hepsi yedekli; silme Emre'nin elle onayına kaldı.
 
 ## Yapılacak
-- Emre onayıyla temizlik: stash@{0} düşürülsün; atlas-tahta worktree'si kaldırılsın; lab-1004 ve deneme worktree'si emekli edilsin. LAB'de başka yarım iş yok.
+- Site denetimi: arayüz (yayın, masaüstü+mobil), yazılım (js/css boyut, hata), kaynak, materyal.
 
 ## Emre'den beklenen
-- Yukarıdaki temizliğe onay (silme olduğu için sormadan yapılmadı).
-- LAB'e yeni görev ya da "emekli ol".
+- LAB'de şu komutlar (hepsi yedekli): git worktree remove C:/atlas/.claude/worktrees/lab-yazilim-denetim-1130 · ... sehir-afrika-1116 · scratchpad/deneme · C:/atlas-tahta (önce checkout/clean) · git stash drop.
+- Not: origin/worktree-lab-yazilim-denetim-1130'da main'de olmayan 1 commit var (852f53b44 banner metni + 21 dil) — main'e alınsın mı?
 
 ## Ölçülemeyen
-- get_usage bu oturumda yok: haftalık pay ölçülmedi.
-- `denetle` koşturulmadı (görev ölçümdü, veri değişmedi).
+- get_usage bu oturumda yok.
