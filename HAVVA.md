@@ -123,6 +123,10 @@ Saat düzeltmesi: önceki sürümlerdeki 21:20 / 21:50 / 23:10 saatleri ölçül
   uygulansın mı (#205 yöntem sorusu). #187, #188, #198 tek ajanla sırayla yürüyor. #207 alınmadı (motor notu, #206 ile aynı konu).
   #132 (derin araştırma) ve #133 ("şimdi it" = KASA işi) alınmadı.
 
+- Post-it devamı (23:40 dolayı; veri değişmedi, dal yok): #187 karar-bekliyor (Miller, JHS 28 (1908) 234-249; aynı metin Gutenberg'de
+  okundu: Bodonitsa 20 Haz 1414, Salona Şub 1394; tek kaynak, Emre onayı bekleniyor) · #188 çözüldü (düzeltme js/app.js 7074ad431,
+  main'de, koşu gerekmez) · #198 çözüldü (a seçeneği d38abf6 ile zaten main'de; haritaya koşudan sonra yansır).
+
 ## Yarım (neden, nerede)
 - Commit'siz dosyalı 34 ağaç var, ama içerik artık yok: üretilmiş `paket_*.js` (bayat paketle çıktısı,
   commit'lenmez) + log/artık. Artıklar (KOSU38-DENETLE, KOSU39-INIS-MESAJ, kosu39-oncelik.ps1, olcum-1128
