@@ -136,3 +136,22 @@ Ham metnin C/D'yi düzelttiği yerler:
 - Saruhan 1402-07-28 çelişkisi birebir doğrulandı. TDV: "Orhan Bey … 17 Ağustos 1402'de beyliğin başına geçti". Öneri: 1402-08-17.
 - Şah Abbas 1587-01-01 birebir doğrulandı. TDV: "tahta oturdu (Ekim 1587)". Gün yok, ay Ekim.
 - Kararlar mekaniktir. Veriye yazmadan önce "±1 YIL" ve "YOK" satırlarına insan gözü bakmalı.
+## Parti 5 — R5 görsel lisans ve URL denetimi
+`origin/roma-R5-1208` @674e5df6b, `data/gorsel_roma_r5.js`, 35 kayıt.
+Komut: `py -I arac/gorsel_denetle.py <gorsel.js> --kron <kronoloji…> --ag`.
+Ayrıntı: `gorsel_R5.md`.
+
+- **Temiz çıkanlar:**
+  - Zorunlu alan eksiği 0 (id, olay, url, baslik, lisans, gorsel_kaynak).
+  - `url` ile `gorsel_kaynak` her kayıtta aynı Commons dosyasını gösteriyor.
+  - Mükerrer id ya da url 0.
+  - `olay` günlerinin hepsi kronolojide bulundu (R5 dalı + ana veri, 9.952 gün).
+- **AÇIK SORU (ihlal değil, Emre kararı bekliyor):** 21/35 kayıt CC BY/BY-SA lisanslı
+  (BY-SA-4.0 9 · BY-SA-2.5 6 · BY-SA-3.0 4 · BY-3.0 1 · BY-2.0 1). SEMA-GORSEL-MADDE-0913'ün kabul
+  kümesi yalnız PD ve CC0. Kalan 14 kayıt PD (13) ya da CC0 (1).
+- **Şema farkı: 35/35 `url` uzak** (upload.wikimedia.org). Şema yerel `assets/gorseller/…` istiyor.
+  Uzak bağlantının sonuçları: sayfa Commons'a bağımlı kalır, ziyaretçinin IP'si Wikimedia'ya gider,
+  dosya taşınırsa resim kırılır. Etki orta, düzeltme küçük (indir, yerelleştir).
+- **ÖLÇÜLEMEDİ:** Commons API'nin beyan ettiği lisans kayıttaki jetonla karşılaştırılamadı. Tek toplu
+  istek HTTP 429 (Too Many Requests) aldı; kural gereği yeniden denenmedi, aşılmadı. Lisans jetonları
+  bu yüzden kaydın kendi beyanıdır, Commons'la doğrulanmadı. Saatler sonra bir kez yeniden koşturulabilir.
