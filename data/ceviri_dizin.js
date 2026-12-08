@@ -1179,113 +1179,113 @@ window.CEVIRI_DIZIN = {
   "hy": [
    [
     "ceviri_hy_arayuz.js",
-    "952a9f1e"
+    "d168b1a1"
    ],
    [
     "ceviri_hy_devlet.js",
-    "d632aa0b"
+    "db480925"
    ],
    [
     "ceviri_hy_olay_01.js",
-    "b9638dd1"
+    "b90ab332"
    ],
    [
     "ceviri_hy_olay_02.js",
-    "e6d7e120"
+    "673832d1"
    ],
    [
     "ceviri_hy_olay_03.js",
-    "b682a4b0"
+    "eaf451d5"
    ],
    [
     "ceviri_hy_olay_04.js",
-    "b044323b"
+    "c096046c"
    ],
    [
     "ceviri_hy_olay_05.js",
-    "98ad4cc2"
+    "2ee8a773"
    ],
    [
     "ceviri_hy_olay_06.js",
-    "e6678f4d"
+    "b0eca882"
    ],
    [
     "ceviri_hy_olay_07.js",
-    "93c4a345"
+    "287d04f6"
    ],
    [
     "ceviri_hy_olay_08.js",
-    "dbfdba34"
+    "0535afb8"
    ],
    [
     "ceviri_hy_olay_09.js",
-    "695f6bd4"
+    "4488b3ba"
    ],
    [
     "ceviri_hy_olay_10.js",
-    "7ecd39a8"
+    "b6018708"
    ]
   ],
   "ka": [
    [
     "ceviri_ka_arayuz.js",
-    "c426e48c"
+    "ed80246d"
    ],
    [
     "ceviri_ka_devlet.js",
-    "15239377"
+    "d79f6007"
    ],
    [
     "ceviri_ka_olay_01.js",
-    "c428be7a"
+    "1828c1a9"
    ],
    [
     "ceviri_ka_olay_02.js",
-    "60b22d84"
+    "925d3a0b"
    ],
    [
     "ceviri_ka_olay_03.js",
-    "e9a95eca"
+    "3aed50d0"
    ],
    [
     "ceviri_ka_olay_04.js",
-    "de71ab10"
+    "45247fd2"
    ],
    [
     "ceviri_ka_olay_05.js",
-    "aad87af1"
+    "84e594d0"
    ],
    [
     "ceviri_ka_olay_06.js",
-    "30141eb5"
+    "13273a2d"
    ],
    [
     "ceviri_ka_olay_07.js",
-    "c1e530b6"
+    "4e759152"
    ],
    [
     "ceviri_ka_olay_08.js",
-    "a5554aa4"
+    "10adda16"
    ],
    [
     "ceviri_ka_olay_09.js",
-    "77d9377b"
+    "65a232ba"
    ],
    [
     "ceviri_ka_olay_10.js",
-    "825c67cb"
+    "5f1bb939"
    ],
    [
     "ceviri_ka_olay_11.js",
-    "e83f0ff1"
+    "fc9e184c"
    ],
    [
     "ceviri_ka_olay_12.js",
-    "2a973954"
+    "2945b7d5"
    ],
    [
     "ceviri_ka_olay_13.js",
-    "687d47c3"
+    "9f9ac4a4"
    ]
   ],
   "ku": [
