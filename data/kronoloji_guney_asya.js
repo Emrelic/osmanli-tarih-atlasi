@@ -145,7 +145,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { kimlik:"m-013652", odak_yer:["Haydarâbâd (Sind)","Tatta (Thatta)"], taraflar:["sind"], t:"1752-01-01", b:"Sindî şairi Şah Abdüllatîf Bhitâî öldü", tur:"kultur", onem:5, dunya:2, kapsam:"ic",
   etiket:["edebiyat","tasavvuf","konu-kisiler","konu-din","konu-sanat","konu-kultur"], yer_id:"", odak_kimlik:["sind"],
   d:"[Sind] Şah Cû Risâlo adlı divanıyla Sindî'yi bir edebiyat dili hâline getiren mutasavvıf şair, halk destanlarını tasavvufî bir dille yeniden yazdı. Sind kimliğinin bugün de en güçlü ortak zemini onun şiiridir — bir dilin klasiği, çoğu zaman bir devletten uzun yaşar.", ic_not_d:"yer_id boş: Bhit Şah atlasın yerleşim kayıtlarında yok.",
-  kaynak:"bulunamadı — TDV'de müstakil madde bulunamadı; dayanak: Annemarie Schimmel, Pearls from the Indus: Studies in Sindhi Culture" },
+  kaynak:"Annemarie Schimmel, Sindhi Literature (A History of Indian Literature, Wiesbaden 1974; archive.org SindhiLiterature-AnnemarieSchimmel tam metin okundu): Şâh Abdüllatîf 1689 doğumlu, 'there he died in 1752' (Bhit); H. T. Sorley, Shah Abdul Latif of Bhit: His Poetry, Life and Times (Oxford UP 1940; archive.org shahabdullatifofbhit) s.1689-1752 ve zaman çizelgesi '1752 Death of Abdul Latif Shah at Bhit'" },
 
 { kimlik:"m-013661", taraflar:["sind"], t:"1754-01-01", b:"Ahmed Şah Dürrânî Sind'i ele geçirdi", tur:"isgal", onem:4, dunya:3, kapsam:"dis",
   etiket:["isgal","tabiiyet","konu-askeri","konu-siyasi"], yer_id:"Şikârpûr",
@@ -240,7 +240,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { kimlik:"m-012528", taraflar:["nepal"], t:"1650-01-01", b:"Nepal-Tibet ticaret ve darphane antlaşması", tur:"ekonomi", onem:4, dunya:2, kapsam:"dis",
   etiket:["ticaret","antlasma","para","konu-diplomasi","konu-ekonomi"], yer_id:"Katmandu",
   d:"[Nepal — Malla] Katmandu, Tibet için gümüş sikke basma imtiyazını ve Lhasa ticaretinin aracılığını elde etti. Himalaya geçitleri üzerindeki bu tekel, üç Malla krallığının zenginliğinin kaynağıydı — ve bir asır sonra Gorkha ile Tibet'i karşı karşıya getirecek asıl sebep de buydu.",
-  kaynak:"bulunamadı — TDV `nepal` maddesi bu ayrıntıyı vermiyor. Dayanak: L. Petech, Nepal ve Tibet ilişkileri üzerine çalışmaları; Cambridge History of India" },
+  kaynak:"John Whelpton, A History of Nepal (Cambridge 2005; archive.org tam metin) s.33: 'By 1650 Kathmandu had achieved privileged status for its own citizens in Lhasa, the right to mint Tibet's coinage ... and an agreement that all Tibet's trade with India would be channelled through the Kathmandu Valley'; kronoloji tablosu: '1650 (or earlier) Treaty with Tibet gives Kathmandu joint control over the Kuti and Kirong Passes, the right to mint Tibet's coinage...'" },
 
 { kimlik:"m-013580", taraflar:["nepal"], t:"1743-01-01", b:"Pritvi Narayan Şah Gorkha tahtına çıktı", tur:"hukumdar", onem:5, dunya:2, kapsam:"ic",
   etiket:["hukumdar","kurulus","konu-siyasi","konu-hanedan"], yer_id:"Katmandu",
@@ -275,7 +275,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { kimlik:"m-014519", taraflar:["nepal"], t:"1806-04-01", b:"Bhimsen Thapa muhtâr (başvezir) olarak iktidarı ele aldı", tur:"darbe", onem:4, dunya:1, kapsam:"ic",
   etiket:["darbe","siyaset","darbe-siyasi","konu-siyasi","konu-darbe"], yer_id:"Katmandu",
   d:"[Nepal — Gorkha] Saray kırımının ardından yönetimi eline alan Thapa, otuz yıl boyunca ülkeyi kralın adına yönetti ve orduyu Avrupa usulünde düzenlemeye çalıştı. Nepal'de gerçek iktidarın kraldan başvezire kayması ilk defa bu dönemde kalıcılaştı.",
-  kaynak:"bulunamadı — dayanak: John Pemble, The Invasion of Nepal; Cambridge History of India, V" },
+  kaynak:"Whelpton, A History of Nepal (2005) kronoloji s.xi-xii: '1806 April Assassination of Rana Bahadur Shah and beginning of Bhimsen Thapa's predominance'; metin: 'in 1806 he was himself assassinated... Bhimsen Thapa seized control'; Landon, Nepal I (1928) Ek II başbakanlar listesi: Bhim Sen Thapa Prime Minister '?th April 1806' (gün OCR'da okunamadı)" },
 
 { kimlik:"m-014754", taraflar:["nepal"], t:"1814-11-01", b:"İngiliz-Nepal (Gorkha) Savaşı başladı", tur:"savas", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","savas","konu-askeri"], yer_id:"Katmandu",
@@ -310,7 +310,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { kimlik:"m-016619", taraflar:["nepal"], t:"1901-06-26", b:"Dev Şemşer'in devrilmesiyle Rana idaresinde reform denemesi sona erdi", tur:"kriz", onem:3, dunya:1, kapsam:"ic",
   etiket:["siyaset","reform","konu-siyasi","konu-islahat"], yer_id:"Katmandu",
   d:"[Nepal — Rana] Okul açmak, gazete çıkarmak ve kölelik reformuna girişmek isteyen başvezir, birkaç ay içinde aile içi bir darbeyle uzaklaştırıldı. Rana düzeninin kendi içinden gelen değişimi bile kaldıramadığı bu vaka, XX. yüzyıl başındaki durgunluğun sebebini açıklar.",
-  kaynak:"bulunamadı — dayanak: Cambridge History of India, VI; John Whelpton, A History of Nepal" },
+  kaynak:"Landon, Nepal I (1928) Ek II başbakanlar listesi ve Rana soy tablosu: Deva Sham Sher Prime Minister 5 Mart 1901, 'removed from office 26th June 1901', ö. 20 Şubat 1914; Whelpton (2005) s.~: Dev Şemşer 1901'de maharaja, kardeşlerince 114 gün sonra devrildi (Bir'in ölümünü 'Nisan 1901' yazar, Landon 5 Mart)" },
 
 { kimlik:"m-017763", taraflar:["nepal"], t:"1923-10-29", b:"Nepal, İngiltere ile tam bağımsızlığını tanıyan antlaşmayı müzakere ediyordu", gun:"1923", tur:"diplomasi", onem:5, dunya:3, kapsam:"dis",
   etiket:["diplomasi","bagimsizlik","konu-siyasi","konu-diplomasi"], yer_id:"Katmandu",
@@ -396,7 +396,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { kimlik:"m-012027", taraflar:["racput"], t:"1605-01-01", b:"Çâvend'de Râgamâlâ dizisi resmedildi; Mevâr minyatür ekolü doğdu", tur:"kultur", onem:4, dunya:2, kapsam:"ic",
   etiket:["kultur","minyatur","konu-kisiler","konu-sanat","konu-kultur"], yer_id:"Udeypûr (Udaipur)",
   d:"[Racput — Mevâr] Ressam Nisârüddin'in Çâvend'de tamamladığı Râgamâlâ albümü, tarihi kesin olarak bilinen ilk Racput minyatür dizisidir. Bâbürlü sarayının İran etkisindeki üslûbundan ayrı, parlak renkli ve halk anlatısına yakın bir resim dili burada kuruldu. (Çâvend, Udeypûr yakınlarındaki geçici başşehirdir.)", ic_not_d:"yer_id yakın kayıtlı yerleşime bağlandı; konum açıklaması okur metninde bırakıldı",
-  kaynak:"bulunamadı — dayanak: Cambridge History of India, IV; B. N. Goswamy, Indian painting üzerine standart çalışmaları" },
+  kaynak:"Kumar Sangram Singh, Mewar Painting (Nawalgarh; archive.org mewarpainting250215std tam metin): 'Amar Singh (1597-1620)... a set of Raga-Mala painted at Chavanda in 1605... executed by Nirsaradi'; Moti Chandra'dan: 'The beginning of the Mewar school, at least as seen in 1605...'" },
 
 { kimlik:"m-012142", taraflar:["racput","babur-imparatorlugu"], t:"1615-02-05", b:"Mevâr, Cihangir'le antlaşma yaparak Bâbürlü üstünlüğünü kabul etti", tur:"antlasma", onem:5, dunya:3, kapsam:"dis",
   etiket:["antlasma","tabiiyet","konu-siyasi","konu-diplomasi"], yer_id:"Udeypûr (Udaipur)",
@@ -792,7 +792,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { kimlik:"m-017563", taraflar:["nepal"], t:"1920-07-01", b:"Nepal'de sati (dul yakma) yasaklandı", tur:"sosyal", onem:5, dunya:3, kapsam:"ic",
   etiket:["sosyal","hukuk","kadin","konu-sosyal","konu-hukuk"], yer_id:"Katmandu",
   d:"[Nepal — Rana] Çandra Şemşer'in ilânıyla, kocası ölen kadınların yakılması suç sayıldı. Hindistan'da 1829'da yasaklanan uygulamanın Nepal'de doksan yıl daha sürmesi, ülkenin dışa kapalılığının toplumsal bedelidir.",
-  kaynak:"bulunamadı — dayanak: John Whelpton, A History of Nepal; A. Höfer, The Caste Hierarchy and the State in Nepal" },
+  kaynak:"Landon, Nepal II (1928) Ek (Chandra Sham Sher'in Nepal'e dair bildirisi): 'In 1920 sati ... was definitely and resolutely forbidden by the Nepalese Government'; Whelpton (2005) s.~ sözlük: Chandra Shamsher sati'nin resmî kaldırılmasından sorumlu (tarih vermez)" },
 
 // ── TRAVANKUR ──────────────────────────────────────────────────────────────
 
@@ -814,7 +814,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { kimlik:"m-014897", taraflar:["travankur"], t:"1821-10-01", b:"Kottayam'da matbaa kuruldu; Malayalam basılı kitapla tanıştı", tur:"kultur", onem:5, dunya:3, kapsam:"ic",
   etiket:["matbaa","dil","egitim","imar","islahat","konu-bilim","konu-kultur","konu-imar","konu-egitim","konu-islahat"], yer_id:"Koçin (Kochi)",
   d:"[Travankur] Misyoner Benjamin Bailey'nin döktüğü Malayalam harfleriyle çalışan matbaa, dilin ilk sözlüğünü ve okul kitaplarını bastı. Basılı Malayalam, Kerala'nın yüksek okuryazarlık geleneğinin teknik temeli oldu. (Kottayam, Koçin'in güneydoğusundadır.)", ic_not_d:"yer_id yakın kayıtlı yerleşime bağlandı; konum açıklaması okur metninde bırakıldı",
-  kaynak:"bulunamadı — dayanak: Robin Jeffrey, a.g.e.; A. Sreedhara Menon, A Survey of Kerala History" },
+  kaynak:"[I. H.] Hacker, A Hundred Years in Travancore 1806-1906 (London 1908; archive.org ahundredyearsin00hackgoog tam metin): Mead 1820'de Nagercoil'de matbaa kurdu, 'the first printing press ever introduced into Travancore, preceding the Kottayam press by about a year'" },
 
 { kimlik:"m-015231", taraflar:["travankur"], t:"1837-01-01", b:"Trivandrum Rasathanesi kuruldu", tur:"bilim", onem:4, dunya:3, kapsam:"ic",
   etiket:["astronomi","bilim","kurum","imar","konu-burokrasi","konu-bilim","konu-imar"], yer_id:"Trivandrum (Thiruvananthapuram)",
