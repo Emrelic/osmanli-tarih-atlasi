@@ -80,6 +80,22 @@ Saat düzeltmesi: önceki sürümlerdeki 21:20 / 21:50 / 23:10 saatleri ölçül
   Ana veri için bulgu (dokunulmadı, kronoloji_bizans.js): 1399-01-01 → 10 Ara 1399 (Magoulias) · 1400-12-01 → 21 Ara 1400 ·
   1354-01-01 → 4/10 Ara 1354 (çelişkili). Kronolojide eksik madde: 1204 (r4a), Yermük 636 ve 717-718 (r3a/r3b), Malazgirt, Kleidion.
 
+- ROMA programı dalga 5 (bitiş 22:44; 3 Sonnet ajanı, ~565 bin alt ajan tokeni; beş dalga toplamı ~3,16 milyon). GÜNCEL UÇLAR (22:44, daldan):
+  r3a dd4b290b8 (45 madde, 28 günlü) · r3b 9cd430db6 (29, 18 günlü) · r3c 074a7683c (35, 19 günlü) · r4a e4a2c85a3 (10, 9 günlü) ·
+  R3-kisi ba47853af (15) · R3-kisi2 b43026f93 (15) · R4-kisi 5721c24fa (13) · R3-savas 3bbd6d841 (12) · R4-savas 9fa0f798b (12) ·
+  R3-ekokuma 031eab264 (6) · R4-ekokuma 2bfd8315e (6) · R3R4-ekokuma2 9c8ae8c64 (7) · R3R4-gorsel 7484885d2 (9 kayıt/11 görsel).
+  TOPLAM 13 dal: 119 kronoloji maddesi (74 günlü) · 43 kişi kartı · 24 savaş · 19 ek okuma · 9 görsel kaydı.
+  (Düzeltme: MAC'e daha önce "141 kronoloji maddesi" yazıldı, yanlış; doğrusu 119.)
+  Dalga 5 hakem kararları: Hieria 10 Şub 754 kesin · ikon iadesi 11 Mar 843 · I. Leon ölümü 18 Oca 474 (bağımsızlık kanıtsız, beyanlı) ·
+  Pragmatica Sanctio 13 Ağu 554 (belgenin "Idibus augusti" formülü) · Anastasios ölümü 9 Tem 518 · Iustinianos ölümü 14 Kas 565 ·
+  Zenon Ağu 476 · II. Konstans Eyl 641 · IV. Romanos ölümü 1072 (1073 yanlış okumaydı), başı 1068.
+  Hâlâ açık: VI. Konstantinos 15/19 Ağu 797 · Maurikios 27 Kas 602 (tek birincil) · I. Iustinos cülûsu (tek kaynak) ·
+  I. Romanos ortak imparatorluk 919/920 · VIII. Konstantinos ölümü 11/12 Kas 1028 · I. Aleksios cülûsu · Kantakuzenos günü · Çaka Bey.
+  Ana veri bulguları (dokunulmadı): Kleidion çift kayıt tutarsız (kronoloji_cok_once1281_avrupa.js:22 `1014-01-01` ↔
+  olaylar_ortacag_bizans_balkan.js:42 `1014-07-29`; 29 Temmuz artık CMH IV + Finlay ile çift teyitli) · 15 Ağu 1261 "taç giydi"
+  (CMH IV: şehre giriş günü) · 6 Eki 1014 Samuil'in ölümü kaynakta yok · Dorylaion 1176 "boşalttı" (TDV: yıkmadı) ·
+  Bayezid ablukası 1391'den "on bir yıl" (TDV: 1394).
+
 ## Yarım (neden, nerede)
 - Commit'siz dosyalı 34 ağaç var, ama içerik artık yok: üretilmiş `paket_*.js` (bayat paketle çıktısı,
   commit'lenmez) + log/artık. Artıklar (KOSU38-DENETLE, KOSU39-INIS-MESAJ, kosu39-oncelik.ps1, olcum-1128
