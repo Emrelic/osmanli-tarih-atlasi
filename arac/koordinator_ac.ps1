@@ -11,7 +11,10 @@ $ErrorActionPreference = 'Continue'
 # Refresh the user-level /devir skill. cmd redirect keeps the UTF-8 bytes unchanged.
 $hedef = Join-Path $HOME '.claude\skills\devir'
 New-Item -ItemType Directory -Force -Path $hedef | Out-Null
-git -C $Kaynak fetch --quiet origin
+# Only the two refs needed: fetching every branch took about 29 minutes on the slowest PC.
+Write-Host 'Updating the /devir skill...'
+git -C $Kaynak fetch --quiet --no-tags origin main
+git -C $Kaynak fetch --quiet --no-tags origin worktree-devir-skill
 foreach ($cift in @(@('.claude/skills/devir/SKILL.md', 'SKILL.md'), @('arac/devir.py', 'devir.py'))) {
     foreach ($ref in 'origin/main', 'origin/worktree-devir-skill') {
         git -C $Kaynak cat-file -e "${ref}:$($cift[0])" 2>$null
