@@ -12,6 +12,21 @@
   İki dal da denetle koşmadı (KASA kapısında); ikisi de `kronoloji_sinir_antik_roma.js` ve `yerlesimler.js`e
   dokunur (farklı satırlar). (21:50 güncellemesi)
 
+- ROMA programı dalga 1 (23:10; 4 Sonnet ajanı, ~650 bin alt ajan tokeni; yalnız yeni dosya, index.html'e bağlı değil,
+  `kimlik` yok, denetle koşmadı). Ölçüm daldan:
+  | Dal | Commit | Dosya | Madde | Günlü | Ay | Yıl |
+  |---|---|---|---|---|---|---|
+  | roma-R3-1208-a (395-641) | 6c237cb14 | data/kronoloji_bizans_r3a.js | 39 | 20 | 0 | 19 |
+  | roma-R3-1208-b (641-867) | 5bcdb572e | data/kronoloji_bizans_r3b.js | 29 | 11 | 0 | 18 |
+  | roma-R3-1208-c (867-1081) | 67161ea5a | data/kronoloji_bizans_r3c.js | 39 | 9 | 3 | 27 |
+  | roma-R4-1208-a (1081-1204, 1261-81) | 6561d38e8 | data/kronoloji_bizans_r4a.js | 6 | 3 | 0 | 3 |
+  Toplam 113 madde. Okunan: TDV, Bury (LacusCurtius + archive.org), DIR (roman-emperors.sites.luc.edu).
+  Okunamayan: Ostrogorsky, Treadgold, ODB, PBW, Britannica, Theophanes. R4a dar: dilimin ~38 olayı atlasta zaten var.
+  Hakemlik bekleyen çelişkiler (ic_not'ta): İtalya 553/555 · Kartaca 533/534 · Henotikon 481/482 · Hieria 753/754 ·
+  Akroinon 739/740 · Dazimon günü · Ani 1064/1065 · İznik 1075/1078/1081 · Vaspurakan 1021.
+  Yerleşim bulgusu (yazılmadı): Abydos, Kirşehir, Hasankale atlasta yok.
+  Borç: R3a'da 400'ler hâlâ ince (Chrysostomos 404, veba 541-42, Dara 530 vb. bulunamadı); R4a'da kaynaksız silinen 10 başlık.
+
 ## Yarım (neden, nerede)
 - Commit'siz dosyalı 34 ağaç var, ama içerik artık yok: üretilmiş `paket_*.js` (bayat paketle çıktısı,
   commit'lenmez) + log/artık. Artıklar (KOSU38-DENETLE, KOSU39-INIS-MESAJ, kosu39-oncelik.ps1, olcum-1128
