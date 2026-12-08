@@ -292,22 +292,4 @@ window.GORSEL_MADDE_BIZANS = [
     lisans_olcum:  "KABUL (Commons API, 8 Aralık 2026) · LicenseShortName 'CC0' · kategori CC-Zero, Ioannes VIII Palaiologos medal, Images from the National Gallery of Art (Open Access)",
     not:           "Madalya, imparatorun Ferrara-Floransa Konsili'ne gelişi (1438) sırasında yapıldı; bağlanan maddeler: 1437 (İtalya'ya gidiş) ve 1439-07-06 (Floransa birliği ilanı). Met'teki aynı model dökümü (File:Medal- John VIII Palaeologus MET DT3575.jpg, CC0) Commons'ta 'model 1439 (belki 17. yy dökümü)' diye ayrı beyanlıdır ve alınmadı. NGA sayfası OKUNMADI (Commons beyanı)."
   },
-
-  // ── 10. THEODOSIUS SURLARI — fotoğraf (CC BY-SA 2.0; ŞEMA ÇELİŞKİSİ, üst yoruma bak) ──
-  {
-    id:            "0413-01-01-theodosius-surlari-raddato-2017",
-    tur:           "madde",
-    olay:          ["0413-01-01|surları", "0447-01-01|surlar"],
-    url:           "assets/gorseller/0413-01-01-theodosius-surlari-raddato-2017.jpg",
-    baslik:        "Konstantinopolis'in Theodosius (kara) surları — fotoğraf, 2017",
-    gorsel_alt:    "İstanbul'daki Theodosius (kara) surlarının bir bölümünün, 21 Ekim 2017'de çekilmiş fotoğrafı",
-    eser:          "Theodosian Walls of Constantinople, Istanbul (Flickr kimliği 24053561188, Commons aktarımı)",
-    sanatci:       "Carole Raddato (fotoğrafçı; Frankfurt) — yapı: 413 ve 447 inşa/onarım, Bizans",
-    yil:           "2017 (fotoğraf); yapı 413'ten, 447 depremi sonrası onarılmıştır",
-    lisans:        "CC-BY-SA-2.0",
-    gorsel_kaynak: "https://commons.wikimedia.org/wiki/File:Theodosian_Walls_of_Constantinople,_Istanbul_(24053561188).jpg",
-    kesinlik:      "donem-sonrasi-tasvir",
-    lisans_olcum:  "KABUL SARTLI (Commons API, 8 Aralık 2026) · LicenseShortName 'CC BY-SA 2.0' · Artist: Carole Raddato · şema jeton kümesinde YOK — görev emri (CC BY-SA kabul) ile SEMA-GORSEL-MADDE-0913 (CC-BY-SA = RED) ÇELİŞİYOR; KASA karar versin. Gösterimde yazar adı + lisans bağlantısı ZORUNLU",
-    not:           "Fotoğraf çağdaş yapıyı DEĞİL, bugünkü (onarılmış) yapıyı gösterir; 'çağdaş görsel' değildir. 0413 maddesi 'kara surları Anthemios döneminde yapıldı', 0447 maddesi 'deprem surları yıktı; Konstantinos onardı' — bağlar bu iki maddedir. Commons'taki 'PD-user' beyanlı alternatifler (Walls of Constantinople 1.jpg ve Theodosian Walls in Constantinople 2.jpg) yazar adı belirtilmediği için alınmadı."
-  }
 ];
