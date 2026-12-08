@@ -1,16 +1,19 @@
 #!/usr/bin/env python3
-"""Açık duran bilgisayarlarda Claude Remote Control'ü uzaktan başlatır (Tailscale + SSH).
+"""Seçilen bilgisayarlarda Claude koordinatör oturumunu uzaktan açar (Tailscale + SSH).
 
-  uyandir.py durum                    Tailscale cihazları ve kayıtlı makinelere erişim
-  uyandir.py kaydet AD kullanici@host bir makineyi kaydet (~/.atlas-makineler.json, depoya girmez)
-  uyandir.py uyandir [AD ...] [--kuru]  kayıtlı (ya da adı verilen) makinelerde bekçi görevini tetikle
+  uyandir.py durum                      Tailscale cihazları ve kayıtlı makinelere erişim
+  uyandir.py kaydet AD kullanici@host   makineyi kaydet (~/.atlas-makineler.json, depoya girmez)
+  uyandir.py uyandir AD [AD ...] [--proje atlas] [--kuru]
+                                        yalnız adı verilen makinelerde koordinatör aç (`hepsi` de olur)
 
-Uzakta tek bir komut çalışır: o makinede zaten kurulu olan `Claude-RC-Bekci` zamanlanmış görevini
-başlatmak. Kapalı bilgisayarı açmaz. "tetiklendi" oturum çevrimiçi demek DEĞİLDİR: ListAgents ile bak.
-Çıkış: 0 hepsi tamam · 1 en az bir makine başarısız · 2 ölçülemedi.
+Uzakta tek bir komut çalışır: kurulumda kaydedilen `Koordinator-<proje>` zamanlanmış görevini
+başlatmak. O görev Remote Control açık bir `claude` oturumu açıp `/devir makine <AD>` yazar.
+Kapalı bilgisayarı açmaz; kullanıcı oturumu açık değilse görev çalışmaz. "tetiklendi" oturum
+çevrimiçi demek DEĞİLDİR: ListAgents ile bak. Çıkış: 0 tamam · 1 başarısız var · 2 ölçülemedi.
 """
 import json
 import os
+import re
 import shutil
 import socket
 import subprocess
@@ -18,7 +21,6 @@ import sys
 
 KAYIT = os.path.join(os.path.expanduser("~"), ".atlas-makineler.json")
 ADLAR = ("KASA", "HAVVA", "UMIT", "EMRELIC", "LAB")
-GOREV = "Claude-RC-Bekci"
 
 
 def dur(mesaj, kod=2):
@@ -89,11 +91,16 @@ def kaydet(ad, hedef):
     print("kaydedildi: %s -> %s" % (ad, hedef))
 
 
-def uyandir(adlar, kuru):
+def uyandir(adlar, kuru, proje):
     k = kayitlar()
-    adlar = [a.upper() for a in adlar] or sorted(k)
+    if not re.fullmatch(r"[A-Za-z0-9_-]+", proje):
+        dur("geçersiz proje adı", 1)
+    adlar = [a.upper() for a in adlar]
+    if adlar == ["HEPSI"]:
+        adlar = sorted(k)
     if not adlar:
-        dur("kayıtlı makine yok: önce `kaydet`", 2)
+        dur("hangi makineler? adlarını ver ya da `hepsi` (kayıt yoksa önce `kaydet`)", 1)
+    gorev = "Koordinator-" + proje
     tailscale()
     hata_var = False
     for ad in adlar:
@@ -102,7 +109,7 @@ def uyandir(adlar, kuru):
             hata_var = True
             continue
         komut = ["ssh", "-o", "BatchMode=yes", "-o", "ConnectTimeout=8",
-                 "-o", "StrictHostKeyChecking=accept-new", k[ad], 'schtasks /run /tn "%s"' % GOREV]
+                 "-o", "StrictHostKeyChecking=accept-new", k[ad], 'schtasks /run /tn "%s"' % gorev]
         if kuru:
             print("%-8s kuru: %s" % (ad, " ".join(komut)))
             continue
@@ -112,7 +119,7 @@ def uyandir(adlar, kuru):
             continue
         kod, cikti, hata = calistir(komut)
         if kod == 0:
-            print("%-8s bekçi görevi tetiklendi" % ad)
+            print("%-8s %s görevi tetiklendi" % (ad, gorev))
         else:
             son = (hata or cikti).splitlines()
             print("%-8s BAŞARISIZ (%d): %s" % (ad, kod, son[-1] if son else "çıktı yok"))
@@ -129,7 +136,15 @@ def main():
     elif a[:1] == ["kaydet"] and len(a) == 3:
         kaydet(a[1], a[2])
     elif a[:1] == ["uyandir"]:
-        uyandir([x for x in a[1:] if x != "--kuru"], "--kuru" in a)
+        kalan = [x for x in a[1:] if x != "--kuru"]
+        proje = "atlas"
+        if "--proje" in kalan:
+            i = kalan.index("--proje")
+            if i + 1 >= len(kalan):
+                dur(__doc__, 1)
+            proje = kalan[i + 1]
+            del kalan[i:i + 2]
+        uyandir(kalan, "--kuru" in a, proje)
     else:
         dur(__doc__, 1)
 

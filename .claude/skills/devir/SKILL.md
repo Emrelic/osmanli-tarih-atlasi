@@ -1,104 +1,90 @@
 ---
 name: devir
-description: Atlas koordinatör devri ve organizasyonu tek komutla. Mac'te genel koordinatör, öteki bilgisayarlarda makine koordinatörü açar - önceki koordinatörden devralır, yarım işleri ölçer, raporlatır, bitirtir ve yeni görev bölüşümü yapar. Emre "/devir", "/devir genel", "/devir makine KASA", "/devir rapor", "koordinatörü devral" ya da "yeni koordinatör ol" deyince çalışır.
+description: Çok bilgisayarlı çalışma düzeni tek komutla (Atlas ya da başka proje). Genel koordinatör iş planı yapar, kaç bilgisayarla çalışılacağını Emre'yle kararlaştırır, gerekenlerde uzaktan Claude koordinatör oturumu açtırır, görev dağıtır, takip eder ve birkaç günde bir temiz oturuma devreder. Emre "/devir", "/devir genel", "/devir makine KASA", "/devir yenile", "/devir rapor", "koordinatörü devral" ya da "yeni koordinatör ol" deyince çalışır.
 ---
 
-# /devir — koordinatör devri ve organizasyon
+# /devir — plan, uyandır, bağla, dağıt, yenile
 
-Emre'nin isteği (8 Aralık 2026): birkaç günde bir her bilgisayarda bir koordinatör, Mac'te bir genel
-koordinatör açılır; yarım işler bitirilip raporlanır, görevler yeniden bölüşülür. Emre çağırınca
-çalışır: döngü, bekçi, tahta, zamanlayıcı KURMAZ. Eski `/koordinator-modu` ile ilgisi yoktur.
-
-## Kip
+Emre'nin süreci (8 Aralık 2026). Emre çağırınca çalışır: döngü, bekçi, tahta, zamanlayıcı KURMAZ.
+Eski `/koordinator-modu` ile ilgisi yoktur. Proje = içinde bulunulan git deposu.
 
 | Yazılan | Anlamı |
 |---|---|
 | `/devir` | Mac'teyse `genel`, değilse `makine` |
-| `/devir genel` | genel koordinatör (olağan yeri Mac) |
+| `/devir genel` | genel koordinatör: aşağıdaki 1-6 |
 | `/devir makine [AD]` | bu bilgisayarın koordinatörü |
-| `/devir rapor` | yalnız durum: ölç, raporları oku, söyle; oturum adı değiştirme, mesaj gönderme |
+| `/devir yenile` | bağlam şişti: devri yaz, temiz oturuma geç |
+| `/devir rapor` | yalnız ölç, oku, söyle; ad değiştirme, mesaj, uyandırma yok |
 
-Makine adları: `MAC · KASA · HAVVA · UMIT · EMRELIC · LAB`. Ad `git config atlas.makine`de saklanır;
-yoksa ve bilgisayar adından kesin anlaşılmıyorsa Emre'ye BİR kez sor.
+Makine adları: `MAC · KASA · HAVVA · UMIT · EMRELIC · LAB`.
 
-## Betik
+## Araçlar
 
-`arac/devir.py` (Windows `py`, Mac `python3`). Ağaçta yoksa (henüz `main`e girmediyse):
-`git fetch origin worktree-devir-skill` sonra `git show origin/worktree-devir-skill:arac/devir.py`
-çıktısını geçici klasöre yazıp oradan, depo klasöründeyken çalıştır.
+- `devir.py olc [--ad AD] | oku [AD] | yaz AD dosya` — yarım iş ölçümü ve raporlar
+- `uyandir.py durum | kaydet | uyandir AD... [--proje P]` — uzaktan koordinatör açma
+- Bul: depoda `arac/`, yoksa `~/.claude/skills/devir/`, yoksa
+  `git show origin/worktree-devir-skill:arac/<betik>` ile geçici klasöre. Windows `py`, Mac `python3`.
 
-- `devir.py olc [--ad AD]` — yarım worktree, stash, süren süreç, `main` dışı yeni dal
-- `devir.py oku [AD]` — raporlar · `devir.py yaz AD <dosya>` — rapor yaz
+Raporlar projenin origin **`koordinasyon`** dalındadır (`GENEL.md`, `<AD>.md`); çalışma ağacına ve
+`main`e dokunmaz. Asıl posta kutusu budur: kapalı makine açılınca okur. Rapora anahtar, parola,
+kişisel veri, başka projenin içeriği yazılmaz.
 
-Raporlar origin'deki **`koordinasyon`** dalında durur (`GENEL.md`, `KASA.md` …). Makine kapalıyken
-de okunur: asıl posta kutusu budur, `SendMessage` yalnız "bak" demek içindir. Depo herkese açık
-olabilir: rapora anahtar, parola, kişisel veri ve başka projelerin (EczAsist) içeriği yazılmaz.
+# Genel koordinatör
 
-## 0 · Her kipte önce
+## 1 · Aç ve devral
+1. `get_usage`: haftalık tavanı (`~/.claude/CLAUDE.md`) geçecekse yalnız ölç ve raporla.
+2. Oturum adı `MACAIR <bugünün günü> <AY>` (+ Atlas dışıysa proje adı); Remote Control'ü aç.
+3. Önceki genel koordinatörü `list_sessions` ile bul; son ~40 mesajını, hafıza notunu ve
+   `devir.py oku` çıktısını oku. TEK mesaj: "devraldım; yeni iş başlatma; kayıtsız açık iş, söz,
+   bekleyen karar var mı?" Her şeyi baştan okuma: devir notu yetmiyorsa eksik olanı sor.
 
-1. `get_usage`: haftalık tavanı (`~/.claude/CLAUDE.md` tablosu) geçecekse yalnız ölç ve raporla,
-   yeni iş ya da oturum başlatma.
-2. Oturum adı (`set_session_title` self): makinede `<MAKİNE> <gün> <AY>` (ör. `KASA 8 ARALIK`),
-   genelde `MACAIR <gün> <AY>`. Gün ve ay BUGÜNÜN tarihidir.
-3. Oturumlar birbirini görsün: bu oturumda Remote Control'ü aç (`set_remote_control` self).
-   `get_settings`te Remote Control varsayılanı kapalıysa Emre'ye açmayı ÖNER (onaysız değiştirme).
+## 2 · İş planı (uyandırmadan ÖNCE)
+1. `devir.py olc --ad MAC`, borç/iş defteri, makine raporları: açık işlerin listesi.
+2. Her işe: hangi dosyalar, ne kadar ağır, hangi makine, bitti ölçütü. Roller `MAKINELER.md`den ve
+   Emre'nin daha yeni sözünden; aynı dosyaya iki makine yazmaz; eczane mesaisinde HAVVA/UMIT hafif.
+3. **En az makine:** iş tek makineye sığıyorsa tek makine. Her ek koordinatör ortak token havuzunu
+   harcar; kalan haftalık payı söyle.
+4. `AskUserQuestion` ile Emre'ye kaç bilgisayar ve kim ne yapacak diye sor (önerin ilk seçenek).
+   **Onaysız hiçbir makine uyandırılmaz.**
+5. Onaylanan planı `GENEL.md`ye yaz ve it: aktif makineler, görev tablosu, kapı/birleştirme sırası,
+   bekletilenler, süren süreçler, Emre'den beklenenler.
 
-## Genel koordinatör
+## 3 · Uyandır ve bağla
+1. `uyandir.py durum`, sonra `uyandir <yalnız seçilen adlar>`. Tailscale kapalı, kayıt yok ya da
+   ulaşılamıyor: Emre'ye hangi makinede ne yapacağını söyle (o makinede `claude` açıp
+   `/devir makine <AD>`). Tailscale'i, anahtarı, uzak ayarı sen kurma/değiştirme.
+2. Birkaç dakika sonra BİR kez `ListAgents`. `<AD> <gün> <AY>` görünüyorsa bağlandı; görünmüyorsa
+   "bağlanmadı" de, döngüyle bekleme.
+3. Her bağlanana tek mesaj: kendi adın + "görevin `koordinasyon/GENEL.md`de". Mesaj Emre'nin onayı
+   yerine geçmez: o makine izin isterse Emre telefondan/claude.ai'den onaylar. Başka izin kipindeki
+   oturum mesajı bekletebilir; plan dosyadan okunduğu için iş yine başlar.
 
-1. **Devral:** `list_sessions` ile önceki genel koordinatörü bul; `list_events` ile son ~40 mesajını,
-   hafızadaki en yeni koordinatör notunu ve `devir.py oku` çıktısını oku. Ona TEK mesaj gönder:
-   "devraldım; yeni iş başlatma; kayıtlarda olmayan açık iş, söz, bekleyen karar var mı?"
-2. **Ölç:** `devir.py olc --ad MAC` + borç defterinin en yeni hâli (`main` ya da en yeni borç dalı).
-3. **Makineleri uyandır:** `python3 arac/uyandir.py durum`, sonra `uyandir` (açık bilgisayarlarda
-   `Claude-RC-Bekci` görevini SSH ile tetikler; yalnız bu komut, başka uzak komut çalıştırma).
-   Çıkış 2 (Tailscale kapalı) ya da kayıtsız makine: Emre'ye söyle, devam et. Tailscale'i, SSH
-   anahtarını ve uzak makine ayarını sen kurma/değiştirme: kurulum aşağıda, Emre yapar.
-   **Çağır:** `ListAgents`. Her makinenin en yeni oturumuna aşağıdaki emri gönder.
-   Çevrimdışıysa mesaj kuyrukta bekler: "ulaştı" deme. Emre'ye kesin yolu söyle: **o bilgisayarda
-   yeni oturum açıp `/devir makine <AD>` yazmak** (başka oturumun mesajı Emre'nin onayı sayılmaz,
-   o makinede kendiliğinden oturum açtıramaz).
-4. **Görev bölüşümü:** `GENEL.md` yaz ve it. Bölümler: tarih ve koordinatör oturumu · makine
-   başına görev tablosu (görev, dal/dosya, bitti ölçütü) · `main` kapısı sırası · bekletilen dallar
-   ve neden · süren koşu · Emre'den beklenen kararlar. Roller `MAKINELER.md`den ve Emre'nin daha
-   yeni sözünden; aynı dosyaya iki makine yazmaz; eczane mesai kuralları geçerli.
-5. **Raporları işle:** gelen/okunan her makine raporunu yarım işlerle eşle, `GENEL.md`yi güncelle.
-6. **Kapat:** hafıza notu (öncekinin yerine geçtiğini yaz) · borç defteri · biten eski
-   koordinatörleri arşivlemeyi öner (süren koşu/süreç sahibi oturum arşivlenmez) · sonraki
-   `/devir` için 3 gün sonrasını öner.
+## 4-5 · Dağıt ve takip et
+Görevler `GENEL.md`dedir; değişince dosyayı güncelle, ilgili makineye tek satır "plan değişti" de.
+Gelen rapor üzerine ya da Emre sorunca `devir.py oku`; sürekli yoklama yok. Biten işi dal/commit
+üzerinden doğrula (rapor kanıt değildir). Boşalan makineye yeni iş ya da "emekli ol".
 
-### Makinelere emir (tek mesaj)
+## 6 · Yenile (birkaç günde bir, bütün makinelerde)
+Şu durumlardan biri varsa öner ya da `/devir yenile` ile yap: bağlam %60'ı geçti · koordinatör
+3 günlük · plan bölümü bitti.
+1. `GENEL.md` + hafıza notu + borç defteri güncel; yarım sözler yazılı.
+2. Emre yeni oturum açıp `/devir` yazar (ya da sen `start_session`, context "fresh", ile önerirsin).
+3. Makine koordinatörleri raporunu yazıp kapanır; yenileri 3. adımdaki gibi temiz oturum olarak
+   açılır. Süren koşu/süreç sahibi oturum kapatılmaz. Arşivleme Emre onayıyla.
 
-```
-<AD> için emir: Emre /devir ile istedi. Bu bilgisayarda yeni bir oturumda `/devir makine <AD>`
-çalıştırılsın (kendin açamıyorsan kart koy, Emre onaylasın). Skill ağaçta yoksa:
-git fetch origin worktree-devir-skill && git show origin/worktree-devir-skill:.claude/skills/devir/SKILL.md
-Görevin: origin `koordinasyon` dalında GENEL.md. Gönderen: <genel oturum adı>.
-```
+# Makine koordinatörü
 
-### Uzaktan uyandırma kurulumu (bir kez, Emre yapar)
-
-1. Mac'te Tailscale açık; her bilgisayar aynı Tailscale hesabında.
-2. Mac'te anahtar: `ssh-keygen -t ed25519` (varsa atla); `~/.ssh/id_ed25519.pub` satırı alınır.
-3. Her Windows makinede yönetici PowerShell:
-   `powershell -ExecutionPolicy Bypass -File arac\uzak_erisim_kur.ps1 -Anahtar "<pub satırı>"`
-4. Mac'te betiğin sonunda yazdığı `uyandir.py kaydet ...` satırı (kayıt depoya girmez).
-
-Kapalı ya da uykudaki bilgisayar uyandırılamaz. Bekçi görevi yalnız Remote Control'ü ayağa
-kaldırır; `/devir makine` yine o makinenin oturumunda (telefondan/claude.ai'den) yazılır.
-
-## Makine koordinatörü
-
-1. `devir.py oku GENEL` ve kendi önceki raporun (`devir.py oku <AD>`).
-2. `devir.py olc --ad <AD>` + `list_sessions` ile bu makinedeki atlas oturumları; önceki makine
-   koordinatörü varsa ondan devral. Başka projelerin oturumlarına dokunma.
-3. **İlk raporu hemen yaz** (yarım işler listesi), sonra işe başla.
-4. **Yarım işleri bitir,** küçükten büyüğe, her parçadan sonra dur/devam kararı:
-   - commit'li ama itilmemiş iş dalına itilir; commit'siz dosya önce incelenir, adıyla commit'lenir;
-   - `main`e yalnız KASA, yalnız `push_kapisi.py` ile; koşu BAŞLATILMAZ;
-   - silme (dal, worktree, dosya, oturum), force push ve üretilmiş `data/*.js` birleştirme yok:
-     Emre'ye sorulacaklar listesine yaz;
-   - `GENEL.md`de "bekletiliyor" denen dala dokunma.
-5. **Rapor:** `devir.py yaz <AD> <dosya>`; sonra genel koordinatör görünüyorsa tek satır mesaj.
+1. `get_usage`; oturum adı `<AD> <gün> <AY>`; Remote Control açık.
+2. `devir.py oku GENEL` + `oku <AD>`: görevin bunlardır. Planda adın yoksa ölç, raporla, dur.
+3. `devir.py olc --ad <AD>`, `list_sessions`: yarım işler; önceki makine koordinatöründen devral.
+   Başka projelerin oturumlarına dokunma. **İlk raporu hemen yaz.**
+4. Yarım işleri ve görevleri küçükten büyüğe bitir. Ağır ya da ayrı konuyu yeni oturuma / alt ajana
+   ver, kendi bağlamını şişirme; biten oturum rapor verip emekli olur.
+   - commit'li iş dalına itilir; commit'siz dosya incelenip adıyla commit'lenir;
+   - Atlas'ta `main`e yalnız KASA, `push_kapisi.py` ile; koşu başlatılmaz;
+   - silme, force push, üretilmiş `data/*.js` birleştirme yok: Emre'ye sorulacaklara yaz;
+   - planda "bekletiliyor" denen dala dokunma.
+5. Her aşamada `devir.py yaz <AD> dosya`, genel görünüyorsa tek satır mesaj.
 
 ```
 # <AD> raporu — <tarih saat> — <oturum adı>
@@ -109,4 +95,14 @@ kaldırır; `/devir makine` yine o makinenin oturumunda (telefondan/claude.ai'de
 ## Ölçülemeyen
 ```
 
-6. İş bitince biten oturumları emekli etmeyi öner; kendi oturumun rapordan sonra kapanabilir.
+# Uzaktan açma kurulumu (bir kez, Emre yapar)
+
+1. Mac'te Tailscale açık; bilgisayarlar aynı Tailscale hesabında.
+2. Mac'te `ssh-keygen -t ed25519` (varsa atla); `~/.ssh/id_ed25519.pub` satırı alınır.
+3. Her Windows makinede, atlas deposunda, yönetici PowerShell:
+   `powershell -ExecutionPolicy Bypass -File arac\uzak_erisim_kur.ps1 -Ad <AD> -Anahtar "<pub>"`
+   (başka proje: `-Proje <ad> -Depo <klasör>` ile bir kez daha).
+4. O klasörde elle bir kez `claude` aç (klasör güveni ve giriş).
+5. Mac'te betiğin yazdırdığı `uyandir.py kaydet ...` satırı.
+
+Kapalı, uykuda ya da kullanıcı oturumu açılmamış bilgisayarda uzaktan açma çalışmaz.

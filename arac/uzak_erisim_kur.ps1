@@ -1,9 +1,17 @@
-# One-time setup so the Mac can start Claude Remote Control on this Windows PC.
-# Run by the owner, in an ADMINISTRATOR PowerShell, on each PC:
-#   powershell -ExecutionPolicy Bypass -File uzak_erisim_kur.ps1 -Anahtar "ssh-ed25519 AAAA... mac"
+# One-time setup so the Mac can open a Claude coordinator session on this Windows PC.
+# Run by the owner, in an ADMINISTRATOR PowerShell, on each PC, from inside the atlas repo:
+#   powershell -ExecutionPolicy Bypass -File arac\uzak_erisim_kur.ps1 -Ad KASA -Anahtar "ssh-ed25519 AAAA... mac"
+# For another project add:  -Proje eczasist -Depo C:\path\to\project
 # What it does: installs OpenSSH Server, key login only, port 22 reachable ONLY from Tailscale
-# addresses (100.64.0.0/10), adds the Mac's PUBLIC key. ASCII only on purpose (PowerShell 5.1).
-param([Parameter(Mandatory = $true)][string]$Anahtar)
+# addresses (100.64.0.0/10), adds the Mac's PUBLIC key, and registers the scheduled task
+# Koordinator-<Proje> (no trigger; runs only while this user is logged on).
+# ASCII only on purpose (PowerShell 5.1).
+param(
+    [Parameter(Mandatory = $true)][ValidateSet('KASA', 'HAVVA', 'UMIT', 'EMRELIC', 'LAB')][string]$Ad,
+    [Parameter(Mandatory = $true)][string]$Anahtar,
+    [ValidatePattern('^[A-Za-z0-9_-]+$')][string]$Proje = 'atlas',
+    [string]$Depo = ''
+)
 
 $ErrorActionPreference = 'Stop'
 $admin = ([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole(
@@ -37,7 +45,19 @@ if (-not (Get-NetFirewallRule -Name 'Atlas-SSH-Tailscale' -ErrorAction SilentlyC
 }
 Restart-Service sshd
 
-Write-Host "DONE. On the Mac run:  python3 arac/uyandir.py kaydet <NAME> $env:USERNAME@$($env:COMPUTERNAME.ToLower())"
-if (-not (Get-ScheduledTask -TaskName 'Claude-RC-Bekci' -ErrorAction SilentlyContinue)) {
-    Write-Warning 'Scheduled task Claude-RC-Bekci was NOT found on this PC; the Mac cannot start Claude until it exists.'
-}
+$kaynak = Split-Path $PSScriptRoot -Parent
+if (-not $Depo) { $Depo = $kaynak }
+$yer = Join-Path $HOME '.claude\koordinator'
+New-Item -ItemType Directory -Force -Path $yer | Out-Null
+Copy-Item (Join-Path $PSScriptRoot 'koordinator_ac.ps1') $yer -Force
+$arg = '-NoExit -ExecutionPolicy Bypass -File "{0}" -Ad {1} -Depo "{2}" -Kaynak "{3}"' -f `
+    (Join-Path $yer 'koordinator_ac.ps1'), $Ad, $Depo, $kaynak
+$eylem = New-ScheduledTaskAction -Execute 'powershell.exe' -Argument $arg
+$kim = New-ScheduledTaskPrincipal -UserId "$env:USERDOMAIN\$env:USERNAME" -LogonType Interactive
+$ayar = New-ScheduledTaskSettingsSet -MultipleInstances IgnoreNew -ExecutionTimeLimit ([TimeSpan]::Zero) `
+    -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries
+Register-ScheduledTask -TaskName "Koordinator-$Proje" -Action $eylem -Principal $kim -Settings $ayar -Force | Out-Null
+
+if (-not (Get-Command claude -ErrorAction SilentlyContinue)) { Write-Warning 'claude CLI not found in PATH on this PC.' }
+Write-Host "DONE. On the Mac run:  python3 arac/uyandir.py kaydet $Ad $env:USERNAME@$($env:COMPUTERNAME.ToLower())"
+Write-Host "Open claude once by hand in $Depo (accept folder trust, check /login) before the first remote start."
