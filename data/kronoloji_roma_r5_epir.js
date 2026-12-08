@@ -38,14 +38,14 @@
 window.KRONOLOJI_ROMA_R5_EPIR = [
 
 { t:"1204-01-01", b:"Selânik Kralı Bonifacio'nun Yunanistan'ı almak için güneye yürümesi", tur:"toprak-kazanc",
-  onem:4, bolge_onem:3, dunya:1, taraflar:["selanik-kralligi"], yer_id:"Selanik",
+  onem:4, bolge_onem:3, dunya:1, taraflar:[], yer_id:"Selanik",
   etiket:["toprak-kazanc"], gun:"1204 sonbaharı", yer:"Selânik, Tesalya, Orta Yunanistan", kisiler:"Bonifacio di Monferrato",
   d:"Selânik kralı olarak yerleşen Monferratolu Bonifacio, 1204 sonbaharında kendisine düşen ama henüz alınmamış Yunan topraklarına yürüdü. Boudonitza ve Salona gibi yerleri baronlarına tımar olarak verdi; Atina ve Teb'i Othon de la Roche'a bıraktı.",
   kaynak:"Miller-E, «The Frankish Conquest of Greece» ve «The Marquisate of Boudonitza» · Teyit: DBI «Bonifacio I, marchese di Monferrato»",
   ic_not_d:"Gün yok; mevsim sonbahar. Eğriboz seferi depoda ayrı maddedir." },
 
 { t:"1204-01-01", b:"Bonifacio kuvvetlerinin Serez'i kuşatıp yağmalaması", tur:"kusatma",
-  onem:2, bolge_onem:2, dunya:1, taraflar:["selanik-kralligi"], yer_id:"Serez", odak_yer:["Serez"],
+  onem:2, bolge_onem:2, dunya:1, taraflar:[], yer_id:"Serez", odak_yer:["Serez"],
   etiket:["savas"], gun:"1204", yer:"Serez", kisiler:"Bonifacio di Monferrato",
   d:"Monferratolu Bonifacio komutasındaki Latinler Serez'i kuşattı ve yağmaladı. Şehir iki yıl sonra Bulgarların eline geçti.",
   kaynak:"TDV İslâm Ansiklopedisi «Serez», https://islamansiklopedisi.org.tr/serez",
