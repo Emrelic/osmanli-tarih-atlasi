@@ -18,6 +18,9 @@
 - Parti 6 (4600f9b60): yeni kişi/ek okuma/görsel partileri denetlendi. gorsel_bizans 11 yerel resim dalda yok; Commons lisansları uyuşuyor; ek okuma ciddi sorun 0; kişi teyit turu doğru.
 - Arşiv adayları (araç yok): "LAB" [653f70], "lab asist" [94b5e0] — çevrimdışı. Bu oturum (atlas-b3) emekliliğe hazır.
 
+- TDV ham eşleme parti 7 (doğu/güney komşuları 82 madde) + parti 4 düzeltmesi (Memlûk/Eretna ölü slug) → origin/lab-roma-denetim-1208 5d099c887.
+- SİTE ELEŞTİRİSİ (beş şapka + envanter + 14 adımlık yol haritası) → origin/lab-site-elestiri-1208 bdc34e6ae, denetim/SITE-ELESTIRI-1208.md. Araç: arac/site_tikla.mjs (tıklama/duman testi).
+
 ## Yarım (neden, nerede)
 - Eski worktree silme (lab-yazilim-denetim-1130, sehir-afrika-1116, scratchpad/deneme, C:/atlas-tahta) + stash drop:
   otomatik izin sınıflandırıcısı REDDETTİ. Hepsi yedekli; Emre elle yapmalı ya da izin vermeli.
