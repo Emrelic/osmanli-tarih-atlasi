@@ -1,0 +1,2706 @@
+{
+ "uretim": "site_denetim_materyal.py",
+ "kaynak_guven_tablo_ozet": "ffc377caa489",
+ "yuklenen_dosya": 414,
+ "yukleme_hatalari": [],
+ "evren": {
+  "devlet_kunye": 2315,
+  "dosya_kronoloji": 18881,
+  "kunye_kronoloji": 13443,
+  "kisi": 288,
+  "padisah": 41,
+  "savas_kunye": 204,
+  "SAVASLAR": 168,
+  "ek_okuma": 1094,
+  "gorsel_madde": 34
+ },
+ "A_kaynak": {
+  "kronoloji_dosya": {
+   "etiket": "Kronoloji maddesi (OLAYLAR*/KRONOLOJI_* dosyalari)",
+   "toplam": 18881,
+   "alan_yok": 1,
+   "bos": 0,
+   "bos_veya_yok": 1,
+   "guvenli_A": 12695,
+   "ikincil_B": 3280,
+   "taninmayan": 2343,
+   "guvensiz": 60,
+   "bulunamadi": 502,
+   "yalniz_vikipedi": 30,
+   "vikipedi_iceren": 215,
+   "tdv_iceren": 9524,
+   "zayif_toplam(guvensiz+taninmayan)": 2403,
+   "guvensiz_kodlar": {
+    "EL-KITABI": 34,
+    "VIKIPEDI": 11,
+    "POPULER-TARIH": 8,
+    "ADSIZ": 6,
+    "TDV": 5,
+    "NOT": 4,
+    "FMG": 3,
+    "WORLDHISTORY": 2,
+    "COUNTRYSTUDIES": 1,
+    "GLOBALSECURITY": 1,
+    "ROYALARK": 1,
+    "ARCHONTOLOGY": 1
+   },
+   "taninmayan_en_sik_parca": {
+    "SINIR-BENELUX": 51,
+    "VERI-MS1-1281": 47,
+    "nokta kaynağı yerlesimler_mo_*.js": 45,
+    "Cary, M. & Scullard, H. H., A History of Rome (Macmillan, 3.": 17,
+    "Hall, D. G. E., A History of South-East Asia, 4. baskı (Lond": 16,
+    "Anne Frank Huis (Maastricht)": 14,
+    "mevcut ilk dilimin kaynağı (ilgili yerleşim kaydı)": 13,
+    "künye roma-imp (f -0026-01-16, t 0395-01-17)": 12
+   },
+   "ornek": {
+    "damga_guvenli": [
+     "OLAYLAR[0]m-007851",
+     "OLAYLAR[1]m-008136",
+     "OLAYLAR[2]m-008193",
+     "OLAYLAR[3]m-008256",
+     "OLAYLAR[4]m-008488"
+    ],
+    "damga_taninmayan": [
+     "OLAYLAR_EK4[18]m-014861",
+     "OLAYLAR_EK4[19]m-014864",
+     "OLAYLAR_EK4[20]m-014887",
+     "OLAYLAR_EK4[57]m-015287",
+     "OLAYLAR_EK5[75]m-009300"
+    ],
+    "damga_ikincil": [
+     "OLAYLAR_ILIRYA0072[2]m-014680",
+     "OLAYLAR_EK8[15]m-015320",
+     "OLAYLAR_EK8[16]m-016363",
+     "OLAYLAR_EK8[20]m-016463",
+     "OLAYLAR_EK8[21]m-016618"
+    ],
+    "damga_bulunamadi": [
+     "OLAYLAR_EK8[18]m-016458",
+     "OLAYLAR_EK16[15]m-010989",
+     "OLAYLAR_EK16[16]m-014323",
+     "OLAYLAR_EK16[22]m-010597",
+     "OLAYLAR_EK16[30]m-011706"
+    ],
+    "alan_yok": [
+     "OLAYLAR_EK13[3]m-010170"
+    ],
+    "bos_veya_yok": [
+     "OLAYLAR_EK13[3]m-010170"
+    ],
+    "yalniz_vikipedi": [
+     "OLAYLAR_EK16[81]m-018335",
+     "OLAYLAR_EK16[83]m-018379",
+     "OLAYLAR_EK16[84]m-018411",
+     "OLAYLAR_EK16[86]m-018200",
+     "OLAYLAR_EK16[89]m-018203"
+    ],
+    "damga_guvensiz": [
+     "OLAYLAR_EK16[88]m-018199",
+     "KRONOLOJI_LEHISTAN[2]m-011568",
+     "KRONOLOJI_LEHISTAN[3]m-011573",
+     "KRONOLOJI_LEHISTAN[21]m-012545",
+     "KRONOLOJI_LEHISTAN[28]m-012711"
+    ],
+    "guvensiz_ornek": [
+     "OLAYLAR_EK16[88]m-018199",
+     "KRONOLOJI_LEHISTAN[2]m-011568",
+     "KRONOLOJI_LEHISTAN[3]m-011573",
+     "KRONOLOJI_LEHISTAN[21]m-012545",
+     "KRONOLOJI_LEHISTAN[28]m-012711"
+    ]
+   }
+  },
+  "kronoloji_kunye": {
+   "etiket": "Kunye kronolojisi (devletler.js kronoloji[])",
+   "toplam": 13443,
+   "alan_yok": 1888,
+   "bos": 0,
+   "bos_veya_yok": 1888,
+   "guvenli_A": 3932,
+   "ikincil_B": 4015,
+   "taninmayan": 1973,
+   "guvensiz": 1458,
+   "bulunamadi": 177,
+   "yalniz_vikipedi": 1147,
+   "vikipedi_iceren": 2469,
+   "tdv_iceren": 2453,
+   "zayif_toplam(guvensiz+taninmayan)": 3431,
+   "guvensiz_kodlar": {
+    "VIKIPEDI": 934,
+    "POPULER-TARIH": 237,
+    "WORLDHISTORY": 125,
+    "NOT": 83,
+    "GLOBALSECURITY": 75,
+    "WORLDSTATESMEN": 73,
+    "RULERS": 52,
+    "ARCHONTOLOGY": 43,
+    "HABER": 42,
+    "ROYALARK": 21,
+    "CHINAHIGHLIGHTS": 20,
+    "TURIZM": 17
+   },
+   "taninmayan_en_sik_parca": {
+    "Hall, D. G. E., A History of South-East Asia, 4. baskı (Lond": 12,
+    "D. Sharma 1959": 9,
+    "R.B. Singh 1964)": 9,
+    "Annuario Pontificio / papalık listeleri — web teyidi yapılam": 7,
+    "Abdur Rahman, The Last Two Dynasties of the Sahis (1976)": 7,
+    "John Stewart, African States and Rulers, 2006, s.237": 6,
+    "https://www.blackpast.org/global-african-history/events-glob": 6,
+    "PKSOI MONUSCO timeline": 6
+   },
+   "ornek": {
+    "alan_yok": [
+     "bizans#0",
+     "bizans#1",
+     "bizans#2",
+     "bizans#3",
+     "bizans#4"
+    ],
+    "bos_veya_yok": [
+     "bizans#0",
+     "bizans#1",
+     "bizans#2",
+     "bizans#3",
+     "bizans#4"
+    ],
+    "damga_guvenli": [
+     "bizans#5",
+     "bizans#8",
+     "bizans#13",
+     "memluk#0",
+     "memluk#2"
+    ],
+    "damga_ikincil": [
+     "habsburg#0",
+     "tver#2",
+     "tver#6",
+     "moskova#1",
+     "moskova#3"
+    ],
+    "damga_guvensiz": [
+     "pskov#1",
+     "pskov#4",
+     "pskov#6",
+     "pskov#8",
+     "tver#1"
+    ],
+    "guvensiz_ornek": [
+     "pskov#1",
+     "pskov#4",
+     "pskov#6",
+     "pskov#8",
+     "tver#1"
+    ],
+    "damga_taninmayan": [
+     "pskov#2",
+     "pskov#3",
+     "pskov#5",
+     "tver#8",
+     "moskova#6"
+    ],
+    "yalniz_vikipedi": [
+     "pskov#2",
+     "pskov#3",
+     "pskov#5",
+     "pskov#6",
+     "pskov#8"
+    ],
+    "damga_bulunamadi": [
+     "evfat#3",
+     "kaffa-kralligi#2",
+     "kaffa-kralligi#3",
+     "cimma-sultanligi#2",
+     "cimma-sultanligi#3"
+    ]
+   }
+  },
+  "devlet_kunye": {
+   "etiket": "Devlet kunyesi (devletler.js kaynak)",
+   "toplam": 2315,
+   "alan_yok": 0,
+   "bos": 0,
+   "bos_veya_yok": 0,
+   "guvenli_A": 1280,
+   "ikincil_B": 579,
+   "taninmayan": 246,
+   "guvensiz": 0,
+   "bulunamadi": 210,
+   "yalniz_vikipedi": 17,
+   "vikipedi_iceren": 60,
+   "tdv_iceren": 978,
+   "zayif_toplam(guvensiz+taninmayan)": 246,
+   "guvensiz_kodlar": {},
+   "taninmayan_en_sik_parca": {
+    "Hall, D. G. E., A History of South-East Asia, 4. baskı (Lond": 7,
+    "Shaw 2000": 5,
+    "IBER-1115c": 2,
+    "St John 2011": 2,
+    "HD Uganda": 2,
+    "HD Mauritius": 2,
+    "Fiji Sun": 2,
+    "https://www.socialscience.international/caribbean-integratio": 2
+   },
+   "ornek": {
+    "damga_guvenli": [
+     "bizans",
+     "memluk",
+     "safevi",
+     "afsar",
+     "kacar-esterabad"
+    ],
+    "damga_taninmayan": [
+     "kacar",
+     "funj",
+     "kaffa-kralligi",
+     "hehe",
+     "kazembe"
+    ],
+    "damga_bulunamadi": [
+     "novgorod",
+     "pskov",
+     "tver",
+     "moskova",
+     "rusya-gecici-hukumet"
+    ],
+    "damga_ikincil": [
+     "nube",
+     "polonya-naiplik-kralligi",
+     "ovimbundu",
+     "yeke",
+     "matabele"
+    ],
+    "yalniz_vikipedi": [
+     "transdinyester",
+     "roma-cumhuriyeti-1849",
+     "beloozero-knezligi",
+     "ljubljana-ili",
+     "sipsong-panna"
+    ]
+   }
+  },
+  "kisi": {
+   "etiket": "Kisi karti (kisiler.js)",
+   "toplam": 288,
+   "alan_yok": 0,
+   "bos": 0,
+   "bos_veya_yok": 0,
+   "guvenli_A": 281,
+   "ikincil_B": 2,
+   "taninmayan": 0,
+   "guvensiz": 0,
+   "bulunamadi": 5,
+   "yalniz_vikipedi": 0,
+   "vikipedi_iceren": 2,
+   "tdv_iceren": 286,
+   "zayif_toplam(guvensiz+taninmayan)": 0,
+   "guvensiz_kodlar": {},
+   "taninmayan_en_sik_parca": {},
+   "ornek": {
+    "damga_guvenli": [
+     "candarli-hayreddin-pasa",
+     "candarli-halil-pasa",
+     "mahmud-pasa",
+     "atik-ali-pasa",
+     "pargali-ibrahim-pasa"
+    ],
+    "damga_bulunamadi": [
+     "hasan-tahsin",
+     "erdeni-batur",
+     "moctezuma2",
+     "simon-bolivar",
+     "sho-hashi"
+    ],
+    "damga_ikincil": [
+     "franz2",
+     "zhao-kuangyin"
+    ]
+   }
+  },
+  "padisah": {
+   "etiket": "Padisah karti (padisahlar.js)",
+   "toplam": 41,
+   "alan_yok": 2,
+   "bos": 0,
+   "bos_veya_yok": 2,
+   "guvenli_A": 39,
+   "ikincil_B": 0,
+   "taninmayan": 0,
+   "guvensiz": 0,
+   "bulunamadi": 0,
+   "yalniz_vikipedi": 0,
+   "vikipedi_iceren": 0,
+   "tdv_iceren": 39,
+   "zayif_toplam(guvensiz+taninmayan)": 0,
+   "guvensiz_kodlar": {},
+   "taninmayan_en_sik_parca": {},
+   "ornek": {
+    "damga_guvenli": [
+     "osman1",
+     "orhan",
+     "murad1",
+     "bayezid1",
+     "mehmed1"
+    ],
+    "alan_yok": [
+     "fetret",
+     "hilafet"
+    ],
+    "bos_veya_yok": [
+     "fetret",
+     "hilafet"
+    ]
+   }
+  },
+  "savas_kunye": {
+   "etiket": "Savas kunyesi (savas_kunye_*.js)",
+   "toplam": 204,
+   "alan_yok": 0,
+   "bos": 0,
+   "bos_veya_yok": 0,
+   "guvenli_A": 204,
+   "ikincil_B": 0,
+   "taninmayan": 0,
+   "guvensiz": 0,
+   "bulunamadi": 0,
+   "yalniz_vikipedi": 0,
+   "vikipedi_iceren": 0,
+   "tdv_iceren": 204,
+   "zayif_toplam(guvensiz+taninmayan)": 0,
+   "guvensiz_kodlar": {},
+   "taninmayan_en_sik_parca": {},
+   "ornek": {
+    "damga_guvenli": [
+     "kunye-koyunhisar-1302",
+     "kunye-pelekanon-1329",
+     "kunye-cirmen-1371",
+     "kunye-rovine-1395",
+     "kunye-nigbolu-1396"
+    ]
+   }
+  },
+  "SAVASLAR_kaynak_alani": {
+   "etiket": "SAVASLAR listesi (savaslar.js) — kaynak alani",
+   "toplam": 168,
+   "alan_yok": 165,
+   "bos": 0,
+   "bos_veya_yok": 165,
+   "guvenli_A": 2,
+   "ikincil_B": 0,
+   "taninmayan": 1,
+   "guvensiz": 0,
+   "bulunamadi": 0,
+   "yalniz_vikipedi": 0,
+   "vikipedi_iceren": 0,
+   "tdv_iceren": 2,
+   "zayif_toplam(guvensiz+taninmayan)": 1,
+   "guvensiz_kodlar": {},
+   "taninmayan_en_sik_parca": {
+    "Yusuf Heper, \"Osmanlı-Rumen Kaynakları Perspektifinden Ferha": 1,
+    "Heper 2021: \"13 Kasım 1594 tarihinde Eflak ve Boğdan'da eş z": 1,
+    "Mevlüde Gökçen Daş Darıcı, \"Eflak-Boğdan-Erdel Voyvodaları v": 1
+   },
+   "ornek": {
+    "alan_yok": [
+     "Kulacahisar baskını/1285-01-01",
+     "Bilecik ve Yarhisar baskını/1299-01-01",
+     "İznik'in ilk kuşatması/1302-08-01",
+     "Dimbos zaferi/1303-01-01",
+     "İzmit kuşatması/1333-08-01"
+    ],
+    "bos_veya_yok": [
+     "Kulacahisar baskını/1285-01-01",
+     "Bilecik ve Yarhisar baskını/1299-01-01",
+     "İznik'in ilk kuşatması/1302-08-01",
+     "Dimbos zaferi/1303-01-01",
+     "İzmit kuşatması/1333-08-01"
+    ],
+    "damga_taninmayan": [
+     "Eflak ayaklanması — Mihail'in Bükreş'te isyanı (1594)/1594-11-01"
+    ],
+    "damga_guvenli": [
+     "Boğdan ayaklanması — Aron Voyvoda'nın Yaş'ta isyanı (1594)/1594-11-01",
+     "Kalûgerân (Călugăreni) muharebesi/1595-08-23"
+    ]
+   }
+  },
+  "SEFERLER_kaynak_alani": {
+   "etiket": "SEFERLER listesi — kaynak alani",
+   "toplam": 89,
+   "alan_yok": 54,
+   "bos": 0,
+   "bos_veya_yok": 54,
+   "guvenli_A": 29,
+   "ikincil_B": 0,
+   "taninmayan": 6,
+   "guvensiz": 0,
+   "bulunamadi": 0,
+   "yalniz_vikipedi": 0,
+   "vikipedi_iceren": 0,
+   "tdv_iceren": 29,
+   "zayif_toplam(guvensiz+taninmayan)": 6,
+   "guvensiz_kodlar": {},
+   "taninmayan_en_sik_parca": {
+    "Kashirin V. B., «Днестровский поход генерала князя А. М. Гол": 1,
+    "ЭСБЕ, «Турецкие войны России» (XXXIV, 122—159): \"15 апреля о": 1,
+    "\"9 сентября Хотин был занят русскими войсками\" — PAKET-A6B S": 1,
+    "Kalus köprüsünün koordinatı bulunamadı, yola konmadı": 1,
+    "ЭСБЕ, «Турецкие войны России» (XXXIV, 122—159): \"9 сентября ": 1,
+    "Kashirin 2024 (Славяноведение 2024/1, с. 5-30): \"26 сентября": 1,
+    "ЭСБЕ, «Турецкие войны России» (XXXIV, 122—159): \"из них 1-я ": 1,
+    "ЭСБЕ, «Турецкие войны России» (XXXIV, 122—159): \"Суворов, со": 1
+   },
+   "ornek": {
+    "alan_yok": [
+     "Nâdir Şah'ın Musul'dan çekilişi (1743)",
+     "Osmanlı'nın Çukurova seferi (1485) — Adana ve Tarsus'un alınışı",
+     "Memlük ordusunun karşı taarruzu (1488-1490) — Ağaçayırı ve Kayseri kuşatması",
+     "Turahan Bey'in Mora seferi (1423) — Hexamilion'un yıkılışı",
+     "Uzun Sefer (1443) — Niş-Sofya-İzladi seferi"
+    ],
+    "bos_veya_yok": [
+     "Nâdir Şah'ın Musul'dan çekilişi (1743)",
+     "Osmanlı'nın Çukurova seferi (1485) — Adana ve Tarsus'un alınışı",
+     "Memlük ordusunun karşı taarruzu (1488-1490) — Ağaçayırı ve Kayseri kuşatması",
+     "Turahan Bey'in Mora seferi (1423) — Hexamilion'un yıkılışı",
+     "Uzun Sefer (1443) — Niş-Sofya-İzladi seferi"
+    ],
+    "damga_guvenli": [
+     "d85-kefe-donanma-1454",
+     "a4-caldiran-gidis-1514",
+     "a4-tebriz-yuruyus-1514",
+     "a4-tebriz-donus-1514",
+     "Mısır seferi (1516-17)"
+    ],
+    "damga_taninmayan": [
+     "rus-golitsin-hotin-1769",
+     "rus-elmpt-yas-1769",
+     "rus-potemkin-bender-1789",
+     "rus-suvorov-foksani-rimnik-1789",
+     "rus-mihelson-yas-bukres-1806"
+    ]
+   }
+  },
+  "ek_okuma": {
+   "etiket": "Ek okuma (ekokuma*.js)",
+   "toplam": 1094,
+   "alan_yok": 0,
+   "bos": 0,
+   "bos_veya_yok": 0,
+   "guvenli_A": 1044,
+   "ikincil_B": 29,
+   "taninmayan": 21,
+   "guvensiz": 0,
+   "bulunamadi": 0,
+   "yalniz_vikipedi": 0,
+   "vikipedi_iceren": 1,
+   "tdv_iceren": 996,
+   "zayif_toplam(guvensiz+taninmayan)": 21,
+   "guvensiz_kodlar": {},
+   "taninmayan_en_sik_parca": {
+    "Ahmet Şimşek (ed.), Dünyada Türk İmajı: Tarih Ders Kitapları": 9,
+    "Zehra B. Gökdemir, Suûdi Arabistan Ders Kitaplarında Türkler": 2,
+    "Belçika Temsilciler Meclisi belgesi No. 162, 8 Mayıs 1901 (d": 1,
+    "Digithèque MJP 'Traité de paix de Paris (1815)' md. 1 §1 ve ": 1,
+    "Assemblée nationale yazılı soru No. 57324 ve cevabı (11.8.20": 1,
+    "fedlex SR 0.132.136.51 (lexfind.ch/tolv/160921/de: 24 Hazira": 1,
+    "onay 2 Ağustos, yürürlük 14 Ağustos 1879)": 1,
+    "fedlex SR 0.132.136.5 (lexfind.ch/tolv/156191/de: 28 Nisan 1": 1
+   },
+   "ornek": {
+    "damga_guvenli": [
+     "yeniceri-ocagi-kurulusu",
+     "tabi-devlet-vassallik",
+     "ahi-birlikleri-ankara",
+     "zimmi-cizye-millet-duzeni",
+     "antlasma-karlofca-1699"
+    ],
+    "damga_ikincil": [
+     "antlasma10-alcanices-1297",
+     "antlasma10-ikinci-thorn-1466",
+     "antlasma10-arras-1482",
+     "antlasma10-tordesillas-1494",
+     "antlasma10-vilnius-1561"
+    ],
+    "damga_taninmayan": [
+     "antlasma10-kortrijk-1820",
+     "antlasma10-konstanz-sinir-1879",
+     "bakis-yunan",
+     "bakis-romen",
+     "bakis-rus"
+    ]
+   }
+  },
+  "gorsel": {
+   "etiket": "Gorsel (gorsel_madde.js; albumlerin ic gorselleri ayri sayildi)",
+   "gorsel_madde_kaydi": 34,
+   "toplam_gorsel": 63,
+   "eser_bos": 5,
+   "sanatci_bos": 12,
+   "lisans_dagilimi": {
+    "PD-old-100": 15,
+    "PD-Art": 14,
+    "PD-old": 9,
+    "PD-old-70": 9,
+    "PD": 7,
+    "CC0": 2,
+    "PD-US": 1,
+    "PD-old-80": 1,
+    "PD-old-70-1923": 1,
+    "PD-US-expired / PD-old-70": 1,
+    "PD-Art (PD-old-100)": 1,
+    "PD-Art (PD-old-auto-expired)": 1,
+    "Public Domain Mark": 1
+   },
+   "kaynak_alan_adi_dagilimi": {
+    "commons.wikimedia.org": 62,
+    "numismatics.org": 1
+   },
+   "ornek": {
+    "eser_bos": [
+     "1512-04-24-selim1-albumu#0",
+     "1520-09-30-suleyman1-albumu#0",
+     "1623-09-10-murad4-albumu#1",
+     "1876-08-31-abdulhamid2-albumu#0",
+     "1876-08-31-abdulhamid2-albumu#1"
+    ],
+    "sanatci_bos": [
+     "1512-04-24-selim1-albumu#1",
+     "1512-04-24-selim1-albumu#2",
+     "1520-09-30-suleyman1-albumu#1",
+     "1520-09-30-suleyman1-albumu#2",
+     "1520-09-30-suleyman1-albumu#3"
+    ]
+   }
+  },
+  "gorsel_kaynak_sinif": {
+   "etiket": "Gorsel kaynak URL'si siniflamasi (kaynak_guven tablosu)",
+   "toplam": 63,
+   "alan_yok": 0,
+   "bos": 0,
+   "bos_veya_yok": 0,
+   "guvenli_A": 0,
+   "ikincil_B": 0,
+   "taninmayan": 63,
+   "guvensiz": 0,
+   "bulunamadi": 0,
+   "yalniz_vikipedi": 0,
+   "vikipedi_iceren": 0,
+   "tdv_iceren": 0,
+   "zayif_toplam(guvensiz+taninmayan)": 63,
+   "guvensiz_kodlar": {},
+   "taninmayan_en_sik_parca": {
+    "https://commons.wikimedia.org/wiki/File:Surname-%C4%B1_H%C3%": 6,
+    "https://commons.wikimedia.org/wiki/File:Houghton_Typ_794.34.": 1,
+    "https://commons.wikimedia.org/wiki/File:Sokollu_Mehmed_Pasha": 1,
+    "https://commons.wikimedia.org/wiki/File:Hayreddin_Barbarossa": 1,
+    "https://commons.wikimedia.org/wiki/File:Pargal%C4%B1_Ibrahim": 1,
+    "https://commons.wikimedia.org/wiki/File:Kara_Mustafa_Pasha.j": 1,
+    "https://commons.wikimedia.org/wiki/File:Le_si%C3%A8ge_de_Con": 1,
+    "https://commons.wikimedia.org/wiki/File:Battle_of_Preveza_(1": 1
+   },
+   "ornek": {
+    "damga_taninmayan": [
+     "1654-12-01-katib-celebi-cihannuma-1732-arabistan",
+     "1566-09-07-sokullu-mehmed-pasa-portresi",
+     "1538-09-27-barbaros-hayreddin-pasa-portresi",
+     "1523-06-27-pargali-ibrahim-pasa-portresi",
+     "1676-11-05-merzifonlu-kara-mustafa-pasa-portresi"
+    ]
+   }
+  },
+  "tarih_hassasiyet": {
+   "dosya_kronoloji": {
+    "toplam": 18881,
+    "ay_YYYY-MM": 3,
+    "yil_01-01": 8783,
+    "yil_01-01_beyansiz": 2667,
+    "yil_01-01_beyansiz_milat": 2666,
+    "ay_YYYY-MM_beyansiz": 1,
+    "ay_YYYY-MM_beyansiz_milat": 1
+   },
+   "kunye_kronoloji": {
+    "toplam": 13443,
+    "yil_01-01": 7050,
+    "yil_01-01_beyansiz": 6548,
+    "yil_01-01_beyansiz_milat": 5601
+   },
+   "ornek_dosya": {
+    "yil_01-01": [
+     "OLAYLAR[3]m-008256",
+     "OLAYLAR_EK[2]m-008015",
+     "OLAYLAR_EK[3]m-008075",
+     "OLAYLAR_EK[5]m-008177",
+     "OLAYLAR_EK[15]m-008882"
+    ],
+    "ay_YYYY-MM": [
+     "OLAYLAR[5]m-008594"
+    ]
+   },
+   "ornek_kunye": {
+    "yil_01-01": [
+     "bizans#5",
+     "bizans#7",
+     "bizans#8",
+     "memluk#4",
+     "memluk#5"
+    ]
+   },
+   "not": "beyan = herhangi bir ic_not* alani ya da kesinlik/aralik/kaynak_turu; gun metni '1 Ocak' diyorsa -01-01 gercek gun sayildi"
+  }
+ },
+ "B_materyal": {
+  "osmanli": {
+   "kronoloji_toplam_OLAYLAR*": 5193,
+   "kronoloji_kapsam_dagilimi": {
+    "ic": 1644,
+    "dis": 3545,
+    "konu": 1,
+    "(yok)": 3
+   },
+   "kronoloji_ic(Osmanli_kendi)": 1644,
+   "padisah_karti": 41,
+   "kisi_karti_osmanli(devletsiz,yabanci-olmayan)": 103,
+   "kisi_karti_toplam": 288,
+   "savas_kunye_osmanli_tarafli": 151,
+   "SAVASLAR_osmanli_tarafli": 162,
+   "SAVASLAR_toplam": 168,
+   "SEFERLER": 89,
+   "ANTLASMALAR": 42,
+   "ek_okuma_toplam": 1094,
+   "gorsel_toplam": 63,
+   "yasam_yil_varsayim": 642,
+   "kisi+padisah_karti_osmanli": 144,
+   "kronoloji_yilbasina": 2.561,
+   "kron_savas_maddesi(ic)": 541,
+   "kron_savas_maddesi_SAVASLAR/kunyede_20gun_eslesmesiz": 282
+  },
+  "osmanli_yasam_varsayimi": "1281-1923 (642 yil) — devletler.js'te 'osmanli' kunyesi YOK (kronolojisi OLAYLAR* dosyalarinda)",
+  "ilk40_devlet": [
+   {
+    "id": "ingiltere",
+    "ad": "İngiltere / Büyük Britanya",
+    "f": "0927-01-01",
+    "t": null,
+    "yil": 1099,
+    "kronoloji": 601,
+    "kisi_karti": 3,
+    "savas_kunye": 7,
+    "SAVASLAR_taraf": 9,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 116,
+    "kron_hukumdar_maddesi": 21,
+    "kron_osm_yuzde": 36.6,
+    "kron_yilbasina": 0.547,
+    "kron_yilbasina_osm_yuzde": 21.4,
+    "kisi_osm_yuzde": 2.1,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "almanya",
+    "ad": "Almanya (Kutsal Roma 962-1806)",
+    "f": "0962-02-02",
+    "t": "1945-06-05",
+    "yil": 983,
+    "kronoloji": 510,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 128,
+    "kron_hukumdar_maddesi": 15,
+    "kron_osm_yuzde": 31.0,
+    "kron_yilbasina": 0.519,
+    "kron_yilbasina_osm_yuzde": 20.3,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "bizans",
+    "ad": "Bizans (Doğu Roma) İmparatorluğu",
+    "f": "0330-05-11",
+    "t": "1453-05-29",
+    "yil": 1123,
+    "kronoloji": 400,
+    "kisi_karti": 1,
+    "savas_kunye": 11,
+    "SAVASLAR_taraf": 10,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 74,
+    "kron_hukumdar_maddesi": 13,
+    "kron_osm_yuzde": 24.3,
+    "kron_yilbasina": 0.356,
+    "kron_yilbasina_osm_yuzde": 13.9,
+    "kisi_osm_yuzde": 0.7,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "rusya",
+    "ad": "Rusya Çarlığı / İmparatorluğu",
+    "f": "1547-01-16",
+    "t": "1917-03-15",
+    "yil": 370,
+    "kronoloji": 359,
+    "kisi_karti": 7,
+    "savas_kunye": 28,
+    "SAVASLAR_taraf": 13,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 43,
+    "kron_hukumdar_maddesi": 13,
+    "kron_osm_yuzde": 21.8,
+    "kron_yilbasina": 0.97,
+    "kron_yilbasina_osm_yuzde": 37.9,
+    "kisi_osm_yuzde": 4.9,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "fransa",
+    "ad": "Fransa Krallığı",
+    "f": "0987-07-03",
+    "t": "1792-09-22",
+    "yil": 805,
+    "kronoloji": 279,
+    "kisi_karti": 3,
+    "savas_kunye": 10,
+    "SAVASLAR_taraf": 1,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 42,
+    "kron_hukumdar_maddesi": 25,
+    "kron_osm_yuzde": 17.0,
+    "kron_yilbasina": 0.347,
+    "kron_yilbasina_osm_yuzde": 13.5,
+    "kisi_osm_yuzde": 2.1,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "ispanya",
+    "ad": "İspanya (Kastilya-Aragon)",
+    "f": "1479-01-19",
+    "t": null,
+    "yil": 547,
+    "kronoloji": 237,
+    "kisi_karti": 1,
+    "savas_kunye": 2,
+    "SAVASLAR_taraf": 5,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 30,
+    "kron_hukumdar_maddesi": 2,
+    "kron_osm_yuzde": 14.4,
+    "kron_yilbasina": 0.433,
+    "kron_yilbasina_osm_yuzde": 16.9,
+    "kisi_osm_yuzde": 0.7,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "roma-imp",
+    "ad": "Roma İmparatorluğu (Prinkipat-Dominat, birleşik)",
+    "f": "-0026-01-16",
+    "t": "0395-01-17",
+    "yil": 421,
+    "kronoloji": 235,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 26,
+    "kron_hukumdar_maddesi": 7,
+    "kron_osm_yuzde": 14.3,
+    "kron_yilbasina": 0.558,
+    "kron_yilbasina_osm_yuzde": 21.8,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "ikincil"
+   },
+   {
+    "id": "abbasi",
+    "ad": "Abbâsî Hilâfeti",
+    "f": "0749-11-28",
+    "t": "1258-02-10",
+    "yil": 509,
+    "kronoloji": 229,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 30,
+    "kron_hukumdar_maddesi": 13,
+    "kron_osm_yuzde": 13.9,
+    "kron_yilbasina": 0.45,
+    "kron_yilbasina_osm_yuzde": 17.6,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "tang",
+    "ad": "Tang Hanedanı",
+    "f": "0617-12-12",
+    "t": "0907-06-01",
+    "yil": 290,
+    "kronoloji": 216,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 37,
+    "kron_hukumdar_maddesi": 16,
+    "kron_osm_yuzde": 13.1,
+    "kron_yilbasina": 0.745,
+    "kron_yilbasina_osm_yuzde": 29.1,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "ikincil"
+   },
+   {
+    "id": "sovyet-rusya",
+    "ad": "Sovyet Rusya / SSCB",
+    "f": "1917-11-07",
+    "t": "1991-12-26",
+    "yil": 74,
+    "kronoloji": 203,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 18,
+    "kron_hukumdar_maddesi": 0,
+    "kron_osm_yuzde": 12.3,
+    "kron_yilbasina": 2.743,
+    "kron_yilbasina_osm_yuzde": 107.1,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "habsburg",
+    "ad": "Habsburg Avusturya",
+    "f": "1282-12-27",
+    "t": "1918-11-12",
+    "yil": 636,
+    "kronoloji": 200,
+    "kisi_karti": 7,
+    "savas_kunye": 22,
+    "SAVASLAR_taraf": 20,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 49,
+    "kron_hukumdar_maddesi": 1,
+    "kron_osm_yuzde": 12.2,
+    "kron_yilbasina": 0.314,
+    "kron_yilbasina_osm_yuzde": 12.3,
+    "kisi_osm_yuzde": 4.9,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "memluk",
+    "ad": "Memlûk Sultanlığı (Mısır-Suriye)",
+    "f": "1250-01-01",
+    "t": "1517-04-13",
+    "yil": 267,
+    "kronoloji": 186,
+    "kisi_karti": 6,
+    "savas_kunye": 8,
+    "SAVASLAR_taraf": 5,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 35,
+    "kron_hukumdar_maddesi": 17,
+    "kron_osm_yuzde": 11.3,
+    "kron_yilbasina": 0.697,
+    "kron_yilbasina_osm_yuzde": 27.2,
+    "kisi_osm_yuzde": 4.2,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "fransa-cumhuriyet",
+    "ad": "Fransa (1792 Sonrası — Cumhuriyet/İmparatorluk/Restorasyon)",
+    "f": "1792-09-22",
+    "t": null,
+    "yil": 234,
+    "kronoloji": 176,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 23,
+    "kron_hukumdar_maddesi": 4,
+    "kron_osm_yuzde": 10.7,
+    "kron_yilbasina": 0.752,
+    "kron_yilbasina_osm_yuzde": 29.4,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "abd",
+    "ad": "Amerika Birleşik Devletleri",
+    "f": "1776-07-04",
+    "t": null,
+    "yil": 250,
+    "kronoloji": 173,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 31,
+    "kron_hukumdar_maddesi": 0,
+    "kron_osm_yuzde": 10.5,
+    "kron_yilbasina": 0.692,
+    "kron_yilbasina_osm_yuzde": 27.0,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "macaristan",
+    "ad": "Macaristan Krallığı (bağımsız dönem)",
+    "f": "1000-01-01",
+    "t": "1527-01-01",
+    "yil": 527,
+    "kronoloji": 168,
+    "kisi_karti": 2,
+    "savas_kunye": 4,
+    "SAVASLAR_taraf": 9,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 30,
+    "kron_hukumdar_maddesi": 19,
+    "kron_osm_yuzde": 10.2,
+    "kron_yilbasina": 0.319,
+    "kron_yilbasina_osm_yuzde": 12.4,
+    "kisi_osm_yuzde": 1.4,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "selcuklu",
+    "ad": "Anadolu (Türkiye) Selçuklu Devleti",
+    "f": "1075-01-01",
+    "t": "1308-01-01",
+    "yil": 233,
+    "kronoloji": 162,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 28,
+    "kron_hukumdar_maddesi": 14,
+    "kron_osm_yuzde": 9.9,
+    "kron_yilbasina": 0.695,
+    "kron_yilbasina_osm_yuzde": 27.2,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "cenova",
+    "ad": "Cenova Cumhuriyeti",
+    "f": "1099-01-01",
+    "t": "1797-06-14",
+    "yil": 698,
+    "kronoloji": 154,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 2,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 22,
+    "kron_hukumdar_maddesi": 0,
+    "kron_osm_yuzde": 9.4,
+    "kron_yilbasina": 0.221,
+    "kron_yilbasina_osm_yuzde": 8.6,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "emevi",
+    "ad": "Emevî Hilâfeti (Benî Ümeyye)",
+    "f": "0661-07-29",
+    "t": "0750-08-05",
+    "yil": 89,
+    "kronoloji": 145,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 32,
+    "kron_hukumdar_maddesi": 9,
+    "kron_osm_yuzde": 8.8,
+    "kron_yilbasina": 1.629,
+    "kron_yilbasina_osm_yuzde": 63.6,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "portekiz",
+    "ad": "Portekiz Krallığı",
+    "f": "1097-01-01",
+    "t": null,
+    "yil": 929,
+    "kronoloji": 141,
+    "kisi_karti": 0,
+    "savas_kunye": 2,
+    "SAVASLAR_taraf": 6,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 22,
+    "kron_hukumdar_maddesi": 8,
+    "kron_osm_yuzde": 8.6,
+    "kron_yilbasina": 0.152,
+    "kron_yilbasina_osm_yuzde": 5.9,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "italya",
+    "ad": "İtalya Krallığı",
+    "f": "1861-03-17",
+    "t": "1946-06-18",
+    "yil": 85,
+    "kronoloji": 139,
+    "kisi_karti": 0,
+    "savas_kunye": 1,
+    "SAVASLAR_taraf": 1,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 25,
+    "kron_hukumdar_maddesi": 2,
+    "kron_osm_yuzde": 8.5,
+    "kron_yilbasina": 1.635,
+    "kron_yilbasina_osm_yuzde": 63.9,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "venedik",
+    "ad": "Venedik Cumhuriyeti",
+    "f": "0697-01-01",
+    "t": "1797-05-12",
+    "yil": 1100,
+    "kronoloji": 139,
+    "kisi_karti": 1,
+    "savas_kunye": 8,
+    "SAVASLAR_taraf": 15,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 39,
+    "kron_hukumdar_maddesi": 1,
+    "kron_osm_yuzde": 8.5,
+    "kron_yilbasina": 0.126,
+    "kron_yilbasina_osm_yuzde": 4.9,
+    "kisi_osm_yuzde": 0.7,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "meiji-japonya",
+    "ad": "Meiji ve Sonrası Japonya İmparatorluğu",
+    "f": "1868-01-03",
+    "t": "1947-05-03",
+    "yil": 79,
+    "kronoloji": 125,
+    "kisi_karti": 1,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 31,
+    "kron_hukumdar_maddesi": 1,
+    "kron_osm_yuzde": 7.6,
+    "kron_yilbasina": 1.582,
+    "kron_yilbasina_osm_yuzde": 61.8,
+    "kisi_osm_yuzde": 0.7,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "buyuk-selcuklu",
+    "ad": "Büyük Selçuklu Devleti",
+    "f": "1038-01-01",
+    "t": "1157-04-26",
+    "yil": 119,
+    "kronoloji": 120,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 34,
+    "kron_hukumdar_maddesi": 4,
+    "kron_osm_yuzde": 7.3,
+    "kron_yilbasina": 1.008,
+    "kron_yilbasina_osm_yuzde": 39.4,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "hollanda",
+    "ad": "Hollanda (Birleşik Eyaletler Cumhuriyeti → 1815 Krallık)",
+    "f": "1581-07-26",
+    "t": null,
+    "yil": 445,
+    "kronoloji": 118,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 11,
+    "kron_hukumdar_maddesi": 1,
+    "kron_osm_yuzde": 7.2,
+    "kron_yilbasina": 0.265,
+    "kron_yilbasina_osm_yuzde": 10.4,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "qing-hanedani",
+    "ad": "Qing Hanedanı (Mançu)",
+    "f": "1616-01-01",
+    "t": "1912-02-12",
+    "yil": 296,
+    "kronoloji": 118,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 13,
+    "kron_hukumdar_maddesi": 11,
+    "kron_osm_yuzde": 7.2,
+    "kron_yilbasina": 0.399,
+    "kron_yilbasina_osm_yuzde": 15.6,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "iran",
+    "ad": "İran (Pehlevi Hanedanı → İran İslam Cumhuriyeti)",
+    "f": "1925-10-31",
+    "t": null,
+    "yil": 101,
+    "kronoloji": 117,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 19,
+    "kron_hukumdar_maddesi": 15,
+    "kron_osm_yuzde": 7.1,
+    "kron_yilbasina": 1.158,
+    "kron_yilbasina_osm_yuzde": 45.2,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "mogol-imparatorlugu",
+    "ad": "Moğol İmparatorluğu (bölünmemiş)",
+    "f": "1206-01-01",
+    "t": "1260-01-01",
+    "yil": 54,
+    "kronoloji": 116,
+    "kisi_karti": 1,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 23,
+    "kron_hukumdar_maddesi": 0,
+    "kron_osm_yuzde": 7.1,
+    "kron_yilbasina": 2.148,
+    "kron_yilbasina_osm_yuzde": 83.9,
+    "kisi_osm_yuzde": 0.7,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "habesistan",
+    "ad": "Habeşistan İmparatorluğu",
+    "f": "1270-01-01",
+    "t": "1974-09-12",
+    "yil": 704,
+    "kronoloji": 114,
+    "kisi_karti": 2,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 21,
+    "kron_hukumdar_maddesi": 7,
+    "kron_osm_yuzde": 6.9,
+    "kron_yilbasina": 0.162,
+    "kron_yilbasina_osm_yuzde": 6.3,
+    "kisi_osm_yuzde": 1.4,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "isvec",
+    "ad": "İsveç Krallığı",
+    "f": "1523-06-06",
+    "t": null,
+    "yil": 503,
+    "kronoloji": 113,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 16,
+    "kron_hukumdar_maddesi": 16,
+    "kron_osm_yuzde": 6.9,
+    "kron_yilbasina": 0.225,
+    "kron_yilbasina_osm_yuzde": 8.8,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "sasani",
+    "ad": "Sâsânî İmparatorluğu",
+    "f": "0224-04-28",
+    "t": "0651-01-01",
+    "yil": 427,
+    "kronoloji": 111,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 26,
+    "kron_hukumdar_maddesi": 6,
+    "kron_osm_yuzde": 6.8,
+    "kron_yilbasina": 0.26,
+    "kron_yilbasina_osm_yuzde": 10.2,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "yunanistan",
+    "ad": "Yunanistan Krallığı",
+    "f": "1821-03-25",
+    "t": "1973-06-01",
+    "yil": 152,
+    "kronoloji": 110,
+    "kisi_karti": 1,
+    "savas_kunye": 13,
+    "SAVASLAR_taraf": 9,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 14,
+    "kron_hukumdar_maddesi": 1,
+    "kron_osm_yuzde": 6.7,
+    "kron_yilbasina": 0.724,
+    "kron_yilbasina_osm_yuzde": 28.3,
+    "kisi_osm_yuzde": 0.7,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "lehistan",
+    "ad": "Lehistan-Litvanya Birliği",
+    "f": "1569-07-01",
+    "t": "1795-10-24",
+    "yil": 226,
+    "kronoloji": 109,
+    "kisi_karti": 3,
+    "savas_kunye": 1,
+    "SAVASLAR_taraf": 4,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 20,
+    "kron_hukumdar_maddesi": 13,
+    "kron_osm_yuzde": 6.6,
+    "kron_yilbasina": 0.482,
+    "kron_yilbasina_osm_yuzde": 18.8,
+    "kisi_osm_yuzde": 2.1,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "safevi",
+    "ad": "Safevî Devleti (İran)",
+    "f": "1501-07-01",
+    "t": "1736-03-08",
+    "yil": 235,
+    "kronoloji": 107,
+    "kisi_karti": 6,
+    "savas_kunye": 14,
+    "SAVASLAR_taraf": 7,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 14,
+    "kron_hukumdar_maddesi": 6,
+    "kron_osm_yuzde": 6.5,
+    "kron_yilbasina": 0.455,
+    "kron_yilbasina_osm_yuzde": 17.8,
+    "kisi_osm_yuzde": 4.2,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "rodos-sovalyeleri",
+    "ad": "Rodos (Saint Jean/Malta Şövalyeleri)",
+    "f": "1310-01-01",
+    "t": "1798-06-12",
+    "yil": 488,
+    "kronoloji": 104,
+    "kisi_karti": 0,
+    "savas_kunye": 1,
+    "SAVASLAR_taraf": 5,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 22,
+    "kron_hukumdar_maddesi": 9,
+    "kron_osm_yuzde": 6.3,
+    "kron_yilbasina": 0.213,
+    "kron_yilbasina_osm_yuzde": 8.3,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "kirim",
+    "ad": "Kırım Hanlığı",
+    "f": "1441-01-01",
+    "t": "1783-04-19",
+    "yil": 342,
+    "kronoloji": 104,
+    "kisi_karti": 3,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 22,
+    "kron_hukumdar_maddesi": 17,
+    "kron_osm_yuzde": 6.3,
+    "kron_yilbasina": 0.304,
+    "kron_yilbasina_osm_yuzde": 11.9,
+    "kisi_osm_yuzde": 2.1,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "misir-kavalali",
+    "ad": "Mısır Kavalalı Hanedanı",
+    "f": "1805-07-03",
+    "t": "1914-12-18",
+    "yil": 109,
+    "kronoloji": 93,
+    "kisi_karti": 0,
+    "savas_kunye": 9,
+    "SAVASLAR_taraf": 12,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 23,
+    "kron_hukumdar_maddesi": 3,
+    "kron_osm_yuzde": 5.7,
+    "kron_yilbasina": 0.853,
+    "kron_yilbasina_osm_yuzde": 33.3,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "babur-imparatorlugu",
+    "ad": "Bâbürlü (Timurlu-Hint) İmparatorluğu",
+    "f": "1526-04-21",
+    "t": "1857-09-21",
+    "yil": 331,
+    "kronoloji": 92,
+    "kisi_karti": 4,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 14,
+    "kron_hukumdar_maddesi": 7,
+    "kron_osm_yuzde": 5.6,
+    "kron_yilbasina": 0.278,
+    "kron_yilbasina_osm_yuzde": 10.9,
+    "kisi_osm_yuzde": 2.8,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "song",
+    "ad": "Song Hanedanı (Çin)",
+    "f": "0960-01-01",
+    "t": "1279-03-19",
+    "yil": 319,
+    "kronoloji": 92,
+    "kisi_karti": 1,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 10,
+    "kron_hukumdar_maddesi": 2,
+    "kron_osm_yuzde": 5.6,
+    "kron_yilbasina": 0.288,
+    "kron_yilbasina_osm_yuzde": 11.3,
+    "kisi_osm_yuzde": 0.7,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "gurcistan",
+    "ad": "Gürcistan Krallığı/Krallıkları",
+    "f": "1008-01-01",
+    "t": "1801-09-24",
+    "yil": 793,
+    "kronoloji": 90,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 1,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 21,
+    "kron_hukumdar_maddesi": 5,
+    "kron_osm_yuzde": 5.5,
+    "kron_yilbasina": 0.113,
+    "kron_yilbasina_osm_yuzde": 4.4,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "akkoyunlu",
+    "ad": "Akkoyunlu Devleti",
+    "f": "1340-01-01",
+    "t": "1514-01-01",
+    "yil": 174,
+    "kronoloji": 90,
+    "kisi_karti": 4,
+    "savas_kunye": 4,
+    "SAVASLAR_taraf": 1,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 22,
+    "kron_hukumdar_maddesi": 13,
+    "kron_osm_yuzde": 5.5,
+    "kron_yilbasina": 0.517,
+    "kron_yilbasina_osm_yuzde": 20.2,
+    "kisi_osm_yuzde": 2.8,
+    "kunye_kaynak_damga": "guvenli"
+   }
+  ],
+  "ozel_tablo_roma_bizans_vb": [
+   {
+    "id": "bizans",
+    "ad": "Bizans (Doğu Roma) İmparatorluğu",
+    "f": "0330-05-11",
+    "t": "1453-05-29",
+    "yil": 1123,
+    "kronoloji": 400,
+    "kisi_karti": 1,
+    "savas_kunye": 11,
+    "SAVASLAR_taraf": 10,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 74,
+    "kron_hukumdar_maddesi": 13,
+    "kron_osm_yuzde": 24.3,
+    "kron_yilbasina": 0.356,
+    "kron_yilbasina_osm_yuzde": 13.9,
+    "kisi_osm_yuzde": 0.7,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "roma-imp",
+    "ad": "Roma İmparatorluğu (Prinkipat-Dominat, birleşik)",
+    "f": "-0026-01-16",
+    "t": "0395-01-17",
+    "yil": 421,
+    "kronoloji": 235,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 26,
+    "kron_hukumdar_maddesi": 7,
+    "kron_osm_yuzde": 14.3,
+    "kron_yilbasina": 0.558,
+    "kron_yilbasina_osm_yuzde": 21.8,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "ikincil"
+   },
+   {
+    "id": "roma-cumhuriyeti",
+    "ad": "Roma Cumhuriyeti",
+    "f": "-0508-01-01",
+    "t": "-0026-01-16",
+    "yil": 482,
+    "kronoloji": 84,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 5,
+    "kron_hukumdar_maddesi": 1,
+    "kron_osm_yuzde": 5.1,
+    "kron_yilbasina": 0.174,
+    "kron_yilbasina_osm_yuzde": 6.8,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "ikincil"
+   },
+   {
+    "id": "bati-roma",
+    "ad": "Batı Roma İmparatorluğu",
+    "f": "0395-01-17",
+    "t": "0476-09-04",
+    "yil": 81,
+    "kronoloji": 83,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 3,
+    "kron_hukumdar_maddesi": 2,
+    "kron_osm_yuzde": 5.0,
+    "kron_yilbasina": 1.025,
+    "kron_yilbasina_osm_yuzde": 40.0,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "ikincil"
+   },
+   {
+    "id": "atina-dukaligi",
+    "ad": "Atina Dukalığı",
+    "f": "1204-01-01",
+    "t": "1458-06-04",
+    "yil": 254,
+    "kronoloji": 36,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 5,
+    "kron_hukumdar_maddesi": 6,
+    "kron_osm_yuzde": 2.2,
+    "kron_yilbasina": 0.142,
+    "kron_yilbasina_osm_yuzde": 5.5,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "naksa-dukaligi",
+    "ad": "Naxos (Nakşa) Dukalığı",
+    "f": "1207-01-01",
+    "t": "1579-01-01",
+    "yil": 372,
+    "kronoloji": 33,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 1,
+    "kron_hukumdar_maddesi": 3,
+    "kron_osm_yuzde": 2.0,
+    "kron_yilbasina": 0.089,
+    "kron_yilbasina_osm_yuzde": 3.5,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "latin-imparatorlugu",
+    "ad": "Latin İstanbul İmparatorluğu",
+    "f": "1204-04-13",
+    "t": "1261-07-25",
+    "yil": 57,
+    "kronoloji": 30,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 6,
+    "kron_hukumdar_maddesi": 6,
+    "kron_osm_yuzde": 1.8,
+    "kron_yilbasina": 0.526,
+    "kron_yilbasina_osm_yuzde": 20.6,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "trabzon-rum",
+    "ad": "Trabzon Rum İmparatorluğu",
+    "f": "1204-01-01",
+    "t": "1461-08-15",
+    "yil": 257,
+    "kronoloji": 25,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 6,
+    "kron_hukumdar_maddesi": 2,
+    "kron_osm_yuzde": 1.5,
+    "kron_yilbasina": 0.097,
+    "kron_yilbasina_osm_yuzde": 3.8,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "iznik-imparatorlugu",
+    "ad": "İznik (Laskaris) İmparatorluğu",
+    "f": "1204-04-13",
+    "t": "1261-07-25",
+    "yil": 57,
+    "kronoloji": 20,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 4,
+    "kron_hukumdar_maddesi": 3,
+    "kron_osm_yuzde": 1.2,
+    "kron_yilbasina": 0.351,
+    "kron_yilbasina_osm_yuzde": 13.7,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "epir-despotlugu",
+    "ad": "Epir (Yanya) Despotluğu — Tocco dönemi dâhil",
+    "f": "1204-04-13",
+    "t": "1430-10-09",
+    "yil": 226,
+    "kronoloji": 19,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 0,
+    "kron_hukumdar_maddesi": 8,
+    "kron_osm_yuzde": 1.2,
+    "kron_yilbasina": 0.084,
+    "kron_yilbasina_osm_yuzde": 3.3,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "bohemya-moravya-protektorasi",
+    "ad": "Bohemya ve Moravya Protektorası",
+    "f": "1939-03-16",
+    "t": "1945-05-09",
+    "yil": 6,
+    "kronoloji": 13,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 0,
+    "kron_hukumdar_maddesi": 1,
+    "kron_osm_yuzde": 0.8,
+    "kron_yilbasina": 2.167,
+    "kron_yilbasina_osm_yuzde": 84.6,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "taninmayan"
+   },
+   {
+    "id": "buyuk-moravya",
+    "ad": "Büyük Moravya",
+    "f": "0833-01-01",
+    "t": "0907-01-01",
+    "yil": 74,
+    "kronoloji": 13,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 2,
+    "kron_hukumdar_maddesi": 4,
+    "kron_osm_yuzde": 0.8,
+    "kron_yilbasina": 0.176,
+    "kron_yilbasina_osm_yuzde": 6.9,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "ikincil"
+   },
+   {
+    "id": "mora-despotlugu",
+    "ad": "Mora Despotluğu",
+    "f": "1349-01-01",
+    "t": "1460-05-30",
+    "yil": 111,
+    "kronoloji": 10,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 1,
+    "kron_hukumdar_maddesi": 3,
+    "kron_osm_yuzde": 0.6,
+    "kron_yilbasina": 0.09,
+    "kron_yilbasina_osm_yuzde": 3.5,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "ahaya-prinkepsligi",
+    "ad": "Ahaya (Mora) Prinkepsliği",
+    "f": "1205-01-01",
+    "t": "1430-01-01",
+    "yil": 225,
+    "kronoloji": 9,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 3,
+    "kron_hukumdar_maddesi": 2,
+    "kron_osm_yuzde": 0.5,
+    "kron_yilbasina": 0.04,
+    "kron_yilbasina_osm_yuzde": 1.6,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "bizans-afrika-eksarhligi",
+    "ad": "Bizans Afrika Eksarhlığı",
+    "f": "0591-01-01",
+    "t": "0698-01-01",
+    "yil": 107,
+    "kronoloji": 9,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 1,
+    "kron_hukumdar_maddesi": 0,
+    "kron_osm_yuzde": 0.5,
+    "kron_yilbasina": 0.084,
+    "kron_yilbasina_osm_yuzde": 3.3,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "kefalonya-palatin",
+    "ad": "Kefalonya-Zakintos Palatin Kontluğu (Orsini→Tocco)",
+    "f": "1194-01-01",
+    "t": "1479-01-01",
+    "yil": 285,
+    "kronoloji": 9,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 0,
+    "kron_hukumdar_maddesi": 2,
+    "kron_osm_yuzde": 0.5,
+    "kron_yilbasina": 0.032,
+    "kron_yilbasina_osm_yuzde": 1.2,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "ikinci-atina-birligi",
+    "ad": "İkinci Atina Birliği",
+    "f": "-0377-01-01",
+    "t": "-0354-01-01",
+    "yil": 23,
+    "kronoloji": 8,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 3,
+    "kron_hukumdar_maddesi": 0,
+    "kron_osm_yuzde": 0.5,
+    "kron_yilbasina": 0.348,
+    "kron_yilbasina_osm_yuzde": 13.6,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "roma-cumhuriyeti-1798",
+    "ad": "Roma Cumhuriyeti (Fransız himayesi)",
+    "f": "1798-02-15",
+    "t": "1799-09-30",
+    "yil": 1,
+    "kronoloji": 8,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 1,
+    "kron_hukumdar_maddesi": 1,
+    "kron_osm_yuzde": 0.5,
+    "kron_yilbasina": 8.0,
+    "kron_yilbasina_osm_yuzde": 312.4,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "ikincil"
+   },
+   {
+    "id": "roma-kralligi",
+    "ad": "Roma Krallığı",
+    "f": "-0752-01-01",
+    "t": "-0508-01-01",
+    "yil": 244,
+    "kronoloji": 8,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 0,
+    "kron_hukumdar_maddesi": 6,
+    "kron_osm_yuzde": 0.5,
+    "kron_yilbasina": 0.033,
+    "kron_yilbasina_osm_yuzde": 1.3,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "selanik-kralligi",
+    "ad": "Latin Selânik Krallığı",
+    "f": "1205-01-01",
+    "t": "1225-01-01",
+    "yil": 20,
+    "kronoloji": 8,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 1,
+    "kron_hukumdar_maddesi": 1,
+    "kron_osm_yuzde": 0.5,
+    "kron_yilbasina": 0.4,
+    "kron_yilbasina_osm_yuzde": 15.6,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "atina-demokrasisi",
+    "ad": "Atina (bagimsiz demokratik polis)",
+    "f": "-0507-01-01",
+    "t": "-0337-01-01",
+    "yil": 170,
+    "kronoloji": 7,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 3,
+    "kron_hukumdar_maddesi": 0,
+    "kron_osm_yuzde": 0.4,
+    "kron_yilbasina": 0.041,
+    "kron_yilbasina_osm_yuzde": 1.6,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "ikincil"
+   },
+   {
+    "id": "epir",
+    "ad": "Epir (Molossia) Krallığı",
+    "f": "-0369-01-01",
+    "t": "-0230-01-01",
+    "yil": 139,
+    "kronoloji": 5,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 1,
+    "kron_hukumdar_maddesi": 2,
+    "kron_osm_yuzde": 0.3,
+    "kron_yilbasina": 0.036,
+    "kron_yilbasina_osm_yuzde": 1.4,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "ikincil"
+   },
+   {
+    "id": "roma-cumhuriyeti-1849",
+    "ad": "Roma Cumhuriyeti (Mazzini)",
+    "f": "1849-02-09",
+    "t": "1849-07-03",
+    "yil": 1,
+    "kronoloji": 5,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 2,
+    "kron_hukumdar_maddesi": 0,
+    "kron_osm_yuzde": 0.3,
+    "kron_yilbasina": 5.0,
+    "kron_yilbasina_osm_yuzde": 195.3,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "taninmayan"
+   },
+   {
+    "id": "roma-komunu",
+    "ad": "Roma Komünü ve Senatosu",
+    "f": "1143-01-01",
+    "t": "1155-01-01",
+    "yil": 12,
+    "kronoloji": 5,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 0,
+    "kron_hukumdar_maddesi": 0,
+    "kron_osm_yuzde": 0.3,
+    "kron_yilbasina": 0.417,
+    "kron_yilbasina_osm_yuzde": 16.3,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "ikincil"
+   },
+   {
+    "id": "selanik-imparatorlugu",
+    "ad": "Selânik İmparatorluğu (Komnenos Dukas kolu)",
+    "f": "1225-01-01",
+    "t": "1246-01-01",
+    "yil": 21,
+    "kronoloji": 5,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 2,
+    "kron_hukumdar_maddesi": 0,
+    "kron_osm_yuzde": 0.3,
+    "kron_yilbasina": 0.238,
+    "kron_yilbasina_osm_yuzde": 9.3,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "bizans-katepanlik-italya",
+    "ad": "Bizans İtalya Katepanlığı",
+    "f": "0975-01-01",
+    "t": "1071-04-16",
+    "yil": 96,
+    "kronoloji": 4,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 0,
+    "kron_hukumdar_maddesi": 0,
+    "kron_osm_yuzde": 0.2,
+    "kron_yilbasina": 0.042,
+    "kron_yilbasina_osm_yuzde": 1.6,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "ikincil"
+   },
+   {
+    "id": "moravya-markgraflik",
+    "ad": "Moravya Markgraflığı",
+    "f": "1182-01-01",
+    "t": "1918-10-28",
+    "yil": 736,
+    "kronoloji": 4,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 0,
+    "kron_hukumdar_maddesi": 1,
+    "kron_osm_yuzde": 0.2,
+    "kron_yilbasina": 0.005,
+    "kron_yilbasina_osm_yuzde": 0.2,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "guvenli"
+   },
+   {
+    "id": "altava-mauro-roma",
+    "ad": "Altava (Mauro-Roma) Krallığı",
+    "f": "0508-01-01",
+    "t": "0578-01-01",
+    "yil": 70,
+    "kronoloji": 2,
+    "kisi_karti": 0,
+    "savas_kunye": 0,
+    "SAVASLAR_taraf": 0,
+    "gorsel(kisi_id_uzerinden)": 0,
+    "kron_savas_maddesi": 0,
+    "kron_hukumdar_maddesi": 0,
+    "kron_osm_yuzde": 0.1,
+    "kron_yilbasina": 0.029,
+    "kron_yilbasina_osm_yuzde": 1.1,
+    "kisi_osm_yuzde": 0.0,
+    "kunye_kaynak_damga": "guvenli"
+   }
+  ],
+  "hukumdar_maddesi_olup_kisi_karti_olmayan": {
+   "devlet_sayisi": 1023,
+   "ilk25": [
+    {
+     "id": "isvec",
+     "ad": "İsveç Krallığı",
+     "hukumdar_maddesi": 16,
+     "kisi_karti": 0,
+     "kronoloji": 113
+    },
+    {
+     "id": "tang",
+     "ad": "Tang Hanedanı",
+     "hukumdar_maddesi": 16,
+     "kisi_karti": 0,
+     "kronoloji": 216
+    },
+    {
+     "id": "iran",
+     "ad": "İran (Pehlevi Hanedanı → İran İslam Cumhuriyeti)",
+     "hukumdar_maddesi": 15,
+     "kisi_karti": 0,
+     "kronoloji": 117
+    },
+    {
+     "id": "polonya-erken",
+     "ad": "Polonya Krallığı (Birlik Öncesi)",
+     "hukumdar_maddesi": 15,
+     "kisi_karti": 0,
+     "kronoloji": 87
+    },
+    {
+     "id": "almanya",
+     "ad": "Almanya (Kutsal Roma 962-1806)",
+     "hukumdar_maddesi": 15,
+     "kisi_karti": 0,
+     "kronoloji": 510
+    },
+    {
+     "id": "selcuklu",
+     "ad": "Anadolu (Türkiye) Selçuklu Devleti",
+     "hukumdar_maddesi": 14,
+     "kisi_karti": 0,
+     "kronoloji": 162
+    },
+    {
+     "id": "artuklu",
+     "ad": "Artukoğulları (Artuklu Beyliği)",
+     "hukumdar_maddesi": 14,
+     "kisi_karti": 0,
+     "kronoloji": 79
+    },
+    {
+     "id": "abbasi",
+     "ad": "Abbâsî Hilâfeti",
+     "hukumdar_maddesi": 13,
+     "kisi_karti": 0,
+     "kronoloji": 229
+    },
+    {
+     "id": "endulus-emevi",
+     "ad": "Endülüs Emevîleri (Kurtuba Emirliği / Hilâfeti)",
+     "hukumdar_maddesi": 13,
+     "kisi_karti": 0,
+     "kronoloji": 62
+    },
+    {
+     "id": "granada",
+     "ad": "Gırnata (Nasrî) Emirliği",
+     "hukumdar_maddesi": 12,
+     "kisi_karti": 0,
+     "kronoloji": 23
+    },
+    {
+     "id": "angkor-kmer",
+     "ad": "Kmer (Angkor) İmparatorluğu",
+     "hukumdar_maddesi": 12,
+     "kisi_karti": 0,
+     "kronoloji": 52
+    },
+    {
+     "id": "rustemi",
+     "ad": "Rüstemîler",
+     "hukumdar_maddesi": 12,
+     "kisi_karti": 0,
+     "kronoloji": 20
+    },
+    {
+     "id": "midrari",
+     "ad": "Midrârîler (Sicilmâse)",
+     "hukumdar_maddesi": 12,
+     "kisi_karti": 0,
+     "kronoloji": 33
+    },
+    {
+     "id": "salzburg-prens-basepiskoposlugu",
+     "ad": "Salzburg Prens-Başpiskoposluğu",
+     "hukumdar_maddesi": 12,
+     "kisi_karti": 0,
+     "kronoloji": 26
+    },
+    {
+     "id": "karaman",
+     "ad": "Karamanoğulları",
+     "hukumdar_maddesi": 11,
+     "kisi_karti": 0,
+     "kronoloji": 62
+    },
+    {
+     "id": "serbedariler",
+     "ad": "Serbedârîler",
+     "hukumdar_maddesi": 11,
+     "kisi_karti": 0,
+     "kronoloji": 34
+    },
+    {
+     "id": "qing-hanedani",
+     "ad": "Qing Hanedanı (Mançu)",
+     "hukumdar_maddesi": 11,
+     "kisi_karti": 0,
+     "kronoloji": 118
+    },
+    {
+     "id": "dogu-francia",
+     "ad": "Doğu Francia (Alman Krallığı, Sakson öncesi dahil)",
+     "hukumdar_maddesi": 11,
+     "kisi_karti": 0,
+     "kronoloji": 28
+    },
+    {
+     "id": "karolenj-italya",
+     "ad": "İtalya Krallığı (Karolenj-Berengar dönemi)",
+     "hukumdar_maddesi": 11,
+     "kisi_karti": 0,
+     "kronoloji": 24
+    },
+    {
+     "id": "wessex",
+     "ad": "Wessex Krallığı",
+     "hukumdar_maddesi": 11,
+     "kisi_karti": 0,
+     "kronoloji": 31
+    },
+    {
+     "id": "ilhanli",
+     "ad": "İlhanlı Devleti",
+     "hukumdar_maddesi": 10,
+     "kisi_karti": 0,
+     "kronoloji": 88
+    },
+    {
+     "id": "kasim",
+     "ad": "Kasım Hanlığı (Kasimov)",
+     "hukumdar_maddesi": 10,
+     "kisi_karti": 0,
+     "kronoloji": 17
+    },
+    {
+     "id": "murabitlar",
+     "ad": "Murâbıtlar Devleti",
+     "hukumdar_maddesi": 10,
+     "kisi_karti": 0,
+     "kronoloji": 53
+    },
+    {
+     "id": "pala",
+     "ad": "Pâla Hanedanı (Bengal-Bihar)",
+     "hukumdar_maddesi": 10,
+     "kisi_karti": 0,
+     "kronoloji": 16
+    },
+    {
+     "id": "galicya-volhinya",
+     "ad": "Galiçya-Volhinya Knezliği (Rus Krallığı)",
+     "hukumdar_maddesi": 10,
+     "kisi_karti": 0,
+     "kronoloji": 35
+    }
+   ]
+  },
+  "savas_maddesi_olup_savas_karti_olmayan_devlet": {
+   "devlet_sayisi": 1029,
+   "ilk25": [
+    {
+     "id": "almanya",
+     "ad": "Almanya (Kutsal Roma 962-1806)",
+     "kron_savas_maddesi": 128,
+     "savas_kunye": 0,
+     "SAVASLAR_taraf": 0
+    },
+    {
+     "id": "tang",
+     "ad": "Tang Hanedanı",
+     "kron_savas_maddesi": 37,
+     "savas_kunye": 0,
+     "SAVASLAR_taraf": 0
+    },
+    {
+     "id": "buyuk-selcuklu",
+     "ad": "Büyük Selçuklu Devleti",
+     "kron_savas_maddesi": 34,
+     "savas_kunye": 0,
+     "SAVASLAR_taraf": 0
+    },
+    {
+     "id": "emevi",
+     "ad": "Emevî Hilâfeti (Benî Ümeyye)",
+     "kron_savas_maddesi": 32,
+     "savas_kunye": 0,
+     "SAVASLAR_taraf": 0
+    },
+    {
+     "id": "meiji-japonya",
+     "ad": "Meiji ve Sonrası Japonya İmparatorluğu",
+     "kron_savas_maddesi": 31,
+     "savas_kunye": 0,
+     "SAVASLAR_taraf": 0
+    },
+    {
+     "id": "abd",
+     "ad": "Amerika Birleşik Devletleri",
+     "kron_savas_maddesi": 31,
+     "savas_kunye": 0,
+     "SAVASLAR_taraf": 0
+    },
+    {
+     "id": "abbasi",
+     "ad": "Abbâsî Hilâfeti",
+     "kron_savas_maddesi": 30,
+     "savas_kunye": 0,
+     "SAVASLAR_taraf": 0
+    },
+    {
+     "id": "selcuklu",
+     "ad": "Anadolu (Türkiye) Selçuklu Devleti",
+     "kron_savas_maddesi": 28,
+     "savas_kunye": 0,
+     "SAVASLAR_taraf": 0
+    },
+    {
+     "id": "sasani",
+     "ad": "Sâsânî İmparatorluğu",
+     "kron_savas_maddesi": 26,
+     "savas_kunye": 0,
+     "SAVASLAR_taraf": 0
+    },
+    {
+     "id": "roma-imp",
+     "ad": "Roma İmparatorluğu (Prinkipat-Dominat, birleşik)",
+     "kron_savas_maddesi": 26,
+     "savas_kunye": 0,
+     "SAVASLAR_taraf": 0
+    },
+    {
+     "id": "fransa-cumhuriyet",
+     "ad": "Fransa (1792 Sonrası — Cumhuriyet/İmparatorluk/Restorasyon)",
+     "kron_savas_maddesi": 23,
+     "savas_kunye": 0,
+     "SAVASLAR_taraf": 0
+    },
+    {
+     "id": "mogol-imparatorlugu",
+     "ad": "Moğol İmparatorluğu (bölünmemiş)",
+     "kron_savas_maddesi": 23,
+     "savas_kunye": 0,
+     "SAVASLAR_taraf": 0
+    },
+    {
+     "id": "kirim",
+     "ad": "Kırım Hanlığı",
+     "kron_savas_maddesi": 22,
+     "savas_kunye": 0,
+     "SAVASLAR_taraf": 0
+    },
+    {
+     "id": "artuklu",
+     "ad": "Artukoğulları (Artuklu Beyliği)",
+     "kron_savas_maddesi": 22,
+     "savas_kunye": 0,
+     "SAVASLAR_taraf": 0
+    },
+    {
+     "id": "habesistan",
+     "ad": "Habeşistan İmparatorluğu",
+     "kron_savas_maddesi": 21,
+     "savas_kunye": 0,
+     "SAVASLAR_taraf": 0
+    },
+    {
+     "id": "gazneli",
+     "ad": "Gazneliler (Gazneli Devleti)",
+     "kron_savas_maddesi": 20,
+     "savas_kunye": 0,
+     "SAVASLAR_taraf": 0
+    },
+    {
+     "id": "iran",
+     "ad": "İran (Pehlevi Hanedanı → İran İslam Cumhuriyeti)",
+     "kron_savas_maddesi": 19,
+     "savas_kunye": 0,
+     "SAVASLAR_taraf": 0
+    },
+    {
+     "id": "ming-hanedani",
+     "ad": "Ming Hanedanı",
+     "kron_savas_maddesi": 19,
+     "savas_kunye": 0,
+     "SAVASLAR_taraf": 0
+    },
+    {
+     "id": "sovyet-rusya",
+     "ad": "Sovyet Rusya / SSCB",
+     "kron_savas_maddesi": 18,
+     "savas_kunye": 0,
+     "SAVASLAR_taraf": 0
+    },
+    {
+     "id": "northumbria",
+     "ad": "Northumbria Krallığı",
+     "kron_savas_maddesi": 17,
+     "savas_kunye": 0,
+     "SAVASLAR_taraf": 0
+    },
+    {
+     "id": "isvec",
+     "ad": "İsveç Krallığı",
+     "kron_savas_maddesi": 16,
+     "savas_kunye": 0,
+     "SAVASLAR_taraf": 0
+    },
+    {
+     "id": "kazan",
+     "ad": "Kazan Hanlığı",
+     "kron_savas_maddesi": 16,
+     "savas_kunye": 0,
+     "SAVASLAR_taraf": 0
+    },
+    {
+     "id": "hulefa-yi-rasidin",
+     "ad": "Hulefâ-yi Râşidîn Devri (Medine Hilâfeti)",
+     "kron_savas_maddesi": 16,
+     "savas_kunye": 0,
+     "SAVASLAR_taraf": 0
+    },
+    {
+     "id": "ilhanli",
+     "ad": "İlhanlı Devleti",
+     "kron_savas_maddesi": 15,
+     "savas_kunye": 0,
+     "SAVASLAR_taraf": 0
+    },
+    {
+     "id": "altinorda",
+     "ad": "Altın Orda (Deşt-i Kıpçak Hanlığı)",
+     "kron_savas_maddesi": 14,
+     "savas_kunye": 0,
+     "SAVASLAR_taraf": 0
+    }
+   ]
+  },
+  "osmanli_savas_maddesi_karti_olmayan_ornek": [
+   "OLAYLAR_EK[10] 1334-01-01 Gemlik (Kios)'in fethi",
+   "OLAYLAR_EK[15] 1388-01-01 Çandarlı Ali Paşa'nın Bulgaristan seferi: Şumnu ve Rusçuk'un alınışı",
+   "OLAYLAR_EK[36] 1400-01-01 Timur Malatya'yı aldı, Karayülük Osman'a bıraktı — Timur çekilince Dulkadıroğulları geri aldı",
+   "OLAYLAR_EK[50] 1481-09-10 Otranto'nun tahliyesi",
+   "OLAYLAR_EK[52] 1501-08-17 Draç'ın fethi",
+   "OLAYLAR_EK[64] 1663-04-13 Uyvar seferi başladı — Fâzıl Ahmed Paşa Edirne'den Avusturya üzerine yürüdü",
+   "OLAYLAR_EK2[40] 1462-06-01 Eflak seferi: Kazıklı Voyvoda",
+   "OLAYLAR_EK3[12] 1683-01-01 Viyana seferi kararı — Vasvár barışı yenilenmedi, hedef Yanıkkale'den Viyana'ya çevrildi",
+   "OLAYLAR_EK3[33] 1695-02-11 II. Mustafa'nın sefere bizzat çıkma kararı",
+   "OLAYLAR_EK4[0] 1801-03-08 Kavalalı Mehmed Ali Mısır'a çıktı"
+  ],
+  "kronolojisi_devlete_atanamayan_dizi": {
+   "KRONOLOJI_COK_RUSYA": 70,
+   "KRONOLOJI_ORTA_ASYA": 69,
+   "KRONOLOJI_COK_ISPANYA": 64,
+   "KRONOLOJI_BALKAN": 49,
+   "KRONOLOJI_IRAN_ARDILLARI": 47,
+   "KRONOLOJI_HINDISTAN": 30,
+   "KRONOLOJI_DOGU_AFRIKA": 28,
+   "KRONOLOJI_ANADOLU": 27,
+   "KRONOLOJI_COK_GUNEY_AMERIKA": 22,
+   "KRONOLOJI_GUNEY_ASYA": 20,
+   "KRONOLOJI_SIRBISTAN": 19,
+   "KRONOLOJI_KUZEYAFRIKA": 18,
+   "KRONOLOJI_COK_ROMANYA": 17,
+   "KRONOLOJI_ARABISTAN": 17,
+   "KRONOLOJI_ITALYA_SEHIR": 15,
+   "KRONOLOJI_COK_PORTEKIZ": 12,
+   "KRONOLOJI_COK_ARNAVUT": 12,
+   "KRONOLOJI_OZBEK": 12,
+   "KRONOLOJI_CIN": 11,
+   "KRONOLOJI_COK_LEHISTAN": 9
+  },
+  "devlet_say": {
+   "kunye": 2315,
+   "kronolojisi_olan": 2288,
+   "kisi_karti_olan": 102,
+   "savas_karti_olan": 43
+  }
+ },
+ "C_kirik_basvuru": {
+  "kirik_basvuru": {
+   "ekokuma.olay->kronoloji.t": {
+    "adet": 30,
+    "ornek": [
+     "hukum-alani-mesafe -> '1529-09'",
+     "antlasma10-bromsebro-1645 -> '1645-08-13|Brömsebro'",
+     "antlasma10-roskilde-1658 -> '1658-02-26|Roskilde'",
+     "sebep-sonuc-edirne-1829 -> '1821-03-25'",
+     "antlasma-sevr-1920 -> '1920-04|Sevr'"
+    ]
+   },
+   "gorsel_madde.olay->kronoloji.t": {
+    "adet": 2,
+    "ornek": [
+     "1538-09-28-preveze-deniz-zaferi -> '1538-09'",
+     "1529-09-27-viyana-kusatmasi-beham -> '1529-09'"
+    ]
+   },
+   "MUKERRER padisahlar.id": {
+    "adet": 3,
+    "ornek": [
+     "murad2 x2",
+     "mehmed2 x2",
+     "mustafa1 x2"
+    ]
+   },
+   "MUKERRER ekokuma.id": {
+    "adet": 1,
+    "ornek": [
+     "kimdir-kuyucu-murad-pasa x2"
+    ]
+   }
+  },
+  "olay_basvuru_sayilari": {
+   "ekokuma:toplam": 2006,
+   "ekokuma:tarihte_kronoloji_maddesi_yok": 30,
+   "gorsel_madde:toplam": 52,
+   "gorsel_madde:tarihte_kronoloji_maddesi_yok": 2
+  },
+  "gorsel_yol": {
+   "yerel": 52,
+   "yerel_var": 52,
+   "url_uzak(ag_denetlenmedi)": 11,
+   "ornek": {},
+   "assets_gorseller_dosya": 48,
+   "assets_gorseller_yetim(hicbir_kayit_kullanmiyor)": 0,
+   "yetim_ornek": [],
+   "assets_portreler_dosya": 38
+  },
+  "padisah_portre": {
+   "portresi_diskte_olmayan_padisah": [
+    "fetret",
+    "hilafet"
+   ],
+   "padisah_sayisi": 41,
+   "portre_dosyasi": 38
+  }
+ },
+ "bulgular": [
+  {
+   "bulgu": "kronoloji maddesi: kaynak alani bos/yok",
+   "olcum": "1 / 18881 (%0.0)",
+   "etki": "orta",
+   "maliyet": "orta",
+   "ornek": [
+    "OLAYLAR_EK13[3]m-010170"
+   ]
+  },
+  {
+   "bulgu": "kronoloji maddesi: yalniz Vikipedi'ye dayanan",
+   "olcum": "30 / 18881",
+   "etki": "yuksek",
+   "maliyet": "orta",
+   "ornek": [
+    "OLAYLAR_EK16[81]m-018335",
+    "OLAYLAR_EK16[83]m-018379",
+    "OLAYLAR_EK16[84]m-018411",
+    "OLAYLAR_EK16[86]m-018200",
+    "OLAYLAR_EK16[89]m-018203"
+   ]
+  },
+  {
+   "bulgu": "kronoloji maddesi: guvensiz/yasak damgali kaynak",
+   "olcum": "60 / 18881; kodlar: {'EL-KITABI': 34, 'VIKIPEDI': 11, 'POPULER-TARIH': 8, 'ADSIZ': 6, 'TDV': 5, 'NOT': 4, 'FMG': 3, 'WORLDHISTORY': 2, 'COUNTRYSTUDIES': 1, 'GLOBALSECURITY': 1, 'ROYALARK': 1, 'ARCHONTOLOGY': 1}",
+   "etki": "yuksek",
+   "maliyet": "orta",
+   "ornek": [
+    "OLAYLAR_EK16[88]m-018199",
+    "KRONOLOJI_LEHISTAN[2]m-011568",
+    "KRONOLOJI_LEHISTAN[3]m-011573",
+    "KRONOLOJI_LEHISTAN[21]m-012545",
+    "KRONOLOJI_LEHISTAN[28]m-012711"
+   ]
+  },
+  {
+   "bulgu": "kronoloji maddesi: taninmayan kaynak (sinifsiz)",
+   "olcum": "2343 / 18881",
+   "etki": "orta",
+   "maliyet": "orta",
+   "ornek": [
+    "SINIR-BENELUX",
+    "VERI-MS1-1281",
+    "nokta kaynağı yerlesimler_mo_*.js",
+    "Cary, M. & Scullard, H. H., A History of Rome (Macmillan, 3.",
+    "Hall, D. G. E., A History of South-East Asia, 4. baskı (Lond"
+   ]
+  },
+  {
+   "bulgu": "kunye-kronoloji maddesi: kaynak alani bos/yok",
+   "olcum": "1888 / 13443 (%14.0)",
+   "etki": "yuksek",
+   "maliyet": "buyuk",
+   "ornek": [
+    "bizans#0",
+    "bizans#1",
+    "bizans#2",
+    "bizans#3",
+    "bizans#4"
+   ]
+  },
+  {
+   "bulgu": "kunye-kronoloji maddesi: yalniz Vikipedi'ye dayanan",
+   "olcum": "1147 / 13443",
+   "etki": "yuksek",
+   "maliyet": "buyuk",
+   "ornek": [
+    "pskov#2",
+    "pskov#3",
+    "pskov#5",
+    "pskov#6",
+    "pskov#8"
+   ]
+  },
+  {
+   "bulgu": "kunye-kronoloji maddesi: guvensiz/yasak damgali kaynak",
+   "olcum": "1458 / 13443; kodlar: {'VIKIPEDI': 934, 'POPULER-TARIH': 237, 'WORLDHISTORY': 125, 'NOT': 83, 'GLOBALSECURITY': 75, 'WORLDSTATESMEN': 73, 'RULERS': 52, 'ARCHONTOLOGY': 43, 'HABER': 42, 'ROYALARK': 21, 'CHINAHIGHLIGHTS': 20, 'TURIZM': 17}",
+   "etki": "yuksek",
+   "maliyet": "buyuk",
+   "ornek": [
+    "pskov#1",
+    "pskov#4",
+    "pskov#6",
+    "pskov#8",
+    "tver#1"
+   ]
+  },
+  {
+   "bulgu": "kunye-kronoloji maddesi: taninmayan kaynak (sinifsiz)",
+   "olcum": "1973 / 13443",
+   "etki": "orta",
+   "maliyet": "orta",
+   "ornek": [
+    "Hall, D. G. E., A History of South-East Asia, 4. baskı (Lond",
+    "D. Sharma 1959",
+    "R.B. Singh 1964)",
+    "Annuario Pontificio / papalık listeleri — web teyidi yapılam",
+    "Abdur Rahman, The Last Two Dynasties of the Sahis (1976)"
+   ]
+  },
+  {
+   "bulgu": "devlet kunyesi: yalniz Vikipedi'ye dayanan",
+   "olcum": "17 / 2315",
+   "etki": "yuksek",
+   "maliyet": "orta",
+   "ornek": [
+    "transdinyester",
+    "roma-cumhuriyeti-1849",
+    "beloozero-knezligi",
+    "ljubljana-ili",
+    "sipsong-panna"
+   ]
+  },
+  {
+   "bulgu": "devlet kunyesi: taninmayan kaynak (sinifsiz)",
+   "olcum": "246 / 2315",
+   "etki": "orta",
+   "maliyet": "orta",
+   "ornek": [
+    "Hall, D. G. E., A History of South-East Asia, 4. baskı (Lond",
+    "Shaw 2000",
+    "IBER-1115c",
+    "St John 2011",
+    "HD Uganda"
+   ]
+  },
+  {
+   "bulgu": "padisah karti: kaynak alani bos/yok",
+   "olcum": "2 / 41 (%4.9)",
+   "etki": "orta",
+   "maliyet": "orta",
+   "ornek": [
+    "fetret",
+    "hilafet"
+   ]
+  },
+  {
+   "bulgu": "ek okuma: taninmayan kaynak (sinifsiz)",
+   "olcum": "21 / 1094",
+   "etki": "orta",
+   "maliyet": "orta",
+   "ornek": [
+    "Ahmet Şimşek (ed.), Dünyada Türk İmajı: Tarih Ders Kitapları",
+    "Zehra B. Gökdemir, Suûdi Arabistan Ders Kitaplarında Türkler",
+    "Belçika Temsilciler Meclisi belgesi No. 162, 8 Mayıs 1901 (d",
+    "Digithèque MJP 'Traité de paix de Paris (1815)' md. 1 §1 ve ",
+    "Assemblée nationale yazılı soru No. 57324 ve cevabı (11.8.20"
+   ]
+  },
+  {
+   "bulgu": "kronoloji: beyansiz YYYY-01-01 (yil hassasiyeti)",
+   "olcum": "2667 / 18881",
+   "etki": "orta",
+   "maliyet": "buyuk",
+   "ornek": [
+    "OLAYLAR[3]m-008256",
+    "OLAYLAR_EK[2]m-008015",
+    "OLAYLAR_EK[3]m-008075",
+    "OLAYLAR_EK[5]m-008177",
+    "OLAYLAR_EK[15]m-008882"
+   ]
+  },
+  {
+   "bulgu": "kronoloji: beyansiz YYYY-MM (ayin 1'i)",
+   "olcum": "1",
+   "etki": "orta",
+   "maliyet": "orta",
+   "ornek": [
+    "OLAYLAR[5]m-008594"
+   ]
+  },
+  {
+   "bulgu": "gorsel: lisans eksik",
+   "olcum": "0 / 63",
+   "etki": "yuksek",
+   "maliyet": "kucuk",
+   "ornek": []
+  },
+  {
+   "bulgu": "gorsel: kaynak URL eksik",
+   "olcum": "0 / 63",
+   "etki": "yuksek",
+   "maliyet": "kucuk",
+   "ornek": []
+  },
+  {
+   "bulgu": "kirik basvuru: ekokuma.olay->kronoloji.t",
+   "olcum": "30",
+   "etki": "orta",
+   "maliyet": "kucuk",
+   "ornek": [
+    "hukum-alani-mesafe -> '1529-09'",
+    "antlasma10-bromsebro-1645 -> '1645-08-13|Brömsebro'",
+    "antlasma10-roskilde-1658 -> '1658-02-26|Roskilde'",
+    "sebep-sonuc-edirne-1829 -> '1821-03-25'",
+    "antlasma-sevr-1920 -> '1920-04|Sevr'"
+   ]
+  },
+  {
+   "bulgu": "kirik basvuru: gorsel_madde.olay->kronoloji.t",
+   "olcum": "2",
+   "etki": "orta",
+   "maliyet": "kucuk",
+   "ornek": [
+    "1538-09-28-preveze-deniz-zaferi -> '1538-09'",
+    "1529-09-27-viyana-kusatmasi-beham -> '1529-09'"
+   ]
+  },
+  {
+   "bulgu": "kirik basvuru: MUKERRER padisahlar.id",
+   "olcum": "3",
+   "etki": "yuksek",
+   "maliyet": "kucuk",
+   "ornek": [
+    "murad2 x2",
+    "mehmed2 x2",
+    "mustafa1 x2"
+   ]
+  },
+  {
+   "bulgu": "kirik basvuru: MUKERRER ekokuma.id",
+   "olcum": "1",
+   "etki": "yuksek",
+   "maliyet": "kucuk",
+   "ornek": [
+    "kimdir-kuyucu-murad-pasa x2"
+   ]
+  },
+  {
+   "bulgu": "Osmanli olcutune gore ince devletler (ilk40 icinde kron<=%10)",
+   "olcum": "25 devlet",
+   "etki": "yuksek",
+   "maliyet": "buyuk",
+   "ornek": [
+    "selcuklu",
+    "cenova",
+    "emevi",
+    "portekiz",
+    "italya"
+   ]
+  },
+  {
+   "bulgu": "hukumdar maddesi olup kisi karti olmayan devlet",
+   "olcum": "1023 devlet",
+   "etki": "orta",
+   "maliyet": "buyuk",
+   "ornek": [
+    "isvec",
+    "tang",
+    "iran",
+    "polonya-erken",
+    "almanya"
+   ]
+  },
+  {
+   "bulgu": "savas maddesi olup savas karti/kaydi olmayan devlet",
+   "olcum": "1029 devlet",
+   "etki": "orta",
+   "maliyet": "buyuk",
+   "ornek": [
+    "almanya",
+    "tang",
+    "buyuk-selcuklu",
+    "emevi",
+    "meiji-japonya"
+   ]
+  }
+ ]
+}

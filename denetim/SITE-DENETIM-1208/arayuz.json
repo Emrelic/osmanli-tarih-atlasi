@@ -1,0 +1,431 @@
+{
+ "tarih": "2026-12-08T18:59:21.426Z",
+ "url": "https://emrelic.github.io/osmanli-tarih-atlasi/",
+ "bekle_s": 25,
+ "sonuc": [
+  {
+   "ad": "masaustu",
+   "url": "https://emrelic.github.io/osmanli-tarih-atlasi/",
+   "sure_s": 114,
+   "ag_istek": 448,
+   "ag_MiB": 20.16,
+   "basarisiz": [],
+   "hata4xx": [],
+   "konsol": {
+    "error: Error": 9,
+    "log-warning: performance warning: READ-usage buffer was written, then fenced, but written again before being read back. This discarded the shadow copy that was created to accelerate readback. https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.js": 18
+   },
+   "istisna": {},
+   "sayfa": {
+    "yukleme_ms": 8206.5,
+    "istek": 251,
+    "bayt": 13921847,
+    "top10": [
+     [
+      "https://kronoatlas.com/data/paket_05.js?v=r164221049",
+      1643637
+     ],
+     [
+      "https://kronoatlas.com/data/devlet_harita_ust.js?v=r192027867",
+      1571924
+     ],
+     [
+      "https://kronoatlas.com/data/paket_31.js?v=r83325153",
+      931265
+     ],
+     [
+      "https://kronoatlas.com/data/paket_09.js?v=r239052209",
+      903791
+     ],
+     [
+      "https://kronoatlas.com/data/dolgu_once1281.js?v=r17834",
+      686948
+     ],
+     [
+      "https://kronoatlas.com/data/paket_12.js?v=r144601223",
+      594143
+     ],
+     [
+      "https://kronoatlas.com/data/paket_28.js?v=r47500349",
+      464655
+     ],
+     [
+      "https://kronoatlas.com/js/app.js?v=r10049983",
+      444843
+     ],
+     [
+      "https://kronoatlas.com/data/devlet_parca_on.js?v=r46587706",
+      434264
+     ],
+     [
+      "https://kronoatlas.com/data/paket_35.js?v=r5461116",
+      360929
+     ]
+    ],
+    "yatay_tasma": false,
+    "sw": 1440,
+    "iw": 1440,
+    "kucuk_hedef": 572,
+    "kucuk_hedef_ornek": [
+     "<button id=\"btn-yakin-arti\" title=\"Yakınlaş\">+</button>",
+     "<button id=\"btn-yakin-eksi\" title=\"Uzaklaş\">−</button>",
+     "<button id=\"btn-menu\" title=\"Araç düğmelerini göster/gizle\">☰ Butonlar</button>",
+     "<button id=\"btn-beta\" type=\"button\" class=\"beta-ibare\" title=\"KRONOATLAS · Beta ",
+     "<button id=\"btn-panel\" title=\"Panel genis — tikla, DARALSIN\" aria-expanded=\"true",
+     "<button type=\"button\" class=\"dil-dugme\" title=\"Dil\" aria-haspopup=\"listbox\" aria",
+     "<button type=\"button\" id=\"btn-hesap-ust\" class=\"auth-ust-dugme\" data-kisa=\"1\" ar",
+     "<div class=\"sirt-not maplibregl-marker maplibregl-marker-anchor-center\" title=\"S",
+     "<div class=\"sirt-not maplibregl-marker maplibregl-marker-anchor-center\" title=\"K",
+     "<div class=\"bosluk-kutu maplibregl-marker maplibregl-marker-anchor-left maplibre"
+    ],
+    "kucuk_yazi": 2361,
+    "img_altsiz": 0,
+    "etiketsiz": 4569,
+    "lang": "tr",
+    "dis_alanlar": [
+     "commons.wikimedia.org",
+     "islamansiklopedisi.org.tr",
+     "github.com"
+    ]
+   },
+   "turkce_kalan": {
+    "sayi": 2639,
+    "ornek": [
+     "Haritaya geç",
+     "KRONOATLAS — Etkileşimli Tarih Atlası",
+     "29 Mayıs 1453",
+     "İstanbul'un Fethi",
+     "Katılım: İstanbul, Limni, İmroz…",
+     "Türkçe ▾",
+     "Giriş",
+     "Kafkas ana sırtı · yerleşim noktası yok",
+     "Ağere Maryam",
+     "Blagoveşçensk",
+     "Dûmetülcendel (Cevf)",
+     "Nerçinsk",
+     "Nikolayevsk (Amur ağzı)",
+     "Oraibi (Hopi, Üçüncü Mesa)",
+     "Rağa"
+    ]
+   }
+  },
+  {
+   "ad": "telefon",
+   "url": "https://emrelic.github.io/osmanli-tarih-atlasi/",
+   "sure_s": 62,
+   "ag_istek": 396,
+   "ag_MiB": 19.85,
+   "basarisiz": [],
+   "hata4xx": [],
+   "konsol": {
+    "log-warning: performance warning: READ-usage buffer was written, then fenced, but written again before being read back. This discarded the shadow copy that was created to accelerate readback. https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.js": 13,
+    "error: Error": 9
+   },
+   "istisna": {},
+   "sayfa": {
+    "yukleme_ms": 6343.29999999702,
+    "istek": 251,
+    "bayt": 14459819,
+    "top10": [
+     [
+      "https://kronoatlas.com/data/paket_05.js?v=r164221049",
+      1643637
+     ],
+     [
+      "https://kronoatlas.com/data/devlet_harita_ust.js?v=r192027867",
+      1571924
+     ],
+     [
+      "https://kronoatlas.com/data/paket_31.js?v=r83325153",
+      931265
+     ],
+     [
+      "https://kronoatlas.com/data/paket_09.js?v=r239052209",
+      903791
+     ],
+     [
+      "https://kronoatlas.com/data/dolgu_once1281.js?v=r17834",
+      686948
+     ],
+     [
+      "https://kronoatlas.com/data/paket_12.js?v=r144601223",
+      594143
+     ],
+     [
+      "https://kronoatlas.com/data/paket_28.js?v=r47500349",
+      464655
+     ],
+     [
+      "https://kronoatlas.com/js/app.js?v=r10049983",
+      444843
+     ],
+     [
+      "https://kronoatlas.com/data/devlet_parca_on.js?v=r46587706",
+      434264
+     ],
+     [
+      "https://kronoatlas.com/data/paket_35.js?v=r5461116",
+      360929
+     ]
+    ],
+    "yatay_tasma": false,
+    "sw": 390,
+    "iw": 390,
+    "kucuk_hedef": 432,
+    "kucuk_hedef_ornek": [
+     "<div class=\"sirt-not maplibregl-marker maplibregl-marker-anchor-center\" title=\"S",
+     "<div class=\"sirt-not maplibregl-marker maplibregl-marker-anchor-center\" title=\"K",
+     "<div class=\"bosluk-kutu maplibregl-marker maplibregl-marker-anchor-left maplibre",
+     "<div class=\"bosluk-kutu maplibregl-marker maplibregl-marker-anchor-left maplibre",
+     "<div class=\"bosluk-kutu maplibregl-marker maplibregl-marker-anchor-left maplibre",
+     "<div class=\"bosluk-kutu maplibregl-marker maplibregl-marker-anchor-left maplibre",
+     "<div class=\"bosluk-kutu maplibregl-marker maplibregl-marker-anchor-left maplibre",
+     "<div class=\"bosluk-kutu maplibregl-marker maplibregl-marker-anchor-left maplibre",
+     "<div class=\"bosluk-kutu maplibregl-marker maplibregl-marker-anchor-left maplibre",
+     "<div class=\"bosluk-kutu maplibregl-marker maplibregl-marker-anchor-left maplibre"
+    ],
+    "kucuk_yazi": 2233,
+    "img_altsiz": 0,
+    "etiketsiz": 4569,
+    "lang": "tr",
+    "dis_alanlar": [
+     "commons.wikimedia.org",
+     "islamansiklopedisi.org.tr",
+     "github.com"
+    ]
+   },
+   "turkce_kalan": {
+    "sayi": 2567,
+    "ornek": [
+     "Haritaya geç",
+     "KRONOATLAS — Etkileşimli Tarih Atlası",
+     "Türkçe ▾",
+     "Kafkas ana sırtı · yerleşim noktası yok",
+     "Ağere Maryam",
+     "Blagoveşçensk",
+     "Dûmetülcendel (Cevf)",
+     "Nerçinsk",
+     "Nikolayevsk (Amur ağzı)",
+     "Oraibi (Hopi, Üçüncü Mesa)",
+     "Rağa",
+     "Yerbogaçen",
+     "Zaşiversk",
+     "İmperator limanı",
+     "Şakrâ"
+    ]
+   }
+  },
+  {
+   "ad": "dil-en",
+   "url": "https://emrelic.github.io/osmanli-tarih-atlasi/?dil=en",
+   "sure_s": 126,
+   "ag_istek": 470,
+   "ag_MiB": 21.37,
+   "basarisiz": [],
+   "hata4xx": [],
+   "konsol": {
+    "log-warning: performance warning: READ-usage buffer was written, then fenced, but written again before being read back. This discarded the shadow copy that was created to accelerate readback. https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.js": 15,
+    "error: Error": 10
+   },
+   "istisna": {},
+   "sayfa": {
+    "yukleme_ms": 8783,
+    "istek": 251,
+    "bayt": 16314648,
+    "top10": [
+     [
+      "https://kronoatlas.com/data/paket_05.js?v=r164221049",
+      1643637
+     ],
+     [
+      "https://kronoatlas.com/data/petek_govde_parca.js?v=r17834",
+      1594433
+     ],
+     [
+      "https://kronoatlas.com/data/devlet_harita_ust.js?v=r192027867",
+      1571924
+     ],
+     [
+      "https://kronoatlas.com/data/paket_31.js?v=r83325153",
+      931265
+     ],
+     [
+      "https://kronoatlas.com/data/paket_09.js?v=r239052209",
+      903791
+     ],
+     [
+      "https://kronoatlas.com/data/dolgu_once1281.js?v=r17834",
+      686948
+     ],
+     [
+      "https://kronoatlas.com/data/paket_12.js?v=r144601223",
+      594143
+     ],
+     [
+      "https://kronoatlas.com/data/paket_28.js?v=r47500349",
+      464655
+     ],
+     [
+      "https://kronoatlas.com/js/app.js?v=r10049983",
+      444843
+     ],
+     [
+      "https://kronoatlas.com/data/devlet_parca_on.js?v=r46587706",
+      434264
+     ]
+    ],
+    "yatay_tasma": false,
+    "sw": 1440,
+    "iw": 1440,
+    "kucuk_hedef": 550,
+    "kucuk_hedef_ornek": [
+     "<div class=\"sirt-not maplibregl-marker maplibregl-marker-anchor-center\" title=\"N",
+     "<div class=\"sirt-not maplibregl-marker maplibregl-marker-anchor-center\" title=\"K",
+     "<div class=\"bosluk-kutu maplibregl-marker maplibregl-marker-anchor-left maplibre",
+     "<div class=\"bosluk-kutu maplibregl-marker maplibregl-marker-anchor-left maplibre",
+     "<div class=\"bosluk-kutu maplibregl-marker maplibregl-marker-anchor-left maplibre",
+     "<div class=\"bosluk-kutu maplibregl-marker maplibregl-marker-anchor-left maplibre",
+     "<div class=\"bosluk-kutu maplibregl-marker maplibregl-marker-anchor-left maplibre",
+     "<div class=\"bosluk-kutu maplibregl-marker maplibregl-marker-anchor-left maplibre",
+     "<div class=\"bosluk-kutu maplibregl-marker maplibregl-marker-anchor-left maplibre",
+     "<div class=\"bosluk-kutu maplibregl-marker maplibregl-marker-anchor-left maplibre"
+    ],
+    "kucuk_yazi": 2355,
+    "img_altsiz": 0,
+    "etiketsiz": 4569,
+    "lang": "en",
+    "dis_alanlar": [
+     "commons.wikimedia.org",
+     "islamansiklopedisi.org.tr",
+     "github.com"
+    ]
+   },
+   "turkce_kalan": {
+    "sayi": 554,
+    "ornek": [
+     "Katılım: İstanbul, Limni, İmroz…",
+     "Ağere Maryam",
+     "Blagoveşçensk",
+     "Dûmetülcendel (Cevf)",
+     "Nerçinsk",
+     "Nikolayevsk (Amur ağzı)",
+     "Oraibi (Hopi, Üçüncü Mesa)",
+     "Rağa",
+     "Yerbogaçen",
+     "Zaşiversk",
+     "İmperator limanı",
+     "Şakrâ",
+     "Şembe",
+     "Söğüt",
+     "İzmir"
+    ]
+   }
+  },
+  {
+   "ad": "dil-ar",
+   "url": "https://emrelic.github.io/osmanli-tarih-atlasi/?dil=ar",
+   "sure_s": 121,
+   "ag_istek": 439,
+   "ag_MiB": 20.5,
+   "basarisiz": [],
+   "hata4xx": [],
+   "konsol": {
+    "log-warning: performance warning: READ-usage buffer was written, then fenced, but written again before being read back. This discarded the shadow copy that was created to accelerate readback. https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.js": 3,
+    "error: Error": 3
+   },
+   "istisna": {},
+   "sayfa": {
+    "yukleme_ms": 13925.5,
+    "istek": 251,
+    "bayt": 14816593,
+    "top10": [
+     [
+      "https://kronoatlas.com/data/paket_05.js?v=r164221049",
+      1643637
+     ],
+     [
+      "https://kronoatlas.com/data/devlet_harita_ust.js?v=r192027867",
+      1571924
+     ],
+     [
+      "https://kronoatlas.com/data/paket_31.js?v=r83325153",
+      931265
+     ],
+     [
+      "https://kronoatlas.com/data/paket_09.js?v=r239052209",
+      903791
+     ],
+     [
+      "https://kronoatlas.com/data/dolgu_once1281.js?v=r17834",
+      686948
+     ],
+     [
+      "https://kronoatlas.com/data/paket_12.js?v=r144601223",
+      594143
+     ],
+     [
+      "https://kronoatlas.com/data/paket_28.js?v=r47500349",
+      464655
+     ],
+     [
+      "https://kronoatlas.com/js/app.js?v=r10049983",
+      444843
+     ],
+     [
+      "https://kronoatlas.com/data/devlet_parca_on.js?v=r46587706",
+      434264
+     ],
+     [
+      "https://kronoatlas.com/data/paket_35.js?v=r5461116",
+      360929
+     ]
+    ],
+    "yatay_tasma": false,
+    "sw": 1440,
+    "iw": 1440,
+    "kucuk_hedef": 546,
+    "kucuk_hedef_ornek": [
+     "<div class=\"sirt-not maplibregl-marker maplibregl-marker-anchor-center\" title=\"ش",
+     "<div class=\"sirt-not maplibregl-marker maplibregl-marker-anchor-center\" title=\"ك",
+     "<div class=\"bosluk-kutu maplibregl-marker maplibregl-marker-anchor-left maplibre",
+     "<div class=\"bosluk-kutu maplibregl-marker maplibregl-marker-anchor-left maplibre",
+     "<div class=\"bosluk-kutu maplibregl-marker maplibregl-marker-anchor-left maplibre",
+     "<div class=\"bosluk-kutu maplibregl-marker maplibregl-marker-anchor-left maplibre",
+     "<div class=\"bosluk-kutu maplibregl-marker maplibregl-marker-anchor-left maplibre",
+     "<div class=\"bosluk-kutu maplibregl-marker maplibregl-marker-anchor-left maplibre",
+     "<div class=\"bosluk-kutu maplibregl-marker maplibregl-marker-anchor-left maplibre",
+     "<div class=\"bosluk-kutu maplibregl-marker maplibregl-marker-anchor-left maplibre"
+    ],
+    "kucuk_yazi": 2352,
+    "img_altsiz": 0,
+    "etiketsiz": 4569,
+    "lang": "ar",
+    "dis_alanlar": [
+     "commons.wikimedia.org",
+     "islamansiklopedisi.org.tr",
+     "github.com"
+    ]
+   },
+   "turkce_kalan": {
+    "sayi": 148,
+    "ornek": [
+     "29 Mayıs 1453",
+     "Katılım: İstanbul, Limni, İmroz…",
+     "Ağere Maryam",
+     "Blagoveşçensk",
+     "Dûmetülcendel (Cevf)",
+     "Nerçinsk",
+     "Nikolayevsk (Amur ağzı)",
+     "Oraibi (Hopi, Üçüncü Mesa)",
+     "Rağa",
+     "Yerbogaçen",
+     "Zaşiversk",
+     "İmperator limanı",
+     "Şakrâ",
+     "Şembe",
+     "İzmir"
+    ]
+   }
+  }
+ ]
+}

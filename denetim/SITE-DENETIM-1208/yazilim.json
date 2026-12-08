@@ -1,0 +1,431 @@
+{
+ "yerel_dosya": 180,
+ "dis_kaynak": [
+  "https://kronoatlas.com/",
+  "https://unpkg.com",
+  "https://cdn.jsdelivr.net",
+  "https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.css",
+  "https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.js",
+  "https://cdn.jsdelivr.net/npm/polygon-clipping@0.15.7/dist/polygon-clipping.umd.min.js"
+ ],
+ "dis_surumler": [
+  "maplibre-gl@5.24.0",
+  "polygon-clipping@0.15.7"
+ ],
+ "satir_ici_script": 5,
+ "toplam_ham_MiB": 42.94,
+ "toplam_gzip_MiB": 10.9,
+ "data_ilk_yukleme_gzip_MiB": 10.2,
+ "en_buyuk_15_gzip": [
+  {
+   "yol": "data/paket_05.js",
+   "ham": 5963422,
+   "gzip": 1638609
+  },
+  {
+   "yol": "data/devlet_harita_ust.js",
+   "ham": 5917198,
+   "gzip": 1584414
+  },
+  {
+   "yol": "data/paket_31.js",
+   "ham": 3493196,
+   "gzip": 922242
+  },
+  {
+   "yol": "data/paket_09.js",
+   "ham": 3742513,
+   "gzip": 897941
+  },
+  {
+   "yol": "data/paket_12.js",
+   "ham": 1984169,
+   "gzip": 590046
+  },
+  {
+   "yol": "data/paket_28.js",
+   "ham": 2368409,
+   "gzip": 478115
+  },
+  {
+   "yol": "js/app.js",
+   "ham": 1232373,
+   "gzip": 446380
+  },
+  {
+   "yol": "data/devlet_parca_on.js",
+   "ham": 650365,
+   "gzip": 425239
+  },
+  {
+   "yol": "data/paket_35.js",
+   "ham": 1445236,
+   "gzip": 357027
+  },
+  {
+   "yol": "data/paket_01.js",
+   "ham": 976688,
+   "gzip": 284989
+  },
+  {
+   "yol": "data/paket_30.js",
+   "ham": 989980,
+   "gzip": 276981
+  },
+  {
+   "yol": "data/paket_38.js",
+   "ham": 842355,
+   "gzip": 248500
+  },
+  {
+   "yol": "data/paket_13.js",
+   "ham": 1486920,
+   "gzip": 212910
+  },
+  {
+   "yol": "data/bolge_pencere.js",
+   "ham": 2933095,
+   "gzip": 191668
+  },
+  {
+   "yol": "data/donemler_ust.js",
+   "ham": 1508082,
+   "gzip": 180882
+  }
+ ],
+ "eksik_dosya": [],
+ "damgasiz": [
+  "forum/ayar.js"
+ ],
+ "yetim": [],
+ "statik_html_sayfa": 21507,
+ "sozdizimi_hatasi": [],
+ "kod_toplam": {
+  "satir": 32013,
+  "console_log": 36,
+  "debugger": 0,
+  "innerHTML": 85,
+  "eval": 0
+ },
+ "kod_dosya": {
+  "js/acilis.js": {
+   "satir": 133,
+   "console_log": 3,
+   "debugger": 0,
+   "innerHTML": 0,
+   "eval": 0
+  },
+  "js/album.js": {
+   "satir": 134,
+   "console_log": 0,
+   "debugger": 0,
+   "innerHTML": 1,
+   "eval": 0
+  },
+  "js/anim_dili.js": {
+   "satir": 156,
+   "console_log": 0,
+   "debugger": 0,
+   "innerHTML": 0,
+   "eval": 0
+  },
+  "js/antlasma_eslesme.js": {
+   "satir": 67,
+   "console_log": 0,
+   "debugger": 0,
+   "innerHTML": 0,
+   "eval": 0
+  },
+  "js/antlasma_harita.js": {
+   "satir": 506,
+   "console_log": 0,
+   "debugger": 0,
+   "innerHTML": 0,
+   "eval": 0
+  },
+  "js/antlasma_oynatici.js": {
+   "satir": 398,
+   "console_log": 0,
+   "debugger": 0,
+   "innerHTML": 2,
+   "eval": 0
+  },
+  "js/app.js": {
+   "satir": 21489,
+   "console_log": 29,
+   "debugger": 0,
+   "innerHTML": 74,
+   "eval": 0
+  },
+  "js/arama.js": {
+   "satir": 181,
+   "console_log": 0,
+   "debugger": 0,
+   "innerHTML": 0,
+   "eval": 0
+  },
+  "js/auth.js": {
+   "satir": 659,
+   "console_log": 0,
+   "debugger": 0,
+   "innerHTML": 0,
+   "eval": 0
+  },
+  "js/cakisma_hizli.js": {
+   "satir": 174,
+   "console_log": 0,
+   "debugger": 0,
+   "innerHTML": 0,
+   "eval": 0
+  },
+  "js/cakisma_isci.js": {
+   "satir": 74,
+   "console_log": 0,
+   "debugger": 0,
+   "innerHTML": 0,
+   "eval": 0
+  },
+  "js/ceviri.js": {
+   "satir": 324,
+   "console_log": 0,
+   "debugger": 0,
+   "innerHTML": 0,
+   "eval": 0
+  },
+  "js/d_katman.js": {
+   "satir": 1537,
+   "console_log": 0,
+   "debugger": 0,
+   "innerHTML": 0,
+   "eval": 0
+  },
+  "js/gelistirici.js": {
+   "satir": 1613,
+   "console_log": 0,
+   "debugger": 0,
+   "innerHTML": 7,
+   "eval": 0
+  },
+  "js/geo_coz.js": {
+   "satir": 670,
+   "console_log": 4,
+   "debugger": 0,
+   "innerHTML": 0,
+   "eval": 0
+  },
+  "js/gezinme.js": {
+   "satir": 367,
+   "console_log": 0,
+   "debugger": 0,
+   "innerHTML": 0,
+   "eval": 0
+  },
+  "js/gun.js": {
+   "satir": 79,
+   "console_log": 0,
+   "debugger": 0,
+   "innerHTML": 0,
+   "eval": 0
+  },
+  "js/kamera_km.js": {
+   "satir": 85,
+   "console_log": 0,
+   "debugger": 0,
+   "innerHTML": 0,
+   "eval": 0
+  },
+  "js/kaynak_damga.js": {
+   "satir": 267,
+   "console_log": 0,
+   "debugger": 0,
+   "innerHTML": 0,
+   "eval": 0
+  },
+  "js/kaynakca.js": {
+   "satir": 194,
+   "console_log": 0,
+   "debugger": 0,
+   "innerHTML": 0,
+   "eval": 0
+  },
+  "js/marka.js": {
+   "satir": 286,
+   "console_log": 0,
+   "debugger": 0,
+   "innerHTML": 0,
+   "eval": 0
+  },
+  "js/odak_zoom.js": {
+   "satir": 363,
+   "console_log": 0,
+   "debugger": 0,
+   "innerHTML": 0,
+   "eval": 0
+  },
+  "js/rotus.js": {
+   "satir": 195,
+   "console_log": 0,
+   "debugger": 0,
+   "innerHTML": 0,
+   "eval": 0
+  },
+  "js/sefer_ok.js": {
+   "satir": 272,
+   "console_log": 0,
+   "debugger": 0,
+   "innerHTML": 0,
+   "eval": 0
+  },
+  "js/suzgec.js": {
+   "satir": 996,
+   "console_log": 0,
+   "debugger": 0,
+   "innerHTML": 0,
+   "eval": 0
+  },
+  "js/tanitim.js": {
+   "satir": 345,
+   "console_log": 0,
+   "debugger": 0,
+   "innerHTML": 1,
+   "eval": 0
+  },
+  "js/zaman.js": {
+   "satir": 147,
+   "console_log": 0,
+   "debugger": 0,
+   "innerHTML": 0,
+   "eval": 0
+  },
+  "js/ziyaret.js": {
+   "satir": 302,
+   "console_log": 0,
+   "debugger": 0,
+   "innerHTML": 0,
+   "eval": 0
+  }
+ },
+ "buyuk_dosya_1MiB": [
+  {
+   "yol": "data/devlet_parcalar.js",
+   "MiB": 72.9
+  },
+  {
+   "yol": "data/ufuk_bant_parcalar.js",
+   "MiB": 45.0
+  },
+  {
+   "yol": "data/ufuk_bant_parcalar_2.js",
+   "MiB": 45.0
+  },
+  {
+   "yol": "data/ufuk_bantlari_ust.js",
+   "MiB": 15.4
+  },
+  {
+   "yol": "data/donem_parcalar.js",
+   "MiB": 14.4
+  },
+  {
+   "yol": "data/ufuk_bant_parcalar_3.js",
+   "MiB": 12.6
+  },
+  {
+   "yol": "data/altlik.js",
+   "MiB": 11.6
+  },
+  {
+   "yol": "data/devletler.js",
+   "MiB": 6.3
+  },
+  {
+   "yol": "data/paket_05.js",
+   "MiB": 5.7
+  },
+  {
+   "yol": "data/devlet_harita_ust.js",
+   "MiB": 5.6
+  },
+  {
+   "yol": "data/dilim/dp_0_239.js",
+   "MiB": 5.1
+  },
+  {
+   "yol": "data/paket_09.js",
+   "MiB": 3.6
+  },
+  {
+   "yol": "data/paket_31.js",
+   "MiB": 3.3
+  },
+  {
+   "yol": "data/dilim/dp_0_242.js",
+   "MiB": 3.2
+  },
+  {
+   "yol": "data/yerlesimler.js",
+   "MiB": 3.1
+  },
+  {
+   "yol": "data/dilim/dp_0_243.js",
+   "MiB": 3.0
+  },
+  {
+   "yol": "data/dolgu_once1281.js",
+   "MiB": 2.9
+  },
+  {
+   "yol": "data/kaynakca.js",
+   "MiB": 2.9
+  },
+  {
+   "yol": "data/bolge_pencere.js",
+   "MiB": 2.8
+  },
+  {
+   "yol": "data/dilim/dp_0_233.js",
+   "MiB": 2.8
+  },
+  {
+   "yol": "data/dilim/dp_0_237.js",
+   "MiB": 2.7
+  },
+  {
+   "yol": "data/dilim/dp_0_240.js",
+   "MiB": 2.7
+  },
+  {
+   "yol": "data/sehir_tarihce_k3.js",
+   "MiB": 2.4
+  },
+  {
+   "yol": "data/paket_28.js",
+   "MiB": 2.3
+  },
+  {
+   "yol": "data/yer_yama_1923_1945.js",
+   "MiB": 2.3
+  },
+  {
+   "yol": "data/petek_govde_parca.js",
+   "MiB": 2.2
+  },
+  {
+   "yol": "data/dilim/dp_0_234.js",
+   "MiB": 2.2
+  },
+  {
+   "yol": "data/dilim/dp_0_232.js",
+   "MiB": 2.1
+  },
+  {
+   "yol": "data/paket_12.js",
+   "MiB": 1.9
+  },
+  {
+   "yol": "data/sehir_tarihce_k12.js",
+   "MiB": 1.8
+  }
+ ],
+ "buyuk_dosya_sayisi": 53
+}
