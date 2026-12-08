@@ -39,5 +39,17 @@
   Bulut oturumları buradan arşivlenemez. Öteki 5 makineye aynı emir iletildi.
 - Haftalık kullanım 22:46'da %66.
 
+## DEVİR NOTU (23:00 — yeni genel koordinatör buradan başlar; önce GENEL.md, sonra bu dosya)
+- Dolgu: 22:59 dilim 134/236, takas 287 MB. Bitince çıkış kodu zaman.txt'de; 0 ise iniş KOSU-YAYIN.md (kosu-inis-1206
+  worktree'sinde 9 itilmemiş commit + commit'siz dosyalar var, önce bak). Düşerse devam_dolgu.sh. 30-45 dk'da bir bak.
+- Kullanım 22:59 %67; %96'da bütün makinelere DUR + commit/push. Kullanımı yalnız Mac ölçer.
+- Süren: HAVVA dalga 6 (+ 11 eksik görsel dosyası), EMRELIC roma-bagla-1208 + ek okuma kaynakçası, LAB ham eşleme
+  (doğu/güney komşular), UMIT bitti (umit-balkan-duzeltme-1208 @10a461e67 KASA'da), KASA Roma dalgası 1 kapıda.
+- Emre'ye açık sorular: 29 KASIM + Motor oturumu arşivi (öneri: inişe kadar kalsın) · 8 gizli tam dil açılsın mı
+  (öneri: betik taramasından sonra) · öncelik listesinde "6." boş · UMIT/LAB worktree silme · UMIT jeton · #210/212/213
+  (Mac'te soruldu, cevap yok) · depo/Pages · site girişi · ~121 MiB · A∪dolgu çizgi/desen.
+- Çeviri: BAŞLATILMAZ (Emre öncelik sırası). Diller 29/29 üç türde eksiksiz (main 94371e823).
+- Düzeltilecek: arac/dolgu.py işçi yenileme ölçütü (RSS macOS'ta yanıltıyor). BORÇ satırları BORC-DEFTERI'ye işlenmedi.
+
 ## Bütçe
 - 21:46 haftalık %62; tavan %96; sıfırlama Perşembe 00:00.
