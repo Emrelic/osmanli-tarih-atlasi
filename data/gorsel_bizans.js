@@ -90,7 +90,7 @@ window.GORSEL_MADDE_BIZANS = [
   {
     id:      "0540-01-01-san-vitale-iustinianos-theodora-albumu",
     tur:     "albüm",
-    olay:    ["0540-01-01|Ravenna"],
+    olay:    ["0540-05-01|Ravenna"],
     baslik:  "San Vitale mozaikleri (Ravenna) — Iustinianos ve Theodora",
     // Şemada tek `kisi_id` var; ikinci kişi kartı (Theodora, id "theodora-bizans") için ayrı alan
     // UYDURULMADI — bağlama zaten olay:[...] üzerinden yürür; kart bağı KASA'da karar verilir.
@@ -222,7 +222,7 @@ window.GORSEL_MADDE_BIZANS = [
   {
     id:            "0976-01-01-basileios2-psalter-marciana",
     tur:           "madde",
-    olay:          ["0976-01-01|Basileios", "1025-12-01|Basileios"],
+    olay:          ["0976-01-10|Basileios", "1025-12-15|Basileios"],
     kisi_id:       "basileios-ii",
     url:           "assets/gorseller/0976-01-01-basileios2-psalter-marciana.jpg",
     baslik:        "II. Basileios — Venedik Psalter'i (Marc. gr. 17) fol. 3r minyatürü",
