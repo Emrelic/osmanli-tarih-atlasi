@@ -1,0 +1,59 @@
+# Kaynak önerisi C — beylik maddeleri (42 madde)
+
+**ÖZET: GÜN TEYİT 1 · YIL TEYİT 31 · ÇELİŞKİ 7 · BULUNAMADI 3** (toplam 42)
+
+Yöntem: her beyliğin TDV maddesi bir kez açıldı (WebFetch; metin özet aracından geldiği için aşağıdaki alıntılar **"özetten"** işaretlidir — madde gövdesi tam okunmadı). İkinci kaynak (Belleten/DergiPark) aranmadı; bu yüzden YIL TEYİT maddeleri "gün teyitsiz"dir. Hicrî karşılık TDV'de verildiği kadar yazıldı.
+
+TDV maddeleri (yazar): Karamanoğulları (Faruk Sümer; M. Baha Tanman) · Germiyanoğulları (Mustafa Çetin Varlık) · Aydınoğulları (Erdoğan Merçil) · Saruhanoğulları (Feridun Emecen) · Menteşe (Zekai Mete) · Hamîdoğulları (Sait Kofoğlu) · Candaroğulları (Yaşar Yücel, 1993) · Karesioğulları (Zerrin Günal, 2001) · Tekeoğulları (Sait Kofoğlu). Tümü `https://islamansiklopedisi.org.tr/<slug>`: karamanogullari, germiyanogullari, aydinogullari, saruhanogullari, mentese, hamidogullari, candarogullari, karesiogullari, tekeogullari.
+
+Kısaltma: "TDV X" = `TDV İslâm Ansiklopedisi «X» (yazar), https://islamansiklopedisi.org.tr/<slug>`. Kararlar: GÜN / YIL / ÇELİŞKİ / BULUNAMADI.
+
+| kimlik | devlet | atlas t | kaynağın verdiği tarih | karar | önerilen `kaynak:` | alıntı (özetten) | düzeltme önerisi |
+|---|---|---|---|---|---|---|---|
+| m-023290 | karaman | 1256-01-01 | 654/1256 | YIL (gün teyitsiz) | TDV «Karamanoğulları» (Faruk Sümer), …/karamanogullari | "Karaman Bey…beyliğin temellerini atmıştır (654/1256)" | Ermenek-Mut ve Nûre Sûfî ayrıntısı özette görülmedi |
+| m-024047 | karaman | 1366-01-01 | 1366-1367, Alâeddin Bey Konya'yı Eretnaoğulları'ndan aldı | YIL (aralık) | TDV «Karamanoğulları», …/karamanogullari | "1366-1367: Alâeddin Bey captures Konya from Eretnaoğulları" | Başlıktaki "İlhanlı/Selçuklu mirası sonrası" TDV'ye uymuyor: Eretnaoğulları'ndan alındı |
+| m-024169 | karaman | 1387-01-01 | 1381 (783), Alâeddin Bey–Nefîse Sultan (I. Murad'ın kızı) evliliği | ÇELİŞKİ | TDV «Karamanoğulları», …/karamanogullari | "1381 (783 H): Alâeddin Bey weds Murad I's daughter Nefîse Sultan" | 1387 yerine 1381 (gün yok: 1381-01-01 + "yalnız yıl teyitli"); hicrî 783 = 1381-82, ay bilinmeden yıl içinde kesin gün seçilemez |
+| m-024255 | karaman | 1397-01-01 | 1397 (800), Akçay yenilgisi, Konya düştü; Alâeddin 1398'de öldürüldü | YIL | TDV «Karamanoğulları» | "1397 (800 H): Bayezid defeats Alâeddin at Akçay; Konya falls" | 800 H Eylül 1397'de başlar; yıl-gün teyitsiz |
+| m-024308 | karaman | 1402-07-28 | 1402, Timur Alâeddin'in oğulları Mehmed ve Ali'ye toprak verdi | YIL | TDV «Karamanoğulları» | "1402: After Ankara battle, Timur grants territories to Alâeddin's sons" | 28 Temmuz Ankara Savaşı'nın günüdür; yeniden kuruluş günü kaynakta yok → "gün teyitsiz" |
+| m-024431 | karaman | 1424-01-01 | 1424, İbrâhim Bey amcasının ölümüyle başa geçti | YIL | TDV «Karamanoğulları» | "1424: İbrâhim Bey gains control after his uncle's death" | gün teyitsiz |
+| m-024677 | karaman | 1468-01-01 | 1468, Fatih'in kuvvetleri Konya'yı aldı | YIL | TDV «Karamanoğulları» | "1468: Fatih's forces capture Konya; Şehzade Mustafa administrator" | gün teyitsiz; TDV beyliğin sonunu 1474 verir |
+| m-024701 | karaman | 1471-01-01 | özette yok (yalnız 1468 ve 1474) | BULUNAMADI | — (TDV özetinde Kasım Bey/1471 görülmedi) | — | TDV tam metninde ara; ikinci kaynak aranmadı |
+| m-023644 | germiyan | 1300-01-01 | yaklaşık 1300 | YIL (yaklaşık) | TDV «Germiyanoğulları» (Mustafa Çetin Varlık), …/germiyanogullari | "~1300: Yakub Bey established independent rule" (özet) | "yaklaşık" beyanı ekle |
+| m-024123 | germiyan | 1381-01-01 | 1381, Kütahya-Simav-Eğrigöz-Tavşanlı çeyiz | YIL | TDV «Germiyanoğulları» | "Süleyman Şah'ın, kızının düğünü dolayısıyla Kütahya, Simav, Eğrigöz ve Tavşanlı'yı çeyiz olarak Osmanlılar'a vermesi" | Başlıkta "II. Yakub Bey" yazıyor, TDV "Süleyman Şah" der; kişi adı kontrol edilmeli |
+| m-024196 | germiyan | 1390-01-01 | 1390 | YIL | TDV «Germiyanoğulları» | "1390 yılında bütün Germiyan toprakları Osmanlılar'ın idaresi altına girdi" | gün teyitsiz |
+| m-024303 | germiyan | 1402-07-28 | 1402 sonrası, II. Yakub topraklarını geri aldı (1428'e kadar) | YIL | TDV «Germiyanoğulları» | "Yakub II recovered lands after Timur's victory, ruling until 1428" | 28 Temmuz Ankara günü; yeniden kuruluş günü yok |
+| m-024457 | germiyan | 1429-01-01 | 1429 (Yakub II ölümü 1428 / vasiyet; Osman Çelebi Kütahya sancakbeyi) | YIL | TDV «Germiyanoğulları» | "Kütahya sancak beyliğine…Osman Çelebi gönderilerek…himaye siyaseti fiilî şekle dönüştürülmüştür" | ölüm 1428, fiilî katılım 1429; gün teyitsiz |
+| m-023690 | aydin | 1308-01-01 | 1308 | YIL | TDV «Aydınoğulları» (Erdoğan Merçil), …/aydinogullari | "1308: Mübârizüddin Mehmed Bey established control over 'Aydın-ili'" (özet) | gün teyitsiz |
+| m-023793 | aydin | 1329-01-01 | 1328/1329, Martino Zaccaria'dan İzmir limanı | YIL (aralık) | TDV «Aydınoğulları» | "1328/1329: Captured Izmir harbor from Genoese ruler Martino Zaccaria" | Umur Bey'in kendisi bu tarihte hükümdar değil (1334'te babasının yerine geçti); başlık düzeltilebilir |
+| m-023902 | aydin | 1344-10-28 | 28 Ekim 1344 | GÜN TEYİT | TDV «Aydınoğulları» | "28 October 1344: Latin crusader fleet took Izmir harbor" (özet) | yok; 17 Ocak 1345 deniz muharebesi de verilmiş |
+| m-024198 | aydin | 1390-01-01 | 1390, Îsâ Bey padişaha bağlandı, Tire çevresini korudu | YIL | TDV «Aydınoğulları» | "1390: Îsâ Bey submitted to the sultan, retained limited territories around Tire" | "ilk ilhak" tam değil: Tire çevresi Îsâ'da kaldı; beyan ekle |
+| m-024307 | aydin | 1402-07-28 | 1402 | YIL | TDV «Aydınoğulları» | "1402: Post-Ankara Battle revival under Timur's restoration" | gün teyitsiz |
+| m-024436 | aydin | 1425-01-01 | 1425-1426 (829 H) | YIL (aralık) | TDV «Aydınoğulları» | "1425-1426 (829 AH): Sultan Murad II had him arrested and executed" | 829 H ≈ Kasım 1425–Ekim 1426; 1425-01-01 hicrî aralığın dışında kalabilir → hicrî ∩ kuralıyla ilk gün seç (≥1425-11) |
+| m-023723 | saruhan | 1313-01-01 | 1290'lardan itibaren; Manisa 710 (1310) sonrası | ÇELİŞKİ (hafif) | TDV «Saruhanoğulları» (Feridun Emecen), …/saruhanogullari | "Manisa'yı 710'dan (1310) sonra ele geçirebildi" (özet) | 1313 TDV'de görülmedi; kuruluş 1290'lar, Manisa ≥1310 ayrımı yapılmalı |
+| m-024148 | saruhan | 1385-01-01 | İshak Bey yaklaşık 1358-1362'de başa geçti; oğlu Orhan 780 (1378-79) sikkeli | ÇELİŞKİ | TDV «Saruhanoğulları» | "ca. 1358-1362: İshak Bey…most flourishing period; coin dated 780 (1378-79)" (özet) | 1385 yanlış görünüyor; tahta çıkış ~1358-62 |
+| m-024197 | saruhan | 1390-01-01 | 1390-1391 | YIL (aralık) | TDV «Saruhanoğulları» | "Hızır Şah Manisa'yı kendisine teslim etti" (özet) | gün teyitsiz |
+| m-024304 | saruhan | 1402-07-28 | 17 Ağustos 1402 | ÇELİŞKİ (gün) | TDV «Saruhanoğulları» | "Orhan Bey, Timur'un desteğiyle Manisa'ya gelip 17 Ağustos 1402'de beyliğin başına geçti" | 1402-07-28 → **1402-08-17** (gün teyitli, tek kaynak) |
+| m-024357 | saruhan | 1410-01-01 | yaklaşık 1415 | ÇELİŞKİ | TDV «Saruhanoğulları» | "By approximately 1415, definitively under Ottoman control" (özet; Demirci kolu daha sonra) | 1410 → ~1415 (yaklaşık); atlas ve TDV'nin neyi tarihlediği tam metinde doğrulanmalı |
+| m-023441 | mentese | 1280-01-01 | TDV kuruluş yılı vermiyor (1261'den sonra bölge Türklerde) | BULUNAMADI | TDV «Menteşe» (Zekai Mete), …/mentese (yıl yok) | "1261'den itibaren birkaç yıl içinde bölgenin tamamı Türkler'in eline geçti" (özet) | 1280 kaynaksız; ikinci kaynak aranmadı |
+| m-024195 | mentese | 1390-01-01 | 1389-1391 | YIL (aralık) | TDV «Menteşe» | "1389-1391 yıllarında Yıldırım Bayezid tarafından alınıp…sancak olarak katıldı" | gün teyitsiz |
+| m-024301 | mentese | 1402-07-28 | "Ankara Savaşı'ndan sonra bir müddet elden çıktı" (tarih yok) | YIL (sınırlı) | TDV «Menteşe» | "Ankara Savaşı'ndan sonra bir müddet için elden çıktıysa da" | yalnız 1402 sonrası; gün/yıl teyitsiz |
+| m-024429 | mentese | 1424-01-01 | 1424 | YIL | TDV «Menteşe» | "1424'te kesin olarak zaptedildi" | gün teyitsiz |
+| m-023626 | hamid | 1297-01-01 | "muhtemelen 1297" | YIL (yaklaşık) | TDV «Hamîdoğulları» (Sait Kofoğlu), …/hamidogullari | "muhtemelen 1297 yılında…Uluborlu'yu hükümet merkezi yaptı" | "muhtemelen" beyanı |
+| m-023756 | hamid | 1321-01-01 | 1321 (721), Antalya Yûnus Bey'e verildi | YIL | TDV «Hamîdoğulları»; TDV «Tekeoğulları» (Sait Kofoğlu), …/tekeogullari | "Antalya'yı ele geçirip idaresini kardeşi Yûnus Bey'e verdi"; Teke: "721 AH / 1321" | TDV Teke: kuruluş 1308-1319 arası da anılır; 1321 resmî tarih |
+| m-024125 | hamid | 1381-01-01 | 1381-82 (783), 80.000 altına | YIL | TDV «Hamîdoğulları» | "Akşehir, Beyşehir, Seydişehir, Yalvaç ve Karaağaç beldeleri 80.000 altın karşılığında Osmanlılar'a satıldı" | 783 H = 1381-82; hicrî ∩ kuralı gerekir |
+| m-024202 | hamid | 1391-01-01 | 1390-1391 | YIL (aralık) | TDV «Hamîdoğulları» | "…toprakların tamamının ele geçirildiği…1390-1391'de" | gün teyitsiz |
+| m-023582 | candar | 1291-01-01 | tarih yok ("erken XIV. yy" belirsiz); Candar muhtemelen 1308'de öldü | BULUNAMADI | TDV «Candaroğulları» (Yaşar Yücel), …/candarogullari (tarihsiz) | "İlhanlı Hükümdarı Geyhatu tarafından Eflani ve civarı iktâ olarak verildi" (özet) | Geyhatu 1291-95 hükümdarı; 1291 TDV'den desteklenmedi, ikinci kaynak aranmadı |
+| m-023699 | candar | 1309-01-01 | Candar ~1308'de öldü; Süleyman Bey Kastamonu'yu aldı; bağımsızlık 1335 | ÇELİŞKİ/belirsiz | TDV «Candaroğulları» | "muhtemelen 1308 yılında ölmüş"; "1335'te…Ebû Said'in ölümü ile…Süleyman Bey bağımsızlığını ilân etti" (özet) | Çobanoğulları'nı yenme ve 1309 özette yok; TDV bağımsızlığı 1335'e koyuyor → tam metni oku |
+| m-024151 | candar | 1385-01-01 | 1385, Sinop beyliğine İsfendiyar geçti | YIL | TDV «Candaroğulları» | "1385 yılında ölmesi üzerine Sinop beyliğine oğlu İsfendiyar geçti" | gün teyitsiz |
+| m-024507 | candar | 1440-01-01 | İsfendiyar yaklaşık 1385-1440 | YIL (yaklaşık) | TDV «Candaroğulları» | "İsfendiyar ruled approximately 1385-1440" (özet) | bölünme ayrıntısı özette yok |
+| m-024628 | candar | 1461-01-01 | 1461 | YIL | TDV «Candaroğulları» | "Fâtih Sultan Mehmed'in önce Kastamonu, sonra da Sinop'u alarak…ilhak etmesi" (1461) | gün teyitsiz |
+| m-023627 | karesi | 1297-01-01 | "muhtemelen 696 (1296-97) yılından itibaren" | YIL (yaklaşık) | TDV «Karesioğulları» (Zerrin Günal, 2001), …/karesiogullari | "muhtemelen 696 (1296-97) yılından itibaren" | 696 H ≈ Kasım 1296–Ekim 1297; 1297-01-01 aralık içinde |
+| m-023796 | karesi | 1330-01-01 | Demirhan ~1328'de III. Andronikos'la Biga'da anlaşma yaptı | ÇELİŞKİ (hafif) | TDV «Karesioğulları» | "Demirhan Period: Around 1328 CE…non-aggression pact" (özet) | tahta çıkış yılı TDV'den görülmedi; 1330 doğrulanmadı |
+| m-023908 | karesi | 1345-01-01 | "746/1345 veya hemen sonrası" | YIL | TDV «Karesioğulları» | "746/1345 veya hemen sonrası" | belirsizlik beyanı; gün teyitsiz |
+| m-023755 | teke | 1321-01-01 | 721/1321 | YIL | TDV «Tekeoğulları» (Sait Kofoğlu), …/tekeogullari | "kuruluş 721 AH / 1321" (özet); "Antalya'yı zaptetmiş, ardından burayı kardeşi Yûnus Bey'e vererek…" | 1308-1319 aralığı da anılıyor; 721 H = 1321-22 |
+| m-024426 | teke | 1423-01-01 | Ocak 1423'te Antalya muhasarası başladı | YIL | TDV «Tekeoğulları» | "Ocak 1423'te Antalya'nın muhasarası ile başlayan…" | 1423-01-01 muhasara başlangıcıdır, ilhak anı değil; tarihlenen olay farklı |
+
+## Ölçülemeyen
+- Özet aracı kullanıldığı için tam metindeki ayrıntılar (Karaman 1471 Kasım Bey; Karaman Ermenek-Mut; Menteşe Bey kuruluş yılı; Candar Çobanoğulları/1309 ve Geyhatu/1291; Karesi Demirhan çıkışı) görülmemiş olabilir — BULUNAMADI/ÇELİŞKİ "TDV özetinde yok" demektir, "TDV'de yok" değildir.
+- İkinci kaynak (Belleten, DergiPark, monografi) hiçbir madde için aranmadı; gün teyitli tek madde m-023902 (tek kaynak), m-024304 gün düzeltmesi tek kaynaklıdır ("çift teyit" değil).
+- Hicrî→mîlâdî gün kesişimleri hesaplanmadı (yalnız yıl düzeyinde).
