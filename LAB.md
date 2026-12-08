@@ -1,21 +1,26 @@
-# LAB raporu — 08.12.2026 21:50 — LAB 8 ARALIK (makine koordinatörü)
+# LAB raporu — 08.12.2026 22:30 — LAB 8 ARALIK (makine koordinatörü)
 
 ## Yapılan (dal + commit)
-- Görev alındı (GENEL.md + MACAIR mesajı): site denetimi, dal lab-site-denetim-1208, çıktı denetim/SITE-DENETIM-1208.md.
-- Worktree temizliği öncesi YEDEK itildi:
-  - stash@{0} (pull-oncesi-0001) → origin/lab-stash-yedek-1208 (f1f4f4314)
-  - atlas-tahta izlenmeyen tahta.json.makineler.json → origin/lab-tahta-yedek-1204 (1b6ae4e25); commit'siz iki dosya zaten 736ef6174'te birebir (diff boş).
-  - lab-yazilim-denetim-1130, lab-sehir-afrika-yarim-1204, deneme/lab-inis-dolgu-1130: origin'deki dallarıyla eşit.
+- SİTE DENETİMİ bitti. Dal: origin/lab-site-denetim-1208 · d875a09f4 (main'e değil).
+  Rapor: denetim/SITE-DENETIM-1208.md (15 bulgu, öncelik sıralı) + denetim/SITE-DENETIM-1208/.
+  Tekrar koşturulabilir 3 betik: arac/site_denetim_yazilim.py (~1 dk), arac/site_denetim_materyal.py (~3,5 dk),
+  arac/site_denetim_arayuz.mjs (~7 dk, kurulumsuz headless Chrome).
+- 2 Sonnet alt ajan kullanıldı (biri Chrome eklentisi bağlı olmadığı için ölçemedi; arayüz headless betikle ölçüldü).
+- Yedekler: stash → origin/lab-stash-yedek-1208 (f1f4f4314); atlas-tahta izlenmeyen dosya → origin/lab-tahta-yedek-1204 (1b6ae4e25).
 
 ## Yarım (neden, nerede)
-- Worktree silme (4 worktree + stash drop) otomatik izin sınıflandırıcısınca REDDEDİLDİ. Hepsi yedekli; silme Emre'nin elle onayına kaldı.
+- Eski worktree silme (lab-yazilim-denetim-1130, sehir-afrika-1116, scratchpad/deneme, C:/atlas-tahta) + stash drop:
+  otomatik izin sınıflandırıcısı REDDETTİ. Hepsi yedekli; Emre elle yapmalı ya da izin vermeli.
 
 ## Yapılacak
-- Site denetimi: arayüz (yayın, masaüstü+mobil), yazılım (js/css boyut, hata), kaynak, materyal.
+- Önerilen sıra: bulgu 1-4 küçük işler (bozuk iç başvuru 30+2, çeviri sızıntısı "Katılım:"/tarih biçimi,
+  her açılışta 9-10 console.error, fetret/hilafet kaynaksız). 5 (20 MiB ilk yükleme) ayrı tasarım işi.
+- Roma programı envanteri: materyal.md §3 (Bizans 400 madde = Osmanlı'nın %24'ü; kişi kartı ~0).
 
 ## Emre'den beklenen
-- LAB'de şu komutlar (hepsi yedekli): git worktree remove C:/atlas/.claude/worktrees/lab-yazilim-denetim-1130 · ... sehir-afrika-1116 · scratchpad/deneme · C:/atlas-tahta (önce checkout/clean) · git stash drop.
-- Not: origin/worktree-lab-yazilim-denetim-1130'da main'de olmayan 1 commit var (852f53b44 banner metni + 21 dil) — main'e alınsın mı?
+- Worktree silme onayı/izni (yukarıda).
+- origin/worktree-lab-yazilim-denetim-1130'daki main'de olmayan 1 commit (852f53b44 banner + 21 dil) main'e alınsın mı?
+- Denetim bulgularından hangileri düzeltilsin, hangi makinede.
 
 ## Ölçülemeyen
-- get_usage bu oturumda yok.
+- get_usage bu oturumda yok. Arayüz akışları (tıklama/arama/kart) ölçülmedi: Chrome eklentisi bağlı değil.
