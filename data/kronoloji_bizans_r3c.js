@@ -39,12 +39,12 @@
 window.KRONOLOJI_BIZANS_R3C = [
 
 // ═══════════ I. MAKEDONYA HANEDANI'NIN KURULUŞU (867-912) ═══════════
-{ t:"867-01-01", gun:"(yıl)", b:"III. Mikhail öldürüldü, I. Basileios tahta çıktı — Makedonya hanedanı başladı", tur:"hukumdar",
+{ t:"867-09-23", gun:"23 Eylül 867", b:"III. Mikhail öldürüldü, I. Basileios tahta çıktı — Makedonya hanedanı başladı", tur:"hukumdar",
   onem:5, dunya:2, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-kisiler","konu-hanedan"],
   yer_id:"İstanbul",
   d:"Sarayda ortak imparator ilan edilen Basileios, III. Mikhail'in öldürülmesinin ardından tek hükümdar oldu. Kurduğu hanedan Bizans'ı yaklaşık iki yüzyıl yönetecek ve imparatorluğun en parlak çağını yaşatacaktı.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «867» (okundu; yalnız yıl)",
-  ic_not:"Gün: 24 Eylül 867 yalnız Vikipedi'de görüldü (başka kaynakta 23/24 gecesi); akademik kaynakta okunmadığı için yıl yazıldı." },
+  kaynak:"J. B. Bury, A History of the Eastern Roman Empire from the Fall of Irene to the Accession of Basil I (802-867), London 1912, Appendix VII — «Michael III. came to the throne January 21, 842, and died September 23, 867 … Basil was his colleague (from May 26, 866)» (okundu) · TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «867» (okundu; yalnız yıl)",
+  ic_not:"Gün tek akademik kaynaktan (Bury 1912): 23 Eylül 867; tek kaynak, çift teyit YOK. Vikipedi'de görülen 24 Eylül dayanak sayılmadı. Finlay (Book II, I. Basileios) gün vermez; De Imperatoribus Romanis dizininde Basileios I ve Mikhail III için deneme bağlantısı yok." },
 
 { t:"886-01-01", gun:"(yıl)", b:"I. Basileios öldü, VI. Leon tahta çıktı", tur:"hukumdar",
   onem:4, dunya:1, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-kisiler","konu-hanedan"],
@@ -172,14 +172,14 @@ window.KRONOLOJI_BIZANS_R3C = [
   yer_id:"", kapsam_genis:true, taraflar:["bizans"],
   d:"Ermeni hükümdarı Senekerim, Vaspurakan topraklarını Bizans'a devretti ve karşılığında imparatorluk içinde toprak aldı. Basileios aynı yıllarda Gürcü kralı Giorgi'ye karşı sefere çıkıp 1022 baharında onu bozguna uğrattı.",
   kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «1021: Gürcistan'ın bir kısmı ve Vaspurakan» (okundu) · C. Holmes, «Basil II», DIR — devir tarihi «1016, 1019 ya da 1021-22 (belirsiz)»; «spring of 1022» Giorgi karşısında zafer (okundu)",
-  ic_not:"ÇELİŞKİ: TDV 1021; Holmes devir yılını belirsiz bırakır (1016/1019/1021-22). TDV yılı alındı." },
+  ic_not:"HAKEMLİK: çelişen — TDV 1021; Holmes (DIR) devir yılını belirsiz bırakır (1016/1019/1021-22; n.39 W. Seibt'i anar, tarih vermez). Teyit: G. Finlay, History of the Byzantine Empire 716-1057, Book II, Ch. II (Basil II) — «In the year 1021, the emperor was compelled to take the field … Senekarim, the prince of Vasparoukan … had ceded his dominions to Basil» (okundu): devir 1021 seferi sırasında/öncesinde tamamlanmış anlatılır, günü yok. Karar: 1021 kalır (TDV + Finlay yıl olarak uyumlu; Holmes'un belirsizlik beyanı onu çürütmez). Finlay 19. yüzyıl derlemesi olduğundan 'çift teyit' yazılmadı; Seibt makalesi okunmadı." },
 
-{ t:"1025-01-01", gun:"(yıl)", b:"II. Basileios öldü — Makedonya hanedanının zirvesi sona erdi", tur:"hukumdar",
+{ t:"1025-12-01", kesinlik:"ay", gun:"Aralık 1025 (gün yok)", b:"II. Basileios öldü — Makedonya hanedanının zirvesi sona erdi", tur:"hukumdar",
   onem:5, dunya:3, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-kisiler","konu-hanedan"],
   yer_id:"İstanbul",
   d:"Basileios, imparatorluğu Tuna'dan Fırat'a uzanan güçlü sınırlarla bıraktı; Sicilya seferi için hazırlanan ordu ölümüyle yola çıkamadı. Ardından başlayan ve TDV'nin 'otuz yıllık zayıf yönetim' dediği dönemde, zafer kazanmış devletin içine bürokrasi ile komutanlar arasındaki ayrılık yayıldı.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «1025: II. Basileios'un ölümü; 1025-1056 zayıf yönetim» (okundu) · C. Holmes, «Basil II», DIR — «When Basil died in 1025 he left the Byzantine empire with strong frontiers»; Sicilya seferi ölümüyle çıkmadı (okundu)",
-  ic_not:"Gün (15 Aralık 1025) yalnız Vikipedi/arama özetinde görüldü; DIR gün vermez; yıl yazıldı." },
+  kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «1025: II. Basileios'un ölümü; 1025-1056 zayıf yönetim» (okundu) · G. Finlay, Book II, Ch. II — «expired in December 1025» (okundu) · C. Holmes, «Basil II», DIR — «When Basil died in 1025 he left the Byzantine empire with strong frontiers»; Sicilya seferi ölümüyle çıkmadı (okundu)",
+  ic_not:"Ay: G. Finlay, Book II, Ch. II, «Reign of Basil II» — «He expired in December 1025, at the age of sixty-eight» (okundu; tek kaynak). Holmes (DIR) yalnız yıl verir (tam metin ve dipnotlar tarandı, gün/ay yok). 15 Aralık 1025 yalnız Vikipedi/arama özetinde görüldü; DIR ve Finlay günü vermediğinden gün yazılmadı. Gün için Skylitzes/Psellos/Yahya okunmadı (erişilemedi)." },
 
 // ═══════════ IV. ZAYIF İMPARATORLAR ve 1054 ÖNCESİ (1028-1056) ═══════════
 { t:"1028-11-12", gun:"12 Kasım 1028", b:"VIII. Konstantinos öldü; Zoe'nin eşi III. Romanos Argyros tahta çıktı", tur:"hukumdar",
@@ -212,14 +212,14 @@ window.KRONOLOJI_BIZANS_R3C = [
   yer_id:"İstanbul",
   d:"Zoe'nin üçüncü eşi olarak imparator ilan edilen Konstantinos, 1055'e kadar sürecek on üç yıllık saltanatına başladı. Bu saltanat, Basileios sonrası zayıf yönetim döneminin ortasında Selçuklu çağının eşiğine denk gelir.",
   kaynak:"L. Garland, «Zoe and Theodora», DIR — «Constantine IX … married Zoe and was crowned on 12 June 1042» (okundu) · TDV İslâm Ansiklopedisi, «Bizans» — «1042-1055 Konstantinos IX Monomakhos» (okundu)",
-  ic_not:"Bazı kaynaklar 11 Haziran der (arama özeti); Garland'ın 12 Haziran'ı alındı." },
+  ic_not:"HAKEMLİK 11/12 Haziran: Garland (DIR, 2006) iki olayı ayırır — taç giyme günü 12 Haziran 1042 (dipnot: Dölger, Regesten 854, «12 June 1042»); evlilik bir gün önce, yani 11 Haziran (Garland bir mektubun «evliliğin ertesi günü, yani taç giyme günü, 12 Haziran»da yazıldığını belirtir). Madde taç giyme gününü taşır; 11 Haziran evlilik günüdür. Bağımsız ikinci kaynak okunmadı (Skylitzes, Psellos erişilemedi); Dölger Regesten Garland'ın dipnotundan görüldü, kitap okunmadı." },
 
 { t:"1056-01-01", gun:"(yıl)", b:"Theodora öldü, VI. Mikhail tahta çıktı — Makedonya hanedanı sona erdi", tur:"hukumdar",
   onem:5, dunya:2, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-kisiler","konu-hanedan"],
   yer_id:"İstanbul",
   d:"1055'te tek başına tahta çıkan Theodora'nın ölümüyle iki yüzyıllık Makedonya hanedanı erkek mirasçı bırakmadan bitti. Yerine bürokrasinin seçtiği yaşlı bir subay VI. Mikhail geçti.",
   kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «1055-1056 Theodora; 1056-1057 VI. Mikhail» (okundu; yalnız yıl)",
-  ic_not:"Theodora'nın ölüm günü (31 Ağustos 1056) yalnız Vikipedi'de görüldü; akademik kaynak okunmadı." },
+  ic_not:"Gün hâlâ yıl düzeyinde: Garland (DIR, «Zoe and Theodora», 2006) Theodora'nın ölüm gününü vermez (okundu; yalnız 1055-1056 yönetimi anılır). 31 Ağustos 1056 yalnız Vikipedi'de görüldü, dayanak sayılmadı. Finlay'de bu gün aranmadı; Psellos/Skylitzes okunmadı (erişilemedi)." },
 
 // ═══════════ V. KOMNENOS-DUKAS ÇEKİŞMESİ ve SELÇUKLU BASKISI (1057-1081) ═══════════
 { t:"1057-01-01", gun:"(yıl)", b:"Askerî darbeyle I. Isaakios Komnenos tahta çıktı", tur:"hukumdar",
@@ -250,7 +250,8 @@ window.KRONOLOJI_BIZANS_R3C = [
   onem:4, dunya:2, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-kisiler","konu-hanedan"],
   yer_id:"İstanbul",
   d:"IV. Romanos'un Malazgirt'te esir düşmesi üzerine Dukas ailesi başkentte yönetimi ele geçirdi ve genç Mikhail imparator ilan edildi. Esaretten dönen Romanos 1072'de gözleri oyulup öldürüldü; bu çatışma Anadolu'nun savunmasını daha da zayıflattı.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «1071: Malazgirt'te Alparslan'ın zaferi, Romanos esir; Mikhail VII Dukas 1071-1078»; «1072: Romanos kör edilip öldü» (okundu; yalnız yıl)" },
+  kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «1071: Malazgirt'te Alparslan'ın zaferi, Romanos esir; Mikhail VII Dukas 1071-1078»; «1072: Romanos kör edilip öldü» (okundu; yalnız yıl) · TDV İslâm Ansiklopedisi, «Alparslan» md. — Romanos esirken ağırlanır, barış yapılır; tahttan indirilip kör edilir, 4 Ağustos 1072'de ölür (okundu)",
+  ic_not:"IV. Romanos'un akıbeti: TDV «Alparslan» md. ölümü 4 Ağustos 1072 verir; TDV «Malazgirt Muharebesi» md. için arama özetinde ölümün 1073'te Kınalıada'da olduğu görüldü (md. okunmadı) — TDV içinde çelişki, hakemlik sürüyor. Arama özetinde bir DergiPark makalesi (Adalya 24, 2021) körleştirme 29 Haziran 1072, ölüm 4 Ağustos 1072 diyor; makale gövdesi okunmadı, sayılmadı. VII. Mikhail'in tahta çıkış günü okunmadı; Maynard yalnız 'sole emperor, r.1071-1078' verir." },
 
 { t:"1077-11-01", kesinlik:"ay", gun:"Kasım 1077 (gün yok)", b:"Dyrrachium dukası Nikephoros Bryennios isyan edip imparator ilan edildi", tur:"isyan",
   onem:3, dunya:1, kapsam:"ic", etiket:["isyan","konu-isyan","konu-siyasi"],
@@ -263,7 +264,7 @@ window.KRONOLOJI_BIZANS_R3C = [
   yer_id:"İznik", taraflar:["selcuklu","bizans"],
   d:"Kutalmışoğlu Süleyman Şah, İznik'i merkez alarak Anadolu'da Selçuklu devletinin temelini attı. Bizans'ta iç savaş sürerken Marmara'ya kadar inen bu devlet, imparatorluğun başkentine yakın bir Türk komşusu demekti.",
   kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «1078: Süleyman Şah İznik'te ilk Türk devletini kurdu» (okundu; yalnız yıl) · D. R. F. Maynard, «Nicephorus III», DIR — Süleyman, Botaneiates'e katılarak karşılığında Nicaea'yı aldı (okundu; gün yok)",
-  ic_not:"Künye ve Selçuklu kronolojisiyle sınanmalı: TDV İznik'in alınışı için 1078, başka kayıtlar 1075 ya da 1081 verir; bu dosyada yalnız TDV Bizans maddesi okundu." },
+  ic_not:"HAKEMLİK (İznik 1075/1078/1081): TDV «İznik» md. — «Süleyman Şah'ın İznik ve civarını 467'de (1075) fethettiğini kaydeder» (Azîmî'ye dayanır) ve «Anadolu'nun ilk Türk devletini, Anadolu Selçukluları'nı kurdu (1078)»; bazı tarihçilerin 1080-81'de kuruluşu ileri sürdüğü aynı maddede geçer. TDV «Süleyman Şah I» md.: İznik'in alınışı 467 (1075) (Azîmî); 1078 ve 1081'i İznik'in alınışına bağlamaz. TDV «Anadolu Selçukluları» md. sayfası gövdesiz geldi (okunamadı). Maynard (DIR, Nicephorus III): Arisighi 1078'de Süleyman'ı Nicaea karşılığında Botaneiates saflarına çekti. Karar: bu madde 'devletin kuruluşunu ve İznik'in merkez oluşunu' 1078'e bağlar (TDV + Maynard); 1075 Azîmî'nin 'ele geçirme' kaydıdır, ayrı olay olarak beyan edilir; 1080-81 azınlık görüşüdür. Üç kaynakta aynı yıl çıkmadığı için 'çift teyit' yazılmadı." },
 
 { t:"1078-01-07", gun:"7 Ocak 1078", b:"Nikephoros Botaneiates Anadolu'da imparator ilan edildi", tur:"isyan",
   onem:4, dunya:1, kapsam:"ic", etiket:["isyan","konu-isyan","konu-siyasi","konu-kisiler"],
