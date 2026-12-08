@@ -43,19 +43,22 @@ async function ac(url, mobil, bekle = 30000) {
   hata = []; ag = [];
   await cdp("Page.navigate", { url }); await uyu(bekle);
 }
-const ILK = `(() => {
-  const gor = e => { const r = e.getBoundingClientRect(), s = getComputedStyle(e); return r.width > 0 && r.height > 0 && s.display !== 'none' && s.visibility !== 'hidden' && +s.opacity > 0.05; };
-  const kaplayan = [...document.querySelectorAll('body *')].filter(e => { const s = getComputedStyle(e); if (!(s.position === 'fixed' || s.position === 'absolute')) return false; if (!gor(e)) return false;
-    const r = e.getBoundingClientRect(); return r.width * r.height > innerWidth * innerHeight * 0.15 && +s.zIndex > 10 && !e.closest('#harita, .maplibregl-map'); }).map(e => (e.id || e.className || e.tagName).toString().slice(0, 40));
-  const tur = [...document.querySelectorAll('*')].some(e => gor(e) && /hoş geldiniz/i.test(e.textContent) && e.children.length < 8);
-  const beta = [...document.querySelectorAll('[class*=beta], [id*=beta]')].filter(gor).map(e => { const r = e.getBoundingClientRect(); return (e.id || e.className).toString().slice(0, 30) + ' ' + Math.round(r.width) + 'x' + Math.round(r.height); });
-  const yapim = [...document.querySelectorAll('*')].some(e => gor(e) && /Yapım aşamasındadır/.test(e.textContent) && e.getBoundingClientRect().height > 120 && e.children.length < 10);
+const ILK = `(() => { try {
+  const gor = e => { if (!e) return false; const r = e.getBoundingClientRect(), s = getComputedStyle(e); return r.width > 0 && r.height > 0 && s.display !== 'none' && s.visibility !== 'hidden' && +s.opacity > 0.05; };
+  // hedefli ölçüm (bütün DOM'u taramak 60 sn'yi aşıyordu): tur #tanitim, yapım şeridi #yapim-pencere
+  const tur = document.getElementById('tanitim'), yp = document.getElementById('yapim-pencere');
+  const ypr = yp && yp.getBoundingClientRect();
+  const ustCubuk = ['btn-menu', 'btn-yakin-arti', 'btn-hesap-ust'].map(id => { const b = document.getElementById(id); if (!b || !gor(b)) return id + ': görünmez';
+    const r = b.getBoundingClientRect(); const u = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
+    return id + ': ' + (u && (u === b || b.contains(u)) ? 'erişilebilir' : 'ÖRTÜLÜ (' + (u ? (u.id || String(u.className)).slice(0, 30) : 'yok') + ')'); });
   const m = document.querySelector('.maplibregl-canvas'); const mr = m && m.getBoundingClientRect();
   const ust = mr ? document.elementFromPoint(mr.left + mr.width / 2, mr.top + mr.height / 2) : null;
-  return { tur_acik: tur, yapim_penceresi: yapim, beta, kaplayan_buyuk_katman: kaplayan, harita_ortasi_en_ustteki: ust ? (ust.className || ust.tagName).toString().slice(0, 40) : null,
+  const pencereler = [...document.querySelectorAll('[id$=pencere], [role=dialog], #tanitim')].filter(gor).map(e => e.id + ' ' + Math.round(e.getBoundingClientRect().height) + 'px');
+  return { tur_acik: gor(tur), yapim: yp ? { gorunur: gor(yp), konum: getComputedStyle(yp).position, ust: Math.round(ypr.top), yukseklik: Math.round(ypr.height) } : 'yok',
+    ust_cubuk: ustCubuk, acik_pencereler: pencereler, harita_ortasi_en_ustteki: ust ? (ust.id || String(ust.className)).slice(0, 40) : null,
     maplibre: typeof maplibregl, polygonClipping: typeof polygonClipping, csp_meta: !!document.querySelector('meta[http-equiv=Content-Security-Policy i]'),
     sri: [...document.querySelectorAll('script[integrity], link[integrity]')].map(e => (e.src || e.href).split('/').slice(2, 4).join('/')) };
-})()`;
+  } catch (e) { return { olcum_hatasi: String(e).slice(0, 200) }; } })()`;
 const sonuc = {};
 for (const [ad, mobil] of [["masaustu", false], ["telefon", true]]) {
   await ac(KOK, mobil);
@@ -75,7 +78,7 @@ for (const q of ["?madde=OLAYLAR:1453-05-29:0", "?gun=1453-05-29", "?gun=0306-07
 await ac(KOK, false, 3000);
 await ev("try { localStorage.setItem('atlas_gh_token', 'SAHTE-DENEME-JETONU'); } catch (e) {} 1");
 hata = [];
-await cdp("Page.navigate", { url: KOK + "?gelistirici=1" }); await uyu(25000);
+await cdp("Page.navigate", { url: KOK + "?gelistirici=1" }); await uyu(35000);
 sonuc.gelistirici = await ev(`({ localStorage_jeton: localStorage.getItem('atlas_gh_token'), sessionStorage_jeton: sessionStorage.getItem('atlas_gh_token'),
   form_gorunur: !!([...document.querySelectorAll('.gn-form-bas')].find(e => e.offsetParent)), not_isareti: document.querySelectorAll('[class*=gn-not], [class*=gn-pin], [class*=gn-isaret]').length,
   bildirim: [...document.querySelectorAll('[class*=gn-bildir], [class*=bildirim]')].map(e => e.textContent.trim().slice(0, 100)).filter(Boolean).slice(0, 3) })`);
