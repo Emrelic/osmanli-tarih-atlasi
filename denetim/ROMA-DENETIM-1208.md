@@ -77,3 +77,50 @@ kaynağa dayanan günler, birleştirme şeması.
 3. Ortak şemayı yazın: `devlet` alanı zorunlu, `yer_id` kullanılır, kişi `f`/`t` 4 haneli. Birleştirmede `kimlik` atanır.
 4. Bulgu 5'teki künye ömrü aşımlarını CLAUDE.md "künye aşımı" sınıflandırmasıyla karara bağlayın.
 5. Bulgu 13 Emre'ye gitsin.
+
+## Parti 3 — Hexamilion hakemliği ve künye kronolojisinde kaynaksız maddeler
+
+Liste: `node arac/roma_kunye_kaynaksiz.mjs`. Bizans ve 1204 parçalarının künye kronolojisinde 32 madde
+kaynaksız ya da yalnız Vikipedi'ye dayanıyor: bizans 12 · latin 4 · selanik-kralligi 4 · kefalonya 4 ·
+trabzon-rum 3 · atina 2 · naksa 2 · mora 1. Öneriler: `kaynak_oneri_A.md` ve `kaynak_oneri_B.md`.
+Veriye yazılmadı.
+
+### Hexamilion 1446-12-10 — ÇÖZÜLDÜ, Emre'ye gitmez
+TDV «MURAD II» maddesinde (Halil İnalcık; https://islamansiklopedisi.org.tr/murad-ii) iki cümle var:
+"8 Ramazan 850'de (27 Kasım 1446) Heksamilion (Germe) suru önünde göründü." ve "Surlar ele geçirilip
+yıkıldı (21 Ramazan / 10 Aralık)." Bu cümleleri ikinci bir okumayla (LAB, ayrı fetch) kelimesi
+kelimesine doğruladım. TDV «Gördüs»teki "Kasım" ordunun surun önüne gelişini, TDV «Mora»daki "Aralık"
+yıkımı tarihliyor; ortada çelişki yok. **Atlasın 1446-12-10'u kalsın.** `kaynak:` olarak TDV «Murad II»
+yazılsın. `ic_not`a "Kasım = varış (27 Kasım), Aralık = yıkım (10 Aralık)" diye beyan düşülsün.
+Nicol ve Philippides'te 27 Kasım/10 Aralık yalnız ikincil atıf olarak görüldü; kitaplar açılmadı.
+Bu yüzden "çift teyit" YAZILMASIN.
+
+### A — Bizans, Mora, Atina (15 madde)
+- **Gün teyit, 8 madde:** 1204, 1261, 1302, 1326, 1354, 1439, 1449, 1453 (TDV). İki uyarı:
+  1302 Bafeus için TDV «Koyunhisar» 1301 diyor. 1354'te gün depremin günüdür, yerleşmenin değil;
+  bu `ic_not`ta yazılmalı.
+- **Çelişki, 4 madde:**
+  - İznik 1331: TDV «İznik» 2 Mart, TDV «Bizans» 1 Mart diyor.
+  - V. İoannis'in vasallığı: TDV "1372 kışı" diyor, atlas 1373 yazıyor.
+  - 1422 kuşatması: TDV 8 ve 15 Haziran diyor; atlasın 10 Haziran'ı hiçbir kaynakta yok.
+  - Atina 1458-06-04: TDV şehrin alınmasını Mayıs 1456, Fatih'in ziyaretini 1458 olarak veriyor.
+    4 Haziran'ı yalnız popüler siteler veriyor.
+- **Yalnız yıl teyit, 3 madde:**
+  - Mora 1349: kurucu Kantakuzenos'tur; atlas metnindeki "Palaiologos tarafından kuruldu" yanlış.
+  - Halmyros 1311: 15 Mart akademik kaynakta bulunamadı.
+  - Trabzon 1461: TDV "Ağustos veya Eylül" diyor.
+
+### B — Trabzon, Latin, Selanik, Kefalonya, Naksa (17 madde)
+Bu kümede yalnız 3 TDV sayfası doğrudan açıldı; Wolff, Longnon, Miller ve Fine'a ulaşılamadı.
+- **Sonuç:** gün teyit 2 (Boniface 1207-09-04; Nymphaion 1261-03-13), yıl teyit 11, çelişki 3,
+  bulunamadı 1 (m-023029).
+- **Tarih önerileri** (sayfa doğrulaması gerekir):
+  - m-023333 Nymphaion: 1261-01-01 → 1261-03-13.
+  - m-024629 Uzun Hasan evliliği: 1461 mi 1458 mi? TDV evliliği fetihten önceye koyuyor; 1458 Bryer'le doğrulanmalı.
+  - m-024630 Trabzon'un teslimi 15 Ağustos: TDV gün vermiyor; `ic_not` beyanı gerekli.
+  - m-023024 Ravennika: yalnız ay biliniyor (Mayıs 1209); gün uydurulmasın.
+  - m-025377 Naksa'nın ilhakı 1579: TDV yalnız "Nasi'nin 1579'daki ölümünden sonra" diyor.
+
+**Çözülemeyen (akademik kitap sayfası gerekir):** Atina 1456/1458 günü, Halmyros günü, Trabzon'un
+teslim günü, Latin ve Kefalonya maddeleri (Longnon, Lock, Miller). Bunlar Emre'ye değil, kütüphane
+erişimi olan bir tura kalır.
