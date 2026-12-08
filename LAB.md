@@ -9,6 +9,7 @@
 - Yedekler: stash → origin/lab-stash-yedek-1208 (f1f4f4314); atlas-tahta izlenmeyen dosya → origin/lab-tahta-yedek-1204 (1b6ae4e25).
 
 - ROMA DENETİMİ bitti: origin/lab-roma-denetim-1208 38282214d, denetim/ROMA-DENETIM-1208.md (17 bulgu; 64 örnek: 44 teyit/13 kısmi/2 çelişki/5 açılamadı/0 uydurma). Araç: arac/roma_cek.py + arac/roma_denetle.mjs.
+- Parti 3 (4b0365cb1): Hexamilion 1446-12-10 TDV Murad II ile ÇÖZÜLDÜ; Bizans/1204 parçaları künye kronolojisinde 32 kaynaksız maddeye öneri (kaynak_oneri_A/B.md).
 
 ## Yarım (neden, nerede)
 - Eski worktree silme (lab-yazilim-denetim-1130, sehir-afrika-1116, scratchpad/deneme, C:/atlas-tahta) + stash drop:
@@ -23,7 +24,6 @@
 - Worktree silme onayı/izni (yukarıda).
 - origin/worktree-lab-yazilim-denetim-1130'daki main'de olmayan 1 commit (852f53b44 banner + 21 dil) main'e alınsın mı?
 - Denetim bulgularından hangileri düzeltilsin, hangi makinede.
-- Hexamilion 1446-12-10 kararı (TDV Gördüs Kasım ↔ TDV Mora Aralık).
 - LAB boşta: yeni görev ya da emeklilik.
 
 ## Ölçülemeyen
