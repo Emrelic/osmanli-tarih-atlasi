@@ -56,8 +56,7 @@ window.CEVIRI_DIZIN = {
   },
   {
    "kod": "ko",
-   "ad": "한국어",
-   "gizli": true
+   "ad": "한국어"
   },
   {
    "kod": "pl",
@@ -97,38 +96,31 @@ window.CEVIRI_DIZIN = {
   },
   {
    "kod": "uk",
-   "ad": "Українська",
-   "gizli": true
+   "ad": "Українська"
   },
   {
    "kod": "vi",
-   "ad": "Tiếng Việt",
-   "gizli": true
+   "ad": "Tiếng Việt"
   },
   {
    "kod": "sq",
-   "ad": "Shqip",
-   "gizli": true
+   "ad": "Shqip"
   },
   {
    "kod": "bs",
-   "ad": "Bosanski · Hrvatski · Srpski",
-   "gizli": true
+   "ad": "Bosanski · Hrvatski · Srpski"
   },
   {
    "kod": "hy",
-   "ad": "Հայերեն",
-   "gizli": true
+   "ad": "Հայերեն"
   },
   {
    "kod": "ka",
-   "ad": "ქართული",
-   "gizli": true
+   "ad": "ქართული"
   },
   {
    "kod": "ku",
-   "ad": "Kurdî (Kurmancî)",
-   "gizli": true
+   "ad": "Kurdî (Kurmancî)"
   }
  ],
  "dosyalar": {
