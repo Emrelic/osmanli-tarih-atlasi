@@ -23,7 +23,7 @@ const CHROME = ["C:/Program Files/Google/Chrome/Application/chrome.exe",
 const PORT = 9334;
 const uyu = ms => new Promise(r => setTimeout(r, ms));
 const iz = s => process.stderr.write(`[${new Date().toISOString().slice(11, 19)}] ${s}\n`);
-const YAN_ETKI = /\bsil\b|delete|gönder|gonder|kaydol|btn-hesap|giriş yap|çıkış yap|reddet|logout|login|forum|paylaş|paylas|yazdır|not-ekle|gelistirici|btn-menu/i;
+const YAN_ETKI = /\bsil\b|delete|gönder|gonder|kaydol|btn-hesap|giriş yap|çıkış yap|reddet|logout|login|forum|paylaş|paylas|yazdır|not-ekle|gelistirici|btn-menu|gorunum-sec|dunya-ac/i;  // gorunum-sec ve dunya-ac sayfayı yeniden yükler (app.js location.reload)
 
 const profil = fs.mkdtempSync(path.join(os.tmpdir(), "site-tikla-"));
 const cr = spawn(CHROME, ["--headless=new", `--remote-debugging-port=${PORT}`, `--user-data-dir=${profil}`,
@@ -50,6 +50,12 @@ const cdp = (method, params = {}) => new Promise(r => {
   const id = ++sira; bekleyen.set(id, r); ws.send(JSON.stringify({ id, method, params }));
   setTimeout(() => { if (bekleyen.has(id)) { bekleyen.delete(id); r({ zaman_asimi: method }); } }, 60000);
 });
+async function fareTikla(r) {
+  if (!r || typeof r !== "object" || r.x === undefined) return r;
+  for (const type of ["mouseMoved", "mousePressed", "mouseReleased"])
+    await cdp("Input.dispatchMouseEvent", { type, x: r.x, y: r.y, button: "left", clickCount: 1 });
+  return "ok";
+}
 const degerlendir = async (ifade) => { const r = await cdp("Runtime.evaluate", { expression: ifade, returnByValue: true, awaitPromise: true });
   return r.result && r.result.result ? r.result.result.value : { hata: (r.result && r.result.exceptionDetails && r.result.exceptionDetails.text) || r.zaman_asimi }; };
 async function ekran(ad) {
@@ -85,7 +91,8 @@ const YARDIMCI = `(() => {
     tikla(i) { const e = document.querySelector('[data-dnt="' + i + '"]'); if (!e) return 'YOK';
       // "Butonlar" menüsü bir önceki denemede kapandıysa yeniden aç
       if (!gor(e)) { const m = document.getElementById('btn-menu'); if (m && gor(m)) m.click(); if (!gor(e)) return 'GÖRÜNMEZ'; }
-      e.scrollIntoView({ block: 'center' }); e.click(); return 'ok'; },
+      e.scrollIntoView({ block: 'center' }); const r = e.getBoundingClientRect();
+      return { x: Math.round(r.left + r.width / 2), y: Math.round(r.top + r.height / 2) }; },
     ayarla(i) { const e = document.querySelector('[data-dnt="' + i + '"]'); if (!e) return 'YOK';
       if (e.type === 'range') e.value = e.value === e.max ? e.min : e.max;
       else if (e.type === 'checkbox' || e.type === 'radio') e.checked = !e.checked;
@@ -100,75 +107,80 @@ const YARDIMCI = `(() => {
   return true;
 })()`;
 
+async function hazirla(ad, ilk) {
+  // yardımcıları yükle, açılış penceresini kapat, "Butonlar" menüsünü aç (sayfa yenilenince de çağrılır)
+  if (ilk) await ekran(`${ad}-00-acilis`);
+  await degerlendir(YARDIMCI);
+  await degerlendir("window.alert=window.confirm=window.prompt=function(){return false}; window.open=function(){return null}; true");
+  const acilis = await degerlendir("(() => { const b = [...document.querySelectorAll('button')].find(b => /^tamam$/i.test(b.textContent.trim()) && b.offsetParent); if (b) { b.click(); return 'Tamam kapatıldı'; } return 'açılış penceresi yok'; })()");
+  await uyu(800);
+  const menu = await degerlendir("(() => { const b = document.getElementById('btn-menu'); if (b && b.offsetParent) { b.click(); return 'Butonlar menüsü açıldı'; } return 'btn-menu görünmez'; })()");
+  await uyu(800);
+  if (ilk) await ekran(`${ad}-00b-menu-acik`);
+  iz(`${ad}: ${acilis} · ${menu}`);
+  return await degerlendir("__denetim.envanter()");
+}
+const anahtar = x => `${x.aile}|${x.ad}|${x.etiket}`;
+const yenilendi = async () => (await degerlendir("typeof __denetim")) !== "object";
+
 async function profilKos(ad) {
   const mobil = ad === "telefon";
   await cdp("Emulation.setDeviceMetricsOverride", mobil ? { width: 390, height: 844, deviceScaleFactor: 2, mobile: true } : { width: 1440, height: 900, deviceScaleFactor: 1, mobile: false });
   await cdp("Emulation.setTouchEmulationEnabled", { enabled: mobil, maxTouchPoints: mobil ? 5 : 0 });
   await cdp("Network.setBypassServiceWorker", { bypass: true });
+  // önceki profilin saklanan tercihleri (görünüm, dil, açılış penceresi) bu profili etkilemesin
+  await cdp("Storage.clearDataForOrigin", { origin: new URL(URL0).origin, storageTypes: "all" });
+  await cdp("Storage.clearDataForOrigin", { origin: "https://kronoatlas.com", storageTypes: "all" });
   iz(`${ad}: yükleniyor`);
   await cdp("Page.navigate", { url: URL0 }); await uyu(BEKLE);
-  // tanıtım turu ya da çerez penceresi açıldıysa kapat (ilk ekran görüntüsünden sonra)
-  await ekran(`${ad}-00-acilis`);
-  await degerlendir(YARDIMCI);
-  await degerlendir("window.alert=window.confirm=window.prompt=function(){return false}; window.open=function(){return null}; true");
-  // açılış penceresi ("Yapım aşamasındadır" → Tamam) kapatılır, "Butonlar" menüsü açılır
-  const acilis = await degerlendir("(() => { const b = [...document.querySelectorAll('button')].find(b => /^tamam$/i.test(b.textContent.trim()) && b.offsetParent); if (b) { b.click(); return 'Tamam kapatıldı'; } return 'açılış penceresi yok'; })()");
-  await uyu(800);
-  const menu = await degerlendir("(() => { const b = document.getElementById('btn-menu'); if (b && b.offsetParent) { b.click(); return 'Butonlar menüsü açıldı'; } return 'btn-menu görünmez'; })()");
-  await uyu(800); await ekran(`${ad}-00b-menu-acik`);
-  iz(`${ad}: ${acilis} · ${menu}`);
-  const env = await degerlendir("__denetim.envanter()");
-  iz(`${ad}: envanter ${env.length}`);
-  const sonuc = [];
-  let ekranNo = 1;
+  const sonuc = new Map();          // anahtar → kayıt (aynı öğe tek kayıt)
   const aileSay = {};
-  const gorunurOnce = new Set(env.filter(x => x.gorunur).map(x => x.i));
-  const denendi = new Set();
-  for (const el of env) {
-    if (denendi.has(el.i)) continue;
-    denendi.add(el.i);
-    if (!el.gorunur) { sonuc.push({ ...el, durum: "GÖRÜNMEZ (açılışta)" }); continue; }
-    aileSay[el.aile] = (aileSay[el.aile] || 0) + 1;
-    if (aileSay[el.aile] > 2) { sonuc.push({ ...el, durum: "ÖRNEKLENMEDİ (aynı aileden 2 denendi)" }); continue; }
-    const yan = YAN_ETKI.test(el.ad + " " + el.etiket) || (el.tag === "a" && el.href && !el.href.startsWith("#"));
-    if (yan) { sonuc.push({ ...el, durum: "DENENMEDİ (yan etkili / dış bağlantı)" }); continue; }
+  let ekranNo = 1, envBoy = 0, tur = 0;
+  const kaydet = (x, durum, ek = {}) => { const k = anahtar(x); const e = sonuc.get(k); if (!e || e.durum.startsWith("GÖRÜNMEZ")) sonuc.set(k, { ...x, durum, ...ek }); };
+  const sinandi = x => { const e = sonuc.get(anahtar(x)); return e && !e.durum.startsWith("GÖRÜNMEZ"); };
+
+  async function dene(x, ust) {   // tek öğe: dön → true ise sayfa yenilendi
+    aileSay[x.aile] = (aileSay[x.aile] || 0) + 1;
+    if (aileSay[x.aile] > 2) { kaydet(x, "ÖRNEKLENMEDİ (aynı aileden 2 denendi)", { ust }); return false; }
+    if (YAN_ETKI.test(x.ad + " " + x.etiket) || (x.tag === "a" && x.href && !x.href.startsWith("#"))) { kaydet(x, "DENENMEDİ (yan etkili / dış bağlantı)", { ust }); return false; }
+    if (ust && /kapat|-x$|tamam/i.test(x.ad + " " + x.etiket)) { kaydet(x, "KAPATMA (pencereyi kapatır)", { ust }); return false; }
     olaylar = [];
     const once = await degerlendir("__denetim.imza()");
-    const ayar = ["input", "select", "textarea"].includes(el.tag) && !["button", "submit"].includes(el.tip);
-    const r = await degerlendir(ayar ? `__denetim.ayarla(${el.i})` : `__denetim.tikla(${el.i})`);
+    const ayar = ["input", "select", "textarea"].includes(x.tag) && !["button", "submit"].includes(x.tip);
+    const r = await fareTikla(await degerlendir(ayar ? `__denetim.ayarla(${x.i})` : `__denetim.tikla(${x.i})`));
     await uyu(1500);
+    if (await yenilendi()) { kaydet(x, "SAYFAYI YENİLEDİ (tasarım gereği; sonraki denemeler yeni sayfada)", { ust }); return true; }
     const sonra = await degerlendir("__denetim.imza()");
     const fark = Object.keys(sonra || {}).filter(k => JSON.stringify(sonra[k]) !== JSON.stringify((once || {})[k]));
-    let durum = r !== "ok" ? String(r) : olaylar.some(o => /İSTİSNA|console.error/.test(o)) ? "HATA" : fark.length ? "ÇALIŞIYOR" : "ETKİSİZ (gözlenen değişim yok)";
-    if (durum === "ÇALIŞIYOR" && fark.includes("acik") && ekranNo <= 24) await ekran(`${ad}-${String(ekranNo++).padStart(2, "0")}-${(el.ad || el.etiket || el.aile).replace(/[^a-z0-9ğüşöçı-]/gi, "_").slice(0, 30)}`);
-    sonuc.push({ ...el, durum, fark, olaylar: [...new Set(olaylar)].slice(0, 3) });
-    // pencere açtıysa içindeki (yeni görünür) denetimleri bir kat derinlikte dene
-    if (durum === "ÇALIŞIYOR" && fark.includes("acik")) {
-      const ic = (await degerlendir("__denetim.envanter()")).filter(x => x.gorunur && !gorunurOnce.has(x.i) && !denendi.has(x.i));
-      for (const x of ic) {
-        denendi.add(x.i);
-        aileSay[x.aile] = (aileSay[x.aile] || 0) + 1;
-        if (aileSay[x.aile] > 2) { sonuc.push({ ...x, ust: el.ad || el.etiket, durum: "ÖRNEKLENMEDİ (aynı aileden 2 denendi)" }); continue; }
-        if (YAN_ETKI.test(x.ad + " " + x.etiket) || (x.tag === "a" && x.href && !x.href.startsWith("#"))) { sonuc.push({ ...x, ust: el.ad || el.etiket, durum: "DENENMEDİ (yan etkili / dış bağlantı)" }); continue; }
-        if (/kapat|-x$|tamam/i.test(x.ad + " " + x.etiket)) { sonuc.push({ ...x, ust: el.ad || el.etiket, durum: "KAPATMA (sonda denenir)" }); continue; }
-        olaylar = [];
-        const o2 = await degerlendir("__denetim.imza()");
-        const ay2 = ["input", "select", "textarea"].includes(x.tag) && !["button", "submit"].includes(x.tip);
-        const r2 = await degerlendir(ay2 ? `__denetim.ayarla(${x.i})` : `__denetim.tikla(${x.i})`);
-        await uyu(1200);
-        const s2 = await degerlendir("__denetim.imza()");
-        const f2 = Object.keys(s2 || {}).filter(k => JSON.stringify(s2[k]) !== JSON.stringify((o2 || {})[k]));
-        const d2 = r2 !== "ok" ? String(r2) : olaylar.some(o => /İSTİSNA|console.error/.test(o)) ? "HATA" : f2.length ? "ÇALIŞIYOR" : "ETKİSİZ (gözlenen değişim yok)";
-        sonuc.push({ ...x, ust: el.ad || el.etiket, durum: d2, fark: f2, olaylar: [...new Set(olaylar)].slice(0, 3) });
-      }
+    const durum = r !== "ok" ? (typeof r === "object" ? "ÖLÇÜLEMEDİ (sayfa cevap vermedi)" : String(r)) : olaylar.some(o => /İSTİSNA|console.error/.test(o)) ? "HATA" : fark.length ? "ÇALIŞIYOR" : "ETKİSİZ (gözlenen değişim yok)";
+    kaydet(x, durum, { ust, fark, olaylar: [...new Set(olaylar)].slice(0, 3) });
+    if (durum === "ÇALIŞIYOR" && fark.includes("acik") && !ust && ekranNo <= 24)
+      await ekran(`${ad}-${String(ekranNo++).padStart(2, "0")}-${(x.ad || x.etiket || x.aile).replace(/[^a-z0-9ğüşöçı-]/gi, "_").slice(0, 30)}`);
+    if (durum === "ÇALIŞIYOR" && fark.includes("acik") && !ust) {
+      // pencere açtıysa içindeki (yeni görünür) denetimleri bir kat derinlikte dene
+      const ic = (await degerlendir("__denetim.envanter()")).filter(y => y.gorunur && !gorunurOnce.has(anahtar(y)) && !sinandi(y));
+      for (const y of ic) if (await dene(y, x.ad || x.etiket)) return true;
     }
-    // durumu geri al: pencereleri kapat; harita/gün değiştiyse sayfa yenilenmez (zincir etkisi raporda)
-    await degerlendir("__denetim.kapat(); true"); await uyu(400);
-    if (sonuc.length % 25 === 0) iz(`${ad}: ${sonuc.length}/${env.length}`);
+    return false;
   }
-  // aynı öğe hem "görünmez" hem pencere içinde denendiyse denenen kayıt kalır
-  const son = new Map(); for (const s of sonuc) { const e = son.get(s.i); if (!e || e.durum.startsWith("GÖRÜNMEZ")) son.set(s.i, s); }
-  return { profil: ad, envanter: env.length, sonuc: [...son.values()] };
+
+  let gorunurOnce = new Set();
+  // sayfa yenilenirse baştan envanter al, sınanmışları atlayarak sürdür (en çok 6 tur)
+  while (tur++ < 6) {
+    const env = await hazirla(ad, tur === 1);
+    envBoy = Math.max(envBoy, env.length);
+    gorunurOnce = new Set(env.filter(x => x.gorunur).map(anahtar));
+    iz(`${ad}: tur ${tur}, envanter ${env.length}`);
+    let yeni = false;
+    for (const el of env) {
+      if (sinandi(el)) continue;
+      if (!el.gorunur) { kaydet(el, "GÖRÜNMEZ (açılışta)"); continue; }
+      if (await dene(el, "")) { yeni = true; await uyu(BEKLE); break; }
+      await degerlendir("__denetim.kapat(); true"); await uyu(400);
+    }
+    if (!yeni) break;
+  }
+  return { profil: ad, envanter: envBoy, tur: tur, sonuc: [...sonuc.values()] };
 }
 
 const tum = [];
