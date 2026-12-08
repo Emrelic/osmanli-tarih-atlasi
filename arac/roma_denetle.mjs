@@ -38,7 +38,7 @@ const VARSAYILAN_DEVLET = [[/bizans_r[34]/, "bizans"], [/r5_atina/, "atina-dukal
   [/r5_iznik/, "iznik-imparatorlugu"], [/r5_mora/, "mora-despotlugu"], [/r5_trabzon/, "trabzon-rum"]];
 const turu = f => f.startsWith("kisiler") ? "kisi" : f.startsWith("kronoloji") ? "kron" : f.startsWith("savaslar") ? "savas" : null;
 const yeni = [];
-for (const f of Object.keys(SURUM).sort()) {
+for (const f of Object.keys(SURUM).sort().filter(f => turu(f))) {  // ekokuma/görsel ayrı araçta
   const w = yukle(path.join(S, f));
   for (const k in w) (w[k] || []).forEach((r, i) => yeni.push({ r, f, k, i, tur: turu(f) }));
 }

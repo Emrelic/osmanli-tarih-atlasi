@@ -1,0 +1,3189 @@
+{
+ "tarih": "2026-12-08T19:54:38.741Z",
+ "surum": {
+  "kisiler_roma_r1a.js": {
+   "dal": "origin/roma-R1a-1208",
+   "commit": "b1b972148"
+  },
+  "savaslar_roma_r1b.js": {
+   "dal": "origin/roma-R1b-1208",
+   "commit": "1b14ba0ca"
+  },
+  "kronoloji_roma_savas_r1r2.js": {
+   "dal": "origin/roma-R1k-1208",
+   "commit": "3a5c15e1c"
+  },
+  "kisiler_roma_r2a.js": {
+   "dal": "origin/roma-R2a-1208",
+   "commit": "f1c0ae93a"
+  },
+  "savaslar_roma_r2b.js": {
+   "dal": "origin/roma-R2b-1208",
+   "commit": "de9b7b022"
+  },
+  "kronoloji_bizans_r3a.js": {
+   "dal": "origin/roma-R3-1208-a",
+   "commit": "dd4b290b8"
+  },
+  "kronoloji_bizans_r3b.js": {
+   "dal": "origin/roma-R3-1208-b",
+   "commit": "9cd430db6"
+  },
+  "kronoloji_bizans_r3c.js": {
+   "dal": "origin/roma-R3-1208-c",
+   "commit": "074a7683c"
+  },
+  "ekokuma_bizans_r3.js": {
+   "dal": "origin/roma-R3-1208-ekokuma",
+   "commit": "031eab264"
+  },
+  "kisiler_bizans_r3.js": {
+   "dal": "origin/roma-R3-1208-kisi",
+   "commit": "ba47853af"
+  },
+  "kisiler_bizans_r3b.js": {
+   "dal": "origin/roma-R3-1208-kisi2",
+   "commit": "b43026f93"
+  },
+  "savaslar_bizans_r3.js": {
+   "dal": "origin/roma-R3-1208-savas",
+   "commit": "3bbd6d841"
+  },
+  "ekokuma_bizans_2.js": {
+   "dal": "origin/roma-R3R4-1208-ekokuma2",
+   "commit": "9c8ae8c64"
+  },
+  "gorsel_bizans.js": {
+   "dal": "origin/roma-R3R4-1208-gorsel",
+   "commit": "7484885d2"
+  },
+  "kronoloji_bizans_r4a.js": {
+   "dal": "origin/roma-R4-1208-a",
+   "commit": "e4a2c85a3"
+  },
+  "ekokuma_bizans_r4.js": {
+   "dal": "origin/roma-R4-1208-ekokuma",
+   "commit": "2bfd8315e"
+  },
+  "kisiler_bizans_r4.js": {
+   "dal": "origin/roma-R4-1208-kisi",
+   "commit": "5721c24fa"
+  },
+  "savaslar_bizans_r4.js": {
+   "dal": "origin/roma-R4-1208-savas",
+   "commit": "9fa0f798b"
+  },
+  "ekokuma_roma_r5_a.js": {
+   "dal": "origin/roma-R5-1208",
+   "commit": "674e5df6b"
+  },
+  "ekokuma_roma_r5_b.js": {
+   "dal": "origin/roma-R5-1208",
+   "commit": "674e5df6b"
+  },
+  "gorsel_roma_r5.js": {
+   "dal": "origin/roma-R5-1208",
+   "commit": "674e5df6b"
+  },
+  "kisiler_roma_r5_atina.js": {
+   "dal": "origin/roma-R5-1208",
+   "commit": "674e5df6b"
+  },
+  "kisiler_roma_r5_epir.js": {
+   "dal": "origin/roma-R5-1208",
+   "commit": "674e5df6b"
+  },
+  "kisiler_roma_r5_iznik.js": {
+   "dal": "origin/roma-R5-1208",
+   "commit": "674e5df6b"
+  },
+  "kisiler_roma_r5_mora.js": {
+   "dal": "origin/roma-R5-1208",
+   "commit": "674e5df6b"
+  },
+  "kisiler_roma_r5_trabzon.js": {
+   "dal": "origin/roma-R5-1208",
+   "commit": "674e5df6b"
+  },
+  "kronoloji_roma_r5_atina.js": {
+   "dal": "origin/roma-R5-1208",
+   "commit": "674e5df6b"
+  },
+  "kronoloji_roma_r5_epir.js": {
+   "dal": "origin/roma-R5-1208",
+   "commit": "674e5df6b"
+  },
+  "kronoloji_roma_r5_iznik.js": {
+   "dal": "origin/roma-R5-1208",
+   "commit": "674e5df6b"
+  },
+  "kronoloji_roma_r5_mora.js": {
+   "dal": "origin/roma-R5-1208",
+   "commit": "674e5df6b"
+  },
+  "kronoloji_roma_r5_trabzon.js": {
+   "dal": "origin/roma-R5-1208",
+   "commit": "674e5df6b"
+  },
+  "savaslar_roma_r5_atina.js": {
+   "dal": "origin/roma-R5-1208",
+   "commit": "674e5df6b"
+  },
+  "savaslar_roma_r5_epir.js": {
+   "dal": "origin/roma-R5-1208",
+   "commit": "674e5df6b"
+  },
+  "savaslar_roma_r5_iznik.js": {
+   "dal": "origin/roma-R5-1208",
+   "commit": "674e5df6b"
+  },
+  "savaslar_roma_r5_mora.js": {
+   "dal": "origin/roma-R5-1208",
+   "commit": "674e5df6b"
+  },
+  "savaslar_roma_r5_trabzon.js": {
+   "dal": "origin/roma-R5-1208",
+   "commit": "674e5df6b"
+  },
+  "ekokuma_roma_r1r2.js": {
+   "dal": "origin/roma-Rek-1208",
+   "commit": "8a189aa66"
+  },
+  "gorsel_madde_roma_r1r2.js": {
+   "dal": "origin/roma-Rek-1208",
+   "commit": "8a189aa66"
+  }
+ },
+ "kayit": {
+  "kisiler_bizans_r3.js": 15,
+  "kisiler_bizans_r3b.js": 15,
+  "kisiler_bizans_r4.js": 13,
+  "kisiler_roma_r1a.js": 25,
+  "kisiler_roma_r2a.js": 28,
+  "kisiler_roma_r5_atina.js": 8,
+  "kisiler_roma_r5_epir.js": 7,
+  "kisiler_roma_r5_iznik.js": 8,
+  "kisiler_roma_r5_mora.js": 7,
+  "kisiler_roma_r5_trabzon.js": 8,
+  "kronoloji_bizans_r3a.js": 45,
+  "kronoloji_bizans_r3b.js": 29,
+  "kronoloji_bizans_r3c.js": 35,
+  "kronoloji_bizans_r4a.js": 10,
+  "kronoloji_roma_r5_atina.js": 28,
+  "kronoloji_roma_r5_epir.js": 28,
+  "kronoloji_roma_r5_iznik.js": 24,
+  "kronoloji_roma_r5_mora.js": 28,
+  "kronoloji_roma_r5_trabzon.js": 26,
+  "kronoloji_roma_savas_r1r2.js": 3,
+  "savaslar_bizans_r3.js": 12,
+  "savaslar_bizans_r4.js": 12,
+  "savaslar_roma_r1b.js": 34,
+  "savaslar_roma_r2b.js": 20,
+  "savaslar_roma_r5_atina.js": 4,
+  "savaslar_roma_r5_epir.js": 3,
+  "savaslar_roma_r5_iznik.js": 4,
+  "savaslar_roma_r5_mora.js": 5,
+  "savaslar_roma_r5_trabzon.js": 5
+ },
+ "toplam": 489,
+ "ana_evren": {
+  "kisi": 329,
+  "kron": 18881,
+  "savas": 520
+ },
+ "bulgu_sayisi": {
+  "kisi-yil-dolgusuz": 70,
+  "kaynak-yasak-alan": 2,
+  "devlet-id-yok": 4,
+  "kimlik-yok": 253,
+  "devlet-omur-disi": 9,
+  "sema-eksik-alan": 20,
+  "kron-anada-benzeri": 9
+ },
+ "kaynak_sinif": {
+  "kisi:tdv-yok": 47,
+  "kisi:tdv-var": 87,
+  "kron:tdv-yok": 146,
+  "kron:tdv-var": 110,
+  "savas:tdv-yok": 39,
+  "savas:tdv-var": 60
+ },
+ "alan_adlari": {
+  "islamansiklopedisi.org.tr": 88,
+  "treccani.it": 75,
+  "fhw.gr": 26,
+  "pravenc.ru": 26,
+  "constantinople.ehw.gr": 22,
+  "asiaminor.ehw.gr": 19,
+  "edizionicafoscari.it": 16,
+  "livius.org": 13,
+  "belleten.gov.tr": 12,
+  "universalis.fr": 8,
+  "books.openedition.org": 8,
+  "persee.fr": 7,
+  "clio.fr": 6,
+  "projekt-gutenberg.org": 4,
+  "encyclopedia.com": 2,
+  "cambridge.org": 2,
+  "laikos.org": 1,
+  "doi.org": 1
+ },
+ "anada_olmayan_alan": {
+  "kisi.ic_not": [
+   "kisiler_bizans_r4.js",
+   "kisiler_roma_r5_atina.js",
+   "kisiler_roma_r5_epir.js",
+   "kisiler_roma_r5_iznik.js",
+   "kisiler_roma_r5_mora.js",
+   "kisiler_roma_r5_trabzon.js"
+  ],
+  "savas.ic_not": [
+   "savaslar_bizans_r3.js",
+   "savaslar_bizans_r4.js",
+   "savaslar_roma_r2b.js",
+   "savaslar_roma_r5_atina.js",
+   "savaslar_roma_r5_epir.js",
+   "savaslar_roma_r5_iznik.js",
+   "savaslar_roma_r5_mora.js",
+   "savaslar_roma_r5_trabzon.js"
+  ]
+ },
+ "bulgular": [
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_bizans_r3.js",
+   "sira": 0,
+   "kim": "theodosios-ii",
+   "t": "450",
+   "mesaj": "t=450"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_bizans_r3.js",
+   "sira": 0,
+   "kim": "theodosios-ii",
+   "t": "450",
+   "mesaj": "f=401"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_bizans_r3.js",
+   "sira": 1,
+   "kim": "leon-i",
+   "t": "474",
+   "mesaj": "t=474"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_bizans_r3.js",
+   "sira": 2,
+   "kim": "anastasios-i",
+   "t": "518",
+   "mesaj": "t=518"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_bizans_r3.js",
+   "sira": 3,
+   "kim": "iustinianos-i",
+   "t": "565",
+   "mesaj": "t=565"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_bizans_r3.js",
+   "sira": 3,
+   "kim": "iustinianos-i",
+   "t": "565",
+   "mesaj": "f=483"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_bizans_r3.js",
+   "sira": 4,
+   "kim": "theodora-bizans",
+   "t": "548",
+   "mesaj": "t=548"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_bizans_r3.js",
+   "sira": 5,
+   "kim": "maurikios",
+   "t": "602",
+   "mesaj": "t=602"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_bizans_r3.js",
+   "sira": 6,
+   "kim": "herakleios",
+   "t": "641",
+   "mesaj": "t=641"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_bizans_r3.js",
+   "sira": 6,
+   "kim": "herakleios",
+   "t": "641",
+   "mesaj": "f=575"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_bizans_r3.js",
+   "sira": 7,
+   "kim": "konstantinos-iv",
+   "t": "685",
+   "mesaj": "t=685"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_bizans_r3.js",
+   "sira": 8,
+   "kim": "leon-iii-isauros",
+   "t": "741",
+   "mesaj": "t=741"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_bizans_r3.js",
+   "sira": 8,
+   "kim": "leon-iii-isauros",
+   "t": "741",
+   "mesaj": "f=685"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_bizans_r3.js",
+   "sira": 9,
+   "kim": "konstantinos-v",
+   "t": "775",
+   "mesaj": "t=775"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_bizans_r3.js",
+   "sira": 9,
+   "kim": "konstantinos-v",
+   "t": "775",
+   "mesaj": "f=718"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_bizans_r3.js",
+   "sira": 10,
+   "kim": "eirene",
+   "t": "803",
+   "mesaj": "t=803"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_bizans_r3.js",
+   "sira": 11,
+   "kim": "basileios-i",
+   "t": "886",
+   "mesaj": "t=886"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_bizans_r3.js",
+   "sira": 12,
+   "kim": "nikephoros-ii-phokas",
+   "t": "969",
+   "mesaj": "t=969"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_bizans_r3b.js",
+   "sira": 0,
+   "kim": "arkadios",
+   "t": "408",
+   "mesaj": "t=408"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_bizans_r3b.js",
+   "sira": 1,
+   "kim": "zenon",
+   "t": "491",
+   "mesaj": "t=491"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_bizans_r3b.js",
+   "sira": 2,
+   "kim": "iustinos-i",
+   "t": "527",
+   "mesaj": "t=527"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_bizans_r3b.js",
+   "sira": 4,
+   "kim": "phokas",
+   "t": "610",
+   "mesaj": "t=610"
+  },
+  {
+   "tur": "kaynak-yasak-alan",
+   "dosya": "kisiler_bizans_r3b.js",
+   "sira": 4,
+   "kim": "phokas",
+   "t": "610",
+   "mesaj": "BURY-1889, cilt 2, böl. «Phocas» (okundu): dipnot «According to Chron. Pasch., Maurice fled on 22d November; Phocas was "
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_bizans_r3b.js",
+   "sira": 5,
+   "kim": "konstans-ii",
+   "t": "668",
+   "mesaj": "t=668"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_bizans_r3b.js",
+   "sira": 8,
+   "kim": "nikephoros-i",
+   "t": "811",
+   "mesaj": "t=811"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_bizans_r3b.js",
+   "sira": 9,
+   "kim": "theophilos",
+   "t": "842",
+   "mesaj": "t=842"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_bizans_r3b.js",
+   "sira": 10,
+   "kim": "mikhail-iii",
+   "t": "867",
+   "mesaj": "t=867"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_bizans_r3b.js",
+   "sira": 11,
+   "kim": "leon-vi",
+   "t": "912",
+   "mesaj": "t=912"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_bizans_r3b.js",
+   "sira": 12,
+   "kim": "konstantinos-vii",
+   "t": "959",
+   "mesaj": "t=959"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_bizans_r3b.js",
+   "sira": 13,
+   "kim": "ioannes-i-tzimiskes",
+   "t": "976",
+   "mesaj": "t=976"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 0,
+   "kim": "konstantinos1",
+   "t": "337",
+   "mesaj": "t=337"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 0,
+   "kim": "konstantinos1",
+   "t": "337",
+   "mesaj": "f=272"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 1,
+   "kim": "constantius2",
+   "t": "361",
+   "mesaj": "t=361"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 1,
+   "kim": "constantius2",
+   "t": "361",
+   "mesaj": "f=317"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 2,
+   "kim": "iulianus",
+   "t": "363",
+   "mesaj": "t=363"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 2,
+   "kim": "iulianus",
+   "t": "363",
+   "mesaj": "f=331"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 3,
+   "kim": "valentinianus1",
+   "t": "375",
+   "mesaj": "t=375"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 3,
+   "kim": "valentinianus1",
+   "t": "375",
+   "mesaj": "f=321"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 4,
+   "kim": "valens",
+   "t": "378",
+   "mesaj": "t=378"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 4,
+   "kim": "valens",
+   "t": "378",
+   "mesaj": "f=328"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 5,
+   "kim": "gratianus",
+   "t": "383",
+   "mesaj": "t=383"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 5,
+   "kim": "gratianus",
+   "t": "383",
+   "mesaj": "f=359"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 6,
+   "kim": "theodosius1",
+   "t": "395",
+   "mesaj": "t=395"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 6,
+   "kim": "theodosius1",
+   "t": "395",
+   "mesaj": "f=347"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 7,
+   "kim": "arcadius",
+   "t": "408",
+   "mesaj": "t=408"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 7,
+   "kim": "arcadius",
+   "t": "408",
+   "mesaj": "f=377"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 8,
+   "kim": "honorius",
+   "t": "423",
+   "mesaj": "t=423"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 8,
+   "kim": "honorius",
+   "t": "423",
+   "mesaj": "f=384"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 9,
+   "kim": "stilicho",
+   "t": "408",
+   "mesaj": "t=408"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 10,
+   "kim": "alaric1",
+   "t": "410",
+   "mesaj": "t=410"
+  },
+  {
+   "tur": "devlet-id-yok",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 10,
+   "kim": "alaric1",
+   "t": "410",
+   "mesaj": "Vizigotlar"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 11,
+   "kim": "galla-placidia",
+   "t": "450",
+   "mesaj": "t=450"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 12,
+   "kim": "constantius3",
+   "t": "421",
+   "mesaj": "t=421"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 13,
+   "kim": "valentinianus3",
+   "t": "455",
+   "mesaj": "t=455"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 13,
+   "kim": "valentinianus3",
+   "t": "455",
+   "mesaj": "f=419"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 14,
+   "kim": "aetius",
+   "t": "454",
+   "mesaj": "t=454"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 15,
+   "kim": "attila",
+   "t": "453",
+   "mesaj": "t=453"
+  },
+  {
+   "tur": "devlet-id-yok",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 15,
+   "kim": "attila",
+   "t": "453",
+   "mesaj": "hun"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 16,
+   "kim": "gaiseric",
+   "t": "477",
+   "mesaj": "t=477"
+  },
+  {
+   "tur": "devlet-id-yok",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 16,
+   "kim": "gaiseric",
+   "t": "477",
+   "mesaj": "Vandallar"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 17,
+   "kim": "ricimer",
+   "t": "472",
+   "mesaj": "t=472"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 18,
+   "kim": "flavius-orestes",
+   "t": "476",
+   "mesaj": "t=476"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 20,
+   "kim": "odoacer",
+   "t": "493",
+   "mesaj": "t=493"
+  },
+  {
+   "tur": "devlet-id-yok",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 20,
+   "kim": "odoacer",
+   "t": "493",
+   "mesaj": "italya-krallik"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 21,
+   "kim": "julius-nepos",
+   "t": "480",
+   "mesaj": "t=480"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 22,
+   "kim": "ambrosius",
+   "t": "397",
+   "mesaj": "t=397"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 22,
+   "kim": "ambrosius",
+   "t": "397",
+   "mesaj": "f=339"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 23,
+   "kim": "augustinus",
+   "t": "430",
+   "mesaj": "t=430"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 23,
+   "kim": "augustinus",
+   "t": "430",
+   "mesaj": "f=354"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 24,
+   "kim": "hieronymus",
+   "t": "420",
+   "mesaj": "t=420"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 24,
+   "kim": "hieronymus",
+   "t": "420",
+   "mesaj": "f=347"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 25,
+   "kim": "leo1-papa",
+   "t": "461",
+   "mesaj": "t=461"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 26,
+   "kim": "zenon-imp",
+   "t": "491",
+   "mesaj": "t=491"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 27,
+   "kim": "theoderik-dogu-got",
+   "t": "526",
+   "mesaj": "t=526"
+  },
+  {
+   "tur": "kisi-yil-dolgusuz",
+   "dosya": "kisiler_roma_r2a.js",
+   "sira": 27,
+   "kim": "theoderik-dogu-got",
+   "t": "526",
+   "mesaj": "f=454"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 0,
+   "kim": "Rufinus öldürüldü",
+   "t": "0395-11-27",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 1,
+   "kim": "Konstantinopolis'te Gotlar katledildi",
+   "t": "0400-07-12",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 2,
+   "kim": "Patrik Chrysostomos başkentten uzaklaştırıldı (sürgün)",
+   "t": "0404-06-20",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 3,
+   "kim": "Ayasofya (Büyük Kilise) yandı",
+   "t": "0404-06-20",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 4,
+   "kim": "Arkadios öldü",
+   "t": "0408-05-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 5,
+   "kim": "II. Theodosios tahta çıktı",
+   "t": "0408-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 6,
+   "kim": "Konstantinopolis'in kara surları Anthemios döneminde yapıldı",
+   "t": "0413-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 7,
+   "kim": "Konstantinopolis'te yeni yüksek okul (üniversite) kuruldu",
+   "t": "0425-02-27",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 8,
+   "kim": "Theodosios Kodeksi yayımlandı",
+   "t": "0438-02-15",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 9,
+   "kim": "Deprem Konstantinopolis surlarını yıktı; Prefect Konstantinos onardı ve dış sur ekledi",
+   "t": "0447-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 10,
+   "kim": "II. Theodosios attan düşerek öldü",
+   "t": "0450-07-28",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 11,
+   "kim": "Markianos Hebdomon'da taç giydi",
+   "t": "0450-08-25",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 12,
+   "kim": "I. Leon Hebdomon Sarayı'nda taçlandırıldı",
+   "t": "0457-02-07",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 13,
+   "kim": "Konstantinopolis'te dört gün süren büyük yangın",
+   "t": "0465-09-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 14,
+   "kim": "Leon'un Vandal seferi: Basiliskos komutasındaki donanma yenildi",
+   "t": "0468-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 15,
+   "kim": "Aspar ve Ardaburios sarayda öldürüldü",
+   "t": "0471-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 16,
+   "kim": "I. Leon öldü",
+   "t": "0474-01-18",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 17,
+   "kim": "Zenon Khalkedon'a geçip İsauria'ya kaçtı",
+   "t": "0475-01-09",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 18,
+   "kim": "Zenon başkente savaşmadan girdi ve tahtı geri aldı",
+   "t": "0476-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 19,
+   "kim": "Zenon Henotikon'u Mısır Kilisesi'ne gönderdi",
+   "t": "0482-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 20,
+   "kim": "Zenon öldü",
+   "t": "0491-04-09",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 21,
+   "kim": "I. Anastasios taçlandırıldı",
+   "t": "0491-04-11",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 22,
+   "kim": "I. Anastasios seksen yaşında öldü",
+   "t": "0518-07-09",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 23,
+   "kim": "Iustinianos Kodeksi'nin ilk baskısı yürürlüğe girdi",
+   "t": "0529-04-07",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 24,
+   "kim": "Belisarios Dara'da Sâsânîleri yendi",
+   "t": "0530-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 25,
+   "kim": "Nika isyanında kalabalık Hypatios'u imparator ilan etti",
+   "t": "0532-01-18",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 26,
+   "kim": "Belisarios Kartaca'ya girdi",
+   "t": "0533-09-15",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 27,
+   "kim": "Institutiones (hukuk ders kitabı) yürürlüğe sokuldu",
+   "t": "0533-11-21",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 28,
+   "kim": "Digesta (Pandectae) yayımlandı",
+   "t": "0533-12-16",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 29,
+   "kim": "Ayasofya (Iustinianos'un kilisesi) açıldı",
+   "t": "0537-12-27",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 30,
+   "kim": "Romalılar Ravenna'ya girdi",
+   "t": "0540-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 31,
+   "kim": "Büyük veba Konstantinopolis'e ulaştı",
+   "t": "0542-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 32,
+   "kim": "Busta Gallorum'da Totila yenildi ve öldü; Mons Lactarius'ta Gotlar bozguna uğradı",
+   "t": "0552-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 33,
+   "kim": "V. Genel Konsil (II. Konstantinopolis) Ayasofya'da toplandı",
+   "t": "0553-05-05",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 34,
+   "kim": "Pragmatica Sanctio ile İtalya'nın idaresi düzenlendi",
+   "t": "0554-08-13",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 35,
+   "kim": "Po'nun güneyindeki bütün İtalya yeniden imparatorluk idaresine girdi",
+   "t": "0555-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 36,
+   "kim": "Ayasofya'nın kubbesi çöktü",
+   "t": "0558-05-07",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 37,
+   "kim": "Yeniden yapılan Ayasofya'ya İmparator törenle girdi",
+   "t": "0562-12-24",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 38,
+   "kim": "II. Iustinos tahta çıktı",
+   "t": "0565-11-14",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 39,
+   "kim": "Langobardlar İtalya yarımadasının büyük kısmını işgal etti",
+   "t": "0580-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 40,
+   "kim": "Maurikios imparator oldu",
+   "t": "0582-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 41,
+   "kim": "Maurikios Avarlara karşı sefere çıktı; Avar-Slav akını Selanik'e kadar ulaşmıştı",
+   "t": "0592-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 42,
+   "kim": "Sâsânîler Antakya'yı aldı",
+   "t": "0611-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 43,
+   "kim": "Herakleios İran'la barışı kabul etti; savaşın bittiğini başkente bildirdi",
+   "t": "0628-04-08",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 44,
+   "kim": "Herakleios Ekthesis'i yayımladı: tek iradeciliği (monotelitizm) savunan ferman",
+   "t": "0638-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3b.js",
+   "sira": 0,
+   "kim": "II. Konstans imparator olarak taçlandı",
+   "t": "0641-09-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3b.js",
+   "sira": 1,
+   "kim": "Phoinix (Zâtüssavârî) deniz savaşı — Bizans filosu yenildi",
+   "t": "0655-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3b.js",
+   "sira": 2,
+   "kim": "II. Konstans İtalya seferine çıktı",
+   "t": "0662-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3b.js",
+   "sira": 3,
+   "kim": "Arapların yıllık Anadolu akınları başladı",
+   "t": "0663-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3b.js",
+   "sira": 4,
+   "kim": "II. Konstans Syrakusa'da (Sicilya) hamamda öldürüldü",
+   "t": "0668-07-15",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3b.js",
+   "sira": 5,
+   "kim": "IV. Konstantinos tek imparator oldu; Araplar 668'de Kadıköy'e ulaştı",
+   "t": "0668-07-15",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3b.js",
+   "sira": 6,
+   "kim": "VI. Genel Konsil (III. Konstantinopolis) saraydaki kubbeli salonda toplandı",
+   "t": "0680-11-07",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3b.js",
+   "sira": 7,
+   "kim": "IV. Konstantinos öldü; II. Iustinianos tek imparator oldu (ilk saltanat)",
+   "t": "0685-09-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3b.js",
+   "sira": 8,
+   "kim": "II. Iustinianos devrildi, burnu ve dili kesilip Kırım'a sürüldü",
+   "t": "0695-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3b.js",
+   "sira": 9,
+   "kim": "Araplar Amasya'yı aldı",
+   "t": "0712-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3b.js",
+   "sira": 10,
+   "kim": "Araplar Pisidia Antiokheiası'nı (Yalvaç) aldı",
+   "t": "0713-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3b.js",
+   "sira": 11,
+   "kim": "III. Leon ikonlara karşı ilk fermanı çıkardı: ikonoklazm başladı",
+   "t": "0726-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3b.js",
+   "sira": 12,
+   "kim": "Akroinon savaşı — Araplar Bizans'a yenildi",
+   "t": "0740-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3b.js",
+   "sira": 13,
+   "kim": "III. Leon öldü; V. Konstantinos tahta çıktı",
+   "t": "0741-06-18",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3b.js",
+   "sira": 14,
+   "kim": "Hiereia (Hieria) konsili toplandı: ikonoklazm kilise adına onaylandı",
+   "t": "0754-02-10",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kaynak-yasak-alan",
+   "dosya": "kronoloji_bizans_r3b.js",
+   "sira": 14,
+   "kim": "Hiereia (Hieria) konsili toplandı: ikonoklazm kilise adına onaylandı",
+   "t": "0754-02-10",
+   "mesaj": "[Mango-Scott-1997] Theophanes AM 6245 [AD 752/3], s. 590-591: «convened in the palace of Hiereia an illegal assembly of "
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3b.js",
+   "sira": 15,
+   "kim": "V. Konstantinos öldü; IV. Leon tahta çıktı",
+   "t": "0775-09-14",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3b.js",
+   "sira": 16,
+   "kim": "IV. Leon öldü; VI. Konstantinos tahta çıktı, annesi Irene naip oldu",
+   "t": "0780-09-08",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3b.js",
+   "sira": 17,
+   "kim": "Irene oğlu VI. Konstantinos'un gözlerini çıkartıp tek başına hükümdar oldu",
+   "t": "0797-08-15",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3b.js",
+   "sira": 18,
+   "kim": "Bizans Abbâsîlere yeni haraç ödedi",
+   "t": "0798-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3b.js",
+   "sira": 19,
+   "kim": "Irene devrildi, I. Nikephoros imparator ilan edildi",
+   "t": "0802-10-31",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3b.js",
+   "sira": 20,
+   "kim": "V. Leon'un çağırdığı sinodla ikinci ikonoklast dönem başladı",
+   "t": "0815-04-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3b.js",
+   "sira": 21,
+   "kim": "Bizans ile Bulgar Hanı Omurtag arasında otuz yıllık barış antlaşması",
+   "t": "0816-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3b.js",
+   "sira": 22,
+   "kim": "V. Leon sarayda öldürüldü; II. Mikhail imparator ilan edildi, Amorion hanedanı başladı",
+   "t": "0820-12-25",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3b.js",
+   "sira": 23,
+   "kim": "Thomas isyanı başladı (820-823)",
+   "t": "0820-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3b.js",
+   "sira": 24,
+   "kim": "II. Mikhail öldü, Theophilos tahta çıktı",
+   "t": "0829-10-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3b.js",
+   "sira": 25,
+   "kim": "Dazimon (Kazova/Tokat) Savaşı — Theophilos Afşin'in ordusuna karşı savaştı",
+   "t": "0838-07-22",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3b.js",
+   "sira": 26,
+   "kim": "Theophilos öldü; küçük yaştaki III. Mikhail tahta çıktı",
+   "t": "0842-01-20",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3b.js",
+   "sira": 27,
+   "kim": "İkonların iadesi Ayasofya'da törenle kutlandı: Ortodoksluk Bayramı",
+   "t": "0843-03-11",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3b.js",
+   "sira": 28,
+   "kim": "III. Mikhail öldürüldü; I. Basileios imparator oldu",
+   "t": "0867-09-23",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3c.js",
+   "sira": 0,
+   "kim": "I. Basileios öldü, VI. Leon tahta çıktı",
+   "t": "0886-08-29",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3c.js",
+   "sira": 1,
+   "kim": "VII. Konstantinos çocuk yaşta tahta geçti (Aleksandros'un kısa saltanatı sona erdi)",
+   "t": "0913-06-06",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3c.js",
+   "sira": 2,
+   "kim": "I. Romanos Lekapenos ortak imparator oldu",
+   "t": "0920-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3c.js",
+   "sira": 3,
+   "kim": "Bizans orduları Meyyafarikin, Amid, Dara ve Nusaybin'i aldı",
+   "t": "0943-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3c.js",
+   "sira": 4,
+   "kim": "I. Romanos oğulları tarafından devrildi; VII. Konstantinos tek başına hükümdar oldu",
+   "t": "0944-12-16",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3c.js",
+   "sira": 5,
+   "kim": "VII. Konstantinos öldü, II. Romanos tahta çıktı",
+   "t": "0959-11-09",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3c.js",
+   "sira": 6,
+   "kim": "Kıbrıs Müslümanlardan geri alındı",
+   "t": "0965-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3c.js",
+   "sira": 7,
+   "kim": "Tzimiskes'in orduları Cezire'ye (Yukarı Mezopotamya) ilerledi",
+   "t": "0974-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3c.js",
+   "sira": 8,
+   "kim": "Tzimiskes Beyrut ve Şam yöresine ulaştı; Kudüs girişimi sonuçsuz kaldı",
+   "t": "0975-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3c.js",
+   "sira": 9,
+   "kim": "Tzimiskes öldü; genç II. Basileios fiilen iktidarı aldı",
+   "t": "0976-01-10",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3c.js",
+   "sira": 10,
+   "kim": "Pankaleia Savaşı: Bardas Skleros'un isyancı ordusu imparatorluk ordusunu yendi",
+   "t": "0978-06-19",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3c.js",
+   "sira": 11,
+   "kim": "Bardas Phokas Skleros'u yendi; Skleros Bağdat'a sığındı, ilk büyük isyan bitti",
+   "t": "0979-03-24",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3c.js",
+   "sira": 12,
+   "kim": "Bardas Phokas ve Skleros'un ikinci isyanı: iç savaş yeniden başladı",
+   "t": "0987-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3c.js",
+   "sira": 13,
+   "kim": "Abydos Savaşı: II. Basileios Bardas Phokas isyanını bastırdı",
+   "t": "0989-04-13",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3c.js",
+   "sira": 14,
+   "kim": "Kiev'den gelen Rus birlikleri Basileios'a Chrysopolis'te yardım etti",
+   "t": "0989-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3c.js",
+   "sira": 15,
+   "kim": "II. Basileios'un 996 Novellası: soylu toprak sahiplerinin köy topraklarını geri verme zorunluluğu",
+   "t": "0996-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3c.js",
+   "sira": 16,
+   "kim": "Tao (Davit'in mirası) Bizans'a bağlandı; Gürcü sınırında kaleler garnizona alındı",
+   "t": "1000-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3c.js",
+   "sira": 17,
+   "kim": "Fâtımîler'le barış: Doğu sınırı güvence altına alındı",
+   "t": "1001-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3c.js",
+   "sira": 18,
+   "kim": "Vaspurakan Bizans'a devredildi (Gürcü kuzeyindeki seferlerle birlikte)",
+   "t": "1021-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3c.js",
+   "sira": 19,
+   "kim": "II. Basileios öldü — Makedonya hanedanının zirvesi sona erdi",
+   "t": "1025-12-15",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3c.js",
+   "sira": 20,
+   "kim": "VIII. Konstantinos öldü; Zoe'nin eşi III. Romanos Argyros tahta çıktı",
+   "t": "1028-11-12",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3c.js",
+   "sira": 21,
+   "kim": "III. Romanos hamamda boğuldu; IV. Mikhail tahta çıktı ve Zoe ile evlendi",
+   "t": "1034-04-11",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3c.js",
+   "sira": 22,
+   "kim": "IV. Mikhail öldü; V. Mikhail Kalaphates tahta geçti",
+   "t": "1041-12-10",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3c.js",
+   "sira": 23,
+   "kim": "V. Mikhail ayaklanmayla devrildi; Zoe ve Theodora birlikte hükümdar ilan edildi",
+   "t": "1042-04-21",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3c.js",
+   "sira": 24,
+   "kim": "IX. Konstantinos Monomakhos Zoe ile evlenip taç giydi",
+   "t": "1042-06-12",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3c.js",
+   "sira": 25,
+   "kim": "Theodora öldü, VI. Mikhail tahta çıktı — Makedonya hanedanı sona erdi",
+   "t": "1056-08-31",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3c.js",
+   "sira": 26,
+   "kim": "Askerî darbeyle I. Isaakios Komnenos tahta çıktı",
+   "t": "1057-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3c.js",
+   "sira": 27,
+   "kim": "X. Konstantinos Dukas tahta çıktı",
+   "t": "1059-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3c.js",
+   "sira": 28,
+   "kim": "IV. Romanos Diogenes tahta çıktı; 1068 ve 1069'da Selçuklulara karşı sefere çıktı",
+   "t": "1068-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3c.js",
+   "sira": 29,
+   "kim": "VII. Mikhail Dukas tahta çıktı (Malazgirt'ten sonra IV. Romanos'un yerine)",
+   "t": "1071-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3c.js",
+   "sira": 30,
+   "kim": "Dyrrachium dukası Nikephoros Bryennios isyan edip imparator ilan edildi",
+   "t": "1077-11-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3c.js",
+   "sira": 31,
+   "kim": "Nikephoros Botaneiates Anadolu'da imparator ilan edildi",
+   "t": "1078-01-07",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3c.js",
+   "sira": 32,
+   "kim": "III. Nikephoros Botaneiates İstanbul'a girip taç giydi; VII. Mikhail manastıra çekildi",
+   "t": "1078-04-03",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3c.js",
+   "sira": 33,
+   "kim": "Türkler Kyzikos'u (Marmara kıyısı) aldı",
+   "t": "1080-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r3c.js",
+   "sira": 34,
+   "kim": "Aleksios Komnenos Botaneiates'e karşı isyan etti",
+   "t": "1081-02-14",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r4a.js",
+   "sira": 0,
+   "kim": "Dyrrhachion Savaşı: Aleksios Robert Guiscard'a yenildi",
+   "t": "1081-10-18",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r4a.js",
+   "sira": 1,
+   "kim": "I. Aleksios Komnenos öldü; oğlu II. Ioannes tahta çıktı",
+   "t": "1118-08-15",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r4a.js",
+   "sira": 2,
+   "kim": "II. Ioannes Komnenos Kilikya'da öldü; Manuel imparator oldu",
+   "t": "1143-04-08",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r4a.js",
+   "sira": 3,
+   "kim": "Sirmium Savaşı: Kontostephanos Macar ordusunu yendi",
+   "t": "1167-07-08",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r4a.js",
+   "sira": 4,
+   "kim": "I. Andronikos Komnenos II. Aleksios'la ortak imparator oldu",
+   "t": "1183-09-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r4a.js",
+   "sira": 5,
+   "kim": "III. Aleksios kardeşi II. Isaakios'u devirdi",
+   "t": "1195-04-08",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r4a.js",
+   "sira": 6,
+   "kim": "Pierre l'Ermite'in halk ordusu İstanbul'a ulaştı",
+   "t": "1096-08-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r4a.js",
+   "sira": 7,
+   "kim": "Godefroi de Bouillon İstanbul'a geldi",
+   "t": "1096-12-23",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r4a.js",
+   "sira": 8,
+   "kim": "IV. Haçlı Seferi donanması İstanbul önüne geldi",
+   "t": "1203-06-24",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_bizans_r4a.js",
+   "sira": 9,
+   "kim": "Cenevizliler Galata'ya yerleştirildi",
+   "t": "1267-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_atina.js",
+   "sira": 0,
+   "kim": "Guillaume de Champlitte Mora'dan ayrıldı; yönetim Geoffroi de Villehardouin'e kaldı",
+   "t": "1209-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_atina.js",
+   "sira": 1,
+   "kim": "Korint'in iç kalesi uzun kuşatmadan sonra Franklara teslim oldu",
+   "t": "1210-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_atina.js",
+   "sira": 2,
+   "kim": "Argos kalesi alındı; Argos ve Anabolu Othon de la Roche'a tımar verildi",
+   "t": "1212-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_atina.js",
+   "sira": 3,
+   "kim": "I. Geoffroi de Villehardouin öldü, oğlu II. Geoffroi prinkeps oldu",
+   "t": "1218-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_atina.js",
+   "sira": 4,
+   "kim": "Othon de la Roche Burgonya'ya döndü; Atina yeğeni Guy'ye kaldı",
+   "t": "1225-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_atina.js",
+   "sira": 5,
+   "kim": "Nikli'deki 'hanımlar meclisi' üç kalenin Bizans'a bırakılmasını onayladı",
+   "t": "1262-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_atina.js",
+   "sira": 6,
+   "kim": "İlk Atina dukası I. Guy öldü, oğlu Jean tahta geçti",
+   "t": "1263-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_atina.js",
+   "sira": 7,
+   "kim": "Duka Jean öldü, kardeşi Guillaume tahta geçti",
+   "t": "1280-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_atina.js",
+   "sira": 8,
+   "kim": "Duka Guillaume öldü; küçük yaştaki II. Guy duka oldu",
+   "t": "1287-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_atina.js",
+   "sira": 9,
+   "kim": "Isabelle de Villehardouin, Florent de Hainaut ile evlenip prinkepsliğe döndü",
+   "t": "1289-09-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_atina.js",
+   "sira": 10,
+   "kim": "II. Guy reşit oldu; Tebai'de tören yapıldı",
+   "t": "1294-06-24",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_atina.js",
+   "sira": 11,
+   "kim": "Prinkeps Florent de Hainaut öldü; Isabelle yönetimde tek kaldı",
+   "t": "1297-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_atina.js",
+   "sira": 12,
+   "kim": "Isabelle Roma'da Savoyalı Philippe ile evlendi; Philippe prinkeps unvanını aldı",
+   "t": "1301-02-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_atina.js",
+   "sira": 13,
+   "kim": "II. Charles, Philippe ile Isabelle'i prinkepslikten resmen azletti",
+   "t": "1306-06-05",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_atina.js",
+   "sira": 14,
+   "kim": "Savoyalı Philippe, Ahaya üzerindeki haklarını Alba kontluğu karşılığında devretti",
+   "t": "1307-05-11",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_atina.js",
+   "sira": 15,
+   "kim": "Fontainebleau'da Mathilde de Hainaut ile Burgonyalı Louis prinkepsliğe atandı",
+   "t": "1313-07-29",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_atina.js",
+   "sira": 16,
+   "kim": "Mayorkalı Ferdinand, Ahaya üzerinde hak iddiasıyla Glarentza yakınında karaya çıktı",
+   "t": "1315-07-08",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_atina.js",
+   "sira": 17,
+   "kim": "Picotin'de Ferdinand, Mathilde'nin tarafındaki kuvvetleri yendi",
+   "t": "1316-02-22",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_atina.js",
+   "sira": 18,
+   "kim": "Manolada Muharebesi: Burgonyalı Louis kazandı, Mayorkalı Ferdinand öldürüldü",
+   "t": "1316-07-05",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_atina.js",
+   "sira": 19,
+   "kim": "Prinkeps Burgonyalı Louis zaferinden az sonra öldü",
+   "t": "1316-08-02",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_atina.js",
+   "sira": 20,
+   "kim": "Mathilde, Gravina kontu Jean ile evliliğe zorlandı",
+   "t": "1318-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_atina.js",
+   "sira": 21,
+   "kim": "Nerio Acciaiuoli görüşmeye çağrıldığı Vostitsa'da hileyle tutsak edildi",
+   "t": "1389-09-10",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_atina.js",
+   "sira": 22,
+   "kim": "Navarralıların reisi Pedro de San Superano, Napoli'ye bağlı prinkeps oldu",
+   "t": "1396-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_atina.js",
+   "sira": 23,
+   "kim": "II. Centurione Zaccaria yönetimi Maria Asen'den aldı",
+   "t": "1404-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_atina.js",
+   "sira": 24,
+   "kim": "Antonio Acciaiuoli, Venedik'in himayesini tanıyan anlaşmayı yaptı",
+   "t": "1405-03-31",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_atina.js",
+   "sira": 25,
+   "kim": "Venedik aracılığıyla üç yıllık ateşkes yapıldı; Centurione Glarentza'yı geri aldı",
+   "t": "1414-07-12",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_atina.js",
+   "sira": 26,
+   "kim": "Antonio, Floransalı tüccarlara geniş bir ticaret imtiyazı verdi",
+   "t": "1422-08-07",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_atina.js",
+   "sira": 27,
+   "kim": "Franco Acciaiuoli, II. Mehmed'den Osmanlı üstünlüğü altında Atina dukalığını aldı",
+   "t": "1455-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_epir.js",
+   "sira": 0,
+   "kim": "Selânik Kralı Bonifacio'nun Yunanistan'ı almak için güneye yürümesi",
+   "t": "1204-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_epir.js",
+   "sira": 1,
+   "kim": "Bonifacio kuvvetlerinin Serez'i kuşatıp yağmalaması",
+   "t": "1204-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_epir.js",
+   "sira": 2,
+   "kim": "Venedik'in Draç'ı alıp bir dukalık kurması",
+   "t": "1205-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_epir.js",
+   "sira": 3,
+   "kim": "Epir hâkimi I. Mikail'in Tesalya'ya saldırıp Larissa'yı alması",
+   "t": "1212-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_epir.js",
+   "sira": 4,
+   "kim": "I. Mikail'in Draç'ı Venediklilerden alması",
+   "t": "1212-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_epir.js",
+   "sira": 5,
+   "kim": "Epir devletinin kurucusu I. Mikail'in öldürülmesi",
+   "t": "1214-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_epir.js",
+   "sira": 6,
+   "kim": "Theodoros'un Latin İmparatoru Pierre de Courtenay'yi esir alması",
+   "t": "1217-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_epir.js",
+   "sira": 7,
+   "kim": "Son Latin Selânik kralı Demetrios'un İtalya'da ölmesi",
+   "t": "1227-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_epir.js",
+   "sira": 8,
+   "kim": "Klokotnitsa sonrasında Manuel Dukas'ın Selânik'te yönetimi alması",
+   "t": "1230-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_epir.js",
+   "sira": 9,
+   "kim": "Manuel'in ölümü ve II. Mikail'in Tesalya'yı devralması",
+   "t": "1241-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_epir.js",
+   "sira": 10,
+   "kim": "Selânik'te İoannis'in ölümü ve kardeşi Demetrios'un yerine geçmesi",
+   "t": "1243-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_epir.js",
+   "sira": 11,
+   "kim": "II. Mikail'in İznik'e karşı yeniden savaşa girişmesi",
+   "t": "1251-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_epir.js",
+   "sira": 12,
+   "kim": "II. Mikail'in Draç'ı İznik'e bırakmak zorunda kalması",
+   "t": "1256-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_epir.js",
+   "sira": 13,
+   "kim": "Sicilya Kralı Manfred'in Draç, Berat ve Avlonya'yı alması",
+   "t": "1257-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_epir.js",
+   "sira": 14,
+   "kim": "II. Mikail'in kızı Helena'nın Trani'de Manfred ile evlenmesi",
+   "t": "1259-06-02",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_epir.js",
+   "sira": 15,
+   "kim": "Nikeforos'un İznik komutanı Strategopoulos'u yenip esir alması",
+   "t": "1260-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_epir.js",
+   "sira": 16,
+   "kim": "Anjou'lu Charles adamlarının Korfu'yu teslim alması",
+   "t": "1267-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_epir.js",
+   "sira": 17,
+   "kim": "II. Mikail'in ölümü ve Epir topraklarının oğulları arasında bölünmesi",
+   "t": "1271-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_epir.js",
+   "sira": 18,
+   "kim": "I. Nikeforos'un kıyı yerlerini Anjou'lu Charles'a bırakması",
+   "t": "1279-04-10",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_epir.js",
+   "sira": 19,
+   "kim": "Epir'in Ahaya ile ittifak kurup Yanya'yı kuşatan imparatorluk ordusuna yürümesi",
+   "t": "1292-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_epir.js",
+   "sira": 20,
+   "kim": "Epir prensesi Thamar'ın Taranto'lu Filippo ile evlenmesi ve İnebahtı'nın çeyiz verilmesi",
+   "t": "1294-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_epir.js",
+   "sira": 21,
+   "kim": "Epir despotu I. Nikeforos'un ölümü",
+   "t": "1296-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_epir.js",
+   "sira": 22,
+   "kim": "Despot Thomas'ın yeğeni Nicola Orsini tarafından öldürülmesi",
+   "t": "1318-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_epir.js",
+   "sira": 23,
+   "kim": "Nicola Orsini'nin kardeşi II. İoannis tarafından öldürülmesi",
+   "t": "1323-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_epir.js",
+   "sira": 24,
+   "kim": "Bizans'ın Epir'i ilhak etmesi",
+   "t": "1340-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_epir.js",
+   "sira": 25,
+   "kim": "II. Nikeforos'un Epir'i yeniden ele geçirmesi",
+   "t": "1356-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_epir.js",
+   "sira": 26,
+   "kim": "II. Nikeforos'un Akheloos yakınında Arnavutlara karşı savaşta ölmesi",
+   "t": "1358-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_epir.js",
+   "sira": 27,
+   "kim": "Parçalanmış Epir'in yeniden birleştirilmesi",
+   "t": "1416-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_iznik.js",
+   "sira": 0,
+   "kim": "Theodoros Laskaris'in Latinlere karşı Bulgar Çarı Kaloyan'dan yardım istemesi",
+   "t": "1207-02-04",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_iznik.js",
+   "sira": 1,
+   "kim": "Mikhail Autoreianos'un İznik'te patrik seçilmesi",
+   "t": "1208-03-20",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_iznik.js",
+   "sira": 2,
+   "kim": "İmparator Henri'nin Latin İstanbul'un düşmanlarını bildiren mektubu",
+   "t": "1212-01-13",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_iznik.js",
+   "sira": 3,
+   "kim": "İznik ile İstanbul'daki Venedik podestàsı arasında antlaşma",
+   "t": "1219-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_iznik.js",
+   "sira": 4,
+   "kim": "Latin İmparatoru Robert'in Pegai ve Bithynia'nın büyük bölümünü İznik'e bırakması",
+   "t": "1225-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_iznik.js",
+   "sira": 5,
+   "kim": "Brienne'li Jean'ın İstanbul'da ortak Latin imparatoru olarak taç giymesi",
+   "t": "1231-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_iznik.js",
+   "sira": 6,
+   "kim": "İznik donanmasının Rodos'ta Leon Gabalas'ı boyun eğdirememesi",
+   "t": "1233-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_iznik.js",
+   "sira": 7,
+   "kim": "Papalık temsilcileriyle İznik ve Nymphaion'da kilise birliği görüşmeleri",
+   "t": "1234-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_iznik.js",
+   "sira": 8,
+   "kim": "Rodos hâkimi Gabalas'ın Vatatzis'e karşı Venedik ile ittifakı",
+   "t": "1234-04-11",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_iznik.js",
+   "sira": 9,
+   "kim": "İznik-Bulgar ittifakı: Theodoros Laskaris ile Asen'in kızı Helena'nın Lampsakos'ta evlenmesi",
+   "t": "1235-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_iznik.js",
+   "sira": 10,
+   "kim": "II. İvan Asen'in ittifakı bozup Latinlerle birlikte Tzurulos'u kuşatması",
+   "t": "1236-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_iznik.js",
+   "sira": 11,
+   "kim": "İmparator Brienne'li Jean'ın ölümü",
+   "t": "1237-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_iznik.js",
+   "sira": 12,
+   "kim": "İznik ile İstanbul Latinleri arasında iki yıllık ateşkes",
+   "t": "1241-06-24",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_iznik.js",
+   "sira": 13,
+   "kim": "III. İoannis Vatatzis'in II. Friedrich'in kızı Constance (Anna) ile evlenmesi",
+   "t": "1244-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_iznik.js",
+   "sira": 14,
+   "kim": "Papa IV. Innocentius'un İznik-Friedrich evlilik bağını kınaması",
+   "t": "1245-07-17",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_iznik.js",
+   "sira": 15,
+   "kim": "Melnik'in İznik İmparatoru'na teslim olması",
+   "t": "1246-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_iznik.js",
+   "sira": 16,
+   "kim": "Vatatzis'in Tzurulos ve Bizya'yı Latinlerden alması",
+   "t": "1247-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_iznik.js",
+   "sira": 17,
+   "kim": "Rodos'un İznik denetimine girmesi",
+   "t": "1250-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_iznik.js",
+   "sira": 18,
+   "kim": "Epir hâkimi II. Mikhail'in isyandan sonra İznik'le barış araması",
+   "t": "1252-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_iznik.js",
+   "sira": 19,
+   "kim": "Regina'da İznik-Bulgar barışı: Tzepaina İznik'e bırakıldı",
+   "t": "1256-08-06",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_iznik.js",
+   "sira": 20,
+   "kim": "II. Theodoros Laskaris'in ölümü; küçük yaştaki IV. İoannis'in tahta kalması",
+   "t": "1258-08-16",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_iznik.js",
+   "sira": 21,
+   "kim": "Naip Muzalon'un öldürülmesi ve Mikhail Palaiologos'un yükselişi",
+   "t": "1258-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_iznik.js",
+   "sira": 22,
+   "kim": "Akropolites'in Tırnova'ya elçi gönderilmesi",
+   "t": "1260-12-25",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_iznik.js",
+   "sira": 23,
+   "kim": "VIII. Mikhail'in IV. İoannis Laskaris'in gözlerine mil çektirmesi",
+   "t": "1261-12-25",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_mora.js",
+   "sira": 0,
+   "kim": "Despot Manuel Kantakuzenos öldü, yerine kardeşi Matthaios geçti",
+   "t": "1380-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_mora.js",
+   "sira": 1,
+   "kim": "Mistra arhontları Navarralılarla birlikte despota karşı ayaklandı",
+   "t": "1380-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_mora.js",
+   "sira": 2,
+   "kim": "Yıldırım Bayezid ile Rum prenslerinin arası açıldı",
+   "t": "1394-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_mora.js",
+   "sira": 3,
+   "kim": "Menekşe (Monemvasia) Türklerin eline geçti ve Rumlarca geri alındı",
+   "t": "1394-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_mora.js",
+   "sira": 4,
+   "kim": "I. Theodoros Gördüs'ü kuşattı; Carlo Tocco Türk yardımıyla onu püskürttü",
+   "t": "1395-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_mora.js",
+   "sira": 5,
+   "kim": "Bayezid'in kuvvetleri Hexamilion'u aşıp Argos'u aldı",
+   "t": "1397-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_mora.js",
+   "sira": 6,
+   "kim": "Rodos Şövalyeleri Mora'nın savunmasına ortak oldu",
+   "t": "1397-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_mora.js",
+   "sira": 7,
+   "kim": "Despot Theodoros Gördüs'te metropolitliği yeniden kurdu",
+   "t": "1397-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_mora.js",
+   "sira": 8,
+   "kim": "Osmanlı-Rum barışı: Mora yirmi yıllık bir soluk aldı",
+   "t": "1402-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_mora.js",
+   "sira": 9,
+   "kim": "I. Theodoros'un yerine yeğeni II. Theodoros despot oldu",
+   "t": "1407-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_mora.js",
+   "sira": 10,
+   "kim": "VIII. Ioannes Glarentza'yı ele geçirdi",
+   "t": "1427-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_mora.js",
+   "sira": 11,
+   "kim": "Turahan Bey Gördüs Berzahı'ndaki surları yıktı",
+   "t": "1431-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_mora.js",
+   "sira": 12,
+   "kim": "Son Ahaya prensi Centurione Zaccaria öldü",
+   "t": "1432-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_mora.js",
+   "sira": 13,
+   "kim": "Konstantinos Mistra despotu oldu; Theodoros Silivri'ye çekildi",
+   "t": "1443-10-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_mora.js",
+   "sira": 14,
+   "kim": "Konstantinos Berzah'ın kuzeyine yürüdü; Atina dükü haraca bağlandı",
+   "t": "1444-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_mora.js",
+   "sira": 15,
+   "kim": "Aragon Kralı Alfonso, Konstantinos'tan Atina ve Neopatras dukalıklarını istedi",
+   "t": "1444-11-27",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_mora.js",
+   "sira": 16,
+   "kim": "II. Murad Balyabadra kasabasını aldı, iç kale direndi",
+   "t": "1446-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_mora.js",
+   "sira": 17,
+   "kim": "Eski Mora despotu II. Theodoros öldü",
+   "t": "1448-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_mora.js",
+   "sira": 18,
+   "kim": "Mora iki despot arasında paylaşıldı: Mistra Dimitrios'a düştü",
+   "t": "1449-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_mora.js",
+   "sira": 19,
+   "kim": "Turahan Bey'in akını İstanbul'a Mora'dan gidecek yardımın yolunu kesti",
+   "t": "1452-12-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_mora.js",
+   "sira": 20,
+   "kim": "Arnavut isyanı Turahanoğlu Ömer Bey'in yardımıyla bastırıldı",
+   "t": "1453-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_mora.js",
+   "sira": 21,
+   "kim": "Despot Thomas Osmanlı'ya haraç ödemeyi reddetti",
+   "t": "1457-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_mora.js",
+   "sira": 22,
+   "kim": "Muhli kalesi susuzluk yüzünden Osmanlı'ya teslim oldu",
+   "t": "1458-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_mora.js",
+   "sira": 23,
+   "kim": "Dimitrios Menekşe'ye sığındı; sultan kaleye saldırmadı",
+   "t": "1458-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_mora.js",
+   "sira": 24,
+   "kim": "Kardeş kavgası: Thomas Londari'de Dimitrios'un çağırdığı Türklere yenildi",
+   "t": "1459-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_mora.js",
+   "sira": 25,
+   "kim": "Menekşe teslim olmayı reddedip Osmanlı idaresi dışında kaldı",
+   "t": "1460-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_mora.js",
+   "sira": 26,
+   "kim": "II. Mehmed Mora'dan ayrılırken yarımadaya askerî vali bıraktı",
+   "t": "1460-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "devlet-omur-disi",
+   "dosya": "kronoloji_roma_r5_mora.js",
+   "sira": 27,
+   "kim": "Sürgündeki Despot Thomas Palaiologos İtalya'da öldü",
+   "t": "1465-01-01",
+   "mesaj": "mora-despotlugu 1349-01-01..1460-05-30 ama t=1465-01-01"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_mora.js",
+   "sira": 27,
+   "kim": "Sürgündeki Despot Thomas Palaiologos İtalya'da öldü",
+   "t": "1465-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_trabzon.js",
+   "sira": 0,
+   "kim": "David Komnenos'un batıya yayılışı İznik ordusu karşısında durdu",
+   "t": "1206-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_trabzon.js",
+   "sira": 1,
+   "kim": "Devletin kurucu ortağı David Komnenos öldü",
+   "t": "1212-12-13",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_trabzon.js",
+   "sira": 2,
+   "kim": "I. Aleksios öldü, damadı I. Andronikos Gidos tahta çıktı",
+   "t": "1222-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_trabzon.js",
+   "sira": 3,
+   "kim": "Trabzon metropolitliği İznik'teki patriği tanıdı; kilise ayrılığı sona erdi",
+   "t": "1260-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_trabzon.js",
+   "sira": 4,
+   "kim": "İmparator Georgios soylularca Moğollara teslim edildi; II. Ioannes tahta geçti",
+   "t": "1280-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_trabzon.js",
+   "sira": 5,
+   "kim": "Eski imparator Georgios tahtı geri almaya kalkıştı, kardeşine esir düştü",
+   "t": "1284-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_trabzon.js",
+   "sira": 6,
+   "kim": "II. Aleksios Giresun önünde Türkmenleri yendi",
+   "t": "1301-09-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_trabzon.js",
+   "sira": 7,
+   "kim": "II. Aleksios Cenevizlilerle barış yapmak zorunda kaldı",
+   "t": "1314-10-26",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_trabzon.js",
+   "sira": 8,
+   "kim": "II. Aleksios öldü, III. Andronikos tahta çıktı",
+   "t": "1330-05-03",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_trabzon.js",
+   "sira": 9,
+   "kim": "III. Andronikos öldü, II. Manuel tahta çıktı",
+   "t": "1332-01-08",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_trabzon.js",
+   "sira": 10,
+   "kim": "Basileios, yeğeni II. Manuel'i devirip tahtı aldı",
+   "t": "1332-09-22",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_trabzon.js",
+   "sira": 11,
+   "kim": "Basileios öldü, eşi Eirene Palaiologina yönetimi aldı; iç savaş dönemi başladı",
+   "t": "1340-04-06",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_trabzon.js",
+   "sira": 12,
+   "kim": "Türkmen ordusu Trabzon'a saldırdı, imparatorluk kuvvetleri şehri koruyamadı",
+   "t": "1341-07-04",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_trabzon.js",
+   "sira": 13,
+   "kim": "Anna Anakhoutlou Laz birlikleriyle Trabzon'a girip tahta çıktı",
+   "t": "1341-07-17",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_trabzon.js",
+   "sira": 14,
+   "kim": "III. Aleksios'un kız kardeşi Maria, Akkoyunlu Kutlu Bey'le evlenmek üzere yola çıktı",
+   "t": "1352-08-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_trabzon.js",
+   "sira": 15,
+   "kim": "III. Aleksios isyancı Niketas Skholarios'tan Giresun'u geri aldı",
+   "t": "1355-05-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_trabzon.js",
+   "sira": 16,
+   "kim": "Hacı Emîr Maçka yöresine akın etti",
+   "t": "1357-11-11",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_trabzon.js",
+   "sira": 17,
+   "kim": "İmparatorun kız kardeşi Theodora Hacı Emîr'le evlendirildi",
+   "t": "1358-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_trabzon.js",
+   "sira": 18,
+   "kim": "Eudokia Komnene Tâceddin Bey'le evlendi; Limnia yöresi damada bırakıldı",
+   "t": "1379-10-08",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_trabzon.js",
+   "sira": 19,
+   "kim": "III. Aleksios Çepniler üzerine karadan ve denizden sefer yaptı",
+   "t": "1380-02-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_trabzon.js",
+   "sira": 20,
+   "kim": "III. Aleksios öldü, III. Manuel tahta çıktı",
+   "t": "1390-03-20",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_trabzon.js",
+   "sira": 21,
+   "kim": "IV. Aleksios Cenova'ya tazminat ödemeyi kabul etti",
+   "t": "1418-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_trabzon.js",
+   "sira": 22,
+   "kim": "IV. Aleksios öldürüldü, oğlu IV. Ioannes tahta çıktı",
+   "t": "1429-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_trabzon.js",
+   "sira": 23,
+   "kim": "Şeyh Cüneyd Trabzon surlarına dayandı, şehri alamadı",
+   "t": "1456-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_trabzon.js",
+   "sira": 24,
+   "kim": "IV. Ioannes Osmanlı'ya yıllık haraç vermeyi kabul etti",
+   "t": "1456-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "kimlik-yok",
+   "dosya": "kronoloji_roma_r5_trabzon.js",
+   "sira": 25,
+   "kim": "IV. Ioannes öldü; David, küçük yeğeninin yerine tahta geçti",
+   "t": "1458-01-01",
+   "mesaj": "kimlik alanı yok (birleştirmede atanacak)"
+  },
+  {
+   "tur": "devlet-omur-disi",
+   "dosya": "kronoloji_roma_savas_r1r2.js",
+   "sira": 1,
+   "kim": "Pollentia: Stilicho Alarik'in Vizigotlarını yendi",
+   "t": "0402-01-01",
+   "mesaj": "vizigot 0418-01-01..0719-01-01 ama t=0402-01-01"
+  },
+  {
+   "tur": "devlet-omur-disi",
+   "dosya": "savaslar_roma_r1b.js",
+   "sira": 25,
+   "kim": "Kudüs kuşatması (Titus) - Birinci Yahudi İsyanı",
+   "t": "0070-01-01",
+   "mesaj": "yahuda -0929-01-01..-0585-01-01 ama t=0070-01-01"
+  },
+  {
+   "tur": "devlet-omur-disi",
+   "dosya": "savaslar_roma_r1b.js",
+   "sira": 26,
+   "kim": "Masada kuşatması",
+   "t": "0073-01-01",
+   "mesaj": "yahuda -0929-01-01..-0585-01-01 ama t=0073-01-01"
+  },
+  {
+   "tur": "devlet-omur-disi",
+   "dosya": "savaslar_roma_r1b.js",
+   "sira": 30,
+   "kim": "Bar Kohba isyanı (Hadrianus)",
+   "t": "0132-01-01",
+   "mesaj": "yahuda -0929-01-01..-0585-01-01 ama t=0132-01-01"
+  },
+  {
+   "tur": "sema-eksik-alan",
+   "dosya": "savaslar_roma_r2b.js",
+   "sira": 0,
+   "kim": "Margus (Carinus - Diocletianus)",
+   "t": "0285-01-01",
+   "mesaj": "sonuc"
+  },
+  {
+   "tur": "sema-eksik-alan",
+   "dosya": "savaslar_roma_r2b.js",
+   "sira": 1,
+   "kim": "Milvius Köprüsü (Maxentius - I. Konstantin)",
+   "t": "0312-10-28",
+   "mesaj": "sonuc"
+  },
+  {
+   "tur": "sema-eksik-alan",
+   "dosya": "savaslar_roma_r2b.js",
+   "sira": 2,
+   "kim": "Cibalae (I. Konstantin - Licinius)",
+   "t": "0316-10-08",
+   "mesaj": "sonuc"
+  },
+  {
+   "tur": "sema-eksik-alan",
+   "dosya": "savaslar_roma_r2b.js",
+   "sira": 3,
+   "kim": "Adrianopolis 324 (I. Konstantin - Licinius)",
+   "t": "0324-07-03",
+   "mesaj": "sonuc"
+  },
+  {
+   "tur": "sema-eksik-alan",
+   "dosya": "savaslar_roma_r2b.js",
+   "sira": 4,
+   "kim": "Chrysopolis (Üsküdar) (I. Konstantin - Licinius)",
+   "t": "0324-09-18",
+   "mesaj": "sonuc"
+  },
+  {
+   "tur": "sema-eksik-alan",
+   "dosya": "savaslar_roma_r2b.js",
+   "sira": 5,
+   "kim": "Mursa (II. Constantius - Magnentius)",
+   "t": "0351-09-28",
+   "mesaj": "sonuc"
+  },
+  {
+   "tur": "sema-eksik-alan",
+   "dosya": "savaslar_roma_r2b.js",
+   "sira": 6,
+   "kim": "Argentoratum (Strasbourg) (Iulianus - Alamanlar)",
+   "t": "0357-01-01",
+   "mesaj": "sonuc"
+  },
+  {
+   "tur": "sema-eksik-alan",
+   "dosya": "savaslar_roma_r2b.js",
+   "sira": 7,
+   "kim": "Samarra (Iulianus'un Sâsânî seferi, Julian'ın ölümü)",
+   "t": "0363-06-26",
+   "mesaj": "sonuc"
+  },
+  {
+   "tur": "sema-eksik-alan",
+   "dosya": "savaslar_roma_r2b.js",
+   "sira": 8,
+   "kim": "Adrianopolis (Valens - Gotlar)",
+   "t": "0378-08-09",
+   "mesaj": "sonuc"
+  },
+  {
+   "tur": "devlet-omur-disi",
+   "dosya": "savaslar_roma_r2b.js",
+   "sira": 8,
+   "kim": "Adrianopolis (Valens - Gotlar)",
+   "t": "0378-08-09",
+   "mesaj": "vizigot 0418-01-01..0719-01-01 ama t=0378-08-09"
+  },
+  {
+   "tur": "sema-eksik-alan",
+   "dosya": "savaslar_roma_r2b.js",
+   "sira": 9,
+   "kim": "Frigidus (Theodosius - Eugenius / Arbogast)",
+   "t": "0394-09-06",
+   "mesaj": "sonuc"
+  },
+  {
+   "tur": "sema-eksik-alan",
+   "dosya": "savaslar_roma_r2b.js",
+   "sira": 10,
+   "kim": "Pollentia (Stilicho - Alarik)",
+   "t": "0402-04-06",
+   "mesaj": "sonuc"
+  },
+  {
+   "tur": "devlet-omur-disi",
+   "dosya": "savaslar_roma_r2b.js",
+   "sira": 10,
+   "kim": "Pollentia (Stilicho - Alarik)",
+   "t": "0402-04-06",
+   "mesaj": "vizigot 0418-01-01..0719-01-01 ama t=0402-04-06"
+  },
+  {
+   "tur": "sema-eksik-alan",
+   "dosya": "savaslar_roma_r2b.js",
+   "sira": 11,
+   "kim": "Verona (Stilicho - Alarik)",
+   "t": "0403-01-01",
+   "mesaj": "sonuc"
+  },
+  {
+   "tur": "devlet-omur-disi",
+   "dosya": "savaslar_roma_r2b.js",
+   "sira": 11,
+   "kim": "Verona (Stilicho - Alarik)",
+   "t": "0403-01-01",
+   "mesaj": "vizigot 0418-01-01..0719-01-01 ama t=0403-01-01"
+  },
+  {
+   "tur": "sema-eksik-alan",
+   "dosya": "savaslar_roma_r2b.js",
+   "sira": 12,
+   "kim": "Faesulae (Radagaisus'un yenilgisi)",
+   "t": "0406-01-01",
+   "mesaj": "sonuc"
+  },
+  {
+   "tur": "sema-eksik-alan",
+   "dosya": "savaslar_roma_r2b.js",
+   "sira": 13,
+   "kim": "Roma'nın Alarik tarafından alınışı (410)",
+   "t": "0410-08-24",
+   "mesaj": "sonuc"
+  },
+  {
+   "tur": "devlet-omur-disi",
+   "dosya": "savaslar_roma_r2b.js",
+   "sira": 13,
+   "kim": "Roma'nın Alarik tarafından alınışı (410)",
+   "t": "0410-08-24",
+   "mesaj": "vizigot 0418-01-01..0719-01-01 ama t=0410-08-24"
+  },
+  {
+   "tur": "sema-eksik-alan",
+   "dosya": "savaslar_roma_r2b.js",
+   "sira": 14,
+   "kim": "Kartaca'nın Vandallar'ca alınışı (439)",
+   "t": "0439-10-19",
+   "mesaj": "sonuc"
+  },
+  {
+   "tur": "sema-eksik-alan",
+   "dosya": "savaslar_roma_r2b.js",
+   "sira": 15,
+   "kim": "Katalaunum Ovaları (Aetius - Attila)",
+   "t": "0451-01-01",
+   "mesaj": "sonuc"
+  },
+  {
+   "tur": "sema-eksik-alan",
+   "dosya": "savaslar_roma_r2b.js",
+   "sira": 16,
+   "kim": "Aquileia kuşatması (Attila)",
+   "t": "0452-01-01",
+   "mesaj": "sonuc"
+  },
+  {
+   "tur": "sema-eksik-alan",
+   "dosya": "savaslar_roma_r2b.js",
+   "sira": 17,
+   "kim": "Vandalların Roma'yı yağması (455)",
+   "t": "0455-06-02",
+   "mesaj": "sonuc"
+  },
+  {
+   "tur": "sema-eksik-alan",
+   "dosya": "savaslar_roma_r2b.js",
+   "sira": 18,
+   "kim": "Cap Bon (Vandal-Doğu Roma donanma harekâtı)",
+   "t": "0468-01-01",
+   "mesaj": "sonuc"
+  },
+  {
+   "tur": "sema-eksik-alan",
+   "dosya": "savaslar_roma_r2b.js",
+   "sira": 19,
+   "kim": "Piacenza (Orestes'in yenilgisi ve ölümü, Odoakar)",
+   "t": "0476-08-28",
+   "mesaj": "sonuc"
+  },
+  {
+   "tur": "kron-anada-benzeri",
+   "dosya": "kronoloji_bizans_r3a.js",
+   "sira": 30,
+   "kim": "Romalılar Ravenna'ya girdi",
+   "t": "0540-01-01",
+   "mesaj": "kronoloji_sinir_once1281_zincir_bati.js m-001712 0540-05-01 Belisarios Ravenna'ya girdi; Vitiges teslim oldu: Ravenna Bizans'a geç"
+  },
+  {
+   "tur": "kron-anada-benzeri",
+   "dosya": "kronoloji_bizans_r3b.js",
+   "sira": 24,
+   "kim": "II. Mikhail öldü, Theophilos tahta çıktı",
+   "t": "0829-10-01",
+   "mesaj": "kronoloji_cok_dogu_500_1281.js m-002957 0830-01-01 Balhae Kralı Dae Inseon öldü; torunu Dae Ijin tahta çıktı (Balhae'nin "
+  },
+  {
+   "tur": "kron-anada-benzeri",
+   "dosya": "kronoloji_bizans_r4a.js",
+   "sira": 1,
+   "kim": "I. Aleksios Komnenos öldü; oğlu II. Ioannes tahta çıktı",
+   "t": "1118-08-15",
+   "mesaj": "olaylar_ortacag_bizans_balkan.js m-005330 1118-08-16 II. Ioannes Komnenos taç giydi"
+  },
+  {
+   "tur": "kron-anada-benzeri",
+   "dosya": "kronoloji_bizans_r4a.js",
+   "sira": 8,
+   "kim": "IV. Haçlı Seferi donanması İstanbul önüne geldi",
+   "t": "1203-06-24",
+   "mesaj": "kronoloji_atina_dukaligi.js m-006421 1204-04-13 IV. Haçlı Seferi'nin İstanbul'u alması"
+  },
+  {
+   "tur": "kron-anada-benzeri",
+   "dosya": "kronoloji_bizans_r4a.js",
+   "sira": 8,
+   "kim": "IV. Haçlı Seferi donanması İstanbul önüne geldi",
+   "t": "1203-06-24",
+   "mesaj": "olaylar_ortacag_bizans_balkan.js m-006426 1204-04-13 Dördüncü Haçlı Seferi İstanbul’u zaptetti"
+  },
+  {
+   "tur": "kron-anada-benzeri",
+   "dosya": "kronoloji_roma_r5_trabzon.js",
+   "sira": 8,
+   "kim": "II. Aleksios öldü, III. Andronikos tahta çıktı",
+   "t": "1330-05-03",
+   "mesaj": "kronoloji_iran_ardillari.js m-008188 1331-01-01 Melik Hâfız öldü — Muizzüddin Hüseyin tahta çıktı"
+  },
+  {
+   "tur": "kron-anada-benzeri",
+   "dosya": "kronoloji_roma_r5_trabzon.js",
+   "sira": 9,
+   "kim": "III. Andronikos öldü, II. Manuel tahta çıktı",
+   "t": "1332-01-08",
+   "mesaj": "kronoloji_iran_ardillari.js m-008188 1331-01-01 Melik Hâfız öldü — Muizzüddin Hüseyin tahta çıktı"
+  },
+  {
+   "tur": "kron-anada-benzeri",
+   "dosya": "kronoloji_roma_r5_trabzon.js",
+   "sira": 11,
+   "kim": "Basileios öldü, eşi Eirene Palaiologina yönetimi aldı; iç savaş dönemi başladı",
+   "t": "1340-04-06",
+   "mesaj": "kronoloji_bizans.js m-008324 1341-06-15 III. Andronikos öldü — ikinci iç savaş başladı"
+  },
+  {
+   "tur": "kron-anada-benzeri",
+   "dosya": "kronoloji_roma_r5_trabzon.js",
+   "sira": 24,
+   "kim": "IV. Ioannes Osmanlı'ya yıllık haraç vermeyi kabul etti",
+   "t": "1456-01-01",
+   "mesaj": "kronoloji_cok_romanya.js m-009762 1455-09-01 Petru Aron Osmanlılara yıllık haraç vermeyi kabul etti"
+  }
+ ]
+}

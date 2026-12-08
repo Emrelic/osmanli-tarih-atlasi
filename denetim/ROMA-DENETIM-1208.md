@@ -155,3 +155,58 @@ Ayrıntı: `gorsel_R5.md`.
 - **ÖLÇÜLEMEDİ:** Commons API'nin beyan ettiği lisans kayıttaki jetonla karşılaştırılamadı. Tek toplu
   istek HTTP 429 (Too Many Requests) aldı; kural gereği yeniden denenmedi, aşılmadı. Lisans jetonları
   bu yüzden kaydın kendi beyanıdır, Commons'la doğrulanmadı. Saatler sonra bir kez yeniden koşturulabilir.
+## Parti 6 — yeni Roma partileri: kişi kartı, ek okuma, görsel, mekanik tekrar
+Anlık kopya: `py arac/roma_cek.py` (31 dosya). Dal/commit bilgisi `mekanik_2.json` → `surum`.
+Görsel kuralı: Emre'nin 08.12 kararı (MACAIR 8.5 aktardı) → PD, CC0, CC BY ve CC BY-SA kabul.
+
+**Mekanik tekrar (489 kayıt):**
+- Parti 1'in bulguları kapandı: parçalar arası mükerrer 0, 3 haneli tarih 0. İznik, Malatya,
+  Kayseri, Süleyman Şah ve Mısır 619 mükerrerleri de kapandı.
+- Kalanlar:
+  - r2a'da künyede olmayan 4 devlet id'si: `Vizigotlar`, `hun`, `Vandallar`, `italya-krallik`.
+    `ostrogot` düzeltilmiş.
+  - **Yeni mükerrer:** r3a#30 "Romalılar Ravenna'ya girdi" `0540-01-01` ↔ ana veri m-001712
+    `0540-05-01` "Belisarios Ravenna'ya girdi". Aynı olay, iki farklı gün.
+  - r4a#1 (1118-08-15 Aleksios öldü) ↔ m-005330 (1118-08-16 Ioannes taç giydi): ayrı olaylar, bağlı. Mükerrer değil.
+
+**Kişi kartları** (`ornek_kisi_2.md`, 21 kart):
+- Son teyit turu r3/r3b için doğru. Açılabilen Bury 1889/1912/1923, CMH II, Finlay ve TDV
+  alıntılarının hepsi birebir tuttu. Uydurma şüphesi 0, yasak kaynak 0.
+- Sorunlar:
+  - Zoe: kart "Finlay gün vermez" diyor, oysa Finlay 21 Kasım 1028 yazıyor. Bu 11/12 Kasım'la çelişiyor; beyan eksik.
+  - I. Geoffroi `t` 1218: Treccani 1929'a dayanıyor; Sampsonis 2011 (REB 69) 1228/1231 diyor. Kart çelişkiyi beyan ediyor ama karar vermemiş.
+  - Trabzon I. Aleksios'un doğum yılı 1182 tek ve açılamayan kaynağa dayanıyor.
+- **"Çift teyit" bağımsız değil:** Nikephoros I (Bury + Mango-Scott), Manuel I (Choniates + CMH IV)
+  ve Iustinos I'in ölüm ayı (Bury + Theophanes) iki yayın ama tek birincil geleneğe dayanıyor.
+  Phokas ve Zenon'daki iki kaynak gerçekten ayrı.
+- **Ölçülemeyen:** CMH IV açılamadı. Bu yüzden r3/r4'teki şu günler doğrulanamadı: 886, 912, 969,
+  1025, 1118, 1180, 1259, 1282, 1391. De Imperatoribus Romanis Cloudflare duvarında kaldı, aşılmadı.
+
+**Ek okuma** (`ornek_ekokuma.md`, 16 kart):
+- Sonuç: sağlam 7, küçük düzeltme 5, kaynak zayıf 2, açılamadı 2. Ciddi sorun ve yanlış iddia 0.
+- Küçük düzeltmeler:
+  - Pön kartında Zama `-0201`; Zama MÖ 202'dir, astronomik yılı `-0201` olur. Etiketin MÖ mü astronomik mi olduğu karışık; kontrol edilmeli.
+  - 1204 kartı yalnız 1203-06-24'e bağlı; Nisan 1204'teki düşüşe bağ yok.
+  - 476 kartının 476'da bağlı olayı yok.
+  - Trabzon kartında `1280-01-01|Moğollara teslim` etiketi, metindeki 1243 ile uyuşmuyor.
+  - Batı Roma'nın çöküşü kartında `kesinlik:"kesin"` yazılı, ama içerik yorum ve tartışma taşıyor.
+- `roma-augustus-prinkipat` ve `roma-bati-cokus-476` yalnız Livius.org'a dayanıyor. Bir yorum
+  atlasın kendi kayıtlarına dayanıyor; bu "atlas referans değildir" kuralına aykırı.
+
+**Görsel** (`gorsel_gorsel_*.md`; Commons API ikinci denemede cevap verdi):
+- **R5** (35): Commons lisansı 35/35 kayıttaki jetonla uyuşuyor. Zorunlu alan, mükerrer ve olay
+  denetimleri temiz. 35 url uzak.
+- **gorsel_bizans** (9 kayıt, 11 görsel): **11 yerel görselin hiçbiri dalda yok** (`assets/gorseller/…`).
+  Dal yalnız `data/gorsel_bizans.js`'i taşıyor. Yayına böyle inerse 11 kırık resim çıkar.
+  Commons'ta 11/11 dosya var, lisanslar uyuşuyor. Olay günü 1025-12-01 kronolojide yok. Not: R3R4
+  dalı Theodosius surları kaydını "CC BY-SA şema dışı" diye çıkarmış; yeni kararla geri alınabilir.
+- **gorsel_madde_roma_r1r2** (11):
+  - 7 kayıtta `olay` alanı boş (Colosseum, Pantheon, Konstantinos başı…). Bu kayıtlar hiçbir maddeye bağlanmaz, sitede görünmez.
+  - Lisans jetonu biçimi uymuyor: 6 kayıtta `CC BY-SA 4.0` (`CC-BY-SA-4.0` olmalı), 2 kayıtta
+    serbest metin "Public domain (…)". Commons'la içerik olarak uyuşuyor; araçtaki "uyuşmaz 2" biçim farkından doğan yanlış alarm.
+  - 11 url uzak (`Special:FilePath`).
+
+**Arşiv/emeklilik (Emre'nin sözü):** bu oturumda oturum arşivleme aracı yok. `ListAgents`'ta
+makine sütunu olmadığı için LAB'e ait olduğu adından anlaşılan iki çevrimdışı oturum var: "LAB"
+[653f70] ve "lab asist" [94b5e0]. Arşivlemesi Emre ya da genel koordinatöre kalır. Bu oturumu
+(atlas-b3, LAB koordinatörü) iş bitince emekli etmek uygun; devir notu `koordinasyon/LAB.md`'de.
