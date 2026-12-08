@@ -124,3 +124,15 @@ Bu kümede yalnız 3 TDV sayfası doğrudan açıldı; Wolff, Longnon, Miller ve
 **Çözülemeyen (akademik kitap sayfası gerekir):** Atina 1456/1458 günü, Halmyros günü, Trabzon'un
 teslim günü, Latin ve Kefalonya maddeleri (Longnon, Lock, Miller). Bunlar Emre'ye değil, kütüphane
 erişimi olan bir tura kalır.
+## Parti 4 — TDV ham eşleme (künye kaynak önerilerinin birebir doğrulaması)
+C ve D partilerinde alıntılar WebFetch özetinden geliyordu. Aynı 93 madde için TDV sayfaları ayrıca
+ham indirildi: `py -I arac/tdv_ham_esle.py` (18 sayfa, istekler arası 4 sn, engel çıkmadı). Ham
+dosyalar depo dışında tutuldu. Cümleler kelimesi kelimesine `tdv_ham_esle.md`de.
+**Bu dosya C/D'deki alıntıların yerine geçer.**
+Mekanik karar sayıları: GÜN 5 · YIL 68 · ±1 YIL 12 · YOK 8 (93 madde).
+
+Ham metnin C/D'yi düzelttiği yerler:
+- Candar 1309: TDV "muhtemelen 1308 yılında ölmüş ve yerine oğlu Süleyman Bey geçmiştir" diyor. C'deki "1335 çelişkisi" zayıf; ±1 yıl.
+- Saruhan 1402-07-28 çelişkisi birebir doğrulandı. TDV: "Orhan Bey … 17 Ağustos 1402'de beyliğin başına geçti". Öneri: 1402-08-17.
+- Şah Abbas 1587-01-01 birebir doğrulandı. TDV: "tahta oturdu (Ekim 1587)". Gün yok, ay Ekim.
+- Kararlar mekaniktir. Veriye yazmadan önce "±1 YIL" ve "YOK" satırlarına insan gözü bakmalı.
