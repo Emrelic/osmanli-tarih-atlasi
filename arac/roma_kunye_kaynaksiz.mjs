@@ -5,13 +5,15 @@ import fs from "node:fs";
 import vm from "node:vm";
 const ji = process.argv.indexOf("--json");
 const w = {}; vm.runInNewContext(fs.readFileSync("data/devletler.js", "utf8"), { window: w });
+const ii = process.argv.indexOf("--id");  // --id <regex>: hedef devlet id süzgeci (verilmezse Bizans+1204 listesi)
+const IDRE = ii > 0 ? new RegExp(process.argv[ii + 1]) : null;
 const HEDEF = ["bizans", "latin-imparatorlugu", "iznik-imparatorlugu", "trabzon-rum", "epir-despotlugu",
   "mora-despotlugu", "atina-dukaligi", "ahaya-prinkepsligi", "selanik-kralligi", "selanik-imparatorlugu",
   "kefalonya-palatin", "naksa-dukaligi"];
 const AKADEMIK = /tdv|islamansiklopedisi|bury|ostrogorsky|treadgold|nicol|miller|cambridge|oxford|odb|angold|lock|setton|longnon|bon|zakythinos|bryer|kazhdan|belleten|ttk|persee|treccani|ehw|jstor|doi/i;
 const sonuc = [];
 for (const d of w.DEVLETLER) {
-  if (!HEDEF.includes(d.id)) continue;
+  if (IDRE ? !IDRE.test(d.id) : !HEDEF.includes(d.id)) continue;
   (d.kronoloji || []).forEach((m, i) => {
     const k = String(m.kaynak || "").trim();
     const sinif = !k ? "bos" : /vikipedi|wikipedia/i.test(k) && !AKADEMIK.test(k) ? "yalniz-vikipedi" : null;
