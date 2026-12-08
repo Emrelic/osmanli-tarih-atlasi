@@ -1,0 +1,103 @@
+# Çelişkiler — parça 1 (maddeler DEĞİŞTİRİLMEDİ)
+
+Tek kaynaklı çelişkiler hakemli karar için ikinci/üçüncü kaynak bekler.
+
+- **36** KRONOLOJI_BALKAN `1697-01-01` — Danilo I Petrović-Njegoš vladika seçildi — kalıtsal piskopos-prenslik başladı
+  - kaynak: TDV 'karadag' maddesi: II. Danilo (1852-1860) anılıyor, I. Danilo yok
+  - kaynağın günü: 
+  - not: Danilo I 1697 TDV'de yok; başka kaynak okunmadı. Durum: bulunamadı
+- **53** KRONOLOJI_BALKAN `1879-04-29` — Aleksandr Battenberg Bulgaristan Prensi seçildi
+  - kaynak: Cambridge Modern History vol. XII (The Latest Age), Cambridge UP 1910; archive.org in.ernet.dli.2015.529903, ch. XIV s.~405 ('Next day'); Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/bulgaria_(Enciclopedia-Italiana)/)
+  - kaynağın günü: CMoH: 29 Nisan 1879; Treccani: '16 febbraio' seçildi
+  - not: ÇELİŞKİ: atlas 1879-04-29 CMoH ile uyumlu; Treccani Enciclopedia Italiana Battenberg'in seçilişini '16 febbraio' (muhtemelen Jülyen/hata) verir, Treccani ile hizalanmıyor. Çözüm için üçüncü kaynak gerekir (TDV bulunamadı)
+- **56** KRONOLOJI_BALKAN `1888-10-01` — Sofya Yüksek Okulu kuruldu — Bulgaristan'ın ilk üniversitesi
+  - kaynak: Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/bulgaria_(Enciclopedia-Italiana)/)
+  - kaynağın günü: 1889 (üniversite kuruluşu, Treccani)
+  - not: ÇELİŞKİ: atlas 1888-10-01; Treccani 'Sofia'da 1889'da kurulan üniversite' der. Yüksek Okul/üniversite ayrımı olabilir; Sofya Yüksek Okulu açılış gününü gösteren ikinci kaynak okunmadı
+- **58** KRONOLOJI_BALKAN `1915-10-14` — Bulgaristan I. Dünya Savaşı'na Merkezi Devletler yanında girdi
+  - kaynak: Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/bulgaria_(Enciclopedia-Italiana)/)
+  - kaynağın günü: 6 Ekim ültimatom; 12 Ekim 1915 savaş ilanı; 14 Ekim taarruz başladı
+  - not: ÇELİŞKİ/ayrım: atlas 1915-10-14 'savaşa girdi'; Treccani savaş ilanını 12 Ekim, saldırıyı 14 Ekim verir
+- **77** KRONOLOJI_BIZANS `1317-01-01` — Bursa ablukası başladı — kuşatma değil, kuşatılmış şehir
+  - kaynak: TDV İslâm Ansiklopedisi 'Bursa' maddesi (islamansiklopedisi.org.tr/bursa)
+  - kaynağın günü: Kuşatma 1308'den sonra; on yıldan fazla abluka; teslim 6 Nisan 1326
+  - not: ÇELİŞKİ: atlas abluka başlangıcı 1317; TDV ablukayı 1308 kuşatmasından sonra başlatır (1326'dan on yıldan fazla önce)
+- **84** KRONOLOJI_CIN `1673-12-01` — Üç Senyörlük İsyanı (San Fan) başladı
+  - kaynak: Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/cina_(Enciclopedia-Italiana)/)
+  - kaynağın günü: 1674-1678 (Wu San-kuei isyanı)
+  - not: ÇELİŞKİ: atlas 1673-12-01; Treccani Enciclopedia Italiana isyanı 1674-1678 verir (Aralık 1673 başlangıcı kaynakta yok)
+- **129** KRONOLOJI_COK_ITALYA `1381-08-08` — Torino Barışı — Chioggia Savaşı'nın sona ermesi
+  - kaynak: archive.org tam metin arama (FTS), Browning, Guelphs and Ghibellines (1893) [id guelphsghibellin0000osca]
+  - kaynağın günü: Peace of Turin concluded on August 6, 1381
+  - not: 
+- **140** KRONOLOJI_COK_ITALYA `1512-06-01` — Massimiliano Sforza'nın dükalığa dönüşü
+  - kaynak: Treccani, DBI, Massimiliano Sforza, https://www.treccani.it/enciclopedia/massimiliano-sforza-duca-di-milano_(Dizionario-Biografico)/
+  - kaynağın günü: 20 giugno 1512 Ottaviano Sforza Milano'ya girdi (Massimiliano adına); Massimiliano kendisi 29 dic. 1512'de Milano'ya yürüdü
+  - not: atlas 1512-06-01; DBI'de 1 Haziran yok (13 Haziran Pavia, 20 Haziran Milano)
+- **141** KRONOLOJI_COK_ITALYA `1521-11-19` — İmparator-Papa ittifakının Fransızları Milano'dan çıkarması
+  - kaynak: Treccani, DBI, Francesco II Sforza, https://www.treccani.it/enciclopedia/francesco-ii-sforza-duca-di-milano_(Dizionario-Biografico)/
+  - kaynağın günü: 20 nov. 1521 Milano müttefik kuvvetlerce işgal
+  - not: atlas 1521-11-19; DBI 20 Kasım der (bir gün fark); ikinci kaynak okunmadı
+- **163** KRONOLOJI_COK_ITALYA `1537-01-06` — Cosimo I'in dük olması
+  - kaynak: Treccani, Dizionario Biografico degli Italiani (DBI), Cosimo I de' Medici, https://www.treccani.it/enciclopedia/cosimo-i-de-medici-duca-di-firenze-granduca-di-toscana_(Dizionario-Biografico)/
+  - kaynağın günü: 6 genn. 1537 Alessandro suikastı; 9 genn. 1537 Cosimo'nun seçilmesi/iktidarı
+  - not: atlas 1537-01-06 'dük olması'; DBI 6 Ocak'ı Alessandro'nun öldürülmesi, 9 Ocak'ı Cosimo'nun yetki alması olarak verir
+
+## 2. tur (kalan maddeler)
+
+- **29** KRONOLOJI_ANADOLU `1350-01-01` — Dicle üzerindeki köprüler ticaret yolunu güvence altına aldı
+  - kaynak: TDV 'Artuklular' (okundu): 'ticaret yollarının emniyeti bakımından daha çok köprülere önem verdikleri'; Hasankeyf Dicle Köprüsü, Malabadi, Devegeçidi
+  - kaynağın günü: 12.-13. yüzyıl (tek yıl yok)
+  - not: İçerik destekleniyor (Artuklu köprüleri ticaret yollarını güvenceye aldı) ama köprüler 12.-13. yy; 1350 tarihine dayanak yok, atlas yılı Artuklu döneminden (1102-1232) sonra. Madde yılı gözden geçirilmeli.
+- **32** KRONOLOJI_BALKAN `1482-06-01` — Stanko Crnojević İstanbul'a gönderildi, İslam'a girip İskender Bey oldu
+  - kaynak: Živković 1989 (tam metin, s. ~362): Staniša 'navodno' 1485'te Bayezid sarayına gönderildi, 'otišao sultanu u Carigrad ali na svoju ruku'; Pavlović 2003: Staniša (Skender) 1513'te sancak-bey; Mustafa Imamović, Historija Bošnjaka (1996): 'oko sedam godina u Istambulu'
+  - kaynağın günü: 1485 (Živković, 'navodno')
+  - not: Kaynaklar 1482-06 vermiyor: Živković 1485; Pavlović tarih vermez, sancak-bey 1513/1514. 'İskender Bey' adı ve İslam'a giriş doğrulandı, ama 1482-06 desteklenmedi. Atlas tarihi düzeltilmeli/belirsiz.
+- **40** KRONOLOJI_BALKAN `1876-07-18` — Vučji Do Savaşı — Osman ve Selim Paşa'nın esir düşmesi
+  - kaynak: Spiridon Gopčević, Crnogorsko-turski rat 1876-1878 (1963 neşri), archive.org/details/crnogorsko-turski-rat-1876-1878 (tam metin okundu)
+  - kaynağın günü: 1876-07-28 ('Vučji Do (28. jula 1876)')
+  - not: Gopčević savaş tablosu: 'Sekulari (20. jula), Vučji Do (28. jula 1876), Medun (28. jula 1876)'; 'zarobljeni Osman-paša' anılıyor (Selim paşa için ayrı gün yok). Atlas 18 Temmuz; kaynak 28 Temmuz (takvim belirtilmemiş, muhtemelen Gregoryen; 18 Jül ≠ 28 Greg). Gopčević zayıf/yan kaynak; hakemli üçüncü kaynakla teyit edilmeli.
+- **62** KRONOLOJI_BALKAN `1400-01-01` — Stećci mezar taşları geleneğinin altın çağı
+  - kaynak: (denendi) Šefik Bešlagić, Stećci: kultura i umjetnost (1979, FTS parçaları); Imamović Historija Bošnjaka
+  - kaynağın günü: -
+  - not: Stećci 12.-16. yy, doruk 14.-15. yy; '1400' tek-tarihli madde olarak kaynaklanamıyor (dönem betimi). Tek yıllık atlas tarihi dayanaksız.
+- **63** KRONOLOJI_BALKAN `1404-01-01` — Büyük Dük Hrvoje Vukčić Hrvatinić'in yükselişi — derebeylerin krallar üzerindeki gücü
+  - kaynak: (denendi) Imamović, Historija Bošnjaka; Vego, Naselja bosanske srednjevjekovne države (1957): Hrvoje 15-1-1404; Fine 1975 (Hrvoje)
+  - kaynağın günü: -
+  - not: Hrvoje'nin 1404 tarihli Missali ve belgeleri var; 'yükselişi 1404' olayı tek günlü kaynaklanmadı. Yükseliş ~1391-1404 arası süreç.
+- **64** KRONOLOJI_BALKAN `1430-01-01` — Ortodoks Sırp göçünün hızlanması — üç dinli bir krallık
+  - kaynak: (denendi) Noel Malcolm Bosnia: A Short History; FTS parçası bulunamadı
+  - kaynağın günü: -
+  - not: Ortodoks Sırp göçü 1430 tek tarihe bağlı kaynak bulunamadı.
+- **66** KRONOLOJI_BALKAN `1843-09-03` — Anayasa ayaklanması
+  - kaynak: Dakin 1972 (tam metin): 'The Revolution of 15 September 1843'; Lewis Sergeant, Greece in the Nineteenth Century (1897), archive.org/details/india.history.resource.87877: 'On the 15th of September, 1843, a bloodless revolution got rid of Bavarian absolutism'
+  - kaynağın günü: 1843-09-15 (Gregoryen)
+  - not: Atlas 3 Eylül = Jülyen; CLAUDE.md kuralına göre 1582 sonrası Gregoryen yazılır, Yunanistan'da Jülyen kullanıldığı için 3 Eylül (Jül) -> 15 Eylül (Greg) olmalı; kırılma ve madde 15 Eylül'e taşınmalı (iki günüyle ic_not).
+- **68** KRONOLOJI_BALKAN `1864-06-02` — İyon adalarının Yunanistan'a katılması
+  - kaynak: Dakin 1972 (tam metin): 'The treaty ceding the Ionian Islands to Greece was concluded by the three protecting powers with the government of Greece on 29 March 1864'
+  - kaynağın günü: 1864-03-29 (antlaşma)
+  - not: Fiilî katılma günü (atlas 2 Haziran 1864 = 21 Mayıs Jül) bu kaynakta yok; yalnız Londra antlaşması 29 Mart 1864 okundu. 2 Haziran teyitsiz.
+- **70** KRONOLOJI_BALKAN `1865-01-01` — 'Özgürlüğe İlahi'nin millî marş olarak kabulü
+  - kaynak: (denendi) Everyman Companion/ Reader's Encyclopedia: 'from which the Greek national anthem [is taken]' (yıl yok)
+  - kaynağın günü: -
+  - not: 1864/1865 millî marş kabulü yılı okunabilir akademik kaynakta bulunamadı.
+- **71** KRONOLOJI_BALKAN `1896-04-06` — İlk modern Olimpiyat Oyunları'nın Atina'da açılması
+  - kaynak: (denendi) FTS: 'The World Book 1962' 'April 6' ilgisiz parça; Haydn's Dictionary of Dates 'Revival of the Olympic games ... 6 April ... 1896' bozuk OCR
+  - kaynağın günü: -
+  - not: 6 Nisan 1896 (Greg; 25 Mart Jül) okunabilir temiz akademik kaynakta doğrulanamadı.
+- **78** KRONOLOJI_BIZANS `1347-01-01` — Kara Ölüm İstanbul'a ulaştı
+  - kaynak: Vasiliev, A. A., History of the Byzantine Empire 324-1453, Univ. of Wisconsin Press 1952 (archive.org/details/vasiliev-1952-hbe, djvu tam metin), s. ~625 "Genoa, the Black Death of 1348" bolumu
+  - kaynağın günü: 1348
+  - not: "the plague of 1348... spread from the pestiferous Genoese trade-galleys sailing from Tana and Kaffa all over Constantinople" - Vasiliev vebayi 1348 diye verir (Istanbul'a varis 1347 degil); Ostrogorsky/ Nicol okunamadi (lending kisitli)
+- **112** KRONOLOJI_COK_ITALYA `1504-01-01` — Napoli'nin İspanyol vicekrallığına dönüşmesi
+  - kaynak: Enciclopedia Italiana, "Napoli", Treccani https://www.treccani.it/enciclopedia/napoli_(Enciclopedia-Italiana)/
+  - kaynağın günü: 1503-05-14
+  - not: "Consalvo de Cordoba (14 maggio 1503) prese possesso" Napoli'yi; "Periodo del viceregno" basliyor. Atlas 1504-01-01 (Lyon antlasmasi/Garigliano sonrasi) - kaynak 1503 Mayis diyor; viceregno baslangici 1504 okunmadi
+- **167** KRONOLOJI_COK_ITALYA `1814-09-01` — Habsburg-Lorraine restorasyonu
+  - kaynak: Enciclopedia Italiana, "Ferdinando III di Lorena" https://www.treccani.it/enciclopedia/ferdinando-iii-di-lorena-granduca-di-toscana_(Enciclopedia-Italiana)/ ; DBI "Corsini, Neri" https://www.treccani.it/enciclopedia/neri-corsini_res-586301db-87eb-11dc-8e9d-0016357eee51_(Dizionario-Biografico)/
+  - kaynağın günü: 1814-09-18
+  - not: Enc.It.: Ferdinando III "reintegrato nel vecchio dominio di Toscana nell'aprile 1814"; DBI Corsini: "rientrera a Firenze solo il 18 sett. 1814". DBI Frullani: Nisan sonu 1814-Eylul rientro arasi Rospigliosi gecici hukumeti. Atlas 1 Eylul 1814 hicbiriyle uyusmaz
+- **174** KRONOLOJI_COK_ITALYA `1814-05-20` — Viyana sonrası restorasyon — Cenova'nın eklenmesi
+  - kaynak: Enciclopedia Italiana, "Genova", Treccani https://www.treccani.it/enciclopedia/genova_(Enciclopedia-Italiana)/
+  - kaynağın günü: 1814-12-26
+  - not: Bentinck Nisan 1814'te Cenova'yi isgal etti; Viyana Kongresi'nde Sardinya'ya ilhak karari; "Il 26 dicembre il governo provvisorio... abbandona il potere" (yil baglamdan 1814). Atlas 20 Mayis 1814 ile uyusmaz; 20 Mayis gunu okunmadi
