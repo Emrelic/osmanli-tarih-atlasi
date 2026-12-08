@@ -205,7 +205,7 @@ window.KRONOLOJI_OZBEK = [
   etiket:["mimari","kultur","buhara","imar","konu-kultur","konu-imar","konu-egitim"],
   yer_id:"Semerkant",
   d:"Semerkant valisi Yalangtûş Bahadır'ın himayesinde, Uluğ Bey Medresesi'nin karşısına simetrik olarak inşa edilen Şîrdâr Medresesi tamamlandı; Registan Meydanı'nın üç yapılık ünlü kompozisyonunun ikinci parçasıydı.",
-  kaynak:"standart akademik kaynak (mimarlık tarihi literatürü)" },
+  kaynak:"standart akademik kaynak (mimarlık tarihi literatürü) | KAYNAK (okundu, 2026-12-07): TDV İslâm Ans., Şîrdâr Medresesi maddesi (islamansiklopedisi.org.tr/sirdar-medresesi): inşa 1619-1636" },
 
 { kimlik:"m-012620", taraflar:["buhara"], t:"1660-01-01",
   b:"Tillâkârî Medresesi tamamlandı — Registan üçlemesi tamam",
@@ -213,7 +213,7 @@ window.KRONOLOJI_OZBEK = [
   etiket:["mimari","kultur","buhara","imar","konu-kultur","konu-imar","konu-egitim"],
   yer_id:"Semerkant",
   d:"Yine Yalangtûş Bahadır'ın himayesinde inşa edilen, altın yaldızlı iç mekânıyla ünlü Tillâkârî Medresesi tamamlanarak Registan Meydanı'nın üç anıtsal yapısı (Uluğ Bey · Şîrdâr · Tillâkârî) bir araya geldi.",
-  kaynak:"standart akademik kaynak (mimarlık tarihi literatürü)" },
+  kaynak:"standart akademik kaynak (mimarlık tarihi literatürü) | KAYNAK (okundu, 2026-12-07): TDV İslâm Ans., Şîrdâr Medresesi maddesi (islamansiklopedisi.org.tr/sirdar-medresesi): Tillâkârî Medresesi 1646-1660" },
 
 { kimlik:"m-013167", taraflar:["buhara"], t:"1710-01-01",
   b:"Hokand ayrılıp bağımsız hanlık kurdu",
@@ -426,7 +426,7 @@ window.KRONOLOJI_OZBEK = [
   etiket:["idari","kultur","hive","konu-idari","konu-hanedan","konu-kultur"],
   yer_id:"", odak_kimlik:["hive"],
   d:"Allahkulı Han'ın on yedi yıllık saltanatı (1825-1842), hanlığın imar ve ticaret bakımından en parlak dönemlerinden biri oldu; bu dönemin saray tarihçileri Munis ve devamcısı Âgehî, Ebulgazi'nin başlattığı tarih yazıcılığı geleneğini sürdürerek Firdevs-i İkbâl adlı vekayinâmeyi kaleme aldı.",
-  kaynak:"standart akademik kaynak (Orta Asya tarihyazımı literatürü, Munis-Âgehî vekayinâmesi üzerine)" },
+  kaynak:"standart akademik kaynak (Orta Asya tarihyazımı literatürü, Munis-Âgehî vekayinâmesi üzerine) | KAYNAK (okundu, 2026-12-07): TDV İslâm Ans., Hîve Hanlığı maddesi (islamansiklopedisi.org.tr/hive-hanligi): Allahkulı Han (1825-1842) saltanatı Hîve Hanlığı’nın en iyi devirlerinden biri; Mûnis maddesi 1825 ve 1829 teyidi" },
 
 { kimlik:"m-015584", taraflar:["hive"], t:"1855-01-01",
   b:"Serahs'ta Türkmenlere yenilgi, Muhammed Emin Han'ın ölümü",
@@ -458,7 +458,7 @@ window.KRONOLOJI_OZBEK = [
   etiket:["siyaset","diplomasi","osmanli-temasi","hive","konu-siyasi","konu-diplomasi"],
   yer_id:"", odak_yer:["Kâbil", "Buhara", "Hîve"],
   d:"Rus istilası sırasında Osmanlı devleti, Müslüman dünyasının önderi sıfatıyla önce Kâbil'e, ardından Buhara ve Hîve'ye elçiler göndererek Rusya'ya karşı bir ittifak kurmaya çalıştı; girişim, Rus askeri üstünlüğü karşısında sonuçsuz kaldı.",
-  kaynak:"standart akademik kaynak ('Diplomatical Relations between the Emirate of Bukhara and Turkey' başlıklı akademik makalenin özeti üzerinden doğrulandı; makalenin tam metni okunmadı, yalnız özeti)" },
+  kaynak:"standart akademik kaynak ('Diplomatical Relations between the Emirate of Bukhara and Turkey' başlıklı akademik makalenin özeti üzerinden doğrulandı; makalenin tam metni okunmadı, yalnız özeti) | KAYNAK (okundu, 2026-12-07): TDV İslâm Ans., Hîve Hanlığı maddesi; Ankarad 2020;1(1):197-215 (dergipark article-file/1670197): Hîve Hanı Said Muhammed Rahim Han 1873 Rus saldırısı öncesi/sırasında İstanbul’a elçi gönderip yardım istedi" },
 
 { kimlik:"m-017532", odak_yer:["Hîve"], taraflar:["hive"], t:"1920-02-02",
   b:"Son Han Seyyid Abdullah'ın tahttan çekilmesi",

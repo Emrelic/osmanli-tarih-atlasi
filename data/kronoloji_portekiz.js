@@ -150,7 +150,7 @@ window.KRONOLOJI_PORTEKIZ = [
 { kimlik:"m-010279", t:"1496-12-05", b:"Yahudi ve Müslümanların sürgün fermanı", tur:"din", onem:4, dunya:2, kapsam:"ic", yer_id:"Lizbon",
   etiket:["din","sosyal","konu-din","konu-sosyal","konu-demografi"],
   d:"I. Manuel, Kastilya kralı ve kraliçesinin kızıyla evlenme şartı olarak Portekiz'deki bütün yahudi ve müslümanlara ülkeyi on bir ay içinde terk etme fermanı yayımladı. Ancak bir yıl sonra ferman zorla din değiştirmeye çevrildi: 1497 Ekim'inde toplanan binlerce yahudi Lizbon'da zorla vaftiz edildi, çocukları ebeveynlerinden ayrılıp Hıristiyan ailelere verildi.",
-  kaynak:"standart akademik kronoloji, çapraz doğrulama (fermanın tarihi ve zorla vaftiz süreci çoklu akademik kaynakla teyitli — 'Persecution of Jews and Muslims by Manuel I of Portugal' araştırma özetleri)" },
+  kaynak:"standart akademik kronoloji, çapraz doğrulama (fermanın tarihi ve zorla vaftiz süreci çoklu akademik kaynakla teyitli — 'Persecution of Jews and Muslims by Manuel I of Portugal' araştırma özetleri) | KAYNAK (okundu, 2026-12-07): TDV İslâm Ansiklopedisi, Portekiz maddesi (islamansiklopedisi.org.tr/portekiz): Yahudilerin takibi ve sürülmesi (1496-1497), I. Emanuel İspanya ile aynı adımları attı" },
 
 // ══════════════════════════════════════════════════════════════════
 // III. HİNT YOLU VE İLK İMPARATORLUK (1498-1521)
@@ -184,7 +184,7 @@ window.KRONOLOJI_PORTEKIZ = [
 { kimlik:"m-010423", t:"1505-07-24", b:"Kilve'nin yağmalanması — Doğu Afrika kıyısında ilk üs zinciri", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"Kilwa Kisiwani (Kilve)",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"İlk Hindistan genel valisi Francisco de Almeida, Doğu Afrika kıyısında Portekiz denetimi kurmak için Kilve Sultanlığı'nı sekiz gemiyle bastı; şehir direnmeden teslim oldu. Üç hafta sonra aynı filo Mombasa'yı da top ateşine tutup yağmaladı — Sofala ve Kilve'de kalıcı kaleler kurma emri buradan çıktı.",
-  kaynak:"standart akademik kronoloji, çapraz doğrulama ('Sack of Kilwa', '7th Portuguese India Armada (Almeida, 1505)' — akademik özet kaynaklar)" },
+  kaynak:"standart akademik kronoloji, çapraz doğrulama ('Sack of Kilwa', '7th Portuguese India Armada (Almeida, 1505)' — akademik özet kaynaklar) | KAYNAK (okundu, 2026-12-07): TDV İslâm Ans., Kilve maddesi (islamansiklopedisi.org.tr/kilve): Francisco d’Almeida 1505’te 500 kişilik kuvvetle adaya çıktı, Kilve kolayca işgal edildi" },
 
 { kimlik:"m-010425", t:"1505-08-14", b:"Mombasa'nın top ateşiyle yağmalanması", tur:"savas", onem:2, dunya:2, kapsam:"dis", yer_id:"Mombasa",
   etiket:["askeri","konu-askeri"],
@@ -340,7 +340,7 @@ window.KRONOLOJI_PORTEKIZ = [
 { kimlik:"m-011704", odak_yer:["Lizbon"], t:"1581-04-16", b:"Tomar Cortes'i — II. Felipe Portekiz kralı ilan edildi, İberya Birliği başladı", tur:"birlesme", onem:5, dunya:3, kapsam:"ic", yer_id:"",
   etiket:["hanedan","anayasa","konu-siyasi","konu-hanedan","konu-islahat","konu-hukuk"],
   d:"Portekiz kortesleri Tomar'da toplanıp İspanya Kralı II. Felipe'yi I. Felipe unvanıyla Portekiz kralı tanıdı; Felipe karşılığında Portekiz'in kendi hukukunu, parasını, dilini ve denizaşırı imparatorluğunu ayrı tutacağına yemin etti. Altmış yıl sürecek İberya Birliği (1581-1640) böyle başladı — Portekiz bağımsız bir taç olarak değil, kişisel birlik hâlinde varlığını sürdürdü.",
-  kaynak:"standart akademik kronoloji, çapraz doğrulama (Cortes of Tomar, 16 Nisan 1581)" },
+  kaynak:"standart akademik kronoloji, çapraz doğrulama (Cortes of Tomar, 16 Nisan 1581) | KAYNAK (okundu, 2026-12-07): TDV İslâm Ansiklopedisi, Portekiz maddesi (islamansiklopedisi.org.tr/portekiz): 1580 hanedan sona erdi, meclis II. Felipe’yi Portekiz kralı ilan etti (1581), 1640’a kadar şahsî birlik" },
 
 // ══════════════════════════════════════════════════════════════════
 // V. İSPANYA BİRLİĞİ, RESTORASYON VE BREZİLYA ALTINI (1622-1761)
@@ -359,7 +359,7 @@ window.KRONOLOJI_PORTEKIZ = [
 { kimlik:"m-012412", t:"1641-01-14", b:"Malaka'nın Hollanda'ya kaybı", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis", yer_id:"Malaka",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"Hollanda Doğu Hindistan Şirketi, yerel müttefiki Johor Sultanlığı ile birlikte beş aylık bir kuşatmanın ardından Malaka'yı Portekiz'den aldı; vali Sousa teslim olduktan iki gün sonra öldü. Kayıp, 1511'den beri Portekiz'in elinde olan Malaka Boğazı tekelini sona erdirdi ve Hollanda'nın Güneydoğu Asya ticaretinde Portekiz'in yerini almasının en büyük sembolik dönüm noktasıydı.",
-  kaynak:"standart akademik kronoloji, çapraz doğrulama (Siege of Malacca 1640-1641, teslimin 14 Ocak 1641'de gerçekleşmesi — akademik özet kaynaklar)" },
+  kaynak:"standart akademik kronoloji, çapraz doğrulama (Siege of Malacca 1640-1641, teslimin 14 Ocak 1641'de gerçekleşmesi — akademik özet kaynaklar) | KAYNAK (okundu, 2026-12-07): TDV İslâm Ans., Malaka maddesi (islamansiklopedisi.org.tr/malaka): 130 yıl Portekiz işgalinden sonra Ocak 1641’de Hollandalılar’ın eline geçti" },
 
 { kimlik:"m-012646", odak_yer:["Lizbon"], t:"1662-05-21", b:"Catherine of Braganza'nın İngiltere kralıyla evliliği — Tanca ve Bombay çeyiz olarak verildi", tur:"antlasma", onem:4, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["diplomasi","antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
@@ -374,7 +374,7 @@ window.KRONOLOJI_PORTEKIZ = [
 { kimlik:"m-012704", t:"1668-02-13", b:"Lizbon Antlaşması — İspanya bağımsızlığı resmen tanıdı", tur:"antlasma", onem:4, dunya:2, kapsam:"dis", yer_id:"Lizbon",
   etiket:["diplomasi","antlasma","konu-diplomasi"],
   d:"İngiltere'nin arabuluculuğuyla imzalanan Lizbon Antlaşması ile İspanya, yirmi sekiz yıllık savaşın ardından Bragança hanedanının egemenliğini ve Portekiz'in bağımsızlığını resmen tanıdı; Ceuta hariç bütün sömürgeler Portekiz'e bırakıldı. Bu antlaşma, Portekiz'in modern çağa kadar sürecek bağımsız devlet statüsünü hukuken kesinleştirdi.",
-  kaynak:"standart akademik kronoloji, çapraz doğrulama (Treaty of Lisbon, 13 Şubat 1668)" },
+  kaynak:"standart akademik kronoloji, çapraz doğrulama (Treaty of Lisbon, 13 Şubat 1668) | KAYNAK (okundu, 2026-12-07): TDV İslâm Ansiklopedisi, Portekiz maddesi (islamansiklopedisi.org.tr/portekiz): İspanya’ya kabul ettirme İngiltere yardımıyla sağlandı (1668)" },
 
 { kimlik:"m-012987", t:"1693-01-01", b:"Minas Gerais'te altın bulundu — Brezilya altın çağı başladı", tur:"ekonomi", onem:5, dunya:3, kapsam:"dis", yer_id:"", odak_yer:"Ouro Preto",
   etiket:["ekonomi","konu-ekonomi"],
@@ -384,12 +384,12 @@ window.KRONOLOJI_PORTEKIZ = [
 { kimlik:"m-013108", t:"1703-12-27", b:"Methuen Antlaşması — İngiltere ile ticaret bağı", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"Lizbon",
   etiket:["diplomasi","antlasma","ekonomi","konu-diplomasi","konu-ekonomi"],
   d:"Portekiz ve İngiltere, Portekiz şarabına İngiltere'de ayrıcalıklı gümrük tarifesi tanıyan, karşılığında İngiliz yün mamullerine Portekiz pazarını açan bir ticaret antlaşması imzaladı. Antlaşma, Portekiz ekonomisini bir asır boyunca İngiltere'ye bağımlı hâle getiren yapısal bir dönüşümün başlangıcı oldu.",
-  kaynak:"standart akademik kronoloji, çapraz doğrulama (Methuen Treaty, 27 Aralık 1703)" },
+  kaynak:"standart akademik kronoloji, çapraz doğrulama (Methuen Treaty, 27 Aralık 1703) | KAYNAK (okundu, 2026-12-07): TDV İslâm Ansiklopedisi, Portekiz maddesi (islamansiklopedisi.org.tr/portekiz): İngiliz elçisi John Methuen’in ticaret antlaşması (27 Aralık 1703, Methuen Antlaşması)" },
 
 { kimlik:"m-013670", t:"1755-11-01", b:"Büyük Lizbon Depremi", tur:"kriz", onem:5, dunya:3, kapsam:"ic", yer_id:"Lizbon",
   etiket:["kriz","sosyal","bilim","konu-siyasi","konu-bilim","konu-sosyal","afet","afet-deprem","afet-volkan-firtina","afet-yangin"],
   d:"Bütün Azizler Bayramı sabahı Lizbon'u vuran 8,5-9,0 büyüklüğündeki deprem, ardından gelen yangın ve tsunamiyle şehrin büyük kısmını yok etti; tahmini otuz-elli bin kişi öldü. Felaket, sadece Portekiz'i değil Aydınlanma Avrupası'nın deprem, kötülük ve ilahî adalet üzerine felsefî tartışmalarını da (Voltaire'in 'Candide'i dahil) derinden etkiledi.",
-  kaynak:"standart akademik kronoloji, çapraz doğrulama (1755 Lisbon earthquake, 1 Kasım 1755, saat 09:40 civarı)" },
+  kaynak:"standart akademik kronoloji, çapraz doğrulama (1755 Lisbon earthquake, 1 Kasım 1755, saat 09:40 civarı) | KAYNAK (okundu, 2026-12-07): TDV İslâm Ans., Üşbûne (Lizbon) maddesi (islamansiklopedisi.org.tr/usbune): XVIII. yüzyıl ortası şiddetli depremde (1755) büyük ölçüde yıkıldı" },
 
 { kimlik:"m-013671", t:"1755-11-02", b:"Pombal, Lizbon'un yeniden inşasını üstlendi", tur:"reform", onem:5, dunya:2, kapsam:"ic", yer_id:"Lizbon",
   etiket:["reform","bilim","konu-bilim","konu-imar","konu-islahat","afet","afet-deprem"],
@@ -399,7 +399,7 @@ window.KRONOLOJI_PORTEKIZ = [
 { kimlik:"m-013712", t:"1759-09-03", b:"Cizvitlerin Portekiz İmparatorluğu'ndan kovulması", tur:"din", onem:4, dunya:2, kapsam:"ic", yer_id:"Lizbon",
   etiket:["din","reform","konu-din","konu-islahat"],
   d:"Pombal, bir suikast girişimini bahane ederek Cizvit tarikatını bütün Portekiz topraklarından (Brezilya dahil) kovdu ve tarikat mensuplarının tebaayla iletişimini yasakladı. Kovulma, Avrupa'da Cizvitlere karşı başlayan geniş bir dalganın ilk ve en sert halkasıydı; on dört yıl sonra Papa tarikatı tamamen ilga edecekti.",
-  kaynak:"standart akademik kronoloji, çapraz doğrulama (Cizvitlerin kovulma fermanı, 3 Eylül 1759)" },
+  kaynak:"standart akademik kronoloji, çapraz doğrulama (Cizvitlerin kovulma fermanı, 3 Eylül 1759) | KAYNAK (okundu, 2026-12-07): TDV İslâm Ansiklopedisi, Portekiz maddesi (islamansiklopedisi.org.tr/portekiz): Cizvit tarikatı ilga edildi (1759), José dönemi" },
 
 { kimlik:"m-013728", t:"1761-09-19", b:"Portekiz'de kölelik metropolde yasaklandı", tur:"reform", onem:3, dunya:2, kapsam:"ic", yer_id:"Lizbon",
   etiket:["reform","sosyal","konu-islahat","konu-sosyal"],
@@ -438,12 +438,12 @@ window.KRONOLOJI_PORTEKIZ = [
 { kimlik:"m-014857", t:"1820-08-24", b:"Porto Liberal Devrimi", tur:"isyan", onem:5, dunya:2, kapsam:"ic", yer_id:"Porto",
   etiket:["isyan","anayasa","konu-isyan","konu-islahat","konu-hukuk"],
   d:"Porto'da başlayan bir ayaklanma, kralın on üç yıldır Brezilya'da kalmasından ve İngiliz idaresinin fiilî vesayetinden bıkan liberal subaylar tarafından yürütüldü; hareket kısa sürede Lizbon'a yayılıp bir kurucu meclis (kortes) toplanmasını ve anayasal monarşi ilanını dayattı. Devrim, VI. João'yu Portekiz'e dönmeye zorlayan sürecin ilk halkasıydı.",
-  kaynak:"standart akademik kronoloji, çapraz doğrulama (Liberal Revolution of 1820, Porto merkezli)" },
+  kaynak:"standart akademik kronoloji, çapraz doğrulama (Liberal Revolution of 1820, Porto merkezli) | KAYNAK (okundu, 2026-12-07): TDV İslâm Ansiklopedisi, Portekiz maddesi (islamansiklopedisi.org.tr/portekiz): 1820’de çıkan ihtilâl, yeni meclis anayasa hazırladı" },
 
 { kimlik:"m-014916", t:"1822-09-07", b:"Brezilya bağımsızlığını ilan etti — 'İpiranga Çağrısı'", tur:"bolunme", onem:5, dunya:4, kapsam:"dis", yer_id:"São Paulo",
   etiket:["hanedan","toprak-kayip","bolunme","konu-askeri","konu-siyasi","konu-hanedan"],
   d:"Portekiz'de kalan babası VI. João'nun aksine Brezilya'da naip bırakılan Prens Pedro, Kortes'in Brezilya'yı yeniden sömürge statüsüne indirme girişimlerine karşı São Paulo yakınındaki Ipiranga deresi kıyısında 'Bağımsızlık ya da Ölüm!' diye bağırıp bağımsızlığı ilan etti. Pedro, aynı yılın sonunda Brezilya İmparatoru I. Pedro olarak taç giydi; Portekiz üç asırlık en büyük sömürgesini kaybetti.",
-  kaynak:"standart akademik kronoloji, çapraz doğrulama (Independence of Brazil, 7 Eylül 1822 'Grito do Ipiranga')" },
+  kaynak:"standart akademik kronoloji, çapraz doğrulama (Independence of Brazil, 7 Eylül 1822 'Grito do Ipiranga') | KAYNAK (okundu, 2026-12-07): TDV İslâm Ansiklopedisi, Portekiz maddesi (islamansiklopedisi.org.tr/portekiz): Prens Pedro 7 Eylül 1822’de bağımsızlık ilân etti" },
 
 { kimlik:"m-014962", t:"1825-08-29", b:"Rio de Janeiro Antlaşması — Portekiz Brezilya'yı tanıdı", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"Rio de Janeiro",
   etiket:["diplomasi","antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
