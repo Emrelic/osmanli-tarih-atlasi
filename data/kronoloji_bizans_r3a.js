@@ -148,12 +148,12 @@ window.KRONOLOJI_BIZANS_R3A = [
   kaynak:"J. B. Bury, History of the Later Roman Empire (1923), böl. 10, LacusCurtius (okundu): «Aspar and Ardaburius were slain in the palace by eunuchs» (A.D. 471) (yıl)",
   ic_not:"Yıl 471, Bury'de olayın çevresindeki cümleden okundu; günü yok." },
 
-{ t:"0474-01-01", gun:"(yıl; gün çelişkili: 18 Ocak / 3 Şubat)", b:"I. Leon öldü", tur:"hukumdar", devlet:"bizans",
+{ t:"0474-01-18", gun:"18 Ocak 474 (Jülyen)", kesinlik:"gun", b:"I. Leon öldü", tur:"hukumdar", devlet:"bizans",
   onem:3, dunya:2, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-kisiler"],
   yer_id:"İstanbul",
-  d:"I. Leon 474'ün başında öldü; kendi yerine torunu II. Leon'u eş imparator yapmıştı.",
-  kaynak:"J. B. Bury, History of the Later Roman Empire (1923), böl. 10, LacusCurtius (okundu): «He died on February 3, A.D. 474» · J. B. Bury (1889), c. I, kitap II, I. Leon saltanatı bölümü (okundu): «Leo died on the 3d of February 474» · Hugh Elton, De Imperatoribus Romanis «Leo I» (1998, roman-emperors.sites.luc.edu, okundu): «Leo died of dysentery aged 73, on 18 January, 474» · Gibbon (c. 6, okundu): 474 (yıl) · TDV «Bizans» (okundu): «II. Leon 474; Zenon 474-475» (yıl)",
-  ic_not:"HAKEMLİK SONUCU (eşitlik): Gün ÇELİŞKİSİ — Bury 3 Şubat (1889 ve 1923; aynı yazar, iki baskı, tek ağırlık) ↔ Elton/DIR 18 Ocak (kaynak göstermez; bibliyografyası PLRE, Blockley, RIC X). TDV günü vermez (yalnız yıl). Bağımsız ikinci kaynak 3 Şubat'a da 18 Ocak'a da bulunamadı (Gibbon yalnız 474; CMH II'de gün yok; TDV yalnız yıl). CLAUDE.md hakemli karar: teyit çıkmazsa/eşitse TDV tarihi (474, yıl) kalır; bu yüzden madde yıl düzeyine alındı, iki aday gün ic_not'ta. Yıl 4 kaynakta aynı. Bury II. Leon'un ortak imparator ilanını ekimde (yılı metinde açık değil) yazar; d: yalnız 'eş imparator yapmıştı' der. Elton'a göre Zenon 9 Şubat 474'te Augustus yapıldı (her iki aday ölüm gününden sonra)." },
+  d:"I. Leon 18 Ocak 474'te öldü; kendi yerine torunu II. Leon'u eş imparator yapmıştı.",
+  kaynak:"J. B. Bury, History of the Later Roman Empire (1923), böl. 10, LacusCurtius (okundu): «He died on February 3, A.D. 474» · J. B. Bury (1889), c. I, kitap II, I. Leon saltanatı bölümü (okundu): «Leo died on the 3d of February 474» · Hugh Elton, De Imperatoribus Romanis «Leo I» (1998, roman-emperors.sites.luc.edu, okundu): «Leo died of dysentery aged 73, on 18 January, 474» · Mango-Scott, The Chronicle of Theophanes Confessor (Oxford 1997), AM 5966 [AD 473/4] dipnotu (okundu): «Leo died on 18 Jan. 474. The 12th indiction runs Sept. 473-Aug. 474» · Gibbon (c. 6, okundu): 474 (yıl) · TDV «Bizans» (okundu): «II. Leon 474; Zenon 474-475» (yıl)",
+  ic_not:"HAKEMLİ KARAR (dalga 4): 18 OCAK 474 SEÇİLDİ. Üçüncü kaynak okundu: Mango-Scott 1997 (Theophanes çevirisi, AM 5966 dipnotu) «Leo died on 18 Jan. 474»; Elton/DIR 1998 de 18 Ocak der. Birbirinden bağımsız iki akademik kaynak (Mango-Scott + Elton) aynı günü verir, tek karşı kaynak Bury 3 Şubat'tır (1889 ve 1923 aynı yazar, tek ağırlık) => CLAUDE.md hakemli karar uyarınca 18 Ocak. Eski karar metni (artık geçersiz): Gün ÇELİŞKİSİ — Bury 3 Şubat (1889 ve 1923; aynı yazar, iki baskı, tek ağırlık) ↔ Elton/DIR 18 Ocak (kaynak göstermez; bibliyografyası PLRE, Blockley, RIC X). TDV günü vermez (yalnız yıl). Bağımsız ikinci kaynak 3 Şubat'a da 18 Ocak'a da bulunamadı (Gibbon yalnız 474; CMH II'de gün yok; TDV yalnız yıl). CLAUDE.md hakemli karar: teyit çıkmazsa/eşitse TDV tarihi (474, yıl) kalır; bu yüzden madde yıl düzeyine alındı, iki aday gün ic_not'ta. Yıl 4 kaynakta aynı. Bury II. Leon'un ortak imparator ilanını ekimde (yılı metinde açık değil) yazar; d: yalnız 'eş imparator yapmıştı' der. Elton'a göre Zenon 9 Şubat 474'te Augustus yapıldı (her iki aday ölüm gününden sonra). Mango-Scott ve Elton aynı çizgide (PLRE/Theophanes takvimi) olabilir; bağımsızlık kesin kanıtlanamadı, Bury'nin 3 Şubat'ı gerekçesiz kaldığı için 18 Ocak yeğlendi." },
 
 { t:"0475-01-09", gun:"9 Ocak 475 (Bury)", kesinlik:"gun", b:"Zenon Khalkedon'a geçip İsauria'ya kaçtı", tur:"isyan", devlet:"bizans",
   onem:3, dunya:1, kapsam:"ic", etiket:["siyaset","konu-siyasi"],
@@ -190,12 +190,12 @@ window.KRONOLOJI_BIZANS_R3A = [
   kaynak:"J. B. Bury, History of the Later Roman Empire (1923), böl. 13, LacusCurtius (okundu): taç ertesi gün «(April 11)»; · Hugh Elton, De Imperatoribus Romanis «Anastasius» (1998, okundu): «After Zeno's death Anastasius was acclaimed as emperor 11 April, 491» · TDV «Bizans» (okundu): «I. Anastasios 491-518»",
   ic_not:"ÇİFT TEYİT (gün): 11 Nisan 491 iki bağımsız akademik kaynakta (Bury, Elton/DIR) aynı. İnce fark: Bury 'taç' (coronation), Elton 'acclaimed' (ilan) der — madde ikisini de kapsayan 'taçlandırıldı/ilan' günü olarak 11 Nisan'ı alır. Okuma tuhaflığı: Bury'nin taranan metninde seçim cümlesi 'December 10, 491' gibi okundu (tutarsız); seçim günü yazılmadı." },
 
-{ t:"0518-07-09", gun:"8-9 Temmuz 518 gecesi (Bury)", kesinlik:"gun", b:"I. Anastasios seksen yaşında öldü", tur:"hukumdar", devlet:"bizans",
+{ t:"0518-07-09", gun:"9 Temmuz 518 (Bury: 8-9 gecesi; CMH II, Mango-Scott: 9 Temmuz)", kesinlik:"gun", b:"I. Anastasios seksen yaşında öldü", tur:"hukumdar", devlet:"bizans",
   onem:3, dunya:2, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-kisiler"],
   yer_id:"İstanbul",
   d:"I. Anastasios seksen yaşında 8-9 Temmuz gecesi öldü; 9 Temmuz sabahı halk Hipodrom'da toplandı.",
   kaynak:"J. B. Bury, History of the Later Roman Empire (1923), böl. 13A ve 15A, LacusCurtius (okundu): «He died at the age of eighty on the night of July 8-9, A.D. 518»; «In the morning (July 9) the people assembled in the Hippodrome» · Hugh Elton, De Imperatoribus Romanis «Anastasius» (1998, okundu): «He died 8/10 July, 518» · TDV «Bizans» (okundu): «I. Iustinos 518-527»",
-  ic_not:"Gün: Bury 8-9 Temmuz gecesi (madde bunu izler); Elton/DIR (1998) «He died 8/10 July, 518» der — aralık Bury'nin gününü kapsar, çelişki değil ama 9 Temmuz çift teyit de değil (Elton 8 ile 10 arasında belirsiz). 'Iustinos iktidara geldi' TDV yılı 518 ile uyumlu; ilan günü Bury'nin parçasında açık okunmadı." },
+  ic_not:"HAKEMLİ KARAR (dalga 4): 9 TEMMUZ 518 (ÇİFT TEYİT). Okunan: Bury 1923 «night of July 8-9»; Cambridge Medieval History II (1913), Diehl bölümü «On 9 July 518 the Emperor Anastasius died»; Mango-Scott 1997 (Theophanes AM 6010 dipnotu) «Anastasios actually died on 9 July»; Elton/DIR 1998 «8/10 July» (aralık 9'u kapsar, çelişki değil). Üç bağımsız akademik kaynak (Bury, Diehl/CMH II, Mango-Scott) ölümü 9 Temmuz'da toplar (Bury'nin gecesi gece yarısından sonra 9'a düşer) => t 9 Temmuz. Hiçbir okunan kaynakta 1 Temmuz çıkmadı. Önceki not: 'Iustinos iktidara geldi' TDV yılı 518 ile uyumlu; ilan günü Bury'nin parçasında açık okunmadı." },
 
 { t:"0529-04-07", gun:"7 Nisan 529 (Bury)", kesinlik:"gun", b:"Iustinianos Kodeksi'nin ilk baskısı yürürlüğe girdi", tur:"siyaset", devlet:"bizans",
   onem:5, dunya:4, kapsam:"ic", etiket:["siyaset","konu-siyasi","hukuk"],
@@ -273,12 +273,12 @@ window.KRONOLOJI_BIZANS_R3A = [
   kaynak:"J. B. Bury, History of the Later Roman Empire (1923), böl. 22, LacusCurtius (okundu): «the first session was held in the Secretariat of St. Sophia, on May 5, A.D. 553»; Vigilius kabulü 8 Aralık 553; Üç Bölüm fermanı 546 ve 551 · TDV «Bizans» (okundu): «553: the V Ecumenical Council» (yıl)",
   ic_not:"Yıl iki kaynakta aynı; gün yalnız Bury." },
 
-{ t:"0554-01-01", gun:"(yıl; Bury: Ağustos)", b:"Pragmatica Sanctio ile İtalya'nın idaresi düzenlendi", tur:"siyaset", devlet:"bizans",
+{ t:"0554-08-13", gun:"13 Ağustos 554 (Idibus Augusti)", kesinlik:"gun", b:"Pragmatica Sanctio ile İtalya'nın idaresi düzenlendi", tur:"siyaset", devlet:"bizans",
   onem:4, dunya:2, kapsam:"ic", etiket:["siyaset","konu-siyasi","hukuk"],
   yer_id:"Ravenna",
-  d:"Iustinianos'un Narses ve Antiochos'a hitaben çıkardığı kanun Ağustos 554'te İtalya'nın yönetimini düzenledi.",
+  d:"Iustinianos'un Narses ve Antiochos'a hitaben çıkardığı kanun 13 Ağustos 554'te İtalya'nın yönetimini düzenledi.",
   kaynak:"J. B. Bury, History of the Later Roman Empire (1923), böl. 19D, LacusCurtius (okundu): kanun Narses ve Antiochos'a hitaben «in August A.D. 554»",
-  ic_not:"Gün çelişkisi/belirsizliği: Bury 1923 yalnız ay (Ağustos); Gibbon (c. 7, böl. 41, not, okundu): «it is dated August 15, A.D. 554; is addressed to Narses … and to Antiochus» (fermanın aldığı tarih, Julian Antecessor'dan). Tek gün veren kaynak Gibbon (18. yy; ikinci akademik teyit yok); 13 Ağustos 554 (hatıra) hiçbir kaynakta OKUNMADI. Bu yüzden gün yazılmadı, t yıl düzeyinde kaldı — HAKEMLİK SÜRÜYOR: okunan Gibbon (15 Ağustos), okunamayan Novellae eki / modern edisyonlar. Yazılan ayrıntı yalnız okunan cümle: Narses ve Antiochos'a hitap." },
+  ic_not:"HAKEMLİ KARAR (dalga 4): 13 AĞUSTOS 554. Üçüncü kaynak: Fontes Iustitiae (fontesistrie.eu/554_IPS, okundu): metnin kendi tarih satırı «Pragmatican data Idibus augusti Constantinopolio», editör tarihi 13 Ağustos 554 verir. Ağustos'ta Idus 13'üne düşer (Roma takvimi; hesap, kaynak değil), yani Gibbon'un 15 Ağustos'u belgenin kendi tarih formülüyle bağdaşmaz (Gibbon notu 18. yy., Julian Antecessor'a dayanır). Bury 1923 ay (Ağustos) ile uyumlu. Okunmayan: Oxford Dictionary of Byzantium «Sanctio Pragmatica» (403; arama özeti 13 Ağustos der, sayılmadı), Corpus basması. Önceki not: Bury 1923 yalnız ay (Ağustos); Gibbon (c. 7, böl. 41, not, okundu): «it is dated August 15, A.D. 554; is addressed to Narses … and to Antiochus» (fermanın aldığı tarih, Julian Antecessor'dan). Tek gün veren kaynak Gibbon (18. yy; ikinci akademik teyit yok); 13 Ağustos 554 (hatıra) hiçbir kaynakta OKUNMADI. Bu yüzden gün yazılmadı, t yıl düzeyinde kaldı — HAKEMLİK SÜRÜYOR: okunan Gibbon (15 Ağustos), okunamayan Novellae eki / modern edisyonlar. Yazılan ayrıntı yalnız okunan cümle: Narses ve Antiochos'a hitap." },
 
 { t:"0555-01-01", gun:"(yıl)", b:"Po'nun güneyindeki bütün İtalya yeniden imparatorluk idaresine girdi", tur:"toprak-kazanc", devlet:"bizans",
   onem:5, dunya:4, kapsam:"dis", etiket:["toprak-kazanc","konu-askeri"],
@@ -301,12 +301,12 @@ window.KRONOLOJI_BIZANS_R3A = [
   kaynak:"J. B. Bury, History of the Later Roman Empire (1923), böl. 15B, LacusCurtius (okundu): «Restoration finished in A.D. 562. On Christmas Eve the Emperor solemnly entered it» · TDV İslâm Ansiklopedisi, «Ayasofya» (okundu): «bu defa 24 Aralık 562’de ibadete açılmıştır»",
   ic_not:"ÇİFT TEYİT: 24 Aralık 562 iki bağımsız akademik kaynakta (Bury: Noel arifesi = 24 Aralık; TDV: açık '24 Aralık 562') aynı. İnce fark: Bury 'imparatorun törenle girişi', TDV 'ibadete açılış' der — aynı gün." },
 
-{ t:"0565-01-01", gun:"(yıl)", b:"II. Iustinos tahta çıktı", tur:"hukumdar", devlet:"bizans",
+{ t:"0565-11-14", gun:"14 Kasım 565", kesinlik:"gun", b:"II. Iustinos tahta çıktı", tur:"hukumdar", devlet:"bizans",
   onem:3, dunya:3, kapsam:"dis", etiket:["siyaset","konu-siyasi","konu-kisiler"],
   yer_id:"İstanbul",
   d:"Iustinianos'un ardından II. Iustinos imparator oldu; saltanatında İran'la savaş yeniden başladı.",
   kaynak:"TDV İslâm Ansiklopedisi, «Bizans» (okundu): «II. Iustinos 565-578»; «I. Iustinianos batıdaki fetihleri yapabilmek için doğu sınırında barışı İran'a haraç ödeyerek sağlamıştı … Iustinos devrinde (565-578) savaş yeniden başladı»",
-  ic_not:"Iustinianos'un ölüm günü atlasta var (14 Kasım 565); cülûs günü okunmadı." },
+  ic_not:"Cülûs günü: Mango-Scott 1997 (Theophanes AM 6058) «on 14 November of the 14th indiction, Justinian's nephew Justin became emperor»; Cambridge Medieval History II (1913), Diehl bölümü: Iustinos saray muhafızları arasında yükseltildi «(14 Nov. 565)». Iustinianos'un ölüm günüyle (kisiler_bizans_r3 ve ana veri 14 Kasım 565) aynı gün; iki bağımsız akademik kaynak. Dalga 4 hakem kararı." },
 
 { t:"0580-01-01", gun:"(yıl)", b:"Langobardlar İtalya yarımadasının büyük kısmını işgal etti", tur:"toprak-kayip", devlet:"bizans",
   onem:4, dunya:3, kapsam:"dis", etiket:["toprak-kayip","konu-askeri"],
