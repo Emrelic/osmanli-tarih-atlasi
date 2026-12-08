@@ -15,9 +15,9 @@ SLUG = {
     "karaman": ["karamanogullari"], "germiyan": ["germiyanogullari"], "aydin": ["aydinogullari"],
     "saruhan": ["saruhanogullari"], "mentese": ["mentese", "menteseogullari"], "hamid": ["hamidogullari"],
     "candar": ["candarogullari"], "karesi": ["karesiogullari"], "teke": ["tekeogullari"],
-    "selcuklu": ["selcuklular"], "memluk": ["memluklar"], "akkoyunlu": ["akkoyunlular"],
+    "selcuklu": ["selcuklular"], "memluk": ["memlukler", "memluklar"], "akkoyunlu": ["akkoyunlular"],
     "karakoyunlu": ["karakoyunlular"], "safevi": ["safeviler"], "dulkadir": ["dulkadirogullari"],
-    "ramazanoglu": ["ramazanogullari"], "eretna": ["eretna", "eretnaogullari"], "artuklu": ["artuklular"],
+    "ramazanoglu": ["ramazanogullari"], "eretna": ["eretnaogullari"], "artuklu": ["artuklular"],
     # doğu/güney komşuları (parti E)
     "afsar": ["afsarlar", "afsar"], "kacar": ["kacarlar"], "kirim": ["kirim"],
     "celayirli": ["celayirliler"], "muzafferi": ["muzafferiler"], "yemen-zeydi": ["zeydiyye", "yemen"],

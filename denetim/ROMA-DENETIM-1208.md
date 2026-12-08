@@ -129,7 +129,7 @@ C ve D partilerinde alıntılar WebFetch özetinden geliyordu. Aynı 93 madde i�
 ham indirildi: `py -I arac/tdv_ham_esle.py` (18 sayfa, istekler arası 4 sn, engel çıkmadı). Ham
 dosyalar depo dışında tutuldu. Cümleler kelimesi kelimesine `tdv_ham_esle.md`de.
 **Bu dosya C/D'deki alıntıların yerine geçer.**
-Mekanik karar sayıları: GÜN 5 · YIL 68 · ±1 YIL 12 · YOK 8 (93 madde).
+Mekanik karar sayıları: GÜN 8 · YIL 70 · ±1 YIL 11 · YOK 4 (93 madde). İlk koşuda Memlûk (`memluklar`) ve Eretna (`eretna`) slug'ları ölüydü; bunlar arama sayfasıyla eşlenmişti. Parti 7'de düzeltildi: `memlukler`, `eretnaogullari`. Tablo yeniden üretildi.
 
 Ham metnin C/D'yi düzelttiği yerler:
 - Candar 1309: TDV "muhtemelen 1308 yılında ölmüş ve yerine oğlu Süleyman Bey geçmiştir" diyor. C'deki "1335 çelişkisi" zayıf; ±1 yıl.
