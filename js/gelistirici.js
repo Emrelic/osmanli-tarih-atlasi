@@ -1600,6 +1600,8 @@
     if (t) {
       dogrula(t).then(ac).catch(function (e) {
         console.warn("[geliştirici] kayıtlı token geçersiz:", e.message);
+        // GitHub 401/403: jeton ölü, oturum belleğinde de tutulmaz (ağ hatasında silinmez).
+        if (/^GitHub (401|403)\b/.test(e.message || "")) { try { sessionStorage.removeItem(LS_TOKEN); } catch (x) {} }
         if (/[?&]gelistirici=1/.test(location.search)) tokenSor();
       });
     } else if (/[?&]gelistirici=1/.test(location.search)) {

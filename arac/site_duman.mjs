@@ -41,7 +41,7 @@ if (!URL0) {
     s.writeHead(200, { "content-type": TUR[path.extname(f)] || "application/octet-stream" }); fs.createReadStream(f).pipe(s);
   });
   await new Promise(r => sunucu.listen(0, "127.0.0.1", r));
-  URL0 = `http://127.0.0.1:${sunucu.address().port}/`;
+  URL0 = `http://127.0.0.1:${sunucu.address().port}/` + arg("--yol", "");   // örn. --yol "?gun=0306-07-25" (derin bağlantı)
 }
 
 const PORT = 9400 + Math.floor(Math.random() * 400);
@@ -106,7 +106,7 @@ const olcum = await degerlendir(`(() => {
   const menu = document.querySelectorAll('#butonlar-menu button, #menu-panel button, .butonlar-menu button').length;
   return { hazir: document.documentElement.classList.contains('atlas-hazir'),
     maplibre: typeof maplibregl !== 'undefined', tuval: document.querySelectorAll('canvas.maplibregl-canvas').length,
-    turAcik, yapim: g(yapim), yapimSerit: !!yapim && yapim.classList.contains('serit'),
+    turAcik, yapim: g(yapim), ustbar: g(document.getElementById('ustbar')), yapimSerit: !!yapim && yapim.classList.contains('serit'),
     sriBetik: [...document.scripts].filter(s => s.src && new URL(s.src).origin !== location.origin && !s.integrity).map(s => s.src),
     tumDugme: document.querySelectorAll('button').length, menuDugme: menu, baslik: document.title };
 })()`);
@@ -118,6 +118,7 @@ if (!olcum.tuval) ihlal.push("harita tuvali yok");
 if (!olcum.hazir) ihlal.push(`atlas-hazir ${BEKLE / 1000} sn içinde gelmedi`);
 if (olcum.turAcik) ihlal.push("tanıtım turu kendiliğinden açıldı");
 if (olcum.yapim && (!olcum.yapimSerit || olcum.yapim.h > 60)) ihlal.push(`beta uyarısı şerit değil (yükseklik ${olcum.yapim.h} px)`);
+if (olcum.yapim && olcum.ustbar && olcum.ustbar.y < olcum.yapim.y + olcum.yapim.h - 1) ihlal.push("beta şeridi üst çubuğu örtüyor");
 if (olcum.sriBetik.length) ihlal.push("integrity'siz dış betik: " + olcum.sriBetik.join(", "));
 if (hatalar.length > BEKLENEN_HATA) ihlal.push(`hata sayısı ${hatalar.length} > tavan ${BEKLENEN_HATA}`);
 if (olcum.tumDugme < ALT_DUGME) ihlal.push(`düğme sayısı ${olcum.tumDugme} < alt sınır ${ALT_DUGME}`);

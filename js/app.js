@@ -5162,6 +5162,13 @@ function sehirGuncelle(t) {
     var _svLL = _sv.mk.getLngLat();
     _aktifSavasNoktalari.push(_svLL);
   }
+  // Derin bağlantı (derinBaglantiUygula) window.zoomEsigi atanmadan önce çalışır; o durumda
+  // aynı eşik tablosu doğrudan hesaplanır (zoomEsigi ile birebir; biri değişirse öteki de).
+  function _zoomEsigiGuvenli() {
+    if (typeof window.zoomEsigi === "function") return window.zoomEsigi();
+    var z = harita.getZoom();
+    return z < 4.0 ? 3 : (z < 5.2 ? 2 : 1);
+  }
   function _yakinAktifSavasVarMi(lat, lon) {
     for (var _k = 0; _k < _aktifSavasNoktalari.length; _k++) {
       if (kmArasi(lat, lon, _aktifSavasNoktalari[_k].lat, _aktifSavasNoktalari[_k].lng) < 3) return true;
@@ -5349,7 +5356,7 @@ function sehirGuncelle(t) {
     // p4/H-0013: "şimdiki" (anilan) her zaman "yaklaşan"dan daha güçlü — aynı
     // şehir ikisine de düşerse (art arda iki maddede geçiyorsa) önizleme
     // damgası yanlış okunur ("bu şimdi mi oldu"), o yüzden anilan öncelikli.
-    var oncedenGoruluyordu = d >= window.zoomEsigi();
+    var oncedenGoruluyordu = d >= _zoomEsigiGuvenli();
     var yalnizYaklasan = false;
     if (anilan[mi]) {
       d = Math.max(d, 2);
@@ -5371,7 +5378,7 @@ function sehirGuncelle(t) {
     // itmez — aynı "gelecek işaretler listenin sonunda" deseni
     // (p4/H-0013), üçüncü kullanımı.
     var asgariMi = false;
-    if (d < window.zoomEsigi()) {
+    if (d < _zoomEsigiGuvenli()) {
       if (m.gecici) {
         asgariMi = true;
       } else {

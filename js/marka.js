@@ -259,7 +259,7 @@
     p2.appendChild(ml);
     var tm = document.createElement("button"); tm.type = "button"; tm.textContent = T.tamam;
     kart.appendChild(bs); kart.appendChild(p1); kart.appendChild(p2); kart.appendChild(tm);
-    pen.appendChild(kart); document.body.appendChild(pen);
+    pen.appendChild(kart); document.body.insertBefore(pen, document.body.firstChild);   // gövde dikey flex: şerit akışta üste girer, üst çubuğu aşağı iter
     function kapa() {
       try { sessionStorage.setItem("yapimGoruldu", "1"); } catch (e) { /* özel pencere */ }
       if (pen.parentNode) pen.parentNode.removeChild(pen);
