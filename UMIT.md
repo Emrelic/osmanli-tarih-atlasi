@@ -1,20 +1,21 @@
-# UMIT raporu — 08.12.2026 (5. rapor) — oturum atlas-77
+# UMIT raporu — 08.12.2026 (6. rapor) — oturum atlas-77
 
 ## Yapılan (dal + commit)
-- R5 bitti: roma-R5-1208 @b38bc52d1 (iki yazım dalgası + beş partide ikinci kaynak teyidi + LAB düzeltmeleri).
-  Alt ajan toplamı kabaca 2,4 milyon token. Ayrıntı ve borç: o dalda denetim/ROMA-R5-1208.md.
-- Çeviri açığı PLANI (73cea9583 sürümünde): 21 dil açıksız; sq/bs/hy/ka/ku 545'er; ko/uk/vi dalları kapıda;
-  jv+ps 19220 metin (~4 milyon token, tahmin). Çeviriye başlanmadı.
+- roma-R5-1208 @674e5df6b: kronoloji + kişi + savaş (yazım ve ikinci kaynak teyidi), 16 ek okuma kartı,
+  35 görsel kaydı. Borç ve açık kararlar: o dalda denetim/ROMA-R5-1208.md.
+- Çeviri açığı PLANI: 73cea9583 sürümünde. Çeviriye başlanmadı.
 
 ## Yarım
-- Jeton: Emre 'kaydettim' dedi, test 401; dosya son 14.10'da yazılmış (yeni jeton kaydolmamış). Komut verildi, bekleniyor.
-- R5 siteye bağlı değil (bağlama EMRELIC: roma-bagla-1208).
+- Jeton: test 401; dosya 14.10'dan beri değişmemiş. Komut Emre'de.
+- R5 siteye bağlı değil (EMRELIC: roma-bagla-1208).
 
 ## Yapılacak
 - Jeton sınaması. Yeni görev yoksa UMIT boş.
 
 ## Emre'den beklenen
-- GitHub jetonunu dosyaya kaydetmek. · Worktree silme onayı. · /rename UMIT 8 ARALIK, /remote-control.
+- GitHub jetonunu dosyaya kaydetmek. · Worktree silme onayı.
+- Görsel lisansı: şema yalnız PD/CC0 + yerel dosya diyor; R5'te 21 kayıt CC BY/BY-SA ve uzak adres.
+- /rename UMIT 8 ARALIK, /remote-control.
 
 ## Ölçülemeyen
-- Haftalık kullanım payı. R5 içeriği koordinatörce kaynaktan ayrıca okunmadı. denetle koşmadı.
+- Haftalık kullanım payı. İçerik koordinatörce kaynaktan ayrıca okunmadı. denetle koşmadı; sitede denenmedi.
