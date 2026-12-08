@@ -1,20 +1,21 @@
-# UMIT raporu — 08.12.2026 (9. rapor) — oturum atlas-77
+# UMIT raporu — 08.12.2026 (10. rapor) — oturum atlas-77 — genel: MACAIR 8.75 ARALIK
 
 ## Yapılan (dal + commit)
-- roma-R5-1208 @674e5df6b: R5 kronoloji/kişi/savaş (teyitli), 16 ek okuma, 35 görsel kaydı.
-- umit-balkan-kaynak-1208 @8ea695d1c: 113 künye maddesine kaynak önerisi + ham sayfa doğrulaması.
-- umit-balkan-duzeltme-1208 @10a461e67: 13 doğrulanmış düzeltme (devletler.js). KASA'ya bildirildi; kapıdan geçmedi.
-- Çeviri açığı PLANI: 73cea9583 sürümünde.
+- roma-R5-1208 @674e5df6b · umit-balkan-kaynak-1208 @8ea695d1c
+- umit-balkan-duzeltme-1208 @10a461e67 (KASA sırasında)
+- umit-dil-ac-1208 @01326e0b4: 8 dil açıldı (KASA'ya bildirildi)
 
 ## Yarım
-- Jeton: test 401; dosya 14.10'dan beri değişmemiş.
+- Post-it sorumluluğu: jeton 401 olduğu için not alınamıyor/yazılamıyor. Anonim okuma: 20 not.
+  Sahipsiz açık #207; Emre cevabı sonrası sahipsiz #198 #187 #132 #133; sahipli ve sıra Claude'da #206 #193 #186 #175.
+  #210 #212 #213 karar bekliyor (başlatılmadı).
 
 ## Yapılacak
-- Jeton sınaması. Yeni görev yoksa UMIT boş; süren ajan yok.
+- Jeton gelince post-it: 1 not = 1 yeni oturum, aynı anda en çok 1.
 
 ## Emre'den beklenen
-- GitHub jetonu. · Worktree silme onayı. · m-024951 (1512 vasallık).
-- Arşiv (araç yok): "UMIT 29 KASIM", "UMIT 13 KASIM OTURUMU". · /rename UMIT 8 ARALIK, /remote-control.
+- GitHub jetonu (post-it işini bu tutuyor). · Worktree silme onayı. · m-024951.
+- Arşiv: "UMIT 29 KASIM", "UMIT 13 KASIM OTURUMU". · /rename, /remote-control.
 
 ## Ölçülemeyen
-- Haftalık kullanım payı. denetle koşmadı.
+- Haftalık kullanım payı. 8 dil tarayıcıda denenmedi; çeviri niteliği ölçülmedi.
