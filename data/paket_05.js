@@ -1037,7 +1037,7 @@ window.DEVLETLER = [
     { kimlik:"m-023920", odak_yer:["Serez","Üsküp"], t:"1346-04-16", tur:"hukumdar", b:"Üsküp'te resmî imparatorluk tacı giydi, başkenti Serez'e taşıdı" },
     { kimlik:"m-023996", odak_yer:["Serez"], t:"1355-12-20", tur:"bolunme", b:"Duşan'ın ani ölümüyle imparatorluk parçalanmaya başladı" },
     { kimlik:"m-024079", odak_yer:["Çirmen","Meriç"], t:"1371-09-26", tur:"savas", b:"Çirmen (Meriç) Savaşı'nda ağır yenilgi" },
-    { kimlik:"m-024192", odak_yer:["Serez"], t:"1389-06-15", tur:"savas", b:"I. Kosova Savaşı sonrası Osmanlı'ya haraca bağlandı" },
+    { kimlik:"m-024192", odak_yer:["Serez"], t:"1389-06-15", tur:"savas", b:"I. Kosova Savaşı; Osmanlı hâkimiyeti daha Çirmen zaferinden sonra kabul edilmişti", kaynak:"TDV kosova-savaslari (F. Emecen) https://islamansiklopedisi.org.tr/kosova-savaslari ; TDV bayezid-i (H. İnalcık) https://islamansiklopedisi.org.tr/bayezid-i",  },
     { kimlik:"m-024295", odak_yer:["Serez"], t:"1402-01-01", tur:"son", b:"Stefan Lazarević'in despot unvanını almasıyla Sırp Despotluğu'na dönüştü" }
   ]
 },
@@ -1047,7 +1047,7 @@ window.DEVLETLER = [
   kaynak:"sirbistan",
   kronoloji:[
     { kimlik:"m-024291", odak_yer:["Belgrad"], t:"1402-01-01", tur:"kurulus", b:"Stefan Lazarević tarafından kuruldu, Osmanlı vasalı" },
-    { kimlik:"m-024441", odak_yer:["Belgrad"], t:"1427-01-01", tur:"hukumdar", b:"Đurađ Branković despot oldu, başkenti Belgrad'dan Smederevo'ya taşıdı" },
+    { kimlik:"m-024441", odak_yer:["Belgrad"], t:"1427-01-01", tur:"hukumdar", b:"Đurađ Branković despot oldu", kaynak:"TDV semendire (A. Fotić, M. Kiel) https://islamansiklopedisi.org.tr/semendire ; TDV belgrad https://islamansiklopedisi.org.tr/belgrad",  },
     { kimlik:"m-024503", odak_yer:["Semendire"], t:"1439-08-27", tur:"toprak-kayip", b:"Semendire ilk kez Osmanlı'ya düştü", kaynak:"TDV: semendire: 27 Ağustos 1439 (KRONO-BALKAN-B-0929 §2)" },
     { kimlik:"m-024529", odak_yer:["Semendire","Segedin"], t:"1444-08-15", tur:"toprak-kazanc", b:"Segedin Antlaşması ile Semendire ve despotluk toprakları geri verildi" },
     { kimlik:"m-024617", odak_yer:["Belgrad"], t:"1459-06-20", tur:"son", b:"Smederevo'nun düşüşüyle despotluk sona erdi" }
@@ -1060,9 +1060,9 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-022829", odak_yer:["Tırnova"], t:"1185-01-01", tur:"kurulus", b:"Asen kardeşler (İvan Asen ve Petâr) Bizans'a isyan ederek imparatorluğu yeniden kurdu" },
     { kimlik:"m-023147", odak_yer:["Tırnova"], t:"1230-03-09", tur:"toprak-kazanc", b:"Klokotnitsa zaferiyle II. İvan Asen döneminde imparatorluk en geniş sınırlarına ulaştı" },
-    { kimlik:"m-024073", odak_yer:["Tırnova","Vidin"], t:"1371-01-01", tur:"bolunme", b:"İvan Aleksandır'ın ölümüyle devlet Tırnova ve Vidin çarlıklarına bölündü" },
+    { kimlik:"m-024073", odak_yer:["Tırnova","Vidin"], t:"1371-01-01", tur:"bolunme", b:"İvan Aleksandır öldü; daha önce ayrılan Vidin ile Tırnova ayrı yönetimler olarak kaldı", kaynak:"TDV vidin (M. Kiel) https://islamansiklopedisi.org.tr/vidin ; Treccani, Enciclopedia Italiana, «Bulgaria» https://www.treccani.it/enciclopedia/bulgaria_(Enciclopedia-Italiana)/",  },
     { kimlik:"m-024225", odak_yer:["Tırnova"], t:"1393-06-17", tur:"toprak-kayip", b:"Tırnova düştü", kaynak:"TDV İslâm Ansiklopedisi, «Tırnova (Bulgaristan)» https://islamansiklopedisi.org.tr/tirnova--bulgaristan — «şehri tekrar zaptetti (17 Haziran 1393)»",  },
-    { kimlik:"m-024252", odak_yer:["Niğbolu"], t:"1396-09-25", tur:"savas", b:"Niğbolu'da Haçlı ordusuna galip gelindi" },
+    { kimlik:"m-024252", odak_yer:["Niğbolu"], t:"1396-09-25", tur:"savas", b:"Bayezid Niğbolu'da Haçlıları yendi, ardından Vidin'i Sratsimir'den aldı", kaynak:"TDV bayezid-i (H. İnalcık) https://islamansiklopedisi.org.tr/bayezid-i ; TDV vidin (M. Kiel) https://islamansiklopedisi.org.tr/vidin",  },
     { kimlik:"m-024253", odak_yer:["Vidin"], t:"1396-10-01", tur:"son", b:"Vidin'in düşüşüyle Bulgar Çarlığı sona erdi", kaynak:"TDV vidin (M. Kiel): Niğbolu'dan (25 Eylül 1396) sonra Bayezid Vidin Prensliği'ni kendi imparatorluğuna kattı (ayrı gün verilmiyor)",  }
   ]
 },
@@ -1074,7 +1074,7 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-024092", odak_yer:["Yayça"], t:"1377-01-01", tur:"kurulus", b:"Tvrtko I tarafından krallık ilan edildi" },
     { kimlik:"m-024201", odak_yer:["Yayça"], t:"1391-01-01", tur:"bolunme", b:"Tvrtko I'in ölümüyle taht kavgaları ve derebeylik parçalanması başladı" },
-    { kimlik:"m-024382", odak_yer:["Yayça"], t:"1414-01-01", tur:"antlasma", b:"Osmanlı'ya ilk kez haraç ödemeyi kabul etti" },
+    { kimlik:"m-024382", odak_yer:["Yayça"], t:"1428-01-01", tur:"antlasma", b:"Osmanlı'ya haraç ödemeyi kabul etti", kaynak:"TDV bosna-hersek https://islamansiklopedisi.org.tr/bosna-hersek ; Hrvatska enciklopedija «Bosna i Hercegovina» https://enciklopedija.hr/clanak/bosna-i-hercegovina",  },
     { kimlik:"m-024537", odak_yer:["Yayça"], t:"1448-01-01", tur:"bolunme", b:"Stjepan Vukčić Kosača güney topraklarında ayrı Hersek Dukalığı'nı kurdu",  },
     { kimlik:"m-024632", odak_yer:["Yayça"], t:"1461-11-01", tur:"hukumdar", b:"Son kral Stjepan Tomašević, Osmanlı'ya bağlılığı reddederek Papalık'tan yardım istedi" },
     { kimlik:"m-024641", odak_yer:["Yayça"], t:"1463-06-01", tur:"son", b:"Fatih'in seferiyle ilhak edildi", kaynak:"ÇELİŞKİ-1113 B1: yalnız 1463 yılı teyitli [gün teyitsiz]; bkz. künye ic_not_t" }
@@ -1127,7 +1127,7 @@ window.DEVLETLER = [
     { kimlik:"m-024417", odak_yer:["Bălți"], t:"1420-01-01", tur:"savas", b:"İlk Osmanlı akını Akkerman çevresine ulaştı" },
     { kimlik:"m-024720", odak_yer:["Bălți"], t:"1475-01-10", tur:"savas", b:"Ştefan cel Mare, Vaslui'de Osmanlı'yı yendi (Valea Albă'da ertesi yıl yenildi)", kaynak:"TDV: bogdan · romanya: Vaslui yenilgisi 1475 — YIL; gün 01-10 eski kayıttan (KRONO-TUNA-0929 A1)" },
     { kimlik:"m-024951", odak_yer:["Bălți"], t:"1512-01-01", tur:"antlasma", b:"Osmanlı vasalı statüsü kesinleşti" },
-    { kimlik:"m-025155", odak_yer:["Bălți"], t:"1538-09-14", tur:"savas", b:"Kanunî'nin seferiyle Petru Rareş tahttan indirildi, vasallık sıkılaştırıldı" },
+    { kimlik:"m-025155", odak_yer:["Bălți"], t:"1538-09-15", tur:"savas", b:"Kanunî'nin seferiyle Petru Rareş tahttan indirildi, vasallık sıkılaştırıldı", kaynak:"TDV suleyman-i (F. Emecen) https://islamansiklopedisi.org.tr/suleyman-i ; M. Guboğlu, Belleten 50/198 (1986) https://belleten.gov.tr/tam-metin/1922/tur",  },
     { kimlik:"m-027703", odak_yer:["Bălți"], t:"1859-02-05", tur:"birlesme", b:"Eflak ile birleşerek Romanya'nın temelini attı" }
   ]
 },
@@ -1594,7 +1594,7 @@ window.DEVLETLER = [
     { kimlik:"m-028573", odak_yer:["Saraybosna"], t:"1899-01-01", tur:"siyaset", b:"Müftü Ali Fehmi Câbiç liderliğinde, Avusturya-Macaristan idaresine karşı dinî özerklik (millet sistemi hakları) için bir mücadele başlatıldı", kaynak:"TDV: bosna-hersek — \"1899’da Mostar müftüsü Ali Fehmi Câbiç liderliğinde, Bosna-Hersek’teki bütün müslümanlar için dinî sahada ve eğitimde otonomi verilmesi yolunda kararlı bir mücadele başlatıldı.\". Gün YOK, YYYY-01-01 kaba." },
     { kimlik:"m-028648", odak_yer:["İstanbul"], t:"1902-01-01", tur:"siyaset", b:"Ali Fehmi Câbiç İstanbul'a gittikten sonra Bosna'ya dönmesi yasaklandı (gün bilinmiyor).", kaynak:"TDV İslâm Ansiklopedisi, BOSNA-HERSEK maddesi, https://islamansiklopedisi.org.tr/bosna-hersek" },
     { kimlik:"m-028733", odak_yer:["Saraybosna"], t:"1906-01-01", tur:"siyaset", b:"Ali Bey Ferdus başkanlığında Müslüman halk teşkilatı yürütme meclisi seçildi; adlî idare ayrıldı (gün bilinmiyor).", kaynak:"TDV İslâm Ansiklopedisi, BOSNA-HERSEK maddesi, https://islamansiklopedisi.org.tr/bosna-hersek" },
-    { kimlik:"m-028760", odak_yer:["Saraybosna"], t:"1908-10-06", tur:"son", b:"Avusturya-Macaristan resmen ilhak etti" }
+    { kimlik:"m-028760", odak_yer:["Saraybosna"], t:"1908-10-07", tur:"son", b:"Avusturya-Macaristan resmen ilhak etti", kaynak:"TDV bosna-hersek https://islamansiklopedisi.org.tr/bosna-hersek ; Hrvatska enciklopedija «Aneksija Bosne i Hercegovine» https://enciklopedija.hr/clanak/aneksija-bosne-i-hercegovine",  }
   ]
 },
 { id:"girit-devleti", ad:"Girit Devleti (Özerk)", tur:"gecici-isgal", bolge:"balkanlar",
@@ -1722,7 +1722,7 @@ window.DEVLETLER = [
   kaynak:"bulgaristan",
   kronoloji:[
     { kimlik:"m-028758", odak_yer:["Sofya"], t:"1908-10-05", tur:"kurulus", b:"Ferdinand, Bulgaristan'ın tam bağımsızlığını ve kendi Çarlığını ilan etti" },
-    { kimlik:"m-028823", odak_yer:["Sofya"], t:"1912-10-08", tur:"savas", b:"Balkan Savaşları'na girdi" },
+    { kimlik:"m-028823", odak_yer:["Sofya"], t:"1912-10-18", tur:"savas", b:"Balkan Savaşları'na girdi", kaynak:"Hrvatska enciklopedija «Balkanski ratovi» https://enciklopedija.hr/clanak/balkanski-ratovi ; EBSCO Research Starters «Balkan Wars» (Keleher, Rollyson, 2021) https://www.ebsco.com/research-starters/diplomacy-and-international-relations/balkan-wars/",  },
     { kimlik:"m-028844", odak_yer:["Sofya"], t:"1913-06-29", tur:"savas", b:"II. Balkan Savaşı'nda eski müttefiklerine yenilip toprak kaybetti" },
     { kimlik:"m-029906", odak_yer:["Sofya"], t:"1946-09-08", tur:"siyaset", b:"Halk oylamasıyla monarşinin kaldırılmasına karar verildi", kaynak:"TDV: bulgaristan: '8 Eylül 1946'da yapılan halk oylamasıyla cumhuriyet ilân edildi'" }
   ]
@@ -1737,7 +1737,7 @@ window.DEVLETLER = [
     { kimlik:"m-028263", odak_yer:["Bükreş"], t:"1886-03-03", tur:"antlasma", b:"Bükreş Antlaşması savaşı bitirdi ve savaş öncesi Sırp-Bulgar sınırını yeniden kurdu.", kaynak:"Britannica, Treaty of Bucharest (1886), https://www.britannica.com/topic/Treaty-of-Bucharest-Balkan-history-1886" },
     { kimlik:"m-028318", odak_yer:["Belgrad"], t:"1889-03-06", tur:"hukumdar", b:"I. Milan oğlu Aleksandar lehine tahttan çekildi; Aleksandar Mart 1889'da tahta çıktı ve vesayet heyeti kuruldu.", kaynak:"Britannica, Milan IV; Britannica, Alexander (king of Serbia), https://www.britannica.com/biography/Alexander-king-of-Serbia" },
     { kimlik:"m-028679", odak_yer:["Belgrad"], t:"1903-06-11", tur:"hukumdar", b:"Mayıs Darbesi: subaylar saraya girip Kral Aleksandar'ı ve Draga'yı öldürdü (Eski takvimle 29 Mayıs); ardından I. Petar kral seçildi.", kaynak:"Britannica, Alexander (king of Serbia), https://www.britannica.com/biography/Alexander-king-of-Serbia ; Britannica, Peter I (king of Serbia), https://www.britannica.com/biography/Peter-I-king-of-Serbia" },
-    { kimlik:"m-028824", odak_yer:["Belgrad"], t:"1912-10-08", tur:"savas", b:"Balkan Savaşları'na girdi, Kosova ve Makedonya'yı aldı" },
+    { kimlik:"m-028824", odak_yer:["Belgrad"], t:"1912-10-18", tur:"savas", b:"Balkan Savaşları'na girdi, Kosova ve Makedonya'yı aldı", kaynak:"Hrvatska enciklopedija «Balkanski ratovi» https://enciklopedija.hr/clanak/balkanski-ratovi ; EBSCO Research Starters «Balkan Wars» (Keleher, Rollyson, 2021) https://www.ebsco.com/research-starters/diplomacy-and-international-relations/balkan-wars/",  },
     { kimlik:"m-028850", odak_yer:["Bükreş"], t:"1913-08-10", tur:"antlasma", b:"Bükreş Antlaşması ile II. Balkan Savaşı bitti; Sırbistan Kosova ve Vardar Makedonyası'nı elinde tuttu.", kaynak:"TDV İslâm Ansiklopedisi, GİRİT maddesi (tarih), https://islamansiklopedisi.org.tr/girit ; SIRBİSTAN maddesi, https://islamansiklopedisi.org.tr/sirbistan" },
     { kimlik:"m-028866", odak_yer:["Belgrad"], t:"1914-06-24", tur:"hukumdar", b:"Yaşlı ve hasta Kral I. Petar, oğlu Veliaht Aleksandar'ı naip atadı.", kaynak:"Britannica, Peter I (king of Serbia), https://www.britannica.com/biography/Peter-I-king-of-Serbia" },
     { kimlik:"m-028891", odak_yer:["Belgrad"], t:"1915-01-01", tur:"isgal", b:"Almanya ve Bulgaristan'ın Ekim 1915 taarruzu üzerine zayıflamış Sırp ordusu iki cephede dayanamayıp Arnavutluk üzerinden Adriyatik kıyısına çekildi (gün bilinmiyor).", kaynak:"Britannica, Peter I (king of Serbia), https://www.britannica.com/biography/Peter-I-king-of-Serbia" },
@@ -2487,7 +2487,7 @@ window.DEVLETLER = [
   kaynak:"dubrovnik",
   kronoloji:[
     { kimlik:"m-024040", odak_yer:["Dubrovnik"], t:"1365-01-01", tur:"antlasma", b:"I. Murad'a elçi gönderip haraç karşılığı Osmanlı himayesine girdi" },
-    { kimlik:"m-024610", odak_yer:["Dubrovnik"], t:"1458-01-01", tur:"antlasma", b:"Yıllık haracı Fatih döneminde 12.500 flori düzeyine çıktı" },
+    { kimlik:"m-024610", odak_yer:["Dubrovnik"], t:"1478-01-01", tur:"antlasma", b:"Yıllık haraç gümrük resmiyle birleştirilip 12.500 filoriye yükseltildi", kaynak:"TDV dubrovnik (Ş. Turan) https://islamansiklopedisi.org.tr/dubrovnik ; Hrvatska enciklopedija «Dubrovačka Republika» https://www.enciklopedija.hr/clanak/dubrovacka-republika",  },
     { kimlik:"m-025967", odak_yer:["Dubrovnik"], t:"1699-01-26", tur:"toprak-kayip", b:"Karlofça ile Avusturya Dalmaçya'yı aldı, Osmanlı bağı zayıfladı" },
     { kimlik:"m-026833", odak_yer:["Dubrovnik"], t:"1806-05-27", tur:"isgal", b:"Fransız kuvvetleri şehri işgal etti" },
     { kimlik:"m-026881", odak_yer:["Dubrovnik"], t:"1808-01-31", tur:"son", b:"Mareşal Marmont cumhuriyeti resmen ilga etti" }
@@ -2499,7 +2499,7 @@ window.DEVLETLER = [
   kaynak:"bosna-hersek",
   kronoloji:[
     { kimlik:"m-024486", odak_yer:["Trebinye"], t:"1435-01-01", tur:"kurulus", b:"Stjepan Vukčić Kosača, doğu Bosna'da fiilî özerk beyliğini kurdu" },
-    { kimlik:"m-024535", odak_yer:["Trebinye"], t:"1448-01-01", tur:"hukumdar", b:"İmparator III. Friedrich'ten \"Herceg\" (dük) unvanını aldı" },
+    { kimlik:"m-024535", odak_yer:["Trebinye"], t:"1448-01-01", tur:"hukumdar", b:"Stjepan Vukčić Kosača kendini herceg (dük) ilan etti", kaynak:"Hrvatski biografski leksikon «Kosače» https://hbl.lzmk.hr/clanak/kosace ; M. Premović, Hercegovina 3 (2017), özet https://hrcak.srce.hr/clanak/275978 ; TDV bosna-hersek https://islamansiklopedisi.org.tr/bosna-hersek",  },
     { kimlik:"m-024656", odak_yer:["Trebinye"], t:"1466-01-01", tur:"hukumdar", b:"Stjepan Vukčić öldü, oğulları arasında bölünme başladı" },
     { kimlik:"m-024769", odak_yer:["Trebinye"], t:"1482-01-01", tur:"son", b:"Osmanlı, son Kosača kalelerini (Herceg Novi çevresi dahil) ele geçirdi" }
   ]
@@ -14041,7 +14041,7 @@ window.DEVLETLER = [
     { kimlik:"m-020886", odak_yer:["Sofya"], t:"0809-01-01", tur:"toprak-kazanc", b:"Han Krum Serdika'yı (Sofya) ele geçirdi.", kaynak:"https://en.wikipedia.org/wiki/First_Bulgarian_Empire (Fine 1983; Theophanes Confessor)" },
     { kimlik:"m-020894", odak_yer:["Preslav"], t:"0811-07-26", tur:"savas", b:"Krum Varbitsa Geçidi'nde Bizans imparatoru I. Nikephoros'un ordusunu bozguna uğrattı; imparator öldü.", kaynak:"https://en.wikipedia.org/wiki/Battle_of_Varbitsa_Pass (Theophanes Confessor, Chronographia; Hupchick 2017; Sophoulis 2012)" },
     { kimlik:"m-020902", odak_yer:["Preslav"], t:"0814-04-13", tur:"hukumdar", b:"Han Krum öldü; Omurtag Bulgar tahtına geçti.", kaynak:"Encyclopaedia Britannica «Krum» (died April 13, 814); Fine 1983",  },
-    { kimlik:"m-021028", odak_yer:["Preslav"], t:"0864-01-01", tur:"siyaset", b:"Boris I Hristiyanlığı kabul etti (Bizans imparatoru III. Mikhail vaftiz babası, Mikhail adını aldı).", kaynak:"https://en.wikipedia.org/wiki/First_Bulgarian_Empire (Whittow 1996, Making of Byzantium) ; https://en.wikipedia.org/wiki/Boris_I_of_Bulgaria" },
+    { kimlik:"m-021028", odak_yer:["Preslav"], t:"0865-01-01", tur:"siyaset", b:"Boris I Hristiyanlığı kabul etti (Bizans imparatoru III. Mikhail vaftiz babası, Mikhail adını aldı).", kaynak:"TDV bulgaristan https://islamansiklopedisi.org.tr/bulgaristan ; Treccani, Enciclopedia Italiana, «Bulgaria» https://www.treccani.it/enciclopedia/bulgaria_(Enciclopedia-Italiana)/",  },
     { kimlik:"m-021123", odak_yer:["Preslav"], t:"0893-01-01", tur:"baskent", b:"Preslav Konseyi'nde Slavca ayinlerde Yunancanın yerini aldı ve başkent Pliska'dan Preslav'a taşındı.", kaynak:"https://en.wikipedia.org/wiki/First_Bulgarian_Empire (Fine 1983; Whittow 1996)" },
     { kimlik:"m-021230", odak_yer:["Preslav"], t:"0913-01-01", tur:"hukumdar", b:"Simeon I çar (imparator) unvanını aldı.", kaynak:"https://en.wikipedia.org/wiki/First_Bulgarian_Empire (Fine 1983; Whittow 1996)" },
     { kimlik:"m-021262", odak_yer:["Preslav"], t:"0917-08-20", tur:"savas", b:"Anchialos (Akheloos) Savaşı'nda Simeon Bizans ordusunu ezici biçimde yendi.", kaynak:"The Oxford Encyclopedia of Medieval Warfare and Military Technology (Oxford University Press 2010), «Anchialos, Battle of» (J. Shepard) https://www.oxfordreference.com/display/10.1093/acref/9780195334036.001.0001/acref-9780195334036-e-0045 — «Symeon inflicted a crushing defeat on a Byzantine army on 20 August 917» ; https://en.wikipedia.org/wiki/Battle_of_Achelous_(917) (Stephenson 2004)" },
@@ -18271,7 +18271,7 @@ window.DEVLETLER = [
   ] },
 { id:"yunan-izmir-bolgesi", ad:"İzmir Yunan İşgal Bölgesi", tur:"isgal-idaresi", bolge:"anadolu", f:"1919-05-15", t:"1922-09-09", baskent:"İzmir", ozet:"15 Mayıs 1919'da Yunan çıkarmasıyla kurulan 'İzmir Bölgesi' işgal idaresi (Yüksek Komiser A. Stergiadis); 9 Eylül 1922'de Türk ordusunun İzmir'e girmesiyle bitti.", kaynak:"TDV Islam Ansiklopedisi 'Izmir' (islamansiklopedisi.org.tr/izmir) — «İzmir için en büyük felâket ise 15 Mayıs 1919'da başlayıp 9 Eylül 1922'ye kadar süren Yunan işgali oldu.»",  kronoloji:[
     { kimlik:"m-029118", odak_yer:["İzmir"], t:"1919-05-15", tur:"isgal", b:"Yunan birlikleri İzmir'e çıktı, işgal idaresi başladı; olaylarda yüzlerce Türk ve yaklaşık 100 Rum öldü.", kaynak:"Occupation of Smyrna (Wikipedia, ikincil); gaziakademikbakis.com makalesi; fhw.gr" },
-    { kimlik:"m-029200", odak_yer:["İzmir"], t:"1920-07-22", tur:"savas", b:"Yunan kuvvetleri Milne Hattı'nı geçerek Anadolu içlerine ilerlemeye başladı.", kaynak:"Occupation of Smyrna (Wikipedia, ikincil)" },
+    { kimlik:"m-029200", odak_yer:["İzmir"], t:"1920-06-22", tur:"savas", b:"Yunan kuvvetleri Milne Hattı'nı geçerek Anadolu içlerine ilerlemeye başladı.", kaynak:"TDV milli-mucadele (C. Küçük) https://islamansiklopedisi.org.tr/milli-mucadele",  },
     { kimlik:"m-029206", odak_yer:["İzmir"], t:"1920-08-10", tur:"antlasma", b:"Sevr Antlaşması İzmir bölgesini beş yıl süreyle Yunan idaresine bıraktı (Türk egemenliği nominal).", kaynak:"Occupation of Smyrna (Wikipedia, ikincil); Sevr Antlaşması metni" },
     { kimlik:"m-029341", odak_yer:["İzmir"], t:"1922-09-09", tur:"son", b:"Mustafa Kemal'in ordusu İzmir'e girdi, Yunan idaresi çöktü.", kaynak:"Occupation of Smyrna; gaziakademikbakis.com" }
   ] },
