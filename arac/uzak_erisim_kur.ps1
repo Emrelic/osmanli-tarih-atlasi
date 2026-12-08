@@ -2,8 +2,8 @@
 # Run by the owner, in an ADMINISTRATOR PowerShell, on each PC, from inside the atlas repo:
 #   powershell -ExecutionPolicy Bypass -File arac\uzak_erisim_kur.ps1 -Ad KASA -Anahtar "ssh-ed25519 AAAA... mac"
 # For another project add:  -Proje eczasist -Depo C:\path\to\project
-# What it does: installs OpenSSH Server, key login only, port 22 reachable ONLY from Tailscale
-# addresses (100.64.0.0/10), adds the Mac's PUBLIC key, and registers the scheduled task
+# What it does: on a PC with NO SSH server, installs OpenSSH Server (key login only, port 22 only
+# from Tailscale 100.64.0.0/10). On every PC adds the Mac's PUBLIC key and registers the scheduled task
 # Koordinator-<Proje> (no trigger; runs only while this user is logged on).
 # ASCII only on purpose (PowerShell 5.1).
 param(
@@ -19,8 +19,13 @@ $admin = ([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdenti
 if (-not $admin) { throw 'Run this in an administrator PowerShell.' }
 if ($Anahtar -notmatch '^ssh-(ed25519|rsa) ') { throw 'Give the PUBLIC key line (starts with ssh-ed25519).' }
 
-$cap = Get-WindowsCapability -Online -Name 'OpenSSH.Server*'
-if ($cap.State -ne 'Installed') { Add-WindowsCapability -Online -Name $cap.Name | Out-Null }
+# If an SSH server is already there, other things may depend on its login and firewall settings:
+# then only ADD the key and leave those settings alone.
+$vardi = [bool](Get-Service -Name sshd -ErrorAction SilentlyContinue)
+if (-not $vardi) {
+    $cap = Get-WindowsCapability -Online -Name 'OpenSSH.Server*'
+    Add-WindowsCapability -Online -Name $cap.Name | Out-Null
+}
 Set-Service -Name sshd -StartupType Automatic
 Start-Service sshd
 
@@ -31,19 +36,20 @@ if (-not (Test-Path $dosya) -or -not (Select-String -Path $dosya -SimpleMatch $A
 }
 icacls $dosya /inheritance:r /grant '*S-1-5-32-544:F' '*S-1-5-18:F' | Out-Null
 
-$conf = "$env:ProgramData\ssh\sshd_config"
-$metin = Get-Content $conf
-if ($metin -notcontains 'PasswordAuthentication no') {
+if ($vardi) {
+    Write-Host 'SSH server was already installed: login and firewall settings left unchanged.'
+} else {
+    $conf = "$env:ProgramData\ssh\sshd_config"
+    $metin = Get-Content $conf
     Copy-Item $conf "$conf.yedek" -Force
     Set-Content -Path $conf -Value (@('PasswordAuthentication no') + $metin) -Encoding ascii
+    Get-NetFirewallRule -Name 'OpenSSH-Server-In-TCP' -ErrorAction SilentlyContinue | Disable-NetFirewallRule
+    if (-not (Get-NetFirewallRule -Name 'Atlas-SSH-Tailscale' -ErrorAction SilentlyContinue)) {
+        New-NetFirewallRule -Name 'Atlas-SSH-Tailscale' -DisplayName 'SSH (Tailscale only)' -Direction Inbound `
+            -Protocol TCP -LocalPort 22 -RemoteAddress '100.64.0.0/10' -Action Allow | Out-Null
+    }
+    Restart-Service sshd
 }
-
-Get-NetFirewallRule -Name 'OpenSSH-Server-In-TCP' -ErrorAction SilentlyContinue | Disable-NetFirewallRule
-if (-not (Get-NetFirewallRule -Name 'Atlas-SSH-Tailscale' -ErrorAction SilentlyContinue)) {
-    New-NetFirewallRule -Name 'Atlas-SSH-Tailscale' -DisplayName 'SSH (Tailscale only)' -Direction Inbound `
-        -Protocol TCP -LocalPort 22 -RemoteAddress '100.64.0.0/10' -Action Allow | Out-Null
-}
-Restart-Service sshd
 
 $kaynak = Split-Path $PSScriptRoot -Parent
 if (-not $Depo) { $Depo = $kaynak }
