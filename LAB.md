@@ -15,6 +15,9 @@
 
 - TDV ham eşleme (arac/tdv_ham_esle.py, 93 madde birebir: GÜN 5/YIL 68/±1 12/YOK 8) + R5 görsel denetimi (arac/gorsel_denetle.py; 21 CC BY açık soru, 35 uzak url, Commons 429 → ölçülemedi) → b2cab8134.
 
+- Parti 6 (4600f9b60): yeni kişi/ek okuma/görsel partileri denetlendi. gorsel_bizans 11 yerel resim dalda yok; Commons lisansları uyuşuyor; ek okuma ciddi sorun 0; kişi teyit turu doğru.
+- Arşiv adayları (araç yok): "LAB" [653f70], "lab asist" [94b5e0] — çevrimdışı. Bu oturum (atlas-b3) emekliliğe hazır.
+
 ## Yarım (neden, nerede)
 - Eski worktree silme (lab-yazilim-denetim-1130, sehir-afrika-1116, scratchpad/deneme, C:/atlas-tahta) + stash drop:
   otomatik izin sınıflandırıcısı REDDETTİ. Hepsi yedekli; Emre elle yapmalı ya da izin vermeli.
