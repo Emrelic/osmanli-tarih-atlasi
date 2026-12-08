@@ -30,5 +30,14 @@
 - Düzeltilecek (dolgu bitince): arac/dolgu.py işçi yenileme ölçütü macOS'ta ayak izine bakmalı.
 - Emre'den: #210/#212/#213 · UMIT jeton + worktree silme · LAB worktree silme · depo/Pages · site girişi · ~121 MiB · A∪dolgu çizgi/desen.
 
+## 22:50 güncellemesi
+- Dolgu 22:46'da dilim 132/236, takas 310 MB; kaba hız ~4 dilim/saat ⇒ bitiş Çarşamba akşamı ile Perşembe sabahı arası (tahmin).
+- Emre kararı: Roma görsellerinde PD/CC0 + CC BY/BY-SA kabul (yazar+lisans gösterilir, dosyalar bağlamada kopyalanır).
+  Çeviri: Çarşamba paya bakılıp karar.
+- Arşiv (Emre emri): MACAIR 4 KASIM arşivlendi. MACAIR 8 ARALIK arşivlenemedi (açık Remote Control) — Emre kenar çubuğundan.
+  MACBOOK AIR 29 KASIM + Motor düzeltmeleri duruyor: arşivlenirse motor worktree'si (1,4 GB, commit dışı çıktılar) silinir; Emre'ye soruldu.
+  Bulut oturumları buradan arşivlenemez. Öteki 5 makineye aynı emir iletildi.
+- Haftalık kullanım 22:46'da %66.
+
 ## Bütçe
 - 21:46 haftalık %62; tavan %96; sıfırlama Perşembe 00:00.
