@@ -17,12 +17,17 @@
 //         Romanis (roman-emperors.sites.luc.edu/zoep.htm) — okundu.
 //  [DIR-NIK] D. R. F. Maynard, «Nicephorus III Botaniates (1078-1081)», De
 //         Imperatoribus Romanis (roman-emperors.sites.luc.edu/nickiii.htm) — okundu.
+// İKİNCİ TUR (8 Aralık): Cambridge Medieval History IV (1923; kronoloji tablosu dahil),
+//  Vasiliev (1952), Finlay 716-1057 ve Finlay History of Greece vol. III (1057-1453) OKUNDU;
+//  TDV «Alparslan» ve «Malazgirt Muharebesi» maddeleri okundu. Günler ilgili maddenin
+//  ic_not'unda kaynağıyla yazılıdır.
 // OKUNMADI / ULAŞILAMADI: Britannica (HTTP 403), PBW (bot koruması),
 //  Oxford Dictionary of Byzantium, Treadgold, Ostrogorsky, Skylitzes, Psellos
 //  (metin açılmadı). Günü yalnız Vikipedi/arama özetinde gördüğüm tarihler
 //  (867-09-24 Michael III; 869-870 konsili maddesi SİLİNDİ; 917-08-20 Anchialos;
-//  941 Rus saldırısı; 1054-07-16 Humbert bulası; 1025-12-15 Basileios II ölümü)
-//  DAYANAK SAYILMADI: ya yıl yazıldı ya madde alınmadı.
+//  941 Rus saldırısı; 1054-07-16 Humbert bulası)
+//  DAYANAK SAYILMADI: ya yıl yazıldı ya madde alınmadı. (1025-12-15 ve 917-08-20 sonradan
+//  CMH IV tablosunda okundu; 1025-12-15 maddesi o kaynakla güne çıktı.)
 //
 // ZATEN VAR (yazılmadı): 961 Girit · 962 Halep · 965 Tarsus/Misis ·
 //  969-10-28 Antakya · 963/969 Nikephoros Phokas cülûs/ölümü ve Tzimiskes ·
@@ -39,17 +44,19 @@
 window.KRONOLOJI_BIZANS_R3C = [
 
 // ═══════════ I. MAKEDONYA HANEDANI'NIN KURULUŞU (867-912) ═══════════
-{ t:"0886-01-01", gun:"(yıl)", b:"I. Basileios öldü, VI. Leon tahta çıktı", tur:"hukumdar",
+{ t:"0886-08-29", gun:"29 Ağustos 886", b:"I. Basileios öldü, VI. Leon tahta çıktı", tur:"hukumdar",
   onem:4, dunya:1, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-kisiler","konu-hanedan"],
   yer_id:"İstanbul",
   d:"Hanedanın kurucusunun ölümüyle oğlu Leon (Bilge) hükümdar oldu. Leon'un yirmi altı yıllık saltanatında Bizans hukuku Yunanca yeniden düzenlendi, ama Bulgar tehdidi büyüdü.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «886 Leon VI» (okundu; yalnız yıl)" },
+  kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «886 Leon VI» (okundu; yalnız yıl) · Cambridge Medieval History IV (1923), Basileios I ve VI. Leon bölümü — «he died on 29 August 886» (Konstantinopolis'te; okundu) ve Ermeni krallığı bölümü «Basil died (29 August 886)» (okundu)",
+  ic_not:"Gün: CMH IV'ün iki ayrı bölümünde 29 Ağustos 886 (tek kaynak ailesi; bağımsız ikinci gün kaynağı yok). Finlay (716-1057, 1856) yalnız yıl verir; Vasiliev (1952) 886 yılını verir, gün yok. Çift teyit yazılmadı. Leon'un cülûs günü ölüm gününe eşit alındı (CMH: Basileios öldü, imparatorluğu Leon'a bıraktı)." },
 
-{ t:"0913-01-01", gun:"(yıl)", b:"VII. Konstantinos çocuk yaşta tahta geçti (Aleksandros'un kısa saltanatı sona erdi)", tur:"hukumdar",
+{ t:"0913-06-06", gun:"6 Haziran 913", b:"VII. Konstantinos çocuk yaşta tahta geçti (Aleksandros'un kısa saltanatı sona erdi)", tur:"hukumdar",
   onem:4, dunya:1, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-kisiler","konu-hanedan"],
   yer_id:"İstanbul",
   d:"VI. Leon'un kardeşi Aleksandros 912-913'te kısa süre hükümdar kaldı; ardından Leon'un oğlu VII. Konstantinos (Porphyrogennetos) tahtın sahibi oldu. Çocuk imparatorun yaşı, naiplik ve komutan rekabeti on yıllarca sürecek iktidar mücadelesini açtı.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «912-913 Aleksandros; 913-959 Konstantinos VII» (okundu; yalnız yıl)" },
+  kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «912-913 Aleksandros; 913-959 Konstantinos VII» (okundu; yalnız yıl) · Cambridge Medieval History IV (1923), Leon VI sonrası bölüm — Aleksandros «died ... on 6 June 913» (okundu)",
+  ic_not:"Gün: Aleksandros'un ölümü 6 Haziran 913 (CMH IV, bir bölüm). CMH IV'ün başka bir bölümü aynı günü '6 June 912' yazar (yıl çelişkisi içte; 912'de Aleksandros'un 'naibi' olduğu, 913 Haziran'ı ölümü anlatıldığından 913 alındı; TDV 912-913 ve Finlay 'Reign of Alexander 912-913' ile uyumlu). Konstantinos 908'den beri ortak imparatordu; madde onun tek başına hükümdarlığını işaretler. Tek gün kaynağı (CMH); çift teyit değil." },
 
 // ═══════════ II. LEKAPENOSLAR ve ŞARKTA GENİŞLEME (920-969) ═══════════
 { t:"0920-01-01", gun:"(yıl)", b:"I. Romanos Lekapenos ortak imparator oldu", tur:"hukumdar",
@@ -57,7 +64,7 @@ window.KRONOLOJI_BIZANS_R3C = [
   yer_id:"İstanbul",
   d:"Donanma komutanı Romanos, genç imparatorun kayınpederi olarak taç giyip fiilen devleti yönetti. Yirmi dört yıllık yönetimi Bulgar savaşını barışla bitirdi ve şarktaki yeni saldırıların zeminini hazırladı.",
   kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «920-944 Romanos I Lekapenos» (okundu; yalnız yıl)",
-  ic_not:"17 Aralık 920 günü arama özetinde görüldü (akademik kaynak okunmadı); yıl yazıldı." },
+  ic_not:"HAKEMLİK SÜRÜYOR (yıl): taç giyme günü 17 Aralık. CMH IV (1923, Romanos Lekapenos bölümü) 'Eylül 919'da Caesar, sonra 17 Aralık'ta imparator' der (yıl yazmaz, anlatı sırası 919'u düşündürür); Finlay (716-1057, s. dipnotu) 'crowned ... 17th December 919'; TDV «Bizans» saltanatı 920-944 verir. CMH ve Finlay günde (17 Aralık) uyuşur ama yılda TDV'den ayrışır; CMH/Finlay birbirinden bağımsız sayılamadığı için TDV yılı (920) kalır ve gün yazılmadı. Vasiliev (1952) gün vermez." },
 
 { t:"0943-01-01", gun:"(yıl)", b:"Bizans orduları Meyyafarikin, Amid, Dara ve Nusaybin'i aldı", tur:"toprak-kazanc",
   onem:4, dunya:2, kapsam:"dis", etiket:["savas","toprak-kazanc","konu-askeri"],
@@ -65,18 +72,19 @@ window.KRONOLOJI_BIZANS_R3C = [
   d:"Kourkouas'un seferleri Yukarı Mezopotamya'nın bu şehirlerini Bizans'a kattı. Bizans sınırı, yüzyıllar sonra ilk kez Dicle-Fırat arasında derinleşti.",
   kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «943: Meyyafarikin, Âmid, Dara, Nusaybin» (okundu; yalnız yıl)" },
 
-{ t:"0944-01-01", gun:"(yıl)", b:"I. Romanos oğulları tarafından devrildi; VII. Konstantinos tek başına hükümdar oldu", tur:"hukumdar",
+{ t:"0944-12-16", gun:"16 Aralık 944", b:"I. Romanos oğulları tarafından devrildi; VII. Konstantinos tek başına hükümdar oldu", tur:"hukumdar",
   onem:4, dunya:1, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-kisiler","konu-hanedan"],
   yer_id:"İstanbul",
   d:"Romanos, kendi oğullarının darbesiyle tahttan indirildi; ardından Makedonya hanedanının meşru varisi VII. Konstantinos iktidarı tek başına devraldı. Böylece Lekapenos kolu eski hanedana yerini bıraktı.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «944» (okundu; yalnız yıl)",
-  ic_not:"Darbe günü kaynaklarda 16 ya da 20 Aralık 944 diye değişir (arama özeti; akademik metin okunmadı); yıl yazıldı. Oğulların da tasfiyesi 27 Ocak 945 olarak anılır." },
+  kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «944» (okundu; yalnız yıl) · Cambridge Medieval History IV (1923), Konstantinos VII bölümü ve kronoloji tablosu — «on 16 December 944» oğulları babalarını Proti adasına sürdü (okundu)",
+  ic_not:"Gün: 16 Aralık 944 (CMH IV, metin + tablo). Finlay (716-1057) yalnız 'December 944' ve oğulların tasfiyesi 27 Ocak 945 der (ay uyumlu, gün yok). Önceki nottaki '20 Aralık' seçeneği yalnız arama özetindeydi, okunan kaynaklarda yok. Tek gün kaynağı; çift teyit değil." },
 
-{ t:"0959-01-01", gun:"(yıl)", b:"VII. Konstantinos öldü, II. Romanos tahta çıktı", tur:"hukumdar",
+{ t:"0959-11-09", gun:"9 Kasım 959", b:"VII. Konstantinos öldü, II. Romanos tahta çıktı", tur:"hukumdar",
   onem:3, dunya:1, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-kisiler","konu-hanedan"],
   yer_id:"İstanbul",
   d:"Uzun yıllar yazar ve devlet adamı olarak yönetmiş imparatorun ölümüyle oğlu II. Romanos hükümdar oldu. Dört yıllık kısa saltanatında ordu komutanları, özellikle Nikephoros Phokas, devletin gerçek gücü hâline geldi.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «959-963 Romanos II» (okundu; yalnız yıl)" },
+  kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «959-963 Romanos II» (okundu; yalnız yıl) · Cambridge Medieval History IV (1923), Konstantinos VII bölümü ve tablo — «expiring on 9 November» 959 (okundu)",
+  ic_not:"Gün: 9 Kasım 959 (CMH IV, metin + kronoloji tablosu: '959 (9 Nov.) Death of Constantine VII and accession of Romanus II'). Tek kaynak ailesi; Finlay ve Vasiliev gün vermez/okunan yerde yok." },
 
 { t:"0965-01-01", gun:"(yıl)", b:"Kıbrıs Müslümanlardan geri alındı", tur:"toprak-kazanc",
   onem:4, dunya:2, kapsam:"dis", etiket:["savas","toprak-kazanc","konu-askeri","konu-deniz"],
@@ -97,11 +105,12 @@ window.KRONOLOJI_BIZANS_R3C = [
   d:"Suriye seferinde Bizans ordusu Beyrut'un kuzeyine ve Şam civarına çıktı; Filistin'in artık Fâtımîler'in elinde olması yüzünden Kudüs'e yönelen girişimden sonuç alınamadı. Bu, Bizans'ın Suriye'deki ilerleyişinin en uç noktasıdır.",
   kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «975: Beyrut'un kuzeyi, Şam yöresi; Kudüs girişimi» (okundu; yalnız yıl)" },
 
-{ t:"0976-01-01", kesinlik:"ay", gun:"Ocak 976 (gün yok)", b:"Tzimiskes öldü; genç II. Basileios fiilen iktidarı aldı", tur:"hukumdar",
+{ t:"0976-01-10", gun:"10 Ocak 976", b:"Tzimiskes öldü; genç II. Basileios fiilen iktidarı aldı", tur:"hukumdar",
   onem:5, dunya:2, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-kisiler","konu-hanedan"],
   yer_id:"İstanbul",
   d:"Tzimiskes'in ölümüyle yirmi yaşlarındaki II. Basileios yetişkin hükümdar olarak iktidara geçti; elli yıllık saltanatı Bizans'ın en geniş sınırlarına ulaşmasını sağlayacaktı. Başlangıçta komutan ailelerinin isyanlarıyla boğuşmak zorunda kaldı.",
-  kaynak:"C. Holmes, «Basil II (976-1025)», De Imperatoribus Romanis, roman-emperors.sites.luc.edu/basilii.htm — «When [Tzimisces] died in January 976, Basil aged about twenty, assumed adult rule.» (okundu)" },
+  kaynak:"C. Holmes, «Basil II (976-1025)», De Imperatoribus Romanis, roman-emperors.sites.luc.edu/basilii.htm — «When [Tzimisces] died in January 976, Basil aged about twenty, assumed adult rule.» (okundu) · Cambridge Medieval History IV (1923) — «died on 10 January 976» (iki yerde, tablo dahil; okundu) · G. Finlay, History of the Byzantine Empire 716-1057, Book II — «expired on the loth [=10th] of January 976, at the age of fifty-one» (okundu)",
+  ic_not:"ÇİFT TEYİT: 10 Ocak 976 — CMH IV (1923) ve Finlay (1856) aynı günü verir; Holmes (DIR) ay olarak Ocak 976 ile uyumlu. (Finlay metninde 'loth' OCR hatası '10th' okundu; CMH tablosu aynı günü açıkça yazar.)" },
 
 { t:"0978-06-19", gun:"19 Haziran 978", b:"Pankaleia Savaşı: Bardas Skleros'un isyancı ordusu imparatorluk ordusunu yendi", tur:"isyan",
   onem:4, dunya:1, kapsam:"ic", etiket:["isyan","savas","konu-askeri","konu-isyan"],
@@ -161,12 +170,12 @@ window.KRONOLOJI_BIZANS_R3C = [
   kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «1021: Gürcistan'ın bir kısmı ve Vaspurakan» (okundu) · C. Holmes, «Basil II», DIR — devir tarihi «1016, 1019 ya da 1021-22 (belirsiz)»; «spring of 1022» Giorgi karşısında zafer (okundu)",
   ic_not:"HAKEMLİK: çelişen — TDV 1021; Holmes (DIR) devir yılını belirsiz bırakır (1016/1019/1021-22; n.39 W. Seibt'i anar, tarih vermez). Teyit: G. Finlay, History of the Byzantine Empire 716-1057, Book II, Ch. II (Basil II) — «In the year 1021, the emperor was compelled to take the field … Senekarim, the prince of Vasparoukan … had ceded his dominions to Basil» (okundu): devir 1021 seferi sırasında/öncesinde tamamlanmış anlatılır, günü yok. Karar: 1021 kalır (TDV + Finlay yıl olarak uyumlu; Holmes'un belirsizlik beyanı onu çürütmez). Finlay 19. yüzyıl derlemesi olduğundan 'çift teyit' yazılmadı; Seibt makalesi okunmadı." },
 
-{ t:"1025-12-01", kesinlik:"ay", gun:"Aralık 1025 (gün yok)", b:"II. Basileios öldü — Makedonya hanedanının zirvesi sona erdi", tur:"hukumdar",
+{ t:"1025-12-15", gun:"15 Aralık 1025", b:"II. Basileios öldü — Makedonya hanedanının zirvesi sona erdi", tur:"hukumdar",
   onem:5, dunya:3, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-kisiler","konu-hanedan"],
   yer_id:"İstanbul",
   d:"Basileios, imparatorluğu Tuna'dan Fırat'a uzanan güçlü sınırlarla bıraktı; Sicilya seferi için hazırlanan ordu ölümüyle yola çıkamadı. Ardından başlayan ve TDV'nin 'otuz yıllık zayıf yönetim' dediği dönemde, zafer kazanmış devletin içine bürokrasi ile komutanlar arasındaki ayrılık yayıldı.",
   kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «1025: II. Basileios'un ölümü; 1025-1056 zayıf yönetim» (okundu) · G. Finlay, Book II, Ch. II — «expired in December 1025» (okundu) · C. Holmes, «Basil II», DIR — «When Basil died in 1025 he left the Byzantine empire with strong frontiers»; Sicilya seferi ölümüyle çıkmadı (okundu)",
-  ic_not:"Ay: G. Finlay, Book II, Ch. II, «Reign of Basil II» — «He expired in December 1025, at the age of sixty-eight» (okundu; tek kaynak). Holmes (DIR) yalnız yıl verir (tam metin ve dipnotlar tarandı, gün/ay yok). 15 Aralık 1025 yalnız Vikipedi/arama özetinde görüldü; DIR ve Finlay günü vermediğinden gün yazılmadı. Gün için Skylitzes/Psellos/Yahya okunmadı (erişilemedi)." },
+  ic_not:"Gün: 15 Aralık 1025 — Cambridge Medieval History IV (1923), Basileios II bölümü «cut him off on 15 December 1025 after a reign of forty-nine years and eleven months» ve kronoloji tablosu '1025 (15 Dec.)' (okundu; tek kaynak ailesi). Finlay Book II «expired in December 1025» (ay uyumlu, gün yok); Holmes (DIR) ve Vasiliev yalnız yıl. Çift teyit yazılmadı. Skylitzes/Psellos/Yahya okunmadı." },
 
 // ═══════════ IV. ZAYIF İMPARATORLAR ve 1054 ÖNCESİ (1028-1056) ═══════════
 { t:"1028-11-12", gun:"12 Kasım 1028", b:"VIII. Konstantinos öldü; Zoe'nin eşi III. Romanos Argyros tahta çıktı", tur:"hukumdar",
@@ -179,13 +188,15 @@ window.KRONOLOJI_BIZANS_R3C = [
   onem:3, dunya:1, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-kisiler"],
   yer_id:"İstanbul",
   d:"Romanos'un saray hamamında ölmesinin ardından aynı gece Mikhail imparator ilan edilip Zoe ile evlendirildi. Ölümün Zoe ile Mikhail'in işi olup olmadığı bilinmese de saray darbeleri hanedanın olağan yoluna dönüştü.",
-  kaynak:"L. Garland, «Zoe and Theodora», DIR — Romanos III «drowned in his bath on Good Friday (11 April) 1034»; Mikhail IV aynı gece ilan edildi ve Zoe ile evlendi (okundu)" },
+  kaynak:"L. Garland, «Zoe and Theodora», DIR — Romanos III «drowned in his bath on Good Friday (11 April) 1034»; Mikhail IV aynı gece ilan edildi ve Zoe ile evlendi (okundu) · G. Finlay, History of the Byzantine Empire 716-1057, Book II — «on the 11th of April 1034 he [Romanos III] was taken from the bath in a dying state» (okundu)",
+  ic_not:"ÇİFT TEYİT 11 Nisan 1034: Garland (DIR, 2006) ve Finlay (1856) aynı günü verir. HAKEM: Cambridge Medieval History IV (1923) tablosu '1034 (12 April) Murder of Romanus III and accession of Michael IV' der; Finlay'e göre Romanos 11 Nisan'da hamamdan ölmek üzere çıkarılmış, ölüm/ilan gece ya da ertesi gün olabilir; iki bağımsız kaynak 11 Nisan dediğinden 11 Nisan kalır, CMH 12 Nisan'ı ilan günü olarak okunabilir." },
 
 { t:"1041-12-10", gun:"10 Aralık 1041", b:"IV. Mikhail öldü; V. Mikhail Kalaphates tahta geçti", tur:"hukumdar",
   onem:3, dunya:1, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-kisiler"],
   yer_id:"İstanbul",
   d:"Hasta imparator manastıra çekilip öldü; Zoe'nin evlatlığı V. Mikhail 10-13 Aralık arasında tahta çıktı. Kısa saltanatı, Zoe'yi uzaklaştırınca patlayan halk ayaklanmasıyla sona erecekti.",
-  kaynak:"L. Garland, «Zoe and Theodora», DIR — Mikhail IV «10 Aralık 1041»de öldü; Mikhail V «10-13 Aralık 1041» arasında tahta çıktı (okundu)" },
+  kaynak:"L. Garland, «Zoe and Theodora», DIR — Mikhail IV «10 Aralık 1041»de öldü; Mikhail V «10-13 Aralık 1041» arasında tahta çıktı (okundu) · Cambridge Medieval History IV (1923) — «On 10 December 1041 he quitted the imperial palace ... died on the same day»; tablo '1041 (10 Dec.)' (okundu) · G. Finlay, Book II — «the 10th of December 1041» (okundu)",
+  ic_not:"ÇİFT TEYİT: IV. Mikhail'in ölüm günü 10 Aralık 1041 — Garland (DIR), CMH IV ve Finlay üçü de aynı günü verir." },
 
 { t:"1042-04-21", gun:"21 Nisan 1042", b:"V. Mikhail ayaklanmayla devrildi; Zoe ve Theodora birlikte hükümdar ilan edildi", tur:"isyan",
   onem:4, dunya:1, kapsam:"ic", etiket:["isyan","siyaset","konu-siyasi","konu-isyan"],
@@ -199,21 +210,22 @@ window.KRONOLOJI_BIZANS_R3C = [
   yer_id:"İstanbul",
   d:"Zoe'nin üçüncü eşi olarak imparator ilan edilen Konstantinos, 1055'e kadar sürecek on üç yıllık saltanatına başladı. Bu saltanat, Basileios sonrası zayıf yönetim döneminin ortasında Selçuklu çağının eşiğine denk gelir.",
   kaynak:"L. Garland, «Zoe and Theodora», DIR — «Constantine IX … married Zoe and was crowned on 12 June 1042» (okundu) · TDV İslâm Ansiklopedisi, «Bizans» — «1042-1055 Konstantinos IX Monomakhos» (okundu)",
-  ic_not:"HAKEMLİK 11/12 Haziran: Garland (DIR, 2006) iki olayı ayırır — taç giyme günü 12 Haziran 1042 (dipnot: Dölger, Regesten 854, «12 June 1042»); evlilik bir gün önce, yani 11 Haziran (Garland bir mektubun «evliliğin ertesi günü, yani taç giyme günü, 12 Haziran»da yazıldığını belirtir). Madde taç giyme gününü taşır; 11 Haziran evlilik günüdür. Bağımsız ikinci kaynak okunmadı (Skylitzes, Psellos erişilemedi); Dölger Regesten Garland'ın dipnotundan görüldü, kitap okunmadı." },
+  ic_not:"CMH IV (1923) tablosu: '1042 (11-12 June) Zoe's marriage; accession of her husband Constantine IX Monomachus' — Garland'ın evlilik 11 / taç giyme 12 Haziran ayrımıyla uyumlu (ikinci kaynak aralığı verir, ayrım yapmaz). HAKEMLİK 11/12 Haziran: Garland (DIR, 2006) iki olayı ayırır — taç giyme günü 12 Haziran 1042 (dipnot: Dölger, Regesten 854, «12 June 1042»); evlilik bir gün önce, yani 11 Haziran (Garland bir mektubun «evliliğin ertesi günü, yani taç giyme günü, 12 Haziran»da yazıldığını belirtir). Madde taç giyme gününü taşır; 11 Haziran evlilik günüdür. Bağımsız ikinci kaynak okunmadı (Skylitzes, Psellos erişilemedi); Dölger Regesten Garland'ın dipnotundan görüldü, kitap okunmadı." },
 
-{ t:"1056-01-01", gun:"(yıl)", b:"Theodora öldü, VI. Mikhail tahta çıktı — Makedonya hanedanı sona erdi", tur:"hukumdar",
+{ t:"1056-08-31", gun:"31 Ağustos 1056", b:"Theodora öldü, VI. Mikhail tahta çıktı — Makedonya hanedanı sona erdi", tur:"hukumdar",
   onem:5, dunya:2, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-kisiler","konu-hanedan"],
   yer_id:"İstanbul",
   d:"1055'te tek başına tahta çıkan Theodora'nın ölümüyle iki yüzyıllık Makedonya hanedanı erkek mirasçı bırakmadan bitti. Yerine bürokrasinin seçtiği yaşlı bir subay VI. Mikhail geçti.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «1055-1056 Theodora; 1056-1057 VI. Mikhail» (okundu; yalnız yıl)",
-  ic_not:"Gün hâlâ yıl düzeyinde: Garland (DIR, «Zoe and Theodora», 2006) Theodora'nın ölüm gününü vermez (okundu; yalnız 1055-1056 yönetimi anılır). 31 Ağustos 1056 yalnız Vikipedi'de görüldü, dayanak sayılmadı. Finlay'de bu gün aranmadı; Psellos/Skylitzes okunmadı (erişilemedi)." },
+  kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «1055-1056 Theodora; 1056-1057 VI. Mikhail» (okundu; yalnız yıl) · Cambridge Medieval History IV (1923) — Theodora «died ... on 31 August 1056»; tablo: «1056 (31 Aug.) Death of Theodora and proclamation of Michael VI Stratioticus» (okundu)",
+  ic_not:"Gün: 31 Ağustos 1056 — CMH IV (1923) metin ve kronoloji tablosu (OCR'da metindeki '61 August' tablodaki 31'e göre düzeltildi; tek kaynak ailesi). Finlay Theodora'nın ani hastalıkla ölümünü ve Michael Stratiotikos'u adlandırmasını anlatır, gün/ay vermez; Vasiliev 'soon after' der; Garland (DIR) gün vermez. Çift teyit yazılmadı." },
 
 // ═══════════ V. KOMNENOS-DUKAS ÇEKİŞMESİ ve SELÇUKLU BASKISI (1057-1081) ═══════════
 { t:"1057-01-01", gun:"(yıl)", b:"Askerî darbeyle I. Isaakios Komnenos tahta çıktı", tur:"hukumdar",
   onem:4, dunya:1, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-kisiler","konu-hanedan"],
   yer_id:"İstanbul",
   d:"Anadolu komutanlarının desteğiyle başkente yürüyen Isaakios, VI. Mikhail'i tahttan indirdi. Orduya yaslanan bu iktidar, sivil bürokrasi ile komutanlar arasındaki gerilimin açık bir darbeye vardığı ilk durumdur.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «1057: askerî darbe; Isaakios Komnenos» (okundu; yalnız yıl)" },
+  kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «1057: askerî darbe; Isaakios Komnenos» (okundu; yalnız yıl)",
+  ic_not:"Gün kesinleşmedi: CMH IV (1923) Isaakios'un 31 Ağustos 1057'de saraya törenle girdiğini, ertesi gün ya da ikinci gün Patrik tarafından taçlandırıldığını yazar (tablo: '1057 (1 Sept.?)'); VI. Mikhail'in tahttan çekilme günü verilmez. Tahta çıkış günü kesin olmadığından yıl düzeyinde bırakıldı." },
 
 { t:"1059-01-01", gun:"(yıl)", b:"X. Konstantinos Dukas tahta çıktı", tur:"hukumdar",
   onem:4, dunya:1, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-kisiler","konu-hanedan"],
@@ -221,18 +233,19 @@ window.KRONOLOJI_BIZANS_R3C = [
   d:"Isaakios'un tahttan çekilmesinden sonra bürokrasi çevresinden gelen Konstantinos imparator oldu. Sekiz yıllık saltanatı orduya ayrılan kaynakların kısıldığı, Selçuklu baskısının arttığı yıllar oldu.",
   kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «1059-1067 Konstantinos X Dukas» (okundu; yalnız yıl)" },
 
-{ t:"1068-01-01", gun:"(yıl)", b:"IV. Romanos Diogenes tahta çıktı; 1068 ve 1069'da Selçuklulara karşı sefere çıktı", tur:"hukumdar",
+{ t:"1068-01-01", gun:"1 Ocak 1068", b:"IV. Romanos Diogenes tahta çıktı; 1068 ve 1069'da Selçuklulara karşı sefere çıktı", tur:"hukumdar",
   onem:4, dunya:2, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-kisiler","konu-askeri"],
   yer_id:"İstanbul", taraflar:["bizans"],
   d:"Komutan Romanos, imparatoriçe Eudokia ile evlenerek tahta çıktı ve hemen Doğu'ya sefer düzenledi. Çıkardığı ordular Anadolu'daki Türkmen akınlarını durduramadı; asıl hesaplaşma 1071'de Malazgirt'te gelecekti.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «1068-1071 Romanos IV Diogenes; 1068 ve 1069 seferleri» (okundu; yalnız yıl)" },
+  kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «1068-1071 Romanos IV Diogenes; 1068 ve 1069 seferleri» (okundu; yalnız yıl) · G. Finlay, A History of Greece vol. III (1877), Bk III ch. I §2 — Romanos IV bölüm başlığı 'a.d. 1068-1071'; Romanos'un yükselişine dipnot «1st January 1068; Scylitzes, 822» (okundu)",
+  ic_not:"HAKEMLİK (yıl 1067/1068): TDV «Bizans» 1068-1071, Finlay 1068-1071 (1 Ocak 1068 dipnotu; Skylitzes'e atıf) — CMH IV (1923) tablosu ve Vasiliev (1952) '1067-1071' yazar, ancak Vasiliev aynı yerde Konstantinos X'un 1067 ölümünden sonra yönetimin 'birkaç ay' Eudokia'ya geçtiğini söyler, yani Romanos'un yükselişi sonrasıdır; CMH 'saltanat başı' olarak naibelik dönemini içeriyor olabilir. Karar: 1068 (TDV + Finlay), gün 1 Ocak 1068 yalnız Finlay dipnotuna dayanır (dipnotun hangi cümleye bağlandığı net değil: 'Romanos'un yükselişi'); tek gün kaynağı, çift teyit değil. Romanos'un 1067 başlangıcı CMH/Vasiliev'de beyan edilir." },
 
 { t:"1071-01-01", gun:"(yıl)", b:"VII. Mikhail Dukas tahta çıktı (Malazgirt'ten sonra IV. Romanos'un yerine)", tur:"hukumdar",
   onem:4, dunya:2, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-kisiler","konu-hanedan"],
   yer_id:"İstanbul",
   d:"IV. Romanos'un Malazgirt'te esir düşmesi üzerine Dukas ailesi başkentte yönetimi ele geçirdi ve genç Mikhail imparator ilan edildi. Esaretten dönen Romanos 1072'de gözleri oyulup öldürüldü; bu çatışma Anadolu'nun savunmasını daha da zayıflattı.",
   kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «1071: Malazgirt'te Alparslan'ın zaferi, Romanos esir; Mikhail VII Dukas 1071-1078»; «1072: Romanos kör edilip öldü» (okundu; yalnız yıl) · TDV İslâm Ansiklopedisi, «Alparslan» md. — Romanos esirken ağırlanır, barış yapılır; tahttan indirilip kör edilir, 4 Ağustos 1072'de ölür (okundu)",
-  ic_not:"IV. Romanos'un akıbeti: TDV «Alparslan» md. ölümü 4 Ağustos 1072 verir; TDV «Malazgirt Muharebesi» md. için arama özetinde ölümün 1073'te Kınalıada'da olduğu görüldü (md. okunmadı) — TDV içinde çelişki, hakemlik sürüyor. Arama özetinde bir DergiPark makalesi (Adalya 24, 2021) körleştirme 29 Haziran 1072, ölüm 4 Ağustos 1072 diyor; makale gövdesi okunmadı, sayılmadı. VII. Mikhail'in tahta çıkış günü okunmadı; Maynard yalnız 'sole emperor, r.1071-1078' verir." },
+  ic_not:"IV. Romanos'un akıbeti HAKEMLİ: TDV «Alparslan» md. (WebFetch ile okundu) gözlerinin oyulması ve ölümü 4 Ağustos 1072; TDV «Malazgirt Muharebesi» md. (okundu) körleştirme tarihini vermez, «ertesi yıl da Kınalıada zindanında öldü» der (savaşın ertesi yılı = 1072; metinde 1073 yok — önceki nottaki 1073 arama özeti yanlış okumasıydı, geri alındı). Yani TDV içinde çelişki yok: ölüm 1072, gün 4 Ağustos yalnız «Alparslan»da. CMH IV ve Vasiliev (1952) 'blinded and died shortly after' der (gün yok), Finlay (vol. III) gün/yıl vermez. Malazgirt günü 26 Ağustos 1071: TDV Malazgirt md. ('27 Zilkade 463 Cuma') ve Finlay vol. III dipnotu '26th August 1071' (ÇİFT TEYİT; ana veride kronoloji_anadolu.js / olaylar_ortacag_bizans_balkan.js zaten 1071-08-26, yeni madde yazılmadı). VII. Mikhail'in tahta çıkış günü hiçbir okunan kaynakta yok (Maynard: 'sole emperor, r.1071-1078'); Finlay: Romanos esirken Caesar Ioannes Dukas yönetimi ele aldı." },
 
 { t:"1077-11-01", kesinlik:"ay", gun:"Kasım 1077 (gün yok)", b:"Dyrrachium dukası Nikephoros Bryennios isyan edip imparator ilan edildi", tur:"isyan",
   onem:3, dunya:1, kapsam:"ic", etiket:["isyan","konu-isyan","konu-siyasi"],
