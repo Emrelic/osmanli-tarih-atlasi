@@ -14291,7 +14291,12 @@ var _EKOKUMA_DOSYA_ADLARI = [
   // bir karar (KITA 12'nin kendi ölçümü, M-3651: ob-gorsel yuvası yalnız
   // padişah/vefat portresi için, madde görseli için AYRI bir DOM+lazy-load
   // gerekir). O karar gelmeden dosya hazırda dursun diye eklendi.
-  "gorsel_madde"        // KITA 24, M-3650
+  "gorsel_madde",       // KITA 24, M-3650
+  // 🆕 9 Aralık 2026 — ROMA-BAGLA-1208 (EMRELIC): Roma/Bizans programı ek okuma + görsel dosyaları.
+  // Ad alanı tek parça (EKOKUMA_ROMAR1R2 …): _ekHavuz/_gorselHavuz regex'i `(_[A-Z0-9]+)?` ister.
+  "ekokuma_roma_r1r2", "ekokuma_roma_r5_a", "ekokuma_roma_r5_b",
+  "ekokuma_bizans_r3", "ekokuma_bizans_r4", "ekokuma_bizans_2",
+  "gorsel_bizans", "gorsel_bizans_2", "gorsel_madde_roma_r1r2", "gorsel_roma_r5"
 ];
 // 🔴🔴 13 Eylül 2026 — SONSUZ ÖZ-ÖZYİNELEME (D029, canlı tarayıcıda
 // yakalandı, "Maximum call stack size exceeded"). ESKİ HÂLİ: `deneniyor`
