@@ -21,6 +21,9 @@
 - TDV ham eşleme parti 7 (doğu/güney komşuları 82 madde) + parti 4 düzeltmesi (Memlûk/Eretna ölü slug) → origin/lab-roma-denetim-1208 5d099c887.
 - SİTE ELEŞTİRİSİ (beş şapka + envanter + 14 adımlık yol haritası) → origin/lab-site-elestiri-1208 bdc34e6ae, denetim/SITE-ELESTIRI-1208.md. Araç: arac/site_tikla.mjs (tıklama/duman testi).
 
+- GÖRSEL ATIF ölçümü (roma-bagla-1208-b @94f09d52c): atıf + kaynak + büyütme çalışıyor; R5 sikke altyazısında "bulunamadı" sızıyor (EMRELIC'e bildirildi); zoomEsigi derin bağlantı hatası yayında da var → lab-site-elestiri-1208 628c5d7c2, denetim/GORSEL-ATIF-0912/.
+- Post-it sahip oturumları (#205/206/208/193/194/203/204/186/175): LAB'de yok.
+
 ## Yarım (neden, nerede)
 - Eski worktree silme (lab-yazilim-denetim-1130, sehir-afrika-1116, scratchpad/deneme, C:/atlas-tahta) + stash drop:
   otomatik izin sınıflandırıcısı REDDETTİ. Hepsi yedekli; Emre elle yapmalı ya da izin vermeli.
