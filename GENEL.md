@@ -69,3 +69,4 @@ Roma görsellerinde PD/CC0 + CC BY/BY-SA kabul (yazar + lisans gösterilir).
 3. HAZIR: roma-bagla-1208-b @7022e4e57 (Roma verisi + görseller içinde; atıf LAB'da doğrulandı). Kapıda ihlal çıkarsa geçirme, bildir.
 İNDİRME: umit-balkan-kaynak-1208 (öneri/denetim), lab-roma-denetim-1208 ve lab-site-elestiri-1208 (rapor), roma-R* ve roma-gorsel dalları (bağlama dalında; ayrıca inmez), postit-212/213 ve öteki bekletilenler (koşu inişine kadar).
 Süre: site dosyası değiştiren işler ~15:00'ten önce kapıda olmalı (KASA ölçümü).
+4. HAZIR (Roma'dan sonra; tabanı roma-bagla): guven-paketi-1209 @b410480e1 (LAB doğruladı). paketle/damga koşmadı. (02:50)
