@@ -14114,7 +14114,7 @@ function maddeGorseliniGuncelle(o) {
     var img = document.createElement("img");
     img.src = r.url; img.alt = r.gorsel_alt; img.loading = "lazy";
     img.onerror = function () { fig.remove(); };   // dosya henüz yoksa sessiz — kırık ikon YOK
-    var ust = [r.eser, r.sanatci, r.yil].filter(Boolean).join(" · ");
+    var ust = [r.eser, r.sanatci, r.yil].filter(function (x) { return x && !/^bulunamad/i.test(String(x).trim()); }).join(" · ");
     // 🆕 UI-ETKILESIM (DALGA-0063 madde ⑦) — resme tıklayınca büyüsün.
     // Altyazı da taşınır ki büyütülmüş görselde kaynak/eser bilgisi kaybolmasın.
     img.style.cursor = "zoom-in";
