@@ -65,6 +65,21 @@ Saat düzeltmesi: önceki sürümlerdeki 21:20 / 21:50 / 23:10 saatleri ölçül
   Bağlamaya not: kişi kartlarında şema dışı `ic_not_donem`; "çift teyit" çiftlerinden bazıları Bury+Gibbon ya da ortak
   birincil kaynaklı (ic_not'ta beyanlı) — LAB gözden geçirsin.
 
+- ROMA programı dalga 4 (bitiş 22:33; 4 Sonnet ajanı, ~755 bin alt ajan tokeni; dört dalga toplamı ~2,6 milyon). EMRELIC tek şeması:
+  | Dal | Commit | Dosya | Kayıt |
+  |---|---|---|---|
+  | roma-R3-1208-kisi2 | 0dd8546bf | data/kisiler_bizans_r3b.js | 15 imparator kartı (8'inde günlü uç) |
+  | roma-R3-1208-ekokuma | 031eab264 | data/ekokuma_bizans_r3.js | 6 ek okuma, 15/15 olay bağı |
+  | roma-R4-1208-ekokuma | 2bfd8315e | data/ekokuma_bizans_r4.js | 6 ek okuma, 14 olay bağı |
+  | roma-R3R4-1208-gorsel | 7484885d2 | data/gorsel_bizans.js | 9 kayıt / 11 görsel (PD-Art, PD-old-100, CC0) |
+  Görsel: dosyalar İNDİRİLMEDİ (`url:` boş), gözle doğrulanmadı, eser tarihleri "Commons beyanı"; indirme + 700 px + göz KASA/yazma
+  makinesinde. CC BY-SA'lı surlar kaydı şema gereği çıkarıldı (brif hatası bendeydi). Ad alanı window.GORSEL_MADDE_BIZANS.
+  Hakemliğe GERİ DÖNEN: Hieria 753 (Bury, Diehl) / 754 · ikonların iadesi 19 Şub (Diehl) / 11 Mar 843.
+  Yeni çelişkiler: Zenon 476/477 · II. Konstans 641/642 · IV. Romanos 1067/1068 · Anastasios ölümü 1 / 8-9 Tem 518 ·
+  Tzimiskes 10 Oca 976 (bozuk OCR, tek kaynak).
+  Ana veri için bulgu (dokunulmadı, kronoloji_bizans.js): 1399-01-01 → 10 Ara 1399 (Magoulias) · 1400-12-01 → 21 Ara 1400 ·
+  1354-01-01 → 4/10 Ara 1354 (çelişkili). Kronolojide eksik madde: 1204 (r4a), Yermük 636 ve 717-718 (r3a/r3b), Malazgirt, Kleidion.
+
 ## Yarım (neden, nerede)
 - Commit'siz dosyalı 34 ağaç var, ama içerik artık yok: üretilmiş `paket_*.js` (bayat paketle çıktısı,
   commit'lenmez) + log/artık. Artıklar (KOSU38-DENETLE, KOSU39-INIS-MESAJ, kosu39-oncelik.ps1, olcum-1128
