@@ -36,3 +36,8 @@ Günler TDV'nin kendi hicrî + Miladî karşılığıdır (Rusya/Jülyen konusu 
 
 ## Mac teyit URL'leri
 https://islamansiklopedisi.org.tr/selim-giray · https://islamansiklopedisi.org.tr/kirim · https://islamansiklopedisi.org.tr/karlofca · EoU Crimean Khanate: https://www.encyclopediaofukraine.com/display.asp?linkpath=pages\C\R\CrimeanKhanate.htm
+
+## K1b: Mac okuması (MACAIR 9.5, 9 Aralık 2026, TDV birebir)
+- TDV «Altın Orda Hanlığı»: «1241-1502 yılları arasında Deştikıpçak'ta hüküm süren bir Türk-Moğol devleti»; «Ahmed Han'ın ölümünden sonra yerine geçen oğlu Şeyh Ahmed Han (1481-1502), dirayetsiz bir hükümdar…». Altın Orda SONU = 1502 YIL TEYİTLİ (TDV iki maddede: Altın Orda + Kırım); gün/ay YOK.
+- TDV «Mengli Giray»da 1502/1505/Büyük Orda cümlesi YOK; 1505 Şah-Ahmed iddiası okunmadı.
+- Künye aşımı (24 s: kaydı t 1502-03-01 > künye t 1502-01-01): sonu yıl düzeyinde kaynaklı, gün kaynağı yok → karar Emre sabah: (a) kayıtları 1502-01-01 hassasiyetine indir ya da (b) künyeyi genişlet. UMIT karar vermedi; devletler.js değişmedi.
