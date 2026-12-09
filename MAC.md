@@ -93,3 +93,12 @@
 - Kural gereği İNİŞ YAPILMADI (çıkış 6). dolgu.js üretildi: ~/atlas-kosu-mac.noindex/agac/data/dolgu.js (153 MB, 169348 kayıt).
 - Sıradaki: 31 çakışma çiftini ölç (hangi devletler/kesitler) ve nedenini bul; düzeltme motor işi, ayrı oturum + Emre kararı.
 - origin/main hâlâ 55d3e97ce; KASA kapısı (dil-ac -> kunye-duzeltme-1209 @e12c6ad25) 12:25'te sürüyordu.
+
+
+## DEVAM NOTU — 9 Aralık 16:25 (MACAIR 8.75)
+- Emre emri: gece 23:00'e kadar haftalık payı (şu an %81, sıfırlanma Çarşamba 21:00Z) yak; saatte en çok %3; 22:30'da hepsine commit+push+DUR.
+- Kampanyalar: Rusya + İngiltere = EMRELIC (6 ajan), Almanya = UMIT (≤2 ajan 19:00'a dek, sonra 6), Fransa + İran = HAVVA (19:00'dan sonra tam hız). Plan: GENEL.md "ÜLKE KAMPANYALARI". Kaynak okunmadan madde yazılmaz.
+- Mac tarayıcısı (Claude_Browser) 403'lü siteleri açabiliyor (Britannica, LeMO, Bundesarchiv, GHDI, HLS, NDB): makinelerin URL listelerini oradan getir.
+- KASA: Roma kapısı iki kez bellekten düştü; Emre "Evet, kapat ve başlat" dedi (16:10); KASA eski claude süreçlerini kapatıp Roma -> güven paketi -> 8 dil kapılarını başlatacak. main hâlâ 55d3e97ce. Sonra İngiltere künye uygulaması (EMRELIC'e söz verildi, main inince haber).
+- Mac dolgusu bitti, çıkış 6 (31 çakışma, 7915 km2): iniş YOK; dolgu.js ~/atlas-kosu-mac.noindex/agac/data/. Çakışma ölçümü ayrı iş.
+- Sabah Emre'ye: HAVVA'da /postit 206 (19:00 sonrası), #132 sahibi başka makinede, UMIT GitHub jetonu 401, worktree silme onayları, künye bölme soruları (almanya, iran), Antik İran konvansiyonu, Commonwealth ayrı künye kararı (MACAIR kararı).
