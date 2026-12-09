@@ -34,7 +34,7 @@ window.KRONOLOJI_ALMAN_962_1337 = [
 
 { t:"0983-06-29", devlet:"almanya", b:"Slav ayaklanması: Elbe Slavları Havelberg'e saldırdı", tur:"isyan", onem:4, dunya:2, kapsam:"ic", yer_id:"Havelberg",
   etiket:["savas","konu-siyasi"],
-  d:"Haziran 1983'te Elbe Slavları Havelberg'e saldırdı ve Sakson garnizonunu öldürdü.",
+  d:"29 Haziran 983'te Elbe Slavları Havelberg'e saldırdı ve Sakson garnizonunu öldürdü.",
   kaynak:"AÇILDI/OKUNDU: Deutsche Biographie «Otto II.» (deutsche-biographie.de/sfz74083.html) — ADB: «Am 29. Juni 983 griffen sie Havelberg an, machten die sächsische Besatzung nieder»",
   ic_not:"Jülyen kaynak günü (ADB). Aynı sayfada Cotrone yenilgisi 13.7.982 (NDB) / 13-15 Temmuz arasında (ADB, gün kesin değil) verilir; gün kesinleşmediği için ayrı madde yazılmadı." },
 
@@ -46,7 +46,7 @@ window.KRONOLOJI_ALMAN_962_1337 = [
 
 { t:"1002-06-07", devlet:"almanya", b:"II. Heinrich Mainz'da Roma kralı olarak kutsandı ve taç giydi", tur:"hukumdar", onem:3, dunya:2, kapsam:"ic", yer_id:"Mainz",
   etiket:["siyaset","konu-siyasi"],
-  d:"II. Heinrich, III. Otto'nun ölümünden sonra Bavyera ve Frank ileri gelenlerince seçildi ve 7 Haziran'da Mainz Başpiskoposu tarafından kutsanıp taç giydirildi. Sakson ileri gelenlerinin tanıması Merseburg'da 25 Temmuz'da yapıldı.",
+  d:"II. Heinrich, Bavyera ve Frank ileri gelenlerince seçildi ve 7 Haziran'da Mainz Başpiskoposu tarafından kutsanıp taç giydirildi. Sakson ileri gelenlerinin tanıması Merseburg'da 25 Temmuz'da yapıldı.",
   kaynak:"AÇILDI/OKUNDU: Deutsche Biographie «Heinrich II.» (deutsche-biographie.de/sfz53169.html) — NDB: «am 7. Juni vom Erzbischof gesalbt und gekrönt»; ADB: «feierlichen Anerkennung in Merseburg am 25. Juli»",
   ic_not:"Jülyen kaynak günü. Sayfa alıntılarında yıl cümlenin kendisinde değil, çevreleyen 1002 olaylarından okunur. Arama özeti (açılmayan Heidelberg dergi makalesi) 6 Haziran 1002 dedi; açılmadığı için çelişki olarak sayılmadı." },
 
@@ -94,7 +94,7 @@ window.KRONOLOJI_ALMAN_962_1337 = [
 
 { t:"1077-03-15", devlet:"almanya", b:"Forchheim'da Rudolf von Rheinfelden karşı kral seçildi", tur:"siyaset", onem:4, dunya:2, kapsam:"ic", yer_id:"Forchheim",
   etiket:["siyaset","konu-siyasi"],
-  d:"Papa taraftarı prensler 15 Mart 1077'de Forchheim'da Swabia Dükü Rudolf'u karşı kral seçti.",
+  d:"Prensler 15 Mart 1077'de Forchheim'da Swabia Dükü Rudolf'u karşı kral seçti.",
   kaynak:"AÇILDI/OKUNDU: Deutsche Biographie «Heinrich IV. (Salier)» (deutsche-biographie.de/sfz70049.html) — NDB: «erhoben am 15.3.1077 in Forchheim den Schwabenherzog Rudolf zum Gegenkönig»",
   ic_not:"Jülyen kaynak günü. Canossa (1077-01-28) zaten kayıtlıdır." },
 
@@ -144,13 +144,13 @@ window.KRONOLOJI_ALMAN_962_1337 = [
 
 { t:"1198-06-09", devlet:"almanya", b:"Welf partisi Otto IV'ü kral seçti: Alman tahtında çifte seçim", tur:"hukumdar", onem:4, dunya:2, kapsam:"ic", yer_id:"Köln",
   etiket:["siyaset","konu-siyasi"],
-  d:"Köln Başpiskoposu Adolf başta olmak üzere Welf yanlısı prensler 9 Haziran 1198'de Otto'yu seçti; 12 Temmuz 1198'de Aachen'de taç giydi. Philipp ile Otto arasındaki çekişme 1208'e kadar sürdü.",
+  d:"Köln Başpiskoposu Adolf başta olmak üzere Welf yanlısı prensler 9 Haziran 1198'de Otto'yu seçti; 12 Temmuz 1198'de Aachen'de taç giydi.",
   kaynak:"AÇILDI/OKUNDU: Deutsche Biographie «Otto IV.» (deutsche-biographie.de/sfz74085.html) — NDB: «Am 9.6.1198 wählten ihn Ebf. Adolf von Köln»; «Am 12.7.1198 wurde O. in der Aachener Münsterkirche»; AÇILDI/OKUNDU: «Philipp von Schwaben» (sfz74515) — «am 9.6.1198 gewählten Welfen Otto»",
   ic_not:"Jülyen kaynak günü. İki NDB makalesi aynı günü verir; ADB Otto için 'ausgerufen' (ilan) der, NDB 'gewählt' — tutarsızlık yalnız fiil seçimindedir." },
 
 { t:"1208-06-21", devlet:"almanya", b:"Philipp von Schwaben Bamberg'de Pfalzgraf Otto von Wittelsbach tarafından öldürüldü", tur:"olum", onem:4, dunya:2, kapsam:"ic", yer_id:"Bamberg",
   etiket:["siyaset","konu-siyasi"],
-  d:"Kral Philipp 21 Haziran 1208'de Bamberg'de, yeğeninin düğünü sırasında Pfalzgraf Otto von Wittelsbach tarafından öldürüldü.",
+  d:"Kral Philipp 21 Haziran 1208'de Bamberg'de Pfalzgraf Otto von Wittelsbach tarafından öldürüldü.",
   kaynak:"AÇILDI/OKUNDU: Deutsche Biographie «Philipp von Schwaben» (deutsche-biographie.de/sfz74515.html) — NDB: «als er am 21. Juni in der Bamberger Pfalz von Pfalzgf. Otto v. Wittelsbach ermordet wurde»; ADB: «am 21. Juni 1208 zu Bamberg ermordet»",
   ic_not:"Jülyen kaynak günü. Mekân ayrıntısı NDB'de 'Bamberger Pfalz', ADB'de 'bischöflichen Palaste'; gün iki kaynakta aynı." },
 
@@ -219,7 +219,7 @@ window.KRONOLOJI_ALMAN_962_1337 = [
 
 { t:"1298-07-02", devlet:"almanya", b:"Göllheim Muharebesi: Adolf von Nassau öldü, Albrecht üstün çıktı", tur:"savas", onem:4, dunya:2, kapsam:"ic", yer_id:"Göllheim",
   etiket:["savas","konu-siyasi"],
-  d:"Adolf 2 Temmuz 1298'de Ren Pfalzı'ndaki Göllheim'da öldü. Albrecht zaferden sonra tacı kendisi almadı; seçmenler Adolf'un ölümüne dayanan ikinci bir seçim yaptı, 27 Temmuz 1298'de Frankfurt'ta yeniden seçildi ve 24 Ağustos'ta Aachen'de taç giydi.",
+  d:"Adolf 2 Temmuz 1298'de Ren Pfalzı'ndaki Göllheim'da öldü. Albrecht 27 Temmuz 1298'de Frankfurt'ta yeniden seçildi ve 24 Ağustos'ta Aachen'de taç giydi.",
   kaynak:"AÇILDI/OKUNDU: Deutsche Biographie «Adolf von Nassau» (deutsche-biographie.de/sfz35116.html) — NDB: «In der Schlacht bei Göllheim ... fand A. am 2.7.1298 den Tod»; AÇILDI/OKUNDU: «Albrecht I.» (deutsche-biographie.de/sfz69311.html) — NDB: «Am 27.7.1298 wurde A. in Frankfurt erneut gewählt und am 24. 8. in Aachen gekrönt»",
   ic_not:"Jülyen kaynak günü. ÇELİŞKİ: Albrecht maddesinin ADB bölümü Göllheim için 'am 2. Juni 1298' der; Adolf maddesinin NDB'si 2 Temmuz der; 2 Temmuz seçildi (NDB, daha yeni; Adolf'un ölümü 23 Haziran azlinden sonra). 24.8. tacı için sayfa yılı yazmaz (1298 bağlamdan)." },
 
