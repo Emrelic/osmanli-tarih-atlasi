@@ -278,7 +278,7 @@ _DEVLET_ADLAR = ("_yut", "_oz", "_km_derece", "_derece", "_km2", "_parcalar", "_
                  "_engel_kuresel_oz", "_engel_yerel_oz", "_ctx_oz", "_yerel_baglam", "_yol_devlet",
                  "_devlet_hesap", "_delik_talebi", "_kesit_coz", "kesit_dolgu",
                  "_poli", "_agiz", "_delik_birlesim", "_govde_sade", "_en_yakin_govde", "_paylas_hucre",
-                 "_cakisma_denetle")
+                 "_cakisma_denetle", "_yuz_kes")
 _KAYNAK_PARCA = {}
 
 
@@ -303,6 +303,16 @@ def _kaynak_ozeti(yol, adlar):
 
 _TALEP_KAYNAK = _kaynak_ozeti(os.path.abspath(__file__), _TALEP_ADLAR)
 _DEVLET_KAYNAK = _kaynak_ozeti(os.path.abspath(__file__), _DEVLET_ADLAR)
+# KOSU-SAGLIK-1209 — TUZ SABİTLEME (varsayılan KAPALI). `_yuz_kes` eklenince `_DEVLET_ADLAR` özeti değişir ve
+# 08-09.12 koşusunun ~110 işçi-saatlik önbelleği geçersiz olur; oysa onarım yalnız GEOS hayalet yüzünü etkiler
+# (sağlam yüzde sonuç AYNEN döner). `DOLGU_TUZ_SABIT=<eski özet>` bu koşuda ESKİ özeti kullanır; hayaletli
+# kesitler `DOLGU_CAKISMALI_YENIDEN=1` ile yeniden hesaplanır. Kural: yalnız ÇIKTIYI DEĞİŞTİRMEYEN
+# bir kod değişikliğinde (ya da yalnız bilinen kesitler yeniden hesaplanacaksa) kullanılır; sonra kaldırılır.
+_DEVLET_KAYNAK_HESAP = _DEVLET_KAYNAK
+if os.environ.get("DOLGU_TUZ_SABIT"):
+    _DEVLET_KAYNAK = os.environ["DOLGU_TUZ_SABIT"].strip()
+    print("  Ⓑ dolgu TUZ SABİT: %s… (hesaplanan %s…) — DOLGU_TUZ_SABIT" % (
+        _DEVLET_KAYNAK[:12], _DEVLET_KAYNAK_HESAP[:12]), flush=True)
 _ONB_TUZ = json.dumps({
     "surum": KURAL_SURUM, "kaynak": _DEVLET_KAYNAK, "talep_kaynak": _TALEP_KAYNAK,
     "kural": _KURAL, "kanonik": KANONIK,
@@ -1201,6 +1211,47 @@ def _kesit_coz(deger):
     return parcalar, rapor
 
 
+def _yuz_kes(G, c):
+    """Yüz `G`yi adayın talebi `c`ye göre (içi, dışı) böler. KOSU-SAGLIK-1209.
+
+    KUSUR (Mac koşusu 08-09.12, dolgu çıkış 6: afgan-durrani paylasim × kacar bosluk, 31 kesit 1807–1812,
+    255,3 km²; kök neden ölçüldü, `denetim/KOSU-SAGLIK-ANALIZ-1209.md`): `G` kıymık parçalar taşıyorsa
+    (4e-17 derece²) GEOS `G ∩ c`yi `G`NİN TAMAMEN DIŞINDA bir alanla döndürebiliyor (Dürrânî yüzü t∩F = 0 iken
+    `ic`, Kaçar talebinin 0,17 derece²'sini taşıdı) ⇒ yüz, hesaplayan devletin payı sayıldı ve komşu da aynı
+    toprağı kendi özeli olarak yazdı. Aynı sınıf kusurun `_paylas_hucre` kolu 5333161a2'de onarılmıştı.
+    SINAV (hesap bedeli yok): ic + dis = G olmalı. Tutuyorsa sonuç AYNEN döner (bit bit aynı çıktı,
+    önbellek geçerli). Tutmuyorsa yüz PARÇA PARÇA kesilir (parça başına GEOS bu kusuru vermedi) ve yeniden
+    sınanır; yine tutmazsa ilk sonuç kalır (çakışma denetimi yakalar). Onarım `hayalet_*` sayaçlarına girer."""
+    ic, dis = _poli(G.intersection(c)), _poli(G.difference(c))
+    tol = 1e-8 + 1e-10 * G.area
+    if abs(G.area - ic.area - dis.area) <= tol:
+        return ic, dis
+    try:
+        ic_l, dis_l = [], []
+        for p in getattr(G, "geoms", [G]):
+            if p.intersects(c):
+                x = _poli(p.intersection(c))
+                if not x.is_empty:
+                    ic_l.append(x)
+                y = _poli(p.difference(c))
+                if not y.is_empty:
+                    dis_l.append(y)
+            else:
+                dis_l.append(p)
+        ic2 = _poli(unary_union(ic_l)) if ic_l else Polygon()
+        dis2 = _poli(unary_union(dis_l)) if dis_l else Polygon()
+        if abs(G.area - ic2.area - dis2.area) <= tol:
+            _r = _AKTIF.get("rapor")
+            if _r is not None:
+                _r["hayalet_n"] = _r.get("hayalet_n", 0) + 1
+                _r["hayalet_km2"] = _r.get("hayalet_km2", 0.0) + abs(_km2(ic) - _km2(ic2))
+            return ic2, dis2
+        _yut("paylasim:yuz_hayalet (onarılamadı, ilk sonuç kaldı)")
+    except Exception:
+        _yut("paylasim:yuz_hayalet (onarım hata verdi)")
+    return ic, dis
+
+
 def _devlet_hesap(i, kim, g, ham, govdeler, kb, kt, g_liste, rapor, g_agac=None):
     """TEK devletin parçaları. Okuduğu gövdeler: `kb` · `kt` · `kt`nin deliklerine değenler (anahtar üçünü taşır).
 
@@ -1323,7 +1374,7 @@ def _devlet_hesap(i, kim, g, ham, govdeler, kb, kt, g_liste, rapor, g_agac=None)
                 if not G.intersects(c):
                     yeni.append((G, S))
                     continue
-                ic, dis = _poli(G.intersection(c)), _poli(G.difference(c))
+                ic, dis = _yuz_kes(G, c)
             except Exception:
                 _yut("paylasim:yuz (aday bu yüzde atlandı)")
                 yeni.append((G, S))
