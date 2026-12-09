@@ -850,44 +850,68 @@ def _engel_kuresel_oz(en):
 
 
 def _poli(g):
-    """Yalnız poligon parçaları (kesişimden kalan çizgi/nokta artığı ve ≤ `_YUZ_TOL` kıymık
-    poligon/delik halkaları atılır); boşsa boş Polygon.
+    """Yalnız poligon parçaları (kesişimden kalan çizgi/nokta artığı, ≤ `_YUZ_TOL` kıymık
+    poligon/delik halkaları ve sıfır-alanlı kılcal dikenler atılır); boşsa boş Polygon.
 
-    KÖK NEDEN (9 Aralık 2026, GEOS 3.13.1 OverlayNG): `ham.difference(B)` ve `G.intersection(c)`
-    alanı ~1e-17…1e-12 derece² olan doğrusal/dejenere kıymık üçgenler bırakıyordu. Bu kıymıklar
-    GEOS OverlayNG'nin bir sonraki `intersection` çağrısında karşı tarafın bütün bir poligonunu
-    (ör. afgan-durrani × kacar 3.143 km² · tikal × yaxchilan 94,8 km²) hayalet olarak üretmesine
-    yol açıyor. `_YUZ_TOL` = 1e-10 derece² (~1 m²; `ESIK_KM2 = 200 km²`nin 200 milyon kat altı)
-    altındaki kıymık parça ve kıymık iç halkalar burada kaynağında ayıklanır."""
+    KÖK NEDEN (9 Aralık 2026, GEOS 3.13.1 OverlayNG):
+      ① `ham.difference(B)` ve `G.intersection(c)` alanı ~1e-17…1e-12 derece² olan doğrusal/dejenere
+        kıymık üçgenler bırakıyordu; bunlar bir sonraki `intersection`da karşı tarafın bütün bir
+        poligonunu hayalet olarak üretiyordu (afgan-durrani × kacar 3.143 km², badajoz × sevilla
+        1.633 km², tikal × yaxchilan 94,8 km²).
+      ② `tp.difference(c)` bazen ana poligona bitişik `~1e-15` kalınlığında ama `0,1–0,8°` uzunluğunda
+        sıfır-alanlı kılcal dikenler bırakıyordu (`is_valid=True`); bunlar `_agiz` uzunluğunu ve
+        `simplify` ankrajını bozuyordu (bati-roma, antandroy, kanem-tubu).
+    Çözüm: ≤ `_YUZ_TOL` kıymıklar ayıklanır; `set_precision(p, 1e-10)` yalnızca çevre uzunluğu
+    `> 1e-4°` (~11 m) düşerken alanı korunuyor (`≤ max(1e-8, çevre·1e-9)`) ve poligon bölünmüyorsa
+    uygulanır ⇒ dikensiz poligonların tek bir koordinatına bile dokunulmaz."""
     if g is None or g.is_empty:
         return Polygon()
     g = _temiz(g)
     if g.is_empty:
         return Polygon()
     tol = _YUZ_TOL
-    if g.geom_type == "Polygon":
-        if g.area <= tol:
-            return Polygon()
-        if g.interiors:
-            icler = [r for r in g.interiors if Polygon(r).area > tol]
-            if len(icler) != len(g.interiors):
-                g = _temiz(Polygon(g.exterior, icler))
-                if g.is_empty or g.area <= tol:
-                    return Polygon()
-        return g
-    ham_ps = ([p for x in getattr(g, "geoms", [g]) for p in _parcalar(x)]
-              if g.geom_type == "GeometryCollection" else _parcalar(g))
-    ps = []
-    for p in ham_ps:
+
+    def _tek_temiz(p):
         if p.area <= tol:
-            continue
+            return None
         if p.interiors:
             icler = [r for r in p.interiors if Polygon(r).area > tol]
             if len(icler) != len(p.interiors):
                 p = _temiz(Polygon(p.exterior, icler))
                 if p.is_empty or p.area <= tol:
-                    continue
-        ps.append(p)
+                    return None
+        return p
+
+    def _diken_at(p):
+        try:
+            q = _temiz(shapely.set_precision(p, 1e-10))
+            if q.is_empty:
+                return p
+            if q.geom_type == "Polygon":
+                q2 = _tek_temiz(q)
+            else:
+                qps = [x for x in (_parcalar(q) if q.geom_type != "GeometryCollection"
+                                   else [y for z in q.geoms for y in _parcalar(z)])
+                       if x.area > tol]
+                q2 = _tek_temiz(qps[0]) if len(qps) == 1 else None
+            if (q2 is not None
+                and (p.length - q2.length) > 1e-4
+                and abs(p.area - q2.area) <= max(1e-8, p.length * 1e-9)):
+                return q2
+        except Exception:
+            pass
+        return p
+
+    if g.geom_type == "Polygon":
+        p = _tek_temiz(g)
+        return Polygon() if p is None else _diken_at(p)
+    ham_ps = ([p for x in getattr(g, "geoms", [g]) for p in _parcalar(x)]
+              if g.geom_type == "GeometryCollection" else _parcalar(g))
+    ps = []
+    for p in ham_ps:
+        p = _tek_temiz(p)
+        if p is not None:
+            ps.append(_diken_at(p))
     if not ps:
         return Polygon()
     return ps[0] if len(ps) == 1 else MultiPolygon(ps)
