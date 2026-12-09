@@ -51,5 +51,11 @@ Petersberg 1949-11-22 · Londra Borç Anlaşması 1953-02-27 · Stasi Belgeleri 
 - Papen: GHDI "Das Kabinett Papen (3. Juni 1932)", Vikipedi Kabinett_Papen: 1 Haziran–3 Aralık 1932 (+Zeitklicks). → 1 Haziran; LeMO Jahreschronik 31 Mayıs atama kararı olabilir. A7 maddesi Brüning'in istifa gününü (30 Mayıs) taşıyor; Papen atama günü ayrı madde olarak yazılabilir (gün sayfadan okunursa).
 - Hepsinde açık iş: Bundesarchiv/GHDI/bpb sayfasının TAM AÇILIP okunması (ikinci bağımsız akademik kaynak).
 
+## 3d) MACAIR'in TAM sayfa okumaları (9 Aralık, Mac tarayıcısı; UMIT sayfaları kendisi okumadı, MACAIR bildirdi)
+- Versay yürürlüğü: Bundesarchiv Weimar "Versailler Vertrag tritt in Kraft, 10. Januar 1920" + RGBl. 1920 S. 237 (14 Şubat 1920 Verordnung; BArch R 2/2566): "Als Zeitpunkt des Friedensschlusses ... ist im Zweifel der 10. Januar 1920 anzusehen." → atlas 1920-01-10 DOĞRU (birincil belge neşri + Bundesarchiv). `ic_not`: "10 Ocak 1920 (Bundesarchiv, RGBl. 1920 S. 237); 20 Ocak (KAS özeti) reddedildi." Kayıt değişmez.
+- Reich Anayasası: GHDI "Diese neue Reichsverfassung wurde am 16. April 1871 verabschiedet und trat am 4. Mai in Kraft" (proklamasyon 18 Ocak 1871; geçici anayasa 1 Ocak 1871) → atlas 1871-04-16 DOĞRU. Çift teyit: GHDI (tam sayfa okundu) + verfassungen.de başlığı (yalnız arama özeti). LeMO 14 Nisan = Reichstag kabulü olabilir (okunmadı). Kayıt değişmez.
+- Papen: GHDI "Das Kabinett Papen (3. Juni 1932)": "Im Juni 1932 berief Reichspräsident Hindenburg ihn ... zum neuen Reichskanzler"; atama günü sayfada YOK (3 Haziran fotoğraf günü; 4 Haziran Reichstag feshi). 1 Haziran için ikinci okunmuş kaynak yok (Vikipedi tek dayanak değil). `ic_not`: "tek kaynak (LeMO Jahreschronik 31 Mayıs/LeMO Papen biyografisi 1 Haziran çelişkisi); GHDI gün vermiyor; atama günü teyitsiz." 31 Mayıs maddesi açılmaz; yeni Papen maddesi yazılmaz.
+- Rentenmark: tam sayfa okuması yok; 15 Kasım atlas kaydı snippet'lerle destekli, LeMO 16 Kasım çelişkisi açık.
+
 ## 4) Bu dalların ortak eksiği (KASA'da yapılacak)
 `kimlik` verme (`arac/kronoloji_kimlik.js`), `tur_siniflari.js` eşlemesi (özellikle soykırım için `tur`), `index.html` bağlama, `denetle`.
