@@ -80,7 +80,7 @@ window.KRONOLOJI_ALMAN_962_1337 = [
   kaynak:"AÇILDI/OKUNDU: Deutsche Biographie «Heinrich III.» (deutsche-biographie.de/sfz49299.html) — ADB: «gestorben am 5. October 1056» Bodfeld; NDB aynı gün",
   ic_not:"Jülyen kaynak günü." },
 
-{ t:"1062-01-01", devlet:"almanya", b:"Kaiserswerth darbesi: Anno, genç IV. Heinrich'i kaçırıp naipliğe son verdi", tur:"siyaset", onem:3, dunya:2, kapsam:"ic", yer_id:"Köln",
+{ t:"1062-01-01", kesinlik:"yil", devlet:"almanya", b:"Kaiserswerth darbesi: Anno, genç IV. Heinrich'i kaçırıp naipliğe son verdi", tur:"siyaset", onem:3, dunya:2, kapsam:"ic", yer_id:"Köln",
   etiket:["siyaset","konu-siyasi"],
   d:"Köln Başpiskoposu Anno, 11 yaşındaki IV. Heinrich'i bir gemiyle Köln'e kaçırdı ve imparatoriçe Agnes'in naipliğine son verdi (Kaiserswerth darbesi).",
   kaynak:"AÇILDI/OKUNDU: Deutsche Biographie «Heinrich IV. (Salier)» (deutsche-biographie.de/sfz70049.html) — NDB: «indem Anno den 11jährigen H. zu Schiff nach Köln entführte und der Regentschaft der Kaiserin ein Ende setzte»; AÇILDI/OKUNDU: Deutsche Biographie «Anno» (deutsche-biographie.de/sfz69351.html) — ADB: «im Mai 1062 in Kaiserswerth», NDB: «nach 31.3.1062»",
