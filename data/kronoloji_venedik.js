@@ -82,12 +82,12 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-007714", t:"1284-10-31", b:"Duka altınının basılması", tur:"reform", onem:4, dunya:2, kapsam:"ic", yer_id:"Venedik",
   etiket:["ekonomi","reform","konu-ekonomi","konu-islahat"],
   d:"Venedik kendi altın sikkesini basmaya başladı; duka iki buçuk asır boyunca Akdeniz ticaretinin en güvenilir para birimi oldu. Cumhuriyetin gücü donanmasından önce parasının itibarına dayanıyordu.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI" },
+  kaynak:"Treccani, Dizionario Biografico degli Italiani, 'DANDOLO, Giovanni' — AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://www.treccani.it/enciclopedia/giovanni-dandolo_res-cf80ef38-87eb-11dc-8e9d-0016357eee51_(Dizionario-Biografico)/ — «nel 1284 infatti venne coniata la moneta d'oro veneziana chiamata ducato o zecchino» [yalnız yıl teyitli; gün (31 Ekim) teyitsiz — kaynakta gün/ay yok]" },
 
 { kimlik:"m-007769", t:"1291-05-18", b:"Akkâ'nın düşüşü — Levant ticaretinin yeniden kurulması", tur:"kriz", onem:3, dunya:3, kapsam:"dis", yer_id:"Akkâ",
   etiket:["ekonomi","din","konu-siyasi","konu-ekonomi","konu-din"],
   d:"Haçlı devletlerinin son limanı düşünce Venedik'in Suriye kıyısındaki ayrıcalıklı üsleri sona erdi. Cumhuriyet ticaretini Memlük Mısır'ı ve Karadeniz üzerinden yeniden kurdu; papalık ambargolarına rağmen Müslüman devletlerle çalışma geleneği burada başlar.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI" },
+  kaynak:"TDV İslâm Ansiklopedisi, 'HALÎL b. KALAVUN' — AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://islamansiklopedisi.org.tr/halil-b-kalavun — «17 Cemâziyelevvel 690 (18 Mayıs 1291) akşamı Templier şövalyelerinin tarikat binası dışında» (Akkâ'nın tamamı Müslümanların eline geçti; Templier binası ayrı cümlede 28 Mayıs) · atlas günü 18 Mayıs ile örtüşür" },
 
 { kimlik:"m-007837", t:"1297-02-28", b:"Serrata — Büyük Konsey'in kapanması", tur:"reform", onem:5, dunya:1, kapsam:"ic", yer_id:"Venedik",
   etiket:["anayasa","reform","konu-islahat","konu-hukuk"],
@@ -97,7 +97,8 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-007847", t:"1298-09-08", b:"Curzola deniz bozgunu — Ceneviz rekabetinin zirvesi", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["askeri","konu-askeri"],
   d:"Dalmaçya açıklarında Ceneviz donanmasına yenilen Venedik ağır kayıp verdi; esirler arasında Marco Polo da vardı ve seyahatnâmesini Cenova zindanında yazdırdı. İki cumhuriyetin bir asır sürecek mücadelesi bu dönemde keskinleşti.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI · TDV `ceneviz` slug CANLI (gövdesi OKUNMADI)", yer_id:"Korçula (Kurzola)" },
+  kaynak:"Treccani, Enciclopedia Italiana, 'Curzola' — AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://www.treccani.it/enciclopedia/curzola_(Enciclopedia-Italiana)/ — «Presso Curzola si combatté l'8 settembre 1298 un'importante battaglia navale» · Treccani DBI 'DANDOLO, Andrea' — https://www.treccani.it/enciclopedia/andrea-dandolo_res-cd42714e-87eb-11dc-8e9d-0016357eee51_(Dizionario-Biografico)/ — «lo scontro decisivo ebbe inizio al mattino dell'8 settembre» (Venedik filosu önceki akşam 7 Eylül'de geldi) · atlas günü 8 Eylül ile örtüşür",
+  ic_not:"Kaynak günü farkı: Treccani DBI 'GRADENIGO, Pietro' (https://www.treccani.it/enciclopedia/pietro-gradenigo_(Dizionario-Biografico)/) «nelle acque di Curzola a opera di Lamba Doria (7 sett. 1298)» der; EI 'Curzola' ve DBI 'DANDOLO, Andrea' 8 Eylül der, atlas 8 Eylül'de kaldı (2 kaynak, hakem kuralı). Çelişki defteri adayı. Jülyen kaynak günü, çevrilmedi.", yer_id:"Korçula (Kurzola)" },
 
 { kimlik:"m-007987", t:"1310-06-15", b:"Tiepolo-Querini tertibi ve Onlar Konseyi'nin kurulması", tur:"kurulus", onem:5, dunya:1, kapsam:"ic", yer_id:"Venedik",
   etiket:["anayasa","isyan","konu-siyasi","konu-isyan","konu-islahat","konu-hukuk"],
@@ -112,7 +113,8 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-008423", t:"1348-01-25", b:"Kara Ölüm", tur:"kriz", onem:4, dunya:3, kapsam:"ic", yer_id:"Venedik",
   etiket:["kriz","ekonomi","konu-siyasi","konu-ekonomi","afet","afet-salgin"],
   d:"Veba şehri vurdu ve nüfusun büyük bir bölümü öldü; salgın Venedik'in doğu ticaret ağı üzerinden Avrupa'ya taşınan yolun ucundaydı. Cumhuriyet karantina uygulamalarının ilk örneklerini bu salgınlar zincirinde geliştirdi.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI; nüfus kaybının ORANI doğrulanamadığı için metinde sayı VERİLMEDİ" },
+  kaynak:"Treccani, Storia di Venezia, 'Le \"temporali calamità\"' — AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://www.treccani.it/enciclopedia/le-temporali-calamita_(Storia-di-Venezia)/ — «la scossa tellurica era cominciata il 25 gennaio 1348» · «la peste giunse a Venezia dal mare» (1348'in ilk haftaları) · «prima della fine del mese di marzo 1348» (Venedik'te vebanın ilk resmî izi) · nüfus kaybının ORANI doğrulanamadığı için metinde sayı VERİLMEDİ",
+  ic_not:"ÇELİŞKİ: atlas günü 25 Ocak 1348 kaynakta DEPREMİN günüdür, vebanın değil; vebanın Venedik'teki ilk resmî izi Mart 1348 sonudur. t DEĞİŞTİRİLMEDİ; vebaya gün atayan akademik kaynak bulunamadı. Mac'te birebir okunup t'nin yeniden belirlenmesi gerekir." },
 
 { kimlik:"m-008521", t:"1355-04-17", b:"Doge Marino Faliero'nun idamı", tur:"isyan", onem:4, dunya:1, kapsam:"ic", yer_id:"Venedik",
   etiket:["anayasa","isyan","konu-kisiler","konu-isyan","konu-islahat","konu-hukuk"],
@@ -128,12 +130,13 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-008609", t:"1363-08-09", b:"Girit'te Aziz Titus isyanı — sömürge yönetimine karşı ayaklanma", tur:"isyan", onem:4, dunya:1, kapsam:"ic", yer_id:"Kandiye (Girit)",
   etiket:["isyan","milliyetcilik","konu-siyasi","konu-isyan"],
   d:"Adadaki Venedikli yerleşimciler, ağırlaşan vergilere karşı yerli Rum soylularla birleşip ayaklandı ve kendi \"Azit Titus Cumhuriyeti\"ni ilan etti. Ayaklanma paralı askerlerle bastırıldı; sömürge idaresinin merkezle çatışabildiğini gösteren en açık vakadır.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI" },
+  kaynak:"Treccani, DBI 'TREVISAN, Nicolò' — AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://www.treccani.it/enciclopedia/nicolo-trevisan_(Dizionario-Biografico)/ — «ove dall'8 agosto 1363, sotto la guida di Tito Venier e Giovanni Calergi, era in atto la rivolta di Candia»",
+  ic_not:"ÇELİŞKİ: atlas günü 9 Ağustos 1363; Treccani DBI 'TREVISAN, Nicolò' 8 Ağustos der. 9 Ağustos'u Treccani Storia di Venezia'ya atfeden bir arama özeti vardı ama o sayfa AÇILMADI (arama özeti dayanak değildir). t DEĞİŞTİRİLMEDİ; Mac'te Storia di Venezia 'I veneziani delle colonie' / 'La romània veneziana' sayfaları birebir okunmalı." },
 
 { kimlik:"m-008742", t:"1378-07-01", b:"Chioggia Savaşı'nın başlaması", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Venedik",
   etiket:["askeri","konu-askeri"],
   d:"Ceneviz, Macaristan ve Padova ile birleşerek Venedik'i kuşatma altına aldı. Cumhuriyetin varlığı, kurulduğundan beri hiç olmadığı kadar tehdit altındaydı.",
-  kaynak:"bulunamadı — GÜN DOĞRULANMADI" },
+  kaynak:"Treccani, Enciclopedia Italiana, 'Chioggia' (arama özeti: savaş 1378-1381, Torino Barışı ile biter; sayfa AÇILMADI) · yalnız yıl teyitli (1378); gün (1 Temmuz) DOĞRULANMADI" },
 
 { kimlik:"m-008758", t:"1379-08-16", b:"Chioggia'nın düşüşü — düşman lagünün içinde", tur:"savas", onem:5, dunya:2, kapsam:"dis", yer_id:"Venedik",
   etiket:["askeri","kusatma","konu-askeri"],
@@ -190,7 +193,8 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-009438", t:"1428-01-01", b:"Brescia ve Bergamo'nun alınması — Terraferma'nın en geniş hâli", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Brescia",
   etiket:["toprak-kazanc","konu-askeri"],
   d:"Milano ile savaşlar sonunda Brescia ve Bergamo katıldı, kara sınırı Adda nehrine dayandı. Venedik artık İtalya'nın en büyük bölgesel devletlerinden biriydi; seksen yıl sonra bütün Avrupa'yı karşısına alacak kıskançlık burada doğdu.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI" },
+  kaynak:"Treccani, Enciclopedia Italiana, 'FILIPPO MARIA Visconti' — AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://www.treccani.it/enciclopedia/filippo-maria-visconti-duca-di-milano_(Enciclopedia-Italiana)/ — «firmò la pace di Ferrara (19 aprile 1428), con la quale cedette Brescia e Bergamo a Venezia» · Treccani Storia di Venezia 'La conquista della terraferma' — «Con la pace di Ferrara, all'inizio del 1428, Bergamo veniva ceduta a Venezia» (gün yok)",
+  ic_not:"Atlas t=1428-01-01 yıl damgasıdır; kaynak günü 19 Nisan 1428'dir (Jülyen, çevrilmedi). t DEĞİŞTİRİLMEDİ (senkron/sınır bağı Mac'te değerlendirilecek). Başka bir Treccani girdisi 18 Nisan der — yalnız arama özetinden, sayfa açılmadı." },
 
 { kimlik:"m-009472", t:"1430-03-29", b:"Selânik'in kaybı", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis", yer_id:"Selanik",
   etiket:["askeri","toprak-kayip","konu-askeri"],
@@ -200,7 +204,7 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-009586", t:"1441-11-20", b:"Cremona Barışı — Milano ile sınırın çizilmesi", tur:"antlasma", onem:3, dunya:1, kapsam:"dis", yer_id:"",
   etiket:["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"],
   d:"Milano ile yapılan barış Venedik'in Lombardiya'daki kazanımlarını tescil etti ve Adda sınırını sabitledi. Cumhuriyet artık İtalya'nın beş büyük devletinden biriydi.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI", yer_kon:[45.1327,10.0227] },
+  kaynak:"Treccani, DBI 'GHILINI, Simonino' — AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://www.treccani.it/enciclopedia/simonino-ghilini_(Dizionario-Biografico)/ — «Il 20 novembre venne firmata la pace tra il duca e la lega.» · Treccani Storia di Venezia 'La conquista della terraferma' — «fu nel suo campo a Cavriana che venne firmata la pace, nel 1441» · atlas günü 20 Kasım ile örtüşür; barış Cavriana'da (Sforza kampı) imzalandı, 'Cremona' adı Sforza'ya Cremona'nın verilmesinden gelir", yer_kon:[45.1327,10.0227] },
 
 { kimlik:"m-009725", t:"1453-05-29", b:"İstanbul'un fethi — Levant düzeninin çöküşü", tur:"savas", onem:5, dunya:5, kapsam:"dis", yer_id:"İstanbul",
   etiket:["askeri","ekonomi","konu-askeri","konu-ekonomi"],
@@ -229,7 +233,7 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-010036", t:"1477-10-30", b:"Osmanlı akıncılarının Friuli'ye ulaşması", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Udine",
   etiket:["askeri","konu-askeri"],
   d:"Akıncı birlikleri Isonzo'yu geçip Friuli'yi yaktı; yangınlar Venedik'in çan kulesinden görüldü. Savaşın cumhuriyetin kendi kara topraklarına dayanması, barış talebini kaçınılmaz kıldı.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI" },
+  kaynak:"Treccani, DBI 'MALVEZZI, Ludovico' — AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://www.treccani.it/enciclopedia/ludovico-malvezzi_(Dizionario-Biografico)/ — «il 30 ottobre quattro squadre di uomini d'arme di Venezia si scontrarono a Gradisca d'Isonzo con i Turchi» · atlas günü 30 Ekim ile örtüşür; kaynak Gradisca çarpışmasını tarihler (akının tamamını değil)" },
 
 { kimlik:"m-010071", t:"1479-01-25", b:"İstanbul Antlaşması — birinci savaşın sonu", tur:"antlasma", onem:5, dunya:3, kapsam:"dis", yer_id:"İstanbul",
   etiket:["antlasma","toprak-kayip","ekonomi","konu-askeri","konu-diplomasi","konu-ekonomi"],
@@ -261,7 +265,7 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-010297", odak_yer:["Venedik","İskenderiye","Beyrut"], t:"1498-05-20", b:"Ümit Burnu yolunun açılması — baharat tekelinin kırılması", tur:"kriz", onem:5, dunya:5, kapsam:"dis", yer_id:"", kapsam_genis:true,
   etiket:["ekonomi","kriz","konu-siyasi","konu-ekonomi"],
   d:"Portekiz gemilerinin Ümit Burnu üzerinden Hindistan'a varması, Venedik'in üzerine kurulu olduğu Levant baharat ticaretinin tekelini kırdı. Cumhuriyetin zenginliği bir savaşla değil bir deniz yolunun keşfiyle sarsıldı; Venedik tarihyazımında düşüşün başlangıcı çoğu zaman buraya konur.",
-  kaynak:"bulunamadı — okunan kaynaklarda tarih DOĞRULANMADI Dikkat: `dunya:5`, '1492' çapasıyla aynı sınıfta değerlendirildi" },
+  kaynak:"bulunamadı — okunan kaynaklarda tarih DOĞRULANMADI Dikkat: `dunya:5`, '1492' çapasıyla aynı sınıfta değerlendirildi · V9b: aranmadı (Portekiz Hindistan'a varışı Mayıs 1498 Vasco da Gama; akademik kaynak sayfası açılmadı)" },
 
 { kimlik:"m-010318", t:"1499-08-12", b:"Sapienza (Zonchio) deniz bozgunu", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Modon",
   etiket:["askeri","konu-askeri"],
@@ -317,7 +321,7 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-010872", t:"1529-12-23", b:"Bologna Barışı — İtalya savaşlarından çekilme", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["antlasma","diplomasi","konu-diplomasi"],
   d:"Venedik, Şarlken'le anlaşarak Puglia limanlarından ve Romagna'daki iddialarından vazgeçti ve İtalya savaşlarının dışına çıktı. Cumhuriyet bundan sonra iki yüz yıl boyunca büyük güç savaşlarına katılmayacak, gücünü yalnız Osmanlı cephesinde kullanacaktı.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI", yer_kon:[44.4949,11.3426] },
+  kaynak:"bulunamadı — gün DOĞRULANMADI (V9b: Treccani aramasında 23 Aralık 1529 tarihli, Venedik'i içeren bir 'Bologna barışı' maddesi çıkmadı; yalnız Bologna görüşmeleri Ekim 1529–Şubat 1530 ve evrensel barışın ilanı 1 Ocak 1530 (DBI Paolo III, arama özeti — sayfa açılmadı))", yer_kon:[44.4949,11.3426] },
 
 { kimlik:"m-011002", t:"1537-08-25", b:"Korfu kuşatması ve üçüncü savaşın başlaması", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Korfu",
   etiket:["askeri","kusatma","konu-askeri"],
@@ -342,7 +346,8 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-011534", t:"1571-05-25", b:"Kutsal Birlik'in kurulması", tur:"ittifak", onem:4, dunya:3, kapsam:"dis", yer_id:"Roma",
   etiket:["ittifak","diplomasi","din","konu-diplomasi","konu-din"],
   d:"Papalık, İspanya ve Venedik Osmanlı'ya karşı birleşti. Venedik ittifaka Kıbrıs'ı kurtarmak için girdi; ittifak bir deniz zaferi kazandıracak ama adayı geri getirmeyecekti.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI" },
+  kaynak:"TDV İslâm Ansiklopedisi, 'İNEBAHTI DENİZ SAVAŞI' — AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://islamansiklopedisi.org.tr/inebahti-deniz-savasi — «Kıbrıs’ı kurtarmak için bir Haçlı ittifakı kuruldu (20 Mayıs 1571).»",
+  ic_not:"ÇELİŞKİ: atlas günü 25 Mayıs 1571; TDV 20 Mayıs 1571 der. 25 Mayıs yalnız arama sonuçlarında (Vikipedi/studenti.it/filodiritto '20-25 maggio') görüldü — dayanak sayılmadı. Hakem: TDV günü esas; bağımsız ≥2 akademik kaynak 25 Mayıs derse seçilir. t DEĞİŞTİRİLMEDİ; Mac'te Treccani/akademik teyit gerekir." },
 
 { kimlik:"m-011537", t:"1571-08-01", b:"Magosa'nın düşüşü — Kıbrıs'ın kaybı", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis", yer_id:"Magosa",
   etiket:["askeri","toprak-kayip","konu-askeri"],
