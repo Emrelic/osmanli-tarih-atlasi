@@ -30,5 +30,17 @@ Not: Britannica yalnız ikincil teyittir; birincil/akademik kaynak (bpb, DHM, Bu
 ## 3) "okunmadı" 4 madde (A9, `kaynak:"okunmadı"`)
 Petersberg 1949-11-22 · Londra Borç Anlaşması 1953-02-27 · Stasi Belgeleri Yasası 1991-11-14 (oylama 14 Kasım / ilan 20 Aralık çelişkisi) · Euro kararı 1998-05-02. Sıradaki turda kaynak sayfaları açılıp okunacak; okunamazsa kaynaksız kalır, kaynaklı sayılmaz.
 
+## 3b) A5/A7 turunda çıkan çelişkiler (hakemli karar bekliyor; mevcut kayıtlara dokunulmadı)
+- Reich Anayasası Reichstag kabulü: LeMO 1871 sayfası 14 Nisan; `kronoloji_almanya.js` kaydı 1871-04-16.
+- Rentenmark: LeMO Jahreschronik 1923 → 16 Kasım; atlas 15 Kasım.
+- Versay yürürlüğü: bpb ve LeMO 10 Ocak 1920; KAS arama özeti 20 Ocak (açılmadı).
+- Milletler Cemiyeti üyeliği: LeMO 8 Eylül 1926; Uni Wuppertal 10 Eylül (üçüncü kaynak yok; madde 8 Eylül).
+- Papen'in atanması: LeMO Jahreschronik 31 Mayıs 1932; LeMO Papen biyografisi 1 Haziran.
+- Brüning'in görevlendirilmesi: 29 Mart / kabine 31 Mart 1930; GHDI arama özetinde 30 Mart (açılmadı).
+- Young Planı oyu: LeMO 270-192; BLB kroniği özetinde 265-192 (açılmadı).
+- Hambach: bpb 26-27 Mayıs, LeMO 27-30 Mayıs (maddede ortak gün 27 Mayıs). Wartburg: LeMO 18-19 Ekim; madde 18 Ekim.
+- Yazılmayan (gün sayfadan doğrulanamadı): Berlin Antlaşması 1926-04-24, Cumhuriyeti Koruma Yasası 1922-07-18, Alsen çıkarması, Langensalza 27 Haziran.
+- Tek kaynaklı maddeler: Hitler mahkûmiyeti 1924-04-01, Danat-Bank 1931-07-13, Schleicher 1932-12-03.
+
 ## 4) Bu dalların ortak eksiği (KASA'da yapılacak)
 `kimlik` verme (`arac/kronoloji_kimlik.js`), `tur_siniflari.js` eşlemesi (özellikle soykırım için `tur`), `index.html` bağlama, `denetle`.
