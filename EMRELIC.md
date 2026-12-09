@@ -19,3 +19,14 @@ Rusya ③ künye önerisi (Fed. ayrı künye, 1721, Türkistan boşluğu, Lublin
 Yukarıdaki 6 kaynağı tarayıcıda açıp metni/dosyayı vermek (MACAIR Mac tarayıcısıyla deneyecek).
 ## Ölçülemeyen
 yer_id'lerin atlas yerleşimleriyle eşleşmesi; künye/yerleşim zinciri; onem/dunya değerleri (ajan yargısı); mükerrer taraması.
+
+## EK (9 Aralık ~19:30) — durum ve 403 kaynak listesi
+- Uygulandı: Lublin 1569 (10 yerleşim, dal rusya-lublin-1209) · Harezm t 1924-11-30 · SSCB 27 Ekim maddesi düzeltildi (rusya-kronoloji-1209 @7db41d195).
+- İran envanteri HAVVA'ya verildi; bu makinede durduruldu. İngiltere 1281-1923 ajanı çalışıyor.
+- MAC AÇSIN ek liste (aday sayfa adları; URL'ler arama özetinden, doğrulanmadı):
+  7. Britannica "Battle of Edington" (878; 6-12 Mayıs aralığı; kesin gün için ASC/Asser metni gerek)
+  8. Britannica "Battle of Formigny", "Cade's Rebellion", "Truce of Tours" (1450/1444)
+  9. The National Archives blogu "Field of Cloth of Gold" (1520-06-07)
+  10. Primary Chronicle PDF (Cross–Sherbowitz-Wetzor; utoronto, Cloudflare)
+  11. CVCE "Alma-Ata Protocol" ve "Belovezha Accords" sayfaları
+  12. Seimas, Litvanya 11 Mart 1990 Bağımsızlığı Yeniden Tesis Yasası
