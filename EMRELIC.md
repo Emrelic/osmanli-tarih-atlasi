@@ -48,3 +48,10 @@ Dallar (hepsi origin; main'e DEĞİL; denetle/paketle koşmadı; kimlik verilmed
 9. https://www.oxfordreference.com/display/10.1093/oi/authority.20110803105053754
 10. https://journals.ub.uni-heidelberg.de/index.php/fr/article/download/52110/45870/163159 (Evil May Day, bot koruması)
 Karar bekleyen (Emre): İngiltere Commonwealth (1649-60) ayrı künye mi · Dinefwr kur: tarihi · Rusya Fed. boyası (BOYA-ISTEKLERI).
+
+## EK 3 (9 Aralık gece) — ikinci dalga bitti; her iki dal aynı uçta @20aa333ac
+- RUSYA toplam: kronoloji 133 madde (28 kaynaktan doğrulandı, 6 kısmen, 98 "okunmadı" damgalı) · kişi kartı 22 (Rurik→Putin; Romanov dönemi 6 kişi zaten kisiler.js'te) · ek okuma 17 (8+9) · künye/Lublin/Harezm düzeltmeleri ayrı dalda (rusya-lublin-1209).
+- İNGİLTERE toplam: kronoloji 134 madde · kişi kartı 24 (Æthelstan→Lloyd George) · ek okuma 19 (10+9) · künye önerisi (uygulanmadı; KASA iniş sonrası ingiltere-kunye-1209).
+- Rusya künye borçları (BORC-KAYNAK.md): Pskov 13 Ocak 1510 yalnız Karamzin; Tver 12 Eylül 1485 hiçbir kaynakta çıkmadı (Karamzin 15 Eylül); Ryazan 1517/1521 çözülmedi; Vyatka künyesi için kaynak yok; Smolensk 30 Temmuz/31 Temmuz/1 Ağustos çelişkisi.
+- MACAIR kararları (Emre'ye SORULMADI): Rusya Fed ayrı künye+boya isteği; Lehistan=Commonwealth modeli kalır; Commonwealth 1649-60 AYRI künye (boya ingiltere ile aynı); Dinefwr kur: kaynak okunursa, yoksa BORÇ.
+- Bu dalgada ek 403 URL: Britannica (Formigny, Cade, Tours, Edington, Neva, Orsha, Poltava, Kalka), TNA, parliament.uk, historytoday, hrp.org.uk, rmg.co.uk hikâye sayfaları, nam.ac.uk Agincourt/Trafalgar (404).
