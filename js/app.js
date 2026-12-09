@@ -14323,7 +14323,10 @@ var _EKOKUMA_DOSYA_ADLARI = [
   // 🆕 9 Aralık 2026 — ülke kampanyaları (KASA kapısı): Rusya, İngiltere, Hollanda, Portekiz, İspanya.
   "ekokuma_rusya_merkez", "ekokuma_rusya_ikinci", "ekokuma_ingiltere_merkez", "ekokuma_ingiltere_ikinci",
   "ekokuma_hollanda", "ekokuma_hollanda_b", "ekokuma_portekiz_a", "ekokuma_portekiz_b", "ekokuma_portekiz_c",
-  "ekokuma_ispanya"
+  "ekokuma_ispanya",
+  // 🆕 9 Aralık 2026 — Venedik kampanyası (ekokuma-venedik-1125 + V17, KASA kapısı).
+  "ekokuma_dev_venedik_01", "ekokuma_dev_venedik_02", "ekokuma_dev_venedik_03",
+  "ekokuma_dev_venedik_04", "ekokuma_dev_venedik_05", "ekokuma_venedik_ek17"
 ];
 // 🔴🔴 13 Eylül 2026 — SONSUZ ÖZ-ÖZYİNELEME (D029, canlı tarayıcıda
 // yakalandı, "Maximum call stack size exceeded"). ESKİ HÂLİ: `deneniyor`

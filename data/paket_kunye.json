@@ -36,8 +36,8 @@
     },
     {
      "yol": "data/olaylar_ek5.js",
-     "sha": "6b1ddedef65d9815",
-     "bayt": 513240
+     "sha": "0e2a945eb0892971",
+     "bayt": 514039
     },
     {
      "yol": "data/olaylar_ek6.js",
@@ -170,8 +170,8 @@
     },
     {
      "yol": "data/devletler.js",
-     "sha": "8ba9954457b3d360",
-     "bayt": 6681467
+     "sha": "db15a97804547a71",
+     "bayt": 6681971
     }
    ],
    "bayt": 5976073
@@ -196,8 +196,8 @@
     },
     {
      "yol": "data/kronoloji_venedik.js",
-     "sha": "1fe73bc3ac895c65",
-     "bayt": 64463
+     "sha": "d219d4b127b86520",
+     "bayt": 84930
     },
     {
      "yol": "data/kronoloji_iran.js",
@@ -210,7 +210,7 @@
      "bayt": 77118
     }
    ],
-   "bayt": 422810
+   "bayt": 434752
   },
   {
    "paket": "data/paket_07.js",
