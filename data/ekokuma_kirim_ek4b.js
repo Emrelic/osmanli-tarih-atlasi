@@ -66,6 +66,6 @@ window.EKOKUMA_KIRIM_EK4B = [
   kesinlik:"kesin",
   olay:[],
   kaynak:"AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://islamansiklopedisi.org.tr/sahin-giray — «Ruslar da 8 Nisan 1783’te Kırım’ın ilhakını resmen ilân ettiler.» · AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://islamansiklopedisi.org.tr/kirim — «ve Kırım çarlığın bir vilâyeti haline getirildi (8 Nisan 1783).» · «1783’te Kırım’ı ilhak eden Rusya burada askerî bir idare kurdu.»",
-  ic_not:"İki TDV maddesi aynı günü verir ama ikisi de aynı yazar çevresinden (Emecen / Kırımlı) olabilir; bağımsız üçüncü akademik kaynak okunmadı, 'çift teyit' yazılmaz. Takvim: 8 Nisan = Jülyen ise Gregoryen 19 Nisan (atlas künyesiyle uyumlu); doğrulanmadı. Gün atlas verisine yazılmaz, yalnız beyan." }
+  ic_not:"İki TDV maddesi aynı günü verir ama ikisi de aynı yazar çevresinden (Emecen / Kırımlı) olabilir; bağımsız üçüncü akademik kaynak okunmadı, 'çift teyit' yazılmaz. Takvim: TDV takvim belirtmez; 8 Nisan 1783 Jülyen (Rusya) sayılırsa Gregoryen 19 Nisan 1783 = atlas künyesi 1783-04-19 (1700-1799 farkı 11 gün): ÇELİŞKİ DEĞİL, TAKVİM FARKI (Jülyen varsayımı beyanlı). KOORDİNATÖR MAC'TE OKUDU (MACAIR 9.5, 9 Aralık 2026, birebir): TDV /kirim «…Kırım çarlığın bir vilâyeti haline getirildi (8 Nisan 1783).» (Howorth II, 601 atfıyla); TDV /sahin-giray «Ruslar da 8 Nisan 1783’te Kırım’ın ilhakını resmen ilân ettiler.» İki madde aynı ansiklopedi: bağımsız çift teyit sayılmaz. Gün atlas verisine yazılmaz, yalnız beyan." }
 
 ];
