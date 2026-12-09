@@ -101,7 +101,7 @@ window.KRONOLOJI_ALMANYA = [
   d:"İmparator Sigismund, Konstanz Konsili sırasında Nürnberg Burgraf'ı I. Friedrich von Hohenzollern'i Brandenburg Elektörü olarak yatırdı. Bu, sonraki beş asır Prusya ve nihayet birleşik Almanya'yı yönetecek hanedanın Kuzey Almanya'daki iktidarının başlangıcıydı.",
   kaynak:"Clark, Iron Kingdom (2006) — Hohenzollern'in 1415 Brandenburg yatırımı, kitabın açılış anlatısı", yer_id:"Konstanz" },
 
-{ kimlik:"m-009339", t:"1419-02-12", devlet:"hanse-birligi", b:"Rostock Üniversitesi'nin kurulması", tur:"bilim", onem:2, dunya:1, kapsam:"ic", yer_id:"Rostock",
+{ kimlik:"m-009339", t:"1419-02-12", devlet:"mecklenburg-dukaligi", b:"Rostock Üniversitesi'nin kurulması", tur:"bilim", onem:2, dunya:1, kapsam:"ic", yer_id:"Rostock",
   etiket:["bilim","hansa","konu-bilim","konu-egitim"],
   d:"Kuzey Almanya'nın ilk üniversitesi olan Rostock, Mecklenburg dükleri ve şehir meclisinin ortak girişimiyle kuruldu. Baltık ticaret ağının (Hansa) kültürel omurgasını güçlendiren kurumlardan biri oldu.",
   kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/rostock_(Enciclopedia-Italiana)/) 'Rostock' maddesi — okunan: 1419 (yıl) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
