@@ -13,11 +13,6 @@
 //   Vítkov (14 Tem 1420) günü EB1911 metninde YOK (yalnız 'Vitkov hill' geçer) — yazılmadı; Lipany gibi bazı günler tek kaynak.
 // ÇELİŞKİ (yazılmadı): Haçlı seferi bildirisi — EB 'Bohemia' 1 Mart 1420, EB 'Hussites' 17 Mart 1420; üçüncü kaynak okunamadığı için madde konmadı.
 window.KRONOLOJI_BOHEMYA_A = [
-{ t:"1346-07-11", b:"Lüksemburglu Karl Rense'de Alman kralı seçildi", tur:"hukumdar", onem:4, dunya:3, kapsam:"dis", bolge:2,
-  etiket:["hanedan","luksemburg","secim"], yer_id:"Prag",
-  d:"Bohemya Kralı Kör Johann'ın oğlu Karl, papanın desteğiyle rakip Alman kralı Louis'e karşı Rense'de seçildi; babası Crécy'de ölünce Bohemya tacını da aldı. Karl, Prag'ı imparatorluğun fiilî merkezi yapan hükümdardır.",
-  kaynak:"EB1911 'Charles IV. (Roman Emperor)': \"Charles was chosen German king in opposition to Louis by some of the princes at Rense on the 11th of July 1346\"",
-  ic_not:"Tek kaynak (EB1911); Jülyen günü. Gün cümlede okundu. Atlasta Crécy (1346-08-26) var; bu madde ondan önceki seçimdir." },
 { t:"1355-04-05", b:"Bohemya Kralı IV. Karl Roma'da imparator tacı giydi", tur:"hukumdar", onem:4, dunya:3, kapsam:"dis", bolge:2,
   etiket:["hanedan","luksemburg","tac"], yer_id:"Prag",
   d:"Karl, ordu olmadan Alpleri aşıp 6 Ocak 1355'te Milano'da Lombard tacını, 5 Nisan 1355'te Roma'da imparator tacını aldı. Böylece Bohemya kralı aynı zamanda Kutsal Roma imparatoru oldu.",
@@ -133,10 +128,5 @@ window.KRONOLOJI_BOHEMYA_A = [
   d:"Prag'da toplanan Slav Kongresi'nin görüşmeleri, sokaklarda patlayan ciddi karışıklıklarla kesildi; ayaklanma ordu tarafından bastırıldı. Başarısızlık, Çeklerin Habsburg içinde özerklik umudunu geçici olarak kesti.",
   kaynak:"EB1911 'Bohemia': \"The deliberations were interrupted by the serious riots that broke out in the streets of Prague on the 12th of June. They were suppr[essed]\"",
   ic_not:"Tek kaynak (EB1911); Gregoryen. 'Ordunun bastırdığı' EB'de cümle kesik okundu (\"suppr...\"); bastıranın kim olduğu ayrıca okunmadı (Windischgrätz yazılmadı)." },
-{ t:"1861-02-26", b:"Şubat Patenti: Viyana'da merkezî parlamento, Bohemya Diyeti'nin yetkileri daraldı", tur:"idari", onem:3, dunya:2, kapsam:"ic", bolge:2,
-  etiket:["anayasa","habsburg","bohemya-diyeti"], yer_id:"Prag",
-  d:"20 Ekim 1860 Diploması eyalet diyetlerine sınırlı yetki vermişti; 26 Şubat 1861 patenti Viyana'da çok geniş yetkili merkezî bir parlamento kurdu. Bohemya'da 1860 kararının uyandırdığı umutlar bu patentle söndü.",
-  kaynak:"EB1911 'Bohemia': \"A decree published on the 20th of October 1860 established diets with limited powers ... a new imperial decree appeared on the 26th of February 1861. This established a central parliament at Vienna\"",
-  ic_not:"Tek kaynak (EB1911); Gregoryen. 1860-10-20 günü aynı cümlede (ayrı madde yazılmadı)." }
 ];
 // Okunamayan/denenmeyen: Gutenberg Lützow 'Bohemia: An Historical Sketch' (gutendex aramasında bulunamadı, zaman aşımı); TDV 'Çekoslovakya/Bohemya' bu turda aranmadı (borç).

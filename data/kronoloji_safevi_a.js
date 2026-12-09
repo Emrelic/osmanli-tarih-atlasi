@@ -14,7 +14,7 @@
 //  · Sultan Hüseyin tahta: atlas 1694-07-29; TDV "HÜSEYİN MİRZA": 14 Zilhicce 1105 / 6 Ağustos 1694.
 window.KRONOLOJI_SAFEVI_A = [
 { t:"1514-02-22", b:"I. Tahmasb İsfahan yakınlarındaki Şahâbâd'da doğdu", tur:"hukumdar", onem:2, dunya:2, kapsam:"dis",
-  etiket:["siyaset","safevi","hukumdar"], yer_id:"İsfahan",
+  etiket:["siyaset","safevi","hukumdar"], yer_id:"Isfahan",
   d:"Şah İsmâil'in oğlu Tahmasb, Çaldıran'dan birkaç ay önce İsfahan yakınlarında doğdu. Babasının ölümünden sonra on yaşında tahta çıkarak Safevî tarihinin en uzun saltanatlarından birini (1524-1576) sürdürdü.",
   kaynak:"TDV İslâm Ansiklopedisi, 'TAHMASB' (islamansiklopedisi.org.tr/tahmasb): \"26 Zilhicce 919'da (22 Şubat 1514) İsfahan yakınlarındaki Şahâbâd'da doğdu.\"",
   ic_not:"Gün TDV'den; ikinci kaynakla çift teyit yapılmadı." },
@@ -34,7 +34,7 @@ window.KRONOLOJI_SAFEVI_A = [
   kaynak:"TDV İslâm Ansiklopedisi, 'SAFEVÎLER': \"Muhammed Hudâbende Kazvin'e gelerek tahta geçti (3 Zilhicce 985 / 11 Şubat 1578).\"",
   ic_not:"Gün TDV'den; tek kaynak." },
 { t:"1666-10-26", b:"II. Abbas Damgan'da öldü", tur:"hukumdar", onem:3, dunya:2, kapsam:"dis",
-  etiket:["siyaset","safevi","hukumdar"], yer_id:"Damgan",
+  etiket:["siyaset","safevi","hukumdar"], yer_id:"Dâmgan",
   d:"1642'den beri şah olan II. Abbas Damgan'da öldü ve Kum'a gömüldü. Safevîlerin son güçlü hükümdarıydı; ölümünden sonra oğlu Süleyman tahta çıktı ve devletin duraklama dönemi başladı.",
   kaynak:"TDV İslâm Ansiklopedisi, 'ABBAS II' (islamansiklopedisi.org.tr/abbas-ii): \"Abbas 26 Rebîülâhir 1077'de (26 Ekim 1666) Damgan'da öldü ve Kum kasabasına gömüldü.\"",
   ic_not:"Atlasta 1666-01-01'de yıl-yalnız 'II. Abbas öldü, Şah Süleyman tahta çıktı' maddesi var; bu kayıt onun günlü karşılığıdır, o madde 1666-10-26'ya taşınmalı (Değişmez 2 ±30 gün)." },

@@ -27,7 +27,7 @@ window.KRONOLOJI_ROMANYA_A = [
   ic_not:"Tek kaynak. Aynı voyvodanın idamı atlasta YYYY-01-01 olarak durur; idam günü bu turda okunmadı. Gün Gregoryen varsayıldı (Rumen Jülyen karşılığı bu turda okunmadı)." },
 { t:"1711-07-11", b:"Prut kıyısında Rus ordusu Osmanlı kuvvetlerince çevrildi (Stănileşti)", tur:"savas", onem:4, dunya:3, kapsam:"dis",
   etiket:["askeri","bogdan","osmanli"],
-  yer_id:"Iaşi",
+  yer_id:"Yaş",
   d:"Büyük Petro'nun Boğdan seferi sırasında Rus kuvvetleri Stănileşti köyü yakınında Baltacı Mehmed Paşa komutasındaki Osmanlı ordusunca çevrilmişti. Bu kuşatma Prut Antlaşması'na götürdü ve Boğdan'da Fenerli beyler dönemini başlattı.",
   kaynak:"TDV İslâm Ansiklopedisi, 'Boğdan' (islamansiklopedisi.org.tr/bogdan): \"Stanileşti köyü civarında Sadrazam Baltacı Mehmed Paşa kumandasındaki Osmanlı kuvvetleriyle çevrilmişti (11 Temmuz 1711)\"",
   ic_not:"Atlasta Prut 1711-07-19 (olaylar.js) ve 1711-07-21 (kronoloji_cok_romanya) kayıtlıdır; bu madde çevrilmenin başlangıç günüdür (11 Temmuz). Tek kaynak okundu (TDV). Gün tarihinin Jülyen/Gregoryen olduğu TDV'de belirtilmiyor; TDV günü olduğu gibi alındı." },

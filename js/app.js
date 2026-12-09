@@ -14337,7 +14337,9 @@ var _EKOKUMA_DOSYA_ADLARI = [
   // 🆕 9 Aralık 2026 — Fransa A-F, İran C-E, Hollanda/Portekiz ekleri, Çin/Japonya ilk parti (KASA hazırlığı).
   "ekokuma_fransa_a", "ekokuma_fransa_b", "ekokuma_fransa_c", "ekokuma_fransa_e",
   "ekokuma_iran_c", "ekokuma_iran_d", "ekokuma_iran_e",
-  "ekokuma_hollanda_c", "ekokuma_portekiz_d", "ekokuma_dev_cin_01", "ekokuma_dev_japonya_01"
+  "ekokuma_hollanda_c", "ekokuma_portekiz_d", "ekokuma_dev_cin_01", "ekokuma_dev_japonya_01",
+  // 🆕 9 Aralık 2026 — EMRELIC: Macaristan, Orta Asya, Danimarka, Bohemya, Romanya, Habsburg B (KASA hazırlığı).
+  "ekokuma_macaristan", "ekokuma_ortaasya", "ekokuma_danimarka", "ekokuma_bohemya", "ekokuma_romanya", "ekokuma_habsburg_b"
 ];
 // 🔴🔴 13 Eylül 2026 — SONSUZ ÖZ-ÖZYİNELEME (D029, canlı tarayıcıda
 // yakalandı, "Maximum call stack size exceeded"). ESKİ HÂLİ: `deneniyor`

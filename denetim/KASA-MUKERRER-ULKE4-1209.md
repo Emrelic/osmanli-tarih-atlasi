@@ -74,3 +74,17 @@ Kural (MACAIR 9.5): mükerrerde biri kalır. Ana kronolojide (kronoloji_*/olayla
 ```
 {"id":"edward-iii","tur":"yabanci-hukumdar","ad":"III. Edward","devlet":"ingiltere","donem":"Amiens biatı 1329-1331","not":"İngiltere kralı; Amiens'te Fransa kralına yaptığı sözlü biatın 'lige' sayılacağına dair patent mektuplar 30 Mart 1331'de düzenlendi.","kaynak":"E. Lavisse (yön.), Histoire de France (Hachette), IV/1 (Coville), okundu.","ic_not":"Saltanat yılları bu parçada okunmadı."},
 ```
+
+
+# kasa-ulke5/6 — kronoloji mükerrerleri: kronoloji_bohemya_a.js, kronoloji_habsburg_b.js (9 Aralık 2026)
+
+Kural (MACAIR 9.5): mükerrerde biri kalır. Ana kronolojide (kronoloji_*/olaylar_*, devletler.js hariç) aynı gün + başlık benzerliği ≥0,5 olan YENİ madde silindi; mevcut madde kaldı. Silinen maddenin kaynağı aşağıda: mevcut maddeye eklenmesi BORÇ. Yalnız devletler.js künye kronolojisiyle eşleşenler bırakıldı (künye katmanı ayrı).
+
+- kronoloji_bohemya_a.js 1346-07-11 «Lüksemburglu Karl Rense'de Alman kralı seçildi» ⇐ kalan: kronoloji_almanya.js m-008384 «IV. Karl'ın Roma Kralı seçilmesi» (0.50) · silinen kaynak: EB1911 'Charles IV. (Roman Emperor)': "Charles was chosen German king in opposition to Louis by some of the princes at Rense on the 11th of July 1346"
+- kronoloji_bohemya_a.js 1861-02-26 «Şubat Patenti: Viyana'da merkezî parlamento, Bohemya Diyeti'nin yetkileri daraldı» ⇐ kalan: kronoloji_alman_habsburg_ek.js «Februarpatent'in (Şubat Patenti) çıkarılması» (0.50) · silinen kaynak: EB1911 'Bohemia': "A decree published on the 20th of October 1860 established diets with limited powers ... a new imperial decree appeared on the 26th of Februa
+  → kronoloji_bohemya_a.js: 2 / 25 madde silindi (10 satır)
+- kronoloji_habsburg_b.js 1914-07-23 «Avusturya-Macaristan'ın Sırbistan'a ültimatomu» ⇐ kalan: kronoloji_cok_1dunya_A.js m-016949 «Avusturya-Macaristan Sırbistan'a ültimatom verdi» (0.75) · silinen kaynak: (1) EB1926 'Austria-Hungary': "On July 23 an ultimatum was despatched to Serbia, containing conditions of which the rejection was inevitable." (2) The Guilt of 
+- kronoloji_habsburg_b.js 1916-08-27 «Romanya Avusturya-Macaristan'a savaş ilan etti» ⇐ kalan: kronoloji_cok_1dunya_A.js m-017158 «Romanya Avusturya-Macaristan'a savaş ilan etti» (1.00) · silinen kaynak: EB1926 'Austria-Hungary': "as Tisza passionately refused to yield an inch of soil in Transylvania, Rumania also declared war on Aug. 27 1916"
+- kronoloji_habsburg_b.js 1916-10-21 «Friedrich Adler, Başbakan Stürgkh'ü vurarak öldürdü» ⇐ kalan: kronoloji_alman_habsburg_ek.js «Başbakan Stürgkh'ün Friedrich Adler tarafından öldürülmesi» (0.67) · silinen kaynak: EB1926 'Austria-Hungary': "Friedrich Adler, the Socialist leader... shooting Stürgkh dead on Oct. 21 1916, 'as a demonstration.'"
+- kronoloji_habsburg_b.js 1917-03-24 «Sixtus mektubu — Karl'ın Fransa'ya gizli barış sinyali» ⇐ kalan: kronoloji_alman_habsburg_ek.js «Karl'ın Sixtus'a yazdığı ilk mektup» (0.50) · silinen kaynak: EB1926 'Austria-Hungary': "The Emperor opened up secret negotiations with the Entente through Prince Sixtus of Parma, and promised in a letter of March 24 1917 
+  → kronoloji_habsburg_b.js: 4 / 23 madde silindi (20 satır)
