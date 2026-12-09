@@ -91,6 +91,7 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 
 | No | Tarih | Oturum | Kaynak/konu | Sebep | Etkilenen kayıtlar | Durum |
 |---|---|---|---|---|---|---|
+| B-HAVVA-1209-1 | 09.12 | HAVVA 9 ARALIK (makine koord.) | **Bizans R3/R4 teyidi: Runciman 1929 (*Romanus Lecapenus*), Treadgold, ODB, PLP, PBW, Skylitzes, Nicol "The Abdication of John VI Cantacuzene"** | OKUNMADI (bulunamadı değil): Runciman archive.org ödünç kısıtlı (401); ötekiler açık erişimde yok/denenemedi. Kütüphane/ödünç erişimi Emre'de | 10 kişi kartında boş uç (Narses, Prokopios, Kourkouas, Kerularios, Plethon, Bessarion, Anna Komnene, Psellos, Sphrantzes, Apokaukos) · hakemlik açık: I. Romanos ortak imp. 919/920, VIII. Konstantinos ölümü 11/12 Kas 1028, Kantakuzenos 4/10 Ara 1354 (dal `roma-R3R4-teyit-1209`) | açık |
 | B1 | 19.11 | LAB 19 | Qatar Digital Library (qdl.qa) 403 Cloudflare | Arab Bulletin, Lorimer Gazetteer okunamadı | Rabigh/Râbiğ 1916, Hâil 1818, Rakka/Deyrizor 1918 | OKUNMADI |
 | B2 | 19.11 | LAB 19 | Tauber 1991 'Struggle for Dayr al-Zur' (Cambridge/IJMES) | paywall | Rakka/Deyrizor 1918-10 | OKUNMADI |
 | B3 | 19.11 | LAB 19 | archive.org ödünç/kısıtlı: Hovannisian 'Republic of Armenia' I, Kazemzadeh, Wilson 'Mesopotamia 1917-1920', Winder | ödünç kilidi | Gümrü 1918-12, Hâil, Altınköprü ek | OKUNMADI |
