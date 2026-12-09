@@ -163,7 +163,8 @@ window.KRONOLOJI_ALMANYA = [
 { kimlik:"m-010670", odak_yer:["Wittenberg"], t:"1517-10-31", devlet:"saksonya", b:"Luther'in Wittenberg'de 95 Tezi", tur:"din", onem:5, dunya:5, kapsam:"ic", yer_id:"", kapsam_genis:true,
   etiket:["din","kultur","saksonya","konu-din","konu-kultur"],
   d:"Wittenberg Üniversitesi'nde ilahiyat profesörü olan Martin Luther, endüljans satışını eleştiren 95 tezini yayımladı (geleneksel anlatıya göre şato kilisesi kapısına astı). Bu olay Protestan Reformu'nu başlattı, Batı Hıristiyanlığını kalıcı olarak böldü ve bir asır sürecek dinî-siyasî savaşların fitilini ateşledi.",
-  kaynak:"Schulze, Germany: A New History; Whaley, Germany and the Holy Roman Empire I — 31 Ekim 1517 standart tarih. Wittenberg yerleşim kaydı yok, yer_id boş" },
+  kaynak:"Schulze, Germany: A New History; Whaley, Germany and the Holy Roman Empire I — 31 Ekim 1517 standart tarih. Wittenberg yerleşim kaydı yok, yer_id boş",
+  ic_not:"Kapıya çakma efsanesi: 1517-10-31 95 Tez'in Mainz Başpiskoposu Albrecht'e GÖNDERİM günü olarak doğrula; Wittenberg kilise kapısına çakıldığı rivayeti kaynaklı değildir (bkz. data/ekokuma_alman.js karşı-anlatı kartı, almanya-E1-1209)." },
 
 { kimlik:"m-010729", odak_yer:["Worms","Wartburg"], t:"1521-04-18", devlet:"almanya", b:"Luther'in Worms Diyeti'nde tezlerini geri almayı reddetmesi", tur:"din", onem:5, dunya:4, kapsam:"ic", yer_id:"", kapsam_genis:true,
   etiket:["din","siyaset","kutsal-roma","konu-siyasi","konu-din"],
