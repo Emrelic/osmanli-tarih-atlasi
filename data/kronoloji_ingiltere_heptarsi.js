@@ -89,11 +89,11 @@ window.KRONOLOJI_INGILTERE_HEPTARSI = [
   kaynak:"Bede, Hist. Eccl. III.9 (Fordham, https://sourcebooks.web.fordham.edu/basis/bede-book3.asp): battle at \"Maserfield\" dated August 5; ASC 642 (Ingram, ang07.asp): \"slain by Penda ... at Mirfield, on the fifth day of August\"",
   ic_not:"Gün iki bağımsız birincil kaynakta aynı (5 Ağustos; Bede + ASC). Yer adı ASC'de 'Mirfield'. Yıl 642 ASC ve Fordham başlığından." },
 
-{ t:"0655-01-01", b:"Winwaed Muharebesi: Oswiu Penda'yı yendi ve öldürdü", tur:"savas", onem:4, dunya:1, kapsam:"ic",
+{ t:"0655-11-15", b:"Winwaed Muharebesi: Oswiu Penda'yı yendi ve öldürdü", tur:"savas", onem:4, dunya:1, kapsam:"ic",
   etiket:["askeri","konu-askeri"], yer_id:"",
   d:"Northumbria kralı Oswiu, Winwaed (Vinwed) ırmağı yakınında Mercia kralı Penda'yı yendi; Penda ve otuz kral soyundan kişi öldü. Northumbria geçici olarak Mercia üzerinde üstünlük kurdu.",
   kaynak:"Bede, Hist. Eccl. III.24 (Fordham, bede-book3.asp): \"The battle was fought near the river Vinwed\"; ASC 655 (Ingram, ang07.asp): \"Penda was slain at Wingfield, and thirty royal personages with him\"",
-  ic_not:"Yalnız yıl teyitli (655); günü okunan metinde yok. Yer adı farklı yazılmış: Bede Vinwed, ASC 'Wingfield'." },
+  ic_not:"Gün Bede'den (Jülyen): Bede III.24 (Fordham, bede-book3.asp, okundu): \"King Oswy concluded the aforesaid war ... in the thirteenth year of his reign, on the 15th of November\"; yıl 655 ASC'den. UYARI: Oswiu 5 Ağustos 642'de başladıysa Bede'nin '13. yıl' sayımı 654 Kasım'ına düşer; Bede sayım biçimi ve ASC 655 arasında yıl farkı var, ikinci bağımsız akademik kaynak okunmadı — ASC yılı (655) korundu. Yer adı farklı yazılmış: Bede Vinwed, ASC 'Wingfield'." },
 
 { t:"0664-01-01", b:"Whitby Sinodu: Northumbria Roma usulü Paskalya'yı seçti", tur:"din", onem:5, dunya:2, kapsam:"ic",
   etiket:["din","konu-din"], yer_id:"",
@@ -179,11 +179,11 @@ window.KRONOLOJI_INGILTERE_HEPTARSI = [
   kaynak:"ASC 886 (https://sourcebooks.fordham.edu/source/angsax-chron1.asp): \"King Alfred restored London\"; Asser 886 (Fordham): \"honorably restored the city of London and made it habitable\"; Ingram 886 (ang09.asp): \"King Alfred fortified the city of London\"",
   ic_not:"Yalnız yıl teyitli (886). Londra'nın sonraki idari devri okunan kaynaklarda doğrulanmadığından yazılmadı." },
 
-{ t:"0910-01-01", b:"Tettenhall Muharebesi: Anglo-Saksonlar Danimarkalıları yendi", tur:"savas", onem:4, dunya:1, kapsam:"ic",
+{ t:"0910-08-05", b:"Tettenhall Muharebesi: Anglo-Saksonlar Danimarkalıları yendi", tur:"savas", onem:4, dunya:1, kapsam:"ic",
   etiket:["askeri","konu-askeri"], yer_id:"",
   d:"Wessex ve Mercia ordusu Tettenhall'da Danimarkalılarla savaşıp zafer kazandı. Chronicle kaydı yalnız Anglo-Saksonların zaferini bildirir.",
-  kaynak:"ASC 910 (Ingram, https://avalon.law.yale.edu/medieval/ang10.asp): \"the Angles and the Danes fought at Tootenhall; and the Angles had the victory\"",
-  ic_not:"Yalnız yıl teyitli (910, Ingram)." },
+  kaynak:"ASC 910 (Ingram, https://avalon.law.yale.edu/medieval/ang10.asp): \"the Angles and the Danes fought at Tootenhall; and the Angles had the victory\"; Æthelweard, Chronicle IV (Latin; İngilizce çeviri De Re Militari, https://deremilitari.org/?p=1109, [909 = 910] girişi): \"They joined battle ... on the field of Wednesfield; the English enjoyed the blessing of victory ... These events are recounted as done on the fifth day of the month of August.\"",
+  ic_not:"Gün Æthelweard'dan (5 Ağustos; Jülyen, 1582 öncesi): ASC (Ingram/Mercian Register) günü vermez; tek birincil kaynak gün verir, ikinci bağımsız akademik teyit okunmadı (tek kaynak). Yer adı farklı: ASC 'Tettenhall', Æthelweard 'Wednesfield' (yakın yer). Yıl: ASC A 910; Æthelweard çevirisi 909=910 köprüsü gösterir; ASC yıl sıralaması yazıcı kaymalıdır, yıl 910 alındı." },
 
 { t:"0927-01-01", b:"Æthelstan Northumbria'yı (York) aldı; Guthfrith kovuldu", tur:"toprak-kazanc", onem:5, dunya:2, kapsam:"ic",
   etiket:["siyaset","toprak","konu-siyasi"], yer_id:"York",
@@ -198,4 +198,4 @@ window.KRONOLOJI_INGILTERE_HEPTARSI = [
   ic_not:"Gün ODNB'den (12 Temmuz 927) + ASC'deki 'ides of July'den dördüncü gün (= 12 Temmuz) uyuşuyor; Ingram bu girişi 926'ya koyar, ODNB 927 verir: ODNB yılı alındı. Katılımcıların ayrıntısı ODNB özetinden; metnin tamamı okunamadı (sayfa 100.000 karakterden kesilmişti)." }
 
 ];
-// OKUNAMAYAN URL (doğrulama turu 9 Aralık 2026): Britannica Edington 6-12 Mayıs; ODNB Alfred (Aethelred ölümü 23 Nisan 871); Tettenhall günü (5 Ağustos 910) ASC çevirisinde yok, ikinci kaynak okunmadı; Ashdown (8 Ocak 871) gün kaynağı okunmadı.
+// OKUNAMAYAN URL (doğrulama turu 9 Aralık 2026): Britannica Edington 6-12 Mayıs; ODNB Alfred (Aethelred ölümü 23 Nisan 871); Tettenhall 5 Ağustos 910 yalnız Æthelweard'dan (ikinci akademik kaynak okunmadı); Ashdown (8 Ocak 871): Asser (Cook çevirisi, Gutenberg 63384, okundu) yalnız "Reading'den dört gün sonra" der, takvim günü yok; ASC/Asser/Æthelweard'da gün yok, Stenton/Whitelock/ODNB erişilemedi; Æthelred'in ölümü: Asser/ASC/Æthelweard "Paskalya'dan sonra", 23 Nisan okunmadı; Edington: Asser/ASC/Æthelweard günsüz ("Paskalya'dan yedinci hafta"); Wedmore: Asser günsüz ("üç hafta sonra... sekizinci gün"). OKUNAMAYAN: worldhistory.org Ashdown (403).
