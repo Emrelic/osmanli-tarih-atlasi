@@ -44,5 +44,12 @@ Petersberg 1949-11-22 · Londra Borç Anlaşması 1953-02-27 · Stasi Belgeleri 
 - Yazılmayan (gün sayfadan doğrulanamadı): Berlin Antlaşması 1926-04-24, Cumhuriyeti Koruma Yasası 1922-07-18, Alsen çıkarması, Langensalza 27 Haziran.
 - Tek kaynaklı maddeler: Hitler mahkûmiyeti 1924-04-01, Danat-Bank 1931-07-13, Schleicher 1932-12-03.
 
+## 3c) MACAIR'in snippet taraması (9 Aralık; SAYFALAR TAM AÇILMADI, "snippet okundu, sayfa okunmadı"; öneri, karar değil)
+- Reich Anayasası: GHDI (germanhistorydocs.org/de/reichsgruendung-bismarcks-deutschland-1866-1890/verfassung-des-deutschen-reichs-16-april-1871) ve verfassungen.de/de67-18/verfassung71-i.htm başlığı "Verfassung des Deutschen Reichs (16. April 1871)"; Vikipedi (tek dayanak DEĞİL): 16 Nisan verabschiedet, 4 Mayıs 1871 in Kraft. → atlas 1871-04-16 yerinde; LeMO 14 Nisan Reichstag kabulü olabilir (okunmadı).
+- Rentenmark: Rentenbank kuruluş Verordnung'u 15 Ekim 1923 (wikisource, 1000dokumente.de, Deutsche Digitale Bibliothek); ilk Rentenmark çıkışı 15 Kasım 1923 (Vikipedi/fotoğraf altyazısı). → atlas 1923-11-15 destekli; LeMO 16 Kasım başka olay olabilir.
+- Versay yürürlüğü: Bundesarchiv (weimar.bundesarchiv.de/WEIMAR/DE/Content/Dokumente-zur-Zeitgeschichte/1920-01-10_versailler-vertrag-inKraft.html) "Am 10. Januar 1920 trat der Versailler Vertrag in Kraft" (+NDR). UMIT ölçümü: atlas zaten 1920-01-10 kullanıyor (devletler.js saar-havzasi-mandasi f ve m-029162; kronoloji_sinir_avrupa_bati.js m-017525/m-017526) → DÜZELTME GEREKMEZ; 20 Ocak (KAS özeti) aykırı değer, ic_not'a "bpb/LeMO/Bundesarchiv 10 Ocak" yazılır.
+- Papen: GHDI "Das Kabinett Papen (3. Juni 1932)", Vikipedi Kabinett_Papen: 1 Haziran–3 Aralık 1932 (+Zeitklicks). → 1 Haziran; LeMO Jahreschronik 31 Mayıs atama kararı olabilir. A7 maddesi Brüning'in istifa gününü (30 Mayıs) taşıyor; Papen atama günü ayrı madde olarak yazılabilir (gün sayfadan okunursa).
+- Hepsinde açık iş: Bundesarchiv/GHDI/bpb sayfasının TAM AÇILIP okunması (ikinci bağımsız akademik kaynak).
+
 ## 4) Bu dalların ortak eksiği (KASA'da yapılacak)
 `kimlik` verme (`arac/kronoloji_kimlik.js`), `tur_siniflari.js` eşlemesi (özellikle soykırım için `tur`), `index.html` bağlama, `denetle`.
