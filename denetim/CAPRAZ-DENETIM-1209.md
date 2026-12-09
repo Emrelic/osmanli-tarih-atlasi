@@ -68,3 +68,29 @@
 - #8 ve #16 kaynağa onun vermediği gün ve ayrıntı yüklüyor.
 - Günlerin kendisi yaygın kabul gören günler. Sorun dayanağın yanlış gösterilmesi: "okundu" denen sayfada o cümle yok.
 - **Öneri:** fransa-A'da "okundu" beyanlı CMH alıntılarının tamamı betikle tam metinde aransın. Bulunmayanlarda `kaynak` alanı düzeltilsin; ya gerçekten okunan cümle yazılsın ya da "okunmadı" denip başka kaynak bulunsun.
+
+## Yeniden ölçüm — normalize arama (HAVVA'nın "yanlış pozitif" itirazı üzerine, 9 Aralık 2026)
+
+**İtiraz:** HAVVA'ya göre #8, #14, #16 alıntıları (ve Pippin "Eylül 768") Cambridge Medieval History (CMH) II/VI tam metninde var; OCR çift boşluk ve bozuk harf yüzünden düz arama bulamamış.
+
+**Yöntem (`bulanik.py`):**
+- Hem tam metin hem alıntı yalnız `[a-z0-9]`'a indirildi: boşluk, satır sonu, tire, noktalama, büyük-küçük harf farkı siliniyor. Böylece OCR çift boşluğu ve satır bölünmesi etkisiz kalıyor.
+- Alıntı 3 kelimelik örtüşen parçalara bölündü. Her parça tam metinde arandı; ayrıca difflib ile en yakın pencere oranı hesaplandı.
+- Kopyalar, maddenin kendi `kaynak` alanındaki archive.org kimlikleri: `cambridgemedieva02buryuoft` ve `dli.ernet.29408`, `_djvu.txt` dosyaları.
+- Bozuk harf (örneğin e→c) bu yöntemle yakalanmaz. Yakalamak için 3'lü parça sayımı ve oran kullanıldı: bozuk harf en çok birkaç parçayı düşürür, hepsini değil.
+
+**Sonuç:**
+
+| # | Alıntı | Normalize birebir | 3'lü parça | Anahtar parçalar (normalize sayım) |
+|---|---|---|---|---|
+| 1 | «Shortly before his death in September 768» | **VAR** | 3/3 | — (ilk raporda da var denmişti; KISMEN hükmü bundan) |
+| 8 | «On 28 July 754 Stephen solemnly anointed and blessed Pepin, his wife Bertrada…» | **YOK** | 3/9 (yalnız sıradan sözler: "his two sons", "Charles and Carloman") | "28july" 0 · "july754" 0 · "hiswifebertrada" 1 (Charles'ın doğumu bağlamında, 754 değil) |
+| 14 | «In 747 came an unexpected change. Carloman, fired by religious zeal, relinquished…» | **YOK** | 2/9 | "unexpectedchange" 0 · "firedbyreligious" 0 · "relinquished" 3 (Suania, Dizabul, dizin; hiçbiri Carloman değil) |
+| 16 | «He landed at Royan on 12 May 1242 … seven earls and 300 knights» | **YOK** | 1/9 | "sevenearls" 0 · "royan" 1 (kaynakça içinde "lTnquisition" bozulması) · "300knights" 1 (1157 Polonya) |
+| 16b | «…bridge of Taillebourg on 21 July, there was no battle» | **YOK** | 3/9 | "bridgeoftaillebourg" 0 · "21july" 1 (Palermo, 1200) |
+
+**Hüküm:**
+- Normalize aramada da #8, #14 ve #16 bu kopyalarda bulunamadı. Bu nedenle "yanlış pozitif" itirazı LAB ölçümünde doğrulanmadı.
+- "Eylül 768" zaten bulunmuştu; anlaşmazlık konusu değil.
+- **Olası açıklama:** HAVVA başka bir kopya (başka archive.org kimliği, PDF metni ya da başka baskı) ya da başka bir bölüm okumuş olabilir.
+- **Çözüm önerisi:** HAVVA eşleşmenin bulunduğu dosyanın tam adresini ve konumunu (URL + karakter indeksi ya da sayfa) yazsın. Bulunursa, madde `kaynak` alanındaki archive.org kimliği o kopyaya düzeltilmeli; böylece "okundu" beyanı doğrulanabilir hale gelir. O zamana kadar #8 ve #16'nın hükmü değişmiyor; #14 yıl olarak DOĞRU kalıyor, alıntısı bu kopyada yok.
