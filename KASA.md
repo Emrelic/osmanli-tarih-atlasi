@@ -16,6 +16,9 @@
 3. `kasa-ulke5-1209` @027477dd3: fransa A/B/F(⊃C,D,E), iran D(⊃C)/E, hollanda-ek, portekiz-ek, ingiltere-ek, cin/japonya-1126, lab-capraz, envanterler.
    40 mükerrer kronoloji maddesi silindi (fransa_c 30, iran_c 7, fransa_a 3) + kişi edward-iii (fransa_b). 34 odak eşlendi.
 4. `kasa-ulke6-1209` @02f027bec: EMRELIC macaristan/ortaasya/danimarka/bohemya/romanya/safevi/habsburg-b + fransa-G. 6 mükerrer silindi, 15 odak eşlendi.
+5. `kasa-ulke7-1209` @23cf3592d (23:18): ulke6 + denetle_yayin BEKLEYEN'e 14 kişi/hükümdar taslağı (gerekçeli).
+   Sebep: HAVVA kuru kapısı ulke6'yı yalnız "yetim veri dosyası 14/1485" ile reddetti (denetle 0, öteki her şey ✓).
+   git rm yerine BEKLEYEN seçildi (silme yok); sabah bağlama/birleştirme kararıyla satırlar çıkar. KAPIYA GİRECEK UÇ: ulke7.
 Her uçta KASA ölçümü: odak_olc.kapi_olcumu ihlal=False. Tam denetle/denetle_yayin KASA'da koşulmadı (RAM) — HAVVA kapısı ölçer.
 HAVVA: ulke4 --kuru durduruldu; ulke5 --kuru 22:3x başladı. Öneri: ulke5 geçince it, sonra ulke6.
 Mükerrer raporu: `denetim/KASA-MUKERRER-ULKE4-1209.md` (ulke4/5/6 bölümleri; silinen maddelerin kaynakları içinde).
