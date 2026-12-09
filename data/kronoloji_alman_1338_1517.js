@@ -30,7 +30,7 @@
 
 window.KRONOLOJI_ALMAN_1338_1517 = [
 
-{ t:"1370-01-01", gun:"1370", devlet:"hansa", b:"Stralsund Barışı — Hansa şehirleri ile Danimarka Kralı IV. Waldemar arasında anlaşma", tur:"antlasma", onem:4, dunya:2, kapsam:"ic", yer_id:"Stralsund",
+{ t:"1370-01-01", gun:"1370", kesinlik:"yil", devlet:"hanse-birligi", b:"Stralsund Barışı — Hansa şehirleri ile Danimarka Kralı IV. Waldemar arasında anlaşma", tur:"antlasma", onem:4, dunya:2, kapsam:"ic", yer_id:"Stralsund",
   etiket:["antlasma","ticaret","konu-siyasi","konu-ekonomi"],
   d:"Müttefik Hansa şehirleri ile Danimarka Kralı IV. Waldemar arasında 1370'te yapılan anlaşma, Hansa'nın Baltık'taki üstün konumunu korumasını ve geniş imtiyazlarının onaylanmasını sağladı. Şehir vatandaşları Danimarka ve Schonen'e girip serbestçe ticaret yapabilecek, Danimarka'daki kıyı enkazı haklarından muaf tutulacaktı.",
   kaynak:"AÇILDI/OKUNDU: Stadtarchiv Hannover, «Online-Ausstellung zum Stralsunder Frieden» (hannover.de/Leben-in-der-Region-Hannover/…/Online-Ausstellung-zum-Stralsunder-Frieden) — yalnız yıl 1370; AÇILDI/OKUNDU: wissen.de «Der Frieden von Stralsund» (wissen.de/lexikon/der-frieden-von-stralsund) — yalnız yıl 1370, şartlar (serbest ticaret, enkaz muafiyeti)",
