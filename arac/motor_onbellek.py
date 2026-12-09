@@ -85,19 +85,21 @@ class Onbellek:
             return False, None
         t = time.time()
         r = self._baglanti().execute(
-            "SELECT deger FROM kayit WHERE katman=? AND anahtar=?", (katman, anahtar)).fetchone()
+            "SELECT deger, zaman FROM kayit WHERE katman=? AND anahtar=?", (katman, anahtar)).fetchone()
         if r is None:
             self._say(katman, 1, time.time() - t, 3)
             return False, None
         v = pickle.loads(r[0])
-        # kullanım damgası tazelenir — budama (buda) yalnız UZUN SÜRE
-        # kullanılmayanı siler; hata olursa isabet yine geçerlidir.
-        try:
-            self._baglanti().execute(
-                "UPDATE kayit SET zaman=? WHERE katman=? AND anahtar=?",
-                (time.time(), katman, anahtar))
-        except sqlite3.OperationalError:
-            pass
+        # kullanım damgası yalnız ≥24 saat eskiyse tazelenir: `buda()` gün ölçeğinde
+        # çalışır; her okumada UPDATE yapmak 5-8 işçili 7 GB WAL dosyasında yazma kilidi,
+        # WAL büyümesi ve sayfa kirletme (takas artışı) yaratıyordu.
+        if r[1] is None or (t - float(r[1])) >= 86400.0:
+            try:
+                self._baglanti().execute(
+                    "UPDATE kayit SET zaman=? WHERE katman=? AND anahtar=?",
+                    (t, katman, anahtar))
+            except sqlite3.OperationalError:
+                pass
         self._say(katman, 0, time.time() - t, 3)
         return True, v
 
