@@ -172,8 +172,8 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-009223", t:"1409-07-09", b:"Dalmaçya'nın satın alınması", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Zadar (Zara)",
   etiket:["toprak-kazanc","diplomasi","konu-askeri","konu-diplomasi"],
   d:"Napoli Kralı Ladislas'tan Zadar ve Dalmaçya hakları 100.000 duka karşılığında satın alındı. Venedik, elli yıl önce savaşla kaybettiği kıyıyı parayla geri aldı; cumhuriyetin en karakteristik yöntemidir.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI",
-  ic_not:"V9a: YALNIZ YIL teyitli — Hrvatska enciklopedija, 'Ladislav Napuljski' (https://www.enciklopedija.hr/Natuknica.aspx?ID=35067): «1409. prodao je Veneciji za 100 000 dukata Zadar i sva prava na Dalmaciju»; gün (9 Temmuz) kaynakta YOK, DOĞRULANMADI damgası sürer." },
+  kaynak:"Hrvatska enciklopedija / HBL, 'ANŽUVINCI' (https://hbl.lzmk.hr/clanak/787) — AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): «Ladislav prodade Veneciji 9. VII 1409. – na temelju ugovora sklopljena u Mlecima – za 100 000 dukata Zadar, Novigrad, Vranu, otok Pag i sva svoja prava na čitavu Dalmaciju»; DBI (Treccani), Kiesewetter, 'LADISLAO d'Angiò Durazzo, re di Sicilia', c. 63, 2004 (https://www.treccani.it/enciclopedia/ladislao-d-angio-durazzo-re-di-sicilia_(Dizionario-Biografico)/) — AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): «Solo il 9 luglio 1409 si poté concludere un trattato, che stabiliva la cessione per 100.000 ducati»; Storia di Venezia 'Le frontiere navali' (https://www.treccani.it/enciclopedia/le-frontiere-navali_(Storia-di-Venezia)/) — AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): «Le trattative si trascinarono per quasi un anno e si conclusero il 9 luglio 1409». ÇİFT TEYİT (HBL + DBI + Storia di Venezia bağımsız akademik, hepsi 9 Temmuz). Atlas günü 1409-07-09 ÖRTÜŞÜR.",
+  ic_not:"V9c: gün DOĞRULANDI (üç akademik kaynakta 9 Temmuz 1409; t değişmedi). Not: bir arama özeti Storia di Venezia'da '19 luglio' (San Silvestro, Venedik) diyordu; sayfa açıldığında 'Le frontiere navali' 9 luglio verdi, 19 luglio okunmadı ve dayanak sayılmadı. V9a: Hrvatska enciklopedija 'Ladislav Napuljski' (https://www.enciklopedija.hr/Natuknica.aspx?ID=35067) yalnız yıl veriyor (1409)." },
 
 { kimlik:"m-009316", t:"1416-05-29", b:"Gelibolu deniz savaşı — Osmanlı donanmasının imhası", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Gelibolu",
   etiket:["askeri","konu-askeri"],
@@ -254,7 +254,8 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-010259", odak_yer:["Venedik","Milano","Napoli"], t:"1494-09-01", b:"İtalya Savaşları'nın başlaması", tur:"savas", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["askeri","diplomasi","konu-askeri","konu-diplomasi"],
   d:"Fransa Kralı VIII. Charles'ın İtalya'ya inmesiyle yarımada büyük güçlerin savaş alanına döndü ve Lodi dengesi çöktü. Venedik bundan sonra kendi ölçeğindeki rakiplerle değil, kıta imparatorluklarıyla uğraşacaktı.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI", kapsam_genis:true },
+  kaynak:"Treccani, Enciclopedia Italiana 'Carlo VIII re di Francia' (https://www.treccani.it/enciclopedia/carlo-viii-re-di-francia_(Enciclopedia-Italiana)/) — AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): «Ma, finalmente, il 22 agosto 1494 C. lasciava Vienne: il 9 settembre era ad Asti» (Alp geçişi günü verilmiyor).",
+  ic_not:"V9c: atlas t=1494-09-01 (ay başı) tam bir olaya bağlı değil; kaynak 22 Ağustos'ta Vienne'den hareket, 9 Eylül'de Asti. İstilanın 'başlama günü' tanımı belirsiz; t değişmedi, DOĞRULANMADI damgası sürer.", kapsam_genis:true },
 
 { kimlik:"m-010270", t:"1495-07-06", b:"Fornovo ve Venedik Ligi", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["askeri","ittifak","konu-askeri","konu-diplomasi"],
@@ -265,7 +266,8 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-010297", odak_yer:["Venedik","İskenderiye","Beyrut"], t:"1498-05-20", b:"Ümit Burnu yolunun açılması — baharat tekelinin kırılması", tur:"kriz", onem:5, dunya:5, kapsam:"dis", yer_id:"", kapsam_genis:true,
   etiket:["ekonomi","kriz","konu-siyasi","konu-ekonomi"],
   d:"Portekiz gemilerinin Ümit Burnu üzerinden Hindistan'a varması, Venedik'in üzerine kurulu olduğu Levant baharat ticaretinin tekelini kırdı. Cumhuriyetin zenginliği bir savaşla değil bir deniz yolunun keşfiyle sarsıldı; Venedik tarihyazımında düşüşün başlangıcı çoğu zaman buraya konur.",
-  kaynak:"bulunamadı — okunan kaynaklarda tarih DOĞRULANMADI Dikkat: `dunya:5`, '1492' çapasıyla aynı sınıfta değerlendirildi · V9b: aranmadı (Portekiz Hindistan'a varışı Mayıs 1498 Vasco da Gama; akademik kaynak sayfası açılmadı)" },
+  kaynak:"Treccani, 'Gama, Vasco da' (https://www.treccani.it/enciclopedia/vasco-da-gama/) — AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): «Da Melinda volse quindi a oriente attraversando l'Oceano Indiano e sbarcò presso Calicut (maggio 1498).» (yalnız ay-yıl)",
+  ic_not:"V9c: yalnız AY teyitli (Mayıs 1498); gün (atlas 20 Mayıs) bulunamadı. Bir arama özeti Treccani 'Mare' maddesinde '18 maggio 1498' diyordu — sayfa açılmadı, dayanak değil. t değişmedi." },
 
 { kimlik:"m-010318", t:"1499-08-12", b:"Sapienza (Zonchio) deniz bozgunu", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Modon",
   etiket:["askeri","konu-askeri"],
@@ -321,7 +323,8 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-010872", t:"1529-12-23", b:"Bologna Barışı — İtalya savaşlarından çekilme", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["antlasma","diplomasi","konu-diplomasi"],
   d:"Venedik, Şarlken'le anlaşarak Puglia limanlarından ve Romagna'daki iddialarından vazgeçti ve İtalya savaşlarının dışına çıktı. Cumhuriyet bundan sonra iki yüz yıl boyunca büyük güç savaşlarına katılmayacak, gücünü yalnız Osmanlı cephesinde kullanacaktı.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI (V9b: Treccani aramasında 23 Aralık 1529 tarihli, Venedik'i içeren bir 'Bologna barışı' maddesi çıkmadı; yalnız Bologna görüşmeleri Ekim 1529–Şubat 1530 ve evrensel barışın ilanı 1 Ocak 1530 (DBI Paolo III, arama özeti — sayfa açılmadı))", yer_kon:[44.4949,11.3426] },
+  kaynak:"Storia di Venezia 'Venezia dal rinascimento all'età barocca' (https://www.treccani.it/enciclopedia/venezia-dal-rinascimento-all-eta-barocca_(Storia-di-Venezia)/) — AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): «Il trattato di pace, concluso il 23 dicembre 1529 e ratificato, pure a Bologna, il 5 gennaio 1530, stabiliva che Cervia e Ravenna dovevano tornare a far parte dello Stato pontificio» (parça alıntı; Puglia limanları için aynı sayfa: «che aveva già riavuto i porti delle coste pugliesi»). Atlas günü 1529-12-23 ÖRTÜŞÜR (V9b'deki 'bulunamadı' bu sayfa açılmadığı içindi). Enciclopedia Italiana 'Bologna' ve DBI 'Clemente VII' arama listesinde çıktı, açılmadı.",
+  ic_not:"V9c: 23 Aralık 1529 (imza) ve 5 Ocak 1530 (onay) tek akademik kaynakta; ikinci bağımsız kaynak okunmadı, 'çift teyit' DEĞİL. t değişmedi.", yer_kon:[44.4949,11.3426] },
 
 { kimlik:"m-011002", t:"1537-08-25", b:"Korfu kuşatması ve üçüncü savaşın başlaması", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Korfu",
   etiket:["askeri","kusatma","konu-askeri"],
@@ -371,7 +374,8 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-011626", t:"1577-05-20", b:"Doge Sarayı yangını", tur:"kriz", onem:2, dunya:1, kapsam:"ic", yer_id:"Venedik",
   etiket:["kriz","kultur","konu-siyasi","konu-kultur","konu-imar","afet","afet-yangin"],
   d:"Doge Sarayı'nda çıkan yangın Büyük Konsey salonunu ve içindeki resimleri yok etti. Yeniden yapım, cumhuriyetin kendini anlattığı görsel programın baştan kurulması fırsatına dönüştü.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI" },
+  kaynak:"Storia di Venezia, 'Le \"paure\" della società veneziana' (https://www.treccani.it/enciclopedia/le-paure-della-societa-veneziana-le-calamita-le-sconfitte-i-nemici-esterni-ed-interni_(Storia-di-Venezia)/) — KOORDİNATÖR OKUDU (Mac tarayıcısı, 9 Aralık 2026; SdV «Le paure della società veneziana…» birebir: «…quelli del 1569 in Arsenale e quello del 1577 in palazzo Ducale») — yalnız YIL 1577: «l'altro incendio del 20 dicembre 1577 in palazzo Ducale» · «segue a quello, meno rovinoso ma pur grave dell'11 maggio 1574» · «che devasta numerose sale e minaccia per un attimo di estendersi alla Zecca e alla Libreria» (üç parça alıntı).",
+  ic_not:"Mac okuması: 1577 yangını TEYİTLİ (yıl); AY/GÜN sayfada YOK → '20 Aralık' okunmadı; atlas 20 Mayıs de doğrulanmadı; t değişmedi. ÇELİŞKİ (V9c; t DEĞİŞTİRİLMEDİ): atlas t=1577-05-20; Treccani 'Le paure' yangını 20 ARALIK 1577 diye tarihliyor, 11 Mayıs 1574 ise daha önceki (daha hafif) yangındır. Atlas gününün ay hatası/1574 yangınıyla karışma ihtimali var. Mac'te birebir teyit + ikinci kaynak (DBI 'Antonio da Ponte' arama listesinde, açılmadı) sonrası t'nin 1577-12-20'ye alınması önerilir (Değişmez 2 etkisi yok: kapsam ic)." },
 
 { kimlik:"m-011716", t:"1582-01-01", b:"1582 Correzione — Onlar Konseyi'nin yetkilerinin kısılması", tur:"reform", onem:5, dunya:1, kapsam:"ic", yer_id:"Venedik",
   etiket:["anayasa","reform","konu-islahat","konu-hukuk"],
@@ -381,7 +385,8 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-011767", t:"1587-04-01", b:"Banco della Piazza di Rialto — devlet bankası", tur:"reform", onem:3, dunya:2, kapsam:"ic", yer_id:"Venedik",
   etiket:["ekonomi","reform","konu-ekonomi","konu-islahat"],
   d:"Özel bankaların ardarda batması üzerine cumhuriyet kendi kamu bankasını kurdu. Avrupa'da devlet güvenceli mevduat bankacılığının erken örneklerinden biridir.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI" },
+  kaynak:"Treccani, DBI 'CONTARINI, Tommaso' (https://www.treccani.it/enciclopedia/tommaso-contarini_(Dizionario-Biografico)/) — KOORDİNATÖR OKUDU (Mac tarayıcısı, 9 Aralık 2026; sayfa metninden birebir; SdV «La finanza pubblica»: «Il senato, così, l'11 aprile 1587 approvava l'istituzione di un banco pubblico, che prese il nome di Banco della Piazza di Rialto» — 11 Nisan 1587 SENATO KARAR günüdür; DBI Contarini yalnız «1587»): «l'11 apr. 1587, quando, col \"Banco della piazza di Rialto\" nasce la prima banca pubblica a Venezia» · «28 dic. 1584, quando si deliberano l'istituzione del banco pubblico e l'abolizione dei privati» (parça alıntı); Storia di Venezia 'La finanza pubblica' (https://www.treccani.it/enciclopedia/la-finanza-pubblica_(Storia-di-Venezia)/) — AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): «l'11 aprile 1587 approvava l'istituzione di un banco pubblico, che prese il nome di Banco della Piazza di Rialto». ÇİFT TEYİT (iki Treccani kaydı; ikisi aynı kurumdan, tam bağımsızlık Mac'te sorgulanmalı).",
+  ic_not:"TEYİTLİ: 11 Nisan 1587 = Senato'nun banka kurma KARARI günü (MACAIR 9 Aralık Mac okuması); atlas 1 Nisan ay-başı damgası ile çelişki gerçek; t değişmedi, değişiklik önerisi 1587-04-11 (karar günü olarak beyanlı). ÇELİŞKİ (V9c; t DEĞİŞTİRİLMEDİ): atlas t=1587-04-01 (ay-başı damgası); kaynaklar 11 NİSAN 1587 (Senato onayı/banka doğuşu). Aradaki fark 10 gün; atlas 'yıl-ay' damgası gibi duruyor. Mac teyidi sonrası t'nin 1587-04-11'e alınması önerilir." },
 
 { kimlik:"m-011808", t:"1591-01-01", b:"Rialto Köprüsü'nün taştan yapılması", tur:"kultur", onem:2, dunya:1, kapsam:"ic", yer_id:"Venedik",
   etiket:["kultur","ekonomi","imar","konu-ekonomi","konu-kultur","konu-imar","konu-ulastirma"],
@@ -461,7 +466,8 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-012902", t:"1687-09-26", b:"Atina'nın alınması ve Parthenon'un patlaması", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Atina",
   etiket:["askeri","kultur","konu-askeri","konu-kultur"],
   d:"Morosini'nin ordusu Atina'yı kuşattı; Akropolis'te cephanelik olarak kullanılan Parthenon bir Venedik humbarasıyla infilak etti. Askerî olarak küçük, kültürel olarak kalıcı bir olaydır ve Mora seferinin en çok anılan sahnesidir.",
-  kaynak:"bulunamadı — kaynaktan DOĞRULANMADI, gün de doğrulanmadı" },
+  kaynak:"TDV İslâm Ansiklopedisi, 'ATİNA' (https://islamansiklopedisi.org.tr/atina) — AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): «21 Eylül 1687'de Francesco Morosini idaresindeki Venedikliler Atina'yı kuşattıklarında» (kuşatmanın BAŞLANGICI) · «caminin orta kısmının tamamen yıkılarak harap olduğu bilinmektedir» (patlama günü verilmiyor).",
+  ic_not:"V9c: patlama/Atina'nın alınma günü (atlas 26 Eylül) TDV'de YOK: yalnız kuşatma başlangıcı 21 Eylül 1687. 26 Eylül iddiası DOĞRULANMADI; t değişmedi. Aranacak: Mommsen 1941 AJA 'The Venetians in Athens and the destruction of the Parthenon in 1687' (TDV kaynakçası; okunmadı)." },
 
 { kimlik:"m-012924", t:"1688-10-20", b:"Eğriboz kuşatmasının başarısızlığı", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Eğriboz",
   etiket:["askeri","kusatma","konu-askeri"],
@@ -481,7 +487,8 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-013007", t:"1695-02-09", b:"Sakız'ın geri kaybedilmesi", tur:"toprak-kayip", onem:3, dunya:1, kapsam:"dis", yer_id:"Sakız",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"Osmanlı donanması adayı geri aldı ve Venedik çekilmek zorunda kaldı. Kaybın sorumluları Venedik'te yargılandı; cumhuriyetin komutanlarını hesaba çekme geleneğinin son örneklerindendir.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI" },
+  kaynak:"TDV İslâm Ansiklopedisi, 'SAKIZ ADASI' (https://islamansiklopedisi.org.tr/sakiz-adasi) — KOORDİNATÖR OKUDU (Mac tarayıcısı, 9 Aralık 2026; TDV «Sakız Adası», Ali Fuat Örenç, birebir): «Osmanlı filosunun karşı harekâtı sonucu 22 Şubat 1695'te adaya asker çıkarıldı ve kale kolayca alındı»: «Ancak Osmanlı filosunun karşı harekâtı sonucu 22 Şubat 1695'te adaya asker çıkarıldı ve kale kolayca alındı.»",
+  ic_not:"TEYİTLİ: 22 Şubat 1695 = asker çıkarma ve kalenin alınışı (MACAIR Mac okuması); atlas 9 Şubat ile çelişki gerçek; ikinci bağımsız kaynak yok → tek TDV; t değişmedi. ÇELİŞKİ (V9c; t DEĞİŞTİRİLMEDİ): atlas t=1695-02-09; TDV 22 Şubat 1695 (çıkarma ve kalenin alınışı). Fark 13 gün; 1695 Jülyen/Rumî-Gregoryen (10 gün) kayması tek başına açıklamaz. TDV 'AHMED II' maddesinde 21 Eylül 1695 geçen ayrı bir ifade var (Malta/Papalık gemileri; farklı olay, okunmadı). Mac'te ikinci bağımsız kaynakla hakemli karar gerekir; teyit çıkmazsa TDV günü esastır." },
 
 { kimlik:"m-013052", t:"1699-01-26", b:"Karlofça Antlaşması — Mora'nın Venedik'e bırakılması", tur:"toprak-kazanc", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"],
@@ -526,7 +533,8 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-014040", t:"1784-05-01", b:"Angelo Emo'nun Kuzey Afrika seferi — donanmanın son harekâtı", tur:"savas", onem:3, dunya:1, kapsam:"dis", yer_id:"Tunus",
   etiket:["askeri","konu-askeri"],
   d:"Amiral Angelo Emo, Venedik ticaretine saldıran Tunus'a karşı bir bombardıman harekâtı yürüttü. Cumhuriyetin son ciddi deniz seferidir; Emo'nun ölümünden sonra donanma bir daha büyük bir harekât yapmadı.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI" },
+  kaynak:"Treccani, DBI 'EMO, Angelo' (https://www.treccani.it/enciclopedia/angelo-emo_res-b26e58d3-87ec-11dc-8e9d-0016357eee51_(Dizionario-Biografico)/) — AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): «Il 6 marzo 1784 fu nominato capitano straordinario della flotta inviata contro Tunisi» · «il 5 ottobre attaccò Susa, nell'aprile 1785 ripeté l'assalto per tre notti consecutive» · «dal 15 al 17 agosto bombardò Sfax» (yıl cümlede yok; 1785 bağlamı).",
+  ic_not:"V9c: atlas t=1784-05-01 (sefer başı) DOĞRULANMADI: DBI 6 Mart 1784 (görevlendirme), 5 Ekim 1784 (Susa), Ağustos 1785 (Sfax; 15-17). 'Tunus bombardımanı Haziran 1784' iddiası (DBI Carburi, arama özeti) okunmadı. t değişmedi; madde birden çok aşamayı kapsıyor." },
 
 { kimlik:"m-014095", t:"1789-03-09", b:"Ludovico Manin'in doge seçilmesi — son doge", tur:"hanedan", onem:3, dunya:1, kapsam:"ic", yer_id:"Venedik",
   etiket:["anayasa","konu-hanedan","konu-islahat","konu-hukuk"],
@@ -537,7 +545,8 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-014310", t:"1797-04-20", b:"Lido olayı — Fransız gemisine ateş açılması", tur:"kriz", onem:4, dunya:1, kapsam:"dis", yer_id:"Venedik",
   etiket:["askeri","kriz","konu-askeri","konu-siyasi"],
   d:"Lido'nun ağzındaki bataryalar, girmesi yasak sulara giren bir Fransız savaş gemisine ateş açtı ve kaptanı öldürdü. Napolyon bunu savaş gerekçesi saydı; olay, üç hafta sonraki feshin doğrudan bahanesi oldu.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI" },
+  kaynak:"Storia di Venezia, 'La fine della repubblica aristocratica' (https://www.treccani.it/enciclopedia/la-fine-della-repubblica-aristocratica_(Storia-di-Venezia)/) — AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): «il 20 aprile un inconsulto tentativo da parte di una piccola nave francese di entrare nel porto di Venezia» · «fu impedito da Domenico Pizzamano, il deputato al castello di S. Andrea, con un bombardamento e un arrembaggio» · «che lasciò alcuni morti sulla tolda, tra i quali il comandante della nave» (parça alıntı; 'affare Laugier'). Atlas günü 1797-04-20 ÖRTÜŞÜR.",
+  ic_not:"V9c: gün 20 Nisan 1797 tek akademik kaynakta; ikinci bağımsız kaynak okunmadı. Kaynak 'Lido' demiyor: 'porto di Venezia', S. Andrea kalesi (Lido ağzında). Gemi adı (Libérateur d'Italie) bu sayfada geçmedi; başka Treccani sayfasının arama özetinden, dayanak sayılmadı." },
 
 { kimlik:"m-014312", t:"1797-05-12", b:"Büyük Konsey'in kendini feshi — cumhuriyetin sonu", tur:"son", onem:5, dunya:3, kapsam:"ic", yer_id:"Venedik",
   etiket:["anayasa","askeri","konu-askeri","konu-siyasi","konu-islahat","konu-hukuk"],
