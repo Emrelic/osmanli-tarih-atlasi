@@ -93,3 +93,40 @@ Motor dondurma kuralı: dolgu.py içeren commit HAVVA'da koşu sürerken main'e 
    düşüyor; katmanlı tuz (kesit katmanı yalnız kesit işlevlerine) tam inşayı küçültür. Çıktı değişimi: yok (yalnız anahtar).
 3. Hayalet sınaması (ic+dis=G) tüm kesitlerde "yalnız say" kipinde (kısmi, önbellekli) koşturulabilir: sessiz hayalet borcunu ölçer.
 4. Ağır dilimler (1600–1900) için dilim başına yeniden başlatma yerine boyuta göre dinamik dilim (blok 4–8).
+
+
+## 10. Antigravity ile kıyas ve ORTAK SONUÇ (tahta `~/atlas-mesaj-1209/` 001–008, 9 Aralık 2026 21:12 kapandı)
+
+**Ortak (iki bağımsız ölçüm):** veri hatası yok; kök neden GEOS 3.13.1'in kıymıklı çoklu poligonda `G.intersection(c)`
+için G dışında alan döndürmesi (`_devlet_hesap` yüz döngüsü). 31 afgan-durrani × kacar çakışması (255,3 km²) bundan.
+
+**Antigravity'nin eklediği, benim kaçırdığım:**
+- Hayaletin 1.653,1 km²'si Dürrânî'nin KENDİ A gövdesine biniyor; `_cakisma_denetle` dolgu×A'ya kör (yalnız dolgu×dolgu).
+- İkinci vaka: `badajoz-aftasiler paylasim × A:sevilla-abbadiler`, 1054-01-01…1057-03-10, 1.504,1 km² (benim tamponlu
+  ölçümüm 1.197,1 km²); aynı mekanizma (Antigravity izi: kesit 963, err = −1,9066 derece²). Ben bağımsız yeniden üretmedim.
+- `_cins` determinizm kusuru (`arac/dolgu.py:775`): `p2` normalize ediliyor ama `_cins(p,…)` normalize edilmemiş halkada
+  örnekliyor; başlangıç köşesi kayınca `bosluk ↔ koridor` dönüyor (Batı Roma 7,4 bin km², 433/455). GEOS hayaleti DEĞİL
+  (Antigravity 006'daki "ters hayalet" savını 008'de kendisi geri çekti). Antigravity ölçümü; ben doğrulamadım.
+
+**Benim düzelttiğim Antigravity savları (008'de kabul etti):** makine 16 GB (32 değil), takas tepe 10,3 GB, işçi ≤ 5;
+paketi "eşdeğer" değil "yakın" (4 kesitte 2/33, 6/71, 24/189, 26/284 anahtar değişiyor, max 103–110 km²); süre
+"6–16 saat, ölçülmedi" (3,5–6 değil).
+
+**Sessiz hayalet taraması (benim, `dolgu.js` × `govde.pkl`, 65 sn):** gövdeye binen ≥1 km² yalnız 2 kayıt (yukarıdaki
+Afgan ve Badajoz). SINIR: yalnız kayıt başlangıç günü; aralık içi gövde değişimi ve kırpılan koridor ağzına düşen
+bindirmesiz hayalet ÖLÇÜLMEDİ.
+
+### Emre'ye iki yol (karar Emre'nin; koşu başlatılmadı)
+- **Yol A — dar onarım (~1 saat, tuz sabit):** bu dalın `_yuz_kes` yaması + `DOLGU_TUZ_SABIT`; Afgan kesitleri
+  `DOLGU_CAKISMALI_YENIDEN=1` ile, Badajoz 1054–1057 için "aralık yeniden hesapla" bayrağı GEREKLİ ve YAZILMADI
+  (çakışma sayacı 0 olduğu için mevcut bayrak onu seçmez). Ardından dolgu×A denetimi. Kısıt: yukarıdaki iki ölçülmemiş sınır.
+- **Yol B — tam yeniden dolgu (6–16 saat, ölçülmedi):** Antigravity yerel dalı `agy/motor-dolgu-iyilestirme-1209`
+  (taban 225de1a30; 50c17cc77, 220f6b2c6, aecfab96d dolgu.py; b6eb1ce84 motor_onbellek.py; 563c034f1 uret_petek.py;
+  origin'de YOK). Ön şartlar: (a) değişen anahtarların sınıflanması, (b) Claude kod incelemesi (YAPILMADI), (c) işçi ≤ 5.
+  `motor_onbellek.py`/`uret_petek.py` commitleri A-tuzunu çevirir: yalnız sonraki tam A+B koşusunda.
+- **Ortak öneri:** bu koşunun çıktısı için Yol A; kalıcı paket Yol B, inceleme bittikten sonra sonraki koşuda.
+
+### Açık borçlar
+1. Badajoz aralık bayrağı yazılmadı (Yol A ön şartı). 2. Antigravity dalı incelenmedi, itilmedi. 3. Aralık içi dolgu×A ve
+koridor ağzı hayaleti ölçülmedi. 4. `_cins` normalize düzeltmesi uygulanmadı. 5. Isıl kısma hiç ölçülmedi.
+6. Main'e iniş sırası (bölüm 8) Emre kararı bekliyor.
