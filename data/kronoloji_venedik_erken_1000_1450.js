@@ -22,7 +22,7 @@ window.KRONOLOJI_VENEDIK_ERKEN_1000_1450 = [
 { t:"1177-07-21", devlet:"venedik", devletler:["venedik","almanya","papalik"], b:"Venedik'te imparatorluk-papalık barışı: Barbarossa ile III. Alexander uzlaştı", tur:"antlasma", onem:4, dunya:4, kapsam:"dis", yer_id:"Venedik",
   etiket:["siyaset","konu-diplomasi","konu-din"],
   d:"Venedik'te toplanan barış kongresinin sonunda 21 Temmuz 1177'de imparatorluk ile papalık arasında antlaşma imzalandı; Barbarossa III. Alexander'ı papa olarak tanıdı. Venedik bu arabuluculuğu sonraki yüzyıllarda siyasi söylencesine dönüştürdü.",
-  kaynak:"AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://www.treccani.it/enciclopedia/federico-i-detto-in-italia-il-barbarossa-imperatore_(Enciclopedia-Italiana)/ — «Tenutosi a Venezia un congresso per le trattative di pace, si conchiuse, il 21 luglio 1177, un trattato tra impero e papato»",
+  kaynak:"KOORDİNATÖR OKUDU (Mac tarayıcısı, 9 Aralık 2026; cümle birebir): https://www.treccani.it/enciclopedia/federico-i-detto-in-italia-il-barbarossa-imperatore_(Enciclopedia-Italiana)/ — «Tenutosi a Venezia un congresso per le trattative di pace, si conchiuse, il 21 luglio 1177, un trattato tra impero e papato»",
   ic_not:"Tek akademik kaynak (Treccani, Enciclopedia Italiana). Jülyen (1582 öncesi, kaynak günü). Sayfa yalnız 'kongre Venedik'te, antlaşma 21 Temmuz 1177' der; Barbarossa'nın papayı tanıması ve Venedik söylencesi ayrıntıları sayfa dışı genel bilgidir, Mac'te cümleyle teyit edilmeli." },
 
 { t:"1202-11-18", devlet:"venedik", devletler:["venedik","macaristan"], b:"Venedikliler ve Dördüncü Haçlı Seferi ordusu Zadar'ı ele geçirdi", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"Zadar",
@@ -34,25 +34,25 @@ window.KRONOLOJI_VENEDIK_ERKEN_1000_1450 = [
 { t:"1355-06-01", devlet:"venedik", devletler:["venedik","cenova"], b:"Milano antlaşması: Venedik ve Cenova birbirine saldırmamayı taahhüt etti", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"Milano",
   etiket:["siyaset","konu-diplomasi","konu-ticaret"],
   d:"Boğazlar'daki savaşın (1350-55) ardından iki deniz cumhuriyeti 1 Haziran 1355 tarihli Milano antlaşmasıyla birbirine bir daha saldırmama yükümlülüğü aldı.",
-  kaynak:"AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://www.treccani.it/enciclopedia/la-lotta-contro-genova_(Storia-di-Venezia)/ — «Con il trattato di Milano del 1 ° giugno 1355 le due Repubbliche marinare s'impegnano a non attaccarsi più»",
+  kaynak:"KOORDİNATÖR OKUDU (Mac tarayıcısı, 9 Aralık 2026; cümle birebir): https://www.treccani.it/enciclopedia/la-lotta-contro-genova_(Storia-di-Venezia)/ — «Con il trattato di Milano del 1 ° giugno 1355 le due Repubbliche marinare s'impegnano a non attaccarsi più»",
   ic_not:"Tek akademik kaynak (Treccani, Storia di Venezia, «La lotta contro Genova»). Jülyen (1582 öncesi, kaynak günü). '1350-55 Boğazlar savaşı' bağlamı bu sayfadan değil madde yazarının çıkarımıdır; Mac'te teyit edilmezse d: kısaltılmalı. 1299-05-25 Milano antlaşması (m-007863) ayrı kayıttır." },
 
 { t:"1403-08-10", devlet:"cenova", devletler:["cenova","venedik"], b:"Cenova donanması Beyrut'u yağmaladı; Venedik şirketlerinin Beyrut'taki merkezleri hedef alındı", tur:"savas", onem:2, dunya:2, kapsam:"dis", yer_id:"Beyrut",
   etiket:["savas","konu-ticaret"],
   d:"10 Ağustos 1403'te Beyrut yağmalandı; saldırı özellikle orada kurulu Venedik ticaret şirketlerinin üslerine yöneldi. Olay Venedik-Cenova gerginliğini 1404'teki ilk uzlaşmaya taşıyan zincirin parçasıdır.",
-  kaynak:"AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://www.treccani.it/enciclopedia/la-lotta-contro-genova_(Storia-di-Venezia)/ — «il 10 agosto 1403 mette a sacco Beirut prendendosela soprattutto con le sedi delle compagnie veneziane lì installate»",
+  kaynak:"KOORDİNATÖR OKUDU (Mac tarayıcısı, 9 Aralık 2026; cümle birebir): https://www.treccani.it/enciclopedia/la-lotta-contro-genova_(Storia-di-Venezia)/ — «il 10 agosto 1403 mette a sacco Beirut prendendosela soprattutto con le sedi delle compagnie veneziane lì installate»",
   ic_not:"Tek akademik kaynak (Treccani). Alıntı cümlenin öznesini (komutan) özet kesmişti; madde failin adını yazmaz (Cenova yönetimi/donanması çıkarımı Mac'te cümleye bakılarak teyit edilmeli, değilse devlet etiketi `cenova`dan çıkarılır). Jülyen (1582 öncesi, kaynak günü)." },
 
 { t:"1404-03-22", devlet:"venedik", devletler:["venedik","cenova"], b:"Venedik'te Cenova ile ilk uzlaşma: Cenova zararları tazmin etmeyi taahhüt etti", tur:"antlasma", onem:2, dunya:1, kapsam:"dis", yer_id:"Venedik",
   etiket:["siyaset","konu-diplomasi","konu-ticaret"],
   d:"Beyrut baskınının yarattığı zararlar için 22 Mart 1404'te Venedik'te ilk anlaşmaya varıldı; Cenova kayıpları tazmin etmeyi üstlendi. Kesin barış 1406'da yapıldı.",
-  kaynak:"AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://www.treccani.it/enciclopedia/la-lotta-contro-genova_(Storia-di-Venezia)/ — «Un primo accordo viene raggiunto a Venezia il 22 marzo 1404: Genova si impegna a rimborsare le perdite»",
+  kaynak:"KOORDİNATÖR OKUDU (Mac tarayıcısı, 9 Aralık 2026; cümle birebir): https://www.treccani.it/enciclopedia/la-lotta-contro-genova_(Storia-di-Venezia)/ — «Un primo accordo viene raggiunto a Venezia il 22 marzo 1404: Genova si impegna a rimborsare le perdite»",
   ic_not:"Tek akademik kaynak (Treccani). Jülyen (1582 öncesi, kaynak günü). 'Beyrut baskınının zararları' bağlantısı alıntının kendi cümlesinde yok; sayfadaki komşu cümlelerin akışından alındı, Mac'te doğrulanmalı." },
 
 { t:"1406-06-28", devlet:"venedik", devletler:["venedik","cenova"], b:"Cenova Barışı: karşılıklı tüccar tazminatı öngören uzlaşma", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"Cenova",
   etiket:["siyaset","konu-diplomasi","konu-ticaret"],
   d:"28 Haziran 1406 tarihli Cenova Barışı, iki cumhuriyetin tüccarlarının karşılıklı tazmini üzerine bir uzlaşma getirdi ve 1355'ten beri süren sürekli rekabet döneminin kapanışı olarak okunur.",
-  kaynak:"AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://www.treccani.it/enciclopedia/la-lotta-contro-genova_(Storia-di-Venezia)/ — «Finalmente la pace di Genova del 28 giugno 1406 elabora un compromesso che prevede il risarcimento reciproco dei mercanti»; aynı sayfa: «alla pace di Genova del 28 giugno 1406 è contrassegnato dal costante confronto delle due Repubbliche marinare»",
+  kaynak:"KOORDİNATÖR OKUDU (Mac tarayıcısı, 9 Aralık 2026; cümle birebir): https://www.treccani.it/enciclopedia/la-lotta-contro-genova_(Storia-di-Venezia)/ — «Finalmente la pace di Genova del 28 giugno 1406 elabora un compromesso che prevede il risarcimento reciproco dei mercanti»; aynı sayfa: «alla pace di Genova del 28 giugno 1406 è contrassegnato dal costante confronto delle due Repubbliche marinare»",
   ic_not:"Tek akademik kaynak (Treccani), iki ayrı cümlede aynı gün. Jülyen (1582 öncesi, kaynak günü). 'Barışın 1355'ten beri süren dönemi kapattığı' ifadesi sayfanın bölüm çerçevesinden yorumdur; kesin kapanış yılı Mac'te cümleyle doğrulanmalı." }
 
 ];
