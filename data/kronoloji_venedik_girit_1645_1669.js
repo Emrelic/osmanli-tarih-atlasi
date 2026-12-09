@@ -102,7 +102,7 @@ window.KRONOLOJI_VENEDIK_GIRIT_1645_1669 = [
   kaynak:"AÇILDI/OKUNDU: Treccani, Storia di Venezia «Dalla riscoperta della pace all'inestinguibile sogno di dominio» — 27 Ağustos 1669: Morosini savaş meclisine Candia'nın teslim olması gerektiğini bildirir; Fransız ve Maltalılar bu ay ayrılır; 6 Eylül 1669 barış",
   ic_not:"Tek kaynak (Treccani Storia di Venezia; cümle özetle okundu, tırnak alınamadı). Gün Venedik (Gregoryen). KÜNYE ÇELİŞKİSİ: `girit-venedik` künyesi t:1669-09-27; bu kaynaklar (TDV, Treccani DBI, Treccani Storia) teslimi 6 Eylül 1669 verir, 27 Eylül'ü hiçbir açılan kaynak doğrulamadı — 27 Eylül muhtemelen fiilî tahliye/yönetim devri günü olabilir ama kaynakla okunmadı (hakem kaydı önerilir)." },
 
-{ t:"1670-01-01", kesinlik:"yil", devlet:"osmanli", devletler:["osmanli","venedik"], b:"Osmanlı Devleti Venedik'e sınırların yeniden çizilmesini öngören ahidnameyi verdi", tur:"antlasma", onem:4, dunya:2, kapsam:"dis", yer_id:"Spalato",
+{ t:"1670-01-01", kesinlik:"yil", devlet:"osmanli", devletler:["osmanli","venedik"], b:"Osmanlı Devleti Venedik'e sınırların yeniden çizilmesini öngören ahidnameyi verdi", tur:"antlasma", onem:4, dunya:2, kapsam:"dis", yer_id:"Split (Spalato)",
   etiket:["siyaset","konu-diplomasi","konu-askeri"],
   d:"1669 teslimini izleyen 1670 tarihli ahidnamede, ahidnamenin verilişinden dört ay sonra iki tarafın birer görevlisi Bosna sınırını belirleyecekti; bu hüküm 1671 sınır tespitinin dayanağıdır.",
   kaynak:"AÇILDI/OKUNDU: Güner Doğan, «Girit Muharebesi Sonrası Osmanlı-Venedik Sınırı (1671)», ÇKÜ Sosyal Bilimler Enstitüsü Dergisi 10/Özel (Aralık 2019), s. 1-18 (DergiPark) — «1670 tarihli bu ahidnâmede… dört ay mürurundan sonra tarafeynden mu'temedun-aleyh birer âdem ta'yin olunup…» (Kaçan 1995: 123 aktarımı)",
@@ -120,7 +120,7 @@ window.KRONOLOJI_VENEDIK_GIRIT_1645_1669 = [
   kaynak:"AÇILDI/OKUNDU: Treccani DBI «MOROSINI, Francesco» — Correr'in açtığı dava, 19 Eylül 1670; Senato 20 Eylül 1669'da, savaşın bittiğinden habersiz, ona procuratoria de supra vermişti · AÇILDI/OKUNDU: Treccani, Storia di Venezia — Morosini «all'indomani della conclusione della guerra di Candia» Büyük Konsey'de savunma yapar",
   ic_not:"Tek kaynak gün için (DBI). Davanın sonucu okunmadı. Gün Venedik (Gregoryen)." },
 
-{ t:"1671-05-08", devlet:"venedik", devletler:["venedik","osmanli"], b:"Venedik sınır komiseri Battista Nani Spalato'da göreve başladı (ilk mektubu)", tur:"siyaset", onem:2, dunya:1, kapsam:"dis", yer_id:"Spalato",
+{ t:"1671-05-08", devlet:"venedik", devletler:["venedik","osmanli"], b:"Venedik sınır komiseri Battista Nani Spalato'da göreve başladı (ilk mektubu)", tur:"siyaset", onem:2, dunya:1, kapsam:"dis", yer_id:"Split (Spalato)",
   etiket:["siyaset","konu-diplomasi"],
   d:"Senato'nun Dalmaçya sınırını yeniden çizmek için görevlendirdiği Battista Nani Mayıs 1671'de bölgeye ulaştı; ilk mektubunu 8 Mayıs 1671'de Spalato'dan yazdı. Osmanlı tarafı Bosna Paşası Mahmud Paşa'ydı.",
   kaynak:"AÇILDI/OKUNDU: Güner Doğan, ÇKÜ Sosyal Bilimler Enstitüsü Dergisi 10/Özel (2019), s. 1-18 — «Nani… bölgeye 1671 yılının Mayıs ayında ulaşmıştır. İlk mektubunu 8 Mayıs 1671 yılında kaleme alan Nani, Spalato'ya vardığını…» (ASVe, PTM, Busta 485, n.1, 8 Maggio 1671)",

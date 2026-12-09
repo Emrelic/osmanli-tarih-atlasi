@@ -17,19 +17,19 @@ window.KRONOLOJI_IRAN_B1 = [
   ic_not:"Gün TDV’den (hicrî + mîlâdî ikisi de metinde). devletler.js’teki 0821-01-01 yalnız-yıl kaydının gün-hassas karşılığıdır. Tek kaynak okundu; çift teyit yok. Jülyen/proleptik: 1582 öncesi kaynaktaki gün yazıldı." },
 
 { t:"0837-08-26", b:"Afşin Bâbek’in kalesi Bezz’i aldı", tur:"savas", onem:3, dunya:2, kapsam:"ic",
-  etiket:["askeri","savas","konu-askeri"], yer_id:"Ardebil",
+  etiket:["askeri","savas","konu-askeri"], yer_id:"Erdebil",
   d:"Halife Mu‘tasım’ın komutanı Afşin, Azerbaycan’da yıllardır süren Hürremî/Bâbek isyanının merkezi Bezz’i ele geçirdi. Kaynaklar gün konusunda ayrılır; Taberî 20 Ramazan 222’yi (26 Ağustos 837) verir. Bâbek kaçtı ama kısa sürede yakalandı.",
   kaynak:"TDV İslâm Ansiklopedisi, «Bâbek» (https://islamansiklopedisi.org.tr/babek) — okundu: «Bezz’in ele geçirilmesi tarihini kaynaklar gün farkı ile vermektedirler»; Taberî 20 Ramazan 222 (26 Ağustos 837), Ya‘kūbî genel saldırı 9 Ramazan (15 Ağustos), Mes‘ûdî yalnız Ramazan.",
   ic_not:"ÇELİŞKİ BEYANI: Taberî 26 Ağustos 837 · Ya‘kūbî 15 Ağustos (saldırının başlangıcı, düşüş günü değil) · Mes‘ûdî Ramazan. TDV’nin öne çıkardığı Taberî günü seçildi. Üçüncü bağımsız teyit okunamadı. Yer: Bezz kalesi Ardebil’in kuzeyinde (atlasta Ardebil kullanıldı; yerleşim doğrulaması araca ait)." },
 
 { t:"0838-01-04", b:"Bâbek Sâmerrâ’da idam edildi; Hürremî isyanı bitti", tur:"isyan", onem:3, dunya:2, kapsam:"ic",
-  etiket:["siyaset","isyan","konu-siyasi","konu-isyan"], yer_id:"Samarra",
+  etiket:["siyaset","isyan","konu-siyasi","konu-isyan"], yer_id:"Sâmerrâ",
   d:"Yaklaşık yirmi yıl Azerbaycan’da Abbâsî ordularını yıpratan Bâbek, Afşin tarafından Sâmerrâ’ya götürüldü ve halifenin huzurunda el ve ayakları kesilerek idam edildi. Hürremî hareketi bununla dağıldı.",
   kaynak:"TDV İslâm Ansiklopedisi, «Bâbek» (https://islamansiklopedisi.org.tr/babek) — okundu: idam «3 Safer 223 (4 Ocak 838)»; isyanın başlangıcı «816 yılında».",
   ic_not:"Gün TDV’den (hicrî + mîlâdî). Isyanın başı 816 (yalnız yıl; 821 öncesi, bu dosyaya girmedi). Tek kaynak." },
 
 { t:"0874-10-16", b:"Halife Mu‘temid Mâverâünnehir idaresini Nasr b. Ahmed’e verdi", tur:"idari", onem:4, dunya:2, kapsam:"ic",
-  etiket:["siyaset","idari","konu-siyasi","konu-idari"], yer_id:"Semerkand",
+  etiket:["siyaset","idari","konu-siyasi","konu-idari"], yer_id:"Semerkant",
   d:"Abbâsî halifesi 261’de (874-75) Mâverâünnehir’in idaresini fermanla Sâmânî Nasr b. Ahmed’e bıraktı. Nasr Semerkant’ta, kardeşi İsmâil b. Ahmed ise aynı yıl Buhara’da vali oldu; Sâmânî devletinin fiilî doğuş çerçevesi budur.",
   kaynak:"TDV İslâm Ansiklopedisi, «Sâmânîler» (https://islamansiklopedisi.org.tr/samaniler) — okundu: «Halife Mu‘temid-Alellah, 261 (874-75) yılında Mâverâünnehir’in idaresini bir fermanla Nasr b. Ahmed’e verdi»; «Nasr, aynı yıl Buhara halkının isteği üzerine kardeşi İsmâil b. Ahmed’i bu şehre vali tayin etti.»",
   ic_not:"Hicrî 261 (≈874-10-16 → 875-10-05) ∩ kaynağın mîlâdî '874-75' ifadesi; kural gereği kesişimin ilk günü 874-10-16 (tabular çeviri, ±2 gün). Gün değil YIL teyitli. devletler.js’te 0819 Sâmânhudât kaydı ayrı olaydır." },
@@ -41,13 +41,13 @@ window.KRONOLOJI_IRAN_B1 = [
   ic_not:"Gün YOK: kaynak 'Receb 262 / Nisan 876' verir; Receb 262 ≈ 876-03-31 → 876-04-28 (tabular), ∩ Nisan 876 → ayın 1’i. Ay hassasiyeti; gün teyitsiz. Tek kaynak okundu." },
 
 { t:"0879-06-09", b:"Ya‘kūb b. Leys öldü; yerine kardeşi Amr geçti", tur:"hukumdar", onem:4, dunya:2, kapsam:"ic",
-  etiket:["siyaset","hukumdar","konu-siyasi"], yer_id:"Cündişâpûr",
+  etiket:["siyaset","hukumdar","konu-siyasi"], yer_id:"Dizfûl",
   d:"Saffârî hânedanının kurucusu Ya‘kūb b. Leys es-Saffâr, Abbâsîlere karşı yeni hazırlıklar içindeyken öldü. Amr b. Leys emirliğin başına geçti ve hemen halifeye itaatini bildirdi.",
   kaynak:"TDV İslâm Ansiklopedisi, «Saffârîler» (https://islamansiklopedisi.org.tr/saffariler) — okundu: Ya‘kūb «hazırlıkları içindeyken öldü (14 Şevval 265 / 9 Haziran 879)»; Amr «(265/879) emirliğinin hemen başında Abbâsî Halifesi Mu‘temid-Alellah’a itaatini bildirdi».",
-  ic_not:"Gün TDV’den. Ölüm yeri bu maddede okunmadı (Cündişâpûr/Huzistan yaygın bilgidir ama BU TURDA okunmadı; yer_id çıkarımdır, ihtiyaten kontrol edilmeli). Tek kaynak." },
+  ic_not:"Gün TDV’den. Ölüm yeri bu maddede okunmadı (Cündişâpûr/Huzistan yaygın bilgidir ama BU TURDA okunmadı; yer_id çıkarımdır, ihtiyaten kontrol edilmeli). Tek kaynak. KAMERA ODAĞI (KASA 09.12): atlasta 'Cündişâpûr' noktası yok; odak en yakın kayıtlı yer 'Dizfûl'e verildi — BEYANLI YAKLAŞIKLIK." },
 
 { t:"0888-05-16", b:"İsmâil b. Ahmed Semerkant yakınında Nasr b. Ahmed’i yenip esir aldı", tur:"savas", onem:3, dunya:1, kapsam:"ic",
-  etiket:["askeri","savas","konu-askeri"], yer_id:"Semerkand",
+  etiket:["askeri","savas","konu-askeri"], yer_id:"Semerkant",
   d:"Buhara valisi İsmâil b. Ahmed, abisi Sâmânî emîri Nasr’la 275’te (888) Semerkant yakınında çarpıştı; Nasr’ı yenip esir aldı ama ona saygı göstererek yönetimi ona bıraktı. Savaş, kardeşler arasında Sâmânî iç güç mücadelesinin dönüm noktasıdır.",
   kaynak:"TDV İslâm Ansiklopedisi, «Sâmânîler» (https://islamansiklopedisi.org.tr/samaniler) — okundu: «275 (888) yılında Semerkant yakınlarında Nasr’ı yenilgiye uğratıp esir aldı.»",
   ic_not:"Hicrî 275 (≈888-05-16 → 889-05-05) ∩ 888 → ilk gün 888-05-16 (tabular, ±2 gün). Yalnız YIL teyitli; gün teyitsiz. 'Saygı gösterip yönetimi bıraktı' ayrıntısı bu maddede okunmadı, metinden çıkarılmıştır — okunmadı sayılsın." },
@@ -65,10 +65,10 @@ window.KRONOLOJI_IRAN_B1 = [
   ic_not:"Hicrî 279 (≈892-04-03 → 893-03-22) ∩ 892 → ilk gün 892-04-03 (tabular, ±2 gün). Yalnız YIL teyitli; gün teyitsiz." },
 
 { t:"0893-03-23", b:"İsmâil b. Ahmed Talas’a (Tarâz) sefer düzenleyip şehri aldı", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis",
-  etiket:["askeri","toprak","konu-askeri"], yer_id:"Talas",
+  etiket:["askeri","toprak","konu-askeri"], yer_id:"Taraz (Evliya-Ata)",
   d:"İsmâil b. Ahmed, tahta geçişinin ertesi yılı Seyhun ötesinde Tarâz’a (Talas) kadar uzanan bir sefer yaptı ve şehri ele geçirdi. Sefer, Sâmânîler’in kuzeydoğuda Türk bozkırına karşı sınır savunmasının ve gazâ siyasetinin başlangıcıdır.",
   kaynak:"TDV İslâm Ansiklopedisi, «Sâmânîler» (https://islamansiklopedisi.org.tr/samaniler) — okundu: Nasr’ın ölümünden «ertesi yıl» «Tarâz’a (Talas) kadar uzanan bir sefer düzenleyerek şehri ele geçirdi.»",
-  ic_not:"TDV 'ertesi yıl' der (279/892’den sonraki: 280/893); açık yıl rakamı bu metinde yok — YIL türetmedir. Hicrî 280 (≈893-03-23 → 894-03-12) ∩ 893 → 893-03-23. Gün teyitsiz. Bu oturumda ikinci bir kaynak okunmadı." },
+  ic_not:"TDV 'ertesi yıl' der (279/892’den sonraki: 280/893); açık yıl rakamı bu metinde yok — YIL türetmedir. Hicrî 280 (≈893-03-23 → 894-03-12) ∩ 893 → 893-03-23. Gün teyitsiz. Bu oturumda ikinci bir kaynak okunmadı. KAMERA ODAĞI (KASA 09.12): atlasta 'Talas' noktası yok; odak en yakın kayıtlı yer 'Taraz (Evliya-Ata)'e verildi — BEYANLI YAKLAŞIKLIK." },
 
 { t:"0907-10-13", b:"İsmâil b. Ahmed öldü; oğlu Ahmed geçti", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
   etiket:["siyaset","hukumdar","konu-siyasi"], yer_id:"Buhara",
@@ -77,7 +77,7 @@ window.KRONOLOJI_IRAN_B1 = [
   ic_not:"Hicrî 295 (≈907-10-13 → 908-09-30) ∩ 907 → ilk gün 907-10-13 (tabular, ±2 gün). Yalnız YIL teyitli. Taberistan seferleri ayrı kayıtlarda (0900-01-07/11) zaten var." },
 
 { t:"0935-01-01", b:"Merdâvîc İsfahan’da Türk askerlerince öldürüldü; kardeşi Veşmgîr Cürcân’ı Sâmânîler’den aldı", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
-  etiket:["siyaset","hukumdar","konu-siyasi"], yer_id:"İsfahan",
+  etiket:["siyaset","hukumdar","konu-siyasi"], yer_id:"Isfahan",
   d:"Ziyârî hânedanının kurucusu Merdâvîc, hizmetindeki bir grup Türk askerince İsfahan’da öldürüldü. Kardeşi Veşmgîr aynı yıl yerine geçti ve Sâmânî ordusunu Taberistan’dan uzaklaştırıp Cürcân’ı yeniden zaptetti; Ziyârî devleti Büveyhîler’in yükselişinin gölgesinde Taberistan–Cürcân’a sıkıştı.",
   kaynak:"TDV İslâm Ansiklopedisi, «Ziyârîler» (https://islamansiklopedisi.org.tr/ziyariler) — okundu: Merdâvîc «aynı yıl hizmetinde bulunan bir grup Türk askeri tarafından İsfahan’da öldürülünce»; «Veşmgîr, Sâmânî ordusunu Taberistan’dan uzaklaştırıp Cürcân’ı zaptetti (323/935).»",
   ic_not:"Hicrî 323 (≈934-12-12 → 935-11-30) ∩ 935 → ilk gün 935-01-01; 'yalnız yıl teyitli'. Bazı kaynaklar Merdâvîc’in ölümünü ve Büveyhîler’in yükselişini 934-35 olarak anlatır — bu metinde kesin gün yok. Mevcut 0928-01-01 kuruluş kaydı ve 0943 Veşmgîr–Rey kaydı ayrı olaylardır." },
@@ -143,7 +143,7 @@ window.KRONOLOJI_IRAN_B1 = [
   ic_not:"Yalnız yıl teyitli; gün/ay yok. Hicrî 402 (≈1011-08-06 → 1012-07-24) ∩ 1012 → 1012-01-01. Gazneli tâbiiyetinin tarihi bu metinde AÇIK YIL yok (404/1013-14 seferi anılır ama bağ kurulmaz); 'Gaznelilere tâbi kıldı' cümlesi yıl iddiası taşımaz." },
 
 { t:"1026-01-08", b:"Mahmud Somnât kalesini aldı", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis",
-  etiket:["askeri","toprak","konu-askeri"], yer_id:"Somnat",
+  etiket:["askeri","toprak","konu-askeri"], yer_id:"Somnât (Sûmenât)",
   d:"Mahmud’un Gucerat kıyısındaki Somnât kalesine düzenlediği son büyük Hindistan seferi, 16 Zilkade 416’da kalenin alınmasıyla sonuçlandı. Sefer, Gazneli ordusunun Hindistan’daki en uzak ve en tanınmış seferidir; İslam dünyasında şöhreti büyük oldu.",
   kaynak:"TDV İslâm Ansiklopedisi, «Mahmûd-ı Gaznevî» (https://islamansiklopedisi.org.tr/mahmud-i-gaznevi) — okundu: Somnath kalesi «16 Zilkade 416 (8 Ocak 1026)» alındı; «Gazneliler»: «416-417’deki (1025-1026) Somnât (Sûmenât) seferi».",
   ic_not:"Gün TDV’den (Mahmud maddesi). Mevcut devletler.js kaydı (1025-01-01, '1024-25; bazı kaynaklar 1026') yalnız-yıl kaydıdır; bu kayıt TDV’nin gün-hassas değerini 1026-01-08 olarak verir — çelişki yıl düzeyinde (1025 ↔ 1026), TDV Mahmud maddesi esastır. Sefer yola çıkışı 1025 sonbaharıdır (okunmadı). Gün tarihi Jülyen (1582 öncesi)." },
@@ -155,7 +155,7 @@ window.KRONOLOJI_IRAN_B1 = [
   ic_not:"Gün TDV’den. 'Otuz iki yıl' ve 'Rey’den Pencap’a uzanan topraklar' ifadeleri madde alıntısı değildir (998→1030 aritmetiği ve genel bilgi; sınır ifadesi okunmadı). Mesud’un tahta geçişi (1030-10-04) devletler.js’te mevcut." },
 
 { t:"1035-06-29", b:"Hisâr-ı Tâk Savaşı: Selçuklular Gazneliler’i yendi", tur:"savas", onem:4, dunya:3, kapsam:"ic",
-  etiket:["askeri","savas","konu-askeri"], yer_id:"Nesa",
+  etiket:["askeri","savas","konu-askeri"], yer_id:"Nesâ",
   d:"Selçuklular’ın 1035 baharında Gazneli Horasan’ına göç etmesinin ardından Hisâr-ı Tâk’ta Gazneli ordusuna karşı parlak bir zafer kazandılar. Zaferin sonucunda Sultan Mesud Nesâ’yı Tuğrul Bey’e verdi; Selçuklular’ın Horasan’a yerleşimi fiilen kabul edildi.",
   kaynak:"TDV İslâm Ansiklopedisi, «Tuğrul Bey» (https://islamansiklopedisi.org.tr/tugrul-bey) — okundu: «Hisâr-ı Tâk’ta vuku bulan çarpışmada Gazneliler’e karşı parlak bir zafer kazandılar (19 Şâban 426 / 29 Haziran 1035)»; «Gazneliler» maddesi: «Selçuklular 1035 ilkbaharında Gazneli hâkimiyetinde bulunan Horasan’a göç ederek».",
   ic_not:"Gün TDV’den (Tuğrul Bey maddesi). 'Nesâ’nın verildiği tarih ayrıca belirtilmemiştir' (TDV); 'Selçuklular’ın yerleşimi fiilen kabul edildi' çıkarımdır. Yer_id Nesâ TDV’ye göre verilen yerdir, savaş yeri Hisâr-ı Tâk’tır; atlasta yoksa araç yer_id’yi kendi atar." },

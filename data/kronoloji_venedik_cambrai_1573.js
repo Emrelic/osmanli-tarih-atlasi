@@ -72,7 +72,7 @@ window.KRONOLOJI_VENEDIK_CAMBRAI_1573 = [
   kaynak:"AÇILDI/OKUNDU: TDV İslâm Ansiklopedisi «Kıbrıs» (islamansiklopedisi.org.tr/kibris) — «28 Muharrem 978 (2 Temmuz 1570) tarihinde Limasol’u ele geçirdi»",
   ic_not:"Hicrî 28 Muharrem 978 ↔ 2 Temmuz 1570 (TDV, Jülyen). ÇELİŞKİ/İÇ TUTARSIZLIK: TDV `larnaka` Larnaka körfezine demirlemeyi 29 Muharrem 978 (3 Temmuz 1570) verir (ayrı madde, aşağıda); TDV `kibris` 'Limasol 2 Temmuz'. Çıkarma sırası kaynakta açık değildir; iki gün de kaynağıyla yazıldı. Tek kaynak (iki TDV maddesi)." },
 
-{ t:"1570-07-03", devlet:"osmanli", devletler:["osmanli","kibris-venedik","venedik"], b:"Osmanlı donanması Larnaka körfezine demirledi — Serdar Lala Mustafa Paşa çıkarma emri verdi", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Larnaka",
+{ t:"1570-07-03", devlet:"osmanli", devletler:["osmanli","kibris-venedik","venedik"], b:"Osmanlı donanması Larnaka körfezine demirledi — Serdar Lala Mustafa Paşa çıkarma emri verdi", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Tuzla (Larnaka)",
   etiket:["askeri","konu-askeri"],
   d:"Osmanlı donanması 3 Temmuz 1570'te Larnaka körfezine demir attı; ertesi gün Serdar Lala Mustafa Paşa'nın komutasında asker çıkarıldı.",
   kaynak:"AÇILDI/OKUNDU: TDV İslâm Ansiklopedisi «Larnaka» (islamansiklopedisi.org.tr/larnaka) — «29 Muharrem 978'de (3 Temmuz 1570) Larnaka körfezine demir atan donanma» · TDV «Lala Mustafa Paşa» (islamansiklopedisi.org.tr/lala-mustafa-pasa): «Kıbrıs seferi açıldığında bu harekâtın serdarlığına getirildi»",

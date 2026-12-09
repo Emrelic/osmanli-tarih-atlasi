@@ -29,21 +29,21 @@ window.KRONOLOJI_IRAN_A1 = [
 
 { t:"-0611-09-14", b:"Kyaksares ve Med ordusu Ninova'dan sonra memleketine döndü", tur:"savas", onem:3, dunya:2, kapsam:"dis",
   etiket:["savas","konu-askeri","medya"],
-  yer_id:"Ekbatana",
+  yer_id:"Hemedan",
   d:"Ninova'nın alınmasından sonra Kyaksares ordusuyla geri dönüş yoluna çıktı; Asur toprağının yağması ve bölüşümü Babil'in elinde kaldı. Med ordusunun çekilişi, Asur mirasının paylaşımında Medya'nın kuzeydoğuda, Babil'in güneybatıda kalacağı ayrımının ilk işaretidir.",
   kaynak:"ABC 3 (Fall of Nineveh Chronicle), 14. yıl — Livius.org: \"On the twentieth day of the month Ulûlu Cyaxares and his army went home.\" Livius 20 Ulûlu'yu 14 Eylül 612 olarak çevirir (https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-3-fall-of-nineveh-chronicle/ — okundu)",
   ic_not:"Gün çevirisi Livius'a ait (20 Ulûlu = 14 Eylül 612, proleptik Jülyen). Aynı sayfanın makale kısmında 10 Ağustos geçer — kronik metniyle çelişir; birincil metin (kronik) esas alındı. \"Çift teyit\" YOK (tek kaynak sayfası)." },
 
 { t:"-0549-01-01", b:"Kyros, Medya kralı Astyages'i yendi", tur:"savas", onem:5, dunya:5, kapsam:"dis",
   etiket:["savas","konu-askeri","medya","ahamenis","bolunme","son"],
-  yer_id:"Ekbatana",
+  yer_id:"Hemedan",
   d:"Anşan kralı Kyros, Medya kralı Astyages'e karşı ayaklandı ve onu yendi; Ekbatana Pers eline geçti. Böylece Medya Krallığı sona erdi ve Ahameniş İmparatorluğu doğdu: Med mirası Pers hanedanına geçti, İran platosu ilk kez Persler eliyle birleşti.",
   kaynak:"Livius.org, ABC 7 (Nabonidus Chronicle) sayfası: Kyros \"in Nabonidus' sixth year (=550 BCE)\" Med lideri Astyages'i yener (https://www.livius.org/sources/content/mesopotamian-chronicles-content/abc-7-nabonidus-chronicle/ — açılıp okundu; sayfa Livius'ta kısmî/özet metindir). Kyros'un 550'de Medya'yı devirdiği ayrıca Livius \"Croesus\" sayfasında: \"In 550, the Median empire, which was separated from Lydia by the river Halys\" (okundu).",
   ic_not:"Yalnız yıl teyitli; gün teyitsiz. MÖ 550 (Nabonid'in 6. yılı) = astronomik -0549. Kronik metninin kendisi bu sayfada tam okunamadı (yalnız Livius özeti); Grayson ABC 7 neşri okunmadı. Künye f=-0549-01-01 ile uyumlu." },
 
 { t:"-0546-01-01", b:"Sardes düştü, Kroisos esir alındı: Lidya Krallığı sona erdi", tur:"son", onem:5, dunya:4, kapsam:"dis",
   etiket:["savas","toprak-kazanc","konu-askeri","ahamenis","lidya","son"],
-  yer_id:"Sardes",
+  yer_id:"Sart",
   d:"Kyros, Pteria'daki yenişemeyen çarpışmanın ardından Sardes'i aldı; Kroisos tutsak edildi ve Mermnad Hanedanı'nın Lidya Krallığı sona erdi. Anadolu'nun batısı ve İyonya'nın Rum şehirleri Ahameniş yönetimine girdi; Persler ilk kez Ege kıyısına ulaştı.",
   kaynak:"Livius.org, \"Croesus\": \"At a place called Pteria the two armies clashed ... The city was captured, and Croesus was arrested\"; sayfa Lidya monarşisinin sonunu 547 BCE olarak verir (https://www.livius.org/articles/person/croesus/ — okundu). Livius ABC 7 sayfası: Nabonid'in 9. yılında (547) Kyros adı bilinmeyen bir ülkenin kralını yener (okundu).",
   ic_not:"Yalnız yıl teyitli; gün teyitsiz. Livius 547'yi soru işaretiyle verir (\"The End of Lydia: 547?\" başlıklı makale); alternatif kronoloji 546. Atlas konvansiyonu: 547 → astronomik -0546. Nabonid Kroniği 9. yıl kaydındaki ülke KRONİKTE adlandırılmamıştır; Lidya ile özdeşlik çıkarımdır, kesin yazılmadı." },
@@ -64,7 +64,7 @@ window.KRONOLOJI_IRAN_A1 = [
 
 { t:"-0524-01-01", b:"Kambyses Pelusium'da Mısır ordusunu yendi, Memfis'i aldı", tur:"toprak-kazanc", onem:5, dunya:4, kapsam:"dis",
   etiket:["savas","toprak-kazanc","konu-askeri","ahamenis","misir"],
-  yer_id:"Memfis",
+  yer_id:"Memphis",
   d:"II. Kambyses, Psammetikhos III'ün ordusunu Nil'in Pelusion kolu yakınında bozguna uğrattı; Memfis uzun kuşatmadan sonra düştü ve Mısır Ahameniş eyaleti (satraplığı) oldu. Mısır'ın ilhakıyla Pers İmparatorluğu Libya sınırına ve Doğu Akdeniz kıyısının bütününe ulaştı.",
   kaynak:"Livius.org, \"Psammetichus III\": \"May/June 525: Defeated near the Pelusiac branch of the Nile ... Memphis is captured\" (https://www.livius.org/articles/person/psammetichus-iii/); Livius \"Cambyses II\": \"In 525, he conquered Egypt ... Six months later, the Persian invaders and their Arab allies reached Pelusium\" (https://livius.org/articles/person/cambyses-ii). İkisi de açılıp okundu.",
   ic_not:"Yalnız yıl/ay teyitli (Mayıs–Haziran 525); gün teyitsiz ⇒ MÖ 525 = astronomik -0524, -0524-01-01. Livius iki sayfası aynı kurumdan (bağımsız çift teyit sayılmaz). Psammetikhos'un akıbeti (idam c. 523) bu maddeye yazılmadı." },
@@ -92,10 +92,10 @@ window.KRONOLOJI_IRAN_A1 = [
 
 { t:"-0479-09-17", b:"Termopilai Savaşı: Kserkses geçidi Leonidas'ın birliğinin ardından aştı", tur:"savas", onem:5, dunya:4, kapsam:"dis",
   etiket:["savas","konu-askeri","ahamenis","yunan-pers"],
-  yer_id:"Termopilai",
+  yer_id:"İzdin (Lamia)",
   d:"I. Kserkses'in ordusu, Leonidas komutasındaki küçük Yunan birliğinin tuttuğu Termopilai geçidine saldırdı ve geçidi aştı; Artemision'daki Yunan donanması da geri çekildi. Orta Yunanistan'ın yolu açıldı ve Atina'nın boşaltılıp yakılması mümkün oldu.",
   kaynak:"Livius.org, \"Thermopylae (480 BCE)\": savaş \"[17, 18 and 19 September]\" (veya bir gün sonra) olarak tarihlenir; \"After the fall of Thermopylae, the road to Greece was open\"; Yunan garnizonu \"4,000 men\" (https://www.livius.org/articles/battle/thermopylae-480-bce/ — okundu).",
-  ic_not:"Livius gün aralığını tam ay tutulması gecesine dayanarak çıkarım olarak verir (köşeli parantez). Aralığın ilk günü yazıldı; kesin gün teyitsiz, gün hassasiyeti ±2. MÖ 480 = astronomik -0479. Mevcut -0479-01-01 \"Kserkses Hellespontos'u aştı; Termopilai\" maddesinin gün düzeyi." },
+  ic_not:"Livius gün aralığını tam ay tutulması gecesine dayanarak çıkarım olarak verir (köşeli parantez). Aralığın ilk günü yazıldı; kesin gün teyitsiz, gün hassasiyeti ±2. MÖ 480 = astronomik -0479. Mevcut -0479-01-01 \"Kserkses Hellespontos'u aştı; Termopilai\" maddesinin gün düzeyi. KAMERA ODAĞI (KASA 09.12): atlasta 'Termopilai' noktası yok; odak en yakın kayıtlı yer 'İzdin (Lamia)'e verildi — BEYANLI YAKLAŞIKLIK." },
 
 { t:"-0479-09-29", b:"Salamis Deniz Savaşı: Yunan donanması Pers filosunu yendi", tur:"savas", onem:5, dunya:4, kapsam:"dis",
   etiket:["savas","konu-askeri","ahamenis","yunan-pers"],
@@ -113,10 +113,10 @@ window.KRONOLOJI_IRAN_A1 = [
 
 { t:"-0329-01-01", b:"III. Dareios Khoara'da öldürüldü; Bessos kral ilan edildi", tur:"hukumdar", onem:5, dunya:4, kapsam:"dis",
   etiket:["hukumdar","son","konu-kisiler","ahamenis"],
-  yer_id:"Khoara",
+  yer_id:"Dâmgan",
   d:"Ekbatana'dan çekilen Dareios, kaçış sırasında Bessos'un darbesiyle Khoara'da öldü; Bessos kendini kral ilan etti. Bu ölümle Ahameniş hanedanının son hükümdarı da sona erdi ve imparatorluğun hukuki varlığı kalmadı.",
   kaynak:"Livius.org, \"Darius III Codomannus\" zaman çizelgesi: \"330, June: Darius leaves Ecbatana\"; \"330, July: death of Darius III at Choara; Bessus king\" (https://www.livius.org/articles/person/darius-iii-codomannus/ — okundu).",
-  ic_not:"DÜZELTME (EMRELİC, 9 Aralık 2026): ajan ay düzeyinde bilinen tarihi ayın 1'ine koymuştu (-0329-07-01); CLAUDE.md gereği gün yoksa YYYY-01-01 yazılır, bu yüzden t -0329-01-01 yapıldı (ay: 07 teyitli, gün yok). Ay hassasiyeti (Temmuz 330); gün teyitsiz. Künye ic_not'unda (ahamenis) Livius başka bir yerde \"c.17 July\" verdiği not edilmiş; bu sayfada gün yoktur, 17 Temmuz'a ÇEKİLMEDİ. -0329-07-01 ay başı yer tutucudur (MÖ 330 = -0329). Künye ucu -0329-01-01 ile 6 aylık fark bilinen borçtur (künye notuna bkz.)." },
+  ic_not:"DÜZELTME (EMRELİC, 9 Aralık 2026): ajan ay düzeyinde bilinen tarihi ayın 1'ine koymuştu (-0329-07-01); CLAUDE.md gereği gün yoksa YYYY-01-01 yazılır, bu yüzden t -0329-01-01 yapıldı (ay: 07 teyitli, gün yok). Ay hassasiyeti (Temmuz 330); gün teyitsiz. Künye ic_not'unda (ahamenis) Livius başka bir yerde \"c.17 July\" verdiği not edilmiş; bu sayfada gün yoktur, 17 Temmuz'a ÇEKİLMEDİ. -0329-07-01 ay başı yer tutucudur (MÖ 330 = -0329). Künye ucu -0329-01-01 ile 6 aylık fark bilinen borçtur (künye notuna bkz.). KAMERA ODAĞI (KASA 09.12): atlasta 'Khoara' noktası yok; odak en yakın kayıtlı yer 'Dâmgan'e verildi — BEYANLI YAKLAŞIKLIK." },
 
 ];
 // IRANICA DOĞRULAMA TURU (9 Aralık 2026): HTTP 403 — okunamadı, madde değişmedi:

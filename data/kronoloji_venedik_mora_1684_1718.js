@@ -27,17 +27,17 @@ window.KRONOLOJI_VENEDIK_MORA_1684_1718 = [
   kaynak:"AÇILDI/OKUNDU: Treccani, Dizionario Biografico degli Italiani «Morosini, Francesco» (Giuseppe Gullino, c. 77, 2012; treccani.it/enciclopedia/francesco-morosini_(Dizionario-Biografico)/) — «l'11 marzo 1684 Morosini fu eletto capitano generale da Mar»",
   ic_not:"Tek kaynak (DBI). Gregoryen. Venedik'in Kutsal İttifak'a katılış günü açılan kaynaklarda okunmadı; bu madde yalnız komutan seçimidir. Atlasta Kutsal İttifak 1684-03-05 (m-012845) kayıtlıdır." },
 
-{ t:"1686-06-07", devlet:"venedik", devletler:["venedik","osmanli"], b:"Morosini eski Navarin kalesini (Paleokastro) aldı", tur:"savas", onem:3, dunya:1, kapsam:"dis", yer_id:"Navarin",
+{ t:"1686-06-07", devlet:"venedik", devletler:["venedik","osmanli"], b:"Morosini eski Navarin kalesini (Paleokastro) aldı", tur:"savas", onem:3, dunya:1, kapsam:"dis", yer_id:"Pylos (Ano Englianos) (Chóra)",
   etiket:["askeri","konu-askeri"],
   d:"Venedik kuvvetleri Morosini komutasında 7 Haziran 1686'da eski Navarin'i, bir hafta sonra yeni Navarin'i ele geçirdi; Mora'da Venedik ilerleyişi Modon'a yöneldi.",
   kaynak:"AÇILDI/OKUNDU: TDV İslâm Ansiklopedisi «Navarin» (islamansiklopedisi.org.tr/navarin) — «7 Haziran 1686’da eski Navarin’i, 14 Haziran’da da yeni Navarin’i ele geçirdi»",
-  ic_not:"Tek akademik kaynak (TDV); Hicrî karşılık TDV'de yok; miladî Gregoryen gün olduğu gibi alındı. İkinci kaynak (Treccani DBI Morosini) Navarino'yu anmaz; çift teyit yok. Atlasta Navarin günü kayıtlı değildi; Modon 1686-07-10 (m-012875) bu maddeden sonra gelir." },
+  ic_not:"Tek akademik kaynak (TDV); Hicrî karşılık TDV'de yok; miladî Gregoryen gün olduğu gibi alındı. İkinci kaynak (Treccani DBI Morosini) Navarino'yu anmaz; çift teyit yok. Atlasta Navarin günü kayıtlı değildi; Modon 1686-07-10 (m-012875) bu maddeden sonra gelir. KAMERA ODAĞI (KASA 09.12): atlasta 'Navarin' noktası yok; odak en yakın kayıtlı yer 'Pylos (Ano Englianos) (Chóra)'e verildi — BEYANLI YAKLAŞIKLIK." },
 
-{ t:"1686-06-14", devlet:"venedik", devletler:["venedik","osmanli"], b:"Venedik yeni Navarin kalesini de aldı — Navarin tümüyle Venedik'te", tur:"savas", onem:3, dunya:1, kapsam:"dis", yer_id:"Navarin",
+{ t:"1686-06-14", devlet:"venedik", devletler:["venedik","osmanli"], b:"Venedik yeni Navarin kalesini de aldı — Navarin tümüyle Venedik'te", tur:"savas", onem:3, dunya:1, kapsam:"dis", yer_id:"Pylos (Ano Englianos) (Chóra)",
   etiket:["askeri","konu-askeri"],
   d:"7 Haziran'da eski Navarin'i alan Morosini 14 Haziran 1686'da yeni Navarin'i de ele geçirdi; her iki kale Osmanlı'nın 1715'te Mora'yı geri almasına kadar Venedik'te kaldı.",
   kaynak:"AÇILDI/OKUNDU: TDV İslâm Ansiklopedisi «Navarin» (islamansiklopedisi.org.tr/navarin) — «7 Haziran 1686’da eski Navarin’i, 14 Haziran’da da yeni Navarin’i ele geçirdi»; «1127 (1715) … Venedikliler buradan ayrıldı ve her iki kale geri alındı»",
-  ic_not:"Tek akademik kaynak (TDV). Gregoryen. 1715 geri alış TDV'de yalnız yıl; gün yazılmadı." },
+  ic_not:"Tek akademik kaynak (TDV). Gregoryen. 1715 geri alış TDV'de yalnız yıl; gün yazılmadı. KAMERA ODAĞI (KASA 09.12): atlasta 'Navarin' noktası yok; odak en yakın kayıtlı yer 'Pylos (Ano Englianos) (Chóra)'e verildi — BEYANLI YAKLAŞIKLIK." },
 
 { t:"1687-09-21", devlet:"venedik", devletler:["venedik","osmanli"], b:"Morosini Atina'yı kuşattı", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"Atina",
   etiket:["askeri","konu-askeri"],

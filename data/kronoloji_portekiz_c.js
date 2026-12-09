@@ -33,7 +33,7 @@ window.KRONOLOJI_PORTEKIZ_C = [
   ic_not:"ÇELİŞKİ (yıl): gün (26 Mayıs), komutanlar ve yer iki kaynakta aynı; yıl EB1911'de 1644, Stephens'ta 1642. ÜÇÜNCÜ BAĞIMSIZ KAYNAK OKUNAMADI (Gutenberg/archive.org Stephens aynı metindir; TDV «Portekiz» sayfasında Montijo yok; DBE/Britannica 403). Eşitlik ⇒ 1644 yazıldı (kesin gerekçe yok; yalnız bir kaynağın yılı seçildi, Stephens'ın 1642'si baskı hatası olabilir ama doğrulanmadı). Çelişki CELISKI-DEFTERI'ne işlenmeli; hakem kaynağı (Disney, Boxer, Mattoso) okunamadı. yer_id boş: kaynak savaş yerini (Montijo, Badajoz yakını) ilçe olarak vermiyor. portekiz_c." },
 
 { t:"1663-06-08", b:"Ameixial Savaşı — Portekiz Avusturyalı Don Juan'ın İspanyol ordusunu yendi", tur:"savas", onem:4, dunya:1, kapsam:"ic",
-  etiket:["askeri","restorasyon","portekiz","ispanya"], yer_id:"Evora",
+  etiket:["askeri","restorasyon","portekiz","ispanya"], yer_id:"Évora",
   d:"Villa Flor Kontu, yanındaki Schomberg ile birlikte IV. Felipe'nin gayrimeşru oğlu Avusturyalı Don Juan'ı Ameixial'de bozguna uğrattı. Portekiz ordusu ardından Évora'yı geri aldı. Zafer, İspanya'nın Portekiz'i yeniden fethetme girişimini fiilen bitiren ardışık zaferlerin ilkiydi.",
   kaynak:"Stephens, Portugal (1908), XV. «The English Alliance»: «On June 8, 1663, the Count of Villa Flor, with Schomberg by his side, utterly defeated Don John of Austria, an illegitimate son of Philip IV, at Ameixial, and afterwards retook Evora». https://www.gutenberg.org/cache/epub/45581/pg45581.txt",
   ic_not:"Gün TEK KAYNAKTA (Stephens); EB1911 'Portugal' makalesi Ameixial'i anmaz (arandı, bulunamadı). Évora yer_id, yeniden alınan şehir olarak seçildi; savaş alanı Ameixial (Estremoz yakını) bu turda ayrıca okunmadı. portekiz_c." },
