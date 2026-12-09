@@ -89,3 +89,15 @@ Kapsam adları:
 - FRANSA: Frank/Fransa krallığı, imparatorluklar, cumhuriyetler, Vichy, sömürgeler.
 - İRAN: Ahameniş, Part, Sasani, halifelik sonrası İran hanedanları, Safevi, Afşar, Zend, Kaçar, Pehlevi, İran İslam Cumhuriyeti.
 Eczane mesaisi (Pzt-Cmt 09-19; bugün Çarşamba): HAVVA/UMIT'te Claude+Python <=%25 CPU, <=2 hafif ajan; ağır iş yok.
+
+
+## İŞ DAĞITIMI ÖNCE ÖLÇÜLÜR — Emre, 9 Aralık 2026 (kalıcı kural; KASA işledi, MAKINELER.md'ye de)
+İş/oturum dağıtımından önce ölç: ① işin büyüklüğü ② makinenin kapasitesi ③ makinenin yükü (boş RAM, CPU)
+④ en boş uygun makine. İş en boş / en büyük bardağa verilir; ölçüm sayısı dağıtım mesajında yazılır.
+Ölçüm 9.12 17:15 (boş/toplam RAM): HAVVA 12,5/23,7 GB CPU %11 · KASA 7,1/15,9 · UMIT 6,0/15,7 · EMRELIC 5,2/11,9 · LAB 1,6/7,9.
+
+## KAPI DURUMU (KASA, 9.12 17:20)
+- Roma İNDİ: main be630a957 (16:27→17:02, 35 dk).
+- Kapıda: kunye-duzeltme-1209 (guven-paketi-1209 dahil), birleşim 4fae85a6b, BORC-DEFTERI 4 satırıyla.
+- Sıra: 8 dil (umit-dil-ac-1208, Emre onaylı) → Almanya tek birleşim (H3b ucu + A15 + H6 + A10 + S1 + E1, index.html bağlamasıyla)
+  → rusya-kronoloji/ingiltere (2215c53ca) → iran-A/B/duzeltme, rusya-lublin.
