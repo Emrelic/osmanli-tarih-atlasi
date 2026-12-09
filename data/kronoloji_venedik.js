@@ -331,10 +331,11 @@ window.KRONOLOJI_VENEDIK = [
   d:"Kıbrıs'ın fethi Lefkoşa'nın alınmasıyla başladı; şehir yağmalandı ve savunma çöktü. Ada, Girit'ten sonra Venedik'in en büyük denizaşırı varlığıydı.",
   kaynak:"TDV `kibris` (gövdesi okundu): \"8 Rebîülâhir 978'de (9 Eylül 1570) Lefkoşe'nin fethiyle başlamış\" · depo `savaslar.js` (1570-07-25 kuşatma başı)" },
 
-{ kimlik:"m-011534", t:"1571-05-25", b:"Kutsal Birlik'in kurulması", tur:"ittifak", onem:4, dunya:3, kapsam:"dis", yer_id:"Roma",
+{ kimlik:"m-011534", t:"1571-05-20", b:"Kutsal Birlik'in kurulması", tur:"ittifak", onem:4, dunya:3, kapsam:"dis", yer_id:"Roma",
   etiket:["ittifak","diplomasi","din","konu-diplomasi","konu-din"],
   d:"Papalık, İspanya ve Venedik Osmanlı'ya karşı birleşti. Venedik ittifaka Kıbrıs'ı kurtarmak için girdi; ittifak bir deniz zaferi kazandıracak ama adayı geri getirmeyecekti.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI" },
+  kaynak:"HAKEMLİ KARAR (MACAIR 9 ARALIK 2026; denetim/VENEDIK-HAKEM-1209.md): 20 Mayıs 1571 anlaşma/imza günü — TDV, Treccani DBI «Surian» ve Enciclopedia dei Papi (Treccani) birbirinden bağımsız üç kaynak 20 Mayıs'ı verir. Önceki atlas günü 25 Mayıs.",
+  ic_not:"1571-05-25 → 1571-05-20 (venedik-HK). 25 Mayıs, capitula'nın okunup yemin edildiği gündür (Enciclopedia dei Papi; Archivio di Stato di Venezia SRSP XVI) — ayrı bir olay, bu maddenin günü değil; Pastor ve ASVe capitula metni açılmadı (okunmadı). Gün Gregoryen. Çeviri anahtarı yok (KRONOLOJI_VENEDIK çevrilmemiş)." },
 
 { kimlik:"m-011537", t:"1571-08-01", b:"Magosa'nın düşüşü — Kıbrıs'ın kaybı", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis", yer_id:"Magosa",
   etiket:["askeri","toprak-kayip","konu-askeri"],
@@ -493,10 +494,11 @@ window.KRONOLOJI_VENEDIK = [
   d:"Osmanlı kuşatması Korfu önünde kırıldı ve ada elde kaldı. Cumhuriyetin Osmanlı'ya karşı kazandığı son askerî başarıdır; Adriyatik kapısı 1797'ye kadar Venedik'te kaldı.",
   kaynak:"depo `data/savaslar.js` (1716-08-20) · TDV `korfu` slug CANLI" },
 
-{ kimlik:"m-013280", t:"1718-07-21", b:"Pasarofça Antlaşması — Mora'nın kesin kaybı", tur:"antlasma", onem:5, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-013280", t:"1718-07-21", b:"Pasarofça Antlaşması — Mora'nın 1715'te Osmanlı'ya geçişi fiilen korundu (Mora antlaşma metninde anılmaz)", tur:"antlasma", onem:5, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
   d:"21 Temmuz 1718'de imzalanan yirmi altı maddelik antlaşmayla Osmanlı, savaşta zaptettiği Çuha Adası'nı (Çuka/Kythira, Cerigo) Venedik'e iade etti; Ayamavra (Lefkada) da 1715'te geçtiği Osmanlı elinden Venedik'e terk edildi ve 1797'ye dek Venedik'te kaldı. Venedik ayrıca Korfu karşısındaki Butrinto sahil şehrini, İfrindos, Preveze ve Voniçe'yi aldı; karşılığında Bosna-Ragusa arasında serbest yol bırakılıp üç palanka Osmanlı sınırlarına katıldı. Mora antlaşma metninde anılmadı — 1715'te Osmanlı'ya geçmişti. Cumhuriyetin Osmanlı ile savaşları burada sona erdi.",
-  kaynak:"TDV `pasarofca-antlasmasi` (gövdesi okundu): imza 22 Şâban 1130 / 21 Temmuz 1718; Çuka iadesi; Butrinto, İfrindos, Preveze, Voniçe · TDV `ayamavra`: \"1718'de Pasarofça Antlaşması ile ada Venedik'e terkedildi\" · `dunya:3` — Habsburg kronolojisiyle birebir aynı · d düzeltildi (eski metin 'Korfu bırakıldı' diyordu; TDV Korfu'dan söz etmiyor)", yer_kon:[44.62,21.19] },
+  kaynak:"TDV `pasarofca-antlasmasi` (gövdesi okundu): imza 22 Şâban 1130 / 21 Temmuz 1718; Çuka iadesi; Butrinto, İfrindos, Preveze, Voniçe · TDV `ayamavra`: \"1718'de Pasarofça Antlaşması ile ada Venedik'e terkedildi\" · `dunya:3` — Habsburg kronolojisiyle birebir aynı · d düzeltildi (eski metin 'Korfu bırakıldı' diyordu; TDV Korfu'dan söz etmiyor)", yer_kon:[44.62,21.19],
+  ic_not:"BAŞLIK DÜZELTİLDİ (venedik-HK, MACAIR 9 ARALIK onayı; denetim/VENEDIK-HAKEM-1209.md §9): eski başlık «Mora'nın kesin kaybı» yanıltıcıydı — Mora fiilen 1715'te Osmanlı'ya geçti (m-013245, TDV `mora`), TDV Pasarofça metni Mora, Suda ve İşşimolanga'dan hiç söz etmez (Venedik bunları istemişti); antlaşma Mora'daki fiilî durumu değiştirmedi. 'Onaylandı' diye ayrıca yazılmadı: metin anmadığı için hukukî onay kaynakta okunmadı. Karlofça m-013052 doğru (Treccani Carlowitz). t ve kimlik değişmedi." },
 
 { kimlik:"m-013293", odak_yer:["Venedik"], t:"1720-01-01", b:"Silahlı tarafsızlık siyasetine geçiş", tur:"diplomasi", onem:4, dunya:1, kapsam:"dis", yer_id:"", kapsam_genis:true,
   etiket:["diplomasi","konu-diplomasi"],
