@@ -10,7 +10,7 @@
   hedef.forEach(function (k) { if (k && k.id) var_mi[k.id] = true; });
   var eklenen = 0, atlanan = [], kaynaklar = [];
   Object.keys(window)
-    .filter(function (a) { return /^KISILER_(ROMA|BIZANS)_[A-Z0-9_]+$/.test(a) && Array.isArray(window[a]); })
+    .filter(function (a) { return /^KISILER_(ROMA|BIZANS|ALMAN|HOLLANDA|INGILTERE|ISPANYA|PORTEKIZ|RUSYA)(_[A-Z0-9_]+)?$/.test(a)  /* 9.12 KASA: ülke kampanyaları */ && Array.isArray(window[a]); })
     .sort()
     .forEach(function (a) {
       var n = 0;

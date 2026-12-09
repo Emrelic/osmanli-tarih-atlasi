@@ -14319,7 +14319,11 @@ var _EKOKUMA_DOSYA_ADLARI = [
   "ekokuma_bizans_r3", "ekokuma_bizans_r4", "ekokuma_bizans_2",
   "gorsel_bizans", "gorsel_bizans_2", "gorsel_madde_roma_r1r2", "gorsel_roma_r5",
   // 🆕 9 Aralık 2026 — Almanya kampanyası (almanya-E1-1209, UMIT): EKOKUMA_ALMAN.
-  "ekokuma_alman"
+  "ekokuma_alman",
+  // 🆕 9 Aralık 2026 — ülke kampanyaları (KASA kapısı): Rusya, İngiltere, Hollanda, Portekiz, İspanya.
+  "ekokuma_rusya_merkez", "ekokuma_rusya_ikinci", "ekokuma_ingiltere_merkez", "ekokuma_ingiltere_ikinci",
+  "ekokuma_hollanda", "ekokuma_hollanda_b", "ekokuma_portekiz_a", "ekokuma_portekiz_b", "ekokuma_portekiz_c",
+  "ekokuma_ispanya"
 ];
 // 🔴🔴 13 Eylül 2026 — SONSUZ ÖZ-ÖZYİNELEME (D029, canlı tarayıcıda
 // yakalandı, "Maximum call stack size exceeded"). ESKİ HÂLİ: `deneniyor`
@@ -14372,7 +14376,10 @@ function ekOkumaMerakYukle(biterse) {
 // bu havuzdan okuyabilir, çünkü tur süzgeci zaten ayırıyor.
 function _ekHavuz() {
   return Object.keys(window)
-    .filter(function (k) { return /^EKOKUMA(_[A-Z0-9]+)?$/.test(k) && Array.isArray(window[k]); })
+    // 9 Aralık 2026 (KASA kapısı): ülke kampanyaları çok parçalı ad alanı getirdi
+    // (EKOKUMA_HOLLANDA_B, EKOKUMA_RUSYA_MERKEZ…) — desen `_` içeren sonekleri de kabul eder.
+    // EKOKUMA_DURUM nesnedir, Array.isArray süzgecinden geçmez.
+    .filter(function (k) { return /^EKOKUMA(_[A-Z0-9_]+)?$/.test(k) && Array.isArray(window[k]); })
     .reduce(function (acc, k) { return acc.concat(window[k]); }, []);
 }
 // 🆕 13 Eylül 2026 — MERAK havuzu, AYNI desen. "merak" türü yalnız
