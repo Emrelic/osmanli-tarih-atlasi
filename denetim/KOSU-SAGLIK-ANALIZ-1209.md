@@ -176,3 +176,36 @@ notu; #210 veri (sahipsiz yerleşim). Dokunulmadı.
 kesitte ölçüldü; dolgu.js toplam boyut etkisi tahmin (+%9 köşe). (3) Kırpma sonrası dolgu–gövde arasında ince boyasız
 şerit kalıyor mu ölçülmedi. (4) İşçi bellek eşiği (e). (5) Aralık içi dolgu×A ve koridor ağzı hayaleti ölçülmedi.
 (6) Dal main'e doğrudan birleşmez (bölüm 8).
+
+
+## 12. Eski ↔ yeni fark sınıflaması (9 Aralık 2026 gece; 11 kesit: 100, 429, 454, 800, 963, 1600, 2200, 2800, 3127, 3600, 4300)
+
+Yöntem: eski kod (5333161a2, önbellek kopyasından) × `kosu-yolb-1209` (`DOLGU_GOVDE_KIRP=0`); anahtar = kesit × (devlet, cins);
+ölçü = simetrik fark km². Betikler scratchpad `sinif/` (dok.py, kiyas.py, neden.py); koşu klasörüne yazılmadı.
+
+| sınıf | anahtar | km² |
+|---|---|---|
+| tam eşit | 1.730 | 0 |
+| kenar farkı (≤ 1 km² ya da ≤ %0,2) | 280 | 3.528 |
+| cins değişimi, devlet toplamı aynı | 2 | 1.771 |
+| yalnız yeni tarafta | 1 | 346 (transvaal bosluk 1867; `ham_var` delik değişikliğiyle uyumlu, doğrulanmadı) |
+| GERÇEK FARK | 36 | 87.605 |
+
+Çakışma (dolgu×dolgu + dolgu×A) ve yutulan hata 11 kesitin hepsinde 0.
+
+**Gerçek farkların kaynağı (ölçüldü):**
+- `_cins` kanonik halka düzeltmesi (benim eklediğim) GERİ ALININCA 1600/2200/3600 kesitlerinde gerçek fark 12 anahtara /
+  28.969 km²'ye iniyor; abd +23.098 (1867), kanem-tubu +17.020 (1380), orta-avustralya −5.993, guney-konu 1380 −5.852
+  kayboluyor ⇒ bunlar `_cins` düzeltmesinin bosluk ↔ koridor kararını çevirmesinden.
+- Geri alındıktan SONRA kalanlar Antigravity paketinden: sibir-hanligi −11.125 (1568, 62,60°D 56,14°K), peru +7.865
+  (1867), guney-konu-kanal-halklari −5.850 (1568), portekiz-mozambik −3.765 (1568). `neden.py`: dördü de TEK BİR bosluk
+  parçasının TAMAMI (bir tarafta var, öbüründe hiç yok). Yani fark kenar değil, parça bütünüyle doğuyor/düşüyor.
+  Hangi adımın düşürdüğü (koridor sayılıp kırpılma mı, başka eleme mi) İZLENMEDİ.
+
+**Hüküm:** Yol B kodu çakışma üretmiyor ama "eşdeğer" de değil: binlerce km²'lik parçalar eski ve yeni kod arasında
+var/yok oluyor ve hangisinin doğru olduğu bilinmiyor. Koridor kuralının eşiği (derinlik > ağız) sayısal gürültüye
+duyarlı; eski çıktı da bu yüzden keyfî olabilir. **Bu izlenmeden tam koşu ÖNERİLMEZ.**
+
+**Sıradaki iş (yapılmadı):** sibir-hanligi 1568 (11.125 km²) ve peru 1867 (7.865 km²) parçalarını eski ve yeni kodda
+adım adım izle (ağız uzunluğu, derinlik, cins, kırpma sonrası alan); hangi tarafın kurala uygun olduğunu belirle;
+`_cins` düzeltmesini tut/çıkar kararını aynı ölçümle ver. Yol A (dal `kosu-saglik-1209`) bu farklardan etkilenmez.
