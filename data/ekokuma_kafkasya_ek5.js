@@ -27,11 +27,11 @@ window.EKOKUMA_KAFKASYA_EK5 = [
   kisa:"TDV'ye göre Rus Çarı I. Pavel 1800'de Kartli ve Kahet çarlığını feshetti; 12 Eylül 1801 tarihli emirle ilhak tamamlandı.",
   metin:"TDV «Gürcistan» maddesi: «Bunun üzerine Rus Çarı I. Pavel, 1800’de Kartli ve Kahet çarlığını feshedip 12 Eylül 1801 tarihli emirle...» (cümle araçça burada kesildi; devamı okunmadı). TDV «Kafkasya» maddesi sonucu şöyle özetler: «…1801’de Doğu Gürcistan Rusya’nın hâkimiyetine girdi.» Aynı maddeye göre 1804-1813 ve 1826-1828 Rus-İran, 1828-1829 Rus-Osmanlı savaşları sonunda «Dağıstan ve Güney Kafkasya’nın tamamı Rusya’nın hâkimiyetine girdi.»",
   bag:"Doğu Gürcistan'ın kaybı sonraki Rus-İran ve Rus-Osmanlı savaşlarının başlangıcıdır.",
-  not:"Atlasta künye ucu 1801-09-24; TDV'nin 12 Eylül 1801 emri ile farkı bu okumada çözülmedi (Gregoryen/Jülyen ve emir/ilan günü ayrımı okunmadı).",
+  not:"Atlasta künye ucu 1801-09-24; TDV'nin 12 Eylül 1801 emri Jülyen sayılırsa (Rusya; 1801'de fark 12 gün) Gregoryen karşılığı 24 Eylül 1801 = atlas künye ucu: ÇELİŞKİ DEĞİL, TAKVİM FARKI (MACAIR 9.5 Mac okuması TDV /gurcistan: «Pavel, 1800'de Kartli ve Kahet çarlığını feshedip 12 Eylül 1801 tarihli emirle Rusya'nın bir eyaleti ilân ederek…»; TDV takvim belirtmez, Jülyen varsayımı beyanlıdır).",
   kesinlik:"kaynakli",
   olay:[],
   kaynak:"AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://islamansiklopedisi.org.tr/gurcistan — «Bunun üzerine Rus Çarı I. Pavel, 1800’de Kartli ve Kahet çarlığını feshedip 12 Eylül 1801 tarihli emirle...» (kısaltılmış) · https://islamansiklopedisi.org.tr/kafkasya — «…Çeçenistan ve 1801’de Doğu Gürcistan Rusya’nın hâkimiyetine girdi.» (kısaltılmış) · «Dağıstan ve Güney Kafkasya’nın tamamı Rusya’nın hâkimiyetine girdi.»",
-  ic_not:"Gün çelişkisi/ayrımı (12 Eylül emir günü, atlas 24 Eylül) için ikinci kaynak OKUNMADI; CELISKI-DEFTERI'ne Mac yazsın. Cümlenin sonu okunmadı." },
+  ic_not:"12 Eylül (TDV, Jülyen varsayımı) = 24 Eylül Gregoryen = atlas 1801-09-24: takvim farkı, defter çelişkisi gerekmez (KOORDİNATÖR MAC'TE OKUDU, birebir, 9 Aralık 2026). Tek kaynak TDV." },
 
 { id:"kafkasya-ek5-gurcistan-amasya-1555", tur:"sebep-sonuc", devlet:"gurcistan",
   teyit:"teyitsiz", yayin_adayi:false, ic_not_teyit:"TEYİTSİZ: WebFetch özeti; iki cümle araçça kısaltıldı; ikinci cümlenin hangi antlaşma/yıla ait olduğu okunmadı.",
