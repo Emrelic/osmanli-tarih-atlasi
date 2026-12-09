@@ -14328,7 +14328,11 @@ var _EKOKUMA_DOSYA_ADLARI = [
   "ekokuma_dev_venedik_01", "ekokuma_dev_venedik_02", "ekokuma_dev_venedik_03",
   "ekokuma_dev_venedik_04", "ekokuma_dev_venedik_05", "ekokuma_venedik_ek17",
   // 🆕 9 Aralık 2026 — Habsburg + Lehistan (habsburg-1209, polonya-P5c; KASA hazırlığı).
-  "ekokuma_habsburg", "ekokuma_lehistan_ek5"
+  "ekokuma_habsburg", "ekokuma_lehistan_ek5",
+  // 🆕 9 Aralık 2026 — Memlük, Habeşistan, Hindistan, İsveç (UMIT + EMRELIC; KASA hazırlığı, mükerrer taranmış).
+  "ekokuma_memluk", "ekokuma_memluk_ek4", "ekokuma_memluk_ek5",
+  "ekokuma_habesistan", "ekokuma_habesistan_ek5",
+  "ekokuma_hindistan_ek4", "ekokuma_hindistan_ek5", "ekokuma_isvec"
 ];
 // 🔴🔴 13 Eylül 2026 — SONSUZ ÖZ-ÖZYİNELEME (D029, canlı tarayıcıda
 // yakalandı, "Maximum call stack size exceeded"). ESKİ HÂLİ: `deneniyor`

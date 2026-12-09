@@ -20,14 +20,14 @@ window.KRONOLOJI_POLONYA = [
 // === A) PIAST ve MOĞOL ÇAĞI ===========================================================
 { t:"0966-01-01", b:"Mieszko I Hristiyanlığı kabul etti — Polonya devletinin başlangıcı sayılır", tur:"din", onem:5, dunya:4, kapsam:"dis",
   etiket:["din","siyaset","piast","hukumdar"],
-  yer_id:"Gniezno",
+  yer_id:"Gnezno (Gniezno)",
   d:"Piast hanedanının ilk tarihsel hükümdarı Mieszko I 966'da Hristiyanlığı kabul etti ve ülkenin Hristiyanlaştırılmasına girişti. Milli gelenek Polonya tarihinin başlangıcını bu yıla bağlar; Mieszko vaftizi Alman Kilisesi yerine doğrudan Roma'dan aldı; böylece ülkenin Alman İmparatorluğu'na ilhak edilmesinin önüne geçti.",
   kaynak:"Library of Congress, Poland: A Country Study, 'Early Poland' (countrystudies.us/poland/2.htm vd.): \"national custom identifies the starting date of Polish history as 966\"; encyclopedia.com 'Mieszko I' (Gale): \"In 966 he accepted Christianity and immediately began the conversion of Poland\"",
   ic_not:"Yalnız yıl teyitli (966); gün yok. Mieszko'nun vaftiz yeri ve gününü bu iki kaynak vermiyor (okunmadı: Gniezno/Poznań, 14 Nisan gibi popüler site iddiaları DAYANAK ALINMADI). Bohemya prensesi Dobrava ile evlilik ayrıntıları yazılmadı." },
 
 { t:"1241-04-09", b:"Legnica (Liegnitz) Muharebesi — Moğollar Batılı ordu karşısında üstün geldi", tur:"savas", onem:4, dunya:4, kapsam:"dis",
   etiket:["askeri","mogol","silezya","piast"],
-  yer_id:"Legnica",
+  yer_id:"Liegnitz (Legnica)",
   d:"Moğol ordusu 1241 başında Polonya ve Macaristan'a yöneldi; 9 Nisan'da Liegnitz yakınlarında Almanlardan, Polonyalılardan, Töton Şövalyeleri ile Tapınak Şövalyelerinden oluşan Batılı orduyla karşılaştı. Batı ordusu Moğolları durduramadı; Macaristan 1241'in geri kalanında fethe açık kaldı ve Moğollar ancak Aralık 1241'de Ögeday Han'ın ölümüyle geri çekildi.",
   kaynak:"encyclopedia.com (Gale), 'Asian Experiences: Mongols' (encyclopedia.com/history/news-wires-white-papers-and-books/asian-experiences-mongols): \"On 9 April 1241 they were met near the borders at Liegnitz by a Western army of Germans, Poles, Teutonic Knights, and Knights Templars\"; aynı sayfa: Hungary lay open to conquest... the death of Ogotai Khan in December 1241... returned to Karakorum",
   ic_not:"Gün tek ansiklopedik kaynakta (Gale) okundu; Britannica sayfası 403 verdi, OKUNMADI; Dük II. Henryk'in ölümü ve orduların mevcudu hiçbir okunan sayfada geçmediğinden YAZILMADI (başlıktan da çıkarıldı). 1241 Jülyen (kaynaktaki hâliyle yazıldı). Savaş alanı kesin değil (Legnickie Pole geleneği) — yer_id şehir düzeyinde." },
@@ -42,10 +42,10 @@ window.KRONOLOJI_POLONYA = [
 
 { t:"1649-08-18", b:"Zboriv Antlaşması — Hmelnitski ile Lehistan; Kazak Hetmanlığı'nın sınırı çizildi", tur:"antlasma", onem:4, dunya:3, kapsam:"ic",
   etiket:["siyaset","kazak","ukrayna","hmelnitski"],
-  yer_id:"Zboriv",
+  yer_id:"Lvov",
   d:"Hetman Bohdan Hmelnitski ile Lehistan Krallığı, Kazak ordusunun Zboriv'de Polonya ordusunu çevirmesinin ardından 18 Ağustos 1649'da anlaşma imzaladı. Anlaşma, Kazak kayıt defterini 40.000'e çıkardı, Bratslav, Çernigov ve Kiev voyvodalıklarını Hmelnitski'nin başındaki Kazak idaresine verdi, Polonya ordusunun bu bölgelere girmesini yasakladı ve Kiev Ortodoks metropolitine Senato'da yer tanıdı; Sejm Ocak 1650'de onayladı ama Polonya şartlara hiç uymadı.",
   kaynak:"Encyclopedia of Ukraine, 'Zboriv, Treaty of' (encyclopediaofukraine.com/pages%5CZ%5CB%5CZborivTreatyof.htm): \"signed on 18 August 1649 near Zboriv\"; aynı ansiklopedide 'Cossack-Polish War' maddesi anlaşmayı 28 Ağustos olarak verir",
-  ic_not:"ÇELİŞKİ: Encyclopedia of Ukraine'in kendi iki maddesi arasında 18 Ağustos (Zboriv maddesi) ↔ 28 Ağustos (Cossack-Polish War maddesi). Ayrı Zboriv maddesi (olayı doğrudan tarihleyen) esas alındı. İkinci bağımsız kaynak okunmadı. Gövdedeki şartlar (40.000 kayıt, üç voyvodalık, metropolit için Senato yeri, Sejm onayı Ocak 1650) Zboriv maddesinden okundu; kayıt defterinin kralca kabulü 16 Ekim 1649." },
+  ic_not:"ÇELİŞKİ: Encyclopedia of Ukraine'in kendi iki maddesi arasında 18 Ağustos (Zboriv maddesi) ↔ 28 Ağustos (Cossack-Polish War maddesi). Ayrı Zboriv maddesi (olayı doğrudan tarihleyen) esas alındı. İkinci bağımsız kaynak okunmadı. Gövdedeki şartlar (40.000 kayıt, üç voyvodalık, metropolit için Senato yeri, Sejm onayı Ocak 1650) Zboriv maddesinden okundu; kayıt defterinin kralca kabulü 16 Ekim 1649. KAMERA ODAĞI (KASA 09.12): atlasta 'Zboriv' noktası yok; odak en yakın kayıtlı yer 'Lvov'e verildi — BEYANLI YAKLAŞIKLIK." },
 
 { t:"1651-09-28", b:"Bila Tserkva Antlaşması — Hmelnitski Berestechko yenilgisinin ardından ağır şartları kabul etti", tur:"antlasma", onem:3, dunya:2, kapsam:"ic",
   etiket:["siyaset","kazak","ukrayna","hmelnitski"],
@@ -56,17 +56,17 @@ window.KRONOLOJI_POLONYA = [
 
 { t:"1653-12-05", b:"Zhvanets — kuşatılan Polonya ordusu Hmelnitski ile Zboriv şartlarında barış yaptı", tur:"antlasma", onem:3, dunya:2, kapsam:"ic",
   etiket:["askeri","kazak","ukrayna","hmelnitski","kirim"],
-  yer_id:"Zhvanets",
+  yer_id:"Kamaniçe",
   d:"Podolya'ya giren 80.000 kişilik Polonya ordusu Aralık 1653 başında Zhvanets'te Kazak ve Tatar kuvvetlerince kuşatıldı. Kritik anda Tatarlar Polonyalılarla ayrı bir anlaşma yapınca Hmelnitski 5 Aralık'ta Zboriv şartları temelinde barışı kabul etmek zorunda kaldı; bu barış Hmelnitski'yi Moskova'yla görüşmelere (Pereyaslav 1654) yöneltti.",
   kaynak:"Encyclopedia of Ukraine, 'Cossack-Polish War' (encyclopediaofukraine.com/pages%5CC%5CO%5CCossack6PolishWar.htm): \"encircled at Zhvanets... at the beginning of December 1653... forcing Bohdan Khmelnytsky to make peace with the Poles on 5 December on the basis of the conditions of the Treaty of Zboriv of 1649\"",
-  ic_not:"Tek kaynak (Encyclopedia of Ukraine); ikinci bağımsız kaynak okunmadı, Zhvanets için ayrı madde bulunamadı. Atlasta Pereyaslav 1654-01-18 mevcut; bu madde onun hemen öncesini bağlar. Kırım hanı İslâm Giray'ın rolü atlasın kronoloji_kirim.js maddesinde ayrıca geçer." },
+  ic_not:"Tek kaynak (Encyclopedia of Ukraine); ikinci bağımsız kaynak okunmadı, Zhvanets için ayrı madde bulunamadı. Atlasta Pereyaslav 1654-01-18 mevcut; bu madde onun hemen öncesini bağlar. Kırım hanı İslâm Giray'ın rolü atlasın kronoloji_kirim.js maddesinde ayrıca geçer. KAMERA ODAĞI (KASA 09.12): atlasta 'Zhvanets' noktası yok; odak en yakın kayıtlı yer 'Kamaniçe'e verildi — BEYANLI YAKLAŞIKLIK." },
 
 { t:"1658-09-16", b:"Hadiach Antlaşması — Vyhovski Kazak Hetmanlığı'nı Lehistan'la federasyona bağladı", tur:"antlasma", onem:4, dunya:3, kapsam:"ic",
   etiket:["siyaset","kazak","ukrayna","vyhovski"],
-  yer_id:"Hadiach",
+  yer_id:"Poltava",
   d:"Hetman Ivan Vyhovski, Poltava albayı Pushkar'ın isyanını bastırıp Moskova'yla bağını Pereyaslav şartlarının ihlali gerekçesiyle koparınca 16 Eylül 1658'de Hadiach yakınında Lehistan'la anlaşma imzaladı. Anlaşma Kiev, Çernigov ve Bratslav voyvodalıklarından oluşacak özerk bir Rus Büyük Dükalığı'nı Lehistan-Litvanya'nın üçüncü ortağı yapıyordu; Sejm 22 Mayıs 1659'da onayladı ama Kazak kitleleri tarafından benimsenmedi ve uygulanmadı.",
   kaynak:"Encyclopedia of Ukraine, 'Hadiach, Treaty of' (encyclopediaofukraine.com/pages%5CH%5CA%5CHadiachTreatyof.htm): \"signed on 16 September 1658 near Hadiach by Hetman Ivan Vyhovsky\"; EBSCO Research Starters 'Polish-Russian Wars for the Ukraine': \"Treaty of Hadiach (September 16, 1668)\"",
-  ic_not:"ÇELİŞKİ (yazım hatası): EBSCO Research Starters günü 16 Eylül 1668 yazıyor (1658 olması gereken bariz hata; Hmelnitski 1657'de öldü, 1668'de Vyhovski çoktan ölü/etkisiz); Encyclopedia of Ukraine'in ayrı maddesi 1658 verir ve esas alındı. Sejm onayı 22 Mayıs 1659 (Encyclopedia of Ukraine ham metninde okundu)." },
+  ic_not:"ÇELİŞKİ (yazım hatası): EBSCO Research Starters günü 16 Eylül 1668 yazıyor (1658 olması gereken bariz hata; Hmelnitski 1657'de öldü, 1668'de Vyhovski çoktan ölü/etkisiz); Encyclopedia of Ukraine'in ayrı maddesi 1658 verir ve esas alındı. Sejm onayı 22 Mayıs 1659 (Encyclopedia of Ukraine ham metninde okundu). KAMERA ODAĞI (KASA 09.12): atlasta 'Hadiach' noktası yok; odak en yakın kayıtlı yer 'Poltava'e verildi — BEYANLI YAKLAŞIKLIK." },
 
 // === C) SON SEJM: 1793 ===============================================================
 { t:"1793-07-22", b:"Grodno Sejmi Rusya'ya toprak devri antlaşmasını imzaladı — İkinci Bölüşme'nin yasallaştırılması", tur:"toprak-kayip", onem:5, dunya:4, kapsam:"ic",
@@ -122,7 +122,7 @@ window.KRONOLOJI_POLONYA = [
 
 { t:"1939-09-17", b:"Sovyetler Birliği Polonya'ya doğudan girdi", tur:"toprak-kayip", onem:5, dunya:4, kapsam:"dis",
   etiket:["askeri","sovyet","polonya","dunya-savasi"],
-  yer_id:"Lviv",
+  yer_id:"Lvov",
   d:"Polonya batıdan Alman saldırısı altındayken Sovyetler Birliği 17 Eylül 1939'da doğudan istila etti ve Polonya'nın kaderini mühürledi. Riga Barışı sınırı fiilen kalktı; 29 Eylül'de Almanya ile Sovyetler Polonya'yı Bug nehri hattında paylaştı.",
   kaynak:"USHMM Encyclopedia, 'Invasion of Poland, Fall 1939': \"On September 17, 1939, the Soviet Union invaded eastern Poland, sealing Poland's fate\"; USHMM 'German-Soviet Pact': \"Germany and the Soviet Union partitioned Poland on September 29, 1939. The demarcation line was along the Bug River\"; Library of Congress Poland study: \"invading from the east on September 17\"; Encyclopedia of Ukraine 'Riga, Peace Treaty of': Riga sınırı \"remained valid until 17 September 1939\"",
   ic_not:"ÇİFT/ÜÇLÜ TEYİT: USHMM + LoC + Encyclopedia of Ukraine (17 Eylül 1939). yer_id Lviv simgeseldir (doğu Galiçya); asıl alan Batı Ukrayna/Batı Belarus." },
@@ -150,15 +150,15 @@ window.KRONOLOJI_POLONYA = [
 
 { t:"1945-08-02", b:"Potsdam Konferansı sona erdi — Oder-Neisse hattına kadar Alman toprakları Polonya'ya verildi", tur:"toprak-kazanc", onem:5, dunya:5, kapsam:"dis",
   etiket:["siyaset","diplomasi","polonya","sinir","dunya-savasi"],
-  yer_id:"Potsdam",
+  yer_id:"Berlin",
   d:"17 Temmuz - 2 Ağustos 1945 Potsdam Konferansı'nda Müttefikler, Polonya'nın doğuda Sovyetlere yitirdiği toprağa karşılık Oder ve Neisse nehirlerinin batı sınırı olarak kabulüyle 100.000 km²'den fazla Alman toprağını Polonya'ya verdi. Konferans, Polonya, Çekoslovakya ve Macaristan'dan Alman nüfus nakillerinin 'düzenli ve insani' yapılmasını da belirtti.",
   kaynak:"U.S. Office of the Historian, 'The Potsdam Conference, 1945' (history.state.gov/milestones/1937-1945/potsdam-conf): \"met in Potsdam, Germany, from July 17 to August 2, 1945\"; Library of Congress Poland study: \"At Potsdam in July-August, the Allies awarded Poland over 100,000 square kilometers of German territory, west to the Oder and Neisse rivers\"",
-  ic_not:"ÇİFT TEYİT: Office of the Historian + LoC. Gün konferansın bitiş günü (bildiri yayını); kararın tek bir gününe dair ham metin okunmadı. Nihai sınırın barış antlaşmasına bırakıldığı yönündeki 'geçici idare' yorumu arama özetinde geçti ama okunan sayfada doğrulanmadı; LoC 'awarded' der. Hukuki statü farkı açık (borç)." },
+  ic_not:"ÇİFT TEYİT: Office of the Historian + LoC. Gün konferansın bitiş günü (bildiri yayını); kararın tek bir gününe dair ham metin okunmadı. Nihai sınırın barış antlaşmasına bırakıldığı yönündeki 'geçici idare' yorumu arama özetinde geçti ama okunan sayfada doğrulanmadı; LoC 'awarded' der. Hukuki statü farkı açık (borç). KAMERA ODAĞI (KASA 09.12): atlasta 'Potsdam' noktası yok; odak en yakın kayıtlı yer 'Berlin'e verildi — BEYANLI YAKLAŞIKLIK." },
 
 // === F) KOMÜNİST DÖNEM ve 1989 =======================================================
 { t:"1980-08-31", b:"Gdańsk Anlaşması — grevcilere toplumsal sözleşme niteliğinde taviz verildi", tur:"antlasma", onem:4, dunya:4, kapsam:"ic",
   etiket:["siyaset","dayanisma","polonya","soguk-savas"],
-  yer_id:"Gdańsk",
+  yer_id:"Gdansk",
   d:"Ağustos 1980 grevleri sonunda 31 Ağustos'ta Gdańsk Anlaşması imzalandı; grevciler anlaşmayı komünist sistemin sınırları içinde demokratik değişime yetki veren 'toplumsal sözleşme' saydı. Bu anlaşmayla bağımsız sendika Dayanışma (Solidarność) yolu açıldı.",
   kaynak:"Library of Congress, Poland: A Country Study (countrystudies.us/poland/, Dayanışma bölümü): \"The victorious strikers hailed the Gdansk Agreement of August 31 as a veritable social contract\"",
   ic_not:"Tek kaynak (LoC). Yıl 1980 bu cümlede açık yazılmıyor, 'Fifteen months after its emergence' (13 Aralık 1981 - 15 ay ≈ Ağustos 1980) ve EBSCO 'August of 1980 ... strikes in the Lenin Shipyard' ile tamamlandı. Anlaşmanın şartları (21 talep) bu kaynaklarda okunmadı; gövdeye yazılmadı." },

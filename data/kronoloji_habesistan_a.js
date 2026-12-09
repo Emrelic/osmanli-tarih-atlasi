@@ -176,12 +176,6 @@ window.KRONOLOJI_HABESISTAN_A = [
   d:"Sidamo'daki Negele'de Toprak Ordusu'nun 4. Tugayı 12 Ocak 1974'te kötü yiyecek ve su koşulları yüzünden başkaldırdı, komutanlarını rehin aldı. İsyan başka birliklere, öğretmen ve işçi grevlerine yayıldı; Şubat'ta Başbakan Aklilu istifa etti ve Haile Selassie'nin devrilişine giden süreç başladı.",
   kaynak:"Library of Congress, Ethiopia: A Country Study (1991), 'Revolution and Military Government' (countrystudies.us/ethiopia/28.htm): \"The revolution began with a mutiny of the Territorial Army's Fourth Brigade at Negele... on January 12, 1974.\"",
   ic_not:"Gün LoC'ta açık; tek kaynak." },
-{ t:"1974-09-12", b:"Derg Haile Selassie'yi tahttan indirdi", tur:"son", onem:5, dunya:4, kapsam:"ic",
-  etiket:["devrim","monarsi","haile-selassie"],
-  yer_id:"Addis",
-  d:"Cadde gösterilerinin imparatorun tutuklanmasını istemesi üzerine Silahlı Kuvvetler Koordinasyon Komitesi (Derg) 12 Eylül 1974'te Haile Selassie'yi resmen tahttan indirdi ve hapsetti. İmparator direnecek durumda değildi; Habeş monarşisi bu tarihte sona erdi.",
-  kaynak:"Library of Congress, Ethiopia: A Country Study (1991), 'The Establishment of the Derg' (countrystudies.us/ethiopia/28.htm): \"the Derg formally deposed Haile Selassie on September 12 and imprisoned him\"",
-  ic_not:"Gün LoC'ta açık; atlasta `habesistan` künyesi t:1974-09-12 (TDV 'etiyopya' yıl verir, künye günü LoC ile örtüşür), ancak kronolojide bu günü işaretleyen madde yoktu — Değişmez 2 (künye/kronoloji eşleşmesi) açısından kapanan bir boşluk. Çelişki yok." }
 
 ];
 

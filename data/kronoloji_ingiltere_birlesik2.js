@@ -127,17 +127,17 @@ window.KRONOLOJI_INGILTERE_BIRLESIK2 = [
 
 { t:"1857-12-06", b:"Campbell Kanpur'u geri aldı", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","isyan","ingiltere","hindistan","konu-askeri"],
-  yer_id:"Kanpur",
+  yer_id:"Kanpûr",
   d:"Sir Colin Campbell'ın ordusu Tatya Tope'un yeniden işgal ettiği Kanpur'u (Cawnpore) geri aldı; ağır deniz topları belirleyici oldu. Hint İsyanı'nın Gwalior'daki yenilgiyle fiilen bittiği sayılır.",
   kaynak:"National Army Museum, «Decisive events of the Indian Rebellion» https://www.nam.ac.uk/explore/decisive-events-indian-mutiny — Cawnpore: Campbell'ın kuvvetleri 6 Aralık 1857'de şehri geri aldı; «Campbell's heavy naval guns were the decisive factor»; «The rebel defeat in Gwalior effectively ended the rising»",
   ic_not:"Gün sayfada paraphrase olarak okundu (tek kaynak, ikinci teyit yok). Lucknow'un 16-22 Kasım 1857 tahliyesi ve 14 Mart 1858 temizliği ayrı maddelerdir, yazılmadı." },
 
 { t:"1879-01-22", b:"Isandlwana Savaşı — Zulular İngiliz kolunu yok etti", tur:"savas",
   onem:3, dunya:3, kapsam:"dis", etiket:["savas","ingiltere","afrika","konu-askeri"],
-  yer_id:"Isandlwana",
+  yer_id:"Ulundi (Zululand)",
   d:"Lord Chelmsford'un merkez kolunun Isandlwana'daki kampı Zulu ordusunca basıldı; Zuluların savaştaki en büyük zaferidir. Aynı gün ve ertesi gün küçük bir garnizon Rorke's Drift'i 12 saat savundu.",
   kaynak:"National Army Museum, «Zulu War» https://www.nam.ac.uk/explore/zulu-war — «On 22 January 1879, Chelmsford established a temporary camp for his column near Isandlwana»; «The Zulus earned their greatest victory of the war»; Rorke's Drift 22-23 Ocak",
-  ic_not:"Gün sayfada okundu. Kayıp sayıları kaynaklar arasında değiştiğinden yazılmadı. Aynı gün devletler.js künyesinde kayıtlı." },
+  ic_not:"Gün sayfada okundu. Kayıp sayıları kaynaklar arasında değiştiğinden yazılmadı. Aynı gün devletler.js künyesinde kayıtlı. KAMERA ODAĞI (KASA 09.12): atlasta 'Isandlwana' noktası yok; odak en yakın kayıtlı yer 'Ulundi (Zululand)'e verildi — BEYANLI YAKLAŞIKLIK." },
 
 { t:"1879-07-04", b:"Ulundi Savaşı — Zulu direnişi kırıldı, Cetshwayo kaçak düştü", tur:"savas",
   onem:3, dunya:3, kapsam:"dis", etiket:["savas","ingiltere","afrika","toprak-kazanc","konu-askeri"],
@@ -148,17 +148,17 @@ window.KRONOLOJI_INGILTERE_BIRLESIK2 = [
 
 { t:"1888-10-29", b:"İstanbul Süveyş Sözleşmesi — Kanal savaşta ve barışta açık", tur:"antlasma",
   onem:4, dunya:4, kapsam:"dis", etiket:["antlasma","ingiltere","osmanli","misir","konu-diplomasi"],
-  yer_id:"Istanbul",
+  yer_id:"İstanbul",
   d:"Britanya, Almanya, Avusturya-Macaristan, İspanya, Fransa, İtalya, Hollanda, Rusya ve Osmanlı İstanbul'da Süveyş Kanalı'nın serbest seyrüseferini düzenleyen sözleşmeyi imzaladı: kanal savaşta da barışta da açık kalacaktı.",
   kaynak:"«Constantinople Convention of the Suez Canal», Wikisource (metin) https://en.wikisource.org/wiki/Constantinople_Convention_of_the_Suez_Canal — «Done at Constantinople, the 29th day of the month of October, in the year 1888»; Madde I: «The Suez Maritime Canal shall always be free and open, in time of war as in time of peace»",
   ic_not:"Gün metnin kapanış satırından okundu; sayfa başlığında görünen 2 Mart 1888 taslak günüdür. Başka bir kaynakta onay değişim günü 22 Aralık ile 28 Aralık arasında çelişir; ratifikasyon yazılmadı." },
 
 { t:"1898-09-02", b:"Omdurman Savaşı — Kitchener Mehdî devletini yendi", tur:"savas",
   onem:4, dunya:3, kapsam:"dis", etiket:["savas","ingiltere","misir","afrika","konu-askeri"],
-  yer_id:"Omdurman",
+  yer_id:"Hartum",
   d:"Kitchener komutasındaki Anglo-Mısır ordusu modern tüfek ve makineli tüfeklerle Halife Abdullah'ın Mehdî ordusunu Omdurman'da yok etti. Savaş Mehdî gücünü fiilen ortadan kaldırdı; Halife Kasım 1899'a dek yakalanmadı.",
   kaynak:"National Army Museum, «The Battle of Omdurman» https://www.nam.ac.uk/whats-on/battle-omdurman — 2 Eylül 1898; «effectively dismantled the Mahdist power»; «Egypt and Sudan» https://www.nam.ac.uk/explore/egypt-and-sudan — Mehdîler ~27.000 kayıp, Anglo-Mısır 43 ölü",
-  ic_not:"Gün NAM sayfasında okundu (iki sayfa). Aynı gün kronoloji_misir.js ve devletler.js'te kayıtlı; bu madde İngiliz yönüdür." },
+  ic_not:"Gün NAM sayfasında okundu (iki sayfa). Aynı gün kronoloji_misir.js ve devletler.js'te kayıtlı; bu madde İngiliz yönüdür. KAMERA ODAĞI (KASA 09.12): atlasta 'Omdurman' noktası yok; odak en yakın kayıtlı yer 'Hartum'e verildi — BEYANLI YAKLAŞIKLIK." },
 
 { t:"1902-01-30", b:"İngiliz-Japon İttifakı imzalandı", tur:"antlasma",
   onem:4, dunya:4, kapsam:"dis", etiket:["antlasma","ingiltere","japonya","konu-diplomasi"],
@@ -169,9 +169,9 @@ window.KRONOLOJI_INGILTERE_BIRLESIK2 = [
 
 { t:"1902-05-31", b:"Vereeniging Barışı — Boer cumhuriyetleri Britanya egemenliğini tanıdı", tur:"antlasma",
   onem:4, dunya:3, kapsam:"dis", etiket:["antlasma","savas","ingiltere","afrika","konu-diplomasi"],
-  yer_id:"Pretoria",
+  yer_id:"Transvaal (Bur cumhuriyeti)",
   d:"Pretoria'da imzalanan barışla Transvaal ve Orange Serbest Devleti güçleri silah bırakmayı ve Kral VII. Edward'ı «meşru hükümdar» olarak tanımayı kabul etti. İkinci Boer Savaşı sona erdi.",
   kaynak:"«Peace of Vereeniging», Wikisource (metin) https://en.wikisource.org/wiki/Peace_of_Vereeniging — «Signed at Pretoria this thirty first day of May in the Year of Our Lord Thousand Nine Hundred and Two»; Madde 1: Boerler Edward VII'yi «lawful SOVEREIGN» olarak tanır",
-  ic_not:"Gün metnin kapanış satırından okundu. Cumhuriyetlerin devlet olarak ortadan kalkışı devletler.js künyesinde ayrıca kayıtlıdır; bu madde yalnız barışın günüdür." },
+  ic_not:"Gün metnin kapanış satırından okundu. Cumhuriyetlerin devlet olarak ortadan kalkışı devletler.js künyesinde ayrıca kayıtlıdır; bu madde yalnız barışın günüdür. KAMERA ODAĞI (KASA 09.12): atlasta 'Pretoria' noktası yok; odak en yakın kayıtlı yer 'Transvaal (Bur cumhuriyeti)'e verildi — BEYANLI YAKLAŞIKLIK." },
 
 ];

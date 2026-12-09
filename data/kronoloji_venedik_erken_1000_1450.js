@@ -13,7 +13,7 @@
 
 window.KRONOLOJI_VENEDIK_ERKEN_1000_1450 = [
 
-{ t:"1171-03-12", devlet:"venedik", devletler:["venedik","bizans"], b:"Manuel Komnenos imparatorluktaki bütün Venediklilerin tutuklanmasını ve mallarına el konulmasını emretti", tur:"kriz", onem:4, dunya:3, kapsam:"dis", yer_id:"Konstantinopolis",
+{ t:"1171-03-12", devlet:"venedik", devletler:["venedik","bizans"], b:"Manuel Komnenos imparatorluktaki bütün Venediklilerin tutuklanmasını ve mallarına el konulmasını emretti", tur:"kriz", onem:4, dunya:3, kapsam:"dis", yer_id:"İstanbul",
   etiket:["siyaset","konu-diplomasi","konu-ticaret"],
   d:"12 Mart 1171'de Bizans İmparatoru I. Manuel Komnenos, imparatorluktaki bütün Venediklilerin tutuklanıp hapse atılmasını ve mallarına el konulmasını emretti; Venedik karşılık olarak Doge II. Vitale Michiel komutasında bir filo gönderdi, ama filo veba yüzünden sonuçsuz kaldı.",
   kaynak:"PDF METNİ OKUNDU: H. Ömer Özdemir (çev.), «Venedik'in Rehine Krizi: 1171-1184 Yılları Arasında Bizans ile Barışı Sağlamak İçin Verilen Diplomatik Çabalar», Tarih Araştırmaları Dergisi (AÜ, TR Dizin) C.41/S.71, 2022, s.553-566 (dergipark.org.tr/tr/download/article-file/1744162; künye dergipark.org.tr/tr/download/article-cite-file/930898/type/6) — «12 Mart 1171'de, ... Bizans İmparatoru Manuel Komnenos (1143-1180), imparatorluktaki tüm Venediklilerin tutuklanıp hapse atılmasını ve mallarına el konulmasını emretti.»",

@@ -217,8 +217,8 @@
    "kaynak": [
     {
      "yol": "data/kronoloji_memluk.js",
-     "sha": "91bb363a30ff94e0",
-     "bayt": 132670
+     "sha": "da3353e229beee29",
+     "bayt": 136500
     },
     {
      "yol": "data/kronoloji_kirim.js",
@@ -231,7 +231,7 @@
      "bayt": 97777
     }
    ],
-   "bayt": 249779
+   "bayt": 253799
   },
   {
    "paket": "data/paket_08.js",
@@ -339,8 +339,8 @@
     },
     {
      "yol": "data/kronoloji_hindistan.js",
-     "sha": "a792d2191505041e",
-     "bayt": 104822
+     "sha": "1303f3ee3eb43622",
+     "bayt": 113551
     },
     {
      "yol": "data/kronoloji_sinir_polonya_1915.js",
@@ -498,7 +498,7 @@
      "bayt": 20856
     }
    ],
-   "bayt": 3757136
+   "bayt": 3765127
   },
   {
    "paket": "data/paket_10.js",
@@ -587,8 +587,8 @@
     },
     {
      "yol": "data/kronoloji_guney_asya.js",
-     "sha": "1fdb86e3125e4d21",
-     "bayt": 123423
+     "sha": "2d604bcfe23a3f86",
+     "bayt": 124019
     },
     {
      "yol": "data/kronoloji_gurcistan.js",
@@ -701,7 +701,7 @@
      "bayt": 173288
     }
    ],
-   "bayt": 1990513
+   "bayt": 1991106
   },
   {
    "paket": "data/paket_13.js",

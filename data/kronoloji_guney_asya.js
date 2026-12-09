@@ -554,8 +554,8 @@ window.KRONOLOJI_GUNEY_ASYA = [
   kaynak:"V. Nagam Aiya, The Travancore State Manual I (Trivandrum 1906; archive.org dli.ernet.234524 tam metin), s.333 ve 'Modern History' girişi: Martanda Varma 904 M.E. (1729 A.D.) tahta çıktı; 'founder of modern Travancore'" },
 
 { kimlik:"m-013569", taraflar:["travankur","hollanda-dogu-hint"],yer_id:"Kolaçel (Colachel)",  t:"1741-08-10", b:"Kolaçel Muharebesi: Travankur, Hollanda Doğu Hindistan Şirketi'ni yendi", tur:"savas", onem:5, dunya:4, kapsam:"dis",
-  etiket:["askeri","zafer","somurge","konu-askeri","konu-siyasi"], yer_id:"",
-  d:"[Travankur] Marthanda Varma'nın ordusu, Hollanda çıkarma kuvvetini sahilde bozguna uğrattı ve kumandan De Lannoy dahil çok sayıda esir aldı. Bir Asya devletinin bir Avrupa sömürge şirketini açık muharebede yenmesi nâdirdi; Hollanda'nın Malabar'daki yayılması bu günden sonra durdu.", ic_not_d:"yer_id boş: Kolaçel atlasın kayıtlarında yok.",
+  etiket:["askeri","zafer","somurge","konu-askeri","konu-siyasi"],
+  d:"[Travankur] Marthanda Varma'nın ordusu, Hollanda çıkarma kuvvetini sahilde bozguna uğrattı ve kumandan De Lannoy dahil çok sayıda esir aldı. Bir Asya devletinin bir Avrupa sömürge şirketini açık muharebede yenmesi nâdirdi; Hollanda'nın Malabar'daki yayılması bu günden sonra durdu.", ic_not_d:"yer_id: Kolaçel (Colachel) atlas noktası (KASA 09.12: birleşimde düşen boş yer_id kaldırıldı).",
   kaynak:"bulunamadı — dayanak: A. Sreedhara Menon, a.g.e.; Cambridge History of India, V" },
 
 { kimlik:"m-013593", taraflar:["travankur"], t:"1745-01-01", b:"De Lannoy Travankur ordusunu Avrupa usulünde yeniden düzenledi", tur:"askeri", onem:4, dunya:2, kapsam:"ic",
