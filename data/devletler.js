@@ -85,21 +85,21 @@ window.DEVLETLER = [
   ozet:"Osmanlı'nın doğduğu coğrafyanın asıl sahibi; 1204 sonrası küçülerek 1453'e kadar Osmanlı'nın ana rakibi oldu.",
   kaynak:"bizans",
   kronoloji:[
-    { kimlik:"m-022982", odak_yer:["İstanbul","Trabzon","İznik"], t:"1204-04-13", tur:"bolunme", b:"IV. Haçlı Seferi İstanbul'u yağmaladı; Latin İmparatorluğu kuruldu, Bizans İznik/Trabzon/Epir'e bölündü" },
+    { kimlik:"m-022982", odak_yer:["İstanbul","Trabzon","İznik"], t:"1204-04-13", tur:"bolunme", b:"IV. Haçlı Seferi İstanbul'u yağmaladı; Latin İmparatorluğu kuruldu, Bizans İznik/Trabzon/Epir'e bölündü", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 13 Nisan 1204 (TDV bizans: 13 Nisan 1204); Larousse (larousse.fr/encyclopedie/autre-region/Empire_latin_de_Constantinople/128956): 12 Nisan 1204. TDV esas, gün değişmedi. LAB denetimi: DOĞRU" },
     { kimlik:"m-023336", odak_yer:["İstanbul"], t:"1261-07-25", tur:"birlesme", b:"VIII. Mihail Palaiologos İstanbul'u geri aldı; Palaiologos hanedanı başladı" },
     { kimlik:"m-023668", t:"1302-07-27", tur:"savas", b:"Koyunhisar'da Osmanlı'ya ilk yenilgi" },
     { kimlik:"m-023778", t:"1326-04-06", tur:"toprak-kayip", b:"Bursa Osmanlı'ya düştü" },
-    { kimlik:"m-023807", t:"1331-03-02", tur:"toprak-kayip", b:"İznik Osmanlı'ya düştü" },
+    { kimlik:"m-023807", t:"1331-03-02", tur:"toprak-kayip", b:"İznik Osmanlı'ya düştü", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 2 Mart 1331 (TDV iznik: 2 Mart 1331); TDV bizans maddesi 1 Mart 1331 der (aynı yayıncının iki maddesi, bağımsız teyit yok). Atlas günü kaldı. LAB denetimi: DOĞRU" },
     { kimlik:"m-023928", t:"1347-01-01", tur:"isyan", b:"VI. İoannis Kantakuzenos - V. İoannis Palaiologos iç savaşı, Kara Ölüm salgınıyla üst üste", kaynak:"ÇELİŞKİ-1113 K2: gün YOK, yıl 1347 iç savaşın SONUNU işaretler (Kantakuzenos'un İstanbul'a girişi adayı 3 Şubat 1347; 8 Şubat antlaşma günü adayı) — hakemli kaynakla (Nicol, Gregoras, Kantakuzenos, Schreiner Kleinchroniken) teyit EDİLEMEDİ, OKUNMADI; Vikipedi/fhw.gr dayanak sayılmadı. Teyit çıkmadı → yıl hassasiyeti kalır [yalnız yıl teyitli; gün teyitsiz]. Başlangıç 15 Haziran 1341 (Andronikos III ölümü) bu maddede yok." },
-    { kimlik:"m-023988", t:"1354-03-02", tur:"toprak-kayip", b:"Gelibolu depreminden yararlanan Osmanlılar Rumeli'ye ilk kez yerleşti" },
-    { kimlik:"m-024085", t:"1373-01-01", tur:"antlasma", b:"V. İoannis, I. Murad'a vasal oldu, haraç ödemeye başladı" },
+    { kimlik:"m-023988", t:"1354-03-02", tur:"toprak-kayip", b:"Gelibolu depreminden yararlanan Osmanlılar Gelibolu'ya yerleşti", ic_not:"Düzeltme 9 Aralık 2026: 'Rumeli'ye ilk kez yerleşti'→'Gelibolu'ya yerleşti' (Türkler Tzympe'yi 1352'de almıştı, 'ilk kez' yanlış); gün 2 Mart 1354 deprem teyitli; dayanak: islamansiklopedisi.org.tr/bizans, islamansiklopedisi.org.tr/gelibolu; LAB denetimi: DOĞRU" },
+    { kimlik:"m-024085", t:"1373-01-01", tur:"antlasma", b:"V. İoannis, I. Murad'a vasal oldu, haraç ödemeye başladı", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 1373 (TDV murad-i: haraçgüzâr oldu, 1372 kışı); Treccani (treccani.it/enciclopedia/giovanni-v-paleologo-imperatore-d-oriente/): 1363'te vasal olmaya zorlandı. TDV esas, atlas kaldı. LAB denetimi: DOĞRU" },
     { kimlik:"m-024233", t:"1394-01-01", tur:"savas", b:"Yıldırım Bayezid İstanbul'u sıkı kuşatma altına aldı (abluka ~1387'den beri; 1402'ye dek aralıklı)", kaynak:"TDV bayezid-i (İnalcık): «yedi yıldır abluka altında tuttuğu İstanbul'u 1394 ilkbaharında yeniden sıkı kuşatma altına aldı» — YIL (ilkbahar), gün yok [yalnız yıl teyitli; gün teyitsiz]. ÇELİŞKİ-1113 K1: atlasın eski 1391-01-01 günü hiçbir okunan akademik kaynakta «kuşatma» olarak çıkmadı; Cambridge (Manuel II Palaiologos, «Vassal Emperor» bölümü) özeti de ablukanın başlangıcını Manuel–Bayezid Serez görüşmesine (1394) bağlıyor (yalnız özet okundu). OKUNMADI: Necipoğlu 2009, Barker 1969, Nicol, ODB, Kiel." },
-    { kimlik:"m-024424", t:"1422-06-10", tur:"savas", b:"II. Murad İstanbul'u kuşattı, kaldırdı" },
+    { kimlik:"m-024424", t:"1422-06-10", tur:"savas", b:"II. Murad İstanbul'u kuşattı, kaldırdı", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 10 Haziran 1422 (dayanak bulunamadı); TDV bizans: kuşatma 8 Haziran 1422'de başladı; TDV istanbul: 15 Haziran 1422 muhasara teşebbüsü (aynı yayıncı, TDV içi çelişki). Gün değiştirilmedi. LAB denetimi: DOĞRU (kısmen)" },
     { kimlik:"m-024502", t:"1439-07-06", tur:"ittifak", b:"Floransa Konsili'nde Katolik-Ortodoks birliği ilan edildi (Batı yardımı arayışı)" },
     { kimlik:"m-024544", t:"1449-01-06", tur:"hukumdar", b:"XI. Konstantinos Palaiologos son imparator oldu" },
     { kimlik:"m-024587", t:"1453-05-29", tur:"son", b:"İstanbul'un fethi; Bizans İmparatorluğu sona erdi" },
     { kimlik:"m-024624", t:"1460-05-30", tur:"toprak-kayip", b:"Mora Despotluğu (son Bizans artığı) Osmanlı'ya katıldı", kaynak:"TDV mezistre: Mistra «30 Mayıs 1460»da teslim oldu. ÇELİŞKİ-1113 K3: atlas eski günü 31 Mayıs kaynaksızdı; bağımsız ≥2 akademik kaynak TDV'ye karşı çıkmadı (Chalkokondyles, Sphrantzes, Kritoboulos, Setton, Zakythinos, Runciman, Babinger OKUNMADI; Vikipedi 29/30/31 Mayıs yan yana, dayanaksız) → TDV günü." },
-    { kimlik:"m-024631", odak_yer:["Trabzon"], t:"1461-08-15", tur:"son", b:"Trabzon Rum İmparatorluğu düştü — Bizans mirasının son parçası" }
+    { kimlik:"m-024631", odak_yer:["Trabzon"], t:"1461-08-15", tur:"son", b:"Trabzon Rum İmparatorluğu düştü — Bizans mirasının son parçası", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 15 Ağustos 1461 (K. Inan, dergipark.org.tr/tr/download/article-file/219243, fetih tarihi olarak 15 Ağustos 1461'i destekler); aynı makalede Uzunçarşılı 26 Ekim 1461 (Venedik vesikası tarihinden). Gün tartışmalı, atlas günü kaldı. LAB denetimi: DOĞRU" }
   ]
 },
 
@@ -112,7 +112,7 @@ window.DEVLETLER = [
     { kimlik:"m-023328", odak_yer:["Kahire"], t:"1260-09-03", tur:"savas", b:"Ayn Câlût'ta Moğolları durdurdular" },
     { kimlik:"m-023430", odak_yer:["Kahire"], t:"1277-07-01", tur:"hukumdar", b:"I. Baybars öldü; kısa süre sonra Kalavun hanedanı iktidara geldi", kaynak:"ÇELİŞKİ-1113 MEMLUK — AÇIK: TDV «Baybars I» 20 Haziran 1277 der (hicrî gün yok); Britannica ve Encyclopedia.com 1 Temmuz 1277, bir özet 30 Haziran (28 Muharrem 676 ifadesi bulunamadı). Bağımsız hakemli kaynak (EI² «Baybars I», Thorau, Amitai, Humphreys) OKUNAMADI → teyit çıkmadı; atlas günü kaynaksız yer tutucu sayılmadı, DEĞİŞMEDİ; TDV 20 Haziran alternatif." },
     { kimlik:"m-023589", t:"1291-05-18", tur:"toprak-kazanc", b:"Akkâ'nın fethiyle Haçlıların Levant'tan tasfiyesi", kaynak:"ÇELİŞKİ-1113 MEMLUK: TDV «Akka» yalnız 1291 verir, gün YOK; 18 Mayıs genel sitelerde (akademik kaynak OKUNMADI: Amitai, Holt) [gün teyitsiz]" },
-    { kimlik:"m-024278", t:"1400-01-01", tur:"isgal", b:"Timur, Halep ve Şam'ı yağmaladı" },
+    { kimlik:"m-024278", t:"1400-01-01", tur:"isgal", b:"Timur, Halep'i yağmaladı (Şam 1401'de alındı)", ic_not:"Düzeltme 9 Aralık 2026: 'Halep ve Şam'ı yağmaladı'→Halep 1400 (Ekim), Şam 1401 (Mart) ayrı olaylar; dayanak: islamansiklopedisi.org.tr/halep; encyclopedia.com (Halep Ekim 1400, Şam Mart 1401); LAB denetimi: DOĞRU. Tarih değiştirilmedi" },
     { kimlik:"m-024784", t:"1485-01-01", tur:"savas", b:"Osmanlı-Memlûk Çukurova savaşları başladı (1491'e dek, kesin sonuçsuz)" },
     { kimlik:"m-024979", t:"1516-08-24", tur:"toprak-kayip", b:"Mercidabık'ta Kansu Gavri öldü; Suriye Osmanlı'ya geçti" },
     { kimlik:"m-024987", t:"1517-01-22", tur:"savas", b:"Ridaniye'de Tomanbay'ın ordusu dağıtıldı, Kahire düştü", kaynak:"ÇELİŞKİ-1113 MEMLUK: Ridâniye günü TDV içinde çelişir (TDV «Tomanbay»/«Selim I» 22 Ocak; «Memlükler» 23 Ocak = 29 Zilhicce 922; «Ridâniye Muharebesi» 22-24 Ocak). Birincil görgü tanığı Ibn Iyâs (W. H. Salmon çev., An Account of the Ottoman Conquest of Egypt, RAS Londra 1921, s.111-112): savaş «Perşembe 29 Zilhicce» = 22 Ocak 1517 Jülyen → 22 Ocak DOĞRU. Kahire'ye tören girişi aynı kaynakta «Pazartesi 3 Muharrem 923» = 26 Ocak 1517 (atlasın 24 Ocak girişi/Süveyş günleri 26 Ocak ile uyuşmuyor; tek birincil kaynak, ikinci bağımsız yok, TAŞINMADI)." },
@@ -128,10 +128,10 @@ window.DEVLETLER = [
     { kimlik:"m-024873", odak_yer:["Tebriz"], t:"1501-07-01", tur:"kurulus", b:"Şah İsmâil Tebriz'i aldı, On İki İmam Şiîliğini resmî mezhep ilan etti" },
     { kimlik:"m-024967", odak_yer:["Çaldıran"], t:"1514-08-23", tur:"toprak-kayip", b:"Çaldıran'da Yavuz'a yenildi; doğu Anadolu kaybedildi" },
     { kimlik:"m-025052", odak_yer:["Tebriz"], t:"1524-05-23", tur:"hukumdar", b:"Şah İsmâil öldü, I. Tahmasb tahta çıktı" },
-    { kimlik:"m-025249", odak_yer:["Amasya"], t:"1555-05-29", tur:"antlasma", b:"Amasya Barışı — Irak-ı Arab Osmanlı'da kaldı" },
+    { kimlik:"m-025249", odak_yer:["Amasya"], t:"1555-06-01", tur:"antlasma", b:"Amasya Barışı — Irak-ı Arab Osmanlı'da kaldı", ic_not:"Düzeltme 9 Aralık 2026: 1555-05-29→1555-06-01 (11 Receb 962 / 1 Haziran 1555); dayanak: islamansiklopedisi.org.tr/amasya-antlasmasi. Çelişki: TDV bagdat maddesi 29 Mayıs 1555 der (aynı yayıncı iç çelişkisi), Iranica 29 Mayıs özeti okunamadı (403). LAB denetimi: DOĞRU" },
     { kimlik:"m-025405", odak_yer:["Tebriz"], t:"1587-01-01", tur:"hukumdar", b:"Şah I. Abbas tahta çıktı, devleti reformlarla güçlendirdi" },
     { kimlik:"m-025409", odak_yer:["Tebriz"], t:"1590-03-21", tur:"toprak-kayip", b:"Ferhad Paşa Antlaşması — Tebriz, Şirvan ve Gürcistan Osmanlı'da" },
-    { kimlik:"m-025470", t:"1603-01-01", tur:"toprak-kazanc", b:"Şah Abbas, Osmanlı'dan Tebriz ve Revan'ı geri aldı" },
+    { kimlik:"m-025470", t:"1603-01-01", tur:"toprak-kazanc", b:"Şah Abbas, Osmanlı'dan Tebriz ve Revan'ı geri aldı", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 1603; Tebriz 21 Ekim 1603 (islamansiklopedisi.org.tr/tebriz), Revan'ın kontrolü 1013/1604 (islamansiklopedisi.org.tr/revan). İki olay ayrı tarihli; tarih ve metin bölünmedi, tek yıl 1603 korundu. LAB denetimi: DOĞRU (kısmen)" },
     { kimlik:"m-025637", odak_yer:["Tebriz"], t:"1639-05-17", tur:"antlasma", b:"Kasr-ı Şirin Antlaşması — bugünkü İran sınırının temeli" },
     { kimlik:"m-026097", t:"1722-11-10", tur:"isgal", b:"Afgan (Gilzai) istilası, İsfahan düştü, Şah Hüseyin tahttan indirildi", ic_not_b:"eski t: 1722-10-23 — KAYNAKSIZ; TDV'nin kaynaklı gününe yerini bıraktı, silinmedi (KRONO-CELISKI-1006 §2 #30)", kaynak:"TDV `safeviler`: \"Sultan Hüseyin Şah 30 Muharrem 1135’te (10 Kasım 1722) kayıtsız şartsız teslim olmak zorunda kaldı.\" (1 Muharrem 1135 ≈ 12 Ekim 1722 — hicrî/miladî kendi içinde tutarlı) · BEYAN (MGGP-NOT): kullanılan gün 1722-11-10 (TDV) · kullanılmayan gün 1722-10-23 (KAYNAKSIZ, adıyla bir kaynağı bulunamadı) · neden: çelişki iki KAYNAK ister; kaynaksız değer kaynaklı güne karşı yerini bırakır — koordinatör hükmü (KRONO-CELISKI-1006 §2 #30)" },
     { kimlik:"m-026162", odak_yer:["Tebriz"], t:"1736-03-08", tur:"son", b:"Nadir Şah, Safevî hanedanına resmen son verdi" }
@@ -168,9 +168,9 @@ window.DEVLETLER = [
   ozet:"Ağa Muhammed Han'ın kurduğu son İran hanedanı; Osmanlı ile son sınır anlaşmazlıkları bu dönemde çözüldü. Ardılı için bkz. [[iran]]. `harita:` alanı ayrıca aynı gün `\"iran\"`den `\"kacar\"`a çekildi (bkz. `afsar` kaydındaki not — aylardır `afsar` ile aynı anahtarı paylaşıyordu). 🔴 ÇELİŞKİ ÇÖZÜLMEDİ, BİLDİRİLDİ (§4⑥, M-3555, 1.MURAT'ın kendi doğrulaması): (a) künyenin BEYAN ETTİĞİ kaynak `kacarlar` YALNIZ YIL veriyor — \"Kaçar hânedanı sona ermiş oldu (1925)\", gün yok ⇒ t: bu yüzden GÜN DEĞİL YIL hassasiyetinde (1925-01-01), §4'ün 'kaynağın desteklediği en kaba güvenli düzey' kuralı. (b) TDV `riza-sah-pehlevi` maddesi ise \"31 Ocak 1924 tarihinde meclis, Avrupa'da bulunan Ahmed Şah'ı gıyabında tahttan indirerek Kaçar hânedanına son verdi\" diyor — 1925 İLE ÇELİŞİYOR. (c) AMA aynı `riza-sah-pehlevi` maddesinin SONRAKİ iki tarihi (12 Aralık 1925 şehinşah ilanı · 25 Nisan 1926 taç giyme) yaygın tarihlemeyle BİREBİR uyuşuyor — yalnız İLK tarih (31 Ocak 1924 hal') ayrışıyor ve 12 Aralık 1925'e kadar 23 aylık bir boşluk bırakıyor. Hangisinin doğru olduğu BU KAYITTA ÇÖZÜLMÜYOR.",
   kaynak:"kacarlar (t: için — YALNIZ YIL veriyor) · riza-sah-pehlevi (ÇELİŞEN 31 Ocak 1924 iddiası için, ayrıntı ozet'te) — ikisi de ayrı ayrı okunmalı, bkz. ozet",
   kronoloji:[
-    { kimlik:"m-026515", odak_yer:["Tahran"], t:"1789-03-21", tur:"kurulus", b:"Ağa Muhammed Han Kaçar tahta çıktı, Tahran'ı başkent yaptı" },
+    { kimlik:"m-026515", odak_yer:["Tahran"], t:"1789-03-21", tur:"kurulus", b:"Ağa Muhammed Han Kaçar tahta çıktı, Tahran'ı başkent yaptı", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 1789-03-21; TDV aga-muhammed-sah: 11 Cemâziyelevvel 1200 (12 Mart 1786) Tahran'da şahlık tahtına oturdu; Cambridge (Iran under the Qajars): 'took power in 1786, establishing his capital in Tehran'. Resmî taç giyme 1796 (TDV Kacarlar), 1786 rivayeti TDV'de teyitsiz; 1789 hiçbir okunan kaynakta yok. LAB kısmen dediği için tarih değiştirilmedi. LAB denetimi: DOĞRU (kısmen)" },
     { kimlik:"m-026561", odak_yer:["Tahran"], t:"1794-01-01", tur:"birlesme", b:"Zend hanedanına son verildi, İran yeniden birleşti" },
-    { kimlik:"m-027120", odak_yer:["Tahran"], t:"1821-01-01", tur:"savas", b:"Osmanlı-İran son savaşı (1823'e dek)" },
+    { kimlik:"m-027120", odak_yer:["Tahran"], t:"1821-01-01", tur:"savas", b:"Osmanlı-İran son savaşı (1823'e dek)", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 1821-01-01; makale (dergipark.org.tr/en/download/article-file/4194755, BOA'ya dayalı): savaş hâli 1820 Eylül'ünde başladı, 28 Temmuz 1823 barış; TDV iran: 1821 sonbaharında büyük harekât. Gün verilmiyor; tarih değiştirilmedi. LAB denetimi: DOĞRU (kısmen)" },
     { kimlik:"m-027157", odak_yer:["Erzurum"], t:"1823-07-28", tur:"antlasma", b:"Erzurum Antlaşması — sınır düzenlemesi" },
     { kimlik:"m-027497", odak_yer:["Erzurum"], t:"1847-05-31", tur:"antlasma", b:"II. Erzurum Antlaşması — Şattülarap sınır anlaşmazlığı çözüldü" },
     { kimlik:"m-029402", odak_yer:["Tahran"], t:"1925-01-01", tur:"son", b:"Kaçar hânedanı sona erdi (günü kaynaklarda tartışmalı)", ic_not_b:"eski b: Kaçar hânedanı sona erdi (gün belirsiz — bkz. ozet'teki çelişki: kacarlar 1925 diyor, riza-sah-pehlevi 31 Ocak 1924 diyor)", kaynak:"kacarlar — \"Kaçar hânedanı sona ermiş oldu (1925)\"" }
@@ -198,9 +198,9 @@ window.DEVLETLER = [
     { kimlik:"m-029415", odak_yer:["Tahran"], t:"1925-12-12", tur:"kurulus", b:"Rızâ Han meclis tarafından şehinşah ilan edildi, Pehlevi hânedanı kuruldu" },
     { kimlik:"m-029422", odak_yer:["Tahran"], t:"1926-04-25", tur:"hukumdar", b:"Gülistan Sarayı'nda taç giydi" },
     { kimlik:"m-029676", odak_yer:["Tahran"], t:"1941-09-16", tur:"hukumdar", b:"Rızâ Şah tahttan çekilmek zorunda bırakıldı, oğlu Muhammed Rızâ Şah tahta çıktı" },
-    { kimlik:"m-031121", odak_yer:["Tahran"], t:"1979-01-16", tur:"isyan", b:"Muhammed Rızâ Şah ülkeyi terk etti, bir daha dönemedi" },
+    { kimlik:"m-031121", odak_yer:["Tahran"], t:"1979-01-16", tur:"isyan", b:"Muhammed Rızâ Şah ülkeyi terk etti, bir daha dönemedi", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 1979-01-16 (encyclopedia.com/places/asia/iranian-political-geography/iran: 16 Ocak 1979); TDV iran: 15 Ocak 1979. Atlas günü ikinci kaynakla destekli; TDV günü beyan edildi, gün değişmedi. LAB denetimi: DOĞRU (hayır: atlas kalır)" },
     { kimlik:"m-031123", odak_yer:["Tahran"], t:"1979-02-01", tur:"isyan", b:"Ayetullah Humeyni sürgünden Tahran'a döndü" },
-    { kimlik:"m-031135", odak_yer:["Tahran"], t:"1979-03-31", tur:"bolunme", b:"Referandumla İran İslam Cumhuriyeti ilan edildi, monarşi resmen sona erdi" }
+    { kimlik:"m-031135", odak_yer:["Tahran"], t:"1979-04-01", tur:"bolunme", b:"Referandumun ardından İran İslam Cumhuriyeti ilan edildi, monarşi resmen sona erdi", ic_not:"Düzeltme 9 Aralık 2026: 1979-03-31 (referandum günü)→1979-04-01 (cumhuriyetin ilanı); dayanak: islamansiklopedisi.org.tr/iran (Mart sonunda referandum, 1 Nisan'da ilan), encyclopedia.com/places/asia/iranian-political-geography/iran (proclaimed April 1, 1979); LAB denetimi: DOĞRU" }
   ]
 },
 
@@ -344,7 +344,7 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-025199", t:"1547-01-16", tur:"kurulus", b:"IV. İvan (Korkunç) \"Çar\" unvanını aldı" },
     { kimlik:"m-025254", t:"1556-01-01", tur:"toprak-kazanc", b:"Astrahan Hanlığı ilhak edildi" },
-    { kimlik:"m-025309", odak_yer:["Astrahan"], t:"1568-01-01", tur:"savas", b:"Osmanlı ile ilk çatışma — Astrahan seferi" },
+    { kimlik:"m-025309", odak_yer:["Astrahan"], t:"1569-01-01", tur:"savas", b:"Osmanlı ile ilk çatışma — Astrahan seferi", ic_not:"Düzeltme 9 Aralık 2026: 1568-01-01→1569-01-01 (yalnız yıl teyitli; gün yok); dayanak: islamansiklopedisi.org.tr/rusya ('Ejderhan seferi' 1569), islamansiklopedisi.org.tr/astarhan-hanligi, dergipark.org.tr/tr/download/article-file/555413 (10 Temmuz 1569 hareket günü, ilk çatışma günü değil); LAB denetimi: DOĞRU" },
     { kimlik:"m-025508", t:"1613-02-21", tur:"hukumdar", b:"Romanov hanedanı tahta çıktı" },
     { kimlik:"m-025948", t:"1696-07-18", tur:"toprak-kazanc", b:"I. Petro Azak'ı aldı" },
     { kimlik:"m-025983", t:"1700-01-01", tur:"savas", b:"Büyük Kuzey Savaşı — İsveç'i yenip Baltık'a açıldı (1721'e dek)" },
@@ -400,8 +400,8 @@ window.DEVLETLER = [
     { kimlik:"m-024636", t:"1463-01-01", tur:"savas", b:"Osmanlı ile ilk büyük savaş — Arnavutluk ve Mora çekişmesi (1479'a dek)" },
     { kimlik:"m-024752", t:"1479-01-25", tur:"toprak-kayip", b:"İstanbul Antlaşması — Arnavutluk/İşkodra Osmanlı'da kaldı" },
     { kimlik:"m-024806", t:"1489-02-26", tur:"toprak-kazanc", b:"Kıbrıs Krallığı'nı devraldı (Lüzinyan hanedanının sonu)" },
-    { kimlik:"m-025341", t:"1571-08-01", tur:"toprak-kayip", b:"Kıbrıs Osmanlı'ya düştü (İnebahtı zaferine rağmen)" },
-    { kimlik:"m-025822", t:"1669-09-27", tur:"toprak-kayip", b:"Kandiye'nin düşüşüyle Girit kaybedildi" },
+    { kimlik:"m-025341", t:"1571-08-01", tur:"toprak-kayip", b:"Kıbrıs Osmanlı'ya düştü (İnebahtı zaferine rağmen)", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 1 Ağustos 1571 (TDV: Magosa'nın iltihakı 9 Rebîülevvel 979 / 1 Ağustos 1571); Treccani: Venedikliler 4 Ağustos 1571'de teslim oldu. TDV esas, gün değişmedi. LAB denetimi: DOĞRU" },
+    { kimlik:"m-025822", t:"1669-09-27", tur:"toprak-kayip", b:"Kandiye'nin düşüşüyle Girit kaybedildi", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 27 Eylül 1669; TDV girit (9 Rebîülâhir 1080 / 6 Eylül 1669 teslim anlaşması) ve Treccani Morosini (6 settembre 1669 resa): anlaşma günü 6 Eylül; şehrin boşaltılıp teslimi atlas gününe denk gelebilir, gün değiştirilmedi. LAB denetimi: DOĞRU" },
     { kimlik:"m-025901", odak_yer:["Venedik"], t:"1684-01-01", tur:"toprak-kazanc", b:"Kutsal İttifak Savaşı'nda Mora'yı fethetti (1699'a dek)" },
     { kimlik:"m-025971", t:"1699-01-26", tur:"antlasma", b:"Karlofça ile Mora resmen Venedik'e bağlandı" },
     { kimlik:"m-026055", t:"1715-09-07", tur:"toprak-kayip", b:"Osmanlı, Mora'yı geri aldı", gun:"İKİ ADAY (Sarıkaya & Göger 2018): 1715-06-26 = ordunun Mora'ya GİRİŞİ (fetihnâme: \"mâh-ı Cumâdelâhıra'nın yigirmi üçüncü günü … Mora Cezîresi içine dühûl eyleyüp\", dipnot \"23 Cumâdelâhır 1127 = 26 Haziran 1715\") · 1715-09-07 = son kalenin teslimi (\"Benefşe de 7 Eylül’de teslim oldu\"). SEÇİLEN 09-07, çünkü makale yeniden hâkimiyeti bu teslimden SONRAKİ cümleye bağlıyor: \"Böylece Mora’daki Osmanlı hâkimiyeti yeniden tesis edildi\" — maddenin olayı (geri alınış/kayıp) girişi değil TAMAMLANMAYI anlatır. 06-26 bu maddenin değil, seferin BAŞLANGICININ günüdür (KRONO-AKADEMIK-1006 §1 #3)", ic_not_b:"eski t: 1715-06-25 — KAYNAKSIZ (06-26 girişine 1 gün yakındı) (KRONO-AKADEMIK-1006)", kaynak:"Hüseyin Sarıkaya & Veysel Göger, \"Mora’nın Yeniden Fethine Dair Osmanlıların Hazırladıkları Fetihnâme (1715)\", Tarih Dergisi 67 (2018), DOI 10.26650/TurkJHist.2018.369193 · TDV `mora`: \"(1127/1715 yazı)\"" },
@@ -416,15 +416,15 @@ window.DEVLETLER = [
   ozet:"Selçuklu sonrası en güçlü Anadolu beyliği; Osmanlı'nın Anadolu birliğini kurmasının önündeki en inatçı engel. İlk yurdu Ermenek-Mut yöresiydi, Konya'yı ancak 1366-67'de aldı.",
   kaynak:"karamanogullari",
   kronoloji:[
-    { kimlik:"m-023290", odak_yer:["Karaman","Ermenek"], t:"1256-01-01", tur:"kurulus", b:"Karaman Bey, Ermenek-Mut yöresinde faaliyete başladı (kardeşi Nûre Sûfî ile)" },
+    { kimlik:"m-023290", odak_yer:["Karaman","Ermenek"], t:"1256-01-01", tur:"kurulus", b:"Karaman Bey, Ermenek-Mut yöresinde faaliyete başladı (babası Nûre Sûfî ile)", ic_not:"Düzeltme 9 Aralık 2026: 'kardeşi'→'babası'; dayanak: islamansiklopedisi.org.tr/karamanogullari (babası da Nûre Sûfî diye anılan Nûreddin Bey); LAB denetimi: DOĞRU" },
     { kimlik:"m-023429", odak_yer:["Ermenek"], t:"1277-05-14", tur:"toprak-kazanc", b:"Mehmed Bey Konya'yı kısa süreliğine ele geçirip Türkçeyi resmî dil ilan etti", kaynak:"ÇELİŞKİ-1113 BEYLİKLER: TDV «Karamanoğulları» Mehmed Bey'in Konya'yı alışını «9 Zilhicce 675 / 14 Mayıs 1277» verir (hicrî ve milâdî gün birlikte); atlasın eski 13 Mayıs günü kaynaksızdı (13 Mayıs günü başka maddelerde Karaman'dan «gün komşudan» devralınmıştı). ≥2 bağımsız akademik kaynak TDV'ye karşı çıkmadı (İnalcık, Emecen, Uzunçarşılı OKUNMADI) → TDV günü." },
-    { kimlik:"m-024047", odak_yer:["Konya"], t:"1366-01-01", tur:"toprak-kazanc", b:"Konya'yı kalıcı olarak ele geçirip başkent yaptı (İlhanlı/Selçuklu mirası sonrası)" },
-    { kimlik:"m-024169", odak_yer:["Ermenek"], t:"1387-01-01", tur:"ittifak", b:"I. Murad'ın kızıyla evlilik ittifakı (sık sık bozuldu)" },
+    { kimlik:"m-024047", odak_yer:["Konya"], t:"1366-01-01", tur:"toprak-kazanc", b:"Konya'yı ele geçirdi (İlhanlı/Selçuklu mirası sonrası)", ic_not:"Düzeltme 9 Aralık 2026: 'kalıcı olarak ... başkent yaptı' çıkarıldı (kaynak Konya'nın 1366-1367'de katıldığını söyler; İbrâhim Bey Konya'yı 1448'de başşehir yaptı); dayanak: islamansiklopedisi.org.tr/karamanogullari; LAB denetimi: DOĞRU" },
+    { kimlik:"m-024169", odak_yer:["Ermenek"], t:"1387-01-01", tur:"ittifak", b:"I. Murad'ın kızıyla evlilik ittifakı (sık sık bozuldu)", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 1387; Belleten (belleten.gov.tr/eng/full-text/2634/tur) evliliği 1378 verir; TDV karamanogullari Nefîse Sultan'ın Hatuniye Medresesi'ni 783/1381-82'de yaptırdığını yazar (evlilik 1381 öncesi, 1387 olamaz). Tek kaynakla yıl değişmez, TDV'de kesin yıl yok; tarih değiştirilmedi. LAB denetimi: DOĞRU (kısmen)" },
     { kimlik:"m-024255", odak_yer:["Ermenek"], t:"1397-01-01", tur:"toprak-kayip", b:"Yıldırım Bayezid beyliği ilk kez ilhak etti" },
     { kimlik:"m-024308", odak_yer:["Ankara"], t:"1402-07-28", tur:"kurulus", b:"Ankara Savaşı sonrası Timur'un desteğiyle yeniden kuruldu" },
-    { kimlik:"m-024431", odak_yer:["Ermenek"], t:"1424-01-01", tur:"hukumdar", b:"İkinci İbrâhim Bey tahta çıktı, 40 yıllık istikrarlı ama Osmanlı'yla çatışmalı dönem başladı" },
+    { kimlik:"m-024431", odak_yer:["Ermenek"], t:"1424-01-01", tur:"hukumdar", b:"İkinci İbrâhim Bey tahta çıktı, 40 yıllık istikrarlı ama Osmanlı'yla çatışmalı dönem başladı", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 1424; Tarih Araştırmaları Dergisi (dergipark.org.tr/tr/pub/tariharastirmalari/article/603829) İbrahim Bey saltanatını 1423-1464 verir; TDV karamanogullari Mehmed Bey'in 826/1423'te öldüğünü, kısa süre Ali Bey'in hâkim olduğunu yazar, İbrâhim'in tahta çıkış yılını vermez. 1424 teyitsiz; tek kaynakla yıl değişmez. LAB denetimi: DOĞRU" },
     { kimlik:"m-024677", odak_yer:["Konya"], t:"1468-01-01", tur:"toprak-kayip", b:"Fatih, Konya'yı aldı" },
-    { kimlik:"m-024701", odak_yer:["Konya"], t:"1471-01-01", tur:"isyan", b:"Kasım Bey, Akkoyunlu desteğiyle Konya'yı kısa süre geri aldı" },
+    { kimlik:"m-024701", odak_yer:["Konya"], t:"1471-01-01", tur:"isyan", b:"Kasım Bey, Akkoyunlu desteğiyle Konya'yı kısa süre geri aldı", ic_not:"Çelişki beyanı 9 Aralık 2026: 1471'de Kasım Bey'in Konya'yı geri aldığına kaynak bulunamadı. TDV otlukbeli-savasi: Akkoyunlu destekli Karamanlı topraklarını alış 1472'de ve Karamanoğlu Pîr Ahmed ile; Belleten (belleten.gov.tr/eng/full-text/3226/tur): Kasım Bey'in Konya'yı muhasarası/Şehzade Abdullah'ı kaçırması sonraki dönemde (Gedik Ahmed Paşa, II. Bayezid). Madde dayanaksız; tarih ve metin kaynak bulunana dek değiştirilmedi. LAB denetimi: DOĞRU" },
     { kimlik:"m-024779", odak_yer:["Ermenek"], t:"1483-01-01", tur:"son", b:"Kasım Bey'in ölümüyle Karamanoğulları Beyliği sona erdi (Karaman eyaleti)", kaynak:"Zerrin G. Öden, «Karamanoğulları Beyliği» (KMÜ KAMAM); B. Özyalvaç, Orta Anadolu ve Akdeniz Beylikleri Sempozyumu IV (NEÜ 2018) — 888/1483 [yalnız yıl teyitli]; TDV «Kayseri»/«Karamanoğulları» fiilî sonu 1474 verir, bkz. künye ic_not_t" },
     { kimlik:"m-024797", odak_yer:["Ermenek"], t:"1487-01-01", tur:"siyaset", b:"Turgutoğlu Mahmud Bey Memlûk tarafına geçip Halep'e kaçtı", kaynak:"TDV «Karamanoğulları»: 892/1487 (Mahmud Bey'in Halep'e kaçışı); Özyalvaç 2018 dn.11 (Tekindağ İA'ya atfıyla) [yalnız yıl teyitli]" }
   ]
@@ -435,7 +435,7 @@ window.DEVLETLER = [
   kaynak:"germiyanogullari",
   kronoloji:[
     { kimlik:"m-023644", odak_yer:["Kütahya"], t:"1300-01-01", tur:"kurulus", b:"Beylik kuruldu" },
-    { kimlik:"m-024123", odak_yer:["Tavşanlı","Kütahya","Simav"], t:"1381-01-01", tur:"toprak-kayip", b:"II. Yakub Bey, Kütahya-Simav-Eğrigöz-Tavşanlı'yı çeyiz olarak I. Murad'ın oğluna verdi" },
+    { kimlik:"m-024123", odak_yer:["Tavşanlı","Kütahya","Simav"], t:"1381-01-01", tur:"toprak-kayip", b:"Süleyman Şah, Kütahya-Simav-Eğrigöz-Tavşanlı'yı çeyiz olarak I. Murad'ın oğluna verdi", ic_not:"Düzeltme 9 Aralık 2026: özne 'II. Yakub Bey'→'Süleyman Şah' (kaynakta çeyizi veren Süleyman Şah; II. Yakub'un adı geçmez); yıl 1381 teyitli (düğün); dayanak: islamansiklopedisi.org.tr/germiyanogullari; LAB denetimi: DOĞRU" },
     { kimlik:"m-024196", odak_yer:["Alaşehir","Uşak"], t:"1390-01-01", tur:"toprak-kayip", b:"Yıldırım Bayezid, geri kalan Germiyan topraklarını (Uşak, Alaşehir dahil) ilhak etti" },
     { kimlik:"m-024303", odak_yer:["Ankara"], t:"1402-07-28", tur:"kurulus", b:"Ankara Savaşı sonrası Timur'un desteğiyle yeniden kuruldu" },
     { kimlik:"m-024457", odak_yer:["Kütahya"], t:"1429-01-01", tur:"son", b:"II. Yakub Bey'in vasiyetiyle beylik kesin olarak Osmanlı sancağına katıldı" }
@@ -460,10 +460,10 @@ window.DEVLETLER = [
   kaynak:"saruhanogullari",
   kronoloji:[
     { kimlik:"m-023723", odak_yer:["Manisa"], t:"1313-01-01", tur:"kurulus", b:"Saruhan Bey tarafından kuruldu" },
-    { kimlik:"m-024148", odak_yer:["Manisa"], t:"1385-01-01", tur:"hukumdar", b:"İshak Bey tahta çıktı, Manisa'da imar faaliyetleriyle beyliğin altın çağını yaşattı" },
+    { kimlik:"m-024148", odak_yer:["Manisa"], t:"1385-01-01", tur:"hukumdar", b:"İshak Bey tahta çıktı, Manisa'da imar faaliyetleriyle beyliğin altın çağını yaşattı", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 1385; TDV saruhanogullari: Uluçay'a göre İshak Bey 759/1358'de, Uzunçarşılı'ya göre 764/1362-63 sikkesiyle tahta çıktı; 767/1366 (Haziran) mektubu İshak Bey'in o tarihte zaten bey olduğunu gösterir (üst sınır 1366). Tek yıl seçilemedi (1358 / 1362-63); tarih değiştirilmedi. LAB denetimi: DOĞRU" },
     { kimlik:"m-024197", odak_yer:["Manisa"], t:"1390-01-01", tur:"toprak-kayip", b:"Yıldırım Bayezid tarafından ilhak edildi" },
-    { kimlik:"m-024304", odak_yer:["Manisa"], t:"1402-07-28", tur:"kurulus", b:"Timur sonrası kısa süreli yeniden kuruldu" },
-    { kimlik:"m-024357", odak_yer:["Manisa"], t:"1410-01-01", tur:"son", b:"Timur sonrası kısa dirilişten sonra kesin ilhak" }
+    { kimlik:"m-024304", odak_yer:["Manisa"], t:"1402-08-17", tur:"kurulus", b:"Timur sonrası kısa süreli yeniden kuruldu", ic_not:"Düzeltme 9 Aralık 2026: 1402-07-28 (Ankara Savaşı günü)→1402-08-17 (Orhan Bey Timur'un desteğiyle beyliğin başına geçti); dayanak: islamansiklopedisi.org.tr/saruhanogullari; LAB denetimi: DOĞRU" },
+    { kimlik:"m-024357", odak_yer:["Manisa"], t:"1410-01-01", tur:"son", b:"Timur sonrası kısa dirilişten sonra kesin ilhak", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 1410; TDV saruhanogullari: Saruhan ülkesinin Çelebi Mehmed'in idaresine girişi 1411'den sonra, 1415'ten önce (1411-1415 arası). Kesin gün/yıl yok; tarih değiştirilmedi. LAB denetimi: DOĞRU" }
   ]
 },
 { id:"mentese", ad:"Menteşeoğulları", tur:"beylik", bolge:"anadolu",
@@ -482,7 +482,7 @@ window.DEVLETLER = [
   ozet:"Göller bölgesinde kurulmuş beylik (hanedan ömrü); 1297'de Hamîd Bey'in Uluborlu'yu merkez yapmasıyla doğdu; 1381-82'de bazı şehirler 80.000 altına satıldı, kalanı 1391'de ilhak edildi.",
   kaynak:"hamidogullari",
   kronoloji:[
-    { kimlik:"m-023626", odak_yer:["Uluborlu"], t:"1297-01-01", tur:"kurulus", b:"Feleküddin Dündar Bey tarafından Uluborlu merkezli kuruldu" },
+    { kimlik:"m-023626", odak_yer:["Uluborlu"], t:"1297-01-01", tur:"kurulus", b:"Hamîd Bey tarafından Uluborlu merkezli kuruldu (yıl muhtemelen)", ic_not:"Düzeltme 9 Aralık 2026: kurucu 'Feleküddin Dündar Bey'→'Hamîd Bey' (Dündar sonraki hükümdar); yıl 1297 'muhtemelen' beyanıyla; dayanak: islamansiklopedisi.org.tr/hamidogullari; LAB denetimi: DOĞRU" },
     { kimlik:"m-023756", odak_yer:["Antalya"], t:"1321-01-01", tur:"bolunme", b:"Antalya kolu ayrılıp Tekeoğulları beyliğini kurdu", ic_not_b:"eski b: Antalya kolu ayrılıp Tekeoğulları beyliğini kurdu (bkz. [[teke]])" },
     { kimlik:"m-024125", odak_yer:["Beyşehir","Akşehir"], t:"1381-01-01", tur:"toprak-kayip", b:"Akşehir-Beyşehir kesimi I. Murad'a satıldı" },
     { kimlik:"m-024202", odak_yer:["Uluborlu"], t:"1391-01-01", tur:"son", b:"Yıldırım Bayezid geri kalanını ilhak etti" }
@@ -496,7 +496,7 @@ window.DEVLETLER = [
     { kimlik:"m-023582", odak_yer:["Eflani"], t:"1291-01-01", tur:"kurulus", b:"Şemseddin Yaman Candar'a İlhanlı hükümdarı Geyhatu tarafından Eflani iktâ edildi" },
     { kimlik:"m-023699", odak_yer:["Kastamonu","Çankırı"], t:"1309-01-01", tur:"toprak-kazanc", b:"Süleyman Bey, Çobanoğulları'nı yenerek Kastamonu-Çankırı'ya hâkim oldu" },
     { kimlik:"m-024151", odak_yer:["Eflani"], t:"1385-01-01", tur:"hukumdar", b:"İsfendiyar Bey tahta çıktı (hanedan bundan sonra İsfendiyaroğulları olarak da anılır)" },
-    { kimlik:"m-024507", odak_yer:["Kastamonu","Sinop"], t:"1440-01-01", tur:"bolunme", b:"İsfendiyar Bey'in ölümüyle beylik Kastamonu ve Sinop kolları arasında bölündü" },
+    { kimlik:"m-024507", odak_yer:["Kastamonu","Sinop"], t:"1440-01-01", tur:"bolunme", b:"İsfendiyar Bey'in ölümüyle yerine oğlu İbrâhim Bey geçti", ic_not:"Düzeltme 9 Aralık 2026: 'beylik Kastamonu ve Sinop kolları arasında bölündü' kaldırıldı (1440'ta İsfendiyar ölünce yerine oğlu İbrâhim geçti; bölünme Murad dönemi, 1385 öncesi, Kastamonu: Süleyman / Sinop: Kötürüm Bayezid); dayanak: islamansiklopedisi.org.tr/candarogullari; LAB denetimi: DOĞRU. Not: tur 'bolunme' değiştirilmedi" },
     { kimlik:"m-024628", odak_yer:["Kastamonu","Sinop"], t:"1461-01-01", tur:"son", b:"Fatih, Sinop ve Kastamonu'yu ilhak etti" }
   ]
 },
@@ -507,7 +507,7 @@ window.DEVLETLER = [
   kaynak:"dulkadirogullari",
   kronoloji:[
     { kimlik:"m-023841", odak_yer:["Elbistan"], t:"1337-01-01", tur:"kurulus", b:"Zeyneddin Karaca Bey tarafından kuruldu" },
-    { kimlik:"m-024746", odak_yer:["Elbistan"], t:"1479-01-01", tur:"hukumdar", b:"Alâüddevle Bozkurt Bey tahta çıktı, Memlûk-Osmanlı arasında dengeleyici siyaset izledi" },
+    { kimlik:"m-024746", odak_yer:["Elbistan"], t:"1479-01-01", tur:"hukumdar", b:"Alâüddevle Bozkurt Bey tahta çıktı, Memlûk-Osmanlı arasında dengeleyici siyaset izledi", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 1479 (İ. Solak, dergipark.org.tr/tr/download/article-file/1722374: 1479; PDF metin teyidi); TDV dulkadirogullari: Alâüddevle Bey 1480'de Şahbudak'ı yenip tahta çıktı. Teyit eşit değil: TDV esas, tek bağımsız kaynakla yıl değişmez; tarih değiştirilmedi. LAB denetimi: DOĞRU (kısmen)" },
     { kimlik:"m-024910", odak_yer:["Elbistan"], t:"1507-01-01", tur:"savas", b:"Şah İsmâil'in Safevî ordusu Elbistan'ı yağmaladı" },
     { kimlik:"m-024971", odak_yer:["Elbistan"], t:"1515-06-13", tur:"savas", ic_not_gun:"ÇELİŞKİ-1113 BEYLİKLER: TDV «Dulkadiroğulları» 13 Haziran 1515 (Ördekli, Göksun-Andırın) verir; olaylar_ek5 ve künye tabi zaten 13 Haziran; atlasın künye/kronoloji günü 12 Haziran'dı → TDV günü. Turnadağ adı TDV'de geçmez.", b:"Turnadağ Savaşı'nda Yavuz'a yenildi" },
     { kimlik:"m-025039", odak_yer:["Elbistan"], t:"1522-01-01", tur:"son", b:"Kanunî tarafından kesin ilhak edildi" }
@@ -526,7 +526,7 @@ window.DEVLETLER = [
     { kimlik:"m-024412", odak_yer:["Tarsus","Adana"], t:"1419-01-01", tur:"savas", b:"Şam valisinin komutasındaki Memlûk kuvvetleri İbrahim ve Karamanoğlu Mustafa'yı yenip Adana ve Tarsus'u geri aldı (822/1419).", kaynak:"TDV İslâm Ansiklopedisi, «Ramazanoğulları» https://islamansiklopedisi.org.tr/ramazanogullari — «İbrâhim Bey’le Karamanoğlu Mustafa Bey’i bozguna uğratıp Adana ile Tarsus’u ele geçirdiler (822/1419)» ; https://kureansiklopedi.com/tr/detay/ramazanogullari (TDV Vakfı, Ramazanoğulları)" },
     { kimlik:"m-024785", odak_yer:["İstanbul","Adana"], t:"1485-01-01", tur:"toprak-kayip", b:"Osmanlı kuvvetleri Adana'yı aldı; Ömer Bey yenilip esir edilerek İstanbul'a gönderildi.", kaynak:"https://islamansiklopedisi.org.tr/ramazanogullari ; https://kureansiklopedi.com/tr/detay/ramazanogullari" },
     { kimlik:"m-024980", odak_yer:["Adana"], t:"1516-08-24", tur:"hukumdar", b:"Mercidâbık zaferinden sonra Ramazanoğulları beyliği Yavuz Sultan Selim tarafından Mahmud Bey'e verildi (25 Receb 922).", kaynak:"TDV İslâm Ansiklopedisi, «Ramazanoğulları» https://islamansiklopedisi.org.tr/ramazanogullari — «Mercidâbık zaferini (25 Receb 922 / 24 Ağustos 1516) müteakip yapılan tevcihler esnasında Mahmud Bey’e» ; https://kureansiklopedi.com/tr/detay/ramazanogullari (TDV Vakfı, Ramazanoğulları)" },
-    { kimlik:"m-024988", odak_yer:["Adana"], t:"1517-01-22", tur:"antlasma", b:"Yavuz'un Mısır seferi sonrası Osmanlı tâbiliğine geçti" },
+    { kimlik:"m-024988", odak_yer:["Adana"], t:"1517-01-22", tur:"antlasma", b:"Yavuz'un Mısır seferi sonrası Osmanlı tâbiliğine geçti", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 1517-01-22 (Ridâniye günü; Mahmud Bey orada öldü); TDV ramazanogullari: Mercidâbık (24 Ağustos 1516) sonrası tevcihlerle tâbilik 1516; Ç.Ü. SBE Dergisi 2012 (dergipark.org.tr/tr/download/article-file/50794): 1516'da Osmanlı egemenliği. Gün TDV'de yok; tarih değiştirilmedi. LAB denetimi: DOĞRU (kısmen)" },
     { kimlik:"m-024989", odak_yer:["Adana"], t:"1517-01-22", tur:"savas", b:"Mahmud Bey Ridâniye Savaşı'nda öldü, yerine Kubâd Bey geçti (28 Zilhicce 922).", kaynak:"TDV İslâm Ansiklopedisi, «Ramazanoğulları» https://islamansiklopedisi.org.tr/ramazanogullari — «Ridâniye’de yapılan savaşta (28 Zilhicce 922 / 22 Ocak 1517) [...] hayatını kaybetti» ; https://kureansiklopedi.com/tr/detay/ramazanogullari (TDV Vakfı, Ramazanoğulları)" },
     { kimlik:"m-025490", odak_yer:["Adana"], t:"1608-01-01", tur:"son", b:"Doğrudan Osmanlı eyaletine dönüştürüldü" }
   ]
@@ -537,7 +537,7 @@ window.DEVLETLER = [
   kaynak:"karesiogullari",
   kronoloji:[
     { kimlik:"m-023627", odak_yer:["Balıkesir"], t:"1297-01-01", tur:"kurulus", b:"Karesi Bey tarafından kuruldu" },
-    { kimlik:"m-023796", odak_yer:["Balıkesir"], t:"1330-01-01", tur:"hukumdar", b:"Demirhan Bey tahta çıktı" },
+    { kimlik:"m-023796", odak_yer:["Balıkesir"], t:"1330-01-01", tur:"hukumdar", b:"Demirhan Bey tahta çıktı", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 1330; TDV karesiogullari: Andronikos 1328'de Biga'ya gelip Demirhan Bey'le saldırmazlık anlaşması yaptı, yani 1328'de Demirhan zaten bey. Tahta çıkış yılı bulunamadı; tarih değiştirilmedi. LAB denetimi: DOĞRU (kısmen)" },
     { kimlik:"m-023836", odak_yer:["Balıkesir"], t:"1336-01-01", tur:"toprak-kayip", b:"Yahşi Bey, Orhan Gazi'nin safına geçerek beyliğin doğu kesimini Osmanlı'ya bıraktı", kaynak:"ÇELİŞKİ-1113 BEYLİKLER: 1336 TDV «Karesioğulları»da YOK (Yahşi Bey 1334'te donanmayla Edirne/Trakya akını; ilhak 746/1345 veya hemen sonrası); H. Kayhan, Çanakkale Araştırmaları Türk Yıllığı 15/22 (2017) s.53-62 Orhan'a geçiş yılı vermez. Kaynaksız yıl [yalnız yıl yer tutucusu]; Zachariadou/Belleten 80 OKUNMADI." },
     { kimlik:"m-023908", odak_yer:["Balıkesir"], t:"1345-01-01", tur:"son", b:"Orhan Bey tarafından ilhak edildi — Osmanlı'nın ilk beylik ilhakı" }
   ]
@@ -551,13 +551,13 @@ window.DEVLETLER = [
   kaynak:"akkoyunlular",
   kronoloji:[
     { kimlik:"m-023861", t:"1340-01-01", tur:"kurulus", b:"Tur Ali Bey tarafından Diyarbekir bölgesinde kuruldu" },
-    { kimlik:"m-024095", t:"1378-01-01", tur:"hukumdar", b:"Kara Yülük Osman Bey (Tur Ali Bey'in soyundan) tahta çıktı, devleti bölgesel güç hâline getirdi" },
-    { kimlik:"m-024581", odak_yer:["Tebriz"], t:"1453-01-01", tur:"hukumdar", b:"Uzun Hasan Akkoyunlu tahtına çıktı" },
+    { kimlik:"m-024095", t:"1378-01-01", tur:"hukumdar", b:"Kara Yülük Osman Bey (Tur Ali Bey'in soyundan) tahta çıktı, devleti bölgesel güç hâline getirdi", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 1378; TDV akkoyunlular: Kutlu Bey zamanı 1362-1388, Osman Bey Kutlu Bey'in oğlu, yükselişi 1398-1402; 1378'de Kara Yülük tahta çıkmadı. Doğru yıl bulunamadı; tarih değiştirilmedi. LAB denetimi: DOĞRU" },
+    { kimlik:"m-024581", odak_yer:["Tebriz"], t:"1453-01-01", tur:"hukumdar", b:"Uzun Hasan Akkoyunlu tahtına çıktı", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 1453 (TDV cihan-sah: 1453'te tahta geçti); TDV uzun-hasan: saltanat 1452-1478, Âmid'i Ramazan 856 / Eylül 1452'de aldı; Belleten (belleten.gov.tr/tam-metin-pdf/1146/tur): 1452'de beyliğin başına geçti. TDV kendi içinde çelişik; tek kaynakla yıl değişmedi. LAB denetimi: DOĞRU (kısmen)" },
     { kimlik:"m-024611", t:"1458-01-01", tur:"ittifak", b:"Trabzon Rum İmparatoru'nun kızıyla evlenerek Trabzon ile ittifak kurdu" },
     { kimlik:"m-024648", t:"1464-01-01", tur:"ittifak", b:"Venedik ile Osmanlı'ya karşı ittifak kurdu" },
     { kimlik:"m-024713", t:"1473-08-11", tur:"savas", b:"Otlukbeli'de Fatih'e yenildi" },
     { kimlik:"m-024741", t:"1478-01-06", tur:"hukumdar", b:"Uzun Hasan öldü" },
-    { kimlik:"m-024762", odak_yer:["Tebriz"], t:"1481-01-01", tur:"antlasma", b:"Yakub Bey, Hasan Padişah Kanunnâmesi ile idareyi yeniden düzenledi" },
+    { kimlik:"m-024762", odak_yer:["Tebriz"], t:"1481-01-01", tur:"antlasma", b:"Yakub Bey, Hasan Padişah Kanunnâmesi ile idareyi yeniden düzenledi", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 1481 (Yakub Bey); TDV akkoyunlular: Hasan Padişah Kanunları'nı Uzun Hasan Bey 1478'de ölümüne kadar vücuda getirdi (Yâkub Bey 1481 dayanağı bulunamadı). Kesin yıl TDV'de yok; tarih ve metin değiştirilmedi. LAB denetimi: DOĞRU" },
     { kimlik:"m-024872", t:"1501-01-01", tur:"toprak-kayip", b:"Şah İsmâil (Safevî) Tebriz'i alarak hânedanın merkezî iktidarına son verdi; Elvend Diyarbekir'de hüküm sürmeyi sürdürdü" },
     { kimlik:"m-024899", t:"1505-01-01", tur:"hukumdar", b:"Elvend Âmid'de (Diyarbekir) öldü" },
     { kimlik:"m-024962", t:"1514-01-01", tur:"son", b:"Murad'ın ölümüyle hânedan tamamen sona erdi" }
@@ -583,8 +583,8 @@ window.DEVLETLER = [
   kaynak:"karakoyunlular",
   kronoloji:[
     { kimlik:"m-023962", t:"1351-01-01", tur:"kurulus", b:"Bayram Hoca tarafından Van-Erciş bölgesinde kuruldu" },
-    { kimlik:"m-024113", t:"1380-01-01", tur:"hukumdar", b:"Kara Mehmed tahta çıktı, Tebriz'i alarak devleti güçlendirdi" },
-    { kimlik:"m-024276", t:"1400-01-01", tur:"antlasma", b:"Timur'a yenilip tâbi oldu" },
+    { kimlik:"m-024113", t:"1380-01-01", tur:"hukumdar", b:"Kara Mehmed tahta çıktı (Tebriz'i 790/1388'de alarak devleti güçlendirdi)", ic_not:"Düzeltme 9 Aralık 2026: Tebriz'in alınışı 790/1388 (tahta çıkış 1380); dayanak: TDV karakoyunlular (denetim/KUNYE-KAYNAK-1209/parti1-A.tsv); LAB denetimi: DOĞRU" },
+    { kimlik:"m-024276", t:"1400-01-01", tur:"antlasma", b:"Memlûk sığınma isteğini kabul etmeyince Osmanlı ülkesine sığındı (802/1400)", ic_not:"Düzeltme 9 Aralık 2026: 'Timur'a yenilip tâbi oldu'→Memlûk sığınmayı kabul etmeyince Osmanlı'ya sığınma (kaynakta Timur'a tâbi olma yok); dayanak: islamansiklopedisi.org.tr/karakoyunlular; LAB denetimi: DOĞRU" },
     { kimlik:"m-024612", odak_yer:["Herat"], t:"1458-01-01", tur:"toprak-kazanc", b:"Timurlu iç kargaşasından yararlanıp Herat'ı kısa süreliğine aldı" },
     { kimlik:"m-024686", t:"1469-04-01", tur:"toprak-kayip", b:"Akkoyunlu'ya yenildi; son hükümdar Hasan Ali öldürüldü", kaynak:"TDV: karakoyunlular / uzun-hasan: Şevval 873 (Nisan 1469) — AY hassasiyeti" },
     { kimlik:"m-024688", t:"1469-12-19", tur:"son", b:"Bağdat'taki son Karakoyunlu kolu da düştü; hanedan sona erdi", kaynak:"TDV: karakoyunlular: 14 Cemâziyelâhir 874 / 19 Aralık 1469 (KRONO-DOGU-ISLAM-0929)" }
@@ -768,7 +768,7 @@ window.DEVLETLER = [
     { kimlik:"m-023662", t:"1301-01-14", tur:"bolunme", b:"III. András'ın ölümüyle Árpád hanedanı sona erdi, seçimli krallık dönemi başladı" },
     { kimlik:"m-024172", t:"1387-03-31", tur:"hukumdar", b:"Luxemburglu Zsigmond (Sigismund) tahta çıktı" },
     { kimlik:"m-024250", t:"1396-09-25", tur:"savas", b:"Niğbolu Haçlı Seferi'ne öncülük etti" },
-    { kimlik:"m-024522", odak_yer:["Niş"], t:"1443-11-01", tur:"savas", b:"Hunyadi'nin Osmanlı'ya yenilgisi — İzladi" },
+    { kimlik:"m-024522", odak_yer:["Niş"], t:"1443-11-01", tur:"savas", b:"Osmanlı kuvvetlerinin Hunyadi karşısında bozguna uğradığı İzladi Derbendi muharebesi", ic_not:"Düzeltme 9 Aralık 2026: 'Hunyadi'nin Osmanlı'ya yenilgisi'→Osmanlı kuvvetleri İzladi Derbendi'nde bozguna uğradı, haçlılar geçti; dayanak: islamansiklopedisi.org.tr/izladi; islamansiklopedisi.org.tr/macaristan (1443-1444 kışı). Ay (Kasım) doğrulanmadı; tarih değiştirilmedi. LAB denetimi: DOĞRU (kısmen)" },
     { kimlik:"m-024604", t:"1456-07-22", tur:"savas", b:"Belgrad'ı savunarak II. Mehmed'i geri püskürttü" },
     { kimlik:"m-024614", t:"1458-01-24", tur:"hukumdar", b:"Hunyadi Mátyás (Corvinus) tahta çıktı, altın çağ başladı" },
     { kimlik:"m-024814", t:"1490-04-06", tur:"hukumdar", b:"Mátyás'ın ölümüyle Jagiellon hanedanı tahta geçti, merkezi otorite zayıfladı" },
@@ -785,7 +785,7 @@ window.DEVLETLER = [
   harita:"macaristan",
   kaynak:"macaristan",
   kronoloji:[
-    { kimlik:"m-025073", odak_yer:["Bratislava"], t:"1526-12-17", tur:"hukumdar", b:"I. Ferdinand, Habsburg hanedanından ilk Macar kralı olarak seçildi (rakip kral Szapolyai János ile çekişme sürdü)" },
+    { kimlik:"m-025073", odak_yer:["Bratislava"], t:"1526-12-17", tur:"hukumdar", b:"I. Ferdinand, Habsburg hanedanından ilk Macar kralı olarak seçildi (rakip kral Szapolyai János ile çekişme sürdü)", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 17 Aralık 1526; Deutsche Biographie (deutsche-biographie.de/gnd118532502.html, ADB+NDB): 16 Aralık 1526 seçim. Tek yayıncı; 17 Aralık için de bağımsız teyit yok; gün değiştirilmedi. LAB denetimi: DOĞRU (kısmen)" },
     { kimlik:"m-025177", odak_yer:["Erdel"], t:"1541-08-29", tur:"bolunme", b:"Budin'in Osmanlı'ya düşmesiyle ülke üçe bölündü: Kraliyet Macaristanı, Osmanlı Budin Eyaleti, Erdel Prensliği" },
     { kimlik:"m-025911", odak_yer:["Bratislava"], t:"1686-09-02", tur:"toprak-kazanc", b:"Kutsal İttifak ordusu Budin'i geri aldı" },
     { kimlik:"m-025968", odak_yer:["Temeşvar"], t:"1699-01-26", tur:"antlasma", b:"Karlofça Antlaşması ile Osmanlı, Macaristan'dan (Temeşvar hariç) kesin olarak çekildi" },
@@ -836,16 +836,16 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-025324", t:"1569-07-01", tur:"kurulus", b:"Lublin Birliği ile Polonya-Litvanya birleşti" },
     { kimlik:"m-025351", t:"1573-05-16", tur:"hukumdar", b:"Henrician Articles kabul edildi, ilk seçimli kral Valois Henri tahta çıktı" },
-    { kimlik:"m-025545", odak_yer:["Hotin"], t:"1620-09-01", tur:"savas", b:"Osmanlı ile Hotin/Ţuţora savaşları başladı" },
+    { kimlik:"m-025545", odak_yer:["Hotin"], t:"1620-09-01", tur:"savas", b:"Osmanlı ile Hotin/Ţuţora savaşları başladı", ic_not:"Düzeltme 9 Aralık 2026: [yalnız yıl teyitli; gün teyitsiz] — Larousse (larousse.fr/encyclopedie/divers/Pologne_histoire/187063): 1620-1621; 09-01 günü kaynakta yok; TDV hotin: antlaşma 9 Ekim 1621; LAB denetimi: DOĞRU" },
     { kimlik:"m-025752", t:"1655-07-21", tur:"isgal", b:"İsveç istilası (\"Tûfan\"/Potop) ülkeyi harabeye çevirdi", ic_not_b:"eski t: 1655-07-01 — KAYNAKSIZ (KRONO-AKADEMIK-1006 §1 #1)", kaynak:"Muzeum Historii Polski, kalendarium \"Początek potopu szwedzkiego\" (muzhp.pl): \"21 lipca 1655 r. na ziemie Rzeczypospolitej wkroczyła z Pomorza Szczecińskiego armia szwedzka\" — cümle İsveç ordusunun Rzeczpospolita topraklarına GİRİŞİNİ tarihliyor" },
     { kimlik:"m-025843", t:"1672-10-18", tur:"toprak-kayip", b:"Bucaş Antlaşması — Podolya Osmanlı'ya geçti" },
     { kimlik:"m-025896", t:"1683-09-12", tur:"ittifak", b:"Jan Sobieski, II. Viyana kuşatmasını kırdı" },
     { kimlik:"m-025970", t:"1699-01-26", tur:"antlasma", b:"Karlofça — Podolya geri alındı" },
-    { kimlik:"m-026327", t:"1764-09-07", tur:"hukumdar", b:"Stanisław August Poniatowski son kral seçildi" },
+    { kimlik:"m-026327", t:"1764-09-07", tur:"hukumdar", b:"Stanisław August Poniatowski son kral seçildi", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 7 Eylül 1764 (Polski Słownik Biograficzny, ipsb.nina.gov.pl: Dn. 7 IX elekcja); TDV polonya: 7 Ekim 1764. Atlas günü bağımsız kaynakla destekli, kaldı; TDV farkı beyan. LAB denetimi: DOĞRU (hayır: atlas kalır)" },
     { kimlik:"m-026385", t:"1772-08-05", tur:"toprak-kayip", b:"Birinci Paylaşım — Rusya, Prusya ve Avusturya toprak aldı" },
     { kimlik:"m-026535", t:"1791-05-03", tur:"antlasma", b:"3 Mayıs Anayasası ilan edildi — Avrupa'nın ilk yazılı anayasası" },
     { kimlik:"m-026558", t:"1793-01-23", ic_not_takvim:"TAKVİM-1015 (Emre #10: atlas günleri Gregoryen; gün DEĞİŞMEDİ, iptal edilen 1e8b2db53'ün hedefiydi): Jülyen 1793-01-12 (II. Paylaşım; Jülyen günü ÇEVİRİYLE: Gregoryen − 11, Jülyen gün veren birincil kaynak okunamadı) = Gregoryen 1793-01-23", tur:"toprak-kayip", b:"İkinci Paylaşım ile ülke küçüldü" },
-    { kimlik:"m-026602", t:"1795-10-24", tur:"son", b:"Üçüncü Paylaşım ile devlet ortadan kalktı" }
+    { kimlik:"m-026602", t:"1795-10-24", tur:"son", b:"Üçüncü Paylaşım ile devlet ortadan kalktı", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 24 Ekim 1795 (GHI germanhistorydocs.org: themselves on October 24, 1795); TDV polonya: tamamen paylaşılarak ortadan kaldırıldı (3 Mart 1795); kral 25 Kasım 1795'te feragat etti. Atlas günü kaldı. LAB denetimi: DOĞRU (hayır: atlas kalır)" }
   ]
 },
 { id:"cenova", ad:"Cenova Cumhuriyeti", tur:"cumhuriyet", bolge:"italya",
@@ -856,9 +856,9 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-022285", odak_yer:["Cenova"], t:"1099-01-01", tur:"kurulus", b:"Konsüllük yönetimiyle özerk deniz cumhuriyeti hâline geldi" },
     { kimlik:"m-023334", odak_yer:["Cenova"], t:"1261-03-13", tur:"antlasma", b:"Nymphaeum Antlaşması ile Bizans'tan Karadeniz'de ticaret ayrıcalığı aldı — Kırım kolonizasyonunun önünü açtı" },
-    { kimlik:"m-023913", odak_yer:["Kefe"], t:"1346-01-01", tur:"toprak-kazanc", b:"Kefe kolonisi kuruldu (Kırım kıyısı)" },
+    { kimlik:"m-023913", odak_yer:["Kefe"], t:"1346-01-01", tur:"toprak-kazanc", b:"Kefe kolonisi kuruldu (Kırım kıyısı)", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 1346; TDV kefe: Cenevizliler Kefe'ye 1266 civarı geldi; Treccani (caffa, Enciclopedia Italiana): poco dopo il 1266, 1289-1290'da koloni örgütlü. Kesin kuruluş yılı yok; tarih değiştirilmedi. LAB denetimi: DOĞRU (kısmen)" },
     { kimlik:"m-024118", odak_yer:["Venedik"], t:"1380-06-24", tur:"savas", b:"Chioggia Savaşı'nda Venedik'e yenildi, deniz üstünlüğü Venedik'e geçti" },
-    { kimlik:"m-024597", odak_yer:["Sakız"], t:"1455-01-01", tur:"toprak-kazanc", b:"Sakız Adası Maona şirketi idaresine geçti" },
+    { kimlik:"m-024597", odak_yer:["Sakız"], t:"1455-01-01", tur:"toprak-kazanc", b:"Sakız Adası Maona şirketi idaresine geçti", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 1455 (dayanak bulunamadı); TDV sakiz-adasi: 1346'da Cenovalı Simone Vignosi (Maona idaresi 1346'da başladı, 1566'da bitti); Treccani Dizionario di Storia (maona): conquista di Chio, 1347. 1346/1347 ayrımı doğrulanmadı; tarih değiştirilmedi. LAB denetimi: DOĞRU" },
     { kimlik:"m-024618", odak_yer:["Amasra"], t:"1459-06-20", tur:"toprak-kayip", b:"Amasra kolonisi Osmanlı'ya düştü", kaynak:"TDV mehmed-ii (İnalcık): '863’te (1459) Amasra’yı' ve Semendire'den sonra aynı yazda; gün Semendire'nin düşüşünden (TDV semendire, 20 Haziran 1459) alt sınırdır; TDV ceneviz/bartin 1461 der, TDV iç çelişkisi KUTU-H1-1015'te beyanlı" },
     { kimlik:"m-024723", odak_yer:["Kefe"], t:"1475-06-06", tur:"toprak-kayip", b:"Kefe, Osmanlı'ya düştü", kaynak:"TDV «Gedik Ahmed Paşa»: 6 Haziran 1475 (ÇELİŞKİ-1113 hizalama)" },
     { kimlik:"m-025089", odak_yer:["Cenova"], t:"1528-09-12", tur:"antlasma", b:"Andrea Doria, Fransız nüfuzunu kırıp aristokratik cumhuriyet anayasasını kurdu" },
@@ -872,12 +872,12 @@ window.DEVLETLER = [
   kaynak:"napoli (TDV, 1480/1861) + standart akademik kaynak (1282/1734/1806/1815, TDV'de yok)",
   ic_not:"P4-KUME2-1113 (D4d): 14 yerleşimin napoli dönemi 1281-01-01'den başlıyordu (künye f=1282-03-30'dan ~1,2 yıl önce) → 1281-01-01→1282-03-30 `sicilya-kralligi` (ardıl künye; Anjou'lu I. Carlo'nun ana kara + ada krallığı, künye t=1282-03-30), napoli 1282-03-30'dan. Kaynak: Treccani Enciclopedia Italiana «Vespri siciliani» + TDV napoli.",
   kronoloji:[
-    { kimlik:"m-023532", odak_yer:["Palermo","Napoli"], t:"1282-03-30", tur:"kurulus", b:"Palermo'da patlak veren Sicilya Akşam Duası isyanı eski Sicilya Krallığı'nı ikiye böldü: ada Aragon hanedanına geçti, anakaradaki Napoli merkezli topraklar Anjou hanedanında kaldı" },
-    { kimlik:"m-024759", odak_yer:["Otranto"], t:"1480-08-11", tur:"isgal", b:"Otranto, Osmanlı çıkarmasıyla kısa süreliğine işgal edildi (1481'de geri alındı)" },
-    { kimlik:"m-026153", odak_yer:["Napoli"], t:"1734-05-25", tur:"kurulus", b:"İspanyol Bourbon prensi Carlos, Bitonto Muharebesi'nde Avusturya kuvvetlerini yenip Napoli'yi ele geçirdi; bağımsız Bourbon krallığı olarak yeniden kuruldu (ertesi yıl resmen taç giydi)" },
+    { kimlik:"m-023532", odak_yer:["Palermo","Napoli"], t:"1282-03-30", tur:"kurulus", b:"Palermo'da patlak veren Sicilya Akşam Duası isyanı eski Sicilya Krallığı'nı ikiye böldü: ada Aragon hanedanına geçti, anakaradaki Napoli merkezli topraklar Anjou hanedanında kaldı", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 30 Mart 1282 (Treccani Dizionario Biografico, Carlo I d'Angiò: lunedì di Pasqua, 30 marzo 1282); Treccani Enciclopedia Italiana (vespro-siciliano): 31 Mart 1282. Aynı yayıncı; atlas günü kaldı. LAB denetimi: DOĞRU" },
+    { kimlik:"m-024759", odak_yer:["Otranto"], t:"1480-08-11", tur:"isgal", b:"Otranto, Osmanlı çıkarmasıyla kısa süreliğine işgal edildi (1481'de geri alındı)", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 11 Ağustos 1480 (TDV mehmed-ii: 4 Cemâziyelâhir / 11 Ağustos); Treccani Enciclopedia Italiana (otranto): 8 Ağustos 1480. TDV esas, gün değişmedi. LAB denetimi: DOĞRU" },
+    { kimlik:"m-026153", odak_yer:["Napoli"], t:"1734-05-25", tur:"kurulus", b:"İspanyol Bourbon prensi Carlos, Bitonto Muharebesi'nde Avusturya kuvvetlerini yenip Napoli'yi ele geçirdi; bağımsız Bourbon krallığı olarak yeniden kuruldu (ertesi yıl resmen taç giydi)", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 25 Mayıs 1734 (Treccani Borbone: 25 maggio 1734); Treccani Dizionario Biografico, Carlo di Borbone: 24 Mayıs, Bitonto. Aynı yayıncı; atlas günü kaldı. LAB denetimi: DOĞRU" },
     { kimlik:"m-026832", odak_yer:["Napoli"], t:"1806-03-30", tur:"isgal", b:"Napolyon'un ordusu krallığı işgal etti, Bourbon hanedanını Sicilya'ya sürüp ağabeyi Joseph Bonaparte'ı (sonra Joachim Murat'ı) tahta oturttu; krallık Fransız vasal devletine dönüştü" },
     { kimlik:"m-027020", odak_yer:["Napoli"], t:"1815-05-20", tur:"son", b:"Napolyoncu kral Joachim Murat, Avusturya'ya karşı savaşı kaybetti; Napolyoncu Napoli Krallığı sona erdi, Bourbon hanedanı tahta döndü" },
-    { kimlik:"m-027741", odak_yer:["Napoli"], t:"1861-02-13", tur:"son", b:"İtalya Krallığı'na katıldı" }
+    { kimlik:"m-027741", odak_yer:["Napoli"], t:"1861-02-13", tur:"son", b:"Gaeta teslim oldu; Bourbon krallığının son direnişi sona erdi (İtalya Krallığı Mart 1861'de kuruldu)", ic_not:"Düzeltme 9 Aralık 2026: 'İtalya Krallığı'na katıldı'→Gaeta teslimi (13 Şubat 1861; plebisit 21 Ekim 1860 ile Sardinya'ya ilhak, İtalya Krallığı Mart 1861); dayanak: Treccani DBI Francesco II di Borbone (capitolazione, 13 febbr. 1861), Treccani Regno di Napoli; LAB denetimi: DOĞRU" }
   ]
 },
 { id:"papalik", ad:"Papalık Devleti", tur:"devlet", bolge:"italya",
@@ -1202,11 +1202,11 @@ window.DEVLETLER = [
   ozet:"Haçlı şövalye tarikatının Ege üssü; Kanunî'nin kuşatmasıyla adayı terk edip 1530'da Malta'ya yerleşti, Napolyon'un 1798'de adayı işgaliyle tarikat topraksız kaldı. 1522-1530 arası tarikat topraksızdı, haritada karşılığı yok.",
   kaynak:"rodos",
   kronoloji:[
-    { kimlik:"m-023708", t:"1310-08-15", tur:"kurulus", b:"St. Jean Şövalyeleri Rodos'u ele geçirdi" },
+    { kimlik:"m-023708", t:"1310-08-15", tur:"kurulus", b:"St. Jean Şövalyeleri Rodos'u ele geçirdi", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 15 Ağustos 1310; TDV rodos: 1309; Treccani (rodi): muhtemelen 1308; Catholic Encyclopedia: Rodos Şövalyeleri 1309-1522. 15 Ağustos için dayanak bulunamadı; tarih değiştirilmedi. LAB denetimi: DOĞRU (hayır: yıl farkı beyan)" },
     { kimlik:"m-024758", t:"1480-05-23", tur:"savas", b:"Fatih'in kuşatması püskürtüldü" },
-    { kimlik:"m-025043", t:"1522-12-25", tur:"toprak-kayip", b:"Kanunî'nin kuşatması sonrası ada teslim edildi; tarikat 1530'a dek topraksız kaldı" },
+    { kimlik:"m-025043", t:"1522-12-25", tur:"toprak-kayip", b:"Kanunî'nin kuşatması sonrası ada teslim edildi; tarikat 1530'a dek topraksız kaldı", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 25 Aralık 1522; TDV rodos: 1 Safer 929 (20 Aralık 1522) fetih; Treccani (rodi): 24 Aralık'ta şehre girildi, Şövalyeler 1-2 Ocak 1523'te ayrıldı. 25 Aralık için dayanak bulunamadı; gün değiştirilmedi (ikinci kaynak gerek). LAB denetimi: DOĞRU (kısmen)" },
     { kimlik:"m-025105", t:"1530-03-24", tur:"bolunme", b:"V. Karl'ın bağışıyla Malta'ya yerleşti (Malta Şövalyeleri olarak devam)" },
-    { kimlik:"m-025299", t:"1565-05-18", tur:"savas", b:"Büyük Malta Kuşatması'nda Osmanlı ordusunu püskürttü" },
+    { kimlik:"m-025299", t:"1565-05-18", tur:"savas", b:"Büyük Malta Kuşatması'nda Osmanlı ordusunu püskürttü", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 18 Mayıs 1565; TDV malta: 18 Şevval (19 Mayıs) Cuma donanma Malta önüne geldi; Treccani (malta): kuşatma 25 Mayıs-7 Eylül 1565. Takvim/olay farkı; gün değiştirilmedi. LAB denetimi: DOĞRU (kısmen)" },
     { kimlik:"m-025344", t:"1571-10-07", tur:"savas", b:"İnebahtı Deniz Savaşı'na Kutsal İttifak donanmasında katıldı" },
     { kimlik:"m-026644", t:"1798-06-12", tur:"son", b:"Napolyon'un Mısır seferi yolunda adayı işgaliyle tarikat topraksız kaldı, egemen devlet olarak sona erdi" }
   ]
@@ -1472,8 +1472,8 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-026806", odak_yer:["Kahire"], t:"1805-07-03", tur:"kurulus", b:"Kavalalı Mehmed Ali, Bâbıâli tarafından Mısır valiliğine getirildi (oldubittinin tanınması)" },
     { kimlik:"m-026925", odak_yer:["Kahire"], t:"1811-01-01", tur:"savas", b:"Vehhâbî seferleri başladı", ic_not_b:"eski b: Vehhâbî seferleri başladı (bkz. [[suud-birinci]])" },
-    { kimlik:"m-027277", odak_yer:["Kahire"], t:"1831-10-31", tur:"savas", b:"Birinci Mısır Krizi — Suriye'nin işgali (bkz. seri: misir)" },
-    { kimlik:"m-027430", odak_yer:["Londra"], t:"1841-06-01", tur:"antlasma", b:"Londra çözümü — Mısır'da irsî valilik tanındı, Suriye/Hicaz iade edildi" },
+    { kimlik:"m-027277", odak_yer:["Kahire"], t:"1831-10-31", tur:"savas", b:"Birinci Mısır Krizi — Suriye'nin işgali (bkz. seri: misir)", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 31 Ekim 1831; TDV kavalali-mehmed-ali-pasa: İbrâhim Paşa ordusunu Suriye'ye gönderdi (2 Kasım 1831); Treccani (ibrahim-pascia): novembre 1831-aprile 1833. 31 Ekim için dayanak bulunamadı; gün değiştirilmedi. LAB denetimi: DOĞRU (kısmen)" },
+    { kimlik:"m-027430", odak_yer:["Londra"], t:"1841-06-01", tur:"antlasma", b:"Londra çözümü — Mısır'da irsî valilik tanındı, Suriye/Hicaz iade edildi", ic_not:"Beyan 9 Aralık 2026: atlas 1 Haziran 1841 = fermanın İstanbul'da yayımlanışı (FRUS 1879, history.state.gov/historicaldocuments/frus1879/d518); fermanın tarihi 24 Mayıs 1841 (TDV kavalali-mehmed-ali-pasa); Londra Sözleşmesi 15 Temmuz 1840. LAB denetimi: DOĞRU" },
     { kimlik:"m-028876", odak_yer:["Kahire"], t:"1914-11-05", tur:"savas", b:"İngiltere Osmanlı'ya savaş ilan etti, Kıbrıs'ı ilhak etti (Mısır'daki nominal Osmanlı bağı henüz bitmedi)" },
     { kimlik:"m-028884", odak_yer:["Kahire"], t:"1914-12-18", tur:"son", b:"İngiltere Mısır'ı resmen himayesine aldı, Hidivlik yerine sultanlık ilan edildi — nominal Osmanlı bağı sona erdi" }
   ]
@@ -2188,7 +2188,7 @@ window.DEVLETLER = [
   ozet:"İlhanlı valiliğinden doğan, Orta Anadolu'yu Sivas-Kayseri ekseninde yöneten beylik; Kadı Burhâneddin'in iktidarı ele geçirmesiyle sona erdi. (kaynak: TDV, madde: eretnaogullari)",
   kaynak:"eretnaogullari",
   kronoloji:[
-    { kimlik:"m-023824", odak_yer:["Sivas"], t:"1335-01-01", tur:"kurulus", b:"Alâeddin Eretna, İlhanlı valiliğinden bağımsızlaştı" },
+    { kimlik:"m-023824", odak_yer:["Sivas"], t:"1335-01-01", tur:"kurulus", b:"Alâeddin Eretna, İlhanlı valiliği altında beyliğin temelini attı (bağımsızlık 1341)", ic_not:"Düzeltme 9 Aralık 2026: 'bağımsızlaştı'→'beyliğin temelini attı'; 1335'te vekil olarak temel, 1340'ta hutbe kesildi, bağımsızlık ilanı ertesi yıl (1341); dayanak: islamansiklopedisi.org.tr/eretnaogullari; LAB denetimi: DOĞRU. Tarih değiştirilmedi" },
     { kimlik:"m-023970", odak_yer:["Sivas"], t:"1352-01-01", tur:"hukumdar", b:"Gıyâseddin Mehmed Bey tahta çıktı" },
     { kimlik:"m-024042", odak_yer:["Sivas"], t:"1365-01-01", tur:"hukumdar", b:"Alâeddin Ali Bey tahta çıktı" },
     { kimlik:"m-024126", odak_yer:["Sivas"], t:"1381-01-01", tur:"son", b:"Vezir Kadı Burhâneddin iktidarı ele geçirdi, beylik sona erdi" }
@@ -2755,8 +2755,8 @@ window.DEVLETLER = [
     { kimlik:"m-025259", odak_yer:["Moskova"], t:"1557-01-01", tur:"bolunme", b:"Osmanlı yanlısı Yûsuf Mirza ile Moskova yanlısı İsmâil Mirza arasındaki çekişme konfederasyonu ikiye böldü" },
     { kimlik:"m-025266", odak_yer:["Uralsk (Yayık)"], t:"1558-01-01", tur:"bolunme", b:"Kadı Mirza'nın grubu Volga'yı geçip Küçük Nogay Ordası'nı kurdu, Büyük Nogay bozkırda kaldı" },
     { kimlik:"m-025319", odak_yer:["Uralsk (Yayık)"], t:"1569-01-01", tur:"savas", ic_not_ham_b:"Osmanlı'nın Astarhan seferine etki etti ama askerî destek vermedi (bkz. [[astarhan]], [[rusya]])", b:"Osmanlı'nın Astarhan seferine etki etti ama askerî destek vermedi" },
-    { kimlik:"m-025400", odak_yer:["Moskova","Saratov","Samara"], t:"1586-01-01", tur:"toprak-kayip", b:"Moskova'nın Samara, Tsaritsın ve Saratov kalelerini kurmasıyla akınları sınırlandı" },
-    { kimlik:"m-026465", odak_yer:["Kuban"], t:"1783-01-01", tur:"son", b:"Suvorov'un Kuban'daki yenilgisiyle Büyük Nogay'ın bağımsızlığı fiilen sona erdi" }
+    { kimlik:"m-025400", odak_yer:["Moskova","Saratov","Samara"], t:"1586-01-01", tur:"toprak-kayip", b:"Moskova'nın Samara (1586), Tsaritsın (1589) ve Saratov (1590) kalelerini kurmasıyla akınları sınırlandı", ic_not:"Düzeltme 9 Aralık 2026: kale yılları ayrıldı (Samara 1586, Tsaritsın 1589, Saratov 1590); dayanak: islamansiklopedisi.org.tr/nogaylar; LAB denetimi: DOĞRU. Tarih 1586 (ilk kale) olarak kaldı" },
+    { kimlik:"m-026465", odak_yer:["Kuban"], t:"1783-01-01", tur:"son", b:"Nogayların Suvorov karşısındaki yenilgisiyle Büyük Nogay'ın bağımsızlığı fiilen sona erdi", ic_not:"Düzeltme 9 Aralık 2026: 'Suvorov'un Kuban'daki yenilgisi'→'Nogayların Suvorov karşısındaki yenilgisi' (1783'te Suvorov ve Leontyev kuvvetleri Nogayları ağır yenilgiye uğrattı); dayanak: islamansiklopedisi.org.tr/nogaylar; LAB denetimi: DOĞRU (kısmen)" }
   ]
 },
 // VERİ DEVLET (7 Ağustos 2026) — `yerlesimler_ek17.js`nin işaretlediği kalem
@@ -2835,7 +2835,7 @@ window.DEVLETLER = [
   kaynak:"lahsa",
   kronoloji:[
     { kimlik:"m-025823", odak_yer:["Lahsa"], t:"1670-01-01", tur:"kurulus", b:"Berrâk b. Guraybir, Lahsa'nın merkezi Hufuf'u ele geçirip Osmanlı idaresine son verdi" },
-    { kimlik:"m-025927", odak_yer:["Katîf"], t:"1691-01-01", tur:"toprak-kazanc", b:"Berrâk'ın oğlu Muhammed, Necid'e akınlarını sürdürdü" },
+    { kimlik:"m-025927", odak_yer:["Katîf"], t:"1691-01-01", tur:"toprak-kazanc", b:"Berrâk'ın oğlu Muhammed, ölümüne (1691) kadar Necid'e akınlarını sürdürdü", ic_not:"Düzeltme 9 Aralık 2026: 1691 ölüm yılıdır; Berrâk'ın ölümünden (1680) sonra Muhammed ölümüne kadar sefer düzenledi; dayanak: islamansiklopedisi.org.tr/halid-beni-halid; LAB denetimi: DOĞRU (kısmen). Tarih değiştirilmedi" },
     { kimlik:"m-026192", odak_yer:["Dir'iye"], t:"1744-01-01", tur:"savas", b:"Muhammed b. Abdülvehhâb'ın Dir'iye'ye sığınmasıyla Suûdîlerle husumet başladı", ic_not_b:"eski b: Muhammed b. Abdülvehhâb'ın Dir'iye'ye sığınmasıyla Suûdîlerle husumet başladı (bkz. [[suud-birinci]])" },
     { kimlik:"m-026247", odak_yer:["Katîf"], t:"1752-01-01", tur:"bolunme", b:"Süleyman el-Hamîdî tahttan indirildi, iç çekişmeler başladı" },
     { kimlik:"m-026577", odak_yer:["Lahsa"], t:"1795-01-01", tur:"toprak-kayip", b:"Abdülazîz b. Suûd, Lahsa'yı ele geçirip emirliği ilk kez tasfiye etti" },
@@ -5385,10 +5385,10 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-024853", odak_yer:["Buhara"], t:"1500-01-01", tur:"kurulus", b:"Şeybânî Han, Mâverâünnehir'i alarak hanlığı kurdu" },
     { kimlik:"m-025444", odak_yer:["Buhara"], t:"1599-01-01", tur:"bolunme", b:"Şeybânî hanedanı sona erdi, yerine Canoğulları (Astrahanlılar) geçti" },
-    { kimlik:"m-026480", odak_yer:["Buhara"], t:"1785-01-01", tur:"bolunme", b:"Mangıt hanedanı iktidarı ele geçirip emirlik unvanını kullandı" },
+    { kimlik:"m-026480", odak_yer:["Buhara"], t:"1785-01-01", tur:"bolunme", b:"Mangıt hanedanı iktidarı ele geçirip emirlik unvanını kullandı", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 1785; TDV buhara: Mangıt Atalık Muhammed Rahîm Nâdir Şah'ın ölümünden (1747) sonra han ilân edildi (iktidar 1747 sonrası); 1785'te han unvanı yerine emîr lakabı alındı. İktidar ile unvan ayrı olay; tarih değiştirilmedi. LAB denetimi: DOĞRU (kısmen)" },
     { kimlik:"m-027906", odak_yer:["Buhara"], t:"1868-01-01", tur:"antlasma", b:"Rusya'ya yenilip himaye altına girdi, toprak kaybetti" },
     { kimlik:"m-029222", odak_yer:["Buhara"], t:"1920-09-02", tur:"savas", b:"Kızıl Ordu Buhara şehrine girdi; emir Doğu Buhara'ya (Düşenbe) çekildi" },
-    { kimlik:"m-029230", odak_yer:["Buhara"], t:"1920-10-06", tur:"bolunme", b:"Hanlık resmen ilga edildi; batıda Buhara Halk Sovyet Cumhuriyeti kuruldu" },
+    { kimlik:"m-029230", odak_yer:["Buhara"], t:"1920-10-06", tur:"bolunme", b:"Emirlik resmen ilga edildi; batıda Buhara Halk Sovyet Cumhuriyeti kuruldu", ic_not:"Düzeltme 9 Aralık 2026: 'Hanlık'→'Emirlik'; çelişki: atlas 6 Ekim 1920 (Belleten 85/302, dergipark.org.tr/tr/download/article-file/1706957: 1. Genel Buhara Halk Vekilleri Kurultayı günü); TDV tacikistan: BHSC 8 Ekim 1920 (IJAR 10/19 de 8 Ekim). Gün değiştirilmedi (hakemlik gerekir). LAB denetimi: DOĞRU" },
     { kimlik:"m-029267", odak_yer:["Buhara"], t:"1921-02-21", tur:"son", b:"Kızıl Ordu Düşenbe'yi aldı; emir doğuya, oradan Afganistan'a geçti" }
   ]
 },
