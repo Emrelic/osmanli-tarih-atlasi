@@ -159,6 +159,12 @@ TEMAS = 0.02
 # `DOLGU_KANONIK=0` YALNIZ eşitlik sınavı içindir: kanonik adım kapalıyken yeni kod, eski kodla
 # sadeleştirme öncesinde BİT DÜZEYİNDE aynı geometriyi vermelidir (komşuluk daraltmasının kanıtı).
 KANONIK = os.environ.get("DOLGU_KANONIK", "1") != "0"
+# DOLGU-GOVDE-KIRP-1209 (Emre, post-it #207: "iki bölgenin katmanının üstüste binmesi… buna sebep olan kodu
+# düzeltelim, böyle bir durum yaşanmamalı"): dolgu parçası SADE_TOL ile sadeleştirilince kenarı komşu (ya da
+# kendi) A gövdesinin içine ≤ ~1 km taşıyordu; yarı saydam boyada iki katman üst üste koyu şerit verir
+# (ölçüldü, Mac koşusu 0001-01-01: Şam 6,7 · Hama 8,6 · Beyrut 3,1 km² roma-imp gövde × roma-imp bosluk).
+# Sadeleştirmeden SONRA parça yerel A gövdelerinden yeniden kesilir. `DOLGU_GOVDE_KIRP=0` eski davranış.
+GOVDE_KIRP = os.environ.get("DOLGU_GOVDE_KIRP", "1") != "0"
 SURTUNME = os.environ.get("MOTOR_DOLGU_SURTUNME", "1") != "0"
 DELIK_KURALI = os.environ.get("MOTOR_DOLGU_DELIK", "1") != "0"
 _CTX = {"izgara": None, "duvar": None, "engel": None, "kara_hazir": None, "kara": None}
@@ -277,7 +283,8 @@ _DEVLET_ADLAR = ("_yut", "_oz", "_km_derece", "_derece", "_km2", "_parcalar", "_
                  "_paylas_surtunme", "_paylas", "_koridor_kirp", "_cins", "_delikler",
                  "_engel_kuresel_oz", "_engel_yerel_oz", "_ctx_oz", "_yerel_baglam", "_yol_devlet",
                  "_devlet_hesap", "_delik_talebi", "_kesit_coz", "kesit_dolgu",
-                 "_poli", "_agiz", "_delik_birlesim", "_govde_sade", "_en_yakin_govde", "_paylas_hucre",
+                 "_poli", "_agiz", "_delik_birlesim", "_govde_sade", "_sinir_agac",
+                 "_en_yakin_govde", "_paylas_hucre_tek", "_paylas_hucre",
                  "_cakisma_denetle")
 _KAYNAK_PARCA = {}
 
@@ -305,7 +312,7 @@ _TALEP_KAYNAK = _kaynak_ozeti(os.path.abspath(__file__), _TALEP_ADLAR)
 _DEVLET_KAYNAK = _kaynak_ozeti(os.path.abspath(__file__), _DEVLET_ADLAR)
 _ONB_TUZ = json.dumps({
     "surum": KURAL_SURUM, "kaynak": _DEVLET_KAYNAK, "talep_kaynak": _TALEP_KAYNAK,
-    "kural": _KURAL, "kanonik": KANONIK,
+    "kural": _KURAL, "kanonik": KANONIK, "govde_kirp": GOVDE_KIRP,
 }, sort_keys=True, ensure_ascii=False)
 _ONB_YOL =os.path.join(os.environ.get("MOTOR_ONBELLEK_DIZIN")
                         or os.path.join(KOK, "_motor_onbellek"),
@@ -314,21 +321,26 @@ _ONB_ACIK = os.environ.get("MOTOR_ONBELLEK_KAPALI") != "1"
 _ONB = _mob.Onbellek(_ONB_YOL, _ONB_TUZ, acik=_ONB_ACIK)
 # `_ONB_TALEP` (kapanış katmanının KENDİ tuzu) ve `_ONB_MIRAS` aşağıda, `_talep`ten sonra kurulur.
 
-_OZ_ONB = {}
+from collections import OrderedDict as _OD0
+_OZ_ONB = _OD0()
+_OZ_TAVAN = int(os.environ.get("DOLGU_OZ_ONB", "50000"))
 
 
 def _oz(g):
-    """Geometrinin içerik özeti (WKB sha256) — `uret_petek._onb_oz` ile aynı
-    desen: nesne sözlükte CANLI tutulur ki `id()` yeniden kullanılıp YANLIŞ
-    özet dönmesin."""
+    """Geometrinin içerik özeti (WKB sha256) — LRU tavanlı (`_OZ_TAVAN`): nesne önbellekteyken
+    CANLI tutulur ki `id()` yeniden kullanılıp yanlış özet dönmesin; tavan aşılınca en eski düşer."""
     k = id(g)
     v = _OZ_ONB.get(k)
-    if v is None or v[0] is not g:
-        ham = (b"BOS" if g is None or g.is_empty
-               else shapely.to_wkb(g, output_dimension=2))
-        v = (g, _hlo.sha256(ham).hexdigest())
-        _OZ_ONB[k] = v
-    return v[1]
+    if v is not None and v[0] is g:
+        _OZ_ONB.move_to_end(k)
+        return v[1]
+    ham = (b"BOS" if g is None or g.is_empty
+           else shapely.to_wkb(g, output_dimension=2))
+    d = _hlo.sha256(ham).hexdigest()
+    _OZ_ONB[k] = (g, d)
+    if len(_OZ_ONB) > _OZ_TAVAN:
+        _OZ_ONB.popitem(last=False)
+    return d
 
 
 def _km_derece(lat):
@@ -749,19 +761,35 @@ def _cins(parca, govde, a_tampon, dis_sinir=None):
     lat = parca.centroid.y
     if agiz_uz * _km_derece(lat) < 1.0:        # 1 km'den kısa ağız = yok sayılır
         try:
-            once = len(_parcalar(govde))
-            sonra = len(_parcalar(_temiz(unary_union([govde, parca]))))
+            # Yalnız parçaya değen gövde bileşenleri sınanır — tüm kıtayı birleştirmenin
+            # matematiksel eşdeğeri (değmeyen bileşen sayısı değişmez), 100-500x hızlı.
+            _pb = parca.bounds
+            degen = [q for q in _parcalar(govde)
+                     if not (q.bounds[2] < _pb[0] or q.bounds[0] > _pb[2]
+                             or q.bounds[3] < _pb[1] or q.bounds[1] > _pb[3])
+                     and q.intersects(parca)]
+            if len(degen) >= 2:
+                sonra = len(_parcalar(_temiz(unary_union(degen + [parca]))))
+                if sonra < len(degen):
+                    return "enklav-bag"
         except Exception:
-            once = sonra = 0
-        if once and sonra < once:
-            return "enklav-bag"
+            pass
         return "bosluk"
     # Derinlik: parçanın ağızdan en uzak noktası.
+    # DOLGU-CINS-KANONIK-1209 / DOLGU-CINS-DERIN-1210: derinlik = parçanın ağızdan EN UZAK noktası. Eskiden yalnız
+    # halka üstünde 25 örnek noktasına bakılıyordu ve örnekler halkanın BAŞLANGIÇ köşesinden sayılıyordu ⇒ aynı
+    # parça, farklı köşe sırasıyla farklı derinlik veriyordu (ölçüldü 10.12: sibir-hanligi 1568, 11.125 km², ağız
+    # 1,8416°: derinlik 1,7876 → bosluk / 1,8527 → koridor; peru 1867, 7.852 km², ağız 0,9554°: 0,9629 / 0,9272;
+    # Batı Roma 0433/0455 7,4 bin km²). Şimdi: kanonik halkada 25 örnek + halkanın BÜTÜN köşeleri + temsil noktası;
+    # sonuç köşe sırasından bağımsızdır ve eski ölçümün her hâlinden ≥'dir (alttan sınır sıkılaşır).
     try:
-        derin = max(agiz.distance(Polygon(parca.exterior).representative_point()),
-                    max((agiz.distance(parca.exterior.interpolate(
-                        i / 24.0, normalized=True)) for i in range(25)),
-                        default=0.0))
+        import numpy as _np
+        _dh = shapely.normalize(Polygon(parca.exterior)).exterior
+        _nok = [_dh.interpolate(i / 24.0, normalized=True) for i in range(25)]
+        _nok.append(Polygon(parca.exterior).representative_point())
+        _kose = shapely.points(shapely.get_coordinates(_dh))
+        derin = max(float(_np.max(shapely.distance(agiz, _kose))) if len(_kose) else 0.0,
+                    max(agiz.distance(q) for q in _nok))
     except Exception:
         derin = 0.0
     if derin > agiz_uz:
@@ -837,14 +865,68 @@ def _engel_kuresel_oz(en):
 
 
 def _poli(g):
-    """Yalnız poligon parçaları (kesişimden kalan çizgi/nokta artığı atılır); boşsa boş Polygon."""
+    """Yalnız poligon parçaları (kesişimden kalan çizgi/nokta artığı, ≤ `_YUZ_TOL` kıymık
+    poligon/delik halkaları ve sıfır-alanlı kılcal dikenler atılır); boşsa boş Polygon.
+
+    KÖK NEDEN (9 Aralık 2026, GEOS 3.13.1 OverlayNG):
+      ① `ham.difference(B)` ve `G.intersection(c)` alanı ~1e-17…1e-12 derece² olan doğrusal/dejenere
+        kıymık üçgenler bırakıyordu; bunlar bir sonraki `intersection`da karşı tarafın bütün bir
+        poligonunu hayalet olarak üretiyordu (afgan-durrani × kacar 3.143 km², badajoz × sevilla
+        1.633 km², tikal × yaxchilan 94,8 km²).
+      ② `tp.difference(c)` bazen ana poligona bitişik `~1e-15` kalınlığında ama `0,1–0,8°` uzunluğunda
+        sıfır-alanlı kılcal dikenler bırakıyordu (`is_valid=True`); bunlar `_agiz` uzunluğunu ve
+        `simplify` ankrajını bozuyordu (bati-roma, antandroy, kanem-tubu).
+    Çözüm: ≤ `_YUZ_TOL` kıymıklar ayıklanır; `set_precision(p, 1e-10)` yalnızca çevre uzunluğu
+    `> 1e-4°` (~11 m) düşerken alanı korunuyor (`≤ max(1e-8, çevre·1e-9)`) ve poligon bölünmüyorsa
+    uygulanır ⇒ dikensiz poligonların tek bir koordinatına bile dokunulmaz."""
     if g is None or g.is_empty:
         return Polygon()
     g = _temiz(g)
-    if g.geom_type in ("Polygon", "MultiPolygon"):
-        return g
-    ps = [p for x in getattr(g, "geoms", [g]) for p in _parcalar(x)] if g.geom_type == "GeometryCollection" \
-        else _parcalar(g)
+    if g.is_empty:
+        return Polygon()
+    tol = _YUZ_TOL
+
+    def _tek_temiz(p):
+        if p.area <= tol:
+            return None
+        if p.interiors:
+            icler = [r for r in p.interiors if Polygon(r).area > tol]
+            if len(icler) != len(p.interiors):
+                p = _temiz(Polygon(p.exterior, icler))
+                if p.is_empty or p.area <= tol:
+                    return None
+        return p
+
+    def _diken_at(p):
+        try:
+            q = _temiz(shapely.set_precision(p, 1e-10))
+            if q.is_empty:
+                return p
+            if q.geom_type == "Polygon":
+                q2 = _tek_temiz(q)
+            else:
+                qps = [x for x in (_parcalar(q) if q.geom_type != "GeometryCollection"
+                                   else [y for z in q.geoms for y in _parcalar(z)])
+                       if x.area > tol]
+                q2 = _tek_temiz(qps[0]) if len(qps) == 1 else None
+            if (q2 is not None
+                and (p.length - q2.length) > 1e-4
+                and abs(p.area - q2.area) <= max(1e-8, p.length * 1e-9)):
+                return q2
+        except Exception:
+            pass
+        return p
+
+    if g.geom_type == "Polygon":
+        p = _tek_temiz(g)
+        return Polygon() if p is None else _diken_at(p)
+    ham_ps = ([p for x in getattr(g, "geoms", [g]) for p in _parcalar(x)]
+              if g.geom_type == "GeometryCollection" else _parcalar(g))
+    ps = []
+    for p in ham_ps:
+        p = _tek_temiz(p)
+        if p is not None:
+            ps.append(_diken_at(p))
     if not ps:
         return Polygon()
     return ps[0] if len(ps) == 1 else MultiPolygon(ps)
@@ -976,13 +1058,15 @@ _CIFT_G = {}                    # (özet_i, özet_j) → gövde_j bölge_i'ye TE
 _CIFT_T = {}                    # (özet_a, özet_b) sıralı → ham_a ∩ ham_b ≠ ∅ mi
 # BELLEK-TEKIL-1130: çift ezberlerinin tavanı ortamdan ayarlanır (iki sözlük × 3 M girdi ≈ 0,5-1 GB/işçi
 # [HESAP: girdi başına ~100-160 B]; kusur tablosu satır 31'in aday kaynağı). Yalnız hız; sonucu etkilemez.
-_CIFT_TAVAN = int(os.environ.get("DOLGU_CIFT_ONB", "3000000"))
+_CIFT_TAVAN = int(os.environ.get("DOLGU_CIFT_ONB", "400000"))
 
 
 def _yol_devlet(govdeler, ham, rapor, kara_oz, r_km, g_agac, g_liste):
     """Her devletin dolgu parçalarını AYRI AYRI ve önbellekli üretir."""
     n = len(govdeler)
-    ham_var = [i for i in range(n) if not ham[i].is_empty]
+    ham_var = [i for i in range(n)
+               if not ham[i].is_empty
+               or (DELIK_KURALI and _delik_birlesim(govdeler[i][1]) is not None)]
     if not ham_var:
         return [], []              # (eski kod `[]` döndürüyordu ⇒ çağıranın ikili açılımı ValueError verirdi)
 
@@ -1221,32 +1305,59 @@ def _devlet_hesap(i, kim, g, ham, govdeler, kb, kt, g_liste, rapor, g_agac=None)
          duvarı aştı; sadeleştirme 0,01° parçayı hattın öte yakasına taşırıyordu)."""
     t = ham[i]
     eng_liste = []
-    # B_i — ham talebin kutusuna değen gövdelerin birleşimi.
-    B = Polygon()
-    if kb:
-        try:
-            B = _temiz(unary_union([g_liste[j] for j in kb]))
-        except Exception:
-            B = Polygon()
-    if not B.is_empty:
-        # 🔴 ENKLAV KURALI: başka devletin A toprağına denk gelen kısım
-        #    DOLGU OLMAZ; köprü kurulmaz, "incelenecek" diye raporlanır.
-        engel = _temiz(t.intersection(B))
-        if not engel.is_empty and _km2(engel) >= ESIK_KM2:
-            eng_liste.append((kim, round(_km2(engel), 1)))
-        t = _temiz(t.difference(B))
+    # B_i — ham talebin her bileşenine YALNIZ ona değen komşu gövdeler çıkarılır (kıta boyu
+    # tek `unary_union(B)` + tüm kıta `difference` yerine bileşen ölçeğinde, matematiksel eşdeğer).
+    if kb and not t.is_empty:
+        _kb_gs = [g_liste[j] for j in kb]
+        _kb_agac = STRtree(_kb_gs)
+        _t_kalan, _eng_parca = [], []
+        for _hp in _parcalar(t):
+            try:
+                _hx = _kb_agac.query(_hp, predicate="intersects")
+            except Exception:
+                _hx = list(range(len(_kb_gs)))
+            if len(_hx) == 0:
+                _t_kalan.append(_hp)
+                continue
+            try:
+                _bl = _kb_gs[int(_hx[0])] if len(_hx) == 1 else _temiz(unary_union([_kb_gs[int(q)] for q in _hx]))
+                _e = _temiz(_hp.intersection(_bl))
+                if not _e.is_empty:
+                    _eng_parca.append(_e)
+                _d = _temiz(_hp.difference(_bl))
+                if not _d.is_empty:
+                    _t_kalan.append(_d)
+            except Exception:
+                _yut("devlet:B_fark (bileşen aynen kaldı)")
+                _t_kalan.append(_hp)
+        if _eng_parca:
+            _eng_km2 = sum(_km2(e) for e in _eng_parca)
+            if _eng_km2 >= ESIK_KM2:
+                eng_liste.append((kim, round(_eng_km2, 1)))
+        t = _poli(unary_union(_t_kalan)) if _t_kalan else Polygon()
     # MOTOR-YAMA-5GUN-B-1118 (karar 8): devlet içi delik BOYUTTAN BAĞIMSIZ kapanır. Kapanış (`_talep`)
     # yalnız ≤2r (≈403 km) boşluğu kapatır; gövdenin kendi iç halkası (delik) ondan büyükse açık
     # kalırdı. Şart: delikte başka devlet gövdesi (B) ve sahnede kabile/devletsiz yerleşim YOK.
     def _engel_govde(h, haric):
         """`h`ye değen öteki gövdelerin birleşimi (`haric` dışında) — delik talebinin engeli."""
         if g_agac is None:
-            return B if haric == i else Polygon()
+            return _temiz(unary_union([g_liste[j] for j in kb])) if (haric == i and kb) else Polygon()
         ix = [int(q) for q in g_agac.query(h, predicate="intersects") if int(q) != haric]
         return _temiz(unary_union([g_liste[q] for q in ix])) if ix else Polygon()
 
+    # _ADAY_DELIK kesit başına (hem kendi i hem aday j için ortak ezber)
+    if _ADAY_DELIK.get("agac") is not g_agac:
+        _ADAY_DELIK.clear()
+        _ADAY_DELIK["agac"] = g_agac
     if DELIK_KURALI:
-        _dl = _delik_talebi(g, lambda h: _engel_govde(h, i), sayac=True)
+        _dl = _ADAY_DELIK.get(i) if g_agac is not None else None
+        if _dl is None:
+            _dl = _delik_talebi(g, lambda h: _engel_govde(h, i), sayac=True)
+            if g_agac is not None:
+                _ADAY_DELIK[i] = _dl
+        elif not _dl.is_empty:
+            SAYAC["delik_n"] += 1
+            SAYAC["delik_km2"] += _km2(_dl)
         if not _dl.is_empty:
             t = _temiz(unary_union([t, _dl])) if not t.is_empty else _dl
     # ① KENDİ DUVARIM — bölmeden ÖNCE (sonra kesilseydi kazandığım hücre boş kalırdı)
@@ -1269,11 +1380,7 @@ def _devlet_hesap(i, kim, g, ham, govdeler, kb, kt, g_liste, rapor, g_agac=None)
     # ── ② ADAY TALEPLERİ · ③ YÜZLER ───────────────────────────────────
     _sn = time.time()
     iddia = []
-    # DOLGU-HIZ-1202 (HAVVA cProfile, 240 kesit: +90 sn) — adayın delik talebi yalnız gj'ye, kesidin gövde
-    # ağacına ve _CTX'e bağlıdır (hesaplayan i'ye DEĞİL) ⇒ kesit başına aday indeksiyle bir kez hesaplanır.
-    if _ADAY_DELIK.get("agac") is not g_agac:
-        _ADAY_DELIK.clear()
-        _ADAY_DELIK["agac"] = g_agac
+    # DOLGU-HIZ-1202 — adayın delik talebi kesit başına bir kez hesaplanır (yukarıda başlatıldı).
     for j in kt:
         kj, gj = govdeler[j]
         c = ham[j]
@@ -1292,52 +1399,89 @@ def _devlet_hesap(i, kim, g, ham, govdeler, kb, kt, g_liste, rapor, g_agac=None)
         try:
             if dvj is not None and not dvj.is_empty and not c.is_empty and c.intersects(dvj):
                 c = _poli(c.difference(dvj))
+            else:
+                c = _poli(c)
             if c.is_empty or not c.intersects(t):
                 continue
         except Exception:
             _yut("paylasim:aday_talep (aday atlandı)")
             continue
         iddia.append((j, c))
-    # DOLGU-HIZ-1202 (HAVVA cProfile: +268 sn, kesişim 6.312 → 22.323 çağrı) — c adayın BÜTÜN talebidir
-    # (büyük komşuda kıta boyu); yüzler t'nin içindedir ⇒ c, t'nin kutusunun (pay _KIRP_PAY) dışında
-    # yüzlere değemez. clip_by_rect kutu içindeki köşeleri olduğu gibi bırakır. Kırpma bozulursa c kalır.
-    # ⚠️ KAPALI (02.12 HAVVA sınavı, 400 kesit × 4 işçi): çıktı DEĞİŞTİ — 1.685 anahtardan 3'ü, 5,39 km²
-    # (vizigot/bosluk 0476–0480: 5,37 km²). Sebep bilinmiyor (geçersiz c'de clip_by_rect şüpheli) ⇒
-    # bit bit eşit bir kırpma bulunana kadar `DOLGU_ADAY_KIRP=1` ile yalnız deneme için açılır.
-    if iddia and _KIRP_ACIK:
-        _tx0, _ty0, _tx1, _ty1 = t.bounds
-        _kr = []
+    # BİLEŞEN ÖLÇEĞİNDE YÜZ BÖLME (9 Aralık 2026):
+    # ① ESIK_KM2 altındaki (200 km², emniyet paylı 195 km²) `t` bileşenleri ve bölünmüş alt yüzler
+    #    çıktı eşiğinden (satır 1393: `_km2(p) < ESIK_KM2`) ASLA geçemez ⇒ yüz bölme ve `_paylas_hucre`
+    #    bu binlerce küçük kırıntı için HİÇ çağrılmaz (Rusya'da 4.475 → ~90 çağrı, 10x+ hız).
+    # ② Her `t` bileşeni yalnız kendisine değen aday poligon bileşenleriyle bölünür (kırpma YOK).
+    # ③ `_dis_ince`/`_dis_sade` (ağız dış sınırı) tüm kıta `t` için değil YALNIZ bölünen bileşenin
+    #    kendi dış sınırı için kurulur (Rusya'da 2,85 sn + 1,62 sn → <0,05 sn).
+    _esik_on = max(0.0, ESIK_KM2 * 0.85)
+    _t_buyuk = [tp for tp in _parcalar(t) if _km2(tp) >= _esik_on]
+    yuz = []        # [(G, S, ana_tp_veya_None)] — ana_tp yalnız bölünmüş bileşenlerde dolu
+    if not _t_buyuk:
+        pass
+    elif not iddia:
+        yuz = [(tp, (), None) for tp in _t_buyuk]
+    else:
+        _c_parca = []
         for j, c in iddia:
-            try:
-                ck = _poli(shapely.clip_by_rect(c, _tx0 - _KIRP_PAY, _ty0 - _KIRP_PAY,
-                                                _tx1 + _KIRP_PAY, _ty1 + _KIRP_PAY))
-                _kr.append((j, c if ck.is_empty else ck))
-            except Exception:
-                _kr.append((j, c))
-        iddia = _kr
-    yuz = [(t, ())]
-    for j, c in iddia:
-        yeni = []
-        for G, S in yuz:
-            try:
-                if not G.intersects(c):
-                    yeni.append((G, S))
+            _cps = _parcalar(c)
+            if _cps:
+                _c_parca.append((j, _cps, STRtree(_cps)))
+        for _tp in _t_buyuk:
+            _yerel_id = []
+            for j, _cps, _cag in _c_parca:
+                _ixc = _cag.query(_tp, predicate="intersects")
+                if len(_ixc) == 0:
                     continue
-                ic, dis = _poli(G.intersection(c)), _poli(G.difference(c))
-            except Exception:
-                _yut("paylasim:yuz (aday bu yüzde atlandı)")
-                yeni.append((G, S))
+                _cl = _cps[int(_ixc[0])] if len(_ixc) == 1 else MultiPolygon([_cps[int(q)] for q in _ixc])
+                _yerel_id.append((j, _cl))
+            if not _yerel_id:
+                yuz.append((_tp, (), None))
                 continue
-            if not ic.is_empty and ic.area > _YUZ_TOL:
-                yeni.append((ic, S + (j,)))
-            if not dis.is_empty and dis.area > _YUZ_TOL:
-                yeni.append((dis, S))
-        yuz = yeni
+            _py = [(_tp, ())]
+            _bolundu = False
+            for j, _cl in _yerel_id:
+                yeni = []
+                for G, S in _py:
+                    try:
+                        if not G.intersects(_cl):
+                            yeni.append((G, S))
+                            continue
+                        ic, dis = _poli(G.intersection(_cl)), _poli(G.difference(_cl))
+                        # GEOS hayalet sigortası (Claude 003 §4A özdeşliği): G = (G∩c) ⊔ (G\c)
+                        # alan korunumu; bozulursa (hayalet taşma/kayıp) grid_size=1e-9 ile onarılır.
+                        _tol_g = 1e-8 + 1e-10 * G.area
+                        if abs(G.area - ic.area - dis.area) > _tol_g:
+                            _ic2 = _poli(shapely.intersection(G, _cl, grid_size=1e-9))
+                            _dis2 = _poli(shapely.difference(G, _cl, grid_size=1e-9))
+                            if abs(G.area - _ic2.area - _dis2.area) < abs(G.area - ic.area - dis.area):
+                                _r0 = _AKTIF.get("rapor")
+                                if _r0 is not None:
+                                    _r0["hayalet_n"] = _r0.get("hayalet_n", 0) + 1
+                                    _r0["hayalet_km2"] = _r0.get("hayalet_km2", 0.0) + abs(_km2(ic) - _km2(_ic2))
+                                ic, dis = _ic2, _dis2
+                            if abs(G.area - ic.area - dis.area) > _tol_g:
+                                # Sessiz kalmaz: onarım tutmadıysa yutulan hata sayılır (kesit önbelleğe yazılmaz).
+                                _yut("paylasim:yuz_hayalet (onarılamadı)")
+                    except Exception:
+                        _yut("paylasim:yuz (aday bu yüzde atlandı)")
+                        yeni.append((G, S))
+                        continue
+                    if not ic.is_empty and ic.area > _YUZ_TOL:
+                        _bolundu = True
+                        if _km2(ic) >= _esik_on:
+                            yeni.append((ic, S + (j,)))
+                    if not dis.is_empty and dis.area > _YUZ_TOL and _km2(dis) >= _esik_on:
+                        yeni.append((dis, S))
+                _py = yeni
+            _ana = _tp if _bolundu else None
+            for G, S in _py:
+                yuz.append((G, S, _ana))
     # ── ④ BÖLME ──────────────────────────────────────────────────────
     atamalar = []
-    for G, S in yuz:
+    for G, S, _ana in yuz:
         if not S:
-            atamalar.append((G, None))
+            atamalar.append((G, None, _ana))
             continue
         rapor["cekismeli_km2"] += _km2(G)
         try:
@@ -1347,48 +1491,79 @@ def _devlet_hesap(i, kim, g, ham, govdeler, kb, kt, g_liste, rapor, g_agac=None)
             continue
         par = pay.get(i)
         if par is not None and not par.is_empty:
-            atamalar.append((par, "paylasim"))
+            atamalar.append((par, "paylasim", None))
     rapor["sn_cekisme"] += time.time() - _sn
-    _dis_ince = _dis_sade = None
-    if any(S for _G, S in yuz):
-        try:
-            _ts = t.boundary
-            _dis_ince = _ts.buffer(1e-7)                 # ham parça için (cins)
-            _dis_sade = _ts.buffer(1.5 * SADE_TOL)       # sadeleştirilmiş parça için (koridor kırpma)
-        except Exception:
-            _yut("cins:dis_sinir (eski ağız tanımı)")
-            _dis_ince = _dis_sade = None
+    _dis_onb = {}
+
+    def _dis_sinirlar(ana_tp):
+        if ana_tp is None:
+            return None, None
+        _k = id(ana_tp)
+        _v = _dis_onb.get(_k)
+        if _v is None:
+            try:
+                _ts = ana_tp.boundary
+                _v = (_ts.buffer(1e-7), _ts.buffer(1.5 * SADE_TOL))
+            except Exception:
+                _yut("cins:dis_sinir (eski ağız tanımı)")
+                _v = (None, None)
+            _dis_onb[_k] = _v
+        return _v
 
     # ── CİNS ──────────────────────────────────────────────────────────
     _sn = time.time()
-    yerel = [g_liste[j] for j in kb]
-    yerel_agac = STRtree(yerel) if yerel else None
-    yakin_onb = {}
+    # Parça ölçeğinde yerel tampon (9 Aralık 2026): `_agiz(p, a_tampon)` yalnız `p.boundary`nin
+    # TEMAS (0,02°) çevresini okur. Tüm kıtayı (Rusya/SSCB/Kanada) her parça için tamponlamak yerine
+    # yalnız `p`nin kutusu ± 2,5·TEMAS içine düşen A gövde kesimleri kırpılıp tamponlanır — aynı ağız,
+    # 50–200x hızlı.
+    _yerel_parcalar = _parcalar(g) + [pp for j in kb for pp in _parcalar(g_liste[j])]
+    _yerel_agac = STRtree(_yerel_parcalar) if _yerel_parcalar else None
+
+    def yakin_ham(p):
+        """`p`nin kutusu ± 2,5·TEMAS içindeki A gövde kesimlerinin (kendi gövdesi dahil) birleşimi, tamponsuz."""
+        if _yerel_agac is None:
+            return Polygon()
+        px0, py0, px1, py1 = p.bounds
+        pay = 2.5 * TEMAS
+        kutu = box(px0 - pay, py0 - pay, px1 + pay, py1 + pay)
+        try:
+            ix = _yerel_agac.query(kutu, predicate="intersects")
+        except Exception:
+            ix = list(range(len(_yerel_parcalar)))
+        if len(ix) == 0:
+            return Polygon()
+        par = []
+        for q in ix:
+            gp = _yerel_parcalar[int(q)]
+            try:
+                ck = gp.intersection(kutu)
+                if not ck.is_empty:
+                    par.append(ck)
+            except Exception:
+                par.append(gp)
+        if not par:
+            return Polygon()
+        try:
+            return unary_union(par)
+        except Exception:
+            return g.intersection(kutu)
 
     def yakin(p):
-        """`p`nin kutusuna değen komşu gövdeler + kendi gövdesi, tamponlu.
-        `_yakin`ın küresel ağaçla verdiği cevabın AYNISI: `p ⊆ ham_i`
-        olduğu için o cevabın her öğesi zaten `kb`dedir."""
-        ix = ()
-        if yerel_agac is not None:
-            try:
-                ix = tuple(sorted(int(q) for q in yerel_agac.query(p)))
-            except Exception:
-                ix = tuple(range(len(yerel)))
-        v = yakin_onb.get(ix)
-        if v is None:
-            try:
-                v = _temiz(unary_union([yerel[q] for q in ix] + [g]).buffer(TEMAS))
-            except Exception:
-                v = _temiz(g.buffer(TEMAS))
-            yakin_onb[ix] = v
-        return v
+        """`p`nin sınırına TEMAS içinde değebilecek A gövdelerinin yerel tamponu."""
+        u = yakin_ham(p)
+        if u.is_empty:
+            return Polygon()
+        try:
+            return _temiz(u.buffer(TEMAS))
+        except Exception:
+            return _temiz(g.buffer(TEMAS))
 
     ps = []
     # MOTOR-YAMA-5GUN-B-1118 (karar 7): antlaşma hattı (C/D/E/F) DUVARDIR — bu devletin dolgusu hattın
     # KARŞI yakasına geçmez. DOLGU-PAYLASIM-1130: duvar talepten bölmeden ÖNCE çıkarıldı (①); burada
     # yalnız sadeleştirmenin geri taşırdığı kısım yeniden kesilir (⑤).
-    for alan, zorla in atamalar:
+    for alan, zorla, _ana_tp in atamalar:
+        _dis_ince, _dis_sade = _dis_sinirlar(_ana_tp) if zorla is None else (None, None)
         for p in _parcalar(alan):
             if _km2(p) < ESIK_KM2:
                 continue
@@ -1406,6 +1581,15 @@ def _devlet_hesap(i, kim, g, ham, govdeler, kb, kt, g_liste, rapor, g_agac=None)
                         p2 = _poli(p2.difference(_dv))
                 except Exception:
                     _yut("duvar:sade_sonrasi (kesilmedi)")
+                if p2.is_empty or _km2(p2) < ESIK_KM2:
+                    continue
+            if GOVDE_KIRP:                                      # ⑥ sadeleştirme A gövdesine taşırdıysa
+                try:
+                    _ga = yakin_ham(p)
+                    if not _ga.is_empty and p2.intersects(_ga):
+                        p2 = _poli(p2.difference(_ga))
+                except Exception:
+                    _yut("govde:sade_sonrasi (kesilmedi)")
                 if p2.is_empty or _km2(p2) < ESIK_KM2:
                     continue
             # DOLGU-PAYLASIM-1130: talep paylaşım yüzlerine bölündüyse ağız yalnız talebin DIŞ sınırında
@@ -1510,6 +1694,7 @@ def _rio_ortam():
 _IZGARASIZ = (-180.0, -90.0, 0.05)      # sürtünme ızgarası yoksa aynı kurallı küresel ızgara
 _UZAK_PAY = 12.0            # derece: en yakın gövde ölçümünde gövde pencere + bu payla kırpılır (bkz. aşağısı)
 _SADE_ONB = _OD()
+_SINIR_AGAC_ONB = _OD()
 
 
 def _govde_sade(g):
@@ -1526,63 +1711,69 @@ def _govde_sade(g):
     return v
 
 
-def _en_yakin_govde(px, py, adaylar, govdeler, kutu):
-    """Her (px, py) noktası için EN YAKIN aday gövdenin indeksi (içindeyse uzaklık 0; eşitlikte küçük
-    indeks). Gövde `kutu` + `_UZAK_PAY` ile kırpılır: kırpma uzaklığı yalnız büyütebilir, ve noktayı
-    isteyen her adayın gövdesi ona en çok kapanış yarıçapı (≤ 12°, enlem 80°'de) uzaktadır ⇒ en
-    yakın aday kırpmadan etkilenmez (yalnız delik talebi istisnadır; o da 12°'den büyük delikte)."""
+def _sinir_agac(g):
+    """Gövdenin sadeleştirilmiş sınır parçalarının STRtree'si (gövde başına BİR KEZ kurulur, LRU).
+    Eskiden `_en_yakin_govde` her yüz çağrısında (3,3 M kez) gövdeyi kırpıp tüm LineString ve
+    STRtree'yi sıfırdan kuruyordu."""
+    k = _oz(g)
+    v = _SINIR_AGAC_ONB.get(k)
+    if v is not None:
+        _SINIR_AGAC_ONB.move_to_end(k)
+        return v
     import numpy as np
-    from shapely import STRtree as _ST
+    gk = _govde_sade(g)
+    if gk.is_empty:
+        v = (gk, None)
+    else:
+        segs = []
+        for ring in shapely.get_rings(shapely.get_parts(gk)):
+            c = shapely.get_coordinates(ring)
+            if len(c) >= 2:
+                segs.append(shapely.linestrings(np.stack([c[:-1], c[1:]], axis=1)))
+        ag = STRtree(np.concatenate(segs)) if segs else None
+        shapely.prepare(gk)
+        v = (gk, ag)
+    _SINIR_AGAC_ONB[k] = v
+    while len(_SINIR_AGAC_ONB) > _BOLGE_TAVAN:
+        _SINIR_AGAC_ONB.popitem(last=False)
+    return v
+
+
+def _en_yakin_govde(px, py, adaylar, govdeler, kutu):
+    """Her (px, py) noktası için EN YAKIN aday gövdenin indeksi (içindeyse uzaklık 0; eşitlikte
+    küçük indeks). Gövde başına önbellekli sınır STRtree'si kullanır — her yüzde yeniden kırpma ve
+    ağaç kurulumu YOK; >12° deliklerde bile tam uzaklık verir."""
+    import numpy as np
     out = np.full(len(px), -1, dtype=np.int64)
-    kx0, ky0, kx1, ky1 = kutu
-    kb = (kx0 - _UZAK_PAY, ky0 - _UZAK_PAY, kx1 + _UZAK_PAY, ky1 + _UZAK_PAY)
-    kirp = box(*kb)
-    gs = []
+    haz = []
     for ix in adaylar:
-        gk = _govde_sade(govdeler[ix][1])
-        b = gk.bounds if not gk.is_empty else None
-        if b is not None and not (b[0] >= kb[0] and b[1] >= kb[1] and b[2] <= kb[2] and b[3] <= kb[3]):
-            gk = _poli(gk.intersection(kirp))
-        gs.append(gk)
-    for ix, gk in zip(adaylar, gs):              # ① içinde olduğu gövde (sıralı: ilk tutan)
-        if gk.is_empty:
-            continue
-        m = (out < 0) & shapely.contains_xy(gk, px, py)
-        out[m] = ix
+        gk, ag = _sinir_agac(govdeler[ix][1])
+        haz.append((ix, gk, ag))
+        if not gk.is_empty:
+            m = (out < 0) & shapely.contains_xy(gk, px, py)
+            out[m] = ix
     kalan = np.nonzero(out < 0)[0]
     if len(kalan) == 0:
         return out
-    segs, slab = [], []                           # ② gövde sınırının en yakın kesimi
-    for ix, gk in zip(adaylar, gs):
-        if gk.is_empty:
+    pts = shapely.points(px[kalan], py[kalan])
+    en_uz = np.full(len(kalan), np.inf, dtype=np.float64)
+    en_ix = np.full(len(kalan), -1, dtype=np.int64)
+    for ix, _gk, ag in haz:                     # adaylar zaten artan indeks sırasındadır
+        if ag is None:
             continue
-        for ring in shapely.get_rings(shapely.get_parts(gk)):
-            c = shapely.get_coordinates(ring)
-            if len(c) < 2:
-                continue
-            segs.append(shapely.linestrings(np.stack([c[:-1], c[1:]], axis=1)))
-            slab.append(np.full(len(c) - 1, ix, dtype=np.int64))
-    if not segs:
-        return out
-    S, L = np.concatenate(segs), np.concatenate(slab)
-    agac = _ST(S)
-    qi, si = agac.query_nearest(shapely.points(px[kalan], py[kalan]), all_matches=True)
-    best = np.full(len(kalan), np.iinfo(np.int64).max, dtype=np.int64)
-    np.minimum.at(best, qi, L[si])                # eşit uzaklıkta küçük indeks
-    out[kalan] = np.where(best == np.iinfo(np.int64).max, -1, best)
+        (qi, _si), dist = ag.query_nearest(pts, return_distance=True, all_matches=False)
+        # Artan `ix` sırası + kesin `<` ⇒ eşit uzaklıkta küçük indeks korunur.
+        daha = dist < en_uz[qi]
+        if daha.any():
+            q2 = qi[daha]
+            en_uz[q2] = dist[daha]
+            en_ix[q2] = ix
+    out[kalan] = en_ix
     return out
 
 
-def _paylas_hucre(alan, adaylar, govdeler):
-    """Çekişmeli bir YÜZÜ (her noktası aynı aday kümesince istenen alan) `adaylar` (gövde indeksleri,
-    sıralı; hesaplayan devlet DAHİL) arasında hücre başına BİR KEZ böler. Döner {indeks: parça}.
-    Hücre kuralı — yalnız hücreye ve aday kümesine bağlı ⇒ yüzü hangi aday hesaplarsa hesaplasın AYNI karar:
-      ① sürtünmeli ızgarada hücrenin sahibi (en yakın yerleşimin devleti) adaylardan biriyse ona
-         (MOTOR-YAMA-5GUN-B-1118 karar 8'in kuralı, artık n adayla);
-      ② değilse hücre merkezine EN YAKIN aday gövdeye (eskiden: pencere içinde en yakın etiketli
-         hücre — pencere hesaplayana göre değiştiği için iki taraf farklı karar verebiliyordu).
-    Hücreler küresel ızgaraya oturur; poligon köşeleri `x0 + i·adım` ile kurulur ⇒ iki tarafın ortak
-    kenarı bit bit aynı. Izgara yoksa aynı kural 0,05°'lik küresel ızgarada yalnız ② ile."""
+def _paylas_hucre_tek(alan, adaylar, govdeler):
+    """Tek bir (yerel) yüzü küresel ızgarada `adaylar` arasında böler."""
     import numpy as np
     import rasterio.features as rfe
     from rasterio.transform import Affine
@@ -1641,66 +1832,110 @@ def _paylas_hucre(alan, adaylar, govdeler):
         if int(v) >= 0:
             kova.setdefault(int(v), []).append(shape(gj))
     out = {}
+    _u_map = {}
     for v, hs in kova.items():
         u = shapely.transform(unary_union(hs),
                               lambda c: np.column_stack((x0 + c[:, 0] * ad, y0 + c[:, 1] * ad)))
+        _u_map[v] = u
         par = _poli(u.intersection(alan))
-        # DOLGU-HAYALET-1204 (Mac koşusu 03.12, dolgu çıkış 6: tikal-mutul × yaxchilan, 0420–0504, 6 kesit,
-        # 94,8 km²): yüz, alanı ~1e-17 derece² olan KIYMIK parçalar taşıyabiliyor (yüz bölmesinin artığı);
-        # GEOS `u ∩ yüz` kıymığın yanında yüzün DIŞINA 0,0175 derece²lik hayalet parça üretti — komşunun
-        # payına bindi. Çare yalnız kıymık VARSA ve kıymıksız kesişim FARKLIYSA devreye girer ⇒ kıymıksız
-        # yüzlerde ve hayaletsiz kesişimlerde çıktı BİT BİT AYNI (önbellek geçerli kalır).
-        if not par.is_empty and alan.geom_type == "MultiPolygon":
-            _kiy = [p for p in alan.geoms if p.area <= _YUZ_TOL]
-            if _kiy:
-                try:
-                    _a2 = [p for p in alan.geoms if p.area > _YUZ_TOL]
-                    par2 = _poli(u.intersection(MultiPolygon(_a2))) if _a2 else Polygon()
-                    _fark = par.area - par2.area
-                    if abs(_fark) > _YUZ_TOL:
-                        if _r is not None:          # kesit raporuyla taşınır (işçi + önbellek de sayılır)
-                            _r["hayalet_n"] = _r.get("hayalet_n", 0) + 1
-                            _r["hayalet_km2"] = _r.get("hayalet_km2", 0.0) + _km2(par) - (
-                                _km2(par2) if not par2.is_empty else 0.0)
-                        par = par2
-                except Exception:
-                    _yut("paylasim:hayalet_onarim (onarılmadı)")
         if not par.is_empty:
             out[v] = par
+    # Genel GEOS hayalet sigortası (Claude 003 §4A bölümleme özdeşliği): tüm aday paylarının
+    # alan toplamı `alan.area`ya eşit olmalıdır; saparsa `grid_size=1e-9` ile yeniden kesilir.
+    _top_alan = sum(p.area for p in out.values())
+    if _u_map and abs(_top_alan - alan.area) > 1e-8 + 1e-10 * alan.area:
+        out2 = {}
+        try:
+            for v, u in _u_map.items():
+                p2 = _poli(shapely.intersection(u, alan, grid_size=1e-9))
+                if not p2.is_empty:
+                    out2[v] = p2
+            if abs(sum(p.area for p in out2.values()) - alan.area) < abs(_top_alan - alan.area):
+                if _r is not None:
+                    _r["hayalet_n"] = _r.get("hayalet_n", 0) + 1
+                    _r["hayalet_km2"] = _r.get("hayalet_km2", 0.0) + abs(
+                        sum(_km2(p) for p in out.values()) - sum(_km2(p) for p in out2.values()))
+                out = out2
+        except Exception:
+            _yut("paylasim:hayalet_onarim (onarılmadı)")
     return out
 
 
-def _cakisma_denetle(parcalar):
-    """Kesit sonu dolgu × dolgu denetimi. İki parçanın ortak alanı ≥ 1 km² VE 1,5×SADE_TOL içe
-    tamponlandıktan sonra da kalıyorsa ÇAKIŞMA sayılır (sadeleştirme kırıntısı ayıklanır) ve adıyla
-    basılır. Döner (sayı, km²)."""
+def _paylas_hucre(alan, adaylar, govdeler):
+    """Çekişmeli bir YÜZÜ `adaylar` arasında hücre başına BİR KEZ böler. Döner {indeks: parça}.
+    Dağınık MultiPolygon yüzler bileşen bileşen bölünür ki kıta boyu boş numpy dizileri ayrılmasın."""
+    if alan.geom_type == "MultiPolygon" and len(alan.geoms) > 1:
+        bx0, by0, bx1, by1 = alan.bounds
+        kutu_alan = (bx1 - bx0) * (by1 - by0)
+        parca_kutu = sum((p.bounds[2] - p.bounds[0]) * (p.bounds[3] - p.bounds[1]) for p in alan.geoms)
+        if kutu_alan > 4.0 and kutu_alan > 4.0 * max(1e-9, parca_kutu):
+            birles = {}
+            for p in alan.geoms:
+                if p.area <= _YUZ_TOL:
+                    continue
+                for v, g in _paylas_hucre_tek(p, adaylar, govdeler).items():
+                    birles.setdefault(v, []).append(g)
+            return {v: (gs[0] if len(gs) == 1 else _poli(unary_union(gs))) for v, gs in birles.items()}
+    return _paylas_hucre_tek(alan, adaylar, govdeler)
+
+
+def _cakisma_denetle(parcalar, govdeler=None):
+    """Kesit sonu dolgu × dolgu VE (verilirse) dolgu × A-gövde denetimi.
+    İki parçanın (ya da dolgu ile herhangi bir A gövdesinin) ortak alanı ≥ 1 km² VE
+    1,5×SADE_TOL içe tamponlandıktan sonra da kalıyorsa ÇAKIŞMA sayılır (sadeleştirme kırıntısı
+    ayıklanır) ve adıyla basılır. Döner (sayı, km²). SINIR: içe tamponda kaybolan uzun ince
+    bindirme (≲ 3×SADE_TOL en) sayılmaz."""
     gs = [p["g"] for p in parcalar]
-    if len(gs) < 2:
-        return 0, 0.0
-    try:
-        a_ix, b_ix = STRtree(gs).query(gs, predicate="intersects")
-    except Exception:
-        _yut("cakisma:sorgu (denetlenemedi)")
-        return 0, 0.0
     n, km = 0, 0.0
-    for a, b in zip(a_ix, b_ix):
-        a, b = int(a), int(b)
-        if a >= b:
-            continue
+    if len(gs) >= 2:
         try:
-            x = _poli(gs[a].intersection(gs[b]))
-            if x.is_empty:
-                continue
-            k = _km2(x)
-            if k < 1.0 or x.buffer(-1.5 * SADE_TOL).is_empty:
-                continue
+            a_ix, b_ix = STRtree(gs).query(gs, predicate="intersects")
         except Exception:
-            _yut("cakisma:kesisim (çift sayılamadı)")
-            continue
-        n += 1
-        km += k
-        print("      [DOLGU ÇAKIŞMA] %s %s × %s %s %.1f km²" % (
-            parcalar[a]["kim"], parcalar[a]["cins"], parcalar[b]["kim"], parcalar[b]["cins"], k), flush=True)
+            _yut("cakisma:sorgu (denetlenemedi)")
+            a_ix, b_ix = (), ()
+        for a, b in zip(a_ix, b_ix):
+            a, b = int(a), int(b)
+            if a >= b:
+                continue
+            try:
+                x = _poli(gs[a].intersection(gs[b]))
+                if x.is_empty:
+                    continue
+                k = _km2(x)
+                if k < 1.0 or x.buffer(-1.5 * SADE_TOL).is_empty:
+                    continue
+            except Exception:
+                _yut("cakisma:kesisim (çift sayılamadı)")
+                continue
+            n += 1
+            km += k
+            print("      [DOLGU ÇAKIŞMA] %s %s × %s %s %.1f km²" % (
+                parcalar[a]["kim"], parcalar[a]["cins"], parcalar[b]["kim"], parcalar[b]["cins"], k), flush=True)
+    # Dolgu × A-gövde değişmezi (9 Aralık 2026): dolgu hiçbir A gövdesini örtemez
+    # (afgan-durrani vakasında 1.653 km² hayalet doğrudan kendi A gövdesinin üstüne binmişti).
+    if govdeler and gs:
+        ags = [g for _k, g in govdeler]
+        try:
+            p_ix, g_ix = STRtree(ags).query(gs, predicate="intersects")
+        except Exception:
+            _yut("cakisma:a_sorgu (denetlenemedi)")
+            p_ix, g_ix = (), ()
+        for pi, gi in zip(p_ix, g_ix):
+            pi, gi = int(pi), int(gi)
+            try:
+                x = _poli(gs[pi].intersection(ags[gi]))
+                if x.is_empty:
+                    continue
+                k = _km2(x)
+                if k < 1.0 or x.buffer(-1.5 * SADE_TOL).is_empty:
+                    continue
+            except Exception:
+                _yut("cakisma:a_kesisim (çift sayılamadı)")
+                continue
+            n += 1
+            km += k
+            print("      [DOLGU×A ÇAKIŞMA] %s %s × A:%s %.1f km²" % (
+                parcalar[pi]["kim"], parcalar[pi]["cins"], govdeler[gi][0], k), flush=True)
     return n, km
 
 
@@ -1887,9 +2122,8 @@ def kesit_dolgu(govdeler, kara=None, kara_hazir=None, r_km=None, izgara=None, du
                     rapor["duvar_gecen_km2"] += ic
                     print("      [DUVAR AŞILDI] %s %s %.1f km²" % (pc["kim"], pc["cins"], ic),
                           flush=True)
-        # DOLGU-PAYLASIM-1130 KABUL SAYACI: dolgu × dolgu çakışması (0 olmalı). `rapor`la taşınır ⇒
-        # önbellekten gelen kesitte de sayılır.
-        rapor["cakisma_n"], rapor["cakisma_km2"] = _cakisma_denetle(parcalar)
+        # DOLGU-PAYLASIM-1130 KABUL SAYACI: dolgu × dolgu ve dolgu × A-gövde çakışması (0 olmalı).
+        rapor["cakisma_n"], rapor["cakisma_km2"] = _cakisma_denetle(parcalar, govdeler)
         if _AKTIF.get("hata", 0) == _hata0:
             _ONB.yaz("dolgu2_kesit", _kesit_an, ("ref-1", _anlar, rapor))
         return parcalar, rapor
@@ -2020,7 +2254,7 @@ class Havuz(object):
     def ekle(self, p):
         ks = []
         for halka in _halka_koord(p):
-            k = json.dumps(halka, separators=(",", ":"))
+            k = _hlo.blake2b(json.dumps(halka, separators=(",", ":")).encode("ascii"), digest_size=16).digest()
             j = self.halka_ix.get(k)
             if j is None:
                 j = len(self.halka)
@@ -2331,7 +2565,7 @@ def _anlik_ac(dizin, kesit_sinir=0):
         araliklar = [pickle.load(f) for _ in range(bas["n"])]
     with open(os.path.join(dizin, "meta.pkl"), "rb") as f:
         meta = pickle.load(f)
-    sahip = np.load(os.path.join(dizin, "izgara.npy")) if meta["sabit"] is not None else None
+    sahip = np.load(os.path.join(dizin, "izgara.npy"), mmap_mode="r") if meta["sabit"] is not None else None
     tarihler = bas["tarihler"][:kesit_sinir] if kesit_sinir else bas["tarihler"]
     return bas, araliklar, meta, sahip, tarihler
 
@@ -2452,7 +2686,28 @@ def kabul_kodu():
 # sınırında düzgünce çıkar (yarım dilim bırakmaz), eşgüdümcü boşta dilim kaldıkça yerine yenisini başlatır.
 # Çıktıya etkisi YOK: son geçiş her kesidi önbellekten okur (yukarıdaki sözleşme). 0 = kapalı (eski davranış).
 # Ad BİLEREK `DOLGU_` (bkz. `_DEVLET_TAVAN` notu).
-_ISCI_BELLEK_GB = float(os.environ.get("DOLGU_ISCI_BELLEK_GB", "3") or "0")
+_ISCI_BELLEK_GB = float(os.environ.get("DOLGU_ISCI_BELLEK_GB", "2.0") or "0")
+
+
+def _bellek_gb(pid=None):
+    """Sürecin gerçek bellek ayak izi (GB). macOS'ta `rss` sıkıştırılmış/takaslı sayfaları
+    saymadığı için `proc_pid_rusage(RUSAGE_INFO_V4).ri_phys_footprint` okunur (`uret_petek.py`
+    ile aynı ölçüm); öteki sistemlerde ya da hata hâlinde `psutil` RSS'e düşer."""
+    pid = os.getpid() if pid is None else int(pid)
+    if sys.platform == "darwin":
+        try:
+            import ctypes
+            _lib = ctypes.CDLL("/usr/lib/libSystem.dylib")
+            _buf = (ctypes.c_uint64 * 64)()          # struct rusage_info_v4 (296+ bayt)
+            if _lib.proc_pid_rusage(pid, 4, _buf) == 0:
+                return _buf[9] / 2.0 ** 30           # ri_phys_footprint (offset 72 = 9 * 8)
+        except Exception:
+            pass
+    try:
+        import psutil as _ps
+        return _ps.Process(pid).memory_info().rss / 2.0 ** 30
+    except Exception:
+        return 0.0
 
 
 def _blok_al(is_dizin, b):
@@ -2516,8 +2771,8 @@ def anlik_isit(dizin, is_dizin, blok=20, kesit_sinir=0):
             with io.open(os.path.join(is_dizin, "blok_%05d.tamam" % b), "w", encoding="utf-8") as f:
                 f.write("%d %d %.1f %d\n" % (lo, hi, time.time() - _tb, os.getpid()))
             try:
-                _rss = _surec.memory_info().rss / 2.0 ** 30 if _surec else 0.0
-                _bel = " · bellek %.1f GB" % _rss if _surec else ""
+                _rss = _bellek_gb()
+                _bel = " · bellek %.2f GB" % _rss if _rss > 0 else ""
             except Exception:
                 _rss, _bel = 0.0, ""
             print("    Ⓑ ısıtma dilim %d/%d (kesit %d–%d, %s … %s) %.0f sn · devlet hesap %d · hazır kesit %d"
@@ -2603,12 +2858,8 @@ def anlik_cok(dizin, isci, cikti=None, kesit_sinir=0, blok=20):
             gecen = time.time() - t0
             kalan = (gecen / tamam * (n_blok - tamam) / 3600.0) if tamam else float("nan")
             bel = 0.0
-            if _ps is not None:
-                for p in canli:
-                    try:
-                        bel += _ps.Process(p.pid).memory_info().rss / 2.0 ** 30
-                    except Exception:
-                        pass
+            for p in canli:
+                bel += _bellek_gb(p.pid)
             print("    Ⓑ ısıtma: dilim %d/%d tamam (alınan %d) ≈ kesit %d/%d · canlı işçi %d/%d · geçen %.2f sa"
                   " · dilim hızıyla tahminî kalan %.1f sa · işçi belleği toplam %.1f GB" % (
                       tamam, n_blok, alinan, min(n_top, tamam * blok), n_top, len(canli), isci,
