@@ -27,6 +27,16 @@
   Açık web kaynakları tükendi; Roma'ya HAVVA'da yeni token harcanmıyor. BORÇ MACAIR'e bildirildi.
 - Post-it: #132 sahibi 2f3620 HAVVA'da yok; #206 sahibi HAVVA'da kapalı yerel oturum (local_6deadf29, son iş 3 Ara). Açmak Emre'de.
 
+## Fransa / İran (9 Ara)
+- FRANSA ① envanter: `fransa-envanter-1209` @e90571654 (denetim/FRANSA-ENVANTER-1209.md). 19:00 sonrası parçalar C/A/B
+  (dallar fransa-C-1209, fransa-A-1209, fransa-B-1209).
+- İRAN ① envanter: tek Sonnet sürüyor → `iran-envanter-1209` (denetim/IRAN-ENVANTER-1209.md).
+
+## Erişilemeyen kaynaklar (MACAIR Mac tarayıcısıyla açabilir)
+- Runciman, *The Emperor Romanus Lecapenus* (1929) — archive.org ödünç kısıtlı (401); hesapla ödünç alınmalı.
+- Nicol, "The Abdication of John VI Cantacuzene", *Byzantinische Forschungen* 2 (1967) — açık metin bulunamadı.
+- ODB (Oxford Dictionary of Byzantium), PLP, PBW, Treadgold *History of the Byzantine State*, Skylitzes (Wortley çev.) — açık erişimde yok.
+
 ## Yapılacak
 - 19:00 sonrası: GENEL ÜLKE KAMPANYALARI'nda HAVVA'ya iş verilirse o.
 
