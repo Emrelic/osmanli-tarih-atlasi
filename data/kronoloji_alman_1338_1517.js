@@ -75,8 +75,8 @@ window.KRONOLOJI_ALMAN_1338_1517 = [
 { t:"1415-07-06", devlet:"almanya", b:"Jan Hus Konstanz'da kafir ilan edilip yakıldı", tur:"din", onem:5, dunya:4, kapsam:"ic", yer_id:"Konstanz",
   etiket:["din","kutsal-roma","konu-din","konu-siyasi"],
   d:"Prag'lı ruhban Jan Hus, Konstanz Konsili sırasında 6 Temmuz 1415'te kafir olarak kazıkta yakıldı. Konsile giderken kendisine serbest geçiş (freies Geleit) vaat edilmişti.",
-  kaynak:"AÇILDI/OKUNDU: evangelisch.de «Die wichtigsten Reformatoren … Jan Hus (1370-1415)» (evangelisch.de/inhalte/139189/25-03-2017/…) — «Jan Hus starb am 6. Juli 1415»; Konstanz'da Scheiterhaufen; «freies Geleit» vaadi",
-  ic_not:"açılamadı: https://hls-dhs-dss.ch/articles/021506 (Historisches Lexikon der Schweiz), HTTP 403. ADB «Wenzel» Hus'un yakılmasını anar ama tarih vermez (okundu). Tek açılmış kaynak evangelisch.de (kilise yayını; akademik değil) olduğundan çift teyit YOK — akademik ikinci kaynak aranmalı. Sayfa serbest geçişi kimin verdiğini adlandırmaz; d'ye Sigismund adı yazılmadı." },
+  kaynak:"AÇILDI/OKUNDU: evangelisch.de «Die wichtigsten Reformatoren … Jan Hus (1370-1415)» (evangelisch.de/inhalte/139189/25-03-2017/…) — «Jan Hus starb am 6. Juli 1415»; Konstanz'da Scheiterhaufen; «freies Geleit» vaadi; HLS (Historisches Lexikon der Schweiz), \"Hus, Jan\" — \"6.7.1415 Konstanz\" (okuyan: MACAIR, tarayıcı, 9 Aralık 2026; UMIT/ajan sayfayı okumadı)",
+  ic_not:"Bu ajan için açılamadı: https://hls-dhs-dss.ch/articles/021506, HTTP 403; MACAIR tarayıcıyla okudu. ADB «Wenzel» Hus'un yakılmasını anar ama tarih vermez (okundu). akademik teyit: HLS (okundu, MACAIR); evangelisch.de akademik değil, yardımcı. Sayfa serbest geçişi kimin verdiğini adlandırmaz; d'ye Sigismund adı yazılmadı." },
 
 { t:"1419-07-30", devlet:"bohemya", b:"Birinci Prag Pencere Olayı — Hus savaşlarının başlangıcı", tur:"isyan", onem:4, dunya:3, kapsam:"ic", yer_id:"Prag",
   etiket:["isyan","din","konu-siyasi","konu-din"],
