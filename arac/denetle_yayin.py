@@ -1182,6 +1182,27 @@ def main():
         "data/bekleyen_yerlesim_ok102.js": "3 nokta — AYRICA `el-Ulâ` mükerreri (ok107 ile 100 m), önce birleşme",
         "data/yerlesimler_ok107.js":     "14 nokta — AYRICA `Ulâ (el-Ulâ)` mükerreri (ok102 ile 100 m), önce birleşme",
 
+        # ══ 9 ARALIK 2026 — ÜLKE KAMPANYASI KİŞİ/HÜKÜMDAR TASLAKLARI (KASA) ══
+        # Kendi şartnameleri "KISILER'e EKLENMEZ / siteye bağlanmadı" der:
+        # ülke kartları (kisiler_*) bağlandı, bu ek taslaklar ayrı karar
+        # bekliyor (mükerrer: ör. kisi_memluk_ek 11 özneyi kisiler_memluk ile
+        # paylaşır). Silmek içeriği kaybettirir, bağlamak şartnameyi çiğner.
+        # Bağlama ya da birleştirme kararı verilince buradan ÇIKAR.
+        "data/hukumdar_cin.js":          "Çin hükümdar taslağı (ekokuma-cin-1126) — bağlama kararı bekliyor",
+        "data/hukumdar_japonya.js":      "Japonya hükümdar taslağı (ekokuma-japonya-1126) — bağlama kararı bekliyor",
+        "data/hukumdar_venedik.js":      "Venedik hükümdar taslağı (venedik dalları) — bağlama kararı bekliyor",
+        "data/kisi_cin.js":              "Çin kişi taslağı; şartname: KISILER'e eklenmez",
+        "data/kisi_japonya.js":          "Japonya kişi taslağı; şartname: KISILER'e eklenmez",
+        "data/kisi_habesistan_ek.js":    "Habeşistan E3 kişi taslağı; kisiler_habesistan ile mükerrer taraması bekliyor",
+        "data/kisi_hindistan_ek.js":     "Hindistan H3/H4 kişi taslağı; bağlama kararı bekliyor",
+        "data/kisi_lehistan_ek3a.js":    "Lehistan kişi taslağı; bağlama kararı bekliyor",
+        "data/kisi_lehistan_ek3b.js":    "Lehistan kişi taslağı; bağlama kararı bekliyor",
+        "data/kisi_memluk_ek.js":        "Memlük M3 kişi taslağı; 11 özne kisiler_memluk ile mükerrer — birleştirme bekliyor",
+        "data/kisi_venedik.js":          "Venedik kişi taslağı; şartname: siteye bağlanmaz",
+        "data/kisi_venedik_ek.js":       "Venedik kişi taslağı; şartname: siteye bağlanmaz",
+        "data/kisi_venedik_ek18a.js":    "Venedik kişi taslağı; şartname: siteye bağlanmaz",
+        "data/kisi_venedik_ek18b.js":    "Venedik kişi taslağı; şartname: siteye bağlanmaz",
+
         # ══ 1 EKİM 2026 — KRONOLOJİ ÖNKOŞULU BEKLİYOR ══════════════════════
         # 🔴 Bu dosya "bağlanmayı bekliyor" değil, "bağlanMAMALI"dır — ve
         #    sebebini KENDİ BAŞLIĞINDA yazmış (NOKTA-KAFKAS-0077, 27 Eylül):
