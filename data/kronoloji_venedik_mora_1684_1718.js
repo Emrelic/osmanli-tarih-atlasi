@@ -69,12 +69,6 @@ window.KRONOLOJI_VENEDIK_MORA_1684_1718 = [
   kaynak:"AÇILDI/OKUNDU: Treccani, DBI «Morosini, Francesco» — «Morì a Nauplia il 6 gennaio 1694»",
   ic_not:"Tek kaynak (DBI). Treccani'nin kısa maddesi 'bir yıl sonra Nauplia'da' der (1693+1=1694; teyit yılı, gün yok). Gregoryen. Atlasta ölüm kaydı yoktu." },
 
-{ t:"1715-11-11", devlet:"osmanli", devletler:["osmanli","venedik"], b:"Sadrazam Damad Ali Paşa Mora seferini bitirip Edirne'ye döndü", tur:"savas", onem:2, dunya:1, kapsam:"dis", yer_id:"Edirne",
-  etiket:["askeri","konu-askeri"],
-  d:"Mora'yı, Anabolu'yu, Modon, Koron ve Navarin'i geri alan sadrazam Ali Paşa 11 Kasım 1715'te Edirne'ye döndü; Venedik'in Mora'daki otuz yıllık hâkimiyeti bitmişti.",
-  kaynak:"AÇILDI/OKUNDU: TDV İslâm Ansiklopedisi «Şehid Ali Paşa» (islamansiklopedisi.org.tr/sehid-ali-pasa) — Ali Paşa'nın 11 Kasım 1715'te Edirne'ye dönüşü (madde metninin özeti; birebir alıntı doğrulanmadı) (bağlam: Gördüs, Anabolu, Argos, İnebahtı, Preveze, Modon-Koron-Navarin alındı)",
-  ic_not:"Tek akademik kaynak (TDV); Hicrî karşılık TDV'de yok. Gregoryen miladî gün olduğu gibi alındı. Mora seferinin hareket günü TDV'de verilmez, yazılmadı." },
-
 { t:"1718-06-05", devlet:"osmanli", devletler:["osmanli","habsburg","venedik"], b:"Pasarofça barış görüşmeleri başladı", tur:"diplomasi", onem:3, dunya:2, kapsam:"dis", yer_id:"Pasarofça",
   etiket:["siyaset","konu-diplomasi"],
   d:"Osmanlı-Avusturya müzakereleri 5 Haziran 1718'de Pasarofça'da başladı; Venedik'le ilk toplantı 16 Haziran'da yapıldı.",
