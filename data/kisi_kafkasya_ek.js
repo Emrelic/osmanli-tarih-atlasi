@@ -1,5 +1,5 @@
 // ============================================================================
-// KİŞİ KAYITLARI — KAFKASYA EK (G3, 9 Aralık 2026; 2 taslak kart)
+// KİŞİ KAYITLARI — KAFKASYA EK (G3, 9 Aralık 2026; 5 taslak kart)
 // Şema: data/kisiler.js (KISILER). KISILER'e eklenmez, siteye bağlanmadı.
 // Mükerrer kontrol: kisiler.js/padisahlar.js/kisi*.js'te Şamil ve Şirvanşah İbrahim yok.
 // Her kart TDV sayfasından WebFetch özetiyle okundu; Vikipedi yok. Mac teyidi bekliyor.
@@ -23,5 +23,23 @@ window.KISI_KAFKASYA_EK = [
     f: "1720", t: "1798", donem: "1744–1798 (Kaheti kralı 1744-62; Kartli-Kaheti kralı 1762-98)",
     not: "Kaheti kralı 1744-62, Kartli-Kaheti kralı 1762-98. Doğum: 1720, ya da Toumanoff'a göre 7 Ekim 1721 (iki değer; çözülmedi). Ölüm 11 Ocak 1798 (Iranica takvim belirtmiyor: 'takvim belirtilmemiş'; Rusya/Gürcistan Jülyen olabilir, doğrulanmadı). 1783'te II. Katerina ile Georgievsk Antlaşması'nı yaptı (yıl düzeyinde; gün okunmadı). Kerim Han'ın ölümü 1779; 1795'te Ağa Muhammed Han İran egemenliğinin tanınmasını talep etti. Kart künyesi: 1762'den sonra devletin künyesi 'kartli-kralligi' (künye adı '1762'den Kartli-Kaheti'); 1744-62 dilimi için 'kaheti-kralligi' (f 1492, t 1762) uyar; kart tek devlet alanı taşıdığı için seçim KASA'nındır.",
     kaynak: "KOORDİNATÖR MAC'TE OKUDU (MACAIR 9.5, 9 Aralık 2026, birebir): Encyclopaedia Iranica «Erekle II» (Keith Hitchins, EIr VIII/5 s.541-542) https://www.iranicaonline.org/articles/erekle-ii/ — «Erekle II, king of Kakheti, 1744-62, and king of Kartli-Kakheti in Caucasus, 1762-98 (b. 1720, or, according to Toumanoff, 7 October 1721, d. 11 January 1798)»; «Erekle finally obtained the guarantees… when he and Catherine II concluded the Treaty of Georgievsk in 1783»; «Karīm Khan's death in 1779…»; «In 1795, he demanded that Erekle acknowledge Persian suzerainty…» (tek kaynak Iranica; ikinci bağımsız kaynak yok)"
+  },
+  {
+    id: "kafkasya-kisi-bagrat-iii", devlet: "gurcistan", tur: "yabanci-hukumdar", ad: "III. Bagrat (Bagrat III)",
+    f: "1008", t: "1014", donem: "1008–1014 (hükümdarlık, Iranica)",
+    not: "Iranica'ya göre çeşitli prensliği birleştirerek birleşik bir Gürcü devleti kurdu (1008-14). Doğum/ölüm günleri okunmadı; f/t hükümdarlık yıllarıdır, doğum-ölüm değil.",
+    kaynak: "KOORDİNATÖR MAC'TE OKUDU (MACAIR 9.5, 9 Aralık 2026, birebir): Encyclopaedia Iranica «Georgia ii. History of» (Keith Hitchins, EIr X/4 s.464-470) https://www.iranicaonline.org/articles/georgia-ii-history-/ — «Bagrat III (1008-14), brought the various principalities together to form a united Georgian state, and David II 'the Builder' (1089-1125), laid the foundations for Georgia's golden age during the reign of Queen Tamara (1184-1213)» (tek kaynak Iranica; yalnız yıl aralığı, gün yok)"
+  },
+  {
+    id: "kafkasya-kisi-david-iv-insaatci", devlet: "gurcistan", tur: "yabanci-hukumdar", ad: "IV. David 'İnşaatçı' (Iranica: David II the Builder)",
+    f: "1089", t: "1125", donem: "1089–1125 (hükümdarlık, Iranica)",
+    not: "Gürcistan'ın altın çağının temellerini attı (Iranica: 1089-1125). NUMARALAMA FARKI: Iranica 'David II the Builder' yazar, atlas/yaygın kullanım IV. David (Aghmashenebeli); aynı kişi, kaynakta beyan edildi. Gün okunmadı; f/t hükümdarlık yıllarıdır.",
+    kaynak: "KOORDİNATÖR MAC'TE OKUDU (MACAIR 9.5, 9 Aralık 2026, birebir): Encyclopaedia Iranica «Georgia ii. History of» (Keith Hitchins, EIr X/4 s.464-470) https://www.iranicaonline.org/articles/georgia-ii-history-/ — «Bagrat III (1008-14), brought the various principalities together to form a united Georgian state, and David II 'the Builder' (1089-1125), laid the foundations for Georgia's golden age during the reign of Queen Tamara (1184-1213)» (tek kaynak Iranica; yalnız yıl aralığı, gün yok)"
+  },
+  {
+    id: "kafkasya-kisi-tamar", devlet: "gurcistan", tur: "yabanci-hukumdar", ad: "Kraliçe Tamar (Tamara)",
+    f: "1184", t: "1213", donem: "1184–1213 (hükümdarlık, Iranica)",
+    not: "Gürcü altın çağı Tamar döneminde (Iranica: 1184-1213). Başka kaynaklarda 1184-1212 görülür (Iranica arama özeti); Iranica EIr X/4 sayfasında 1212 yoktur → 'Iranica 1213; 1212 okunmadı', ÇELİŞKİ ÇÖZÜLMEDİ. Gün okunmadı; f/t hükümdarlık yıllarıdır.",
+    kaynak: "KOORDİNATÖR MAC'TE OKUDU (MACAIR 9.5, 9 Aralık 2026, birebir): Encyclopaedia Iranica «Georgia ii. History of» (Keith Hitchins, EIr X/4 s.464-470) https://www.iranicaonline.org/articles/georgia-ii-history-/ — «Bagrat III (1008-14), brought the various principalities together to form a united Georgian state, and David II 'the Builder' (1089-1125), laid the foundations for Georgia's golden age during the reign of Queen Tamara (1184-1213)» (tek kaynak Iranica; yalnız yıl aralığı, gün yok)"
   }
 ];
