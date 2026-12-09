@@ -418,7 +418,8 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-012502", t:"1648-05-01", b:"Kandiye kuşatmasının başlaması", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Kandiye (Girit)",
   etiket:["askeri","kusatma","konu-askeri"],
   d:"Girit'in başkenti Kandiye kuşatıldı; kuşatma aralıklarla yirmi bir yıl sürecek ve Avrupa tarihinin en uzun kuşatması olarak anılacaktı. Şehri savunmak için bütün Katolik Avrupa'dan gönüllü geldi.",
-  kaynak:"depo `data/savaslar.js` (1648-05-01) · TDV `kandiye` slug CANLI" },
+  kaynak:"depo `data/savaslar.js` (1648-05-01) · TDV `kandiye` slug CANLI",
+  ic_not:"GÜN OKUNMADI (venedik-HK2, MACAIR 9 Aralık): t 1648-05-01 atlas günüdür; TDV «Kandiye» ve «Girit» maddelerinde kuşatma başlangıç günü YOK (Kandiye: «yaklaşık yirmi üç yıl süren abluka ve kuşatma»); kuşatma başlangıcı ~1645/46 anlatılır, 1648 kaynakta okunmadı. t değişmedi." },
 
 { kimlik:"m-012580", t:"1656-06-26", b:"Çanakkale deniz zaferi — Boğaz'ın ablukası", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Çanakkale",
   etiket:["askeri","konu-askeri"],
