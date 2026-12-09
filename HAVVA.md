@@ -11,7 +11,7 @@
 | fransa-F-1209 | 61931e151 | ⊃ C (cf5b1062f/f0067d484: 1815-bugün 126 kronoloji, 38 kişi, 9 ek okuma, 6 kaynaklı halka) ⊃ D (3357ef670: XVIII. Louis + X. Charles, sömürge öneri) ⊃ E (4d68a963b: 14 ek okuma) + F (Dreyfus aklanması 1906-07-12; Verdun kartı bağı) |
 | iran-D-1209 | de90981ae | ⊃ iran-C (52c26b32e: 1709-1989 77 kronoloji (52 günlü), 25 kişi, 12 savaş, 9 ek okuma, öneri) + D: 22 ek okuma |
 | iran-E-1209 | 3a0b41121 | antik + IX-XVI. yy 18 ek okuma + öneri (Iranica teyidi, livius borcu) |
-Toplam yeni: 312 kronoloji maddesi · 134 kişi kartı · 29 savaş · 89 ek okuma · 6 kaynaklı halka. Alt ajan: 13 Sonnet koşusu (aynı anda ≤2).
+Toplam yeni: 313 kronoloji maddesi · 134 kişi kartı · 29 savaş · 89 ek okuma · 6 kaynaklı halka. Alt ajan: 13 Sonnet koşusu (aynı anda ≤2).
 KASA indirme önerisi: fransa-F-1209 (C,D,E dahil), fransa-A-1209, fransa-B-1209, iran-D-1209 (C dahil), iran-E-1209. Bağlamada:
 EKOKUMA_IRANC → EKOKUMA_IRAN_C; iran-E antik kartlarından Kyros silindiri, Behistun, Carrhae akademik teyitsiz (yalnız livius.org) → teyit ya da çıkar.
 
