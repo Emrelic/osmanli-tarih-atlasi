@@ -78,3 +78,13 @@ Bu dal 55 kronoloji maddesiyle 855→959 boşluğuna 16 madde (856-956), 1003→
 
 `data/kronoloji_cok_fransa_a.js` (55 madde: 41 günlü + 14 yıllı) · `data/kisiler_fransa_a.js` (38 kart) ·
 `data/ekokuma_fransa_a.js` (9 kart, bir tanesi `magazin` = ilginç olay: Soissons vazosu) · bu dosya. `index.html`ye satır EKLENMEDİ (`paketle topla` iniş sonrası).
+
+## 9 Ara ek — CMH alıntı doğrulaması (HAVVA, betikle)
+LAB çapraz denetimi fransa-A'daki 3/7 CMH alıntısını "tam metinde yok" buldu. HAVVA archive.org djvu.txt tam metinlerini indirip boşluk/noktalama
+normalize ederek ve OCR toleransıyla taradı (kronoloji 37 + kişi alıntısı):
+- CMH II `cambridgemedieva02buryuoft_djvu.txt` (3.244.489 kr.): "In 747 came an unexpected change. Carloman, fired by religious zeal…" satır 8546-8547 ·
+  "On 28 July 754 Stephen solemnly anointed and blessed Pepin, his wife Bertrada…" satır 38448 · "Shortly before his death in September 768" satır 32983-32984 → VAR.
+- CMH VI `dli.ernet.29408` (3.462.522 kr.): "seven earls and 300 knights" satır 23072; "near the bridge of Taillebourg on 21 July" satır 23076 → VAR.
+- CMH III ve V'teki günlü alıntılar (848, 877 Quierzy, 882, 888, 923, 936, 954 ×2, 1095, 1128, 1147, 1179, 1190) OCR bozukluğuyla birlikte metinde VAR.
+- BULUNAMAYAN tek alıntı: kisiler_fransa_a.js Clovis kartı «founder of the French nation» → kartta "bulunamadı/dayanak sayılmaz" diye işaretlendi.
+Sonuç: LAB'ın 3 "yok" bulgusu yanlış pozitif (OCR'da kelimeler arası çift boşluk / farklı dosya). Pippin 768: gun "Eylül 768" (t kuralı gereği 0768-01-01).
