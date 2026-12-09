@@ -30,3 +30,21 @@ yer_id'lerin atlas yerleşimleriyle eşleşmesi; künye/yerleşim zinciri; onem/
   10. Primary Chronicle PDF (Cross–Sherbowitz-Wetzor; utoronto, Cloudflare)
   11. CVCE "Alma-Ata Protocol" ve "Belovezha Accords" sayfaları
   12. Seimas, Litvanya 11 Mart 1990 Bağımsızlığı Yeniden Tesis Yasası
+
+## EK 2 (9 Aralık akşam) — son durum, dallar, 403 URL'ler
+Dallar (hepsi origin; main'e DEĞİL; denetle/paketle koşmadı; kimlik verilmedi; index.html script satırları KASA'ya):
+- rusya-kronoloji-1209 @2fe7134b8: kronoloji_rusya_{kiev 37, knez 43, sscb 53} (98 madde "okunmadı" damgalı, 28 kaynaktan doğrulandı) · kisiler_rusya_{eski 13, yeni 9} · ekokuma_rusya_merkez 8 · denetim/RUSYA-KUNYE-1209/ (ONERI, Lehistan ic_not, İngiltere envanter).
+- ingiltere-kronoloji-1209 @2fe7134b8: kronoloji_ingiltere_{orta 51, heptarsi 29, birlesik 6, birlesik2 24, cukur 24} = 134 madde · ekokuma_ingiltere_merkez 10 · denetim/…/INGILTERE-KUNYE-ONERI.md.
+- rusya-lublin-1209 @(main tabanlı): Lublin 1569 10 yerleşim + kronoloji_lublin_1569 (3 madde) + Harezm t 1924-11-30.
+## EMRE/MAC AÇSIN — 403/504 URL'leri (İngiltere çukur ajanı)
+1. https://prod.british-history.ac.uk/node/5229 (Lords Journal 13, 27 Mayıs 1679; 504)
+2. https://www.britannica.com/event/Cades-Rebellion
+3. https://www.britannica.com/topic/Truce-of-Tours
+4. https://www.britannica.com/topic/League-of-Hanover
+5. https://www.historytoday.com/node/47267
+6. https://blog.nationalarchives.gov.uk/the-field-of-the-cloth-of-gold-1520/
+7. https://beta.nationalarchives.gov.uk/catalogue/id/C3466058 (SP 108/95 Hannover)
+8. https://api.parliament.uk/uk-treaties/treaties/12263 (500)
+9. https://www.oxfordreference.com/display/10.1093/oi/authority.20110803105053754
+10. https://journals.ub.uni-heidelberg.de/index.php/fr/article/download/52110/45870/163159 (Evil May Day, bot koruması)
+Karar bekleyen (Emre): İngiltere Commonwealth (1649-60) ayrı künye mi · Dinefwr kur: tarihi · Rusya Fed. boyası (BOYA-ISTEKLERI).
