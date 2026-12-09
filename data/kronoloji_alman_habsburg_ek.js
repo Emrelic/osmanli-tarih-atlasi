@@ -82,7 +82,7 @@ window.KRONOLOJI_ALMAN_HABSBURG_EK = [
   kaynak:"AÇILDI/OKUNDU: NDB 11 (1977) «Karl I.» (Jedlicka) (deutsche-biographie.de/sfz57320.html) — 'Nach dem Tode Franz Josephs wurde K. am 21.11.1916 Kaiser von Österreich und König von Ungarn'",
   ic_not:"Franz Joseph'in ölümü atlasta aynı günde ayrı madde (m-017172); bu madde halefin cülusudur. Tek açılan kaynak NDB; LeMO Karl I biyografisi arama sonucunda görüldü, açılmadı." },
 
-{ t:"1916-12-30", devlet:"macaristan-habsburg", b:"IV. Károly'ın (I. Karl) Budapeşte'de Macaristan Kralı olarak taç giymesi", tur:"hukumdar", onem:3, dunya:2, kapsam:"ic", yer_id:"Budapeşte",
+{ t:"1916-12-30", devlet:"macaristan-habsburg", b:"IV. Károly'ın (I. Karl) Budapeşte'de Macaristan Kralı olarak taç giymesi", tur:"hukumdar", onem:3, dunya:2, kapsam:"ic", yer_id:"Peşte",
   etiket:["siyaset","konu-siyasi"],
   d:"Karl, Macaristan Kralı olarak 30 Aralık 1916'da Budapeşte'de taç giydi.",
   kaynak:"AÇILDI/OKUNDU: NDB 11 (1977) «Karl I.» (Jedlicka) (deutsche-biographie.de/sfz57320.html) — '(30.12. Krönung in Budapest)'; habsburger.net Karl bölümü (habsburger.net/de/printpdf/node/9924): 'crowned king of Hungary in December 1916'",

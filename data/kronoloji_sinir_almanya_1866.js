@@ -26,11 +26,11 @@ window.KRONOLOJI_SINIR_ALMANYA_1866 = [
   ic_not:"Kurhessen künyesi devletler.js'te YOK (karar bekler); devlet:\"prusya\" yazıldı, hayalet id kullanılmadı. Gün yalnız Gesetz-Sammlung künyesinden okundu (tek kaynak); LAGIS Hessen sayfası açılamadı (okunmadı), ikinci bağımsız kaynak bulunamadı." },
 
 { t:"1866-10-03", devlet:"prusya", devletler:["prusya","nassau"], sinir_id:"",
-  b:"Prusya, Besitzergreifungspatent'iyle Nassau Dükalığı'nı topraklarına kattı", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"Wiesbaden",
+  b:"Prusya, Besitzergreifungspatent'iyle Nassau Dükalığı'nı topraklarına kattı", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"Mainz",
   etiket:["konu-siyasi","almanya","prusya","nassau"],
   d:"Kral I. Wilhelm 3 Ekim 1866'da Babelsberg Şatosu'nda Nassau'nun (Besitznahme) ele geçirilmesine dair patenti imzaladı; Nassau Prusya'ya katıldı. Wiesbaden'de törenli ilan 9 Ekim 1866'da yapıldı (fiilî ilan, ayrı gün).",
   kaynak:"AÇILDI/OKUNDU: Wiesbaden Stadtlexikon, «Annexion Nassaus durch Preußen» https://www.wiesbaden.de/stadtlexikon/stadtlexikon-a-z/annexion-nassaus-durch-preussen — «Patent wegen Besitznahme des vormaligen Herzogthums Nassau» «am 03.10.1866 auf Schloss Babelsberg bei Berlin durch König Wilhelm von Preußen unterzeichneten» · AÇILDI/OKUNDU: verfassungen.de https://www.verfassungen.de/preussen/gesetze/leiste1860-1869.htm — «Patent wegen Besitznahme des vormaligen Herzogthums Nassau vom 3. Oktober 1866 (GS. S. 597)»",
-  ic_not:"Çift teyit: Wiesbaden Stadtlexikon + Preußische Gesetz-Sammlung S.597 (bağımsız). Wiesbaden'de törenli ilan: 09.10.1866 (Stadtlexikon). Nassau künyesi t=1866-10-03 ile uyumlu." },
+  ic_not:"Çift teyit: Wiesbaden Stadtlexikon + Preußische Gesetz-Sammlung S.597 (bağımsız). Wiesbaden'de törenli ilan: 09.10.1866 (Stadtlexikon). Nassau künyesi t=1866-10-03 ile uyumlu. KAMERA ODAĞI (KASA kapısı 09.12): atlasta Wiesbaden noktası yok; odak komşu Mainz'a (Ren karşı kıyısı) verildi — BEYANLI YAKLAŞIKLIK, Wiesbaden yerleşimi eklenince düzeltilmeli." },
 
 { t:"1866-10-08", devlet:"prusya", devletler:["prusya","frankfurt-serbest-sehri"], sinir_id:"",
   b:"Frankfurt Serbest Şehri'nin Prusya'ya katılması Römer'de resmen yürürlüğe sokuldu", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"Frankfurt",
