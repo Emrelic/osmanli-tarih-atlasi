@@ -250,7 +250,7 @@ window.KRONOLOJI_COK_SENKRON_0930 = [
   { kimlik:"m-017383", onem:5, dunya:3, bolge_onem:5, puan_s:"v2", t:"1918-11-11", k:"siyasi", b:"Polonya Cumhuriyeti bağımsızlığını kazanır: Alman işgal idaresi çöker",
     gun:"11 Kasım 1918", yer:"Varşova", kisiler:"Józef Piłsudski",
     d:"Almanya'nın ateşkesi imzaladığı gün Naiplik Konseyi askerî yetkiyi Piłsudski'ye devretti; Alman birlikleri Varşova'da silahsızlandırıldı ve bağımsız Polonya doğdu.",
-    kaynak:"Norman Davies, God's Playground: A History of Poland, II (Oxford 1981)",
+    kaynak:"Norman Davies, God's Playground: A History of Poland, II (Oxford 1981) ; AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): W. Suleja, «Listopadowy przełom», IPN Przystanek Historia, https://przystanekhistoria.pl/pa2/teksty/87451,Listopadowy-przelom.html — «Piłsudski 11 listopada przejął z rąk Rady Regencyjnej władzę nad wojskiem» (cümle kısaltılmış; yalnız askerî yetki 11 Kasım teyitli, sivil yetki devri 14 Kasım)",
     taraflar:["almanya","polonya"], yer_id:"Varşova", etiket:["konu-siyasi"],
     ic_not_k:"Künyeyle anıldı; sayfa açılmadı." },
   { kimlik:"m-017427", onem:3, dunya:2, bolge_onem:3, puan_s:"v2", t:"1918-12-27", k:"siyasi", b:"Büyük Polonya (Poznań) ayaklanması: Poznan Almanya'dan Polonya'ya geçer",
