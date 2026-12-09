@@ -124,7 +124,7 @@ window.KRONOLOJI_ALMAN_1871_1918 = [
   kaynak:"AÇILDI/OKUNDU: DHM LeMO Jahreschronik «1914» (dhm.de/lemo/jahreschronik/1914) — 10.8.: Goeben ve Breslau Dardanellen'e giriyor",
   ic_not:"Osmanlı-Alman ittifakı 1914-08-02 ayrı kayıtlıdır. Gemilerin Osmanlı donanmasına devri sayfada yok; yazılmadı. TDV'de 'Yavuz' maddesi bu oturumda açılmadı (okunmadı)." },
 
-{ t:"1916-08-01", gun:"Ağustos 1916", devlet:"almanya", b:"Hindenburg Programı — 'topyekûn savaş' için seferberlik (ay hassasiyeti)", tur:"ekonomi", onem:4, dunya:3, kapsam:"ic", yer_id:"Berlin",
+{ t:"1916-08-01", gun:"Ağustos 1916", kesinlik:"ay", devlet:"almanya", b:"Hindenburg Programı — 'topyekûn savaş' için seferberlik (ay hassasiyeti)", tur:"ekonomi", onem:4, dunya:3, kapsam:"ic", yer_id:"Berlin",
   etiket:["siyaset","ekonomi","askeri","konu-askeri"],
   d:"Hindenburg ve Ludendorff'un Ağustos 1916 sonunda Yüksek Ordu Komutanlığı'nı devralmasından sonra 'Hindenburg Programı' denen 'topyekûn savaş' seferberliği ilan edildi. Sayfaya göre program cephane teminini ikiye, makineli tüfek ve topçu üretimini üçe katlamayı, askerlik hizmetini 16-60 yaş erkeklere genişletmeyi ve savaşla ilgili işlerde kadın zorunlu çalışmasını öngörüyordu.",
   kaynak:"AÇILDI/OKUNDU: DHM LeMO «Hindenburg-Programm» (dhm.de/lemo/kapitel/erster-weltkrieg/industrie-und-wirtschaft/hindenburg-programm) — OHL'nin devralınışı 'Ende August 1916', talepler 'zwei Tage später'; AÇILDI/OKUNDU: GHDI «The Hindenburg Program (1916)» (germanhistorydocs.org) — belge yalnız '1916'",
