@@ -119,3 +119,8 @@ window.KRONOLOJI_IRAN_A1 = [
   ic_not:"DÜZELTME (EMRELİC, 9 Aralık 2026): ajan ay düzeyinde bilinen tarihi ayın 1'ine koymuştu (-0329-07-01); CLAUDE.md gereği gün yoksa YYYY-01-01 yazılır, bu yüzden t -0329-01-01 yapıldı (ay: 07 teyitli, gün yok). Ay hassasiyeti (Temmuz 330); gün teyitsiz. Künye ic_not'unda (ahamenis) Livius başka bir yerde \"c.17 July\" verdiği not edilmiş; bu sayfada gün yoktur, 17 Temmuz'a ÇEKİLMEDİ. -0329-07-01 ay başı yer tutucudur (MÖ 330 = -0329). Künye ucu -0329-01-01 ile 6 aylık fark bilinen borçtur (künye notuna bkz.)." },
 
 ];
+// IRANICA DOĞRULAMA TURU (9 Aralık 2026): HTTP 403 — okunamadı, madde değişmedi:
+//   https://www.iranicaonline.org/articles/cyrus-iii/  (Kyros II; 547 Dicle geçişi, 4 Aralık 530 Kish belgesi: okunmadı)
+//   https://www.iranicaonline.org/articles/ardasir-i/  ve /narseh/  (aynı 403)
+// 403'ü aşmak için UA taklidi/aktarım aracı kullanılmadı (engel aşma yasağı). Colleague'un aktardığı cümleler
+// bu oturumda doğrulanmadı; yeni madde olarak EKLENMEDİ.

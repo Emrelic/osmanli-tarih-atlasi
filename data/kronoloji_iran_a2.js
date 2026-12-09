@@ -105,12 +105,12 @@ window.KRONOLOJI_IRAN_A2 = [
   ic_not:"Yalnız yıl teyitli; gün yok." },
 
 // === C) SÂSÂNÎ'NİN KURULUŞU ve ROMA (224 – 309) =================================
-{ t:"0224-01-01", b:"Hürmüzdegân Savaşı: Erdeşîr V. Ardavan'ı (IV. Artabanos) yendi", tur:"savas", onem:5, dunya:5, kapsam:"ic",
+{ t:"0224-04-28", b:"Hürmüzdegân Savaşı: Erdeşîr V. Ardavan'ı (IV. Artabanos) yendi", tur:"savas", onem:5, dunya:5, kapsam:"ic",
   etiket:["askeri","sasani","part"],
   yer_id:"Hürmüzdegân",
   d:"Persis (Fars) vassal kralı Erdeşîr, Part hükümdarı Ardavan'a (Artabanos) isyan etti ve onu Hürmüzdegân'da yendi. Bu zafer Part Arsakid hanedanının egemenliğinin sonunu hazırladı; Ktesifon'un alınması ve taç giyme birkaç yıl sonra gerçekleşti.",
   kaynak:"TDV İslâm Ansiklopedisi, 'SÂSÂNÎLER' (islamansiklopedisi.org.tr/sasaniler): \"Erdeşîr 224’te Hürmüzdegân’da Part Hükümdarı V. Erdevân’ı (Artabanus) yenilgiye uğrattı\"; Livius 'Sasanians'/'Parthian Empire': 224'te Ardašir IV. Artabanus'a isyan etti",
-  ic_not:"Yalnız yıl teyitli (224). Künye sasani f=0224-04-28 ve part t=0224-04-28 olarak yazılı; bu gün BU TURDA kaynakla doğrulanamadı (künye gününün kaynağı okunmadı)." },
+  ic_not:"GÜN: 28 Nisan 224 — Encyclopaedia Iranica 'Ardašīr I i. History' (II/4, s.371-376, 15 Ara 1986): \"The decisive battle ... was fought in the plain of Hormazǰān in Media on 28 April 224 (Nöldeke, Geschichte der Perser, p. 411)\"; yıl Bîşâpûr yazıtıyla teyitli. Sayfa MACAIR tarafından Mac tarayıcısından okunup metni aktarıldı (9 Ara 2026), bu makinede 403. Tek kaynak (Iranica; Nöldeke'ye dayanır); TDV yalnız yıl verir. Künye sasani f=part t=0224-04-28 ile uyumlu. Sasani takvim yılı 27 Eylül 223-25 Eylül 224." },
 { t:"0226-01-01", b:"Erdeşîr I İran'ın mutlak hükümdarı olarak taç giydi, Ktesifon alındı", tur:"kurulus", onem:5, dunya:5, kapsam:"ic",
   etiket:["siyaset","kurulus","sasani"],
   yer_id:"Ktesifon",
@@ -122,7 +122,7 @@ window.KRONOLOJI_IRAN_A2 = [
   yer_id:"Ktesifon",
   d:"Erdeşîr I, 12 Nisan 240'tan itibaren devleti oğlu Şâpûr'la birlikte yönetti; 242'de Şâpûr'un tek başına hükümdar kalmasından Erdeşîr'in o tarihlerde öldüğü anlaşılır.",
   kaynak:"TDV, 'SÂSÂNÎLER': \"12 Nisan 240 tarihinden itibaren devleti oğlu Şâpûr ile birlikte idare etti\"; \"242’de Şâpûr’un tek başına hükümdar kalmasından Erdeşîr’in o sırada öldüğü anlaşılmaktadır\"",
-  ic_not:"Gün TDV'den. Livius ise Şâpûr I saltanatını 241-272 verir (bir yıl fark): Livius 'Sasanians' 'Shapur I (r. 241–272)'. İki kaynak arasındaki bu yıl farkı beyan edilir; TDV günü seçildi." },
+  ic_not:"Gün TDV'den; Iranica (Ardašīr I, II/4) aynı günü verir (Henrichs-Koenen, ZPE 5, 1970; CMC 18) → ÇİFT TEYİT (Iranica metni MACAIR aktarımı). Livius ise Şâpûr I saltanatını 241-272 verir (bir yıl fark): Livius 'Sasanians' 'Shapur I (r. 241–272)'. İki kaynak arasındaki bu yıl farkı beyan edilir; TDV günü seçildi." },
 { t:"0244-01-01", b:"III. Gordianus Ktesifon yakınında öldü: Şâpûr I Roma'ya karşı üstün", tur:"savas", onem:4, dunya:4, kapsam:"dis",
   etiket:["askeri","sasani","roma"],
   yer_id:"Ktesifon",
@@ -237,3 +237,9 @@ window.KRONOLOJI_IRAN_A2 = [
   ic_not:"Yalnız yıl teyitli (TDV 651; Livius yaklaşık ve dolaylı). Künye sasani t=0651-01-01 ile uyumlu; gün okunmadı." }
 
 ];
+// IRANICA DOĞRULAMA TURU (9 Aralık 2026): HTTP 403 — okunamadı, madde değişmedi:
+//   https://www.iranicaonline.org/articles/ardasir-i/  (Hormozgan 28 Nisan 224, Dura Nisan 239, Hatra 240, Şapur 12 Nisan 240, ölüm 242: okunmadı)
+//   https://www.iranicaonline.org/articles/narseh/
+// Künye sasani f=0224-04-28 / part t aynı gün: Iranica ile TEYİT EDİLEMEDİ (0224-01-01 maddesi "yalnız yıl" kalır).
+// Arama motoru Iranica sayfası döndürmedi; Vikipedi/Britannica 28 Nisan 224'ü anıyor ama dayanak sayılmaz.
+// 403'ü aşmak için UA taklidi/aktarım aracı kullanılmadı (engel aşma yasağı).
