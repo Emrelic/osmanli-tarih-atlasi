@@ -48,7 +48,8 @@ DILLER = [("tr", "Türkçe"), ("en", "English"), ("ar", "العربية"), ("es"
 # otomatik seçilmez ve çeviri tavanını AŞTIRMAZ (borcu bilgi olarak basılır). Dizinde "gizli": true
 # durur; yalnız ?dil=<kod> ile sınanabilir. Dil tamamlanınca kod BU KÜMEDEN ÇIKARILIR (o andan
 # sonra tavanı 0'dır).
-YAYINDA_DEGIL = {"uk", "vi", "ko", "jv", "ps", "sq", "bs", "hy", "ka", "ku"}
+# 8 Aralık 2026 (Emre): uk, vi, ko, sq, bs, hy, ka, ku tamamlandı ve betik taramasından geçti → açıldı.
+YAYINDA_DEGIL = {"jv", "ps"}
 
 # TAVANLAR (CLAUDE.md "Tavanlar"): 4 Kasım 2026 ölçümü, birleşik dal. {dil: {tür: sayı}}.
 # Yalnız GERİLEME bloke eder; iyileşince aynı commit'te İNDİRİLİR, YÜKSELTİLMEZ (yeni Türkçe
