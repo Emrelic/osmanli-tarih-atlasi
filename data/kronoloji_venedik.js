@@ -516,7 +516,8 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-014095", t:"1789-03-09", b:"Ludovico Manin'in doge seçilmesi — son doge", tur:"hanedan", onem:3, dunya:1, kapsam:"ic", yer_id:"Venedik",
   etiket:["anayasa","konu-hanedan","konu-islahat","konu-hukuk"],
   d:"Cumhuriyetin yüz yirminci ve son dogesi seçildi. Sekiz yıl sonra cumhuriyetin feshine başkanlık edecekti.",
-  kaynak:"Treccani, 'Manìn, Ludovico': cumhuriyetin Fransız silahlarıyla devrildiği anda (Mayıs 1797) doge olduğu · Dikkat: SEÇİM GÜNÜ doğrulanmadı" },
+  kaynak:"Treccani, 'Manìn, Ludovico': cumhuriyetin Fransız silahlarıyla devrildiği anda (Mayıs 1797) doge olduğu · Dikkat: SEÇİM GÜNÜ doğrulanmadı",
+  ic_not:"ÇELİŞKİ (MACAIR 9 Aralık 2026 kararı; t DEĞİŞMEDİ): atlas 1789-03-09; Treccani DBI «MANIN, Lodovico Giovanni» (cilt 69) «il 9 maggio 1789» (iki kez birebir okundu); ikinci bağımsız akademik kaynak bulunamadı (Storia di Venezia 'La fine...' tam metin: seçim günü yok) → hakem bekliyor. Karşı madde: kronoloji_venedik_son_yuzyil_1718_1797.js 1789-05-09. Renier ölümü 14 Şubat 1789 (DBI Renier)." },
 
 { kimlik:"m-014310", t:"1797-04-20", b:"Lido olayı — Fransız gemisine ateş açılması", tur:"kriz", onem:4, dunya:1, kapsam:"dis", yer_id:"Venedik",
   etiket:["askeri","kriz","konu-askeri","konu-siyasi"],
