@@ -76,7 +76,7 @@ window.KRONOLOJI_ALMAN_1517_1648 = [
   kaynak:"okunmadı (gün); AÇILDI/OKUNDU yalnız yıl ve şartlar: Forschungsstelle «Westfälischer Friede» (LWL) dokümantasyon sayfası (lwl.org/westfaelischer-friede-download/wfe-t/wfe-txt1-11.htm) — 'Treaty of Lübeck ... returning all conquered territories to Denmark'; bpb APuZ Zeittafel — '1629: Denmark leaves the war through the Peace of Lübeck'",
   ic_not:"GÜN OKUNMADI: 22 Mayıs 1629 yalnız arama özetinden geldi (özet ayrıca Ferdinand'ın imzasının 7 Haziran'da atıldığını söylüyor: okunmadı). Açılamadı: britannica.com/topic/Peace-of-Lubeck (403). LWL ve bpb sayfaları gün vermedi." },
 
-{ t:"1630-01-01", devlet:"habsburg", b:"Regensburg Kurfürstentag'ı: Wallenstein'ın görevden alınması", tur:"siyaset", onem:4, dunya:3, kapsam:"ic", yer_id:"Regensburg",
+{ t:"1630-01-01", kesinlik:"yil", devlet:"habsburg", b:"Regensburg Kurfürstentag'ı: Wallenstein'ın görevden alınması", tur:"siyaset", onem:4, dunya:3, kapsam:"ic", yer_id:"Regensburg",
   etiket:["siyaset","konu-siyasi"],
   d:"II. Ferdinand, 1630'daki Regensburg Seçmenler Meclisi'nde, özellikle Bavyera Seçmeni Maximilian'ın baskısı altında Wallenstein'ı görevden almayı kabul etti.",
   kaynak:"AÇILDI/OKUNDU: Deutsche Biographie, «Wallenstein, Albrecht von» (deutsche-biographie.de/118628755.html; NDB) — 'Regensburger Kurfürstentag 1630', gün yok",
@@ -88,7 +88,7 @@ window.KRONOLOJI_ALMAN_1517_1648 = [
   kaynak:"AÇILDI/OKUNDU: Deutsche Biographie, «Wallenstein, Albrecht von» (deutsche-biographie.de/118628755.html; NDB) — 'endgültig am 13. 4. 1632'",
   ic_not:"Gün yalnız bu kaynaktan okundu (NDB); 'endgültig' sözcüğü ön görüşmelere işaret eder, ön aşamaların günleri okunmadı." },
 
-{ t:"1633-01-01", devlet:"isvec", b:"Heilbronn Birliği: İsveç ve Protestan stândlar ittifakı", tur:"ittifak", onem:3, dunya:2, kapsam:"dis", yer_id:"Heilbronn",
+{ t:"1633-01-01", kesinlik:"yil", devlet:"isvec", b:"Heilbronn Birliği: İsveç ve Protestan stândlar ittifakı", tur:"ittifak", onem:3, dunya:2, kapsam:"dis", yer_id:"Heilbronn",
   etiket:["diplomasi","savas","konu-siyasi"],
   d:"1633'te İsveç ve bazı Protestan imparatorluk stândları Heilbronn Birliği'ni kurdu; aynı yıl Saksen-Weimarlı Bernhard Regensburg'u aldı.",
   kaynak:"AÇILDI/OKUNDU: bpb APuZ 30-31/2018 «Zeittafel: Wegmarken des Dreißigjährigen Krieges» (bpb.de/shop/zeitschriften/apuz/272899/zeittafel-wegmarken-des-dreissigjaehrigen-krieges/) — '1633: Sweden and several Protestant estates form the Heilbronn League'",
