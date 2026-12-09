@@ -433,11 +433,12 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
   d:"Olcaytu, Memlük düşmanlığını sürdürürken Avrupa'ya yaklaştı ve Anadolu'da Selçuklu Devleti'nin yerini alan Türkmen beyliklerine karşı Bizans'ın yardımına gitti; II. Andronikos Palaiologos'un kızı ile evlendi. Bir Moğol ilhanının Bizans'la akrabalık kurması, Anadolu'daki Türkmen yükselişinin iki eski rakibi aynı safta buluşturduğunu gösterir.", ic_not_d:"TARİH HAKKINDA: kaynak yıl vermiyor; madde Olcaytu'nun Bizans'a yöneldiği saltanat başına bağlandı, bir tercihtir.",
   kaynak:"ilhanlilar" },
 
-{ kimlik:"m-008047", taraflar:["ilhanli"], t:"1316-12-16", b:"Olcaytu öldü — Ebû Said Bahadır Han çocuk yaşta tahta çıktı", tur:"hukumdar",
+{ kimlik:"m-008047", taraflar:["ilhanli"], t:"1316-12-13", b:"Olcaytu öldü — Ebû Said Bahadır Han çocuk yaşta tahta çıktı", tur:"hukumdar",
   onem:4, dunya:1, kapsam:"ic", etiket:["hukumdar","olum","konu-kisiler","konu-hanedan"],
   yer_id:"Sultâniye",
   d:"1316 yılında Olcaytu Han'ın ölümü üzerine tahta henüz çocuk yaştaki oğlu Ebû Said Bahadır Han çıktı. Hükümdarın tecrübesizliğinden ve atabegi Emîr Sevinç'in ölümünden istifade eden Vezir Tâceddin Ali Şah idareyi eline aldı. İlhanlı'da emîrlerin hükümdarın yerine geçmesi bu boşlukla başlar ve devleti yirmi yıl sonra dağıtacak olan yapı burada kurulur.",
-  kaynak:"ilhanlilar" },
+  kaynak:"ilhanlilar; TDV İslâm Ansiklopedisi, 'Olcaytu Han' (Osman Gazi Özgüdenli, c.33, s.345-347, 2007): \"27 Ramazan 716 (13 Aralık 1316) tarihinde Sultâniye’de vefat eden Olcaytu\" (islamansiklopedisi.org.tr/olcaytu-han)",
+  ic_not:"DÜZELTME (EMRELİC, 9 Aralık 2026; MACAIR emri): eski t 1316-12-16; TDV 13 Aralık 1316 (27 Ramazan 716). 1582 öncesi kaynak günü yazılır (Jülyen). İkinci bağımsız kaynak bu turda okunmadı; tek kaynak (TDV). Eski 16 Aralık gününün kaynağı bilinmiyor." },
 
 // ───────────────────────── EBÛ SAİD VE EMÎR ÇOBAN (1317-1335)
 

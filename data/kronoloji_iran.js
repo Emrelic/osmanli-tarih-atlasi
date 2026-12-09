@@ -385,10 +385,11 @@ window.KRONOLOJI_IRAN = [
 // === EK MADDELER — ilk taslak 76'da kaldı, 100-150 hedefi için genişletildi ===
 
 // -- A/B eki: İlhanlı fetreti ve Timurlu-Türkmen dönemi zenginleştirme --
-{ kimlik:"m-007929", t:"1304-05-21", b:"Olcaytu (Öljeytü) Şiîliği kabul etti", tur:"din", onem:3, dunya:1, kapsam:"ic",
+{ kimlik:"m-007929", t:"1309-01-01", b:"Olcaytu (Öljeytü) Şiîliği kabul etti", tur:"din", onem:3, dunya:1, kapsam:"ic",
   etiket:["din","siyaset","konu-siyasi","konu-din"],
   d:"[İlhanlı] Gazan Han'ın kardeşi ve halefi Olcaytu, saltanatının ortasında Şiî mezhebini benimsedi ve başkenti Sultâniye'yi imar etti; bu, üç yüzyıl sonra Safevîlerin resmî mezhep ilan edeceği Şiîliğin İran'daki hükümdar seviyesindeki ilk ciddi devlet desteği örneklerinden biridir.",
-  kaynak:"Encyclopaedia Iranica, madde: ULJAYTU", yer_id:"Bağdat" },
+  kaynak:"Encyclopaedia Iranica, madde: ULJAYTU; TDV İslâm Ansiklopedisi, 'Olcaytu Han' (Osman Gazi Özgüdenli, c.33, s.345-347, 2007): \"Olcaytu Han önceleri Sünnî iken 709 (1309-10) yılında Şiî (İmâmiyye/İsnâaşeriyye) mezhebini benimsemiştir\" (islamansiklopedisi.org.tr/olcaytu-han)", yer_id:"Bağdat",
+  ic_not:"DÜZELTME (EMRELİC, 9 Aralık 2026; MACAIR emri): eski t 1304-05-21 TDV ile çelişiyordu. TDV: Şiîliğe geçiş 709 (1309-10) yılında; gün yok. Hicrî 709 = Haziran 1309 – Mayıs 1310; t yalnız yıl düzeyinde 1309-01-01 yapıldı, 'yalnız yıl teyitli; gün teyitsiz'. 1304 tarihi Olcaytu'nun tahta çıkışıdır (19 Temmuz 1304 = 15 Zilhicce 703, TDV; devletler.js m-023680 ayrı kayıt)." },
 { kimlik:"m-008673", t:"1370-04-09", b:"Timur, Mâverâünnehir'de tek hâkim oldu", tur:"kurulus", onem:3, dunya:2, kapsam:"dis",
   etiket:["siyaset","kurulus","konu-siyasi"],
   d:"[Timurlu] Semerkant merkezli Çağatay Hanlığı topraklarında iç çekişmeleri kazanan Timur, kendi hânedanının temelini attı; on bir yıl sonra bu güç tabanından İran'a yönelecekti.",
