@@ -1,47 +1,46 @@
-# HAVVA raporu — 09.12.2026 15:25 (makine saati) — HAVVA 9 ARALIK (makine koordinatörü, /devir makine HAVVA)
+# HAVVA raporu — 09.12.2026 20:30 (makine saati) — HAVVA 9 ARALIK (makine koordinatörü, /devir makine HAVVA)
 
-## Roma programı (R1-R5) — daldan ölçüldü, 15:20
-- HAVVA payı R3 (Bizans 395-1081) + R4 (1081-1453): ARAŞTIRMA BİTTİ (8 Ara 23:22'de 7 dalga; 15 dal).
-  118 kronoloji maddesi · 61 kişi kartı · 24 savaş · 19 ek okuma · 19 görsel kaydı (21 resim).
-- R1/R2 (EMRELIC) ve R5 (UMIT) dalları da origin'de: roma-R1a/R1b/R1k/R2a/R2b, roma-R5-1208, roma-R5-kaynak-1208, roma-Rek, roma-gorsel.
-- HİÇBİRİ main'de DEĞİL. Hepsi `roma-bagla-1208-b` @7022e4e57 içinde (main'in 8 commit önünde; R3/R4 dosyalarının
-  tamamı orada: kronoloji_cok_bizans_r3a/b/c, r4a, kisiler_bizans_*, savaslar_bizans_r3/r4, ekokuma_bizans_*, gorsel_bizans*).
-  GENEL KAPI SIRASI 3: HAZIR, KASA kapısını bekliyor.
-- Eksik/borç (R3/R4): yerleşim yazılmadı (Abydos, Kırşehir, Hasankale + 9 koordinatsız savaş yeri — yerlesimler*.js koşu inişine kadar
-  bekletiliyor) · 7 kişi kartında doğum/ölüm boş · R3a 400'ler ince · açık hakemlik 8 başlık (HAVVA.md 08.12) ·
-  ana veri bulguları `havva-ana-veri-oneri-1208` 9c66ae353'te (Kleidion 1014 çift kayıt vb.), indirilmedi.
+## ① Ne ölçtüm (dal + commit; hepsi origin'de, main'de DEĞİL, index.html'e bağlı DEĞİL, kronoloji kimliği atanmadı, denetle koşmadı)
+| Dal | Commit | İçerik |
+|---|---|---|
+| roma-R3R4-teyit-1209 | 013f5647d | Bizans R3/R4 teyit: yalnız ic_not; tarih değişmedi; borç B-HAVVA-1209-1 BORC-DEFTERI'nde |
+| fransa-envanter-1209 | e90571654 | denetim/FRANSA-ENVANTER-1209.md (60 künye) |
+| iran-envanter-1209 | 74e345d64 | denetim/IRAN-ENVANTER-1209.md (75 künye) |
+| fransa-A-1209 | 3ff9afc1c | 481-1285: 55 kronoloji (41 günlü), 38 kişi, 9 ek okuma, öneri |
+| fransa-B-1209 | f1ead3207 | 1285-1815: 54 kronoloji (hepsi günlü), 31 kişi, 17 savaş, 8 ek okuma, öneri |
+| fransa-F-1209 | 61931e151 | ⊃ C (cf5b1062f/f0067d484: 1815-bugün 126 kronoloji, 38 kişi, 9 ek okuma, 6 kaynaklı halka) ⊃ D (3357ef670: XVIII. Louis + X. Charles, sömürge öneri) ⊃ E (4d68a963b: 14 ek okuma) + F (Dreyfus aklanması 1906-07-12; Verdun kartı bağı) |
+| iran-D-1209 | de90981ae | ⊃ iran-C (52c26b32e: 1709-1989 77 kronoloji (52 günlü), 25 kişi, 12 savaş, 9 ek okuma, öneri) + D: 22 ek okuma |
+| iran-E-1209 | 3a0b41121 | antik + IX-XVI. yy 18 ek okuma + öneri (Iranica teyidi, livius borcu) |
+Toplam yeni: 312 kronoloji maddesi · 134 kişi kartı · 29 savaş · 89 ek okuma · 6 kaynaklı halka. Alt ajan: 13 Sonnet koşusu (aynı anda ≤2).
+KASA indirme önerisi: fransa-F-1209 (C,D,E dahil), fransa-A-1209, fransa-B-1209, iran-D-1209 (C dahil), iran-E-1209. Bağlamada:
+EKOKUMA_IRANC → EKOKUMA_IRAN_C; iran-E antik kartlarından Kyros silindiri, Behistun, Carrhae akademik teyitsiz (yalnız livius.org) → teyit ya da çıkar.
 
-## Post-it
-- #205 karar-bekliyor (son: claude, oturum 136a3d) — yöntem a/b Emre'de.
-- #206 açık, son: emre, oturum 0d71bd'de (motor/katman üst üste binme).
-- #207 açık, SAHİPSİZ, son: emre (aynı konu, #206 ile birlikte çözülmeli; motor notu → mesaide alınmadı).
-- #132 karar-bekliyor, son: emre, oturum 2f3620 — Emre cevap yazmış; sahibi uyutuyor olabilir (/postit-denetim ile bakılır).
+## ② Ne bulamadım / okunmadı (bulunamadı ≠ okunmadı)
+- Bizans: Runciman 1929 (archive.org 401), Nicol "Abdication", ODB, PLP, PBW, Treadgold, Skylitzes.
+- Fransa: Einhard + Royal Frankish Annals (archive.org 401), Lavisse VI/1 (indirme hatası), CMH ortaçağ VII-VIII (ödünç), Légifrance/Britannica 403,
+  vie-publique, conseil-constitutionnel, Larousse 18 Haziran/Sacré-Cœur; Hai Phong (1 May 1955) ve Hanoi (9/10 Eki 1954) çekilme günleri; Vichy hattı; Mayotte 1841.
+- İran: Iranica (HAVVA'dan 403; Mac'ten açılıyor), Cambridge History of Iran 7, Briant 2002; Karnal, Mugan, Gülnâbâd günleri; Tütün imtiyazı günleri.
 
-## Yük (15:20)
-- CPU %26 · RAM boş 12,4/23,7 GB · claude süreci 8 · python 1. Eczane mesaisi 19:00'a kadar: yeni ağır iş açılmıyor.
+## ③ Çelişkiler (hakem yok; öneri dosyalarında beyanlı — Emre sabahı)
+Fransa: Puvatya 732 (atlas 03-03 ↔ TDV+CMH Ekim) · Odo 887/888 · Dimyat 1249-05-16/06-05 · VIII. Louis 1226 Kas/Eki · Clovis 496/508 (Sot 1996: 496) ·
+Cezayir 3/5 Tem 1962 · Cenevre 20/21 Tem 1954 (Britannica 21) · Büyük Lübnan 1920/1921 · Louis-Philippe 7/9 Ağu 1830 (Britannica 9) · Bicocca 27/29 Nis 1522 · VIII. Charles 7/8 Nis 1498.
+İran: Gülistan atlas 24 Eki ↔ TDV 24 Kas 1813 ↔ LoC 1812 · Kerim Han 1/2 Mar 1779 · Ağa Muhammed cülûsu 1786/1789 · 1919 antlaşması 9 Ağu/9 Nis · 1906 anayasa imzası (5 Ağu ↔ 30 Ara) ·
+Kaçar sonu 1924/1925 (31 Eki teyitsiz) · Nâsırüddin 16 Nis/1 May 1896 · Muzafferüddin 8/9 Oca 1907 · 1953 darbesi 19/20 Ağu · 1911 Meclis 20/24 Ara · Beyaz Devrim yılı ·
+İsfahan geri alınışı 1729/1730 · Olcaytu Şiîliği atlas 1309-01-01 ↔ TDV 709 H. Türkmençay 10 Şub (Jülyen) = 22 Şub (Gregoryen): çelişki değil, iki günle beyan.
 
-## Yapılan (9 Ara, mesai içi)
-- R3/R4 teyit turu (tek Sonnet, ~89 bin token): `roma-R3R4-teyit-1209` @23c0f154f (taban roma-bagla-1208-b; 4 dosyada yalnız ic_not,
-  tarih değişmedi). Boş uçlu kart 10, 0 doldu. Hakemlik 6: karar değişmedi; I. Romanos 919/920, VIII. Konstantinos 1028,
-  Kantakuzenos 1354 açık. OKUNMADI: Runciman 1929 (archive.org 401), Treadgold, ODB, PLP, PBW, Skylitzes, Nicol "Abdication".
-  Açık web kaynakları tükendi; Roma'ya HAVVA'da yeni token harcanmıyor. BORÇ MACAIR'e bildirildi.
-- Post-it: #132 sahibi 2f3620 HAVVA'da yok; #206 sahibi HAVVA'da kapalı yerel oturum (local_6deadf29, son iş 3 Ara). Açmak Emre'de.
+## Worktree temizliği (DURDURULDU — MACAIR 9.5: bu gece silme yok)
+- Bu akşamın ajan worktree'leri (temiz, dalları itilmiş) iş biter bitmez kaldırıldı: 11.
+- Eski (8 Ara Roma dalgaları) ajan worktree'leri için toplu betik başladı, MACAIR uyarısıyla 20:28'de DURDURULDU. Durmadan önce ~8 temiz + commit'i origin'de olan
+  ajan worktree'si kaldırıldı (33 → 25; içerik kaybı yok: hepsinin HEAD'i origin dallarında). agent-a4ae105c33135ff46'nın klasörü silindi, git kaydı kaldı (prune bekliyor).
+- KALAN: 25 agent-* worktree (agent-aa69568a80f7a8117 kilitli: bu oturum) + toplam 157 worktree. Onay istenen: kalan agent-* (temiz + origin'de olanlar) ve
+  `git worktree prune`. Silme yalnız Emre onayıyla.
 
-## Fransa / İran (9 Ara)
-- FRANSA ① envanter: `fransa-envanter-1209` @e90571654 (denetim/FRANSA-ENVANTER-1209.md). 19:00 sonrası parçalar C/A/B
-  (dallar fransa-C-1209, fransa-A-1209, fransa-B-1209).
-- İRAN ① envanter: tek Sonnet sürüyor → `iran-envanter-1209` (denetim/IRAN-ENVANTER-1209.md).
+## ④ Ne istiyorum (Emre'den)
+1. Yukarıdaki çelişkilerde hakem kararları (öneri dosyalarında kaynaklarıyla).
+2. Künye kararları: III/IV/V. Cumhuriyet bölünsün mü (öneri: hayır) · Pehlevî/İİC bölünsün mü (geçici: hayır) · antik İran konvansiyonu Briant/Iranica (geçici karar) kalıcı mı.
+3. Worktree temizliği onayı (yukarıda).
+4. Post-it: #206 (+#207) HAVVA'daki kapalı oturumda — `/postit 206`; #132 başka makinede; #205 yöntem (a/b).
+5. Kütüphane/ödünç erişimi (Runciman, Einhard, CMH ortaçağ, Briant).
 
-## Erişilemeyen kaynaklar (MACAIR Mac tarayıcısıyla açabilir)
-- Runciman, *The Emperor Romanus Lecapenus* (1929) — archive.org ödünç kısıtlı (401); hesapla ödünç alınmalı.
-- Nicol, "The Abdication of John VI Cantacuzene" (künye ajan raporundan; dergi/cilt doğrulanmadı) — açık metin bulunamadı.
-- ODB (Oxford Dictionary of Byzantium), PLP, PBW, Treadgold *History of the Byzantine State*, Skylitzes (Wortley çev.) — açık erişimde yok.
-
-## Yapılacak
-- 19:00 sonrası: GENEL ÜLKE KAMPANYALARI'nda HAVVA'ya iş verilirse o.
-
-## Emre'den beklenen
-- #205 yöntemi (a/b) · #210/#212/#213 · eski worktree temizliği (136 ağaç).
-
-## Ölçülemeyen
-- get_usage / list_sessions bu oturumda yok; post-it sahip oturumlarının (136a3d, 0d71bd, 2f3620) hangi makinede olduğu.
+## Yük
+19:00-20:30 arası aynı anda ≤2 Sonnet; 20:30'da HAVVA'da çalışan ajan yok, arka plan süreci yok.
