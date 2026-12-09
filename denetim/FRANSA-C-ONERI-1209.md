@@ -60,3 +60,10 @@ Kronolojide `odak_yer` yalnız `yerlesimler*.js`'te ad: alanıyla bulunan adlara
 6. XVIII. Louis ve X. Charles kişi kartları (EB1911 slug 404, TDV tek madde bulunamadı; «TDV'de yok» denmez).
 7. Okunamayan: defense.gouv.fr / cheminsdememoire (boş/yankı), Légifrance (403), Britannica.com (403), vie-publique.fr (503/404), conseil-constitutionnel (404).
 8. Kronoloji maddelerinde Marne, Verdun, Dien Bien Phu gibi askerî olayların Savunma Bakanlığı teyidi okunmadı; Larousse destek düzeyi, hakemli akademik teyit BORÇ.
+
+## 9 Ara ek — Britannica (MACAIR 9.5, Mac tarayıcısı; sayfa metninden birebir)
+- **Cenevre 1954:** britannica.com/event/Geneva-Accords — "agreements were finally signed on July 21 between the French and Vietnamese, Laotian, and Cambodian representatives"; "Final Declaration of the Geneva Conference (July 21, 1954)". → künye t 21 Tem 1954 Britannica ile uyumlu; Avalon + Larousse 20 Tem. 1-2 eşitlik: üçüncü bağımsız kaynak gerek (Fransızca imza 20 Tem gece yarısından sonra mı tartışması). Karar yok.
+- **XVIII. Louis:** britannica.com/biography/Louis-XVIII — "On May 2, Louis XVIII promised a constitutional monarchy" (Saint-Ouen); "on May 3, 1814, Louis was welcomed by Parisians". 6 Nis 1814 ve ölüm günü bu sayfada geçmiyor → okunmadı. Kart için ölüm günü hâlâ teyitsiz.
+- **Louis-Philippe:** britannica.com/biography/Louis-Philippe — "declared 'king of the French' on August 9, 1830". 7 Ağu (Meclis oylaması) sayfada yok. → 9 Ağu bir kaynak daha kazandı; 7/14 Ağu teyitsiz.
+- **Cezayir 1962:** britannica.com/event/Algerian-War — yalnız "fought from 1954 to 1962"; 3/5 Temmuz günü sayfada YOK → okunmadı (çelişki sürüyor).
+- **X. Charles:** tahmini adres (biography/Charles-X-king-of-France) 404 → okunmadı.
