@@ -86,3 +86,10 @@
 - Dolgu 02:50 dilim 155/236; bitince çıkış kodu zaman.txt; 0 ise KOSU-YAYIN.md inişi (kosu-inis-1206 worktree'sine önce bak).
 - UMIT künye kaynak (en çok 9 parti) sürüyor; LAB çelişki listesini bağımsız doğruluyor; EMRELIC bekliyor; HAVVA oturumu requires_action (Emre ekranına bakmalı).
 - Sabah Emre'ye: KASA onayı · HAVVA ekranı · #175/#186/#193 sahipsiz bırak · tam ekran penceresi · hassas madde 6 sorusu (lab-hassas-madde-1209) · LAB/UMIT sonuçlarının veriye işlenmesi.
+
+
+## DOLGU BİTTİ — 9 Aralık 12:44 (MACAIR 8.75)
+- Dolgu 236/236 tamam, çıkış kodu 6: ÇAKIŞMA (dolgu x dolgu, kabul 0) 31 çift / 7915 km2; duvar aşımı 0; yalıtılan hata 0.
+- Kural gereği İNİŞ YAPILMADI (çıkış 6). dolgu.js üretildi: ~/atlas-kosu-mac.noindex/agac/data/dolgu.js (153 MB, 169348 kayıt).
+- Sıradaki: 31 çakışma çiftini ölç (hangi devletler/kesitler) ve nedenini bul; düzeltme motor işi, ayrı oturum + Emre kararı.
+- origin/main hâlâ 55d3e97ce; KASA kapısı (dil-ac -> kunye-duzeltme-1209 @e12c6ad25) 12:25'te sürüyordu.
