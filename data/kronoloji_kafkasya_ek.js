@@ -15,7 +15,7 @@ window.KRONOLOJI_KAFKASYA_EK = [
   yer_id:"Derbend",
   d:"Kafkas direnişinin imamı Şeyh Şâmil, oğulları Gazi Muhammed ve Muhammed Şâfiî ile birlikte Rus kuvvetlerine teslim olmak zorunda kaldı. Bu, Dağıstan-Çeçenistan imamlığının sonudur; yakın yerleşim olarak Derbend gösterildi (Gunib yerleşim listesinde yok).",
   kaynak:"AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://islamansiklopedisi.org.tr/seyh-samil — «sonunda oğulları Gazi Muhammed ve Muhammed Şâfiî ile birlikte teslim olmak zorunda kaldı (6 Eylül 1859).»",
-  ic_not:"TDV yalnız 6 Eylül 1859 (Gregoryen) verir; Jülyen 25 Ağustos karşılığı TDV sayfasında yazmıyor (okunmadı), devletler.js künyesindeki '25 Ağustos' bu sayfadan doğrulanmadı. Gunib adı TDV özetinde alınmadı; yer devletler.js künyesinden." },
+  ic_not:"TDV yalnız '6 Eylül 1859' yazar, TAKVİMİ BELİRTMEZ. 6 Eylül Gregoryen ise Jülyen karşılığı 25 Ağustos 1859 (1859'da fark 12 gün) = devletler.js künyesindeki '25 Ağustos': TUTARLI VARSAYIM, takvim beyanlı, kesin sayılmaz (künyedeki '25 Ağustos' TDV sayfasında yok, okunmadı). KOORDİNATÖR MAC'TE OKUDU (MACAIR 9.5, 9 Aralık 2026, birebir): TDV /seyh-samil «Şâmil, ailesi ve 400 müridiyle Gunib’e çekildi. Ruslar 21 Ağustos’ta 70.000 kişilik bir orduyla Gunib’e ulaştılar… teslim olmak zorunda kaldı (6 Eylül 1859)»; ertesi gün Temirhanşura. Gunib TDV'de geçer (yer_id Derbend en yakın mevcut yerleşim adı)." },
 
 { t:"1877-01-01", kesinlik:"yil", devlet:"osmanli", devletler:["osmanli","rusya"], b:"Kars'ın Rus işgaline uğraması (1877-78 savaşı)", tur:"isgal", onem:3, dunya:2, kapsam:"dis",
   etiket:["askeri","isgal","konu-askeri"],
