@@ -39,6 +39,12 @@ Kaynak: UMIT oturumunun ajan ve Mac okumaları. Hiçbiri hakemlenmedi; çözülm
 | 31 | Musa Çelebi künye f | `d:"musa-celebi"` 1410-02-13 ↔ künye f 1411-02-17 | Emre/HAVVA (`venedik-V11-1209`) |
 | 32 | Addis Ababa Antlaşması günü | Treccani Etiopia «dicembre 1896» ↔ atlas m-016529 1896-10-26 | (`habesistan-E5-1209`) |
 | 33 | Magdala | Treccani 13 Nisan 1868 ↔ atlas m-015898 1868-01-01 (yıl düzeyi), tek kaynak | (`habesistan-E5-1209`) |
+| 32b | GÜNCELLEME 32: Treccani «Addis Abeba» sayfası 26 Ekim (barışın bildirilmesi) ve 6 Ocak 1897 (onay) diyor, «dicembre 1896» YOK; atlasın 26 Ekim'iyle uyumlu görünür; 'Aralık' iddiasının kaynağı Mac'te aranmalı | (`habesistan-E1-1209`) |
+| 33b | GÜNCELLEME 33: Magdala 13 Nisan 1868 Treccani EI «batté l'esercito abissino a Magdala (13 aprile 1868)» (ajan okuması) → atlas m-015898 1868-01-01 yerine 1868-04-13 önerisi, tek kaynak | (`habesistan-E1-1209`) |
+| 35 | Bicapur düşüşü | TDV /adilsahiler 22 Eylül 1686 (= 4 Zilkade 1097) ↔ TDV /baburluler Âdilşâhîler'in hâkimiyeti tanıması 1687; atlas Bangalor/Vellor/Arcot kayıtları 1687'de biter | ikinci kaynak yok (`hindistan-H2b-1209`) |
+| 36 | Panipat I | TDV 20 Nisan 1526 (8 Receb 932) ↔ atlas 1526-04-21 | (`hindistan-H4-1209`) |
+| 37 | Somnat amacı | TDV Mahmûd-ı Gaznevî «din + servet» ↔ TDV Gazneliler «servet değil, din» | kaynak içi (`hindistan-H5-1209`) |
+| 38 | EMRELIC hakem bulguları (BİLGİ, MACAIR 9.5 aktarımı) | Akkâ kuşatma başı 28 Ağu 1189 (m-022872 26); II. Humus 30 Ekim 1281 (m-007666 29); Şîrkûh 23 Mart 1169 (vezirlik 26); `memluk` f 1250-05-01 önerisi: 1250 üç günüyle (satır 2) birleşik değerlendirilmeli | UMIT bu bulguları KENDİ okumadı |
 | 34 | Kırım/Memlük tartışma kartları | Kerek kurucusu (Foulque ↔ Payen le Bouteiller) ve veba 748/1347 ↔ 749/1348: iki bakış aynı ansiklopedinin iki maddesi, hakemli karşı kaynak okunmadı | (`memluk-M4-1209`) |
 
 ## B. Okunamayan / zayıf kaynak (çelişki değil, borç)
