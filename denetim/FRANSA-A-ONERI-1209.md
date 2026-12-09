@@ -14,7 +14,7 @@ Okunmayan: Einhard, Royal Frankish Annals, Fredegar, Persée/Gallica birincil ne
 | 3 | `data/kronoloji_sinir_once1281_geriye.js`: IX. Louis Dimyat'ı işgal etti **1249-05-16** | CMH VI böl. X: Kıbrıs'tan hareket 15 Mayıs, Dimyat önüne varış **5 Haziran 1249** | atlas tarihi Kıbrıs'tan hareket gününe yakın; iniş 5 Haziran. İkinci kaynak okunmadı. Dal maddesi 1249-06-05 olarak yazıldı. |
 | 4 | `kronoloji_cok_once1281_avrupa.js`: VIII. Louis ölür **1226-11-08** | CMH VI böl. IX: «died in the Auvergne in **October** 1226» | CMH VI tek kaynak; atlas günü başka kaynaktan geliyor olabilir (okunmadı). Hakem gerekli. |
 | 5 | Atlas Mansurah tarihi (varsa) | CMH VI: Mansurah «19 Aralık» | Okunan metin başka kaynaklarla teyitsiz, kronolojiye yazılmadı. |
-| 6 | Clovis vaftizi 496 | 508'i savunan kaynak OKUNMADI | CMH II 496 (25 Aralık). Hakemli karar için iki bağımsız ek kaynak aranmalı. |
+| 6 | Clovis vaftizi 496 | 508'i savunan kaynak OKUNMADI | CMH II 496 (25 Aralık). Hakemli karar için iki bağımsız ek kaynak aranmalı. **9 Ara ek (MACAIR, Persée'den okundu):** Michel Sot, "Le baptême de Clovis et l'entrée des Francs en romanité", *Bulletin de l'Association Guillaume Budé* 1996 n°1, s. 64-75 (persee.fr/doc/bude_0004-5527_1996_num_1_1_4304): "Le baptême de Clovis à Reims en 496…" — tek cümle, makalede 508 tartışması yok; zayıf teyit (genel çerçeve cümlesi, gün yok). 508'i savunan kaynak: bulunamadı (ikinci bağımsız makale okunmadı). Karar yok; 496 kalır. |
 
 Çelişki defteri satırı olarak: ÇELİŞKİ-1 (Puvatya Mart↔Ekim), ÇELİŞKİ-2 (Odo 887↔888), ÇELİŞKİ-3 (Dimyat 16 Mayıs↔5 Haziran),
 ÇELİŞKİ-4 (VIII. Louis Ekim↔8 Kasım). Hakemli araştırma yapılmadı (bu turda yalnız tek-kaynak okuma).
