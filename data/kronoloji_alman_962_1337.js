@@ -34,13 +34,13 @@ window.KRONOLOJI_ALMAN_962_1337 = [
 
 { t:"0983-06-29", devlet:"almanya", b:"Slav ayaklanması: Elbe Slavları Havelberg'e saldırdı", tur:"isyan", onem:4, dunya:2, kapsam:"ic", yer_id:"Havelberg",
   etiket:["savas","konu-siyasi"],
-  d:"Haziran 1983'te Elbe Slavları Havelberg'e saldırdı ve Sakson garnizonunu öldürdü. Ayaklanma I. Otto'nun doğuda yürüttüğü misyon çalışmasını yıktı.",
-  kaynak:"AÇILDI/OKUNDU: Deutsche Biographie «Otto II.» (deutsche-biographie.de/sfz74083.html) — ADB: «Am 29. Juni 983 griffen sie Havelberg an, machten die sächsische Besatzung nieder»; NDB: Haziran 983 büyük Slav ayaklanması, I. Otto'nun misyon eserini yok etti",
+  d:"Haziran 1983'te Elbe Slavları Havelberg'e saldırdı ve Sakson garnizonunu öldürdü.",
+  kaynak:"AÇILDI/OKUNDU: Deutsche Biographie «Otto II.» (deutsche-biographie.de/sfz74083.html) — ADB: «Am 29. Juni 983 griffen sie Havelberg an, machten die sächsische Besatzung nieder»",
   ic_not:"Jülyen kaynak günü (ADB). Aynı sayfada Cotrone yenilgisi 13.7.982 (NDB) / 13-15 Temmuz arasında (ADB, gün kesin değil) verilir; gün kesinleşmediği için ayrı madde yazılmadı." },
 
 { t:"0996-05-21", devlet:"almanya", b:"III. Otto Roma'da Aziz Petrus'ta imparator tacı giydi", tur:"hukumdar", onem:4, dunya:3, kapsam:"ic", yer_id:"Roma",
   etiket:["siyaset","konu-siyasi"],
-  d:"III. Otto, 21 Mayıs 996'da Aziz Petrus Bazilikası'nda Papa V. Gregor tarafından imparator tacı giydi.",
+  d:"III. Otto, 21 Mayıs 996'da Aziz Petrus'ta imparator tacı giydi.",
   kaynak:"AÇILDI/OKUNDU: Deutsche Biographie «Otto III.» (deutsche-biographie.de/sfz74084.html) — NDB: «der ihn am 21.5.996 in St. Peter zum Kaiser krönte»",
   ic_not:"Jülyen kaynak günü. Aynı sayfada başka tam tarih: ölümü 23 Ocak 1002 (ADB, Paterno)." },
 
@@ -68,11 +68,11 @@ window.KRONOLOJI_ALMAN_962_1337 = [
   kaynak:"AÇILDI/OKUNDU: Deutsche Biographie «Heinrich III.» (deutsche-biographie.de/sfz49299.html) — NDB: Sutri sinodunda Gregor VI. ve Silvester III. için görevden alma ilanı; ADB aynı gün (20 Aralık)",
   ic_not:"Jülyen kaynak günü. Arama özeti Clemens II maddesinin Roma sinodunu 23/24 Aralık verdiğini söyledi (açılmadı)." },
 
-{ t:"1046-12-25", devlet:"almanya", b:"III. Heinrich ve Agnes Roma'da imparator tacı giydi; II. Clemens papa oldu", tur:"hukumdar", onem:4, dunya:3, kapsam:"ic", yer_id:"Roma",
+{ t:"1046-12-25", devlet:"almanya", b:"III. Heinrich ve Agnes Roma'da imparator tacı giydi", tur:"hukumdar", onem:4, dunya:3, kapsam:"ic", yer_id:"Roma",
   etiket:["siyaset","din","konu-siyasi"],
-  d:"25 Aralık 1046'da Bamberg Piskoposu Suidger, II. Clemens adıyla papa seçildi; aynı gün III. Heinrich ve eşi Agnes Aziz Petrus'ta ondan imparatorluk tacını aldı.",
-  kaynak:"AÇILDI/OKUNDU: Deutsche Biographie «Heinrich III.» (deutsche-biographie.de/sfz49299.html) — NDB: «Am gleichen Tage empfing H. gemeinsam mit seiner Gemahlin Agnes von ihm die Kaiserkrone»; 25 Aralık papa seçimiyle aynı gün",
-  ic_not:"Jülyen kaynak günü. 25 Aralık günü NDB'de papa seçimi için açıkça yazılı, taç «aynı gün» ifadesiyle bağlanıyor. Aynı sayfada ölümü 5 Ekim 1056 (ADB/NDB) — ayrı madde." },
+  d:"25 Aralık 1046'da III. Heinrich ve eşi Agnes imparatorluk tacını aldı.",
+  kaynak:"AÇILDI/OKUNDU: Deutsche Biographie «Heinrich III.» (deutsche-biographie.de/sfz49299.html) — NDB: «Am gleichen Tage empfing H. gemeinsam mit seiner Gemahlin Agnes von ihm die Kaiserkrone»; 25 Aralık",
+  ic_not:"Jülyen kaynak günü. Aynı sayfada ölümü 5 Ekim 1056 (ADB/NDB) — ayrı madde." },
 
 { t:"1056-10-05", devlet:"almanya", b:"III. Heinrich Bodfeld'de öldü", tur:"olum", onem:3, dunya:2, kapsam:"ic", yer_id:"Bodfeld",
   etiket:["siyaset","konu-siyasi"],
@@ -110,9 +110,9 @@ window.KRONOLOJI_ALMAN_962_1337 = [
   kaynak:"AÇILDI/OKUNDU: Deutsche Biographie «Lothar III.» (deutsche-biographie.de/sfz70555.html) — ADB: «am 30. August wurde L. von Sachsen zum König gewählt»; NDB: «Am 13.9.1125 wurde L. von EB Friedrich von Köln in Aachen gekrönt»",
   ic_not:"Jülyen kaynak günü. 4 Haziran 1133 imparator tacı (ADB) ve ölümü 4 Aralık 1137 aynı sayfada; V. Heinrich'in ölümü 1125-05-23 başka dosyada kayıtlı." },
 
-{ t:"1133-06-04", devlet:"almanya", b:"III. Lothar ve Richenza Roma'da Papa II. Innocentius'tan taç giydi", tur:"hukumdar", onem:3, dunya:2, kapsam:"ic", yer_id:"Roma",
+{ t:"1133-06-04", devlet:"almanya", b:"III. Lothar ve Richenza Roma'da taç giydi", tur:"hukumdar", onem:3, dunya:2, kapsam:"ic", yer_id:"Roma",
   etiket:["siyaset","konu-siyasi"],
-  d:"Lothar ve eşi Richenza 4 Haziran 1133'te Papa II. Innocentius tarafından taçlandırıldı.",
+  d:"Lothar ve eşi Richenza 4 Haziran 1133'te Innocenz tarafından taçlandırıldı.",
   kaynak:"AÇILDI/OKUNDU: Deutsche Biographie «Lothar III.» (deutsche-biographie.de/sfz70555.html) — ADB: «Am 4. Juni 1133 wurden L. und Richenza durch Innocenz gekrönt»",
   ic_not:"Jülyen kaynak günü." },
 
@@ -140,7 +140,7 @@ window.KRONOLOJI_ALMAN_962_1337 = [
   etiket:["siyaset","konu-siyasi"],
   d:"Philipp'in seçimi Mart 1198'de Ichtershausen ve Mühlhausen'de yapıldı; Mainz'da 8 Eylül 1198'de taç giydi.",
   kaynak:"AÇILDI/OKUNDU: Deutsche Biographie «Philipp von Schwaben» (deutsche-biographie.de/sfz74515.html) — NDB: «zu Ichtershausen/Thür. u. Mühlhausen am 3. u. 8.3.1198»; ADB: «Am 6. März 1198 zu Ichtershausen ... am 8. zu Mühlhausen»; NDB: «Am 8.9.1198 ... gekrönt ... in Mainz»",
-  ic_not:"Jülyen kaynak günü. ÇELİŞKİ: Ichtershausen günü NDB 3 Mart, ADB 6 Mart; Mühlhausen için ikisi de 8 Mart. t = ortak gün olan 8 Mart (Mühlhausen)." },
+  ic_not:"Jülyen kaynak günü. ÇELİŞKİ: Ichtershausen için NDB 3 Mart 1198, ADB 6 Mart 1198 verir; Mühlhausen için iki kaynak da 8 Mart der. t = 8 Mart, çünkü iki kaynağın ortak günü yalnız Mühlhausen seçimidir; Ichtershausen günü çeliştiği için t'ye alınmadı." },
 
 { t:"1198-06-09", devlet:"almanya", b:"Welf partisi Otto IV'ü kral seçti: Alman tahtında çifte seçim", tur:"hukumdar", onem:4, dunya:2, kapsam:"ic", yer_id:"Köln",
   etiket:["siyaset","konu-siyasi"],
@@ -154,9 +154,9 @@ window.KRONOLOJI_ALMAN_962_1337 = [
   kaynak:"AÇILDI/OKUNDU: Deutsche Biographie «Philipp von Schwaben» (deutsche-biographie.de/sfz74515.html) — NDB: «als er am 21. Juni in der Bamberger Pfalz von Pfalzgf. Otto v. Wittelsbach ermordet wurde»; ADB: «am 21. Juni 1208 zu Bamberg ermordet»",
   ic_not:"Jülyen kaynak günü. Mekân ayrıntısı NDB'de 'Bamberger Pfalz', ADB'de 'bischöflichen Palaste'; gün iki kaynakta aynı." },
 
-{ t:"1209-10-04", devlet:"almanya", b:"IV. Otto Roma'da Papa III. Innocentius'tan imparator tacı giydi", tur:"hukumdar", onem:4, dunya:3, kapsam:"ic", yer_id:"Roma",
+{ t:"1209-10-04", devlet:"almanya", b:"IV. Otto Roma'da imparator tacı giydi", tur:"hukumdar", onem:4, dunya:3, kapsam:"ic", yer_id:"Roma",
   etiket:["siyaset","konu-siyasi"],
-  d:"Papa III. Innocentius, Otto'yu 4 Ekim 1209'da Aziz Petrus'ta imparator olarak taçlandırdı. Papa Otto'yu 18 Kasım 1210'da açıkça aforoz etti.",
+  d:"Otto, 4 Ekim 1209'da Aziz Petrus'ta imparator olarak taçlandırıldı. Papa Otto'yu 18 Kasım 1210'da açıkça aforoz etti.",
   kaynak:"AÇILDI/OKUNDU: Deutsche Biographie «Otto IV.» (deutsche-biographie.de/sfz74085.html) — NDB: «am 4.10.1209 im Petersdom zum Kaiser krönte»; NDB: «Am 18.11.1210 exkommunizierte der Papst O. öffentlich»",
   ic_not:"Jülyen kaynak günü. Aynı sayfada Bouvines 27 Temmuz 1214 (başka dosyada kayıtlı) ve ölümü 19 Mayıs 1218 (ADB)." },
 
@@ -166,11 +166,11 @@ window.KRONOLOJI_ALMAN_962_1337 = [
   kaynak:"AÇILDI/OKUNDU: Deutsche Biographie «Friedrich II.» (deutsche-biographie.de/gnd118535765.html) — NDB: «Am 5.12.1212 wurde F. in Frankfurt am Main von zahlreichen Fürsten zum König gewählt», «am 9.12. in Mainz durch EB Sigfrid gekrönt», «Am 25.7.1215 ... in Aachen»",
   ic_not:"Jülyen kaynak günü. Sicilya Altın Bullası (1212) ve imparator tacı 1220-11-22 başka dosyada kayıtlı." },
 
-{ t:"1213-07-12", devlet:"almanya", b:"Eger Altın Bulla'sı: II. Friedrich kilise-siyaset taleplerini prenslerin onayıyla tanıdı", tur:"antlasma", onem:3, dunya:2, kapsam:"ic", yer_id:"Cheb",
+{ t:"1213-07-12", devlet:"almanya", b:"Eger'de II. Friedrich kilise-siyaset taleplerini prenslerin onayıyla tanıdı", tur:"antlasma", onem:3, dunya:2, kapsam:"ic", yer_id:"Cheb",
   etiket:["siyaset","hukuk","konu-din"],
   d:"II. Friedrich 12 Temmuz 1213'te Eger'de, Alman prenslerinin onayıyla papanın kilise-siyaset taleplerinin hepsini tanıdı.",
   kaynak:"AÇILDI/OKUNDU: Deutsche Biographie «Friedrich II.» (deutsche-biographie.de/gnd118535765.html) — NDB: «Am 12.7.1213 erkannte F. in Eger mit Zustimmung der deutschen Fürsten alle kirchenpolitischen Forderungen ...» (sayfanın 100.000 karakterden sonrası okunmadı)",
-  ic_not:"Jülyen kaynak günü. 'Altın Bulla' adı bu sayfada geçmez; ad Deutsche Biographie'nin Siegfried II maddesinin arama özetinden gelir (sayfa açılmadı) — başlıktaki ad olarak tutuldu, d: yalnız NDB cümlesine dayanır." },
+  ic_not:"Jülyen kaynak günü." },
 
 { t:"1239-03-20", devlet:"almanya", b:"Papa, II. Friedrich'i ikinci kez aforoz etti", tur:"din", onem:4, dunya:2, kapsam:"ic", yer_id:"Roma",
   etiket:["din","siyaset","konu-din"],
@@ -235,11 +235,11 @@ window.KRONOLOJI_ALMAN_962_1337 = [
   kaynak:"AÇILDI/OKUNDU: Deutsche Biographie «Heinrich VII.» (deutsche-biographie.de/sfz53172.html) — NDB: «wählten sechs Kurfürsten in Frankfurt am 27.11.1308 H. zum römischen König»; «Am 6.1.1309 wurde H. in Aachen gekrönt»; ADB aynı seçim günü",
   ic_not:"Jülyen kaynak günü." },
 
-{ t:"1311-01-06", devlet:"almanya", b:"VII. Heinrich Milano'da Lombardların demir tacını aldı", tur:"hukumdar", onem:4, dunya:3, kapsam:"ic", yer_id:"Milano",
+{ t:"1311-01-06", devlet:"almanya", b:"VII. Heinrich Milano'da Lombardlar tacını aldı", tur:"hukumdar", onem:4, dunya:3, kapsam:"ic", yer_id:"Milano",
   etiket:["siyaset","konu-siyasi"],
   d:"VII. Heinrich 1310 sonbaharında az bir birlikle (yaklaşık 5.000 kişi) İtalya'ya hareket etti; yılbaşında Milano'ya girdi ve 6 Ocak 1311'de Lombardlar tacını aldı.",
   kaynak:"AÇILDI/OKUNDU: Deutsche Biographie «Heinrich VII.» (deutsche-biographie.de/sfz53172.html) — NDB: «wo er am 6.1.1311 die Krone der Langobarden empfing»; ADB: «Nur mit sehr geringer Mannschaft (etwa 5000 Mann) trat H. im Herbst 1310 den Zug nach Italien an»",
-  ic_not:"Jülyen kaynak günü. 'Demir taç' adı sayfada geçmez; başlıkta sayfadaki ifade kullanıldı sayılır (Lombardlar tacı)." },
+  ic_not:"Jülyen kaynak günü." },
 
 { t:"1312-06-29", devlet:"almanya", b:"VII. Heinrich Roma'da üç kardinal tarafından imparator tacı giydi", tur:"hukumdar", onem:4, dunya:3, kapsam:"ic", yer_id:"Roma",
   etiket:["siyaset","konu-siyasi"],
