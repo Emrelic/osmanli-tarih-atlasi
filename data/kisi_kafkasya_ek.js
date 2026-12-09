@@ -1,5 +1,5 @@
 // ============================================================================
-// KİŞİ KAYITLARI — KAFKASYA EK (G3, 9 Aralık 2026; 5 taslak kart)
+// KİŞİ KAYITLARI — KAFKASYA EK (G3, 9 Aralık 2026; 9 taslak kart)
 // Şema: data/kisiler.js (KISILER). KISILER'e eklenmez, siteye bağlanmadı.
 // Mükerrer kontrol: kisiler.js/padisahlar.js/kisi*.js'te Şamil ve Şirvanşah İbrahim yok.
 // Her kart TDV sayfasından WebFetch özetiyle okundu; Vikipedi yok. Mac teyidi bekliyor.
@@ -41,5 +41,29 @@ window.KISI_KAFKASYA_EK = [
     f: "1184", t: "1213", donem: "1184–1213 (hükümdarlık, Iranica)",
     not: "Gürcü altın çağı Tamar döneminde (Iranica: 1184-1213). Başka kaynaklarda 1184-1212 görülür (Iranica arama özeti); Iranica EIr X/4 sayfasında 1212 yoktur → 'Iranica 1213; 1212 okunmadı', ÇELİŞKİ ÇÖZÜLMEDİ. Gün okunmadı; f/t hükümdarlık yıllarıdır.",
     kaynak: "KOORDİNATÖR MAC'TE OKUDU (MACAIR 9.5, 9 Aralık 2026, birebir): Encyclopaedia Iranica «Georgia ii. History of» (Keith Hitchins, EIr X/4 s.464-470) https://www.iranicaonline.org/articles/georgia-ii-history-/ — «Bagrat III (1008-14), brought the various principalities together to form a united Georgian state, and David II 'the Builder' (1089-1125), laid the foundations for Georgia's golden age during the reign of Queen Tamara (1184-1213)» (tek kaynak Iranica; yalnız yıl aralığı, gün yok)"
+  },
+  {
+    id: "kafkasya-kisi-aleksandre-ii-kaheti", devlet: "kaheti-kralligi", tur: "yabanci-hukumdar", ad: "II. Aleksandre (Kaheti)",
+    f: "1574", t: "1605", donem: "1574–1605 (Kaheti hükümdarlığı, Iranica)",
+    not: "Kaheti kralı (Iranica: 1574-1605). f/t hükümdarlık yıllarıdır, doğum-ölüm değil; gün okunmadı.",
+    kaynak: "KOORDİNATÖR MAC'TE OKUDU (MACAIR 9.5, 9 Aralık 2026; MACAIR'in aktardığı cümle parçaları): Encyclopaedia Iranica «Georgia ii. History of» (Keith Hitchins, EIr X/4 s.464-470) https://www.iranicaonline.org/articles/georgia-ii-history-/ — «Giorgi X of Kartli (1599-1605) and Aleksandre II of Kakheti (1574-1605)» (tek kaynak Iranica; yalnız yıl düzeyi, gün yok; cümle parçası tam okunmadı)"
+  },
+  {
+    id: "kafkasya-kisi-giorgi-x-kartli", devlet: "kartli-kralligi", tur: "yabanci-hukumdar", ad: "X. Giorgi (Kartli)",
+    f: "1599", t: "1605", donem: "1599–1605 (Kartli hükümdarlığı, Iranica)",
+    not: "Kartli kralı (Iranica: 1599-1605). f/t hükümdarlık yıllarıdır; gün okunmadı.",
+    kaynak: "KOORDİNATÖR MAC'TE OKUDU (MACAIR 9.5, 9 Aralık 2026; MACAIR'in aktardığı cümle parçaları): Encyclopaedia Iranica «Georgia ii. History of» (Keith Hitchins, EIr X/4 s.464-470) https://www.iranicaonline.org/articles/georgia-ii-history-/ — «Giorgi X of Kartli (1599-1605) and Aleksandre II of Kakheti (1574-1605)» (tek kaynak Iranica; yalnız yıl düzeyi, gün yok; cümle parçası tam okunmadı)"
+  },
+  {
+    id: "kafkasya-kisi-rostam-han-kartli", devlet: "kartli-kralligi", tur: "yabanci-hukumdar", ad: "Rüstem Han (Rostam Khan, Kartli valisi)",
+    f: "1632", t: "1658", donem: "1632–1658 (Kartli valisi, Iranica)",
+    not: "Safevî vesayetinde Kartli valisi (wālī; Iranica: 1632-58). Yıl düzeyi; doğum-ölüm okunmadı. Aynı sayfada Giorgi Saakadze'nin 'Mūrāv Beg' olarak ʿAbbās'ın müttefiki sayıldığı geçer (Saakadze kartı yazılmadı: yalnız bu parça okundu).",
+    kaynak: "KOORDİNATÖR MAC'TE OKUDU (MACAIR 9.5, 9 Aralık 2026; MACAIR'in aktardığı cümle parçaları): Encyclopaedia Iranica «Georgia ii. History of» (Keith Hitchins, EIr X/4 s.464-470) https://www.iranicaonline.org/articles/georgia-ii-history-/ — «Rostam Khan wālī of Kartli 1632-58» (MACAIR özeti) (tek kaynak Iranica; yalnız yıl düzeyi, gün yok; cümle parçası tam okunmadı)"
+  },
+  {
+    id: "kafkasya-kisi-giorgi-xi-kartli", devlet: "kartli-kralligi", tur: "yabanci-hukumdar", ad: "XI. Giorgi (Kartli)",
+    f: "1678", t: "1688", donem: "1678–1688 (Kartli hükümdarlığı, Iranica)",
+    not: "Kartli kralı (Iranica: 1678-88); 1696'da Sultan Hüseyin (Safevî) bağlamı; yaklaşık 1700'de Kirman beylerbeyi (MACAIR özeti; ayrıntı tam okunmadı). Yıl düzeyi, gün yok.",
+    kaynak: "KOORDİNATÖR MAC'TE OKUDU (MACAIR 9.5, 9 Aralık 2026; MACAIR'in aktardığı cümle parçaları): Encyclopaedia Iranica «Georgia ii. History of» (Keith Hitchins, EIr X/4 s.464-470) https://www.iranicaonline.org/articles/georgia-ii-history-/ — «Giorgi XI (1678-88)… 1696 Solṭān Ḥosayn»; «Giorgi XI beglarbegī of Kerman ~1700» (MACAIR özeti) (tek kaynak Iranica; yalnız yıl düzeyi, gün yok; cümle parçası tam okunmadı)"
   }
 ];
