@@ -74,7 +74,7 @@ window.KRONOLOJI_ALMAN_1871_1918 = [
   etiket:["siyaset","askeri","konu-askeri"],
   d:"Tirpitz'in hazırladığı ilk Filo Yasası (Flottengesetz) Reichstag tarafından kabul edildi. Sayfa aynı yıl 30 Nisan'da filo inşasını desteklemek üzere Alman Filo Derneği'nin (Deutscher Flottenverein) kurulduğunu da verir.",
   kaynak:"AÇILDI/OKUNDU: DHM LeMO Jahreschronik «1898» (dhm.de/lemo/jahreschronik/1898) — 28.3.: 'Das von General Alfred von Tirpitz ausgearbeitete erste Flottengesetz wird vom Reichstag verabschiedet'",
-  ic_not:"Görev metnindeki 1898-04-10 günü bu sayfada yok; okunmadı, kullanılmadı. LeMO'nun 28 Mart günü Reichstag kabulünü verir; Kaiser onayı/ilan günü okunmadı." },
+  ic_not:"Ön araştırmada anılan 1898-04-10 günü bu sayfada yok; okunmadı, kullanılmadı. LeMO'nun 28 Mart günü Reichstag kabulünü verir; Kaiser onayı/ilan günü okunmadı." },
 
 { t:"1899-12-23", devlet:"almanya", b:"Bağdat Demiryolu için ön imtiyaz anlaşması", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["diplomasi","ekonomi","antlasma","konu-diplomasi"],
@@ -124,11 +124,11 @@ window.KRONOLOJI_ALMAN_1871_1918 = [
   kaynak:"AÇILDI/OKUNDU: DHM LeMO Jahreschronik «1914» (dhm.de/lemo/jahreschronik/1914) — 10.8.: Goeben ve Breslau Dardanellen'e giriyor",
   ic_not:"Osmanlı-Alman ittifakı 1914-08-02 ayrı kayıtlıdır. Gemilerin Osmanlı donanmasına devri sayfada yok; yazılmadı. TDV'de 'Yavuz' maddesi bu oturumda açılmadı (okunmadı)." },
 
-{ t:"1916-08-01", devlet:"almanya", b:"Hindenburg Programı — 'topyekûn savaş' için seferberlik (ay hassasiyeti)", tur:"ekonomi", onem:4, dunya:3, kapsam:"ic", yer_id:"Berlin",
+{ t:"1916-08-01", gun:"Ağustos 1916", devlet:"almanya", b:"Hindenburg Programı — 'topyekûn savaş' için seferberlik (ay hassasiyeti)", tur:"ekonomi", onem:4, dunya:3, kapsam:"ic", yer_id:"Berlin",
   etiket:["siyaset","ekonomi","askeri","konu-askeri"],
   d:"Hindenburg ve Ludendorff'un Ağustos 1916 sonunda Yüksek Ordu Komutanlığı'nı devralmasından sonra 'Hindenburg Programı' denen 'topyekûn savaş' seferberliği ilan edildi. Sayfaya göre program cephane teminini ikiye, makineli tüfek ve topçu üretimini üçe katlamayı, askerlik hizmetini 16-60 yaş erkeklere genişletmeyi ve savaşla ilgili işlerde kadın zorunlu çalışmasını öngörüyordu.",
   kaynak:"AÇILDI/OKUNDU: DHM LeMO «Hindenburg-Programm» (dhm.de/lemo/kapitel/erster-weltkrieg/industrie-und-wirtschaft/hindenburg-programm) — OHL'nin devralınışı 'Ende August 1916', talepler 'zwei Tage später'; AÇILDI/OKUNDU: GHDI «The Hindenburg Program (1916)» (germanhistorydocs.org) — belge yalnız '1916'",
-  ic_not:"GÜN OKUNMADI: sayfalar yalnız 'Ağustos 1916 sonu' ve 'iki gün sonra' der; kesin gün yazılmadı. t = YYYY-MM-01 yer tutucudur (yalnız ay teyitli). 3. OHL'nin devralınışı (1916-08-29) ayrı maddedir." },
+  ic_not:"GÜN OKUNMADI: sayfalar yalnız 'Ağustos 1916 sonu' ve 'iki gün sonra' der; kesin gün yazılmadı. t = YYYY-MM-01 yer tutucudur (yalnız ay teyitli). 3. OHL'nin devralınışı (1916-08-29) ayrı maddedir. Ay hassasiyeti gun alanıyla (Ağustos 1916) gösterilir; t günü gerçek gün değildir." },
 
 { t:"1916-08-29", devlet:"almanya", b:"Falkenhayn'ın yerine Hindenburg ve Ludendorff 3. Yüksek Ordu Komutanlığı'nı devraldı", tur:"askeri", onem:4, dunya:3, kapsam:"ic", yer_id:"Berlin",
   etiket:["siyaset","askeri","konu-askeri"],
@@ -158,7 +158,7 @@ window.KRONOLOJI_ALMAN_1871_1918 = [
   etiket:["diplomasi","konu-diplomasi"],
   d:"Zimmermann imzalı Alman telgrafı, Meksika'ya savaşta ittifak ve cömert mali destek önerisini içeriyordu; telgraf 24 Şubat 1917'de Britanya tarafından Wilson'a verildi, haberi 1 Mart 1917'de Amerikan basınında geniş yer buldu.",
   kaynak:"AÇILDI/OKUNDU: US National Archives, Milestone Documents «Zimmermann Telegram» (archives.gov/milestone-documents/zimmermann-telegram) — Britanya 24 Şubat'ta Wilson'a verdi; basın 1 Mart 1917; metin: 'make war together, make peace together, generous financial support'; AÇILDI/OKUNDU: DHM LeMO Jahreschronik «1917» — 17.1.",
-  ic_not:"GÖREV METNİNDEKİ 16 OCAK: telgrafın gönderim günü archives.gov sayfasında yok (okunmadı); LeMO 17.1.'de 'Amerikan istihbaratı' deşifre etti der (bu, archives.gov'un Britanya anlatımıyla uyuşmaz; çelişki beyan edildi, madde bu günü taşımıyor). Avalon Project sayfası açılamadı: https://avalon.law.yale.edu/20th_century/zimmermann.asp — HTTP 404; history.state.gov açılmadı. t = basında yayım günü." },
+  ic_not:"ÖN ARAŞTIRMADA ANILAN 16 OCAK: telgrafın gönderim günü archives.gov sayfasında yok (okunmadı); LeMO 17.1.'de 'Amerikan istihbaratı' deşifre etti der (bu, archives.gov'un Britanya anlatımıyla uyuşmaz; çelişki beyan edildi, madde bu günü taşımıyor). Avalon Project sayfası açılamadı: https://avalon.law.yale.edu/20th_century/zimmermann.asp — HTTP 404; history.state.gov açılmadı. t = basında yayım günü." },
 
 { t:"1917-07-19", devlet:"almanya", b:"Reichstag 'Friedensresolution' kabul etti — ilhaksız barış çağrısı", tur:"siyaset", onem:4, dunya:3, kapsam:"ic", yer_id:"Berlin",
   etiket:["siyaset","diplomasi","konu-siyasi"],
