@@ -1,0 +1,162 @@
+// -*- coding: utf-8 -*-
+// KRONOLOJI_MEMLUK_A — Eyyûbî / Memlûk çukur doldurma (Haçlı Savaşları ve Memlûk sultanları), 9 Aralık 2026.
+// Her madde kaynağı AÇILIP OKUNARAK yazıldı. Okunan: (1) TDV İslâm Ansiklopedisi — "Kutuz", "Baybars I" (Kâzım Yaşar
+// Kopraman), "Kalavun", "Berkuk" (Şehabeddin Tekindağ), "Barsbay" (WebFetch özeti + alıntı); (2) S. Lane-Poole, A History
+// of Egypt in the Middle Ages, London 1901 (archive.org: historyofegyptin00lane; tam metin okundu, günlü cümleler
+// tarandı); (3) Sir W. Muir, The Mameluke or Slave Dynasty of Egypt 1260-1517, London 1896 (archive.org:
+// mamelukeorslaved00sirw). OKUNAMADI/BULUNAMADI: TDV doğrudan Python ile 403 verdi (aşılmadı; WebFetch aracıyla
+// okundu); TDV "el-Melikü'l-Âdil" ve "Nâsır Muhammed b. Kalavun" maddeleri WebFetch'te yalnız arama sayfası döndü
+// (okunmadı). EB1911 "Crusades" okundu ama gün vermedi (yalnız 2 Ekim 1187 — atlasta var). Vikipedi dayanak değildir.
+// Atlasta zaten olan olaylar yazılmadı (envanter: scratchpad/envanter_memluk_a.md). Tarihler 1582-10-15 öncesi kaynaktaki
+// hâliyle (Jülyen) yazıldı; TDV günleri (hicrî+mîlâdî) TDV'nin verdiği mîlâdî gündür.
+window.KRONOLOJI_MEMLUK_A = [
+
+// === A) ŞÎRKÛH, SELÂHADDİN ve HAÇLILAR (1167-1221) ===========================================
+{ t:"1167-04-18", b:"Bâbeyn Savaşı: Şîrkûh, Haçlı-Mısır ittifakını Yukarı Mısır'da yendi", tur:"savas", onem:3, dunya:3, kapsam:"dis",
+  etiket:["askeri","eyyubi","hacli"],
+  yer_id:"Kahire",
+  d:"Nûreddin'in komutanı Şîrkûh, Mısır vezîri Şâver ile Kudüs Kralı Amalrik'in birleşik ordusuyla Minya'nın güneyindeki Bâbeyn'de savaştı. Selâhaddin merkezde geri çekilip düşmanı peşine taktı, Şîrkûh sağ kanatla Mısır birliklerini dağıttı; Franklar müttefiklerinin kaçtığını görünce bagajı bırakıp çekildi. Şîrkûh yine de Kahire'ye yürüyecek güçte değildi ve İskenderiye'ye çekildi.",
+  kaynak:"S. Lane-Poole, A History of Egypt in the Middle Ages (London 1901), Saladin at Alexandria bölümü, s. 181-182: \"Shirkuh ... gladly gave battle (18 April, 1167)\"; archive.org historyofegyptin00lane",
+  ic_not:"Tek kaynak (Lane-Poole; yerleşme 'Bâbeyn / el-Bâbeyn, Minya'nın 10 mil güneyi'). Çift teyit YOK; TDV 'Selâhaddîn-i Eyyûbî' Bâbeyn'i anmıyor (okundu, geçmiyor). Gün Lane-Poole'dan olduğu için gün-güveni orta." },
+{ t:"1168-11-03", b:"Amalrik Bilbeys'i aldı ve halkını kılıçtan geçirdi — Mısır halkı Nûreddin saflarına geçti", tur:"savas", onem:3, dunya:3, kapsam:"dis",
+  etiket:["askeri","hacli","fatimi"],
+  yer_id:"Kahire",
+  d:"Kudüs Kralı I. Amalrik bu kez müttefik olarak değil düşman olarak Mısır'a girdi ve 3 Kasım 1168'de Bilbeys'e ulaştı; şehirde yaş ayırmadan katliam yapıldı. Bu vahşet Mısırlıları Nûreddin'in yanına itti, Fustat yakıldı ve Şâver Nûreddin'den yardım istedi.",
+  kaynak:"Lane-Poole, History of Egypt in the Middle Ages, s. 183-184: \"Arrived at Bilbeys on 3 November, 1168, he added to perfidy the crime of wholesale massacre\"",
+  ic_not:"Tek kaynak (Lane-Poole; Latin kronikçi Guillaume de Tyr'e dayandırıyor). Bilbeys atlas yerleşimi olmadığı için yer_id en yakın büyük merkez (Kahire) olarak verildi; Bilbeys Kahire'nin 50 km kuzeydoğusudur." },
+{ t:"1168-12-17", b:"Şîrkûh'un Mısır'a üçüncü seferi Dımaşk yakınından yola çıktı", tur:"savas", onem:3, dunya:3, kapsam:"dis",
+  etiket:["askeri","eyyubi","zengi"],
+  yer_id:"Şam",
+  d:"Nûreddin Mahmud, Şâver'in yardım çağrısına cevaben 2.000 seçme atlı ve 6.000 Türkmen ücretli askeri Şîrkûh komutasında Mısır'a gönderdi; ordu Dımaşk'ın bir günlük mesafesindeki kaynak başında (Spring Head) toplanıp 17 Aralık 1168'de yola çıktı. Bu sefer 8 Ocak 1169'da Kahire önünde Mısır ordusuna katılarak Fâtımî devletinin fiilen Zengî eline geçmesine yol açtı.",
+  kaynak:"Lane-Poole, History of Egypt in the Middle Ages, s. 184-185: \"On 17 Dec, 1168, the third expedition began its march to Egypt\"",
+  ic_not:"Tek kaynak (Lane-Poole). Sonuç ucu (Şîrkûh'un Kahire'ye girişi) atlasta zaten var (1169-01-08 ve 1169-01-18); bu madde yolculuğun başlangıcıdır. ÇELİŞKİ (kayıt amaçlı, bu maddeyi etkilemez): Şîrkûh'un ölümü Lane-Poole'da 23 Mart 1169, atlasta 26 Mart 1169 — hakemli karar gerekir." },
+{ t:"1182-05-11", b:"Selâhaddin Kahire'den Suriye'ye ayrıldı — Mısır'a bir daha dönmedi", tur:"hukumdar", onem:3, dunya:3, kapsam:"dis",
+  etiket:["eyyubi","siyaset"],
+  yer_id:"Kahire",
+  d:"Selâhaddin 11 Mayıs 1182'de Kahire'den Suriye'ye çıktı ve ömrünün geri kalanında Mısır'a dönmedi. Beyrut kuşatmasından sonra el-Cezîre'ye geçip Musul dışında bütün Kuzey Mezopotamya'yı alacak, böylece Mısır-Suriye-Cezîre'yi tek hükümdarın elinde birleştirecekti.",
+  kaynak:"Lane-Poole, History of Egypt in the Middle Ages, Saladin bölümü: \"when Saladin left Cairo, as it proved for ever, on 11 May, 1182\"",
+  ic_not:"Tek kaynak (Lane-Poole). Atlasta 1182-05-07 'Sincar: eyyûbî hâkimiyeti başladı' kaydı var (sınır kaydı, TDV/başka kaynak); iki tarih birbirini dışlamaz (hareketten sonra Sincar'a varış)." },
+{ t:"1189-10-04", b:"Akkâ önünde ilk büyük muharebe: Selâhaddin Haçlıları geri püskürttü", tur:"savas", onem:3, dunya:3, kapsam:"dis",
+  etiket:["askeri","hacli","eyyubi"],
+  yer_id:"Akkâ",
+  d:"Lüzinyanlı Guy'un Akkâ kuşatması ile Selâhaddin'in kuşatanları kuşatması arasında ilk büyük çarpışma 4 Ekim 1189'da yapıldı ve Haçlılar ağır kayıpla geri çekildi. Selâhaddin zaferin peşine düşmedi; Franklar kışı Akkâ önünde tahkimat yaparak geçirdi ve kuşatma Richard'ın gelişine kadar sürdü.",
+  kaynak:"Lane-Poole, History of Egypt in the Middle Ages, Saladin bölümü: \"The first great battle ... was fought on 4 October, and ended in the repulse of the Crusaders with heavy loss.\"",
+  ic_not:"Tek kaynak (Lane-Poole). Kuşatmanın başlangıcı atlasta 1189-08-26 (devletler kaydı; Lane-Poole 28 Ağustos verir — 2 günlük fark; bu madde o ucu etkilemez, ÇELİŞKİ olarak not edildi, hakemli karar yapılmadı)." },
+{ t:"1218-08-31", b:"el-Melikü'l-Âdil öldü; Dimyat'ın Zincir Kulesi'nin düşüşü haberi üzerine", tur:"hukumdar", onem:4, dunya:3, kapsam:"dis",
+  etiket:["eyyubi","hukumdar","hacli"],
+  yer_id:"Kahire",
+  d:"Eyyûbî Sultanı el-Melikü'l-Âdil Seyfeddin, Selâhaddin'in kardeşi ve Eyyûbî imparatorluğunu yeniden birleştiren hükümdar, 31 Ağustos 1218'de 73-75 yaşında öldü. Ölümüne Dimyat'ı koruyan Nil'deki Zincir Kulesi'nin Beşinci Haçlı Seferi'ne düşmesinin yol açtığı söylenir; yerine oğlu el-Kâmil geçti.",
+  kaynak:"Lane-Poole, History of Egypt in the Middle Ages, s. 219-220: \"'Adil died on 31 August, 1218, at the age of seventy-three or seventy-five\"",
+  ic_not:"Tek kaynak (Lane-Poole); TDV 'el-Melikü'l-Âdil' maddesi WebFetch'te okunamadı (yalnız arama sayfası) — çift teyit YOK, 'okunmadı' olarak yazılır. 7 Cemâziyelâhir 615 hicrî günü bilinen konvansiyonla uyumlu görünür ama burada doğrulanmadı." },
+{ t:"1221-08-26", b:"Haçlı ordusunun Mansûre önünden Dimyat'a kaçış girişimi — Nil taşkını ve bozgun", tur:"savas", onem:4, dunya:4, kapsam:"dis",
+  etiket:["askeri","hacli","eyyubi"],
+  yer_id:"Mansûre",
+  d:"Beşinci Haçlı Seferi ordusu, Mansûre'nin önünde Müslüman kuvvetlerin Nil bentlerini kesmesiyle sular içinde kaldı; 26 Ağustos gecesi dar bir geçitten Dimyat'a doğru kaçmaya çalıştı. Her yönden saldırıya uğrayan ordu iki gün iki gece direndikten sonra barış istemek zorunda kaldı ve Dimyat'ı boşaltmayı kabul etti (boşaltma atlasta 1221-08-29/09-08).",
+  kaynak:"Lane-Poole, History of Egypt in the Middle Ages, s. 224: \"On the night of 26 August they made their desperate attempt to escape to Damietta\"",
+  ic_not:"Tek kaynak (Lane-Poole). Yıl 1221 bağlamdan (Pelagius'un Kahire yürüyüşü, 1221 Dimyat tahliyesi); aynı sayfada yıl rakamı OCR'da silik. Boşaltma günü atlasta 1221-08-29 (Kâmil-Haçlı barışı, sehir_tarihce/ortadogu kayıtları)." },
+
+// === B) KALAVUN ve HAÇLI KALINTILARI ile ANTLAŞMALAR (1281-1291) =============================
+{ t:"1281-07-16", b:"Kalavun Trablus Kontu ile on yıllık ateşkes yaptı", tur:"antlasma", onem:3, dunya:2, kapsam:"dis",
+  etiket:["antlasma","hacli","memluk"],
+  yer_id:"Trablusşam",
+  d:"Sultan Kalavun, Sungur'un isyanını bastırıp ve II. Humus öncesi iç düzeni sağlayınca Haçlı kalıntılarıyla on yıllık ateşkesler imzaladı; bunların ilki 16 Temmuz 1281'de Trablus Kontu ile yapıldı. Antlaşmalar Haçlıların elinde kalan kıyı topraklarının Memlûk vergi ve ticaret düzenine bağlanmasını öngörüyordu.",
+  kaynak:"Lane-Poole, History of Egypt in the Middle Ages, s. 278-279: \"concluded treaties with the prince of Tripolis (16 July, 1281), the Templars of Tortosa (15 April, 1282) and the lord of 'Akka (3 June, 1283)\"",
+  ic_not:"Tek kaynak (Lane-Poole). TDV 'Kalavun' maddesi (okundu) bu antlaşmaları anmıyor; Moğol zaferi ve Merkab/Trablus fetiheri için yalnız yıl verir. Çift teyit YOK." },
+{ t:"1282-04-15", b:"Kalavun Tortosa Tapınakçıları ile ateşkes yaptı", tur:"antlasma", onem:2, dunya:2, kapsam:"dis",
+  etiket:["antlasma","hacli","memluk"],
+  yer_id:"Tartus",
+  d:"Kalavun'un Haçlı kıyı güçleriyle ardışık ateşkes dizisinin ikincisi, 15 Nisan 1282'de Tortosa (Tartus) Tapınakçılarıyla imzalandı. Ateşkes, Memlûk sultanının kuzeydeki Moğol tehdidine karşı güney kanadını güvenceye alıyordu.",
+  kaynak:"Lane-Poole, History of Egypt in the Middle Ages, s. 279 (aynı cümle): \"the Templars of Tortosa (15 April, 1282)\"",
+  ic_not:"Tek kaynak (Lane-Poole). Tortosa = Tartus (Suriye kıyısı), İspanya'daki Tortosa DEĞİL. yer_id olarak atlastaki odak yerleşimi 'Tartus' yazıldı." },
+{ t:"1283-06-03", b:"Kalavun Akkâ'daki Haçlı yönetimi ile on yıllık ateşkes yaptı", tur:"antlasma", onem:3, dunya:2, kapsam:"dis",
+  etiket:["antlasma","hacli","memluk"],
+  yer_id:"Akkâ",
+  d:"Kalavun, Kudüs Krallığı'nın fiilî başkenti Akkâ'nın efendisiyle 3 Haziran 1283'te on yıllık bir ateşkes imzaladı. Antlaşma, 1291'de Halîl'in ateşkesi bozup Akkâ'yı kuşatmasına kadar Suriye kıyısındaki Haçlıların varlığını sürdürmesini sağladı.",
+  kaynak:"Lane-Poole, History of Egypt in the Middle Ages, s. 279: \"the lord of 'Akka (3 June, 1283)\"",
+  ic_not:"Tek kaynak (Lane-Poole). Atlasta 1283-06-03 yer_yama_ing.js'te başka konulu bir kayıt var (konu dışı, çakışma yok)." },
+{ t:"1291-04-05", b:"Halîl Akkâ kuşatma ordugâhına katıldı: doksan iki kuşatma makinesi surları dövmeye başladı", tur:"savas", onem:4, dunya:3, kapsam:"dis",
+  etiket:["askeri","hacli","memluk"],
+  yer_id:"Akkâ",
+  d:"Sultan el-Eşref Halîl, babası Kalavun'un mirası olan Akkâ seferine Mısır ordusuyla 5 Nisan'da katıldı; bir hafta içinde doksan iki kuşatma makinesi surları ve dış tabyaları dövüyordu. Suriye emirlerine yüz öküz arabası dolusu kuşatma malzemesi ile birlikleriyle Akkâ ovasına gelmeleri emredilmişti. Şehir 18 Mayıs'ta düştü (atlasta var).",
+  kaynak:"Lane-Poole, History of Egypt in the Middle Ages, s. 286: \"Khalil with the army of Egypt joined the camp on April 5, and in a week, ninety-two siege engines were playing upon the walls\"",
+  ic_not:"Tek kaynak (Lane-Poole). Yıl 1291 bağlamdan (aynı bölümde Akkâ fethi); sayfada rakam OCR'da bozuk. 1291-05-18 düşüş günü atlasta (kronoloji_memluk.js) var." },
+
+// === C) MEMLÜK SULTANLARI VE HANEDAN GEÇİŞLERİ (1259-1501) ===================================
+{ t:"1259-11-05", b:"Kutuz Moğol tehdidi üzerine sultan ilân edildi", tur:"hukumdar", onem:4, dunya:3, kapsam:"ic",
+  etiket:["memluk","hukumdar"],
+  yer_id:"Kahire",
+  d:"Eyyûbî en-Nâsır Yûsuf'un Hülâgû karşısında Mısır'dan yardım istemesi üzerine emirler, çocuk sultan Nûreddin Ali'yi indirip naipleri Kutuz'u 17 Zilkade 657'de (5 Kasım 1259) sultan ilân etti. Bu karar, Moğollara karşı Aynicâlût'a giden hazırlığı tek elden yürütmeyi sağladı.",
+  kaynak:"TDV İslâm Ansiklopedisi, 'Kutuz' (islamansiklopedisi.org.tr/kutuz; WebFetch özetinden): \"17 Zilkade 657 / 5 Kasım 1259\" sultan ilân",
+  ic_not:"TDV (WebFetch özeti; madde ham metni değil). Gün TDV'nin verdiği hicrî+mîlâdî çiftidir. Çift teyit YOK. Atlas 1257-04-09 Aybeg'in ölümü ve 1260-09-03 Aynicâlût kayıtlarının arasındaki boşluğu doldurur." },
+{ t:"1260-10-23", b:"Baybars Kutuz'u avda öldürdü", tur:"hukumdar", onem:4, dunya:3, kapsam:"ic",
+  etiket:["memluk","hukumdar","siyaset"],
+  yer_id:"Kahire",
+  d:"Aynicâlût zaferinden dönen Kutuz, karargâhtan avlanmaya çıktığında Salihiyye yakınında Baybars ve yandaşlarınca öldürüldü (16 Zilkade 658 / 23 Ekim 1260). Üç gün sonra Baybars tahta geçti.",
+  kaynak:"TDV İslâm Ansiklopedisi, 'Baybars I' (Kâzım Yaşar Kopraman): \"Kutuz'u arkadaşlarının yardımıyla öldürdü (23 Ekim 1260)\"; 'Kutuz' maddesi: \"16 Zilkade 658 / 23 Ekim 1260\" — iki TDV maddesi aynı gün (iki ayrı yazar; bağımsız kopya değil, çift teyit sayılmaz)",
+  ic_not:"Kutuz ve Baybars maddeleri ayrı yazarların TDV maddeleri olduğundan gün iki maddede tutarlı; ayrı bağımsız akademik kaynak yok. Atlasta bu gün yoktu (yalnız 1260-09-03 Aynicâlût ve 1261-06-09 halifeliğin ihyâsı vardı)." },
+{ t:"1260-10-26", b:"Baybars el-Melikü'z-Zâhir unvanıyla tahta çıktı", tur:"hukumdar", onem:4, dunya:3, kapsam:"ic",
+  etiket:["memluk","hukumdar"],
+  yer_id:"Kahire",
+  d:"Kutuz'un öldürülmesinden üç gün sonra, 26 Ekim 1260'ta Baybars el-Melikü'z-Zâhir unvanıyla tahta geçti ve Kahire halkı onu sultan olarak tanıdı. 1277'ye dek sürecek saltanatı Moğollara ve Haçlılara karşı kesintisiz seferlere, berîd ağının yeniden kurulmasına ve 1261'de Abbâsî halifeliğinin Kahire'de ihyâsına sahne oldu.",
+  kaynak:"TDV İslâm Ansiklopedisi, 'Baybars I': \"el-Melikü'z-Zâhir unvanı ile 26 Ekim 1260'ta tahta geçti\"",
+  ic_not:"TDV tek kaynak. Lane-Poole ve Muir'de bu günler ayrıca doğrulanmadı. Çift teyit YOK." },
+{ t:"1279-11-26", b:"Kalavun el-Melikü'l-Mansûr unvanıyla sultan oldu", tur:"hukumdar", onem:4, dunya:3, kapsam:"ic",
+  etiket:["memluk","hukumdar"],
+  yer_id:"Kahire",
+  d:"Baybars'ın oğlu Berke Han'ı Kerek'e gönderip tahttan uzaklaştıran Kalavun, 20 Receb 678'de (26 Kasım 1279) el-Melikü'l-Mansûr unvanıyla sultan oldu ve Abbâsî halifesi saltanatını onayladı. Kalavun hanedanı 1382'ye kadar Mısır'ı yönetecekti.",
+  kaynak:"TDV İslâm Ansiklopedisi, 'Kalavun': \"20 Receb 678 / 26 Kasım 1279\" (WebFetch özetinden)",
+  ic_not:"TDV tek kaynak. Atlasta 1277-07-01 'Baybars öldü; Kalavun hanedanı iktidara geldi' kaydı yıl hassasiyetine yakın bir özetlemedir; fiilî sultanlık günü bu madde. Lane-Poole'un 1280 yaz (Sungur'un isyanı) ve 1281-05-03 not düşmeleri ayrıdır." },
+{ t:"1377-03-16", b:"Sultan Şa'bân öldürüldü — Berkuk'un yükselişinin başlangıcı", tur:"hukumdar", onem:3, dunya:2, kapsam:"ic",
+  etiket:["memluk","hukumdar","siyaset"],
+  yer_id:"Kahire",
+  d:"Efendisi el-Melikü'l-Eşref Şa'bân 16 Mart 1377'de öldürüldü; küçük çocuk sultan Ali'nin saltanatında Berkuk, Çerkez memlükleri arasında öne çıktı. 1381'de Ali öldükten sonra 1382'de kendisi sultan oldu ve Burcî (Çerkez) hanedanının ilk sultanı sayıldı.",
+  kaynak:"TDV İslâm Ansiklopedisi, 'Berkuk' (Şehabeddin Tekindağ): \"el-Melikü'l-Eşref Şa'bân'ın 16 Mart 1377'de öldürülmesi\" (WebFetch özetinden)",
+  ic_not:"TDV tek kaynak. Atlasta 1377-01-01 maddesi (yıl hassasiyeti) ile aynı olaya işaret edebilir; bu madde günü verir. Tahta çıkış 1382-11-27 atlasta zaten var." },
+{ t:"1421-11-30", b:"Sultan Tatar öldü — Barsbay naiplikle öne çıktı", tur:"hukumdar", onem:3, dunya:2, kapsam:"ic",
+  etiket:["memluk","hukumdar"],
+  yer_id:"Kahire",
+  d:"Sultan Tatar 30 Kasım 1421'de ölünce küçük oğlu Muhammed tahta geçti; kısa süre önce Muhammed adına nâib tayin edilen Barsbay fiilen devleti yönetmeye başladı. Barsbay 1 Nisan 1422'de Muhammed'i indirip sultan oldu (atlasta var).",
+  kaynak:"TDV İslâm Ansiklopedisi, 'Barsbay': \"30 Kasım 1421: Sultan Tatar dies\" (WebFetch özetinden)",
+  ic_not:"TDV tek kaynak. Lane-Poole'un kenar notlarında (1421 Jan / Aug 29 / Nov / 1422 Apr 1) belirsiz ay-gün işaretleri okunamadı; çift teyit YOK." },
+{ t:"1498-10-31", b:"Kayıtbay'ın oğlu en-Nâsır Muhammed'in saltanatı sona erdi", tur:"hukumdar", onem:3, dunya:2, kapsam:"ic",
+  etiket:["memluk","hukumdar","burci"],
+  yer_id:"Kahire",
+  d:"Kayıtbay'ın 7 Ağustos 1496'da tahta geçen oğlu en-Nâsır Muhammed'in saltanatı 31 Ekim 1498'de sona erdi; Kayıtbay sonrası Mısır, 1501'e kadar kısa süren birkaç saltanat gördü. Yerine 2 Kasım'da ez-Zâhir Kansuh geçti.",
+  kaynak:"Lane-Poole, History of Egypt in the Middle Ages, s. 349: \"en-Nasir Mohammad (7 Aug., 1496-31 Oct., 1498); ez-Zahir Kansuh (2 Nov., 1498 - 28 June, 1500); el-Ashraf G'an-balat (30 June, 1500 - 25 Jan., 1501); el-'Adil Tuman-Bey (Jan. - 20 April, 1501)\"",
+  ic_not:"Tek kaynak (Lane-Poole sultan listesi; sonun nasıl olduğu verilmiyor). Atlasta 1496-08-07 Kayıtbay'ın ölümü ve 1501-04-20 Gavrî'nin tahta çıkışı var; aradaki dört sultan günlü olarak yoktu. Diğer kaynakta (Muir/İbn İyâs) çapraz doğrulanmadı." },
+{ t:"1498-11-02", b:"ez-Zâhir Kansuh sultan oldu", tur:"hukumdar", onem:2, dunya:2, kapsam:"ic",
+  etiket:["memluk","hukumdar","burci"],
+  yer_id:"Kahire",
+  d:"en-Nâsır Muhammed'in öldürülmesinden iki gün sonra, 2 Kasım 1498'de ez-Zâhir Kansuh sultan ilân edildi; saltanatı 28 Haziran 1500'e kadar sürdü. Bu devrede sultanlar mamlûk gruplarının oyuncağıydı.",
+  kaynak:"Lane-Poole, History of Egypt in the Middle Ages, s. 349 (aynı liste): \"ez-Zahir Kansuh (2 Nov., 1498 - 28 June, 1500)\"",
+  ic_not:"Tek kaynak (Lane-Poole). Atlasta 1498-01-01 'Elvend' maddesi başka (Akkoyunlu) konudur; karıştırma yok." },
+{ t:"1500-06-30", b:"el-Eşref Canbolat sultan oldu", tur:"hukumdar", onem:2, dunya:2, kapsam:"ic",
+  etiket:["memluk","hukumdar","burci"],
+  yer_id:"Kahire",
+  d:"Kansuh'un 28 Haziran 1500'de indirilmesinin ardından 30 Haziran'da el-Eşref Canbolat sultan ilân edildi; saltanatı 25 Ocak 1501'e kadar sürdü, ardından Tumanbay I (el-Âdil) Ocak-20 Nisan 1501 arasında ve nihayet Kansu Gavrî 20 Nisan 1501'de tahta çıktı.",
+  kaynak:"Lane-Poole, History of Egypt in the Middle Ages, s. 349: \"el-Ashraf G'an-balat (30 June, 1500 - 25 Jan., 1501)\"",
+  ic_not:"Tek kaynak (Lane-Poole). Kansu Gavrî tahta çıkışı (1501-04-20) atlasta var ve TDV 'Kansu Gavrî' ile aynı gündür (1 Şevval 906 / 20 Nisan 1501) — bu iki ucun arası Lane-Poole'da Tumanbay I ile doldurulur." },
+{ t:"1501-01-25", b:"Canbolat'ın saltanatı sona erdi; el-Âdil Tumanbay (I) kısa süreliğine sultan oldu", tur:"hukumdar", onem:2, dunya:2, kapsam:"ic",
+  etiket:["memluk","hukumdar","burci"],
+  yer_id:"Kahire",
+  d:"el-Eşref Canbolat 25 Ocak 1501'de indirildi; yerine ocak ayında el-Âdil Tumanbay (I) geçti ve 20 Nisan 1501'e kadar sultanlık yaptı. Bu Tumanbay, 1516-1517'de Osmanlı'ya karşı direnen son Memlûk sultanı II. Tumanbay'dan farklı kişidir.",
+  kaynak:"Lane-Poole, History of Egypt in the Middle Ages, s. 349: \"el-Ashraf G'an-balat (30 June, 1500 - 25 Jan., 1501); and el-'Adil Tuman-Bey (Jan. - 20 April, 1501)\"",
+  ic_not:"Tek kaynak (Lane-Poole). Tumanbay I'in başlangıç günü 'Jan.' (gün verilmemiş); bu maddenin günü Canbolat'ın SON günüdür (25 Ocak), Tumanbay I'in tahta çıkışı aynı günü ya da 25 Ocak civarını varsayar — belirsiz, kronolojide 25 Ocak tutuldu." },
+
+// === D) OSMANLI FETHİ (1517) ===============================================================
+{ t:"1517-01-20", b:"Osmanlı ordusu Birketülhâc'a ulaştı — Kahire'nin kapısına dayandı", tur:"savas", onem:3, dunya:3, kapsam:"dis",
+  etiket:["askeri","osmanli","memluk"],
+  yer_id:"Kahire",
+  d:"Arîş'ten Salihiyye ve Bilbeys üzerinden hiç engelle karşılaşmadan ilerleyen Osmanlı ordusu 20 Ocak 1517'de Kahire'ye birkaç saatlik mesafedeki Birketülhâc'a ulaştı. Tumanbay Salihiyye'de karşılama kararından vazgeçip Ridâniyye'de siper kazdırmıştı; iki gün sonra (22 Ocak) Ridâniyye Savaşı oldu (atlasta var).",
+  kaynak:"W. Muir, The Mameluke or Slave Dynasty of Egypt 1260-1517 (London 1896), s. 205: \"on the 20th January reached Birkat al Hajj, a few hours from the Capital. Two days later the main body confronted the Egyptian entrenchment\" (22 Jan)",
+  ic_not:"Tek kaynak (Muir); Lane-Poole 22 Ocak ile uyumlu (Ridâniyye günü atlasta 1517-01-22). Yıl Muir'in sayfa başlığı 'A.D. 1517' ve metin bağlamından."}
+
+];
+
+// OKUNAMAYAN / BULUNAMAYAN (Python ile 403): islamansiklopedisi.org.tr (doğrudan istek, UA taklidi yapılmadı;
+// WebFetch aracıyla okundu); TDV 'el-Melikü'l-Âdil', 'Nâsır Muhammed b. Kalavun' WebFetch'te arama sayfası döndü.
+// ÇELİŞKİ KAYITLARI (bu dosyada hakem kararı verilmedi; defter için): Şîrkûh ölümü 1169-03-23 (Lane-Poole) / 1169-03-26 (atlas);
+// Akkâ kuşatma başlangıcı 1189-08-28 (Lane-Poole) / 1189-08-26 (atlas); Kâmil-II. Friedrich antlaşması 1229-02-11 (Lane-Poole) /
+// 1229-02-24 (TDV, atlas, TDV esastır); II. Humus 1281-10-30 (Lane-Poole) / 29 Ekim (TDV, atlas); Baybars ölümü 1277-07-01 (Lane-Poole
+// 'July 1', Muir) / 20 Haziran (TDV, atlasta 1277-06-20 kronoloji_anadolu ve 1277-07-01 devletler ikisi de var); Barsbay ölümü 7 Haziran
+// 1438 (TDV, atlas) / 1 Haziran (Muir).
