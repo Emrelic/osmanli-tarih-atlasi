@@ -8,7 +8,9 @@ Mevcut kayıtlara dokunulmadı. Aşağıdakiler ÖNERİDİR; hakemli karar (en a
 - Durum: **hakemli karar tamamlanmadı.**
 - Bu oturumda yalnız bir ARAMA ÖZETİ görüldü (sayfa açılıp okunmadı): yasa 16 Mart 1935 tarihli, RGBl. I 1935 Nr. 28 s. 369; DHM LeMO "wehrpflicht-1935" ve Avalon (1654-ps) da 16 Mart'ı gösteriyor. Bu özet "okunmadı" sayılır.
 - Öneri: mevcut atlas kaydı (16 Mart) KALIR; `ic_not` taslağı: "USHMM 17 Mart'ı verir (duyuru/uygulama günü olabilir); yasa tarihi 16 Mart 1935 (RGBl. I Nr. 28 s. 369). Teyit: DHM LeMO wehrpflicht-1935, Avalon 1654-ps — OKUNMADI, açılacak."
-- Yapılacak: DHM LeMO sayfası ve Avalon 1654-ps açılıp okunur; ikisi 16 Mart derse "çift teyit" yazılır.
+- GÜNCELLEME (MACAIR bildirdi, UMIT sayfayı kendisi okumadı): MACAIR Mac tarayıcısıyla DHM LeMO "Die Wiedereinführung der allgemeinen Wehrpflicht 1935" (https://www.dhm.de/lemo/kapitel/ns-regime/aussenpolitik/wehrpflicht-1935) sayfasını açıp okudu: "führte das Deutsche Reich am 16. März 1935 ... die allgemeine Wehrpflicht wieder ein"; "Gesetz über den Aufbau der Wehrmacht"; Luftwaffe (Göring) 9 Mart 1935.
+- KARAR (MACAIR): atlas 16 Mart KALIR. `ic_not` metni: "LeMO 16 Mart (okundu, MACAIR); USHMM 17 Mart (arama özeti, okunmadı; ilan/duyuru günü olabilir); RGBl. I 1935 Nr. 28 s. 369, 16 Mart (arama özeti, okunmadı). İkinci bağımsız akademik kaynak bulunamadı: tek okunmuş kaynak + RGBl künyesi."
+- Yapılacak: Avalon 1654-ps açılıp okunursa ikinci kaynak sayılır; o zamana kadar tek okunmuş kaynak.
 
 ### Ç2 — Stalingrad, m-018270 (1943-02-02)
 - Durum: **araştırılmadı** (yalnız A8 ajanının raporu: DHM güney cep 31 Ocak, kuzey cep 2 Şubat 1943 teslim).
