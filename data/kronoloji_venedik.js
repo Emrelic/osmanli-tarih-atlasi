@@ -87,7 +87,7 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-007769", t:"1291-05-18", b:"Akkâ'nın düşüşü — Levant ticaretinin yeniden kurulması", tur:"kriz", onem:3, dunya:3, kapsam:"dis", yer_id:"Akkâ",
   etiket:["ekonomi","din","konu-siyasi","konu-ekonomi","konu-din"],
   d:"Haçlı devletlerinin son limanı düşünce Venedik'in Suriye kıyısındaki ayrıcalıklı üsleri sona erdi. Cumhuriyet ticaretini Memlük Mısır'ı ve Karadeniz üzerinden yeniden kurdu; papalık ambargolarına rağmen Müslüman devletlerle çalışma geleneği burada başlar.",
-  kaynak:"TDV İslâm Ansiklopedisi, 'HALÎL b. KALAVUN' — AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://islamansiklopedisi.org.tr/halil-b-kalavun — «17 Cemâziyelevvel 690 (18 Mayıs 1291) akşamı Templier şövalyelerinin tarikat binası dışında» (Akkâ'nın tamamı Müslümanların eline geçti; Templier binası ayrı cümlede 28 Mayıs) · atlas günü 18 Mayıs ile örtüşür" },
+  kaynak:"TDV İslâm Ansiklopedisi, 'HALÎL b. KALAVUN' — AJAN ALINTISI MAC'TE HENÜZ DOĞRULANAMADI (9 Aralık 2026: koordinatör TDV maddesinde yalnız 'saltanat 11 Kasım 1290'u okudu; Akkâ'nın düşüş günü cümlesi çekilen kısımda bulunamadı; '18 Mayıs 1291' alıntısı tam metinde yeniden aranacak): https://islamansiklopedisi.org.tr/halil-b-kalavun — «17 Cemâziyelevvel 690 (18 Mayıs 1291) akşamı Templier şövalyelerinin tarikat binası dışında» (Akkâ'nın tamamı Müslümanların eline geçti; Templier binası ayrı cümlede 28 Mayıs) · atlas günü 18 Mayıs ile örtüşür" },
 
 { kimlik:"m-007837", t:"1297-02-28", b:"Serrata — Büyük Konsey'in kapanması", tur:"reform", onem:5, dunya:1, kapsam:"ic", yer_id:"Venedik",
   etiket:["anayasa","reform","konu-islahat","konu-hukuk"],
