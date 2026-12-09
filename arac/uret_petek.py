@@ -684,7 +684,8 @@ _ONB_ISLETIM = {"MOTOR_SUREC_ISCI", "MOTOR_SUREC_ISCI_NO", "MOTOR_SUREC_DIZIN",
                 "MOTOR_DEVAM_DIZIN", "MOTOR_PARALEL_ISCI", "MOTOR_PARALEL_KAPALI",
                 "MOTOR_NABIZ_SN", "MOTOR_ISCI_BETIK", "MOTOR_ONBELLEK_DIZIN",
                 "MOTOR_ONBELLEK_KAPALI", "MOTOR_ONBELLEK_BUDA_GUN",
-                "MOTOR_EZBER_TAVAN", "MOTOR_EZBER_TAVAN_PUAN"}
+                "MOTOR_EZBER_TAVAN", "MOTOR_EZBER_TAVAN_PUAN",
+                "MOTOR_EGIM_AB_KAPALI", "MOTOR_NEHIR_AB_KAPALI"}
 _ONB_TUZ = json.dumps({
     "surum": "onbellek-1",
     "motor": _MOTOR_IZI,
@@ -3415,7 +3416,7 @@ def kapat(g, yaricap=0.15, engel=None):
 # (`_VARLIK_ONBELLEK` ~15 sn/çağrı, `_KUS_ONBELLEK`, `_DOLGU_ONBELLEK`) DOKUNULMADI.
 # MOTOR_EZBER_TAVAN=0 ⇒ sınırsız (eski davranış). İŞLETİM değişkenidir, tuza girmez.
 # MOTOR_EZBER_TAVAN_PUAN (varsayılan 0 = sınırsız) `_PUAN_ONBELLEK`e ayrı tavan.
-EZBER_TAVAN = int(os.environ.get("MOTOR_EZBER_TAVAN", "128") or "0")
+EZBER_TAVAN = int(os.environ.get("MOTOR_EZBER_TAVAN", "2048") or "0")
 EZBER_TAVAN_PUAN = int(os.environ.get("MOTOR_EZBER_TAVAN_PUAN", "0") or "0")
 _EZBER_YOK = object()
 
@@ -7157,12 +7158,15 @@ def havuza(mp, halka_hav, halka_ix, parca_hav, parca_ix):
     for parca in mp:
         ks = []
         for halka in parca:
-            k = json.dumps(halka, separators=(",", ":"))
+            # 16-bayt blake2b anahtar: çok KB'lık JSON dizgesini sözlükte tutmaz (~1,5–2 GB RAM kazancı,
+            # çıktı bit bit aynı).
+            k = _hlo.blake2b(json.dumps(halka, separators=(",", ":")).encode("ascii"),
+                             digest_size=16).digest()
             j = halka_ix.get(k)
             if j is None:
                 j = len(halka_hav); halka_hav.append(halka); halka_ix[k] = j
             ks.append(j)
-        pk = json.dumps(ks, separators=(",", ":"))
+        pk = tuple(ks)
         j = parca_ix.get(pk)
         if j is None:
             j = len(parca_hav); parca_hav.append(ks); parca_ix[pk] = j
