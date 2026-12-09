@@ -60,7 +60,7 @@ window.KRONOLOJI_ALMAN_1815_1871 = [
 
 { t:"1848-03-05", devlet:"alman-konfederasyonu", b:"Heidelberg Toplantısı: Frankfurt'ta Vorparlament toplanmasının kararı", tur:"siyaset", onem:3, dunya:2, kapsam:"ic", yer_id:"Heidelberg",
   etiket:["siyaset","konu-siyasi"],
-  d:"Muhalefet milletvekilleri Heidelberg'de toplanarak Frankfurt am Main'de bir Vorparlament (ön meclis) toplanması kararını aldı; bu karar ulusal meclis seçimlerine giden yolu açtı.",
+  d:"Muhalefet milletvekilleri Heidelberg'de toplanarak Frankfurt am Main'de bir Vorparlament (ön meclis) toplanması kararını aldı.",
   kaynak:"AÇILDI/OKUNDU: DHM LeMO Jahreschronik «1848» (dhm.de/lemo/jahreschronik/1848) — «5.3.: Heidelberger Versammlung … Vorparlament in Frankfurt»",
   ic_not:"" },
 
@@ -102,27 +102,27 @@ window.KRONOLOJI_ALMAN_1815_1871 = [
 
 { t:"1849-05-26", devlet:"prusya", b:"Üç Kral İttifakı (Dreikönigsbündnis): Prusya, Hannover, Saksonya birlik politikasında anlaştı", tur:"antlasma", onem:3, dunya:2, kapsam:"ic", yer_id:"Berlin",
   etiket:["antlasma","siyaset","konu-siyasi"],
-  d:"Hannover ve Saksonya, küçük-Alman birleşmesini Prusya önderliğinde hedefleyen birlik politikasını kabul etti; ittifak sonradan Erfurt Birliği girişiminin dayanağı oldu.",
+  d:"Hannover ve Saksonya, küçük-Alman birleşmesini Prusya önderliğinde hedefleyen birlik politikasını kabul etti.",
   kaynak:"AÇILDI/OKUNDU: DHM LeMO Jahreschronik «1849» (dhm.de/lemo/jahreschronik/1849) — «26. Mai: Dreikönigsbündnis … Hannover und Saxony … kleindeutsche Einigung»",
   ic_not:"1850 sayfası ittifaktan söz etmez; madde 1849 sayfasına dayanır." },
 
 { t:"1850-03-20", devlet:"prusya", b:"Erfurt Birlik Parlamentosu toplandı (küçük-Alman birlik anayasası)", tur:"siyaset", onem:3, dunya:2, kapsam:"ic", yer_id:"Erfurt",
   etiket:["siyaset","anayasa","konu-siyasi"],
-  d:"Erfurt Unionsparlament 20 Mart-29 Nisan 1850 arasında Prusya önderliğinde küçük-Alman bir devlet öngören birlik anayasasını görüştü. Girişim, Avusturya'nın direnişi ve 29 Kasım 1850 Olmütz ile çöktü.",
+  d:"Erfurt Unionsparlament 20 Mart-29 Nisan 1850 arasında Prusya önderliğinde küçük-Alman bir devlet öngören birlik anayasasını görüştü. 29 Kasım 1850 Olmütz Punktasyonu Prusya'nın önderliğindeki birlik planını sona erdirdi.",
   kaynak:"AÇILDI/OKUNDU: DHM LeMO Jahreschronik «1850» (dhm.de/lemo/jahreschronik/1850) — «20.3.-29.4.: Erfurter Unionsparlament»",
   ic_not:"Aynı sayfada Prusya anayasasının 31 Ocak 1850'de yürürlüğe girdiği de yer alır (madde yazılmadı)." },
 
 { t:"1850-09-01", devlet:"alman-konfederasyonu", b:"Alman Konfederasyonu Meclisi Prusya'sız Frankfurt'ta yeniden çalışmaya başladı", tur:"siyaset", onem:3, dunya:2, kapsam:"ic", yer_id:"Frankfurt",
   etiket:["siyaset","konu-siyasi"],
-  d:"Avusturya'nın öncülüğünde Bundestag, Prusya ve müttefikleri olmadan Frankfurt'ta çalışmaya yeniden başladı; bu, Olmütz'e giden yolda Konfederasyon'un eski düzeninin geri getirilmesi adımıdır. Prusya elçisi Olmütz'den sonra Bundestag'a döndü.",
+  d:"Bundestag, Prusya ve müttefikleri olmadan Frankfurt'ta çalışmaya yeniden başladı; Prusya'nın elçisi 29 Kasım 1850 Olmütz Punktasyonu'ndan sonra Bundestag'a döndü.",
   kaynak:"AÇILDI/OKUNDU: DHM LeMO Jahreschronik «1850» (dhm.de/lemo/jahreschronik/1850) — «1.9.: Der Bundestag … nimmt in Frankfurt ohne Preußen … seine Arbeit wieder auf»",
   ic_not:"" },
 
 { t:"1850-12-23", devlet:"alman-konfederasyonu", b:"Dresden Konferansları başladı: Alman Konfederasyonu'nu reform girişimi", tur:"diplomasi", onem:2, dunya:1, kapsam:"ic", yer_id:"Dresden",
   etiket:["diplomasi","siyaset","konu-siyasi"],
-  d:"Konfederasyon'un yeniden düzenlenmesi için Dresden Konferansları 23 Aralık 1850'de başladı ve Mayıs 1851'e kadar sürdü; somut bir reform çıkmadı.",
+  d:"Konfederasyon'un yeniden düzenlenmesi için Dresden Konferansları 23 Aralık 1850'de başladı ve Mayıs 1851'e kadar sürdü.",
   kaynak:"AÇILDI/OKUNDU: DHM LeMO Jahreschronik «1850» (dhm.de/lemo/jahreschronik/1850) — «23.12.: Dresdener Konferenzen … bis Mai 1851»",
-  ic_not:"Sayfa sonucun reformsuz kaldığını yazmaz; 'somut reform çıkmadı' ifadesi madde metnindedir ve sayfadan teyitsizdir (Olmütz sonrası Konfederasyon eski düzende kaldı)." },
+  ic_not:"" },
 
 // ══ III. 1859-1865 ════════════════════════════════════════════════════
 
@@ -134,9 +134,9 @@ window.KRONOLOJI_ALMAN_1815_1871 = [
 
 { t:"1862-03-29", devlet:"prusya", b:"Prusya-Fransa Ticaret Antlaşması; Zollverein üyeleri de katıldı", tur:"ekonomi", onem:3, dunya:2, kapsam:"ic", yer_id:"Berlin",
   etiket:["ekonomi","antlasma","konu-ekonomi"],
-  d:"Prusya ile Fransa arasında imzalanan ticaret antlaşmasına öteki Zollverein üyeleri de katıldı; Orta ve Batı Avrupa'da geniş bir serbest ticaret bölgesi doğdu ve Zollverein içinde Prusya'nın ağırlığı arttı.",
+  d:"Prusya ile Fransa arasında imzalanan ticaret antlaşmasına öteki Zollverein üyeleri de katıldı; Orta ve Batı Avrupa'da geniş bir serbest ticaret bölgesi doğdu.",
   kaynak:"AÇILDI/OKUNDU: DHM LeMO Jahreschronik «1862» (dhm.de/lemo/jahreschronik/1862) — «29. März 1862: preußisch-französischer Handelsvertrag … Zollverein-Mitglieder traten bei»",
-  ic_not:"Madde metnindeki 'Prusya'nın ağırlığı arttı' yorumu sayfadan okunmadı (çıkarım); sayfa yalnız antlaşma ve serbest ticaret bölgesini yazar." },
+  ic_not:"" },
 
 { t:"1863-05-23", devlet:"almanya", b:"Lassalle Leipzig'de Allgemeiner Deutscher Arbeiterverein'i (ADAV) kurdu", tur:"siyaset", onem:3, dunya:2, kapsam:"ic", yer_id:"Leipzig",
   etiket:["siyaset","konu-siyasi","konu-toplumsal"],
@@ -158,9 +158,9 @@ window.KRONOLOJI_ALMAN_1815_1871 = [
 
 { t:"1865-08-14", devlet:"prusya", b:"Gastein Sözleşmesi: Schleswig Prusya'ya, Holstein Avusturya'ya; Lauenburg Prusya ile kişisel birlik", tur:"antlasma", onem:4, dunya:3, kapsam:"ic", yer_id:"Bad Gastein",
   etiket:["antlasma","diplomasi","konu-siyasi"],
-  d:"Prusya ile Avusturya, Danimarka'dan alınan dukalıkların ortak yönetimini bölüştürdü: Schleswig Prusya idaresine, Holstein Avusturya idaresine verildi; Lauenburg Avusturya'ya tazminat ödenerek Prusya ile kişisel birlikle bağlandı. Sözleşme Prusya-Avusturya ilişkilerinde gerilimi ertelemiş, 1866 savaşının zeminini hazırlamıştır.",
+  d:"Prusya ile Avusturya, Danimarka'dan alınan dukalıkların ortak yönetimini bölüştürdü: Schleswig Prusya idaresine, Holstein Avusturya idaresine verildi; Lauenburg Avusturya'ya tazminat ödenerek Prusya ile kişisel birlikle bağlandı.",
   kaynak:"AÇILDI/OKUNDU: DHM LeMO Jahreschronik «1865» (dhm.de/lemo/jahreschronik/1865) — «Gasteiner Konvention: 14. August 1865 … Schleswig/Holstein … Lauenburg Personalunion gegen Entschädigung»",
-  ic_not:"Madde metninin son cümlesi ('gerilimi ertelemiş…zemin') sayfada yok, bağlam yorumudur; sayfa yalnız sözleşmenin içeriğini ve gününü yazar. 7 Haziran 1866'da Prusya'nın Holstein'a girişi (LeMO 1866) sözleşmeyi bozdu. Salzburg onayı arama özetinden, sayfa açılmadı." },
+  ic_not:"7 Haziran 1866'da Prusya'nın Holstein'a girişi LeMO 1866 sayfasında Gastein Sözleşmesi'ne aykırı diye geçer." },
 
 // ══ IV. 1866-1871 ═══════════════════════════════════════════════════
 
@@ -202,9 +202,9 @@ window.KRONOLOJI_ALMAN_1815_1871 = [
 
 { t:"1868-01-01", devlet:"almanya", b:"Zollverein'de Zollbundesrat ve Zollparlament kuruldu", tur:"ekonomi", onem:3, dunya:2, kapsam:"ic", yer_id:"Berlin",
   etiket:["ekonomi","siyaset","konu-ekonomi"],
-  d:"8 Temmuz 1867 antlaşmalarına göre Zollverein'in elçiler konferansının yerini 1 Ocak 1868'de Zollbundesrat ve Zollparlament aldı; güney Alman devletlerini de içeren ortak bir ekonomik parlamento doğdu.",
+  d:"8 Temmuz 1867 antlaşmalarına göre Zollverein'in elçiler konferansının yerini 1 Ocak 1868'de Zollbundesrat ve Zollparlament aldı.",
   kaynak:"AÇILDI/OKUNDU: DHM LeMO Jahreschronik «1868» (dhm.de/lemo/jahreschronik/1868) — «1.1.1868: Zollbundesrat und Zollparlament … Verträge vom 8. Juli 1867»",
-  ic_not:"Sayfa Zollparlament'in ilk toplantı/seçim gününü vermez; madde yalnız kurumsal yürürlüğe girişin 1 Ocak 1868 olduğunu yazar. 'Güney devletlerini de içeren' ifadesi sayfada yok (çıkarım)." },
+  ic_not:"Sayfa Zollparlament'in ilk toplantı/seçim gününü vermez; madde yalnız kurumsal yürürlüğe girişin 1 Ocak 1868 olduğunu yazar." },
 
 { t:"1870-07-13", devlet:"prusya", b:"Ems Telgrafı: Bismarck kısaltılmış Emser Depesche'yi basına verdi", tur:"kriz", onem:5, dunya:4, kapsam:"ic", yer_id:"Bad Ems",
   etiket:["diplomasi","siyaset","konu-siyasi"],
