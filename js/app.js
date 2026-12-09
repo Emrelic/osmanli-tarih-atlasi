@@ -14326,7 +14326,9 @@ var _EKOKUMA_DOSYA_ADLARI = [
   "ekokuma_ispanya",
   // 🆕 9 Aralık 2026 — Venedik kampanyası (ekokuma-venedik-1125 + V17, KASA kapısı).
   "ekokuma_dev_venedik_01", "ekokuma_dev_venedik_02", "ekokuma_dev_venedik_03",
-  "ekokuma_dev_venedik_04", "ekokuma_dev_venedik_05", "ekokuma_venedik_ek17"
+  "ekokuma_dev_venedik_04", "ekokuma_dev_venedik_05", "ekokuma_venedik_ek17",
+  // 🆕 9 Aralık 2026 — Habsburg + Lehistan (habsburg-1209, polonya-P5c; KASA hazırlığı).
+  "ekokuma_habsburg", "ekokuma_lehistan_ek5"
 ];
 // 🔴🔴 13 Eylül 2026 — SONSUZ ÖZ-ÖZYİNELEME (D029, canlı tarayıcıda
 // yakalandı, "Maximum call stack size exceeded"). ESKİ HÂLİ: `deneniyor`
