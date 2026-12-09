@@ -30,7 +30,7 @@ Bu dosya yalnız ÖNERİDİR; devletler.js ve yerleşim dosyalarına dokunulmad�
 ## 5. Çelişkiler (CELISKI-DEFTERI önerisi)
 
 1. Bicocca günü: Cambridge Modern History II 27 Nisan 1522; Lavisse V/1 (Lemonnier) 29 Nisan 1522. Üçüncü bağımsız akademik kaynak OKUNMADI; hakem çıkmadı; geçici t=27 Nisan (data/kronoloji_cok_fransa_b.js, ic_not'ta).
-2. VIII. Charles ölüm günü: atlas 7 Nisan 1498; Lavisse V/1 8 Nisan 1498. Hakem için ikinci kaynak okunmadı; atlas kaydı değiştirilmedi.
+2. VIII. Charles ölüm günü: atlas 7 Nisan 1498; Lavisse V/1 8 Nisan 1498. Hakem için ikinci kaynak okunmadı; atlas kaydı değiştirilmedi. **9 Ara ek — EI teyitli:** Enciclopedia Italiana (Treccani), "Carlo VIII re di Francia" (MACAIR 9.5, Mac tarayıcısı, birebir): "il 7 aprile 1498, per aver violentemente dato del capo in una porta bassa, moriva dopo nove ore di agonia" → 7 Nisan 1498 atlasla uyumlu; Lavisse'in 8 Nisan'ına karşı bağımsız teyit. Atlas günü kalır.
 3. Marengo/Friedland gün çiftleri (14 Haziran): çelişki YOK, aynı gün iki ayrı olay (1800 ve 1807) — karışmasın diye ic_not'a yazıldı.
 4. Rosebeke (27 Kasım 1382): Lavisse OCR'ı "SI NOVEMBRE" verdi, gün okunamadı; YAZILMADI (borç).
 
