@@ -53,3 +53,10 @@ YAZILMADI (kaynak okunmadı): Karnal Muharebesi (Şubat 1739), Mugan meclisi, G�
 - `osmanli` künye id'si olmadığından Osmanlı tarafı yalnız `savaslar` `taraf`ında kullanıldı (mevcut savaslar.js alışkanlığı); kronolojide Osmanlı künyesine bağlanmadı.
 - Tarih biçimi: gün yoksa t=YYYY-01-01 + `gun` beyanı + `kesinlik`; hicrî günlerde mîlâdî karşılık TDV'nin yazdığıdır (tek istisna: '15 Hurdâd = 5 Haziran 1963', ic_not'ta beyanlı).
 - `denetle.py` KOŞULMADI (yeni dosyalar index.html'e bağlı değil); node --check dört dosyada temiz.
+
+## 9 Ara ek — TDV okumaları (MACAIR 9.5, Mac tarayıcısı; sayfa metninden birebir)
+- **Gülistan:** TDV /feth-ali-sah — "24 Kasım 1813'te Rusya ile Gülistan Antlaşması'nı imzalamak zorunda kalan İran…". Atlas 24 Ekim 1813 ile çelişki GERÇEK (TDV yazım hatası varsayımı yok; Jülyen/Gregoryen 12 gün farkı Ekim/Kasım'ı açıklamaz). Hakem: TDV'ye karşı iki bağımsız akademik kaynak gerek — okunmadı. Karar yok.
+- **Erzurum 1823:** TDV /feth-ali-sah — "28 Temmuz 1823'te yapılan Erzurum Antlaşması ile savaşa son verildi" → gün 1823-07-28 (TDV, tek kaynak).
+- **Türkmençay:** TDV /feth-ali-sah — "Türkmençay Antlaşması imzalandı (10 Şubat 1828)" = Jülyen; Gregoryen 22 Şubat 1828. Çelişki değil: kayıtta iki günle beyan (1582 sonrası atlas günü Gregoryen). /kacarlar yalnız "(1828)".
+- **Nâdir Şah:** /nadir-sah--iran — Mugan kurultayı gün/yıl cümlesi yok; Karnal günü yok; "Zilkade 1151'de (Şubat 1739) Lahor'a, bir ay sonra Delhi'ye hâkim oldu". → Mugan ve Karnal günleri okunmadı.
+- **Gülnâbâd (1722):** /safeviler ve /abbas-mirza'da gün yok → okunmadı.
