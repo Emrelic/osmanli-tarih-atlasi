@@ -1,0 +1,70 @@
+# Çapraz denetim — 15 madde (LAB, 9 Aralık 2026, yalnız okuma)
+
+**Dallar:** fransa-A…F, iran-C/D/E, portekiz-ek, hollanda-ek.
+
+**Örneklem:**
+- Havuz: merge-base → dal arasında yeni ya da `t`/`kaynak`'ı değişmiş maddeler. Toplam 1736 madde; kaynağı olan ve mükerrersiz 782.
+- Seçim: dal başına dengeli, deterministik (`capraz_sec.mjs`).
+- fransa-D/E ve iran-D/E 0 madde verdi. Bu dallar C'nin üstüne yığılmış; aynı maddeler önce görülen dala sayıldı.
+
+**Yöntem:** Her kaynak sayfası ham indirildi (dürüst UA, 4 sn ara) ve maddenin alıntısı ham metinde arandı. archive.org kitapları için djvu tam metni kullanıldı.
+
+| # | Dal | Madde (t) | Kaynak (okunan) | Hüküm |
+|---|---|---|---|---|
+| 1 | fransa-A | Pippin öldü (0768-01-01) | Cambridge Medieval History II, archive.org djvu | **KISMEN.** Alıntı birebir var («Pepin died, not yet half through his fifties»). Aynı kitapta «Shortly before his death in September 768» da yazıyor; madde yalnız yıl hassasiyetinde. En az 0768-09-01 olmalı |
+| 2 | fransa-B | Bourges Pragmatik Fermanı (1438-07-07) | Lavisse IV/2, archive.org | **DOĞRU.** «le 7 juillet 1438, fut publiée la Pragmatique Sanction» |
+| 3 | fransa-C | Kölelik kaldırıldı (1848-04-27) | MJP «1848esclavage» | **DOĞRU.** «Décret du 27 avril 1848 … L'esclavage sera entièrement aboli» |
+| 4 | fransa-F | Yargıtay, Dreyfus (1906-07-12) | EB1911 «Dreyfus, Alfred», Wikisource | **DOĞRU.** «on the 12th of July 1906 decided …» |
+| 5 | iran-C | Lutf Ali Han yenildi ve idam edildi (1794-01-01) | TDV «Zendler» | **YANLIŞ.** TDV: «Lutf Ali Han'ın öldürülmesiyle (Cemâziyelâhir 1209 / Aralık 1794)». Hicrî ay yaklaşık 23 Aralık 1794 – 21 Ocak 1795'e düşüyor; kesişimin ilk günü ≈1794-12-23 olmalı (tabloyla çevrilmeli). 1794-01-01 yaklaşık 1 yıl erken ve `ic_not` beyanı yok. Kaynak alanındaki alıntı da birebir değil: sayfada "idam" kelimesi geçmiyor |
+| 6 | portekiz-ek | Theodore takdis edildi (0668-03-26) | Bede IV.1, Fordham | **DOĞRU.** «in the year of our Lord 668, on Sunday, the 26th of March» |
+| 7 | hollanda-ek | Amboina komplosu (1623-02-23) | BHO CSP East Indies vol. 4, no. 461 | **DOĞRU.** «On the 23 February 1622–3 … a certain conspiracy was discovered». Belge Hollanda özeti, büyük olasılıkla Gregoryen; takvim beyanı önerilir |
+| 8 | fransa-A | Papa Pippin'i kutsadı (0754-07-28) | Cambridge Medieval History II, archive.org | **KAYNAK DOĞRULAMIYOR.** Alıntılanan cümle («On 28 July 754 Stephen solemnly anointed and blessed Pepin, his wife Bertrada…») kitapta yok. Kitap yalnız «a great midsummer gathering at St Denis, where … Pope Stephen … anointed Pepin afresh, and with him his two sons» diyor: gün yok, eş yok. 28 Temmuz günü yaygın olarak bilinen gün, ama bu kaynak onu vermiyor |
+| 9 | fransa-B | Champ-de-Mars (1791-07-17) | Lavisse/Sagnac, archive.org, içindekiler | **DOĞRU.** «La fusillade du Champ-de-Mars (17 juillet 1791)» |
+| 10 | fransa-C | Quinquennat referandumu (2000-09-24) | MJP ref2000d.htm | **DOĞRU.** «Résultats définitifs du référendum du 24 septembre 2000». Kaynak alanındaki İngilizce alıntı ve «Les référendums en France» sayfası bulunamadı (referendum.htm 404) |
+| 11 | iran-C | Nâdir Bağdat'ı kuşattı (1733-01-01) | TDV «Nadir Şah (İran)» | **DOĞRU.** «şehri kuşattı (Receb 1145 / Ocak 1733)». Ancak hicrî aralık beyanı `ic_not`ta yok (kural gereği zorunlu) |
+| 12 | portekiz-ek | Elvas alındı (1226-01-01) | EB1911 «Portugal», Wikisource | **DOĞRU** (yıl). «Elvas was taken from the Moors in 1226» |
+| 13 | hollanda-ek | Oldenbarnevelt mahkemede (1619-02-20) | EB1911, Wikisource | **DOĞRU.** «On the 20th of February 1619 he was arraigned …» |
+| 14 | fransa-A | Carloman keşiş oldu (0747-01-01) | Cambridge Medieval History II, archive.org | **DOĞRU** (yıl). Ama alıntı («In 747 came an unexpected change … fired by religious zeal») kitapta yok. Kitap «when, in 747, Carloman, the elder, laying down all earthly rule …» diyor |
+| 15 | fransa-B | Arques (1589-09-21) | Cambridge Modern History III, archive.org | **DOĞRU.** «was fought on September 21» |
+
+**Sayım:**
+- DOĞRU 12. Bunların 3'ünde not var: #10 ve #14'te alıntı birebir değil, #11'de beyan eksik.
+- KISMEN 1 (#1).
+- YANLIŞ 1 (#5).
+- KAYNAK DOĞRULAMIYOR 1 (#8).
+- Okunmadı 0.
+
+**Örüntü — "okundu" beyanlı alıntılar:** fransa-A'nın Cambridge Medieval History alıntılarından 2'si (#8, #14) kitabın tam metninde yok. Biri (#8) kaynağın vermediği bir günü ve ayrıntıyı (eş Bertrada) kaynağa mal ediyor. fransa-A'da "okundu" beyanlı alıntıların genişçe örneklenmesi önerilir. Bu kural ihlali sayılır: okunmayan sayfaya okundu denmemeli.
+
+**İsteğe bağlı ek kontrol:** iran-C'de hicrî tarihlerin `YYYY-01-01`'e yazılıp yazılmadığına bakılabilir (#5 ve #11). Hicrî çevirme kuralı uygulanmamış olabilir.
+
+## Ek: "okundu" beyanlı 10 örnek daha (MACAIR 9.5 isteği)
+**Havuz:** fransa-A, iran-C, portekiz-ek ve hollanda-ek'te kaynak alanında "okundu/okunan" yazan maddeler; toplam 222. hollanda-ek'in maddeleri portekiz-ek ile ortak olduğu için tekilleştirmede oraya sayıldı. İlk 15 madde örneklemden çıkarıldı.
+
+| # | Dal | Madde (t) | Kaynak (okunan) | Hüküm |
+|---|---|---|---|---|
+| 16 | fransa-A | Taillebourg (1242-07-21) | Cambridge Medieval History VI, archive.org dli.ernet.29408 djvu | **KAYNAK DOĞRULAMIYOR.** Alıntı («Royan on 12 May 1242 … seven earls … Taillebourg on 21 July, there was no battle») tam metinde yok. "Royan" ve "seven earls" 0 kez geçiyor; Taillebourg yalnız 4 kez, tarihsiz. DLI taraması eksik olabilir, ama alıntı bu kopyada doğrulanamadı |
+| 17 | iran-C | Muzafferüddin Şah tahta çıktı (1896-06-08) | TDV «Muzafferüddin Şah» | **DOĞRU.** «Tahran'da 8 Haziran 1896'da tahta geçti» |
+| 18 | portekiz-ek | Kiev Aya Sofya'nın temeli (1037) | Encyclopedia of Ukraine «Yaroslav the Wise» | **DOĞRU** (yıl). Alıntı birebir değil, özetlenmiş: «In 1037 he routed an army of Pechenegs … and initiated construction of the Saint Sophia Cathedral» |
+| 19 | fransa-A | Roncevaux (0778-08-15) | Cambridge Medieval History II, s. 605 | **DOĞRU.** «Legend however seized upon this event of 15 August 778» (birebir) |
+| 20 | iran-C | Rusya'dan ilk borç (1900) | TDV «Muzafferüddin Şah» | **DOĞRU** (yıl). «Rusya ile 1900 ve 1902'de yapılan iki borç anlaşması» |
+| 21 | portekiz-ek | Orşa Savaşı (1514-09-08) | — | **OKUNMADI (LAB).** Maddenin kendi beyanı, okunan kaynakların (Karamzin, EoU) günü vermediğini söylüyor. Gün okunmamış kaynaklardan (Crummey, Martin) geliyor; okunan kaynakla teyitsiz |
+| 22 | fransa-A | Raoul Soissons'ta taçlandı (0923-07-13) | Cambridge Medieval History III, archive.org | **DOĞRU.** «crowned king on Sunday, 13 July 923, at the Church of St Medard at Soissons» (birebir) |
+| 23 | iran-C | İlk Millî Meclis açıldı (1906-10-07) | TDV «İran», «Muzafferüddin Şah», «Kaçarlar» | **DOĞRU.** «7 Ekim 1906'da meclis toplandı» (iki maddede); «Kaçarlar»: «Ekim ayında Meclis-i Şûrâ-yı Millî açıldı» |
+| 24 | portekiz-ek | Yaroslav Kiev tahtında (1019) | Encyclopedia of Ukraine | **DOĞRU** (yıl). Alıntı iki cümlenin birleşimi: «Grand prince of Kyiv from 1019» + «In 1019 … routed Sviatopolk at the Alta River» |
+| 25 | fransa-A | Beaugency Konsili (1152-03-21) | Cambridge Medieval History V, archive.org | **DOĞRU.** «a council held at Beaugency on 21 March 1152 to dissolve the marriage» (birebir) |
+
+**Ek sayım:**
+- DOĞRU 8. Bunların 2'sinde alıntı birebir değil ama anlam aynı (#18, #24).
+- KAYNAK DOĞRULAMIYOR 1 (#16).
+- Okunmadı 1 (#21).
+
+**Toplam (25 madde):**
+- DOĞRU 20, KISMEN 1, YANLIŞ 1, KAYNAK DOĞRULAMIYOR 2, okunmadı 1.
+
+**fransa-A'nın Cambridge Medieval History alıntıları:** 7 alıntı sınandı.
+- 4'ü birebir var (#1, #19, #22, #25).
+- 3'ü tam metinde yok (#8, #14, #16).
+- #8 ve #16 kaynağa onun vermediği gün ve ayrıntı yüklüyor.
+- Günlerin kendisi yaygın kabul gören günler. Sorun dayanağın yanlış gösterilmesi: "okundu" denen sayfada o cümle yok.
+- **Öneri:** fransa-A'da "okundu" beyanlı CMH alıntılarının tamamı betikle tam metinde aransın. Bulunmayanlarda `kaynak` alanı düzeltilsin; ya gerçekten okunan cümle yazılsın ya da "okunmadı" denip başka kaynak bulunsun.
