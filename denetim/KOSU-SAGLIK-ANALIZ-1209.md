@@ -50,3 +50,46 @@ blok 20'de ≈70–80 dk; son geçiş ≈3 dk; RAM ≈1 GB/işçi. HAVVA'da ayn�
   önbelleksiz = ≈110 işçi-saat; ucuz yol: sınamayı yalnız yeniden hesapta saymak.) Borç.
 - `origin/main`deki dolgu/uret_petek eski; iniş (claude/motor-4-kusur-1130 → main) Emre kararında.
 - Antigravity ikinci denetimi: `denetim/KOSU-SAGLIK-ANTIGRAVITY-1209.md`; cevap gelince kıyas.
+
+## 7. KOŞUYA HAZIR (Emre onayı olmadan BAŞLATILMAZ)
+**Kapsam:** yalnız 31 çakışmalı kesit (3121–3160, 1806–1812) yeniden hesaplanır; öteki 4689 kesit önbellekten
+okunur. Süre: ölçülen 250 sn/kesit × 31 = 2,2 işçi-saat; `--blok 4` + 5 işçi ≈ 35–45 dk, blok 20 ≈ 70–80 dk
+(ÖLÇÜLMEDİ, tahmin); son geçiş ≈ 3 dk. RAM ≈ 1 GB/işçi (≤5 GB). Beklenen sonuç: çıkış 0, çakışma 0.
+8 Aralık'taki ~110 işçi-saatin sebebi tuz değişimiydi (5333161a2); burada `DOLGU_TUZ_SABIT` bunu önler.
+
+**Ön koşul (Mac):** koşu/yan iş çalışmıyor (`ps`); boş disk ≥ 20 GB (şu an 315 GB); boş RAM ≥ 6 GB;
+prizde. HAVVA'da koşu sürüyorsa bu iş HAVVA'ya DEĞİL Mac'e gider (motor dondurma kuralı).
+
+**Adımlar (Emre "başla" derse):**
+```bash
+O=~/atlas-kosu-mac.noindex
+# 1) yedek (APFS klonu, saniyeler, ek disk ~0): geri alma yolu
+cp -c $O/agac/data/dolgu.js $O/yedek-dolgu-1209-oncesi.js
+cp -c $O/onbellek/motor_onbellek.sqlite $O/onbellek/motor_onbellek.sqlite.yedek-1209
+# 2) kod: düzeltilmiş dolgu.py'yi koşu ağacına al ve AGAC-DEGISIKLIKLERI.txt'ye bir satır yaz
+git -C ~/Documents/GitHub/osmanli-tarih-atlasi show origin/kosu-saglik-1209:arac/dolgu.py > $O/agac/arac/dolgu.py
+# 3) yalnız çakışmalı kesitleri yeniden hesapla + son geçiş (bayraklar.txt yüklenir)
+cd $O/agac; while IFS= read -r s; do export "$s"; done < $O/bayraklar.txt
+export TMPDIR=$O/tmp PYTHONUNBUFFERED=1 DOLGU_CAKISMALI_YENIDEN=1 \
+  DOLGU_TUZ_SABIT=699e9188b6c710f89254f60cc0e280dfbe23b6379616672bfa90a66fda3a2f1a
+py -u arac/dolgu.py --anlik $O/_dolgu_anlik --isci 5 --blok 4 > $O/dolgu-1209-duzelt.out 2> $O/dolgu-1209-duzelt.err
+```
+(`DOLGU_ISCI_BELLEK_GB=0.01` GEREKMEZ; kesitler önbellekten hafif okunur.)
+**Geçme ölçütü:** `dolgu.out`ta `ÇAKIŞMA … 0 çift`, `duvar aşan 0`, çıkış 0, `[DOLGU YENİDEN]` tam 31 satır
+(işçi günlüklerinde), `[DOLGU ÇAKIŞMA]` satırı yok. Sonra KOSU-YAYIN.md iniş zinciri (ayrı karar).
+**Geri alma:** `cp -c $O/yedek-dolgu-1209-oncesi.js $O/agac/data/dolgu.js`; önbellek yedeği `.yedek-1209`;
+`dolgu.py`yi `git show 5333161a2:arac/dolgu.py` ile geri koy. Yedekler silinmez.
+
+## 8. Main'e giriş sırası
+`kosu-saglik-1209` (abbca9750; yalnız `arac/dolgu.py` + 2 denetim belgesi) → KASA push kapısı. Tabanı 5333161a2:
+`origin/main`deki dolgu.py eski olduğu için bu dal main'e DOĞRUDAN birleşmez; önce `claude/motor-4-kusur-1130`
+inişi (Emre kararı, bekletiliyor) ya da dolgu.py'nin 5333161a2 + düzeltme hâliyle KASA'da alınması gerekir.
+Motor dondurma kuralı: dolgu.py içeren commit HAVVA'da koşu sürerken main'e girmez; Mac'te bu geçiş ayrı.
+`DOLGU_TUZ_SABIT` yalnız bu geçişte kullanılır; sonraki normal koşuda KAPALI (yeni tuz = yeni tam inşa, bilerek).
+
+## 9. Ek iyileştirme önerileri (UYGULANMADI; yalnız belge)
+1. İşçi yenileme: RSS yerine `psutil` `memory_full_info().uss` ya da macOS `footprint` (RSS sıkıştırılmış belleği saymıyor).
+2. Önbellek tuzu: `_DEVLET_ADLAR` içindeki yardımcılar (`_poli`, `_km2`…) değişince devlet ve kesit katmanı birlikte
+   düşüyor; katmanlı tuz (kesit katmanı yalnız kesit işlevlerine) tam inşayı küçültür. Çıktı değişimi: yok (yalnız anahtar).
+3. Hayalet sınaması (ic+dis=G) tüm kesitlerde "yalnız say" kipinde (kısmi, önbellekli) koşturulabilir: sessiz hayalet borcunu ölçer.
+4. Ağır dilimler (1600–1900) için dilim başına yeniden başlatma yerine boyuta göre dinamik dilim (blok 4–8).
