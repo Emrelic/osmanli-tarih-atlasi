@@ -34,7 +34,7 @@
 
 ## Erişilemeyen kaynaklar (MACAIR Mac tarayıcısıyla açabilir)
 - Runciman, *The Emperor Romanus Lecapenus* (1929) — archive.org ödünç kısıtlı (401); hesapla ödünç alınmalı.
-- Nicol, "The Abdication of John VI Cantacuzene", *Byzantinische Forschungen* 2 (1967) — açık metin bulunamadı.
+- Nicol, "The Abdication of John VI Cantacuzene" (künye ajan raporundan; dergi/cilt doğrulanmadı) — açık metin bulunamadı.
 - ODB (Oxford Dictionary of Byzantium), PLP, PBW, Treadgold *History of the Byzantine State*, Skylitzes (Wortley çev.) — açık erişimde yok.
 
 ## Yapılacak
