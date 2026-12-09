@@ -147,7 +147,7 @@ window.DEVLETLER = [
     { kimlik:"m-024873", odak_yer:["Tebriz"], t:"1501-07-01", tur:"kurulus", b:"Şah İsmâil Tebriz'i aldı, On İki İmam Şiîliğini resmî mezhep ilan etti" },
     { kimlik:"m-024967", odak_yer:["Çaldıran"], t:"1514-08-23", tur:"toprak-kayip", b:"Çaldıran'da Yavuz'a yenildi; doğu Anadolu kaybedildi" },
     { kimlik:"m-025052", odak_yer:["Tebriz"], t:"1524-05-23", tur:"hukumdar", b:"Şah İsmâil öldü, I. Tahmasb tahta çıktı" },
-    { kimlik:"m-025249", odak_yer:["Amasya"], t:"1555-06-01", tur:"antlasma", b:"Amasya Barışı — Irak-ı Arab Osmanlı'da kaldı",  },
+    { kimlik:"m-025249", odak_yer:["Amasya"], t:"1555-05-29", tur:"antlasma", b:"Amasya Barışı — Irak-ı Arab Osmanlı'da kaldı",  },
     { kimlik:"m-025405", odak_yer:["Tebriz"], t:"1587-01-01", tur:"hukumdar", b:"Şah I. Abbas tahta çıktı, devleti reformlarla güçlendirdi" },
     { kimlik:"m-025409", odak_yer:["Tebriz"], t:"1590-03-21", tur:"toprak-kayip", b:"Ferhad Paşa Antlaşması — Tebriz, Şirvan ve Gürcistan Osmanlı'da" },
     { kimlik:"m-025470", t:"1603-01-01", tur:"toprak-kazanc", b:"Şah Abbas, Osmanlı'dan Tebriz ve Revan'ı geri aldı",  },
