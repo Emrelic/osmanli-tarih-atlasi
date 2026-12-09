@@ -512,7 +512,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   d:"Kuşatılan Padova'da Francesco Novello 16 Kasım 1405'te şehri on gün içinde teslim etmeye söz verdi; ertesi gece Venedik birlikleri Santa Croce kapısından şehre girdi. Venedik Senatosu Padova'nın teslimini (dedizione) 22 Kasım'da kabul etti.",
   kaynak:"Treccani, Dizionario Biografico «Carrara, Francesco da, il Novello» · KUTU-HATALI-1015 (0083/H-0007)" },
 
-{ kimlik:"m-010329", t:"1500-01-01", kesinlik:"yil", devlet:"avusturya", devletler:["avusturya","almanya"], sinir_id:"",
+{ kimlik:"m-010329", t:"1500-01-01", kesinlik:"yil", devlet:"habsburg", devletler:["habsburg","almanya"], sinir_id:"",
   b:"Görz kontları hanedanı söndü — Görz Habsburglara geçti", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Görz (Gorizia)",
   etiket:["konu-siyasi","avusturya"],
   d:"Görz (Gorizia) kontları hanedanı 1500'de söndü ve kontluk Habsburglara geçti. Şehir 1918'e kadar (1809-1813 İlirya Eyaletleri dışında) Habsburg idaresinde kaldı.",
@@ -530,7 +530,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   d:"Papa III. Paulus, Papalık toprağı olan Parma ve Piacenza'yı birleştirip oğlu Pier Luigi Farnese'ye dükalık olarak verdi. Piacenza'nın tarihi bundan sonra Parma devletininkiyle birleşti; 1547'de Pier Luigi'nin öldürülmesinin ardından gelen imparatorluk işgali haritada gösterilmiyor.",
   kaynak:"Treccani «Piacenza» · künye parma (1545-08-16)" },
 
-{ kimlik:"m-013703", t:"1759-01-01", kesinlik:"yil", devlet:"avusturya", devletler:["avusturya","almanya"], sinir_id:"",
+{ kimlik:"m-013703", t:"1759-01-01", kesinlik:"yil", devlet:"habsburg", devletler:["habsburg","almanya"], sinir_id:"",
   b:"Maria Theresia Bamberg'in Karintiya'daki topraklarını satın aldı — Villach ve Tarvis Avusturya'ya", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Villach",
   etiket:["konu-siyasi","avusturya"],
   d:"1007'den beri Bamberg Piskoposluğu'nun eksklavı olan Villach, Kanal vadisi (Tarvis) ve öteki Karintiya mülkleri 1759'da İmparatoriçe Maria Theresia'ya satıldı ve Habsburg Karintiyası'na katıldı. Kaynak yalnız yılı veriyor.",
@@ -542,7 +542,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   d:"1274'ten beri Papalık toprağı olan Comtat Venaissin (başkenti 1320'den Carpentras) ile 1348'de satın alınan Avignon, 14 Eylül 1791 kararıyla Fransa'ya katıldı. Komünlerin temsilcileri birleşmeye Ağustos 1791'de karar vermişti.",
   kaynak:"Encyclopedia.com «Comtat Venaissin» (New Catholic Encyclopedia) · APRA «L'annexion du Comtat et d'Avignon»" },
 
-{ kimlik:"m-014601", t:"1809-10-14", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","avusturya"], sinir_id:"",
+{ kimlik:"m-014601", t:"1809-10-14", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","habsburg"], sinir_id:"",
   b:"Görz, Trieste ve Villach dairesi Fransız İlirya Eyaletleri'ne katıldı", tur:"antlasma", onem:3, dunya:3, kapsam:"dis", yer_id:"Görz (Gorizia)",
   etiket:["sinir","antlasma","konu-siyasi","fransa-cumhuriyet","avusturya"],
   d:"14 Ekim 1809 Schönbrunn Barışı'nın 3. maddesiyle Avusturya, Görz Kontluğu'nu, Trieste'yi, Karniyola'yı ve Karintiya'nın Villach dairesini (Tarvis dahil) Napolyon'a bıraktı; bu topraklar İlirya Eyaletleri olarak 1813'e dek Fransız idaresinde kaldı. Aynı antlaşmayla Habsburg'un Sava'nın güneyindeki Hırvat toprakları (Cetin/Cetingrad, Drežnik Grad, Gospić) ve Brač adası da İlirya Eyaletleri'ne (Fransa) katıldı (LZMK, vojna-krajina: Schönbrunn 1809; LZMK dalmacija; bölge hükmü, yerleşime özgü gün kaynakta yok). Dalmaçya'da Brakya (Brač), Hvar (Lesina), Klis ve Knin de İtalya Krallığı'ndan (Napolyon) İlirya Eyaletleri'ne geçer. Dalmaçya'da Korçula (Kurzola), Pag (Pago) ve Nadin ile Sava'nın güneyindeki Kostayniçe (Kostajnica) de aynı kapsamda İlirya Eyaletleri'ne geçer (LZMK, dalmacija ve vojna-krajina). Dalmaçya ve Hırvat Krajina'sında Zadar (Zara), Split (Spalato), Şibenik (Sebenico), Sin (Sinj), Vis (Lissa), Uzunada (Dugi Otok) ile Sava'nın güneyinde Sisak, Udbina ve Gospić de aynı kapsamda İlirya Eyaletleri'ne geçer (LZMK, dalmacija ve vojna-krajina; yerleşime özgü gün kaynakta yok). Ayrıca Dalmaçya ve Hırvat Krajina'sında Zadar (Zara), Split (Spalato), Şibenik (Sebenico), Sin (Sinj), Vrana (Urana), Vis (Lissa), Uzunada (Dugi Otok) ile Sava'nın güneyinde Sisak, Udbina ve Gospić de aynı kapsamda İlirya Eyaletleri'ne geçer (LZMK, dalmacija ve vojna-krajina; yerleşime özgü gün kaynakta yok).",
@@ -585,7 +585,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   kaynak:"DBI «Carlo II di Borbone, duca di Parma» (M. L. Trebiliani, 1977) — «Il 4 ottobre firmò l'atto di cessione di Lucca alla Toscana» · Treccani «Lucca» · A. J. Reinerman, Encyclopedia of 1848 Revolutions «Parma» (sites.ohio.edu/chastain)",
   ic_not:"KASA-KIRILMA (2 Kasım 2026): t 1847-12-17 → 1847-10-04 TAŞINDI; Lucca yerleşiminin lucca-dukaligi→toskana ucu ve lucca-dukaligi künye t'si birlikte. 17 Aralık 1847 Maria Luisa'nın ölüm günüdür (Parma'nın günü), Lucca'nın değil. Toskana'nın şehri fiilen teslim aldığı gün (11 Ekim?) kaynakta okunmadı." },
 
-{ kimlik:"m-015664", t:"1859-06-04", devlet:"sardinya-piyemonte", devletler:["sardinya-piyemonte","avusturya"], sinir_id:"",
+{ kimlik:"m-015664", t:"1859-06-04", devlet:"sardinya-piyemonte", devletler:["sardinya-piyemonte","habsburg"], sinir_id:"",
   b:"Magenta Muharebesi — Lombardiya Avusturya'dan Sardinya'ya geçti", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"Milano",
   etiket:["savas","konu-siyasi","sardinya-piyemonte","avusturya"],
   d:"İkinci İtalyan Bağımsızlık Savaşı'nda Fransız-Sardinya ordusu 4 Haziran 1859'da Magenta'da Avusturyalıları yendi; Avusturya Lombardiya'yı boşalttı ve Milano, Bergamo, Brescia ile Valtellina Sardinya Krallığı'na geçti. Atlas Lombardiya'nın el değiştirmesini bu günle gösteriyor; hukukî devir Kasım 1859 Zürih Barışı'yladır.",
@@ -597,7 +597,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   d:"11-12 Mart 1860 halkoylamalarının ardından Emilia'nın (Parma, Piacenza, Modena, Bologna, Ferrara) sonuçları 18 Mart'ta Kral Vittorio Emanuele II'ye sunuldu; Toskana'nın (Floransa, Pisa, Siena, Lucca, Elba) Sardinya Krallığı'na birleşme kararnamesi 22 Mart 1860 tarihlidir. Toskana Büyük Dükalığı ile Parma ve Modena dükalıkları böylece sona erdi. Bu halkoylamalarla Piombino ve Orbetello (Toskana) ile Bolonya, Ravenna, Rimini ve Guastalla (Emilia) Sardinya Krallığı'na katıldı.",
   kaynak:"iris.unito.it — Genta, «Plebisciti» (Torino Üniversitesi) · Treccani «Piacenza» · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): Pier Luigi Ballini, L'Assemblea Toscana del 1859-60 (Polistampa, 2012), Comitato Fiorentino per il Risorgimento özeti (risorgimentofirenze.it/lassemblea-toscana-del-1859-60)" },
 
-{ kimlik:"m-015857", t:"1866-10-03", devlet:"italya", devletler:["italya","avusturya"], sinir_id:"",
+{ kimlik:"m-015857", t:"1866-10-03", devlet:"italya", devletler:["italya","habsburg"], sinir_id:"",
   b:"Viyana Barışı — Venedik ve Veneto İtalya'ya geçti", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"Belluno",
   etiket:["sinir","antlasma","konu-siyasi","italya","avusturya"],
   d:"3 Ekim 1866 Viyana Barışı'yla Avusturya, Venedik, Padova, Verona, Mantova, Udine, Belluno ve Feltre'yi kapsayan Veneto'yu İtalya Krallığı'na bıraktı.",
@@ -715,7 +715,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   d:"1331'de Pula'yı fiilen yöneten Castropola ailesi devrilip İstria'dan sürüldü ve şehir yönetimi Venedik'e bırakıldı. Pula 1797 Campo Formio'ya dek Venedik İstriası'nın parçası kaldı. Kaynak yılı veriyor.",
   kaynak:"Hrvatska enciklopedija «Pula» (enciklopedija.hr/clanak/pula)" },
 
-{ kimlik:"m-017372", t:"1918-11-05", devlet:"italya", devletler:["italya","avusturya"], sinir_id:"",
+{ kimlik:"m-017372", t:"1918-11-05", devlet:"italya", devletler:["italya","habsburg"], sinir_id:"",
   b:"Pula İtalyan işgaline geçti — Avusturya-Macaristan donanma üssünün sonu", tur:"isgal", onem:3, dunya:2, kapsam:"dis", yer_id:"Pula (Pola)",
   etiket:["konu-siyasi","italya","avusturya"],
   d:"Avusturya-Macaristan donanmasının devrinden sonra İtalyan birlikleri 5 Kasım 1918'de Pula'ya girdi. Şehir Rapallo Antlaşması'yla (12 Kasım 1920) hukuken İtalya Krallığı'na geçti.",
@@ -807,13 +807,13 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   d:"Siena Savaşı'nda İspanyollar 1555'te Orbetello'yu fethetti. II. Felipe 1557'de Siena'yı Floransa Dükü I. Cosimo'ya verirken Orbetello, Porto Ercole, Porto Santo Stefano, Talamone ve Elba'daki Porto Longone'yi İspanyol donanmasının üssü olarak kendine ayırdı: Presidi Devleti. Kaynak yılı veriyor.",
   kaynak:"Treccani «Orbetello» · Treccani «Stato dei Presidi»" },
 
-{ kimlik:"m-013127", t:"1707-01-01", kesinlik:"yil", devlet:"avusturya", devletler:["avusturya","ispanya"], sinir_id:"",
+{ kimlik:"m-013127", t:"1707-01-01", kesinlik:"yil", devlet:"habsburg", devletler:["habsburg","ispanya"], sinir_id:"",
   b:"Presidi Devleti Napoli genel valiliğiyle Avusturya'ya geçti", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Orbetello",
   etiket:["konu-siyasi","avusturya","ispanya"],
   d:"İspanyol Veraset Savaşı'nda Avusturya 1707'de Napoli Krallığı'nı ele geçirdi; ona bağlı Presidi Devleti (Orbetello) de Avusturya mülkü oldu. Kaynak yılı veriyor.",
   kaynak:"Treccani «Stato dei Presidi»" },
 
-{ kimlik:"m-013477", t:"1736-01-01", kesinlik:"yil", devlet:"napoli", devletler:["napoli","avusturya"], sinir_id:"",
+{ kimlik:"m-013477", t:"1736-01-01", kesinlik:"yil", devlet:"napoli", devletler:["napoli","habsburg"], sinir_id:"",
   b:"Presidi Devleti Napoli Bourbonlarına geçti", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Orbetello",
   etiket:["konu-siyasi","napoli","avusturya"],
   d:"Lehistan Veraset Savaşı'nın sonunda Orbetello ve öteki Presidi limanları 1736'da Bourbon Carlo'ya geçti ve 1800'e kadar Napoli Krallığı'na bağlı kaldı. Kaynak yılı veriyor.",
@@ -825,13 +825,13 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   ic_not_ham_d:"1800'de Fransızlarca işgal edilen Presidi Devleti, Fransa ile Napoli arasındaki Floransa Barışı (1801) ile Fransa'nın kurduğu Etrurya Krallığı'na katıldı. Etrurya'nın atlasta ayrı künyesi olmadığından bu dönem Fransız rengiyle gösterilir; 1815'te bölge Toskana Büyük Dükalığı'na verildi.", d:"1800'de Fransızlarca işgal edilen Presidi Devleti, Fransa ile Napoli arasındaki Floransa Barışı (1801) ile Fransa'nın kurduğu Etrurya Krallığı'na katıldı. Etrurya haritada ayrı devlet olarak yer almadığından bu dönem Fransız rengiyle gösterilir; 1815'te bölge Toskana Büyük Dükalığı'na verildi.",
   kaynak:"Treccani «Stato dei Presidi» · Treccani «Orbetello»" },
 
-{ kimlik:"m-013601", t:"1746-01-01", kesinlik:"yil", devlet:"avusturya", devletler:["avusturya","mantua"], sinir_id:"",
+{ kimlik:"m-013601", t:"1746-01-01", kesinlik:"yil", devlet:"habsburg", devletler:["habsburg","mantua"], sinir_id:"",
   b:"Gonzaga'ların sönmesiyle Guastalla Dükalığı Avusturya'ya geçti", tur:"toprak-kazanc", onem:1, dunya:1, kapsam:"dis", yer_id:"Guastalla",
   etiket:["konu-siyasi","avusturya"],
   d:"1406'da Torelli'lere verilen, 1539'dan beri Gonzaga'ların bir kolunun elindeki Guastalla, 1746'da hanedanın sönmesiyle dükalığıyla birlikte Avusturyalılara geçti. 1748 Aachen Antlaşması onu Parma ve Piacenza Dükalığı'na kattı. Kaynak yılları veriyor.",
   kaynak:"Treccani «Guastalla»" },
 
-{ kimlik:"m-013615", t:"1748-01-01", kesinlik:"yil", devlet:"parma", devletler:["parma","avusturya"], sinir_id:"",
+{ kimlik:"m-013615", t:"1748-01-01", kesinlik:"yil", devlet:"parma", devletler:["parma","habsburg"], sinir_id:"",
   b:"Aachen Antlaşması — Guastalla Parma ve Piacenza Dükalığı'na katıldı", tur:"antlasma", onem:2, dunya:1, kapsam:"dis", yer_id:"Guastalla",
   etiket:["konu-siyasi","parma","avusturya"],
   d:"Avusturya Veraset Savaşı'nı bitiren 1748 Aachen Antlaşması Guastalla'yı Bourbon Felipe'ye verilen Parma ve Piacenza Dükalığı'na kattı. Guastalla 8 Ocak 1848'de Modena Dükü'ne devredilene kadar Parma'da kaldı. Kaynak yılı veriyor.",
@@ -849,7 +849,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   d:"Osmanlı akıncılarının Friuli'ye inmesi üzerine Venedikliler 1473'te Isonzo üzerindeki Gradisca'yı tahkimli bir üsse çevirdi. Kale 1511'de I. Maximilian'ın eline geçti. Kaynak yılı veriyor.",
   kaynak:"Treccani «Gradisca d'Isonzo»" },
 
-{ kimlik:"m-010509", t:"1511-01-01", kesinlik:"yil", devlet:"avusturya", devletler:["avusturya","venedik"], sinir_id:"",
+{ kimlik:"m-010509", t:"1511-01-01", kesinlik:"yil", devlet:"habsburg", devletler:["habsburg","venedik"], sinir_id:"",
   b:"I. Maximilian Gradisca'yı ve Ampezzo vadisini (Cortina) Venedik'ten aldı", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Gradisca d'Isonzo",
   etiket:["konu-siyasi","avusturya","venedik"],
   d:"Cambrai Birliği Savaşı'nda İmparator I. Maximilian 1511'de Venedik'ten Gradisca'yı fethetti; Gradisca o tarihten itibaren Habsburg mülkü kaldı. Aynı yıl Ampezzo vadisi (Cortina d'Ampezzo) de Avusturya idaresine girdi; vadi Tirol hukukuyla değil Kadore Statüsü'yle kendini yönetmeye devam etti. İki yer de 1918'e kadar Avusturya'da kaldı. Kaynaklar yılı veriyor.",

@@ -81,7 +81,7 @@ window.KRONOLOJI_ALMANYA = [
   d:"IV. Karl'ın Nürnberg ve Metz diyetlerinde ilan ettiği Altın Ferman, imparator seçimini yedi seçici prense (üç başpiskopos, Bohemya kralı, Ren Kontu, Sakson dükü, Brandenburg markgrafı) bıraktı ve seçim usulünü dört asır sürecek şekilde sabitledi. İmparatorluğun merkezî otoritesi zayıflarken prenslerin gücünü hukuken pekiştirdi.",
   kaynak:"Wilson, Heart of Europe — Altın Ferman'ın 1356 Ocak (Nürnberg) ve Aralık (Metz) bölümleri, standart tarih 10 Ocak 1356 · UMIT-1115 ALMANYA ÇİFT TEYİT (gün 1356-01-10): ADB «Karl IV.» (de.wikisource, okundu): Goldene Bulle Nürnberg ve Metz Reichstag'ında «am 10. Januar und am 25. Decbr. 1356»; Meyers/MKL1888 «Bulle, Goldene» (de.wikisource.org/wiki/MKL1888:Bulle,_Goldene, okundu): «auf dem Reichstag zu Nürnberg (10. Jan. 1356) vorbereitet und auf dem Reichstag zu Metz (25. Dez. 1356) vollendet und veröffentlicht». Çift teyit. Not: 10 Ocak yalnız ilk 23 maddenin ilan günü (Zeumer: Nürnberg günü yalnız metnin kendi girişine dayanır); tam metin Metz 25 Aralık 1356." },
 
-{ kimlik:"m-008549", t:"1358-01-01", devlet:"hansa", b:"Lübeck'te ilk genel Hanse toplantısı (Hansetag)", tur:"kurulus", onem:3, dunya:2, kapsam:"ic", yer_id:"Lübeck",
+{ kimlik:"m-008549", t:"1358-01-01", devlet:"hanse-birligi", b:"Lübeck'te ilk genel Hanse toplantısı (Hansetag)", tur:"kurulus", onem:3, dunya:2, kapsam:"ic", yer_id:"Lübeck",
   etiket:["ekonomi","diplomasi","hansa","konu-siyasi","konu-diplomasi","konu-ekonomi"],
   d:"Kuzey Alman ve Baltık liman şehirlerinin ticaret birliği Hansa, ilk belgelenmiş genel meclisini (Hansetag) Lübeck'te topladı ve gevşek bir ticaret ağından ortak çıkarları savunan bir kurumsal yapıya dönüştü. Zirve döneminde 200'e yakın şehri kapsayan birlik, Kuzey Denizi ve Baltık ticaretine üç asır egemen oldu.",
   kaynak:"Hansischer Geschichtsverein, Lexikon, «Hansetag, Erster» ve «Hansetage» (hansischergeschichtsverein.de/lexikon?buchstabe=h, tam metin okundu 15 Kasım 2026): iki aday toplantı, ikisi de Lübeck — Şubat 1356 (yalnız Wend şehirleri elçileri; Brugge Kontoru'na heyet) ve Ocak 1358 (Wend, Sakson ve Prusya şehirleri; Flandern ablukası; ilk «stede van der dudeschen hense»); «Vorherrschend ist inzwischen das Verständnis von 1358 als erster hansestädtischer Versammlung». Gün kaynakta YOK. · UMIT-1115 ALMANYA hakemli karar: eski gün 1356-11-24 hiçbir akademik kaynakta yoktu (Lexikon Şubat 1356 ya da Ocak 1358 der, Kasım yok); Schulze yalnız yıl 1356 için gün belirsiz diyordu. Baskın görüş 1358 → t=1358-01-01 (yalnız yıl/ay teyitli; gün teyitsiz, YYYY-01-01). İkinci bağımsız akademik kaynak okunmadı." },
@@ -101,7 +101,7 @@ window.KRONOLOJI_ALMANYA = [
   d:"İmparator Sigismund, Konstanz Konsili sırasında Nürnberg Burgraf'ı I. Friedrich von Hohenzollern'i Brandenburg Elektörü olarak yatırdı. Bu, sonraki beş asır Prusya ve nihayet birleşik Almanya'yı yönetecek hanedanın Kuzey Almanya'daki iktidarının başlangıcıydı.",
   kaynak:"Clark, Iron Kingdom (2006) — Hohenzollern'in 1415 Brandenburg yatırımı, kitabın açılış anlatısı", yer_id:"Konstanz" },
 
-{ kimlik:"m-009339", t:"1419-02-12", devlet:"hansa", b:"Rostock Üniversitesi'nin kurulması", tur:"bilim", onem:2, dunya:1, kapsam:"ic", yer_id:"Rostock",
+{ kimlik:"m-009339", t:"1419-02-12", devlet:"mecklenburg-dukaligi", b:"Rostock Üniversitesi'nin kurulması", tur:"bilim", onem:2, dunya:1, kapsam:"ic", yer_id:"Rostock",
   etiket:["bilim","hansa","konu-bilim","konu-egitim"],
   d:"Kuzey Almanya'nın ilk üniversitesi olan Rostock, Mecklenburg dükleri ve şehir meclisinin ortak girişimiyle kuruldu. Baltık ticaret ağının (Hansa) kültürel omurgasını güçlendiren kurumlardan biri oldu.",
   kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/rostock_(Enciclopedia-Italiana)/) 'Rostock' maddesi — okunan: 1419 (yıl) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
@@ -116,7 +116,7 @@ window.KRONOLOJI_ALMANYA = [
   d:"Papa II. Pius'un (Basel Konsili'nde bulunmuş hümanist Enea Silvio Piccolomini) bullasıyla kurulan Basel Üniversitesi, hümanizmin Alman dünyasındaki en önemli merkezlerinden biri oldu. Basel bu tarihte Kutsal Roma İmparatorluğu'nun bir şehridir; 1501'de İsviçre Konfederasyonu'na katıldı.",
   kaynak:"Josef Stöcklin, Johann VI. von Venningen, Bischof von Basel (Basel 1902), https://archive.org/details/IA41541112_0143 (tam metin okundu) — okunan: 1460-04-04" },
 
-{ kimlik:"m-009997", t:"1474-02-28", devlet:"hansa", b:"Utrecht Barışı — Hansa'nın İngiltere'yle ticarî imtiyazları", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-009997", t:"1474-02-28", devlet:"hanse-birligi", b:"Utrecht Barışı — Hansa'nın İngiltere'yle ticarî imtiyazları", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["ekonomi","diplomasi","hansa","konu-diplomasi","konu-ekonomi"],
   d:"Dokuz yıl süren Anglo-Hanseatik Savaşı'nı sona erdiren Utrecht Antlaşması, Hansa tüccarlarına İngiltere'de geniş gümrük muafiyetleri ve Londra'da kendi ticaret merkezlerini (Stalhof) tanıdı. Antlaşma Hansa'nın Kuzey Avrupa ticaretindeki zirve gücünü perçinledi.",
   kaynak:"Schulze, Germany: A New History — Hansa'nın İngiltere ile 1474 Utrecht uzlaşması", yer_id:"Utrecht" },
@@ -755,7 +755,7 @@ window.KRONOLOJI_ALMANYA = [
   d:"Hannover'in Salic Kanunu kadın varisleri tahttan dışladığı için, Britanya tahtına çıkan Victoria Hannover Elektörlüğü'nü miras alamadı; taç, amcası Ernst August'a geçti ve 123 yıllık Hannover-Britanya kişisel birliği sona erdi. Hannover, bağımsız bir krallık olarak 1866'da Prusya tarafından ilhak edilene kadar ayrı kaldı.",
   kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/hannover_(Enciclopedia-Italiana)/) — okunan: 1837 (yıl; İngiltere-Hannover birliği 1714-1837) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]", kapsam_genis:true },
 
-{ kimlik:"m-014445", t:"1803-02-25", devlet:"dini-elektorlukler", b:"Reichsdeputationshauptschluss — dinî elektörlüklerin sekülerleşmesi", tur:"bolunme", onem:5, dunya:4, kapsam:"ic", yer_id:"Mainz", kapsam_genis:true,
+{ kimlik:"m-014445", t:"1803-02-25", devlet:"almanya", b:"Reichsdeputationshauptschluss — dinî elektörlüklerin sekülerleşmesi", tur:"bolunme", onem:5, dunya:4, kapsam:"ic", yer_id:"Mainz", kapsam_genis:true,
   etiket:["idari","din","toprak-kayip","dini-elektorlukler","konu-askeri","konu-siyasi","konu-idari","konu-din"],
   d:"Napolyon'un arabuluculuğuyla hazırlanan İmparatorluk Deputasyon Kararı, Ren'in solundaki topraklarını Fransa'ya kaptıran prensleri telafi etmek için neredeyse bütün kilise topraklarını (Mainz, Köln, Trier başpiskoposluk-elektörlükleri dahil) sekülerleştirdi ve elli civarında serbest imparatorluk şehrini ilhak etti. İmparatorluğun yaklaşık üç yüz bileşen biriminden otuza inmesiyle sonuçlanan bu köklü yeniden yapılanma, üç yıl sonraki 1806 fesih kararının doğrudan hazırlayıcısıydı.",
   kaynak:"Whaley, Germany and the Holy Roman Empire II — Reichsdeputationshauptschluss'un 25 Şubat 1803 kabulü ve kilise topraklarının sekülerleşmesi" },
@@ -775,9 +775,10 @@ window.KRONOLOJI_ALMANYA = [
   d:"Büyük Dukalık Baden, iki meclisli bir yasama organı ve geniş sivil hak güvenceleri içeren bir anayasa kabul etti; bu, Alman Konfederasyonu üyeleri arasında dönemin en liberal anayasal düzenlemelerinden biriydi. Baden, on dokuzuncu yüzyıl boyunca Alman liberalizminin başlıca kalelerinden biri olarak anılacaktı.",
   kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/baden_(Enciclopedia-Italiana)/); CMoH vol. X ch. XII — okunan: 22 Ağustos 1818", yer_kon:[49.0069,8.4037] },
 
-{ kimlik:"m-012716", t:"1669-05-01", devlet:"hansa", b:"Son genel Hanse toplantısının (Hansetag) Lübeck'te yapılması", tur:"son", onem:3, dunya:2, kapsam:"ic", yer_id:"Lübeck",
+{ kimlik:"m-012716", t:"1669-07-01", kesinlik:"ay", devlet:"hanse-birligi", b:"Son genel Hanse toplantısının (Hansetag) Lübeck'te yapılması", tur:"son", onem:3, dunya:2, kapsam:"ic", yer_id:"Lübeck",
   etiket:["ekonomi","son","hansa","konu-siyasi","konu-ekonomi"],
   d:"Bir zamanlar iki yüze yakın şehri kapsayan Hansa Birliği, son genel meclisini Lübeck'te topladı; katılım yalnız dokuz şehirle sınırlı kaldı. Otuz Yıl Savaşları'nın yıkımı, merkantilist ulus-devletlerin (İsveç, Hollanda, İngiltere) yükselişi ve iç rekabet, birliği fiilen işlevsiz bırakmıştı.",
-  kaynak:"Schulze, Germany: A New History — son Hansetag'ın 1669'da toplanması, standart tarih Mayıs 1669" }
+  kaynak:"Graßmann, «Ende der Hanse», Hanse-Lexikon (Uni Hamburg) — «fand der letzte Hansetag im Juli 1669 in Lübeck statt» (tam okundu: LAB, 9 Aralık 2026; UMIT sayfayı okumadı); Schulze, Germany: A New History — son Hansetag'ın 1669'da toplanması, 'standart tarih Mayıs 1669' (OKUNMADI)",
+  ic_not:"Ay hassasiyeti: t günü 01 yer tutucudur (kesinlik:\"ay\"). ÇELİŞKİ: Graßmann (okundu) Temmuz 1669; Schulze Mayıs 1669 diyor (OKUNMADI). Tek okunmuş kaynak Graßmann; ay için ikinci bağımsız kaynak yok. Önceki değer 1669-05-01 idi. m-025820 (hanse-birligi künyesine gömülü, t 1669-01-01) aynı olaydır, mükerrer." }
 
 ];
