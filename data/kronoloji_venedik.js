@@ -117,8 +117,8 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-008521", t:"1355-04-17", b:"Doge Marino Faliero'nun idamı", tur:"isyan", onem:4, dunya:1, kapsam:"ic", yer_id:"Venedik",
   etiket:["anayasa","isyan","konu-kisiler","konu-isyan","konu-islahat","konu-hukuk"],
   d:"Kişisel iktidar kurmaya kalkışan doge, Onlar Konseyi tarafından yargılanıp idam edildi; portresi Büyük Konsey salonunda siyah bir perdeyle örtüldü. Venedik anlatısında bu, hiçbir kişinin kurumların üstüne çıkamayacağının en sert kanıtıdır.",
-  kaynak:"AÇILDI/OKUNDU (V9a, 9 Aralık 2026): Treccani, Dizionario Biografico degli Italiani, 'FALIER, Marino' (G. Ravegnani, c. 44, 1994), https://www.treccani.it/enciclopedia/marino-falier_(Dizionario-Biografico)/ — «Il 17 apr. 1355 venne infine giudicato il doge» · «La sentenza fu eseguita al tramonto e il F. venne decapitato»",
-  ic_not:"DOĞRULANDI (V9a, Treccani DBI Falier): yargı ve infaz 17 Nisan 1355 (Jülyen, 1582 öncesi kaynak günü)." },
+  kaynak:"KOORDİNATÖR OKUDU (Mac tarayıcısı, 9 Aralık 2026; birebir cümle): Treccani, Dizionario Biografico degli Italiani, 'FALIER, Marino' (G. Ravegnani, c. 44, 1994), https://www.treccani.it/enciclopedia/marino-falier_(Dizionario-Biografico)/ — «Il 17 apr. 1355 venne infine giudicato il doge» · «La sentenza fu eseguita al tramonto e il F. venne decapitato»",
+  ic_not:"HÜKÜM günü 17 Nisan 1355 OKUNDU (DBI: «Il 17 apr. 1355 venne infine giudicato il doge»; Jülyen, 1582 öncesi kaynak günü). İnfaz 'al tramonto' hükmün devamıdır ama DBI infazın aynı gün olduğunu açık yazmaz; tek kaynak — infaz günü okunmadı, t hüküm gününü taşır (MACAIR 9 Aralık kararı)." },
 
 { kimlik:"m-008557", t:"1358-02-18", b:"Zadar Antlaşması — Dalmaçya'nın Macaristan'a bırakılması", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis", yer_id:"Zadar (Zara)",
   etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
