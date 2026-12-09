@@ -8,7 +8,7 @@
 // YENİLENMEDİ — KASA çeviri yenilemesinde alır.
 window.KRONOLOJI_SINIR_HINT_1115B = [
 
-{ t:"1290-06-13", devlet:"delhi-halaci", taraflar:["delhi-memluk","delhi-halaci"],
+{ kimlik:"m-007759", t:"1290-06-13", devlet:"delhi-halaci", taraflar:["delhi-memluk","delhi-halaci"],
   b:"Fîrûz Şah Halacî Delhi sultanı ilân edildi: Delhi, Memlûk hanedanından Halacî hanedanına geçti.",
   tur:"kurulus", onem:3, bolge_onem:3, dunya:1, kapsam:"dis",
   etiket:["sinir","sinif-d","konu-siyasi","konu-hanedan","delhi-memluk","delhi-halaci"],
@@ -17,7 +17,7 @@ window.KRONOLOJI_SINIR_HINT_1115B = [
   ic_not_d:"Hanedan değişim günü olarak Delhi sultanı ilân günü alındı; TDV fiilî Delhi'ye giriş gününü ayrıca vermez. Çift teyit yok: kronoloji_hindistan.js'deki aynı gün Jackson 1999'a atıflı, okunmadı.",
   kaynak:"TDV İslâm Ansiklopedisi, «Fîrûz Şah Halacî» (islamansiklopedisi.org.tr/firuz-sah-halaci; okundu 15 Kasım 2026): «Kîlûgari’de Delhi sultanı ilân ettiler (3 Cemâziyelâhir 689 / 13 Haziran 1290)»", sinif:"D" },
 
-{ t:"1320-09-06", devlet:"delhi-tugluk", taraflar:["delhi-halaci","delhi-tugluk"],
+{ kimlik:"m-008088", t:"1320-09-06", devlet:"delhi-tugluk", taraflar:["delhi-halaci","delhi-tugluk"],
   b:"Hüsrev Han öldürüldü, Gıyâseddin Tuğluk tahta çıktı: Delhi, Halacî hanedanından Tuğluk hanedanına geçti.",
   tur:"kurulus", onem:3, bolge_onem:3, dunya:1, kapsam:"dis",
   etiket:["sinir","sinif-d","konu-siyasi","konu-hanedan","delhi-halaci","delhi-tugluk"],
@@ -26,7 +26,7 @@ window.KRONOLOJI_SINIR_HINT_1115B = [
   ic_not_d:"Gün TDV'de Gregoryen verilmiş (6 Eylül 1320); 1582 öncesi Jülyen kalır kuralı gereği TDV gününün takvimi ölçülmedi, olduğu gibi alındı. Çift teyit yok.",
   kaynak:"TDV İslâm Ansiklopedisi, «Gıyâseddin Tuğluk» (islamansiklopedisi.org.tr/giyaseddin-tugluk; okundu 15 Kasım 2026): «Hüsrev Han’ı öldürterek Gıyâseddin Tuğluk Şah unvanıyla tahta çıktı (6 Eylül 1320)»", sinif:"D" },
 
-{ t:"1414-05-28", devlet:"delhi-seyyid", taraflar:["delhi-tugluk","delhi-seyyid"],
+{ kimlik:"m-009284", t:"1414-05-28", devlet:"delhi-seyyid", taraflar:["delhi-tugluk","delhi-seyyid"],
   b:"Hızır Han Delhi'yi ele geçirdi: Delhi, Tuğluk hanedanından Seyyid hanedanına geçti.",
   tur:"kurulus", onem:2, bolge_onem:2, dunya:1, kapsam:"dis",
   etiket:["sinir","sinif-d","konu-siyasi","konu-hanedan","delhi-tugluk","delhi-seyyid"],
@@ -35,7 +35,7 @@ window.KRONOLOJI_SINIR_HINT_1115B = [
   ic_not_d:"TDV İÇ ÇELİŞKİSİ: «Hızır Han» maddesi 28 Mayıs 1414 (vasallık ilânı) verir; «Seyyidler» maddesi 4 Haziran 1414 = 15 Rebîülevvel 817 (tahta çıkış) verir. İkinci/üçüncü bağımsız akademik kaynak okunamadığından TDV günü (28 Mayıs; atlasta mevcut gün) kalır, 4 Haziran alternatifi bu notta beyan edilir. Hicrî 15 Rebîülevvel 817'nin Jülyen karşılığı ölçülmedi.",
   kaynak:"TDV İslâm Ansiklopedisi, «Hızır Han» (islamansiklopedisi.org.tr/hizir-han; okundu 15 Kasım 2026): «kendini Timurlular’ın vasalı ilân etti (28 Mayıs 1414)» · TDV, «Seyyidler» (islamansiklopedisi.org.tr/seyyidler; okundu): «15 Rebîülevvel 817’de (4 Haziran 1414) Delhi Sultanlığı tahtına çıktı»", sinif:"D" },
 
-{ t:"1451-01-01", devlet:"delhi-ludi", taraflar:["delhi-seyyid","delhi-ludi"],
+{ kimlik:"m-009686", t:"1451-01-01", devlet:"delhi-ludi", taraflar:["delhi-seyyid","delhi-ludi"],
   b:"Behlûl-i Lûdî Delhi'yi aldı: Delhi, Seyyid hanedanından Lûdî hanedanına geçti.",
   tur:"kurulus", onem:3, bolge_onem:3, dunya:1, kapsam:"dis",
   etiket:["sinir","sinif-d","konu-siyasi","konu-hanedan","delhi-seyyid","delhi-ludi"],
@@ -44,7 +44,7 @@ window.KRONOLOJI_SINIR_HINT_1115B = [
   ic_not_gun:"[yalnız yıl teyitli; gün teyitsiz] TDV «Lûdîler» ve «Seyyidler» yalnız 1451 (855) verir; 19 Nisan 1451 günü yalnız kronoloji_hindistan.js'de (Jackson 1999, okunmadı) ve Vikipedi aynalarında — akademik teyit yok, bu yüzden YYYY-01-01.",
   kaynak:"TDV İslâm Ansiklopedisi, «Lûdîler» (islamansiklopedisi.org.tr/ludiler; okundu 15 Kasım 2026): «Delhi Sultanlığı’nda Lûdîler dönemi başladı (1451)» · TDV, «Seyyidler»: «Behlül-i Lûdî (855/1451)»", sinif:"D" },
 
-{ t:"1515-01-01", devlet:"koch-bihar", taraflar:["koch-bihar"],
+{ kimlik:"m-010573", t:"1515-01-01", devlet:"koch-bihar", taraflar:["koch-bihar"],
   b:"Biswa Singha iktidara yükseldi: Koç Bihar (Cooch Behar) bölgesinde Koch krallığı kuruldu.",
   tur:"kurulus", onem:2, bolge_onem:2, dunya:1, kapsam:"dis",
   etiket:["sinir","sinif-d","konu-siyasi","koch-bihar"],
@@ -53,7 +53,7 @@ window.KRONOLOJI_SINIR_HINT_1115B = [
   ic_not_gun:"[yalnız yıl teyitli; gün teyitsiz; yaklaşık] E. A. Gait «rose to power about 1515»; IGI X s.381 devleti 1510'da Chandan'ın kurduğunu yerel anlatı olarak verir — çelişki koch-bihar künyesi ic_not'unda beyanlı, Gait esas.",
   kaynak:"E. A. Gait, A History of Assam (Calcutta 1906) s.46-47 «He rose to power about 1515 A.D.» (archive.org historyofassam00gait) · The Imperial Gazetteer of India, X (Oxford 1908) «Cooch Behar State» s.381", sinif:"D" },
 
-{ t:"1949-01-01", devlet:"hindistan-cumhuriyeti", taraflar:["koch-bihar","hindistan-cumhuriyeti"],
+{ kimlik:"m-018572", t:"1949-01-01", devlet:"hindistan-cumhuriyeti", taraflar:["koch-bihar","hindistan-cumhuriyeti"],
   b:"Koç Bihar (Cooch Behar) Hindistan'a katıldı: Koch Bihar prensliği sona erdi.",
   tur:"son", onem:2, bolge_onem:2, dunya:1, kapsam:"dis",
   etiket:["sinir","sinif-d","konu-siyasi","koch-bihar","hindistan-cumhuriyeti"],
@@ -62,7 +62,7 @@ window.KRONOLOJI_SINIR_HINT_1115B = [
   ic_not_gun:"[yalnız yıl teyitli; gün teyitsiz] koch-bihar künyesi t=1949-01-01: gün (12 Eylül / 28 Ağustos 1949 anlaşma) hakemli kaynakla doğrulanamadı (V. P. Menon 1956 okunamadı).",
   kaynak:"koch-bihar künyesi (devletler.js) t=1949 · IGI X (1908) «Cooch Behar State» s.382 (tâbilik: antlaşma 5 Nisan 1773)", sinif:"D" },
 
-{ t:"1279-01-01", devlet:"tripura-manikya", taraflar:["tripura-manikya"],
+{ kimlik:"m-007620", t:"1279-01-01", devlet:"tripura-manikya", taraflar:["tripura-manikya"],
   b:"Raca Ratnapha'ya Gaur kralınca «Manikhya» unvanı verildi: Hill Tippera (Tripura) krallığının ilk kaynaklı tanığı (Agartala bölgesi).",
   tur:"kurulus", onem:2, bolge_onem:2, dunya:1, kapsam:"dis",
   etiket:["sinir","sinif-d","konu-siyasi","tripura-manikya"],
@@ -71,7 +71,7 @@ window.KRONOLOJI_SINIR_HINT_1115B = [
   ic_not_gun:"[yalnız yıl teyitli; gün teyitsiz; yaklaşık] IGI XIII s.118 «about 1279». Krallığın kuruluş tarihi kaynakta YOK (Rajmala ilk bölümü efsanevî); f ilk kaynaklı tanıktır. Agartala 1279'da başkent DEĞİLDİ — bölge merkezi vekili (yerleşim kaydında beyanlı).",
   kaynak:"The Imperial Gazetteer of India, XIII (Oxford 1908) «Hill Tippera» s.118: «bestowed first on Raja Ratnapha, by the king of Gaur, about 1279» (archive.org TheImperialGazetteerOfIndiaVolXIII, okundu)", sinif:"D" },
 
-{ t:"1949-10-15", devlet:"hindistan-cumhuriyeti", taraflar:["tripura-manikya","hindistan-cumhuriyeti"],
+{ kimlik:"m-018586", t:"1949-10-15", devlet:"hindistan-cumhuriyeti", taraflar:["tripura-manikya","hindistan-cumhuriyeti"],
   b:"Tripura (Hill Tippera) Hindistan'a katıldı: Manikya krallığı sona erdi, Agartala Hindistan'a geçti.",
   tur:"son", onem:2, bolge_onem:2, dunya:1, kapsam:"dis",
   etiket:["sinir","sinif-d","konu-siyasi","tripura-manikya","hindistan-cumhuriyeti"],
@@ -80,7 +80,7 @@ window.KRONOLOJI_SINIR_HINT_1115B = [
   ic_not_gun:"Gün tek ikincil kaynaktan (Britannica «Tripura» arama özeti, madde açılamadı); akademik teyit yok — tripura-manikya künyesi t=1949-10-15 ile aynı.",
   kaynak:"tripura-manikya künyesi (devletler.js) t=1949-10-15 · Britannica «Tripura» (arama özeti; madde açılamadı) · IGI XIII «Hill Tippera» s.118 (1808'den beri İngiliz tescili)", sinif:"D" },
 
-{ t:"1559-02-02", devlet:"portekiz-hindistani-goa", taraflar:["portekiz-hindistani-goa"],
+{ kimlik:"m-011360", t:"1559-02-02", devlet:"portekiz-hindistani-goa", taraflar:["portekiz-hindistani-goa"],
   b:"Portekizliler Daman'ı Gucerât'tan aldı: Daman, Portekiz Hindistanı'na (Goa-Daman-Diu) katıldı.",
   tur:"fetih", onem:2, bolge_onem:2, dunya:1, kapsam:"dis",
   etiket:["sinir","sinif-d","konu-siyasi","portekiz-hindistani-goa"],
@@ -89,7 +89,7 @@ window.KRONOLOJI_SINIR_HINT_1115B = [
   ic_not_gun:"VARYANT: aynı IGI maddesi kasabanın 1558'de «retaken» olduğunu yıl hassasiyetinde yazar; 1559-02-02 «Daman proper» fethi günüdür. OCR: archive.org «Volume11» kopyası 'February a, 1559' okur, «VolXI» kopyası 'February 2, 1559' — iki taramanın karşılaştırmasıyla 2 Şubat. Fetheden komutanın soyadı OCR'da kesik ('Constantino de'), «Bragança» yazılmadı sayılır: d: metninde yalnız IGI'nin okunan kısmı esas.",
   kaynak:"The Imperial Gazetteer of India, XI (Oxford 1908) «Daman»: «conquered from Bofata on February 2, 1559, by the Portuguese under Dom Constantino de [Bragança]» (archive.org TheImperialGazetteerOfIndiaVolXI, tam metin okundu)", sinif:"D" },
 
-{ t:"1817-01-14", devlet:"fransiz-hindistani", taraflar:["fransiz-hindistani"],
+{ kimlik:"m-014809", t:"1817-01-14", devlet:"fransiz-hindistani", taraflar:["fransiz-hindistani"],
   b:"Karaikal (Karikal) İngiliz idaresinden Fransa'ya iade edildi: Fransız Hindistanı'na döndü.",
   tur:"antlasma", onem:2, bolge_onem:2, dunya:1, kapsam:"dis",
   etiket:["sinir","sinif-d","konu-siyasi","fransiz-hindistani"],
@@ -98,7 +98,7 @@ window.KRONOLOJI_SINIR_HINT_1115B = [
   ic_not_gun:"IGI Karikal maddesi 1739'dan beri Fransız yerleşimini ve 1760-04-15 İngiliz teslimini, 'üç sonraki' İngiliz ele geçirmesini yazar; ara dönem günleri okunmadı, pencereler 1817'den başlar.",
   kaynak:"The Imperial Gazetteer of India, XV «Karikal» (archive.org TheImperialGazetteerOfIndia-Volume15, okundu): «finally restored to the French on January 14, 1817» · IGI XII «French Possessions»: «Karikal on January 14, 1817»", sinif:"D" },
 
-{ t:"1817-02-22", devlet:"fransiz-hindistani", taraflar:["fransiz-hindistani"],
+{ kimlik:"m-014812", t:"1817-02-22", devlet:"fransiz-hindistani", taraflar:["fransiz-hindistani"],
   b:"Mahé İngiliz idaresinden Fransa'ya iade edildi: Fransız Hindistanı'na döndü.",
   tur:"antlasma", onem:2, bolge_onem:2, dunya:1, kapsam:"dis",
   etiket:["sinir","sinif-d","konu-siyasi","fransiz-hindistani"],
@@ -107,7 +107,7 @@ window.KRONOLOJI_SINIR_HINT_1115B = [
   ic_not_gun:"IGI Mahe maddesi Fransızların 1726'da Mahé'de tutunduğunu ve yerin 'üç kez alınıp üç kez geri verildiğini' yazar; ara dönem günleri okunmadı, pencere 1817'den başlar.",
   kaynak:"The Imperial Gazetteer of India, XII «French Possessions» (archive.org TheImperialGazetteerOfIndia-Volume12, okundu): «Mahe, on February 22, 1817» · XVII «Mahe»", sinif:"D" },
 
-{ t:"1817-04-12", devlet:"fransiz-hindistani", taraflar:["fransiz-hindistani"],
+{ kimlik:"m-014813", t:"1817-04-12", devlet:"fransiz-hindistani", taraflar:["fransiz-hindistani"],
   b:"Yanam İngiliz idaresinden Fransa'ya iade edildi: Fransız Hindistanı'na döndü.",
   tur:"antlasma", onem:2, bolge_onem:2, dunya:1, kapsam:"dis",
   etiket:["sinir","sinif-d","konu-siyasi","fransiz-hindistani"],
@@ -116,7 +116,7 @@ window.KRONOLOJI_SINIR_HINT_1115B = [
   ic_not_gun:"IGI Yanam için iki ilk-edinim tarihi verir (yaklaşık 1708 / 1750-1752): çelişki, 1817 öncesi pencere yazılmadı.",
   kaynak:"The Imperial Gazetteer of India, XII «French Possessions» (okundu): «Yanam, on April 12, 1817»", sinif:"D" },
 
-{ t:"1755-01-01", devlet:"danimarka-hindistani", taraflar:["danimarka-hindistani"],
+{ kimlik:"m-013666", t:"1755-01-01", devlet:"danimarka-hindistani", taraflar:["danimarka-hindistani"],
   b:"Danimarka Asya Şirketi Serampore'da (Frederiksnagore) koloni kurma izni aldı.",
   tur:"kurulus", onem:2, bolge_onem:2, dunya:1, kapsam:"dis",
   etiket:["sinir","sinif-d","konu-siyasi","danimarka-hindistani"],
@@ -125,7 +125,7 @@ window.KRONOLOJI_SINIR_HINT_1115B = [
   ic_not_gun:"[yalnız yıl teyitli; gün teyitsiz] Nationalmuseet kaynağı gün vermez. Önceki turda 'başlangıç (1755) KAYNAK BULUNAMADI' denmişti; bu tur Danimarka Ulusal Müzesi sayfası okundu.",
   kaynak:"Nationalmuseet (Danimarka Ulusal Müzesi), «The Danish trading post» (en.natmus.dk, India · The history of Serampore; okundu 15 Kasım 2026): «In 1755, the governor of the Indian Mughal Empire granted the Danish Asiatic Company permission to establish a colony in Serampore»", sinif:"D" },
 
-{ t:"1845-02-22", devlet:"ingiliz-hindistani", taraflar:["danimarka-hindistani","ingiliz-hindistani"],
+{ kimlik:"m-015390", t:"1845-02-22", devlet:"ingiliz-hindistani", taraflar:["danimarka-hindistani","ingiliz-hindistani"],
   b:"Danimarka, Tranquebar ve Serampore'u Doğu Hindistan Şirketi'ne sattı (devir antlaşması).",
   tur:"antlasma", onem:2, bolge_onem:2, dunya:1, kapsam:"dis",
   etiket:["sinir","sinif-d","konu-siyasi","danimarka-hindistani","ingiliz-hindistani"],

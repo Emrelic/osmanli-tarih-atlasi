@@ -1,0 +1,1002 @@
+[
+ {
+  "no": "G1-001",
+  "yer": "Besançon/Séquanie (Galya)",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Roma eyaletleri tamamen imparatorluk toprağıydı; iç delik sahipsiz değil, eksik yerleşim/petek emilimi.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-002",
+  "yer": "Meseta, Hispania iç",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Roma eyaletleri tamamen imparatorluk toprağıydı; iç delik sahipsiz değil, eksik yerleşim/petek emilimi.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-003",
+  "yer": "Alentejo (Lusitania)",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Roma eyaletleri tamamen imparatorluk toprağıydı; iç delik sahipsiz değil, eksik yerleşim/petek emilimi.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-004",
+  "yer": "Galiçya (Gallaecia)",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Roma eyaletleri tamamen imparatorluk toprağıydı; iç delik sahipsiz değil, eksik yerleşim/petek emilimi.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-005",
+  "yer": "Pannonia (Hırvatistan)",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Roma eyaletleri tamamen imparatorluk toprağıydı; iç delik sahipsiz değil, eksik yerleşim/petek emilimi.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-006",
+  "yer": "Frigya (Afyon, Anadolu)",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Roma eyaletleri tamamen imparatorluk toprağıydı; iç delik sahipsiz değil, eksik yerleşim/petek emilimi.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-007",
+  "yer": "Oxford (Britannia)",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Roma eyaletleri tamamen imparatorluk toprağıydı; iç delik sahipsiz değil, eksik yerleşim/petek emilimi.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-008",
+  "yer": "Paris havzası (Galya)",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Roma eyaletleri tamamen imparatorluk toprağıydı; iç delik sahipsiz değil, eksik yerleşim/petek emilimi.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-009",
+  "yer": "Trakya (Struma vadisi)",
+  "sonuc": "KISMEN",
+  "neden": "Trakya -14..46 arası Roma müttefiki krallıktı (eyalet 46); sahipsizlik gerçek değil, vasal krallık olarak beyan edilmeli.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-010",
+  "yer": "Kalabriya",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "İtalya Roma çekirdeğiydi; delik eksik yerleşim.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-011",
+  "yer": "Antakya/Halep (Suriye)",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Suriye eyaleti Romalıydı; eksik yerleşim/emilim.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-012",
+  "yer": "Lazio/Viterbo",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "İtalya çekirdeği; küçük delik eksik yerleşim.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-013",
+  "yer": "Midilli (Lesbos)",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Ada Roma eyaletindeydi; ada yerleşimi eksik.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-014",
+  "yer": "İç Anadolu (Galatya/Kapadokya)",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Kapadokya 17’de eyalet, Galatya MÖ 25’te; 313 bin km2 delik eksik yerleşim.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-015",
+  "yer": "Mısır / Afrika / Britannia",
+  "sonuc": "GERCEK",
+  "neden": "Denizaşırı Roma eyaleti (Mısır MÖ 30, Britannia 43’ten).",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-016",
+  "yer": "Mısır / Afrika / Britannia",
+  "sonuc": "GERCEK",
+  "neden": "Denizaşırı Roma eyaleti (Mısır MÖ 30, Britannia 43’ten).",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-017",
+  "yer": "Sina / Arabia Petraea",
+  "sonuc": "KISMEN",
+  "neden": "Sina 106’da Arabia eyaletine girdi; öncesi Nabatî, kayıt başlangıcı fazla erken.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-018",
+  "yer": "Mısır / Afrika / Britannia",
+  "sonuc": "GERCEK",
+  "neden": "Denizaşırı Roma eyaleti (Mısır MÖ 30, Britannia 43’ten).",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-019",
+  "yer": "Savoia/Cenevre (Burgund)",
+  "sonuc": "KISMEN",
+  "neden": "Burgundlar 443’te Sapaudia’ya foederati yerleşti; 395-443 arası enklav yanlış.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-020",
+  "yer": "Soissons (Syagrius)",
+  "sonuc": "KISMEN",
+  "neden": "Syagrius’un Soissons’u 461 sonrası fiilen bağımsız; öncesi Roma toprağı.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-021",
+  "yer": "Hispania/Galya/Britannia iç delik",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Roma eyaletleri tamamen imparatorluk toprağıydı; iç delik sahipsiz değil, eksik yerleşim/petek emilimi.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-022",
+  "yer": "Hispania/Galya/Britannia iç delik",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Roma eyaletleri tamamen imparatorluk toprağıydı; iç delik sahipsiz değil, eksik yerleşim/petek emilimi.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-023",
+  "yer": "Hispania/Galya/Britannia iç delik",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Roma eyaletleri tamamen imparatorluk toprağıydı; iç delik sahipsiz değil, eksik yerleşim/petek emilimi.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-024",
+  "yer": "Hispania/Galya/Britannia iç delik",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Roma eyaletleri tamamen imparatorluk toprağıydı; iç delik sahipsiz değil, eksik yerleşim/petek emilimi.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-025",
+  "yer": "Hispania/Galya/Britannia iç delik",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Roma eyaletleri tamamen imparatorluk toprağıydı; iç delik sahipsiz değil, eksik yerleşim/petek emilimi.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-026",
+  "yer": "Kalabriya",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "İtalya Roma çekirdeğiydi; delik eksik yerleşim.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-027",
+  "yer": "Pannonia (Valeria)",
+  "sonuc": "KISMEN",
+  "neden": "380’den Got/Alan foederati yerleşimi, 433’te Hunlara terk; kısmen gerçek.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-028",
+  "yer": "Lazio/Viterbo",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "İtalya çekirdeği; küçük delik eksik yerleşim.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-029",
+  "yer": "Afrika/Britannia/Sardinya/Sicilya",
+  "sonuc": "GERCEK",
+  "neden": "Batı Roma’nın denizaşırı eyaletleri; kayıp tarihleri (Vandal 439-455, Britannia ~410) uyumlu.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-030",
+  "yer": "Afrika/Britannia/Sardinya/Sicilya",
+  "sonuc": "GERCEK",
+  "neden": "Batı Roma’nın denizaşırı eyaletleri; kayıp tarihleri (Vandal 439-455, Britannia ~410) uyumlu.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-031",
+  "yer": "Afrika/Britannia/Sardinya/Sicilya",
+  "sonuc": "GERCEK",
+  "neden": "Batı Roma’nın denizaşırı eyaletleri; kayıp tarihleri (Vandal 439-455, Britannia ~410) uyumlu.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-032",
+  "yer": "Afrika/Britannia/Sardinya/Sicilya",
+  "sonuc": "GERCEK",
+  "neden": "Batı Roma’nın denizaşırı eyaletleri; kayıp tarihleri (Vandal 439-455, Britannia ~410) uyumlu.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-033",
+  "yer": "Epir (Yanya/Arta)",
+  "sonuc": "KISMEN",
+  "neden": "Epir Despotluğu 1205-1479’da gerçek; 395-1205 ve 1334 sonrası tarih aralığı fazla geniş.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-034",
+  "yer": "Frigya (Afyon)",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "1071 öncesi Bizans toprağı, sonrası Selçuklu/Germiyan; delik eksik yerleşim.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-035",
+  "yer": "Po vadisi (Ferrara-Verona)",
+  "sonuc": "KISMEN",
+  "neden": "552-562 Got direnişi/Frank varlığı; Bizans denetimi kısmî.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-036",
+  "yer": "Ölü Deniz",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Su yüzeyi; Filistin Bizans’tı (638’e dek).",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-037",
+  "yer": "Libya-Tunus iç (Tripolitania)",
+  "sonuc": "KISMEN",
+  "neden": "Bizans Afrika’sı kıyıdaydı; iç çöl kabile alanı, beyanlı yaklaşıklık gerekir.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-038",
+  "yer": "Libya-Tunus iç (Tripolitania)",
+  "sonuc": "KISMEN",
+  "neden": "Bizans Afrika’sı kıyıdaydı; iç çöl kabile alanı, beyanlı yaklaşıklık gerekir.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-039",
+  "yer": "Çukurova (Adana)",
+  "sonuc": "KISMEN",
+  "neden": "Bizans Kilikya 965-1085 sonrası Ermeni/Haçlı; kısmen.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-040",
+  "yer": "Vidin/KB Bulgaristan",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "1018-1185 Bizans, 1185 sonrası Bulgar; boşluk Bulgar yerleşimi eksikliği.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-041",
+  "yer": "Malatya",
+  "sonuc": "KISMEN",
+  "neden": "Bizans Melitene 934-1068; 1073-95 Ermeni Gabriel; kısmen.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-042",
+  "yer": "Kars/Ani",
+  "sonuc": "KISMEN",
+  "neden": "Ani 1045’te Bizans’a katıldı, 1064 Selçuklu; kısmen doğru.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-043",
+  "yer": "Apulya (Salento)",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Bari 1071’e dek Bizans; delik eksik yerleşim.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-044",
+  "yer": "Paflagonya (Kastamonu)",
+  "sonuc": "KISMEN",
+  "neden": "Kuzey Anadolu kıyısı Bizans/Komnenos, iç Danişmend/Selçuklu; kısmen.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-045",
+  "yer": "Makedonya (Florina-Manastır)",
+  "sonuc": "KISMEN",
+  "neden": "1204 Latin/Bulgar, 1334 Sırp dönemleri; delik karışık.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-046",
+  "yer": "Dalmaçya (Split)",
+  "sonuc": "KISMEN",
+  "neden": "Manuel I 1165-1180 Dalmaçya kontrolü gerçek, bağlantısız.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-047",
+  "yer": "Dobruca",
+  "sonuc": "KISMEN",
+  "neden": "Dobruca Bulgar/Dobrotiç prensliği; Bizans yalnız kıyı kaleleri.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-048",
+  "yer": "Balıkesir/Troas",
+  "sonuc": "KISMEN",
+  "neden": "1204 Latin/İznik, 1261 sonrası Karesi/Osmanlı; kısmen.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-049",
+  "yer": "Mora (Lakonya)",
+  "sonuc": "KISMEN",
+  "neden": "1209 Mora Prensliği/Venedik Modon-Koron, 1262 Mistra Bizans; delik eksik yerleşim olabilir.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-050",
+  "yer": "Batı Anadolu (İznik)",
+  "sonuc": "KISMEN",
+  "neden": "İznik İmparatorluğu 1204-1261 Bizans mirasçısı; ayırma etiketi adlandırma sorunu.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-051",
+  "yer": "Selanik",
+  "sonuc": "GERCEK",
+  "neden": "Selanik 1403-1423 Bizans (Osmanlı iç bölgesinde), 1423 Venedik.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-052",
+  "yer": "Bilecik-Bursa-İznik",
+  "sonuc": "KISMEN",
+  "neden": "Osmanlı 1299 sonrası; Bizans Bursa 1326, İznik 1331’de düştü; 1281-1299 Osmanlı yok.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-053",
+  "yer": "Balkan/Anadolu Bizans parçaları",
+  "sonuc": "KISMEN",
+  "neden": "Boğaz ayrımı; Bizans bütünlüğü kara bağlı, kopukluk yöntem artefaktı; 547-681 Slav/Avar kayıpları.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-054",
+  "yer": "Balkan/Anadolu Bizans parçaları",
+  "sonuc": "KISMEN",
+  "neden": "Boğaz ayrımı; Bizans bütünlüğü kara bağlı, kopukluk yöntem artefaktı; 547-681 Slav/Avar kayıpları.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-055",
+  "yer": "Balkan/Anadolu Bizans parçaları",
+  "sonuc": "KISMEN",
+  "neden": "Boğaz ayrımı; Bizans bütünlüğü kara bağlı, kopukluk yöntem artefaktı; 547-681 Slav/Avar kayıpları.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-056",
+  "yer": "Trabzon-Erzincan",
+  "sonuc": "KISMEN",
+  "neden": "Bizans Trabzon bölgesi 1204’te Trabzon İmp. oldu.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-057",
+  "yer": "Kütahya (Germiyan)",
+  "sonuc": "KISMEN",
+  "neden": "Germiyanoğulları ~1300-1429; 1429 sonrası künye ucu 1833’e fazla uzun.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-058",
+  "yer": "Siirt-Bitlis / Malatya-Adıyaman",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Safevi bu bölgeleri tutmadı (Kürt emirlikleri, Dulkadir); yanlış sahip ve dönem.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-059",
+  "yer": "Siirt-Bitlis / Malatya-Adıyaman",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Safevi bu bölgeleri tutmadı (Kürt emirlikleri, Dulkadir); yanlış sahip ve dönem.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-060",
+  "yer": "Sivas-Malatya (Dulkadir)",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Dulkadir 1515’te Osmanlı’ya girdi; sahipsiz değil.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-061",
+  "yer": "Doğu Delta/Süveyş",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Mısır 1517’de Osmanlı; Memlük künyesi 1805’e kadar uzamış.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-062",
+  "yer": "Bekaa (Lübnan-Suriye)",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Osmanlı Şam eyaleti, Dürzî emirleri vasal; sahipsiz değil.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-063",
+  "yer": "Yemen (Taiz-İbb)",
+  "sonuc": "KISMEN",
+  "neden": "Zeydî imamlar dağlık Yemen’de Osmanlı dışındaydı (1597 Kasımî, 1635 çekilme); sınır belirsiz.",
+  "kaynak": "Arama yönlendirmesi: Tuchscherer, Chronologie du Yémen (1506-1635), okunmadı; TDV Yemen aramasında ilgili madde bulunamadı.",
+  "durum": "bulunamadi"
+ },
+ {
+  "no": "G1-064",
+  "yer": "Macar ovası (Szolnok-Jászberény)",
+  "sonuc": "KISMEN",
+  "neden": "Habsburg fetihleri 1686’da Budin; bu noktada kalıcı Habsburg enklavı şüpheli.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-065",
+  "yer": "Belgrad",
+  "sonuc": "GERCEK",
+  "neden": "Belgrad 6 Eylül 1688’de Habsburg, 8 Ekim 1690’da Osmanlı’ya döndü; tarihler tam uyuyor.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-066",
+  "yer": "Artvin-Rize kıyısı",
+  "sonuc": "KISMEN",
+  "neden": "İngiliz işgali Batum 1918-20; Artvin/Hopa’da Osmanlı 1919’a dek.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-067",
+  "yer": "Yambol-Sliven (Trakya)",
+  "sonuc": "KISMEN",
+  "neden": "1370-72 Osmanlı Trakya ilerleyişi; aradaki Bulgar/Bizans toprağı.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-068",
+  "yer": "Çorum-Amasya",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Fetret sonrası Mehmed Çelebi’nin Amasya bölgesi; delik eksik yerleşim/yanlış dönem.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-069",
+  "yer": "Azak-Don",
+  "sonuc": "KISMEN",
+  "neden": "Azak 1475 sonrası Osmanlı/Kırım Hanlığı vasalı; boşluk Kırım-Nogay alanı.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-070",
+  "yer": "Tebriz-Urmiye",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Safevi toprağı; sahipsiz değil, Safevi yerleşimi eksik.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-071",
+  "yer": "Yemen yaylası (Zeydî)",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Zeydî imamlığı sahibi olmalı; eksik Zeydî yerleşim.",
+  "kaynak": "Tuchscherer (okunmadı)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-072",
+  "yer": "Katar-Hasa",
+  "sonuc": "KISMEN",
+  "neden": "Hasa 1550-1670 Osmanlı, 1871 yeniden; arası Beni Halid.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-073",
+  "yer": "Bingazi-Kirenayka",
+  "sonuc": "KISMEN",
+  "neden": "Barka 1517’den Mısır’a bağlıydı; boşluk kısmen yanlış dönem.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-074",
+  "yer": "Dinyeper bozkırı (Vahşi Alanlar)",
+  "sonuc": "KISMEN",
+  "neden": "Seyrek nüfuslu bozkır/Kırım ve Kazak alanı; kısmen gerçek boşluk.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-075",
+  "yer": "Massava-Eritre",
+  "sonuc": "KISMEN",
+  "neden": "Habeş Eyaleti 1557; iç bölge sınırı belirsiz.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-076",
+  "yer": "Podolya-Hotin",
+  "sonuc": "KISMEN",
+  "neden": "Kamaniçe/Podolya Eyaleti 1672-1699; sonra sınır.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-077",
+  "yer": "Uman-Çehrin",
+  "sonuc": "KISMEN",
+  "neden": "Doroşenko’nun Osmanlı himayesi 1669-1676, Çehrin 1678; vasal.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-078",
+  "yer": "Oran",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Oran 1708-1732 Osmanlı Cezayir, 1732-1792 İspanya; sahibi kodlanmalı.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-079",
+  "yer": "Hicaz (Mekke-Medine bölgesi)",
+  "sonuc": "KISMEN",
+  "neden": "Vehhâbî işgali Mekke 1803, Medine 1805-1813; sahip Suudi devleti.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-080",
+  "yer": "Atina-Attika",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Osmanlı 1827 Atina’yı aldı, 1833’te çekildi; Yunan devleti kayıp.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-081",
+  "yer": "Adana-Kilikya",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "1832-1841 Mehmed Ali Paşa idaresi; sahipsiz değil.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-082",
+  "yer": "Ürdün-Kuzey Arap çölü",
+  "sonuc": "KISMEN",
+  "neden": "Çöl bedevî alanı, Osmanlı iddiası; sınır.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-083",
+  "yer": "Sudan Kızıldeniz tepeleri",
+  "sonuc": "KISMEN",
+  "neden": "Osmanlı Sevakin-Massava 1840-1865; iç bölge sahibi belirsiz.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-084",
+  "yer": "Lübnan dağı/Hermon",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "1861 Mutasarrıflık Osmanlı’ya bağlıydı; sahipsiz değil.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-085",
+  "yer": "Tunus-Cezayir güneyi / Fizan",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Kanem-Bornu bu bölgeye uzanmadı (Çad); ayıran etiketi motor emilimi; Fizan Evlad Muhammed.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-086",
+  "yer": "Tunus-Cezayir güneyi / Fizan",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Kanem-Bornu bu bölgeye uzanmadı (Çad); ayıran etiketi motor emilimi; Fizan Evlad Muhammed.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-087",
+  "yer": "Asir/Yemen",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Hicaz Krallığı 1916’da kuruldu; 1871-1916 ayıran yanlış (Asir/İdrisî, Zeydî).",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-088",
+  "yer": "Asir/Yemen",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Hicaz Krallığı 1916’da kuruldu; 1871-1916 ayıran yanlış (Asir/İdrisî, Zeydî).",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-089",
+  "yer": "Fizan-Trablusgarp",
+  "sonuc": "GERCEK",
+  "neden": "Trablusgarp 1835’te Osmanlı, 1912 İtalya.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-090",
+  "yer": "Cezayir",
+  "sonuc": "GERCEK",
+  "neden": "Cezayir 1519’da Osmanlı himayesi, Tunus 1574.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-091",
+  "yer": "Sudan (Mısır)",
+  "sonuc": "KISMEN",
+  "neden": "Mısır Sudan’ı 1820-1885; 1805-1820 yanlış.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-092",
+  "yer": "Hasa-Katar",
+  "sonuc": "KISMEN",
+  "neden": "Hasa dönemsel Osmanlı.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-093",
+  "yer": "Taşoz",
+  "sonuc": "KISMEN",
+  "neden": "Gattilusio (Ceneviz kökenli) Taşoz 1414-1455; ilk tarih erken.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-094",
+  "yer": "Girit",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Girit 1211-1669 Venedik; iç delik eksik yerleşim.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-095",
+  "yer": "Mora (Argolis)",
+  "sonuc": "KISMEN",
+  "neden": "Venedik Nauplia 1388-1540, Mora 1685-1715.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-096",
+  "yer": "Korfu-Epir kıyısı",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Venedik Ion adaları ve Parga/Preveza; eksik yerleşim.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-097",
+  "yer": "Šibenik-Dalmaçya",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Venedik Dalmaçya’sının iç alanı; sahipsiz değil.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-098",
+  "yer": "Kıbrıs",
+  "sonuc": "GERCEK",
+  "neden": "Kıbrıs 1489-1571 Venedik; denizaşırı parça.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-099",
+  "yer": "Kotor-Bar-Ülgün (Venedik Arnavutluğu)",
+  "sonuc": "KISMEN",
+  "neden": "Venedik Arnavutluk’u Kotor/Bar/Ulcinj; ayıran Macaristan yanlış.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-100",
+  "yer": "Selanik",
+  "sonuc": "GERCEK",
+  "neden": "Selanik 1423-1430 Venedik, ayıran Osmanlı olmalı (Sırp Despotluğu yanlış).",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-101",
+  "yer": "Sakız",
+  "sonuc": "GERCEK",
+  "neden": "Venedik Sakız 1694-1695.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-102",
+  "yer": "Mora (Modon-Koron)",
+  "sonuc": "KISMEN",
+  "neden": "Modon-Koron ~1207-1500; 1685-1715 Mora fethi.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-103",
+  "yer": "Girit",
+  "sonuc": "GERCEK",
+  "neden": "Girit 1211-1669 Venedik denizaşırı.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-104",
+  "yer": "Belluno-Feltre",
+  "sonuc": "KISMEN",
+  "neden": "1404 Belluno/Feltre; Treviso 1339’dan Venedik, kopukluk şüpheli.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-105",
+  "yer": "Girit",
+  "sonuc": "GERCEK",
+  "neden": "Girit 1211-1669 Venedik denizaşırı.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-106",
+  "yer": "Lazio",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Napoli ayıran değil; motor emilimi.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-107",
+  "yer": "Parma-Piacenza",
+  "sonuc": "KISMEN",
+  "neden": "Papalık 1512-1545; Modena/Ferrara ayırıyordu.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-108",
+  "yer": "Romanya (Faenza-İmola)",
+  "sonuc": "KISMEN",
+  "neden": "Perugia komünü Umbria; Romagna Papalık 1278’den.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-109",
+  "yer": "Marche",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Papalık Marche’yi Umbria üzerinden bağlıydı; Napoli ayıran değil.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-110",
+  "yer": "Avignon/Venaissin",
+  "sonuc": "GERCEK",
+  "neden": "Comtat Venaissin 1274-1791 Papalık, Avignon 1348.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-111",
+  "yer": "Benevento",
+  "sonuc": "GERCEK",
+  "neden": "Benevento 1051-1860 Papalık enklavı.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-112",
+  "yer": "Orbetello (Presidi)",
+  "sonuc": "GERCEK",
+  "neden": "Stato dei Presidi Napoli 1736-1801; ayıran etiketi.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-113",
+  "yer": "Sicilya",
+  "sonuc": "KISMEN",
+  "neden": "Sicilya 1282’de Aragon’a geçti; Napoli ile 1816 birleşme.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-114",
+  "yer": "Dıraç",
+  "sonuc": "KISMEN",
+  "neden": "Angevin Arnavutluk 1272-1368.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-115",
+  "yer": "Kefalonya",
+  "sonuc": "KISMEN",
+  "neden": "Orsini Kefalonya Kontluğu Napoli vasalı.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-116",
+  "yer": "San Marino",
+  "sonuc": "GERCEK",
+  "neden": "San Marino bağımsız enklav.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-117",
+  "yer": "Eritre",
+  "sonuc": "KISMEN",
+  "neden": "Eritre 1890 koloni; 1885 Massava.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-118",
+  "yer": "İtalyan Somalisi",
+  "sonuc": "GERCEK",
+  "neden": "Somali/Eritre ayrı koloniler, aradaki Habeşistan; ayıran etiketi İngiliz-Sudan yanlış.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-119",
+  "yer": "Kuzey İtalya (RSI)",
+  "sonuc": "KISMEN",
+  "neden": "1943-45 Salò Cumhuriyeti; İtalya krallığı güneyde.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-120",
+  "yer": "İtalyan Somalisi",
+  "sonuc": "GERCEK",
+  "neden": "Somali/Eritre ayrı koloniler, aradaki Habeşistan; ayıran etiketi İngiliz-Sudan yanlış.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-121",
+  "yer": "Kuzey İtalya (RSI)",
+  "sonuc": "KISMEN",
+  "neden": "1943-45 Salò Cumhuriyeti; İtalya krallığı güneyde.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-122",
+  "yer": "Libya",
+  "sonuc": "GERCEK",
+  "neden": "Libya 1912-1943.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-123",
+  "yer": "Friuli",
+  "sonuc": "KISMEN",
+  "neden": "1943-45 Alman Adriatisches Küstenland.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-124",
+  "yer": "Sardinya/Sicilya",
+  "sonuc": "GERCEK",
+  "neden": "Ada İtalyan toprağı.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G1-125",
+  "yer": "Sardinya/Sicilya",
+  "sonuc": "GERCEK",
+  "neden": "Ada İtalyan toprağı.",
+  "kaynak": "Kaynak okunmadı; genel tarih bilgisine dayanır (kesin doğrulama için TDV/akademik kaynak gerekir).",
+  "durum": "okunmadi"
+ }
+]

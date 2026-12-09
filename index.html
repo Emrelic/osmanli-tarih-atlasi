@@ -55,7 +55,7 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="icon" type="image/svg+xml" href="assets/ikon.svg">
 <link rel="manifest" href="manifest.webmanifest">
-<script src="js/marka.js?v=r60620041"></script>
+<script src="js/marka.js?v=r206914107"></script>
 <style>
 /* KRONOATLAS P3/P4 (16 Kasım 2026) — küçük, tek yerde; style.css'e dokunmaz. */
 .yalniz-okuyucu { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
@@ -69,14 +69,21 @@
 #hakkinda-pencere h2, #yapim-pencere h2 { margin: 0 0 10px; font-size: 17px; }
 #hakkinda-pencere p, #yapim-pencere p { margin: 0 0 10px; }
 #hakkinda-pencere a, #yapim-pencere a { color: #ffd98a; }
+/* Güven paketi (9 Aralık 2026): beta uyarısı harita üstünde pencere değil, ince üst şerittir. */
+#yapim-pencere.serit { position: static; inset: auto; z-index: 5; flex: 0 0 auto; display: block; padding: 0; background: #2a0a10; border-bottom: 1px solid #f3e6c8; pointer-events: auto; }
+#yapim-pencere.serit .hakkinda-kart { max-width: none; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; border: 0; border-radius: 0; box-shadow: none; padding: 4px 12px; font-size: 13px; line-height: 1.3; }
+#yapim-pencere.serit h2 { display: inline; margin: 0; font-size: 13px; }
+#yapim-pencere.serit p { display: inline; margin: 0; }
+#yapim-pencere.serit button { margin: 0 0 0 auto; padding: 2px 12px; }
+@media (max-width: 700px) { #yapim-pencere.serit p { display: none; } }
 #hakkinda-pencere button, #yapim-pencere button { margin-top: 4px; padding: 6px 16px; border-radius: 6px; border: 1px solid #f3e6c8; background: #5c1020; color: #f3e6c8; cursor: pointer; font: 14px "Segoe UI", sans-serif; }
 </style>
-<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.css">
-<script>window.SURUM="r17310";</script>
-<link rel="stylesheet" href="css/style.css?v=r251551227">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.css" integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous">
+<script>window.SURUM="r18225";</script>
+<link rel="stylesheet" href="css/style.css?v=r261346542">
 <link rel="stylesheet" href="css/auth.css?v=r262311923">  <!-- ÜYELİK penceresi (GIRIS-1124) — js/auth.js -->
 <!-- Telefon/tablet (parmakla kullanım) kuralları: masaüstü (fare) bu dosyayı hiç uygulamaz. -->
-<link rel="stylesheet" href="css/telefon.css?v=r180398684" media="(pointer: coarse)" id="telefon-css">
+<link rel="stylesheet" href="css/telefon.css?v=r195202078" media="(pointer: coarse)" id="telefon-css">
 <script>
 /* GÖRÜNÜM (Emre, 22 Kasım 2026): masaüstü ve telefon görünümü AYRI yapılardır; ⚙ Ayarlar'dan seçilir.
    localStorage "gorunum": "otomatik" (varsayılan: parmakla kullanılan küçük ekran = telefon) |
@@ -175,6 +182,7 @@
     <div class="menu-grup" id="mg-kesfet"><div class="menu-grup-baslik">Keşfet</div>
     <button id="btn-tanitim" title="Bu site nasıl gezilir — tanıtım turu">ℹ Siteyi tanı</button>
     <button id="btn-dizin" title="Kişi, savaş ve antlaşma dizinleri">📚 Dizin</button>
+    <button id="btn-kaynakca" title="Kaynakça indeksi: bütün kaynaklar ve hangi maddelerin onlara dayandığı">📖 Kaynakça</button>
     <!-- SEO-STATIK-1117 (Emre, 18 Kasım 2026): statik yüzyıl dizinine GERÇEK <a href> — arama
          motoru da bu bağlantıyı izler. İngilizce arayüzde js/app.js en/history/'ye çevirir. -->
     <a id="btn-yuzyillar" href="tarih/" title="Bütün kronoloji maddeleri yüzyıllara göre, okunur sayfalar halinde">📜 Yüzyıllar</a>
@@ -897,8 +905,22 @@
            Ekvator'da 2 kat geniş görünür. Ölçüldü — 1500 km ayarı 41°K'de
            zoom 6,01 · 15°K'de 6,37 · 50°K'de 5,78 veriyor. Düzeltme olmasa
            ayar KULLANICIYA YALAN SÖYLERDİ. -->
+      <!-- KAMERA-YUKSEKLIK-1201 (Emre, 1 Aralık 2026): madde başına otomatik yükseklik (js/kamera_km.js) ya da
+           kullanıcının kendi tercihi. "Benim tercihim"de aşağıdaki km sürgüsü HER maddeye uygulanır. -->
       <div class="ayar-satir">
-        <label for="ayar-genislik-km">Görüş genişliği <span class="ayar-ipucu">(ekranda sağdan sola kaç km — orta enlemde)</span></label>
+        <label for="ayar-kamera-kip">Kamera yüksekliği</label>
+        <select id="ayar-kamera-kip">
+          <option value="oto" selected>Otomatik varsayılan</option>
+          <option value="benim">Benim tercihim</option>
+        </select>
+      </div>
+      <div class="ayar-satir">
+        <label for="ayar-kamera-kaydir">Yakın ↔ Uzak</label>
+        <input type="range" id="ayar-kamera-kaydir" min="-3" max="3" step="1" value="0">
+        <span id="ayar-kamera-kaydir-deger" class="ayar-deger"></span>
+      </div>
+      <div class="ayar-satir">
+        <label for="ayar-genislik-km">Görüş genişliği<span class="ayar-ipucu">(ekranda sağdan sola kaç km — orta enlemde)</span></label>
         <input type="range" id="ayar-genislik-km" min="100" max="8000" step="50" value="750">
         <span id="ayar-genislik-km-deger" class="ayar-deger"></span>
       </div>
@@ -1272,7 +1294,7 @@
   </div>
 </div>
 
-<script src="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.js"></script>
+<script src="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.js" integrity="sha384-5+cfbwT0iiub6VsQAdn6yz16nr6sDiQoHx6tm4O8OVYXHYOxcffFmCJBL0dgdvGp" crossorigin="anonymous"></script>
 <!-- ▼ data/paket_01.js — aşağıdaki 10 dosya buraya PAKETLENDİ (arac/paketle.py).
      Sıra korunmuştur; uç uca ekleme klasik betiklerin anlamını
      değiştirmez. Kaynak değişirse: py arac/paketle.py yenile
@@ -1287,7 +1309,7 @@
        data/olaylar_ek6.js
        data/olaylar_ilirya_0072.js
        data/olaylar_ek7.js -->
-<script src="data/paket_01.js?v=r16252542"></script>
+<script src="data/paket_01.js?v=r182718772"></script>
 <!-- 16 Ağustos gece partisi: `Değişmez 5a` (62 hayalet yerleşim) düzeltilince
      dört harita kırılması maddesiz kaldı; bu dosya onları kapatıyor.
      🔴 BAĞLANMASI ŞART: denetim `data/olaylar*.js`i glob ile okuduğu için
@@ -1304,7 +1326,7 @@
        data/olaylar_ek11.js
        data/olaylar_ek12.js
        data/olaylar_ek13.js -->
-<script src="data/paket_02.js?v=r23698996"></script>
+<script src="data/paket_02.js?v=r229279800"></script>
 <!-- VERİ KÜLTÜR — konu dengesi (TESPIH KUŞAK 2). Atlasın kronolojisi %68 askerî,
      %6 kültür/bilim/iktisattı; mimarî·sosyoloji·felsefe·spor SIFIRDI. 94 madde.
      ⚠️ Değişmez 2t'yi YEMİYOR (ölçüldü, 61 → 61): kirilmasiz_madde() yalnız
@@ -1318,7 +1340,7 @@
        data/olaylar_ek14.js
        data/olaylar_ek15.js
        data/olaylar_ek16.js -->
-<script src="data/paket_03.js?v=r37305878"></script>
+<script src="data/paket_03.js?v=r159685162"></script>
 <!-- ek17: yuvarlak-gün yığınları (10 gün · 107 yerleşim) + Anabolu · Semendire ·
      Munkács · Ayamavra. 🔴 Bu satır UNUTULURSA denetim TEMİZ kalır ama madde
      yayında GÖRÜNMEZ: denetle.py `glob("olaylar*.js")` ile okur, tarayıcı
@@ -1334,7 +1356,7 @@
        data/olaylar_ek22.js
        data/olaylar_ek19.js
        data/olaylar_senkron_0930.js -->
-<script src="data/paket_04.js?v=r31373025"></script>
+<script src="data/paket_04.js?v=r16252794"></script>
 <!-- hatalar 8.docx madde 1: antlasmalarda taralı devir alanları. Uretici: arac/uret_devirler.py -->
 <!-- ▼ data/paket_05.js — aşağıdaki 2 dosya buraya PAKETLENDİ (arac/paketle.py).
      Sıra korunmuştur; uç uca ekleme klasik betiklerin anlamını
@@ -1342,7 +1364,7 @@
      (tazeliği yayın kapısı sınar). İçindekiler:
        data/devirler.js
        data/devletler.js -->
-<script src="data/paket_05.js?v=r187134306"></script>
+<script src="data/paket_05.js?v=r218468645"></script>
 <!-- ÇOK SEKMELİ ARAYÜZ (20 Ağustos 2026, KOORDİNATÖR görevi) — devletlerin
      DERİN kronolojileri. `data/devletler.js`teki habsburg/rusya/lehistan
      künyeleri hâlâ eski/kısa listeyi taşıyor (14/15/12 madde, çoğu Osmanlı
@@ -1365,7 +1387,7 @@
        data/kronoloji_venedik.js
        data/kronoloji_iran.js
        data/kronoloji_bizans.js -->
-<script src="data/paket_06.js?v=r188211742"></script>
+<script src="data/paket_06.js?v=r182756681"></script>
 <!-- 21 Ağustos: iki YENİ dosya diskte hazır ama BAĞLI DEĞİLDİ (Kırım ·
      Macaristan) — aynı sınıftan üçüncü vaka, bulunur bulunmaz eklendi. -->
 <!-- ▼ data/paket_07.js — aşağıdaki 3 dosya buraya PAKETLENDİ (arac/paketle.py).
@@ -1375,7 +1397,7 @@
        data/kronoloji_memluk.js
        data/kronoloji_kirim.js
        data/kronoloji_macaristan.js -->
-<script src="data/paket_07.js?v=r240211865"></script>
+<script src="data/paket_07.js?v=r126404490"></script>
 <!-- 🔴 21 Ağustos, ON DOSYA BİRDEN BAĞLANDI — aynı sınıfın BEŞİNCİ vakası.
      Diskte 19 kronoloji dosyası vardı, `index.html`de yalnız 9'u; on
      oturumun teslim ettiği on devlet TARAYICIDA HİÇ GÖRÜNMÜYORDU.
@@ -1393,7 +1415,7 @@
        data/kronoloji_ingiltere.js
        data/kronoloji_fransa.js
        data/kronoloji_almanya.js -->
-<script src="data/paket_08.js?v=r221585581"></script>
+<script src="data/paket_08.js?v=r237495933"></script>
 <!-- 17 Eylül 2026 — çok taraflı sınır kronolojisi (GERIYE-SARMA-0916 ADIM 3); app.js cokTarafliKronolojiEkle her tarafa ekler -->
 <!-- ▼ data/paket_09.js — aşağıdaki 48 dosya buraya PAKETLENDİ (arac/paketle.py).
      Sıra korunmuştur; uç uca ekleme klasik betiklerin anlamını
@@ -1447,14 +1469,14 @@
        data/kronoloji_sinir_antik_hitit.js
        data/kronoloji_sinir_antik_frig.js
        data/kronoloji_sinir_antik_bizans_komsu.js -->
-<script src="data/paket_09.js?v=r123092036"></script>
+<script src="data/paket_09.js?v=r210090017"></script>
 <!-- ▼ data/paket_41.js — aşağıdaki 2 dosya buraya PAKETLENDİ (arac/paketle.py).
      Sıra korunmuştur; uç uca ekleme klasik betiklerin anlamını
      değiştirmez. Kaynak değişirse: py arac/paketle.py yenile
      (tazeliği yayın kapısı sınar). İçindekiler:
        data/kronoloji_sinir_burgund_septimania.js
        data/kronoloji_sinir_hint_1115b.js -->
-<script src="data/paket_41.js?v=r32614510"></script>
+<script src="data/paket_41.js?v=r215566081"></script>
   <!-- HINT-1115b: Delhi hanedan geçişleri, Koç Bihar, Agartala, Daman, Karaikal/Mahé/Yanam, Serampore (damga: paketle/surum_damgala) -->
 
 <!-- ▼ ÇOK TARAFLI KRONOLOJİ — 29 Eylül seferberliğinin ürünü (30 Eylül'de bağlandı).
@@ -1508,7 +1530,7 @@
        data/kronoloji_cok_ukrayna.js
        data/kronoloji_cok_yunanistan.js
        data/kronoloji_cok_orta_amerika_2.js -->
-<script src="data/paket_30.js?v=r48488803"></script>
+<script src="data/paket_30.js?v=r165523778"></script>
 <!-- ═══ 30 EYLUL / 1 EKIM 2026 KAMPANYASI — 18 dosya, 1804 madde ═══════════
      🔴 BU DOSYALAR AYLARDIR DISKTE, COMMIT'LI VE DENETIMLERIN EVRENINDEYDI
         ama index.html onlari HIC YUKLEMIYORDU ⇒ tarayici goremiyordu, kullanici
@@ -1558,7 +1580,7 @@
        data/kronoloji_cok_ince_kuzey_amerika.js
        data/kronoloji_cok_kuzey_amerika_k2.js
        data/kronoloji_cok_ince_misir_orta_asya.js -->
-<script src="data/paket_31.js?v=r59947468"></script>
+<script src="data/paket_31.js?v=r253101319"></script>
 <!-- ▼ data/paket_32.js — aşağıdaki 4 dosya buraya PAKETLENDİ (arac/paketle.py).
      Sıra korunmuştur; uç uca ekleme klasik betiklerin anlamını
      değiştirmez. Kaynak değişirse: py arac/paketle.py yenile
@@ -1567,7 +1589,7 @@
        data/kronoloji_cok_senkron_0930.js
        data/kronoloji_cok_iskandinavya.js
        data/kronoloji_timor_leste.js -->
-<script src="data/paket_32.js?v=r156047656"></script>
+<script src="data/paket_32.js?v=r230625657"></script>
 
 <!-- Akkoyunlu ve Karakoyunlu AYRI dosya oldu — brifingde tek dosya
      (`kronoloji_koyunlular.js`) demiştim, oturum ikiye ayırdı ve bu DAHA
@@ -1578,7 +1600,7 @@
      (tazeliği yayın kapısı sınar). İçindekiler:
        data/kronoloji_akkoyunlu.js
        data/kronoloji_karakoyunlu.js -->
-<script src="data/paket_10.js?v=r170240097"></script>
+<script src="data/paket_10.js?v=r46123420"></script>
 <!-- 22 Agu 2026: yedi dosya data/ altinda TEMIZ duruyordu ama buraya bagli DEGILDI ⇒ 438 madde gorunmuyordu. Sema denetimi "ekranda var mi" diye SORMUYOR. -->
 <!-- ▼ data/paket_11.js — aşağıdaki 7 dosya buraya PAKETLENDİ (arac/paketle.py).
      Sıra korunmuştur; uç uca ekleme klasik betiklerin anlamını
@@ -1591,7 +1613,7 @@
        data/kronoloji_misir.js
        data/kronoloji_ozbek.js
        data/kronoloji_timurlu.js -->
-<script src="data/paket_11.js?v=r17934618"></script>
+<script src="data/paket_11.js?v=r121179521"></script>
 <!-- 22 Agu 2026 · ikinci dalga kronoloji teslimleri. Sema denetimi "ekranda var mi" diye SORMUYOR — bu satirlar o yuzden elle sayilip eklendi. -->
 <!-- ▼ data/paket_12.js — aşağıdaki 28 dosya buraya PAKETLENDİ (arac/paketle.py).
      Sıra korunmuştur; uç uca ekleme klasik betiklerin anlamını
@@ -1625,7 +1647,7 @@
        data/kronoloji_sirbistan.js
        data/kisiler.js
        data/savaslar.js -->
-<script src="data/paket_12.js?v=r125104583"></script>
+<script src="data/paket_12.js?v=r99573240"></script>
 <!-- YERLESIM PARTILERI - hepsi yuklenir ve TEK diziye birlestirilir.
      2 Agustos 2026: kutu acildiginda 789 nokta (afrika 186 - asya 344 -
      avrupa 237 - ek 15 - ortaasya2 7) TOPRAGI CIZILIYOR ama ADI GORUNMUYORDU
@@ -1693,7 +1715,7 @@
        data/yerlesimler_ek27.js
        data/yerlesimler_ek28.js
        data/yerlesimler_ek29.js -->
-<script src="data/paket_14.js?v=r146513670"></script>
+<script src="data/paket_14.js?v=r158938628"></script>
 <!-- NOKTA EPİR, 22 Ağu 2026 — Parga'nın 3.701 km²'lik peteğini bölen iki nokta.
      `girdi.py`ye de eklendi; ikisi AYRI kapıdır (§5: bir dosya motorda olup
      arayüzde olmayabilir, bu sabah yedi kronoloji dosyası öyle kaybolmuştu). -->
@@ -1703,7 +1725,7 @@
      öteki bağlanmazsa maddelerin `yer_id`si eşleşmez.
      🟢 Üç açık kırılma günü (1428 · 1443 · 1454) bu dosyayla kapandı;
      `Değişmez 2` 0 açığa döndü. Gerekçe `girdi.py`de. -->
-<script src="data/olaylar_serhat.js?v=r96627738"></script>
+<script src="data/olaylar_serhat.js?v=r249313423"></script>
 <!-- 🟢 PAKET 0043 KRONOLOJİSİ (12 Eylül 2026) — Emre'nin 19 maddelik
      partisinden doğan iki kronoloji dosyası. Adları `olaylar_` ile
      başlıyor, yani `denetle.py`nin `olaylar*.js` glob'una KENDİLİĞİNDEN
@@ -1734,7 +1756,7 @@
        data/olaylar_p0057.js
        data/olaylar_p0058.js
        data/olaylar_p0059.js -->
-<script src="data/paket_15.js?v=r201870193"></script>
+<script src="data/paket_15.js?v=r170126154"></script>
 <!-- 🟢 C · BELGELİ SINIRLAR (13 Eylül 2026, KITA 30) — antlaşmanın/kaynağın TARİF
      ettiği sınırlar. Motor bunları henüz uygulamıyor (koşu 10 donuk); bu dosya
      yalnız GÖSTERİM içindir: kullanıcı hangi sınırın belgeli, hangisinin
@@ -1770,7 +1792,7 @@
        data/yerlesimler_ek31.js
        data/yerlesimler_0ee15e.js
        data/yerlesimler_e9353f.js -->
-<script src="data/paket_17.js?v=r83769177"></script>
+<script src="data/paket_17.js?v=r252334278"></script>
 <!-- 🔴 20 Ağustos 2026 — DÖRT DOSYA MOTORA BAĞLIYDI, TARAYICIYA DEĞİL.
      `arac/girdi.py`ye ekledim (`073df09`) ama BURAYA eklemeyi unuttum ⇒
      13 nokta haritada ÇİZİLİYOR ama dizinde/aramada/tıklamada YOK.
@@ -1932,7 +1954,7 @@
        data/yerlesimler_zincir64.js
        data/yerlesimler_sahne1108.js
        data/yerlesimler_ek_karayip_adalar.js -->
-<script src="data/paket_24.js?v=r234088816"></script>
+<script src="data/paket_24.js?v=r113963436"></script>
 <!-- ARKEOLOJİ KATMANI (MÖ 12000–3000), şartname denetim/ARKEOLOJI-KATMANI-SARTNAME-1018.md · yalnız olay: kronoloji motoru BESLEMİYOR, koşuyu etkilemez -->
 <!-- ▼ data/paket_33.js — aşağıdaki 11 dosya buraya PAKETLENDİ (arac/paketle.py).
      Sıra korunmuştur; uç uca ekleme klasik betiklerin anlamını
@@ -1949,7 +1971,7 @@
        data/kronoloji_cok_antik_akad.js
        data/kronoloji_cok_antik_sumer.js
        data/olay_taraf.js -->
-<script src="data/paket_33.js?v=r45086482"></script>
+<script src="data/paket_33.js?v=r172961213"></script>
   <!-- OLAY_TARAF: OLAYLAR* dış maddesi -> künye eşlemesi (Emre 10 Kasım 2026) -->
 
 <!-- ▼ data/paket_34.js — aşağıdaki 15 dosya buraya PAKETLENDİ (arac/paketle.py).
@@ -1971,13 +1993,13 @@
        data/olaylar_arkeoloji_cin.js
        data/olaylar_arkeoloji_avrupa.js
        data/olaylar_arkeoloji_levant-anadolu.js -->
-<script src="data/paket_34.js?v=r18579592"></script>
+<script src="data/paket_34.js?v=r13575256"></script>
 <!-- PAKET-0033 (OPUS HAZIR KITA 107) · 2 kronoloji maddesi.
      🟢 Koşu sürerken bağlanması GÜVENLİ: kronoloji motoru BESLEMİYOR —
      ölçüldü, `uret_petek.py`de "olaylar" SIFIR kez geçiyor, `girdi.py`de
      geçen beş yer de YORUM. Motor yalnız yerleşim okur.
      ⇒ Yerleşim dosyası bağlamak koşuyu öldürür, kronoloji bağlamak öldürmez. -->
-<script src="data/olaylar_ok107.js?v=r228454890"></script>
+<script src="data/olaylar_ok107.js?v=r124006191"></script>
 <!-- PAKET-0035-C · 9 harekât güzergâhı. app.js'teki SEFERLER ad alanı
      süzgeci (9b6d5aa) ÖNCE yazıldı — sıra bağlayıcıydı: süzgeç olmadan
      bağlansaydı dosya yüklenir ama SESSİZCE çizilmezdi.
@@ -1990,7 +2012,7 @@
      ⚠️ Dosya denetime ZATEN girmişti (denetle.py `olaylar*.js`i GLOB ile
      okuyor); bu satır onu YAYINA sokar. Denetim evreni ile yayın evreni
      ayrı — biri bağlanmadan da görür, öteki görmez. -->
-<script src="data/olaylar_ok109.js?v=r81603662"></script>
+<script src="data/olaylar_ok109.js?v=r110813044"></script>
 <!-- PAKET-0034 · Yenikale'nin kuruluşu (1703-01-01).
      🔴 SIRA BAĞLAYICI ve ikinci kez uygulandı: sıfırdan kurulan bir
      kalenin ilk `d:` başı bir OSMANLI kırılmasıdır (Değişmez 2 tavanı 0)
@@ -1998,9 +2020,9 @@
      1847 vakasının tekrarı, bu sefer önden görüldü.
      ⚠️ Nokta dosyası (`yerlesimler_ok106.js`) BAĞLAMA KUYRUĞUNDA;
      bağlanınca 2t 19 → 17'ye döner. -->
-<script src="data/olaylar_ok106.js?v=r118345919"></script>
+<script src="data/olaylar_ok106.js?v=r156023698"></script>
 <!-- KUTU-H7-1015 (0068/H-0006): Avusturya ve İran savaşlarının eksik aşama halkaları -->
-<script src="data/olaylar_h7_asama.js?v=r255836256"></script>
+<script src="data/olaylar_h7_asama.js?v=r92522327"></script>
 <!-- T5-1000-A-1016 (16 Ekim 2026): 1000-1281 yerleşim sahiplik kırılmalarının kronolojisi (Değişmez 2s evreni) — window.OLAYLAR_T5_1000A -->
 <!-- ▼ data/paket_35.js — aşağıdaki 23 dosya buraya PAKETLENDİ (arac/paketle.py).
      Sıra korunmuştur; uç uca ekleme klasik betiklerin anlamını
@@ -2029,7 +2051,7 @@
        data/olaylar_antik_akdeniz.js
        data/olaylar_ortacag_bekleyen_acik.js
        data/olaylar_kunfuze_1016.js -->
-<script src="data/paket_35.js?v=r265169184"></script>
+<script src="data/paket_35.js?v=r5461116"></script>
 <!-- DEGISMEZ2-TARAMA-1019 (19 Ekim 2026; KASA 1 Kasım seçerek aldı, 36/67 madde): kronolojisiz toprak değişimlerinin maddeleri (Değişmez 2s/2i evreni) — window.OLAYLAR_2S1019 -->
 <!-- ▼ data/paket_42.js — aşağıdaki 10 dosya buraya PAKETLENDİ (arac/paketle.py).
      Sıra korunmuştur; uç uca ekleme klasik betiklerin anlamını
@@ -2045,24 +2067,24 @@
        data/olaylar_cinhindi_1115b.js
        data/olaylar_mogolistan_1115b.js
        data/olaylar_ortaasya_1115b.js -->
-<script src="data/paket_42.js?v=r149152308"></script>
+<script src="data/paket_42.js?v=r114236857"></script>
 <!-- LAB 19 KASIM 2s AÇIK BORCU (19 Kasım 2026): 157 açık kırılmanın kaynaklı maddeleri + ayna (ikiz_cekirdek) — window.OLAYLAR_LAB19_2S_P1..P6 -->
-<script src="data/olaylar_lab19_2s.js?v=r13538630"></script>
-<script src="data/olaylar_umit19_asiret_1119.js?v=r45465478"></script>
+<script src="data/olaylar_lab19_2s.js?v=r17767334"></script>
+<script src="data/olaylar_umit19_asiret_1119.js?v=r198846002"></script>
 <!-- LAB 19 F2 PİLOT (19 Kasım 2026): devletsiz yerleşimlerin kronolojisi (Dir'iye, Riyad, Bingazi, Hâil) — window.OLAYLAR_LAB19_BOS_1119 -->
-<script src="data/olaylar_lab19_bos_1119.js?v=r254676490"></script>
+<script src="data/olaylar_lab19_bos_1119.js?v=r163236875"></script>
 <!-- LAB 19 F2 SİBİRYA (19 Kasım 2026): Biysk, Kirensk — window.OLAYLAR_LAB19_BOS_1119_SIBIRYA -->
-<script src="data/olaylar_lab19_bos_1119_sibirya.js?v=r197000263"></script>
-<script src="data/olaylar_lab19_bos_1119_d.js?v=r185361058"></script>
-<script src="data/olaylar_lab19_bos_1119_e.js?v=r1966337"></script>
-<script src="data/olaylar_lab19_bos_1119_f.js?v=r119330786"></script>
-<script src="data/olaylar_lab19_duzeltme_1120.js?v=r33632244"></script>
-<script src="data/olaylar_lab19_moche_1120.js?v=r228210592"></script>
-<script src="data/olaylar_din_muhammed_mekke_1119.js?v=r130401392"></script>
-<script src="data/olaylar_din_isa_1120.js?v=r120564115"></script>
-<script src="data/olaylar_din_musa_1120.js?v=r179392311"></script>
+<script src="data/olaylar_lab19_bos_1119_sibirya.js?v=r245214613"></script>
+<script src="data/olaylar_lab19_bos_1119_d.js?v=r43182650"></script>
+<script src="data/olaylar_lab19_bos_1119_e.js?v=r133094572"></script>
+<script src="data/olaylar_lab19_bos_1119_f.js?v=r223262619"></script>
+<script src="data/olaylar_lab19_duzeltme_1120.js?v=r175205305"></script>
+<script src="data/olaylar_lab19_moche_1120.js?v=r254552470"></script>
+<script src="data/olaylar_din_muhammed_mekke_1119.js?v=r17300686"></script>
+<script src="data/olaylar_din_isa_1120.js?v=r94547480"></script>
+<script src="data/olaylar_din_musa_1120.js?v=r192171319"></script>
 <!-- GÖREV-DÜNYA-1102 hücre 1 (KASA, 2 Kasım 2026): Avrupa MÖ 3500–500 eksik maddeleri — window.OLAYLAR_DUNYA_AVRUPA_MO -->
-<script src="data/olaylar_dunya_avrupa_mo.js?v=r264080432"></script>
+<script src="data/olaylar_dunya_avrupa_mo.js?v=r132373610"></script>
 <!-- GÖREV-DÜNYA-1102 hücre 2 (KASA, 2 Kasım 2026): Avrupa MÖ 500–MS 500 eksik maddeleri — window.OLAYLAR_DUNYA_AVRUPA2 -->
 <!-- ▼ data/paket_36.js — aşağıdaki 2 dosya buraya PAKETLENDİ (arac/paketle.py).
      Sıra korunmuştur; uç uca ekleme klasik betiklerin anlamını
@@ -2070,7 +2092,7 @@
      (tazeliği yayın kapısı sınar). İçindekiler:
        data/olaylar_dunya_avrupa2.js
        data/olaylar_ki117.js -->
-<script src="data/paket_36.js?v=r3191623"></script>
+<script src="data/paket_36.js?v=r48933540"></script>
   <!-- POST-IT #117 — Kutsal İttifak şehir el değiştirme günleri -->
 <!-- ▼ data/paket_37.js — aşağıdaki 7 dosya buraya PAKETLENDİ (arac/paketle.py).
      Sıra korunmuştur; uç uca ekleme klasik betiklerin anlamını
@@ -2083,7 +2105,7 @@
        data/olaylar_avusturya_macar_1027.js
        data/olaylar_fransa_kontrol_1027.js
        data/olaylar_napolyon_italya_1028.js -->
-<script src="data/paket_37.js?v=r188879919"></script>
+<script src="data/paket_37.js?v=r917605"></script>
 <!-- 🔴 DENETIMIN EVRENI ILE YAYININ EVRENI AYRISMISTI — olculdu, kapatildi (2 Eylul).
      `denetle.py:903` glob("data/olaylar*.js") ile TUM kronoloji dosyalarini okur;
      `index.html` ise TEK TEK yazilan <script> satirlariyla okur. Diskte duran ama
@@ -2109,7 +2131,7 @@
        data/olaylar_sk105.js
        data/olaylar_sh110.js
        data/olaylar_cukurova_0907.js -->
-<script src="data/paket_25.js?v=r246058836"></script>
+<script src="data/paket_25.js?v=r1406284"></script>
 <!-- 🔴 BU SATIR BIR KAZANIN TAMIRI — ve kazayi KOORDINATOR yapti.
      `data/olaylar_p0037.js` (Vidin'in Ekim 1689'da dususu) PAKET-0037
      tarafindan `git rm` komutunun `cached` secenegiyle SAHNELENMISTI (commit atilmadan).
@@ -2121,7 +2143,7 @@
      BU DOSYAYI KACIRDI. Kapatilan acik, ayni saatte yeniden acilmisti.
      📌 Ders: bir tarama, tarandigi ANIN fotografidir. Ayni turda yapilan
      bir silme/geri-alma onu gecersiz kilar. -->
-<script src="data/kronoloji_sinir_iberya_1115c.js?v=r69477794"></script>
+<script src="data/kronoloji_sinir_iberya_1115c.js?v=r253220352"></script>
 <script src="data/yerlesimler_iskandinav_1115c.js?v=r19542532"></script>
 <!-- ▼ data/paket_26.js — aşağıdaki 27 dosya buraya PAKETLENDİ (arac/paketle.py).
      Sıra korunmuştur; uç uca ekleme klasik betiklerin anlamını
@@ -2154,7 +2176,7 @@
        data/olaylar_dunya_bolge_1109.js
        data/savas_kunye_2.js
        data/savas_kunye_3.js -->
-<script src="data/paket_26.js?v=r96868122"></script>
+<script src="data/paket_26.js?v=r101767530"></script>
 <script src="data/yerlesimler_italya_1115b.js?v=r256954738"></script>
 <script>
   // Parti dosyalari KENDI kuresel degiskenlerini tanimliyor; app.js yalniz
@@ -2351,7 +2373,7 @@
        data/seferler_gezginler.js
        data/rota_cizim.js
        data/olaylar_gezginler.js -->
-<script src="data/paket_38.js?v=r185652004"></script>
+<script src="data/paket_38.js?v=r52714701"></script>
 <!-- 🟢 ARAYÜZ KORİDOR (16 Ağustos 2026) — YUKARIDAKİ "app.js bunu HENÜZ
      ÇİZMİYOR" UYARISI ARTIK GEÇERSİZ: çizim yazıldı, üç dosyanın altısı da
      (KORIDOR_DUGUM/KENAR · _HALKA2_ · _H2B_) tek katmanda çiziliyor.
@@ -2465,13 +2487,13 @@
 <!-- 🔴 SIRA ŞART: `arama.js` `suzgec.js`in `sgNorm`unu kullanır ve
      BULAMAZSA ATAR (kopya normalleştirici bilerek yazılmadı — D215).
      Yani bu satır suzgec.js'ten SONRA, app.js'ten ÖNCE durmalı. -->
-<script src="js/arama.js?v=r82837097"></script>
+<script src="js/arama.js?v=r7783710"></script>
 <!-- ⚠️ zaman.js BU SATIR OLMADAN HİÇ YÜKLENMİYORDU. Dosya vardı, app.js onu
      `window.ZAMAN` üzerinden çağırıyordu ama script etiketi eksikti; sonuç:
      window.ZAMAN tanımsız, `obTazele()` daha ilk satırında geri dönüyor ve
      detay panelinin tarihle birlikte ilerlemesi (bir kullanıcı şikâyeti üzerine
      yazılmıştı) fiilen hiç çalışmıyordu. app.js'ten ÖNCE yüklenmeli. -->
-<script src="js/zaman.js?v=r222421334"></script>
+<script src="js/zaman.js?v=r58117317"></script>
 <!-- NEGATIF-YIL-1010-A — GÜN SAYACI (window.GUN): app.js gunIdx/idxTarih/idxYazi BUNA bağlı;
      yoksa gunIdx "js/gun.js yüklenmedi" diye ATAR (eski Date.UTC davranışına sessizce DÜŞMEZ).
      app.js'ten ÖNCE durmalı. arac/odak_cozum.js bu satırı da okur (kamera nöbetçisi). -->
@@ -2480,21 +2502,144 @@
      "Kaynaklar" listesi; yalnız güvensiz kaynağa (Vikipedi vb.) dayanan madde GÖSTERİLMEZ.
      Tablo (data/kaynak_guven.js) + hesaplayıcı (js/kaynak_damga.js) app.js'ten ÖNCE durmalı:
      app.js `olaylar`ı ve künye kronolojilerini kurarken süzgeç olarak çağırır. -->
-<script src="data/kaynak_guven.js?v=r217209898"></script>
+<script src="data/kaynak_guven.js?v=r253700862"></script>
 <script src="js/kaynak_damga.js?v=r261291561"></script>
 <!-- ODAK-ZOOM-1016 — saf hesap (DOM'suz), app.js'ten ÖNCE: `window.ODAK_ZOOM`. -->
 <script src="js/odak_zoom.js?v=r126728536"></script>
-<script src="data/kronoloji_sinir_italya_1115b.js?v=r226649659"></script>
-<script src="data/kronoloji_sinir_maritim_1115b.js?v=r219253349"></script>
-<script src="data/kronoloji_sinir_sehir_kuzey_avrupa_1116.js?v=r126623943"></script>
-<script src="data/kronoloji_sinir_sehir_yakin_dogu_balkan_1116.js?v=r254835843"></script>
+<script src="js/kamera_km.js?v=r6115043"></script>
+<script src="data/kronoloji_sinir_italya_1115b.js?v=r181836989"></script>
+<script src="data/kronoloji_sinir_maritim_1115b.js?v=r259935329"></script>
+<script src="data/kronoloji_sinir_sehir_kuzey_avrupa_1116.js?v=r211986459"></script>
+<script src="data/kronoloji_sinir_sehir_yakin_dogu_balkan_1116.js?v=r85749335"></script>
 <!-- CEVIRI-1103 — ÇOK DİLLİLİK (Emre'nin 6. maddesi; tasarım denetim/CEVIRI-1103/TASARIM.md).
      app.js'ten HEMEN ÖNCE ve bütün data/*.js'ten SONRA: seçili dil Türkçe değilse
      data/ceviri_<dil>_*.js'i document.write ile araya ekler ve OLAYLAR*/DEVLETLER
      metnini app.js `olaylar`ı kurmadan çevirir. Türkçede hiçbir çeviri dosyası inmez. -->
-<script src="data/ceviri_dizin.js?v=r257277445"></script>
-<script src="js/ceviri.js?v=r249747523"></script>
-<script src="js/app.js?v=r71263085"></script>
+<script src="data/ceviri_dizin.js?v=r168172367"></script>
+<!-- ROMA/BIZANS PROGRAMI (ROMA-BAGLA-1208, EMRELIC): kisiler -> data/roma_birlestir.js window.KISILER'e katar;
+     savaslar SAVASLAR_* ve kronoloji KRONOLOJI_COK_* desenleriyle app.js'te kendiliginden okunur;
+     ek okuma + gorsel dosyalari js/app.js _EKOKUMA_DOSYA_ADLARI listesinden yuklenir -->
+<script src="data/kisiler_roma_r1a.js?v=r43258786"></script>
+<script src="data/kisiler_roma_r2a.js?v=r192032655"></script>
+<script src="data/kisiler_roma_r5_atina.js?v=r45593962"></script>
+<script src="data/kisiler_roma_r5_epir.js?v=r216499602"></script>
+<script src="data/kisiler_roma_r5_iznik.js?v=r202549878"></script>
+<script src="data/kisiler_roma_r5_mora.js?v=r152269278"></script>
+<script src="data/kisiler_roma_r5_trabzon.js?v=r19951683"></script>
+<script src="data/kisiler_bizans_r3.js?v=r13424714"></script>
+<script src="data/kisiler_bizans_r3b.js?v=r158584927"></script>
+<script src="data/kisiler_bizans_r4.js?v=r176985978"></script>
+<script src="data/kisiler_bizans_diger.js?v=r125110157"></script>
+<!-- ÜLKE KAMPANYALARI kişi kartları (9.12, KASA kapısı): roma_birlestir.js KISILER'e katar -->
+<script src="data/kisiler_hollanda.js?v=r263271806"></script>
+<script src="data/kisiler_hollanda_b.js?v=r248015147"></script>
+<script src="data/kisiler_ingiltere_orta.js?v=r19611033"></script>
+<script src="data/kisiler_ingiltere_yeni.js?v=r181926659"></script>
+<script src="data/kisiler_ispanya_a.js?v=r262648994"></script>
+<script src="data/kisiler_ispanya_b.js?v=r186019718"></script>
+<script src="data/kisiler_portekiz_a.js?v=r38990599"></script>
+<script src="data/kisiler_portekiz_b.js?v=r42094852"></script>
+<script src="data/kisiler_portekiz_c.js?v=r218132338"></script>
+<script src="data/kisiler_rusya_eski.js?v=r136065123"></script>
+<script src="data/kisiler_rusya_yeni.js?v=r260970765"></script>
+<script src="data/kisiler_habsburg.js?v=r15482612"></script>
+<script src="data/kisiler_memluk.js?v=r8581215"></script>
+<script src="data/kisiler_habesistan.js?v=r79749620"></script>
+<script src="data/kisiler_isvec.js?v=r244861112"></script>
+<script src="data/kisiler_fransa_a.js?v=r64991938"></script>
+<script src="data/kisiler_fransa_b.js?v=r120959913"></script>
+<script src="data/kisiler_fransa_c.js?v=r34078804"></script>
+<script src="data/kisiler_fransa_d.js?v=r111086478"></script>
+<script src="data/kisiler_iran_c.js?v=r196240895"></script>
+<script src="data/kisiler_ingiltere_imp.js?v=r17301839"></script>
+<script src="data/kisiler_macaristan.js?v=r221903247"></script>
+<script src="data/kisiler_ortaasya.js?v=r92673864"></script>
+<script src="data/kisiler_danimarka.js?v=r63694519"></script>
+<script src="data/kisiler_bohemya.js?v=r92747920"></script>
+<script src="data/kisiler_romanya.js?v=r41868868"></script>
+<script src="data/kisiler_habsburg_b.js?v=r127528947"></script>
+<script src="data/kisiler_fransa_g.js?v=r152970682"></script>
+<script src="data/roma_birlestir.js?v=r119696293"></script>
+<script src="data/savaslar_roma_r1b.js?v=r89493919"></script>
+<script src="data/savaslar_roma_r2b.js?v=r204612155"></script>
+<script src="data/savaslar_roma_r5_atina.js?v=r57240771"></script>
+<script src="data/savaslar_roma_r5_epir.js?v=r255440315"></script>
+<script src="data/savaslar_roma_r5_iznik.js?v=r31986232"></script>
+<script src="data/savaslar_roma_r5_mora.js?v=r221812126"></script>
+<script src="data/savaslar_roma_r5_trabzon.js?v=r195768655"></script>
+<script src="data/savaslar_bizans_r3.js?v=r10851983"></script>
+<script src="data/savaslar_bizans_r4.js?v=r153456010"></script>
+<script src="data/kronoloji_cok_roma_savas_r1r2.js?v=r132733486"></script>
+<script src="data/kronoloji_cok_roma_r5_atina.js?v=r91740276"></script>
+<script src="data/kronoloji_cok_roma_r5_epir.js?v=r96148099"></script>
+<script src="data/kronoloji_cok_roma_r5_iznik.js?v=r101480363"></script>
+<script src="data/kronoloji_cok_roma_r5_mora.js?v=r124324408"></script>
+<script src="data/kronoloji_cok_roma_r5_trabzon.js?v=r189004873"></script>
+<script src="data/kronoloji_cok_bizans_r3a.js?v=r34793005"></script>
+<script src="data/kronoloji_cok_bizans_r3b.js?v=r169205918"></script>
+<script src="data/kronoloji_cok_bizans_r3c.js?v=r190784412"></script>
+<script src="data/kronoloji_cok_bizans_r4a.js?v=r90440356"></script>
+<!-- ALMANYA KAMPANYASI (9 Aralık 2026, UMIT; KASA kapısında bağlandı): ek okuma dosyası
+     ekokuma_alman js/app.js _EKOKUMA_DOSYA_ADLARI listesinden yüklenir -->
+<script src="data/kronoloji_alman_habsburg_ek.js?v=r245859015"></script>
+<script src="data/kronoloji_sinir_almanya_1866.js?v=r67628567"></script>
+<script src="data/kronoloji_sinir_almanya_1919_1949.js?v=r129511417"></script>
+<script src="data/savaslar_alman.js?v=r169012009"></script>
+<!-- VENEDİK KAMPANYASI kronolojileri (9.12, KASA kapısı; UMIT dalları V1-V18): KRONOLOJI_* deseniyle app.js okur -->
+<script src="data/kronoloji_venedik_erken_1000_1450.js?v=r8683422"></script>
+<script src="data/kronoloji_venedik_1463_1503.js?v=r176008520"></script>
+<script src="data/kronoloji_venedik_cambrai_1573.js?v=r143889863"></script>
+<script src="data/kronoloji_venedik_girit_1645_1669.js?v=r81528397"></script>
+<script src="data/kronoloji_venedik_mora_1684_1718.js?v=r130442111"></script>
+<script src="data/kronoloji_venedik_son_yuzyil_1718_1797.js?v=r118619473"></script>
+<script src="data/kronoloji_venedik_savaslar_seri.js?v=r106287286"></script>
+<!-- HABSBURG (habsburg-1209, 9.12): KRONOLOJI_* deseniyle app.js okur -->
+<script src="data/kronoloji_habsburg_a.js?v=r53357059"></script>
+<!-- MEMLÜK / HABEŞİSTAN / İSVEÇ (EMRELIC 9.12; KASA hazırlığı): KRONOLOJI_* deseniyle app.js okur -->
+<script src="data/kronoloji_memluk_a.js?v=r28932335"></script>
+<script src="data/kronoloji_habesistan_a.js?v=r202787966"></script>
+<script src="data/kronoloji_isvec_a.js?v=r199049932"></script>
+<!-- FRANSA A-F / IRAN C (9.12; KASA hazırlığı): KRONOLOJI_COK_* ve SAVASLAR_* desenleriyle app.js okur -->
+<script src="data/kronoloji_cok_fransa_a.js?v=r141038794"></script>
+<script src="data/kronoloji_cok_fransa_b.js?v=r6907635"></script>
+<script src="data/kronoloji_cok_fransa_c.js?v=r13560228"></script>
+<script src="data/kronoloji_cok_fransa_f.js?v=r55093777"></script>
+<script src="data/kronoloji_cok_iran_c.js?v=r46972842"></script>
+<script src="data/savaslar_fransa_b.js?v=r51023671"></script>
+<script src="data/savaslar_iran_c.js?v=r231766274"></script>
+<!-- EMRELIC 9.12 (Macaristan/Orta Asya/Danimarka/Bohemya/Romanya/Safevî/Habsburg B) + Fransa G (KASA hazırlığı) -->
+<script src="data/kronoloji_macaristan_a.js?v=r24732631"></script>
+<script src="data/kronoloji_ortaasya_a.js?v=r148831443"></script>
+<script src="data/kronoloji_danimarka_a.js?v=r182566160"></script>
+<script src="data/kronoloji_bohemya_a.js?v=r137143539"></script>
+<script src="data/kronoloji_romanya_a.js?v=r51335615"></script>
+<script src="data/kronoloji_safevi_a.js?v=r82033319"></script>
+<script src="data/kronoloji_habsburg_b.js?v=r11857084"></script>
+<script src="data/kronoloji_cok_fransa_g.js?v=r93642523"></script>
+<!-- ÜLKE KAMPANYALARI kronolojileri (9.12, KASA kapısı; Rusya/İngiltere/Polonya, İran, Portekiz, Hollanda, İspanya): KRONOLOJI_* deseniyle app.js okur -->
+<script src="data/kronoloji_hollanda_a.js?v=r107846005"></script>
+<script src="data/kronoloji_hollanda_b.js?v=r108059667"></script>
+<script src="data/kronoloji_hollanda_c.js?v=r17974679"></script>
+<script src="data/kronoloji_ingiltere_birlesik.js?v=r64699961"></script>
+<script src="data/kronoloji_ingiltere_birlesik2.js?v=r52732721"></script>
+<script src="data/kronoloji_ingiltere_cukur.js?v=r259744655"></script>
+<script src="data/kronoloji_ingiltere_heptarsi.js?v=r231565462"></script>
+<script src="data/kronoloji_ingiltere_orta.js?v=r262348125"></script>
+<script src="data/kronoloji_iran_a1.js?v=r170925005"></script>
+<script src="data/kronoloji_iran_a2.js?v=r51514535"></script>
+<script src="data/kronoloji_iran_b1.js?v=r140896083"></script>
+<script src="data/kronoloji_iran_b2.js?v=r43300232"></script>
+<script src="data/kronoloji_ispanya_a.js?v=r157033429"></script>
+<script src="data/kronoloji_ispanya_b.js?v=r261791356"></script>
+<script src="data/kronoloji_polonya.js?v=r174764298"></script>
+<script src="data/kronoloji_portekiz_a.js?v=r228089384"></script>
+<script src="data/kronoloji_portekiz_b.js?v=r212533721"></script>
+<script src="data/kronoloji_portekiz_c.js?v=r240864306"></script>
+<script src="data/kronoloji_rusya_kiev.js?v=r115287359"></script>
+<script src="data/kronoloji_rusya_knez.js?v=r154284664"></script>
+<script src="data/kronoloji_rusya_sscb.js?v=r16720788"></script>
+<script src="js/ceviri.js?v=r101002423"></script>
+<script src="js/app.js?v=r96356915"></script>
 <!-- A-F ALTI KADEME · D/E/F KATMANI + ANTLAŞMA HARİTASI (GORUNUM-ABCD-0916, D-KATMAN).
      Kosu 12 bitince baglandi (17 Eylul). d_katman.js app.js'ten SONRA — guncelle()'yi sarar. -->
 <!-- ▼ data/paket_28.js — aşağıdaki 10 dosya buraya PAKETLENDİ (arac/paketle.py).
@@ -2525,7 +2670,7 @@
 <script src="data/paket_29.js?v=r244729889"></script>
 <!-- Milimetrik sınır yaslaması (Emre, 23 Eylül 2026): hattın iki yanındaki taşan
      rengi örtmek için poligon kesişimi — js/d_katman.js _dYaslaGuncelle. -->
-<script src="https://cdn.jsdelivr.net/npm/polygon-clipping@0.15.7/dist/polygon-clipping.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/polygon-clipping@0.15.7/dist/polygon-clipping.umd.min.js" integrity="sha384-2gzcIyrtB96QDjrxsFcJ1O461CWiXJ8fiHgIkJLwTgy4WTktHXTOXt4dviXz9Y5Q" crossorigin="anonymous"></script>
 <!-- HARİTA RÖTUŞU (P84-ROTUS, 6 Ekim 2026): kaydın anlamı + uygulanışı TEK
      dosyada; arac/rotus_coz.js node'da AYNI dosyayı koşturur (denetle.py R).
      Kayıtlar data/rotus.js (window.ROTUS) — koordinatör yazar; dosya yoksa
@@ -2535,9 +2680,10 @@
 <script src="data/yol_ustu_duraklari.js?v=r247422073"></script>
   <!-- YOL ÜSTÜ DURAKLARI — henüz okuyan yok, şartname YOL-USTU-DURAKLARI.md (#56) -->
 <script src="js/rotus.js?v=r61604785"></script>
-<script src="js/d_katman.js?v=r257049852"></script>
+<script src="js/d_katman.js?v=r47248794"></script>
+<script src="js/gezinme.js?v=r174283797"></script>  <!-- GEZİNME-TARIH-SEHIR-1201: tarihe git + şehre git birlikte (kurallar: denetim/GEZINME-TARIH-SEHIR-1201/KURALLAR.md) — app.js SONRASI -->
 <script src="js/cakisma_hizli.js?v=r82856146"></script>  <!-- ÇAKIŞMA GİDERİMİ Web Worker'da (tarihe git 5,5 sn donma) — cakismaGider'i sarar, app.js SONRASI -->
-<script src="js/antlasma_harita.js?v=r261419853"></script>
+<script src="js/antlasma_harita.js?v=r11232728"></script>
 <script src="data/antlasma_madde_sevr.js?v=r206159955"></script>
   <!-- SEVR md.1-433 aralıklı adımlar (oynatıcı verisi) -->
 <script src="data/antlasma_madde_lozan.js?v=r143769143"></script>
@@ -2663,22 +2809,22 @@
   <!-- OSMANLI-RUS SAVUNMA İTTİFAKI 1799 md.1-14 (oynatıcı verisi; md.2-7 OCR eksik; düğme yalnız açık antlasma_id) -->
 <script src="data/antlasma_madde_iki_sicilya1799.js?v=r208733964"></script>
   <!-- OSMANLI-İKİ SİCİLYA İTTİFAKI 1799 md.1-9 (oynatıcı verisi; düğme yalnız açık antlasma_id) -->
-<script src="js/antlasma_oynatici.js?v=r107665311"></script>  <!-- ANTLAŞMA MİKRO OYNATICISI — obGoster'ı antlasma_harita.js'ten SONRA sarar -->
+<script src="js/antlasma_oynatici.js?v=r178142414"></script>  <!-- ANTLAŞMA MİKRO OYNATICISI — obGoster'ı antlasma_harita.js'ten SONRA sarar -->
 <script src="js/anim_dili.js?v=r63557749"></script>
 <script src="js/sefer_ok.js?v=r244751968"></script>
-<script src="js/gelistirici.js?v=r30563461"></script>  <!-- GELİŞTİRİCİ NOTLARI — GitHub Issues `harita-notu`; Claude tarafı arac/not.py -->
+<script src="js/gelistirici.js?v=r78558122"></script>  <!-- GELİŞTİRİCİ NOTLARI — GitHub Issues `harita-notu`; Claude tarafı arac/not.py -->
 <script src="data/tur_siniflari.js?v=r197039638"></script>
   <!-- TUR SINIFLARI: tur -> ana tur (KRON-ALAN-1108) -->
 <script src="js/album.js?v=r82959085"></script>  <!-- ALBÜM düğmesi (DALGA-0059 H-0001) — obGoster sarmalar, app.js SONRASI -->
-<script src="js/tanitim.js?v=r130558856"></script>  <!-- TANITIM TURU — açılışta + ☰ Butonlar → ℹ Siteyi tanı; app.js SONRASI -->
+<script src="js/tanitim.js?v=r235323973"></script>  <!-- TANITIM TURU — açılışta + ☰ Butonlar → ℹ Siteyi tanı; app.js SONRASI -->
 <!-- ÜYELİK (GIRIS-1124): giriş / üye ol. Ayar (adres + herkese açık anahtar) data/auth_ayar.js'te; kimlik
      kütüphanesi (supabase-js) js/auth.js içinde TEMBEL yüklenir — açılışta inmez. Tasarım: denetim/GIRIS-TASARIM-1124.md -->
-<script src="data/auth_ayar.js?v=r149083440"></script>
-<script src="js/auth.js?v=r194612192"></script>
+<script src="data/auth_ayar.js?v=r264181190"></script>
+<script src="js/auth.js?v=r263274252"></script>
 <script src="data/acilis_tablosu.js?v=r262169018"></script>
   <!-- AÇILIŞ TABLOSU — ülke → devlet + gün + gerekçe (js/acilis.js okur) -->
 <script src="js/acilis.js?v=r22910331"></script>  <!-- AÇILIŞ MADDESİ (ACILIS-MADDESI-1110) — ülkeye göre odak + gün; ?acilis=XX dener, ?acilis=yok kapatır; app.js SONRASI -->
 <script src="forum/ayar.js"></script>  <!-- Supabase adresi + anon anahtar (forum ile ortak) -->
-<script src="js/ziyaret.js?v=r160427296"></script>  <!-- ZİYARETÇİ GÜNLÜĞÜ (YONETIM-KARAR-1124) — Kabul/Reddet bildirimi; reddedenin HİÇBİR ŞEYİ kaydedilmez; geç yüklenir -->
+<script src="js/ziyaret.js?v=r165522466"></script>  <!-- ZİYARETÇİ GÜNLÜĞÜ (YONETIM-KARAR-1124) — Kabul/Reddet bildirimi; reddedenin HİÇBİR ŞEYİ kaydedilmez; geç yüklenir -->
 </body>
 </html>

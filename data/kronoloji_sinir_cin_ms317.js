@@ -2,7 +2,7 @@
 // data/kronoloji_sinir_cin_ms317.js — SINIR KRONOLOJISI · CIN MS 317-960 (Doğu Jin, Güney/Kuzey Hanedanları, On Altı Krallık, Sui, Tang, Beş Hanedan) · 24 Ekim 2026
 // Her madde bir yerleşimin s: kırılmasını kapatır; gün standart tarih metinlerinden (zh.wikisource neşirleri), ay-güneş günleri ganzhi gün adından JDN ile Jülyen'e çevrildi; atlas dayanak DEĞİL.
 window.KRONOLOJI_SINIR_CIN_MS317 = [
- {
+ { "kimlik":"m-001291",
   "t": "0317-04-06",
   "devlet": "dogu-jin",
   "taraflar": [
@@ -29,7 +29,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 辛卯 → Jülyen 0317-04-06 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0317-04-07; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-001316",
   "t": "0351-02-17",
   "devlet": "onceki-qin",
   "taraflar": [
@@ -56,7 +56,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 辛丑 → Jülyen 0351-02-17 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0351-02-18; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-001344",
   "t": "0385-07-24",
   "devlet": "bati-yan",
   "taraflar": [
@@ -82,7 +82,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "sinir_id": [],
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı."
  },
- {
+ { "kimlik":"m-001346",
   "t": "0386-05-15",
   "devlet": "sonraki-qin",
   "taraflar": [
@@ -108,7 +108,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "sinir_id": [],
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı."
  },
- {
+ { "kimlik":"m-001443",
   "t": "0417-08-28",
   "devlet": "dogu-jin",
   "taraflar": [
@@ -134,7 +134,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "sinir_id": [],
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı."
  },
- {
+ { "kimlik":"m-001446",
   "t": "0418-12-14",
   "devlet": "hu-xia",
   "taraflar": [
@@ -160,7 +160,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "sinir_id": [],
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı."
  },
- {
+ { "kimlik":"m-001448",
   "t": "0420-07-10",
   "devlet": "liu-song",
   "taraflar": [
@@ -187,7 +187,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 丁卯 → Jülyen 0420-07-10 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0420-07-11; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-001453",
   "t": "0427-01-14",
   "devlet": "kuzey-wei",
   "taraflar": [
@@ -213,7 +213,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "sinir_id": [],
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı."
  },
- {
+ { "kimlik":"m-001561",
   "t": "0479-05-29",
   "devlet": "guney-qi",
   "taraflar": [
@@ -240,7 +240,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 甲午 → Jülyen 0479-05-29 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0479-05-30; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-001610",
   "t": "0502-04-30",
   "devlet": "liang-guney",
   "taraflar": [
@@ -267,7 +267,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 丙寅 → Jülyen 0502-04-30 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0502-05-02; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-001694",
   "t": "0535-01-20",
   "devlet": "bati-wei",
   "taraflar": [
@@ -293,7 +293,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "sinir_id": [],
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı."
  },
- {
+ { "kimlik":"m-001770",
   "t": "0557-11-16",
   "devlet": "chen",
   "taraflar": [
@@ -320,7 +320,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 乙亥 → Jülyen 0557-11-16 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0557-11-18; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-001781",
   "t": "0561-02-24",
   "devlet": "chen",
   "taraflar": [
@@ -346,7 +346,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 辛未 → Jülyen 0561-02-24 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0561-02-26; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-001847",
   "t": "0581-03-04",
   "devlet": "sui",
   "taraflar": [
@@ -373,7 +373,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 甲子 → Jülyen 0581-03-04 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0581-03-06; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-001867",
   "t": "0589-02-02",
   "devlet": "sui",
   "taraflar": [
@@ -400,7 +400,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 丙子 → Jülyen 0589-02-02 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0589-02-04; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-001938",
   "t": "0617-01-01",
   "devlet": "xiao-xian-liang",
   "taraflar": [
@@ -426,7 +426,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "sinir_id": [],
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı."
  },
- {
+ { "kimlik":"m-001952",
   "t": "0617-12-12",
   "devlet": "tang",
   "taraflar": [
@@ -453,7 +453,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 丙辰 → Jülyen 0617-12-12 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0617-12-15; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-001956",
   "t": "0618-01-01",
   "devlet": "sui",
   "taraflar": [
@@ -478,7 +478,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "sinir_id": [],
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı."
  },
- {
+ { "kimlik":"m-001963",
   "t": "0618-06-18",
   "devlet": "tang",
   "taraflar": [
@@ -505,7 +505,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 甲子 → Jülyen 0618-06-18 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0618-06-21; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-001977",
   "t": "0620-01-01",
   "devlet": "tang",
   "taraflar": [
@@ -530,7 +530,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "sinir_id": [],
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı."
  },
- {
+ { "kimlik":"m-001993",
   "t": "0621-11-10",
   "devlet": "tang",
   "taraflar": [
@@ -557,7 +557,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 乙巳 → Jülyen 0621-11-10 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0621-11-13; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-002365",
   "t": "0690-10-16",
   "devlet": "wu-zhou",
   "taraflar": [
@@ -584,7 +584,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 壬午 → Jülyen 0690-10-16 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0690-10-19; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-002414",
   "t": "0705-03-03",
   "devlet": "tang",
   "taraflar": [
@@ -611,7 +611,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 甲寅 → Jülyen 0705-03-03 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0705-03-07; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-002676",
   "t": "0756-07-14",
   "devlet": "an-lushan-yan",
   "taraflar": [
@@ -638,7 +638,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 乙未 → Jülyen 0756-07-14 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0756-07-18; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-002690",
   "t": "0757-11-14",
   "devlet": "tang",
   "taraflar": [
@@ -665,7 +665,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 癸卯 → Jülyen 0757-11-14 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0757-11-18; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-003190",
   "t": "0881-01-08",
   "devlet": "tai-qi-huang-chao",
   "taraflar": [
@@ -692,7 +692,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 甲申 → Jülyen 0881-01-08 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0881-01-12; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-003197",
   "t": "0883-05-20",
   "devlet": "tang",
   "taraflar": [
@@ -719,7 +719,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 丙午 → Jülyen 0883-05-20 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0883-05-24; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-003236",
   "t": "0892-01-01",
   "devlet": "min-krallik",
   "taraflar": [
@@ -745,7 +745,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "sinir_id": [],
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı."
  },
- {
+ { "kimlik":"m-003263",
   "t": "0894-01-01",
   "devlet": "chu-ma",
   "taraflar": [
@@ -771,7 +771,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "sinir_id": [],
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı."
  },
- {
+ { "kimlik":"m-003320",
   "t": "0902-01-01",
   "devlet": "yang-wu",
   "taraflar": [
@@ -797,7 +797,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "sinir_id": [],
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı."
  },
- {
+ { "kimlik":"m-003368",
   "t": "0907-06-01",
   "devlet": "sonraki-liang-5hanedan",
   "taraflar": [
@@ -824,7 +824,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 甲子 → Jülyen 0907-06-01 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0907-06-06; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-003499",
   "t": "0923-12-31",
   "devlet": "sonraki-tang-5hanedan",
   "taraflar": [
@@ -851,7 +851,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 辛酉 → Jülyen 0923-12-31 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0924-01-05; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-003635",
   "t": "0937-01-11",
   "devlet": "sonraki-jin-5hanedan",
   "taraflar": [
@@ -878,7 +878,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 辛巳 → Jülyen 0937-01-11 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0937-01-16; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-003703",
   "t": "0946-08-30",
   "devlet": "weiwu-li-rengda",
   "taraflar": [
@@ -904,7 +904,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "sinir_id": [],
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı."
  },
- {
+ { "kimlik":"m-003705",
   "t": "0947-01-01",
   "devlet": "wuyue",
   "taraflar": [
@@ -930,7 +930,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "sinir_id": [],
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı."
  },
- {
+ { "kimlik":"m-003713",
   "t": "0947-03-10",
   "devlet": "sonraki-han-5hanedan",
   "taraflar": [
@@ -957,7 +957,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 辛未 → Jülyen 0947-03-10 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0947-03-15; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-003743",
   "t": "0951-02-13",
   "devlet": "sonraki-zhou-5hanedan",
   "taraflar": [
@@ -984,7 +984,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 丁卯 → Jülyen 0951-02-13 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0951-02-18; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-003747",
   "t": "0951-11-17",
   "devlet": "guney-tang",
   "taraflar": [
@@ -1011,7 +1011,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 甲辰 → Jülyen 0951-11-17 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0951-11-22; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-003749",
   "t": "0952-11-04",
   "devlet": "hunan-wuping-rejimi",
   "taraflar": [
@@ -1038,7 +1038,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 丁酉 → Jülyen 0952-11-04 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0952-11-09; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-003820",
   "t": "0963-03-10",
   "devlet": "song",
   "taraflar": [
@@ -1065,7 +1065,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 乙未 → Jülyen 0963-03-10 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0963-03-15; 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-008642",
   "t": "1368-04-16",
   "devlet": "ming-hanedani",
   "taraflar": [
@@ -1092,7 +1092,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "BOLGE-cin 1368-04-01 incelemesi (15 Kasım 2026): yerleşim `s:` ucunda 1368-04-01 toplu yer tutucudur (32 yerleşimde Yuan→Ming, çoğunda kaynak yok); Ming shi j.2 Henan seferini gün adıyla verir. Bu madde kaynaklı günü kayda geçirir; yerleşim ucunun bu güne çekilmesi yerlesimler*.js'e düşer (denetim/YERLESIMLER-JS-KUYRUK-1115-cin.md). İkinci bağımsız akademik kaynak (CHC c.7; Dreyer, Early Ming China) OKUNMADI.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 己亥 (洪武元年 三月) → Jülyen 1368-04-16 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13; ay sınırı 八月朔 己巳 = 1368-09-13'ten geri sayıldı); 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-008643",
   "t": "1368-04-25",
   "devlet": "ming-hanedani",
   "taraflar": [
@@ -1119,7 +1119,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "BOLGE-cin 1368-04-01 incelemesi (15 Kasım 2026): yerleşim `s:` ucunda 1368-04-01 toplu yer tutucudur (32 yerleşimde Yuan→Ming, çoğunda kaynak yok); Ming shi j.2 Henan seferini gün adıyla verir. Bu madde kaynaklı günü kayda geçirir; yerleşim ucunun bu güne çekilmesi yerlesimler*.js'e düşer (denetim/YERLESIMLER-JS-KUYRUK-1115-cin.md). İkinci bağımsız akademik kaynak (CHC c.7; Dreyer, Early Ming China) OKUNMADI.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 戊申 (洪武元年 四月) → Jülyen 1368-04-25 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13; ay sınırı 八月朔 己巳 = 1368-09-13'ten geri sayıldı); 1582 öncesi gün Jülyen kalır"
  },
- {
+ { "kimlik":"m-008644",
   "t": "1368-05-13",
   "devlet": "ming-hanedani",
   "taraflar": [

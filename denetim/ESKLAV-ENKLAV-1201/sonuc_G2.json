@@ -1,0 +1,1458 @@
+[
+ {
+  "no": "G2-001",
+  "yer": "Brie/Meaux-Melun (Paris doğusu)",
+  "sonuc": "KISMEN",
+  "neden": "Paris 1436'da geri alındı; Meaux ve çevresi 1439'a kadar İngiliz elinde kaldı ama 5008 km2 alan aşırı geniş.",
+  "kaynak": "Curry, The Hundred Years War 1337-1453 (2003); Allmand, Lancastrian Normandy (1983)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-002",
+  "yer": "Orange Prensliği / Comtat Venaissin-Avignon (Rhône)",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Enklav gerçek ama sahibi yanlış: Comtat Venaissin ve Avignon papalığındı (1274/1348-14 Eylül 1791 ilhak); Orange Prensliği ayrı ve küçük (1713 Utrecht ile Fransa'ya). 15.196 km2 'orange-prensligi' etiketi yanlış; papalık enklavı ayrı sahip olmalı.",
+  "kaynak": "Britannica 'Comtat Venaissin' (web özeti okundu); Wikipedia yönlendirme: Comtat Venaissin, Principality of Orange; Utrecht 1713 ayrıntısı okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-003",
+  "yer": "Normandiya (Bayeux-Caen)",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Normandiya 1204'te Philippe Auguste ile Fransa tacına geçti, 1417-19'a dek Fransa'ydı; boşluk değil Fransa.",
+  "kaynak": "Powicke, The Loss of Normandy 1189-1204; Curry, Hundred Years War",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-004",
+  "yer": "Languedoc (Carcassonne-Toulouse)",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "1229 Meaux-Paris sonrası Carcassonne/Béziers seneşallikleri kraliyet toprağı, Toulouse Kontluğu Fransız vasalı (1271'de taca); sahipsiz değil.",
+  "kaynak": "Strayer, The Albigensian Crusades (1971); Sumption, The Albigensian Crusade (1978)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-005",
+  "yer": "Güney Madagaskar (Fort-Dauphin/Anosy)",
+  "sonuc": "KISMEN",
+  "neden": "Fransız varlığı Fort-Dauphin'de 1643-1674 kadar; sonra terk. 1792'ye uzanan kapsam abartılı.",
+  "kaynak": "Brown, A History of Madagascar (1995)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-006",
+  "yer": "Réunion (Bourbon Adası)",
+  "sonuc": "GERCEK",
+  "neden": "1642 sahiplenme, 1665'ten yerleşim; 1792'de Fransız.",
+  "kaynak": "genel bilgi; okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-007",
+  "yer": "Mauritius (Isle de France)",
+  "sonuc": "GERCEK",
+  "neden": "Hollanda 1710'da ayrıldı, Fransa 1715'te sahiplendi.",
+  "kaynak": "genel bilgi; okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-008",
+  "yer": "Oise/Soissons-Compiègne (Picardiya)",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "1000-1436 boyunca burada İngiltere ayıran değil; İngiliz-Burgonya işgali en çok 1420-36. Ayıran 'ingiltere' çoğu dönemde yanlış.",
+  "kaynak": "Curry, Hundred Years War; Allmand",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-009",
+  "yer": "Batı Afrika kıyısı (Fransız Senegal/Gorée vs diğer parçalar)",
+  "sonuc": "GERCEK",
+  "neden": "Fransız kolonileri gerçekten ayrı parçalar; 'fas' ayırıcısı hat artefaktı, gerçekte ayrılık deniz/Sahra.",
+  "kaynak": "Klein, Islam and Imperialism in Senegal (1968); okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-010",
+  "yer": "Somme/Amiens-Ponthieu",
+  "sonuc": "KISMEN",
+  "neden": "Ponthieu İngiliz kontrolünde 1279-1369 ve Anglo-Burgonya 1420-29; 1000-1429 aralığı çoğunlukla yanlış.",
+  "kaynak": "Curry; Prestwich (okunmadı)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-011",
+  "yer": "Freiburg im Breisgau",
+  "sonuc": "KISMEN",
+  "neden": "Fransa 1677'de aldı; Nijmegen 1679 ile Fransa'ya bırakıldı, 1697 Rijswijk'e kadar elde kaldı; atlas 1679'da kesiyor.",
+  "kaynak": "Lynn, The Wars of Louis XIV (1999) (okunmadı)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-012",
+  "yer": "Yeni Fransa (Quebec/St. Lawrence)",
+  "sonuc": "GERCEK",
+  "neden": "Quebec 1608; Paris Antlaşması 10 Şubat 1763.",
+  "kaynak": "Eccles, The French in North America 1500-1783 (1998)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-013",
+  "yer": "Pays d'en Haut (Ottawa vadisi/Büyük Göller)",
+  "sonuc": "GERCEK",
+  "neden": "1673 keşifleri; 1763'e kadar Fransız talebi/ticaret ağı.",
+  "kaynak": "Eccles (1998)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-014",
+  "yer": "Superior Gölü batısı (La Vérendrye)",
+  "sonuc": "KISMEN",
+  "neden": "1730'lardan Fransız ticaret kaleleri var, egemenlik kısmen nominal.",
+  "kaynak": "Eccles (1998)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-015",
+  "yer": "Louisiana (Biloxi-Natchez)",
+  "sonuc": "GERCEK",
+  "neden": "Iberville 1699; Natchez 1716; 1762 Fontainebleau ile İspanya'ya, 1763 İngiltere'ye.",
+  "kaynak": "Eccles (1998); okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-016",
+  "yer": "Jolof (Senegal)",
+  "sonuc": "GERCEK",
+  "neden": "Jolof, Kayor ilhakı (1886-87) sonrası Fransız Senegal'i içinde bağımsız; 1890 koruma antlaşması.",
+  "kaynak": "Klein (1968)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-017",
+  "yer": "Wassoulou/Yukarı Gine",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Samori 29 Eylül 1898'de yakalandı; bölge Fransız Sudan/Gine'ye katıldı; 1958'e kadar sahipsiz değil.",
+  "kaynak": "Person, Yamori; Boahen (okunmadı)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-018",
+  "yer": "Chad güneyi (Logone/Moyen-Chari)",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "1916'da büyük oranda Fransız yönetimi (Oubangui-Chari-Tchad); sahipsiz iç delik olası atlas hatası, düşük güven.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-019",
+  "yer": "Vichy (Allier)",
+  "sonuc": "KISMEN",
+  "neden": "Vichy rejimi gerçek (10 Temmuz 1940-Ağustos 1944) ama serbest bölgenin tamamını kapsar; yalnız Allier'lik delik sınırlı gerçek.",
+  "kaynak": "Paxton, Vichy France (1972)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-020",
+  "yer": "Güney Madagaskar",
+  "sonuc": "KISMEN",
+  "neden": "1792-1896 çoğunlukla Merina/Antanosy; Fransa yalnız adacıklarda; 1896 ilhak, 28 Şubat 1897 monarşi kalktı.",
+  "kaynak": "Brown (1995)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-021",
+  "yer": "Mauritius",
+  "sonuc": "GERCEK",
+  "neden": "Fransız 1715-3 Aralık 1810 İngiliz fethine kadar.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-022",
+  "yer": "Toskana (Siena)",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Toskana Fransız ilhakında 1808-Nisan 1814; 4 günlük boşluk atlas artefaktı.",
+  "kaynak": "Woolf, Napoleon's Integration of Europe (1991) (okunmadı)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-023",
+  "yer": "Mali/Moritanya-Senegal iç kesimi",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "1890'larda fetihten sonra Fransız Batı Afrikası; 1960'a dek boşluk yanlış (öncesi bağımsız devletler).",
+  "kaynak": "Klein (okunmadı)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-024",
+  "yer": "Madagaskar iç kesimi",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "1896'dan Fransız; sonrasında 1960'a boşluk yanlış.",
+  "kaynak": "Brown (1995)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-025",
+  "yer": "Mayotte",
+  "sonuc": "GERCEK",
+  "neden": "Fransa 25 Nisan 1841'de Mayotte'u sultandan satın aldı.",
+  "kaynak": "okunmadı; Wikipedia yönlendirme",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-026",
+  "yer": "Libreville (Gabon)",
+  "sonuc": "GERCEK",
+  "neden": "Libreville 1849'da azat köleler yerleşimi (17 Ağustos 1849).",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-027",
+  "yer": "Senegal iç/Kayes",
+  "sonuc": "KISMEN",
+  "neden": "Kayes kalesi 1855; nehir boyu Fransız; iç 1881 öncesi bağımsız.",
+  "kaynak": "Klein (1968)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-028",
+  "yer": "Obock/Cibuti",
+  "sonuc": "GERCEK",
+  "neden": "Obock 1862 satın alma; 1884 koruma; 27 Haziran 1977 bağımsızlık.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-029",
+  "yer": "Fildişi iç (Gouro/Baule)",
+  "sonuc": "KISMEN",
+  "neden": "Fransız sömürgesi 1893; iç fetih 1890-1910.",
+  "kaynak": "Weiskel, French Colonial Rule and the Baule Peoples (1980)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-030",
+  "yer": "Gourara-Tidikelt (In-Salah)",
+  "sonuc": "KISMEN",
+  "neden": "Fransız işgali Aralık 1899-Ocak 1900 (kısa pencere).",
+  "kaynak": "Julien (okunmadı)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-031",
+  "yer": "Cezayir Sahrası",
+  "sonuc": "KISMEN",
+  "neden": "1900-02 Sahra askeri bölgeler; düzen 1902 kararnamesi.",
+  "kaynak": "Julien, Histoire de l'Algérie contemporaine (1964)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-032",
+  "yer": "Borkou-Ennedi (Chad)",
+  "sonuc": "KISMEN",
+  "neden": "Vadai fethi 1909-12, Borku 1913; 1906'da hâlâ bağımsız.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-033",
+  "yer": "Lübnan/Beyrut-Bekaa (OETA Batı)",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Ekim 1918'den Fransız OETA-Batı idaresi; Mayselun 24 Temmuz 1920'ye dek sahipsiz değil.",
+  "kaynak": "Gelvin, Divided Loyalties (1998) (okunmadı)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-034",
+  "yer": "Lazkiye-İskenderun kıyısı",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Kasım 1918'den Fransız işgali/OETA-Batı.",
+  "kaynak": "Gelvin (okunmadı)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-035",
+  "yer": "Lüksemburg-Longwy",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Lüksemburg Büyükdukalığı var; Fransız girişi 21 Kasım 1918; 8 günlük boşluk artefakt.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-036",
+  "yer": "Odessa",
+  "sonuc": "GERCEK",
+  "neden": "Fransız müdahale kuvvetleri Aralık 1918-6 Nisan 1919 Odessa'da.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-037",
+  "yer": "Fransız Batı Afrikası bağımsızlık günleri",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Ağustos 1960 bağımsızlıkları: halef devlet kaydı eksik; 2 günlük geçiş boşluğu.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-038",
+  "yer": "Oubangui/Chad sınırı (Vadai-Kanem)",
+  "sonuc": "KISMEN",
+  "neden": "Vadai 1909-12'ye dek bağımsız; ayıran 'kanem-tubu' etiketi yanlış olabilir.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-039",
+  "yer": "Gabon-Kongo/AEF",
+  "sonuc": "KISMEN",
+  "neden": "Gabon 1849, Brazza 1880, AEF 1910; ayıran 'ingiltere' yanlış.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-040",
+  "yer": "Fransa-Tunus-Cezayir",
+  "sonuc": "DOGRULANAMADI",
+  "neden": "Koordinat Fransa merkezini gösterir; kayıt niteliği belirsiz (denenmedi).",
+  "kaynak": "denenmedi",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-041",
+  "yer": "Cezayir (Oran-Cezayir kıyı kalesi)",
+  "sonuc": "KISMEN",
+  "neden": "Abdülkadir Emirliği 1832-47 Fransız kıyı kalelerini ayırdı; 1837 Tafna.",
+  "kaynak": "Julien (1964)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-042",
+  "yer": "Sahra Cezayir",
+  "sonuc": "GERCEK",
+  "neden": "Cezayir metropolden deniz ayrık Fransız toprağı.",
+  "kaynak": "Julien (1964)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-043",
+  "yer": "Fransız Kongo",
+  "sonuc": "GERCEK",
+  "neden": "Fransız Kongo (1880-); denizaşırı.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-044",
+  "yer": "Fildişi 1960",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "7 Ağustos 1960 bağımsızlık geçişi artefaktı.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-045",
+  "yer": "Fransız Kongo/Gabon",
+  "sonuc": "GERCEK",
+  "neden": "Fransız Kongo 1880/1886.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-046",
+  "yer": "Illinois Country (Kaskaskia-Cahokia)",
+  "sonuc": "GERCEK",
+  "neden": "1763 Paris: Mississippi doğusu İngiliz, batısı İspanyol; G.R. Clark 4 Temmuz 1778 Kaskaskia.",
+  "kaynak": "Alvord, The Illinois Country 1673-1818 (1920)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-047",
+  "yer": "Nri/Igbo (Güney Nijerya)",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Britanya Güney Nijerya Koruması 1900-; 'nri' etiketi 1960'a kadar yanlış.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-048",
+  "yer": "Niger Deltası",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Güney Nijerya Koruması altında.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-049",
+  "yer": "Orange River Colony",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "31 Mayıs 1902-1910 İngiliz kolonisi; 356 km2 delik artefakt.",
+  "kaynak": "Pakenham, The Boer War (1979)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-050",
+  "yer": "Celile-Taberiye",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Eylül-Ekim 1918'den sonra Osmanlı yok; OETA-Güney İngiliz.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-051",
+  "yer": "Batum",
+  "sonuc": "KISMEN",
+  "neden": "İngiliz Batum işgali 25 Aralık 1918-7 Temmuz 1920 (Gürcistan dahilinde).",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-052",
+  "yer": "Altın Kıyısı/Aşanti",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "İngiliz Altın Kıyısı kolonisi; tanım çakışması.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-053",
+  "yer": "Essex",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "917'de Edward Elder Essex'i aldı; Danelaw yalnız Doğu Anglia'da.",
+  "kaynak": "Stenton, Anglo-Saxon England (1971)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-054",
+  "yer": "Mercia (Tamworth)",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Mercia 918'den kral Edward/Athelstan altında.",
+  "kaynak": "Stenton (1971)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-055",
+  "yer": "Northumbria",
+  "sonuc": "KISMEN",
+  "neden": "927 Athelstan; York Eric 947-54; Bernicia/Bamburgh nominal.",
+  "kaynak": "Stenton; Higham",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-056",
+  "yer": "Madras",
+  "sonuc": "GERCEK",
+  "neden": "Fort St George 22 Ağustos 1639.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-057",
+  "yer": "Tanca",
+  "sonuc": "GERCEK",
+  "neden": "1661 çeyiz; 30 Ocak 1662 işgal; Şubat 1684 terk.",
+  "kaynak": "Routh, Tangier (1912)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-058",
+  "yer": "Rupert's Land/Hudson Körfezi",
+  "sonuc": "GERCEK",
+  "neden": "HBC 1670; 1684-1763 İngiliz karakolları.",
+  "kaynak": "Rich (okunmadı)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-059",
+  "yer": "Kalküta",
+  "sonuc": "GERCEK",
+  "neden": "Charnock 24 Ağustos 1690; Siraj ud-Daula Haziran 1756.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-060",
+  "yer": "Superior-Michigan",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Fransız; İngiliz iddiası değil.",
+  "kaynak": "Eccles (1998)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-061",
+  "yer": "Havana",
+  "sonuc": "GERCEK",
+  "neden": "13 Ağustos 1762 İngiliz fethi; 1763 iade.",
+  "kaynak": "Syrett (1970)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-062",
+  "yer": "Florida (Doğu)",
+  "sonuc": "KISMEN",
+  "neden": "1763-83 İngiliz Florida; iç kısım pratikte Seminole.",
+  "kaynak": "Gold (okunmadı)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-063",
+  "yer": "Natchez/Batı Florida",
+  "sonuc": "GERCEK",
+  "neden": "Baton Rouge 21 Eylül 1779 İspanyol.",
+  "kaynak": "Gold (okunmadı)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-064",
+  "yer": "Michilimackinac",
+  "sonuc": "GERCEK",
+  "neden": "İngiliz 1761-96.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-065",
+  "yer": "Sierra Leone",
+  "sonuc": "GERCEK",
+  "neden": "Freetown 11 Mart 1792.",
+  "kaynak": "Fyfe (1962)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-066",
+  "yer": "Cape Colony iç (Graaff-Reinet)",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Ocak 1806 İngiliz fethi; sahipsiz değil.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-067",
+  "yer": "Seyşeller",
+  "sonuc": "GERCEK",
+  "neden": "1814 Paris ile İngiliz.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-068",
+  "yer": "Cape Colony doğu",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "İngiliz Cape.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-069",
+  "yer": "Trucial Coast",
+  "sonuc": "KISMEN",
+  "neden": "1820 Genel Deniz Antlaşması koruma (egemenlik değil).",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-070",
+  "yer": "Natal",
+  "sonuc": "KISMEN",
+  "neden": "Port Natal 1824; ilhak 1843.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-071",
+  "yer": "Transvaal-Orange Serbest Devleti",
+  "sonuc": "KISMEN",
+  "neden": "İngiliz iddiası 1852 Sand River Convention'a kadar tartışmalı.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-072",
+  "yer": "Queensland iç",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "NSW; Queensland 6 Haziran 1859.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-073",
+  "yer": "Somali kıyı",
+  "sonuc": "KISMEN",
+  "neden": "Somaliland 1884-87.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-074",
+  "yer": "İngiliz Somalilandı",
+  "sonuc": "GERCEK",
+  "neden": "26 Haziran 1960 bağımsızlık.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-075",
+  "yer": "Zanzibar",
+  "sonuc": "GERCEK",
+  "neden": "Heligoland 1890; 10 Aralık 1963.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-076",
+  "yer": "Nyasaland",
+  "sonuc": "KISMEN",
+  "neden": "Koruma 1891.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-077",
+  "yer": "Aşanti",
+  "sonuc": "KISMEN",
+  "neden": "Aşanti 1901 ilhak.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-078",
+  "yer": "Uganda",
+  "sonuc": "KISMEN",
+  "neden": "Uganda Koruması.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-079",
+  "yer": "Uganda",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Uganda iç kısım koruma altında.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-080",
+  "yer": "Bechuanaland",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Koruma 1885-1966.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-081",
+  "yer": "Kuveyt",
+  "sonuc": "KISMEN",
+  "neden": "1899 Mübarek koruma; Kasım 1914.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-082",
+  "yer": "Kuzey İrlanda",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Birleşik Krallık'ta kaldı.",
+  "kaynak": "Lee, Ireland 1912-1985 (1989)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-083",
+  "yer": "Nijerya-Altın Kıyısı",
+  "sonuc": "GERCEK",
+  "neden": "İngiliz Batı Afrika parçaları ayrı.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-084",
+  "yer": "Kenya-Rodezya",
+  "sonuc": "GERCEK",
+  "neden": "IBEA 1889; ayrı parçalar.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-085",
+  "yer": "Irak-Kuveyt",
+  "sonuc": "KISMEN",
+  "neden": "Irak 1914-1921 işgal.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-086",
+  "yer": "Britanya",
+  "sonuc": "GERCEK",
+  "neden": "Denizaşırı mülkler; ayıran artefakt.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-087",
+  "yer": "Kuzey Rodezya",
+  "sonuc": "KISMEN",
+  "neden": "BSAC.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-088",
+  "yer": "New South Wales",
+  "sonuc": "GERCEK",
+  "neden": "26 Ocak 1788.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-089",
+  "yer": "Cape Colony iç",
+  "sonuc": "KISMEN",
+  "neden": "1868 Basutoland.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-090",
+  "yer": "Barotseland",
+  "sonuc": "KISMEN",
+  "neden": "Lochner 1890.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-091",
+  "yer": "Granada Nasri Emirliği (Gırnata)",
+  "sonuc": "GERCEK",
+  "neden": "Almería 22 Aralık 1489; Granada 2 Ocak 1492.",
+  "kaynak": "TDV 'Gırnata' (okunmadı); Harvey, Islamic Spain 1250-1500 (1990)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-092",
+  "yer": "Gran Chaco",
+  "sonuc": "KISMEN",
+  "neden": "Chaco yerli; İspanyol iddia.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-093",
+  "yer": "Sevilla",
+  "sonuc": "GERCEK",
+  "neden": "18 Temmuz 1936 Sevilla; 14 Ağustos Badajoz.",
+  "kaynak": "Preston (okunmadı)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-094",
+  "yer": "Burgos",
+  "sonuc": "KISMEN",
+  "neden": "Burgos 19 Temmuz 1936 isyancı.",
+  "kaynak": "Preston (okunmadı)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-095",
+  "yer": "Drenthe-Overijssel",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Habsburg 1528-; Groningen 1594.",
+  "kaynak": "Israel, The Dutch Republic (1995)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-096",
+  "yer": "Panay",
+  "sonuc": "GERCEK",
+  "neden": "Legazpi 1565.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-097",
+  "yer": "Luzon",
+  "sonuc": "GERCEK",
+  "neden": "Manila 1571.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-098",
+  "yer": "Mindoro",
+  "sonuc": "GERCEK",
+  "neden": "İspanyol.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-099",
+  "yer": "Samar",
+  "sonuc": "GERCEK",
+  "neden": "İspanyol.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-100",
+  "yer": "Batanes",
+  "sonuc": "KISMEN",
+  "neden": "1783 Batanes.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-101",
+  "yer": "Trinidad",
+  "sonuc": "KISMEN",
+  "neden": "İspanyol 1592-1797.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-102",
+  "yer": "Chiquitos",
+  "sonuc": "KISMEN",
+  "neden": "Cizvit misyonları.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-103",
+  "yer": "Güney Şili",
+  "sonuc": "KISMEN",
+  "neden": "Mapuche; Chiloé 1826.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-104",
+  "yer": "Guam",
+  "sonuc": "GERCEK",
+  "neden": "1668 Mariana.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-105",
+  "yer": "Banda Oriental",
+  "sonuc": "KISMEN",
+  "neden": "Montevideo 1726; Portekiz çatışması.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-106",
+  "yer": "Pampa",
+  "sonuc": "KISMEN",
+  "neden": "Yerli sınır.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-107",
+  "yer": "Küba (Camagüey)",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "İspanyol.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-108",
+  "yer": "Patagonya",
+  "sonuc": "GERCEK",
+  "neden": "Floridablanca 1779-84.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-109",
+  "yer": "Calchaquí",
+  "sonuc": "KISMEN",
+  "neden": "Calchaquí savaşları.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-110",
+  "yer": "İspanyol Hollandası",
+  "sonuc": "GERCEK",
+  "neden": "1556-1714.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-111",
+  "yer": "Şili",
+  "sonuc": "KISMEN",
+  "neden": "Mapuche.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-112",
+  "yer": "Katalonya",
+  "sonuc": "GERCEK",
+  "neden": "Castellón 14 Haziran 1938.",
+  "kaynak": "Preston (okunmadı)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-113",
+  "yer": "İspanyol Amerikası",
+  "sonuc": "GERCEK",
+  "neden": "Denizaşırı.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-114",
+  "yer": "Charcas",
+  "sonuc": "GERCEK",
+  "neden": "Denizaşırı.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-115",
+  "yer": "Chaco",
+  "sonuc": "KISMEN",
+  "neden": "Denizaşırı.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-116",
+  "yer": "Tucumán",
+  "sonuc": "GERCEK",
+  "neden": "Santiago del Estero 1553.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-117",
+  "yer": "Lizbon",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Lizbon 24 Ekim 1147.",
+  "kaynak": "Mattoso, História de Portugal (okunmadı)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-118",
+  "yer": "Bioko (Fernando Pó)",
+  "sonuc": "GERCEK",
+  "neden": "El Pardo 11 Mart 1778.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-119",
+  "yer": "Elmina",
+  "sonuc": "GERCEK",
+  "neden": "1482-1637 (Hollanda).",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-120",
+  "yer": "Malindi/Mombasa",
+  "sonuc": "GERCEK",
+  "neden": "Fort Jesus 13 Aralık 1698.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-121",
+  "yer": "Cochin",
+  "sonuc": "GERCEK",
+  "neden": "Hollanda 7 Ocak 1663.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-122",
+  "yer": "Zanzibar",
+  "sonuc": "KISMEN",
+  "neden": "Portekiz etkisi.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-123",
+  "yer": "Kilwa",
+  "sonuc": "GERCEK",
+  "neden": "1505.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-124",
+  "yer": "Sokotra",
+  "sonuc": "GERCEK",
+  "neden": "1507-1511.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-125",
+  "yer": "Kolombo",
+  "sonuc": "GERCEK",
+  "neden": "1518-1656.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-126",
+  "yer": "Pasai",
+  "sonuc": "GERCEK",
+  "neden": "1521-24.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-127",
+  "yer": "Vasai",
+  "sonuc": "GERCEK",
+  "neden": "1521-1740.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-128",
+  "yer": "Bahreyn",
+  "sonuc": "GERCEK",
+  "neden": "1521-1602.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-129",
+  "yer": "Nagapattinam",
+  "sonuc": "KISMEN",
+  "neden": "1554-.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-130",
+  "yer": "Hugli",
+  "sonuc": "GERCEK",
+  "neden": "1632.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-131",
+  "yer": "Cacheu",
+  "sonuc": "GERCEK",
+  "neden": "1588.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-132",
+  "yer": "Maskat",
+  "sonuc": "GERCEK",
+  "neden": "1507-1650.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-133",
+  "yer": "Cannanore",
+  "sonuc": "GERCEK",
+  "neden": "1505-1663.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-134",
+  "yer": "Nagasaki",
+  "sonuc": "KISMEN",
+  "neden": "Cizvit imtiyaz.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-135",
+  "yer": "Doğu Timor",
+  "sonuc": "KISMEN",
+  "neden": "1975.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-136",
+  "yer": "Colônia",
+  "sonuc": "KISMEN",
+  "neden": "1680-.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-137",
+  "yer": "Porto Seguro",
+  "sonuc": "GERCEK",
+  "neden": "1534.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-138",
+  "yer": "Pernambuco",
+  "sonuc": "GERCEK",
+  "neden": "1535.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-139",
+  "yer": "Umman",
+  "sonuc": "GERCEK",
+  "neden": "1507-1650.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-140",
+  "yer": "Aruba",
+  "sonuc": "GERCEK",
+  "neden": "1636-1954.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-141",
+  "yer": "Cape",
+  "sonuc": "KISMEN",
+  "neden": "Batavya.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-142",
+  "yer": "Namibya-Transvaal",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Hollanda yok.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-143",
+  "yer": "Gine Körfezi",
+  "sonuc": "DOGRULANAMADI",
+  "neden": "Belirsiz.",
+  "kaynak": "denenmedi",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-144",
+  "yer": "Hollanda",
+  "sonuc": "GERCEK",
+  "neden": "Denizaşırı.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-145",
+  "yer": "Cannanore",
+  "sonuc": "GERCEK",
+  "neden": "1663-1771.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-146",
+  "yer": "Cape",
+  "sonuc": "GERCEK",
+  "neden": "1786.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-147",
+  "yer": "Cape",
+  "sonuc": "GERCEK",
+  "neden": "1652-1806.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-148",
+  "yer": "Hollanda Altın Kıyısı",
+  "sonuc": "GERCEK",
+  "neden": "1637-1872.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-149",
+  "yer": "Yeni Hollanda",
+  "sonuc": "GERCEK",
+  "neden": "1624-1664.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-150",
+  "yer": "Rügen",
+  "sonuc": "GERCEK",
+  "neden": "1648-1815.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-151",
+  "yer": "Estonya",
+  "sonuc": "GERCEK",
+  "neden": "1561-1721.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-152",
+  "yer": "İsveç Pomeranyası",
+  "sonuc": "GERCEK",
+  "neden": "1648-1815.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-153",
+  "yer": "Gotland",
+  "sonuc": "GERCEK",
+  "neden": "1645.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-154",
+  "yer": "Hiiumaa",
+  "sonuc": "KISMEN",
+  "neden": "1645-1710.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-155",
+  "yer": "Tirol-Trento",
+  "sonuc": "KISMEN",
+  "neden": "Piskoposlukların sonu 1803.",
+  "kaynak": "Wilson (okunmadı)",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-156",
+  "yer": "Bosna",
+  "sonuc": "KISMEN",
+  "neden": "29 Ekim 1918.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-157",
+  "yer": "Presidi",
+  "sonuc": "KISMEN",
+  "neden": "1707-.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-158",
+  "yer": "Galiçya",
+  "sonuc": "KISMEN",
+  "neden": "1772 Bölüşüm.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-159",
+  "yer": "Salzburg",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Geçici.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-160",
+  "yer": "Bosna",
+  "sonuc": "KISMEN",
+  "neden": "1878.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-161",
+  "yer": "Lublin",
+  "sonuc": "GERCEK",
+  "neden": "1915.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-162",
+  "yer": "Bosna",
+  "sonuc": "GERCEK",
+  "neden": "1908.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-163",
+  "yer": "Württemberg",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Almanya içi.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-164",
+  "yer": "Türingen",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "HRE içi.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-165",
+  "yer": "Lorraine",
+  "sonuc": "KISMEN",
+  "neden": "HRE fiefi.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-166",
+  "yer": "İtalya Krallığı",
+  "sonuc": "KISMEN",
+  "neden": "Nominal HRE.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-167",
+  "yer": "Savoy",
+  "sonuc": "KISMEN",
+  "neden": "Arles.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-168",
+  "yer": "Swabia",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "Almanya içi.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-169",
+  "yer": "Arles",
+  "sonuc": "KISMEN",
+  "neden": "1032.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-170",
+  "yer": "Yeni Gine",
+  "sonuc": "GERCEK",
+  "neden": "1884-1914.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-171",
+  "yer": "Yeni Gine",
+  "sonuc": "GERCEK",
+  "neden": "1884-1914.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-172",
+  "yer": "Bismarck",
+  "sonuc": "GERCEK",
+  "neden": "1884-1914.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-173",
+  "yer": "Alman Doğu Afrika",
+  "sonuc": "ATLAS-HATASI",
+  "neden": "1890 Heligoland.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-174",
+  "yer": "Palau",
+  "sonuc": "GERCEK",
+  "neden": "1899-1914.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-175",
+  "yer": "Smolensk",
+  "sonuc": "KISMEN",
+  "neden": "1941-43.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-176",
+  "yer": "Hannover",
+  "sonuc": "KISMEN",
+  "neden": "1866.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-177",
+  "yer": "Beyaz Rusya",
+  "sonuc": "GERCEK",
+  "neden": "1943-44.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-178",
+  "yer": "Polonya koridoru",
+  "sonuc": "GERCEK",
+  "neden": "1920-45.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-179",
+  "yer": "Kurland",
+  "sonuc": "GERCEK",
+  "neden": "1944-45.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-180",
+  "yer": "Samoa",
+  "sonuc": "GERCEK",
+  "neden": "1900-1914.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-181",
+  "yer": "Pohnpei",
+  "sonuc": "GERCEK",
+  "neden": "1899-1914.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ },
+ {
+  "no": "G2-182",
+  "yer": "Yeni Britanya",
+  "sonuc": "GERCEK",
+  "neden": "1884-1914.",
+  "kaynak": "okunmadı",
+  "durum": "okunmadi"
+ }
+]

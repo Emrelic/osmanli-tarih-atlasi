@@ -1,0 +1,342 @@
+[
+ {
+  "no": "S3-001",
+  "yer": "Cezayir Sahrasi (Fransiz Cezayir/Tuat) - Fransiz Sudan arasi",
+  "sonuc": "GERCEK",
+  "alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+  "neden": "Kaynak okunmadi; genel bilgi. Cezayir Fransa'nindi; Ahaggar-Air Tuareg ulkesi 1900'de henuz fethedilmemisti (Tamanrasset 1902). Koridor bagimsiz Tuareg elindeydi.",
+  "duzeltme": "",
+  "kaynak": "yok (genel bilgi, kaynak okunmadi)",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S3-002",
+  "yer": "Libya (Trablus/Sirt kiyisi) - Misir arasi",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "Kaynak okunmadi; genel bilgi. 584'te Bizans Misir, Pentapolis (Kyrenaika) ve Tripolitania'yi tutuyordu; kiyi boyunca sureklilik vardi, koridor sahipsiz olamaz.",
+  "duzeltme": "Kyrenaika-Tripolitania kiyi koridoruna Bizans yerlesimleri/donemi eklenmeli",
+  "kaynak": "yok (genel bilgi, kaynak okunmadi)",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S3-003",
+  "yer": "Cape Colony (Guney Afrika)",
+  "sonuc": "GERCEK",
+  "alt": "PARCA-VAR-DENIZASIRI-KORIDOR-ANLAMSIZ",
+  "neden": "Kaynak okunmadi; genel bilgi. Cape Colony 1806/1814'ten beri Britanya'ydi; ana govdeden okyanusla ayrilir, kara koridoru kavrami uygulanmaz. Sahip olarak 'ovimbundu' anlamsiz.",
+  "duzeltme": "",
+  "kaynak": "yok (genel bilgi, kaynak okunmadi)",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S3-004",
+  "yer": "Libya/Tunus (Tripolitania-Kartaca) - Anadolu",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+  "neden": "Kaynak okunmadi; genel bilgi. 642-09'da Misir ve Barka Arap eline gecmisti (koridor gercekten baskasinda); Bizans Afrika Eksarhligi (Kartaca) ise 698'e kadar surdu, parca 643'te bitmez.",
+  "duzeltme": "Bizans Afrika (Kartaca/Tunus) 698'e uzatilmali ya da ayri eksarhlik kaydi",
+  "kaynak": "yok (genel bilgi, kaynak okunmadi)",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S3-005",
+  "yer": "Hasa (Dogu Arabistan) - Basra/Kuveyt",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "Kaynak okunmadi; genel bilgi. Osmanli Hasa'yi 1550'de aldi, Basra 1546'dan beri Osmanli'ydi; ancak Beni Halid 1669'da Osmanli'yi cikardi, Hasa 1871'e dek surekli degildir.",
+  "duzeltme": "Hasa donemi 1550-1669 ve 1871 sonrasi diye bolunmeli; Basra-Hasa koridoru Osmanli/vasal",
+  "kaynak": "yok (genel bilgi, kaynak okunmadi)",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S3-006",
+  "yer": "Kuba",
+  "sonuc": "GERCEK",
+  "alt": "PARCA-VAR-DENIZASIRI-KORIDOR-ANLAMSIZ",
+  "neden": "Kaynak okunmadi; genel bilgi. Kuba Ispanyol kolonisiydi; 13 Agustos 1762 Havana'nin Ingiliz kusatmasina teslim tarihidir (1763'e dek isgal). Kara koridoru kavrami uygulanmaz.",
+  "duzeltme": "",
+  "kaynak": "yok (genel bilgi, kaynak okunmadi)",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S3-007",
+  "yer": "Shanxi/Ic Mogolistan (Datong-Hohhot)",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KISMEN",
+  "neden": "Kaynak okunmadi; genel bilgi. 1644-05'te Qing Cahar, Tumed, Ordos Mogollarini vasal tutuyordu (1634-36'dan) ama Shanxi/Datong Ming'den Shun'a gecmisti, Qing degil. Parca Hohhot bolgesi icin makul, Datong icin degil.",
+  "duzeltme": "Parca Datong'dan Hohhot/Ic Mogolistan'a daraltilmali",
+  "kaynak": "yok (genel bilgi, kaynak okunmadi)",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S3-008",
+  "yer": "Altin Sahil/Asante (Kumasi)",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KISMEN",
+  "neden": "Kaynak okunmadi; genel bilgi. Altin Sahil kolonisi Britanya'ydi; Asante 1900'de Yaa Asantewaa ayaklanmasiyla bagimsizdi, ilhak 1 Ocak 1901. Merkez Kumasi 1900-06'da Britanya degil.",
+  "duzeltme": "Kumasi/Asante ic kismi 1901-01-01'e dek Britanya'ya yazilmamali",
+  "kaynak": "yok (genel bilgi, kaynak okunmadi)",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S3-009",
+  "yer": "Kuzeybati Bulgaristan (Vratsa-Montana)",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "PARCA-YOK",
+  "neden": "Kaynak okunmadi; genel bilgi. 1014'te bolge Samuil'in Bulgar devletinin elindeydi; Bizans'a tam gecis 1018. Dusuk guven, genel bilgi.",
+  "duzeltme": "Bu parcanin baslangici 1018'e cekilmeli",
+  "kaynak": "yok (genel bilgi, kaynak okunmadi)",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S3-010",
+  "yer": "Makedonya (Bitola/Florina) - Selanik",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "Kaynak okunmadi; genel bilgi. 1201'de Selanik ve Makedonya Bizans'taydi; parca ile ana govde arasi 29 km bitisikliktir, Bizans iki bolgeyi birlikte tutuyordu.",
+  "duzeltme": "Selanik-Makedonya yerlesim/donem eksigi tamamlanmali",
+  "kaynak": "yok (genel bilgi, kaynak okunmadi)",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S3-011",
+  "yer": "Sibirya (Ohotsk/Yakutya) - Rusya",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "Kaynak okunmadi; genel bilgi. Yakutsk 1632, Ohotsk 1647'den beri Rus; 1792'de Rusya Sibirya'yi Ohotsk'a kadar kesintisiz tutuyordu.",
+  "duzeltme": "Yakutya-Aldan-Ohotsk koridoruna Rus yerlesimleri/donemi eklenmeli",
+  "kaynak": "yok (genel bilgi, kaynak okunmadi)",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S3-012",
+  "yer": "Ningxia/Alxa",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "PARCA-YOK",
+  "neden": "Kaynak okunmadi; genel bilgi. 1644-06'da Ningxia ve Shaanxi bolgesi Li Zicheng'in Shun devletindeydi; Ming Pekin'de 25 Nisan 1644'te dustu, Guney Ming yalniz guneyi tutuyordu.",
+  "duzeltme": "Ming 1644-06 sonrasi kuzey parcasi kaldirilmali",
+  "kaynak": "yok (genel bilgi, kaynak okunmadi)",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S3-013",
+  "yer": "Elmina/Altin Sahil",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KISMEN",
+  "neden": "Kaynak okunmadi; genel bilgi. Portekiz 1482'de Elmina'yi (Sao Jorge da Mina) kurdu; yalniz kiyi kalesiydi, ic bolge Akan devletlerindeydi. Sahipler (songhay, merini) alakasiz.",
+  "duzeltme": "Parca Elmina kalesi/kiyi noktasina daraltilmali",
+  "kaynak": "yok (genel bilgi, kaynak okunmadi)",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S3-014",
+  "yer": "Primorye (Vladivostok) - Amur",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "Kaynak okunmadi; genel bilgi. Pekin Antlasmasi (1860) ile Ussuri-Primorye Rusya'ya gecti; Habarovsk-Vladivostok hatti Rus'tu, Amur-Ussuri koridoru Rus egemenligindeydi.",
+  "duzeltme": "Amur-Ussuri koridoruna Rusya yerlesimi/donemi eklenmeli, Qing sahipligi daraltilmali",
+  "kaynak": "yok (genel bilgi, kaynak okunmadi)",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S3-015",
+  "yer": "Kaiser-Wilhelmsland (Yeni Gine)",
+  "sonuc": "GERCEK",
+  "alt": "PARCA-VAR-DENIZASIRI-KORIDOR-ANLAMSIZ",
+  "neden": "Kaynak okunmadi; genel bilgi. Alman Yeni Gine 1884-1914; Avustralya Eylul 1914'te isgal etti. 1914-08-03'te Alman'di. Denizasiri, kara koridoru uygulanmaz.",
+  "duzeltme": "",
+  "kaynak": "yok (genel bilgi, kaynak okunmadi)",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S3-016",
+  "yer": "Urallar (Yekaterinburg)",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "DELIK-ATLAS-EKSIGI",
+  "neden": "Kaynak okunmadi; genel bilgi. 1723'te Ural bolgesi Rusya'ydi (Yekaterinburg 1723'te kuruldu). Delik atlas eksigidir.",
+  "duzeltme": "Ural bolgesine Rusya yerlesimi/donemi eklenmeli",
+  "kaynak": "yok (genel bilgi, kaynak okunmadi)",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S3-017",
+  "yer": "Shanxi (Linfen/Yan Xishan)",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "DELIK-ATLAS-EKSIGI",
+  "neden": "Kaynak okunmadi; genel bilgi. 1933'te Shanxi Yan Xishan'in yonetimindeydi, Cin Cumhuriyeti'ne nominal bagliydi; sahipsiz degil, delik atlas eksigi.",
+  "duzeltme": "Shanxi'ye CC boyasi verilmeli (valilik beyaniyla)",
+  "kaynak": "yok (genel bilgi, kaynak okunmadi)",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S3-018",
+  "yer": "Zagros (Kirmansah/Hanekin)",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "Kaynak okunmadi; genel bilgi. 500'de Medya-Kirmansah ve Mezopotamya Sasani'ydi; Iran platosu ile Irak arasi kesintisiz Sasani topragiydi.",
+  "duzeltme": "Kirmansah-Hemedan koridoruna Sasani yerlesimleri eklenmeli",
+  "kaynak": "yok (genel bilgi, kaynak okunmadi)",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S3-019",
+  "yer": "Kuzeydogu Ispanya (Lleida/Pirene)",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "DELIK-ATLAS-EKSIGI",
+  "neden": "Kaynak okunmadi; genel bilgi. 401'de Hispania Tarraconensis Bati Roma eyaletiydi; delik atlas eksigi.",
+  "duzeltme": "Tarraconensis yerlesimleri eklenmeli",
+  "kaynak": "yok (genel bilgi, kaynak okunmadi)",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S3-020",
+  "yer": "Yunnan (Dali)",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KISMEN",
+  "neden": "Kaynak okunmadi; genel bilgi. Ming Yunnan seferi 1381-82; Dali 1382 basinda dustu, bolge Ming'e gecti ancak koridor Kuzey Yuan/yerel elinde olabilir. Gun tutarli.",
+  "duzeltme": "1382-01 araligi icin koridor (Kunming/Qujing) Ming'e verilmeli",
+  "kaynak": "yok (genel bilgi, kaynak okunmadi)",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S3-021",
+  "yer": "Kilikya (Adana/Tarsus) - Konya",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "Kaynak okunmadi; genel bilgi. 1067'de Kilikya ve Kapadokya temalari Bizans'taydi; Selcuklu akinlari (Kayseri 1067) yagmaydi, kalici hakimiyet degildi.",
+  "duzeltme": "Toros-Kapadokya koridoruna Bizans yerlesimleri eklenmeli",
+  "kaynak": "yok (genel bilgi, kaynak okunmadi)",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S3-022",
+  "yer": "Zagros (Hemedan-Kirmansah)",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "DELIK-ATLAS-EKSIGI",
+  "neden": "Kaynak okunmadi; genel bilgi. 1404'te Timur Imparatorlugu Iran ve Irak'a hakimdi; delik atlas eksigi.",
+  "duzeltme": "Cibal bolgesine Timurlu yerlesimi/donemi eklenmeli",
+  "kaynak": "yok (genel bilgi, kaynak okunmadi)",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S3-023",
+  "yer": "Karelya (Onega golu)",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "DELIK-ATLAS-EKSIGI",
+  "neden": "Kaynak okunmadi; genel bilgi. 1991'de Karelya OSSC Rusya SFSC icindeydi; delik atlas eksigi.",
+  "duzeltme": "Karelya yerlesimleri eklenmeli",
+  "kaynak": "yok (genel bilgi, kaynak okunmadi)",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S3-024",
+  "yer": "Guney Madagaskar (Fort-Dauphin)",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "PARCA-YOK",
+  "neden": "Kaynak okunmadi; genel bilgi. Fransa Fort-Dauphin'i 1674'te terk etti; 1762'de Madagaskar'da kalici yerlesimi yoktu (Sainte-Marie adasi haric). Dusuk guven.",
+  "duzeltme": "Madagaskar parcasi kaldirilmali",
+  "kaynak": "yok (genel bilgi, kaynak okunmadi)",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S3-025",
+  "yer": "Dobruca/Varna",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "PARCA-YOK",
+  "neden": "Kaynak okunmadi; genel bilgi. 1201'de Varna'yi Bulgar Kaloyan aldi; 1206'da Bizans Istanbul'dan Latinlerce cikarilmisti, Bulgaristan kiyisi Bizans'ta degil.",
+  "duzeltme": "1206'da Karadeniz kiyi parcasi kaldirilmali",
+  "kaynak": "yok (genel bilgi, kaynak okunmadi)",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S3-026",
+  "yer": "Massawa (Eritre) - Sevakin",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "Kaynak okunmadi; genel bilgi. 1863'te Massawa ve Sevakin Osmanli (Habes eyaleti) idi, 1865'te Misir'a devredildi; aradaki kiyi nominal Osmanli'ydi.",
+  "duzeltme": "Massawa-Sevakin kiyi koridoru Osmanli'ya yazilmali",
+  "kaynak": "yok (genel bilgi, kaynak okunmadi)",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S3-027",
+  "yer": "Bodensee (Konstanz)",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "Kaynak okunmadi; genel bilgi. 1051'de Konstanz Swabia dukaliginda, Alman Kralligi'ndaydi; 48 km bitisik govde.",
+  "duzeltme": "Swabia yerlesimleri eklenmeli",
+  "kaynak": "yok (genel bilgi, kaynak okunmadi)",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S3-028",
+  "yer": "Mora (Korint/Argolis)",
+  "sonuc": "GERCEK",
+  "alt": "PARCA-VAR-DENIZASIRI-KORIDOR-ANLAMSIZ",
+  "neden": "Kaynak okunmadi; genel bilgi. Mora Karlofca (1699) ile Venedik'e gecti; Osmanli fethi Temmuz-Eylul 1715. 1715-07-01'de hala Venedik. Kara koridoru deniz.",
+  "duzeltme": "",
+  "kaynak": "yok (genel bilgi, kaynak okunmadi)",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S3-029",
+  "yer": "Fernando Po (Bioko)",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KISMEN",
+  "neden": "Kaynak okunmadi; genel bilgi. Portekiz 1472'den beri iddialiydi, fiili yonetimi yok; 1778 El Pardo Antlasmasi ile Ispanya'ya devretti. Deniz.",
+  "duzeltme": "Parca egemenlik iddiasi olarak beyan edilmeli",
+  "kaynak": "yok (genel bilgi, kaynak okunmadi)",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S3-030",
+  "yer": "Dalmacya (Split) - Nis",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+  "neden": "Kaynak okunmadi; genel bilgi. Manuel I Komnenos 1165-1180 Dalmacya ve Bosna'ya hakimdi; aradaki Raska/Bosna vasal idi, tam dogrudan idare degil.",
+  "duzeltme": "Raska-Bosna koridoru vasal beyani ile Bizans'a yazilmali",
+  "kaynak": "yok (genel bilgi, kaynak okunmadi)",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S3-031",
+  "yer": "Fao/Kuveyt",
+  "sonuc": "GERCEK",
+  "alt": "PARCA-VAR-DENIZASIRI-KORIDOR-ANLAMSIZ",
+  "neden": "Kaynak okunmadi; genel bilgi. Britanya 6 Kasim 1914'te Fao'yu cikarmayla aldi; Kuveyt 1899'dan beri koruma altindaydi. Deniz.",
+  "duzeltme": "",
+  "kaynak": "yok (genel bilgi, kaynak okunmadi)",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S3-032",
+  "yer": "Rus Amerikasi (Alaska)",
+  "sonuc": "GERCEK",
+  "alt": "PARCA-VAR-DENIZASIRI-KORIDOR-ANLAMSIZ",
+  "neden": "Kaynak okunmadi; genel bilgi. Rus Amerikasi 1867'de ABD'ye satilana dek Rus'tu; denizasiri.",
+  "duzeltme": "",
+  "kaynak": "yok (genel bilgi, kaynak okunmadi)",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S3-033",
+  "yer": "Trucial States (Abu Dabi)",
+  "sonuc": "GERCEK",
+  "alt": "PARCA-VAR-DENIZASIRI-KORIDOR-ANLAMSIZ",
+  "neden": "Kaynak okunmadi; genel bilgi. Genel Baris Antlasmasi 1820 ve Britanya korumasi; 1919'da korumadaydi (himaye, dogrudan idare degil).",
+  "duzeltme": "",
+  "kaynak": "yok (genel bilgi, kaynak okunmadi)",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S3-034",
+  "yer": "Curacao",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KISMEN",
+  "neden": "Kaynak okunmadi; genel bilgi. Curacao 1807-1816 Ingiliz isgalindeydi; Hollanda'ya iade 1816. 1815-06-09'da fiilen Hollanda degildi.",
+  "duzeltme": "Curacao 1816'ya kadar Britanya isgali olarak isaretlenmeli",
+  "kaynak": "yok (genel bilgi, kaynak okunmadi)",
+  "durum": "denenmedi"
+ }
+]

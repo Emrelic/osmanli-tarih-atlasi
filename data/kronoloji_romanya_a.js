@@ -1,0 +1,82 @@
+// -*- coding: utf-8 -*-
+// KRONOLOJI_ROMANYA_A — Eflak · Boğdan · Erdel · Romanya (çukur doldurma, yalnız günlü ve kaynağı okunmuş maddeler)
+// Parça romanya_a, 9 Aralık 2026. OKUNAN: Encyclopaedia Britannica 11. basım, "Rumania" maddesi
+// (en.wikisource.org/wiki/1911_Encyclopædia_Britannica/Rumania, A. J. Evans, H. Trotter, M. Gaster; ham metin
+// action=render ile çekilip tarandı). EB1911'in Rumen tarihindeki günleri Batı (Gregoryen) takvimiyle verdiği
+// varsayımı: 1866-05-22 (Carol'ün Bükreş'e girişi) Rumen kaynaklarındaki 10 Mayıs Jülyen'e uyar.
+// Rumen kaynaklarında Jülyen günü varsa +12 gün (19. yy) çevrilir ve ic_not'ta iki gün yazılır.
+// Atlasta zaten olanlar yazılmadı (Eflak 1594-11-13, Călugăreni, Gorosló, Vaslui, Prut, Küçük Kaynarca,
+// Bükreş 1812, 1859 birleşme, 1877-05-21, 1881-03-26, 1918-12-01, 1940 Viyana).
+// OKUNAMADI / YETERSİZ: TDV vlad-tepes, mihail-voyvoda, eflak (arama sonucu parçası/yalnız yıl; gün yok);
+// TDV bogdan yalnız 1711-07-11 ve 5 Şubat 1859 verdi. EB1911 Walachia/Moldavia/Bucharest/Transylvania/
+// Bessarabia/Dobrudja/Jassy/Bukovina maddelerinde tam gün bulunmadı (Rumania maddesi hariç).
+// ÇUKURLAR (dolmadı, gün kaynağı okunamadı): Posada 1330 (TDV yalnız yıl), Vlad Tepeş 1462, Rahova 1474,
+// Tudor Vladimirescu 1821, Organik Nizamname 1831, 1848 Eflak, 1940-09 Antonescu, 1989 ayrıntıları.
+window.KRONOLOJI_ROMANYA_A = [
+{ t:"1601-08-19", b:"Cesur Mihai, General Basta'nın tertibiyle öldürüldü", tur:"hukumdar", onem:4, dunya:3, kapsam:"ic",
+  etiket:["siyaset","eflak","erdel"],
+  yer_id:"Bükreş",
+  d:"Eflak, Boğdan ve Erdel'i kısa süre tek elde birleştiren Cesur Mihai, Gorosló zaferinden sonra imparatorluk komutanı Basta ile başkomutanlık yüzünden bozuştu ve Basta'nın ayarladığı suikastla öldürüldü. Ölümüyle Eflak'ta Șerban tahta çıkarıldı ve Erdel'de Báthory yeniden yönetime döndü.",
+  kaynak:"EB1911 'Rumania' (en.wikisource.org/wiki/1911_Encyclopædia_Britannica/Rumania), Walachia bölümü: \"Basta ... procured his murder on the 19th of August 1601.\"",
+  ic_not:"Tek kaynak (EB1911, Gregoryen gün). Rumen kaynaklarının 9 Ağustos 1601 (Jülyen) verdiği bilinir, bu turda okunmadı; +10 gün (17. yy) çevirisi 19 Ağustos'a denk gelir. Atlasta Gorosló 1601-08-03 ile tutarlı." },
+{ t:"1714-04-04", b:"Brâncoveanu Bükreş'te mazul ilan edildi", tur:"hukumdar", onem:3, dunya:2, kapsam:"ic",
+  etiket:["siyaset","eflak","osmanli"],
+  yer_id:"Bükreş",
+  d:"Babıâli'nin gönderdiği elçi Bükreş'te Constantin Brâncoveanu'nun azledildiğini (mazil) ilan etti. Voyvoda İstanbul'a götürüldü ve dört oğluyla birlikte idam edildi; Eflak'ın yerli voyvodalar çağı kapanma yoluna girdi.",
+  kaynak:"EB1911 'Rumania' (en.wikisource.org/wiki/1911_Encyclopædia_Britannica/Rumania): \"An envoy arrived at Bucharest on the 4th of April 1714, and proclaimed Brancovan mazil, i.e. deposed.\"",
+  ic_not:"Tek kaynak. Aynı voyvodanın idamı atlasta YYYY-01-01 olarak durur; idam günü bu turda okunmadı. Gün Gregoryen varsayıldı (Rumen Jülyen karşılığı bu turda okunmadı)." },
+{ t:"1711-07-11", b:"Prut kıyısında Rus ordusu Osmanlı kuvvetlerince çevrildi (Stănileşti)", tur:"savas", onem:4, dunya:3, kapsam:"dis",
+  etiket:["askeri","bogdan","osmanli"],
+  yer_id:"Yaş",
+  d:"Büyük Petro'nun Boğdan seferi sırasında Rus kuvvetleri Stănileşti köyü yakınında Baltacı Mehmed Paşa komutasındaki Osmanlı ordusunca çevrilmişti. Bu kuşatma Prut Antlaşması'na götürdü ve Boğdan'da Fenerli beyler dönemini başlattı.",
+  kaynak:"TDV İslâm Ansiklopedisi, 'Boğdan' (islamansiklopedisi.org.tr/bogdan): \"Stanileşti köyü civarında Sadrazam Baltacı Mehmed Paşa kumandasındaki Osmanlı kuvvetleriyle çevrilmişti (11 Temmuz 1711)\"",
+  ic_not:"Atlasta Prut 1711-07-19 (olaylar.js) ve 1711-07-21 (kronoloji_cok_romanya) kayıtlıdır; bu madde çevrilmenin başlangıç günüdür (11 Temmuz). Tek kaynak okundu (TDV). Gün tarihinin Jülyen/Gregoryen olduğu TDV'de belirtilmiyor; TDV günü olduğu gibi alındı." },
+{ t:"1866-05-22", b:"Prens Karl (Carol) Bükreş'e girdi ve Rumen prensi olarak yemin etti", tur:"hukumdar", onem:4, dunya:3, kapsam:"ic",
+  etiket:["siyaset","romanya","hanedan"],
+  yer_id:"Bükreş",
+  d:"Hohenzollern-Sigmaringen hanedanından Karl, sahte pasaportla Tuna'dan inerek 20 Mayıs'ta Turnu Severin'e çıktı ve 22 Mayıs'ta Bükreş'te geçici hükümetin huzurunda yasalara ve ülkenin bütünlüğüne bağlılık yemini etti. Cuza'nın zorla çekilmesinin ardından yabancı hanedanlı prensliği başlattı.",
+  kaynak:"EB1911 'Rumania': \"On the 20th of May he landed at Turnu Severin ... He reached Bucharest on the 22nd, and on the same day ... took the oaths\"",
+  ic_not:"Tek kaynak (EB1911, Gregoryen). Rumen kaynakları 10 Mayıs Jülyen verir (+12 = 22 Mayıs); Jülyen kaynak bu turda okunmadı." },
+{ t:"1866-07-11", b:"Rumen meclisi ilk anayasayı oybirliğiyle kabul etti", tur:"idari", onem:4, dunya:3, kapsam:"ic",
+  etiket:["siyaset","romanya","anayasa"],
+  yer_id:"Bükreş",
+  d:"Yeni prensin ilk hükümeti sırasında meclis iki meclisli yasama yapısını öngören anayasayı oybirliğiyle kabul etti. VII. madde yalnız Hristiyanların vatandaş olabileceğini öngördü; bu hüküm 1879'da Berlin baskısıyla kaldırıldı.",
+  kaynak:"EB1911 'Rumania': \"A new constitution was unanimously passed by the chamber on the 11th of July.\"",
+  ic_not:"Tek kaynak. Bu gün meclisin kabul günüdür; Rumen kaynakları yürürlük/ilan gününü Jülyen takvimle 1 Temmuz (= 13 Temmuz Gregoryen) verir, okunmadı; ikisi karıştırılmamalı." },
+{ t:"1877-04-16", b:"Rusya ile Romanya arasında Rus ordusunun geçişini düzenleyen gizli sözleşme imzalandı", tur:"antlasma", onem:4, dunya:3, kapsam:"dis",
+  etiket:["diplomasi","romanya","rusya"],
+  yer_id:"Bükreş",
+  d:"Romanya Rus ordularına ülkesinden serbest geçiş hakkı tanıdı; çar buna karşılık Romanya'nın siyasi haklarını ve toprak bütünlüğünü koruma sözü verdi. Sözleşme Rusya'nın 23 Nisan'daki savaş ilanından önce imzalandı.",
+  kaynak:"EB1911 'Rumania': \"A secret convention was signed between Russia and Rumania on the 16th of April, by which Rumania allowed free passage to the Russian armies\"",
+  ic_not:"Tek kaynak. Rumen kaynaklarındaki Jülyen karşılığı (4 Nisan) bu turda okunmadı; EB günü Gregoryen alındı." },
+{ t:"1877-04-26", b:"Rumen meclisi Rusya sözleşmesini onayladı; Osmanlı diplomatik ilişkiyi kesti", tur:"antlasma", onem:3, dunya:2, kapsam:"dis",
+  etiket:["diplomasi","romanya","osmanli"],
+  yer_id:"Bükreş",
+  d:"Toplanan Rumen meclisleri Rusya ile yapılan sözleşmeyi onayladı. Bunun üzerine Osmanlı hükümeti Romanya ile diplomatik ilişkilerini kesti; Romanya bağımsızlık ilanına giden yola girdi.",
+  kaynak:"EB1911 'Rumania': \"The Rumanian chambers were assembled on the 26th of April, and the convention with Russia was sanctioned. The Ottoman government immediately broke off diplomatic relations with Rumania\"",
+  ic_not:"Tek kaynak. 'Hemen' ibaresi nedeniyle Osmanlı'nın ilişki kesme günü 26 Nisan'a yakın alındı, ayrı gün verilmedi." },
+{ t:"1879-10-18", b:"Rumen meclisi Anayasa VII. maddesini kaldırdı (Yahudilere vatandaşlık yolu)", tur:"idari", onem:3, dunya:2, kapsam:"ic",
+  etiket:["siyaset","romanya","berlin"],
+  yer_id:"Bükreş",
+  d:"Berlin Antlaşması'nın 44. maddesi Rumen vatandaşlığının din ayrımı gözetmemesini istemişti. Haziranda toplanan kurucu meclis yaz boyunca tartıştı ve 18 Ekim'de 'yalnız Hristiyanlar vatandaş olabilir' hükmünü kaldırdı; Yahudilerin vatandaşlığı ise tek tek ve meclis kararıyla verilecekti.",
+  kaynak:"EB1911 'Rumania': \"This body met on the 3rd of June ... At last, however, on the 18th of October, Article vii. was repealed\"; aynı bölümde sırada 'Italy ... December 1879' ve 20 Şubat 1880 tanıma anlatılır.",
+  ic_not:"YIL ÇIKARIMI: EB1911 bu cümlede yıl yazmaz; anlatı sırası (Berlin 1878 → kurucu meclis → İtalya'nın tanıması Aralık 1879) ve 'Yahudiler 1880-84 arası 385 kişi' cümlesi 1879'u gösterir. Yıl çıkarımdır, doğrudan okunmuş değildir; ikinci bağımsız kaynak teyidi yok." },
+{ t:"1878-11-26", b:"Rumen birlikleri Dobruca'yı işgal etti", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis",
+  etiket:["toprak","romanya","berlin"],
+  yer_id:"Köstence",
+  d:"Berlin Antlaşması'yla Besarabya'nın güney kısmı Rusya'ya geri verilirken Romanya'ya Dobruca verildi. Rumen birlikleri Dobruca'yı 26 Kasım 1878'de işgal etti.",
+  kaynak:"EB1911 'Rumania': \"the Dobrudja was occupied by Rumanian troops on the 26th of November 1878\"",
+  ic_not:"Tek kaynak, yıl ve gün açıkça okundu. Atlasta 1878-07-13 Berlin kaydı vardır; fiili işgal günü ayrıdır." },
+{ t:"1880-02-20", b:"İngiltere, Fransa ve Almanya Rumen bağımsızlığını resmen tanıdı", tur:"antlasma", onem:3, dunya:3, kapsam:"dis",
+  etiket:["diplomasi","romanya","bagimsizlik"],
+  yer_id:"Bükreş",
+  d:"İtalya'nın Aralık 1879'daki tanımasının ardından Bismarck'ın demiryolu satın alma şartının yerine getirilmesiyle üç büyük devlet Romanya'nın bağımsızlığını resmen tanıdı.",
+  kaynak:"EB1911 'Rumania': \"Great Britain, France and Germany formally recognized the independence of the country on the 20th of February 1880.\"",
+  ic_not:"Tek kaynak, yıl ve gün okundu." },
+{ t:"1881-05-22", b:"I. Carol Bükreş'te Romanya kralı olarak taç giydi", tur:"hukumdar", onem:4, dunya:3, kapsam:"ic",
+  etiket:["siyaset","romanya","kralik"],
+  yer_id:"Bükreş",
+  d:"Krallığın ilanından sonra taç giyme töreni Bükreş'te yapıldı. Kraliyet tacı Plevne'de ele geçirilen Osmanlı toplarının çeliğinden yapılmıştı.",
+  kaynak:"EB1911 'Rumania': \"the coronation took place at Bucharest on the 22nd of May 1881. The royal crown was constructed of steel made from Turkish cannon captured at Plevna.\"",
+  ic_not:"Tek kaynak. Atlasta krallığın ilanı 1881-03-26 olarak vardır; bu madde taç giyme günüdür (ilan günüyle karıştırılmamalı). Gregoryen/Jülyen ayrımı EB'de belirtilmiyor; Rumen 10 Mayıs Jülyen karşılığı okunmadı." }
+];

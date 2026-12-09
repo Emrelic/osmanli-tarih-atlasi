@@ -1,0 +1,342 @@
+[
+ {
+  "no": "S7-001",
+  "yer": "Madagaskar (Fransız sömürgesi)",
+  "sonuc": "GERCEK",
+  "alt": "PARCA-VAR-DENIZASIRI",
+  "neden": "GENEL BILGI (kaynak okunmadi). Madagaskar 1896'da Fransa'ya ilhak edildi; 1900 için denizaşırı parça gerçek, kara koridoru anlamsız.",
+  "duzeltme": "",
+  "kaynak": "okunmadi; TDV slug denemesi (Dulkadiroğulları, Çandaroğulları) boş döndü",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S7-002",
+  "yer": "Alaşan/Gobi (İç Moğolistan batısı)",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-KISMEN-KORIDOR-SOYUT",
+  "neden": "GENEL BILGI (kaynak okunmadi). Alaşan Moğolları Qing'e bağlıydı ama Gobi'deki fiilî hâkimiyet gevşekti; Ordos ile arası boş değil, Qing nüfuz alanı.",
+  "duzeltme": "Parça ile ana gövde arası Qing'e bağlı Moğol bayrakları olarak doldurulmalı.",
+  "kaynak": "okunmadi; TDV slug denemesi (Dulkadiroğulları, Çandaroğulları) boş döndü",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S7-003",
+  "yer": "Kuzey Hicaz/Tebük",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-KISMEN",
+  "neden": "GENEL BILGI (kaynak okunmadi). 1840 sonunda Mısır güçleri Hicaz'dan çekildi, Osmanlı yönetimi döndü; Şam-Medine hac yolu (Maan, Tebük) Osmanlı kaleleriyle tutuluyordu, koridor tam sahipsiz değil.",
+  "duzeltme": "Hac yolu boyunca Maan-Tebük şeridi Osmanlı sayılmalı; 1840-41 geçişi gözden geçirilmeli.",
+  "kaynak": "okunmadi; TDV slug denemesi (Dulkadiroğulları, Çandaroğulları) boş döndü",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S7-004",
+  "yer": "Ningguta/Mançurya (Mudanjiang)",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "GENEL BILGI (kaynak okunmadi). Mançurya (Ningguta, Jilin) Qing hanedanının ana yurdu; bölge tümüyle Qing egemenliğindeydi, koridor sahipsiz olamaz.",
+  "duzeltme": "Ning'an-Jilin-Liaodong arası Qing'e boyanmalı (yerleşim eksiği).",
+  "kaynak": "okunmadi; TDV slug denemesi (Dulkadiroğulları, Çandaroğulları) boş döndü",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S7-005",
+  "yer": "Ob orta havzası (Narım/Ketsk)",
+  "sonuc": "GERCEK",
+  "alt": "PARCA-VAR",
+  "neden": "GENEL BILGI (kaynak okunmadi). Rus kaleleri Surgut 1594, Narım ve Ketsk 1596'da kuruldu; Sibir Hanlığı 1598'de yenildi. Koridor Ob hattıyla Rus.",
+  "duzeltme": "Alan büyüklüğü abartılı olabilir (karakol düzeyi).",
+  "kaynak": "okunmadi; TDV slug denemesi (Dulkadiroğulları, Çandaroğulları) boş döndü",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S7-006",
+  "yer": "İç Anadolu (Amasya-Yozgat)",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "GENEL BILGI (kaynak okunmadi). Çelebi Mehmed 1413'te Musa'yı yenip Anadolu'yu birleştirdi; Amasya/Tokat Osmanlı çekirdeğiydi, Ankara üzerinden bağlantı Osmanlı'ydı; yalnız Kastamonu-Çankırı Candar'daydı.",
+  "duzeltme": "Ankara-Çorum-Amasya koridoru Osmanlı'ya bağlanmalı.",
+  "kaynak": "okunmadi; TDV slug denemesi (Dulkadiroğulları, Çandaroğulları) boş döndü",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S7-007",
+  "yer": "Güney Başkurdistan/Orenburg",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-KISMEN",
+  "neden": "GENEL BILGI (kaynak okunmadi). Başkurtlar 1550'lerde Rus himayesini kabul etti (Ufa 1574); Orenburg çevresi Nogay/Başkurt alanıydı, Rus doğrudan yönetimi yok; koridor Başkurt tâbiliğiyle dolu.",
+  "duzeltme": "Parça kuzeybatı Başkurdistan'la sınırlanmalı; güney kısım çıkarılmalı.",
+  "kaynak": "okunmadi; TDV slug denemesi (Dulkadiroğulları, Çandaroğulları) boş döndü",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S7-008",
+  "yer": "Guangdong kuzeydoğu (Üç Vasal Savaşı)",
+  "sonuc": "GERCEK",
+  "alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+  "neden": "GENEL BILGI (kaynak okunmadi). 1676 baharında Guangdong (Shang Kexi) Qing'e bağlıydı, Jiangxi güneyi ve Hunan Wu Sangui'nin isyancı güçlerindeydi (Shang Zhixin Aralık 1676'da isyana katıldı).",
+  "duzeltme": "",
+  "kaynak": "okunmadi; TDV slug denemesi (Dulkadiroğulları, Çandaroğulları) boş döndü",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S7-009",
+  "yer": "Kenya kıyısı (Malindi-Mombasa)",
+  "sonuc": "GERCEK",
+  "alt": "PARCA-VAR-DENIZASIRI",
+  "neden": "GENEL BILGI (kaynak okunmadi). Portekiz Fort Jesus (Mombasa) 1698'e kadar elde tutuldu; 1687 için kıyı hâkimiyeti gerçek; alan abartılı.",
+  "duzeltme": "Alan kıyı şeridine daraltılabilir.",
+  "kaynak": "okunmadi; TDV slug denemesi (Dulkadiroğulları, Çandaroğulları) boş döndü",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S7-010",
+  "yer": "Orange Nehri Egemenliği (Güney Afrika)",
+  "sonuc": "GERCEK",
+  "alt": "PARCA-VAR",
+  "neden": "GENEL BILGI (kaynak okunmadi). Britanya Orange River Sovereignty'yi 1848'de ilhak etti, 1854 Bloemfontein Sözleşmesi'yle bıraktı; 1849 geçerli. Cape Colony ile sınırdaştı.",
+  "duzeltme": "Bitiş 1852 yerine 1854 olmalı (Sand River 1852 yalnız Transvaal'ı tanıdı).",
+  "kaynak": "okunmadi; TDV slug denemesi (Dulkadiroğulları, Çandaroğulları) boş döndü",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S7-011",
+  "yer": "Gran Chaco (Arjantin kuzeyi)",
+  "sonuc": "GERCEK",
+  "alt": "DELIK-GERCEK",
+  "neden": "GENEL BILGI (kaynak okunmadi). Chaco yerlileri (Abipon, Mocoví, Toba) 18. yy'da İspanyol denetimine girmedi; hak iddiası nominal. Atlas deliği tarihe uygun, 'sahipsiz yerli' notuyla beyan edilmeli.",
+  "duzeltme": "",
+  "kaynak": "okunmadi; TDV slug denemesi (Dulkadiroğulları, Çandaroğulları) boş döndü",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S7-012",
+  "yer": "Toskana (Siena çevresi)",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "PARCA-YOK",
+  "neden": "GENEL BILGI (kaynak okunmadi). Napolyon 6 Nisan 1814'te tahttan çekildi, Toskana Fransız elinden Şubat-Nisan 1814'te çıktı; 20 Mayıs 1814'te Fransa İmparatorluğu İtalya'da egemen değildi (Paris Antlaşması 30 Mayıs).",
+  "duzeltme": "Fransa'nın 1814-05-20/24 Toskana parçası kaldırılmalı (en geç Nisan 1814'te bitmeli).",
+  "kaynak": "okunmadi; TDV slug denemesi (Dulkadiroğulları, Çandaroğulları) boş döndü",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S7-013",
+  "yer": "Maraş/Elbistan (Dulkadir)",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "DELIK-ATLAS-EKSIGI",
+  "neden": "GENEL BILGI (kaynak okunmadi). Dulkadiroğulları 1515'ten sonra Osmanlı tâbiliğinde sürdü, 1522'de doğrudan ilhak edildi; 1521 için delik yerine Dulkadir/Osmanlı sahibi atanmalı.",
+  "duzeltme": "Delik Dulkadir (Osmanlı vasalı) olarak boyanmalı.",
+  "kaynak": "okunmadi; TDV slug denemesi (Dulkadiroğulları, Çandaroğulları) boş döndü",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S7-014",
+  "yer": "Kilwa çevresi (Tanzanya kıyısı)",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-KISMEN",
+  "neden": "GENEL BILGI (kaynak okunmadi). Kilwa kalesi 1505'te kuruldu, 1512'de terk edildi; 1602'de doğrudan Portekiz kontrolü yok, haraç/nüfuz.",
+  "duzeltme": "1602 için parça silinmeli ya da 'nüfuz' beyanı eklenmeli.",
+  "kaynak": "okunmadi; TDV slug denemesi (Dulkadiroğulları, Çandaroğulları) boş döndü",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S7-015",
+  "yer": "Çad güneyi (Şari havzası)",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "DELIK-ATLAS-EKSIGI",
+  "neden": "GENEL BILGI (kaynak okunmadi). Çad 1920'de Fransız Ekvator Afrikası'nda sömürge oldu; 1922'de Fort-Archambault çevresi Fransız yönetimindeydi.",
+  "duzeltme": "Delik Fransa'ya boyanmalı.",
+  "kaynak": "okunmadi; TDV slug denemesi (Dulkadiroğulları, Çandaroğulları) boş döndü",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S7-016",
+  "yer": "Belh/Tohâristan",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-KISMEN",
+  "neden": "GENEL BILGI (kaynak okunmadi). Batı Türk Yabgu hanlığı 560-588'den sonra Tohâristan'a hâkimdi; Sâsânî 614'te Merv'e dayanıyordu, Belh çevresi Sâsânî-Türk çekişmeliydi.",
+  "duzeltme": "Parça Merv hattına çekilmeli ya da çekişmeli beyan edilmeli.",
+  "kaynak": "okunmadi; TDV slug denemesi (Dulkadiroğulları, Çandaroğulları) boş döndü",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S7-017",
+  "yer": "Fildişi Kıyısı batısı (Man)",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "PARCA-ERKEN",
+  "neden": "GENEL BILGI (kaynak okunmadi). Fransız Fildişi sömürgesi 1893'te kuruldu ama iç kesim, Man/Touba Samori Touré'nin elindeydi; Samori 1898'de yakalandı.",
+  "duzeltme": "Parça kıyı şeridine daraltılmalı, Man 1898'e dek Samori/Wassoulou'ya ait.",
+  "kaynak": "okunmadi; TDV slug denemesi (Dulkadiroğulları, Çandaroğulları) boş döndü",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S7-018",
+  "yer": "Madrid çevresi (Carpetania)",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "DELIK-ATLAS-EKSIGI",
+  "neden": "GENEL BILGI (kaynak okunmadi). Orta İberya MÖ 2. yy'dan itibaren Romalıydı (Hispania Tarraconensis, Complutum); M.S. 43'te delik olamaz.",
+  "duzeltme": "Delik Roma'ya boyanmalı (yerleşim eksiği: Complutum vb.).",
+  "kaynak": "okunmadi; TDV slug denemesi (Dulkadiroğulları, Çandaroğulları) boş döndü",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S7-019",
+  "yer": "Piemonte/Alpler (Kutsal Roma, 971)",
+  "sonuc": "GERCEK",
+  "alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+  "neden": "GENEL BILGI (kaynak okunmadi). Piemonte İtalya Krallığı üzerinden Otto'ya bağlıydı; Alpler/Savoy-Provence ise bağımsız Burgonya (Arles) Krallığı ve Fraxinetum Sarazenlerindeydi.",
+  "duzeltme": "",
+  "kaynak": "okunmadi; TDV slug denemesi (Dulkadiroğulları, Çandaroğulları) boş döndü",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S7-020",
+  "yer": "Kolombo (Sri Lanka)",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR",
+  "neden": "GENEL BILGI (kaynak okunmadi). Portekiz Kolombo'da 1518'de kale kurdu; ama 12 bin km² karakol için abartılı.",
+  "duzeltme": "Alan Kolombo çevresine küçültülmeli.",
+  "kaynak": "okunmadi; TDV slug denemesi (Dulkadiroğulları, Çandaroğulları) boş döndü",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S7-021",
+  "yer": "Soissons Bölgesi",
+  "sonuc": "GERCEK",
+  "alt": "DELIK-GERCEK",
+  "neden": "GENEL BILGI (kaynak okunmadi). Aegidius ve ardından Syagrius (464-486) Soissons'ta Batı Roma'dan bağımsız Roma devleti sürdürdü; delik gerçek bir ayrı güçtür.",
+  "duzeltme": "Delik 'Soissons Romalı Devleti' olarak adlandırılabilir.",
+  "kaynak": "okunmadi; TDV slug denemesi (Dulkadiroğulları, Çandaroğulları) boş döndü",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S7-022",
+  "yer": "Alentejo/Algarve",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "DELIK-ATLAS-EKSIGI",
+  "neden": "GENEL BILGI (kaynak okunmadi). Güneybatı İberya (Lusitania/Baetica: Pax Iulia, Ossonoba) 356'da Roma elindeydi.",
+  "duzeltme": "Delik Roma'ya boyanmalı.",
+  "kaynak": "okunmadi; TDV slug denemesi (Dulkadiroğulları, Çandaroğulları) boş döndü",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S7-023",
+  "yer": "Ahal vahası (Geok-Tepe)",
+  "sonuc": "GERCEK",
+  "alt": "PARCA-VAR",
+  "neden": "GENEL BILGI (kaynak okunmadi). Skobelev Geok-Tepe'yi 24 Ocak 1881'de aldı; Rus yönetimi Hazar'dan (Krasnovodsk 1869) gelen hattı tuttu.",
+  "duzeltme": "Alan abartılı olabilir.",
+  "kaynak": "okunmadi; TDV slug denemesi (Dulkadiroğulları, Çandaroğulları) boş döndü",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S7-024",
+  "yer": "Pannonia (Balaton)",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "GENEL BILGI (kaynak okunmadi). Pannonia Prima/Valeria ~433'te Hunlara bırakılana dek Batı Roma'ydı; 429'da hem parça hem koridor Romalı.",
+  "duzeltme": "Koridor Pannonia/Noricum Roma'ya boyanmalı.",
+  "kaynak": "okunmadi; TDV slug denemesi (Dulkadiroğulları, Çandaroğulları) boş döndü",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S7-025",
+  "yer": "Zeyla/Berbera (Britanya Somalisi)",
+  "sonuc": "GERCEK",
+  "alt": "PARCA-VAR-DENIZASIRI",
+  "neden": "GENEL BILGI (kaynak okunmadi). 1884'te Mısır çekilince Britanya Zeyla ve Berbera'yı aldı; antlaşmalarla koruma bölgesi kuruldu.",
+  "duzeltme": "",
+  "kaynak": "okunmadi; TDV slug denemesi (Dulkadiroğulları, Çandaroğulları) boş döndü",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S7-026",
+  "yer": "Sipsongpanna (Yunnan güneyi)",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-KISMEN",
+  "neden": "GENEL BILGI (kaynak okunmadi). Yunnan 30 Ekim 1911'de cumhuriyetçi oldu; Sipsongpanna tusi/Qing görevlileriyle yarı özerkti, cumhuriyetin fiilî hâkimiyeti şüpheli.",
+  "duzeltme": "Parça silinmeli ya da Qing/tusi olarak kalmalı.",
+  "kaynak": "okunmadi; TDV slug denemesi (Dulkadiroğulları, Çandaroğulları) boş döndü",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S7-027",
+  "yer": "Nagapattinam (Tamil Nadu)",
+  "sonuc": "GERCEK",
+  "alt": "PARCA-VAR-DENIZASIRI",
+  "neden": "GENEL BILGI (kaynak okunmadi). Portekiz Nagapattinam'da 1550'lerden 1658'e kadar yerleşimliydi; 'OSMANLI' koridor etiketi denizaşırı örneklem artefaktı.",
+  "duzeltme": "",
+  "kaynak": "okunmadi; TDV slug denemesi (Dulkadiroğulları, Çandaroğulları) boş döndü",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S7-028",
+  "yer": "Hürmüz Boğazı iç kesimi (Hürmüzgan)",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "DELIK-ATLAS-EKSIGI",
+  "neden": "GENEL BILGI (kaynak okunmadi). Şah Abbas 1611'de Kirman-Hürmüzgan iç kesimine hâkimdi; Portekiz yalnız Hürmüz adası ve kıyı kalelerindeydi.",
+  "duzeltme": "Delik Safevî'ye boyanmalı.",
+  "kaynak": "okunmadi; TDV slug denemesi (Dulkadiroğulları, Çandaroğulları) boş döndü",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S7-029",
+  "yer": "Mauritius (Île de France)",
+  "sonuc": "GERCEK",
+  "alt": "PARCA-VAR-DENIZASIRI",
+  "neden": "GENEL BILGI (kaynak okunmadi). Fransa adayı 1715'te aldı, 1810'a dek elinde tuttu.",
+  "duzeltme": "",
+  "kaynak": "okunmadi; TDV slug denemesi (Dulkadiroğulları, Çandaroğulları) boş döndü",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S7-030",
+  "yer": "Sliven/Yanbolu",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "PARCA-ERKEN",
+  "neden": "GENEL BILGI (kaynak okunmadi). Osmanlı 1371 Çirmen sonrasında Meriç havzasında ilerledi; Sliven/Karnobat çevresi 1388 civarı Çandarlı Ali Paşa seferleriyle alındı, 1372'de Tırnova Bulgarlarındaydı.",
+  "duzeltme": "Parça 1372'den çıkarılmalı (≈1388'e ertelenmeli).",
+  "kaynak": "okunmadi; TDV slug denemesi (Dulkadiroğulları, Çandaroğulları) boş döndü",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S7-031",
+  "yer": "Bahreyn",
+  "sonuc": "GERCEK",
+  "alt": "PARCA-VAR-DENIZASIRI",
+  "neden": "GENEL BILGI (kaynak okunmadi). Portekiz Bahreyn'i 1521'de Hürmüz vasıtasıyla aldı, Safevî 1602'de geri aldı; 1593 geçerli.",
+  "duzeltme": "",
+  "kaynak": "okunmadi; TDV slug denemesi (Dulkadiroğulları, Çandaroğulları) boş döndü",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S7-032",
+  "yer": "Johannesburg (Witwatersrand)",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "DELIK-ATLAS-EKSIGI",
+  "neden": "GENEL BILGI (kaynak okunmadi). Britanya Johannesburg'u 31 Mayıs 1900'de aldı, Transvaal 1900'de ilhak edildi; Vereeniging (31 Mayıs 1902) öncesi delik Britanya sahipliğinde.",
+  "duzeltme": "Delik Britanya'ya (Transvaal Kolonisi) boyanmalı.",
+  "kaynak": "okunmadi; TDV slug denemesi (Dulkadiroğulları, Çandaroğulları) boş döndü",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S7-033",
+  "yer": "Kuzey Luzon (Filipinler)",
+  "sonuc": "GERCEK",
+  "alt": "PARCA-VAR-DENIZASIRI",
+  "neden": "GENEL BILGI (kaynak okunmadi). Filipinler İspanyol idaresindeydi (1565-1898); kuzey Luzon (Ilocos/Cagayan) 1570'lerden beri.",
+  "duzeltme": "",
+  "kaynak": "okunmadi; TDV slug denemesi (Dulkadiroğulları, Çandaroğulları) boş döndü",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S7-034",
+  "yer": "Uda Körfezi (Okhotsk kıyısı)",
+  "sonuc": "GERCEK",
+  "alt": "PARCA-VAR",
+  "neden": "GENEL BILGI (kaynak okunmadi). Rus Udskoy ostrog 1679'da kuruldu; Okhotsk kıyısı 19. yy'da Rus yönetimindeydi.",
+  "duzeltme": "",
+  "kaynak": "okunmadi; TDV slug denemesi (Dulkadiroğulları, Çandaroğulları) boş döndü",
+  "durum": "denenmedi"
+ }
+]

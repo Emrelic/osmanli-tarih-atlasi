@@ -1,0 +1,342 @@
+[
+ {
+  "no": "S1-001",
+  "yer": "Sincan (Turfan-Tarim) / Gansu",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "Qing 1757-59'da Cungar ve Tarim havzasını aldı; Gansu/Hexi koridoru Qing ana vilayetiydi, 1771'de boşluk yok. [genel bilgi, kaynak okunmadı]",
+  "duzeltme": "Gansu/Ningxia (Pingliang-Lanzhou) hattı Qing'e boyanmalı",
+  "kaynak": "genel bilgi; kaynak okunmadı",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S1-002",
+  "yer": "Senegal-Fransız Sudan (Batı Afrika)",
+  "sonuc": "GERCEK",
+  "alt": "PARCA-VAR-DENIZASIRI-KORIDOR-ANLAMSIZ",
+  "neden": "1891'de Senegal ve Fransız Sudan Fransız sömürgesi; ana gövdeyle bağ denizden, kara koridoru kavramı geçersiz. [genel bilgi, kaynak okunmadı]",
+  "duzeltme": "",
+  "kaynak": "genel bilgi; kaynak okunmadı",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S1-003",
+  "yer": "Heilongjiang kuzeyi (Nonni/Nenjiang)",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "Kirin-Heilongjiang Qing'in Mançurya çekirdeğiydi; 1809'da Songhua-Nonni ovası Qing yönetimindeydi. [genel bilgi, kaynak okunmadı]",
+  "duzeltme": "Harbin-Qiqihar koridoru Qing'e boyanmalı",
+  "kaynak": "genel bilgi; kaynak okunmadı",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S1-004",
+  "yer": "Hudson Körfezi batısı (Rupert's Land)",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+  "neden": "İngiliz Hudson's Bay Company 1670 şartıyla iddialı; fiilî hâkimiyet yalnız kıyı postaları, iç kesim yerli halklarda; ana gövde ile arada Fransız Kanada/Louisiana vardı. [genel bilgi, kaynak okunmadı]",
+  "duzeltme": "Parça kıyı postalarına daraltılmalı veya beyanlı iddia olarak işaretlenmeli",
+  "kaynak": "genel bilgi; kaynak okunmadı",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S1-005",
+  "yer": "Moğolistan güneyi / Gobi",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "DELIK-ATLAS-EKSIGI",
+  "neden": "Dış Moğolistan 1691-1911 Qing yönetimindeydi; 1876'da sahipsiz değil. [genel bilgi, kaynak okunmadı]",
+  "duzeltme": "Bölge Qing'e boyanmalı",
+  "kaynak": "genel bilgi; kaynak okunmadı",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S1-006",
+  "yer": "Amur ortası (Habarovsk çevresi)",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "Qing 1689 Nerçinsk sonrası Heilongjiang jiangjun yönetiminde Amur'u haraç yoluyla kontrol iddiasındaydı; 1653 başlangıcı erken (Ruslar 1650'lerde Amur'daydı). 1755'te Qing hâkimiyeti seyrek ama gerçek. [genel bilgi, kaynak okunmadı]",
+  "duzeltme": "Parça başlangıcı 1689'a çekilmeli; koridor Qing'e eklenmeli",
+  "kaynak": "genel bilgi; kaynak okunmadı",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S1-007",
+  "yer": "Uganda (Edward Gölü çevresi)",
+  "sonuc": "GERCEK",
+  "alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+  "neden": "Uganda Protektorası İngiliz; Alman Doğu Afrikası ve Kongo Serbest Devleti Uganda ile Rodezya/Nyasaland arasını kesiyordu. [genel bilgi, kaynak okunmadı]",
+  "duzeltme": "",
+  "kaynak": "genel bilgi; kaynak okunmadı",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S1-008",
+  "yer": "Orissa (Odisha)",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+  "neden": "1738'de Orissa Bengal subesi içinde nominal Babürlü; arada Bundela, Gond, Marata sahaları özerk; fiilî kontrol zayıf. [genel bilgi, kaynak okunmadı]",
+  "duzeltme": "Parça nominal/bağımlı olarak beyan edilmeli",
+  "kaynak": "genel bilgi; kaynak okunmadı",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S1-009",
+  "yer": "Banda Oriental (Montevideo, Uruguay)",
+  "sonuc": "GERCEK",
+  "alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+  "neden": "25 Mayıs 1810 Mayıs Devrimi'nden sonra Montevideo kralcı kaldı (1814'e dek); Buenos Aires cuntası ve Charrúa toprakları arayı kesiyordu. [genel bilgi, kaynak okunmadı]",
+  "duzeltme": "",
+  "kaynak": "genel bilgi; kaynak okunmadı",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S1-010",
+  "yer": "Amur yukarı (Albazin/Zeya)",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+  "neden": "Rus varlığı yalnız Albazin, Zeya, Nerçinsk kaleleri; Amur ovası sürekli Rus toprağı değil, 1685-89'da Qing aldı. [genel bilgi, kaynak okunmadı]",
+  "duzeltme": "Parça kale çevrelerine daraltılmalı",
+  "kaynak": "genel bilgi; kaynak okunmadı",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S1-011",
+  "yer": "Argun-Amur (Albazin çevresi)",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "1689 Nerçinsk ve 1858 Aygun (28 Mayıs) tarihleri uyuyor; bölge hukuken Qing, fiilen seyrek. Heilongjiang Qing'deydi, koridor atlas eksiği. [genel bilgi, kaynak okunmadı]",
+  "duzeltme": "Hulunbuir-Mohe koridoru Qing'e eklenmeli",
+  "kaynak": "genel bilgi; kaynak okunmadı",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S1-012",
+  "yer": "Frigya/Pisidya (İç Anadolu batısı)",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "DELIK-ATLAS-EKSIGI",
+  "neden": "356'da Asya diyözezi Roma eyaleti (Frigya, Pisidya); sahipsiz değil. [genel bilgi, kaynak okunmadı]",
+  "duzeltme": "Bölge Roma'ya boyanmalı",
+  "kaynak": "genel bilgi; kaynak okunmadı",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S1-013",
+  "yer": "Patagonya (San Julián/Deseado)",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+  "neden": "1780-84 İspanyol Nueva Población (San Julián, Deseado) gerçek ve dönem tutuyor; ama 43.926 km2 yalnız küçük yerleşimler, aralar Tehuelche/Mapuche. [genel bilgi, kaynak okunmadı]",
+  "duzeltme": "Parça yerleşim noktası çevresine daraltılmalı",
+  "kaynak": "genel bilgi; kaynak okunmadı",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S1-014",
+  "yer": "Hebei-Shandong sınırı (Dezhou/Cangzhou)",
+  "sonuc": "KISMEN",
+  "alt": "DELIK-GERCEK",
+  "neden": "25 Nisan 1644'te Pekin Li Zicheng'in Shun'una geçti, Kuzey Çin Shun idaresine girdi; Ming Nanjing'de 19 Mayıs'ta yeniden kuruldu. Bölge Ming'e ait değil. [genel bilgi, kaynak okunmadı]",
+  "duzeltme": "Bölge Shun/Qing sahipliğiyle ele alınmalı",
+  "kaynak": "genel bilgi; kaynak okunmadı",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S1-015",
+  "yer": "Alt Amur-Sihote Alin",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "Alt Amur yerlileri Qing'e haraç ödüyordu (Heilongjiang/Ningguta); nominal hâkimiyet, koridor Qing'in (sahipler: qing 5). [genel bilgi, kaynak okunmadı]",
+  "duzeltme": "Koridor Qing'e boyanmalı",
+  "kaynak": "genel bilgi; kaynak okunmadı",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S1-016",
+  "yer": "Nyasaland (Malavi Gölü kuzeyi)",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "İngiliz Orta Afrika Protektorası 1891'den beri (atlas 1895 geç); Kuzey Rodezya BSAC ile bağlıydı, Mozambik Portekiz'di. Koridor kısmen İngiliz. [genel bilgi, kaynak okunmadı]",
+  "duzeltme": "Başlangıç 1891'e çekilmeli; K. Rodezya eklenmeli",
+  "kaynak": "genel bilgi; kaynak okunmadı",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S1-017",
+  "yer": "Shanxi güneyi (Linfen/Yuncheng)",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "DELIK-ATLAS-EKSIGI",
+  "neden": "Shanxi Ming'in çekirdek eyaletiydi; sahipsiz değil. [genel bilgi, kaynak okunmadı]",
+  "duzeltme": "Bölge Ming'e boyanmalı",
+  "kaynak": "genel bilgi; kaynak okunmadı",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S1-018",
+  "yer": "Paflagonya kıyısı (Cide-Amasra)",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "12. yy başında Paflagonya kıyısı Bizans'taydı (Herakleia Pontike, Amastris, Sinop); Kastamonu içeri kesim Danişmendli/Bizans arasında çekişmeli. Kıyı koridoru Bizans. [genel bilgi, kaynak okunmadı]",
+  "duzeltme": "Kıyı şeridi Bizans'a boyanmalı",
+  "kaynak": "genel bilgi; kaynak okunmadı",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S1-019",
+  "yer": "Rakka/Fırat (Suriye)",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+  "neden": "Ağustos 1266'da Memlûk Suriye'ye hâkim; Fırat boyu İlhanlı sınırında. Rakka çekişmeli şerit; kesin değil. [genel bilgi, kaynak okunmadı]",
+  "duzeltme": "Parça doğrulanmalı (Fırat sınırı)",
+  "kaynak": "genel bilgi; kaynak okunmadı",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S1-020",
+  "yer": "Lübnan (Beyrut)",
+  "sonuc": "GERCEK",
+  "alt": "PARCA-VAR-DENIZASIRI-KORIDOR-ANLAMSIZ",
+  "neden": "Ekim 1918'den Fransız yönetimi (OETA Batı), 1920 Temmuz'da Suriye alındı; ana gövde bağı denizden. [genel bilgi, kaynak okunmadı]",
+  "duzeltme": "",
+  "kaynak": "genel bilgi; kaynak okunmadı",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S1-021",
+  "yer": "Mercia / İngiliz Midlands",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "954'te Mercia 918'den, Beş Burh 942'den beri İngiliz; York 954'te alındı, İngiltere birleşikti. Koridor sahipsiz değil. [genel bilgi, kaynak okunmadı]",
+  "duzeltme": "Danelaw/Beş Burh koridoru İngiltere'ye boyanmalı",
+  "kaynak": "genel bilgi; kaynak okunmadı",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S1-022",
+  "yer": "Üstyurt-Karabogaz (Hazar doğusu)",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "1945'te Orta Asya (Kazak ve Türkmen SSC) bütünüyle Sovyet; arada boşluk yok. [genel bilgi, kaynak okunmadı]",
+  "duzeltme": "Hazar doğusu Sovyet'e boyanmalı",
+  "kaynak": "genel bilgi; kaynak okunmadı",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S1-023",
+  "yer": "Alentejo/Algarve (Portekiz)",
+  "sonuc": "KISMEN",
+  "alt": "DELIK-GERCEK",
+  "neden": "476'da Lusitania'yı Vizigotlar 469'dan beri tutuyordu; hukuken Roma, fiilen Vizigot/Suebi. [genel bilgi, kaynak okunmadı]",
+  "duzeltme": "Sahip Vizigot olarak beyan edilmeli",
+  "kaynak": "genel bilgi; kaynak okunmadı",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S1-024",
+  "yer": "Van Gölü kuzeyi (Ahlat-Erciş)",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "DELIK-ATLAS-EKSIGI",
+  "neden": "Van-Erciş-Ahlat çevresi Karakoyunlu çekirdeğiydi (Kara Yusuf, 1409'da Tebriz'i almıştı). [genel bilgi, kaynak okunmadı]",
+  "duzeltme": "Bölge Karakoyunlu'ya boyanmalı",
+  "kaynak": "genel bilgi; kaynak okunmadı",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S1-025",
+  "yer": "Besançon (Franche-Comté)",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "DELIK-ATLAS-EKSIGI",
+  "neden": "Vesontio, Maxima Sequanorum merkezi; 355'te Roma'ydı. [genel bilgi, kaynak okunmadı]",
+  "duzeltme": "Bölge Roma'ya boyanmalı",
+  "kaynak": "genel bilgi; kaynak okunmadı",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S1-026",
+  "yer": "Oxfordshire (Britannia)",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "DELIK-ATLAS-EKSIGI",
+  "neden": "Roma Britanyası yaklaşık 410'a dek Roma; 395'te Batı Roma idaresinde. [genel bilgi, kaynak okunmadı]",
+  "duzeltme": "Bölge Batı Roma'ya boyanmalı",
+  "kaynak": "genel bilgi; kaynak okunmadı",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S1-027",
+  "yer": "Cotentin/Bessin (Normandiya)",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "Normandiya 1204'te Philippe II tarafından alındı; 1278'de Fransa idaresinde. [genel bilgi, kaynak okunmadı]",
+  "duzeltme": "Normandiya koridoru Fransa'ya boyanmalı",
+  "kaynak": "genel bilgi; kaynak okunmadı",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S1-028",
+  "yer": "Réunion (Bourbon Adası)",
+  "sonuc": "GERCEK",
+  "alt": "PARCA-VAR-DENIZASIRI-KORIDOR-ANLAMSIZ",
+  "neden": "1665'ten beri Fransız yerleşimi, 1757'de Fransız kolonisi; denizaşırı. [genel bilgi, kaynak okunmadı]",
+  "duzeltme": "",
+  "kaynak": "genel bilgi; kaynak okunmadı",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S1-029",
+  "yer": "Arles (Arelat)",
+  "sonuc": "KISMEN",
+  "alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+  "neden": "Arelat hukuken Kutsal Roma (Burgundy krallığı) ama 1098'de fiilen Provence/Toulouse kontları özerk; nominal bağ. [genel bilgi, kaynak okunmadı]",
+  "duzeltme": "Parça nominal olarak beyan edilmeli",
+  "kaynak": "genel bilgi; kaynak okunmadı",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S1-030",
+  "yer": "Ani (Doğu Ermenistan)",
+  "sonuc": "GERCEK",
+  "alt": "PARCA-VAR-KORIDOR-GERCEKTEN-BASKASINDA",
+  "neden": "Ani 1045'te Bizans'a geçti, 1064 Alp Arslan aldı; Kars-Vanand krallığı Bizans çekirdeği ile Ani arasındaydı. [genel bilgi, kaynak okunmadı]",
+  "duzeltme": "",
+  "kaynak": "genel bilgi; kaynak okunmadı",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S1-031",
+  "yer": "Tuscia (Viterbo çevresi)",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "PARCA-VAR-KORIDOR-ATLAS-EKSIGI",
+  "neden": "Latium/Etruria Roma İtalyası'nın merkeziydi; 26 km boşluk atlas eksiği. [genel bilgi, kaynak okunmadı]",
+  "duzeltme": "Koridora yerleşim eklenmeli",
+  "kaynak": "genel bilgi; kaynak okunmadı",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S1-032",
+  "yer": "Guam (Mariana Adaları)",
+  "sonuc": "GERCEK",
+  "alt": "PARCA-VAR-DENIZASIRI-KORIDOR-ANLAMSIZ",
+  "neden": "1668'den 1898'e İspanyol sömürgesi; denizaşırı. [genel bilgi, kaynak okunmadı]",
+  "duzeltme": "",
+  "kaynak": "genel bilgi; kaynak okunmadı",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S1-033",
+  "yer": "Tobol-İrtiş havzası (Batı Sibirya)",
+  "sonuc": "ATLAS-HATASI",
+  "alt": "DELIK-ATLAS-EKSIGI",
+  "neden": "Sibirya Hanlığı'ndan sonra 1598'den Rus; 324 km2 küçük delik Tobolsk uyezdi içinde. [genel bilgi, kaynak okunmadı]",
+  "duzeltme": "Delik Rusya'ya boyanmalı",
+  "kaynak": "genel bilgi; kaynak okunmadı",
+  "durum": "denenmedi"
+ },
+ {
+  "no": "S1-034",
+  "yer": "Seyşeller (Mahé)",
+  "sonuc": "GERCEK",
+  "alt": "PARCA-VAR-DENIZASIRI-KORIDOR-ANLAMSIZ",
+  "neden": "1814 Paris Antlaşması'ndan beri İngiliz; denizaşırı. Dönem sonu 2000 ile Seyşeller (1976 bağımsız) uyumu denetlenmeli. [genel bilgi, kaynak okunmadı]",
+  "duzeltme": "t bağımsızlık 1976'ya göre denetlenmeli",
+  "kaynak": "genel bilgi; kaynak okunmadı",
+  "durum": "denenmedi"
+ }
+]

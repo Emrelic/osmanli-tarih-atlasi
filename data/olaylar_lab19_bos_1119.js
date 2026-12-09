@@ -4,7 +4,7 @@
 // Ad alanı: YALNIZ window.OLAYLAR_LAB19_BOS_1119. index.html'e <script> satırı gerekir.
 // =====================================================================
 window.OLAYLAR_LAB19_BOS_1119 = [
-{ t:"1446-01-01",
+{ kimlik:"m-009631", t:"1446-01-01",
   kesinlik:"yil",
   k:"kurulus",
   tur:"kurulus",
@@ -23,7 +23,7 @@ window.OLAYLAR_LAB19_BOS_1119 = [
   ic_not_d:"LAB19-F2 (19 Kasım 2026): Kaynak hicrî 850'yi «1446-47» ile verir; hicrî 850 iki mîlâdî yıla yayılır, gün yok: yıl temsili 1446-01-01, gün teyitsiz. Tek TDV maddesi; ikinci bağımsız akademik kaynak aranmadı (çift teyit yok).",
   kaynak:"TDV İslâm Ansiklopedisi, «Dir‘iye» (https://islamansiklopedisi.org.tr/diriye; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «Kaynaklara göre Dir‘iye ilk defa 850 (1446-47) yılında, civardaki Asîbe ve Müleyyebid’in Hacer el-Yemâme b. Dir‘ tarafından akrabası Mâni‘ b. Rebîa’ya veril…» · dil: Türkçe · hassasiyet: YIL" },
 
-{ t:"1726-01-01",
+{ kimlik:"m-013389", t:"1726-01-01",
   kesinlik:"yil",
   k:"siyaset",
   tur:"siyaset",
@@ -42,7 +42,7 @@ window.OLAYLAR_LAB19_BOS_1119 = [
   ic_not_d:"LAB19-F2 (19 Kasım 2026): TDV iç çelişkisi BEYANLI: «Dir‘iye» maddesi 1726; «Riyad» maddesi «Dir‘iye Emirliği 1136 (1724) (veya 1139/1727) yılında Suûdîler’in eline geçti» der. Dir'iye maddesi yerin kendi maddesi olduğundan 1726 esas alındı; 1724-1727 aralığı açıktır. Gün yok.",
   kaynak:"TDV İslâm Ansiklopedisi, «Dir‘iye» (https://islamansiklopedisi.org.tr/diriye; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «1726’da … Muhammed b. Suûd, Dir‘iye ve çevresinde bağımsız bir emîr olarak hükmetmeye başladı.» ‖ TDV İslâm Ansiklopedisi, «Riyad» (https://islamansiklopedisi.org.tr/riyad; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «Dir‘iye Emirliği 1136 (1724) (veya 1139/1727) yılında Suûdîler’in eline geçti.» · dil: Türkçe · hassasiyet: YIL" },
 
-{ t:"1744-01-01",
+{ kimlik:"m-013590", t:"1744-01-01",
   kesinlik:"yil",
   k:"siyaset",
   tur:"siyaset",
@@ -61,7 +61,7 @@ window.OLAYLAR_LAB19_BOS_1119 = [
   ic_not_d:"LAB19-F2 (19 Kasım 2026): TDV içinde yıl farkı BEYANLI: «Dir‘iye» maddesi 1744; «Muhammed b. Suûd» maddesinin alt başlığı Suûdî hânedanının kurucusu için «(1745-1765)» yazar. 1744 yerin kendi maddesinden alındı; gün yok.",
   kaynak:"TDV İslâm Ansiklopedisi, «Dir‘iye» (https://islamansiklopedisi.org.tr/diriye; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «1744’te Uyeyne’de … Şeyh Muhammed b. Abdülvehhâb şehirden çıkarılması üzerine Dir‘iye’ye Muhammed b. Suûd’un yanına geldi.» · dil: Türkçe · hassasiyet: YIL" },
 
-{ t:"1765-09-16",
+{ kimlik:"m-013774", t:"1765-09-16",
   kesinlik:"gun",
   k:"hukumdar",
   tur:"hukumdar",
@@ -80,7 +80,7 @@ window.OLAYLAR_LAB19_BOS_1119 = [
   ic_not_d:"LAB19-F2 (19 Kasım 2026): Mîlâdî karşılık maddenin kendi çevrimidir; ayrı takvim hesabı yapılmadı. Tek TDV maddesi, ikinci bağımsız kaynak aranmadı.",
   kaynak:"TDV İslâm Ansiklopedisi, «Muhammed b. Suûd» (https://islamansiklopedisi.org.tr/muhammed-b-suud; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «Muhammed b. Suûd 30 Rebîülevvel 1179’da (16 Eylül 1765) Dir‘iye’de öldü ve orada defnedildi.» · dil: Türkçe · hassasiyet: GÜN" },
 
-{ t:"1688-01-01",
+{ kimlik:"m-012914", t:"1688-01-01",
   kesinlik:"yil",
   k:"siyaset",
   tur:"siyaset",
@@ -98,7 +98,7 @@ window.OLAYLAR_LAB19_BOS_1119 = [
   ic_not_d:"LAB19-F2 (19 Kasım 2026): «1099’dan (1688) itibaren» ifadesi yönetim dönemini başlatır; hicrî 1099 iki mîlâdî yıla yayılır, gün yok: 1688-01-01 yıl temsilidir. Tek TDV maddesi.",
   kaynak:"TDV İslâm Ansiklopedisi, «Riyad» (https://islamansiklopedisi.org.tr/riyad; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «Riyad ise 1099’dan (1688) itibaren Benî Hanîfe’den Ebû Zer‘a ailesinin yönetimindeydi.» · dil: Türkçe · hassasiyet: YIL" },
 
-{ t:"1746-01-01",
+{ kimlik:"m-013602", t:"1746-01-01",
   kesinlik:"yil",
   k:"savas",
   tur:"savas",
@@ -117,7 +117,7 @@ window.OLAYLAR_LAB19_BOS_1119 = [
   ic_not_d:"LAB19-F2 (19 Kasım 2026): TDV mücadeleyi «1746-1773 yılları arasında» verir; madde aralığın başı olan 1746'ya konuldu, Riyad'ın Suûdîler'e geçişinin kesin yılı kaynakta yok (en geç 1773). Gün yok.",
   kaynak:"TDV İslâm Ansiklopedisi, «Riyad» (https://islamansiklopedisi.org.tr/riyad; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «O sırada Riyad emîri olan Dehhâm b. Devvâs ile Suûd ailesine bağlı kuvvetlerin 1746-1773 yılları arasında otuz beş defa karşı karşıya geldikleri mücadelenin sonunda Riyad Suûdîler’in eline geçti.» · dil: Türkçe · hassasiyet: YIL (aralık başı)" },
 
-{ t:"1470-01-01",
+{ kimlik:"m-009943", t:"1470-01-01",
   kesinlik:"yil",
   k:"kurulus",
   tur:"kurulus",
@@ -135,7 +135,7 @@ window.OLAYLAR_LAB19_BOS_1119 = [
   ic_not_d:"LAB19-F2 (19 Kasım 2026): BEYANLI YAKLAŞIKLIK: kaynak kesin yıl vermez, «tahmin edilmektedir» der; 1470 bir tahmin merkezidir. Tek TDV maddesi.",
   kaynak:"TDV İslâm Ansiklopedisi, «Bingazi» (https://islamansiklopedisi.org.tr/bingazi; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «Şehrin tekrar bir yerleşim merkezi olarak ortaya çıkmasının 1470 yıllarına rastladığı tahmin edilmektedir.» · dil: Türkçe · hassasiyet: YIL (tahmin)" },
 
-{ t:"1551-01-01",
+{ kimlik:"m-011194", t:"1551-01-01",
   kesinlik:"yil",
   k:"fetih",
   tur:"fetih",
@@ -153,7 +153,7 @@ window.OLAYLAR_LAB19_BOS_1119 = [
   ic_not_d:"LAB19-F2 (19 Kasım 2026): Bingazi'nin kendisi bu aşamada değil, 1578'de kesin olarak katıldı (ayrı madde). Gün TDV Bingazi maddesinde yok. Tek TDV maddesi.",
   kaynak:"TDV İslâm Ansiklopedisi, «Bingazi» (https://islamansiklopedisi.org.tr/bingazi; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «1551 Trablusgarp seferi sırasında Berka bölgesinin Osmanlı hâkimiyetine girmesinden sonra Bingazi de kesin olarak Osmanlı yönetimine katıldı (1578).» · dil: Türkçe · hassasiyet: YIL" },
 
-{ t:"1578-01-01",
+{ kimlik:"m-011641", t:"1578-01-01",
   kesinlik:"yil",
   k:"fetih",
   tur:"fetih",

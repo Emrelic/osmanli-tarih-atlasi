@@ -25,7 +25,7 @@
 // YENİDEN YAZMASIN — `olaylar_ek8.js`de zaten var.
 // ---------------------------------------------------------------------------
 window.OLAYLAR_EK22 = [
-  { bolge:4,
+  { kimlik:"m-014230", bolge:4,
     t: "1794-01-01",
     b: "Zend hânedanının sonu — İran'da Kaçar hâkimiyeti", yer_kon:[30.28,57.08],
     k: "siyaset",
@@ -40,7 +40,7 @@ window.OLAYLAR_EK22 = [
     kaynak: "zendler",
     duygu: ["😔", "⚔️"]
   },
-  {
+  { "kimlik":"m-017741",
     "bolge": 3,
     "t": "1923-07-24",
     "b": "Lozan–Sevr farkları: dayatılan barıştan eşit barışa",

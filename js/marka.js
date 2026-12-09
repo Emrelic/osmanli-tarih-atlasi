@@ -16,6 +16,23 @@
       kronoatlas.com.tr) bağlanınca DEĞİŞECEK — index.html'de "ALAN-ADI" notu. */
 (function () {
   "use strict";
+  // ⓪ DEPOLAMA ENGELLİYSE (site verisi kapalı) `localStorage`a dokunmak SecurityError atar; app.js'te
+  // korumasız okumalar açılışı yarıda kesiyordu (kronoloji ve zaman denetimleri hiç kurulmuyordu).
+  // Erişilemiyorsa sayfa boyunca yaşayan bellek içi bir yedek konur. Bu dosya HER ŞEYDEN ÖNCE yüklenir.
+  ["localStorage", "sessionStorage"].forEach(function (ad) {
+    try { window[ad].getItem("dil"); return; } catch (e) { /* engelli: aşağıda yedek */ }
+    var m = Object.create(null);
+    try {
+      Object.defineProperty(window, ad, { configurable: true, value: {
+        getItem: function (k) { return k in m ? m[k] : null; },
+        setItem: function (k, v) { m[k] = String(v); },
+        removeItem: function (k) { delete m[k]; },
+        clear: function () { m = Object.create(null); },
+        key: function (i) { return Object.keys(m)[i] || null; },
+        get length() { return Object.keys(m).length; }
+      } });
+    } catch (e2) { /* yeniden tanımlanamadı: eski davranış */ }
+  });
   var ARAMA = location.search || "";
   var GELISTIRICI = /[?&](gelistirici=1|tani=)/.test(ARAMA);
   window.GELISTIRICI_KIPI = GELISTIRICI;
@@ -121,8 +138,8 @@
       yapimMetin: "KRONOATLAS befindet sich noch im Aufbau. Wir arbeiten weiter an Karte, Chronologie und Forum; einige Teile können unvollständig oder fehlerhaft sein. Vielen Dank für Ihr Verständnis.",
       tamam: "OK", iletisim: "✉ Kontakt", iletisimIpucu: "Schreiben Sie uns", iletisimSatir: "Kontakt:" }
   };
-  var T = M[dil] || M.tr;
-  window.MARKA = { ad: AD, dil: M[dil] ? dil : "tr", metin: T, tum: M };
+  var T = M[dil] || M.en;
+  window.MARKA = { ad: AD, dil: M[dil] ? dil : "en", metin: T, tum: M };
 
   var baslik = AD + " — " + T.alt;
   try { document.title = baslik; } catch (e) { /* başlık yazılamadı */ }
@@ -144,7 +161,20 @@
   }
 
   // ③ BETA düğmesi + Hakkında penceresi (DOM kurulunca)
+  // Ülke diliyle (kaydedilmeyen otomatik seçim) ya da ?dil=auto ile açılışta bu dosya dili bilemez:
+  // js/ceviri.js sonradan yüklenir. DOM kurulunca onun seçtiği dil esas alınır.
+  function dilEsitle() {
+    var cd = window.Ceviri && window.Ceviri.dil;
+    if (!cd || cd === dil) return;
+    dil = cd; T = M[dil] || M.en;
+    window.MARKA = { ad: AD, dil: M[dil] ? dil : "en", metin: T, tum: M };
+    baslik = AD + " — " + T.alt;
+    window.MARKA_BASLIK = baslik;
+    try { document.title = baslik; } catch (e) { /* başlık yazılamadı */ }
+  }
+
   function kur() {
+    dilEsitle();
     metaYaz();
     var atla = document.getElementById("atla-baglanti");
     if (atla) atla.textContent = T.atla;
@@ -218,7 +248,8 @@
     try { if (sessionStorage.getItem("yapimGoruldu") === "1") return; } catch (e) { /* özel pencere: göster */ }
     var pen = document.createElement("div");
     pen.id = "yapim-pencere";
-    pen.setAttribute("role", "dialog"); pen.setAttribute("aria-modal", "true");
+    pen.className = "serit";   // ince üst şerit (güven paketi, 9 Aralık 2026): harita engellenmez
+    pen.setAttribute("role", "status");
     pen.setAttribute("aria-labelledby", "yapim-baslik");
     var kart = document.createElement("div"); kart.className = "hakkinda-kart";
     var bs = document.createElement("h2"); bs.id = "yapim-baslik"; bs.textContent = T.yapimBaslik;
@@ -228,16 +259,15 @@
     p2.appendChild(ml);
     var tm = document.createElement("button"); tm.type = "button"; tm.textContent = T.tamam;
     kart.appendChild(bs); kart.appendChild(p1); kart.appendChild(p2); kart.appendChild(tm);
-    pen.appendChild(kart); document.body.appendChild(pen);
+    pen.appendChild(kart); document.body.insertBefore(pen, document.body.firstChild);   // gövde dikey flex: şerit akışta üste girer, üst çubuğu aşağı iter
     function kapa() {
       try { sessionStorage.setItem("yapimGoruldu", "1"); } catch (e) { /* özel pencere */ }
       if (pen.parentNode) pen.parentNode.removeChild(pen);
       document.removeEventListener("keydown", tus);
     }
-    function tus(ev) { if (ev.key === "Escape" || ev.key === "Enter") kapa(); }
+    function tus(ev) { if (ev.key === "Escape") kapa(); }   // Enter artık haritadaki işi çalmaz
     tm.addEventListener("click", kapa);
     document.addEventListener("keydown", tus);
-    try { tm.focus(); } catch (e) { /* odak */ }
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", kur);
   else kur();

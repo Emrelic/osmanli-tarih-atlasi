@@ -29,7 +29,8 @@ var PENCERE_YIL = 50;          // kullanıcının sayısı; aritmetiği tutuyor:
 // PİKSEL ORTALAMA BİR MADDE ATLIYOR ve seçim fiilen imkânsız.
 
 function gunYil(g) { return new Date(g * 864e5).getUTCFullYear(); }
-function yilGun(y) { return Math.round(Date.UTC(y, 0, 1) / 864e5); }
+// Date.UTC 0–99 yıllarını 1900'e ekler; setUTCFullYear eklemez.
+function yilGun(y) { var d = new Date(0); d.setUTCFullYear(y, 0, 1); return Math.round(d.getTime() / 864e5); }
 function dilimBasi(y) { return Math.floor(y / DILIM_YIL) * DILIM_YIL; }
 
 // Yoğunluk dizisi. `gi` alanı gün indeksi (app.js'in gunIdx'i ile aynı birim).

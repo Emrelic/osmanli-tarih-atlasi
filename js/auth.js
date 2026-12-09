@@ -270,7 +270,8 @@
     kok = e("div", { sinif: "auth-perde", id: "auth-pencere", hidden: true }, govde);
     kok.addEventListener("mousedown", function (ev) { if (ev.target === kok) kapat(); });
     kok.addEventListener("keydown", function (ev) {
-      if (ev.key === "Escape") { ev.stopPropagation(); kapat(); return; }
+      ev.stopPropagation();   // pencere açıkken tuşlar arkadaki haritanın kısayollarına (ok, boşluk) gitmez
+      if (ev.key === "Escape") { kapat(); return; }
       if (ev.key !== "Tab") return;
       var odak = govde.querySelectorAll("a[href],button:not([disabled]),input:not([disabled]),select,textarea,[tabindex='0']");
       if (!odak.length) return;

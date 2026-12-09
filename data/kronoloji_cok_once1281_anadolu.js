@@ -18,7 +18,7 @@
 
 window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
 
-{ t:"1002-01-01",
+{ kimlik:"m-004141", t:"1002-01-01",
   tur:"hukumdar",
   b:"Derbend emîri Leşkerî b. Meymûn öldü; emirlik Mansûr b. Meymûn'a geçti", yer_id:"Derbend",
   gun:"1002 (Iranica 392/1002 verir)",
@@ -33,7 +33,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"Encyclopaedia Iranica, C. Cahen, 'ĀL-E HĀŠEM' (tarayıcıda açıldı)",
   alinti:"Laškarī b. Maymūn (d. 392/1002). Manṣūr b. Maymūn (d. 425/1034)" },
 
-{ odak_yer:["Dvin"], t:"1003-01-01",
+{ kimlik:"m-004148", odak_yer:["Dvin"], t:"1003-01-01",
   tur:"toprak-kazanc",
   b:"Şeddâdî Fazl, Parisos prensi Filip'i zincire vurup Şaşvaş ve Sotk'u topraklarına kattı",
   gun:"1003 (TDV yıl verir)",
@@ -48,7 +48,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: seddadiler (ŞEDDÂDÎLER)",
   alinti:"1003 yılında Parisos Prensi Grigor’un ölümünün ardından yerine geçen oğlu Filip’i davet ederek zincire vurduran Fazl, Şaşvaş ve Sotk’u topraklarına kattı" },
 
-{ odak_yer:["Karabiga"], t:"1014-01-01",
+{ kimlik:"m-004219", odak_yer:["Karabiga"], t:"1014-01-01",
   tur:"fetih",
   b:"II. Basileios Bulgar Devleti'ni yıkıp topraklarını Bizans'a kattı",
   gun:"1014 (TDV yıl verir)",
@@ -63,7 +63,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Nihayet 1014 yılında kazandığı zaferle Bulgar Devleti’ni yıkarak arazisini imparatorluğa ilhak etti.",
   ic_not:"taraf künyesi başka oturumdan bekleniyor (Birinci Bulgar Devleti). TDV 1014 der; ilhakın tamamlanışı yaygın olarak 1018'dir — bu kaynakta yok, yazılmadı. · taraf \"bulgar-birinci\" çıkarıldı: künyesi yok" },
 
-{ t:"1022-01-01", yer_id:"Dvin",
+{ kimlik:"m-004295", t:"1022-01-01", yer_id:"Dvin",
   tur:"fetih",
   b:"Şeddâdî Fazl, Dvin'i Ermenilerden alıp oğlu Ebü'l-Esvâr Şâvur'a verdi",
   gun:"1022 (TDV 413/1022 verir)",
@@ -79,7 +79,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"413’te (1022) Ermeniler’den aldığı Dvin’in idaresini oğlu Ebü’l-Esvâr Şâvur’a (Şâver) verdi",
   ic_not:"Dvin'in 1022 öncesi sahibi TDV'de yalnız 'Ermeniler' — Ani Bagratlı krallığı olduğu çıkarım; ani-bagratli-kralligi tarafı buna dayanıyor." },
 
-{ t:"1024-01-01",
+{ kimlik:"m-004314", t:"1024-01-01",
   tur:"toprak-kazanc",
   b:"Mervânî Nasrüddevle Âmid'i emirliğe kattı",
   gun:"415/1024 (TDV yıl verir)",
@@ -95,7 +95,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Nasrüddevle 415’te (1024) Âmid’i, ertesi yıl Urfa’yı emirliğin topraklarına kattı.",
   ic_not:"Alıntı mervaniler--diyarbakir'den; nasruddevle de 415/1024 der." },
 
-{ odak_yer:["Tiflis"], t:"1026-01-01",
+{ kimlik:"m-004329", odak_yer:["Tiflis"], t:"1026-01-01",
   tur:"savas",
   b:"Şeddâdî Fazl, Şemkûr'u kuşatan Gürcü Kralı Giorgi'yi yendi",
   gun:"1026 (TDV yıl verir)",
@@ -111,7 +111,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"tekrar Şemkûr’u kuşatan Gürcü Kralı Giorgi’yi yenilgiye uğrattı (1026)",
   ic_not:"Iranica bu çatışmayı 'probably around 1027' diye anar ve Fazl'ın ağır yenilgisi olarak yazar; iki kaynak hem yıl hem sonuç bakımından ayrışıyor." },
 
-{ t:"1027-01-01",
+{ kimlik:"m-004339", t:"1027-01-01",
   tur:"toprak-kazanc",
   b:"Nasrüddevle Urfa'yı ele geçirdi", yer_id:"Urfa",
   gun:"Şubat-Mart 1027 (gün bilinmiyor)",
@@ -127,7 +127,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Nasrüddevle Muharrem 418’de (Şubat-Mart 1027) Urfa’yı ele geçirdi.",
   ic_not:"🟡 TDV İÇ ÇELİŞKİ: mervaniler--diyarbakir Urfa'yı Âmid'in (1024) 'ertesi yıl'ına (=1025) koyar; nasruddevle Muharrem 418/Şubat-Mart 1027 der. Kişi maddesi ayı verdiği için 1027 seçildi." },
 
-{ odak_yer:["Tiflis"], t:"1030-01-01",
+{ kimlik:"m-004365", odak_yer:["Tiflis"], t:"1030-01-01",
   tur:"savas",
   b:"Gürcistan seferinden dönen Fazl, Gürcü baskınında 10.000 askerini kaybetti; oğlu Askereveyh Beylekān'da isyan etti",
   gun:"1030 (TDV yıl verir)",
@@ -142,7 +142,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: seddadiler (ŞEDDÂDÎLER)",
   alinti:"Gürcü kralı ile müttefiklerinin baskınına uğrayan Fazl aldığı bütün ganimetlerin yanı sıra 10.000 askerini kaybetti (1030)" },
 
-{ odak_yer:["Şamahı"], t:"1030-01-01",
+{ kimlik:"m-004366", odak_yer:["Şamahı"], t:"1030-01-01",
   tur:"savas",
   b:"Rus gemileri Şirvan'a çıkıp Şirvanşah Menûçihr'i ağır yenilgiye uğrattı",
   gun:"1030 (Iranica yıl verir)",
@@ -157,7 +157,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"the Rus, who had sailed in 38 boats up to Shirvan (q.v.), where they inflicted a heavy defeat on the Shirvanshah Manučehr",
   ic_not:"Rus tarafı için künye yok (Kiev Rus'u kapsam dışı)." },
 
-{ t:"1031-01-01",
+{ kimlik:"m-004387", t:"1031-01-01",
   tur:"toprak-kayip",
   b:"Bizans Urfa'ya yerleşti, Mervânî kuşatması sonuçsuz kaldı", yer_id:"Urfa",
   gun:"422/1031 (TDV yıl verir)",
@@ -172,7 +172,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: nasruddevle (NASRÜDDEVLE)",
   alinti:"Nasrüddevle’nin kış mevsiminin gelmesiyle birlikte muhasarayı kaldırmasını fırsat bilen Bizans kumandanı Maniakes Urfa’ya iyice yerleşti (422/1031)." },
 
-{ t:"1031-11-19",
+{ kimlik:"m-004391", t:"1031-11-19",
   tur:"hukumdar",
   b:"Şeddâdî I. Fazl öldü, yerine oğlu Ebü'l-Fazl Mûsâ geçti",
   gun:"19 Kasım 1031 (TDV 1 Zilhicce 422 / 19 Kasım 1031 verir)",
@@ -187,7 +187,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: seddadiler (ŞEDDÂDÎLER)",
   alinti:"Fazl 1 Zilhicce 422 (19 Kasım 1031) tarihinde vefat edince yerine oğlu Ebü’l-Fazl Mûsâ geçti" },
 
-{ t:"1034-01-01",
+{ kimlik:"m-004408", t:"1034-01-01",
   tur:"hukumdar",
   b:"Mûsâ, oğlu II. Ali el-Leşkerî'nin suikastıyla öldürüldü",
   gun:"1034 (TDV yıl verir)",
@@ -202,7 +202,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: seddadiler (ŞEDDÂDÎLER)",
   alinti:"1034 yılında oğlu Ebü’l-Hasan II. Ali el-Leşkerî tarafından bir suikast neticesinde öldürüldü" },
 
-{ t:"1034-01-01",
+{ kimlik:"m-004409", t:"1034-01-01",
   tur:"hukumdar",
   b:"Derbend emîri Mansûr b. Meymûn öldü; yerine Abdülmelik b. Mansûr geçti", yer_id:"Derbend",
   gun:"1034 (Iranica 425/1034 verir)",
@@ -217,7 +217,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"Encyclopaedia Iranica, C. Cahen, 'ĀL-E HĀŠEM' (tarayıcıda açıldı)",
   alinti:"Manṣūr b. Maymūn (d. 425/1034). ʿAbd-al-Malek b. Manṣūr (d. 434/1043)" },
 
-{ odak_yer:["Dvin"], t:"1040-01-01",
+{ kimlik:"m-004456", odak_yer:["Dvin"], t:"1040-01-01",
   tur:"savas",
   b:"Dvin hâkimi Ebü'l-Esvâr, Taşir kralı David Anhoghin'e saldırdı, başarısız oldu",
   gun:"yaklaşık 1040 (Iranica 'Around 1040' der)",
@@ -232,7 +232,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Around 1040 Abu’l-Aswār had attempted to assert his power by attacking his Armenian neighbor and brother-in-law David Anhoghin of Tashir, albeit unsuccessfully",
   ic_not:"YAKLAŞIK yıl ('Around 1040'). Ebü'l-Esvâr o sırada Gence değil Dvin hâkimi; seddadiler-gence tarafı hânedan künyesi olarak yazıldı." },
 
-{ t:"1043-01-01",
+{ kimlik:"m-004493", t:"1043-01-01",
   tur:"hukumdar",
   b:"Şirvanşah Ali öldü, yerine kardeşi Kubad geçti",
   gun:"1043-44 (TDV 435/1043-44 verir)",
@@ -247,7 +247,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: sirvansahlar (ŞİRVANŞAHLAR)",
   alinti:"Ali’nin 435’te (1043-44) ölümü üzerine yerine kardeşi Kubad geçti" },
 
-{ odak_yer:["Derbend"], t:"1043-01-01",
+{ kimlik:"m-004494", odak_yer:["Derbend"], t:"1043-01-01",
   tur:"hukumdar",
   b:"Abdülmelik b. Mansûr öldü; son Hâşimî emîri Mansûr b. Abdülmelik başa geçti",
   gun:"1043 (Iranica 434/1043 verir)",
@@ -262,7 +262,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"Encyclopaedia Iranica, C. Cahen, 'ĀL-E HĀŠEM' (tarayıcıda açıldı)",
   alinti:"ʿAbd-al-Malek b. Manṣūr (d. 434/1043). Manṣūr b. ʿAbd-al-Malek (revolts; killed 457/1065)" },
 
-{ odak_yer:["Karabiga"], t:"1045-01-01",
+{ kimlik:"m-004507", odak_yer:["Karabiga"], t:"1045-01-01",
   tur:"toprak-kazanc",
   b:"Ani (Ermeni Bagratlı) toprakları Bizans'a ilhak edildi",
   gun:"1045 (TDV yıl verir)",
@@ -278,7 +278,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"1045 yılında bu bölgenin de Bizans’a ilhakı ile imparatorluk Anadolu eyaletlerinin giriş noktalarına hâkim olmuştu.",
   ic_not:"taraf künyesi başka oturumdan bekleniyor (Ani Ermeni Bagratlı Krallığı). 'bu bölge' = Smbat'ın arazisi (önceki cümle)." },
 
-{ t:"1046-01-01",
+{ kimlik:"m-004511", t:"1046-01-01",
   tur:"kusatma",
   b:"Kutalmış Gence'yi kuşattı; Bizans ordusu yaklaşınca çekildi, II. Ali el-Leşkerî Bizans'a tâbi oldu",
   gun:"1046-47 (TDV 438/1046-47 verir; Iranica 1047-48)",
@@ -294,7 +294,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Gence 438 (1046-47) yılında Kutalmış tarafından kuşatıldıysa da Bizans ordusunun yaklaşması yüzünden kuşatma kaldırıldı",
   ic_not:"Iranica: 'besieging Ganja in 1047-48 ... forced to retreat after 18 months' — yıl farkı." },
 
-{ t:"1049-01-01",
+{ kimlik:"m-004534", t:"1049-01-01",
   tur:"tabi",
   b:"Mervânîler hutbeyi Selçuklu Tuğrul Bey adına okutmaya başladı",
   gun:"441/1049 (TDV yıl verir)",
@@ -310,7 +310,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Büveyhîler adına okuttuğu hutbeyi Tuğrul Bey adına okutmaya başladı (441/1049).",
   ic_not:"buyuk-selcuklu: taraf künyesi başka oturumdan (IRAN) bekleniyor." },
 
-{ t:"1049-01-01",
+{ kimlik:"m-004535", t:"1049-01-01",
   tur:"hukumdar",
   b:"Enûşirvân tahttan indirildi, Ebü'l-Esvâr Şâvur Gence'de iktidara geçti",
   gun:"1049 (Iranica yıl verir; TDV II. Ali'nin ölümünü 441/1049-50 verir)",
@@ -325,7 +325,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"Encyclopaedia Iranica, A. Peacock, 'SHADDADIDS' (tarayıcıda açıldı); TDV: seddadiler (ŞEDDÂDÎLER)",
   alinti:"before Abu’l-Aswār usurped power in Ganja from Anušervān in 1049" },
 
-{ t:"1049-01-01",
+{ kimlik:"m-004536", t:"1049-01-01",
   tur:"kusatma",
   b:"Kutalmış Kars'ı kuşattı, alamadı (1049 ve 1053)",
   gun:"1049 ve 1053 (TDV yıl verir)",
@@ -341,7 +341,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Arslan b. Selçuk’un oğlu Kutalmış 1049 ve 1053 yıllarında düzenlediği iki seferde de Kars’ı ele geçiremedi",
   ic_not:"İki kuşatma tek maddede (TDV tek cümlede verir); 1053 ayrı madde istenirse aynı alıntı." },
 
-{ odak_yer:["Tiflis"], t:"1053-01-01",
+{ kimlik:"m-004571", odak_yer:["Tiflis"], t:"1053-01-01",
   tur:"toprak-kazanc",
   b:"Ebü'l-Esvâr Gürcülere ait bazı sınır kalelerini ele geçirdi",
   gun:"1053 (TDV 445/1053 verir)",
@@ -355,7 +355,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: seddadiler (ŞEDDÂDÎLER)",
   alinti:"445 (1053) yılında Gürcüler’e ait bazı sınır kalelerini ele geçirip buraları tahkim etti" },
 
-{ odak_yer:["Karabiga"], t:"1057-01-01",
+{ kimlik:"m-004606", odak_yer:["Karabiga"], t:"1057-01-01",
   tur:"hanedan",
   b:"Askerî darbe İsaakios Komnenos'u Bizans tahtına çıkardı",
   gun:"1057 (TDV yıl verir)",
@@ -369,7 +369,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: bizans (BİZANS)",
   alinti:"1057’deki askerî darbe İsaakios Komnenos’u tahta çıkardı." },
 
-{ t:"1058-01-01",
+{ kimlik:"m-004615", t:"1058-01-01",
   tur:"savas",
   b:"Yâkūtî komutasındaki Selçuklu kuvvetleri Kars'ın kenar mahallelerini yağmaladı",
   gun:"1058 (TDV 450/1058 verir)",
@@ -384,7 +384,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: kars (KARS)",
   alinti:"450’de (1058) Çağrı Bey’in oğlu Yâkūtî’nin emrindeki Selçuklu kuvvetleri Kars’ın kenar mahallelerini ele geçirip yağmaladı" },
 
-{ odak_yer:["Meyyâfârikīn"], t:"1061-01-01",
+{ kimlik:"m-004644", odak_yer:["Meyyâfârikīn"], t:"1061-01-01",
   tur:"hukumdar",
   b:"Nasrüddevle öldü, yerine oğlu Nizâmeddin Nasr geçti",
   gun:"453/1061 (TDV yıl verir)",
@@ -398,7 +398,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: mervaniler--diyarbakir (MERVÂNÎLER)",
   alinti:"Nasrüddevle 453’te (1061) vefat edince yerine oğlu Nizâmeddin Ebü’l-Kāsım Nasr geçti." },
 
-{ t:"1062-01-01",
+{ kimlik:"m-004655", t:"1062-01-01",
   tur:"bolunme",
   b:"Mervânî Âmid'i kardeş Saîd'e bırakıldı",
   gun:"454/1062 (TDV yıl verir)",
@@ -414,7 +414,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Mervânî Veziri Fahrüddevle İbn Cehîr iki kardeş arasındaki gerginliği bertaraf ederek Âmid’in yönetimini Said’e bıraktırdı (454/1062).",
   ic_not:"Birleşme 455/1063 — ayrı madde açılmadı, anlatıda." },
 
-{ t:"1063-01-01",
+{ kimlik:"m-004667", t:"1063-01-01",
   tur:"savas",
   b:"Ebü'l-Esvâr Şirvan'a bir dizi büyük sefer düzenledi",
   gun:"1063 ve 1064 (Iranica yıl verir)",
@@ -429,7 +429,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"Encyclopaedia Iranica, A. Peacock, 'SHADDADIDS' (tarayıcıda açıldı)",
   alinti:"in 1063 and 1064, he was able to launch a series of major expeditions against Shirvan" },
 
-{ odak_yer:["Tiflis"], t:"1064-01-01",
+{ kimlik:"m-004682", odak_yer:["Tiflis"], t:"1064-01-01",
   tur:"tabi",
   b:"Gürcü Kralı IV. Bagrat, Alparslan'ın seferi sonunda Selçuklulara tâbi oldu",
   gun:"1064 (TDV 456/1064 verir)",
@@ -443,7 +443,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: gurcistan (GÜRCİSTAN)",
   alinti:"Kral IV. Bagrat sonunda Selçuklular’a tâbi olmayı kabul etti ve bir barış antlaşması imzalandı (456/1064)" },
 
-{ t:"1067-01-01",
+{ kimlik:"m-004706", t:"1067-01-01",
   tur:"hukumdar",
   b:"Ebü'l-Esvâr Gence'de öldü, yerine oğlu II. Fazl geçti",
   gun:"1067 (TDV ve Iranica yıl verir)",
@@ -458,7 +458,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"Encyclopaedia Iranica, A. Peacock, 'SHADDADIDS' (tarayıcıda açıldı); TDV: seddadiler (ŞEDDÂDÎLER)",
   alinti:"Abu’l-Aswār died in Ganja in 1067, and his son Fażl II succeeded in his place" },
 
-{ odak_yer:["Şamahı"], t:"1068-01-01",
+{ kimlik:"m-004715", odak_yer:["Şamahı"], t:"1068-01-01",
   tur:"tabi",
   b:"Şirvanşah Ferîburz, Gürcistan seferindeki Alparslan'a itaat arzetti",
   gun:"1068 (TDV yıl verir)",
@@ -473,7 +473,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"1068’de Gürcistan seferi sırasında Sultan Alparslan’a itaat arzeden Ferîburz",
   ic_not:"TDV gurcistan seferi 1065'te başlatıp 'Beş ay süren seferden 1068’de geri döndü' der; itaatin yılı TDV sirvansahlar'da 1068." },
 
-{ odak_yer:["Tiflis"], t:"1068-01-01",
+{ kimlik:"m-004716", odak_yer:["Tiflis"], t:"1068-01-01",
   tur:"savas",
   b:"Alparslan'ın ikinci Gürcistan seferi: Şekkî alındı, Bagrat'tan bazı yerler fethedildi",
   gun:"1065-1068 (TDV sefere 1065'te çıkıldığını, 1068'de dönüldüğünü verir)",
@@ -488,7 +488,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Gürcü Kralı Bagrat üzerine yürüyüp bazı yerleri fethetti. Beş ay süren seferden 1068’de geri döndü",
   ic_not:"Tarih dönüş yılı (1068) — sefer 1065'te başladı. Şirvanşah itaati ayrı madde (1068, sirvansahlar)." },
 
-{ t:"1073-01-01",
+{ kimlik:"m-004785", t:"1073-01-01",
   tur:"hukumdar",
   b:"Fazlûn (III. Fazl) babası II. Fazl'dan emirliği gasbetti",
   gun:"1073 (Iranica yıl verir)",
@@ -503,7 +503,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"Encyclopaedia Iranica, A. Peacock, 'SHADDADIDS' (tarayıcıda açıldı)",
   alinti:"Fażlun b. Fażl (Fażl III), who usurped the emirate from his father in 1073" },
 
-{ odak_yer:["Tiflis"], t:"1076-01-01",
+{ kimlik:"m-004817", odak_yer:["Tiflis"], t:"1076-01-01",
   tur:"savas",
   b:"Melikşah Gürcistan'a sefer düzenledi, bölgeyi Savtegin'e bıraktı",
   gun:"1076 (TDV yıl verir)",
@@ -517,7 +517,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: gurcistan (GÜRCİSTAN)",
   alinti:"bölgenin sorumluluğunu Serheng Savtegin’e verdi (1076)" },
 
-{ t:"1078-01-01",
+{ kimlik:"m-004842", t:"1078-01-01",
   tur:"toprak-kayip",
   b:"Süleyman Şah İznik'i alıp Anadolu Selçuklu Devleti'nin merkezi yaptı",
   gun:"1078 (TDV yıl verir)",
@@ -533,7 +533,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"İznik başşehir olmak üzere Anadolu’da ilk Türk devletini (Anadolu Selçuklu Devleti) kurmuştur (1078).",
   ic_not:"ÇELİŞKİ: selcuklu künyesi f=1075-01-01 (TDV selcuklular); TDV bizans kuruluşu 1078 der. Bildirilir, selcuklu künyesine dokunulmadı." },
 
-{ odak_yer:["Meyyâfârikīn"], t:"1080-01-01",
+{ kimlik:"m-004859", odak_yer:["Meyyâfârikīn"], t:"1080-01-01",
   tur:"hukumdar",
   b:"Son Mervânî emîri Nâsırüddevle Mansûr başa geçti",
   gun:"472/1080 (TDV yıl verir)",
@@ -547,7 +547,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: mervaniler--diyarbakir (MERVÂNÎLER)",
   alinti:"472’de (1080) ölen Nizâmeddin’in yerine büyük oğlu Nâsırüddevle Mansûr geçti." },
 
-{ t:"1081-01-01",
+{ kimlik:"m-004872", t:"1081-01-01",
   tur:"hanedan",
   b:"Aleksios Komnenos imparator ilan edildi; Komnenos hanedanı başladı",
   gun:"1081 (TDV yıl verir)",
@@ -563,7 +563,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Aleksios ve onun kurduğu Komnenoslar hânedanı imparatorluğa son defa olarak parlak bir yüzyıl daha yaşattılar.",
   ic_not:"yıl, TDV'deki '(1081-1118)' saltanat aralığından." },
 
-{ t:"1081-01-01",
+{ kimlik:"m-004873", t:"1081-01-01",
   tur:"kusatma",
   b:"Türk emîri Hüsrev, Filaretos'un elindeki Urfa'yı kuşattı, alamadı", yer_id:"Urfa",
   gun:"1081 (TDV 474/1081 verir; 'aynı yıl')",
@@ -579,7 +579,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Urfa aynı yıl Hüsrev adlı bir Türk emîri tarafından kuşatıldıysa da alınamadı",
   ic_not:"'aynı yıl' bir önceki cümledeki (474/1081)'e bağlanıyor." },
 
-{ t:"1082-01-01",
+{ kimlik:"m-004887", t:"1082-01-01",
   tur:"toprak-kayip",
   b:"Kutalmışoğlu Süleyman Şah Tarsus'u fethetti",
   gun:"1082 (TDV 475/1082 verir)",
@@ -595,7 +595,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Anadolu Selçukluları’nın kurucusu I. Süleyman Şah 475’te (1082) Tarsus’u fethettiyse de",
   ic_not:"Tarsus'un fetih anında Filaretos'un elinde olduğu ÇIKARIM: TDV misis onun hâkimiyetinin 'Tarsus, Malatya, Urfa, Antakya ve Misis'i kapsadığını söyler, TDV tarsus kimden alındığını söylemez." },
 
-{ t:"1083-01-01",
+{ kimlik:"m-004897", t:"1083-01-01",
   tur:"savas",
   b:"Melikşah Mervânî topraklarına İbn Cehîr komutasında ordu gönderdi",
   gun:"476/1083 (TDV yıl verir)",
@@ -611,7 +611,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Melikşah, 476’da (1083) Fahrüddevle Muhammed b. Cehîr emrindeki bir orduyu Diyarbekir’e gönderdi.",
   ic_not:"buyuk-selcuklu: taraf künyesi başka oturumdan (IRAN) bekleniyor. Âmid (1085-05-31) ve son (1085-08-30) künye iskeletinde — tekrarlanmadı." },
 
-{ t:"1083-01-01",
+{ kimlik:"m-004898", t:"1083-01-01",
   tur:"kusatma",
   b:"Tutuş Antakya üzerine yürüdü, şehri alamadı",
   gun:"1083 (TDV yıl verir)",
@@ -626,7 +626,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: antakya (ANTAKYA)",
   alinti:"1083’te Alparslan’ın oğlu Tutuş Antakya üzerine yürüdü, ancak şehri alamadı" },
 
-{ odak_yer:["Tiflis"], t:"1086-01-01",
+{ kimlik:"m-004931", odak_yer:["Tiflis"], t:"1086-01-01",
   tur:"tabi",
   b:"Melikşah Kafkaslar'a son seferini yaptı, bölgeyi tamamen itaat altına aldı",
   gun:"1086 (TDV yıl verir)",
@@ -640,7 +640,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: gurcistan (GÜRCİSTAN)",
   alinti:"Sultan Melikşah son olarak 1086’da büyük bir ordu ile bir defa daha Kafkaslar’a geldi ve bölgeyi tamamen itaat altına aldı" },
 
-{ t:"1086-06-04",
+{ kimlik:"m-004939", t:"1086-06-04",
   tur:"savas",
   b:"Süleyman Şah Halep yakınında Aynüseylem'de Tutuş'a yenilip öldü",
   gun:"4 Haziran 1086",
@@ -656,7 +656,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Emîr Çubuk’un askerleriyle birlikte Tutuş tarafına geçmesi ve Tutuş’un ordusuna kumanda eden Artuk Bey’in ustaca manevraları sonucunda Süleyman Şah’ın ordusu bozguna uğradı",
   ic_not:"Gün TDV'de: 18 Safer 479 / 4 Haziran 1086. Tutuş (Suriye Selçukluları) kapsam dışı, taraf yazılmadı. Çubuk Bey 1085 iktâsıyla künye içinde." },
 
-{ odak_yer:["Karabiga"], t:"1091-04-29",
+{ kimlik:"m-005006", odak_yer:["Karabiga"], t:"1091-04-29",
   tur:"savas",
   b:"Levunion Savaşı: Aleksios, Kumanlarla birlikte Peçenekleri yendi",
   gun:"29 Nisan 1091",
@@ -671,7 +671,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"29 Nisan 1091’de Levunion’da yapılan kanlı bir savaş sonunda Peçenekler’i ağır bir yenilgiye uğrattı.",
   ic_not:"taraf künyesi başka oturumdan bekleniyor (Peçenekler) — künyesi hiç olmayabilir; kapıda ayıklanabilir. · taraf \"pecenekler\" çıkarıldı: künyesi yok" },
 
-{ t:"1092-01-01",
+{ kimlik:"m-005007", sonra:["m-005015"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «Melikşah'ın ölümü üzerine Berkyaruk, Süleyman Şah'ın oğulları Kılıcarslan ve Dâvud'u serbest bıraktı»", t:"1092-01-01",
   tur:"hanedan",
   b:"I. Kılıcarslan İznik'e dönerek Anadolu Selçuklu tahtını yeniden kurdu",
   gun:"485 sonları (1092 sonu - 1093 başı; gün bilinmiyor)",
@@ -687,7 +687,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"İznik’e döndü ve 485 yılı sonlarında (1092 sonu 1093 başları) şehri Ebü’l-Kāsım’ın kardeşi Ebü’l-Gāzî’den teslim aldı.",
   ic_not:"Yıl sınırda: 1092 sonu/1093 başı. 1092-01-01 kaba uç; olay yılın SONUNDADIR." },
 
-{ t:"1097-07-01",
+{ kimlik:"m-005078", t:"1097-07-01",
   tur:"savas",
   b:"Selçuklu-Dânişmendli ordusu Eskişehir ovasında I. Haçlı ordusuna yenildi",
   gun:"30 Haziran 1097",
@@ -703,7 +703,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"müttefik Türk kuvvetleri 17 Receb 490 (30 Haziran 1097) günü Eskişehir ovasında Haçlılar’la çarpıştılarsa da",
   ic_not:"🟡 TDV İÇ AYRIŞMA: selcuklular yalnız 'Temmuz 1097' der; danismendliler 30 Haziran 1097 günü verir. Gün danismendliler'den. İznik'in düşüşü (1097-06-19) selcuklu iskeletinde." },
 
-{ t:"1100-01-01",
+{ kimlik:"m-005117", t:"1100-01-01",
   tur:"savas",
   b:"Gümüştegin Gazi Antakya Prinkepsi Bohemund'u pusuya düşürüp esir aldı",
   gun:"Temmuz 1100 (gün bilinmiyor)",
@@ -719,7 +719,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Antakya Prinkepsi Bohemund’un kuvvetlerini pusuya düşürüp yendi ve kendisini esir alarak önce Sivas’a, daha sonra da Niksar’a götürüp hapsetti (Ramazan 493 / Temmuz 1100).",
   ic_not:"taraf antakya-prinkipsligi (devletler.js mevcut künye)." },
 
-{ t:"1100-01-01", yer_id:"Urfa",
+{ kimlik:"m-005118", t:"1100-01-01", yer_id:"Urfa",
   tur:"hukumdar",
   b:"Baudouin de Boulogne Kudüs'e gitti; Urfa kontluğu kuzeni Baudouin du Bourg'a geçti",
   gun:"1100 (TDV saltanat aralığı 1100-1118 verir)",
@@ -734,7 +734,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: haclilar (HAÇLILAR)",
   alinti:"Urfa’nın ikinci kontu Baudouin du Bourg (1100-1118), kontluğun topraklarını fazla genişletemediyse de Türk saldırılarına karşı koydu" },
 
-{ t:"1101-01-01",
+{ kimlik:"m-005139", t:"1101-01-01",
   tur:"savas",
   b:"Türk ittifakı 1101 Haçlı ordularını Merzifon ve Ereğli'de bozguna uğrattı",
   gun:"Ağustos 1101 (gün bilinmiyor)",
@@ -749,7 +749,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: danismendliler (DÂNİŞMENDLİLER); TDV: selcuklular",
   alinti:"20.000 kişilik Türk kuvveti karşısında Ağustos 1101’de Merzifon yakınlarında bozguna uğradılar." },
 
-{ t:"1103-01-01",
+{ kimlik:"m-005167", t:"1103-01-01",
   tur:"toprak-kazanc",
   b:"Artuklu Sökmen Mardin'i ele geçirdi",
   gun:"1103 (TDV yıl verir)",
@@ -764,7 +764,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: artuklular (ARTUKLULAR)",
   alinti:"Onun ölümü üzerine çıkan anlaşmazlıktan faydalanan Sökmen 1103 yılında burayı da ele geçirmeye muvaffak olarak Diyarbekir havalisinin büyük bir kısmını kendisine bağladı." },
 
-{ t:"1104-01-01",
+{ kimlik:"m-005177", t:"1104-01-01",
   tur:"hukumdar",
   b:"Gümüştegin Gazi Sivas'ta öldü, Malatya elden çıktı",
   gun:"1104 (TDV yıl verir)",
@@ -779,7 +779,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: danismendliler (DÂNİŞMENDLİLER)",
   alinti:"Bu bozgundan bir süre sonra da Gümüştegin Sivas’ta vefat etti (1104). Onun ölümü ile Dânişmendliler büyük bir sarsıntı geçirdiler" },
 
-{ t:"1104-01-01",
+{ kimlik:"m-005178", t:"1104-01-01",
   tur:"tabi",
   b:"Harput Emîri Muhammed b. Çubuk, Muhammed Tapar'a tâbi", yer_id:"Harput",
   gun:"497/1104 (kaynak yıl verir)",
@@ -795,7 +795,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"497/1104 yılında, Büyük Selçuklu ülkesinin iki kardeş arasında taksimi vesilesi ile söz edilmektedir.",
   ic_not:"buyuk-selcuklu: taraf künyesi başka oturumdan (IRAN) bekleniyor. Aynı gün (1104-01-01) Dânişmendli maddesiyle çakışır ama farklı olay." },
 
-{ odak_yer:["Antakya","Harran","Urfa"], t:"1104-05-07",
+{ kimlik:"m-005185", odak_yer:["Antakya","Harran","Urfa"], t:"1104-05-07",
   tur:"savas",
   b:"Harran Savaşı: Artukoğlu Sökmen ve Çökürmüş, Urfa ve Antakya Haçlılarını yendi; Baudouin du Bourg ve Josselin esir düştü",
   gun:"7 Mayıs 1104 (TDV gün verir)",
@@ -811,7 +811,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Mardin Hâkimi Artukoğlu Sökmen ve Musul Valisi Çökürmüş’ün kuvvetleriyle yapılan savaşta (7 Mayıs 1104) kuzeni Josselin ile birlikte esir düşen",
   ic_not:"Çökürmüş'ün tarafı Büyük Selçuklu (Musul valisi) olarak yazıldı. · mükerrer birleştirildi: A16 (Artuklu Sökmen ile Çökürmüş Belih çayında Haçlıları bozguna uğrattı)" },
 
-{ t:"1106-09-02",
+{ kimlik:"m-005209", t:"1106-09-02",
   tur:"toprak-kazanc",
   b:"I. Kılıcarslan Malatya'yı Dânişmendlilerden aldı",
   gun:"2 Eylül 1106",
@@ -827,7 +827,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Dânişmendli Gümüştegin Gazi’nin ölümünün ardından doğunun en mâmur şehirlerinden olan Malatya’yı ele geçirdi (1 Muharrem 500 / 2 Eylül 1106).",
   ic_not:"🟡 danismendliler '2 Eylül 1105 veya 1106' der; selcuklular 1 Muharrem 500 = 2 Eylül 1106. selcuklular esas alındı." },
 
-{ odak_yer:["İznik"], t:"1107-06-14",
+{ kimlik:"m-005222", odak_yer:["İznik"], t:"1107-06-14",
   tur:"hukumdar",
   b:"I. Kılıcarslan Habur çayında boğuldu; Güneydoğu Anadolu beyleri onu terk etmişti",
   gun:"14 Haziran 1107",
@@ -843,7 +843,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"esir düşmemek için karşıya geçmek amacıyla atını Habur çayına sürdü ve sulara gömülerek hayatını kaybetti (500/1107).",
   ic_not:"Gün yalnız Belleten'de: '(19 Şevval 590/14 Haziran 1107)' — hicrî '590' makaledeki DİZGİ HATASI (500 olmalı), milâdî gün tutarlı. Muhammed b. Çubuk'un terk edenler arasında olduğu Belleten'in ÇIKARIMIDIR ('anlaşılmaktadır')." },
 
-{ odak_yer:["Antakya"], t:"1108-01-01",
+{ kimlik:"m-005224", odak_yer:["Antakya"], t:"1108-01-01",
   tur:"tabi",
   b:"Bohemund, Antakya için Bizans imparatoruna vasallık yemini etmek zorunda kaldı",
   gun:"1108 (TDV yıl verir)",
@@ -858,7 +858,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: haclilar (HAÇLILAR)",
   alinti:"1108’de imparatora Antakya için vasallık yemini etmeye mecbur kaldı" },
 
-{ odak_yer:["Meyyâfârikīn"], t:"1109-01-01",
+{ kimlik:"m-005236", odak_yer:["Meyyâfârikīn"], t:"1109-01-01",
   tur:"toprak-kazanc",
   b:"Sökmen el-Kutbî Meyyâfârikīn'ı aldı; Âmid'in İnaloğulları ona tâbi oldu",
   gun:"Mayıs 1109 (Şevval 502; gün bilinmiyor)",
@@ -874,7 +874,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Meyyâfârikīn, Şevval 502’de (Mayıs 1109) Ahlatşahlar’ın kurucusu Sökmen el-Kutbî tarafından ele geçirildi.",
   ic_not:"inalogullari İbrâhim'in tâbiiyetini 502/1108-1109 diye verir." },
 
-{ odak_yer:["Bitlis"], t:"1110-01-01",
+{ kimlik:"m-005243", odak_yer:["Bitlis"], t:"1110-01-01",
   tur:"toprak-kazanc",
   b:"Dilmaçoğlu Togan Arslan Silvan'a bağlı köyleri aldı, sonra bağımsızlığını ilan etti",
   gun:"504/1110-11 (TDV hicrî yılı iki milâdî yıla yayar)",
@@ -890,7 +890,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"504 (1110-11) yılında Silvan’a bağlı birçok köyü ele geçirdi ve bir süre sonra da bağımsızlığını ilân etti.",
   ic_not:"Togan Arslan'ın başa geçişi 'yaklaşık 497/1104' — ayrı madde açılmadı (yaklaşık)." },
 
-{ t:"1110-01-01", yer_id:"Urfa",
+{ kimlik:"m-005244", t:"1110-01-01", yer_id:"Urfa",
   tur:"toprak-kayip",
   b:"Musul Valisi Mevdûd'un seferleri Urfa kontluğunun Fırat doğusunu tahrip etti",
   gun:"1110'dan itibaren (TDV başlangıç yılı verir)",
@@ -905,7 +905,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: haclilar (HAÇLILAR)",
   alinti:"Musul Valisi Mevdûd’un 1110’da başlayıp daha sonra devam eden üç seferi Urfa Kontluğu’nun geleceği bakımından dönüm noktası oldu" },
 
-{ odak_yer:["Gence"], t:"1110-01-01",
+{ kimlik:"m-005245", odak_yer:["Gence"], t:"1110-01-01",
   tur:"savas",
   b:"Muhammed Tapar, Gence'ye kadar gelen IV. David'in ordusunu bozguna uğrattı",
   gun:"1110 (TDV 503/1110 verir)",
@@ -920,7 +920,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Gürcü kuvvetlerini bozguna uğratarak bazı şehirleri tahrip etti (503/1110)",
   ic_not:"TDV kralı 'II. David' diye anar (Gürcü sayımıyla IV. David) — aynı kişi." },
 
-{ t:"1112-01-01",
+{ kimlik:"m-005265", t:"1112-01-01",
   tur:"toprak-kazanc",
   b:"Artuklu Belek b. Behrâm Harput'a hâkim oldu (TDV artuklular)", yer_id:"Harput",
   gun:"1112 (TDV yıl verir)",
@@ -936,7 +936,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Artuk Bey’in torunu Belek b. Behrâm 1112 yılında Harput’a hâkim olmuş ve Palu merkez olmak üzere burada kendi beyliğini kurmuştu.",
   ic_not:"🔴 KAYNAKLAR ÇELİŞİYOR — HARİTAYI DOĞRUDAN ETKİLER: TDV artuklular Harput'u 1112'de Belek'e verir; TDV harput Çubukoğullarının sonunu '1110’lu yıllar'a koyar; Bezer (Belleten 1997) ilhakın 1119-1120'de olabileceğini ve Muhammed b. Çubuk'un 505-506/1112'de öldüğünü yazar. cubukogullari künyesi t=1119 ile bu madde ÇAKIŞIR. Koordinatör hükmü gerekir (bkz. notlar)." },
 
-{ t:"1112-01-01",
+{ kimlik:"m-005266", t:"1112-01-01",
   tur:"hukumdar",
   b:"Harput Emîri Muhammed b. Çubuk öldü", yer_id:"Harput",
   gun:"505-506/1112 (kaynak yıl verir)",
@@ -952,7 +952,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"emir Muhammed, 505-506/1112 yılında vefat etti",
   ic_not:"Önceki madde ile aynı yıl — Artuklu 1112 tarihi ile çelişki orada açıklandı." },
 
-{ t:"1116-01-01",
+{ kimlik:"m-005294", t:"1116-01-01",
   tur:"hukumdar",
   b:"I. Mesud, kayınpederi Dânişmendli Emîr Gazi'nin desteğiyle Selçuklu tahtını aldı",
   gun:"510/1116 (TDV yıl verir)",
@@ -968,7 +968,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Kardeşi Mesud, dirayetli bir hükümdar olan kayınpederi Dânişmendli Emîr Gazi’nin yardımıyla hükümdarlığı Melikşah’ın elinden aldı (510/1116).",
   ic_not:"Melikşah'ın tahta çıkışı 503/1110 ayrı madde açılmadı (15 madde tavanı)." },
 
-{ t:"1118-01-01",
+{ kimlik:"m-005313", t:"1118-01-01",
   tur:"toprak-kazanc",
   b:"Artuklu İlgazi Halep'e hâkim oldu",
   gun:"511/1118 (TDV yıl verir)",
@@ -984,7 +984,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Emîr Lü’lü’ün öldürülmesinden sonra halkın isteği üzerine Halep’e gelerek burayı da hâkimiyeti altına aldı (511/1118).",
   ic_not:"Halep Suriye'dedir; künye 'anadolu' bölgeli, harita kapsamı ayrı iş." },
 
-{ t:"1118-01-01", yer_id:"Dvin",
+{ kimlik:"m-005314", t:"1118-01-01", yer_id:"Dvin",
   tur:"toprak-kayip",
   b:"Togan Arslan Dvin'e saldırıp Menûçihr'i öldürdü ve şehri aldı; Ani'de II. Şâvur başa geçti",
   gun:"1118 (TDV 512/1118 verir)",
@@ -1000,7 +1000,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Togan Arslan 512’de (1118) tekrar Dvin’e saldırdı ve Menûçihr’i öldürerek şehri topraklarına kattı",
   ic_not:"Iranica: 'Manučehr was succeeded around 1118 by his son Abu’l-Aswār II' — ölüm biçimini vermez. Togan Arslan'ın beyliği (Bitlis-Erzen) için künye yok." },
 
-{ t:"1118-01-01", yer_id:"Urfa",
+{ kimlik:"m-005315", t:"1118-01-01", yer_id:"Urfa",
   tur:"hukumdar",
   b:"Baudouin du Bourg Kudüs tahtına geçti; Urfa kontluğu Josselin de Courtenay'a bırakıldı",
   gun:"1118 (TDV yıl verir)",
@@ -1016,7 +1016,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Yeni hükümdar da Urfa Kontluğu’nun idaresini kuzeni Josselin de Courtenay’a bıraktı",
   ic_not:"Yıl bir önceki cümleden: '1118’de Kral I. Baudouin’in ölümü üzerine'." },
 
-{ odak_yer:["Antakya"], t:"1119-01-01",
+{ kimlik:"m-005334", odak_yer:["Antakya"], t:"1119-01-01",
   tur:"savas",
   b:"İlgazi ve Togan Arslan Tel İfrîn'de Antakya Prinkepsi Roger'i yok etti",
   gun:"Haziran 1119 (Rebîülevvel 513; gün bilinmiyor)",
@@ -1032,7 +1032,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"İlgazi, Togan Arslan’ın yardımıyla Antakya Haçlı Prensi Roger’i Tel İfrîn’de ağır bir yenilgiye uğrattı",
   ic_not:"taraf antakya-prinkipsligi (devletler.js mevcut künye). İki TDV maddesi de ay verir (Haziran 1119)." },
 
-{ odak_yer:["Hasankeyf"], t:"1119-06-28",
+{ kimlik:"m-005338", odak_yer:["Hasankeyf"], t:"1119-06-28",
   tur:"savas",
   b:"Kanlı Meydan Savaşı: Artuklu İlgazi Antakya ordusunu yok etti, Ruggero di Salerno öldü",
   gun:"28 Haziran 1119 (TDV 17 Rebîülevvel 513 / 28 Haziran 1119 verir)",
@@ -1047,7 +1047,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: haclilar (HAÇLILAR)",
   alinti:"Tel İfrîn’de yapılan (17 Rebîülevvel 513 / 28 Haziran 1119) ve kaynaklarda “Kanlı Meydan Savaşı” (Ager Sanguinis" },
 
-{ t:"1120-01-01",
+{ kimlik:"m-005347", t:"1120-01-01",
   tur:"hukumdar",
   b:"III. Menûçihr Şirvanşah oldu (1120-1160); Irak Selçuklularına bağlıydı",
   gun:"1120 (TDV saltanat aralığı 1120-1160 verir)",
@@ -1063,7 +1063,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Şirvanşah III. Menûçihr, Irak Selçukluları’na bağlıydı",
   ic_not:"Başlangıç yılı TDV'nin parantez içi saltanat aralığından (1120-1160). Alıntı bağlılığı taşıyor; yıl aynı paragraftaki '(1120-1160)'." },
 
-{ t:"1121-01-01",
+{ kimlik:"m-005352", t:"1121-01-01",
   tur:"savas",
   b:"Artuklu, Dilmaçoğlu ve Saltuklu kuvvetleri Tiflis önünde Gürcülere yenildi",
   gun:"Ağustos 1121 (Cemâziyelâhir 515; gün bilinmiyor)",
@@ -1079,7 +1079,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"İlgazi’nin ordusu, Kıpçaklar’dan da yardım gören Gürcüler karşısında ağır bir yenilgiye uğradı (Cemâziyelâhir 515 / Ağustos 1121).",
   ic_not:"Savaşın adı (Didgori) TDV'de geçmez, yazılmadı. Meyyâfârikīn'ın aynı yıl İlgazi'ye iktâsı ayrı maddede." },
 
-{ odak_yer:["Meyyâfârikīn"], t:"1121-01-01",
+{ kimlik:"m-005353", odak_yer:["Meyyâfârikīn"], t:"1121-01-01",
   tur:"toprak-kazanc",
   b:"Irak Selçuklu Sultanı Mahmud Meyyâfârikīn'ı Artuklu İlgazi'ye iktâ etti",
   gun:"515/1121 (TDV yıl verir)",
@@ -1095,7 +1095,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"bu seferden başarısızlıkla dönmesine rağmen Meyyâfârikīn’ı (Silvan) ona iktâ etti.",
   ic_not:"meyyafarikin: 'Karaca es-Sâkī'ye iktâ (508/1115)' ile Ahlatşahlardan çıkış 1115 — ayrı madde açılmadı (Selçuklu iç iktâsı)." },
 
-{ t:"1122-01-01",
+{ kimlik:"m-005360", t:"1122-01-01",
   tur:"savas",
   b:"Urfa kontu Josselin, Artuklu Belek'e esir düşüp Harput kalesine kapatıldı",
   gun:"1122 (TDV yıl verir)",
@@ -1110,7 +1110,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: haclilar (HAÇLILAR)",
   alinti:"Josselin 1122’de Artuklu Beyi Belek b. Behrâm’a esir düştü ve Harput Kalesi’nde hapsedildi" },
 
-{ odak_yer:["Hasankeyf"], t:"1122-11-19",
+{ kimlik:"m-005370", odak_yer:["Hasankeyf"], t:"1122-11-19",
   tur:"bolunme",
   b:"İlgazi öldü; Artuklu toprakları oğulları ve yeğenleri arasında bölündü",
   gun:"19 Kasım 1122",
@@ -1124,7 +1124,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: artuklular (ARTUKLULAR)",
   alinti:"hastalandı ve 19 Kasım 1122’de öldü." },
 
-{ t:"1123-01-01",
+{ kimlik:"m-005374", t:"1123-01-01",
   tur:"toprak-kazanc",
   b:"Gürcü Kralı IV. David Şirvan'ı ilhak etti",
   gun:"1123 (TDV 517/1123 verir)",
@@ -1140,7 +1140,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"fakat kayda değer bir başarı elde edemedi (517/1123). Kral David aynı yıl Şirvan’ı ilhak etti",
   ic_not:"TDV sirvansahlar bu ilhakı anmaz, III. Menûçihr'i (1120-1160) kesintisiz sayar — ilhakın kalıcılığı ÖLÇÜLEMEDİ; haritada Şirvan'ın Gürcü boyanması önerilmez." },
 
-{ t:"1124-01-01",
+{ kimlik:"m-005382", t:"1124-01-01",
   tur:"kusatma",
   b:"Ahlatşah İbrâhim Dilmaçoğullarının Bitlis'ini kuşattı, alamadı",
   gun:"518/1124 (TDV yıl verir)",
@@ -1155,7 +1155,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: dilmacogullari (DİLMAÇOĞULLARI)",
   alinti:"Ahlatşah İbrâhim ona karşı harekete geçerek 518 (1124) yılında Bitlis’i kuşattıysa da başarılı olamadı." },
 
-{ t:"1124-06-13",
+{ kimlik:"m-005386", t:"1124-06-13",
   tur:"toprak-kazanc",
   b:"Dânişmendli Emîr Gazi Malatya'yı kuşatıp aldı",
   gun:"13 Haziran 1124 (hücum günü; teslim günü bilinmiyor)",
@@ -1171,7 +1171,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Malatya’ya hücum etti (13 Haziran 1124), uzun süren bir kuşatmadan sonra şehri teslim aldı.",
   ic_not:"🟡 Gün HÜCUMUN günüdür, teslim ('uzun süren bir kuşatmadan sonra') daha geçtir. selcuklular: 'Belek’in 518’de (1124) ölümünden sonra şehir Dânişmendliler’in eline geçti'." },
 
-{ odak_yer:["Tiflis"], t:"1126-01-01",
+{ kimlik:"m-005397", odak_yer:["Tiflis"], t:"1126-01-01",
   tur:"toprak-kazanc",
   b:"IV. Fazl Ani'yi Gürcülerden geri aldı",
   gun:"1126 (Iranica yıl verir; TDV yıl vermez, 'bir yıl kadar süren kuşatma')",
@@ -1187,7 +1187,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"in 1126 Abu’l-Aswār II’s son Fażlun IV",
   ic_not:"Iranica alıntısı cümlenin tarih taşıyan parçası; cümle '... retook the city' ile sürer. Gürcü teslimini Iranica 1124, TDV 1123 verir (iskelette 1123)." },
 
-{ odak_yer:["Ahlat"], t:"1128-01-01",
+{ kimlik:"m-005426", odak_yer:["Ahlat"], t:"1128-01-01",
   tur:"hukumdar",
   b:"Altı yaşındaki II. Sökmen Ahlatşah oldu",
   gun:"1128 (TDV yıl verir)",
@@ -1203,7 +1203,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Ahmed on ay emirlik mevkiinde bulunduktan sonra öldü ve yerine altı yaşındaki yeğeni ve İbrâhim’in oğlu Sökmen geçti (1128-1185).",
   ic_not:"İbrâhim'in ölümü '1126 veya 1127' — TDV kararsız, ayrı madde açılmadı." },
 
-{ t:"1129-01-01",
+{ kimlik:"m-005444", t:"1129-01-01",
   tur:"toprak-kazanc",
   b:"Dânişmendliler Ankara, Çankırı, Kastamonu ve Karadeniz kıyılarını denetimine aldı",
   gun:"1129 (TDV yıl verir)",
@@ -1218,7 +1218,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: danismendliler (DÂNİŞMENDLİLER)",
   alinti:"Anadolu’nun en güçlü devleti haline gelen Dânişmendliler 1129 yılında Ankara, Çankırı, Kastamonu ve Karadeniz sahillerini kontrol altına aldılar." },
 
-{ t:"1130-01-01", yer_id:"Dvin",
+{ kimlik:"m-005457", t:"1130-01-01", yer_id:"Dvin",
   tur:"hukumdar",
   b:"IV. Fazl, Dvin'i geri almaya çalışan Erzen Emîri Kurti'yle savaşta öldü",
   gun:"1130 (TDV 524/1130 verir)",
@@ -1234,7 +1234,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Ancak Erzen Emîri Kurti’nin Dvin’i geri almak için giriştiği savaşta öldü (524/1130)",
   ic_not:"Iranica yılı 'around 1030' diye basar — açık dizgi hatası (1130 olmalı)." },
 
-{ odak_yer:["Sivas"], t:"1130-01-01",
+{ kimlik:"m-005458", odak_yer:["Sivas"], t:"1130-01-01",
   tur:"hukumdar",
   b:"II. Bohemund Dânişmendlilerle savaşta öldü",
   gun:"1130 (TDV yıl verir)",
@@ -1249,7 +1249,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"II. Bohemund’un hâkimiyeti 1130’da Dânişmendliler ile yaptığı savaşta ölmesiyle son buldu",
   ic_not:"kilikya-ermeni tarafı baronluk dönemi (künye 1199'da başlıyor) — kapıda ayıklanabilir. TDV misis: Leon, Dânişmendli Emîr Gazi'den yardım istedi. · kilikya-ermeni tarafı çıkarıldı: 1130 künye f 1199-01-06 öncesi (Rubenî baronluğu ayrı künye değil)" },
 
-{ t:"1131-01-01",
+{ kimlik:"m-005475", t:"1131-01-01",
   tur:"hukumdar",
   b:"Josselin öldü; Urfa kontluğu oğlu II. Josselin'e geçti", yer_id:"Urfa",
   gun:"1131 (TDV yıl verir)",
@@ -1264,7 +1264,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: haclilar (HAÇLILAR)",
   alinti:"Josselin’in 1131’de ölümünden sonra yerine oğlu II. Josselin geçti" },
 
-{ t:"1132-01-01",
+{ kimlik:"m-005482", t:"1132-01-01",
   tur:"hukumdar",
   b:"II. İzzeddin Saltuk Saltuklu beyi oldu",
   gun:"526/1132 (TDV yıl verir)",
@@ -1279,7 +1279,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: saltuklular (SALTUKLULAR)",
   alinti:"526 (1132) yılında vefat eden Ziyâeddin Gazi’nin ardından beyliğin başına yeğeni II. İzzeddin Saltuk geçti." },
 
-{ t:"1134-01-01",
+{ kimlik:"m-005497", t:"1134-01-01",
   tur:"hukumdar",
   b:"Emîr Gazi öldü, Dânişmendli tahtına Melik Muhammed geçti",
   gun:"528/1134 (TDV yıl verir)",
@@ -1294,7 +1294,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: danismendliler (DÂNİŞMENDLİLER)",
   alinti:"Emîr Gazi’nin (Melik Gazi) ölümünden sonra (528/1134) Dânişmendli tahtına büyük oğlu Melik Muhammed geçti." },
 
-{ t:"1134-01-01",
+{ kimlik:"m-005498", t:"1134-01-01",
   tur:"kusatma",
   b:"Zengî ile Artuklu Timurtaş Âmid'i kuşattı, şehir düşmedi",
   gun:"528/1134 (TDV yıl verir)",
@@ -1310,7 +1310,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"son derece sağlam surlara sahip bulunan şehir yine düşmekten kurtuldu (528/1134).",
   ic_not:"zengi: taraf künyesi başka oturumdan bekleniyor (Zengîler kapsam dışı)." },
 
-{ t:"1135-01-01",
+{ kimlik:"m-005507", t:"1135-01-01",
   tur:"isgal",
   b:"Bizans Dânişmendli Kastamonu ve Çankırı'yı işgal etti, Melik Muhammed geri aldı",
   gun:"529/1135 (TDV yıl verir)",
@@ -1326,7 +1326,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"İmparator II. Ioannes Komnenos, Dânişmendliler arasındaki taht kavgalarından faydalanarak 529 (1135) yılında Kastamonu ve Çankırı’yı işgal etti.",
   ic_not:"Geri alış yılı TDV'de ayrıca verilmez; aynı madde içinde." },
 
-{ t:"1138-01-01",
+{ kimlik:"m-005544", t:"1138-01-01",
   tur:"tabi",
   b:"Raimond de Poitiers, İoannes Komnenos'un seferi sonunda Bizans üstünlüğünü kabul etti",
   gun:"1138 (TDV yıl verir)",
@@ -1341,7 +1341,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: haclilar (HAÇLILAR)",
   alinti:"Raimond, 1138’de Bizans İmparatoru Ioannes Komnenos’un Antakya üzerine yaptığı sefer sonunda Bizans’ın üstünlüğünü kabul eder göründü" },
 
-{ t:"1143-01-01",
+{ kimlik:"m-005591", t:"1143-01-01",
   tur:"hukumdar",
   b:"Dilmaçoğlu Kurtî öldü; Devletşah uzun hükümdarlığına başladı",
   gun:"538/1143 (TDV yıl verir)",
@@ -1357,7 +1357,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Kurtî’nin 538 (1143) yılında ölümü üzerine yerine kardeşi Yâkut Arslan geçtiyse de kısa süre sonra o da vefat etti.",
   ic_not:"Togan Arslan'ın ölümü '(1134) veya 532 (1137)' — TDV kararsız, madde açılmadı." },
 
-{ odak_yer:["Diyarbakır"], t:"1144-01-01",
+{ kimlik:"m-005603", odak_yer:["Diyarbakır"], t:"1144-01-01",
   tur:"toprak-kayip",
   b:"Zengî İnaloğullarından Ergani, Hâlâr, Tulhum ve Çermük'ü aldı",
   gun:"538/1144 (TDV yıl verir)",
@@ -1373,7 +1373,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Zengî de Ergani, Hâlâr, Tulhum, Çermük gibi kale ve kasabaları ele geçirdi (538/1144)",
   ic_not:"zengi: taraf künyesi başka oturumdan bekleniyor." },
 
-{ t:"1150-01-01", yer_id:"Harput (Elazığ)",
+{ kimlik:"m-005684", t:"1150-01-01", yer_id:"Harput (Elazığ)",
   tur:"toprak-kazanc",
   b:"Artuklu Kara Arslan Gerger ve Harput'u aldı; Dânişmendli Aynüddevle Gerger-Kâhta-Palu'ya saldırdı",
   gun:"1150 (TDV yıl verir)",
@@ -1389,7 +1389,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Zengî’nin Ca‘ber Kalesi muhasarasında öldürülmesiyle rahatlayan Kara Arslan, Gerger ve Harput’u ele geçirdi (1150).",
   ic_not:"🟡 İki TDV maddesi 1150'de Gerger'i iki ayrı el-birliği fatihine verir (artuklular: Kara Arslan; danismendliler: 'Artuklu Kara Arslan ile beraber ... Aynüddevle ... Gerger, Kâhta, Adıyaman ve Palu’yu ele geçirip'). Ortak sefer olarak tek madde yazıldı; Gerger'in sahibi ölçülemedi. TDV artuklular 1124-1185 arası Harput'u zaten Hısnıkeyfâ kolunda sayar — 1150 'Harput' kaydı bununla da gerilim içinde." },
 
-{ odak_yer:["Urfa"], t:"1151-01-01",
+{ kimlik:"m-005702", odak_yer:["Urfa"], t:"1151-01-01",
   tur:"fetih",
   b:"Urfa kontluğunun Bizans'a satılan son toprakları Türkler arasında paylaşıldı",
   gun:"1151 (TDV yıl verir)",
@@ -1405,7 +1405,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"1151’de Râvendân ve Tel Bâşir Nûreddin, Ayıntab ve Dülûk Mesud, Samsat ve Birecik Artuklu Beyi Timurtaş tarafından zaptedildi",
   ic_not:"Urfa künyesinin t'sinden (1150) SONRA; eski kontluk topraklarının akıbeti için. taraf künyesi başka oturumdan bekleniyor: 'zengiler'" },
 
-{ odak_yer:["Tiflis"], t:"1154-01-01",
+{ kimlik:"m-005730", odak_yer:["Tiflis"], t:"1154-01-01",
   tur:"savas",
   b:"Saltuklu II. İzzeddin Saltuk Ani'de Gürcülere esir düştü",
   gun:"548/1153-54 (TDV hicrî yılı iki milâdî yıla yayar)",
@@ -1421,7 +1421,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Ani’de baskına uğrayan Saltuklular mağlûp oldu. İzzeddin Saltuk ve çok sayıda asker esir düştü.",
   ic_not:"Yıl: saltuklular 548 (1153-54) · ahlatsahlar 'Gürcü Kralı Giorgi, 1154 yılında Saltuklu Hükümdarı İzzeddin Saltuk’u ağır bir yenilgiye uğrattıktan sonra' — 1154 seçildi. Kral adı iki maddede farklı (Dimitri / Giorgi)." },
 
-{ odak_yer:["Tiflis"], t:"1155-01-01",
+{ kimlik:"m-005739", odak_yer:["Tiflis"], t:"1155-01-01",
   tur:"hukumdar",
   b:"Ermeni rahiplerin isyanıyla Fahreddin Şeddâd yerine kardeşi V. Fazl getirildi",
   gun:"1155 (TDV 550/1155 verir)",
@@ -1437,7 +1437,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Saltuk’un yerine kardeşi V. Fazl’ın geçirilmesini sağladılar (550/1155)",
   ic_not:"TDV cümlesi 'Saltuk'un yerine' diyor; bağlam Fahreddin Şeddâd'ın yerine olduğunu gösteriyor — TDV'nin kendi metninde ad karışıklığı (D211 ⑥). Iranica olayı 1154 evlilik girişimiyle başlatır." },
 
-{ odak_yer:["Tiflis"], t:"1161-01-01",
+{ kimlik:"m-005809", odak_yer:["Tiflis"], t:"1161-01-01",
   tur:"savas",
   b:"Türk beylerinin Ani kuşatması Gürcülere karşı ağır yenilgiyle bitti",
   gun:"Ağustos 1161 (Şâban 556; gün bilinmiyor) — ahlatsahlar: Ağustos 1162",
@@ -1453,7 +1453,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"birleşerek Ani’yi kuşattılar (Şâban 556 / Ağustos 1161).",
   ic_not:"🔴 TDV İÇ ÇELİŞKİ: saltuklular Şâban 556 / Ağustos 1161; ahlatsahlar 'Ani’yi kuşattılar (Ağustos 1162)'. Hicrî tarih veren saltuklular esas alındı; 1162 gizlenmedi." },
 
-{ t:"1161-01-01",
+{ kimlik:"m-005810", t:"1161-01-01",
   tur:"hukumdar",
   b:"Antakya prinkepsi Renaud de Châtillon Nûreddin'e esir düştü; yerine III. Bohemund geçti", yer_id:"Antakya",
   gun:"1161 (TDV yıl verir)",
@@ -1468,7 +1468,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Renaud’nun hâkimiyeti de 1161’de Nûreddin’e esir düşmesiyle son buldu. Yerine Konstance’ın ilk kocası Raimond’dan olan oğlu III. Bohemund geçti",
   ic_not:"taraf künyesi başka oturumdan bekleniyor: 'zengiler'" },
 
-{ odak_yer:["İznik"], t:"1162-01-01",
+{ kimlik:"m-005820", odak_yer:["İznik"], t:"1162-01-01",
   tur:"savas",
   b:"Bizans destekli Dânişmendli Yağıbasan II. Kılıcarslan'ı yendi",
   gun:"1162 (TDV yıl verir)",
@@ -1482,7 +1482,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: danismendliler (DÂNİŞMENDLİLER)",
   alinti:"II. Kılıcarslan Yağıbasan üzerine yürüdüyse de Bizans kuvvetleri tarafından desteklenen Dânişmendli ordusu önünde mağlûp oldu (1162)." },
 
-{ t:"1162-01-01",
+{ kimlik:"m-005821", t:"1162-01-01",
   tur:"fetih",
   b:"Gürcüler Kars ve Dvin'i istila edip katliam yaptı",
   gun:"1162 (TDV 'ertesi yıl' — 1161'in ertesi)",
@@ -1498,7 +1498,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Gürcüler 1161’de Ani’yi, ertesi yıl Kars ve Duvîn’i istilâ ettiler",
   ic_not:"Yıl 'ertesi yıl'dan türetildi (1161+1). Kars o sırada Saltuklu hâkimiyetinde (TDV kars genel ifade) — taraf çıkarım. 1161 Ani maddesi seddadiler-ani iskeletinde, tekrar yazılmadı." },
 
-{ t:"1163-01-01",
+{ kimlik:"m-005832", t:"1163-01-01",
   tur:"toprak-kayip",
   b:"II. Kılıcarslan ve Doğu Anadolu beyleri Dânişmendli Sivas'ı zaptetti",
   gun:"1163 (TDV yıl verir)",
@@ -1514,7 +1514,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Erzen ve Bitlis Emîri Fahreddin Devletşah ile birlikte yeniden harekete geçip Sivas üzerine yürüdü ve şehri zaptetti (1163).",
   ic_not:"🟡 TDV dilmacogullari aynı seferi 'Sivas’a kadar ilerlediyse de sonradan barış yapıldı ve herhangi bir çarpışma olmadı' diye anlatır — iki madde sonuçta ÇELİŞİR. Sivas 1172'de Zünnûn'la yine Dânişmendli; zapt geçici olmalı." },
 
-{ odak_yer:["Tiflis"], t:"1163-01-01",
+{ kimlik:"m-005833", odak_yer:["Tiflis"], t:"1163-01-01",
   tur:"savas",
   b:"Türk-İslam ittifakı Lukri yakınında Gürcüleri yendi",
   gun:"Temmuz 1163 (gün bilinmiyor)",
@@ -1530,7 +1530,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Lukri Kalesi civarında yapılan savaşta Gürcüler yenilmişler ve bütün ağırlıklarını bırakıp kaçmışlardır (Temmuz 1163).",
   ic_not:"Devletşah'ın katılımı TDV dilmacogullari'ndan: '558 (1163) yılında Gürcüler’e karşı düzenlenen yeni bir sefere'. İldeniz/Irak Selçukluları taraf yazılmadı (kapsam dışı)." },
 
-{ t:"1163-01-01",
+{ kimlik:"m-005834", t:"1163-01-01",
   tur:"kusatma",
   b:"Artuklu Kara Arslan'ın Âmid kuşatması Dânişmendli Yağıbasan'ın müdahalesiyle kalktı",
   gun:"Temmuz 1163 (Şâban 558; gün bilinmiyor)",
@@ -1546,7 +1546,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"damadı Fahreddin Karaarslan kuşatmayı kaldırıp memleketine dönmeye mecbur oldu (Şâban 558 / Temmuz 1163).",
   ic_not:"Aynı yıl üç madde (1163-01-01) — ay düzeyinde sıralama gün alanında." },
 
-{ odak_yer:["Sivas"], t:"1164-08-04",
+{ kimlik:"m-005850", odak_yer:["Sivas"], t:"1164-08-04",
   tur:"hukumdar",
   b:"Dânişmendli Yağıbasan öldü; hânedan taht kavgasına düştü",
   gun:"4 Ağustos 1164",
@@ -1560,7 +1560,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: danismendliler (DÂNİŞMENDLİLER)",
   alinti:"Yağıbasan, yardım sağlamak için damadı Çankırı Selçuklu Meliki Şâhinşah’ın yanına gitti ve 4 Ağustos 1164 tarihinde orada öldü." },
 
-{ t:"1168-01-01",
+{ kimlik:"m-005877", t:"1168-01-01",
   tur:"tabi",
   b:"Dilmaçoğlu Devletşah Mardin Artuklusu Necmeddin Alpı'ya tâbi oldu",
   gun:"1168 (TDV yıl verir)",
@@ -1575,7 +1575,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: dilmacogullari (DİLMAÇOĞULLARI)",
   alinti:"Devletşah 1168’de Mardin Artuklu hükümdarı Necmeddin Alpı’ya tâbi olmak zorunda kaldı." },
 
-{ t:"1168-01-01",
+{ kimlik:"m-005878", t:"1168-01-01",
   tur:"hukumdar",
   b:"II. İzzeddin Saltuk öldü, oğlu Nâsırüddin Muhammed Saltuklu beyi oldu",
   gun:"563/1168 (TDV yıl verir)",
@@ -1590,7 +1590,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: saltuklular (SALTUKLULAR)",
   alinti:"563’te (1168) ölen İzzeddin Saltuk’tan sonra yerine oğlu Nâsırüddin Muhammed geçti." },
 
-{ t:"1172-01-01",
+{ kimlik:"m-005920", t:"1172-01-01",
   tur:"hukumdar",
   b:"Zünnûn, Nûreddin Zengî'nin yardımıyla Sivas'ta Dânişmendli tahtına çıktı",
   gun:"567/1172 (TDV yıl verir)",
@@ -1606,7 +1606,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Zünnûn, Nûreddin’in yardımıyla Sivas’a ulaşıp Dânişmendli tahtına çıktı (567/1172).",
   ic_not:"zengi: taraf künyesi başka oturumdan bekleniyor." },
 
-{ odak_yer:["Ahlat"], t:"1174-08-11",
+{ kimlik:"m-005962", odak_yer:["Ahlat"], t:"1174-08-11",
   tur:"toprak-kazanc",
   b:"Ahlatşah II. Sökmen Sasun kalelerini üç yıllık kuşatmadan sonra aldı",
   gun:"11 Ağustos 1174",
@@ -1621,7 +1621,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: ahlatsahlar (AHLATŞAHLAR)",
   alinti:"Fakat Sökmen çok sonraları Sasunlular’ın kalelerini üç yıl kuşatarak ele geçirdi (11 Ağustos 1174)" },
 
-{ odak_yer:["Hasankeyf"], t:"1183-01-01",
+{ kimlik:"m-006059", odak_yer:["Hasankeyf"], t:"1183-01-01",
   tur:"diplomasi",
   b:"Ahlatşah, Artuklu ve Dilmaçoğlu Selâhaddin'e karşı birleşik orduya katıldı",
   gun:"579/1183 (TDV yıl verir)",
@@ -1636,7 +1636,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Selâhaddîn-i Eyyûbî’ye karşı teşkil edilen birleşik orduda II. Sökmen, Musul Hâkimi İzzeddin Mesud ve Artuklu Emîri II. İlgazi ile birlikte görev aldı (579/1183).",
   ic_not:"eyyubi: taraf künyesi başka oturumdan (ORTADOGU) bekleniyor; id tahmindir." },
 
-{ t:"1184-01-01",
+{ kimlik:"m-006078", t:"1184-01-01",
   tur:"savas",
   b:"Gürcüler Erzurum'u kuşattı, Saltuklu halkı şehri savundu",
   gun:"580/1184-85 (TDV hicrî yılı iki milâdî yıla yayar)",
@@ -1652,7 +1652,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"çevreyi yağmaladıktan sonra geri çekildi (580/1184-85).",
   ic_not:"Kral adı TDV'de 'David' — Gürcü kronolojisiyle sınanmadı." },
 
-{ t:"1185-01-01",
+{ kimlik:"m-006101", t:"1185-01-01",
   tur:"bolunme",
   b:"Artuklu İmâdüddin Ebû Bekir Harput'ta bağımsız beylik kurdu", yer_id:"Harput",
   gun:"1185 (TDV yıl verir)",
@@ -1668,7 +1668,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Harput ve çevresini kendi hâkimiyeti altına almaya ve burada bağımsız bir beylik kurmaya muvaffak oldu (1185).",
   ic_not:"Harput kolunun sonu (Ağustos 1234) artuklu iskeletinde (1234-01-01)." },
 
-{ t:"1185-01-01",
+{ kimlik:"m-006102", t:"1185-01-01",
   tur:"hanedan",
   b:"Andronikos Komnenos devrildi; Angelos hanedanı II. İsaakios ile tahta geçti",
   gun:"1185 (TDV yıl verir)",
@@ -1683,7 +1683,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: bizans (BİZANS)",
   alinti:"İktidara kısa ömürlü yeni bir hânedanın ilk temsilcisi İsaakios Angelos getirildi." },
 
-{ odak_yer:["Meyyâfârikīn"], t:"1185-07-10",
+{ kimlik:"m-006117", odak_yer:["Meyyâfârikīn"], t:"1185-07-10",
   tur:"hukumdar",
   b:"Ahlatşah II. Sökmen öldü; Meyyâfârikīn Selâhaddin'e geçti",
   gun:"10 Temmuz 1185",
@@ -1699,7 +1699,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Muhasara devam ettiği sırada Sökmen’in öldüğü haber alındı (9 Rebîülâhir 581 / 10 Temmuz 1185).",
   ic_not:"eyyubi: taraf künyesi başka oturumdan (ORTADOGU) bekleniyor. Ebü'l-Fidâ 579/1184 der; TDV İbnü'l-Esîr'in tarihini 'daha doğru' sayar. Begtemür memlük — hânedan dışı halef (hanedan etiketi)." },
 
-{ t:"1188-01-01",
+{ kimlik:"m-006166", t:"1188-01-01",
   tur:"toprak-kayip",
   b:"Selâhaddin'in seferleriyle Antakya prinkepsliği başşehirle birkaç kasabaya indi",
   gun:"1188-1189 (TDV yıl verir)",
@@ -1715,7 +1715,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Trablus Kontluğu ile Antakya Prinkepsliği sadece başşehirle birkaç kasabadan ibaret kaldı",
   ic_not:"Eyyûbî (Mısır-Suriye) künyesi yok; taraf yazılmadı. Yıl bir önceki cümleden ('Selâhaddin 1188 yılında fetihlerine devam ederek')." },
 
-{ odak_yer:["Ahlat"], t:"1193-05-18",
+{ kimlik:"m-006240", odak_yer:["Ahlat"], t:"1193-05-18",
   tur:"hanedan",
   b:"Ahlatşah Begtemür öldürüldü, damadı Hezâr Dînârî tahtı aldı",
   gun:"18 Mayıs 1193",
@@ -1730,7 +1730,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: ahlatsahlar (AHLATŞAHLAR)",
   alinti:"Begtemür, Selâhaddin’in ölümünden yaklaşık iki buçuk ay sonra, kumandanlarından biri olan damadı Bedreddin Aksungur Hezâr Dînârî tarafından öldürüldü (18 Mayıs 1193)." },
 
-{ t:"1199-01-01",
+{ kimlik:"m-006295", t:"1199-01-01",
   tur:"kusatma",
   b:"Eyyûbî el-Melikü'l-Âdil'in Mardin kuşatması başarısız kaldı",
   gun:"1199 (TDV yıl verir)",
@@ -1746,7 +1746,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Neticede Eyyûbîler mağlûp olarak Mardin’den çekildiler (1199).",
   ic_not:"eyyubi: taraf künyesi başka oturumdan (ORTADOGU) bekleniyor." },
 
-{ odak_yer:["Misis"], t:"1199-01-01",
+{ kimlik:"m-006296", odak_yer:["Misis"], t:"1199-01-01",
   tur:"tabi",
   b:"Misis, Anadolu Selçuklu Sultanı II. Süleyman Şah'a tâbi oldu",
   gun:"1199 (TDV yıl verir)",
@@ -1762,7 +1762,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Misis 1199’da Anadolu Selçuklu Sultanı II. Süleyman Şah’a tâbi oldu",
   ic_not:"İskeletteki 1199-01-06 taç maddesiyle AYNI olay değil (ayrı cümle, ayrı konu); gün bilinmiyor. · kilikya-ermeni tarafı çıkarıldı: 1199-01-01 künye f 1199-01-06 öncesi (TDV taç yılı 1198 — künye günü koordinatörde)" },
 
-{ odak_yer:["Tiflis"], t:"1202-01-01",
+{ kimlik:"m-006344", odak_yer:["Tiflis"], t:"1202-01-01",
   tur:"savas",
   b:"II. Süleyman Şah'ın Gürcistan seferi Micingerd'de yenilgiyle bitti; Mengücüklü Behram Şah esir düştü",
   gun:"Temmuz sonları 1202 (598 Zilkade başları; gün bilinmiyor)",
@@ -1778,7 +1778,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Süleyman Şah kalabalık ordusuna rağmen 598 Zilkade ayı başlarında (Temmuz sonları 1202) Erzurum-Kars arasındaki Micingerd Kalesi ovasında Gürcüler’e yenildi.",
   ic_not:"Yer adı: tugrul-sah 'Micingerd', mengucukluler 'Avnik yakınlarında'. Behram Şah fidyesiz bırakıldı (mengucukluler). Saltuklu sonu (1202-06-25) iskelette. · mükerrer birleştirildi: C50 (II. Süleyman Şah'ın Gürcistan seferi Gürcü baskınıyla bozguna döndü; Mengücüklü Behram Şah esir düştü)" },
 
-{ t:"1203-07-17",
+{ kimlik:"m-006376", t:"1203-07-17",
   tur:"isgal",
   b:"IV. Haçlı Seferi ordusu İstanbul'a girip II. İsaakios'u ve oğlunu tahta çıkardı",
   gun:"17 Temmuz 1203",
@@ -1793,7 +1793,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: bizans (BİZANS)",
   alinti:"Haçlılar 17 Temmuz 1203’te İstanbul’da II. İsaakios ve oğlunu tahta çıkardılar." },
 
-{ t:"1204-04-13",
+{ kimlik:"m-006420", t:"1204-04-13",
   tur:"kurulus",
   b:"Mikail Angelos Arta merkezli Epir Despotluğu'nu kurdu",
   gun:"1204 (TDV yıl verir) — gün komşudan: İstanbul'un düşüşü 13 Nisan 1204 (alt sınır)",
@@ -1809,7 +1809,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"II. İsaakios’un kuzeni Mikhail Angelos merkezi Arta olmak üzere Epiros Devleti’ni tesis etti.",
   ic_not:"gün komşudan: İstanbul'un düşüşü · TDV haclilar. Kuruluş zapttan SONRADIR (Britannica 'effective control after 1204'); bu gün kuruluşun alt sınırıdır, kaynak günü değil (koordinatörün İznik kararıyla aynı yöntem). epir-despotlugu künyesinin kronolojisi boş olduğu için mükerrer değil." },
 
-{ t:"1205-01-01",
+{ kimlik:"m-006438", t:"1205-01-01",
   tur:"fetih",
   b:"Marco Sanudo Nakşa adasını ve çevresini ele geçirdi",
   gun:"1205 (TDV yıl verir)",
@@ -1825,7 +1825,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Venedikli Marco Sanudo 1205’te sekiz gemiyle adayı ve yakın çevresini ele geçirdi",
   ic_not:"⚠ künye f=1207-01-01; bu madde künye penceresinden ÖNCEDİR (dukalık unvanı öncesi fiilî zapt). Kapı pencere dışı maddeyi reddederse künye f'nin 1205'e çekilmesi koordinatör kararıdır (kunye_B notu). · 🔴 naksa-dukaligi f=1207 öncesi (TDV fiilî zapt 1205) — künye f→1205 genişletmesi koordinatöre soruldu" },
 
-{ t:"1205-04-15",
+{ kimlik:"m-006452", t:"1205-04-15",
   tur:"savas",
   b:"Edirne Savaşı: Latin ordusu Bizans-Bulgar kuvvetlerine yenildi",
   gun:"15 Nisan 1205",
@@ -1841,7 +1841,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"15 Nisan 1205’te Latin ordusu Bizans-Bulgar müşterek kuvvetleri tarafından burada mağlûp edildi.",
   ic_not:"kişiler (Baudouin'in esir düşmesi, Kaloyan) TDV edirne cümlesinde YOK — yaygın bilgidir; kapı isterse 'kisiler' alanını boşaltsın." },
 
-{ t:"1207-01-01",
+{ kimlik:"m-006475", t:"1207-01-01",
   tur:"fetih",
   b:"I. Keyhusrev Denizli ve Antalya yörelerini fethetti",
   gun:"603/1207 (TDV yıl verir)",
@@ -1857,7 +1857,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Gıyâseddin Keyhusrev’in ikinci sultanlığı döneminde Denizli ve Antalya yöreleri ele geçirildi (603/1207).",
   ic_not:"Antalya'yı elinde tutan taraf TDV cümlesinde yok — taraf yazılmadı. Ermeni Krallığı'nın bağlanması yılsız, madde açılmadı." },
 
-{ odak_yer:["İznik"], t:"1211-01-01",
+{ kimlik:"m-006538", odak_yer:["İznik"], t:"1211-01-01",
   tur:"savas",
   b:"Antiokhia (Menderes) Savaşı: I. Gıyâseddin Keyhusrev, Laskaris'e karşı savaşta öldü",
   gun:"Haziran 1211 (gün bilinmiyor)",
@@ -1873,7 +1873,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Denizli-Lâdik arasındaki Antiokhia şehri civarında yapılan savaşta Selçuklu ordusu galip durumda iken askerler yağmaya girişti.",
   ic_not:"TDV 'Zilhicce 607 / Haziran 1211' — ay biliniyor, gün yok. TDV alasehir savaşın 'muhtemelen' Alaşehir yakınında olduğunu söyler — yer tartışmalı." },
 
-{ t:"1214-01-01",
+{ kimlik:"m-006565", t:"1214-01-01",
   tur:"fetih",
   b:"I. Keykâvus Sinop'u fethetti",
   gun:"611/1214 (TDV yıl verir)",
@@ -1889,7 +1889,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Keykâvus Sinop Limanı’nı fethetti (611/1214).",
   ic_not:"trabzon-rum taraflığı ÇIKARIMDIR: pervaneogullari Sinop'un 1259'da 'tekrar' Trabzon hâkimiyetine girdiğini söyler, yani 1214 öncesi de Trabzon'daydı. Doğrudan cümle bulunamadı." },
 
-{ t:"1214-01-01",
+{ kimlik:"m-006566", t:"1214-01-01",
   tur:"antlasma",
   b:"İznik ile Latin İmparatorluğu arasındaki sınırı çizen antlaşma (Nymphaion)", yer_id:"İznik",
   gun:"yaklaşık 1214 (Britannica 'c. 1214')",
@@ -1904,7 +1904,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Theodore signed a treaty (c. 1214) defining the frontiers between the Greek empire of Nicaea and the Latin empire of Constantinople.",
   ic_not:"'Nymphaion' adı kaynakta YOK (yalnız 'a treaty'); başlıktaki parantez kaldırılabilir. 'c. 1214' — yıl yaklaşık." },
 
-{ odak_yer:["Trabzon"], t:"1214-01-01",
+{ kimlik:"m-006567", odak_yer:["Trabzon"], t:"1214-01-01",
   tur:"toprak-kazanc",
   b:"Theodoros Laskaris Trabzon Rum İmparatorluğu'nun batı topraklarının çoğunu ilhak etti",
   gun:"yaklaşık 1214 (Britannica, antlaşmadan sonra)",
@@ -1919,7 +1919,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Theodore then annexed much of the territory of Trebizond.",
   ic_not:"Britannica yıl vermez; 'then' = c.1214 antlaşmasından sonra. Yıl bu sıralamadan türetildi — zayıf; kapı isterse bulunamadi'ya alınsın. Paflagonya/David Komnenos adı kaynakta yok (d'de yalnız 'David Comnenus, a rival Greek emperor in Trebizond' Britannica'da geçer)." },
 
-{ t:"1214-01-01",
+{ kimlik:"m-006568", t:"1214-01-01",
   tur:"toprak-kazanc",
   b:"Epir Despotluğu Venedik'in Korfu kolonisini ilhak etti",
   gun:"1214 (Britannica yıl verir)",
@@ -1933,7 +1933,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"Britannica 'Ionian Islands' (britannica.com/place/Ionian-Islands)",
   alinti:"in 1214 the Greek despotate of Epirus annexed the first Venetian colony" },
 
-{ t:"1214-11-02",
+{ kimlik:"m-006577", t:"1214-11-02",
   tur:"toprak-kayip",
   b:"I. İzzeddin Keykâvus Sinop'u Trabzon Komnenoslarından aldı",
   gun:"2 Kasım 1214",
@@ -1949,7 +1949,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Trabzon’daki Komnenoslar’ın egemenliğine giren Sinop, I. İzzeddin Keykâvus tarafından fethedildi (26 Cemâziyelâhir 611 / 2 Kasım 1214).",
   ic_not:"tâbilik aralığı TDV trabzon: 'Selçuklular 1214-1243'." },
 
-{ odak_yer:["Yanya"], t:"1215-01-01",
+{ kimlik:"m-006584", odak_yer:["Yanya"], t:"1215-01-01",
   tur:"hukumdar",
   b:"Theodoros Angelos Epir'in başına geçti",
   gun:"1215 (TDV yıl verir)",
@@ -1964,7 +1964,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Epiros Devleti, kurucusunun kardeşi Theodoros Angelos’un (1215-1230) idaresinde en parlak dönemini yaşıyordu",
   ic_not:"Britannica 'half brother' der, TDV 'kardeşi'." },
 
-{ odak_yer:["İstanbul"], t:"1216-01-01",
+{ kimlik:"m-006599", odak_yer:["İstanbul"], t:"1216-01-01",
   tur:"hukumdar",
   b:"Latin İmparatoru Henri öldü",
   gun:"1216 (Britannica yıl verir)",
@@ -1979,7 +1979,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"After Henry’s death (1216), Theodore strengthened his ties to the Latin empire by taking as his third wife Maria, daughter of the empress Yolande",
   ic_not:"'Edirne yenilgisinden sonra toparlayan' ifadesi kaynakta yok — d'den çıkarılabilir." },
 
-{ odak_yer:["Sis"], t:"1216-01-01",
+{ kimlik:"m-006600", odak_yer:["Sis"], t:"1216-01-01",
   tur:"savas",
   b:"I. İzzeddin Keykâvus Kilikya'ya sefer düzenledi",
   gun:"1216 (TDV yıl verir)",
@@ -1994,7 +1994,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: misis (MİSİS)",
   alinti:"I. İzzeddin Keykâvus 1216’da Kilikya üzerine bir sefer düzenledi ve zengin ganimetlerle geri döndü" },
 
-{ odak_yer:["Sis"], t:"1219-01-01",
+{ kimlik:"m-006643", odak_yer:["Sis"], t:"1219-01-01",
   tur:"hanedan",
   b:"I. Hethum dönemi başladı (1219-1270); Hetumî hânedanı Rubenîlerin yerini aldı",
   gun:"1219 (TDV dönem aralığı 1219-1270 verir)",
@@ -2010,7 +2010,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Şehir en parlak dönemini I. Hethum zamanında (1219-1270) yaşadı",
   ic_not:"🟡 TDV yalnız dönem aralığı verir; 1219 II. Levon'un ölümü, Hethum'un tahta çıkışı/evliliği için 1226 diyen kaynaklar var — AÇILAMADI. Hânedan değişiminin kesin yılı ölçülemedi; Britannica özeti 'Rubenids ... ruled ... until 1226' der (açılamadı)." },
 
-{ t:"1220-01-01",
+{ kimlik:"m-006657", t:"1220-01-01",
   tur:"tabi",
   b:"Kastamonu beyi Hüsâmeddin Çoban I. Keykubad'a bağlılık bildirip menşurunu yeniletti",
   gun:"616/1219-20 (TDV hicrî yılı iki milâdî yıla yayar)",
@@ -2026,7 +2026,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"616’da (1219-20) I. Alâeddin Keykubad’ın tahta çıkışında Konya’ya giderek ona bağlılığını arzetmiş ve Kastamonu Beyliği menşurunu yeniletmiştir.",
   ic_not:"Yıl: selcuklular hükümdar tablosu Keykubad'ı '616 (1220)'ye koyar; 1220 seçildi." },
 
-{ t:"1222-01-01",
+{ kimlik:"m-006702", t:"1222-01-01",
   tur:"hukumdar",
   b:"III. İoannis Vatatzis İznik tahtına geçti", yer_id:"İznik",
   gun:"1222 (TDV yıl verir)",
@@ -2040,7 +2040,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: bizans (BİZANS) · Britannica 'John III Ducas Vatatzes'",
   alinti:"Yerine geçen damadı III. İoannis Vatatzis (1222-1254)" },
 
-{ t:"1225-01-01",
+{ kimlik:"m-006735", t:"1225-01-01",
   tur:"hukumdar",
   b:"Mengücüklü Fahreddin Behram Şah öldü, Erzincan'da Alâeddin Dâvud Şah başa geçti",
   gun:"1225 (TDV yıl verir)",
@@ -2056,7 +2056,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Fahreddin Behram Şah, Uluğ Keykubad’ın hükümdarlığının ilk yıllarını da gördükten sonra 1225 yılında vefat etti.",
   ic_not:"Aynı yıl (1225) Erzurum'da Tuğrul Şah öldü, Cihan Şah geçti (TDV saltuklular) — Erzurum Selçuklu içinde sayıldığı için madde açılmadı." },
 
-{ t:"1225-01-01",
+{ kimlik:"m-006736", t:"1225-01-01",
   tur:"savas",
   b:"Selânik İmparatoru Theodoros, Vatatzis'in Edirne'yi alma girişimini bozdu",
   gun:"1225 (Britannica 'later that year')",
@@ -2072,7 +2072,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"John’s forces were routed by Theodore when they attempted to take Adrianople later that year.",
   ic_not:"'that year' = önceki cümlede Theodoros'un Selânik'i alıp imparator ilan edildiği '(1225)'." },
 
-{ t:"1225-01-01", yer_id:"Dvin",
+{ kimlik:"m-006737", t:"1225-01-01", yer_id:"Dvin",
   tur:"fetih",
   b:"Celâleddin Hârizmşah Dvin'i zaptetti",
   gun:"1225 (TDV 622/1225 verir)",
@@ -2088,7 +2088,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Diplomatik teşebbüslerinden bir sonuç alamayınca 622’de (1225) Duvîn’i zaptetti",
   ic_not:"taraf künyesi başka oturumdan bekleniyor: 'harezmsahlar'" },
 
-{ t:"1227-01-01",
+{ kimlik:"m-006767", t:"1227-01-01",
   tur:"fetih",
   b:"Celâleddin Hârizmşah Tiflis'i fethetti",
   gun:"Nisan 1227 (TDV Rebîülâhir 624 / Nisan 1227 verir; gün bilinmiyor)",
@@ -2104,7 +2104,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Ertesi yıl tekrar Gürcistan seferine çıkan Celâleddin Hârizmşah Tiflis’i fethetti (Rebîülâhir 624 / Nisan 1227)",
   ic_not:"Ay biliniyor (Nisan), gün yok → 01-01. taraf künyesi başka oturumdan bekleniyor: 'harezmsahlar'" },
 
-{ t:"1228-01-01",
+{ kimlik:"m-006786", t:"1228-01-01",
   tur:"kusatma",
   b:"Selçuklu kuşatması: Trabzon düşmedi, Gıyâseddin Keyhusrev esir düştü",
   gun:"1228 (TDV 625/1228)",
@@ -2120,7 +2120,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Denizden ve karadan kuşatılan Trabzon ele geçirilemedi; Gıyâseddin Keyhusrev esir düştü, ardından antlaşma yapıldı ve serbest bırakıldı (625/1228).",
   ic_not:"TDV kendi Milâdî karşılığını verir (1228). Kuşatmayı yapanın kimliği tartışmalıdır (literatürde komutan/Melik Mugîsüddin anılır); TDV'deki haliyle yazıldı." },
 
-{ t:"1229-01-01",
+{ kimlik:"m-006807", t:"1229-01-01",
   tur:"savas",
   b:"Celâleddin Hârizmşah Gürcü-Ermeni-Kıpçak müttefiklerini yenip yeniden Tiflis'e girdi",
   gun:"1229 (TDV 627/1229 verir)",
@@ -2136,7 +2136,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Gürcü ordusunu bozguna uğratıp Tiflis’e girdi (627/1229)",
   ic_not:"taraf künyesi başka oturumdan bekleniyor: 'harezmsahlar'" },
 
-{ t:"1231-01-01",
+{ kimlik:"m-006848", t:"1231-01-01",
   tur:"isgal",
   b:"Moğollar Gürcistan'a girdi; Kraliçe Rusudan Tiflis'i terk etti",
   gun:"1231 (TDV yıl verir)",
@@ -2152,7 +2152,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"İlk defa 1220’de Gürcüler’i bozguna uğratan Moğollar 1231’de Gürcistan’a girdiler",
   ic_not:"İskeletteki 1220 'Moğol istilaları başladı' maddesinden ayrı olay." },
 
-{ odak_yer:["Tiflis"], t:"1232-01-01",
+{ kimlik:"m-006861", odak_yer:["Tiflis"], t:"1232-01-01",
   tur:"savas",
   b:"Selçuklu kumandanları Gürcistan'a sefer yaptı; Rusudan barış isteyip kızını Selçuklu şehzadesine nikâhladı",
   gun:"1232 (TDV yıl verir)",
@@ -2166,7 +2166,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: gurcistan (GÜRCİSTAN)",
   alinti:"1232’de Kemâleddin Kâmyâr ile Mübârizüddin Çavlı Gürcistan’a sefer düzenlemiş ve bazı kaleleri ele geçirmişlerdi" },
 
-{ t:"1235-01-01",
+{ kimlik:"m-006895", t:"1235-01-01",
   tur:"toprak-kazanc",
   b:"İznik İmparatoru III. İoannis Gelibolu'yu Latinlerden aldı",
   gun:"1235 (TDV yıl verir)",
@@ -2182,7 +2182,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Bir süre sonra İznik İmparatoru III. Ioannes tarafından geri alındı (1235).",
   ic_not:"'köprübaşı' yorumu kaynakta yok." },
 
-{ t:"1235-01-01",
+{ kimlik:"m-006896", t:"1235-01-01",
   tur:"kusatma",
   b:"Vatatzis ile II. İvan Asen İstanbul'u kuşattı",
   gun:"1235 (Britannica yıl verir)",
@@ -2198,7 +2198,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Allied with the Bulgarian tsar John Asen II, John III defeated Theodore in battle (1230) and besieged Constantinople in 1235.",
   ic_not:"Britannica aynı cümlede Klokotnica'yı (1230) Vatatzis'e yazar; TDV bizans ve Britannica 'Despotate of Epirus' Theodoros'u II. İvan Asen'in yendiğini söyler — Britannica kendi içinde tutarsız; 1230 bu maddeye alınmadı. 'barış 1237' Britannica: 'A peace was arranged in 1237'." },
 
-{ odak_yer:["Yanya"], t:"1236-01-01",
+{ kimlik:"m-006916", odak_yer:["Yanya"], t:"1236-01-01",
   tur:"hukumdar",
   b:"II. Mikail Epir'in başına geçti",
   gun:"1236 (Britannica yıl verir)",
@@ -2212,7 +2212,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"Britannica 'Despotate of Epirus' (britannica.com/place/Despotate-of-Epirus)",
   alinti:"Under Michael II (reigned 1236–71), Epirus was greatly reduced" },
 
-{ t:"1239-01-01",
+{ kimlik:"m-006970", t:"1239-01-01",
   tur:"hukumdar",
   b:"Hısnıkeyfâ Eyyûbî kolunda el-Melikü'l-Muazzam Turan Şah başa geçti",
   gun:"636/1239 (TDV yıl verir)",
@@ -2228,7 +2228,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Hısnıkeyfâ ve Âmid Kolu el-Melikü’s-Sâlih Necmeddin Eyyûb 629 (1232) el-Melikü’l-Muazzam Turan Şah 636 (1239)",
   ic_not:"Yalnız TABLO satırına dayanır; anlatıdaki Mısır'a geçiş eyyubiler gövdesinden (1249, Turan Şah 'Hısnıkeyfâ’da bulunan büyük oğlu')." },
 
-{ t:"1240-01-01",
+{ kimlik:"m-006985", t:"1240-01-01",
   tur:"toprak-kayip",
   b:"Âmid Anadolu Selçuklu topraklarına katıldı",
   gun:"1240 (TDV yıl verir)",
@@ -2244,7 +2244,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Keyhusrev’in hükümdarlığının ilk yıllarında Âmid Selçuklu topraklarına katıldı (1240).",
   ic_not:"🟡 Âmid'in kimden alındığı TDV cümlesinde YOK. eyyubi-hisnikeyfa taraflığı ÇIKARIMDIR: eyyubiler tablosu kolu 'Hısnıkeyfâ ve Âmid Kolu' diye adlandırır ve el-Kâmil 1232'de Âmid'i almıştı. Kapıda doğrulanmadıysa taraf düşürülsün." },
 
-{ t:"1240-01-01", yer_id:"Malatya",
+{ kimlik:"m-006986", t:"1240-01-01", yer_id:"Malatya",
   tur:"isyan",
   b:"Baba İshak önderliğinde Türkmen ayaklanması",
   gun:"1240 (TDV yıl verir)",
@@ -2260,7 +2260,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Malatya bölgesindeki Türkmenler 1240 yılında Horasanlı Baba İshak’ın işareti üzerine ayaklanıp devlet kuvvetlerini mağlûp ettiler",
   ic_not:"🟡 germiyanogullari isyanı 1239'a koyar ('1239’da Baba İshak isyanı sırasında'); selcuklular 1240. selcuklular esas." },
 
-{ t:"1243-01-01",
+{ kimlik:"m-007036", t:"1243-01-01",
   tur:"tabi",
   b:"Trabzon Rum İmparatorluğu Moğol tâbiliğine geçti",
   gun:"1243 (TDV yıl verir)",
@@ -2275,7 +2275,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"vasal statüsünü kabul etme arzuları da (Selçuklular 1214-1243, 1243’ten sonra Moğollar",
   ic_not:"Kösedağ bağlantısı TDV trabzon cümlesinde yok (TDV sinop'ta 'Kösedağ Savaşı (1243)' geçer) — d'deki bağ yorum sayılabilir." },
 
-{ odak_yer:["Sis"], t:"1243-01-01",
+{ kimlik:"m-007037", odak_yer:["Sis"], t:"1243-01-01",
   tur:"tabi",
   b:"Kilikya Ermeni Krallığı Moğollara tâbi oldu",
   gun:"1243 (TDV yıl verir)",
@@ -2290,7 +2290,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"1243’ten itibaren Kilikya İlhanlılar’a tâbiiyet arzetti",
   ic_not:"İskeletteki 1247 ittifak maddesinden ayrı olay (tâbiiyetin başlangıcı). 'İlhanlılar' TDV'nin sözü; 1243'te İlhanlı künyesi yok (f 1256)." },
 
-{ odak_yer:["Tiflis"], t:"1243-01-01",
+{ kimlik:"m-007038", odak_yer:["Tiflis"], t:"1243-01-01",
   tur:"tabi",
   b:"Kraliçe Rusudan Büyük Moğol Hanı'nı resmen metbû tanıdı",
   gun:"1243 (TDV yıl verir)",
@@ -2304,7 +2304,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: gurcistan (GÜRCİSTAN)",
   alinti:"haraç ödeyerek onlara tâbi olmayı kabul etti ve 1243’te Büyük Han’ı resmen metbû tanıdı" },
 
-{ odak_yer:["Balyabadra (Patras)"], t:"1246-01-01",
+{ kimlik:"m-007074", odak_yer:["Balyabadra (Patras)"], t:"1246-01-01",
   tur:"hukumdar",
   b:"II. Guillaume de Villehardouin Ahaya prinkepsi oldu",
   gun:"1246 (Britannica yıl verir)",
@@ -2318,7 +2318,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"Britannica 'Greece — Athens, Thebes, and Corinth' · TDV: mora (MORA)",
   alinti:"The principality was at its most successful under its prince William II Villehardouin (1246–78)" },
 
-{ t:"1249-01-01",
+{ kimlik:"m-007121", t:"1249-01-01",
   tur:"hukumdar",
   b:"Hısnıkeyfâ Eyyûbî kolunda el-Melikü'l-Muvahhid Takıyyüddin başa geçti",
   gun:"647/1249 (TDV yıl verir)",
@@ -2334,7 +2334,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"el-Melikü’l-Muvahhid Takıyyüddin 647 (1249)",
   ic_not:"Tablo satırı + gövdedeki 23 Kasım 1249 (el-Sâlih'in ölümü). Takıyyüddin'in başa geçiş günü bilinmiyor; 1249-11-23 SONRASI olmalı ama gün yazılmadı." },
 
-{ t:"1249-01-01",
+{ kimlik:"m-007122", t:"1249-01-01",
   tur:"bolunme",
   b:"Anadolu Selçuklularında üç kardeşin müşterek saltanatı başladı",
   gun:"1249 (TDV yıl verir)",
@@ -2349,7 +2349,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: selcuklular (SELÇUKLULAR)",
   alinti:"Böylece Anadolu Selçuklu Devleti tarihinde müşterek saltanat devri başladı (1249-1254)." },
 
-{ odak_yer:["İznik"], t:"1254-11-03",
+{ kimlik:"m-007215", odak_yer:["İznik"], t:"1254-11-03",
   tur:"hukumdar",
   b:"III. İoannis Vatatzis öldü; II. Theodoros Laskaris İznik tahtına geçti",
   gun:"3 Kasım 1254",
@@ -2365,7 +2365,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"died November 3, 1254, Nymphaion [modern Kemalpaşa, Turkey]",
   ic_not:"TDV: 'II. Theodoros Laskaris’in (1254-1258) kısa saltanat devresi İznik Devleti’nin dış siyasetinde önemli bir değişiklik yapmadı.'" },
 
-{ t:"1255-01-01",
+{ kimlik:"m-007219", t:"1255-01-01",
   tur:"antlasma",
   b:"İznik ile Anadolu Selçuklu ittifakı Alaşehir'de yenilendi",
   gun:"1255 (TDV yıl verir)",
@@ -2381,7 +2381,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"1255’te, İznik İmparatoru II. Laskaris ile II. İzzeddin Keykâvus ittifak antlaşmalarını yine burada yenilediler.",
   ic_not:"'Moğol baskısı altındaki' ifadesi bu cümlede yok — bağlam; d'den çıkarılabilir." },
 
-{ t:"1256-01-01",
+{ kimlik:"m-007234", t:"1256-01-01",
   tur:"savas",
   b:"II. Keykâvus Aksaray yakınında Sultanhanı'nda Baycu'ya yenildi", yer_id:"Aksaray",
   gun:"654/1256 (TDV yıl verir)",
@@ -2397,7 +2397,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Aksaray yakınlarında Sultanhanı’nda meydana gelen savaşta mağlûp oldu (654/1256).",
   ic_not:"Karaman kuruluşu (1256-01-01) karaman iskeletinde — tekrarlanmadı, anlatıda anıldı." },
 
-{ t:"1259-01-01",
+{ kimlik:"m-007291", t:"1259-01-01",
   tur:"toprak-kayip",
   b:"Sinop yeniden Trabzon Rum İmparatorluğu'na geçti",
   gun:"657/1259 (TDV yıl verir)",
@@ -2412,7 +2412,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Anadolu Selçuklu Sultanı I. İzzeddin Keykâvus tarafından fethedilen Sinop (611/1214) daha sonra tekrar Trabzon Rum İmparatorluğu hâkimiyetine girmişti (657/1259).",
   ic_not:"'Ülke ikiye bölündü (657/1259)' selcuklular'dan; ayrı madde açılmadı (Selçuklu tavanı). · mükerrer birleştirildi: B30 (Trabzon Rumları Sinop'ta kısa süre yeniden egemenlik kurdu)" },
 
-{ t:"1259-01-01",
+{ kimlik:"m-007292", t:"1259-01-01",
   tur:"hanedan",
   b:"Mihail Palaiologos İznik'te imparator taç giydi; Palaiologos hanedanı başladı",
   gun:"1259 başı (Britannica 'early in 1259'; gün bilinmiyor)",
@@ -2428,7 +2428,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Gradually usurping more and more authority, Michael seized the throne and early in 1259 was crowned emperor",
   ic_not:"TDV '(1258-1282)' müşterek imparatorluk; hükümdar listesi 'VIII. Mikhail Palaiologos 1259-1282'. Britannica 'co-emperor with John in 1258' da der. İznik iskeletindeki 1259 Pelagonia maddesi ayrı olaydır." },
 
-{ odak_yer:["İznik"], t:"1259-01-01",
+{ kimlik:"m-007293", odak_yer:["İznik"], t:"1259-01-01",
   tur:"toprak-kayip",
   b:"Epir'in büyük kısmı İznik denetimine geçti",
   gun:"1259 (Britannica yıl verir)",
@@ -2442,7 +2442,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"In 1259 much of Epirus came under Nicaean control, but this was lost by 1264.",
   ic_not:"'Pelagonia yenilgisinin ardından' bağlantısı cümlede yok (Pelagonia 1259 ayrı maddede)." },
 
-{ t:"1260-01-01",
+{ kimlik:"m-007324", t:"1260-01-01",
   tur:"tabi",
   b:"Moğollar Mardin'i aldı; Artuklu Kara Arslan Moğol hâkimiyetini tanıdı",
   gun:"1260 (TDV yıl verir)",
@@ -2458,7 +2458,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Bu sırada Necmeddin Gazi de hastalığa yakalandı ve öldü, yerine oğlu Kara Arslan geçti (1260).",
   ic_not:"Kuşatmanın başlangıcı: 'Hülâgû 1257’de ... görevlendirdi' — birlik Hülâgû'ya bağlı, ilhanli (f 1256) taraf." },
 
-{ t:"1260-01-01",
+{ kimlik:"m-007325", t:"1260-01-01",
   tur:"isgal",
   b:"Moğollar Hasankeyf'i işgal etti",
   gun:"658/1260 (TDV yıl verir)",
@@ -2473,7 +2473,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"658’de (1260) Moğollar’ın işgal ve kısmen tahribine mâruz kalan şehirde Eyyûbî emîrleri birçok vakıf eser inşa ettirmişlerdir.",
   ic_not:"Kolun Moğollara tâbi olup olmadığı TDV cümlesinde yok; 'işgal' yazıldı, 'son' değil." },
 
-{ t:"1261-01-01",
+{ kimlik:"m-007362", t:"1261-01-01",
   tur:"tabi",
   b:"IV. Kılıcarslan tek başına tahta geçince Karaman Bey'e beylik verdi",
   gun:"659/1261 (TDV yıl verir)",
@@ -2489,7 +2489,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Kılıcarslan 659’da (1261) tek başına tahta geçince Karaman’a beylik vermiş, kardeşi Bunsuz’u da emîr-i cândâr tayin etmiştir.",
   ic_not:"🟡 selcuklular IV. Kılıcarslan'ın tek başına saltanatını '660 (1262)' ve Keykâvus'un Bizans'a sığınmasını '660/1262' diye verir; karamanogullari 659/1261. Karaman maddesi esas." },
 
-{ t:"1261-01-01",
+{ kimlik:"m-007363", t:"1261-01-01",
   tur:"tabi",
   b:"Nakşa (Takımadalar) Dukalığı Ahaya'nın metbuluğuna geçti",
   gun:"1261 (Britannica yıl verir)",
@@ -2504,7 +2504,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Initially under the overlordship of the Latin emperor at Constantinople, the duchy later transferred its allegiance to Achaea in 1261",
   ic_not:"Britannica aynı cümlede 1267'de Napoli'ye geçişi de verir; napoli künyesi f=1282 olduğu için yazılmadı (bkz. notlar)." },
 
-{ t:"1261-08-15",
+{ kimlik:"m-007375", t:"1261-08-15",
   tur:"hukumdar",
   b:"VIII. Mihail Palaiologos Ayasofya'da taç giydi",
   gun:"15 Ağustos 1261",
@@ -2520,7 +2520,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Mikhail’in 15 Ağustos 1261’de Ayasofya’da taç giymesiyle iktidar imparatorluğun sonuna kadar hüküm sürecek yeni bir hânedanın eline geçiyordu",
   ic_not:"bizans iskeletindeki 1261-07-25 maddesi (İstanbul'un geri alınışı) ayrı olaydır; bu taç giymedir." },
 
-{ t:"1262-01-01",
+{ kimlik:"m-007382", t:"1262-01-01",
   tur:"hanedan",
   b:"İnançoğlu Mehmed Bey Selçuklu-İlhanlı ordusuna yenilip öldürüldü, Türkmenlerin başına damadı Ali Bey geçti",
   gun:"1262 (TDV yıl verir)",
@@ -2535,7 +2535,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: inancogullari (İNANÇOĞULLARI)",
   alinti:"1262’de Anadolu Selçuklu ve İlhanlı ordusu Mehmed Bey’in üzerine yürümüş, damadı Ali Bey’in ihanetiyle Mehmed Bey yenilmiş ve Uluborlu’da öldürülmüş" },
 
-{ t:"1263-01-01",
+{ kimlik:"m-007393", t:"1263-01-01",
   tur:"hukumdar",
   b:"Karaman Bey öldü (bir rivayete göre Ermenilerle savaşta aldığı yaralardan)",
   gun:"1263 (TDV yıl verir; rivayet)",
@@ -2551,7 +2551,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Bir rivayete göre de Ermeni Krallığı ile yaptığı bir savaşta aldığı yaralar yüzünden ölmüştür (1263).",
   ic_not:"⚠️ Yıl ve sebep TDV'de 'bir rivayete göre' — tek rivayete dayanır. kilikya-ermeni taraflığı da aynı rivayete bağlı." },
 
-{ odak_yer:["Karabiga"], t:"1263-01-01",
+{ kimlik:"m-007394", odak_yer:["Karabiga"], t:"1263-01-01",
   tur:"savas",
   b:"VIII. Mihail Mora'ya 6000 Selçuklu paralı askeri getirdi",
   gun:"1263 baharı (gün bilinmiyor)",
@@ -2566,7 +2566,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: mora (MORA)",
   alinti:"Melik ve Salik (Sâlih) önderliğinde 6000 kişiden oluşan paralı Selçuklu Türk askerini Mora’ya getirtti (1263 baharı)." },
 
-{ t:"1264-01-01", yer_id:"Mora (Tripoliçe)",
+{ kimlik:"m-007414", t:"1264-01-01", yer_id:"Mora (Tripoliçe)",
   tur:"savas",
   b:"Makryplagi Savaşı: Frank-Türk ordusu Bizanslıları yendi",
   gun:"1264 (TDV yıl verir)",
@@ -2581,7 +2581,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: mora (MORA)",
   alinti:"1264’te Frank-Türk ordusu Bizanslılar’ı Makryplagi Boğazı’nda yapılan savaşta mağlûp etti." },
 
-{ t:"1265-01-01",
+{ kimlik:"m-007420", t:"1265-01-01",
   tur:"tabi",
   b:"VIII. Mihail Yanya'yı alarak Epir'e Bizans üstünlüğünü tanıttı",
   gun:"1265 (TDV yıl verir)",
@@ -2597,7 +2597,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"1265’te Yanya’yı zaptederek Epiros’a imparatorluğun hâkimiyetini kabul ettirdi.",
   ic_not:"ÇELİŞKİ: Britannica 'in 1264 Michael was forced to recognize the suzerainty of Michael VIII' der; TDV esas (1265)." },
 
-{ t:"1266-01-01",
+{ kimlik:"m-007429", t:"1266-01-01",
   tur:"toprak-kazanc",
   b:"Muînüddin Pervâne Sinop'u Trabzon Rumlarından geri aldı",
   gun:"664/1266 (TDV yıl verir)",
@@ -2613,7 +2613,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Yaklaşık bir yıl süreyle karadan ve denizden kuşattığı şehri 664 (1266) yılında ele geçirdi.",
   ic_not:"pervane künyesi 1277'de başladığı için taraf yazılmadı (künye aşımı olurdu). Aynı yıl IV. Kılıcarslan'ın Pervâne tarafından öldürtülmesi (664/1266) anlatıda anılmadı; ayrı madde açılmadı (Selçuklu tavanı). · mükerrer birleştirildi: B36 (Muînüddin Süleyman Pervâne Sinop'u Trabzon Rumlarından geri aldı)" },
 
-{ odak_yer:["Tarsus","Adana","Misis"], t:"1266-08-24",
+{ kimlik:"m-007453", odak_yer:["Tarsus","Adana","Misis"], t:"1266-08-24",
   tur:"savas",
   b:"Mari Savaşı: Memlükler Ermenileri yendi, Sis'i yağmaladı; Misis, Adana, Ayas ve Tarsus'u ele geçirdi",
   gun:"24 Ağustos 1266 (TDV gün verir)",
@@ -2629,7 +2629,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"İki ordu Çukurova’da şiddetli bir savaşa tutuştu (24 Ağustos 1266)",
   ic_not:"TDV haclilar: Memlükler şehirleri 'yakıp yıktıktan sonra ... geri döndüler' — kalıcı ilhak değil; haritada toprak kaybı olarak işlenmemeli. İskeletteki 1260 ve 1269 maddelerinden ayrı olay." },
 
-{ t:"1274-01-01",
+{ kimlik:"m-007544", t:"1274-01-01",
   tur:"diplomasi",
   b:"Lyon Konsili: Bizans kiliselerin birleşmesini ve papanın üstünlüğünü kabul etti",
   gun:"1274 (TDV yıl verir)",
@@ -2644,7 +2644,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: bizans (BİZANS) · Britannica 'Michael VIII Palaeologus'",
   alinti:"Lyon Konsili’nde (1274) papanın üstünlüğünü tanımak zorunda kaldı." },
 
-{ odak_yer:["Ermenek"], t:"1276-01-01",
+{ kimlik:"m-007575", odak_yer:["Ermenek"], t:"1276-01-01",
   tur:"isyan",
   b:"Karamanoğulları Beylerbeyi Hatiroğlu'nun Moğollara karşı isyanına katıldı",
   gun:"675/1276 (TDV yıl verir)",
@@ -2658,7 +2658,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kaynak:"TDV: karamanogullari (KARAMANOĞULLARI)",
   alinti:"Baskılara dayanamayan Beylerbeyi Hatiroğlu Moğollar’a karşı isyan edince Karamanoğulları da ona katıldılar (675/1276)." },
 
-{ t:"1277-01-01",
+{ kimlik:"m-007590", t:"1277-01-01",
   tur:"savas",
   b:"Baybars Elbistan'da Moğolları ağır yenilgiye uğratıp Kayseri'ye girdi",
   gun:"Nisan 1277 (Zilkade 675; gün bilinmiyor)",
@@ -2674,7 +2674,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Elbistan ovasında meydana gelen savaşta Moğollar ağır bir yenilgiye uğradı (Zilkade 675 / Nisan 1277).",
   ic_not:"Pervâne'nin öldürülüşü pervane künyesinin kuruluşunu tetikledi (pervane iskeleti 1277-01-01) — o madde tekrarlanmadı." },
 
-{ odak_yer:["Ermenek"], t:"1277-01-01",
+{ kimlik:"m-007591", odak_yer:["Ermenek"], t:"1277-01-01",
   tur:"savas",
   b:"Sâhib Ataoğulları Altuntaş'ta Karamanoğlu ve Cimri'ye yenildi, iki kardeş öldü",
   gun:"Mayıs 1277 (Zilhicce 675; gün bilinmiyor)",
@@ -2690,7 +2690,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Akşehir yakınlarındaki Altuntaş köyünde meydana gelen savaşta Tâceddin Hüseyin ve Nusretüddin Hasan hayatlarını kaybettiler (Zilhicce 675 / Mayıs 1277).",
   ic_not:"Konya'nın alınışı (karaman iskeleti 1277-05-13) ile aynı ay; Altuntaş Konya'dan SONRADIR ama gün yok." },
 
-{ odak_yer:["İznik"], t:"1277-01-01",
+{ kimlik:"m-007592", odak_yer:["İznik"], t:"1277-01-01",
   tur:"toprak-kayip",
   b:"İnançoğlu Ali Bey'in bağımsızlık girişimi yakalanıp sürgünle bitti",
   gun:"1277 (TDV yıl verir)",
@@ -2706,7 +2706,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Ancak 1277’de yakalanarak Karahisarısâhib’e (Afyonkarahisar) sürüldü ve orada üzüntüden öldü.",
   ic_not:"Kimin yakaladığı TDV cümlesinde yok; selcuklu taraflığı bağlamdan ('Selçuklular’a bağlı kalan Ali Bey'). Hânedan 1292'ye kadar İnanç Bey'le yeniden görünmüyor." },
 
-{ odak_yer:["Ermenek"], t:"1277-01-01",
+{ kimlik:"m-007593", odak_yer:["Ermenek"], t:"1277-01-01",
   tur:"hukumdar",
   b:"Karamanoğlu Mehmed Bey Moğol öncülerince öldürüldü, yerine Güneri Bey geçti",
   gun:"Kasım 1277 (Cemâziyelâhir 676; gün bilinmiyor) — TDV selcuklular: 20 Haziran 1277",

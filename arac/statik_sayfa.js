@@ -115,12 +115,12 @@ function kisalt(s, n) { s = String(s || "").replace(/\s+/g, " ").trim(); if (s.l
 // ---------------------------------------------------------------- sayfa iskeleti
 const METIN = {
   tr: { ana: "Ana sayfa", dizin: "Tarih dizini", ac: "🗺 Haritada aç", kaynak: "Kaynakça", yer: "Yer", kisi: "Kişiler",
-        once: "← Önceki", sonra: "Sonraki →", alt: "KRONOATLAS — etkileşimli tarih atlası. Metinler kaynaklıdır; harita, kronoloji ile birbirini doğrular.",
+        once: "← Önceki", sonra: "Sonraki →", alt: "KRONOATLAS — etkileşimli tarih atlası. Maddelerin kaynak durumu değişir; harita ile kronoloji birbirini doğrulamayı hedefler.",
         madde: "madde", yy: "Yüzyıllar", donem: "Dönem", tur: "Tür", bolge: "Bölge", kron: "Kronoloji", ilgili: "İlgili maddeler",
         ozet: "Özet", baskent: "Başkent", diger: "Bu sayfanın İngilizcesi", sehirler: "Şehirler", devletler: "Devletler", kisiler: "Kişiler",
         bulunamadi: "Kaynak arandı, bulunamadı." },
   en: { ana: "Home", dizin: "History index", ac: "🗺 Open on the map", kaynak: "Sources", yer: "Place", kisi: "People",
-        once: "← Previous", sonra: "Next →", alt: "KRONOATLAS — interactive history atlas. Texts are sourced; the map and the chronology verify each other.",
+        once: "← Previous", sonra: "Next →", alt: "KRONOATLAS — interactive history atlas. Source coverage varies by entry; the map and the chronology aim to verify each other.",
         madde: "entries", yy: "Centuries", diger: "Bu sayfanın Türkçesi", bulunamadi: "Source searched, not found." },
 };
 function sayfa({ dil, yol, baslik, aciklama, govde, alternatif, jsonld, kirinti }) {
@@ -160,7 +160,7 @@ ${ld.map(o => `<script type="application/ld+json">${JSON.stringify(o).replace(/<
 ${kirintiHtml}
 ${govde}
 </main>
-<footer>${esc(METIN[dil].alt)}</footer>
+<footer>${esc(METIN[dil].alt)} <a href="${kok}yontem.html">${dil === "en" ? "Method and sources" : "Yöntem ve kaynaklar"}</a></footer>
 </body>
 </html>
 `;

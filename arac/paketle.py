@@ -239,6 +239,96 @@ def _incelt(yol, metin):
         return metin
 
 
+# ---------------------------------------------------------------------------
+# İÇ NOT SİLME — JSON'a çevrilemeyen dosyalarda da `ic_not*` yayına gitmez
+# ---------------------------------------------------------------------------
+# SITE-HIZ-1130: `_incelt` yalnız tek atamalı yerleşim/kronoloji dosyasını
+# işliyordu; en büyük açılış verisi `devletler.js` (JSON'a çevrilemiyor) iç
+# notlarını yayına taşıyordu (ölçüldü: gzip 1,80 MB → ~1,48 MB).
+# Bu adım dosyayı yeniden YAZMAZ: yalnız nesne anahtarı `ic_not` / `ic_not_*`
+# olan çiftleri metinden keser; geri kalan bayt bayt aynıdır. Emin olamadığı
+# her durumda (kapanmayan dizgi, `${` taşıyan şablon, tanınmayan değer) dosyayı
+# OLDUĞU GİBİ bırakır. Eşdeğerlik sınavı: denetim/SITE-HIZ-1130/esdeger_sina.js
+_BELIRTEC = re.compile(
+    r"""(?P<yorum>//[^\n]*|/\*[\s\S]*?\*/)"""
+    r"""|(?P<dizge>"(?:[^"\\\n]|\\[\s\S])*"|'(?:[^'\\\n]|\\[\s\S])*'|`(?:[^`\\]|\\[\s\S])*`)"""
+    r"""|(?P<bosluk>\s+)"""
+    r"""|(?P<ad>[^\W\d][\w$]*|\$[\w$]*)"""
+    r"""|(?P<sayi>\d[\w.]*)"""
+    r"""|(?P<im>[\s\S])""")
+_IC_NOT_ADI = re.compile(r"ic_not(_\w*)?\Z")
+
+
+def _belirtecle(metin):
+    """[(tur, bas, son, yazi)] — yorum ve boşluk ATILMIŞ; şüphede ValueError."""
+    sonuc, i, n = [], 0, len(metin)
+    while i < n:
+        m = _BELIRTEC.match(metin, i)
+        tur, yazi = m.lastgroup, m.group(0)
+        if tur == "im":
+            if yazi in "\"'`":
+                raise ValueError("kapanmayan dizge")
+            if yazi == "/":
+                # Yorum değilse bölme ya da düzenli ifadedir. Düzenli ifadeyi
+                # güvenle ayıramayız ⇒ veri dosyasında görülürse vazgeç.
+                onceki = sonuc[-1] if sonuc else None
+                if not onceki or not (onceki[0] in ("ad", "sayi") or onceki[3] in ")]"):
+                    raise ValueError("düzenli ifade olabilir")
+        if tur == "dizge" and yazi[0] == "`" and "${" in yazi:
+            raise ValueError("şablon ifadesi")
+        if tur not in ("yorum", "bosluk"):
+            sonuc.append((tur, m.start(), m.end(), yazi))
+        i = m.end()
+    return sonuc
+
+
+def _ic_not_sil(metin):
+    if "ic_not" not in metin:
+        return metin
+    try:
+        b = _belirtecle(metin)
+        kesilecek, i, n = [], 0, len(b)
+        while i < n:
+            tur, bas, _son, yazi = b[i]
+            ad = yazi[1:-1] if tur == "dizge" else yazi if tur == "ad" else None
+            if (ad is None or not _IC_NOT_ADI.match(ad) or i == 0
+                    or b[i - 1][3] not in "{," or i + 2 >= n or b[i + 1][3] != ":"):
+                i += 1
+                continue
+            j, derin = i + 2, 0
+            while j < n:
+                y = b[j][3]
+                if y in ("{", "[", "("):
+                    derin += 1
+                elif y in ("}", "]", ")"):
+                    if derin == 0:
+                        break
+                    derin -= 1
+                elif y == "," and derin == 0:
+                    break
+                j += 1
+            if j >= n or j == i + 2 or b[j][3] not in (",", "}"):
+                raise ValueError("değerin sonu bulunamadı")
+            # Değer yalnız veri olabilir: tek dizge/dizi/nesne/sayı ya da "a" + "b".
+            if b[i + 2][0] not in ("dizge", "sayi") and b[i + 2][3] not in ("[", "{") \
+                    and b[i + 2][3] not in ("null", "true", "false"):
+                raise ValueError("beklenmeyen değer")
+            if b[j][3] == ",":
+                kesilecek.append((bas, b[j][2]))
+                i = j + 1
+            else:                       # son alan: önceki virgül kalır (JS'te geçerli)
+                kesilecek.append((bas, b[j - 1][2]))
+                i = j
+        parca, once = [], 0
+        for bas, son in kesilecek:
+            parca.append(metin[once:bas])
+            once = son
+        parca.append(metin[once:])
+        return "".join(parca)
+    except ValueError:
+        return metin
+
+
 def _govde_kur(no, kaynaklar):
     """Paketin gövdesini üret — TEK kaynak, hem yazma hem birebir denetim için.
 
@@ -248,13 +338,51 @@ def _govde_kur(no, kaynaklar):
     parca = []
     for y in kaynaklar:
         parca.append("/* ==== %s ==== */\n" % y)
-        parca.append(_incelt(y, _oku_ham(y).decode("utf-8", "replace")))
+        parca.append(_ic_not_sil(_incelt(y, _oku_ham(y).decode("utf-8", "replace"))))
         parca.append(AYIRAC)
     return ("/* PAKET %02d — arac/paketle.py ile ÜRETİLDİ, ELLE DÜZENLENMEZ.\n"
             "   %d kaynak dosya, sırası index.html'deki sıradır.\n"
             "   Kaynağı değiştirdiysen: py arac/paketle.py yenile\n"
             "   Tazelik kapıda sınanır: py arac/paketle.py sina */\n"
             % (no, len(kaynaklar))) + "".join(parca)
+
+
+# ---------------------------------------------------------------------------
+# NEHİR DİLİMİ — data/altlik.js'ten türeyen küçük dosya (SITE-HIZ-1130)
+# ---------------------------------------------------------------------------
+# Açılışın varsayılan görünümü ("Esri fotoğrafı") altlıktan YALNIZ nehirleri
+# çizer; `altlik.js`in tamamı (gzip ~4,2 MB) yerine bu dilim (~0,6 MB) iner.
+# Tamamı ancak "Bizim coğrafyamız" ya da motor tanısı istenince yüklenir.
+# TÜRETİLMİŞ dosyadır: `yenile` yazar, `sina` bayatlığı yakalar.
+ALTLIK_TAM = "data/altlik.js"
+ALTLIK_NEHIR = "data/altlik_nehir.js"
+
+
+def _altlik_nehir_govde():
+    metin = _oku_ham(ALTLIK_TAM).decode("utf-8")
+    anahtar = "window.ALTLIK = "
+    # raw_decode: atamanın ardında `window.URETIM_IZI = …` satırı durur.
+    veri, _son = json.JSONDecoder().raw_decode(metin, metin.index(anahtar) + len(anahtar))
+    return ("// ÜRETİLMİŞ — arac/paketle.py yenile (kaynak: data/altlik.js, yalnız nehir). "
+            "ELLE DÜZENLEME.\nwindow.ALTLIK_NEHIR = %s;\n"
+            % json.dumps(veri["nehir"], ensure_ascii=False, separators=(",", ":")))
+
+
+def _altlik_nehir_taze_mi():
+    if not os.path.exists(os.path.join(KOK, ALTLIK_TAM.replace("/", os.sep))):
+        return True
+    if not os.path.exists(os.path.join(KOK, ALTLIK_NEHIR.replace("/", os.sep))):
+        return False
+    return _duzle(_altlik_nehir_govde().encode("utf-8")) == _duzle(_oku_ham(ALTLIK_NEHIR))
+
+
+def _altlik_nehir_yaz():
+    if _altlik_nehir_taze_mi():
+        return False
+    with io.open(os.path.join(KOK, ALTLIK_NEHIR.replace("/", os.sep)), "w",
+                 encoding="utf-8", newline="\n") as f:
+        f.write(_altlik_nehir_govde())
+    return True
 
 
 def _paket_yaz(no, kaynaklar):
@@ -385,6 +513,8 @@ def yenile():
     _kunye_yaz(k["paketler"])
     print("✓ %d paket yeniden üretildi · değişen kaynak: %d"
           % (len(k["paketler"]), degisen))
+    if _altlik_nehir_yaz():
+        print("  %s yeniden üretildi" % ALTLIK_NEHIR)
     return 0
 
 
@@ -741,7 +871,11 @@ def sina():
         print("   ÇARE: py arac/paketle.py yenile")
     if baglanmamis:
         print("✗  paket index.html'e BAĞLANMAMIŞ: " + ", ".join(baglanmamis))
-    if not (bayat or eksik or yok or baglanmamis or ihlal):
+    nehir_taze = _altlik_nehir_taze_mi()
+    if not nehir_taze:
+        print("✗  %s BAYAT ya da YOK (data/altlik.js değişmiş)" % ALTLIK_NEHIR)
+        print("   ÇARE: py arac/paketle.py yenile")
+    if not (bayat or eksik or yok or baglanmamis or ihlal) and nehir_taze:
         n = sum(len(p["kaynak"]) for p in k["paketler"])
         print("✓  paketleme TAZE — %d paket, %d kaynak, hepsi birebir"
               % (len(k["paketler"]), n))

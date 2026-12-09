@@ -65,7 +65,7 @@ window.KAYNAK_GUVEN = {
 },
 "parcala": {"ayirici": "\\s+[·+]\\s+|\\s*;\\s+"},
 "bulunamadi_desen": "^bulunamad",
-"tdv_slug": {"desen": "^([a-z0-9]+(?:-[a-z0-9]+)*(?:--[a-z0-9]+(?:-[a-z0-9]+)*)?)(?:\\s+[—–-]\\s+([\\s\\S]*))?$", "haric": ["el-kitabi"], "url_kalibi": "https://islamansiklopedisi.org.tr/{slug}"},
+"tdv_slug": {"desen": "^([a-z0-9]+(?:-[a-z0-9]+)*(?:--[a-z0-9]+(?:-[a-z0-9]+)*)?)(?:\\s+[—–-]\\s+([\\s\\S]*))?$", "haric": ["el-kitabi", "ikincil", "acilmadi", "func", "1"], "url_kalibi": "https://islamansiklopedisi.org.tr/{slug}"},
 "kaynaklar": [
   {"kod": "TDV", "ad": "TDV İslâm Ansiklopedisi", "kademe": "A", "desen": ["islamansiklopedisi\\.org\\.tr", "Diyanet Vakf[ıi] [İIi]sl[âa]m Ansiklopedisi", "^[İIi]sl[âa]m Ansiklopedisi", "[^B] [İIi]sl[âa]m Ansiklopedisi"], "desen_duyarli": ["\\bD[İI]A\\b", "\\bTDV\\b"], "url_kalibi": "https://islamansiklopedisi.org.tr/{slug}"},
   {"kod": "MEB-IA", "ad": "MEB İslâm Ansiklopedisi", "kademe": "A", "desen": ["MEB [İIi]sl[âa]m Ansiklopedisi", "[İIi]sl[âa]m Ansiklopedisi \\(MEB\\)"], "desen_duyarli": ["MEB [İI]A\\b"]},

@@ -1,9 +1,9 @@
 # KOŞU · YAYIN · ÖLÇÜM — çalışan belge (yalnız gerektiğinde açılır)
 
-CLAUDE.md'den 12 Ekim 2026 budamasında TAŞINDI (BUDAMA-1012). **Koşu (HAVVA), yayın inişi,
+CLAUDE.md'den 12 Ekim 2026 budamasında TAŞINDI (BUDAMA-1012). **Koşu (MAC; HAVVA yedek — 2 Aralık 2026), yayın inişi,
 üretilmiş haritayı ölçme ya da motor koduna dokunma** işinde ŞART okunur; öteki oturumlar açmaz.
 Metin taşındığı gün CLAUDE.md'deki hâliyle AYNIDIR; koordinatör/tahta atıfları tarihseldir
-(koşucu artık HAVVA'da Emre'nin açtığı oturumdur; `main`e push `py arac/push_kapisi.py`dan geçer;
+(koşucu artık MAC'te Emre'nin açtığı oturumdur, yedek HAVVA; 2 Aralık 2026 öncesi metindeki "HAVVA" atıfları tarihseldir; `main`e push `py arac/push_kapisi.py`dan geçer;
 `kaynak_durum.py`/bekçi yasağı tahta düzeniyle birlikte kullanımdan kalktı).
 
 ## A. Üretilmiş haritayı ölçmek (CLAUDE.md §5'ten)
@@ -29,7 +29,7 @@ Metin taşındığı gün CLAUDE.md'deki hâliyle AYNIDIR; koordinatör/tahta at
 ## C. Komutlar, koşu bayrakları, yayın inişi (CLAUDE.md §9 tam metin)
 ## 9. Komutlar ([`D283`](dersler/D283-komutlar-kosu-bayraklari-1010.md))
 ```bash
-py arac/uret_petek.py     # harita üretimi — TAM İNŞA 7-8 SAAT · koşucu HAVVA (§7)
+py arac/uret_petek.py     # harita üretimi — TAM İNŞA 7-8 SAAT · koşucu MAC (HAVVA yedek) (§7)
 py arac/uret_devirler.py  # devirler.js — uret_petek'ten SONRA koşar
 py arac/renk_olc.py       # 🔴 VERİ DEĞİŞTİYSE ŞART
 py arac/denetle.py        # değişmezler · çıkış 0/1/2 (§3)
