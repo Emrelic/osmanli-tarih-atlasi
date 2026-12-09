@@ -811,7 +811,7 @@ window.KRONOLOJI_HINDISTAN = [
   kaynak:"KOORDİNATÖR MAC'TE OKUDU (MACAIR 9.5, 9 Aralık 2026, birebir): TDV /tugluklular: «Mallu İkbal Han… Mahmûd Şah’ın Delhi sultanı olmasını sağladı (Zilkade 800 / Temmuz-Ağustos 1398)» [yalnız ay teyitli; gün teyitsiz; tek kaynak TDV]" },
 { taraflar:["delhi-tugluk"], t:"1398-01-01", kesinlik:"yil", b:"Timur kalabalık bir ordunun başında İndus nehrini aştı (1397'de Mültan'ı Pîr Muhammed aracılığıyla almıştı)", tur:"savas", onem:4, dunya:2, kapsam:"dis",
   etiket:["siyaset","konu-siyasi"],
-  yer_id:"Mültan", gun:"1398 (1397'de Mültan; yalnız yıl biliniyor)",
+  yer_id:"Multan", gun:"1398 (1397'de Mültan; yalnız yıl biliniyor)",
   d:"[Delhi Sultanlığı] Timur 1397'de torunu Pîr Muhammed aracılığıyla Mültan'ı ele geçirdi, 1398'de kalabalık bir ordunun başında İndus nehrini aştı. Delhi'nin işgali ve yağması ayrı maddede (m-009036, 1398-12-17).",
   kaynak:"KOORDİNATÖR MAC'TE OKUDU (MACAIR 9.5, 9 Aralık 2026, birebir): TDV /tugluklular: «Timur 1397’de torunu Pîr Muhammed aracılığıyla Mültan’ı ele geçirdi, 1398 yılında kalabalık bir ordunun başında İndus nehrini aştı.» [yalnız yıl teyitli; gün teyitsiz; tek kaynak TDV]" },
 { taraflar:["gazneli"], t:"1148-01-01", kesinlik:"yil", b:"Gurlu Seyfeddin Sûrî, Gazne Sultanı Behram Şah'ı yenerek sultan unvanını aldı ve Gazne tahtını ele geçirdi", tur:"savas", onem:3, dunya:2, kapsam:"dis",
