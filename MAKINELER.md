@@ -32,6 +32,12 @@ UMIT > EMRELİC > LAB.
 oturumuna gider. **Post-it:** HAVVA'da dağıtılır ve yürütülür; aynı anda en çok 1 post-it oturumu
 (`.claude/skills/postit/SKILL.md` 0. adım).
 
+**İş dağıtımı önce ölçülür (Emre, 9 Aralık 2026 — kalıcı kural):** bir iş ya da oturum makineye
+verilmeden önce ölçülür: ① işin büyüklüğü ② makinenin kapasitesi ③ makinenin o anki yükü (boş RAM,
+CPU) ④ en boş uygun makine. İş en boş / en büyük bardağa verilir; ölçüm sayıları dağıtım mesajında
+yazılır. (Eski "boş bilgisayarları doldur" kuralının ölçümlü hâli.) Örnek ölçüm 9.12 17:15, boş/toplam
+RAM: HAVVA 12,5/23,7 GB (CPU %11) · KASA 7,1/15,9 · UMIT 6,0/15,7 · EMRELIC 5,2/11,9 · LAB 1,6/7,9.
+
 ## Komuta zinciri ve haberleşme
 
 MACAIR koordinatör oturumu → her makinenin günlük oturumu ("<MAKİNE> 4 KASIM OTURUMU") → o makinedeki
