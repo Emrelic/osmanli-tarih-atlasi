@@ -1375,7 +1375,7 @@ def _devlet_hesap(i, kim, g, ham, govdeler, kb, kt, g_liste, rapor, g_agac=None)
     # ② Her `t` bileşeni yalnız kendisine değen aday poligon bileşenleriyle bölünür (kırpma YOK).
     # ③ `_dis_ince`/`_dis_sade` (ağız dış sınırı) tüm kıta `t` için değil YALNIZ bölünen bileşenin
     #    kendi dış sınırı için kurulur (Rusya'da 2,85 sn + 1,62 sn → <0,05 sn).
-    _esik_on = max(0.0, ESIK_KM2 - 5.0)
+    _esik_on = max(0.0, ESIK_KM2 * 0.85)
     _t_buyuk = [tp for tp in _parcalar(t) if _km2(tp) >= _esik_on]
     yuz = []        # [(G, S, ana_tp_veya_None)] — ana_tp yalnız bölünmüş bileşenlerde dolu
     if not _t_buyuk:
@@ -1409,16 +1409,18 @@ def _devlet_hesap(i, kim, g, ham, govdeler, kb, kt, g_liste, rapor, g_agac=None)
                             yeni.append((G, S))
                             continue
                         ic, dis = _poli(G.intersection(_cl)), _poli(G.difference(_cl))
-                        # GEOS hayalet sigortası: A ∩ B alanı min(A, B)'yi aşamaz (O(1) denetim)
-                        _ust = min(G.area, _cl.area) + 1e-8
-                        if not ic.is_empty and ic.area > _ust:
+                        # GEOS hayalet sigortası (Claude 003 §4A özdeşliği): G = (G∩c) ⊔ (G\c)
+                        # alan korunumu; bozulursa (hayalet taşma/kayıp) grid_size=1e-9 ile onarılır.
+                        _tol_g = 1e-8 + 1e-10 * G.area
+                        if abs(G.area - ic.area - dis.area) > _tol_g:
                             _ic2 = _poli(shapely.intersection(G, _cl, grid_size=1e-9))
                             _dis2 = _poli(shapely.difference(G, _cl, grid_size=1e-9))
-                            _r0 = _AKTIF.get("rapor")
-                            if _r0 is not None:
-                                _r0["hayalet_n"] = _r0.get("hayalet_n", 0) + 1
-                                _r0["hayalet_km2"] = _r0.get("hayalet_km2", 0.0) + max(0.0, _km2(ic) - _km2(_ic2))
-                            ic, dis = _ic2, _dis2
+                            if abs(G.area - _ic2.area - _dis2.area) < abs(G.area - ic.area - dis.area):
+                                _r0 = _AKTIF.get("rapor")
+                                if _r0 is not None:
+                                    _r0["hayalet_n"] = _r0.get("hayalet_n", 0) + 1
+                                    _r0["hayalet_km2"] = _r0.get("hayalet_km2", 0.0) + abs(_km2(ic) - _km2(_ic2))
+                                ic, dis = _ic2, _dis2
                     except Exception:
                         _yut("paylasim:yuz (aday bu yüzde atlandı)")
                         yeni.append((G, S))
@@ -1769,24 +1771,32 @@ def _paylas_hucre_tek(alan, adaylar, govdeler):
         if int(v) >= 0:
             kova.setdefault(int(v), []).append(shape(gj))
     out = {}
-    _alan_ust = alan.area + 1e-8
+    _u_map = {}
     for v, hs in kova.items():
         u = shapely.transform(unary_union(hs),
                               lambda c: np.column_stack((x0 + c[:, 0] * ad, y0 + c[:, 1] * ad)))
+        _u_map[v] = u
         par = _poli(u.intersection(alan))
-        # Genel GEOS hayalet sigortası (hem Polygon hem MultiPolygon): `u ∩ alan` alanı `alan`ı
-        # (ya da `u`yu) aşamaz; aşarsa grid_size=1e-9 ile onarılır ve sayılır.
-        if not par.is_empty and par.area > min(_alan_ust, u.area + 1e-8):
-            try:
-                par2 = _poli(shapely.intersection(u, alan, grid_size=1e-9))
-                if _r is not None:
-                    _r["hayalet_n"] = _r.get("hayalet_n", 0) + 1
-                    _r["hayalet_km2"] = _r.get("hayalet_km2", 0.0) + max(0.0, _km2(par) - _km2(par2))
-                par = par2
-            except Exception:
-                _yut("paylasim:hayalet_onarim (onarılmadı)")
         if not par.is_empty:
             out[v] = par
+    # Genel GEOS hayalet sigortası (Claude 003 §4A bölümleme özdeşliği): tüm aday paylarının
+    # alan toplamı `alan.area`ya eşit olmalıdır; saparsa `grid_size=1e-9` ile yeniden kesilir.
+    _top_alan = sum(p.area for p in out.values())
+    if _u_map and abs(_top_alan - alan.area) > 1e-8 + 1e-10 * alan.area:
+        out2 = {}
+        try:
+            for v, u in _u_map.items():
+                p2 = _poli(shapely.intersection(u, alan, grid_size=1e-9))
+                if not p2.is_empty:
+                    out2[v] = p2
+            if abs(sum(p.area for p in out2.values()) - alan.area) < abs(_top_alan - alan.area):
+                if _r is not None:
+                    _r["hayalet_n"] = _r.get("hayalet_n", 0) + 1
+                    _r["hayalet_km2"] = _r.get("hayalet_km2", 0.0) + abs(
+                        sum(_km2(p) for p in out.values()) - sum(_km2(p) for p in out2.values()))
+                out = out2
+        except Exception:
+            _yut("paylasim:hayalet_onarim (onarılmadı)")
     return out
 
 
