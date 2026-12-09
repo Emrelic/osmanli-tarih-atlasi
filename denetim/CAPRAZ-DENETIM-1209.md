@@ -1,4 +1,10 @@
-# Çapraz denetim — 15 madde (LAB, 9 Aralık 2026, yalnız okuma)
+# Çapraz denetim — 50 madde (LAB, 9 Aralık 2026, yalnız okuma)
+
+> **⚠️ DÜZELTME (en son bölüme bakın):** #8, #14 ve #16 için verilen "alıntı kaynakta yok / kaynak
+> doğrulamıyor" hükümleri **yanlıştı**. Hata LAB'ın arama betiğindeydi: düz metin dosyalarında da
+> HTML etiketi temizliği yapılıyordu ve bu, metnin yarıdan fazlasını sildi. Üç alıntı da kaynakta
+> birebir var; üç madde de **DOĞRU**. Güncel toplam (50): **DOĞRU 41** · KISMEN 1 · YANLIŞ 3 ·
+> GÜN TEYİTSİZ 2 · OKUNMADI 3 · KAYNAK DOĞRULAMIYOR **0**.
 
 **Dallar:** fransa-A…F, iran-C/D/E, portekiz-ek, hollanda-ek.
 
@@ -140,3 +146,40 @@
   - #43 için kural açık: teyitsiz gün ve sınıra bağlı değil → yıl hassasiyetine (`YYYY-01-01`) inmeli.
 
 **Genel toplam (50 madde):** DOĞRU 39 · KISMEN 1 · YANLIŞ 3 · KAYNAK DOĞRULAMIYOR 2 · GÜN TEYİTSİZ 2 · OKUNMADI 3.
+
+## DÜZELTME — LAB'ın arama betiğindeki hata (9 Aralık 2026, HAVVA'nın satır numaralı kanıtı üzerine)
+
+**Hata ne:**
+- `capraz_oku.py` indirdiği her dosyaya HTML etiket temizliği uyguluyordu (`<[^>]+>` → boşluk). archive.org `_djvu.txt` dosyaları ise düz metin.
+- OCR metnindeki başıboş `<` karakterleri bir sonraki `>`'ya kadar her şeyi "etiket" sanıp sildirdi:
+  - CMH II'de 20 sahte etiket, 3.244.489 karakter → 1.419.412.
+  - CMH VI'da 17 sahte etiket, 3.462.522 karakter → 1.929.481.
+- "Normalize arama" da bu kırpılmış önbellek üzerinde yapıldığı için hatayı yakalayamadı.
+- HAVVA'nın verdiği karakter sayıları önbellekteki boyutlarla tutmayınca hata bulundu.
+
+**Ham dosyayla yeniden ölçüm:** dosyalar `curl` ile ham indirildi, harf-rakam normalize edilerek arandı.
+
+| # | Alıntı | Ham dosyada | Satır |
+|---|---|---|---|
+| 14 | «In 747 came an unexpected change. Carloman, fired by religious zeal» | **VAR** (birebir) | CMH II, 8545 |
+| 8 | «On 28 July 754 Stephen solemnly anointed and blessed Pepin, his wife Bertrada» | **VAR** (birebir) | CMH II, 38447 |
+| 1 | «Shortly before his death in September 768» | VAR | CMH II, 32982 |
+| 16 | «He landed at Royan on 12 May 1242 … seven earls and 300 knights» | **VAR** (birebir) | CMH VI, 23070-23071 |
+| 16 | «near the bridge of Taillebourg on 21 July, there was no battle» | **VAR** (birebir) | CMH VI, 23074 |
+
+**Düzeltilen hükümler:**
+- **#8 DOĞRU**: 28 Temmuz 754 kaynakta yazıyor.
+- **#14 DOĞRU**: alıntı birebir kaynakta.
+- **#16 DOĞRU**: alıntı birebir kaynakta.
+- **#1 KISMEN** olarak kalıyor: "September 768" aynı kitapta var, madde yıl hassasiyetinde.
+- **Geri alınan bulgu:** "fransa-A'nın Cambridge Medieval History alıntılarının 3/7'si tam metinde yok" bulgusu geri alındı. **7 alıntının 7'si de kaynakta.**
+
+**Etkisi:** Hata yalnız **düz metin** kaynaklarda **bulunamadı** sonucunu etkiler. "Bulundu" sonuçları geçerli kalır, çünkü silinen metin olmayan eşleşme üretmez. HTML sayfaları (TDV, Treccani, Wikisource ve benzerleri) için etiket temizliği zaten gerekliydi. Bu raporda düz metinde "bulunamadı" denen başka alıntı yok. Betik düzeltildi: etiket temizliği artık yalnız HTML'e uygulanıyor.
+
+**Güncel toplam (50 madde):**
+- DOĞRU 41
+- KISMEN 1 (#1)
+- YANLIŞ 3 (#5 iran-C Lutf Ali Han; #27 Aziz Titus, beyanlı; #34 Kara Ölüm, beyanlı)
+- GÜN TEYİTSİZ 2 (#43, #49)
+- OKUNMADI 3 (#21, #33, #39)
+- KAYNAK DOĞRULAMIYOR 0
