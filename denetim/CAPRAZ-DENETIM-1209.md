@@ -94,3 +94,49 @@
 - "Eylül 768" zaten bulunmuştu; anlaşmazlık konusu değil.
 - **Olası açıklama:** HAVVA başka bir kopya (başka archive.org kimliği, PDF metni ya da başka baskı) ya da başka bir bölüm okumuş olabilir.
 - **Çözüm önerisi:** HAVVA eşleşmenin bulunduğu dosyanın tam adresini ve konumunu (URL + karakter indeksi ya da sayfa) yazsın. Bulunursa, madde `kaynak` alanındaki archive.org kimliği o kopyaya düzeltilmeli; böylece "okundu" beyanı doğrulanabilir hale gelir. O zamana kadar #8 ve #16'nın hükmü değişmiyor; #14 yıl olarak DOĞRU kalıyor, alıntısı bu kopyada yok.
+
+## Genişletme: günü olan 25 madde (UMIT ve EMRELIC dalları, MACAIR 9.5 isteği)
+**Dallar:** polonya-P3a2/P3b/P5c, venedik-V9d/V18c, habsburg-1209.
+- `isvec` için 1209 dalı yok; yalnız eski `ekokuma-isvec-1126` var, denetlenmedi.
+- P3b ve P5c'den seçim koşuluna uyan madde çıkmadı: ya P3a2'nin üstüne yığılılar ya da yeni günlü madde getirmiyorlar.
+
+**Seçim koşulu:** `t` `-01-01` ile bitmiyor, kaynak alanında 12 karakterden uzun bir alıntı ve bir URL ya da arşiv kimliği var. Bu koşulla havuz 169 madde. Seçim deterministik (`capraz_sec3.mjs`).
+
+**Arama:** önce düz arama; bulunamayanlarda harf-rakam normalize arama.
+
+| # | Dal | Madde (t) | Kaynak (okunan) | Hüküm |
+|---|---|---|---|---|
+| 26 | P3a2 | Londra Antlaşması, Belçika (1839-04-19) | Hansard 1914 | **DOĞRU.** «signed at London on 19th April, 1839» |
+| 27 | V9d | Girit, Aziz Titus isyanı (1363-08-09) | Treccani DBI «Trevisan, Nicolò» | **YANLIŞ (beyanlı).** DBI: «dall'8 agosto 1363». Madde 9 Ağustos diyor; `ic_not` çelişkiyi beyan etmiş, ama 9 Ağustos için okunan bir kaynak yok. Ya 8 Ağustos'a çekilmeli ya da 9 Ağustos'u veren kaynak okunmalı |
+| 28 | V18c | Morosini Atina'yı kuşattı (1687-09-21) | TDV «Atina» | **DOĞRU.** «21 Eylül 1687'de … Atina'yı kuşattıklarında» |
+| 29 | habsburg | Rudolf seçildi (1273-09-29) | EB1911 «Rudolph I.» | **DOĞRU.** «at Frankfort on the 29th of September 1273» |
+| 30 | P3a2 | Wallingford Antlaşması (1153-11-06) | DNB «Stephen» | **DOĞRU.** «On 6 Nov. Stephen and Henry made a treaty at Wallingford» |
+| 31 | V9d | Marino Faliero idam edildi (1355-04-17) | Treccani DBI «Falier, Marino» | **DOĞRU.** «Il 17 apr. 1355 venne infine giudicato il doge» + «nello stesso giorno … al tramonto … decapitato» |
+| 32 | V18c | Yeni Navarin alındı (1686-06-14) | TDV «Navarin» | **DOĞRU.** «14 Haziran'da da yeni Navarin'i» |
+| 33 | P3a2 | Smolensk Moskova'ya geçti (1514-07-31) | Karamzin VII/II, ru.wikisource | **OKUNMADI (LAB).** Sayfa adresi açılamadı. Maddenin beyanına göre gün 31 Temmuz ile 1 Ağustos arasında kararsız; Jülyen takvimiyle yazılmış |
+| 34 | V9d | Kara Ölüm (1348-01-25) | Treccani Storia di Venezia, «Le "temporali calamità"» | **YANLIŞ (beyanlı).** Alıntılar sayfada **var**: «la scossa tellurica era cominciata il 25 gennaio 1348» ve «nessun riflesso ufficiale della peste … prima della fine del mese di marzo 1348». Koordinatör notundaki "bulunamadı" ifadesi yanlış. Ama 25 Ocak **depremin** günü, vebanın değil. Öneri: 1348-03-01, ay hassasiyetinde, `ic_not` beyanıyla |
+| 35 | V18c | Eski Navarin alındı (1686-06-07) | TDV «Navarin» | **DOĞRU.** «7 Haziran 1686'da eski Navarin'i» |
+| 36 | P3a2 | Moskova Barışı (1940-03-12) | talvisota.fi | **DOĞRU.** «concluded in Moscow on 12 March 1940» |
+| 37 | V9d | Curzola (1298-09-08) | Treccani Enciclopedia Italiana «Curzola» | **DOĞRU.** «si combatté l'8 settembre 1298» |
+| 38 | V18c | Kılıç Ali denize açıldı (1572-06-13) | TDV «İnebahtı Deniz Savaşı» | **DOĞRU.** «1 Safer 980'de (13 Haziran 1572)» |
+| 39 | P3a2 | Tver'li Mihail öldürüldü (1318-11-22) | RBS «Tverskie knyazya», ru.wikisource | **OKUNMADI (LAB).** Tahmin edilen sayfa adresi 404 verdi |
+| 40 | V9d | Akkâ'nın düşüşü (1291-05-18) | TDV «Halîl b. Kalavun» | **DOĞRU.** «17 Cemâziyelevvel 690 (18 Mayıs 1291) akşamı» |
+| 41 | V18c | Korfu yağmalandı (1571-08-26) | TDV «Korfu» | **DOĞRU.** «4 Rebîülâhir 979'da (26 Ağustos 1571)» |
+| 42 | P3a2 | Dettingen (1743-06-27) | National Army Museum | **DOĞRU.** «Fought … on 27 June 1743» |
+| 43 | V9d | Duka basıldı (1284-10-31) | Treccani DBI «Dandolo, Giovanni» | **GÜN TEYİTSİZ (beyanlı).** Kaynak yalnız «nel 1284» diyor; madde de 31 Ekim'in teyitsiz olduğunu beyan ediyor. Sınıra bağlı değilse kural gereği 1284-01-01'e inmeli |
+| 44 | V18c | Pertev Paşa İstanbul'dan ayrıldı (1571-05-04) | TDV «İnebahtı» | **DOĞRU.** «9 Zilhicce'de (4 Mayıs) İstanbul'dan ayrıldı» |
+| 45 | P3a2 | Salisbury Yemini (1086-08-01) | Anglo-Saxon Chronicle, Avalon | **DOĞRU** (beyanlı). «came by Lammas to Sarum … became this man's vassals». Lammas 1 Ağustos'tur; "by Lammas" yaklaşık bir gün |
+| 46 | V9d | Lido olayı (1797-04-20) | Treccani Storia di Venezia | **DOĞRU.** «il 20 aprile un inconsulto tentativo da parte di una piccola nave francese» |
+| 47 | V18c | Donanma Larnaka'da (1570-07-03) | TDV «Larnaka» | **DOĞRU.** «29 Muharrem 978'de (3 Temmuz 1570)» |
+| 48 | P3a2 | Cherbourg teslim oldu (1450-08-12) | EBSCO Research Starters | **DOĞRU.** «Cherbourg surrendered on August 12, 1450» (EBSCO ikincil kaynak) |
+| 49 | V9d | Angelo Emo'nun Kuzey Afrika seferi (1784-05-01) | Treccani DBI «Emo, Angelo» | **GÜN TEYİTSİZ (beyanlı).** DBI 6 Mart 1784'te görevlendirmeyi, 5 Ekim 1784'te Susa saldırısını veriyor. 1 Mayıs DBI'da yok; madde de "doğrulanmadı" diyor |
+| 50 | V18c | Limasol alındı (1570-07-02) | TDV «Kıbrıs» | **DOĞRU.** «28 Muharrem 978 (2 Temmuz 1570) tarihinde Limasol'u ele geçirdi» |
+
+**Sayım (25):** DOĞRU 19 · YANLIŞ 2 (ikisi de `ic_not`ta beyanlı: #27, #34) · GÜN TEYİTSİZ 2 (beyanlı: #43, #49) · OKUNMADI 2 (#33, #39).
+
+**Gözlem:**
+- Bu partide "okundu" denen alıntıların okunabilen hepsi kaynakta birebir çıktı. Toplam 21 alıntı.
+- Partinin zayıf yanı alıntı uydurma değil. Sorun, çelişkisi ya da teyitsizliği beyan edilmiş günlerin `t` alanında bırakılması (#27, #34, #43, #49).
+  - #43 için kural açık: teyitsiz gün ve sınıra bağlı değil → yıl hassasiyetine (`YYYY-01-01`) inmeli.
+
+**Genel toplam (50 madde):** DOĞRU 39 · KISMEN 1 · YANLIŞ 3 · KAYNAK DOĞRULAMIYOR 2 · GÜN TEYİTSİZ 2 · OKUNMADI 3.
