@@ -37,11 +37,11 @@ window.KRONOLOJI_VENEDIK_ERKEN_1000_1450 = [
   kaynak:"KOORDİNATÖR OKUDU (Mac tarayıcısı, 9 Aralık 2026; cümle birebir): https://www.treccani.it/enciclopedia/la-lotta-contro-genova_(Storia-di-Venezia)/ — «Con il trattato di Milano del 1 ° giugno 1355 le due Repubbliche marinare s'impegnano a non attaccarsi più»",
   ic_not:"Tek akademik kaynak (Treccani, Storia di Venezia, «La lotta contro Genova»). Jülyen (1582 öncesi, kaynak günü). '1350-55 Boğazlar savaşı' bağlamı bu sayfadan değil madde yazarının çıkarımıdır; Mac'te teyit edilmezse d: kısaltılmalı. 1299-05-25 Milano antlaşması (m-007863) ayrı kayıttır." },
 
-{ t:"1403-08-10", devlet:"cenova", devletler:["cenova","venedik"], b:"Cenova donanması Beyrut'u yağmaladı; Venedik şirketlerinin Beyrut'taki merkezleri hedef alındı", tur:"savas", onem:2, dunya:2, kapsam:"dis", yer_id:"Beyrut",
+{ t:"1403-08-10", devlet:"cenova", devletler:["cenova","venedik"], b:"Boucicaut'nun Cenova donanması Beyrut'u yağmaladı; Venedik şirketlerinin Beyrut'taki merkezleri hedef alındı", tur:"savas", onem:2, dunya:2, kapsam:"dis", yer_id:"Beyrut",
   etiket:["savas","konu-ticaret"],
-  d:"10 Ağustos 1403'te Beyrut yağmalandı; saldırı özellikle orada kurulu Venedik ticaret şirketlerinin üslerine yöneldi. Olay Venedik-Cenova gerginliğini 1404'teki ilk uzlaşmaya taşıyan zincirin parçasıdır.",
+  d:"10 Ağustos 1403'te Cenova valisi Fransız mareşali Boucicaut Haçlı seferini sürdürürken Beyrut'u yağmaladı; saldırı özellikle orada kurulu Venedik ticaret şirketlerinin üslerine yöneldi. Olay Venedik-Cenova gerginliğini 1404'teki ilk uzlaşmaya taşıyan zincirin parçasıdır.",
   kaynak:"KOORDİNATÖR OKUDU (Mac tarayıcısı, 9 Aralık 2026; cümle birebir): https://www.treccani.it/enciclopedia/la-lotta-contro-genova_(Storia-di-Venezia)/ — «il 10 agosto 1403 mette a sacco Beirut prendendosela soprattutto con le sedi delle compagnie veneziane lì installate»",
-  ic_not:"Tek akademik kaynak (Treccani). Alıntı cümlenin öznesini (komutan) özet kesmişti; madde failin adını yazmaz (Cenova yönetimi/donanması çıkarımı Mac'te cümleye bakılarak teyit edilmeli, değilse devlet etiketi `cenova`dan çıkarılır). Jülyen (1582 öncesi, kaynak günü)." },
+  ic_not:"Tek akademik kaynak (Treccani). Fail Mac'te okundu (MACAIR 9 Aralık 2026, cümle birebir): «Boucicaut decide allora di proseguire la propria crociata... il 10 agosto 1403 mette a sacco Beirut prendendosela soprattutto con le sedi delle compagnie veneziane» — Boucicaut = Fransız mareşal, Cenova valisi; `cenova` devlet etiketi doğrulandı. Jülyen (1582 öncesi, kaynak günü)." },
 
 { t:"1404-03-22", devlet:"venedik", devletler:["venedik","cenova"], b:"Venedik'te Cenova ile ilk uzlaşma: Cenova zararları tazmin etmeyi taahhüt etti", tur:"antlasma", onem:2, dunya:1, kapsam:"dis", yer_id:"Venedik",
   etiket:["siyaset","konu-diplomasi","konu-ticaret"],
