@@ -49,3 +49,11 @@ Okunan: TDV https://islamansiklopedisi.org.tr/van ve /ahlat; arama ?q=vaspurakan
 
 ## Mac teyit URL'leri
 islamansiklopedisi.org.tr/derbend--dagistan · /van · /ahlat · /sirvansahlar · /hazarlar (açılmadı) · /kafkasya (açılmadı) · /urartular (açılmadı). Abi merkez adayı: Derbend için Bâbülebvâb/Şirvan zinciri okunmadı; Van için Ahlat (ahlatsahlar; sayfada 1100 başlangıcı YOK).
+
+
+## Ek (G2c): koordinatör Mac okuması (MACAIR 9.5, 9 Aralık 2026, birebir)
+
+- TDV /van: «…yüzyılda Van ve çevresi Sâcid hânedanı, Vaspurakan Ermeni Prensliği, Mervânîler ve Bizanslılar'ın hâkimiyetinde kaldı»; «1021'de Bizanslılar'ın Van ve yöresini ele geçirmesinden sonra…»; «409'da (1018) Selçuklu Çağrı Bey'in akınları neticesinde Van gölü havzasının büyük bir kısmı Türk kuvvetlerinin denetimine girdi, ancak kale 1064 yılında Sultan Alparslan'ın oğlu Melikşah tarafından… fethedildi».
+- ŞÜPHELİ cümle (Melikşah 1064'te çocuk) TDV'de AYNEN VAR: ajan doğru okumuş; tek kaynak anomalisi, «TDV böyle yazıyor» beyanı; ikinci kaynak aranmalı. Veriye gün/olay olarak yazılmaz.
+- TDV /ahlat: «Ahlat Alparslan devrinden itibaren (1063)… üs… 1071'de Alparslan Ahlat üzerinden Malazgirt'e… XII. yüzyılın başlarından itibaren Ahlatşahlar hânedanının başşehri». Van'ın doğrudan Ahlatşahlar'a bağlı olduğu cümle YOK.
+- Van 1064-1230 için BEYANLI YAKLAŞIKLIK önerisi: 1064-~1100 `buyuk-selcuklu` (kaynak: TDV /van + /ahlat), sonrası «okunmadı» (Ahlatşahlar / 1230 Harezmşah kaynak gerekir).
