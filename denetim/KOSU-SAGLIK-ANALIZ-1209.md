@@ -209,3 +209,14 @@ duyarlı; eski çıktı da bu yüzden keyfî olabilir. **Bu izlenmeden tam koşu
 **Sıradaki iş (yapılmadı):** sibir-hanligi 1568 (11.125 km²) ve peru 1867 (7.865 km²) parçalarını eski ve yeni kodda
 adım adım izle (ağız uzunluğu, derinlik, cins, kırpma sonrası alan); hangi tarafın kurala uygun olduğunu belirle;
 `_cins` düzeltmesini tut/çıkar kararını aynı ölçümle ver. Yol A (dal `kosu-saglik-1209`) bu farklardan etkilenmez.
+
+## 13. Koşu hazırlığı (10 Aralık 2026, MacAir)
+
+- **87.605 km² farkın kök nedeni:** `_cins` derinliği halkada 25 örnekle ölçülüyor, örnekler halkanın başlangıç köşesinden sayılıyordu. Aynı parça, aynı ağız: sibir-hanligi 1568 ağız 1,8416 derinlik 1,7876 (eski, bosluk) / 1,8527 (yeni, koridor); peru 1867 ağız 0,9554 derinlik 0,9629 / 0,9272. Antigravity paketi kaynak değil. Düzeltme 7d23fa704: derinlik bütün köşelerden.
+- 11 kesit, düzeltme öncesi × sonrası: 2.043 anahtar eşit, 5 anahtar değişti (abd 1867 −23.074, kanem-tubu 1380 −17.019, peru 1867 −7.865, yemen-zeydi 1867 −4.771, mapuche 1735 −403 km²; hepsi koridor yönünde). Çakışma 0, yutulan 0.
+- Eski koşu çıktısı × son kod (GOVDE_KIRP=1): 625 tam eşit, 1.109 kenar farkı (42.428 km², gövde kırpması), 312 anahtar 60.091 km² fark (ayrıştırılmadı: kırpma + koridor kararları).
+- **Koşu dalı `kosu-hazirlik-1210`:** motor dalı 225de1a30 + origin/main 69df9a8fb birleşimi (çakışma 2: BORC-DEFTERI union, olaylar_sehir_ilk.js main sürümü) + dolgu.py 7d23fa704. Motor tuz dosyaları koşu-1208 ağacıyla bayt bayt aynı.
+- Girdi kıyası (koşu-1208 ağacı × origin/main): 129 yerleşim dosyası aynı; devletler.js motor alanlarında 2 fark (hanse-birligi t 1669-01-01→07-01, mainz-elektorlugu t 1803-01-01→02-25). `yerlesimler_p77_kafkas.js` main'de var, GIRDI_DOSYALARI'nda yok (koşuya girmez; ayrı iş).
+- **Koşu klasörü `~/atlas-kosu-1210.noindex/`** (yeni; eski `atlas-kosu-mac.noindex` aynen duruyor): agac = 1cc7975b5, DEM bağları, önbellek kopyası 6,9 GB, kosu_bas.sh (yalnız yol ve --isci 8→5 değişti), TMPDIR koşu klasöründe. Ön uçuş: yerleşim 5650, devlet 2315, sözdizimi tamam. `denetle.py` KOŞTURULMADI (veri main ile aynı; iniş kapısında koşar).
+- Komut: `caffeinate -dims zsh ~/atlas-kosu-1210.noindex/kosu_bas.sh`. Süre tahmini (ölçülmedi): motor ~2,5 sa (koşu-1208: 2 sa 24 dk, önbellekli) + dolgu 8-14 sa (11 kesitte yeni kod eskiden 2-4 kat hızlı; eski tam dolgu ~21 sa).
+- Açık: işçi bellek eşiği 2,0 GB yeni ölçümle (ri_phys_footprint) tam koşuda sınanmadı; dolgu.js > 100 MiB (iniş kodla/delta ile); Antigravity motor_onbellek/uret_petek commitleri alınmadı (tuz değiştirir).
