@@ -10789,6 +10789,7 @@ var _KAYNAKLI_HALKA_DOSYA_ADLARI = [
   "kaynakli_halka_tekil",       // window.KAYNAKLI_HALKA_TEKIL — Malaka · Kotur · Bargiri
   "kaynakli_halka_bagdat",      // window.KAYNAKLI_HALKA_BAGDAT — UYGULA-BAGDAT 1624-1638 Irak
   "kaynakli_halka_kronoloji",   // window.KAYNAKLI_HALKA_KRONOLOJI — HALKA-KRONOLOJI (ff43e0c)
+  "kaynakli_halka_fransa",      // window.KAYNAKLI_HALKA_FRANSA — fransa-C-1209 (KASA bağladı 9.12)
   "kaynakli_halka_fetih"        // window.KAYNAKLI_HALKA_FETIH — HALKA-FETIH: çekirdek kronolojide
                                 // devleti adıyla anmayan "X'in fethi" maddeleri (Emre kararı, 13 Eylül);
                                 // dosya henüz yoksa yükleyici onerror'da SESSİZ atlar
@@ -14332,7 +14333,11 @@ var _EKOKUMA_DOSYA_ADLARI = [
   // 🆕 9 Aralık 2026 — Memlük, Habeşistan, Hindistan, İsveç (UMIT + EMRELIC; KASA hazırlığı, mükerrer taranmış).
   "ekokuma_memluk", "ekokuma_memluk_ek4", "ekokuma_memluk_ek5",
   "ekokuma_habesistan", "ekokuma_habesistan_ek5",
-  "ekokuma_hindistan_ek4", "ekokuma_hindistan_ek5", "ekokuma_isvec"
+  "ekokuma_hindistan_ek4", "ekokuma_hindistan_ek5", "ekokuma_isvec",
+  // 🆕 9 Aralık 2026 — Fransa A-F, İran C-E, Hollanda/Portekiz ekleri, Çin/Japonya ilk parti (KASA hazırlığı).
+  "ekokuma_fransa_a", "ekokuma_fransa_b", "ekokuma_fransa_c", "ekokuma_fransa_e",
+  "ekokuma_iran_c", "ekokuma_iran_d", "ekokuma_iran_e",
+  "ekokuma_hollanda_c", "ekokuma_portekiz_d", "ekokuma_dev_cin_01", "ekokuma_dev_japonya_01"
 ];
 // 🔴🔴 13 Eylül 2026 — SONSUZ ÖZ-ÖZYİNELEME (D029, canlı tarayıcıda
 // yakalandı, "Maximum call stack size exceeded"). ESKİ HÂLİ: `deneniyor`
