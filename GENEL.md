@@ -70,3 +70,22 @@ Roma görsellerinde PD/CC0 + CC BY/BY-SA kabul (yazar + lisans gösterilir).
 İNDİRME: umit-balkan-kaynak-1208 (öneri/denetim), lab-roma-denetim-1208 ve lab-site-elestiri-1208 (rapor), roma-R* ve roma-gorsel dalları (bağlama dalında; ayrıca inmez), postit-212/213 ve öteki bekletilenler (koşu inişine kadar).
 Süre: site dosyası değiştiren işler ~15:00'ten önce kapıda olmalı (KASA ölçümü).
 4. HAZIR (Roma'dan sonra; tabanı roma-bagla): guven-paketi-1209 @b410480e1 (LAB doğruladı). paketle/damga koşmadı. (02:50)
+
+
+## ÜLKE KAMPANYALARI — 9 Aralık 2026 15:30 (MACAIR 8.75; Emre'nin emri)
+Amaç: gece 23:00'e kadar haftalık token payını (%77 -> ~%100) yakmak; sabahtan sonra yarım iş bırakmamak.
+Hız tavanı: saatte en çok %3 haftalık kullanım. Hızı yalnız MACAIR ölçer; DUR derse hemen commit+push edip dur.
+Sıra: 1) Rusya (EMRELIC) 2) Almanya (UMIT, mesaide hafif) 3) İngiltere 4) Fransa 5) İran — her saat ölçümüyle açılır.
+Her kampanya aynı şablon (Roma programı gibi): ① envanter (atlasta o ülkenin devletleri, künye, s: zinciri, kronoloji, kişi,
+ek okuma; eksik/boşluk listesi) ② kronoloji maddeleri (gün hassasiyetli, akademik kaynaklı, hakemli karar, Değişmez 2)
+③ harita uyumu (künye+s: zinciri+yerleşim; yazma-makinesi kipi: yalnız kendi dalına commit+push, main'e DEĞİL)
+④ kişi kartları ⑤ ek okuma kartları (kaynak+lisans). Kaynak kuralı CLAUDE.md'deki gibi; TDV'de durma;
+Wikipedia tek dayanak değil. Emre kaynak sitesini tarayıcıda açmayı kabul etti: izin gerekirse GENEL'e/Emre'ye yaz.
+Kapsam adları:
+- RUSYA: Rus knezlikleri, Kiev Rus, Moskova Knezliği/Büyük Dukalığı, Rus Çarlığı, Rus İmparatorluğu, Sovyet Rusya ve SSCB, Rusya Federasyonu.
+- ALMANYA: Kutsal Roma-Germen İmparatorluğu, Prusya, Habsburg/Avusturya, küçük Alman devletleri/kontluk/dükalık,
+  Alman İmparatorluğu, Weimar, Nazi Almanyası, Batı/Doğu Almanya, birleşik Almanya.
+- İNGİLTERE: İngiltere/İskoçya/Galler/İrlanda krallıkları, Büyük Britanya, Birleşik Krallık, İngiliz İmparatorluğu.
+- FRANSA: Frank/Fransa krallığı, imparatorluklar, cumhuriyetler, Vichy, sömürgeler.
+- İRAN: Ahameniş, Part, Sasani, halifelik sonrası İran hanedanları, Safevi, Afşar, Zend, Kaçar, Pehlevi, İran İslam Cumhuriyeti.
+Eczane mesaisi (Pzt-Cmt 09-19; bugün Çarşamba): HAVVA/UMIT'te Claude+Python <=%25 CPU, <=2 hafif ajan; ağır iş yok.
