@@ -20,8 +20,14 @@
 ## Yük (15:20)
 - CPU %26 · RAM boş 12,4/23,7 GB · claude süreci 8 · python 1. Eczane mesaisi 19:00'a kadar: yeni ağır iş açılmıyor.
 
+## Yapılan (9 Ara, mesai içi)
+- R3/R4 teyit turu (tek Sonnet, ~89 bin token): `roma-R3R4-teyit-1209` @23c0f154f (taban roma-bagla-1208-b; 4 dosyada yalnız ic_not,
+  tarih değişmedi). Boş uçlu kart 10, 0 doldu. Hakemlik 6: karar değişmedi; I. Romanos 919/920, VIII. Konstantinos 1028,
+  Kantakuzenos 1354 açık. OKUNMADI: Runciman 1929 (archive.org 401), Treadgold, ODB, PLP, PBW, Skylitzes, Nicol "Abdication".
+  Açık web kaynakları tükendi; Roma'ya HAVVA'da yeni token harcanmıyor. BORÇ MACAIR'e bildirildi.
+- Post-it: #132 sahibi 2f3620 HAVVA'da yok; #206 sahibi HAVVA'da kapalı yerel oturum (local_6deadf29, son iş 3 Ara). Açmak Emre'de.
+
 ## Yapılacak
-- Mesai içinde: yalnız hafif R3/R4 teyit (7 boş kişi kartı uçları, açık hakemlikler) — tek Sonnet ajan, kendi dalında.
 - 19:00 sonrası: GENEL ÜLKE KAMPANYALARI'nda HAVVA'ya iş verilirse o.
 
 ## Emre'den beklenen
