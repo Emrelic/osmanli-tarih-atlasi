@@ -1,6 +1,7 @@
 // -*- coding: utf-8 -*-
 // KRONOLOJI_INGILTERE_BIRLESIK — İngiltere/Birleşik Krallık 1281-1923, çukur dilim ekleri
 // (1425-49, 1500-24, 1725-49). Her maddenin kaynağı yazılmadan ÖNCE açılıp okundu (9 Aralık 2026).
+// OKUNAMAYAN URL: https://www.historyofwar.org/articles/battles_formigny.html (Cherbourg 12 Ağu. günü sayfada yok; Cherbourg ikinci kaynakla teyitsiz) ; NRS 1502 sayfası (404)
 // Kimlik verilmedi (araç verir). Mevcut kronoloji_ingiltere.js maddeleriyle kopya yoktur.
 window.KRONOLOJI_INGILTERE_BIRLESIK = [
 
@@ -23,7 +24,7 @@ window.KRONOLOJI_INGILTERE_BIRLESIK = [
   yer_id:"Londra",
   d:"VII. Henry ile İskoçya Kralı IV. James arasında, papalıkça güvence altına alınan 'sürekli barış' antlaşması yapıldı; 1503'te James'in Henry'nin kızı Margaret Tudor ile evlenmesiyle mühürlendi. Barış 1513 Flodden'e kadar sürmedi.",
   kaynak:"J. A. Cannon, The Oxford Companion to British History (via Encyclopedia.com), «‘perpetual peace’, treaty of» https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/perpetual-peace-treaty — «treaty of perpetual peace with England, guaranteed by the papacy»; «sealed in 1503 by James's marriage to Henry's eldest daughter Margaret»; «Negotiated in 1502»",
-  ic_not:"yalnız yıl teyitli (1502). Arama sonuçlarında 24 Ocak 1502 geçiyor ama açılan akademik kaynakta gün okunamadı (NRS sayfası 404); gün YAZILMADI. Evlilik mevcut maddede (1503-08-08)." },
+  ic_not:"yalnız yıl teyitli (1502). Arama sonuçlarında 24 Ocak 1502 geçiyor ama açılan akademik kaynakta gün okunamadı (NRS sayfası 404); gün YAZILMADI. Evlilik mevcut maddede (1503-08-08). Doğrulama turu: 24 Ocak 1502 yalnız popüler/ansiklopedik arama özetlerinde (Tudor Society, Vikipedi) görüldü; hakemli ya da birincil sayfa okunamadı (Flodden 1513 Ecomuseum sayfası okundu ama gün vermiyor) — gün hâlâ YAZILMADI. 25 MART YIL BAŞI BEYANI: Ocak 1502 İngiliz üslubunda '1501' yazılırdı; yıl 1502 (1 Ocak yıl başı) kaynaklarla uyumludur." },
 
 { t:"1521-10-11", b:"Papa X. Leo, VIII. Henry'ye 'Fidei defensor' (Inancın Savunucusu) unvanını verdi", tur:"din",
   onem:4, dunya:2, kapsam:"dis", etiket:["din","hukumdar","ingiltere","konu-din"],

@@ -39,14 +39,14 @@ window.KRONOLOJI_INGILTERE_BIRLESIK2 = [
   yer_id:"Cebelitarık",
   d:"İspanya Veraset Savaşı'nı bitiren Utrecht antlaşmalarından Britanya-İspanya metninin X. maddesiyle Cebelitarık Britanya'ya bırakıldı. Britanya aynı barış düzeninde Fransa'dan bugünkü doğu Kanada'nın büyük bölümünü de aldı.",
   kaynak:"«Treaty of Utrecht», Encyclopedia of Western Colonialism since 1450 (Gale) via Encyclopedia.com https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/treaty-utrecht — Madde X, 13 Temmuz 1713, Cebelitarık; Hansard yazılı cevap 5 Tem. 1984 https://api.parliament.uk/historic-hansard/written-answers/1984/jul/05/treaty-of-utrecht — madde X Cebelitarık'a ilişkin, 'barış ve dostluk antlaşması 1713'",
-  ic_not:"Gün (13 Temmuz 1713) Encyclopedia.com'da okundu; Hansard yalnız yıl veriyor. Aynı gün kronoloji_ispanya.js'te İspanya yönüyle kayıtlı. Menorka ve Newfoundland sayfada okunmadı, yazılmadı. Egemenlik yorumu İspanya-Britanya arasında tartışmalıdır; d:'de 'bırakıldı' denildi." },
+  ic_not:"Gün (13 Temmuz 1713) Encyclopedia.com'da okundu; Hansard yalnız yıl veriyor. Doğrulama turu: Encyclopedia.com sayfası yeniden okundu: 'Article X, July 13, 1713' — Cebelitarık kasabası ve kalesinin 'full and entire propriety' ile Büyük Britanya Tacı'na bırakılması, 'much of eastern Canada' Fransa'dan alındı ('Menorka/Newfoundland' sayfada yok). Gün doğrulandı (tek kaynak). Aynı gün kronoloji_ispanya.js'te İspanya yönüyle kayıtlı. Menorka ve Newfoundland sayfada okunmadı, yazılmadı. Egemenlik yorumu İspanya-Britanya arasında tartışmalıdır; d:'de 'bırakıldı' denildi." },
 
-{ t:"1739-10-19", b:"Britanya İspanya'ya savaş ilan etti — Jenkins'in Kulağı Savaşı", tur:"savas",
+{ t:"1739-10-30", b:"Britanya İspanya'ya savaş ilan etti — Jenkins'in Kulağı Savaşı", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","ingiltere","konu-askeri","konu-ticaret"],
   yer_id:"",
   d:"Karayipler'deki kaçak ticaret ve İspanyol sahil muhafızlarının aramaları yüzünden Britanya-İspanya gerginliği Walpole'un kamuoyu ve Parlamento baskısına boyun eğmesiyle açık savaşa döndü. Amiral Vernon Kasım 1739'da Porto Bello'yu yağmaladı. Savaş sonra Avusturya Veraset Savaşı'na karıştı.",
   kaynak:"Encyclopedia.com, «Jenkins' Ear, War of (1739-1742)» (Schweizer) https://www.encyclopedia.com/history/modern-europe/wars-and-battles/war-jenkinss-ear — «Britain declared war on Spain on 19 October 1739»; Vernon «sacked Porto Bello» Kasım 1739",
-  ic_not:"Gün tek kaynakta okundu; takvim türü (Jülyen/Gregoryen) kaynakta belirtilmedi. İngiliz resmî tarihi Jülyen ise Gregoryen karşılığı 30 Ekim 1739'dur (+11 gün); okunamadığı için çevrilmedi. Başka kaynakta 23 Ekim görülürse teyit edilmedi, yazılmadı." },
+  ic_not:"TAKVİM DÜZELTMESİ (doğrulama turu): kaynak günü '19 Ekim 1739' (Encyclopedia.com; ayrıca Graboyes & Hullar, 'The War of Jenkins' Ear', Otol Neurotol 34(2) 2013, 368-372, PMC3711623: 'Britain declared ... on October 19, 1739' — okundu; makale Jenkins olayında Jülyen 'old style' kullandığını belirtir, savaş ilanı günü için takvimi açıkça yazmaz). Londra'da yapılan ilan 1752 öncesi İngiliz resmî takvimiyle (Jülyen) kabul edildi (ÇIKARIM, açık kaynak cümlesi yok) ve CLAUDE.md kuralıyla Gregoryene çevrildi: 19 Ekim O.S. = 30 Ekim 1739 N.S. (+11). Eski kayıt t:1739-10-19 idi. Çevrim, ikincil bir kaynakta (D. West, popüler) '30 Ekim Jülyen' diye de geçer (akademik değil, dayanak sayılmadı). 23 Ekim 1739 diyen kaynaklar (resmî ilan/ proklamasyon) teyit edilmedi, yazılmadı; çelişki ayrıca beyan edilir. Ekim olduğu için 25 Mart yıl başı sorunu yok." },
 
 { t:"1745-05-11", b:"Fontenoy Savaşı — Cumberland Fransız Mareşal de Saxe'a yenildi", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","ingiltere","konu-askeri"],
@@ -81,7 +81,7 @@ window.KRONOLOJI_INGILTERE_BIRLESIK2 = [
   yer_id:"",
   d:"Britanya ile ABD arasındaki 1812 Savaşı'nı bitiren barış antlaşması Gent'te üç nüsha olarak imzalandı.",
   kaynak:"Avalon Project (Yale Law School), «Treaty of Ghent» https://avalon.law.yale.edu/19th_century/ghent.asp — «Done in triplicate at Ghent the twenty fourth day of December one thousand eight hundred and fourteen»",
-  ic_not:"Gün metnin kapanış satırından okundu ('Done in triplicate at Ghent'); 'savaşı bitiren' nitelemesi antlaşmanın bilinen adındandır, metnin ilgili maddesi okunmadı. devletler.js künyesinde aynı gün kayıtlı." },
+  ic_not:"Gün metnin kapanış satırından okundu ('Done in triplicate at Ghent'); Doğrulama turu: Avalon metni yeniden okundu: önsöz 'desirous of terminating the war which has unhappily subsisted between the two Countries'; Madde I 'There shall be a firm and universal Peace'; Madde XI: yürürlük iki tarafın onayı ve onay belgelerinin Washington'da değişimiyle (imza günü ≠ yürürlük günü; ratifikasyon yazılmadı). Gün doğrulandı. devletler.js künyesinde aynı gün kayıtlı." },
 
 { t:"1689-06-03", b:"Hoşgörü Yasası (Toleration Act) — Anglikan olmayan Protestanlara ibadet serbestliği", tur:"hukuk",
   onem:4, dunya:3, kapsam:"ic", etiket:["hukuk","din","ingiltere","konu-din"],
@@ -139,12 +139,12 @@ window.KRONOLOJI_INGILTERE_BIRLESIK2 = [
   kaynak:"National Army Museum, «Zulu War» https://www.nam.ac.uk/explore/zulu-war — «On 22 January 1879, Chelmsford established a temporary camp for his column near Isandlwana»; «The Zulus earned their greatest victory of the war»; Rorke's Drift 22-23 Ocak",
   ic_not:"Gün sayfada okundu. Kayıp sayıları kaynaklar arasında değiştiğinden yazılmadı. Aynı gün devletler.js künyesinde kayıtlı." },
 
-{ t:"1879-07-04", b:"Ulundi Savaşı — Zulu direnişi kırıldı, başkent yakıldı", tur:"savas",
+{ t:"1879-07-04", b:"Ulundi Savaşı — Zulu direnişi kırıldı, Cetshwayo kaçak düştü", tur:"savas",
   onem:3, dunya:3, kapsam:"dis", etiket:["savas","ingiltere","afrika","toprak-kazanc","konu-askeri"],
   yer_id:"Ulundi",
-  d:"Chelmsford 5.000 kişilik ordusunu Ulundi'de Cetshwayo'nun başkenti karşısında kare düzeninde dizdi; yaklaşık 6.000 Zulu öldü, Britanya 10 ölü ve 87 yaralı verdi. Zulu başkenti yakıldı, Cetshwayo kaçak düştü.",
+  d:"Chelmsford 5.000 kişilik ordusunu Ulundi'de Cetshwayo'nun başkenti karşısında kare düzeninde dizdi; yaklaşık 6.000 Zulu öldü, Britanya 10 ölü ve 87 yaralı verdi. Cetshwayo savaştan sonra kaçak düştü; Ağustos 1879'da yakalandı.",
   kaynak:"National Army Museum, «Zulu War» https://www.nam.ac.uk/explore/zulu-war — «On 4 July, Chelmsford drew up his 5,000-strong army in a large square opposite Cetshwayo's capital at Ulundi»; «Around 6,000 Zulus had been slain for the loss of 10 men killed and 87 wounded»",
-  ic_not:"Gün sayfada okundu. Başkentin yakılması ve Cetshwayo'nun kaçışı sayfada okunmadı, arama özetinden gelir; d:'de ana hatla verildi. Aynı gün devletler.js'te kayıtlı." },
+  ic_not:"Gün sayfada okundu. Doğrulama turu: NAM Zulu War sayfası yeniden okundu: 'After the Battle of Ulundi, King Cetshwayo was hunted down and captured' (görsel altyazısı 'The capture of Cetshwayo, August 1879') — yakalanma Ağustos 1879 okundu (gün yok). 'Başkentin yakılması' sayfada geçmediği için başlık ve d:'den ÇIKARILDI (okunmadı). Aynı gün devletler.js'te kayıtlı." },
 
 { t:"1888-10-29", b:"İstanbul Süveyş Sözleşmesi — Kanal savaşta ve barışta açık", tur:"antlasma",
   onem:4, dunya:4, kapsam:"dis", etiket:["antlasma","ingiltere","osmanli","misir","konu-diplomasi"],

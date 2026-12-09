@@ -198,3 +198,4 @@ window.KRONOLOJI_INGILTERE_HEPTARSI = [
   ic_not:"Gün ODNB'den (12 Temmuz 927) + ASC'deki 'ides of July'den dördüncü gün (= 12 Temmuz) uyuşuyor; Ingram bu girişi 926'ya koyar, ODNB 927 verir: ODNB yılı alındı. Katılımcıların ayrıntısı ODNB özetinden; metnin tamamı okunamadı (sayfa 100.000 karakterden kesilmişti)." }
 
 ];
+// OKUNAMAYAN URL (doğrulama turu 9 Aralık 2026): Britannica Edington 6-12 Mayıs; ODNB Alfred (Aethelred ölümü 23 Nisan 871); Tettenhall günü (5 Ağustos 910) ASC çevirisinde yok, ikinci kaynak okunmadı; Ashdown (8 Ocak 871) gün kaynağı okunmadı.
