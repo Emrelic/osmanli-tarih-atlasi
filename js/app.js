@@ -14064,10 +14064,13 @@ function maddeFarkiGoster(o, ozelEl) {
 // CC0 gösterilir; CC-BY-SA gibi başka bir jeton (ya da jeton HİÇ yoksa —
 // bkz. "1578-01-02-hunername-albumu" kaydının üst seviye `lisans`ı
 // tanımsız, D107 "okumadım" değil BU KOD "gösterme" der) SESSİZCE atlanır.
-function _gorselLisansGosterilebilirMi(l) {
+// 🆕 9 Aralık 2026 — Emre kararı (8 Aralık): CC BY / CC BY-SA da kabul; yazar + lisans EKRANDA yazılır.
+// Atıf (`atif`) yoksa CC BY(-SA) görseli gösterilmez — atıfsız yayın lisansı ihlal eder.
+function _gorselLisansGosterilebilirMi(l, atif) {
   if (!l) return false;
   var s = String(l).toUpperCase();
-  return s === "CC0" || s.indexOf("PD") === 0;
+  if (s === "CC0" || s.indexOf("PD") === 0) return true;
+  return /^CC-BY(-SA)?-\d/.test(s) && !!atif;
 }
 function maddeGorseliniGuncelle(o) {
   var kutu = document.getElementById("ob-madde-gorsel");
@@ -14087,7 +14090,7 @@ function maddeGorseliniGuncelle(o) {
   // Bağ değeri kartlarla AYNI yardımcıdan geçer (`_ekBagEslesir`): düz gün
   // eskisi gibi, "1566-01-01|Mostar" yalnız başlığında "Mostar" geçen maddede.
   var _gorulenKayit = {}, _gorulenUrl = {};
-  var kayitlar = (window.GORSEL_MADDE || []).filter(function (g) {
+  var kayitlar = _gorselHavuz().filter(function (g) {   // ROMA-BAGLA-1208: GORSEL_MADDE + GORSEL_MADDE_<AD> dosyalarının hepsi
     var tutar = ((window.EKOBAG_ONERI || {})[g.id] || g.olay || []).some(function (v) { return _ekBagEslesir(v, o); });
     if (!tutar) return false;
     var anahtar = g.id || g.url || JSON.stringify(g.olay);
@@ -14101,8 +14104,9 @@ function maddeGorseliniGuncelle(o) {
   // "portre" türü alanları KENDİ ÜZERİNDE taşıyor — ikisi de AYNI döngüden
   // geçsin diye tekil kayıt `[kayit]` olarak sarılıyor (yeni bir dal DEĞİL).
   (kayit.gorseller || [kayit]).forEach(function (r) {
-    if (!_gorselLisansGosterilebilirMi(r.lisans)) return;   // ZORUNLU şart ①
+    if (!_gorselLisansGosterilebilirMi(r.lisans, r.atif)) return;   // ZORUNLU şart ①
     if (!r.url || !r.gorsel_alt) return;                     // erişilebilirlik alanı ŞART
+    if (/^https?:/i.test(r.url) && /^CC-BY/i.test(r.lisans)) return;   // CC BY(-SA): yalnız depoya KOPYALANMIŞ görsel (Emre, 8 Aralık); eski PD pilot kayıtları uzak adresle çalışmaya devam eder
     if (_gorulenUrl[r.url]) return;                          // aynı dosya iki kayıtta — bir kez
     _gorulenUrl[r.url] = true;
     var fig = document.createElement("figure");
@@ -14110,16 +14114,24 @@ function maddeGorseliniGuncelle(o) {
     var img = document.createElement("img");
     img.src = r.url; img.alt = r.gorsel_alt; img.loading = "lazy";
     img.onerror = function () { fig.remove(); };   // dosya henüz yoksa sessiz — kırık ikon YOK
-    var ust = [r.eser, r.sanatci, r.yil].filter(Boolean).join(" · ");
+    var ust = [r.eser, r.sanatci, r.yil].filter(function (x) { return x && !/^bulunamad/i.test(String(x).trim()); }).join(" · ");
     // 🆕 UI-ETKILESIM (DALGA-0063 madde ⑦) — resme tıklayınca büyüsün.
     // Altyazı da taşınır ki büyütülmüş görselde kaynak/eser bilgisi kaybolmasın.
     img.style.cursor = "zoom-in";
     img.addEventListener("click", function () {
-      resimBuyut(r.url, r.gorsel_alt, [ust, "kaynak" + (r.lisans ? " · " + r.lisans : "")].filter(Boolean).join(" — "));
+      resimBuyut(r.url, r.gorsel_alt, [ust, r.atif, "kaynak" + (r.lisans ? " · " + r.lisans : "")].filter(Boolean).join(" — "));
     });
     fig.appendChild(img);
     var alt = document.createElement("figcaption");
     if (ust) alt.appendChild(document.createTextNode(ust));
+    // ATIF (yazar — lisans — kaynak): CC BY / BY-SA için lisans şartı; PD görsellerde de varsa yazılır.
+    if (r.atif) {
+      if (ust) alt.appendChild(document.createElement("br"));
+      var atifEl = document.createElement("span");
+      atifEl.className = "ob-madde-gorsel-atif";
+      atifEl.textContent = r.atif;
+      alt.appendChild(atifEl);
+    }
     // ZORUNLU ②: kaynak HER ZAMAN görünür — link varsa tıklanabilir,
     // yoksa (bu kayıt setinde hiç yok ama D107 disiplini) düz metin.
     var kaynakEl = r.gorsel_kaynak ? document.createElement("a") : document.createElement("span");
@@ -14291,7 +14303,12 @@ var _EKOKUMA_DOSYA_ADLARI = [
   // bir karar (KITA 12'nin kendi ölçümü, M-3651: ob-gorsel yuvası yalnız
   // padişah/vefat portresi için, madde görseli için AYRI bir DOM+lazy-load
   // gerekir). O karar gelmeden dosya hazırda dursun diye eklendi.
-  "gorsel_madde"        // KITA 24, M-3650
+  "gorsel_madde",       // KITA 24, M-3650
+  // 🆕 9 Aralık 2026 — ROMA-BAGLA-1208 (EMRELIC): Roma/Bizans programı ek okuma + görsel dosyaları.
+  // Ad alanı tek parça (EKOKUMA_ROMAR1R2 …): _ekHavuz/_gorselHavuz regex'i `(_[A-Z0-9]+)?` ister.
+  "ekokuma_roma_r1r2", "ekokuma_roma_r5_a", "ekokuma_roma_r5_b",
+  "ekokuma_bizans_r3", "ekokuma_bizans_r4", "ekokuma_bizans_2",
+  "gorsel_bizans", "gorsel_bizans_2", "gorsel_madde_roma_r1r2", "gorsel_roma_r5"
 ];
 // 🔴🔴 13 Eylül 2026 — SONSUZ ÖZ-ÖZYİNELEME (D029, canlı tarayıcıda
 // yakalandı, "Maximum call stack size exceeded"). ESKİ HÂLİ: `deneniyor`
