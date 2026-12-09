@@ -55,7 +55,7 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="icon" type="image/svg+xml" href="assets/ikon.svg">
 <link rel="manifest" href="manifest.webmanifest">
-<script src="js/marka.js?v=r109620967"></script>
+<script src="js/marka.js?v=r206914107"></script>
 <style>
 /* KRONOATLAS P3/P4 (16 Kasım 2026) — küçük, tek yerde; style.css'e dokunmaz. */
 .yalniz-okuyucu { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
@@ -69,10 +69,17 @@
 #hakkinda-pencere h2, #yapim-pencere h2 { margin: 0 0 10px; font-size: 17px; }
 #hakkinda-pencere p, #yapim-pencere p { margin: 0 0 10px; }
 #hakkinda-pencere a, #yapim-pencere a { color: #ffd98a; }
+/* Güven paketi (9 Aralık 2026): beta uyarısı harita üstünde pencere değil, ince üst şerittir. */
+#yapim-pencere.serit { position: static; inset: auto; z-index: 5; flex: 0 0 auto; display: block; padding: 0; background: #2a0a10; border-bottom: 1px solid #f3e6c8; pointer-events: auto; }
+#yapim-pencere.serit .hakkinda-kart { max-width: none; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; border: 0; border-radius: 0; box-shadow: none; padding: 4px 12px; font-size: 13px; line-height: 1.3; }
+#yapim-pencere.serit h2 { display: inline; margin: 0; font-size: 13px; }
+#yapim-pencere.serit p { display: inline; margin: 0; }
+#yapim-pencere.serit button { margin: 0 0 0 auto; padding: 2px 12px; }
+@media (max-width: 700px) { #yapim-pencere.serit p { display: none; } }
 #hakkinda-pencere button, #yapim-pencere button { margin-top: 4px; padding: 6px 16px; border-radius: 6px; border: 1px solid #f3e6c8; background: #5c1020; color: #f3e6c8; cursor: pointer; font: 14px "Segoe UI", sans-serif; }
 </style>
-<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.css">
-<script>window.SURUM="r17925";</script>
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.css" integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous">
+<script>window.SURUM="r17910";</script>
 <link rel="stylesheet" href="css/style.css?v=r261346542">
 <link rel="stylesheet" href="css/auth.css?v=r262311923">  <!-- ÜYELİK penceresi (GIRIS-1124) — js/auth.js -->
 <!-- Telefon/tablet (parmakla kullanım) kuralları: masaüstü (fare) bu dosyayı hiç uygulamaz. -->
@@ -1286,7 +1293,7 @@
   </div>
 </div>
 
-<script src="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.js"></script>
+<script src="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.js" integrity="sha384-5+cfbwT0iiub6VsQAdn6yz16nr6sDiQoHx6tm4O8OVYXHYOxcffFmCJBL0dgdvGp" crossorigin="anonymous"></script>
 <!-- ▼ data/paket_01.js — aşağıdaki 10 dosya buraya PAKETLENDİ (arac/paketle.py).
      Sıra korunmuştur; uç uca ekleme klasik betiklerin anlamını
      değiştirmez. Kaynak değişirse: py arac/paketle.py yenile
@@ -1356,7 +1363,7 @@
      (tazeliği yayın kapısı sınar). İçindekiler:
        data/devirler.js
        data/devletler.js -->
-<script src="data/paket_05.js?v=r100294235"></script>
+<script src="data/paket_05.js?v=r39606874"></script>
 <!-- ÇOK SEKMELİ ARAYÜZ (20 Ağustos 2026, KOORDİNATÖR görevi) — devletlerin
      DERİN kronolojileri. `data/devletler.js`teki habsburg/rusya/lehistan
      künyeleri hâlâ eski/kısa listeyi taşıyor (14/15/12 madde, çoğu Osmanlı
@@ -2543,7 +2550,7 @@
 <script src="data/kronoloji_cok_bizans_r3c.js?v=r190784412"></script>
 <script src="data/kronoloji_cok_bizans_r4a.js?v=r90440356"></script>
 <script src="js/ceviri.js?v=r101002423"></script>
-<script src="js/app.js?v=r68138451"></script>
+<script src="js/app.js?v=r33054928"></script>
 <!-- A-F ALTI KADEME · D/E/F KATMANI + ANTLAŞMA HARİTASI (GORUNUM-ABCD-0916, D-KATMAN).
      Kosu 12 bitince baglandi (17 Eylul). d_katman.js app.js'ten SONRA — guncelle()'yi sarar. -->
 <!-- ▼ data/paket_28.js — aşağıdaki 10 dosya buraya PAKETLENDİ (arac/paketle.py).
@@ -2574,7 +2581,7 @@
 <script src="data/paket_29.js?v=r244729889"></script>
 <!-- Milimetrik sınır yaslaması (Emre, 23 Eylül 2026): hattın iki yanındaki taşan
      rengi örtmek için poligon kesişimi — js/d_katman.js _dYaslaGuncelle. -->
-<script src="https://cdn.jsdelivr.net/npm/polygon-clipping@0.15.7/dist/polygon-clipping.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/polygon-clipping@0.15.7/dist/polygon-clipping.umd.min.js" integrity="sha384-2gzcIyrtB96QDjrxsFcJ1O461CWiXJ8fiHgIkJLwTgy4WTktHXTOXt4dviXz9Y5Q" crossorigin="anonymous"></script>
 <!-- HARİTA RÖTUŞU (P84-ROTUS, 6 Ekim 2026): kaydın anlamı + uygulanışı TEK
      dosyada; arac/rotus_coz.js node'da AYNI dosyayı koşturur (denetle.py R).
      Kayıtlar data/rotus.js (window.ROTUS) — koordinatör yazar; dosya yoksa
@@ -2716,11 +2723,11 @@
 <script src="js/antlasma_oynatici.js?v=r178142414"></script>  <!-- ANTLAŞMA MİKRO OYNATICISI — obGoster'ı antlasma_harita.js'ten SONRA sarar -->
 <script src="js/anim_dili.js?v=r63557749"></script>
 <script src="js/sefer_ok.js?v=r244751968"></script>
-<script src="js/gelistirici.js?v=r35372520"></script>  <!-- GELİŞTİRİCİ NOTLARI — GitHub Issues `harita-notu`; Claude tarafı arac/not.py -->
+<script src="js/gelistirici.js?v=r78558122"></script>  <!-- GELİŞTİRİCİ NOTLARI — GitHub Issues `harita-notu`; Claude tarafı arac/not.py -->
 <script src="data/tur_siniflari.js?v=r197039638"></script>
   <!-- TUR SINIFLARI: tur -> ana tur (KRON-ALAN-1108) -->
 <script src="js/album.js?v=r82959085"></script>  <!-- ALBÜM düğmesi (DALGA-0059 H-0001) — obGoster sarmalar, app.js SONRASI -->
-<script src="js/tanitim.js?v=r130558856"></script>  <!-- TANITIM TURU — açılışta + ☰ Butonlar → ℹ Siteyi tanı; app.js SONRASI -->
+<script src="js/tanitim.js?v=r235323973"></script>  <!-- TANITIM TURU — açılışta + ☰ Butonlar → ℹ Siteyi tanı; app.js SONRASI -->
 <!-- ÜYELİK (GIRIS-1124): giriş / üye ol. Ayar (adres + herkese açık anahtar) data/auth_ayar.js'te; kimlik
      kütüphanesi (supabase-js) js/auth.js içinde TEMBEL yüklenir — açılışta inmez. Tasarım: denetim/GIRIS-TASARIM-1124.md -->
 <script src="data/auth_ayar.js?v=r264181190"></script>

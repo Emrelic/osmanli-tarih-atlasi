@@ -12,7 +12,7 @@
 //    Claude'un cevabı, etiket = durum, kapatma = arşiv.
 //
 // 🔴 KİM GÖRÜR: kip yalnız deponun sahibinin token'ıyla açılır (dogrula()).
-//    Token o tarayıcının localStorage'ında durur; ziyaretçi hiçbir şey görmez.
+//    Token o sekmenin sessionStorage'ında durur (kalıcı depoda değil); ziyaretçi hiçbir şey görmez.
 //    Depo açık olduğu için ISSUE'LAR GitHub'da herkese açıktır — sitede değil.
 //    Açılış: adres çubuğunda `?gelistirici=1` ya da Ctrl+Alt+G.
 //
@@ -1481,7 +1481,7 @@
     });
     d("⏻", "Geliştirici kipini kapat (bu tarayıcıda token silinir)", function () {
       if (!window.confirm("Geliştirici kipi kapatılsın ve bu tarayıcıdaki token silinsin mi?")) return;
-      try { localStorage.removeItem(LS_TOKEN); } catch (e) {}
+      try { sessionStorage.removeItem(LS_TOKEN); localStorage.removeItem(LS_TOKEN); } catch (e) {}
       kapat();
     });
     var h = $("harita") || document.body;
@@ -1514,7 +1514,7 @@
     hepsiniCiz();
   }
 
-  // Token bir kez girilir (her tarayıcıda), localStorage'da durur.
+  // Token oturum başına bir kez girilir; sessionStorage'da durur (sekme kapanınca silinir).
   function tokenSor() {
     var f = kutuKur("gn-form");
     f.innerHTML = "";
@@ -1538,7 +1538,7 @@
       var t = g.value.trim(); if (!t) return;
       tamam.disabled = true; tamam.textContent = "doğrulanıyor…";
       dogrula(t).then(function (kim) {
-        try { localStorage.setItem(LS_TOKEN, t); } catch (e) {}
+        try { sessionStorage.setItem(LS_TOKEN, t); } catch (e) {}
         f.style.display = "none";
         ac(kim);
       }).catch(function (e) {
@@ -1590,10 +1590,18 @@
       }
     });
     var t = null;
-    try { t = localStorage.getItem(LS_TOKEN); } catch (e) {}
+    // Güven paketi (9 Aralık 2026): token kalıcı depoda durmaz. Eski sürümden kalan
+    // localStorage kaydı bir kez oturum belleğine alınır ve kalıcı kopya silinir.
+    try {
+      var eskiT = localStorage.getItem(LS_TOKEN);
+      if (eskiT) { sessionStorage.setItem(LS_TOKEN, eskiT); localStorage.removeItem(LS_TOKEN); }
+      t = sessionStorage.getItem(LS_TOKEN);
+    } catch (e) {}
     if (t) {
       dogrula(t).then(ac).catch(function (e) {
         console.warn("[geliştirici] kayıtlı token geçersiz:", e.message);
+        // GitHub 401/403: jeton ölü, oturum belleğinde de tutulmaz (ağ hatasında silinmez).
+        if (/^GitHub (401|403)\b/.test(e.message || "")) { try { sessionStorage.removeItem(LS_TOKEN); } catch (x) {} }
         if (/[?&]gelistirici=1/.test(location.search)) tokenSor();
       });
     } else if (/[?&]gelistirici=1/.test(location.search)) {

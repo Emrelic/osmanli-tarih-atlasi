@@ -327,18 +327,17 @@
   var dugme = document.getElementById("btn-tanitim");
   if (dugme) dugme.addEventListener("click", function () { setTimeout(ac, 0); });
 
-  // Açılışta kendiliğinden: perde kalksın, harita kurulsun, tam ekran sorusu kapansın.
-  try { if (localStorage.getItem(ANAHTAR) === "1") return; } catch (e) { /* özel pencere: göster */ }
-  var bas = Date.now();
-  (function bekle() {
-    var hazir = document.documentElement.classList.contains("atlas-hazir") || Date.now() - bas > 15000;
-    if (!hazir || document.getElementById("acilis") || document.getElementById("tamekran-soru")) {
-      setTimeout(bekle, 300); return;
-    }
-    // Perde kalktıktan sonra tam ekran sorusu 250 ms içinde gelebilir — bir tur daha bak.
-    setTimeout(function () {
-      if (document.getElementById("tamekran-soru")) { setTimeout(bekle, 300); return; }
+  // Güven paketi (9 Aralık 2026, LAB eleştirisi §5-3): tur açılışta KENDİLİĞİNDEN AÇILMAZ;
+  // ilk 10 saniyede harita görünsün. Yalnız ☰ Butonlar → "ℹ Siteyi tanı" ya da
+  // `?tur=1` adresi açar. ANAHTAR (tanitimGosterme) eski kayıtlar için okunmaya devam eder.
+  if (/[?&]tur=1/.test(location.search)) {
+    var bas = Date.now();
+    (function bekle() {
+      var hazir = document.documentElement.classList.contains("atlas-hazir") || Date.now() - bas > 15000;
+      if (!hazir || document.getElementById("acilis") || document.getElementById("tamekran-soru")) {
+        setTimeout(bekle, 300); return;
+      }
       if (!ort || ort.classList.contains("gizli")) ac();
-    }, 700);
-  })();
+    })();
+  }
 })();
