@@ -117,7 +117,8 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-008521", t:"1355-04-17", b:"Doge Marino Faliero'nun idamı", tur:"isyan", onem:4, dunya:1, kapsam:"ic", yer_id:"Venedik",
   etiket:["anayasa","isyan","konu-kisiler","konu-isyan","konu-islahat","konu-hukuk"],
   d:"Kişisel iktidar kurmaya kalkışan doge, Onlar Konseyi tarafından yargılanıp idam edildi; portresi Büyük Konsey salonunda siyah bir perdeyle örtüldü. Venedik anlatısında bu, hiçbir kişinin kurumların üstüne çıkamayacağının en sert kanıtıdır.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI" },
+  kaynak:"AÇILDI/OKUNDU (V9a, 9 Aralık 2026): Treccani, Dizionario Biografico degli Italiani, 'FALIER, Marino' (G. Ravegnani, c. 44, 1994), https://www.treccani.it/enciclopedia/marino-falier_(Dizionario-Biografico)/ — «Il 17 apr. 1355 venne infine giudicato il doge» · «La sentenza fu eseguita al tramonto e il F. venne decapitato»",
+  ic_not:"DOĞRULANDI (V9a, Treccani DBI Falier): yargı ve infaz 17 Nisan 1355 (Jülyen, 1582 öncesi kaynak günü)." },
 
 { kimlik:"m-008557", t:"1358-02-18", b:"Zadar Antlaşması — Dalmaçya'nın Macaristan'a bırakılması", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis", yer_id:"Zadar (Zara)",
   etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
@@ -137,12 +138,14 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-008758", t:"1379-08-16", b:"Chioggia'nın düşüşü — düşman lagünün içinde", tur:"savas", onem:5, dunya:2, kapsam:"dis", yer_id:"Venedik",
   etiket:["askeri","kusatma","konu-askeri"],
   d:"Ceneviz donanması Chioggia'yı alarak lagünün içine kadar girdi; Venedik tarihinde düşmanın şehre bu kadar yaklaştığı başka bir an yoktur. Cumhuriyet bütün servetini seferber edip donanmasını yeniden kurdu.",
-  kaynak:"bulunamadı — GÜN DOĞRULANMADI" },
+  kaynak:"AÇILDI/OKUNDU (V9a, 9 Aralık 2026): Treccani, Storia di Venezia, 'La lotta contro Genova', https://www.treccani.it/enciclopedia/la-lotta-contro-genova_(Storia-di-Venezia)/ — «s'impadroniscono di Chioggia (16 agosto 1379)» · Treccani DBI 'DANDOLO, Leonardo': «quando era già caduta in mano genovese (16 agosto)»",
+  ic_not:"DOĞRULANDI (V9a, Treccani Storia di Venezia + DBI Dandolo): 16 Ağustos 1379." },
 
 { kimlik:"m-008768", t:"1380-06-24", b:"Chioggia'nın geri alınması — kuşatanın kuşatılması", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Venedik",
   etiket:["askeri","konu-askeri"],
   d:"Vettor Pisani ve Carlo Zeno'nun donanmaları Chioggia'daki Ceneviz filosunu kanallara hapsedip teslim aldı. Venedik belleğinde bu, kaybedilmiş sayılan bir savaşın halkın seferberliğiyle kazanılmasının simgesidir.",
-  kaynak:"bulunamadı — GÜN DOĞRULANMADI" },
+  kaynak:"AÇILDI/OKUNDU (V9a, 9 Aralık 2026): Treccani, Dizionario Biografico degli Italiani, 'DANDOLO, Leonardo', https://www.treccani.it/enciclopedia/leonardo-dandolo_(Dizionario-Biografico)/ — «riconquista di Chioggia (24 giugno 1380)» · Treccani Storia di Venezia 'La lotta contro Genova': «nel giugno 1380 i Genovesi sono costretti ad arrendersi»",
+  ic_not:"DOĞRULANDI (V9a, Treccani DBI Dandolo; Storia di Venezia ay düzeyinde uyumlu): 24 Haziran 1380." },
 
 { kimlik:"m-008786", t:"1381-08-08", b:"Torino Barışı — Ceneviz rekabetinin kırılması ve otuz ailenin konseye alınması", tur:"antlasma", onem:5, dunya:2, kapsam:"dis", yer_id:"Torino",
   etiket:["antlasma","anayasa","konu-diplomasi","konu-islahat","konu-hukuk"],
@@ -166,7 +169,8 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-009223", t:"1409-07-09", b:"Dalmaçya'nın satın alınması", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Zadar (Zara)",
   etiket:["toprak-kazanc","diplomasi","konu-askeri","konu-diplomasi"],
   d:"Napoli Kralı Ladislas'tan Zadar ve Dalmaçya hakları 100.000 duka karşılığında satın alındı. Venedik, elli yıl önce savaşla kaybettiği kıyıyı parayla geri aldı; cumhuriyetin en karakteristik yöntemidir.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI" },
+  kaynak:"bulunamadı — gün DOĞRULANMADI",
+  ic_not:"V9a: YALNIZ YIL teyitli — Hrvatska enciklopedija, 'Ladislav Napuljski' (https://www.enciklopedija.hr/Natuknica.aspx?ID=35067): «1409. prodao je Veneciji za 100 000 dukata Zadar i sva prava na Dalmaciju»; gün (9 Temmuz) kaynakta YOK, DOĞRULANMADI damgası sürer." },
 
 { kimlik:"m-009316", t:"1416-05-29", b:"Gelibolu deniz savaşı — Osmanlı donanmasının imhası", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Gelibolu",
   etiket:["askeri","konu-askeri"],
@@ -235,7 +239,8 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-010126", t:"1482-05-03", b:"Ferrara Savaşı ve Polesine'in alınması", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"dis", yer_id:"Ferrara",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Ferrara'ya karşı açılan savaş sonunda Polesine bölgesi Venedik'e geçti. Kazanç küçüktü ama İtalya'da Venedik'e karşı ittifak kurma alışkanlığını pekiştirdi — Cambrai'nin provası sayılır.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI" },
+  kaynak:"bulunamadı — gün DOĞRULANMADI",
+  ic_not:"ÇELİŞKİ (V9a; madde değiştirilmedi): atlas t=1482-05-03; Treccani Storia di Venezia, Mallett, 'Venezia e la politica italiana: 1454-1530' (https://www.treccani.it/enciclopedia/venezia-e-la-politica-italiana-1454-1530_(Storia-di-Venezia)/): «L'attacco a Ferrara iniziato il 1° maggio 1482»; Polesine'in Venedik'e kalıcı geçişi Bagnolo Barışı «7 agosto 1484» (Venedik Apulia limanlarını iade etti, Polesine'de telafi). Kalan ayrıntı: ikinci bağımsız kaynakla hakem gerekir." },
 
 { kimlik:"m-010188", t:"1489-02-26", b:"Kıbrıs'ın devralınması", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Lefkoşa",
   etiket:["toprak-kazanc","hanedan","konu-askeri","konu-hanedan"],
@@ -250,7 +255,8 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-010270", t:"1495-07-06", b:"Fornovo ve Venedik Ligi", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["askeri","ittifak","konu-askeri","konu-diplomasi"],
   d:"Venedik'in öncülük ettiği lig, Fransız ordusunu Fornovo'da karşıladı ve İtalya'dan çekilmesini sağladı. Cumhuriyet kısa bir süre için yarımadanın hakemi gibi göründü; bu görüntü on üç yıl sonra Cambrai'yi doğuracaktı.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI", yer_kon:[44.7075,10.1075] },
+  kaynak:"AÇILDI/OKUNDU (V9a, 9 Aralık 2026): Treccani, Storia di Venezia, M. E. Mallett, 'Venezia e la politica italiana: 1454-1530', https://www.treccani.it/enciclopedia/venezia-e-la-politica-italiana-1454-1530_(Storia-di-Venezia)/ — «Il 6 luglio, mentre scendeva a valle dagli Appennini, trovò ad attenderlo a Fornovo l'esercito della Lega»",
+  ic_not:"DOĞRULANDI (V9a, Treccani Mallett): 6 Temmuz (1495).", yer_kon:[44.7075,10.1075] },
 
 { kimlik:"m-010297", odak_yer:["Venedik","İskenderiye","Beyrut"], t:"1498-05-20", b:"Ümit Burnu yolunun açılması — baharat tekelinin kırılması", tur:"kriz", onem:5, dunya:5, kapsam:"dis", yer_id:"", kapsam_genis:true,
   etiket:["ekonomi","kriz","konu-siyasi","konu-ekonomi"],
@@ -294,7 +300,8 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-010601", t:"1516-03-29", b:"Ghetto'nun kurulması", tur:"reform", onem:3, dunya:2, kapsam:"ic", yer_id:"Venedik",
   etiket:["din","reform","konu-din","konu-islahat"],
   d:"Yahudilerin şehrin belirli bir adasında oturmasını zorunlu kılan karar alındı; \"ghetto\" kelimesi buradaki döküm ocağının adından bütün Avrupa diline geçti. Karar bir dışlama olduğu kadar, cemaati şehirde tutma tercihinin de belgesidir.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI" },
+  kaynak:"AÇILDI/OKUNDU (V9a, 9 Aralık 2026): Treccani, Storia di Venezia, 'Gli stranieri e la città', https://www.treccani.it/enciclopedia/gli-stranieri-e-la-citta_(Storia-di-Venezia)/ — «risale al 29 marzo 1516» (Senato kararı)",
+  ic_not:"DOĞRULANDI (V9a, Treccani Storia di Venezia): 29 Mart 1516 (Venedik takvimi more veneto'da 1515 yazılabilir; kaynak Gregoryen yıl 1516 veriyor)." },
 
 { kimlik:"m-010623", t:"1516-10-01", b:"Brescia'nın geri alınması — Terraferma'nın toparlanması", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Brescia",
   etiket:["toprak-kazanc","diplomasi","konu-askeri","konu-diplomasi"],
@@ -304,7 +311,8 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-010770", t:"1523-05-20", b:"Andrea Gritti'nin doge seçilmesi ve \"renovatio urbis\"", tur:"hanedan", onem:3, dunya:1, kapsam:"ic", yer_id:"Venedik",
   etiket:["anayasa","kultur","konu-hanedan","konu-kultur","konu-islahat","konu-hukuk"],
   d:"Cambrai felaketinden sonra seçilen doge, cumhuriyetin itibarını mimari ve törenle yeniden kurma programını başlattı. San Marco meydanının bugünkü hâli büyük ölçüde bu programın ürünüdür; siyasî güç kaybının kültürel yatırımla telafisi Venedik'e özgü bir cevaptır.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI" },
+  kaynak:"AÇILDI/OKUNDU (V9a, 9 Aralık 2026): Treccani, Dizionario Biografico degli Italiani, 'GRITTI, Andrea' (c. 59, 2002), https://www.treccani.it/enciclopedia/andrea-gritti_(Dizionario-Biografico)/ — «nel tardo pomeriggio del 20 maggio 1523» (seçim, asgari 25 oy) · «una renovatio esaltante l'imago urbis»",
+  ic_not:"DOĞRULANDI (V9a, Treccani DBI Gritti): seçim 20 Mayıs 1523." },
 
 { kimlik:"m-010872", t:"1529-12-23", b:"Bologna Barışı — İtalya savaşlarından çekilme", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["antlasma","diplomasi","konu-diplomasi"],
