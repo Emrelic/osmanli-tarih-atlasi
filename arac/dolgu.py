@@ -776,15 +776,20 @@ def _cins(parca, govde, a_tampon, dis_sinir=None):
             pass
         return "bosluk"
     # Derinlik: parçanın ağızdan en uzak noktası.
-    # DOLGU-CINS-KANONIK-1209: örnek noktaları halkanın BAŞLANGIÇ köşesine bağlıdır; aynı parça farklı
-    # başlangıç köşesiyle gelince `derin ≈ agiz_uz` eşiğinde bosluk ↔ koridor dönüyordu (Batı Roma
-    # 7,4 bin km², 0433/0455; Antigravity tahta 008). Halka kanonik sıraya alınır ⇒ karar girdiden bağımsız.
+    # DOLGU-CINS-KANONIK-1209 / DOLGU-CINS-DERIN-1210: derinlik = parçanın ağızdan EN UZAK noktası. Eskiden yalnız
+    # halka üstünde 25 örnek noktasına bakılıyordu ve örnekler halkanın BAŞLANGIÇ köşesinden sayılıyordu ⇒ aynı
+    # parça, farklı köşe sırasıyla farklı derinlik veriyordu (ölçüldü 10.12: sibir-hanligi 1568, 11.125 km², ağız
+    # 1,8416°: derinlik 1,7876 → bosluk / 1,8527 → koridor; peru 1867, 7.852 km², ağız 0,9554°: 0,9629 / 0,9272;
+    # Batı Roma 0433/0455 7,4 bin km²). Şimdi: kanonik halkada 25 örnek + halkanın BÜTÜN köşeleri + temsil noktası;
+    # sonuç köşe sırasından bağımsızdır ve eski ölçümün her hâlinden ≥'dir (alttan sınır sıkılaşır).
     try:
+        import numpy as _np
         _dh = shapely.normalize(Polygon(parca.exterior)).exterior
-        derin = max(agiz.distance(Polygon(parca.exterior).representative_point()),
-                    max((agiz.distance(_dh.interpolate(
-                        i / 24.0, normalized=True)) for i in range(25)),
-                        default=0.0))
+        _nok = [_dh.interpolate(i / 24.0, normalized=True) for i in range(25)]
+        _nok.append(Polygon(parca.exterior).representative_point())
+        _kose = shapely.points(shapely.get_coordinates(_dh))
+        derin = max(float(_np.max(shapely.distance(agiz, _kose))) if len(_kose) else 0.0,
+                    max(agiz.distance(q) for q in _nok))
     except Exception:
         derin = 0.0
     if derin > agiz_uz:
