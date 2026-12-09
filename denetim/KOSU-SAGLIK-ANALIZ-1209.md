@@ -130,3 +130,49 @@ bindirmesiz hayalet ÖLÇÜLMEDİ.
 1. Badajoz aralık bayrağı yazılmadı (Yol A ön şartı). 2. Antigravity dalı incelenmedi, itilmedi. 3. Aralık içi dolgu×A ve
 koridor ağzı hayaleti ölçülmedi. 4. `_cins` normalize düzeltmesi uygulanmadı. 5. Isıl kısma hiç ölçülmedi.
 6. Main'e iniş sırası (bölüm 8) Emre kararı bekliyor.
+
+
+## 11. Yol B uygulandı (dal `kosu-yolb-1209`, commit 7935ffddb; Emre 9 Aralık 2026: "nihai çözümü üretelim, yol b'yi yazalım ve uygulayalım ama koşuyu başlatmayalım")
+
+**Kodda olan (yalnız `arac/dolgu.py`):**
+1. Antigravity dolgu paketi aynen (50c17cc77 + 220f6b2c6 + aecfab96d). `motor_onbellek.py` / `uret_petek.py` ALINMADI.
+2. `_cins` kanonik halka (bosluk ↔ koridor kararı halka başlangıç köşesine bağlıydı).
+3. Yüz sigortası onarımı tutmazsa `_yut` (sessiz kalmaz; kesit önbelleğe yazılmaz).
+4. **`DOLGU_GOVDE_KIRP` (varsayılan açık) — post-it #207 (Emre: "iki bölgenin katmanının üstüste binmesi… buna sebep
+   olan kodu düzeltelim").** Sebep: dolgu parçası `SADE_TOL` (0,01°) ile sadeleştirilince kenarı A gövdesinin içine
+   taşıyor; kabul denetimi 1,5×SADE_TOL içe tamponladığı için bunu hiç saymıyordu. Mac koşusu çıktısında 0001-01-01:
+   Şam 6,7 · Hama 8,6 · Beyrut 3,1 km² (roma-imp gövde × roma-imp bosluk). Çare: sadeleştirmeden sonra parça yerel
+   A gövdelerinden yeniden kesilir.
+
+**Ölçüm (önbellek KOPYASI üstünde, tek süreç, bu makine):**
+| kesit | gövde | süre | çakışma (dolgu×dolgu + dolgu×A) | hayalet | yutulan |
+|---|---|---|---|---|---|
+| 963 (1054-01-01) | 174 | 22,5 sn | 0 | 0 | 0 |
+| 3127 (1808-01-01) | 322 | 212,7 sn (bu dalın önceki dar düzeltmesiyle 254 sn) | 0 | 0 | 0 |
+
+Gövde kırpma, kesit 963: ham dolgu×A binme 2.021,0 km² (210 çift ≥ 1 km²) → 0,0 km²; köşe 26.145 → 28.547 (+%9);
+süre 22,2 → 22,6 sn; parça 574 → 573.
+
+**Kod okuması (Antigravity farkı, 842 satır, tamamı okundu) — bulunan DAVRANIŞ değişiklikleri (hata değil, beyan):**
+a) `ham_var`: ham talebi boş ama deliği olan devlet artık hesaplanır (yeni parça doğabilir).
+b) `yakin`: komşu gövde seçimi kutu ± 2,5·TEMAS (eskiden yalnız kutusu parçanınkine değen) ⇒ ağız eşiğinde fark olabilir.
+c) `_poli`: `set_precision(1e-10)` diken temizliği; hayalet onarımı `grid_size=1e-9` (onarılan yüzde köşeler oynar).
+d) 0,85·ESIK ön eleme: okumayla eşdeğer (alt yüzler zaten çıktı eşiğinin altında); `cekismeli_km2` sayacı küçülür.
+e) `DOLGU_ISCI_BELLEK_GB` 3 → 2,0 ve ölçü RSS yerine `ri_phys_footprint`: işçi 1,7–2,2 GB RSS'te çalışıyordu ⇒
+   işçiler sık yeniden başlayabilir. ÖLÇÜLMEDİ; ilk koşuda `DOLGU_ISCI_BELLEK_GB=3` ile başlamak daha güvenli.
+
+**Hız:** 3127'de 254 → 213 sn (1,2×). Antigravity'nin 1,36×–3,42× ölçümleri başka kesitlerde; tam koşu süresi ÖLÇÜLMEDİ.
+Önbellek tuzu değişir: devlet/kesit katmanı tamamen yeniden hesaplanır (kapanış katmanı korunur).
+
+**Koşu komutu (BAŞLATILMADI; onay Emre'de):** bölüm 7'deki yedek adımından sonra
+`git show origin/kosu-yolb-1209:arac/dolgu.py > $O/agac/arac/dolgu.py`, sonra
+`DOLGU_ISCI_BELLEK_GB=3 py -u arac/dolgu.py --anlik $O/_dolgu_anlik --isci 5 --blok 4` (`DOLGU_TUZ_SABIT` YOK).
+
+**Öteki post-it'ler:** #206 — Mac koşusu çıktısında o kutuda tek katman (A:karakene 540 km²), binme yok; yayındaki
+(eski koşu) görüntünün kaynağı ölçülmedi. #186, #175 petek motoru (`uret_petek.py`, dondurulmuş) ve başka oturumların
+notu; #210 veri (sahipsiz yerleşim). Dokunulmadı.
+
+**Açık borçlar:** (1) Yol B eski↔yeni fark sınıflaması yapılmadı (a–c'nin anahtar bazında etkisi). (2) Gövde kırpma tek
+kesitte ölçüldü; dolgu.js toplam boyut etkisi tahmin (+%9 köşe). (3) Kırpma sonrası dolgu–gövde arasında ince boyasız
+şerit kalıyor mu ölçülmedi. (4) İşçi bellek eşiği (e). (5) Aralık içi dolgu×A ve koridor ağzı hayaleti ölçülmedi.
+(6) Dal main'e doğrudan birleşmez (bölüm 8).
