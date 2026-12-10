@@ -1,22 +1,19 @@
-# UMIT raporu — 10.12.2026 — UMIT koordinatörü (görev: MACAIR 9.5)
+# UMIT raporu — 10.12.2026 (görev sonu) — UMIT koordinatörü (görev: MACAIR 9.5)
 
-## Yapılan (dal + commit; main'e hiçbir şey itilmedi)
-- roma-R5b-1210 @e8378a391: 7 künye maddesinde Vikipedi yerine akademik kaynak (yalnız kaynak+ic_not).
-- roma-R5c-1210 @b45afc148 (R5b üstünde): m-023918 araştırması; veri değişmedi.
-- celiski-hakem-1210 @7979f2904: 10 aday: 4 sonuç, 6 teyitsiz.
-- celiski-hakem2-1210 @ca94769a7 (hakem-1210 üstünde): 7 aday: Bîcâpûr 22 Eylül 1686 sonuç; Semerkant çelişki değil (iki olay); 5 teyitsiz; yeni aday m-024875 "Saray'ı yıktı".
+## Yapılan (dal; main'e hiçbir şey itilmedi, veri yalnız R5b'de)
+- roma-R5b-1210 @e8378a391 · roma-R5c-1210 @b45afc148
+- celiski-hakem-1210 @7979f2904 → hakem2 @ca94769a7 → hakem3 @6bd028df2 → hakem4 @954b862a3 (zincir; uç hakem4)
+- Çelişki adayları: 38'in 36'sı bu turda ele alındı (26 ve 38 zaten kapalı/bilgi satırı).
 
 ## Yarım
-- Çelişki adaylarından 18'i araştırılmadı: 1,3,6,8,14,17,18,21,22,23,25,27,28,31,32,33,34,37. Parti 3 MACAIR'in "devam"ını bekliyor (haftalık kullanımı yalnız MACAIR ölçer).
+- Aday 37 okunmadı; teyitsiz kalanlar belgelerde.
 
-## Yapılacak (veriye uygulama; kapı öncesi karar)
-- Bîcâpûr 12→22 Eylül 1686 (5 yerleşim 10 uç + m-012880, birlikte).
-- Selânik'in alınışı 1225→1224 (künye+madde+yerleşim kırılması birlikte).
-- Pânîpet 20 Nisan: tek TDV maddesi + Bâbürnâme; ikinci modern kaynak yok: KASA teyidi olmadan uygulanmasın.
+## Yapılacak (veriye uygulama; ayrı iş)
+- Bîcâpûr 12→22 Eylül 1686 · Selânik 1225→1224 · m-008423 1348-01-25→1348-01-01 · m-009162 "ve Ankara'yı" çelişkisi · aksum "c.303" dayanağı · m-027669 metni · Magdala/Henrik/Özbek Han kaynak notları.
+- KARAR BEKLER (uygulanmasın): Cecora m-025545, musa-celebi künye f, Pânîpet 20 Nisan.
 
 ## Emre'den beklenen
-- TDV «Trabzon» maddesini kendi tarayıcısından okumak (1346 Yûsuf Bey cümlesi).
+- TDV «Trabzon» maddesini kendi tarayıcısından okumak (m-023918).
 
 ## Ölçülemeyen
-- TDV bu makinede (ve Mac'te) 403 Cloudflare; dolanılmadı; TDV günleri depodaki eski okumalardan.
-- Iranica 403; Miller (archive.org 401); Runciman III, Setton II okunmadı. denetle koşulmadı.
+- TDV bu makinede ve Mac'te 403 (dolanılmadı); denetle koşulmadı.
