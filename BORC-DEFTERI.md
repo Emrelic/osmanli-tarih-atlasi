@@ -362,3 +362,12 @@ Bulut oturumunda WebFetch/curl islamansiklopedisi.org.tr, archive.org, dergipark
 | C-KASA-1204-7 | 05.12 | KASA 4 KASIM OTURUMU | C partisi indi (8360bc3e). Kalan harita verisi: havva-partiB-ceviri, bosluk-bizans, kronoloji-kalan | data/yerlesimler.js'e dokunuyorlar: YAYIN BAYAT eşiği (A-KASA-1204-4). | Emre / Mac koşusu | AÇIK |
 | C-KASA-1204-9 | 05.12 | KASA 4 KASIM OTURUMU | **postit-208 (01559e60d) inmedi: denetle 1** | Değişmez 1b beyansız boşluk 3: Herakleopolis -2054→-29, Tanis -944→-29, Sais -524→-29. Ara dönemler yazılmalı ya da beyan edilmeli. | HAVVA | postit-208 aa5376449 indi (825e65a6). | KAPANDI |
 | E-KASA-1204-2 | 05.12 | KASA 4 KASIM OTURUMU | havva-101-petek (5911ef374) tarayıcıda denenmeden indiriliyor | HAVVA'nın beyanı; js/antlasma_harita.js. | HAVVA | AÇIK |
+
+## MACAIR 9.5 ARALIK devri — 10 Aralık 2026
+
+| No | Tarih | Makine/oturum | Başlık | Ayrıntı | Bekleyen | Durum |
+|---|---|---|---|---|---|---|
+| C-ROMA-1210-1 | 10.12 | EMRELIC 9 ARALIK (roma-R1R2-1210) | **Roma 96-394: 82 maddenin 75'i yalnız yıl hassasiyetinde** | Gün araştırması DENENMEDİ (kaynak sırası ②-⑧). | EMRELIC | AÇIK |
+| C-ROMA-1210-2 | 10.12 | EMRELIC 9 ARALIK (roma-R1R2-1210) | **On İki Levha maddesi yazılmadı** | EB1911 tarih vermiyor (okundu); TDV ve öteki kaynaklar DENENMEDİ. | EMRELIC | AÇIK (ikinci kaynak turu 10.12'de başladı) |
+| D-ROMA-1210-3 | 10.12 | EMRELIC 9 ARALIK (roma-R1R2-1210) | **12 madde tek kaynak (EB1911), TDV aranmadı** | EB1911 tek dayanak olamaz; "bulunamadı" ile "denenmedi" ayrı yazılacak. | EMRELIC | AÇIK |
+| C-ROMA-1210-4 | 10.12 | EMRELIC 9 ARALIK | **22 imparator kartı yok** | Principatus imparator kartları sıradaki parti. | EMRELIC | AÇIK |
