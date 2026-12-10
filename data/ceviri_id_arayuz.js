@@ -807,6 +807,7 @@ Ceviri.ekle("id","arayuz",{
 "Diplomasi ve uluslararası ilişkiler":["Diplomasi dan hubungan internasional", "8f57e329"],
 "Dizinde \"":["Dalam indeks \"", "88e32d76"],
 "Dizini kapatır.":["Menutup indeks.", "00538eb0"],
+"Dolgu (şehirler arası boşlukları tamamla)":["Isian (lengkapi celah di antara kota-kota)", "d12b4c70"],
 "Dolgu, henüz sahneye çıkmamış şehirlerin yerini geçici olarak örtebilir; boş görünen yer devletsiz değil.":["Pengisi dapat menutupi sementara tempat kota-kota yang belum muncul di panggung sejarah; tempat yang tampak kosong bukan berarti tanpa negara.", "15d6c319"],
 "Doğal afetler ve hastalıklar":["Bencana alam dan wabah penyakit", "5defaf78"],
 "Doğrudan idare":["Administrasi langsung", "f1656a0e"],

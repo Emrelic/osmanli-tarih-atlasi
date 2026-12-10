@@ -422,7 +422,47 @@ def nabiz(etiket):
             return
         _NABIZ_SON[0] = simdi
     print(f"    💓 [{_dt.datetime.now():%H:%M:%S}] koşu {_sure(simdi - _T0)} · "
-          f"{_ASAMA_AD} {_sure(simdi - _ASAMA_T)} · {etiket}", flush=True)
+          f"{_ASAMA_AD} {_sure(simdi - _ASAMA_T)} · {etiket}{_nabiz_bellek()}", flush=True)
+
+
+def _ayak_izi():
+    """macOS: (anlık phys_footprint, ömür boyu tepe) bayt; başka sistemde ya da hata olursa None."""
+    if sys.platform != "darwin":
+        return None
+    try:
+        import ctypes as _ct
+        _b = (_ct.c_uint64 * 64)()
+        if _ct.CDLL("/usr/lib/libproc.dylib").proc_pid_rusage(os.getpid(), 4, _ct.byref(_b)) != 0:
+            return None
+        return _b[2 + 7], _b[2 + 28]   # rusage_info_v4: uuid(2) + ri_phys_footprint(7) / lifetime_max(28)
+    except Exception:
+        return None
+
+
+def _nabiz_bellek():
+    """BELLEK-OLCUM-1130: nabız satırına bellek ve dönem önbelleği durumu. Yalnız okur; çıktıyı
+    değiştirmez. Koşu ortasında tekilleştirmenin oranı ve bellek eğimi ölçülebilsin diye."""
+    try:
+        import psutil as _ps
+        _m = _ps.Process().memory_info()
+        _s = f" · 🧠 rss {_m.rss / 2**30:.2f} GB"
+    except Exception:
+        _s = ""
+    # MAC-AYAKIZI-1202: macOS'ta rss sıkıştırılmış sayfaları saymaz ⇒ phys_footprint (Etkinlik
+    # İzleyicisi'nin "Bellek" sütunu; `footprint` aracıyla birebir sınandı) ve ömür boyu tepesi.
+    _ai = _ayak_izi()
+    if _ai:
+        _s += f" · ayak izi {_ai[0] / 2**30:.2f} GB (tepe {_ai[1] / 2**30:.2f})"
+        # 16 GB'lık Mac: 13 GB üstü uyarı. macOS süreci öldürmez, takasa (disk) yazar ⇒ koşu YAVAŞLAR;
+        # uyarı görülünce durdur-sürdür kararı nabızdan verilir (MOTOR_DEVAM ile gövde diskten okunur).
+        if _ai[0] >= 13 * 2**30:
+            _s += " · ⚠️ BELLEK EŞİĞİ (≥13 GB)"
+    _ts = globals().get("_TEKIL_SAYAC")
+    _vo = globals().get("_VARLIK_ONBELLEK")
+    if _ts is not None and _vo is not None:
+        _s += (f" · dönem {len(_vo)} · hücre yeni {_ts['yeni']:,} / kopya atılan {_ts['tekil']:,} "
+               f"({_ts['yeni_bayt'] / 2**30:.2f} / {_ts['tekil_bayt'] / 2**30:.2f} GB WKB)")
+    return _s
 
 
 def asama_ozet():
@@ -1275,11 +1315,20 @@ MO_YURUYUS_GUN = float(os.environ.get("MOTOR_MO_YURUYUS_GUN", "10"))
 MO_SAAT = MO_YURUYUS_GUN * 8.0
 MERKEZ_KURALI = os.environ.get("MOTOR_TARIH_BASI_MERKEZ", "mo")
 MERKEZ_K0 = os.environ.get("MOTOR_MERKEZ_K0", "1") != "0"
+# MERKEZ-ISTISNA-1130 (Emre 30.11.2026 seçenek b; ayrıntı `_merkez_disi`): merkezi olmayan devletin en
+# yüksek kademeli noktaları merkez sayılır. "0" eski kural (yalnız karşılaştırma için).
+MERKEZ_ISTISNA = os.environ.get("MOTOR_MERKEZ_ISTISNA", "1") != "0"
+# Eşit kademede seçim (Emre'ye soruluyor): "hepsi" (varsayılan) o kademedeki bütün noktalar · "tek" yalnız
+# girdi sırasındaki ilk nokta (öteki noktaların peteği en yakın sahne merkezine devredilir).
+MERKEZ_ESIT = os.environ.get("MOTOR_MERKEZ_ESIT", "hepsi")
+if MERKEZ_ESIT not in ("hepsi", "tek"):
+    raise SystemExit(f"MOTOR_MERKEZ_ESIT 'hepsi'|'tek' olmalı — gelen: {MERKEZ_ESIT!r}")
 MO_PUAN = os.environ.get("MOTOR_MO_PUAN_KAPISI", "0") == "1"      # 1: yoğunluk kapısı MÖ'de de açık
 if MERKEZ_KURALI not in ("0", "1", "mo"):
     raise SystemExit(f"MOTOR_TARIH_BASI_MERKEZ '0'|'1'|'mo' olmalı — gelen: {MERKEZ_KURALI!r}")
 print(f"  🏺 MÖ katmanı: sınır {MO_SINIR} · tavan {MO_YURUYUS_GUN:g} gün ({MO_SAAT:g} saat) · "
-      f"merkez kuralı '{MERKEZ_KURALI}' · k0 merkez {'SAYILIR' if MERKEZ_K0 else 'sayılmaz'}")
+      f"merkez kuralı '{MERKEZ_KURALI}' · k0 merkez {'SAYILIR' if MERKEZ_K0 else 'sayılmaz'} · "
+      f"merkezsiz devlet istisnası {'AÇIK' if MERKEZ_ISTISNA else 'KAPALI'}")
 # MOTOR-YAMA-5GUN-B-1118: "MÖ tavanı bant listesinde OLMALI" şartı KOŞUNUN BAŞINDA sınanır (eskiden
 # yalnız ilk MÖ günü işlenirken, saatler sonra patlardı). MO_SAAT = YURUYUS_SAAT (tek harita: 5 gün) ise
 # ayrı bant gerekmez; farklıysa MOTOR_UFUK_BANT'ta bulunmak ZORUNDA.
@@ -5326,6 +5375,45 @@ else:
 # verinin bilerek boş bıraktığı alana dokunmaz.
 _VARLIK_ONBELLEK = {}
 _VARLIK_DEVIR = {}
+# ═══ BELLEK-TEKIL-1130 — DÖNEM HÜCRELERİ İÇERİKLE TEKİLLEŞTİRİLİR ═════════════════════════════════
+# KUSUR (ölçüldü, 28.11 koşusu, KOSU-GOZLEM-1128): `_VARLIK_ONBELLEK` 965 dönem · 4.420.013 geometri ·
+# 222,7 M köşe; dönem başına ~4.730 YENİ geometri (~15,8 MB), özel bellek tepe 30,1 GB. `petek_epok`
+# her dönemde ölü peteklerin payını BAŞTAN dağıtır: iki dönem arasında değişmeyen bölgedeki alıcı
+# petek aynı girdiyle aynı hesaptan geçer ve bit bit AYNI geometriyi YENİ bir nesne olarak üretir.
+# `_onb_oz` da özetlediği her nesneyi canlı tutar ⇒ kopya hiç ölmez.
+# ÇARE: dönem listesine girmeden önce tabandan farklı her hücre WKB özetine bakılır; aynı içerik daha
+# önce görüldüyse ESKİ nesne kullanılır (aynı WKB = aynı koordinat, aynı halka yapısı ⇒ sonraki her
+# işlem bit bit aynı; çıktı DEĞİŞMEZ). Kopya nesne kimse özetlemeden bırakılır ve ölür.
+# Sayaç koşu sonunda basılır: yeni / tekilleşen hücre ve WKB baytı (tekilleşme oranı ölçülür).
+_HUCRE_TEKIL = {}
+_TEKIL_SAYAC = {"yeni": 0, "tekil": 0, "yeni_bayt": 0, "tekil_bayt": 0}
+
+
+# DONEM-OZ-1202: her dönemin hücre içeriğinin özeti (çıktıyı DEĞİŞTİRMEZ; yalnız basılır). Tabanla
+# aynı nesne "T", boş "N", ötekiler WKB sha1'i ⇒ dönem özeti. Zincir = sırayla birikimli sha256.
+# Aynı kodla iki makinede koşulan iki koşu, gün gün (`🔏 dönem-öz` satırları) kıyaslanabilsin diye.
+_DONEM_OZ = {"n": 0, "zincir": _hlo.sha256()}
+
+
+def _hucre_tekille(hucre, taban):
+    _oz = _hlo.sha256()
+    for j, h in enumerate(hucre):
+        if h is None or h is taban[j]:
+            _oz.update(b"N" if h is None else b"T")
+            continue
+        w = b"BOS" if h.is_empty else shapely.to_wkb(h, output_dimension=2)
+        k = _hlo.sha1(w).digest()
+        _oz.update(k)
+        v = _HUCRE_TEKIL.get(k)
+        if v is None:
+            _HUCRE_TEKIL[k] = h
+            _TEKIL_SAYAC["yeni"] += 1
+            _TEKIL_SAYAC["yeni_bayt"] += len(w)
+        else:
+            hucre[j] = v
+            _TEKIL_SAYAC["tekil"] += 1
+            _TEKIL_SAYAC["tekil_bayt"] += len(w)
+    return _oz.digest()
 # ② paylaştırma sayacı — İŞ 2'nin KABUL ÖLÇÜTÜ. Anahtar `devir` frozenset'i,
 # yani önbellekle AYNI anahtar: bir epok iki kez hesaplanmaz, sayaç da
 # şişmez. (Sayacı çağrı başına tutmak, önbellek isabetlerini iki kez sayardı.)
@@ -5722,13 +5810,74 @@ def _mo_sahne_disi(g):
     return out
 
 
-def _merkez_disi(g):
+def _merkez_degil(y):
+    k = y.get("k") or 0
+    return k >= 4 or (k == 0 and not MERKEZ_K0)
+
+
+def _kademe(y):
+    """Merkezlik sırası: küçük sayı = yüksek kademe (k1 eyalet … k4 alt kademe); k0 (kademe yazılmamış)
+    en alttadır."""
+    k = y.get("k") or 0
+    return k if k > 0 else 99
+
+
+_MERKEZ_DISI_TUM = None
+_MERKEZ_ISTISNA_SAYAC = {"gun": 0, "devlet_gun": 0, "nokta_gun": 0}
+
+
+def _merkez_disi(g, sahne_disi=frozenset()):
     """🏺 Tarih başı merkez kuralı: k≥4 (ve MERKEZ_K0 kapalıysa k:0) noktalar kendi
-    bölgesini almaz. Kapsam MERKEZ_KURALI: '0' hiç · 'mo' yalnız MÖ günleri · '1' her gün."""
+    bölgesini almaz. Kapsam MERKEZ_KURALI: '0' hiç · 'mo' yalnız MÖ günleri · '1' her gün.
+
+    MERKEZ-ISTISNA-1130 (Emre 30.11.2026, seçenek b): bir devletin o gün SAHNEDEKİ noktalarının
+    hiçbiri merkez değilse en yüksek kademeli noktası merkez sayılır. EŞİTLİKTE o kademedeki BÜTÜN
+    noktalar merkez sayılır — tek nokta seçmek sıraya/indekse bağlı keyfî bir karar olurdu ve devletin
+    öteki noktalarının peteği en yakın sahne merkezine (çoğu zaman BAŞKA bir devlete) devredilirdi.
+    KUSUR (ölçüldü, 28.11 koşusu, D8-KOK-NEDEN-1130 EK): bütün noktaları k4 olan 15 devlet (Ceneviz
+    4 nokta, Hacıemir 5, Taceddin 3, Hürmüz 3, Karadağ 1700-1912, Ürdün Emirliği 1921-1948 …)
+    gövdesiz kaldı; dolgu da yalnız var olan gövdeyi büyüttüğü için onlar haritadan silindi.
+    Sahiplik burada `_gun_sahipleri`nden OKUNMAZ (o `devir_kumesi`ni çağırır ⇒ özyineleme): aynı
+    kural — d/v ⇒ OSMANLI, yoksa ilk açık `s:` — `sahne_disi` (devir kümesinin merkez kuralı
+    dışındaki kısmı) hariç tutularak doğrudan uygulanır. `MOTOR_MERKEZ_ISTISNA=0` eski kural."""
+    global _MERKEZ_DISI_TUM
     if MERKEZ_KURALI == "0" or (MERKEZ_KURALI == "mo" and not _mo_gunu(g)):
         return set()
-    return {i for i, y in enumerate(YERLER)
-            if (y.get("k") or 0) >= 4 or ((y.get("k") or 0) == 0 and not MERKEZ_K0)}
+    if _MERKEZ_DISI_TUM is None:
+        _MERKEZ_DISI_TUM = frozenset(i for i, y in enumerate(YERLER) if _merkez_degil(y))
+    if not MERKEZ_ISTISNA:
+        return set(_MERKEZ_DISI_TUM)
+    n = gn(g)
+    merkezli, grup = set(), {}
+    for i, y in enumerate(YERLER):
+        if i in sahne_disi:
+            continue
+        if (any(gn(dn["f"]) <= n < gn(dn["t"]) for dn in y["d"])
+                or any(gn(dn["f"]) <= n < gn(dn["t"]) for dn in y["v"])):
+            sahip = "OSMANLI"
+        else:
+            sahip = next((sp["d"] for sp in y["s"] if gn(sp["f"]) <= n < gn(sp["t"])), None)
+            if sahip is None:
+                continue
+        if sahip in merkezli:
+            continue
+        if i not in _MERKEZ_DISI_TUM:
+            merkezli.add(sahip)
+            grup.pop(sahip, None)
+        else:
+            grup.setdefault(sahip, []).append(i)
+    out = set(_MERKEZ_DISI_TUM)
+    if grup:
+        _MERKEZ_ISTISNA_SAYAC["gun"] += 1
+    for sahip, js in grup.items():
+        en = min(_kademe(YERLER[j]) for j in js)
+        sec = [j for j in js if _kademe(YERLER[j]) == en]
+        if MERKEZ_ESIT == "tek":
+            sec = sec[:1]
+        out.difference_update(sec)
+        _MERKEZ_ISTISNA_SAYAC["devlet_gun"] += 1
+        _MERKEZ_ISTISNA_SAYAC["nokta_gun"] += len(sec)
+    return out
 
 
 # 📌 post-it #51 (İbrail eksklavı): `kur:` ilk yazılı tanık olan ama 1445 öncesi SAHİPSİZ
@@ -5762,7 +5911,7 @@ def devir_kumesi(g):
     #    ikisi de boş küme ⇒ CE devir kümesi BİREBİR aynı).
     if _mo_gunu(g):
         v = v | frozenset(_mo_sahne_disi(g))
-    _md = _merkez_disi(g)
+    _md = _merkez_disi(g, v)
     if _md:
         v = v | frozenset(_md)
     _DEVIR_EZBER[g] = v
@@ -6422,8 +6571,14 @@ def petek_epok(g, bant=None):
             _pay["enklav_kirp_hata"] = str(_e)[:120]
             print(f"  🔴 ENKLAV KIRPMA DÜŞTÜ ({g}) — bu gün kırpmasız: {str(_e)[:120]}")
 
+    _doz = _hucre_tekille(hucre, _taban)
+    _DONEM_OZ["n"] += 1
+    _DONEM_OZ["zincir"].update(_doz)
+    print(f"    🔏 dönem-öz #{_DONEM_OZ['n']} {g} bant {bant if bant is not None else '-'} "
+          f"{_doz.hex()[:16]} zincir {_DONEM_OZ['zincir'].hexdigest()[:16]}", flush=True)
     _VARLIK_ONBELLEK[_anah] = hucre
-    _VARLIK_DEVIR[_anah] = kayit
+    # BELLEK-TEKIL-1130: `_VARLIK_DEVIR` hiçbir yerde OKUNMUYOR (yalnız yazılıyor ve bant temizliğinde
+    # siliniyordu; ölçüldü: grep) ⇒ dönem başına ~1.000 satırlık kayıt artık saklanmıyor.
     _VARLIK_PAY[_anah] = _pay
     sayac("varlık devri (petek_epok)", time.time() - _t_pe)
     return hucre
@@ -7841,7 +7996,10 @@ if MOTOR_YURUYUS and _YR_SAHIP is not None:
 _SK_HATLAR = []
 _SK_TARAF = {}
 _SK_SAYAC = {"hat_gun": 0, "kesilen_km2": 0.0, "eklenen_km2": 0.0, "yetim_kes": 0,
-             "yetim_ekle": 0, "karsi_yok": 0, "hata": 0, "hata_ornek": []}
+             "yetim_ekle": 0, "karsi_yok": 0, "hata": 0, "onarim": 0}
+# SINIR-KISIT-HATA-1130: BÜTÜN hatalar adıyla (eskiden yalnız ilk 5 örnek basılıyordu; 28.11 koşusunda
+# 16 hatanın 11'i günlükte yoktu). Öğe: "devlet gün · hat · adım: istisna".
+_SK_HATA = []
 _SK_CELISKI = {}                    # hat → {yerleşim adı} (noktası KARŞI yakada kalan)
 _SK_SAHIP_EZBER = _tavanli(EZBER_TAVAN, "_SK_SAHIP_EZBER")   # 🆕 BELLEK-1016
 if SINIR_KISIT:
@@ -8047,9 +8205,60 @@ def _sk_km2(L, g):
     return _sk_aff(g, L["M"]).area if g is not None and not g.is_empty else 0.0
 
 
+# ═══ SINIR-KISIT-HATA-1130 — GEOS TOPOLOJİ HATASI ONARILIP YENİDEN DENENİR ═══════════════════
+# KUSUR (ölçüldü, 28.11 koşusu, motor.out:3665): "hata 16 · avusturya-cumhuriyet 1920-07-16:
+# TopologyException: side location conflict at -29.0197 -18.6572". Koordinat derece değil, hattın km
+# uzayı ⇒ km uzayındaki bir kesişim (`_sk_degiyor`) düştü. Eski kod tek istisnada gövdenin BÜTÜN
+# hatlarını bırakıyordu; Avusturya ve Çekoslovakya 1920-07-16..1923-10-28 kısıtsız kaldı, komşu
+# gövdelerle 13.216 / 14.685 km² bindi (D8-KOK-NEDEN-1130). Aynı istisna iki tarafın da ortak
+# çağırdığı `_sk_pay`dan geliyorsa iki gövde birden kısıtsız kalır — ölçülen tablo bu.
+# ÇARE: ① her ikili geometri işlemi düşerse girdiler `make_valid` ile onarılıp bir kez, o da düşerse
+# 1e-7 ızgarada (OverlayNG snap-rounding, sağlam) bir kez daha denenir; onarım SAYILIR. ② hâlâ
+# düşen adım yalnız KENDİ HATTINI etkiler (öteki hatlar uygulanır), adıyla kaydedilir. ③ koşu sonunda
+# hata > 0 ise motor çıkış kodu 5 verir (çıktılar yazılır, iniş zinciri durur).
+from shapely.errors import GEOSException as _SkGeos
+SK_IZGARA = 1e-7
+
+
+def _sk_onarli(op, a, b):
+    """`shapely.<op>(a, b)` (intersection | difference | union); GEOS hatasında onarıp yeniden dener."""
+    f = getattr(shapely, op)
+    try:
+        return f(a, b)
+    except _SkGeos:
+        pass
+    _SK_SAYAC["onarim"] += 1
+    a1, b1 = make_valid(a), make_valid(b)
+    try:
+        return f(a1, b1)
+    except _SkGeos:
+        pass
+    return f(a1, b1, grid_size=SK_IZGARA)
+
+
+def _sk_birlesim(gs):
+    """`unary_union`; GEOS hatasında onarılmış girdilerle, o da düşerse 1e-7 ızgarada."""
+    try:
+        return unary_union(gs)
+    except _SkGeos:
+        pass
+    _SK_SAYAC["onarim"] += 1
+    gs = [make_valid(x) for x in gs]
+    try:
+        return unary_union(gs)
+    except _SkGeos:
+        return shapely.union_all(gs, grid_size=SK_IZGARA)
+
+
+def _sk_hata_yaz(did, a, L, adim, e):
+    _SK_SAYAC["hata"] += 1
+    _SK_HATA.append(f"{did} {a} · hat {L['id'] if L is not None else '-'} · {adim}: "
+                    f"{type(e).__name__} {str(e)[:160]}")
+
+
 def _sk_degiyor(L, c):
     """Parça hatta ≥ ~2 km boyunca değiyor mu (nokta teması ve eksklav SAYILMAZ)."""
-    return _sk_aff(c, L["M"]).intersection(L["degme"]).area >= SINIR_KISIT_DEGME_KM2
+    return _sk_onarli("intersection", _sk_aff(c, L["M"]), L["degme"]).area >= SINIR_KISIT_DEGME_KM2
 
 
 def _sk_tohumlu(c, kume):
@@ -8087,14 +8296,14 @@ def _sk_bolge(L, a):
     agac = STRtree(pts)
     benim = [h for h in vor.geoms if lab[int(agac.nearest(h.representative_point()))] == L["i"]]
     Mi = [1 / L["M"][0], 0, 0, 1 / L["M"][3], -L["M"][4] / L["M"][0], -L["M"][5] / L["M"][3]]
-    v = temiz(_sk_aff(unary_union(benim), Mi)) if benim else Polygon()
+    v = temiz(_sk_aff(_sk_birlesim(benim), Mi)) if benim else Polygon()
     with _SK_EZBER_KILIT:
         _SK_BOLGE_EZBER[k] = v
     return v
 
 
 def _sk_kis(g, bolge):
-    return g if bolge is None else g.intersection(bolge)
+    return g if bolge is None else _sk_onarli("intersection", g, bolge)
 
 
 def _sk_pay(L, X, Y, a, kim, pe):
@@ -8113,24 +8322,24 @@ def _sk_pay(L, X, Y, a, kim, pe):
     hucre = [pe[j] for j in js if pe[j] is not None and not pe[j].is_empty and pe[j].intersects(T)]
     if not hucre:
         return T, Polygon()
-    U = unary_union(hucre)
+    U = _sk_birlesim(hucre)
     if not PUAN_KAPALI and not _mo_puan_atla(a):
         # puan YEREL bir toplamdır (≤400 km): koridor + 400 km içindeki X noktaları,
         # koridorda tam kümenin vereceği maskenin AYNISINI verir.
         _pb = _puan_bolgesi(X, frozenset(js), a)
-        U = poligonal(U.intersection(_pb)) if _pb is not None else Polygon()
+        U = poligonal(_sk_onarli("intersection", U, _pb)) if _pb is not None else Polygon()
     if U.is_empty:
         return T, Polygon()
-    pp = [c for c in _sk_parcalar(U.intersection(T)) if _sk_degiyor(L, c)]
+    pp = [c for c in _sk_parcalar(_sk_onarli("intersection", U, T)) if _sk_degiyor(L, c)]
     if not pp:
         return T, Polygon()
-    PPb = unary_union(pp).buffer(1e-7)
+    PPb = _sk_birlesim(pp).buffer(1e-7)
     Xk = set(js)
-    for c in _sk_parcalar(_sk_kis(U.intersection(L["kuyruk"][Y]), bol)):
+    for c in _sk_parcalar(_sk_kis(_sk_onarli("intersection", U, L["kuyruk"][Y]), bol)):
         if c.intersects(PPb) and not _sk_tohumlu(c, Xk):
             pp.append(c)
             _SK_SAYAC["yetim_ekle"] += 1
-    return T, poligonal(temiz(unary_union(pp)))
+    return T, poligonal(temiz(_sk_birlesim(pp)))
 
 
 def _sinir_kisit_uygula(did, aktif, a, g):
@@ -8147,7 +8356,11 @@ def _sinir_kisit_uygula(did, aktif, a, g):
        (K'nın puan bölgesiyle). K aynı işlevi kendi ①'inde KESER ⇒ simetrik.
     MUAFİYET: hatta değmeyen parça (eksklav / deniz aşırı) · aynı hattın iki koridorunun
     çakıştığı yer (menderes) · tâbi taraf · o gün sahnede olmayan karşı taraf.
-    Hata ⇒ gövde DEĞİŞMEDEN döner, sayılır (7-8 saatlik koşu düşmesin)."""
+    SINIR-KISIT-HATA-1130: her geometri adımı onarılıp yeniden denenir (`_sk_onarli`); yine düşen
+    adım yalnız KENDİ HATTINI bırakır ve adıyla sayılır. `_sk_pay` iki tarafta AYNI girdiyle
+    çağrıldığı için onun düşmesi iki tarafta da aynı hattı bırakır (kesilmeyen = eklenmeyen).
+    Beklenmedik bir hata (bu adımların dışı) gövdeyi değiştirmeden döndürür — o da sayılır ve
+    koşu sonunda çıkış kodu 5 verir."""
     if g is None or g.is_empty:
         return g
     hl = _sk_aktif_hatlar(did, a)
@@ -8156,10 +8369,22 @@ def _sinir_kisit_uygula(did, aktif, a, g):
     try:
         return _sk_ic(did, aktif, a, g, hl)
     except Exception as _e:
-        _SK_SAYAC["hata"] += 1
-        if len(_SK_SAYAC["hata_ornek"]) < 5:
-            _SK_SAYAC["hata_ornek"].append(f"{did} {a}: {type(_e).__name__} {str(_e)[:80]}")
+        _sk_hata_yaz(did, a, None, "BÜTÜN GÖVDE (beklenmedik)", _e)
         return g
+
+
+def _sk_fark(g, kes, did, a, adim):
+    """g − ∪kes; toplu fark düşerse parça parça (her parça onarımlı), düşen parça adıyla sayılır."""
+    try:
+        return poligonal(temiz(_sk_onarli("difference", g, _sk_birlesim(kes))))
+    except Exception as _e:
+        _sk_hata_yaz(did, a, None, adim + " (toplu; parça parça denendi)", _e)
+    for x in kes:
+        try:
+            g = poligonal(temiz(_sk_onarli("difference", g, x)))
+        except Exception as _e:
+            _sk_hata_yaz(did, a, None, adim + " (parça)", _e)
+    return g
 
 
 def _sk_ic(did, aktif, a, g, hl):
@@ -8173,49 +8398,70 @@ def _sk_ic(did, aktif, a, g, hl):
     kim = _gun_sahipleri(a)
     pe = petek_epok(a)
     aks = aktif if isinstance(aktif, (set, frozenset)) else set(aktif)
-    # ① KES
+    # ① KES — hat hat
     kes, kuy = [], []
     for L in hl:
         K = _sk_karsi(L, did)
-        T, P = _sk_pay(L, did, K, a, kim, pe)
+        try:
+            T, P = _sk_pay(L, did, K, a, kim, pe)
+        except Exception as _e:
+            # K de aynı çağrıyla EKLEYEMEZ ⇒ bu hatta kesilmeyen pay eklenmeyen paydır (binme yok)
+            _sk_hata_yaz(did, a, L, "pay (kes)", _e)
+            continue
         if T.is_empty:
             continue
-        for c in _sk_parcalar(g.intersection(T)):
-            if _sk_degiyor(L, c):
-                kes.append(c)
         if not P.is_empty:
-            kes.append(P)
-        kuy.append(_sk_kis(L["kuyruk"][K], _sk_bolge(L, a)))
+            kes.append(P)             # komşunun eklediği pay — gövde adımı düşse de kesilir
+        try:
+            for c in _sk_parcalar(_sk_onarli("intersection", g, T)):
+                if _sk_degiyor(L, c):
+                    kes.append(c)
+            kuy.append(_sk_kis(L["kuyruk"][K], _sk_bolge(L, a)))
+        except Exception as _e:
+            _sk_hata_yaz(did, a, L, "gövde ∩ koridor", _e)
         for q in _TUM_AGAC.query(T):
             j = int(q)
             if j in aks and T.contains(noktalar[j]):
                 _SK_CELISKI.setdefault(L["id"], set()).add(YERLER[j]["ad"])
     g1 = g
     if kes:
-        KES = unary_union(kes)
         _once = g
-        g1 = poligonal(temiz(g.difference(KES)))
-        KESb = KES.buffer(1e-7)
-        KUY = unary_union(kuy) if kuy else Polygon()
-        yetim = [c for c in _sk_parcalar(g1.intersection(KUY))
-                 if c.intersects(KESb) and not _sk_tohumlu(c, aks)]
+        g1 = _sk_fark(g, kes, did, a, "kes")
+        try:
+            KESb = _sk_birlesim(kes).buffer(1e-7)
+            KUY = _sk_birlesim(kuy) if kuy else Polygon()
+            yetim = [c for c in _sk_parcalar(_sk_onarli("intersection", g1, KUY))
+                     if c.intersects(KESb) and not _sk_tohumlu(c, aks)]
+        except Exception as _e:
+            _sk_hata_yaz(did, a, None, "yetim kuyruk", _e)
+            yetim = []
         if yetim:
             _SK_SAYAC["yetim_kes"] += len(yetim)
-            g1 = poligonal(temiz(g1.difference(unary_union(yetim))))
-        _SK_SAYAC["kesilen_km2"] += _sk_km2(hl[0], _once.difference(g1))
-    # ② EKLE
+            g1 = _sk_fark(g1, yetim, did, a, "yetim kes")
+        try:
+            _SK_SAYAC["kesilen_km2"] += _sk_km2(hl[0], _sk_onarli("difference", _once, g1))
+        except Exception:
+            pass                       # yalnız rapor sayısı
+    # ② EKLE — hat hat
     ekle = []
     for L in hl:
         K = _sk_karsi(L, did)
-        _T, P = _sk_pay(L, K, did, a, kim, pe)
+        try:
+            _T, P = _sk_pay(L, K, did, a, kim, pe)
+        except Exception as _e:
+            _sk_hata_yaz(did, a, L, "pay (ekle)", _e)
+            continue
         if not P.is_empty:
             ekle.append(P)
     if ekle:
-        EK = poligonal(temiz(unary_union(ekle)))
-        if not EK.is_empty:
-            _o = g1
-            g1 = poligonal(temiz(unary_union([g1, EK])))
-            _SK_SAYAC["eklenen_km2"] += _sk_km2(hl[0], g1.difference(_o))
+        try:
+            EK = poligonal(temiz(_sk_birlesim(ekle)))
+            if not EK.is_empty:
+                _o = g1
+                g1 = poligonal(temiz(_sk_onarli("union", g1, EK)))
+                _SK_SAYAC["eklenen_km2"] += _sk_km2(hl[0], _sk_onarli("difference", g1, _o))
+        except Exception as _e:
+            _sk_hata_yaz(did, a, None, "ekle (birleşim)", _e)
     return g1
 
 
@@ -8857,7 +9103,8 @@ if _SUREC_YOLU:
     def _sr_sayac_al():
         return {"b23": dict(_B23_SAYAC), "kb": dict(_KB_MUAF), "b3": len(_B3_KALAN_IHLAL),
                 "b1": {k: (set(v) if isinstance(v, set) else v) for k, v in _B1_SAYAC.items()},
-                "vp": set(_VARLIK_PAY), "sy": {k: list(v) for k, v in _SAYAC.items()}}
+                "vp": set(_VARLIK_PAY), "sy": {k: list(v) for k, v in _SAYAC.items()},
+                "sk": dict(_SK_SAYAC), "skh": len(_SK_HATA)}       # SINIR-KISIT-HATA-1130
     _sr_benim = [a for a in _sr_is if _sr_sahip[a[0]] == int(_ISCI_NO or 0)]
     print(f"  [SÜREÇ] {len(_sr_benim)}/{len(_sr_is)} devlet bu süreçte · "
           f"yük payı %{100.0 * _sr_yuk[int(_ISCI_NO or 0)] / max(1, sum(_sr_yuk)):.0f} · "
@@ -8878,7 +9125,9 @@ if _SUREC_YOLU:
                  "vp": {k: _VARLIK_PAY[k] for k in set(_VARLIK_PAY) - _sr_once["vp"]},
                  "sy": {k: [v[0] - _sr_once["sy"].get(k, [0, 0.0])[0],
                             v[1] - _sr_once["sy"].get(k, [0, 0.0])[1]]
-                        for k, v in _sr_son["sy"].items()}}
+                        for k, v in _sr_son["sy"].items()},
+                 "sk": {k: v - _sr_once["sk"].get(k, 0) for k, v in _sr_son["sk"].items()},
+                 "skh": list(_SK_HATA[_sr_once["skh"]:])}
         _y = os.path.join(_SUREC_DIZIN, f"sayac_{_ISCI_NO}.pkl")
         with open(_y + ".tmp", "wb") as _f:
             _pk.dump(_fark, _f, protocol=4)
@@ -8964,6 +9213,9 @@ if _SUREC_YOLU:
         for k, v in _fk["sy"].items():
             if v[0] or v[1]:
                 sayac(k, v[1], v[0])
+        for k, v in (_fk.get("sk") or {}).items():         # SINIR-KISIT-HATA-1130
+            _SK_SAYAC[k] = _SK_SAYAC.get(k, 0) + v
+        _SK_HATA.extend(_fk.get("skh") or [])
     print(f"  [SÜREÇ] FAZ 2 bitti · işçiden gelmeyip ana süreçte hesaplanan devlet {_sr_yerel} · "
           f"işçi çıkış kodları {[c.poll() for c in _SUREC_COCUK]}")
     print("  ⚠️ SÜREÇ: EKLEYİCİ KAPI gün sayaçları (_DOLGU_SAYAC) yalnız ANA sürecin "
@@ -9393,14 +9645,23 @@ def _osm_govde_hesap(dogrudan, tabi, aktif, _pe, _sira_d, _sira_t, engel=None):
     return g, gt
 
 
+# BELLEK-TEKIL-1130 bilanço — tekilleşme oranı bir sonraki bellek kararının ölçüsüdür
+print(f"  🧠 DÖNEM HÜCRESİ TEKİLLEŞTİRME: yeni {_TEKIL_SAYAC['yeni']:,} hücre "
+      f"({_TEKIL_SAYAC['yeni_bayt'] / 2**30:.2f} GB WKB) · kopyası atılan {_TEKIL_SAYAC['tekil']:,} hücre "
+      f"({_TEKIL_SAYAC['tekil_bayt'] / 2**30:.2f} GB WKB) · dönem {len(_VARLIK_ONBELLEK)}")
+# MERKEZ-ISTISNA-1130 bilanço — SIFIR OLSA BİLE basılır (devir ezberi ıskası başına sayılır; rapor sayısı)
+print(f"  🏺 MERKEZ İSTİSNASI ({'AÇIK' if MERKEZ_ISTISNA else 'KAPALI'}): merkezsiz devletin en yüksek "
+      f"kademesi merkez sayıldı · hesap {_MERKEZ_ISTISNA_SAYAC['gun']} gün · "
+      f"{_MERKEZ_ISTISNA_SAYAC['devlet_gun']} devlet-gün · {_MERKEZ_ISTISNA_SAYAC['nokta_gun']} nokta-gün")
 if SINIR_KISIT:                        # 🆕 MOTOR-SINIR-KISIT-1015 — bilanço (rapor sayısı)
     print(f"  🧭 SINIR-KISIT: {_SK_SAYAC['hat_gun']} (gövde-dönem × hat) uygulandı · "
           f"kesilen ≈{_SK_SAYAC['kesilen_km2']:,.0f} km² · eklenen ≈{_SK_SAYAC['eklenen_km2']:,.0f} km² · "
           f"yetim kuyruk kes {_SK_SAYAC['yetim_kes']} / ekle {_SK_SAYAC['yetim_ekle']} · "
-          f"karşı taraf sahnede yok (kesilmedi) {_SK_SAYAC['karsi_yok']} · hata {_SK_SAYAC['hata']}"
-          "  (öngörü: hata 0; süreç yolunda yalnız ANA sürecin payı sayılır)")
-    for _sko in _SK_SAYAC["hata_ornek"]:
-        print(f"      ⚠️ hata: {_sko}")
+          f"karşı taraf sahnede yok (kesilmedi) {_SK_SAYAC['karsi_yok']} · onarılıp yeniden denenen "
+          f"işlem {_SK_SAYAC['onarim']} · hata {_SK_SAYAC['hata']}"
+          "  (öngörü: hata 0; süreç işçilerinin sayaçları da toplanır)")
+    for _sko in _SK_HATA:                  # SINIR-KISIT-HATA-1130: HEPSİ, adıyla
+        print(f"      🔴 hata: {_sko}")
     _skc = sorted(_SK_CELISKI.items(), key=lambda kv: -len(kv[1]))
     print(f"  🧭 SINIR-KISIT: NOKTA-HAT ÇELİŞKİSİ (noktası hattın KARŞI yakasında kalan kayıt — "
           f"VERİ işi, kaynakla bakılmalı): {sum(len(v) for _, v in _skc)} yer · {len(_skc)} hat")
@@ -9859,6 +10120,27 @@ else:
           f"kabile · veri-yok · insansiz KATILMAZ (Emre, 18 Ağustos 2026) · "
           f"ÖRTME açık, {ORTME_DILIM_SAYISI} dilim (Emre, 21 Ağustos 2026)")
 
+# ═══ BELLEK-TEKIL-1130 — DÖNEM ÖNBELLEĞİ İŞİ BİTİNCE BOŞALTILIR ═══════════════════════════════════
+# KUSUR (ölçüldü, 28.11 koşusu, KOSU-GOZLEM-1128 istatistik): özel bellek tepesi 30,1 GB gövde aşamasında
+# DEĞİL, sonrasında — uzak coğrafya seyreltme (21:16) ve Ⓑ anlık görüntü (28,7–29,8 GB). O an dönem
+# önbelleği (~15,5 GB) hâlâ bellekteydi, oysa bu satırdan sonra `petek_epok` yalnız ÇOKLU ufuk bandı
+# açıksa çağrılır (bant aşaması); seyreltme, Ⓑ ve çıktı yazımı okumaz (ölçüldü: grep `petek_epok(`).
+# ÇARE: tek bantta (bu koşu: MOTOR_UFUK_BANT=40) seyreltmeden ÖNCE, çok bantta bant aşamasından SONRA
+# boşaltılır. Önbellek saf ezberdir (anahtar = devir kümesi): sonradan çağrı olursa aynı sonucu yeniden
+# hesaplar ⇒ çıktı DEĞİŞMEZ. `_ONB_OZ` da boşaltılır: özetlediği her dönem hücresini canlı tutuyordu.
+def _varlik_bosalt(nerede):
+    import gc as _gc
+    _n, _t = len(_VARLIK_ONBELLEK), len(_HUCRE_TEKIL)
+    _VARLIK_ONBELLEK.clear()
+    _HUCRE_TEKIL.clear()
+    _ONB_OZ.clear()
+    _gc.collect()
+    print(f"  🧠 dönem önbelleği boşaltıldı ({nerede}): {_n} dönem · {_t:,} tekil hücre · _ONB_OZ")
+
+
+if not (_BANT_HAM and len(_BANT_HAM) > 1):
+    _varlik_bosalt("seyreltmeden önce")
+
 asama("Uzak coğrafya seyreltme (yabancı havuz)")
 _don = don_kose_kur(
     (DEV_HALKA, DEV_PARCA, [(d["id"], p["f"], p["t"], p["g"])
@@ -10309,6 +10591,8 @@ def _dg_engel(a):
     return MultiPoint(pts) if pts else None
 
 
+if _VARLIK_ONBELLEK:                    # BELLEK-TEKIL-1130: çok bantlı koşuda bant aşamasından sonra
+    _varlik_bosalt("Ⓑ'den önce")
 if os.environ.get("MOTOR_B_DOLGU") == "1":
     asama("Ⓑ dolgu katmanı (B görünümü)")
     try:
@@ -10340,6 +10624,11 @@ if os.environ.get("MOTOR_B_DOLGU") == "1":
               f"paylaşım: sürtünmeli {_dgs['surtunme']} / Voronoi'ye düşen {_dgs['voronoi']} · "
               f"devlet-içi delik: {_dgs['delik_n']} devlet-kesit / {_dgs['delik_km2']:.0f} km² "
               f"(engelli delik {_dgs['delik_engelli_n']})  [önbellekten gelen kesitlerde son üçü 0 sayılır]")
+        # DOLGU-PAYLASIM-1130: dolgu × dolgu çakışması (kabul: 0). Ayrı süreç yolunda (DOLGU_AYRI_SUREC=1)
+        # bu satır 0 basar; asıl sayı `dolgu.py --anlik` çıktısında ve onun çıkış kodunda (6).
+        print(f"  Ⓑ dolgu ÇAKIŞMA (dolgu × dolgu, kabul: 0): {_dgs.get('cakisma_n', 0)} çift / "
+              f"{_dgs.get('cakisma_km2', 0.0):.0f} km²")
+        _B_KABUL = (_dgs.get("duvar_gecen_n", 0), _dgs.get("cakisma_n", 0))
         print("  Ⓑ dolgu SESSİZ YUTMA: "
               + (", ".join(f"{k}={v}" for k, v in sorted(_bdolgu.YUTMA.items()))
                  if _bdolgu.YUTMA else "0 (hiçbiri tetiklenmedi)"))
@@ -10666,3 +10955,17 @@ if _ISCI_NO is None and _ONB.acik:
     _bd = _ONB.buda(_bgun)
     print(f"  🧱 ÖNBELLEK budandı: {_bd:,} kayıt ({_bgun} günden uzun kullanılmayan) · "
           f"dosya {_ONB.boyut_mb():,.0f} MB")
+
+# 🔴 SINIR-KISIT-HATA-1130 — hata SAYILIP GEÇİLMEZ: çıktılar yazıldı, ama hata > 0 ise motor çıkış
+# kodu 5 verir ⇒ "çıkış 0" bekleyen iniş zinciri durur. (28.11 koşusu "hata 16" ile çıkış 0 vermişti;
+# kusur ancak inişte Değişmez 8a'dan görüldü.) Hataların tam listesi yukarıdaki SINIR-KISIT satırında.
+if SINIR_KISIT and _ISCI_NO is None and _SK_SAYAC["hata"]:
+    print(f"🔴 SINIR-KISIT HATA {_SK_SAYAC['hata']} — çıktılar yazıldı ama İNİŞ YAPILMAZ (çıkış kodu 5)")
+    sys.stdout.flush()
+    sys.exit(5)
+# DOLGU-PAYLASIM-1130: süreç içi Ⓑ dolgunun kabul ölçütleri (duvar aşımı 0 · dolgu × dolgu çakışma 0).
+if _ISCI_NO is None and any(globals().get("_B_KABUL", (0, 0))):
+    print(f"🔴 Ⓑ dolgu KABUL DIŞI: duvar aşımı {_B_KABUL[0]} · çakışma {_B_KABUL[1]} — çıktılar yazıldı ama "
+          f"İNİŞ YAPILMAZ (çıkış kodu 6)")
+    sys.stdout.flush()
+    sys.exit(6)

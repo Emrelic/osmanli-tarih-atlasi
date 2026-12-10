@@ -1,0 +1,223 @@
+  Ⓑ dolgu: kapanış MİRASI açık (eski modül da2eb1500380…)
+kesit 2041 (1617-02-27): 311 govde
+
+=== OSMANLI: asil kod 32.4 sn (cekisme 21.4 · cins 4.2 · kalan 6.8) · kb 21 · kt 23 (bos/kucuk 12) · parca 50
+    kose: ham_i 30428 · g_i 16633 · B 25813 · t 30822 · cekisen ham_j toplam 35868 · ort_j toplam 11621
+    1 B=birlesim(kb govdeleri)              0.27 sn
+    2 t∩B (engel)                           1.15 sn
+    3 t−B                                   2.02 sn
+    4 delik_talebi                          1.26 sn
+    4b t∪delik                              0.71 sn
+    5a t∩ham_j (sonuc bos/kucuk)            9.80 sn
+    5b t∩ham_j (cekisme var)                9.29 sn
+    6 birlesim(cekisen ham_j'ler)           0.68 sn
+    7 t−birlesim                            2.15 sn
+    S1 birlesim(ort_j)                      0.18 sn
+    S1 t−birlesim(ort_j)                    1.72 sn
+    S2 H−B_yerel                            5.38 sn
+    S2 ham_i∩ham_j (ezberlenebilir)        17.26 sn
+    S1 ozel: bit ayni=False, simetrik fark 0.000000 km2 (ozel 445377 km2)
+    S2 ort_j: bit ayni 0 · farkli 11 · en buyuk fark 0.000000 km2
+      [yavas] OSMANLI                      86.3 sn (devlet: çekişme 0.0 · cins 0.0 · kalan 86.3) · komşu gövde 21 · talep 23 · parça 0
+
+=== almanya: asil kod 11.1 sn (cekisme 9.1 · cins 0.0 · kalan 2.0) · kb 39 · kt 42 (bos/kucuk 34) · parca 0
+    kose: ham_i 3580 · g_i 1127 · B 25647 · t 5066 · cekisen ham_j toplam 50446 · ort_j toplam 12077
+    1 B=birlesim(kb govdeleri)              0.32 sn
+    2 t∩B (engel)                           0.44 sn
+    3 t−B                                   0.52 sn
+    4 delik_talebi                          0.02 sn
+    4b t∪delik                              0.11 sn
+    5a t∩ham_j (sonuc bos/kucuk)            4.50 sn
+    5b t∩ham_j (cekisme var)                2.06 sn
+    6 birlesim(cekisen ham_j'ler)           1.51 sn
+    7 t−birlesim                            1.13 sn
+    S1 birlesim(ort_j)                      0.16 sn
+    S1 t−birlesim(ort_j)                    0.31 sn
+    S2 H−B_yerel                            7.28 sn
+    S2 ham_i∩ham_j (ezberlenebilir)         3.69 sn
+    S1 ozel: bit ayni=False, simetrik fark 0.000000 km2 (ozel 206 km2)
+    S2 ort_j: bit ayni 0 · farkli 8 · en buyuk fark 0.000000 km2
+      [yavas] almanya                      33.7 sn (devlet: çekişme 0.0 · cins 0.0 · kalan 33.7) · komşu gövde 39 · talep 42 · parça 0
+
+=== danimarka: asil kod 24.3 sn (cekisme 16.4 · cins 0.9 · kalan 7.0) · kb 7 · kt 13 (bos/kucuk 4) · parca 5
+    kose: ham_i 28117 · g_i 12238 · B 26049 · t 31509 · cekisen ham_j toplam 65166 · ort_j toplam 25017
+    1 B=birlesim(kb govdeleri)              0.32 sn
+    2 t∩B (engel)                           1.08 sn
+    3 t−B                                   1.72 sn
+    4 delik_talebi                          1.32 sn
+    4b t∪delik                              0.78 sn
+    5a t∩ham_j (sonuc bos/kucuk)            3.08 sn
+    5b t∩ham_j (cekisme var)                9.18 sn
+    6 birlesim(cekisen ham_j'ler)           1.77 sn
+    7 t−birlesim                            2.67 sn
+    S1 birlesim(ort_j)                      0.58 sn
+    S1 t−birlesim(ort_j)                    2.16 sn
+    S2 H−B_yerel                            4.87 sn
+    S2 ham_i∩ham_j (ezberlenebilir)        11.03 sn
+    S1 ozel: bit ayni=False, simetrik fark 0.000000 km2 (ozel 4237 km2)
+    S2 ort_j: bit ayni 0 · farkli 9 · en buyuk fark 0.000000 km2
+      [yavas] danimarka                    67.2 sn (devlet: çekişme 0.0 · cins 0.0 · kalan 67.2) · komşu gövde 7 · talep 13 · parça 0
+
+=== don-kazak: asil kod 3.7 sn (cekisme 3.3 · cins 0.0 · kalan 0.4) · kb 3 · kt 6 (bos/kucuk 4) · parca 2
+    kose: ham_i 738 · g_i 377 · B 26771 · t 1239 · cekisen ham_j toplam 53721 · ort_j toplam 2342
+    1 B=birlesim(kb govdeleri)              0.21 sn
+    2 t∩B (engel)                           0.01 sn
+    3 t−B                                   0.01 sn
+    4 delik_talebi                          0.02 sn
+    4b t∪delik                              0.02 sn
+    5a t∩ham_j (sonuc bos/kucuk)            0.02 sn
+    5b t∩ham_j (cekisme var)                0.73 sn
+    6 birlesim(cekisen ham_j'ler)           1.47 sn
+    7 t−birlesim                            1.09 sn
+    S1 birlesim(ort_j)                      0.04 sn
+    S1 t−birlesim(ort_j)                    0.05 sn
+    S2 H−B_yerel                            1.68 sn
+    S2 ham_i∩ham_j (ezberlenebilir)         0.73 sn
+    S1 ozel: bit ayni=False, simetrik fark 0.000000 km2 (ozel 0 km2)
+    S2 ort_j: bit ayni 0 · farkli 2 · en buyuk fark 0.000000 km2
+
+=== fransa: asil kod 10.8 sn (cekisme 8.1 · cins 0.2 · kalan 2.5) · kb 19 · kt 27 (bos/kucuk 20) · parca 16
+    kose: ham_i 9103 · g_i 3358 · B 12603 · t 10083 · cekisen ham_j toplam 81077 · ort_j toplam 12368
+    1 B=birlesim(kb govdeleri)              0.13 sn
+    2 t∩B (engel)                           0.08 sn
+    3 t−B                                   0.09 sn
+    4 delik_talebi                          1.71 sn
+    4b t∪delik                              0.19 sn
+    5a t∩ham_j (sonuc bos/kucuk)            0.56 sn
+    5b t∩ham_j (cekisme var)                2.69 sn
+    6 birlesim(cekisen ham_j'ler)           2.29 sn
+    7 t−birlesim                            2.07 sn
+    S1 birlesim(ort_j)                      0.16 sn
+    S1 t−birlesim(ort_j)                    0.49 sn
+    S2 H−B_yerel                            3.54 sn
+    S2 ham_i∩ham_j (ezberlenebilir)         2.77 sn
+    S1 ozel: bit ayni=False, simetrik fark 0.000000 km2 (ozel 14939 km2)
+    S2 ort_j: bit ayni 0 · farkli 7 · en buyuk fark 0.000000 km2
+      [yavas] fransa                       28.0 sn (devlet: çekişme 0.0 · cins 0.0 · kalan 28.0) · komşu gövde 19 · talep 27 · parça 0
+
+=== inuit: asil kod 19.0 sn (cekisme 11.7 · cins 1.6 · kalan 5.7) · kb 5 · kt 7 (bos/kucuk 1) · parca 61
+    kose: ham_i 47052 · g_i 10141 · B 9630 · t 47652 · cekisen ham_j toplam 36947 · ort_j toplam 11594
+    1 B=birlesim(kb govdeleri)              0.08 sn
+    2 t∩B (engel)                           1.32 sn
+    3 t−B                                   2.31 sn
+    4 delik_talebi                          1.06 sn
+    4b t∪delik                              1.07 sn
+    5a t∩ham_j (sonuc bos/kucuk)            1.03 sn
+    5b t∩ham_j (cekisme var)                6.85 sn
+    6 birlesim(cekisen ham_j'ler)           0.76 sn
+    7 t−birlesim                            2.77 sn
+    S1 birlesim(ort_j)                      0.21 sn
+    S1 t−birlesim(ort_j)                    2.63 sn
+    S2 H−B_yerel                            0.76 sn
+    S2 ham_i∩ham_j (ezberlenebilir)         7.57 sn
+    S1 ozel: bit ayni=False, simetrik fark 0.000000 km2 (ozel 1499425 km2)
+    S2 ort_j: bit ayni 1 · farkli 5 · en buyuk fark 0.000000 km2
+      [yavas] inuit                        49.9 sn (devlet: çekişme 0.0 · cins 0.0 · kalan 49.9) · komşu gövde 5 · talep 7 · parça 0
+
+=== ispanya: asil kod 22.5 sn (cekisme 17.1 · cins 0.7 · kalan 4.6) · kb 35 · kt 40 (bos/kucuk 30) · parca 37
+    kose: ham_i 14356 · g_i 5229 · B 18514 · t 15191 · cekisen ham_j toplam 38669 · ort_j toplam 6201
+    1 B=birlesim(kb govdeleri)              0.19 sn
+    2 t∩B (engel)                           0.65 sn
+    3 t−B                                   0.92 sn
+    4 delik_talebi                          2.27 sn
+    4b t∪delik                              0.34 sn
+    5a t∩ham_j (sonuc bos/kucuk)           10.72 sn
+    5b t∩ham_j (cekisme var)                4.13 sn
+    6 birlesim(cekisen ham_j'ler)           0.95 sn
+    7 t−birlesim                            1.52 sn
+    S1 birlesim(ort_j)                      0.10 sn
+    S1 t−birlesim(ort_j)                    0.78 sn
+    S2 H−B_yerel                            2.59 sn
+    S2 ham_i∩ham_j (ezberlenebilir)        12.17 sn
+    S1 ozel: bit ayni=False, simetrik fark 0.000000 km2 (ozel 484376 km2)
+    S2 ort_j: bit ayni 0 · farkli 10 · en buyuk fark 0.000000 km2
+      [yavas] ispanya                      60.5 sn (devlet: çekişme 0.0 · cins 0.0 · kalan 60.5) · komşu gövde 35 · talep 40 · parça 0
+
+=== isvec: asil kod 19.1 sn (cekisme 10.9 · cins 0.2 · kalan 8.0) · kb 4 · kt 4 (bos/kucuk 2) · parca 9
+    kose: ham_i 31930 · g_i 13497 · B 23749 · t 39213 · cekisen ham_j toplam 51410 · ort_j toplam 30653
+    1 B=birlesim(kb govdeleri)              0.26 sn
+    2 t∩B (engel)                           1.21 sn
+    3 t−B                                   2.08 sn
+    4 delik_talebi                          1.45 sn
+    4b t∪delik                              0.98 sn
+    5a t∩ham_j (sonuc bos/kucuk)            2.09 sn
+    5b t∩ham_j (cekisme var)                4.46 sn
+    6 birlesim(cekisen ham_j'ler)           1.14 sn
+    7 t−birlesim                            3.03 sn
+    S1 birlesim(ort_j)                      0.73 sn
+    S1 t−birlesim(ort_j)                    2.70 sn
+    S2 H−B_yerel                            5.37 sn
+    S2 ham_i∩ham_j (ezberlenebilir)         5.52 sn
+    S1 ozel: bit ayni=False, simetrik fark 0.000000 km2 (ozel 1291 km2)
+    S2 ort_j: bit ayni 0 · farkli 2 · en buyuk fark 0.000000 km2
+      [yavas] isvec                        52.8 sn (devlet: çekişme 0.0 · cins 0.0 · kalan 52.8) · komşu gövde 4 · talep 4 · parça 0
+
+=== kartli-kralligi: asil kod 3.9 sn (cekisme 3.5 · cins 0.0 · kalan 0.4) · kb 5 · kt 5 (bos/kucuk 1) · parca 2
+    kose: ham_i 336 · g_i 113 · B 29812 · t 707 · cekisen ham_j toplam 58579 · ort_j toplam 2381
+    1 B=birlesim(kb govdeleri)              0.29 sn
+    2 t∩B (engel)                           0.00 sn
+    3 t−B                                   0.01 sn
+    4 delik_talebi                          0.00 sn
+    5a t∩ham_j (sonuc bos/kucuk)            0.01 sn
+    5b t∩ham_j (cekisme var)                0.72 sn
+    6 birlesim(cekisen ham_j'ler)           1.65 sn
+    7 t−birlesim                            1.24 sn
+    S1 birlesim(ort_j)                      0.02 sn
+    S1 t−birlesim(ort_j)                    0.02 sn
+    S2 H−B_yerel                            2.24 sn
+    S2 ham_i∩ham_j (ezberlenebilir)         0.70 sn
+    S1 ozel: bit ayni=False, simetrik fark 0.000000 km2 (ozel 0 km2)
+    S2 ort_j: bit ayni 0 · farkli 4 · en buyuk fark 0.000000 km2
+
+=== lehistan: asil kod 4.8 sn (cekisme 3.4 · cins 0.0 · kalan 1.4) · kb 13 · kt 19 (bos/kucuk 18) · parca 2
+    kose: ham_i 3881 · g_i 1846 · B 54465 · t 5150 · cekisen ham_j toplam 23293 · ort_j toplam 3031
+    1 B=birlesim(kb govdeleri)              0.73 sn
+    2 t∩B (engel)                           0.14 sn
+    3 t−B                                   0.13 sn
+    4 delik_talebi                          0.29 sn
+    4b t∪delik                              0.10 sn
+    5a t∩ham_j (sonuc bos/kucuk)            2.84 sn
+    5b t∩ham_j (cekisme var)                0.08 sn
+    6 birlesim(cekisen ham_j'ler)           0.35 sn
+    7 t−birlesim                            0.06 sn
+    S1 birlesim(ort_j)                      0.04 sn
+    S1 t−birlesim(ort_j)                    0.02 sn
+    S2 H−B_yerel                            6.52 sn
+    S2 ham_i∩ham_j (ezberlenebilir)         2.73 sn
+    S1 ozel: bit ayni=False, simetrik fark 0.000000 km2 (ozel 205 km2)
+    S2 ort_j: bit ayni 0 · farkli 1 · en buyuk fark 0.000000 km2
+
+=== rusya: asil kod 22.1 sn (cekisme 13.7 · cins 4.0 · kalan 4.4) · kb 12 · kt 16 (bos/kucuk 8) · parca 29
+    kose: ham_i 23293 · g_i 10167 · B 47443 · t 30524 · cekisen ham_j toplam 96559 · ort_j toplam 26009
+    1 B=birlesim(kb govdeleri)              0.69 sn
+    2 t∩B (engel)                           0.15 sn
+    3 t−B                                   0.18 sn
+    4 delik_talebi                          1.14 sn
+    4b t∪delik                              0.84 sn
+    5a t∩ham_j (sonuc bos/kucuk)            1.34 sn
+    5b t∩ham_j (cekisme var)                5.05 sn
+    6 birlesim(cekisen ham_j'ler)           3.64 sn
+    7 t−birlesim                            3.61 sn
+    S1 birlesim(ort_j)                      0.50 sn
+    S1 t−birlesim(ort_j)                    1.55 sn
+    S2 H−B_yerel                            6.90 sn
+    S2 ham_i∩ham_j (ezberlenebilir)         4.80 sn
+    S1 ozel: bit ayni=False, simetrik fark 0.000000 km2 (ozel 2057025 km2)
+    S2 ort_j: bit ayni 0 · farkli 8 · en buyuk fark 0.000000 km2
+      [yavas] rusya                        54.3 sn (devlet: çekişme 0.0 · cins 0.0 · kalan 54.3) · komşu gövde 12 · talep 16 · parça 0
+
+=== yupik: asil kod 4.0 sn (cekisme 3.9 · cins 0.0 · kalan 0.1) · kb 0 · kt 2 (bos/kucuk 0) · parca 3
+    kose: ham_i 1612 · g_i 288 · B 0 · t 1612 · cekisen ham_j toplam 58124 · ort_j toplam 1442
+    4 delik_talebi                          0.00 sn
+    4b t∪delik                              0.02 sn
+    5a t∩ham_j (sonuc bos/kucuk)            0.00 sn
+    5b t∩ham_j (cekisme var)                1.13 sn
+    6 birlesim(cekisen ham_j'ler)           1.24 sn
+    7 t−birlesim                            1.13 sn
+    S1 birlesim(ort_j)                      0.01 sn
+    S1 t−birlesim(ort_j)                    0.02 sn
+    S2 H−B_yerel                            0.90 sn
+    S2 ham_i∩ham_j (ezberlenebilir)         1.16 sn
+    S1 ozel: bit ayni=True, simetrik fark 0.000000 km2 (ozel 629 km2)
+    S2 ort_j: bit ayni 1 · farkli 1 · en buyuk fark 0.000000 km2
+BITTI; YUTMA {}

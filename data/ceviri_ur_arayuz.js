@@ -807,6 +807,7 @@ Ceviri.ekle("ur","arayuz",{
 "Diplomasi ve uluslararası ilişkiler":["سفارت کاری اور بین الاقوامی تعلقات", "8f57e329"],
 "Dizinde \"":["فہرست میں \"", "88e32d76"],
 "Dizini kapatır.":["فہرست بند کرتا ہے۔", "00538eb0"],
+"Dolgu (şehirler arası boşlukları tamamla)":["بھراؤ (شہروں کے درمیان خالی جگہیں پُر کریں)", "d12b4c70"],
 "Dolgu, henüz sahneye çıkmamış şehirlerin yerini geçici olarak örtebilir; boş görünen yer devletsiz değil.":["بھراؤ ان شہروں کی جگہ کو عارضی طور پر ڈھانپ سکتا ہے جو ابھی تاریخ کے منظرنامے پر نہیں آئے؛ جو جگہ خالی دکھائی دیتی ہے وہ بے ریاست نہیں۔", "15d6c319"],
 "Doğal afetler ve hastalıklar":["قدرتی آفات اور بیماریاں", "5defaf78"],
 "Doğrudan idare":["براہِ راست انتظام", "f1656a0e"],

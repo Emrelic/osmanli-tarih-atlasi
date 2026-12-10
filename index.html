@@ -80,7 +80,7 @@
 </style>
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.css" integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous">
 <script>window.SURUM="r18225";</script>
-<link rel="stylesheet" href="css/style.css?v=r261346542">
+<link rel="stylesheet" href="css/style.css?v=r222239071">
 <link rel="stylesheet" href="css/auth.css?v=r262311923">  <!-- ÜYELİK penceresi (GIRIS-1124) — js/auth.js -->
 <!-- Telefon/tablet (parmakla kullanım) kuralları: masaüstü (fare) bu dosyayı hiç uygulamaz. -->
 <link rel="stylesheet" href="css/telefon.css?v=r195202078" media="(pointer: coarse)" id="telefon-css">
@@ -128,7 +128,7 @@
 <!-- 🏷️ KOŞU DAMGASI — app.js'ten ÖNCE yüklenmeli (app.js onu okuyup yazıyor).
      Dosya birkaç yüz bayt; pakete girmesine gerek yok, ve pakete GİRMEMELİ:
      paket bir koşuda değişmeyebilir, damga HER koşuda değişir. -->
-<script src="data/kosu_damga.js?v=r96722129"></script>
+<script src="data/kosu_damga.js?v=r181477134"></script>
 <!-- 🔴 PERDE KORUMASI (UFUK-DUGME-0930): perdeyi kaldıran çağrı app.js'te
      (`window.acilisBitir()`, atlas-hazir anında). app.js o çağrıyı taşımayan bir
      sürümse (yarım yayın) perde SONSUZA kadar kalırdı. Bu gözcü aynı işi
@@ -244,6 +244,7 @@
         </select><em id="kat-sayi-altlik"></em></label>
       <label><input type="checkbox" data-katman="yerlesim" checked> <span>Yerleşim yerleri</span><em id="kat-sayi-yerlesim"></em></label>
       <label><input type="checkbox" data-katman="siyasi" checked> <span>Siyasî yapılar</span><em id="kat-sayi-siyasi"></em></label>
+      <label><input type="checkbox" data-katman="dolgu" checked> <span>Dolgu (şehirler arası boşlukları tamamla)</span><em id="kat-sayi-dolgu"></em></label>
       <label><input type="checkbox" data-katman="yumusak" checked> <span>Yumuşak renk (coğrafya alttan görünür)</span><em id="kat-sayi-yumusak"></em></label>
       <div id="d-gorunum-grup"></div>
       <label><input type="checkbox" data-katman="harekat" checked> <span>Harekât okları</span><em id="kat-sayi-harekat"></em></label>
@@ -1363,7 +1364,7 @@
      (tazeliği yayın kapısı sınar). İçindekiler:
        data/devirler.js
        data/devletler.js -->
-<script src="data/paket_05.js?v=r218468645"></script>
+<script src="data/paket_05.js?v=r102233554"></script>
 <!-- ÇOK SEKMELİ ARAYÜZ (20 Ağustos 2026, KOORDİNATÖR görevi) — devletlerin
      DERİN kronolojileri. `data/devletler.js`teki habsburg/rusya/lehistan
      künyeleri hâlâ eski/kısa listeyi taşıyor (14/15/12 madde, çoğu Osmanlı
@@ -2199,9 +2200,9 @@
 
 
 </script>
-<script src="data/bolgeler.js?v=r41056787"></script>
+<script src="data/bolgeler.js?v=r165157891"></script>
 <!-- bolge_pencere.js — bölge sınırı × o günün Osmanlı gövdesi (arac/uret_bolge_pencere.py, iniş adımı · Emre 17 Ekim 2026) -->
-<script src="data/bolge_pencere.js?v=r22713697"></script>
+<script src="data/bolge_pencere.js?v=r232848319"></script>
 <!-- ═══ GEOMETRİ: KODLANMIŞ KOORDİNAT HAVUZU (Emre kararı, 28 Eylül 2026) ═══
      Koşu 17b'de sürtünmeli yürüyüş İLK KEZ açıldı ve devletler_harita.js
      85,3 → 169,1 MB oldu — GitHub'ın 100 MB/dosya sert sınırının ÜSTÜ,
@@ -2222,7 +2223,7 @@
         için base64 + senkron çözme yolu seçildi (Emre: "app.js'e dokunma").
      📌 devletler_harita.js artık DEPODA DURMUYOR (.gitignore). Araçlar için
         yerelde üretilir: `py arac/kodla.py coz-c data data/devletler_harita.js` -->
-<script src="data/devlet_harita_ust.js?v=r192027867"></script>
+<script src="data/devlet_harita_ust.js?v=r228226134"></script>
 <!-- ▼ TEMBEL YÜKLEME (29 Eylül 2026) — Emre: "tembel yüklemeyi de yapalım,
      app.js'e dokunmak gerekse de."
      ÖLÇÜLDÜ: devlet_parcalar.js 17,69 MB telde ve açılışta EŞZAMANLI
@@ -2241,7 +2242,7 @@
      📌 Seyrek katman özgün indeksleri kullanır: havuz yeniden sıralanmaz,
         DEVLET_PARCA_HALKA'ya dokunulmaz, `coz-c` geri üretim yolu değişmez.
         Üretimi: py arac/kodla.py on-dilim data -->
-<script src="data/devlet_parca_on.js?v=r46587706"></script>
+<script src="data/devlet_parca_on.js?v=r107620791"></script>
 <!-- ▼ İKİNCİ KAYIPSIZ KODLAMA — donemler.js (29 Eylül 2026)
      Emre: "donemler.js'i de küçültelim, site daha da hızlansın."
      ÖLÇÜLDÜ, benzerliğe bakılarak seçilmedi:
@@ -2266,15 +2267,15 @@
         (İlk hedefte havuz dosyanın EN BAŞINDAYDI, bu yüzden hiç görünmemişti.)
      📌 donemler.js artık DEPODA DURMUYOR (.gitignore). Araçlar için yerelde:
         py arac/kodla.py coz-c data data/donemler.js donem -->
-<script src="data/donemler_on.js?v=r152454779"></script>
-<script src="data/donemler_ust.js?v=r17781542"></script>
+<script src="data/donemler_on.js?v=r258657049"></script>
+<script src="data/donemler_ust.js?v=r137359166"></script>
 <!-- 🔴 DÖNEM KATMAN 1 (25 Ekim 2026): donem_parcalar.js (13,5 MB) artık BURADA
      YÜKLENMEZ — engelleyici <script> idi. Yerine açılış gününün halkalarını
      taşıyan donem_parca_on.js (0,7 KB) var; tam havuz js/geo_coz.js tarafından
      `load`dan SONRA arka planda getirilir ve window.__donemYenile() çağrılır.
      Üretim: py arac/kodla.py on-dilim-donem data  (havuz değişince YENİDEN
      koşturulmalı; `kodla.py kapi` bayatlığı yakalar). -->
-<script src="data/donem_parca_on.js?v=r18454023"></script>
+<script src="data/donem_parca_on.js?v=r105170189"></script>
 <!-- ▼ ZAMAN DİLİMLİ PARÇA (P1 ②, 16 Kasım 2026): tam havuzlar (devlet_parcalar.js
      ~41 MB + donem_parcalar.js ~8 MB telde) artık İSTENMEZ. Bu küçük dizin
      (window.PARCA_MANIFEST) varsa js/geo_coz.js yalnız o tarihin parçalarını
@@ -2282,8 +2283,8 @@
      geo_coz.js'ten ÖNCE yüklenmeli. Üretim: py arac/kodla.py dilim-yaz data <hedef>
      (kodla.py yay kendiliğinden yeniler). Sınav: kodla.py dilim-sina data <hedef>.
      Eski yol: ?parca=0 ya da bu satır yoksa tam havuz eskisi gibi iner. -->
-<script src="data/parca_manifest.js?v=r238809722"></script>
-<script src="js/geo_coz.js?v=r245190231"></script>
+<script src="data/parca_manifest.js?v=r243200061"></script>
+<script src="js/geo_coz.js?v=r55401639"></script>
 <script src="data/sehirler.js?v=r21470183"></script>
 <!-- Ⓑ DOLGU KATMANI (arac/dolgu.py) — window.DOLGU + DOLGU_PARCALAR +
      DOLGU_PARCA_HALKA. Üretilmemişse dosya YOKTUR ve yükleyici satırı
@@ -2476,7 +2477,7 @@
      "kayıtlı gecikme" damgası vurduğu için kaybolmadı. -->
 <script src="data/koridor_owtrad.js?v=r107124596"></script>
 <!-- BEKLEYENLER.md'den uretilir; elle duzenlenmez. -->
-<script src="data/bekleyenler.js?v=r207853879"></script>
+<script src="data/bekleyenler.js?v=r66695061"></script>
 <!-- PAKET-ISYAN (13 Eylül 2026) — Eflak · Boğdan · Erdel 1594-1606 isyan taraması
      (Emre'nin C2 kararı: tâbi zemin korunur, üstüne ayrı tarama). Sahiplik kaydı
      DEĞİL, yalnız çizim; seçici js/suzgec.js `isyanSecim`, çizim js/app.js
@@ -2514,7 +2515,7 @@
      app.js'ten HEMEN ÖNCE ve bütün data/*.js'ten SONRA: seçili dil Türkçe değilse
      data/ceviri_<dil>_*.js'i document.write ile araya ekler ve OLAYLAR*/DEVLETLER
      metnini app.js `olaylar`ı kurmadan çevirir. Türkçede hiçbir çeviri dosyası inmez. -->
-<script src="data/ceviri_dizin.js?v=r168172367"></script>
+<script src="data/ceviri_dizin.js?v=r44170210"></script>
 <!-- ROMA/BIZANS PROGRAMI (ROMA-BAGLA-1208, EMRELIC): kisiler -> data/roma_birlestir.js window.KISILER'e katar;
      savaslar SAVASLAR_* ve kronoloji KRONOLOJI_COK_* desenleriyle app.js'te kendiliginden okunur;
      ek okuma + gorsel dosyalari js/app.js _EKOKUMA_DOSYA_ADLARI listesinden yuklenir -->
@@ -2638,7 +2639,7 @@
 <script src="data/kronoloji_rusya_knez.js?v=r154284664"></script>
 <script src="data/kronoloji_rusya_sscb.js?v=r16720788"></script>
 <script src="js/ceviri.js?v=r101002423"></script>
-<script src="js/app.js?v=r96356915"></script>
+<script src="js/app.js?v=r122381103"></script>
 <!-- A-F ALTI KADEME · D/E/F KATMANI + ANTLAŞMA HARİTASI (GORUNUM-ABCD-0916, D-KATMAN).
      Kosu 12 bitince baglandi (17 Eylul). d_katman.js app.js'ten SONRA — guncelle()'yi sarar. -->
 <!-- ▼ data/paket_28.js — aşağıdaki 10 dosya buraya PAKETLENDİ (arac/paketle.py).

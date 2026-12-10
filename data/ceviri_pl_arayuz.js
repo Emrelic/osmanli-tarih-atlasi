@@ -807,6 +807,7 @@ Ceviri.ekle("pl","arayuz",{
 "Diplomasi ve uluslararası ilişkiler":["Dyplomacja i stosunki międzynarodowe", "8f57e329"],
 "Dizinde \"":["W indeksie „", "88e32d76"],
 "Dizini kapatır.":["Zamyka indeks.", "00538eb0"],
+"Dolgu (şehirler arası boşlukları tamamla)":["Wypełnienie (uzupełnij luki między miastami)", "d12b4c70"],
 "Dolgu, henüz sahneye çıkmamış şehirlerin yerini geçici olarak örtebilir; boş görünen yer devletsiz değil.":["Wypełnienie może tymczasowo przykryć miejsce miast, które nie pojawiły się jeszcze na scenie dziejów; miejsce, które wygląda na puste, nie jest bezpaństwowe.", "15d6c319"],
 "Doğal afetler ve hastalıklar":["Klęski żywiołowe i choroby", "5defaf78"],
 "Doğrudan idare":["Zarząd bezpośredni", "f1656a0e"],

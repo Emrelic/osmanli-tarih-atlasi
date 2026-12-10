@@ -791,6 +791,7 @@ Ceviri.ekle("sq","arayuz",{
 "Diplomasi ve uluslararası ilişkiler":["Diplomaci dhe marrëdhënie ndërkombëtare", "8f57e329"],
 "Dizinde \"":["Në tregues \"", "88e32d76"],
 "Dizini kapatır.":["Mbyll treguesin.", "00538eb0"],
+"Dolgu (şehirler arası boşlukları tamamla)":["Mbushje (plotëso boshllëqet ndërmjet qyteteve)", "d12b4c70"],
 "Dolgu, henüz sahneye çıkmamış şehirlerin yerini geçici olarak örtebilir; boş görünen yer devletsiz değil.":["Mbushja mund ta mbulojë përkohësisht vendin e qyteteve që nuk kanë dalë ende në skenë; vendi që duket bosh nuk është pa shtet.", "15d6c319"],
 "Doğal afetler ve hastalıklar":["Fatkeqësi natyrore dhe sëmundje", "5defaf78"],
 "Doğrudan idare":["Administrim i drejtpërdrejtë", "f1656a0e"],

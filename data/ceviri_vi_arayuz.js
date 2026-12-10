@@ -791,6 +791,7 @@ Ceviri.ekle("vi","arayuz",{
 "Diplomasi ve uluslararası ilişkiler":["Ngoại giao và quan hệ quốc tế", "8f57e329"],
 "Dizinde \"":["Trong mục lục \"", "88e32d76"],
 "Dizini kapatır.":["Đóng mục lục.", "00538eb0"],
+"Dolgu (şehirler arası boşlukları tamamla)":["Lấp đầy (bổ sung khoảng trống giữa các thành phố)", "d12b4c70"],
 "Dolgu, henüz sahneye çıkmamış şehirlerin yerini geçici olarak örtebilir; boş görünen yer devletsiz değil.":["Phần bù có thể tạm thời che vị trí của những thành phố chưa xuất hiện; nơi trông trống không có nghĩa là không có quốc gia.", "15d6c319"],
 "Doğal afetler ve hastalıklar":["Thiên tai và dịch bệnh", "5defaf78"],
 "Doğrudan idare":["Cai trị trực tiếp", "f1656a0e"],

@@ -33,28 +33,34 @@ window.KOSU_DAMGA = {
   // KOŞU 25 ELLE yazıldı (HAVVA, 15 Ekim 2026). KOŞU 22-24 çıktıları da yayına indi ama bu dosya
   // GÜNCELLENMEDİ (Emre sitede "KOŞU 21" gördü, 15 Ekim). Değerler atlas-kosu25/kosu25-20261015-002715
   // -bayraklar.log ve aynı koşunun logundan birebir okundu. Çıktı commit'i: e2ca9be62 (yayın r12414).
-  no: 36,                         // koşu numarası — arayüzde "KOŞU 36" diye görünür
-  tarih: "2026-11-12",             // çıktının main'e alındığı gün
-  makine: "HAVVA",                 // koşuyu KOŞTURAN makine
-  commit: "27ee40a5",              // KOŞU 36 girdi commit'i = origin/main (8 Kasım 20:44, RENK-1108), genel önbellek ıska ⇒ tam inşa
-  temel: "27ee40a5",               // koşunun girdi temeli · bayraklar KOŞU 35 ile aynı
-  sure: "36 sa 09 dk",             // ETKİN çalışma, 3 parça: 11-08 20:53→11-09 01:17 (kesildi) · 11-10 10:35→11-11 02:59 (bozuk önbellek dosyası s_00483.pkl, ilk kesilişte sıfırla dolu yazılmıştı) · 11-11 08:17→23:38 (MOTOR_DEVAM ile önbellekten devam); duvar saati 74 sa 45 dk
+  // KOŞU 1210 ELLE yazıldı (MacAir, 10 Aralık 2026). Değerler ~/atlas-kosu-1210.noindex/zaman.txt,
+  // bayraklar.txt ve taban.txt dosyalarından birebir okundu. Sıra numarası VERİLMEDİ: Mac koşuları
+  // (kosu-1203, kosu-1208, kosu-1210) numaralı diziye bağlanmadı; "1210" koşu kimliğinin gün kısmıdır.
+  no: "1210",                     // koşu kimliği kosu-1210-032345 — arayüzde "KOŞU 1210"
+  tarih: "2026-12-10",             // koşunun bittiği gün
+  makine: "MACAIR",                // koşuyu KOŞTURAN makine
+  commit: "1cc7975b",              // koşu ağacı (dal kosu-hazirlik-1210): motor dalı 225de1a30 + main 69df9a8fb + dolgu.py 7d23fa704
+  temel: "69df9a8f",               // koşunun girdi temeli = origin/main
+  sure: "14 sa 10 dk",             // motor 03:23→10:00 (çıkış 0) + Ⓑ dolgu 10:00→17:33 (çıkış 0, 5 işçi)
   bayraklar: {
-    yuruyus: true,                 // MOTOR_YURUYUS=1  ← sahiplik prensibi
-    yuruyus_saat: 40,              // MOTOR_YURUYUS_SAAT=40 (bütçe 40 saat = 5 gün)
-    yuruyus_16: null,              // MOTOR_YURUYUS_16 koşu ortamında YOKTU — varsayılan
-    col_ufuk_saat: 0,              // MOTOR_COL_UFUK_SAAT=0 — çöl kelepçesi KAPALI (KOŞU 23'ten beri)
-    ufuk_bant: [40, 56, 80],       // MOTOR_UFUK_BANT — 5 · 7 · 10 gün
+    yuruyus: true,                 // MOTOR_YURUYUS=1
+    yuruyus_saat: 40,              // MOTOR_YURUYUS_SAAT=40
+    yuruyus_16: null,              // koşu ortamında YOKTU
+    col_ufuk_saat: 0,              // MOTOR_COL_UFUK_SAAT=0
+    ufuk_bant: [40],               // MOTOR_UFUK_BANT=40 (tek bant, 5 gün)
     devam: true,                   // MOTOR_DEVAM=1
-    surec_isci: 2,                 // MOTOR_SUREC_ISCI=2 — tuzda DEĞİL, sonucu değiştirmez
-    yaka_kilidi: true,             // MOTOR_YAKA_KILIDI=1 (KOŞU 28'den beri)
-    kistak_kopru: true,            // MOTOR_KISTAK_KOPRU=1 (başlatıcı bayrak logundan, KOŞU 30)
-    komsu_kur_bol: true,           // MOTOR_KOMSU_KUR_BOL=1 (başlatıcı bayrak logundan, KOŞU 30)
-    kur_devir: true,               // MOTOR_KUR_DEVIR=1 (KOŞU 31)
-    kusatma_bilesen: true,         // MOTOR_KUSATMA_BILESEN=1 (KOŞU 31)
-    tohum_yaka: true               // MOTOR_TOHUM_YAKA=1 (KOŞU 31; KOŞU 35 bayrak logu kosu35-20261108-024614-bayraklar.log)
+    surec_isci: 1,                 // MOTOR_SUREC_ISCI=1
+    yaka_kilidi: true,             // MOTOR_YAKA_KILIDI=1
+    kistak_kopru: true,            // MOTOR_KISTAK_KOPRU=1
+    komsu_kur_bol: true,           // MOTOR_KOMSU_KUR_BOL=1
+    kur_devir: true,               // MOTOR_KUR_DEVIR=1
+    kusatma_bilesen: true,         // MOTOR_KUSATMA_BILESEN=1
+    tohum_yaka: true,              // MOTOR_TOHUM_YAKA=1
+    b_dolgu: true,                 // MOTOR_B_DOLGU=1 · MOTOR_DOLGU_UFUK_GUN=10 · MOTOR_DOLGU_KAPALI=1
+    sinir_kisit: true,             // MOTOR_SINIR_KISIT=1
+    puan_kapali: true,             // MOTOR_PUAN_KAPALI=1 · MOTOR_MO_PUAN_KAPISI=0 · MOTOR_MO_YURUYUS_GUN=5
+    enklav_kirp_km: 10             // MOTOR_ENKLAV_KIRP_KM=10
   },
-  // Koşunun KENDİ denetim kaydı yok (koşu 30 denetle'si iniş zincirinde koşuldu); 8k körlük defteri:
-  //   ÇIKIŞ 0 (iniş) · 7e 1985 · 8a 180/180 (tavan Emre onayıyla 154→180) · 8b 0/0 · 8k defter 96
+  // Koşu günlüğü: SINIR-KISIT hata 0 · Ⓑ dolgu çakışma 0 · sessiz yutma 0 · yalıtılan hata 0.
   denetim: "denetim/DEGISMEZ-0086-kor-defter.json"
 };

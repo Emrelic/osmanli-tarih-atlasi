@@ -791,6 +791,7 @@ Ceviri.ekle("ka","arayuz",{
 "Diplomasi ve uluslararası ilişkiler":["დიპლომატია და საერთაშორისო ურთიერთობები", "8f57e329"],
 "Dizinde \"":["საძიებელში \"", "88e32d76"],
 "Dizini kapatır.":["ხურავს საძიებელს.", "00538eb0"],
+"Dolgu (şehirler arası boşlukları tamamla)":["შევსება (ქალაქებს შორის სიცარიელეების შევსება)", "d12b4c70"],
 "Dolgu, henüz sahneye çıkmamış şehirlerin yerini geçici olarak örtebilir; boş görünen yer devletsiz değil.":["შევსებამ შეიძლება დროებით დაფაროს ის ქალაქები, რომლებიც ჯერ ასპარეზზე არ გამოსულან; ადგილი, რომელიც ცარიელი ჩანს, უსახელმწიფო არ არის.", "15d6c319"],
 "Doğal afetler ve hastalıklar":["სტიქიური უბედურებები და დაავადებები", "5defaf78"],
 "Doğrudan idare":["პირდაპირი მმართველობა", "f1656a0e"],

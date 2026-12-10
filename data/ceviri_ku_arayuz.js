@@ -791,6 +791,7 @@ Ceviri.ekle("ku","arayuz",{
 "Diplomasi ve uluslararası ilişkiler":["Dîplomasî û têkiliyên navneteweyî", "8f57e329"],
 "Dizinde \"":["Di pêristê de \"", "88e32d76"],
 "Dizini kapatır.":["Pêristê digire.", "00538eb0"],
+"Dolgu (şehirler arası boşlukları tamamla)":["Dagirtin (valahiyên di navbera bajaran de temam bike)", "d12b4c70"],
 "Dolgu, henüz sahneye çıkmamış şehirlerin yerini geçici olarak örtebilir; boş görünen yer devletsiz değil.":["Dagirtin dikare cihê bajarên hê nehatine ser dikê demkî bipêçe; cihê vala xuya dike ne bê dewlet e.", "15d6c319"],
 "Doğal afetler ve hastalıklar":["Karesatên xwezayî û nexweşî", "5defaf78"],
 "Doğrudan idare":["Rêveberiya rasterast", "f1656a0e"],

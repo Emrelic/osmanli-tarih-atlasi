@@ -800,6 +800,7 @@ Ceviri.ekle("bg","arayuz",{
 "Diplomasi ve uluslararası ilişkiler":["Дипломация и международни отношения", "8f57e329"],
 "Dizinde \"":["В указателя \"", "88e32d76"],
 "Dizini kapatır.":["Затваря указателя.", "00538eb0"],
+"Dolgu (şehirler arası boşlukları tamamla)":["Запълване (попълни празнините между градовете)", "d12b4c70"],
 "Dolgu, henüz sahneye çıkmamış şehirlerin yerini geçici olarak örtebilir; boş görünen yer devletsiz değil.":["Запълването може временно да покрие мястото на градове, които още не са излезли на историческата сцена; привидно празното място не е без държава.", "15d6c319"],
 "Doğal afetler ve hastalıklar":["Природни бедствия и болести", "5defaf78"],
 "Doğrudan idare":["Пряко управление", "f1656a0e"],

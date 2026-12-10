@@ -850,6 +850,7 @@ Ceviri.ekle("ar","arayuz",{
 "Diplomasi ve uluslararası ilişkiler":["الدبلوماسية والعلاقات الدولية", "8f57e329"],
 "Dizinde \"":["في الفهرس \"", "88e32d76"],
 "Dizini kapatır.":["يغلق الفهرس.", "00538eb0"],
+"Dolgu (şehirler arası boşlukları tamamla)":["الملء (إكمال الفراغات بين المدن)", "d12b4c70"],
 "Dolgu, henüz sahneye çıkmamış şehirlerin yerini geçici olarak örtebilir; boş görünen yer devletsiz değil.":["قد تغطي التعبئة مؤقتًا مواضع المدن التي لم تظهر بعد على مسرح التاريخ؛ والموضع الذي يبدو فارغًا ليس بلا دولة.", "15d6c319"],
 "Doğal afetler ve hastalıklar":["الكوارث الطبيعية والأمراض", "5defaf78"],
 "Doğrudan idare":["إدارة مباشرة", "f1656a0e"],

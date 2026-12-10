@@ -1,0 +1,176 @@
+  Ⓑ dolgu: kapanış MİRASI açık (eski modül da2eb1500380…)
+goruntu 2 sn'de okundu; kesit 4290, r_km 201.6
+
+A) SOGUK kesit 2041 (1617-02-27): 311 govde
+      [yavas] OSMANLI                      37.0 sn (devlet: çekişme 21.7 · cins 4.3 · kalan 11.0) · komşu gövde 21 · talep 23 · parça 50
+      [yavas] danimarka                    24.4 sn (devlet: çekişme 16.8 · cins 0.7 · kalan 6.9) · komşu gövde 7 · talep 13 · parça 5
+      [yavas] ispanya                      22.9 sn (devlet: çekişme 17.7 · cins 0.8 · kalan 4.5) · komşu gövde 35 · talep 40 · parça 37
+      [yavas] rusya                        22.3 sn (devlet: çekişme 13.7 · cins 4.3 · kalan 4.4) · komşu gövde 12 · talep 16 · parça 29
+A sure 382.1 sn; sayac farki {'devlet_hesap': 307, 'devlet_bellek': 0, 'devlet_disk': 0, 'kapanis_hesap': 0, 'kapanis_miras': 0, 'kapanis_disk': 311, 'kesit_disk': 0}
+
+== A SOGUK: 307 devlet hesabi, toplam 368.5 sn (cekisme 256.1, cins 26.2, kalan 86.2)
+   >= 20.0 sn:    4 devlet, 106.7 sn
+   >=  5.0 sn:   12 devlet, 200.5 sn
+   >=  1.0 sn:   59 devlet, 316.4 sn
+   >=  0.2 sn:  144 devlet, 361.1 sn
+   sn   cekisme  cins   kim                          kb  kt  kose(ham_i) kose(g_i) kose(ham_kt) parca
+   37.01  21.68   4.31  OSMANLI                       21  23     30428     16633      66410   50
+   24.39  16.79   0.68  danimarka                      7  13     28117     12238      73403    5
+   22.95  17.68   0.76  ispanya                       35  40     14356      5229      95179   37
+   22.33  13.70   4.26  rusya                         12  16     23293     10167     104583   29
+   19.37  11.07   0.23  isvec                          4   4     31930     13497      55975    9
+   19.26  11.52   1.68  inuit                          5   7     47052     10141      40578   61
+   11.92   9.70   0.14  almanya                       39  42      3580      1127     109826    0
+   10.79   7.87   0.29  fransa                        19  27      9103      3358      99557   16
+    9.46   5.95   0.86  dene                           5   6     11072      2002      56052   31
+    8.77   6.85   0.31  portekiz                      24  31      6956      1858      62725   14
+    8.10   5.83   1.00  venedik                       19  25      4064      1195      67610    2
+    6.15   5.33   0.08  ingiltere                      5   6     10759      3490      67064    5
+    4.85   3.44   0.04  lehistan                      13  19      3881      1846     131398    2
+    4.50   2.67   0.70  safevi                         8   9      4519      3480      64412   14
+    4.17   0.95   1.86  ming-hanedani                  6   6     17491      9715      16078   28
+    4.16   3.95   0.03  alutiiq                        1   2      2748       569      58124   12
+    4.14   2.90   0.46  avusturya                     36  39      2711      1094     109537    1
+    4.01   2.58   0.28  guney-konu-kanal-halklari      4   4     13988      2635      23796   16
+    4.01   3.70   0.06  nuxalk                         3   3      1653       388      59985   10
+    3.84   3.45   0.01  kartli-kralligi                5   5       336       113      58898    2
+    3.75   3.38   0.01  don-kazak                      3   6       738       377      58794    2
+    3.63   3.50   0.02  yupik                          0   2      1612       288      58124    3
+    3.57   3.20   0.01  kabartay                       5   7       319       131      59716    2
+    3.33   2.89   0.02  braunschweig-luneburg-dukaligi   9  15      1132        55      70216    0
+    3.30   2.06   0.80  pampa-patagonya-halklari       5   5      3612      2187      34190   15
+
+-- A cProfile (tottime)
+         6790011 function calls (6739939 primitive calls) in 382.048 seconds
+
+   Ordered by: internal time
+   List reduced from 2360 to 28 due to restriction <28>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+     2866  176.466    0.062  176.466    0.062 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\set_operations.py:112(intersection)
+     2149  103.861    0.048  103.872    0.048 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\set_operations.py:463(union_all)
+     1229   67.444    0.055   67.444    0.055 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\set_operations.py:39(difference)
+      275    8.681    0.032    8.685    0.032 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\constructive.py:136(buffer)
+     7075    4.281    0.001    4.411    0.001 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\predicates.py:429(is_valid)
+     2459    3.879    0.002    3.879    0.002 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\predicates.py:1209(dwithin)
+       54    3.676    0.068    3.677    0.068 {built-in method _imp.create_dynamic}
+   755714    2.139    0.000  372.259    0.000 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\decorators.py:73(wrapped)
+     2544    1.739    0.001    1.739    0.001 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\predicates.py:844(intersects)
+   210236    0.655    0.000    0.655    0.000 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\predicates.py:181(is_empty)
+     1356    0.611    0.000    0.726    0.001 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rasterio\env.py:329(defenv)
+    96539    0.510    0.000    0.510    0.000 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\_geometry.py:594(get_geometry)
+     1345    0.458    0.000    1.039    0.001 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\rasterio\features.py:93(shapes)
+    83191    0.432    0.000    0.432    0.000 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\constructive.py:345(centroid)
+    90892    0.334    0.000    0.334    0.000 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\predicates.py:714(covers)
+      452    0.303    0.001    0.303    0.001 {built-in method scipy.ndimage._nd_image.euclidean_feature_transform}
+      301    0.289    0.001    0.289    0.001 {built-in method _io.open_code}
+     1543    0.286    0.000    0.286    0.000 {built-in method nt.stat}
+  1310775    0.256    0.000    0.257    0.000 {built-in method builtins.isinstance}
+    83191    0.251    0.000    0.251    0.000 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\_geometry.py:301(get_y)
+    82507    0.239    0.000    0.239    0.000 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\measurement.py:23(area)
+     1111    0.233    0.000    0.233    0.000 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\constructive.py:1128(simplify)
+   757056    0.204    0.000    0.204    0.000 {method 'items' of 'dict' objects}
+    82507    0.190    0.000    2.696    0.000 C:\atlas-olcum-1128\arac\dolgu.py:288(_km2)
+      307    0.188    0.001  368.433    1.200 C:\atlas-olcum-1128\arac\dolgu.py:1073(_devlet_hesap)
+   210236    0.168    0.000    1.462    0.000 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\geometry\base.py:721(is_empty)
+      488    0.162    0.000   21.018    0.043 C:\atlas-olcum-1128\arac\dolgu.py:497(_paylas_surtunme)
+    17802    0.106    0.000    0.106    0.000 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\linear.py:24(line_interpolate_point)
+
+
+
+
+-- A cProfile (cumulative)
+         6790011 function calls (6739939 primitive calls) in 382.048 seconds
+
+   Ordered by: cumulative time
+   List reduced from 2360 to 28 due to restriction <28>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.003    0.003  382.050  382.050 C:\atlas-olcum-1128\arac\dolgu.py:1258(kesit_dolgu)
+        1    0.017    0.017  381.785  381.785 C:\atlas-olcum-1128\arac\dolgu.py:879(_yol_devlet)
+   755714    2.139    0.000  372.259    0.000 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\decorators.py:73(wrapped)
+      307    0.088    0.000  368.559    1.201 C:\Users\user\AppData\Local\Temp\claude\ecc5485811c48bff\d266dd9e-a0ed-44a6-832e-f10a2c3180da\scratchpad\profil_b.py:31(_dh)
+      307    0.188    0.001  368.433    1.200 C:\atlas-olcum-1128\arac\dolgu.py:1073(_devlet_hesap)
+53364/30081    0.092    0.000  357.392    0.012 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\decorators.py:171(wrapper)
+     2866    0.008    0.000  176.525    0.062 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\geometry\base.py:668(intersection)
+     2866  176.466    0.062  176.466    0.062 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\set_operations.py:112(intersection)
+     2149    0.006    0.000  104.021    0.048 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\ops.py:111(unary_union)
+     2149  103.861    0.048  103.872    0.048 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\set_operations.py:463(union_all)
+     1229    0.003    0.000   67.467    0.055 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\geometry\base.py:652(difference)
+     1229   67.444    0.055   67.444    0.055 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\set_operations.py:39(difference)
+      488    0.063    0.000   22.212    0.046 C:\atlas-olcum-1128\arac\dolgu.py:546(_paylas)
+      488    0.162    0.000   21.018    0.043 C:\atlas-olcum-1128\arac\dolgu.py:497(_paylas_surtunme)
+      673    0.015    0.000   19.404    0.029 C:\atlas-olcum-1128\arac\dolgu.py:1146(yakin)
+      307    0.043    0.000   18.158    0.059 C:\atlas-olcum-1128\arac\dolgu.py:1209(_delik_talebi)
+      119    0.004    0.000   17.520    0.147 C:\atlas-olcum-1128\arac\dolgu.py:344(kes)
+      307    0.019    0.000   11.146    0.036 C:\atlas-olcum-1128\arac\dolgu.py:919(komsu_govde)
+      275    0.006    0.000    8.702    0.032 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\geometry\base.py:462(buffer)
+      275    8.681    0.032    8.685    0.032 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\constructive.py:136(buffer)
+      307    0.003    0.000    7.179    0.023 C:\atlas-olcum-1128\arac\dolgu.py:906(_bolge)
+    861/3    0.005    0.000    5.145    1.715 <frozen importlib._bootstrap>:1349(_find_and_load)
+    386/3    0.003    0.000    5.145    1.715 <frozen importlib._bootstrap>:1304(_find_and_load_unlocked)
+    377/4    0.002    0.000    5.139    1.285 <frozen importlib._bootstrap>:911(_load_unlocked)
+    301/4    0.002    0.000    5.139    1.285 <frozen importlib._bootstrap_external>:1020(exec_module)
+    916/7    0.002    0.000    5.137    0.734 <frozen importlib._bootstrap>:480(_call_with_frames_removed)
+    310/4    0.004    0.000    5.132    1.283 {built-in method builtins.exec}
+   104/33    0.001    0.000    4.823    0.146 {built-in method builtins.__import__}
+
+
+
+
+B) SICAK ayni kesit: 0.17 sn; sayac farki {'devlet_hesap': 0, 'devlet_bellek': 307, 'devlet_disk': 0, 'kapanis_hesap': 0, 'kapanis_miras': 0, 'kapanis_disk': 0, 'kesit_disk': 0}
+         85059 function calls in 0.174 seconds
+
+   Ordered by: cumulative time
+   List reduced from 86 to 22 due to restriction <22>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.001    0.001    0.174    0.174 C:\atlas-olcum-1128\arac\dolgu.py:1258(kesit_dolgu)
+     2593    0.008    0.000    0.111    0.000 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\decorators.py:73(wrapped)
+      311    0.000    0.000    0.091    0.000 C:\atlas-olcum-1128\arac\dolgu.py:306(_temiz)
+      311    0.000    0.000    0.088    0.000 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\geometry\base.py:749(is_valid)
+      311    0.085    0.000    0.087    0.000 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\predicates.py:429(is_valid)
+        1    0.005    0.005    0.077    0.077 C:\atlas-olcum-1128\arac\dolgu.py:879(_yol_devlet)
+      307    0.004    0.000    0.034    0.000 C:\atlas-olcum-1128\arac\dolgu.py:919(komsu_govde)
+      307    0.001    0.000    0.018    0.000 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\geometry\geo.py:46(box)
+      307    0.001    0.000    0.017    0.000 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\geometry\polygon.py:227(__new__)
+      308    0.002    0.000    0.012    0.000 C:\atlas-olcum-1128\arac\dolgu.py:814(_ctx_oz)
+      614    0.002    0.000    0.012    0.000 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\strtree.py:109(query)
+      307    0.004    0.000    0.011    0.000 C:\atlas-olcum-1128\arac\dolgu.py:948(komsu_talep)
+      614    0.001    0.000    0.011    0.000 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\decorators.py:171(wrapper)
+      307    0.002    0.000    0.010    0.000 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\geometry\polygon.py:61(__new__)
+     1240    0.001    0.000    0.009    0.000 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\geometry\base.py:721(is_empty)
+      617    0.002    0.000    0.008    0.000 {method 'join' of 'str' objects}
+      308    0.004    0.000    0.008    0.000 C:\atlas-olcum-1128\arac\motor_onbellek.py:66(anahtar)
+      307    0.001    0.000    0.007    0.000 C:\atlas-olcum-1128\arac\dolgu.py:773(_engel_yerel_oz)
+      614    0.002    0.000    0.006    0.000 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\numpy\lib\_shape_base_impl.py:513(expand_dims)
+    13678    0.005    0.000    0.005    0.000 {method 'get' of 'dict' objects}
+     1240    0.004    0.000    0.004    0.000 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\predicates.py:181(is_empty)
+      307    0.002    0.000    0.004    0.000 C:\Users\user\AppData\Local\Programs\Python\Python313\Lib\site-packages\shapely\creation.py:332(polygons)
+
+
+
+
+C) ARTIMLI 12 kesit
+      [yavas] OSMANLI                      31.2 sn (devlet: çekişme 21.4 · cins 4.0 · kalan 5.7) · komşu gövde 21 · talep 23 · parça 50
+      [yavas] danimarka                    24.4 sn (devlet: çekişme 16.8 · cins 0.8 · kalan 6.9) · komşu gövde 7 · talep 13 · parça 5
+      [yavas] rusya                        22.4 sn (devlet: çekişme 13.7 · cins 4.2 · kalan 4.4) · komşu gövde 12 · talep 16 · parça 29
+   kesit 2042 (1617-03-09):  129.2 sn · govde 311 · hesap 17 (126.6 sn) · bellekten 290 · kapanis hesap/miras/disk 0/0/2 · hesap disi 2.6 sn
+   kesit 2043 (1617-05-17):    0.4 sn · govde 311 · hesap 5 (0.2 sn) · bellekten 302 · kapanis hesap/miras/disk 0/0/1 · hesap disi 0.2 sn
+      [yavas] OSMANLI                      32.3 sn (devlet: çekişme 21.2 · cins 4.2 · kalan 6.9) · komşu gövde 21 · talep 23 · parça 50
+      [yavas] danimarka                    24.8 sn (devlet: çekişme 17.0 · cins 0.7 · kalan 7.0) · komşu gövde 7 · talep 13 · parça 5
+      [yavas] isvec                        20.0 sn (devlet: çekişme 11.3 · cins 0.3 · kalan 8.4) · komşu gövde 4 · talep 4 · parça 9
+      [yavas] rusya                        23.8 sn (devlet: çekişme 14.9 · cins 4.3 · kalan 4.7) · komşu gövde 12 · talep 16 · parça 30
+   kesit 2044 (1618-01-01):  136.6 sn · govde 311 · hesap 23 (134.9 sn) · bellekten 284 · kapanis hesap/miras/disk 0/0/2 · hesap disi 1.6 sn
+      [yavas] OSMANLI                      31.6 sn (devlet: çekişme 20.9 · cins 4.5 · kalan 6.2) · komşu gövde 21 · talep 23 · parça 50
+      [yavas] danimarka                    24.5 sn (devlet: çekişme 17.0 · cins 0.7 · kalan 6.8) · komşu gövde 7 · talep 13 · parça 5
+      [yavas] rusya                        22.2 sn (devlet: çekişme 13.6 · cins 4.5 · kalan 4.1) · komşu gövde 12 · talep 15 · parça 30
+   kesit 2045 (1618-12-11):  164.4 sn · govde 311 · hesap 28 (162.8 sn) · bellekten 279 · kapanis hesap/miras/disk 0/0/2 · hesap disi 1.6 sn
+      [yavas] OSMANLI                      31.2 sn (devlet: çekişme 21.4 · cins 4.3 · kalan 5.5) · komşu gövde 21 · talep 23 · parça 50
+      [yavas] danimarka                    25.1 sn (devlet: çekişme 16.9 · cins 0.7 · kalan 7.5) · komşu gövde 7 · talep 13 · parça 5
+      [yavas] ispanya                      23.3 sn (devlet: çekişme 17.6 · cins 1.0 · kalan 4.7) · komşu gövde 35 · talep 40 · parça 41
+      [yavas] rusya                        21.5 sn (devlet: çekişme 14.0 · cins 4.1 · kalan 3.3) · komşu gövde 12 · talep 15 · parça 28
+   kesit 2046 (1619-01-01):  239.4 sn · govde 310 · hesap 67 (235.2 sn) · bellekten 239 · kapanis hesap/miras/disk 0/0/4 · hesap disi 4.3 sn
+      [yavas] ispanya                      23.3 sn (devlet: çekişme 17.7 · cins 1.1 · kalan 4.5) · komşu gövde 35 · talep 40 · parça 41
+   kesit 2047 (1619-02-01):   54.4 sn · govde 309 · hesap 30 (53.5 sn) · bellekten 275 · kapanis hesap/miras/disk 0/0/1 · hesap disi 0.9 sn
+   kesit 2048 (1619-05-30):    6.1 sn · govde 309 · hesap 10 (5.9 sn) · bellekten 295 · kapanis hesap/miras/disk 0/0/2 · hesap disi 0.3 sn

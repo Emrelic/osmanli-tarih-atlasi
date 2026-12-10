@@ -807,6 +807,7 @@ Ceviri.ekle("az","arayuz",{
 "Diplomasi ve uluslararası ilişkiler":["Diplomatiya və beynəlxalq münasibətlər", "8f57e329"],
 "Dizinde \"":["İndeksdə \"", "88e32d76"],
 "Dizini kapatır.":["İndeksi bağlayır.", "00538eb0"],
+"Dolgu (şehirler arası boşlukları tamamla)":["Doldurma (şəhərlər arasındakı boşluqları tamamla)", "d12b4c70"],
 "Dolgu, henüz sahneye çıkmamış şehirlerin yerini geçici olarak örtebilir; boş görünen yer devletsiz değil.":["Dolğu hələ tarix səhnəsinə çıxmamış şəhərlərin yerini müvəqqəti olaraq örtə bilər; boş görünən yer dövlətsiz deyil.", "15d6c319"],
 "Doğal afetler ve hastalıklar":["Təbii fəlakətlər və xəstəliklər", "5defaf78"],
 "Doğrudan idare":["Birbaşa idarə", "f1656a0e"],

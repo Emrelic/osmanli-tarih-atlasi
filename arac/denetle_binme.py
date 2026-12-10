@@ -40,7 +40,16 @@ if ((getattr(sys.stdout, "encoding", None) or "").lower() not in ("utf-8", "utf8
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import denetle_bosluk as B  # noqa: E402
 from shapely.geometry import Polygon  # noqa: E402
-from shapely.ops import unary_union  # noqa: E402
+import shapely  # noqa: E402
+from shapely.ops import unary_union as _uu  # noqa: E402
+
+
+def unary_union(geoms):
+    """INIS-1206: GEOS TopologyException'da parçaları buffer(0) ile onarıp yeniden dener (denetle._saglam_birlesim eşi)."""
+    try:
+        return _uu(geoms)
+    except shapely.errors.GEOSException:
+        return _uu([g.buffer(0) for g in geoms])
 
 KOK = B.KOK
 TAVAN_YOL = os.path.join(KOK, "denetim", "BINME-TAVAN.json")

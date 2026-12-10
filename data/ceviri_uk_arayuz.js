@@ -788,6 +788,7 @@ Ceviri.ekle("uk","arayuz",{
 "Diplomasi ve uluslararası ilişkiler":["Дипломатія та міжнародні відносини", "8f57e329"],
 "Dizinde \"":["У покажчику \"", "88e32d76"],
 "Dizini kapatır.":["Закриває покажчик.", "00538eb0"],
+"Dolgu (şehirler arası boşlukları tamamla)":["Заповнення (заповнити прогалини між містами)", "d12b4c70"],
 "Dolgu, henüz sahneye çıkmamış şehirlerin yerini geçici olarak örtebilir; boş görünen yer devletsiz değil.":["Заповнення може тимчасово перекривати місця міст, які ще не з'явилися на сцені; місце, що здається порожнім, не є бездержавним.", "15d6c319"],
 "Doğal afetler ve hastalıklar":["Стихійні лиха та хвороби", "5defaf78"],
 "Doğrudan idare":["Пряме управління", "f1656a0e"],

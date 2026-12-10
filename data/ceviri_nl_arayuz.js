@@ -807,6 +807,7 @@ Ceviri.ekle("nl","arayuz",{
 "Diplomasi ve uluslararası ilişkiler":["Diplomatie en internationale betrekkingen", "8f57e329"],
 "Dizinde \"":["In de index \"", "88e32d76"],
 "Dizini kapatır.":["Sluit de index.", "00538eb0"],
+"Dolgu (şehirler arası boşlukları tamamla)":["Opvulling (gaten tussen steden opvullen)", "d12b4c70"],
 "Dolgu, henüz sahneye çıkmamış şehirlerin yerini geçici olarak örtebilir; boş görünen yer devletsiz değil.":["Opvulling kan tijdelijk de plaats bedekken van steden die nog niet op het toneel zijn verschenen; een plek die leeg lijkt, is niet staatloos.", "15d6c319"],
 "Doğal afetler ve hastalıklar":["Natuurrampen en ziekten", "5defaf78"],
 "Doğrudan idare":["Direct bestuur", "f1656a0e"],

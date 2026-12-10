@@ -51,6 +51,44 @@ YUTMA = {}
 
 def _yut(yer):
     YUTMA[yer] = YUTMA.get(yer, 0) + 1
+
+
+# DOLGU-HATA-1203 — TEK HATA BÜTÜN DOLGUYU DÜŞÜRMEZ. KUSUR (ölçüldü, Mac koşusu 02.12 13:58): tek aralığın
+# geometrisi (sirbistan 1918, parça 4784) `unary_union`ı patlattı ve BÜTÜN Ⓑ atlandı; ayrı süreçte de bir
+# devletin hesabı patlasa ısıtma işçisi düşer, son geçiş aynı kesidi yeniden hesaplar, yine patlar ve
+# dolgu.js HİÇ yazılmazdı. Artık hata en dar yerde (kapanış · devlet · kesit · bağlam) yakalanır:
+#   · ADIYLA basılır (`🔴 [DOLGU HATA] yer · tarih · kim: hata`) ve `HATA`ya yazılır — sessiz yutma değil;
+#   · o birimin sonucu BOŞ sayılır (o gün o devletin dolgusu yok) ve ÖNBELLEĞE YAZILMAZ (yarım sonuç
+#     sonraki koşuya miras kalmasın; son geçiş onu yeniden dener, aynı hatayı yine sayar);
+#   · dolgu sonunda sayılırsa çıkış kodu 7: dolgu.js yazılır ama EKSİKTİR, iniş yapılmaz.
+# Hata yoksa hiçbir yol değişmez (çıktı bit bit aynı — 400 kesit sınavı).
+HATA = []            # [(yer, tarih, kim, "Tür: ileti")] — ilk 500'ü
+HATA_SAY = {}        # yer → sayı
+
+
+def _hata(yer, kim, e):
+    HATA_SAY[yer] = HATA_SAY.get(yer, 0) + 1
+    _AKTIF["hata"] = _AKTIF.get("hata", 0) + 1
+    tarih = _AKTIF.get("tarih", "?")
+    ileti = "%s: %s" % (type(e).__name__, str(e)[:200])
+    if len(HATA) < 500:
+        HATA.append((yer, tarih, str(kim), ileti))
+    _n = HATA_SAY[yer]
+    if _n <= 50 or _n % 100 == 0:
+        print("      🔴 [DOLGU HATA] %s · %s · %s: %s%s" % (
+            yer, tarih, kim, ileti, "" if _n <= 50 else " (bu yerde %d. hata; arası basılmadı)" % _n),
+            flush=True)
+
+
+def hata_ozeti():
+    """Kabul satırı: yalıtılan hataların sayısı (0 da basılır) ve ilk örnekleri."""
+    if not HATA_SAY:
+        return "  Ⓑ dolgu YALITILAN HATA (kabul: 0): 0"
+    s = "  Ⓑ dolgu YALITILAN HATA (kabul: 0): %d · %s" % (
+        sum(HATA_SAY.values()), ", ".join("%s=%d" % kv for kv in sorted(HATA_SAY.items())))
+    for h in HATA[:20]:
+        s += "\n      %s · %s · %s: %s" % h
+    return s
 from shapely.geometry import (MultiPoint, MultiPolygon, Polygon, box, mapping,
                               shape)
 from shapely.ops import unary_union, voronoi_diagram
@@ -117,13 +155,34 @@ TEMAS = 0.02
 # Üçü de None ise davranış YAMADAN ÖNCEKİ ile aynıdır (Voronoi paylaşım · duvarsız · yalnız kapanış).
 # Bağlam `kesit_dolgu` girişinde yazılır (tek iş parçacıklı); önbellek anahtarına GİRER.
 # ═══════════════════════════════════════════════════════════════════════════
+# DOLGU-YEREL-1127: parça, sadeleştirmeden önce kanonik biçime getirilir (bkz. `_devlet_hesap`).
+# `DOLGU_KANONIK=0` YALNIZ eşitlik sınavı içindir: kanonik adım kapalıyken yeni kod, eski kodla
+# sadeleştirme öncesinde BİT DÜZEYİNDE aynı geometriyi vermelidir (komşuluk daraltmasının kanıtı).
+KANONIK = os.environ.get("DOLGU_KANONIK", "1") != "0"
+# DOLGU-GOVDE-KIRP-1209 (Emre, post-it #207: "iki bölgenin katmanının üstüste binmesi… buna sebep olan kodu
+# düzeltelim, böyle bir durum yaşanmamalı"): dolgu parçası SADE_TOL ile sadeleştirilince kenarı komşu (ya da
+# kendi) A gövdesinin içine ≤ ~1 km taşıyordu; yarı saydam boyada iki katman üst üste koyu şerit verir
+# (ölçüldü, Mac koşusu 0001-01-01: Şam 6,7 · Hama 8,6 · Beyrut 3,1 km² roma-imp gövde × roma-imp bosluk).
+# Sadeleştirmeden SONRA parça yerel A gövdelerinden yeniden kesilir. `DOLGU_GOVDE_KIRP=0` eski davranış.
+GOVDE_KIRP = os.environ.get("DOLGU_GOVDE_KIRP", "1") != "0"
 SURTUNME = os.environ.get("MOTOR_DOLGU_SURTUNME", "1") != "0"
 DELIK_KURALI = os.environ.get("MOTOR_DOLGU_DELIK", "1") != "0"
 _CTX = {"izgara": None, "duvar": None, "engel": None, "kara_hazir": None, "kara": None}
 # Koşu sonunda uret_petek.py basar. `duvar_gecen_*` = duvar uygulandıktan sonra HÂLÂ duvarın içinde
 # kalan dolgu (kabul ölçütü: 0). `surtunme`/`voronoi` = paylaşımın hangi yoldan çıktığı.
 SAYAC = {"duvar_kesilen_km2": 0.0, "duvar_gecen_n": 0, "duvar_gecen_km2": 0.0,
-         "delik_km2": 0.0, "delik_n": 0, "delik_engelli_n": 0, "surtunme": 0, "voronoi": 0}
+         "delik_km2": 0.0, "delik_n": 0, "delik_engelli_n": 0, "surtunme": 0, "voronoi": 0,
+         # DOLGU-PAYLASIM-1130: kesit sonu dolgu × dolgu denetimi (kabul: 0) — iki parçanın ortak alanı
+         # ≥ 1 km² VE 1,5×SADE_TOL içe tamponlandıktan sonra da kalıyorsa (sadeleştirme kırıntısı değil).
+         "cakisma_n": 0, "cakisma_km2": 0.0,
+         # DOLGU-HAYALET-1204: `_paylas_hucre` kırpmasında GEOS'un kıymık yüz parçasından yüzün DIŞINA
+         # ürettiği hayalet parça (onarıldı) — sayı ve km².
+         "hayalet_n": 0, "hayalet_km2": 0.0,
+         # DOLGU-OLCUM-1202: düzeltme ④'ün gerçek veride ilk ölçümü — `_paylas_hucre`ye giren yüz sayısı ve
+         # hücrelerin kaçı ① sahibine (sürtünmeli ızgara), kaçı ② EN YAKIN aday gövdeye gitti. Kesit
+         # raporuyla taşınır ⇒ ısıtma işçisinin hesapladığı ve önbellekten gelen kesit de sayılır.
+         "yuz_n": 0, "hucre_sahip": 0, "hucre_en_yakin": 0}
+_AKTIF = {}   # o an hesaplanan kesidin `rapor`u (`kesit_dolgu` koyar; `_paylas_hucre` sayaçlarını ona yazar)
 
 CINSLER =("bosluk", "koridor", "enklav-bag", "paylasim")
 # Hesap yolu: "devlet" (birim = tek devlet + 1 sıçrama, ÖNBELLEKLİ) ·
@@ -154,7 +213,9 @@ YOL = os.environ.get("MOTOR_BDOLGU_YOL", "devlet")
 #    (1.MURAT'ın M-4789 ölçümü). Sınırsız önbellek o kuyruğa katılırdı.
 _TALEP_ONB = {}
 _TALEP_SIRA = []
-_TALEP_TAVAN = int(os.environ.get("MOTOR_DOLGU_ONBELLEK", "1200"))
+# 29.11.2026: `DOLGU_TALEP_ONB` aynı tavanı `MOTOR_` öneki olmadan ayarlar (nöbetçi `--ortam MOTOR_*`ı
+# tuz korkusuyla reddeder; bu tavan yalnız bellek/hız ayarıdır, sonucu ve Ⓑ tuzunu etkilemez).
+_TALEP_TAVAN = int(os.environ.get("DOLGU_TALEP_ONB") or os.environ.get("MOTOR_DOLGU_ONBELLEK", "1200"))
 _TALEP_SAYAC = {"istek": 0, "isabet": 0}
 # Çözülmüş gövde geometrisi de aynı anahtarla önbelleğe alınır — `_coz`
 # (halka havuzundan poligon kurma) da kesit başına 234 kez koşuyordu.
@@ -196,39 +257,90 @@ _SINA_KAYDIR = os.environ.get("MOTOR_DOLGU_SINA_KAYDIR", "")
 #    eklenince indeksler kayar) `difference` zincirinin kayan nokta sonucu
 #    değişebilirdi ⇒ önbellekten okunan ile yeniden hesaplanan AYRIŞIRDI.
 #    Sıralama bunu yapısal olarak kapatıyor.
-KURAL_SURUM = "dolgu-kural-3"      # 1118: sürtünmeli paylaşım · hat duvarı · devlet-içi delik
-_ONB_TUZ = json.dumps({
-    "surum": KURAL_SURUM,
-    "modul": _hlo.sha256(io.open(os.path.abspath(__file__), "rb").read()).hexdigest(),
-    "kural": {"yaricap_km": YARICAP_KM, "esik_km2": ESIK_KM2,
-              "ufuk_gun": UFUK_GUN, "deniz": DENIZ_KURALI,
-              "deniz_esik_km2": DENIZ_ESIK_KM2, "koridor": KORIDOR_KURALI,
-              "kaba_tol": KABA_TOL, "sade_tol": SADE_TOL, "temas": TEMAS,
-              "paylasim_adim_km": PAYLASIM_ADIM_KM,
-              "paylasim_nokta_tavan": PAYLASIM_NOKTA_TAVAN,
-              "surtunme": SURTUNME, "delik": DELIK_KURALI},
-}, sort_keys=True, ensure_ascii=False)
-_ONB = _mob.Onbellek(
-    os.path.join(os.environ.get("MOTOR_ONBELLEK_DIZIN")
-                 or os.path.join(KOK, "_motor_onbellek"),
-                 "motor_onbellek.sqlite"),
-    _ONB_TUZ, acik=os.environ.get("MOTOR_ONBELLEK_KAPALI") != "1")
+KURAL_SURUM = "dolgu-kural-5"      # 1130 (DOLGU-PAYLASIM-1130): hücre başına tek bölme · duvar ve delik
+#                                    talebi bölmeden önce · duvar sadeleştirmeden sonra yeniden.
+#                                    1118: sürtünmeli paylaşım · hat duvarı · devlet-içi delik
+#                                    1127 (DOLGU-YEREL): komşuluk kutuyla değil gerçek yakınlıkla;
+#                                    engel anahtarda yerel; devlet parçaları kanonik sırada. KURAL
+#                                    değişmedi (aynı dolgu), anahtarın KAPSAMI ve parça SIRASI değişti.
+_KURAL = {"yaricap_km": YARICAP_KM, "esik_km2": ESIK_KM2,
+          "ufuk_gun": UFUK_GUN, "deniz": DENIZ_KURALI,
+          "deniz_esik_km2": DENIZ_ESIK_KM2, "koridor": KORIDOR_KURALI,
+          "kaba_tol": KABA_TOL, "sade_tol": SADE_TOL, "temas": TEMAS,
+          "paylasim_adim_km": PAYLASIM_ADIM_KM,
+          "paylasim_nokta_tavan": PAYLASIM_NOKTA_TAVAN,
+          "surtunme": SURTUNME, "delik": DELIK_KURALI}
+# ── TUZUN KAPSAMI = İŞİN OKUDUĞU KOD (DOLGU-YEREL-1127) ─────────────────────────────────────
+# Eskiden tuz BÜTÜN DOSYANIN özetiydi: dosyaya tek yorum satırı ya da bir ilerleme sayacı eklemek
+# bütün Ⓑ kayıtlarını çöpe atıyordu ⇒ "koşuyu durdur, küçük bir şeyi düzelt, kaldığı yerden sürdür"
+# imkânsızdı. Artık her katmanın tuzu yalnız O KATMANIN OKUDUĞU işlevlerin KAYNAK METNİDİR (dosyadan
+# `ast` ile, evrensel satır sonuyla ⇒ satır sonu biçiminden ve yükleme yolundan bağımsız).
+# ⚠️ Aşağıdaki listelere girmeyen bir işlev hesaba katılırsa (yeni yardımcı yazılırsa) LİSTEYE EKLE;
+#    eklenmezse o işlev değişince eski kayıt bayat kalır. Listede olmayan ad koşuyu başta durdurur.
+_TALEP_ADLAR = ("_km_derece", "_derece", "_km2", "_parcalar", "_temiz", "KaraIndeks",
+                "_deniz_kapanisi", "_talep")
+_DEVLET_ADLAR = ("_yut", "_oz", "_km_derece", "_derece", "_km2", "_parcalar", "_temiz", "KaraIndeks",
+                 "_paylas_surtunme", "_paylas", "_koridor_kirp", "_cins", "_delikler",
+                 "_engel_kuresel_oz", "_engel_yerel_oz", "_ctx_oz", "_yerel_baglam", "_yol_devlet",
+                 "_devlet_hesap", "_delik_talebi", "_kesit_coz", "kesit_dolgu",
+                 "_poli", "_agiz", "_delik_birlesim", "_govde_sade", "_sinir_agac",
+                 "_en_yakin_govde", "_paylas_hucre_tek", "_paylas_hucre",
+                 "_cakisma_denetle")
+_KAYNAK_PARCA = {}
 
-_OZ_ONB = {}
+
+def _kaynak_ozeti(yol, adlar):
+    """`yol`daki Python dosyasının üst düzey `adlar` tanımlarının kaynak metni özeti (sha256)."""
+    parca = _KAYNAK_PARCA.get(yol)
+    if parca is None:
+        import ast as _ast
+        with io.open(yol, "r", encoding="utf-8", newline=None) as f:
+            src = f.read()
+        parca = {}
+        for dugum in _ast.parse(src).body:
+            ad = getattr(dugum, "name", None)
+            if ad:
+                parca[ad] = _ast.get_source_segment(src, dugum)
+        _KAYNAK_PARCA[yol] = parca
+    eksik = [a for a in adlar if a not in parca]
+    if eksik:
+        raise RuntimeError("kaynak özeti: tanım bulunamadı: %r" % eksik)
+    return _hlo.sha256("\n".join(parca[a] for a in adlar).encode("utf-8")).hexdigest()
+
+
+_TALEP_KAYNAK = _kaynak_ozeti(os.path.abspath(__file__), _TALEP_ADLAR)
+_DEVLET_KAYNAK = _kaynak_ozeti(os.path.abspath(__file__), _DEVLET_ADLAR)
+_ONB_TUZ = json.dumps({
+    "surum": KURAL_SURUM, "kaynak": _DEVLET_KAYNAK, "talep_kaynak": _TALEP_KAYNAK,
+    "kural": _KURAL, "kanonik": KANONIK, "govde_kirp": GOVDE_KIRP,
+}, sort_keys=True, ensure_ascii=False)
+_ONB_YOL =os.path.join(os.environ.get("MOTOR_ONBELLEK_DIZIN")
+                        or os.path.join(KOK, "_motor_onbellek"),
+                        "motor_onbellek.sqlite")
+_ONB_ACIK = os.environ.get("MOTOR_ONBELLEK_KAPALI") != "1"
+_ONB = _mob.Onbellek(_ONB_YOL, _ONB_TUZ, acik=_ONB_ACIK)
+# `_ONB_TALEP` (kapanış katmanının KENDİ tuzu) ve `_ONB_MIRAS` aşağıda, `_talep`ten sonra kurulur.
+
+from collections import OrderedDict as _OD0
+_OZ_ONB = _OD0()
+_OZ_TAVAN = int(os.environ.get("DOLGU_OZ_ONB", "50000"))
 
 
 def _oz(g):
-    """Geometrinin içerik özeti (WKB sha256) — `uret_petek._onb_oz` ile aynı
-    desen: nesne sözlükte CANLI tutulur ki `id()` yeniden kullanılıp YANLIŞ
-    özet dönmesin."""
+    """Geometrinin içerik özeti (WKB sha256) — LRU tavanlı (`_OZ_TAVAN`): nesne önbellekteyken
+    CANLI tutulur ki `id()` yeniden kullanılıp yanlış özet dönmesin; tavan aşılınca en eski düşer."""
     k = id(g)
     v = _OZ_ONB.get(k)
-    if v is None or v[0] is not g:
-        ham = (b"BOS" if g is None or g.is_empty
-               else shapely.to_wkb(g, output_dimension=2))
-        v = (g, _hlo.sha256(ham).hexdigest())
-        _OZ_ONB[k] = v
-    return v[1]
+    if v is not None and v[0] is g:
+        _OZ_ONB.move_to_end(k)
+        return v[1]
+    ham = (b"BOS" if g is None or g.is_empty
+           else shapely.to_wkb(g, output_dimension=2))
+    d = _hlo.sha256(ham).hexdigest()
+    _OZ_ONB[k] = (g, d)
+    if len(_OZ_ONB) > _OZ_TAVAN:
+        _OZ_ONB.popitem(last=False)
+    return d
 
 
 def _km_derece(lat):
@@ -412,6 +524,41 @@ def _talep(g, kara_hazir, kara, r_km):
 
 
 # ═══════════════════════════════════════════════════════════════════════════
+# DOLGU-YEREL-1127 — KAPANIŞ KATMANININ KENDİ TUZU ("tuzun kapsamı, işin okuduğu kadar")
+# ═══════════════════════════════════════════════════════════════════════════
+# Kapanış (`dolgu2_talep`) koşunun en pahalı YENİDEN KULLANILABİLİR ürünüdür (Koşu 40: 6.659 kapanış,
+# yalnız 4 sn'yi aşanları 3,9 saat). Eskiden tuzu BÜTÜN DOSYANIN özetiydi: dosyaya tek yorum satırı
+# eklemek bütün kapanışları çöpe atıyordu. Kapanışın okuduğu kod yalnız aşağıdaki işlevlerdir; tuzu da
+# yalnız onların KAYNAK METNİ ve okuduğu dört sabittir. Paylaşım/cins/anahtar kodundaki bir değişiklik
+# artık kapanışlara dokunmaz. (Kaynak metni dosyadan `ast` ile, evrensel satır sonuyla alınır ⇒ satır
+# sonu biçiminden ve modülün nasıl yüklendiğinden bağımsız.) `_TALEP_ADLAR` ve `_TALEP_KAYNAK`
+# dosyanın başında, `_ONB_TUZ` ile birlikte kurulur.
+_TALEP_TUZ = json.dumps({
+    "surum": "talep-1", "kaynak": _TALEP_KAYNAK,
+    "kural": {"deniz": DENIZ_KURALI, "deniz_esik_km2": DENIZ_ESIK_KM2,
+              "kaba_tol": KABA_TOL, "temas": TEMAS},
+}, sort_keys=True, ensure_ascii=False)
+_ONB_TALEP = _mob.Onbellek(_ONB_YOL, _TALEP_TUZ, acik=_ONB_ACIK)
+# MİRAS: eski tuzla (bütün dosyanın özeti) yazılmış kapanışlar, kapanış kodu AYNI kaldıysa geçerlidir.
+# İki ayar birlikte verilirse eski kayıtlar da aranır (bulunan, yeni tuzla yeniden yazılır):
+#   DOLGU_MIRAS_MODUL        = o kayıtları yazan `dolgu.py` dosyasının sha256'sı (eski tuzun "modul"ü)
+#   DOLGU_MIRAS_TALEP_KAYNAK = o dosyanın kapanış işlevlerinin `_TALEP_KAYNAK` özeti
+# İkincisi bugünkü `_TALEP_KAYNAK` ile AYNI değilse miras KAPALI kalır ve söylenir — kapanış kodu
+# değişmişse eski kapanış bayattır.
+_ONB_MIRAS = None
+_mm, _mk = os.environ.get("DOLGU_MIRAS_MODUL", ""), os.environ.get("DOLGU_MIRAS_TALEP_KAYNAK", "")
+if _mm and _ONB_ACIK:
+    if _mk == _TALEP_KAYNAK:
+        _ONB_MIRAS = _mob.Onbellek(_ONB_YOL, json.dumps({
+            "surum": os.environ.get("DOLGU_MIRAS_SURUM", "dolgu-kural-3"), "modul": _mm, "kural": _KURAL,
+        }, sort_keys=True, ensure_ascii=False), acik=True)
+        print("  Ⓑ dolgu: kapanış MİRASI açık (eski modül %s…)" % _mm[:12], flush=True)
+    else:
+        print("  ⚠️ Ⓑ dolgu: kapanış mirası KAPALI — kapanış kodu değişmiş (%s… ≠ %s…)" % (
+            _mk[:12], _TALEP_KAYNAK[:12]), flush=True)
+
+
+# ═══════════════════════════════════════════════════════════════════════════
 # ② PAYLAŞIM — birden çok devletin istediği alan
 # ═══════════════════════════════════════════════════════════════════════════
 def _paylas_surtunme(alan, adaylar, izg):
@@ -566,7 +713,18 @@ def _paylas(alan, adaylar):
 # ═══════════════════════════════════════════════════════════════════════════
 # ③ CİNS — B-2: her parça ne tür bir dolgu?
 # ═══════════════════════════════════════════════════════════════════════════
-def _koridor_kirp(parca, a_tampon):
+def _agiz(parca, a_tampon, dis_sinir=None):
+    """Parça sınırının hiçbir A toprağına değmeyen kısmı. DOLGU-PAYLASIM-1130: `dis_sinir` (talebin dış
+    sınırı, ince tamponlu) verilirse yalnız onun üstündeki kısım ağızdır — talep içindeki paylaşım kesim
+    çizgisi (komşunun payıyla sınır) "açık dünyaya bakan yüz" DEĞİLDİR. Çekişmesiz talepte parçanın
+    sınırı zaten talebin sınırıdır ⇒ sonuç eskisiyle aynı."""
+    agiz = parca.boundary.difference(a_tampon)
+    if dis_sinir is not None and not agiz.is_empty:
+        agiz = agiz.intersection(dis_sinir)
+    return agiz
+
+
+def _koridor_kirp(parca, a_tampon, dis_sinir=None):
     """(c) Koridorun ağıza yakın `ağız uzunluğu` kadar kesimi boş bırakılır.
 
     Ağız = parça sınırının hiçbir A toprağına değmeyen kısmı (`_cins`teki ile
@@ -575,7 +733,7 @@ def _koridor_kirp(parca, a_tampon):
     ⚠️ Yalnız kapanışın zaten ürettiği (ağzı < 2r) girintilere uygulanır;
     ağzı 2r'den geniş derin girintiler bu kodda HENÜZ YOK (rapora yazıldı)."""
     try:
-        agiz = parca.boundary.difference(a_tampon)
+        agiz = _agiz(parca, a_tampon, dis_sinir)
         w = getattr(agiz, "length", 0.0)
         if w <= 0:
             return parca
@@ -584,7 +742,7 @@ def _koridor_kirp(parca, a_tampon):
         return parca
 
 
-def _cins(parca, govde, a_tampon):
+def _cins(parca, govde, a_tampon, dis_sinir=None):
     """`bosluk` · `koridor` · `enklav-bag`. (`paylasim` çağıran tarafta.)
 
     AĞIZ = parçanın sınırının, hiçbir A toprağına DEĞMEYEN bölümü; yani
@@ -596,26 +754,42 @@ def _cins(parca, govde, a_tampon):
                    olan girinti KORİDOR'dur.
     """
     try:
-        agiz = parca.boundary.difference(a_tampon)
+        agiz = _agiz(parca, a_tampon, dis_sinir)
     except Exception:
         agiz = None
     agiz_uz = getattr(agiz, "length", 0.0) if agiz is not None else 0.0
     lat = parca.centroid.y
     if agiz_uz * _km_derece(lat) < 1.0:        # 1 km'den kısa ağız = yok sayılır
         try:
-            once = len(_parcalar(govde))
-            sonra = len(_parcalar(_temiz(unary_union([govde, parca]))))
+            # Yalnız parçaya değen gövde bileşenleri sınanır — tüm kıtayı birleştirmenin
+            # matematiksel eşdeğeri (değmeyen bileşen sayısı değişmez), 100-500x hızlı.
+            _pb = parca.bounds
+            degen = [q for q in _parcalar(govde)
+                     if not (q.bounds[2] < _pb[0] or q.bounds[0] > _pb[2]
+                             or q.bounds[3] < _pb[1] or q.bounds[1] > _pb[3])
+                     and q.intersects(parca)]
+            if len(degen) >= 2:
+                sonra = len(_parcalar(_temiz(unary_union(degen + [parca]))))
+                if sonra < len(degen):
+                    return "enklav-bag"
         except Exception:
-            once = sonra = 0
-        if once and sonra < once:
-            return "enklav-bag"
+            pass
         return "bosluk"
     # Derinlik: parçanın ağızdan en uzak noktası.
+    # DOLGU-CINS-KANONIK-1209 / DOLGU-CINS-DERIN-1210: derinlik = parçanın ağızdan EN UZAK noktası. Eskiden yalnız
+    # halka üstünde 25 örnek noktasına bakılıyordu ve örnekler halkanın BAŞLANGIÇ köşesinden sayılıyordu ⇒ aynı
+    # parça, farklı köşe sırasıyla farklı derinlik veriyordu (ölçüldü 10.12: sibir-hanligi 1568, 11.125 km², ağız
+    # 1,8416°: derinlik 1,7876 → bosluk / 1,8527 → koridor; peru 1867, 7.852 km², ağız 0,9554°: 0,9629 / 0,9272;
+    # Batı Roma 0433/0455 7,4 bin km²). Şimdi: kanonik halkada 25 örnek + halkanın BÜTÜN köşeleri + temsil noktası;
+    # sonuç köşe sırasından bağımsızdır ve eski ölçümün her hâlinden ≥'dir (alttan sınır sıkılaşır).
     try:
-        derin = max(agiz.distance(Polygon(parca.exterior).representative_point()),
-                    max((agiz.distance(parca.exterior.interpolate(
-                        i / 24.0, normalized=True)) for i in range(25)),
-                        default=0.0))
+        import numpy as _np
+        _dh = shapely.normalize(Polygon(parca.exterior)).exterior
+        _nok = [_dh.interpolate(i / 24.0, normalized=True) for i in range(25)]
+        _nok.append(Polygon(parca.exterior).representative_point())
+        _kose = shapely.points(shapely.get_coordinates(_dh))
+        derin = max(float(_np.max(shapely.distance(agiz, _kose))) if len(_kose) else 0.0,
+                    max(agiz.distance(q) for q in _nok))
     except Exception:
         derin = 0.0
     if derin > agiz_uz:
@@ -663,10 +837,158 @@ def _cins(parca, govde, a_tampon):
 #    ⚠️ Bu denklikler yazılı duruyor ki biri kodu değiştirince neyin
 #      bozulduğunu bilsin: ①/② kırılırsa anahtar EKSİK girdi taşır ve
 #      önbellek SESSİZCE bayat sonuç verir.
-def _ctx_oz(kim, adlar):
+def _delikler(g):
+    """`g`nin iç halkaları poligon olarak (`_delik_talebi` ile AYNI kuruluş: `_temiz(Polygon(r))`)."""
+    out = []
+    for p in _parcalar(g):
+        for r in p.interiors:
+            try:
+                h = _temiz(Polygon(r))
+            except Exception:
+                continue
+            if not h.is_empty:
+                out.append(h)
+    return out
+
+
+def _engel_kuresel_oz(en):
+    """Kesitin BÜTÜN engel noktalarının özeti. `_oz` KULLANILMAZ: o, özeti alınan nesneyi sonsuza
+    dek canlı tutar ve engel her kesitte yeni bir nesnedir (4.000+ kesit ⇒ 4.000+ ölü `MultiPoint`).
+    Tek gözlü ezber: aynı kesit içinde yeniden sorulursa hesaplanmaz."""
+    if en is None:
+        return "-"
+    if _ENGEL_KURESEL[0] is not en:
+        _ENGEL_KURESEL[0] = en
+        _ENGEL_KURESEL[1] = _hlo.sha256(
+            b"BOS" if en.is_empty else shapely.to_wkb(en, output_dimension=2)).hexdigest()
+    return _ENGEL_KURESEL[1]
+
+
+def _poli(g):
+    """Yalnız poligon parçaları (kesişimden kalan çizgi/nokta artığı, ≤ `_YUZ_TOL` kıymık
+    poligon/delik halkaları ve sıfır-alanlı kılcal dikenler atılır); boşsa boş Polygon.
+
+    KÖK NEDEN (9 Aralık 2026, GEOS 3.13.1 OverlayNG):
+      ① `ham.difference(B)` ve `G.intersection(c)` alanı ~1e-17…1e-12 derece² olan doğrusal/dejenere
+        kıymık üçgenler bırakıyordu; bunlar bir sonraki `intersection`da karşı tarafın bütün bir
+        poligonunu hayalet olarak üretiyordu (afgan-durrani × kacar 3.143 km², badajoz × sevilla
+        1.633 km², tikal × yaxchilan 94,8 km²).
+      ② `tp.difference(c)` bazen ana poligona bitişik `~1e-15` kalınlığında ama `0,1–0,8°` uzunluğunda
+        sıfır-alanlı kılcal dikenler bırakıyordu (`is_valid=True`); bunlar `_agiz` uzunluğunu ve
+        `simplify` ankrajını bozuyordu (bati-roma, antandroy, kanem-tubu).
+    Çözüm: ≤ `_YUZ_TOL` kıymıklar ayıklanır; `set_precision(p, 1e-10)` yalnızca çevre uzunluğu
+    `> 1e-4°` (~11 m) düşerken alanı korunuyor (`≤ max(1e-8, çevre·1e-9)`) ve poligon bölünmüyorsa
+    uygulanır ⇒ dikensiz poligonların tek bir koordinatına bile dokunulmaz."""
+    if g is None or g.is_empty:
+        return Polygon()
+    g = _temiz(g)
+    if g.is_empty:
+        return Polygon()
+    tol = _YUZ_TOL
+
+    def _tek_temiz(p):
+        if p.area <= tol:
+            return None
+        if p.interiors:
+            icler = [r for r in p.interiors if Polygon(r).area > tol]
+            if len(icler) != len(p.interiors):
+                p = _temiz(Polygon(p.exterior, icler))
+                if p.is_empty or p.area <= tol:
+                    return None
+        return p
+
+    def _diken_at(p):
+        try:
+            q = _temiz(shapely.set_precision(p, 1e-10))
+            if q.is_empty:
+                return p
+            if q.geom_type == "Polygon":
+                q2 = _tek_temiz(q)
+            else:
+                qps = [x for x in (_parcalar(q) if q.geom_type != "GeometryCollection"
+                                   else [y for z in q.geoms for y in _parcalar(z)])
+                       if x.area > tol]
+                q2 = _tek_temiz(qps[0]) if len(qps) == 1 else None
+            if (q2 is not None
+                and (p.length - q2.length) > 1e-4
+                and abs(p.area - q2.area) <= max(1e-8, p.length * 1e-9)):
+                return q2
+        except Exception:
+            pass
+        return p
+
+    if g.geom_type == "Polygon":
+        p = _tek_temiz(g)
+        return Polygon() if p is None else _diken_at(p)
+    ham_ps = ([p for x in getattr(g, "geoms", [g]) for p in _parcalar(x)]
+              if g.geom_type == "GeometryCollection" else _parcalar(g))
+    ps = []
+    for p in ham_ps:
+        p = _tek_temiz(p)
+        if p is not None:
+            ps.append(_diken_at(p))
+    if not ps:
+        return Polygon()
+    return ps[0] if len(ps) == 1 else MultiPolygon(ps)
+
+
+def _delik_birlesim(g):
+    """`g`nin deliklerinin (hazırlanmış) birleşimi ya da None (deliksiz). Gövde özetiyle ezberli."""
+    oz_g = _oz(g)
+    du = _DELIK_ONB.get(oz_g, 0)
+    if du == 0:
+        dl = _delikler(g)
+        du = unary_union(dl) if dl else None
+        if du is not None:
+            shapely.prepare(du)
+        _DELIK_ONB[oz_g] = du
+        while len(_DELIK_ONB) > _DELIK_TAVAN:
+            _DELIK_ONB.popitem(last=False)
+    else:
+        _DELIK_ONB.move_to_end(oz_g)
+    return du
+
+
+def _engel_yerel_oz(g):
+    """DOLGU-YEREL-1127: delik engelinin YALNIZ bu gövdeyi ilgilendiren payının özeti.
+
+    🔴 ÖLÇÜLEN KUSUR (Koşu 40, `denetim/KOSU-SORUSTURMA-1127.md` §2.4-N2): engel (o gün sahnedeki
+       BÜTÜN dünyanın kabile/devletsiz noktaları) her devletin anahtarına BÜTÜN OLARAK giriyordu;
+       dünyanın herhangi bir yerinde tek nokta değişince bütün devletler ıskalıyordu.
+    ⇒ Engeli okuyan TEK yer `_delik_talebi`dir ve yalnız `h.intersects(engel)` sorar (h = g'nin
+       deliği). Sonuç, deliklere DÜŞEN noktaların kümesiyle belirlenir — anahtar da yalnız onu taşır.
+       Deliği olmayan gövde engeli hiç okumaz ("-")."""
+    en = _CTX.get("engel")
+    if en is None or en.is_empty:
+        return "-"
+    try:
+        import numpy as _np
+        du = _delik_birlesim(g)         # gövdenin delik birleşimi BİR KEZ kurulur ve hazırlanır
+        if du is None:
+            return "-"
+        if _ENGEL_NOKTA[0] is not en:   # kesitin engel noktaları BİR KEZ diziye açılır
+            _ENGEL_NOKTA[0] = en
+            _ENGEL_NOKTA[1] = shapely.get_parts(en)
+            _ENGEL_NOKTA[2] = shapely.get_coordinates(en)
+        m = shapely.intersects(du, _ENGEL_NOKTA[1])
+        if not m.any():
+            return "bos"
+        xy = _ENGEL_NOKTA[2][m]
+        xy = xy[_np.lexsort((xy[:, 1], xy[:, 0]))]
+        return _hlo.sha256(_np.ascontiguousarray(xy).tobytes()).hexdigest()
+    except Exception:
+        _yut("engel_yerel:kesisim (küresel özete düştü)")
+        return _engel_kuresel_oz(en)    # ölçemedik ⇒ ESKİ (küresel) özet: güvenli taraf
+
+
+def _ctx_oz(kim, adlar, g=None, adaylar=()):
     """MOTOR-YAMA-5GUN-B-1118: devlet düzeyi önbellek anahtarının KESİT-BAĞLAMI payı. Sonuç; ızgara
     (paylaşımın sahipleri: bu devlet + 1 sıçrama komşunun o günkü yerleşim kümesi), kendi hat
-    duvarı ve delik engelleri (sahnedeki kabile/devletsiz noktalar) ile değişir — üçü de anahtarda."""
+    duvarı ve delik engelleri (sahnedeki kabile/devletsiz noktalar) ile değişir — üçü de anahtarda.
+    `g` verilirse (devlet anahtarı) engel YEREL özetle girer (`_engel_yerel_oz`); verilmezse (kesit
+    anahtarı) küresel özetle — kesit bütün dünyayı kapsar.
+    DOLGU-PAYLASIM-1130: `adaylar` = [(kim_j, gövde_j)] — paylaşımda talebi okunan adaylar. Adayın
+    talebi KENDİ duvarına ve KENDİ deliklerindeki engel noktalarına bağlı ⇒ ikisi de anahtara girer."""
     izg, dv, en = _CTX.get("izgara"), _CTX.get("duvar"), _CTX.get("engel")
     iz = ""
     if izg is not None:
@@ -674,37 +996,186 @@ def _ctx_oz(kim, adlar):
         iz = izg.get("grid_oz", "") + ":" + ",".join(
             "%s=%s" % (d, d_oz.get(d, "-")) for d in sorted(set(adlar) | {kim}))
     du = _oz(dv.get(kim)) if dv and dv.get(kim) is not None else "-"
-    eo = _oz(en) if en is not None else "-"
-    return "ctx|%s|%s|%s" % (iz, du, eo)
+    if g is not None:
+        eo = _engel_yerel_oz(g)
+    else:
+        eo = _engel_kuresel_oz(en)
+    ad = ""
+    if adaylar:
+        ad = "|ad:" + ",".join(
+            "%s=%s/%s" % (kj, _oz(dv[kj]) if dv and dv.get(kj) is not None else "-", _engel_yerel_oz(gj))
+            for kj, gj in adaylar)
+    return "ctx|%s|%s|%s%s" % (iz, du, eo, ad)
+
+
+def _yerel_baglam(kara_oz, r_km):
+    """Gövde özetiyle anahtarlı süreç içi ezberler (bölge · çift yakınlığı · çift kesişimi) ham
+    talebe bağlıdır; ham talep de KARA ve YARIÇAPIN fonksiyonudur. İkisinden biri değişirse (aynı
+    süreçte ikinci bir bant, başka bir kara maskesi) o ezberler BAYATTIR ⇒ boşaltılır. `_TALEP_ONB`
+    de aynı sebeple: anahtarı aralık indeksidir, yarıçapı taşımaz."""
+    bag = (kara_oz, "%.4f" % r_km)
+    if _YEREL_BAGLAM[0] != bag:
+        _YEREL_BAGLAM[0] = bag
+        _BOLGE_ONB.clear()
+        _CIFT_G.clear()
+        _CIFT_T.clear()
+        _TALEP_ONB.clear()
+        del _TALEP_SIRA[:]
+
+
+# ═══════════════════════════════════════════════════════════════════════════
+# DOLGU-YEREL-1127 — süreç içi devlet ezberi (LRU)
+# ═══════════════════════════════════════════════════════════════════════════
+# Devlet sonucu isabet etse bile her kesitte SQLite'tan okunup `pickle.loads` ediliyordu
+# (kesit başına ~350 okuma). Anahtar içerik adresli olduğu için aynı anahtarın sonucu aynıdır;
+# bellekte tutulan son `_DEVLET_TAVAN` sonuç diske hiç gitmeden döner. Yalnız hız; sonucu etkilemez.
+from collections import OrderedDict as _OD      # noqa: E402
+_DEVLET_ONB = _OD()
+# ⚠️ Ayar adları BİLEREK `MOTOR_` ile başlamıyor: `uret_petek.py` işletim listesinde olmayan her
+#    `MOTOR_*` değişkenini önbellek tuzuna katar (:655) ⇒ bu düğmelerden biri verilseydi A'nın
+#    bütün önbelleği ıskalardı. Bunlar yalnız hız/görünürlük düğmesidir, sonucu etkilemez.
+_DEVLET_TAVAN = int(os.environ.get("DOLGU_DEVLET_ONB", "6000"))
+_IZ_SN = float(os.environ.get("DOLGU_IZ_SN", "20") or "20")
+ILERLEME = {"devlet_hesap": 0, "devlet_bellek": 0, "devlet_disk": 0,
+            "kapanis_hesap": 0, "kapanis_miras": 0, "kapanis_disk": 0, "kesit_disk": 0}
+# Gövde başına bir kez kurulan yardımcılar ve ÇİFT bazlı komşuluk ezberi (içerik özetiyle anahtarlı):
+# bir gövdenin ham talebi yalnız o gövdenin fonksiyonudur ⇒ (gövde_i, gövde_j) çiftinin yakınlık ve
+# kesişim cevabı ikisi de değişmedikçe aynıdır. Kesitten kesite çiftlerin çoğu değişmez; gerçek
+# geometri sorgusu yalnız YENİ çift için yapılır.
+_DELIK_ONB = _OD()              # gövde özeti → deliklerin (hazırlanmış) birleşimi | None (LRU, `_DELIK_TAVAN`)
+# BELLEK-TEKIL-1130: eskiden 20.000 hazırlanmış geometriye kadar büyüyüp topluca boşalıyordu (kusur
+# tablosu satır 31'in aday kaynaklarından); bir kesitte ~350 gövde canlı ⇒ LRU 2.400 yeter. Yalnız hız.
+_DELIK_TAVAN = int(os.environ.get("DOLGU_DELIK_ONB", "2400"))
+_ENGEL_NOKTA = [None, None, None]
+_ENGEL_KURESEL = [None, None]
+_YEREL_BAGLAM = [None]
+_BOLGE_ONB = _OD()              # gövde özeti → bölge (ham ∪ delikler), hazırlanmış
+# bir kesitte ~350 gövde canlıdır; `_TALEP_TAVAN` ile aynı mertebe. Ad BİLEREK `DOLGU_` (bkz. `_DEVLET_TAVAN`
+# notu). 29.11.2026: çok işçide (6 × 1200 hazırlanmış bölge + 1200 kapanış) bellek 1,5–2 saatte makineyi
+# dolduruyordu ⇒ tavan ortamdan ayarlanır. Yalnız hız/bellek; sonucu ve tuzu etkilemez.
+_BOLGE_TAVAN = int(os.environ.get("DOLGU_BOLGE_ONB", "1200"))
+_CIFT_G = {}                    # (özet_i, özet_j) → gövde_j bölge_i'ye TEMAS içinde mi
+_CIFT_T = {}                    # (özet_a, özet_b) sıralı → ham_a ∩ ham_b ≠ ∅ mi
+# BELLEK-TEKIL-1130: çift ezberlerinin tavanı ortamdan ayarlanır (iki sözlük × 3 M girdi ≈ 0,5-1 GB/işçi
+# [HESAP: girdi başına ~100-160 B]; kusur tablosu satır 31'in aday kaynağı). Yalnız hız; sonucu etkilemez.
+_CIFT_TAVAN = int(os.environ.get("DOLGU_CIFT_ONB", "400000"))
 
 
 def _yol_devlet(govdeler, ham, rapor, kara_oz, r_km, g_agac, g_liste):
     """Her devletin dolgu parçalarını AYRI AYRI ve önbellekli üretir."""
     n = len(govdeler)
-    ham_var = [i for i in range(n) if not ham[i].is_empty]
+    ham_var = [i for i in range(n)
+               if not ham[i].is_empty
+               or (DELIK_KURALI and _delik_birlesim(govdeler[i][1]) is not None)]
     if not ham_var:
-        return []
-    h_liste = [ham[i] for i in ham_var]
-    h_agac = STRtree(h_liste)
+        return [], []              # (eski kod `[]` döndürüyordu ⇒ çağıranın ikili açılımı ValueError verirdi)
+
+    # 🔴 DOLGU-YEREL-1127 — KOMŞULUK SINIR KUTUSUYLA DEĞİL, GERÇEK YAKINLIKLA.
+    #    ÖLÇÜLEN KUSUR (Koşu 40, `denetim/KOSU-SORUSTURMA-1127.md` §2.4-N1): yüklemsiz
+    #    `STRtree.query` kutu kesişimi verir; dünyaya yayılmış gövdelerin (1760: ispanya 234°×88°,
+    #    ingiltere 206°×77°) kutusuna dünyanın çoğu girer. Sonuç: kesit başına ortalama 2,7 gövde
+    #    değişirken 50,7 devlet yeniden hesaplandı; tek hesabı ingiltere 458 sn, fransa 347 sn.
+    #    Ⓑ 183 saatte yarıya gelebildi.
+    # ⇒ B_i = bölge_i'ye `TEMAS` kadar yakın gövdeler; bölge_i = ham_i ∪ g_i'nin delikleri.
+    #    NİÇİN YETER — `_devlet_hesap`ın gövde okuyan DÖRT yeri de bu kümenin içinde kalır:
+    #      ① engel = t ∩ B · t − B       → yalnız ham_i'ye DEĞEN gövde bir şey katar (t ⊆ ham_i)
+    #      ② `_delik_talebi(g, B)`        → yalnız g_i'nin bir deliğine değen gövde (delik ⊆ bölge_i)
+    #      ③ `yakin(p)` → `_cins` ağzı    → p ⊆ bölge_i; ağız = p.sınırı − tampon(TEMAS) ⇒ p'ye TEMAS'tan
+    #      ④ `_koridor_kirp(p2, yakin)`     uzak gövdenin tamponu p'nin sınırına HİÇ değmez
+    #    Kutuya değip bölgeye TEMAS'tan uzak kalan gövde bu dördünün hiçbirine bir şey katamaz.
+    #    Talep komşuluğu da aynı: `_devlet_hesap` yalnız t_i ∩ ham_j ≠ ∅ olanı kullanır (t_i ⊆ ham_i).
+    # ⚠️ Sorgu düşerse ESKİ davranışa (kutu) dönülür ve sayılır — eksik komşu sessizce yanlış
+    #    dolgu üretir, fazla komşu yalnız yavaşlatır.
+    ozl = [_oz(g) for _k, g in govdeler]
+
+    def _bolge(i):
+        z = _BOLGE_ONB.get(ozl[i])
+        if z is not None:
+            _BOLGE_ONB.move_to_end(ozl[i])
+            return z
+        dl = _delikler(govdeler[i][1])
+        z = ham[i] if not dl else _temiz(unary_union([ham[i]] + dl))
+        shapely.prepare(z)
+        _BOLGE_ONB[ozl[i]] = z
+        while len(_BOLGE_ONB) > _BOLGE_TAVAN:
+            _BOLGE_ONB.popitem(last=False)
+        return z
 
     def komsu_govde(i):
-        """`ham_i`nin kutusuna değen gövdeler (kendisi hariç) — B_i'nin
-        indeksleri. `_yakin`ın sorduğu soruyla BİREBİR aynı soru."""
+        """bölge_i'ye `TEMAS` kadar yakın gövdeler (kendisi hariç) — B_i'nin indeksleri.
+        Aday = kutusu (TEMAS payıyla) değenler; gerçek yakınlık çift ezberinden ya da bir kez ölçülerek."""
         try:
-            ix = [int(q) for q in g_agac.query(ham[i])]
+            z = _bolge(i)
+            x0, y0, x1, y1 = z.bounds
+            out = []
+            for q in g_agac.query(box(x0 - TEMAS, y0 - TEMAS, x1 + TEMAS, y1 + TEMAS)):
+                q = int(q)
+                if q == i:
+                    continue
+                ck = (ozl[i], ozl[q])
+                v = _CIFT_G.get(ck)
+                if v is None:
+                    v = bool(shapely.dwithin(z, g_liste[q], TEMAS))
+                    if len(_CIFT_G) > _CIFT_TAVAN:
+                        _CIFT_G.clear()
+                    _CIFT_G[ck] = v
+                if v:
+                    out.append(q)
+            return sorted(out)
         except Exception:
-            ix = list(range(n))
-        return sorted(q for q in ix if q != i)
+            _yut("yerel:govde_sorgu (kutu komşuluğuna düştü)")
+            try:
+                ix = [int(q) for q in g_agac.query(ham[i])]
+            except Exception:
+                ix = list(range(n))
+            return sorted(q for q in ix if q != i)
+
+    # DOLGU-PAYLASIM-1130: talep komşuluğu BÖLGE ile (ham ∪ delikler) — adayın talebi delik talebini de
+    # içerir; eskiden yalnız `ham` bakılıyordu ve delik talebi komşuya GÖRÜNMÜYORDU (LAB 1800 vakası).
+    # Bağıntı simetrik (j ∈ aday(i) ⇔ i ∈ aday(j)) — iki tarafın aynı aday kümesini görmesinin şartı.
+    b_liste = [_bolge(i) for i in ham_var]
+    b_agac = STRtree(b_liste)
 
     def komsu_talep(i):
-        """`ham_i`nin kutusuna değen ÖTEKİ ham talepler."""
+        """`bölge_i` ile GERÇEKTEN kesişen öteki bölgeler (çift ezberli) — paylaşım adayları."""
         try:
-            ix = [int(q) for q in h_agac.query(ham[i])]
+            out = []
+            zi = _bolge(i)
+            for q in b_agac.query(zi):
+                j = ham_var[int(q)]
+                if j == i:
+                    continue
+                ck = (ozl[i], ozl[j]) if ozl[i] <= ozl[j] else (ozl[j], ozl[i])
+                v = _CIFT_T.get(ck)
+                if v is None:
+                    v = bool(shapely.intersects(zi, _bolge(j)))
+                    if len(_CIFT_T) > _CIFT_TAVAN:
+                        _CIFT_T.clear()
+                    _CIFT_T[ck] = v
+                if v:
+                    out.append(j)
+            return sorted(out)
         except Exception:
-            ix = list(range(len(ham_var)))
-        return sorted(ham_var[int(q)] for q in ix if ham_var[int(q)] != i)
+            _yut("yerel:talep_sorgu (kutu komşuluğuna düştü)")
+            try:
+                ix = [int(q) for q in b_agac.query(_bolge(i))]
+            except Exception:
+                ix = list(range(len(ham_var)))
+            return sorted(ham_var[int(q)] for q in ix if ham_var[int(q)] != i)
+
+    def delik_engel(j):
+        """j'nin deliklerine değen öteki gövdeler — j'nin delik talebinin okuduğu gövdeler (anahtara girer)."""
+        du = _delik_birlesim(govdeler[j][1])
+        if du is None:
+            return []
+        try:
+            return [int(q) for q in g_agac.query(du, predicate="intersects") if int(q) != j]
+        except Exception:
+            _yut("yerel:delik_engel (bütün gövdeler)")
+            return [q for q in range(n) if q != j]
 
     parcalar = []
+    anlar = []                  # kesit kaydı parçaları değil, bu anahtarları saklar (bkz. `_kesit_coz`)
     for i in ham_var:
         kim, g = govdeler[i]
         kb = komsu_govde(i)
@@ -712,15 +1183,33 @@ def _yol_devlet(govdeler, ham, rapor, kara_oz, r_km, g_agac, g_liste):
         # ── ANAHTAR: kendisi + 1 SIÇRAMA komşuluğu (gövde ∪ talep) ──────
         # Kapsam TAM: yukarıdaki ①/② cebirine göre hesaba giren her gövde
         # bu iki kümededir. Dar tutulursa sessizce bayat sonuç doğar.
-        _cevre = sorted(set(kb) | set(kt))
+        # DOLGU-PAYLASIM-1130: + adayların deliklerine değen gövdeler (adayın delik talebi onları okur)
+        _ek = set()
+        for j in kt:
+            _ek.update(delik_engel(j))
+        _cevre = sorted((set(kb) | set(kt) | _ek) - {i})
         an = _ONB.anahtar(
             "dolgu2_devlet", kara_oz, "%.4f" % r_km,
             "%s=%s" % (kim, _oz(g)),
             "|".join("%s=%s" % (govdeler[j][0], _oz(govdeler[j][1]))
                      for j in _cevre),
-            _ctx_oz(kim, [govdeler[j][0] for j in _cevre]))
-        var, deger = _ONB.oku("dolgu2_devlet", an)
+            _ctx_oz(kim, [govdeler[j][0] for j in _cevre], g, [govdeler[j] for j in kt]))
+        anlar.append(an)
+        deger = None if _AKTIF.get("onb_atla") else _DEVLET_ONB.get(an)
+        if _AKTIF.get("onb_atla"):
+            var = False                     # DOLGU-HAYALET-1204: çakışmalı kesit — ezber/önbellek okunmaz
+        elif deger is not None:
+            _DEVLET_ONB.move_to_end(an)
+            ILERLEME["devlet_bellek"] += 1
+            var = True
+        else:
+            var, deger = _ONB.oku("dolgu2_devlet", an)
+            if var:
+                ILERLEME["devlet_disk"] += 1
         if var:
+            _DEVLET_ONB[an] = deger
+            while len(_DEVLET_ONB) > _DEVLET_TAVAN:
+                _DEVLET_ONB.popitem(last=False)
             ps, eng, km2t, kes = deger
             parcalar.extend(ps)
             rapor["engellendi"].extend(eng)
@@ -728,9 +1217,30 @@ def _yol_devlet(govdeler, ham, rapor, kara_oz, r_km, g_agac, g_liste):
             SAYAC["duvar_kesilen_km2"] += kes
             continue
 
-        _t0 = time.time()
-        ps, eng, km2t, kes = _devlet_hesap(i, kim, g, ham, govdeler, kb, kt,
-                                           g_liste, rapor)
+        _t0, _c0, _k0 = time.time(), rapor["sn_cekisme"], rapor["sn_cins"]
+        ILERLEME["devlet_hesap"] += 1
+        try:
+            ps, eng, km2t, kes = _devlet_hesap(i, kim, g, ham, govdeler, kb, kt,
+                                               g_liste, rapor, g_agac)
+        except Exception as e:
+            # DOLGU-HATA-1203: bu devletin bu kesitteki dolgusu YOK sayılır; ezbere/önbelleğe YAZILMAZ
+            # (kesit kaydı da yazılmaz ⇒ son geçiş yeniden dener ve hatayı yine sayar).
+            _hata("devlet", kim, e)
+            continue
+        # YAVAŞ DEVLET SESSİZ KALMAZ (kapanıştaki `[yavas]` satırının eşi): `DOLGU_IZ_SN` saniyeyi aşan
+        # her devlet hesabı adıyla, komşu sayısıyla ve sürenin dökümüyle basılır. Varsayılan 20 sn.
+        if time.time() - _t0 >= _IZ_SN:
+            print("      [yavas] %-28s %.1f sn (devlet: çekişme %.1f · cins %.1f · kalan %.1f) · komşu "
+                  "gövde %d · talep %d · parça %d" % (
+                      kim, time.time() - _t0, rapor["sn_cekisme"] - _c0, rapor["sn_cins"] - _k0,
+                      (time.time() - _t0) - (rapor["sn_cekisme"] - _c0) - (rapor["sn_cins"] - _k0),
+                      len(kb), len(kt), len(ps)), flush=True)
+        # KANONİK SIRA: çıkarılan komşu kümesi daraldığı için GEOS'un parça sırası değişebilir;
+        # çıktı sırası (dolayısıyla havuz indeksleri) komşu kümesine değil İÇERİĞE bağlı olsun.
+        ps.sort(key=lambda d: (d["cins"], d["g"].bounds, shapely.to_wkb(d["g"], output_dimension=2)))
+        _DEVLET_ONB[an] = (ps, eng, km2t, kes)
+        while len(_DEVLET_ONB) > _DEVLET_TAVAN:
+            _DEVLET_ONB.popitem(last=False)
         SAYAC["duvar_kesilen_km2"] += kes
         if os.environ.get("MOTOR_DOLGU_IZ") == "1":
             import psutil
@@ -742,132 +1252,353 @@ def _yol_devlet(govdeler, ham, rapor, kara_oz, r_km, g_agac, g_liste):
         parcalar.extend(ps)
         rapor["engellendi"].extend(eng)
         rapor["talep_km2"] += km2t
-    return parcalar
+    return parcalar, anlar
 
 
-def _devlet_hesap(i, kim, g, ham, govdeler, kb, kt, g_liste, rapor):
-    """TEK devletin parçaları. YALNIZ `kb`/`kt` içindeki gövdeleri okur."""
+def _kesit_coz(deger):
+    """Kesit kaydını (parçalar, rapor) ikilisine açar; açılamazsa None (çağıran yeniden hesaplar).
+
+    Kayıt `("ref-1", [devlet anahtarı…], rapor)` biçimindedir: parçalar `dolgu2_devlet` kayıtlarında
+    ZATEN durur, kesit yalnız onlara işaret eder. Eskiden her kesit bütün parçalarını ikinci kez
+    saklıyordu (ölçüldü, Koşu 40: kayıt başına 0,8–1,2 MB; 4.000+ kesitte ~4 GB mükerrer yazı ve her
+    okumada ~1.600 geometrinin yeniden kurulması). İşaret edilen devlet sonuçları süreç içi ezberde
+    durduğu için art arda kesitler AYNI parça nesnelerini paylaşır.
+    `("butun" yolu eski ikili biçimi yazar; o da aynen döner.)`"""
+    if isinstance(deger, tuple) and len(deger) == 2:
+        return deger
+    if not (isinstance(deger, tuple) and len(deger) == 3 and deger[0] == "ref-1"):
+        return None
+    _et, anlar, rapor = deger
+    parcalar = []
+    for an in anlar:
+        v = _DEVLET_ONB.get(an)
+        if v is not None:
+            _DEVLET_ONB.move_to_end(an)
+        else:
+            var, v = _ONB.oku("dolgu2_devlet", an)
+            if not var:
+                return None
+            _DEVLET_ONB[an] = v
+            while len(_DEVLET_ONB) > _DEVLET_TAVAN:
+                _DEVLET_ONB.popitem(last=False)
+        parcalar.extend(v[0])
+    return parcalar, rapor
+
+
+def _devlet_hesap(i, kim, g, ham, govdeler, kb, kt, g_liste, rapor, g_agac=None):
+    """TEK devletin parçaları. Okuduğu gövdeler: `kb` · `kt` · `kt`nin deliklerine değenler (anahtar üçünü taşır).
+
+    DOLGU-PAYLASIM-1130 — ÇEKİŞMELİ TOPRAK HÜCRE BAŞINA BİR KEZ BÖLÜNÜR.
+    KUSUR (ölçüldü, LAB 30.11: 2.514 nokta n·(n−1)/2 kuralına uydu): toprak devlet ÇİFTİ başına bölünüyordu
+    (`t_i ∩ ham_j` için ayrı `_paylas`); n devletin istediği nokta n(n−1)/2 kez boyanıyordu (candar +
+    candar + osmanli). Duvar paylaşımdan SONRA kesiliyordu (kazanan duvar yüzünden kaybedince hücre boş
+    kalıyordu); delik talebi komşunun gördüğü `ham`da yoktu (iki taraf da boyuyordu).
+    ÇARE:
+      ① Kendi talebim t = (ham − B) ∪ delik talebi − KENDİ DUVARIM (duvar artık bölmeden ÖNCE).
+      ② Her adayın talebi c_j = (ham_j ∪ delik_j) − duvar_j. (t içinde bir nokta ham_j'deyse j'nin
+         gerçek talebindedir: o noktaya değen her gövde B_i'de olduğu için B_j de onu dışlamaz.)
+      ③ t, aday kümesine göre YÜZLERE ayrılır (her yüzde her nokta aynı adaylar tarafından istenir).
+      ④ Adaysız yüz bana (özel); adaylı yüz `_paylas_hucre` ile — kural yalnız hücreye ve aday
+         kümesine bağlı ⇒ yüzü hangi aday hesaplarsa hesaplasın AYNI hücre AYNI devlete gider:
+         boşluk da bindirme de yok. Ben yalnız kendi payımı yazarım.
+      ⑤ Sadeleştirmeden sonra duvar BİR KEZ DAHA çıkarılır (KUSUR: 28.11 koşusunda 491 parça / 15.164 km²
+         duvarı aştı; sadeleştirme 0,01° parçayı hattın öte yakasına taşırıyordu)."""
     t = ham[i]
     eng_liste = []
-    # B_i — ham talebin kutusuna değen gövdelerin birleşimi.
-    B = Polygon()
-    if kb:
-        try:
-            B = _temiz(unary_union([g_liste[j] for j in kb]))
-        except Exception:
-            B = Polygon()
-    if not B.is_empty:
-        # 🔴 ENKLAV KURALI: başka devletin A toprağına denk gelen kısım
-        #    DOLGU OLMAZ; köprü kurulmaz, "incelenecek" diye raporlanır.
-        engel = _temiz(t.intersection(B))
-        if not engel.is_empty and _km2(engel) >= ESIK_KM2:
-            eng_liste.append((kim, round(_km2(engel), 1)))
-        t = _temiz(t.difference(B))
+    # B_i — ham talebin her bileşenine YALNIZ ona değen komşu gövdeler çıkarılır (kıta boyu
+    # tek `unary_union(B)` + tüm kıta `difference` yerine bileşen ölçeğinde, matematiksel eşdeğer).
+    if kb and not t.is_empty:
+        _kb_gs = [g_liste[j] for j in kb]
+        _kb_agac = STRtree(_kb_gs)
+        _t_kalan, _eng_parca = [], []
+        for _hp in _parcalar(t):
+            try:
+                _hx = _kb_agac.query(_hp, predicate="intersects")
+            except Exception:
+                _hx = list(range(len(_kb_gs)))
+            if len(_hx) == 0:
+                _t_kalan.append(_hp)
+                continue
+            try:
+                _bl = _kb_gs[int(_hx[0])] if len(_hx) == 1 else _temiz(unary_union([_kb_gs[int(q)] for q in _hx]))
+                _e = _temiz(_hp.intersection(_bl))
+                if not _e.is_empty:
+                    _eng_parca.append(_e)
+                _d = _temiz(_hp.difference(_bl))
+                if not _d.is_empty:
+                    _t_kalan.append(_d)
+            except Exception:
+                _yut("devlet:B_fark (bileşen aynen kaldı)")
+                _t_kalan.append(_hp)
+        if _eng_parca:
+            _eng_km2 = sum(_km2(e) for e in _eng_parca)
+            if _eng_km2 >= ESIK_KM2:
+                eng_liste.append((kim, round(_eng_km2, 1)))
+        t = _poli(unary_union(_t_kalan)) if _t_kalan else Polygon()
     # MOTOR-YAMA-5GUN-B-1118 (karar 8): devlet içi delik BOYUTTAN BAĞIMSIZ kapanır. Kapanış (`_talep`)
     # yalnız ≤2r (≈403 km) boşluğu kapatır; gövdenin kendi iç halkası (delik) ondan büyükse açık
     # kalırdı. Şart: delikte başka devlet gövdesi (B) ve sahnede kabile/devletsiz yerleşim YOK.
+    def _engel_govde(h, haric):
+        """`h`ye değen öteki gövdelerin birleşimi (`haric` dışında) — delik talebinin engeli."""
+        if g_agac is None:
+            return _temiz(unary_union([g_liste[j] for j in kb])) if (haric == i and kb) else Polygon()
+        ix = [int(q) for q in g_agac.query(h, predicate="intersects") if int(q) != haric]
+        return _temiz(unary_union([g_liste[q] for q in ix])) if ix else Polygon()
+
+    # _ADAY_DELIK kesit başına (hem kendi i hem aday j için ortak ezber)
+    if _ADAY_DELIK.get("agac") is not g_agac:
+        _ADAY_DELIK.clear()
+        _ADAY_DELIK["agac"] = g_agac
     if DELIK_KURALI:
-        _dl = _delik_talebi(g, B)
+        _dl = _ADAY_DELIK.get(i) if g_agac is not None else None
+        if _dl is None:
+            _dl = _delik_talebi(g, lambda h: _engel_govde(h, i), sayac=True)
+            if g_agac is not None:
+                _ADAY_DELIK[i] = _dl
+        elif not _dl.is_empty:
+            SAYAC["delik_n"] += 1
+            SAYAC["delik_km2"] += _km2(_dl)
         if not _dl.is_empty:
             t = _temiz(unary_union([t, _dl])) if not t.is_empty else _dl
+    # ① KENDİ DUVARIM — bölmeden ÖNCE (sonra kesilseydi kazandığım hücre boş kalırdı)
+    _duvar = _CTX.get("duvar") or {}
+    _dv = _duvar.get(kim)
+    _kesilen = 0.0
+    if _dv is not None and not _dv.is_empty and not t.is_empty:
+        try:
+            if t.intersects(_dv):
+                _t2 = _poli(t.difference(_dv))
+                _kesilen = max(0.0, _km2(t) - _km2(_t2))
+                t = _t2
+        except Exception:
+            _yut("duvar:talep (duvarsız devam)")
+    t = _poli(t)
     if t.is_empty:
-        return [], eng_liste, 0.0, 0.0
+        return [], eng_liste, 0.0, _kesilen
     km2t = _km2(t)
 
-    # ── ÇEKİŞME — ①/② denklikleriyle, yalnız ham_j okunarak ────────────
+    # ── ② ADAY TALEPLERİ · ③ YÜZLER ───────────────────────────────────
     _sn = time.time()
-    cekisme, cik = [], []
+    iddia = []
+    # DOLGU-HIZ-1202 — adayın delik talebi kesit başına bir kez hesaplanır (yukarıda başlatıldı).
     for j in kt:
-        hj = ham[j]
-        if hj.is_empty:
-            continue
+        kj, gj = govdeler[j]
+        c = ham[j]
+        if DELIK_KURALI and _delik_birlesim(gj) is not None:
+            dj = _ADAY_DELIK.get(j) if g_agac is not None else None   # ağaçsız çağrıda ezber yok (kesit kimliği yok)
+            if dj is None:
+                try:
+                    dj = _delik_talebi(gj, lambda h, _j=j: _engel_govde(h, _j))
+                except Exception:
+                    _yut("paylasim:aday_delik (deliksiz)")
+                    dj = Polygon()
+                _ADAY_DELIK[j] = dj
+            if not dj.is_empty:
+                c = _temiz(unary_union([c, dj])) if not c.is_empty else dj
+        dvj = _duvar.get(kj)
         try:
-            ort = _temiz(t.intersection(hj))        # = t_i ∩ t_j  (①)
+            if dvj is not None and not dvj.is_empty and not c.is_empty and c.intersects(dvj):
+                c = _poli(c.difference(dvj))
+            else:
+                c = _poli(c)
+            if c.is_empty or not c.intersects(t):
+                continue
         except Exception:
+            _yut("paylasim:aday_talep (aday atlandı)")
             continue
-        if ort.is_empty or _km2(ort) < ESIK_KM2:
-            continue
-        cekisme.append((j, ort))
-        cik.append(hj)                              # t_i − t_j = t_i − ham_j (②)
-    ozel = t
-    if cik:
-        try:
-            ozel = _temiz(ozel.difference(unary_union(cik)))
-        except Exception:
-            for x in cik:
-                ozel = _temiz(ozel.difference(x))
-    rapor["sn_cekisme"] += time.time() - _sn
-
+        iddia.append((j, c))
+    # BİLEŞEN ÖLÇEĞİNDE YÜZ BÖLME (9 Aralık 2026):
+    # ① ESIK_KM2 altındaki (200 km², emniyet paylı 195 km²) `t` bileşenleri ve bölünmüş alt yüzler
+    #    çıktı eşiğinden (satır 1393: `_km2(p) < ESIK_KM2`) ASLA geçemez ⇒ yüz bölme ve `_paylas_hucre`
+    #    bu binlerce küçük kırıntı için HİÇ çağrılmaz (Rusya'da 4.475 → ~90 çağrı, 10x+ hız).
+    # ② Her `t` bileşeni yalnız kendisine değen aday poligon bileşenleriyle bölünür (kırpma YOK).
+    # ③ `_dis_ince`/`_dis_sade` (ağız dış sınırı) tüm kıta `t` için değil YALNIZ bölünen bileşenin
+    #    kendi dış sınırı için kurulur (Rusya'da 2,85 sn + 1,62 sn → <0,05 sn).
+    _esik_on = max(0.0, ESIK_KM2 * 0.85)
+    _t_buyuk = [tp for tp in _parcalar(t) if _km2(tp) >= _esik_on]
+    yuz = []        # [(G, S, ana_tp_veya_None)] — ana_tp yalnız bölünmüş bileşenlerde dolu
+    if not _t_buyuk:
+        pass
+    elif not iddia:
+        yuz = [(tp, (), None) for tp in _t_buyuk]
+    else:
+        _c_parca = []
+        for j, c in iddia:
+            _cps = _parcalar(c)
+            if _cps:
+                _c_parca.append((j, _cps, STRtree(_cps)))
+        for _tp in _t_buyuk:
+            _yerel_id = []
+            for j, _cps, _cag in _c_parca:
+                _ixc = _cag.query(_tp, predicate="intersects")
+                if len(_ixc) == 0:
+                    continue
+                _cl = _cps[int(_ixc[0])] if len(_ixc) == 1 else MultiPolygon([_cps[int(q)] for q in _ixc])
+                _yerel_id.append((j, _cl))
+            if not _yerel_id:
+                yuz.append((_tp, (), None))
+                continue
+            _py = [(_tp, ())]
+            _bolundu = False
+            for j, _cl in _yerel_id:
+                yeni = []
+                for G, S in _py:
+                    try:
+                        if not G.intersects(_cl):
+                            yeni.append((G, S))
+                            continue
+                        ic, dis = _poli(G.intersection(_cl)), _poli(G.difference(_cl))
+                        # GEOS hayalet sigortası (Claude 003 §4A özdeşliği): G = (G∩c) ⊔ (G\c)
+                        # alan korunumu; bozulursa (hayalet taşma/kayıp) grid_size=1e-9 ile onarılır.
+                        _tol_g = 1e-8 + 1e-10 * G.area
+                        if abs(G.area - ic.area - dis.area) > _tol_g:
+                            _ic2 = _poli(shapely.intersection(G, _cl, grid_size=1e-9))
+                            _dis2 = _poli(shapely.difference(G, _cl, grid_size=1e-9))
+                            if abs(G.area - _ic2.area - _dis2.area) < abs(G.area - ic.area - dis.area):
+                                _r0 = _AKTIF.get("rapor")
+                                if _r0 is not None:
+                                    _r0["hayalet_n"] = _r0.get("hayalet_n", 0) + 1
+                                    _r0["hayalet_km2"] = _r0.get("hayalet_km2", 0.0) + abs(_km2(ic) - _km2(_ic2))
+                                ic, dis = _ic2, _dis2
+                            if abs(G.area - ic.area - dis.area) > _tol_g:
+                                # Sessiz kalmaz: onarım tutmadıysa yutulan hata sayılır (kesit önbelleğe yazılmaz).
+                                _yut("paylasim:yuz_hayalet (onarılamadı)")
+                    except Exception:
+                        _yut("paylasim:yuz (aday bu yüzde atlandı)")
+                        yeni.append((G, S))
+                        continue
+                    if not ic.is_empty and ic.area > _YUZ_TOL:
+                        _bolundu = True
+                        if _km2(ic) >= _esik_on:
+                            yeni.append((ic, S + (j,)))
+                    if not dis.is_empty and dis.area > _YUZ_TOL and _km2(dis) >= _esik_on:
+                        yeni.append((dis, S))
+                _py = yeni
+            _ana = _tp if _bolundu else None
+            for G, S in _py:
+                yuz.append((G, S, _ana))
+    # ── ④ BÖLME ──────────────────────────────────────────────────────
     atamalar = []
-    if not ozel.is_empty:
-        atamalar.append((ozel, None))
-    for j, ort in cekisme:
-        kim2, g2 = govdeler[j]
-        # 🔴 KANONİK ÇİFT SIRASI — iki taraf da AYNI bölmeyi üretsin diye.
-        #    `_paylas` adayların sırasına duyarlıdır (örnek noktaların
-        #    sırası Voronoi'ye girer); sıralamazsak i ile j farklı böler,
-        #    ortada ya boşluk ya mükerrer kalır ve kimse fark etmez.
-        cift = sorted([(kim, g), (kim2, g2)], key=lambda kg: kg[0])
-        for k3, par in _paylas(ort, cift):
-            if k3 == kim and not par.is_empty:
-                atamalar.append((par, "paylasim"))
+    for G, S, _ana in yuz:
+        if not S:
+            atamalar.append((G, None, _ana))
+            continue
+        rapor["cekismeli_km2"] += _km2(G)
+        try:
+            pay = _paylas_hucre(G, sorted((i,) + S), govdeler)
+        except Exception:
+            _yut("paylasim:hucre (bu yüz yazılmadı)")
+            continue
+        par = pay.get(i)
+        if par is not None and not par.is_empty:
+            atamalar.append((par, "paylasim", None))
+    rapor["sn_cekisme"] += time.time() - _sn
+    _dis_onb = {}
+
+    def _dis_sinirlar(ana_tp):
+        if ana_tp is None:
+            return None, None
+        _k = id(ana_tp)
+        _v = _dis_onb.get(_k)
+        if _v is None:
+            try:
+                _ts = ana_tp.boundary
+                _v = (_ts.buffer(1e-7), _ts.buffer(1.5 * SADE_TOL))
+            except Exception:
+                _yut("cins:dis_sinir (eski ağız tanımı)")
+                _v = (None, None)
+            _dis_onb[_k] = _v
+        return _v
 
     # ── CİNS ──────────────────────────────────────────────────────────
     _sn = time.time()
-    yerel = [g_liste[j] for j in kb]
-    yerel_agac = STRtree(yerel) if yerel else None
-    yakin_onb = {}
+    # Parça ölçeğinde yerel tampon (9 Aralık 2026): `_agiz(p, a_tampon)` yalnız `p.boundary`nin
+    # TEMAS (0,02°) çevresini okur. Tüm kıtayı (Rusya/SSCB/Kanada) her parça için tamponlamak yerine
+    # yalnız `p`nin kutusu ± 2,5·TEMAS içine düşen A gövde kesimleri kırpılıp tamponlanır — aynı ağız,
+    # 50–200x hızlı.
+    _yerel_parcalar = _parcalar(g) + [pp for j in kb for pp in _parcalar(g_liste[j])]
+    _yerel_agac = STRtree(_yerel_parcalar) if _yerel_parcalar else None
+
+    def yakin_ham(p):
+        """`p`nin kutusu ± 2,5·TEMAS içindeki A gövde kesimlerinin (kendi gövdesi dahil) birleşimi, tamponsuz."""
+        if _yerel_agac is None:
+            return Polygon()
+        px0, py0, px1, py1 = p.bounds
+        pay = 2.5 * TEMAS
+        kutu = box(px0 - pay, py0 - pay, px1 + pay, py1 + pay)
+        try:
+            ix = _yerel_agac.query(kutu, predicate="intersects")
+        except Exception:
+            ix = list(range(len(_yerel_parcalar)))
+        if len(ix) == 0:
+            return Polygon()
+        par = []
+        for q in ix:
+            gp = _yerel_parcalar[int(q)]
+            try:
+                ck = gp.intersection(kutu)
+                if not ck.is_empty:
+                    par.append(ck)
+            except Exception:
+                par.append(gp)
+        if not par:
+            return Polygon()
+        try:
+            return unary_union(par)
+        except Exception:
+            return g.intersection(kutu)
 
     def yakin(p):
-        """`p`nin kutusuna değen komşu gövdeler + kendi gövdesi, tamponlu.
-        `_yakin`ın küresel ağaçla verdiği cevabın AYNISI: `p ⊆ ham_i`
-        olduğu için o cevabın her öğesi zaten `kb`dedir."""
-        ix = ()
-        if yerel_agac is not None:
-            try:
-                ix = tuple(sorted(int(q) for q in yerel_agac.query(p)))
-            except Exception:
-                ix = tuple(range(len(yerel)))
-        v = yakin_onb.get(ix)
-        if v is None:
-            try:
-                v = _temiz(unary_union([yerel[q] for q in ix] + [g]).buffer(TEMAS))
-            except Exception:
-                v = _temiz(g.buffer(TEMAS))
-            yakin_onb[ix] = v
-        return v
+        """`p`nin sınırına TEMAS içinde değebilecek A gövdelerinin yerel tamponu."""
+        u = yakin_ham(p)
+        if u.is_empty:
+            return Polygon()
+        try:
+            return _temiz(u.buffer(TEMAS))
+        except Exception:
+            return _temiz(g.buffer(TEMAS))
 
     ps = []
     # MOTOR-YAMA-5GUN-B-1118 (karar 7): antlaşma hattı (C/D/E/F) DUVARDIR — bu devletin dolgusu hattın
-    # KARŞI yakasına geçmez. Duvar yalnız kendi alanından çıkarılır; karşı taraf kendi hesabında
-    # o toprağı (hattın kendi yakası) alabilir.
-    _dv = (_CTX.get("duvar") or {}).get(kim)
-    _kesilen = 0.0
-    if _dv is not None and not _dv.is_empty:
-        _yeni = []
-        for alan, zorla in atamalar:
-            try:
-                if alan.intersects(_dv):
-                    _a2 = _temiz(alan.difference(_dv))
-                    _kesilen += max(0.0, _km2(alan) - _km2(_a2))
-                    alan = _a2
-            except Exception:
-                _yut("duvar:fark (duvarsız devam)")
-            if not alan.is_empty:
-                _yeni.append((alan, zorla))
-        atamalar = _yeni
-    for alan, zorla in atamalar:
+    # KARŞI yakasına geçmez. DOLGU-PAYLASIM-1130: duvar talepten bölmeden ÖNCE çıkarıldı (①); burada
+    # yalnız sadeleştirmenin geri taşırdığı kısım yeniden kesilir (⑤).
+    for alan, zorla, _ana_tp in atamalar:
+        _dis_ince, _dis_sade = _dis_sinirlar(_ana_tp) if zorla is None else (None, None)
         for p in _parcalar(alan):
             if _km2(p) < ESIK_KM2:
                 continue
-            p2 = _temiz(p.simplify(SADE_TOL, preserve_topology=True))
+            # DOLGU-YEREL-1127: sadeleştirme halkanın BAŞLANGIÇ KÖŞESİNE duyarlıdır (Douglas-Peucker
+            # oradan demirler) ve o köşe, çıkarılan komşu kümesinin bileşimine göre değişir — aynı
+            # geometri, farklı köşe sırası, ~1 km'lik farklı kırıntı (ölçüldü: 0800 kesiti, silla).
+            # Önce KANONİK biçime getirilir ki sonuç yalnız geometriye bağlı olsun.
+            p2 = _temiz((shapely.normalize(p) if KANONIK else p).simplify(
+                SADE_TOL, preserve_topology=True))
             if p2.is_empty:
                 continue
-            c = zorla or _cins(p, g, yakin(p))
+            if _dv is not None and not _dv.is_empty:            # ⑤ sadeleştirme taşırdıysa
+                try:
+                    if p2.intersects(_dv):
+                        p2 = _poli(p2.difference(_dv))
+                except Exception:
+                    _yut("duvar:sade_sonrasi (kesilmedi)")
+                if p2.is_empty or _km2(p2) < ESIK_KM2:
+                    continue
+            if GOVDE_KIRP:                                      # ⑥ sadeleştirme A gövdesine taşırdıysa
+                try:
+                    _ga = yakin_ham(p)
+                    if not _ga.is_empty and p2.intersects(_ga):
+                        p2 = _poli(p2.difference(_ga))
+                except Exception:
+                    _yut("govde:sade_sonrasi (kesilmedi)")
+                if p2.is_empty or _km2(p2) < ESIK_KM2:
+                    continue
+            # DOLGU-PAYLASIM-1130: talep paylaşım yüzlerine bölündüyse ağız yalnız talebin DIŞ sınırında
+            # aranır (bkz. `_agiz`); çekişmesizse None ⇒ eski davranış.
+            c = zorla or _cins(p, g, yakin(p), _dis_ince)
             if c == "koridor" and KORIDOR_KURALI:
                 # (c) girinti en çok ağız genişliği kadar derin KALABİLİR:
                 # ağıza o kadar yakın kesim boş bırakılır, derindeki doldurulur.
-                p2 = _koridor_kirp(p2, yakin(p))
+                p2 = _koridor_kirp(p2, yakin(p), _dis_sade)
                 if p2.is_empty or _km2(p2) < ESIK_KM2:
                     continue
             rapor["yazilan_km2"] += _km2(p2)
@@ -876,11 +1607,16 @@ def _devlet_hesap(i, kim, g, ham, govdeler, kb, kt, g_liste, rapor):
     return ps, eng_liste, km2t, _kesilen
 
 
-def _delik_talebi(g, B):
+def _delik_talebi(g, engel_govde, sayac=False):
     """`g`nin iç halkaları (delikleri) — boyutu SORULMAZ. Atlanan delik: içinde başka devlet gövdesi
-    (`B`, alanı ≥ ESIK_KM2) ya da sahnede kabile/devletsiz yerleşim (`_CTX["engel"]`) olan. Kara
-    maskesi uygulanır (göl/deniz deliği dolmaz); `g`nin kendisi çıkarılır."""
-    adaylar = []
+    (`engel_govde(h)` = deliğe değen öteki gövdelerin birleşimi, kesişim alanı ≥ ESIK_KM2) ya da
+    sahnede kabile/devletsiz yerleşim (`_CTX["engel"]`) olan. Kara maskesi uygulanır (göl/deniz
+    deliği dolmaz); `g`nin kendisi çıkarılır.
+    DOLGU-PAYLASIM-1130: engel artık deliğin KENDİSİNE değen gövdelerden kurulur (eskiden devletin
+    bütün komşu birleşimi B; aynı kesişim alanı) ⇒ aday devletin delik talebi de aynı işlevle,
+    aynı girdiyle hesaplanır. ESIK altı gövde deliği engellemez ama talepten ÇIKARILIR (dolgu A'yı
+    örtmez). `sayac`: yalnız devletin KENDİ hesabı sayar (aday hesabı aynı deliği ikinci kez saymasın)."""
+    adaylar, cik = [], []
     engel = _CTX.get("engel")
     for p in _parcalar(g):
         for r in p.interiors:
@@ -891,16 +1627,24 @@ def _delik_talebi(g, B):
                 continue
             if h.is_empty:
                 continue
-            if not B.is_empty:
+            try:
+                Bh = engel_govde(h)
+            except Exception:
+                _yut("delik:engel_govde (delik atlandı)")
+                continue
+            if not Bh.is_empty:
                 try:
-                    if h.intersects(B) and _km2(_temiz(h.intersection(B))) >= ESIK_KM2:
-                        SAYAC["delik_engelli_n"] += 1
+                    if h.intersects(Bh) and _km2(_temiz(h.intersection(Bh))) >= ESIK_KM2:
+                        if sayac:
+                            SAYAC["delik_engelli_n"] += 1
                         continue
                 except Exception:
                     _yut("delik:B_kesisim (delik atlandı)")
                     continue
+                cik.append(Bh)
             if engel is not None and not engel.is_empty and h.intersects(engel):
-                SAYAC["delik_engelli_n"] += 1
+                if sayac:
+                    SAYAC["delik_engelli_n"] += 1
                 continue
             adaylar.append(h)
     if not adaylar:
@@ -908,6 +1652,8 @@ def _delik_talebi(g, B):
     try:
         d = _temiz(unary_union(adaylar))
         d = _temiz(d.difference(g))
+        if cik:
+            d = _temiz(d.difference(unary_union(cik)))
         if d.is_empty:
             return Polygon()
         kh, kr = _CTX.get("kara_hazir"), _CTX.get("kara")
@@ -920,9 +1666,277 @@ def _delik_talebi(g, B):
         return Polygon()
     if d.is_empty:
         return Polygon()
-    SAYAC["delik_n"] += 1
-    SAYAC["delik_km2"] += _km2(d)
+    if sayac:
+        SAYAC["delik_n"] += 1
+        SAYAC["delik_km2"] += _km2(d)
     return d
+
+
+# ═══════════════════════════════════════════════════════════════════════════
+# DOLGU-PAYLASIM-1130 — HÜCRE BAŞINA TEK BÖLME
+# ═══════════════════════════════════════════════════════════════════════════
+_YUZ_TOL = 1e-10            # derece² (~1 m²): bundan küçük yüz kayan nokta artığıdır, bölünmez
+_KIRP_PAY = 0.01            # derece: aday talebi t kutusunun bu kadar dışından kırpılır (DOLGU-HIZ-1202)
+_CAKISMALI_YENIDEN = os.environ.get("DOLGU_CAKISMALI_YENIDEN") == "1"   # DOLGU-HAYALET-1204 (kesit_dolgu)
+_KIRP_ACIK = os.environ.get("DOLGU_ADAY_KIRP") == "1"   # varsayılan KAPALI: çıktıyı değiştirdi (02.12 HAVVA)
+_ADAY_DELIK = {}            # kesit başına aday delik talebi ezberi {"agac": g_agac, j: parça} (DOLGU-HIZ-1202)
+_RIO_ENV = []               # süreç başına TEK rasterio ortamı (DOLGU-HIZ-1202: defenv 23.094 kez kuruluyordu)
+
+
+def _rio_ortam():
+    """rasterio `ensure_env` her geometry_mask/shapes çağrısında yeni ortam kurar (HAVVA cProfile +58 sn
+    payının içinde). Açık bir ortam varsa kurmaz ⇒ süreçte bir kez, `ensure_env`in kurduğu varsayılanlarla aç."""
+    if not _RIO_ENV:
+        import rasterio
+        e = rasterio.Env.from_defaults()
+        e.__enter__()
+        _RIO_ENV.append(e)
+_IZGARASIZ = (-180.0, -90.0, 0.05)      # sürtünme ızgarası yoksa aynı kurallı küresel ızgara
+_UZAK_PAY = 12.0            # derece: en yakın gövde ölçümünde gövde pencere + bu payla kırpılır (bkz. aşağısı)
+_SADE_ONB = _OD()
+_SINIR_AGAC_ONB = _OD()
+
+
+def _govde_sade(g):
+    """En yakın gövde ölçümü için sadeleştirilmiş gövde (SADE_TOL) — yalnız gövdeye bağlı, ezberli."""
+    k = _oz(g)
+    v = _SADE_ONB.get(k)
+    if v is not None:
+        _SADE_ONB.move_to_end(k)
+        return v
+    v = _poli(g.simplify(SADE_TOL, preserve_topology=True))
+    _SADE_ONB[k] = v
+    while len(_SADE_ONB) > _BOLGE_TAVAN:
+        _SADE_ONB.popitem(last=False)
+    return v
+
+
+def _sinir_agac(g):
+    """Gövdenin sadeleştirilmiş sınır parçalarının STRtree'si (gövde başına BİR KEZ kurulur, LRU).
+    Eskiden `_en_yakin_govde` her yüz çağrısında (3,3 M kez) gövdeyi kırpıp tüm LineString ve
+    STRtree'yi sıfırdan kuruyordu."""
+    k = _oz(g)
+    v = _SINIR_AGAC_ONB.get(k)
+    if v is not None:
+        _SINIR_AGAC_ONB.move_to_end(k)
+        return v
+    import numpy as np
+    gk = _govde_sade(g)
+    if gk.is_empty:
+        v = (gk, None)
+    else:
+        segs = []
+        for ring in shapely.get_rings(shapely.get_parts(gk)):
+            c = shapely.get_coordinates(ring)
+            if len(c) >= 2:
+                segs.append(shapely.linestrings(np.stack([c[:-1], c[1:]], axis=1)))
+        ag = STRtree(np.concatenate(segs)) if segs else None
+        shapely.prepare(gk)
+        v = (gk, ag)
+    _SINIR_AGAC_ONB[k] = v
+    while len(_SINIR_AGAC_ONB) > _BOLGE_TAVAN:
+        _SINIR_AGAC_ONB.popitem(last=False)
+    return v
+
+
+def _en_yakin_govde(px, py, adaylar, govdeler, kutu):
+    """Her (px, py) noktası için EN YAKIN aday gövdenin indeksi (içindeyse uzaklık 0; eşitlikte
+    küçük indeks). Gövde başına önbellekli sınır STRtree'si kullanır — her yüzde yeniden kırpma ve
+    ağaç kurulumu YOK; >12° deliklerde bile tam uzaklık verir."""
+    import numpy as np
+    out = np.full(len(px), -1, dtype=np.int64)
+    haz = []
+    for ix in adaylar:
+        gk, ag = _sinir_agac(govdeler[ix][1])
+        haz.append((ix, gk, ag))
+        if not gk.is_empty:
+            m = (out < 0) & shapely.contains_xy(gk, px, py)
+            out[m] = ix
+    kalan = np.nonzero(out < 0)[0]
+    if len(kalan) == 0:
+        return out
+    pts = shapely.points(px[kalan], py[kalan])
+    en_uz = np.full(len(kalan), np.inf, dtype=np.float64)
+    en_ix = np.full(len(kalan), -1, dtype=np.int64)
+    for ix, _gk, ag in haz:                     # adaylar zaten artan indeks sırasındadır
+        if ag is None:
+            continue
+        (qi, _si), dist = ag.query_nearest(pts, return_distance=True, all_matches=False)
+        # Artan `ix` sırası + kesin `<` ⇒ eşit uzaklıkta küçük indeks korunur.
+        daha = dist < en_uz[qi]
+        if daha.any():
+            q2 = qi[daha]
+            en_uz[q2] = dist[daha]
+            en_ix[q2] = ix
+    out[kalan] = en_ix
+    return out
+
+
+def _paylas_hucre_tek(alan, adaylar, govdeler):
+    """Tek bir (yerel) yüzü küresel ızgarada `adaylar` arasında böler."""
+    import numpy as np
+    import rasterio.features as rfe
+    from rasterio.transform import Affine
+    _rio_ortam()
+    izg = _CTX.get("izgara")
+    if izg is not None:
+        sahip, x0, y0, ad, kimj = izg["sahip"], izg["x0"], izg["y0"], izg["adim"], izg["kim"]
+        SAYAC["surtunme"] += 1
+    else:
+        sahip, kimj = None, {}
+        x0, y0, ad = _IZGARASIZ
+        SAYAC["voronoi"] += 1
+    bx0, by0, bx1, by1 = alan.bounds
+    i0 = int(math.floor((bx0 - x0) / ad))
+    i1 = max(i0 + 1, int(math.ceil((bx1 - x0) / ad)))
+    b0 = int(math.floor((by0 - y0) / ad))
+    b1 = max(b0 + 1, int(math.ceil((by1 - y0) / ad)))
+    nxw, nyw = i1 - i0, b1 - b0
+    dok = rfe.geometry_mask([alan], out_shape=(nyw, nxw), all_touched=True, invert=True,
+                            transform=Affine(ad, 0.0, x0 + i0 * ad, 0.0, -ad, y0 + b1 * ad))
+    if not dok.any():
+        return {}
+    lab = np.full((nyw, nxw), -1, dtype=np.int32)
+    kim_ix = {}
+    for ix in adaylar:
+        kim_ix.setdefault(govdeler[ix][0], []).append(ix)
+    if sahip is not None:
+        ny, nx = sahip.shape
+        ra, rb, ca, cb = max(0, b0), min(ny, b1), max(0, i0), min(nx, i1)
+        if ra < rb and ca < cb:
+            win = np.full((nyw, nxw), -1, dtype=np.int32)
+            win[(ra - b0):(rb - b0), (ca - i0):(cb - i0)] = sahip[ra:rb, ca:cb]
+            win = np.flipud(win)                          # ızgara satır 0 GÜNEY → pencere satır 0 KUZEY
+            u = np.unique(win)
+            lut = np.array([(kim_ix[kimj.get(int(j))][0]
+                             if j >= 0 and len(kim_ix.get(kimj.get(int(j)), ())) == 1 else -1)
+                            for j in u], dtype=np.int32)
+            lab = lut[np.searchsorted(u, win)]
+    bil = dok & (lab < 0)
+    _r = _AKTIF.get("rapor")
+    if _r is not None:
+        _ey = int(bil.sum())
+        _r["yuz_n"] = _r.get("yuz_n", 0) + 1
+        _r["hucre_en_yakin"] = _r.get("hucre_en_yakin", 0) + _ey
+        _r["hucre_sahip"] = _r.get("hucre_sahip", 0) + int(dok.sum()) - _ey
+    if bil.any():
+        rr, cc = np.nonzero(bil)
+        px = x0 + (i0 + cc + 0.5) * ad
+        py = y0 + (b1 - rr - 0.5) * ad
+        lab[rr, cc] = _en_yakin_govde(px, py, adaylar, govdeler,
+                                      (x0 + i0 * ad, y0 + b0 * ad, x0 + i1 * ad, y0 + b1 * ad))
+    lab[~dok] = -1
+    kova = {}
+    for gj, v in rfe.shapes(lab, mask=dok, connectivity=4,
+                            transform=Affine(1.0, 0.0, float(i0), 0.0, -1.0, float(b1))):
+        if int(v) >= 0:
+            kova.setdefault(int(v), []).append(shape(gj))
+    out = {}
+    _u_map = {}
+    for v, hs in kova.items():
+        u = shapely.transform(unary_union(hs),
+                              lambda c: np.column_stack((x0 + c[:, 0] * ad, y0 + c[:, 1] * ad)))
+        _u_map[v] = u
+        par = _poli(u.intersection(alan))
+        if not par.is_empty:
+            out[v] = par
+    # Genel GEOS hayalet sigortası (Claude 003 §4A bölümleme özdeşliği): tüm aday paylarının
+    # alan toplamı `alan.area`ya eşit olmalıdır; saparsa `grid_size=1e-9` ile yeniden kesilir.
+    _top_alan = sum(p.area for p in out.values())
+    if _u_map and abs(_top_alan - alan.area) > 1e-8 + 1e-10 * alan.area:
+        out2 = {}
+        try:
+            for v, u in _u_map.items():
+                p2 = _poli(shapely.intersection(u, alan, grid_size=1e-9))
+                if not p2.is_empty:
+                    out2[v] = p2
+            if abs(sum(p.area for p in out2.values()) - alan.area) < abs(_top_alan - alan.area):
+                if _r is not None:
+                    _r["hayalet_n"] = _r.get("hayalet_n", 0) + 1
+                    _r["hayalet_km2"] = _r.get("hayalet_km2", 0.0) + abs(
+                        sum(_km2(p) for p in out.values()) - sum(_km2(p) for p in out2.values()))
+                out = out2
+        except Exception:
+            _yut("paylasim:hayalet_onarim (onarılmadı)")
+    return out
+
+
+def _paylas_hucre(alan, adaylar, govdeler):
+    """Çekişmeli bir YÜZÜ `adaylar` arasında hücre başına BİR KEZ böler. Döner {indeks: parça}.
+    Dağınık MultiPolygon yüzler bileşen bileşen bölünür ki kıta boyu boş numpy dizileri ayrılmasın."""
+    if alan.geom_type == "MultiPolygon" and len(alan.geoms) > 1:
+        bx0, by0, bx1, by1 = alan.bounds
+        kutu_alan = (bx1 - bx0) * (by1 - by0)
+        parca_kutu = sum((p.bounds[2] - p.bounds[0]) * (p.bounds[3] - p.bounds[1]) for p in alan.geoms)
+        if kutu_alan > 4.0 and kutu_alan > 4.0 * max(1e-9, parca_kutu):
+            birles = {}
+            for p in alan.geoms:
+                if p.area <= _YUZ_TOL:
+                    continue
+                for v, g in _paylas_hucre_tek(p, adaylar, govdeler).items():
+                    birles.setdefault(v, []).append(g)
+            return {v: (gs[0] if len(gs) == 1 else _poli(unary_union(gs))) for v, gs in birles.items()}
+    return _paylas_hucre_tek(alan, adaylar, govdeler)
+
+
+def _cakisma_denetle(parcalar, govdeler=None):
+    """Kesit sonu dolgu × dolgu VE (verilirse) dolgu × A-gövde denetimi.
+    İki parçanın (ya da dolgu ile herhangi bir A gövdesinin) ortak alanı ≥ 1 km² VE
+    1,5×SADE_TOL içe tamponlandıktan sonra da kalıyorsa ÇAKIŞMA sayılır (sadeleştirme kırıntısı
+    ayıklanır) ve adıyla basılır. Döner (sayı, km²). SINIR: içe tamponda kaybolan uzun ince
+    bindirme (≲ 3×SADE_TOL en) sayılmaz."""
+    gs = [p["g"] for p in parcalar]
+    n, km = 0, 0.0
+    if len(gs) >= 2:
+        try:
+            a_ix, b_ix = STRtree(gs).query(gs, predicate="intersects")
+        except Exception:
+            _yut("cakisma:sorgu (denetlenemedi)")
+            a_ix, b_ix = (), ()
+        for a, b in zip(a_ix, b_ix):
+            a, b = int(a), int(b)
+            if a >= b:
+                continue
+            try:
+                x = _poli(gs[a].intersection(gs[b]))
+                if x.is_empty:
+                    continue
+                k = _km2(x)
+                if k < 1.0 or x.buffer(-1.5 * SADE_TOL).is_empty:
+                    continue
+            except Exception:
+                _yut("cakisma:kesisim (çift sayılamadı)")
+                continue
+            n += 1
+            km += k
+            print("      [DOLGU ÇAKIŞMA] %s %s × %s %s %.1f km²" % (
+                parcalar[a]["kim"], parcalar[a]["cins"], parcalar[b]["kim"], parcalar[b]["cins"], k), flush=True)
+    # Dolgu × A-gövde değişmezi (9 Aralık 2026): dolgu hiçbir A gövdesini örtemez
+    # (afgan-durrani vakasında 1.653 km² hayalet doğrudan kendi A gövdesinin üstüne binmişti).
+    if govdeler and gs:
+        ags = [g for _k, g in govdeler]
+        try:
+            p_ix, g_ix = STRtree(ags).query(gs, predicate="intersects")
+        except Exception:
+            _yut("cakisma:a_sorgu (denetlenemedi)")
+            p_ix, g_ix = (), ()
+        for pi, gi in zip(p_ix, g_ix):
+            pi, gi = int(pi), int(gi)
+            try:
+                x = _poli(gs[pi].intersection(ags[gi]))
+                if x.is_empty:
+                    continue
+                k = _km2(x)
+                if k < 1.0 or x.buffer(-1.5 * SADE_TOL).is_empty:
+                    continue
+            except Exception:
+                _yut("cakisma:a_kesisim (çift sayılamadı)")
+                continue
+            n += 1
+            km += k
+            print("      [DOLGU×A ÇAKIŞMA] %s %s × A:%s %.1f km²" % (
+                parcalar[pi]["kim"], parcalar[pi]["cins"], govdeler[gi][0], k), flush=True)
+    return n, km
 
 
 def kesit_dolgu(govdeler, kara=None, kara_hazir=None, r_km=None, izgara=None, duvar=None, engel=None):
@@ -954,6 +1968,8 @@ def kesit_dolgu(govdeler, kara=None, kara_hazir=None, r_km=None, izgara=None, du
     rapor = {"engellendi": [], "talep_km2": 0.0, "yazilan_km2": 0.0,
              "cekismeli_km2": 0.0,
              "sn_kapanis": 0.0, "sn_cekisme": 0.0, "sn_cins": 0.0}
+    _AKTIF["rapor"] = rapor
+    _hata0 = _AKTIF.get("hata", 0)          # DOLGU-HATA-1203: bu kesitte hata olduysa kesit kaydı yazılmaz
     if not govdeler:
         return [], rapor
 
@@ -970,10 +1986,23 @@ def kesit_dolgu(govdeler, kara=None, kara_hazir=None, r_km=None, izgara=None, du
         "|".join("%s=%s" % (k, _oz(g)) for k, g in govdeler),
         _ctx_oz("", sorted({k for k, _g in govdeler})),
         "|".join("%s=%s" % (k, _oz(v)) for k, v in sorted((duvar or {}).items())))
+    _yerel_baglam(_kara_oz, r_km)
     _var, _deger = _ONB.oku("dolgu2_kesit", _kesit_an)
+    _AKTIF["onb_atla"] = False
     if _var:
-        _p, _r = _deger
-        return _p, _r
+        _c = _kesit_coz(_deger)
+        if _c is not None:
+            # DOLGU-HAYALET-1204: önbellekteki kesit ÇAKIŞMALIYSA (kabul dışı sonuç) ve
+            # DOLGU_CAKISMALI_YENIDEN=1 ise kesit — devlet ezberi ve devlet önbelleği OKUNMADAN — yeniden
+            # hesaplanır ve kayıtların üstüne yazılır. Çakışmasız kesitlere dokunmaz (bit bit aynı kalır).
+            if _CAKISMALI_YENIDEN and (_c[1] or {}).get("cakisma_n", 0) > 0:
+                ILERLEME["kesit_yeniden"] = ILERLEME.get("kesit_yeniden", 0) + 1
+                print("      [DOLGU YENİDEN] %s: önbellekteki kesit çakışmalı (%d çift) → yeniden hesap" % (
+                    _AKTIF.get("tarih", "?"), _c[1]["cakisma_n"]), flush=True)
+                _AKTIF["onb_atla"] = True
+            else:
+                ILERLEME["kesit_disk"] += 1
+                return _c
 
     # 🔴 `a_hep` (bütün dünyanın o günkü sahipli toprağı) ARTIK TEK PARÇA
     #    OLARAK KULLANILMIYOR — ve sebebi ölçüldü, tahmin edilmedi:
@@ -1033,19 +2062,34 @@ def kesit_dolgu(govdeler, kara=None, kara_hazir=None, r_km=None, izgara=None, du
             # gövdesi değişirse yalnız onun kapanışı ıskalar; ötekiler
             # bütün koşular boyunca isabet eder. Emre'nin lego ilkesinin
             # süreyi taşıyan yarısı budur.
-            _tan = _ONB.anahtar("dolgu2_talep", _kara_oz, "%.4f" % r_km, _oz(g))
-            _v, _t = _ONB.oku("dolgu2_talep", _tan)
+            _tan = _ONB_TALEP.anahtar("dolgu2_talep", _kara_oz, "%.4f" % r_km, _oz(g))
+            _v, _t = _ONB_TALEP.oku("dolgu2_talep", _tan)
             if _v:
                 t = _t
+                ILERLEME["kapanis_disk"] += 1
             else:
-                _tb = time.time()
-                t = _talep(g, kara_hazir, kara, r_km)
-                _gec = time.time() - _tb
-                rapor["sn_kapanis"] += _gec
-                if _gec > 4.0:
-                    print("      [yavas] %-28s %.1f sn (kapanis)" % (kim, _gec),
-                          flush=True)
-                _ONB.yaz("dolgu2_talep", _tan, t)
+                _mv = False
+                if _ONB_MIRAS is not None:
+                    _mv, _mt = _ONB_MIRAS.oku("dolgu2_talep", _ONB_MIRAS.anahtar(
+                        "dolgu2_talep", _kara_oz, "%.4f" % r_km, _oz(g)))
+                if _mv:
+                    t = _mt
+                    ILERLEME["kapanis_miras"] += 1
+                else:
+                    _tb = time.time()
+                    try:
+                        t = _talep(g, kara_hazir, kara, r_km)
+                    except Exception as e:           # DOLGU-HATA-1203: bu devletin bu gün kapanışı yok
+                        _hata("kapanis", kim, e)
+                        ham.append(Polygon())
+                        continue                     # önbelleğe YAZILMAZ
+                    _gec = time.time() - _tb
+                    rapor["sn_kapanis"] += _gec
+                    ILERLEME["kapanis_hesap"] += 1
+                    if _gec > 4.0:
+                        print("      [yavas] %-28s %.1f sn (kapanis)" % (kim, _gec),
+                              flush=True)
+                _ONB_TALEP.yaz("dolgu2_talep", _tan, t)
             if _an is not None:
                 _TALEP_ONB[_an] = t
                 _TALEP_SIRA.append(_an)
@@ -1057,8 +2101,8 @@ def kesit_dolgu(govdeler, kara=None, kara_hazir=None, r_km=None, izgara=None, du
     # "devlet" (varsayılan): birim TEK DEVLET + 1 SIÇRAMA komşuluğu.
     # "butun": eski tek parça hesap — BİT BİT AYNILIK SINAVININ karşı tarafı.
     if YOL == "devlet":
-        parcalar = _yol_devlet(govdeler, ham, rapor, _kara_oz, r_km,
-                               _g_agac, _g_liste)
+        parcalar, _anlar = _yol_devlet(govdeler, ham, rapor, _kara_oz, r_km,
+                                       _g_agac, _g_liste)
         # MOTOR-YAMA-5GUN-B-1118 KABUL SAYACI: duvar uygulandıktan sonra hâlâ duvarın içinde kalan
         # dolgu. Sıfır olmalı; sıfır değilse parça ADIYLA basılır (sessiz geçmez). Bu sayaç `rapor`da
         # taşınır ⇒ önbellekten gelen kesitte de sayılır.
@@ -1078,7 +2122,10 @@ def kesit_dolgu(govdeler, kara=None, kara_hazir=None, r_km=None, izgara=None, du
                     rapor["duvar_gecen_km2"] += ic
                     print("      [DUVAR AŞILDI] %s %s %.1f km²" % (pc["kim"], pc["cins"], ic),
                           flush=True)
-        _ONB.yaz("dolgu2_kesit", _kesit_an, (parcalar, rapor))
+        # DOLGU-PAYLASIM-1130 KABUL SAYACI: dolgu × dolgu ve dolgu × A-gövde çakışması (0 olmalı).
+        rapor["cakisma_n"], rapor["cakisma_km2"] = _cakisma_denetle(parcalar, govdeler)
+        if _AKTIF.get("hata", 0) == _hata0:
+            _ONB.yaz("dolgu2_kesit", _kesit_an, ("ref-1", _anlar, rapor))
         return parcalar, rapor
 
     for _ix, (kim, g) in enumerate(govdeler):
@@ -1176,7 +2223,8 @@ def kesit_dolgu(govdeler, kara=None, kara_hazir=None, r_km=None, izgara=None, du
     # Kesit sonucu koşular arası önbelleğe. Değer pickle'dır ⇒ shapely
     # geometrisi WKB olarak birebir geri döner (`motor_onbellek` sözleşmesi:
     # "okunan sonuç hesaplananla BİT BİT aynı").
-    _ONB.yaz("dolgu2_kesit", _kesit_an, (parcalar, rapor))
+    if _AKTIF.get("hata", 0) == _hata0:
+        _ONB.yaz("dolgu2_kesit", _kesit_an, (parcalar, rapor))
     return parcalar, rapor
 
 
@@ -1206,7 +2254,7 @@ class Havuz(object):
     def ekle(self, p):
         ks = []
         for halka in _halka_koord(p):
-            k = json.dumps(halka, separators=(",", ":"))
+            k = _hlo.blake2b(json.dumps(halka, separators=(",", ":")).encode("ascii"), digest_size=16).digest()
             j = self.halka_ix.get(k)
             if j is None:
                 j = len(self.halka)
@@ -1289,30 +2337,108 @@ def kosudan(araliklar, kara, cikti, ilerleme=None, kesit_sinir=0, ufuk_gun=None,
     Döner: (kayit_sayisi, dosya_boyutu, cins_sayac, sure)
     """
     t0 = time.time()
-    _ug = UFUK_GUN if ufuk_gun is None else float(ufuk_gun)
-    _r_km = (YARICAP_KM if ufuk_gun is None else _ug * KM_GUN / 2.0)
-    kara_hazir = KaraIndeks(kara) if kara is not None else None
     tarihler = sorted({a[0] for a in araliklar}, key=_gk)
     if kesit_sinir:
         tarihler = tarihler[:kesit_sinir]
+    if os.environ.get("DOLGU_AYRI_SUREC") == "1":
+        # ── AYRI SÜREÇ (DOLGU-YEREL-1127; tasarım: oturumlar/TASARIM-B-DOLGU-AYRI-SUREC-1125.md) ──
+        # Koşu 40'ta Ⓑ, motorun 16 GB'lık belleği içinde 183 saat koştu ve A'nın çıktıları
+        # (`donemler.js`, `petek_govde.js`) Ⓑ'den SONRA yazıldığı için hiç yazılamadı. Burada Ⓑ'nin
+        # okuduğu her şey (gövdeler · kara · kesit bağlamı) diske bir ANLIK GÖRÜNTÜ olarak yazılır ve
+        # işlev hemen döner: motor A çıktılarını yazıp biter, belleğini iade eder. Dolgu sonra küçük,
+        # durdurulup sürdürülebilir bir süreçte hesaplanır: `py arac/dolgu.py --anlik <dizin>`.
+        # Hata olursa İSTİSNA yükselir (süreç içi hesaba DÖNÜLMEZ): çağıran yakalar, A yazılır.
+        dizin = os.environ.get("DOLGU_ANLIK_DIZIN") or os.path.join(
+            os.path.dirname(os.path.dirname(os.path.abspath(cikti))), "_dolgu_anlik")
+        boy = anlik_yaz(dizin, araliklar, kara, cikti, tarihler, ufuk_gun,
+                        izgara_fn, duvar_fn, engel_fn)
+        print("  Ⓑ dolgu: AYRI SÜREÇ — anlık görüntü yazıldı: %s (%.0f MB, %d aralık, %d kesit, "
+              "%.0f sn). `%s` BU SÜREÇTE YAZILMADI; hesap: py arac/dolgu.py --anlik \"%s\"" % (
+                  dizin, boy / 2.0 ** 20, len(araliklar), len(tarihler), time.time() - t0,
+                  os.path.basename(cikti), dizin), flush=True)
+        return 0, 0, {c: 0 for c in CINSLER}, time.time() - t0
+
+    def _baglam(n, a):
+        return (izgara_fn(a) if izgara_fn else None, duvar_fn(a) if duvar_fn else None,
+                engel_fn(a) if engel_fn else None)
+    return _kesit_dongusu(araliklar, kara, cikti, tarihler, ufuk_gun, _baglam, ilerleme, t0)
+
+
+def _kesit_dongusu(araliklar, kara, cikti, tarihler, ufuk_gun, baglam_fn, ilerleme=None, t0=None):
+    """Kesit kesit dolgu + `cikti` yazımı. `baglam_fn(n, a)` → (izgara, duvar, engel).
+    Hem süreç içi yol (`kosudan`) hem ayrı süreç (`anlik_kos`) BU döngüyü koşturur."""
+    t0 = time.time() if t0 is None else t0
+    _ug = UFUK_GUN if ufuk_gun is None else float(ufuk_gun)
+    _r_km = (YARICAP_KM if ufuk_gun is None else _ug * KM_GUN / 2.0)
+    kara_hazir = KaraIndeks(kara) if kara is not None else None
     havuz, kayitlar = Havuz(), []
     cins_sayac = {c: 0 for c in CINSLER}
     acik = {}
+    _ar_gun = [(_gk(f), _gk(t)) for f, t, _k, _g in araliklar]
+    # Parça → havuz indeksleri ezberi. Art arda kesitlerde parçaların ~%99'u AYNI nesnedir (devlet
+    # sonucu süreç içi ezberden gelir); eskiden her kesitte her parçanın bütün köşeleri yeniden
+    # yuvarlanıp JSON metnine çevriliyordu (4.000+ kesit × ~1.600 parça).
+    _pix = {}
+    # DOLGU-YEREL-1127 — SAYAÇSIZ AŞAMA OLMAZ. Koşu 40'ta Ⓑ 183 saat koştu ve kaçıncı kesitte olduğu,
+    # ne kadar kaldığı HİÇBİR YERDE yazmıyordu; "takıldı mı, yavaş mı" 6 gün ölçülemedi. Artık en geç
+    # `DOLGU_ILERLEME_SN` (300) saniyede bir satır basılır: kesit n/N, tarih, geçen süre, son
+    # dilimin hızıyla tahminî kalan, hesabın nereden geldiği (hesap / bellek / disk) ve bellek.
+    _il_sn = float(os.environ.get("DOLGU_ILERLEME_SN", "300") or "300")
+    _il_son, _il_n, _il_h = time.time(), 0, 0
+    try:
+        import psutil as _ps
+        _surec = _ps.Process()
+    except Exception:
+        _surec = None
+    print("  Ⓑ dolgu: %d kesit (%s … %s) · yarıçap %.1f km" % (
+        len(tarihler), tarihler[0] if tarihler else "-", tarihler[-1] if tarihler else "-", _r_km),
+        flush=True)
     for n, a in enumerate(tarihler, 1):
+        if time.time() - _il_son >= _il_sn:
+            _simdi = time.time()
+            _hiz = (_simdi - _il_son) / max(1, n - 1 - _il_n)          # sn/kesit, son dilim
+            try:
+                _bel = " · bellek %.1f GB" % (_surec.memory_info().rss / 2.0 ** 30) if _surec else ""
+            except Exception:
+                _bel = ""
+            print("    Ⓑ kesit %d/%d (%s) · geçen %.1f sa · son dilim %.1f sn/kesit · tahminî kalan "
+                  "%.1f sa · devlet: hesap %d (son dilimde %d) / bellekten %d / diskten %d · "
+                  "kapanış: hesap %d / miras %d / diskten %d · hazır kesit %d · kayıt %d%s" % (
+                      n - 1, len(tarihler), a, (_simdi - t0) / 3600.0, _hiz,
+                      _hiz * (len(tarihler) - n + 1) / 3600.0, ILERLEME["devlet_hesap"],
+                      ILERLEME["devlet_hesap"] - _il_h, ILERLEME["devlet_bellek"],
+                      ILERLEME["devlet_disk"], ILERLEME["kapanis_hesap"],
+                      ILERLEME["kapanis_miras"], ILERLEME["kapanis_disk"],
+                      ILERLEME["kesit_disk"], len(kayitlar), _bel), flush=True)
+            _il_son, _il_n, _il_h = _simdi, n - 1, ILERLEME["devlet_hesap"]
         # Önbellek anahtarı = aralık indeksi (bkz. `_TALEP_ONB` başlığı).
-        govdeler = [(kim, g, _ai) for _ai, (f, t, kim, g)
-                    in enumerate(araliklar) if _gk(f) <= _gk(a) < _gk(t)]
-        parcalar, _rapor = kesit_dolgu(
-            govdeler, kara, kara_hazir, r_km=_r_km,
-            izgara=izgara_fn(a) if izgara_fn else None,
-            duvar=duvar_fn(a) if duvar_fn else None,
-            engel=engel_fn(a) if engel_fn else None)
+        _ag = _gk(a)
+        govdeler = [(araliklar[_ai][2], araliklar[_ai][3], _ai)
+                    for _ai, (_gf, _gt) in enumerate(_ar_gun) if _gf <= _ag < _gt]
+        _izg, _dv, _en = baglam_fn(n, a)
+        _AKTIF["tarih"] = a
+        try:
+            parcalar, _rapor = kesit_dolgu(
+                govdeler, kara, kara_hazir, r_km=_r_km, izgara=_izg, duvar=_dv, engel=_en)
+        except Exception as e:              # DOLGU-HATA-1203: bu günün dolgusu YOK; döngü sürer
+            _hata("kesit", "%d gövde" % len(govdeler), e)
+            parcalar, _rapor = [], {}
         SAYAC["duvar_gecen_n"] += _rapor.get("duvar_gecen_n", 0)
         SAYAC["duvar_gecen_km2"] += _rapor.get("duvar_gecen_km2", 0.0)
+        SAYAC["cakisma_n"] += _rapor.get("cakisma_n", 0)
+        SAYAC["cakisma_km2"] += _rapor.get("cakisma_km2", 0.0)
+        for _k in ("yuz_n", "hucre_sahip", "hucre_en_yakin", "hayalet_n", "hayalet_km2"):
+            SAYAC[_k] += _rapor.get(_k, 0)
         bitis = tarihler[n] if n < len(tarihler) else "9999-12-31"
-        yeni = [{"f": a, "t": bitis, "k": pc["kim"], "c": pc["cins"],
-                 "p": [havuz.ekle(x) for x in _parcalar(pc["g"])]}
-                for pc in parcalar]
+        yeni = []
+        for pc in parcalar:
+            _v = _pix.get(id(pc))
+            if _v is None or _v[0] is not pc:
+                if len(_pix) > 300000:
+                    _pix.clear()
+                _v = (pc, [havuz.ekle(x) for x in _parcalar(pc["g"])])
+                _pix[id(pc)] = _v
+            yeni.append({"f": a, "t": bitis, "k": pc["kim"], "c": pc["cins"], "p": _v[1]})
         _birlestir(kayitlar, acik, yeni, a, bitis, cins_sayac)
         if ilerleme is not None:
             ilerleme(n, len(tarihler), a, len(parcalar))
@@ -1321,6 +2447,446 @@ def kosudan(araliklar, kara, cikti, ilerleme=None, kesit_sinir=0, ufuk_gun=None,
                       "esik_km2": ESIK_KM2,
                       "kesit": len(tarihler)})
     return len(kayitlar), boy, cins_sayac, time.time() - t0
+
+
+# ═══════════════════════════════════════════════════════════════════════════
+# ⑥b ANLIK GÖRÜNTÜ — Ⓑ'nin motordan AYRI süreçte koşması (DOLGU-YEREL-1127)
+# ═══════════════════════════════════════════════════════════════════════════
+# İlke (`KOSU-ANAYASASI.md`): "hiçbir çıktı sonraki aşamanın rehinesi olmaz" · "bitirdiğini bırak".
+# Görüntü, `kesit_dolgu`nun okuduğu HER ŞEYİ taşır; ayrı süreç motorun hiçbir değişkenine erişmez:
+#   govde.pkl   başlık (sürüm · kural · kara · tarihler · çıktı yolu) + aralıklar (f, t, kim, gövde)
+#   izgara.npy  sürtünmeli paylaşım ızgarası (bütün kesitlerde AYNI dizi)
+#   kesit.pkl   kesit sırasıyla: yerleşim→devlet haritası (ilk kesit tam, sonrakiler FARK) ·
+#               o günün duvarı (aynı duvar bir kez yazılır) · o günün engel noktaları
+#   meta.pkl    ızgara sabitleri · TAMAM işareti (yarım görüntü hesaplanmaz)
+# Geometriler pickle ile (WKB) gider ⇒ köşe köşe aynı; önbellek anahtarları da aynı çıkar ve iki yol
+# AYNI kayıtları paylaşır. Eşitlik sınavı: `denetim/KOSU-SORUSTURMA-1127/anlik_esitlik.py`.
+ANLIK_SURUM = "dolgu-anlik-1"
+_YOK = object()
+
+
+def anlik_yaz(dizin, araliklar, kara, cikti, tarihler, ufuk_gun, izgara_fn, duvar_fn, engel_fn):
+    """Ⓑ'nin bütün girdisini `dizin`e yazar. Döner: toplam bayt. Hata ⇒ istisna (TAMAM yazılmaz)."""
+    import pickle
+    import numpy as np
+    os.makedirs(dizin, exist_ok=True)
+    tamam = os.path.join(dizin, "TAMAM")
+    if os.path.exists(tamam):
+        os.remove(tamam)
+    with open(os.path.join(dizin, "govde.pkl"), "wb") as f:
+        pickle.dump({"surum": ANLIK_SURUM, "n": len(araliklar), "cikti": os.path.abspath(cikti),
+                     "ufuk_gun": ufuk_gun, "tarihler": list(tarihler), "kural": _KURAL,
+                     "kara": kara}, f, protocol=4)
+        for ar in araliklar:
+            pickle.dump(tuple(ar), f, protocol=4)
+    # DOLGU-BELLEK-1203 — TEPE DÜŞÜRME. Gövdeler diske yazıldı; bu süreçte (motor) bir daha okunmazlar:
+    # `kosudan` ayrı süreç yolunda bu işlevden sonra yalnız `len(araliklar)` basar, motor `_b_ar`a hiç
+    # dönmez. Listenin GEOMETRİLERİ burada bırakılır (aralık başına (f, t, kim) kalır) ⇒ ızgara/duvar/
+    # engel bağlamı kurulurken ve motorun kalan aşamalarında ~1 GB [ölçüm: rapor] daha az bellek.
+    # Yazılan dosya AYNIDIR (bırakma yazımdan SONRA). `DOLGU_ANLIK_BIRAK=0` eski davranış.
+    if isinstance(araliklar, list) and os.environ.get("DOLGU_ANLIK_BIRAK", "1") != "0":
+        for _i in range(len(araliklar)):
+            araliklar[_i] = tuple(araliklar[_i][:3]) + (None,)
+        import gc
+        gc.collect()
+    sabit, sabit_sahip, onceki = None, None, None
+    duvar_ix, duvar_tut = {}, []                    # `duvar_tut` nesneleri canlı tutar ⇒ id() kararlı
+    _il = time.time()
+    with open(os.path.join(dizin, "kesit.pkl"), "wb") as f:
+        for n, a in enumerate(tarihler, 1):
+            _AKTIF["tarih"] = a
+            izg = izgara_fn(a) if izgara_fn else None
+            # DOLGU-HATA-1203: duvar ve engel motorun geometri işlemleridir (`_dg_duvar` unary_union kurar);
+            # biri tek günde patlarsa BÜTÜN görüntü düşmesin: o gün duvarsız/engelsiz yazılır, ADIYLA
+            # sayılır ve `meta.pkl`e geçer ⇒ dolgu süreci çıkış 7 verir (iniş yapılmaz).
+            try:
+                dv = duvar_fn(a) if duvar_fn else None
+            except Exception as e:
+                _hata("anlik:duvar (o gün duvarsız)", "kesit %d" % n, e)
+                dv = None
+            try:
+                en = engel_fn(a) if engel_fn else None
+            except Exception as e:
+                _hata("anlik:engel (o gün engelsiz)", "kesit %d" % n, e)
+                en = None
+            ip = None
+            if izg is not None:
+                s = (izg["x0"], izg["y0"], izg["adim"], izg.get("grid_oz", ""))
+                if sabit is None:
+                    sabit, sabit_sahip = s, izg["sahip"]
+                    np.save(os.path.join(dizin, "izgara.npy"), sabit_sahip)
+                elif s != sabit or izg["sahip"] is not sabit_sahip:
+                    raise RuntimeError("ızgara kesitten kesite değişiyor (%s) — görüntü bunu taşımaz" % a)
+                kim = izg["kim"]
+                if onceki is None:
+                    ip = ("tam", dict(kim), izg.get("devlet_oz"))
+                else:
+                    ip = ("fark", {j: d for j, d in kim.items() if onceki.get(j, _YOK) != d},
+                          [j for j in onceki if j not in kim], izg.get("devlet_oz"))
+                onceki = kim
+            elif sabit is not None:
+                raise RuntimeError("ızgara %s kesitinde yok, öncekilerde vardı" % a)
+            di = None
+            if dv is not None:
+                di = duvar_ix.get(id(dv))
+                if di is None:
+                    di = len(duvar_tut)
+                    duvar_ix[id(dv)] = di
+                    duvar_tut.append(dv)
+                    pickle.dump(("D", di, dv), f, protocol=4)
+            pickle.dump(("K", a, ip, di, en), f, protocol=4)
+            if time.time() - _il >= 300.0:
+                _il = time.time()
+                print("    Ⓑ anlık görüntü: kesit bağlamı %d/%d (%s)" % (n, len(tarihler), a), flush=True)
+    with open(os.path.join(dizin, "meta.pkl"), "wb") as f:
+        # "hata": motor sürecinde yalıtılan hatalar (`_coz` + bağlam) — dolgu süreci sayar, çıkış 7.
+        pickle.dump({"sabit": sabit, "kesit": len(tarihler), "duvar": len(duvar_tut),
+                     "hata": list(HATA), "hata_say": dict(HATA_SAY)}, f, protocol=4)
+    with io.open(tamam, "w", encoding="utf-8") as f:
+        f.write("%s\n%d aralık · %d kesit\n" % (ANLIK_SURUM, len(araliklar), len(tarihler)))
+    return sum(os.path.getsize(os.path.join(dizin, x)) for x in os.listdir(dizin))
+
+
+def _anlik_ac(dizin, kesit_sinir=0):
+    """Anlık görüntüyü açar ve doğrular. Döner: (başlık, aralıklar, meta, ızgara sahip dizisi, tarihler)."""
+    import pickle
+    import numpy as np
+    if not os.path.exists(os.path.join(dizin, "TAMAM")):
+        raise SystemExit("anlık görüntü TAMAMLANMAMIŞ (TAMAM yok): %s" % dizin)
+    with open(os.path.join(dizin, "govde.pkl"), "rb") as f:
+        bas = pickle.load(f)
+        if bas.get("surum") != ANLIK_SURUM:
+            raise SystemExit("anlık görüntü sürümü %r, beklenen %r" % (bas.get("surum"), ANLIK_SURUM))
+        if bas["kural"] != _KURAL:
+            _f = sorted(k for k in set(bas["kural"]) | set(_KURAL) if bas["kural"].get(k) != _KURAL.get(k))
+            raise SystemExit("ORTAM FARKLI — görüntüyü yazan süreçle bu sürecin dolgu ayarları aynı değil: "
+                             + ", ".join("%s görüntü=%r burada=%r" % (k, bas["kural"].get(k), _KURAL.get(k))
+                                         for k in _f))
+        araliklar = [pickle.load(f) for _ in range(bas["n"])]
+    with open(os.path.join(dizin, "meta.pkl"), "rb") as f:
+        meta = pickle.load(f)
+    sahip = np.load(os.path.join(dizin, "izgara.npy"), mmap_mode="r") if meta["sabit"] is not None else None
+    tarihler = bas["tarihler"][:kesit_sinir] if kesit_sinir else bas["tarihler"]
+    return bas, araliklar, meta, sahip, tarihler
+
+
+def _anlik_baglam(dizin, meta, sahip):
+    """`kesit.pkl` akışını okuyan bağlam işlevi. Döner: (dosya, `_baglam(n, a)` → (ızgara, duvar, engel)).
+
+    Akış FARK zinciridir (yerleşim→devlet haritası ilk kesitte tam, sonra fark; duvar ilk geçtiği yerde):
+    `_baglam` kesitleri SIRAYLA, atlamadan ister. Bir kesidi hesaplamadan geçmek isteyen (ısıtma işçisi)
+    yine çağırır, dönen bağlamı kullanmaz."""
+    import pickle
+    kf = open(os.path.join(dizin, "kesit.pkl"), "rb")
+    durum = {"kim": None, "duvar": {}}
+
+    def _baglam(n, a):
+        while True:
+            r = pickle.load(kf)
+            if r[0] != "D":
+                break
+            durum["duvar"][r[1]] = r[2]
+        _et, a2, ip, di, en = r
+        if a2 != a:
+            raise RuntimeError("kesit sırası uyuşmuyor: görüntü %s, döngü %s" % (a2, a))
+        izg = None
+        if ip is not None:
+            if ip[0] == "tam":
+                durum["kim"] = dict(ip[1])
+            else:
+                durum["kim"].update(ip[1])
+                for j in ip[2]:
+                    durum["kim"].pop(j, None)
+            x0, y0, ad, goz = meta["sabit"]
+            izg = {"sahip": sahip, "x0": x0, "y0": y0, "adim": ad, "kim": durum["kim"],
+                   "grid_oz": goz, "devlet_oz": ip[-1]}
+        return izg, (durum["duvar"][di] if di is not None else None), en
+    return kf, _baglam
+
+
+def anlik_kos(dizin, cikti=None, kesit_sinir=0):
+    """Anlık görüntüden dolguyu hesaplar ve `cikti`yi (verilmezse görüntüdeki yolu) yazar."""
+    t0 = time.time()
+    bas, araliklar, meta, sahip, tarihler = _anlik_ac(dizin, kesit_sinir)
+    cikti = cikti or bas["cikti"]
+    print("  Ⓑ dolgu (ayrı süreç): %d aralık · %d kesit · görüntü %s (%.0f sn'de okundu) → %s" % (
+        len(araliklar), len(tarihler), dizin, time.time() - t0, cikti), flush=True)
+    # DOLGU-HATA-1203: görüntüyü yazan motor sürecinde yalıtılan hatalar bu sürecin sayacına katılır.
+    for yer, k in (meta.get("hata_say") or {}).items():
+        HATA_SAY["motor:" + yer] = HATA_SAY.get("motor:" + yer, 0) + k
+    for h in meta.get("hata") or []:
+        if len(HATA) < 500:
+            HATA.append(("motor:" + h[0],) + tuple(h[1:]))
+    if meta.get("hata_say"):
+        print("      🔴 [DOLGU HATA] görüntüyü yazan motor sürecinde %d yalıtılan hata (ayrıntı: özet satırı)" %
+              sum(meta["hata_say"].values()), flush=True)
+    kf, _baglam = _anlik_baglam(dizin, meta, sahip)
+    try:
+        sonuc = _kesit_dongusu(araliklar, bas["kara"], cikti, tarihler, bas["ufuk_gun"], _baglam, None, t0)
+    finally:
+        kf.close()
+    _n, _boy, _cins, _sn = sonuc
+    print("  Ⓑ dolgu → %s (%d KB, %d kayıt, %.0f sn) · %s" % (
+        cikti, _boy // 1024, _n, _sn, " · ".join("%s %d" % (c, _cins.get(c, 0)) for c in CINSLER)))
+    print("  Ⓑ dolgu DUVAR: aşan %d parça / %.0f km² (kabul: 0) · duvarın kestiği %.0f km² · paylaşım: "
+          "sürtünmeli %d / Voronoi'ye düşen %d · devlet-içi delik: %d devlet-kesit / %.0f km² (engelli "
+          "delik %d)  [ezberden gelen hesaplarda son üçü sayılmaz]" % (
+              SAYAC["duvar_gecen_n"], SAYAC["duvar_gecen_km2"], SAYAC["duvar_kesilen_km2"],
+              SAYAC["surtunme"], SAYAC["voronoi"], SAYAC["delik_n"], SAYAC["delik_km2"],
+              SAYAC["delik_engelli_n"]))
+    print("  Ⓑ dolgu ÇAKIŞMA (dolgu × dolgu, kabul: 0): %d çift / %.0f km²" % (
+        SAYAC["cakisma_n"], SAYAC["cakisma_km2"]))
+    _hs, _he = SAYAC["hucre_sahip"], SAYAC["hucre_en_yakin"]
+    print("  Ⓑ dolgu YÜZ BÖLME (düzeltme ④): %d yüz · hücre sahibine %d / en yakın gövdeye %d (%%%.1f)  "
+          "[devlet ezberinden gelen hesaplar sayılmaz]" % (
+              SAYAC["yuz_n"], _hs, _he, 100.0 * _he / max(1, _hs + _he)))
+    print("  Ⓑ dolgu HAYALET (GEOS kıymık kırpması, onarıldı): %d · %.0f km²  [ezberden gelenler sayılmaz]" % (
+        SAYAC["hayalet_n"], SAYAC["hayalet_km2"]))
+    print("  Ⓑ dolgu SESSİZ YUTMA: " + (", ".join("%s=%s" % kv for kv in sorted(YUTMA.items()))
+                                        if YUTMA else "0 (hiçbiri tetiklenmedi)"))
+    print(hata_ozeti())
+    print("  Ⓑ dolgu sayaçları: " + " · ".join("%s %d" % kv for kv in sorted(ILERLEME.items())), flush=True)
+    return sonuc
+
+
+def kabul_kodu():
+    """DOLGU-PAYLASIM-1130: kabul ölçütleri (duvar aşımı 0 · çakışma 0) tutmuyorsa 6, tutuyorsa 0.
+    Çıktı YAZILDIKTAN sonra sorulur — sorun sayılıp geçilmez, iniş zinciri durur."""
+    if SAYAC["duvar_gecen_n"] or SAYAC["cakisma_n"]:
+        print("🔴 Ⓑ dolgu KABUL DIŞI: duvar aşımı %d · çakışma %d — dolgu.js yazıldı ama İNİŞ YAPILMAZ "
+              "(çıkış kodu 6)" % (SAYAC["duvar_gecen_n"], SAYAC["cakisma_n"]), flush=True)
+        return 6
+    if HATA_SAY:                                    # DOLGU-HATA-1203
+        print("🔴 Ⓑ dolgu EKSİK: %d yalıtılan hata (DOLGU HATA satırları) — dolgu.js yazıldı ama o devlet/günler "
+              "dolgusuz; İNİŞ YAPILMAZ (çıkış kodu 7)" % sum(HATA_SAY.values()), flush=True)
+        return 7
+    return 0
+
+
+# ═══════════════════════════════════════════════════════════════════════════
+# ⑥c ÇOK İŞÇİ — Ⓑ'nin birden çok çekirdekte koşması (Emre, 28.11.2026: "Ⓑ'yi 4 çekirdeğe böl")
+# ═══════════════════════════════════════════════════════════════════════════
+# ÖLÇÜLEN KUSUR (28.11 22:26, HAVVA): mesai dışında makinenin 4 çekirdeğinden 1'i çalışıyordu; Ⓑ ayrı
+# süreci de tek çekirdekti.
+# TASARIM — hesap bölünür, YAZIM bölünmez:
+#   · Kesit sonucu yalnız o kesidin girdisinin fonksiyonudur ve içerik adresli önbelleğe yazılır
+#     (`dolgu2_kesit` → `dolgu2_devlet` → `dolgu2_talep`; SQLite WAL, birden çok yazar süreç güvenli:
+#     Koşu 40'ın işçileri aynı depoya böyle yazdı).
+#   · N ISITMA işçisi kesitleri `blok`luk ardışık dilimler hâlinde paylaşır (dilimi dosya yaratarak alır:
+#     atomik, iki işçi aynı dilimi alamaz), her kesit için `kesit_dolgu`yu çağırır ve sonucu ATAR;
+#     geriye yalnız önbellek kayıtları kalır. İşçiler çıktı dosyasına DOKUNMAZ.
+#   · Sonra `anlik_kos` — DEĞİŞMEMİŞ tek süreçli yol — baştan sona bir kez koşar: bütün kesitleri
+#     önbellekte hazır bulur, havuzu ve `dolgu.js`i kendi sırasıyla yazar.
+#   ⇒ Çıktının tek süreçli koşuyla AYNI olması, önbelleğin zaten dayandığı sözleşmeye ("okunan sonuç
+#     hesaplananla bit bit aynı") indirgenir; ayrı bir birleştirme mantığı yoktur. Bir işçi düşerse ya da
+#     bir dilim yarım kalırsa son geçiş eksik kesidi kendisi hesaplar: yavaşlar, YANLIŞ olmaz.
+#   Sınav: `denetim/KOSU-SORUSTURMA-1127/anlik_esitlik.py` (D bacağı: A = D bayt bayt).
+# İŞÇİ YENİLEME (DOLGU-ISCI-YENILE-1202): ısıtma işçisinin belleği kesitten kesite büyüyor (29.11 HAVVA: 1,5–2
+# saatte makineyi dolduruyordu; kusur tablosu 31). İşçi her dilim sonunda rss'ine bakar; sınırı aştıysa dilim
+# sınırında düzgünce çıkar (yarım dilim bırakmaz), eşgüdümcü boşta dilim kaldıkça yerine yenisini başlatır.
+# Çıktıya etkisi YOK: son geçiş her kesidi önbellekten okur (yukarıdaki sözleşme). 0 = kapalı (eski davranış).
+# Ad BİLEREK `DOLGU_` (bkz. `_DEVLET_TAVAN` notu).
+_ISCI_BELLEK_GB = float(os.environ.get("DOLGU_ISCI_BELLEK_GB", "2.0") or "0")
+
+
+def _bellek_gb(pid=None):
+    """Sürecin gerçek bellek ayak izi (GB). macOS'ta `rss` sıkıştırılmış/takaslı sayfaları
+    saymadığı için `proc_pid_rusage(RUSAGE_INFO_V4).ri_phys_footprint` okunur (`uret_petek.py`
+    ile aynı ölçüm); öteki sistemlerde ya da hata hâlinde `psutil` RSS'e düşer."""
+    pid = os.getpid() if pid is None else int(pid)
+    if sys.platform == "darwin":
+        try:
+            import ctypes
+            _lib = ctypes.CDLL("/usr/lib/libSystem.dylib")
+            _buf = (ctypes.c_uint64 * 64)()          # struct rusage_info_v4 (296+ bayt)
+            if _lib.proc_pid_rusage(pid, 4, _buf) == 0:
+                return _buf[9] / 2.0 ** 30           # ri_phys_footprint (offset 72 = 9 * 8)
+        except Exception:
+            pass
+    try:
+        import psutil as _ps
+        return _ps.Process(pid).memory_info().rss / 2.0 ** 30
+    except Exception:
+        return 0.0
+
+
+def _blok_al(is_dizin, b):
+    """`b` numaralı dilimi BU süreç için ayırır; başka işçi almışsa False."""
+    try:
+        fd = os.open(os.path.join(is_dizin, "blok_%05d.al" % b), os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+    except FileExistsError:
+        return False
+    try:
+        os.write(fd, ("%d\n" % os.getpid()).encode("ascii"))
+    finally:
+        os.close(fd)
+    return True
+
+
+def anlik_isit(dizin, is_dizin, blok=20, kesit_sinir=0):
+    """ISITMA işçisi: boşta bulduğu kesit dilimlerini hesaplar, sonucu önbelleğe bırakır. Çıktı YAZMAZ."""
+    t0 = time.time()
+    bas, araliklar, meta, sahip, tarihler = _anlik_ac(dizin, kesit_sinir)
+    # `_kesit_dongusu` ile AYNI yarıçap: farklı olsaydı kesit anahtarı tutmaz, son geçiş her şeyi yeniden
+    # hesaplardı (sınavın "son geçişte hazır kesit = kesit sayısı" şartı bunu yakalar).
+    _ug = UFUK_GUN if bas["ufuk_gun"] is None else float(bas["ufuk_gun"])
+    _r_km = (YARICAP_KM if bas["ufuk_gun"] is None else _ug * KM_GUN / 2.0)
+    kara = bas["kara"]
+    kara_hazir = KaraIndeks(kara) if kara is not None else None
+    _ar_gun = [(_gk(f), _gk(t)) for f, t, _k, _g in araliklar]
+    try:
+        import psutil as _ps
+        _surec = _ps.Process()
+    except Exception:
+        _surec = None
+    n_top = len(tarihler)
+    n_blok = (n_top + blok - 1) // blok
+    print("  Ⓑ ısıtma işçisi PID %d: %d aralık · %d kesit · %d dilim (%d'lik) · görüntü %.0f sn'de okundu" % (
+        os.getpid(), len(araliklar), n_top, n_blok, blok, time.time() - t0), flush=True)
+    kf, _baglam = _anlik_baglam(dizin, meta, sahip)
+    okunan, yapilan_blok, yapilan_kesit = 0, 0, 0
+    try:
+        for b in range(n_blok):
+            if not _blok_al(is_dizin, b):
+                continue
+            lo, hi = b * blok, min(n_top, (b + 1) * blok)
+            _tb, _h0, _d0 = time.time(), ILERLEME["devlet_hesap"], ILERLEME["kesit_disk"]
+            while okunan < lo:                      # atlanan kesitlerin bağlam farkları yine uygulanır
+                _baglam(okunan + 1, tarihler[okunan])
+                okunan += 1
+            for n0 in range(lo, hi):
+                a = tarihler[n0]
+                _izg, _dv, _en = _baglam(n0 + 1, a)
+                okunan += 1
+                _ag = _gk(a)
+                govdeler = [(araliklar[_ai][2], araliklar[_ai][3], _ai)
+                            for _ai, (_gf, _gt) in enumerate(_ar_gun) if _gf <= _ag < _gt]
+                _AKTIF["tarih"] = a
+                try:
+                    kesit_dolgu(govdeler, kara, kara_hazir, r_km=_r_km, izgara=_izg, duvar=_dv, engel=_en)
+                except Exception as e:      # DOLGU-HATA-1203: işçi düşmez; son geçiş bu kesidi yeniden dener
+                    _hata("kesit (ısıtma)", "%d gövde" % len(govdeler), e)
+            yapilan_blok += 1
+            yapilan_kesit += hi - lo
+            with io.open(os.path.join(is_dizin, "blok_%05d.tamam" % b), "w", encoding="utf-8") as f:
+                f.write("%d %d %.1f %d\n" % (lo, hi, time.time() - _tb, os.getpid()))
+            try:
+                _rss = _bellek_gb()
+                _bel = " · bellek %.2f GB" % _rss if _rss > 0 else ""
+            except Exception:
+                _rss, _bel = 0.0, ""
+            print("    Ⓑ ısıtma dilim %d/%d (kesit %d–%d, %s … %s) %.0f sn · devlet hesap %d · hazır kesit %d"
+                  " · bu işçi toplam %d kesit, geçen %.2f sa%s" % (
+                      b + 1, n_blok, lo + 1, hi, tarihler[lo], tarihler[hi - 1], time.time() - _tb,
+                      ILERLEME["devlet_hesap"] - _h0, ILERLEME["kesit_disk"] - _d0, yapilan_kesit,
+                      (time.time() - t0) / 3600.0, _bel), flush=True)
+            if _ISCI_BELLEK_GB > 0 and _rss >= _ISCI_BELLEK_GB:
+                print("  Ⓑ ısıtma işçisi PID %d: bellek %.1f GB ≥ %.1f GB (DOLGU_ISCI_BELLEK_GB) — dilim sınırında "
+                      "ÇIKIYOR; eşgüdümcü yerine yenisini başlatır" % (os.getpid(), _rss, _ISCI_BELLEK_GB),
+                      flush=True)
+                break
+    finally:
+        kf.close()
+    print("  Ⓑ ısıtma işçisi PID %d BİTTİ: %d dilim · %d kesit · %.0f sn" % (
+        os.getpid(), yapilan_blok, yapilan_kesit, time.time() - t0))
+    print("  Ⓑ ısıtma SESSİZ YUTMA: " + (", ".join("%s=%s" % kv for kv in sorted(YUTMA.items()))
+                                         if YUTMA else "0 (hiçbiri tetiklenmedi)"))
+    print(hata_ozeti().replace("Ⓑ dolgu", "Ⓑ ısıtma", 1))
+    print("  Ⓑ ısıtma sayaçları: " + " · ".join("%s %d" % kv for kv in sorted(ILERLEME.items())), flush=True)
+    return yapilan_blok, yapilan_kesit
+
+
+def anlik_cok(dizin, isci, cikti=None, kesit_sinir=0, blok=20):
+    """`isci` ısıtma işçisini başlatır, bitmelerini bekler, sonra `anlik_kos` ile çıktıyı yazar."""
+    import pickle
+    import subprocess
+    t0 = time.time()
+    if not os.path.exists(os.path.join(dizin, "TAMAM")):
+        raise SystemExit("anlık görüntü TAMAMLANMAMIŞ (TAMAM yok): %s" % dizin)
+    with open(os.path.join(dizin, "meta.pkl"), "rb") as f:
+        n_top = pickle.load(f)["kesit"]
+    if kesit_sinir:
+        n_top = min(n_top, kesit_sinir)
+    n_blok = (n_top + blok - 1) // blok
+    is_dizin = os.path.join(dizin, "_isit", "%s-%d" % (time.strftime("%m%d-%H%M%S"), os.getpid()))
+    os.makedirs(is_dizin)
+    komut = [sys.executable, "-u", os.path.abspath(__file__), "--anlik", dizin, "--isit", is_dizin,
+             "--blok", str(blok)] + (["--kesit", str(kesit_sinir)] if kesit_sinir else [])
+    def _baslat(k, kusak):
+        _ek = "" if not kusak else "_y%d" % kusak
+        so = open(os.path.join(is_dizin, "isci_%d%s.out" % (k, _ek)), "w", encoding="utf-8", errors="replace")
+        se = open(os.path.join(is_dizin, "isci_%d%s.err" % (k, _ek)), "w", encoding="utf-8", errors="replace")
+        p = subprocess.Popen(komut, env=dict(os.environ, PYTHONIOENCODING="utf-8"),
+                             stdin=subprocess.DEVNULL, stdout=so, stderr=se)
+        return (k, p, so, se)
+
+    alt = [_baslat(k, 0) for k in range(isci)]
+    biten = []                                      # yerine yenisi başlatılan (çıkmış) işçiler
+    kusak = [0] * isci
+    yenilenen = 0
+    print("  Ⓑ dolgu ÇOK İŞÇİ: %d işçi (PID %s) · %d kesit · %d dilim (%d'lik) · iş dizini %s" % (
+        isci, " ".join(str(p.pid) for _k, p, _o, _e in alt), n_top, n_blok, blok, is_dizin), flush=True)
+    _il_sn = float(os.environ.get("DOLGU_ILERLEME_SN", "300") or "300")
+    _il_son = time.time()
+    try:
+        import psutil as _ps
+    except Exception:
+        _ps = None
+    try:
+        while True:
+            time.sleep(5.0)
+            # İŞÇİ YENİLEME: düzgün çıkan (0) işçinin yerine, alınmamış dilim kaldıkça yenisi başlar.
+            if _ISCI_BELLEK_GB > 0:
+                _alinan = sum(1 for x in os.listdir(is_dizin) if x.endswith(".al"))
+                for _i, (k, p, so, se) in enumerate(alt):
+                    if p.poll() == 0 and _alinan < n_blok:
+                        so.close()
+                        se.close()
+                        biten.append((k, p, so, se))
+                        kusak[k] += 1
+                        yenilenen += 1
+                        alt[_i] = _baslat(k, kusak[k])
+                        print("    Ⓑ ısıtma: işçi %d yenilendi (kuşak %d, PID %d → %d) · alınan dilim %d/%d" % (
+                            k, kusak[k], p.pid, alt[_i][1].pid, _alinan, n_blok), flush=True)
+            canli = [p for _k, p, _o, _e in alt if p.poll() is None]
+            if canli and time.time() - _il_son < _il_sn:
+                continue
+            _il_son = time.time()
+            adlar = os.listdir(is_dizin)
+            tamam = sum(1 for x in adlar if x.endswith(".tamam"))
+            alinan = sum(1 for x in adlar if x.endswith(".al"))
+            gecen = time.time() - t0
+            kalan = (gecen / tamam * (n_blok - tamam) / 3600.0) if tamam else float("nan")
+            bel = 0.0
+            for p in canli:
+                bel += _bellek_gb(p.pid)
+            print("    Ⓑ ısıtma: dilim %d/%d tamam (alınan %d) ≈ kesit %d/%d · canlı işçi %d/%d · geçen %.2f sa"
+                  " · dilim hızıyla tahminî kalan %.1f sa · işçi belleği toplam %.1f GB" % (
+                      tamam, n_blok, alinan, min(n_top, tamam * blok), n_top, len(canli), isci,
+                      gecen / 3600.0, kalan, bel), flush=True)
+            if not canli:
+                break
+    except BaseException:
+        for _k, p, _o, _e in alt:                   # eşgüdümcü düşerse işçiler yetim kalmasın
+            if p.poll() is None:
+                try:
+                    p.terminate()
+                except Exception:
+                    pass
+        raise
+    finally:
+        for _k, _p, so, se in alt:
+            so.close()
+            se.close()
+    kodlar = [p.returncode for _k, p, _o, _e in biten + alt]
+    tamam = sum(1 for x in os.listdir(is_dizin) if x.endswith(".tamam"))
+    print("  Ⓑ ısıtma BİTTİ: işçi çıkış kodları %s · yenilenen işçi %d (DOLGU_ISCI_BELLEK_GB %.1f) · dilim %d/%d"
+          " · %.2f sa%s" % (
+        kodlar, yenilenen, _ISCI_BELLEK_GB, tamam, n_blok, (time.time() - t0) / 3600.0,
+        "" if (tamam == n_blok and not any(kodlar)) else
+        " · ⚠️ EKSİK/DÜŞEN VAR (ayrıntı: %s\\isci_*.err) — eksik kesitleri son geçiş kendisi hesaplar" % is_dizin),
+        flush=True)
+    return anlik_kos(dizin, cikti, kesit_sinir)
 
 
 # ═══════════════════════════════════════════════════════════════════════════
@@ -1344,7 +2910,7 @@ def _js_oku(yol, adlar):
 
 def _coz(idx_dizi, halka, parca_halka):
     """`parcaCoz`un Python karşılığı -> shapely geometri."""
-    ps = []
+    ps, pno = [], []
     for p in idx_dizi or []:
         if not isinstance(p, int):
             continue
@@ -1353,15 +2919,44 @@ def _coz(idx_dizi, halka, parca_halka):
         icler = [halka[h] for h in ph[1:]]
         try:
             poly = Polygon(dis, icler)
-        except Exception:
+        except Exception as e:
+            _hata("coz:parca kurulamadı (atlandı)", "parça %d" % p, e)
             continue
         if not poly.is_valid:
             poly = poly.buffer(0)
+            # DOLGU-COZ-1202 — KUSUR (ölçüldü, Mac koşusu 02.12 13:58): sirbistan-kralligi 1918-11-11 ve
+            # yugoslavya 1918-12-01…1920-07-16 (5 aralık) parça 4784 kendini kesiyor (21.996 41.182) ve
+            # buffer(0) ONARAMIYOR (geçersiz kalıyor) ⇒ unary_union "side location conflict" verdi,
+            # istisna `kosudan`ın girdisi kurulurken yükseldi ve BÜTÜN Ⓑ atlandı (8,5 saatlik koşu dolgusuz
+            # bitti). buffer(0) yetmezse make_valid'in ALAN parçaları alınır; sayılır (SESSİZ YUTMA
+            # satırında görünür). Geçerli ya da buffer(0)'la onarılan parçada yol AYNEN kalır.
+            if not poly.is_valid:
+                _yut("coz:parca (buffer(0) onaramadı → make_valid)")
+                poly = _poli(shapely.make_valid(poly))
         if not poly.is_empty:
             ps.append(poly)
+            pno.append(p)
     if not ps:
         return Polygon()
-    return _temiz(unary_union(ps))
+    try:
+        return _temiz(unary_union(ps))
+    except Exception:
+        pass
+    # DOLGU-HATA-1203: parçalar tek tek geçerli göründüğü hâlde birleşim patladı. ① Bütün parçalar
+    # make_valid'den geçirilip yeniden denenir (alan korunur; YUTMA'da sayılır). ② O da patlarsa parça
+    # parça birleştirilir; birleşmeyen parça ADIYLA atlanır (HATA — alan kaybı, iniş durur).
+    _yut("coz:birlesim (unary_union patladı → make_valid ile yeniden)")
+    try:
+        return _temiz(unary_union([_poli(shapely.make_valid(q)) for q in ps]))
+    except Exception:
+        pass
+    acc = Polygon()
+    for q, p in zip(ps, pno):
+        try:
+            acc = acc.union(_poli(shapely.make_valid(q)))
+        except Exception as e:
+            _hata("coz:birlesim (parça atlandı)", "parça %d" % p, e)
+    return _temiz(acc)
 
 
 def _kara_yukle():
@@ -1577,4 +3172,30 @@ def _ana():
 
 
 if __name__ == "__main__":
-    _ana()
+    if "--anlik" in sys.argv:
+        import argparse
+        try:
+            sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+        except Exception:
+            pass
+        _ap = argparse.ArgumentParser(description="Ⓑ dolguyu motorun yazdığı anlık görüntüden hesaplar")
+        _ap.add_argument("--anlik", required=True, help="anlık görüntü dizini (`kosudan` yazar)")
+        _ap.add_argument("--cikti", default="", help="dolgu.js yolu (boşsa görüntüdeki yol)")
+        _ap.add_argument("--kesit", type=int, default=0, help="yalnız ilk N kesit (sınama)")
+        # Ad BİLEREK `DOLGU_` (bkz. `_DEVLET_TAVAN` notu): `MOTOR_*` olsaydı A'nın önbellek tuzuna girerdi.
+        _ap.add_argument("--isci", type=int, default=int(os.environ.get("DOLGU_ISCI", "1") or "1"),
+                         help="ısıtma işçisi sayısı (1 = tek süreç, eski davranış)")
+        _ap.add_argument("--blok", type=int, default=int(os.environ.get("DOLGU_BLOK", "20") or "20"),
+                         help="işçilerin paylaştığı ardışık kesit dilimi")
+        _ap.add_argument("--isit", default="", help="(iç kullanım) ısıtma işçisi kipi: iş dizini")
+        _a = _ap.parse_args()
+        if _a.isit:
+            anlik_isit(_a.anlik, _a.isit, max(1, _a.blok), _a.kesit)
+        elif _a.isci > 1:
+            anlik_cok(_a.anlik, _a.isci, _a.cikti or None, _a.kesit, max(1, _a.blok))
+            sys.exit(kabul_kodu())
+        else:
+            anlik_kos(_a.anlik, _a.cikti or None, _a.kesit)
+            sys.exit(kabul_kodu())
+    else:
+        _ana()

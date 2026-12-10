@@ -809,6 +809,7 @@ Ceviri.ekle("ja","arayuz",{
 "Diplomasi ve uluslararası ilişkiler":["外交と国際関係", "8f57e329"],
 "Dizinde \"":["索引で「", "88e32d76"],
 "Dizini kapatır.":["索引を閉じる。", "00538eb0"],
+"Dolgu (şehirler arası boşlukları tamamla)":["塗りつぶし（都市間の空白を補う）", "d12b4c70"],
 "Dolgu, henüz sahneye çıkmamış şehirlerin yerini geçici olarak örtebilir; boş görünen yer devletsiz değil.":["補完は、まだ歴史の舞台に現れていない都市の場所を一時的に覆うことがある。空白に見える場所が国家のない地であるとは限らない。", "15d6c319"],
 "Doğal afetler ve hastalıklar":["自然災害と疾病", "5defaf78"],
 "Doğrudan idare":["直接統治", "f1656a0e"],

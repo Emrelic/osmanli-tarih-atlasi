@@ -3943,26 +3943,6 @@ html.atlas-hazir #acilis { opacity: 0; transition: opacity .3s; }
 .b-pasif { opacity: .55; cursor: not-allowed; }
 .b-pasif em { font-style: italic; font-size: .85em; margin-left: .3em; }
 
-/* UFUK-DUGME-0930 — ⑥b Ⓑ Ufuk: üç şıklı segment (5 · 7 · 10 gün).
-   Radyo gizli, etiket düğme; `#katman-grup label` kuralını ezer. */
-#katman-grup .ufuk-satir {
-  display: flex; align-items: center; gap: 7px;
-  padding: 5px 8px; white-space: nowrap;
-}
-#katman-grup .ufuk-segment {
-  flex: 0 0 auto; display: inline-flex;
-  border: 1px solid rgba(247, 241, 227, 0.28); border-radius: 3px; overflow: hidden;
-}
-#katman-grup .ufuk-segment label { padding: 0; gap: 0; border-radius: 0; }
-#katman-grup .ufuk-segment input { position: absolute; opacity: 0; width: 0; height: 0; }
-#katman-grup .ufuk-segment b {
-  font-weight: normal; font-size: 11px; padding: 1px 6px;
-  background: rgba(20, 12, 10, 0.55); color: #f7f1e3; cursor: pointer;
-}
-#katman-grup .ufuk-segment label + label b { border-left: 1px solid rgba(247, 241, 227, 0.28); }
-#katman-grup .ufuk-segment input:checked + b { background: #8e0b22; color: #fff; }
-#katman-grup .ufuk-segment input:focus-visible + b { outline: 1px solid #f7f1e3; outline-offset: -2px; }
-#katman-grup .ufuk-segment input:disabled + b { opacity: .45; cursor: not-allowed; }
 
 /* >>> ARAYUZ-0077 SILUETLER (uretildi: denetim/ARAYUZ-0077-yukleme-silueti.py) — ELLE DUZENLEME */
 :root {

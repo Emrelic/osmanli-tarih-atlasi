@@ -788,6 +788,7 @@ Ceviri.ekle("ko","arayuz",{
 "Diplomasi ve uluslararası ilişkiler":["외교와 국제 관계", "8f57e329"],
 "Dizinde \"":["색인에서 \"", "88e32d76"],
 "Dizini kapatır.":["색인을 닫습니다.", "00538eb0"],
+"Dolgu (şehirler arası boşlukları tamamla)":["채우기 (도시 사이의 빈 곳 메우기)", "d12b4c70"],
 "Dolgu, henüz sahneye çıkmamış şehirlerin yerini geçici olarak örtebilir; boş görünen yer devletsiz değil.":["채움은 아직 등장하지 않은 도시의 자리를 임시로 덮을 수 있으며, 비어 보이는 곳이 국가 없는 곳은 아닙니다.", "15d6c319"],
 "Doğal afetler ve hastalıklar":["자연재해와 질병", "5defaf78"],
 "Doğrudan idare":["직접 통치", "f1656a0e"],

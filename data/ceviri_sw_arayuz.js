@@ -807,6 +807,7 @@ Ceviri.ekle("sw","arayuz",{
 "Diplomasi ve uluslararası ilişkiler":["Diplomasia na mahusiano ya kimataifa", "8f57e329"],
 "Dizinde \"":["Katika faharasa \"", "88e32d76"],
 "Dizini kapatır.":["Hufunga faharasa.", "00538eb0"],
+"Dolgu (şehirler arası boşlukları tamamla)":["Ujazo (jaza mapengo kati ya miji)", "d12b4c70"],
 "Dolgu, henüz sahneye çıkmamış şehirlerin yerini geçici olarak örtebilir; boş görünen yer devletsiz değil.":["Ujazo unaweza kufunika kwa muda mahali pa miji ambayo bado haijaingia jukwaani; mahali panapoonekana patupu si pasipo dola.", "15d6c319"],
 "Doğal afetler ve hastalıklar":["Majanga ya asili na magonjwa", "5defaf78"],
 "Doğrudan idare":["Utawala wa moja kwa moja", "f1656a0e"],

@@ -791,6 +791,7 @@ Ceviri.ekle("bs","arayuz",{
 "Diplomasi ve uluslararası ilişkiler":["Diplomatija i međunarodni odnosi", "8f57e329"],
 "Dizinde \"":["U indeksu \"", "88e32d76"],
 "Dizini kapatır.":["Zatvara indeks.", "00538eb0"],
+"Dolgu (şehirler arası boşlukları tamamla)":["Ispuna (popuni praznine između gradova)", "d12b4c70"],
 "Dolgu, henüz sahneye çıkmamış şehirlerin yerini geçici olarak örtebilir; boş görünen yer devletsiz değil.":["Ispuna može privremeno pokriti mjesto gradova koji se još nisu pojavili; prazno mjesto ne znači da nema države.", "15d6c319"],
 "Doğal afetler ve hastalıklar":["Prirodne katastrofe i bolesti", "5defaf78"],
 "Doğrudan idare":["Neposredna uprava", "f1656a0e"],

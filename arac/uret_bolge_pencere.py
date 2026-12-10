@@ -42,6 +42,17 @@ SADELE = 0.003              # derece (~300 m) — çizgi kalınlığının altı
 TOL_KM2 = 10.0              # ardışık pencere birleştirme eşiği; 8b eşiği 50 km²
 
 
+def _poligonlar(g):
+    """Geometri (koleksiyon dahil) içindeki bütün Polygon'ları düz liste olarak verir."""
+    from shapely.geometry import Polygon
+    if isinstance(g, Polygon):
+        return [g] if not g.is_empty else []
+    out = []
+    for p in getattr(g, "geoms", []):
+        out.extend(_poligonlar(p))
+    return out
+
+
 def mp_koord(g):
     """uret_petek.mp_koord'un eşi: MultiPolygon → [[halka...]...], 3 ondalık."""
     from shapely.geometry import MultiPolygon, Polygon
@@ -126,7 +137,15 @@ def main():
             anahtar = tuple(sorted(ids))
             if anahtar not in anahtar_onb:
                 kes = BG.intersection(unary_union(gs)) if gs else Polygon()
-                anahtar_onb[anahtar] = kes.simplify(SADELE, preserve_topology=True)
+                kes = kes.simplify(SADELE, preserve_topology=True)
+                # INIS-1206: sadeleştirme geçersiz halka bırakabilir (Mac kosu-1203 inişi:
+                # symmetric_difference "unable to assign free hole to a shell", 23.78 43.82).
+                # Yalnız GEÇERSİZ sonuç onarılır ⇒ geçerli geometride çıktı aynı kalır.
+                if not kes.is_valid:
+                    from shapely import make_valid
+                    _p = _poligonlar(make_valid(kes))
+                    kes = unary_union(_p) if _p else Polygon()
+                anahtar_onb[anahtar] = kes
             kes = anahtar_onb[anahtar]
             pf, pt = max(f, bf), min(t, bt)
             # Ardışık pencere: geometri farkı TOL_KM2'nin altındaysa uzat. Fark
