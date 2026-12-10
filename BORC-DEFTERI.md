@@ -371,3 +371,5 @@ Bulut oturumunda WebFetch/curl islamansiklopedisi.org.tr, archive.org, dergipark
 | C-ROMA-1210-2 | 10.12 | EMRELIC 9 ARALIK (roma-R1R2-1210) | **On İki Levha maddesi yazılmadı** | EB1911 tarih vermiyor (okundu); TDV ve öteki kaynaklar DENENMEDİ. | EMRELIC | AÇIK (ikinci kaynak turu 10.12'de başladı) |
 | D-ROMA-1210-3 | 10.12 | EMRELIC 9 ARALIK (roma-R1R2-1210) | **12 madde tek kaynak (EB1911), TDV aranmadı** | EB1911 tek dayanak olamaz; "bulunamadı" ile "denenmedi" ayrı yazılacak. | EMRELIC | AÇIK |
 | C-ROMA-1210-4 | 10.12 | EMRELIC 9 ARALIK | **22 imparator kartı yok** | Principatus imparator kartları sıradaki parti. | EMRELIC | AÇIK |
+| D-R5B-1210-1 | 10.12 | UMIT 9 ARALIK (roma-R5b-1210) | **TDV /trabzon okunamadı (403): m-023918 taraf şüphesi, 1346 Yûsuf Bey cümlesi** | UMIT'te 403; MACAIR'in Mac tarayıcısında da 10.12 18:00 civarı Cloudflare "blocked" 403 (OKUNDU, içerik yok). Engel aşılmadı. | TDV erişimi / başka akademik kaynak | AÇIK |
+| D-R5B-1210-2 | 10.12 | UMIT 9 ARALIK (roma-R5b-1210) | **Poimanenon 1224, 1228 ateşkes, 1235, 1297 suru teyitsiz** | Teyit çıkmadı; kaynak aramaya devam edilebilir. | UMIT | AÇIK |
