@@ -15,7 +15,10 @@ C:\eczane-rc'deki devir notundan devralındı. Ana klasör 11.12 15:20 sonrası 
 ## Süren
 - Süren atlas süreci, ajan: 0.
 
+- İki dal KASA'nın ikinci partisinde (KASA'nın bildirdiği); parti bitene kadar bu dallara commit atılmaz.
+
 ## Yapılacak
+- m-008898: Fırat 2021 ve Uğurlu 2011 `kaynak:` alanına eklenecek (sonraki Kosova düzeltmesiyle). js/app.js:9997 engel değil: detayAc hiçbir yerden çağrılmıyor; canlı kaynakça (kaynakcaGuncelle) serbest metni parçalayıp listeliyor. HAVVA'nın bu konudaki BORÇ bildirimi yanlıştı, geri çekildi.
 - Post-it dağıtıcısı: Emre masaüstü uygulamasında C:\atlas oturumu açıp kuracak (bu oturumda start_session yok). Kuyruk 11 sahipsiz not: #214-#220 (1923), #221-#224 (2000). En çok 1 eşzamanlı. postit-187'ye dokunulmaz.
 - Son sözü Emre'de olan sahipli notlar: #175, #186, #193, #206, #132. Sahip oturumların durumu ölçülmedi.
 - roma-R3R4-teyit-1209 @013f5647d: KASA, EMRELIC'in roma-gun-uygula-1210 dalını bekliyor.
