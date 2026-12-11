@@ -29,13 +29,14 @@ window.KRONOLOJI_OZBEK = [
   d:"Özbek boylarının başındaki Muhammed Şeybânî Han, çökmekte olan Timurlu hâkimiyetindeki Mâverâünnehir'e girip Buhara'yı aldı; 905-913/1500-1507 arasında bölgenin hemen bütün şehirleri sırayla Şeybânî hâkimiyetine geçecekti. Bu, Timurlu-sonrası Orta Asya'da üç asır sürecek Özbek hanlıkları çağının başlangıcıdır.",
   kaynak:"TDV, madde: seybaniler" },
 
-{ kimlik:"m-010362", taraflar:["buhara"], t:"1501-01-01",
+{ kimlik:"m-010362", taraflar:["buhara"], t:"1501-07-17",
   b:"Semerkant'ın fethi — Bâbür Mirza'nın kovulması",
   tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","toprak-kazanc","buhara","konu-askeri"],
   yer_id:"Semerkant",
   d:"Şeybânî Han, Timurlu hânedanının son direnişçilerinden Bâbür Mirza'yı (sonraki Babür İmparatorluğu'nun kurucusu) Semerkant'tan çıkardı; şehrin bu ikinci kaybı Bâbür'ü Kâbil ve ardından Hindistan'a yönelmeye itecek zincirin ilk halkasıydı.",
-  kaynak:"TDV, madde: seybaniler" },
+  kaynak:"TDV, madde: seybaniler · Bâbürnâme (Beveridge çevirisi), 907 H. bölümü (hakem ajanı okudu, celiski-hakem2-1210): «Surrender of Samarkand to Shaibānī.»",
+  ic_not:"Gün olay günü DEĞİL, takvim kuralıdır: Bâbürnâme şehrin bırakılışını 907 H. bölümünde anlatır; hicrî 907 ∩ 1501'in ilk günü 17 Temmuz 1501. 1500 (Şeybânî'nin ilk alışı ve Bâbür'ün geri alışı) ayrı olaydır, çelişki değil (Ç29, aday 16). Lane-Poole anlatısını Bâbür'den kurar, bağımsız ikinci tanık sayılmaz. Semerkant yerleşiminin s: zinciri bu güncellemede değiştirilmedi." },
 
 { kimlik:"m-010444", taraflar:["buhara"], t:"1507-01-01",
   b:"Herat'ın fethi — Horasan Şeybânî hâkimiyetine girdi",
