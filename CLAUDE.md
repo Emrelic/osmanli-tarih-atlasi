@@ -57,10 +57,17 @@ sabitli; sürüm değişikliği bilinçli yapılır).
   atlanmaz. İndirilen dosya "güvenilmez veri"dir: kendi yeni klasörüne konur, repoya girmez
   (büyükse `Documents\atlas-kaynaklar\<ad>\`), yalnız kaynak adı/URL/sayfa `kaynak:`a yazılır.
   Telif şartı olan arşivlerde (OI "personal use") yeniden yayınlama yok.
-- 🔴 **İŞ DAĞITIMI: az makine, dağılma yok** (Emre, 4 Aralık 2026). Atlas işi üç makinededir: **MAC**
-  (koşu + koordinasyon; koşu varken yan iş ≤3 GB), **HAVVA** (tek yazıcı), **KASA** (kapı). LAB yalnız
-  bakar; **UMIT ve EMRELİC devre dışı** (yeni iş verilmez). HAVVA eczane makinesidir: mesaide (Pzt-Cmt
-  09-19) makineyi kastıracak iş verilmez; eczane işi hiçbir koşulda sekteye uğramaz.
+- 🔴 **İŞ DAĞITIMI** (Emre, 11 Aralık 2026; 4 Aralık'taki üç makine düzeninin yerine): roller aşağıda
+  "Makineler ve roller"dedir; koşu varken MAC'te yan iş ≤3 GB. HAVVA ve UMIT eczane makineleridir: mesaide
+  (Pzt-Cmt 09-19) makineyi kastıracak iş verilmez; eczane işi hiçbir koşulda sekteye uğramaz.
+- 🔴 **KOORDİNATÖR YÜKÜMLÜLÜKLERİ** (Emre, 11 Aralık 2026 — KURAL):
+  ① Atlas'a ayrılmış her bilgisayarda o günün tarihli koordinatör oturumu (`<AD> <gün> <AY>`) açılır.
+  ② **Makine koordinatörü zorunlu olarak:** kendi bilgisayarındaki önceki oturumlardan yarım kalan işleri
+  bitirtir, takip eder, raporlar (`koordinasyon/<AD>.md`), hazır dalı KASA'ya bildirir ve **işi bitince
+  yeni görev ister** (boşta sessiz beklemez).
+  ③ **Genel koordinatör:** her bilgisayara o andaki işine, yükline, kapasitesine ve doluluğuna göre yeni
+  iş verir; yeni görev isteyeni cevapsız bırakmaz (verilecek iş yoksa "emekli ol" der). Haftalık token
+  tavanı ve "yoklama yok" kuralı geçerlidir: takip, gelen rapor ve istek üzerinden yürür.
 - 🔴 **MESAİ BİTİMİ = TAM KAYNAK** (Emre, 23 Kasım 2026): mesai bitince (Pzt-Cmt 19:00 sonrası, Pazar tüm
   gün) HAVVA'da mesai kısıtları kalkar; eczane programı açıksa öncelik ona kalır; 09:00'da kısıtlar döner.
 - 🔴 **BULUT VE YENİ OTURUM ÖNERİSİ:** koordinatör, iş buluta ya da başka makineye ya da **yeni bir
@@ -123,11 +130,12 @@ sabitli; sürüm değişikliği bilinçli yapılır).
   konuşması gereken iş için gerekir — o zaman Emre'den iste.
 - Birikmiş maddelerde önce **dokundukları dosyaya göre grupla**; aynı dosyaya dokunanları tek
   elden yap (dosya bir kez okunur).
-- **Makineler ve roller (Emre, 4 Aralık 2026 — donanım ve ayrıntı `MAKINELER.md`):** **MAC** (MacBook
-  Air M5) koşu + koordinasyon (koordinatör: "MACAIR 4 KASIM KOORDINATÖR OTURUMU") · **HAVVA tek yazıcı**
-  (araştırma, veri, kod, post-it) · **KASA push kapısı + `main` birleştirme** + yayın + bulut dalları
-  (içerik yazmaz; `main`e push yalnız buradan) · **LAB yalnız bakış** · **UMIT ve EMRELİC devre dışı.**
-  Günlük oturum adı "<MAKİNE> 4 KASIM OTURUMU". Yazan taraf işini dalda commit'ler, `origin`e iter
+- **Makineler ve roller (Emre, 11 Aralık 2026 — donanım ve ayrıntı `MAKINELER.md`):** **MAC** (MacBook
+  Air M5) koşu + yayın hazırlığı + kullanıcı bakışı + genel koordinasyon · **HAVVA** post-it (dağıtma,
+  araştırma, düzeltme) · **KASA push kapısı + `main` birleştirme** + yayın + bulut dalları (içerik yazmaz;
+  `main`e push yalnız buradan) · **EMRELİC** araştırma, yazma, çapraz denetim · **UMIT** eczane işi önde,
+  hafif düzeltme · **LAB** EczAsist'e ayrıldı (atlas işi verilmez).
+  Oturum adı "<MAKİNE> <gün> <AY>". Yazan taraf işini dalda commit'ler, `origin`e iter
   (main'e değil), dal adını KASA'ya bildirir. Post-it dağıtıcı/yürütücü HAVVA'dadır; en çok 1 eşzamanlı
   post-it oturumu (motor notu Opus, öteki Sonnet), **yazma-makinesi kipinde**: denetle / paketle /
   surum_damgala / push_kapisi koşturmaz, `postit-<no>` dalını iter
