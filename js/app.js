@@ -1409,6 +1409,162 @@ function devletGuncelle(t) {
 }
 
 // ═══════════════════════════════════════════════════════════════════════
+// Ⓑ DOLGU KENARI — sınır çizgisi renkli alanın DIŞ ucunda (DOLGU-KENAR-1211)
+// ═══════════════════════════════════════════════════════════════════════
+// Dolgu (B) ayrı geometridir; çizgi katmanları yalnız A gövdesinden çizilince
+// A'nın kenarı renkli alanın İÇİNDE kalıyordu (Emre, 11 Aralık 2026). Çizgi
+// katmanları artık `*-kenar` kaynaklarını okur: devletin A ∪ B birleşiminin
+// kenarı. Dolgular ve öteki okuyucular A kaynaklarını AYNEN kullanır; dolgu
+// kapalıysa/inmediyse kenar = A, görünüm eskisiyle aynıdır.
+// A kaynaklarını kim yazarsa yazsın (`guncelle`, d_katman, antlaşma oynatıcı)
+// `setData` sarmalandığı için kenar da yenilenir.
+var KENAR_KAYNAK = ["devlet", "osmanli", "imparatorluk"];
+var KENAR_KIYMIK_KM = 1;     // A ile B kenarı birebir örtüşmez: ortalama eni bundan dar delik çizilmez
+var KENAR_DILIM_MS = 40;     // birleşim ana iş parçacığında dilim dilim hesaplanır
+var kenarA = {};             // kaynak adı → A kaynağına yazılan son veri
+var kenarB = {};             // dolgu kimliği (devlet id | "OSMANLI") → { imza, renk, parca: [geometri] }
+var kenarOnbellek = {};      // kaynak|kimlik → { imza, geo }
+var kenarZaman = null, kenarGorunur = null;
+var KENAR_HATA = 0;          // tam birleştirilemeyen gövde sayısı (konsoldan bakılır)
+
+function kenarBagla(ad) {
+  var k = harita.getSource(ad), asil = k.setData;
+  k.setData = function (veri) {
+    kenarA[ad] = veri;
+    kenarIste();
+    return asil.apply(this, arguments);
+  };
+}
+function kenarIste() {
+  if (kenarZaman === null) kenarZaman = setTimeout(kenarHesapla, 0);
+}
+function _kenarMP(g) {
+  var mp = !g ? [] : g.type === "Polygon" ? [g.coordinates] : g.type === "MultiPolygon" ? g.coordinates : [];
+  // Boş ya da 4 noktadan kısa halka birleşimi düşürür ("not a valid Polygon").
+  var tam = mp.every(function (p) { return p.length && p.every(_kenarHalkaTam); });
+  return tam ? mp : mp.filter(function (p) { return p.length && _kenarHalkaTam(p[0]); })
+                      .map(function (p) { return p.filter(_kenarHalkaTam); });
+}
+function _kenarHalkaTam(r) { return !!r && r.length >= 4; }
+// Geometri nesnesi her yazımda yeniden kurulabildiği için (çakışma giderme, rötuş) imza DEĞERDEN çıkar.
+function _kenarImza(mp) {
+  var n = 0, t = 0;
+  for (var i = 0; i < mp.length; i++)
+    for (var j = 0; j < mp[i].length; j++) {
+      var r = mp[i][j], o = r[r.length >> 1];
+      n += r.length;
+      t += r[0][0] + 3 * r[0][1] + 7 * o[0] + 11 * o[1];
+    }
+  return mp.length + ":" + n + ":" + t.toFixed(4);
+}
+// Halkanın ortalama eni (km) ≈ 2 × alan / çevre.
+function _kenarEnKm(r) {
+  var co = Math.cos(r[0][1] * Math.PI / 180), alan = 0, cevre = 0;
+  for (var i = 1; i < r.length; i++) {
+    alan += (r[i - 1][0] - r[0][0]) * (r[i][1] - r[0][1]) - (r[i][0] - r[0][0]) * (r[i - 1][1] - r[0][1]);
+    var dx = (r[i][0] - r[i - 1][0]) * co, dy = r[i][1] - r[i - 1][1];
+    cevre += Math.sqrt(dx * dx + dy * dy);
+  }
+  return cevre ? Math.abs(alan) * co * 111.32 / cevre : 0;
+}
+function _kenarYuvarla(mp, k) {
+  return mp.map(function (p) {
+    return p.map(function (r) {
+      return r.map(function (c) { return [Math.round(c[0] * k) / k, Math.round(c[1] * k) / k]; });
+    });
+  });
+}
+// polygon-clipping kayan nokta artığında "Unable to find segment / complete ring"
+// fırlatır. Koordinat İKİNİN KUVVETİNE yuvarlanınca (1/16384° ≈ 7 m) geçiyor;
+// onluk yuvarlama yetmiyor (1683 Osmanlı gövdesinde ölçüldü). Hiçbiri olmazsa
+// parçalar tek tek eklenir (eklenemeyenin kendi kenarı ayrıca çizilir).
+function _kenarBirlestir(parcalar) {
+  var pc = window.polygonClipping, kat = [16384, 1024, 256], u, artan = [];
+  for (var i = 0; i < kat.length; i++) {
+    try {
+      return pc.union.apply(pc, parcalar.map(function (m) { return _kenarYuvarla(m, kat[i]); }));
+    } catch (e) { /* sıradaki deneme */ }
+  }
+  KENAR_HATA++;
+  u = parcalar[0];
+  for (var j = 1; j < parcalar.length; j++) {
+    try { u = pc.union(u, parcalar[j]); }
+    catch (e2) { artan = artan.concat(parcalar[j]); }
+  }
+  return u.concat(artan);
+}
+function _kenarGeo(anahtar, aMP, b) {
+  var imza = _kenarImza(aMP) + "|" + b.imza;
+  var o = kenarOnbellek[anahtar];
+  if (o && o.imza === imza) return o.geo;
+  var parcalar = [aMP].concat(b.parca.map(_kenarMP)).filter(function (m) { return m.length; });
+  var mp = parcalar.length ? _kenarBirlestir(parcalar) : [];
+  mp = mp.map(function (p) {
+    return p.filter(function (r, i) { return i === 0 || _kenarEnKm(r) >= KENAR_KIYMIK_KM; });
+  });
+  // 1/16384 kesirleri 14 hane basar; işçiye giden veri şişmesin diye 5 haneye iner.
+  var geo = { type: "MultiPolygon", coordinates: _kenarYuvarla(mp, 100000) };
+  kenarOnbellek[anahtar] = { imza: imza, geo: geo };
+  return geo;
+}
+// Bir A kaynağının kenar verisi. Süre dolarsa null (çağıran sonra sürdürür —
+// bitenler önbellekte).
+function _kenarVeri(ad, bitis) {
+  var veri = kenarA[ad];
+  var fs = !veri ? [] : veri.type === "FeatureCollection" ? veri.features
+         : veri.type === "Feature" ? [veri] : [{ type: "Feature", properties: {}, geometry: veri }];
+  var acik = kenarGorunur !== false && !!window.polygonClipping;
+  var gruplar = {}, sira = [];
+  fs.forEach(function (f) {
+    var kim = ad === "devlet" ? f.properties && f.properties.id : "OSMANLI";
+    if (!gruplar[kim]) { gruplar[kim] = []; sira.push(kim); }
+    gruplar[kim].push(f);
+  });
+  // A gövdesi olmayan (yalnız dolguyla görünen) devletin de kenarı olsun.
+  // Osmanlı kaynakları A'sız günde (Fetret vb.) boş kalır.
+  if (acik && ad === "devlet")
+    Object.keys(kenarB).forEach(function (kim) {
+      if (kim !== "OSMANLI" && !gruplar[kim]) { gruplar[kim] = []; sira.push(kim); }
+    });
+  var cikti = [];
+  for (var i = 0; i < sira.length; i++) {
+    var kim = sira[i], g = gruplar[kim], b = acik ? kenarB[kim] : null;
+    if (!b) { Array.prototype.push.apply(cikti, g); continue; }
+    var aMP = [];
+    g.forEach(function (f) { Array.prototype.push.apply(aMP, _kenarMP(f.geometry)); });
+    var eski = kenarOnbellek[ad + "|" + kim];
+    var geo = _kenarGeo(ad + "|" + kim, aMP, b);
+    cikti.push({ type: "Feature",
+                 properties: g.length ? g[0].properties : { id: kim, renk: b.renk }, geometry: geo });
+    // Süre yalnız GERÇEK hesaptan sonra sorulur: yavaş cihazda önbellek okumaları
+    // süreyi doldurup işi hiç bitirmeyen bir döngü kuramaz.
+    if ((!eski || eski.geo !== geo) && Date.now() > bitis && i < sira.length - 1) return null;
+  }
+  return { type: "FeatureCollection", features: cikti };
+}
+function kenarHesapla() {
+  kenarZaman = null;
+  var bitis = Date.now() + KENAR_DILIM_MS;
+  for (var i = 0; i < KENAR_KAYNAK.length; i++) {
+    var ad = KENAR_KAYNAK[i], kaynak = harita.getSource(ad + "-kenar");
+    if (!kaynak) continue;
+    var v = _kenarVeri(ad, bitis);
+    if (!v) { kenarIste(); return; }
+    var imza = v.features.map(function (f) {
+      return (f.properties && f.properties.id) + "/" + (f.properties && f.properties.renk) + "/" +
+             _kenarImza(_kenarMP(f.geometry));
+    }).join(";");
+    if (kaynak._kenarImza !== imza) { kaynak._kenarImza = imza; kaynak.setData(v); }
+  }
+}
+// Dolgu kutusu açılıp kapanınca kenar da değişir (`setLayoutProperty` → styledata).
+function kenarGorunurlukIzle() {
+  if (!harita.getLayer("dolgu-b-alan")) return;
+  var g = harita.getLayoutProperty("dolgu-b-alan", "visibility") !== "none";
+  if (g !== kenarGorunur) { kenarGorunur = g; kenarIste(); }
+}
+
+// ═══════════════════════════════════════════════════════════════════════
 // Ⓑ DOLGU GÜNCELLEME — B GÖRÜNÜMÜ (B-GORUNUM-0072, 20 Eylül 2026)
 // ═══════════════════════════════════════════════════════════════════════
 // Emre'nin şartı: *"Geçiş anlık, YENİ KOŞU GEREKMEZ."* Bunun karşılığı
@@ -1476,7 +1632,7 @@ function dolguGuncelle(t) {
            harita.getLayoutProperty("dolgu-b-alan", "visibility") !== "none";
   } catch (e) { acik = false; }
   if (!acik) { dolguImza = null; return; }
-  var fs = [], imza = "";
+  var fs = [], imza = "", kb = {};
   for (var i = 0; i < dolgular.length; i++) {
     var r = dolgular[i];
     if (!aktifAralik(r.fi, r.ti, t)) continue;
@@ -1487,9 +1643,14 @@ function dolguGuncelle(t) {
     if (ft.properties.renk !== _rk) ft.properties.renk = _rk;
     imza += i + (_rk === (DOLGU_RENK[r.k] || "#8e0b22") ? ";" : "t;");
     fs.push(ft);
+    var k = kb[r.k] || (kb[r.k] = { imza: "", renk: _rk, parca: [] });
+    k.imza += i + ",";
+    k.parca.push(ft.geometry);
   }
   if (imza === dolguImza) return;
   dolguImza = imza;
+  kenarB = kb;
+  kenarIste();
   try {
     harita.getSource("dolgu").setData({ type: "FeatureCollection", features: fs });
   } catch (e) { /* kaynak henüz kurulmadı — stil geç yüklenebilir */ }
@@ -2750,10 +2911,12 @@ harita.on("load", function () {
   // opaklık değeri olduğu için ucuz TERSİNE ÇEVRİLEBİLİR — gözle
   // onaylanmadan bu not silinmesin.
   harita.addSource("devlet", agirKaynak());
+  harita.addSource("devlet-kenar", agirKaynak());     // DOLGU-KENAR-1211: çizgiler A ∪ dolgu kenarından
+  kenarBagla("devlet");
   harita.addLayer({ id: "devlet-dolgu", type: "fill", source: "devlet",
     paint: { "fill-color": ["get", "renk"], "fill-opacity": 1 } });
 
-  harita.addLayer({ id: "devlet-cizgi", type: "line", source: "devlet",
+  harita.addLayer({ id: "devlet-cizgi", type: "line", source: "devlet-kenar",
     paint: { "line-color": ["get", "renk"], "line-width": 1.5, "line-opacity": 0.85 } });
   // 🔴 21 Ağustos — KUSUR ③, Emre (ekran görüntüsü): "odaklanan ülke belirgin
   // bir renk ile boyanmalı — bu Osmanlı kırmızısı olabilir." AYNI `devlet`
@@ -2764,7 +2927,7 @@ harita.on("load", function () {
   // kaybolmasın — yalnız SINIRI Osmanlı kırmızısıyla kalınlaşıp belirginleşir.
   // Varsayılan filtre HİÇBİR ŞEYLE eşleşmez (`__yok__`) — filtre boş
   // bırakılsaydı MapLibre TÜM yabancı devletleri kırmızı çizerdi.
-  harita.addLayer({ id: "devlet-odak-vurgu", type: "line", source: "devlet",
+  harita.addLayer({ id: "devlet-odak-vurgu", type: "line", source: "devlet-kenar",
     filter: ["==", ["get", "id"], "__yok__"],
     paint: { "line-color": "#8e0b22", "line-width": 3.5, "line-opacity": 0.95 } });
 
@@ -2786,7 +2949,9 @@ harita.on("load", function () {
   // dolgunun altında kaldığı için silinir. Union'ın görsel karşılığı budur ve
   // 442 dönem için ek geometri üretmeye gerek kalmaz.
   harita.addSource("imparatorluk", agirKaynak());
-  harita.addLayer({ id: "imparatorluk-hale", type: "line", source: "imparatorluk",
+  harita.addSource("imparatorluk-kenar", agirKaynak());
+  kenarBagla("imparatorluk");
+  harita.addLayer({ id: "imparatorluk-hale", type: "line", source: "imparatorluk-kenar",
     layout: { "line-cap": "round", "line-join": "round" },
     // Kalınlık 7 → 3.5 (kullanıcı: "yarı yarıya inceltelim"). Hale dolgunun
     // ALTINDA çizildiği için görünen kısım kalınlığın yarısı; yani ekranda
@@ -2908,6 +3073,8 @@ harita.on("load", function () {
     paint: { "fill-color": ["coalesce", ["get", "renk"], TABI_RENK], "fill-opacity": 1 } });
 
   harita.addSource("osmanli", agirKaynak());
+  harita.addSource("osmanli-kenar", agirKaynak());
+  kenarBagla("osmanli");
   harita.addLayer({ id: "osmanli-dolgu", type: "fill", source: "osmanli",
     paint: { "fill-color": "#8e0b22", "fill-opacity": 1 } });
   // Petek modunda iç çizgiler görünmesin diye çizgi katmanı yok; dolgu kendi
@@ -2916,7 +3083,7 @@ harita.on("load", function () {
   // doğrudan idare hattı ZOOMLA KALINLAŞIR, renk AYNI kalır (#4d0713). Dünya
   // kadrajında (zoom ≤3) eski 1,8 px — küçük ölçekte kalın hat kıyıyı boğar;
   // bölge ölçeğinde (zoom 6) 2,6 px, şehir ölçeğinde (zoom ≥9) 3,6 px.
-  harita.addLayer({ id: "osmanli-cizgi", type: "line", source: "osmanli",
+  harita.addLayer({ id: "osmanli-cizgi", type: "line", source: "osmanli-kenar",
     paint: { "line-color": "#4d0713",
              "line-width": ["interpolate", ["linear"], ["zoom"], 3, 1.8, 6, 2.6, 9, 3.6] } });
   // Himaye iç şeridi — ③, SIRA ŞARTI ③ yukarıda: `osmanli-cizgi`nin ÜSTÜNDE.
@@ -3632,6 +3799,7 @@ harita.on("load", function () {
   // kurulum yarıda, `atlas-hazir` hiç gelmez, perde kalkmaz. Bir AYARIN
   // kusuru siteyi açılmaz kılmamalı.
   try { bVeriKapisi(); } catch (e) { console.error("Ⓑ veri kapısı kurulamadı:", e); }
+  harita.on("styledata", kenarGorunurlukIzle);
   try { dolguHepAcik(); } catch (e) { console.error("Ⓑ dolgu yüklenemedi:", e); }   // 5GUN-B-1118: dolgu hep açık
 
   var lejant = document.createElement("div");
