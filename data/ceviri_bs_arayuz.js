@@ -957,6 +957,7 @@ Ceviri.ekle("bs","arayuz",{
 "Güvensiz kaynak":["Nepouzdan izvor", "d6fddfaf"],
 "Habsburg idaresi":["Habsburška uprava", "43dd5a3e"],
 "Hangi devletin kronolojisi?":["Hronologija koje države?", "220604cb"],
+"Hangi siteden geldiğinizi, sonuç vermeyen aramalarınızı ve sayfada oluşan hataları da kaydederiz.":["Bilježimo i s koje stranice ste došli, vaše pretrage bez rezultata i greške koje nastanu na stranici.", "e090935d"],
 "Hanlıklar":["Kanati", "fa5cb8a3"],
 "Hareket biçimi":["Način kretanja", "dd52ad6d"],
 "Hareket biçimi: eğik atış uzaklaşıp yaklaşarak gider, yatay düz kayar.":["Način kretanja: kosi hitac ide udaljavajući se pa približavajući, vodoravni klizi ravno.", "0ce56d5d"],

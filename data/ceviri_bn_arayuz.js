@@ -977,6 +977,7 @@ Ceviri.ekle("bn","arayuz",{
 "Güvensiz kaynak":["অনির্ভরযোগ্য সূত্র", "d6fddfaf"],
 "Habsburg idaresi":["হাবসবুর্গ শাসন", "43dd5a3e"],
 "Hangi devletin kronolojisi?":["কোন রাষ্ট্রের কালপঞ্জি?", "220604cb"],
+"Hangi siteden geldiğinizi, sonuç vermeyen aramalarınızı ve sayfada oluşan hataları da kaydederiz.":["আপনি কোন ওয়েবসাইট থেকে এসেছেন, আপনার যেসব অনুসন্ধানে কোনো ফল মেলেনি এবং পৃষ্ঠায় ঘটা ত্রুটিগুলোও আমরা নথিভুক্ত করি।", "e090935d"],
 "Hanlıklar":["খানাত", "fa5cb8a3"],
 "Hareket biçimi":["চলনের ধরন", "dd52ad6d"],
 "Hareket biçimi: eğik atış uzaklaşıp yaklaşarak gider, yatay düz kayar.":["চলনের ধরন: তির্যক নিক্ষেপ দূরে গিয়ে কাছে আসে, অনুভূমিক সোজা সরে।", "0ce56d5d"],

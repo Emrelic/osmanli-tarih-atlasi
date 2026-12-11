@@ -1029,6 +1029,7 @@ Ceviri.ekle("en","arayuz",{
 "Güvensiz kaynak":["Unreliable source", "d6fddfaf"],
 "Habsburg idaresi":["Habsburg rule", "43dd5a3e"],
 "Hangi devletin kronolojisi?":["Whose chronology?", "220604cb"],
+"Hangi siteden geldiğinizi, sonuç vermeyen aramalarınızı ve sayfada oluşan hataları da kaydederiz.":["We also record which website you came from, your searches that returned no results, and errors that occur on the page.", "e090935d"],
 "Hanlıklar":["Khanates", "fa5cb8a3"],
 "Hareket biçimi":["Movement mode", "dd52ad6d"],
 "Hareket biçimi: eğik atış uzaklaşıp yaklaşarak gider, yatay düz kayar.":["Movement mode: arc flight moves by zooming out and in, horizontal pans straight.", "0ce56d5d"],

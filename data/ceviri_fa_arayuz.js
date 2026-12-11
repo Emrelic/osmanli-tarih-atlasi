@@ -979,6 +979,7 @@ Ceviri.ekle("fa","arayuz",{
 "Güvensiz kaynak":["منبع نامعتبر", "d6fddfaf"],
 "Habsburg idaresi":["اداره هابسبورگ", "43dd5a3e"],
 "Hangi devletin kronolojisi?":["گاهشماری کدام دولت؟", "220604cb"],
+"Hangi siteden geldiğinizi, sonuç vermeyen aramalarınızı ve sayfada oluşan hataları da kaydederiz.":["همچنین ثبت می‌کنیم که از کدام وب‌سایت آمده‌اید، جست‌وجوهای بی‌نتیجهٔ شما و خطاهایی که در صفحه رخ می‌دهد.", "e090935d"],
 "Hanlıklar":["خان‌نشین‌ها", "fa5cb8a3"],
 "Hareket biçimi":["شیوهٔ حرکت", "dd52ad6d"],
 "Hareket biçimi: eğik atış uzaklaşıp yaklaşarak gider, yatay düz kayar.":["شیوهٔ حرکت: پرتاب مایل با دور و نزدیک‌شدن می‌رود، افقی صاف می‌لغزد.", "0ce56d5d"],

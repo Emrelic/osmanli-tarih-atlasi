@@ -979,6 +979,7 @@ Ceviri.ekle("hi","arayuz",{
 "Güvensiz kaynak":["अविश्वसनीय स्रोत", "d6fddfaf"],
 "Habsburg idaresi":["हाब्सबर्ग शासन", "43dd5a3e"],
 "Hangi devletin kronolojisi?":["किस राज्य का कालक्रम?", "220604cb"],
+"Hangi siteden geldiğinizi, sonuç vermeyen aramalarınızı ve sayfada oluşan hataları da kaydederiz.":["हम यह भी दर्ज करते हैं कि आप किस वेबसाइट से आए, आपकी वे खोजें जिनका कोई परिणाम नहीं मिला, और पृष्ठ पर होने वाली त्रुटियाँ।", "e090935d"],
 "Hanlıklar":["ख़ानत", "fa5cb8a3"],
 "Hareket biçimi":["गति का तरीका", "dd52ad6d"],
 "Hareket biçimi: eğik atış uzaklaşıp yaklaşarak gider, yatay düz kayar.":["गति का तरीका: तिरछी उड़ान दूर जाकर पास आती है, क्षैतिज सीधा सरकता है।", "0ce56d5d"],

@@ -53,4 +53,10 @@ Kaynak: Emre ile bu oturumdaki konuşma. Konu: BORC-DEFTERI A21.
   29 dile çevrildi; onay sürümlü (`ka_cerez_surum` = 2, eski "Kabul" yeniden sorulur, cevap gelene kadar kayıt yok); tarayıcı ve
   işletim sistemi adı (sürümsüz); `tik` olayı: `harita|<devlet>|<şehir>` ya da `dugme|<kimlik>` (koordinat ve düğme yazısı yok).
   `supabase/gunluk_g1.sql`in 2. aşama hâli 11 Aralık 2026'da Supabase'te (yeni biçimli `ziyaret_kaydet` çağrısı 204 döndü).
-- 3. aşama (başlamadı): geliş kaynağı, bulunamayan aramalar, üye olma oranı, hata kaydı.
+- 3. aşama (yazıldı 11 Aralık 2026, dal `ziyaretci-hata-kaynak-1211`; Emre: "3. aşamaya başla"): onay sürümü 3 (metne bir cümle
+  eklendi, 29 dil; gizlilik §8'e üç satır). `kaynak`: yalnız alan adı, `dogrudan` ya da `etiket:<utm_source>`, sekme başına bir kez.
+  `bosarama`: yalnız SONUÇ VERMEYEN arama (şehir, kronoloji, devlet seçici, kaynakça, anlaşılmayan tarih), en çok 60 karakter;
+  "@" ya da 7+ rakam taşıyan metin tarayıcıda elenir. `hata`: yalnız kendi dosyalarımız, ileti + dosya + satır, adres/e-posta silinir,
+  sayfa başına en çok 10; `js/ziyaret.js` son betik olduğu ve izin beklediği için açılıştaki hatalar YAKALANMAZ.
+  Üye olma oranı = dönem başında üye olmayan, istatistiğe izin vermiş kişilerden hesap açanlar; yeni hesap sayısı herkesi kapsar.
+  `supabase/gunluk_g1.sql`in 3. aşama hâli henüz Supabase'te koşturulmadı (koşmadan yayına girerse yeni olaylar sessizce atlanır).

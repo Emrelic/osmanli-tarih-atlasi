@@ -979,6 +979,7 @@ Ceviri.ekle("zh","arayuz",{
 "Güvensiz kaynak":["不可靠史料", "d6fddfaf"],
 "Habsburg idaresi":["哈布斯堡统治", "43dd5a3e"],
 "Hangi devletin kronolojisi?":["哪个国家的编年史？", "220604cb"],
+"Hangi siteden geldiğinizi, sonuç vermeyen aramalarınızı ve sayfada oluşan hataları da kaydederiz.":["我们还会记录您从哪个网站访问、您没有结果的搜索以及页面上发生的错误。", "e090935d"],
 "Hanlıklar":["汗国", "fa5cb8a3"],
 "Hareket biçimi":["移动方式", "dd52ad6d"],
 "Hareket biçimi: eğik atış uzaklaşıp yaklaşarak gider, yatay düz kayar.":["移动方式：斜抛是拉远再拉近地前进，水平是平滑滑动。", "0ce56d5d"],

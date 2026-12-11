@@ -1029,6 +1029,7 @@ Ceviri.ekle("fr","arayuz",{
 "Güvensiz kaynak":["Source non fiable", "d6fddfaf"],
 "Habsburg idaresi":["Administration habsbourgeoise", "43dd5a3e"],
 "Hangi devletin kronolojisi?":["La chronologie de quel État ?", "220604cb"],
+"Hangi siteden geldiğinizi, sonuç vermeyen aramalarınızı ve sayfada oluşan hataları da kaydederiz.":["Nous enregistrons aussi le site d'où vous venez, vos recherches sans résultat et les erreurs survenues sur la page.", "e090935d"],
 "Hanlıklar":["Khanats", "fa5cb8a3"],
 "Hareket biçimi":["Mode de déplacement", "dd52ad6d"],
 "Hareket biçimi: eğik atış uzaklaşıp yaklaşarak gider, yatay düz kayar.":["Mode de déplacement : le vol oblique s'éloigne puis se rapproche, l'horizontal glisse en ligne droite.", "0ce56d5d"],

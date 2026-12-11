@@ -69,6 +69,19 @@
     return "Haritaya tıkladı: " + ([p[2], devletYaz(p[1])].filter(Boolean).join(", ") || "boş alan");
   }
 
+  function kaynakYaz(a) {
+    a = String(a || "");
+    return a === "dogrudan" ? "Doğrudan ya da bilinmiyor" : a.indexOf("etiket:") === 0 ? "Etiketli bağlantı: " + a.slice(7) : a;
+  }
+  var KUTU_AD = { yer: "şehir", kronoloji: "kronoloji", devlet: "devlet seçici", kaynakca: "kaynakça", tarih: "tarih" };
+  function aramaYaz(a) {
+    a = String(a || ""); var i = a.indexOf("|");
+    return i < 0 ? a : "“" + a.slice(i + 1) + "” (" + (KUTU_AD[a.slice(0, i)] || a.slice(0, i)) + ")";
+  }
+  var AYRINTI_YAZ = { tik: tikYaz, kaynak: function (a) { return "Geldiği yer: " + kaynakYaz(a); },
+    bosarama: function (a) { return "Sonuçsuz arama: " + aramaYaz(a); }, hata: function (a) { return "Sayfa hatası: " + hataYaz(a); } };
+  function hataYaz(a) { return String(a || "").replace(/^yuklenemedi @ /, "Dosya yüklenemedi: "); }
+
   function giris(mesaj) {
     temizle(govde);
     var f = el("form", "giris");
@@ -193,7 +206,7 @@
       d.appendChild(el("summary", null, tarihYaz(z.bas) + " · " + sureYaz(z.kalma_sn) + " · " + sayi(z.tik) + " tıklama" + (ozetBilgi(z) ? " · " + ozetBilgi(z) : "")));
       var ul = el("ul");
       z.olaylar.forEach(function (e) {
-        ul.appendChild(el("li", null, tarihYaz(e.z, true) + "  " + (e.o === "tik" ? tikYaz(e.a) : (OLAY_AD[e.o] || e.o) + (e.a ? ": " + e.a : ""))));
+        ul.appendChild(el("li", null, tarihYaz(e.z, true) + "  " + (AYRINTI_YAZ[e.o] ? AYRINTI_YAZ[e.o](e.a) : (OLAY_AD[e.o] || e.o) + (e.a ? ": " + e.a : ""))));
       });
       d.appendChild(ul); kutu.appendChild(d);
     });
@@ -227,12 +240,18 @@
     kart(kk, sayi(o.toplam_olay), "kayıtlı olay");
     kart(kk, sayi(o.oynat), "oynat tıklaması");
     kart(kk, sayi(o.tik), "harita ve düğme tıklaması");
+    kart(kk, sayi(o.yeni_uye), "yeni hesap (" + sayi(o.yeni_uye_dogrulanan) + " e-postası doğrulanmış)");
+    kart(kk, o.uye_aday ? "%" + (o.uye_olan / o.uye_aday * 100).toLocaleString("tr-TR", { maximumFractionDigits: 1 }) : "—",
+      "üye olma oranı (" + sayi(o.uye_olan) + " / " + sayi(o.uye_aday) + ")");
+    kart(kk, sayi(o.hata_sayisi), "sayfa hatası");
     govde.appendChild(kk);
     govde.appendChild(kisiListesi(kisiler));
 
     var iz = el("div", "izgara");
     iz.appendChild(liste("Kaç kez geldiler (kişi sayısı)", o.siklik, function (x) { return x.ad; }, function (x) { return x.kisi; }));
     iz.appendChild(liste("Günlük tekil ziyaretçi", o.gunluk, function (x) { return x.gun; }, function (x) { return x.ziyaretci; }, null, true));
+    iz.appendChild(liste("Nereden geldiler (kişi sayısı)", o.kaynak, function (x) { return kaynakYaz(x.ad); }, function (x) { return x.kisi; }, null, true));
+    iz.appendChild(liste("Sonuç vermeyen aramalar (kişi sayısı)", o.bosarama, function (x) { return aramaYaz(x.ad); }, function (x) { return x.kisi; }, null, true));
     iz.appendChild(liste("Ülke (kaba)", o.ulke, function (x) { return ulkeAdi(x.ad); }, function (x) { return x.kisi; }));
     iz.appendChild(liste("Cihaz", o.cihaz, function (x) { return CIHAZ_AD[x.ad] || x.ad; }, function (x) { return x.kisi; }));
     iz.appendChild(liste("Tarayıcı", o.tarayici, function (x) { return TARAYICI_AD[x.ad] || x.ad; }, function (x) { return x.kisi; }));
@@ -243,12 +262,16 @@
     iz.appendChild(liste("Dil", o.dil, function (x) { return x.ad; }, function (x) { return x.kisi; }));
     iz.appendChild(liste("Uçuş kipi", o.ucus, function (x) { return x.ad; }, function (x) { return x.adet; }));
     iz.appendChild(liste("En çok bakılan maddeler", o.madde, function (x) { return x.ad; }, function (x) { return x.adet; }, null, true));
+    iz.appendChild(liste("Sayfa hataları (kişi sayısı)", o.hata, function (x) {
+      return hataYaz(x.ad) + " · " + sayi(x.adet) + " kez · son " + tarihYaz(x.son) + (x.tarayici ? " · " + x.tarayici : "");
+    }, function (x) { return x.kisi; }, null, true));
     iz.appendChild(liste("Giriş yapan üyeler (olay sayısı)", o.uyeler, function (x) {
       return x.kullanici + " · " + sureYaz(x.kalma_sn) + " · son " + String(x.son || "").slice(0, 10);
     }, function (x) { return x.olay; }, null, true));
     govde.appendChild(iz);
     var not = el("p", "bilgi", "Dönem başı: " + String(o.bas || "").slice(0, 10) + " · günlük özet arşivi: " + sayi(o.arsiv_gun) + " satır. " +
-      "Ülke ve cihaz sayıları tekil kişi sayısıdır; çerezini silen ya da başka tarayıcıdan gelen yeni kişi sayılır.");
+      "Ülke ve cihaz sayıları tekil kişi sayısıdır; çerezini silen ya da başka tarayıcıdan gelen yeni kişi sayılır. " +
+      "Üye olma oranı: istatistiğe izin veren ve dönem başında üye olmayan kişilerden kaçının hesap açtığı. Yeni hesap sayısı izin vermeyenleri de kapsar.");
     govde.appendChild(not);
   }
 

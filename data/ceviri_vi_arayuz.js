@@ -957,6 +957,7 @@ Ceviri.ekle("vi","arayuz",{
 "Güvensiz kaynak":["Nguồn không đáng tin", "d6fddfaf"],
 "Habsburg idaresi":["Sự cai trị của Habsburg", "43dd5a3e"],
 "Hangi devletin kronolojisi?":["Niên biểu của quốc gia nào?", "220604cb"],
+"Hangi siteden geldiğinizi, sonuç vermeyen aramalarınızı ve sayfada oluşan hataları da kaydederiz.":["Chúng tôi cũng ghi lại trang web mà bạn đến từ đó, các tìm kiếm không có kết quả của bạn và các lỗi xảy ra trên trang.", "e090935d"],
 "Hanlıklar":["Các hãn quốc", "fa5cb8a3"],
 "Hareket biçimi":["Kiểu di chuyển", "dd52ad6d"],
 "Hareket biçimi: eğik atış uzaklaşıp yaklaşarak gider, yatay düz kayar.":["Kiểu di chuyển: bay vòng cung thì thu nhỏ rồi phóng to, chế độ ngang thì trượt thẳng.", "0ce56d5d"],

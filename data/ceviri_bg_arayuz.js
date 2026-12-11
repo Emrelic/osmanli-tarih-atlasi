@@ -970,6 +970,7 @@ Ceviri.ekle("bg","arayuz",{
 "Güvensiz kaynak":["Ненадежден източник", "d6fddfaf"],
 "Habsburg idaresi":["Хабсбургско управление", "43dd5a3e"],
 "Hangi devletin kronolojisi?":["Хронология на коя държава?", "220604cb"],
+"Hangi siteden geldiğinizi, sonuç vermeyen aramalarınızı ve sayfada oluşan hataları da kaydederiz.":["Записваме също от кой сайт идвате, търсенията ви без резултат и грешките, възникнали на страницата.", "e090935d"],
 "Hanlıklar":["Ханства", "fa5cb8a3"],
 "Hareket biçimi":["Начин на движение", "dd52ad6d"],
 "Hareket biçimi: eğik atış uzaklaşıp yaklaşarak gider, yatay düz kayar.":["Начин на движение: наклоненият ход се отдалечава и приближава, хоризонталният се плъзга равно.", "0ce56d5d"],

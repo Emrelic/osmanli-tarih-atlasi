@@ -1029,6 +1029,7 @@ Ceviri.ekle("ar","arayuz",{
 "Güvensiz kaynak":["مصدر غير موثوق", "d6fddfaf"],
 "Habsburg idaresi":["الإدارة الهابسبورغية", "43dd5a3e"],
 "Hangi devletin kronolojisi?":["تسلسل أي دولة الزمني؟", "220604cb"],
+"Hangi siteden geldiğinizi, sonuç vermeyen aramalarınızı ve sayfada oluşan hataları da kaydederiz.":["نسجّل أيضًا الموقع الذي أتيتم منه، وعمليات بحثكم التي لم تُظهر نتائج، والأخطاء التي تحدث في الصفحة.", "e090935d"],
 "Hanlıklar":["الخانات", "fa5cb8a3"],
 "Hareket biçimi":["نمط الحركة", "dd52ad6d"],
 "Hareket biçimi: eğik atış uzaklaşıp yaklaşarak gider, yatay düz kayar.":["نمط الحركة: الرمية المنحنية تبتعد وتقترب، والأفقي ينزلق مستقيمًا.", "0ce56d5d"],

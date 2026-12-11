@@ -3,11 +3,12 @@
 //
 // NE YAPAR: izin veren ziyaretçinin kaba kullanımını (açılış, bakılan madde, oynat,
 // uçuş kipi, dil, cihaz türü, sitede kalma süresi; 11 Aralık 2026'dan beri tarayıcı ve işletim
-// sistemi adı, haritada tıklanan devlet/şehir, basılan düğmenin kimliği) rastgele bir takma numarayla
+// sistemi adı, haritada tıklanan devlet/şehir, basılan düğmenin kimliği, gelinen sitenin alan adı, sonuç
+// vermeyen arama, sayfa hatası) rastgele bir takma numarayla
 // Supabase `ziyaret_kaydet()` işlevine toplu gönderir (supabase/gunluk_g1.sql).
 //
 // NE YAPMAZ: IP, ad, e-posta, telefon, makine adı, parmak izi, ziyaretçinin şehri, tıklama koordinatı,
-// telefon modeli, düğme YAZISI (üye adı taşıyabilir) toplamaz.
+// telefon modeli, düğme YAZISI (üye adı taşıyabilir), gelinen sayfanın tam adresi, SONUÇ VEREN arama toplamaz.
 // Ülkeyi SUNUCU ön kapısı verir (ham IP okunmaz); yoksa saat-dilimi tahmini (ZIYARETCI.ulke).
 //
 // İZİN: ilk açılışta Kabul / Reddet. Reddeden, ya da tarayıcısı "İzleme" (DNT) diyen
@@ -126,7 +127,7 @@
   if (/[?&]cerez=sifirla/.test(q)) { LS.del("ka_cerez"); }
 
   // ─── İzin ────────────────────────────────────────────────────────────────
-  var IZIN_SURUM = "2";                            // 2 = 11 Aralık 2026: tarayıcı, işletim sistemi, tıklama
+  var IZIN_SURUM = "3";                            // 2 = tarayıcı, işletim sistemi, tıklama · 3 = geliş kaynağı, boş arama, hata (11 Aralık 2026)
   var izin = LS.get("ka_cerez");                  // "evet" | "hayir" | null (sorulmadı)
   if (izin === "evet" && LS.get("ka_cerez_surum") !== IZIN_SURUM) izin = null;   // dar kapsamlı eski onay: yeniden sor
   var dnt = navigator.doNotTrack === "1" || window.doNotTrack === "1";
@@ -224,6 +225,98 @@
     if (ad) tikEkle("dugme|" + ad);
   }
 
+  // ─── Geliş kaynağı (3. aşama) ────────────────────────────────────────────
+  // Yalnız ALAN ADI ("google.com"); tam adres ve arama sözü gönderilmez. Sekme başına bir kez.
+  // Paylaşılan bağlantıya ?utm_source=okul eklenirse "etiket:okul" yazılır (WhatsApp gibi uygulamalar kaynak bildirmez).
+  function kaynakYaz() {
+    if (SS.get("ka_kaynak")) return;
+    SS.set("ka_kaynak", "1");
+    var u = (/[?&]utm_source=([A-Za-z0-9_.-]{1,40})/.exec(q) || [])[1];
+    if (u) { ekle("kaynak", "etiket:" + u.toLowerCase()); return; }
+    var ev = "";
+    try { ev = document.referrer ? new URL(document.referrer).hostname.toLowerCase().replace(/^www\./, "") : ""; } catch (e) {}
+    if (!ev) { ekle("kaynak", "dogrudan"); return; }
+    if (ev === location.hostname.replace(/^www\./, "") || ev === "kronoatlas.com" || ev === "emrelic.github.io") return;   // kendi sayfamız
+    ekle("kaynak", ev.slice(0, 100));
+  }
+
+  // ─── Sonuç vermeyen arama ────────────────────────────────────────────────
+  // Kutuların "sonuç yok" hâli DOM'dan okunur. Sonuç VEREN arama kaydedilmez. Yazma bitsin diye 1,5 sn beklenir.
+  var ARAMA_KUTU = [
+    ["#yer-ara-giris", "yer", "#yer-ara-liste", ".ya-yok"],
+    ["#kr-ara", "kronoloji", "#kr-ara-sonuc.bos"],
+    ["#devlet-secici-ara", "devlet", "#devlet-secici-liste", ".dss-bulunamadi"],
+    [".kci-ara", "kaynakca", ".kci-liste", ".kci-yok"]
+  ];
+  var aramaGoruldu = {}, aramaSayisi = 0, aramaZaman = null;
+  function aramaEkle(kutu, metin) {
+    metin = String(metin || "").replace(/[|\s]+/g, " ").trim().slice(0, 60);
+    // E-posta ve telefon/kimlik numarasına benzeyen metin hiç gönderilmez
+    if (metin.length < 2 || /@/.test(metin) || /\d{7,}/.test(metin.replace(/[\s().+-]/g, ""))) return;
+    var a = kutu + "|" + metin.toLocaleLowerCase("tr");
+    if (aramaGoruldu[a] || aramaSayisi >= 50) return;
+    aramaGoruldu[a] = 1; aramaSayisi++;
+    ekle("bosarama", a);
+  }
+  function aramaBak(g) {
+    for (var i = 0; i < ARAMA_KUTU.length; i++) {
+      var k = ARAMA_KUTU[i];
+      if (!g.matches(k[0])) continue;
+      var yer = document.querySelector(k[2]);
+      if (yer && (!k[3] || yer.querySelector(k[3]))) aramaEkle(k[1], g.value);
+      return;
+    }
+  }
+  function aramaKur() {
+    document.addEventListener("input", function (ev) {
+      var g = ev.target;
+      if (!g || !g.matches || !g.matches(ARAMA_KUTU.map(function (k) { return k[0]; }).join(","))) return;
+      clearTimeout(aramaZaman);
+      aramaZaman = setTimeout(function () { aramaBak(g); }, 1500);
+    }, true);
+    // Enter: beklemeden bak. Anlaşılmayan tarih ayrı kutudur ve ancak Enter'dan sonra belli olur.
+    document.addEventListener("keydown", function (ev) {
+      var g = ev.target;
+      if (ev.key !== "Enter" || !g || !g.matches) return;
+      var v = g.value, tarih = g.id === "tarihe-git-giris" || (g.id === "yer-ara-giris" && window.ATLAS_TELEFON && /\d/.test(v));
+      if (tarih) {
+        clearTimeout(aramaZaman);
+        setTimeout(function () { if (document.querySelector("#tarihe-git-durum.tarihe-git-uyari")) aramaEkle("tarih", v); }, 1500);
+      } else if (g.matches("#yer-ara-giris")) { clearTimeout(aramaZaman); aramaBak(g); }
+    }, true);
+  }
+
+  // ─── Sayfa hatası ────────────────────────────────────────────────────────
+  // Yalnız kendi dosyalarımızın hatası: kısa ileti + dosya adı + satır. Adresler ve e-postalar iletiden silinir.
+  var hataGoruldu = {}, hataSayisi = 0;
+  function hataEkle(ileti, dosya, satir) {
+    ileti = String(ileti || "").replace(/\S+@\S+/g, "…").replace(/\b[a-z-]+:\/\/\S+/gi, "…").replace(/\s+/g, " ").trim().slice(0, 160);
+    if (!ileti || /^Script error\.?$/i.test(ileti)) return;
+    var ad = "";
+    if (dosya) {
+      try { var u = new URL(dosya, location.href); if (u.origin !== location.origin) return; ad = u.pathname.split("/").slice(-2).join("/"); } catch (e) { return; }
+    }
+    var a = ileti + (ad ? " @ " + ad + (satir ? ":" + satir : "") : "");
+    if (hataGoruldu[a] || hataSayisi >= 10) return;
+    hataGoruldu[a] = 1; hataSayisi++;
+    ekle("hata", a);
+  }
+  function hataKur() {
+    window.addEventListener("error", function (ev) {
+      var h = ev.target;
+      if (h && h !== window && h.tagName) {          // dosya yüklenemedi (betik ya da stil)
+        if (h.tagName === "SCRIPT" || h.tagName === "LINK") hataEkle("yuklenemedi", h.src || h.href);
+        return;
+      }
+      if (ev.filename) hataEkle(ev.message, ev.filename, ev.lineno);
+    }, true);
+    window.addEventListener("unhandledrejection", function (ev) {
+      var r = ev.reason, yer = /((?:https?:\/\/)[^\s()]+?):(\d+):\d+/.exec((r && r.stack) || "");
+      if (r && r.name === "AbortError") return;      // yarıda bırakılan indirme: hata değil
+      hataEkle((r && (r.message || r.name)) || r, yer && yer[1], yer && yer[2]);
+    });
+  }
+
   var baslatZamani = 0;
   function baslat() {
     baslatZamani = Date.now();
@@ -231,8 +324,11 @@
       kisiNo = rastgele(24);
       LS.set("ka_kisi", kisiNo);
     }
+    hataKur();
+    kaynakYaz();
     if (ana) {
       ekle("acilis");
+      aramaKur();
       ucusKontrol();
       var son = LS.get("ka_son_dil"), d = dilKodu();
       if (son !== d) { LS.set("ka_son_dil", d); ekle("dil", d); }
@@ -292,9 +388,10 @@
     kap.id = "ka-cerez";
     kap.setAttribute("aria-label", T("İstatistik bildirimi"));
     var p = document.createElement("div");
-    // Üç ayrı çeviri anahtarı (js/ceviri.js cümle cümle eşler; rakam "#" şablonudur)
+    // Dört ayrı çeviri anahtarı (js/ceviri.js cümle cümle eşler; rakam "#" şablonudur)
     p.textContent = T("Siteyi geliştirmek için ziyaretleri kaydederiz: baktığınız madde, haritada tıkladığınız devlet ve şehir, bastığınız düğmeler, kalma süresi, dil, ülke, tarayıcı ve cihaz türü.") + " " +
       T("Tarayıcınıza yazılan rastgele bir numarayla yeniden geldiğinizi tanırız; giriş yaptıysanız kayıtlar hesabınıza bağlanır.") + " " +
+      T("Hangi siteden geldiğinizi, sonuç vermeyen aramalarınızı ve sayfada oluşan hataları da kaydederiz.") + " " +
       T("IP adresiniz saklanmaz, veriler reklam için kullanılmaz. Kayıtlar 12 ay tutulur.");
     var a = document.createElement("a");
     a.href = "gizlilik/#istatistik"; a.textContent = " " + T("Ayrıntı");

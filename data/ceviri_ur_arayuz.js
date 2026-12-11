@@ -977,6 +977,7 @@ Ceviri.ekle("ur","arayuz",{
 "Güvensiz kaynak":["ناقابلِ اعتماد ماخذ", "d6fddfaf"],
 "Habsburg idaresi":["ہیبسبرگ انتظامیہ", "43dd5a3e"],
 "Hangi devletin kronolojisi?":["کس ریاست کی تاریخ؟", "220604cb"],
+"Hangi siteden geldiğinizi, sonuç vermeyen aramalarınızı ve sayfada oluşan hataları da kaydederiz.":["ہم یہ بھی ریکارڈ کرتے ہیں کہ آپ کس ویب سائٹ سے آئے، آپ کی وہ تلاشیں جن کا کوئی نتیجہ نہیں نکلا، اور صفحے پر پیش آنے والی خرابیاں۔", "e090935d"],
 "Hanlıklar":["خانیتیں", "fa5cb8a3"],
 "Hareket biçimi":["حرکت کا طریقہ", "dd52ad6d"],
 "Hareket biçimi: eğik atış uzaklaşıp yaklaşarak gider, yatay düz kayar.":["حرکت کا طریقہ: ترچھی پرواز دور ہو کر قریب آتی ہے، افقی سیدھی سرکتی ہے۔", "0ce56d5d"],

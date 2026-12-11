@@ -977,6 +977,7 @@ Ceviri.ekle("el","arayuz",{
 "Güvensiz kaynak":["Αναξιόπιστη πηγή", "d6fddfaf"],
 "Habsburg idaresi":["Διοίκηση των Αψβούργων", "43dd5a3e"],
 "Hangi devletin kronolojisi?":["Χρονολογία ποιου κράτους;", "220604cb"],
+"Hangi siteden geldiğinizi, sonuç vermeyen aramalarınızı ve sayfada oluşan hataları da kaydederiz.":["Καταγράφουμε επίσης από ποιον ιστότοπο ήρθατε, τις αναζητήσεις σας χωρίς αποτελέσματα και τα σφάλματα που προκύπτουν στη σελίδα.", "e090935d"],
 "Hanlıklar":["Χανάτα", "fa5cb8a3"],
 "Hareket biçimi":["Τρόπος κίνησης", "dd52ad6d"],
 "Hareket biçimi: eğik atış uzaklaşıp yaklaşarak gider, yatay düz kayar.":["Τρόπος κίνησης: η λοξή βολή πηγαίνει απομακρυνόμενη και πλησιάζοντας, η οριζόντια ολισθαίνει ευθεία.", "0ce56d5d"],

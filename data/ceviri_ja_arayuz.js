@@ -979,6 +979,7 @@ Ceviri.ekle("ja","arayuz",{
 "Güvensiz kaynak":["信頼できない出典", "d6fddfaf"],
 "Habsburg idaresi":["ハプスブルク統治", "43dd5a3e"],
 "Hangi devletin kronolojisi?":["どの国家の年表か?", "220604cb"],
+"Hangi siteden geldiğinizi, sonuç vermeyen aramalarınızı ve sayfada oluşan hataları da kaydederiz.":["また、どのサイトから来られたか、結果が見つからなかった検索、ページで発生したエラーも記録します。", "e090935d"],
 "Hanlıklar":["ハン国", "fa5cb8a3"],
 "Hareket biçimi":["移動方式", "dd52ad6d"],
 "Hareket biçimi: eğik atış uzaklaşıp yaklaşarak gider, yatay düz kayar.":["移動方式: 弧状移動は引いてから寄りながら進み、水平移動はまっすぐ滑る。", "0ce56d5d"],

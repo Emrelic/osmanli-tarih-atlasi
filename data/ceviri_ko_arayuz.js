@@ -954,6 +954,7 @@ Ceviri.ekle("ko","arayuz",{
 "Güvensiz kaynak":["신뢰할 수 없는 출처", "d6fddfaf"],
 "Habsburg idaresi":["합스부르크 통치", "43dd5a3e"],
 "Hangi devletin kronolojisi?":["어느 국가의 연표를 볼까요?", "220604cb"],
+"Hangi siteden geldiğinizi, sonuç vermeyen aramalarınızı ve sayfada oluşan hataları da kaydederiz.":["또한 어느 사이트에서 오셨는지, 결과가 없었던 검색어, 페이지에서 발생한 오류도 기록합니다.", "e090935d"],
 "Hanlıklar":["칸국", "fa5cb8a3"],
 "Hareket biçimi":["이동 방식", "dd52ad6d"],
 "Hareket biçimi: eğik atış uzaklaşıp yaklaşarak gider, yatay düz kayar.":["이동 방식: 포물선 비행은 멀어졌다가 가까워지며 이동하고, 수평은 곧바로 미끄러지듯 이동합니다.", "0ce56d5d"],

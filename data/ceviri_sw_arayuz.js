@@ -977,6 +977,7 @@ Ceviri.ekle("sw","arayuz",{
 "Güvensiz kaynak":["Chanzo kisichoaminika", "d6fddfaf"],
 "Habsburg idaresi":["Utawala wa Habsburg", "43dd5a3e"],
 "Hangi devletin kronolojisi?":["Kronolojia ya taifa gani?", "220604cb"],
+"Hangi siteden geldiğinizi, sonuç vermeyen aramalarınızı ve sayfada oluşan hataları da kaydederiz.":["Pia tunarekodi tovuti uliyotoka, utafutaji wako ambao haukupata matokeo, na hitilafu zinazotokea kwenye ukurasa.", "e090935d"],
 "Hanlıklar":["Khanate", "fa5cb8a3"],
 "Hareket biçimi":["Namna ya mwendo", "dd52ad6d"],
 "Hareket biçimi: eğik atış uzaklaşıp yaklaşarak gider, yatay düz kayar.":["Namna ya mwendo: mruko wa mshazari huenda kwa kuondoka na kukaribia, mlalo huteleza moja kwa moja.", "0ce56d5d"],

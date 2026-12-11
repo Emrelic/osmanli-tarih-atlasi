@@ -977,6 +977,7 @@ Ceviri.ekle("nl","arayuz",{
 "Güvensiz kaynak":["Onbetrouwbare bron", "d6fddfaf"],
 "Habsburg idaresi":["Habsburgs bestuur", "43dd5a3e"],
 "Hangi devletin kronolojisi?":["De chronologie van welke staat?", "220604cb"],
+"Hangi siteden geldiğinizi, sonuç vermeyen aramalarınızı ve sayfada oluşan hataları da kaydederiz.":["We registreren ook van welke website u komt, uw zoekopdrachten zonder resultaat en fouten die op de pagina optreden.", "e090935d"],
 "Hanlıklar":["Khanaten", "fa5cb8a3"],
 "Hareket biçimi":["Bewegingswijze", "dd52ad6d"],
 "Hareket biçimi: eğik atış uzaklaşıp yaklaşarak gider, yatay düz kayar.":["Bewegingswijze: schuine worp gaat uitzoomend en inzoomend, horizontaal glijdt recht.", "0ce56d5d"],

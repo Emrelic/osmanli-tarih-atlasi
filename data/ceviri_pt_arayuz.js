@@ -1016,6 +1016,7 @@ Ceviri.ekle("pt","arayuz",{
 "Güvensiz kaynak":["Fonte não fiável", "d6fddfaf"],
 "Habsburg idaresi":["Administração Habsburgo", "43dd5a3e"],
 "Hangi devletin kronolojisi?":["Cronologia de qual estado?", "220604cb"],
+"Hangi siteden geldiğinizi, sonuç vermeyen aramalarınızı ve sayfada oluşan hataları da kaydederiz.":["Também registamos o site de onde veio, as suas pesquisas sem resultados e os erros que ocorrem na página.", "e090935d"],
 "Hanlıklar":["Canatos", "fa5cb8a3"],
 "Hareket biçimi":["Tipo de movimento", "dd52ad6d"],
 "Hareket biçimi: eğik atış uzaklaşıp yaklaşarak gider, yatay düz kayar.":["Tipo de movimento: o lançamento oblíquo afasta-se e aproxima-se ao deslocar-se; o horizontal desliza em linha reta.", "0ce56d5d"],

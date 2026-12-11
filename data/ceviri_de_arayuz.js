@@ -998,6 +998,7 @@ Ceviri.ekle("de","arayuz",{
 "Güvensiz kaynak":["Unzuverlässige Quelle", "d6fddfaf"],
 "Habsburg idaresi":["Habsburger Herrschaft", "43dd5a3e"],
 "Hangi devletin kronolojisi?":["Chronologie welches Staates?", "220604cb"],
+"Hangi siteden geldiğinizi, sonuç vermeyen aramalarınızı ve sayfada oluşan hataları da kaydederiz.":["Wir erfassen auch, von welcher Website Sie kommen, Ihre Suchanfragen ohne Ergebnis und Fehler, die auf der Seite auftreten.", "e090935d"],
 "Hanlıklar":["Khanate", "fa5cb8a3"],
 "Hareket biçimi":["Bewegungsart", "dd52ad6d"],
 "Hareket biçimi: eğik atış uzaklaşıp yaklaşarak gider, yatay düz kayar.":["Bewegungsart: Der Bogenflug zoomt heraus und wieder hinein, horizontal gleitet geradlinig.", "0ce56d5d"],

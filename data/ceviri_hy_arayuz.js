@@ -957,6 +957,7 @@ Ceviri.ekle("hy","arayuz",{
 "Güvensiz kaynak":["Անվստահելի աղբյուր", "d6fddfaf"],
 "Habsburg idaresi":["Հաբսբուրգյան կառավարում", "43dd5a3e"],
 "Hangi devletin kronolojisi?":["Որ պետության ժամանակագրությունը։", "220604cb"],
+"Hangi siteden geldiğinizi, sonuç vermeyen aramalarınızı ve sayfada oluşan hataları da kaydederiz.":["Մենք նաև գրանցում ենք, թե որ կայքից եք եկել, ձեր՝ արդյունք չտված որոնումները և էջում առաջացող սխալները։", "e090935d"],
 "Hanlıklar":["Խանություններ", "fa5cb8a3"],
 "Hareket biçimi":["Շարժման ձև", "dd52ad6d"],
 "Hareket biçimi: eğik atış uzaklaşıp yaklaşarak gider, yatay düz kayar.":["Շարժման ձև՝ թեք նետումը գնում է հեռանալով ու մոտենալով, հորիզոնականը սահում է ուղիղ։", "0ce56d5d"],

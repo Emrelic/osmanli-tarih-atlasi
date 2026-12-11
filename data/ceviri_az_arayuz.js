@@ -977,6 +977,7 @@ Ceviri.ekle("az","arayuz",{
 "Güvensiz kaynak":["Etibarsız mənbə", "d6fddfaf"],
 "Habsburg idaresi":["Habsburq idarəsi", "43dd5a3e"],
 "Hangi devletin kronolojisi?":["Hansı dövlətin xronologiyası?", "220604cb"],
+"Hangi siteden geldiğinizi, sonuç vermeyen aramalarınızı ve sayfada oluşan hataları da kaydederiz.":["Hansı saytdan gəldiyinizi, nəticə verməyən axtarışlarınızı və səhifədə yaranan xətaları da qeyd edirik.", "e090935d"],
 "Hanlıklar":["Xanlıqlar", "fa5cb8a3"],
 "Hareket biçimi":["Hərəkət forması", "dd52ad6d"],
 "Hareket biçimi: eğik atış uzaklaşıp yaklaşarak gider, yatay düz kayar.":["Hərəkət forması: maili atış uzaqlaşıb yaxınlaşaraq gedir, üfüqi düz sürüşür.", "0ce56d5d"],

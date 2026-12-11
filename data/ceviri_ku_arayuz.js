@@ -957,6 +957,7 @@ Ceviri.ekle("ku","arayuz",{
 "Güvensiz kaynak":["Çavkaniya nepêbawer", "d6fddfaf"],
 "Habsburg idaresi":["Rêveberiya Habsburgî", "43dd5a3e"],
 "Hangi devletin kronolojisi?":["Kronolojiya kîjan dewletê?", "220604cb"],
+"Hangi siteden geldiğinizi, sonuç vermeyen aramalarınızı ve sayfada oluşan hataları da kaydederiz.":["Em her wiha tomar dikin ku hûn ji kîjan malperê hatine, lêgerînên we yên bê encam û çewtiyên ku di rûpelê de çêdibin.", "e090935d"],
 "Hanlıklar":["Xanîtî", "fa5cb8a3"],
 "Hareket biçimi":["Awayê tevgerê", "dd52ad6d"],
 "Hareket biçimi: eğik atış uzaklaşıp yaklaşarak gider, yatay düz kayar.":["Awayê tevgerê: avêtina xwar bi dûrketin û nêzîkbûnê diçe, asoyî rast dişemite.", "0ce56d5d"],

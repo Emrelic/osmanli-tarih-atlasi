@@ -977,6 +977,7 @@ Ceviri.ekle("pl","arayuz",{
 "Güvensiz kaynak":["Źródło niewiarygodne", "d6fddfaf"],
 "Habsburg idaresi":["Rządy Habsburgów", "43dd5a3e"],
 "Hangi devletin kronolojisi?":["Chronologia którego państwa?", "220604cb"],
+"Hangi siteden geldiğinizi, sonuç vermeyen aramalarınızı ve sayfada oluşan hataları da kaydederiz.":["Zapisujemy również, z jakiej strony do nas trafiono, wyszukiwania bez wyników oraz błędy występujące na stronie.", "e090935d"],
 "Hanlıklar":["Chanaty", "fa5cb8a3"],
 "Hareket biçimi":["Sposób ruchu", "dd52ad6d"],
 "Hareket biçimi: eğik atış uzaklaşıp yaklaşarak gider, yatay düz kayar.":["Sposób ruchu: lot ukośny oddala się i zbliża, poziomy sunie płasko.", "0ce56d5d"],

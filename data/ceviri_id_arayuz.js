@@ -977,6 +977,7 @@ Ceviri.ekle("id","arayuz",{
 "Güvensiz kaynak":["Sumber tidak tepercaya", "d6fddfaf"],
 "Habsburg idaresi":["Pemerintahan Habsburg", "43dd5a3e"],
 "Hangi devletin kronolojisi?":["Kronologi negara yang mana?", "220604cb"],
+"Hangi siteden geldiğinizi, sonuç vermeyen aramalarınızı ve sayfada oluşan hataları da kaydederiz.":["Kami juga mencatat dari situs mana Anda datang, pencarian Anda yang tidak memberikan hasil, dan kesalahan yang terjadi di halaman.", "e090935d"],
 "Hanlıklar":["Khanat", "fa5cb8a3"],
 "Hareket biçimi":["Cara bergerak", "dd52ad6d"],
 "Hareket biçimi: eğik atış uzaklaşıp yaklaşarak gider, yatay düz kayar.":["Cara bergerak: tembakan miring bergerak dengan menjauh dan mendekat, horizontal bergeser lurus.", "0ce56d5d"],
