@@ -23,7 +23,10 @@ Genel koordinatör: her makineye işine, yüküne, kapasitesine göre yeni iş v
 İlk iş her makinede: yarım iş listesi (devir.py olc --ad <AD>) ve ilk rapor.
 
 ## TDV Trabzon OKUNDU (MAC, Emre'nin Chrome'u, 11.12; Lowry-Emecen, DİA c.41 s.296-301)
-m-023918 metni YANLIŞ ÖZNELİ. Maddeye göre: 1346'da bir Türkmen grubu şehir önüne geldi; grubun BAŞINDAKİ Yûsuf Bey savaşta öldü, kardeşleri esir düştü; intikamını Tur Ali Bey aldı ve imparatorun kızı Despina'yı esir etti. Metin buna göre yeniden yazılır; D-R5B-1210-1 ve D-R5C-1210-1 kapanır. Aynı madde 625/1228 antlaşmasını da veriyor (D-R5B-1210-2'nin 1228 kısmı); 1297 yalnız II. Aleksios'un tahta çıkışı, surun tarihi değil.
+m-023918 metni YANLIŞ ÖZNELİ. Maddeye göre: 1346'da bir Türkmen grubu şehir önüne geldi; grubun BAŞINDAKİ Yûsuf Bey savaşta öldü, kardeşleri esir düştü; intikamını Tur Ali Bey aldı ve imparatorun kızı Despina'yı esir etti. Metin buna göre yeniden yazılır; D-R5B-1210-1 ve D-R5C-1210-1 kapanır. Aynı maddedeki 625/1228 antlaşması m-023128'e aittir; D-R5B-1210-2'nin "1228 ateşkes"i m-023132'dir ve KAPANMADI (UMIT düzeltmesi); 1297 yalnız II. Aleksios'un tahta çıkışı, surun tarihi değil.
+
+## Yeni görevler (akşam)
+UMIT: dört madde bitti (@cdcc9b2c0, KASA'da). Yeni: m-008423, m-009162, aksum "c.303", m-027669 (Ç31/Ç32), yeni dal.
 
 ## Emre kararları (11.12)
 Koşu adı "1210" kalır (karar MAC'e bırakıldı; 37-41 numaraları yarım/eski koşularda kullanılmış; C-KOSU-1210-4 kapanır) · post-it dağıtıcısı HAVVA'da kurulsun · LAB EczAsist'e.
