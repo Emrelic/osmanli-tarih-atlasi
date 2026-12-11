@@ -170,11 +170,11 @@
     },
     {
      "yol": "data/devletler.js",
-     "sha": "d3c6fbae340670bd",
-     "bayt": 6687261
+     "sha": "e5a333a0b67ddcf5",
+     "bayt": 6690582
     }
    ],
-   "bayt": 5979001
+   "bayt": 5981125
   },
   {
    "paket": "data/paket_06.js",
@@ -196,8 +196,8 @@
     },
     {
      "yol": "data/kronoloji_venedik.js",
-     "sha": "d219d4b127b86520",
-     "bayt": 84930
+     "sha": "c61ea8ed4d8fd949",
+     "bayt": 85480
     },
     {
      "yol": "data/kronoloji_iran.js",
@@ -279,8 +279,8 @@
     },
     {
      "yol": "data/kronoloji_sinir_avrupa_bati.js",
-     "sha": "934b0e3585c86a6c",
-     "bayt": 117006
+     "sha": "92ba1fca07d75b35",
+     "bayt": 116959
     },
     {
      "yol": "data/kronoloji_sinir_ortadogu.js",
@@ -339,8 +339,8 @@
     },
     {
      "yol": "data/kronoloji_hindistan.js",
-     "sha": "1303f3ee3eb43622",
-     "bayt": 113551
+     "sha": "ac03317486a2e5c1",
+     "bayt": 113807
     },
     {
      "yol": "data/kronoloji_sinir_polonya_1915.js",
@@ -708,8 +708,8 @@
    "kaynak": [
     {
      "yol": "data/yerlesimler.js",
-     "sha": "0c202b1a1da450b0",
-     "bayt": 3258995
+     "sha": "327c39ddb8d06541",
+     "bayt": 3259221
     },
     {
      "yol": "data/yerlesimler_afrika.js",
@@ -718,12 +718,12 @@
     },
     {
      "yol": "data/yerlesimler_avrupa.js",
-     "sha": "fa50aba070054a7f",
+     "sha": "6e3d9cd5570b7d01",
      "bayt": 1361581
     },
     {
      "yol": "data/yerlesimler_asya.js",
-     "sha": "29c6631b39a3d2ee",
+     "sha": "271b32f166a3f2c1",
      "bayt": 1428247
     },
     {
@@ -779,7 +779,7 @@
    "kaynak": [
     {
      "yol": "data/yerlesimler_ek7.js",
-     "sha": "ae7f1c9cac7d3d8d",
+     "sha": "b0349c57ae595dbc",
      "bayt": 128053
     },
     {
@@ -1389,8 +1389,8 @@
     },
     {
      "yol": "data/yerlesimler_once1281_yt_avrupa.js",
-     "sha": "5b9006cbfd677f60",
-     "bayt": 375305
+     "sha": "1d53f895695ab8b9",
+     "bayt": 376512
     },
     {
      "yol": "data/yerlesimler_once1281_yt_anadolu_kafkas.js",
@@ -1483,7 +1483,7 @@
      "bayt": 10147
     }
    ],
-   "bayt": 755178
+   "bayt": 755274
   },
   {
    "paket": "data/paket_25.js",
@@ -2209,8 +2209,8 @@
     },
     {
      "yol": "data/olaylar_ortacag_bizans_balkan.js",
-     "sha": "b5a500a96759ffa8",
-     "bayt": 121610
+     "sha": "9c14834f1c0a90d6",
+     "bayt": 121748
     },
     {
      "yol": "data/olaylar_ortacag_bati_avrupa.js",
