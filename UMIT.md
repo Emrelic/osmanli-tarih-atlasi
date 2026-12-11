@@ -26,3 +26,11 @@
 - Eski/çevrimdışı oturumların ekranında cevapsız kalmış soru olup olmadığı (oturum geçmişi okuma aracı yok; yalnız raporlar ve borç defteri tarandı).
 - Uzakta main'de olmayan, son 7 günde yazılmış 149 dal: UMIT'e ait olmayanlar dahil, tek tek incelenmedi (KASA kapısı).
 - Token kullanımı; denetle koşulmadı (mesai).
+
+## Ek (eski "UMIT" oturumu): dört madde BİTTİ — yukarıdaki "Süren" satırının yerine geçer
+- Dal umit-1211-dort-madde @cdcc9b2c0, itildi (ls-remote doğrulandı). KASA'ya henüz bildirilmedi.
+- m-015898 → 1868-04-13 · m-025351 → 1573-05-12 (başlıktan tahta çıkış çıkarıldı) · m-010362 → 1501-07-17 (olay günü değil, hicrî 907 ∩ 1501'in ilk günü; ic_not'ta) · m-023918 metni MAC'in TDV özetine göre yeniden yazıldı. Kaynaklar ve TDV bu turda yeniden açılmadı.
+- D-R5B-1210-1, D-R5C-1210-1 kapatıldı. D-R5B-1210-2 AÇIK: ajana göre defterdeki "1228 ateşkes" m-023132 (Latin İmparatorluğu–Bulgaristan); TDV Trabzon'daki 1228 antlaşması m-023128'e ait. GENEL.md'deki ve yukarıdaki "1228 kısmı kapanıyor" ifadesi buna göre düzeltilmeli.
+- Deftere yazılmayan bulgular (ajan bildirimi, ben doğrulamadım): Semerkant s: zinciri buhara f=1500-01-01 maddeyle uyuşmuyor · m-015898, kronoloji_habesistan_a.js'teki 13.04.1868 maddesiyle mükerrer görünüyor · Despina'yı esir alan TDV'de Tur Ali, Tahrânî'de (Yücel) Kutlu Bey · m-023128'deki "Gıyâseddin Keyhusrev" 1228 için şüpheli · CELISKI Ç29/Ç31 durumu güncellenmedi.
+- Yalnız node --check koşuldu; denetle/paketle/sürüm damgası kapıda (paket yenilenmeden sitede görünmez).
+- Bu oturum durdu.
