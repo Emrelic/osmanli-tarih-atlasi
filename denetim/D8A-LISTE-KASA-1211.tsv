@@ -1,0 +1,297 @@
+# Degismez 8a birim listesi · KASA · commit 2a1736f19 · shapely 2.1.2 · GEOS 3.13.1 · numpy 2.3.5 · python 3.14.0 · Windows-10-10.0.19045-SP0
+# govde 2026-12-11 17:31 · uret_petek 7e30df31 · bölge PENCERELİ · evren ici 294 · defter 283 · yeni 11 · kapanan 0 · evren disi 0 · olculen 816 · olculemeyen 92
+durum	birim	km	km2	yer
+DEFTER	d1812-ru-bg-prut|1812-06-23|sag|?	24.90	544	?
+DEFTER	d1812-ru-bg-prut|1856-04-26|sag|?	25.00	2236	?
+DEFTER	d1812-ru-bg-prut|1856-04-26|sag|?#2	24.90	544	?
+DEFTER	d1816-alm-ah-1|1816-05-01|sol|Bregenz	24.90	1296	Bregenz
+DEFTER	d1816-alm-ah-1|1844-01-29|sol|Bregenz	24.90	1296	Bregenz
+DEFTER	d1816-alm-ah-4|1816-05-01|sol|Innsbruck	24.90	1732	Innsbruck
+DEFTER	d1816-alm-ah-4|1816-05-01|sol|Salzburg	24.90	4104	Salzburg
+DEFTER	d1816-alm-ah-4|1844-01-29|sol|Innsbruck	24.90	1732	Innsbruck
+DEFTER	d1816-alm-ah-4|1844-01-29|sol|Salzburg	24.90	4104	Salzburg
+DEFTER	d1829-osm-rus-1|1829-09-14|sol|Hanak	12.90	8	Hanak
+DEFTER	d1829-osm-rus-1|1829-09-14|sol|Makhalak’auri	24.90	528	Makhalak’auri
+DEFTER	d1829-osm-rus-1|1878-07-12|sag|Hanak	24.60	612	Hanak
+DEFTER	d1829-osm-rus-2|1829-09-14|sag|Gümrü (Aleksandropol)	20.80	160	Gümrü (Aleksandropol)
+DEFTER	d1829-osm-rus-2|1878-07-12|sag|Gümrü (Aleksandropol)	20.80	160	Gümrü (Aleksandropol)
+DEFTER	d1844-alm-ah|1844-01-30|sol|Innsbruck	24.90	3580	Innsbruck
+DEFTER	d1844-alm-ah|1844-01-30|sol|Salzburg	24.90	4108	Salzburg
+DEFTER	d1844-alm-ah|1878-07-12|sol|Innsbruck	24.90	3580	Innsbruck
+DEFTER	d1844-alm-ah|1878-07-12|sol|Salzburg	24.90	4108	Salzburg
+DEFTER	d1856-ru-bg-prut-kuzey|1856-04-27|sag|?	24.60	560	?
+DEFTER	d1856-ru-bg-prut-kuzey|1859-02-04|sag|?	24.60	560	?
+DEFTER	d1866-it-hab-karn|1866-10-03|sol|Lienz	24.90	892	Lienz
+DEFTER	d1866-it-hab-karn|1918-11-02|sol|Lienz	24.90	892	Lienz
+DEFTER	d1878-de-ah|1878-07-13|sol|Innsbruck	24.90	3580	Innsbruck
+DEFTER	d1878-de-ah|1878-07-13|sol|Salzburg	24.90	4108	Salzburg
+DEFTER	d1878-de-ah|1918-11-10|sag|Münih	24.10	328	Münih
+DEFTER	d1878-de-ah|1918-11-10|sol|Innsbruck	24.90	3580	Innsbruck
+DEFTER	d1878-de-ah|1918-11-10|sol|Salzburg	24.90	4108	Salzburg
+DEFTER	d1890-becuanaland-almanya-swa|1915-07-08|sol|Ganzi (Ghanzi)	24.80	3620	Ganzi (Ghanzi)
+DEFTER	d1890-becuanaland-almanya-swa|1915-07-08|sol|Livingstone	24.80	344	Livingstone
+YENI	d1890-de-lu-lorraine|1890-11-23|sag|Lüksemburg	9.80	20	Lüksemburg
+YENI	d1890-de-lu-lorraine|1918-11-10|sag|Lüksemburg	9.80	20	Lüksemburg
+DEFTER	d1891-guneyrodezya-mozambik-bsac|1891-06-11|sag|Umtali (Mutare)	25.00	4128	Umtali (Mutare)
+DEFTER	d1891-guneyrodezya-mozambik-bsac|1923-09-30|sag|Umtali (Mutare)	25.00	4128	Umtali (Mutare)
+DEFTER	d1893-hab-ch-2|1893-07-21|sag|Davos	19.40	376	Davos
+DEFTER	d1893-hab-ch-2|1893-07-21|sol|Landeck	7.20	12	Landeck
+DEFTER	d1893-hab-ch-2|1918-11-10|sag|Davos	19.40	376	Davos
+DEFTER	d1893-hab-ch-2|1918-11-10|sol|Landeck	7.20	12	Landeck
+DEFTER	d1893-hab-ch-vinschgau|1893-07-21|sag|Landeck	13.00	20	Landeck
+DEFTER	d1893-hab-ch-vinschgau|1918-11-02|sag|Landeck	13.00	20	Landeck
+DEFTER	d1906-filistin-misir-hidivlik|1906-10-01|sag|?	25.00	1552	?
+DEFTER	d1906-filistin-misir-hidivlik|1906-10-01|sol|Refah	25.00	1488	Refah
+DEFTER	d1906-filistin-misir-hidivlik|1914-12-17|sag|?	25.00	1552	?
+DEFTER	d1906-filistin-misir-hidivlik|1914-12-17|sol|Refah	25.00	1488	Refah
+DEFTER	d1908-bg-bagimsiz-eski|1908-10-05|sol|Umur Fakih (Fakia)	24.70	764	Umur Fakih (Fakia)
+DEFTER	d1908-bg-bagimsiz-eski|1909-04-18|sol|Umur Fakih (Fakia)	24.70	764	Umur Fakih (Fakia)
+DEFTER	d1909-osm-bg-eski|1909-04-19|sol|Umur Fakih (Fakia)	24.70	764	Umur Fakih (Fakia)
+DEFTER	d1909-osm-bg-eski|1913-05-29|sol|Umur Fakih (Fakia)	24.70	764	Umur Fakih (Fakia)
+DEFTER	d1910-libya-tunus-osmanli|1910-05-19|sag|Nâlût	25.00	6084	Nâlût
+DEFTER	d1910-libya-tunus-osmanli|1910-05-19|sol|Bin Gerdân	15.40	296	Bin Gerdân
+DEFTER	d1910-libya-tunus-osmanli|1912-10-17|sag|Nâlût	25.00	6084	Nâlût
+DEFTER	d1910-libya-tunus-osmanli|1912-10-17|sol|Bin Gerdân	15.40	296	Bin Gerdân
+DEFTER	d1913-osm-ir-1|1913-11-17|sag|Mâku	7.60	8	Mâku
+DEFTER	d1913-osm-ir-1|1913-11-17|sol|Doğubayazıt	13.40	144	Doğubayazıt
+DEFTER	d1913-osm-ir-1|1920-04-22|sag|Mâku	7.60	8	Mâku
+DEFTER	d1913-osm-ir-1|1920-04-22|sol|Doğubayazıt	13.40	144	Doğubayazıt
+DEFTER	d1913-osm-ir-2|1913-11-17|sol|Bacirge (Esendere)	22.20	224	Bacirge (Esendere)
+DEFTER	d1913-osm-ir-2|1920-04-22|sol|Bacirge (Esendere)	22.20	224	Bacirge (Esendere)
+DEFTER	d1913-osm-ir-3|1913-11-17|sol|Gōrabī	24.90	764	Gōrabī
+DEFTER	d1913-osm-ir-3|1920-04-22|sol|Balıklı	15.10	80	Balıklı
+DEFTER	d1915-becuanaland-guneyafrika-isgal|1915-07-09|sol|Ganzi (Ghanzi)	25.00	9312	Ganzi (Ghanzi)
+DEFTER	d1915-becuanaland-guneyafrika-isgal|1915-07-09|sol|Katima Mulilo	25.00	4940	Katima Mulilo
+DEFTER	d1915-becuanaland-guneyafrika-isgal|1915-07-09|sol|Rundu	25.00	2868	Rundu
+DEFTER	d1915-becuanaland-guneyafrika-isgal|1920-12-16|sol|Ganzi (Ghanzi)	25.00	9312	Ganzi (Ghanzi)
+DEFTER	d1915-becuanaland-guneyafrika-isgal|1920-12-16|sol|Katima Mulilo	25.00	4940	Katima Mulilo
+DEFTER	d1915-becuanaland-guneyafrika-isgal|1920-12-16|sol|Rundu	25.00	2868	Rundu
+DEFTER	d1915-namrod-guneyafrika-isgal|1915-07-09|sag|Katima Mulilo	25.00	2740	Katima Mulilo
+DEFTER	d1915-namrod-guneyafrika-isgal|1920-12-16|sag|Katima Mulilo	25.00	2740	Katima Mulilo
+DEFTER	d1918-fr-de-isgal|1918-11-11|sol|Strazburg	25.00	4008	Strazburg
+DEFTER	d1918-fr-de-isgal|1920-01-09|sag|Strazburg	24.50	364	Strazburg
+DEFTER	d1918-fr-de-isgal|1920-01-09|sag|Strazburg#2	17.30	80	Strazburg
+DEFTER	d1918-fr-de-isgal|1920-01-09|sol|Saarbrücken	24.90	688	Saarbrücken
+YENI	d1918-fr-lu-lorraine-isgal|1918-11-11|sag|Lüksemburg	9.80	20	Lüksemburg
+YENI	d1918-fr-lu-lorraine-isgal|1920-01-09|sag|Lüksemburg	9.80	20	Lüksemburg
+DEFTER	d1918-it-hab-ateskes-1|1918-11-03|sag|Tarvis (Tarvisio)	17.10	108	Tarvis (Tarvisio)
+DEFTER	d1918-it-hab-ateskes-1|1918-11-03|sol|Lienz	24.90	576	Lienz
+DEFTER	d1918-it-hab-ateskes-1|1918-11-10|sag|Tarvis (Tarvisio)	17.10	108	Tarvis (Tarvisio)
+DEFTER	d1918-it-hab-ateskes-1|1918-11-10|sol|Lienz	24.90	576	Lienz
+DEFTER	d1918-it-hab-ateskes-2|1918-11-03|sag|Cortina d'Ampezzo	24.70	652	Cortina d'Ampezzo
+DEFTER	d1918-it-hab-ateskes-2|1918-11-03|sol|Landeck	13.10	160	Landeck
+DEFTER	d1918-it-hab-ateskes-2|1918-11-10|sag|Cortina d'Ampezzo	24.70	652	Cortina d'Ampezzo
+DEFTER	d1918-it-hab-ateskes-2|1918-11-10|sol|Landeck	13.10	160	Landeck
+DEFTER	d1919-at-cs-fiili-1|1919-01-01|sag|České Budějovice (Budweis)	12.00	36	České Budějovice (Budweis)
+DEFTER	d1919-at-cs-fiili-1|1920-07-15|sag|České Budějovice (Budweis)	7.10	12	České Budějovice (Budweis)
+DEFTER	d1919-hu-cs-fiili-3|1919-07-25|sol|Ungvár (Uzhhorod)	22.30	68	Ungvár (Uzhhorod)
+DEFTER	d1919-hu-cs-fiili-3|1921-07-25|sol|Tokaj	17.20	20	Tokaj
+DEFTER	d1919-nijerya-kamerun-milner-oncesi|1919-07-10|sag|Dikva (Dikeo)	13.70	20	Dikva (Dikeo)
+DEFTER	d1919-nijerya-kamerun-milner-oncesi|1919-07-10|sag|Eski Kalabar	25.00	4684	Eski Kalabar
+DEFTER	d1919-nijerya-kamerun-milner-oncesi|1919-07-10|sag|Kukava (Kukawa)	25.00	1124	Kukava (Kukawa)
+DEFTER	d1919-nijerya-kamerun-milner-oncesi|1919-07-10|sag|Yola	25.00	2928	Yola
+DEFTER	d1919-nijerya-kamerun-milner-oncesi|1922-07-19|sag|Dikva (Dikeo)	13.70	20	Dikva (Dikeo)
+DEFTER	d1919-nijerya-kamerun-milner-oncesi|1922-07-19|sag|Eski Kalabar	25.00	4684	Eski Kalabar
+DEFTER	d1919-nijerya-kamerun-milner-oncesi|1922-07-19|sag|Kukava (Kukawa)	25.00	1124	Kukava (Kukawa)
+DEFTER	d1919-nijerya-kamerun-milner-oncesi|1922-07-19|sag|Yola	25.00	2928	Yola
+DEFTER	d1920-hu-ro-fiili|1920-03-31|sol|Varad (Oradea)	25.00	5968	Varad (Oradea)
+DEFTER	d1920-hu-ro-fiili|1921-07-25|sag|Szatmár (Satu Mare)	24.90	1084	Szatmár (Satu Mare)
+DEFTER	d1920-hu-ro-fiili|1921-07-25|sag|Varad (Oradea)	24.60	588	Varad (Oradea)
+DEFTER	d1920-hu-ro-fiili|1921-07-25|sag|Çanad (Csanád / Cenad)	24.90	812	Çanad (Csanád / Cenad)
+DEFTER	d1920-hu-ro-fiili|1921-07-25|sol|Debrecen	23.50	492	Debrecen
+DEFTER	d1920-hu-ro-fiili|1921-07-25|sol|Gyula (Göle)	24.80	648	Gyula (Göle)
+DEFTER	d1922-at-hu-sopron|1922-01-01|sol|Eisenstadt (Kismarton)	12.30	80	Eisenstadt (Kismarton)
+DEFTER	d1922-at-hu-sopron|1923-10-28|sol|Eisenstadt (Kismarton)	12.30	80	Eisenstadt (Kismarton)
+DEFTER	d1923-altinkiyisi-fildisi-sahili|1895-06-16|sol|Assinie	25.00	2848	Assinie
+DEFTER	d1923-altinkiyisi-fildisi-sahili|1895-06-16|sol|Bondugu (Gyaaman)	24.90	1076	Bondugu (Gyaaman)
+DEFTER	d1923-altinkiyisi-fildisi-sahili|1923-10-28|sag|Begho (Bighu)	24.70	288	Begho (Bighu)
+DEFTER	d1923-altinkiyisi-fildisi-sahili|1923-10-28|sol|Assinie	25.00	2800	Assinie
+DEFTER	d1923-altinkiyisi-fildisi-sahili|1923-10-28|sol|Bondugu (Gyaaman)	24.90	1080	Bondugu (Gyaaman)
+DEFTER	d1923-angola-guneybati-afrika|1920-12-17|sag|Katima Mulilo	25.00	428	Katima Mulilo
+DEFTER	d1923-angola-guneybati-afrika|1923-10-28|sag|Katima Mulilo	25.00	428	Katima Mulilo
+DEFTER	d1923-angola-kuzey-rodezya-barotseland|1911-05-17|sag|Kalabo	25.00	10248	Kalabo
+DEFTER	d1923-angola-kuzey-rodezya-barotseland|1911-05-17|sag|Zambezi (Balovale)	24.90	1612	Zambezi (Balovale)
+DEFTER	d1923-angola-kuzey-rodezya-barotseland|1923-10-28|sag|Kalabo	25.00	10796	Kalabo
+DEFTER	d1923-angola-kuzey-rodezya-barotseland|1923-10-28|sag|Zambezi (Balovale)	24.90	1612	Zambezi (Balovale)
+DEFTER	d1923-at-cs|1920-07-16|sag|České Budějovice (Budweis)	7.10	12	České Budějovice (Budweis)
+DEFTER	d1923-at-cs|1923-10-28|sag|České Budějovice (Budweis)	7.10	12	České Budějovice (Budweis)
+DEFTER	d1923-at-hu-1|1921-07-26|sag|Sopron	9.60	40	Sopron
+DEFTER	d1923-at-hu-1|1923-10-28|sag|Sopron	11.60	64	Sopron
+DEFTER	d1923-be-de|1920-01-10|sag|Aachen	9.40	8	Aachen
+DEFTER	d1923-be-de|1923-10-28|sag|Aachen	9.40	8	Aachen
+DEFTER	d1923-be-lu|1890-11-23|sol|Arlon	12.90	52	Arlon
+DEFTER	d1923-be-lu|1923-10-28|sol|Arlon	12.90	52	Arlon
+DEFTER	d1923-becuanaland-guney-afrika|1910-05-31|sag|Luis Trichardt	9.70	32	Luis Trichardt
+DEFTER	d1923-becuanaland-guney-afrika|1910-05-31|sag|Luis Trichardt#2	15.60	124	Luis Trichardt
+DEFTER	d1923-becuanaland-guney-afrika|1910-05-31|sag|Mafikeng	24.90	1536	Mafikeng
+DEFTER	d1923-becuanaland-guney-afrika|1910-05-31|sol|Moçudi (Kgatla)	25.00	7572	Moçudi (Kgatla)
+DEFTER	d1923-becuanaland-guney-afrika|1910-05-31|sol|Tsabong	25.00	6596	Tsabong
+DEFTER	d1923-becuanaland-guney-afrika|1910-05-31|sol|Tsabong#2	25.00	932	Tsabong
+DEFTER	d1923-becuanaland-guney-afrika|1923-10-28|sag|Luis Trichardt	9.70	32	Luis Trichardt
+DEFTER	d1923-becuanaland-guney-afrika|1923-10-28|sag|Luis Trichardt#2	15.60	124	Luis Trichardt
+DEFTER	d1923-becuanaland-guney-afrika|1923-10-28|sag|Mafikeng	24.90	1536	Mafikeng
+DEFTER	d1923-becuanaland-guney-afrika|1923-10-28|sol|Aranos	24.90	1616	Aranos
+DEFTER	d1923-becuanaland-guney-afrika|1923-10-28|sol|Moçudi (Kgatla)	25.00	7572	Moçudi (Kgatla)
+DEFTER	d1923-becuanaland-guney-afrika|1923-10-28|sol|Tsabong	25.00	6596	Tsabong
+DEFTER	d1923-becuanaland-guney-afrika|1923-10-28|sol|Tsabong#2	25.00	932	Tsabong
+YENI	d1923-bg-shs-1|1923-10-28|sol|Vidin	24.50	240	Vidin
+DEFTER	d1923-bg-shs-2|1920-01-01|sag|Doyran	20.80	80	Doyran
+DEFTER	d1923-bg-shs-2|1920-01-01|sag|İvranye (Vranje)	9.40	8	İvranye (Vranje)
+DEFTER	d1923-bg-shs-2|1920-01-01|sol|Köstendil	12.70	20	Köstendil
+DEFTER	d1923-bg-shs-2|1923-10-28|sag|Doyran	20.80	80	Doyran
+DEFTER	d1923-bg-shs-2|1923-10-28|sag|İvranye (Vranje)	9.40	8	İvranye (Vranje)
+DEFTER	d1923-bg-shs-2|1923-10-28|sol|Köstendil	12.70	20	Köstendil
+DEFTER	d1923-br-pe-tabatinga-apaporis|1923-10-28|sol|Tabatinga	10.00	8	Tabatinga
+DEFTER	d1923-ca-us-dogu|1867-07-01|sol|Sault Ste. Marie (Ontario)	16.10	184	Sault Ste. Marie (Ontario)
+DEFTER	d1923-ca-us-dogu|1923-10-28|sol|Sault Ste. Marie (Ontario)	16.10	184	Sault Ste. Marie (Ontario)
+DEFTER	d1923-cad-anglo-misir-sudani-darfur|1919-09-08|sag|Birao	25.00	1728	Birao
+DEFTER	d1923-cad-anglo-misir-sudani-darfur|1919-09-08|sag|Iriba	17.60	176	Iriba
+DEFTER	d1923-cad-anglo-misir-sudani-darfur|1923-10-28|sag|Birao	25.00	1728	Birao
+DEFTER	d1923-cad-anglo-misir-sudani-darfur|1923-10-28|sag|Iriba	17.60	176	Iriba
+DEFTER	d1923-ch-de|1923-10-28|sol|Basel	17.20	132	Basel
+DEFTER	d1923-cn-fc-BILINMIYOR-laos|1911-10-10|sag|Muang Sing	24.80	384	Muang Sing
+DEFTER	d1923-cn-fc-BILINMIYOR-laos|1923-10-28|sag|Muang Sing	24.80	384	Muang Sing
+DEFTER	d1923-cs-ro|1923-02-07|sol|Szatmár (Satu Mare)	9.90	20	Szatmár (Satu Mare)
+DEFTER	d1923-cs-ro|1923-10-28|sol|Szatmár (Satu Mare)	9.90	20	Szatmár (Satu Mare)
+DEFTER	d1923-dahomey-nijerya|1906-10-19|sag|Busa (Borgu)	14.00	148	Busa (Borgu)
+DEFTER	d1923-dahomey-nijerya|1906-10-19|sol|Nikki (Borgu)	25.00	7132	Nikki (Borgu)
+DEFTER	d1923-dahomey-nijerya|1906-10-19|sol|Nikki (Borgu)#2	8.80	16	Nikki (Borgu)
+DEFTER	d1923-dahomey-nijerya|1923-10-28|sag|Busa (Borgu)	14.00	148	Busa (Borgu)
+DEFTER	d1923-dahomey-nijerya|1923-10-28|sol|Nikki (Borgu)	25.00	7132	Nikki (Borgu)
+DEFTER	d1923-dahomey-nijerya|1923-10-28|sol|Nikki (Borgu)#2	8.80	16	Nikki (Borgu)
+DEFTER	d1923-eritre-habesistan|1908-05-16|sol|Aseb	24.70	164	Aseb
+DEFTER	d1923-eritre-habesistan|1923-10-28|sol|Aseb	24.70	164	Aseb
+DEFTER	d1923-fi-no-petsamo|1920-12-31|sag|İnari	24.90	612	İnari
+DEFTER	d1923-fi-no-petsamo|1923-10-28|sag|İnari	24.90	612	İnari
+DEFTER	d1923-fi-se|1917-12-06|sag|Jukkasjärvi	24.60	244	Jukkasjärvi
+DEFTER	d1923-fi-se|1923-10-28|sag|Jukkasjärvi	24.60	244	Jukkasjärvi
+DEFTER	d1923-fr-ch-2|1814-05-30|sag|Mulhouse	16.70	112	Mulhouse
+DEFTER	d1923-fr-ch-2|1923-10-28|sag|Mulhouse	16.70	112	Mulhouse
+DEFTER	d1923-fr-ch-alsas|1920-01-10|sol|Basel	13.30	44	Basel
+DEFTER	d1923-fr-ch-alsas|1923-10-28|sol|Basel	13.30	44	Basel
+DEFTER	d1923-fr-ch-savoy-1|1923-10-28|sol|Martigny (Martinach)	15.80	64	Martigny (Martinach)
+DEFTER	d1923-fr-ch-savoy-2|1860-03-24|sol|Cenevre	24.20	24	Cenevre
+DEFTER	d1923-fr-ch-savoy-2|1923-10-28|sol|Cenevre	24.20	24	Cenevre
+YENI	d1923-fr-lu-lorraine|1920-01-10|sag|Lüksemburg	9.80	20	Lüksemburg
+YENI	d1923-fr-lu-lorraine|1923-10-28|sag|Lüksemburg	9.80	20	Lüksemburg
+DEFTER	d1923-fransiz-gine-portekiz-gine|1895-06-16|sag|Bissav (Bissau)	25.00	1896	Bissav (Bissau)
+DEFTER	d1923-fransiz-gine-sierra-leone|1896-08-31|sag|Falaba	25.00	3196	Falaba
+DEFTER	d1923-fransiz-gine-sierra-leone|1896-08-31|sol|Konakri (Conakry)	24.80	1220	Konakri (Conakry)
+DEFTER	d1923-fransiz-gine-sierra-leone|1896-08-31|sol|Timbo	15.30	20	Timbo
+DEFTER	d1923-fransiz-gine-sierra-leone|1923-10-28|sag|Falaba	25.00	3196	Falaba
+DEFTER	d1923-fransiz-gine-sierra-leone|1923-10-28|sol|Konakri (Conakry)	24.80	1220	Konakri (Conakry)
+DEFTER	d1923-fransiz-gine-sierra-leone|1923-10-28|sol|Timbo	15.30	20	Timbo
+DEFTER	d1923-fransiz-ingiliz-somalisi|1923-10-28|sol|Alî Sabîh	23.30	40	Alî Sabîh
+DEFTER	d1923-habesistan-fransiz-somalisi|1923-10-28|sol|Alî Sabîh	24.90	508	Alî Sabîh
+DEFTER	d1923-hu-cs-3|1921-07-26|sol|Tokaj	17.20	20	Tokaj
+DEFTER	d1923-hu-cs-3|1923-10-28|sol|Tokaj	17.20	20	Tokaj
+DEFTER	d1923-hu-yu-slovenya|1921-07-26|sol|Sen Gotar	21.90	196	Sen Gotar
+DEFTER	d1923-hu-yu-slovenya|1923-10-28|sol|Sen Gotar	21.90	196	Sen Gotar
+DEFTER	d1923-ir-af-kuzey|1891-01-01|sag|Turbet-i Câm	24.90	704	Turbet-i Câm
+DEFTER	d1923-ir-af-kuzey|1923-10-28|sag|Turbet-i Câm	24.90	704	Turbet-i Câm
+YENI	d1923-it-ch|1861-03-17|sol|Locarno	15.30	28	Locarno
+YENI	d1923-it-ch|1923-10-28|sol|Locarno	15.30	28	Locarno
+DEFTER	d1923-kongo-fransiz-belcika|1910-01-15|sag|Sibiti	24.90	736	Sibiti
+DEFTER	d1923-kongo-fransiz-belcika|1910-01-15|sag|İmpfondo	25.00	2800	İmpfondo
+DEFTER	d1923-kongo-fransiz-belcika|1923-10-28|sag|Sibiti	24.90	736	Sibiti
+DEFTER	d1923-kongo-fransiz-belcika|1923-10-28|sag|İmpfondo	25.00	2800	İmpfondo
+DEFTER	d1923-liberya-fildisi-sahili|1911-01-01|sol|Nzerekore	24.90	656	Nzerekore
+DEFTER	d1923-liberya-fildisi-sahili|1923-10-28|sol|Nzerekore	24.90	656	Nzerekore
+DEFTER	d1923-liberya-sierra-leone|1911-01-01|sol|Monrovia	25.00	2296	Monrovia
+DEFTER	d1923-liberya-sierra-leone|1923-10-28|sol|Monrovia	25.00	2296	Monrovia
+DEFTER	d1923-libya-tunus|1912-10-18|sag|Ğadâmis	24.60	192	Ğadâmis
+DEFTER	d1923-libya-tunus|1923-10-28|sag|Ğadâmis	24.60	192	Ğadâmis
+DEFTER	d1923-malavi-mozambik|1907-01-01|sag|Blantyre	25.00	3768	Blantyre
+DEFTER	d1923-malavi-mozambik|1907-01-01|sag|Mankhamba (Maravi)	25.00	4016	Mankhamba (Maravi)
+DEFTER	d1923-malavi-mozambik|1907-01-01|sol|Kuamba	24.90	668	Kuamba
+DEFTER	d1923-malavi-mozambik|1907-01-01|sol|Licinga	24.90	668	Licinga
+DEFTER	d1923-malavi-mozambik|1907-01-01|sol|Tete	24.90	3016	Tete
+DEFTER	d1923-malavi-mozambik|1923-10-28|sag|Blantyre	25.00	3768	Blantyre
+DEFTER	d1923-malavi-mozambik|1923-10-28|sag|Mankhamba (Maravi)	25.00	4016	Mankhamba (Maravi)
+DEFTER	d1923-malavi-mozambik|1923-10-28|sol|Kuamba	24.90	668	Kuamba
+DEFTER	d1923-malavi-mozambik|1923-10-28|sol|Licinga	24.90	716	Licinga
+DEFTER	d1923-malavi-mozambik|1923-10-28|sol|Tete	24.90	3016	Tete
+DEFTER	d1923-mozambik-guney-afrika|1910-05-31|sol|Cikualakuala	25.00	324	Cikualakuala
+DEFTER	d1923-mozambik-guney-afrika|1923-10-28|sol|Cikualakuala	25.00	324	Cikualakuala
+YENI	d1923-necid-kuveyt-bati|1922-12-02|sag|Kuveyt	25.00	172	Kuveyt
+YENI	d1923-necid-kuveyt-bati|1923-10-28|sag|Kuveyt	25.00	172	Kuveyt
+DEFTER	d1923-ni-cr-2|1858-04-15|sag|San José (Kosta Rika)	25.00	220	San José (Kosta Rika)
+DEFTER	d1923-ni-cr-2|1923-10-28|sag|San José (Kosta Rika)	25.00	220	San José (Kosta Rika)
+DEFTER	d1923-nijer-nijerya|1910-02-19|sag|Birni N'gazargamu	25.00	3308	Birni N'gazargamu
+DEFTER	d1923-nijer-nijerya|1910-02-19|sag|Katsina	24.90	3424	Katsina
+DEFTER	d1923-nijer-nijerya|1910-02-19|sag|Sokoto	24.80	840	Sokoto
+DEFTER	d1923-nijer-nijerya|1910-02-19|sol|Birni-N'Konni	25.00	4472	Birni-N'Konni
+DEFTER	d1923-nijer-nijerya|1910-02-19|sol|Goure	25.00	3008	Goure
+DEFTER	d1923-nijer-nijerya|1910-02-19|sol|Say	16.80	416	Say
+DEFTER	d1923-nijer-nijerya|1923-10-28|sag|Birni N'gazargamu	25.00	3308	Birni N'gazargamu
+DEFTER	d1923-nijer-nijerya|1923-10-28|sag|Katsina	24.90	3424	Katsina
+DEFTER	d1923-nijer-nijerya|1923-10-28|sag|Sokoto	24.80	840	Sokoto
+DEFTER	d1923-nijer-nijerya|1923-10-28|sol|Birni-N'Konni	25.00	4472	Birni-N'Konni
+DEFTER	d1923-nijer-nijerya|1923-10-28|sol|Goure	25.00	3008	Goure
+DEFTER	d1923-nijer-nijerya|1923-10-28|sol|Nguigmi	10.80	20	Nguigmi
+DEFTER	d1923-nijer-nijerya|1923-10-28|sol|Say	16.80	416	Say
+DEFTER	d1923-nijerya-kamerun-milner-simon|1922-07-20|sag|Eski Kalabar	25.00	2212	Eski Kalabar
+DEFTER	d1923-nijerya-kamerun-milner-simon|1922-07-20|sag|Kukava (Kukawa)	25.00	656	Kukava (Kukawa)
+DEFTER	d1923-nijerya-kamerun-milner-simon|1922-07-20|sag|Vukari (Wukari)	13.80	36	Vukari (Wukari)
+DEFTER	d1923-nijerya-kamerun-milner-simon|1922-07-20|sag|Vukari (Wukari)#2	20.40	220	Vukari (Wukari)
+DEFTER	d1923-nijerya-kamerun-milner-simon|1922-07-20|sag|Yola	25.00	2928	Yola
+DEFTER	d1923-nijerya-kamerun-milner-simon|1923-10-28|sag|Eski Kalabar	25.00	2212	Eski Kalabar
+DEFTER	d1923-nijerya-kamerun-milner-simon|1923-10-28|sag|Kukava (Kukawa)	25.00	656	Kukava (Kukawa)
+DEFTER	d1923-nijerya-kamerun-milner-simon|1923-10-28|sag|Vukari (Wukari)	13.80	36	Vukari (Wukari)
+DEFTER	d1923-nijerya-kamerun-milner-simon|1923-10-28|sag|Vukari (Wukari)#2	20.40	220	Vukari (Wukari)
+DEFTER	d1923-nijerya-kamerun-milner-simon|1923-10-28|sag|Yola	25.00	2928	Yola
+DEFTER	d1923-nl-de|1923-10-28|sol|Aachen	8.10	12	Aachen
+DEFTER	d1923-orta-afrika-cumhuriyeti-belcika-kongo|1910-01-15|sol|Bangi (Bangui)	24.90	1408	Bangi (Bangui)
+DEFTER	d1923-orta-afrika-cumhuriyeti-belcika-kongo|1910-01-15|sol|Bangi (Bangui)#2	18.70	108	Bangi (Bangui)
+DEFTER	d1923-orta-afrika-cumhuriyeti-belcika-kongo|1923-10-28|sol|Bangi (Bangui)	24.90	1408	Bangi (Bangui)
+DEFTER	d1923-orta-afrika-cumhuriyeti-belcika-kongo|1923-10-28|sol|Bangi (Bangui)#2	18.70	108	Bangi (Bangui)
+DEFTER	d1923-orta-afrika-cumhuriyeti-belcika-kongo|1923-10-28|sol|Zemio	25.00	8604	Zemio
+DEFTER	d1923-ro-su|1923-10-28|sol|Hotin	15.80	172	Hotin
+DEFTER	d1923-senegal-gambiya|1895-06-16|sag|Bulebane (Bundu)	14.40	160	Bulebane (Bundu)
+DEFTER	d1923-senegal-gambiya|1895-06-16|sag|Kahone (Salum)	16.50	932	Kahone (Salum)
+DEFTER	d1923-senegal-gambiya|1895-06-16|sol|Albreda-Cufure	25.00	2256	Albreda-Cufure
+DEFTER	d1923-senegal-gambiya|1895-06-16|sol|Bathurst (Banjul)	12.90	36	Bathurst (Banjul)
+DEFTER	d1923-senegal-gambiya|1923-10-28|sag|Bulebane (Bundu)	14.40	160	Bulebane (Bundu)
+DEFTER	d1923-senegal-gambiya|1923-10-28|sag|Kahone (Salum)	16.50	932	Kahone (Salum)
+DEFTER	d1923-sudan-belcika-kongo|1910-06-16|sag|Tembura	24.90	180	Tembura
+DEFTER	d1923-sudan-belcika-kongo|1923-10-28|sag|Tembura	24.90	180	Tembura
+DEFTER	d1923-tanganika-mozambik|1922-07-20|sag|Songea (Ngoni)	17.10	20	Songea (Ngoni)
+DEFTER	d1923-tanganika-mozambik|1923-10-28|sag|Songea (Ngoni)	17.10	20	Songea (Ngoni)
+DEFTER	d1923-uganda-belcika-kongo|1923-10-28|sol|Kigali	25.00	732	Kigali
+DEFTER	dg2-gecici-se|1917-03-15|sag|Jukkasjärvi	24.50	244	Jukkasjärvi
+DEFTER	dg2-gecici-se|1917-11-06|sag|Jukkasjärvi	24.50	244	Jukkasjärvi
+DEFTER	dg2-rusya-se|1917-03-14|sag|Jukkasjärvi	24.50	244	Jukkasjärvi
+DEFTER	dg2-sovyet-se|1917-11-07|sag|Jukkasjärvi	24.50	244	Jukkasjärvi
+DEFTER	dg2-sovyet-se|1917-12-05|sag|Jukkasjärvi	24.50	244	Jukkasjärvi
+DEFTER	dg3-ch-de-1879-oncesi|1879-06-23|sol|Basel	9.50	8	Basel
+DEFTER	dg3-hab-ch-1893-oncesi-kara-2|1815-06-09|sol|Landeck	7.20	12	Landeck
+DEFTER	dg3-hab-ch-1893-oncesi-kara-2|1893-07-20|sag|Davos	19.40	376	Davos
+DEFTER	dg3-hab-ch-1893-oncesi-kara-2|1893-07-20|sol|Landeck	7.20	12	Landeck
+DEFTER	dg4-hab-ch-lombardiya|1815-06-09|sag|Chiavenna	24.90	1736	Chiavenna
+DEFTER	dg4-hab-ch-lombardiya|1815-06-09|sag|Como	10.30	32	Como
+DEFTER	dg4-hab-ch-lombardiya|1859-11-09|sag|Feldkirch	10.30	32	Feldkirch
+DEFTER	dg4-sa-ch-cenevre|1816-03-16|sol|Cenevre	24.20	24	Cenevre
+DEFTER	dg4-sa-ch-cenevre|1860-03-23|sol|Cenevre	24.20	24	Cenevre
+DEFTER	dg4-sa-ch-lombardiya|1859-11-10|sag|Legnano	11.80	40	Legnano
+DEFTER	dg4-sa-ch-lombardiya|1861-03-16|sag|Legnano	11.80	40	Legnano
+DEFTER	g1-osm-ir-guney-ibs164|1913-11-17|sol|Havîza	25.00	2416	Havîza
+DEFTER	g1-osm-ir|1913-11-17|sag|Gōrabī	18.80	308	Gōrabī
+DEFTER	g1-osm-ir|1913-11-17|sag|Halepçe	24.90	1164	Halepçe
+DEFTER	g1-osm-ir|1913-11-17|sag|Hânekîn	25.00	5924	Hânekîn
+DEFTER	g1-osm-ir|1913-11-17|sol|Havîza	24.70	208	Havîza
+DEFTER	g1-osm-ir|1913-11-17|sol|Kasr-ı Şîrîn	24.90	948	Kasr-ı Şîrîn
+DEFTER	g1-osm-ir|1913-11-17|sol|Serdeşt (Sardasht)	24.90	1464	Serdeşt (Sardasht)
+DEFTER	g3-bg-ro-dobruca-p1|1878-12-17|sag|Mangalya (Mangalia)	24.20	252	Mangalya (Mangalia)
+DEFTER	g3-bg-ro-dobruca-p1|1878-12-17|sol|Preslav	24.90	856	Preslav
+DEFTER	g3-bg-ro-dobruca-p1|1879-12-31|sag|Mangalya (Mangalia)	24.20	252	Mangalya (Mangalia)
+DEFTER	g3-bg-ro-dobruca-p1|1879-12-31|sol|Preslav	24.90	856	Preslav
+DEFTER	g3-bg-ro-dobruca-p2|1880-01-01|sag|Mangalya (Mangalia)	24.20	252	Mangalya (Mangalia)
+DEFTER	g3-bg-ro-dobruca-p2|1880-01-01|sol|Preslav	25.00	952	Preslav
+DEFTER	g3-bg-ro-dobruca-p2|1881-03-25|sag|Mangalya (Mangalia)	24.20	252	Mangalya (Mangalia)
+DEFTER	g3-bg-ro-dobruca-p2|1881-03-25|sol|Preslav	25.00	952	Preslav
+DEFTER	g3-bg-ro-dobruca-p3|1881-03-26|sag|Mangalya (Mangalia)	24.20	252	Mangalya (Mangalia)
+DEFTER	g3-bg-ro-dobruca-p3|1881-03-26|sol|Preslav	25.00	952	Preslav
+DEFTER	g3-bg-ro-dobruca-p3|1908-10-04|sag|Mangalya (Mangalia)	24.20	252	Mangalya (Mangalia)
+DEFTER	g3-bg-ro-dobruca-p3|1908-10-04|sol|Preslav	25.00	952	Preslav
+DEFTER	g4-bna-us-dogu|1842-01-01|sol|Sault Ste. Marie (Ontario)	16.10	184	Sault Ste. Marie (Ontario)
+DEFTER	g4-bna-us-dogu|1867-06-30|sol|Sault Ste. Marie (Ontario)	16.10	184	Sault Ste. Marie (Ontario)
