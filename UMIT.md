@@ -44,7 +44,7 @@
 - KASA (15:xx mesajı): celiski-hakem4, dort-madde, hakem-kalan parti 1211b'de kapı sırasında; henüz main'de değil. Sonuç koordinasyon/KASA.md'de.
 
 ## KAPANIŞ — koordinatör emekli (MACAIR isteği)
-- Son görev BİTTİ: umit-1211-roma-teyit @c05334949 (dort-madde'yi içerir), KASA'ya bildirildi; okunduğu doğrulanmadı.
+- Son görev BİTTİ: umit-1211-roma-teyit @e05d977fd (dort-madde'yi içerir; son commit KASA'nın istediği m-023132 düzeltmesi), yeni SHA KASA'ya bildirildi.
   Poimanenon 1224 teyitli · 1228 Latin-Bulgar ateşkesi BULUNAMADI (Wolff bölümü OKUNAMADI) · 1235 Anadolu devri cümlesi m-023179'dan çıkarıldı · 1297 suru DENENMEDİ.
 - Magdala mükerrerliği DOĞRULANDI (borç D-UMIT-1211-1): hangisi kalacak, koordinatör kararı.
 - Süren süreç ve kilit yok. UMIT'te yeni koordinatör gerekirse bu dosyadan devralır.
