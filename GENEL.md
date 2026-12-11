@@ -12,6 +12,11 @@ Durum: yayında KOŞU 1210 (origin/main 29f2f72a6). Bugün Cuma: 09-19 eczane me
 | UMIT | Hafif yazma (eczane ana makinesi, eczane işi önde) | Magdala m-015898, Henrik Maddeleri m-025351, Semerkant m-010362 + TRABZON m-023918 (aşağıda). Bîcâpûr/Selânik yapma | yeni dal itildi |
 | LAB | ATLAS DIŞI: EczAsist'e ayrıldı | atlas işi verilmez | — |
 
+## KURAL: koordinatör yükümlülükleri (Emre, 11.12)
+Makine koordinatörü (oturum adı `<AD> 11 ARALIK`) ZORUNLU: ① bilgisayarındaki önceki oturumlardan yarım kalan işleri listeler ve bitirtir ② takip eder, koordinasyon/<AD>.md'ye raporlar ③ hazır dalı KASA'ya bildirir ④ işi bitince MACAIR'den yeni görev ister.
+Genel koordinatör: her makineye işine, yüküne, kapasitesine göre yeni iş verir; isteyeni cevapsız bırakmaz. Yoklama döngüsü yok.
+İlk iş her makinede: yarım iş listesi (devir.py olc --ad <AD>) ve ilk rapor.
+
 ## TDV Trabzon OKUNDU (MAC, Emre'nin Chrome'u, 11.12; Lowry-Emecen, DİA c.41 s.296-301)
 m-023918 metni YANLIŞ ÖZNELİ. Maddeye göre: 1346'da bir Türkmen grubu şehir önüne geldi; grubun BAŞINDAKİ Yûsuf Bey savaşta öldü, kardeşleri esir düştü; intikamını Tur Ali Bey aldı ve imparatorun kızı Despina'yı esir etti. Metin buna göre yeniden yazılır; D-R5B-1210-1 ve D-R5C-1210-1 kapanır. Aynı madde 625/1228 antlaşmasını da veriyor (D-R5B-1210-2'nin 1228 kısmı); 1297 yalnız II. Aleksios'un tahta çıkışı, surun tarihi değil.
 
