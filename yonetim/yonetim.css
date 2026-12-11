@@ -32,3 +32,16 @@ button.vurgu { background: var(--vurgu); border-color: var(--vurgu); color: #fff
 form.giris { display: grid; gap: 10px; max-width: 360px; background: var(--kart); border: 1px solid var(--cizgi); border-radius: 10px; padding: 16px; }
 form.giris label { display: grid; gap: 4px; font-size: 13px; color: var(--soluk); }
 @media (max-width: 560px) { .kart b { font-size: 22px; } #y-govde { padding: 10px; } }
+/* Kişi listesi ve kişi kartı (11 Aralık 2026) */
+.kisiler, .ziyaretler { margin-bottom: 14px; }
+.ziyaretler { margin-top: 14px; }
+.tablo-kap { overflow: auto; max-height: 460px; }
+.tablo { width: 100%; border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums; }
+.tablo th, .tablo td { text-align: left; padding: 6px 10px 6px 0; border-bottom: 1px solid var(--cizgi); white-space: nowrap; }
+.tablo th { position: sticky; top: 0; background: var(--kart); color: var(--soluk); font-weight: 600; }
+.tablo small { color: var(--soluk); }
+button.baglanti { background: none; border: 0; padding: 0; color: #8ab4ff; text-decoration: underline; }
+.kisi-ad { margin: 0; font-size: 22px; }
+.ziyaretler summary { cursor: pointer; padding: 6px 0; font-size: 14px; }
+.ziyaretler ul { margin: 0 0 10px; padding-left: 22px; font-size: 13px; color: var(--soluk); }
+#y-govde .bilgi { overflow-wrap: anywhere; }
