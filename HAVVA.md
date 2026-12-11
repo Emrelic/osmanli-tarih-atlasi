@@ -1,25 +1,31 @@
-# HAVVA raporu — 11 Aralık 2026 15:20 — HAVVA 11 ARALIK (makine koordinatörü)
+# HAVVA raporu — 11 Aralık 2026 15:18 — HAVVA 11 ARALIK (C:\eczane-rc oturumu) — DEVİR NOTU
 
-## Yapılan (dal + commit)
-- Devralındı, GENEL @5763c977c okundu, yarım işler ölçüldü. Dosya, dal ve post-it değiştirilmedi.
-- main'e inmiş: amerika-ek-1209 @b0fbf469c, fransa-G-1209 @06dce0e2d (main dışı commit 0).
+Bu oturum DURDU. C:\atlas'ta açılacak yeni HAVVA koordinatörü buradan devralır.
+
+## Yapılan (dal + commit) — İKİSİ DE İTİLMEDİ, yalnız HAVVA diskinde
+- **kosova-1389-1211 @a4aedb969** · C:\atlas\.claude\worktrees\kosova-1389-1211 · taban origin/main 29f2f72a6 · data/olaylar.js 1 satır (m-008898). 15 Haziran 1389 iki makaleyle teyitli (Fırat 2021, Uğurlu 2011); Murad'ın ölüm anı ve Miloš cümlesi düzeltildi.
+- **ingiltere-ek-b3-1211 @2c8aa703d** · C:\atlas\.claude\worktrees\ingiltere-ek-b3-1211 · taban ingiltere-ek-b2-1209 @84bf53927 (onu içerir) · data/ekokuma_ingiltere_imp.js. Boer ve Waitangi kartları dergi makalelerine dayandırıldı (van Heyningen 2010, Carpenter 2025, Wyatt 2026), teyitsiz sayılar çıkarıldı. Dosya index.html'e bağlı DEĞİL.
+- İki worktree de SEYREK (sparse): içinde yalnız ilgili dosya var. Yalnız node --check yapıldı; denetle koşulmadı.
 
 ## Yarım (neden, nerede)
-- **Dağıtıcı KURULMADI.** Skill'in istediği `ccd_session start_session` / `list_sessions` araçları bu oturumda yok (oturum `claude remote-control` ile açılmış, masaüstü uygulaması değil). Skill 0. bölüm 4. maddeye göre yol: masaüstü uygulaması oturumu. Öteki yol: HAVVA köprü ortamında uzaktan oturum açmak (denenmedi, Emre'ye soruldu).
-- **Post-it kuyruğu: 11 sahipsiz not**, #214-#224 (hepsi Emre'nin, cevapsız): 1923 haritası #214-#220, 2000 haritası #221-#224.
-- Sahibi olup son sözü Emre'de olan notlar: #175, #186, #193, #206, #132. Sahip oturumların uyanık olup olmadığı ölçülmedi.
-- Dalda duran, main'de olmayan: ingiltere-ek-b2-1209 @84bf53927 (2 commit; ingiltere-ek-b-1209 @526a287cc 1 commit) · roma-R3R4-teyit-1209 @013f5647d (2 commit).
-- Commit'siz görünen 5 klasör (burgund-septimania, partib-ceviri, upbeat-allen, atlas-inis-1130, atlas-kosu39): izlenen dosyalarda içerik farkı YOK, yalnız satır sonu (LF/CRLF). atlas-kosu39'da ayrıca 2 izlenmeyen dosya var, bakılmadı.
-- .claude/olcum/atlas-push-0p776o2e ve atlas-push-6_lilrz5: 2'şer itilmemiş commit; başlıkları kapı denemesi (ulke birleşimi 5 ve 4 + damga). Silinmedi.
+- **Dağıtıcı KURULMADI:** bu oturumda ccd_session start_session yok. Yeni oturumda araç varsa skill'deki yol kullanılır.
+- Post-it kuyruğu (15:10 ölçümü): 11 sahipsiz not, #214-#224. Hiçbiri alınmadı, hiçbir nota yazılmadı.
+- roma-R3R4-teyit-1209 @013f5647d: KASA, EMRELIC'in roma-gun-uygula-1210 dalını bekliyor.
+- Commit'siz motor kodu duran eski klasörler (dokunulmadı, SİLİNMESİN): atlas-w-bellek2, atlas-w-kkb, atlas-w-m3k, atlas-w-motor, atlas-w-motor2, atlas-w-motor3, atlas-olcum-1128 (arac/dolgu.py +831 -61). main'de karşılığı var mı, ölçülmedi.
+- burgund-septimania, partib-ceviri-1204, upbeat-allen, atlas-inis-1130: yalnız satır sonu farkı, içerik farkı yok.
 
 ## Yapılacak
-- Emre onaylarsa dağıtıcı, sıradaki not #214'ten. Sonra Kosova m-008898, eski commit incelemesi (silme yok).
+- Onay gelince iki dalı it, KASA'ya bildir. Sonra dağıtıcı, ilk not #214 (en çok 1 eşzamanlı). postit-187'ye dokunma.
 
 ## Emre'den beklenen
-- Dağıtıcının açılış yolu (yukarıda) ve post-it dallarını origin'e itme onayı.
-- 9 Aralık raporundaki kararlar sürüyor (14 kisi/hukumdar dosyası, ölçüm klasörlerini silme).
+- Dal itme onayı (iki dal + postit-<no> dalları): bu oturumda soruldu, CEVAP GELMEDİ. Yeni oturum kendi ekranında sorar.
+- 9 Aralık raporundaki kararlar sürüyor.
+
+## Çelişki / borç
+- m-008898 "Sırbistan Osmanlı yüksek hâkimiyetine girdi" ↔ Malcolm 1998 s. 58 (Uğurlu dn. 5): MACAIR deftere işliyor.
+- D-HAVVA-1211-2 açık: TDV kosova-savaslari 403; Yakub Çelebi cümlesi okunan makalelerde yok.
 
 ## Ölçülemeyen
-- Haftalık token kullanımı: `get_usage` bu oturumda yok. Cuma tavanı %46'ya göre yer var mı bilinmiyor.
-- Eczane öncelik bekçisi (eczane_oncelik.ps1) ÇALIŞMIYOR; logun son satırı 6 Kasım. Başlatılmadı. Şu an boş RAM 13,6 / 23,7 GB, CPU %21, disk 107 GB boş.
-- Geri kalan commit'siz klasörler (atlas-kosu*, atlas-w-*, Temp/atlas-push-*) tek tek açılmadı.
+- Eczane öncelik bekçisi çalışmıyor (son log 6 Kasım); başlatılmadı.
+- Token: bu oturumdan ölçülemedi; MACAIR'in bildirdiği %9 (tavan %46).
+- Süren süreç ve ajan: bu oturumun başlattığı 0.
