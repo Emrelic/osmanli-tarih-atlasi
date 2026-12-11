@@ -21,3 +21,9 @@
 
 ## Kurallar
 Roller ve koordinatör yükümlülükleri: CLAUDE.md (kural dalında). main'e yalnız KASA. Koordinatör yalnız proje klasöründe. Yoklama yok. SSH reddinde: Emre `ssh-add --apple-use-keychain ~/.ssh/id_ed25519`.
+
+
+## 11.12 gece — YENİ GENEL KOORDİNATÖR devraldı (üst düzey oturum "Yeni genel koordinatör: MACAIR 11 ARALIK devri")
+- KASA kapısına yönlendirilen dal: origin/worktree-devir-bildirim-kurali-1211 @9de910600 (CLAUDE.md: devirde bildirim ve alt oturum devri kuralı). Emre KASA ekranında onaylayınca alınır.
+- Bekleyenler: ziyaretci-hata-kaynak-1211 (kasa-kapi-1211d içinde), worktree-koordinator-kurali-1211, postit-187b @0a901d9e9.
+- Panel SQL (gunluk_g1 3. aşama) canlıda, panel oturumunun beyanı.
