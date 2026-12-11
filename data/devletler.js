@@ -12599,9 +12599,9 @@ window.DEVLETLER = [
   ]
 },
 { id:"selanik-kralligi", ad:"Latin Selânik Krallığı", tur:"krallik", bolge:"balkanlar",
-  f:"1205-01-01", t:"1225-01-01", baskent:"Selânik", boya_gerekli:true,
+  f:"1205-01-01", t:"1224-01-01", baskent:"Selânik", boya_gerekli:true,
   ic_not_f:"YIL hassasiyeti: TDV selanik '(1205-1225)'. ÇELİŞKİ/İNCELİK: TDV bizans, Boniface'ın Selânik'i 1204 paylaşımında aldığını anlatır (yıl ayrıca verilmez); akademik yaygın başlangıç 1204 sonbaharıdır ama bunu açık tarihle veren kaynak ÖLÇÜLMEDİ. TDV esas alındı (§4).",
-  ic_not_t:"YIL hassasiyeti: TDV selanik 1225; Britannica (Greece/Byzantine-recovery ve Despotate-of-Epirus) 1224. ÇELİŞKİ — TDV esas alındı (§4); 1225-01-01 ile Britannica'nın 1224 yılı birkaç gün–1 yıl aralığındadır. selanik-imparatorlugu f'si Britannica'nın 1224'ünü alır ⇒ iki künye 1224-1225 arasında ÇAKIŞIR; uygulayan tek bir sınır seçmeli (bkz. notlar).",
+  ic_not_t:"HAKEM 10.12.2026 (denetim/ROMA-R5b-1210.md, dalı roma-R5b-1210): 1224 — Ayönü, Cihannüma 1/1 (2015) s.19 + Treccani Federiciana «Teodoro I Angelo»; karşı: TDV «Selânik» 1225. Yalnız yıl; gün teyitsiz.",
   ozet:"IV. Haçlı Seferi'nin önderi Boniface de Montferrat'nın Selânik merkezli Latin krallığı; Atina ve Teb senyörleri ona bağlıydı. Epir hükümdarı Theodoros'un Selânik'i almasıyla sona erdi.",
   kaynak:"TDV, 'Selânik' maddesi — «Yirmi yıl sonra bir Haçlı ordusu şehri ele geçirip Latin Selânik Krallığı'nın (1205-1225) merkezi haline getirdi.»", ic_not:"DUNYA-1102 hücre 4 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (TDV: selanik (SELÂNİK) · TDV: bizans (BİZANS) · Britannica 'Greece — Byzantine r) dayanak olamaz, değiştirildi. TDV acikca 1205-1225 verir; gun yok. Britannica 1224 gorusu yasak kaynak, kullanilmadi.",
   kronoloji:[
@@ -12610,17 +12610,17 @@ window.DEVLETLER = [
     { kimlik:"m-023024", odak_yer:["Selanik"], t:"1209-05-01", tur:"antlasma", b:"Latin İmparator Henri, Ravennika'da toplanan meclisle Selânik'teki Lombard baronların isyanını yatıştırmaya çalıştı; Atina ve Mora senyörleri ona bağlılık yemini etti.", kaynak:"https://en.wikipedia.org/wiki/Parliament_of_Ravennika_(1209) (Mayıs 1209; gün yok); Van Tricht, The Latin Renovatio of Byzantium (2011) atfıyla" },
     { kimlik:"m-023029", odak_yer:["Selanik"], t:"1210-01-01", tur:"savas", b:"Epir hükümdarı I. Mikhail ile Bulgarlar krallığa saldırdı; Henri her ikisini de yendi.", kaynak:"Fine, The Late Medieval Balkans (1994); https://en.wikipedia.org/wiki/Kingdom_of_Thessalonica (gün yok; bibliyografya üzerinden)" },
     { kimlik:"m-023074", odak_yer:["Selanik"], t:"1217-01-01", tur:"siyaset", b:"Latin İmparator II. Pierre de Courtenay'nin Epir'de esir düşmesi, Selânik'in Latin imparatorluğundan yardım almasını güçleştirdi; Theodoros Komnenos Doukas şehri çevreleyen toprakları ele geçirmeye başladı.", kaynak:"https://en.wikipedia.org/wiki/Kingdom_of_Thessalonica ; Van Tricht (2011) atfıyla (yıl)" },
-    { kimlik:"m-023116", odak_yer:["Selanik"], t:"1225-01-01", tur:"son", b:"Epir hükümdarı Theodoros Komnenos Dukas Selânik'i Latinlerden aldı", kaynak:"TDV: selanik (1225) · Britannica 1224 — çelişki bildirildi" }
+    { kimlik:"m-023116", odak_yer:["Selanik"], t:"1224-01-01", tur:"son", b:"Epir hükümdarı Theodoros Komnenos Dukas Selânik'i Latinlerden aldı", kaynak:"Ayönü, Cihannüma 1/1 (2015) s.19 · Treccani Federiciana «Teodoro I Angelo» (1224) · TDV: selanik 1225 — hakem 1224" }
   ]
 },
 { id:"selanik-imparatorlugu", ad:"Selânik İmparatorluğu (Komnenos Dukas kolu)", tur:"imparatorluk", bolge:"balkanlar",
-  f:"1225-01-01", t:"1246-01-01", baskent:"Selânik", boya_gerekli:true,
-  ic_not_f:"YIL hassasiyeti — KOORDİNATÖR KARARI (TDV esas, §4): TDV selanik Latin krallığının sonunu 1225 verir ⇒ f=1225-01-01. Britannica aynı olayı 1224'e koyar ('retake Thessalonica from the Latins in 1224') — fark bildirildi, gün kaynaklarda yok.",
+  f:"1224-01-01", t:"1246-01-01", baskent:"Selânik", boya_gerekli:true,
+  ic_not_f:"HAKEM 10.12.2026 (denetim/ROMA-R5b-1210.md, dalı roma-R5b-1210): 1224 — Ayönü, Cihannüma 1/1 (2015) s.19 + Treccani Federiciana «Teodoro I Angelo»; karşı: TDV «Selânik» 1225. Yalnız yıl; gün teyitsiz.",
   ic_not_t:"YIL hassasiyeti: TDV bizans '1246’da Trakya’ya geçerek ... Selânik’i ele geçirdi'; Britannica 'by 1246 Thessalonica was under Nicaean rule'. Gün yok.",
   ozet:"Epir hükümdarı Theodoros Komnenos Dukas'ın Selânik'i alıp imparator ilan edilmesiyle doğan, İznik'e rakip Bizans ardılı devlet; Klokotnica (1230) yenilgisinden sonra oğulları altında küçüldü, 1242'de imparatorluk unvanını bıraktı, 1246'da İznik'e katıldı.",
   kaynak:"TDV, 'Bizans' maddesi (t); TDV 'Selânik' (Latin krallik sonu 1225) — «1246'da Trakya'ya geçerek Bulgarlar'ın işgal ettikleri toprakları ve Selânik'i ele geçirdi.»", ic_not:"DUNYA-1102 hücre 4 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (Britannica 'Greece — Byzantine recovery / Despotate of Epirus' (britannica.com/p) dayanak olamaz, değiştirildi. t 1246 yili teyit. f 1225: TDV Selanik sayfasi Latin krallik 1205-1225 der; Theodoros Angelos'un Selanik'i alisi ve imparatorluk tacini TDV 'Bizans'ta bulunamadi; f yalniz Latin krallik bitisi uzerinden dolayli.",
   kronoloji:[
-    { kimlik:"m-023114", odak_yer:["Selanik"], t:"1225-01-01", tur:"kurulus", b:"Theodoros Komnenos Dukas Selânik'i Latinlerden aldı ve imparator olarak taç giydi", kaynak:"TDV: selanik (1225, esas) · Britannica 'Greece — Byzantine recovery' 1224 der — çelişki" },
+    { kimlik:"m-023114", odak_yer:["Selanik"], t:"1224-01-01", tur:"kurulus", b:"Theodoros Komnenos Dukas Selânik'i Latinlerden aldı ve imparator olarak taç giydi", kaynak:"Ayönü, Cihannüma 1/1 (2015) s.19 · Treccani Federiciana «Teodoro I Angelo» (1224) · TDV: selanik 1225 — hakem 1224" },
     { kimlik:"m-023145", odak_yer:["Selanik"], t:"1230-01-01", tur:"savas", b:"Klokotnica'da Bulgar Çarı II. İvan Asen, Theodoros'u yenip esir aldı", kaynak:"TDV: bizans · Britannica 'Despotate of Epirus' — yıl hassasiyeti" },
     { kimlik:"m-023225", odak_yer:["İznik"], t:"1242-01-01", tur:"tabi", b:"İznik İmparatoru III. İoannis Vatatzis, Theodoros'un oğlu İoannis'i imparatorluk unvanını bırakmaya zorladı", kaynak:"Britannica 'Greece — Byzantine recovery' — yıl hassasiyeti" },
     { kimlik:"m-023246", odak_yer:["İznik"], t:"1246-01-01", tur:"son", b:"III. İoannis Vatatzis Selânik'i aldı; Selânik İznik'e katıldı", kaynak:"TDV: bizans · Britannica — yıl hassasiyeti" }
