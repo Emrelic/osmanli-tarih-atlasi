@@ -12,6 +12,11 @@
 - HAVVA/UMIT dallarının kaynak denetimi: origin/kaynak-denetim-emrelic-1211 @66f9388ca (denetim/KAYNAK-DENETIM-EMRELIC-1211.md). 14 satır: 8 doğru · 1 yanlış · 2 belirsiz · 3 okunamadı (TDV bu makinede 403; engel aşılmadı).
   - YANLIŞ: kosova-1389-1211 m-008898 ic_not_d "Gregoryen karşılığı 28 Haziran" (hesap: 23 Haziran; t ve metin etkilenmiyor). → HAVVA
   - BELİRSİZ: umit-1211-roma-teyit m-023132 (ateşkes okunan kaynaklarda yok; Brienne'in naiplik yılı çelişkisi ic_not'ta yok) → UMIT · ingiltere-ek-b3-1211 Boer kartının ilk cümlesi kaynaklarda yok → HAVVA
+- MACAIR'in ikinci görevi: origin/emrelic-semerkant-1211 @ceffaf475 (umit-1211-roma-teyit @c05334949 üstünde; o dal umit-1211-dort-madde'yi içerir).
+  - m-023132: "Bulgaristan'la ateşkes" başlıktan çıkarıldı; naiplik yılı çelişkisi ic_not'ta.
+  - Semerkant: s: zincirine Bâbür dönemi 1500-11-01 → 1501-07-17 (timurlu). Yeni madde m-033099; m-010362 olaylar_2s_0919'a taşındı. İki gün de TEMSİLÎ (kaynak: Bâbürnâme, tek tanık olayın faili; TDV okunmadı). Haritada koşudan sonra görünür.
+  - İki olay metni 29 dile çevrildi (bu oturumun çevirisi, ikinci göz yok). ceviri denetim 0 · denetle: yalnız +2 kapalı kırılma.
+  - paketle/damga/kronoloji_sira koşmadı (KASA).
 
 ## Süren
 - Bu makinede süren atlas süreci 0; ListAgents'ta bu makineye ait başka oturum görünmedi (list_sessions aracı yok, kapalı oturumlar ölçülemedi).
