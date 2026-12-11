@@ -1,19 +1,16 @@
-# UMIT raporu — 10.12.2026 (görev sonu) — UMIT koordinatörü (görev: MACAIR 9.5)
+# UMIT kapanış raporu — 11.12.2026 gece — UMIT koordinatörü
 
-## Yapılan (dal; main'e hiçbir şey itilmedi, veri yalnız R5b'de)
-- roma-R5b-1210 @e8378a391 · roma-R5c-1210 @b45afc148
-- celiski-hakem-1210 @7979f2904 → hakem2 @ca94769a7 → hakem3 @6bd028df2 → hakem4 @954b862a3 (zincir; uç hakem4)
-- Çelişki adayları: 38'in 36'sı bu turda ele alındı (26 ve 38 zaten kapalı/bilgi satırı).
+## Yapılan
+- roma-R5b-1210 @e8378a391, roma-R5c-1210 @b45afc148, celiski-hakem4-1210 @954b862a3 (parti 1-4 içinde). main'e hiçbir şey itilmedi.
 
-## Yarım
-- Aday 37 okunmadı; teyitsiz kalanlar belgelerde.
+## Yarım (yarına kaldı)
+- Bîcâpûr 1686 (12→22 Eylül) ve Selânik 1224 veri uygulaması: KOŞU 1210 main'e inmedi (origin/main 69df9a8fb, 11.12 03:42 ölçümü). Hiç dokunulmadı.
 
-## Yapılacak (veriye uygulama; ayrı iş)
-- Bîcâpûr 12→22 Eylül 1686 · Selânik 1225→1224 · m-008423 1348-01-25→1348-01-01 · m-009162 "ve Ankara'yı" çelişkisi · aksum "c.303" dayanağı · m-027669 metni · Magdala/Henrik/Özbek Han kaynak notları.
-- KARAR BEKLER (uygulanmasın): Cecora m-025545, musa-celebi künye f, Pânîpet 20 Nisan.
+## Yapılacak
+- Koşu inişinden sonra taze origin/main'den uygulama (künye + madde + yerleşim birlikte); denetle 0 ölçümü KASA'da. Cecora, musa-celebi, Pânîpet karar bekler.
 
 ## Emre'den beklenen
-- TDV «Trabzon» maddesini kendi tarayıcısından okumak (m-023918).
+- TDV «Trabzon» maddesini tarayıcıdan okumak (m-023918).
 
 ## Ölçülemeyen
-- TDV bu makinede ve Mac'te 403 (dolanılmadı); denetle koşulmadı.
+- denetle koşulmadı; TDV 403.
