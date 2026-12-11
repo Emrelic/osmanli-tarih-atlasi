@@ -41,4 +41,11 @@
 - MACAIR görevi (Ç31/Ç32 kalanları) BİTTİ: umit-1211-hakem-kalan @27d2d44f0, KASA'ya bildirildi. m-009162, m-027669, aksum düzeltildi; m-008423 zaten main'de (874a28c8e). Yalnız node --check; kaynaklar yeniden açılmadı.
 - Açık kalan (bu görevde yok): m-020088 "c.330-356" künyedeki "ca. 330-360" ile tam örtüşmüyor, kaynağı Vikipedi ikincil · Özbek Han (aday 8) uygulaması yapılmadı · devlet/*.html ve tarih/*.html üretilmiş sayfalar eski metni taşıyor (üretim kapıda/koşuda).
 - Worktree C:\atlas\.claude\worktrees\umit-1211-hakem-kalan duruyor (dal main'e inmeden kaldırma aracı onay ister); iş uzakta, commit'siz dosya yok. Kilitler bırakıldı.
-- Sırada: MACAIR'den görev bekleniyor.
+- KASA (15:xx mesajı): celiski-hakem4, dort-madde, hakem-kalan parti 1211b'de kapı sırasında; henüz main'de değil. Sonuç koordinasyon/KASA.md'de.
+
+## KAPANIŞ — koordinatör emekli (MACAIR isteği)
+- Son görev BİTTİ: umit-1211-roma-teyit @c05334949 (dort-madde'yi içerir), KASA'ya bildirildi; okunduğu doğrulanmadı.
+  Poimanenon 1224 teyitli · 1228 Latin-Bulgar ateşkesi BULUNAMADI (Wolff bölümü OKUNAMADI) · 1235 Anadolu devri cümlesi m-023179'dan çıkarıldı · 1297 suru DENENMEDİ.
+- Magdala mükerrerliği DOĞRULANDI (borç D-UMIT-1211-1): hangisi kalacak, koordinatör kararı.
+- Süren süreç ve kilit yok. UMIT'te yeni koordinatör gerekirse bu dosyadan devralır.
+- Duran worktree'ler (iş uzakta): umit-1211-dort-madde, umit-1211-hakem-kalan, umit-1211-roma-teyit; silme C-UMIT-1204-7 onayıyla birlikte.
