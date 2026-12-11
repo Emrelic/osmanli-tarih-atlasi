@@ -123,7 +123,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   b:"Brömsebro Barışı — Jämtland, Härjedalen, Gotland ve Ösel İsveç'e geçti; Halland 30 yıllığına İsveç'e bırakıldı", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["sinir","antlasma","konu-siyasi","isvec","danimarka"],
   d:"Uzun müzakerelerin ardından Brömsebro'da imzalanan barışla Danimarka-Norveç, Norveç'in Jämtland ve Härjedalen illerini İsveç'e bıraktı. İki krallık arasındaki kuzey sınırı böylece batıya kaydı; ancak hat 1751'e kadar ayrıntılı olarak çizilmedi.",
-  ic_not_d:"KRON-ISKANDINAVYA 29 Ekim 2026: aynı barışla Gotland (Visby) ve Ösel de İsveç'e geçti; Halland yalnız 30 yıllığına (rehin/gümrük güvencesi) İsveç'e bırakıldı, kalıcı devir Roskilde'de (1658) oldu — Halmstad zinciri 1645'ten İsveç gösterir (rehin dilimi beyanlıdır). TAKVİM: 13 Ağustos 1645 Jülyen gündür, Gregoryen 23 Ağustos; atlasın 17. yy İskandinav günleri Jülyen tutulmuştur (toplu çeviri Emre kararı).",
+  ic_not_d:"KRON-ISKANDINAVYA 29 Ekim 2026: aynı barışla Gotland (Visby) ve Ösel de İsveç'e geçti; Halland yalnız 30 yıllığına (rehin/gümrük güvencesi) İsveç'e bırakıldı, kalıcı devir Roskilde'de (1658) oldu — Halmstad zinciri 1645'ten İsveç gösterir (rehin dilimi beyanlıdır). TAKVİM: kaynak günü 13 Ağustos 1645 Jülyendir; madde ve kırılmalar Gregoryen 23 Ağustos 1645'tedir.",
   kaynak:"Den Store Danske (lex.dk) 'Brömsebro' · Store norske leksikon 'riksgrensen' · Store norske leksikon «Brömsebro» https://snl.no/Br%C3%B6msebro ; «Härjedalen» https://snl.no/H%C3%A4rjedalen ; Lex, «Torstenssonfejden» https://lex.dk/Torstenssonfejden" },
 
 { kimlik:"m-012629", odak_yer:["Paris"], t:"1660-11-12", devlet:"fransa", devletler:["fransa","ispanya"], sinir_id:"d1923-fr-es-llivia",

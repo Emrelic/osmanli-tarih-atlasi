@@ -34,7 +34,7 @@
 // üretmez**, dolayısıyla bu partinin Değişmez 2 borcu **yapısal olarak
 // sıfırdır** — tek bir gün bile madde istemiyor.
 // Kullanılan geçiş günlerinin hepsi zaten veride: 1537-01-01 · 1561-11-28
-// · 1621-09-15 · 1645-08-13 · 1658-02-26 · 1721-08-30 · 1772-08-05 ·
+// · 1621-09-15 · 1645-08-23 · 1658-02-26 · 1721-08-30 · 1772-08-05 ·
 // 1795-10-24 · 1809-09-17 · 1814-01-14 · 1905-06-07 · 1917-12-06 ·
 // 1918-02-16 · 1918-11-11.
 //
@@ -100,7 +100,7 @@ window.YERLESIMLER_EK7 = [
   s:[{f:"1680-01-01",t:"2000-12-31",d:"isvec",kaynak:"Lex (Den Store Danske), «Roskildefreden» (Gunner E. Lind, Københavns Universitet; https://lex.dk/Roskildefreden): «Danmark afstod til Sverige alle lande øst for Øresund, dvs. Skåne med Bornholm, Halland og Blekinge» [bölge düzeyi (Skåne, Blekinge)] ; Lex (Den Store Danske), «Roskildefreden» (Gunner E. Lind, Københavns Universitet; https://lex.dk/Roskildefreden): «fredsslutning den 26. februar 1658» [NOT/BEYAN: kaynak Roskilde barışını 26 Şubat 1658 verir (Jülyen takvimi olabilir; Gregoryen karşılığı kaynakta yok); atlas 1658-03-08]"}] },
 // Jämtland: 1537 öncesi Norveç, sonra Danimarka-Norveç, 1645'te İsveç.
 { ad:"Östersund (Jämtland)", tur:"sehir", lat:63.250, lon:14.900, g:0, k:3, d:[], kur:"1786-01-01", kesinlik:"yil", neden:"kur: şehir/yerleşim KURULUŞ yılı (YYYY-01-01, gün teyitsiz). Kaynak: Store norske leksikon (https://snl.no/Östersund): 1786'da kuruldu. HAVVA 22.11.2026: sayfa alt ajan WebFetch ile okundu, metin ikinci gözle doğrulanmadı; öncül küçük yerleşim olasılığı dışlanmadı. Önceki s: penceresi 1281'den başlıyordu (hayalet).",
-  s:[{f:"1786-01-01",t:"2000-12-31",d:"isvec",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin açılış kırılmasını anlatan kronoloji maddesi «Brömsebro Barışı — Jämtland, Härjedalen, Gotland ve Ösel İsveç'e geçti; Halland 30 yıllığına İsveç'e bırakıldı» (1645-08-13, taraf kolu) kaynağı — Den Store Danske (lex.dk) 'Brömsebro' · Store norske leksikon 'riksgrensen' · Store norske leksikon «Brömsebro» https://snl.no/Br%C3%B6msebro ; «Härjedalen» https://snl.no/H%C3%A4rjedalen ; Lex, «Torstenssonfejden» https://lex.dk/Torstenssonfejden · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"}] },
+  s:[{f:"1786-01-01",t:"2000-12-31",d:"isvec",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin açılış kırılmasını anlatan kronoloji maddesi «Brömsebro Barışı — Jämtland, Härjedalen, Gotland ve Ösel İsveç'e geçti; Halland 30 yıllığına İsveç'e bırakıldı» (1645-08-23, taraf kolu) kaynağı — Den Store Danske (lex.dk) 'Brömsebro' · Store norske leksikon 'riksgrensen' · Store norske leksikon «Brömsebro» https://snl.no/Br%C3%B6msebro ; «Härjedalen» https://snl.no/H%C3%A4rjedalen ; Lex, «Torstenssonfejden» https://lex.dk/Torstenssonfejden · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"}] },
 
 // ── FİNLANDİYA ──────────────────────────────────────────────────────
 // Zincir Turku/Helsinki/Hämeenlinna'nın aynısı:
