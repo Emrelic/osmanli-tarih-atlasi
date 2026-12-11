@@ -12,6 +12,11 @@ Durum: yayında KOŞU 1210 (origin/main 29f2f72a6). Bugün Cuma: 09-19 eczane me
 | UMIT | Hafif yazma (eczane ana makinesi, eczane işi önde) | Magdala m-015898, Henrik Maddeleri m-025351, Semerkant m-010362 + TRABZON m-023918 (aşağıda). Bîcâpûr/Selânik yapma | yeni dal itildi |
 | LAB | ATLAS DIŞI: EczAsist'e ayrıldı | atlas işi verilmez | — |
 
+## DÜZELTME 11.12 15:25: koordinatör yalnız atlas klasöründe
+KASA/HAVVA/UMIT'teki ilk 11 ARALIK oturumları C:\eczane-rc* altındaydı (MAC'in hatası). Onlar durur; atlas klasöründeki YENİ koordinatör koordinasyon/<AD>.md'den devralır. İlk adım: git rev-parse --show-toplevel atlas mı?
+UMIT: dört madde için alt ajan hâlâ C:\atlas\.claude\worktrees\umit-1211-dort-madde'de çalışıyor: YENİDEN BAŞLATMA, sonucu raporda bekle.
+KASA: eski oturumda süren kuru kapı bitmeden yeni kapı başlatma.
+
 ## KURAL: koordinatör yükümlülükleri (Emre, 11.12)
 Makine koordinatörü (oturum adı `<AD> 11 ARALIK`) ZORUNLU: ① bilgisayarındaki önceki oturumlardan yarım kalan işleri listeler ve bitirtir ② takip eder, koordinasyon/<AD>.md'ye raporlar ③ hazır dalı KASA'ya bildirir ④ işi bitince MACAIR'den yeni görev ister.
 Genel koordinatör: her makineye işine, yüküne, kapasitesine göre yeni iş verir; isteyeni cevapsız bırakmaz. Yoklama döngüsü yok.
