@@ -27,3 +27,22 @@ Roller ve koordinatör yükümlülükleri: CLAUDE.md (kural dalında). main'e ya
 - KASA kapısına yönlendirilen dal: origin/worktree-devir-bildirim-kurali-1211 @9de910600 (CLAUDE.md: devirde bildirim ve alt oturum devri kuralı). Emre KASA ekranında onaylayınca alınır.
 - Bekleyenler: ziyaretci-hata-kaynak-1211 (kasa-kapi-1211d içinde), worktree-koordinator-kurali-1211, postit-187b @0a901d9e9.
 - Panel SQL (gunluk_g1 3. aşama) canlıda, panel oturumunun beyanı.
+
+
+## 11.12 gece — MAKİNE GÖREVLERİ (yeni genel koordinatör; Emre: "LAB'a iş verme, orada EczAsist var")
+Kapsam: yalnız atlas. LAB, UMIT, EMRELIC'e iş YOK. Remote Control kapalı olduğu için görevler buraya yazıldı; oturum açılınca okuyup işe başlar, raporu GENEL'e `BORÇ:`/rapor önekiyle gönderir.
+
+**KASA (D:\atlas) — kapı; `main` itmesi yalnız burada:**
+1. kasa-kapi-1211d (ziyaretci-hata-kaynak-1211 + kasa-d8a-liste) kuru kapı sonucunu raporla; Emre KASA ekranında onaylayınca it. SQL (gunluk_g1 3. aşama) canlıda: panel oturumunun beyanı, kapı öncesi canlıda bir kez ölç.
+2. Sıraya: origin/worktree-koordinator-kurali-1211, origin/worktree-devir-bildirim-kurali-1211 @9de910600, origin/postit-187b @0a901d9e9 (denetle/paketle koşulmadı: kapıdan geçir).
+3. Origin'de main'de olmayan eski dalları (149) ölç: indi / eskidi / yaşıyor tablosu (silme YOK, Emre kararı).
+4. KASA.md'deki deftere yazılacakları işle; çeviri kuralını bütün makinelere yaz.
+
+**HAVVA (C:\atlas, tek yazıcı) — mesai kuralı geçerli (Pzt-Cmt 09-19 ağır iş yok; bugün Cuma, 19:00 sonrası tam kaynak):**
+1. Post-it: Mac'te postit-kuyruk oturumu #214–#225 sahipsizlerini alıyor; HAVVA `py arac/not.py liste` ile bakıp yalnız Mac'in almadığı notu alır, en çok 1 eşzamanlı.
+2. Ek okuma kapsamı: data/ekokuma*.js'ten devlete göre kart sayısı betiği (modelsiz) → kartı en az devletler → ilk 5'in kronolojisini ek okumayla donat (Sonnet, kaynaklı).
+3. Rusya ve Almanya ülke kampanyasının durumunu ölç (birleşim kayıtlarında görünmüyor); bitmediyse envanterden devam.
+4. Yazılımsal eksik/fazla analizi (arayüz, js/app.js, dolgu/bölge seçici): yalnız okuyup rapor yazar, koda dokunmaz.
+Hepsi kendi dalına push, main'e değil.
+
+**Mac:** koordinasyon, post-it kuyruğu, canlı bakış, D8a karşılaştırma, Antigravity brifi (Emre masaüstünde açar).
