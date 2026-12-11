@@ -614,10 +614,11 @@ window.KRONOLOJI_DOGU_AFRIKA = [
   d:"Masavva ve Sevâkin'in yönetimi 1865'te Mısır Hidivi İsmâil Paşa'ya verildi; Dehlek adaları da bunlarla birlikte Mısır emlâkine dâhil edilerek kaymakamlık statüsünde teşkilâtlandırıldı. (27 Mayıs 1866 tarihli ferman düzenlemeyi teyit etti.) Kızıldeniz'in Afrika kıyısı böylece Osmanlı'nın doğrudan idaresinden çıktı.",
   kaynak:"TDV `habes-eyaleti`: \"Masavva‘ ve Sevâkin'in yönetimi 1865'te Mısır Hidivi İsmâil Paşa'ya verildi\" · TDV `zeyla`: \"27 Mayıs 1866'da çıkarılan bir fermanla ... Sevâkin ve Masavva‘ kaymakamlıkları Mısır valiliğinin denetimine verildi\" · dunya puanı kronoloji_misir.js 1865-01-01 kaydından devralındı" },
 
-{ kimlik:"m-015898", taraflar:["habesistan"], t:"1868-01-01", b:"İngiliz Mekdelâ seferi ve Tewodros'un intiharı", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"Mekdelâ",
+{ kimlik:"m-015898", taraflar:["habesistan"], t:"1868-04-13", b:"İngiliz Mekdelâ seferi ve Tewodros'un intiharı", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"Mekdelâ",
   etiket:["askeri","hanedan","konu-askeri","konu-hanedan"],
   d:"1867-1868'de İngilizler Etiyopya'ya savaş açtı; Tewodros'un kurmaya çalıştığı birlik, İngilizlerin satın aldığı kabile reislerinin isyanıyla bozuldu ve Tigreliler İngiliz ordusunun kendi topraklarından geçmesine izin verdi. Hiçbir mukavemetle karşılaşmadan Mekdelâ önlerine gelen İngilizler karşısında Tewodros intihar etti.",
-  kaynak:"TDV `etiyopya`: \"İngilizler'in hiçbir mukavemetle karşılaşmadan Magdala önlerine gelmesi üzerine Tewodros intihar etti (1868)\"" },
+  kaynak:"TDV `etiyopya`: \"İngilizler'in hiçbir mukavemetle karşılaşmadan Magdala önlerine gelmesi üzerine Tewodros intihar etti (1868)\" · C. R. Markham, A History of the Abyssinian Expedition (1869), s.343-345, https://archive.org/details/india.history.resource.89995 (hakem ajanı okudu, celiski-hakem3-1210): saldırı günü «This was on Easter Monday.» · Enciclopedia Italiana (Treccani), «Teodoro imperatore di Abissinia», https://www.treccani.it/enciclopedia/teodoro-imperatore-di-abissinia_(Enciclopedia-Italiana)/ (ajan okudu, WebFetch özeti): «batté l'esercito abissino a Magdala (13 aprile 1868)»",
+  ic_not:"Gün 13 Nisan 1868 (celiski-hakem3-1210, aday 33; Ç31). TDV yalnız yıl verir, çelişen gün yok. Markham Paskalya Pazartesisi der; 13 Nisan karşılığı 1868 Paskalyasından (12 Nisan) hesaptır. Bu güncellemeyi yazan oturum kaynakları yeniden açmadı." },
 
 { kimlik:"m-016005", taraflar:["habesistan"], t:"1872-01-01", b:"IV. Yohannes'in İngiliz desteğiyle imparator olması", tur:"hukumdar", onem:5, dunya:2, kapsam:"ic", yer_id:"",
   etiket:["hanedan","idari","konu-idari","konu-hanedan"],
