@@ -9,7 +9,7 @@
 - Kod okundu: panel işlevleri yalnız yönetici (forum_rol() profilsizde 'misafir' döner, NULL açığı yok); gizlilik metni toplanan alanlarla uyumlu.
 
 ## Yarım
-- Kuru kapı (push_kapisi --kuru) KOŞUYOR; sonucu sonraki raporda.
+- Kuru kapı GEÇTİ (çıkış 0): coz-c 0/0 · denetle 0 (922 sn) · denetle_yayin 0 (653 sn); tavan açılmadı. İtme Emre'nin KASA ekranındaki onayını bekliyor; main o an 0 geride.
 
 ## Yapılacak
 - Kuru kapı 0 verirse Emre'nin KASA ekranındaki onayıyla itme; sonra canlı sürüm ölçümü.
