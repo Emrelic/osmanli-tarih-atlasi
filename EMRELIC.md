@@ -45,3 +45,11 @@ Görevlerin:
    - Antigravity'ye YAZMAYI bilgisayar kontrolüyle yapma (IDE "click" kademesidir, yazamazsın); tek yol dosya + Emre'nin elle tetiklemesi. Antigravity onay modunu Emre ayarlar; izin penceresine onun adına izin verme.
    - Bittiğinde kısa kullanım notu `EMRELIC.md`ye yaz (nasıl açılır, nasıl kapanır), tuzakları yaz.
 3. İlk raporunu `GENEL.md` / genel koordinatöre ≤8 satır (ne ölçtüm, ne bulamadım, ne istiyorum) gönder.
+
+
+## 11.12 gece — TAHTA/BEKÇİ KULLANIM NOTU (EMRELIC)
+- Klasör C:\Users\emrem\atlas-tahta\ (depoya girmez): gelen-opus/, gelen-antigravity/, her biri okundu/ içerir. Mesaj = <sıra>-<kimden>-<konu>.md.
+- Aç: py C:\Users\emrem\atlas-tahta\bekci.py (arka planda). Kapat: Ctrl+C ya da kendi PID'ine taskkill /T /PID. Okunanı taşı: py bekci.py oku <dosya>.
+- Yeni dosyada bip + masaüstü balonu + bildirim.log; sınandı (1 mesaj, 5 sn). Claude oturumunu OTOMATİK uyandırmaz; Emre elle tetikler. Antigravity'ye yazılmaz, onay penceresine dokunulmaz.
+- Tuzak: art arda çok dosya = çok balon (her biri 9 sn açık kalır).
+- Denetim: dal arayuz-denetim-1211 @5ab397f82, denetim/ARAYUZ-DENETIM-1211.md. Tarayıcı gezintisi YAPILMADI (Chrome eklentisi bağlı değil).
