@@ -144,6 +144,18 @@ koordinatör `mcp__ccd_session_mgmt__detach_session` ile yeni oturumu üst düze
 "yan oturum" olarak açıldıysa `detach_session` ("self") ile kendini ayırır. Uzaktan uyandırmada (`uyandir.py`)
 oturum zaten üst düzeydir. Devir teyidi gelmeden eski oturum arşivlenmez.
 
+## Koordinatör yalnız proje klasöründe çalışır (Emre, 11 Aralık 2026 — KURAL)
+
+- Koordinatör **yalnız `uyandir.py uyandir <AD>` ile** (ya da o makinede proje klasöründe elle) açılır.
+  `ListAgents`te makine adıyla duran, önceden bağlı bir oturum koordinatör SAYILMAZ: Windows makinelerde
+  `claude remote-control --name <AD>` sunucusu (eczane işi, `C:\eczane-rc*`) aynı adlı oturumlar üretir.
+  Ona görev gönderme. Bağlandı demek için oturum adı `<AD> <gün> <AY>` VE `uyandir.py` tetiklemesi gerekir.
+- `uyandir.py` başarısızsa (SSH) hazır görünen oturumlara yönelme; Emre'ye söyle ve düzeltince uyandır.
+- Makine koordinatörünün ilk adımı: `git rev-parse --show-toplevel` proje deposu mu? Değilse (ör.
+  `eczane-rc`) iş yapmaz, genel koordinatöre söyler ve durur.
+- Mac'te koordinatör oturumları proje klasöründe açılır; ayrıca kenar çubuğu **bölümü** kurulmaz
+  (oturumlar proje başlığı altında kalır).
+
 ## Koordinatör yükümlülükleri (Emre, 11 Aralık 2026 — KURAL)
 
 1. İşe ayrılmış her bilgisayarda o günün tarihli koordinatör oturumu (`<AD> <gün> <AY>`) açılır.
