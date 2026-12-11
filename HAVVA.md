@@ -4,7 +4,7 @@ C:\eczane-rc'deki devir notundan devralındı. Ana klasör 11.12 15:20 sonrası 
 
 ## Biten
 - İTİLDİ (Emre bu ekranda "her dalı it" dedi; main'e push yok), ls-remote ile doğrulandı. İkisinde de denetle/paketle KOŞMADI, KASA kapısında ölçülecek:
-  - **kosova-1389-1211 @3e545df53** · data/olaylar.js 1 satır (m-008898).
+  - **kosova-1389-1211 @e0f9a7736** · m-008898 metni, iki makale kaynak: alanında, 29 dil çevirisi (ceviri.py denetim 0, paketle yenile sonrası); paketler commit'te yok.
   - **ingiltere-ek-b3-1211 @f7f562ac3** · data/ekokuma_ingiltere_imp.js; ingiltere-ek-b2-1209 @84bf53927'yi içerir. Dosya index.html'e bağlı değil.
 - Yerel dal taraması: hiçbir uzak dalda olmayan commit yalnız kapi-ulke4-1209 ve kapi-ulke5-1209'da (2'şer, kapı denemesi; aynı başlıklı commit'ler main'de 82c8c42ef, 027477dd3; içerik karşılaştırılmadı).
 - Eski motor klasörlerindeki commit'siz kod main ile ölçüldü (eklenen satırlardan main'deki aynı dosyada birebir bulunmayanlar; satır eşleşmesidir, işlev karşılaştırması değil):
@@ -15,10 +15,9 @@ C:\eczane-rc'deki devir notundan devralındı. Ana klasör 11.12 15:20 sonrası 
 ## Süren
 - Süren atlas süreci, ajan: 0.
 
-- İki dal KASA'nın ikinci partisinde (KASA'nın bildirdiği); parti bitene kadar bu dallara commit atılmaz.
+- kosova-1389-1211 ve ingiltere-ek-b3-1211 KASA kapısını bekliyor.
 
 ## Yapılacak
-- m-008898: Fırat 2021 ve Uğurlu 2011 `kaynak:` alanına eklenecek (sonraki Kosova düzeltmesiyle). js/app.js:9997 engel değil: detayAc hiçbir yerden çağrılmıyor; canlı kaynakça (kaynakcaGuncelle) serbest metni parçalayıp listeliyor. HAVVA'nın bu konudaki BORÇ bildirimi yanlıştı, geri çekildi.
 - Post-it dağıtıcısı: Emre masaüstü uygulamasında C:\atlas oturumu açıp kuracak (bu oturumda start_session yok). Kuyruk 11 sahipsiz not: #214-#220 (1923), #221-#224 (2000). En çok 1 eşzamanlı. postit-187'ye dokunulmaz.
 - Son sözü Emre'de olan sahipli notlar: #175, #186, #193, #206, #132. Sahip oturumların durumu ölçülmedi.
 - roma-R3R4-teyit-1209 @013f5647d: KASA, EMRELIC'in roma-gun-uygula-1210 dalını bekliyor.
