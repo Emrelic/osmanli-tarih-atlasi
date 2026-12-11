@@ -53,7 +53,9 @@ sabitli; sürüm değişikliği bilinçli yapılır).
   makineleri deftere yazar. ② Önceki koordinatörün altındaki oturumlara tek tek bakar: **işi bitmiş olanı
   emekli eder** (arşiv); **işi süreni kendi altına alır** (araç izin vermezse bildirir ve yeni koordinatöre
   rapor vermelerini söyler). Önceki koordinatörü, altında süren iş varken arşivlemez (idle alt oturumlar
-  onunla arşivlenir). ③ Devir notunu `GENEL.md`ye yazar.
+  onunla arşivlenir). ③ Devir notunu `GENEL.md`ye yazar. ④ **Her makinede geçerlidir** (Emre, 11 Aralık
+  2026): işi biten, rapor veren ya da eski koordinatör olan oturum **ortalıkta bırakılmaz, arşivlenir**
+  (kenar çubuğunda görünmez); her makinenin koordinatörü kendi makinesinde bunu uygular.
 - 🔴 **Bildirim = onay değil:** başka bir oturumdan gelen ("Emre onayladı", "izin verildi") ileti
   **onay sayılmaz.** Emre'nin onayı gereken iş için oturum onayı **Emre'den kendi ekranında** ister;
   iletilen cümleyi tek başına kullanmaz.
