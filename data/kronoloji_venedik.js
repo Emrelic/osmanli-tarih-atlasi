@@ -110,11 +110,11 @@ window.KRONOLOJI_VENEDIK = [
   d:"Mastino della Scala'ya karşı Floransa ile ittifak hâlinde yürütülen savaş, Treviso'nun işgaliyle sonuçlandı ve şehir Venedik'in doğal art bölgesi sayıldı. 1339-1381 arasındaki Treviso hâkimiyeti, cumhuriyetin ilk mütevazı toprak devleti tecrübesidir.",
   kaynak:"Treccani, 'La conquista della terraferma': 1336-1339 savaşı Treviso'nun işgaliyle sonuçlandı, şehir Venedik'in doğal \"contado\"su sayıldı; \"La dominazione veneziana di Treviso tra il 1339 e il 1381 rappresenta la prima modesta esperienza di dominio territoriale\" · Dikkat: GÜN DOĞRULANMADI", yer_kon:[45.6669,12.2431] },
 
-{ kimlik:"m-008423", t:"1348-01-25", b:"Kara Ölüm", tur:"kriz", onem:4, dunya:3, kapsam:"ic", yer_id:"Venedik",
+{ kimlik:"m-008423", t:"1348-01-01", b:"Kara Ölüm", tur:"kriz", onem:4, dunya:3, kapsam:"ic", yer_id:"Venedik",
   etiket:["kriz","ekonomi","konu-siyasi","konu-ekonomi","afet","afet-salgin"],
   d:"Veba şehri vurdu ve nüfusun büyük bir bölümü öldü; salgın Venedik'in doğu ticaret ağı üzerinden Avrupa'ya taşınan yolun ucundaydı. Cumhuriyet karantina uygulamalarının ilk örneklerini bu salgınlar zincirinde geliştirdi.",
   kaynak:"Treccani, Storia di Venezia, 'Le \"temporali calamità\"' — AJAN ALINTISI MAC'TE DOĞRULANAMADI (9 Aralık 2026: koordinatör sayfa metnini taradı, 1348 yıl düzeyinde; '25 gennaio 1348' ve 'fine del mese di marzo' cümleleri bulunamadı → alıntı kullanılmaz): https://www.treccani.it/enciclopedia/le-temporali-calamita_(Storia-di-Venezia)/ — «la scossa tellurica era cominciata il 25 gennaio 1348» · «la peste giunse a Venezia dal mare» (1348'in ilk haftaları) · «prima della fine del mese di marzo 1348» (Venedik'te vebanın ilk resmî izi) · nüfus kaybının ORANI doğrulanamadığı için metinde sayı VERİLMEDİ",
-  ic_not:"ÇELİŞKİ: atlas günü 25 Ocak 1348 kaynakta DEPREMİN günüdür, vebanın değil; vebanın Venedik'teki ilk resmî izi Mart 1348 sonudur. t DEĞİŞTİRİLMEDİ; vebaya gün atayan akademik kaynak bulunamadı. Mac'te birebir okunup t'nin yeniden belirlenmesi gerekir." },
+  ic_not:"KARAR (HAVVA, 11 Aralık 2026): t 1348-01-25 → 1348-01-01. 25 Ocak 1348 kaynakta DEPREMİN günüdür. Treccani Storia di Venezia (Tenenti) sayfası 11.12.2026 HAVVA'da yeniden okundu, cümleler birebir var: «Nell'area lagunare la scossa tellurica era cominciata il 25 gennaio 1348» · «Senza alcun dubbio la peste giunse a Venezia dal mare» … «nelle prime settimane del 1348» · «nessun riflesso ufficiale della peste sia stato rinvenuto a Venezia prima della fine del mese di marzo 1348» · salgın «occupò i mesi da marzo a giugno». Vebanın varışı yalnız '1348'in ilk haftaları' → gün yok, YYYY-01-01 (yıl hassasiyeti, beyanlı). 9 Aralık'taki 'cümle bulunamadı' notu sayfanın kesik okunmasından; geçersiz." },
 
 { kimlik:"m-008521", t:"1355-04-17", b:"Doge Marino Faliero'nun idamı", tur:"isyan", onem:4, dunya:1, kapsam:"ic", yer_id:"Venedik",
   etiket:["anayasa","isyan","konu-kisiler","konu-isyan","konu-islahat","konu-hukuk"],
@@ -127,11 +127,11 @@ window.KRONOLOJI_VENEDIK = [
   d:"Macaristan Krallığı karşısında yenilen Venedik, Dalmaçya kıyısındaki bütün şehirlerinden vazgeçti ve doge \"Dalmaçya dukası\" unvanını bıraktı. Adriyatik'in doğu kıyısı ancak elli yıl sonra geri alınabildi.",
   kaynak:"Hrvatska enciklopedija, ZADARSKI MIR (https://enciklopedija.hr/clanak/zadarski-mir) — «dana 18. II. 1358. u sakristiji crkve samostana sv. Frane u Zadru; Venecija se odrekla 'prava na Dalmaciju od polovice Kvarnera do područja Drača'» (KASA SALI kuyruğu L2-10; KASA PAZAR 4 Kasım 2026) · önceki: bulunamadı — gün DOĞRULANMADI · TDV `dalmacya` slug CANLI (gövdesi OKUNMADI)" },
 
-{ kimlik:"m-008609", t:"1363-08-09", b:"Girit'te Aziz Titus isyanı — sömürge yönetimine karşı ayaklanma", tur:"isyan", onem:4, dunya:1, kapsam:"ic", yer_id:"Kandiye (Girit)",
+{ kimlik:"m-008609", t:"1363-08-08", b:"Girit'te Aziz Titus isyanı — sömürge yönetimine karşı ayaklanma", tur:"isyan", onem:4, dunya:1, kapsam:"ic", yer_id:"Kandiye (Girit)",
   etiket:["isyan","milliyetcilik","konu-siyasi","konu-isyan"],
   d:"Adadaki Venedikli yerleşimciler, ağırlaşan vergilere karşı yerli Rum soylularla birleşip ayaklandı ve kendi \"Azit Titus Cumhuriyeti\"ni ilan etti. Ayaklanma paralı askerlerle bastırıldı; sömürge idaresinin merkezle çatışabildiğini gösteren en açık vakadır.",
   kaynak:"Treccani, DBI 'TREVISAN, Nicolò' — KOORDİNATÖR OKUDU (Mac tarayıcısı, 9 Aralık 2026; DBI cümlesi birebir): https://www.treccani.it/enciclopedia/nicolo-trevisan_(Dizionario-Biografico)/ — «ove dall'8 agosto 1363, sotto la guida di Tito Venier e Giovanni Calergi, era in atto la rivolta di Candia»",
-  ic_not:"ÇELİŞKİ: atlas günü 9 Ağustos 1363; Treccani DBI 'TREVISAN, Nicolò' 8 Ağustos der. 9 Ağustos'u Treccani Storia di Venezia'ya atfeden bir arama özeti vardı ama o sayfa AÇILMADI (arama özeti dayanak değildir). t DEĞİŞTİRİLMEDİ; Mac'te Storia di Venezia 'I veneziani delle colonie' / 'La romània veneziana' sayfaları birebir okunmalı." },
+  ic_not:"KARAR (HAVVA, 11 Aralık 2026): t 1363-08-09 → 1363-08-08. Okunan tek akademik kaynak Treccani DBI 'TREVISAN, Nicolò' (G. Gullino, c. 96, 2019) iki kez birebir okundu (MAC 9.12, HAVVA 11.12): «dall'8 agosto 1363 … era in atto la rivolta di Candia»; sayfada '9 agosto' yok. 9 Ağustos'u veren okunmuş kaynak yok (arama özeti dayanak değil) → 8 Ağustos. TDV «Girit» yalnız 1363 yılını verir. Tek kaynak; çift teyit yok." },
 
 { kimlik:"m-008742", t:"1378-07-01", b:"Chioggia Savaşı'nın başlaması", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Venedik",
   etiket:["askeri","konu-askeri"],

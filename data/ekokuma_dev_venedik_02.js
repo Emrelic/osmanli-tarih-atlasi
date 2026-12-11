@@ -122,7 +122,7 @@ window.EKOKUMA_DEVVENEDIK02 = [
   teyit:"teyitli", teyit_kapsam:"bolum",
   yayin_adayi:true, ic_not_teyit:"Magnani (Venier) maddesi tam okundu; Borsari bölümünün ana metni baştan sona okundu (dipnotlar dışında). Kronik alıntıları karta alınmadı.",
   baslik:"Girit'te Venedik'e karşı ayaklananların başında Venedik soyluları da vardı",
-  olay:["1363-08-09|Aziz Titus"],
+  olay:["1363-08-08|Aziz Titus"],
   kisa:"1363'te Candia'da yeni bir bayrak yükseldi: Aziz Titus'unki. İsyanın başını yalnız Rum soylular değil, adaya yerleşmiş Venedikli aileler çekiyordu.",
   metin:"Girit'e yerleştirilen Venedikli toprak sahipleri adanın askerî savunmasından sorumluydu. Geçimleri toprağa bağlıydı, kârlı ticaretin dışına itilmişlerdi, tahıllarını istedikleri gibi satamıyorlardı; üstlerindeki askerî ve malî yük de ağırlaşıyordu. Yüz yılı aşkın birlikte yaşamda yerleşimciler Rum çevreye de yaklaşmıştı.\n\n" +
     "■ BARDAĞI TAŞIRAN\n" +
