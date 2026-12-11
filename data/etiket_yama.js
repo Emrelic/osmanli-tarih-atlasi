@@ -7106,7 +7106,7 @@ window.ETIKET_YAMA = {
    },
    {
     "dosya": "kronoloji_venedik.js",
-    "t": "1348-01-25",
+    "t": "1348-01-01",
     "b": "Kara Ölüm",
     "etiket_oneri": [
      "afet-salgin"
