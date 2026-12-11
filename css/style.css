@@ -4356,3 +4356,11 @@ body.gn-oge-kipi * { cursor: crosshair !important; }
 #ob-kaynakca .kc-numaralar:empty { display: none; }
 #ob-kaynakca .kc-no { border: 1px solid var(--altin); background: var(--panel-koyu); border-radius: 10px; padding: 0 7px; cursor: pointer; }
 #ob-kaynakca .kc-no-indeks { font-family: inherit; color: var(--metin); }
+
+/* 🌐 Bölge kronolojisi seçicisi (BOLGE-ETIKET-1211) */
+#dsp-bolge { flex: 0 0 auto; padding: 8px 12px 6px; border-bottom: 1px solid rgba(0,0,0,.12); }
+.dsp-bolge-satir { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 4px; }
+.dsp-bolge-satir select { font: inherit; padding: 4px 6px; max-width: 100%; }
+#bolge-kr-sec { flex: 1 1 200px; }
+#dsp-secilenler[hidden] { display: none; }
+.ek-rozet.bolge-rozet { display: inline-block; max-width: 11em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; vertical-align: bottom; }

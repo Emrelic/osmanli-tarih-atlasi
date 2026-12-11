@@ -167,7 +167,7 @@
     return m.replace(/#([1-9])?/g, function (_, n) { return (n ? sayilar[n - 1] : sayilar[i++]) || "#"; });
   }
   var ATLA = { SCRIPT: 1, STYLE: 1, TEXTAREA: 1, CODE: 1, PRE: 1 };
-  var NITELIK = ["title", "placeholder", "aria-label", "data-ipucu"];
+  var NITELIK = ["title", "placeholder", "aria-label", "data-ipucu", "label"];
   function metniCevir(dugum) {
     var ham = dugum.nodeValue;
     if (!ham || !/[A-Za-zÇĞİÖŞÜçğıöşü]/.test(ham)) return;

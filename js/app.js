@@ -18510,9 +18510,163 @@ function kronoTemsilEdiliyor(k, derin) {
   // adda (ya da id'de) geçmeli; `trKatla` ile "osmanli" = "Osmanlı".
   // 19 Kasım 2026: "yalnız seçilenler" anahtarı — seçimi gözden geçirip tek tek çıkarmak için.
   var YALNIZ_SECILI = false;
+
+  // ==== 🌐 BÖLGE KRONOLOJİSİ (BOLGE-ETIKET-1211, Emre 11 Aralık 2026) ========
+  // Bölge seçilince o bölgedeki BÜTÜN devletlerin maddeleri tek, tarih sıralı havuzda akar.
+  // Odak/ek seçimiyle birlikte yaşamaz: devlet seçmek bölge kipinden çıkarır.
+  var BOLGE = null;                            // seçili bölge kaydı (BOLGE_ETIKET_TANIM.bolge)
+  var BOLGE_ESIK = "oto";                      // "oto" | 1..5
+  var BOLGE_SINIR = 1500;                      // "oto" eşiğinde hedeflenen en çok satır
+  var bolgeKr = null, bolgeOnbellek = {}, bolgeSonEsik = 1, bolgeSonToplam = 0;
+  var bolgeSec = document.getElementById("bolge-kr-sec");
+  var bolgeEsikSec = document.getElementById("bolge-kr-esik");
+  var bolgeBilgi = document.getElementById("bolge-kr-bilgi");
+
+  // Etiket dosyası (~135 KB) yalnız seçici ilk açılınca iner; açılış yüküne girmez.
+  var bolgeBekleyen = null;
+  function bolgeVeriYukle(sonra) {
+    if (bolgeKr) { if (sonra) sonra(); return; }
+    if (bolgeBekleyen) { if (sonra) bolgeBekleyen.push(sonra); return; }
+    bolgeBekleyen = sonra ? [sonra] : [];
+    var s = document.createElement("script");
+    s.src = "data/bolge_etiket.js" + (window.SURUM ? "?v=" + window.SURUM : "");
+    s.onload = function () {
+      var yer = [];
+      Object.keys(window).forEach(function (k) {
+        if (/^YERLESIMLER/.test(k) && !/YEDEK/.test(k) && Array.isArray(window[k])) yer = yer.concat(window[k]);
+      });
+      bolgeKr = window.BolgeKron.kur(window.BOLGE_ETIKET, yer);
+      var b = bolgeBekleyen; bolgeBekleyen = null;
+      b.forEach(function (f) { f(); });
+    };
+    s.onerror = function () {
+      s.remove(); bolgeBekleyen = null;
+      console.error("Atlas: data/bolge_etiket.js yüklenemedi");
+      if (bolgeBilgi) bolgeBilgi.textContent = "Bölge verisi yüklenemedi; yeniden deneyin.";
+    };
+    document.head.appendChild(s);
+  }
+  function bolgeKur() {
+    if (!bolgeSec || !window.BOLGE_ETIKET_TANIM || bolgeSec.options.length > 1) return;
+    var grup = null, og = null;
+    window.BOLGE_ETIKET_TANIM.bolge.forEach(function (b) {
+      var ad = b.katman === 3 ? b.grup + " · alt bölgeler" : b.grup;
+      if (ad !== grup) {
+        grup = ad; og = document.createElement("optgroup"); og.label = ad; bolgeSec.appendChild(og);
+      }
+      var o = document.createElement("option");
+      o.value = b.id; o.textContent = b.ad;
+      og.appendChild(o);
+    });
+  }
+  function bolgedeMi(atomlar) {
+    for (var i = 0; i < atomlar.length; i++) if (BOLGE.atom.indexOf(atomlar[i]) >= 0) return true;
+    return false;
+  }
+  function bolgeDevletiMi(id) {
+    var d = bolgeKr && bolgeKr.devlet(id);
+    return !!d && bolgedeMi(d.butun);
+  }
+  // Puan: dünya havuzunda `dunya`, bölge havuzunda `bolge_onem`; yoksa `onem`. Puansız madde ortada (3)
+  // sayılır: "en önemli" süzmesinde elenir, "Hepsi"de görünür (5 saymak dünya havuzunu 10 bin satır yapıyordu).
+  function bolgePuan(m) {
+    var p = BOLGE.id === "dunya" ? m.dunya : m.bolge_onem;
+    if (typeof p !== "number") p = m.onem;
+    return typeof p === "number" ? p : 3;
+  }
+  function bolgeAdaylari() {
+    if (bolgeOnbellek[BOLGE.id]) return bolgeOnbellek[BOLGE.id];
+    var out = [], gorulen = new Set(), anahtar = {};
+    function al(m, d) {
+      if (!m || !m.t || !m.b || gorulen.has(m)) return;
+      if (!bolgedeMi(bolgeKr.maddeAtomlari(m, d.id).a)) return;
+      gorulen.add(m);
+      // Aynı olay birkaç devletin listesinde durur (İstanbul'un fethi): havuzda bir kez.
+      var a = _dunyaAnahtar(m), l = anahtar[a] || (anahtar[a] = []);
+      if (l.some(function (o) { return _dunyaAyniOlay(o, m); })) return;
+      l.push(m);
+      out.push({ gi: m.gi !== undefined ? m.gi : gunIdx(m.t), t: m.t, b: m.b, d: d, m: m, odak: true });
+    }
+    olaylar.forEach(function (m) { if (m.kapsam !== "dis") al(m, OSMANLI_SYNTH); });
+    adaylar.forEach(function (d) {
+      if (d.id !== "osmanli") d.kronoloji.forEach(function (m) { al(m, d); });
+    });
+    olaylar.forEach(function (m) { if (m.kapsam === "dis") al(m, OSMANLI_SYNTH); });
+    out.sort(function (a, b) { return a.gi - b.gi; });
+    return (bolgeOnbellek[BOLGE.id] = out);
+  }
+  function bolgeTopla() {
+    var tum = bolgeAdaylari();
+    if (sehirKronGizli) tum = tum.filter(function (o) { return !sehirKronMadde(o.m); });
+    var esik = BOLGE_ESIK;
+    if (esik === "oto") {
+      for (esik = 1; esik < 5; esik++)
+        if (tum.filter(function (o) { return bolgePuan(o.m) >= esik; }).length <= BOLGE_SINIR) break;
+    }
+    bolgeSonEsik = +esik; bolgeSonToplam = tum.length;
+    return tum.filter(function (o) { return bolgePuan(o.m) >= bolgeSonEsik; });
+  }
+  function bolgeBilgiYaz() {
+    if (!bolgeBilgi) return;
+    if (!BOLGE) { bolgeBilgi.textContent = "Bir bölge seç: oradaki bütün devletlerin kronolojisi tek listede akar."; return; }
+    var devlet = adaylar.filter(function (d) { return bolgeDevletiMi(d.id); }).length;
+    bolgeBilgi.textContent = devlet + " devlet · " + birlesikListe.length + " / " + bolgeSonToplam +
+      " madde · önem " + bolgeSonEsik + "+";
+  }
+  // Havuz satırının rozeti: devletin adı; Osmanlı dosyasındaki dış madde "Dünya"dır, Osmanlı değil.
+  function bolgeRozetAdi(o) {
+    if (o.d.id === "osmanli") return o.m.kapsam === "dis" ? "Dünya" : "Osmanlı";
+    return o.d.ad.replace(/\s*\(.*\)$/, "");
+  }
+  function bolgeKarti() {
+    portreKutu.innerHTML = "";
+    portreKutu.textContent = "🌐";
+    adKutu.textContent = BOLGE.ad;
+    saltanatKutu.textContent = "Bölge kronolojisi";
+  }
+  function bolgeUc() {
+    if (!BOLGE || !harita || !haritaHazir) return;
+    var k = BOLGE.kutu;
+    harita.fitBounds([[k[0], k[1]], [k[2], k[3]]],
+      { padding: { top: 40, bottom: 40, left: 40, right: 40 + yanpanelOrtusu() }, duration: 1400, essential: true });
+  }
+  function bolgeUygula() {
+    if (obPanel) obPanel.classList.add("gizli");
+    _ucusSahibi = null;
+    render();
+    panelDoldur();
+    bolgeBilgiYaz();
+    vurguGuncelle();
+    guncelle();
+    if (window.sekmeListeAc) window.sekmeListeAc();       // yeni liste görünsün (Detay açık kalmasın)
+  }
+  function bolgeSecildi(id) {
+    if (!id) {
+      if (!BOLGE) return;
+      BOLGE = null; bolgeUygula();
+      return;
+    }
+    bolgeVeriYukle(function () {
+      BOLGE = window.BOLGE_ETIKET_TANIM.bolge.filter(function (b) { return b.id === id; })[0] || null;
+      if (!BOLGE) return;
+      ODAK = null; EK_SECILI.length = 0; HARITA_ACIK = {}; YALNIZ_SECILI = false;
+      bolgeUygula();
+      bolgeUc();
+      console.log("Atlas: bölge kronolojisi → " + BOLGE.ad + " · " + birlesikListe.length + " / " + bolgeSonToplam + " madde");
+    });
+  }
+  if (bolgeSec) bolgeSec.addEventListener("change", function (ev) {
+    var id = bolgeSec.value;
+    if (typeof agirAdim === "function") agirAdim(ev, function () { bolgeSecildi(id); }); else bolgeSecildi(id);
+  });
+  if (bolgeEsikSec) bolgeEsikSec.addEventListener("change", function () {
+    BOLGE_ESIK = bolgeEsikSec.value === "oto" ? "oto" : +bolgeEsikSec.value;
+    if (BOLGE) bolgeUygula();
+  });
   function gorunenSatirlar() {
     var kelimeler = trKatla((secAra && secAra.value || "").trim()).split(/\s+/).filter(Boolean);
     var taban = tumSatirlar();
+    if (BOLGE) taban = taban.filter(function (d) { return d.id !== "arkeoloji" && bolgeDevletiMi(d.id); });
     if (YALNIZ_SECILI) taban = taban.filter(function (d) {
       return d.id === (ODAK ? ODAK.id : "osmanli") || EK_SECILI.indexOf(d.id) >= 0;
     });
@@ -18533,6 +18687,7 @@ function kronoTemsilEdiliyor(k, derin) {
   }
   function tumuDugmeYaz() {
     if (!secTumu) return;
+    secTumu.hidden = !!BOLGE;                 // bölge havuzu zaten hepsini taşır
     var ids = tumuSecilebilir();
     var hepsi = ids.length && ids.every(function (id) { return EK_SECILI.indexOf(id) >= 0; });
     secTumu.textContent = (hepsi ? "☐ Görünenleri çıkar" : "☑ Görünenlerin hepsini ekle") + " (" + ids.length + ")";
@@ -18577,7 +18732,7 @@ function kronoTemsilEdiliyor(k, derin) {
 
   function odakSahibiId() { return ODAK ? ODAK.id : "osmanli"; }
   function haritadaMi(d) {
-    if (!d || d.id === odakSahibiId()) return true;
+    if (BOLGE || !d || d.id === odakSahibiId()) return true;
     return !!HARITA_ACIK[d.id];
   }
   function haritaAyarla(id, acik) {
@@ -18650,6 +18805,11 @@ function kronoTemsilEdiliyor(k, derin) {
 
   function rolYaz() {
     if (!secButon) return;
+    if (BOLGE) {                              // ad ayrı metin düğümü: çeviri katmanı onu tek başına çevirir
+      secButon.textContent = "";
+      ["🌐 ", BOLGE.ad, " ▾"].forEach(function (p) { secButon.appendChild(document.createTextNode(p)); });
+      return;
+    }
     var ozet = "◉ " + (ODAK ? ODAK.ad : "☪ Osmanlı");
     if (EK_SECILI.length) {
       // Havuz düğmede de GÖRÜNÜR: ilk iki ek adıyla, gerisi sayıyla.
@@ -18699,6 +18859,10 @@ function kronoTemsilEdiliyor(k, derin) {
   function satirTikla(id, ekMi) {
     var eskiOdakId = ODAK ? ODAK.id : null;       // KUSUR ③ — odak GERÇEKTEN değişti mi?
     var odakId = odakSahibiId();
+    if (BOLGE) {                              // devlet seçmek bölge kipinden çıkarır
+      BOLGE = null; if (bolgeSec) bolgeSec.value = ""; bolgeBilgiYaz();
+      odakId = null; ekMi = false;
+    }
     if (id === "__sifirla__") {
       ODAK = null; EK_SECILI.length = 0; HARITA_ACIK = {};
     } else if (ekMi) {
@@ -18754,6 +18918,9 @@ function kronoTemsilEdiliyor(k, derin) {
   }
   function panelAc() {
     if (!secPanel) return;
+    bolgeKur();
+    bolgeVeriYukle();
+    bolgeBilgiYaz();
     panelDoldur();
     secPanel.classList.remove("gizli");
     sutunGenisligiAyarla();
@@ -18900,6 +19067,8 @@ function kronoTemsilEdiliyor(k, derin) {
   }
   function havuzlariCiz() {
     rolYaz();
+    if (secHavuz) secHavuz.parentNode.hidden = !!BOLGE;
+    if (akisSerit && BOLGE) { akisSerit.innerHTML = ""; return; }
     havuzCiz(secHavuz, false);
     havuzCiz(akisSerit, true);
   }
@@ -18916,6 +19085,13 @@ function kronoTemsilEdiliyor(k, derin) {
     // Hızlı düğmeler listenin DIŞINDA: sütun başlığı satırların tam üstünde kalsın.
     var ustSira = secHizli;
     ustSira.innerHTML = "";
+    if (BOLGE) {                              // bölge kipinde toplu devlet düğmeleri yok
+      var geri = document.createElement("button");
+      geri.type = "button"; geri.className = "dss-hizli";
+      geri.textContent = "↺ Bölge seçimini kaldır";
+      geri.addEventListener("click", function () { if (bolgeSec) bolgeSec.value = ""; bolgeSecildi(""); });
+      ustSira.appendChild(geri);
+    }
     var dunyaHepsi = (function () {
       var odakId = odakSahibiId();
       var ids = tumSatirlar().filter(function (d) { return d.id !== "osmanli" && d.id !== odakId; });
@@ -18930,7 +19106,7 @@ function kronoTemsilEdiliyor(k, derin) {
       if (secAra && secAra.value) secAra.value = "";
       if (typeof agirAdim === "function") agirAdim(ev, tumunuSec); else tumunuSec();
     });
-    ustSira.appendChild(dunyaBtn);
+    if (!BOLGE) ustSira.appendChild(dunyaBtn);
     if (ODAK || EK_SECILI.length) {
       var sif = document.createElement("button");
       sif.type = "button";
@@ -18946,7 +19122,7 @@ function kronoTemsilEdiliyor(k, derin) {
     yalnizBtn.textContent = YALNIZ_SECILI ? "☰ Bütün devletleri göster" : "✓ Yalnız seçilenleri göster";
     yalnizBtn.setAttribute("data-ipucu", "Listeyi seçtiğiniz devletlerle sınırlar — seçimi gözden geçirip tek tek çıkarmak için.");
     yalnizBtn.addEventListener("click", function () { YALNIZ_SECILI = !YALNIZ_SECILI; panelDoldur(); });
-    ustSira.appendChild(yalnizBtn);
+    if (!BOLGE) ustSira.appendChild(yalnizBtn);
     tumuDugmeYaz();
     var gorunen = gorunenSatirlar();
     if (!gorunen.length) {
@@ -18955,7 +19131,7 @@ function kronoTemsilEdiliyor(k, derin) {
       yok.textContent = "“" + secAra.value.trim() + "” adlı bir kronoloji yok.";
       secListe.appendChild(yok);
     }
-    var odakId = odakSahibiId();
+    var odakId = BOLGE ? null : odakSahibiId();
     gorunen.forEach(function (d) {
       var rol = d.id === odakId ? "odak" : EK_SECILI.indexOf(d.id) >= 0 ? "ek" : null;
       var satir = document.createElement("div");
@@ -19058,7 +19234,7 @@ function kronoTemsilEdiliyor(k, derin) {
   // Osmanlı odakta ama kendi ayarı var ⇒ Osmanlı listesi de süzülmüş birleşik yoldan çizilir
   // (`osmanliListesineDon` DOM'u olduğu gibi geri takar, önem süzgeci bilmez).
   function osmanliOzel() { return !ODAK && !!AYAR.osmanli; }
-  function cokluMu() { return EK_SECILI.length > 0 || osmanliOzel(); }
+  function cokluMu() { return !!BOLGE || EK_SECILI.length > 0 || osmanliOzel(); }
 
   function devletMaddeleri(id) {
     if (id === "osmanli") return olaylar;
@@ -19325,6 +19501,7 @@ function kronoTemsilEdiliyor(k, derin) {
   });
 
   function birlesikTopla() {
+    if (BOLGE) return bolgeTopla();
     var out = [];
     // Osmanlı odakta: önce kendi konu süzgeci (`suzulduMu`), sonra ⚙ önem ayarı
     var odakKaynak = ODAK ? ODAK.kronoloji : olaylar.filter(function (m, oi) { return !suzulduMu(oi); });
@@ -19461,7 +19638,8 @@ function kronoTemsilEdiliyor(k, derin) {
       var rozet = document.createElement("span");
       rozet.className = "ek-rozet";
       rozet.style.background = ekRenk(o.d.id);
-      rozet.textContent = (o.d.ad || "?").split(" ")[0];
+      rozet.textContent = BOLGE ? bolgeRozetAdi(o) : (o.d.ad || "?").split(" ")[0];
+      if (BOLGE) { rozet.classList.add("bolge-rozet"); rozet.title = rozet.textContent; }
       var tarih = document.createElement("span");
       tarih.className = "o-tarih";
       tarih.textContent = kisaTarihYazi(o.m || o);
@@ -19496,7 +19674,7 @@ function kronoTemsilEdiliyor(k, derin) {
     var sayacEl = document.getElementById("olay-sayac");
     if (sayacEl) {
       sayacEl.textContent = (yeni + 1) + " / " + birlesikListe.length + " madde  ·  "
-        + anaSayisi + " ana + " + (birlesikListe.length - anaSayisi) + " ek";
+        + (BOLGE ? BOLGE.ad : anaSayisi + " ana + " + (birlesikListe.length - anaSayisi) + " ek");
     }
     // Gezinti (oynatma / ⏭⏮ / liste tıklaması) aynı günde birden çok maddeden birini seçtiyse
     // vurgu TAM O maddede (üst madde ↔ sağ liste aynı kalsın); tarih başka yoldan değiştiyse gün sırası.
@@ -19877,7 +20055,8 @@ function kronoTemsilEdiliyor(k, derin) {
     // değişince de koşuyordu ve her seferinde haritayı odak devletin gövdesine geri sıçratıyordu.
     // Odak devlet görünümüne uçuş yalnız odak GERÇEKTEN değişince (`satirTikla` → `odakGorunumuneUc`).
     if (cokluMu()) {
-      if (ODAK) kartCiz(ODAK);
+      if (BOLGE) bolgeKarti();
+      else if (ODAK) kartCiz(ODAK);
       else _padisahAsil(suanki);
       birlesikCiz();
     } else if (ODAK) {
@@ -19911,6 +20090,7 @@ function kronoTemsilEdiliyor(k, derin) {
   // ---- sarmalayıcılar ---------------------------------------------------
   var _padisahAsil = padisahGuncelle;
   padisahGuncelle = function (t) {
+    if (BOLGE) return bolgeKarti();
     if (cokluMu()) return ODAK ? kartCiz(ODAK) : _padisahAsil(t);
     if (!ODAK) return _padisahAsil(t);
     kartCiz(ODAK);

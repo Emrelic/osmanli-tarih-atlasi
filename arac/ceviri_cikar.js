@@ -78,5 +78,13 @@ for (const f of jsler) {
     }
   }
 }
+// Bölge kronolojisi adları veri dosyasındadır (data/bolge_etiket_tanim.js); arayüz metnidir.
+for (const b of (win.BOLGE_ETIKET_TANIM || {}).bolge || []) {
+  aday.add(b.ad); aday.add(b.grup);
+  if (b.katman === 3) aday.add(b.grup + " · alt bölgeler");
+}
+// Bölge kipinin bilgi satırı metinleri (js/app.js `bolgeBilgiYaz`): parçalı kurulur, ayrıca sayılır.
+for (const s of ["Bir bölge seç: oradaki bütün devletlerin kronolojisi tek listede akar.", "Bölge kronolojisi",
+  "Bölge verisi yüklenemedi; yeniden deneyin.", "# devlet", "# / # madde", "önem #+"]) aday.add(s);
 for (const g of gunKalip) if (g.length <= 400) aday.add(g);
 process.stdout.write(JSON.stringify({ hatalar, olay, devlet, arayuz: [...aday].sort() }));
