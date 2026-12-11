@@ -48,7 +48,7 @@ Kaynak: Emre ile bu oturumdaki konuşma. Konu: BORC-DEFTERI A21.
   günlüğe yazılmaz); tıklama devlet/şehir/düğme adı düzeyinde, koordinat yok; telefon modeli alınmaz.
 - 1. aşama (bu commit): ziyaret = 30 dk arayla bölünen olay dizisi; süre parçaların toplamı (eski "ortalama kalma"
   60 sn'yi geçemiyordu); dönen kişi, sıklık, `ziyaret_kisiler()`, `ziyaret_kisi()`.
-  **Emre `supabase/gunluk_g1.sql`i Supabase SQL Editor'de yeniden koşturmadan canlıda çalışmaz.**
+  Emre `supabase/gunluk_g1.sql`i 11 Aralık 2026'da Supabase'te yeniden koşturdu ("Success").
 - 2. aşama (başlamadı): önce izin bildirimi ve gizlilik metni, `ka_cerez` onayına sürüm (eski "evet" yeniden sorulur),
   sonra tarayıcı, işletim sistemi, tıklama olayları.
 - 3. aşama (başlamadı): geliş kaynağı, bulunamayan aramalar, üye olma oranı, hata kaydı.
