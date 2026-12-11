@@ -9,6 +9,10 @@
   - BORC-DEFTERI C-ROMA-1210-5 satırı güncellenmedi (deftere yazan güncellesin).
 - Koruma: origin/safevi-b-yetim-1211 @01bffdb8b: hiçbir commit'te olmayan data/kronoloji_safevi_b.js (4 madde, 9 Aralık). İNCELENMEDİ; Iranica günleri arama özetinden. Doğrudan main'e alınmasın.
 
+- HAVVA/UMIT dallarının kaynak denetimi: origin/kaynak-denetim-emrelic-1211 @66f9388ca (denetim/KAYNAK-DENETIM-EMRELIC-1211.md). 14 satır: 8 doğru · 1 yanlış · 2 belirsiz · 3 okunamadı (TDV bu makinede 403; engel aşılmadı).
+  - YANLIŞ: kosova-1389-1211 m-008898 ic_not_d "Gregoryen karşılığı 28 Haziran" (hesap: 23 Haziran; t ve metin etkilenmiyor). → HAVVA
+  - BELİRSİZ: umit-1211-roma-teyit m-023132 (ateşkes okunan kaynaklarda yok; Brienne'in naiplik yılı çelişkisi ic_not'ta yok) → UMIT · ingiltere-ek-b3-1211 Boer kartının ilk cümlesi kaynaklarda yok → HAVVA
+
 ## Süren
 - Bu makinede süren atlas süreci 0; ListAgents'ta bu makineye ait başka oturum görünmedi (list_sessions aracı yok, kapalı oturumlar ölçülemedi).
 
@@ -21,7 +25,7 @@
 - Main'de olmayan eski EMRELIC dalları: rusya-lublin-1209 (1 commit; KASA kuru kapı sırasında) · ceviri-ekokuma-1125 (64 commit; İngilizce 1.094 kart).
 
 ## Yapılacak
-- HAVVA/UMIT dallarının kaynak denetimi (GENEL'deki ikinci iş) — henüz başlamadı; hangi dallar olduğunu raporlardan seçeceğim.
+- GENEL'deki iki EMRELIC işi bitti: MACAIR'den yeni görev bekleniyor.
 - Roma gün araması: 16 madde denenmedi (verim düşük: ikinci partide 25'te 0 çift teyit). Öneri: sürdürmeyelim.
 - Post-it: 11 not sahipsiz (#214-#224). Dağıtıcı HAVVA'da; bu makinede almıyorum.
 
