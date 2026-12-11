@@ -170,11 +170,11 @@
     },
     {
      "yol": "data/devletler.js",
-     "sha": "bc0fabc6d9535c16",
-     "bayt": 6694029
+     "sha": "8c28581d4d50ff29",
+     "bayt": 6695516
     }
    ],
-   "bayt": 5982503
+   "bayt": 5982619
   },
   {
    "paket": "data/paket_06.js",
@@ -2447,8 +2447,8 @@
     },
     {
      "yol": "data/kronoloji_cok_ms1_1000_ortadogu.js",
-     "sha": "6f1ed0a72eae4c1b",
-     "bayt": 667451
+     "sha": "25df59753e4aada4",
+     "bayt": 669985
     },
     {
      "yol": "data/kronoloji_cok_derin_1024_islam.js",
@@ -2507,8 +2507,8 @@
     },
     {
      "yol": "data/kronoloji_cok_ms1_1000_iber_balkan.js",
-     "sha": "37a4d7b67352eacd",
-     "bayt": 128006
+     "sha": "0e1887926b35131b",
+     "bayt": 128210
     },
     {
      "yol": "data/kronoloji_cok_once1281_amerika2.js",
@@ -2586,7 +2586,7 @@
      "bayt": 29369
     }
    ],
-   "bayt": 3495423
+   "bayt": 3496289
   },
   {
    "paket": "data/paket_32.js",
