@@ -1,29 +1,30 @@
-# KASA raporu — 11.12.2026 15:20 — KASA 11 ARALIK (C:\eczane-rc oturumu) — DEVİR NOTU
+# KASA raporu — 11.12.2026 15:25 — KASA 11 ARALIK (D:\atlas, yeni koordinatör)
 
-MACAIR istedi: bu oturum duruyor, D:\atlas'ta açılan yeni KASA koordinatörü devralıyor. Bu oturum main'e HİÇBİR ŞEY itmedi; origin/main = 29f2f72a6 (15:18 ls-remote).
+C:\eczane-rc oturumundan devralındı. Depo kökü D:/atlas. origin/main = 29f2f72a6 (15:21 ls-remote). Bu oturum henüz main'e bir şey itmedi.
 
-## Süren (bu oturum bitirecek)
-- postit-187b: `push_kapisi.py --kuru` 15:12 dolayında başladı, 15:18'de hâlâ koşuyordu, SONUÇ YOK. Bitince bu dosya güncellenir.
-- O bitene kadar worktree kasa-kapi-1211'e dokunma: kapı HEAD'i geçici olarak yeniden damgaladı (302f64d20), sonunda geri alır. `__MAIN_PUSH__` kilidi de o zamana kadar bu koşuda.
+## Biten
+- Tarama: 15 worktree, 3 stash, yerel dallar, süreçler. Eski raporda "incelenmedi" denenler incelendi:
+  - agent-a8ed / agent-aa3b / agent-ae02 (18 Kasım çevirileri): 41-49 dosyanın çoğu yalnız satır sonu farkı. Gerçek fark 6-7 dosyada, Niğbolu 1395 kaydının madde anahtarındaki tarih. Yeni anahtar ar/de/en'de main'de var; es/fr/pt/ru'da main satırı tam eşleşmiyor (çeviri eksiği mi, ölçülmedi).
+  - kasa-17-kasim LISTE.tsv farkı (mafraq-jo): main'de zaten var.
+  - 3 stash ve ana checkout farkı: yalnız oturumlar/defter.json (eski tahta düzeni).
+  - Yalnız yerelde duran dallar: kasa-partiC-1204, kasa-roma-dalga1-1208, kasa-birlesim-1208 yalnız damga/birleştirme; pages-actions-1202'nin içeriği main'de. kasa-partiD-1204 @85fe8afd4 deftere 3 borç ekliyor; A-KASA-1204-7 kimliği main defterinde YOK (öteki ikisi var).
 
-## Commit'li, itilmemiş
-- Dal kasa-kapi-1211 @a6cc97cb3 · yol D:/atlas/.claude/worktrees/kasa-kapi-1211
-  = origin/postit-187b @0a901d9e9 + tek commit (paketle yenile + surum_damgala: paket_24, paket_kunye, index damgaları).
+## Süren
+- postit-187b kuru kapısı (eski oturum, PID 8008, 15:13'te başladı): 15:22'de denetle aşamasındaydı. Sonuç yok. Bitene kadar yeni kapı ve denetle başlatılmıyor, kasa-kapi-1211'e dokunulmuyor.
 
-## Yarım / sıradaki
-1. postit-187b gerçek itme: kuru kapı 0 verirse. Emre'ye bu ekranda soruldu, CEVAP GELMEDİ; yeni oturum kendi ekranında sorar.
-2. rusya-lublin-1209 @85f1a9480: kuru kapı BAŞLAMADI (385 commit geride; merge-tree'de çatışan dosya görünmedi).
-3. D-KASA-1211-1, 8a birim listesi: BAŞLAMADI.
-4. ingiltere-ek-b2-1209 @84bf53927 (HAVVA): dosya main'de index.html ya da paketle.py'ye bağlı değil, Boer kartı "BAĞLAMADAN ÖNCE TEYİT" işaretli. HAVVA'ya bildirildi.
-5. roma-R3R4-teyit-1209 @013f5647d (HAVVA): EMRELIC'in roma-gun-uygula-1210 dalı origin'de yoktu, örtüşme ölçülmedi. Dokunduğu kayıtlar: narses, ioannes6-kantakuzenos, m-032389, m-032403, m-032421.
-
-## Önceki oturumlardan kalan (ölçüldü, dokunulmadı)
-- kasa-birlesim-1208 ve 2 ölçüm klasöründe 3 itilmemiş commit (umit-dil-ac-1208 birleşimi): aynı birleşim main'de c2ae6ff17 olarak var.
-- agent-a8ed, agent-aa3b, agent-ae02'de 6-7 çeviri dosyasında, kasa-17-kasim'de LISTE.tsv'de birer satırlık commit'siz fark: içeriği incelenmedi.
-- 3 stash ve ana checkout'taki defter.json farkı: yalnız oturumlar/defter.json. Ana checkout origin/main'den 4588 geride.
+## Yapılacak (sıra)
+1. postit-187b @0a901d9e9: kuru kapı 0 ise main'e gerçek kapı.
+2. celiski-hakem4-1210 @954b862a3 (UMIT): yalnız 4 denetim/*.md, main ile çatışma yok; aynı partiye alınacak.
+3. rusya-lublin-1209 @85f1a9480: çatışma yok, AMA data/kronoloji_lublin_1569.js index.html'e bağlı değil ve 3 maddenin kimliği yok. KASA bağlayıp öyle ölçecek.
+4. D-KASA-1211-1: KASA'nın 294 birimlik 8a listesi (kapı bitince; RAM için paralel denetle koşturulmuyor).
+5. A-KASA-1204-7 borcunun hâlâ geçerli olup olmadığına bakıp deftere taşımak (defter MAC'te: MAC'e bildirilecek).
+6. Bekleyen: roma-R3R4-teyit-1209 (EMRELIC'in roma-gun-uygula-1210 dalını bekliyor); ingiltere-ek-b2-1209 / b3-1211 ve kosova-1389-1211 (HAVVA itince).
 
 ## Emre'den beklenen
-- postit-187b'nin main'e itilmesi (yayın) onayı. Önceki rapordan: Pages kipi, KOSU-ANAYASASI onayı.
+- Pages kaynağı (A-KASA-1204-1) · KOSU-ANAYASASI.md onayı · Hanse m-025820, Venedik m-010318, Hürmüz m-010576.
+- KASA'daki post-it anahtarı geçersiz: `not.py liste` GitHub 401 veriyor. Post-it işi HAVVA'da olduğu için acil değil.
+- Eski worktree'lerin, ölçüm klasörlerinin ve stash'lerin silinmesi (silinmedi; D: 69 GB, C: 9 GB boş).
 
 ## Ölçülemeyen
-- Haftalık token yüzdesi (araç yok). Eski origin/claude/* dallarının hangilerinin main'de olduğu tek tek ölçülmedi.
+- Haftalık token yüzdesi (araç yok).
+- Son 7 günün main'de olmayan 149 uzak dalının tek tek durumu. EczAsist oturumlarına bakılmadı (başka proje).
