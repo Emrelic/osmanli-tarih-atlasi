@@ -7,7 +7,7 @@
 
 ## Kapıda onay bekleyen / itilmemiş
 - worktree-koordinator-kurali-1211 @cfd5bf6c3 (kural + uyandir.py + Ç35): KASA ekranında Emre onayı.
-- ziyaretci-kisi-karti-1211 @6aaf4bfba: KASA ekranında Emre onayı; yayından hemen önce Emre supabase/gunluk_g1.sql koşturur. KASA çekincesi: eski "evet" diyenlere yeniden sorulmuyor.
+- ziyaretci-tiklama-1211 @800f82e2a (kişi kartı + tıklama; kisi-karti dalını içerir): KASA'ya iletildi, KASA ekranında Emre onayı; damga kapıda yenilenmeli. SQL'in canlıda olduğu panel oturumunun beyanı, ölçülmedi.
 - mac-defter-1211 @7429aff15 (C-KASA-1211-3/4): YEREL, .claude/worktrees/koordinator-kurali-1211 içinde; itme için Emre onayı.
 
 ## Emre'den bekleyen
