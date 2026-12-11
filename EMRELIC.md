@@ -50,3 +50,22 @@ Ayrıca 09.12 raporundan: açılamayan (403) kaynak sayfaları listesi; Dinefwr 
 ## Ölçülemeyen
 - get_usage ve oturum adlandırma/arşiv araçları bu oturumda yok: oturum adı `EMRELIC 11 ARALIK` yapılamadı (şu an "Atlas çok bilgisayarlı çalışma düzeni").
 - ~/.claude/scheduled-tasks altında iki eski görev tanımı var (atlas-0340-devam, atlas-saatlik-durtme); etkin olup olmadıkları ölçülmedi.
+
+
+## 11.12 gece — GÖREV (EMRELIC): SİTE İŞLEYİŞİ DENETİMİ — Antigravity + Claude Opus birlikte (Emre emri; EMRELIC bu iş için yeniden açıldı)
+Emre EMRELIC'e Antigravity kurdu. Bu oturum Opus ile açılır; Emre Antigravity'yi masaüstünde açar, ikisi aynı depoyu (kendi worktree'si, `EnterWorktree`) farklı gözle denetler: Antigravity arayüzü/davranışı tarayıcıda gezer ve bulguyu yazar, Claude kodu okuyup doğrular ve düzeltir. **Kapsam: tarihî veri DEĞİL (kronoloji, harita sınırı, yerleşim, kaynak); yalnız sitenin teknik işleyişi.**
+
+Bakılacaklar (hepsi için "nasıl çalışıyor / doğru mu / aksama var mı"):
+1. Arayüz tasarımı ve akıcılık: yerleşim, mobil/tablet/masaüstü, koyu-açık, yazı taşması, kaydırma, animasyon takılması.
+2. Bütün düğmelerin işlevi: zaman çubuğu, oynat/duraklat/ileri-geri, tarih girişi, bölge seçici, katman düğmeleri, arama, dil seçici, harita kontrolleri, kronoloji paneli, kartlar (kişi/ek okuma açılış-kapanış), paylaşım/bağlantı.
+3. Yüklenme hızı: ilk açılış, paket indirme (`paket_*.js`), harita kaynaklarının gecikmesi, bellek; ölçüm sayısıyla (ms, KB).
+4. Yönetici paneli ve geliştirici kipi (`?gelistirici=1`, Ctrl+Alt+G, `js/gelistirici.js`): not düşme, post-it okuma/cevap, sahiplik; yetkisiz kullanıcı erişemiyor mu.
+5. Forum sayfası, giriş/üye girişi, kullanıcı adı paneli, çıkış, oturum süresi, hata mesajları, gizlilik/Kabul penceresi.
+6. Konsol hataları, 404/ağ hataları, kırık bağlantı, erişilebilirlik (klavye, kontrast, etiket).
+
+Kurallar (CLAUDE.md geçerli):
+- Çalışma yeri: yerel sunucu (`py -m http.server`) ya da canlı site yalnız OKUMA. **Gerçek parola/kişisel veri girme;** forum/üye girişi için test hesabı yalnız yerel/test ortamında; canlıda hesap açma, gönderi yazma, post-it yazma Emre'nin elinden.
+- Düzeltme: kendi worktree'sinde, dal `arayuz-denetim-1211` (+ konu eki); küçük ve ayrı commit'ler; `denetle` + `denetle_yayin` koş (ölçüm yoksa "koşmadı" yaz); **`main`e itme yok**, KASA kapısı alır. Veri dosyalarına (`data/*.js` içeriği) dokunma.
+- Bulguyu önce listele (sayı + ekran görüntüsü yolu + yeniden üretme adımı), sonra düzelt; düzeltilemeyen/ölçülemeyeni `BORC-DEFTERI.md`ye "denenmedi/okunmadı" ayrımıyla yaz.
+- Rapor ≤8 satır: ① ne ölçtüm (sayıyla) ② ne bulamadım ③ ne istiyorum. Dal adını genel koordinatöre bildir.
+- Eczane işi yok; bu makinede token tasarrufu geçerli, alt ajan en çok 2, Sonnet.
