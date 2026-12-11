@@ -135,11 +135,11 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_en_olay_01.js",
-    "6e715ca4"
+    "5e0a3cb7"
    ],
    [
     "ceviri_en_olay_02.js",
-    "24d78687"
+    "1680e9bf"
    ],
    [
     "ceviri_en_olay_03.js",
@@ -169,35 +169,35 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_ar_olay_01.js",
-    "bdcbd580"
+    "f14b28d8"
    ],
    [
     "ceviri_ar_olay_02.js",
-    "1ad045bd"
+    "ea6b9ad9"
    ],
    [
     "ceviri_ar_olay_03.js",
-    "a13d2815"
+    "075a56db"
    ],
    [
     "ceviri_ar_olay_04.js",
-    "f9214926"
+    "f808199c"
    ],
    [
     "ceviri_ar_olay_05.js",
-    "5f63cfbc"
+    "91ada991"
    ],
    [
     "ceviri_ar_olay_06.js",
-    "44196e6d"
+    "f54dbc97"
    ],
    [
     "ceviri_ar_olay_07.js",
-    "edb78075"
+    "171bf466"
    ],
    [
     "ceviri_ar_olay_08.js",
-    "a1e41ff9"
+    "6dcd3e16"
    ]
   ],
   "es": [
@@ -211,7 +211,7 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_es_olay_01.js",
-    "96833213"
+    "747b8ef0"
    ],
    [
     "ceviri_es_olay_02.js",
@@ -249,7 +249,7 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_fr_olay_01.js",
-    "c0b1a4cc"
+    "a7743acb"
    ],
    [
     "ceviri_fr_olay_02.js",
@@ -287,7 +287,7 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_ru_olay_01.js",
-    "37f40a1e"
+    "2dd6fb2b"
    ],
    [
     "ceviri_ru_olay_02.js",
@@ -333,7 +333,7 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_zh_olay_01.js",
-    "791ed60a"
+    "afcc0bca"
    ],
    [
     "ceviri_zh_olay_02.js",
@@ -367,15 +367,15 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_hi_olay_01.js",
-    "623448ff"
+    "53dcf7a4"
    ],
    [
     "ceviri_hi_olay_02.js",
-    "01b4564f"
+    "d6f99d53"
    ],
    [
     "ceviri_hi_olay_03.js",
-    "9e6cf2ac"
+    "a7fc6b47"
    ],
    [
     "ceviri_hi_olay_04.js",
@@ -425,7 +425,7 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_pt_olay_01.js",
-    "f82b5e62"
+    "89fd287b"
    ],
    [
     "ceviri_pt_olay_02.js",
@@ -459,11 +459,11 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_de_olay_01.js",
-    "c3d25b8e"
+    "15eaea8e"
    ],
    [
     "ceviri_de_olay_02.js",
-    "06549041"
+    "2ca8cb05"
    ],
    [
     "ceviri_de_olay_03.js",
@@ -497,7 +497,7 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_ja_olay_01.js",
-    "7acb0bdf"
+    "ed71985f"
    ],
    [
     "ceviri_ja_olay_02.js",
@@ -535,11 +535,11 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_fa_olay_01.js",
-    "b0746ba8"
+    "738955db"
    ],
    [
     "ceviri_fa_olay_02.js",
-    "5c484151"
+    "ac3ba5a1"
    ],
    [
     "ceviri_fa_olay_03.js",
@@ -577,27 +577,27 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_it_olay_01.js",
-    "f5db948f"
+    "0afd0ee6"
    ],
    [
     "ceviri_it_olay_02.js",
-    "f821935e"
+    "4bee47ef"
    ],
    [
     "ceviri_it_olay_03.js",
-    "e379e31b"
+    "52121a26"
    ],
    [
     "ceviri_it_olay_04.js",
-    "926c5fbe"
+    "297e17f9"
    ],
    [
     "ceviri_it_olay_05.js",
-    "48a37e04"
+    "0feeeeff"
    ],
    [
     "ceviri_it_olay_06.js",
-    "1f669eff"
+    "6fdc8f61"
    ]
   ],
   "ko": [
@@ -611,11 +611,11 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_ko_olay_01.js",
-    "0c08c5c3"
+    "3ebff6bc"
    ],
    [
     "ceviri_ko_olay_02.js",
-    "d2d7afcd"
+    "71506c25"
    ],
    [
     "ceviri_ko_olay_03.js",
@@ -649,7 +649,7 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_pl_olay_01.js",
-    "247e07be"
+    "71de17ca"
    ],
    [
     "ceviri_pl_olay_02.js",
@@ -683,15 +683,15 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_nl_olay_01.js",
-    "1b521c73"
+    "c903b6f7"
    ],
    [
     "ceviri_nl_olay_02.js",
-    "97102a0d"
+    "8fa54476"
    ],
    [
     "ceviri_nl_olay_03.js",
-    "57981bb6"
+    "7356df3d"
    ],
    [
     "ceviri_nl_olay_04.js",
@@ -721,7 +721,7 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_el_olay_01.js",
-    "3f3a8517"
+    "4cd4953f"
    ],
    [
     "ceviri_el_olay_02.js",
@@ -775,7 +775,7 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_id_olay_01.js",
-    "2c7e2c63"
+    "e7585b51"
    ],
    [
     "ceviri_id_olay_02.js",
@@ -809,7 +809,7 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_bn_olay_01.js",
-    "ba2276fc"
+    "b592acfe"
    ],
    [
     "ceviri_bn_olay_02.js",
@@ -867,35 +867,35 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_ur_olay_01.js",
-    "9bee9dbd"
+    "e9126735"
    ],
    [
     "ceviri_ur_olay_02.js",
-    "d7eb7cee"
+    "a78c87f6"
    ],
    [
     "ceviri_ur_olay_03.js",
-    "fd4cd07f"
+    "152d4461"
    ],
    [
     "ceviri_ur_olay_04.js",
-    "643df62c"
+    "b8f13f2b"
    ],
    [
     "ceviri_ur_olay_05.js",
-    "52dc3e78"
+    "da2c99d3"
    ],
    [
     "ceviri_ur_olay_06.js",
-    "aa41f023"
+    "ccecbec2"
    ],
    [
     "ceviri_ur_olay_07.js",
-    "0b3c819c"
+    "65fbd646"
    ],
    [
     "ceviri_ur_olay_08.js",
-    "014ffbd1"
+    "e03fe2b4"
    ]
   ],
   "sw": [
@@ -909,7 +909,7 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_sw_olay_01.js",
-    "7cc36418"
+    "d551654f"
    ],
    [
     "ceviri_sw_olay_02.js",
@@ -943,7 +943,7 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_az_olay_01.js",
-    "dbc534f3"
+    "d4fe4754"
    ],
    [
     "ceviri_az_olay_02.js",
@@ -977,7 +977,7 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_bg_olay_01.js",
-    "47afd7b0"
+    "8ee8cea8"
    ],
    [
     "ceviri_bg_olay_02.js",
@@ -1027,7 +1027,7 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_uk_olay_01.js",
-    "ad4581ba"
+    "67002e97"
    ],
    [
     "ceviri_uk_olay_02.js",
@@ -1073,7 +1073,7 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_vi_olay_01.js",
-    "b5734ed1"
+    "32a2581f"
    ],
    [
     "ceviri_vi_olay_02.js",
@@ -1111,27 +1111,27 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_sq_olay_01.js",
-    "e5bc1efd"
+    "252f4b41"
    ],
    [
     "ceviri_sq_olay_02.js",
-    "7c724f5e"
+    "595e0779"
    ],
    [
     "ceviri_sq_olay_03.js",
-    "81ba4abe"
+    "16f5cbc7"
    ],
    [
     "ceviri_sq_olay_04.js",
-    "4183e80a"
+    "d64d3b14"
    ],
    [
     "ceviri_sq_olay_05.js",
-    "38b88aad"
+    "2db64e7b"
    ],
    [
     "ceviri_sq_olay_06.js",
-    "c7306b78"
+    "a15e17e8"
    ]
   ],
   "bs": [
@@ -1145,7 +1145,7 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_bs_olay_01.js",
-    "d60293f4"
+    "306335eb"
    ],
    [
     "ceviri_bs_olay_02.js",
@@ -1179,27 +1179,27 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_hy_olay_01.js",
-    "b90ab332"
+    "74e0b224"
    ],
    [
     "ceviri_hy_olay_02.js",
-    "673832d1"
+    "b0774ef5"
    ],
    [
     "ceviri_hy_olay_03.js",
-    "eaf451d5"
+    "3e73d65e"
    ],
    [
     "ceviri_hy_olay_04.js",
-    "c096046c"
+    "d3f7a388"
    ],
    [
     "ceviri_hy_olay_05.js",
-    "2ee8a773"
+    "b0189a99"
    ],
    [
     "ceviri_hy_olay_06.js",
-    "b0eca882"
+    "539e0b16"
    ],
    [
     "ceviri_hy_olay_07.js",
@@ -1229,7 +1229,7 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_ka_olay_01.js",
-    "1828c1a9"
+    "826f974b"
    ],
    [
     "ceviri_ka_olay_02.js",
@@ -1291,7 +1291,7 @@ window.CEVIRI_DIZIN = {
    ],
    [
     "ceviri_ku_olay_01.js",
-    "3f9c6df6"
+    "8b5cd345"
    ],
    [
     "ceviri_ku_olay_02.js",
