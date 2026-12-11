@@ -12406,6 +12406,8 @@ function tarihAyarla(t) {
   // yoksa bekleyen zamanlayıcılar kullanıcıyı eski maddenin gününe döndürürdü.
   if (_kirpmaGun != null && !_kirpmaAdimi && Math.max(BASLANGIC, Math.min(BITIS, t)) !== _kirpmaGun) kirpmayiIptal();
   suanki = Math.max(BASLANGIC, Math.min(BITIS, t));
+  // ODAK-DUSUR-1211: odaktaki devlet bu tarihte yoksa odak düşer (js/gezinme.js); içindeyse etkisiz.
+  if (_kirpmaGun == null && window.GEZINME && window.GEZINME.zamanKontrol) window.GEZINME.zamanKontrol(suanki);
   // 🔴 Kırpma sırasında ZAMAN ÇUBUĞU da oynamaz. Kullanıcı bir gün geri
   // gitmedi — harita geçici olarak önceki hâli gösteriyor. Çubuğun
   // titremesi, olmayan bir zaman yolculuğunu varmış gibi gösterirdi.
@@ -18810,7 +18812,7 @@ function kronoTemsilEdiliyor(k, derin) {
     guncelle();
     if (window.sekmeListeAc) window.sekmeListeAc();       // yeni liste görünsün (Detay açık kalmasın)
   }
-  function bolgeSecildi(id) {
+  function bolgeSecildi(id, kameraYok) {
     if (!id) {
       if (!BOLGE) return;
       BOLGE = null; bolgeUygula();
@@ -18821,7 +18823,7 @@ function kronoTemsilEdiliyor(k, derin) {
       if (!BOLGE) return;
       ODAK = null; EK_SECILI.length = 0; HARITA_ACIK = {}; YALNIZ_SECILI = false;
       bolgeUygula();
-      bolgeUc();
+      if (!kameraYok) bolgeUc();
       console.log("Atlas: bölge kronolojisi → " + BOLGE.ad + " · " + birlesikListe.length + " / " + bolgeSonToplam + " madde");
     });
   }
@@ -19796,7 +19798,14 @@ function kronoTemsilEdiliyor(k, derin) {
   // odak mekanizması yok. "osmanli" = ana kronoloji.
   window.ODAK_AYARLA = function (id) { satirTikla(id); };
   // GEZINME-TARIH-SEHIR-1201 (js/gezinme.js): seçili kronolojiyi okur — odak devlet ("osmanli" = ana) + ek devletler.
-  window.ODAK_DURUM = function () { return { odak: odakSahibiId(), ek: EK_SECILI.slice() }; };
+  window.ODAK_DURUM = function () { return { odak: odakSahibiId(), ek: EK_SECILI.slice(), bolge: !!BOLGE }; };
+  // ODAK-DUSUR-1211 (js/gezinme.js): odak devletten düşer -> bölge kipi (devletsiz kronoloji + bölge kutusuna kamera).
+  window.ODAK_BOLGEYE_DUSUR = function (bolgeId, kameraYok) {
+    if (BOLGE) return false;
+    if (bolgeSec) bolgeSec.value = bolgeId;
+    bolgeSecildi(bolgeId, kameraYok);
+    return true;
+  };
   function birlesikCiz() {
     birlesikListe = birlesikTopla();
     gezI = -1;                                  // liste yeniden kuruldu: eski indeks bayat

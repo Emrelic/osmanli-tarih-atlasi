@@ -17,6 +17,8 @@
 // ═══════════════════════════════════════════════════════════════════════════
 (function () {
   "use strict";
+  var OSM_SONU = "1923-10-29";   // ODAK-DUSUR-1211: Osmanlı odağı bu günden sonra düşer (cumhuriyet ilanı; dialog yolu bunu KULLANMAZ)
+  var DUSUR_BOLGE = "avrupa-yakindogu";   // data/bolge_etiket_tanim.js — "Avrupa ve Yakın Doğu"
   var OSM_BASI = "1281-01-01";   // atlasın Osmanlı çekirdeğinin başı (VERI_UFKU[0]); künyede f/t yok
   var G = window.GEZINME = { son: "", yerSon: "", atla: false, geri: null };
 
@@ -66,6 +68,35 @@
     if (a.t != null && gi > a.t) return "sonra";
     return null;
   }
+
+  // ---- ODAK-DUSUR-1211 (Emre, 11 Aralık 2026) ---------------------------------
+  // Odaktaki devlet (Osmanlı dâhil) seçilen tarihte VAR DEĞİLSE odak ondan düşer: tarih seçilene gider,
+  // kronoloji devletsiz (bölge) kipe, kamera "Avrupa ve Yakın Doğu" kutusuna alınır. Tarih içindeyse HİÇBİR şey değişmez.
+  // Aralık: künye f/t (kronolojisiyle genişletilmiş, aralik()); Osmanlı için 1281-01-01 ... OSM_SONU.
+  function dusmeli(gi) {
+    var s = secili();
+    if (s.bolge || !s.odak) return null;                 // zaten bölge kipinde
+    var a = aralik(s.odak);
+    if (!a || a.f == null) return null;
+    var t = s.odak === "osmanli" ? gunDene(OSM_SONU) : a.t;
+    if (gi < a.f) return { yon: "once", odak: s.odak };
+    if (t != null && gi > t) return { yon: "sonra", odak: s.odak };
+    return null;
+  }
+  var _dusuyor = false;
+  function dus(gi) {
+    var d = dusmeli(gi);
+    if (!d || _dusuyor || !window.ODAK_BOLGEYE_DUSUR) return false;
+    _dusuyor = true;
+    try {
+      if (!window.ODAK_BOLGEYE_DUSUR(DUSUR_BOLGE, G.atla)) return false;
+      durumYaz("ℹ️ " + ad(d.odak) + (d.yon === "once" ? " bu tarihte henüz yok" : " bu tarihte artık yok") +
+        " — odak kaldırıldı, Avrupa ve Yakın Doğu bölgesi gösteriliyor.", false);
+      return true;
+    } finally { _dusuyor = false; }
+  }
+  // js/app.js tarihAyarla kancası: her zaman hareketinde (kaydırıcı, oynat, tarihe git, madde atlama).
+  G.zamanKontrol = function (gi) { try { dus(gi); } catch (e) { console.warn("Atlas: ODAK-DUSUR", e); } };
 
   // ---- Kutular -------------------------------------------------------------
   function tarihKutusu() { return el("tarihe-git-giris"); }
@@ -174,6 +205,7 @@
       sehirTarih(e.m, metin, hedefGi);
       return true;
     }
+    if (dusmeli(hedefGi)) { tarihAyarla(hedefGi); G.son = metin; return true; }   // ODAK-DUSUR-1211: pencere yerine odak düşer
     var s = secili(), d = disinda(s.odak, hedefGi);
     if (d) { pencereKronolojiYok(s.odak, d, hedefGi, null, metin); return true; }
     return false;
