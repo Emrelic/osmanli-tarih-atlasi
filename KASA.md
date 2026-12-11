@@ -1,34 +1,30 @@
-# KASA raporu — 11.12.2026 — KASA 9 ARALIK (gece, kapanış)
+# KASA raporu — 11.12.2026 öğleden sonra — KASA 11 ARALIK (ilk rapor)
 
-## Yapılan (main'e inen, ls-remote teyitli) — main = 29f2f72a
-| Kapı | main | Not |
-|---|---|---|
-| KOŞU 1210 inişi | 98e395db (04:58) | denetle 0, denetle_yayin 0 |
-| Kuyruk, 12 dal | 29f2f72a (06:37) | denetle 0, denetle_yayin 0 |
+Devralındı: KASA 9 ARALIK (kapanış raporu 06:42). origin/main = 29f2f72a6. Bu oturumda main'e henüz hiçbir şey itilmedi.
 
-Kuyruk: veri-hakem-1211, bolge-kronoloji-1211-282284, csp-1211, postit-133, venedik-tarih-1210, roma-R1R2-1210,
-roma-R5b-1210, roma-R5c-1210, tek-kaynak-1210, amerika-1209, amerika-ek-1209, borc-1210 (@62981dffa).
-- Bağlandı: kisiler_roma_r1r2_c/d, kisiler_amerika_ek, kronoloji_cok_roma_r1r2_c, kronoloji_amerika_a/b, ekokuma_amerika_ek. Mükerrer taraması 0 bulgu.
-- Tavan açıldı: BEKLENEN_D8A 290 → 294. Yeni 11 birim Mac'inkiyle aynı (Lüksemburg 6, Locarno 2, Kuveyt 2, Vidin 1); Mac'in 4 eksik saymasının nedeni bulunamadı (D-KASA-1211-1).
-- Selanik m-006743: açıklama metni 1205-1224 oldu, 29 dildeki çeviri anahtarı ve yılı taşındı.
+## Yapılan
+- postit-187b @0a901d9e9 incelendi: C-KASA-1211-1'in üç maddesi dalda karşılanmış görünüyor (d: alanı, bos:"veri-yok", ayrı script satırı). Hükmü kapı verecek.
+- Yerel dal kasa-kapi-1211 @a6cc97cb3 (D:/atlas/.claude/worktrees/kasa-kapi-1211): paketle yenile + surum_damgala çıkış 0; gerçek fark yalnız paket_24, paket_kunye, index damgaları. İtilmedi.
 
-## İnmeyen
-- postit-187 @7e096b189: kapı iki kez reddetti; düzeltme listesi C-KASA-1211-1.
-- postit-207: gereksiz (MACAIR ölçümü). csp-1210: görselleri engelliyor, yerine csp-1211 indi.
-- KOSU-ANAYASASI.md: onaysız taslak, inişten çıkarıldı; kosu-inis-1210 dalında duruyor (A-HAVVA-1127b).
-- rusya-lublin-1209 (koşu inişini bekliyordu, artık ölçülebilir), kosu-saglik-1209 (Emre onayı).
-- Rapor dalları: lab-site-denetim-1210, celiski-hakem2/3/4-1210.
+## Yarım
+- postit-187b: push kapısı `--kuru` KOŞUYOR, sonuç yok.
 
-## YAYIN
-Canlı: kronoatlas.com SURUM r18299 (06:41), Pages 29f2f72a dağıtımı başarılı (deploy 51 sn). Önceki 98e395db dağıtımı üç kez 10 dk sınırında düştü (syncing_files), neden kanıtlanmadı; yeni SHA ilk denemede geçti. E-KASA-1211-1 açık.
+## Yapılacak (sırayla)
+1. postit-187b gerçek itme: kuru kapı 0 verirse ve Emre KASA ekranında onaylarsa.
+2. rusya-lublin-1209 @85f1a9480: kuru kapı (385 commit geride; merge-tree'de çatışan dosya görünmedi).
+3. ingiltere-ek-b2-1209 @84bf53927 (HAVVA bildirdi): yalnız data/ekokuma_ingiltere_imp.js. Dosya main'de index.html ya da paketle.py'ye bağlı değil; Boer kartı dosyanın kendi içinde "BAĞLAMADAN ÖNCE TEYİT" işaretli. Teyit yazan makinenin işi.
+4. roma-R3R4-teyit-1209 @013f5647d (HAVVA bildirdi): BEKLETİLİYOR. EMRELIC'in roma-gun-uygula-1210 dalı origin'de yok, örtüşme ölçülemedi. Dokunduğu kayıtlar: narses, ioannes6-kantakuzenos, m-032389, m-032403, m-032421.
+5. D-KASA-1211-1: 8a birim listesi, kapı bitince.
+
+## Önceki oturumlardan kalan (ölçüldü, dokunulmadı)
+- kasa-birlesim-1208 ve 2 ölçüm klasöründe 3 itilmemiş commit (umit-dil-ac-1208 birleşimi): aynı birleşim main'de c2ae6ff17 olarak var. Yarım iş saymadım.
+- 3 alt ajan worktree'sinde (agent-a8ed, agent-aa3b, agent-ae02) 6-7 çeviri dosyasında, kasa-17-kasim'de LISTE.tsv'de birer satırlık commit'siz fark: içeriği incelenmedi.
+- 3 stash ve ana checkout'taki defter.json farkı: yalnız oturumlar/defter.json yerel ölçümü. Ana checkout origin/main'den 4588 geride.
 
 ## Emre'den beklenen
-- Pages kaynağı: "Deploy from a branch" kalsın mı, yalnız site dosyalarını yayınlayan `yayin.yml` hattına mı geçilsin (A-KASA-1204-1).
-- KOSU-ANAYASASI.md onayı. Hanse m-025820, Venedik m-010318, Hürmüz m-010576 kararları sürüyor.
+- postit-187b'nin main'e itilmesi (yayın) için KASA ekranında onay. Aktarılan onay sayılmaz.
+- Önceki rapordan: Pages kipi, KOSU-ANAYASASI onayı.
 
-## Ölçülemeyen / sınanmayan
-- csp-1211 ile gerçek üye girişi (C-KASA-1211-2). Bölge seçicisini KASA tarayıcıda açmadı.
-- Haftalık token yüzdesi (bu oturumda araç yok).
-
-## KASA'da kalan
-- Eski worktree'ler ve `.claude/olcum` altındaki 5 eski ölçüm klasörü duruyor (silinmedi).
+## Ölçülemeyen
+- Haftalık token yüzdesi: get_usage aracı bu oturumda yok.
+- Bir günden eski bulut dalları: origin/claude/* altında çok sayıda var; hangilerinin içeriği main'de, tek tek ölçülmedi.
