@@ -69,3 +69,7 @@ Kurallar (CLAUDE.md geçerli):
 - Bulguyu önce listele (sayı + ekran görüntüsü yolu + yeniden üretme adımı), sonra düzelt; düzeltilemeyen/ölçülemeyeni `BORC-DEFTERI.md`ye "denenmedi/okunmadı" ayrımıyla yaz.
 - Rapor ≤8 satır: ① ne ölçtüm (sayıyla) ② ne bulamadım ③ ne istiyorum. Dal adını genel koordinatöre bildir.
 - Eczane işi yok; bu makinede token tasarrufu geçerli, alt ajan en çok 2, Sonnet.
+
+**Ek (Emre, 11.12 gece): ortak çalışma ve izinler.**
+- Opus gerekirse bilgisayar kontrolünü kullanabilir (`request_access` ile Antigravity ve tarayıcı). Sınır: IDE/terminal uygulamaları "click" kademesidir, Opus Antigravity'ye YAZAMAZ ve onay ekranlarını onun yerine tıklayamaz. İkisinin "kafa kafaya" işi bu yüzden **ortak dosya üzerinden** yürür: `denetim/ARAYUZ-DENETIM-1211.md` (bulgu tablosu: no · ekran · adım · beklenen · görülen · durum · kim düzeltti). Antigravity bulguyu yazar, Opus doğrular/düzeltir, durumu işler.
+- Antigravity'nin onay modunu (auto/otomatik) **Emre başlamadan önce kendisi ayarlar**; çalışma başladıktan sonra değişmediği için önceden yapılmalı. Opus bu ayarı ne açar ne kapatır, onay penceresine onun adına izin vermez. Auto modda bile kapsam sınırları yukarıdaki gibidir: canlıda hesap/gönderi yok, `main`e itme yok, veri dosyası yok, gizli anahtar girme yok.
