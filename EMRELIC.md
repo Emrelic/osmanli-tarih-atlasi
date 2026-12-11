@@ -17,6 +17,8 @@
   - Semerkant: s: zincirine Bâbür dönemi 1500-11-01 → 1501-07-17 (timurlu). Yeni madde m-033099; m-010362 olaylar_2s_0919'a taşındı. İki gün de TEMSİLÎ (kaynak: Bâbürnâme, tek tanık olayın faili; TDV okunmadı). Haritada koşudan sonra görünür.
   - İki olay metni 29 dile çevrildi (bu oturumun çevirisi, ikinci göz yok). ceviri denetim 0 · denetle: yalnız +2 kapalı kırılma.
   - paketle/damga/kronoloji_sira koşmadı (KASA).
+- Son görev: origin/emrelic-lublin-metin-1211 @a8db85af2: m-011508 metni daraltıldı + 29 dil. rusya-lublin-1209 ile birlikte ya da ondan sonra inmeli. ceviri denetim 0 · denetle yalnız-taraf +1 (Braslav; o dal inince taşınır, sonrası ölçülmedi). paketle/damga koşmadı.
+- EMRELIC 11 ARALIK oturumu EMEKLİ: açtığım worktree'ler kaldırıldı, süren ajan/süreç yok. İtilen dallar KASA'yı bekliyor: roma-gun-uygula-1210 · emrelic-semerkant-1211 · emrelic-lublin-metin-1211 · kaynak-denetim-emrelic-1211 (rapor) · safevi-b-yetim-1211 (yalnız koruma).
 
 ## Süren
 - Bu makinede süren atlas süreci 0; ListAgents'ta bu makineye ait başka oturum görünmedi (list_sessions aracı yok, kapalı oturumlar ölçülemedi).
@@ -30,7 +32,7 @@
 - Main'de olmayan eski EMRELIC dalları: rusya-lublin-1209 (1 commit; KASA kuru kapı sırasında) · ceviri-ekokuma-1125 (64 commit; İngilizce 1.094 kart).
 
 ## Yapılacak
-- GENEL'deki iki EMRELIC işi bitti: MACAIR'den yeni görev bekleniyor.
+- Bu oturuma verilen görevlerin hepsi bitti; yeni EMRELIC işi için yeni oturum açılır.
 - Roma gün araması: 16 madde denenmedi (verim düşük: ikinci partide 25'te 0 çift teyit). Öneri: sürdürmeyelim.
 - Post-it: 11 not sahipsiz (#214-#224). Dağıtıcı HAVVA'da; bu makinede almıyorum.
 
