@@ -38,4 +38,7 @@
 ## Ek (koordinatör): güncel durum
 - Süren iş yok. umit-1211-dort-madde @cdcc9b2c0 uzakta doğrulandı (main 29f2f72a6 üstünde, 4 dosya) ve KASA'ya bildirildi; okunduğu doğrulanmadı.
 - MACAIR'e 1228 düzeltmesi iletildi ve yeni görev istendi. Yukarıdaki "1228 kısmı kapanıyor" satırı geçersiz.
+- MACAIR görevi (Ç31/Ç32 kalanları) BİTTİ: umit-1211-hakem-kalan @27d2d44f0, KASA'ya bildirildi. m-009162, m-027669, aksum düzeltildi; m-008423 zaten main'de (874a28c8e). Yalnız node --check; kaynaklar yeniden açılmadı.
+- Açık kalan (bu görevde yok): m-020088 "c.330-356" künyedeki "ca. 330-360" ile tam örtüşmüyor, kaynağı Vikipedi ikincil · Özbek Han (aday 8) uygulaması yapılmadı · devlet/*.html ve tarih/*.html üretilmiş sayfalar eski metni taşıyor (üretim kapıda/koşuda).
+- Worktree C:\atlas\.claude\worktrees\umit-1211-hakem-kalan duruyor (dal main'e inmeden kaldırma aracı onay ister); iş uzakta, commit'siz dosya yok. Kilitler bırakıldı.
 - Sırada: MACAIR'den görev bekleniyor.
