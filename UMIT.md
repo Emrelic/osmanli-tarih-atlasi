@@ -34,3 +34,8 @@
 - Deftere yazılmayan bulgular (ajan bildirimi, ben doğrulamadım): Semerkant s: zinciri buhara f=1500-01-01 maddeyle uyuşmuyor · m-015898, kronoloji_habesistan_a.js'teki 13.04.1868 maddesiyle mükerrer görünüyor · Despina'yı esir alan TDV'de Tur Ali, Tahrânî'de (Yücel) Kutlu Bey · m-023128'deki "Gıyâseddin Keyhusrev" 1228 için şüpheli · CELISKI Ç29/Ç31 durumu güncellenmedi.
 - Yalnız node --check koşuldu; denetle/paketle/sürüm damgası kapıda (paket yenilenmeden sitede görünmez).
 - Bu oturum durdu.
+
+## Ek (koordinatör): güncel durum
+- Süren iş yok. umit-1211-dort-madde @cdcc9b2c0 uzakta doğrulandı (main 29f2f72a6 üstünde, 4 dosya) ve KASA'ya bildirildi; okunduğu doğrulanmadı.
+- MACAIR'e 1228 düzeltmesi iletildi ve yeni görev istendi. Yukarıdaki "1228 kısmı kapanıyor" satırı geçersiz.
+- Sırada: MACAIR'den görev bekleniyor.
