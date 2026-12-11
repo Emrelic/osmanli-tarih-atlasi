@@ -10,6 +10,7 @@
 
 ## Yarım
 - Genel koordinatör emriyle partiye 4 dal eklendi: worktree-koordinator-kurali-1211, worktree-devir-bildirim-kurali-1211 @c91aa7c6a, postit-215 @c80efadce, postit-denetim-mac @f51eb1d14 (parti HEAD bcce5e2a3). İKİNCİ kuru kapı GEÇTİ: statik 0 · denetle 0 (884 sn) · denetle_yayin 0 (645 sn). postit-187b zaten main'de; odak-dusur-1211 origin'de yok.
+- Parti 1211e = 1211d + postit-214 @b08a1950e (kasa-kapi-1211e HEAD 13398b5c3): kuru kapı GEÇTİ (statik 0 · denetle 0 · denetle_yayin 0). Borç: d_sinirlar_komsu.js d1923-bg-ro hattı null (koşu makinesi).
 - İlk kuru kapı GEÇTİ (çıkış 0): coz-c 0/0 · denetle 0 (922 sn) · denetle_yayin 0 (653 sn); tavan açılmadı. İtme Emre'nin KASA ekranındaki onayını bekliyor; main o an 0 geride.
 
 ## Yapılacak
