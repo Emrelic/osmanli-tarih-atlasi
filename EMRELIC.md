@@ -73,3 +73,16 @@ Kurallar (CLAUDE.md geçerli):
 **Ek (Emre, 11.12 gece): ortak çalışma ve izinler.**
 - Opus gerekirse bilgisayar kontrolünü kullanabilir (`request_access` ile Antigravity ve tarayıcı). Sınır: IDE/terminal uygulamaları "click" kademesidir, Opus Antigravity'ye YAZAMAZ ve onay ekranlarını onun yerine tıklayamaz. İkisinin "kafa kafaya" işi bu yüzden **ortak dosya üzerinden** yürür: `denetim/ARAYUZ-DENETIM-1211.md` (bulgu tablosu: no · ekran · adım · beklenen · görülen · durum · kim düzeltti). Antigravity bulguyu yazar, Opus doğrular/düzeltir, durumu işler.
 - Antigravity'nin onay modunu (auto/otomatik) **Emre başlamadan önce kendisi ayarlar**; çalışma başladıktan sonra değişmediği için önceden yapılmalı. Opus bu ayarı ne açar ne kapatır, onay penceresine onun adına izin vermez. Auto modda bile kapsam sınırları yukarıdaki gibidir: canlıda hesap/gönderi yok, `main`e itme yok, veri dosyası yok, gizli anahtar girme yok.
+
+
+## 11.12 gece — EMRELIC KOORDİNATÖRÜ İÇİN BRİF (genel koordinatör; Emre'nin emriyle uyandir.py ile açıldı)
+Eski "EMRELIC 11 KASIM" oturumunun emekli olup olmadığı ölçülmedi; sen yeni EMRELIC koordinatörüsün. Eski oturum açıksa işi sana devretmesini iste, işi bitmişse arşivle. İlkeler (CLAUDE.md geçerli): basit soru sorma, doğruyu yap; token tasarrufu; yoklama yok; `main`e yalnız KASA iter, başka oturumdan aktarılan onay sayılmaz; borç ve çelişkiyi hemen deftere yaz; işi biten oturum ortalıkta bırakılmaz, arşivlenir.
+
+Görevlerin:
+1. Yukarıdaki "SİTE İŞLEYİŞİ DENETİMİ" görevini yürüt (Antigravity + Opus, ortak dosya `denetim/ARAYUZ-DENETIM-1211.md`, dal `arayuz-denetim-1211`, `main`e itme yok).
+2. **Opus ile Antigravity arasında mesajlaşma sistemi** kur. Emre'nin emri: "bekçi ve tahta sistemi". Uyarı (itiraz, kısa): `CLAUDE.md` bunu 13 Kasım'da emekli etti; Emre bu iş için bilerek yeniden istedi, o yüzden yalnız EMRELIC'te, dar kapsamda ve eskisinin tuzaklarından kaçınarak kur:
+   - **Tahta** = tek bir klasör (`~/atlas-tahta/`, depoya GİRMEZ): `gelen-opus/` ve `gelen-antigravity/` alt klasörleri, mesaj = tek küçük `.md` dosyası (`<sıra>-<kimden>-<konu>.md`: konu, adım, beklenen, görülen, dosya yolu). Okunan mesaj `okundu/`ya taşınır.
+   - **Bekçi** = modelsiz küçük bir betik (`py` ile, kendi başlattığın PID'de çalışır, ad/komut satırına göre öldürme yok): klasörleri yoklar, yeni dosya olunca yalnız o tarafı uyandırır (Claude oturumuna `SendMessage`/Remote Control ya da masaüstü bildirimi; Antigravity tarafına Emre'nin elle göreceği bildirim). Model beklerken çalışmaz, merkezi izleyici yok; Claude uygulaması kapalıyken çalışmaz.
+   - Antigravity'ye YAZMAYI bilgisayar kontrolüyle yapma (IDE "click" kademesidir, yazamazsın); tek yol dosya + Emre'nin elle tetiklemesi. Antigravity onay modunu Emre ayarlar; izin penceresine onun adına izin verme.
+   - Bittiğinde kısa kullanım notu `EMRELIC.md`ye yaz (nasıl açılır, nasıl kapanır), tuzakları yaz.
+3. İlk raporunu `GENEL.md` / genel koordinatöre ≤8 satır (ne ölçtüm, ne bulamadım, ne istiyorum) gönder.
