@@ -1798,7 +1798,57 @@ function bVeriKapisi() {
   sec.addEventListener("focusin", yokla);    // radyo grubu: `focus` baloncuklanmaz
 }
 
-var dolguImza = null;
+// 🔴 POSTIT #207 — dolgu, çizili devlet gövdesinin ÜSTÜNE binmesin. Dolgu dosyası
+// gövdelerden ayrı (ve daha eski) bir koşudan gelebilir; o arada gövdesi çizilen toprak
+// iki renk birden alıyordu (0001-01-01: Part dolgusu Roma'nın Şam/Hama/Beyrut gövdesinde).
+// Kural, gövde esastır:
+//   ① dolgudan o günkü bütün gövdeler düşülür (aynı devletin kendi gövdesi de);
+//   ② bir dolgu parçasının ≥ %10'u BAŞKA devletin gövdesindeyse "komşusu bu devlettir"
+//      varsayımı çürümüştür ⇒ parçanın kalanı da boyanmaz.
+// Girdi nesnesine dokunulmaz; sonuç, kesişen gövdeler değişene dek önbellektedir.
+var DOLGU_YABANCI_ESIK = 0.10;
+var _dolguKirpik = {}, _gvdKutu = typeof WeakMap === "function" ? new WeakMap() : null;
+function _gvdKutuOku(g) {
+  var b = _gvdKutu && _gvdKutu.get(g.coordinates);
+  if (!b) { b = _gvdBbox(g); if (_gvdKutu) _gvdKutu.set(g.coordinates, b); }
+  return b;
+}
+function _kutuAyrik(a, b) { return a[2] < b[0] || b[2] < a[0] || a[3] < b[1] || b[3] < a[1]; }
+function dolguKirp(ft, no, govdeler) {
+  var pc = window.polygonClipping, g = ft.geometry;
+  if (!pc || g.type !== "MultiPolygon") return ft;
+  var kutu = _gvdKutuOku(g), kim = ft.properties && ft.properties.kim;
+  var yakin = govdeler.filter(function (f) {
+    return f.geometry && f.geometry.type === "MultiPolygon" && f.geometry.coordinates.length &&
+           !_kutuAyrik(kutu, _gvdKutuOku(f.geometry));
+  });
+  if (!yakin.length) return ft;
+  var eski = _dolguKirpik[no];
+  if (eski && eski.yakin.length === yakin.length &&
+      eski.yakin.every(function (c, i) { return c === yakin[i].geometry.coordinates; })) return eski.ft;
+  var kalan = [];
+  g.coordinates.forEach(function (p) {
+    var tek = { type: "MultiPolygon", coordinates: [p] }, pk = _gvdBbox(tek);
+    var alan = _gvdAlan(tek), yabanci = 0, sonuc = [p];
+    for (var i = 0; i < yakin.length && sonuc.length; i++) {
+      var f = yakin[i];
+      if (_kutuAyrik(pk, _gvdKutuOku(f.geometry))) continue;
+      try {
+        var once = _gvdAlan({ coordinates: sonuc });
+        sonuc = pc.difference(sonuc, f.geometry.coordinates);
+        if (f.properties.id !== kim) yabanci += once - _gvdAlan({ coordinates: sonuc });
+      } catch (e) { /* bu gövde düşülemedi; ötekiler sürer */ }
+    }
+    if (alan > 0 && yabanci / alan >= DOLGU_YABANCI_ESIK) return;
+    kalan = kalan.concat(sonuc);
+  });
+  var yeni = { type: "Feature", properties: ft.properties,
+               geometry: { type: "MultiPolygon", coordinates: kalan } };
+  _dolguKirpik[no] = { yakin: yakin.map(function (f) { return f.geometry.coordinates; }), ft: yeni };
+  return yeni;
+}
+
+var dolguImza = null, dolguTaban = null;   // dolguTaban: kırpmada kullanılan devletSonVeri
 function dolguGuncelle(t) {
   if (!dolgular.length) return;
   var acik = true;
@@ -1827,10 +1877,14 @@ function dolguGuncelle(t) {
     if (!aktifAralik(r.fi, r.ti, t)) continue;
     if (!r.ft.geometry || !r.ft.geometry.coordinates.length) continue;
     imza += i + ";";
-    fs.push(r.ft);
+    fs.push([r.ft, i]);
   }
-  if (imza === dolguImza) return;
+  if (imza === dolguImza && dolguTaban === devletSonVeri) return;
   dolguImza = imza;
+  dolguTaban = devletSonVeri;
+  var govdeler = (devletSonVeri && devletSonVeri.features) || [];
+  fs = fs.map(function (x) { return dolguKirp(x[0], x[1], govdeler); })
+         .filter(function (f) { return f.geometry.coordinates.length; });
   try {
     harita.getSource("dolgu").setData({ type: "FeatureCollection", features: fs });
   } catch (e) { /* kaynak henüz kurulmadı — stil geç yüklenebilir */ }
