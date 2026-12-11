@@ -107,6 +107,21 @@ window.OLAYLAR_2S_0919 = [
   d:"Muhammed Şeybânî Han, Timurlular arasındaki kargaşadan yararlanarak Buhara ve Semerkant'ı aldı ve Şeybânîler (Özbekler) hânedanını kurdu. 1500-1507 arasında Mâverâünnehir, Hârizm ve Horasan'ın hemen bütün şehirlerini ele geçirdi.",
   kaynak:"TDV `seybani-han` — AYNEN: \"Şeybânî Han, Timurlular arasındaki kargaşadan istifade ederek 905 (1500) yılında Buhara ve Semerkant'ı aldı\" · TDV `seybaniler`: \"905-913 (1500-1507) yılları arasında Mâverâünnehir, Hârizm ve Horasan'ın hemen hemen bütün şehirlerini ele geçirdi\" · hassasiyet: YIL · NOT: kümenin güney ucu (Termez, Hisar, Külâb) için 1500'ü kaynak söylemez" },
 
+{ kimlik:"m-033099", bolge:3, t:"1500-11-01", b:"Bâbür Semerkant'ı baskınla geri aldı", tur:"fetih", onem:3, dunya:2, kapsam:"dis", yer_id:"Semerkant",
+  taraflar:["timurlu","buhara"], etiket:["askeri","toprak-kazanc","konu-askeri"],
+  d:"Timurlu şehzadesi Bâbür, Şeybânî Han'ın kısa süre önce aldığı Semerkant'a az sayıda adamıyla bir gece baskını düzenleyip şehri geri aldı. Şeybânî Han 1501'de uzun bir kuşatmayla şehri yeniden ele geçirdi.",
+  kaynak:"Bâbürnâme (Beveridge çevirisi, c. I, archive.org baburnamainengli01babuuoft), 906 H. bölümü s.131-134: «Babur takes Samarkand by surprise» · «It was then late in autumn» · «we did take it in exactly 14 days»",
+  ic_not:"Gün olay günü DEĞİL, temsilîdir: kaynak yalnız sonbaharın sonunu verir (906 H. = 28 Temmuz 1500 - 17 Temmuz 1501), 1 Kasım 1500 yazıldı. Tek tanık olayın faili Bâbür'ün kendisidir; ikinci bağımsız kaynak okunmadı. TDV bu makinede 403 verdiği için okunmadı." },
+
+{ kimlik:"m-010362", bolge:3, taraflar:["buhara"], t:"1501-07-17",
+  b:"Semerkant'ın fethi — Bâbür Mirza'nın kovulması",
+  tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis",
+  etiket:["askeri","toprak-kazanc","buhara","konu-askeri"],
+  yer_id:"Semerkant",
+  d:"Şeybânî Han, Timurlu hânedanının son direnişçilerinden Bâbür Mirza'yı (sonraki Babür İmparatorluğu'nun kurucusu) Semerkant'tan çıkardı; şehrin bu ikinci kaybı Bâbür'ü Kâbil ve ardından Hindistan'a yönelmeye itecek zincirin ilk halkasıydı.",
+  kaynak:"TDV, madde: seybaniler · Bâbürnâme (Beveridge çevirisi), 907 H. bölümü (hakem ajanı okudu, celiski-hakem2-1210): «Surrender of Samarkand to Shaibānī.»",
+  ic_not:"Gün olay günü DEĞİL, takvim kuralıdır: Bâbürnâme şehrin bırakılışını 907 H. bölümünde anlatır; hicrî 907 ∩ 1501'in ilk günü 17 Temmuz 1501. 1500 (Şeybânî'nin ilk alışı ve Bâbür'ün geri alışı) ayrı olaydır, çelişki değil (Ç29, aday 16). Lane-Poole anlatısını Bâbür'den kurar, bağımsız ikinci tanık sayılmaz. 11 Aralık 2026 (EMRELIC): Semerkant'ın s: zincirine Bâbür dönemi (1500-11-01 → 1501-07-17) yazıldı; madde bu dosyaya taşındı." },
+
 // ── 1510 ─────────────────────────────────────────────────────────────
 { kimlik:"m-010495", bolge:3, t:"1510-01-01", b:"İspanyollar Bicâye'yi işgal etti", tur:"toprak-kayip", onem:3, dunya:3, kapsam:"dis", yer_id:"Bicâye",
   etiket:["askeri","toprak-kayip","konu-askeri"],
