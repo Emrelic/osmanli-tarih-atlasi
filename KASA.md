@@ -1,31 +1,35 @@
-# KASA raporu — 11.12.2026 15:45 — KASA 11 ARALIK (C:\eczane-rc oturumu) — DEVİR NOTU
+# KASA raporu — 11.12.2026 16:25 — KASA 11 ARALIK (D:\atlas, GEÇERLİ koordinatör)
 
-MACAIR istedi: bu oturum duruyor, D:\atlas'ta açılan yeni KASA koordinatörü devralıyor. Bu oturum main'e HİÇBİR ŞEY itmedi; origin/main = 29f2f72a6 (15:44 ls-remote).
+Eski C:\eczane-rc oturumu durdu; bu dosyaya artık yalnız bu oturum yazar. origin/main = 29f2f72a6. Henüz itme yok.
 
-## Kuru kapı sonucu (postit-187b) — BİTTİ, çıkış 0, itilmedi
-- denetle 0 (893 sn) · denetle_yayin 0 (655 sn) · statik_sayfa --kati 0 · coz-c iki dosya 0. Taban origin/main 29f2f72a6.
-- Kapının itecekleri: 2 commit, 8 dosya (kronoloji_sinir_postit187, paket_24, paket_kunye, yerlesimler_once1281_yt_avrupa, index.html, tarih/14, tarih/15, tarih/index).
-- Worktree eski hâline döndü: HEAD a6cc97cb3, temiz. Kuru koşu bitti, kasa-kapi-1211 devralınabilir.
-- Gerçek itme: o worktree'den `py arac/push_kapisi.py --kim "KASA"`. Temiz denetim önbelleği aynı ağaçta 6 saat geçerli; gerçek turda ağacın aynı çıkıp çıkmayacağı sınanmadı.
-- Bu oturumun süren işi kalmadı, DURDU.
-## Commit'li, itilmemiş
-- Dal kasa-kapi-1211 @a6cc97cb3 · yol D:/atlas/.claude/worktrees/kasa-kapi-1211
-  = origin/postit-187b @0a901d9e9 + tek commit (paketle yenile + surum_damgala: paket_24, paket_kunye, index damgaları).
+## Biten
+- postit-187b kuru kapısı (eski oturum): denetle 0, denetle_yayin 0.
+- Parti 1211b, 1. kapı: denetle 0, denetle_yayin 1 → REDDEDİLDİ. Tek neden: umit-1211-hakem-kalan m-009162 metnini değiştirdi, 29 dilde çevirisi eskidi. Çeviriler düzeltildi (d814c5ad3), tavan açılmadı, ceviri.py denetim 0.
+- Lublin 1569 dosyası siteye bağlandı (kronoloji_sinir_lublin_1569.js, m-033179 / 033180 / 033182).
+- İngiltere İmparatorluk kartları (14) js/app.js listesine bağlandı.
+- roma-R3R4-teyit-1209: narses ve ioannes6-kantakuzenos notlarındaki bozuk yapıştırma onarıldı.
 
-## Yarım / sıradaki
-1. postit-187b gerçek itme: kuru kapı 0 verdi, yalnız onay eksik. Emre'ye bu ekranda soruldu, CEVAP GELMEDİ; yeni oturum kendi ekranında sorar.
-2. rusya-lublin-1209 @85f1a9480: kuru kapı BAŞLAMADI (385 commit geride; merge-tree'de çatışan dosya görünmedi).
-3. D-KASA-1211-1, 8a birim listesi: BAŞLAMADI.
-4. ingiltere-ek-b2-1209 @84bf53927 (HAVVA): dosya main'de index.html ya da paketle.py'ye bağlı değil, Boer kartı "BAĞLAMADAN ÖNCE TEYİT" işaretli. HAVVA'ya bildirildi.
-5. roma-R3R4-teyit-1209 @013f5647d (HAVVA): EMRELIC'in roma-gun-uygula-1210 dalı origin'de yoktu, örtüşme ölçülmedi. Dokunduğu kayıtlar: narses, ioannes6-kantakuzenos, m-032389, m-032403, m-032421.
+## Süren
+- Parti 1211b, 2. kapı @585bd6053 (16:25 dolayında başladı). Geçerse main'e iter = yayın. İçinde:
+  postit-187b · celiski-hakem4-1210 · rusya-lublin-1209 · umit-1211-dort-madde · umit-1211-hakem-kalan · umit-1211-roma-teyit @e05d977fd · roma-gun-uygula-1210 @519555f1d · roma-R3R4-teyit-1209 @013f5647d · ingiltere-ek-b3-1211 @f7f562ac3 · kaynak-denetim-emrelic-1211 @66f9388ca
 
-## Önceki oturumlardan kalan (ölçüldü, dokunulmadı)
-- kasa-birlesim-1208 ve 2 ölçüm klasöründe 3 itilmemiş commit (umit-dil-ac-1208 birleşimi): aynı birleşim main'de c2ae6ff17 olarak var.
-- agent-a8ed, agent-aa3b, agent-ae02'de 6-7 çeviri dosyasında, kasa-17-kasim'de LISTE.tsv'de birer satırlık commit'siz fark: içeriği incelenmedi.
-- 3 stash ve ana checkout'taki defter.json farkı: yalnız oturumlar/defter.json. Ana checkout origin/main'den 4588 geride.
+## Yapılacak
+1. kosova-1389-1211 @3e545df53: m-008898'in yeni metni 29 dile çevrilince (HAVVA makine devri).
+2. worktree-koordinator-kurali-1211 @cfd5bf6c3: CLAUDE.md değiştiriyor, EMRE'NİN ONAYI bekleniyor.
+3. D-KASA-1211-1: KASA'nın 8a birim listesi (kapıdan sonra).
+
+## Bütün makinelere
+- olaylar*.js maddesinin başlığını (b:) ya da metnini (d:) değiştiren dal 29 dilin çevirisini de taşımalı; yoksa denetle_yayin düşer. İtmeden önce `py arac/ceviri.py denetim` çıkış 0 olsun.
 
 ## Emre'den beklenen
-- postit-187b'nin main'e itilmesi (yayın) onayı. Önceki rapordan: Pages kipi, KOSU-ANAYASASI onayı.
+- Kural dalının main'e alınması · Pages kaynağı (A-KASA-1204-1) · KOSU-ANAYASASI.md · Hanse m-025820, Venedik m-010318, Hürmüz m-010576.
+- KASA'daki post-it anahtarı geçersiz (GitHub 401). Eski worktree/ölçüm klasörü/stash silme kararı (C: 9 GB boş).
+
+## Çelişki / borç (MAC deftere)
+- m-011508 (1 Temmuz 1569) Ukrayna'nın geçişini tek güne bağlıyor; yeni maddeler 26 Mayıs ve 6 Haziran diyor (EMRELIC).
+- D-UMIT-1211-1: Tewodros'un ölümü iki maddede. m-023132: Brienne naipliği 1228 mi, 1230 sonrası mı.
+- 1267 kronoloji maddesinin kimliği yok.
+- TDV alıntısı ikinci gözle okunamayan: aksum, m-009162 (EMRELIC'te 403).
 
 ## Ölçülemeyen
-- Haftalık token yüzdesi (araç yok). Eski origin/claude/* dallarının hangilerinin main'de olduğu tek tek ölçülmedi.
+- Haftalık token yüzdesi (araç yok). 149 uzak dalın tek tek durumu.
