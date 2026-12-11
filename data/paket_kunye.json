@@ -1389,8 +1389,8 @@
     },
     {
      "yol": "data/yerlesimler_once1281_yt_avrupa.js",
-     "sha": "1d53f895695ab8b9",
-     "bayt": 376512
+     "sha": "dd671d4faeb3d61e",
+     "bayt": 376738
     },
     {
      "yol": "data/yerlesimler_once1281_yt_anadolu_kafkas.js",
@@ -1483,7 +1483,7 @@
      "bayt": 10147
     }
    ],
-   "bayt": 755274
+   "bayt": 755504
   },
   {
    "paket": "data/paket_25.js",
