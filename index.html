@@ -583,6 +583,26 @@
           <div class="dsp-govde">
             <!-- 26 Kasım 2026 (Emre) — iki AYRI bölge: üstte SABİT "Seçilenler" (liste kaydırılınca
                  yerinde kalır), kalın ayırıcı, altta hareketli "Devlet ekle" alanı. -->
+            <!-- 🌐 BÖLGE KRONOLOJİSİ (BOLGE-ETIKET-1211): seçenekler data/bolge_etiket_tanim.js'ten dolar. -->
+            <section id="dsp-bolge" aria-labelledby="dsp-bolge-baslik">
+              <div class="dsp-bolge-bas">
+                <h4 id="dsp-bolge-baslik">🌐 Bölge kronolojisi</h4>
+              </div>
+              <div class="dsp-bolge-satir">
+                <select id="bolge-kr-sec" aria-labelledby="dsp-bolge-baslik">
+                  <option value="">Bölge seçilmedi</option>
+                </select>
+                <select id="bolge-kr-esik" title="Bölge havuzunda hangi önemdeki maddeler görünsün (5 en önemli)">
+                  <option value="oto">Önem: otomatik</option>
+                  <option value="1">Hepsi</option>
+                  <option value="2">2 ve üstü</option>
+                  <option value="3">3 ve üstü</option>
+                  <option value="4">4 ve üstü</option>
+                  <option value="5">Yalnız 5</option>
+                </select>
+              </div>
+              <div id="bolge-kr-bilgi" class="dsp-bolum-not"></div>
+            </section>
             <section id="dsp-secilenler" aria-labelledby="dsp-secilenler-baslik">
               <div class="dsp-bolge-bas">
                 <h4 id="dsp-secilenler-baslik">① Seçilenler</h4>
@@ -2515,7 +2535,7 @@
      app.js'ten HEMEN ÖNCE ve bütün data/*.js'ten SONRA: seçili dil Türkçe değilse
      data/ceviri_<dil>_*.js'i document.write ile araya ekler ve OLAYLAR*/DEVLETLER
      metnini app.js `olaylar`ı kurmadan çevirir. Türkçede hiçbir çeviri dosyası inmez. -->
-<script src="data/ceviri_dizin.js?v=r44170210"></script>
+<script src="data/ceviri_dizin.js?v=r205194015"></script>
 <!-- ROMA/BIZANS PROGRAMI (ROMA-BAGLA-1208, EMRELIC): kisiler -> data/roma_birlestir.js window.KISILER'e katar;
      savaslar SAVASLAR_* ve kronoloji KRONOLOJI_COK_* desenleriyle app.js'te kendiliginden okunur;
      ek okuma + gorsel dosyalari js/app.js _EKOKUMA_DOSYA_ADLARI listesinden yuklenir -->
@@ -2638,8 +2658,10 @@
 <script src="data/kronoloji_rusya_kiev.js?v=r115287359"></script>
 <script src="data/kronoloji_rusya_knez.js?v=r154284664"></script>
 <script src="data/kronoloji_rusya_sscb.js?v=r16720788"></script>
-<script src="js/ceviri.js?v=r101002423"></script>
-<script src="js/app.js?v=r122381103"></script>
+<script src="js/ceviri.js?v=r90432557"></script>
+<script src="data/bolge_etiket_tanim.js?v=r214542328"></script>
+<script src="js/bolge_kronoloji.js?v=r226340679"></script>
+<script src="js/app.js?v=r216216353"></script>
 <!-- A-F ALTI KADEME · D/E/F KATMANI + ANTLAŞMA HARİTASI (GORUNUM-ABCD-0916, D-KATMAN).
      Kosu 12 bitince baglandi (17 Eylul). d_katman.js app.js'ten SONRA — guncelle()'yi sarar. -->
 <!-- ▼ data/paket_28.js — aşağıdaki 10 dosya buraya PAKETLENDİ (arac/paketle.py).
