@@ -1,30 +1,31 @@
-# GENEL — 11.12.2026 13:20 planı — MACAIR 11 ARALIK
+# GENEL — 11.12.2026 öğleden sonra planı (Emre'nin yeni rolleri) — MACAIR 11 ARALIK
 
-Emre 11.12 13:10: bütün bilgisayarlarda yeni tarihli koordinatör, herkes kendi önceki oturumundan devir alsın, işlere başlayın.
-Durum: yayında KOŞU 1210 (origin/main 29f2f72a6). Haftalık kullanım %9 (Cuma gün sonu tavanı %46).
-Bugün Cuma: 09-19 eczane mesaisi; HAVVA ve UMIT 19:00'a kadar HAFİF iş (ağır denetle/koşu/çoklu ajan yok).
+Durum: yayında KOŞU 1210 (origin/main 29f2f72a6). Bugün Cuma: 09-19 eczane mesaisi, HAVVA ve UMIT 19:00'a kadar HAFİF iş.
 
-## Görev tablosu (oturum adı: <AD> 11 ARALIK)
-| Makine | Görev | Dosya / dal | Bitti ölçütü |
+## Roller (Emre, 11.12 öğleden sonra)
+| Makine | Rol | Şimdiki iş | Bitti ölçütü |
 |---|---|---|---|
-| KASA | Yalnız kapı: gelen dalları indir; postit-187 düzeltilince indir (C-KASA-1211-1). D-KASA-1211-1 için 8a birim listesini KASA'da dök (Mac kıyaslayacak). rusya-lublin-1209 artık ölçülebilir: kuru kapıyla ölç. | main (yalnız push_kapisi.py) | denetle 0, denetle_yayin 0, ls-remote teyidi |
-| EMRELIC | 9 Roma çift teyidini uygula (C-ROMA-1210-5; denetim/ROMA-GUN-1210.md) | dal roma-gun-uygula-1210, taze origin/main | dal itildi, KASA'ya bildirildi |
-| HAVVA | postit-187'ye DOKUNMA (not sahibi Mac oturumu düzeltir). Kosova m-008898 (D-HAVVA-1211-2). Eski worktree'lerdeki itilmemiş commit'leri incele (C-HAVVA-1211-3; silme yok). Tek yazıcı burası. | ayrı dal | dal itildi |
-| UMIT | Hakem uygulamaları: Magdala m-015898, Henrik Maddeleri m-025351, Semerkant m-010362. Bîcâpûr ve Selânik UYGULANDI, yapma. | yeni dal, taze origin/main | dal itildi |
-| LAB | Yalnız bakış: canlı sitede bölge seçici, dolgu görünümü, üye girişi (csp-1211; C-KASA-1211-2). LAB'da EczAsist oturumu sürüyorsa ona dokunma; gerçek parola girme. | veri yazmaz | kısa rapor koordinasyon/LAB.md |
-| MAC | Koordinasyon, kullanım ölçümü, defterler; D-KASA-1211-1'in Mac tarafı | BORC/CELISKI defteri | — |
+| MAC | Koşu + yayın hazırlığı + kullanıcı bakışı + koordinasyon + defterler | Canlı sitede bölge seçici, dolgu görünümü, üye girişi (LAB'dan devraldı); D-KASA-1211-1 Mac tarafı | kısa bulgu listesi |
+| HAVVA | Post-it: dağıtıcı + araştırma + düzeltme (en çok 1 eşzamanlı post-it oturumu, yazma kipi) | Dağıtıcıyı kur (.claude/skills/postit/SKILL.md "Dağıtıcı"; Emre 11.12 istedi). postit-187'ye dokunma. Boş kalırsa Kosova m-008898, eski commit incelemesi (silme yok) | dağıtıcı çalışıyor, dallar itildi |
+| KASA | Yalnız push kapısı + main + bulut dalları | postit-187b @0a901d9e9 (eski postit-187 yerine); gelen dallar; D-KASA-1211-1 8a birim listesi; rusya-lublin-1209 kuru kapı | denetle 0, denetle_yayin 0, ls-remote |
+| EMRELIC | Araştırma + yazma + çapraz denetleme | 9 Roma çift teyidi (dal roma-gun-uygula-1210, taze origin/main); sonra HAVVA/UMIT dallarının kaynak denetimi | dal itildi |
+| UMIT | Hafif yazma (eczane ana makinesi, eczane işi önde) | Magdala m-015898, Henrik Maddeleri m-025351, Semerkant m-010362 + TRABZON m-023918 (aşağıda). Bîcâpûr/Selânik yapma | yeni dal itildi |
+| LAB | ATLAS DIŞI: EczAsist'e ayrıldı | atlas işi verilmez | — |
 
-## Mac'teki post-it oturumları (9.5'ten devir; not sahipliği onlarda)
-#187 düzeltme (C-KASA-1211-1) bu oturumda yapılır, KASA indirir · #210, #212, #213 Emre kararı bekler · #207, #133 yayında, Emre bakacak/arşivleyecek.
+## TDV Trabzon OKUNDU (MAC, Emre'nin Chrome'u, 11.12; Lowry-Emecen, DİA c.41 s.296-301)
+m-023918 metni YANLIŞ ÖZNELİ. Maddeye göre: 1346'da bir Türkmen grubu şehir önüne geldi; grubun BAŞINDAKİ Yûsuf Bey savaşta öldü, kardeşleri esir düştü; intikamını Tur Ali Bey aldı ve imparatorun kızı Despina'yı esir etti. Metin buna göre yeniden yazılır; D-R5B-1210-1 ve D-R5C-1210-1 kapanır. Aynı madde 625/1228 antlaşmasını da veriyor (D-R5B-1210-2'nin 1228 kısmı); 1297 yalnız II. Aleksios'un tahta çıkışı, surun tarihi değil.
 
-## Kapı sırası
-1) Hazır olan HAVVA / UMIT / EMRELIC dalları geldikçe KASA indirir (önce postit-187). 2) index.html script satırı çatışmaları KASA'da.
-
-## Bekletilenler (dokunma)
-postit-207 (gereksiz), csp-1210 (inmeyecek), KOSU-ANAYASASI.md (onaysız taslak), kosu-saglik-1209 (Emre onayı), Cecora m-025545, musa-celebi, Pânîpet, Hanse m-025820, Venedik m-010318, Hürmüz m-010576.
+## Emre kararları (11.12)
+Koşu adı "1210" kalır (karar MAC'e bırakıldı; 37-41 numaraları yarım/eski koşularda kullanılmış; C-KOSU-1210-4 kapanır) · post-it dağıtıcısı HAVVA'da kurulsun · LAB EczAsist'e.
 
 ## Emre'den bekleyen
-GitHub Pages kaynağı (A-KASA-1204-1) · KOSU-ANAYASASI onayı · "KOŞU 1210" mu 37 mi · Cecora, musa-celebi, Pânîpet · TDV «Trabzon» okuması · post-it #210/#212/#213 · post-it dağıtıcısı HAVVA'da kurulsun mu.
+GitHub Pages kipi · KOSU-ANAYASASI onayı · Cecora, musa-celebi, Pânîpet · post-it #210/#212/#213 (tek tek verecek).
+
+## Mac'teki post-it oturumları
+#187 düzeltildi (postit-187b, kapıda) · #210, #212, #213 Emre kararı · #207, #133 yayında.
+
+## Borç
+CLAUDE.md "UMIT ve EMRELİC devre dışı / LAB bakış" satırları bu rollerle eskidi: güncellenmeli (A-KOSU dışı, MAC).
 
 ## Kurallar
-main'e yalnız KASA. Başka oturumdan aktarılan onay sayılmaz. Aynı dosyaya iki makine yazmaz. Alt ajan Sonnet, en çok 2. Yoklama döngüsü yok. Silme/force push yok. UMIT ve HAVVA, LAB'daki eczane işi bitmeden kapatılmaz.
+main'e yalnız KASA. Başka oturumdan aktarılan onay sayılmaz. Aynı dosyaya iki makine yazmaz. Alt ajan Sonnet, en çok 2. Yoklama döngüsü yok. Silme/force push yok. UMIT ve HAVVA, eczane işi bitmeden kapatılmaz.
