@@ -49,6 +49,8 @@ Kaynak: Emre ile bu oturumdaki konuşma. Konu: BORC-DEFTERI A21.
 - 1. aşama (bu commit): ziyaret = 30 dk arayla bölünen olay dizisi; süre parçaların toplamı (eski "ortalama kalma"
   60 sn'yi geçemiyordu); dönen kişi, sıklık, `ziyaret_kisiler()`, `ziyaret_kisi()`.
   Emre `supabase/gunluk_g1.sql`i 11 Aralık 2026'da Supabase'te yeniden koşturdu ("Success").
-- 2. aşama (başlamadı): önce izin bildirimi ve gizlilik metni, `ka_cerez` onayına sürüm (eski "evet" yeniden sorulur),
-  sonra tarayıcı, işletim sistemi, tıklama olayları.
+- 2. aşama (yazıldı 11 Aralık 2026, dal `ziyaretci-tiklama-1211`; Emre: "2. aşamaya başla"): izin bildirimi ve gizlilik §8 genişledi,
+  29 dile çevrildi; onay sürümlü (`ka_cerez_surum` = 2, eski "Kabul" yeniden sorulur, cevap gelene kadar kayıt yok); tarayıcı ve
+  işletim sistemi adı (sürümsüz); `tik` olayı: `harita|<devlet>|<şehir>` ya da `dugme|<kimlik>` (koordinat ve düğme yazısı yok).
+  **`supabase/gunluk_g1.sql` bir kez daha koşturulmalı;** koşturulmadan yayınlanırsa tıklama ve tarayıcı yazılmaz, eski kayıt sürer.
 - 3. aşama (başlamadı): geliş kaynağı, bulunamayan aramalar, üye olma oranı, hata kaydı.

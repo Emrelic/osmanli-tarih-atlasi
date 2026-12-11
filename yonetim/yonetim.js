@@ -54,6 +54,21 @@
   }
   var CIHAZ_AD = { masaustu: "Bilgisayar", telefon: "Telefon", tablet: "Tablet", "??": "bilinmiyor" };
 
+  var TARAYICI_AD = { chrome: "Chrome", safari: "Safari", firefox: "Firefox", edge: "Edge", opera: "Opera", samsung: "Samsung Internet", diger: "öteki" };
+  var ISLETIM_AD = { windows: "Windows", macos: "macOS", ios: "iPhone / iPad", android: "Android", linux: "Linux", chromeos: "ChromeOS", diger: "öteki" };
+  // Düğme kimliği → okunur ad; listede olmayan kimliğiyle görünür.
+  var DUGME_AD = { "btn-geri": "Önceki olay", "btn-ileri": "Sonraki olay", "btn-menu": "Menü", "btn-tanitim": "Tanıtım turu",
+    "btn-dizin": "Dizinler", "btn-kaynakca": "Kaynakça", "btn-yuzyillar": "Yüzyıllar", "btn-lejant": "Lejant", "btn-forum": "Kahvehane",
+    "btn-tamekran": "Tam ekran", "btn-panel": "Yan panel", "btn-ucus-ayar": "Uçuş ayarları", "btn-genel-ayar": "Genel ayarlar",
+    "btn-yakin-arti": "Yakınlaş", "btn-yakin-eksi": "Uzaklaş", "btn-zoom": "Otomatik yakınlaştırma", "btn-atif": "Atıf",
+    "altlik-sec": "Altlık seçimi", "devlet-secici-buton": "Devlet seçici", "akis-modu": "Akış tipi", "hiz": "Oynatma hızı", "bolge": "Bölge seçimi" };
+  function devletYaz(ad) { return ad === "OSM-TABI" ? "Osmanlı'ya bağlı" : ad === "OSMANLI" ? "Osmanlı Devleti" : ad; }
+  function tikYaz(a) {
+    var p = String(a || "").split("|");
+    if (p[0] === "dugme") return "Düğme: " + (DUGME_AD[p[1]] || p[1]);
+    return "Haritaya tıkladı: " + ([p[2], devletYaz(p[1])].filter(Boolean).join(", ") || "boş alan");
+  }
+
   function giris(mesaj) {
     temizle(govde);
     var f = el("form", "giris");
@@ -94,7 +109,8 @@
   // ─── Kişi listesi ve kişi kartı (11 Aralık 2026) ─────────────────────────────
   var suzgec = "hepsi";
   function ozetBilgi(x) {
-    return [x.ulke ? ulkeAdi(x.ulke) : null, x.cihaz ? CIHAZ_AD[x.cihaz] || x.cihaz : null, x.dil].filter(Boolean).join(" · ");
+    return [x.ulke ? ulkeAdi(x.ulke) : null, x.cihaz ? CIHAZ_AD[x.cihaz] || x.cihaz : null,
+      x.isletim ? ISLETIM_AD[x.isletim] || x.isletim : null, x.tarayici ? TARAYICI_AD[x.tarayici] || x.tarayici : null, x.dil].filter(Boolean).join(" · ");
   }
   function kisiListesi(k) {
     var kutu = el("section", "kutu kisiler");
@@ -122,7 +138,7 @@
       });
       if (!s.length) { yer.appendChild(el("div", "bos", "Bu süzgeçte kimse yok.")); return; }
       var t = el("table", "tablo"), h = el("tr");
-      ["Kişi", "Son geliş", "Ziyaret", "Toplam süre", "Olay", "İlk geliş", "Bilgi"].forEach(function (b) { h.appendChild(el("th", null, b)); });
+      ["Kişi", "Son geliş", "Ziyaret", "Toplam süre", "Tıklama", "İlk geliş", "Bilgi"].forEach(function (b) { h.appendChild(el("th", null, b)); });
       var th = el("thead"), tb = el("tbody"); th.appendChild(h); t.appendChild(th); t.appendChild(tb);
       s.forEach(function (x) {
         var r = el("tr"), ad = el("td"), b = el("button", "baglanti", kisiAdi(x));
@@ -130,7 +146,7 @@
         b.addEventListener("click", function () { location.hash = "kisi=" + x.kisi; });
         ad.appendChild(b); ad.appendChild(el("small", null, " " + String(x.kisi).slice(0, 4)));
         r.appendChild(ad);
-        [tarihYaz(x.son), sayi(x.ziyaret), sureYaz(x.kalma_sn), sayi(x.olay), tarihYaz(x.ilk), ozetBilgi(x)]
+        [tarihYaz(x.son), sayi(x.ziyaret), sureYaz(x.kalma_sn), sayi(x.tik), tarihYaz(x.ilk), ozetBilgi(x)]
           .forEach(function (d) { r.appendChild(el("td", null, d)); });
         tb.appendChild(r);
       });
@@ -155,7 +171,7 @@
     kart(kk, sayi(k.ziyaret), "ziyaret"); kart(kk, sayi(k.gun), "ayrı gün");
     kart(kk, sureYaz(k.kalma_sn), "toplam süre");
     kart(kk, sureYaz(Math.round(k.kalma_sn / k.ziyaret)), "ziyaret başına süre");
-    kart(kk, sayi(k.olay), "olay");
+    kart(kk, sayi(k.tik), "tıklama (madde, harita, düğme)");
     govde.appendChild(kk);
     govde.appendChild(el("p", "bilgi", "İlk geliş: " + tarihYaz(k.ilk) + " · son geliş: " + tarihYaz(k.son)));
     if (k.diger && k.diger.length) {
@@ -174,10 +190,10 @@
     kutu.appendChild(el("h2", null, "Ziyaretleri (yeniden eskiye)"));
     k.ziyaretler.forEach(function (z, i) {
       var d = el("details"); d.open = i === 0;
-      d.appendChild(el("summary", null, tarihYaz(z.bas) + " · " + sureYaz(z.kalma_sn) + " · " + sayi(z.olay) + " olay" + (ozetBilgi(z) ? " · " + ozetBilgi(z) : "")));
+      d.appendChild(el("summary", null, tarihYaz(z.bas) + " · " + sureYaz(z.kalma_sn) + " · " + sayi(z.tik) + " tıklama" + (ozetBilgi(z) ? " · " + ozetBilgi(z) : "")));
       var ul = el("ul");
       z.olaylar.forEach(function (e) {
-        ul.appendChild(el("li", null, tarihYaz(e.z, true) + "  " + (OLAY_AD[e.o] || e.o) + (e.a ? ": " + e.a : "")));
+        ul.appendChild(el("li", null, tarihYaz(e.z, true) + "  " + (e.o === "tik" ? tikYaz(e.a) : (OLAY_AD[e.o] || e.o) + (e.a ? ": " + e.a : ""))));
       });
       d.appendChild(ul); kutu.appendChild(d);
     });
@@ -210,6 +226,7 @@
     kart(kk, sureYaz(o.ziyaret_kalma_sn), "ziyaret başına ortalama süre");
     kart(kk, sayi(o.toplam_olay), "kayıtlı olay");
     kart(kk, sayi(o.oynat), "oynat tıklaması");
+    kart(kk, sayi(o.tik), "harita ve düğme tıklaması");
     govde.appendChild(kk);
     govde.appendChild(kisiListesi(kisiler));
 
@@ -218,6 +235,11 @@
     iz.appendChild(liste("Günlük tekil ziyaretçi", o.gunluk, function (x) { return x.gun; }, function (x) { return x.ziyaretci; }, null, true));
     iz.appendChild(liste("Ülke (kaba)", o.ulke, function (x) { return ulkeAdi(x.ad); }, function (x) { return x.kisi; }));
     iz.appendChild(liste("Cihaz", o.cihaz, function (x) { return CIHAZ_AD[x.ad] || x.ad; }, function (x) { return x.kisi; }));
+    iz.appendChild(liste("Tarayıcı", o.tarayici, function (x) { return TARAYICI_AD[x.ad] || x.ad; }, function (x) { return x.kisi; }));
+    iz.appendChild(liste("İşletim sistemi", o.isletim, function (x) { return ISLETIM_AD[x.ad] || x.ad; }, function (x) { return x.kisi; }));
+    iz.appendChild(liste("En çok tıklanan devletler", o.tik_devlet, function (x) { return devletYaz(x.ad); }, function (x) { return x.adet; }));
+    iz.appendChild(liste("En çok tıklanan şehirler", o.tik_yer, function (x) { return x.ad; }, function (x) { return x.adet; }));
+    iz.appendChild(liste("En çok basılan düğmeler", o.tik_dugme, function (x) { return DUGME_AD[x.ad] || x.ad; }, function (x) { return x.adet; }));
     iz.appendChild(liste("Dil", o.dil, function (x) { return x.ad; }, function (x) { return x.kisi; }));
     iz.appendChild(liste("Uçuş kipi", o.ucus, function (x) { return x.ad; }, function (x) { return x.adet; }));
     iz.appendChild(liste("En çok bakılan maddeler", o.madde, function (x) { return x.ad; }, function (x) { return x.adet; }, null, true));

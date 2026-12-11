@@ -2,14 +2,18 @@
 // ZİYARETÇİ GÜNLÜĞÜ — toplama istemcisi (24 Kasım 2026; karar: denetim/YONETIM-KARAR-1124.md)
 //
 // NE YAPAR: izin veren ziyaretçinin kaba kullanımını (açılış, bakılan madde, oynat,
-// uçuş kipi, dil, cihaz türü, sitede kalma süresi) rastgele bir takma numarayla
+// uçuş kipi, dil, cihaz türü, sitede kalma süresi; 11 Aralık 2026'dan beri tarayıcı ve işletim
+// sistemi adı, haritada tıklanan devlet/şehir, basılan düğmenin kimliği) rastgele bir takma numarayla
 // Supabase `ziyaret_kaydet()` işlevine toplu gönderir (supabase/gunluk_g1.sql).
 //
-// NE YAPMAZ: IP, ad, e-posta, telefon, makine adı, parmak izi, şehir toplamaz.
+// NE YAPMAZ: IP, ad, e-posta, telefon, makine adı, parmak izi, ziyaretçinin şehri, tıklama koordinatı,
+// telefon modeli, düğme YAZISI (üye adı taşıyabilir) toplamaz.
 // Ülkeyi SUNUCU ön kapısı verir (ham IP okunmaz); yoksa saat-dilimi tahmini (ZIYARETCI.ulke).
 //
 // İZİN: ilk açılışta Kabul / Reddet. Reddeden, ya da tarayıcısı "İzleme" (DNT) diyen
 // ziyaretçi için HİÇBİR ŞEY kaydedilmez, numara bile üretilmez. Tercih localStorage "ka_cerez".
+// Onay SÜRÜMLÜDÜR ("ka_cerez_surum"): kapsam genişleyince IZIN_SURUM artar, eski "Kabul" geçersiz olur ve
+// yeniden sorulur; cevap gelene kadar kayıt YOKTUR. "Reddet" diyene yeniden sorulmaz.
 //
 // app.js'e DOKUNMAZ: DOM'u dışarıdan dinler (#ob-baslik madde başlığı, #btn-oynat,
 // localStorage "ucusKip", <html lang>). Geç yüklenir (defer + boşta kalınca), açılışı yavaşlatmaz.
@@ -76,6 +80,25 @@
     if (dokunmatik && w < 1100) return "tablet";
     return "masaustu";
   }
+  // Yalnız ad; sürüm ve model alınmaz (parmak izine yaklaşmasın).
+  function tarayiciAdi() {
+    if (/Edg(e|A|iOS)?\//.test(UA)) return "edge";
+    if (/OPR\/|OPiOS|OPT\//.test(UA)) return "opera";
+    if (/SamsungBrowser/.test(UA)) return "samsung";
+    if (/Firefox\/|FxiOS/.test(UA)) return "firefox";
+    if (/Chrome\/|CriOS|Chromium/.test(UA)) return "chrome";
+    if (/Safari\//.test(UA)) return "safari";
+    return "diger";
+  }
+  function isletimAdi() {
+    if (/iPhone|iPad|iPod/.test(UA) || (/Macintosh/.test(UA) && navigator.maxTouchPoints > 1)) return "ios";
+    if (/Android/.test(UA)) return "android";
+    if (/Windows/.test(UA)) return "windows";
+    if (/Macintosh|Mac OS X/.test(UA)) return "macos";
+    if (/CrOS/.test(UA)) return "chromeos";
+    if (/Linux/.test(UA)) return "linux";
+    return "diger";
+  }
   function dilKodu() {
     var d = (LS.get("dil") || document.documentElement.lang || "tr").toLowerCase();
     return /^[a-z]{2,8}(-[a-z0-9]{2,8})?$/.test(d) ? d : "tr";
@@ -103,7 +126,9 @@
   if (/[?&]cerez=sifirla/.test(q)) { LS.del("ka_cerez"); }
 
   // ─── İzin ────────────────────────────────────────────────────────────────
+  var IZIN_SURUM = "2";                            // 2 = 11 Aralık 2026: tarayıcı, işletim sistemi, tıklama
   var izin = LS.get("ka_cerez");                  // "evet" | "hayir" | null (sorulmadı)
+  if (izin === "evet" && LS.get("ka_cerez_surum") !== IZIN_SURUM) izin = null;   // dar kapsamlı eski onay: yeniden sor
   var dnt = navigator.doNotTrack === "1" || window.doNotTrack === "1";
   if (dnt && izin !== "evet") return;             // tarayıcı "izleme" diyorsa sorma, kaydetme
   if (izin === "hayir") return;
@@ -130,10 +155,15 @@
     if (!kisiNo || !kuyruk.length) return;
     var parti = kuyruk.splice(0, 50);
     var zy = window.ZIYARETCI || {};
-    rpc("ziyaret_kaydet", {
+    var govde = {
       p_kisi: kisiNo, p_oturum: oturum, p_olaylar: parti,
-      p_cihaz: cihazTuru(), p_dil: dilKodu(), p_ulke_ipucu: zy.ulke || null
-    }, canli).catch(function () { /* sessiz: sayaç siteyi hiçbir zaman bozmaz */ });
+      p_cihaz: cihazTuru(), p_dil: dilKodu(), p_ulke_ipucu: zy.ulke || null,
+      p_tarayici: tarayiciAdi(), p_isletim: isletimAdi()
+    };
+    rpc("ziyaret_kaydet", govde, canli).then(function (r) {
+      // Veritabanı henüz eski şemadaysa (404: bu değişkenlerle işlev yok) kayıt kaybolmasın: eski biçimle bir kez daha.
+      if (r && r.status === 404) { delete govde.p_tarayici; delete govde.p_isletim; return rpc("ziyaret_kaydet", govde, canli); }
+    }).catch(function () { /* sessiz: sayaç siteyi hiçbir zaman bozmaz */ });
   }
 
   function kalmaYaz() {
@@ -149,6 +179,49 @@
   function ucusKontrol() {
     var u = ucusKipi();
     if (u && u !== sonUcus) { sonUcus = u; ekle("ucus", u); }
+  }
+
+  // ─── Tıklama (11 Aralık 2026) ────────────────────────────────────────────
+  // Harita: tıklanan yerin o an çizili SAHİBİ ve 18 pikselden yakın görünen ŞEHİR adı. Koordinat gönderilmez.
+  // Düğme: yalnız kimliği (id) ya da sınıfı; YAZISI gönderilmez ("@kullanıcı" gibi kişisel metin taşıyabilir).
+  var TIK_SINIR = 300, tikSayisi = 0, sonTik = "", sonTikZamani = 0;
+  function tikEkle(a) {
+    var simdi = Date.now();
+    if (tikSayisi >= TIK_SINIR || (a === sonTik && simdi - sonTikZamani < 700)) return;   // çift tıklama tek sayılır
+    tikSayisi++; sonTik = a; sonTikZamani = simdi;
+    ekle("tik", a);
+  }
+  function temizAd(s) { return String(s || "").replace(/[|\s]+/g, " ").trim().slice(0, 80); }
+  function devletAdi(id) {
+    if (!id) return "";
+    if (id === "OSM-TABI") return id;                 // ülke künyesi değil; okunur adını panel yazar
+    var l = window.DEVLETLER || [];
+    for (var i = 0; i < l.length; i++) if (l[i].id === id) return l[i].ad_tr || l[i].ad;
+    return id;
+  }
+  function haritaTik(ev) {
+    try {
+      var h = window.harita, id = "", yer = "", enYakin = 18;
+      var et = ev.originalEvent && ev.originalEvent.target;
+      if (et && et.closest && et.closest(".devlet-etiket")) id = et.closest(".devlet-etiket").dataset.devletId || "";
+      if (!id) {
+        var fs = h.queryRenderedFeatures(ev.point, { layers: ["osmanli-dolgu", "vassal-dolgu", "devlet-dolgu"].filter(function (k) { return h.getLayer(k); }) });
+        if (fs.length) id = fs[0].layer.id === "osmanli-dolgu" ? "OSMANLI" : fs[0].layer.id === "vassal-dolgu" ? "OSM-TABI" : (fs[0].properties && fs[0].properties.id) || "";
+      }
+      (window.sehirler || []).forEach(function (s) {
+        if (!s.ekli || !s.s) return;
+        var p = h.project([s.s.lon, s.s.lat]), u = Math.hypot(p.x - ev.point.x, p.y - ev.point.y);
+        if (u < enYakin) { enYakin = u; yer = s.s.ad; }
+      });
+      tikEkle(["harita", temizAd(devletAdi(id)), temizAd(yer)].join("|"));
+    } catch (e) { /* sayaç haritayı hiçbir zaman bozmaz */ }
+  }
+  function dugmeTik(hedef) {
+    var d = hedef && hedef.closest && hedef.closest("button, a, summary, select, [role=button], input[type=checkbox], input[type=radio]");
+    if (!d || d.closest("#ka-cerez, .maplibregl-canvas-container") || d.id === "btn-oynat") return;   // harita işareti haritaTik'te, oynat ayrı olayda
+    var ad = d.id || (d.classList && d.classList[0]) || d.tagName.toLowerCase();
+    ad = ad.replace(/[^A-Za-z0-9_-]/g, "").replace(/[0-9]{3,}/g, "").slice(0, 60);
+    if (ad) tikEkle("dugme|" + ad);
   }
 
   var baslatZamani = 0;
@@ -185,8 +258,10 @@
         ekle("madde", t ? m + " · " + t : m);
       }).observe(bas, { childList: true, characterData: true, subtree: true });
     }
+    if (ana && window.harita && window.harita.on) window.harita.on("click", haritaTik);
     // Oynat düğmesi
     document.addEventListener("click", function (ev) {
+      dugmeTik(ev.target);
       var t = ev.target && ev.target.closest ? ev.target.closest("#btn-oynat") : null;
       if (t) ekle("oynat");
       else if (ev.target && ev.target.closest && ev.target.closest("#ucus-panel, #btn-ucus-ayar, #btn-ucus-genel, .ucus-secenek")) {
@@ -217,9 +292,10 @@
     kap.id = "ka-cerez";
     kap.setAttribute("aria-label", T("İstatistik bildirimi"));
     var p = document.createElement("div");
-    // İki ayrı çeviri anahtarı (js/ceviri.js cümle cümle eşler; rakam "#" şablonudur)
-    p.textContent = T("Siteyi geliştirmek için ziyaretleri sayarız: hangi madde, hangi dil, ne kadar kalındı.") + " " +
-      T("Ad, IP adresi, e-posta ya da telefon saklanmaz; yalnızca rastgele bir numara kullanılır. Kayıtlar 12 ay tutulur.");
+    // Üç ayrı çeviri anahtarı (js/ceviri.js cümle cümle eşler; rakam "#" şablonudur)
+    p.textContent = T("Siteyi geliştirmek için ziyaretleri kaydederiz: baktığınız madde, haritada tıkladığınız devlet ve şehir, bastığınız düğmeler, kalma süresi, dil, ülke, tarayıcı ve cihaz türü.") + " " +
+      T("Tarayıcınıza yazılan rastgele bir numarayla yeniden geldiğinizi tanırız; giriş yaptıysanız kayıtlar hesabınıza bağlanır.") + " " +
+      T("IP adresiniz saklanmaz, veriler reklam için kullanılmaz. Kayıtlar 12 ay tutulur.");
     var a = document.createElement("a");
     a.href = "gizlilik/#istatistik"; a.textContent = " " + T("Ayrıntı");
     p.appendChild(a);
@@ -248,7 +324,7 @@
       } else { LS.del("ka_kisi"); }
       LS.set("ka_cerez", "hayir"); kisiNo = null; rizaBitti = true; kap.remove();
     }));
-    sat.appendChild(dugme(turkceMi ? "Kabul" : "Kabul et", true, function () { LS.set("ka_cerez", "evet"); rizaBitti = true; kap.remove(); baslat(); }));
+    sat.appendChild(dugme(turkceMi ? "Kabul" : "Kabul et", true, function () { LS.set("ka_cerez", "evet"); LS.set("ka_cerez_surum", IZIN_SURUM); rizaBitti = true; kap.remove(); baslat(); }));
     kap.appendChild(p); kap.appendChild(sat);
     riza = kap;
     return kap;
