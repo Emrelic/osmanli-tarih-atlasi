@@ -1,31 +1,31 @@
-# KASA raporu — 11.12.2026 15:32 — KASA 11 ARALIK (D:\atlas)
+# KASA raporu — 11.12.2026 15:45 — KASA 11 ARALIK (C:\eczane-rc oturumu) — DEVİR NOTU
 
-origin/main = 29f2f72a6. Bu oturum henüz main'e bir şey itmedi.
+MACAIR istedi: bu oturum duruyor, D:\atlas'ta açılan yeni KASA koordinatörü devralıyor. Bu oturum main'e HİÇBİR ŞEY itmedi; origin/main = 29f2f72a6 (15:44 ls-remote).
 
-## Biten
-- Yarım iş taraması (15 worktree, 3 stash, yerel dallar). Ayrıntı önceki sürümde (231c94e46). Kaybolacak içerik bulunmadı; es/fr/pt/ru Niğbolu 1395 çeviri anahtarı ölçülmedi.
-- Parti 1211b hazır: worktree kasa-kapi-1211b, dal worktree-kasa-kapi-1211b @59c843d54 (yerel, itilmedi):
-  postit-187b @0a901d9e9 · celiski-hakem4-1210 @954b862a3 · rusya-lublin-1209 @85f1a9480 · umit-1211-dort-madde @cdcc9b2c0 · umit-1211-hakem-kalan @27d2d44f0.
-- Lublin düzeltmesi: yeni kronoloji dosyası index.html'e bağlı değildi ve adı Değişmez 2 evreninin dışındaydı. kronoloji_sinir_lublin_1569.js yapıldı, bağlandı, kimlikler m-033179 / 033180 / 033182.
-- renk_olc çıkış 0.
+## Kuru kapı sonucu (postit-187b) — BİTTİ, çıkış 0, itilmedi
+- denetle 0 (893 sn) · denetle_yayin 0 (655 sn) · statik_sayfa --kati 0 · coz-c iki dosya 0. Taban origin/main 29f2f72a6.
+- Kapının itecekleri: 2 commit, 8 dosya (kronoloji_sinir_postit187, paket_24, paket_kunye, yerlesimler_once1281_yt_avrupa, index.html, tarih/14, tarih/15, tarih/index).
+- Worktree eski hâline döndü: HEAD a6cc97cb3, temiz. Kuru koşu bitti, kasa-kapi-1211 devralınabilir.
+- Gerçek itme: o worktree'den `py arac/push_kapisi.py --kim "KASA"`. Temiz denetim önbelleği aynı ağaçta 6 saat geçerli; gerçek turda ağacın aynı çıkıp çıkmayacağı sınanmadı.
+- Bu oturumun süren işi kalmadı, DURDU.
+## Commit'li, itilmemiş
+- Dal kasa-kapi-1211 @a6cc97cb3 · yol D:/atlas/.claude/worktrees/kasa-kapi-1211
+  = origin/postit-187b @0a901d9e9 + tek commit (paketle yenile + surum_damgala: paket_24, paket_kunye, index damgaları).
 
-## Süren
-- Eski oturumun kuru kapısı (PID 8008, 15:13): 15:30'da denetle'deydi.
-- Parti 1211b'nin GERÇEK kapısı (--kim KASA-1211B) kilit sırasında bekliyor; denetle ve denetle_yayin henüz koşmadı. Geçerse main'e iter = yayın.
+## Yarım / sıradaki
+1. postit-187b gerçek itme: kuru kapı 0 verdi, yalnız onay eksik. Emre'ye bu ekranda soruldu, CEVAP GELMEDİ; yeni oturum kendi ekranında sorar.
+2. rusya-lublin-1209 @85f1a9480: kuru kapı BAŞLAMADI (385 commit geride; merge-tree'de çatışan dosya görünmedi).
+3. D-KASA-1211-1, 8a birim listesi: BAŞLAMADI.
+4. ingiltere-ek-b2-1209 @84bf53927 (HAVVA): dosya main'de index.html ya da paketle.py'ye bağlı değil, Boer kartı "BAĞLAMADAN ÖNCE TEYİT" işaretli. HAVVA'ya bildirildi.
+5. roma-R3R4-teyit-1209 @013f5647d (HAVVA): EMRELIC'in roma-gun-uygula-1210 dalı origin'de yoktu, örtüşme ölçülmedi. Dokunduğu kayıtlar: narses, ioannes6-kantakuzenos, m-032389, m-032403, m-032421.
 
-## Yapılacak
-1. D-KASA-1211-1: KASA'nın 8a birim listesi (kapıdan sonra).
-2. İkinci parti: worktree-koordinator-kurali-1211 @cfd5bf6c3 — CLAUDE.md değiştirdiği için EMRE'NİN ONAYI bekleniyor; ayrıca gelen HAVVA/EMRELIC dalları.
-3. Bekleyen: roma-R3R4-teyit-1209 (EMRELIC dalı), ingiltere-ek-b3-1211, kosova-1389-1211 (HAVVA itince).
+## Önceki oturumlardan kalan (ölçüldü, dokunulmadı)
+- kasa-birlesim-1208 ve 2 ölçüm klasöründe 3 itilmemiş commit (umit-dil-ac-1208 birleşimi): aynı birleşim main'de c2ae6ff17 olarak var.
+- agent-a8ed, agent-aa3b, agent-ae02'de 6-7 çeviri dosyasında, kasa-17-kasim'de LISTE.tsv'de birer satırlık commit'siz fark: içeriği incelenmedi.
+- 3 stash ve ana checkout'taki defter.json farkı: yalnız oturumlar/defter.json. Ana checkout origin/main'den 4588 geride.
 
 ## Emre'den beklenen
-- worktree-koordinator-kurali-1211'in (CLAUDE.md rol ve koordinatör kuralları) main'e alınması.
-- Pages kaynağı (A-KASA-1204-1) · KOSU-ANAYASASI.md · Hanse m-025820, Venedik m-010318, Hürmüz m-010576.
-- KASA'daki post-it anahtarı geçersiz (GitHub 401). Eski worktree/ölçüm klasörü/stash silme kararı (C: 9 GB boş).
-
-## Çelişki / borç (MAC deftere)
-- m-011508 (1 Temmuz 1569) «Ukrayna toprakları Litvanya'dan Polonya'ya geçti» diyor; yeni maddeler 26 Mayıs ve 6 Haziran günlerini veriyor. Metnin daraltılması gerekebilir (EMRELIC).
-- 1267 kronoloji maddesinin kimliği yok (ilk örnekler kronoloji_hindistan.js).
+- postit-187b'nin main'e itilmesi (yayın) onayı. Önceki rapordan: Pages kipi, KOSU-ANAYASASI onayı.
 
 ## Ölçülemeyen
-- Haftalık token yüzdesi (araç yok). 149 uzak dalın tek tek durumu.
+- Haftalık token yüzdesi (araç yok). Eski origin/claude/* dallarının hangilerinin main'de olduğu tek tek ölçülmedi.
