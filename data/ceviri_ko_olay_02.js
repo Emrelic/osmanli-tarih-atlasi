@@ -1,6 +1,7 @@
 /* ÇEVİRİ ko · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("ko","olay",{
+"OLAYLAR_ARKEOLOJI_AMERIKA:-2301-01-01:0":{"b": ["카랄: 시작", "c2d12e32"], "d": ["수페 계곡에서 해안으로부터 23 km 안쪽, 65 ha 규모의 중앙 기념비·주거 건축을 가진 무토기 대형 취락; 수페 계곡의 18개 대형 무토기 취락 중 하나.", "03008dc0"]},
 "OLAYLAR_ARKEOLOJI_AMERIKA:-2999-01-01:0":{"b": ["노르테 치코(카랄-수페) 후기 고졸기 복합체: 시작", "bc725c19"], "d": ["페루 북중부 해안의 무토기, 기념비적 건축을 가진 대형 취락 복합체; 남아메리카에서 가장 이른 국가 형성 문턱 논쟁의 중심.", "d322f124"]},
 "OLAYLAR_ARKEOLOJI_AMERIKA:-4499-01-01:0":{"b": ["발디비아 문화(로마 알타 / 레알 알토): 시작", "81a3041e"], "d": ["에콰도르 남서부 해안의 초기 형성기 발디비아 토기 마을 문화; 로마 알타는 발디비아 계곡의 가장 오래된 마을 중 하나(처음 두 단계), 옥수수, 카사바, 마, 고추의 흔적.", "6b1955ad"]},
 "OLAYLAR_ARKEOLOJI_AVRUPA:-2491-01-01:0":{"b": ["스카라 브레: 종료", "33b36ea2"], "d": ["오크니 본토의 석조 후기 신석기 마을(그루브드 웨어); 1단계 2920~2885 시작, 2단계(2840~2685 시작)는 ~2545~2440에 끝난다.", "3897585b"]},
