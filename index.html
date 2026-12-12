@@ -854,7 +854,7 @@
          ↑/↓ + Enter doğrudan odaklar. Liste footer'dan YUKARI açılır.
          Mantık js/app.js `yerAraKur` · rapor denetim/UMIT-YER-ARAMA-KUTUSU-1006.md. -->
     <div id="yer-ara" role="search">
-      <input type="search" id="yer-ara-giris" autocomplete="off" spellcheck="false"
+      <input type="search" id="yer-ara-giris" name="yer-ara-giris-q" autocomplete="off" data-lpignore="true" data-1p-ignore data-form-type="other" spellcheck="false"
              placeholder="şehir yaz ve git"
              title="Bu günde haritada olan bir yerin adını yazın: şehir · kale · liman · bölge · ülke. Listeden tıklayın ya da ↑/↓ + Enter ile seçin (Esc kapatır). Henüz haritada olmayan yer listede çıkmaz."
              aria-label="Bu günde haritada olan yeri ara" aria-controls="yer-ara-liste">
@@ -968,7 +968,7 @@
                    yok, kelimelerin hepsi geçmeli); Enter ilk eşleşeni ODAK yapar. Kutu
                    `#devlet-secici-liste`nin DIŞINDA: liste her tıkta yeniden çiziliyor. -->
               <div id="devlet-secici-ara-satir">
-                <input type="search" id="devlet-secici-ara" autocomplete="off"
+                <input type="search" id="devlet-secici-ara" name="devlet-secici-ara-q" autocomplete="off" data-lpignore="true" data-1p-ignore data-form-type="other"
                        placeholder="🔎 Devlet ara (ör. venedik)"
                        title="Devlet adına göre süzer · Enter: ilk eşleşeni ODAK yap">
                 <button type="button" id="devlet-secici-tumu">☑ Görünenlerin hepsini ekle</button>
@@ -1141,7 +1141,7 @@
            📌 Sonuç sayısı `#kr-ara-sonuc`ta ve `:empty` ile boşken hiç yer
            kaplamıyor (`#katman-not`un deseni). -->
       <div id="kr-arama-satir">
-        <input type="search" id="kr-ara" autocomplete="off"
+        <input type="search" id="kr-ara" name="kr-ara-q" autocomplete="off" data-lpignore="true" data-1p-ignore data-form-type="other"
                placeholder="🔍 Kronolojide ara"
                title="Kelimeleri boşlukla ayırın — HEPSİ geçen maddeler kalır (Mohaç macar). Tırnak tek ifade sayılır: &quot;meydan muharebesi&quot;. Büyük/küçük harf ve Türkçe şapka farkı YOK.">
         <button id="kr-ara-gelismis" title="Gelişmiş arama: VE/VEYA · içerir · başlar · biter · başlıkta ya da metinde">⋯</button>
