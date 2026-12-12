@@ -14070,7 +14070,7 @@ var _EKOKUMA_DOSYA_ADLARI = [
   "ekokuma_antlasma6",  // window.EKOKUMA_ANTLASMA6 — Osmanli disi antlasmalar <1700 (EKO-ANTLASMA-2)
   "ekokuma_camitarz",   // window.EKOKUMA_CAMITARZ — cami mimarisi tarzlari (EKO-VEZIR, 0064/20)
   "ekokuma_tamamla",    // window.EKOKUMA_TAMAMLA — 0052 yarim kalanlar (EKO-TAMAMLA)
-  "ekokuma_fatimi_1212", "ekokuma_nesne_fetih_1212", "ekokuma_fetih2_1212",   // ek-okuma-tespit pilot kartları (12 Aralık)
+  "ekokuma_fatimi_1212", "ekokuma_nesne_fetih_1212", "ekokuma_fetih2_1212", "ekokuma_roma_antik_1212", "ekokuma_roma_bizans_1212", "ekokuma_d1_osm_a_1212",   // ek-okuma-tespit + d1 pilot kartları (12 Aralık)
   "ekokuma_rusiran",    // window.EKOKUMA_RUSIRAN — Rusya-İran ilişkileri, 0059/7
   "ekokuma_baslik_oneri", // window.EKOBASLIK_ONERI — {id: başlık}, DİZİ DEĞİL, havuza girmez (0057/6)
   "ekokuma_bag_oneri",   // window.EKOBAG_ONERI — {id: olay[]}, DİZİ DEĞİL (0057/6 ilgililik)
@@ -14379,6 +14379,9 @@ var EKOKUMA_TUR = {
   "tartisma":        { etiket: "💬 Tartışma",        kaynak: function () { return _ekHavuz(); } },
   "teknik-bilimsel": { etiket: "🔬 Teknik / Bilimsel", kaynak: function () { return _ekHavuz(); } },
   "nesne-teknik": { etiket: "⚙ Nesne / Teknik", kaynak: function () { return _ekHavuz(); } },   // EK-OKUMA.md §④ (kartlar şimdilik tur:"teknik-bilimsel")
+  "hanedan": { etiket: "👑 Hanedan", kaynak: function () { return _ekHavuz(); } },
+  "kavram": { etiket: "💡 Kavram", kaynak: function () { return _ekHavuz(); } },
+  "hukuk-kurum": { etiket: "⚖️ Hukuk / Kurum", kaynak: function () { return _ekHavuz(); } },
   // 🆕 6 Ekim 2026 — paket 0084 / H-0004, Emre: *"okçuluk, cirit, güreş,
   // atçılık — tüm sporla alâkalı maddeler SPOR; kültür-sanat ile alâkalı
   // olanlar KÜLTÜR SANAT"* · ve aynı gün: *"mimari ile ilgili kartlara MİMARİ
