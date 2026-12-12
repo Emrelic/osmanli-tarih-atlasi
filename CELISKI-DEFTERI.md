@@ -66,3 +66,6 @@ araştırılmasın.** Borç defterinin (`BORC-DEFTERI.md`) kardeşidir; Emre'den
 | Ç15 | 09.12 | Hannover ilhak günü 1866 | LeMO 10-01 ↔ IEG-Mainz HGISG patent + Preuß. GS 10-03 | 1866-10-03 (MACAIR 9 ARALIK kararı; veri taşıması bekliyor) | denetim/ALMANYA-H5-1866-1209.md |
 | Ç16 | 09.12 | Macaristan–Habsburg geçişi 1526 | atlas 12-17 ↔ 12-16 | 16 Aralık (Emre kararı; taşıma bekliyor, borç C-KASA-1209a) | denetim/ALMANYA-A16-ON-OLCUM-1209.md |
 | Ç17 | 09.12 | Habsburg imparatorluk ilanı 1804 | atlas 08-11 ↔ ÖBL 08-14 | 11 Ağustos kalır (UMIT hakemi) | denetim/ALMANYA-A14-HAKEM-1209.md |
+| Ç38 | 12.12 | HAVVA 12 ARALIK | Gazneli Mahmud'un Merv zaferi 999 | atlas 0999-05-16 ↔ Duman 2012 (GAÜN SBD 11/2, s. 533-534) | 16 Mayıs ↔ 19 Mayıs | ARAŞTIRILMADI (ikinci bağımsız kaynak yok) | Bekliyor |
+| Ç39 | 12.12 | HAVVA 12 ARALIK | Muvahhidlerin Merakeş'i alışı | atlas 1147-03-23 ↔ Uçar 2019 (Kalemname 4/7, s. 54) | 1147 ↔ 1146 | ARAŞTIRILMADI; Uçar ikincil kaynağa dayanıyor | Bekliyor (atlas günü kalır) |
+| Ç40 | 12.12 | HAVVA 12 ARALIK | Sâmânî ailesine ilk valilikler | atlas 0819-06-28 (Me'mun, Esed'in dört oğlu) ↔ Duman 2012, s. 531-532 | Me'mun ↔ dört oğul Harun Reşid devrinde, Me'mun Ahmed'in yedi oğluna görev verdi | ARAŞTIRILMADI | Bekliyor |
