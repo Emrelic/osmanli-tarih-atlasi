@@ -28,8 +28,11 @@ Ayrıca: safevi-b-yetim-1211 (4 madde, "İNCELENMEDİ" notlu) · arayuz-denetim-
 ## Yapılacak
 - Onay gelince: push kapısı, sonra canlı sürüm ölçümü.
 - Dal tablosunun çatışmalı bölümü dal dal okunmadı.
-- HAVVA'nın Almanya/Rusya toplu dalı (14 dal ayıklanıyor, 19:00 sonrası). Şimdi kapıya alınmaz.
-- worktree-havva-olcum-1212: origin'e gelince.
+- 1211e'den SONRAKİ parti, HAVVA'nın üç dalı (HAVVA beyanı; henüz HAVVA'da yerel, origin'e itilmesi Emre onayında):
+  1. almanya-ayikla-1212 @21627e4b0: almanya A1-A9, A13, K1, K2 dallarının YERİNE yalnız bu alınır (219 kayıt, 44 mükerrer çıkarıldı). Kapıda: kimlik, 12 script satırı, odak, çeviri, paketle, damga, denetle.
+  2. kampanya-ayikla-yok-1212 @20cad4fb8: 110 kayıt. 53 ek okuma kartı teyitsiz (yayin_adayi:false): _EKOKUMA_DOSYA_ADLARI'na EKLENMEZ.
+  3. worktree-havva-olcum-1212 @4be27dd62: betik + rapor.
+  Üçü de BORC-DEFTERI.md sonuna, ilk ikisi CELISKI-DEFTERI.md'ye satır ekler: çatışmada iki taraf da korunur.
 
 ## MAC deftere (önceki KASA raporlarından; deftere girip girmediği ölçülmedi)
 - m-033099: 1 Kasım 1500 temsilî gün, beyanlı.
