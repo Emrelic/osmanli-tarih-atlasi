@@ -27,6 +27,9 @@ Ayrıca: safevi-b-yetim-1211 (4 madde, "İNCELENMEDİ" notlu) · arayuz-denetim-
 
 ## Yapılacak
 - Onay gelince: push kapısı, sonra canlı sürüm ölçümü.
+- Ek okuma dalları (genel koordinatör beyanı; hepsi yayin_adayi:false; kapıya alınması Emre'nin KASA ekranındaki onayına bağlı):
+  ek-okuma-tespit-1212 @1d737ac7d · claude/ek-okuma-sekmesi @1a94670f9 (3. sekme; js/app.js + css + index.html) · ek-okuma-d1-osmanli-1212 @29661d5f5 (12 kart) · ek-okuma-d1-roma-1212 (34 kart).
+  Engel: sekme dalında çeviri tavanı aşık (D-EKSEKME-1212-1); denetle 2 (ölçülemedi), KASA'da ayrı worktree'de ölçülecek.
 - Dal tablosunun çatışmalı bölümü dal dal okunmadı.
 - 1211e'den SONRAKİ parti, HAVVA'nın üç dalı (HAVVA beyanı; henüz HAVVA'da yerel, origin'e itilmesi Emre onayında):
   1. almanya-ayikla-1212 @21627e4b0: almanya A1-A9, A13, K1, K2 dallarının YERİNE yalnız bu alınır (219 kayıt, 44 mükerrer çıkarıldı). Kapıda: kimlik, 12 script satırı, odak, çeviri, paketle, damga, denetle.
