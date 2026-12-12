@@ -933,6 +933,14 @@ yayın kapısı: arac/denetle_yayin.py iki listeyi de (`_EKOKUMA_…`, `_KAYNAKL
               adıyla okur; listede olmayan dosya "yetim" öter.
 ```
 
+### Ek okuma kartı — `nesne-teknik` türü (12 Aralık 2026)
+`data/ekokuma_*.js` → `window.EKOKUMA_<AD>` (dizi). Alanlar: `id` · `tur` · `baslik` · `olay:["YYYY-MM-DD|madde adı"]`
+· `kisa` (1-2 cümle) · `metin` (2-4 cümle, ≤900 karakter) · `kesinlik` (kesin|tartismali|iddia|rivayet, zorunlu)
+· `kaynak` (açılıp okunan; okunmayan "okunmadı") · `ic_not`. Yeni `tur:"nesne-teknik"` = maddede geçen somut
+nesne/teknoloji (Haliç zinciri, Rum ateşi, Şahi topu). `EKOKUMA_TUR` satırı ve dosya adı `js/app.js`e
+"ek okuma sekmesi" oturumunca eklenir; o güne dek `tur:"teknik-bilimsel"` + `nesne-` id öneki. Ayrıntı:
+`EK-OKUMA.md §④`. Tespit/kapsam aracı: `arac/ek_okuma_aday.py` (+ `arac/ek_okuma_yukle.js`).
+
 ### Çizim
 ```
 katman   halka-kaynakli-zemin (açık kenar) + halka-kaynakli (renk) · GL `circle`, dolgusuz
