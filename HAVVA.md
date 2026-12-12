@@ -1,33 +1,26 @@
-# HAVVA raporu — 11 Aralık 2026 — C:\atlas koordinatörü ("HAVVA makine devri", ref 3431a2; HAVVA 11 ARALIK adını Emre verecek)
+# HAVVA raporu — 12.12.2026 öğle — HAVVA 12 ARALIK (C:\atlas; oturum adı şimdilik "/devir makine HAVVA koordinasyonu", ref 48ccd1)
 
-C:\eczane-rc'deki devir notundan devralındı. Ana klasör 11.12 15:20 sonrası origin/main'e eşitlendi.
+HAVVA 11 ARALIK'tan devralındı. Ana klasör origin/main 2a1736f19'a ileri sarıldı. Mesai (09-19): yalnız hafif iş.
 
-## Biten
-- İTİLDİ (Emre bu ekranda "her dalı it" dedi; main'e push yok), ls-remote ile doğrulandı. İkisinde de denetle/paketle KOŞMADI, KASA kapısında ölçülecek:
-  - **kosova-1389-1211 @e0f9a7736** · m-008898 metni, iki makale kaynak: alanında, 29 dil çevirisi (ceviri.py denetim 0, paketle yenile sonrası); paketler commit'te yok.
-  - **ingiltere-ek-b3-1211 @f7f562ac3** · data/ekokuma_ingiltere_imp.js; ingiltere-ek-b2-1209 @84bf53927'yi içerir. Dosya index.html'e bağlı değil.
-- Yerel dal taraması: hiçbir uzak dalda olmayan commit yalnız kapi-ulke4-1209 ve kapi-ulke5-1209'da (2'şer, kapı denemesi; aynı başlıklı commit'ler main'de 82c8c42ef, 027477dd3; içerik karşılaştırılmadı).
-- Eski motor klasörlerindeki commit'siz kod main ile ölçüldü (eklenen satırlardan main'deki aynı dosyada birebir bulunmayanlar; satır eşleşmesidir, işlev karşılaştırması değil):
-  - atlas-w-bellek2 0/66 · atlas-w-kkb 3/219 · atlas-olcum-1128 45/710 · atlas-w-motor2 58/782: çoğu main'de.
-  - **atlas-w-m3k 362/393 · atlas-w-motor3 421/960: önemli kısmı main'de YOK.** Silinirse kaybolur.
-  - atlas-w-motor: yalnız izlenmeyen denetim dosyaları.
+## Yapılan
+- YEREL dal worktree-havva-olcum-1212 (itilmedi, Emre onayı bekliyor): arac/ekokuma_devlet_say.js, denetim/HAVVA-OLCUM-1212.md, borç C-HAVVA-1212-1. denetle/paketle koşmadı; site dosyasına dokunulmadı.
+- GENEL HAVVA görevi 2, ilk adım (sayım): 1625 kart, 2070 devlet; en az 20 maddesi olup kartı 0 olan 66 devlet. En çok maddeli 5: fatimi 67, samani 62, muvahhidler 60, cin-cumhuriyeti 50, goryeo 48.
+- GENEL HAVVA görevi 3 ölçüldü: Rusya kronoloji dalları main'de, ekokuma-rusya-1125 değil. ALMANYA BİTMEMİŞ: A1-A9 + A13 (235 madde), K1/K2 (28 kişi), envanter main'de YOK. 36 madde aynı günde main maddesiyle buluşuyor.
+- kosova-1389-1211, ingiltere-ek-b3-1211, postit-187b main'de (0 commit fark).
 
-## Süren
-- Süren atlas süreci, ajan: 0.
+## Yarım
+- Almanya dallarının birleştirilmesi: önce mükerrer ayıklama, 4 "okunmadı" madde ve hakem bekleyen çelişkiler.
 
-- kosova-1389-1211 ve ingiltere-ek-b3-1211 KASA kapısını bekliyor.
-
-## Yapılacak
-- Post-it dağıtıcısı: Emre masaüstü uygulamasında C:\atlas oturumu açıp kuracak (bu oturumda start_session yok). Kuyruk 11 sahipsiz not: #214-#220 (1923), #221-#224 (2000). En çok 1 eşzamanlı. postit-187'ye dokunulmaz.
-- Son sözü Emre'de olan sahipli notlar: #175, #186, #193, #206, #132. Sahip oturumların durumu ölçülmedi.
-- roma-R3R4-teyit-1209 @013f5647d: KASA, EMRELIC'in roma-gun-uygula-1210 dalını bekliyor.
-- Borç defterinde HAVVA satırları: C-HAVVA-1204a/e, 1205a/b/c/e, C-KASA-1204-2 (Sakız çatışması), D-HAVVA-1211-2. Bugün hâlâ geçerli olup olmadıkları tek tek ölçülmedi.
+## Yapılacak (19:00 sonrası)
+1. Almanya 235 maddenin mükerrer ayıklaması, tek dalda toplama.
+2. İlk 5 devlete ek okuma kartları (Sonnet, kaynaklı, en çok 2 ajan). Önce haftalık kullanım ölçülmeli.
+3. Görev 4 (arayüz analizi): arayuz-denetim-1211 @5ab397f82 (EMRELIC) ile çakışıyor; yalnız oradaki boşluklara bakılmalı.
+4. Post-it: sahipsiz 10 not (#216-#225); Mac kuyruğu aldığı için HAVVA almadı.
 
 ## Emre'den beklenen
-- Dağıtıcı oturumunu masaüstünde açmak.
-- 9-10 Aralık raporlarından taşınan, bugün yeniden ölçülmeyen: 14 kisi/hukumdar dosyası index.html'e bağlansın mı · #205 yöntemi (a/b) · #210/#212/#213 · Fransa/İran tarih çelişkilerinde hakem kararları (liste: f9aac591d HAVVA.md) · Cumhuriyet/Pehlevî künyesi bölünsün mü (öneri: hayır) · antik İran konvansiyonu · kütüphane erişimi.
-- Eski worktree/ölçüm klasörlerini silme onayı (toplam 163 worktree). atlas-w-m3k ve atlas-w-motor3 silinecekler listesine KONMAMALI.
+- worktree-havva-olcum-1212 dalını itme onayı.
+- Eski worktree'leri silme kararı (163 worktree; C: 105 GB boş). atlas-w-m3k ve atlas-w-motor3 silinmemeli (main'de olmayan kod).
 
 ## Ölçülemeyen
-- Token kullanımı (get_usage aracı bu oturumda yok).
-- Eski oturumların yazışmaları okunmadı; tarama dal, worktree, rapor ve defter üzerinden.
+- Haftalık token kullanımı (get_usage bu oturumda yok).
+- Ek okuma listesinde tanımlı 145 dosyadan 1'i diskte yok; hangisi olduğuna bakılmadı.
