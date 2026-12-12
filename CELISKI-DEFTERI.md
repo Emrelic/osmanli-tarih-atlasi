@@ -66,3 +66,6 @@ araştırılmasın.** Borç defterinin (`BORC-DEFTERI.md`) kardeşidir; Emre'den
 | Ç15 | 09.12 | Hannover ilhak günü 1866 | LeMO 10-01 ↔ IEG-Mainz HGISG patent + Preuß. GS 10-03 | 1866-10-03 (MACAIR 9 ARALIK kararı; veri taşıması bekliyor) | denetim/ALMANYA-H5-1866-1209.md |
 | Ç16 | 09.12 | Macaristan–Habsburg geçişi 1526 | atlas 12-17 ↔ 12-16 | 16 Aralık (Emre kararı; taşıma bekliyor, borç C-KASA-1209a) | denetim/ALMANYA-A16-ON-OLCUM-1209.md |
 | Ç17 | 09.12 | Habsburg imparatorluk ilanı 1804 | atlas 08-11 ↔ ÖBL 08-14 | 11 Ağustos kalır (UMIT hakemi) | denetim/ALMANYA-A14-HAKEM-1209.md |
+| Ç-EO-1 | 12.12 | David Komnenos ölümü / Sinop fethi (Trabzon) | atlas 1212-12-13 ↔ Vasiliev 1214 (Sinop'un ilk fethi); Sinop fethi günü atlas 1214-11-02 ↔ Vasiliev 11-01 ↔ Gerland 11-08 | AÇIK (hakem yok; karta ölüm tarihi yazılmadı) | data/ekokuma_roma_bizans_1212.js ic_not |
+| Ç-EO-2 | 12.12 | Trabzon'un kuruluşu | Gürcü yıllıkları 1198 ↔ Panaretos Nisan 1204 (Keçiş: Haçlı fethinden kaçış anlatısı çürük) | AÇIK | data/ekokuma_roma_bizans_1212.js ic_not |
+| Ç-EO-3 | 12.12 | Sulla'nın yasaklı listeleri · Spartacus kaçak sayısı · Milvius vizyonu | Plutarkhos 80+220+220 ↔ Appianos 40 senatör+1600 şövalye; Plutarkhos 78 ↔ Appianos ~70 kaçak; Lactantius rüya ↔ Eusebios öğle haçı | AÇIK (modern hakemli üçüncü kaynak okunmadı) | data/ekokuma_roma_antik_1212.js ic_not |
