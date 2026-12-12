@@ -14070,7 +14070,7 @@ var _EKOKUMA_DOSYA_ADLARI = [
   "ekokuma_antlasma6",  // window.EKOKUMA_ANTLASMA6 — Osmanli disi antlasmalar <1700 (EKO-ANTLASMA-2)
   "ekokuma_camitarz",   // window.EKOKUMA_CAMITARZ — cami mimarisi tarzlari (EKO-VEZIR, 0064/20)
   "ekokuma_tamamla",    // window.EKOKUMA_TAMAMLA — 0052 yarim kalanlar (EKO-TAMAMLA)
-  "ekokuma_fatimi_1212", "ekokuma_nesne_fetih_1212", "ekokuma_fetih2_1212", "ekokuma_roma_antik_1212", "ekokuma_roma_bizans_1212", "ekokuma_d1_osm_a_1212",   // ek-okuma-tespit + d1 pilot kartları (12 Aralık)
+  "ekokuma_fatimi_1212", "ekokuma_nesne_fetih_1212", "ekokuma_fetih2_1212", "ekokuma_roma_antik_1212", "ekokuma_roma_bizans_1212", "ekokuma_d1_osm_a_1212", "ekokuma_d1_osm_b1_1212", "ekokuma_d1_osm_b2_1212",   // ek-okuma-tespit + d1 pilot kartları (12 Aralık)
   "ekokuma_rusiran",    // window.EKOKUMA_RUSIRAN — Rusya-İran ilişkileri, 0059/7
   "ekokuma_baslik_oneri", // window.EKOBASLIK_ONERI — {id: başlık}, DİZİ DEĞİL, havuza girmez (0057/6)
   "ekokuma_bag_oneri",   // window.EKOBAG_ONERI — {id: olay[]}, DİZİ DEĞİL (0057/6 ilgililik)
