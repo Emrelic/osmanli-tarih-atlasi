@@ -14,9 +14,12 @@
   (8 kart, 6 hükümdar/kişi kaydı); 1204'ten beri borç defterinde (C-UMIT-1204-1).
 - Almanya: A10-A12, A14-A16, E1, H*, S1 main'de. **İnmeyenler:** A1-A9 ve A13 (10 dosya, 235 madde),
   K1, K2 (28 kişi), envanter (2 denetim dosyası). Dosyaların hiçbiri main'de yok.
-- 235 maddenin 36'sıyla aynı günde main'de bir madde var. Örneklerin bir kısmı gerçek mükerrer
-  (Jan Hus, Alman seferberliği 1914), bir kısmı ilgisiz olay. Yakın gün ve yıl hassasiyetli
-  mükerrerler taranmadı; birleştirmeden önce tek tek bakılmalı.
+- 235 maddenin 60'ıyla aynı günde, 65'iyle de yalnız ±3 gün içinde main'de bir madde var (künye
+  kronolojileri dahil; aynı gün eşleşmelerinin 24'ü yalnız künyede). Bunlar ADAYDIR: bir kısmı gerçek
+  mükerrer (Jan Hus, Alman seferberliği 1914, Hitler 1933-01-30 = m-029465), bir kısmı ilgisiz olay.
+  Liste: `denetim/ALMANYA-MUKERRER-ADAY-1212.tsv`; birleştirmeden önce tek tek bakılmalı.
+  `-01-01` tarihli 5 madde ve 3 günden uzak mükerrerler taranmadı.
+  (Düzeltme: ilk ölçüm künyeleri taramadığı için 36 demişti; KASA'nın uyarısıyla düzeltildi.)
 - Neden inmediklerine dair kayıt bulunamadı (borç defteri ve denetim/ 1209-121x tarandı).
 - ALMANYA-ACIK-ISLER-1209 (yalnız `origin/almanya-envanter-1209`da): A9'da `kaynak:"okunmadı"` 4 madde,
   §3b'de hakem bekleyen tarih çelişkileri var. Bunlar çözülmeden toplu iniş önerilmez.
