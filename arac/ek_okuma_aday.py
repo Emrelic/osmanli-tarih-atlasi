@@ -138,6 +138,17 @@ def adaylar(m):
         if j >= 0: ekle('nesne-teknik', metin[j:j + len(oz)], 'yüksek', 'bilinen nesne adı')
     return out
 
+def butce(m):
+    """Önerilen kart bütçesi — olayın önemiyle ölçeklenir (Emre, 12 Aralık 2026): sabit kota YOK.
+    onem 5 + dünya ≥4 = dönüm noktası ~20 · onem 5 + dünya 3 = 4-6 · onem 5 = 3 · onem 4 (dünya ≥3) = 3 ·
+    onem 4 = 2 · onem 3 = 1 · önemsiz (≤2 ya da alan yok) = 0. Üst sınırdır, hedef değil:
+    'bahsetmeye değer mi' testi ve çer-çöp yasağı geçerli; aday yoksa kart yazılmaz."""
+    o, d = m.get('onem'), m.get('dunya') or 0
+    if o is None or o <= 2: return 0
+    if o >= 5: return 20 if d >= 4 else (5 if d == 3 else 3)
+    if o == 4: return 3 if d >= 3 else 2
+    return 1
+
 def var_mi(ad, tur, kartlar_havuzu):
     """Aday adı mevcut kart başlığında/kimliğinde geçiyor mu (mükerrer ön-tarama). Kişi: yalnız kimdir kartları."""
     ilk = [w[:5] for w in re.findall(r"[\wçğıöşü]+", trl(ad)) if len(w) >= 4]
@@ -168,6 +179,7 @@ def main():
     ap.add_argument('--global', dest='glob'); ap.add_argument('--osmanli', action='store_true')
     ap.add_argument('--gun', help='YYYY-MM-DD..YYYY-MM-DD'); ap.add_argument('--hepsi', action='store_true', help='kartlı maddeleri de göster')
     ap.add_argument('--kartsiz', action='store_true', help='yalnız kartsız maddeler (varsayılan: --gun yoksa kartsız)')
+    ap.add_argument('--onem-sirala', action='store_true', help='önem bütçesine göre: yalnız açığı (bütçe − mevcut kart) olan maddeler, açığı büyük olan önce')
     ap.add_argument('--json', action='store_true'); ap.add_argument('--en-az', default='düşük', choices=['düşük', 'orta', 'yüksek'])
     a = ap.parse_args()
     veri = yukle()
@@ -199,16 +211,23 @@ def main():
             k = gun_anahtari(m['t'])
             if lo and not (k and lo <= k <= hi): continue
             ks = maddenin_kartlari(m, gk, sayi)
-            if ks and not a.hepsi and not lo: continue
+            if ks and not a.hepsi and not lo and not a.onem_sirala: continue
             if ks and a.kartsiz: continue
             ad = [x for x in adaylar(m) if sira[x['guven']] >= sira[a.en_az]]
             for x in ad: x['var'] = var_mi(x['ad'], x['tur'], veri['kartlar'])
-            sonuc.append({'global': g, 'kimlik': m['kimlik'], 't': m['t'], 'b': m['b'],
+            ad.sort(key=lambda x: -sira[x['guven']])
+            bt = butce(m)
+            sonuc.append({'global': g, 'kimlik': m['kimlik'], 't': m['t'], 'b': m['b'], 'onem': m.get('onem'), 'dunya': m.get('dunya'),
+                          'butce': bt, 'mevcut_sayi': len(ks), 'acik': max(bt - len(ks), 0),
                           'mevcut_kart': sorted({c['tur'] for c in ks}), 'adaylar': ad})
-    sonuc.sort(key=lambda r: r['t'])
+    if a.onem_sirala:
+        sonuc = [r for r in sonuc if r['acik'] > 0]
+        sonuc.sort(key=lambda r: (-r['acik'], r['t']))
+    else:
+        sonuc.sort(key=lambda r: r['t'])
     if a.json: print(json.dumps(sonuc, ensure_ascii=False, indent=1)); return
     for r in sonuc:
-        print('%s  %s  [%s]  kart:%s' % (r['t'], r['b'], r['global'], ','.join(r['mevcut_kart']) or '—'))
+        print('%s  %s  [%s]  önem:%s/%s  bütçe:%d mevcut:%d açık:%d  kart:%s' % (r['t'], r['b'], r['global'], r['onem'], r['dunya'], r['butce'], r['mevcut_sayi'], r['acik'], ','.join(r['mevcut_kart']) or '—'))
         for x in r['adaylar']:
             print('    %-13s %-40s %-7s %s%s' % (x['tur'], x['ad'][:40], x['guven'], x['dayanak'], '  VAR:' + ','.join(x['var']) if x['var'] else ''))
     print('\n%d madde listelendi, %d aday.' % (len(sonuc), sum(len(r['adaylar']) for r in sonuc)))

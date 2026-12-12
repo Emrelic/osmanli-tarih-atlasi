@@ -202,6 +202,15 @@ O güne dek pilot kartlar `tur:"teknik-bilimsel"` + id öneki `nesne-` + `ic_not
 taşınacak" ile yazılır (toplu geçiş: `tur` alanını değiştirmek yeter). Dosya adı da
 `_EKOKUMA_DOSYA_ADLARI`na aynı oturumca eklenir.
 
+## 🔴 Kart bütçesi olayın önemiyle ölçeklenir (Emre, 12 Aralık 2026)
+Sabit "madde başına 1-2 kart" ve "devlet başına %10-15" tavanı **YOKTUR.** Önemsiz maddede 0 kart;
+dönüm noktasında (İstanbul'un Fethi, Amerika'nın keşfi, Fransız Devrimi, Magna Carta) ~20 kart;
+İkinci Viyana Kuşatması, Kanije savunması (Tiryaki Hasan Paşa + hikâyeler) gibilerde 2-3+ kart.
+`arac/ek_okuma_aday.py` bütçeyi `onem:`/`dunya:` alanlarından önerir (`butce()`): onem 5 + dünya ≥4 → 20 ·
+onem 5 + dünya 3 → 5 · onem 5 → 3 · onem 4 → 3 (dünya ≥3) / 2 · onem 3 → 1 · ≤2 → 0;
+`--onem-sirala` açığı (bütçe − mevcut kart) büyük maddeleri öne alır. Bütçe ÜST SINIRDIR, hedef değil:
+"bahsetmeye değer mi" testi ve çer-çöp yasağı aynen geçerli; kaynağı okunamayan konuya kart yazılmaz.
+
 ## Tespit sistemi — `arac/ek_okuma_aday.py` (modelsiz)
 ```
 py arac/ek_okuma_aday.py --kapsam [--yaz denetim/EK-OKUMA-KAPSAM-1212.md]      # global bazlı kapsam

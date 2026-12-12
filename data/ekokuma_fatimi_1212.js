@@ -18,14 +18,14 @@ window.EKOKUMA_FATIMI = [
   kaynak:"TDV İslâm Ansiklopedisi, 'CEVHER es-SIKILLÎ' (Ramazan Şeşen, c. 7, 1993, s. 456-457), islamansiklopedisi.org.tr/cevher-es-sikilli — tam metin okundu (12.12.2026); 'KÂHİRE' maddesi (islamansiklopedisi.org.tr/kahire) yalnız kuruluş cümlesi için okundu.",
   ic_not:"Atlas günü 6 Temmuz 969 (TDV ihsidiler/muiz-lidinillah); CEVHER maddesi aynı girişi '3 Temmuz 969' verir, KÂHİRE maddesi 'Şâban 358 (Temmuz 969)'; kart günü yazmaz, atlas kaydı kalır, çelişki hakemlenmedi. CEVHER maddesinde bazı yıllar 965 diye basılmış (Mısır yürüyüşü 969 olmalı); bu rakamlar karta alınmadı. Muiz'in Kahire'ye gelişi maddede 7 Ekim 974, atlasta 973 (Haziran); karta yazılmadı, CELISKI-DEFTERI adayı. Cevher'in ölüm günü (28 Ocak 992) yalnız TDV'ye dayanır, ikinci kaynak aranmadı." },
 
-{ id:"fatimi-ezher-kurulus-970", tur:"teknik-bilimsel",
+{ id:"fatimi-ezher-kurulus-970", tur:"nesne-teknik",
   baslik:"Ezher nasıl doğdu? Fâtımî Kahiresi'nin cuma camii",
   olay:["0970-04-04|Ezher Camii'nin temeli atıldı"],
   kisa:"Bugün dünyanın yaşayan en eski dinî eğitim kurumlarından sayılan Ezher, Kahire'nin ilk cuma camii olarak 970'te inşasına başlanan, 972'de açılan bir Fâtımî eseridir.",
   metin:"Ezher, halife Muiz'in emriyle Cevher es-Sıkıllî tarafından Kahire'nin cuma camii olarak yaptırıldı. TDV'ye göre inşaat Mart 970'te (Cemâziyelevvel 359) başladı, Haziran 972'de bitti ve ayın ilk cuma namazıyla ibadete açıldı. İlk kaynaklarda Musalla'l-Kāhire ve Câmiu'l-Kāhire diye geçer; 'Ezher' (çok parlak) adının Hz. Fâtıma'nın 'Zehra' lakabından esinlenerek verilmiş olabileceği ileri sürülür. Yapı bugünkünden küçüktü: avlu çevresinde revaklar, kıble yönünde beş nefli ibadet mekânı ve avlu kapısı üstünde tuğla bir minare vardı. Fâtımîler'den sonra Selâhaddin burada cuma namazını yasakladı.",
   kesinlik:"kesin",
   kaynak:"TDV İslâm Ansiklopedisi, 'EZHER' (1. Mimari, a-b), islamansiklopedisi.org.tr/ezher — ilgili bölüm okundu (12.12.2026); tarih çelişkisi için 'CEVHER es-SIKILLÎ' (Ramazan Şeşen, c. 7, 1993, s. 456-457), islamansiklopedisi.org.tr/cevher-es-sikilli.",
-  ic_not:"tur: nesne-teknik'e taşınacak (şimdilik teknik-bilimsel). Çelişki: atlas günü 4 Nisan 970 (CEVHER maddesinin 'temelleri atıldı' günü); EZHER maddesi inşaatın başlangıcını yalnız 'Cemâziyelevvel 359 (Mart 970)' diye verir, açılışı 22 Haziran 972 (7 Ramazan) verir — CEVHER maddesi 23 Haziran 972 Cuma der. Karta ay/yıl hassasiyeti yazıldı, gün yazılmadı. Ezher'in eğitim işlevi ve Fâtımî dönemindeki ders halkaları maddenin okunan kısmında ayrıntılı değil; karta girmedi. Maddenin sonraki (Memlük/Osmanlı/modern) bölümleri okunmadı." },
+  ic_not:"tur: nesne-teknik (EKOKUMA_TUR satırı bekliyor) (şimdilik teknik-bilimsel). Çelişki: atlas günü 4 Nisan 970 (CEVHER maddesinin 'temelleri atıldı' günü); EZHER maddesi inşaatın başlangıcını yalnız 'Cemâziyelevvel 359 (Mart 970)' diye verir, açılışı 22 Haziran 972 (7 Ramazan) verir — CEVHER maddesi 23 Haziran 972 Cuma der. Karta ay/yıl hassasiyeti yazıldı, gün yazılmadı. Ezher'in eğitim işlevi ve Fâtımî dönemindeki ders halkaları maddenin okunan kısmında ayrıntılı değil; karta girmedi. Maddenin sonraki (Memlük/Osmanlı/modern) bölümleri okunmadı." },
 
 { id:"fatimi-hakim-kayboluyor-1021", tur:"tartisma",
   baslik:"Hâkim'e ne oldu? Mukattam gecesinin üç yorumu",
