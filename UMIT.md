@@ -1,19 +1,20 @@
-# UMIT raporu — 12.12.2026 12:10 — UMIT 12 ARALIK (C:\atlas, makine koordinatörü, yeni oturum)
+# UMIT raporu — 12.12.2026 — UMIT 12 ARALIK (C:\atlas) — Dalga 1 Osmanlı B
 
 ## Yapılan (dal + commit)
-- Devralındı: GENEL.md (12.12 öğle dağıtımı) + önceki UMIT.md okundu. Yeni dal/commit yok.
-- devir.py olc (12:05): süren atlas süreci 0 · stash 0 · itilmemiş commit yok · 191 worktree.
+- origin/ek-okuma-d1-osmanli-b-1212 @60797d0d9 (taban ek-okuma-d1-osmanli-1212; main'e değil): 22 kart, 3 dosya (b1 8 kart, b2 14 kart, BORC +3 satır).
+- Kapsam: Viyana 1529 (1), Irakeyn 1534 (3), Malta 1565 (3), 1683 sefer kararı (1), 1914 ittifak (4), TBMM 1920 (4), Büyük Taarruz/İzmir (2), saltanat (2), Cumhuriyet (2).
+- node --check temiz, id çifti yok, metin ≤ 880 karakter, yayin_adayi:false. Kaynaklar açık erişim hakemli PDF (birebir okundu); TDV 403, aşılmadı.
 
-## Yarım (neden, nerede)
-- Yok. Önceki turlar (dort-madde, hakem-kalan, roma-teyit) uzakta; KASA kapısında, main'e inişi doğrulanmadı.
+## Yarım / borç (BORC-DEFTERI D-EKOKUMA-1212-10..12)
+- KARTSIZ: Viyana 1529 geri dönüş, Bağdat 1534 alınışı, halife seçimi — hakemli açık kaynak okunamadı.
+- Çözülmemiş kaynak çelişkileri ic_not'ta beyanlı; hiçbir kartta çift teyit yok. İzmir yangını kartı yalnız Türk akademik yazımına dayanıyor.
+- KASA: index.html yükleyici satırı + _EKOKUMA_DOSYA_ADLARI (EKOKUMA_D1_OSM_B1/B2) + nesne-ilk-tbmm-binasi kartı tur → nesne-teknik; denetle/paketle koşulmadı.
 
-## Yapılacak (GENEL.md'den UMIT görevi; hafif: Cmt mesai, ≤%25 CPU, ≤2 hafif ajan)
-1. Kaynak/PDF materyali toplama (atlas-kaynaklar, repoya girmez) — konu/ülke belirtilmedi.
-2. data/ekokuma* kapsam listesinden kaynaklı kart yazımı, kendi dalına — hangi devlet/liste belirtilmedi.
-- Başlamadım: konu seçimi MAC/HAVVA ile çakışmasın diye genel koordinatörden/Emre'den istenecek.
+## Yapılacak
+- Aday listesinde sıradaki Osmanlı açıkları (--onem-sirala) için yeni görev iste; eski UMIT görevleri (D-UMIT-1211-1 vb.) değişmedi.
 
 ## Emre'den beklenen
-- C-UMIT-1204-7 (191 worktree + 2 bozuk atlas-push-* silme), Cecora/musa-celebi/Pânîpet, D-UMIT-1211-1 (Magdala mükerreri) — değişmedi.
+- Değişmedi (worktree silme C-UMIT-1204-7, Cecora/musa-celebi/Pânîpet).
 
 ## Ölçülemeyen
-- Token kullanımı (get_usage aracı yok); Remote Control durumu; KASA kapısı sonucu.
+- KASA kapısı; kartların uygulamada render'ı; aday aracı Windows'ta PYTHONUTF8=1 ister.
