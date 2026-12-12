@@ -10,11 +10,24 @@ KASA 11 ARALIK-2'den bu rapor üzerinden devralındı. main = 2a1736f19 (11.12 1
 
 ## Yarım
 - 1211e yayın onayı bekliyor. Kuru kapının 0/0/0 sonucu önceki oturumun raporudur, bugün yeniden koşulmadı; push_kapisi itmeden önce zaten yeniden ölçer.
-- Eski dal tablosu sürüyor (salt okunur). main'de olmayan uzak dal 666 (son 7 günde yazılan 146; "149" bu dar sayımdı).
+
+## Uzak dal tablosu (12.12, main 2a1736f19'a göre, salt okunur; silme yok)
+main'in atası olmayan 666 dal:
+
+| Sınıf | Dal | Anlamı |
+|---|---|---|
+| İndi | 121 | 60'ı birleşince hiçbir şey değiştirmiyor, 61'inin bütün yamaları main'de |
+| Temiz fark | 198 | çatışmasız birleşir, main'de olmayan içerik taşıyor (117'si Aralık) |
+| Çatışmalı | 347 | birleşirse çatışır; eskidi mi yaşıyor mu tek tek ÖLÇÜLMEDİ (41'i Aralık) |
+
+9 Aralık kampanyalarından main'de olmayan data dosyası taşıyanlar (temiz fark dalı / böyle dosya):
+almanya 13/12 · kırım 11/4 · kafkasya 15/3 · timurlular 7/2 · hindistan 8/1 · venedik 7/1 · sahraaltı 4/2 · polonya 2/1 · japonya 2/1 · çin 2/1 · kore 1/2 · orta-asya 2/1 · roma (8 Aralık) 5/5.
+İçerik başka adla inmiş olabilir: ÖLÇÜLMEDİ. BORC-DEFTERI.md'de kırım, kafkasya, timurlular, hindistan ve sahraaltı dal adları arandı, kayıt çıkmadı. HAVVA yalnız Almanya/Rusya'yı ayıklıyor; ötekiler sahipsiz görünüyor.
+Ayrıca: safevi-b-yetim-1211 (4 madde, "İNCELENMEDİ" notlu) · arayuz-denetim-1211 (tek denetim dosyası).
 
 ## Yapılacak
 - Onay gelince: push kapısı, sonra canlı sürüm ölçümü.
-- Dal tablosu: indi / çatışmalı / temiz farklı. Silme yok.
+- Dal tablosunun çatışmalı bölümü dal dal okunmadı.
 - HAVVA'nın Almanya/Rusya toplu dalı (14 dal ayıklanıyor, 19:00 sonrası). Şimdi kapıya alınmaz.
 - worktree-havva-olcum-1212: origin'e gelince.
 
