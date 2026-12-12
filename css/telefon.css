@@ -124,6 +124,7 @@
   }
   /* Sekmeli yapıda ✕ yok (css/style.css); detay sekmesi sütunun tamamını alır. */
   #yanpanel.sekme-detay #olay-bilgi { border-top: none; }
+  #yanpanel.sekme-ek #olay-bilgi { border-top: none; }
   /* ✕ kaydırınca yerinde kalır (sticky), opak, 44 px; metin altından geçmez (sağ boşluk 56 px). */
   /* ✕ sağ BOŞLUĞA (padding) oturur, sarma yok: LAB 3. tur — sticky float satırları yeniden sarmıyor,
      kaydırınca metnin üstüne biniyordu. Negatif kenar boşluğu onu metin sütununun DIŞINA alır. */
