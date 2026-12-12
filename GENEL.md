@@ -46,3 +46,11 @@ Kapsam: yalnız atlas. LAB, UMIT, EMRELIC'e iş YOK. Remote Control kapalı oldu
 Hepsi kendi dalına push, main'e değil.
 
 **Mac:** koordinasyon, post-it kuyruğu, canlı bakış, D8a karşılaştırma, Antigravity brifi (Emre masaüstünde açar).
+
+
+## 12.12 öğle — MAKİNE DAĞITIMI GÜNCELLENDİ (Emre emri; genel koordinatör)
+- **Atlas makineleri: MAC · HAVVA · KASA · UMIT.** EMRELIC'e şimdilik DOKUNULMAZ (orada çocuk dersi var; arayuz-denetim-1211 işi Emre sonra açar). LAB'a iş yok (EczAsist).
+- **KASA:** push kapısı olarak devam eder (`main`e yalnız burası).
+- **HAVVA ve UMIT:** eczane mesaisinde (Pzt-Cmt 09-19) arka planda, makineyi kastırmayan hafif işler (≤%25 CPU, ≤2 hafif ajan, ağır koşu/indirme yok); 19:00 sonrası ve Pazar tam kaynak.
+- **MAC:** bol kullanılır; **koşu şimdilik yapılmaz** (Emre: "daha bir süre koşu yapmayalım"); asıl işler burada: post-it kuyruğu (#216-#225, 1 not = 1 oturum), ek okuma/ülke kampanyaları, D8a karşılaştırma, odak dalının tarayıcı sınaması, koşu öncesi materyal (kaynak) toplama.
+- UMIT atlas oturumu uyandir.py ile açılır; görevi hafif: kaynak/PDF materyali toplama (CLAUDE.md kaynak kuralı, `atlas-kaynaklar` klasörü, repoya girmez) ve ek okuma kapsam listesinden kart yazımı (kaynaklı, kendi dalına).
