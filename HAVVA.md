@@ -11,6 +11,9 @@
 - Dal origin/ek-okuma-iberya-1214 @38d11b76a: İspanya 7 + Portekiz 4 kart.
 - Dal origin/ek-okuma-fransa-ingiltere-1214 @abae8e5f6: Fransa 8 + İngiltere 8 kart.
 - Dal origin/ek-okuma-rusya-1214 @bff6e3487: Rusya (1917 öncesi) 6 kart. Gece toplamı 93 kart, 13 dosya; hepsinde aynı sınama ve aynı yükleyici borcu.
+- Dal origin/ek-okuma-hindistan-2-1214 @85140aaf6: Hindistan 8 kart. Dal origin/ek-okuma-italya-yunan-1214 @a097a2886: İtalya birleşmesi 7 + Yunanistan 4.
+- Dal origin/ek-okuma-japonya-1214 @dd79823c0: Japonya 7 + Kore 2. Gecenin genel toplamı 121 kart, 18 dosya (koordinatör emri ⑨ bitti).
+- Zayıf (⑨): Hindistan 1782-1802 kartları (1909 İngiliz antlaşma derlemesi), Tripoliçe (Yunan tarihçiler Türk makalesinden), Mesolongi, Şimabara, Ōnin, kılıç toplama, iki Kore kartı (birer kaynak).
 - Ç-HAVVA-1214-4 (ek-okuma-alman-1214 @b216bfc6f): Moriskolar, 4 Nisan 1609 karar günü, ilk ferman 22 Eylül 1609.
 - Zayıf kaynaklı yeni kartlar: Moğol dönemi (1914 Novgorod yıllığı çevirisi), XVI. Louis'nin idamı, imparatorluk 1804, Becket, 1833 tazminatı, Stephen dönemi, Ültimatom, Nunes, Selman Reis, Seydi Ali (birer kaynak).
 - 12.12'nin beş dalı origin'de: almanya-ayikla-1212, kampanya-ayikla-yok-1212, ek-okuma-d1-roma-b-1212,
@@ -21,6 +24,8 @@
 
 ## Yapılacak
 - Kaynak bulunamadığı/okunamadığı için yazılmayan: Cádiz Anayasası, Ayacucho, Tomar 1581; 1721 Rus imparatorluğu, 1881 suikastı, Yaroslav'ın vasiyeti, 1362, 1502, 1514; Wassy 1562, Anagni/Tapınakçılar, Crécy/Poitiers, Caxton, Somme (403), Encyclopédie (403).
+- ⑨'da yazılmayan: Sakız 1822 (yalnız Osmanlı kaynağı okunabildi, kart çıkarıldı), Navarin, Kapodistrias suikastı, Nagashino, Sekigahara, Meiji 1868; taranan dosyalarda atlas maddesi olmayanlar: Bengal 1905, Amritsar 1919, Tuz Yürüyüşü, 1943 kıtlığı, Hangul, 1636 Qing istilası, Ganghwa 1876, Kraliçe Min, 1919 Mart.
+- Atlas-kaynak gün farkı: 47 Ronin 1703-03-20, kaynakta baskın 30 Ocak 1703 (atlas günü doğrulanamadı); Seringapatam 1792 17/18 Mart; Salbai OCR 17 Mart, atlas 17 Mayıs. Kart ic_not'larında yazılı.
 - Atlas günü önerisi (veri değişmedi): Novgorod 1136-01-01, yıllıkta hapis 28 Mayıs, çıkarılış 15 Temmuz 1136; Potosí 1545-01-01, kaynakta Nisan 1545.
 - İtalya/Venedik/Macaristan UMIT'te; HAVVA yazmadı.
 - Başlığı kaynağa göre abartılı iki Lehistan maddesi: Nihil novi 1505 ('kral tek başına kanun koyamaz'), Hadiach 1658 ('federasyona bağladı'; hiç uygulanmadı).
