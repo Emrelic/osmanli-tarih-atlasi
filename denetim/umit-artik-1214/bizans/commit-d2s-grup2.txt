@@ -1,0 +1,3 @@
+D2S-ACIK-1114 UMIT 2. grup: Patara(-0166), Cenova/Brindisi/Aricia(0493), Coba(0613), Tedmur(634), Aror(712), Sana(746) madde/yer-taraf adi; Charax, Karna, Isfahan dogrulanamadi
+
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>

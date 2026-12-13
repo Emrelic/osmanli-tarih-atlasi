@@ -1,0 +1,5 @@
+BALKAN-1114c(2): Venedik bitisi — Sibenik 1357-12-14 (Treccani 14 dicembre yeniden okundu), Split 1357-01-01 (yalniz yil teyitli), 2 yeni madde
+
+Sibenik: «rimane sino al 1357, distaccandosi il 14 dicembre» ⇒ venedik eksklav bitis + macaristan baslangic 1357-12-14. Split: iki kaynak yil 1357, gun yok ⇒ 1357-01-01 [yalniz yil teyitli; gun teyitsiz], beyanli yil-temsili borc; Zadar 1358-02-18 Split'e uygulanmadi. Zadar/Dubrovnik maddeleri degismedi. Maddeler olaylar_2s_0918.js + olay_taraf.js. denetle kosturulmadi.
+
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
