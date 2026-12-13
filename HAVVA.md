@@ -1,15 +1,15 @@
 # HAVVA raporu — 14.12.2026 gece — HAVVA 14 ARALIK (C:\atlas; önceki: HAVVA 12 ARALIK ve C:\eczane-rc oturumu, ikisi de devretti)
 
 ## Yapılan (YEREL, itme onayı Emre'den bekleniyor)
-- Dal worktree-ek-okuma-alman-1214 @4b3c28a76: Almanya/Habsburg 16 ek okuma kartı (data/ekokuma_alman_habsburg_1214.js).
-  Hepsi yayin_adayi:false; olgular indirilen ham metinden okundu; şema, 900 karakter, id ve olay bağı sınandı.
-  denetle/paketle koşmadı; yükleyici satırı (_EKOKUMA_DOSYA_ADLARI) yok, siteye bağlı değil.
+- Dal worktree-ek-okuma-alman-1214: 34 ek okuma kartı, 4 dosya (data/ekokuma_<ad>_1214.js):
+  alman_habsburg 16 · lehistan 8 · isvec 4 · hollanda 6. Hepsi yayin_adayi:false; ham metinden; şema, 900 karakter, id, olay bağı sınandı.
+  denetle/paketle koşmadı; yükleyici satırları (_EKOKUMA_DOSYA_ADLARI) yok, siteye bağlı değil (KASA borcu).
+- Zayıf kaynaklı kartlar (ic_not'ta beyanlı): 3 Mayıs (Wikisource çevirisi), Legnica (yazar adı bulunamadı), Hollanda NNBW (1911-1924, tek kaynak).
 - Defter satırları aynı dalda: Ç-HAVVA-1214-1 (Rudolf'un seçildiği gün: 29 Eylül ↔ 1 Ekim 1273), B-HAVVA-1214-1 (TDV ve HLS 403).
 - 12.12'nin beş dalı origin'de: almanya-ayikla-1212, kampanya-ayikla-yok-1212, ek-okuma-d1-roma-b-1212,
   ekokuma-bes-devlet-1212, worktree-havva-olcum-1212 (KASA'ya 14.12 gecesi bildirildi, cevap gelmedi).
 
 ## Yarım
-- Lehistan (8-12 kart) ve İsveç + Hollanda (11-18 kart): iki Sonnet alt ajanı yazıyor; koordinatör inceleyip commit'leyecek.
 - B-HAVVA-1212-2: kampanya dalındaki 83 kayıt teyitsiz; teyitsiz siteye BAĞLANMAZ.
 
 ## Yapılacak
