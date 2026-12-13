@@ -14070,6 +14070,7 @@ var _EKOKUMA_DOSYA_ADLARI = [
   "ekokuma_antlasma6",  // window.EKOKUMA_ANTLASMA6 — Osmanli disi antlasmalar <1700 (EKO-ANTLASMA-2)
   "ekokuma_camitarz",   // window.EKOKUMA_CAMITARZ — cami mimarisi tarzlari (EKO-VEZIR, 0064/20)
   "ekokuma_tamamla",    // window.EKOKUMA_TAMAMLA — 0052 yarim kalanlar (EKO-TAMAMLA)
+  "ekokuma_fatimi_1212", "ekokuma_nesne_fetih_1212", "ekokuma_fetih2_1212", "ekokuma_roma_antik_1212", "ekokuma_roma_bizans_1212", "ekokuma_d1_osm_a_1212", "ekokuma_d1_osm_b1_1212", "ekokuma_d1_osm_b2_1212",   // ek-okuma-tespit + d1 pilot kartları (12 Aralık)
   "ekokuma_rusiran",    // window.EKOKUMA_RUSIRAN — Rusya-İran ilişkileri, 0059/7
   "ekokuma_baslik_oneri", // window.EKOBASLIK_ONERI — {id: başlık}, DİZİ DEĞİL, havuza girmez (0057/6)
   "ekokuma_bag_oneri",   // window.EKOBAG_ONERI — {id: olay[]}, DİZİ DEĞİL (0057/6 ilgililik)
@@ -14377,6 +14378,10 @@ var EKOKUMA_TUR = {
   // veri-büyük" — burada yalnız (a) yapıldı, içerik AYRI iş).
   "tartisma":        { etiket: "💬 Tartışma",        kaynak: function () { return _ekHavuz(); } },
   "teknik-bilimsel": { etiket: "🔬 Teknik / Bilimsel", kaynak: function () { return _ekHavuz(); } },
+  "nesne-teknik": { etiket: "⚙ Nesne / Teknik", kaynak: function () { return _ekHavuz(); } },   // EK-OKUMA.md §④ (kartlar şimdilik tur:"teknik-bilimsel")
+  "hanedan": { etiket: "👑 Hanedan", kaynak: function () { return _ekHavuz(); } },
+  "kavram": { etiket: "💡 Kavram", kaynak: function () { return _ekHavuz(); } },
+  "hukuk-kurum": { etiket: "⚖️ Hukuk / Kurum", kaynak: function () { return _ekHavuz(); } },
   // 🆕 6 Ekim 2026 — paket 0084 / H-0004, Emre: *"okçuluk, cirit, güreş,
   // atçılık — tüm sporla alâkalı maddeler SPOR; kültür-sanat ile alâkalı
   // olanlar KÜLTÜR SANAT"* · ve aynı gün: *"mimari ile ilgili kartlara MİMARİ
@@ -14709,6 +14714,14 @@ function ekAkordeonKur(kutu, satirlar) {
     });
     kutu.appendChild(sat);
   });
+  // Üçüncü sekme (Ek okuma): ek okuma TÜRÜ olmayan satırlar (kartvizit/kişi) o sekmede gizlenir; sayı sekmeye yazılır.
+  var _ekSay = 0;
+  kutu.querySelectorAll(".ek-ak-satir").forEach(function (el) {
+    var ek = !!EKOKUMA_TUR[el.getAttribute("data-tur")];
+    el.classList.toggle("ek-ak-ekdisi", !ek);
+    if (ek) _ekSay++;
+  });
+  if (window.sekmeEkSayiGuncelle) window.sekmeEkSayiGuncelle(_ekSay);
   _ekAkordeonAc(-1);
 }
 function _ekAkordeonAc(i) {
@@ -18227,16 +18240,23 @@ function enYakinOlayBul(gi) {
 // geçince detay o anki maddeyi gösterir. Masaüstü ve telefon AYNI yapıyı kullanır (yerleşim CSS'te ayrı).
 (function sekmeKur() {
   var yp = document.getElementById("yanpanel");
-  var bl = document.getElementById("sekme-liste"), bd = document.getElementById("sekme-detay");
+  var bl = document.getElementById("sekme-liste"), bd = document.getElementById("sekme-detay"), be = document.getElementById("sekme-ek");
   if (!yp || !bl || !bd) return;
-  var durum = "liste";
+  var durum = "liste", ekSay = 0;
   function uygula() {
     yp.classList.toggle("sekme-liste", durum === "liste");
     yp.classList.toggle("sekme-detay", durum === "detay");
+    yp.classList.toggle("sekme-ek", durum === "ek");
     bl.setAttribute("aria-selected", String(durum === "liste"));
     bd.setAttribute("aria-selected", String(durum === "detay"));
+    if (be) be.setAttribute("aria-selected", String(durum === "ek"));
   }
-  window.sekmeDetayMi = function () { return durum === "detay"; };
+  function ekBaslikYaz(n) {
+    var bs = document.getElementById("sekme-ek-baslik"), ob = document.getElementById("ob-baslik");
+    if (bs) bs.textContent = "📚 " + (ob ? ob.textContent : "") + " — " + n + " ek okuma";
+  }
+  // Ek okuma sekmesi Detay'ın kardeşidir: ⏮/⏭/oynat orada da maddeyi ilerletir.
+  window.sekmeDetayMi = function () { return durum === "detay" || durum === "ek"; };
   window.sekmeListeAc = function () {
     durum = "liste"; uygula();
     setTimeout(function () {
@@ -18251,6 +18271,24 @@ function enYakinOlayBul(gi) {
       if (!odakGezintiAktif() && typeof suankiOlayI === "number" && suankiOlayI >= 0 && olaylar[suankiOlayI]) obGoster(olaylar[suankiOlayI]);
     } catch (e) { /* detay boş kalır: "bir madde seçin" iletisi */ }
   };
+  // Ek okuma sekmesi: kart yoksa (ekSay 0) açılmaz. Veri tembel yüklenir — ilk obGoster'in
+  // ekOkumaMerakYukle'si gelince sekmeEkSayiGuncelle sekmeyi canlandırır (ana yüke eklenmedi).
+  window.sekmeEkAc = function () {
+    if (!be || ekSay < 1) return;
+    durum = "ek"; uygula(); ekBaslikYaz(ekSay);
+  };
+  window.sekmeEkSayiGuncelle = function (n) {
+    ekSay = n;
+    if (!be) return;
+    be.classList.toggle("sekme-gri", n < 1);
+    be.setAttribute("aria-disabled", String(n < 1));
+    be.title = n < 1 ? "Bu maddeye bağlı ek okuma kartı yok" : n + " ek okuma kartı";
+    be.innerHTML = "📚 Ek okuma" + (n > 0 ? ' <span class="sekme-say">(' + n + ")</span>" : "");
+    if (durum === "ek") {
+      if (n < 1) { durum = "detay"; uygula(); }           // kartsız maddeye geçildi: Detay'a düş
+      else ekBaslikYaz(n);
+    }
+  };
   // Liste satırına tıklama (Osmanlı, odak devleti, birleşik liste — hepsi #olay-listesi altında) → Detay sekmesi.
   // Satırın kendi işleyicisi (olayaGit/detay) ÖNCE çalışır; çoklu seçim tuşları ve bağlantı/düğmeler hariç.
   var ol = document.getElementById("olay-listesi");
@@ -18262,6 +18300,16 @@ function enYakinOlayBul(gi) {
   });
   bl.addEventListener("click", window.sekmeListeAc);
   bd.addEventListener("click", function () { window.sekmeDetayAc(false); });
+  if (be) be.addEventListener("click", window.sekmeEkAc);
+  // Klavye: ←/→ sekmeler arasında (gri sekme atlanır); Enter/Boşluk düğmenin kendi tıklamasıdır.
+  document.getElementById("sekme-bar").addEventListener("keydown", function (e) {
+    if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+    var sira = [bl, bd, be].filter(function (b) { return b && b.getAttribute("aria-disabled") !== "true"; });
+    var i = sira.indexOf(document.activeElement);
+    if (i < 0) return;
+    var h = sira[(i + (e.key === "ArrowRight" ? 1 : sira.length - 1)) % sira.length];
+    e.preventDefault(); h.focus(); h.click();
+  });
   uygula();
 })();
 
