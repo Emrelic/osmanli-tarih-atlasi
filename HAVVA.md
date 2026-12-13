@@ -1,3 +1,29 @@
+# HAVVA — DEVAM NOTU — 14.12.2026 00:10 (C:\eczane-rc oturumu; bağlamı %62 dolu, kart işine BAŞLAMADI)
+
+C:\atlas'ta açılacak temiz oturum buradan devam eder. Altta 12.12 raporu aynen duruyor.
+
+## Ölçüm (14.12 00:05)
+- CPU %17-31 (5 ölçüm) · boş RAM 13,7 / 23,7 GB · Atlas süreci yok · eczane öncelik bekçisi çalışmıyor.
+- Eczane programları AÇIK (BotanikEczane, Medula, Otomatik, Tarama, Bildirim, Medicine). EczAsist oturumu ("Git pull son hali") boşta; son kaydı 13.12 21:39.
+
+## 1 · İtme (Emre onayı yeni oturumun ekranında istenir)
+Beş dal YALNIZ HAVVA diskinde (origin'de yok, 14.12'de ls-remote ile bakıldı). Koordinatörün listesinde dördü var; beşincisi unutulmasın:
+- almanya-ayikla-1212 @21627e4b0 (16 dosya, +1768) · kampanya-ayikla-yok-1212 @20cad4fb8 (24 dosya, +1252)
+- ek-okuma-d1-roma-b-1212 @c163b3103 (14 dosya, +1409) · ekokuma-bes-devlet-1212 @a4897c956 (7 dosya, +268)
+- worktree-havva-olcum-1212 @4be27dd62 (ölçüm betiği + rapor)
+İlk dördünün farkında anahtar/token kalıbı arandı: 0. Denetle koşmadı. kampanya dalındaki 83 kayıt teyitsiz (B-HAVVA-1212-2): itilebilir, siteye BAĞLANMAZ.
+
+## 2 · Almanya / Habsburg ek okuma kartları (başlanmadı)
+- Kurallar (koordinatör, 14.12): kota olayın önemine göre · önemsiz konuya kart yok · kart 2-4 cümle · kesinlik: zorunlu · yayin_adayi:false · kendi dalına commit, main'e push yok.
+- Araç ve şema: origin/ek-okuma-tespit-1212 @1d737ac7d (arac/ek_okuma_aday.py, önem bütçesi). Kapsam: c163b3103:denetim/EK-OKUMA-KAPSAM-1212.md.
+- Kapsam tablosundaki kartı az dosyalar (sayılar 12.12 tablosundan, sütun başlıklarına oradan bak): SINIR_ALMANYA_1919_1949, SINIR_ALMANYA_1866, ALMAN_HABSBURG_EK, ALMANYA, HABSBURG_A, COK_HABSBURG.
+- Başlamadan bak: origin/habsburg-1209 @459a10aa3 ve almanya-ayikla-1212 (mükerrer kart olmasın).
+
+## Sınır
+- 14.12 saat 09:00'a kadar; eczane işi önceliklidir, yükü artarsa dur. 09:00-19:00 yalnız hafif iş.
+
+---
+
 # HAVVA raporu — 12.12.2026 15:43 — HAVVA 12 ARALIK (C:\atlas, ref 48ccd1)
 
 ## Yapılan (beşi de YEREL; itme Emre onayı bekliyor; hiçbirinde denetle/paketle koşmadı, hiçbiri siteye bağlı değil)
