@@ -8,6 +8,11 @@
 - Zayıf kaynaklı kartlar (ic_not'ta beyanlı): 3 Mayıs (Wikisource çevirisi), Legnica (yazar adı bulunamadı), Hollanda NNBW (1911-1924, tek kaynak).
 - Defter satırları aynı dalda: Ç-HAVVA-1214-2 (İsveç 1768: kral çekilmedi, tehdit etti), Ç-HAVVA-1214-3 (Wisselbank Avrupa'nın ilki değil),
   Ç-HAVVA-1214-1 (Rudolf'un seçildiği gün: 29 Eylül ↔ 1 Ekim 1273), B-HAVVA-1214-1 (TDV ve HLS 403).
+- Dal origin/ek-okuma-iberya-1214 @38d11b76a: İspanya 7 + Portekiz 4 kart.
+- Dal origin/ek-okuma-fransa-ingiltere-1214 @abae8e5f6: Fransa 8 + İngiltere 8 kart.
+- Dal origin/ek-okuma-rusya-1214 @bff6e3487: Rusya (1917 öncesi) 6 kart. Gece toplamı 93 kart, 13 dosya; hepsinde aynı sınama ve aynı yükleyici borcu.
+- Ç-HAVVA-1214-4 (ek-okuma-alman-1214 @b216bfc6f): Moriskolar, 4 Nisan 1609 karar günü, ilk ferman 22 Eylül 1609.
+- Zayıf kaynaklı yeni kartlar: Moğol dönemi (1914 Novgorod yıllığı çevirisi), XVI. Louis'nin idamı, imparatorluk 1804, Becket, 1833 tazminatı, Stephen dönemi, Ültimatom, Nunes, Selman Reis, Seydi Ali (birer kaynak).
 - 12.12'nin beş dalı origin'de: almanya-ayikla-1212, kampanya-ayikla-yok-1212, ek-okuma-d1-roma-b-1212,
   ekokuma-bes-devlet-1212, worktree-havva-olcum-1212 (KASA'ya 14.12 gecesi bildirildi, cevap gelmedi).
 
@@ -15,6 +20,9 @@
 - B-HAVVA-1212-2: kampanya dalındaki 83 kayıt teyitsiz; teyitsiz siteye BAĞLANMAZ.
 
 ## Yapılacak
+- Kaynak bulunamadığı/okunamadığı için yazılmayan: Cádiz Anayasası, Ayacucho, Tomar 1581; 1721 Rus imparatorluğu, 1881 suikastı, Yaroslav'ın vasiyeti, 1362, 1502, 1514; Wassy 1562, Anagni/Tapınakçılar, Crécy/Poitiers, Caxton, Somme (403), Encyclopédie (403).
+- Atlas günü önerisi (veri değişmedi): Novgorod 1136-01-01, yıllıkta hapis 28 Mayıs, çıkarılış 15 Temmuz 1136; Potosí 1545-01-01, kaynakta Nisan 1545.
+- İtalya/Venedik/Macaristan UMIT'te; HAVVA yazmadı.
 - Başlığı kaynağa göre abartılı iki Lehistan maddesi: Nihil novi 1505 ('kral tek başına kanun koyamaz'), Hadiach 1658 ('federasyona bağladı'; hiç uygulanmadı).
 - Almanya'da kartsız kalan: ABD 1917 (başlanmadı), Kongo Konferansı 1884 (HTTP 429), Morgarten 1315 (HLS 403).
 - roma-b-1212 ile roma-c-1213 ÖLÇÜLDÜ: c, b'yi içermiyor. b'de olup c'de olmayan 2 dosya var (ekokuma_roma_antik_b_1212, ekokuma_roma_bizans_b_1212);
@@ -26,5 +34,6 @@
 - Eski worktree'leri silme kararı (164 worktree; atlas-w-m3k ve atlas-w-motor3 silinmemeli).
 
 ## Ölçülemeyen
+- TDV OKUNMADI: HAVVA'da Claude eklentili Chrome açık değildi, tarayıcı seçilmedi.
 - Haftalık token (get_usage aracı bu oturumda yok). 
 - ek_okuma_aday.py Windows'ta PYTHONUTF8=1 olmadan çöküyor (subprocess cp1254); ek-okuma-tespit-1212 dalında düzeltilmeli.
