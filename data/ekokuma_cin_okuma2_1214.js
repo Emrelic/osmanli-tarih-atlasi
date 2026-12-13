@@ -102,7 +102,7 @@ window.EKOKUMA_CIN_OKUMA2 = [
   kaynak:"OKUNDU (14 Aralık 2026, yeniden): Şirinay Aziz, \"Kubilay Han'ın Maliye Nazırı Ahmed ve Reformları\", Belleten 89/315 (Ağustos 2025), 451-479 (DergiPark article-file/5118719; s. 473-474 ve 'Sonuç' okundu; Yuanshi, Yeni Yuan Yıllığı, Reşîdüddîn Câmiu't-Tevârîh ve Marco Polo'ya atıfla — hiçbiri birincil olarak okunmadı).",
   ic_not:"Düzeltme: 'bakır çekiç' → 'tunç çekiç' (makale 'tunçtan'); 'yirmi yıl' makalede açık (1262-1282). Çin kaynakları ile Reşîdüddîn/Marco Polo suikastın seyri ve sebebinde ayrışır: Polo sebebi Çinlilerle Semu (Moğol, Müslüman, Hıristiyan) yöneticiler arasındaki gerginliğe bağlar ve olay sırasında orada bulunduğunu söyler. Hepsi Ahmed'in düşmanlarının veya tepkinin sesidir; 'Ahmed haksız mıydı' hakem kararı VERİLMEDİ. Wang'ın idamdaki sözü Yuan Yıllığı'ndan aktarılır. Kronolojide madde YOK (olay_oneri). Ay: Mart 1282 (makale); Yuan takvimi gün çevirisi yapılmadı." },
 
-{ id:"cin-yeh-lu-chu-tsai-1229-kurultay", tur:"kisi",
+{ id:"cin-yeh-lu-chu-tsai-1229-kurultay", tur:"kimdir",
   baslik:"Yeh-lu Ch'u-ts'ai: Moğollara yağma yerine vergiyi öğütleyen Liao asıllı vezir",
   olay:["1229-01-01|Ögedey Kodege kurultayında büyük han oldu"],
   kisa:"Yeh-lu Ch'u-ts'ai, yağmanın yerine vergiyi öneren, 1229 kurultayında Ögedey'in han seçilmesini destekleyen Liao soylu bir Çinli vezirdi. Anlatılan vergi hesapları onun kendi hesabıdır.",

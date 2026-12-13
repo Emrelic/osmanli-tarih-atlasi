@@ -219,7 +219,7 @@ window.EKOKUMA_D1_OSM_B4 = [
 
 // ── g) 1327-01-01 · İLK OSMANLI AKÇESİ ──────────────────────────────────────
 
-{ id:"nesne-ilk-osmanli-akcesi-yili-1326-1327-osman-bey", tur:"teknik-bilimsel",
+{ id:"nesne-ilk-osmanli-akcesi-yili-1326-1327-osman-bey", tur:"nesne-teknik",
   baslik:"İlk Osmanlı akçesi: 1326 mı, 1327 mi — ve Osman Bey'in sikkesi var mı?",
   olay:["1327-01-01|İlk Osmanlı akçesinin basılması"],
   kisa:"Okunan üç hakemli makale ilk bağımsız Osmanlı akçesini 1326'ya koyar; atlas 1327 yazar. Osman Bey adına, yeri ve tarihi olmayan bir akçeden de söz edilir.",

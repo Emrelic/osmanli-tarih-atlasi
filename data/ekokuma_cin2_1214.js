@@ -84,7 +84,7 @@ window.EKOKUMA_CIN2_1214 = [
   kaynak:"OKUNDU (14 Aralık 2026): Salih Işık, “Afyon Savaşlarından 1911 Xinhai Devrimine: Yüz Gün Reformlarının Önemi”, DEÜ Edebiyat Fakültesi Dergisi 12/1 (2025), 40-63, s. 57-58 (DergiPark article-file/4012033). Dillon (2016), Yolaç (2016), Keay (2020) atıfları OKUNMADI, dipnottan.",
   ic_not:"Makale patlamanın yerini ve ‘isim listesi’nin ayrıntısını vermez; yalnız Wuchang'ın 10 Ekim 1911'de başladığını ve Qing'in çöküşünün 12 Şubat 1912'de olduğunu yazar. Tek ikincil kaynak, çift teyit yok. ATLAS DÜZELTME ADAYI: KRONOLOJI_CIN'de 1911-05-09 maddesinden sonra 1912-02-15'e geçilir; Wuchang Ayaklanması (10 Ekim 1911) ve Qing'in tahttan çekilmesi (12 Şubat 1912) için madde görünmedi. Bu iki gün Işık'tan alınıp ikinci kaynakla teyit edilmeden atlasa yazılmamalıdır." },
 
-{ id:"nesne-cin-zheng-he-hazine-filosu-olculeri", tur:"teknik-bilimsel",
+{ id:"nesne-cin-zheng-he-hazine-filosu-olculeri", tur:"nesne-teknik",
   baslik:"Zheng He'nin hazine filosu: 208 gemi, 27 binden fazla kişi",
   olay:["1405-07-11|Zheng He'nin ilk deniz seferi başladı"],
   kisa:"Parlakyiğit'in aktardığına göre 1405'teki ilk sefer 208 gemiyle çıktı ve 27 binden fazla kişi taşıdı; en büyük hazine gemilerinin 146 metre olduğu söylenir, ama bu ölçü tartışmalıdır.",
