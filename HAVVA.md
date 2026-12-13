@@ -1,8 +1,8 @@
 # HAVVA raporu — 14.12.2026 gece — HAVVA 14 ARALIK (C:\atlas; önceki: HAVVA 12 ARALIK ve C:\eczane-rc oturumu, ikisi de devretti)
 
 ## Yapılan (origin'de; Emre 14.12 bu oturumda her parçada itmeyi onayladı)
-- Dal origin/ek-okuma-alman-1214 @4bddd894d: 34 ek okuma kartı, 4 dosya (data/ekokuma_<ad>_1214.js):
-  alman_habsburg 16 · lehistan 8 · isvec 4 · hollanda 6. Hepsi yayin_adayi:false; ham metinden; şema, 900 karakter, id, olay bağı sınandı.
+- Dal origin/ek-okuma-alman-1214 @547fee323: 40 ek okuma kartı, 4 dosya (data/ekokuma_<ad>_1214.js):
+  alman_habsburg 22 · lehistan 8 · isvec 4 · hollanda 6. Hepsi yayin_adayi:false; ham metinden; şema, 900 karakter, id, olay bağı sınandı.
   denetle/paketle koşmadı; yükleyici satırları (_EKOKUMA_DOSYA_ADLARI) yok, siteye bağlı değil (KASA borcu).
 - Zayıf kaynaklı kartlar (ic_not'ta beyanlı): 3 Mayıs (Wikisource çevirisi), Legnica (yazar adı bulunamadı), Hollanda NNBW (1911-1924, tek kaynak).
 - Defter satırları aynı dalda: Ç-HAVVA-1214-1 (Rudolf'un seçildiği gün: 29 Eylül ↔ 1 Ekim 1273), B-HAVVA-1214-1 (TDV ve HLS 403).
@@ -13,10 +13,11 @@
 - B-HAVVA-1212-2: kampanya dalındaki 83 kayıt teyitsiz; teyitsiz siteye BAĞLANMAZ.
 
 ## Yapılacak
-- Almanya'da kartsız kalan önemli maddeler: 1803 Reichsdeputationshauptschluss, 1815 Alman Konfederasyonu, 1866 Prag Barışı,
-  Planck 1900, Einstein 1915, Belçika 1914, ABD 1917, Kongo Konferansı 1884 (kaynak HTTP 429 verdi), Morgarten 1315 (HLS 403).
-- ek-okuma-d1-roma-b-1212 ile ek-okuma-d1-roma-c-1213 örtüşmesi ölçülmedi.
-- m-008898 (Sırbistan, Malcolm/Uğurlu) çelişkisi CELISKI-DEFTERI.md'de yok (main'de arandı: 0); satırı açılmalı.
+- Almanya'da kartsız kalan: ABD 1917 (başlanmadı), Kongo Konferansı 1884 (HTTP 429), Morgarten 1315 (HLS 403).
+- roma-b-1212 ile roma-c-1213 ÖLÇÜLDÜ: c, b'yi içermiyor. b'de olup c'de olmayan 2 dosya var (ekokuma_roma_antik_b_1212, ekokuma_roma_bizans_b_1212);
+  ikisi de alınmalı. Deneme birleştirmesinde tek çatışma BORC-DEFTERI.md. 2 kartta tur alanı farklı (b: teknik-bilimsel; c: nesne-teknik / kavram).
+  b'nin iki _b dosyasının yükleyici satırı c'de yok.
+- m-008898 çelişkisi zaten yazılı: Ç35, origin/worktree-koordinator-kurali-1211 @cfd5bf6c3; main'e inmemiş. Yeni satır açılmadı.
 
 ## Emre'den beklenen
 - Eski worktree'leri silme kararı (164 worktree; atlas-w-m3k ve atlas-w-motor3 silinmemeli).
