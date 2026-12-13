@@ -139,6 +139,13 @@ sabitli; sürüm değişikliği bilinçli yapılır).
   Bulut kilitleri görmez; başka makinenin dosyasına yazmaz. Bitmeden commit + push şart (konteyner
   geçici); push 403 ise GitHub bağlantısı Emre'den istenir. KASA `origin/claude/*` dallarını ayrı
   worktree'de inceler, push kapısından geçirir, dalı siler; bir günden eski bulut dalı Emre'ye bildirilir.
+- 🔴 **Bağlam dolunca hemen devir** (Emre, 14 Aralık 2026 — koordinatör ve makine oturumları): bağlam
+  ~%80'e gelince ya da dolunca oturum işi bırakmaz, **hemen** şunu yapar: ① devir raporunu yazar
+  (`devir.py yaz <AD> dosya`; yarım iş ve çelişki `BORC-DEFTERI.md`ye "DEVAM NOTU" olarak) ② diğer koordinatör
+  oturumlara (genel koordinatör ve ilgili makine) durumu mesajla bildirir: hangi dal/commit, ne yarım, yeni
+  oturumun adı ③ yeni oturumu **`<MAKİNE ADI> <o günün günü> <AY>`** adıyla (ör. `EMRELIC 14 ARALIK`) açtırır:
+  kayıtlı makinede `uyandir.py uyandir <AD>`, kayıtlı değilse ya da yerel makinedeyse Emre'den `/devir makine <AD>` ister
+  ④ yeni oturum devri okuyup devralınca eski oturum emekli olur; açılışı yapılamayan devir "Emre'den beklenen"e yazılır.
 - 🔴 **Koşu biter bitmez iniş ve yayın** (Emre, 1 Kasım 2026): koşu bitince aynı oturum
   beklemeden `KOSU-YAYIN.md` iniş zincirini başlatır ve push kapısına kadar götürür; kimseden
   onay beklemez. (Koşu 31: bitiş 05:13, iniş 12:50 — 7,5 saat boş geçti.)
