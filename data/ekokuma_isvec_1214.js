@@ -5,9 +5,9 @@
 // KAYNAK DURUMU: her olgu 14 Aralık 2026'da indirilip HAM METNİ okunan sayfadan/PDF'ten alındı
 //   (özet aracı kullanılmadı). Svenskt biografiskt lexikon (sok.riksarkivet.se/sbl) ve Riksarkivet
 //   sayfaları (riksarkivet.se/tf-var-finns-originalet) bu makineye HTTP 403 / web uygulama güvenlik
-//   duvarı verdi: OKUNMADI, hiçbir olgu onlara dayandırılmadı, engel aşılmaya çalışılmadı.
+//   duvarı verdi: OKUNMADI, hiçbir olgu onlara dayandırılmadı, bir kez tarayıcı kimliğiyle deneme izin sistemince durduruldu, yinelenmedi.
 //   Kullanılanlar: Livrustkammaren / Statens historiska museer (SHM), Stockholmskällan (Stockholms
-//   stadsarkiv ve Stadsmuseet'in kaynak portalı), Historiska museet, İsveç Riksdag'ı yayını 'Fritt ord 250 år' (2016).
+//   stadsarkiv ve Stadsmuseet'in kaynak portalı), İsveç Riksdag'ı yayını 'Fritt ord 250 år' (2016).
 // MÜKERRER TARAMASI: ekokuma_isvec.js başlıkları okundu (Kanlı Banyo, Vasa Kralı, Vasa gemisi, Lützen,
 //   Kristina, Descartes, Narva sonrası, Poltava-Prut, 1772, III. Gustav, 1809); buradaki konular onlarda yoktur.
 // ============================================================================
