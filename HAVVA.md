@@ -6,12 +6,12 @@ C:\atlas'ta açılacak temiz oturum buradan devam eder. Altta 12.12 raporu aynen
 - CPU %17-31 (5 ölçüm) · boş RAM 13,7 / 23,7 GB · Atlas süreci yok · eczane öncelik bekçisi çalışmıyor.
 - Eczane programları AÇIK (BotanikEczane, Medula, Otomatik, Tarama, Bildirim, Medicine). EczAsist oturumu ("Git pull son hali") boşta; son kaydı 13.12 21:39.
 
-## 1 · İtme (Emre onayı yeni oturumun ekranında istenir)
-Beş dal YALNIZ HAVVA diskinde (origin'de yok, 14.12'de ls-remote ile bakıldı). Koordinatörün listesinde dördü var; beşincisi unutulmasın:
+## 1 · İtme: YAPILDI (14.12; Emre bu oturumda onayladı; ls-remote ile beşi de doğrulandı)
+Beş dal origin'de, main'e dokunulmadı. Alttaki 12.12 raporunun "itme onayı bekliyor" satırları eskidi:
 - almanya-ayikla-1212 @21627e4b0 (16 dosya, +1768) · kampanya-ayikla-yok-1212 @20cad4fb8 (24 dosya, +1252)
 - ek-okuma-d1-roma-b-1212 @c163b3103 (14 dosya, +1409) · ekokuma-bes-devlet-1212 @a4897c956 (7 dosya, +268)
 - worktree-havva-olcum-1212 @4be27dd62 (ölçüm betiği + rapor)
-İlk dördünün farkında anahtar/token kalıbı arandı: 0. Denetle koşmadı. kampanya dalındaki 83 kayıt teyitsiz (B-HAVVA-1212-2): itilebilir, siteye BAĞLANMAZ.
+Beşinin farkında anahtar/token kalıbı arandı: 0. Denetle koşmadı. kampanya dalındaki 83 kayıt teyitsiz (B-HAVVA-1212-2): teyit edilmeden siteye BAĞLANMAZ.
 
 ## 2 · Almanya / Habsburg ek okuma kartları (başlanmadı)
 - Kurallar (koordinatör, 14.12): kota olayın önemine göre · önemsiz konuya kart yok · kart 2-4 cümle · kesinlik: zorunlu · yayin_adayi:false · kendi dalına commit, main'e push yok.
