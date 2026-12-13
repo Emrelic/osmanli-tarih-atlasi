@@ -31,7 +31,11 @@ Ayrıca: safevi-b-yetim-1211 (4 madde, "İNCELENMEDİ" notlu) · arayuz-denetim-
   ek-okuma-tespit-1212 @1d737ac7d · claude/ek-okuma-sekmesi @1a94670f9 (3. sekme; js/app.js + css + index.html) · ek-okuma-d1-osmanli-1212 @29661d5f5 (12 kart) · ek-okuma-d1-roma-1212 (34 kart).
   Engel: sekme dalında çeviri tavanı aşık (D-EKSEKME-1212-1); denetle 2 (ölçülemedi), KASA'da ayrı worktree'de ölçülecek.
 - Dal tablosunun çatışmalı bölümü dal dal okunmadı.
-- 14.12 ölçümü: HAVVA'nın dalları artık origin'de; ek olarak ekokuma-bes-devlet-1212 @a4897c956 (20 kart) ve ek-okuma-d1-roma-b-1212 @c163b3103.
+- 14.12 yönlendirme (genel koordinatör), 15 dal; uçları origin'de ölçüldü, hepsi bildirilenle aynı. Önerilen sıra: tespit → sekme → kart dalları. Kurulması 1211e'nin inişinden sonra, yayını Emre'nin ayrı onayıyla:
+  ek-okuma-tespit-1212 @1d737ac7d · claude/ek-okuma-sekmesi @80e4dc132 · ek-okuma-d1-osmanli-1212 @29661d5f5 · ek-okuma-d1-osmanli-b-1212 @20db85fd6 · ek-okuma-d1-roma-1212 @e7e7922a5 · ek-okuma-d1-roma-b-1212 @c163b3103 · ek-okuma-d1-roma-c-1213 @73490f77e · ekokuma-bes-devlet-1212 @a4897c956 · almanya-ayikla-1212 @21627e4b0 · kampanya-ayikla-yok-1212 @20cad4fb8 · ek-okuma-iran-1213 @4b8923307 · ek-okuma-misir-1214 @3b16b6eb7 · ek-okuma-hindistan-1214 @f568fb17d · ek-okuma-cin-1214 @df1bf1ce5 · ek-okuma-avrupa-1214 @0e149d1f7.
+  1211e ile çatışma: 13'ünde yalnız BORC-DEFTERI.md, 2'sinde yok. Dalların birbiriyle (defterler dışında) tek çatışması: sekme × roma-c, data/ekokuma_roma_antik_1212.js ve data/ekokuma_roma_bizans_1212.js.
+  CLAUDE.md kuralı baa719cc6 (OTURUM ÖMRÜ VE İŞ KAYBI ÖNLEME): tek dosya, +15 satır; yalnız bu commit alınır, denetim/yedek-1213/* alınmaz. Emre'nin KASA ekranındaki onayını bekler.
+- 14.12 önceki ölçüm: HAVVA'nın dalları artık origin'de; ek olarak ekokuma-bes-devlet-1212 @a4897c956 (20 kart) ve ek-okuma-d1-roma-b-1212 @c163b3103.
   1211e ile tek tek birleşim denemesi: çatışan bütün dallarda TEK dosya BORC-DEFTERI.md (satır ekleme). havva-olcum, bes-devlet, claude/ek-okuma-cin-1213, claude/ek-okuma-iran-1213, ek-okuma-iran-1213 çatışmasız. Dalların birbiriyle çatışması ölçülmedi.
   ek-okuma-d1-roma-b-1212 ile ek-okuma-d1-roma-c-1213 kardeş dal (ikisi de d1-roma-1212 üstünde, biri ötekini içermiyor): kart örtüşmesi ölçülecek.
   kampanya-ayikla-yok-1212: 83 kayıt teyitsiz (B-HAVVA-1212-2), teyit edilmeden siteye bağlanmaz.
