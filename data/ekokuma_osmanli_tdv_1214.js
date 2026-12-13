@@ -1,0 +1,49 @@
+// ============================================================================
+// EK OKUMA — OSMANLI 1299-1566 (TDV, 14 Aralık 2026): kartsız önem-4/5 maddeler — I. grup: Cem Sultan'ın rehinliği, Kanûnî'nin 1532 Alman, 1543 Macaristan ve 1566 son seferleri
+// AD ALANI: yalnız window.EKOKUMA_OSMANLI_TDV. index.html / js/app.js'e DOKUNULMADI (yükleyici satırı KASA borcu).
+// OKUNAN (Mac Chrome, Browser 1; sayfalar tarayıcıda açılıp okundu): TDV «Cem Sultan» (M. H. Şakiroğlu) ve «Süleyman I» (Kanûnî; F. Emecen).
+// Mükerrer taraması: savas-yenisehir-cem-1481 ve supheli-olum-cem-sultan-1495 (Cem'in yenilgisi/ölümü) ile tartisma-viyana-1529-* kartları VAR; bu dosya onları tekrarlamaz.
+// ============================================================================
+window.EKOKUMA_OSMANLI_TDV = [
+
+{ id:"sebep-sonuc-cem-sultan-rehin-rodos-roma-120000-altin-1482-1489", tur:"sebep-sonuc", yayin_adayi:false,
+  baslik:"Cem Sultan neden Avrupa'da rehin kaldı? Rodos (1482), Roma (1489) ve '120.000 altın'",
+  olay:["1482-07-29|Cem Sultan'ın Rodos'a sığınması","1489-03-04|Cem Sultan Roma'ya getirildi — rehin diplomasisi ve yıllık 40.000 duka"],
+  kisa:"TDV'ye göre Cem 29 Temmuz 1482'de Rodos'a vardı; şövalyeler onu Osmanlı'ya karşı koz saydı. Papa VIII. Innocent onu 4 Mart 1489'da Roma'ya getirtti, II. Bayezid üç yıl için papaya 120.000 altın gönderdi.",
+  metin:"TDV 'Cem Sultan' maddesine göre Cem, 1481'de II. Bayezid'e yenilip Kahire'ye gitti; 1482'de Karamanoğlu Kasım'la anlaşıp Konya'yı almaya kalkıştı ama püskürtüldü, otuz kadar adamıyla Rodos'a gitti ve 29 Temmuz 1482'de Rodos'a vardı. Pierre d'Aubusson onu büyük törenle karşıladı; Cem Rumeli'ye geçmeyi umuyordu, şövalyeler ise onu Osmanlı'ya karşı koz olarak tutmayı düşündü. Papa VIII. Innocent Haçlı seferi için Cem'den yararlanmak istedi ve d'Aubusson'la anlaşıp onu Roma'ya getirtti (4 Mart 1489). II. Bayezid bunu öğrenince Cem'i muhafaza altında tutması için papaya para yolladı: 30 Kasım 1490'da elçi Mustafa Bey papaya üç yıl için 120.000 altın verdi.",
+  kesinlik:"kesin",
+  kaynak:"TDV İslâm Ansiklopedisi, «Cem Sultan» (islamansiklopedisi.org.tr/cem-sultan; yazar Mahmut H. Şakiroğlu; Rodos ve Avrupa bölümü); 14 Aralık 2026 okundu. Başka kaynak OKUNMADI.",
+  ic_not:"Atlas 1482-07-29 (Rodos) ve 1489-03-04 (Roma) günleri TDV ile BİREBİR uyar. Atlasın 1489 maddesindeki 'yıllık 40.000 duka' ifadesi TDV'de doğrudan geçmez; TDV '30 Kasım 1490'da üç yıl için 120.000 altın' der (120.000/3 = yılda 40.000 hesabı bir ÇIKARIMDIR, TDV yılda 40.000 yazmaz; altın/duka eşitliği de TDV'de belirtilmez). Cem'in Bursa'da kendini sultan ilân etmesi atlasta 1481-05-28'dir; TDV yalnız 'Bursa'da on sekiz gün kaldı, para bastırdı, hutbe okuttu' ve 'Haziran 1481'de Yenişehir'de yenildi' der: 28 Mayıs günü TDV'de YOK (madde düzeltme adayı). Cem'in zehirlenme iddiası ayrı kartta (supheli-olum-cem-sultan-1495). Çelişki yok."
+},
+
+{ id:"savas-hikayesi-kanuni-alman-seferi-1532-guns-karli-bekledi", tur:"savas-hikayesi", yayin_adayi:false,
+  baslik:"Kanûnî Viyana'ya 60 mil kala: V. Karl'ı meydan savaşına çağıran 1532 'Alman seferi'",
+  olay:["1532-04-25|Kanunî Alman seferine çıktı — Şarlken'e meydan okuma"],
+  kisa:"TDV'ye göre Kanûnî 19 Ramazan 938'de (25 Nisan 1532) İstanbul'dan çıktı; Güns'ü kuşatıp V. Karl'ın gelmesini bekledi, ama imparatorluk ordusu Viyana yakınında kımıldamadı.",
+  metin:"TDV 'Süleyman I' maddesine göre 1532 seferinde Osmanlı kaynakları V. Karl'ı 'İspanya kralı kastına' diye anar; padişah onunla bir meydan savaşı yapıp kozlarını paylaşmak istiyordu. Kanûnî 19 Ramazan 938'de (25 Nisan 1532) İstanbul'dan ayrıldı, bayramı Edirne'de geçirdi, 13 Haziran'da Niş'e geldiğinde Ferdinand'ın elçileri tekliflerini yineledi; 5 Temmuz'da Fransız elçisi Rinçon büyük törenle karşılandı. Osmanlı ordusu Macaristan'da Ferdinand'ın topraklarında ilerlediği halde imparatorluk ordusundan iz görülmedi. Padişah Viyana'ya 60 mil mesafedeki Güns'ü (Köszeg) kuşattı ve V. Karl'ın üzerine gelmesini bekledi; imparatorluk ordusu Viyana yakınında Brigittenau'da durdu, harekete geçmedi.",
+  kesinlik:"kesin",
+  kaynak:"TDV İslâm Ansiklopedisi, «Süleyman I» (islamansiklopedisi.org.tr/suleyman-i; yazar Feridun Emecen; 1532 seferi bölümü); 14 Aralık 2026 okundu. Başka kaynak OKUNMADI.",
+  ic_not:"Atlas 1532-04-25 TDV (19 Ramazan 938 = 25 Nisan 1532) ile BİREBİR uyar. Atlas başlığındaki 'Şarlken'e meydan okuma' yorumu TDV ile uyumludur ('V. Karl ile bir meydan savaşı yapma niyeti'), ancak TDV bunu padişahın niyeti olarak verir ve hedefin doğrudan Viyana olduğunu söylemez. Güns kuşatmasının günleri ve sonucu (kalenin kısa direnişi) bu kesitte okunmadı; kartta yok. Çelişki yok."
+},
+
+{ id:"savas-hikayesi-estergon-10-agustos-istolni-3-eylul-1543", tur:"savas-hikayesi", yayin_adayi:false,
+  baslik:"1543 seferi: Estergon 10 Ağustos'ta, İstolni Belgrad ise 3 Eylül'de düştü",
+  olay:["1543-08-10|Estergon ve İstolni Belgrad'ın fethi"],
+  kisa:"TDV'ye göre Kanûnî 23 Nisan 1543'te çıktığı onuncu seferde Valpo, Pécs ve Şikloş'tan sonra Estergon'u 10 Ağustos'ta, Tata'yı 15 Ağustos'ta, İstolni Belgrad'ı 3 Eylül'de aldı.",
+  metin:"TDV 'Süleyman I' maddesine göre Ferdinand Budin'den vazgeçmemişti; Habsburg ordusu Peşte'yi kuşatıp 24 Kasım 1542'de bozguna uğradı. Kanûnî kışı Edirne'de geçirip 18 Muharrem 950'de (23 Nisan 1543) onuncu büyük seferine çıktı; amaç Budin beylerbeyiliğini sağlamlaştırmak ve olası saldırılara sert cevap verileceğini göstermekti. 22 Haziran'da Valpo Kalesi'ni, ardından Pécs'i, 6 Temmuz'da Şikloş'u aldı, sonra Estergon'a yürüdü: Estergon 10 Ağustos'ta alındı ve padişah şehre girdi; Tata (15 Ağustos) ve İstolni Belgrad Kalesi (3 Eylül) onu izledi. Dönüşte Edirne'de Şehzade Mehmed'in Manisa'da ölüm haberini aldı (5-6 Kasım 1543).",
+  kesinlik:"kesin",
+  kaynak:"TDV İslâm Ansiklopedisi, «Süleyman I» (islamansiklopedisi.org.tr/suleyman-i; yazar Feridun Emecen; 1543 seferi bölümü); 14 Aralık 2026 okundu. Başka kaynak OKUNMADI.",
+  ic_not:"GÜN FARKI (atlas içi birleştirme): atlas 1543-08-10 maddesi 'Estergon ve İstolni Belgrad'ın fethi' diye iki kaleyi tek güne bağlar; TDV Estergon'u 10 Ağustos'ta (atlas günüyle BİREBİR), İstolni Belgrad'ı 3 Eylül 1543'te verir ⇒ maddedeki İstolni günü TDV'ye göre 24 gün geç (madde düzeltme adayı: iki ayrı gün). TDV'ye karşı ikinci akademik kaynak OKUNMADI, hakemli karar yapılmadı. Çelişki-defteri adayı."
+},
+
+{ id:"sebep-sonuc-kanuni-son-sefer-1566-1-mayis-sigetvar-eger", tur:"sebep-sonuc", yayin_adayi:false,
+  baslik:"Kanûnî'nin son seferi: yaşlı padişah 1 Mayıs 1566'da at üstünde İstanbul'dan çıktı",
+  olay:["1566-05-01|Kanunî'nin son seferi — Sigetvar ve Eğri hedefiyle İstanbul'dan çıkış"],
+  kisa:"TDV'ye göre Kanûnî, Sokullu'yla planladığı Sigetvar-Eğri seferine 11 Şevval 973'te (1 Mayıs 1566) çıktı; Belgrad'a ellinci gününde ulaştı, Zemun'da Erdel Kralı János Zsigmond'u karşıladı.",
+  metin:"TDV 'Süleyman I' maddesine göre yaşlı ve hasta padişah Sokullu Mehmed Paşa ile seferin planını yaptı; hedef Sigetvar ve Eğri kaleleriydi, ayrıca imparatora gözdağı verilecekti. Bir daha göremeyeceği İstanbul'dan ayrılmadan önce Eyüp Sultan Türbesi'ne gidip dua etti; kendini iyi hissedince 11 Şevval 973'te (1 Mayıs 1566) büyük törenlerle at üzerinde başşehirden ayrıldı. 15 Mayıs'ta Edirne'ye vardı; hareketinin ellinci günü Belgrad'a ulaştı. Zemun'da tâbi Erdel Kralı János Zsigmond huzuruna çıktı. Sigetvar önünde otağı kuşatmaya hâkim bir tepeye kuruldu; padişah 20-21 Safer 974 (6-7 Eylül 1566) gecesi öldü, kalenin alındığını göremedi.",
+  kesinlik:"kesin",
+  kaynak:"TDV İslâm Ansiklopedisi, «Süleyman I» (islamansiklopedisi.org.tr/suleyman-i; yazar Feridun Emecen; son sefer bölümü); 14 Aralık 2026 okundu. Başka kaynak OKUNMADI.",
+  ic_not:"Atlas 1566-05-01 TDV (11 Şevval 973 = 1 Mayıs 1566) ile BİREBİR uyar. Ölüm gecesi TDV'de '20-21 Safer 974 (6-7 Eylül 1566)' diye verilir; ölümün gizlenmesi ve Sigetvar'ın düşüşü 1566 sonrası UMIT'in dalındaki (ek-okuma-osmanli-c-1214) kartların konusudur, burada tekrarlanmadı. Hastalığın niteliği (gut, vb.) TDV bu kesitte vermez; kartta yok. Çelişki yok."
+}
+
+];
