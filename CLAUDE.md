@@ -146,6 +146,8 @@ sabitli; sürüm değişikliği bilinçli yapılır).
   oturumun adı ③ yeni oturumu **`<MAKİNE ADI> <o günün günü> <AY>`** adıyla (ör. `EMRELIC 14 ARALIK`) açtırır:
   kayıtlı makinede `uyandir.py uyandir <AD>`, kayıtlı değilse ya da yerel makinedeyse Emre'den `/devir makine <AD>` ister
   ④ yeni oturum devri okuyup devralınca eski oturum emekli olur; açılışı yapılamayan devir "Emre'den beklenen"e yazılır.
+  Kısa sürede bitebilecek yarım iş önce bitirilir; bitmeyen yarım iş devir raporunda ve yeni koordinatöre mesajda
+  açıkça bildirilir (Emre, 14 Aralık 2026: "bitirip devret ya da yarımı yeni koordinatöre bildir").
 - 🔴 **Koşu biter bitmez iniş ve yayın** (Emre, 1 Kasım 2026): koşu bitince aynı oturum
   beklemeden `KOSU-YAYIN.md` iniş zincirini başlatır ve push kapısına kadar götürür; kimseden
   onay beklemez. (Koşu 31: bitiş 05:13, iniş 12:50 — 7,5 saat boş geçti.)
