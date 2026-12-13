@@ -1,5 +1,5 @@
 // ============================================================================
-// EK OKUMA — İSLÂM VE DOĞU DEVLETLERİ D (14 Aralık 2026): Gazneliler ve Eyyûbîler — TDV ile
+// EK OKUMA — İSLÂM VE DOĞU DEVLETLERİ D (14 Aralık 2026): Gazneliler, Eyyûbîler ve Altın Orda — TDV ile
 // AD ALANI: yalnız window.EKOKUMA_ISLAM_D. index.html / js/app.js'e DOKUNULMADI (yükleyici satırı KASA borcu).
 // OKUNAN (Mac Chrome, Browser 1): TDV «Mültan», «Mahmûd-ı Gaznevî», «Selâhaddîn-i Eyyûbî».
 // Mükerrer taraması: ekokuma*.js ve misir-1214/iran-1213: Mültan'a bağlı kart yok (ekokuma_dunya.js'te geçen anma ayrı konudur).
@@ -26,6 +26,16 @@ window.EKOKUMA_ISLAM_D = [
   kesinlik:"kesin",
   kaynak:"TDV İslâm Ansiklopedisi, «Selâhaddîn-i Eyyûbî» (islamansiklopedisi.org.tr/selahaddin-i-eyyubi; Hıttîn ve Kudüs cümleleri okundu). TDV «Hittîn Savaşı» maddesi ve Haçlı/Latin kaynakları (William of Tyre devamı, Ibn al-Athir, Imad ad-Din) OKUNMADI.",
   ic_not:"tur: tartisma. HAKEM: atlas 1187-07-04 (tek gün) ↔ TDV 24-25 Rebîülâhir = 3-4 Temmuz (iki gün); aralık TDV'de kendi içinde tutarlıdır, çelişki YOKTUR, yalnız savaşın iki güne yayıldığı atlasta yazılı değildir. Atlas 1187-10-02 TDV'nin 2 Ekim 1187 günüyle birebir uyar. 'Mi'râc yıldönümü' (27 Receb) TDV'nin sembolik gün vurgusudur, kaynağın kendi nitelendirmesi olarak aktarıldı. Tek kaynak TDV (TDV'nin kendi iki maddesi bağımsız sayılmaz); ikinci akademik kaynak OKUNMADI ⇒ çift teyit yazılmadı, 'kesin' yalnız hicrî/miladî eşleşmenin tutarlılığı içindir. Kudüs'ün alınışında Haçlı şehir halkına fidye ve eman şartları (TDV anlatımı bu cümlede yok) kartta anlatılmadı."
+},
+
+{ id:"tartisma-kunduzca-1391-ve-terek-1395-timur-toktamis", tur:"tartisma", yayin_adayi:false,
+  baslik:"Timur–Toktamış: Kunduzca yalnız 'Receb 793 (Haziran 1391)', Terek 23 Cemâziyelâhir 797 (15 Nisan 1395)",
+  olay:["1391-06-01|Kunduzca (Kondurça) Savaşı — Timur, Toktamış'ı ilk kez ağır yenilgiye uğrattı","1391-06-18|Kunduzca Savaşı — Toktamış'ın ilk yenilgisi","1395-04-15|Terek Savaşı — Timur ikinci kez yendi, Altın Orda bir daha toparlanamadı"],
+  kisa:"TDV'ye göre Kunduzca savaşı Receb 793'te (Haziran 1391) yapıldı, günü verilmez; Terek savaşı 23 Cemâziyelâhir 797'de (15 Nisan 1395). Atlasta Kunduzca için iki ayrı gün (1 ve 18 Haziran) var.",
+  metin:"TDV 'Toktamış Han' maddesine göre Toktamış, Timur'un oğlu Ömer Şeyh'i Otrar yakınında yendi ve birçok şehir ve köyü yağmaladı; Buhara'yı almak istedi ama başaramadı. İlk karşılaşma Receb 793'te (Haziran 1391) Kondurca (Kunduzca) ırmağı boyunda oldu. Timur Toktamış'ın ordusunu dağıtıp çok ganimet aldı; Toktamış yenilgiye rağmen Deştikıpçak'taki hâkimiyetini korudu. İki ordu 23 Cemâziyelâhir 797'de (15 Nisan 1395) Terek ırmağı boyunda yeniden karşılaştı ve zafer yine Timur'un oldu. Timur Toktamış'ı takip etmek için İdil boyunda Üke'ye kadar ilerledi. Tek kaynak TDV'dir; Kunduzca için gün yoktur.",
+  kesinlik:"tartismali",
+  kaynak:"TDV İslâm Ansiklopedisi, «Toktamış Han» (islamansiklopedisi.org.tr/toktamis-han; Kunduzca ve Terek cümleleri okundu). Zafernâme (Şerefeddin Ali Yezdî), İbn Arabşah ve Rus kronikleri OKUNMADI.",
+  ic_not:"tur: tartisma. HAKEM: atlasta aynı savaş için iki kayıt var (1391-06-01, 1391-06-18); TDV yalnız 'Receb 793 (Haziran 1391)' verir (Receb 793 yaklaşık 4 Haziran-3 Temmuz 1391, elle hesap) ⇒ iki gün de TDV'de YOK; gün YAZILMADI, yalnız ay hassasiyeti. 18 Haziran'ın kaynağı bu kartta bulunamadı (okunmadı); mükerrer kayıt/uydurma gün adayı olarak KASA'ya bırakıldı. Terek günü atlas ile birebir uyar (23 Cemâziyelâhir 797 = 15 Nisan 1395 TDV eşlemesi, hicrî günün miladi çevrimi yeniden hesaplanmadı). 'Altın Orda bir daha toparlanamadı' atlas başlığı yorumdur; TDV Toktamış'ın Kunduzca'dan sonra da hâkimiyetini koruduğunu yazar, Terek sonrası için okunan metin kesilmiştir. ÇELİŞKİ-DEFTERİ adayı."
 }
 
 ];
