@@ -100,6 +100,21 @@ sabitli; sürüm değişikliği bilinçli yapılır).
   Kullanılmayan pay devreder, birikimli tavan aşılmaz. Büyük işten (alt ajan dalgası, uzun iş, yeni oturum) önce kullanım ölçülür; tavan aşılacaksa
   başlatılmaz, başlamış parça bitirilir, kalan `BORC-DEFTERI.md`ye yazılır. Emre o gün başka tavan söylerse
   o geçerlidir.
+- 🔴 **OTURUM ÖMRÜ VE İŞ KAYBI ÖNLEME** (Emre, 13 Aralık 2026): ① **Açılış tarihi:** her oturum açılırken
+  başlığın sonuna `· açılış GG.AA` yazılır (ör. "UMIT 13 ARALIK · açılış 13.12"; `set_session_title`).
+  ② **Biten iş = emeklilik:** iş bitip rapor verilince oturum hemen arşivlenir; beklemede kalmaz.
+  ③ **Yaş takibi:** koordinatör haftada en az bir kez (ve her `/devir` turunda) `list_sessions` ile açık
+  oturumları ve başlıktaki açılış tarihini tarar; **3 günü geçen** oturumu ya emekli eder ya da Emre'ye
+  gerekçesiyle bildirir; açılış tarihi olmayana tarih eklenir. ④ **Bulut oturumları sıkı takip:** her bulut
+  oturumu başlarken `claude/<ad>` dalı adı brife yazılır; koordinatör bitişte ve en geç 24 saatte dalı
+  `git fetch` ile ölçer (rapor kanıt değildir); itilmemiş iş varsa oturuma "commit + push" der, push
+  edilemiyorsa borca yazar. Bulut konteyneri geçicidir: itilmemiş iş kayıp sayılır. Bulutta kaynak
+  siteleri (TDV, DergiPark arama, Iranica…) çoğu zaman kapalıdır: kaynak okuma işi bilgisayara verilir.
+  ⑤ **Kayıp taraması:** her `/devir` turunda her makinede itilmemiş commit ve commit'siz değerli dosya
+  ölçülür (`git worktree list` + `status`); itilmemiş dal `yedek-<makine>-GGAA/<ad>` adıyla origin'e
+  yedeklenir (main'e değil); silme kararı Emre'nindir, yedeklenmeden hiçbir worktree silinmez.
+  ⑥ **Oturum başı commit:** yazma yapan oturum her parçada commit + kendi dalına push eder; "sonra"ya
+  bırakılmaz.
 - 🔴 **TASARRUF HER ZAMAN** (Emre, 4 Aralık 2026): token bol olsa da **darboğaz varmış gibi** çalışılır;
   hedef **en az tokenle en çok iş**. Paket yükseltmesi ya da limit sıfırlanması bu kuralı gevşetmez.
   Önlemler (her oturum, her makine):
