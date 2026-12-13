@@ -51,7 +51,7 @@ window.EKOKUMA_ROMA_ANTIK = [
   kaynak:"Polybios, Tarih 3.107-3.118 (Loeb çevirisi, LacusCurtius/Thayer sayfası açıldı; bu bölüm okundu; çevirmen sayfada doğrulanmadı).",
   ic_not:"tur: savas-hikayesi. Bütün sayılar Polybios'a aittir; Livius'un ve öteki yazarların farklı rakamları OKUNMADI, bu yüzden 'çelişki var' denmedi ama tek kaynaklı olduğu için 'iddia' etiketlendi. Polybios, Romalıların yenilgiden sonra bile ülkeyi toparlamasını Cumhuriyet'in anayasasına bağlar (3.118); bu yorum ayrı bir kartın konusu değil, bilgi olarak not edildi. Zama ve Trasimenus kartları BORÇ." },
 
-{ id:"nesne-roma-legion-ve-ordugah-polybios", tur:"teknik-bilimsel",
+{ id:"nesne-roma-legion-ve-ordugah-polybios", tur:"nesne-teknik",
   baslik:"Roma ordugâhı bir şehir gibi planlanırdı: Polybios'a göre lejyon ve gece nöbeti",
   olay:["-0215-01-01|Cannae"],
   kisa:"Polybios, Cumhuriyet ordusunun 4.000 kişilik lejyonunu ve her akşam aynı plana göre kurulan kare ordugâhı ayrıntısıyla tarif eder; nöbet düzeni bile bir ahşap tablet üzerinden denetlenirdi.",

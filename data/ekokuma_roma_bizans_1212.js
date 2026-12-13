@@ -73,7 +73,7 @@ window.EKOKUMA_ROMA_BIZANS = [
   kaynak:"Ece Yüksel, 'Konstantinapol'ün Fethi ve Veba', USBAD Uluslararası Sosyal Bilimler Akademi Dergisi 2/3 (Haziran 2020), s. 441-459, özellikle s. 448 (DergiPark PDF tam metni açıldı). Varlık (2015, s. 148-149), Norwich (2013, s. 268) ve Tsiamis vd. (2011) yalnız bu makalenin dipnotundan aktarıldı, OKUNMADI.",
   ic_not:"tur: sok-haberler. Makalenin bu bölümü ikincil derlemedir; Kantakuzenos'un ve Gregoras'ın birincil tanıklıkları okunmadı. Makaledeki 'şehir nüfusunun 9/8'i' ifadesi imkânsız bir kesirdir (baskı hatası olabilir), yazılmadı. Aynı makale 'İmparator Manuel ile II. Mehmed arasındaki gerilim sırasında Manuel'in vebadan kaçıp manastıra çekildiğini' yazar; Manuel II 1425'te öldü, II. Mehmed 1451'de tahta çıktı, yani tarih hatası içerir; yazılmadı. Kara Ölüm'ün yıl dışında gün/ayı kaynakta yoktur; atlas maddesi de yıl hassasiyetinde ('1347-01-01'). Memluk/Venedik kartları (ekokuma_memluk_ek4, ekokuma_dev_venedik_03) başka şehirleri anlatır; mükerrer değil. Çift teyit yok. TDV 403, OKUNMADI." },
 
-{ id:"kavram-hesykhazm", tur:"teknik-bilimsel", yayin_adayi:false,
+{ id:"kavram-hesykhazm", tur:"kavram", yayin_adayi:false,
   baslik:"Hesykhazm nedir? Nefesle yapılan İsa duası Bizans'ı neden bölen bir tartışmaya dönüştü?",
   olay:["1341-01-01|Hesykhast tartışması sinoda taşındı"],
   kisa:"Hesykhazm, İsa duasının nefesle birleştirildiği, Tanrı ile birleşmeyi sessizlikte arayan manastır mistisizmidir; Palamas'ın savunmasıyla 14. yüzyılın en büyük teolojik tartışmasına yol açtı.",
