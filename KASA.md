@@ -1,15 +1,22 @@
-# KASA raporu — 14.12.2026 (12.12'de başladı) — KASA 12 ARALIK (D:\atlas)
-
-KASA 11 ARALIK-2'den bu rapor üzerinden devralındı. main = 2a1736f19 (11.12 16:59).
-
-## Yapılan
-- Bugün main'e itme yok. Ölçüm: parti 1211e @13398b5c3 main'e göre 0 geri / 24 ileri.
-- 1211e içinde: ziyaretci-hata-kaynak-1211, kasa-d8a-liste-1211, worktree-koordinator-kurali-1211, worktree-devir-bildirim-kurali-1211 @c91aa7c6a, postit-215, postit-denetim-mac, postit-214 @b08a1950e.
-- 1211d, 1211e'nin alt kümesidir: yalnız 1211e itilirse ikisi de iner.
-- postit-187b zaten main'de. odak-dusur-1211 origin'de YOK.
+# KASA raporu — 14.12.2026 — KASA 12 ARALIK (D:\atlas)
 
 ## Yarım
-- 1211e yayın onayı bekliyor. Kuru kapının 0/0/0 sonucu önceki oturumun raporudur, bugün yeniden koşulmadı; push_kapisi itmeden önce zaten yeniden ölçer.
+- Parti 1211e push kapısında (Emre 14.12'de KASA ekranında yayını onayladı). Statik sayfalar yeniden üretildi, uç 604096063 oldu; coz-c 0/0, denetle ve denetle_yayin sürüyor. Henüz main'de DEĞİL. Temiz çıkarsa kapı kendisi iter; sonra canlı sürüm ölçülecek.
+- İçinde: ziyaretci-hata-kaynak-1211, kasa-d8a-liste-1211, worktree-koordinator-kurali-1211, worktree-devir-bildirim-kurali-1211 @c91aa7c6a, postit-215, postit-denetim-mac, postit-214 @b08a1950e.
+
+## Yapılacak: SONRAKİ PARTİ (sıra MACAIR'dan; 1211e inince kurulur, yayını Emre'ye ayrıca sorulur)
+Dal uçları 14.12'de ölçüldü; gece ilerleyebilir, kapıya almadan önce yeniden ölçülür.
+1. CLAUDE.md kuralları: baa719cc6 (yalnız bu commit; denetim/yedek-1213/* alınmaz; Emre KASA ekranında ONAYLADI) · kural-devir-baglam-1214 @0d3fa1c6e (+9 satır; Emre'nin onayı BEKLENİYOR). İkisi birbiriyle çatışmıyor.
+2. ek-okuma-tespit-1212 @1d737ac7d, claude/ek-okuma-sekmesi @80e4dc132, ek-okuma-d1-roma-1212 @e7e7922a5: üçünü de ek-okuma-d1-roma-c-1213 @a40ac1706 içerir (yalnız bu alınır).
+3. Osmanlı: ek-okuma-osmanli-b5-1214 @7172e5d66 (osmanli-1212 ve osmanli-b-1212'yi içerir; yalnız bu alınır).
+4. Çin: önce ek-okuma-cin-1214 @df1bf1ce5, sonra ek-okuma-cin-okuma2-1214 @8c8458d35 (16 kartın düzeltilmiş sürümü, eskinin yerine). okuma2, cin-1214'ü içermiyor; aralarında yalnız BORC-DEFTERI.md çatışıyor.
+5. ek-okuma-alman-1214 @4bddd894d · almanya-ayikla-1212 @21627e4b0 (ortak dosya yalnız iki defter; A1-A9, A13, K1, K2 dallarının yerine).
+6. ek-okuma-iran-1213 @4b8923307 · ek-okuma-misir-1214 @3b16b6eb7 · ek-okuma-hindistan-1214 @f568fb17d · ek-okuma-avrupa-1214 @0e149d1f7 · ek-okuma-d1-roma-b-1212 @c163b3103 (roma-c ile kart örtüşmesi ölçülecek) · ekokuma-bes-devlet-1212 @a4897c956 · worktree-havva-olcum-1212 @4be27dd62.
+
+Kapıda KASA'ya kalan: yükleyici ve script satırları, eksik kart türleri, kimlik, odak, çeviri açığı (D-EKSEKME-1212-1), paketle, damga, denetle; 3. sekmenin tarayıcıda açılıp bakılması (hiç denenmedi).
+Dallar arasında bilinen çatışma yalnız BORC-DEFTERI.md ve CELISKI-DEFTERI.md satırları: iki taraf da korunur.
+
+**Girmeyecek:** kampanya-ayikla-yok-1212 @20cad4fb8: 83 kayıt teyitsiz (B-HAVVA-1212-2). Teyit edilene kadar bekler; borç satırı sonraki partide yazılacak.
 
 ## Uzak dal tablosu (12.12, main 2a1736f19'a göre, salt okunur; silme yok)
 main'in atası olmayan 666 dal:
@@ -22,28 +29,8 @@ main'in atası olmayan 666 dal:
 
 9 Aralık kampanyalarından main'de olmayan data dosyası taşıyanlar (temiz fark dalı / böyle dosya):
 almanya 13/12 · kırım 11/4 · kafkasya 15/3 · timurlular 7/2 · hindistan 8/1 · venedik 7/1 · sahraaltı 4/2 · polonya 2/1 · japonya 2/1 · çin 2/1 · kore 1/2 · orta-asya 2/1 · roma (8 Aralık) 5/5.
-İçerik başka adla inmiş olabilir: ÖLÇÜLMEDİ. BORC-DEFTERI.md'de kırım, kafkasya, timurlular, hindistan ve sahraaltı dal adları arandı, kayıt çıkmadı. HAVVA yalnız Almanya/Rusya'yı ayıklıyor; ötekiler sahipsiz görünüyor.
+İçerik başka adla inmiş olabilir: ÖLÇÜLMEDİ. almanya-ayikla ve kampanya-ayikla-yok bu işin bir bölümünü topladı; kalanı eşleştirilmedi.
 Ayrıca: safevi-b-yetim-1211 (4 madde, "İNCELENMEDİ" notlu) · arayuz-denetim-1211 (tek denetim dosyası).
-
-## Yapılacak
-- Onay gelince: push kapısı, sonra canlı sürüm ölçümü.
-- Ek okuma dalları (genel koordinatör beyanı; hepsi yayin_adayi:false; kapıya alınması Emre'nin KASA ekranındaki onayına bağlı):
-  ek-okuma-tespit-1212 @1d737ac7d · claude/ek-okuma-sekmesi @1a94670f9 (3. sekme; js/app.js + css + index.html) · ek-okuma-d1-osmanli-1212 @29661d5f5 (12 kart) · ek-okuma-d1-roma-1212 (34 kart).
-  Engel: sekme dalında çeviri tavanı aşık (D-EKSEKME-1212-1); denetle 2 (ölçülemedi), KASA'da ayrı worktree'de ölçülecek.
-- Dal tablosunun çatışmalı bölümü dal dal okunmadı.
-- 14.12 yönlendirme (genel koordinatör), 16 dal; uçları origin'de ölçüldü, hepsi bildirilenle aynı. Önerilen sıra: tespit → sekme → kart dalları. Kurulması 1211e'nin inişinden sonra, yayını Emre'nin ayrı onayıyla:
-  ek-okuma-tespit-1212 @1d737ac7d · claude/ek-okuma-sekmesi @80e4dc132 · ek-okuma-d1-osmanli-1212 @29661d5f5 · ek-okuma-d1-osmanli-b-1212 @20db85fd6 · ek-okuma-d1-roma-1212 @e7e7922a5 · ek-okuma-d1-roma-b-1212 @c163b3103 · ek-okuma-d1-roma-c-1213 @a40ac1706 (sekme dalını içerir; aralarındaki çatışma çözüldü) · ekokuma-bes-devlet-1212 @a4897c956 · almanya-ayikla-1212 @21627e4b0 · kampanya-ayikla-yok-1212 @20cad4fb8 · ek-okuma-iran-1213 @4b8923307 · ek-okuma-misir-1214 @3b16b6eb7 · ek-okuma-hindistan-1214 @f568fb17d · ek-okuma-cin-1214 @df1bf1ce5 · ek-okuma-avrupa-1214 @0e149d1f7 · ek-okuma-alman-1214 @4bddd894d (34 kart; HAVVA sürdürüyor, kapıdan önce uç yeniden ölçülür; 4 yükleyici satırı KASA'da).
-  1211e ile çatışma: 13'ünde yalnız BORC-DEFTERI.md, 2'sinde yok. Yükleyici ve tür satırları KASA kapısında eklenecek; tarayıcıda açılış denenmedi.
-  CLAUDE.md kuralı baa719cc6 (OTURUM ÖMRÜ VE İŞ KAYBI ÖNLEME): tek dosya, +15 satır; yalnız bu commit alınır, denetim/yedek-1213/* alınmaz. Emre'nin KASA ekranındaki onayını bekler.
-- 14.12 önceki ölçüm: HAVVA'nın dalları artık origin'de; ek olarak ekokuma-bes-devlet-1212 @a4897c956 (20 kart) ve ek-okuma-d1-roma-b-1212 @c163b3103.
-  1211e ile tek tek birleşim denemesi: çatışan bütün dallarda TEK dosya BORC-DEFTERI.md (satır ekleme). havva-olcum, bes-devlet, claude/ek-okuma-cin-1213, claude/ek-okuma-iran-1213, ek-okuma-iran-1213 çatışmasız. Dalların birbiriyle çatışması ölçülmedi.
-  ek-okuma-d1-roma-b-1212 ile ek-okuma-d1-roma-c-1213 kardeş dal (ikisi de d1-roma-1212 üstünde, biri ötekini içermiyor): kart örtüşmesi ölçülecek.
-  kampanya-ayikla-yok-1212: 83 kayıt teyitsiz (B-HAVVA-1212-2), teyit edilmeden siteye bağlanmaz.
-- 1211e'den SONRAKİ parti, HAVVA'nın üç dalı (HAVVA beyanı):
-  1. almanya-ayikla-1212 @21627e4b0: almanya A1-A9, A13, K1, K2 dallarının YERİNE yalnız bu alınır (219 kayıt, 44 mükerrer çıkarıldı). Kapıda: kimlik, 12 script satırı, odak, çeviri, paketle, damga, denetle.
-  2. kampanya-ayikla-yok-1212 @20cad4fb8: 110 kayıt. 53 ek okuma kartı teyitsiz (yayin_adayi:false): _EKOKUMA_DOSYA_ADLARI'na EKLENMEZ.
-  3. worktree-havva-olcum-1212 @4be27dd62: betik + rapor.
-  Üçü de BORC-DEFTERI.md sonuna, ilk ikisi CELISKI-DEFTERI.md'ye satır ekler: çatışmada iki taraf da korunur.
 
 ## MAC deftere (önceki KASA raporlarından; deftere girip girmediği ölçülmedi)
 - m-033099: 1 Kasım 1500 temsilî gün, beyanlı.
@@ -54,13 +41,16 @@ Ayrıca: safevi-b-yetim-1211 (4 madde, "İNCELENMEDİ" notlu) · arayuz-denetim-
 - TDV ikinci okuma: aksum, m-009162.
 
 ## Bütün makinelere: çeviri kuralı
-- olaylar*.js maddesinin b: ya da d: metnini değiştiren dal 29 dilin çevirisini de taşır. Sıra: önce `paketle.py yenile`, sonra `ceviri.py denetim` çıkış 0.
+- olaylar*.js maddesinin b: ya da d: metnini değiştiren dal 29 dilin çevirisini de taşır. Sıra: önce paketle.py yenile, sonra ceviri.py denetim çıkış 0.
 - Aynı çeviri parçalarına dokunan dallar git ile birleştirilmez; KASA madde düzeyinde birleştirir.
 
 ## Emre'den beklenen
-1. 1211e yayın onayı (ziyaretçi verisi genişliyor; CLAUDE.md kuralları değişiyor).
+1. kural-devir-baglam-1214 (CLAUDE.md) onayı.
 2. gizlilik/ 1. bölümde veri sorumlusunun ad/adresi hâlâ "[DOLDURULACAK]".
 3. Eski worktree / stash / dal silme kararı.
+
+## Yetki
+Emre, 14.12, KASA ekranı: MACAIR'dan gelen emirler kendisinden gelmiş gibi uygulanır. Yayın, kalıcı silme, CLAUDE.md ve izin değişikliği onayı yine Emre'den bu ekranda alınır.
 
 ## Ölçülemeyen
 - gunluk_g1.sql 3. aşamasının canlıda olup olmadığı: canlı tabloya kayıt yazmadan ayırt edilemedi. Borç satırı "koşturulacak", panel oturumu "canlıda" diyor.
