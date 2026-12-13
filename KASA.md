@@ -1,7 +1,7 @@
 # KASA raporu — 14.12.2026 — KASA 12 ARALIK (D:\atlas)
 
 ## Yarım
-- Parti 1211e push kapısında (Emre 14.12'de KASA ekranında yayını onayladı). Statik sayfalar yeniden üretildi, uç 604096063 oldu; coz-c 0/0, denetle ve denetle_yayin sürüyor. Henüz main'de DEĞİL. Temiz çıkarsa kapı kendisi iter; sonra canlı sürüm ölçülecek.
+- Parti 1211e push kapısında (Emre 14.12'de KASA ekranında yayını onayladı). Statik sayfalar yeniden üretildi, uç 604096063 oldu; coz-c 0/0. Kapı denetle sırasında DURDURULDU: KASA'nın belleği azaldığı için Claude Code arka plan komutunu kesti (denetim ihlali değil). main'e itilmedi; kapı süreci ve kilidi kalmadı. Yeniden başlatmak için Emre'nin sözü bekleniyor. Yarım ölçüm klasörü: .claude/olcum/atlas-push-hgyp_dti.
 - İçinde: ziyaretci-hata-kaynak-1211, kasa-d8a-liste-1211, worktree-koordinator-kurali-1211, worktree-devir-bildirim-kurali-1211 @c91aa7c6a, postit-215, postit-denetim-mac, postit-214 @b08a1950e.
 
 ## Yapılacak: SONRAKİ PARTİ (sıra MACAIR'dan; 1211e inince kurulur, yayını Emre'ye ayrıca sorulur)
