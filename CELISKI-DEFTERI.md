@@ -27,6 +27,7 @@ araştırılmasın.** Borç defterinin (`BORC-DEFTERI.md`) kardeşidir; Emre'den
 
 | No | Tarih | Oturum | Konu | Kaynaklar | Çelişen iddialar | Hakemli araştırma durumu | Karar |
 |---|---|---|---|---|---|---|---|
+| Ç-HAVVA-1214-1 | 14.12 | HAVVA 14 ARALIK (ek-okuma-alman-1214) | Rudolf von Habsburg'un kral seçildiği gün (1273) | EB1911 'Rudolph I.' (atlas kaydının dayanağı) · habsburger.net 'Rudolf I: his ascent…' · NDB 22 (2005) s. 167-169 (Kaufhold) | EB1911 ve atlas: 29 Eylül 1273 ↔ habsburger.net: 1 Ekim 1273; NDB gün vermez ('1 Eylül'den bir ay sonra') | ARAŞTIRILMADI (Regesta Imperii VI okunmadı) | atlas günü şimdilik kalır; karta gün yazılmadı |
 | Ç1 | 19.11 | LAB 19 (borç A4'ten taşındı) | Batum ele geçirilişi | TDV (iki ayrı madde) | biri XV. yy sonu, öteki 1520-21 | ARAŞTIRILMADI (üçüncü/dördüncü kaynak aranmadı) | Bekliyor |
 | Ç3 | 09.12 | UMIT 9 ARALIK (Almanya) | Prag Barışı 1866 | GSHG (tek kaynak) | 23.08 ↔ 26.08 | ikinci kaynak aranacak; 23.08 kalır | Hakem bekliyor |
 | Ç4 | 09.12 | UMIT 9 ARALIK (Almanya) | Elsass-Lothringen 1871 | Moeller (LVR) 4.9.1871; 20 Mayıs onay mübadelesi tek kaynak | '28 Haziran 1871 yürürlük' ve '1 Eylül 1871' doğrulanamadı | ikinci kaynak aranacak | Hakem bekliyor |
