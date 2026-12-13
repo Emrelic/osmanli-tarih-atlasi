@@ -74,6 +74,16 @@ window.EKOKUMA_OSMANLI_TDV = [
   kesinlik:"tartismali",
   kaynak:"TDV İslâm Ansiklopedisi, «Murad I» (islamansiklopedisi.org.tr/murad-i; Rumeli fetihleri bölümü); 14 Aralık 2026 okundu. İkinci kaynak OKUNMADI.",
   ic_not:"ÇELİŞKİ (TDV içi): 'eman ile teslim' (1362 öncesi/sırası, Edirne sonrası) <-> 'Osmanlı rivayeti: uzun kuşatma, 765 = 1364'. Atlas anahtarı 1363-01-01 yalnız yıl hassasiyetinde ve TDV'nin iki anlatımının hiçbiriyle örtüşmez (1363 ne 1361-62 ne 1364). Hakem araması (14 Aralık 2026): akademik ikinci kaynak BULUNAMADI (aramada yalnız ansiklopedi/zaman çizelgesi özetleri 1363 ya da 1364 diyor; hakemli makale okunmadı). 'teyit çıkmadı'; TDV'nin 'herhalde 1364' tahmini kesin gün sayılmaz. Madde düzeltme adayı ve çelişki-defteri adayı; gün uydurulmadı."
+},
+
+{ id:"sebep-sonuc-dulkadir-1515-ordekli-1522-artukova-eyalet", tur:"sebep-sonuc", yayin_adayi:false,
+  baslik:"Dulkadır ülkesi nasıl eyalet oldu? Alâüddevle'nin ölümü (13 Haziran 1515) ve Şehsuvaroğlu Ali Bey'in katli (1522)",
+  olay:["1522-01-01|Dulkadir ülkesinin ilhakı — Maraş merkezli Dulkadır eyaleti"],
+  kisa:"TDV'ye göre Alâüddevle Bey 13 Haziran 1515'te Ördekli'de yenilip öldü; yerine Yavuz Şehsuvaroğlu Ali Bey'i getirdi, Ali Bey 1522'de Artukova'da katledilince ülke Maraş merkezli eyalet oldu. Gün TDV'de yok, yalnız yıl.",
+  metin:"TDV 'Dulkadıroğulları' maddesine göre Alâüddevle Bey 1514'te Yavuz'un daveti üzerine Şah İsmâil seferine katılmadı ve Osmanlı kuvvetlerine güçlük çıkardı; Çaldıran ve Kemah'tan sonra Sinan Paşa komutasında gönderilen ordu Göksun ile Andırın arasında Ördekli'de onu yendi ve Alâüddevle öldürüldü (13 Haziran 1515). Yavuz beyliğin başına Şehsuvaroğlu Ali Bey'i getirdi; Ali Bey 1516'da Mercidâbık'ta, 1517'de Ridâniye'de Osmanlı ordusuna öncülük etti, 1519 Bozoklu Şeyh Celâl ve 1521 Canbirdi Gazâlî isyanlarının bastırılmasında rol aldı. Ferhad Paşa, Kanûnî'den ferman çıkartıp onu İran seferi bahanesiyle Tokat'a çağırdı ve Artukova'da çocuklarıyla birlikte katlettirdi (1522); ardından ülke Maraş merkezli eyalet oldu, Bozok ayrı sancak olarak bağlandı.",
+  kesinlik:"kesin",
+  kaynak:"TDV İslâm Ansiklopedisi, «Dulkadıroğulları» (islamansiklopedisi.org.tr/dulkadirogullari; yazar Refet Yinanç; 1514-1522 bölümü); 14 Aralık 2026 okundu. Başka kaynak OKUNMADI.",
+  ic_not:"Atlas 1522-01-01 yalnız yıl hassasiyetidir; TDV de 1522'nin gününü vermez ('1522'), dolayısıyla yıl uyuşur, gün ne doğrulanır ne çürütülür (gün uydurulmadı; Ocak 1 anahtarı yıl-başı yer tutucusudur). 13 Haziran 1515 (Alâüddevle'nin ölümü) atlasta ayrı bir olay olarak bu kesitte aranmadı. Dulkadır eyaletinin kuruluş günü TDV 'Dulkadıroğulları'nda verilmez ('bk. DULKADIR EYALETİ': ayrı madde okunmadı). Çelişki yok."
 }
 
 ];
