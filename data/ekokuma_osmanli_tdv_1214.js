@@ -64,6 +64,16 @@ window.EKOKUMA_OSMANLI_TDV = [
   kesinlik:"kesin",
   kaynak:"TDV İslâm Ansiklopedisi, «Selim I» (islamansiklopedisi.org.tr/selim-i; Mısır seferi bölümü); 14 Aralık 2026 okundu. Başka kaynak OKUNMADI.",
   ic_not:"GÜN FARKI: atlas 1516-12-29 'Kudüs'e gelişi' <-> TDV 30 Aralık 1516'da şehre girdi (29 Aralık TDV'de YOK; bir gün fark, madde düzeltme adayı). Atlas 1517-01-24 'Kahire'ye ilk giriş' <-> TDV Ridâniye'yi 22 Ocak verir ve Kahire'ye girişin günü bu kesitte okunmadı (24 Ocak ne doğrulandı ne çürütüldü). Atlas 1516-10-01 'Kudüs ve Filistin şehirlerinin Osmanlı yönetimine girişi' TDV'de 'Kudüs 30 Aralık 1516 ziyaret' ile aynı olay değildir (TDV bu kesitte Kudüs'ün teslim gününü vermez; okunmadı). Ikinci akademik kaynak OKUNMADI, hakem kararı yok. Çelişki-defteri adayı."
+},
+
+{ id:"tartisma-filibe-1363-eman-mi-kusatma-mi-765-1364", tur:"tartisma", yayin_adayi:false,
+  baslik:"Filibe ne zaman, nasıl alındı? 'Eman ile teslim' mi, 'uzun kuşatma' mı (1363-1364)",
+  olay:["1363-01-01|Filibe (Plovdiv) düştü — Meriç vadisi Osmanlı'ya geçti"],
+  kisa:"TDV iki anlatım verir: Lala Şâhin Filibe'yi Edirne'nin fethinden (5 Mayıs 1361) sonra eman ile almıştı; Osmanlı rivayeti ise uzun kuşatmanın ardından 765'te (herhalde 1364 bahar/yaz) teslim olduğunu söyler.",
+  metin:"TDV 'Murad I' maddesine göre Murad, Edirne'yi 5 Mayıs 1361'de aldıktan sonra Eski Zağra ve Filibe yönüne sefere çıktı, ama Orhan'ın ölüm haberi (Mart 1362) üzerine Bursa'ya döndü; Rumeli'de bıraktığı Beylerbeyi Lala Şâhin Edirne'de oturuyor, Eski Zağra ve Filibe'yi eman ile teslim almıştı. Aynı madde ise Meriç vadisinin bu önemli şehri için 'Osmanlı rivayetine göre uzun bir kuşatma sonunda 765'te (herhalde milâdî 1364 bahar veya yazında) teslim olduğunu' kaydeder. Filibe 767'de (1366) Lala Şâhin'in uç merkezi oldu. TDV iki anlatımı uzlaştırmaz; kesin gün vermez.",
+  kesinlik:"tartismali",
+  kaynak:"TDV İslâm Ansiklopedisi, «Murad I» (islamansiklopedisi.org.tr/murad-i; Rumeli fetihleri bölümü); 14 Aralık 2026 okundu. İkinci kaynak OKUNMADI.",
+  ic_not:"ÇELİŞKİ (TDV içi): 'eman ile teslim' (1362 öncesi/sırası, Edirne sonrası) <-> 'Osmanlı rivayeti: uzun kuşatma, 765 = 1364'. Atlas anahtarı 1363-01-01 yalnız yıl hassasiyetinde ve TDV'nin iki anlatımının hiçbiriyle örtüşmez (1363 ne 1361-62 ne 1364). Hakem kararı yapılmadı: ikinci/üçüncü akademik kaynak (örn. İnalcık, Imber, bağımsız Bulgar kaynakları) OKUNMADI; TDV'nin 'herhalde 1364' tahmini kesin gün sayılmaz. Madde düzeltme adayı ve çelişki-defteri adayı; gün uydurulmadı."
 }
 
 ];
