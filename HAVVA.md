@@ -1,11 +1,13 @@
 # HAVVA raporu — 14.12.2026 gece — HAVVA 14 ARALIK (C:\atlas; önceki: HAVVA 12 ARALIK ve C:\eczane-rc oturumu, ikisi de devretti)
 
 ## Yapılan (origin'de; Emre 14.12 bu oturumda her parçada itmeyi onayladı)
-- Dal origin/ek-okuma-alman-1214 @547fee323: 40 ek okuma kartı, 4 dosya (data/ekokuma_<ad>_1214.js):
-  alman_habsburg 22 · lehistan 8 · isvec 4 · hollanda 6. Hepsi yayin_adayi:false; ham metinden; şema, 900 karakter, id, olay bağı sınandı.
+- Dal origin/ek-okuma-alman-1214: 60 ek okuma kartı, 8 dosya (data/ekokuma_<ad>_1214.js):
+  1. tur: alman_habsburg 22 · lehistan 8 · isvec 4 · hollanda 6. 2. tur: habsburg_2 5 · lehistan_2 5 · isvec_2 4 · hollanda_2 6.
+  Hepsi yayin_adayi:false; şema, 900 karakter, id, olay bağı sınandı; riskli iddialar ham metinle karşılaştırıldı.
   denetle/paketle koşmadı; yükleyici satırları (_EKOKUMA_DOSYA_ADLARI) yok, siteye bağlı değil (KASA borcu).
 - Zayıf kaynaklı kartlar (ic_not'ta beyanlı): 3 Mayıs (Wikisource çevirisi), Legnica (yazar adı bulunamadı), Hollanda NNBW (1911-1924, tek kaynak).
-- Defter satırları aynı dalda: Ç-HAVVA-1214-1 (Rudolf'un seçildiği gün: 29 Eylül ↔ 1 Ekim 1273), B-HAVVA-1214-1 (TDV ve HLS 403).
+- Defter satırları aynı dalda: Ç-HAVVA-1214-2 (İsveç 1768: kral çekilmedi, tehdit etti), Ç-HAVVA-1214-3 (Wisselbank Avrupa'nın ilki değil),
+  Ç-HAVVA-1214-1 (Rudolf'un seçildiği gün: 29 Eylül ↔ 1 Ekim 1273), B-HAVVA-1214-1 (TDV ve HLS 403).
 - 12.12'nin beş dalı origin'de: almanya-ayikla-1212, kampanya-ayikla-yok-1212, ek-okuma-d1-roma-b-1212,
   ekokuma-bes-devlet-1212, worktree-havva-olcum-1212 (KASA'ya 14.12 gecesi bildirildi, cevap gelmedi).
 
@@ -13,6 +15,7 @@
 - B-HAVVA-1212-2: kampanya dalındaki 83 kayıt teyitsiz; teyitsiz siteye BAĞLANMAZ.
 
 ## Yapılacak
+- Başlığı kaynağa göre abartılı iki Lehistan maddesi: Nihil novi 1505 ('kral tek başına kanun koyamaz'), Hadiach 1658 ('federasyona bağladı'; hiç uygulanmadı).
 - Almanya'da kartsız kalan: ABD 1917 (başlanmadı), Kongo Konferansı 1884 (HTTP 429), Morgarten 1315 (HLS 403).
 - roma-b-1212 ile roma-c-1213 ÖLÇÜLDÜ: c, b'yi içermiyor. b'de olup c'de olmayan 2 dosya var (ekokuma_roma_antik_b_1212, ekokuma_roma_bizans_b_1212);
   ikisi de alınmalı. Deneme birleştirmesinde tek çatışma BORC-DEFTERI.md. 2 kartta tur alanı farklı (b: teknik-bilimsel; c: nesne-teknik / kavram).
