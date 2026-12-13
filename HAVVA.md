@@ -1,7 +1,7 @@
 # HAVVA raporu — 14.12.2026 gece — HAVVA 14 ARALIK (C:\atlas; önceki: HAVVA 12 ARALIK ve C:\eczane-rc oturumu, ikisi de devretti)
 
-## Yapılan (YEREL, itme onayı Emre'den bekleniyor)
-- Dal worktree-ek-okuma-alman-1214: 34 ek okuma kartı, 4 dosya (data/ekokuma_<ad>_1214.js):
+## Yapılan (origin'de; Emre 14.12 bu oturumda her parçada itmeyi onayladı)
+- Dal origin/ek-okuma-alman-1214 @4bddd894d: 34 ek okuma kartı, 4 dosya (data/ekokuma_<ad>_1214.js):
   alman_habsburg 16 · lehistan 8 · isvec 4 · hollanda 6. Hepsi yayin_adayi:false; ham metinden; şema, 900 karakter, id, olay bağı sınandı.
   denetle/paketle koşmadı; yükleyici satırları (_EKOKUMA_DOSYA_ADLARI) yok, siteye bağlı değil (KASA borcu).
 - Zayıf kaynaklı kartlar (ic_not'ta beyanlı): 3 Mayıs (Wikisource çevirisi), Legnica (yazar adı bulunamadı), Hollanda NNBW (1911-1924, tek kaynak).
@@ -19,7 +19,6 @@
 - m-008898 (Sırbistan, Malcolm/Uğurlu) çelişkisi CELISKI-DEFTERI.md'de yok (main'de arandı: 0); satırı açılmalı.
 
 ## Emre'den beklenen
-- Bu oturumda dalları origin'e itme onayı.
 - Eski worktree'leri silme kararı (164 worktree; atlas-w-m3k ve atlas-w-motor3 silinmemeli).
 
 ## Ölçülemeyen
