@@ -86,7 +86,7 @@ window.EKOKUMA_D1_OSM_A = [
   ic_not:"tur: tartisma. Çelişki (atlas içi, ikinci el): savas-mercidabik-1516 kartı TDV'ye dayanarak ihanet iddiasını doğru bulmaz (Hayır Bey ve Canbirdi'nin padişahla teması savaştan sonra), memluk-ek5-kansu-gavri-kimdir kartı ise Gavri'nin 'bir rivayete göre atından düşerek' öldüğünü TDV'den aktarır; İnalcık 'inme' der. Bu çelişki bu oturumda TDV'ye gidilerek HAKEMLENEMEDİ (403): borç — hakemli karar için üçüncü ve dördüncü kaynak (ör. İbn İyâs, İbn Zünbül neşri/tezi) açılmalı. 'İhanet' İnalcık'ta 'atfolunmaktadır' kipindedir, kendi hükmü değildir; kart bu ayrımı korur. Hayır Bey'in sonraki valiliği memluk-ek4-misir-1517-sonrasi-hayir-bey kartında.",
   yayin_adayi:false },
 
-{ id:"nesne-sancak-i-serif-ukab-1517", tur:"teknik-bilimsel",
+{ id:"nesne-sancak-i-serif-ukab-1517", tur:"nesne-teknik",
   baslik:"Ridâniye'de Selim'in başında dalgalanan Peygamber sancağı: 'Ukab'",
   olay:["1517-01-22|Ridaniye — Mısır'ın fethi ve hilâfet"],
   kisa:"Peygamber'e ait sayılan siyah 'Ukab' sancağı 1517'de Ridâniye'de Selim'in ordusunda taşındı; İstanbul'a ne zaman getirildiği ise dört farklı rivayetle anlatılır.",

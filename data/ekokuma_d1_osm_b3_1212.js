@@ -132,7 +132,7 @@ window.EKOKUMA_D1_OSM_B3 = [
   yayin_adayi:false },
 
 // ── PÎRÎ REİS 1513 (2) ─────────────────────────────────────────────────────
-{ id:"nesne-pirireis-1513-dunya-haritasi", tur:"teknik-bilimsel",
+{ id:"nesne-pirireis-1513-dunya-haritasi", tur:"nesne-teknik",
   baslik:"Pîrî Reis'in 1513 haritası: ceylan derisi üzerine, Gelibolu'da çizilmiş bir parça",
   olay:["1513-01-01|Pîrî Reis, günümüze ulaşan en eski dünya haritasını çizdi"],
   kisa:"Haritanın kendi notuna göre Pîrî Reis onu Gelibolu'da çizdi; elimizdeki yalnız bir parçadır, 1929'da Topkapı Sarayı'nda bulundu ve 1517'de Mısır'ın alınmasından sonra Yavuz'a sunuldu.",

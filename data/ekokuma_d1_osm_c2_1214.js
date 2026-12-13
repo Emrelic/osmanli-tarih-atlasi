@@ -42,7 +42,7 @@ window.EKOKUMA_D1_OSM_C2 = [
   ic_not:"Çelişki: Ünal 'zorunda kaldı' (Mısır filosunun Ocak ortasında Çanakkale yakınında olması, batılı yardım talebinin sonuçsuz kalması); Demirbaş filoyu 'çaresizlik değil, İngiliz işbirliğini çekecek plan' olarak okur. Demirbaş'ın belge dayanağı (Osmanlı arşiv) yalnız özet/girişte okundu, gövde okunmadı; bu yüzden hangisinin doğru olduğuna karar verilmedi. Rus keşif çalışmasının 'yardım maksadının yalnız Mısır meselesi olmadığını gösterdiği' Ünal'ın çıkarımıdır (dn. 1, Muravyev s. 261-266, 299-301 OKUNMADI). Takvim: Ünal Rus (Jülyen) günlerini '8 (20) Şubat' diye iki günle verir; 20 Şubat Gregoryen atlas kaydıyla uyuşur. '2 Şubat' (kabul) ve '2 Şubat'ta Sivastopol'dan hareket' iki ayrı iddiadır, takvimi belirtilmemiştir; çevrilmedi. ATLAS DÜZELTME ADAYI: Ünal Kütahya Anlaşması'nı '8 (20) Nisan' (s. 191) verir; atlas 'Kütahya Uzlaşması (sözlü)' kaydı 1833-05-06'dır. İki gün arasında 16 gün vardır; Demirbaş (s. 2) 'Mayıs 1833' der. Ünal'ın Nisan tarihi atlasla çelişir, TDV okunmadığından karar verilmedi. Çift teyit yok (iki makale zaten çelişen yorumdadır).",
   yayin_adayi:false },
 
-{ id:"nesne-moskof-tasi-beykoz-selvi-burnu-1833", tur:"teknik-bilimsel",
+{ id:"nesne-moskof-tasi-beykoz-selvi-burnu-1833", tur:"nesne-teknik",
   baslik:"Moskof Taşı: Rusların Boğaz'da bıraktığı, Osmanlı'nın şiir kazıttığı kaya",
   olay:["1833-02-20|Rus donanması Büyükdere önlerinde"],
   kisa:"Rus ordusu Boğaz'dan ayrılırken Beykoz'da Selvi Burnu'na yekpare bir kaya dikti; Osmanlı tarafı sonradan taşa iki devletin dostluğunu öven bir dörtlük kazıttı. Anıt günümüze ulaşmadı.",

@@ -91,7 +91,7 @@ window.EKOKUMA_D1_OSM_B2 = [
   ic_not:"Çelişki: doğum yılı Yardımcı 1843 (Vize), Erdem 1845; soyadı Yardımcı 'Avcıoğlu', Erdem 'Avkan'. Hakem kaynak (Çoker, Türk Parlamento Tarihi c. 3, s. 865, TBMM yayını) Yardımcı'nın dipnotunda anılır ama OKUNMADI; TDV 403. Seçim sonuçları ve kimlik için TBMM'nin biyografi künyesi aranmadı (borç). Çift teyit: açılış konuşmasını yapan kişi ve saat için Erdem + Yardımcı örtüşür; doğum yılı/soyadı için ÇIKMADI.",
   yayin_adayi:false },
 
-{ id:"nesne-ilk-tbmm-binasi-ittihat-terakki-kulubu-1920", tur:"teknik-bilimsel",
+{ id:"nesne-ilk-tbmm-binasi-ittihat-terakki-kulubu-1920", tur:"nesne-teknik",
   baslik:"İlk Meclis binası: yarım kalmış kulüp, ilkokul sıraları, kahvehane lambası",
   olay:["1920-04-23|Türkiye Büyük Millet Meclisi'nin açılışı"],
   kisa:"Birinci TBMM, İttihat ve Terakki'nin 1915'te halk yardımıyla yapmaya başladığı kulüp binasında toplandı; salonun sıraları bir ilkokuldan, çatı kiremitleri başka bir okulun inşaatından, avize yerine kullanılan lamba bir kahvehaneden geldi.",
