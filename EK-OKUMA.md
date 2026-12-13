@@ -186,6 +186,46 @@ Sayfa zaten 19,8 MB gzip indiriyor; bu eksen ona eklenemez.
 
 ---
 
+# ④ NESNE-TEKNİK KARTLARI + TESPİT SİSTEMİ (12 Aralık 2026)
+
+**Yeni tür `nesne-teknik`** — madde metninde geçen SOMUT nesne/teknolojinin hikâyesi + teknik
+özellikleri (Haliç zinciri, Rum ateşi, Şahi topu, matbaa makinesi…). "Hap gibi": `kisa` 1-2 cümle,
+`metin` 2-4 cümle, tavan 900 karakter. Şema sebep-sonuç/magazinle AYNI (id · tur · baslik · olay ·
+kisa · metin · kesinlik · kaynak · ic_not); `metin` önerisi: HİKÂYE. (kim/ne zaman/neden) + TEKNİK.
+(boyut, malzeme, menzil… — yalnız kaynakta yazan sayı). Rivayetli nesne ayrıntısı `kesinlik:` ile
+etiketlenir (EN ÖNEMLİ KURAL burada da geçerli).
+
+🔴 **Yükleme borcu:** `EKOKUMA_TUR`da `nesne-teknik` satırı YOKTUR (D099: tanımsız tür sessizce
+kaybolur). Önerilen satır (js/app.js'e "ek okuma sekmesi" oturumu ekler; bu dal dokunmadı):
+`"nesne-teknik": { etiket: "⚙️ Nesne / Teknik", kaynak: function () { return _ekHavuz(); } },`
+O güne dek pilot kartlar `tur:"teknik-bilimsel"` + id öneki `nesne-` + `ic_not`ta "tur: nesne-teknik'e
+taşınacak" ile yazılır (toplu geçiş: `tur` alanını değiştirmek yeter). Dosya adı da
+`_EKOKUMA_DOSYA_ADLARI`na aynı oturumca eklenir.
+
+## 🔴 Kart bütçesi olayın önemiyle ölçeklenir (Emre, 12 Aralık 2026)
+Sabit "madde başına 1-2 kart" ve "devlet başına %10-15" tavanı **YOKTUR.** Önemsiz maddede 0 kart;
+dönüm noktasında (İstanbul'un Fethi, Amerika'nın keşfi, Fransız Devrimi, Magna Carta) ~20 kart;
+İkinci Viyana Kuşatması, Kanije savunması (Tiryaki Hasan Paşa + hikâyeler) gibilerde 2-3+ kart.
+`arac/ek_okuma_aday.py` bütçeyi `onem:`/`dunya:` alanlarından önerir (`butce()`): onem 5 + dünya ≥4 → 20 ·
+onem 5 + dünya 3 → 5 · onem 5 → 3 · onem 4 → 3 (dünya ≥3) / 2 · onem 3 → 1 · ≤2 → 0;
+`--onem-sirala` açığı (bütçe − mevcut kart) büyük maddeleri öne alır. Bütçe ÜST SINIRDIR, hedef değil:
+"bahsetmeye değer mi" testi ve çer-çöp yasağı aynen geçerli; kaynağı okunamayan konuya kart yazılmaz.
+
+## Tespit sistemi — `arac/ek_okuma_aday.py` (modelsiz)
+```
+py arac/ek_okuma_aday.py --kapsam [--yaz denetim/EK-OKUMA-KAPSAM-1212.md]      # global bazlı kapsam
+py arac/ek_okuma_aday.py --osmanli --kartsiz [--en-az orta]                     # Osmanlı çekirdeği (OLAYLAR, OLAYLAR_EK<n>)
+py arac/ek_okuma_aday.py --global <GLOBAL> --gun A..B --hepsi [--json]          # günlük pencere, kartlılar dahil
+```
+Kart↔madde eşleme: `olay:["gün|ad"]` / `baglanti:` / `t` günü; aynı gün birden çok madde varsa ad
+jetonu. Aday türleri: `kisi` (kisiler alanı + unvan/özel ad), `yer`, `savas`, `antlasma`, `tartisma`
+(rivayet/iddia sözcükleri), `nesne-teknik` (sözcük listesi + büyük harfli önceki sözcük; bilinen adlar
+`NESNE_OZEL`). `VAR:` sütunu mükerrer ön-taramadır (yalnız başlık/id jetonu; kesin değil). Aday ≠ kart:
+yazmadan önce kaynak okunur. Sözcük listesi `NESNE`/`NESNE_OZEL` genişletilebilir. Sınır: metinde
+adı geçmeyen nesne (ör. "Haliç zinciri" maddede yoksa) adaydan çıkmaz — kart yazarı elle ekler.
+
+---
+
 # SIRA
 
 ```
