@@ -44,6 +44,26 @@ window.EKOKUMA_OSMANLI_TDV = [
   kesinlik:"kesin",
   kaynak:"TDV İslâm Ansiklopedisi, «Süleyman I» (islamansiklopedisi.org.tr/suleyman-i; yazar Feridun Emecen; son sefer bölümü); 14 Aralık 2026 okundu. Başka kaynak OKUNMADI.",
   ic_not:"Atlas 1566-05-01 TDV (11 Şevval 973 = 1 Mayıs 1566) ile BİREBİR uyar. Ölüm gecesi TDV'de '20-21 Safer 974 (6-7 Eylül 1566)' diye verilir; ölümün gizlenmesi ve Sigetvar'ın düşüşü 1566 sonrası UMIT'in dalındaki (ek-okuma-osmanli-c-1214) kartların konusudur, burada tekrarlanmadı. Hastalığın niteliği (gut, vb.) TDV bu kesitte vermez; kartta yok. Çelişki yok."
+},
+
+{ id:"sebep-sonuc-caldiran-yolu-20-mart-1514-ambargo-yiyecek-hemdem", tur:"sebep-sonuc", yayin_adayi:false,
+  baslik:"Çaldıran'a giden yol: ipek ambargosu, 20 Mart 1514 hareketi ve sızlanan ordu",
+  olay:["1514-03-20|Yavuz Sultan Selim, Çaldıran Seferi için Edirne'den yola çıktı"],
+  kisa:"TDV'ye göre Yavuz, İran ipeğine ambargo koyduktan sonra 23 Muharrem 920'de (20 Mart 1514) Edirne'den çıktı; yolda yiyecek sıkıntısı ordunun sızlanmasına yol açtı.",
+  metin:"TDV 'Selim I' maddesine göre Yavuz Sultan Selim İran seferinden önce ticarî bir ambargo başlattı, İran ipeğinin Batı'ya girişini yasakladı, sınırları kapattı; yasağa uyan olmayanların malına el kondu. Oğlunu Manisa'dan çağırıp yerine vekil bıraktı ve Edirne'den 23 Muharrem 920'de (20 Mart 1514) yola çıktı; İzmit'e ulaşınca Şah İsmâil'e savaş ilân eden mektup yolladı. Şah'ın 18 Temmuz'da ulaşan cevabında hakaret içeren mektuba yakışmadığı, savaşa hazır olduğu yazıyordu; bazı kaynaklarda yaşmak, kadın kıyafeti ve afyon gönderdiği rivayet edilir. Safevî sınırından sonra tahrip edilmiş arazide yiyecek kıtlığı arttı, özellikle yeniçeriler sızlandı; padişah divanlarda geri dönüş telkinlerine direndi ve Karaman Beylerbeyi Hemdem Paşa'yı idam ettirdi.",
+  kesinlik:"kesin",
+  kaynak:"TDV İslâm Ansiklopedisi, «Selim I» (islamansiklopedisi.org.tr/selim-i; Çaldıran seferi bölümü); 14 Aralık 2026 okundu. Başka kaynak OKUNMADI.",
+  ic_not:"Atlas 1514-03-20 TDV (23 Muharrem 920 / 20 Mart 1514) ile BİREBİR uyar. Yaşmak/kadın kıyafeti/afyon TDV'de 'bazı kaynaklarda rivayet edilir' diye geçer: kartta rivayet olarak bırakıldı, olgu değildir (kesinlik: kartın geri kalanı için 'kesin', rivayet cümlesi metinde açıkça rivayet). Çaldıran Savaşı'nın kendi günü ve sonucu bu kesitte okunmadı (başka kartta: sebep-sonuc-caldiran-tebriz-surgunu-1514). Çelişki yok."
+},
+
+{ id:"sebep-sonuc-misir-seferi-kudus-30-aralik-1516-gazze-ridaniye-22-ocak-1517", tur:"sebep-sonuc", yayin_adayi:false,
+  baslik:"Şam'dan Kahire'ye: Kudüs'e 30 Aralık 1516'da girdi, Gazze'den 9 Ocak'ta çıktı, Ridâniye 22 Ocak 1517",
+  olay:["1516-12-29|Yavuz Sultan Selim'in Kudüs'e gelişi","1517-01-24|Osmanlı birliklerinin Kahire'ye ilk girişi"],
+  kisa:"TDV'ye göre Yavuz 15 Aralık 1516'da Şam'dan çıktı, 30 Aralık'ta Kudüs'ü ziyaret etti, 2 Ocak 1517'de Gazze'ye girdi, 9 Ocak'ta çöle çıktı ve 22 Ocak'ta Ridâniye'de Memlük savunmasını dolaşarak yardı.",
+  metin:"TDV 'Selim I' maddesine göre Tomanbay'ın sultan seçildiğini öğrenen Yavuz, Şam'da tartışmalı divanlardan sonra Mısır'a yürümeye karar verdi; Sinan Paşa'yı 4000 kişiyle Gazze'ye gönderdi, 15 Aralık'ta Şam'dan hareket etti. 26 Aralık'ta Celcûliye'de Sinan Paşa'nın Hanyunus'ta Canbirdi Gazâlî'nin kuvvetlerini dağıttığı haberi geldi; padişah 1500 kişiyle Kudüs'e gidip 30 Aralık'ta şehre girdi, Mescid-i Aksâ'da akşam, Kubbetü's-sahre'de yatsı namazını kıldı. 8 Zilhicce 922'de (2 Ocak 1517) Gazze'ye girdi, sefere karşı çıkan Vezir Hüseyin Paşa'yı idam ettirdi, 9 Ocak'ta Gazze'den ayrıldı. Tomanbay Mukattam'dan Nil'e hendek ve top hattı kurmuştu; plan hatta saldırmayıp Mukattam yanından dolaşmaktı. Savaş 22 Ocak'ta Ridâniye'de yapıldı, Memlük birlikleri dağıldı, Sinan Paşa öldü.",
+  kesinlik:"kesin",
+  kaynak:"TDV İslâm Ansiklopedisi, «Selim I» (islamansiklopedisi.org.tr/selim-i; Mısır seferi bölümü); 14 Aralık 2026 okundu. Başka kaynak OKUNMADI.",
+  ic_not:"GÜN FARKI: atlas 1516-12-29 'Kudüs'e gelişi' <-> TDV 30 Aralık 1516'da şehre girdi (29 Aralık TDV'de YOK; bir gün fark, madde düzeltme adayı). Atlas 1517-01-24 'Kahire'ye ilk giriş' <-> TDV Ridâniye'yi 22 Ocak verir ve Kahire'ye girişin günü bu kesitte okunmadı (24 Ocak ne doğrulandı ne çürütüldü). Atlas 1516-10-01 'Kudüs ve Filistin şehirlerinin Osmanlı yönetimine girişi' TDV'de 'Kudüs 30 Aralık 1516 ziyaret' ile aynı olay değildir (TDV bu kesitte Kudüs'ün teslim gününü vermez; okunmadı). Ikinci akademik kaynak OKUNMADI, hakem kararı yok. Çelişki-defteri adayı."
 }
 
 ];
