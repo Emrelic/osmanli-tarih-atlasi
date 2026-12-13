@@ -30,6 +30,16 @@ window.EKOKUMA_OSMANLI_HAKEM = [
   ic_not:"tur: tartisma. HAKEM: TDV '26 Ekim 1912' yazar ve takvim türünü belirtmez; '13 gün fark → 8 Kasım' hesabı bu kartın ÇIKARIMIDIR (Rumî/Jülyen farkı 1912'de 13 gündür), TDV'de açık yazılı değildir. Atlas 1912-11-08 bu çıkarımla uyumludur. Diğer günler (9 ve 10 Kasım) başka makalelerde verilmiş, bu dalda OKUNMADI; TDV'ye karşı iki bağımsız kaynak teyidi YOKTUR ⇒ TDV'nin günü (26 Ekim, Gregoryen 8 Kasım) kalır. Teslimin 'alınış' mı 'bırakış' mı sayıldığı ayrı bir tanım meselesidir."
 },
 
+{ id:"tartisma-aden-1839-ingiliz-yerlesmesi-1802-antlasmasi-tdv", tur:"tartisma", yayin_adayi:false,
+  baslik:"İngilizler Aden'e hangi anlaşmaya dayanarak yerleşti? TDV 1802'yi söyler, başka bir çalışma bunu reddeder",
+  olay:["1839-01-19|İngilizlerin Aden'e yerleşmesi"],
+  kisa:"TDV'ye göre İngilizler 1802'de Lehic Sultanı Ahmed b. Abdülkerîm'le imzaladıkları ticaret ve dostluk anlaşmasına dayanıp 1839'da Aden'e yerleşti; bu bilgiyi aktarılan bir çalışma (Akalın) doğrulamaz.",
+  metin:"TDV 'Aden' maddesi Aden'in bir dönemden sonra Zeydî imamların hâkimiyetine geçtiğini ve Osmanlı Devleti'nin bölgedeki imamlarla ilişkilerinin 1914'e kadar sürdüğünü yazar. Hindistan'ı sömürgeleştiren İngilizler Aden'i ikmal üssü olarak görmüş, 1802'de Lehic Sultanı Ahmed b. Abdülkerîm ile imzaladıkları ticaret ve dostluk anlaşmasına dayanarak 1839'da şehre yerleşmiştir. Aden önce idarî olarak Bombay eyaletine bağlandı, 1937'de doğrudan İngiltere'ye bağlı kolonileşti. Atlasın 1839 maddesi bu TDV cümlesini izler; BORÇ kaydındaki not ise Akalın'ın 1827'den beri sultanın Muhsin b. Fadl olduğunu ve 1802 anlaşmasının bulunmadığını yazdığını söyler.",
+  kesinlik:"tartismali",
+  kaynak:"TDV İslâm Ansiklopedisi, «Aden» (islamansiklopedisi.org.tr/aden; İngiliz yerleşmesi cümlesi okundu). Akalın'ın çalışması BU OTURUMDA OKUNMADI; yalnız BORC-DEFTERI D-EKOKUMA-1212-14 notundan aktarıldı.",
+  ic_not:"tur: tartisma. HAKEM: TDV (1802 anlaşması, sultan Ahmed b. Abdülkerîm) ↔ Akalın (aktarıldığı kadarıyla: 1827'den beri sultan Muhsin b. Fadl, 1802 anlaşması yok). Kural: TDV'ye karşı ≥2 bağımsız akademik kaynak aynı şeyi söylemedikçe TDV kalır; burada TDV'ye karşı yalnız BİR çalışma (okunmamış) var ⇒ TDV bilgisi kalır, ama 'tartismali' olarak beyan edilir. 1839-01-19 günü TDV'de YOK (yalnız yıl); gün atlas kaydıdır, bu kartta doğrulanmadı. Zeydî imamların hâkimiyetinin başladığı dönem okunan alıntıda kesik göründüğü için YAZILMADI."
+},
+
 { id:"tartisma-ilk-osmanli-akcesi-1326-1327-tdv", tur:"tartisma", yayin_adayi:false,
   baslik:"İlk Osmanlı akçesi 1326 mı, 1327 mi? TDV 'kesin bilinmiyor' der, bir sikkede 727 tarihi var",
   olay:["1327-01-01|İlk Osmanlı akçesinin basılması"],
