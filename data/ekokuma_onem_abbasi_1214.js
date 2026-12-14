@@ -1,6 +1,6 @@
 // EK OKUMA — ABBÂSÎ, önem sıralı ikinci dalga (14 Aralık 2026, HAVVA). Görev: GOREV-EK-OKUMA-DEVLET-ONEM-1214.md
 // (origin/devlet-onem-1214). 10 kart. TDV maddeleri tarayıcıda, makaleler indirilen PDF'lerde okundu.
-// Ölçüt: yayin_adayi:false yalnız çekirdeği iki bağımsız akademik kaynakta okunmuş kartta kaldırıldı (5 açık, 5 gizli).
+// Ölçüt: yayin_adayi:false yalnız çekirdeği iki bağımsız akademik kaynakta okunmuş kartta kaldırıldı (ikinci kaynak aramasından sonra 8 açık, 2 gizli).
 // Yükleyici adı js/app.js _EKOKUMA_DOSYA_ADLARI listesindedir.
 window.EKOKUMA_ONEM_ABBASI_1214 = [
 
@@ -49,32 +49,32 @@ window.EKOKUMA_ONEM_ABBASI_1214 = [
   kaynak:"TDV İslâm Ansiklopedisi, \"Mihne\" (Hayrettin Yücesoy) · \"Mihne Sorgulamaları ve Bu Sorgulamaların Kelamî Analizleri\", Mesned İlahiyat Araştırmaları Dergisi (Güz 2019-2), s. 499-523",
   ic_not:"ÇİFT KAYNAK: mektup, vali eliyle sorgu, Bişr b. Velîd ve Ahmed b. Hanbel'in sorgulanması iki kaynakta da okundu. Sözler Mesned s. 501-504'teki tutanak çevirisinden. Zincir, Tarsus ve 849 yalnız TDV'de. Mesned PDF'inde yazar adı tutarsızdır (başlıkta Bayram Çınar, sayfa üstünde Bayram Çetin, atıf satırında Abdurrahman Güneş); kaynakta yazar yazılmadı." },
 
-{ id:"onem-abbasi-bir-gunluk-halife", tur:"kimdir", yayin_adayi:false,
+{ id:"onem-abbasi-bir-gunluk-halife", tur:"kimdir",
   baslik:"Bir gün bir gece halife olan şair: İbnü'l-Mu‘tez",
   olay:["0908-08-14|Çocuk yaştaki Muktedir"],
   kisa:"Çocuk halife Muktedir'e karşı darbe yapanlar, tahta Abbâsî hanedanının ünlü şairini çıkardı. Hilâfeti ertesi gün çöktü.",
   metin:"İbnü'l-Mu‘tez halife torunu ve halife oğluydu; babası tahttan indirilip hapiste ölmüştü. Kendisi siyasetten uzak durmuş, şiirle ve ilimle tanınmıştı.\n\nMuktedir 908'de küçük yaşta halife olunca bir grup kumandan, kadı ve kâtip onu indirmeye karar verdi ve tahtı şaire önerdi. O, kan dökülmemesi şartıyla kabul etti. 17 Aralık'ta halife ilân edildi.\n\nErtesi gün saray gulâmları saldırıya geçti, taraftarları dağıldı. İbnü'l-Mu‘tez bir mücevher tüccarının evine sığındı. Yeri ihbar edildi; yakalandı ve 29 Aralık'ta öldürüldü.\n\nBirçok tarihçi onu halife saymaz. İhsan Arslan ise kendisine biat edildiği için sayılması gerektiğini savunur: Abbâsî halifelerinin sayısı otuz yedi değil, otuz sekizdir.",
   kesinlik:"kesin",
-  kaynak:"TDV İslâm Ansiklopedisi, \"İbnü'l-Mu‘tez\" (İsmail Durmuş) · İhsan Arslan, \"Abdullah b. Mu'tez'in Halifeliği\", Uluslararası Sosyal Araştırmalar Dergisi 7/33",
-  ic_not:"BAĞIMSIZLIK KUŞKULU: olgular iki metinde de okundu, ama Arslan'ın bazı cümleleri TDV maddesiyle neredeyse aynıdır; bu yüzden çift teyit sayılmadı, kart gizli (B-HAVVA-1214-7). Kan dökülmeme şartı yalnız Arslan'da (İbn Miskeveyh, Taberî). 17 ve 29 Aralık TDV'den. Atlasta darbenin kendi maddesi yok; kart Muktedir'in halifeliğine bağlandı." },
+  kaynak:"TDV İslâm Ansiklopedisi, \"İbnü'l-Mu‘tez\" (İsmail Durmuş) · İhsan Arslan, \"Abdullah b. Mu'tez'in Halifeliği\", Uluslararası Sosyal Araştırmalar Dergisi 7/33 · Miskeveyh, The Eclipse of the Abbasid Caliphate, çev. D. S. Margoliouth, c. IV (Oxford, 1921), s. 4-9 — archive.org",
+  ic_not:"ÇİFT KAYNAK (14.12.2026): Miskeveyh'in çevirisi (s. 4-9) okundu: kumandan, kâtip ve kadıların girişimi, biat, ertesi gün dağılma, mücevherci İbnü'l-Cessâs'ın evi, ihbar ve yakalanma. Miskeveyh ölümü ‘sarayda öldüğü duyuruldu’ diye verir, gün vermez; TDV'deki günler onda yoktur. Arslan'ın bazı cümleleri TDV maddesiyle neredeyse aynıdır; ikisi tek kaynak sayıldı. Kan dökülmeme şartı yalnız Arslan'da (İbn Miskeveyh, Taberî). 17 ve 29 Aralık TDV'den. Atlasta darbenin kendi maddesi yok; kart Muktedir'in halifeliğine bağlandı." },
 
-{ id:"onem-abbasi-samerra-evlilik", tur:"sok-haberler", yayin_adayi:false,
-  baslik:"Maaş defterine yazılan eşler: Sâmerrâ askerine evlilik yasağı",
+{ id:"onem-abbasi-samerra-evlilik", tur:"sok-haberler",
+  baslik:"Sâmerrâ askerine evlilik yasağı: eşini devlet seçti, boşanmak yasaktı",
   olay:["0836-01-01|Mu'tasım Sâmerrâ"],
   kisa:"Mu‘tasım Türk askerlerinin başka soydan kadınlarla evlenmesini yasakladı. Onlar için Türk cariyeler satın alındı ve deftere yazıldı.",
   metin:"Sâmerrâ bir başkentten çok bir ordugâh gibi düzenlendi. Birlikler geldikleri ülkelere göre ayrı mahallelere yerleştirildi; Türk kumandanların her birine kendi semti verildi.\n\nAyrım evliliğe kadar uzandı. Askerlerin savaşçı özelliklerini ve bağlılıklarını yitireceğinden çekinilerek başka topluluklardan kadınlarla evlenmeleri yasaklandı. Bunun yerine Türk kızları satın alındı. Bu kadınlara maaş bağlandı, adları defterlere geçirildi. Kaydın bir sonucu daha vardı: askerler bu eşlerini boşayamıyordu.\n\nBu kadınların ne düşündüğünü kaynaklar yazmaz; biz onları yalnızca defter kaydı olarak tanıyoruz.",
   kesinlik:"iddia",
-  kaynak:"Bahattin Kök, \"Samerra'nın Kuruluşu\", EAÜİFD 19 (2003), s. 7-48 (Mes‘ûdî ve Corcî Zeydân'a atıfla)",
-  ic_not:"TEK KAYNAK: evlilik yasağı, satın alma, maaş ve boşanma yasağı yalnız Kök'te (PDF s. 39, dn. 124). Semt düzenini TDV \"Sâmerrâ\" da doğrular. Son paragraf okunan metnin sessizliğine dayanır, bütün kaynaklar taranmadı." },
+  kaynak:"Bahattin Kök, \"Samerra'nın Kuruluşu\", EAÜİFD 19 (2003), s. 7-48 (Mes‘ûdî ve Corcî Zeydân'a atıfla) · Hatice Kübra Topuz, \"Abbasi Başşehri Samerra ve Abbasi Tarihinde Samerra Dönemi\", İSTEM 18 (2011), s. 83-112 — dergipark.org.tr",
+  ic_not:"ÇİFT KAYNAK (14.12.2026): Topuz 2011 (s. 90, dn. 55; Ya'kûbî'nin Büldân'ına dayanır) okundu: askerin savaşçı özelliği korunsun diye Türk eşler getirildi, onlardan ayrılıp başka kadınla evlenmek yasaklandı. Kök ise Mes'ûdî ve Corcî Zeydân'a dayanır. Topuz uygulamayı Bağdat yıllarından başlatır. Satın alma, maaş ve defter kaydı yalnız Kök'te (PDF s. 39, dn. 124). Semt düzenini TDV \"Sâmerrâ\" da doğrular. Son paragraf okunan metnin sessizliğine dayanır, bütün kaynaklar taranmadı." },
 
-{ id:"onem-abbasi-bagdat-horoskop", tur:"teknik-bilimsel", yayin_adayi:false,
+{ id:"onem-abbasi-bagdat-horoskop", tur:"teknik-bilimsel",
   baslik:"Bağdat'ın doğum saatini müneccimler seçti",
   olay:["0762-01-01|Mansûr Bağdat'ın (Medînetüsselâm)"],
   kisa:"Mansûr ilk tuğlayı, müneccim Nevbaht'ın hesapladığı uğurlu anda koydu. Gökyüzü kaydı bugün temelin gününü bulmakta kullanılıyor.",
-  metin:"Temel atmadan önce Mansûr müneccim Nevbaht'a uğurlu vakti sordu. O da güneşin ve gezegenlerin konumuna bakıp şehrin uzun ömürlü ve bayındır olacağı anı belirledi. Vakit gelince halife ilk tuğlayı kendi eliyle koydu.\n\nBu törenin beklenmedik bir yararı oldu. İbnü'l-Fakîh temel anındaki gökyüzünü, yani şehrin horoskopunu kaydetmişti. Gezegenlerin yeri hesaplanabildiği için modern araştırmacılar kaydı tarihe çevirebildi: Allawi'nin hesabı 31 Temmuz 762, saat 13.57'yi verir.\n\nAstroloji geleceği bilmedi; yuvarlak şehir yaklaşık yarım asır merkez kaldı. Ama geçmişi tarihlemeye yaradı.",
+  metin:"Temel atmadan önce Mansûr müneccim Nevbaht'a uğurlu vakti sordu. O da güneşin ve gezegenlerin konumuna bakıp şehrin uzun ömürlü ve bayındır olacağı anı belirledi. Vakit gelince halife ilk tuğlayı kendi eliyle koydu.\n\nBu törenin beklenmedik bir yararı oldu. İbnü'l-Fakîh temel anındaki gökyüzünü, yani şehrin horoskopunu kaydetmişti. Gezegenlerin yeri hesaplanabildiği için modern araştırmacılar kaydı tarihe çevirebildi: Allawi'nin hesabı 31 Temmuz 762, saat 13.57'yi verir; bilim tarihçisi David Pingree 30 Temmuz der.\n\nAstroloji geleceği bilmedi; yuvarlak şehir yaklaşık yarım asır merkez kaldı. Ama geçmişi tarihlemeye yaradı.",
   kesinlik:"iddia",
-  kaynak:"Dündar, \"Bir Mezopotamya Şehri Olarak Bağdat\", İslam Araştırmaları Dergisi 46 (2021), s. 18-19",
-  ic_not:"TEK KAYNAK: Nevbaht, ilk tuğla ve horoskop hesabı yalnız Dündar'da okundu. Makale 4 Cemâziyelevvel 145 / 31 Temmuz 762 cumartesi der. Allawi'nin çalışması ayrıca okunmadı. Atlasın maddesi yalnız yıl taşır; gün bu kartla değiştirilmez." },
+  kaynak:"Dündar, \"Bir Mezopotamya Şehri Olarak Bağdat\", İslam Araştırmaları Dergisi 46 (2021), s. 18-19 · David Pingree, \"Māshā'allāh\", Dictionary of Scientific Biography — encyclopedia.com",
+  ic_not:"ÇİFT KAYNAK (14.12.2026): Pingree'nin maddesi, müneccim Mâşâallah'ın Bağdat'ın 30 Temmuz 762'de kurulması kararını veren astroloji görüşmelerine katıldığını yazar; Max Planck'ın ISMI veritabanı Nevbaht'ın bu işi onunla birlikte yaptığını doğrular. Gün farkı: Ç-HAVVA-1214-K2. İlk tuğla ve Allawi'nin hesabı yalnız Dündar'da okundu. Makale 4 Cemâziyelevvel 145 / 31 Temmuz 762 cumartesi der. Allawi'nin çalışması ayrıca okunmadı. Atlasın maddesi yalnız yıl taşır; gün bu kartla değiştirilmez." },
 
 { id:"onem-abbasi-ebu-hanife-kerpic", tur:"merak", yayin_adayi:false,
   baslik:"Kadılığı reddetti, kerpiç saydı: Ebû Hanîfe Bağdat şantiyesinde",
@@ -83,7 +83,7 @@ window.EKOKUMA_ONEM_ABBASI_1214 = [
   metin:"Mansûr, döneminin en saygın fakihlerinden Ebû Hanîfe'yi yanına çekmek istiyordu. Ona kadılık önerdi, Ebû Hanîfe kabul etmedi.\n\nTaberî ve İbnü'l-Fakîh'in aktardığına göre bunun üzerine halife ona başka bir iş verdi: yeni başkentin inşaatında kerpiç döktürmek, dökülenleri saymak ve maliyetini hesaplamak. Ebû Hanîfe işi tek tek sayarak yapmadı. Yığınları bir çubukla ölçen bir yöntem geliştirdi ve ilk sur tamamlanana kadar görevde kaldı.\n\nAnlatı, dönemin gergin bir sorusunu taşır: Bir âlim halifenin hizmetine girmeden ona ne kadar yaklaşabilir?",
   kesinlik:"rivayet",
   kaynak:"Dündar, \"Bir Mezopotamya Şehri Olarak Bağdat\", İslam Araştırmaları Dergisi 46 (2021), s. 17 (Taberî ve İbnü'l-Fakîh'e atıfla)",
-  ic_not:"TEK KAYNAK: yalnız Dündar s. 17, dn. 46-50. TDV \"Ebû Hanîfe\" sayfasında ‘kerpiç’, ‘tuğla’ ve ‘Bağdat'ın inşa/kuruluş’ sözleri arandı, çıkmadı; madde baştan sona okunmadı. Son cümle kartın yorumudur." },
+  ic_not:"İKİNCİ KAYNAK ARANDI, BULUNAMADI (14.12.2026): DergiPark'ta üç makale (Duman 2020, Öztoprak, bilimname 53) ‘kerpiç/tuğla’ için tarandı, anlatı yok; bir makale 429 verdi, TDV betikle açılmadı (403), okunmadı. TEK KAYNAK: yalnız Dündar s. 17, dn. 46-50. TDV \"Ebû Hanîfe\" sayfasında ‘kerpiç’, ‘tuğla’ ve ‘Bağdat'ın inşa/kuruluş’ sözleri arandı, çıkmadı; madde baştan sona okunmadı. Son cümle kartın yorumudur." },
 
 { id:"onem-abbasi-tak-i-kisra", tur:"mimari", yayin_adayi:false,
   baslik:"Halife Kisrâ'nın sarayını yıkamadı: masrafı fazla geldi",
@@ -92,6 +92,6 @@ window.EKOKUMA_ONEM_ABBASI_1214 = [
   metin:"Bağdat için malzeme aranırken Mansûr, Medâin'deki ünlü Sâsânî sarayı Tâk-ı Kisrâ'yı yıkıp enkazını kullanmayı önerdi. Danışmanların çoğu onayladı. Yalnız Hâlid b. Bermek sustu; sorulunca karşı çıktı: Yapıyı gören, İslâm'ın ne kadar güçlü bir hükümdarlığa son verdiğini anlardı.\n\nHalife yine de yıkıma başladı. Enkazı Bağdat'a taşımanın maliyeti yüksek çıkınca vazgeçildi. Bu kez Hâlid tersini savundu: Başlanan iş bitirilmeliydi, yoksa ‘Halife, başkalarının yaptığı binayı yıkmaktan âciz kaldı’ derlerdi.\n\nYine de Medâin harabelerinden getirilen eski yapı parçaları Bağdat'ın inşasında kullanıldı. Hâlid'in torunları, bir kuşak sonra Hârûnürreşîd'in gözünden düşecek Bermekîlerdi.",
   kesinlik:"rivayet",
   kaynak:"Dündar, \"Bir Mezopotamya Şehri Olarak Bağdat\", İslam Araştırmaları Dergisi 46 (2021), s. 16-17 · TDV İslâm Ansiklopedisi, \"Medâin\"",
-  ic_not:"TEK KAYNAK: danışma, Hâlid'in iki cevabı ve maliyet yalnız Dündar'da (dn. 43-44; İbn Miskeveyh). TDV \"Medâin\" harabelerden malzeme götürüldüğünü ve Mansûr'un Beytülebyaz'ı kısmen yıktırdığını yazar; bu Tâk-ı Kisrâ rivayetini doğrulamaz." },
+  ic_not:"İKİNCİ KAYNAK ARANDI, BULUNAMADI (14.12.2026): Iranica'nın ilgili maddesi yalnız arama özetinde görüldü (Hâlid'in yıkmama öğüdü), sayfa açılmadığı için sayılmadı; TDV ‘Hâlid b. Bermek’ ve ‘Bermekîler’ 403, okunmadı. TEK KAYNAK: danışma, Hâlid'in iki cevabı ve maliyet yalnız Dündar'da (dn. 43-44; İbn Miskeveyh). TDV \"Medâin\" harabelerden malzeme götürüldüğünü ve Mansûr'un Beytülebyaz'ı kısmen yıktırdığını yazar; bu Tâk-ı Kisrâ rivayetini doğrulamaz." },
 
 ];

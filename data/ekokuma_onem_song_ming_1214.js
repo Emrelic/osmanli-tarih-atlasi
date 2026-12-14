@@ -1,6 +1,6 @@
 // EK OKUMA — SONG ve MING, önem sıralı üçüncü dalga (14 Aralık 2026, HAVVA). Görev: GOREV-EK-OKUMA-DEVLET-ONEM-1214.md
 // (origin/devlet-onem-1214). 10 kart. Kaynaklar açık erişimli makale/bölüm metinlerinde (İngilizce, İspanyolca) okundu.
-// Ölçüt: yayin_adayi:false yalnız çekirdeği iki bağımsız akademik kaynakta okunmuş kartta kaldırıldı (4 açık, 6 gizli).
+// Ölçüt: yayin_adayi:false yalnız çekirdeği iki bağımsız akademik kaynakta okunmuş kartta kaldırıldı (ikinci kaynak aramasından sonra 5 açık, 5 gizli).
 // Yükleyici adı js/app.js _EKOKUMA_DOSYA_ADLARI listesindedir.
 window.EKOKUMA_ONEM_SONG_MING_1214 = [
 
@@ -43,14 +43,14 @@ window.EKOKUMA_ONEM_SONG_MING_1214 = [
   kaynak:"Carla Nappi, \"Li Shizhen\", Harvard Magazine (Ocak-Şubat 2010) — harvardmagazine.com · Matthias Hayek, \"On the Reception and Uses of Li Shizhen's Classified Materia Medica in 17th-century Japan\", Studies in Japanese Literature and Culture 4 (2021), s. 95-122",
   ic_not:"ÇİFT KAYNAK: 52 bölüm, ölümünden sonra 1596 baskısı ve oğulların rolü iki kaynakta da okundu. Nappi, konunun monografisini yazan tarihçidir; yazı dergi biyografisidir. 1578, Nanjing ve çizimler Hayek'te. ÇELİŞKİ: yazım süresi Hayek'te 30, Nappi'de 10 yıl (karta yazılmadı); baskı yılı için Unschuld (UC Press) ‘1593’ der (Ç-HAVVA-1214-S1)." },
 
-{ id:"onem-ming-bencao-japonya", tur:"dis-yankilar", yayin_adayi:false,
-  baslik:"Tokugawa Ieyasu'ya sunulan Çin ilaç kitabı",
+{ id:"onem-ming-bencao-japonya", tur:"dis-yankilar",
+  baslik:"Japonya'nın on dört kez bastığı Çin ilaç kitabı",
   olay:["1596-01-01|Li Shizhen"],
   kisa:"Bencao Gangmu basılışından on yıl kadar sonra Japonya'daydı. Edo döneminde orada on dört kez yeniden basıldı.",
   metin:"Japon bilgini Hayashi Razan, Li Shizhen'in kitabını daha 1604'te ‘okuduklarım’ listesine yazdı. 1607'de Nagasaki'de bir nüsha buldu ve ülkenin hâkimi Tokugawa Ieyasu'ya sundu.\n\nRazan kitabı yalnız ilaç için okumadı. Çince adların Japonca karşılıklarını arayan bir sözlük hazırladı; böylece Çin'in bitki ve hayvan bilgisi Japonya'nın doğasıyla eşleşmeye başladı.\n\nKitabın ilk Japon baskısı 1637'de çıktı. Metne Japon okurun anlaması için işaretler ve Razan'ın listesinden alınan Japonca adlar eklenmişti. Edo dönemi boyunca on dört baskı yapıldı.",
   kesinlik:"kesin",
-  kaynak:"Matthias Hayek, \"On the Reception and Uses of Li Shizhen's Classified Materia Medica in 17th-century Japan\", Studies in Japanese Literature and Culture 4 (2021), s. 95-122",
-  ic_not:"TEK KAYNAK: yalnız Hayek. Razan'ın Tashikihen'i 1612'de bitti, 1630'da basıldı." },
+  kaynak:"Matthias Hayek, \"On the Reception and Uses of Li Shizhen's Classified Materia Medica in 17th-century Japan\", Studies in Japanese Literature and Culture 4 (2021), s. 95-122 · Mayanagi Makoto, Bencao Gangmu'nun Japon baskıları (Japonca), 2018 Li Shizhen kongre kitabı, s. 152-153 — square.umin.ac.jp · National Diet Library, \"Fauna and Flora in Illustrations\" — ndl.go.jp",
+  ic_not:"ÇİFT KAYNAK (14.12.2026): Mayanagi (tıp tarihçisi) Razan'ın kitabı 1604'ten önce gördüğünü, eskiden ilk kayıt sayılan 1607'yi ve 1637 ilk Japon baskısını verir; Japon Millî Kütüphanesi 1604'ü ve günümüze ulaşan 14 Japon baskısını yazar. Mayanagi baskıları 6 dizi, 17 tür diye sayar. Ieyasu'ya sunuş, Nagasaki ve sözlük yalnız Hayek'te. Razan'ın Tashikihen'i 1612'de bitti, 1630'da basıldı." },
 
 { id:"onem-ming-tek-kirbac", tur:"hukuk-kurum", yayin_adayi:false,
   baslik:"Tek Kırbaç: onlarca vergi yerine bir miktar gümüş",
@@ -59,7 +59,7 @@ window.EKOKUMA_ONEM_SONG_MING_1214 = [
   metin:"Ming köylüsü vergisini türlü biçimlerde ödüyordu: ürün, kâğıt para, bakır para, ipek ve devlet için bedensel çalışma. Bu karmaşa yerel memurlara kötüye kullanma kapısı açıyordu.\n\nBaşbakan Zhang Juzheng 1581'de Tek Kırbaç Yasası'nı çıkardı. Topraklar yeniden ölçülecek, haneler sayılacak, yükümlülüklerin hepsi birleştirilip gümüşe çevrilecekti. Çalışma borcu da gümüşle kapatılabiliyor, devlet bu parayla başka işçi tutuyordu.\n\nSistem daha sade ve etkiliydi. Ama yük hafiflemiş sayılmazdı: hane hesabına kadınlar ve çocuklar da giriyordu. Araştırmacılar, kadınların ailenin vergisini çıkarabilmek için çalışmak zorunda kaldığını yazar.",
   kesinlik:"iddia",
   kaynak:"Yueyou Cui - José Luis Caño Ortigosa, \"Nuevos apuntes sobre la reforma monetaria de la dinastía Ming (1573-1644): la plata americana\", Signos Históricos XXV/50 (2023), s. 305-306",
-  ic_not:"TEK KAYNAK: s. 305-306. Yazarlar reformun para değil vergi reformu olduğunu vurgular. Ayrıntılar Çince ikincil literatüre dayanır; Ming shi'nin iktisat bölümü okunmadı. Uygulama bölgeye göre yıllara yayıldı (genel bilgi)." },
+  ic_not:"İKİNCİ KAYNAK ARANDI, BULUNAMADI (14.12.2026): Gale'in imzası görülmeyen ansiklopedi maddesi (encyclopedia.com) Zhang Juzheng'i ve toprak ile emek yükümünün gümüşte birleşmesini doğrular ama 1581'i vermez (1522-1619 der); akademik kaynak sayılmadı. Hakemli açık makale çıkmadı. TEK KAYNAK: s. 305-306. Yazarlar reformun para değil vergi reformu olduğunu vurgular. Ayrıntılar Çince ikincil literatüre dayanır; Ming shi'nin iktisat bölümü okunmadı. Uygulama bölgeye göre yıllara yayıldı (genel bilgi)." },
 
 { id:"onem-ming-jianwen-kayip", tur:"menkibeler", yayin_adayi:false,
   baslik:"Saray yandı, imparator kayboldu: Jianwen keşiş mi oldu?",
@@ -68,7 +68,7 @@ window.EKOKUMA_ONEM_SONG_MING_1214 = [
   metin:"13 Temmuz 1402'de iki komutan Nanjing'in Altın Irmak Kapısı'nı açtı ve Zhu Di'nin askerleri içeri girdi. Kargaşa sırasında saray yandı, imparator Jianwen ortadan kayboldu.\n\nTarihçi Shih-shan Henry Tsai'ye göre Jianwen ve karısı büyük olasılıkla alevlerde can verdi. Efsane başka bir son anlatır: imparator, yirmi kadar kişinin yardımıyla ve kılık değiştirerek gizli bir tünelden çıkmış, Budist keşiş olup Suzhou dışında saklanmıştı. Denizaşırı kaçıp dönüşe hazırlandığı da söylendi.\n\nDört gün sonra Zhu Di, sözde gönülsüzce, tahta çıktı. Yeni unvanı Yongle, ‘sürekli mutluluk’ demekti.",
   kesinlik:"rivayet",
   kaynak:"Shih-shan Henry Tsai, Perpetual Happiness: The Ming Emperor Yongle (University of Washington Press), 4. bölüm — uw.manifoldapp.org",
-  ic_not:"TEK KAYNAK: yalnız Tsai, 4. bölüm. Ditmanson (T'oung Pao 93, 2007) ve Li Guyue (2014) okunmadı." },
+  ic_not:"İKİNCİ KAYNAK ARANDI, BULUNAMADI (14.12.2026): İngilizce ve Çince arandı; yalnız genel ansiklopedi ve haber siteleri çıktı. TEK KAYNAK: yalnız Tsai, 4. bölüm. Ditmanson (T'oung Pao 93, 2007) ve Li Guyue (2014) okunmadı." },
 
 { id:"onem-ming-fang-xiaoru", tur:"kahramanlik", yayin_adayi:false,
   baslik:"Fırçayı yere attı: Fang Xiaoru'nun reddi",
@@ -77,7 +77,7 @@ window.EKOKUMA_ONEM_SONG_MING_1214 = [
   metin:"Fang Xiaoru devrik imparator Jianwen'in hocasıydı. Anlatıldığına göre Zhu Di'nin danışmanı Dao Yan, sefere çıkmadan önce ondan Fang'a dokunmama sözü almıştı.\n\nZhu Di Nanjing'i alınca Fang'ı çağırdı ve hizmetini sürdürmesini istedi. Fang, tahta Jianwen'in oğlunun geçmesinde diretti. Zhu Di bunun bir aile meselesi olduğunu söyledi. Tahta çıkış fermanını yazması buyurulunca Fang fırçayı ve kâğıdı yere attı: Bir gaspçıya hizmet etmektense ölürdü.\n\nQing dönemi tarihçisi Gu Yingtai, Fang'ın çevresinden 870 kişinin öldürüldüğünü yazar. Fang, sonraki yüzyıllarda sadakatin örneği sayıldı.",
   kesinlik:"rivayet",
   kaynak:"Shih-shan Henry Tsai, Perpetual Happiness: The Ming Emperor Yongle (University of Washington Press), 4. bölüm — uw.manifoldapp.org",
-  ic_not:"TEK KAYNAK: yalnız Tsai. Yaygın ‘on soyu kurutuldu’ sözü Tsai'nin okunan yerinde geçmez; karta yazılmadı. Bu sözün sonradan eklendiği görüşü (Li Guyue 2014) yalnız arama özetinde görüldü, okunmadı." },
+  ic_not:"İKİNCİ KAYNAK ARANDI, BULUNAMADI (14.12.2026): İngilizce ve Çince arandı. Ming shi 141 okunmadı. Bir Çince yazının arama özeti ‘fermanı yazmayı reddetti’ sahnesinin de sonradan uydurulduğunu savunan akademisyenler olduğunu söyler; kaynağı okunmadan kart açılmamalı. TEK KAYNAK: yalnız Tsai. Yaygın ‘on soyu kurutuldu’ sözü Tsai'nin okunan yerinde geçmez; karta yazılmadı. Bu sözün sonradan eklendiği görüşü (Li Guyue 2014) yalnız arama özetinde görüldü, okunmadı." },
 
 { id:"onem-ming-murekkepli-at", tur:"magazin", yayin_adayi:false,
   baslik:"Atını mürekkeple boyadı, ter ele verdi",
@@ -86,7 +86,7 @@ window.EKOKUMA_ONEM_SONG_MING_1214 = [
   metin:"Zhu Di ayaklanırken hedefinin imparator değil, onu aldatan ‘kötü bakanlar’ olduğunu ilan etmişti. Listenin başında Qi Tai ile Huang Zicheng vardı.\n\nBaşkent düşünce ikisi de kaçtı. Qi Tai tanınmamak için atını mürekkeple siyaha boyadı ve bir süre fark edilmeden yol aldı. Sonra at terledi, mürekkep aktı; Qi tanındı ve yakalandı. Huang Zicheng Suzhou'da direniş örgütlemeye çalıştı, o da çabucak ezildi.\n\nYeni imparator dokuz yüz ile bin arasında görevliyi ‘hain’ ilan etti. Suçlama yalnız onlarla kalmadı; akrabalar, komşular, öğretmenler ve öğrenciler de hapse, sürgüne ya da ölüme gönderildi.",
   kesinlik:"iddia",
   kaynak:"Shih-shan Henry Tsai, Perpetual Happiness: The Ming Emperor Yongle (University of Washington Press), 4. bölüm — uw.manifoldapp.org",
-  ic_not:"TEK KAYNAK: yalnız Tsai, 4. bölüm." },
+  ic_not:"İKİNCİ KAYNAK için ayrı arama YAPILMADI (14.12.2026): Jianwen ve Fang Xiaoru aramalarında da çıkmadı. TEK KAYNAK: yalnız Tsai, 4. bölüm." },
 
 { id:"onem-song-yue-fei-dovme", tur:"tartisma", yayin_adayi:false,
   baslik:"Yue Fei'nin sırtındaki dövmeyi annesi mi yaptı?",
@@ -95,6 +95,6 @@ window.EKOKUMA_ONEM_SONG_MING_1214 = [
   metin:"Song generali Yue Fei, Jurchenlere karşı zaferler kazanmışken geri çağrıldı, haksız yere ihanetle suçlandı ve hapiste öldürüldü. Song ardından Jin'le aşağılayıcı bir barış yaptı.\n\nMoğol döneminde derlenen resmî Song tarihine göre yargıç He Zhu, Yue'nin sırtındaki dört harflik sadakat dövmesini görünce suçsuzluğuna inandı ve davaya bakmayı reddetti.\n\nBu tür dövmeler Song-Jin savaşlarında askerler arasında yaygındı. Dövmeyi annesinin yaptığı sahne ise ünlü Qing dönemi oyun ve romanlarında yer alır. Yue Du'ya göre böylece Konfüçyüsçü düzenin en değerli iki erdemi, sadakat ile anne babaya bağlılık, tek bir resimde birleşti.",
   kesinlik:"tartismali",
   kaynak:"Yue Du, \"Toward a Nation Defined by State: Tattooed Loyalty and the Evolution of Yue Fei's Image\", Journal of Chinese History (2023), s. 23-48 — cambridge.org",
-  ic_not:"TEK KAYNAK: yalnız Du. Alyagon'un makalesi (Frontiers of History in China 11/2, 2016) açılamadı, okunmadı. Anne motifinin Qing'den önce hiç bulunmadığı İDDİA EDİLMEZ: Ming resmi olabileceği yalnız arama özetinde görüldü. Yue Fei 1142 başında öldü; atlasta kendi maddesi yok, kart 1141 antlaşmasına bağlandı." },
+  ic_not:"İKİNCİ KAYNAK ARANDI, BULUNAMADI (14.12.2026): İngilizce ve Çince arandı. D. K. Jordan'ın (UCSD) sayfası efsaneyi masal olarak anlatır, kaynak tartışması yok. Wang Zengyu'nun sahneyi asılsız saydığı yalnız arama özetinde görüldü. TEK KAYNAK: yalnız Du. Alyagon'un makalesi (Frontiers of History in China 11/2, 2016) açılamadı, okunmadı. Anne motifinin Qing'den önce hiç bulunmadığı İDDİA EDİLMEZ: Ming resmi olabileceği yalnız arama özetinde görüldü. Yue Fei 1142 başında öldü; atlasta kendi maddesi yok, kart 1141 antlaşmasına bağlandı." },
 
 ];
