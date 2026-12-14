@@ -5,7 +5,7 @@
 - Hakem: Harran 1104 → 7 Mayıs kalır · Leş 1444 → eşit, karar verilemedi (atlas m-024526/m-024527 iki güne bölünmüş) · Domažlice 1431 → 14 Ağustos adayı (Coufal), atlas değişmedi.
 - Ifade düzeltmesi yapıldı: Tebriz 1585 (2 kart), Uluğ Bey.
 ## Yarım
-- V7 ajanı (italya-papalik, osm-c2, g5, g6 önem-5 kartlar; çıktı scratchpad\teyit_v7.json) ÇALIŞIYORDU; bitince: `py -I scratchpad\yayin_uygula.py teyit_v7.json` (dosya adı 'data/' yoksa v8_uygula.py gibi önekle), node --check, commit adıyla, push `HEAD:refs/heads/ek-okuma-genel-1214`. Sonra tek kapanış raporu.
+- V7 BİTTİ ve işlendi (4 kısmî not); bekleyen iş YOK.
 ## Yapılacak
 - Taranmayan kartlar (düşük getiri: 0/15 V6) — koordinatör "önem-5 sonra DUR" dedi.
 ## Emre'den beklenen
