@@ -3,12 +3,14 @@
 ## Yapılan
 - Parti 1211e YAYINDA: main 604096063, SURUM r18374. coz-c 0/0 · denetle 0 (888 sn) · denetle_yayin 0 (639 sn). Canlı sürüm ölçüldü; ziyaret.js, gizlilik ve yonetim.js main ile birebir aynı. İlk deneme bellek azlığından kesilmişti, ikincisi geçti.
 
-## Yarım: PARTİ 1214 (dal kasa-kapi-1214 @f27630402, YEREL; main'e İTİLMEZ, yayın kararı sabah Emre'nin KASA ekranında)
-- Kuru kapı (--kuru) koşuyor: sonucu bu rapora yazılacak.
+## Yarım: PARTİ 1214 (dal kasa-kapi-1214 @5127dd124, YEREL; main'e İTİLMEZ, yayın kararı sabah Emre'nin KASA ekranında)
+- 1. kuru kapı (f27630402): denetle 0, denetle_yayin 1 = "yetim veri dosyası 12" (bağlanmamış Almanya dosyaları). Almanya partiden ÇIKARILDI; eski hâl yerel yedek-1214-almanyali dalında.
+- 2. kuru kapı (0a7365036, Almanya'sız): denetle sırasında KASA'nın belleği azaldığı için Claude Code kesti. SONUÇ YOK, temiz sayılmaz. Uç 5127dd124'ün tek farkı sürüm damgası. Kapı süreci ve kilit kalmadı. Yeniden başlatmak için Emre'nin sözü bekleniyor.
+- Aşağıdaki listede adı geçen almanya-ayikla artık partide DEĞİL.
 - İçinde: baa719cc6 · tespit, sekme, roma-1212, roma-c @205bb5091 · osmanli-b5 @7172e5d66, osmanli-c @aef817c96 · cin-1214, cin-okuma2, cin-2 @27265e91c · alman @b216bfc6f · rusya @bff6e3487 · abd-rusya · fransa-ingiltere @abae8e5f6 · iberya @38d11b76a · italya-macar · balkan · avrupa · iran · misir · hindistan · roma-b · bes-devlet · havva-olcum · almanya-ayikla.
 - Yapılan bağlama: 58 yükleyici satırı, 7 tür düzeltmesi, Çin'de 16 eski kartın yerine okuma2, 6 arayüz metni 29 dilde (ceviri.py denetim 0). 3. sekme yerelde geçici Chrome ile denendi: Çaldıran 5 kart.
 - **Yayın engeli:** yükleyici yayin_adayi:false işaretini okumuyor. Yeni 438 kartın 423'ü işaretli; parti inerse hepsi görünür. Düz süzgeç yazılırsa 9 Aralık'tan beri yayında olan 55 işaretli kart da gizlenir.
-- Almanya'nın 12 dosyası depoda, siteye bağlı değil (C-KASA-1214-2: 195 maddeye kimlik, odak, 29 dil; sahip HAVVA'nın temiz oturumu).
+- almanya-ayikla-1212 @21627e4b0: 195 maddeye kimlik, odak, script satırı ve 29 dil çevirisi O DALDA tamamlanınca alınır (C-KASA-1214-2; HAVVA'nın temiz oturumu).
 
 ## Yapılacak
 - Gece çıkan dallar (ek-okuma-genel-1214, hindistan-2, italya-yunan, japonya ve ötekiler) sonraki partiye; uçları o zaman ölçülür.
