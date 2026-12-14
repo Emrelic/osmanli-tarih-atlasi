@@ -33,6 +33,18 @@ Okuma yöntemi: TDV, Chrome eklentisi (Browser 2, Windows) ile `islamansiklopedi
 - Ek TDV tanığı (aynı madde): Hânüvâ **Mart 1527**; Leknev **21 Mart 1528**; Bihâr seferi **6 Mayıs 1529**; ölüm **6 Cemâziyelevvel
   937 / 26 Aralık 1530** — başka kartlar için hazır.
 
+## A+. 14.12 İKİNCİ TUR SONUCU
+- **Pânîpat KART OLDU** (`data/ekokuma_hint_a.js`, hint-a-panipat-1526, yayin_adayi:false): TDV «Bâbür» + Encyclopaedia Iranica
+  «Bābor» (iranicaonline.org/articles/babor-zahir-al-din/, okundu): 8 Recep 932 = 20 Nisan 1526, 12.000 asker. Gün 20 Nisan;
+  21 Nisan okunmadı (Ç-HINT-1214-3).
+- TDV «Alâeddin Halacî» okundu: 1296 tahta çıkış (29 Temmuz'da amcası öldürüldü, 21 Aralık 1296'da Delhi), ölüm 6 Şevval 715 =
+  3 Ocak 1316, Moğollar'ı yendi, 1299-1305 Gucerât-Nehrevâle ve Kuzey Hindistan. **Kili 1299/1303 kuşatması ve piyasa reformu
+  maddede YOK** → o kart açılmaz.
+- TDV'de **Vicayanagara ve Şivaji maddesi YOK** (arama sonucu 0 / yalnız "Vicayanagar" geçen 3 madde içi ek: Abdürrezzâk es-Semerkandî,
+  Âdilşâhîler, Hümâyun Şah Behmenî). Talikota/Şivaji için başka kaynak gerekir.
+- İkinci kaynak denemesi (Tuğluk token para / Devletâbâd): açık erişimli akademik kaynak bulunamadı (arama yalnız ders kitabı ve
+  sınav sitesi döndürdü) → Tuğluk kartları açılmadı.
+
 ## B. HÂLÂ OKUNMAYAN (TDV turu sürecek)
 Alâeddin Hılcî (Kili 1299, 1303 kuşatması, piyasa reformu) · Vicayanagara · Şivaji (taç giyme 5/6 Haziran 1674). Ajan ham taslakları
 (Vijayanagara 1336 kuruluş ve Talikota 23/26 Ocak 1565, Şivaji) tek kaynaklı / popüler kaynaklı: kart değil, burada da
