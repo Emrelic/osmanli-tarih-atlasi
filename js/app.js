@@ -14244,13 +14244,24 @@ function ekOkumaMerakYukle(biterse) {
 // havuzu birleştirmek yanlış türde kart GÖSTERMEZ — "edebiyat"/"savas-
 // hikayesi" kendi ayrı havuzunu istese de (M-3654/TUR-KITA20-SAVAS) aynı
 // bu havuzdan okuyabilir, çünkü tur süzgeci zaten ayırıyor.
+// 🔴 14 Aralık 2026 (Emre) — TEYİT SÜZGECİ: `yayin_adayi:false` taşıyan kart teyit edilene kadar
+// sitede GÖRÜNMEZ; teyit eden oturum kartın işaretini kaldırınca kart kendiliğinden açılır.
+// Aşağıdaki sekiz ad alanının kartları 9 Aralık'tan beri yayındaydı, Emre'nin kararıyla açık kalır.
+// Listeye YENİ ad eklenmez: kart açılacaksa işareti kaldırılır.
+var _EKOKUMA_ISARETLI_ACIK = [
+  "EKOKUMA_MEMLUK_EK4", "EKOKUMA_MEMLUK_EK5", "EKOKUMA_HINDISTAN_EK4", "EKOKUMA_HINDISTAN_EK5",
+  "EKOKUMA_VENEDIK_EK17", "EKOKUMA_HABESISTAN_EK5", "EKOKUMA_LEHISTAN_EK5", "EKOKUMA_DEVJAPONYA01"
+];
 function _ekHavuz() {
   return Object.keys(window)
     // 9 Aralık 2026 (KASA kapısı): ülke kampanyaları çok parçalı ad alanı getirdi
     // (EKOKUMA_HOLLANDA_B, EKOKUMA_RUSYA_MERKEZ…) — desen `_` içeren sonekleri de kabul eder.
     // EKOKUMA_DURUM nesnedir, Array.isArray süzgecinden geçmez.
     .filter(function (k) { return /^EKOKUMA(_[A-Z0-9_]+)?$/.test(k) && Array.isArray(window[k]); })
-    .reduce(function (acc, k) { return acc.concat(window[k]); }, []);
+    .reduce(function (acc, k) {
+      var acik = _EKOKUMA_ISARETLI_ACIK.indexOf(k) >= 0;
+      return acc.concat(window[k].filter(function (kart) { return acik || !kart || kart.yayin_adayi !== false; }));
+    }, []);
 }
 // 🆕 13 Eylül 2026 — MERAK havuzu, AYNI desen. "merak" türü yalnız
 // `window.MERAK` okuyordu; `data/merak_sh104.js` (`window.MERAK_SH104`, Otranto
