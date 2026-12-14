@@ -52,8 +52,8 @@
  ],
  "_olcum": {
   "kaynak": "kutu/emeklilik.py",
-  "kosan": 14,
-  "z": "2026-10-16 01:01"
+  "kosan": 1,
+  "z": "2026-11-26 22:47"
  },
  "oturumlar": {
   "local_00691593-a2d5-460f-8d58-77df71e4dca9": {
@@ -11760,6 +11760,27 @@
     "z": "2026-10-13 01:47"
    },
    "olcum_zamani": "2026-10-13 01:47"
+  },
+  "local_db820419-f9f7-4a79-960d-d897247d553f": {
+   "ad": "Post-it #193–#196 kaynak işleri",
+   "dizin": "C:\\atlas\\.claude\\worktrees\\vigilant-villani-3029c7",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_db820419-f9f7-4a79-960d-d897247d553f",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 505118,
+    "bosta_dk": 1181,
+    "hukum": "🟡 SESSİZ",
+    "istek": 449,
+    "rol": "isci",
+    "sebep": "19.7 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 505 K",
+    "z": "2026-11-26 22:47"
+   },
+   "olcum_zamani": "2026-11-26 22:47"
   },
   "local_dc1f5720-f6a1-4891-a08a-e22c1fe02da4": {
    "ad": "RENK 3",
