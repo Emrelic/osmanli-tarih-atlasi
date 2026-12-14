@@ -6,6 +6,10 @@
 --
 -- NE SAKLANIR: tarayıcıda üretilen RASTGELE takma numara (localStorage), olay türü,
 -- kısa ayrıntı (madde başlığı, uçuş kipi...), cihaz türü, dil, KABA ÜLKE (iki harf).
+-- 11 Aralık 2026: + tarayıcı adı ve işletim sistemi adı (SÜRÜMSÜZ), tıklanan devlet/şehir adı ya da düğme
+-- kimliği (olay 'tik'). Koordinat, telefon modeli, düğmenin yazısı SAKLANMAZ.
+-- 11 Aralık 2026 (3. aşama): + gelinen sitenin ALAN ADI (olay 'kaynak'; tam adres değil), SONUÇ VERMEYEN arama metni
+-- (olay 'bosarama'; e-posta/telefon benzeri metin tarayıcıda elenir), sayfa hatası (olay 'hata').
 -- NE SAKLANMAZ: IP adresi, ad, e-posta, telefon, makine adı, parmak izi, şehir.
 -- Giriş yapmış üyede ek olarak üyenin kimliği (uye_id) tutulur; panel kullanıcı adını gösterir.
 --
@@ -30,13 +34,25 @@ create table if not exists public.ziyaret_olaylari (
   kisi    text not null check (kisi ~ '^[A-Za-z0-9]{16,64}$'),     -- rastgele takma numara
   uye_id  uuid references auth.users(id) on delete cascade,         -- yalnız giriş yapmışsa; hesap silinince kayıtlar da gider
   oturum  text check (oturum ~ '^[A-Za-z0-9]{6,32}$'),
-  olay    text not null check (olay in ('acilis','madde','oynat','ucus','dil','kalma','sayfa')),
+  olay    text not null check (olay in ('acilis','madde','oynat','ucus','dil','kalma','sayfa','tik','kaynak','bosarama','hata')),
   ayrinti text check (char_length(ayrinti) <= 300),
   sayi    integer check (sayi between 0 and 86400),                  -- kalma: saniye
   cihaz   text check (cihaz in ('masaustu','telefon','tablet')),
   dil     text check (dil ~ '^[a-zA-Z]{2,8}(-[a-zA-Z0-9]{2,8})?$'),
   ulke    text check (ulke ~ '^[A-Z]{2}$')
 );
+-- 11 Aralık 2026 (2. ve 3. aşama): yeni sütunlar ve olaylar. Var olan tabloya da uygulanır, kayıt silmez.
+alter table public.ziyaret_olaylari add column if not exists tarayici text;
+alter table public.ziyaret_olaylari add column if not exists isletim  text;
+alter table public.ziyaret_olaylari drop constraint if exists ziyaret_olaylari_olay_check;
+alter table public.ziyaret_olaylari add constraint ziyaret_olaylari_olay_check
+  check (olay in ('acilis','madde','oynat','ucus','dil','kalma','sayfa','tik','kaynak','bosarama','hata'));
+alter table public.ziyaret_olaylari drop constraint if exists ziyaret_olaylari_tarayici_check;
+alter table public.ziyaret_olaylari add constraint ziyaret_olaylari_tarayici_check
+  check (tarayici in ('chrome','safari','firefox','edge','opera','samsung','diger'));
+alter table public.ziyaret_olaylari drop constraint if exists ziyaret_olaylari_isletim_check;
+alter table public.ziyaret_olaylari add constraint ziyaret_olaylari_isletim_check
+  check (isletim in ('windows','macos','ios','android','linux','chromeos','diger'));
 -- Hesap silinince olay kayıtları da silinir (gizlilik metni §8). İlk sürümde "set null" idi; yeniden koşturulunca düzelir.
 do $$
 declare ad text;
@@ -84,9 +100,13 @@ create policy ziyaret_gunluk_yonetici_oku on public.ziyaret_gunluk
 -- p_olaylar: [{"o":"madde","a":"İstanbul'un Fethi","n":12}, ...]  (en çok 50 öğe)
 -- Ülke: Supabase ön kapısının (Cloudflare) 'cf-ipcountry' başlığı; yoksa tarayıcının
 -- saat-dilimi tahmini (p_ulke_ipucu). Ham IP hiçbir yerde okunmaz, yazılmaz.
+-- Eski 6 değişkenli sürüm KALDIRILIR: iki sürüm yan yana kalırsa PostgREST hangisini çağıracağını bilemez
+-- (hata 300) ve hiçbir kayıt yazılmaz. Yeni değişkenlerin varsayılanı var ⇒ eski sayfa da çalışır.
+drop function if exists public.ziyaret_kaydet(text,text,jsonb,text,text,text);
 create or replace function public.ziyaret_kaydet(
   p_kisi text, p_oturum text, p_olaylar jsonb,
-  p_cihaz text default null, p_dil text default null, p_ulke_ipucu text default null
+  p_cihaz text default null, p_dil text default null, p_ulke_ipucu text default null,
+  p_tarayici text default null, p_isletim text default null
 ) returns void
 language plpgsql security definer set search_path = public as $$
 declare
@@ -95,6 +115,8 @@ declare
   cihaz  text := nullif(p_cihaz, '');
   dil    text := nullif(p_dil, '');
   oturum text := nullif(p_oturum, '');
+  tarayici text := case when p_tarayici in ('chrome','safari','firefox','edge','opera','samsung','diger') then p_tarayici end;
+  isletim  text := case when p_isletim in ('windows','macos','ios','android','linux','chromeos','diger') then p_isletim end;
   uid    uuid := auth.uid();
   sayi   integer;
 begin
@@ -121,15 +143,15 @@ begin
 
   for e in select value from jsonb_array_elements(p_olaylar) limit 50 loop
     if jsonb_typeof(e) <> 'object' then continue; end if;
-    if (e ->> 'o') not in ('acilis','madde','oynat','ucus','dil','kalma','sayfa') then continue; end if;
+    if (e ->> 'o') not in ('acilis','madde','oynat','ucus','dil','kalma','sayfa','tik','kaynak','bosarama','hata') then continue; end if;
     sayi := null;
     if (e ->> 'n') ~ '^[0-9]{1,6}$' then sayi := least((e ->> 'n')::integer, 86400); end if;
-    insert into public.ziyaret_olaylari (kisi, uye_id, oturum, olay, ayrinti, sayi, cihaz, dil, ulke)
-    values (p_kisi, uid, oturum, e ->> 'o', left(nullif(e ->> 'a', ''), 300), sayi, cihaz, dil, ulke);
+    insert into public.ziyaret_olaylari (kisi, uye_id, oturum, olay, ayrinti, sayi, cihaz, dil, ulke, tarayici, isletim)
+    values (p_kisi, uid, oturum, e ->> 'o', left(nullif(e ->> 'a', ''), 300), sayi, cihaz, dil, ulke, tarayici, isletim);
   end loop;
 end $$;
-revoke all on function public.ziyaret_kaydet(text,text,jsonb,text,text,text) from public;
-grant execute on function public.ziyaret_kaydet(text,text,jsonb,text,text,text) to anon, authenticated;
+revoke all on function public.ziyaret_kaydet(text,text,jsonb,text,text,text,text,text) from public;
+grant execute on function public.ziyaret_kaydet(text,text,jsonb,text,text,text,text,text) to anon, authenticated;
 
 -- ─── 4. SİL ("verilerimi sil": kendi numarasının ve giriş yapmışsa hesabının kayıtları) ──
 create or replace function public.ziyaret_sil(p_kisi text default null) returns integer
@@ -180,57 +202,149 @@ exception when others then
   raise notice 'pg_cron kurulamadı (%): 12 ay temizliğini elle ya da sonra zamanlayın', sqlerrm;
 end $$;
 
--- ─── 6. PANEL ÖZETİ (yalnız yönetici) ────────────────────────────────────────────
+-- ─── 6a. ZİYARETLERE BÖLME (11 Aralık 2026) ──────────────────────────────────────
+-- Ziyaret = aynı takma numaranın, arası 30 dakikadan kısa olaylar dizisi. Sekme numarası (oturum) ölçü
+-- DEĞİLDİR: günlerce açık kalan sekme tek oturum görünür. "kalma" 60 sn'lik parçalar hâlinde yazılır;
+-- ziyaretin süresi parçaların TOPLAMIDIR (eski panel ortalamasını alıyordu, 60 sn'yi geçemiyordu).
+-- İç yardımcıdır: yetki denetimi çağıran işlevdedir, tarayıcı çağıramaz.
+drop function if exists public.ziyaret_ziyaretler(timestamptz, text);   -- dönüş sütunları değişti
+create or replace function public.ziyaret_ziyaretler(p_bas timestamptz, p_kisi text default null)
+returns table (kisi text, no bigint, bas timestamptz, son timestamptz, kalma_sn bigint, olay_sayisi bigint,
+               madde_sayisi bigint, tik_sayisi bigint, uye_id uuid, cihaz text, dil text, ulke text,
+               tarayici text, isletim text)
+language sql stable security definer set search_path = public as $$
+  with i as (
+    select o.*, case when o.zaman - lag(o.zaman) over w <= interval '30 minutes' then 0 else 1 end as yeni
+      from public.ziyaret_olaylari o
+     where o.zaman >= p_bas and (p_kisi is null or o.kisi = p_kisi)
+    window w as (partition by o.kisi order by o.zaman, o.id)
+  ), n as (
+    select i.*, sum(i.yeni) over (partition by i.kisi order by i.zaman, i.id) as zno from i
+  )
+  select n.kisi, n.zno, min(n.zaman), max(n.zaman),
+         coalesce(sum(n.sayi) filter (where n.olay = 'kalma'), 0),
+         count(*) filter (where n.olay <> 'kalma'),
+         count(*) filter (where n.olay = 'madde'),
+         count(*) filter (where n.olay in ('tik','madde','oynat')),
+         (array_agg(n.uye_id order by n.zaman desc, n.id desc) filter (where n.uye_id is not null))[1],
+         (array_agg(n.cihaz  order by n.zaman desc, n.id desc) filter (where n.cihaz  is not null))[1],
+         (array_agg(lower(n.dil) order by n.zaman desc, n.id desc) filter (where n.dil is not null))[1],
+         (array_agg(n.ulke   order by n.zaman desc, n.id desc) filter (where n.ulke   is not null))[1],
+         (array_agg(n.tarayici order by n.zaman desc, n.id desc) filter (where n.tarayici is not null))[1],
+         (array_agg(n.isletim  order by n.zaman desc, n.id desc) filter (where n.isletim  is not null))[1]
+    from n group by n.kisi, n.zno
+$$;
+revoke all on function public.ziyaret_ziyaretler(timestamptz, text) from public, anon, authenticated;
+
+-- ─── 6b. PANEL ÖZETİ (yalnız yönetici) ───────────────────────────────────────────
 create or replace function public.ziyaret_ozet(p_gun integer default 30) returns jsonb
 language plpgsql stable security definer set search_path = public as $$
 declare
-  bas timestamptz := now() - make_interval(days => least(greatest(coalesce(p_gun,30),1),365));
+  v_bas timestamptz := now() - make_interval(days => least(greatest(coalesce(p_gun,30),1),365));
   s   jsonb;
 begin
   if public.forum_rol() <> 'yonetici' then
     raise exception 'yalnız yönetici';
   end if;
   select jsonb_build_object(
-    'bas', bas,
-    'toplam_olay',  (select count(*) from public.ziyaret_olaylari where zaman >= bas),
-    'ziyaretci',    (select count(distinct kisi) from public.ziyaret_olaylari where zaman >= bas),
-    'uye_ziyaretci',(select count(distinct uye_id) from public.ziyaret_olaylari where zaman >= bas and uye_id is not null),
-    'oturum',       (select count(distinct oturum) from public.ziyaret_olaylari where zaman >= bas),
-    'ort_kalma_sn', (select round(avg(sayi)) from public.ziyaret_olaylari where zaman >= bas and olay = 'kalma'),
+    'bas', v_bas,
+    'toplam_olay',  (select count(*) from public.ziyaret_olaylari where zaman >= v_bas),
+    'ziyaretci',    (select count(distinct kisi) from public.ziyaret_olaylari where zaman >= v_bas),
+    'uye_ziyaretci',(select count(distinct uye_id) from public.ziyaret_olaylari where zaman >= v_bas and uye_id is not null),
+    'ziyaret',      (select count(*) from public.ziyaret_ziyaretler(v_bas)),
+    'ziyaret_kalma_sn', (select round(avg(z.kalma_sn)) from public.ziyaret_ziyaretler(v_bas) z),
+    -- dönen: bu dönemde en az iki ziyareti olan ya da dönemden ÖNCE de gelmiş kişi
+    'donen',        (select count(*) from (select z.kisi, count(*) n from public.ziyaret_ziyaretler(v_bas) z group by z.kisi) k
+                      where k.n > 1 or exists (select 1 from public.ziyaret_olaylari e where e.kisi = k.kisi and e.zaman < v_bas)),
+    'siklik', coalesce((select jsonb_agg(jsonb_build_object('ad', d.ad, 'kisi', d.kisi) order by d.sira) from (
+        select case when k.n = 1 then 1 when k.n = 2 then 2 when k.n <= 5 then 3 when k.n <= 10 then 4 else 5 end sira,
+               case when k.n = 1 then '1 kez' when k.n = 2 then '2 kez' when k.n <= 5 then '3-5 kez'
+                    when k.n <= 10 then '6-10 kez' else '11 ve üstü' end ad,
+               count(*) kisi
+          from (select z.kisi, count(*) n from public.ziyaret_ziyaretler(v_bas) z group by z.kisi) k
+         group by 1, 2) d), '[]'::jsonb),
     'gunluk', coalesce((select jsonb_agg(g order by g->>'gun') from (
         select jsonb_build_object('gun', (zaman at time zone 'UTC')::date,
                                   'ziyaretci', count(distinct kisi),
                                   'uye', count(distinct uye_id),
                                   'acilis', count(*) filter (where olay = 'acilis')) g
-          from public.ziyaret_olaylari where zaman >= bas
+          from public.ziyaret_olaylari where zaman >= v_bas
          group by (zaman at time zone 'UTC')::date) x), '[]'::jsonb),
     'ulke', coalesce((select jsonb_agg(g order by (g->>'kisi')::int desc) from (
         select jsonb_build_object('ad', coalesce(ulke,'??'), 'kisi', count(distinct kisi)) g
-          from public.ziyaret_olaylari where zaman >= bas group by ulke
+          from public.ziyaret_olaylari where zaman >= v_bas group by ulke
          order by count(distinct kisi) desc limit 20) x), '[]'::jsonb),
     'cihaz', coalesce((select jsonb_agg(g order by (g->>'kisi')::int desc) from (
         select jsonb_build_object('ad', coalesce(cihaz,'??'), 'kisi', count(distinct kisi)) g
-          from public.ziyaret_olaylari where zaman >= bas group by cihaz) x), '[]'::jsonb),
+          from public.ziyaret_olaylari where zaman >= v_bas group by cihaz) x), '[]'::jsonb),
     'dil', coalesce((select jsonb_agg(g order by (g->>'kisi')::int desc) from (
         select jsonb_build_object('ad', coalesce(lower(dil),'??'), 'kisi', count(distinct kisi)) g
-          from public.ziyaret_olaylari where zaman >= bas group by lower(dil)
+          from public.ziyaret_olaylari where zaman >= v_bas group by lower(dil)
          order by count(distinct kisi) desc limit 25) x), '[]'::jsonb),
     'madde', coalesce((select jsonb_agg(g order by (g->>'adet')::int desc) from (
         select jsonb_build_object('ad', ayrinti, 'adet', count(*), 'kisi', count(distinct kisi)) g
-          from public.ziyaret_olaylari where zaman >= bas and olay = 'madde' and ayrinti is not null
+          from public.ziyaret_olaylari where zaman >= v_bas and olay = 'madde' and ayrinti is not null
          group by ayrinti order by count(*) desc limit 25) x), '[]'::jsonb),
     'ucus', coalesce((select jsonb_agg(g order by (g->>'adet')::int desc) from (
         select jsonb_build_object('ad', coalesce(ayrinti,'?'), 'adet', count(*)) g
-          from public.ziyaret_olaylari where zaman >= bas and olay = 'ucus'
+          from public.ziyaret_olaylari where zaman >= v_bas and olay = 'ucus'
          group by ayrinti) x), '[]'::jsonb),
-    'oynat', (select count(*) from public.ziyaret_olaylari where zaman >= bas and olay = 'oynat'),
+    'tarayici', coalesce((select jsonb_agg(g order by (g->>'kisi')::int desc) from (
+        select jsonb_build_object('ad', tarayici, 'kisi', count(distinct kisi)) g from public.ziyaret_olaylari
+         where zaman >= v_bas and tarayici is not null group by tarayici) x), '[]'::jsonb),
+    'isletim', coalesce((select jsonb_agg(g order by (g->>'kisi')::int desc) from (
+        select jsonb_build_object('ad', isletim, 'kisi', count(distinct kisi)) g from public.ziyaret_olaylari
+         where zaman >= v_bas and isletim is not null group by isletim) x), '[]'::jsonb),
+    -- 'tik' ayrıntısı: "harita|<devlet>|<şehir>" ya da "dugme|<kimlik>"
+    'tik', (select count(*) from public.ziyaret_olaylari where zaman >= v_bas and olay = 'tik'),
+    'tik_devlet', coalesce((select jsonb_agg(g order by (g->>'adet')::int desc) from (
+        select jsonb_build_object('ad', split_part(ayrinti,'|',2), 'adet', count(*)) g from public.ziyaret_olaylari
+         where zaman >= v_bas and olay = 'tik' and ayrinti like 'harita|%' and split_part(ayrinti,'|',2) <> ''
+         group by split_part(ayrinti,'|',2) order by count(*) desc limit 20) x), '[]'::jsonb),
+    'tik_yer', coalesce((select jsonb_agg(g order by (g->>'adet')::int desc) from (
+        select jsonb_build_object('ad', split_part(ayrinti,'|',3), 'adet', count(*)) g from public.ziyaret_olaylari
+         where zaman >= v_bas and olay = 'tik' and ayrinti like 'harita|%' and split_part(ayrinti,'|',3) <> ''
+         group by split_part(ayrinti,'|',3) order by count(*) desc limit 20) x), '[]'::jsonb),
+    'tik_dugme', coalesce((select jsonb_agg(g order by (g->>'adet')::int desc) from (
+        select jsonb_build_object('ad', split_part(ayrinti,'|',2), 'adet', count(*)) g from public.ziyaret_olaylari
+         where zaman >= v_bas and olay = 'tik' and ayrinti like 'dugme|%'
+         group by split_part(ayrinti,'|',2) order by count(*) desc limit 20) x), '[]'::jsonb),
+    'oynat', (select count(*) from public.ziyaret_olaylari where zaman >= v_bas and olay = 'oynat'),
+    -- 3. aşama. 'kaynak' ayrıntısı: alan adı | 'dogrudan' | 'etiket:<utm_source>'
+    'kaynak', coalesce((select jsonb_agg(g order by (g->>'kisi')::int desc) from (
+        select jsonb_build_object('ad', ayrinti, 'kisi', count(distinct kisi), 'adet', count(*)) g from public.ziyaret_olaylari
+         where zaman >= v_bas and olay = 'kaynak' and ayrinti is not null
+         group by ayrinti order by count(distinct kisi) desc limit 25) x), '[]'::jsonb),
+    -- 'bosarama' ayrıntısı: "<kutu>|<yazılan>"; kutu: yer, kronoloji, devlet, kaynakca, tarih
+    'bosarama', coalesce((select jsonb_agg(g order by (g->>'kisi')::int desc, (g->>'adet')::int desc) from (
+        select jsonb_build_object('ad', ayrinti, 'kisi', count(distinct kisi), 'adet', count(*)) g from public.ziyaret_olaylari
+         where zaman >= v_bas and olay = 'bosarama' and ayrinti is not null
+         group by ayrinti order by count(distinct kisi) desc, count(*) desc limit 40) x), '[]'::jsonb),
+    'hata_sayisi', (select count(*) from public.ziyaret_olaylari where zaman >= v_bas and olay = 'hata'),
+    'hata', coalesce((select jsonb_agg(g order by (g->>'kisi')::int desc, (g->>'adet')::int desc) from (
+        select jsonb_build_object('ad', ayrinti, 'kisi', count(distinct kisi), 'adet', count(*), 'son', max(zaman),
+                                  'tarayici', string_agg(distinct tarayici, ', ')) g from public.ziyaret_olaylari
+         where zaman >= v_bas and olay = 'hata' and ayrinti is not null
+         group by ayrinti order by count(distinct kisi) desc, count(*) desc limit 30) x), '[]'::jsonb),
+    -- Üye olma: yeni_uye BÜTÜN yeni hesaplardır (istatistiğe izin vermeyenler dahil). Oran yalnız izin verenlerden:
+    -- uye_olan / aday. aday = dönemde gelen kişilerden, dönem başında zaten üye OLMAYANLAR.
+    'yeni_uye', (select count(*) from public.profiller p where p.olusturma >= v_bas),
+    'yeni_uye_dogrulanan', (select count(*) from public.profiller p join auth.users u on u.id = p.id
+                             where p.olusturma >= v_bas and u.email_confirmed_at is not null),
+    'uye_olan', (select count(distinct o.kisi) from public.ziyaret_olaylari o join public.profiller p on p.id = o.uye_id
+                  where o.zaman >= v_bas and p.olusturma >= v_bas and not exists (
+                   select 1 from public.ziyaret_olaylari e join public.profiller q on q.id = e.uye_id
+                    where e.kisi = o.kisi and q.olusturma < v_bas)),
+    'uye_aday', (select count(distinct o.kisi) from public.ziyaret_olaylari o where o.zaman >= v_bas and not exists (
+                   select 1 from public.ziyaret_olaylari e join public.profiller p on p.id = e.uye_id
+                    where e.kisi = o.kisi and p.olusturma < v_bas)),
     'uyeler', coalesce((select jsonb_agg(g order by (g->>'olay')::int desc) from (
         select jsonb_build_object('kullanici', p.kullanici_adi, 'olay', count(*),
                                   'son', max(o.zaman),
                                   'kalma_sn', coalesce(sum(o.sayi) filter (where o.olay = 'kalma'), 0)) g
           from public.ziyaret_olaylari o
           join public.profiller p on p.id = o.uye_id
-         where o.zaman >= bas
+         where o.zaman >= v_bas
          group by p.kullanici_adi order by count(*) desc limit 50) x), '[]'::jsonb),
     'arsiv_gun', (select count(*) from public.ziyaret_gunluk)
   ) into s;
@@ -238,3 +352,76 @@ begin
 end $$;
 revoke all on function public.ziyaret_ozet(integer) from public, anon;
 grant execute on function public.ziyaret_ozet(integer) to authenticated;
+
+-- ─── 7. KİŞİ LİSTESİ ve KİŞİ KARTI (yalnız yönetici; 11 Aralık 2026, Emre: "B") ─────
+-- Kişi = takma numara = bir tarayıcı. Üyenin iki cihazı iki satırdır; kartta öteki cihazları listelenir.
+create or replace function public.ziyaret_kisiler(p_gun integer default 30, p_sinir integer default 300) returns jsonb
+language plpgsql stable security definer set search_path = public as $$
+declare
+  v_bas timestamptz := now() - make_interval(days => least(greatest(coalesce(p_gun,30),1),365));
+begin
+  if public.forum_rol() <> 'yonetici' then raise exception 'yalnız yönetici'; end if;
+  return coalesce((
+    select jsonb_agg(to_jsonb(t) order by t.son desc) from (
+      select z.kisi, count(*) as ziyaret, sum(z.kalma_sn) as kalma_sn, sum(z.olay_sayisi) as olay, sum(z.tik_sayisi) as tik,
+             max(z.son) as son,
+             (select min(e.zaman) from public.ziyaret_olaylari e where e.kisi = z.kisi) as ilk,
+             (select p.kullanici_adi from public.profiller p
+               where p.id = (array_agg(z.uye_id order by z.son desc) filter (where z.uye_id is not null))[1]) as kullanici,
+             (array_agg(z.cihaz order by z.son desc) filter (where z.cihaz is not null))[1] as cihaz,
+             (array_agg(z.dil   order by z.son desc) filter (where z.dil   is not null))[1] as dil,
+             (array_agg(z.ulke  order by z.son desc) filter (where z.ulke  is not null))[1] as ulke,
+             (array_agg(z.tarayici order by z.son desc) filter (where z.tarayici is not null))[1] as tarayici,
+             (array_agg(z.isletim  order by z.son desc) filter (where z.isletim  is not null))[1] as isletim
+        from public.ziyaret_ziyaretler(v_bas) z
+       group by z.kisi
+       order by max(z.son) desc
+       limit least(greatest(coalesce(p_sinir,300),1),1000)) t), '[]'::jsonb);
+end $$;
+revoke all on function public.ziyaret_kisiler(integer, integer) from public, anon;
+grant execute on function public.ziyaret_kisiler(integer, integer) to authenticated;
+
+-- Bir kişinin bütün kayıtlı ziyaretleri (en çok 12 ay, son 100 ziyaret, ziyaret başına ilk 200 olay).
+create or replace function public.ziyaret_kisi(p_kisi text) returns jsonb
+language plpgsql stable security definer set search_path = public as $$
+declare
+  v_uye uuid;
+  s     jsonb;
+begin
+  if public.forum_rol() <> 'yonetici' then raise exception 'yalnız yönetici'; end if;
+  if p_kisi is null or p_kisi !~ '^[A-Za-z0-9]{16,64}$' then raise exception 'geçersiz numara'; end if;
+  select o.uye_id into v_uye from public.ziyaret_olaylari o
+   where o.kisi = p_kisi and o.uye_id is not null order by o.zaman desc, o.id desc limit 1;
+  with z as (
+    select * from public.ziyaret_ziyaretler('-infinity'::timestamptz, p_kisi)
+  )
+  select jsonb_build_object(
+    'kisi', p_kisi,
+    'kullanici', (select p.kullanici_adi from public.profiller p where p.id = v_uye),
+    'eposta',    (select u.email from auth.users u where u.id = v_uye),
+    'ilk', (select min(z.bas) from z), 'son', (select max(z.son) from z),
+    'ziyaret', (select count(*) from z),
+    'gun', (select count(distinct (z.bas at time zone 'Europe/Istanbul')::date) from z),
+    'kalma_sn', (select coalesce(sum(z.kalma_sn),0) from z),
+    'olay', (select coalesce(sum(z.olay_sayisi),0) from z),
+    'tik', (select coalesce(sum(z.tik_sayisi),0) from z),
+    'diger', coalesce((select jsonb_agg(distinct o.kisi) from public.ziyaret_olaylari o
+                        where v_uye is not null and o.uye_id = v_uye and o.kisi <> p_kisi), '[]'::jsonb),
+    'madde', coalesce((select jsonb_agg(jsonb_build_object('ad', m.ad, 'adet', m.adet) order by m.adet desc, m.ad) from (
+        select o.ayrinti ad, count(*) adet from public.ziyaret_olaylari o
+         where o.kisi = p_kisi and o.olay = 'madde' and o.ayrinti is not null
+         group by o.ayrinti order by count(*) desc, o.ayrinti limit 15) m), '[]'::jsonb),
+    'ziyaretler', coalesce((select jsonb_agg(jsonb_build_object(
+          'bas', v.bas, 'son', v.son, 'kalma_sn', v.kalma_sn, 'olay', v.olay_sayisi,
+          'cihaz', v.cihaz, 'dil', v.dil, 'ulke', v.ulke, 'tik', v.tik_sayisi,
+          'tarayici', v.tarayici, 'isletim', v.isletim,
+          'olaylar', coalesce((select jsonb_agg(jsonb_build_object('z', e.zaman, 'o', e.olay, 'a', e.ayrinti) order by e.zaman, e.id)
+              from (select o.id, o.zaman, o.olay, o.ayrinti from public.ziyaret_olaylari o
+                     where o.kisi = p_kisi and o.olay <> 'kalma' and o.zaman between v.bas and v.son
+                     order by o.zaman, o.id limit 200) e), '[]'::jsonb)
+        ) order by v.bas desc) from (select * from z order by z.bas desc limit 100) v), '[]'::jsonb)
+  ) into s;
+  return s;
+end $$;
+revoke all on function public.ziyaret_kisi(text) from public, anon;
+grant execute on function public.ziyaret_kisi(text) to authenticated;

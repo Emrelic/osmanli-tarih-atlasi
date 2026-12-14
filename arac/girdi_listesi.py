@@ -767,4 +767,6 @@ GIRDI_DOSYALARI = [
     "yerlesimler_italya_1115b.js",
     # ISKANDINAV-1115c (15 Kasim 2026): C dilimi 1000-1199 - Lund (dansk ~1000, 1103 ark.), Sigtuna (~970, ilk piskoposluk)
     "yerlesimler_iskandinav_1115c.js",
+    # DOBRUCA-1913-SINIR (11 Aralik 2026, post-it #214 'a'): Guney Dobruca 1913-1940 kara hatti sinir koyleri (35)
+    "yerlesimler_sinir_dobruca.js",
 ]

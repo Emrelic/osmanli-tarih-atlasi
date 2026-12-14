@@ -91,6 +91,14 @@ def kaydet(ad, hedef):
     print("kaydedildi: %s -> %s" % (ad, hedef))
 
 
+def gorev_klasoru(hedef, gorev):
+    """Uzaktaki görevin oturumu hangi klasörde açtığını okur (yanlış klasör sessiz kalmasın)."""
+    kod, cikti, _ = calistir(["ssh", "-o", "BatchMode=yes", "-o", "ConnectTimeout=8", hedef,
+                              'schtasks /query /tn "%s" /xml' % gorev])
+    bulunan = re.search(r'-Depo\s+(?:"|&quot;)(.+?)(?:"|&quot;)', cikti) if kod == 0 else None
+    return bulunan.group(1) if bulunan else "ölçülemedi"
+
+
 def uyandir(adlar, kuru, proje):
     k = kayitlar()
     if not re.fullmatch(r"[A-Za-z0-9_-]+", proje):
@@ -119,10 +127,13 @@ def uyandir(adlar, kuru, proje):
             continue
         kod, cikti, hata = calistir(komut)
         if kod == 0:
-            print("%-8s %s görevi tetiklendi" % (ad, gorev))
+            print("%-8s %s görevi tetiklendi -> klasör: %s" % (ad, gorev, gorev_klasoru(k[ad], gorev)))
         else:
             son = (hata or cikti).splitlines()
             print("%-8s BAŞARISIZ (%d): %s" % (ad, kod, son[-1] if son else "çıktı yok"))
+            if "Permission denied (publickey" in hata:
+                print("         SSH anahtarı bu Mac'te yüklü olmayabilir; Emre çalıştırsın: "
+                      "ssh-add --apple-use-keychain ~/.ssh/id_ed25519")
             hata_var = True
     sys.exit(1 if hata_var else 0)
 
