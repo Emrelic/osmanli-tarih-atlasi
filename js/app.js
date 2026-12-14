@@ -1348,6 +1348,44 @@ function cakismaGider(fs) {
   return yeni.filter(function (f) { return f.geometry.type !== "MultiPolygon" || f.geometry.coordinates.length; });
 }
 
+// 🔴 ETİKET ADI TARİHE GÖRE (Emre, 14 Aralık 2026; harita-2000 Dalga 1): DEVLET_HARITA.ad
+// boya anahtarının künyesinin adıdır ve TÜM dönemleri için tek sabit addır — 2000 haritasında
+// "Mısır Krallığı (I. Fuad)", "Irak Krallığı (Faysal I…)" yazıyordu. Burada o güne düşen KÜNYENİN
+// adı alınır (künyenin id'si ya da harita: anahtarı = boya anahtarı); kapsayan künye yoksa
+// eski ad kalır. Boya anahtarları/id'ler DEĞİŞMEZ.
+var _KUNYE_DNM = null;
+// ÖLÇÜLDÜ (14 Aralık, 2000-06-15, 209 gövde): künye adı kapsayan 44 gövdede ad farklı çıkıyor; bunların
+// ~12'sinde eski etiket ÇAĞ DIŞI (aşağıdaki liste), ~15'inde ise kapsayan künyenin adı kendisi çok çağlı
+// ("İspanya (Kastilya-Aragon)", "Nepal (Malla → Gorkha)") ve DAHA KÖTÜ olurdu ⇒ yalnız çağ dışı olduğu
+// bilinen anahtarlar tarihe göre adlanır; ötekiler s.ad ile kalır.
+var _ETIKET_TARIHLI = {
+  "macaristan-naiplik": 1, "yugoslavya": 1, "irak-kralligi": 1, "misir-kralligi": 1,
+  "urdun-emirligi": 1, "tbmm-turkiye": 1, "sovyet-rusya": 1, "habesistan": 1,
+  "meiji-japonya": 1, "ingiliz-malaya": 1, "irlanda-serbest-devlet": 1, "romanya-kralligi": 1
+};
+function etiketAdiTarihte(hid, fallback, t) {
+  if (!_ETIKET_TARIHLI[hid]) return fallback;
+  if (!_KUNYE_DNM) {
+    _KUNYE_DNM = {};
+    (window.DEVLETLER || []).forEach(function (d) {
+      if (!d || !d.ad || !d.f) return;
+      var ks = [d.id]; if (d.harita && d.harita !== d.id) ks.push(d.harita);
+      var fi = gunIdx(d.f), ti = d.t ? gunIdx(d.t) : VERI_SONU;
+      ks.forEach(function (k) {
+        if (!k) return;
+        (_KUNYE_DNM[k] = _KUNYE_DNM[k] || []).push({ fi: fi, ti: ti, ad: d.ad, oz: (k === d.id ? 1 : 0) });
+      });
+    });
+  }
+  var L = _KUNYE_DNM[hid];
+  if (!L) return fallback;
+  var en = null;
+  for (var i = 0; i < L.length; i++) {
+    if (aktifAralik(L[i].fi, L[i].ti, t) && (!en || L[i].oz > en.oz)) en = L[i];
+  }
+  return en ? en.ad : fallback;
+}
+
 function devletGuncelle(t) {
   if (!haritaHazir) return;
   var fs = [], et = [], imza = "";
@@ -1355,7 +1393,8 @@ function devletGuncelle(t) {
     for (var i = 0; i < s.dnm.length; i++) {
       var p = s.dnm[i];
       if (aktifAralik(p.fi, p.ti, t)) {
-        imza += s.id + ":" + i + ";" + tabiYazisi(s.id, t);
+        var etAd = etiketAdiTarihte(s.id, s.ad, t);
+        imza += s.id + ":" + i + ";" + tabiYazisi(s.id, t) + ";" + etAd;
         // 🔴 21 Ağustos — KUSUR ③ (odak vurgusu) için: `p.ft` zaten "renk"
         // taşıyordu ama devletin KİMLİĞİNİ taşımıyordu (dolgu boyamak için
         // gerekmiyordu). `devlet-odak-vurgu` katmanı bunu FİLTRELEMEK için
@@ -1374,7 +1413,7 @@ function devletGuncelle(t) {
         for (var k = 0; k < mp.length; k++) {
           var dis = mp[k][0];
           if (!dis || dis.length < 4) continue;
-          et.push({ ad: s.ad, id: s.id, c: etiketNoktasi(dis), alan: halkaAlan(dis),
+          et.push({ ad: etAd, id: s.id, c: etiketNoktasi(dis), alan: halkaAlan(dis),
                     tb: tabiYazisi(s.id, t) });
         }
         break;
@@ -4212,11 +4251,22 @@ harita.on("load", function () {
 
   haritaHazir = true;
   // ARAYUZ-0077 H-0002 — açılış perdesini (css/style.css, saf CSS) kaldır.
-  document.documentElement.classList.add("atlas-hazir");
-  // ACILIS-ANIM-0929 — serpilen haritalar perdesi (data/acilis_siluet.js): Türkiye
-  // finali + DOM'dan kaldırma. Beklemez; `atlas-hazir` damgası ölçüm içindir.
-  try { performance.mark("atlas-hazir"); } catch (e) { /* eski tarayıcı */ }
-  try { if (window.acilisBitir) window.acilisBitir(); } catch (e) { console.error("açılış perdesi kapatılamadı:", e); }
+  // ACILIS-HIZI-1214 — perde, AÇILIŞ MADDESİ uygulanana kadar açık kalır: eskiden perde 1281'in
+  // başlangıç hâliyle kalkıyor, ~6 sn sonra (js/acilis.js son betik) harita ülkenin açılış
+  // gününe SIÇRIYORDU (kademeli açılış). Şimdi tek karede, açılış maddesinin hâliyle kalkar.
+  // Güvenlik: acilis.js yüklenmezse/çökerse 20 sn sonra yine kalkar (index.html ACILIS_BEKLE).
+  var _hazirIsaretle = function () {
+    if (_hazirIsaretle.yapildi) return;
+    _hazirIsaretle.yapildi = true;
+    window.ACILIS_BEKLE = false;
+    document.documentElement.classList.add("atlas-hazir");
+    // ACILIS-ANIM-0929 — serpilen haritalar perdesi (data/acilis_siluet.js): Türkiye
+    // finali + DOM'dan kaldırma. Beklemez; `atlas-hazir` damgası ölçüm içindir.
+    try { performance.mark("atlas-hazir"); } catch (e) { /* eski tarayıcı */ }
+    try { if (window.acilisBitir) window.acilisBitir(); } catch (e) { console.error("açılış perdesi kapatılamadı:", e); }
+  };
+  window.ATLAS_HAZIR_ISARETLE = _hazirIsaretle;
+  if (window.ACILIS_BEKLE) setTimeout(_hazirIsaretle, 20000); else _hazirIsaretle();
   try { tamEkranSor(); } catch (e) { console.error("tam ekran sorusu kurulamadı:", e); }  // ARAYUZ-0082 / H-0080
   try { derinBaglantiUygula(); } catch (e) { console.error("[derin bağlantı]", e); }      // SEO-STATIK-1117
   aktifDonem = -1;
@@ -14181,7 +14231,7 @@ var _EKOKUMA_DOSYA_ADLARI = [
   // 🆕 14 Aralık 2026 — 1214 partisi (KASA kapısı): ek okuma dalları (MAC, HAVVA, UMIT, EMRELIC).
   "ekokuma_abd_rusya_1214", "ekokuma_alman_habsburg_1214", "ekokuma_avrupa_a", "ekokuma_balkan_kafkas_1214",
   "ekokuma_buyuk_devletler_a_1214", "ekokuma_buyuk_devletler_b_1214", "ekokuma_buyuk_devletler_c_1214", "ekokuma_buyuk_devletler_d_1214",
-  "ekokuma_cin2_1214", "ekokuma_cin_cumhuriyeti_ek1", "ekokuma_cin_mogol_1213", "ekokuma_cin_okuma2_1214",
+  "ekokuma_cin2_1214", "ekokuma_cin_cumhuriyeti_ek1", "ekokuma_cin_mogol_1213", "ekokuma_cin_okuma2_1214", "ekokuma_onem_tang_1214", "ekokuma_onem_abbasi_1214", "ekokuma_onem_song_ming_1214",
   "ekokuma_d1_osm_b3_1212", "ekokuma_d1_osm_b4_1212", "ekokuma_d1_osm_b5_1214", "ekokuma_d1_osm_c1_1214",
   "ekokuma_d1_osm_c2_1214", "ekokuma_fatimi_ek1", "ekokuma_fransa_1214", "ekokuma_goryeo_ek1",
   "ekokuma_habsburg_2_1214", "ekokuma_hindistan_a", "ekokuma_hollanda_1214", "ekokuma_hollanda_2_1214",
@@ -14200,7 +14250,11 @@ var _EKOKUMA_DOSYA_ADLARI = [
   "ekokuma_genel_g9_1214", "ekokuma_genel_g10_1214",
   // 🆕 14 Aralık 2026 — ikinci 1214 partisi: HAVVA yeni kart dosyaları (Hindistan 2, İtalya birliği, Yunan 1821, Japonya, Kore).
   "ekokuma_hindistan_2_1214", "ekokuma_italya_birlik_1214", "ekokuma_japonya_1214", "ekokuma_kore_1214",
-  "ekokuma_yunan_1821_1214"
+  "ekokuma_yunan_1821_1214",
+  // 🆕 14 Aralık 2026 — savaş kartları (pilot, D1, D2): 179 kartın hepsi yayin_adayi:false, süzgeçle gizli (C-SV-1214-1).
+  "ekokuma_savas_1214", "ekokuma_savas_d1_1214", "ekokuma_savas_d2_1214",
+  // 🆕 14 Aralık 2026 — Bizans / Latin Doğu / Bulgar önem dalgası: 10 kart, 5 açık, 5 gizli (D-ONEM-BIZANS-1214-1).
+  "ekokuma_onem_bizans_1214"
 ];
 // 🔴🔴 13 Eylül 2026 — SONSUZ ÖZ-ÖZYİNELEME (D029, canlı tarayıcıda
 // yakalandı, "Maximum call stack size exceeded"). ESKİ HÂLİ: `deneniyor`

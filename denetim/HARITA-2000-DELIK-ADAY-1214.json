@@ -1,0 +1,240 @@
+{
+ "Russia (Soviet Union)": {
+  "delik_km2": 7532894,
+  "ornek": 347,
+  "kapsanmayan": 257,
+  "secilen": [
+   {
+    "ad": "Novy Urengoy",
+    "lon": 76.6332,
+    "lat": 66.0833,
+    "pop": 94212,
+    "en_yakin_mevcut_deg": 5.73
+   },
+   {
+    "ad": "Aldan",
+    "lon": 125.3894,
+    "lat": 58.603,
+    "pop": 24426,
+    "en_yakin_mevcut_deg": 5.21
+   },
+   {
+    "ad": "Inta",
+    "lon": 60.1674,
+    "lat": 66.0374,
+    "pop": 22921,
+    "en_yakin_mevcut_deg": 3.96
+   },
+   {
+    "ad": "Udachny",
+    "lon": 112.3965,
+    "lat": 66.4232,
+    "pop": 15266,
+    "en_yakin_mevcut_deg": 6.76
+   },
+   {
+    "ad": "Tura",
+    "lon": 100.25,
+    "lat": 64.2833,
+    "pop": 5444,
+    "en_yakin_mevcut_deg": 4.62
+   },
+   {
+    "ad": "Podkamennaya Tunguska",
+    "lon": 90.1236,
+    "lat": 61.5995,
+    "pop": 10,
+    "en_yakin_mevcut_deg": 3.76
+   },
+   {
+    "ad": "Susuman",
+    "lon": 148.1668,
+    "lat": 62.7833,
+    "pop": 7367,
+    "en_yakin_mevcut_deg": 3.28
+   },
+   {
+    "ad": "Sangar",
+    "lon": 127.4739,
+    "lat": 63.9241,
+    "pop": 4633,
+    "en_yakin_mevcut_deg": 2.95
+   },
+   {
+    "ad": "Saskylakh",
+    "lon": 114.0833,
+    "lat": 71.9166,
+    "pop": 1920,
+    "en_yakin_mevcut_deg": 5.8
+   },
+   {
+    "ad": "Omolon",
+    "lon": 160.5,
+    "lat": 65.25,
+    "pop": 1050,
+    "en_yakin_mevcut_deg": 3.27
+   },
+   {
+    "ad": "Put Lenina",
+    "lon": 107.8,
+    "lat": 68.5166,
+    "pop": 298,
+    "en_yakin_mevcut_deg": 5.62
+   },
+   {
+    "ad": "Mukhomornoye",
+    "lon": 173.3333,
+    "lat": 66.4171,
+    "pop": 100,
+    "en_yakin_mevcut_deg": 1.4
+   },
+   {
+    "ad": "Numto",
+    "lon": 71.3333,
+    "lat": 63.6667,
+    "pop": 10,
+    "en_yakin_mevcut_deg": 3.17
+   },
+   {
+    "ad": "Menkere",
+    "lon": 123.3505,
+    "lat": 67.9886,
+    "pop": 10,
+    "en_yakin_mevcut_deg": 1.22
+   }
+  ]
+ },
+ "Mali": {
+  "delik_km2": 478624,
+  "ornek": 10,
+  "kapsanmayan": 0,
+  "secilen": [
+   {
+    "ad": "Taoudenni",
+    "lon": -3.9834,
+    "lat": 22.6666,
+    "pop": 3019,
+    "en_yakin_mevcut_deg": 3.79
+   },
+   {
+    "ad": "Aguelhok",
+    "lon": 0.8564,
+    "lat": 19.4549,
+    "pop": 9000,
+    "en_yakin_mevcut_deg": 1.16
+   },
+   {
+    "ad": "Mopti",
+    "lon": -4.18,
+    "lat": 14.49,
+    "pop": 108456,
+    "en_yakin_mevcut_deg": 0.01
+   }
+  ]
+ },
+ "China": {
+  "delik_km2": 4652266,
+  "ornek": 119,
+  "kapsanmayan": 45,
+  "secilen": [
+   {
+    "ad": "Baotou",
+    "lon": 109.8201,
+    "lat": 40.6542,
+    "pop": 2036000,
+    "en_yakin_mevcut_deg": 0.02
+   },
+   {
+    "ad": "Linxia",
+    "lon": 103.2,
+    "lat": 35.6,
+    "pop": 534555,
+    "en_yakin_mevcut_deg": 0.78
+   },
+   {
+    "ad": "Golmud",
+    "lon": 94.8833,
+    "lat": 36.4166,
+    "pop": 107092,
+    "en_yakin_mevcut_deg": 3.73
+   },
+   {
+    "ad": "Chamdo",
+    "lon": 97.1809,
+    "lat": 31.1409,
+    "pop": 100000,
+    "en_yakin_mevcut_deg": 0.0
+   },
+   {
+    "ad": "Arxan",
+    "lon": 119.9666,
+    "lat": 47.1833,
+    "pop": 32023,
+    "en_yakin_mevcut_deg": 1.87
+   },
+   {
+    "ad": "Xian",
+    "lon": 108.8931,
+    "lat": 34.277,
+    "pop": 4009000,
+    "en_yakin_mevcut_deg": 0.08
+   },
+   {
+    "ad": "Leshan",
+    "lon": 103.7314,
+    "lat": 29.569,
+    "pop": 1157000,
+    "en_yakin_mevcut_deg": 1.06
+   },
+   {
+    "ad": "Nagchu",
+    "lon": 92.05,
+    "lat": 31.48,
+    "pop": 2500,
+    "en_yakin_mevcut_deg": 2.03
+   },
+   {
+    "ad": "Chifeng",
+    "lon": 118.948,
+    "lat": 42.272,
+    "pop": 1277000,
+    "en_yakin_mevcut_deg": 0.01
+   },
+   {
+    "ad": "Hotan",
+    "lon": 79.9269,
+    "lat": 37.0997,
+    "pop": 408894,
+    "en_yakin_mevcut_deg": 0.02
+   },
+   {
+    "ad": "Gar",
+    "lon": 79.9833,
+    "lat": 32.2004,
+    "pop": 10000,
+    "en_yakin_mevcut_deg": 0.74
+   },
+   {
+    "ad": "Jilin",
+    "lon": 126.5481,
+    "lat": 43.8519,
+    "pop": 2396000,
+    "en_yakin_mevcut_deg": 0.02
+   },
+   {
+    "ad": "Shangrao",
+    "lon": 117.97,
+    "lat": 28.4704,
+    "pop": 1144577,
+    "en_yakin_mevcut_deg": 2.12
+   },
+   {
+    "ad": "Turpan",
+    "lon": 89.165,
+    "lat": 42.9354,
+    "pop": 651853,
+    "en_yakin_mevcut_deg": 0.03
+   }
+  ]
+ }
+}
