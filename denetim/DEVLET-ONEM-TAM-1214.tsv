@@ -1,0 +1,2157 @@
+sira	kademe	cizgi	ad	toplam	yayilma	merkez	olay	omur	km2_tepe	tepe_yili	omur_yil	madde	onem54	onem54_kartli	kart
+1	K1	Osmanlı	Osmanlı	74.8	67	88	93	34	8461043	1600	623	4066	719	414	2070
+2	K1	Britanya (krallık, imparatorluk, sömürgeler)	Britanya (krallık, imparatorluk, sömürgeler)	71.3	100	40	91	43	18911306	1900	996	1114	419	68	224
+3	K1	Fransa (krallık-cumhuriyet-imparatorluk)	Fransa (krallık-cumhuriyet-imparatorluk)	70.7	76	51	100	52	10798174	1900	1442	889	420	86	224
+4	K1	Çin imparatorluk çizgisi (Qin-Han-…-Tang-Song-Ming-Qing)	Çin imparatorluk çizgisi (Qin-Han-…-Tang-Song-Ming-Qing)	69.2	62	69	82	62	7164209	1825	2051	1053	251	18	41
+5	K1	Rusya (Kiev-Moskova-Çarlık-SSCB)	Rusya (Kiev-Moskova-Çarlık-SSCB)	64.5	83	39	86	43	13062067	1900	998	909	326	55	257
+6	K1	Moğol dünyası (İmparatorluk, İlhanlı, Altın Orda, Çağatay, Yuan)	Moğol dünyası (İmparatorluk, İlhanlı, Altın Orda, Çağatay, Yuan)	61.6	92	52	56	30	15908471	1300	485	382	122	17	34
+7	K1	Bizans	Bizans	60.6	43	88	57	46	3519170	575	1123	508	185	47	170
+8	K1	Roma (Cumhuriyet-İmparatorluk-Batı)	Roma (Cumhuriyet-İmparatorluk-Batı)	59.7	62	82	41	43	7197115	300	984	377	74	5	118
+9	K1	İspanya (Kastilya-Aragon-İmparatorluk)	İspanya (Kastilya-Aragon-İmparatorluk)	56.2	71	43	64	41	9518859	1700	888	542	223	33	80
+10	K1	Almanya (Kutsal Roma)	Almanya (Kutsal Roma)	55.9	37	59	83	43	2583103	1900	961	581	249	33	80
+11	K1	memluk	Memlûk Sultanlığı (Mısır-Suriye)	52.0	38	87	44	22	2727033	1425	267	224	94	21	45
+12	K1	emevi	Emevî Hilâfeti (Benî Ümeyye)	49.6	46	81	38	13	4083177	725	89	150	47	4	9
+13	K1	Hint imparatorlukları (Maurya-Gupta-Delhi-Bâbürlü-Maratha)	Hint imparatorlukları (Maurya-Gupta-Delhi-Bâbürlü-Maratha)	49.3	40	60	46	53	3034015	1700	1478	276	80	9	18
+14	K1	abbasi	Abbâsî Hilâfeti	49.1	39	70	47	31	2943977	775	509	244	61	0	1
+15	K1	sasani	Sâsânî İmparatorluğu	47.5	27	87	37	28	1373052	625	427	128	46	4	9
+16	K1	italya	İtalya Krallığı	45.5	30	77	47	11	1701717	1900	62	145	81	13	35
+17	K1	papalik	Papalık Devleti	44.8	15	85	32	46	404281	1525	1114	86	43	0	12
+18	K1	venedik	Venedik Cumhuriyeti	44.7	25	71	36	46	1198963	1500	1100	230	106	57	177
+19	K1	hulefa-yi-rasidin	Hulefâ-yi Râşidîn Devri (Medine Hilâfeti)	44.2	31	86	32	7	1795648	650	29	76	36	1	2
+20	K1	part	Part (Arsakid) İmparatorluğu	43.7	16	96	23	30	465931	-100	473	55	15	0	1
+21	K1	safevi	Safevî Devleti (İran)	43.7	43	74	22	21	3525059	1625	235	170	54	11	65
+22	K1	cenova	Cenova Cumhuriyeti	43.6	20	74	41	36	731114	1375	698	168	96	13	48
+23	K1	Antik Mısır (Firavunlar-Ptolemai)	Antik Mısır (Firavunlar-Ptolemai)	43.5	16	93	5	64	475211	-275	2150	64	0	0	1
+24	K1	Pers: Ahamenişî	Pers: Ahamenişî	42.8	26	90	20	20	1286715	-475	220	57	7	0	4
+25	K1	Portekiz	Portekiz	42.6	60	28	41	39	6819317	1800	826	339	124	46	83
+26	K2	habsburg	Habsburg Avusturya	42.4	9	66	59	35	153543	1700	636	304	154	46	225
+27	K2	fatimi	Fâtımî Devleti	41.5	22	86	23	22	951226	975	262	88	22	0	1
+28	K2	Hollanda	Hollanda	41.5	46	35	45	38	4054385	1875	775	290	100	15	53
+29	K2	kacar	Kaçar Hanedanı (İran)	41.4	38	73	23	16	2704768	1800	134	95	42	19	38
+30	K2	buveyhi	Büveyhîler	40.6	17	94	19	16	567125	1000	130	58	17	0	0
+31	K2	macaristan	Macaristan Krallığı (bağımsız dönem)	40.6	23	65	38	32	1005658	1325	527	201	113	28	81
+32	K2	napoli	Napoli Krallığı / İki Sicilya	40.6	18	79	26	33	600769	1825	579	50	34	5	17
+33	K2	eyyubi	Eyyûbî Sultanlığı	40.5	22	91	18	12	956544	1200	79	77	12	0	4
+34	K2	Asur	Asur	40.3	18	85	11	44	639463	-700	1029	46	7	0	0
+35	K2	selcuklu	Anadolu (Türkiye) Selçuklu Devleti	40.3	23	80	25	21	1035831	1250	233	187	46	4	11
+36	K2	akkoyunlu	Akkoyunlu Devleti	40.2	38	70	21	18	2692323	1475	174	103	50	6	15
+37	K2	Babil	Babil	40.0	12	93	11	39	282103	-625	826	34	8	1	1
+38	K2	abd	Amerika Birleşik Devletleri	39.6	80	4	48	17	12214287	1900	147	188	55	4	9
+39	K2	timurlu	Timurlu Devleti	39.4	46	61	20	16	3992408	1400	137	50	27	4	21
+40	K2	iskender-imparatorlugu	Büyük İskender İmparatorluğu	39.1	30	90	8	7	1729143	-325	26	12	1	0	1
+41	K2	selevkos	Selevkos İmparatorluğu	39.1	23	89	8	22	996582	-275	249	17	1	0	0
+42	K2	celayirli	Celâyirliler	39.0	25	89	11	13	1179403	1350	91	26	11	3	6
+43	K2	Japonya (Yamato-Heian-Şogunluklar-Meiji)	Japonya (Yamato-Heian-Şogunluklar-Meiji)	38.8	28	26	57	56	1508161	1900	1670	316	106	15	32
+44	K2	karakoyunlu	Karakoyunlu Devleti	38.7	26	80	20	15	1257104	1450	118	86	52	5	9
+45	K2	byzantion-polis	Byzantion Şehir Devleti	37.9	7	100	1	37	84808	-650	731	7	0	0	0
+46	K2	buyuk-selcuklu	Büyük Selçuklu Devleti	37.2	31	71	18	15	1805148	1100	119	139	22	3	8
+47	K2	ihsidi	İhşîdîler	37.0	16	93	12	8	483962	950	34	23	5	0	0
+48	K2	macaristan-habsburg	Macaristan Krallığı (Habsburg Tacı)	36.7	21	63	30	27	843857	1875	392	117	64	19	76
+49	K2	kirim	Kırım Hanlığı	36.5	19	69	25	25	707460	1775	342	105	43	15	104
+50	K2	tolunogullari	Tolunoğulları	36.3	16	93	9	8	483962	900	37	23	5	0	0
+51	K2	yunanistan	Yunanistan Krallığı	36.3	15	70	34	14	435061	1900	102	119	67	23	115
+52	K2	latin-imparatorlugu	Latin İstanbul İmparatorluğu	36.2	12	96	9	10	258097	1225	57	41	9	8	25
+53	K2	akad	Akad İmparatorluğu	35.8	10	93	8	18	190189	-2275	180	15	4	0	0
+54	K2	ur-3	Ur III (Üçüncü Ur Hanedanı)	35.7	12	90	12	14	282103	-2100	108	19	6	0	0
+55	K2	zend	Zend Hanedanı (İran)	35.4	37	74	3	9	2536554	1775	43	15	3	1	6
+56	K2	lahmi	Lahmiler (Hire)	35.4	7	95	4	25	95094	275	334	24	1	0	0
+57	K2	milano-dukaligi	Milano Dükalığı	35.4	11	67	25	38	234444	1400	762	50	26	1	3
+58	K2	sait-26-hanedan	Sait (26.) Hanedan	35.3	10	97	4	16	193108	-650	139	13	0	0	0
+59	K2	romanya-kralligi	Romanya Krallığı	35.3	16	77	25	9	473017	1900	42	60	27	7	11
+60	K2	rodos-sovalyeleri	Rodos (Saint Jean/Malta Şövalyeleri)	35.3	12	66	29	30	275491	1550	488	107	62	9	34
+61	K2	irak-selcuklu	Irak Selçukluları	35.1	22	86	4	12	911280	1125	76	39	2	0	0
+62	K2	ferrara	Este Devleti (Ferrara / Modena)	35.1	7	74	23	34	80900	1250	619	47	32	1	1
+63	K2	lehistan	Lehistan-Litvanya Birliği	35.1	25	50	37	21	1225712	1625	226	116	79	23	123
+64	K2	kudus-kralligi	Kudüs Haçlı Krallığı	35.0	10	82	18	19	187009	1125	192	46	11	1	3
+65	K2	siena	Siena Cumhuriyeti	35.0	7	79	20	28	80900	1150	430	36	23	1	2
+66	K2	iznik-imparatorlugu	İznik (Laskaris) İmparatorluğu	35.0	15	91	6	10	431387	1250	57	48	9	9	26
+67	K2	birinci-bulgar	Birinci Bulgar Devleti (Tuna Bulgar Devleti; Samuil dönemi)	34.8	13	81	11	25	327509	925	337	42	12	1	2
+68	K2	eflak	Eflak Voyvodalığı (Wallachia)	34.7	16	76	10	32	473017	1375	529	43	19	6	46
+69	K2	Hitit	Hitit	34.6	12	78	6	42	258097	-1375	942	24	1	0	0
+70	K2	bitinya	Bitinya Krallığı	34.5	7	96	2	21	84808	-175	224	15	0	0	1
+71	K2	mezyedi	Mezyedîler	34.3	7	95	4	18	95094	1000	166	29	1	0	0
+72	K2	bulgar-carligi	İkinci Bulgar İmparatorluğu	34.3	13	83	9	20	327509	1300	211	43	10	6	16
+73	K2	germiyan	Germiyanoğulları	34.0	14	89	4	16	346579	1350	129	8	3	1	8
+74	K2	etrusk-sehir-devletleri	Etrüsk Şehir Devletleri (Oniki Şehir Birliği)	34.0	7	90	2	30	80900	-550	486	12	1	0	1
+75	K2	hiksos-15	Hiksos (15. Hanedan)	34.0	7	99	1	14	95094	-1625	100	3	0	0	0
+76	K2	trablus-kontlugu	Trablus Haçlı Kontluğu	33.9	7	90	8	18	91914	1125	180	20	1	0	2
+77	K2	floransa	Floransa Cumhuriyeti	33.7	7	79	15	28	80900	1125	417	27	18	2	2
+78	K2	dogu-got	Doğu Got (Ostrogot) Krallığı	33.5	22	79	7	11	896822	525	60	27	4	0	0
+79	K2	yahya-donemleri	Tepe Yahya Dönemleri VII–I (Kirman)	33.5	7	54	1	100	98014	-3000	5300	2	0	0	0
+80	K2	sicilya-kralligi	Sicilya Krallığı (Norman Sicilya Kontluğu dahil)	33.5	19	74	10	20	710310	1150	210	47	5	0	1
+81	K3	toskana	Floransa / Toskana Büyük Dükalığı	33.4	7	80	15	25	80900	1550	328	19	10	0	0
+82	K3	etrusk-tarquinia	Tarquinia (Tarchna) Şehir Devleti	33.3	7	90	1	28	80900	-675	419	5	0	0	0
+83	K3	dogu-zhou	Doğu Zhou (Bahar-Güz ve Savaşan Devletler dönemi hanedanı)	33.3	7	85	5	31	91914	-750	521	9	1	0	0
+84	K3	qin-devleti	Qin Devleti	33.3	12	77	7	32	278923	-250	549	25	1	0	0
+85	K3	afsar	Afşar Devleti (Nadir Şah)	33.2	37	62	8	11	2620193	1750	60	23	9	2	8
+86	K3	misir-21-hanedan	21. Hanedan (Tanis)	33.1	7	95	1	15	95094	-1050	124	3	0	0	0
+87	K3	roma-kralligi	Roma Krallığı	33.0	7	90	3	21	84808	-750	244	9	0	0	2
+88	K3	aram-sam	Aram-Sam (Dimask) Krallığı	33.0	7	90	4	20	91914	-925	208	12	1	0	0
+89	K3	spoleto-dukaligi	Spoleto Dukalığı	32.8	7	85	1	34	80900	575	627	5	0	0	0
+90	K3	gurcistan	Gürcistan Krallığı/Krallıkları	32.7	15	54	25	39	416224	1300	793	106	59	13	28
+91	K3	dadiwan-laoguantai	Dadiwan I / Laoguantai (Gansu, Yangshao öncesi)	32.6	7	64	1	74	91914	-3000	2900	2	0	0	0
+92	K3	bulgaristan-prensligi	Bulgaristan Prensliği	32.5	11	87	7	8	246608	1900	30	25	6	1	38
+93	K3	san-marino	San Marino Cumhuriyeti	32.4	7	79	1	42	80900	1000	923	9	0	0	0
+94	K3	bergama	Bergama (Attalos) Krallığı	32.4	14	85	1	17	346579	-175	149	5	0	0	0
+95	K3	piza	Pisa Cumhuriyeti	32.4	9	79	6	28	165708	1300	406	23	5	0	2
+96	K3	begteginli	Begteginliler (Erbil Atabegliği)	32.3	10	86	6	13	180396	1150	88	24	1	0	0
+97	K3	artuklu	Artukoğulları (Artuklu Beyliği)	32.2	10	72	16	25	176964	1325	324	93	27	1	3
+98	K3	antakya-prinkipsligi	Antakya Prinkepsliği	32.2	10	78	13	18	176964	1125	170	33	10	0	0
+99	K3	fenike-sehirleri	Fenike Şehir Devletleri (Sur, Sayda, Cübeyl, Arvad)	32.2	10	76	1	40	183576	-600	868	9	0	0	0
+100	K3	herakleopolis	Herakleopolis Krallığı (9.-10. Hanedan, 1. Ara Dönem)	32.2	7	92	1	14	98014	-2150	105	3	0	0	0
+101	K3	karesi	Karesioğulları	32.1	9	92	1	10	169615	1300	48	6	0	0	0
+102	K3	odessos-polis	Odessos (Varna) Şehir Devleti	32.1	7	85	1	30	80900	-525	479	4	0	0	0
+103	K3	bogdan	Boğdan Voyvodalığı (Moldavia)	32.0	14	69	9	31	375180	1400	500	40	16	6	47
+104	K3	lucca-cumhuriyeti	Lucca Cumhuriyeti (Komünü)	32.0	7	79	4	35	80900	1175	637	18	4	0	0
+105	K3	candar	Candaroğulları (İsfendiyaroğulları)	31.8	12	84	2	17	250516	1325	152	6	1	1	4
+106	K3	taosi-kultur	Taosi Kültürü (Longshan sonu, Shanxi)	31.8	7	85	1	27	91914	-2275	400	2	0	0	0
+107	K3	elam-yeni	Yeni Elam Krallığı	31.7	7	79	4	33	95094	-1075	561	13	0	0	0
+108	K3	racput	Racput Devletleri (Mevar, Mârvâr, Amber, Bikaner)	31.7	18	53	17	42	615580	1300	923	40	32	2	2
+109	K3	muzafferi	Muzafferî Hanedanı	31.7	27	65	9	12	1349657	1375	75	22	7	2	3
+110	K3	perugia-komunu	Perugia Komünü	31.7	7	85	1	28	80900	1150	401	3	0	0	0
+111	K3	lidya	Lidya Krallığı	31.6	7	85	7	16	88482	-650	134	6	2	0	0
+112	K3	gaeta-dukaligi	Gaeta Dükalığı	31.5	7	85	2	24	84808	1000	300	12	1	0	0
+113	K3	boriler	Dımaşk Atabegliği (Tuğteginliler / Börîler)	31.5	7	90	4	10	91914	1125	50	22	1	0	0
+114	K3	naksa-dukaligi	Naxos (Nakşa) Dukalığı	31.5	7	73	14	26	88482	1225	372	34	18	5	13
+115	K3	kyme-cumae	Kyme (Cumae)	31.4	7	85	1	25	84808	-725	329	5	0	0	0
+116	K3	larsa	Larsa Krallığı	31.4	7	85	2	22	95094	-1800	262	6	1	0	0
+117	K3	zengi-musul	Zengîler (Musul Atabegliği)	31.3	14	78	6	14	357361	1150	106	49	1	0	0
+118	K3	langobard	Lombard (Langobard) Krallığı	31.2	13	76	7	20	315344	575	206	19	5	0	0
+119	K3	hafsi	Hafsîler (Tunus)	31.2	21	59	14	26	826472	1300	346	47	9	0	3
+120	K3	eyyubi-halep	Halep Eyyûbîleri	31.1	7	86	6	12	91914	1250	74	29	2	0	0
+121	K3	zengi-halep	Zengîler (Halep kolu – Nûreddin Mahmud)	31.1	10	83	8	8	180396	1150	37	37	5	0	0
+122	K3	eyyubi-hama	Hama Eyyûbîleri	31.1	7	85	4	18	91914	1200	164	11	1	0	0
+123	K3	aydin	Aydınoğulları	31.1	7	82	9	15	88482	1325	117	30	8	0	11
+124	K3	lur-i-kucek	Lür-i Küçek Atabegliği	31.1	7	79	4	28	91914	1375	413	8	1	1	1
+125	K3	kibris-krallik	Kıbrıs Krallığı (Lüzinyan)	30.9	10	76	6	24	183828	1300	297	19	2	0	2
+126	K3	musasa	Müşa'şa'îler (Hüveyze, Arabistan/Huzistan)	30.9	7	79	2	30	95094	1450	481	12	0	0	0
+127	K3	dulkadir	Dulkadiroğulları	30.9	14	68	14	19	350254	1425	185	46	12	3	11
+128	K3	karakene	Karakene (Mesene) Krallığı	30.8	7	79	4	26	95094	-125	362	10	1	0	0
+129	K3	ukayli	Ukaylîler	30.8	10	81	6	14	180396	1050	106	32	2	0	0
+130	K3	suriye-selcuklu	Suriye Selçukluları	30.8	10	86	4	8	180396	1100	38	39	2	0	0
+131	K3	erlitou-kultur	Erlitou Kültürü (Henan)	30.8	7	85	1	21	91914	-1725	230	2	0	0	0
+132	K3	beni-ammar-trablussam	Ammâroğulları (Trablusşam Benî Ammâr Kadıları)	30.8	7	90	2	9	91914	1075	39	17	0	0	0
+133	K3	medya	Medya (Med) Krallığı	30.6	7	79	9	16	91914	-675	128	10	2	0	0
+134	K3	gurjara-pratihara	Gürcara-Pratihâra Hanedanı (Kannauj)	30.6	10	76	5	21	198679	825	244	18	2	0	0
+135	K3	kilikya-ermeni	Kilikya Ermeni Krallığı	30.6	10	74	11	18	176964	1275	176	51	15	0	0
+136	K3	nepal	Nepal (Malla Krallıkları → Gorkha/Şah Hânedanı)	30.6	7	59	18	42	98014	1225	923	51	30	1	1
+137	K3	karaman	Karamanoğulları	30.5	10	73	11	21	176964	1375	227	63	16	1	6
+138	K3	bati-zhou	Batı Zhou	30.5	7	79	5	23	91914	-1025	275	8	1	0	0
+139	K3	karolenj-italya	İtalya Krallığı (Karolenj-Berengar dönemi)	30.5	13	73	8	19	315344	775	188	25	10	0	0
+140	K3	yahuda	Yahuda Krallığı	30.4	7	74	9	25	95094	-925	344	10	2	0	0
+141	K3	nabatiye	Nabatiye Krallığı	30.4	7	79	4	23	95094	-150	273	7	2	0	0
+142	K3	atsiz-beyligi	Atsız b. Uvak Beyliği (Filistin - Dımaşk)	30.4	10	88	1	4	187009	1075	8	7	0	0	3
+143	K3	elam-orta	Orta Elam Krallığı (Kidinuid, Igehalkid, Sutrukid)	30.4	7	79	1	27	95094	-1475	400	6	0	0	0
+144	K3	piombino	Piombino Prensliği (Appiani → Ludovisi → Boncompagni)	30.3	7	79	1	28	80900	1400	405	11	0	0	0
+145	K3	dubrovnik	Dubrovnik (Ragusa) Cumhuriyeti	30.3	7	69	3	46	80900	1075	1108	13	2	0	14
+146	K3	sardinya-piyemonte	Sardinya-Piyemonte Krallığı (Savoya)	30.3	11	65	20	16	234444	1725	141	36	23	1	6
+147	K3	elam-sukkalmah	Elam — Sukkalmah (Eparti) Hanedanı	30.3	7	79	1	27	95094	-1875	400	3	0	0	0
+148	K3	sumer-lagas-1	Lagas I. Hanedan (sehir devleti)	30.3	7	85	1	17	95094	-2450	150	5	0	0	0
+149	K3	ancona-cumhuriyeti	Ancona Cumhuriyeti	30.3	7	79	1	29	80900	1150	432	3	0	0	0
+150	K3	nizari-suriye	Suriye Nizârî İsmâilîleri (Haşşâşîn Kaleleri)	30.2	7	85	1	16	91914	1150	141	7	0	0	0
+151	K3	hamid	Hamîdoğulları	30.2	10	82	3	13	176964	1300	94	5	1	1	4
+152	K3	polonya-erken	Polonya Krallığı (Birlik Öncesi)	30.2	16	46	26	34	484152	1475	603	97	52	4	10
+153	K3	karadag	Karadağ (Montenegro)	30.2	7	64	19	28	80900	1700	402	58	20	3	63
+154	K3	hamdani-halep	Hamdânîler (Halep kolu)	30.2	7	79	11	11	88482	950	60	29	4	0	0
+155	K3	napoli-dukaligi	Napoli Dükalığı	30.1	7	79	1	27	84808	775	374	7	0	0	0
+156	K3	sakiz-maona	Sakız Maona'sı (Giustiniani)	30.1	7	79	5	20	88482	1350	220	12	1	0	2
+157	K3	sicilya-aragon	Sicilya Krallığı (Aragon/Trinacria)	30.1	15	68	2	32	449275	1325	534	16	0	0	0
+158	K3	toskana-markizligi	Toskana Markizliği	30.1	7	79	1	27	80900	825	385	4	0	0	0
+159	K3	montferrat-markizligi	Montferrat Markizliği	30.1	6	69	8	37	76772	1000	708	16	4	2	2
+160	K3	sirbistan-nemanjic	Sırbistan Krallığı (Nemanjić Hanedanı)	30.1	15	66	11	21	416224	1350	236	39	12	2	12
+161	K3	habesistan	Habeşistan İmparatorluğu	30.0	29	30	29	35	1541974	1900	653	140	60	9	32
+162	K3	avad	Avad Nevablığı (Oudh)	30.0	13	78	2	16	299343	1725	134	8	1	0	0
+163	K3	mari-erken	Mari Şehir Krallığı (Mari II, Erken Hanedan-Akad)	30.0	7	79	1	25	91914	-2525	330	6	0	0	0
+164	K3	roma-komunu	Roma Komünü ve Senatosu	29.9	7	90	1	5	84808	1150	12	5	0	0	0
+165	K3	sirbistan-kralligi	Sırbistan Krallığı	29.9	9	66	24	8	161801	1900	36	43	23	7	19
+166	K3	tebai-17-hanedan	Tebai 17. Hanedan	29.8	7	85	1	14	98014	-1625	100	4	0	0	0
+167	K3	sahibata	Sâhib Ataoğulları	29.8	7	85	3	11	88482	1300	66	11	2	0	0
+168	K3	gattilusio	Gattilusio Lordluğu (Midilli, Limni, Taşoz, Enez)	29.8	7	85	1	14	84808	1375	107	6	0	0	0
+169	K3	saruhan	Saruhanoğulları	29.7	7	85	1	14	88482	1325	97	5	0	0	0
+170	K3	buhara	Buhara Hanlığı / Emirliği	29.7	20	55	12	28	766477	1525	421	52	17	2	2
+171	K3	apulya-dukaligi	Apulya ve Calabria Dükalığı (Norman)	29.7	13	75	6	11	342905	1100	69	27	2	1	4
+172	K3	makedonya-krallik	Makedonya Krallığı (Argead-Antigonid)	29.6	9	71	3	32	165708	-325	532	11	0	0	0
+173	K3	yamhad	Yamhad (Halep) Krallığı	29.6	7	79	3	19	88482	-1775	200	4	0	0	0
+174	K3	incu	İncû Hanedanı	29.6	16	76	4	8	462499	1350	32	13	1	0	0
+175	K3	cavnpur-sultanligi	Cavnpur (Jaunpur) Sultanlığı — Şarkî Hanedanı	29.6	13	77	3	13	299343	1400	89	7	1	1	3
+176	K3	kush-25-hanedan	Kuşi 25. Hanedan (Mısır)	29.5	7	85	1	12	98014	-700	72	5	0	0	0
+177	K3	lagas-2	Lagaş II. Dönemi (Ur-Baba, Gudea, Ur-Ningirsu)	29.5	7	85	3	8	95094	-2125	32	7	0	0	0
+178	K3	ugarit	Ugarit Krallığı	29.5	7	79	4	17	91914	-1325	160	7	1	0	0
+179	K3	danimarka	Danimarka Krallığı (1814'e kadar Danimarka-Norveç)	29.5	24	31	25	43	1113201	1775	973	84	42	8	16
+180	K3	prusya	Prusya Krallığı	29.5	20	44	30	18	755545	1825	170	74	45	11	28
+181	K3	shang	Shang Hanedanı	29.4	7	74	1	32	88482	-1200	554	4	0	0	0
+182	K3	atropatene	Atropatene (Med Atropatene) Krallığı	29.4	7	74	1	32	88482	-300	546	5	0	0	0
+183	K3	galatya-keltleri	Galatia (Kelt) Tetrarşileri	29.4	7	79	1	22	84808	-275	253	6	0	0	0
+184	K3	cizre-botan	Cizre-Botan Emirliği	29.4	7	74	1	32	88482	1400	547	4	0	0	1
+185	K3	isvicre	İsviçre Konfederasyonu	29.4	9	61	12	35	153543	1525	632	42	7	2	10
+186	K3	hamdani-musul	Hamdânîler (Musul kolu)	29.4	7	79	8	12	88482	925	74	30	2	0	0
+187	K3	gazneli	Gazneliler (Gazneli Devleti)	29.3	23	52	15	21	1002467	1025	223	87	16	2	3
+188	K3	frigya	Frigya Krallığı (Gordion, Midas)	29.3	7	85	1	11	84808	-725	64	5	0	0	0
+189	K3	rodos-polis	Rodos Şehir Devleti	29.2	7	74	1	30	88482	-400	485	10	0	0	0
+190	K3	gahadavala	Gâhadavâla Hanedanı (Kannauj-Varanasi)	29.2	7	79	4	14	98014	1100	108	16	2	0	0
+191	K3	savoya	Savoya Kontluğu / Dükalığı	29.2	11	64	5	36	234444	1400	688	22	3	0	2
+192	K3	hasanveyhiler	Hasanveyhîler (Berzikânî Kürt emirliği)	29.2	7	85	1	10	91914	1000	56	2	0	0	0
+193	K3	israil-krallik	Israil Krallığı (Samiriye)	29.2	7	79	1	20	95094	-925	208	4	0	0	0
+194	K3	samsi-adad	Ust Mezopotamya Krallığı (Samsi-Adad I)	29.1	7	85	2	8	91914	-1800	32	6	1	0	0
+195	K3	lizimakhos	Lizimakhos (Trakya) Krallığı	29.1	9	84	1	7	161801	-300	25	4	0	0	0
+196	K3	gutium	Gutium (Gutiler) Hakimiyeti	29.1	7	85	1	9	95094	-2150	42	5	0	0	0
+197	K3	samani	Sâmânîler	29.1	22	49	20	19	883599	925	186	77	16	0	0
+198	K3	elam-simaski	Elam — Şimaşki Hanedanı	29.1	7	79	1	19	95094	-2000	200	3	0	0	0
+199	K3	parma	Parma Dukalığı (Farnese / Bourbon)	29.1	9	73	3	24	157672	1550	315	21	2	0	0
+200	K3	vandal	Vandal Krallığı	29.0	18	62	11	14	629177	500	105	17	7	0	0
+201	K3	atina-dukaligi	Atina Dukalığı	29.0	7	68	13	22	88482	1225	254	48	20	4	9
+202	K3	urbino-dukaligi	Urbino Dükalığı	29.0	7	79	2	19	80900	1450	188	13	0	0	0
+203	K3	wei-devleti-zhou	Wei Devleti (Savasan Devletler; Cao Wei'den ayri)	29.0	7	79	1	18	91914	-325	178	9	0	0	0
+204	K3	rimini-malatesta	Rimini Malatesta Senyörlüğü	29.0	7	79	1	20	80900	1300	205	4	0	0	0
+205	K3	korint	Korint	29.0	7	69	4	35	88482	-775	654	13	0	0	1
+206	K3	han-devleti-zhou	Han Devleti (Savasan Devletler; Han hanedanindan ayri)	29.0	7	79	1	18	91914	-350	173	8	0	0	0
+207	K3	zahir-el-omer-seyhligi	Zâhir el-Ömer Akka-Celile Şeyhliği	29.0	7	85	1	7	95094	1750	29	9	0	0	0
+208	K3	lur-i-buzurg	Lür-i Büzürg Atabegliği (Hazaraspîler)	28.9	7	77	1	23	95094	1350	269	10	0	0	0
+209	K3	danismendli	Dânişmendliler	28.9	14	68	10	14	346579	1150	107	34	12	0	3
+210	K3	candela	Çandela (Candella) Hanedanı — Bundelkhand	28.8	7	74	2	26	100665	950	359	15	0	0	0
+211	K3	aversa-kontlugu	Aversa Kontluğu	28.8	7	85	1	8	84808	1050	32	4	0	0	0
+212	K3	kartaca	Kartaca (Pön) Devleti	28.7	15	56	7	36	449275	-475	668	14	0	0	4
+213	K3	cebele-kadilari	Cebele (Jabala) Kadıları Emirliği	28.7	7	85	1	6	91914	1100	21	5	0	0	0
+214	K3	amalfi-cumhuriyeti	Amalfi Cumhuriyeti/Dükalığı	28.7	7	79	2	16	84808	1000	131	16	0	0	0
+215	K3	inancogullari	İnançoğulları (Denizli/Lâdik Beyliği)	28.6	7	79	2	14	88482	1300	107	11	1	0	0
+216	K3	bosna-kralligi	Bosna Krallığı	28.6	9	68	8	23	161801	1425	283	28	7	1	8
+217	K3	kalacuri-tripuri	Kalaçuri (Tripuri/Çedi) Hanedanı	28.6	7	64	1	45	103040	1000	1073	11	0	0	0
+218	K3	dobruca-despotlugu	Dobruca Prensliği (Dobrotiç Devleti)	28.5	7	84	1	8	80900	1375	34	3	0	0	0
+219	K3	bologna-komunu	Bologna Komünü	28.5	7	74	1	27	80900	1300	392	3	0	0	0
+220	K3	hissar-kultur	Hissar I–III (Damghan, İran platosu)	28.5	7	59	1	57	88482	-3000	1752	2	0	0	0
+221	K3	aglebi	Ağlebîler	28.3	18	63	7	14	636283	875	109	35	5	0	0
+222	K3	han-zhao	Han-Zhao (Onceki Zhao / Kuzey Han)	28.3	7	79	5	7	91914	325	25	16	2	0	0
+223	K3	harsha	Harşa'nın İmparatorluğu (Pushyabhuti)	28.3	7	79	4	9	98014	625	41	11	1	0	0
+224	K3	mervani	Mervânîler (Mervanoğulları)	28.3	10	72	6	14	176964	1000	102	25	7	0	1
+225	K3	mentese	Menteşeoğulları	28.2	7	78	1	16	88482	1300	144	5	0	0	8
+226	K3	cobanogullari	Çobanoğulları	28.2	7	79	1	14	84808	1225	98	9	0	0	0
+227	K3	ebla-1	Ebla Birinci Krallığı	28.2	7	79	1	14	91914	-2375	100	4	0	0	0
+228	K3	isvec	İsveç Krallığı	28.2	26	28	32	27	1251510	1650	400	147	78	16	31
+229	K3	monako	Monako Prensliği	28.2	7	69	1	34	80900	1300	626	7	0	0	0
+230	K3	epir-despotlugu	Epir (Yanya) Despotluğu — Tocco dönemi dâhil	28.2	12	64	9	21	258097	1250	226	46	13	7	17
+231	K3	litvanya-buyuk-dukalik	Litvanya Büyük Dükalığı	28.1	23	48	12	25	1026553	1450	333	46	18	1	3
+232	K3	eretna	Eretna Beyliği	28.1	17	70	3	9	519869	1350	46	10	2	0	0
+233	K3	gurlu	Gurlular (Şensebânîler)	28.1	25	49	11	20	1135347	1200	215	56	13	0	1
+234	K3	maukhari	Maukhari Hanedanı (Kannauj)	28.1	7	79	2	10	98014	550	56	8	1	0	0
+235	K3	musafiri	Müsâfirîler (Sellârîler, Kengerîler)	28.1	7	74	6	15	88482	1000	120	25	3	0	0
+236	K3	mirdasi	Mirdâsîler	28.1	7	79	2	10	88482	1025	56	31	0	0	1
+237	K3	ramazanoglu	Ramazanoğulları	28.0	7	74	1	22	88482	1375	256	11	0	0	5
+238	K3	salerno-prensligi	Salerno Prensliği	28.0	7	79	1	12	84808	1000	76	11	0	0	0
+239	K3	ravenna-eksarhligi	Ravenna Eksarhlığı (Bizans İtalyası)	28.0	7	74	4	18	80900	600	167	13	3	0	0
+240	K3	urfa-kontlugu	Urfa (Edessa) Haçlı Kontluğu	28.0	7	73	10	10	88482	1100	52	34	4	0	0
+241	K3	erdel	Erdel Prensliği (Transilvanya)	28.0	9	66	11	17	153543	1550	158	36	21	4	27
+242	K3	rashtrakuta-kannauj	Raştrakûta Hanedanı (Kannauj–Budaun)	28.0	7	79	1	12	98014	1025	71	4	0	0	0
+243	K3	kakuyi	Kâkûyîler (Kâkeveyhîler)	27.9	10	73	3	16	190189	1050	134	21	1	0	0
+244	K3	dilmacogullari	Dilmaçoğulları (Bitlis-Erzen)	27.9	7	69	6	24	88482	1100	309	21	3	0	0
+245	K3	likya-birligi	Likya Birligi (Roma himayesinde)	27.8	7	74	2	20	88482	-150	209	5	1	0	0
+246	K3	nube	Nûbe Krallıkları (Makurya-Alve)	27.8	24	43	5	43	1078466	1300	961	16	3	0	0
+247	K3	pontus	Pontus (Mithridates) Krallığı	27.8	9	72	1	20	165708	-200	218	7	0	0	0
+248	K3	modena	Modena ve Reggio Dükalığı (Este)	27.8	7	74	1	22	80900	1600	261	2	0	0	0
+249	K3	saffari	Saffârîler	27.7	12	62	12	16	278671	875	142	38	5	0	0
+250	K3	chu-devleti	Chu Devleti (Zhou donemi; wang unvanli krallik)	27.7	7	69	1	30	95094	-675	481	8	0	0	0
+251	K3	ahiler	Ahi Birliği (Ankara)	27.7	7	79	1	11	84808	1300	64	4	0	0	1
+252	K3	salzburg-prens-basepiskoposlugu	Salzburg Prens-Başpiskoposluğu	27.7	9	60	4	39	153543	1300	803	27	5	0	0
+253	K3	shimao-kultur	Shimao Kültürü (Shaanxi)	27.6	7	69	1	31	88482	-2275	500	2	0	0	0
+254	K3	onceki-qin	Önceki Qin (前秦)	27.6	7	79	1	9	91914	375	43	7	0	0	1
+255	K3	benevento-papalik	Benevento Prensliği	27.5	7	79	1	10	84808	1000	53	3	0	0	0
+256	K3	tunus-ocagi	Tunus Ocağı (Hüseynî Hanedanı)	27.5	7	64	11	24	88482	1575	307	62	24	0	9
+257	K3	katalan	Katalan Dukalığı (Atina-Neopatras Kumpanyası)	27.5	10	69	8	12	173290	1325	77	14	9	1	1
+258	K3	yashovarman-kannauj	Yaşovarman Krallığı (Kannauj)	27.5	7	79	1	9	98014	700	40	4	0	0	0
+259	K3	zhao-devleti	Zhao Devleti (Savasan Devletler)	27.5	7	74	2	18	88482	-375	181	12	0	0	0
+260	K3	teke	Tekeoğulları	27.5	10	74	1	14	176964	1325	102	9	0	0	0
+261	K3	sammar	Şammar (Reşîdî) Emirliği	27.5	15	66	6	13	402383	1900	86	8	3	1	2
+262	K3	italya-napolyon	Cisalpin Cumhuriyeti → İtalya Cumhuriyeti → İtalya Krallığı (Napolyon)	27.4	11	73	5	6	238573	1800	17	14	1	1	5
+263	K3	hu-xia	Hu Xia (胡夏)	27.4	10	77	1	7	180396	425	24	6	0	0	0
+264	K3	euboea-negroponte	Negroponte (Eğriboz) — Venedik Krallığı	27.4	7	69	5	22	88482	1225	266	14	5	0	0
+265	K3	parma-komunu	Parma Komünü	27.4	7	74	1	20	80900	1125	203	3	0	0	0
+266	K3	ayudha-kannauj	Ayudha Hanedanı (Kannauj)	27.4	7	79	1	8	98014	800	32	4	0	0	0
+267	K3	zankle-messana	Zankle (Messana)	27.4	7	69	1	29	88482	-700	441	4	0	0	0
+268	K3	burgonya	Burgonya Dükalığı	27.4	15	53	10	29	429859	1450	450	38	14	2	5
+269	K3	sicilya-emirligi	Sicilya Emirliği (Kelbîler ve ardıl mahallî emirlikler)	27.4	12	65	7	16	268878	950	144	25	5	0	3
+270	K3	hou-zhao	Sonraki Zhao (後趙)	27.4	7	79	1	8	91914	350	32	5	0	0	0
+271	K3	lului	Lü'lü' Hânedanı (Musul)	27.3	7	79	1	7	88482	1250	29	9	0	0	0
+272	K3	mantua	Mantua Dukalığı (Gonzaga)	27.3	6	69	2	27	76772	1350	380	16	1	0	0
+273	K3	bundela-orcha	Orchha (Bundela) Krallığı	27.3	7	69	1	27	100665	1550	392	6	0	0	0
+274	K3	sonraki-qin	Sonraki Qin (後秦, Yao hanedanı)	27.3	7	79	1	8	91914	400	31	4	0	0	0
+275	K3	taras	Taras (Tarentum)	27.3	7	69	1	29	84808	-700	434	4	0	0	0
+276	K3	qi-devleti	Qi Devleti (Jiang Qi ve Tian Qi)	27.3	7	59	6	39	88482	-375	825	9	1	0	0
+277	K3	lucca-dukaligi	Lucca Dükalığı	27.2	7	79	1	8	80900	1825	32	6	0	0	3
+278	K3	tigran-imp	Büyük Tigran'ın İmparatorluğu	27.2	7	79	1	7	88482	-75	29	4	0	0	0
+279	K3	bosporos-krallik	Bosporos (Kırım) Krallığı	27.2	6	64	1	39	76772	-350	807	4	0	0	0
+280	K3	kanosa-hanedani	Kanosa Hanedanlığı (Canossa/Matilda)	27.2	7	74	1	18	80900	975	165	5	0	0	0
+281	K3	alalia-korsika	Alalia (Fokaia kolonisi, Korsika)	27.1	7	79	1	8	80900	-550	30	3	0	0	0
+282	K3	brixen-piskoposlugu	Brixen (Bressanone) Prens-Piskoposluğu	27.1	6	64	1	38	76772	1050	776	3	0	0	0
+283	K3	arborea	Arborea Yargıçlığı (Sardinya)	27.1	7	69	2	25	84808	1300	340	5	1	0	0
+284	K3	ahmedili	Ahmedîlîler (Merâga Atabegleri)	27.0	7	74	2	14	88482	1225	111	20	0	0	2
+285	K3	modena-komunu	Modena Komünü	27.0	7	74	1	17	80900	1150	153	3	0	0	0
+286	K3	osrhoene	Osrhoene (Edessa) Krallığı	27.0	7	69	1	27	88482	-125	373	2	0	0	0
+287	K3	rupeniler	Rupenî (Ermeni) Prensliği	26.9	7	74	2	14	88482	1175	107	17	0	0	0
+288	K3	eyyubi-hisnikeyfa	Hısnıkeyfâ Eyyûbîleri	26.9	7	69	4	21	88482	1400	230	15	1	0	0
+289	K3	atina-demokrasisi	Atina (bagimsiz demokratik polis)	26.9	7	69	6	18	88482	-500	170	15	0	0	0
+290	K3	mozia	Mozia (Motya)	26.9	7	69	1	26	88482	-725	353	4	0	0	0
+291	K3	brescia-komunu	Brescia Komünü	26.9	6	69	5	20	76772	1125	212	11	7	0	0
+292	K3	kachchhapaghata-gwalior	Kachchhapaghata Hanedanı — Gwalior kolu	26.8	7	69	3	20	100665	1000	219	8	1	0	0
+293	K3	piza-ikinci-cumhuriyet	Pisa İkinci Cumhuriyeti (1494-1509)	26.8	7	79	1	5	80900	1500	15	4	0	0	0
+294	K3	kapadokya-krallik	Kapadokya Krallığı	26.8	7	69	2	23	88482	-250	271	14	1	0	0
+295	K3	visconti	Visconti Senyörlüğü (Milano)	26.8	11	68	4	13	234444	1350	84	20	1	0	0
+296	K3	hirvatistan-kralligi	Hırvatistan Krallığı	26.8	7	69	5	18	80900	925	177	19	2	0	1
+297	K3	malta-gantija-tarxien	Malta Neolitiği: Ġgantija ve Tarxien evreleri	26.7	7	59	1	45	88482	-3000	1092	2	0	0	0
+298	K3	sparta	Sparta (Lakedaimon)	26.7	7	64	2	34	88482	-425	608	13	0	0	0
+299	K3	gvalyar	Gvalyar Devleti (Sindiya Hanedanı)	26.7	10	67	2	19	203704	1825	192	12	1	0	0
+300	K3	kizzuwatna	Kizzuwatna Krallığı	26.7	7	74	1	14	88482	-1475	100	5	0	0	0
+301	K3	dogu-francia	Doğu Francia (Alman Krallığı, Sakson öncesi dahil)	26.6	17	53	13	15	570186	925	119	28	16	1	2
+302	K3	como-komunu	Como Komünü	26.6	9	64	4	25	153543	1300	334	9	4	0	0
+303	K3	sirvansah	Şirvanşahlar	26.6	12	55	4	37	250516	1400	739	21	5	1	1
+304	K3	bohemya	Bohemya Krallığı	26.5	12	52	14	25	285192	1350	328	33	20	2	2
+305	K3	kommagene	Kommagene Krallığı	26.5	7	69	2	21	88482	-150	234	9	1	0	0
+306	K3	ahaya-prinkepsligi	Ahaya (Mora) Prinkepsliği	26.5	7	68	4	21	88482	1300	225	31	4	3	6
+307	K3	asti-komunu	Asti Komünü	26.5	7	69	1	23	80900	1100	292	4	0	0	0
+308	K3	urartu	Urartu Krallığı	26.5	7	69	1	23	88482	-850	270	5	0	0	0
+309	K3	saksonya	Saksonya (Wettin: Meissen Markgraflığı → Elektörlük → Krallık)	26.4	8	48	15	39	135789	1500	795	40	15	2	6
+310	K3	bavendi	Bâvendîler	26.4	10	59	2	36	176964	1150	684	16	0	0	0
+311	K3	sirakuza	Sirakuza (Syrakousai)	26.4	7	64	2	31	88482	-725	522	14	0	0	0
+312	K3	chimei-jianshi	Kızıl Kaşlılar Rejimi (Jianshi)	26.4	7	79	1	2	91914	25	2	2	0	0	0
+313	K3	zengi-cizre	Zengîler (Cezîre-i İbn Ömer / Cizre kolu)	26.4	7	74	1	12	88482	1200	71	6	0	0	0
+314	K3	serbedariler	Serbedârîler	26.4	20	56	9	10	731378	1350	49	34	12	0	0
+315	K3	esrefogullari	Eşrefoğulları	26.3	7	74	2	10	88482	1300	49	7	1	0	0
+316	K3	ziriler	Zîrîler (Kuzey Afrika)	26.3	14	59	7	18	367405	975	176	42	6	0	0
+317	K3	massalia	Massalia (Marsilya)	26.3	7	64	1	32	80900	-575	551	6	0	0	0
+318	K3	himera	Himera	26.2	7	69	1	21	88482	-625	239	4	0	0	0
+319	K3	karya-hekatomnid	Karya Hekatomnid Satrap-Hanedanlığı	26.2	7	74	1	10	88482	-375	57	7	0	0	0
+320	K3	zaporojye	Zaporojye Kazak Hetmanlığı	26.2	9	58	12	21	149204	1575	223	41	21	4	10
+321	K3	gond-kralliklari	Gond Krallıkları (Garha-Mandla, Deogarh)	26.1	7	64	1	30	103040	1725	480	4	0	0	0
+322	K3	ahlatsahlar	Ahlatşahlar (Sökmenliler, Şâh-i Ermenler)	26.1	7	69	5	14	88482	1200	108	31	5	0	0
+323	K3	selinous	Selinous	26.1	7	69	1	20	88482	-625	219	4	0	0	0
+324	K3	cremona-komunu	Cremona Komünü	26.1	6	69	1	21	76772	1100	236	4	0	0	0
+325	K3	bharatpur-cat	Bharatpur Krallığı (Jat)	26.1	7	69	1	19	98014	1750	190	7	0	0	0
+326	K3	provence-kontlugu	Provence Kontluğu	26.1	9	61	1	30	161801	1300	481	10	0	0	0
+327	K3	antigonid-makedonya	Antigonid Makedonya Krallığı	26.0	10	69	1	14	173290	-250	108	8	0	0	0
+328	K3	nahcivan-hanligi	Nahçıvan Hanlığı	26.0	12	68	1	12	258097	1750	81	10	0	0	0
+329	K3	mekke-serifligi	Mekke Şerifliği	26.0	7	54	5	42	100665	1200	950	16	2	0	3
+330	K3	sybaris	Sybaris	26.0	7	69	1	20	84808	-700	210	5	0	0	0
+331	K3	pervane	Pervâneoğulları (Sinop)	26.0	7	74	1	9	80900	1300	45	10	0	0	0
+332	K3	girit-emirligi	Girit Emirliği (Ebû Hafs Hânedanı)	26.0	7	64	9	16	91914	850	134	11	3	0	0
+333	K3	vizigot	Vizigot (Batı Got) Krallığı (Tolosa -> Toledo)	26.0	25	47	3	24	1186143	625	301	24	2	0	2
+334	K3	bergamo-komunu	Bergamo Komünü	26.0	6	69	1	20	76772	1125	221	4	0	0	0
+335	K3	numeyri	Nümeyrîler (Nümeyroğulları)	26.0	10	69	1	13	176964	1025	92	8	0	0	1
+336	K3	piacenza-komunu	Piacenza Komünü	25.9	6	69	1	21	76772	1100	223	3	0	0	0
+337	K3	minos	Minos (Minos Saray) Uygarlığı	25.9	7	64	1	29	91914	-1875	450	5	0	0	0
+338	K3	saluzzo-markizligi	Saluzzo Markizliği	25.9	7	64	2	28	80900	1150	406	14	1	0	1
+339	K3	yezd-atabegligi	Yezd Atabegleri	25.9	7	69	1	18	95094	1150	177	7	0	0	0
+340	K3	revvadi	Revvâdîler	25.9	7	69	5	13	88482	1000	92	25	2	0	1
+341	K3	alaiye	Alâiye Beyliği (Alanya)	25.9	7	69	1	18	88482	1300	178	7	0	0	0
+342	K3	selanik-imparatorlugu	Selânik İmparatorluğu (Komnenos Dukas kolu)	25.8	7	74	2	6	84808	1225	22	9	1	1	6
+343	K3	gilan-kiya	Kârkiyâ Hânedanı (Gilân)	25.8	7	68	2	20	88482	1375	221	16	0	0	0
+344	K3	katyuri	Katyuri / Nimbara Hanedanı (Kartikeyapura, Kumaon-Garhwal)	25.8	7	64	1	28	98014	800	410	5	0	0	0
+345	K3	friuli-dukaligi-lombard	Friuli Lombard Dukalığı	25.8	6	69	1	20	76772	575	208	2	0	0	0
+346	K3	sacogullari	Sâcoğulları (Azerbaycan)	25.8	7	73	2	9	88482	900	40	30	0	0	0
+347	K3	xiazhou-dangxiang	Xiazhou Dangxiang Yönetimi (Dingnan jun)	25.8	7	69	2	17	88482	900	157	13	0	0	0
+348	K3	mora-despotlugu	Mora Despotluğu	25.8	7	69	4	14	88482	1350	111	39	2	0	9
+349	K3	zeyyani	Zeyyânîler (Tilimsan)	25.8	20	47	9	24	728198	1300	318	27	8	0	0
+350	K3	antigonos-krallik	Antigonos ve Demetrios Krallığı (Antigonos Monophthalmos – Demetrios Poliorketes)	25.8	7	74	1	7	91914	-300	23	11	0	0	0
+351	K3	kipcak	Kıpçaklar (Kumanlar) — Deşt-i Kıpçak	25.7	17	56	4	19	532852	1100	185	23	1	0	1
+352	K3	kroton	Kroton	25.7	7	64	1	29	84808	-700	432	4	0	0	0
+353	K3	inalogullari	İnaloğulları (Âmid)	25.7	7	69	4	13	88482	1100	88	14	2	0	0
+354	K3	avar	Avar Kağanlığı	25.7	9	57	10	22	153543	575	255	33	8	0	1
+355	K3	pecenek	Peçenek Konfederasyonu	25.7	14	60	2	19	375180	900	196	13	1	0	0
+356	K3	kazak-hanligi	Kazak Hanlığı	25.7	25	37	13	27	1145355	1775	382	52	20	1	1
+357	K3	alessandria-komunu	Alessandria Komünü	25.7	7	69	1	18	80900	1175	180	3	0	0	0
+358	K3	ildenizli	İldenizliler (Azerbaycan Atabegleri)	25.7	10	68	2	12	173290	1175	77	23	0	0	0
+359	K3	sirp-despotlugu	Sırp Despotluğu	25.7	9	66	6	10	161801	1425	57	14	2	1	7
+360	K3	harappa	Harappa (Indus) Uygarlığı (Olgun evre)	25.7	15	52	1	36	399187	-2425	700	6	0	0	0
+361	K3	padova-komunu	Padova Komünü	25.6	6	69	1	18	76772	1175	180	2	0	0	0
+362	K3	cahamana	Çavhan (Çâhamâna) Hanedanı — Şakambhari/Ecmîr	25.6	10	54	6	31	198679	1175	510	20	4	0	0
+363	K3	dakya	Dakya (Burebista-Decebalus) Krallığı	25.6	6	64	6	19	76772	-75	187	16	4	0	0
+364	K3	belcika	Belçika Krallığı	25.5	12	47	23	13	280654	1850	93	51	16	2	3
+365	K3	teodoro	Theodoro (Gotya) Prensliği	25.5	7	69	2	15	80900	1350	126	5	1	0	3
+366	K3	akragas	Akragas (Agrigentum)	25.5	7	64	1	26	88482	-575	370	5	0	0	0
+367	K3	bruttii-birligi	Brettii Birliği	25.5	7	69	1	17	84808	-325	153	2	0	0	0
+368	K3	bari-emirligi	Bari Emirliği	25.5	7	74	1	7	84808	850	24	2	0	0	0
+369	K3	zeta	Zeta Prensliği (Balšić / Crnojević)	25.5	9	64	4	17	165708	1375	158	18	4	0	0
+370	K3	tunus-beyligi-fransiz	Tunus Beyliği (Fransız Himayesi Dönemi)	25.5	16	60	6	9	455887	1900	42	27	3	0	11
+371	K3	kanada	Kanada Dominyonu	25.4	62	3	18	10	7328755	1900	56	33	9	0	0
+372	K3	verona-komunu	Verona Komünü	25.4	6	69	1	16	76772	1175	141	5	0	0	0
+373	K3	hou-liang-xi-liang	Sonraki Liang / Batı Liang (後梁, Xiao Liang)	25.3	7	69	5	8	95094	575	32	8	2	0	0
+374	K3	karintiya-dukaligi	Karintiya Dükalığı	25.2	6	64	1	25	76772	1000	335	9	0	0	0
+375	K3	della-scala	Della Scala (Scaligeri) Senyörlüğü (Verona)	25.2	6	69	2	14	76772	1300	110	12	0	0	0
+376	K3	vidin-carligi	Vidin Çarlığı (İvan Sracimir)	25.2	7	69	5	8	80900	1375	36	8	2	0	6
+377	K3	graubunden	Üç Lig (Graubünden)	25.2	6	64	1	25	76772	1525	328	7	0	0	0
+378	K3	kalacuri-ratnapura	Kalachuri Hanedanı — Ratnapura (Ratanpur)	25.1	7	58	1	35	103040	1300	636	8	0	0	0
+379	K3	trabzon-rum	Trabzon Rum İmparatorluğu	25.1	9	58	7	22	169615	1225	257	52	12	4	9
+380	K3	leontinoi	Leontinoi	25.1	7	64	1	24	88482	-725	306	4	0	0	0
+381	K3	bizans-afrika-eksarhligi	Bizans Afrika Eksarhlığı	25.0	14	61	1	14	360793	600	107	9	0	0	0
+382	K3	hun-avrupa	Avrupa Hun İmparatorluğu (Attila)	25.0	9	58	12	13	153543	450	85	13	4	1	3
+383	K3	baden	Baden (Markgraflık → Büyük Dükalık)	25.0	6	54	5	39	72432	1825	806	19	4	0	0
+384	K3	veligosti-damala-baronluk	Veligosti-Damala Baronluğu	25.0	7	69	1	13	88482	1275	91	3	0	0	0
+385	K3	harizmsah	Hârizmşahlar (Anuştegin hânedanı)	24.9	15	49	13	16	445348	1225	134	59	10	2	8
+386	K3	bengal-sultanligi	Bengal Sultanlığı	24.9	18	50	6	21	615580	1575	236	12	3	0	0
+387	K3	afganistan	Afganistan (Bârekzâyî Emirliği)	24.9	20	47	11	14	731378	1900	104	30	11	0	0
+388	K3	liangzhu	Liangzhu Kültürü	24.9	7	49	1	53	95094	-3000	1500	2	0	0	0
+389	K3	bavyera	Bavyera (Dükalık → Elektörlük → Krallık)	24.9	6	59	5	28	72432	1525	412	7	1	0	0
+390	K3	ran-wei	Ran Wei (冉魏)	24.9	7	74	1	2	88482	350	2	4	0	0	0
+391	K3	makedon-merisleri	Makedon Merisleri (Dört Makedon Cumhuriyeti)	24.9	7	73	1	6	84808	-150	19	2	0	0	0
+392	K3	bern-cumhuriyeti	Bern Cumhuriyeti (Şehir-Devleti)	24.9	6	59	1	33	76772	1225	580	7	0	0	0
+393	K3	normandiya	Normandiya Dükalığı	24.9	9	49	16	24	144865	1050	293	31	9	2	3
+394	K3	guhila-mevar	Guhila Hanedanı (Mevar)	24.8	7	49	2	51	100665	550	1373	13	0	0	0
+395	K3	akhaia-birligi	Akhaia Birliği	24.8	7	67	1	16	88482	-275	134	9	0	0	2
+396	K3	orange-prensligi	Orange Prensliği	24.8	7	59	1	32	80900	1175	550	7	0	0	1
+397	K3	salgurlu	Salgurlular (Fars Atabegleri)	24.8	10	62	2	16	198679	1225	138	26	0	0	0
+398	K3	ziyari	Ziyârîler	24.8	7	59	10	17	88482	1000	162	33	7	0	0
+399	K3	turkmen	Türkmen Aşiret Konfederasyonları (Yomut, Teke, Salur, Göklen, Eymir)	24.7	14	51	7	23	346347	1875	284	16	6	0	0
+400	K3	megara-hyblaia	Megara Hyblaia	24.7	7	64	1	22	88482	-725	245	4	0	0	0
+401	K3	tirol-kontlugu	Tirol Kontluğu	24.7	6	64	2	21	76772	1300	223	4	1	0	0
+402	K3	alamut-nizari	Nizârî İsmâilî Devleti (Alamut)	24.7	7	64	3	18	88482	1100	166	29	1	0	3
+403	K3	chamba	Chamba Krallığı	24.7	7	49	1	51	95094	925	1373	7	0	0	0
+404	K3	carrara	Carrara Senyörlüğü (Padova)	24.7	6	69	2	11	76772	1350	60	12	0	0	0
+405	K3	parihara-gwalior	Parihara (Pratihâra) Hanedanı — Gwalior kolu	24.7	7	69	1	10	100665	1225	48	6	0	0	0
+406	K3	revan-hanligi	Revan (Erivan) Hanlığı	24.6	7	64	6	12	84808	1750	81	15	6	0	2
+407	K3	endulus-emevi	Endülüs Emevîleri (Kurtuba Emirliği / Hilâfeti)	24.6	20	40	12	23	785073	950	275	62	18	1	1
+408	K3	kuzey-han-10krallik	Kuzey Han (Bei Han) Krallığı	24.6	7	69	3	7	88482	975	28	10	2	0	0
+409	K3	yemen-zeydi	Yemen Zeydî İmamlığı	24.6	17	30	16	44	535901	1675	1026	55	19	4	10
+410	K3	suud-birinci	I. Suûdî Devleti (Vehhâbî Emirliği)	24.6	16	59	1	12	503048	1800	74	5	0	0	4
+411	K3	nan-ping-jingnan	Nan Ping (Jingnan) Krallığı	24.5	7	69	1	9	95094	925	39	10	0	0	0
+412	K3	bonacolsi	Bonacolsi Senyörlüğü (Mantova)	24.5	6	69	1	10	76772	1300	55	8	0	0	0
+413	K3	bosna-isgal	Bosna-Hersek (Avusturya İşgali)	24.5	7	64	9	8	80900	1900	30	14	3	1	31
+414	K3	tang-jin-shatuo-prensligi	Jin (Li Keyong, Shatuo prensliği)	24.5	7	69	2	7	88482	900	27	16	1	0	0
+415	K3	muvahhidler	Muvahhidler Devleti	24.5	25	43	6	16	1187265	1175	139	76	3	0	0
+416	K3	chalandritsa-baronluk	Chalandritsa Baronluğu	24.5	7	64	1	20	88482	1225	220	2	0	0	0
+417	K3	fas	Fas (Sâdî / Alevî Şerifleri)	24.5	28	25	19	27	1471161	1675	374	68	29	0	5
+418	K3	artaksiad	Artaksiad Ermenistan	24.4	7	64	1	19	84808	-175	200	7	0	0	0
+419	K3	iberya-kartli	İberya (Kartli) Krallığı	24.4	7	54	1	41	84808	-300	881	2	0	0	0
+420	K3	kenzu-ddevle	Kenzü'd-devle (Benî Kenz) Emirliği (Asvan)	24.4	7	64	1	18	100665	1075	168	7	0	0	0
+421	K3	sunik-kralligi	Sünik (Bağk) Krallığı	24.4	7	64	1	19	84808	975	200	4	0	0	0
+422	K3	duklja	Duklja (Zeta) Prensliği/Krallığı	24.4	7	64	3	17	80900	1050	150	18	1	0	2
+423	K3	kanem-bornu	Kanem-Bornu İmparatorluğu	24.3	24	31	3	46	1124525	1300	1105	15	2	1	6
+424	K3	sunga	Sunga Hanedanı	24.3	10	62	1	15	203704	-175	112	6	0	0	0
+425	K3	talis-hanligi	Talış Hanlığı	24.3	10	64	1	13	173290	1800	90	9	0	0	2
+426	K3	vercelli-komunu	Vercelli Komünü	24.2	6	64	1	19	76772	1150	194	3	0	0	0
+427	K3	karahitay	Karahıtaylar (Batı Liao)	24.2	22	47	7	12	928511	1175	81	44	3	0	0
+428	K3	alkhon	Alkhon (Hint Hunları — Toramana / Mihirakula)	24.2	10	65	1	9	195759	500	40	8	0	0	0
+429	K3	hersek	Hersek (Kosača Dukalığı)	24.1	9	66	1	9	161801	1450	47	5	0	0	0
+430	K3	eftalit	Eftalit (Beyaz Hun) Krallığı	24.1	14	52	10	14	357118	500	103	19	3	0	0
+431	K3	ranthambore-cauhan	Ranthambore Çauhanları (Ranastambhapura)	24.1	7	64	2	14	100665	1200	109	11	1	0	0
+432	K3	kacar-esterabad	Kaçar Beyliği (Esterâbâd, Muhammed Hasan Han)	24.1	12	65	1	5	265446	1750	12	8	0	0	1
+433	K3	cerkez	Çerkez Kabile Birlikleri — Batı Grubu (Adige)	24.1	7	56	2	33	80900	1450	583	5	1	1	12
+434	K3	kartli-kralligi	Kartli Krallığı (1762'den Kartli-Kaheti)	24.1	9	54	6	24	165708	1500	317	21	8	1	2
+435	K3	kefalonya-palatin	Kefalonya-Zakintos Palatin Kontluğu (Orsini→Tocco)	24.1	7	59	3	23	88482	1225	285	12	1	1	1
+436	K3	karahanli	Karahanlılar (bölünme öncesi birleşik devlet)	24.1	19	39	15	19	674321	1025	201	46	8	0	0
+437	K3	arles-kralligi	Burgonya (Arles) Krallığı	24.1	11	58	5	14	234444	950	99	13	2	0	0
+438	K3	saltuklu	Saltuklular (Saltukoğulları)	24.1	9	59	5	16	169615	1175	131	35	2	0	3
+439	K3	medine-emirligi	Medine Emirliği (Hüseynî emîrler)	24.1	7	54	4	32	100665	1000	548	15	0	0	0
+440	K3	karmati	Bahreyn Karmatî Devleti	24.1	7	54	12	18	100665	950	177	28	4	0	0
+441	K3	san-fan	Üç Vasal İsyanı (San Fan)	24.0	26	50	2	4	1304894	1675	8	5	1	0	0
+442	K3	ezzelino-signoria	Ezzelino da Romano Signoria'sı	24.0	6	69	1	7	76772	1250	23	8	0	0	0
+443	K3	imereti	İmereti Krallığı	23.9	9	54	5	25	161801	1500	320	12	3	2	4
+444	K3	arnavutluk-iskenderbey	Arnavutluk (Kastriota Direnişi)	23.9	7	64	6	8	84808	1450	36	24	5	1	7
+445	K3	benihalid	Benî Hâlid Emirliği (Lahsa)	23.9	10	60	1	17	198679	1725	160	7	0	0	1
+446	K3	cemisgezek-beyligi	Çemişgezek Beyliği (Melkişî)	23.9	7	64	1	16	84808	1300	139	4	0	0	0
+447	K3	nepal-thakuri	Thakuri / Erken Malla Nepal	23.9	7	59	1	25	98014	900	322	9	0	0	1
+448	K3	birlesik-iyon-adalari	Birleşik Iyon Adaları Devleti	23.9	12	62	1	10	261772	1825	49	4	0	0	0
+449	K3	samtshe-atabegligi	Samçhe (Meskheti, Ahıska/Çıldır) Atabekliği	23.9	7	59	2	24	84808	1475	310	8	1	1	2
+450	K3	sutayogullari	Sutayoğulları	23.8	7	69	1	4	88482	1350	10	9	0	0	0
+451	K3	suud-ikinci	II. Suûdî Devleti (Necid Emirliği)	23.8	15	58	1	11	405034	1850	67	8	0	0	0
+452	K3	taceddin	Tâceddinoğulları (Canik)	23.8	7	64	3	12	84808	1400	79	8	2	0	5
+453	K3	hail-ibn-ali	Hâil Emirliği (İbn Ali ailesi — Abde/Şemmer)	23.8	7	64	3	10	98014	1825	56	5	1	0	0
+454	K3	haciemir	Hacıemîroğulları (Bayramlı/Ordu)	23.7	7	64	3	12	84808	1350	77	8	2	0	1
+455	K3	ivrea-markizligi	Ivrea Markizliği	23.7	6	64	1	15	76772	900	127	5	0	0	0
+456	K3	tunus-benihorasan	Benî Horasan (Tunus) Emirliği	23.7	7	64	2	14	88482	1075	97	12	0	0	0
+457	K3	cubukogullari	Çubukoğulları (Harput)	23.7	7	64	5	8	88482	1100	34	17	2	0	0
+458	K3	avusturya-dukaligi	Avusturya Dükalığı (Babenberg ve II. Ottokar dönemi)	23.7	9	57	7	15	149204	1200	120	25	8	0	0
+459	K3	kazak-hetmanligi	Kazak Hetmanlığı (Hetmanat)	23.6	14	50	9	15	353087	1650	116	13	6	3	9
+460	K3	licchavi-nepal	Licchavi Nepal Krallığı	23.6	7	59	1	23	98014	500	286	7	0	0	0
+461	K3	ligurya-cumhuriyeti	Ligurya Cumhuriyeti	23.6	7	69	1	4	80900	1800	8	6	0	0	0
+462	K3	funj	Func (Sennâr) Sultanlığı	23.6	24	41	1	24	1078466	1525	317	11	0	0	0
+463	K3	bati-karahanli	Batı Karahanlılar	23.5	13	53	4	18	339230	1050	171	24	1	0	0
+464	K3	bizans-katepanlik-italya	Bizans İtalya Katepanlığı	23.5	7	64	1	13	84808	1000	96	4	0	0	1
+465	K3	mazenderan-marasi	Mar'aşî Seyyidleri (Mâzenderan)	23.5	7	59	2	21	88482	1375	237	10	1	0	0
+466	K3	merini	Merînî ve Vattâsî Fas Krallığı	23.5	26	29	12	26	1237322	1350	353	48	14	0	1
+467	K3	toulouse	Toulouse Kontluğu	23.4	7	49	10	28	80900	850	422	19	7	0	0
+468	K3	mengucuklu	Mengücüklüler (Mengücekoğulları)	23.4	9	59	3	14	169615	1150	110	11	2	0	0
+469	K3	burgund	Burgund Krallığı	23.4	9	58	5	13	153543	475	91	10	3	0	0
+470	K3	gec-harappa	Geç Harappa Dönemi	23.4	13	53	1	24	296148	-1875	300	2	0	0	0
+471	K3	wessex	Wessex Krallığı	23.3	10	44	12	28	208222	900	408	33	14	0	2
+472	K3	navarra	Navarra Krallığı	23.3	7	44	10	39	80900	1500	796	40	18	0	0
+473	K3	mayorka	Mayorka Krallığı	23.3	13	56	3	12	335091	1300	73	18	1	0	0
+474	K3	bhopal	Bopal (Bhopal) Devleti	23.3	7	59	1	20	103040	1750	215	10	0	0	0
+475	K3	sanxingdui-kultur	Sanxingdui Kültürü (Sichuan)	23.3	7	54	1	32	95094	-1575	550	2	0	0	0
+476	K3	magadha	Magadha (Haryanka-Sisunaga-Nanda)	23.2	7	59	1	20	100665	-450	220	8	0	0	0
+477	K3	empuries	Empuries (Ampurias) Kontluğu	23.2	7	54	1	33	80900	825	583	2	0	0	0
+478	K3	orissa	Orissa (Doğu Ganga ve Gacapati Krallığı)	23.2	10	47	5	33	208172	1300	568	7	1	0	0
+479	K3	karnata-mithila	Karnata (Simraungarh) Hanedanı	23.2	7	59	1	21	100665	1100	227	5	0	0	0
+480	K3	flandre	Flandre Kontluğu	23.2	12	44	7	31	280654	1300	522	33	3	1	2
+481	K3	cenevre-cumhuriyeti	Cenevre Cumhuriyeti	23.2	6	59	1	22	76772	1550	262	6	0	0	0
+482	K3	raska-buyuk-prensligi	Raşka Büyük Prensliği (Vukanoviç)	23.2	7	64	1	12	80900	1100	75	4	0	0	0
+483	K3	behmeni	Behmenî Sultanlığı (Dekken)	23.2	20	43	6	18	741050	1350	180	14	3	0	0
+484	K3	gepid	Gepid Krallığı	23.2	9	58	4	15	153543	475	113	15	2	0	0
+485	K3	ani-bagratli-kralligi	Ani Bagratlı Ermeni Krallığı	23.1	7	59	3	17	84808	975	160	25	2	0	0
+486	K3	wurttemberg	Württemberg (Dükalık → Krallık)	23.1	6	54	3	28	72432	1500	423	11	1	0	0
+487	K3	pfalz	Ren Pfalzı (Kurpfalz — Wittelsbach Elektörlüğü)	23.1	6	49	7	33	72432	1225	589	18	2	0	1
+488	K3	barselona-kontlugu	Barselona Kontluğu (Katalan kontlukları)	23.1	7	54	4	26	84808	825	363	29	4	0	0
+489	K3	mogulistan	Moğulistan (Doğu Çağatay Hanlığı)	23.1	28	31	7	25	1489555	1500	333	17	3	0	2
+490	K3	topia	Topia (Thopia) Beyliği	23.1	7	64	1	10	84808	1375	52	9	0	0	1
+491	K3	septinsular	Yedi Ada Cumhuriyeti	23.0	12	62	1	4	261772	1800	7	7	0	0	2
+492	K3	schwaben-dukaligi	Schwaben (Swabia) Dükalığı	23.0	6	54	5	26	72432	1100	353	9	1	0	0
+493	K3	tiflis-emirligi	Tiflis Emirliği	23.0	7	54	1	30	84808	850	472	11	0	0	1
+494	K3	mutahharten	Erzincan-Kemah Beyliği (Mutahharten)	23.0	9	62	2	8	169615	1400	32	13	0	0	1
+495	K3	dauphine-viennois	Dauphiné (Viennois Dofenliği)	22.9	6	59	1	20	76772	1300	216	6	0	0	0
+496	K3	liechtenstein	Lihtenştayn Prensliği	22.8	6	59	1	20	76772	1725	204	6	0	0	0
+497	K3	hive	Hive Hanlığı	22.8	13	44	6	28	331416	1525	408	29	7	0	0
+498	K3	seddadiler-ani	Şeddâdîler (Ani kolu)	22.8	7	59	4	14	84808	1075	111	19	3	0	0
+499	K3	malatya-ermeni-beyligi	Malatya Ermeni Beyliği (Philaretos ve valileri)	22.7	7	64	1	7	88482	1075	28	9	0	0	0
+500	K3	seddadiler-gence	Şeddâdîler (Gence/Arrân kolu)	22.7	7	59	3	15	84808	975	124	26	1	0	2
+501	K3	afgan-durrani	Dürrânî (Afgan) Devleti	22.7	20	45	7	12	741422	1775	72	17	2	0	0
+502	K3	karabag-hanligi	Karabağ Hanlığı	22.7	7	62	2	12	84808	1750	75	14	0	0	3
+503	K3	bretanya	Bretanya Dükalığı	22.7	13	42	5	33	298408	1300	593	24	3	0	0
+504	K3	sind	Sind (Sûmra, Samma, Ergunlu, Kalhora, Talpur)	22.6	10	35	17	33	198679	1725	562	39	24	0	0
+505	K3	lorraine-dukaligi	Lorraine Dükalığı	22.6	6	49	2	38	72432	1300	766	12	0	0	2
+506	K3	bati-xia	Batı Xia (Tangut) Devleti	22.5	12	52	2	19	261772	1050	189	24	0	0	2
+507	K3	umman	Umman (Ya'rubî / Bû Saîd) Sultanlığı	22.5	21	39	4	24	833638	1725	299	36	4	1	4
+508	K3	ladak	Ladakh Krallığı (Namgyal Hânedanı)	22.5	7	44	10	32	91914	1300	553	17	11	0	0
+509	K3	kerma-erken	Erken ve Orta Kerma Krallığı	22.5	7	49	1	36	105132	-2425	700	2	0	0	0
+510	K3	goryeo	Goryeo Hanedanı (Kore)	22.4	17	37	7	30	530408	1375	474	66	10	0	0
+511	K3	usfuri	Usfûrîler (Benî Usfûr)	22.4	7	57	1	19	100665	1300	188	7	0	0	0
+512	K3	paramara	Paramâra Hanedanı (Mâlva)	22.4	7	54	2	24	103040	1000	305	15	0	0	0
+513	K3	adal	Adal Sultanlığı / Harar Emirliği	22.4	23	21	18	30	991830	1425	472	36	30	3	4
+514	K3	helvetik-cumhuriyeti	Helvetik Cumhuriyeti	22.4	9	63	2	3	153543	1800	5	14	0	0	0
+515	K3	macar-prensligi	Macar (Magyar) Prensliği	22.4	6	54	9	14	76772	900	105	17	8	0	0
+516	K3	aksum	Aksum Krallığı	22.4	8	28	11	59	106936	525	1823	15	6	0	0
+517	K3	bicapur	Âdilşâhî Sultanlığı (Bîcâpûr)	22.3	18	40	7	19	642837	1650	197	16	5	0	0
+518	K3	kabartay	Kabartay (Kabardey) Beylikleri	22.3	7	49	5	30	80900	1450	493	5	1	1	17
+519	K3	nebhani	Nebhânîler (Uman)	22.3	21	40	1	25	841421	1300	343	3	0	0	0
+520	K3	lori-kralligi	Taşir-Dzoraget (Lori) Ermeni Krallığı	22.3	7	59	1	15	84808	1000	119	9	0	0	0
+521	K3	ganiyeler	Gâniyeoğulları (Benî Gâniye)	22.2	7	59	1	14	91914	1200	111	7	0	0	0
+522	K3	hokand	Hokand Hanlığı	22.2	17	43	5	18	578025	1825	166	21	4	1	1
+523	K3	kongre-polonyasi	Kongre Polonyası (Kraliyet Polonyası)	22.2	12	46	11	14	280654	1825	100	27	7	1	6
+524	K3	gobero-kultur	Gobero Holosen yerleşimi (Kiffian–Tenerian, Ténéré)	22.2	8	18	1	96	106936	-3000	4865	4	0	0	0
+525	K3	andorra	Andorra Eş-Prensliği	22.2	7	49	2	35	80900	1300	645	14	0	0	0
+526	K3	nagpur-bhonsle	Nagpur Bhonsle Krallığı	22.2	13	53	1	15	311211	1825	123	7	0	0	0
+527	K3	bengal-nevabligi	Bengal Nevablığı	22.2	15	53	2	9	407409	1725	40	8	1	0	4
+528	K3	kars-vanand-kralligi	Kars (Vanand) Ermeni Krallığı	22.1	7	59	1	14	84808	975	102	10	0	0	0
+529	K3	buyuk-moravya	Büyük Moravya	22.1	9	54	6	12	144865	850	74	13	6	0	0
+530	K3	galicya-volhinya	Galiçya-Volhinya Knezliği (Rus Krallığı)	22.0	10	52	4	16	208222	1325	141	38	2	0	2
+531	K3	haydarabad-nizam	Haydarabad Nizamlığı (Âsafcâh Hanedanı)	22.0	17	45	2	19	528981	1725	199	16	1	0	0
+532	K3	sadi	Sâdî Hanedanı (Fas)	22.0	25	30	13	17	1148840	1550	148	30	11	1	2
+533	K3	kaheti-kralligi	Kaheti Krallığı	21.9	7	54	2	23	84808	1500	270	12	0	0	0
+534	K3	silla	Silla Krallığı (Birleşik Silla dahil)	21.9	12	35	6	43	272311	700	992	41	4	0	0
+535	K3	bohemya-dukaligi	Bohemya Dükalığı (Přemyslid)	21.9	9	50	2	25	144865	1050	325	5	1	0	0
+536	K3	gokturk-1	Birinci Göktürk Kağanlığı	21.9	9	47	16	8	161579	575	30	29	7	0	0
+537	K3	yadava	Yadava Hanedanı (Devagiri)	21.9	18	42	5	16	635625	1300	131	16	3	0	0
+538	K3	cebri	Cebrîler (Benî Cebr)	21.9	7	57	2	14	100665	1425	107	7	1	0	0
+539	K3	malva-sultanligi	Mâlvâ Sultanlığı	21.9	7	54	3	18	103040	1400	170	8	1	0	0
+540	K3	sakalar-bati-satraplar	İndo-İskit Batı Kşatrapaları	21.9	7	51	2	26	103040	50	370	14	0	0	0
+541	K3	maine-kontlugu	Maine Kontluğu	21.9	6	44	1	45	72432	1000	1077	2	0	0	0
+542	K3	fergana-dayuan	Fergana (Dayuan) Krallığı	21.8	9	44	1	38	169615	500	752	6	0	0	0
+543	K3	chu-ma	Chu (Ma Chu) Krallığı	21.8	7	59	2	10	98014	900	57	14	0	0	0
+544	K3	tibet	Tibet (Phagmodrupa · Rinpungpa · Tsangpa)	21.7	12	46	3	23	291122	1375	288	8	1	1	3
+545	K3	foix-kontlugu	Foix Kontluğu	21.7	7	49	1	32	80900	1075	543	9	0	0	2
+546	K3	bati-gokturk	Batı Göktürk Kağanlığı	21.7	12	53	2	12	254423	650	77	15	1	0	0
+547	K3	kuba-hanligi	Kuba Hanlığı	21.7	9	55	2	12	165708	1775	78	12	1	0	2
+548	K3	hurmuz-sultanligi	Hürmüz Sultanlığı	21.7	10	49	3	21	201329	1300	233	8	1	0	0
+549	K3	dai-tuoba	Dai Prensliği (Tuoba/Tabgaç)	21.7	7	59	1	11	84808	325	61	11	0	0	2
+550	K3	brabant-dukaligi	Brabant Dükalığı	21.7	11	43	2	34	212760	1300	605	14	0	0	2
+551	K3	brezilya-cumhuriyeti	Brezilya Birleşik Devletleri Cumhuriyeti	21.7	58	3	9	8	6384413	1900	34	31	7	0	1
+552	K3	greko-baktria	Greko-Baktriya Krallığı	21.6	10	54	1	15	173290	-175	125	8	0	0	0
+553	K3	gence-hanligi	Gence Hanlığı	21.6	7	59	2	10	84808	1750	57	12	0	0	3
+554	K3	guney-tang	Güney Tang (Nan Tang) Krallığı	21.6	7	58	3	9	95094	950	39	23	1	0	0
+555	K3	somali	Somali Sultanlıkları	21.6	30	16	15	28	1661078	1600	423	37	23	1	2
+556	K3	indor	İndor Devleti (Holkar Hanedanı)	21.6	7	54	2	19	103040	1750	191	12	0	0	0
+557	K3	nogay	Nogay Ordası	21.6	20	35	4	25	786293	1525	343	19	2	0	1
+558	K3	luksemburg-kontlugu	Lüksemburg Kontluğu	21.6	9	49	1	27	144865	1300	391	8	0	0	0
+559	K3	kush-krallik	Kus (Napata–Meroe) Krallığı	21.6	8	38	4	46	106936	-275	1098	9	1	0	0
+560	K3	cungar	Cungar Hanlığı (Kalmuk)	21.6	29	30	7	15	1545075	1725	124	10	5	0	0
+561	K3	kanva	Kanva Hanedanı	21.6	7	59	1	9	100665	-50	45	7	0	0	0
+562	K3	taberistan-zeydi-ii	Taberistan Zeydîleri (Hüseynî kolu) — II. dönem	21.5	7	59	4	5	88482	925	14	4	2	0	0
+563	K3	buhara-hudat	Buhara Hudâtları (Buhar-hudât)	21.5	7	54	1	20	84808	500	209	10	0	0	0
+564	K3	gucerat-sultanligi	Gucerât Sultanlığı	21.5	15	43	5	18	416343	1425	166	18	2	2	3
+565	K3	joseon	Joseon Hanedanı (Kore)	21.5	18	37	1	31	615215	1450	518	9	0	0	0
+566	K3	besalu	Besalu Kontluğu	21.4	7	54	1	21	80900	900	233	2	0	0	0
+567	K3	megrelya-prensligi	Megrelya (Dadyan / Odişi) Prensliği	21.4	7	49	5	24	80900	1575	302	15	2	1	4
+568	K3	kesmir	Keşmir Sultanlığı (Şah Mîr Hânedanı)	21.4	10	44	1	33	187009	1300	586	11	0	0	0
+569	K3	urgell	Urgell Kontluğu	21.4	7	49	1	31	80900	800	516	2	0	0	0
+570	K3	bahreyn	Bahreyn (Âl Halîfe Şeyhliği)	21.4	7	54	2	16	100665	1800	140	17	1	0	1
+571	K3	nanda	Nanda Hanedanı (Magadha)	21.4	7	59	1	9	100665	-350	40	4	0	0	0
+572	K3	abhazya-krallik	Abhazya Krallığı	21.4	7	54	1	20	80900	1000	222	3	0	0	0
+573	K3	caulukya	Çaulukya (Solanki) Hanedanı — Gucerat	21.4	13	43	3	26	311211	1050	355	25	1	0	2
+574	K3	bavyera-agilolfing	Bavyera Dükalığı (Agilolfinger)	21.3	6	54	1	21	72432	700	233	2	0	0	0
+575	K3	buyuk-bulgaristan	Büyük Bulgaristan (Kubrat)	21.3	6	59	1	9	76772	650	45	8	0	0	0
+576	K3	seki-hanligi	Şeki Hanlığı	21.3	7	57	1	12	84808	1750	76	8	0	0	1
+577	K3	avusturya-marki	Avusturya Markı (Babenberg Doğu Markı, Ostarrichi)	21.3	6	54	2	18	72432	1150	180	6	1	0	0
+578	K3	akitanya-dukaligi	Akitanya (Guyenne) Dükalığı	21.2	6	44	7	29	76772	1000	453	13	2	0	1
+579	K3	sih-imparatorlugu	Sih İmparatorluğu (Pencap)	21.2	14	48	4	10	377197	1825	48	12	2	0	0
+580	K3	kirman-selcuklu	Kirman Selçukluları	21.2	7	54	2	16	95094	1050	139	18	0	0	0
+581	K3	liege-piskoposlugu	Liège Prens-Piskoposluğu	21.1	6	44	2	39	72432	1000	795	13	0	0	0
+582	K3	ahmednagar	Nizamşâhî Sultanlığı (Ahmednagar)	21.1	13	43	7	17	313304	1575	146	8	3	0	0
+583	K3	habsburg-hollandasi	Habsburg Hollandası (On Yedi Eyalet)	21.1	14	42	10	14	353087	1500	99	32	8	1	3
+584	K3	yang-wu	Wu (Yang Wu) Krallığı	21.1	7	58	2	8	95094	925	35	12	0	0	0
+585	K3	farukiler	Fârûkîler (Handeş Sultanlığı)	21.1	7	49	5	21	103040	1375	231	8	2	0	1
+586	K3	golkonda	Kutubşâhî Sultanlığı (Golkonda)	21.1	13	43	7	18	322321	1650	175	12	3	0	0
+587	K3	berar	İmâdşâhî Sultanlığı (Berâr)	21.1	7	54	3	13	103040	1500	84	5	1	0	0
+588	K3	pereyaslavl-knezligi	Pereyaslavl (Güney) Knezliği	21.1	6	54	1	19	72432	1075	185	5	0	0	0
+589	K3	hammadiler	Hammâdîler	21.0	7	54	2	16	88482	1075	137	15	0	0	1
+590	K3	erken-harappa	Erken Harappa Dönemi	21.0	10	42	1	34	198134	-2975	600	3	0	0	0
+591	K3	numidia	Numidya Krallığı (Massyli-Masaesyli birlesik)	21.0	7	54	1	17	88482	-200	155	5	0	0	1
+592	K3	kent-kralligi	Kent Krallığı (Anglosakson)	20.9	6	44	8	26	67895	625	370	22	9	0	0
+593	K3	kutlughanli	Kutluğhanlılar	20.9	7	54	3	13	95094	1225	84	18	2	0	0
+594	K3	tahiri-horasan	Tâhirîler (Horasan)	20.9	7	49	11	10	88482	825	52	25	3	0	0
+595	K3	yarkent-hanligi	Yarkent (Sa'îdiyye) Hanlığı	20.9	20	35	6	19	774059	1525	191	7	3	0	0
+596	K3	manipur	Manipûr Krallığı	20.9	7	33	14	35	100665	1300	642	26	18	0	0
+597	K3	avusturya-hollandasi	Avusturya Hollandası	20.9	14	47	3	12	353087	1725	81	14	2	1	2
+598	K3	goguryeo	Goguryeo Krallığı	20.9	10	38	4	36	173290	500	704	16	3	1	2
+599	K3	hainaut-kontlugu	Hainaut Kontluğu	20.8	6	44	1	37	72432	1075	724	11	0	0	1
+600	K3	murabitlar	Murâbıtlar Devleti	20.8	21	37	7	13	812753	1125	91	55	6	0	0
+601	K3	orta-francia	Orta Francia (Francia Media, I. Lothar)	20.8	12	52	3	5	293871	850	12	4	2	1	2
+602	K3	luksemburg	Lüksemburg Büyük Dükalığı	20.8	9	49	10	8	144865	1900	33	22	3	0	0
+603	K3	don-kazak	Don Kazak Ordası	20.8	13	47	1	17	298408	1575	151	6	0	0	4
+604	K3	sih-konfederasyonu	Sih Konfederasyonu (misl'ler, Dal Khalsa; Pencap 1764-1801)	20.7	12	51	2	8	282103	1775	37	7	1	0	0
+605	K3	tibet-imparatorlugu	Tibet İmparatorluğu (Tubo / Yarlung)	20.7	14	38	8	20	356111	675	213	34	6	0	0
+606	K3	kanal-adalari	Kanal Adaları (Jersey ve Guernsey Bailiwick'leri)	20.7	6	44	1	37	72432	1225	719	4	0	0	0
+607	K3	kert	Kertler (Herat)	20.7	12	43	6	17	278923	1375	145	21	4	0	0
+608	K3	novgorod	Novgorod Cumhuriyeti	20.6	26	27	4	25	1243472	1450	342	14	2	0	0
+609	K3	magdeburg-basepiskoposlugu	Magdeburg Başpiskoposluğu	20.6	6	44	1	37	67895	1300	712	4	0	0	0
+610	K3	baekje	Baekje Krallığı	20.6	10	38	4	36	180396	500	677	16	2	1	3
+611	K3	sikkim-krallik	Sikkim (Namgyal / Çogyal) Krallığı	20.5	7	49	1	23	98014	1650	281	8	0	0	0
+612	K3	yarlung-krallik	Yarlung Krallığı (Tibet, imparatorluk öncesi)	20.5	7	38	5	38	98014	500	755	4	1	0	0
+613	K3	sebinkarahisar-emirligi	Şebinkarahisar Emirliği (Melik Ahmed–Hasan Bey)	20.5	7	59	0	4	84808	1400	10	1	0	0	1
+614	K3	vijayanagara	Vijayanagara İmparatorluğu	20.5	19	31	8	24	648878	1500	310	10	3	0	0
+615	K3	tibet-ganden-phodrang	Tibet (Dalai Lama Hükûmeti, Ganden Phodrang)	20.4	12	40	4	23	291122	1650	281	22	2	0	0
+616	K3	iskocya	İskoçya Krallığı	20.4	15	29	4	40	417551	1475	864	26	4	0	1
+617	K3	brandenburg-prusya	Brandenburg Elektörlüğü (Hohenzollern)	20.4	8	44	5	23	135789	1700	286	17	3	0	1
+618	K3	kakatiya	Kakatiya Hanedanı (Warangal)	20.3	13	42	5	17	320809	1300	160	6	1	0	0
+619	K3	brezilya-imparatorlugu	Brezilya İmparatorluğu	20.3	55	3	5	11	5737134	1875	67	21	6	1	4
+620	K3	baku-hanligi	Bakü Hanlığı	20.3	7	54	2	11	84808	1750	59	9	1	0	1
+621	K3	sena	Sena Hanedanı (Bengal)	20.3	13	44	3	18	306744	1150	165	13	2	0	0
+622	K3	kerma	Kerma Krallığı (Klasik Kerma)	20.3	7	49	1	22	105132	-1725	250	2	0	0	0
+623	K3	sirvan-hanligi	Şirvan (Şamahı) Hanlığı	20.3	7	54	1	12	84808	1750	73	9	0	0	1
+624	K3	dogu-anglia	Doğu Anglia Krallığı (Anglosakson)	20.3	6	44	7	24	67895	675	311	9	7	0	0
+625	K3	isvec-birlik-oncesi	İsveç Krallığı (Kalmar Birliği Öncesi ve Dönemi)	20.2	21	24	8	31	839334	1300	523	34	9	2	6
+626	K3	los-millares-kultur	Los Millares Bakır Çağı topluluğu (Almería)	20.2	7	38	1	43	88482	-3000	973	2	0	0	0
+627	K3	sonraki-shu	Sonraki Shu (Hou Shu) Krallığı	20.2	7	54	3	8	95094	950	31	14	2	0	0
+628	K3	mercia	Mercia Krallığı	20.1	6	38	11	27	67895	775	391	30	14	0	0
+629	K3	sussex-kralligi	Sussex (Güney Sakson) Krallığı	20.1	6	44	5	26	72432	500	348	14	3	0	3
+630	K3	ahom	Ahom Krallığı (Assam)	20.1	13	36	2	34	299343	1525	598	18	0	0	2
+631	K3	norman-ifrikiye	Norman Afrika (İfrîkıye) Krallığı	20.0	7	56	1	5	91914	1150	12	6	0	0	0
+632	K3	usrusana-afsin	Üsrûşana Afşinleri	20.0	7	49	1	20	84808	700	213	10	0	0	0
+633	K3	neustria	Neustria Krallığı (Merovenj)	19.9	6	49	1	21	72432	525	240	4	0	0	1
+634	K3	brandenburg-markgrafligi	Brandenburg Markgraflığı (Askanier, Elektörlük)	19.9	6	44	1	32	67895	1250	544	3	0	0	0
+635	K3	cernigov-knezligi	Çernigov Knezliği	19.9	10	45	1	20	198960	1200	215	6	0	0	0
+636	K3	satavahana	Satavahana Hanedanı (Andhra)	19.8	11	43	1	22	213580	200	254	11	0	0	0
+637	K3	toungoo	Toungoo Hanedanı (Birmanya)	19.8	24	26	6	21	1051397	1575	242	12	2	0	0
+638	K3	cheng-han	Cheng-Han (成漢)	19.8	7	54	1	9	95094	325	43	2	0	0	0
+639	K3	wuyue	Wuyue Krallığı	19.8	10	48	2	12	195759	950	71	13	1	0	0
+640	K3	garamant	Garamantes Krallığı	19.8	7	33	2	47	100665	500	1165	10	1	0	0
+641	K3	sfaks-hammu-emirligi	Sfaks (Sefâkus) Emirliği — Hammû b. Mellîl el-Bargavâtî	19.8	7	54	1	8	91914	1075	37	6	0	0	0
+642	K3	koch-bihar	Koch Krallığı / Koch Bihar (Biswa Singha–Naranarayan hanedanı)	19.8	7	44	1	28	100665	1525	408	9	0	0	0
+643	K3	anjou-kontlugu	Anjou Kontluğu	19.7	11	44	2	20	225976	1125	204	16	0	0	0
+644	K3	le-hanedani	Lê Hanedanı (Đại Việt)	19.7	17	32	5	26	530492	1475	361	8	3	0	0
+645	K3	silezya-piast	Silezya (Piast) Dükalıkları	19.7	11	44	2	19	212760	1300	197	9	1	0	0
+646	K3	teuton-devleti	Töton Şövalyeleri Devleti (Prusya)	19.7	10	36	10	24	194236	1350	295	37	14	1	4
+647	K3	champagne-kontlugu	Champagne Kontluğu	19.6	6	49	1	19	72432	1125	189	7	0	0	1
+648	K3	yeni-ispanya	Yeni İspanya Genel Valiliği	19.6	44	3	8	23	3661446	1800	286	37	6	0	2
+649	K3	braunschweig-luneburg-dukaligi	Braunschweig-Lüneburg Dükalığı (Welf)	19.5	6	43	1	29	67895	1300	457	5	0	0	0
+650	K3	sakya	Sakya Yönetimi (Moğol-Yuan himayesinde Tibet)	19.5	10	47	2	13	196028	1275	90	16	0	0	2
+651	K3	maitraka	Maitraka Hanedanı (Valabhi)	19.4	7	44	2	24	103040	475	301	10	1	0	0
+652	K3	deva-samatata	Deva Hanedanı (Samatata ve Vanga)	19.4	7	38	1	36	103040	1275	689	5	0	0	0
+653	K3	irlanda	İrlanda (Gal Beylikleri ve Krallığı)	19.4	12	31	6	34	262131	1000	603	16	3	0	0
+654	K3	hazar-kaganligi	Hazar Kağanlığı	19.4	6	38	9	25	76772	750	335	35	3	1	4
+655	K3	tohar-yabgu	Toharistan Yabguluğu (Batı Göktürk vasalı)	19.4	7	49	1	16	88482	650	129	10	0	0	0
+656	K3	kumuk-samhalligi	Kumuk Şamhallığı (Tarki)	19.3	7	49	1	17	80900	1725	148	5	0	0	0
+657	K3	tripura-manikya	Tripura (Hill Tippera) Manikya Krallığı	19.3	7	38	1	35	103040	1300	644	10	0	0	0
+658	K3	tamna	Tamna Krallığı (Jeju)	19.3	7	38	2	34	91914	500	629	8	1	0	0
+659	K3	el-argar-kultur	El Argar Kültürü (Güneydoğu İberya)	19.3	7	38	2	35	88482	-2175	650	4	1	0	0
+660	K3	luksemburg-hollanda-birligi	Lüksemburg Büyük Dükalığı (Hollanda ile Şahsî Birlik)	19.3	9	49	1	12	144865	1825	75	8	0	0	4
+661	K3	nitra-prensligi	Nitra Prensliği (bağımsız dönem)	19.3	6	54	1	7	72432	825	28	3	0	0	0
+662	K3	kiev-knezligi-litvanya	Kiev Knezliği (Litvanya vasalı)	19.3	6	49	3	14	72432	1375	109	6	2	0	1
+663	K3	luksemburg-dukaligi	Lüksemburg Dükalığı	19.3	9	48	1	13	144865	1375	89	8	0	0	0
+664	K3	guney-liang-16	Güney Liang (南涼)	19.3	7	54	1	6	88482	400	17	4	0	0	0
+665	K3	hindu-sahiler	Hindu Şâhîler (Udabhandapura / Vahand)	19.3	7	44	4	18	95094	1000	176	21	2	0	0
+666	K3	nayak-devletleri	Nâyak Beylikleri (Madurai, Tancûr, Cinci, Keladi)	19.3	15	31	5	28	435005	1575	427	10	1	0	0
+667	K3	afrigoglu-harezm	Afrigoğulları (Hârizmşahlar, Kât)	19.2	7	38	1	36	80900	925	690	7	0	0	1
+668	K3	mecklenburg	Mecklenburg (Lordluk → Dukalık → Büyük Dukalık)	19.2	6	38	1	38	67895	1175	751	3	0	0	0
+669	K3	dogu-karahanli	Doğu Karahanlılar	19.2	15	38	2	18	419898	1050	169	24	0	0	1
+670	K3	orta-francia-lotharingia	Lotharingia (II. Lothar Krallığı / Lorraine Dukalığı)	19.1	11	46	1	11	212760	875	70	8	0	0	0
+671	K3	zaragoza-hudiler	Hûdîler (Saragosa Taifası)	19.1	9	47	1	12	169615	1050	71	9	0	0	0
+672	K3	bhutan	Bhutan (Drukyul, Şabdrung Devleti → Wangchuck Krallığı)	19.1	7	44	1	24	98014	1625	307	7	0	0	0
+673	K3	chengjia-gongsun-shu	Chengjia (成家, Gongsun Shu)	19.1	7	54	1	5	95094	25	11	2	0	0	0
+674	K3	derbent-hanligi	Derbent Hanlığı	19.1	7	54	1	5	80900	1750	12	6	0	0	0
+675	K3	lubeck-sehri	Lübeck Özgür İmparatorluk Şehri	19.1	6	38	1	36	67895	1250	697	8	0	0	0
+676	K3	kafsa-benirend-emirligi	Kafsa (Gafsa) Emirliği — Benî Rend	19.1	7	49	1	14	91914	1075	106	5	0	0	0
+677	K3	qing-halha-aymaklari	Qing Halha Aymakları (Tüşetü Han, Çeçen Han, Sain Noyan, Zasaktu Han — Dış Moğolistan)	19.1	18	32	4	20	601156	1700	220	5	1	0	0
+678	K3	norvec-kralligi	Norveç Krallığı (Birlik Öncesi ve Kalmar Dönemi)	19.1	18	20	9	35	627828	1300	665	32	14	0	2
+679	K3	tsongkha	Tsongkha (Qingtang, Gusiluo) Krallığı	19.0	7	49	1	13	88482	1050	96	10	0	0	0
+680	K3	livonya-tarikati	Kılıç Kardeşleri / Livonya Tarikatı	19.0	14	31	6	26	364334	1350	359	22	6	0	0
+681	K3	thuringia-landgrafligi	Thüringen Landgraflığı (Ludowinger dönemi)	19.0	6	49	1	15	72432	1150	116	7	0	0	0
+682	K3	leon-kralligi	León Krallığı	19.0	13	33	6	25	331416	1000	320	27	5	0	0
+683	K3	granada	Gırnata (Nasrî) Emirliği	18.9	10	36	8	22	176964	1250	254	46	9	0	0
+684	K3	travankur	Travankur Krallığı (Venâd)	18.9	8	23	18	35	110575	1300	642	26	21	0	0
+685	K3	kabis-emirligi	Kâbis (Gabès) Emirliği	18.9	7	49	1	13	91914	1075	86	5	0	0	0
+686	K3	siyam-chakri	Siyam Krallığı (Rattanakosin / Chakri Hanedanı)	18.9	24	21	12	16	1080292	1800	141	30	10	0	0
+687	K3	cammu-kesmir	Cammû-Keşmir (Dogra Hanedanı)	18.9	12	44	1	12	278923	1850	77	9	0	0	0
+688	K3	hosut	Hoşut (Kokonor) Hanlığı	18.8	7	49	1	13	88482	1650	88	4	0	0	0
+689	K3	khotan	Hotan (Yutian) Krallığı	18.8	7	38	2	31	88482	500	506	14	1	0	0
+690	K3	yakub-beg	Doğu Türkistan (Yâkub Bey Kâşgar Emirliği)	18.8	21	34	6	5	854960	1875	13	19	7	0	0
+691	K3	hessen-landgrafligi	Hessen Landgraflığı	18.8	6	44	1	24	67895	1275	303	7	0	0	0
+692	K3	konbaung	Konbaung Hanedanı (Birmanya)	18.7	23	29	3	16	1040658	1825	134	13	2	0	0
+693	K3	bidar	Barîdşâhî Sultanlığı (Bîdar)	18.6	8	42	6	15	106936	1500	127	6	2	0	0
+694	K3	karkota	Karkota Hanedanı (Keşmir)	18.6	7	44	1	21	91914	650	228	11	0	0	1
+695	K3	bati-calukya	Batı Çalukya (Kalyani Çalukyaları)	18.6	11	38	4	20	215384	1050	214	28	5	0	1
+696	K3	baroda	Baroda Devleti (Gaikvad Hanedanı)	18.6	7	44	2	20	103040	1725	202	13	0	0	0
+697	K3	meksika	Meksika (Bağımsız Dönem)	18.6	44	3	11	14	3594127	1825	102	29	7	1	5
+698	K3	ayutthaya	Ayutthaya Krallığı (Siyam)	18.5	21	19	9	28	870028	1450	416	11	4	0	0
+699	K3	bahavelpur	Bahavelpur Emirliği (Dâvudpotralar)	18.5	7	44	2	18	98014	1750	175	9	1	0	0
+700	K3	endulus-tavaif	Mülûkü't-tavâif (Endülüs tâife emirlikleri)	18.5	10	38	8	14	176964	1050	101	32	5	0	1
+701	K3	dogu-calukya	Doğu Çalukya (Vengi Çalukyaları)	18.5	8	38	1	29	106936	625	446	9	0	0	0
+702	K3	northumbria	Northumbria Krallığı	18.5	6	33	11	26	63171	625	350	29	17	0	0
+703	K3	gelre-dukaligi	Gelre (Guelders) Dükalığı	18.5	8	42	2	20	135789	1525	204	14	0	0	0
+704	K3	filipin-racaliklari	Filipin Racalıkları (Tondo, Maynila, Cebu, Butuan)	18.5	21	20	5	33	873967	1300	570	9	1	0	0
+705	K3	astarhan	Astarhan (Ejderhan) Hanlığı	18.4	14	38	4	13	366303	1525	90	9	3	0	2
+706	K3	uygur-kaganligi	Uygur Kağanlığı (Ötüken)	18.4	7	38	11	13	88482	800	96	21	4	0	0
+707	K3	frizya-ozgurlugu	Frizya (Friesland) Özgürlüğü	18.4	6	38	4	27	67895	1300	397	13	2	0	0
+708	K3	tubu-tibesti	Tibesti Teda (Tubu) Konfederasyonu	18.4	10	32	1	35	208172	1300	633	8	0	0	0
+709	K3	austrasia	Austrasia Krallığı (Merovenj)	18.3	6	44	1	21	72432	525	240	4	0	0	1
+710	K3	utrecht-piskoposlugu	Utrecht Prens-Piskoposluğu (Nedersticht)	18.3	6	38	1	31	67895	1025	504	10	0	0	0
+711	K3	pomeranya-dukaligi	Pomeranya Dükalığı	18.3	6	38	1	31	67895	1300	516	7	0	0	0
+712	K3	turk-sahi	Türk Şahi (Kâbil Şahileri)	18.3	7	44	1	19	91914	675	185	9	0	0	0
+713	K3	chapa-vardhamana	Chapa (Chavotaka) Hanedanı — Vardhamana (Wadhwan)	18.3	7	44	2	16	103040	825	141	8	1	0	0
+714	K3	arakan	Arakan (Mrauk U) Krallığı	18.2	10	34	1	31	208172	1475	504	5	0	0	0
+715	K3	mekke-kureys	Mekke Kureyş Şehir Yönetimi	18.2	7	44	1	18	103040	450	180	2	0	0	0
+716	K3	tortosa-lleida	Turtusa-Larida Taifeleri	18.2	7	49	1	10	84808	1025	48	2	0	0	0
+717	K3	multan-emirligi	Multan Emirliği (Munebbihî / Karmatî)	18.2	7	44	3	14	95094	925	107	12	1	0	0
+718	K3	san-devletleri	Şan Beylikleri (Sawbwa'lıklar)	18.2	13	29	1	35	311211	1300	642	6	0	0	0
+719	K3	mecklenburg-dukaligi	Mecklenburg Dükalığı (1348-1815)	18.2	6	38	1	30	67895	1375	467	11	0	0	0
+720	K3	himyar	Himyar Krallığı	18.1	8	28	9	35	106936	0	639	14	4	0	1
+721	K3	nguyen-hanedani	Nguyễn Hanedanı (Vietnam)	18.1	20	30	4	15	749816	1850	121	9	4	0	0
+722	K3	smolensk-knezligi	Smolensk Knezliği	18.1	8	38	1	26	126342	1300	350	6	0	0	0
+723	K3	utpala-kesmir	Utpala Hanedanı (Keşmir)	18.0	7	44	1	17	95094	900	148	8	0	0	1
+724	K3	multan-langah	Multan Langah Sultanlığı	18.0	7	43	5	12	95094	1475	76	9	2	0	0
+725	K3	rastrakuta	Rastrakuta Hanedanı	18.0	11	34	6	20	213580	925	220	18	4	0	0
+726	K3	pagan	Pagan Krallığı (Burma) — Son Dönem	17.9	13	27	6	29	315108	1100	448	23	2	0	0
+727	K3	ganzhou-uygur	Ganzhou Uygur Krallığı (Hexi)	17.9	7	44	1	16	88482	900	142	8	0	0	0
+728	K3	ebuzabi-seyhligi	Ebûzabî Şeyhliği (Benî Yâs, Âl-i Bû Felâh)	17.9	7	44	1	16	100665	1775	131	6	0	0	0
+729	K3	powys	Powys Krallığı	17.9	6	38	1	29	67895	850	433	6	0	0	0
+730	K3	svahili-sehirleri	Svahili Şehir Devletleri (Kıyı)	17.9	22	7	15	36	876743	1300	698	35	18	0	0
+731	K3	mazovya-dukaligi	Mazovya Dükalığı	17.9	6	38	2	27	67895	1300	388	5	1	0	0
+732	K3	darfur	Dârfûr Sultanlığı (Keira Hanedanı)	17.9	17	28	6	20	541941	1800	221	14	4	0	1
+733	K3	buyuk-polonya-dukaligi	Büyük Polonya Dükalığı (Poznań–Gniezno)	17.8	6	44	1	18	67895	1150	176	4	0	0	0
+734	K3	gansu-uygur	Gansu (Kançou / Sarı) Uygur Krallığı	17.8	7	44	1	16	88482	1000	142	4	0	0	0
+735	K3	ava	Yukarı Birmanya (Pinya, Sagaing, Ava Krallığı)	17.8	17	28	5	22	517008	1300	258	7	1	0	0
+736	K3	vaday	Vaday Sultanlığı	17.8	15	31	2	23	428964	1650	274	20	0	0	1
+737	K3	mac-hanedani	Mạc Hanedanı (Đại Việt)	17.8	10	38	3	17	208172	1550	150	5	1	0	0
+738	K3	schleswig-holstein	Schleswig-Holstein (Danimarka kralına bağlı dukalıklar)	17.7	8	36	1	28	126342	1475	404	5	0	0	1
+739	K3	soissons-devleti	Soissons Devleti (Aegidius-Syagrius)	17.7	6	49	1	7	72432	475	25	4	0	0	2
+740	K3	cunagadh	Cunagadh (Junagadh) Nevablığı	17.7	10	38	1	18	208172	1750	175	7	0	0	0
+741	K3	anuradhapura	Anuradhapura Krallığı (Sri Lanka)	17.7	8	23	5	49	110575	-250	1267	9	4	0	0
+742	K3	gaya-konfederasyonu	Gaya Konfederasyonu	17.7	7	33	3	31	91914	500	520	12	1	0	0
+743	K3	linyi-champa	Linyi (Champa'nın İlk Dönemi)	17.6	15	22	2	39	431982	500	807	29	0	0	0
+744	K3	trucial-states	Muahede (Trucial) Sahili Şeyhlikleri	17.6	7	44	1	14	100665	1825	103	4	0	0	0
+745	K3	obotrit-prensligi	Obotritler (Abodrit) Prensliği	17.5	6	38	1	26	67895	1000	371	4	0	0	0
+746	K3	dogu-gokturk-2	Doğu Göktürk Kağanlığı (II, İkinci Göktürk)	17.5	6	33	16	11	76772	700	63	29	13	1	1
+747	K3	cola	Çola (Chola) İmparatorluğu	17.5	11	28	6	28	219023	1025	429	39	5	0	0
+748	K3	tran-hanedani	Trần Hanedanı (Vietnam)	17.5	13	33	3	18	315108	1325	175	11	1	0	0
+749	K3	asturias	Asturias Krallığı	17.5	11	33	6	19	246608	875	192	21	4	0	0
+750	K3	campa	Champa Krallığı	17.5	15	20	4	40	431982	1000	832	39	2	0	0
+751	K3	meysur	Meysûr Krallığı/Sultanlığı (Vodeyar 1610-1761; Haydar Ali / Tipu Sultan 1761-1799)	17.4	13	29	8	19	326557	1775	189	16	5	2	9
+752	K3	dali-kralligi	Dali Krallığı (Yunnan)	17.4	10	33	3	24	203704	1000	317	19	1	0	0
+753	K3	vaghela	Vaghela Hanedanı (Gucerat)	17.4	7	44	2	10	103040	1250	56	11	1	0	0
+754	K3	ban-chiang-kultur	Ban Chiang Kültürü (Kuzeydoğu Tayland)	17.4	8	23	1	53	106936	-1500	1510	3	0	0	0
+755	K3	hoysala	Hoysala Hanedanı	17.4	11	31	5	24	216895	1300	317	12	1	0	0
+756	K3	arjantin-cumhuriyeti	Arjantin Cumhuriyeti	17.3	41	3	9	15	3112401	1900	113	35	13	1	3
+757	K3	pandya-1	Birinci Pandya İmparatorluğu	17.3	8	23	2	50	109662	600	1322	13	1	0	0
+758	K3	albarracin	Beni Razin (Albarrasin)	17.3	7	44	1	13	84808	1025	91	4	0	0	0
+759	K3	karluk	Karluk Devleti (Yabgu -> Kara-ordu)	17.2	7	33	14	12	84808	775	74	17	7	0	0
+760	K3	min-krallik	Min Krallığı	17.2	7	44	2	10	100665	900	54	16	0	0	0
+761	K3	saksonya-dukaligi	Saksonya Dükalığı (Liudolfinger–Billung–Welf, Kabile Dükalığı)	17.2	6	38	1	24	67895	975	300	6	0	0	0
+762	K3	kalyani-kalacuri	Kalyani Kalacurileri	17.2	8	44	3	7	106936	1175	25	9	3	0	0
+763	K3	tungning	Tungning Krallığı (Zheng / Koxinga)	17.1	15	38	1	8	407409	1675	33	7	0	0	0
+764	K3	angkor-kmer	Kmer (Angkor) İmparatorluğu	17.1	15	17	9	34	436219	1300	629	53	3	0	0
+765	K3	krakow-serbest-sehri	Krakov Serbest Şehri	17.1	6	44	4	8	72432	1825	31	7	2	0	0
+766	K3	kanem-tubu	Kanem Tubu Sahası (Teda-Daza)	17.1	13	26	1	35	323832	1300	632	8	0	0	1
+767	K3	bremen-sehri	Bremen Özgür Hanse Şehri	17.1	6	38	1	23	67895	1650	277	8	0	0	0
+768	K3	danimarka-hindistani	Danimarka Hindistanı (Tranquebar-Serampore)	17.1	11	34	2	22	213615	1775	248	15	0	0	0
+769	K3	yenisey-kirgiz	Yenisey Kırgızları (Kırgız Kağanlığı)	17.0	6	33	5	26	76772	850	367	11	1	0	0
+770	K3	dongou	Dongou Krallığı (東甌)	17.0	7	44	1	10	98014	-175	54	4	0	0	0
+771	K3	saindhava	Saindhava (Jayadratha) Hanedanı — Batı Saurashtra	17.0	7	38	1	19	103040	750	189	11	0	0	2
+772	K3	ryazan	Ryazan Knezliği	16.9	8	33	2	27	126342	1300	394	13	0	0	1
+773	K3	danelaw	Danelaw (Guthrum'un Doğu Anglia'sı ve Danimarkalı Bölge)	16.9	8	43	1	9	135789	900	40	5	0	0	1
+774	K3	murcia-ibn-merdenis	Murcia/Valensiya Emirliği (İbn Merdenîş)	16.9	10	42	1	7	173290	1150	25	8	0	0	0
+775	K3	batav-cumhuriyeti	Batav Cumhuriyeti / Holland Krallığı	16.9	8	41	4	5	135789	1800	15	23	3	0	1
+776	K3	kuzey-liang	Kuzey Liang (北涼)	16.6	7	44	1	9	88482	400	42	2	0	0	0
+777	K3	valensiya-amiriler	Amiriler (Belensiye Taifesi)	16.6	7	44	1	9	84808	1025	44	2	0	0	0
+778	K3	toledo-zunnunler	Zünnûnîler (Toledo Taifası)	16.6	9	40	1	10	169615	1075	49	6	0	0	1
+779	K3	tunciler	Tunciler (Tunjur) Hanedanlığı	16.6	15	27	1	24	433494	1400	295	5	0	0	0
+780	K3	varman-vanga	Varman Hanedanı (Vikramapura, Doğu Bengal)	16.6	7	38	2	15	103040	1050	124	7	1	0	0
+781	K3	onceki-yan	Önceki Yan (前燕)	16.5	7	44	1	8	84808	350	33	6	0	0	0
+782	K3	sipsong-panna	Sipsong Panna (Çiang Rung, Tai Lü) Krallığı	16.5	7	28	1	37	103040	1300	743	5	0	0	0
+783	K3	polotsk-knezligi	Polotsk Knezliği	16.5	8	33	1	25	126342	1025	329	10	0	0	1
+784	K3	kuca	Kuça (Qiuci) Krallığı	16.5	7	28	2	37	84808	500	713	10	1	0	0
+785	K3	tuareg-accer	Kel Accer Tuareg Konfederasyonu	16.5	10	27	1	34	201329	1300	630	2	0	0	0
+786	K3	kabace	Nâsırüddin Kabâce Devleti (Mültan-Uç-Sind)	16.5	7	44	1	6	95094	1225	22	8	0	0	1
+787	K3	hubaekje	Sonraki Baekje (Hubaekje)	16.4	10	38	3	9	180396	900	44	11	1	0	0
+788	K3	lan-xang	Lan Xang Krallığı (Laos)	16.4	13	27	2	26	315108	1375	354	6	1	0	0
+789	K3	bati-ganga	Batı Ganga (Talakad Gangaları) Hanedanı	16.4	8	28	1	35	108448	450	654	11	0	0	0
+790	K3	catuvellauni-krallik	Catuvellauni-Trinovantes Krallığı (Cunobelinus)	16.4	6	44	1	8	67895	25	38	4	0	0	0
+791	K3	rai-sind	Rai Hanedanı (Sind)	16.4	7	38	1	16	98014	500	140	4	0	0	0
+792	K3	resuli	Resûlîler	16.3	15	28	2	21	425067	1250	225	17	0	0	0
+793	K3	hanthawaddy	Hanthawaddy Krallığı (Mon, Peygu)	16.3	13	23	5	30	322321	1300	470	7	1	0	0
+794	K3	inuit	İnuit	16.3	29	3	3	41	1555310	1600	880	8	0	0	0
+795	K3	badami-calukya	Badami (Erken) Calukya	16.3	8	33	4	20	108448	625	214	20	1	0	0
+796	K3	pallava	Pallava Hanedanı (Kançipuram)	16.3	8	28	3	32	108448	450	547	15	2	0	0
+797	K3	kadamba-banavasi	Kadamba (Banavasi) Hanedanı	16.2	8	33	2	23	108448	350	270	8	1	0	0
+798	K3	sukhothai	Sukhothai Krallığı (Siyam)	16.2	20	19	6	19	761580	1300	200	14	2	0	0
+799	K3	strathclyde	Strathclyde (Alt Clut) Krallığı	16.2	6	28	4	33	63171	750	568	11	2	0	0
+800	K3	man-ve-adalar-krallik	Man ve Adalar Krallığı	16.1	8	33	2	22	126342	1000	266	13	0	0	0
+801	K3	malay-sultanliklari	Malay Sultanlıkları (Kedah, Patani, Perak, Selangor, Trengganu, Pahang)	16.0	22	11	4	34	889180	1300	628	7	2	0	2
+802	K3	nanyue	Nanyue (Nam Viet) Krallığı (Zhao hanedani)	16.0	7	38	1	13	103040	-175	93	7	0	0	0
+803	K3	ifraniler-tilimsan	Yıfrenîler (Benî Yıfren - Tilimsan/Sala)	16.0	7	33	1	24	91914	775	301	10	0	0	0
+804	K3	idrisi	İdrîsîler	16.0	10	32	2	19	183828	800	196	19	0	0	0
+805	K3	cac-sind	Brahman (Çaç) Hanedanı — Sind	16.0	7	38	2	12	98014	650	72	10	1	0	1
+806	K3	dogu-gokturk	Doğu Göktürk Kağanlığı (I)	16.0	6	33	11	10	76772	600	48	13	3	0	0
+807	K3	kongo-serbest-devleti	Kongo Serbest Devleti	16.0	36	11	4	7	2443952	1900	23	11	1	0	0
+808	K3	ly-hanedani	Lý Hanedanı (Đại Việt)	16.0	7	33	3	20	103040	1025	216	30	1	0	1
+809	K3	kesiri-sultanligi	Kesîrî Sultanlığı (Hadramut iç kesimi)	15.9	8	28	3	30	106936	1475	473	12	2	0	0
+810	K3	gwynedd	Gwynedd Krallığı / Galler Prensliği	15.9	6	33	3	23	67895	1000	283	18	1	0	0
+811	K3	cid-valensiya	Valensiya (El Cid) Prensliği	15.9	7	44	1	4	84808	1100	8	4	0	0	0
+812	K3	dacu	Dâcû (Daju) Hanedanlığı	15.9	15	27	1	19	433494	1300	200	3	0	0	0
+813	K3	nekor-emirligi	Nekor (Nekkûr) Emirliği	15.9	7	33	1	24	91914	725	305	3	0	0	0
+814	K3	kolhapur	Kolhapur Devleti (Şivâcî'nin İkinci Kolu)	15.8	8	33	2	20	106936	1725	213	13	1	0	0
+815	K3	zawila-hattabiler	Zavîle (Fizan) Hattâbî Emirliği	15.8	7	33	1	23	100665	925	272	4	0	0	0
+816	K3	dublin-krallik	Dublin (Norse) Krallığı	15.8	6	33	1	25	67895	850	330	5	0	0	0
+817	K3	khadga	Khadga Hanedanı (Samatata)	15.8	7	38	1	12	103040	625	80	3	0	0	0
+818	K3	fezzan	Fezzan Sultanlığı (Evlâd Muhammed)	15.8	7	33	1	22	100665	1550	262	5	0	0	0
+819	K3	kataban	Kataban Krallığı	15.8	8	28	0	34	106936	-375	598	0	0	0	0
+820	K3	uygur	Uygur Kağanlığı (Ötüken)	15.7	6	33	7	13	76772	750	95	9	4	0	0
+821	K3	gandhara-mahajanapada	Gandhara Mahajanapadası (Taksila/Pushkalavati)	15.7	7	38	1	13	91914	-525	84	4	0	0	0
+822	K3	kalat-hanligi	Kalat Hanlığı (Brahui / Ahmedzay)	15.7	7	33	1	22	98014	1675	257	5	0	0	0
+823	K3	guney-han-10krallik	Güney Han (Nan Han) Krallığı	15.7	7	38	2	10	103040	925	54	14	0	0	0
+824	K3	almeria-tavaif	Elmeriyye Taifesi	15.6	7	38	1	12	88482	1025	82	2	0	0	0
+825	K3	ryukyu	Ryukyu Krallığı	15.6	7	28	2	29	100665	1450	450	13	1	0	0
+826	K3	nanzhao	Nanzhao Krallığı	15.6	7	33	3	18	100665	750	173	24	1	0	0
+827	K3	kamboc-kralligi	Kamboçya Krallığı (Post-Angkor)	15.6	15	17	5	30	436219	1450	492	20	7	0	0
+828	K3	midrari	Midrârîler (Sicilmâse)	15.6	7	28	8	20	95094	775	204	33	9	0	0
+829	K3	laos-kralliklari	Laos Krallıkları (Luang Prabang, Vientiane, Champasak)	15.6	13	27	3	19	315108	1725	186	6	2	0	0
+830	K3	koco-uygur	Koço (Turfan) Uygur Devleti — İdikutlar	15.5	11	26	3	24	246608	1000	298	8	0	0	0
+831	K3	kinde	Kinde Krallığı	15.5	7	38	1	10	105132	500	48	9	0	0	2
+832	K3	prusya-dukaligi	Prusya Dükalığı	15.5	8	33	1	18	126342	1525	176	9	0	0	0
+833	K3	galzay	Galzaylar (Hotakî Afgan Devleti)	15.5	7	38	3	7	95094	1725	29	12	2	0	0
+834	K3	dahlak-sultanligi	Dahlak Sultanlığı (Dehlek)	15.5	8	28	1	30	106936	1300	464	8	0	0	2
+835	K3	kurland-dukaligi	Kurland ve Semigallia Dükalığı	15.4	8	32	1	21	121445	1575	234	11	0	0	1
+836	K3	eyyubi-yemen	Yemen Eyyûbîleri	15.4	15	30	2	10	428964	1175	55	18	0	0	0
+837	K3	banda-gbaya	Banda ve Gbaya Halkları	15.3	17	16	1	34	554096	1300	622	8	0	0	1
+838	K3	guney-hint-neolitik-megalitik	Güney Hint Neolitiği → Megalitik geçiş (Sanganakallu-Kupgal)	15.3	8	33	1	19	106936	-1375	200	2	0	0	0
+839	K3	makao-portekiz	Makao (Portekiz İdaresi)	15.3	7	38	1	8	103040	1900	36	9	0	0	0
+840	K3	oguz-yabgu	Oğuz Yabgu Devleti	15.3	6	33	1	21	76772	775	228	7	0	0	0
+841	K3	kasim	Kasım Hanlığı (Kasimov)	15.3	6	33	2	21	63171	1475	229	17	0	0	0
+842	K3	kalikut	Kalikut Zamorinliği	15.3	8	25	1	35	109662	1300	666	6	0	0	2
+843	K3	waterford-norse	Waterford (Norse) Krallığı	15.3	6	33	1	22	67895	925	257	2	0	0	0
+844	K3	gongsun-liaodong	Gongsun Liaodong Yönetimi (Yan)	15.2	7	38	1	10	84808	200	49	4	0	0	0
+845	K3	japon-tayvani	Japon Tayvanı	15.2	13	33	1	7	306744	1900	28	7	0	0	2
+846	K3	tuareg-air	Aïr Tuareg Sultanlığı (Kel Ayr)	15.2	13	21	2	31	317201	1425	501	8	1	0	0
+847	K3	ho-hanedani	Hồ Hanedanı (Vietnam)	15.2	13	33	3	4	315108	1400	7	7	1	0	0
+848	K3	guiyi-jun-dunhuang	Guiyi Jun (Dunhuang/Shazhou Askerî Valiliği)	15.1	7	33	1	19	84808	875	188	7	0	0	0
+849	K3	ebulhayr-ozbek-ulusu	Ebü'l-Hayr Hanlığı (Özbek Ulusu, Ebü'l-Hayrîler)	15.1	7	38	1	9	80900	1450	39	8	0	0	0
+850	K3	turges	Türgiş Kağanlığı	15.0	7	33	6	10	80900	725	49	14	3	0	0
+851	K3	dal-riata	Dál Riata Krallığı	15.0	6	28	4	25	63171	700	343	15	2	0	0
+852	K3	kazan	Kazan Hanlığı	15.0	10	25	9	15	189513	1450	115	48	12	0	3
+853	K3	nguyen-beyligi	Nguyễn Beyleri (Đàng Trong)	15.0	15	21	4	21	431982	1700	244	8	2	0	0
+854	K3	berqavata	Bergavata Devleti	14.9	7	28	1	28	91914	750	405	4	0	0	0
+855	K3	bagirmi	Bagirmi Sultanlığı	14.9	13	22	1	27	327771	1525	375	7	0	0	2
+856	K3	vladimir-suzdal	Vladimir-Suzdal Büyük Knezliği	14.9	8	32	2	15	126342	1175	124	13	1	1	3
+857	K3	kasgar-shule	Kâşgar (Shule) Krallığı	14.9	7	33	1	17	84808	500	149	10	0	0	0
+858	K3	suev	Suev Krallığı (Galicia)	14.8	9	28	3	18	165708	425	176	12	3	0	0
+859	K3	lan-na	Lan Na Krallığı	14.8	11	23	5	24	210264	1300	296	12	1	0	0
+860	K3	sri-ksetra	Sri Ksetra (Thayekhittaya)	14.7	7	28	1	25	105132	500	332	6	0	0	0
+861	K3	man-adasi	Man Adası (Taç Bağımlılığı)	14.7	6	33	1	17	63171	1775	158	9	0	0	0
+862	K3	bodeok-goguryeo	Bodeok (Geç Goguryeo — Ansŭng Krallığı)	14.6	7	38	1	5	91914	675	13	6	0	0	0
+863	K3	tver	Tver Büyük Knezliği	14.6	8	28	2	21	121445	1300	239	11	1	0	0
+864	K3	norvec-isvec-birligi	Norveç Krallığı (İsveç ile Birlik)	14.6	18	23	1	13	632885	1825	91	9	0	0	0
+865	K3	bati-col-aborijin	Batı Çölü Aborijin Toplulukları (Martu · Walmajarri · Pintupi · Ngaanyatjarra · Pitjantjatjara · Pila Nguru)	14.6	28	3	0	35	1507495	1300	642	1	0	0	0
+866	K3	kocin	Kochi (Cochin) Krallığı — Portekiz Öncesi	14.5	8	23	5	28	109662	1300	401	7	1	1	1
+867	K3	tuareg-ahaggar	Kel Ahaggar Tuareg Konfederasyonu	14.5	7	23	1	34	103040	1300	621	3	0	0	0
+868	K3	van-xuan	Van Xuan (Erken Ly)	14.4	7	33	2	11	103040	575	59	17	1	0	0
+869	K3	tonburi	Thonburi Krallığı (Siyam)	14.4	23	21	2	5	971845	1775	15	11	1	0	0
+870	K3	brunei-sultanligi	Brunei Sultanlığı	14.4	19	10	4	31	668030	1650	518	16	3	0	0
+871	K3	pskov	Pskov Cumhuriyeti	14.4	6	32	2	17	58274	1350	162	11	1	0	1
+872	K3	riga-baspiskoposlugu	Riga Başpiskoposluğu	14.4	6	28	1	26	63171	1275	361	6	0	0	0
+873	K3	balhae	Balhae (Bohai/Parhae) Krallığı	14.3	7	28	3	21	80900	775	228	18	2	0	2
+874	K3	ma-in	Ma'in Krallığı (Minai)	14.3	8	28	0	24	106936	-375	300	0	0	0	0
+875	K3	buganda	Buganda Krallığı	14.3	8	13	12	34	111491	1300	623	33	15	1	2
+876	K3	granada-ziriler	Zîrîler (Gırnata Taifası)	14.2	7	33	1	12	88482	1025	77	10	0	0	0
+877	K3	aseramik-kuzey-levant-anadolu	Epipaleolitik–Çanak Öncesi Neolitik toplulukları (Kuzey Levant, Fırat, Güneydoğu Anadolu)	14.2	0	0	4	88	0	None	4120	11	1	0	0
+878	K3	idil-bulgar	İdil (Volga) Bulgar Hanlığı	14.2	6	23	7	24	63171	925	316	16	1	0	1
+879	K3	yufiri	Yu'firiler (Yemen)	14.1	8	28	3	17	106936	850	154	12	0	0	0
+880	K3	pandya	Pandya Hanedanı (İkinci İmparatorluk)	14.1	11	27	2	16	218109	1300	133	8	1	0	0
+881	K3	dinh	Dinh Hanedanı (Dai Co Viet)	14.1	7	33	5	5	103040	975	11	8	2	0	0
+882	K3	tay-son	Tay Sơn Hanedanı	14.0	17	25	2	7	530492	1800	29	7	1	0	0
+883	K3	seylan-sinhala	Seylan Sinhala Krallıkları (Portekiz Öncesi)	14.0	11	19	3	29	221150	1250	448	28	2	0	0
+884	K3	funan	Funan Krallığı	14.0	11	18	2	32	216895	500	549	12	1	0	0
+885	K3	yeni-granada-valiligi	Yeni Granada Genel Valiliği	14.0	35	3	3	13	2324229	1775	93	11	2	0	0
+886	K3	orkney-kontlugu	Orkney Kontluğu	14.0	8	23	1	30	116548	1150	472	4	0	0	0
+887	K3	agadez-sultanligi	Agadez (Aïr) Sultanlığı — Tuareg	13.9	11	19	2	31	212069	1775	501	15	0	0	1
+888	K3	thaton-mon	Thaton (Ramannadesa / Mon)	13.9	8	22	1	32	106936	500	557	6	0	0	0
+889	K3	songhay-imparatorlugu	Songhay İmparatorluğu	13.8	15	12	14	15	429257	1500	127	12	5	0	0
+890	K3	launggyet	Arakan - Launggyet Hanedanı	13.8	7	28	1	19	105132	1250	196	5	0	0	0
+891	K3	karnatik	Karnatik Nevablığı (Arcot)	13.8	11	27	1	14	218109	1750	111	6	0	0	0
+892	K3	langkasuka	Langkasuka	13.8	8	13	1	50	110575	500	1300	5	0	0	0
+893	K3	ngo-hanedani	Ngo Hanedanı (Ngo Quyen)	13.8	7	33	2	7	103040	950	26	7	1	0	0
+894	K3	khuc-tu-tri	Khúc Özerk Valiliği (An Nam)	13.8	7	33	2	7	103040	925	25	7	1	0	0
+895	K3	da-changhe	Da Changhe (大長和) Krallığı	13.8	7	33	2	7	100665	925	26	7	1	0	0
+896	K3	rostov-knezligi	Rostov Knezliği (Vladimir bağlısı)	13.7	6	28	1	22	58274	1300	267	5	0	0	0
+897	K3	magrave-fas	Mağrâve Emirliği (Fes)	13.7	7	28	4	15	91914	1000	115	18	4	0	0
+898	K3	peru-cumhuriyeti	Peru Cumhuriyeti	13.7	29	3	8	14	1641968	1875	99	45	11	0	1
+899	K3	bobastro	Bobastro (İbn Hafsun Emirliği)	13.7	7	33	1	10	88482	900	48	4	0	0	0
+900	K3	lavo	Lavo (Lopburi)	13.7	8	18	1	39	108448	700	788	5	0	0	0
+901	K3	tien-le-hanedani	Erken Lê Hanedanı (Đại Cồ Việt)	13.7	7	33	1	7	103040	1000	29	10	0	0	0
+902	K3	magrave-sicilmase	Mağrâve Emirliği (Sicilmâse)	13.6	7	28	5	12	95094	1000	77	11	2	0	0
+903	K3	queensland	Queensland Kolonisi	13.6	35	3	4	9	2272010	1900	42	3	1	0	0
+904	K3	luang-prabang-krallik	Luang Prabang Krallığı (Lan Xang ardılı)	13.6	7	28	0	19	105132	1725	186	1	0	0	0
+905	K3	umman-zengibar	Umman-Zengibar Sultanlığı	13.6	24	7	4	21	1106678	1875	225	15	1	0	0
+906	K3	sibir-hanligi	Sibir Hanlığı	13.6	13	17	8	18	301163	1450	168	25	11	0	0
+907	K3	ming-annam-idaresi	Ming Çin'i Đại Việt İdaresi (Giao Chỉ)	13.5	7	33	2	6	103040	1425	20	12	0	0	0
+908	K3	finlandiya-buyuk-dukaligi	Finlandiya Büyük Dükalığı	13.5	14	22	2	14	389056	1825	108	10	1	0	2
+909	K3	hausa-sehir-devletleri	Hausa Şehir Devletleri	13.4	11	13	2	39	218109	1550	808	7	1	0	0
+910	K3	casma-sechin	Casma Vadisi Geç Arkaik–Formatif toplulukları (Sechín Bajo, Cerro Sechín, Sechín Alto)	13.4	8	3	1	67	109662	-3000	2390	8	0	0	0
+911	K3	triyu-viet-vuong	Triệu Việt Vương (Triệu Quang Phục)	13.4	7	33	1	6	103040	550	22	5	0	0	0
+912	K3	sili-cumhuriyeti	Şili Cumhuriyeti	13.4	28	3	8	14	1514492	1900	105	46	12	0	0
+913	K3	meysur-racaligi	Meysûr Racalığı (Wodeyar Hanedanı, İngiliz himayesinde)	13.4	8	28	2	15	108448	1800	124	12	0	0	2
+914	K3	ryukyu-shunten-eiso	Ryukyu Shunten ve Eiso (Urasoe)	13.4	7	28	1	16	100665	1300	135	9	0	0	0
+915	K3	kulasekhara-cera	Kulasekhara (İkinci Çera / Çera Perumallar) Krallığı	13.3	8	23	2	24	109662	800	302	9	1	0	0
+916	K3	mali-imparatorlugu	Mali İmparatorluğu	13.3	15	9	7	29	430471	1325	435	21	2	0	0
+917	K3	chenla	Chenla (Zhenla) Krallığı	13.3	13	18	3	22	326557	650	252	28	1	0	1
+918	K3	yafna	Yafna (Jaffna) Krallığı	13.2	8	23	1	25	109662	1300	339	5	0	0	0
+919	K3	tondo	Tondo	13.2	8	18	1	36	108448	900	671	3	0	0	0
+920	K3	malaga-hammudiler	Hammudiler (Malaga Taifesi)	13.2	7	32	1	8	88482	1025	34	7	0	0	0
+921	K3	sanzan	Sanzan Dönemi (Üç Krallık, Okinawa)	13.1	7	28	1	14	100665	1325	107	10	0	0	0
+922	K3	kenya-kuzey-halklari	Kuzey Kenya Halkları (Borana · Rendille · Turkana · Somali klanları)	13.1	13	12	1	34	334473	1300	614	9	0	0	0
+923	K3	ziyadi	Ziyâdîler (Yemen Tihâmesi)	13.1	8	23	4	19	108448	825	199	13	1	0	0
+924	K3	dilmun	Dilmun	13.0	0	0	0	86	0	None	3922	1	0	0	0
+925	K3	kotosh-dini-gelenek	Kotosh Dini Geleneği (Orta And)	13.0	8	3	1	65	109662	-2775	2250	2	0	0	0
+926	K3	orkney-gec-neolitik	Orkney Geç Neolitik / Grooved Ware (Skara Brae)	13.0	6	23	1	28	58274	-2900	410	4	0	0	0
+927	K3	hamdani-yemen	Yemen Hemdânîleri (San‘a)	12.9	8	28	2	12	106936	1100	76	15	0	0	0
+928	K3	sevilla-abbadiler	Abbâdîler (Sevilla Taifası)	12.9	7	29	1	11	88482	1025	68	11	0	0	1
+929	K3	gran-kolombiya	Büyük Kolombiya (Gran Colombia)	12.9	33	3	6	5	2102771	1825	12	18	6	1	1
+930	K3	lepenski-vir-kultur	Lepenski Vir (Proto-LV → Mezolitik-Neolitik geçiş → Erken Neolitik, Demir Kapılar)	12.9	0	0	1	85	0	None	3810	2	0	0	0
+931	K3	hariphunchai	Hariphunchai (Haripuñjaya) Krallığı	12.8	7	23	1	23	105132	1000	292	2	0	0	0
+932	K3	dvaravati	Dvaravati Mon Krallıkları	12.8	8	18	1	32	108448	600	549	9	0	0	0
+933	K3	polonnaruwa	Polonnaruwa Krallığı	12.8	8	23	4	18	110575	1075	165	13	4	0	0
+934	K3	suleyhi	Suleyhîler	12.8	8	26	2	13	108448	1125	91	27	0	0	2
+935	K3	srivijaya	Srivicaya (Śrīvijaya) Krallığı	12.7	11	11	5	33	222066	775	592	23	1	0	0
+936	K3	inka-imparatorlugu	İnka İmparatorluğu (Tahuantinsuyu)	12.7	20	3	14	16	766745	1500	134	10	5	3	6
+937	K3	nijni-novgorod-suzdal	Suzdal-Nijni Novgorod Büyük Knezliği	12.7	8	28	1	10	126342	1350	50	9	0	0	2
+938	K3	sokoto	Sokoto Halifeliği	12.6	19	13	5	14	656456	1850	99	17	4	0	1
+939	K3	pampa-patagonya-halklari	Pampa ve Patagonya Halkları (Tehuelche · Puelche · Pampa; Arjantin Tarafı)	12.6	22	3	0	34	942270	1300	604	1	0	0	0
+940	K3	bati-avustralya	Batı Avustralya (Swan River) Kolonisi	12.6	30	3	5	12	1692885	1900	72	6	1	0	0
+941	K3	hamsavati-pegu	Hamsavati (Pegu) Mon Krallığı	12.6	8	23	1	21	106936	825	232	6	0	0	0
+942	K3	badajoz-aftasiler	Aftasiler (Badajoz Taifesi)	12.6	7	28	1	12	88482	1025	73	8	0	0	1
+943	K3	madurai-sultanligi	Madurai Sultanlığı (Ma'bar)	12.6	8	26	5	9	109662	1350	43	6	1	0	0
+944	K3	kedah-kadaram	Kedah (Kataha / Kadaram)	12.6	8	13	1	41	110575	500	881	8	0	0	1
+945	K3	ace-sultanligi	Açe Sultanlığı (Sumatra)	12.5	13	12	3	27	333862	1525	382	7	1	0	0
+946	K3	dene	Dene (Atabask Halkları)	12.5	20	3	2	34	770205	1300	618	10	1	0	0
+947	K3	maldivler-sultanligi	Maldiv Sultanlığı (İngiliz himayesi 1887-1965)	12.5	8	13	2	38	111185	1175	770	16	1	0	0
+948	K3	tuareg-ivellemmedan	İvellemmedan Tuareg Konfederasyonu	12.4	11	13	1	34	213873	1800	618	6	0	0	0
+949	K3	khok-phanom-di-neolitik	Khok Phanom Di Neolitiği (Orta Tayland kıyısı)	12.4	8	18	1	31	108448	-1975	500	2	0	0	0
+950	K3	mapuche-araukanya	Mapuche (Araukanya)	12.4	20	3	2	34	792180	1725	602	15	0	0	0
+951	K3	limerick-norse	Limerick (Norse) Krallığı	12.4	6	28	1	13	67895	925	92	2	0	0	0
+952	K3	kuayti-sultanligi	Kuaytî Sultanlığı (Şihr-Mükellâ, Hadramut kıyısı)	12.4	8	28	1	9	106936	1900	42	9	0	0	0
+953	K3	abna-yemen	Ebnâ (Sasani Yemen Valiliği)	12.4	8	28	1	10	106936	575	53	2	0	0	0
+954	K3	gaochang	Gaochang (Turfan) Krallığı - Qu hanedanı	12.3	7	23	4	16	80900	525	139	18	1	0	0
+955	K3	tahiri	Tâhirîler (Yemen)	12.3	11	23	1	13	216895	1475	84	7	0	0	1
+956	K3	lahic-sultanligi	Abdâlî (Lahic) Sultanlığı	12.3	8	23	1	19	108448	1750	194	5	0	0	0
+957	K3	misir-kavalali	Mısır Kavalalı Hanedanı	12.2	0	0	40	14	0	None	109	94	59	35	73
+958	K3	tancur-maratha	Tancur Maratha Krallığı	12.2	8	23	1	18	109662	1700	179	4	0	0	0
+959	K3	zureyi	Zürey‘îler	12.2	8	23	4	13	108448	1100	95	13	1	0	0
+960	K3	alman-dogu-afrikasi	Alman Doğu Afrikası	12.2	28	7	2	8	1438704	1900	34	7	1	1	4
+961	K3	turkana-pastoral-neolitik	Turkana Pastoral Neolitiği ('pillar sites' geleneği)	12.1	8	13	1	39	111491	-3000	798	2	0	0	0
+962	K3	necahi	Necâhîler (Benî Necâh)	12.1	8	23	2	16	108448	1025	137	21	0	0	1
+963	K3	kolombiya-cumhuriyeti	Kolombiya Cumhuriyeti (Yeni Granada soyu)	12.1	28	3	4	13	1438399	1900	92	18	2	0	1
+964	K3	mahra-sultanligi	Mahra Sultanlığı (Kışn ve Sokotra, İngiliz himayesi)	12.1	8	18	1	28	108448	1525	412	6	0	0	0
+965	K3	jukun-kvararafa	Kvararafa (Jukun) Krallığı	12.1	11	12	1	34	221150	1300	619	4	0	0	0
+966	K3	mossi-vagadugu	Mossi Krallığı (Vagadugu)	12.0	13	8	3	34	327771	1300	615	8	2	0	0
+967	K3	kandy	Kandy Krallığı (Seylan)	12.0	8	18	2	26	110575	1475	346	8	1	0	0
+968	K3	chamorro	Chamorro (Mariana) Toplulukları	12.0	11	8	1	41	215384	1300	898	9	0	0	0
+969	K3	tio	Tio (Teke) Krallığı	12.0	11	12	1	34	222982	1300	599	5	0	0	0
+970	K3	maldivler-budist	Maldiv Budist Krallıkları (İslâm öncesi)	11.9	8	13	2	35	111185	500	653	4	1	0	0
+971	K3	yeni-zelanda	Yeni Zelanda (İngiliz Kolonisi/Dominyonu)	11.9	19	3	14	13	677066	1875	83	22	8	2	3
+972	K3	niebla	Niebla Taifesi	11.9	7	28	1	8	88482	1025	31	4	0	0	0
+973	K3	bolivya-cumhuriyeti	Bolivya Cumhuriyeti	11.9	24	3	8	14	1065803	1900	98	35	10	0	1
+974	K3	zagve	Zague (Zagwe) Hânedanı — Etiyopya	11.8	8	23	1	16	108448	1150	133	6	0	0	1
+975	K3	tambralinga	Tambralinga	11.8	8	13	1	36	110575	1250	700	5	0	0	0
+976	K3	kongo-kralligi	Kongo Krallığı	11.8	13	7	4	31	332336	1400	524	5	1	0	0
+977	K3	maya-sehir-devletleri	Maya Şehir Devletleri (Post-Klasik)	11.8	17	3	2	36	532585	1475	697	9	1	0	0
+978	K3	natufiyen	Natufiyen Kültürü (Levant)	11.7	0	0	1	76	0	None	3100	4	0	0	0
+979	K3	yanqi-karashahr	Yanqi (Agni, Karaşar) Krallığı	11.6	7	23	1	16	80900	500	144	6	0	0	0
+980	K3	darul-kuti	Dârü'l-Kûtî Sultanlığı (Senûsî)	11.6	13	21	1	6	330812	1900	21	7	0	0	0
+981	K3	guney-konu-kanal-halklari	Güney Koni ve Kanal Halkları (Yahgan · Alacaluf · Chono · Ona · Tehuelche)	11.6	19	3	0	35	663077	1300	642	0	0	0	0
+982	K3	vientiane-krallik	Vientiane Krallığı (Lan Xang ardılı)	11.6	8	23	1	15	106936	1725	121	2	0	0	0
+983	K3	guanche-politileri	Kanarya Adaları yerli politileri (Guanche menceyatları ve guanartemelikleri)	11.6	10	13	0	31	196028	1000	496	1	0	0	0
+984	K3	ternate-sultanligi	Ternate Sultanlığı (Moluk)	11.6	15	7	4	27	445353	1300	382	7	1	0	0
+985	K3	benin-kralligi	Benin Krallığı (Nijerya)	11.6	11	8	2	37	221150	1300	717	6	1	0	0
+986	K3	izlanda-norvec-danimarka	İzlanda (Norveç/Danimarka tacı altında)	11.6	7	13	1	35	96029	1275	656	8	0	0	0
+987	K3	adamava	Adamava Emirliği (Fumbina)	11.6	13	16	3	13	330812	1825	92	12	0	0	0
+988	K3	tiv	Tiv Halkı	11.5	8	13	1	34	110575	1300	619	3	0	0	0
+989	K3	adar	Adar Hausa Sahası (Tahoua · Konni · Madaova)	11.4	8	13	1	34	108448	1300	618	3	0	0	0
+990	K3	birom-plato	Jos Platosu Halkları (Birom · Jarava)	11.4	8	13	1	34	109662	1300	622	2	0	0	0
+991	K3	tuareg-adag	Kel Adag Tuareg Konfederasyonu (Adrar des Ifoghas)	11.4	7	13	1	34	105132	1300	618	3	0	0	0
+992	K3	dan-guro	Dan · Guro · Bete Halkları (Fildişi orman kuşağı)	11.3	13	7	1	34	332336	1300	617	3	0	0	0
+993	K3	riga-hur-sehri	Riga Hür Şehri	11.3	6	28	1	6	63171	1575	20	2	0	0	1
+994	K3	bambara	Bambara Krallıkları (Segu ve Kaarta)	11.2	19	8	1	20	648878	1775	211	6	0	0	0
+995	K3	cohor-sultanligi	Cohor (Johor) Sultanlığı	11.2	13	8	3	27	334168	1550	395	6	1	0	0
+996	K3	yeni-guney-galler	Yeni Güney Galler Kolonisi	11.2	23	3	5	15	1022500	1850	113	11	2	0	0
+997	K3	nri	Nri Krallığı (İgbo)	11.2	8	8	1	42	110575	1000	917	9	0	0	0
+998	K3	makdisu-sultanligi	Makdişu (Mogadişu) Sultanlığı (Ebû Bekir b. Fahreddin Hanedanı)	11.2	11	12	5	21	222982	1300	231	9	3	0	0
+999	K3	bamum	Bamum Krallığı	11.1	8	13	1	31	111185	1400	522	7	0	0	2
+1000	K3	izlanda-serbest-devleti	İzlanda Serbest Devleti (Althing dönemi)	11.1	7	13	5	25	96029	950	332	20	4	0	0
+1001	K3	zeyla-emirlik	Zeyla Emirliği	11.0	8	18	1	21	109662	1050	235	4	0	0	0
+1002	K3	zende	Zende (Azande) Sultanlıkları	11.0	11	16	1	17	222371	1750	162	7	0	0	0
+1003	K3	champasak-krallik	Champasak (Bassak) Krallığı (Lan Xang ardılı)	11.0	8	23	0	11	108448	1725	65	1	0	0	0
+1004	K3	zerma	Zerma (Djerma) Devletçikleri	10.9	8	11	1	34	108448	1300	617	4	0	0	0
+1005	K3	orta-avustralya-aborijin	Orta Avustralya Aborijin Toplulukları (Arrernte · Wangkangurru · Warlpiri)	10.9	16	3	0	35	509890	1300	642	0	0	0	0
+1006	K3	sunda-pajajaran	Sunda Krallığı (Pajajaran)	10.9	11	3	3	41	221150	1300	910	8	2	0	0
+1007	K3	sulu-sultanligi	Sulu Sultanlığı	10.9	11	8	3	30	221761	1875	465	6	1	0	0
+1008	K3	ubaid-kultur	Ubaid Kültürü (Güney Mezopotamya)	10.9	0	0	1	71	0	None	2700	2	0	0	0
+1009	K3	fipa-nyakyusa	Fipa ve Nyakyusa Halkları	10.9	11	8	1	34	221150	1300	609	4	0	0	0
+1010	K3	nkore	Nkore (Ankole) Krallığı	10.8	8	13	1	29	111491	1450	451	8	0	0	0
+1011	K3	bunyoro	Bunyoro-Kitara Krallığı	10.8	8	13	2	27	111491	1525	398	9	1	0	0
+1012	K3	venezuela-cumhuriyeti	Venezuela Cumhuriyeti	10.8	23	3	5	13	993352	1900	93	24	2	0	0
+1013	K3	palembang-sultanligi	Palembang Sultanlığı	10.7	11	7	2	32	222677	1300	544	5	1	0	0
+1014	K3	kotte-krallik	Kotte Krallığı	10.7	8	18	1	19	110575	1425	185	5	0	0	0
+1015	K3	zapotek-monte-alban	Monte Albán Zapotek Devleti	10.7	8	3	2	48	106936	-475	1199	9	1	0	0
+1016	K3	ifat-sultanligi	Ifat (Evfât) Sultanlığı (Veleşma/Walasma Hanedanı)	10.7	8	18	3	16	109662	1300	130	7	2	0	0
+1017	K3	timor-beylikleri	Timor Beylikleri (Liurai'lar)	10.7	17	3	1	30	551049	1300	488	5	0	0	0
+1018	K3	pagaruyung	Pagaruyung (Minangkabau) Krallığı	10.7	11	8	1	32	222677	1300	552	5	0	0	0
+1019	K3	damagaram	Damagaram Sultanlığı (Zinder)	10.6	8	18	1	18	108448	1750	168	7	0	0	0
+1020	K3	moritanya-emirlikleri	Moritanya Emirlikleri (Trarza · Brakna · Tagant · Adrar)	10.6	15	8	2	23	425942	1650	269	14	0	0	0
+1021	K3	caral-norte-chico	Norte Chico (Caral-Supe) Uygarligi	10.5	8	3	4	43	109662	-2300	1000	4	1	0	0
+1022	K3	cimma-sultanligi	Cimma (Jimma) Sultanlığı	10.5	8	18	3	13	110575	1850	93	5	1	0	0
+1023	K3	fayum-neolitik	Fayum Neolitiği ve Erken Holosen İskânı	10.5	0	0	1	69	0	None	2500	2	0	0	0
+1024	K3	melayu-jambi	Melayu (Mo-lo-yu, Jambi)	10.4	8	8	1	36	111491	650	703	11	0	0	0
+1025	K3	orta-anadolu-neolitik	Orta Anadolu Aseramik–Seramik Neolitik toplulukları (Konya Ovası, Kapadokya)	10.4	0	0	1	67	0	None	2400	7	0	0	0
+1026	K3	banjar-sultanligi	Bancar (Banjar) Sultanlığı	10.3	13	8	1	25	334168	1550	334	5	0	0	0
+1027	K3	nyamvezi	Nyamvezi Şeflikleri (Unyanyembe · Mirambo)	10.3	8	8	2	34	110575	1300	609	12	1	0	0
+1028	K3	norse-gronland	Norse Grönland (Vestribygð–Eystribygð)	10.3	7	7	6	30	101232	1000	465	16	1	0	0
+1029	K3	oaxaca-formatif	Oaxaca Vadisi Formatif köyleri (San José Mogote, Rosario evresine dek)	10.2	8	3	1	46	106936	-1600	1125	5	0	0	0
+1030	K3	samudra-pasai	Samudra Pasai Sultanlığı	10.2	8	13	3	21	111185	1300	240	8	1	0	0
+1031	K3	sosoni	Şoşoni	10.1	13	3	2	33	335091	1300	588	12	0	0	1
+1032	K3	hohokam	Hohokam Kültürü (son evre)	10.1	7	3	1	47	91914	300	1150	5	0	0	0
+1033	K3	kevkev	Kevkev (Gao) Krallığı — Songay Zâ Hânedanı	10.1	8	13	1	25	106936	1000	324	6	0	0	1
+1034	K3	tidore-sultanligi	Tidore Sultanlığı (Moluk)	10.1	8	8	1	35	111491	1300	642	4	0	0	0
+1035	K3	ovimbundu	Ovimbundu Krallıkları (Bailundu · Viye · Vambu)	10.0	20	3	1	20	761265	1700	202	8	0	0	1
+1036	K3	lunda-imparatorlugu	Lunda İmparatorluğu	10.0	15	7	1	20	440474	1675	222	7	0	0	0
+1037	K3	nama-orlam	Nama ve Orlam Kaptanlıkları	10.0	13	3	1	34	301718	1850	623	8	0	0	0
+1038	K3	oyana-trio-halklari	Wayana · Trio · Oyapock Halkları (Tumucumaque)	10.0	13	3	0	35	334168	1300	642	0	0	0	0
+1039	K3	ruanda	Ruanda Krallığı (Nyiginya)	10.0	8	8	1	34	111491	1300	616	5	0	0	0
+1040	K3	kamba	Kamba Halkı	10.0	8	8	1	34	111491	1300	614	5	0	0	0
+1041	K3	mato-grosso-rondonia-halklari	Aripuanã-Juruena ve Rondônia Halkları	9.9	13	3	0	35	328985	1300	642	0	0	0	0
+1042	K3	oshu-fujiwara	Ōshū Fujiwara (Kuzey Fujiwara) Hanedanlığı	9.9	7	18	2	14	88482	1100	102	15	0	0	0
+1043	K3	borgu	Borgu Bariba Krallıkları (Nikki · Busa)	9.9	8	8	1	34	109662	1300	617	4	0	0	0
+1044	K3	gambiya-mandinka	Gambiya Mandinka Devletçikleri (Niumi · Kombo · Vuli)	9.9	8	8	1	34	108448	1300	613	5	0	0	0
+1045	K3	nijer-deltasi	Nijer Deltası Şehir Devletleri (Kalabar · Bonny)	9.9	8	8	1	34	111185	1300	603	5	0	0	0
+1046	K3	kri	Kri (Nehiyaw)	9.9	12	3	2	34	266669	1300	595	10	1	0	0
+1047	K3	butuan	Butuan Racalığı	9.9	8	13	1	23	110575	1025	280	8	0	0	0
+1048	K3	gurma	Gurma Krallığı	9.9	8	8	1	34	108448	1300	616	3	0	0	0
+1049	K3	eve-notse	Eve (Ewe) Notse Birliği	9.9	8	8	1	34	110575	1300	603	3	0	0	0
+1050	K3	malaka-sultanligi	Malaka Sultanlığı	9.8	13	8	6	14	334168	1400	111	6	2	0	1
+1051	K3	shangshan	Shangshan Kültürü	9.8	0	0	1	64	0	None	2200	2	0	0	0
+1052	K3	berabis	Berâbîş Kabile Konfederasyonu	9.8	7	13	1	24	105132	1600	294	3	0	0	0
+1053	K3	dogu-sumatra-sultanliklari	Doğu Sumatra Sultanlıkları (Jambi, Siyak, Deli, Indragiri)	9.8	13	8	1	21	334168	1725	243	6	0	0	0
+1054	K3	valo	Valo (Waalo) Krallığı	9.7	8	8	1	33	106936	1300	568	5	0	0	0
+1055	K3	poni	Po-ni (Poni) Krallığı	9.7	8	8	3	28	111185	1000	428	8	1	0	0
+1056	K3	turk-misir-sudani	Türk-Mısır Sudanı (Türkiyye)	9.7	8	18	1	11	111185	1875	64	11	0	0	4
+1057	K3	gojoseon	Gojoseon (Eski Joseon)	9.7	0	0	1	64	0	None	2139	2	0	0	0
+1058	K3	sitavaka-krallik	Sitavaka Krallığı	9.7	8	18	1	12	110575	1525	72	5	0	0	0
+1059	K3	tsvana	Tsvana Krallıkları (Ngvato · Kvena · Ngvaketse · Kgatla · Tavana)	9.7	19	3	1	19	713594	1700	185	6	0	0	0
+1060	K3	gonja	Gonja Krallığı	9.7	11	8	1	26	220237	1550	349	6	0	0	0
+1061	K3	polonya	Polonya Cumhuriyeti (II. Cumhuriyet)	9.6	0	0	37	3	0	None	5	73	41	1	3
+1062	K3	colof	Colof (Jolof) İmparatorluğu	9.6	8	8	1	32	106936	1350	540	7	0	0	2
+1063	K3	guatemala-kaptanligi	Guatemala Genel Kaptanlığı	9.6	19	3	1	20	648878	1700	212	8	0	0	1
+1064	K3	sine-salum	Sine ve Salum Krallıkları (Serer)	9.6	8	8	1	32	108448	1350	537	5	0	0	0
+1065	K3	yangshao	Yangshao Kültürü	9.6	0	0	1	63	0	None	2100	2	0	0	0
+1066	K3	kutai	Kutai Sultanlığı (Doğu Borneo)	9.6	11	8	1	25	222982	1675	333	6	0	0	0
+1067	K3	kilva-sultanligi	Kilve (Kilwa Kisiwani) Sultanlığı	9.6	8	8	1	32	110575	975	530	5	0	0	0
+1068	K3	hawaii-seflikleri	Hawaii Şeflikleri (Birleşme Öncesi)	9.6	11	3	2	34	210264	1300	605	10	1	0	0
+1069	K3	kayor	Kayor (Cayor) Krallığı	9.5	11	8	1	25	215384	1550	337	5	0	0	2
+1070	K3	newfoundland-dominyonu	Newfoundland (Sorumlu Hükûmet → Dominyon)	9.5	17	3	8	11	527883	1900	68	13	2	0	1
+1071	K3	dagbon	Dagbon Krallığı (Dagomba)	9.5	8	8	1	31	109662	1425	498	8	0	0	0
+1072	K3	bemba	Bemba Krallığı (Citimukulu)	9.5	15	6	1	19	435005	1700	199	9	0	0	0
+1073	K3	tekrur	Toucouleur Devleti (Umarî / Segu Tukulor)	9.4	15	11	1	9	433494	1875	41	8	0	0	0
+1074	K3	peiligang	Peiligang Kültürü	9.4	0	0	1	61	0	None	2000	2	0	0	0
+1075	K3	antandroy	Antandroy ve Bara Halkları	9.4	10	3	1	34	203704	1300	619	10	0	0	0
+1076	K3	tui-tonga-imparatorlugu	Tuʻi Tonga İmparatorluğu	9.4	7	3	2	40	103040	1225	845	12	0	0	0
+1077	K3	moche	Moche (Mochica) Devletleri	9.4	8	3	1	40	110575	25	848	7	0	0	0
+1078	K3	sarawak-brooke	Sarawak (Brooke Hanedanı)	9.3	15	8	2	12	445353	1900	82	10	1	0	0
+1079	K3	kaonde-ila	Kaonde ve İla Halkları	9.3	11	3	1	34	216895	1300	619	4	0	0	0
+1080	K3	tahiti	Tahiti ve Cemiyet Adaları Şeflikleri (→ Pomare Krallığı)	9.3	8	3	2	39	106936	1300	817	13	0	0	0
+1081	K3	teotihuacan	Teotihuacan Şehir Devleti	9.3	7	3	4	35	105132	-75	649	8	2	0	0
+1082	K3	maori-iwi	Māori İwi Toplulukları (1835 Öncesi, Aotearoa)	9.3	12	3	0	32	261297	1300	559	1	0	0	1
+1083	K3	maya-orta-preklasik	Orta Preklasik Maya (Mirador Havzası ve Petén)	9.3	11	3	1	34	213873	-975	600	6	0	0	0
+1084	K3	haiti	Haiti Cumhuriyeti	9.3	13	3	10	15	315396	1825	119	18	4	0	0
+1085	K3	macushi-wapishana-halklari	Macushi ve Wapishana Halkları (Rupununi · Tacutu)	9.2	11	3	0	35	222677	1300	642	0	0	0	0
+1086	K3	ge-kayapo-halklari	Gê ve Kayapó Halkları (Araguaia-Tocantins)	9.2	11	3	0	35	221150	1300	642	0	0	0	0
+1087	K3	xingu-halklari	Xingu Halkları (Yukarı ve Orta Xingu)	9.2	11	3	0	35	220847	1300	642	0	0	0	0
+1088	K3	purus-madeira-halklari	Yukarı Purus ve Madeira Halkları (Mura vb.)	9.2	11	3	0	35	220237	1300	642	0	0	0	0
+1089	K3	karagve	Karagve Krallığı	9.2	8	8	1	29	111491	1450	440	7	0	0	0
+1090	K3	majapahit	Majapahit İmparatorluğu (Cava)	9.2	15	3	3	21	442301	1350	234	10	2	0	0
+1091	K3	tikal-mutul	Mutul (Tikal) Krallığı	9.2	8	3	2	38	106936	300	779	15	0	0	0
+1092	K3	yolngu-aborijin	Yolŋu ve Arnhem Land Toplulukları (Aborijin)	9.2	11	3	0	35	216895	1300	642	0	0	0	0
+1093	K3	banten-sultanligi	Banten Sultanlığı	9.2	13	3	4	23	332336	1550	286	11	2	0	0
+1094	K3	kimberley-aborijin	Kimberley Aborijin Toplulukları (Worrorra · Ngarinyin · Bardi · Bunuba · Gooniyandi)	9.2	11	3	0	35	215384	1300	642	0	0	0	0
+1095	K3	cape-york-aborijin	Cape York Aborijin Toplulukları (Wik · Kuku Yalanji)	9.2	11	3	0	35	215384	1300	642	0	0	0	0
+1096	K3	asanti	Aşanti İmparatorluğu	9.2	11	8	3	19	221761	1725	201	11	2	0	0
+1097	K3	tairona	Tairona Şeflikleri	9.2	8	3	1	39	109662	800	800	7	0	0	0
+1098	K3	ppnb-guney-levant	PPNB — Çanak Öncesi Neolitik B (Güney Levant)	9.2	0	0	1	60	0	None	1900	3	0	0	0
+1099	K3	cherokee	Cherokee Ulusu	9.2	10	3	1	34	183828	1300	626	6	0	0	0
+1100	K3	oyo-imparatorlugu	Oyo İmparatorluğu (Yoruba)	9.2	8	8	1	29	110575	1400	436	5	0	0	0
+1101	K3	hemudu	Hemudu Kültürü	9.1	0	0	1	60	0	None	1900	2	0	0	0
+1102	K3	cholula	Cholula (Olmeca-Xicalanca / Tolteca-Chichimeca) Şehir Devleti	9.1	7	3	1	39	105132	700	819	4	0	0	0
+1103	K3	olmek	Olmek Kültürü (San Lorenzo-La Venta)	9.1	8	3	1	39	106936	-1175	800	5	0	0	0
+1104	K3	nazca	Nazca Kültürü	9.1	8	3	1	39	108448	-175	798	4	0	0	0
+1105	K3	guatemala	Guatemala Cumhuriyeti	9.1	13	3	9	14	323832	1850	102	20	4	0	1
+1106	K3	pilbara-murchison-aborijin	Pilbara-Murchison Aborijin Toplulukları (Nyiyaparli · Banyjima · Wajarri)	9.1	10	3	0	35	198679	1300	642	0	0	0	0
+1107	K3	lozi	Lozi (Barotse) Krallığı	9.1	15	3	1	23	430768	1600	290	5	0	0	0
+1108	K3	payut	Payut (Paiute)	9.0	10	3	1	33	173290	1300	591	10	0	0	0
+1109	K3	guney-avustralya-aborijin	Güney Avustralya Aborijin Toplulukları (Mirning · Nyoongar · Barngarla · Kokatha)	9.0	10	3	0	35	190189	1300	642	0	0	0	0
+1110	K3	paraguay-cumhuriyeti	Paraguay Cumhuriyeti	9.0	15	3	7	15	404758	1825	112	27	4	0	2
+1111	K3	ekvador-cumhuriyeti	Ekvador Cumhuriyeti	9.0	15	3	6	13	445659	1850	93	19	4	0	1
+1112	K3	diaguita-calchaqui-konfederasyonu	Diaguita-Calchaquí Konfederasyonu	8.9	13	3	1	27	306744	1300	386	7	0	0	0
+1113	K3	wicita	Wiçita	8.9	10	3	1	33	180396	1450	578	5	0	0	0
+1114	K3	paracas-kultur	Paracas Kültürü (Ica, Güney Peru kıyısı)	8.8	8	3	1	38	108448	-775	750	2	0	0	0
+1115	K3	magindanao-sultanligi	Magindanao Sultanlığı	8.8	8	8	1	27	110575	1525	373	5	0	0	0
+1116	K3	yatenga	Yatenga Krallığı	8.8	8	8	1	26	108448	1550	355	11	0	0	0
+1117	K3	honduras-cumhuriyeti	Honduras Cumhuriyeti	8.8	13	3	9	13	322321	1850	85	15	2	0	1
+1118	K3	ojibwe	Ojibwe (Anişinabe)	8.8	9	3	1	33	157672	1300	569	9	0	0	0
+1119	K3	guney-avustralya	Güney Avustralya Kolonisi	8.8	17	3	5	11	563433	1900	65	7	1	0	0
+1120	K3	venezuela-genel-kaptanligi	Venezuela Genel Kaptanlığı	8.7	22	3	1	8	882777	1800	33	6	0	0	0
+1121	K3	rapa-nui	Rapa Nui (Paskalya Adası) Soyları	8.7	7	3	1	36	98014	1200	688	11	0	0	0
+1122	K3	aztek-imparatorlugu	Aztek (Mexica) İmparatorluğu	8.6	11	3	11	13	210264	1450	93	7	3	2	10
+1123	K3	loango	Loango Krallığı	8.6	8	8	1	25	111185	1550	333	5	0	0	0
+1124	K3	futa-callon	Futa Callon İmamlığı	8.6	11	8	2	17	219323	1750	149	8	1	0	0
+1125	K3	hayda	Hayda	8.6	8	3	1	33	135789	1300	577	8	0	0	0
+1126	K3	iran	İran (Pehlevi Hanedanı → İran İslam Cumhuriyeti)	8.5	0	0	34	0	0	None	0	153	78	26	66
+1127	K3	singhasari	Singhasari Krallığı (Cava)	8.5	13	6	4	11	333557	1275	70	14	1	0	0
+1128	K3	alman-guneybati-afrikasi	Alman Güneybatı Afrikası	8.5	21	3	1	8	831546	1900	31	9	0	0	0
+1129	K3	bali-kralliklari	Bali Krallıkları (Gelgel, Klungkung, Karangasem)	8.5	11	3	1	28	221150	1500	430	5	0	0	0
+1130	K3	sican	Sicán (Lambayeque) Devleti	8.5	8	3	1	34	110575	1100	625	7	0	0	0
+1131	K3	bugis-kralliklari	Bugis Krallıkları (Bone, Wajo, Soppeng — Tellumpoccoe)	8.5	8	3	2	33	111185	1350	575	5	1	0	0
+1132	K3	kuzey-borneo	İngiliz Kuzey Borneo (Chartered Company)	8.5	11	12	1	9	221761	1900	42	7	0	0	0
+1133	K3	ngonde	Ngonde Krallığı	8.5	8	8	1	24	109662	1600	295	9	0	0	0
+1134	K3	rarotonga	Rarotonga ve Cook Adaları Şeflikleri/Krallığı	8.5	7	3	1	35	103040	1300	638	6	0	0	0
+1135	K3	luba	Luba İmparatorluğu	8.4	8	8	1	24	110575	1600	304	5	0	0	0
+1136	K3	herero	Herero Halkı	8.4	7	3	1	34	103040	1300	623	8	0	0	0
+1137	K3	choctaw	Choctaw Konfederasyonu	8.4	7	3	1	34	95094	1300	626	11	0	0	0
+1138	K3	kediri	Kediri (Panjalu) Krallığı (Doğu Cava)	8.4	11	6	2	18	222066	1050	180	16	0	0	0
+1139	K3	bono-manso	Bono (Bono-Manso / Takyiman) Krallığı	8.4	8	8	1	24	110575	1425	303	3	0	0	0
+1140	K3	kuzey-bolgesi-sa	Kuzey Bölgesi (Güney Avustralya'ya bağlı, 1863–1911)	8.4	20	3	1	10	745877	1900	48	4	0	0	0
+1141	K3	antemoro	Antemoro Krallığı	8.3	10	3	1	27	206079	1500	397	9	0	0	0
+1142	K3	manica	Manica Krallığı	8.3	7	3	1	34	105132	1300	610	4	0	0	0
+1143	K3	dahomey	Dahomey Krallığı	8.3	8	8	1	23	110575	1625	269	9	0	0	0
+1144	K3	mangbetu	Mangbetu Krallığı	8.3	8	13	1	12	111185	1825	80	8	0	0	0
+1145	K3	waiwai-halki	Waiwai Halkı (Mapuera)	8.3	8	3	0	35	111491	1300	642	0	0	0	0
+1146	K3	yanomami-halklari	Yanomami Halkları (Guaharibo · Waica · Shiriana)	8.3	8	3	0	35	111491	1300	642	0	0	0	0
+1147	K3	vanuatu-topluluklari	Yeni Hebridler (Vanuatu) Ada Toplulukları (Kondominyum Öncesi)	8.3	8	3	0	34	106936	1300	625	1	0	0	0
+1148	K3	mundurucu-halklari	Mundurucú Halkları (Tapajós-Xingu)	8.3	8	3	0	35	110575	1300	642	0	0	0	0
+1149	K3	xhosa	Xhosa Krallıkları	8.3	7	3	1	34	95094	1300	597	9	0	0	0
+1150	K3	ute	Ute (Núuchiu)	8.3	7	3	2	34	88482	1300	599	13	0	0	1
+1151	K3	nauru-kabileleri	Nauru On İki Aşireti (Alman İlhakı Öncesi)	8.3	8	3	0	34	111491	1300	607	1	0	0	0
+1152	K3	kuba	Kuba Krallığı	8.2	8	8	1	23	111185	1625	275	4	0	0	0
+1153	K3	marshall-irojlari	Marshall Adaları İroj (Şef) Toplulukları (Alman İlhakı Öncesi)	8.2	8	3	0	34	111185	1300	604	1	0	0	0
+1154	K3	cikasav	Çikasav (Chickasaw)	8.2	7	3	1	34	91914	1750	626	4	0	0	0
+1155	K3	nikaragua-cumhuriyeti	Nikaragua Cumhuriyeti	8.2	11	3	9	13	218109	1850	85	20	3	0	2
+1156	K3	ranquel	Ranquel Konfederasyonu	8.2	7	3	1	34	88482	1300	602	9	0	0	1
+1157	K3	alman-togo	Alman Togolandı	8.2	13	8	3	8	329899	1900	35	11	2	1	2
+1158	K3	tilantongo-mixtek	Mixtek Krallıkları (Ñuu Dzahui) / Tilantongo	8.2	8	3	1	33	106936	950	571	4	0	0	0
+1159	K3	abenaki	Abenaki (Wabanaki)	8.2	9	3	1	29	157672	1700	444	8	0	0	0
+1160	K3	chavin	Chavin Kültürü	8.2	8	3	1	32	109662	-875	550	6	0	0	0
+1161	K3	tazmanya-aborijinleri	Tazmanya Aborijinleri	8.2	7	3	1	35	84808	1300	642	2	0	0	0
+1162	K3	yavapai	Yavapai	8.1	7	3	1	33	91914	1300	592	6	0	0	0
+1163	K3	toro	Toro Krallığı	8.1	8	13	1	11	111491	1850	70	6	0	0	1
+1164	K3	zimbabve-kralligi	Büyük Zimbabve Krallığı	8.1	7	3	5	26	105132	1300	350	5	2	0	0
+1165	K3	haudenosaunee	Haudenosaunee (İrokua) Konfederasyonu	8.1	11	3	1	25	238573	1675	327	6	0	0	0
+1166	K3	zuni	Zuni (A:shiwi)	8.1	7	3	1	33	91914	1300	567	11	0	0	0
+1167	K3	mohave	Mohave (Aha Macav)	8.1	7	3	1	33	91914	1300	584	7	0	0	0
+1168	K3	spiro	Spiro	8.1	7	3	1	34	91914	1300	600	4	0	0	0
+1169	K3	caracol-maya	Caracol Krallığı	8.1	8	3	1	32	106936	350	528	10	0	0	0
+1170	K3	chitu	Chitu (Kızıl Toprak)	8.1	0	0	1	53	0	None	1473	3	0	0	0
+1171	K3	meskalero-apaci	Meskalero Apaçileri	8.1	7	3	1	33	91914	1300	592	4	0	0	0
+1172	K3	dominik-cumhuriyeti	Dominik Cumhuriyeti	8.1	11	3	9	12	210264	1850	79	19	5	0	0
+1173	K3	betsileo	Betsileo Krallıkları	8.1	7	3	1	32	105132	1300	549	5	0	0	0
+1174	K3	pavni	Pavni (Pawnee)	8.1	7	3	1	33	84808	1300	577	9	0	0	0
+1175	K3	kenedugu	Kenedugu Krallığı (Sikasso)	8.1	8	8	1	22	109662	1650	248	4	0	0	0
+1176	K3	kru-grebo	Kru ve Grebo Halkları	8.1	8	3	1	32	111185	1300	541	3	0	0	0
+1177	K3	saudeleur	Saudeleur Hanedanı (Nan Madol)	8.0	8	3	1	32	110575	1200	528	5	0	0	0
+1178	K3	nez-perce	Nez Perce (Nimíipuu)	8.0	6	3	1	34	76772	1300	596	9	0	0	0
+1179	K3	navaho	Navaho (Diné)	8.0	7	3	1	33	88482	1300	587	4	0	0	0
+1180	K3	uman-ibadi	Uman Ibadi Imamligi (I. imamlik)	8.0	0	0	4	47	0	None	1173	13	1	0	0
+1181	K3	alutiiq	Alutiiq (Sugpiaq)	8.0	8	3	1	31	121445	1300	503	4	0	0	0
+1182	K3	lakota	Lakota (Teton Sioux)	8.0	6	3	1	34	72432	1300	609	7	0	0	1
+1183	K3	ponka	Ponka (Ponca)	8.0	7	3	1	33	88482	1300	578	4	0	0	0
+1184	K3	hawaii-kralligi	Hawaii Krallığı	8.0	13	3	5	14	313304	1800	98	19	6	0	0
+1185	K3	burundi	Burundi Krallığı	8.0	8	8	1	21	111185	1700	236	4	0	0	0
+1186	K3	klamath	Klamath (Maklaks)	8.0	7	3	1	33	80900	1300	589	5	0	0	0
+1187	K3	charrua	Charrúa (Minuan · Guenoa)	7.9	7	3	1	32	95094	1300	550	4	0	0	0
+1188	K3	tiwanaku-devleti	Tiwanaku Devleti	7.9	8	3	1	31	106936	500	510	6	0	0	0
+1189	K3	kosta-rika-cumhuriyeti	Kosta Rika Cumhuriyeti	7.9	11	3	8	13	219323	1850	85	12	2	0	1
+1190	K3	uruguay-cumhuriyeti	Uruguay Doğu Cumhuriyeti	7.9	12	3	6	13	278923	1850	95	23	1	0	0
+1191	K3	sauk	Sauk (Asakiwaki)	7.9	7	3	1	32	84808	1300	552	8	0	0	0
+1192	K3	misir-eyaleti	Osmanlı Mısır Eyaleti	7.9	0	0	18	23	0	None	288	32	18	4	13
+1193	K3	karga	Karga (Apsáalooke)	7.9	6	3	1	33	76772	1300	570	8	0	0	2
+1194	K3	cezayir-fransiz	Fransız Cezayir İşgali	7.9	0	0	24	13	0	None	93	41	22	12	27
+1195	K3	bate	Baté Mandinka Devleti (Kankan)	7.9	8	8	1	21	109662	1650	229	3	0	0	0
+1196	K3	hidatsa	Hidatsa	7.9	6	3	1	33	76772	1300	570	7	0	0	1
+1197	K3	el-tajin	El Tajín (Totonak)	7.9	7	3	1	31	105132	800	500	6	0	0	0
+1198	K3	chimu-krallik	Chimu Krallığı (Chimor)	7.9	8	3	1	30	110575	1200	470	10	0	0	0
+1199	K3	sahaptin	Sahaptin (Orta Columbia halkları)	7.9	6	3	1	33	76772	1300	578	4	0	0	0
+1200	K3	merina	Merina Krallığı (Madagaskar)	7.8	13	3	4	14	313304	1850	110	9	3	0	0
+1201	K3	kalusa	Kalusa (Calusa)	7.8	7	3	1	30	100665	1300	482	10	0	0	0
+1202	K3	aro-konfederasyonu	Aro Konfederasyonu	7.8	8	8	1	20	111185	1700	212	4	0	0	0
+1203	K3	mandan	Mandan	7.8	6	3	1	33	76772	1300	570	4	0	0	1
+1204	K3	sakalava-menabe	Menabe Sakalava Krallığı	7.8	10	3	1	24	208172	1600	297	10	0	0	0
+1205	K3	secwepemc	Secwépemc (Shuswap)	7.8	6	3	1	33	67895	1300	577	7	0	0	0
+1206	K3	nuu-cah-nulth	Nuu-chah-nulth (Mowachaht)	7.8	6	3	1	33	72432	1300	577	4	0	0	0
+1207	K3	kaanul	Kaanul (Kaan, Yılan Krallığı)	7.8	7	3	3	27	105132	525	389	13	2	0	0
+1208	K3	savni	Şavni (Shawnee)	7.8	7	3	1	31	84808	1300	514	9	0	0	0
+1209	K3	gyaaman	Gyaaman Krallığı	7.8	8	8	1	20	110575	1700	205	4	0	0	0
+1210	K3	natchez	Natchez (Grand Village)	7.8	7	3	1	30	95094	1300	481	10	0	0	0
+1211	K3	nuxalk	Nuxalk (Bella Coola)	7.8	6	3	1	33	67895	1300	577	5	0	0	0
+1212	K3	beothuk	Beothuk	7.8	6	3	1	32	72432	1300	548	8	0	0	0
+1213	K3	kong-vattara	Kong Devleti (Vattara)	7.8	8	8	1	19	109662	1725	187	10	0	0	0
+1214	K3	buna	Buna Krallığı (Kulango)	7.7	8	8	1	20	109662	1700	207	3	0	0	0
+1215	K3	yaxchilan	Yaxchilán (Pa' Chan) Krallığı	7.7	8	3	1	29	106936	375	449	10	0	0	1
+1216	K3	matamba	Matamba Krallığı	7.7	8	3	1	30	109662	1300	463	5	0	0	0
+1217	K3	liberya	Liberya Cumhuriyeti	7.7	13	3	4	14	332336	1825	101	17	0	0	2
+1218	K3	miami	Miami (Myaamia)	7.7	7	3	1	31	84808	1300	514	5	0	0	0
+1219	K3	poverty-point-kultur	Poverty Point Kültürü (Geç Arkaik, Louisiana)	7.7	7	3	1	31	95094	-1625	500	3	0	0	0
+1220	K3	copan	Copan (Oxwitik)	7.7	8	3	2	27	108448	450	394	9	1	0	0
+1221	K3	orta-amerika-federasyonu	Orta Amerika Federal Cumhuriyeti	7.7	19	3	2	5	648878	1825	15	9	1	0	0
+1222	K3	creek-konfederasyonu	Creek (Mvskoke) Konfederasyonu	7.7	12	3	1	20	282103	1725	206	6	0	0	0
+1223	K3	fed-malay-devletleri	Federe Malay Devletleri (Perak, Selangor, Negeri Sembilan, Pahang)	7.7	13	8	1	7	333862	1900	27	7	0	0	0
+1224	K3	tlingit	Tlingit	7.6	6	3	1	33	58274	1300	586	4	0	0	0
+1225	K3	massina	Masina Halifeliği (Hamdullahi)	7.6	11	9	1	9	215384	1850	44	6	0	0	0
+1226	K3	medang	Medang (Mataram) Krallığı (Cava)	7.6	8	3	4	23	110575	950	284	28	1	0	3
+1227	K3	apaci-ovalar	Ovalar Apaçileri (Plains Apache)	7.6	7	3	1	30	91914	1300	469	6	0	0	0
+1228	K3	jiahu-kultur	Jiahu Kültürü (Henan)	7.6	0	0	1	50	0	None	1300	2	0	0	0
+1229	K3	quirigua	Quiriguá Krallığı	7.6	8	3	2	27	106936	450	384	7	1	0	0
+1230	K3	alman-kamerun	Alman Kamerunu	7.6	11	8	3	8	222677	1900	32	8	0	0	0
+1231	K3	yupik	Yupik	7.6	5	3	1	33	53217	1300	586	4	0	0	0
+1232	K3	etowah	Etowah	7.5	7	3	1	29	91914	1100	450	8	0	0	0
+1233	K3	ata-pueblo	Ata Pueblo Kültürü (Anasazi) — Chaco ve Mesa Verde	7.5	7	3	1	29	88482	850	450	10	0	0	0
+1234	K3	kazembe	Mvata Kazembe Krallığı	7.5	8	8	1	17	109662	1750	159	10	0	0	1
+1235	K3	tututepec	Tututepec (Mixtek krallığı)	7.5	8	3	1	28	106936	1100	422	6	0	0	1
+1236	K3	bundu	Bundu Emirliği	7.5	8	8	1	18	108448	1700	168	6	0	0	0
+1237	K3	mataram-sultanligi	Mataram Sultanlığı (Cava)	7.5	11	3	3	18	221150	1600	170	5	1	0	0
+1238	K3	nahua-sehir-devletleri	Nahua Şehir-Devletleri (Altepetl'ler)	7.5	11	3	2	21	210264	1325	240	12	0	0	5
+1239	K3	maliseet	Maliseet (Wolastoqiyik)	7.5	6	3	1	30	76772	1300	480	7	0	0	0
+1240	K3	mikmak	Mikmak (Mi'kmaq)	7.5	6	3	1	30	72432	1300	480	9	0	0	1
+1241	K3	viktorya-kolonisi	Viktorya Kolonisi	7.5	14	3	4	10	357361	1900	50	3	1	0	0
+1242	K3	solima-yalunka	Solima Yalunka Krallığı	7.5	8	8	1	18	109662	1725	164	4	0	0	0
+1243	K3	danimarka-bati-hint	Danimarka Batı Hint Adaları	7.4	11	3	1	22	212069	1750	245	6	0	0	0
+1244	K3	kutai-martapura	Kutai Martapura (Mulavarman)	7.4	0	0	1	48	0	None	1235	3	0	0	0
+1245	K3	wari	Wari (Huari) İmparatorluğu	7.4	8	3	1	27	108448	600	400	5	0	0	0
+1246	K3	yeni-ispanya-ilk-donem	Yeni İspanya — Genel Valilik Öncesi (Cortés ve Audiencia, 1521-1535)	7.4	18	3	2	5	632309	1525	14	12	0	0	2
+1247	K3	hivite-afrigid	Hârezm Afrigîleri	7.4	0	0	8	36	0	None	690	10	2	0	1
+1248	K3	chichen-itza	Chichén Itzá Devleti	7.4	7	3	1	27	105132	800	400	6	0	0	0
+1249	K3	zapotek-krallik	Zapotek Krallığı	7.4	11	3	1	21	213873	1300	242	4	0	0	0
+1250	K3	merina-oncesi	İmerina Krallıkları (Merina birleşmesi öncesi)	7.4	7	3	1	27	105132	1625	386	9	0	0	0
+1251	K3	demak	Demak Sultanlığı (Cava)	7.4	11	3	5	14	221150	1550	109	7	3	0	0
+1252	K3	la-blanca-formatif	La Blanca (Pasifik kıyısı Guatemala) Orta Formatif anıtsal merkez	7.4	8	3	1	27	108448	-975	400	4	0	0	0
+1253	K3	bali-warmadewa	Bali Krallığı (Warmadewa Hanedanı)	7.4	8	3	1	26	110575	925	370	9	0	0	0
+1254	K3	gova-makassar	Gova (Makassar) Sultanlığı	7.3	8	3	1	27	111185	1300	386	4	0	0	0
+1255	K3	palenque-baak	Palenque (Bakʼ) Krallığı	7.3	8	3	1	26	106936	450	368	9	0	0	0
+1256	K3	colla-krallik	Colla (Qulla) Krallığı	7.3	8	3	6	18	106936	1300	169	5	1	0	0
+1257	K3	lupaqa-krallik	Lupaqa Krallığı	7.3	8	3	6	18	106936	1300	169	4	1	0	0
+1258	K3	mapungubwe	Mapungubwe Krallığı	7.3	7	3	1	27	103040	900	400	2	0	0	0
+1259	K3	bulgaristan-kralligi	Bulgaristan Krallığı (Çarlık)	7.2	0	0	26	5	0	None	15	55	32	12	49
+1260	K3	chincha	Chincha Krallığı	7.2	8	3	1	27	108448	1100	376	3	0	0	0
+1261	K3	piedras-negras-yokib	Piedras Negras (Yo'kib) Krallığı	7.2	8	3	1	26	106936	475	350	9	0	0	1
+1262	K3	mayapan-birligi	Mayapan Birligi (Mayapan Ligi)	7.2	7	3	1	26	105132	1100	350	8	0	0	0
+1263	K3	occaneechi	Occaneechi	7.2	7	3	1	27	88482	1300	395	5	0	0	0
+1264	K3	sakalava-boina	Boina Sakalava Krallığı	7.1	11	3	1	20	213873	1700	207	4	0	0	0
+1265	K3	el-salvador-cumhuriyeti	El Salvador Cumhuriyeti	7.1	8	3	9	12	108448	1850	82	14	3	0	0
+1266	K3	van-diemens-land	Van Diemen's Land (Tazmanya) Kolonisi	7.1	12	3	4	12	250516	1850	76	3	1	0	0
+1267	K3	aymara-senyorlukler	Altiplano Aymara Krallıkları (Colla/Lupaqa)	7.1	8	3	1	26	106936	1100	350	4	0	0	0
+1268	K3	banda-adalari	Banda Adaları (Orang Kaya Meclisleri)	7.1	8	3	1	25	111185	1300	340	4	0	0	0
+1269	K3	betsimisaraka	Betsimisaraka Konfederasyonu	7.1	13	3	1	14	320516	1725	105	7	0	0	0
+1270	K3	maravi	Maravi Konfederasyonu	7.1	8	3	1	25	108448	1500	320	9	0	0	0
+1271	K3	venda	Venda Krallığı	7.0	10	3	1	19	206079	1700	198	4	0	0	1
+1272	K3	beja-krallik	Beja Krallıkları (Hadariba/Baqlin vb.)	7.0	0	0	0	46	0	None	1123	1	0	0	0
+1273	K3	arsakuni-ermenistan	Arşakuni Ermenistan (Part dalı)	7.0	0	0	12	26	0	None	365	20	7	0	0
+1274	K3	moundville	Moundville	7.0	7	3	1	25	95094	1125	330	8	0	0	0
+1275	K3	ukaydir	Ukaydirîler (Yemâme)	6.9	0	0	1	45	0	None	1057	5	0	0	0
+1276	K3	kasance	Kasance (Kasanje) Krallığı	6.9	8	3	2	23	109662	1625	290	12	0	0	0
+1277	K3	ovambo	Ovambo Krallıkları (Ondonga · Kvanyama)	6.9	8	3	1	24	106936	1600	317	5	0	0	0
+1278	K3	arma	Arma Paşalığı (Tinbüktü)	6.9	8	13	1	4	106936	1750	10	2	0	0	0
+1279	K3	dogu-ganga	Doğu Ganga Hanedanı (Kalinga)	6.9	0	0	2	42	0	None	938	14	1	0	0
+1280	K3	vendat	Vendat (Huron) Konfederasyonu	6.9	7	3	1	26	80900	1300	368	4	0	0	0
+1281	K3	futa-toro	Futa Toro Almamiliği	6.9	8	8	1	14	106936	1800	105	4	0	0	1
+1282	K3	ppna-guney-levant	PPNA — Çanak Öncesi Neolitik A (Güney Levant)	6.9	0	0	1	45	0	None	1050	3	0	0	0
+1283	K3	kimek	Kimek Kağanlığı (İrtiş)	6.9	0	0	0	45	0	None	1073	1	0	0	0
+1284	K3	trablusgarp-ocagi	Trablusgarp Ocağı (Karamanlı Hanedanı)	6.8	0	0	12	26	0	None	360	46	14	0	5
+1285	K3	pontianak	Pontianak Sultanlığı (Borneo)	6.8	8	8	1	13	111491	1775	83	8	0	0	1
+1286	K3	rozvi	Rozvi İmparatorluğu (Changamire)	6.8	11	3	1	17	210264	1700	156	6	0	0	0
+1287	K3	badusbani	Bâdüsbânîler (Rûyân üstândârları)	6.8	0	0	2	42	0	None	933	19	0	0	0
+1288	K3	guadeloupe	Guadeloupe (Fransız koloni → DOM 1946-03-19)	6.8	8	3	1	23	106936	1650	288	5	0	0	0
+1289	K3	martinik	Martinik (Fransız koloni → DOM 1946-03-19)	6.8	8	3	1	23	108448	1650	288	4	0	0	0
+1290	K3	cahokia	Cahokia (Mississippi Kültürü)	6.8	7	3	1	24	88482	1050	300	11	0	0	0
+1291	K3	muisca-konfederasyonu	Muisca Konfederasyonu	6.7	8	3	2	22	111185	1300	256	12	0	0	0
+1292	K3	cacaxtla	Cacaxtla-Xochitécatl (Olmeca-Xicalanca)	6.7	7	3	1	24	105132	650	300	2	0	0	0
+1293	K3	liptako	Liptako Emirliği (Dori)	6.7	8	8	1	13	108448	1825	87	4	0	0	0
+1294	K3	pre-kerma	Pre-Kerma Kültürü (Nubya)	6.7	0	0	1	43	0	None	1000	2	0	0	0
+1295	K3	naranjo-saal	Naranjo (Saal / Wak Kab'nal) Krallığı	6.7	8	3	1	22	106936	550	264	7	0	0	0
+1296	K3	toltek	Toltek Devleti (Tollan/Tula)	6.6	7	3	1	22	105132	900	250	7	0	0	0
+1297	K3	kaminaljuyu-providencia	Kaminaljuyú Providencia evresi	6.5	8	3	1	22	108448	-325	250	4	0	0	0
+1298	K3	kantoli	Kantoli (Kan-t'o-li)	6.5	8	8	1	11	111491	500	65	4	0	0	0
+1299	K3	mutapa	Mwene Mutapa (Monomotapa)	6.5	7	3	1	22	105132	1450	245	5	0	0	0
+1300	K3	ibadan	İbadan Devleti	6.5	8	8	1	11	110575	1850	64	4	0	0	0
+1301	K3	kuzco-krallik	Kuzco Krallığı (Hurin-Hanan, Inka öncesi/erken)	6.5	8	3	1	21	108448	1200	238	5	0	0	0
+1302	K3	medine-devleti	Medine Islam Devleti (Hz. Muhammed donemi)	6.5	0	0	23	4	0	None	10	33	15	0	0
+1303	K3	torva	Torva Krallığı (Khami)	6.4	7	3	1	21	105132	1450	234	6	0	0	0
+1304	K3	nevers-kontlugu	Nevers Kontluğu (Nivernais)	6.4	0	0	0	42	0	None	936	1	0	0	0
+1305	K3	purepecha-imparatorlugu	Purépecha (Tarasko) İmparatorluğu	6.4	7	3	1	21	105132	1300	230	6	0	0	0
+1306	K3	tututepec-krallik	Tututepec Krallığı (Yucu Dzaa)	6.3	8	3	0	21	106936	1300	241	1	0	0	0
+1307	K3	pedi	Pedi Krallığı	6.3	7	3	1	21	100665	1650	229	5	0	0	0
+1308	K3	yao	Yao Sultanlıkları	6.3	11	3	1	14	218109	1800	99	6	0	0	0
+1309	K3	gassani	Gassaniler	6.3	0	0	8	29	0	None	436	15	2	0	0
+1310	K3	hehe	Hehe Krallığı	6.2	8	8	1	10	110575	1850	48	4	0	0	0
+1311	K3	cezayir-ocagi	Cezayir Ocağı	6.2	0	0	10	24	0	None	314	45	11	0	2
+1312	K3	franche-comte	Burgonya Kontluğu (Franche-Comté)	6.2	0	0	3	36	0	None	678	10	1	0	0
+1313	K3	halin	Halin (Pyu)	6.2	0	0	1	40	0	None	831	5	0	0	0
+1314	K3	kamarupa	Kamarupa Krallığı (Varman, Mleccha, Pala hanedanları)	6.2	0	0	1	39	0	None	800	10	0	0	0
+1315	K3	ndongo	Ndongo Krallığı (Angola)	6.2	8	3	2	18	109662	1500	171	14	0	0	2
+1316	K3	piktler	Pikt (Fortriu) Krallığı	6.1	0	0	5	32	0	None	546	15	4	0	2
+1317	K3	ngoni	Ngoni Devletleri	6.1	8	6	1	11	109662	1850	63	6	0	0	0
+1318	K3	trento-piskoposlugu	Trento Prens-Piskoposluğu	6.1	0	0	1	38	0	None	776	10	0	0	1
+1319	K3	xochicalco	Xochicalco	6.1	7	3	1	19	105132	700	200	2	0	0	0
+1320	K3	surakarta	Surakarta Sunanlığı	6.0	8	3	1	18	110575	1775	168	7	0	0	0
+1321	K3	hunnu-xiongnu	Xiongnu (Hunnu) Konfederasyonu	6.0	0	0	8	26	0	None	363	15	5	0	0
+1322	K3	coba	Cobá Krallığı	6.0	7	3	1	18	105132	625	167	9	0	0	0
+1323	K3	yogyakarta	Yogyakarta Sultanlığı	6.0	8	3	1	18	110575	1775	168	4	0	0	0
+1324	K3	sirbistan-prensligi	Sırbistan Prensliği	6.0	0	0	17	12	0	None	78	41	21	7	79
+1325	K3	yugoslavya	Sırp-Hırvat-Sloven Krallığı (SHS)	5.9	0	0	22	3	0	None	5	46	24	5	6
+1326	K3	griqua	Griqua Devletleri (Griqualand Batı ve Doğu)	5.9	10	3	1	12	193108	1825	74	8	0	0	0
+1327	K3	moravya-markgraflik	Moravya Markgraflığı	5.8	0	0	1	37	0	None	736	4	0	0	0
+1328	K3	hadramavt	Hadramavt Krallığı	5.8	0	0	1	38	0	None	749	2	0	0	0
+1329	K3	pattikera	Pattikera Krallığı (Doğu Bengal–Tripura)	5.8	0	0	1	37	0	None	721	5	0	0	0
+1330	K3	transvaal	Transvaal (Güney Afrika Cumhuriyeti — Zuid-Afrikaansche Republiek)	5.7	7	3	5	10	100665	1875	50	12	2	1	3
+1331	K3	matabele	Matabele (Ndebele) Krallığı	5.7	11	3	1	10	210264	1850	53	6	0	0	0
+1332	K3	tonga-lapita	Tonga Lapita iskânı (Nukuleka)	5.7	7	3	1	17	103040	-875	145	4	0	0	0
+1333	K3	moab	Moab Krallığı	5.7	0	0	1	37	0	None	718	2	0	0	0
+1334	K3	fiji-kolonisi	Fiji Kolonisi	5.6	11	3	1	10	212069	1875	49	5	0	0	0
+1335	K3	saba	Saba Krallığı	5.6	0	0	1	36	0	None	685	4	0	0	0
+1336	K3	ebla-orta-tunc	Ebla (II.-III. Krallık, Orta Tunç)	5.6	0	0	1	36	0	None	700	2	0	0	0
+1337	K3	kuahuqiao	Kuahuqiao Kültürü	5.6	0	0	1	36	0	None	700	2	0	0	0
+1338	K3	sakiz-polis	Sakız (Khios) Şehir Devleti	5.6	0	0	1	36	0	None	678	4	0	0	0
+1339	K3	guge	Guge Krallığı (Batı Tibet)	5.5	0	0	1	34	0	None	630	11	0	0	0
+1340	K3	dos-pilas-petexbatun	Dos Pilas / Petexbatún Krallığı	5.5	8	3	1	15	106936	650	113	8	0	0	3
+1341	K3	maya-klasik	Klasik Maya Şehir Devletleri (genel çatı)	5.5	0	0	1	35	0	None	650	6	0	0	1
+1342	K3	powhatan	Powhatan Konfederasyonu (Tsenacomoco)	5.5	7	3	1	17	88482	1525	145	4	0	0	0
+1343	K3	metis	Métis Ulusu	5.5	8	3	2	11	135789	1875	69	5	1	0	0
+1344	K3	tiwanaku	Tiwanaku Devleti	5.5	0	0	1	35	0	None	650	5	0	0	0
+1345	K3	komanci	Komançi (Comanchería)	5.5	7	3	1	15	91914	1750	125	9	0	0	1
+1346	K3	pyu-sehir-devletleri	Pyu Şehir Devletleri	5.4	0	0	1	35	0	None	631	6	0	0	0
+1347	K3	saint-domingue	Fransız Saint-Domingue	5.4	7	3	1	14	105132	1700	107	7	0	0	0
+1348	K3	finlandiya	Finlandiya Cumhuriyeti	5.4	0	0	19	3	0	None	6	29	12	2	2
+1349	K3	uxmal	Uxmal (Puuc) Devleti	5.3	7	3	1	14	105132	800	107	3	0	0	0
+1350	K3	naqada-kultur	Naqada Kültürü (Yukarı Mısır)	5.3	0	0	1	34	0	None	630	2	0	0	0
+1351	K3	oranj	Oranj Hür Devleti (Oranje Vrijstaat)	5.3	7	3	4	10	98014	1875	48	12	1	1	3
+1352	K3	vollayta-kralligi	Vollayta (Wolaita) Krallığı	5.3	0	0	1	34	0	None	613	4	0	0	0
+1353	K3	sidamo-kralliklari	Sidamo Krallıkları	5.3	0	0	1	34	0	None	616	3	0	0	0
+1354	K3	macaristan-naiplik	Macaristan (1918 Sonrası: Cumhuriyet → Naiplik)	5.3	0	0	19	3	0	None	5	49	24	0	1
+1355	K3	uruk-erken-hanedan	Uruk Şehir Devleti (Erken Hanedan; Gılgameş'ten Lugalzagesi'ye)	5.2	0	0	7	22	0	None	266	6	2	0	0
+1356	K3	kyrene	Kyrene (Kirene) Devleti	5.2	0	0	2	32	0	None	535	16	0	0	0
+1357	K3	arua	Aruã (Marajó)	5.2	0	0	1	32	0	None	555	10	0	0	0
+1358	K3	gronland-dan	Grönland (Danimarka'ya bağlı; 1953 anayasa; 1979 Home Rule)	5.2	7	3	1	14	79910	1825	109	9	0	0	1
+1359	K3	filistin-pentapolis	Filisti Şehir Devletleri	5.2	0	0	1	33	0	None	571	6	0	0	0
+1360	K3	karniola-dukaligi	Karniola Dükalığı	5.2	0	0	1	32	0	None	554	8	0	0	0
+1361	K3	arnavutluk-osmanli	Osmanlı Arnavutluğu (İşkodra/Yanya/Manastır/Kosova sancak ve vilâyetleri)	5.2	0	0	5	27	0	None	375	17	4	0	1
+1362	K3	nurnberg-imparatorluk-sehri	Nürnberg Özgür İmparatorluk Şehri	5.1	0	0	1	33	0	None	587	2	0	0	0
+1363	K3	svazi	Svazi Krallığı	5.1	7	3	1	13	100665	1825	88	5	0	0	0
+1364	K3	silahara	Silahara (Konkan) Hanedanı	5.1	0	0	2	31	0	None	500	7	1	0	0
+1365	K3	sirbistan-eyaleti	Osmanlı Sırbistan'ı (Doğrudan İdare Dönemi)	5.1	0	0	5	26	0	None	345	12	5	1	13
+1366	K3	tonga-kralligi	Tonga Krallığı	5.1	7	3	1	12	103040	1850	78	8	0	0	0
+1367	K3	odris	Odris (Trakya) Krallığı	5.1	0	0	2	31	0	None	525	12	0	0	0
+1368	K3	bosna-eyaleti	Osmanlı Bosna'sı (sancak → 1580 eyalet → 1866 vilâyet)	5.1	0	0	4	28	0	None	415	19	3	0	3
+1369	K3	palmares	Palmares Quilombo Devleti	5.1	8	3	1	11	109662	1650	64	11	0	0	0
+1370	K3	rouran	Rouran Kağanlığı	5.0	0	0	10	17	0	None	150	12	3	0	0
+1371	K3	girit-venedik	Girit (Candia) Krallığı - Venedik	5.0	0	0	2	30	0	None	465	12	1	0	4
+1372	K3	cekoslovakya	Çekoslovakya Cumhuriyeti	5.0	0	0	18	3	0	None	5	46	13	0	2
+1373	K3	pala	Pâla Hanedanı (Bengal-Bihar)	5.0	0	0	4	26	0	None	370	16	1	0	1
+1374	K3	avignon-venaissin	Avignon-Comtat Venaissin (Papalık eksklavı)	4.9	0	0	1	31	0	None	517	5	0	0	0
+1375	K3	zulu-kralligi	Zulu Krallığı	4.9	7	3	1	11	98014	1825	63	10	0	0	2
+1376	K3	aleut	Aleut (Unangax̂)	4.9	0	0	1	31	0	None	503	7	0	0	0
+1377	K3	guria-prensligi	Guria (Güryel) Prensliği	4.9	0	0	5	25	0	None	321	7	2	1	3
+1378	K3	augsburg-imparatorluk-sehri	Augsburg Özgür İmparatorluk Şehri	4.9	0	0	1	32	0	None	530	2	0	0	0
+1379	K3	galata-pera	Galata (Pera) Ceneviz Kolonisi	4.9	0	0	8	19	0	None	186	5	1	1	11
+1380	K3	elymais	Elymais Krallığı	4.9	0	0	4	26	0	None	370	5	1	0	0
+1381	K3	kaffa-kralligi	Kaffa Krallığı	4.9	0	0	1	31	0	None	507	5	0	0	0
+1382	K3	ek-balam	Ek' Balam Krallığı	4.9	7	3	1	11	105132	775	70	2	0	0	0
+1383	K3	avustralya	Avustralya Milletler Topluluğu	4.9	0	0	16	6	0	None	22	33	9	0	1
+1384	K3	tuyuhun	Tuyuhun (Tuguhun) Hanlığı	4.9	0	0	4	26	0	None	350	19	1	0	0
+1385	K3	skit-krallik	İskit (Pontus Bozkırı) Devletleri	4.9	0	0	1	31	0	None	500	5	0	0	0
+1386	K3	midilli-polis	Midilli (Mytilene) Şehir Devleti	4.8	0	0	1	31	0	None	505	3	0	0	0
+1387	K3	shaheinab-neolitik	Shaheinab Neolitiği (Orta Sudan)	4.8	0	0	1	31	0	None	500	3	0	0	0
+1388	K3	tatar	Tatar Konfederasyonu (Otuz/Dokuz Tatar)	4.8	0	0	1	30	0	None	486	5	0	0	0
+1389	K3	saksonya-eski	Eski Saksonya (Sakson Kabile Birliği)	4.8	0	0	1	31	0	None	504	2	0	0	0
+1390	K3	halaf-kultur	Halaf Kültürü	4.8	0	0	1	31	0	None	500	2	0	0	0
+1391	K3	valensiya-kralligi	Valensiya Krallığı (Aragon Tacı)	4.8	0	0	1	30	0	None	469	7	0	0	0
+1392	K3	ceibal	Ceibal (Seibal) Krallığı	4.8	0	0	1	30	0	None	478	5	0	0	3
+1393	K3	avusturya-cumhuriyet	Avusturya Cumhuriyeti (I. Cumhuriyet)	4.7	0	0	17	3	0	None	5	34	15	2	3
+1394	K3	tomara	Tomara (Delhi) Hanedanı	4.7	0	0	2	28	0	None	416	8	1	0	1
+1395	K3	abhazya-prensligi	Abhazya (Şervaşidze / Çaçba) Prensliği	4.7	0	0	2	28	0	None	401	13	1	0	2
+1396	K3	maori-kingitanga	Maori Krallığı (Kīngitanga)	4.7	7	3	1	11	88482	1875	65	4	0	0	0
+1397	K3	bali-kralliklari-pejeng	Bali Pejeng Krallığı	4.7	8	3	1	10	110575	1300	51	2	0	0	0
+1398	K3	anau-ia-kultur	Anau IA (Namazga öncesi/Meana evresi, Kopet Dağ)	4.7	0	0	1	30	0	None	480	2	0	0	0
+1399	K3	nebhani-umman	Nebhânîler (Umman Meliklikleri)	4.6	0	0	1	30	0	None	470	2	0	0	0
+1400	K3	mainz-elektorlugu	Mainz Başpiskoposluğu Elektörlüğü (Kurmainz)	4.6	0	0	1	29	0	None	447	5	0	0	0
+1401	K3	basuto	Basuto (Basotho) Krallığı	4.6	7	3	1	9	98014	1825	46	5	0	0	0
+1402	K3	perlak	Perlak (Peureulak) Sultanlığı	4.6	0	0	1	29	0	None	452	3	0	0	0
+1403	K3	yeke	Yeke Krallığı (Msiri)	4.5	8	3	1	8	109662	1875	35	6	0	0	0
+1404	K3	misir-erken-hanedan	Mısır Erken Hanedan Dönemi (1.-2. Hanedan)	4.5	0	0	1	29	0	None	440	4	0	0	0
+1405	K3	koeln-elektorlugu	Köln Başpiskoposluğu Elektörlüğü (Kurköln)	4.5	0	0	1	29	0	None	445	3	0	0	0
+1406	K3	hamburg-sehri	Hamburg Özgür ve Hanse Şehri	4.5	0	0	1	28	0	None	413	8	0	0	0
+1407	K3	moriori	Moriori (Chatham Adaları)	4.5	0	0	1	29	0	None	435	3	0	0	0
+1408	K3	danimarka-erken	Danimarka Kralları (Godfred dönemi, Erken Dani Krallık)	4.5	0	0	8	17	0	None	146	20	8	1	1
+1409	K3	kahuripan	Kahuripan Krallığı (Airlangga, Doğu Cava)	4.5	8	3	2	7	110575	1025	23	15	0	0	0
+1410	K3	touggourt	Tuggurt Sultanlığı (Benî Celleb)	4.5	0	0	1	29	0	None	440	2	0	0	0
+1411	K3	zheng-devleti	Zheng Devleti	4.5	0	0	1	29	0	None	431	3	0	0	0
+1412	K3	sardinya-aragon	Sardinya Krallığı (Aragon/İspanyol)	4.5	0	0	1	27	0	None	394	11	0	0	2
+1413	K3	tenuh	Tenûh (Tanûh) Konfederasyonu	4.4	0	0	1	28	0	None	430	2	0	0	0
+1414	K3	rusya-gecici-hukumet	Rusya Geçici Hükûmeti	4.4	0	0	18	0	0	None	0	13	7	1	1
+1415	K3	alamanlar	Alamanlar (Alemanni) Konfederasyonu	4.4	0	0	4	23	0	None	283	9	2	0	1
+1416	K3	mari-sakkanakku	Mari Şakkanakku Hanedanı	4.4	0	0	1	28	0	None	410	3	0	0	0
+1417	K3	wagadu-gane-erken	Wagadu (Gāne) — Erken Dönem	4.4	0	0	1	27	0	None	375	11	0	0	1
+1418	K3	svaneti	Svaneti Prensliği	4.3	0	0	1	27	0	None	395	5	0	0	0
+1419	K3	ermenistan-yervantuni	Yervandit (Orontid) Ermenistan	4.3	0	0	1	27	0	None	400	4	0	0	0
+1420	K3	mitanni	Mitanni (Hanigalbat) Krallığı	4.3	0	0	5	21	0	None	240	8	0	0	0
+1421	K3	puerto-riko	Porto Riko (ABD yönetimi → Commonwealth 1952-07-25)	4.3	7	3	1	7	105132	1900	24	8	0	0	0
+1422	K3	norvec	Norveç Krallığı (bağımsız)	4.3	0	0	14	6	0	None	18	21	9	4	4
+1423	K3	taranto-prensligi	Taranto Prensliği	4.3	0	0	1	27	0	None	377	8	0	0	0
+1424	K3	awan	Awan Krallığı (Elam, Erken Elam)	4.3	0	0	1	27	0	None	400	3	0	0	0
+1425	K3	amerikan-samoasi	Amerikan Samoası	4.3	8	3	1	7	108448	1900	23	6	0	0	0
+1426	K3	suve-emirligi	Şüve (Shoa) Mahzûmî Emirliği	4.3	0	0	1	27	0	None	389	4	0	0	0
+1427	K3	ba-devleti	Ba Devleti (巴)	4.3	0	0	1	27	0	None	387	4	0	0	0
+1428	K3	kamata	Kamata Krallığı	4.2	0	0	2	25	0	None	324	6	1	0	0
+1429	K3	hazar	Hazar Kağanlığı	4.2	0	0	2	24	0	None	315	10	1	1	2
+1430	K3	cac-tudun	Çaç (Taşkent) Tudunluğu	4.2	0	0	4	22	0	None	251	7	1	0	1
+1431	K3	sumra	Sumra Hanedanı (Sind)	4.2	0	0	2	25	0	None	321	6	1	0	0
+1432	K3	kis-egemenlik	Kiş Şehir Devleti ve Egemenliği (Erken Hanedan III)	4.2	0	0	3	22	0	None	266	6	0	0	0
+1433	K3	ur-1-hanedan	Ur I. Hanedanı (Kraliyet Mezarlığı dönemi)	4.2	0	0	3	22	0	None	266	3	0	0	0
+1434	K3	lubnan-emirligi	Lübnan Emirliği (Ma'noğulları · Şihaboğulları)	4.1	0	0	2	25	0	None	326	15	0	0	0
+1435	K3	aquileia-patrikligi	Aquileia Patrikhanesi (Friuli)	4.1	0	0	1	25	0	None	343	8	0	0	0
+1436	K3	kadamba-goa	Goa Kadambaları	4.1	0	0	1	26	0	None	350	6	0	0	1
+1437	K3	mogadisu-erken	Makdişu Erken Dönem Birliği (Mukri/Kahtânî öncesi sultanlık)	4.1	0	0	1	26	0	None	369	2	0	0	0
+1438	K3	kerait	Kerâyitler (Kereyid, Ong Han ülkesi)	4.1	0	0	5	19	0	None	196	8	2	0	0
+1439	K3	harfusogullari	Harfûşoğulları (Baalbek Emirliği)	4.1	0	0	1	25	0	None	329	10	0	0	2
+1440	K3	kirgiz-yenisey	Yenisey Kırgız Kağanlığı	4.1	0	0	9	12	0	None	80	8	2	0	0
+1441	K3	gdansk-kral-sehri	Gdańsk (Danzig) Kraliyet Şehri	4.0	0	0	1	25	0	None	339	4	0	0	0
+1442	K3	guney-afrika-birligi	Güney Afrika Birliği	4.0	0	0	13	5	0	None	13	18	4	0	0
+1443	K3	ppnc-guney-levant	PPNC — Çanak Öncesi Neolitik C (Güney Levant)	4.0	0	0	1	26	0	None	350	2	0	0	0
+1444	K3	rustemi	Rüstemîler	4.0	0	0	7	16	0	None	132	20	2	0	0
+1445	K3	chutiya	Chutiya Krallığı	4.0	0	0	1	24	0	None	314	8	0	0	0
+1446	K3	umma-erken-hanedan	Umma Şehir Devleti (Erken Hanedan; Lugalzagesi)	4.0	0	0	4	20	0	None	216	5	1	0	0
+1447	K3	hanse-birligi	Hanse Birliği (Lübeck önderliğinde)	3.9	0	0	1	24	0	None	311	8	0	0	0
+1448	K3	almanya-muttefik-isgali	Almanya — Müttefik İşgal İdaresi	3.9	0	0	16	0	0	None	0	14	4	0	0
+1449	K3	mehrgarh-neolitik	Mehrgarh Neolitiği (Kaççi Ovası, Belucistan)	3.9	0	0	1	25	0	None	326	3	0	0	0
+1450	K3	kaabu	Kaabu (Gabu) İmparatorluğu	3.9	0	0	1	25	0	None	330	2	0	0	0
+1451	K3	tbmm-turkiye	Türkiye Büyük Millet Meclisi Hükûmeti	3.9	0	0	14	2	0	None	3	42	14	12	128
+1452	K3	alman-konfederasyonu	Alman Konfederasyonu (Deutscher Bund)	3.9	0	0	10	10	0	None	51	16	3	1	2
+1453	K3	dendi	Dendi Krallığı	3.9	0	0	1	24	0	None	310	5	0	0	0
+1454	K3	kafkas-arnavutlugu-krallik	Kafkas Arnavutluğu (Albania) Krallığı	3.9	0	0	1	24	0	None	317	3	0	0	0
+1455	K3	sistan-mihribani	Mihribânîler (Sistan Melikleri)	3.9	0	0	1	24	0	None	307	5	0	0	0
+1456	K3	bima-sultanligi	Bima Sultanlığı	3.8	0	0	1	24	0	None	303	5	0	0	0
+1457	K3	kraliyet-prusyasi	Kraliyet (Polonya) Prusyası	3.8	0	0	1	24	0	None	306	4	0	0	0
+1458	K3	senusi	Senûsî Tarikatı (Senûsiyye)	3.8	0	0	8	13	0	None	86	31	12	0	0
+1459	K3	guney-xiongnu	Güney Xiongnu (Han vasalı)	3.8	0	0	4	18	0	None	168	3	1	0	0
+1460	K3	miken	Miken (Mykene) Saray Devletleri	3.8	0	0	1	24	0	None	300	4	0	0	0
+1461	K3	hayasa-azzi	Hayaşa-Azzi Konfederasyonu	3.8	0	0	1	24	0	None	300	4	0	0	0
+1462	K3	deheubarth	Deheubarth Krallığı (Güney Galler)	3.8	0	0	1	23	0	None	277	9	0	0	0
+1463	K3	taino-seflikleri	Taíno Şeflikleri (Cacicazgos)	3.8	0	0	1	24	0	None	300	3	0	0	0
+1464	K3	mauretania-krallik	Mauretania Krallığı (Mauri)	3.7	0	0	5	17	0	None	149	9	2	0	0
+1465	K3	sili-kaptanligi	Şili Genel Kaptanlığı	3.7	0	0	1	23	0	None	277	8	0	0	1
+1466	K3	erken-hartum	Erken Hartum Mezolitiği (Orta Sudan)	3.7	0	0	1	24	0	None	300	2	0	0	0
+1467	K3	kebbi	Kebbi Krallığı	3.7	0	0	1	23	0	None	289	4	0	0	0
+1468	K3	vedday-sultanligi	Vedây (Wadai/Ouaddaï) Sultanlığı	3.7	0	0	1	23	0	None	274	8	0	0	0
+1469	K3	irlanda-serbest-devlet	İrlanda Serbest Devleti	3.7	0	0	14	1	0	None	1	22	7	1	1
+1470	K3	essex	Essex (Doğu Sakson) Krallığı	3.7	0	0	1	24	0	None	298	2	0	0	0
+1471	K3	tekrur-kralligi	Tekrûr Krallığı (Senegal vadisi)	3.7	0	0	1	23	0	None	281	5	0	0	0
+1472	K3	vakataka	Vakataka Hanedanı	3.7	0	0	1	23	0	None	285	4	0	0	1
+1473	K3	panama-cumhuriyeti	Panama Cumhuriyeti	3.7	0	0	11	6	0	None	20	17	4	0	0
+1474	K3	evfat	Evfât (İfat) Emirliği	3.7	0	0	5	16	0	None	130	16	6	1	1
+1475	K3	denyanke	Denyanke (Denianke) Krallığı — Futa Toro	3.7	0	0	1	22	0	None	264	8	0	0	1
+1476	K3	qiuchi	Qiuchi (Chouchi, 仇池) / Wuxing Yang krallığı	3.6	0	0	1	22	0	None	257	8	0	0	0
+1477	K3	romanya	Romanya	3.6	0	0	11	6	0	None	22	17	9	5	41
+1478	K3	hamat	Hamat Krallığı	3.6	0	0	1	23	0	None	280	2	0	0	0
+1479	K3	litvanya	Litvanya Cumhuriyeti	3.6	0	0	13	3	0	None	5	27	15	0	0
+1480	K3	kuba-cumhuriyeti	Küba Cumhuriyeti	3.6	0	0	10	6	0	None	21	20	6	0	0
+1481	K3	yaroslavl-knezligi	Yaroslavl Knezliği	3.6	0	0	1	22	0	None	245	9	0	0	0
+1482	K3	sealand-1	Birinci Deniz Ülkesi Hanedanı	3.5	0	0	1	22	0	None	257	5	0	0	0
+1483	K3	lohara	Lohara Hanedanı (Keşmir)	3.5	0	0	3	18	0	None	169	17	3	0	0
+1484	K3	arnavutluk-bagimsiz	Arnavutluk Prensliği (Bağımsız)	3.5	0	0	11	5	0	None	11	27	11	1	4
+1485	K3	lamuri	Lamuri (Ilamuridesam / Lan-wu-li)	3.5	0	0	1	22	0	None	256	3	0	0	0
+1486	K3	phayao	Phayao	3.5	0	0	1	21	0	None	242	6	0	0	0
+1487	K3	pavia-komunu	Pavia Komünü	3.5	0	0	1	22	0	None	259	2	0	0	0
+1488	K3	trinh-lordlari	Trịnh Lordları (Đàng Ngoài)	3.4	0	0	1	21	0	None	241	5	0	0	1
+1489	K3	alania-krallik	Alan (Alania) Krallığı (Kuzey Kafkasya)	3.4	0	0	1	21	0	None	240	5	0	0	0
+1490	K3	esnunna	Esnunna Krallığı	3.4	0	0	1	21	0	None	238	5	0	0	0
+1491	K3	pecenek-konfederasyonu	Peçenek Konfederasyonu	3.4	0	0	1	21	0	None	233	6	0	0	1
+1492	K3	yeni-fransa	Yeni Fransa (Nouvelle-France)	3.4	0	0	1	21	0	None	229	7	0	0	1
+1493	K3	isin	Isin Krallığı (I. Hanedan)	3.4	0	0	1	21	0	None	223	8	0	0	0
+1494	K3	suriye-lubnan-mandasi	Fransız Suriye-Lübnan Manda İdaresi	3.4	0	0	12	2	0	None	3	27	10	3	6
+1495	K3	azcapotzalco-tepanek	Azcapotzalco (Tepanekler)	3.4	0	0	2	19	0	None	198	2	1	0	0
+1496	K3	estonya	Estonya Cumhuriyeti	3.3	0	0	12	3	0	None	5	28	10	0	0
+1497	K3	tarumanagara	Tarumanagara	3.3	0	0	1	20	0	None	219	7	0	0	0
+1498	K3	derbent-hasimi-emirligi	Derbend (Bâbülebvâb) Hâşimî Emirliği	3.3	0	0	2	19	0	None	196	17	0	0	0
+1499	K3	manna	Manna (Mannea) Krallığı	3.3	0	0	1	21	0	None	229	4	0	0	0
+1500	K3	capua-prensligi	Capua Prensliği (Lombard ve Norman)	3.3	0	0	1	21	0	None	235	2	0	0	0
+1501	K3	herodes-krallik	Herodes Hanedanı Krallığı (Roma vasalı)	3.3	0	0	4	16	0	None	129	9	1	0	0
+1502	K3	kuveyt	Kuveyt (Sabah Şeyhliği)	3.3	0	0	2	18	0	None	171	14	1	1	2
+1503	K3	letonya	Letonya Cumhuriyeti	3.3	0	0	11	3	0	None	5	27	8	0	0
+1504	K3	kefe-gazaria	Ceneviz Gazaria (Kefe)	3.3	0	0	1	20	0	None	209	7	0	0	0
+1505	K3	palmira	Palmira (Odaenathus-Zenobia) İmparatorluğu	3.3	0	0	10	5	0	None	13	14	5	2	4
+1506	K3	ruperts-land	Rupert Toprakları (Hudson Körfezi Şirketi)	3.3	0	0	1	19	0	None	200	10	0	0	1
+1507	K3	lihtenstayn	Lihtenştayn Prensliği	3.3	0	0	1	20	0	None	204	8	0	0	0
+1508	K3	kibris-venedik	Kıbrıs - Venedik İdaresi	3.2	0	0	5	12	0	None	82	9	3	0	4
+1509	K3	auris-masties	Aurès Krallığı (Masties, Iabdas, Dihya/Kâhine)	3.2	0	0	1	20	0	None	218	3	0	0	0
+1510	K3	kevkev-erken	Kevkev (Gao) — Erken Dönem	3.2	0	0	1	20	0	None	208	5	0	0	0
+1511	K3	peloponnes-birligi	Peloponnes Birliği	3.2	0	0	2	19	0	None	184	13	0	0	0
+1512	K3	pan-pan	Pan Pan	3.2	0	0	1	20	0	None	211	3	0	0	0
+1513	K3	habbari	Habbârî (Hebbârî) Emirliği — Mansûre / Sind	3.2	0	0	3	17	0	None	149	5	2	0	0
+1514	K3	indo-grek	Hint-Grek (Indo-Greek) Krallıkları	3.2	0	0	1	19	0	None	189	9	0	0	0
+1515	K3	baban-emirligi	Bâbân Emirliği (Babanzâdeler)	3.1	0	0	1	18	0	None	181	11	0	0	1
+1516	K3	odoakar	Odoakar'ın İtalya Krallığı	3.1	0	0	9	6	0	None	17	30	5	0	2
+1517	K3	bhauma-kara	Bhauma-Kara Hanedanı	3.1	0	0	1	19	0	None	200	3	0	0	0
+1518	K3	tekrur-erken	Tekrûr Krallığı — Erken Dönem	3.1	0	0	1	19	0	None	199	2	0	0	0
+1519	K3	sailodbhava	Sailodbhava Hanedanı	3.1	0	0	1	19	0	None	190	4	0	0	0
+1520	K3	zubeyri	Abdullah b. Zubeyr Hilafeti (Mekke)	3.1	0	0	10	4	0	None	9	13	7	0	0
+1521	K3	mihranid-gardman	Mihranidler (Gardman/Arran)	3.0	0	0	1	19	0	None	192	2	0	0	0
+1522	K3	nordmark	Kuzey Mark (Nordmark / Sakson Doğu Markı)	3.0	0	0	1	19	0	None	192	2	0	0	0
+1523	K3	vichy-fransasi	Fransız Devleti (Vichy)	3.0	0	0	12	0	0	None	0	16	6	0	0
+1524	K3	mancukuo	Mançukuo	3.0	0	0	12	0	0	None	0	14	5	0	0
+1525	K3	kalingga-holing	Kalingga (Holing)	3.0	0	0	1	18	0	None	178	5	0	0	1
+1526	K3	on-uc-koloni	On Üç İngiliz Kolonisi	3.0	0	0	1	18	0	None	169	8	0	0	0
+1527	K3	aitolia-birligi	Aitolia Birliği	3.0	0	0	1	18	0	None	178	4	0	0	0
+1528	K3	mangkunegaran	Mangkunegaran Prensliği (Surakarta)	3.0	0	0	1	18	0	None	166	8	0	0	0
+1529	K3	guarani-misyonlari	Guaraní Cizvit Misyonları (Otuz Pueblo)	3.0	0	0	1	17	0	None	158	11	0	0	0
+1530	K3	uyuni	Uyûnîler	2.9	0	0	1	17	0	None	160	9	0	0	1
+1531	K3	turkiye-cumhuriyeti	Türkiye Cumhuriyeti	2.9	0	0	12	0	0	None	0	37	8	0	1
+1532	K3	jeitun-kultur	Jeitun Kültürü (Kopet Dağ, Türkmenistan)	2.9	0	0	1	18	0	None	172	4	0	0	0
+1533	K3	dian	Dian Krallığı (Yunnan)	2.9	0	0	1	18	0	None	170	4	0	0	0
+1534	K3	insubres-kabile-devleti	Insubres Kelt Birliği	2.9	0	0	1	18	0	None	178	2	0	0	0
+1535	K3	suud-ucuncu	III. Suûdî Devleti (Necid ve Hicaz Sultanlığı)	2.9	0	0	8	6	0	None	21	20	6	2	4
+1536	K3	vasconia	Vasconia Dükalığı	2.9	0	0	1	18	0	None	176	2	0	0	0
+1537	K3	somavamsi	Somavamsi Hanedanı (Kosala-Utkala)	2.9	0	0	1	17	0	None	160	6	0	0	0
+1538	K3	sahra-sanhaca	Sahra Sanhâceleri / Evdeguşt Emirliği	2.9	0	0	1	18	0	None	165	4	0	0	0
+1539	K3	vishnukundina	Vişnukundina Hanedanı	2.9	0	0	2	16	0	None	131	6	1	0	0
+1540	K3	beloozero-knezligi	Beloozero Knezliği	2.8	0	0	1	17	0	None	151	8	0	0	0
+1541	K3	hicaz-kralligi	Hicaz Krallığı (Şerif Hüseyin)	2.8	0	0	9	4	0	None	7	22	6	2	15
+1542	K3	mogolistan-halk-cumhuriyeti	Moğolistan Halk Cumhuriyeti	2.8	0	0	11	0	0	None	0	15	3	0	0
+1543	K3	galicia-kralligi	Galiçya Krallığı	2.8	0	0	1	17	0	None	161	4	0	0	2
+1544	K3	vesali-chandra	Vesali (Chandra Hanedanı, Arakan)	2.8	0	0	1	18	0	None	169	2	0	0	0
+1545	K3	susu-kralligi	Susu (Sosso) Krallığı	2.8	0	0	1	17	0	None	159	4	0	0	0
+1546	K3	annazi	Annâzîler	2.8	0	0	2	15	0	None	126	21	0	0	0
+1547	K3	cape-hollanda	Hollanda Kap Kolonisi	2.8	0	0	1	16	0	None	143	9	0	0	0
+1548	K3	sobrarbe-ribagorza	Sobrarbe-Ribagorza Kontluklari	2.8	0	0	1	18	0	None	163	2	0	0	0
+1549	K3	taberistan-zeydi	Taberistan Zeydileri (Aleviler) — I. donem	2.8	0	0	6	8	0	None	36	11	3	0	0
+1550	K3	kidarit	Kidarit Hunlar	2.7	0	0	4	12	0	None	77	7	1	0	0
+1551	K3	trablus-benihazrun	Benî Hazrun (Trablus) Emirliği	2.7	0	0	1	17	0	None	145	5	0	0	0
+1552	K3	rusya-federasyonu	Rusya Federasyonu	2.7	0	0	11	0	0	None	0	20	7	0	0
+1553	K3	epir	Epir (Molossia) Krallığı	2.7	0	0	1	16	0	None	139	7	0	0	0
+1554	K3	lbk-szederkeny	Formatif/Erken LBK ve Vinča-Ražište karışık Neolitik (Transdanubia)	2.7	0	0	1	17	0	None	145	4	0	0	0
+1555	K3	torino-markizligi	Torino (Arduinik) Markizliği	2.7	0	0	1	17	0	None	151	2	0	0	0
+1556	K3	uruk-gec-kultur	Geç Uruk Kültürü (Uruk IV–III, yazının ortaya çıkışı)	2.7	0	0	1	17	0	None	150	2	0	0	0
+1557	K3	delmatai-federasyon	Delmatai (Dalmatlar) Federasyonu	2.7	0	0	1	17	0	None	148	2	0	0	0
+1558	K3	arvanid-sancagi	Arvanid Sancağı (Arnavut-ili)	2.7	0	0	2	15	0	None	122	12	0	0	0
+1559	K3	isin-2	Isin II. Hanedan (Babil, Nabukudurusur I)	2.7	0	0	1	16	0	None	129	8	0	0	0
+1560	K3	kalmuk-hanligi	Kalmuk Hanlığı (Volga)	2.6	0	0	1	16	0	None	139	4	0	0	0
+1561	K3	hirvat-dukalik	Hırvat Dükalığı (Dalmaçya, Trpimirović öncesi ve Trpimirović)	2.6	0	0	2	14	0	None	107	7	1	0	0
+1562	K3	lepenski-vir-trapez	Lepenski Vir — trapez yapılı Mezolitik-Neolitik geçiş evresi	2.6	0	0	1	17	0	None	145	2	0	0	0
+1563	K3	bagdat-memlukleri	Bağdat Memlükleri (Eyüplü–Kölemen Hanedanı)	2.6	0	0	1	15	0	None	127	8	0	0	0
+1564	K3	varsova-dukaligi	Varşova Büyük Dukalığı	2.6	0	0	8	4	0	None	8	10	2	1	5
+1565	K3	verona-scaliger	Verona (Della Scala) Signoria'sı	2.6	0	0	1	15	0	None	125	8	0	0	0
+1566	K3	septimania-gotia	Septimania / Gotia Markizligi	2.6	0	0	1	16	0	None	141	2	0	0	0
+1567	K3	kusan-sasani	Kuşano-Sasani Krallığı (Kuşanşahlar)	2.6	0	0	1	16	0	None	130	5	0	0	0
+1568	K3	akwamu	Akwamu Devleti	2.6	0	0	1	16	0	None	131	4	0	0	0
+1569	K3	nassau	Nassau Dükalığı	2.6	0	0	4	11	0	None	60	12	1	0	0
+1570	K3	babek-hurremi	Bâbek'in Hürremî isyanı (Bezz, Azerbaycan)	2.6	0	0	6	6	0	None	22	11	3	0	0
+1571	K3	friz-krallik	Frizya Krallığı (Radbod)	2.5	0	0	1	16	0	None	134	2	0	0	0
+1572	K3	transkafkasya	Transkafkasya (Komiserlik → Seym → Demokratik Federatif Cumhuriyet)	2.5	0	0	9	1	0	None	1	16	3	1	7
+1573	K3	louisiana	Louisiana (Fransız/İspanyol)	2.5	0	0	1	15	0	None	121	6	0	0	2
+1574	K3	malta-kolonisi	Malta (İngiliz Koruması / Taç Kolonisi)	2.5	0	0	1	15	0	None	123	5	0	0	0
+1575	K3	visconti-signoria	Visconti Signoria'sı (Milano)	2.5	0	0	1	15	0	None	118	7	0	0	0
+1576	K3	budjak-ordasi	Bucak (Budjak) Tatar Ordası	2.5	0	0	1	15	0	None	115	8	0	0	3
+1577	K3	mecklenburg-schwerin	Mecklenburg-Schwerin (Büyük Dükalık)	2.5	0	0	1	14	0	None	108	11	0	0	0
+1578	K3	mecklenburg-strelitz	Mecklenburg-Strelitz (Büyük Dükalık)	2.5	0	0	1	14	0	None	108	11	0	0	0
+1579	K3	iskodra-pasaligi	İşkodra Paşalığı (Buşatlılar)	2.5	0	0	3	12	0	None	75	12	2	0	0
+1580	K3	pallars	Pallars Kontluklari	2.5	0	0	1	16	0	None	128	2	0	0	0
+1581	K3	vaspurakan-kralligi	Vaspurakan Ermeni Krallığı (Artsruni)	2.5	0	0	1	15	0	None	113	7	0	0	0
+1582	K3	misir-sultanligi	Mısır Sultanlığı (İngiliz Himayesi)	2.5	0	0	8	4	0	None	8	15	2	0	1
+1583	K3	orta-gurcistan-bagrati	Orta Gürcistan (Kartli) Bagratlı Krallığı (Kuropalat Bagratlıları)	2.5	0	0	1	15	0	None	120	4	0	0	0
+1584	K3	saksonya-weimar	Saxe-Weimar-Eisenach (Büyük Dükalık)	2.5	0	0	1	14	0	None	105	11	0	0	0
+1585	K3	sabah-emirligi	Sabah Emirliği (Kuveyt)	2.5	0	0	1	15	0	None	119	4	0	0	0
+1586	K3	gurcistan-demokratik-cumhuriyeti	Gürcistan Demokratik Cumhuriyeti	2.5	0	0	8	2	0	None	3	20	6	1	2
+1587	K3	teispid-pers	Teispid Pers Krallığı	2.5	0	0	1	15	0	None	125	2	0	0	0
+1588	K3	kalabhra	Kalabhra Hanedanı (Tamil ülkesi)	2.4	0	0	2	13	0	None	90	4	1	0	0
+1589	K3	celili-musul	Celîlîler (Musul Paşalığı Yerli Hanedanı)	2.4	0	0	1	14	0	None	108	6	0	0	1
+1590	K3	cizre-emirligi	Cizre Emirliği (Cizre beyleri)	2.4	0	0	1	15	0	None	119	2	0	0	0
+1591	K3	frankfurt-serbest-sehri	Frankfurt Serbest Şehri	2.4	0	0	4	10	0	None	51	6	1	0	0
+1592	K3	sailendra	Sailendra Hanedanı	2.4	0	0	2	12	0	None	78	10	1	0	0
+1593	K3	hasmoni	Hasmoni Devleti (Yahudiye)	2.4	0	0	1	14	0	None	106	5	0	0	0
+1594	K3	selanik-kralligi	Latin Selânik Krallığı	2.4	0	0	6	6	0	None	19	12	2	1	4
+1595	K3	gambiya-kolonisi	İngiliz Gambiyası	2.4	0	0	1	14	0	None	107	4	0	0	0
+1596	K3	kamag-mogol	Kamag Moğol (Cengiz öncesi Moğol Hanlığı)	2.3	0	0	2	12	0	None	76	10	1	0	0
+1597	K3	wu-devleti	Wu Devleti (吳, Gou Wu)	2.3	0	0	1	15	0	None	112	2	0	0	0
+1598	K3	filipin-commonwealth	Filipinler Milletler Topluluğu (Commonwealth)	2.3	0	0	9	0	0	None	0	16	4	0	0
+1599	K3	oniki-ada-italyan	İtalya'nın Oniki Ada İşgali	2.3	0	0	6	5	0	None	11	13	3	1	36
+1600	K3	chenla-toprak	Toprak Chenla (Land Chenla)	2.3	0	0	1	13	0	None	96	5	0	0	0
+1601	K3	cerrahi	Cerrâhîler (Tay, Remle Emirliği)	2.2	0	0	1	13	0	None	92	6	0	0	1
+1602	K3	janggala	Janggala	2.2	0	0	1	13	0	None	94	5	0	0	0
+1603	K3	sofene	Sofene (Tsopk) Krallığı	2.2	0	0	1	13	0	None	96	4	0	0	0
+1604	K3	padova-carrara	Padova (Carrara) Signoria'sı	2.2	0	0	1	13	0	None	87	8	0	0	1
+1605	K3	belarus	Belarus Cumhuriyeti	2.2	0	0	9	0	0	None	0	9	1	0	0
+1606	K3	dukagin	Dukagin (Dukagjini) Prensliği	2.2	0	0	1	13	0	None	92	5	0	0	2
+1607	K3	kaheti-hereti-kralligi	Kaheti-Hereti Krallığı	2.2	0	0	1	13	0	None	94	4	0	0	0
+1608	K3	munkizogullari	Şeyzer Münkızoğulları Emirliği	2.2	0	0	2	12	0	None	76	14	0	0	1
+1609	K3	jorvik	Jorvik (Viking York) Krallığı	2.2	0	0	1	13	0	None	88	6	0	0	0
+1610	K3	seminole	Seminole	2.2	0	0	1	13	0	None	83	8	0	0	0
+1611	K3	chenla-su	Su Chenla (Water Chenla)	2.2	0	0	1	13	0	None	96	2	0	0	0
+1612	K3	wiman-joseon	Wiman Joseon	2.2	0	0	1	13	0	None	86	5	0	0	0
+1613	K3	dulefi	Dülefîler (Delefîler / Dulafidler)	2.1	0	0	2	12	0	None	72	12	0	0	0
+1614	K3	katar	Katar (Âl Sânî Şeyhliği)	2.1	0	0	2	10	0	None	55	14	1	1	1
+1615	K3	eyyubi-meyyafarikin	Meyyâfârikîn Eyyûbîleri (Cebel ve Sincar kolu)	2.1	0	0	1	12	0	None	75	9	0	0	0
+1616	K3	xianbei	Xianbei Konfederasyonu (Tanşihuai)	2.1	0	0	1	12	0	None	80	6	0	0	0
+1617	K3	parsua	Parsua (Parsumaş) Krallığı	2.1	0	0	1	13	0	None	90	2	0	0	0
+1618	K3	argun	Argunlar (Kandehar, sonra Sind)	2.1	0	0	1	12	0	None	76	7	0	0	0
+1619	K3	irak-kralligi	Irak Krallığı (Faysal I, İngiliz Mandası)	2.1	0	0	7	2	0	None	2	19	3	1	2
+1620	K3	utigur	Utigurlar (Utigur Hun-Bulgar Birliği)	2.1	0	0	1	12	0	None	77	6	0	0	0
+1621	K3	tarsus-emirlik	Tarsus Tuğur Emirliği	2.1	0	0	1	13	0	None	87	2	0	0	0
+1622	K3	gauda-shashanka	Gauda (Shashanka) Krallığı	2.1	0	0	3	9	0	None	47	6	2	0	0
+1623	K3	shewa	Şewa Krallığı (Menelik öncesi)	2.1	0	0	1	12	0	None	76	6	0	0	0
+1624	K3	samos-prensligi	Samos Prensliği	2.1	0	0	1	12	0	None	80	4	0	0	1
+1625	K3	onogur	Onogur Konfederasyonu	2.1	0	0	1	12	0	None	80	4	0	0	0
+1626	K3	rio-de-la-plata-valiligi	Río de la Plata Genel Valiliği	2.0	0	0	3	8	0	None	34	9	1	0	0
+1627	K3	gazneli-lahor	Gaznelilerin Lahor Kolu	2.0	0	0	4	7	0	None	29	7	2	0	0
+1628	K3	ammarogullari	Ammâroğulları (Trablusgarp)	2.0	0	0	1	12	0	None	74	6	0	0	0
+1629	K3	delos-birligi	Delos (Atina Deniz) Birliği	2.0	0	0	1	12	0	None	74	6	0	0	0
+1630	K3	lombard-birligi	Lombard Birliği (Lega Lombarda)	2.0	0	0	1	13	0	None	83	2	0	0	0
+1631	K3	mogolistan	Moğolistan (Bogd Hanlık)	2.0	0	0	5	5	0	None	12	7	2	0	0
+1632	K3	madagaskar-fransiz	Fransız Madagaskarı	2.0	0	0	4	7	0	None	27	5	1	0	0
+1633	K3	gane	Gāne (Gana) Devleti	2.0	0	0	1	12	0	None	76	3	0	0	1
+1634	K3	natal-kolonisi	Natal Kolonisi	2.0	0	0	1	11	0	None	67	7	0	0	0
+1635	K3	tebai-11-hanedan	Tebai 11. Hanedan (birlesme oncesi)	2.0	0	0	1	11	0	None	70	5	0	0	0
+1636	K3	ermenistan-demokratik-cumhuriyeti	Ermenistan Demokratik Cumhuriyeti	2.0	0	0	7	2	0	None	2	21	6	0	8
+1637	K3	khayaravala-japila	Khayaravala Hanedanı (Japila, Shahabad)	1.9	0	0	1	11	0	None	65	5	0	0	0
+1638	K3	vinca-kultur	Vinča Kültürü (Belo Brdo dizisi)	1.9	0	0	1	12	0	None	72	2	0	0	0
+1639	K3	memuni-harezm	Me'mûnîler (Gürgenç Hârezmşahları)	1.9	0	0	4	6	0	None	22	7	1	0	0
+1640	K3	denia	Daniye Taifesi (Mucahid)	1.9	0	0	1	11	0	None	62	6	0	0	0
+1641	K3	ukrayna-halk-cumhuriyeti	Ukrayna Halk Cumhuriyeti	1.9	0	0	6	2	0	None	3	27	3	0	0
+1642	K3	cebel-i-lubnan-mutasarrifligi	Cebel-i Lübnan Mutasarrıflığı	1.9	0	0	1	10	0	None	54	11	0	0	1
+1643	K3	altava-mauro-roma	Altava (Mauro-Roma) Krallığı	1.9	0	0	1	11	0	None	70	2	0	0	0
+1644	K3	afrasiyabiler	Afrâsiyâblar (Afrâsiyâboğulları, Basra)	1.9	0	0	1	10	0	None	56	9	0	0	0
+1645	K3	suriye-arap-kralligi	Suriye Arap Krallığı (Faysal)	1.9	0	0	6	2	0	None	2	7	3	2	3
+1646	K3	anhalt-dukaligi	Anhalt Dükalığı	1.8	0	0	1	10	0	None	55	8	0	0	0
+1647	K3	danzig-serbest-sehri	Danzig Serbest Şehri	1.8	0	0	6	2	0	None	3	15	2	0	0
+1648	K3	basutoland	Basutoland (İngiliz Himayesi)	1.8	0	0	1	10	0	None	55	7	0	0	0
+1649	K3	fas-fransiz-himayesi	Fas Fransız Himayesi	1.8	0	0	5	5	0	None	11	11	3	0	0
+1650	K3	kaqchikel-kralligi	Kaqchikel (Cakchiquel) Krallığı	1.8	0	0	1	10	0	None	54	7	0	0	0
+1651	K3	aiz	Âiz Emirliği (Ebhâ / Asîr)	1.8	0	0	6	1	0	None	1	6	1	1	6
+1652	K3	izlanda	İzlanda	1.8	0	0	5	3	0	None	5	15	2	0	0
+1653	K3	izmir-haclisi	İzmir Haçlı İttifakı (Hospitaller İzmir)	1.8	0	0	1	10	0	None	58	4	0	0	4
+1654	K3	guney-saray-nanbokucho	Güney Saray (Yoshino, Nanboku-chō)	1.8	0	0	1	10	0	None	56	5	0	0	0
+1655	K3	italyan-dogu-afrikasi	İtalyan Doğu Afrikası	1.8	0	0	7	0	0	None	0	17	3	0	0
+1656	K3	samo-devleti	Samo'nun Slav Krallığı	1.8	0	0	2	8	0	None	35	10	1	0	0
+1657	K3	yeni-hollanda	Yeni Hollanda	1.8	0	0	1	10	0	None	50	8	0	0	0
+1658	K3	abdulkadir	Emîr Abdülkādir Devleti	1.8	0	0	4	5	0	None	15	11	1	0	4
+1659	K3	belcika-kongo	Belçika Kongosu	1.8	0	0	4	5	0	None	15	11	1	0	0
+1660	K3	dogu-macar-kralligi	Doğu Macar Krallığı (Szapolyai / Zapolya)	1.8	0	0	4	5	0	None	15	11	2	0	0
+1661	K3	dingan-guo	Dingan Devleti (Jeongan)	1.7	0	0	1	10	0	None	53	5	0	0	0
+1662	K3	mari-lim	Mari Lim Hanedanı (Yahdun-Lim–Zimri-Lim)	1.7	0	0	1	10	0	None	49	7	0	0	0
+1663	K3	kirgiz-erken	Kırgızlar (müstakil evre, Göktürk fetret devri)	1.7	0	0	1	10	0	None	50	6	0	0	0
+1664	K3	suudi-arabistan	Suudi Arabistan Krallığı	1.7	0	0	7	0	0	None	0	14	2	0	0
+1665	K3	avusturya-ikinci-cumhuriyet	Avusturya Cumhuriyeti (II. Cumhuriyet)	1.7	0	0	7	0	0	None	0	14	3	0	0
+1666	K3	lombardiya-venedik	Lombardiya-Venedik Krallığı	1.7	0	0	1	10	0	None	51	5	0	0	3
+1667	K3	chuzan-krallik	Chūzan Krallığı (Okinawa)	1.7	0	0	1	10	0	None	57	2	0	0	0
+1668	K3	elsass-lothringen	Alsas-Loren İmparatorluk Bölgesi (Reichsland)	1.7	0	0	1	9	0	None	47	7	0	0	2
+1669	K3	sui-zheng-wang-shichong	Zheng (Wang Shichong, 鄭)	1.7	0	0	5	2	0	None	2	9	4	0	0
+1670	K3	ispanya-milliyetci	Milliyetçi İspanya (Franco, Burgos)	1.6	0	0	7	0	0	None	0	27	3	0	0
+1671	K3	irak-cumhuriyeti	Irak Cumhuriyeti (14 Temmuz 1958'den)	1.6	0	0	7	0	0	None	0	20	1	0	0
+1672	K3	sani-emirligi	Âl-i Sânî Emirliği (Katar)	1.6	0	0	1	9	0	None	42	7	0	0	1
+1673	K3	naiman	Naymanlar	1.6	0	0	5	3	0	None	5	11	1	0	0
+1674	K3	almanya-demokratik-cumhuriyeti	Almanya Demokratik Cumhuriyeti (Doğu Almanya)	1.6	0	0	6	0	0	None	0	16	1	0	0
+1675	K3	almanya-federal-cumhuriyeti-bati	Almanya Federal Cumhuriyeti (Batı Almanya)	1.6	0	0	6	0	0	None	0	14	1	0	0
+1676	K3	galya-imp	Galya İmparatorluğu (Postumus)	1.6	0	0	3	5	0	None	14	6	1	1	3
+1677	K3	bati-qin-qifu	Batı Qin (Qifu Xianbei)	1.6	0	0	1	9	0	None	46	3	0	0	0
+1678	K3	cebu-racaligi	Cebu Racalığı	1.6	0	0	1	9	0	None	44	4	0	0	0
+1679	K3	pingnan	Pingnan Devleti (Panthay, Du Wenxiu)	1.6	0	0	3	6	0	None	18	9	2	0	0
+1680	K3	ogedey-ulusu	Ögedey Ulusu (Ögedeyîler)	1.6	0	0	1	9	0	None	42	4	0	0	0
+1681	K3	sui-xia-dou-jiande	Xia (Dou Jiande, 夏)	1.6	0	0	5	3	0	None	4	7	1	0	0
+1682	K3	azerbaycan-demokratik-cumhuriyeti	Azerbaycan Demokratik Cumhuriyeti	1.5	0	0	5	2	0	None	2	13	1	0	1
+1683	K3	boiotia-birligi	Boiotia (Teb) Birliği	1.5	0	0	1	9	0	None	41	4	0	0	0
+1684	K3	somali-ingiliz-himayesi	İngiliz Somalilandı Himayesi	1.5	0	0	1	9	0	None	39	5	0	0	0
+1685	K3	tulunoglu	Tolunoğulları (Mısır-Suriye)	1.5	0	0	1	8	0	None	37	6	0	0	0
+1686	K3	hirvatistan-bagimsiz	Bağımsız Hırvat Devleti (NDH)	1.5	0	0	6	0	0	None	0	10	2	0	1
+1687	K3	onceki-shu	Önceki Shu (Qian Shu) Krallığı	1.5	0	0	2	6	0	None	18	17	1	0	0
+1688	K3	litvanya-cumhuriyeti-yeniden	Litvanya Cumhuriyeti (yeniden bağımsızlık)	1.5	0	0	6	0	0	None	0	11	1	0	0
+1689	K3	kafkas-imamligi	Kafkas (Dağıstan-Çeçenistan) İmamlığı	1.5	0	0	1	8	0	None	31	8	0	0	0
+1690	K3	sacilar	Sâcîler (Ebü's-Sâcoğulları)	1.5	0	0	1	9	0	None	40	2	0	0	0
+1691	K3	estonya-cumhuriyeti-yeniden	Estonya Cumhuriyeti (yeniden bağımsızlık)	1.5	0	0	6	0	0	None	0	9	1	0	0
+1692	K3	letonya-cumhuriyeti-yeniden	Letonya Cumhuriyeti (yeniden bağımsızlık)	1.5	0	0	6	0	0	None	0	9	1	0	0
+1693	K3	balear-tavaif	Mayurka Taifesi (Murtada)	1.4	0	0	1	9	0	None	39	2	0	0	0
+1694	K3	gilbert-ellice-kolonisi	Gilbert ve Ellice Adaları (Koruma Bölgesi -> Koloni 1916-01-12)	1.4	0	0	1	8	0	None	31	7	0	0	0
+1695	K3	mehdi	Mehdî Devleti (Sudan)	1.4	0	0	2	6	0	None	17	13	1	0	4
+1696	K3	bohemya-moravya-protektorasi	Bohemya ve Moravya Protektorası	1.4	0	0	6	0	0	None	0	15	0	0	1
+1697	K3	italyan-eritre	İtalyan Eritresi	1.4	0	0	1	8	0	None	33	4	0	0	1
+1698	K3	taebong	Sonraki Goguryeo (Majin / Taebong)	1.4	0	0	2	6	0	None	17	10	1	0	0
+1699	K3	xueyantuo	Xueyantuo (Sir-Tarduş) Kağanlığı	1.4	0	0	2	6	0	None	18	7	1	0	0
+1700	K3	muayyed-ay-aba-emirligi	Müeyyed Ay-aba ve Halefleri Emirliği (Nîşâbur-Tûs)	1.4	0	0	1	8	0	None	30	5	0	0	0
+1701	K3	girit-devleti	Girit Devleti (Özerk)	1.4	0	0	2	5	0	None	15	12	1	0	4
+1702	K3	bohtan-emirligi	Bohtan Emirliği (Hükûmet-i Cezîre, Bedirhan Bey)	1.4	0	0	1	7	0	None	26	8	0	0	0
+1703	K3	semerkant-ihsid	Semerkant Soğd İhşîdleri (Gûrek)	1.4	0	0	1	7	0	None	28	6	0	0	0
+1704	K3	filistin-mandasi	İngiliz Filistin Mandası	1.4	0	0	4	2	0	None	3	17	1	0	2
+1705	K3	uganda-protektorasi	Uganda Protektorası	1.4	0	0	1	7	0	None	29	5	0	0	0
+1706	K3	mi-chen	Mi-ch'en (Pegu Körfezi krallığı)	1.3	0	0	1	8	0	None	30	4	0	0	0
+1707	K3	itilaf-emaneti	Başlıca Müttefik ve Ortak Devletler emaneti (Saint-Germain md. 91)	1.3	0	0	4	3	0	None	4	6	1	0	2
+1708	K3	horasan-oguz-hakimiyeti	Horasan ve Gazne Oğuz Hâkimiyeti (Sencer’in esareti sonrası)	1.3	0	0	1	7	0	None	28	5	0	0	0
+1709	K3	ikinci-atina-birligi	İkinci Atina Birliği	1.3	0	0	1	7	0	None	23	8	0	0	0
+1710	K3	panama-kanali-bolgesi	Panama Kanalı Bölgesi (ABD)	1.3	0	0	2	6	0	None	19	12	0	0	0
+1711	K3	sabir	Sabirler (Sabir Hun Birliği)	1.3	0	0	1	7	0	None	25	5	0	0	0
+1712	K3	timor-leste	Doğu Timor Demokratik Cumhuriyeti (Timor-Leste)	1.3	0	0	5	0	0	None	0	3	3	0	0
+1713	K3	vasulu	Vâsûlû Devleti (Samori Ture)	1.3	0	0	1	6	0	None	20	10	0	0	0
+1714	K3	qi-li-maozhen	Qi (Li Maozhen, 岐)	1.3	0	0	1	7	0	None	23	6	0	0	0
+1715	K3	amerikan-filipinleri	Amerikan Filipinleri (Insular Government)	1.3	0	0	1	6	0	None	22	7	0	0	0
+1716	K3	dejanovic-prensligi	Dejanović Prensliği (Kostadin-ili)	1.3	0	0	1	7	0	None	24	5	0	0	1
+1717	K3	xueyantuo-kaganligi	Xueyantuo (Sir-Tardus) Kaganligi	1.2	0	0	1	6	0	None	19	10	0	0	0
+1718	K3	urdun-emirligi	Şarkî Ürdün Emirliği (Abdullah bin Hüseyin)	1.2	0	0	4	2	0	None	2	7	1	0	0
+1719	K3	dervis-devleti	Derviş Devleti (Muhammed Abdullah Hasan)	1.2	0	0	1	6	0	None	21	6	0	0	0
+1720	K3	fetret-mehmed	Çelebi Mehmed Saltanatı (Amasya/Anadolu)	1.2	0	0	2	5	0	None	11	8	1	0	7
+1721	K3	saar-havzasi-mandasi	Saar Havzası Bölgesi (Milletler Cemiyeti İdaresi)	1.2	0	0	3	2	0	None	3	10	0	0	0
+1722	K3	stiriya-dukaligi	Stiriya (Steiermark) Dükalığı (Otakar evresi)	1.2	0	0	2	5	0	None	12	5	1	0	0
+1723	K3	sur-kadilari	Sûr (Tire) Kadıları Emirliği (İbn Ebî Akīl)	1.2	0	0	1	7	0	None	26	2	0	0	0
+1724	K3	misir-kralligi	Mısır Krallığı (I. Fuad)	1.2	0	0	4	1	0	None	1	17	1	0	0
+1725	K3	prilep-mrnjavcevic	Prilep Krallığı (Mrnjavčević / Kral Marko)	1.2	0	0	1	7	0	None	24	3	0	0	1
+1726	K3	burhaneddin	Kadı Burhâneddin Devleti (Sivas)	1.2	0	0	1	6	0	None	17	10	0	0	0
+1727	K3	eyyubi-kerek	Kerek Eyyûbîleri (en-Nâsır Dâvûd)	1.2	0	0	1	6	0	None	20	6	0	0	0
+1728	K3	fetret-suleyman	Emîr Süleyman Çelebi Saltanatı (Rumeli)	1.2	0	0	2	4	0	None	9	12	1	1	14
+1729	K3	cobaniler	Çobânîler (Çûbânîler)	1.2	0	0	1	6	0	None	22	4	0	0	0
+1730	K3	dongxia	Doğu Xia (Dongxia / Dazhen) Devleti	1.2	0	0	1	6	0	None	18	8	0	0	0
+1731	K3	dongdan	Dongdan (Doğu Dan) Krallığı	1.2	0	0	2	4	0	None	10	8	1	0	0
+1732	K3	ruanda-urundi-mandasi	Ruanda-Urundi (Belçika Mandası)	1.2	0	0	4	1	0	None	1	12	1	0	3
+1733	K3	orta-macar-kralligi	Orta Macar Krallığı (Tököli İmre)	1.2	0	0	3	3	0	None	6	6	2	0	11
+1734	K3	italyan-somali	İtalyan Somalisi (Banaadir Kolonisi)	1.1	0	0	1	6	0	None	18	6	0	0	0
+1735	K3	ruanda-cumhuriyeti	Ruanda Cumhuriyeti	1.1	0	0	5	0	0	None	0	7	1	0	2
+1736	K3	benu-mehdi-zebid	Mehdîler (Benî Mehdî, Zebîd)	1.1	0	0	1	5	0	None	15	9	0	0	0
+1737	K3	kosova-brankovic	Brankoviç Toprakları (Kosova)	1.1	0	0	1	6	0	None	22	2	0	0	5
+1738	K3	tefrike	Tefrike Pavlikan Devleti	1.1	0	0	1	6	0	None	22	2	0	0	0
+1739	K3	lubnan-kaymakamliklari	Cebel-i Lübnan Çifte Kaymakamlığı (Hristiyan ve Dürzî Kaymakamlıkları)	1.1	0	0	1	6	0	None	18	5	0	0	1
+1740	K3	crnojevic-zetasi	Crnojević Zetası	1.1	0	0	1	6	0	None	17	6	0	0	0
+1741	K3	idrisi-asir	Idrisi Asir Emirliği	1.1	0	0	1	5	0	None	15	8	0	0	0
+1742	K3	taiping	Taiping Cennetsel Krallığı	1.1	0	0	1	5	0	None	13	11	0	0	0
+1743	K3	korsika-cumhuriyeti	Korsika (Paoli) Cumhuriyeti	1.1	0	0	1	5	0	None	14	9	0	0	0
+1744	K3	xi-liang-li-gao	Batı Liang (Li Gao, 西涼)	1.1	0	0	1	6	0	None	21	2	0	0	0
+1745	K3	rabih	Râbih b. Zübeyr Devleti	1.1	0	0	2	4	0	None	7	10	1	1	2
+1746	K3	an-lushan-yan	Yan (An Lushan, 大燕)	1.1	0	0	2	4	0	None	7	10	1	0	0
+1747	K3	yeni-isvec	Yeni İsveç	1.1	0	0	1	6	0	None	17	5	0	0	0
+1748	K3	della-torre-signoria	Della Torre (Torriani) Signoria'sı (Milano)	1.1	0	0	1	6	0	None	17	5	0	0	0
+1749	K3	butan	Butan (Druk Yul; Wangchuck monarşisi)	1.1	0	0	1	5	0	None	16	6	0	0	0
+1750	K3	caka-beyligi	Çaka Bey (İzmir) Beyliği	1.1	0	0	1	5	0	None	14	8	0	0	1
+1751	K3	zhao-wang-rong	Zhao (Wang Rong, 趙)	1.1	0	0	1	5	0	None	14	8	0	0	0
+1752	K3	japon-kore	Japon Kore'si (Chōsen Genel Valiliği)	1.1	0	0	1	5	0	None	13	9	0	0	0
+1753	K3	yeni-hebridler-kondominyumu	Yeni Hebridler Anglo-Fransız Kondominyumu	1.1	0	0	1	6	0	None	17	4	0	0	0
+1754	K3	sambyeolcho-rejimi	Samseongbyeolcho Rejimi (Pae Jung-son / Seunghwa-hu On)	1.1	0	0	3	2	0	None	3	11	2	0	0
+1755	K3	korint-birligi	Korint (Hellen) Birliği	1.0	0	0	1	5	0	None	15	4	0	0	0
+1756	K3	federe-olmayan-malay-devletleri	Federe Olmayan Malay Devletleri (Johor, Kedah, Kelantan, Perlis, Terengganu)	1.0	0	0	1	5	0	None	14	5	0	0	0
+1757	K3	fas-ispanyol-himayesi	Fas İspanyol Himayesi (Kuzey bölgesi)	1.0	0	0	1	5	0	None	11	9	0	0	0
+1758	K3	merkit	Merkitler	1.0	0	0	1	5	0	None	12	7	0	0	0
+1759	K3	hou-liang-lu-guang	Sonraki Liang (Lü Guang, 後涼)	1.0	0	0	1	6	0	None	17	2	0	0	0
+1760	K3	konstantin-beyligi	Konstantin Beyliği (Ahmed Bey)	1.0	0	0	1	5	0	None	14	4	0	0	2
+1761	K3	glyndwr-galler	Galler Prensliği (Owain Glyndŵr ayaklanması)	1.0	0	0	1	5	0	None	15	3	0	0	0
+1762	K3	fas-krallik	Fas Krallığı (bağımsız, Alevî)	1.0	0	0	4	0	0	None	0	15	1	0	0
+1763	K3	apulya-kontlugu-melfi	Apulya Kontluğu (Melfi)	1.0	0	0	1	5	0	None	16	2	0	0	0
+1764	K3	cabo-juby-ispanyol	Cabo Juby (Tarfaya) İspanyol Bölgesi	1.0	0	0	1	5	0	None	11	7	0	0	0
+1765	K3	yugoslavya-federal	Yugoslavya (FHC 1945-11-29 → SFRY 1963-04-07)	1.0	0	0	4	0	0	None	0	13	1	0	0
+1766	K3	ukrayna	Ukrayna	1.0	0	0	4	0	0	None	0	13	1	0	0
+1767	K3	macaristan-halk	Macaristan (II. Cumhuriyet 1946 → Halk Cumhuriyeti 1949-08-20)	1.0	0	0	4	0	0	None	0	12	1	0	0
+1768	K3	kibris-ingiliz-kolonisi	Kıbrıs (İngiliz ilhakı 1914 → Taç Kolonisi 1925)	1.0	0	0	1	4	0	None	9	10	0	0	18
+1769	K3	ostland	Reichskommissariat Ostland	1.0	0	0	4	0	0	None	0	11	1	0	0
+1770	K3	italyan-libya	İtalyan Libya	1.0	0	0	1	5	0	None	12	5	0	0	1
+1771	K3	britanya-imparatorlugu-carausius	Britanya Galya Ayrılıkçı Devleti (Carausius ve Allectus)	0.9	0	0	1	4	0	None	10	7	0	0	0
+1772	K3	hawaii-cumhuriyeti	Hawaii Geçici Hükümeti ve Cumhuriyeti	0.9	0	0	2	3	0	None	5	4	1	0	0
+1773	K3	pueblo-bagimsizligi	Pueblo Bağımsızlığı	0.9	0	0	1	5	0	None	12	4	0	0	0
+1774	K3	sultan-sah-emirligi	Sultan Şah Emirliği (Merv-Serahs-Tûs)	0.9	0	0	1	5	0	None	12	4	0	0	0
+1775	K3	misir-suriye-idaresi	Mısır Kavalalı Suriye İdaresi (İbrahim Paşa, 1832-1840)	0.9	0	0	1	4	0	None	8	10	0	0	6
+1776	K3	samoa-kralligi	Samoa Krallığı (Berlin Senedi, üçlü gözetim)	0.9	0	0	1	5	0	None	11	5	0	0	0
+1777	K3	sui-liang-liang-shidu	Liang (Liang Shidu, 梁)	0.9	0	0	1	5	0	None	11	5	0	0	0
+1778	K3	abe-mutsu	Abe Klanı Mutsu Yönetimi (Oku no Rokugun)	0.9	0	0	1	5	0	None	11	5	0	0	0
+1779	K3	sui-liang-xiao-xian	Liang (Xiao Xian, 梁)	0.9	0	0	2	3	0	None	4	7	1	0	0
+1780	K3	azerbaycan-milli-hukumeti	Azerbaycan Millî Hükûmeti (Pişeverî — Muhtar Azerbaycan Cumhuriyeti)	0.9	0	0	4	0	0	None	0	5	1	0	0
+1781	K3	norvec-1814	Norveç Krallığı (Eidsvoll)	0.9	0	0	4	0	0	None	0	9	4	0	0
+1782	K3	yeni-zelanda-birlesik-kabileler	Yeni Zelanda Birleşik Kabileler Konfederasyonu (Te Whakaminenga)	0.9	0	0	2	3	0	None	5	2	1	1	1
+1783	K3	da-qi-liu-yu	Da Qi (Liu Yu, 大齊)	0.9	0	0	1	4	0	None	8	9	0	0	0
+1784	K3	ren-konfederasyonu	Ren Konfederasyonu	0.9	0	0	1	4	0	None	7	11	0	0	1
+1785	K3	sirp-voyvodaligi	Sırp Voyvodalığı ve Tamiş Banatı	0.9	0	0	1	5	0	None	11	4	0	0	0
+1786	K3	hunan-wuping-rejimi	Hunan Wuping Rejimi (武平軍; Wang Kui – Zhou Xingfeng)	0.9	0	0	1	5	0	None	11	4	0	0	0
+1787	K3	umman-ic-imamlik	İç Umman İbâdî İmamlığı	0.9	0	0	1	4	0	None	10	5	0	0	0
+1788	K3	da-yining	Da Yining (大義寧)	0.9	0	0	1	4	0	None	8	8	0	0	0
+1789	K3	harezm-halk-cumhuriyeti	Harezm Halk Sovyet Cumhuriyeti	0.9	0	0	2	2	0	None	3	8	1	0	0
+1790	K3	kuclug-karahitay	Küçlüğ Yönetimindeki Karahıtay (Nayman Küçlüğ)	0.9	0	0	1	4	0	None	7	9	0	0	0
+1791	K3	filaretos-devleti	Filaretos Brakamios Devleti	0.9	0	0	1	4	0	None	8	7	0	0	1
+1792	K3	swat-devleti	Swat Devleti (Yusufzay / Akhund)	0.9	0	0	1	4	0	None	8	7	0	0	0
+1793	K3	filipin-malolos-cumhuriyeti	Filipinler Birinci (Malolos) Cumhuriyeti	0.9	0	0	2	2	0	None	3	7	1	0	0
+1794	K3	baekje-restorasyon	Baekje Restorasyon Hareketi (Buheung)	0.9	0	0	2	2	0	None	3	7	1	0	0
+1795	K3	teksas-cumhuriyeti	Teksas Cumhuriyeti	0.9	0	0	1	4	0	None	9	5	0	0	0
+1796	K3	kuca-hocalari	Kuça Hocaları (Döngen-Uygur Birleşik Hükûmeti)	0.9	0	0	2	2	0	None	3	6	1	0	0
+1797	K3	slovakya-cumhuriyeti	Slovak Cumhuriyeti (1939-1945)	0.9	0	0	3	0	0	None	0	11	0	0	0
+1798	K3	berg-buyuk-dukaligi	Berg Büyük Dükalığı	0.9	0	0	1	4	0	None	7	8	0	0	0
+1799	K3	kilkenny-konfederasyonu	İrlanda Katolik Konfederasyonu (Kilkenny)	0.8	0	0	1	4	0	None	7	7	0	0	0
+1800	K3	fetret-musa	Musa Çelebi Saltanatı (Rumeli)	0.8	0	0	2	2	0	None	2	9	1	0	3
+1801	K3	kazakistan	Kazakistan	0.8	0	0	3	0	0	None	0	6	0	0	0
+1802	K3	basmil	Basmıl Kağanlığı	0.8	0	0	2	2	0	None	3	3	1	0	0
+1803	K3	gozleroglu	Gözleroğlu (Şebinkarahisar)	0.8	0	0	1	4	0	None	10	2	0	0	0
+1804	K3	oranj-nehri-kolonisi	Orange Nehri Kolonisi	0.8	0	0	1	4	0	None	8	4	0	0	1
+1805	K3	taira-rejimi	Taira Rejimi (Antoku Sarayı — Batı Denizi dönemi)	0.8	0	0	2	2	0	None	2	6	1	0	0
+1806	K3	westfalya-krallik	Westfalya Krallığı	0.8	0	0	1	3	0	None	6	7	0	0	0
+1807	K3	sarki-rumeli	Şarkî Rumeli Vilayeti (Özerk)	0.8	0	0	1	4	0	None	7	5	0	0	17
+1808	K3	valais-cumhuriyeti	Valais (Rodan) Cumhuriyeti (1802-1810)	0.8	0	0	1	4	0	None	8	3	0	0	0
+1809	K3	turkistan-ossc	Türkistan Özerk Sovyet Sosyalist Cumhuriyeti	0.8	0	0	1	3	0	None	5	8	0	0	0
+1810	K3	danzig-serbest-sehri-1807	Danzig Serbest Şehri (Napolyon Dönemi)	0.8	0	0	1	4	0	None	7	4	0	0	1
+1811	K3	guneybati-afrika-mandasi	Güneybatı Afrika (Güney Afrika Mandası)	0.8	0	0	2	2	0	None	3	13	0	0	0
+1812	K3	nayman	Naymanlar	0.8	0	0	1	3	0	None	5	7	0	0	0
+1813	K3	fante	Fante Konfederasyonu	0.8	0	0	1	3	0	None	5	7	0	0	0
+1814	K3	cenub-i-garbi-kafkas	Cenûb-ı Garbî Kafkas Hükûmet-i Muvakkate-i Milliyesi (Kars)	0.7	0	0	2	1	0	None	1	9	1	0	0
+1815	K3	sui-qin-xue-ju	Qin (Xue Ju, 秦)	0.7	0	0	2	1	0	None	1	8	1	0	0
+1816	K3	duong-dinh-nghe	Dương Đình Nghệ Özerkliği	0.7	0	0	1	3	0	None	6	4	0	0	0
+1817	K3	carnaro-naiplik	Carnaro İtalyan Naipliği (D'Annunzio)	0.7	0	0	2	1	0	None	1	7	1	0	1
+1818	K3	sui-wei-li-mi	Wei (Li Mi, Wagang, 魏)	0.7	0	0	2	1	0	None	1	7	1	0	0
+1819	K3	ukrayna-devleti-1918	Ukrayna Devleti (Skoropadski Hetmanlığı)	0.7	0	0	3	0	0	None	0	11	2	0	0
+1820	K3	kerayit	Kerâyitler (Ong Han ülkesi)	0.7	0	0	1	3	0	None	4	7	0	0	0
+1821	K3	kibris-isaakios	Kıbrıs (İsaakios Dukas Komnenos Hâkimiyeti)	0.7	0	0	1	3	0	None	6	3	0	0	0
+1822	K3	fiume-serbest-devleti	Fiume Serbest Devleti	0.7	0	0	1	2	0	None	3	9	0	0	1
+1823	K3	daxi-zhang	Daxi (Zhang Xianzhong, Xi Hanedanı)	0.7	0	0	1	2	0	None	3	9	0	0	0
+1824	K3	peru-bolivya-konfederasyonu	Peru–Bolivya Konfederasyonu	0.7	0	0	1	2	0	None	3	9	0	0	0
+1825	K3	ibadi-imamlik-trablus	Trablus İbâdî İmamlığı (Ebü’l-Hattâb el-Meâfirî)	0.7	0	0	1	3	0	None	4	6	0	0	0
+1826	K3	kenya	Kenya (Dominyon; Cumhuriyet 12 Aralık 1964)	0.7	0	0	3	0	0	None	0	8	2	0	0
+1827	K3	jayakatwang-kadiri	Jayakatwang Kadiri'si (Cava)	0.7	0	0	2	1	0	None	1	3	1	0	0
+1828	K3	kilikya-fransiz	Kilikya Fransız İşgal Bölgesi	0.7	0	0	2	2	0	None	2	12	0	0	9
+1829	K3	antalya-italyan	Antalya-Konya İtalyan İşgal Bölgesi	0.7	0	0	2	2	0	None	2	12	0	0	6
+1830	K3	hindistan-cumhuriyeti	Hindistan (Dominyon 1947; Cumhuriyet 1950-01-26)	0.7	0	0	3	0	0	None	0	37	0	0	1
+1831	K3	schleswig-holstein-1848	Schleswig-Holstein Geçici Hükûmeti	0.7	0	0	1	2	0	None	3	8	0	0	0
+1832	K3	muntefik-basra	Müntefik (Âl-i Sa'dûn) Basra hâkimiyeti	0.7	0	0	1	2	0	None	3	8	0	0	1
+1833	K3	konfedere-devletler	Amerika Konfedere Devletleri	0.7	0	0	1	3	0	None	4	5	0	0	0
+1834	K3	uzak-dogu-cumhuriyeti	Uzak Doğu Cumhuriyeti (Çita Cumhuriyeti)	0.7	0	0	1	2	0	None	2	11	0	0	0
+1835	K3	kenmu	Kenmu Restorasyonu (Japonya)	0.6	0	0	1	2	0	None	3	7	0	0	0
+1836	K3	alevi-devleti-lazkiye	Alevîler Devleti / Lazkiye Hükümeti (Fransız mandası)	0.6	0	0	1	2	0	None	3	7	0	0	0
+1837	K3	oeta-guney	Düşman İşgal Toprakları İdaresi — Güney (OETA South, İngiliz askerî idaresi, Filistin)	0.6	0	0	1	2	0	None	3	7	0	0	0
+1838	K3	transkaspi-hukumeti	Sosyal Devrimci Transhazar (Transkaspiya) Geçici Hükûmeti	0.6	0	0	1	2	0	None	2	10	0	0	0
+1839	K3	kore-gecici-hukumeti	Kore Cumhuriyeti Geçici Hükûmeti	0.6	0	0	1	3	0	None	4	4	0	0	0
+1840	K3	natalia	Natalia (Boer) Cumhuriyeti	0.6	0	0	1	3	0	None	4	4	0	0	0
+1841	K3	bati-chu-xiang-yu	Batı Chu (Xiang Yu)	0.6	0	0	1	3	0	None	4	4	0	0	2
+1842	K3	hengshan-krallik	Hengshan (衡山) Krallığı	0.6	0	0	1	3	0	None	4	4	0	0	2
+1843	K3	linjiang-krallik	Linjiang (臨江) Krallığı	0.6	0	0	1	3	0	None	4	4	0	0	2
+1844	K3	yan-krallik-chuhan	Yan (燕) Krallığı (Chu-Han)	0.6	0	0	1	3	0	None	4	4	0	0	2
+1845	K3	xiao-xian-liang	Xiao Xian'ın Liang'ı (梁, Jiangling)	0.6	0	0	1	3	0	None	4	4	0	0	0
+1846	K3	buhara-halk-cumhuriyeti	Buhara Halk Sovyet Cumhuriyeti	0.6	0	0	1	2	0	None	3	6	0	0	0
+1847	K3	memel-bolgesi	Memel (Klaipėda) Bölgesi	0.6	0	0	1	2	0	None	3	6	0	0	0
+1848	K3	buyuk-lubnan-devleti	Büyük Lübnan Devleti (Fransız Mandası altında)	0.6	0	0	1	2	0	None	3	6	0	0	2
+1849	K3	sam-devleti	Şam Devleti (Fransız mandası alt devleti)	0.6	0	0	1	2	0	None	3	6	0	0	3
+1850	K3	halep-devleti	Halep Devleti (Fransız mandası alt devleti)	0.6	0	0	1	2	0	None	3	6	0	0	3
+1851	K3	iskenderun-sancagi-ozel-idare	İskenderun Sancağı (Fransız mandasında özel idare)	0.6	0	0	1	2	0	None	2	9	0	0	2
+1852	K3	arnavutluk-halk-cumhuriyeti	Arnavutluk (Komünist Yönetim → Halk Cumhuriyeti)	0.6	0	0	2	0	0	None	0	15	1	0	0
+1853	K3	dashun	Dashun (Li Zicheng)	0.6	0	0	1	2	0	None	3	5	0	0	0
+1854	K3	orta-litvanya	Orta Litvanya Cumhuriyeti	0.6	0	0	1	2	0	None	2	8	0	0	0
+1855	K3	guney-rusya-beyaz	Güney Rusya Silahlı Kuvvetleri ve Hükûmeti (Denikin → Wrangel)	0.6	0	0	2	1	0	None	1	12	0	0	0
+1856	K3	yan-liu-shouguang	Yan (Liu Shouguang, 燕)	0.6	0	0	1	2	0	None	2	7	0	0	0
+1857	K3	oeta-bati-fransiz	Düşman İşgal Toprakları İdaresi — Batı/Kuzey (OETA West/North, Fransız askerî idaresi, Lübnan-Suriye sahili)	0.6	0	0	1	2	0	None	2	7	0	0	1
+1858	K3	irlanda-dail-cumhuriyeti	İrlanda Cumhuriyeti (Dáil Éireann)	0.6	0	0	1	2	0	None	3	4	0	0	1
+1859	K3	yunan-izmir-bolgesi	İzmir Yunan İşgal Bölgesi	0.6	0	0	1	2	0	None	3	4	0	0	8
+1860	K3	alas-ozerkligi	Alaş Özerkliği (Alaş Orda)	0.6	0	0	1	2	0	None	3	4	0	0	0
+1861	K3	ikinci-meksika-imparatorlugu	İkinci Meksika İmparatorluğu (Maximilian)	0.6	0	0	1	2	0	None	3	4	0	0	0
+1862	K3	fiji-cakobau	Fiji Krallığı (Cakobau)	0.6	0	0	1	2	0	None	3	4	0	0	0
+1863	K3	anglo-korsika-krallik	Anglo-Korsika Krallığı	0.6	0	0	1	2	0	None	2	6	0	0	0
+1864	K3	endonezya-cumhuriyeti	Endonezya Cumhuriyeti	0.6	0	0	2	0	0	None	0	10	1	0	0
+1865	K3	cin-halk-cumhuriyeti	Çin Halk Cumhuriyeti	0.6	0	0	2	0	0	None	0	25	0	0	0
+1866	K3	polonya-genel-hukumeti	Polonya Genel Hükûmeti	0.6	0	0	2	0	0	None	0	10	1	0	0
+1867	K3	alman-ukrayna	Reichskommissariat Ukraine	0.6	0	0	2	0	0	None	0	10	1	0	0
+1868	K3	nanjing-wang-jingwei	Çin Cumhuriyeti Yeniden Düzenlenmiş Millî Hükûmeti (Wang Jingwei, Nanjing)	0.5	0	0	2	0	0	None	0	9	1	0	0
+1869	K3	zakafkasya-sfsc	Zakafkasya Sosyalist Federatif Sovyet Cumhuriyeti	0.5	0	0	1	1	0	None	1	9	0	0	0
+1870	K3	roma-cumhuriyeti-1798	Roma Cumhuriyeti (Fransız himayesi)	0.5	0	0	1	1	0	None	1	8	0	0	0
+1871	K3	bati-ukrayna-halk-cumhuriyeti	Batı Ukrayna Halk Cumhuriyeti	0.5	0	0	1	1	0	None	1	8	0	0	0
+1872	K3	urfa-toros-beyligi	Urfa Ermeni Beyliği (Kuropalat Toros)	0.5	0	0	1	2	0	None	3	2	0	0	0
+1873	K3	bar-kohba	Bar Kohba Devleti (İsrail Hürriyeti)	0.5	0	0	1	2	0	None	3	2	0	0	0
+1874	K3	sfaks-firyani-emirligi	Sfaks Emirliği — Ömer b. Ebü'l-Hüseyin el-Firyânî (Norman sonrası)	0.5	0	0	1	2	0	None	3	2	0	0	0
+1875	K3	rif-cumhuriyeti	Rif Cumhuriyeti (Abdülkerim el-Hattâbî)	0.5	0	0	1	2	0	None	2	4	0	0	0
+1876	K3	malta-fransiz	Malta Fransız İşgali	0.5	0	0	1	2	0	None	2	4	0	0	4
+1877	K3	12-su-quan	On Iki Sứ Quân	0.5	0	0	1	2	0	None	2	4	0	0	0
+1878	K3	gengshi	Gengshi Rejimi (Xuan Han / Lulin)	0.5	0	0	1	2	0	None	2	4	0	0	0
+1879	K3	tai-qi-huang-chao	Büyük Qi (大齊, Huang Chao)	0.5	0	0	1	2	0	None	2	4	0	0	0
+1880	K3	daewi-myocheong	Daewi (Myocheong'un Seogyeong İsyanı Devleti)	0.5	0	0	1	1	0	None	1	7	0	0	0
+1881	K3	cebel-durzi-devleti	Cebel Dürzî Devleti (Fransız mandası)	0.5	0	0	1	1	0	None	1	7	0	0	0
+1882	K3	masakado-shinno	Taira no Masakado'nun Yeni İmparatorluğu (Shinnō)	0.5	0	0	2	0	0	None	0	5	1	0	0
+1883	K3	polonya-naiplik-kralligi	Polonya Naiplik Krallığı (Regency Kingdom, Alman-Avusturya himayesi)	0.5	0	0	1	2	0	None	2	3	0	0	0
+1884	K3	tannu-tuva	Tannu Tuva Halk Cumhuriyeti	0.5	0	0	1	2	0	None	2	3	0	0	0
+1885	K3	ongut	Öngütler (Ongut)	0.5	0	0	1	2	0	None	2	3	0	0	0
+1886	K3	polonya-halk	Polonya (PKWN → Polonya Halk Cumhuriyeti, 1952)	0.5	0	0	2	0	0	None	0	19	0	0	0
+1887	K3	ispanya-cumhuriyet-1	İspanya I. Cumhuriyeti (1873-1874)	0.5	0	0	1	1	0	None	1	6	0	0	0
+1888	K3	gilan-sovyet-cumhuriyeti	İran Sosyalist Sovyet Cumhuriyeti (Gîlân Cumhuriyeti, Kuçek Han)	0.5	0	0	1	1	0	None	1	6	0	0	1
+1889	K3	heungyo-guk	Heungyo (Xingliao) — Dae Yeon-rim'in Liaodong İsyan Devleti	0.5	0	0	1	1	0	None	1	6	0	0	0
+1890	K3	da-tianxing	Da Tianxing (大天興)	0.5	0	0	1	1	0	None	1	6	0	0	0
+1891	K3	pakistan	Pakistan	0.5	0	0	2	0	0	None	0	18	0	0	0
+1892	K3	filistin-devleti	Filistin Devleti (Bağımsızlık Bildirgesi, Cezayir)	0.5	0	0	2	0	0	None	0	17	0	0	0
+1893	K3	abd-ordu-askeri-hukumeti-kore	Kore'de ABD Ordusu Askerî Hükûmeti (USAMGIK, 38. paralel güneyi)	0.5	0	0	2	0	0	None	0	17	0	0	0
+1894	K3	macaristan-halk-cumhuriyeti	Macaristan Halk Cumhuriyeti (Károlyi)	0.5	0	0	1	1	0	None	1	5	0	0	1
+1895	K3	moldova-demokratik-cum	Moldova Demokratik Cumhuriyeti (Besarabya)	0.5	0	0	1	1	0	None	1	5	0	0	0
+1896	K3	venedik-1848	San Marco (Venedik) Cumhuriyeti 1848	0.5	0	0	1	1	0	None	1	5	0	0	1
+1897	K3	turkistan-muhtariyeti-hokand	Türkistan (Hokand) Muhtariyeti	0.5	0	0	1	1	0	None	1	5	0	0	0
+1898	K3	kolcak-omsk-hukumeti	Kolçak Hükûmeti (Omsk, Rusya Yüce Hükümdarlığı)	0.4	0	0	1	2	0	None	2	2	0	0	0
+1899	K3	yemame-museylime	Yemâme (Müseylime / Benî Hanîfe)	0.4	0	0	1	2	0	None	2	2	0	0	0
+1900	K3	los-altos	Los Altos Devleti (Guatemala)	0.4	0	0	1	2	0	None	2	2	0	0	0
+1901	K3	pasifik-adalari-vesayet-toprak	Pasifik Adaları Vesayet Toprakları (TTPI; ABD)	0.4	0	0	2	0	0	None	0	16	0	0	1
+1902	K3	yugoslavya-federal-cumhuriyeti	Yugoslavya Federal Cumhuriyeti (Sırbistan ve Karadağ)	0.4	0	0	2	0	0	None	0	16	0	0	0
+1903	K3	papua-yeni-gine	Papua Yeni Gine	0.4	0	0	2	0	0	None	0	16	0	0	0
+1904	K3	kongo-brazzaville	Kongo Cumhuriyeti (1969-12-31'den Halk Cumhuriyeti)	0.4	0	0	2	0	0	None	0	15	0	0	0
+1905	K3	israil-devleti	İsrail Devleti	0.4	0	0	2	0	0	None	0	15	0	0	0
+1906	K3	endonezya-dogu-timor	Doğu Timor (Endonezya idaresi, 27. eyalet)	0.4	0	0	2	0	0	None	0	15	0	0	0
+1907	K3	arnavutluk-cumhuriyeti	Arnavutluk Cumhuriyeti	0.4	0	0	2	0	0	None	0	15	0	0	0
+1908	K3	italya-cumhuriyeti	İtalya Cumhuriyeti	0.4	0	0	2	0	0	None	0	15	0	0	0
+1909	K3	slovenya	Slovenya Cumhuriyeti	0.4	0	0	2	0	0	None	0	15	0	0	0
+1910	K3	hirvatistan	Hırvatistan Cumhuriyeti	0.4	0	0	2	0	0	None	0	15	0	0	0
+1911	K3	guney-yemen	Güney Yemen (Halk Cumhuriyeti)	0.4	0	0	2	0	0	None	0	15	0	0	0
+1912	K3	guney-kore	Kore Cumhuriyeti (Güney Kore)	0.4	0	0	2	0	0	None	0	15	0	0	0
+1913	K3	yong-krallik	Yong (雍) Krallığı	0.4	0	0	1	1	0	None	1	4	0	0	0
+1914	K3	xi-wei-krallik	Batı Wei (西魏) Krallığı	0.4	0	0	1	1	0	None	1	4	0	0	0
+1915	K3	yin-krallik	Yin (殷) Krallığı	0.4	0	0	1	1	0	None	1	4	0	0	0
+1916	K3	bati-yan	Batı Yan (西燕, Murong Chong)	0.4	0	0	1	1	0	None	1	4	0	0	0
+1917	K3	weiwu-li-rengda	Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou)	0.4	0	0	1	1	0	None	1	4	0	0	0
+1918	K3	tanzanya	Tanzanya Birleşik Cumhuriyeti	0.4	0	0	2	0	0	None	0	14	0	0	0
+1919	K3	nijerya	Nijerya Federasyonu (Cumhuriyet 1963-10-01)	0.4	0	0	2	0	0	None	0	14	0	0	0
+1920	K3	sirp-krajina-cumhuriyeti	Sırp Krajina Cumhuriyeti (RSK; fiilî)	0.4	0	0	2	0	0	None	0	14	0	0	0
+1921	K3	makedonya	Makedonya Cumhuriyeti (2019-02-12'den Kuzey Makedonya)	0.4	0	0	2	0	0	None	0	14	0	0	0
+1922	K3	malezya	Malezya (Malaya Federasyonu 1957; Malezya 1963-09-16)	0.4	0	0	2	0	0	None	0	14	0	0	0
+1923	K3	banglades	Banglades	0.4	0	0	2	0	0	None	0	14	0	0	0
+1924	K3	mikronezya-federe-devletleri	Mikronezya Federe Devletleri	0.4	0	0	2	0	0	None	0	14	0	0	0
+1925	K3	marshall-adalari	Marshall Adalari Cumhuriyeti	0.4	0	0	2	0	0	None	0	14	0	0	0
+1926	K3	irak-sam-islam-devleti	Irak ve Şam İslam Devleti (IŞİD / DEAŞ, "hilafet")	0.4	0	0	2	0	0	None	0	14	0	0	0
+1927	K3	deseret	Deseret Devleti (Mormon geçici hükûmeti)	0.4	0	0	0	2	0	None	2	1	0	0	0
+1928	K3	guney-sudan-ozerk-bolge	Güney Sudan Özerk Bölgesi (Addis Ababa Anlaşması)	0.4	0	0	2	0	0	None	0	13	0	0	0
+1929	K3	zimbabve	Zimbabve Cumhuriyeti	0.4	0	0	2	0	0	None	0	13	0	0	0
+1930	K3	lubnan-cumhuriyeti	Lübnan Cumhuriyeti (bağımsız)	0.4	0	0	2	0	0	None	0	13	0	0	0
+1931	K3	kiribati	Kiribati Cumhuriyeti	0.4	0	0	2	0	0	None	0	13	0	0	0
+1932	K3	arnavutluk-italyan-koruma	Arnavutluk (İtalyan Şahsî Birliği 1939-43)	0.4	0	0	2	0	0	None	0	13	0	0	0
+1933	K3	kuzey-kore-sovyet-idaresi	Kuzey Kore Sovyet Sivil Idaresi	0.4	0	0	2	0	0	None	0	13	0	0	0
+1934	K3	kampucya-halk-cumhuriyeti	Kampucya Halk Cumhuriyeti -> Kambocya Devleti	0.4	0	0	2	0	0	None	0	13	0	0	0
+1935	K3	belarus-halk-cumhuriyeti	Belarus Halk Cumhuriyeti	0.4	0	0	1	1	0	None	1	3	0	0	0
+1936	K3	misir-cumhuriyeti	Mısır Cumhuriyeti	0.4	0	0	2	0	0	None	0	12	0	0	0
+1937	K3	etiyopya-derg	Etiyopya Geçici Askerî İdare Konseyi (Derg) / Halk Demokratik Cumhuriyeti (1987)	0.4	0	0	2	0	0	None	0	12	0	0	1
+1938	K3	komorlar	Komor Devleti (Mayotte Fransa'da kaldı)	0.4	0	0	2	0	0	None	0	12	0	0	0
+1939	K3	botsvana	Botsvana	0.4	0	0	2	0	0	None	0	12	0	0	0
+1940	K3	fiji	Fiji (Dominyon; Cumhuriyet 1987-10-07)	0.4	0	0	2	0	0	None	0	12	0	0	0
+1941	K3	bulgaristan-halk	Bulgaristan (Cumhuriyet 1946 → Halk Cumhuriyeti 1947-12-04)	0.4	0	0	2	0	0	None	0	12	0	0	0
+1942	K3	bulgaristan-cumhuriyeti	Bulgaristan Cumhuriyeti	0.4	0	0	2	0	0	None	0	12	0	0	0
+1943	K3	ozbekistan	Özbekistan	0.4	0	0	2	0	0	None	0	12	0	0	0
+1944	K3	kirgizistan	Kırgızistan	0.4	0	0	2	0	0	None	0	12	0	0	0
+1945	K3	irlanda-cumhuriyeti	İrlanda (Éire 1937-12-29 → Cumhuriyet 1949-04-18)	0.4	0	0	2	0	0	None	0	12	0	0	0
+1946	K3	grenada	Grenada	0.4	0	0	2	0	0	None	0	12	0	0	0
+1947	K3	saint-kitts-nevis	Saint Kitts ve Nevis Federasyonu	0.4	0	0	2	0	0	None	0	12	0	0	0
+1948	K3	suriye-cumhuriyeti-1946	Suriye Cumhuriyeti (bağımsız, BAC öncesi)	0.4	0	0	2	0	0	None	0	12	0	0	0
+1949	K3	yemen-cumhuriyeti	Yemen Cumhuriyeti	0.4	0	0	2	0	0	None	0	12	0	0	0
+1950	K3	kuzey-kore	Kore Demokratik Halk Cumhuriyeti (Kuzey Kore)	0.4	0	0	2	0	0	None	0	12	0	0	0
+1951	K3	bagimsiz-samoa	Bağımsız Samoa Devleti (Batı Samoa)	0.4	0	0	2	0	0	None	0	12	0	0	0
+1952	K3	yemen-arap-cumhuriyeti	Yemen Arap Cumhuriyeti (Kuzey Yemen)	0.4	0	0	2	0	0	None	0	12	0	0	0
+1953	K3	etiyopya-federal	Etiyopya Federal Demokratik Cumhuriyeti	0.4	0	0	1	0	0	None	0	11	0	0	0
+1954	K3	eritre	Eritre Devleti (fiilî 1991-05-24; resmî ilan 24 Mayıs 1993)	0.4	0	0	1	0	0	None	0	11	0	0	0
+1955	K3	namibya	Namibya Cumhuriyeti	0.4	0	0	1	0	0	None	0	11	0	0	0
+1956	K3	zimbabve-rodezya	Zimbabve-Rodezya	0.4	0	0	1	0	0	None	0	11	0	0	0
+1957	K3	orta-afrika-cumhuriyeti	Orta Afrika Cumhuriyeti	0.4	0	0	1	0	0	None	0	11	0	0	0
+1958	K3	gabon	Gabon Cumhuriyeti	0.4	0	0	1	0	0	None	0	11	0	0	0
+1959	K3	ekvator-ginesi	Ekvator Ginesi Cumhuriyeti	0.4	0	0	1	0	0	None	0	11	0	0	0
+1960	K3	kongo-kinsasa	Kongo (Léopoldville) → Zaire (1971-10-27) → Kongo Demokratik Cumhuriyeti (1997-05-17)	0.4	0	0	1	0	0	None	0	11	0	0	0
+1961	K3	kktc	Kuzey Kıbrıs Türk Cumhuriyeti	0.4	0	0	1	0	0	None	0	11	0	0	0
+1962	K3	demokratik-kampucya	Kampuçya (Demokratik Kampuçya, Kızıl Kmerler)	0.4	0	0	1	0	0	None	0	11	0	0	0
+1963	K3	romanya-halk	Romanya Halk Cumhuriyeti → Sosyalist Cumhuriyeti (1965)	0.4	0	0	1	0	0	None	0	11	0	0	0
+1964	K3	vatikan	Vatikan Şehir Devleti (Kutsal Makam)	0.4	0	0	1	0	0	None	0	11	0	0	0
+1965	K3	herzeg-bosna	Herzeg-Bosna (Hırvat Topluluğu 1991 → Hırvat Cumhuriyeti 1993-08-28)	0.4	0	0	1	0	0	None	0	11	0	0	0
+1966	K3	unmik-kosova	Kosova (BM UNMIK idaresi)	0.4	0	0	1	0	0	None	0	11	0	0	0
+1967	K3	guney-osetya	Güney Osetya (fiilî)	0.4	0	0	1	0	0	None	0	11	0	0	0
+1968	K3	saint-lucia	Saint Lucia	0.4	0	0	1	0	0	None	0	11	0	0	0
+1969	K3	antigua-barbuda	Antigua ve Barbuda	0.4	0	0	1	0	0	None	0	11	0	0	0
+1970	K3	belize	Belize	0.4	0	0	1	0	0	None	0	11	0	0	0
+1971	K3	formosa-cumhuriyeti	Formosa Cumhuriyeti	0.4	0	0	1	0	0	None	0	11	0	0	0
+1972	K3	suriye-arap-cumhuriyeti	Suriye Arap Cumhuriyeti (1961'den)	0.4	0	0	1	0	0	None	0	11	0	0	0
+1973	K3	sri-lanka	Seylan / Sri Lanka	0.4	0	0	1	0	0	None	0	11	0	0	0
+1974	K3	laos-demokratik-halk-cumhuriyeti	Laos Demokratik Halk Cumhuriyeti	0.4	0	0	1	0	0	None	0	11	0	0	0
+1975	K3	hatay-devleti	Hatay Devleti	0.3	0	0	1	0	0	None	0	10	0	0	0
+1976	K3	ifni-ispanyol	İspanyol Ifni	0.3	0	0	1	0	0	None	0	10	0	0	0
+1977	K3	tunus-krallik	Tunus Krallığı (Hüseynî)	0.3	0	0	1	0	0	None	0	10	0	0	0
+1978	K3	libya-ingiliz-askeri-idaresi	Libya İngiliz Askerî İdaresi (Trablusgarp ve Bingazi)	0.3	0	0	1	0	0	None	0	10	0	0	0
+1979	K3	libya-krallik	Libya Birleşik Krallığı	0.3	0	0	1	0	0	None	0	10	0	0	0
+1980	K3	tanganika	Tanganika (bağımsız)	0.3	0	0	1	0	0	None	0	10	0	0	0
+1981	K3	mozambik	Mozambik Halk Cumhuriyeti	0.3	0	0	1	0	0	None	0	10	0	0	0
+1982	K3	nijer	Nijer Cumhuriyeti	0.3	0	0	1	0	0	None	0	10	0	0	0
+1983	K3	kibris-turk-federe-devleti	Kıbrıs Türk Federe Devleti	0.3	0	0	1	0	0	None	0	10	0	0	0
+1984	K3	untac	UNTAC (BM Kamboçya Geçiş İdaresi)	0.3	0	0	1	0	0	None	0	10	0	0	0
+1985	K3	papua-yeni-gine-avustralya	Papua ve Yeni Gine Toprakları (Avustralya İdaresi)	0.3	0	0	1	0	0	None	0	10	0	0	0
+1986	K3	nauru-vesayeti	Nauru (BM Vesayeti: Avustralya-Yeni Zelanda-İngiltere)	0.3	0	0	1	0	0	None	0	10	0	0	0
+1987	K3	almanya-birlesik	Almanya Federal Cumhuriyeti (birleşik)	0.3	0	0	1	0	0	None	0	10	0	0	0
+1988	K3	romanya-cumhuriyeti	Romanya	0.3	0	0	1	0	0	None	0	10	0	0	0
+1989	K3	yunanistan-cumhuriyeti	Yunanistan (Cunta cumhuriyeti 1973-06-01 → III. Cumhuriyet 1974-12-08)	0.3	0	0	1	0	0	None	0	10	0	0	0
+1990	K3	bosna-sirp-cumhuriyeti	Sırp Cumhuriyeti (Republika Srpska)	0.3	0	0	1	0	0	None	0	10	0	0	0
+1991	K3	feroe-adalari	Faroe Adaları (Danimarka içinde özerk)	0.3	0	0	1	0	0	None	0	10	0	0	0
+1992	K3	bati-hint-federasyonu	Batı Hint Adaları Federasyonu	0.3	0	0	1	0	0	None	0	10	0	0	0
+1993	K3	jamaika	Jamaika (bağımsızlık)	0.3	0	0	1	0	0	None	0	10	0	0	0
+1994	K3	barbados	Barbados	0.3	0	0	1	0	0	None	0	10	0	0	0
+1995	K3	bahamalar	Bahamalar	0.3	0	0	1	0	0	None	0	10	0	0	0
+1996	K3	dominika	Dominika Milletler Topluluğu	0.3	0	0	1	0	0	None	0	10	0	0	0
+1997	K3	saint-vincent-grenadinler	Saint Vincent ve Grenadinler	0.3	0	0	1	0	0	None	0	10	0	0	0
+1998	K3	khmer-cumhuriyeti	Khmer Cumhuriyeti (Lon Nol)	0.3	0	0	1	0	0	None	0	10	0	0	0
+1999	K3	tiris-el-garbiyye	Moritanya Tiris el-Garbiyye İli	0.3	0	0	1	0	0	None	0	9	0	0	0
+2000	K3	somali-ingiliz-askeri-idaresi	İtalyan Somalisi İngiliz Askerî İdaresi	0.3	0	0	1	0	0	None	0	9	0	0	0
+2001	K3	somali-ulusal-gecis-hukumeti	Somali Geçici Ulusal Hükümeti (Arta/Cibuti)	0.3	0	0	1	0	0	None	0	9	0	0	0
+2002	K3	burundi-krallik	Burundi Krallığı (bağımsız)	0.3	0	0	1	0	0	None	0	9	0	0	2
+2003	K3	malavi	Malavi	0.3	0	0	1	0	0	None	0	9	0	0	0
+2004	K3	guney-afrika-cumhuriyeti	Güney Afrika Cumhuriyeti	0.3	0	0	1	0	0	None	0	9	0	0	0
+2005	K3	svaziland	Svaziland Krallığı (2018'den eSwatini)	0.3	0	0	1	0	0	None	0	9	0	0	0
+2006	K3	mali-federasyonu	Mali Federasyonu (Senegal + Sudan Cumhuriyeti)	0.3	0	0	1	0	0	None	0	9	0	0	0
+2007	K3	katanga	Katanga Devleti	0.3	0	0	1	0	0	None	0	9	0	0	0
+2008	K3	ryukyu-abd-idaresi	Ryukyu Adaları ABD İdaresi	0.3	0	0	1	0	0	None	0	9	0	0	0
+2009	K3	singapur	Singapur (özyönetim 1959; Malezya içi 1963-65; Cumhuriyet 1965)	0.3	0	0	1	0	0	None	0	9	0	0	0
+2010	K3	untea	UNTEA (BM Geçici İdaresi, Batı Yeni Gine)	0.3	0	0	1	0	0	None	0	9	0	0	0
+2011	K3	solomon-adalari	Solomon Adaları	0.3	0	0	1	0	0	None	0	9	0	0	0
+2012	K3	daglik-karabag	Dağlık Karabağ Cumhuriyeti (Artsakh; fiilî)	0.3	0	0	1	0	0	None	0	9	0	0	0
+2013	K3	ickerya	Çeçenistan Içkerya Cumhuriyeti (fiilî)	0.3	0	0	1	0	0	None	0	9	0	0	0
+2014	K3	turkmenistan	Türkmenistan	0.3	0	0	1	0	0	None	0	9	0	0	0
+2015	K3	trinidad-tobago	Trinidad ve Tobago	0.3	0	0	1	0	0	None	0	9	0	0	0
+2016	K3	grenada-devrimci-hukumet	Grenada Halk Devrimci Hükûmeti (PRG → Devrimci Askerî Konsey)	0.3	0	0	1	0	0	None	0	9	0	0	0
+2017	K3	finlandiya-demokratik-cumhuriyeti	Finlandiya Demokratik Cumhuriyeti (Terijoki)	0.3	0	0	1	0	0	None	0	9	0	0	0
+2018	K3	sarawak-tac-kolonisi	Sarawak Tac Kolonisi	0.3	0	0	1	0	0	None	0	9	0	0	0
+2019	K3	myanmar-birmanya	Birmanya Birligi (Myanmar)	0.3	0	0	1	0	0	None	0	9	0	0	0
+2020	K3	nauru-cumhuriyeti	Nauru Cumhuriyeti	0.3	0	0	1	0	0	None	0	9	0	0	0
+2021	K3	untaet	UNTAET (BM Doğu Timor Geçici İdaresi)	0.3	0	0	1	0	0	None	0	9	0	0	0
+2022	K3	guney-vietnam	Güney Vietnam (Vietnam Devleti 1949 -> Vietnam Cumhuriyeti 1955)	0.3	0	0	1	0	0	None	0	9	0	0	0
+2023	K3	cezayir	Cezayir Demokratik ve Halk Cumhuriyeti	0.3	0	0	1	0	0	None	0	8	0	0	0
+2024	K3	birlesik-arap-cumhuriyeti	Birleşik Arap Cumhuriyeti (Mısır-Suriye; Suriye 28.09.1961'de ayrıldı, Mısır adı 1971'e dek korudu)	0.3	0	0	1	0	0	None	0	8	0	0	0
+2025	K3	misir-arap-cumhuriyeti	Mısır Arap Cumhuriyeti	0.3	0	0	1	0	0	None	0	8	0	0	0
+2026	K3	eritre-ingiliz-askeri-idaresi	Eritre İngiliz Askerî İdaresi	0.3	0	0	1	0	0	None	0	8	0	0	0
+2027	K3	eritre-federasyon	Etiyopya-Eritre Federasyonu (Eritre özerk birimi)	0.3	0	0	1	0	0	None	0	8	0	0	0
+2028	K3	somali-cumhuriyeti	Somali Cumhuriyeti (1969'dan Demokratik Cumhuriyet; 1991'de merkez çöktü)	0.3	0	0	1	0	0	None	0	8	0	0	0
+2029	K3	afar-issa-fransiz-bolgesi	Afarlar ve İssalar Fransız Bölgesi	0.3	0	0	1	0	0	None	0	8	0	0	0
+2030	K3	zengibar-halk-cumhuriyeti	Zengibar ve Pemba Halk Cumhuriyeti	0.3	0	0	1	0	0	None	0	8	0	0	0
+2031	K3	rodezya-nyasaland-federasyonu	Rodezya ve Nyasaland Federasyonu (Orta Afrika Federasyonu)	0.3	0	0	1	0	0	None	0	8	0	0	0
+2032	K3	namibya-gecici-ulusal-birlik-hukumeti	Güneybatı Afrika Geçici Ulusal Birlik Hükümeti	0.3	0	0	1	0	0	None	0	8	0	0	0
+2033	K3	gana	Gana (Dominyon; Cumhuriyet 1960-07-01)	0.3	0	0	1	0	0	None	0	8	0	0	0
+2034	K3	siyera-leon	Sierra Leone	0.3	0	0	1	0	0	None	0	8	0	0	0
+2035	K3	dahomey-benin	Dahomey Cumhuriyeti (1975-11-30'dan Benin)	0.3	0	0	1	0	0	None	0	8	0	0	0
+2036	K3	yukari-volta-burkina	Yukarı Volta (1984-08-04'ten Burkina Faso)	0.3	0	0	1	0	0	None	0	8	0	0	0
+2037	K3	biafra	Biafra Cumhuriyeti	0.3	0	0	1	0	0	None	0	8	0	0	0
+2038	K3	cad-gunt	Çad Ulusal Birlik Geçiş Hükümeti (GUNT)	0.3	0	0	1	0	0	None	0	8	0	0	0
+2039	K3	angola-gecis-hukumeti	Angola Geçiş Hükümeti (Alvor)	0.3	0	0	1	0	0	None	0	8	0	0	0
+2040	K3	angola	Angola Halk Cumhuriyeti (MPLA) / Angola Cumhuriyeti	0.3	0	0	1	0	0	None	0	8	0	0	0
+2041	K3	kibris-cumhuriyeti	Kıbrıs Cumhuriyeti	0.3	0	0	1	0	0	None	0	8	0	0	0
+2042	K3	akrotiri-dekelya	Akrotiri ve Dekelya Egemen Üs Bölgeleri	0.3	0	0	1	0	0	None	0	8	0	0	0
+2043	K3	malaya-birligi	Malaya Birliği (Malayan Union)	0.3	0	0	1	0	0	None	0	8	0	0	0
+2044	K3	yunanistan-gecici-demokratik-hukumet	Yunanistan Geçici Demokratik Hükûmeti (Markos, iç savaş)	0.3	0	0	1	0	0	None	0	8	0	0	0
+2045	K3	dogu-slavonya-untaes	Doğu Slavonya, Baranya ve Batı Sirmiyum (BM Geçici İdaresi, UNTAES)	0.3	0	0	1	0	0	None	0	8	0	0	0
+2046	K3	azerbaycan-cumhuriyeti	Azerbaycan Cumhuriyeti	0.3	0	0	1	0	0	None	0	8	0	0	0
+2047	K3	kibris-ingiliz-ussler	Akrotiri ve Dikelya Egemen Üs Bölgeleri	0.3	0	0	1	0	0	None	0	8	0	0	0
+2048	K3	newfoundland-komisyon-hukumeti	Newfoundland Komisyon Hükûmeti (Taç Kolonisi)	0.3	0	0	1	0	0	None	0	8	0	0	0
+2049	K3	vietnam-dc	Vietnam Demokratik Cumhuriyeti (ilân)	0.3	0	0	1	0	0	None	0	8	0	0	1
+2050	K3	bingazi-emirligi	Sirenayka (Bingazi) Emirliği (İdris es-Senûsî)	0.3	0	0	1	0	0	None	0	7	0	0	0
+2051	K3	etiyopya-gecis-hukumeti	Etiyopya Geçiş Hükümeti (TGE)	0.3	0	0	1	0	0	None	0	7	0	0	0
+2052	K3	somali-italyan-vesayet	İtalyan Somalisi BM Vesayet İdaresi (AFIS)	0.3	0	0	1	0	0	None	0	7	0	0	0
+2053	K3	somaliland-cumhuriyeti	Somaliland Cumhuriyeti (tanınmamış fiilî devlet)	0.3	0	0	1	0	0	None	0	7	0	0	0
+2054	K3	cibuti	Cibuti Cumhuriyeti	0.3	0	0	1	0	0	None	0	7	0	0	0
+2055	K3	uganda	Uganda (1967'ye dek krallıkların federal yapısı)	0.3	0	0	1	0	0	None	0	7	0	0	0
+2056	K3	mozambik-gecis-hukumeti	Mozambik Geçiş Hükümeti (Lusaka Anlaşması)	0.3	0	0	1	0	0	None	0	7	0	0	0
+2057	K3	transkei	Transkei (Bantustan, 'bağımsız')	0.3	0	0	1	0	0	None	0	7	0	0	0
+2058	K3	venda-bantustan	Venda (Bantustan)	0.3	0	0	1	0	0	None	0	7	0	0	0
+2059	K3	lesoto	Lesoto Krallığı	0.3	0	0	1	0	0	None	0	7	0	0	0
+2060	K3	rodezya-udi	Rodezya (UDI devleti; 1970-03-02'den Cumhuriyet)	0.3	0	0	1	0	0	None	0	7	0	0	0
+2061	K3	gine	Gine Cumhuriyeti	0.3	0	0	1	0	0	None	0	7	0	0	0
+2062	K3	senegal	Senegal Cumhuriyeti	0.3	0	0	1	0	0	None	0	7	0	0	0
+2063	K3	gambiya	Gambiya	0.3	0	0	1	0	0	None	0	7	0	0	0
+2064	K3	yesilburun	Yeşilburun Cumhuriyeti	0.3	0	0	1	0	0	None	0	7	0	0	0
+2065	K3	gurcistan-cumhuriyeti	Gürcistan Cumhuriyeti	0.3	0	0	1	0	0	None	0	7	0	0	0
+2066	K3	ermenistan-cumhuriyeti	Ermenistan Cumhuriyeti	0.3	0	0	1	0	0	None	0	7	0	0	0
+2067	K3	pasundan-devleti	Pasundan Devleti (Batı Cava)	0.3	0	0	1	0	0	None	0	7	0	0	0
+2068	K3	tuvalu	Tuvalu	0.3	0	0	1	0	0	None	0	7	0	0	0
+2069	K3	berlin-bati	Batı Berlin (üç Müttefik sektörü, özel statü)	0.3	0	0	1	0	0	None	0	7	0	0	0
+2070	K3	saar-protektorati	Saar Protektorası (Fransa ile ekonomik birlik)	0.3	0	0	1	0	0	None	0	7	0	0	0
+2071	K3	macaristan-cumhuriyeti	Macaristan Cumhuriyeti	0.3	0	0	1	0	0	None	0	7	0	0	0
+2072	K3	triyeste-serbest-toprak	Triyeste Serbest Toprağı (A bölgesi Anglo-Amerikan, B bölgesi Yugoslav askerî idaresi)	0.3	0	0	1	0	0	None	0	7	0	0	0
+2073	K3	transdinyester	Transdinyester (Pridnestrovie)	0.3	0	0	1	0	0	None	0	7	0	0	0
+2074	K3	guyana	Guyana (Kooperatif Cumhuriyeti 1970-02-23)	0.3	0	0	1	0	0	None	0	7	0	0	0
+2075	K3	salo-cumhuriyeti	İtalyan Sosyal Cumhuriyeti (Salò)	0.3	0	0	1	0	0	None	0	7	0	0	0
+2076	K3	sirbistan-nedic	Sırbistan Millî Kurtuluş Hükûmeti (Nedić)	0.3	0	0	1	0	0	None	0	7	0	0	0
+2077	K3	dogu-turkistan-cumhuriyeti-gulca	Doğu Türkistan Cumhuriyeti (II, Gulca / Üç Vilayet)	0.3	0	0	1	0	0	None	0	7	0	0	0
+2078	K3	urdun-hasimi-krallik	Ürdün Haşimî Krallığı (Şarkî Ürdün Haşimî Krallığı → 1950 Ürdün)	0.3	0	0	1	0	0	None	0	7	0	0	0
+2079	K3	bhopal-eyaleti-1949	Bopal Eyaleti (Part C, 1949-1956)	0.3	0	0	1	0	0	None	0	7	0	0	0
+2080	K3	filipinler-cumhuriyeti	Filipinler Cumhuriyeti	0.3	0	0	1	0	0	None	0	7	0	0	0
+2081	K3	alman-isgali-karadag	Alman İşgali Altındaki Karadağ	0.3	0	0	1	0	0	None	0	7	0	0	0
+2082	K3	birlesik-arap-emirlikleri	Birleşik Arap Emirlikleri	0.3	0	0	1	0	0	None	0	7	0	0	0
+2083	K3	madagaskar	Madagaskar Cumhuriyeti	0.3	0	0	1	0	0	None	0	7	0	0	0
+2084	K3	garbi-trakya	Garbî Trakya Hükûmet-i Müstakillesi	0.3	0	0	1	0	0	None	0	6	0	0	3
+2085	K3	tunus	Tunus Cumhuriyeti	0.3	0	0	1	0	0	None	0	6	0	0	0
+2086	K3	libya-fransiz-fizan	Fizan-Gadames Fransız Askerî İdaresi	0.3	0	0	1	0	0	None	0	6	0	0	0
+2087	K3	libya-cumhuriyet-cemahiriye	Libya Arap Cumhuriyeti → Libya Arap Cemahiriyesi (1977)	0.3	0	0	1	0	0	None	0	6	0	0	0
+2088	K3	sudan-cumhuriyeti	Sudan Cumhuriyeti	0.3	0	0	1	0	0	None	0	6	0	0	0
+2089	K3	puntland	Puntland Devleti (özerk)	0.3	0	0	1	0	0	None	0	6	0	0	0
+2090	K3	zengibar-bagimsiz-sultanlik	Zengibar Sultanlığı (bağımsız)	0.3	0	0	1	0	0	None	0	6	0	0	0
+2091	K3	burundi-cumhuriyeti	Burundi Cumhuriyeti	0.3	0	0	1	0	0	None	0	6	0	0	0
+2092	K3	anjuan-devleti	Anjuan Devleti (ayrılıkçı)	0.3	0	0	1	0	0	None	0	6	0	0	0
+2093	K3	zambiya	Zambiya	0.3	0	0	1	0	0	None	0	6	0	0	0
+2094	K3	bophuthatswana	Bophuthatswana (Bantustan)	0.3	0	0	1	0	0	None	0	6	0	0	0
+2095	K3	ciskei	Ciskei (Bantustan)	0.3	0	0	1	0	0	None	0	6	0	0	0
+2096	K3	togo	Togo Cumhuriyeti	0.3	0	0	1	0	0	None	0	6	0	0	0
+2097	K3	moritanya	Moritanya İslam Cumhuriyeti	0.3	0	0	1	0	0	None	0	6	0	0	0
+2098	K3	gine-bissau	Gine-Bissau (PAIGC ilanı 1973-09-24; Portekiz tanıması 1974-09-10)	0.3	0	0	1	0	0	None	0	6	0	0	0
+2099	K3	kamerun	Kamerun Cumhuriyeti (1961 Federal; 1972 Birleşik; 1984 Kamerun)	0.3	0	0	1	0	0	None	0	6	0	0	0
+2100	K3	orta-afrika-imparatorlugu	Orta Afrika İmparatorluğu (Bokassa)	0.3	0	0	1	0	0	None	0	6	0	0	0
+2101	K3	laos-kralligi	Laos Krallığı (tam bağımsızlık 1953)	0.3	0	0	1	0	0	None	0	6	0	0	0
+2102	K3	pathet-lao-hukumeti	Pathet Lao (Neo Lao Issara) Direniş Hükûmeti	0.3	0	0	1	0	0	None	0	6	0	0	0
+2103	K3	singapur-kolonisi	Singapur Kolonisi	0.3	0	0	1	0	0	None	0	6	0	0	0
+2104	K3	cekya	Çek Cumhuriyeti	0.3	0	0	1	0	0	None	0	6	0	0	0
+2105	K3	slovakya	Slovakya Cumhuriyeti	0.3	0	0	1	0	0	None	0	6	0	0	0
+2106	K3	polonya-iii-cumhuriyet	Polonya Cumhuriyeti (III. Cumhuriyet)	0.3	0	0	1	0	0	None	0	6	0	0	0
+2107	K3	bosna-hersek	Bosna-Hersek Cumhuriyeti / Bosna-Hersek	0.3	0	0	1	0	0	None	0	6	0	0	0
+2108	K3	kosova-golge-cumhuriyeti	Kosova Cumhuriyeti (gölge devlet, Rugova)	0.3	0	0	1	0	0	None	0	6	0	0	0
+2109	K3	moldova	Moldova Cumhuriyeti	0.3	0	0	1	0	0	None	0	6	0	0	0
+2110	K3	tacikistan	Tacikistan	0.3	0	0	1	0	0	None	0	6	0	0	0
+2111	K3	aruba-ozerk	Aruba (ayrı ülke statüsü)	0.3	0	0	1	0	0	None	0	6	0	0	0
+2112	K3	vietnam-imparatorlugu-1945	Vietnam İmparatorluğu (Bảo Đại, Japon himayesi)	0.3	0	0	1	0	0	None	0	6	0	0	0
+2113	K3	ezo-cumhuriyeti	Ezo Cumhuriyeti (Hakodate)	0.3	0	0	1	0	0	None	0	6	0	0	0
+2114	K3	cin-sovyet-cumhuriyeti	Çin Sovyet Cumhuriyeti (Jiangxi)	0.3	0	0	1	0	0	None	0	6	0	0	0
+2115	K3	ozak	Adriyatik Kıyı Harekât Bölgesi (OZAK)	0.3	0	0	1	0	0	None	0	6	0	0	0
+2116	K3	arnavutluk-alman-himayesi	Arnavutluk (Alman İşgali ve Bağımsız Arnavutluk Krallığı 1943-44)	0.3	0	0	1	0	0	None	0	6	0	0	0
+2117	K3	misir-gazze-idaresi	Gazze Şeridi (Mısır idaresi)	0.3	0	0	1	0	0	None	0	6	0	0	0
+2118	K3	fetret-isa	İsa Çelebi Saltanatı (Bursa)	0.2	0	0	1	0	0	None	0	5	0	0	4
+2119	K3	ispanya-cumhuriyet-2	İspanya II. Cumhuriyeti (1931-1939)	0.2	0	0	1	0	0	None	0	5	0	0	0
+2120	K3	tanca-uluslararasi-bolge	Tanca Uluslararası Bölgesi	0.2	0	0	1	0	0	None	0	5	0	0	0
+2121	K3	cezayir-gpra	Cezayir Cumhuriyeti Geçici Hükümeti (GPRA)	0.2	0	0	1	0	0	None	0	5	0	0	2
+2122	K3	somaliland-1960	Somaliland Devleti (1960 kısa bağımsızlık)	0.2	0	0	1	0	0	None	0	5	0	0	0
+2123	K3	morityus	Mauritius	0.2	0	0	1	0	0	None	0	5	0	0	0
+2124	K3	mali	Mali Cumhuriyeti	0.2	0	0	1	0	0	None	0	5	0	0	0
+2125	K3	senegambiya	Senegambiya Konfederasyonu	0.2	0	0	1	0	0	None	0	5	0	0	0
+2126	K3	fildisi-sahili	Fildişi Sahili Cumhuriyeti	0.2	0	0	1	0	0	None	0	5	0	0	0
+2127	K3	cad	Çad Cumhuriyeti	0.2	0	0	1	0	0	None	0	5	0	0	0
+2128	K3	aden-kolonisi	Aden Kolonisi	0.2	0	0	1	0	0	None	0	5	0	0	0
+2129	K3	malta	Malta (bağımsızlık 1964; Cumhuriyet 1974-12-13)	0.2	0	0	1	0	0	None	0	5	0	0	0
+2130	K3	surinam	Surinam (bağımsız)	0.2	0	0	1	0	0	None	0	5	0	0	0
+2131	K3	falkland-arjantin-isgali	Falkland/Malvinas — Arjantin yönetimi	0.2	0	0	1	0	0	None	0	5	0	0	0
+2132	K3	roma-cumhuriyeti-1849	Roma Cumhuriyeti (Mazzini)	0.2	0	0	1	0	0	None	0	5	0	0	0
+2133	K3	bavyera-konsey-cumhuriyeti	Bavyera Konsey (Sovyet) Cumhuriyeti	0.2	0	0	1	0	0	None	0	5	0	0	0
+2134	K3	mengjiang	Mengjiang (Moğol Askerî Hükûmeti → Moğol Birleşik Özerk Hükûmeti)	0.2	0	0	1	0	0	None	0	5	0	0	0
+2135	K3	kuzey-borneo-tac-kolonisi	Kuzey Borneo Tâc Kolonisi (İngiliz, Labuan dahil)	0.2	0	0	1	0	0	None	0	5	0	0	0
+2136	K3	sahra-arap-demokratik-cumhuriyeti	Sahra Arap Demokratik Cumhuriyeti (Polisario)	0.2	0	0	1	0	0	None	0	4	0	0	0
+2137	K3	arap-cumhuriyetleri-federasyonu	Arap Cumhuriyetleri Federasyonu (Mısır-Libya-Suriye, nominal)	0.2	0	0	1	0	0	None	0	4	0	0	0
+2138	K3	angola-unita-fnla	Angola Demokratik Halk Cumhuriyeti (UNITA–FNLA, Huambo)	0.2	0	0	1	0	0	None	0	4	0	0	0
+2139	K3	lao-issara-hukumeti	Lao Issara Hükûmeti	0.2	0	0	1	0	0	None	0	4	0	0	0
+2140	K3	palau	Palau Cumhuriyeti	0.2	0	0	1	0	0	None	0	4	0	0	0
+2141	K3	svalbard	Svalbard (Norveç egemenliği)	0.2	0	0	1	0	0	None	0	4	0	0	0
+2142	K3	partenopea-cumhuriyeti	Partenopa Cumhuriyeti	0.2	0	0	1	0	0	None	0	4	0	0	0
+2143	K3	karpat-ukrayna	Karpat Ukraynası	0.2	0	0	1	0	0	None	0	4	0	0	0
+2144	K3	macar-sovyet-cumhuriyeti	Macar Sovyet Cumhuriyeti	0.2	0	0	1	0	0	None	0	4	0	0	0
+2145	K3	italyan-karadag	Karadağ İtalyan Valiliği	0.2	0	0	1	0	0	None	0	4	0	0	0
+2146	K3	ljubljana-ili	Ljubljana İli (İtalyan)	0.2	0	0	1	0	0	None	0	4	0	0	0
+2147	K3	dogu-turkistan-islam-cumhuriyeti	Doğu Türkistan İslâm Cumhuriyeti (I, Kaşgar)	0.2	0	0	1	0	0	None	0	4	0	0	0
+2148	K3	doguhebei-ozerk	Doğu Hebei Komünizm Karşıtı Özerk Hükûmeti	0.2	0	0	1	0	0	None	0	4	0	0	0
+2149	K3	tanca-bolgesi	Tanca Uluslararası Bölgesi	0.2	0	0	1	0	0	None	0	4	0	0	0
+2150	K3	arap-birligi-irak-urdun	Arap Birliği (Irak-Ürdün Federasyonu)	0.2	0	0	1	0	0	None	0	4	0	0	0
+2151	K3	da-chu-zhang-bangchang	Da Chu (Zhang Bangchang, 大楚)	0.2	0	0	1	0	0	None	0	4	0	0	0
+2152	K3	vanuatu	Vanuatu Cumhuriyeti	0.2	0	0	1	0	0	None	0	3	0	0	0
+2153	K3	birlesik-arap-devletleri	Birleşik Arap Devletleri (BAC + Yemen Mütevekkilî Krallığı)	0.2	0	0	1	0	0	None	0	3	0	0	0
+2154	K3	esved-ansi-yemen	Esved el-Ansî Yemen Yönetimi	0.2	0	0	1	0	0	None	0	2	0	0	0
+2155	K3	maldivler-cumhuriyeti	Maldivler Cumhuriyeti	0.1	0	0	0	0	0	None	0	1	0	0	0
+2156	K3	sao-tome-ve-principe	São Tomé ve Príncipe Cumhuriyeti	0.1	0	0	0	0	0	None	0	1	0	0	0
