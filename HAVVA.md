@@ -1,11 +1,11 @@
 # HAVVA raporu — 14.12.2026 (gece) — HAVVA 14 ARALIK (C:\atlas)
 
 ## Yapılan (origin'de; Emre 14.12 bu oturumda her parçada itmeyi onayladı)
-- ÖNEM SIRALI DALGALAR + İKİNCİ ve ÜÇÜNCÜ KAYNAK TURU (görev C1): yalnız origin/ek-okuma-ucuncu-kaynak-1214 @09c7cb080 alınsın; tang, abbasi, song-ming, ikinci-kaynak dallarının hepsini içerir.
-  32 kart: 24 açık, 8 gizli (Tang 8/12, Abbâsî 10/10, Song-Ming 6/10 açık). C1'de 15 gizli karttan 7'si açıldı.
+- ÖNEM SIRALI DALGALAR + İKİNCİ ve ÜÇÜNCÜ KAYNAK TURU (görev C1): yalnız origin/ek-okuma-ucuncu-kaynak-1214 @b96f2747e alınsın; tang, abbasi, song-ming, ikinci-kaynak dallarının hepsini içerir.
+  32 kart: 22 açık, 10 gizli (Tang 8/12, Abbâsî 9/10, Song-Ming 5/10 açık). LAB denetiminin 5 bulgusu işlendi.
   sina2 üç dosyada çıkış 0; main ile kuru birleştirme çatışmasız.
-  denetle/paketle/surum_damgala KOŞMADI; ikinci okuyucu denetimi yapılmadı; yayın Emre onayıyla.
-  Borç: B-HAVVA-1214-5,-6,-8..-15 açık, -7 kapandı. Çelişki: K3 karar, K4 ve K5 yeni.
+  denetle/paketle/surum_damgala KOŞMADI; ikinci okuyucu denetimini LAB yaptı; yayın Emre onayıyla.
+  Borç: B-HAVVA-1214-5..-15 açık. Çelişki: K3 karar, K4-K8 yeni.
 - TDV artık okunuyor: bu makinedeki Claude eklentili Chrome'dan (aşağıdaki 'TDV OKUNMADI' satırları eskidir).
 - Dal origin/ek-okuma-alman-1214: 60 ek okuma kartı, 8 dosya (data/ekokuma_<ad>_1214.js):
   1. tur: alman_habsburg 22 · lehistan 8 · isvec 4 · hollanda 6. 2. tur: habsburg_2 5 · lehistan_2 5 · isvec_2 4 · hollanda_2 6.
