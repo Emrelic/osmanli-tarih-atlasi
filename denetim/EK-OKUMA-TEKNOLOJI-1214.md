@@ -24,7 +24,15 @@ Osmanlı demiryolları/Hicaz/Bağdat/Transhazar, Müteferrika (ekokuma_toplum) A
 
 Doğrulama (betik): sözdizimi, id benzersizliği, metin 946-1230 karakter, `olay` günü+kelimesi gerçek maddeyle eşleşiyor (10/10).
 
-## DÜRÜST UYARI — kaynaklar OKUNMADI
+## GÜNCEL DURUM (ikinci tur, macOS PDFKit ile okundu)
+Okunan: Gevher Nesibe 4 makale (Hayırlıdağ 2021, Dündar vd. 2019, Çelik 2017, Kutlu 2017) → çift+ kaynak, `yayin_adayi` kalktı.
+Nagashino (Noordam 2023, tek) · Süveyş (Uygur 2018, tek) · Karantina (Sarı 2021, tek): `yayin_adayi:false`.
+Okunmuş kaynağı olmayan 6 kart (Memlük, Atlantik kablosu, Trans-Sibirya, Stockton, D'Arcy, Safevi): `kaynak` "okunmuş kaynak yok", aday literatür ic_not'ta.
+Değişen/çıkarılan iddialar: Süveyş angarya cümlesi çıkarıldı, onay 19 Mart 1866 eklendi · Nagashino 'sayı daha düşük' çıkarıldı, Mohaç/Börekçi eklendi ·
+Karantina 'II. Mahmud 1830'lar' ve 'dinî tevekkül' çıkarıldı (1831 geçici, 1838 Meclis-i Tahaffuz) · Gevher Nesibe kanat tartışması, 'Mardin'den sonra ilk', müzik tedavisi yorum. Malta 1764 sınanamadı.
+TDV (403) ve Sarıyıldız Belleten PDF'i (metin katmanı bozuk) okunamadı. Aşağıdaki bölüm ilk turun durumudur.
+
+## (İlk tur) kaynaklar OKUNMADI
 Bu turda yalnız arama özetleri görüldü (WebSearch); hiçbir kaynağın tam metni açılmadı. Kaynak alanındaki eserler bilinen literatürdür,
 sayfa numarası çoğunda yok. Bu yüzden: **çift teyitli sayısı = 0** (okunarak teyit yok), hepsi `yayin_adayi:false`. Yayına ancak
 kaynakları okunduktan sonra (özellikle TDV maddeleri: Kansu Gavrî, Gevher Nesibe) yükseltilmeli. TDV kapsamıyla doğrulanamayan iddialar
