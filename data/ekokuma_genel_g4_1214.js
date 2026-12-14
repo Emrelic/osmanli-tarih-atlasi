@@ -67,7 +67,7 @@ window.EKOKUMA_GENEL_G4_1214 = [
 { id:"nesne-ulug-bey-rasathanesi-baslangic-yili-tarihsiz-mektuplar", tur:"teknik-bilimsel",
   baslik:"Uluğ Bey Rasathanesi'nin 'başlangıç yılı' neden kesin değil? Kâşî'nin tarihsiz mektupları",
   olay:["1420-01-01|Uluğ Bey Rasathanesi'nin inşaatı başladı"],
-  kisa:"Semerkant Rasathanesi'nin kuruluşu 1420 diye anılır; ama inşaatı anlatan çağdaş kaynaklardan Kâşî'nin iki mektubu tarihsizdir ve binanın zaten «bitmek üzere» olduğunu söyler.",
+  kisa:"Semerkant Rasathanesi'nin kuruluşu 1420 diye anılır (Özcan bunu Küyel'e dayandırır); Özcan'a göre Kâşî'nin iki mektubu tarihsizdir ve binanın tamamlanmak üzere olduğunu anlatır. Fazlıoğlu ise başlangıç için 1420'yi tek ve kesin saymaz; 1421, 1424 ve 1427 de geçer.",
   metin:"Özcan'a göre Gıyâseddîn Cemşîd el-Kâşî babasına yazdığı iki tarihsiz mektupta rasathanenin planını ve inşasının tamamlanmak üzere olduğunu anlatır; Bagherî Kâşî'nin Kâş'tan Semerkant'a 1421'de gittiğini yazar, bina medreseyle paralel yükseldiyse gelişi 1420-21 olabilir. Mektuba göre yapı yuvarlak planlıdır, çevresi 200 Kâşhân arşını (yaklaşık 151,6 m); sekstant, tuğla zayıf olduğu için bir kayaya oyulacaktır (Özcan'ın 2011 gezisinde yarıçap yaklaşık 40 m). Özcan Uluğ Bey'in rasathaneyi 1420'de yaptırdığını başka bir kaynağa (Küyel) dayandırarak yazar.",
   kesinlik:"tartismali",
   kaynak:"OKUNAN: Emine Sonnur Özcan, «Astronom-Hükümdâr Uluğ Bey'in Bilim Kenti Semerkand», Hacettepe Üniversitesi Türkiyat Araştırmaları Dergisi 35 (2021 Güz), s. 224, 228-231 (DergiPark article-file/1414338; tam metin, s. 223-235). Kâşî mektupları (M. Bagherî, 1997, s. 242-246; E. S. Kennedy, 1960, s. 191-213) ve Küyel (1996, s. 295-296) OKUNMADI, dipnottan.",
