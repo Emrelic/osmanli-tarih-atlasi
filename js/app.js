@@ -14181,7 +14181,7 @@ var _EKOKUMA_DOSYA_ADLARI = [
   // 🆕 14 Aralık 2026 — 1214 partisi (KASA kapısı): ek okuma dalları (MAC, HAVVA, UMIT, EMRELIC).
   "ekokuma_abd_rusya_1214", "ekokuma_alman_habsburg_1214", "ekokuma_avrupa_a", "ekokuma_balkan_kafkas_1214",
   "ekokuma_buyuk_devletler_a_1214", "ekokuma_buyuk_devletler_b_1214", "ekokuma_buyuk_devletler_c_1214", "ekokuma_buyuk_devletler_d_1214",
-  "ekokuma_cin2_1214", "ekokuma_cin_cumhuriyeti_ek1", "ekokuma_cin_mogol_1213", "ekokuma_cin_okuma2_1214",
+  "ekokuma_cin2_1214", "ekokuma_cin_cumhuriyeti_ek1", "ekokuma_cin_mogol_1213", "ekokuma_cin_okuma2_1214", "ekokuma_onem_tang_1214",
   "ekokuma_d1_osm_b3_1212", "ekokuma_d1_osm_b4_1212", "ekokuma_d1_osm_b5_1214", "ekokuma_d1_osm_c1_1214",
   "ekokuma_d1_osm_c2_1214", "ekokuma_fatimi_ek1", "ekokuma_fransa_1214", "ekokuma_goryeo_ek1",
   "ekokuma_habsburg_2_1214", "ekokuma_hindistan_a", "ekokuma_hollanda_1214", "ekokuma_hollanda_2_1214",

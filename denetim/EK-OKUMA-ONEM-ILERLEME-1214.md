@@ -1,0 +1,7 @@
+# EK OKUMA — önem sıralı dalgalar, ilerleme
+
+Görev: `GOREV-EK-OKUMA-DEVLET-ONEM-1214.md` (dal `devlet-onem-1214`).
+
+| sıra | çizgi/kayıt | hedef kart | değerlendirilen madde | yazılan | elenen (neden) | teyitsiz | dal | tarih |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Çin / Tang | ≤12 | 33 (savaş 17 atlandı) | 12 | Wencheng 641 (madde anlatıyor; efsane için hakemli metin okunamadı) · Baekje 660 üç bin saraylı kadın (Samguk yusa okunamadı) · Goguryeo 668, Uygur 744, Karluk 766, Semerkant 711 (Tang çizgisi dışı, kendi devletinin dalgasına) · 618, 621, 649, 683, 705, 781, 907 (tören/veraset; yeni bilgi yok) · 624 kanunu, 682 Kutluğ, 755, 874 (zaman bütçesi; sonraki dalga adayı) | 0 (ikinci okuyucu + düzeltme) | ek-okuma-onem-tang-1214 | 14.12.2026 |
