@@ -30,37 +30,37 @@
 
 window.KRONOLOJI_ALMAN_1338_1517 = [
 
-{ t:"1378-11-29", devlet:"almanya", b:"İmparator IV. Karl Prag'da öldü", tur:"hukumdar", onem:4, dunya:3, kapsam:"ic", yer_id:"Prag",
+{ kimlik:"m-033632", t:"1378-11-29", devlet:"almanya", b:"İmparator IV. Karl Prag'da öldü", tur:"hukumdar", onem:4, dunya:3, kapsam:"ic", yer_id:"Prag",
   etiket:["hukumdar","kutsal-roma","konu-siyasi"],
   d:"Kutsal Roma İmparatoru IV. Karl 29 Kasım 1378'de Prag'da öldü. Roma'da imparator tacını 1355 Paskalyası'nda (ADB: 5 Nisan) giymişti; Altın Ferman 10 Ocak ve 25 Aralık 1356 diyetlerinde ilan edilmişti.",
   kaynak:"AÇILDI/OKUNDU: Deutsche Biographie «Karl IV.» (deutsche-biographie.de/118560085.html) — NDB başlığı «† 29.11.1378 Prag»; ADB «† am 29. Novbr. 1378»; imparator tacı Roma, ADB «5. April» 1355; Altın Ferman ADB «10. Januar und am 25. Decbr. 1356»",
   ic_not:"NDB ve ADB ölüm gününde birleşir (29 Kasım 1378); ADB yer vermez, NDB Prag der. Mezarı Prag Aziz Vitus Katedrali (arama özeti, sayfada okunmadı; maddeye yazılmadı)." },
 
-{ t:"1388-08-23", devlet:"almanya", b:"Döffingen Muharebesi — Württemberg Kontu II. Eberhard Svabya Şehirler Birliği'ni yendi", tur:"savas", onem:3, dunya:2, kapsam:"ic", yer_id:"Döffingen",
+{ kimlik:"m-033642", t:"1388-08-23", devlet:"almanya", b:"Döffingen Muharebesi — Württemberg Kontu II. Eberhard Svabya Şehirler Birliği'ni yendi", tur:"savas", onem:3, dunya:2, kapsam:"ic", yer_id:"", yer_kon:[48.713,8.9117],
   etiket:["savas","kutsal-roma","konu-siyasi","konu-askeri"],
   d:"23 Ağustos 1388'de Döffingen yakınında Württemberg Kontu II. Eberhard, Svabya şehirler birliğine karşı zafer kazandı; ADB'ye göre bu, birliğin Svabya'daki gücünü kırdı, ama zafer oğlu Ulrich'in ölümüyle ödendi. Stuttgarter Zeitung'a göre 10 000'den fazla kişi katıldı ve şehirler zayıfladı ama bağımsız kaldı.",
   kaynak:"AÇILDI/OKUNDU: ADB «Eberhard der Greiner» (de.wikisource.org/wiki/ADB:Eberhard_der_Greiner) — «am 23. August d. J. bei Döffingen»; «mit dem Tod seines Sohnes Ulrich erkauften Sieg»; AÇILDI/OKUNDU: Stuttgarter Zeitung «Die letzte große Schlacht in Süddeutschland» (stuttgarter-zeitung.de/lokales/boeblingen/…78890074.html) — 1388, >10 000 kişi, «blieben unabhängig»",
   ic_not:"ÇELİŞKİ (aynı kaynak ailesi içinde): ADB «Wenzel (deutscher König)» (deutsche-biographie.de/sfz56435.html) Döffingen'i «Juni 1388» diye anar; ADB «Eberhard der Greiner» 23 Ağustos 1388 verir. Gün için Eberhard maddesi (muharebeyi doğrudan anlatan) esas alındı; ikinci bağımsız teyit bulunamadı. Muharebenin kesin yeri ve sonucunun 'tam zafer' mi 'beraberlik' mi olduğu yorumda kaynaklar ayrılır (ADB / Stuttgarter Zeitung); maddeye yalnız her iki sayfanın söylediği yazıldı." },
 
-{ t:"1400-08-21", devlet:"almanya", b:"Rhense'de Pfalzgraf Ruprecht Roma Kralı seçildi (Wenzel'in indirilmesinin ertesi günü)", tur:"hukumdar", onem:4, dunya:2, kapsam:"ic", yer_id:"Rhens",
+{ kimlik:"m-033646", t:"1400-08-21", devlet:"almanya", b:"Rhense'de Pfalzgraf Ruprecht Roma Kralı seçildi (Wenzel'in indirilmesinin ertesi günü)", tur:"hukumdar", onem:4, dunya:2, kapsam:"ic", yer_id:"", yer_kon:[50.2815,7.6163],
   etiket:["hukumdar","kutsal-roma","konu-siyasi"],
   d:"Seçici prensler 21 Ağustos 1400'de Rhense'deki Königsstuhl'de Pfalzgraf Ruprecht'i Roma Kralı seçti; bir gün önce Lahnstein'da IV. Wenzel'in tahttan indirildiği ilan edilmişti. Ruprecht 6 Ocak 1401'de Köln'de taç giydi.",
   kaynak:"AÇILDI/OKUNDU: ADB «Wenzel (deutscher König)» (de.wikisource.org/wiki/ADB:Wenzel_(deutscher_K%C3%B6nig)) — Wenzel 20 Ağustos 1400 Lahnstein'da indirildi; «am folgenden Tage wählten die Kurfürsten auf dem Königsstuhl zu Rense den Pfalzgrafen Ruprecht zum Könige»; AÇILDI/OKUNDU: Residenzenforschung «Ruprecht von der Pfalz» (adw-goe.de/…/HBI/B_1_Ruprecht_von_der_Pfalz.pdf) — «Wahl Rhense 21. Aug. 1400, Krönung Köln 6. Jan. 1401, † 18. Mai 1410»",
   ic_not:"ÇELİŞKİ (Wenzel'in indirilmesi): ADB Wenzel 20 Ağustos 1400 (Lahnstein); Residenzenforschung «Wenzel» (…/B_1_Wenzel.pdf) 28 Ağustos 1400, Rhens. Ruprecht'in seçimi iki kaynakta da 21 Ağustos 1400 (Rhense) olduğundan madde yalnız seçime bağlandı; indirme günü maddeye yazılmadı (yalnız ADB'nin 'bir gün önce' ifadesi d'de var). Arama özetinde (sayfa açılmadı) Masaryk Üniv. kaynağı 20 Ağustos, RTA III Nr. 210 için 21 Ağustos geçer." },
 
-{ t:"1401-01-06", devlet:"almanya", b:"Ruprecht Köln'de kral olarak taç giydi", tur:"hukumdar", onem:2, dunya:1, kapsam:"ic", yer_id:"Köln",
+{ kimlik:"m-033647", t:"1401-01-06", devlet:"almanya", b:"Ruprecht Köln'de kral olarak taç giydi", tur:"hukumdar", onem:2, dunya:1, kapsam:"ic", yer_id:"Köln",
   etiket:["hukumdar","kutsal-roma","konu-siyasi"],
   d:"21 Ağustos 1400'de Rhense'de seçilen Ruprecht, 6 Ocak 1401'de Köln'de taç giydi; 18 Mayıs 1410'da Landskron Kalesi'nde (Oppenheim yakını) öldü.",
   kaynak:"AÇILDI/OKUNDU: Residenzenforschung «Ruprecht von der Pfalz» (adw-goe.de/fileadmin/forschungsprojekte/resikom/dokumente/pdfs/HBI/B_1_Ruprecht_von_der_Pfalz.pdf) — «Wahl Rhense 21. Aug. 1400, Krönung Köln 6. Jan. 1401. † 18. Mai 1410 Burg Landskron über Oppenheim»",
   ic_not:"Tek kaynak (Residenzenforschung maddesi). İkinci bağımsız teyit okunmadı; çift teyit YOK." },
 
-{ t:"1411-07-21", devlet:"almanya", b:"Sigismund ikinci seçimle Roma Kralı seçildi (ilk seçim 20 Eylül 1410)", tur:"hukumdar", onem:4, dunya:3, kapsam:"ic", yer_id:"",
+{ kimlik:"m-033653", odak_yer:["Frankfurt"], t:"1411-07-21", devlet:"almanya", b:"Sigismund ikinci seçimle Roma Kralı seçildi (ilk seçim 20 Eylül 1410)", tur:"hukumdar", onem:4, dunya:3, kapsam:"ic", yer_id:"",
   etiket:["hukumdar","kutsal-roma","konu-siyasi"],
   d:"Macar Kralı Sigismund'un Roma Kralı seçimi önce 20 Eylül 1410'da tartışmalı biçimde yapıldı; 21 Temmuz 1411'de seçim yinelendi ve kral kesinleşti.",
   kaynak:"AÇILDI/OKUNDU: Residenzenforschung «Sigismund (1410-37)» (adw-goe.de/fileadmin/forschungsprojekte/resikom/dokumente/pdfs/HBI/B_1_Sigismund.pdf) — «umstrittene Wahl zum dt. Kg. am 20. Sept. 1410 und erneut am 21. Juli 1411»; «nach seiner endgültigen Königswahl 1411»",
   ic_not:"Tek kaynak. Seçim yeri okunan metinde yok; yer_id bu yüzden boş bırakıldı." },
 
-{ t:"1414-11-08", devlet:"almanya", b:"Sigismund Aachen'da Roma Kralı olarak taç giydi", tur:"hukumdar", onem:3, dunya:2, kapsam:"ic", yer_id:"Aachen",
+{ kimlik:"m-033656", t:"1414-11-08", devlet:"almanya", b:"Sigismund Aachen'da Roma Kralı olarak taç giydi", tur:"hukumdar", onem:3, dunya:2, kapsam:"ic", yer_id:"Aachen",
   etiket:["hukumdar","kutsal-roma","konu-siyasi"],
   d:"Sigismund 8 Kasım 1414'te Aachen'da Roma-Alman Kralı olarak taç giydi.",
   kaynak:"AÇILDI/OKUNDU: Residenzenforschung «Sigismund (1410-37)» (adw-goe.de/…/HBI/B_1_Sigismund.pdf) — «Krönung … zum röm.-dt. Kg. in Aachen am 8. Nov. 1414»",
