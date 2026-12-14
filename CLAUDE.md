@@ -100,6 +100,21 @@ sabitli; sürüm değişikliği bilinçli yapılır).
   Kullanılmayan pay devreder, birikimli tavan aşılmaz. Büyük işten (alt ajan dalgası, uzun iş, yeni oturum) önce kullanım ölçülür; tavan aşılacaksa
   başlatılmaz, başlamış parça bitirilir, kalan `BORC-DEFTERI.md`ye yazılır. Emre o gün başka tavan söylerse
   o geçerlidir.
+- 🔴 **OTURUM ÖMRÜ VE İŞ KAYBI ÖNLEME** (Emre, 13 Aralık 2026): ① **Açılış tarihi:** her oturum açılırken
+  başlığın sonuna `· açılış GG.AA` yazılır (ör. "UMIT 13 ARALIK · açılış 13.12"; `set_session_title`).
+  ② **Biten iş = emeklilik:** iş bitip rapor verilince oturum hemen arşivlenir; beklemede kalmaz.
+  ③ **Yaş takibi:** koordinatör haftada en az bir kez (ve her `/devir` turunda) `list_sessions` ile açık
+  oturumları ve başlıktaki açılış tarihini tarar; **3 günü geçen** oturumu ya emekli eder ya da Emre'ye
+  gerekçesiyle bildirir; açılış tarihi olmayana tarih eklenir. ④ **Bulut oturumları sıkı takip:** her bulut
+  oturumu başlarken `claude/<ad>` dalı adı brife yazılır; koordinatör bitişte ve en geç 24 saatte dalı
+  `git fetch` ile ölçer (rapor kanıt değildir); itilmemiş iş varsa oturuma "commit + push" der, push
+  edilemiyorsa borca yazar. Bulut konteyneri geçicidir: itilmemiş iş kayıp sayılır. Bulutta kaynak
+  siteleri (TDV, DergiPark arama, Iranica…) çoğu zaman kapalıdır: kaynak okuma işi bilgisayara verilir.
+  ⑤ **Kayıp taraması:** her `/devir` turunda her makinede itilmemiş commit ve commit'siz değerli dosya
+  ölçülür (`git worktree list` + `status`); itilmemiş dal `yedek-<makine>-GGAA/<ad>` adıyla origin'e
+  yedeklenir (main'e değil); silme kararı Emre'nindir, yedeklenmeden hiçbir worktree silinmez.
+  ⑥ **Oturum başı commit:** yazma yapan oturum her parçada commit + kendi dalına push eder; "sonra"ya
+  bırakılmaz.
 - 🔴 **TASARRUF HER ZAMAN** (Emre, 4 Aralık 2026): token bol olsa da **darboğaz varmış gibi** çalışılır;
   hedef **en az tokenle en çok iş**. Paket yükseltmesi ya da limit sıfırlanması bu kuralı gevşetmez.
   Önlemler (her oturum, her makine):
@@ -156,6 +171,15 @@ sabitli; sürüm değişikliği bilinçli yapılır).
   Bulut kilitleri görmez; başka makinenin dosyasına yazmaz. Bitmeden commit + push şart (konteyner
   geçici); push 403 ise GitHub bağlantısı Emre'den istenir. KASA `origin/claude/*` dallarını ayrı
   worktree'de inceler, push kapısından geçirir, dalı siler; bir günden eski bulut dalı Emre'ye bildirilir.
+- 🔴 **Bağlam dolunca hemen devir** (Emre, 14 Aralık 2026 — koordinatör ve makine oturumları): bağlam
+  ~%80'e gelince ya da dolunca oturum işi bırakmaz, **hemen** şunu yapar: ① devir raporunu yazar
+  (`devir.py yaz <AD> dosya`; yarım iş ve çelişki `BORC-DEFTERI.md`ye "DEVAM NOTU" olarak) ② diğer koordinatör
+  oturumlara (genel koordinatör ve ilgili makine) durumu mesajla bildirir: hangi dal/commit, ne yarım, yeni
+  oturumun adı ③ yeni oturumu **`<MAKİNE ADI> <o günün günü> <AY>`** adıyla (ör. `EMRELIC 14 ARALIK`) açtırır:
+  kayıtlı makinede `uyandir.py uyandir <AD>`, kayıtlı değilse ya da yerel makinedeyse Emre'den `/devir makine <AD>` ister
+  ④ yeni oturum devri okuyup devralınca eski oturum emekli olur; açılışı yapılamayan devir "Emre'den beklenen"e yazılır.
+  Kısa sürede bitebilecek yarım iş önce bitirilir; bitmeyen yarım iş devir raporunda ve yeni koordinatöre mesajda
+  açıkça bildirilir (Emre, 14 Aralık 2026: "bitirip devret ya da yarımı yeni koordinatöre bildir").
 - 🔴 **Koşu biter bitmez iniş ve yayın** (Emre, 1 Kasım 2026): koşu bitince aynı oturum
   beklemeden `KOSU-YAYIN.md` iniş zincirini başlatır ve push kapısına kadar götürür; kimseden
   onay beklemez. (Koşu 31: bitiş 05:13, iniş 12:50 — 7,5 saat boş geçti.)

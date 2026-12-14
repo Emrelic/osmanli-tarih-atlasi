@@ -80,11 +80,11 @@
 #hakkinda-pencere button, #yapim-pencere button { margin-top: 4px; padding: 6px 16px; border-radius: 6px; border: 1px solid #f3e6c8; background: #5c1020; color: #f3e6c8; cursor: pointer; font: 14px "Segoe UI", sans-serif; }
 </style>
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.css" integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous">
-<script>window.SURUM="r18374";</script>
-<link rel="stylesheet" href="css/style.css?v=r157672921">
+<script>window.SURUM="r18483";</script>
+<link rel="stylesheet" href="css/style.css?v=r105936117">
 <link rel="stylesheet" href="css/auth.css?v=r262311923">  <!-- ÜYELİK penceresi (GIRIS-1124) — js/auth.js -->
 <!-- Telefon/tablet (parmakla kullanım) kuralları: masaüstü (fare) bu dosyayı hiç uygulamaz. -->
-<link rel="stylesheet" href="css/telefon.css?v=r195202078" media="(pointer: coarse)" id="telefon-css">
+<link rel="stylesheet" href="css/telefon.css?v=r94154517" media="(pointer: coarse)" id="telefon-css">
 <script>
 /* GÖRÜNÜM (Emre, 22 Kasım 2026): masaüstü ve telefon görünümü AYRI yapılardır; ⚙ Ayarlar'dan seçilir.
    localStorage "gorunum": "otomatik" (varsayılan: parmakla kullanılan küçük ekran = telefon) |
@@ -765,6 +765,7 @@
     <div id="sekme-bar" role="tablist">
       <button type="button" id="sekme-liste" role="tab" aria-selected="true">📜 Kronoloji</button>
       <button type="button" id="sekme-detay" role="tab" aria-selected="false">📖 Detay</button>
+      <button type="button" id="sekme-ek" role="tab" aria-selected="false" aria-disabled="true" class="sekme-gri" title="Bu maddeye bağlı ek okuma kartı yok">📚 Ek okuma</button>
     </div>
     <div id="sekme-bos">Kronoloji listesinden bir madde seçin.</div>
     <section id="olay-akisi">
@@ -847,6 +848,7 @@
            kutuları KALDIRILDI — künye · nasıl bilirdiniz · magazin · kişi kartları
            artık bu akordeonun satırları (js/app.js kartvizitSatirlari). -->
 
+      <div id="sekme-ek-baslik"></div>
       <div id="ob-ekokuma-butonlar"></div>
     </section>
   </aside>
@@ -2537,7 +2539,7 @@
      app.js'ten HEMEN ÖNCE ve bütün data/*.js'ten SONRA: seçili dil Türkçe değilse
      data/ceviri_<dil>_*.js'i document.write ile araya ekler ve OLAYLAR*/DEVLETLER
      metnini app.js `olaylar`ı kurmadan çevirir. Türkçede hiçbir çeviri dosyası inmez. -->
-<script src="data/ceviri_dizin.js?v=r253646002"></script>
+<script src="data/ceviri_dizin.js?v=r264350185"></script>
 <!-- ROMA/BIZANS PROGRAMI (ROMA-BAGLA-1208, EMRELIC): kisiler -> data/roma_birlestir.js window.KISILER'e katar;
      savaslar SAVASLAR_* ve kronoloji KRONOLOJI_COK_* desenleriyle app.js'te kendiliginden okunur;
      ek okuma + gorsel dosyalari js/app.js _EKOKUMA_DOSYA_ADLARI listesinden yuklenir -->
@@ -2683,7 +2685,7 @@
 <script src="js/ceviri.js?v=r90432557"></script>
 <script src="data/bolge_etiket_tanim.js?v=r214542328"></script>
 <script src="js/bolge_kronoloji.js?v=r226340679"></script>
-<script src="js/app.js?v=r100723175"></script>
+<script src="js/app.js?v=r49059776"></script>
 <!-- A-F ALTI KADEME · D/E/F KATMANI + ANTLAŞMA HARİTASI (GORUNUM-ABCD-0916, D-KATMAN).
      Kosu 12 bitince baglandi (17 Eylul). d_katman.js app.js'ten SONRA — guncelle()'yi sarar. -->
 <!-- ▼ data/paket_28.js — aşağıdaki 10 dosya buraya PAKETLENDİ (arac/paketle.py).
