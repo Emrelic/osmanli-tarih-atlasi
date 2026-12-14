@@ -18,7 +18,7 @@ import pyproj
 
 ESIK_KM = 5.0
 # denetle 8k: bu hat TAM KOR (hicbir gunu olculmedi) - kor defteri koşu sonrasi yazilir; kayit yazilmaz
-ATLA = {"bd-in"}
+ATLA = {"bd-in", "jo-iq"}   # denetle 8k: bu hatlar TAM KOR (kor defteri kosu sonrasi) - yazilmaz
 cs_yol, cikti_js, olcum_json = sys.argv[1:4]
 tr = pyproj.Transformer.from_crs(4326, 6933, always_xy=True).transform
 
@@ -44,6 +44,24 @@ CIFTLER = [
      "Kazakistan-Cin Sinir Anlasmasi", "1994-04-26"),
     ("pk-cn", ["Pakistan", "China"], ["pakistan", "cin-halk-cumhuriyeti"], "1963-03-02",
      "Cin-Pakistan Sinir Anlasmasi", "1963-03-02"),
+    # --- DALGA 1 (Emre 14 Aralik 2026): en bozuk devletler. f = iki taraf kunyesinin ORTAK basladigi gun
+    # (antlasma gunu OKUNMADI; sinir eski/tarihi). Gun bilinmiyorsa YYYY-01-01 (CLAUDE.md "Tarih uydurma").
+    ("sm-it", ["San Marino", "Italy"], ["san-marino", "italya-cumhuriyeti"], "1946-06-18",
+     "San Marino-Italya tarihi siniri (antlasma metni OKUNMADI)", "1946-06-18"),
+    ("jo-sa", ["Jordan", "Saudi Arabia"], ["urdun-hasimi-krallik", "suudi-arabistan"], "1965-01-01",
+     "Urdun-Suudi Arabistan sinir anlasmasi 1965 (gun OKUNMADI)", "1965-01-01"),
+    ("jo-sy", ["Jordan", "Syria"], ["urdun-hasimi-krallik", "suriye-arap-cumhuriyeti"], "1961-09-28",
+     "Urdun-Suriye mandater sinir (metin OKUNMADI)", "1961-09-28"),
+    ("jo-iq", ["Jordan", "Iraq"], ["urdun-hasimi-krallik", "irak-cumhuriyeti"], "1958-07-14",
+     "Urdun-Irak sinir (metin OKUNMADI)", "1958-07-14"),
+    ("tm-uz", ["Turkmenistan", "Uzbekistan"], ["turkmenistan", "ozbekistan"], "1991-10-27",
+     "SSCB cumhuriyetleri arasi sinir, 1991 sonrasi uluslararasi (metin OKUNMADI)", "1991-10-27"),
+    ("tm-ir", ["Turkmenistan", "Iran"], ["turkmenistan", "iran"], "1991-10-27",
+     "Turkmenistan-Iran siniri (1921/1957 SSCB-Iran sinir; metin OKUNMADI)", "1991-10-27"),
+    ("tm-af", ["Turkmenistan", "Afghanistan"], ["turkmenistan", "afganistan"], "1991-10-27",
+     "Turkmenistan-Afganistan siniri (metin OKUNMADI)", "1991-10-27"),
+    ("tm-kz", ["Turkmenistan", "Kazakhstan"], ["turkmenistan", "kazakistan"], "1991-12-16",
+     "Turkmenistan-Kazakistan siniri (metin OKUNMADI)", "1991-12-16"),
 ]
 
 ne = json.load(open("veri-kaynak/ne_10m_admin_0_countries.geojson", encoding="utf-8"))
@@ -64,7 +82,8 @@ for f in cs["features"]:
 CS_AD = {"Mongolia": "Mongolia", "China": "China", "Nepal": "Nepal", "India": "India", "Bangladesh": "Bangladesh",
          "Kyrgyzstan": "Kyrgyz Republic", "Kuwait": "Kuwait", "Iraq": "Iraq", "Jordan": "Jordan", "Israel": "Israel",
          "Afghanistan": "Afghanistan", "Pakistan": "Pakistan", "Yemen": "Yemen (Arab Republic of Yemen)",
-         "Saudi Arabia": "Saudi Arabia", "Kazakhstan": "Kazakhstan"}
+         "Saudi Arabia": "Saudi Arabia", "Kazakhstan": "Kazakhstan", "San Marino": "San Marino", "Italy": "Italy/Sardinia",
+         "Syria": "Syria", "Turkmenistan": "Turkmenistan", "Uzbekistan": "Uzbekistan", "Iran": "Iran (Persia)"}
 
 
 def parcalar(a, b):
@@ -74,7 +93,8 @@ def parcalar(a, b):
         return []
     gs = list(ortak.geoms) if hasattr(ortak, "geoms") else [ortak]
     gs = [g for g in gs if g.geom_type in ("LineString", "MultiLineString")]
-    m = linemerge(unary_union(gs))
+    u = unary_union(gs)
+    m = u if u.geom_type == "LineString" else linemerge(u)   # kapali halka (enklav) tek LineString: linemerge reddeder
     out = list(m.geoms) if hasattr(m, "geoms") else [m]
     return [g for g in out if g.length > 0.03]
 
@@ -88,6 +108,10 @@ olc = []
 for idson, (na, nb), taraflar, f0, antlasma, tarih in CIFTLER:
     A, B = NE[na], NE[nb]
     ps = parcalar(A, B)
+    if CS_AD[na] not in C or CS_AD[nb] not in C:
+        # CShapes 2.0 mikro devletleri (San Marino...) kapsamaz => olcut yok => ESIK'SIZ hat YAZILMAZ
+        olc.append({"cift": idson, "sonuc": "CShapes'te taraf yok (olculemedi) - YAZILMADI"})
+        continue
     ca, cb = C[CS_AD[na]], C[CS_AD[nb]]
     cs_ort = ca.boundary.intersection(cb.buffer(2000))
     cs_len = cs_ort.length / 1000
