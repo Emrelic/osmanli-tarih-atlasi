@@ -1,6 +1,11 @@
-# HAVVA raporu — 14.12.2026 14:01 — HAVVA 14 ARALIK (C:\atlas; önceki: HAVVA 12 ARALIK ve C:\eczane-rc oturumu, ikisi de devretti)
+# HAVVA raporu — 14.12.2026 17:45 — HAVVA 14 ARALIK (C:\atlas)
 
 ## Yapılan (origin'de; Emre 14.12 bu oturumda her parçada itmeyi onayladı)
+- ÖNEM SIRALI DALGALAR (Emre onayı): origin/ek-okuma-onem-tang-1214 @31a7185f5 (12 kart, 1 açık) ve onun ÜSTÜNDE
+  origin/ek-okuma-onem-abbasi-1214 @8c9d30a9d (10 kart, 5 açık). Yalnız Abbâsî dalı alınırsa Tang da gelir. Yükleyici satırları içinde.
+  sina2 çıkış 0; kasa-kapi-1214b ile kuru birleştirme çatışmasız. denetle/paketle/surum_damgala KOŞMADI; Abbâsî'de ikinci okuyucu denetimi yapılmadı.
+  Sonraki dalga: Zenc, Hacerülesved, Müstekfî, Ebû Müslim, Musta'sım, Emîn-Me'mûn (B-HAVVA-1214-6); gizli kartlara ikinci kaynak (-5, -7).
+- TDV artık okunuyor: bu makinedeki Claude eklentili Chrome'dan (aşağıdaki 'TDV OKUNMADI' satırları eskidir).
 - Dal origin/ek-okuma-alman-1214: 60 ek okuma kartı, 8 dosya (data/ekokuma_<ad>_1214.js):
   1. tur: alman_habsburg 22 · lehistan 8 · isvec 4 · hollanda 6. 2. tur: habsburg_2 5 · lehistan_2 5 · isvec_2 4 · hollanda_2 6.
   Hepsi yayin_adayi:false; şema, 900 karakter, id, olay bağı sınandı; riskli iddialar ham metinle karşılaştırıldı.
