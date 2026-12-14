@@ -14197,7 +14197,10 @@ var _EKOKUMA_DOSYA_ADLARI = [
   // 🆕 14 Aralık 2026 — ikinci 1214 partisi: UMIT genel kartları (teyitsizler süzgeçle gizli).
   "ekokuma_genel_g1_1214", "ekokuma_genel_g2_1214", "ekokuma_genel_g3_1214", "ekokuma_genel_g4_1214",
   "ekokuma_genel_g5_1214", "ekokuma_genel_g6_1214", "ekokuma_genel_g7_1214", "ekokuma_genel_g8_1214",
-  "ekokuma_genel_g9_1214", "ekokuma_genel_g10_1214"
+  "ekokuma_genel_g9_1214", "ekokuma_genel_g10_1214",
+  // 🆕 14 Aralık 2026 — ikinci 1214 partisi: HAVVA yeni kart dosyaları (Hindistan 2, İtalya birliği, Yunan 1821, Japonya, Kore).
+  "ekokuma_hindistan_2_1214", "ekokuma_italya_birlik_1214", "ekokuma_japonya_1214", "ekokuma_kore_1214",
+  "ekokuma_yunan_1821_1214"
 ];
 // 🔴🔴 13 Eylül 2026 — SONSUZ ÖZ-ÖZYİNELEME (D029, canlı tarayıcıda
 // yakalandı, "Maximum call stack size exceeded"). ESKİ HÂLİ: `deneniyor`
