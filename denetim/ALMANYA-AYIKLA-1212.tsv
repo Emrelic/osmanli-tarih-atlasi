@@ -1,0 +1,45 @@
+dal	gun_ya_da_id	baslik	maindeki karsiligi
+A1	1180-04-13	Gelnhausen Reichstag'ı: Aslan Henry'nin Saksonya Dükalığı bölüştürüldü	m-006020 (main 1180-01-01)
+A1	1273-10-01	Rudolf von Habsburg Frankfurt'ta Roma kralı seçildi	m-023398
+A1	1308-05-01	I. Albrecht Habsburg yurdunda öldürüldü	künye
+A1	1308-11-27	VII. Heinrich (Luxemburg) Frankfurt'ta Roma kralı seçildi	m-023697
+A1	1312-06-29	VII. Heinrich Roma'da üç kardinal tarafından imparator tacı giydi	m-023721
+A1	1313-08-24	VII. Heinrich Buonconvento'da öldü	m-023726
+A2	1370-01-01	Stralsund Barışı — Hansa şehirleri ile Danimarka Kralı IV. Waldemar arasında anlaşma	m-024068 (main 1370-05-24)
+A2	1415-07-06	Jan Hus Konstanz'da kafir ilan edilip yakıldı	künye
+A2	1419-07-30	Birinci Prag Pencere Olayı — Hus savaşlarının başlangıcı	m-024415
+A2	1419-08-16	Kral IV. Wenzel öldü	künye
+A2	1433-05-31	Sigismund Roma'da Papa IV. Eugenius tarafından İmparator tacı giydi	m-009499
+A2	1437-12-09	İmparator Sigismund Znaim'da öldü	m-009539
+A2	1440-02-02	III. Friedrich Frankfurt'ta Roma Kralı seçildi	künye
+A2	1442-06-17	III. Friedrich Aachen'da kral olarak taç giydi	künye
+A2	1452-03-19	III. Friedrich Roma'da imparator tacı giydi	künye
+A4	1792-03-01	İmparator II. Leopold'ün ölümü; II. Franz'ın tahta çıkışı	künye
+A4	1806-07-12	Ren Konfederasyonu (Rheinbund) antlaşmasının imzalanması	m-026837
+A4	1806-12-11	Posen Barışı: Saksonya'nın Ren Konfederasyonu'na katılması ve krallık unvanı	m-026851
+A5	1817-10-18	Wartburg Festivali: Burschenschaft öğrencilerinin birlik ve özgürlük gösterisi	m-027052 (main 1817-01-01)
+A5	1848-03-24	Schleswig-Holstein'de Danimarka'dan bağımsızlık ilanı (Erhebung)	m-027526
+A5	1848-08-26	Malmö Ateşkesi: Prusya Danimarka ile ateşkes imzaladı	m-027539
+A5	1863-08-16	Frankfurt Prensler Kongresi (Fürstentag): Avusturya'nın Konfederasyon reformu tasarısı	m-027779 (main 1863-01-01)
+A5	1864-04-18	Prusya birlikleri Düppel Siperleri'ni aldı	künye
+A5	1866-06-14	Bundestag Prusya'ya karşı Bundesexekution kararı aldı; Prusya Konfederasyon'dan çıktı	m-027848
+A5	1866-08-18	Prusya ve kuzey Alman devletleri Kuzey Alman Konfederasyonu'nu kurmak için antlaşma imzaladı	m-027857
+A6	1873-10-22	I. Wilhelm Schönbrunn Sözleşmesi'ne katıldı — Dreikaiserabkommen	künye
+A6	1913-11-06	Zabern olayı — subayların sivillere kötü davranışına karşı protestolar	m-028838 (main 1913-01-01)
+A6	1914-08-01	Almanya genel seferberlik ilan etti ve Rusya'ya savaş ilan etti	m-016955
+A6	1918-11-03	Kiel Denizci İsyanı	m-017369
+A7	1918-11-11	Compiègne Ateşkesi: Erzberger ve Foch ateşkesi imzaladı, I. Dünya Savaşı'nda silahlar sustu	m-017380
+A7	1920-01-10	Versay Antlaşması yürürlüğe girdi; Milletler Cemiyeti çalışmaya başladı	m-017527
+A7	1922-04-16	Rapallo Antlaşması: Almanya ile Sovyet Rusya diplomatik ilişkileri yeniledi	künye
+A8	1933-01-30	Hitler Cumhurbaşkanı Hindenburg tarafından şansölyeliğe atandı	m-029465
+A8	1939-09-01	Almanya Polonya'yı işgal etti: Avrupa'da II. Dünya Savaşı başladı	m-029607
+A8	1943-04-19	Varşova Gettosu ayaklanması başladı (19 Nisan-16 Mayıs)	künye
+A8	1944-12-16	Ardenler Karşı Taarruzu (Bulge Muharebesi) başladı	m-018402
+A8	1945-05-09	Alman silahlı kuvvetleri Doğuda kayıtsız şartsız teslim oldu	künye
+A8	1945-06-05	Berlin Bildirisi: Müttefikler Almanya'da yüksek yönetimi devraldı	m-018471
+A9	1955-10-23	Saar referandumu Saar Statüsü'nü reddetti	m-030265
+A13	1919-04-07	Bavyera Räterepublik'inin (Konsey Cumhuriyeti) ilanı	m-029099 (main 1919-04-06)
+K1	karl4-luxemburg	IV. Karl (Luxemburg)	karl4-luksemburg (KISILER_BOHEMYA)
+K1	sigismund-luxemburg	Sigismund (Luxemburg)	zsigmond-luxemburg (ayni kisi)
+K1	maximilian1-habsburg	I. Maximilian (Habsburg)	aynı id (KISILER_HABSBURG)
+K2	wilhelm-ii-alman-imparatoru	II. Wilhelm (Alman İmparatoru)	K1 wilhelm2-alman-imparator (NDB+LeMO, daha kaynaklı)
