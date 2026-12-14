@@ -64,6 +64,64 @@ CIFTLER = [
      "Turkmenistan-Kazakistan siniri (metin OKUNMADI)", "1991-12-16"),
 ]
 
+# --- DALGA 2 (Emre 14 Aralik 2026, harita-2000 sinir tipi olcumu sonrasi): hat boslugu en buyuk/kolay ciftler.
+# f = iki taraf kunyesinin ORTAK basladigi gun (devletler.js; antlasma gunu OKUNMADI). Yazilma ayni olcutle (p95<=5 km, kapsama>=%90).
+FD = {"banglades": "1971-12-16", "myanmar-birmanya": "1948-01-04", "brunei-sultanligi": "1405-01-01", "malezya": "1957-08-31",
+      "gambiya": "1965-02-18", "senegal": "1960-08-20", "birlesik-arap-emirlikleri": "1971-12-02", "umman": "1624-01-01",
+      "suudi-arabistan": "1932-09-18", "yemen-cumhuriyeti": "1990-05-22", "israil-devleti": "1948-05-14",
+      "misir-arap-cumhuriyeti": "1971-09-11", "lubnan-cumhuriyeti": "1943-11-22", "suriye-arap-cumhuriyeti": "1961-09-28",
+      "ermenistan-cumhuriyeti": "1991-09-23", "gurcistan-cumhuriyeti": "1991-04-09", "azerbaycan-cumhuriyeti": "1991-10-18",
+      "turkiye-cumhuriyeti": "1923-10-29", "iran": "1925-10-31", "irak-cumhuriyeti": "1958-07-14", "papua-yeni-gine": "1975-09-16",
+      "endonezya-cumhuriyeti": "1945-08-17", "surinam": "1975-11-25", "guyana": "1966-05-26", "brezilya-cumhuriyeti": "1889-11-15",
+      "nikaragua-cumhuriyeti": "1838-04-30", "honduras-cumhuriyeti": "1838-10-26", "kosta-rika-cumhuriyeti": "1838-01-01",
+      "tacikistan": "1991-09-09", "kirgizistan": "1991-08-31", "kazakistan": "1991-12-16", "ozbekistan": "1991-08-31",
+      "afganistan": "1819-01-01", "svaziland": "1968-09-06", "guney-afrika-cumhuriyeti": "1961-05-31", "mozambik": "1975-06-25",
+      "mogolistan-halk-cumhuriyeti": "1924-11-26", "rusya-federasyonu": "1991-12-26", "burundi-cumhuriyeti": "1966-11-28",
+      "ruanda-cumhuriyeti": "1962-07-01", "tanzanya": "1964-04-26", "bhutan": "1616-01-01", "hindistan-cumhuriyeti": "1947-08-15",
+      "lesoto": "1966-10-04", "katar": "1868-01-01", "belize": "1981-09-21", "meksika": "1821-09-27", "slovenya": "1991-06-25",
+      "hirvatistan": "1991-06-25", "pakistan": "1947-08-15", "cin-halk-cumhuriyeti": "1949-10-01", "kuveyt": "1752-01-01",
+      "turkmenistan": "1991-10-27"}
+# (id, NE A, NE B, atlas A, atlas B)
+D2 = [
+ ("bd-mm", "Bangladesh", "Myanmar", "banglades", "myanmar-birmanya"), ("bn-my", "Brunei", "Malaysia", "brunei-sultanligi", "malezya"),
+ ("gm-sn", "Gambia", "Senegal", "gambiya", "senegal"), ("ae-om", "United Arab Emirates", "Oman", "birlesik-arap-emirlikleri", "umman"),
+ ("ae-sa", "United Arab Emirates", "Saudi Arabia", "birlesik-arap-emirlikleri", "suudi-arabistan"),
+ ("om-sa", "Oman", "Saudi Arabia", "umman", "suudi-arabistan"), ("om-ye", "Oman", "Yemen", "umman", "yemen-cumhuriyeti"),
+ ("il-eg", "Israel", "Egypt", "israil-devleti", "misir-arap-cumhuriyeti"), ("lb-sy", "Lebanon", "Syria", "lubnan-cumhuriyeti", "suriye-arap-cumhuriyeti"),
+ ("am-ge", "Armenia", "Georgia", "ermenistan-cumhuriyeti", "gurcistan-cumhuriyeti"), ("am-ir", "Armenia", "Iran", "ermenistan-cumhuriyeti", "iran"),
+ ("am-tr", "Armenia", "Turkey", "ermenistan-cumhuriyeti", "turkiye-cumhuriyeti"), ("ge-tr", "Georgia", "Turkey", "gurcistan-cumhuriyeti", "turkiye-cumhuriyeti"),
+ ("ge-az", "Georgia", "Azerbaijan", "gurcistan-cumhuriyeti", "azerbaycan-cumhuriyeti"), ("az-ir", "Azerbaijan", "Iran", "azerbaycan-cumhuriyeti", "iran"),
+ ("pg-id", "Papua New Guinea", "Indonesia", "papua-yeni-gine", "endonezya-cumhuriyeti"), ("sr-gy", "Suriname", "Guyana", "surinam", "guyana"),
+ ("sr-br", "Suriname", "Brazil", "surinam", "brezilya-cumhuriyeti"), ("gy-br", "Guyana", "Brazil", "guyana", "brezilya-cumhuriyeti"),
+ ("ni-hn", "Nicaragua", "Honduras", "nikaragua-cumhuriyeti", "honduras-cumhuriyeti"), ("ni-cr", "Nicaragua", "Costa Rica", "nikaragua-cumhuriyeti", "kosta-rika-cumhuriyeti"),
+ ("kg-kz", "Kyrgyzstan", "Kazakhstan", "kirgizistan", "kazakistan"), ("kg-uz", "Kyrgyzstan", "Uzbekistan", "kirgizistan", "ozbekistan"),
+ ("kg-tj", "Kyrgyzstan", "Tajikistan", "kirgizistan", "tacikistan"), ("kw-sa", "Kuwait", "Saudi Arabia", "kuveyt", "suudi-arabistan"),
+ ("af-ir", "Afghanistan", "Iran", "afganistan", "iran"), ("af-uz", "Afghanistan", "Uzbekistan", "afganistan", "ozbekistan"),
+ ("af-tj", "Afghanistan", "Tajikistan", "afganistan", "tacikistan"), ("sz-za", "eSwatini", "South Africa", "svaziland", "guney-afrika-cumhuriyeti"),
+ ("sz-mz", "eSwatini", "Mozambique", "svaziland", "mozambik"), ("mn-ru", "Mongolia", "Russia", "mogolistan-halk-cumhuriyeti", "rusya-federasyonu"),
+ ("uz-kz", "Uzbekistan", "Kazakhstan", "ozbekistan", "kazakistan"), ("uz-tj", "Uzbekistan", "Tajikistan", "ozbekistan", "tacikistan"),
+ ("bi-rw", "Burundi", "Rwanda", "burundi-cumhuriyeti", "ruanda-cumhuriyeti"), ("bi-tz", "Burundi", "United Republic of Tanzania", "burundi-cumhuriyeti", "tanzanya"),
+ ("bt-in", "Bhutan", "India", "bhutan", "hindistan-cumhuriyeti"), ("ls-za", "Lesotho", "South Africa", "lesoto", "guney-afrika-cumhuriyeti"),
+ ("qa-sa", "Qatar", "Saudi Arabia", "katar", "suudi-arabistan"), ("bz-mx", "Belize", "Mexico", "belize", "meksika"),
+ ("si-hr", "Slovenia", "Croatia", "slovenya", "hirvatistan"), ("ru-kz", "Russia", "Kazakhstan", "rusya-federasyonu", "kazakistan"),
+ ("in-mm", "India", "Myanmar", "hindistan-cumhuriyeti", "myanmar-birmanya"), ("ir-pk", "Iran", "Pakistan", "iran", "pakistan"),
+ ("ir-tr", "Iran", "Turkey", "iran", "turkiye-cumhuriyeti"), ("ir-iq", "Iran", "Iraq", "iran", "irak-cumhuriyeti"),
+ ("sy-tr", "Syria", "Turkey", "suriye-arap-cumhuriyeti", "turkiye-cumhuriyeti"), ("sy-iq", "Syria", "Iraq", "suriye-arap-cumhuriyeti", "irak-cumhuriyeti"),
+ ("iq-sa", "Iraq", "Saudi Arabia", "irak-cumhuriyeti", "suudi-arabistan"), ("iq-tr", "Iraq", "Turkey", "irak-cumhuriyeti", "turkiye-cumhuriyeti"),
+ ("tj-cn", "Tajikistan", "China", "tacikistan", "cin-halk-cumhuriyeti"),
+]
+for _i, _a, _b, _ta, _tb in D2:
+    _f = max(FD[_ta], FD[_tb])
+    CIFTLER.append((_i, [_a, _b], [_ta, _tb], _f, "%s-%s siniri (antlasma metni OKUNMADI; f = iki kunyenin ortak baslangici)" % (_a, _b), _f))
+CS_EK = {"Myanmar": "Myanmar (Burma)", "Malaysia": "Malaysia", "Gambia": "Gambia", "Senegal": "Senegal", "United Arab Emirates": "United Arab Emirates",
+         "Oman": "Oman", "Egypt": "Egypt", "Lebanon": "Lebanon", "Armenia": "Armenia", "Georgia": "Georgia", "Azerbaijan": "Azerbaijan",
+         "Turkey": "Turkey (Ottoman Empire)", "Papua New Guinea": "Papua New Guinea", "Indonesia": "Indonesia", "Suriname": "Surinam",
+         "Guyana": "Guyana", "Brazil": "Brazil", "Nicaragua": "Nicaragua", "Honduras": "Honduras", "Costa Rica": "Costa Rica",
+         "Tajikistan": "Tajikistan", "eSwatini": "Swaziland (Eswatini)", "South Africa": "South Africa", "Mozambique": "Mozambique",
+         "Russia": "Russia (Soviet Union)", "Burundi": "Burundi", "Rwanda": "Rwanda", "United Republic of Tanzania": "Tanzania (Tanganyika)",
+         "Bhutan": "Bhutan", "Lesotho": "Lesotho", "Qatar": "Qatar", "Belize": "Belize", "Mexico": "Mexico", "Slovenia": "Slovenia",
+         "Croatia": "Croatia", "Brunei": "Brunei"}
+
 ne = json.load(open("veri-kaynak/ne_10m_admin_0_countries.geojson", encoding="utf-8"))
 NE = {}
 for f in ne["features"]:
@@ -84,6 +142,61 @@ CS_AD = {"Mongolia": "Mongolia", "China": "China", "Nepal": "Nepal", "India": "I
          "Afghanistan": "Afghanistan", "Pakistan": "Pakistan", "Yemen": "Yemen (Arab Republic of Yemen)",
          "Saudi Arabia": "Saudi Arabia", "Kazakhstan": "Kazakhstan", "San Marino": "San Marino", "Italy": "Italy/Sardinia",
          "Syria": "Syria", "Turkmenistan": "Turkmenistan", "Uzbekistan": "Uzbekistan", "Iran": "Iran (Persia)"}
+
+
+CS_AD.update(CS_EK)
+D2_ID = {x[0] for x in D2}
+
+# --- f DUZELTMESI (Dalga 2): hat, CShapes'e gore ortak sinirin 2000'deki geometriyle AYNI oldugu en erken gunden once baslayamaz
+# (ornek Israil-Misir: Sina 1982'ye dek isgalde -> hat 1982'den). Karsilastirma YALNIZ CShapes poligon gecmisi; veri 1886'da baslar.
+KAYIT_AD = {}
+for _f in cs["features"]:
+    _p = _f["properties"]
+    KAYIT_AD.setdefault(_p["cntry_name"], []).append((datetime.date(_p["gwsyear"], _p["gwsmonth"], _p["gwsday"]),
+                                                     datetime.date(_p["gweyear"], _p["gwemonth"], _p["gweday"]), _f["geometry"]))
+_GEO = {}
+
+
+def _g(ad, i):
+    k = (ad, i)
+    if k not in _GEO:
+        _GEO[k] = transform(tr, make_valid(shape(KAYIT_AD[ad][i][2])))
+    return _GEO[k]
+
+
+def _ort(ga, gb):
+    if not ga.buffer(2000).intersects(gb):
+        return None
+    o = ga.boundary.intersection(gb.buffer(2000))
+    return o if o.length / 1000 >= 5 else None
+
+
+def _ayni(o1, o2, tol=3000):
+    if o1 is None or o2 is None:
+        return False
+    return (o1.intersection(o2.buffer(tol)).length / max(o1.length, 1) >= 0.97
+            and o2.intersection(o1.buffer(tol)).length / max(o2.length, 1) >= 0.97)
+
+
+def f_cs(na, nb, gun="2000-06-15"):
+    """ortak sinirin gun'deki geometriyle ayni oldugu en erken kayit baslangici (ISO); degisim yoksa None."""
+    g = datetime.date.fromisoformat(gun)
+
+    def idx(ad, t):
+        for i, (s0, e0, _) in enumerate(KAYIT_AD[ad]):
+            if s0 <= t <= e0:
+                return i
+        return None
+    ia, ib = idx(na, g), idx(nb, g)
+    now = _ort(_g(na, ia), _g(nb, ib))
+    anlar = sorted({s0 for ad in (na, nb) for (s0, e0, _) in KAYIT_AD[ad] if s0 <= g}, reverse=True)
+    iyi = None
+    for a in anlar:
+        ja, jb = idx(na, a), idx(nb, a)
+        if ja is None or jb is None or not _ayni(now, _ort(_g(na, ja), _g(nb, jb))):
+            return iyi.isoformat() if iyi else g.isoformat()
+        iyi = a
+    return None
 
 
 def parcalar(a, b):
@@ -108,6 +221,11 @@ olc = []
 for idson, (na, nb), taraflar, f0, antlasma, tarih in CIFTLER:
     A, B = NE[na], NE[nb]
     ps = parcalar(A, B)
+    if idson in D2_ID and CS_AD.get(na) in KAYIT_AD and CS_AD.get(nb) in KAYIT_AD:
+        _fc = f_cs(CS_AD[na], CS_AD[nb])
+        if _fc and _fc > f0:
+            print("  f duzeltme", idson, f0, "->", _fc)
+            f0 = _fc
     if CS_AD[na] not in C or CS_AD[nb] not in C:
         # CShapes 2.0 mikro devletleri (San Marino...) kapsamaz => olcut yok => ESIK'SIZ hat YAZILMAZ
         olc.append({"cift": idson, "sonuc": "CShapes'te taraf yok (olculemedi) - YAZILMADI"})
