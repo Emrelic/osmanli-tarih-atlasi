@@ -59,7 +59,7 @@ sabitli; sürüm değişikliği bilinçli yapılır).
   Telif şartı olan arşivlerde (OI "personal use") yeniden yayınlama yok.
 - 🔴 **İŞ DAĞITIMI: az makine, dağılma yok** (Emre, 4 Aralık 2026). Atlas işi üç makinededir: **MAC**
   (koşu + koordinasyon; koşu varken yan iş ≤3 GB), **HAVVA** (tek yazıcı), **KASA** (kapı). LAB yalnız
-  bakar; **UMIT ve EMRELİC devre dışı** (yeni iş verilmez). HAVVA eczane makinesidir: mesaide (Pzt-Cmt
+  bakar; **UMIT ve EMRELİC aktif** (Emre, 14 Aralık 2026: EMRELİC'e de iş verilir; kart yazımı/teyit, dalda, main'e itmez). HAVVA eczane makinesidir: mesaide (Pzt-Cmt
   09-19) makineyi kastıracak iş verilmez; eczane işi hiçbir koşulda sekteye uğramaz.
 - 🔴 **MESAİ BİTİMİ = TAM KAYNAK** (Emre, 23 Kasım 2026): mesai bitince (Pzt-Cmt 19:00 sonrası, Pazar tüm
   gün) HAVVA'da mesai kısıtları kalkar; eczane programı açıksa öncelik ona kalır; 09:00'da kısıtlar döner.
@@ -126,7 +126,7 @@ sabitli; sürüm değişikliği bilinçli yapılır).
 - **Makineler ve roller (Emre, 4 Aralık 2026 — donanım ve ayrıntı `MAKINELER.md`):** **MAC** (MacBook
   Air M5) koşu + koordinasyon (koordinatör: "MACAIR 4 KASIM KOORDINATÖR OTURUMU") · **HAVVA tek yazıcı**
   (araştırma, veri, kod, post-it) · **KASA push kapısı + `main` birleştirme** + yayın + bulut dalları
-  (içerik yazmaz; `main`e push yalnız buradan) · **LAB yalnız bakış** · **UMIT ve EMRELİC devre dışı.**
+  (içerik yazmaz; `main`e push yalnız buradan) · **LAB yalnız bakış** · **UMIT ve EMRELİC aktif (14 Aralık 2026).**
   Günlük oturum adı "<MAKİNE> 4 KASIM OTURUMU". Yazan taraf işini dalda commit'ler, `origin`e iter
   (main'e değil), dal adını KASA'ya bildirir. Post-it dağıtıcı/yürütücü HAVVA'dadır; en çok 1 eşzamanlı
   post-it oturumu (motor notu Opus, öteki Sonnet), **yazma-makinesi kipinde**: denetle / paketle /
