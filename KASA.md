@@ -1,9 +1,13 @@
-# KASA raporu — 14.12.2026 gece — KASA 12 ARALIK (D:\atlas)
+# KASA raporu — 14.12.2026 öğleden sonra — KASA 12 ARALIK (D:\atlas)
 
 ## Yapılan
 - Parti 1211e YAYINDA: main 604096063, SURUM r18374. coz-c 0/0 · denetle 0 (888 sn) · denetle_yayin 0 (639 sn). Canlı sürüm ölçüldü; ziyaret.js, gizlilik ve yonetim.js main ile birebir aynı. İlk deneme bellek azlığından kesilmişti, ikincisi geçti.
 
-## Yarım: PARTİ 1214 (dal kasa-kapi-1214 @5127dd124, YEREL; main'e İTİLMEZ, yayın kararı sabah Emre'nin KASA ekranında)
+## Yarım: PARTİ 1214 (origin/kasa-kapi-1214 @66d83b36b; main hâlâ 604096063, YAYINLANMADI)
+- 3. koşu (gerçek kapı, 4129e20dc): denetle sırasında bellekten kesildi. Kapı henüz hiç tam geçmedi; temiz sayılmaz. __main_push__ bırakıldı, süreç yok. Yeniden başlatmak için Emre'nin sözü gerekir.
+- Emre kararları (KASA ekranı, 14.12): kapı TEMİZSE yayınla · devir kuralı eklensin (eklendi) · teyitsiz kartlar kaynaktan sorgulanıp sonra yayınlansın.
+- Eklendi: teyit süzgeci bafd5f853 (423 yeni işaretli kart gizli, 15 yeni + 55 eski görünür); 24 kartlık bağımsız örneklem (TDV hariç): 9 kartın ifadesi düzeltildi, hol2-kolelik-1863 ölçülemedi.
+- KASA belleği: 15,9 GB RAM, takas dosyası yalnız 2 GB (C:).
 - 1. kuru kapı (f27630402): denetle 0, denetle_yayin 1 = "yetim veri dosyası 12" (bağlanmamış Almanya dosyaları). Almanya partiden ÇIKARILDI; eski hâl yerel yedek-1214-almanyali dalında.
 - 2. kuru kapı (0a7365036, Almanya'sız): denetle sırasında KASA'nın belleği azaldığı için Claude Code kesti. SONUÇ YOK, temiz sayılmaz. Uç 5127dd124'ün tek farkı sürüm damgası. Kapı süreci ve kilit kalmadı. Yeniden başlatmak için Emre'nin sözü bekleniyor.
 - Aşağıdaki listede adı geçen almanya-ayikla artık partide DEĞİL.
@@ -13,12 +17,13 @@
 - almanya-ayikla-1212 @21627e4b0: 195 maddeye kimlik, odak, script satırı ve 29 dil çevirisi O DALDA tamamlanınca alınır (C-KASA-1214-2; HAVVA'nın temiz oturumu).
 
 ## Yapılacak
+- İKİNCİ PARTİ: ek-okuma-genel-1214 @21382dc5a (8 teyitli kart) · mac-hakem-1214 @7e93e3c74 (tablo; Leş kartındaki 'TDV okunmadı' düzeltilecek) · worktree-devir-bildirim-kurali-1211 @1437016c2 (CLAUDE.md 7 satır, Emre onayı gerekir).
 - Gece çıkan dallar (ek-okuma-genel-1214, hindistan-2, italya-yunan, japonya ve ötekiler) sonraki partiye; uçları o zaman ölçülür.
 - kampanya-ayikla-yok-1212: 83 kayıt teyit edilince (C-KASA-1214-1).
 
 ## Emre'den beklenen (sabah, KASA ekranı)
-1. 1214 partisinin yayını: işaretli kartlar (a) gizlensin mi, (b) olduğu gibi yayınlansın mı.
-2. kural-devir-baglam-1214 @0d3fa1c6e (CLAUDE.md, +9 satır).
+1. 1214 kapısının yeniden başlatılması (yayın onayı verildi; engel bellek).
+2. worktree-devir-bildirim-kurali-1211 @1437016c2 (CLAUDE.md, 7 satır): ikinci parti için onay.
 3. gizlilik/ 1. bölümde veri sorumlusunun ad/adresi "[DOLDURULACAK]", canlıda.
 4. supabase/gunluk_g1.sql bir kez yeniden koşturulsun (3. aşamanın canlıda olduğu ölçülemedi).
 5. Eski worktree / stash / dal silme kararı.
