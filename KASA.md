@@ -5,10 +5,9 @@
 - 14.12: KASA saat dilimi İstanbul yapıldı (Emre onayı). Emre'nin onayıyla Edge, Chrome, WhatsApp ve Claude masaüstü uygulaması kapatıldı; boş RAM 8,5 → 10,4 GB. Eczane programları ve uzaktan erişim açık.
 - Parti 1211e YAYINDA: main 604096063, SURUM r18374. coz-c 0/0 · denetle 0 (888 sn) · denetle_yayin 0 (639 sn). Canlı sürüm ölçüldü; ziyaret.js, gizlilik ve yonetim.js main ile birebir aynı. İlk deneme bellek azlığından kesilmişti, ikincisi geçti.
 
-## Yarım: İKİNCİ PARTİ (origin/kasa-kapi-1214b @334939d01; kapıya girmedi, yayın onayı yok)
+## Yarım: İKİNCİ PARTİ (origin/kasa-kapi-1214b @cb99de698; kapıya girmedi, yayın onayı bekleniyor)
 - İçinde: ek-okuma-genel-1214 @67a819686 · mac-hakem-1214'ten yalnız 5 hakem commit'i (uç 740a6e7de; daldaki 11 MB yedek arşiv ve eski commit'ler ALINMADI) · Leş ic_not düzeltmesi.
-- Ölçüm: 10 yeni dosya listede, tanımsız tür 0, mükerrer id 0, çeviri borcu 0. Yeni açılan kart 9 (6 yeni + 3 mevcut), gizli kalan 497.
-- Almanya (almanya-ayikla-1212 @6327c724d) yalnız defterlerde çatışıyor; aynı kapıya katılması önerildi, Emre'nin sözü bekleniyor.
+- HAVVA'nın 7 teyitli kart dalı ve almanya-ayikla-1212 @75481b150 eklendi; mac-hakem 0aeaec6ad alındı. Ölçüm: 15 yeni kart dosyası listede, tanımsız tür 0, mükerrer id 0, çeviri borcu 0; görünür havuz 1625 → 1754 (+129), gizli 405. Yerel tarayıcıda açıldı, Almanya'nın 195 maddesi yüklendi. Konsol hatası = bilinen MapLibre 'points' yarışı (D-MAC-1214-5).
 
 ## Yapılacak
 - İkinci parti + Almanya kapıdan (tek koşu, ~30 dk; önce Edge/Chrome kapalı, boş RAM ≥10 GB: 1214 öyle geçti).
