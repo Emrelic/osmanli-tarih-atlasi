@@ -35,4 +35,16 @@ Yöntem: PDF'ler indirilip macOS PDFKit ile (swift, kurulum yok) metne çevrildi
 ## Özet / borç
 - Hakem günü çözülen: Leş 1 Mart (TDV kalır). Çözülmeyen (teyit çıkmadı): Hareket Ordusu Yıldız 24/25, giriş 22-23 gece ↔ 24, Harran 7/13.
 - Hiçbir kartın `yayin_adayi:false` işareti kaldırılmadı.
-- Yapılmadı (sıra): Yenişehir, Domažlice, cin-2 (14 kart), Rudolf/Otto; Demirkent'in Harran sayfası; Rruga için ikinci Leş kaynağı.
+- Yapılmadı (sıra): cin-2 (14 kart), Rudolf/Otto; Demirkent'in Harran sayfası. Harran (7 Mayıs, Gibb 1932 s.60) ve Domažlice UMIT'te kapandı. Leş: UMIT sayımı eşit (2 Mart Rruga+Shala-Peli; 1 Mart TDV+Shaban) → TDV 1 Mart kalır; atlasta m-024526 (1 Mart) / m-024527 (2 Mart) aynı olayın iki kaydı, birleştirme veri sahibinin kararı.
+
+## 4. Yenişehir Savaşı 1481 (Cem ↔ II. Bayezid; atlas 22 Haziran)
+
+| kaynak | gün |
+|---|---|
+| TDV «II. Bayezid» (eski tur kartı notu) | 22 Haziran 1481; TDV «Cem Sultan» yalnız "Haziran 1481" |
+| Kureansiklopedi «Bayezid II» (arama özeti; ansiklopedi, TDV çizgisi) | 22 Haziran |
+| «Çiçek Hatun–Cem Sultan», İÜ Tarih Dergisi 88 (2026), s. 58-75, doi 10.26650/iutd.1725369 (dergipark article-file/4983553; OKUNDU) | **20 Haziran 1481** (Yenişehir ovası) — gün dayanağı dipnotta okunmadı |
+| Cihannüma VIII/2 (2022), s. 151-192, Zeebout makalesi (OKUNDU) | gün vermiyor |
+| Vikipedi-türevi malzeme | 19 Haziran — dayanak sayılmaz |
+
+**KARAR: TEYİT ÇIKMADI.** 20 Haziran için tek hakemli kaynak, 22 Haziran için TDV; bağımsız ikinci kaynak yok. TDV günü (22 Haziran) kalır; `ic_not`'a "20 Haziran (İÜ Tarih Dergisi 2026)" beyanı eklenmeli.
