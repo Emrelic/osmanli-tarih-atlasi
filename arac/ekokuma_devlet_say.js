@@ -8,6 +8,10 @@ const fs = require("fs"), vm = require("vm"), path = require("path");
 const arg = (a, v) => { const i = process.argv.indexOf(a); return i < 0 ? v : process.argv[i + 1]; };
 const KOK = arg("--kok", "."), ENAZ = +arg("--en-az-madde", "20"), TSV = arg("--tsv", null);
 const D = path.join(KOK, "data");
+const YAN = process.argv.includes("--madde-devlet");   // yan eşleme dosyasını da say (yoksa dosya yok sayılır)
+let _yanHarita = {};
+if (YAN) { const c = { window: {} }; vm.createContext(c); vm.runInContext(fs.readFileSync(path.join(D, "madde_devlet.js"), "utf8"), c); _yanHarita = c.window.MADDE_DEVLET || {}; }
+const A_YAN = k => _yanHarita[k] || [];
 
 function yukle(dosyalar) {
   const w = {}; w.window = w; vm.createContext(w); const hata = [];
@@ -43,6 +47,7 @@ for (const k of Object.keys(mad.w)) {
     const kim = o.kimlik || o.t + "|" + o.b;
     if (gorulen.has(kim)) continue; gorulen.add(kim); maddeSay++;
     const ds = new Set([].concat(o.devlet || [], o.devletler || [], o.taraflar || []));
+    if (YAN) A_YAN(o.kimlik || o.t + "|" + o.b).forEach(d => ds.add(d));   // --madde-devlet: data/madde_devlet.js yan eşlemesi
     // app.js derinKronolojiBindir: KRONOLOJI_<ID> → künye id (birebir, sonra _ → -)
     const ek = /^KRONOLOJI_(?!SINIR_|COK_)/.test(k) ? k.slice(10).toLowerCase() : null;
     const es = ek && [ek, ek.replace(/_/g, "-")].find(x => adlar[x]);
