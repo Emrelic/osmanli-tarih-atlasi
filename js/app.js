@@ -12091,6 +12091,7 @@ function guncelle() {
     try { window.parcaGerek(idxTarih(suanki).y); } catch (eP) { /* çizimi durdurmaz */ }
   }
   kapsamSeridiGuncelle(suanki);
+  if (window.odakKapsamKontrol) window.odakKapsamKontrol(suanki);   // odak kapsam dışına çıktıysa şemsiye kronoloji
   if (ustbarTarih) ustbarTarih.textContent = zamanTarihYazi(suanki);
   if (ustbarYil) ustbarYil.textContent = idxTarih(suanki).y;
   var di = donemBul(suanki);
@@ -18888,6 +18889,11 @@ function kronoTemsilEdiliyor(k, derin) {
   function bolgeSecildi(id) {
     if (!id) {
       if (!BOLGE) return;
+      if (!KAPSAM_ISLEMDE) {                          // elle bölgeden çıkış: kapsam dışı odakta kal (yeniden atma yok)
+        OTO_GERI = null;
+        var _od = odakSahibiId();
+        KAPSAM_MUAF = kapsamdaMi(odakAralik(_od), suanki) ? null : _od;
+      }
       BOLGE = null; bolgeUygula();
       return;
     }
@@ -18902,6 +18908,7 @@ function kronoTemsilEdiliyor(k, derin) {
   }
   if (bolgeSec) bolgeSec.addEventListener("change", function (ev) {
     var id = bolgeSec.value;
+    OTO_GERI = null;                                  // elle bölge seçimi: otomatik dönüş yok
     if (typeof agirAdim === "function") agirAdim(ev, function () { bolgeSecildi(id); }); else bolgeSecildi(id);
   });
   if (bolgeEsikSec) bolgeEsikSec.addEventListener("change", function () {
@@ -19102,6 +19109,10 @@ function kronoTemsilEdiliyor(k, derin) {
   // satirTikla(id, true)  → EK ekle/çıkar (☐)
   // satirTikla("__sifirla__") → yalnız Osmanlı
   function satirTikla(id, ekMi) {
+    if (!KAPSAM_ISLEMDE) {                      // elle seçim: otomatik geri dönüş hatırası silinir
+      OTO_GERI = null;
+      if (!ekMi) KAPSAM_MUAF = kapsamdaMi(odakAralik(id === "__sifirla__" ? "osmanli" : id), suanki) ? null : (id === "__sifirla__" ? "osmanli" : id);
+    }
     var eskiOdakId = ODAK ? ODAK.id : null;       // KUSUR ③ — odak GERÇEKTEN değişti mi?
     var odakId = odakSahibiId();
     if (BOLGE) {                              // devlet seçmek bölge kipinden çıkarır
@@ -19135,6 +19146,74 @@ function kronoTemsilEdiliyor(k, derin) {
                 + (EK_SECILI.length ? "  ·  ek: " + EK_SECILI.join(", ") : ""));
     guncelle();
   }
+
+  // ---- 🌐 ODAK KAPSAM DIŞI → ŞEMSİYE KRONOLOJİ (D-MAC-1214-7, Emre 14 Aralık 2026) ----
+  // Kural: tarih odaktaki devletin kapsama aralığının (künye f/t) dışına çıkarsa o devletin
+  // kronolojisi gösterilmez (2000'de "Osmanlı kronolojisi" olamaz); bir üst şemsiye bölge
+  // kronolojisine geçilir. Osmanlı (ODAK=null) künyesiz: aralık OSMANLI_ARALIK. Künyede t
+  // boşsa üst sınır yoktur (süren devlet) ve alt sınır f'dir.
+  // devlet→şemsiye eşlemesi BURADA: künyenin bolge alanı → BOLGE_ETIKET_TANIM.bolge[].id;
+  // eşlemede olmayan bölge "dunya"ya düşer. Osmanlı → Emre'nin örneği: avrupa-yakindogu.
+  // DÖNÜŞ: odak kapsama dönünce (ve kullanıcı bu arada bölgeyi/odağı ELLE değiştirmediyse)
+  // odak ve ekler OTOMATİK geri gelir; elle değişiklik OTO_GERI'yi siler (kullanıcının seçimi esastır).
+  var OSMANLI_ARALIK = ["1281-01-01", "1923-10-29"];
+  var SEMSIYE_ESLEME = {
+    "balkanlar": "avrupa-yakindogu", "orta-avrupa": "avrupa-yakindogu", "dogu-avrupa": "avrupa-yakindogu",
+    "italya": "avrupa-yakindogu", "bati-avrupa": "avrupa-yakindogu", "kuzey-avrupa": "avrupa-yakindogu",
+    "iberya": "avrupa-yakindogu", "anadolu": "avrupa-yakindogu", "kafkasya": "avrupa-yakindogu",
+    "arabistan": "avrupa-yakindogu", "suriye-filistin": "avrupa-yakindogu", "mezopotamya": "avrupa-yakindogu",
+    "iran": "avrupa-yakindogu", "misir-sudan": "akdeniz-dunyasi", "kuzey-afrika": "akdeniz-dunyasi",
+    "orta-asya": "avrasya", "sibirya-bozkir": "avrasya",
+    "dogu-asya": "muson-asyasi", "guney-asya": "muson-asyasi", "guneydogu-asya": "muson-asyasi",
+    "dogu-afrika": "k-afrika", "bati-afrika": "k-afrika", "orta-afrika": "k-afrika",
+    "guney-afrika": "k-afrika", "sahra": "k-afrika",
+    "kuzey-amerika": "k-kuzey-amerika", "orta-amerika": "k-kuzey-amerika", "orta-amerika-karayip": "k-kuzey-amerika",
+    "guney-amerika": "k-guney-amerika", "okyanusya": "k-okyanusya"
+  };
+  var OTO_GERI = null;        // {odak:id|"osmanli", ek:[...], bolge:id} — otomatik çıkışın hatırası
+  var KAPSAM_MUAF = null;     // kullanıcı kapsam dışında ELLE bu odağı seçtiyse id; kapsama girince silinir
+  var KAPSAM_ISLEMDE = false;
+  function odakAralik(id) {
+    if (id === "osmanli") return OSMANLI_ARALIK;
+    if (id === "arkeoloji") return null;
+    var d = bul(id);
+    if (!d || !d.f) return null;
+    return [d.f, d.t || null];
+  }
+  function kapsamdaMi(ar, g) {
+    return !ar || (gunIdx(ar[0]) <= g && (!ar[1] || g <= gunIdx(ar[1])));
+  }
+  function semsiyeId(id) {
+    if (id === "osmanli") return "avrupa-yakindogu";
+    var d = bul(id);
+    return (d && SEMSIYE_ESLEME[d.bolge]) || "dunya";
+  }
+  function odakKapsamKontrol(g) {
+    if (KAPSAM_ISLEMDE) return;
+    var id = odakSahibiId();
+    if (!BOLGE) {
+      var ar = odakAralik(id);
+      if (kapsamdaMi(ar, g)) { if (KAPSAM_MUAF === id) KAPSAM_MUAF = null; return; }
+      if (KAPSAM_MUAF === id) return;                 // kullanıcı bilerek kapsam dışında seçti
+      var hedef = semsiyeId(id);
+      KAPSAM_ISLEMDE = true;
+      var geri = { odak: id, ek: EK_SECILI.slice(), bolge: hedef };
+      bolgeKur();
+      bolgeSecildi(hedef);                            // ODAK=null, ek temizlenir, bölge kipi açılır
+      if (bolgeSec) bolgeSec.value = hedef;
+      OTO_GERI = geri;
+      KAPSAM_ISLEMDE = false;
+      console.log("Atlas: " + id + " kapsam dışı (" + (ar ? ar[0] + " – " + (ar[1] || "…") : "?") + ") → şemsiye kronoloji: " + hedef);
+    } else if (OTO_GERI && BOLGE.id === OTO_GERI.bolge && kapsamdaMi(odakAralik(OTO_GERI.odak), g)) {
+      var o = OTO_GERI; OTO_GERI = null;
+      KAPSAM_ISLEMDE = true;
+      satirTikla(o.odak);
+      o.ek.forEach(function (e) { satirTikla(e, true); });
+      KAPSAM_ISLEMDE = false;
+      console.log("Atlas: kapsama dönüldü → odak geri: " + o.odak);
+    }
+  }
+  window.odakKapsamKontrol = odakKapsamKontrol;
 
   // ---- PENCERE: arka planı karartan örtü + ortada belirgin pencere (Emre, 19 Kasım 2026:
   // "açılan pencerenin bir alt menünün üstünde açılmış ek pencere olduğu belli olmalı; şu
