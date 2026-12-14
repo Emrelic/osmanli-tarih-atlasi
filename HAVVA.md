@@ -1,6 +1,7 @@
 # HAVVA raporu — 14.12.2026 (gece) — HAVVA 14 ARALIK (C:\atlas)
 
 ## Yapılan (origin'de; Emre 14.12 bu oturumda her parçada itmeyi onayladı)
+- EK OKUMA DALGA 2, erken İslâm batısı (14.12 gece): dal ek-okuma-onem-emevi-1214 @e37365d9f (ek-okuma-ucuncu-kaynak-1214'ün üstünde, onu içerir). 11 kart, 11 açık: Râşidîn 4, Emevî 4, Endülüs 2, Fâtımî 1. Kart sınaması çıkış 0. İkinci okuyucu denetimi, denetle, paketle, surum_damgala YAPILMADI. Borç -17, -18; çelişki K9-K11.
 - ÖNEM SIRALI DALGALAR + İKİNCİ ve ÜÇÜNCÜ KAYNAK TURU (görev C1): yalnız origin/ek-okuma-ucuncu-kaynak-1214 @c18dcba91 alınsın; tang, abbasi, song-ming, ikinci-kaynak dallarının hepsini içerir.
   32 kart: 22 açık, 10 gizli (Tang 8/12, Abbâsî 9/10, Song-Ming 5/10 açık). LAB denetiminin 5 bulgusu işlendi.
   sina2 üç dosyada çıkış 0; main ile kuru birleştirme çatışmasız.
