@@ -14070,6 +14070,7 @@ var _EKOKUMA_DOSYA_ADLARI = [
   "ekokuma_antlasma6",  // window.EKOKUMA_ANTLASMA6 — Osmanli disi antlasmalar <1700 (EKO-ANTLASMA-2)
   "ekokuma_camitarz",   // window.EKOKUMA_CAMITARZ — cami mimarisi tarzlari (EKO-VEZIR, 0064/20)
   "ekokuma_tamamla",    // window.EKOKUMA_TAMAMLA — 0052 yarim kalanlar (EKO-TAMAMLA)
+  "ekokuma_fatimi_1212", "ekokuma_nesne_fetih_1212", "ekokuma_fetih2_1212", "ekokuma_roma_antik_1212", "ekokuma_roma_bizans_1212", "ekokuma_d1_osm_a_1212", "ekokuma_d1_osm_b1_1212", "ekokuma_d1_osm_b2_1212",   // ek-okuma-tespit + d1 pilot kartları (12 Aralık)
   "ekokuma_rusiran",    // window.EKOKUMA_RUSIRAN — Rusya-İran ilişkileri, 0059/7
   "ekokuma_baslik_oneri", // window.EKOBASLIK_ONERI — {id: başlık}, DİZİ DEĞİL, havuza girmez (0057/6)
   "ekokuma_bag_oneri",   // window.EKOBAG_ONERI — {id: olay[]}, DİZİ DEĞİL (0057/6 ilgililik)
@@ -14176,7 +14177,23 @@ var _EKOKUMA_DOSYA_ADLARI = [
   // 🆕 9 Aralık 2026 — EMRELIC: Macaristan, Orta Asya, Danimarka, Bohemya, Romanya, Habsburg B (KASA hazırlığı).
   "ekokuma_macaristan", "ekokuma_ortaasya", "ekokuma_danimarka", "ekokuma_bohemya", "ekokuma_romanya", "ekokuma_habsburg_b", "ekokuma_amerika_ek",
   // 🆕 11 Aralık 2026 — Britanya İmparatorluğu (denizaşırı) 14 kart (HAVVA, ingiltere-ek-b3-1211; KASA kapısında bağlandı).
-  "ekokuma_ingiltere_imp"
+  "ekokuma_ingiltere_imp",
+  // 🆕 14 Aralık 2026 — 1214 partisi (KASA kapısı): ek okuma dalları (MAC, HAVVA, UMIT, EMRELIC).
+  "ekokuma_abd_rusya_1214", "ekokuma_alman_habsburg_1214", "ekokuma_avrupa_a", "ekokuma_balkan_kafkas_1214",
+  "ekokuma_buyuk_devletler_a_1214", "ekokuma_buyuk_devletler_b_1214", "ekokuma_buyuk_devletler_c_1214", "ekokuma_buyuk_devletler_d_1214",
+  "ekokuma_cin2_1214", "ekokuma_cin_cumhuriyeti_ek1", "ekokuma_cin_mogol_1213", "ekokuma_cin_okuma2_1214",
+  "ekokuma_d1_osm_b3_1212", "ekokuma_d1_osm_b4_1212", "ekokuma_d1_osm_b5_1214", "ekokuma_d1_osm_c1_1214",
+  "ekokuma_d1_osm_c2_1214", "ekokuma_fatimi_ek1", "ekokuma_fransa_1214", "ekokuma_goryeo_ek1",
+  "ekokuma_habsburg_2_1214", "ekokuma_hindistan_a", "ekokuma_hollanda_1214", "ekokuma_hollanda_2_1214",
+  "ekokuma_ingiltere_1214", "ekokuma_iran_f", "ekokuma_islam_a_1214", "ekokuma_islam_b_1214",
+  "ekokuma_islam_c_1214", "ekokuma_islam_d_1214", "ekokuma_islam_e_1214", "ekokuma_islam_f_1214",
+  "ekokuma_islam_g_1214", "ekokuma_islam_h_1214", "ekokuma_islam_i_1214", "ekokuma_islam_j_1214",
+  "ekokuma_islam_k_1214", "ekokuma_islam_l_1214", "ekokuma_islam_m_1214", "ekokuma_ispanya_1214",
+  "ekokuma_isvec_1214", "ekokuma_isvec_2_1214", "ekokuma_italya_papalik_1214", "ekokuma_lehistan_1214",
+  "ekokuma_lehistan_2_1214", "ekokuma_misir_a", "ekokuma_muvahhidler_ek1", "ekokuma_osmanli_hakem_1214",
+  "ekokuma_osmanli_tdv_1214", "ekokuma_papalik_a_1214", "ekokuma_portekiz_1214", "ekokuma_roma_antik_b_1212",
+  "ekokuma_roma_bizans_b_1212", "ekokuma_roma_c_1213", "ekokuma_roma_d_1214", "ekokuma_rusya_1214",
+  "ekokuma_samani_ek1", "ekokuma_venedik_macar_1214"
 ];
 // 🔴🔴 13 Eylül 2026 — SONSUZ ÖZ-ÖZYİNELEME (D029, canlı tarayıcıda
 // yakalandı, "Maximum call stack size exceeded"). ESKİ HÂLİ: `deneniyor`
@@ -14227,13 +14244,24 @@ function ekOkumaMerakYukle(biterse) {
 // havuzu birleştirmek yanlış türde kart GÖSTERMEZ — "edebiyat"/"savas-
 // hikayesi" kendi ayrı havuzunu istese de (M-3654/TUR-KITA20-SAVAS) aynı
 // bu havuzdan okuyabilir, çünkü tur süzgeci zaten ayırıyor.
+// 🔴 14 Aralık 2026 (Emre) — TEYİT SÜZGECİ: `yayin_adayi:false` taşıyan kart teyit edilene kadar
+// sitede GÖRÜNMEZ; teyit eden oturum kartın işaretini kaldırınca kart kendiliğinden açılır.
+// Aşağıdaki sekiz ad alanının kartları 9 Aralık'tan beri yayındaydı, Emre'nin kararıyla açık kalır.
+// Listeye YENİ ad eklenmez: kart açılacaksa işareti kaldırılır.
+var _EKOKUMA_ISARETLI_ACIK = [
+  "EKOKUMA_MEMLUK_EK4", "EKOKUMA_MEMLUK_EK5", "EKOKUMA_HINDISTAN_EK4", "EKOKUMA_HINDISTAN_EK5",
+  "EKOKUMA_VENEDIK_EK17", "EKOKUMA_HABESISTAN_EK5", "EKOKUMA_LEHISTAN_EK5", "EKOKUMA_DEVJAPONYA01"
+];
 function _ekHavuz() {
   return Object.keys(window)
     // 9 Aralık 2026 (KASA kapısı): ülke kampanyaları çok parçalı ad alanı getirdi
     // (EKOKUMA_HOLLANDA_B, EKOKUMA_RUSYA_MERKEZ…) — desen `_` içeren sonekleri de kabul eder.
     // EKOKUMA_DURUM nesnedir, Array.isArray süzgecinden geçmez.
     .filter(function (k) { return /^EKOKUMA(_[A-Z0-9_]+)?$/.test(k) && Array.isArray(window[k]); })
-    .reduce(function (acc, k) { return acc.concat(window[k]); }, []);
+    .reduce(function (acc, k) {
+      var acik = _EKOKUMA_ISARETLI_ACIK.indexOf(k) >= 0;
+      return acc.concat(window[k].filter(function (kart) { return acik || !kart || kart.yayin_adayi !== false; }));
+    }, []);
 }
 // 🆕 13 Eylül 2026 — MERAK havuzu, AYNI desen. "merak" türü yalnız
 // `window.MERAK` okuyordu; `data/merak_sh104.js` (`window.MERAK_SH104`, Otranto
@@ -14377,6 +14405,10 @@ var EKOKUMA_TUR = {
   // veri-büyük" — burada yalnız (a) yapıldı, içerik AYRI iş).
   "tartisma":        { etiket: "💬 Tartışma",        kaynak: function () { return _ekHavuz(); } },
   "teknik-bilimsel": { etiket: "🔬 Teknik / Bilimsel", kaynak: function () { return _ekHavuz(); } },
+  "nesne-teknik": { etiket: "⚙ Nesne / Teknik", kaynak: function () { return _ekHavuz(); } },   // EK-OKUMA.md §④ (kartlar şimdilik tur:"teknik-bilimsel")
+  "hanedan": { etiket: "👑 Hanedan", kaynak: function () { return _ekHavuz(); } },
+  "kavram": { etiket: "💡 Kavram", kaynak: function () { return _ekHavuz(); } },
+  "hukuk-kurum": { etiket: "⚖️ Hukuk / Kurum", kaynak: function () { return _ekHavuz(); } },
   // 🆕 6 Ekim 2026 — paket 0084 / H-0004, Emre: *"okçuluk, cirit, güreş,
   // atçılık — tüm sporla alâkalı maddeler SPOR; kültür-sanat ile alâkalı
   // olanlar KÜLTÜR SANAT"* · ve aynı gün: *"mimari ile ilgili kartlara MİMARİ
@@ -14709,6 +14741,14 @@ function ekAkordeonKur(kutu, satirlar) {
     });
     kutu.appendChild(sat);
   });
+  // Üçüncü sekme (Ek okuma): ek okuma TÜRÜ olmayan satırlar (kartvizit/kişi) o sekmede gizlenir; sayı sekmeye yazılır.
+  var _ekSay = 0;
+  kutu.querySelectorAll(".ek-ak-satir").forEach(function (el) {
+    var ek = !!EKOKUMA_TUR[el.getAttribute("data-tur")];
+    el.classList.toggle("ek-ak-ekdisi", !ek);
+    if (ek) _ekSay++;
+  });
+  if (window.sekmeEkSayiGuncelle) window.sekmeEkSayiGuncelle(_ekSay);
   _ekAkordeonAc(-1);
 }
 function _ekAkordeonAc(i) {
@@ -18227,16 +18267,23 @@ function enYakinOlayBul(gi) {
 // geçince detay o anki maddeyi gösterir. Masaüstü ve telefon AYNI yapıyı kullanır (yerleşim CSS'te ayrı).
 (function sekmeKur() {
   var yp = document.getElementById("yanpanel");
-  var bl = document.getElementById("sekme-liste"), bd = document.getElementById("sekme-detay");
+  var bl = document.getElementById("sekme-liste"), bd = document.getElementById("sekme-detay"), be = document.getElementById("sekme-ek");
   if (!yp || !bl || !bd) return;
-  var durum = "liste";
+  var durum = "liste", ekSay = 0;
   function uygula() {
     yp.classList.toggle("sekme-liste", durum === "liste");
     yp.classList.toggle("sekme-detay", durum === "detay");
+    yp.classList.toggle("sekme-ek", durum === "ek");
     bl.setAttribute("aria-selected", String(durum === "liste"));
     bd.setAttribute("aria-selected", String(durum === "detay"));
+    if (be) be.setAttribute("aria-selected", String(durum === "ek"));
   }
-  window.sekmeDetayMi = function () { return durum === "detay"; };
+  function ekBaslikYaz(n) {
+    var bs = document.getElementById("sekme-ek-baslik"), ob = document.getElementById("ob-baslik");
+    if (bs) bs.textContent = "📚 " + (ob ? ob.textContent : "") + " — " + n + " ek okuma";
+  }
+  // Ek okuma sekmesi Detay'ın kardeşidir: ⏮/⏭/oynat orada da maddeyi ilerletir.
+  window.sekmeDetayMi = function () { return durum === "detay" || durum === "ek"; };
   window.sekmeListeAc = function () {
     durum = "liste"; uygula();
     setTimeout(function () {
@@ -18251,6 +18298,24 @@ function enYakinOlayBul(gi) {
       if (!odakGezintiAktif() && typeof suankiOlayI === "number" && suankiOlayI >= 0 && olaylar[suankiOlayI]) obGoster(olaylar[suankiOlayI]);
     } catch (e) { /* detay boş kalır: "bir madde seçin" iletisi */ }
   };
+  // Ek okuma sekmesi: kart yoksa (ekSay 0) açılmaz. Veri tembel yüklenir — ilk obGoster'in
+  // ekOkumaMerakYukle'si gelince sekmeEkSayiGuncelle sekmeyi canlandırır (ana yüke eklenmedi).
+  window.sekmeEkAc = function () {
+    if (!be || ekSay < 1) return;
+    durum = "ek"; uygula(); ekBaslikYaz(ekSay);
+  };
+  window.sekmeEkSayiGuncelle = function (n) {
+    ekSay = n;
+    if (!be) return;
+    be.classList.toggle("sekme-gri", n < 1);
+    be.setAttribute("aria-disabled", String(n < 1));
+    be.title = n < 1 ? "Bu maddeye bağlı ek okuma kartı yok" : n + " ek okuma kartı";
+    be.innerHTML = "📚 Ek okuma" + (n > 0 ? ' <span class="sekme-say">(' + n + ")</span>" : "");
+    if (durum === "ek") {
+      if (n < 1) { durum = "detay"; uygula(); }           // kartsız maddeye geçildi: Detay'a düş
+      else ekBaslikYaz(n);
+    }
+  };
   // Liste satırına tıklama (Osmanlı, odak devleti, birleşik liste — hepsi #olay-listesi altında) → Detay sekmesi.
   // Satırın kendi işleyicisi (olayaGit/detay) ÖNCE çalışır; çoklu seçim tuşları ve bağlantı/düğmeler hariç.
   var ol = document.getElementById("olay-listesi");
@@ -18262,6 +18327,16 @@ function enYakinOlayBul(gi) {
   });
   bl.addEventListener("click", window.sekmeListeAc);
   bd.addEventListener("click", function () { window.sekmeDetayAc(false); });
+  if (be) be.addEventListener("click", window.sekmeEkAc);
+  // Klavye: ←/→ sekmeler arasında (gri sekme atlanır); Enter/Boşluk düğmenin kendi tıklamasıdır.
+  document.getElementById("sekme-bar").addEventListener("keydown", function (e) {
+    if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+    var sira = [bl, bd, be].filter(function (b) { return b && b.getAttribute("aria-disabled") !== "true"; });
+    var i = sira.indexOf(document.activeElement);
+    if (i < 0) return;
+    var h = sira[(i + (e.key === "ArrowRight" ? 1 : sira.length - 1)) % sira.length];
+    e.preventDefault(); h.focus(); h.click();
+  });
   uygula();
 })();
 

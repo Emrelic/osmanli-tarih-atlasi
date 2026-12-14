@@ -41,3 +41,22 @@ Kaynak: Emre ile bu oturumdaki konuşma. Konu: BORC-DEFTERI A21.
   Geçici adres: `iletisim.kronoatlas@gmail.com` (Google destek e-postası, gizlilik sayfası). Geçişte Google destek adresi,
   Supabase SMTP gönderen adı ve gizlilik sayfası değişir.
 - Meta/Google/Azure (Microsoft) girişi: `denetim/GIRIS-KURULUM-1124.md` (giris-altyapi dalı) — Emre'nin tıklamaları.
+
+## Ek karar (Emre, 11 Aralık 2026): B, kişi kartları
+- Emre seçti: kendi sistemimiz genişletilir; panelde kişi listesi ve kişi kartı olur. Parmak izi yine yok.
+- Emre ayrıca cevaplamadı, önerilen varsayılan uygulandı: üye e-postası yalnız kişi kartında (hesaptan okunur,
+  günlüğe yazılmaz); tıklama devlet/şehir/düğme adı düzeyinde, koordinat yok; telefon modeli alınmaz.
+- 1. aşama (bu commit): ziyaret = 30 dk arayla bölünen olay dizisi; süre parçaların toplamı (eski "ortalama kalma"
+  60 sn'yi geçemiyordu); dönen kişi, sıklık, `ziyaret_kisiler()`, `ziyaret_kisi()`.
+  Emre `supabase/gunluk_g1.sql`i 11 Aralık 2026'da Supabase'te yeniden koşturdu ("Success").
+- 2. aşama (yazıldı 11 Aralık 2026, dal `ziyaretci-tiklama-1211`; Emre: "2. aşamaya başla"): izin bildirimi ve gizlilik §8 genişledi,
+  29 dile çevrildi; onay sürümlü (`ka_cerez_surum` = 2, eski "Kabul" yeniden sorulur, cevap gelene kadar kayıt yok); tarayıcı ve
+  işletim sistemi adı (sürümsüz); `tik` olayı: `harita|<devlet>|<şehir>` ya da `dugme|<kimlik>` (koordinat ve düğme yazısı yok).
+  `supabase/gunluk_g1.sql`in 2. aşama hâli 11 Aralık 2026'da Supabase'te (yeni biçimli `ziyaret_kaydet` çağrısı 204 döndü).
+- 3. aşama (yazıldı 11 Aralık 2026, dal `ziyaretci-hata-kaynak-1211`; Emre: "3. aşamaya başla"): onay sürümü 3 (metne bir cümle
+  eklendi, 29 dil; gizlilik §8'e üç satır). `kaynak`: yalnız alan adı, `dogrudan` ya da `etiket:<utm_source>`, sekme başına bir kez.
+  `bosarama`: yalnız SONUÇ VERMEYEN arama (şehir, kronoloji, devlet seçici, kaynakça, anlaşılmayan tarih), en çok 60 karakter;
+  "@" ya da 7+ rakam taşıyan metin tarayıcıda elenir. `hata`: yalnız kendi dosyalarımız, ileti + dosya + satır, adres/e-posta silinir,
+  sayfa başına en çok 10; `js/ziyaret.js` son betik olduğu ve izin beklediği için açılıştaki hatalar YAKALANMAZ.
+  Üye olma oranı = dönem başında üye olmayan, istatistiğe izin vermiş kişilerden hesap açanlar; yeni hesap sayısı herkesi kapsar.
+  `supabase/gunluk_g1.sql`in 3. aşama hâli henüz Supabase'te koşturulmadı (koşmadan yayına girerse yeni olaylar sessizce atlanır).

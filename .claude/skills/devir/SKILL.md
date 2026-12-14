@@ -123,3 +123,45 @@ Gelen rapor üzerine ya da Emre sorunca `devir.py oku`; sürekli yoklama yok. Bi
 5. Mac'te betiğin yazdırdığı `uyandir.py kaydet ...` satırı.
 
 Kapalı, uykuda ya da kullanıcı oturumu açılmamış bilgisayarda uzaktan açma çalışmaz.
+
+## Kapalı makine / kapalı oturum kuralı (Emre, 9 Aralık 2026 — KURAL)
+
+Bir makinenin oturumu kapanmış ya da Claude kapanmış göründüğünde (ListAgents'te yok ya da offline,
+makine raporu bayat), genel koordinatör ya da makine koordinatörü sırayla:
+1. `uyandir.py durum` ile SSH'a bak; açıksa `uyandir.py uyandir <AD>` ile Claude'u o makinede aç
+   (kapalıysa açar) ve mevcut oturuma ulaş (`ListAgents`).
+2. Oturuma ulaşılamazsa AYNI makinede YENİ koordinatör oturumu aç (`/devir makine <AD>`) ve işleri
+   `koordinasyon/<AD>.md` + GENEL.md'den oradan yürüt. Emre'den ayrıca onay istenmez.
+3. SSH de kapalıysa (makine uykuda/kapalı) tek satırla Emre'ye bildir; başka makineye yedek iş verme.
+Silme, force push, yetki değiştirme bu kuralın dışındadır. Eczane mesaisi kuralları (HAVVA/UMIT) aynen geçerli.
+
+## Koordinatör devri: yeni oturum üst düzeyde açılır (Emre, 9 Aralık 2026 — KURAL)
+
+Yeni genel koordinatör (ya da makine koordinatörü) eski koordinatörün ALTINDA değil, onunla AYNI SEVİYEDE
+(üst düzey) olmalı; böylece yeni koordinatör kendi altında yeni oturumlar/dallar açabilir ve eski oturum
+arşivlenince yeni olan da arşivlenmez. Uygulama: yeni oturum `start_session` ile açıldıktan hemen sonra eski
+koordinatör `mcp__ccd_session_mgmt__detach_session` ile yeni oturumu üst düzeye alır; yeni oturum kendisi
+"yan oturum" olarak açıldıysa `detach_session` ("self") ile kendini ayırır. Uzaktan uyandırmada (`uyandir.py`)
+oturum zaten üst düzeydir. Devir teyidi gelmeden eski oturum arşivlenmez.
+
+## Koordinatör yalnız proje klasöründe çalışır (Emre, 11 Aralık 2026 — KURAL)
+
+- Koordinatör **yalnız `uyandir.py uyandir <AD>` ile** (ya da o makinede proje klasöründe elle) açılır.
+  `ListAgents`te makine adıyla duran, önceden bağlı bir oturum koordinatör SAYILMAZ: Windows makinelerde
+  `claude remote-control --name <AD>` sunucusu (eczane işi, `C:\eczane-rc*`) aynı adlı oturumlar üretir.
+  Ona görev gönderme. Bağlandı demek için oturum adı `<AD> <gün> <AY>` VE `uyandir.py` tetiklemesi gerekir.
+- `uyandir.py` başarısızsa (SSH) hazır görünen oturumlara yönelme; Emre'ye söyle ve düzeltince uyandır.
+- Makine koordinatörünün ilk adımı: `git rev-parse --show-toplevel` proje deposu mu? Değilse (ör.
+  `eczane-rc`) iş yapmaz, genel koordinatöre söyler ve durur.
+- Mac'te koordinatör oturumları proje klasöründe açılır; ayrıca kenar çubuğu **bölümü** kurulmaz
+  (oturumlar proje başlığı altında kalır).
+
+## Koordinatör yükümlülükleri (Emre, 11 Aralık 2026 — KURAL)
+
+1. İşe ayrılmış her bilgisayarda o günün tarihli koordinatör oturumu (`<AD> <gün> <AY>`) açılır.
+2. **Makine koordinatörü zorunlu olarak:** kendi bilgisayarındaki önceki oturumlardan yarım kalan işleri
+   bitirtir; takip eder; raporlar (`devir.py yaz <AD>`); hazır dalı KASA'ya bildirir; işi bitince genel
+   koordinatörden **yeni görev ister** (boşta sessiz beklemez).
+3. **Genel koordinatör:** her bilgisayara o andaki işine, yüküne, kapasitesine ve doluluğuna göre yeni iş
+   verir; görev isteyeni cevapsız bırakmaz (iş yoksa "emekli ol"). Haftalık token tavanı geçerlidir;
+   yoklama döngüsü kurulmaz, takip gelen rapor ve istek üzerinden yürür.
