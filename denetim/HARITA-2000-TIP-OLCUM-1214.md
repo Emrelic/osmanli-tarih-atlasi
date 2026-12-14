@@ -93,7 +93,7 @@ Hat boşluğu büyük devletlerde mutlak km'ye yığılır (Rusya, Çin, Brezily
 
 ## 4. DALGA 2 — hat yazımı (Dalga 1 yöntemi: NE 10m ortak sınır + CShapes 2000-06-15 ölçütü p95 ≤5 km ve kapsama ≥%90)
 
-**Betik:** `arac/harita2000_pilot.py` (CIFTLER'e 53 çift eklendi; üretici dosya `data/d_sinirlar_2000.js` baştan üretilir). **Sonuç: 14 → 61 kayıt (53 çift yazıldı).** 2000'de geçerli D/E/F hattı kapsaması: **%5.5 → %19.5** (12275 → 43677 km / 224450 km). Hedef (~%99) için uzak; kalan boşluk büyük ölçüde kıta-iç sınırlar (ABD, Kanada, Brezilya, Arjantin, Kongo, Mali, Sudan, Cezayir, Çin) — Dalga 3 adayı.
+**Betik:** `arac/harita2000_pilot.py` (CIFTLER'e 50 yeni çift eklendi (41'i ölçütü geçti, 9'u geçmedi); üretici dosya `data/d_sinirlar_2000.js` baştan üretilir). **Sonuç: 14 → 61 kayıt (toplam 53 çift; bunun 41'i Dalga 2).** 2000'de geçerli D/E/F hattı kapsaması: **%5.5 → %19.5** (12275 → 43677 km / 224450 km). Hedef (~%99) için uzak; kalan boşluk büyük ölçüde kıta-iç sınırlar (ABD, Kanada, Brezilya, Arjantin, Kongo, Mali, Sudan, Cezayir, Çin) — Dalga 3 adayı.
 
 **Yeni f kuralı (Dalga 2):** hat, CShapes'e göre ortak sınırın 2000 geometrisiyle AYNI olduğu en erken kayıt başlangıcından önce başlayamaz (ör. İsrail–Mısır hattı 1979-05-26'dan; Sina'daki işgal geometrisi farklıydı) — `f = max(iki künyenin ortak başlangıcı, CShapes sabit-sınır başlangıcı)`. 15 çiftte f ileri alındı (`harita2000_pilot.py` çıktısı 'f duzeltme'). **f bir antlaşma günü DEĞİLDİR** (antlaşma metinleri OKUNMADI; borç D-H2000-1214-2'nin devamı).
 
