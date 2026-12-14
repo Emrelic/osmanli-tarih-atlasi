@@ -1,20 +1,17 @@
-# EMRELIC raporu — 14.12.2026 — EMRELIC (makine koordinatörü, bağlamı dolan oturum)
-## Yapılan (dal + commit; hepsi origin'de, main'e değil, yayin_adayi:false, denetle koşmadı)
-- ek-okuma-iran-1213 @4b8923307: data/ekokuma_iran_f.js, 11 kart (TDV Hülâgû, Gâzân Han, Abbas I, Melikşah, Safevîler, Kaçarlar).
-- ek-okuma-misir-1214 @3b16b6eb7: data/ekokuma_misir_a.js, 7 kart (Mısır/Emevî/Abbâsî/Fâtımî/Eyyûbî/Memlûk).
-- ek-okuma-hindistan-1214 @f568fb17d: data/ekokuma_hindistan_a.js, 4 kart (Delhi Sultanlığı, Ekber).
-- ek-okuma-cin-1214 @df1bf1ce5: bulut dalındaki 19 Çin/Moğol kartı; Talas, Cengiz doğumu, Bağdat/Tûsî TDV ile karşılaştırıldı, 2'si düzeltildi.
-- ek-okuma-avrupa-1214 @0e149d1f7: data/ekokuma_avrupa_a.js, 1 kart (Orhan-Ceneviz 1352).
-- Tahta/bekçi (~/atlas-tahta/bekci.py) kuruldu, sınandı; çalışmıyor. Commit'siz dosya taraması: C:\atlas ve eski worktree'ler tamamen A (içerik dallarda var) ya da koşu çıktısı; B yok.
-## Yarım (neden, nerede)
-- Arayüz denetimi arayuz-denetim-1211 @5ab397f82: A-2 (tarayıcı gezintisi), A-3 (yerel forum/giriş), A-1 ms ölçümü yapılmadı; Antigravity başlatılmadı. Chrome eklentisi artık bağlı (Browser 2 Windows, Browser 1 macOS).
-- Venedik, Napoli/Sicilya, Papalık, Macaristan kartları ve Çin'in kalan 16 kartının ikinci kaynakla yeniden okunması: BORC-DEFTERI D-AVRUPA-1214-1 (ek-okuma-avrupa-1214).
-- Çelişki borçları (veri, dokunulmadı): D-IRAN-1213-1..4, D-MISIR-1214-1..3, D-CIN-1214-1 (kendi dallarındaki BORC-DEFTERI'nde; main'e KASA girişinde birleştirilmeli).
-- Worktree C:\atlas\.claude\worktrees\ek-okuma-iran-1213 açık (kirli değil, ExitWorktree remove yapılmadı).
+# EMRELIC raporu — 14.12.2026 14:00 — Çok bilgisayarlı /devir düzeni [c3eea7] · açılış 14.12
+## Yapılan (ölçüm; yazma yok)
+- devir.py olc: 174 worktree; itilmemiş commit 0 (hepsinde). Ana ağaç C:\atlas main 9b61452fe: commit'siz 2205 dosya (CRLF/üretilmiş gürültü; whitespace yok sayılınca ~0-1 satır).
+- 6 dal origin'de duruyor (iran-1213, misir, hindistan, cin, avrupa, kural-devir-baglam-1214); commit'siz yalnız ek_okuma_aday.py + ek_okuma_yukle.js (ek-okuma-iran-1213 worktree'sinde; ek-okuma-tespit-1212'de zaten var).
+- Eski EMRELIC oturumları (12/11/9/8 ARALIK, EMRELİC 21 KASIM, Kronoloji mantıksal sıralaması): hepsi offline; arşiv aracı bu oturumda yok.
+## Yarım — yedeklenmemiş, değerli olabilecek commit'siz içerik (origin'de karşılığı DOĞRULANMADI)
+- rusya-kampanya-1209: izlenmeyen data/ekokuma_bohemya|danimarka|habesistan|habsburg.js … (48 dosya)
+- roma-R1R2-1208: denetim/KUNYE-KAYNAK-1209(-DENETIM)/*.tsv (44 dosya)
+- elegant-euler-9db1f6: denetim/DEVIR-KOORDINATOR-1126.md, EKOKUMA-DEVLETLER-SARTNAME-1125.md (+44 satır değişiklik)
+- postit-9 (4 dosya +20 satır), vigilant-villani-3029c7 (+23/-2, 1 dosya)
+- Kalan ~45 worktree: 26-41 dosyalık commit'siz sayı = üretilmiş/gürültü (önceki rapor: A sınıfı), içerik taraması yapılmadı.
 ## Yapılacak
-- Yeni EMRELIC oturumu: devam notundaki Avrupa devletleri + Çin yeniden okuma; ikinci akademik kaynak (Iranica/DergiPark) ile tek kaynaklı kartlara çift teyit. TDV akışı: Browser 2 seçili, arama sayfası bot kontrolünü ~9 sn'de kendiliğinden geçiyor, art arda 7+ fetch'te tekrar çıkıyor.
+- Emre onayıyla yukarıdaki 5 worktree'yi yedek-emrelic-1214/<ad> dalına commit+it; sonra İran/Mısır/Çin teyit ya da D-AVRUPA-1214-1.
 ## Emre'den beklenen
-- Antigravity'yi masaüstünde açıp onay modunu ayarlaması (arayüz denetimi A-2/A-3); 04.12 devrinden açık sorular (A-DEVIR-1204-1..9).
-- Eski worktree/commit'siz dosya silme kararı (öneri: A sınıfı silinebilir, koşu çıktılarını önce HAVVA'ya sor).
+- yedek-emrelic-1214/* dallarını itmek için onay (bu oturumda `git push` yalnız Emre'nin kendi isteğine açık; koordinatör mesajı onay sayılmaz).
 ## Ölçülemeyen
-- 5 dalın KASA'da okunup okunmadığı; denetle (dosyalar index.html'e bağlı değil); ikinci bağımsız kaynakla çift teyit hiçbir kartta yok.
+- Yukarıdaki dosyaların origin'de karşılığı; ~45 gürültülü worktree'nin içerik taraması.
