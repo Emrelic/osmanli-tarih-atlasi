@@ -187,3 +187,20 @@ Hat geometrisi: Natural Earth 10m (bugünkü sınır; vekil). Antlaşma kayıtla
 - Gerçekten noktasız çekirdekler (en yakın mevcut nokta ≥2°): Rusya — Novy Urengoy (5,7°), Aldan 5,2°, Inta 4,0°, Udaçnıy 6,8°, Tura 4,6°, Susuman 3,3°, Sangar 3,0°, Saskılah 5,8°, Omolon 3,3°; Çin — Golmud (3,7°), Nagçu (2,0°); Mali — Taoudenni (3,8°). Kaplama sonrası bile Rusya'da 257/347, Çin'de 45/119 örnek nokta 300 km dışında kalır (hole örnekleme 2°).
 - **Yazılmadı:** bu yerlerin kuruluş/ilk anılış tarihi ve ilk sahibi kaynakla okunmadı; "tarih uydurma" yasak, "noktası olmayan..." kuralı için kaynaklı `s:` zinciri gerekir. 12 yerleşimlik aday liste + ölçüm: `denetim/HARITA-2000-DELIK-ADAY-1214.json` (ham). Tam koşu olmadan etkisi görülemez; beklenen IoU değişimi **ölçülemez/tahmin edilemez** (motor erişimi baskın).
 - **Öneri:** (a) kaynak okuma işi (TDV/İSAM yetersiz; Rusya/Çin/Mali için kaynak: ulusal gazetteer, NE metaverisi ≠ tarih kaynağı) önce; (b) delik nedenini motor tarafında ölçecek tek-devlet deney koşusu (Emre başlatır) — Çin'in Tibet/Kuzeybatı dilimi için; (c) motor değişikliği Emre kararıdır (donuk dosya).
+
+
+## 10. DALGA 1 (Emre, 14 Aralık 2026, "Evet, Dalga 1 başlasın" — bu ekranda)
+
+**Etiket adları (js/app.js, `etiketAdiTarihte`):** `DEVLET_HARITA.ad` boya anahtarı künyesinin adıdır ve tüm dönemlerinde sabittir.
+Etiket artık o güne düşen künyenin adını alır; boya anahtarları ve id'ler değişmedi, üretilmiş dosyaya dokunulmadı, çeviri anahtarı yok.
+Ölçüm (2000-06-15, 209 gövde): 44 gövdede künye adı farklı; **12'sinde eski ad çağ dışı → tarihe göre adlanır**
+(Macaristan, Yugoslavya, Irak, Mısır, Ürdün, TBMM→Türkiye Cumhuriyeti, Sovyet Rusya→Rusya Federasyonu, Habeşistan→Etiyopya,
+Meiji Japonya→Japonya, İngiliz Malaya→Malezya, İrlanda, Romanya). ~15'inde kapsayan künyenin adı kendisi çok çağlı
+("İspanya (Kastilya-Aragon)", "Nepal (Malla → Gorkha)", "Yunanistan (Cunta…)") ve daha kötü olurdu → **elle bırakıldı**.
+Suriye "(1961'den)" ve Kosova "BM UNMIK" 2000 için doğru; Makedonya künyesi "(2019'dan Kuzey Makedonya)" çok çağlı kaldı (borç).
+
+**Hatlar:** `arac/harita2000_pilot.py` 18 çiftten 14 kayıt yazdı (öncekiler 7 → şimdi 14). Yeni çiftler, p95 ≤5 km ve kapsama ≥%90:
+Ürdün–Suudi (p95 3,1; 1,00), Ürdün–Suriye (2,2; 1,00), Ürdün–Irak (2,8; 1,00), Türkmenistan–Özbekistan (2,6; 0,997),
+–İran (3,0; 1,00), –Afganistan (2,8; 1,00), –Kazakistan (2,4; 1,00). Tarihler: antlaşma günü OKUNMADI; f iki künyenin ortak başlangıcı
+veya YYYY-01-01. **Yazılmayan:** San Marino–İtalya (CShapes 2.0 mikro devleti kapsamaz → ölçüt yok), Ürdün–İsrail (kapsama 0,78),
+Banglades–Hindistan önceki turdaki gibi (denetle 8k tam kör); Nepal–Hindistan önceki turda yazılmıştı.

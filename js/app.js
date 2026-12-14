@@ -1348,6 +1348,44 @@ function cakismaGider(fs) {
   return yeni.filter(function (f) { return f.geometry.type !== "MultiPolygon" || f.geometry.coordinates.length; });
 }
 
+// 🔴 ETİKET ADI TARİHE GÖRE (Emre, 14 Aralık 2026; harita-2000 Dalga 1): DEVLET_HARITA.ad
+// boya anahtarının künyesinin adıdır ve TÜM dönemleri için tek sabit addır — 2000 haritasında
+// "Mısır Krallığı (I. Fuad)", "Irak Krallığı (Faysal I…)" yazıyordu. Burada o güne düşen KÜNYENİN
+// adı alınır (künyenin id'si ya da harita: anahtarı = boya anahtarı); kapsayan künye yoksa
+// eski ad kalır. Boya anahtarları/id'ler DEĞİŞMEZ.
+var _KUNYE_DNM = null;
+// ÖLÇÜLDÜ (14 Aralık, 2000-06-15, 209 gövde): künye adı kapsayan 44 gövdede ad farklı çıkıyor; bunların
+// ~12'sinde eski etiket ÇAĞ DIŞI (aşağıdaki liste), ~15'inde ise kapsayan künyenin adı kendisi çok çağlı
+// ("İspanya (Kastilya-Aragon)", "Nepal (Malla → Gorkha)") ve DAHA KÖTÜ olurdu ⇒ yalnız çağ dışı olduğu
+// bilinen anahtarlar tarihe göre adlanır; ötekiler s.ad ile kalır.
+var _ETIKET_TARIHLI = {
+  "macaristan-naiplik": 1, "yugoslavya": 1, "irak-kralligi": 1, "misir-kralligi": 1,
+  "urdun-emirligi": 1, "tbmm-turkiye": 1, "sovyet-rusya": 1, "habesistan": 1,
+  "meiji-japonya": 1, "ingiliz-malaya": 1, "irlanda-serbest-devlet": 1, "romanya-kralligi": 1
+};
+function etiketAdiTarihte(hid, fallback, t) {
+  if (!_ETIKET_TARIHLI[hid]) return fallback;
+  if (!_KUNYE_DNM) {
+    _KUNYE_DNM = {};
+    (window.DEVLETLER || []).forEach(function (d) {
+      if (!d || !d.ad || !d.f) return;
+      var ks = [d.id]; if (d.harita && d.harita !== d.id) ks.push(d.harita);
+      var fi = gunIdx(d.f), ti = d.t ? gunIdx(d.t) : VERI_SONU;
+      ks.forEach(function (k) {
+        if (!k) return;
+        (_KUNYE_DNM[k] = _KUNYE_DNM[k] || []).push({ fi: fi, ti: ti, ad: d.ad, oz: (k === d.id ? 1 : 0) });
+      });
+    });
+  }
+  var L = _KUNYE_DNM[hid];
+  if (!L) return fallback;
+  var en = null;
+  for (var i = 0; i < L.length; i++) {
+    if (aktifAralik(L[i].fi, L[i].ti, t) && (!en || L[i].oz > en.oz)) en = L[i];
+  }
+  return en ? en.ad : fallback;
+}
+
 function devletGuncelle(t) {
   if (!haritaHazir) return;
   var fs = [], et = [], imza = "";
@@ -1355,7 +1393,8 @@ function devletGuncelle(t) {
     for (var i = 0; i < s.dnm.length; i++) {
       var p = s.dnm[i];
       if (aktifAralik(p.fi, p.ti, t)) {
-        imza += s.id + ":" + i + ";" + tabiYazisi(s.id, t);
+        var etAd = etiketAdiTarihte(s.id, s.ad, t);
+        imza += s.id + ":" + i + ";" + tabiYazisi(s.id, t) + ";" + etAd;
         // 🔴 21 Ağustos — KUSUR ③ (odak vurgusu) için: `p.ft` zaten "renk"
         // taşıyordu ama devletin KİMLİĞİNİ taşımıyordu (dolgu boyamak için
         // gerekmiyordu). `devlet-odak-vurgu` katmanı bunu FİLTRELEMEK için
@@ -1374,7 +1413,7 @@ function devletGuncelle(t) {
         for (var k = 0; k < mp.length; k++) {
           var dis = mp[k][0];
           if (!dis || dis.length < 4) continue;
-          et.push({ ad: s.ad, id: s.id, c: etiketNoktasi(dis), alan: halkaAlan(dis),
+          et.push({ ad: etAd, id: s.id, c: etiketNoktasi(dis), alan: halkaAlan(dis),
                     tb: tabiYazisi(s.id, t) });
         }
         break;
