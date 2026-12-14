@@ -1,6 +1,10 @@
 // ============================================================================
 // EK OKUMA — SAVAŞ KARTLARI D1 (14 Aralık 2026) — 63 kart, savas-hikayesi
-// AD ALANI: yalnız window.EKOKUMA_SAVAS_D1_1214 = [
+// AD ALANI: yalnız window.EKOKUMA_SAVAS_D1_1214. index.html / js/app.js'e DOKUNULMADI; yükleyici satırı KASA'ya borçtur.
+// Hepsi yayin_adayi:false (canlıda gizli). Kaynak durumu ve çelişkiler her kartın ic_not alanında, CELISKI-DEFTERI.md'de.
+// ============================================================================
+
+window.EKOKUMA_SAVAS_D1_1214 = [
 {
  "id": "sv-i-hacli-seferi-1097",
  "tur": "savas-hikayesi",

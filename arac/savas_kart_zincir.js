@@ -15,6 +15,6 @@ for (const c of alt) for (const u of c.zincir || []) {
   if (!ust.zincir.includes(c.id)) { ust.zincir.push(c.id); eklenen++; }
 }
 const eski = fs.readFileSync(dosya('d1'), 'utf8');
-const bas = eski.slice(0, eski.indexOf('window.'));
+const bas = eski.slice(0, eski.indexOf('\nwindow.EKOKUMA')+1);
 fs.writeFileSync(dosya('d1'), bas + 'window.EKOKUMA_SAVAS_D1_1214 = [\n' + d1.map(c => JSON.stringify(c, null, 1)).join(',\n') + '\n];\n');
 console.log('üst karta eklenen bağ:', eklenen, '· üst bulunamayan:', kayip.length ? kayip.join(', ') : 'yok');
