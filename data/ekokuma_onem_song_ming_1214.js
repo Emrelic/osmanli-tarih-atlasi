@@ -1,6 +1,6 @@
 // EK OKUMA — SONG ve MING, önem sıralı üçüncü dalga (14 Aralık 2026, HAVVA). Görev: GOREV-EK-OKUMA-DEVLET-ONEM-1214.md
 // (origin/devlet-onem-1214). 10 kart. Kaynaklar açık erişimli makale/bölüm metinlerinde (İngilizce, İspanyolca) okundu.
-// Ölçüt: yayin_adayi:false yalnız çekirdeği iki bağımsız akademik kaynakta okunmuş kartta kaldırıldı (ikinci kaynak aramasından sonra 6 açık, 4 gizli).
+// Ölçüt: yayin_adayi:false yalnız çekirdeği iki bağımsız akademik kaynakta okunmuş kartta kaldırıldı (ikinci kaynak aramasından sonra 5 açık, 5 gizli).
 // Yükleyici adı js/app.js _EKOKUMA_DOSYA_ADLARI listesindedir.
 window.EKOKUMA_ONEM_SONG_MING_1214 = [
 
@@ -52,14 +52,14 @@ window.EKOKUMA_ONEM_SONG_MING_1214 = [
   kaynak:"Matthias Hayek, \"On the Reception and Uses of Li Shizhen's Classified Materia Medica in 17th-century Japan\", Studies in Japanese Literature and Culture 4 (2021), s. 95-122 · Mayanagi Makoto, Bencao Gangmu'nun Japon baskıları (Japonca), 2018 Li Shizhen kongre kitabı, s. 152-153 — square.umin.ac.jp · National Diet Library, \"Fauna and Flora in Illustrations\" — ndl.go.jp",
   ic_not:"ÇİFT KAYNAK (14.12.2026): Mayanagi (tıp tarihçisi) Razan'ın kitabı 1604'ten önce gördüğünü, eskiden ilk kayıt sayılan 1607'yi ve 1637 ilk Japon baskısını verir; Japon Millî Kütüphanesi 1604'ü ve günümüze ulaşan 14 Japon baskısını yazar. Mayanagi baskıları 6 dizi, 17 tür diye sayar. Ieyasu'ya sunuş, Nagasaki ve sözlük yalnız Hayek'te. Razan'ın Tashikihen'i 1612'de bitti, 1630'da basıldı." },
 
-{ id:"onem-ming-tek-kirbac", tur:"hukuk-kurum",
+{ id:"onem-ming-tek-kirbac", tur:"hukuk-kurum", yayin_adayi:false,
   baslik:"Tek Kırbaç: onlarca vergi yerine bir miktar gümüş",
   olay:["1581-01-01|Tek Kırbaç"],
   kisa:"Zhang Juzheng'in reformu dağınık vergileri ve zorunlu çalışmayı gümüşle ödenen tek bir toplama indirdi.",
   metin:"Ming köylüsü vergisini türlü biçimlerde ödüyordu: ürün, kâğıt para, bakır para, ipek ve devlet için bedensel çalışma. Bu karmaşa yerel memurlara kötüye kullanma kapısı açıyordu.\n\nVergileri birleştirme yolu 1531'de önerilmiş, bazı illerde denenmişti. Başbakan Zhang Juzheng 1578'de toprakların sayılmasını buyurdu, 1581'de Tek Kırbaç'ı bütün ülkeye yaydı. Topraklar yeniden ölçülecek, haneler sayılacak, yükümlülüklerin hepsi birleştirilip gümüşe çevrilecekti. Çalışma borcu da gümüşle kapatılabiliyor, devlet bu parayla başka işçi tutuyordu.\n\nSistem daha sade ve etkiliydi. Ama yük hafiflemiş sayılmazdı: hane hesabına kadınlar ve çocuklar da giriyordu. Araştırmacılar, kadınların ailenin vergisini çıkarabilmek için çalışmak zorunda kaldığını yazar.",
   kesinlik:"iddia",
   kaynak:"Yueyou Cui - José Luis Caño Ortigosa, \"Nuevos apuntes sobre la reforma monetaria de la dinastía Ming (1573-1644): la plata americana\", Signos Históricos XXV/50 (2023), s. 305-306 · \"The Single-Whip Method (一条鞭法)\", Contextual Dictionary of Chinese Cultural Knowledge, ed. Xu Baofeng (Springer, 2025), s. 214 — link.springer.com",
-  ic_not:"ÇİFT KAYNAK (14.12.2026): Springer sözlük maddesinin yalnız açık önizlemesi okundu: 1531 Gui E önerisi, 1578 toprak sayımı buyruğu, 1581'de ülke geneline yayılma, arazi ve emek vergisinin paraya çevrilmesi. Cui-Caño: s. 305-306; kadınların ve çocukların hesaba girmesi yalnız onda. Yazarlar reformun para değil vergi reformu olduğunu vurgular. Ayrıntılar Çince ikincil literatüre dayanır; Ming shi'nin iktisat bölümü okunmadı. Uygulama bölgeye göre yıllara yayıldı (genel bilgi)." },
+  ic_not:"LAB DENETİMİ (14.12.2026, denetim/LAB-DENETIM-EKOKUMA-1214.md): kart GİZLENDİ. Kadınların ve çocukların vergi hesabına girmesi yalnız Cui-Caño'da; Ming shi 78 yükümlülüğü 丁 (16-60 yaş erkek) ve arazi üzerinden tanımlar (Ç-HAVVA-1214-K6). 1578 sayımı ve 1581 uygulaması Ming shi 77-78 ile teyitli; 1531 Gui E atfı orada doğrulanamadı. KISMÎ TEYİT (14.12.2026): Springer sözlük maddesinin yalnız açık önizlemesi okundu: 1531 Gui E önerisi, 1578 toprak sayımı buyruğu, 1581'de ülke geneline yayılma, arazi ve emek vergisinin paraya çevrilmesi. Cui-Caño: s. 305-306; kadınların ve çocukların hesaba girmesi yalnız onda. Yazarlar reformun para değil vergi reformu olduğunu vurgular. Ayrıntılar Çince ikincil literatüre dayanır; Ming shi'nin iktisat bölümü okunmadı. Uygulama bölgeye göre yıllara yayıldı (genel bilgi)." },
 
 { id:"onem-ming-jianwen-kayip", tur:"menkibeler", yayin_adayi:false,
   baslik:"Saray yandı, imparator kayboldu: Jianwen keşiş mi oldu?",
