@@ -1,0 +1,78 @@
+no	kimlik	umit_hukum	karar	gerekce	duzeltme_onerisi_dogru_mu
+1	m-023290	METIN	DOĞRU	Alıntı beyliğin temelini Karaman Bey'in attığını (654/1256) söyler; bağlamda babası Nûre Sûfî (Nûreddin Bey) diye geçer, 'kardeşi' değil.	evet: 'kardeşi' yerine 'babası'
+2	m-023290	METIN	DOĞRU	Ham sayfada 'babası da Nûre Sûfî (Nûr Sûfî) diye anılan Nûreddin Bey' kelimesi kelimesine var; atlas 'kardeşi' diyor.	evet
+3	m-024047	METIN	DOĞRU	Alıntı Konya'nın 1366-1367'de katıldığını söyler; ham TDV İbrâhim Bey'in Konya'yı 1448'de başşehir yaptığını yazar, yani 1366'da başkent ve 'kalıcı' dayanaksız.	evet: 'başkent yaptı/kalıcı' çıkarılmalı; 1448 başşehir ayrı madde adayı
+4	m-024047	METIN	DOĞRU	782 (1380) listesinde başşehir Lârende; Konya sayılan yerlerden biri. 1366'da Konya başkent olamaz.	evet
+6	m-024169	CELISKI	DOĞRU	Hatuniye Medresesi 783/1381-82'de Nefîse Sultan'ın yaptırdığı ve onun I. Murad kızı/Alâeddin Ali eşi olduğu yazılı; evlilik 1387'de olamaz. Bağlam medrese tarihini, evlilik tarihini vermiyor (üst sınır).	kısmen: tarih 1381 öncesi olmalı ama kesin yıl TDV'de yok; 1381-01-01 uydurma olur, ayrı kaynak gerek
+8	m-024431	BULUNAMADI	DOĞRU	Alıntı Mehmed Bey'in ölümünden (826/1423) sonra Ali Bey'in kısa süre hâkim olduğunu söyler; İbrâhim'in tahta çıkış yılını vermiyor. BULUNAMADI doğru.	evet: ikinci kaynak aranmalı; atlas 1424 teyitsiz
+9	m-024701	CELISKI	DOĞRU	Alıntı 1472'de Pîr Ahmed'in Akkoyunlu desteğiyle topraklarını aldığını yazar; ham TDV Kasım Bey'i yalnız Osmanlı'ya tâbi, Silifke'de yaşayan, 1483'te ölen biri olarak anar; 1471 Kasım/Konya yok. Çelişkiden çok dayanaksızlık.	kısmen: 1472 Pîr Ahmed ile değiştirmek madde kişisini değiştirir; önce kaynak aransın, yoksa madde 'dayanaksız' işaretlensin
+11	m-024123	METIN	DOĞRU	Alıntıda çeyizi veren Süleyman Şah; II. Yâkub'un adı yok.	evet: özne Süleyman Şah
+12	m-024123	YIL	DOĞRU	1381 düğün, Bayezid'in Kütahya'ya gönderilmesi yıl olarak atlasla uyuyor.	evet (yıl teyit)
+13	m-023723	CELISKI	BELİRSİZ	Alıntı yalnız Manisa'nın fetih tarihini (713/1313) tartışır; ham TDV Saruhan Bey'in 1290'lardan beri faal olduğunu ve beyliği kurduğunu yazar. Atlas 'kuruldu 1313' ise çelişir, ama atlas 1313'ü Manisa merkezli kuruluş saymış olabilir; alıntı doğrudan bu cümleyi çürütmez.	kısmen: 1290'lar faaliyet; kuruluş yılı TDV'de yok
+14	m-024148	CELISKI	DOĞRU	Alıntı: Uluçay İshak'ın 759/1358'de tahta çıktığını yazar; Uzunçarşılı 764/1362-63 sikkesi; 1366 mektubu. 1385 hiçbirine uymuyor.	kısmen: tek yıl seçilemez (1358 / 1362-63); ic_not'ta iki görüş beyan edilmeli
+15	m-024148	CELISKI	DOĞRU	Kalkaşandî'ye göre Haziran 1366'da İshak Bey'e mektup gönderilmiş; 1385'te tahta çıkması imkânsız.	evet (üst sınır 1366)
+16	m-024304	CELISKI	DOĞRU	Alıntı: Orhan Bey Timur desteğiyle 17 Ağustos 1402'de beyliğin başına geçti. Atlas günü 28 Temmuz Ankara Savaşı günü; olay farklı.	evet: 1402-08-17
+17	m-024357	CELISKI	DOĞRU	Alıntı: ilhak 1411'den sonra, 1415'ten önce; atlas 1410 bu aralığın dışında.	kısmen: kesin gün yok; aralık beyanı gerekir
+18	m-023626	CELISKI	DOĞRU	Alıntı kuruluşu/merkez yapışı Hamîd Bey'e verir (muhtemelen 1297); Dündar sonraki hükümdar.	evet: kurucu Hamîd Bey; yıl 'muhtemelen' beyanıyla
+19	m-024151	METIN	BELİRSİZ	Alıntı 1385'te Kötürüm Bayezid ölünce İsfendiyar'ın Sinop beyliğine geçtiğini söyler; atlas 'tahta çıktı' 1385 buna uyuyor, metin hatası görünmüyor. Yalnız hangi kolun başına geçtiği açıkça yazılmamış.	kısmen: 'Sinop kolunun başına' notu eklenebilir; hata değil
+20	m-024507	CELISKI	DOĞRU	Alıntı: 1440'ta ölünce yerine oğlu İbrâhim geçti, bölünme anılmıyor; bölünme Kötürüm Bayezid devrinde.	evet: 'bölündü' ifadesi kaldırılmalı
+21	m-024507	CELISKI	DOĞRU	Alıntı bölünmeyi (Kastamonu: Süleyman, Sinop: Kötürüm Bayezid) Murad dönemi, 1385 öncesine koyar.	evet
+22	m-024746	CELISKI	DOĞRU	TDV 1480'de Alâüddevle'nin Şahbudak'ı yenip tahta çıktığını yazar; atlas 1479. İkinci kaynak 1479 (not), yani kaynaklar ayrışıyor ama atlas-TDV çelişkisi gerçek.	kısmen: TDV esas ama ic_not'ta 1479 beyan; kaynak çelişkisi beyan edilmeli
+24	m-024988	CELISKI	DOĞRU	Alıntı: Mercidâbık sonrası tevcihte Mahmud Bey'e beylik verildi (1516); atlas 22 Ocak 1517 Ridâniye günü, Mahmud Bey'in öldüğü gün. Olay farklı.	kısmen: tâbilik 1516 (hatta Eylül 1515 itaat); gün TDV'de yok
+26	m-023796	CELISKI	DOĞRU	Alıntı: 1328'de Biga'da Demirhan'la anlaşma, onun müstakil bey gibi hareket ettiğini gösterir; 1330 tahta çıkış dayanaksız.	kısmen: 1328 öncesi; kesin yıl bilinmiyor
+27	m-024095	CELISKI	DOĞRU	Alıntı: Kutlu Bey zamanı 1362-1388; Kara Yülük Osman 1378'de başta değil.	evet
+28	m-024581	CELISKI	BELİRSİZ	Alıntı yalnız Âmid'in alınışını (Eylül 1452) tarihler; ham Uzun Hasan maddesi hükümdarlığı 1452-1478 verir, UMIT'e göre cihan-şah maddesi 1453 diyor: TDV içinde ikili.	hayır: tek yıl seçilemez; 1452/1453 ikisi de TDV'de
+30	m-024648	CELISKI	YANLIŞ	Alıntı 1463'te Venedik'in elçi gönderdiğini söyler, 'ittifak teşebbüsü' diyor; atlas 1464 ittifak yılı. Aynı olayı tarihlemiyor, çelişki değil (not da bunu kabul ediyor).	hayır: atlas değişmemeli, yıl teyitsiz notu yeter
+31	m-024762	CELISKI	DOĞRU	Alıntı: kanunnâmeyi Uzun Hasan 1478 ölümüne kadar yaptı; atlas Yakub Bey 1481.	evet: Uzun Hasan dönemi (≤1478)
+32	m-024113	METIN	DOĞRU	Kara Mehmed 1380-1389 hükümdar; Tebriz 790/1388. Atlas başlığı ikisini 1380'e koyuyor.	evet
+33	m-024113	METIN	DOĞRU	Ham sayfada Tebriz'e girişi 790/1388.	evet
+34	m-024276	CELISKI	DOĞRU	Alıntı: Memlük kabul etmeyince Osmanlı'ya gittiler (802/1400); Timur'a tâbi olma yok.	evet
+35	m-023824	METIN	DOĞRU	Alıntı 1335'te Eretna'nın vekil kalıp beyliğin temelini attığını söyler; ham metin hutbenin 1340'ta kesildiğini, ertesi yıl bağımsızlığın ilanını yazar.	evet: bağımsızlık ~1341
+36	m-024278	METIN	DOĞRU	Halep sayfası 1400'de Timur'un Halep'i yaktığını doğruluyor; Şam alınışı ayrı ve 1401 (ikinci satır; bu sette Şam ham sayfası yok, genel bilgiyle uyumlu).	evet: iki olay ayrı yıl
+38	m-025249	CELISKI	BELİRSİZ	Amasya maddesi 1 Haziran (11 Receb 962) der; Bağdat maddesi aynı antlaşmayı 29 Mayıs verir (satır 39). TDV içinde çelişki, atlas TDV'nin bir maddesine uyuyor.	hayır: iki TDV günü ic_not'ta beyan edilmeli
+39	m-025249	TEYIT	DOĞRU	Ham sayfada '29 Mayıs 1555'te Amasya muahedesi' var; atlas günüyle aynı (bağımsız teyit değil).	evet
+40	m-025470	METIN	DOĞRU	Alıntı Revan'ın kontrolünün 1013/1604'te sağlandığını söyler; atlas başlığı Tebriz ve Revan'ı 1603'e koyuyor.	kısmen: Tebriz 21.10.1603, Revan 1604 diye ayrılmalı
+41	m-025470	YIL	DOĞRU	Ham sayfada Osmanlı'nın Tebriz'i 21 Ekim 1603'e kadar tuttuğu açık; gün alınabilir.	kısmen: Tebriz günü 1603-10-21 olur, Revan 1604'te kalır
+42	m-026515	CELISKI	DOĞRU	Alıntı: 11 Cemâziyelevvel 1200 (12 Mart 1786) Tahran'da tahta oturdu; 1789 hiçbir yerde yok.	kısmen: 1786-03-12 (TDV), resmî taç 1796 notu ic_not'ta
+45	m-027120	CELISKI	YANLIŞ	UMIT hükmü CELISKI, fakat kendi notu TDV'nin 1821 sonbaharı harekâtını anlattığını ve atlasla uyuştuğunu söylüyor; alıntı atlas yılını teyit ediyor.	hayır: değişiklik gerekmez; teyit
+47	m-031121	CELISKI	DOĞRU	TDV 15 Ocak 1979 der, atlas 16 Ocak; çelişki gerçek. Şah fiilen 16 Ocak'ta ayrıldı (ikinci kaynak), TDV 15'i verir.	hayır: atlas 16 Ocak ikinci kaynakla destekli; TDV günü ic_not'ta beyan edilmeli
+48	m-031135	CELISKI	DOĞRU	Alıntı: Mart sonunda referandum, 1 Nisan'da cumhuriyet ilanı; atlas 31 Mart referandum gününü 'ilan' olarak yazıyor.	evet: ilan 1979-04-01
+50	m-024358	METIN	YANLIŞ	Ham sayfa Ahmed'in öldüğünü ve ardından Bağdat başta olmak üzere Irak'ın Karakoyunlu'ya geçtiğini açıkça yazıyor; atlasın metni (Ahmed'i yenip Bağdat'ı ele geçirdi, 1410) TDV'yle uyumlu, hata yok.	hayır: değişiklik gerekmez
+51	m-024170	CELISKI	BELİRSİZ	Alıntı yalnız 50.000 rivayetini ve günü (18 Kasım 1387) verir; atlas 200.000'i TDV'nin başka cümlesinden alıyor. İki rakam da TDV'de, atlas-TDV çelişkisi değil rakam ihtilafı; gün eklenebilir.	kısmen: gün 1387-11-18 eklenebilir; rakam ihtilafı ic_not'ta beyan
+52	m-024170	YIL	DOĞRU	Ham sayfada 'yaklaşık 200.000 kişiyi kılıçtan geçirdi' ifadesi var; atlas rakamı bu cümleden.	evet (yıl teyit)
+54	m-022420	CELISKI	DOĞRU	TDV Tiflis'te Selçuklu hâkimiyetinin 1121'de sona erdiğini söyler; atlas 1122. Çelişki gerçek ama TDV 1121 muhtemelen Didgori yılı, Tiflis'in alınışı 1122 diye bilinir (kendi bilgim).	hayır: TDV'yi körü körüne uygulamayın, ikinci kaynak gerek
+56	m-023305	CELISKI	YANLIŞ	4 Safer 656 (10 Şubat 1258) halifenin teslim olma günü; atlas 13 Şubat şehre giriş/fetih. UMIT'in kendi notu farklı olayı tarihlediğini söylüyor; çelişki değil.	hayır: atlas değişmemeli; teslim 10 Şubat ayrı madde olabilir
+57	m-022982	TEYIT	DOĞRU	Ham sayfada 'zaptettiler (13 Nisan 1204)' var.	evet
+59	m-023807	TEYIT	DOĞRU	Ham sayfada İznik'in Orhan Bey'in eline geçişi 2 Mart 1331.	evet
+60	m-023807	CELISKI	DOĞRU	Bizans maddesi 1 Mart 1331 der, İznik maddesi 2 Mart; atlas 2 Mart. TDV içi çelişki gerçek, atlas bir maddeye uyuyor.	hayır: atlas 2 Mart kalır, ic_not'ta çelişki beyan
+61	m-023988	TEYIT	DOĞRU	Ham sayfada 2 Mart 1354 depremi, surlar yıkıldı.	evet (gün teyit)
+62	m-023988	METIN	DOĞRU	Alıntı: Türkler 1352'de Tzympe'yi aldı, 1354'te Gelibolu; 'ilk kez Rumeli'ye yerleşti' yanlış.	evet: 'ilk kez' kaldırılmalı
+63	m-024085	YIL	DOĞRU	Alıntı 'haraçgüzâr oldu (1372 kışı)'; 1372 kışı Aralık-Şubat'a yayılır, atlas 1373-01-01 bununla uyumlu (yıl teyit).	evet
+65	m-024424	CELISKI	DOĞRU	Bizans maddesinde 'kuşatma 8 Haziran 1422'de başladı'; atlas 10 Haziran dayanaksız.	kısmen: 8 Haziran var, İstanbul maddesi 15 Haziran der (muhasara teşebbüsü); ic_not'ta beyan
+66	m-024424	CELISKI	DOĞRU	İstanbul maddesi 'II. Murad'ın 15 Haziran 1422'deki muhasara teşebbüsü' der; atlas 10 Haziran. Çelişki gerçek.	kısmen: 8 vs 15 Haziran TDV içi çelişki
+70	m-026067	METIN	BELİRSİZ	Alıntı Tımışvar ve Belgrad'ın Avusturya'ya bırakıldığını söyler, 'Sırbistan' demez; atlas başlığında Sırbistan var. Gerçekte kuzey Sırbistan da geçti, yani metin kaba ama yanlış değil; alıntı tek başına çürütmez.	kısmen: 'Belgrad ve Temeşvar' yazmak daha güvenli
+71	m-026067	TEYIT	DOĞRU	Ham sayfada 'barış antlaşması (21 Temmuz 1718)'.	evet
+72	m-025309	CELISKI	DOĞRU	Alıntı: 'Ejderhan seferi' 1569; atlas 1568. Ham sayfa ayrıca bunun 'ilk ilân edilmemiş savaş hali' olduğunu söyler, yani 'ilk çatışma' nitelemesi TDV'ce destekli.	kısmen: yıl 1569; 'ilk çatışma' kalabilir
+73	m-025309	CELISKI	DOĞRU	Ham sayfada kanal çalışmaları 1569 ilkbaharı.	evet
+75	m-025948	CELISKI	DOĞRU	TDV 6 Ağustos 1696 der; atlas 18 Temmuz. Çelişki gerçek ama TDV günü neyi tarihlediği belirsiz (Jülyen 19 Temmuz = Gregoryen 29 Temmuz bilgisi başka kaynakta).	hayır: 6 Ağustos'a geçmeden ikinci kaynak gerek
+77	m-025341	TEYIT	DOĞRU	Ham sayfada Magosa'nın iltihakı 9 Rebîülevvel 979 (1 Ağustos 1571).	evet
+80	m-025822	CELISKI	BELİRSİZ	TDV 6 Eylül 1669'da teslim anlaşmasının imzalandığını söyler; atlas 27 Eylül 'düşüş' yani kalenin fiilen teslimi olabilir (ham sayfada 27 Eylül geçmiyor). Farklı iki olay olabilir.	hayır: iki olay ayrı madde olabilir, gün 6 Eylül anlaşma
+81	m-024522	METIN	DOĞRU	Ham İzlâdi maddesi Osmanlı kuvvetlerinin derbendde bozguna uğradığını, haçlıların geçtiğini yazar; atlas 'Hunyadi yenilgisi' diyor. Ancak modern literatürde Zlatitsa'yı Osmanlı kazandı diye anlatanlar var, TDV bunu öyle anlatmıyor.	kısmen: metin yeniden yazılmalı; Kasım 1443 ayı doğrulanmadı
+82	m-024522	YIL	DOĞRU	Alıntı İzlâdi savaşını Hunyadi'nin ilk ciddi başarıları arasında sayıyor (1443-1444 kışı).	kısmen: kış, Kasım 1'e kesin oturmaz
+85	m-025545	METIN	YANLIŞ	Alıntı 1621 antlaşmasını verir; ham Hotin maddesi II. Osman'ın seferini (1620) de anar ve Ţuţora/Cecora 1620 Eylül'de başladı; atlas 'savaşları başladı 1620-09' doğru olabilir. Çelişki yok.	hayır: atlas değişmemeli
+87	m-026327	CELISKI	DOĞRU	TDV Polonya 7 Ekim 1764 der, atlas 7 Eylül; ikinci kaynaklar Eylül; TDV hatası olabilir.	hayır: atlas kalır, ic_not'ta TDV farkı beyan
+89	m-026602	CELISKI	DOĞRU	TDV 'paylaşılarak ortadan kaldırıldı (3 Mart 1795)'; atlas 24 Ekim. Çelişki gerçek ama TDV 3 Mart 1795 olgusal olarak şüpheli (kral 25 Kasım 1795'te feragat).	hayır: atlas kalır, TDV farkı ic_not'ta
+90	m-023913	CELISKI	DOĞRU	Alıntı: Cenevizliler Kefe'ye 1266 civarı geldi; atlas 1346.	kısmen: 1266 civarı (yaklaşık); kesin yıl TDV'de yok
+92	m-024597	CELISKI	DOĞRU	Alıntı: 1346'da Simone Vignosi Sakız'ı işgal etti (15-21 Haziran); atlas 1455.	evet: 1346 (maona kuruluşu ince ayrıntı)
+96	m-024759	TEYIT	DOĞRU	Ham sayfada Otranto 4 Cemâziyelâhir / 11 Ağustos.	evet
+102	m-023708	CELISKI	DOĞRU	Alıntı 1309; atlas 1310-08-15. Çelişki gerçek; 15 Ağustos'un dayanağı TDV'de yok, ama bu gün yaygın kabul görüyor (kendi bilgim).	hayır: iki kaynak yıl farkını ic_not'ta göstermeli, gün için başka kaynak
+105	m-025043	CELISKI	DOĞRU	Alıntı 1 Safer 929 (20 Aralık 1522); atlas 25 Aralık. Çelişki gerçek; farklı olay (anlaşma/teslim, tahliye) olabilir ama TDV 'fethetti' der.	kısmen: 20 Aralık TDV günü; ikinci kaynak gerek
+107	m-025299	CELISKI	DOĞRU	Alıntı 18 Şevval (19 Mayıs) Cuma donanma Malta önüne geldi; atlas 18 Mayıs. Batı kaynağında 18 Mayıs de var olabilir (Jülyen/Gregoryen), çelişki gerçek.	kısmen: 19 Mayıs TDV; takvim farkı ic_not'ta
+109	m-027277	CELISKI	DOĞRU	Alıntı İbrâhim Paşa'nın orduyu gönderişini 2 Kasım 1831 verir; atlas 31 Ekim.	kısmen: ikinci kaynak aranmalı
+112	m-027430	CELISKI	DOĞRU	Alıntı: 24 Mayıs 1841 tarihli ferman; atlas 1 Haziran. Çelişki gerçek (fermanın tarihi vs yayım).	kısmen: 1 Haziran yayımlanış ise ic_not'ta açıklanmalı
+113	m-025400	METIN	DOĞRU	Alıntı: Samara/Ufa 1586, Tsaritsin 1589, Saratov 1590; atlas başlığı üçünü 1586'ya koyuyor.	evet: ayrı yıllar veya 1586-1590 aralığı
+114	m-026465	METIN	DOĞRU	Alıntı: 1783'te Suvorov ve Leontyev Nogayları yendi; atlas 'Suvorov'un yenilgisiyle' ifadesi yanlış okunabilir. Ham metin 'Büyük Nogay' demiyor (Kuban Nogayları).	kısmen: 'Nogayların yenilgisiyle' denmeli; 'Büyük Nogay' ayrı beyan
+115	m-025927	METIN	DOĞRU	Alıntı: Berrâk'ın ölümünden (1680) sonra oğlu Muhammed ölümüne (1691) kadar sefer düzenledi; 1691 ölüm yılı.	kısmen: t=1680 ya da açıklama 'ölümüne (1691) kadar'
+116	m-026480	METIN	DOĞRU	Alıntı 1199/1785'te han yerine emîr lakabı alındığını söyler; atlas 'iktidarı ele geçirip emirlik unvanı' tek olay gibi yazıyor, Mangıtlar 1747 sonrası.	kısmen: iktidar (1747 sonrası) ile unvan (1785) ayrılmalı
+117	m-026480	METIN	DOĞRU	Ham sayfada Mangıt Atalık Muhammed Rahîm Han'ın Nâdir Şah'ın ölümünden (1747) sonra ilân edildiği yazılı.	kısmen: kesin yıl TDV'de yok
+119	m-029230	CELISKI	DOĞRU	Ham sayfada Buhara Halk Sovyet Cumhuriyeti 8 Ekim 1920; atlas 6 Ekim. Ayrıca 'hanlık' yerine 'emirlik' doğru.	evet: 8 Ekim ve emirlik
