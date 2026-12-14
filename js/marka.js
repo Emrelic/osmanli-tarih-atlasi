@@ -58,7 +58,8 @@
   var EPOSTA = "iletisim.kronoatlas@gmail.com";   // Emre, 18 Kasım 2026
   var M = {
     tr: { alt: "Etkileşimli Tarih Atlası",
-      acik: "Zaman ilerledikçe devlet sınırlarının değiştiği, yanında kronoloji ve dönemin hükümdarının aktığı etkileşimli tarih atlası. Osmanlı 1281–1923 gün hassasiyetinde; dünya kapsamı kademeli genişliyor. Beta sürümü.",
+      bas: "KRONOATLAS — Osmanlı Haritası Yıllara Göre, Tarih Atlası",
+      acik: "Osmanlı haritası yıllara göre: devlet sınırları zamanla değişir, yanında kronoloji ve hükümdarlar akar. Osmanlı 1281–1923 gün gün; dünya kademeli.",
       beta: "Beta", hakkinda: "KRONOATLAS · Beta sürümü",
       p1: "KRONOATLAS beta sürümündedir; eksikler ve hatalar olabilir.",
       p2: "Kapsam: Osmanlı Devleti 1281–1923 arası gün hassasiyetinde işlenmiştir. Dünyanın geri kalanı kademeli olarak ekleniyor; bazı bölge ve dönemlerde sınırlar yaklaşıktır ya da boştur.",
@@ -68,7 +69,8 @@
       yapimMetin: "KRONOATLAS henüz yapım aşamasındadır. Harita, kronoloji ve forum üzerinde çalışmalarımız sürüyor; bazı bölümler eksik ya da hatalı olabilir. Anlayışınız için teşekkür ederiz.",
       tamam: "Tamam", iletisim: "✉ İletişim", iletisimIpucu: "Bize yazın", iletisimSatir: "İletişim:" },
     en: { alt: "Interactive History Atlas",
-      acik: "An interactive history atlas where state borders change as time moves, with the chronology and the ruler of the era alongside. The Ottoman Empire 1281–1923 is covered to the day; the rest of the world is being added step by step. Beta.",
+      bas: "KRONOATLAS — Interactive Historical Atlas & Timeline",
+      acik: "Interactive historical atlas with a timeline: watch state borders change over time, with chronology and rulers. Ottoman Empire 1281–1923, day by day.",
       beta: "Beta", hakkinda: "KRONOATLAS · Beta version",
       p1: "KRONOATLAS is in beta; there may be gaps and errors.",
       p2: "Scope: the Ottoman Empire from 1281 to 1923 is covered to the day. The rest of the world is being added step by step; in some regions and periods borders are approximate or blank.",
@@ -141,7 +143,7 @@
   var T = M[dil] || M.en;
   window.MARKA = { ad: AD, dil: M[dil] ? dil : "en", metin: T, tum: M };
 
-  var baslik = AD + " — " + T.alt;
+  var baslik = T.bas || (AD + " — " + T.alt);   // tr/en: arama için hedef kelimeli başlık (SEO-1214)
   try { document.title = baslik; } catch (e) { /* başlık yazılamadı */ }
   window.MARKA_BASLIK = baslik;
 
@@ -168,7 +170,7 @@
     if (!cd || cd === dil) return;
     dil = cd; T = M[dil] || M.en;
     window.MARKA = { ad: AD, dil: M[dil] ? dil : "en", metin: T, tum: M };
-    baslik = AD + " — " + T.alt;
+    baslik = T.bas || (AD + " — " + T.alt);
     window.MARKA_BASLIK = baslik;
     try { document.title = baslik; } catch (e) { /* başlık yazılamadı */ }
   }

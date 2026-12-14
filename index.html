@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://unpkg.com https://cdn.jsdelivr.net https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://unpkg.com; img-src 'self' data: blob: https://server.arcgisonline.com https://upload.wikimedia.org https://commons.wikimedia.org https://raw.githubusercontent.com; font-src 'self' data:; connect-src 'self' https://server.arcgisonline.com https://avwiwpzglhkxgabhwcuh.supabase.co wss://avwiwpzglhkxgabhwcuh.supabase.co https://api.pwnedpasswords.com https://api.github.com https://raw.githubusercontent.com https://cdn.jsdelivr.net; worker-src 'self' blob:; child-src 'self' blob:; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>KRONOATLAS — Etkileşimli Tarih Atlası</title>
+<title>KRONOATLAS — Osmanlı Haritası Yıllara Göre, Tarih Atlası</title>
 <!-- KRONOATLAS (Emre onayı, 16 Kasım 2026): marka adı çevrilmez; alt başlık/açıklama dile göre
      js/marka.js'te çevrilir (ham HTML Türkçe — tarayıcı olmayan okuyucu bunu görür).
      ALAN-ADI (17 Kasım 2026, ölçüldü): CNAME = kronoatlas.com; github.io adresi 301 ile
      kronoatlas.com'a yönleniyor ⇒ canonical, og:url, JSON-LD url, robots.txt ve sitemap
      kronoatlas.com'u gösterir (yönlenen adresi canonical vermek Google'a çelişkili sinyaldir). -->
-<meta name="description" content="Zaman ilerledikçe devlet sınırlarının değiştiği, yanında kronoloji ve dönemin hükümdarının aktığı etkileşimli tarih atlası. Osmanlı 1281–1923 gün hassasiyetinde; dünya kapsamı kademeli genişliyor. Beta sürümü.">
+<meta name="description" content="Osmanlı haritası yıllara göre: devlet sınırları zamanla değişir, yanında kronoloji ve hükümdarlar akar. Osmanlı 1281–1923 gün gün; dünya kademeli.">
 <!-- SEO-ANAHTAR (Emre, 17 Kasım 2026): Google meta keywords'ü okumaz (2009'dan beri); Yandex/Bing
      vb. için duruyor. Google'ın okuduğu kelime alanı aşağıdaki JSON-LD "keywords"/"about"tur.
      Gizli metne kelime doldurma YASAK (Google cezalandırır). Liste: kullanıcının verdiği başlıklar +
@@ -23,8 +23,8 @@
   "name": "KRONOATLAS",
   "alternateName": ["Tarih Atlası", "Osmanlı Tarih Atlası", "History Atlas"],
   "url": "https://kronoatlas.com/",
-  "description": "Zaman ilerledikçe devlet sınırlarının değiştiği, yanında kronoloji ve dönemin hükümdarının aktığı etkileşimli tarih atlası. Interactive history atlas: borders change over time alongside a chronology and the reigning rulers.",
-  "inLanguage": ["tr", "en", "ar", "es", "fr", "ru", "pt", "de"],
+  "description": "Osmanlı haritası yıllara göre: devlet sınırları zamanla değişir, yanında kronoloji ve hükümdarlar akar. Osmanlı 1281–1923 gün gün; dünya kademeli. Interactive historical atlas with a timeline: watch state borders change over time, with chronology and rulers. Ottoman Empire 1281–1923, day by day.",
+  "inLanguage": ["tr", "en", "ar", "az", "bg", "bn", "bs", "de", "el", "es", "fa", "fr", "hi", "hy", "id", "it", "ja", "ka", "ko", "ku", "nl", "pl", "pt", "ru", "sq", "sw", "uk", "ur", "vi", "zh"],
   "isAccessibleForFree": true,
   "educationalUse": "history education",
   "keywords": "tarih atlası, tarih haritası, kronoloji, zaman çizelgesi, dünya tarihi, Osmanlı tarihi, history atlas, historical map, chronology, timeline, world history, Ottoman Empire, Byzantine Empire, Roman Empire, British Empire, Russian Empire, Spanish Empire, Prussia, Germany, France, Suleiman the Magnificent, Mehmed the Conqueror, Bismarck, Napoleon, Queen Victoria, Maria Theresa, World War I, World War II, Peace of Westphalia, Battle of Waterloo, Socrates, Ephesus, Rome, Persepolis",
@@ -45,8 +45,8 @@
 <link rel="canonical" href="https://kronoatlas.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="KRONOATLAS">
-<meta property="og:title" content="KRONOATLAS — Etkileşimli Tarih Atlası">
-<meta property="og:description" content="Zaman ilerledikçe devlet sınırlarının değiştiği, yanında kronoloji ve dönemin hükümdarının aktığı etkileşimli tarih atlası. Osmanlı 1281–1923 gün hassasiyetinde; dünya kapsamı kademeli genişliyor. Beta sürümü.">
+<meta property="og:title" content="KRONOATLAS — Osmanlı Haritası Yıllara Göre, Tarih Atlası">
+<meta property="og:description" content="Osmanlı haritası yıllara göre: devlet sınırları zamanla değişir, yanında kronoloji ve hükümdarlar akar. Osmanlı 1281–1923 gün gün; dünya kademeli.">
 <meta property="og:url" content="https://kronoatlas.com/">
 <meta property="og:locale" content="tr_TR">
 <meta property="og:image" content="https://kronoatlas.com/assets/og-kronoatlas.png">
@@ -55,8 +55,8 @@
 <meta property="og:image:alt" content="KRONOATLAS — Etkileşimli Tarih Atlası / Interactive History Atlas">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://kronoatlas.com/assets/og-kronoatlas.png">
-<meta name="twitter:title" content="KRONOATLAS — Etkileşimli Tarih Atlası">
-<meta name="twitter:description" content="Zaman ilerledikçe devlet sınırlarının değiştiği, yanında kronoloji ve dönemin hükümdarının aktığı etkileşimli tarih atlası. Osmanlı 1281–1923 gün hassasiyetinde; dünya kapsamı kademeli genişliyor. Beta sürümü.">
+<meta name="twitter:title" content="KRONOATLAS — Osmanlı Haritası Yıllara Göre, Tarih Atlası">
+<meta name="twitter:description" content="Osmanlı haritası yıllara göre: devlet sınırları zamanla değişir, yanında kronoloji ve hükümdarlar akar. Osmanlı 1281–1923 gün gün; dünya kademeli.">
 <link rel="preconnect" href="https://unpkg.com" crossorigin>
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="icon" type="image/svg+xml" href="assets/ikon.svg">
