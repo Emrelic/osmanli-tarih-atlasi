@@ -11,8 +11,13 @@
 - Eski LAB oturumları (LAB 8 ARALIK [b37976], LAB [653f70], lab asist [94b5e0]) çevrimdışı; işleri raporlu/dallı.
   Arşiv aracı bu oturumda yok → emekliye hazır diye listelendi, arşiv Emre'de.
 
+- Duman testi (canlı r18483): sürüm/harita/sekme/süzgeç GEÇTİ; 423 gizli kart havuzda 0; açılışta 4 boş console.error (app.js:2466).
+- ALTERNET "ILAC" programı Emre onayıyla kaldırıldı + C:\Program Files\ALTERNET silindi; İLAÇ TARİF yerinde.
+- C4 ek okuma ikinci okuyucu denetimi (24 kart): origin/lab-denetim-ekokuma-1214 @b36142b72,
+  denetim/LAB-DENETIM-EKOKUMA-1214.md — 20 doğru (8 tek kaynak), 3 sapma, 1 çelişki (Tek Kırbaç). Worktree kaldırıldı.
+
 ## Yapılmakta
-- Yok. Genel koordinatörden görev bekleniyor.
+- Yok. Genel koordinatör (MACAIR 14 ARALIK-B) yeni görev verecek.
 
 ## Yapılacak
 - Görev gelirse alırım. Önerim (LAB'e uygun, başka makinenin dosyasına dokunmaz): (a) site denetimi bulgu 1-4
