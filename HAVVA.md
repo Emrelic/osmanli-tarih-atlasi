@@ -1,4 +1,4 @@
-# HAVVA raporu — 14.12.2026 13:35 — HAVVA 14 ARALIK (C:\atlas; önceki: HAVVA 12 ARALIK ve C:\eczane-rc oturumu, ikisi de devretti)
+# HAVVA raporu — 14.12.2026 14:01 — HAVVA 14 ARALIK (C:\atlas; önceki: HAVVA 12 ARALIK ve C:\eczane-rc oturumu, ikisi de devretti)
 
 ## Yapılan (origin'de; Emre 14.12 bu oturumda her parçada itmeyi onayladı)
 - Dal origin/ek-okuma-alman-1214: 60 ek okuma kartı, 8 dosya (data/ekokuma_<ad>_1214.js):
@@ -19,13 +19,18 @@
 - 12.12'nin beş dalı origin'de: almanya-ayikla-1212, kampanya-ayikla-yok-1212, ek-okuma-d1-roma-b-1212,
   ekokuma-bes-devlet-1212, worktree-havva-olcum-1212 (KASA'ya 14.12 gecesi bildirildi, cevap gelmedi).
 
-- Almanya bağlama BİTTİ: origin/almanya-ayikla-1212 @6327c724d (main'le birleşik). 195 maddeye kimlik, odaksız 78 → 0, 12 script satırı,
+- Almanya bağlama BİTTİ: origin/almanya-ayikla-1212 @75481b150 (main 66d83b36b ile birleşik). 195 maddeye kimlik, odaksız 78 → 0, 12 script satırı,
   ömür dışı 5 madde doğru künyeye. denetle_kronoloji'de 10 dosya temiz, odak_olc 0. denetle/paketle/surum_damgala KOŞMADI (KASA; damgalar ?v=r1);
   tarayıcıda açılıp bakılmadı.
+- TEYİT TURU BİTTİ: 121 kartın 120'si kaynağın ham metniyle yan yana okundu (2 Sonnet okudu, bulguları HAVVA denetledi). 78 değişmeden geçti,
+  42 düzeltildi; 120'sinde yayin_adayi:false kaldırıldı. hb2-augsburg atlandı (KASA düzeltmişti, işareti KASA'da). 18 dosyanın sınaması temiz.
+  alman @e49897270 · fransa-ingiltere @7af95457c (main birleşik, Tuileries'de KASA metni) · iberya @9bfc709de · rusya @0bc045984 ·
+  hindistan-2 @d01aecdb0 · italya-yunan @19e6a63df · japonya @21f58d586. Yedisi de main 66d83b36b'ye çatışmasız oturuyor (kuru sınama).
+- KASA'ya borç: hindistan_2, italya_birlik, yunan_1821, japonya, kore dosyalarının yükleyici satırı main'de yok.
+- Dikkat: yukarıdaki eski satırlardaki commit kodları ve "hepsi yayin_adayi:false" ifadesi teyitten öncesine aittir.
 
 ## Yapılmakta
-- HAVVA'nın 121 ek okuma kartının teyidi (kısa alan kaynakla yan yana): 13:35'te başladı.
-- B-HAVVA-1212-2: kampanya dalındaki 83 kayıt teyitsiz; teyitsiz siteye BAĞLANMAZ.
+- B-HAVVA-1212-2: kampanya dalındaki 83 kayıt teyitsiz; teyitsiz siteye BAĞLANMAZ (çalışılmıyor).
 
 ## Yapılacak
 - Almanya çevirisi yalnız Emre isterse (aşağıda).
