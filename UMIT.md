@@ -1,14 +1,12 @@
-# UMIT DEVİR RAPORU — 14 Aralık gece — bağlam şişti, yeni oturuma devir
-## Yapılan (dal: origin/ek-okuma-genel-1214, ucu ls-remote ile doğrula)
-- 10 dosya, 83 kart (G1-G10); BORÇ D-EKOKUMA-1212-21..-31 (-30 dal özeti, -31 KASA düzeltme listesi).
-- Çift teyit (⑫/⑬): V1-V8 tarandı. İşareti (yayin_adayi:false) KALDIRILAN 9 kart: Kannauc 1540, Georgievsk 1783, Prizren 1878, Molotov protokol metni, Madrid 1750, Tunus 1574, Vyšehrad 1420, Zimmermann 1917, Nadir 1732. Diğerlerine yalnız ic_not notu (kısmî/çelişki).
-- Hakem: Harran 1104 → 7 Mayıs kalır · Leş 1444 → eşit, karar verilemedi (atlas m-024526/m-024527 iki güne bölünmüş) · Domažlice 1431 → 14 Ağustos adayı (Coufal), atlas değişmedi.
-- Ifade düzeltmesi yapıldı: Tebriz 1585 (2 kart), Uluğ Bey.
-## Yarım
-- V7 BİTTİ ve işlendi (4 kısmî not); bekleyen iş YOK.
+# UMIT raporu — 14.12 13:30 — UMIT (devir: çift teyit turu bitti, beklemede)
+## Yapılan (dal + commit)
+- origin/ek-okuma-genel-1214 @67a819686: 83 kart (G1-G10); çift teyit V1-V8 (~85 kart tarandı): 9 kartta yayin_adayi:false KALDIRILDI (Kannauc, Georgievsk, Prizren, Molotov metni, Madrid, Tunus, Vyšehrad, Zimmermann, Nadir), kalanlara ic_not notu. İfade düzeltmesi: Tebriz 1585 x2, Uluğ Bey. BORÇ D-EKOKUMA-1212-21..-31.
+- Hakem: Harran 1104 → 7 Mayıs kalır (Gibb 1932 s. 60); Leş 1444 → eşit, karar yok; Domažlice 1431 → 14 Ağustos adayı (Coufal).
+## Yapılmakta
+- Yok: ajan 0, itilmemiş commit 0, stash 0. Ölçüm (13:28): ana atlas'ta commit'siz 5 dosya (benim değil); atlas-push-0de452ql / atlas-push-ejq8nmf1 push-kapısı geçici worktree'leri (dokunmadım).
 ## Yapılacak
-- Taranmayan kartlar (düşük getiri: 0/15 V6) — koordinatör "önem-5 sonra DUR" dedi.
+- Taranmayan kartlar düşük getirili (V6 0/15, V7 0/9): koordinatör "önem-5 sonra DUR" dedi; istenirse yeni oturumda devam.
 ## Emre'den beklenen
-- Genel koordinatörün "yeni oturum aç ve devret" komutu bu oturumda çalıştırılamıyor (oturum açma aracı yok): Emre yeni bir oturumda `/devir makine UMIT` yazmalı.
+- Leş 1444: atlas m-024526/m-024527 tek güne indirilsin mi (MAC/TDV İskender Bey bakınca netleşir). Domažlice 14 Ağustos düzeltmesi.
 ## Ölçülemeyen
-- TDV okunmadı (bot kalkanı); Pamuk (isamveri 2015_66) ve Öncü-Ekinci TSA künyeleri doğrulanamadı.
+- TDV okunmadı (bot kalkanı); Pamuk (isamveri 2015_66), Öncü-Ekinci TSA künyeleri doğrulanamadı.
