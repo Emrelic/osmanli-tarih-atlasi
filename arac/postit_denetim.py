@@ -49,6 +49,9 @@ def oturum_kayitlari():
     `oturum:<id>` etiketi CLAUDE_CODE_SESSION_ID'nin (cli kimliği) ilk 6 hanesidir."""
     kok = os.path.join(os.environ.get("LOCALAPPDATA", ""), "Claude-Data")
     yollar = glob.glob(os.path.join(kok, "*", "claude-code-sessions", "*", "*", "local_*.json"))
+    if not yollar:  # macOS
+        kok = os.path.expanduser("~/Library/Application Support/Claude")
+        yollar = glob.glob(os.path.join(kok, "claude-code-sessions", "*", "*", "local_*.json"))
     if not yollar:
         raise NOT.Olculemedi("oturum kaydı bulunamadı: %s" % kok)
     harita = {}
