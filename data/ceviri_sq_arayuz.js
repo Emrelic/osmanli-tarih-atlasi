@@ -1032,6 +1032,7 @@ Ceviri.ekle("sq","arayuz",{
 "K# — Taht mücadelesini kaybedenler":["K# — Të humburit në luftën për fron", "0001a241"],
 "KOŞU":["EKZEKUTIMI", "d31a629f"],
 "KRONOATLAS — Etkileşimli Tarih Atlası":["KRONOATLAS — Atlas Historik Interaktiv", "a099f3bc"],
+"KRONOATLAS — Tarih Atlası: Devlet Sınırları Yıllara Göre":["KRONOATLAS — Atlas historik: kufijtë e shteteve sipas viteve", "34841a4b"],
 "KRONOATLAS'a hoş geldiniz":["Mirë se vini në KRONOATLAS", "715a9da6"],
 "KURTARMA dalı: eşiği geçemeyen bir madde, dünya önemi bu değerin üstündeyse yine de görünür. Kapsamdan bağımsızdır.":["Dega SHPËTIM: një zë që nuk e kalon pragun shfaqet gjithsesi nëse rëndësia botërore e kalon këtë vlerë. Nuk varet nga mbulimi.", "78344cc5"],
 "Kabul et":["Prano", "569c9389"],

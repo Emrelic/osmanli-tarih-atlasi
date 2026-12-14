@@ -1056,6 +1056,7 @@ Ceviri.ekle("ja","arayuz",{
 "KATMANLAR — birden çok seçilebilir":["レイヤー — 複数選択可", "3eda6640"],
 "KOŞU":["実行", "d31a629f"],
 "KRONOATLAS — Etkileşimli Tarih Atlası":["KRONOATLAS — インタラクティブ歴史地図帳", "a099f3bc"],
+"KRONOATLAS — Tarih Atlası: Devlet Sınırları Yıllara Göre":["KRONOATLAS — 歴史地図帳：年ごとの国境", "34841a4b"],
 "KRONOATLAS'a hoş geldiniz":["KRONOATLASへようこそ", "715a9da6"],
 "KURTARMA dalı: eşiği geçemeyen bir madde, dünya önemi bu değerin üstündeyse yine de görünür. Kapsamdan bağımsızdır.":["救済の枝: 閾値を超えられない項目も、世界的重要度がこの値を上回っていればそれでも表示される。範囲とは無関係である。", "78344cc5"],
 "Kabul et":["同意する", "569c9389"],

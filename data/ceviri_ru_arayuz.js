@@ -1076,6 +1076,7 @@ Ceviri.ekle("ru","arayuz",{
 "KATMANLAR — birden çok seçilebilir":["СЛОИ — можно выбрать несколько", "3eda6640"],
 "KOŞU":["ПРОГОН", "d31a629f"],
 "KRONOATLAS — Etkileşimli Tarih Atlası":["KRONOATLAS — Интерактивный исторический атлас", "a099f3bc"],
+"KRONOATLAS — Tarih Atlası: Devlet Sınırları Yıllara Göre":["KRONOATLAS — Исторический атлас: границы государств по годам", "34841a4b"],
 "KRONOATLAS'a hoş geldiniz":["Добро пожаловать в KRONOATLAS", "715a9da6"],
 "KURTARMA dalı: eşiği geçemeyen bir madde, dünya önemi bu değerin üstündeyse yine de görünür. Kapsamdan bağımsızdır.":["Ветка СПАСЕНИЯ: запись, не прошедшая порог, всё равно видна, если её мировая важность выше этого значения. Не зависит от охвата.", "78344cc5"],
 "Kabul et":["Принять", "569c9389"],

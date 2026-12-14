@@ -1111,6 +1111,7 @@ Ceviri.ekle("fr","arayuz",{
 "KOŞU":["EXÉCUTION", "d31a629f"],
 "KOŞU #":["EXÉCUTION #", "295f558a"],
 "KRONOATLAS — Etkileşimli Tarih Atlası":["KRONOATLAS — Atlas historique interactif", "a099f3bc"],
+"KRONOATLAS — Tarih Atlası: Devlet Sınırları Yıllara Göre":["KRONOATLAS — Atlas historique : les frontières des États année par année", "34841a4b"],
 "KRONOATLAS'a hoş geldiniz":["Bienvenue sur KRONOATLAS", "715a9da6"],
 "KURTARMA dalı: eşiği geçemeyen bir madde, dünya önemi bu değerin üstündeyse yine de görünür. Kapsamdan bağımsızdır.":["Branche de SAUVETAGE : une entrée qui n'atteint pas le seuil reste visible si son importance mondiale dépasse cette valeur. Indépendante de la portée.", "78344cc5"],
 "Kabul et":["Accepter", "569c9389"],

@@ -1047,6 +1047,7 @@ Ceviri.ekle("bg","arayuz",{
 "KATMANLAR — birden çok seçilebilir":["СЛОЕВЕ — може да се избират няколко", "3eda6640"],
 "KOŞU":["ПУСКАНЕ", "d31a629f"],
 "KRONOATLAS — Etkileşimli Tarih Atlası":["KRONOATLAS — Интерактивен исторически атлас", "a099f3bc"],
+"KRONOATLAS — Tarih Atlası: Devlet Sınırları Yıllara Göre":["KRONOATLAS — Исторически атлас: границите на държавите по години", "34841a4b"],
 "KRONOATLAS'a hoş geldiniz":["Добре дошли в KRONOATLAS", "715a9da6"],
 "KURTARMA dalı: eşiği geçemeyen bir madde, dünya önemi bu değerin üstündeyse yine de görünür. Kapsamdan bağımsızdır.":["Клон СПАСЯВАНЕ: запис, който не е преминал прага, пак се вижда, ако световното му значение е над тази стойност. Не зависи от обхвата.", "78344cc5"],
 "Kabul et":["Приемам", "569c9389"],

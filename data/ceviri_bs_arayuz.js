@@ -1032,6 +1032,7 @@ Ceviri.ekle("bs","arayuz",{
 "K# — Taht mücadelesini kaybedenler":["K# — Poraženi u borbi za prijestolje", "0001a241"],
 "KOŞU":["PRORAČUN", "d31a629f"],
 "KRONOATLAS — Etkileşimli Tarih Atlası":["KRONOATLAS — Interaktivni historijski atlas", "a099f3bc"],
+"KRONOATLAS — Tarih Atlası: Devlet Sınırları Yıllara Göre":["KRONOATLAS — Historijski atlas: granice država po godinama", "34841a4b"],
 "KRONOATLAS'a hoş geldiniz":["Dobro došli u KRONOATLAS", "715a9da6"],
 "KURTARMA dalı: eşiği geçemeyen bir madde, dünya önemi bu değerin üstündeyse yine de görünür. Kapsamdan bağımsızdır.":["Grana SPASAVANJA: članak koji ne prelazi prag ipak se vidi ako mu je svjetska važnost iznad ove vrijednosti. Nezavisno je od obuhvata.", "78344cc5"],
 "Kabul et":["Prihvati", "569c9389"],

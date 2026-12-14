@@ -1076,6 +1076,7 @@ Ceviri.ekle("de","arayuz",{
 "KATMANLAR — birden çok seçilebilir":["EBENEN — Mehrfachauswahl möglich", "3eda6640"],
 "KOŞU":["LAUF", "d31a629f"],
 "KRONOATLAS — Etkileşimli Tarih Atlası":["KRONOATLAS — Interaktiver Geschichtsatlas", "a099f3bc"],
+"KRONOATLAS — Tarih Atlası: Devlet Sınırları Yıllara Göre":["KRONOATLAS — Geschichtsatlas: Staatsgrenzen nach Jahren", "34841a4b"],
 "KRONOATLAS'a hoş geldiniz":["Willkommen bei KRONOATLAS", "715a9da6"],
 "KURTARMA dalı: eşiği geçemeyen bir madde, dünya önemi bu değerin üstündeyse yine de görünür. Kapsamdan bağımsızdır.":["RETTUNGSZWEIG: Ein Eintrag, der die Schwelle nicht erreicht, wird dennoch angezeigt, wenn seine Weltbedeutung über diesem Wert liegt. Unabhängig vom Umfang.", "78344cc5"],
 "Kabul et":["Akzeptieren", "569c9389"],

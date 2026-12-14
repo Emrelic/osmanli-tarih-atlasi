@@ -1029,6 +1029,7 @@ Ceviri.ekle("uk","arayuz",{
 "K# — Taht mücadelesini kaybedenler":["K# — Переможені в боротьбі за трон", "0001a241"],
 "KOŞU":["ПРОГІН", "d31a629f"],
 "KRONOATLAS — Etkileşimli Tarih Atlası":["KRONOATLAS — інтерактивний історичний атлас", "a099f3bc"],
+"KRONOATLAS — Tarih Atlası: Devlet Sınırları Yıllara Göre":["KRONOATLAS — Історичний атлас: кордони держав за роками", "34841a4b"],
 "KRONOATLAS'a hoş geldiniz":["Ласкаво просимо до KRONOATLAS", "715a9da6"],
 "KURTARMA dalı: eşiği geçemeyen bir madde, dünya önemi bu değerin üstündeyse yine de görünür. Kapsamdan bağımsızdır.":["РЯТІВНА гілка: запис, який не проходить поріг, усе одно показується, якщо його світова вага вища за це значення. Не залежить від охоплення.", "78344cc5"],
 "Kabul et":["Прийняти", "569c9389"],

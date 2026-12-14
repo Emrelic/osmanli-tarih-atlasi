@@ -1054,6 +1054,7 @@ Ceviri.ekle("id","arayuz",{
 "KATMANLAR — birden çok seçilebilir":["LAPISAN — dapat memilih lebih dari satu", "3eda6640"],
 "KOŞU":["PROSES", "d31a629f"],
 "KRONOATLAS — Etkileşimli Tarih Atlası":["KRONOATLAS — Atlas Sejarah Interaktif", "a099f3bc"],
+"KRONOATLAS — Tarih Atlası: Devlet Sınırları Yıllara Göre":["KRONOATLAS — Atlas Sejarah: Batas Negara dari Tahun ke Tahun", "34841a4b"],
 "KRONOATLAS'a hoş geldiniz":["Selamat datang di KRONOATLAS", "715a9da6"],
 "KURTARMA dalı: eşiği geçemeyen bir madde, dünya önemi bu değerin üstündeyse yine de görünür. Kapsamdan bağımsızdır.":["Cabang PENYELAMAT: butir yang tidak lolos ambang tetap terlihat jika kepentingan dunianya di atas nilai ini. Tidak bergantung pada cakupan.", "78344cc5"],
 "Kabul et":["Terima", "569c9389"],

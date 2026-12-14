@@ -1054,6 +1054,7 @@ Ceviri.ekle("pl","arayuz",{
 "KATMANLAR — birden çok seçilebilir":["WARSTWY — można wybrać kilka", "3eda6640"],
 "KOŞU":["PRZEBIEG", "d31a629f"],
 "KRONOATLAS — Etkileşimli Tarih Atlası":["KRONOATLAS — Interaktywny Atlas Historii", "a099f3bc"],
+"KRONOATLAS — Tarih Atlası: Devlet Sınırları Yıllara Göre":["KRONOATLAS — Atlas historyczny: granice państw rok po roku", "34841a4b"],
 "KRONOATLAS'a hoş geldiniz":["Witamy w KRONOATLAS", "715a9da6"],
 "KURTARMA dalı: eşiği geçemeyen bir madde, dünya önemi bu değerin üstündeyse yine de görünür. Kapsamdan bağımsızdır.":["Gałąź RATUNKOWA: pozycja, która nie przekracza progu, jest mimo to widoczna, jeśli jej waga światowa przekracza tę wartość. Niezależna od zakresu.", "78344cc5"],
 "Kabul et":["Akceptuj", "569c9389"],

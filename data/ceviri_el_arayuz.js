@@ -1054,6 +1054,7 @@ Ceviri.ekle("el","arayuz",{
 "KATMANLAR — birden çok seçilebilir":["ΣΤΡΩΜΑΤΑ — μπορούν να επιλεγούν πολλά", "3eda6640"],
 "KOŞU":["ΕΚΤΕΛΕΣΗ", "d31a629f"],
 "KRONOATLAS — Etkileşimli Tarih Atlası":["KRONOATLAS — Διαδραστικός Ιστορικός Άτλαντας", "a099f3bc"],
+"KRONOATLAS — Tarih Atlası: Devlet Sınırları Yıllara Göre":["KRONOATLAS — Ιστορικός Άτλαντας: τα σύνορα των κρατών ανά έτος", "34841a4b"],
 "KRONOATLAS'a hoş geldiniz":["Καλώς ήρθατε στο KRONOATLAS", "715a9da6"],
 "KURTARMA dalı: eşiği geçemeyen bir madde, dünya önemi bu değerin üstündeyse yine de görünür. Kapsamdan bağımsızdır.":["Κλάδος ΔΙΑΣΩΣΗΣ: ένα στοιχείο που δεν περνά το όριο, αν η παγκόσμια σημασία του είναι πάνω από αυτή την τιμή, εμφανίζεται παρ' όλα αυτά. Είναι ανεξάρτητος από το εύρος.", "78344cc5"],
 "Kabul et":["Αποδοχή", "569c9389"],

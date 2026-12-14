@@ -1032,6 +1032,7 @@ Ceviri.ekle("hy","arayuz",{
 "K# — Taht mücadelesini kaybedenler":["K# — Գահի համար պայքարը կորցրածներ", "0001a241"],
 "KOŞU":["ԳՈՐԾԱՐԿՈՒՄ", "d31a629f"],
 "KRONOATLAS — Etkileşimli Tarih Atlası":["KRONOATLAS — Ինտերակտիվ պատմական ատլաս", "a099f3bc"],
+"KRONOATLAS — Tarih Atlası: Devlet Sınırları Yıllara Göre":["KRONOATLAS — Պատմական ատլաս. պետությունների սահմաններն ըստ տարիների", "34841a4b"],
 "KRONOATLAS'a hoş geldiniz":["Բարի գալուստ KRONOATLAS", "715a9da6"],
 "KURTARMA dalı: eşiği geçemeyen bir madde, dünya önemi bu değerin üstündeyse yine de görünür. Kapsamdan bağımsızdır.":["ՓՐԿՈՒԹՅԱՆ ճյուղ՝ շեմը չհաղթահարող հոդվածը, եթե նրա համաշխարհային կարևորությունը բարձր է այս արժեքից, այնուամենայնիվ երևում է։ Անկախ է ընդգրկումից։", "78344cc5"],
 "Kabul et":["Ընդունել", "569c9389"],

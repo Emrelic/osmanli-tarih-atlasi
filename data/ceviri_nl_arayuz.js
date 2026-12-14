@@ -1054,6 +1054,7 @@ Ceviri.ekle("nl","arayuz",{
 "KATMANLAR — birden çok seçilebilir":["LAGEN — meerdere te kiezen", "3eda6640"],
 "KOŞU":["RUN", "d31a629f"],
 "KRONOATLAS — Etkileşimli Tarih Atlası":["KRONOATLAS — Interactieve Geschiedenisatlas", "a099f3bc"],
+"KRONOATLAS — Tarih Atlası: Devlet Sınırları Yıllara Göre":["KRONOATLAS — Historische atlas: staatsgrenzen per jaar", "34841a4b"],
 "KRONOATLAS'a hoş geldiniz":["Welkom bij KRONOATLAS", "715a9da6"],
 "KURTARMA dalı: eşiği geçemeyen bir madde, dünya önemi bu değerin üstündeyse yine de görünür. Kapsamdan bağımsızdır.":["REDDINGSTAK: een item dat de drempel niet haalt, blijft toch zichtbaar als het wereldbelang boven deze waarde ligt. Onafhankelijk van het bereik.", "78344cc5"],
 "Kabul et":["Accepteren", "569c9389"],

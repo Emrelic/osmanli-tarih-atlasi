@@ -1056,6 +1056,7 @@ Ceviri.ekle("fa","arayuz",{
 "KATMANLAR — birden çok seçilebilir":["لایه‌ها — چندتایی قابل انتخاب", "3eda6640"],
 "KOŞU":["اجرا", "d31a629f"],
 "KRONOATLAS — Etkileşimli Tarih Atlası":["KRONOATLAS — اطلس تاریخ تعاملی", "a099f3bc"],
+"KRONOATLAS — Tarih Atlası: Devlet Sınırları Yıllara Göre":["KRONOATLAS — اطلس تاریخی: مرزهای دولت‌ها به تفکیک سال", "34841a4b"],
 "KRONOATLAS'a hoş geldiniz":["به KRONOATLAS خوش آمدید", "715a9da6"],
 "KURTARMA dalı: eşiği geçemeyen bir madde, dünya önemi bu değerin üstündeyse yine de görünür. Kapsamdan bağımsızdır.":["شاخهٔ نجات: رویدادی که از آستانه نگذرد، اگر اهمیت جهانی‌اش بالاتر از این مقدار باشد باز هم دیده می‌شود. از دامنه مستقل است.", "78344cc5"],
 "Kabul et":["می‌پذیرم", "569c9389"],

@@ -1032,6 +1032,7 @@ Ceviri.ekle("ku","arayuz",{
 "K# — Taht mücadelesini kaybedenler":["K# — Yên ku têkoşîna textê winda kirin", "0001a241"],
 "KOŞU":["XEBITANDIN", "d31a629f"],
 "KRONOATLAS — Etkileşimli Tarih Atlası":["KRONOATLAS — Atlasa Dîrokê ya Înteraktîf", "a099f3bc"],
+"KRONOATLAS — Tarih Atlası: Devlet Sınırları Yıllara Göre":["KRONOATLAS — Atlasa Dîrokê: Sînorên Dewletan li gorî Salan", "34841a4b"],
 "KRONOATLAS'a hoş geldiniz":["Tu bi xêr hatî KRONOATLASÊ", "715a9da6"],
 "KURTARMA dalı: eşiği geçemeyen bir madde, dünya önemi bu değerin üstündeyse yine de görünür. Kapsamdan bağımsızdır.":["Şaxa XILASKIRINÊ: gotareke ku bendavê derbas nake, heke girîngiya wê ya cîhanî li ser vê nirxê be dîsa jî xuya dibe. Ji çarçoveyê serbixwe ye.", "78344cc5"],
 "Kabul et":["Qebûl bike", "569c9389"],

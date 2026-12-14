@@ -1111,6 +1111,7 @@ Ceviri.ekle("ar","arayuz",{
 "KOŞU":["التشغيل", "d31a629f"],
 "KOŞU #":["التشغيل #", "295f558a"],
 "KRONOATLAS — Etkileşimli Tarih Atlası":["KRONOATLAS — أطلس التاريخ التفاعلي", "a099f3bc"],
+"KRONOATLAS — Tarih Atlası: Devlet Sınırları Yıllara Göre":["KRONOATLAS — أطلس تاريخي: حدود الدول عبر السنين", "34841a4b"],
 "KRONOATLAS'a hoş geldiniz":["مرحبًا بكم في KRONOATLAS", "715a9da6"],
 "KURTARMA dalı: eşiği geçemeyen bir madde, dünya önemi bu değerin üstündeyse yine de görünür. Kapsamdan bağımsızdır.":["فرع الإنقاذ: المادة التي لا تجتاز العتبة تظهر مع ذلك إن كانت أهميتها العالمية فوق هذه القيمة. مستقل عن النطاق.", "78344cc5"],
 "Kabul et":["قبول", "569c9389"],

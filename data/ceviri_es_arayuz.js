@@ -1097,6 +1097,7 @@ Ceviri.ekle("es","arayuz",{
 "KOŞU":["EJECUCIÓN", "d31a629f"],
 "KOŞU #":["EJECUCIÓN #", "295f558a"],
 "KRONOATLAS — Etkileşimli Tarih Atlası":["KRONOATLAS — Atlas histórico interactivo", "a099f3bc"],
+"KRONOATLAS — Tarih Atlası: Devlet Sınırları Yıllara Göre":["KRONOATLAS — Atlas histórico: fronteras de los Estados por año", "34841a4b"],
 "KRONOATLAS'a hoş geldiniz":["Te damos la bienvenida a KRONOATLAS", "715a9da6"],
 "KURTARMA dalı: eşiği geçemeyen bir madde, dünya önemi bu değerin üstündeyse yine de görünür. Kapsamdan bağımsızdır.":["Vía de RESCATE: una entrada que no supera el umbral se muestra igualmente si su importancia mundial está por encima de este valor. Es independiente del ámbito.", "78344cc5"],
 "Kabul et":["Aceptar", "569c9389"],

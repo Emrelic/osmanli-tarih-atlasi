@@ -1054,6 +1054,7 @@ Ceviri.ekle("bn","arayuz",{
 "KATMANLAR — birden çok seçilebilir":["স্তর — একাধিক বাছাই করা যায়", "3eda6640"],
 "KOŞU":["রান", "d31a629f"],
 "KRONOATLAS — Etkileşimli Tarih Atlası":["KRONOATLAS — ইন্টারঅ্যাক্টিভ ইতিহাস অ্যাটলাস", "a099f3bc"],
+"KRONOATLAS — Tarih Atlası: Devlet Sınırları Yıllara Göre":["KRONOATLAS — ঐতিহাসিক অ্যাটলাস: বছর অনুযায়ী রাষ্ট্রের সীমানা", "34841a4b"],
 "KRONOATLAS'a hoş geldiniz":["KRONOATLAS-এ স্বাগতম", "715a9da6"],
 "KURTARMA dalı: eşiği geçemeyen bir madde, dünya önemi bu değerin üstündeyse yine de görünür. Kapsamdan bağımsızdır.":["উদ্ধার শাখা: সীমা পেরোতে না পারা কোনো ঘটনা, বিশ্ব গুরুত্ব এই মানের উপরে হলে তবুও দেখা যায়। পরিধি থেকে স্বাধীন।", "78344cc5"],
 "Kabul et":["গ্রহণ করুন", "569c9389"],

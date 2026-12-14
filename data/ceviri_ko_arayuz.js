@@ -1029,6 +1029,7 @@ Ceviri.ekle("ko","arayuz",{
 "K# — Taht mücadelesini kaybedenler":["K# — 제위 다툼의 패자", "0001a241"],
 "KOŞU":["실행", "d31a629f"],
 "KRONOATLAS — Etkileşimli Tarih Atlası":["KRONOATLAS — 인터랙티브 역사 지도책", "a099f3bc"],
+"KRONOATLAS — Tarih Atlası: Devlet Sınırları Yıllara Göre":["KRONOATLAS — 역사 지도: 연도별 국가 경계", "34841a4b"],
 "KRONOATLAS'a hoş geldiniz":["KRONOATLAS에 오신 것을 환영합니다", "715a9da6"],
 "KURTARMA dalı: eşiği geçemeyen bir madde, dünya önemi bu değerin üstündeyse yine de görünür. Kapsamdan bağımsızdır.":["구제 분기: 기준을 넘지 못한 항목이라도 세계사적 중요도가 이 값보다 높으면 표시됩니다. 범위와는 무관합니다.", "78344cc5"],
 "Kabul et":["동의", "569c9389"],

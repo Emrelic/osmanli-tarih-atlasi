@@ -1032,6 +1032,7 @@ Ceviri.ekle("vi","arayuz",{
 "K# — Taht mücadelesini kaybedenler":["K# — Những người thua trong cuộc tranh giành ngai vàng", "0001a241"],
 "KOŞU":["LƯỢT CHẠY", "d31a629f"],
 "KRONOATLAS — Etkileşimli Tarih Atlası":["KRONOATLAS — Bản đồ lịch sử tương tác", "a099f3bc"],
+"KRONOATLAS — Tarih Atlası: Devlet Sınırları Yıllara Göre":["KRONOATLAS — Tập bản đồ lịch sử: biên giới các quốc gia theo năm", "34841a4b"],
 "KRONOATLAS'a hoş geldiniz":["Chào mừng đến với KRONOATLAS", "715a9da6"],
 "KURTARMA dalı: eşiği geçemeyen bir madde, dünya önemi bu değerin üstündeyse yine de görünür. Kapsamdan bağımsızdır.":["Nhánh CỨU: mục không qua được ngưỡng vẫn hiển thị nếu tầm quan trọng toàn cầu cao hơn giá trị này. Không phụ thuộc phạm vi.", "78344cc5"],
 "Kabul et":["Chấp nhận", "569c9389"],
