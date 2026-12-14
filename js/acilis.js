@@ -95,23 +95,64 @@
     return en.b;
   }
 
+  // ACILIS-HIZI-1214: perde (app.js ATLAS_HAZIR_ISARETLE) açılış maddesi + kamera varışı tek karede
+  // görünsün diye burada tutulur; uçuş ANLIK (süre 0) atılır. Serbest bırakma: kamera komutu
+  // verilince (app.js haritayiOlayaGotur) ya da en geç 4 sn sonra / madde uygulanamadıysa hemen.
+  var _kamOrj = null;
+  function kameraAnlik(ac) {
+    // Açılışta kamera komutları (flyTo/easeTo/fitBounds) süre 0 ile atılır: uçuş perde altında biter.
+    var h = window.harita || (typeof harita !== "undefined" ? harita : null);
+    if (!h) return;
+    if (ac && !_kamOrj) {
+      _kamOrj = { flyTo: h.flyTo, easeTo: h.easeTo, fitBounds: h.fitBounds };
+      h.flyTo = function (o, e) { return _kamOrj.flyTo.call(h, Object.assign({}, o, { duration: 0 }), e); };
+      h.easeTo = function (o, e) { return _kamOrj.easeTo.call(h, Object.assign({}, o, { duration: 0 }), e); };
+      h.fitBounds = function (b, o, e) { return _kamOrj.fitBounds.call(h, b, Object.assign({}, o, { duration: 0 }), e); };
+    } else if (!ac && _kamOrj) {
+      h.flyTo = _kamOrj.flyTo; h.easeTo = _kamOrj.easeTo; h.fitBounds = _kamOrj.fitBounds;
+      _kamOrj = null;
+    }
+  }
+  function serbest() {
+    if (serbest.yapildi) return;
+    serbest.yapildi = true;
+    window.ACILIS_ANLIK = false;
+    try { kameraAnlik(false); } catch (e) { console.error(e); }
+    var bitir = function () { try { if (window.ATLAS_HAZIR_ISARETLE) window.ATLAS_HAZIR_ISARETLE(); } catch (e) { console.error(e); } };
+    try { requestAnimationFrame(function () { requestAnimationFrame(bitir); }); } catch (e) { bitir(); }
+  }
+  window.ACILIS_SERBEST = serbest;
   function baslat() {
+    window.ACILIS_ANLIK = true;
+    var tamam = false;
+    try { kameraAnlik(true); } catch (e) { console.error(e); }
+    try { tamam = baslatIc(); } catch (e) { console.error("Atlas açılış:", e); }
+    if (!tamam) { serbest(); return; }
+    // olayaGit kamerayı harita 'idle' olunca (kendi once-dinleyicisiyle) atar; bizimki ondan SONRA kayıtlı.
+    try { harita.once("idle", function () { serbest(); }); } catch (e) { /* fallback zamanlayıcı */ }
+    setTimeout(serbest, 6000);
+  }
+
+  function baslatIc() {
     // Harita hazır olana kadar kullanıcı zamanı kendisi değiştirdiyse (çubuk, tarihe
     // git, madde tıklaması) onun seçimi ezilmez.
     if (typeof suanki !== "undefined" && typeof ACILIS_GUNU !== "undefined" && suanki !== ACILIS_GUNU) {
       console.log("Atlas açılış: kullanıcı zamanı zaten değiştirdi — açılış maddesi uygulanmadı");
-      return;
+      return false;
     }
+    try { performance.mark("acilis-maddesi-basla"); } catch (e) { /* eski tarayici */ }
     var sec = ulkeBul();
-    if (sec && sec.kapali) { console.log("Atlas açılış: ?acilis=yok — veri penceresinin başından açıldı"); return; }
-    if (!sec) { console.warn("Atlas açılış: data/acilis_tablosu.js yüklenmedi"); return; }
+    if (sec && sec.kapali) { console.log("Atlas açılış: ?acilis=yok — veri penceresinin başından açıldı"); return false; }
+    if (!sec) { console.warn("Atlas açılış: data/acilis_tablosu.js yüklenmedi"); return false; }
     var sonuc = false;
     try { sonuc = uygula(sec); } catch (e) { console.error("Atlas açılış maddesi uygulanamadı:", e); }
     if (!sonuc && sec.ulke !== "DUNYA") {
       console.warn("Atlas açılış: " + sec.ulke + " satırının maddesi veride yok (" + sec.s.d + " · " + sec.s.t + ") — dünya satırına düşüldü");
       try { sonuc = uygula(satir("DUNYA", sec.yol)); } catch (e2) { console.error("Atlas açılış (dünya) uygulanamadı:", e2); }
     }
+    try { performance.mark("acilis-maddesi-bitti"); } catch (e) { /* eski tarayici */ }
     console.log("Atlas açılış: " + sec.ulke + " (" + sec.yol + ") → " + (sonuc || "uygulanamadı"));
+    return !!sonuc;
   }
 
   // ACILIS-KAMERA-1120 (Emre, 20 Kasım 2026): açılış eskiden petek gövde PARÇA dosyasının da
@@ -126,7 +167,7 @@
     if (Date.now() - bas > 600000) { console.warn("Atlas açılış: harita 10 dk'da hazır olmadı"); return; }
     // Yavaş bağlantı/arka plan sekmesinde açılış dakikaları bulabilir (ölçüldü: gizli
     // önizleme panelinde > 70 sn). Kullanıcı arada zamanı değiştirirse baslat() çekilir.
-    if (!document.documentElement.classList.contains("atlas-hazir")) { setTimeout(bekle, 200); return; }
+    if (!(typeof haritaHazir !== "undefined" && haritaHazir)) { setTimeout(bekle, 200); return; }
     setTimeout(baslat, 50);
   })();
 })();
