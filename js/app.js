@@ -14193,7 +14193,11 @@ var _EKOKUMA_DOSYA_ADLARI = [
   "ekokuma_lehistan_2_1214", "ekokuma_misir_a", "ekokuma_muvahhidler_ek1", "ekokuma_osmanli_hakem_1214",
   "ekokuma_osmanli_tdv_1214", "ekokuma_papalik_a_1214", "ekokuma_portekiz_1214", "ekokuma_roma_antik_b_1212",
   "ekokuma_roma_bizans_b_1212", "ekokuma_roma_c_1213", "ekokuma_roma_d_1214", "ekokuma_rusya_1214",
-  "ekokuma_samani_ek1", "ekokuma_venedik_macar_1214"
+  "ekokuma_samani_ek1", "ekokuma_venedik_macar_1214",
+  // 🆕 14 Aralık 2026 — ikinci 1214 partisi: UMIT genel kartları (teyitsizler süzgeçle gizli).
+  "ekokuma_genel_g1_1214", "ekokuma_genel_g2_1214", "ekokuma_genel_g3_1214", "ekokuma_genel_g4_1214",
+  "ekokuma_genel_g5_1214", "ekokuma_genel_g6_1214", "ekokuma_genel_g7_1214", "ekokuma_genel_g8_1214",
+  "ekokuma_genel_g9_1214", "ekokuma_genel_g10_1214"
 ];
 // 🔴🔴 13 Eylül 2026 — SONSUZ ÖZ-ÖZYİNELEME (D029, canlı tarayıcıda
 // yakalandı, "Maximum call stack size exceeded"). ESKİ HÂLİ: `deneniyor`
