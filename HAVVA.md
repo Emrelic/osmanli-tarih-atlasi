@@ -1,4 +1,4 @@
-# HAVVA raporu — 14.12.2026 gece — HAVVA 14 ARALIK (C:\atlas; önceki: HAVVA 12 ARALIK ve C:\eczane-rc oturumu, ikisi de devretti)
+# HAVVA raporu — 14.12.2026 12:25 — HAVVA 14 ARALIK (C:\atlas; önceki: HAVVA 12 ARALIK ve C:\eczane-rc oturumu, ikisi de devretti)
 
 ## Yapılan (origin'de; Emre 14.12 bu oturumda her parçada itmeyi onayladı)
 - Dal origin/ek-okuma-alman-1214: 60 ek okuma kartı, 8 dosya (data/ekokuma_<ad>_1214.js):
@@ -19,10 +19,16 @@
 - 12.12'nin beş dalı origin'de: almanya-ayikla-1212, kampanya-ayikla-yok-1212, ek-okuma-d1-roma-b-1212,
   ekokuma-bes-devlet-1212, worktree-havva-olcum-1212 (KASA'ya 14.12 gecesi bildirildi, cevap gelmedi).
 
-## Yarım
+## Yapılmakta
+- Almanya bağlama (origin/almanya-ayikla-1212 @21627e4b0; 195 madde + 24 kişi, 12 dosya): emir alındı, dosya DEĞİŞMEDİ. Bekleme sebebi:
+  HAVVA'daki EczAsist oturumunun ("Git pull son hali") tam testi 12:05'ten beri sürüyor (emir: EczAsist biter bitmez). Bitince kendiliğinden başlar.
+  12:04 ölçümü: dal main'in 25 commit gerisinde; CPU %17, testler başlayınca %23; boş RAM 12,2 GB.
 - B-HAVVA-1212-2: kampanya dalındaki 83 kayıt teyitsiz; teyitsiz siteye BAĞLANMAZ.
 
 ## Yapılacak
+- 1) Almanya: dalı main'le birleştir (force push yok), kimlik, odak, index.html script satırları; commit + dala push.
+- 2) Almanya çevirisi, 29 dil: madde metinleri yaklaşık 5.650 kayıt, 58 parça (tahmin); önce token ölçümü; en çok 2 Sonnet.
+- 3) HAVVA'nın 121 kartının teyidi: kısa alan kaynakla yan yana okunur; yalnız teyitli karttan yayin_adayi:false kaldırılır. Başlamadı.
 - Kaynak bulunamadığı/okunamadığı için yazılmayan: Cádiz Anayasası, Ayacucho, Tomar 1581; 1721 Rus imparatorluğu, 1881 suikastı, Yaroslav'ın vasiyeti, 1362, 1502, 1514; Wassy 1562, Anagni/Tapınakçılar, Crécy/Poitiers, Caxton, Somme (403), Encyclopédie (403).
 - ⑨'da yazılmayan: Sakız 1822 (yalnız Osmanlı kaynağı okunabildi, kart çıkarıldı), Navarin, Kapodistrias suikastı, Nagashino, Sekigahara, Meiji 1868; taranan dosyalarda atlas maddesi olmayanlar: Bengal 1905, Amritsar 1919, Tuz Yürüyüşü, 1943 kıtlığı, Hangul, 1636 Qing istilası, Ganghwa 1876, Kraliçe Min, 1919 Mart.
 - Atlas-kaynak gün farkı: 47 Ronin 1703-03-20, kaynakta baskın 30 Ocak 1703 (atlas günü doğrulanamadı); Seringapatam 1792 17/18 Mart; Salbai OCR 17 Mart, atlas 17 Mayıs. Kart ic_not'larında yazılı.
@@ -36,6 +42,7 @@
 - m-008898 çelişkisi zaten yazılı: Ç35, origin/worktree-koordinator-kurali-1211 @cfd5bf6c3; main'e inmemiş. Yeni satır açılmadı.
 
 ## Emre'den beklenen
+- HAVVA'da Claude eklentili Chrome'un açılması (TDV okumak için; acil değil, TDV'yi MAC okuyor).
 - Eski worktree'leri silme kararı (164 worktree; atlas-w-m3k ve atlas-w-motor3 silinmemeli).
 
 ## Ölçülemeyen
