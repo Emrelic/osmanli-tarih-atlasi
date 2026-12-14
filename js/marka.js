@@ -58,8 +58,8 @@
   var EPOSTA = "iletisim.kronoatlas@gmail.com";   // Emre, 18 Kasım 2026
   var M = {
     tr: { alt: "Etkileşimli Tarih Atlası",
-      bas: "KRONOATLAS — Osmanlı Haritası Yıllara Göre, Tarih Atlası",
-      acik: "Osmanlı haritası yıllara göre: devlet sınırları zamanla değişir, yanında kronoloji ve hükümdarlar akar. Osmanlı 1281–1923 gün gün; dünya kademeli.",
+      bas: "KRONOATLAS — Tarih Atlası: Devlet Sınırları Yıllara Göre",
+      acik: "Etkileşimli tarih atlası: Osmanlı ve dünya devletlerinin sınırları yıllara göre değişir; yanında kronoloji ve hükümdarlar. Osmanlı gün gün işlendi.",
       beta: "Beta", hakkinda: "KRONOATLAS · Beta sürümü",
       p1: "KRONOATLAS beta sürümündedir; eksikler ve hatalar olabilir.",
       p2: "Kapsam: Osmanlı Devleti 1281–1923 arası gün hassasiyetinde işlenmiştir. Dünyanın geri kalanı kademeli olarak ekleniyor; bazı bölge ve dönemlerde sınırlar yaklaşıktır ya da boştur.",
@@ -70,7 +70,7 @@
       tamam: "Tamam", iletisim: "✉ İletişim", iletisimIpucu: "Bize yazın", iletisimSatir: "İletişim:" },
     en: { alt: "Interactive History Atlas",
       bas: "KRONOATLAS — Interactive Historical Atlas & Timeline",
-      acik: "Interactive historical atlas with a timeline: watch state borders change over time, with chronology and rulers. Ottoman Empire 1281–1923, day by day.",
+      acik: "Interactive historical atlas with a timeline: watch the borders of the Ottoman Empire and world states change over time, with chronology and rulers.",
       beta: "Beta", hakkinda: "KRONOATLAS · Beta version",
       p1: "KRONOATLAS is in beta; there may be gaps and errors.",
       p2: "Scope: the Ottoman Empire from 1281 to 1923 is covered to the day. The rest of the world is being added step by step; in some regions and periods borders are approximate or blank.",
