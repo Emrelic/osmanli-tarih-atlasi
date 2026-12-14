@@ -52,8 +52,8 @@
  ],
  "_olcum": {
   "kaynak": "kutu/emeklilik.py",
-  "kosan": 14,
-  "z": "2026-10-16 01:01"
+  "kosan": 2,
+  "z": "2026-11-26 22:57"
  },
  "oturumlar": {
   "local_00691593-a2d5-460f-8d58-77df71e4dca9": {
@@ -9431,6 +9431,27 @@
    },
    "olcum_zamani": "2026-09-21 22:13"
   },
+  "local_ae46e49f-130c-4607-9fbe-834371407d24": {
+   "ad": "EMRELİC 21 KASIM",
+   "dizin": "C:\\atlas\\.claude\\worktrees\\elegant-euler-9db1f6",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "CALISIYORUM",
+   "kimlik": "local_ae46e49f-130c-4607-9fbe-834371407d24",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 142441,
+    "bosta_dk": 1,
+    "hukum": "✅ çalışıyor",
+    "istek": 3088,
+    "rol": "isci",
+    "sebep": "bağlam 142 K · 3088 istek",
+    "z": "2026-11-26 22:57"
+   },
+   "olcum_zamani": "2026-11-26 22:57"
+  },
   "local_af23086f-f1b7-4d87-bf76-d25fdde717e0": {
    "ad": "VERİ İÇERİK",
    "calisiyor": false,
@@ -10701,6 +10722,27 @@
     "z": "2026-10-01 18:59"
    },
    "olcum_zamani": "2026-10-01 18:59"
+  },
+  "local_c8750a1a-9834-489e-a2d5-8bd88af8cf25": {
+   "ad": "Emre karar listesi (tek yerde)",
+   "dizin": "C:\\atlas\\.claude\\worktrees\\elegant-euler-9db1f6",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_c8750a1a-9834-489e-a2d5-8bd88af8cf25",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 221236,
+    "bosta_dk": 1315,
+    "hukum": "🟡 SESSİZ",
+    "istek": 179,
+    "rol": "isci",
+    "sebep": "21.9 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 221 K",
+    "z": "2026-11-26 22:57"
+   },
+   "olcum_zamani": "2026-11-26 22:57"
   },
   "local_c95d7fa6-5126-4a0a-acb3-8ca09fc4eed4": {
    "ad": "HARITA-DURUM-0074 · boş toprak · üst üste binme · Edirne (Opus)",
