@@ -1,24 +1,21 @@
-# MAC raporu — 11.12.2026 15:25 — MACAIR 11 ARALIK (genel koordinatör)
+# MAC — 14 ARALIK oturumu (açılış 14.12) — rapor 14.12 12:30
 
-## Biten
-- Beş atlas makinesinde 11 Aralık koordinatörü; KASA/HAVVA/UMIT yanlış klasörden (eczane-rc) atlas klasörüne taşındı.
-- Roller ve koordinatör kuralı yazıldı; kenar çubuğundaki ayrı bölüm kaldırıldı. TDV Trabzon okundu.
-- #187 düzeltmesi: origin/postit-187b @0a901d9e9.
+## Yapılan (eski Mac ek okuma oturumu eo-roma-mac'tan devralınan, ölçüldü)
+- `ek-okuma-d1-roma-c-1213` @456cb124f: kartlar yazılı, main dışında. Kartlara hakem turunda DOKUNULMADI.
+- `denetim/TDV-DOGRULAMA-OSMANLI-C-GENEL-CIN2-1214.md` (Mac TDV okuması): Midhat 5 Şubat 1877 üçlü teyit; Bağdat 11 Mart 1917 üç bağımsız kaynak; Sivas 4 Eylül uyuşur; Terek, Evrengzîb 31 Temmuz, Kudüs 15 Temmuz TDV ile birebir.
+- `denetim/HAKEM-OSMANLI-C-CIN2-1214.md`: Kütahya 6 Mayıs 1833 KALIR (Kutluoğlu); Tebriz 1603 (21↔29 Ekim) ve 1585 teyit çıkmadı.
 
-## Süren
-- #210, #212, #213 Emre kararı; #207, #133 yayında.
-
-## Yarım (Mac yerel; dokunulmadı)
-- kosu-inis-1206 worktree: 534 commit'siz dosya + 9 itilmemiş commit (1210 inişiyle eskimiş olabilir, ölçülmedi).
-- agy-motor-iyilestirme-1209: 5 itilmemiş commit. esklav-enklav-1201: 6 commit'siz dosya. İki "agac" worktree: 2 ve 7 dosya. k2, k2b, k2c ölçülemedi.
-- worktree-koordinator-kurali-1211: 2 commit itilmedi (Emre onayı).
-- Origin'de son 7 günde yazılıp main'de olmayan 149 dal: hangileri indi/eskidi ÖLÇÜLMEDİ (KASA işi).
+## Yapılmakta
+- Hakem/teyit turu (bu oturum): Hareket Ordusu 24/25 Nisan 1909 → Harran 1104 → Leş 1444 → Yenişehir → Domažlice → cin-2 (14 kart) → Rudolf/Otto.
 
 ## Yapılacak
-- Canlı sitede bölge seçici, dolgu, üye girişi bakışı. D-KASA-1211-1 Mac tarafı. Makine raporlarını toplamak.
+- Yukarıdaki liste; teyitli kartta `yayin_adayi:false` kaldırılır (true yazılmaz), app.js listesine dokunulmaz; 5 KASA kartına dokunulmaz.
+- Her ~10 kartta dal adı KASA'ya.
 
 ## Emre'den beklenen
-- Kural dalını itme · Pages deneme koşusu · koşu anayasası · Cecora, musa-celebi, Pânîpet · post-it #210/#212/#213.
+- Yok (kritik karar çıkmadı).
 
-## Ölçülemeyen
-- k2, k2b, k2c worktree'leri.
+## Ölçülemeyen / borç
+- Genel kartların ~46'sı ve cin-2'nin 14 kartı için TDV/ikinci kaynak karşılaştırması YAPILMADI (okunmadı ≠ yok).
+- Kütükoğlu 1993 s.262 (Tebriz 1603) asıl metni okunmadı.
+- Ana ağaçta (`blissful-wescoff`) 5 yedek commit origin/main'de yok (denetim/yedek-1213 dosyaları).
