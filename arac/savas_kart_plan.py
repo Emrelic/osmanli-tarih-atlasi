@@ -25,6 +25,21 @@ def duzey(b):
     return 3
 
 
+RE_SAVAS_DEGIL = re.compile(r'savaş ilan|savaşa girdi|ilanı|suikast|ültimatom|seferberlik ilan', re.I)
+DALGA = {  # ad: (düzeyler, onem kümesi)
+    'D1': ({1}, {4, 5}), 'D2': ({2}, {5}), 'D3': ({2}, {4}),
+}
+
+
+def dalga_listesi(tek, ad):
+    dz, on = DALGA[ad]
+    ok, elenen = [], []
+    for s in tek:
+        if s['duzey'] in dz and s.get('onem') in on:
+            (elenen if RE_SAVAS_DEGIL.search(s['b']) else ok).append(s)
+    return ok, elenen
+
+
 def savas_maddeleri(veri):
     gk = E.kart_gunleri(veri['kartlar'])
     out = []
@@ -49,6 +64,8 @@ def main():
     ap.add_argument('--yaz')
     ap.add_argument('--json', action='store_true')
     ap.add_argument('--ilk', type=int, default=60)
+    ap.add_argument('--dalga', choices=sorted(DALGA))
+    ap.add_argument('--dalga-cikti', default='dalga.json')
     a = ap.parse_args()
     veri = E.yukle()
     S = savas_maddeleri(veri)
@@ -63,6 +80,13 @@ def main():
             continue
         gor.add(k)
         tek.append(s)
+    for s in tek:
+        s['duzey'] = duzey(s['b'])
+    if a.dalga:
+        ok, el = dalga_listesi(tek, a.dalga)
+        json.dump({'is': ok, 'elenen': el}, open(a.dalga_cikti, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        print(a.dalga, 'is', len(ok), 'elenen', len(el))
+        return
     if a.json:
         print(json.dumps(tek, ensure_ascii=False))
         return
