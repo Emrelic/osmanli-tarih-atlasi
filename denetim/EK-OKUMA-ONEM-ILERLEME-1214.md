@@ -11,3 +11,5 @@ Görev: `GOREV-EK-OKUMA-DEVLET-ONEM-1214.md` (dal `devlet-onem-1214`).
 İkinci kaynak turu (14.12.2026, dal ek-okuma-ikinci-kaynak-1214): 23 gizli karttan 8'i açıldı (Tang 4, Abbâsî 3, Song-Ming 1), 15'i gizli kaldı. Son durum: 32 kart, 17 açık, 15 gizli.
 
 Üçüncü kaynak turu (14.12.2026, dal ek-okuma-ucuncu-kaynak-1214): 15 gizli karttan 7'si açıldı (Tang 4, Abbâsî 2, Song-Ming 1), 8'i gizli kaldı. Son durum: 32 kart, 24 açık, 8 gizli.
+
+LAB denetimi sonrası (14.12.2026): Tek Kırbaç ve Ebû Hanîfe yeniden gizlendi, üç kart düzeltildi. Son durum: 32 kart, 22 açık, 10 gizli.
