@@ -47,6 +47,13 @@ sabitli; sürüm değişikliği bilinçli yapılır).
 - 🔴 **Oturumdan oturuma defter mesajları:** `BORÇ:` (borç defteri) ve `ÇELİŞKİ:` (çelişki defteri)
   önekli `SendMessage` MAC oturumuna gider; o ilgili deftere işler. MAC oturumu yoksa/ulaşılamazsa
   oturum satırı kendi worktree'sinde ekler (yalnız kendi satırı) ve dalı kapıya yönlendirir.
+- 🔴 **Makine devri: aynı düzey, alt oturumları toplama** (Emre, 14 Aralık 2026; her bilgisayarda): devri alan
+  yeni makine koordinatörü eskisinin **altında değil, aynı düzeyde** açılır. Devralınca o bilgisayardaki **bütün
+  oturumları derler** (`list_sessions`: eski koordinatör + onun alt oturumları): **işi bitmiş olanı emekli eder**
+  (rapor alınınca arşiv); **eksik/süren işi olanı kendi altına alır** (taşınamazsa bildirir ve ona rapor vermelerini
+  söyler) ve **bitirmesini sağlar**; kendi çocuk oturumlarıyla işe devam eder; **genel koordinatöre rapor verir**
+  (Yapılan · Yapılmakta · Yapılacak). Süren kapı/koşu sahibi oturum bitene kadar kapanmaz. Aşağıdaki genel
+  koordinatör devri bunun üst düzey hâlidir.
 - 🔴 **Devirde bildirim ve alt oturum devri** (Emre, 11 Aralık 2026): yeni genel koordinatör devralınca
   ① **bütün canlı oturumlara** (`ListAgents` listesi; KASA/HAVVA koordinatörleri dahil) kendi koordinatörlüğünü
   ve devri kısa `SendMessage` ile bildirir (adres: listedeki ad + `[ref]`); ulaşılamayanı ve uzaktaki
