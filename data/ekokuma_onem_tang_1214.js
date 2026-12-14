@@ -2,7 +2,7 @@
 // (origin/devlet-onem-1214). 12 kart. Çince metinler zh.wikisource.org'dan ilgili
 // bölümde özgün dilinde okundu; çeviriler bu dalgaya aittir.
 // Teyit: 14.12'de ikinci bir okuyucu (Sonnet) 12 kartı ham metinle karşılaştırdı; bulduğu sapmalar düzeltildi. Bu çift teyit
-// değildir: iki bağımsız akademik kaynağı okunmamış 11 kart yayin_adayi:false taşır (açık: Kanton).
+// değildir: iki bağımsız akademik kaynağı okunmadığı için 12 kartın hepsi yayin_adayi:false taşır.
 // Yükleyici adı js/app.js _EKOKUMA_DOSYA_ADLARI listesine eklendi.
 window.EKOKUMA_ONEM_TANG_1214 = [
 
@@ -111,13 +111,13 @@ window.EKOKUMA_ONEM_TANG_1214 = [
   kaynak:"Liu Xu vd., Jiu Tang shu, juan 18 üst (845, 7.-8. ay) · Sima Guang, Zizhi tongjian, juan 248 — zh.wikisource.org",
   ic_not:"TEK KAYNAK TÜRÜ: ikinci bağımsız akademik kaynakla teyit edilmedi (B-HAVVA-1214-5). İki bölüm özgün Çince okundu. Heykel dökümü 7. ayda vezirlik dairesinin arzındadır, bilanço ve gerekçe 8. ay fermanında: «銅像、鐘磬委鹽鐵使鑄錢，其鐵像委本州鑄為農器，金、銀、鍮石等像銷付度支… 其土、木、石等像合留寺內依舊». Yabancı din adamı sayısı çelişir: JTS 18 «三千餘人», ZZTJ 248 «二千餘人» (karta yazılmadı; CELISKI-DEFTERI.md Ç-HAVVA-1214-T3). 大秦 = Nesturî, 穆護/祆 = Zerdüşt yorumu yaygın karşılıktır. Rakamlar fermanın kendi beyanıdır. Ennin'in günlüğüne erişilemedi, OKUNMADI." },
 
-{ id:"onem-tang-kanton-yuz-yirmi-bin", tur:"tartisma",
+{ id:"onem-tang-kanton-yuz-yirmi-bin", tur:"tartisma", yayin_adayi:false,
   baslik:"Kanton'da 120.000 yabancı tüccar mı öldürüldü?",
   olay:["0879-01-01|Huang Chao Guangzhou", "0884-01-01|Huang Chao"],
   kisa:"Sîraflı Ebû Zeyd, Huang Chao'nun Kanton'da 120.000 Müslüman, Yahudi, Hristiyan ve Mecûsî'yi öldürttüğünü yazar. Tarihçi John Chaffee katliamı gerçek, sayıyı abartılı bulur.",
   metin:"Ebû Zeyd 10. yüzyıl başında Basra Körfezi'nde yazdı. Sayının bilinmesini Çinlilerin bu toplulukları vergi için kaydetmesine bağlar. Mes'ûdî sayıyı 200.000'e çıkarır. İkisi de isyancıların dut ağaçlarını kestiğini, bu yüzden Arap ülkelerine ipeğin gelmez olduğunu anlatır.\n\nChaffee'ye göre iki sayı da neredeyse kesinlikle abartılıdır: 120.000 kişi dünyanın birçok büyük şehrinin nüfusunu aşardı. 770'lerin başında Kanton'a yılda kırk gemi geldiği bilinir; bu trafik o kadar insanı ne taşır ne çalıştırırdı. Yine de büyük bir facia yaşandığından kuşku duymaz; tüccarların bir bölümü Güneydoğu Asya'ya çekildi.\n\nHaberin uzaktan geldiği bellidir: Huang Chao'nun sonu için \"kimi öldürüldü der, kimi eceliyle öldü\" diye yazar.",
   kesinlik:"tartismali",
   kaynak:"John W. Chaffee, The Muslim Merchants of Premodern China (Cambridge University Press, 2018), 1. bölüm — cambridge.org · Ebû Zeyd es-Sîrâfî, çev. Gabriel Ferrand, Voyage du marchand arabe Sulaymân (1922), s. 75-77 — gutenberg.org/ebooks/66430 · Zizhi tongjian, juan 253",
-  ic_not:"Chaffee'nin ilgili bölümü ve Ferrand'ın ilgili sayfaları okundu. TARİH ÇELİŞKİSİ: Ebû Zeyd H. 264 (877-878), Zizhi tongjian 253 ise 879 yılının 9. ayı; Chaffee 879 der (CELISKI-DEFTERI.md Ç-HAVVA-1214-T4). Tongjian şehrin bir günde düştüğünü («即日陷之») yazar, Ebû Zeyd uzun kuşatma anlatır; Tongjian'ın okunan bölümünde yabancı katliamı geçmez. Mes'ûdî Chaffee'den aktarıldı." }
+  ic_not:"BAĞIMSIZ DEĞİL: Chaffee bu sayı için Ebû Zeyd'e dayanır; çift teyit sayılmadı (B-HAVVA-1214-5). Chaffee'nin ilgili bölümü ve Ferrand'ın ilgili sayfaları okundu. TARİH ÇELİŞKİSİ: Ebû Zeyd H. 264 (877-878), Zizhi tongjian 253 ise 879 yılının 9. ayı; Chaffee 879 der (CELISKI-DEFTERI.md Ç-HAVVA-1214-T4). Tongjian şehrin bir günde düştüğünü («即日陷之») yazar, Ebû Zeyd uzun kuşatma anlatır; Tongjian'ın okunan bölümünde yabancı katliamı geçmez. Mes'ûdî Chaffee'den aktarıldı." }
 
 ];
