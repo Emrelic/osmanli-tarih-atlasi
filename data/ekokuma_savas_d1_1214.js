@@ -1,10 +1,6 @@
 // ============================================================================
 // EK OKUMA — SAVAŞ KARTLARI D1 (14 Aralık 2026) — 63 kart, savas-hikayesi
-// AD ALANI: yalnız window.EKOKUMA_SAVAS_D1_1214. index.html / js/app.js'e DOKUNULMADI; yükleyici satırı KASA'ya borçtur.
-// Hepsi yayin_adayi:false (canlıda gizli). Kaynak durumu ve çelişkiler her kartın ic_not alanında, CELISKI-DEFTERI.md'de.
-// ============================================================================
-
-window.EKOKUMA_SAVAS_D1_1214 = [
+// AD ALANI: yalnız window.EKOKUMA_SAVAS_D1_1214 = [
 {
  "id": "sv-i-hacli-seferi-1097",
  "tur": "savas-hikayesi",
@@ -20,7 +16,9 @@ window.EKOKUMA_SAVAS_D1_1214 = [
  "kesinlik": "kesin",
  "kaynak": "Küre Ansiklopedi, Haçlılar maddesi (DİA özeti), https://kureansiklopedi.com/tr/detay/haclilar (okundu, ilk 100.000 karakter)",
  "ic_not": "Okundu: Küre/DİA özeti. Okunmadı: Britannica (erişilemedi), akademik monografi. 1101 maddesi aynı savaşın ikinci dalgası olarak bağlandı (okunan kaynakta ayrıca doğrulanmadı). Gün tek kaynaktan. ALT MUHAREBE ADAYLARI: Dorylaion/Eskişehir 1097-07-01 (kronolojide var), Antakya kuşatması 1097-98, Kudüs kuşatması 1099, Merzifon/Ereğli 1101.",
- "zincir": []
+ "zincir": [
+  "sv-eskisehir-1097"
+ ]
 },
 {
  "id": "sv-ii-hacli-seferi-1146",
@@ -38,7 +36,9 @@ window.EKOKUMA_SAVAS_D1_1214 = [
  "kesinlik": "kesin",
  "kaynak": "Küre Ansiklopedi, Haçlılar (DİA özeti), https://kureansiklopedi.com/tr/detay/haclilar (okundu)",
  "ic_not": "Okundu: Küre/DİA özeti. Okunmadı: Britannica ve akademik kaynaklar (erişilemedi). CELISKI: atlas Dımaşk kuşatması 1148-05-22; Küre/DİA özeti Temmuz 1148 diyor (kuşatma günleri farklı olabilir, hakem yok). Lizbon 1147 maddesi Haçlı donanması bağlantısıyla bağlandı, kaynakta okunmadı. ALT MUHAREBE ADAYLARI: Dorylaion 1147-10-26 (kronolojide), Lizbon kuşatması 1147, Dımaşk kuşatması 1148.",
- "zincir": []
+ "zincir": [
+  "sv-dorylaeum-1147"
+ ]
 },
 {
  "id": "sv-iii-hacli-seferi-1189",
@@ -150,7 +150,11 @@ window.EKOKUMA_SAVAS_D1_1214 = [
  "kesinlik": "kesin",
  "kaynak": "Arama özeti: encyclopedia.com Italian Wars (arama sonucu, sayfa okunmadı), https://www.encyclopedia.com/history/modern-europe/wars-and-battles/italian-wars",
  "ic_not": "Okunmadı: TDV, Britannica, akademik monografi; yalnız arama özeti. Atlasta aynı savaş iki maddeyle (1494-09-01 ve 09-02) geliyor; kaynaklar yalnız Eylül 1494 der, gün doğrulanmadı. ALT MUHAREBE ADAYLARI: Fornovo 1495, Ravenna 1512, Marignano 1515, Pavia 1525, Roma Yağması 1527.",
- "zincir": []
+ "zincir": [
+  "sv-ravenna-1512",
+  "sv-marignano-1515",
+  "sv-camollia-1526"
+ ]
 },
 {
  "id": "sv-ridde-savaslari-632",
@@ -240,7 +244,11 @@ window.EKOKUMA_SAVAS_D1_1214 = [
  "kisa": "1618'de Bohemya ayaklanmasıyla başlayan, din ve Habsburg hegemonyası ekseninde Avrupa'ya yayılan ve 1648 Vestfalya barışıyla biten savaş zinciri.",
  "metin": "■ NE ZAMAN/NEREDE: 1618–1648; ağırlıkla Kutsal Roma-Germen topraklarında (Bohemya, Almanya), yan cepheler Hollanda, İtalya, Danimarka-İsveç Baltığı.\n\n■ TARAFLAR VE İTTİFAKLAR: Habsburg imparatorları, Katolik Birlik ve İspanya; karşısında Bohemya Protestanları, Evanjelik Birlik, Danimarka-Norveç, İsveç, Saksonya (dönemsel); Fransa 1635'te Habsburg karşıtı olarak girdi.\n\n■ KOMUTANLAR/ÖNDERLER: II. Ferdinand, Tilly, Wallenstein; V. Friedrich, IV. Christian, II. Gustav Adolf (Lützen, 1632'de öldü), Richelieu.\n\n■ KUVVET VE KAYIP: tek ölçü yok; doğrudan ve dolaylı ölümler için “sekiz milyona kadar” denir (EBSCO özeti, kaynak göstermiyor). Kaynakta güvenilir kuvvet sayısı bulunamadı.\n\n■ SEBEP: 1555 Augsburg barışının Kalvinizmi tanımaması, Karşı-Reform, 1608-09 Evanjelik Birlik/Katolik Birlik kutuplaşması; Bohemya kiliselerinin kapatılması ve 1618 Prag Defenestrasyonu kıvılcım oldu.\n\n■ SEYİR: (1) Bohemya evresi 1618–25 (Beyaz Dağ, 1620); (2) Danimarka evresi 1625–29 (Dessau, Lutter; Restitüsyon Fermanı 1629); (3) İsveç evresi 1630–35 (Breitenfeld 1631, Lützen 1632, Nördlingen 1634, Prag Barışı 1635); (4) Fransız-İsveç evresi 1635–48 (Zusmarshausen, Lens 1648).\n\n■ SONUÇ: 24 Ekim 1648 Vestfalya Barışı: Fransa Alsace'ın çoğunu aldı; İsveç Batı Pomeranya, Bremen, Verden; Hollanda ve İsviçre bağımsızlığı tanındı; Augsburg ilkesi Kalvinizmi de kapsadı.\n\n■ HARİTADA: Alman prensliklerinde sahiplik değişimi (İsveç Pomeranyası, Fransız Alsace'ı), Erdel prensi Bethlen'in 1619 Bohemya seferi.",
  "kesinlik": "tartismali",
- "zincir": [],
+ "zincir": [
+  "sv-beyaz-dag-1620",
+  "sv-breitenfeld-1631",
+  "sv-rocroi-1643"
+ ],
  "kaynak": "EBSCO Research Starters, Thirty Years' War (ebsco.com/research-starters/military-history-and-science/thirty-years-war) — okundu; WebSearch özeti (worldhistory.org ve Franz 1979 demografi sayfası listelendi, OKUNMADI).",
  "ic_not": "TDV (islamansiklopedisi.org.tr) 403; DİA ve DergiPark okunmadı; yalnız ikincil özet okundu, çift teyit YOK. 1618 başlangıç gün/ay (Prag Defenestrasyonu 23 Mayıs) okunan sayfada yoktu, yazılmadı. Atlas maddeleri: Bethlen 1619-08-26, Peenemünde 1630-07-06 gün-hassasiyetli ve okunmadı (atlas kaydı kaynak değildir); Fransa 1635-05-19 yalnız yıl düzeyinde teyitli. ALT MUHAREBE ADAYLARI: Beyaz Dağ 1620, Breitenfeld 1631, Lützen 1632, Nördlingen 1634, Rocroi 1643, Zusmarshausen/Lens 1648; Prag Defenestrasyonu 1618, Magdeburg 1631."
 },
@@ -257,7 +265,9 @@ window.EKOKUMA_SAVAS_D1_1214 = [
  "kisa": "1700–1721 arasında Rusya, Saksonya-Polonya ve Danimarka'nın İsveç'e karşı Baltık'ta yürüttüğü savaş; Nystad ile Rusya Baltık'ta büyük güç oldu.",
  "metin": "■ NE ZAMAN/NEREDE: 1700–1721 (EBSCO başlığında c.1701–1721); Baltık kıyıları, Polonya, Ukrayna, Danimarka-Norveç sınırı.\n\n■ TARAFLAR VE İTTİFAKLAR: 1699 gizli koalisyon: Rusya, Saksonya-Polonya, Danimarka. Danimarka 1700'de Travendal ile çıktı; Poltava (1709) sonrası geri döndü. 1713'ten sonra Britanya-Hannover Rus yayılmasına karşı; Prusya İsveç Pomeranyası'na el koydu; Osmanlı XII. Karl'a sığındı (Rus-Osmanlı savaşı 1710–11).\n\n■ KOMUTANLAR/ÖNDERLER: Büyük Petro, Menşikov; XII. Karl, Lewenhaupt; II. August, Leszczyński; Mazepa (İsveç müttefiki).\n\n■ KUVVET VE KAYIP: kaynakta sayı bulunamadı.\n\n■ SEBEP: Doğu Baltık hâkimiyeti; Danimarka Holstein-Gottorp'u, II. August Livonya'yı, Petro Baltık kıyısını istedi.\n\n■ SEYİR: (1) 1700 Travendal (8 Ağustos), Narva (30 Kasım); (2) 1700–06 Karl'ın Polonya seferi, Altranstädt (Eylül 1706), Rusya'nın Nöteborg ve Petersburg (1703) kazanımı; (3) 1708–09 Rusya seferi, Lesnaya, Poltava (8 Temmuz 1709); (4) 1714–18 Karl'ın dönüşü, Frederikshald'da ölümü (Aralık 1718).\n\n■ SONUÇ: 1720 Stockholm ve Frederiksborg barışları; 11 Eylül 1721 Nystad: Rusya Estonya, Livonya, İngermanland, Karelya'yı aldı; Petro imparator unvanı aldı. İsveç büyük güç olmaktan çıktı.\n\n■ HARİTADA: Baltık doğu kıyısı İsveç'ten Rusya'ya; Bremen-Verden Hannover'e, Stettin Prusya'ya.",
  "kesinlik": "tartismali",
- "zincir": [],
+ "zincir": [
+  "sv-narva-1700"
+ ],
  "kaynak": "EBSCO Research Starters, Great Northern War (ebsco.com/research-starters/history/great-northern-war) — okundu.",
  "ic_not": "Tek ikincil özet okundu; TDV/DergiPark okunmadı; çift teyit yok. Başlangıç yılı: EBSCO başlıkta c.1701, metinde 1700 — atlas 1700-01-01 yıl düzeyinde; gün teyitsiz (Şubat 1700 Riga saldırısı okunmadığı için yazılmadı). Atlas üç ayrı madde (İsveç, Lehistan, Rusya) aynı gün 1700-01-01 — olay bağları ad önekleriyle ayrıştırıldı. ALT MUHAREBE ADAYLARI: Narva 1700, Poltava 1709, Lesnaya 1708, Prut 1711, Gangut 1714, Frederikshald 1718; Altranstädt 1706."
 },
@@ -368,7 +378,9 @@ window.EKOKUMA_SAVAS_D1_1214 = [
  "kisa": "1733–35 (Viyana 1738) Fransa-İspanya-Sardinya ile Avusturya-Rusya arasındaki, Polonya tahtı üzerinden yürüyen savaş.",
  "metin": "■ NE ZAMAN/NEREDE: 10 Ekim 1733–3 Ekim 1735 (Viyana Ön Anlaşması); kesin barış 18 Kasım 1738; Lorraine, Ren, İtalya, Gdańsk.\n\n■ TARAFLAR VE İTTİFAKLAR: Fransa (İspanya ve Sardinya ile) Leszczyński'yi destekledi; Avusturya (İmparatorluk) Rusya, Saksonya ve Prusya ile III. August'u destekledi.\n\n■ KOMUTANLAR/ÖNDERLER: Belle-Isle, Berwick, Villars; Savoyalı Eugène; Don Carlos.\n\n■ KUVVET VE KAYIP: kaynakta sayı bulunamadı (Parma ve Guastalla 1734 en kanlı muharebeler).\n\n■ SEBEP: II. August'un 1733 ölümü; 10 Eylül'de Leszczyński'nin Fransa desteğiyle seçilmesi, 5 Ekim'de Rus birlikleri desteğindeki Saksonlu azınlığın III. August'u seçmesi; Fransa'nın 10 Ekim'de Avusturya'ya savaş ilanı.\n\n■ SEYİR: (1) 1733 Fransa'nın Lorraine'i işgali, Kehl, Milano; (2) 1734 Parma, Guastalla; İspanyol birliklerinin Napoli'ye gidişi; Rus-Saksonya birliklerinin Haziran'da Gdańsk'ı alışı; (3) 1735 kampanyanın durması.\n\n■ SONUÇ: Üçüncü Viyana Antlaşması (1738): III. August tanındı; Leszczyński Polonya tahtından vazgeçip kral unvanı ve ömür boyu Lorraine'i aldı (ölümüyle, 1766, Fransa'ya); Lorraine dükü Francis'e Toskana; İtalya'da topraklar İspanya ve Avusturya arasında yeniden dağıldı.\n\n■ HARİTADA: Lorraine Fransa'ya bağlanma yolunda; Napoli-Sicilya İspanya Bourbonlarına (Don Carlos).",
  "kesinlik": "tartismali",
- "zincir": [],
+ "zincir": [
+  "sv-bitonto-1734"
+ ],
  "kaynak": "EBSCO Research Starters, War of the Polish Succession (ebsco.com/research-starters/history/war-polish-succession) — okundu.",
  "ic_not": "Tek ikincil özet; çift teyit yok. Atlas 1733-10-05 (III. August seçimi) EBSCO ile uyumlu; atlas 1733-01-01 yıl düzeyi (Ocak 1733 olay değil). EBSCO ölüm tarihini 1766 Stanisław için doğruluyor. Napoli-Sicilya devri sayfada açık değil, yalnız 'İtalya'da topraklar yeniden dağıtıldı'. ALT MUHAREBE ADAYLARI: Gdańsk kuşatması 1734, Parma 1734, Guastalla 1734, Philippsburg 1734."
 },
@@ -432,7 +444,9 @@ window.EKOKUMA_SAVAS_D1_1214 = [
  "kesinlik": "tartismali",
  "kaynak": "Küre Ansiklopedi, Balkan Savaşı maddesi (Cevdet Küçük, DİA özeti), https://kureansiklopedi.com/tr/detay/balkan-savasi (TAM OKUNDU) · EBSCO Research Starters, Balkan Wars, https://www.ebsco.com/research-starters/diplomacy-and-international-relations/balkan-wars (TAM OKUNDU) · yalnız arama özeti: 1914-1918-online (R. Hall) maddesi",
  "ic_not": "CELISKI (tarih): Birleşik savaş başlangıcı: Küre/DİA 8 Ekim 1912 (Karadağ); EBSCO Bulgaristan/Sırbistan/Yunanistan katılımı 18 Ekim 1912 (Karadağ 8 Ekim ayrıca verir); Küre Sırbistan-Bulgaristan 13-14 Ekim. Savaşın yeniden başlaması: EBSCO 30 Ocak 1913 ↔ Küre 3 Şubat 1913. II. Savaş: EBSCO 29 Haziran 1913 ↔ Küre 23 Haziran 1913. Atlas 8 Ekim 1912 (Karadağ) kaynakla uyumlu. Hakem teyidi (üçüncü kaynak) yapılmadı. 1914-1918-online (Hall) okunamadı (bot koruması); Vikipedi kaynak sayılmadı. Edirne'de 225.000 ölü iddiası tek kaynaktan, doğrulanmadı. ALT MUHAREBE ADAYLARI: Kumanova 1912, Kırkkilise/Lüleburgaz 1912, Çatalca 1912-13, Selanik'in teslimi 1912, Yanya kuşatması 1912-13, Edirne kuşatması 1912-13, İşkodra kuşatması, Bregalnica 1913, Kilkis-Lahanas 1913.",
- "zincir": []
+ "zincir": [
+  "sv-kirkkilise-1912"
+ ]
 },
 {
  "id": "sv-i-dunya-savasi-1914",
@@ -466,7 +480,13 @@ window.EKOKUMA_SAVAS_D1_1214 = [
  "kesinlik": "kesin",
  "kaynak": "EBSCO Research Starters, World War I, https://www.ebsco.com/research-starters/diplomacy-and-international-relations/world-war-i (TAM OKUNDU)",
  "ic_not": "Tek kaynak okundu (EBSCO); DİA/Küre I. Dünya Savaşı maddesine erişilemedi (Küre yönlendirmesi başarısız, OKUNMADI); Britannica 403. Okunan kaynakta olmayan ve atlas günüyle doğrulanamayanlar: Avusturya-Macaristan ilanı 28 Temmuz (EBSCO yalnız 29 Temmuz Belgrad bombardımanını verir), İtalya 23 Mayıs 1915, Bulgaristan 14 Ekim 1915 (EBSCO yalnız 1915 der), Karadağ 7 Ağustos, Britanya-Kıbrıs 5 Kasım, Rusya-Osmanlı 2 Kasım, Portekiz 9 Mart 1916, Romanya 27 Ağustos 1916, ABD 6 Nisan 1917 (EBSCO yalnız Şubat 1917 ilişki kesme ve sonbahar kara birlikleri der), Çin 14 Ağustos 1917, Hollanda tarafsızlığı 1 Ağustos: OKUNMADI. Doğrulananlar: Rus seferberliği 30 Temmuz, Almanya-Rusya 1 Ağustos, Almanya-Fransa 3 Ağustos, Japonya 23 Ağustos 1914. Savaş ilanı maddeleri yalnız olay bağıdır. CELISKI: yok (tarih bağımsız teyit bekliyor). ALT MUHAREBE ADAYLARI: Marne 1914, Gelibolu 1915, Verdun 1916, Somme 1916, Caporetto 1917, Yprès, Tannenberg 1914, Jutland 1916.",
- "zincir": []
+ "zincir": [
+  "sv-marne-1914",
+  "sv-somme-1916",
+  "sv-caporetto-1917",
+  "sv-marne-ikinci-1918",
+  "sv-vittorio-veneto-1918"
+ ]
 },
 {
  "id": "sv-ii-dunya-savasi-1939",
@@ -489,7 +509,9 @@ window.EKOKUMA_SAVAS_D1_1214 = [
  "kesinlik": "kesin",
  "kaynak": "EBSCO Research Starters, World War II, https://ebsco.com/research-starters/military-history-and-science/world-war-ii (TAM OKUNDU)",
  "ic_not": "Tek kaynak okundu (EBSCO). Okunan kaynakta GÜN verilen yalnız 7 Aralık 1941 (Pearl Harbor); 1 Eylül, 3 Eylül, 10 Eylül (Kanada), 10 Mayıs 1940 (Hollanda), 10 Haziran 1940 (İtalya), 8 ve 11 Aralık 1941 ilanları ve 9 Ağustos 1945 (SSCB) günü kaynakta yok: OKUNMADI (EBSCO yalnız ay/yıl verir: Eylül 1939, 1940, 1945). Aralık 1941 ilanları (İngiltere 8 Aralık, Almanya-İtalya 11 Aralık) tek kaynaktan doğrulanamadı. Britannica 403, Küre erişilemedi. CELISKI: yok. ALT MUHAREBE ADAYLARI: Polonya 1939, Britanya Muharebesi 1940, Fransa Muharebesi 1940, Barbarossa 1941, Pearl Harbor 1941, Stalingrad 1942-43, Midway 1942, El Alamein 1942, Normandiya 1944, Berlin 1945.",
- "zincir": []
+ "zincir": [
+  "sv-kursk-1943"
+ ]
 },
 {
  "id": "sv-ispanyol-amerikan-savasi-1898",
@@ -881,7 +903,9 @@ window.EKOKUMA_SAVAS_D1_1214 = [
  "kesinlik": "kesin",
  "kaynak": "EBSCO Research Starter 'Italian Wars of Unification' (okundu); EBSCO 'Battle of Solferino' ve 'Napoleon III and Francis Joseph I Meet at Villafranca' (arama özeti, tam okunmadı). TDV doğrudan 403.",
  "ic_not": "Okunan EBSCO sayfasında Villafranca ve Zürih ayrıntısı YOK (arama özeti: Villafranca 11 Temmuz, Zürih 10 Kasım 1859). Atlas günü 29 Nisan 1859 EBSCO ile aynı (savaş ilanı). Solferino rakamı iki sayfada farklı verilmiş olabilir: EBSCO italyan sayfasında Avusturya 22.000; arama özeti (Solferino sayfası) 2.292 ölü + 8.638 yaralı + 10.807 kayıp/esir (toplam ≈21.700) — yaklaşık uyumlu; CELISKI yok. ALT MUHAREBE ADAYLARI: Montebello, Palestro, Magenta (4 Haziran), Solferino (24 Haziran).",
- "zincir": []
+ "zincir": [
+  "sv-solferino-1859"
+ ]
 },
 {
  "id": "sv-java-savasi-1825",

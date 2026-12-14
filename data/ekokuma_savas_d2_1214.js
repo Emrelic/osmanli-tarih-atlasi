@@ -1,5 +1,5 @@
 // ============================================================================
-// EK OKUMA — SAVAŞ KARTLARI D2 (14 Aralık 2026) — 51 kart, savas-hikayesi
+// EK OKUMA — SAVAŞ KARTLARI D2 (14 Aralık 2026) — 103 kart, savas-hikayesi
 // AD ALANI: yalnız window.EKOKUMA_SAVAS_D2_1214. index.html / js/app.js'e DOKUNULMADI; yükleyici satırı KASA'ya borçtur.
 // Hepsi yayin_adayi:false (canlıda gizli). Kaynak durumu ve çelişkiler her kartın ic_not alanında, CELISKI-DEFTERI.md'de.
 // ============================================================================
@@ -777,6 +777,822 @@ window.EKOKUMA_SAVAS_D2_1214 = [
  "kesinlik": "tartismali",
  "kaynak": "Arama özeti (gövde OKUNMADI): giustiniani.info/ponza.html (İtalyanca); historiarum.es (Galán Tendero, La batalla de Ponza); ponzaracconta.it (yerel tarih); kiddle ve Grokipedia kaynak sayılmadı.",
  "ic_not": "ZAYIF KART: sayılar tutarsız; İtalyan/İspanyolca makaleler gövdeden okunmadı (okunursa çift teyit mümkün). CELISKI: ittifakın tarihi 1435-10 ↔ 1436. Gün tutarlı.",
+ "zincir": []
+},
+{
+ "id": "sv-suzdal-1445",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Suzdal 1445: Moskova Büyük Knezi neden Tatarlara esir düştü?",
+ "olay": [
+  "1445-07-07|Suzdal"
+ ],
+ "kisa": "1445'te Suzdal'da Moskova Büyük Knezi II. Vasili Tatar kuvvetlerine esir düştü; ağır bir fidyeyle serbest kaldı.",
+ "metin": "■ NE ZAMAN / NEREDE — 1445, Suzdal çevresi (Kuzeydoğu Rus toprakları); saha çatışması. Kaynak yalnız yılı verir.\n\n■ TARAFLAR — Moskova Knezliği ↔ Kazan'da ayrı bir Tatar devleti kurmuş Ulug-Mahmed'in Tatarları.\n\n■ KOMUTANLAR — Moskova tarafında II. Vasili. Kaynak Tatar saha komutanının adını vermez.\n\n■ KUVVET VE KAYIP — kaynakta sayı bulunamadı.\n\n■ SEBEP — Ulug-Mahmed'in Tatarları Nijni Novgorod'u almış ve Moskova çevresini akınla vurmuştu; Vasili çatışmaya zorlandı.\n\n■ SEYİR — Vasili Suzdal'da çatışmaya girdi ve Orda'ya esir alındı.\n\n■ SONUÇ — Büyük bir fidye ödenerek serbest kaldı (tutar kaynakta yok). Şemyaka fidyeyi bahane edip Vasili'nin hanın kuklası olduğunu yaydı; Kasım ve Yakub adlı Tatar prensleri Vasili'nin 1447'deki dönüşünü Tatar orduları ile destekledi.\n\n■ HARİTADA — Kazan Hanlığı'nın Moskova'ya karşı kazandığı bu yenilgi, Rus iç savaşı (1425-1462) bağlamında kronolojideki Suzdal maddesine bağlanır.",
+ "kesinlik": "tartismali",
+ "kaynak": "okundu: EBSCO Research Starters, 'Russian Civil War of 1425-1462' (John D. Windhausen, 2019), 'Action' bölümü https://www.ebsco.com/research-starters/history/russian-civil-war-1425-1462/ ; yalnız arama özeti (okunmadı): MANAS Sosyal Araştırmalar Dergisi 2026/15(2) (Kazan'ın Suzdal'da Moskova'yı yendiği iddiası).",
+ "ic_not": "Tek tam sayfa (EBSCO) okundu; sayfada Suzdal için yalnız YIL var: atlasın 07-07 günü okunmadı ve doğrulanmadı (atlas günü dayanak değildir). Kaynak 'Mamutek'i anmaz, Kazan hanının adı Ulug-Mahmed (Ulugh Muhammad) olarak geçer; oğlu Mahmed tarafından öldürüldüğü yazılır. Rusya 1918'e dek Jülyen kullandığından gün çevrimi ayrıca gerekir. Çift teyit yok.",
+ "zincir": []
+},
+{
+ "id": "sv-aibar-1451",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Aibar 1451: Viana Prensi Carlos babasının eline nasıl düştü?",
+ "olay": [
+  "1451-10-23|Aibar"
+ ],
+ "kisa": "Navarra iç savaşında Aibar çarpışmasında Viana Prensi Carlos ve konetabl Luis de Beaumont esir düştü; Beaumontlar yenildi.",
+ "metin": "■ NE ZAMAN / NEREDE — 1451 sonbaharı, Aibar (Navarra). Gün tek zayıf kaynaktan (23 Ekim); doğrulanmadı.\n\n■ TARAFLAR — Beaumont (Beaumonteses) hizbi, Viana Prensi Carlos'un yanında ↔ Agramont hizbi, babası Aragon Kralı II. Juan'ın yanında.\n\n■ KOMUTANLAR — Prens Carlos ve konetabl Luis de Beaumont; karşı tarafta II. Juan'ın taraftarları (saha komutan adları okunmadı).\n\n■ KUVVET VE KAYIP — kaynakta sayı bulunamadı.\n\n■ SEBEP — 1441'de Kraliçe Blanca'nın ölümünden sonra II. Juan tacı oğluna bırakmadı; Carlos Kastilya desteği aldı ve savaş büyüdü. Eylül 1451'de Kastilya ordusu Navarra'yı boşalttı.\n\n■ SEYİR — İki hizbin birlikleri Aibar'da çarpıştı; Prens ile Luis de Beaumont tutsak alındı.\n\n■ SONUÇ — Carlos babasıyla 24 Mayıs 1453'te Zaragoza'da anlaştı (arama özeti); savaş 1451-1455 ya da 1464'e dek uzatılarak tarihlenir.\n\n■ HARİTADA — Navarra'daki iç savaşın Aragon Kralı lehine ilk büyük dönüşü; sınır değişimi kaynakta yok.",
+ "kesinlik": "tartismali",
+ "kaynak": "YALNIZ ARAMA ÖZETİ (gövde okunmadı): Real Academia de la Historia, DBE 'Carlos de Trastámara' (dbe.rah.es/biografias/14405/carlos; sayfa açılamadı), uvadoc.uva.es Edad Media makalesi 'Nombre del enemigo: violencia agramonteses/beaumonteses' (erişim reddedildi), dialnet/core.ac.uk PDF'leri (okunamadı). Gün için bir çocuk ansiklopedisi (Kiddle) çıktı: kaynak sayılmadı.",
+ "ic_not": "ZAYIF KART: tam sayfa gövde okunamadı (RAH yönlendirmesi içeriksiz, uvadoc 'Access Denied', core.ac.uk 403, dialnet soket hatası). 23 Ekim günü yalnız zayıf bir popüler kaynakta; akademik teyit yok. Savaşın bitiş yılı kaynaklarda 1455 ↔ 1464. CELISKI: iç savaşın sonu 1455 ↔ 1464 (arama özetinde iki farklı kaynak, okunmadı).",
+ "zincir": []
+},
+{
+ "id": "sv-towton-1461",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Towton 1461: kar fırtınasında İngiltere'nin en kanlı savaşı nasıl kazanıldı?",
+ "olay": [
+  "1461-03-29|Towton"
+ ],
+ "kisa": "29 Mart 1461'de York ordusu kar fırtınası altında Lancaster ordusunu bozdu; IV. Edward tahtını sağlamlaştırdı.",
+ "metin": "■ NE ZAMAN / NEREDE — 29 Mart 1461, York'un ~10 mil güneyi, Towton ('Kanlı Çayır'); kaynak günü Pazar ve yoğun kar fırtınası olarak anar. Meydan muharebesi.\n\n■ TARAFLAR — York hanedanı (IV. Edward) ↔ Lancaster hanedanı (VI. Henry adına).\n\n■ KOMUTANLAR — Kral IV. Edward ↔ III. Somerset Dükü Henry Beaufort.\n\n■ KUVVET VE KAYIP — Kaynağa göre ~16.000 York, ~18.000 Lancaster. Ölü: çağdaş anlatılarda 9.000-28.000; kaynak bunları büyük olasılıkla abartılı sayar.\n\n■ SEBEP — Kral ilan edilen Edward tahtı için Lancaster ordusuna karşı yürüdü.\n\n■ SEYİR — Lancaster okları rüzgâra karşı atıldığından kısa düştü, York okçuları ağır zarar verdi; ~2 saat süren yakın dövüşte Edward en önde savaştı; akşam York süvari hücumu hatları kırdı, kaçanlar nehre sıkıştı.\n\n■ SONUÇ — York zaferi; VI. Henry ve Kraliçe Margaret kaçtı; Edward'ın meşruiyeti güçlendi.\n\n■ HARİTADA — Kronolojideki 1461 maddesi; sınır değil hanedan el değişimi.",
+ "kesinlik": "tartismali",
+ "kaynak": "okundu: EBSCO Research Starters, 'Battle of Towton' https://www.ebsco.com/research-starters/military-history-and-science/battle-towton ; yalnız arama özeti: luminarium.org (gün: Palm Sunday), Vikipedi Talk (kaynak sayılmadı).",
+ "ic_not": "Tek tam sayfa okundu (EBSCO); ölü sayısı kaynağın kendisince güvenilmez. Gün Jülyen (1582 öncesi, kaynak günü yazıldı). Bir tartışma sayfası 29 Mart 1461'in Cuma olduğunu öne sürer, EBSCO Pazar der: gün haftanın günü kaynak çelişkisi (akademik kaynakla çözülmedi). 'En kanlı' iddiası tek kaynakta. Çift teyit yok.",
+ "zincir": []
+},
+{
+ "id": "sv-toro-1476",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Toro 1476: Kastilya veraset savaşında Portekiz Kralı neden geri çekildi?",
+ "olay": [
+  "1476-03-01|Toro"
+ ],
+ "kisa": "1 Mart 1476'da Toro'da Portekiz Kralı V. Afonso ile Kastilya (İsabel-Fernando) kuvvetleri çarpıştı; sonuç Kastilya lehine yorumlanır.",
+ "metin": "■ NE ZAMAN / NEREDE — 1 Mart 1476, Toro (Zamora yakını, Kastilya); saha çatışması.\n\n■ TARAFLAR — Portekiz Kralı V. Afonso (yeğeni Juana'nın hakkını savunuyor) ↔ Kastilya'da İsabel ve Fernando.\n\n■ KOMUTANLAR — V. Afonso ↔ Fernando (kaynak sayfada Toro için komutan adlandırmaz; Fernando'nun adı arama özetinden).\n\n■ KUVVET VE KAYIP — Toro için sayı bulunamadı. Aynı kaynak yalnız 1475 Afonso istila ordusunu verir: 5.000 süvari, 15.000 piyade ve kuşatma topçusu.\n\n■ SEBEP — IV. Henry'nin 1474'te ölümünden sonra tahtı Juana ile İsabel arasında paylaşamama.\n\n■ SEYİR — Afonso'nun Burgos ilerleyişi tıkandı, Ocak 1476'da Burgos Fernando'ya geçti; İsabel'in akıncıları Portekiz sınırını vurdu; Toro'da çarpışma oldu.\n\n■ SONUÇ — Kaynak 'kesin Kastilya zaferi' der; Zamora düştü, Afonso ve Juana Portekiz'e döndü; savaş 1479 Alcáçovas Antlaşması ile bitti.\n\n■ HARİTADA — Kronolojideki Toro maddesi Kastilya'da İsabel'in hâkimiyetini gösterir.",
+ "kesinlik": "tartismali",
+ "kaynak": "okundu: EBSCO Research Starters, 'Castilian War of Succession' https://www.ebsco.com/research-starters/history/castilian-war-succession/ ; yalnız arama özeti: EBSCO 'Ferdinand II and Isabella I', Encyclopedia.com 'Alfonso V (king of Portugal)'.",
+ "ic_not": "Tek tam sayfa. Gün (1 Mart) tek sayfada. CELISKI: sonuç yorumu — okunan EBSCO 'kesin Kastilya zaferi' ↔ arama özetinde başka bir EBSCO girdisi 'manevra zaferi; galibi tartışmalı' (o girdi okunmadı). Atlas başlığı 'İsabel tarafı üstün geldi' okunan sayfayla uyumlu. Kayıp sayısı bulunamadı.",
+ "zincir": []
+},
+{
+ "id": "sv-ravenna-1512",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Ravenna 1512: topçu meydan muharebesini nasıl belirledi, galip neden kazanmadı?",
+ "olay": [
+  "1512-04-11|Ravenna"
+ ],
+ "kisa": "11 Nisan 1512'de Ravenna'da Fransızlar Kutsal Birlik ordusunu topçuyla bozdu ama komutanları Gaston de Foix öldü; zafer 'pirus' kaldı.",
+ "metin": "■ NE ZAMAN / NEREDE — 11 Nisan 1512 (Paskalya Pazarı), Ravenna yakını, Ronco Nehri; meydan muharebesi.\n\n■ TARAFLAR — Fransa (XII. Louis; Alman paralı ve İtalyan birlikleri) ↔ Kutsal Birlik (Papa II. Julius, İspanya).\n\n■ KOMUTANLAR — Gaston de Foix ↔ Ramon de Cardona; Pedro Navarro Cardona'nın siperlerini tasarladı.\n\n■ KUVVET VE KAYIP — Kaynağa göre Birlik ~16.000 (14.000 piyade, 2.000 zırhlı süvari), ~30 ağır top + 200 küçük top; Fransa ~21.000 (~1.500 süvari), 55 top. Fransız ölü ~4.500; Birlik kaybı bunun en az iki katı.\n\n■ SEBEP — Julius II'nin Fransa müttefiki Ferrara'nın birkaç kasabasını işgali; Louis de Foix'u İtalya'ya gönderdi.\n\n■ SEYİR — Cardona siperlerde bekledi; ~2 saat topçu düellosu; Fransız topları Birliğin yanını eğik ateşe tuttu, Cardona hücum emri verdi, Fransız süvarisi arkadan vurdu, piyade çöktü; de Foix geç saatte öldü.\n\n■ SONUÇ — Fransız zaferi ama La Palice Milano'ya, sonra Fransa'ya çekildi; 1512 sonunda Milano dâhil çoğu yer kaybedildi.\n\n■ HARİTADA — Kronolojideki Ravenna maddesi; sınır sonradan değişti (Milano kaybı).",
+ "kesinlik": "tartismali",
+ "kaynak": "okundu: EBSCO Research Starters, 'Battle of Ravenna' https://www.ebsco.com/research-starters/history/battle-ravenna/ (Ferrara topçusu konusuna değinmiyor).",
+ "ic_not": "Tek tam sayfa. Atlas başlığındaki 'Ferrara topçusunun belirleyici rolü' okunan sayfada YOK (sayfa yalnız Fransız topçusunu ve Ferrara'nın işgalini anar); Ferrara topçusu iddiası bu okumada doğrulanmadı. Bir Encyclopedia.com girdisi Mart 1512 der (arama özeti), EBSCO 11 Nisan: 11 Nisan seçildi. De Foix'un ölüm biçimi kaynaklarda farklıdır (sayfa belirtir).",
+ "zincir": [
+  "sv-italya-savaslari-1494"
+ ]
+},
+{
+ "id": "sv-flodden-1513",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Flodden 1513: İskoç Kralı IV. James neden sınırı geçti ve savaşta öldü?",
+ "olay": [
+  "1513-09-09|Flodden"
+ ],
+ "kisa": "9 Eylül 1513'te Flodden'da Surrey Kontu'nun İngiliz ordusu İskoçları bozdu; IV. James ve İskoç soylularının büyük kısmı öldü.",
+ "metin": "■ NE ZAMAN / NEREDE — 9 Eylül 1513, Flodden Tepesi, Tweed yakını, Kuzey İngiltere; meydan muharebesi.\n\n■ TARAFLAR — İngiltere (VIII. Henry; naip Aragonlu Catherine) ↔ İskoçya (Fransa ile 'Auld Alliance').\n\n■ KOMUTANLAR — Thomas Howard, Surrey Kontu ↔ Kral IV. James.\n\n■ KUVVET VE KAYIP — Kaynak ordu büyüklüğü vermez. Ölü: kral, 12 kont, St Andrews başpiskoposu, 2 piskopos, 2 başrahip, 13 küçük kont, 14 lord ve çok sayıda şövalye; İngiliz kaybı yazılmaz. Arama özeti (okunmadı): bir EBSCO makalesi ~10.000 İskoç / ~4.000 İngiliz; Vikipedi 5.000-14.000 / 1.500-1.700 (kaynak sayılmaz).\n\n■ SEBEP — VIII. Henry Fransa ile savaştaydı; 11 Ağustos 1513'te İskoç haberci meydan okudu, James Papa'nın uyarısına rağmen büyük orduyla sınırı geçti.\n\n■ SEYİR — Surrey ordusu ~3 saatte sahayı aldı: iki İskoç kanadı, sonra kralın bulunduğu merkez yok edildi; kalanlar karanlıkta çekildi.\n\n■ SONUÇ — James öldü, oğlu V. James naip Margaret Tudor ile tahta çıktı; İskoçya Fransa yanlısı kaldı.\n\n■ HARİTADA — Sınır değişmedi; siyasi olay.",
+ "kesinlik": "tartismali",
+ "kaynak": "okundu: EBSCO Research Starters, 'Battle of Flodden' (Pamela M. Gross, 2019) https://ebsco.com/research-starters/military-history-and-science/battle-flodden ; yalnız arama özeti: EBSCO dergi makalesi (ebsco.com/articles/.../battle-of-flodden), Scotsman, Vikipedi (kaynak değil).",
+ "ic_not": "Tek tam sayfa. Toplam kayıp sayısı sayfada yok; aralıklar yalnız arama özetinde. Sayfa Catherine of Aragon'u 'komutan' sayar (naip) ve ceketin Henry'ye gönderilmesini efsane olarak anar (efsane etiketi). Gün tek kaynakta.",
+ "zincir": []
+},
+{
+ "id": "sv-marignano-1515",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Marignano 1515: İsviçreli piyade neden iki günde bozuldu?",
+ "olay": [
+  "1515-09-13|Marignano"
+ ],
+ "kisa": "13-14 Eylül 1515'te Marignano'da I. François İsviçre piyadesini yenip Milano'yu geri aldı; İsviçre barış yaptı ve tarafsızlık yoluna girdi.",
+ "metin": "■ NE ZAMAN / NEREDE — 13-14 Eylül 1515, Marignano (bugün Melegnano), Milano'nun ~16 km güneydoğusu; iki günlük meydan muharebesi.\n\n■ TARAFLAR — Fransa (+ Venedik) ↔ Papalık müttefiki İsviçre kantonları, Milano'yu savunuyor.\n\n■ KOMUTANLAR — Kral I. François; Venedik tarafında Bartolomeo d'Alviano ↔ İsviçre kaptanları (Kardinal Schiner ve Zwingli de orada).\n\n■ KUVVET VE KAYIP — Kaynağa göre Fransa ~8.000 Fransız piyade, 23.000 Landsknecht, 2.500 zırhlı süvari, 72 ağır top; İsviçre ~19.000, 4.000'i ayrılınca ~15.000 piyade, 300 süvari, 8 küçük top. Kayıp: kesin sayı bilinmez; 16.500 mezar parası (yazar abartılı sayar); İsviçre kaybı daha büyük, 100'den fazla Fransız asilzade öldü.\n\n■ SEBEP — François Ravenna sonrası Fransa'nın Milano'yu ve itibarını geri istedi.\n\n■ SEYİR — İsviçreliler ilk Fransız piyade hattını yardı ama Landsknecht ve süvari karşı hücumu durdurdu, gece yarısına dek sürdü; ikinci gün topçu ve süvariyle yavaşladılar, Alviano'nun Venedikliler gelince çekildiler.\n\n■ SONUÇ — Milano teslim oldu; 10 kanton barış kabul etti (İsviçre tarafsızlığının başı); Papa X. Leo ile Bologna görüşmesi.\n\n■ HARİTADA — Milano Dükalığı Fransa'ya geçti.",
+ "kesinlik": "tartismali",
+ "kaynak": "okundu: EBSCO Research Starters, 'Battle of Marignano' (Frederic J. Baumgartner, 2022) https://www.ebsco.com/research-starters/history/battle-marignano/",
+ "ic_not": "Tek tam sayfa. Kayıp rakamı yazarın kendi uyarısıyla belirsiz. Atlas günü 13 Eylül savaşın birinci günüdür; savaş 13-14 sürdü.",
+ "zincir": [
+  "sv-italya-savaslari-1494"
+ ]
+},
+{
+ "id": "sv-camollia-1526",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Camollia 1526: Siena Papalık destekli saldırıyı nasıl püskürttü?",
+ "olay": [
+  "1526-07-25|Camollia"
+ ],
+ "kisa": "25 Temmuz 1526'da Siena'da sürgündeki Noveschi hizbinin Papalık ve Fransa destekli saldırısı Camollia Kapısı'nda püskürtüldü.",
+ "metin": "■ NE ZAMAN / NEREDE — 25 Temmuz 1526, Siena, Camollia Kapısı önü; kent saldırısı.\n\n■ TARAFLAR — Siena'nın Libertini hizbi (imparator yanlısı) ↔ Noveschi hizbi ve onu destekleyen Papa VII. Clemens ile Fransa Kralı I. François (Cognac Ligi bağlamı).\n\n■ KOMUTANLAR — kaynakta adlandırılmadı. Treccani biyografileri Claudio Tolomei'nin Papalık milisini desteklediğini, Biringuccio'nun Camollia'da topçu yönettiğini söyler (hangi tarafta olduğu belirsiz).\n\n■ KUVVET VE KAYIP — kaynakta sayı bulunamadı.\n\n■ SEBEP — Pavia sonrası (1525) kurulan halk hükümetini Noveschi hizbi, Papa ve Fransa desteğiyle devirmeye çalıştı.\n\n■ SEYİR — Askerî saldırı Camollia önünde geri püskürtüldü; ayrıntı kaynakta yok.\n\n■ SONUÇ — Papalık ordusu yenildi, Tolomei sürüldü; Siena son halk hükümetiyle (1525-30) kaldı; ay sonunda Milano imparatorun elindeydi.\n\n■ HARİTADA — Siena Cumhuriyeti'nin bağımsızlığı korundu.",
+ "kesinlik": "tartismali",
+ "kaynak": "okundu (kısa): Treccani Enciclopedia Machiavelliana, 'Siena' https://www.treccani.it/enciclopedia/siena_(Enciclopedia-machiavelliana)/ ; yalnız arama özeti: Treccani Dizionario Biografico 'Claudio Tolomei' ve Enciclopedia Italiana 'Vannoccio Biringuccio', 'Clemente VII' (gövde okunmadı).",
+ "ic_not": "ZAYIF KART: tek kısa ansiklopedi paragrafı okundu; muharebe için ayrı çalışma bulunamadı. Gün (25 Temmuz) Treccani'de var; komutan, kuvvet, kayıp ve seyir okunmadı/bulunamadı. Atlas başlığı 'küçük cumhuriyet Papalık ordusunu yendi' sayfayla uyumlu; Florentia'nın rolü kaynakta açık değil.",
+ "zincir": [
+  "sv-italya-savaslari-1494"
+ ]
+},
+{
+ "id": "sv-hanuva-1527",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Hânüvâ 1527: Bâbür arabalarla ve toplarla Racput birliğini nasıl yendi?",
+ "olay": [
+  "1527-03-16|Hânüvâ"
+ ],
+ "kisa": "Mart 1527'de Hânüvâ'da Bâbür, arabalı savunma hattı, top ve tüfekle Mevar Râcâsı Rânâ Sângâ'nın Racput ittifakını bozdu.",
+ "metin": "■ NE ZAMAN / NEREDE — 17 Mart 1527 (EBSCO; atlas 16 Mart), Hânüvâ (Khānua), Âgra'nın ~50 mil batısı, Racastan; meydan muharebesi.\n\n■ TARAFLAR — Bâbür'ün Mağol-Türk ordusu ↔ Mevar Râcâsı Sângâ'nın Racput birliği.\n\n■ KOMUTANLAR — Bâbür ↔ Rânâ Sângâ.\n\n■ KUVVET VE KAYIP — Kaynağa göre Sângâ 800.000 asker ve 500 savaş fili (abartılı görünür); Bâbür'ün ordusu 'bilinmiyor ama çok daha küçük'. Arama özeti: Encyclopedia.com Bâbür'ün hatıralarına dayanıp Racput >100.000 / ~1.000 fil, Bâbür ~10.000 verir (gövde okunmadı). Kayıp: kaynakta sayı bulunamadı.\n\n■ SEBEP — Birinci Pânipat sonrası Bâbür'ün Kuzey Hindistan'da rakip güç olması.\n\n■ SEYİR — Bâbür deri iplerle bağlı arabalardan, top ve tüfekçilerden savunma hattı kurdu; Racput hücumları ateşle dağıldı; ~3 saat sonra yedekler hattın boşluklarından Racput merkezine vurdu; Sângâ yaralanıp alandan çıkarıldı.\n\n■ SONUÇ — Bâbür zaferi; Sângâ yıl içinde öldü (belki yaralarından).\n\n■ HARİTADA — Bâbürlü hâkimiyeti Âgra çevresinden Racastan eşiğine kadar sağlamlaştı.",
+ "kesinlik": "tartismali",
+ "kaynak": "okundu: EBSCO Research Starters, 'Battle of Khānua' https://www.ebsco.com/research-starters/military-history-and-science/battle-khanua/ ; yalnız arama özeti: Encyclopedia.com 'Babar the Conqueror'.",
+ "ic_not": "CELISKI: gün 16 Mart (atlas; arama özetinde bir kaynak) ↔ 17 Mart (okunan EBSCO). Ayrıca arama özetinde bir EBSCO girdisi 'Şubat 1527' der. 17 Mart okunduğundan kartta seçildi; atlas 03-16 gününü teyit için akademik ikinci kaynak gerekir. Sângâ'nın ölümü: yaralardan ↔ zehirlenme (arama özeti, tartışmalı). Rakam abartısı kaynağın kendi uyarısı.",
+ "zincir": []
+},
+{
+ "id": "sv-simbra-kure-1529",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Şimbra Kure 1529: Ahmed Gran Habeş soylu ordusunu nasıl yok etti?",
+ "olay": [
+  "1529-03-09|Şimbra Kure"
+ ],
+ "kisa": "Mart 1529'da Şimbra Kure'de Adal'ın Ahmed Gran'ı daha büyük Habeş ordusunu yenip Lebna Dengel'i kendi ülkesinde kaçak bıraktı.",
+ "metin": "■ NE ZAMAN / NEREDE — 7 Mart 1529 (EBSCO; atlas 9 Mart), Şimbra Kure, Şeva platosu, Habeş İmparatorluğu; meydan muharebesi.\n\n■ TARAFLAR — Adal Sultanlığı (Ahmed Gran) ↔ Hristiyan Habeş İmparatorluğu.\n\n■ KOMUTANLAR — Ahmed Gran (Ahmad ibn Ibrahim al-Ghazi) ↔ İmparator Lebna Dengel.\n\n■ KUVVET VE KAYIP — Gran'ın ordusu daha küçük, Dengel 'çok daha büyük' ordu; kaynakta kesin sayı yok. Gran tarafı >5.000 kayıp; Hristiyan kayıp sayısı yok ama askerî-siyasi seçkinlerin çoğu yok edildi.\n\n■ SEBEP — Gran 1527'de cihat ilan edip Yifat, Dawaro, Fatagar, Hadiyya ve Bali'yi aldı; Dengel sınırda karşılamadı.\n\n■ SEYİR — Dengel Şeva'ya kadar bekledi; bir dizi çarpışma Şimbra Kure'de kesin çarpışmaya vardı.\n\n■ SONUÇ — Müslüman zaferi; Dengel kaçak düştü, Gran Amhara, Lasta ve Tigray'a ilerledi; kaynağa göre Hristiyan Habeş'in kuzeydoğu Afrika hegemonyası bitti.\n\n■ HARİTADA — Habeş'in orta kesimi Adal elinde.",
+ "kesinlik": "tartismali",
+ "kaynak": "okundu: EBSCO Research Starters, 'Battle of Shimbra-Kure' (Sishagne, 2022) https://www.ebsco.com/research-starters/history/battle-shimbra-kure/ ; yalnız arama özeti: Encyclopedia.com 'Ahmad ibn Ibrahim al-Ghazi' (Osmanlı topçusu/kibrit tüfekli birlik vurgusu).",
+ "ic_not": "CELISKI: gün 7 Mart 1529 (okunan EBSCO; arama özetinde de 7 Mart) ↔ atlas 9 Mart. Tek tam sayfa; ikinci akademik kaynak okunmadı. Osmanlı silahlı yardımının payı arama özetinde (tam metin okunmadı), TDV/DİA maddesi okunmadı. Çift teyit yok.",
+ "zincir": []
+},
+{
+ "id": "sv-enderta-1562",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Enderta 1562: Osman Paşa ateşli silahlarla Habeş Kralı Minas'ı nasıl bozdu?",
+ "olay": [
+  "1562-04-20|Enderta"
+ ],
+ "kisa": "20 Nisan 1562'de Özdemiroğlu Osman Paşa, yerli Habeş kuvvetleriyle birlikte Enderta'da Kral Minas'ı yendi; ateşli silahlar etkili oldu.",
+ "metin": "■ NE ZAMAN / NEREDE — 20 Nisan 1562, Enderta (Güney Tigre), Habeşistan; saha muharebesi.\n\n■ TARAFLAR — Osmanlı Habeş Eyaleti (Osman Paşa) + ona katılan Habeş kuvvetleri ↔ Habeş Kralı Minas.\n\n■ KOMUTANLAR — Özdemiroğlu Osman Paşa ↔ Kral Minas (1559-1563).\n\n■ KUVVET VE KAYIP — kaynakta sayı bulunamadı.\n\n■ SEBEP — Osman Paşa babası Özdemir Paşa'nın ölümünden sonra kaybedilen yerleri geri almaya çalıştı; Deniz eyaletleri hâkimi Yeşhak ile Minas arasındaki çekişmeden yararlandı (1561 Temmuz'da Minas Yeşhak'ı Wagara'da yenmişti).\n\n■ SEYİR — Portekiz kaynaklarına göre Debarva ve çevresi Ocak 1562'de Osmanlı eline geçti; Osman Paşa Habeş kuvvetlerinin yardımıyla Enderta'da Minas'ı büyük bozguna uğrattı, zaferde ateşli silahlardan yararlandı.\n\n■ SONUÇ — Osman Paşa Habeşistan'da Katolik misyonerliğin yayılmasını önlemeye çalıştı; Minas 1563'te öldü.\n\n■ HARİTADA — Debarva çevresi (Tigre) Osmanlı eyaletinin etki alanına girdi.",
+ "kesinlik": "tartismali",
+ "kaynak": "okundu: Reyhan Şahin Allahverdi, 'Kızıldeniz'de Osmanlı Hâkimiyeti: Özdemiroğlu Osman Paşa'nın Habeşistan Beylerbeyliği (1561-1567)', The Studies of the Ottoman Domain, 3/5, Ağustos 2013, https://dergipark.org.tr/tr/download/article-file/113483 (Enderta paragrafı; makale Orhonlu'ya dayanır).",
+ "ic_not": "Tek tam makale okundu; gün (20 Nisan 1562) makalede açık. Aynı tarihi arama özetinde bir Vikipedi aynası da verir (kaynak sayılmadı). Makalede Osman Paşa'nın görev yılları 1561-67, bazı kaynaklarda 1555-62: tarih aralığı çelişkisi (Özdemir Paşa'nın ölümü 1559 ↔ 1560 ↔ 1561). Sayı ve kayıp yok. Çift teyit yok.",
+ "zincir": []
+},
+{
+ "id": "sv-haldigati-1576",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Haldigâtî 1576: Mahârânâ Pratap Bâbürlü ordusuna karşı kazandı mı, kaybetti mi?",
+ "olay": [
+  "1576-01-01|Haldigâtî"
+ ],
+ "kisa": "21 Haziran 1576'da Haldigâtî geçidinde Akbar'ın Râcâ Man Singh komutasındaki ordusu Mevar'ın Mahârânâ Pratap'ını yendi; ama Pratap'ı yakalayamadı ve Mevar'ı alamadı.",
+ "metin": "■ NE ZAMAN / NEREDE — 21 Haziran 1576 (iki ordu 18 Haziran'da hizalandı), Haldigâtî geçidi ve Raktalalai ovası, Mevar; meydan muharebesi.\n\n■ TARAFLAR — Bâbürlü ordusu (çok sayıda Racput dahil) ↔ Mevar Mahârânâsı Pratap Singh; Pratap'ın yanında Afgan soylular ve Bhil okçular.\n\n■ KOMUTANLAR — Amber Râcâsı Man Singh ↔ Pratap Singh.\n\n■ KUVVET VE KAYIP — Kaynağa göre Pratap ~3.000 atlı, 2.000 Bhil okçu, 100 fil; Man Singh ~5.000 asker, fil ve top. Kayıp sayısı kaynakta yok.\n\n■ SEBEP — Çittor'un son düşüşü (1568) sonrası Mevar'ın Bâbürlü hâkimiyetini reddi; Pratap 1572'de Mevar yöneticisi oldu.\n\n■ SEYİR — Pratap sabah savunma mevzisinden çıkıp Bâbürlü öncüsünü geri attı; Bâbürlü sağ kanat onu açık ovaya çekti; merkez kilitlendi; çatışma öğlene doğru bitti; kral kıyafetini giyen Jhala Bida öldü, Pratap kaçtı.\n\n■ SONUÇ — Kaynak 'teknik olarak Bâbürlü zaferi' der; Gogonda'daki Bâbürlüler Bhil akınlarıyla sıkıştı, Man Singh Eylül'de Ajmer'e çekildi; Mevar 1617'ye dek alınamadı.\n\n■ HARİTADA — Mevar ayakta kaldı.",
+ "kesinlik": "tartismali",
+ "kaynak": "okundu: Encyclopedia.com, 'Mogul Conquest of India (1526-1707)' (Gale Encyclopedia of World History: War) https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/mogul-conquest-india-1526-1707 ; okundu (yalnız özet sayfası): Korhan Kaya, 'Maharana Pratap ve Haldighati Savaşı', AÜ DTCF Dergisi 53(2), 2013, 365-376 (dergipark.org.tr/en/pub/dtcfdergisi/issue/66786/1048542).",
+ "ic_not": "ATLAS DÜZELTME ÖNERİSİ: atlas günü 1576-01-01 yılbaşı yer tutucusu; okunan kaynak 21 Haziran 1576 verir. Sonuç yorumu tartışmalıdır: 'teknik Bâbürlü zaferi' (Encyclopedia.com) ↔ Kaya 2013 özeti Bâbür ordusunun geri püskürtüldüğünü yazar (milliyetçi çerçeve). Kaya makalesinin PDF gövdesi okunamadı. Çift teyit yok.",
+ "zincir": []
+},
+{
+ "id": "sv-addi-karro-1579",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Addi Karro 1579: Osmanlı Habeş Eyaleti Sarsa Dengel'e neden yenildi?",
+ "olay": [
+  "1579-01-01|Addi Karro"
+ ],
+ "kisa": "1579'da Habeş Kralı Sarsa Dengel Addi Karro'da Beylerbeyi Ahmed Paşa'nın ordusunu bozdu; Ahmed Paşa öldü, Debarva ve Arkiko kaybedildi.",
+ "metin": "■ NE ZAMAN / NEREDE — 1579 (kaynak yalnız yıl verir), Addi Karro (Addı Qarro) çevresi, Tigre/Habeş Eyaleti; saha muharebesi.\n\n■ TARAFLAR — Osmanlı Habeş Eyaleti ↔ Habeş Krallığı.\n\n■ KOMUTANLAR — Habeş Beylerbeyi Ahmed Paşa ↔ Kral Sarsa Dengel.\n\n■ KUVVET VE KAYIP — kaynakta toplam sayı yok; Ahmed Paşa 500 askeriyle öldü.\n\n■ SEBEP — Ahmed Paşa Debrava'yı geri alıp surlar ve saray yaptırmıştı; Habeş Portekiz'den yardım istemişti. İstanbul'dan yardım talebi ciddiye alınmadı; Yemen'den 200 asker gelmeden Dengel hızlı saldırdı.\n\n■ SEYİR — Dengel Addi Karro'da Ahmed Paşa'nın ordusuna saldırdı; Osmanlı donanmasında panik çıktı, çabaya rağmen Habeş kralı kazandı.\n\n■ SONUÇ — Dengel Arkiko ve Debrava'yı geri aldı, Osmanlı'nın cami, medrese ve surlarını yıktı; Harar emirliği Osmanlı ile iş birliği yapınca ilerleyemedi. Aralık 1579'da Hızır Paşa atandı ve Masavva-Arkiko'yu geri aldı (Debrava hariç).\n\n■ HARİTADA — Osmanlı Habeş Eyaleti'nin Tigre içlerindeki (Debrava çevresi) toprakları kaybedildi.",
+ "kesinlik": "tartismali",
+ "kaynak": "okundu: Aydın Özkan, 'XVI. Yüzyıl Osmanlı-Habeş Eyaleti ve Hüdaverdi Paşa'nın (1587-1592) Beylerbeyliği Dönemi', ESAM Ekonomik ve Sosyal Araştırmalar Dergisi 4/2, 2023, s. 123-144 (s.130) https://dergipark.org.tr/en/download/article-file/3369360 (makale Orhonlu 1996, Adwan 2019, BOA 40/698'e dayanır).",
+ "ic_not": "Makale yalnız 1579 yılını verir: atlasın 01-01 günü yıl-yer tutucusu, gün bulunamadı. Tek akademik makale (ikincil kaynak) okundu; Orhonlu'nun asıl eseri okunmadı. Arama özetinde Dengel'in Ahmed Paşa'yı öldürdüğü başka sitelerde de geçer (Vikipedi aynaları; kaynak sayılmadı). Çift teyit yok.",
+ "zincir": []
+},
+{
+ "id": "sv-alcantara-1580",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Alcántara 1580: Alba Dükü Lizbon yolundaki köprüyü nasıl aldı?",
+ "olay": [
+  "1580-08-25|Alcántara",
+  "1580-08-25|Alcântara"
+ ],
+ "kisa": "25 Ağustos 1580'de Lizbon yakınında Alcántara'da Alba Dükü'nün İspanyol ordusu Dom António'nun Portekiz kuvvetini bozdu; ertesi gün Lizbon alındı.",
+ "metin": "■ NE ZAMAN / NEREDE — 25 Ağustos 1580, Alcântara (Lizbon eteği, köprü); çarpışma.\n\n■ TARAFLAR — İspanya (II. Felipe) ↔ Portekiz tahtının talipi Dom António (Crato Başpriörü).\n\n■ KOMUTANLAR — Alba Dükü Fernando Álvarez de Toledo ↔ Dom António.\n\n■ KUVVET VE KAYIP — António 'küçük bir kuvvet' ~8.000 asker. İspanyol istila ordusu kaynaklara göre ~20.000 ya da yaklaşık 40.000 (çelişir). Kayıp sayısı kaynakta yok.\n\n■ SEBEP — Kardinal-Kral Henrique'nin 1580'de çocuksuz ölümü üzerine tahta II. Felipe'nin el koyması.\n\n■ SEYİR — António Alcántara köprüsünü tutmaya çalıştı ve başaramadı; Alba çatışmanın ardından Portekizlileri manevrayla aştı.\n\n■ SONUÇ — Alba Lizbon'u 26 Ağustos'ta aldı; direniş 'zayıf' kaldı; kaynaklardan biri bütün ülkenin dört ayda işgal edildiğini yazar.\n\n■ HARİTADA — Portekiz İspanya (Habsburg) hâkimiyetine girdi; sınır iç birleşme.",
+ "kesinlik": "tartismali",
+ "kaynak": "okundu: EBSCO Research Starters, 'Spanish-Portuguese Wars' (Bowen, 2019) https://www.ebsco.com/research-starters/history/spanish-portuguese-wars/ ; okundu: EBSCO 'Spain Annexes Portugal' https://www.ebsco.com/research-starters/history/spain-annexes-portugal/ (Alcántara'dan söz etmez, kampanya sayısı için).",
+ "ic_not": "CELISKI: İspanyol ordu büyüklüğü ~20.000 (EBSCO 'Spain Annexes Portugal') ↔ ~40.000 (EBSCO 'Spanish-Portuguese Wars'). Mevcut kartlarda (ekokuma_ispanya.js) EB1911'e dayanan eski çelişki var: Alcântara 1581 mi 25 Ağustos 1580 mi; okunan EBSCO (Bowen 2019) 25 Ağustos 1580'i ve ertesi gün Lizbon'u verir, böylece gün bu okumayla desteklenir ama tek kaynak: HAKEM İÇİN ikinci bağımsız akademik kaynak gerekli. Alcántara köprü çarpışması; komutan dışında ayrıntı bulunamadı.",
+ "zincir": []
+},
+{
+ "id": "sv-cuvas-burnu-1582",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Çuvaş Burnu: Yermak'ın Kazakları Sibir Hanlığı'nın kaderini nasıl belirledi?",
+ "olay": [
+  "1581-10-23|Çuaş Burnu"
+ ],
+ "kisa": "Yermak'ın Kazakları Sibir Hanlığı başkenti İsker yakınında Çuvaş Burnu'nda Tatarları yendi; Küçüm Han İsker'i bıraktı.",
+ "metin": "■ NE ZAMAN / NEREDE — Ekim 1582 (Topsakal-Yılmaz; atlas 23 Ekim 1581), Çuvaş Burnu, İrtiş kıyısı, Sibir Hanlığı başkenti İsker yakını; saha muharebesi. Gün kaynakta açık değil.\n\n■ TARAFLAR — Stroganovlar'ın davet ettiği Kazak çetesi (Moskova yararına) ↔ Küçüm Han'ın Sibir Tatarları (Hanti ve Mansi yardımcılarıyla).\n\n■ KOMUTANLAR — Yermak Timofeyeviç ↔ Mametkul (Muhammed Kul), Küçüm Han'ın komutanı.\n\n■ KUVVET VE KAYIP — kaynakta sayı bulunamadı. Muhammed Kul yaralandı.\n\n■ SEBEP — Stroganovlar Yermak'ı 1 Eylül 1582'de Küçüm'e karşı Çusova'ya çağırdı.\n\n■ SEYİR — Kazaklar Tagil ve Tura boyunca ilerleyip Tobol'da Mametkul'la bir çarpışmada galip çıkamadı; İsker'e yaklaşınca Karaça ve Atika beylerini yenip Çuvaş Burnu'nda Mametkul'un Tatarlarıyla yeniden çarpıştılar.\n\n■ SONUÇ — Muhammed Kul yaralanınca Hanti ve Mansiler desteği çekti; Tatar ordusu 26 Ekim 1582'de İsker'i terk edip Abalak'a çekildi.\n\n■ HARİTADA — İsker (Sibir) Kazakların eline geçti; Sibir Hanlığı çöküş sürecine girdi.",
+ "kesinlik": "tartismali",
+ "kaynak": "okundu: İlyas Topsakal - Mecnun Tarık Yılmaz, 'Bağımsızlığa Adanmış Bir Hayat: Küçüm Han', Tarih Dergisi - Turkish Journal of History 75 (2021/3), s. 17-31 (s.26) https://dergipark.org.tr/en/download/article-file/1901391 ; yalnız arama özeti: Çuvaş Burnu 23 Ekim 1581 diyen bir DergiPark makalesi (okunmadı).",
+ "ic_not": "CELISKI: yıl 1581 (atlas; arama özetinde bir DergiPark makalesi 23 Ekim 1581) ↔ 1582 (okunan Topsakal-Yılmaz: Kazaklar Çusova'ya 1 Eylül 1582'de geldi, İsker 26 Ekim 1582'de terk). Okunan makaleye göre 1581 mümkün görünmüyor; atlasın günü doğrulanamadı. Rusya Jülyen takvimi kullandı: 1582-10-15 sonrası kaynak günü Gregoryen'e çevrilmeli (+10 gün); makale takvimi belirtmiyor, çevrim yapılmadı. Muharebe ayrıntıları ikincil kaynağın özetinde.",
+ "zincir": []
+},
+{
+ "id": "sv-kucum-son-1598",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Küçüm Han'ın son yenilgisi 1598: Ob kıyısındaki baskın Sibir Hanlığı'nı nasıl bitirdi?",
+ "olay": [
+  "1598-08-20|Küçüm Han'ın son Savaşı"
+ ],
+ "kisa": "20 Ağustos 1598'de Tara valisi Voyeykov, Ob yakınındaki Ormın çayırlığında Küçüm Han'ın ordugâhına saldırıp ailesini esir etti; Küçüm Nogaylara kaçtı.",
+ "metin": "■ NE ZAMAN / NEREDE — 20 Ağustos 1598, Ob Nehri yakınındaki Ormın çayırlığı; ordugâh baskını.\n\n■ TARAFLAR — Rus Çarlığı (Tara kalesi) ↔ Sibir Hanı Küçüm'ün kalan kuvvetleri.\n\n■ KOMUTANLAR — Tara Askerî Valisi A. M. Voyeykov (Çar Boris Godunov adına) ↔ Küçüm Han.\n\n■ KUVVET VE KAYIP — kaynakta sayı bulunamadı. Esirler: oğulları Asmanak, Şaim, Bipadşah, Mulla, Kömeş, Kanay; hatunları, kızları, mirzaları ve kardeşi Altın Moskova'ya gönderildi.\n\n■ SEBEP — 1588'de Seydak'ın esir alınıp İsker'in Rusların eline geçmesinden sonra Küçüm Han Rusları bölgeden çıkarma savaşını sürdürdü; 1 Ağustos 1591'de Çil-göl'de de saldırıya uğramıştı.\n\n■ SEYİR — Voyeykov Küçüm'e Çar'a bağlanma çağrısı yaptı; Küçüm reddetti; baskınla ordugâhı ele geçirildi.\n\n■ SONUÇ — Küçüm yalnız oğlu Ali'yi alıkoyup Nogaylara gitti, orada öldü; Sibir Hanlığı fiilen sona erdi.\n\n■ HARİTADA — Sibir Hanlığı topraklarının Rus Çarlığı'na kalıcı geçişi.",
+ "kesinlik": "tartismali",
+ "kaynak": "okundu: Topsakal-Yılmaz, 'Bağımsızlığa Adanmış Bir Hayat: Küçüm Han', Tarih Dergisi 75 (2021/3), 17-31, dn.57 ve 'Sonuç' https://dergipark.org.tr/en/download/article-file/1901391",
+ "ic_not": "Tek akademik makale okundu (dipnot 57 gün ve yeri verir; Atlasi'ye dayanır, s.102, 116-117). Muharebeden çok ordugâh baskınıdır; atlas 'son savaş' adını makaledeki 'son çarpışma' ile tutuyor. Rus kaynak günü Jülyen olabilir (Rusya 1918'e dek): Gregoryen karşılığı +10 gün, makale takvimi belirtmiyor. Çift teyit yok.",
+ "zincir": []
+},
+{
+ "id": "sv-ivry-1590",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Ivry 1590: IV. Henri süvarisini neden Lig ordusunun ortasına sürdü?",
+ "olay": [
+  "1590-03-14|Ivry"
+ ],
+ "kisa": "14 Mart 1590'da Ivry'de Henri de Navarre'ın ordusu Mayenne Dükü'nün Katolik Lig ordusunu bozdu; Paris yine de alınamadı.",
+ "metin": "■ NE ZAMAN / NEREDE — 14 Mart 1590, Évreux'nün güneydoğusu, Normandiya; meydan muharebesi.\n\n■ TARAFLAR — Kral IV. Henri'nin Kraliyetçi-Protestan ordusu ↔ Katolik Lig (2.000 İspanyol asker dahil).\n\n■ KOMUTANLAR — IV. Henri ↔ Mayenne Dükü Charles de Lorraine.\n\n■ KUVVET VE KAYIP — Kaynağa göre Henri ~11.000, Lig ~16.000 (2.000 İspanyol dahil). Lig 'neredeyse 4.000' ölü, Henri ~500 kayıp; tek kaynaktan, aralık yok.\n\n■ SEBEP — Henri Kasım 1589'da Paris'i alamayıp Normandiya'ya çekilmiş, kasabaları almıştı; Mayenne bölgenin tümünü kaybetmesin diye Paris'ten çıktı; Henri Dreux kuşatmasını bırakıp savaşa geldi.\n\n■ SEYİR — Topçu ve arkebüz ateşi sonrası ağırlıklı süvari-süvari çarpışması dengeliydi; Henri atlılarını Lig merkezine sürdü, yakın mesafeden tabanca sonra kılıçla dövüştü; mızraklı Lig süvarisi dezavantajlıydı, merkez kırılınca Lig kaçtı, takipte ağır kayıp verdi.\n\n■ SONUÇ — Kraliyetçi zaferi; Henri Paris saldırısını geciktirdi, Lig savunmayı güçlendirdi; Mayıs 1590 ikinci kuşatma da başarısız oldu.\n\n■ HARİTADA — Normandiya'da Kraliyetçi üstünlüğü; sınır değişimi yok.",
+ "kesinlik": "tartismali",
+ "kaynak": "okundu: EBSCO Research Starters, 'Battle of Ivry' (Frederic J. Baumgartner, 2019) https://www.ebsco.com/research-starters/military-history-and-science/battle-ivry",
+ "ic_not": "Tek tam sayfa; sayılar tek kaynaktan. Gün 14 Mart sayfada var. Din Savaşları üst kartı D1 listesinde yok.",
+ "zincir": []
+},
+{
+ "id": "sv-tondibi-1591",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Tondibi 1591: tüfekler Songhay imparatorluğunu nasıl yıktı?",
+ "olay": [
+  "1591-04-13|Tondibi"
+ ],
+ "kisa": "Mart 1591'de Tondibi'de Fas Sultanı Ahmed el-Mansûr adına Cuder Paşa'nın tüfekli ordusu Songhay Askiyası İshak II'nin ordusunu bozdu.",
+ "metin": "■ NE ZAMAN / NEREDE — Mart 1591 (Fas ordusu 12 Mart'ta Tondibi'ye vardı; ayrı savaş günü kaynakta yok), Gao'nun ~56 km yakını; meydan muharebesi. Atlas günü 13 Nisan.\n\n■ TARAFLAR — Fas Sa'dî Sultanlığı ↔ Songhay İmparatorluğu.\n\n■ KOMUTANLAR — Cuder Paşa ↔ Askiya İshak II.\n\n■ KUVVET VE KAYIP — Kaynağa göre Songhay ~30.000 piyade (mızrak, yay) + ~10.000 zırhlı soylu süvari; Fas'ın sayısı yazılmaz (arama özeti: bir başka EBSCO girdisi 3.000-4.000 Fas askeri, 18.000 süvari + 9.000 piyade Songhay; okunmadı). Kayıp: kaynakta sayı bulunamadı.\n\n■ SEBEP — Fas'ın ticaret yollarına hâkim olma isteği; Songhay 1588 iç savaşı ve Teghazza tuz madenlerinin kaybıyla zayıftı.\n\n■ SEYİR — Fas ilerleyişi az direnişle karşılaştı; İshak Tondibi'de savaşmayı seçti; savaş uzun sürdü, Fas arkebüzleri mızraklı-yaylı piyadeyi ezdi.\n\n■ SONUÇ — Songhay ordusu dağıldı, Cuder Gao'yu aldı; İshak ateşkes ve rehine teklif etti, el-Mansûr emriyle reddedildi; Cuder yerine Mahmûd b. Zarqûn kondu ve Songhay çekirdeğini fethetti.\n\n■ HARİTADA — Songhay topraklarının Fas'a geçişi.",
+ "kesinlik": "tartismali",
+ "kaynak": "okundu: EBSCO Research Starters, 'Fall of the Songhai Empire' https://www.ebsco.com/research-starters/history/fall-songhai-empire/ ; yalnız arama özeti: EBSCO 'Rise of the Arma in Timbuktu', 'Songhai Empire', Encyclopedia.com 'Songhay'.",
+ "ic_not": "CELISKI: atlas günü 13 Nisan ↔ okunan sayfa yalnız '12 Mart 1591'de Tondibi'ye varış'ı verir, savaş günü yok; atlasın 13 Nisan günü doğrulanamadı (ay uyuşmuyor). Kuvvet: bu sayfa 30.000+10.000 ↔ arama özetinde 27.000. Tek tam sayfa; kayıp ve Fas ordu sayısı yok.",
+ "zincir": []
+},
+{
+ "id": "sv-sekigahara-1600",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Sekigahara 1600: bir ihanet Japonya'nın kaderini nasıl belirledi?",
+ "olay": [
+  "1600-10-21|Sekigahara"
+ ],
+ "kisa": "21 Ekim 1600'de Sekigahara'da Tokugawa Ieyasu'nun Doğu ordusu Ishida Mitsunari'nin Batı ordusunu bozdu; Tokugawa şogunluğunun yolu açıldı.",
+ "metin": "■ NE ZAMAN / NEREDE — 21 Ekim 1600, Mino Eyaleti, Sekigahara (bugün Gifu'nun güneybatısı); meydan muharebesi.\n\n■ TARAFLAR — Doğu Ordusu (Ieyasu ve müttefikleri) ↔ Batı Ordusu (Mitsunari ve Toyotomi yanlısı daimyolar).\n\n■ KOMUTANLAR — Tokugawa Ieyasu ↔ Ishida Mitsunari.\n\n■ KUVVET VE KAYIP — Kaynağa göre Doğu ~88.000, Batı ~80.000; Mitsunari ~34.000 askeri yola, ~48.000'ini Matsuo ve Nangu tepelerine yerleştirdi. Kayıp: kaynakta sayı bulunamadı.\n\n■ SEBEP — Toyotomi Hideyoshi 1598'de ölünce halefi küçük çocuktu; daimyolar rakip ittifaklara bölündü, Mitsunari en zengin daimyo Ieyasu'ya karşı harekete geçti.\n\n■ SEYİR — Sis ve Ieyasu'nun hızlı ilerleyişi tuzağı bozdu; sis kalkınca ~saat 8'de Ieyasu saldırdı, nem tüfekleri etkisizleştirdi, Batı mevzisi sabah tuttu; öğlen Kobayakawa Hideaki Mitsunari'ye döndü, beş daimyo daha (~23.000 asker) taraf değiştirdi.\n\n■ SONUÇ — Batı ordusu çöktü; Mitsunari yakalanıp idam edildi; Ieyasu şogun oldu (kaynağa göre kesin hâkimiyeti 16 yıl daha sürdü), Tokugawa şogunluğu 1868'e dek sürdü.\n\n■ HARİTADA — Japonya'da Tokugawa hâkimiyeti.",
+ "kesinlik": "tartismali",
+ "kaynak": "okundu: EBSCO Research Starters, 'Battle of Sekigahara' (Kevin B. Reid, 2022) https://ebsco.com/research-starters/military-history-and-science/battle-sekigahara ; yalnız arama özeti: NPS makalesi (savaşın başlangıç saati 7:30; yeni Japon araştırması 10:00).",
+ "ic_not": "Tek tam sayfa. Başlangıç saati kaynaklarda 7:30/8:00 ↔ 10:00 (arama özeti, okunmadı). Gün Gregoryen (21 Ekim 1600). Kayıp yok; çift teyit yok.",
+ "zincir": []
+},
+{
+ "id": "sv-kinsale-1601",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Kinsale 1601: İspanyol yardımı Tyrone'a neden yetişmedi?",
+ "olay": [
+  "1602-01-03|Kinsale"
+ ],
+ "kisa": "24 Aralık 1601'de (Jülyen) Kinsale'de Mountjoy Tyrone'un İrlanda ordusunu bozdu, İspanyollar teslim oldu; Dokuz Yıl Savaşı'nda İngiliz zaferi.",
+ "metin": "■ NE ZAMAN / NEREDE — Kuşatma Eylül-Aralık 1601; muharebe 24 Aralık 1601 (Jülyen; Gregoryen 3 Ocak 1602 = atlas günü), Kinsale, İrlanda'nın güney kıyısı.\n\n■ TARAFLAR — İngiltere (Lord Deputy) ↔ Tyrone Kontu Hugh O'Neill'in İrlanda ordusu ve Kinsale'ye çıkan İspanyol birliği.\n\n■ KOMUTANLAR — Charles Blount, Lord Mountjoy ↔ Tyrone Kontu Hugh O'Neill (İspanyol komutan adı kaynaklarda yok).\n\n■ KUVVET VE KAYIP — İspanyol çıkarması ~3.400 (EBSCO) ya da ~4.000 (Encyclopedia.com); İngiliz ve İrlanda ordusu sayısı ve kayıplar kaynakta yok.\n\n■ SEBEP — Tyrone İspanya'dan yardım istedi; İspanya 21 Eylül 1601'de Kinsale'ye asker çıkardı.\n\n■ SEYİR — Mountjoy Tyrone gelmeden İspanyolları ~2 ay kuşattı; Tyrone gelince iki ateş arasında kaldı; deneyimli askerleriyle İrlandalıları yenip dağıttı, İspanyolları çevreledi; 24 Aralık'taki kurtarma girişimi başarısız, İspanyollar müzakereyle teslim.\n\n■ SONUÇ — Tyrone'un gücü kırıldı; Tyrone Ulster'da bir yıl daha direnip 30 Mart 1603'te teslim oldu; Tudor fethi tamamlandı.\n\n■ HARİTADA — İrlanda'nın İngiliz egemenliği altına tam girişi.",
+ "kesinlik": "tartismali",
+ "kaynak": "okundu: EBSCO Research Starters, 'Tyrone Rebellion' (Jean R. Brink, 2022) https://www.ebsco.com/research-starters/history/tyrone-rebellion/ ; okundu: Encyclopedia.com 'Kinsale, battle of' https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/kinsale-battle",
+ "ic_not": "Atlas günü 1602-01-03 = 24 Aralık 1601 Jülyen + 10 gün: kural uyarınca Britanya (1752) çevrimi doğru. 24 Aralık günü Encyclopedia.com'da; EBSCO günü vermiyor. CELISKI küçük: İspanyol çıkarması ~3.400 ↔ ~4.000. Kayıp yok.",
+ "zincir": []
+},
+{
+ "id": "sv-beyaz-dag-1620",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Beyaz Dağ 1620: iki saatlik savaş Bohemya'nın özerkliğini nasıl bitirdi?",
+ "olay": [
+  "1620-11-08|Beyaz Dağ"
+ ],
+ "kisa": "8 Kasım 1620'de Prag yakınındaki Beyaz Dağ'da Habsburg-Katolik Birlik ordusu Bohemya isyancı ordusunu ~2 saatte dağıttı.",
+ "metin": "■ NE ZAMAN / NEREDE — 8 Kasım 1620, Prag'ın batı eteğindeki Beyaz Dağ (Bílá Hora), Bohemya; meydan muharebesi.\n\n■ TARAFLAR — Kutsal Roma İmparatorluğu + Katolik Birlik ↔ Bohemya Protestan isyancıları (Kral V. Frederick).\n\n■ KOMUTANLAR — Katolik Birlik'ten Tilly (kaynak Habsburg ordusunun komutanı olarak Buquoy'u da anar) ↔ Christian of Anhalt; Frederick saha komutanı değildi.\n\n■ KUVVET VE KAYIP — Kaynağa göre İmparatorluk ~15.000, Katolik Birlik ~10.000, Bohemya ~15.000 (çoğu eğitimsiz gönüllü). Kayıp sayısı kaynakta yok.\n\n■ SEBEP — 1618'de başlayan isyan: Ferdinand II'nin Bohemya'yı yeniden Katolikleştirmesi ve Frederick'e taç teklifi.\n\n■ SEYİR — Müttefikler 20 Eylül'de Bohemya'ya girdi; Anhalt Prag'dan çıkıp yüksek zeminde savunma aldı (sağda av köşkü, solda dere); Tilly merkeze doğrudan saldırdı; ~2 saatte Bohemya ordusu dağıldı.\n\n■ SONUÇ — Frederick Hollanda'ya kaçtı; 27 isyan lideri Prag'da idam edildi; özel arazinin ~dörtte üçü el değiştirdi; Protestanlar din değiştirme/göç arasında bırakıldı; Prag Üniversitesi Cizvit oldu.\n\n■ HARİTADA — Bohemya Habsburg doğrudan yönetimine girdi.",
+ "kesinlik": "tartismali",
+ "kaynak": "okundu: EBSCO Research Starters, 'Battle of White Mountain' (Lewis, 2022) https://www.ebsco.com/research-starters/military-history-and-science/battle-white-mountain",
+ "ic_not": "Tek tam sayfa; kayıp yok, komutan adlandırması sayfada belirsiz (Tilly ↔ Buquoy sahada kim). Savaşın tarihi Gregoryen 8 Kasım 1620 kabul. Çift teyit yok.",
+ "zincir": [
+  "sv-otuz-yil-savaslari-1618"
+ ]
+},
+{
+ "id": "sv-breitenfeld-1631",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Breitenfeld 1631: İsveç doğrusal düzeni Tilly'nin tercio'larını nasıl yendi?",
+ "olay": [
+  "1631-09-17|Breitenfeld"
+ ],
+ "kisa": "17 Eylül 1631'de Leipzig yakınında Gustav Adolf'un İsveç-Sakson ordusu Tilly'nin İmparatorluk-Lig ordusunu ezdi; Otuz Yıl Savaşları'nda Protestan davası ilk büyük zaferini aldı.",
+ "metin": "■ NE ZAMAN / NEREDE — 17 Eylül 1631, Breitenfeld köyü, Leipzig yakını, Saksonya; meydan muharebesi.\n\n■ TARAFLAR — İsveç + Saksonya ↔ Habsburg İmparatorluğu/Katolik Lig.\n\n■ KOMUTANLAR — II. Gustav Adolf ↔ Johann Tilly ve Gottfried Pappenheim.\n\n■ KUVVET VE KAYIP — Encyclopedia.com'a göre Gustav Adolf ~42.000, Tilly ~35.000; Tilly'nin ~7.500 ölüsü sahada bulundu, geri çekilişte binlerce ölü, ~10.000 esir; Gustav Adolf ~5.000 kayıp (arama özeti başka bir kaynak için 40.000/32.000 ve 21.600 toplam verir, okunmadı).\n\n■ SEBEP — Otuz Yıl Savaşları'nda İsveç'in Almanya'ya müdahalesi.\n\n■ SEYİR — Pappenheim'ın süvarisi İsveç sağını yedi kez saldırdı, püskürtüldü; Sakson sol kanat çözülünce Tilly tercio'larını boşluğa kaydırdı; Gustav Adolf tugaylarını ve topları ayarlayıp karşı hücuma geçti, Tilly'nin ordusunu yok etti.\n\n■ SONUÇ — Savaş bitmedi ama gidişat Protestanların lehine döndü; Wallenstein geri çağrıldı.\n\n■ HARİTADA — Saksonya ve Orta Almanya'nın İsveç ilerleyişine açılması (kaynakta sınır değişimi yok).",
+ "kesinlik": "tartismali",
+ "kaynak": "okundu: Encyclopedia.com, 'Thirty Years War (1618-1648)' https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/thirty-years-war-1618-1648-0 ; okundu: Encyclopedia.com 'Breitenfeld' ve EBSCO 'Gustavus II Adolphus' (gün ve sayı yok); yalnız arama özeti: EBSCO 'Thirty Years' War'.",
+ "ic_not": "Gün 17 Eylül (Gregoryen; Jülyen 7 Eylül) Encyclopedia.com'da. CELISKI: İsveç/Tilly sayıları 42.000/35.000 (okunan) ↔ 40.000/32.000 (arama özeti, okunmadı); imparatorluk toplam kaybı 21.600 (arama özeti) ↔ okunanda ayrı kalemler. Bir ikinci Breitenfeld (1642) vardır; kart yalnız 1631.",
+ "zincir": [
+  "sv-otuz-yil-savaslari-1618"
+ ]
+},
+{
+ "id": "sv-rocroi-1643",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Rocroi 1643: İspanyol tercio'larının efsanesi nasıl kırıldı?",
+ "olay": [
+  "1643-05-19|Rocroi"
+ ],
+ "kisa": "19 Mayıs 1643'te Rocroi'da genç Enghien Dükü'nün Fransız ordusu Melo'nun İspanyol-İmparatorluk ordusunu yendi; İspanyol piyadesinin üstünlüğü sona erdi.",
+ "metin": "■ NE ZAMAN / NEREDE — 19 Mayıs 1643, Rocroi kalesi önü (Sedan yakını, Fransız sınırı); meydan muharebesi.\n\n■ TARAFLAR — Fransa ↔ İspanya-İmparatorluk ordusu (Güney Hollanda'dan).\n\n■ KOMUTANLAR — Enghien Dükü Louis (sonradan Büyük Condé) ↔ Francisco de Melo.\n\n■ KUVVET VE KAYIP — Kaynağa göre Fransa ~23.000 (12 top); İspanya ~27.000 (18.000 piyade, 28 top) ya da '>25.000'. İspanya >8.000 ölü ve ~7.000 esir; Fransa ~4.000 kayıp.\n\n■ SEBEP — Melo Fransa içlerine yürümek için Rocroi'yı kuşattı; Enghien, danışmanlarına karşın hemen saldırdı. XIV. Louis'in tahta çıkışından 5 gün sonra.\n\n■ SEYİR — Fransız süvarisi İspanyol sol kanadı kırdı, öte kanat püskürtüldü; Enghien süvarisiyle tercio'ların arkasından geçip İspanyol atlıları dağıttı; iki piyade hücumu başarısız kalınca bütün topları İspanyol piyadesine yoğunlaştırdı; bir kısım teslim olurken Enghien'ın heyetine ateş açıldı, Fransız piyadesi formasyonları yok etti.\n\n■ SONUÇ — Kesin Fransız zaferi; İspanya'nın askerî itibarının 'sonunun başlangıcı'; Melo azledildi.\n\n■ HARİTADA — sınır değişimi bu muharebede yok.",
+ "kesinlik": "tartismali",
+ "kaynak": "okundu: EBSCO Research Starters, 'The Great Condé' https://www.ebsco.com/research-starters/history/great-conde/ ; okundu: Encyclopedia.com 'Thirty Years War (1618-1648)'; okundu: EBSCO 'Franco-Spanish War' (Young, 2019; sayı yok).",
+ "ic_not": "CELISKI küçük: İspanyol ordusu 27.000 (EBSCO Great Condé) ↔ '>25.000' (Encyclopedia.com). Teslim sırasında 'yanlış anlama' anlatısı yalnız ikincil özette. 'Efsane' atlas başlığındaki tercio mitidir; kaynaklar tercio'nun İsveçlilerce daha önce yenildiğini söyler (arama özeti). Üst kart: Rocroi Otuz Yıl Savaşları'nın Fransa-İspanya cephesinde.",
+ "zincir": [
+  "sv-otuz-yil-savaslari-1618"
+ ]
+},
+{
+ "id": "sv-dover-goodwin-1652",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Mayıs 1652'de Blake ile Tromp neden ateş açtı? (Dover önündeki Goodwin çarpışması)",
+ "olay": [
+  "1652-05-29|Goodwin"
+ ],
+ "kisa": "Mayıs 1652'de Dover önünde Blake'in İngiliz filosu ile Tromp'un Hollanda filosu çatıştı; kesin sonuç yok, ama savaş fiilen başladı.",
+ "metin": "■ NE ZAMAN / NEREDE — 18 Mayıs 1652 (İngiliz Jülyen takvimi; kaynakta Dover çevresi), Manş, Goodwin Kumulları çevresi; deniz çarpışması.\n\n■ TARAFLAR — İngiliz Cumhuriyeti ↔ Hollanda Cumhuriyeti.\n\n■ KOMUTANLAR — Robert Blake ↔ Maarten Tromp.\n\n■ KUVVET VE KAYIP — Kaynağa göre Blake 15 gemi, Tromp 'üstün' filo. Hollanda 2 gemi kaybetti; başka kayıp sayısı yok.\n\n■ SEBEP — 1651 Seyrüsefer Yasası ve deniz ticaret rekabeti (arama özeti: EBSCO 'Navigation Act and the Anglo-Dutch Wars', okunmadı).\n\n■ SEYİR — Tromp'un filosu Blake'e saldırdı; kaynak ayrıntı vermez.\n\n■ SONUÇ — Çarpışma 'kesin değildi' ama Birinci İngiliz-Hollanda Savaşı'nı hızlandırdı; Tromp 30 Kasım'da Dungeness'te Blake'i yenip Hollanda konvoyunu geçirdi (arama özeti).\n\n■ HARİTADA — Deniz savaşı; kara sınırı değişimi yok.",
+ "kesinlik": "tartismali",
+ "kaynak": "okundu: Encyclopedia.com, 'Downs, battle of the' (Oxford Companion to British History) https://www.encyclopedia.com/history/modern-europe/wars-and-battles/battle-downs ; yalnız arama özeti: EBSCO 'Anglo-Dutch Wars', 'Maarten and Cornelis Tromp', Encyclopedia.com 'Dungeness'.",
+ "ic_not": "CELISKI: atlas günü 29 Mayıs 1652 ↔ okunan kaynak 18 Mayıs (İngiliz Jülyen; Gregoryen karşılığı 28 Mayıs). Atlasın 29 Mayıs günü Hollanda kaynaklı olabilir ama okunmadı; atlas 'Goodwin Kumulları', kaynak 'Dover/Downs önünde' der: ad ve yer çelişkisi, ayrıca 'Goodwin' adı 1666 Dört Gün Savaşı için de geçer. ZAYIF KART: tek kısa girdi okundu; Dutch kaynak okunmadı.",
+ "zincir": []
+},
+{
+ "id": "sv-dunes-1658",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Dunes 1658: Turenne gelgiti nasıl silaha çevirdi?",
+ "olay": [
+  "1658-06-14|Dunes"
+ ],
+ "kisa": "14 Haziran 1658'de Dünkirk yakınında Turenne'in Fransız-İngiliz ordusu Don Juan ve Condé'nin İspanyol kurtarma ordusunu yendi; Dünkirk İngilizlere geçti.",
+ "metin": "■ NE ZAMAN / NEREDE — 14 Haziran 1658, Dünkirk yakını; meydan muharebesi.\n\n■ TARAFLAR — Fransa + İngiliz Cumhuriyeti birliği ↔ İspanya (Dünkirk'i kurtarmaya gelen ordu; Condé İspanyol hizmetinde).\n\n■ KOMUTANLAR — Vicomte de Turenne; İngiliz birlik komutanı Sir William Lockhart ↔ Don Juan de Austria ve Condé; İspanya safında Duke of York (sonra II. James).\n\n■ KUVVET VE KAYIP — kaynaklarda sayı bulunamadı; ~4.000 İspanyol esir (Encyclopedia.com).\n\n■ SEBEP — Müttefikler Mayıs 1658'den Dünkirk'i kuşatıyordu; İspanyol ordusu kuşatmayı kaldırmaya geldi.\n\n■ SEYİR — Turenne saldırısını gelgite göre ayarlayıp rakipleri şaşırtıp kuşattı (EBSCO 'en yenilikçi zaferi').\n\n■ SONUÇ — Müttefik zaferi; Dünkirk kısa sürede teslim olup İngilizlere devredildi; Turenne Ypres'e kadar ilerledi; İspanya barış istedi, 1659 Pireneler Antlaşması.\n\n■ HARİTADA — Dünkirk el değiştirdi; 1659'da Artois ve Flandre toprakları Fransa'ya geçti.",
+ "kesinlik": "tartismali",
+ "kaynak": "okundu: Encyclopedia.com, 'Battle of the Dunes' https://www.encyclopedia.com/history/modern-europe/wars-and-battles/battle-dunes ; okundu: EBSCO 'Henri de la Tour d'Auvergne, Vicomte de Turenne' (Raymond, 2024) ; okundu: EBSCO 'Franco-Spanish War' (Young, 2019).",
+ "ic_not": "Üç kısa sayfa okundu, kuvvet ve kayıp yok. Komuta çerçevesi: Don Juan ↔ Condé vurgusu kaynaklara göre değişir (arama özeti). Üst savaş 'Fransa-İspanya Savaşı (1635-59)' D1 listesinde yok. Gün üç kaynakta tutarlı.",
+ "zincir": []
+},
+{
+ "id": "sv-montes-claros-1665",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Montes Claros 1665: Portekiz Restorasyon Savaşı'nın son büyük muharebesini nasıl kazandı?",
+ "olay": [
+  "1665-06-17|Montes Claros"
+ ],
+ "kisa": "17 Haziran 1665'te Montes Claros'ta Schomberg'in Portekiz ordusu Caracena Markisi'nin İspanyol ordusunu yendi; Portekiz 1668'de bağımsızlığını kabul ettirdi.",
+ "metin": "■ NE ZAMAN / NEREDE — 17 Haziran 1665, Montes Claros; meydan muharebesi.\n\n■ TARAFLAR — Portekiz (İngiltere ve Fransa desteğiyle) ↔ İspanya.\n\n■ KOMUTANLAR — Friedrich Hermann von Schönberg (Schomberg Dükü), yardım kolunun komutanı ↔ Caracena Markisi.\n\n■ KUVVET VE KAYIP — Caracena ~23.000 (Almanya ve İtalya'dan devşirme dahil); Portekiz sayısı kaynakta yok. İspanya 10.000'den fazla (ölü, yaralı, esir); Portekiz kaybı yazılmaz.\n\n■ SEBEP — Portekiz İspanya'yı büyük bir muharebeye çekememişti; Caracena komutayı alıp ilerleyince çarpışma çıktı.\n\n■ SEYİR — Portekiz piyadesi ve top mevzileri İspanyol süvarisini kırdı.\n\n■ SONUÇ — Portekiz zaferi ve savaşın son büyük muharebesi; iki taraf küçük çatışmalara döndü; 13 Şubat 1668 Lizbon Antlaşması ile İspanya Portekiz'in bağımsızlığını tanıdı.\n\n■ HARİTADA — Portekiz sınırı korundu, bağımsızlık kesinleşti.",
+ "kesinlik": "tartismali",
+ "kaynak": "okundu: Encyclopedia.com, 'Restoration, Portuguese War of (1640-1668)' https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/restoration-portuguese-war-1640-1668 ; yalnız arama özeti: EBSCO 'Friedrich Hermann Schomberg', 'John of Austria' (Spanish komutan başka adlarla geçer).",
+ "ic_not": "CELISKI: İspanyol komutan — Caracena Markisi (okunan Encyclopedia.com) ↔ Don Juan de Austria / Parma Dükü (arama özetindeki başka girdiler, okunmadı). Tek tam sayfa; Portekiz kuvveti ve kaybı yok. Gün 17 Haziran birden fazla özette tutarlı.",
+ "zincir": []
+},
+{
+ "id": "sv-ren-gecisi-1672",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Tolhuis 1672: XIV. Louis Ren'i nasıl geçti ve Hollanda 'Felaket Yılı'na nasıl girdi?",
+ "olay": [
+  "1672-06-12|Ren'i geçti"
+ ],
+ "kisa": "12 Haziran 1672'de XIV. Louis'nin ordusu Lobith yakınındaki Tolhuis'te Ren'i geçerek Hollanda Cumhuriyeti'ne girdi; Hollandalılar buna Rampjaar (Felaket Yılı) der.",
+ "metin": "■ NE ZAMAN / NEREDE — 12 Haziran 1672, Lobith yakınındaki Tolhuis, Ren (Rhine) geçişi; nehir geçişi/sınır aşma harekâtı.\n\n■ TARAFLAR — Fransa (Köln ve Münster piskoposluklarıyla müttefik) ↔ Hollanda Cumhuriyeti.\n\n■ KOMUTANLAR — Okunan sayfada yalnız XIV. Louis adlandırılıyor; öteki komutanlar okunmadı.\n\n■ KUVVET VE KAYIP — Rijksmuseum kaydı Fransız ordusunu 120.000 kişi olarak verir; Hollanda kuvveti ve kayıplar için kaynakta sayı bulunamadı.\n\n■ SEBEP — Fransa-Hollanda Savaşı'nı başlatan XIV. Louis kuzey ve doğu sınırlarında toprak kazancı arıyordu (arama özeti).\n\n■ SEYİR — Fransız ordusu Ren'i Tolhuis'te geçti; Hollandalı birlikler karşı kıyıdadır. Tablo (A. F. van der Meulen) kralı at üstünde gösterir, ancak müze notuna göre kral o sırada yakındaki bir manastırda kalıyordu: tablo sanatçı özgürlüğüdür.\n\n■ SONUÇ — Hollanda'nın doğu sınırı çöktü; Holland eyaleti su baskını hattı (Waterlinie) ardında zor dayandı (arama özeti).\n\n■ HARİTADA — Doğu Hollanda'ya Fransız girişi; kesin yer değişimleri okunmadı.",
+ "kesinlik": "kesin",
+ "kaynak": "OKUNDU: Rijksmuseum, SK-A-3753 'Louis XIV Crossing into the Netherlands at Lobith' kayıt sayfası (https://www.rijksmuseum.nl/en/collection/SK-A-3753). Ek okundu: EBSCO Research Starters 'War of the Grand Alliance' (Hollanda Savaşı'nı anmıyor, işe yaramadı). Arama özeti: Rijksmuseum Rampjaar 1672 koleksiyonu, Treaties of Nijmegen (EBSCO).",
+ "ic_not": "ZAYIF KART: tek müze kaydı tam okundu; savaş gövdesi (komutanlar, seyir) okunmadı. Gün 12 Haziran tutarlı (Rijksmuseum). Condé/Turenne rolü kaynakta doğrulanmadı. Atlas maddesi savaş ilanı değil geçiş anıdır.",
+ "zincir": []
+},
+{
+ "id": "sv-boyne-1690",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Boyne 1690: iki kral aynı nehirde neden karşılaştı?",
+ "olay": [
+  "1690-07-11|Boyne"
+ ],
+ "kisa": "Devrik II. James ile III. William, 1690'da Boyne vadisinde karşılaştı; William'ın zaferi İrlanda'yı onun denetimine verdi.",
+ "metin": "■ NE ZAMAN / NEREDE — 1 Temmuz 1690 (Jülyen; Gregoryen 11 Temmuz), Boyne Irmağı vadisi, İrlanda; meydan muharebesi.\n\n■ TARAFLAR — Devrik Stuart kralı II. James (Fransa desteğiyle, ağırlıkla İrlandalı Katolik kuvvetler) ↔ III. William (İngiltere kralı; çoğu Avrupalı askerden oluşan ordu).\n\n■ KOMUTANLAR — II. James ↔ III. William. (Schomberg'in William tarafında düştüğü arama özetinde geçer.)\n\n■ KUVVET VE KAYIP — EBSCO: İrlandalı ~20.000-25.000 ↔ William ~35.000-40.000. Kayıp rakamı kaynakta yok.\n\n■ SEBEP — 1688'de James tahttan indirilip William ve Mary davet edildi; James 1689'da Fransız desteğiyle İrlanda'ya çıktı.\n\n■ SEYİR — William 14 Haziran 1690'da Belfast yakınına çıkıp güneye yürüdü; batıya yanıltma hareketiyle James'in kuvvetlerini oraya çekti, ardından nehri geçti; disiplin, sayı, çakmaklı tüfek ve süngü ile süvari kullanımı James'in ordusunu bozdu.\n\n■ SONUÇ — James Dublin'e, oradan Fransa'ya kaçtı; direniş bir yıl daha sürdü (Limerick 1691).\n\n■ HARİTADA — İrlanda'nın denetimi William'a geçti.",
+ "kesinlik": "kesin",
+ "kaynak": "OKUNDU: EBSCO Research Starters, 'Battle of Boyne' (https://www.ebsco.com/research-starters/military-history-and-science/battle-boyne/); 'War of the Grand Alliance' (EBSCO). Arama özeti: EBSCO Schomberg maddesi.",
+ "ic_not": "Gün: EBSCO 1 Temmuz (Jülyen); atlas 11 Temmuz = Gregoryen karşılığı, çelişki değil, ic_not beyanı yeterli. Tek yayıncı (EBSCO); kayıp sayısı bulunamadı. Doherty (1998) ve Ellis (1976) bibliyografyada anılır, okunmadı.",
+ "zincir": []
+},
+{
+ "id": "sv-narva-1700",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Narva 1700: 18 yaşındaki Karl, kar fırtınasında sayıca üstün Rusları nasıl bozdu?",
+ "olay": [
+  "1700-11-30|Narva"
+ ],
+ "kisa": "20 Kasım 1700'de (Jülyen; Gregoryen 30 Kasım) XII. Karl'ın ~8.000 kişilik İsveç ordusu, kar fırtınasında Narva'yı kuşatan ~35.000 Rus askerini bozdu.",
+ "metin": "■ NE ZAMAN / NEREDE — 20 Kasım 1700 (Jülyen; atlas Gregoryen 30 Kasım), Narva, Estonya; kuşatma kaldırma/meydan muharebesi, kar fırtınası altında.\n\n■ TARAFLAR — İsveç ↔ Rusya (Danimarka, Polonya-Saksonya ve Rusya İsveç'e karşı ittifak kurmuştu).\n\n■ KOMUTANLAR — XII. Karl (18 yaşında) ↔ Peter ayrılmıştı; savaşta Duc de Croy komuta etti ve bazı subaylarla teslim oldu.\n\n■ KUVVET VE KAYIP — EBSCO: İsveç ~8.000 gazi ↔ Rus ~35.000 (çoğu acemi). İsveç kaybı ≤2.000; Rus ~8.000 ölü-yaralı, binlerce esir, 10 general esir; rakamlar 'çok değişir'.\n\n■ SEBEP — Rusya 1700 Ağustos'ta savaşa girip Eylül'de Narva'yı kuşattı; Karl Riga'yı kurtarmak yerine Narva'ya yöneldi.\n\n■ SEYİR — Karl 13 Kasım'da yola çıktı, 19'unda bölgeye vardı, 20'sinde saldırdı; Rus merkezi yarıldı, süvari kaçtı; bütün Rus topçusu ele geçti.\n\n■ SONUÇ — Karl Rusya'yı hemen kovalamayıp Polonya'ya yöneldi; Peter orduyu yeniden kurdu; Poltava 1709, Nystad 1721.\n\n■ HARİTADA — Narva kuşatması kalktı; kalıcı sınır değişimi yok.",
+ "kesinlik": "tartismali",
+ "kaynak": "OKUNDU: EBSCO Research Starters 'Battle of Narva' (https://www.ebsco.com/research-starters/military-history-and-science/battle-narva/). Arama özeti: EBSCO 'Charles XII', 'Peter the Great'.",
+ "ic_not": "Gün: sayfa üstbilgisi 30 Kasım, gövde 20 Kasım (Jülyen/İsveç takvimi); atlas Gregoryen karşılığı = tutarlı. Peter'in ayrılışı (korku mu, takviye mi) tartışmalı. Aynı olaya bağlı mevcut 'tartisma' kartı var (isvec-xii-karl-saksonya...); bu kart muharebeyi anlatır, mükerrer değil.",
+ "zincir": [
+  "sv-buyuk-kuzey-savasi-1700"
+ ]
+},
+{
+ "id": "sv-bitonto-1734",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Bitonto 1734: Napoli tahtı bir muharebede Bourbon'lara nasıl geçti?",
+ "olay": [
+  "1734-05-25|Bitonto"
+ ],
+ "kisa": "25 Mayıs 1734'te Bitonto'da Bourbon İspanya kuvvetleri Avusturya ordusunu yendi; Don Carlos Napoli ve Sicilya kralı oldu.",
+ "metin": "■ NE ZAMAN / NEREDE — 25 Mayıs 1734, Bitonto yakını, Apulia (Puglia); meydan muharebesi.\n\n■ TARAFLAR — Bourbon İspanya (Don Carlos adına) ↔ Habsburg Avusturya (Napoli Krallığı'nı elinde tutan).\n\n■ KOMUTANLAR — Okunan kaynakta adlandırılmadı. (Montemar Dükü ↔ Traun: yalnız arama aracının kaynaksız genel bilgisi; doğrulanmadı.)\n\n■ KUVVET VE KAYIP — kaynakta sayı bulunamadı.\n\n■ SEBEP — Lehistan Veraset Savaşı'nda İspanya Bourbon'ları İtalya'daki Habsburg mülklerini hedefledi; Şubat 1734'te Don Carlos Napoli'ye geldi (EBSCO).\n\n■ SEYİR — Muharebe gövdesi okunamadı.\n\n■ SONUÇ — Don Carlos Napoli ve Sicilya kralı (Charles IV) oldu; 1738 Viyana Antlaşması'yla İspanya Bourbon'ları İki Sicilya'yı 1860'a kadar elinde tuttu, Avusturya Toskana'yı aldı (EBSCO).\n\n■ HARİTADA — Napoli ve Sicilya Habsburg'dan Bourbon İspanya kolunun krallığına geçti.",
+ "kesinlik": "tartismali",
+ "kaynak": "OKUNDU (bağlam, muharebeyi anmıyor): EBSCO Research Starters 'War of the Polish Succession' (https://www.ebsco.com/research-starters/history/war-polish-succession/). YALNIZ ARAMA ÖZETİ: Bitonto muharebesinin kendisi.",
+ "ic_not": "ZAYIF KART — YALNIZ ARAMA ÖZETİ: Bitonto muharebe sayfası bulunamadı/okunmadı; yalnız kampanya bağlamı EBSCO'dan okundu. Gün (25 Mayıs) atlas'tan; EBSCO'da yok. Komutan adları doğrulanmadı.",
+ "zincir": [
+  "sv-lehistan-veraset-savasi-1733"
+ ]
+},
+{
+ "id": "sv-kolacel-1741",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Kolaçel 1741: küçük Travankur Hollanda Doğu Hindistan Şirketi'ni nasıl yendi?",
+ "olay": [
+  "1741-08-10|Kolaçel"
+ ],
+ "kisa": "1741 Ağustos'unda Marthanda Varma'nın Travankur'u Kolaçel'de Hollanda Doğu Hindistan Şirketi'ni yenip Şirket'in Malabar'daki gücünü kırdı.",
+ "metin": "■ NE ZAMAN / NEREDE — Ağustos 1741 (atlas 10 Ağustos), Kolaçel (Colachel), Travankur kıyısı; kıyı/kale çatışması.\n\n■ TARAFLAR — Travankur Krallığı ↔ Hollanda Doğu Hindistan Şirketi (VOC).\n\n■ KOMUTANLAR — Marthanda Varma ↔ Hollandalı komutan (okunan kaynakta adı yok).\n\n■ KUVVET VE KAYIP — kaynakta sayı bulunamadı. Arama özeti: Travankur ordusunun önemli parçası kralın Nair muhafızlarıydı.\n\n■ SEBEP — Biber ticareti rekabeti (Travankur-Hollanda 'biber savaşları'); ayrıntı okunmadı.\n\n■ SEYİR — Gövde okunamadı.\n\n■ SONUÇ — Akademik özetlere göre karşılaşma Hollandalıların güç siyaseti için kaynağı kalmadığını gösterdi; Marthanda Varma sonradan (1753) biberi indirimli vermeyi ve kaçakçılığı denetlemeyi kabul eden bir anlaşma elde etti.\n\n■ HARİTADA — Malabar'da Hollanda nüfuzu geriledi; sınır değişimi okunmadı.",
+ "kesinlik": "tartismali",
+ "kaynak": "YALNIZ ARAMA ÖZETİ: Taylor & Francis 'Rise of the European mercenaries in India' (tandfonline.com/doi/full/10.1080/23311983.2026.2659996); Scandinavian Economic History Review 16/1 (1968); Cambridge 'Oceanic Mobility and the Empire of the Pass System'. Kolaçel'e özel tam sayfa OKUNMADI.",
+ "ic_not": "ZAYIF KART — YALNIZ ARAMA ÖZETİ. CELISKI: gün — atlas 10 Ağustos 1741 ↔ popüler sayfalarda Hollanda teslimi 7 Ağustos ve Jülyen 31 Temmuz (okunmadı, güvenilirlik düşük); bir özet 'Eustachius de Lannoy 10 Ağustos 1747'de yakalandı' diyor (yıl çelişkisi, doğrulanmadı). Akademik tam kaynak (S. Krishna Iyer, Travancore-Dutch Relations 1729-1741) okunmadı.",
+ "zincir": []
+},
+{
+ "id": "sv-culloden-1746",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Culloden 1746: Jakobit davası kırk dakikada nasıl bitti?",
+ "olay": [
+  "1746-04-27|Culloden"
+ ],
+ "kisa": "1746'da Cumberland Dükü'nün ordusu Culloden Bataklığı'nda Charles Edward Stuart'ın Jakobit ordusunu yendi; Stuart'ları geri getirme umudu bitti.",
+ "metin": "■ NE ZAMAN / NEREDE — 16 Nisan 1746 (Jülyen; Gregoryen 27 Nisan), Inverness'in ~6 mil doğusunda bir bataklık, İskoçya; meydan muharebesi.\n\n■ TARAFLAR — Britanya hükûmet ordusu ↔ İskoç ve Fransız Jakobitler.\n\n■ KOMUTANLAR — William Augustus, Cumberland Dükü ↔ Charles Edward Stuart ('Genç Talip').\n\n■ KUVVET VE KAYIP — EBSCO: ~9.000 Britanya ↔ ~5.000 Jakobit. Savaşta ~1.000 İskoç ölü, ~50 Britanya kaybı; kaçanlardan 1.000+ ölü daha (toplamlarla çakışabilir).\n\n■ SEBEP — Jakobit isyanları Stuart hanedanını tahta döndürmeyi amaçlıyordu.\n\n■ SEYİR — Jakobitler ~20 dakika top ateşi yedi; saldırıya kalkan sol kanat üç hamle sonra bozulup kaçtı; Cumberland piyadesi Highlander'ın açık yan tarafına süngü eğitimi almıştı; çatışma ~40 dakika sürdü.\n\n■ SONUÇ — Jakobit isyanlarının sonu; Cumberland'a 'Kasap' lakabı.\n\n■ HARİTADA — Haritada sınır değişimi yok; İskoçya'da hanedan mücadelesinin sonu.",
+ "kesinlik": "tartismali",
+ "kaynak": "OKUNDU: EBSCO Research Starters 'Battle of Culloden' (https://www.ebsco.com/research-starters/history/battle-culloden).",
+ "ic_not": "CELISKI: EBSCO sayfası içinde tarih 16 Nisan (üstbilgi) ↔ 6 Nisan (gövde); Culloden 16 Nisan 1746 Jülyen = 27 Nisan Gregoryen, atlas 27 Nisan ile uyumlu (Britanya 1752'ye dek Jülyen). Kayıp rakamları tek kaynaktan ve toplamlar muhtemelen çakışıyor.",
+ "zincir": []
+},
+{
+ "id": "sv-panipat-1761",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Üçüncü Pânipat 1761: Ahmed Şah Dürrânî Marathaları nasıl bozdu?",
+ "olay": [
+  "1761-01-14|Pânipat"
+ ],
+ "kisa": "1761'de Ahmed Şah Dürrânî'nin Afgan ordusu Pânipat'ta Maratha ordusunu ağır bir yenilgiye uğrattı; kayıp sayıları çok tartışmalıdır.",
+ "metin": "■ NE ZAMAN / NEREDE — Ocak 1761 (atlas 14 Ocak), Pânipat ovası, Kuzey Hindistan; meydan muharebesi.\n\n■ TARAFLAR — Ahmed Şah Dürrânî (Afgan; Rohilla Necîbüddevle ve Avadh nevvabı Şücâüddevle müttefik, arama özeti) ↔ Maratha Konfederasyonu.\n\n■ KOMUTANLAR — Ahmed Şah ↔ Sadaşiv Bhau (Maratha); ikinci kaynak okunmadı.\n\n■ KUVVET VE KAYIP — Okunan sayfalarda sayı yok. Arama özetleri (okunmadı, ikincil/popüler) çok farklı: toplam ~60.000-125.000; ölü 20.000-40.000 (savaş alanı) ↔ ≥100.000 (Shejwalkar'a atfen, asker ve sivil); ~40.000 esir sonradan öldürüldü (Kaşi Raj'a atfen). Doğrulanmadı.\n\n■ SEBEP — Maratha'ların Mugal sonrası kuzeyde yayılması ve Dürrânî'nin Hindistan seferi (EBSCO: Marathalar 'kesin biçimde yenildi').\n\n■ SEYİR — Haftalar süren öncü çatışmaları sonrası büyük muharebe; ayrıntı okunmadı.\n\n■ SONUÇ — Maratha yayılması kuzeyde on yıl kadar durdu; Dürrânî ganimetle Kandahar'a döndü (kure DİA).\n\n■ HARİTADA — Delhi bölgesinde Maratha nüfuzunun çöküşü.",
+ "kesinlik": "tartismali",
+ "kaynak": "OKUNDU (ince): EBSCO 'Marāṭhā Wars' (https://www.ebsco.com/research-starters/history/maratha-wars/); kureansiklopedi.com 'Ahmed Şah Dürrânî' (DİA; 1760 seferi, Marataları ağır hezimete uğrattı, Cambridge History of India IV, 371-373). YALNIZ ARAMA ÖZETİ: İRTAD 3 (2019) DergiPark makalesi; TDV 'Ferruhâbâd', 'İmâdülmülk'; Shejwalkar, Panipat 1761.",
+ "ic_not": "ZAYIF KART — muharebe gövdesi okunamadı. CELISKI: gün — atlas 14 Ocak 1761 ↔ İRTAD (DergiPark, arama özeti) 'büyük muharebe 6 Ocak 1761'de başladı'; ikincisi ön çatışmalar olabilir, tam makale okunmadı. Kure DİA seferi '1760' verir, muharebe 1761. Tarihin yaygın 14 Ocak olduğu popüler sitelerde, hakemli teyit yok.",
+ "zincir": []
+},
+{
+ "id": "sv-salihiye-1773",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Sâlihiye 1773: Ali Bey'i kendi memlûku Ebü'z-Zeheb nasıl yendi?",
+ "olay": [
+  "1773-04-01|Sâlihiye"
+ ],
+ "kisa": "1773'te Mısır'ın şeyhülbeledi Ali Bey, Sâlihiye'de eski memlûku Ebü'z-Zeheb Muhammed Bey'e yenilip yaralandı ve kısa sürede öldü.",
+ "metin": "■ NE ZAMAN / NEREDE — Nisan-Mayıs 1773 (atlas 1 Nisan), Sâlihiye (Sinai yönündeki Doğu Delta), Mısır; meydan muharebesi.\n\n■ TARAFLAR — Ali Bey (Bulutkapan) ve müttefiki Zâhir el-Ömer ↔ Ebü'z-Zeheb Muhammed Bey (Osmanlı tarafı).\n\n■ KOMUTANLAR — Ali Bey ↔ Ebü'z-Zeheb Muhammed Bey.\n\n■ KUVVET VE KAYIP — kaynakta sayı bulunamadı.\n\n■ SEBEP — Ebü'z-Zeheb, Ali Bey'in en yakın memlûkuydu; Suriye seferinden Mısır'a dönüp Ali Bey'e karşı Yukarı Mısır'da güç topladı (arama özeti).\n\n■ SEYİR — Ali Bey Sâlihiye'de yenildi, yaralandı; ölümü yara ya da zehirlenme olarak iki rivayetle aktarılır.\n\n■ SONUÇ — Ali Bey öldü (1187/1773); hâkimiyet Ebü'z-Zeheb'e geçti, 1775'te onun ölümüyle Kölemenler arasında çekişme sürdü.\n\n■ HARİTADA — Mısır yeniden Osmanlı yanlısı Kölemen yönetimine döndü; Zâhir el-Ömer'in konumu sarsıldı.",
+ "kesinlik": "tartismali",
+ "kaynak": "YALNIZ ARAMA ÖZETİ: TDV İslâm Ansiklopedisi 'Ali Bey, Bulutkapan' ve 'Zâhir el-Ömer' (islamansiklopedisi.org.tr 403 verdi, gövde OKUNMADI). OKUNDU ama ilgisiz: kureansiklopedi.com 'Mısır' (ilk 100.000 karakter, Sâlihiye anılmıyor; Ali Bey 1760 şeyhülbeled, Ebü'z-Zeheb 1775'te öldü).",
+ "ic_not": "ZAYIF KART. CELISKI: gün — atlas 1 Nisan 1773 ↔ TDV arama özeti '8 Mayıs 1773' (yaralanma tarihi mi muharebe mi belirsiz). Tam TDV maddesi okunamadığı için hakem kararı verilmedi.",
+ "zincir": []
+},
+{
+ "id": "sv-seringapatam-1799",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Seringapatam 1799: Tîpû Sultan kılıç elde nasıl düştü?",
+ "olay": [
+  "1799-05-04|Seringapatam"
+ ],
+ "kisa": "4 Mayıs 1799'da General Harris'in Seringapatam'a genel hücumu başkenti düşürdü ve Tîpû Sultan çarpışırken öldü; Mysore Doğu Hindistan Şirketi denetimine girdi.",
+ "metin": "■ NE ZAMAN / NEREDE — 4 Mayıs 1799, Seringapatam (Şirîrangapattanam), Mysore başkenti; kuşatma ve hücum.\n\n■ TARAFLAR — Doğu Hindistan Şirketi ↔ Mysore Sultanlığı.\n\n■ KOMUTANLAR — Genel vali Richard Wellesley (savaşı yönetti), General George Harris (genel hücum), Arthur Wellesley (bir kol) ↔ Tîpû Sultan.\n\n■ KUVVET VE KAYIP — kaynakta sayı bulunamadı (EBSCO: üç İngiliz kolu kuşattı; Tîpû'nun ölümü 'kılıç elde, ölümcül yaralı').\n\n■ SEBEP — Wellesley, Tîpû'ya yardımcı ittifak (subsidiary) antlaşması dayattı; reddi savaş gerekçesi oldu (1798).\n\n■ SEYİR — İngilizler Tîpû'yu başkentine sıkıştırdı, surda gedik açtı, 4 Mayıs'ta genel hücum.\n\n■ SONUÇ — Tîpû öldü; Şirket Mysore'yu ilhak etmedi, eski Hindu hanedanı (beş yaşında bir çocuk) tahta çıkarıldı; Mysore 1947'ye dek prenslik devleti kaldı. Gerçek yönetici genel vali idi (kure DİA).\n\n■ HARİTADA — Mysore Sultanlığı biter, Hindu hanedanıyla Şirket vesayeti başlar.",
+ "kesinlik": "kesin",
+ "kaynak": "OKUNDU: EBSCO 'Mysore Wars' (https://www.ebsco.com/research-starters/military-history-and-science/mysore-wars/); kureansiklopedi.com 'Meysûr' (https://kureansiklopedi.com/en/detay/meysur; DİA özeti: Mayıs 1799, Tîpû meydanda öldü).",
+ "ic_not": "Gün 4 Mayıs EBSCO; kure DİA yalnız 'Mayıs 1799' verir, çelişki yok. Sayı yok. Genel savaş (Dördüncü Mysore) üst kartı yok.",
+ "zincir": []
+},
+{
+ "id": "sv-bailen-1808",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Bailén 1808: Napolyon'un ordusu ilk kez bir kolordu teslim etti",
+ "olay": [
+  "1808-07-19|Bailén"
+ ],
+ "kisa": "19 Temmuz 1808'de Castaños ve Reding'in İspanyol orduları Dupont'un kolordusunu Bailén'de sıkıştırdı; Dupont teslim oldu.",
+ "metin": "■ NE ZAMAN / NEREDE — 19 Temmuz 1808, Bailén, Endülüs (Jaén); meydan muharebesi ve ardından teslim (Andújar Sözleşmesi, 22 Temmuz, arama özeti).\n\n■ TARAFLAR — İspanya (ayaklanan juntalar) ↔ Napolyon'un Fransız ordusu.\n\n■ KOMUTANLAR — Francisco Javier Castaños, Reding, Coupigni, Lapeña ↔ Pierre Dupont, Vedel.\n\n■ KUVVET VE KAYIP — Görgü tanığı mektubu: Dupont ~12.000; Andújar'dan saldıran iki İspanyol tümeni ~14.000; Vedel ~9.000; Fransız kaybı ~2.200 ölü, ~400 yaralı (tarafgir tanık, yaklaşık). Arama özetleri: Fransız gücü 20.000-24.000, teslim olan ~17.000-17.600 (doğrulanmadı).\n\n■ SEBEP — Fransız işgali ve Joseph Bonaparte'ın kral ilanına karşı İspanyol ayaklanması.\n\n■ SEYİR — İspanyollar Fransız kolordusunu ayrı bölgelerde bulup arasına girdi; Dupont kuşatılıp müzakereye girdi.\n\n■ SONUÇ — Dupont'un askerleri esir; subaylar kılıç taşıdı; Vedel'in teslimi tartışmalı; Aralık 1808'de Junta Suprema Central kuruldu (EBSCO).\n\n■ HARİTADA — Güney İspanya Fransız denetiminden çıktı.",
+ "kesinlik": "tartismali",
+ "kaynak": "OKUNDU: Napoleon Series, 'The Capitulation of Bailén according to an Eyewitness' (Seville, 30 Temmuz 1808 tarihli anonim mektup; Patrón Sandoval/Miley, 2007) https://www.napoleon-series.org/military-info/battles/1808/Peninsula/Bailen/c_bailenmemoirs.html. OKUNDU (ince): EBSCO 'Peninsular War in Spain'. Arama özeti: military-history ve bataillesdefrance.fr.",
+ "ic_not": "Tanık metni tarafgir ve sayılar yaklaşık; hakemli monografi (Esdaile vb.) okunmadı. Gün 19 Temmuz tanık metniyle tutarlı. EBSCO 'San Martín' maddesi Bailén'i Fransız zaferi diye yanlış verir; kullanılmadı.",
+ "zincir": []
+},
+{
+ "id": "sv-vitoria-1813",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Vitoria 1813: Wellington Fransızları İspanya'dan nasıl sürdü?",
+ "olay": [
+  "1813-06-21|Vitoria"
+ ],
+ "kisa": "21 Haziran 1813'te Wellington Vitoria'da Joseph Bonaparte'ın ordusunu bozdu ve Fransızları Pireneler'in ötesine itti.",
+ "metin": "■ NE ZAMAN / NEREDE — 21 Haziran 1813, Vitoria, Bask bölgesi (kuzey İspanya); meydan muharebesi.\n\n■ TARAFLAR — İngiliz-Portekiz-İspanyol ordusu ↔ Fransa (Joseph Bonaparte'ın İspanya krallığı).\n\n■ KOMUTANLAR — Wellington (Arthur Wellesley) ↔ Joseph Bonaparte, Mareşal Jourdan (arama özeti).\n\n■ KUVVET VE KAYIP — Okunan sayfada sayı yok. (Arama özeti, wiki yansıları ağırlıklı: müttefik ~5.000, Fransız ~8.000 ve ~151 top; doğrulanmadı, gerekirse Gates/Glover okunmalı.)\n\n■ SEBEP — İspanya hükûmeti kendi ordularının komutasını Wellington'a vermişti; Fransızlar kuzeye çekiliyordu.\n\n■ SEYİR — Gövde okunamadı.\n\n■ SONUÇ — Fransızlar kuzeye, Pireneler ötesine sürüldü; Fransa'nın istilasının yolu açıldı; 25 Temmuz'da Fransızlar Pireneler'i geçti, 28'inde Sorauren'de durduruldu (EBSCO).\n\n■ HARİTADA — İspanya'nın Fransız denetimi fiilen bitti.",
+ "kesinlik": "kesin",
+ "kaynak": "OKUNDU (ince): EBSCO 'Peninsular War in Spain' (https://www.ebsco.com/research-starters/history/peninsular-war-spain/) ve 'Arthur Wellesley, First Duke of Wellington' (arama özeti). Britannica engelli, okunmadı.",
+ "ic_not": "ZAYIF KART: muharebe gövdesi (seyir, sayı) okunamadı. EBSCO 'Peninsular War' maddesinde 'Napolyon 22 Haziran'da tahttan çekildi' ve 'Fransa'ya giriş 21 Haziran' hataları görüldü (kullanılmadı).",
+ "zincir": []
+},
+{
+ "id": "sv-carabobo-1821",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Carabobo 1821: Bolívar Venezuela'nın bağımsızlığını nasıl kesinleştirdi?",
+ "olay": [
+  "1821-06-24|Carabobo"
+ ],
+ "kisa": "24 Haziran 1821'de Bolívar'ın Páez ve Cedeño bölükleri Carabobo ovasında La Torre'nin kralcı ordusunu yenip Venezuela'nın bağımsızlığını kesinleştirdi.",
+ "metin": "■ NE ZAMAN / NEREDE — 24 Haziran 1821, Carabobo ovası (Valencia yakını), Venezuela; meydan muharebesi.\n\n■ TARAFLAR — Cumhuriyetçi/yurtsever ordu ↔ İspanyol kralcılar.\n\n■ KOMUTANLAR — Simón Bolívar (başkomutan), José Antonio Páez, Cedeño ↔ Miguel de La Torre.\n\n■ KUVVET VE KAYIP — Üniversite sayfası: toplam 4.279 asker katıldı (bölüşümü yok); kralcı kaybı 2 üst subay, 120 alt subay, 2.786 er; yurtsever kaybı 'ağır' (rakam yok). Arama özetleri: yurtsever ~6.500-8.000 ↔ kralcı 4.000-5.000; Bolívar'ın raporu ~200, tarihçiler 300-500 (doğrulanmadı).\n\n■ SEBEP — Morillo Kasım 1820 ateşkesinden sonra İspanya'ya dönmüş, Bolívar ve Páez güçlenmişti (EBSCO).\n\n■ SEYİR — Bolívar mevzii cepheden aşılmaz bulup Páez ve Cedeño ile kralcı sağ kanadı vurdu; süvari kuzeyden girdi; Húsares de Fernando VII geri çekildi, Lanceros del Rey kaçtı.\n\n■ SONUÇ — Yurtseverler Valencia'ya kadar kovaladı; kalan kralcılar Puerto Cabello'ya sığındı; Caracas kurtuldu.\n\n■ HARİTADA — Venezuela büyük ölçüde kralcılardan temizlendi.",
+ "kesinlik": "tartismali",
+ "kaynak": "OKUNDU: Universidad de Carabobo Vicerrectorado Académico, efemérides 'Batalla de Carabobo' (https://viceacademico.uc.edu.ve/efemerides/historia/carabobo); EBSCO 'Bolívar's Military Campaigns' (ince). Arama özeti: kuvvet aralıkları.",
+ "ic_not": "Kaynak ulusal-üniversite efemeridi (akademik hakemli değil); sayılar ihtiyatla. Gün tutarlı. Kuvvet ve yurtsever kaybı kaynaklara göre çok değişiyor.",
+ "zincir": []
+},
+{
+ "id": "sv-ayacucho-1824",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Ayacucho 1824: Güney Amerika'da İspanyol egemenliğinin son büyük savaşı",
+ "olay": [
+  "1824-12-09|Ayacucho"
+ ],
+ "kisa": "9 Aralık 1824'te Sucre'nin yurtsever ordusu Ayacucho yaylasında Genel Vali La Serna'nın kralcı ordusunu yenip onu esir aldı.",
+ "metin": "■ NE ZAMAN / NEREDE — 9 Aralık 1824, Lima ile Cuzco arasında dar bir yayla (Ayacucho), Peru; meydan muharebesi.\n\n■ TARAFLAR — Yurtsever (Kolombiya-Peru) ordusu ↔ İspanyol kralcılar.\n\n■ KOMUTANLAR — Antonio José de Sucre ↔ Genel Vali José de La Serna.\n\n■ KUVVET VE KAYIP — EBSCO: kralcı 9.000 ↔ yurtsever 6.000; ölü: İspanyol 1.400 ↔ yurtsever 370.\n\n■ SEBEP — İspanya Peru'yu madenleri için son ana kadar elinde tuttu; 1823 siyasi sorunlar ordusunu böldü; Bolívar 6 Ağustos 1824'te Junín'de kazanıp komutayı Sucre'ye bıraktı.\n\n■ SEYİR — İspanyollar sol kanatta yanıltma yapıp yurtsever sağına saldırdı; yurtsever sağ önce geri çekildi, sonra sağ ve merkezle karşı saldırı, Sucre'nin yedeği kralcı sağ kanadı bozdu; çöken ordu kovalandı, La Serna yakalandı.\n\n■ SONUÇ — Ordunun kalanı 10 Aralık'ta teslim oldu; İspanyol askerlerin ülkelerine dönmesine izin verildi; dağınık birlikler birkaç yıl direndi.\n\n■ HARİTADA — Peru'da İspanyol hâkimiyeti fiilen bitti.",
+ "kesinlik": "tartismali",
+ "kaynak": "OKUNDU: EBSCO Research Starters 'Battle of Ayacucho' (https://www.ebsco.com/research-starters/military-history-and-science/battle-ayacucho/). Arama özeti: EBSCO Sucre ve Güney Amerika bağımsızlık savaşları maddeleri.",
+ "ic_not": "Gün: EBSCO farklı maddelerinde 7, 8, 9 Aralık geçer; Ayacucho maddesi 9 Aralık verir (atlas ile uyumlu). Kayıp rakamları tek kaynaktan.",
+ "zincir": []
+},
+{
+ "id": "sv-miyani-1843",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Miyânî 1843: Napier 2.800 askerle Sind'i nasıl aldı?",
+ "olay": [
+  "1843-02-17|Miyânî"
+ ],
+ "kisa": "17 Şubat 1843'te General Napier'in ~2.800 kişilik ordusu Miyânî'de ~20.000 Belûc'u yendi; Sind İngiliz denetimine girdi.",
+ "metin": "■ NE ZAMAN / NEREDE — 17 Şubat 1843, Miyânî (Miani), Haydarâbâd yakını, Sind (bugünkü Pakistan); meydan muharebesi.\n\n■ TARAFLAR — Doğu Hindistan Şirketi ↔ Sind Emirleri'nin Belûc kuvvetleri (Talpur).\n\n■ KOMUTANLAR — Sir Charles Napier ↔ Sind Emiri (EBSCO adını vermez).\n\n■ KUVVET VE KAYIP — EBSCO: İngiliz-Hint ~2.800 ↔ Belûc ~20.000; Belûc ~5.000 ölü, İngiliz 256 ölü-yaralı.\n\n■ SEBEP — Belûclar Vali Lord Auckland'ın ağır koşullarına öfkeliydi; 15 Şubat'ta ~8.000 Belûc Haydarâbâd'daki İngiliz residency'sine (James Outram) saldırdı.\n\n■ SEYİR — Napier (61 yaşında) bizzat savaştı; yakın dövüşte İngilizler az kalsın ezilecekti; 9. Bengal Süvarisi'nin hücumu muharebeyi çevirdi.\n\n■ SONUÇ — Belûc ordusu bozuldu; Birinci Afgan Savaşı sonrası İngiliz morali yükseldi.\n\n■ HARİTADA — Sind Talpur emirliklerinden İngiliz Hindistanı'na geçti.",
+ "kesinlik": "tartismali",
+ "kaynak": "OKUNDU: EBSCO Research Starters 'Battle of Miani' (https://www.ebsco.com/research-starters/military-history-and-science/battle-miani/).",
+ "ic_not": "Sayılar tek kaynaktan (EBSCO); Belûc ordusu büyüklüğü İngiliz kaynaklı olabilir. 'Talpur' bağı EBSCO'da yok, atlas maddesi ve genel bilgi. Gün tutarlı.",
+ "zincir": []
+},
+{
+ "id": "sv-solferino-1859",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Solferino 1859: iki imparatorun ordusu neden birbirine tesadüfen çarptı?",
+ "olay": [
+  "1859-06-24|Solferino"
+ ],
+ "kisa": "24 Haziran 1859'da Fransa ve Piyemonte-Sardinya ortak ordusu Solferino'da Avusturya'yı yendi; savaş Lombardiya'yı Piyemonte'ye verdi ve Kızılhaç'ın doğuşunu doğurdu.",
+ "metin": "■ NE ZAMAN / NEREDE — 24 Haziran 1859, Solferino, Mantua yakını, Kuzey İtalya; meydan muharebesi.\n\n■ TARAFLAR — Fransa ve Piyemonte-Sardinya ↔ Avusturya İmparatorluğu.\n\n■ KOMUTANLAR — III. Napolyon ve II. Vittorio Emanuele ↔ Avusturya imparatoru Franz Joseph (bizzat komuta etti); Benedek kuzey kolordusunda.\n\n■ KUVVET VE KAYIP — EBSCO: müttefik ~118.600 asker, 320 top ↔ Avusturya ~120.000, 451 top. Avusturya: 2.292 ölü, 8.638 yaralı, 10.807 kayıp/esir; müttefik: 2.313 ölü, 12.102 yaralı, 2.776 kayıp. Piyemontelilerin ~5.521'i (yaklaşık 25.000 içinden).\n\n■ SEBEP — Piyemonte Lombardiya'yı almak istedi; Cavour'un diplomasisi Fransız ittifakını sağladı; Napolyon gizlice Nice ve Savoie'yi istedi.\n\n■ SEYİR — Müttefikler sabah karanlığında Avusturyalıların mevzide olduğunu bilmeden ilerledi; Fransız saldırıları parça parçaydı; Piyemonteliler Benedek'i yaramadı; Avusturya yedeksiz karşı saldırı yaptı; akşama doğru Franz Joseph çekilmeyi emretti.\n\n■ SONUÇ — Müttefikler yorgunluktan kovalayamadı; Villafranca'da Lombardiya Piyemonte'ye, Nice ve Savoie Fransa'ya geçti, Veneto Avusturya'da kaldı; Dunant'ın yaralı yardımı 1863'te Kızılhaç'ı doğurdu.\n\n■ HARİTADA — Lombardiya Avusturya'dan Piyemonte'ye geçti.",
+ "kesinlik": "tartismali",
+ "kaynak": "OKUNDU: EBSCO Research Starters 'Battle of Solferino' (https://www.ebsco.com/research-starters/history/battle-solferino).",
+ "ic_not": "Sayılar EBSCO'da tek kaynaktan; Piyemonte kaybı toplamlara dahil mi belirsiz. Aynı güne bağlı mevcut 'kimdir' kartı (hb2-solferino-dunant-1859) farklı türdedir, mükerrer değil.",
+ "zincir": [
+  "sv-italyan-ii-bagimsizlik-savasi-1859"
+ ]
+},
+{
+ "id": "sv-seleneko-1887",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Şeleneko 1887: Harar Emirliği tek muharebede nasıl yıkıldı?",
+ "olay": [
+  "1887-01-07|Şeleneko"
+ ],
+ "kisa": "7 Ocak 1887'de Harar Emiri Abdullah, Menelik'in Habeş ordusuyla Şeleneko'da karşılaştı; yenileceğini anlayıp kaçtı ve Harar Emirliği sona erdi.",
+ "metin": "■ NE ZAMAN / NEREDE — 7 Ocak 1887, Şeleneko (Chelenqo), Harar yakını, Doğu Etiyopya; meydan muharebesi.\n\n■ TARAFLAR — Harar Emirliği ↔ Şeva/Habeşistan ordusu (Menelik).\n\n■ KOMUTANLAR — Emir Abdullah ↔ Menelik'in kuvvetleri (komutan adı okunmadı).\n\n■ KUVVET VE KAYIP — Arama özeti (TDV 'Harar'): Abdullah ~5.000 kişi; Habeş ordusu Kasım 1886'da Harar'a ~20.000 askerle yürüdü. Kayıp rakamı bulunamadı.\n\n■ SEBEP — Cildessa'da bir İtalyan birliğine saldırı ve İtalyan danışmanların Menelik'i Harar'ı işgale teşvik etmesi (arama özeti).\n\n■ SEYİR — Emir Abdullah Şeleneko'da Habeş ordusuyla karşılaştı; yenileceğini anlayınca Ogaden'e kaçtı.\n\n■ SONUÇ — Harar işgal edildi, emirlik bağımsızlığını yitirdi; Abdullah sonradan Harar'a dönüp maaş bağlandı ve 1930'da öldü.\n\n■ HARİTADA — Harar bölgesi Habeşistan'a (Şeva yönetimine) geçti.",
+ "kesinlik": "tartismali",
+ "kaynak": "YALNIZ ARAMA ÖZETİ: TDV İslâm Ansiklopedisi 'Harar' (islamansiklopedisi.org.tr 403 verdi, gövde OKUNMADI). OKUNDU ama bilgi yok: kureansiklopedi.com 'Etiyopya' (yalnız 'Harar işgal edildi (1887)', Şeleneko anılmaz).",
+ "ic_not": "ZAYIF KART — YALNIZ ARAMA ÖZETİ. Tek kaynak (TDV 'Harar', özetlenmiş alıntı); ikinci bağımsız kaynak bulunamadı. Gün 7 Ocak 1887 atlas ile aynı.",
+ "zincir": []
+},
+{
+ "id": "sv-khongcom-1891",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Khongcom 1891: Manipur'un son savunması İngilizlere karşı nasıl bitti?",
+ "olay": [
+  "1891-04-23|Khongcom"
+ ],
+ "kisa": "23 Nisan 1891'de Khongjom'da küçük bir Manipur kuvveti İngiliz sütununa karşı savunma yaptı ve bozuldu; Manipur krallığı bağımsızlığını yitirdi.",
+ "metin": "■ NE ZAMAN / NEREDE — 23 Nisan 1891, Khongjom (Khongcom), Thoubal, Manipur; savunma muharebesi (Anglo-Manipur Savaşı'nın sonu).\n\n■ TARAFLAR — Manipur Krallığı ↔ İngiliz Hindistanı (Tamu sütunu).\n\n■ KOMUTANLAR — Paona Brajabashi (Manipur) ↔ İngiliz sütunu (Albay Rennick adı bir özette geçer; kaynaklar tutarsız).\n\n■ KUVVET VE KAYIP — kaynakta sayı bulunamadı (okunan akademik kaynak yok; yerel/popüler özetlerde ~350 İngiliz piyadesi ve 2 top, Manipur tarafı daha az ve zayıf donanımlı; doğrulanmadı).\n\n■ SEBEP — Manipur içi hanedan çatışması (Tikendrajit) ve İngiliz müdahalesi; ayrıntı okunmadı.\n\n■ SEYİR — Manipurlular nehir kıyısında topraktan bir mevzi kurdu; İngilizler top ve yoğun tüfek ateşiyle onları bozdu.\n\n■ SONUÇ — Muharebeden kısa süre sonra Imphal düştü; Tikendrajit 13 Ağustos 1891'de asıldı.\n\n■ HARİTADA — Manipur İngiliz himayesindeki prenslik devletine döndü.",
+ "kesinlik": "tartismali",
+ "kaynak": "YALNIZ ARAMA ÖZETİ: Cambridge Univ. Press: S. N. A. Parratt, Tikendrajit (1992, atıf), Court Chronicle of the Kings of Manipur (arama özeti, gövde okunmadı); yerel gazete/portal özetleri (kaynak sayılmadı). Tam sayfa OKUNMADI.",
+ "ic_not": "ZAYIF KART. Akademik muharebe anlatımı okunamadı; sayılar ve komutan adları (Rennick/Graham/Drury) kaynaklarda çelişkili. Gün (23 Nisan) tüm özetlerde ortak.",
+ "zincir": []
+},
+{
+ "id": "sv-kirkkilise-1912",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Kırkkilise 1912: Osmanlı Şark Ordusu neden Lüleburgaz'a çekildi?",
+ "olay": [
+  "1912-10-24|Kırkkilise"
+ ],
+ "kisa": "22-24 Ekim 1912'de Bulgar III. Ordusu Kırkkilise'de Osmanlı Şark Ordusu'nu yendi; Osmanlı ordusu Lüleburgaz'a çekildi, Bulgarlar şehri 24 Ekim'de işgal etti.",
+ "metin": "■ NE ZAMAN / NEREDE — 22-24 Ekim 1912 (kaynaklara göre 21-24 ya da 22-23), Kırkkilise (Kırklareli), Doğu Trakya; meydan muharebesi.\n\n■ TARAFLAR — Osmanlı Şark Ordusu ↔ Bulgar ordusu (III. Ordu, Edirne'nin kuzeydoğusundan I. Ordu).\n\n■ KOMUTANLAR — Abdullah Paşa (Şark Ordusu; Lüleburgaz-Pınarhisar hattına çekilme emri), III. Kolordu'dan Mahmud Muhtar Paşa ↔ General Dimitriev (Bulgar III. Ordusu).\n\n■ KUVVET VE KAYIP — kaynakta sayı bulunamadı. Bir arama özeti Osmanlı kaybını 500 olarak anar (bağlamı belirsiz).\n\n■ SEBEP — Birinci Balkan Savaşı'nın ilk büyük çarpışması; Bulgar planı Edirne-İstanbul demiryolu eksenini kesmekti.\n\n■ SEYİR — 22 Ekim'de Bulgar III. Ordusu Kırkkilise'ye yoğun saldırı başlattı; Osmanlı hattı Kırkkilise-Edirne-Yenice'ye çekilmeye karar verdi; Süloğlu ve Yoğuntaş'ta çarpışmalar 23 Ekim öğlene sürdü.\n\n■ SONUÇ — Osmanlı ordusu Lüleburgaz'a çekildi; Bulgarlar vagon, lokomotif ve erzak depolarını ele geçirdi; şehir ~9 ay işgalde kaldı, 21 Temmuz 1913'te geri alındı.\n\n■ HARİTADA — Kırkkilise ve Doğu Trakya'nın kuzey kesimi Bulgar denetimine girdi.",
+ "kesinlik": "tartismali",
+ "kaynak": "YALNIZ ARAMA ÖZETİ: DergiPark makaleleri (article-file 321307 Trakya Üniv. SBD; 595074 İngiliz Belgeleri'nde Balkan Harbi; 2299623 Akademik Tarih ve Araştırmalar D. 2022, 6; 701134); TDV 'Kırklareli'. 321307 ve 2299623 indirildi, metin çıkarıldı ama muharebe bölümü bulunamadı (yalnız geçerken anıyor); 595074 >10 MB okunamadı.",
+ "ic_not": "ZAYIF KART. CELISKI: muharebe günleri — 22-24 Ekim (bir DergiPark makalesi) ↔ 22-23 Ekim (başka) ↔ 21-24 (başka); atlas 24 Ekim aslında şehrin işgal günü. 'Kölemen Abdullah Paşa' ifadesi bir arama özetinde var, ikinci özette 'Kölemen' geçmiyor. Bulgar kaybı bulunamadı.",
+ "zincir": [
+  "sv-balkan-savaslari-1912"
+ ]
+},
+{
+ "id": "sv-marne-1914",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Birinci Marne 1914: Paris taksilerle mi kurtuldu?",
+ "olay": [
+  "1914-09-05|Birinci Marne",
+  "1914-09-05|Marne Savaşı",
+  "1914-09-06|Birinci Marne"
+ ],
+ "kisa": "5-9 Eylül 1914'te Fransız-İngiliz karşı saldırısı Alman ordularının arasındaki boşluğu kullanıp Paris'e yürüyüşü durdurdu; Schlieffen Planı çöktü.",
+ "metin": "■ NE ZAMAN / NEREDE — 5-9 Eylül 1914, Marne vadisi, Paris'in doğusu; ordular arası meydan muharebesi.\n\n■ TARAFLAR — Fransa ve İngiliz Seferi Kuvveti ↔ Almanya.\n\n■ KOMUTANLAR — Joffre (başkomutan), Foch (9. Ordu), Franchet d'Espèrey (5. Ordu), Galliéni (Paris), John French ↔ Moltke, Kluck (1. Ordu), Bülow (2. Ordu).\n\n■ KUVVET VE KAYIP — EBSCO: Alman 1. ve 2. orduları Batı'daki 78 piyade tümeninin 32'sini içerir; toplam kuvvet ve kayıp rakamı kaynakta yok.\n\n■ SEBEP — Moltke değiştirilmiş Schlieffen Planı'nda sol kanadı güçlendirmişti; 20-24 Ağustos Fransız sınır taarruzu başarısızdı, Joffre 25 Ağustos'ta geri çekilmeyi emretti; Kluck birliklerini Bülow'dan uzaklaştırıp aralarında boşluk açtı.\n\n■ SEYİR — Joffre taarruzu 4 Eylül'de emretti, ama muharebe 5 Eylül'de Paris garnizonu Kluck'ın sağ kanadına çarpınca bir gün erken başladı; boşluk ~20 mile çıktı; 6 Eylül'de Fransız 5. Ordusu ve İngilizler boşluğa girdi; Foch Alman karşı saldırılarını iki gün püskürttü; 9 Eylül'de Almanlar Aisne ötesine ~60 mil çekildi.\n\n■ SONUÇ — Paris kurtuldu, hızlı zafer planı çöktü, hendek savaşı ~3 yıl sürdü; Moltke 14 Eylül'de görevden alındı.\n\n■ HARİTADA — Batı Cephesi Marne'dan Aisne'e oturdu.",
+ "kesinlik": "kesin",
+ "kaynak": "OKUNDU: EBSCO Research Starters 'First Battle of the Marne' (https://www.ebsco.com/research-starters/military-history-and-science/first-battle-marne/). Arama özeti: EBSCO 'Battle of the Marne'.",
+ "ic_not": "CELISKI: başlangıç günü — atlas maddeleri 5 Eylül (iki kronoloji) ↔ 6 Eylül ('başladı', COK_FRANSA_C); EBSCO'ya göre çatışma 5 Eylül'de başladı, planlı taarruz 6 Eylül'dü. Bir arama özeti ayrıca 'EBSCO başka bir maddesinde 6-12 Eylül' diyor (okunmadı). Taksi anlatısı okunan sayfada yok (arama özeti).",
+ "zincir": [
+  "sv-i-dunya-savasi-1914"
+ ]
+},
+{
+ "id": "sv-somme-1916",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Somme 1916: ilk gün 60.000 İngiliz neden düştü?",
+ "olay": [
+  "1916-07-01|Somme"
+ ],
+ "kisa": "1 Temmuz 1916'da başlayan Somme taarruzunun ilk gününde İngilizler ~60.000 kayıp verdi; harekât Kasım'a dek sürdü ve yarma sağlanamadı.",
+ "metin": "■ NE ZAMAN / NEREDE — 1 Temmuz-18 Kasım 1916, Somme Nehri, Amiens yakını, Kuzey Fransa; kuşatma-hendek taarruzu.\n\n■ TARAFLAR — İngiliz İmparatorluğu ve Fransa ↔ Almanya.\n\n■ KOMUTANLAR — Haig, Joffre ↔ Falkenhayn.\n\n■ KUVVET VE KAYIP — EBSCO: ~600.000 İngiliz ve ~150.000 Fransız ↔ ~120.000 Alman. İlk gün: ~20.000 İngiliz ölü + ~40.000 yaralı; Alman ≤6.000. Toplam: İngiliz 419.654 (73.412'si kimliksiz/bulunamayan), Fransız 194.451, Alman 600.000'den fazla.\n\n■ SEBEP — Haig batı cephesindeki kilitlenmeyi yarmak, Verdun'deki Fransız baskısını azaltmak ve Bapaume'yi almak istedi.\n\n■ SEYİR — 7 gün süren, 1,5 milyon mermili bombardıman; Alman savunucular derin sığınaklarda kurtuldu, İngiliz bariyeri erken kalkınca Alman makineli tüfekleri açıldı, tel çoğu yerde sağlamdı; Eylül'de ilk tanklar sınırlı ilerleme sağladı.\n\n■ SONUÇ — Yarma yok; İngilizler ~7 mil ilerledi, cephe kilitli kaldı.\n\n■ HARİTADA — Cephe hattı yaklaşık 7 mil kaydı; devlet sınırı değişmedi.",
+ "kesinlik": "tartismali",
+ "kaynak": "OKUNDU: EBSCO Research Starters 'Battle of the Somme' (https://www.ebsco.com/research-starters/military-history-and-science/battle-somme/). Bibliyografya (okunmadı): Middlebrook 1972; Liddle 1992.",
+ "ic_not": "Sayılar tek kaynaktan; Alman kaybı için kaynaklar çok farklı (>600.000 iddiası tartışmalı, okunmadı). İlk gün atlas maddesi ile aynı gün.",
+ "zincir": [
+  "sv-i-dunya-savasi-1914"
+ ]
+},
+{
+ "id": "sv-caporetto-1917",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Caporetto 1917: İtalyan cephesi nasıl bir gecede yarıldı?",
+ "olay": [
+  "1917-10-24|Caporetto yarması",
+  "1917-10-24|Caporetto Bozgunu"
+ ],
+ "kisa": "24 Ekim 1917'de Avusturya-Alman ordusu Isonzo'yu geçip Caporetto'dan İtalyan cephesini yardı; İtalya Piave'ye çekildi, İngiliz-Fransız takviyesiyle dayandı.",
+ "metin": "■ NE ZAMAN / NEREDE — 24 Ekim-27 Kasım 1917 civarı, Caporetto (Kobarid, Slovenya) ile Piave arası; yarma taarruzu (12. Isonzo Muharebesi).\n\n■ TARAFLAR — İtalya (sonra İngiliz ve Fransız birlikleri) ↔ Avusturya-Macaristan ve Almanya.\n\n■ KOMUTANLAR — Luigi Cadorna (9 Kasım'da yerine Armando Diaz) ↔ Otto von Below. (EBSCO ayrıca 'Yüzbaşı Erwin Rommel komutasında' der; bu ast rütbe ve rol açıklanmaz.)\n\n■ KUVVET VE KAYIP — kaynakta sayı bulunamadı.\n\n■ SEBEP — Sayfa nedenleri açıklamaz; Ungari (JMH 2012) aksine, tarihçiler yenilgiyi Savaş sonrası 'bozgunculuk' suçlamasından çok İtalyan ordusunun taktik, lojistik ve stratejik eksiklerinde görür (arama özeti).\n\n■ SEYİR — 24 Ekim: Isonzo geçildi ve Caporetto alındı; 25 Ekim Torre'ye ulaşıldı, İtalyan geri çekilişi başladı; 9 Kasım Diaz komutayı aldı; 23 Kasım Below'un son hücumu Piave hattını yaramadı; 27 Kasım İngiliz-Fransız birlikleri geldi.\n\n■ SONUÇ — İlerleme Piave'de durdu; Alman birlikleri Batı Cephesi'ne çağrıldı.\n\n■ HARİTADA — Friuli ve Veneto'nun bir kısmı işgal edildi, cephe Piave'ye kaydı.",
+ "kesinlik": "tartismali",
+ "kaynak": "OKUNDU: EBSCO Research Starters 'Battle of Caporetto' (https://www.ebsco.com/research-starters/military-history-and-science/battle-caporetto/). Arama özeti: Ungari, Journal of Military History 2012 (resmî soruşturma).",
+ "ic_not": "EBSCO'daki 'Rommel komutasında' ifadesi hatalı/yanıltıcı olabilir (Rommel bir tabur/müfreze komutanıydı); kullanılmadı. Sayı yok. Gün 24 Ekim ortak.",
+ "zincir": [
+  "sv-i-dunya-savasi-1914"
+ ]
+},
+{
+ "id": "sv-marne-ikinci-1918",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "İkinci Marne 1918: Ludendorff'un son taarruzu neden bir günde ters döndü?",
+ "olay": [
+  "1918-07-15|İkinci Marne"
+ ],
+ "kisa": "15 Temmuz 1918'de Almanya'nın son büyük taarruzu Marne'da başladı, 18 Temmuz'da Foch'un karşı saldırısıyla durdu ve Müttefik karşı taarruz dönemi açıldı.",
+ "metin": "■ NE ZAMAN / NEREDE — 15 Temmuz-Ağustos başı 1918 (çekirdek: 15-18 Temmuz), Marne ve Reims çevresi, Fransa; taarruz ve karşı taarruz.\n\n■ TARAFLAR — Fransa, İngiltere, ABD ve İtalyan birlikleri ↔ Almanya.\n\n■ KOMUTANLAR — Foch (Müttefik) ↔ Ludendorff.\n\n■ KUVVET VE KAYIP — Arama özeti: 23 Alman tümeni (1. ve 3. ordular) Reims doğusunda Fransız 4. Ordusu'na saldırdı; Foch'un 18 Temmuz karşı taarruzunda 24 Fransız tümeni. Kayıp: Alman ~168.000 (29.367 esir dahil) ↔ Fransız ~95.000 (özetten); sayılar ve kapsam tutarsız, doğrulanmadı.\n\n■ SEBEP — Ludendorff Flandre'dan Müttefik gücü çekmek ve Reims'i almak istedi.\n\n■ SEYİR — 15-17 Temmuz Alman taarruzu çoğu yerde durdu; 18 Temmuz Foch hazır karşı taarruzu başlattı.\n\n■ SONUÇ — Almanlar 22 Temmuz'a dek Bahar taarruzu öncesi hatlarına itildi; Foch Fransa mareşali oldu.\n\n■ HARİTADA — Cephe Marne cebinden Aisne-Vesle hattına kaydı.",
+ "kesinlik": "tartismali",
+ "kaynak": "YALNIZ ARAMA ÖZETİ: worldhistory.org 'Second Battle of the Marne', historyofwar.org, cheminsdememoire.gouv.fr (Fransız devlet sitesi; erişilemedi), govinfo ABD ordu tarihi; hiçbiri OKUNMADI. EBSCO sayfası 404.",
+ "ic_not": "ZAYIF KART — YALNIZ ARAMA ÖZETİ. 168.000 Alman kaybı bazı özetlerde yalnız Alman, bazılarında toplam. Atlas günü 15 Temmuz tutarlı.",
+ "zincir": [
+  "sv-i-dunya-savasi-1914"
+ ]
+},
+{
+ "id": "sv-vittorio-veneto-1918",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Vittorio Veneto 1918: Avusturya-Macaristan cephesi nasıl çöktü?",
+ "olay": [
+  "1918-10-24|Vittorio Veneto"
+ ],
+ "kisa": "24 Ekim-3 Kasım 1918'de İtalyan taarruzu Piave'yi geçip Avusturya-Macaristan cephesini böldü; 3 Kasım'da Villa Giusti mütarekesi imzalandı.",
+ "metin": "■ NE ZAMAN / NEREDE — 24 Ekim-3 Kasım 1918 (bir kaynak 4 Kasım), Piave ve Monte Grappa, Kuzey İtalya; büyük taarruz.\n\n■ TARAFLAR — İtalya (İngiliz ve Fransız birlikleriyle) ↔ Avusturya-Macaristan.\n\n■ KOMUTANLAR — Armando Diaz ↔ Avusturya-Macaristan komutanlığı (adı okunmadı).\n\n■ KUVVET VE KAYIP — kaynakta sayı bulunamadı.\n\n■ SEBEP — Müttefik zaferi ve Avusturya-Macaristan'ın iç çözülmesi.\n\n■ SEYİR — İtalyan 8. Ordusu 30 Ekim'de Vittorio Veneto'ya ulaşıp cepheyi ikiye böldü; 28 Ekim'de Avusturya mütareke istemişti; tarihçiler geri çekilişin 30 Ekim'den önce kendiliğinden olmadığını tartışır.\n\n■ SONUÇ — Villa Giusti Mütarekesi 3 Kasım 1918'de imzalandı (yalnız Avusturya için; Macaristan sonra Belgrad'da).\n\n■ HARİTADA — Avusturya-Macaristan'ın İtalya cephesi dağıldı; Trentino ve Trieste yolu açıldı.",
+ "kesinlik": "tartismali",
+ "kaynak": "YALNIZ ARAMA ÖZETİ: 1914-1918-online (ansiklopedi; 'Anubis' erişim engeli, OKUNMADI); The National Archives (UK) blog; esercito.difesa.it; historyofwar.org. Hiçbiri tam OKUNMADI.",
+ "ic_not": "ZAYIF KART — YALNIZ ARAMA ÖZETİ. CELISKI: bitiş günü 3 ↔ 4 Kasım (1914-1918-online 4 Kasım); başlangıç 23 ↔ 24 Ekim (Monte Grappa kolu).",
+ "zincir": [
+  "sv-i-dunya-savasi-1914"
+ ]
+},
+{
+ "id": "sv-varsova-1920",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Varşova 1920: Piłsudski Kızıl Ordu'yu karşı saldırıyla nasıl bozdu?",
+ "olay": [
+  "1920-08-16|Varşova"
+ ],
+ "kisa": "14 Ağustos 1920'de Varşova'ya saldıran Tukhachevsky'nin ordusu, 16 Ağustos'ta Piłsudski'nin kanat karşı saldırısıyla bozuldu.",
+ "metin": "■ NE ZAMAN / NEREDE — Ağustos 1920 (karşı saldırı 16 Ağustos), Varşova ve çevresi, Polonya; meydan muharebesi (Polonya-Sovyet Savaşı).\n\n■ TARAFLAR — Polonya ↔ Sovyet Rusya.\n\n■ KOMUTANLAR — Józef Piłsudski ve Gen. Rydz-Śmigły (vurucu kuvvet) ↔ Mihail Tukhachevsky.\n\n■ KUVVET VE KAYIP — EBSCO: toplam kuvvet yok; Piłsudski zayıflamış gücünün yaklaşık üçte birini vurucu kuvvete topladı. Sovyet kaybı ~150.000 (Polonya kaybının üç katı; ima edilen ~50.000); 100.000'den fazla Sovyet askeri esir/enterne.\n\n■ SEBEP — Nisan 1920 Polonya-Ukrayna taarruzu Bolşevik ordusunu yok etmedi; Bolşevikler Temmuz'da kuzeyde karşı saldırdı, sonra güneyde saldırıp Polonya'yı geri attı.\n\n■ SEYİR — Piłsudski başkenti kalan kuvvetle tuttu, vurucu kuvveti Sovyet ilerleyişinin yanına gönderdi; 14 Ağustos Tukhachevsky batıdan cepheden ve kuşatmayla saldırdı; 16 Ağustos Polonya kuzeye karşı saldırıp altı günde 250 km'den fazla ilerledi.\n\n■ SONUÇ — Sovyet ordusu dağınık çekildi; Sovyet kuvvetlerinin bir kısmının Lwów'a yönelmesi kritik hata sayıldı (EBSCO).\n\n■ HARİTADA — Polonya bağımsızlığı korundu, Sovyet batı ilerleyişi durdu.",
+ "kesinlik": "tartismali",
+ "kaynak": "OKUNDU: EBSCO Research Starters 'Battle of Warsaw' (https://www.ebsco.com/research-starters/military-history-and-science/battle-warsaw/).",
+ "ic_not": "Sayılar tek kaynaktan, Sovyet kaybı oranlı verilmiş (Polonya kaybı doğrudan yok). Atlas günü 16 Ağustos (karşı saldırı) EBSCO ile aynı.",
+ "zincir": []
+},
+{
+ "id": "sv-kursk-1943",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Kursk 1943: Citadel harekâtı neden Almanya'nın son büyük taarruzu oldu?",
+ "olay": [
+  "1943-07-05|Kursk"
+ ],
+ "kisa": "5 Temmuz 1943'te Almanya Kursk çıkıntısına Citadel harekâtını başlattı; derin Sovyet savunması taarruzu durdurdu, Prokhorovka tank muharebesi ve Hitler'in 13 Temmuz'da durdurması sonuçtu.",
+ "metin": "■ NE ZAMAN / NEREDE — 5-15 Temmuz 1943 (başka bir EBSCO maddesi 4-12), Kursk çıkıntısı, Kiev'in ~250 mil kuzeydoğusu; büyük tank-taarruz muharebesi.\n\n■ TARAFLAR — Almanya (SS tümenleri dahil) ↔ Sovyetler Birliği.\n\n■ KOMUTANLAR — Manstein, Kluge ↔ Rokossovski, Vatutin (Zhukov arama özetinde).\n\n■ KUVVET VE KAYIP — EBSCO: ~700.000 Alman ↔ ~1,3 milyon Sovyet; 12 Temmuz'da Prokhorovka'da ~1.200 tank; Sovyet zırh, uçak ve topçu üstünlüğü. Kayıp: bu maddede yok; kuzey saldırısının 7 Temmuz'a dek ~25.000 asker ve 200 tank kaybettiği başka EBSCO özetinde geçer (okunmadı). Toplam kayıplar kaynakta farklı.\n\n■ SEBEP — Stalingrad sonrası Almanya, büyük taarruz yeteneğini göstermek ve inisiyatifi geri almak istedi; Citadel Tiger ve Ferdinand üretim gecikmeleriyle ertelendi.\n\n■ SEYİR — 5 Temmuz iki cepheden taarruz; ilk savunma hattı aşıldı ama üçüncü günde ilerleme tıkandı; 12 Temmuz Prokhorovka; 13 Temmuz Hitler taarruzu durdurdu.\n\n■ SONUÇ — Çıkıntı yok edilemedi; Almanya'nın Doğu Cephesi'ndeki son büyük taarruzu oldu.\n\n■ HARİTADA — Cephe hattı değişimi büyük ölçüde Sovyet karşı taarruzlarına sonradan bağlanır.",
+ "kesinlik": "tartismali",
+ "kaynak": "OKUNDU: EBSCO Research Starters 'Battle of Kursk' (https://www.ebsco.com/research-starters/diplomacy-and-international-relations/battle-kursk/). Arama özeti: EBSCO 'Tank Battle at Kursk Devastates German Forces'; Cross, The Battle of Kursk (2005) bibliyografyada.",
+ "ic_not": "CELISKI: gün aralığı — EBSCO 'Battle of Kursk' 5-15 Temmuz ↔ EBSCO 'Tank Battle at Kursk' 4-12 Temmuz (arama özeti, okunmadı); atlas 5 Temmuz ile birincisi uyumlu. Toplam kuvvet/kayıp rakamları tek kaynak.",
+ "zincir": [
+  "sv-ii-dunya-savasi-1939"
+ ]
+},
+{
+ "id": "sv-brunanburh-937",
+ "tur": "savas-hikayesi",
+ "yayin_adayi": false,
+ "baslik": "Brunanburh 937: Athelstan İskoç-Galli-Viking ittifakını nerede yendi?",
+ "olay": [
+  "937-01-01|Brunanburh"
+ ],
+ "kisa": "937 yazının sonlarında Wessex kralı Athelstan, bir Norse-Kelt ittifakını Brunanburh'ta yendi; savaşın yeri bugün de tartışmalıdır.",
+ "metin": "■ NE ZAMAN / NEREDE — 937, 'yaz sonu' (Cambridge bölümü); yeri bilinmiyor: Lanchester (Durham; Andrew Breeze), Bromborough (Cheshire), Durham dışı, Bromeridge (Northumberland) önerileri. Atlas 01-01, yıl hassasiyetidir.\n\n■ TARAFLAR — Wessex ve Mercia (Athelstan) ↔ Dublin'li Norse'lar (Olaf), İskoçlar (III. Constantine), Strathclyde Britonları.\n\n■ KOMUTANLAR — Athelstan (kardeşi Edmund) ↔ Olaf, Constantine (arama özeti; okunan sayfalar yalnız Athelstan'ı adlandırır).\n\n■ KUVVET VE KAYIP — kaynakta sayı bulunamadı.\n\n■ SEBEP — Kuzey ittifakı Athelstan'ın krallığına karşı saldırdı (okunan sayfalarda ayrıntı yok).\n\n■ SEYİR — Anglo-Sakson Vakayinamesi'nin 937 girişi kısadır; altı nüshada 73 dizelik bir şiir eklidir; Mercia desteği başarıda önemliydi.\n\n■ SONUÇ — Athelstan'ın büyük zaferi, uzun süre anıldı ve İngiltere'nin birleşmesine katkı yaptığı söylenir.\n\n■ HARİTADA — Yer bilinmediği için haritada işaretlenecek bir nokta kesin değildir.",
+ "kesinlik": "tartismali",
+ "kaynak": "OKUNDU: Cambridge UP, British Battles 493-937 (Breeze), '937: Brunanburh and English Triumph at Lanchester' bölüm sayfası (https://www.cambridge.org/core/books/abs/british-battles-493937/937-brunanburh-and-english-triumph-at-lanchester-county-durham/259DA444AC184AF87AE524444396946B); EBSCO 'Anglo-Saxon England military history'. Arama özeti: Cambridge Antiquity makalesi, Cambridge Old English Reader.",
+ "ic_not": "CELISKI: EBSCO sayfası içinde zaman çizelgesi 'Vikinglerin saldırısı 937'den on yıl sonra' (~947) ↔ Kaynaklar bölümü 937. Konum için çelişen öneriler. Atlas günü 01-01 yer tutucudur; kaynakta gün yok.",
  "zincir": []
 }
 ];
