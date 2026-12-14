@@ -6,6 +6,10 @@
   origin/lab-1004'te var, yalnız 9ce0f0123 (main birleştirmesi) itilmemiş — kayıp yok.
 - Önceki LAB işlerinin hepsi dallarda (lab-site-denetim-1208, lab-roma-denetim-1208, lab-site-elestiri-1208,
   lab-hassas-madde-1209); bu rapor öncesinde yarım iş yok.
+- Yedek: lab-1004 → origin/yedek-lab-1214/lab-1004 (9ce0f0123). C:\atlas-tahta 3 dosyası origin/lab-tahta-yedek-1204
+  ile blob blob AYNI; stash@{0} f1f4f4314 = origin/lab-stash-yedek-1208. Hiçbir şey silinmedi.
+- Eski LAB oturumları (LAB 8 ARALIK [b37976], LAB [653f70], lab asist [94b5e0]) çevrimdışı; işleri raporlu/dallı.
+  Arşiv aracı bu oturumda yok → emekliye hazır diye listelendi, arşiv Emre'de.
 
 ## Yapılmakta
 - Yok. Genel koordinatörden görev bekleniyor.
