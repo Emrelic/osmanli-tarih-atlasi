@@ -4212,11 +4212,22 @@ harita.on("load", function () {
 
   haritaHazir = true;
   // ARAYUZ-0077 H-0002 — açılış perdesini (css/style.css, saf CSS) kaldır.
-  document.documentElement.classList.add("atlas-hazir");
-  // ACILIS-ANIM-0929 — serpilen haritalar perdesi (data/acilis_siluet.js): Türkiye
-  // finali + DOM'dan kaldırma. Beklemez; `atlas-hazir` damgası ölçüm içindir.
-  try { performance.mark("atlas-hazir"); } catch (e) { /* eski tarayıcı */ }
-  try { if (window.acilisBitir) window.acilisBitir(); } catch (e) { console.error("açılış perdesi kapatılamadı:", e); }
+  // ACILIS-HIZI-1214 — perde, AÇILIŞ MADDESİ uygulanana kadar açık kalır: eskiden perde 1281'in
+  // başlangıç hâliyle kalkıyor, ~6 sn sonra (js/acilis.js son betik) harita ülkenin açılış
+  // gününe SIÇRIYORDU (kademeli açılış). Şimdi tek karede, açılış maddesinin hâliyle kalkar.
+  // Güvenlik: acilis.js yüklenmezse/çökerse 20 sn sonra yine kalkar (index.html ACILIS_BEKLE).
+  var _hazirIsaretle = function () {
+    if (_hazirIsaretle.yapildi) return;
+    _hazirIsaretle.yapildi = true;
+    window.ACILIS_BEKLE = false;
+    document.documentElement.classList.add("atlas-hazir");
+    // ACILIS-ANIM-0929 — serpilen haritalar perdesi (data/acilis_siluet.js): Türkiye
+    // finali + DOM'dan kaldırma. Beklemez; `atlas-hazir` damgası ölçüm içindir.
+    try { performance.mark("atlas-hazir"); } catch (e) { /* eski tarayıcı */ }
+    try { if (window.acilisBitir) window.acilisBitir(); } catch (e) { console.error("açılış perdesi kapatılamadı:", e); }
+  };
+  window.ATLAS_HAZIR_ISARETLE = _hazirIsaretle;
+  if (window.ACILIS_BEKLE) setTimeout(_hazirIsaretle, 20000); else _hazirIsaretle();
   try { tamEkranSor(); } catch (e) { console.error("tam ekran sorusu kurulamadı:", e); }  // ARAYUZ-0082 / H-0080
   try { derinBaglantiUygula(); } catch (e) { console.error("[derin bağlantı]", e); }      // SEO-STATIK-1117
   aktifDonem = -1;

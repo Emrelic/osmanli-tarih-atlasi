@@ -54,6 +54,29 @@ def surum_no():
     return "r" + str(n if konu.startswith(DAMGA_KONU) else n + 1)
 
 
+# ACILIS-HIZI-1214: tarayici <script src> etiketlerini TEK TEK (esanli 1) ve her biri ~1 RTT
+# bekleyerek indiriyordu (canli olcum: 218 betik x ~190 ms = ~45 sn). <head>'e her betik icin
+# link rel=preload as=script konur: hepsi h2 uzerinden PARALEL iner, sirali calisma bozulmaz.
+# Blok damgayla AYNI betik tarafindan uretilir (href = etiketin href'i): damga kaymaz, cift indirme olmaz.
+ONYUKLE_BAS = "<!-- ONYUKLE-BAS (arac/surum_damgala.py uretir; elle duzenleme) -->"
+ONYUKLE_SON = "<!-- ONYUKLE-SON -->"
+ETIKET_SRC = re.compile(r'<script src="((?:js|data)/[^"]+\.js(?:\?v=[^"]*)?)"')
+ONYUKLE_BLOK = re.compile(re.escape(ONYUKLE_BAS) + r".*?" + re.escape(ONYUKLE_SON) + r"\n?", re.S)
+
+
+def onyukle_yaz(metin):
+    parca = metin.split("<body>", 1)
+    if len(parca) != 2:
+        return metin
+    bas = ONYUKLE_BLOK.sub("", parca[0])
+    yollar = ETIKET_SRC.findall(parca[1])
+    blok = ONYUKLE_BAS + "\n" + "".join('<link rel="preload" as="script" href="%s">\n' % y for y in yollar) + ONYUKLE_SON + "\n"
+    i = bas.rfind("</head>")
+    if i < 0:
+        return metin
+    return bas[:i] + blok + bas[i:] + "<body>" + parca[1]
+
+
 def damgala(metin, kok=KOK):
     """(yeni_metin, sayilar). Etiketin diskte dosyası yoksa damga DEĞİŞTİRİLMEZ, eksik listesine girer."""
     eksik, degisen, say = [], 0, 0
@@ -71,6 +94,7 @@ def damgala(metin, kok=KOK):
         return yeni
     metin = BETIK.sub(yaz, metin)
     metin = STIL.sub(yaz, metin)
+    metin = onyukle_yaz(metin)
     return metin, {"etiket": say, "degisen": degisen, "eksik": eksik}
 
 
