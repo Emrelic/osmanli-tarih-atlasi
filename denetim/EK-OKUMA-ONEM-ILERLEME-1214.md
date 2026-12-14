@@ -9,3 +9,5 @@ Görev: `GOREV-EK-OKUMA-DEVLET-ONEM-1214.md` (dal `devlet-onem-1214`).
 | 3 | Çin / Song-Ming | ≤12 | 22 (savaşsız, kartsız) | 10 (4 açık, 6 gizli) | Ricci 1583/1601, Jinling 976 (kaynak okunamadı/bulunamadı) · 965, 978, 979, 1127, 1368, 1370, 1398, 1567, 1572, 1620 (teslim/veraset; aranmadı) · Wihwa 1388, Nurhaci 1616 (kendi devletinin dalgasına) | 6 | ek-okuma-onem-song-ming-1214 | 14.12.2026 |
 
 İkinci kaynak turu (14.12.2026, dal ek-okuma-ikinci-kaynak-1214): 23 gizli karttan 8'i açıldı (Tang 4, Abbâsî 3, Song-Ming 1), 15'i gizli kaldı. Son durum: 32 kart, 17 açık, 15 gizli.
+
+Üçüncü kaynak turu (14.12.2026, dal ek-okuma-ucuncu-kaynak-1214): 15 gizli karttan 7'si açıldı (Tang 4, Abbâsî 2, Song-Ming 1), 8'i gizli kaldı. Son durum: 32 kart, 24 açık, 8 gizli.

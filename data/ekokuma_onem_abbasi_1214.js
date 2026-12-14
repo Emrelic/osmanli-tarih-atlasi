@@ -1,6 +1,6 @@
 // EK OKUMA — ABBÂSÎ, önem sıralı ikinci dalga (14 Aralık 2026, HAVVA). Görev: GOREV-EK-OKUMA-DEVLET-ONEM-1214.md
 // (origin/devlet-onem-1214). 10 kart. TDV maddeleri tarayıcıda, makaleler indirilen PDF'lerde okundu.
-// Ölçüt: yayin_adayi:false yalnız çekirdeği iki bağımsız akademik kaynakta okunmuş kartta kaldırıldı (ikinci kaynak aramasından sonra 8 açık, 2 gizli).
+// Ölçüt: yayin_adayi:false yalnız çekirdeği iki bağımsız akademik kaynakta okunmuş kartta kaldırıldı (ikinci kaynak aramasından sonra 10 kartın 10'u açık).
 // Yükleyici adı js/app.js _EKOKUMA_DOSYA_ADLARI listesindedir.
 window.EKOKUMA_ONEM_ABBASI_1214 = [
 
@@ -76,22 +76,22 @@ window.EKOKUMA_ONEM_ABBASI_1214 = [
   kaynak:"Dündar, \"Bir Mezopotamya Şehri Olarak Bağdat\", İslam Araştırmaları Dergisi 46 (2021), s. 18-19 · David Pingree, \"Māshā'allāh\", Dictionary of Scientific Biography — encyclopedia.com",
   ic_not:"ÇİFT KAYNAK (14.12.2026): Pingree'nin maddesi, müneccim Mâşâallah'ın Bağdat'ın 30 Temmuz 762'de kurulması kararını veren astroloji görüşmelerine katıldığını yazar; Max Planck'ın ISMI veritabanı Nevbaht'ın bu işi onunla birlikte yaptığını doğrular. Gün farkı: Ç-HAVVA-1214-K2. İlk tuğla ve Allawi'nin hesabı yalnız Dündar'da okundu. Makale 4 Cemâziyelevvel 145 / 31 Temmuz 762 cumartesi der. Allawi'nin çalışması ayrıca okunmadı. Atlasın maddesi yalnız yıl taşır; gün bu kartla değiştirilmez." },
 
-{ id:"onem-abbasi-ebu-hanife-kerpic", tur:"merak", yayin_adayi:false,
+{ id:"onem-abbasi-ebu-hanife-kerpic", tur:"merak",
   baslik:"Kadılığı reddetti, kerpiç saydı: Ebû Hanîfe Bağdat şantiyesinde",
   olay:["0762-01-01|Mansûr Bağdat'ın (Medînetüsselâm)"],
   kisa:"Rivayete göre Mansûr, kadılığı kabul etmeyen Ebû Hanîfe'ye Bağdat'ın kerpiçlerini saydırdı. O da saymak için çubukla ölçmeyi buldu.",
-  metin:"Mansûr, döneminin en saygın fakihlerinden Ebû Hanîfe'yi yanına çekmek istiyordu. Ona kadılık önerdi, Ebû Hanîfe kabul etmedi.\n\nTaberî ve İbnü'l-Fakîh'in aktardığına göre bunun üzerine halife ona başka bir iş verdi: yeni başkentin inşaatında kerpiç döktürmek, dökülenleri saymak ve maliyetini hesaplamak. Ebû Hanîfe işi tek tek sayarak yapmadı. Yığınları bir çubukla ölçen bir yöntem geliştirdi ve ilk sur tamamlanana kadar görevde kaldı.\n\nAnlatı, dönemin gergin bir sorusunu taşır: Bir âlim halifenin hizmetine girmeden ona ne kadar yaklaşabilir?",
+  metin:"Mansûr, döneminin en saygın fakihlerinden Ebû Hanîfe'yi yanına çekmek istiyordu. Ona kadılık önerdi, Ebû Hanîfe kabul etmedi.\n\nTaberî ve İbnü'l-Fakîh'in aktardığına göre bunun üzerine halife ona başka bir iş verdi: yeni başkentin inşaatında kerpiç döktürmek, dökülenleri saymak ve maliyetini hesaplamak. Ebû Hanîfe işi tek tek sayarak yapmadı. Yığınları bir çubukla ölçen bir yöntem geliştirdi ve ilk sur tamamlanana kadar görevde kaldı. TDV ise reddin ardından Bağdat'ta hapsedilip dövüldüğünü yazar.\n\nAnlatı, dönemin gergin bir sorusunu taşır: Bir âlim halifenin hizmetine girmeden ona ne kadar yaklaşabilir?",
   kesinlik:"rivayet",
-  kaynak:"Dündar, \"Bir Mezopotamya Şehri Olarak Bağdat\", İslam Araştırmaları Dergisi 46 (2021), s. 17 (Taberî ve İbnü'l-Fakîh'e atıfla)",
-  ic_not:"İKİNCİ KAYNAK ARANDI, BULUNAMADI (14.12.2026): DergiPark'ta üç makale (Duman 2020, Öztoprak, bilimname 53) ‘kerpiç/tuğla’ için tarandı, anlatı yok; bir makale 429 verdi, TDV betikle açılmadı (403), okunmadı. TEK KAYNAK: yalnız Dündar s. 17, dn. 46-50. TDV \"Ebû Hanîfe\" sayfasında ‘kerpiç’, ‘tuğla’ ve ‘Bağdat'ın inşa/kuruluş’ sözleri arandı, çıkmadı; madde baştan sona okunmadı. Son cümle kartın yorumudur." },
+  kaynak:"Dündar, \"Bir Mezopotamya Şehri Olarak Bağdat\", İslam Araştırmaları Dergisi 46 (2021), s. 17 (Taberî ve İbnü'l-Fakîh'e atıfla) · Büşra Güler, Seyahatnamelerde Bağdat (yüksek lisans tezi, Fırat Üniversitesi, 2018), s. 20 — openaccess.firat.edu.tr · TDV İslâm Ansiklopedisi, \"Ebû Hanîfe\"",
+  ic_not:"ÇİFT KAYNAK (14.12.2026): kerpiç ve tuğlayı tek tek saymak yerine hacimle ölçme Güler 2018'de (s. 20; cümle dipnotsuz) ve Dündar'da (s. 17, dn. 46-50); Bağdat kadılığı teklifi ve reddi TDV ‘Ebû Hanîfe’de okundu. Reddin cezası olarak şantiye görevi yalnız Dündar'da; TDV hapis ve dayak der, kerpiçten söz etmez. Son cümle kartın yorumudur." },
 
-{ id:"onem-abbasi-tak-i-kisra", tur:"mimari", yayin_adayi:false,
+{ id:"onem-abbasi-tak-i-kisra", tur:"mimari",
   baslik:"Halife Kisrâ'nın sarayını yıkamadı: masrafı fazla geldi",
   olay:["0762-01-01|Mansûr Bağdat'ın (Medînetüsselâm)"],
   kisa:"Mansûr, Medâin'deki Sâsânî sarayını yıkıp malzemesini Bağdat'ta kullanmak istedi. Rivayete göre taşıma pahalı gelince yıkım yarım kaldı.",
   metin:"Bağdat için malzeme aranırken Mansûr, Medâin'deki ünlü Sâsânî sarayı Tâk-ı Kisrâ'yı yıkıp enkazını kullanmayı önerdi. Danışmanların çoğu onayladı. Yalnız Hâlid b. Bermek sustu; sorulunca karşı çıktı: Yapıyı gören, İslâm'ın ne kadar güçlü bir hükümdarlığa son verdiğini anlardı.\n\nHalife yine de yıkıma başladı. Enkazı Bağdat'a taşımanın maliyeti yüksek çıkınca vazgeçildi. Bu kez Hâlid tersini savundu: Başlanan iş bitirilmeliydi, yoksa ‘Halife, başkalarının yaptığı binayı yıkmaktan âciz kaldı’ derlerdi.\n\nYine de Medâin harabelerinden getirilen eski yapı parçaları Bağdat'ın inşasında kullanıldı. Hâlid'in torunları, bir kuşak sonra Hârûnürreşîd'in gözünden düşecek Bermekîlerdi.",
   kesinlik:"rivayet",
-  kaynak:"Dündar, \"Bir Mezopotamya Şehri Olarak Bağdat\", İslam Araştırmaları Dergisi 46 (2021), s. 16-17 · TDV İslâm Ansiklopedisi, \"Medâin\"",
-  ic_not:"İKİNCİ KAYNAK ARANDI, BULUNAMADI (14.12.2026): Iranica'nın ilgili maddesi yalnız arama özetinde görüldü (Hâlid'in yıkmama öğüdü), sayfa açılmadığı için sayılmadı; TDV ‘Hâlid b. Bermek’ ve ‘Bermekîler’ 403, okunmadı. TEK KAYNAK: danışma, Hâlid'in iki cevabı ve maliyet yalnız Dündar'da (dn. 43-44; İbn Miskeveyh). TDV \"Medâin\" harabelerden malzeme götürüldüğünü ve Mansûr'un Beytülebyaz'ı kısmen yıktırdığını yazar; bu Tâk-ı Kisrâ rivayetini doğrulamaz." },
+  kaynak:"Dündar, \"Bir Mezopotamya Şehri Olarak Bağdat\", İslam Araştırmaları Dergisi 46 (2021), s. 16-17 · TDV İslâm Ansiklopedisi, \"Medâin\" · Büşra Güler, Seyahatnamelerde Bağdat (yüksek lisans tezi, Fırat Üniversitesi, 2018), s. 21 — openaccess.firat.edu.tr · Encyclopaedia Iranica, \"Ayvān-e Kesrā\"",
+  ic_not:"ÇİFT KAYNAK (14.12.2026): Güler 2018 (s. 21, dn. 96-97; Yıldız üzerinden İbnü't-Tıktakā) okundu: malzeme için yıkım fikri, Hâlid'in ‘İslâm'ın alâmetidir’ itirazı, yıkımın başlaması, masraf yüzünden durması. Iranica ‘Ayvān-e Kesrā’ okundu: Taberî III, 320, Hâlid'in yıkmama öğüdü. Dündar ise İbn Miskeveyh'e dayanır. Hâlid'in ikinci sözü (‘âciz kaldı derler’) ayrıca Taberî'ye atıfla ISVS e-journal 11/2 (2024) makalesinde var. Danışmanların çoğunun onayladığı yalnız Dündar'da. Rivayetin kökü ortaktır; kesinlik ‘rivayet’ kalır. Royal Society Notes and Records 77/1 (2023) OKUNMADI (doğrulama sayfası). Dündar: dn. 43-44. TDV \"Medâin\" harabelerden malzeme götürüldüğünü ve Mansûr'un Beytülebyaz'ı kısmen yıktırdığını yazar; bu Tâk-ı Kisrâ rivayetini doğrulamaz." },
 
 ];
