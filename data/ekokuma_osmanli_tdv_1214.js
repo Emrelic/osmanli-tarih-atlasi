@@ -84,6 +84,46 @@ window.EKOKUMA_OSMANLI_TDV = [
   kesinlik:"kesin",
   kaynak:"TDV İslâm Ansiklopedisi, «Dulkadıroğulları» (islamansiklopedisi.org.tr/dulkadirogullari; yazar Refet Yinanç; 1514-1522 bölümü); 14 Aralık 2026 okundu. Başka kaynak OKUNMADI.",
   ic_not:"Atlas 1522-01-01 yalnız yıl hassasiyetidir; TDV de 1522'nin gününü vermez ('1522'), dolayısıyla yıl uyuşur, gün ne doğrulanır ne çürütülür (gün uydurulmadı; Ocak 1 anahtarı yıl-başı yer tutucusudur). 13 Haziran 1515 (Alâüddevle'nin ölümü) atlasta ayrı bir olay olarak bu kesitte aranmadı. Dulkadır eyaletinin kuruluş günü TDV 'Dulkadıroğulları'nda verilmez ('bk. DULKADIR EYALETİ': ayrı madde okunmadı). Çelişki yok."
+},
+
+{ id:"sebep-sonuc-karaman-1468-konya-1474-ic-il-son", tur:"sebep-sonuc", yayin_adayi:false,
+  baslik:"Karaman Beyliği iki perdede biter: Nisan 1468'de Konya, 1474'te Niğde-İç İl",
+  olay:["1468-01-01|Karaman'ın kesin ilhakı","1474-01-01|Kayseri'de Osmanlı idaresi kuruldu: Gedik Ahmed Paşa Karamanoğulları'nı sona erdirdi"],
+  kisa:"TDV'ye göre Osmanlı kuvvetleri 1468 Nisanında önce Gevele'yi, ardından Konya'yı aldı; Pîr Ahmed Toroslar'da direndi ve 1474 seferiyle Karaman Beyliği tam kontrol altına girdi.",
+  metin:"TDV 'Karamanoğulları' maddesine göre Pîr Ahmed 1465'te (870) Osmanlı yardımıyla kardeşi İshak'ı yenip beyliğin tamamını elde etti; Fâtih beyliğe son vermek için birçok sefer yaptı. Osmanlı kuvvetleri 1468 Nisanında önce Gevele'yi, ardından Konya'yı aldı ve Şehzade Mustafa oraya idareci atandı. Pîr Ahmed Karaman-ili'nin Toroslar bölgesini elinde tuttu, karşı saldırılarla bazı yerleri geri aldı. Akkoyunlu tehdidi ortadan kalktıktan sonra Niğde-Develi yöresi ve İç İl sahillerine yönelik Osmanlı seferi 1474'te sonuçlandı ve Karaman Beyliği 'tam anlamıyla kontrol altına alındı'. Pîr Ahmed'in kardeşi Kasım Bey II. Bayezid'e tâbi olup Silifke'de yaşadı.",
+  kesinlik:"kesin",
+  kaynak:"TDV İslâm Ansiklopedisi, «Karamanoğulları» (islamansiklopedisi.org.tr/karamanogullari; yazar Faruk Sümer; XV. yüzyıl bölümü); 14 Aralık 2026 okundu. Başka kaynak OKUNMADI.",
+  ic_not:"Atlas 1468-01-01 ve 1474-01-01 yalnız yıl hassasiyetidir; TDV de 1468 için 'Nisan', 1474 için yalnız yıl verir: 1468 yıl uyuşur (ay Nisan; atlas 1 Ocak yer tutucusu, gün uydurulmadı). Atlas 1474 maddesi 'Kayseri'de Gedik Ahmed Paşa' ayrıntısını verir; TDV bu kesitte Gedik Ahmed Paşa ve Kayseri'yi anmaz, yalnız 'Niğde-Develi ve İç İl' der (maddenin o ayrıntısı TDV'de okunmadı). Kesin gün için Konya'nın alınışı (Nisan 1468) ikinci kaynakla (Uzunçarşılı/İnalcık) OKUNMADI. Çelişki yok."
+},
+
+{ id:"sebep-sonuc-bayezid-ii-culus-22-mayis-1481-cem-bursa", tur:"sebep-sonuc", yayin_adayi:false,
+  baslik:"II. Bayezid cülûsu: babanın ölümünü 7 Mayıs'ta öğrendi, 21 Mayıs'ta Üsküdar'a vardı, 22 Mayıs 1481'de Dîvân toplandı",
+  olay:["1481-05-22|II. Bayezid'in İstanbul'da cülûsu"],
+  kisa:"TDV'ye göre Fâtih 3 Mayıs 1481'de öldü; Bayezid haberi 7 Mayıs'ta aldı, 21 Mayıs'ta Üsküdar'a ulaştı ve 22 Mayıs 1481'de toplanan Dîvân Şehzade Korkut'un saltanatı babasına bıraktığını ilân etti.",
+  metin:"TDV 'Bayezid II' maddesine göre Fâtih Sultan Mehmed 3 Mayıs 1481'de öldü; Fâtih'in kanunnâmesindeki kardeş katli yetkisi şehzadeler arasındaki mücadeleye yaşam-ölüm niteliği vermişti. İshak Paşa Bayezid'i çağırırken İstanbul'daki oğlu Korkut'u vekâleten tahta oturtmuştu. Babasının vefatını 7 Mayıs'ta öğrenen Bayezid 4000 atlıyla yola çıkıp 21 Mayıs'ta Üsküdar'a ulaştı, Kadırga ile İstanbul'a geçip cenaze merasimine katıldı ve Topkapı Sarayı'na girdi. 22 Mayıs 1481'de toplanan Dîvân-ı Hümâyun Korkut'un saltanatı babasına bıraktığını ilân etti. Bayezid kapıkullarına üçer bin akçe cülûs bahşişi dağıttı, yeniçeri ulûfesini 5 akçeye çıkardı. Cem ise Bursa'ya girip adına hutbe okutarak ve para bastırarak padişahlığını ilân etti; imparatorluğun paylaşılmasını önerdi, Bayezid reddetti ve Yenişehir Savaşı'nda (22 Haziran) Cem'i yendi.",
+  kesinlik:"kesin",
+  kaynak:"TDV İslâm Ansiklopedisi, «Bayezid II» (islamansiklopedisi.org.tr/bayezid-ii; cülûs ve Cem bölümü); 14 Aralık 2026 okundu. Başka kaynak OKUNMADI.",
+  ic_not:"Atlas 1481-05-22 TDV ile BİREBİR uyar. Fâtih'in ölüm günü TDV Bayezid II'de 3 Mayıs 1481'dir (ölüm gününü başka kaynaklarla çelişen 3/4 Mayıs tartışması bu kesitte okunmadı). ÇELİŞKİ (Yenişehir günü): TDV 'Bayezid II' 22 Haziran der; TDV 'Cem Sultan' yalnız 'Haziran 1481' der; Belleten XXXVII/145 (1973) 20 Haziran der. İki bağımsız akademik kaynak aynı günü vermediğinden hakem kararı: TEYİT ÇIKMADI, TDV 22 Haziran kalır (Cem'in 1481 savaşı kartı: savas-yenisehir-cem-1481 ayrı dalda). Cem'in 28 Mayıs 'ilânı' için bk. kart sebep-sonuc-cem-sultan-rehin-... ic_not'u (Belleten)."
+},
+
+{ id:"sebep-sonuc-mora-1458-1460-dimitrios-teslim-sadece-yil", tur:"sebep-sonuc", yayin_adayi:false,
+  baslik:"Mora'nın sonu: 1458 kuzey seferi, 1460 baharında Despot Dimitrios'un teslimi",
+  olay:["1460-05-30|Mora Despotluğu ilhak edildi — son Bizans toprağı"],
+  kisa:"TDV'ye göre Thomas vergiyi reddedince Fâtih 1458'de Patras ve Korint'e hâkim oldu; 1460 baharında yeniden yürüyünce Dimitrios teslim oldu, Thomas İtalya'ya kaçtı. TDV'de gün yok, yalnız '1460 baharı'.",
+  metin:"TDV 'Mora' maddesine göre 1449'dan sonra Mora birbiriyle savaşan Despot Thomas ve Dimitrios Palaiologos tarafından yönetiliyordu. 1458'de Thomas vergi ödemeyi açıkça reddedince Fâtih büyük bir orduyla yarımadanın kuzeyine yürüdü; Patras, Vostitsa, Kalavrita ve Korint'e hâkim oldu, orada Osmanlı idaresini kurdu ve Rumların önemli bir kısmını beraberinde götürdü. 1460 baharında Papa II. Pius'un Haçlı planı ordu oluşmadan Fâtih yeniden Mora'ya yürüdü. Dimitrios teslim oldu; ona Limni, İmroz, Semadirek ve Enez verildi, 1470'te Edirne'de keşiş olarak öldü. Thomas İtalya'ya kaçtı ve 1465'e dek papadan maaş aldı. Madde Osmanlı devrini 1460-1829 olarak verir.",
+  kesinlik:"kesin",
+  kaynak:"TDV İslâm Ansiklopedisi, «Mora» (islamansiklopedisi.org.tr/mora; Osmanlı fethi bölümü); 14 Aralık 2026 okundu. Başka kaynak OKUNMADI.",
+  ic_not:"Atlas 1460-05-30 TDV'de YOK: TDV yalnız '1460 baharı' ve 'Osmanlı devri 1460-1829' der; yıl uyuşur, 30 Mayıs günü doğrulanamaz (gün uydurulmadı; atlas günü ayrı kaynağa dayanıyorsa o kaynak aranmalı). Dimitrios'un teslim günü ve Thomas'ın ayrılışı TDV'de gün olarak verilmez. 'Mora Despotluğu ilhakı = tamamı' ifadesi TDV'ye göre yarımadanın tamamını kapsamaz: Venedik limanları (Modon, Koron vb.) TDV bu kesitte anılmaz, bk. Mora maddesi tamamı okunmadı. Çelişki yok."
+},
+
+{ id:"tartisma-macar-krallari-1526-szapolyai-ferdinand-sadece-yil", tur:"tartisma", yayin_adayi:false,
+  baslik:"Mohaç'tan sonra iki Macar kral: Szapolyai ve Ferdinand — TDV yalnız yıl ve yan tutma verir",
+  olay:["1526-11-10|János Szapolyai Macar kralı seçildi — Osmanlı, krallığını tâbi olması kaydıyla tanıdı","1526-12-17|I. Ferdinand Macar kralı ilân edildi — Batı ve Kuzey Macaristan Habsburg tacına"],
+  kisa:"TDV'ye göre Mohaç'tan sonra asilzadeler hem bir Habsburg (I. Ferdinand, 1526-1564) hem Transilvanya voyvodası I. János Szapolyai'yi (1526-1540) kral seçti; kararsızlar sık taraf değiştirdi. Seçim günleri TDV'de yok.",
+  metin:"TDV 'Macaristan' maddesine göre Osmanlı ordusu Mohaç sahrasında Macar kuvvetlerini iki üç saat içinde kesin biçimde yendi; devletin üst yöneticilerinin ve başpapazların çoğu öldü, II. Lajos Csele çayında boğuldu. Bu olağanüstü durumda asilzadeler I. Ferdinand (1526-1564) olmak üzere bir Habsburg'u ve Transilvanya Voyvodası I. János Szapolyai (1526-1540) olmak üzere bir de yerli kralı seçti. Soylular iki büyük imparatorluk arasında kalmıştı; Osmanlı himayesini kabul eden I. János ile buna karşı çıkan Ferdinand arasında kararsız kalıp sık taraf değiştirenler oldu. TDV bu kesitte iki seçimin günlerini vermez.",
+  kesinlik:"tartismali",
+  kaynak:"TDV İslâm Ansiklopedisi, «Macaristan» (islamansiklopedisi.org.tr/macaristan; Mohaç sonrası bölüm); 14 Aralık 2026 okundu. 'Zápolya/Szapolyai' için ayrı TDV maddesi bulunamadı (tahmin edilen iki slug arama sayfasına yönlendi: zapolya-janos, zapolya). Başka kaynak OKUNMADI.",
+  ic_not:"Atlas 1526-11-10 (Szapolyai seçimi) ve 1526-12-17 (Ferdinand) TDV'de YOK; yalnız yıl uyuşur. Atlas 1540-07-22 (Szapolyai'nin ölümü) için TDV 'Macaristan' maddesi yalnız '(1526-1540)' der, gün yok. Atlasın 'Osmanlı krallığını tâbi olması kaydıyla tanıdı' ifadesi TDV'deki 'Osmanlı himayesini kabul eden I. János' ile uyumludur ama atlasın tarihli (10 Kasım) tanıma günü TDV'de yoktur. Hakemli gün karşılaştırması bu turda yapılmadı (ikinci akademik kaynak OKUNMADI). Çelişki yok."
 }
 
 ];
