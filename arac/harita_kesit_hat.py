@@ -152,12 +152,13 @@ if INCE:
     ISO = json.load(open(os.path.join(INCE, "ne_iso.json"), encoding="utf-8"))
     GBK = json.load(open(os.path.join(INCE, "kunye.json"), encoding="utf-8"))
 def gbgeo(iso):
+    if iso is None: return None
     if iso not in _GB:
         yol = os.path.join(INCE, iso + ".geojson")
         if not os.path.exists(yol) or os.path.getsize(yol) < 1000: _GB[iso] = None
         else:
             dd = json.load(open(yol, encoding="utf-8"))
-            _GB[iso] = transform(tr, make_valid(unary_union([shape(f["geometry"]) for f in dd["features"]]))).simplify(100)
+            _GB[iso] = transform(tr, make_valid(unary_union([make_valid(shape(f["geometry"])) for f in dd["features"]]))).simplify(100)
     return _GB[iso]
 def bugun_sinir():
     if not _B2000:
@@ -184,7 +185,7 @@ def ince_olc(ka, kb, A, B, cs_o, tum, ps):
         r["neden"] = "sinir kesitten 2000'e CShapes'te degisiyor (bugunku cizgi vekil olamaz)"; return r
     ga, gb_ = gbgeo(ia), gbgeo(ib)
     if ga is None or gb_ is None:
-        r["neden"] = "ince veri yok (geoBoundaries %s)" % ("/".join(x for x, g in ((ia, ga), (ib, gb_)) if g is None)); return r
+        r["neden"] = "ince veri yok (geoBoundaries %s)" % ("/".join(str(x) for x, g in ((ia, ga), (ib, gb_)) if g is None)); return r
     ref = ga.boundary.intersection(gb_.buffer(2000))
     if ref.is_empty or ref.length < 5000:
         r["neden"] = "ince veride ortak sinir yok"; return r
@@ -206,10 +207,11 @@ def lisans_uygun(lc):
     if "sharealike" in lc or "share-alike" in lc or "open database" in lc or "noncommercial" in lc: return False
     return lc.startswith("public domain") or lc.startswith("cc0") or "(pddl)" in lc or lc.startswith("creative commons attribution")
 def gbll(iso):
+    if iso is None: return None
     if iso not in _GBLL:
         yol = os.path.join(INCE, iso + ".geojson")
         dd = json.load(open(yol, encoding="utf-8"))
-        _GBLL[iso] = make_valid(unary_union([shape(f["geometry"]) for f in dd["features"]])).simplify(0.0003)
+        _GBLL[iso] = make_valid(unary_union([make_valid(shape(f["geometry"])) for f in dd["features"]])).simplify(0.0003)
     return _GBLL[iso]
 def gb_parcalar(X, Y, ne_ps):
     # X sinirinin NE ortak sinirina (~5 km) VE Y ulkesine (~5 km) yakin kesimi; Y'ye dar tampon iki sayisallastirmanin
