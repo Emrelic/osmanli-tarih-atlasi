@@ -1,0 +1,858 @@
+kart_id	dosya	kaynak_sayisi	ham_parca	tur	kesinlik	teyit_notu
+habesistan-ek5-adal-osmanli-portekiz-ucgen	ekokuma_habesistan_ek5.js	5	9	sebep-sonuc	kesin	teyit
+lehistan-ek5-hmelnitski-osmanli-himaye	ekokuma_lehistan_ek5.js	5	11	tartisma	tartismali	teyit
+lehistan-ek5-vytautas-kimdir	ekokuma_lehistan_ek5.js	5	10	kimdir	kesin	teyit
+onem-iran-b-adududdevle-sahanshah-bimaristan	ekokuma_onem_iran_1214.js	5	5	hukuk-kurum	tartismali	
+onem-iran-b-bagrat-1064-iki-anlati	ekokuma_onem_iran_1214.js	5	5	tartisma	tartismali	
+devrim-arap-1916-serif-huseyin	ekokuma_devrim_b_1214.js	4	5	tartisma	tartismali	
+devrim-fransa-1799-18-brumaire	ekokuma_devrim_a_1214.js	4	4	tartisma	tartismali	
+devrim-osmanli-1908-ii-mesrutiyet	ekokuma_devrim_b_1214.js	4	4	tartisma	tartismali	
+devrim-rusya-1917-ekim-devrimi	ekokuma_devrim_a_1214.js	4	4	tartisma	tartismali	
+habesistan-ek5-adwa-1896-sonuclar	ekokuma_habesistan_ek5.js	4	10	sebep-sonuc	kismen	teyit
+habesistan-ek5-kebra-nagast-mesruiyet	ekokuma_habesistan_ek5.js	4	11	tartisma	tartismali	teyit
+habesistan-ek5-tewodros-magdala-1868	ekokuma_habesistan_ek5.js	4	9	kimdir	kesin	teyit
+hindistan-ek4-1857-bahadir-sah-ii-son-babur	ekokuma_hindistan_ek4.js	4	6	olay	kesin	teyit
+hindistan-ek5-diu-1538-osmanli-gucerat	ekokuma_hindistan_ek5.js	4	7	tartisma	tartismali	teyit
+hindistan-ek5-nadir-sah-delhi-1739	ekokuma_hindistan_ek5.js	4	8	tartisma	tartismali	teyit
+komsu-prut-1711-katerina-mucevheri	ekokuma_komsu_1215.js	4	4	tartisma-meselesi	iddia	
+lehistan-ek5-grunwald-uc-ad-iki-anlati	ekokuma_lehistan_ek5.js	4	7	tartisma	tartismali	teyit
+lehistan-ek5-liberum-veto-altin-ozgurluk	ekokuma_lehistan_ek5.js	4	8	tartisma	tartismali	teyit
+memluk-ek4-gazan-sam-1299-1300	ekokuma_memluk_ek4.js	4	6	savas-hikayesi	kaynakli	teyit
+memluk-ek4-kerek-kim-yaptirdi	ekokuma_memluk_ek4.js	4	6	tartisma	tartismali	teyit
+memluk-ek5-kutuz-baybars-kimin-eliyle	ekokuma_memluk_ek5.js	4	6	sebep-sonuc	kaynakli	teyit
+memluk-ek5-seceruddur-ilk-sultan-mi	ekokuma_memluk_ek5.js	4	8	tartisma	tartismali	teyit
+onem-iran-a-hosrev-perviz-mektup-yirtma	ekokuma_onem_iran_1214.js	4	4	tartisma	rivayet	
+onem-iran-b-buhara-saray-kutuphanesi-ibn-sina	ekokuma_onem_iran_1214.js	4	4	tartisma	rivayet	
+tartisma-abdulaziz-olumu-1876	ekokuma_tartisma_1215.js	4	6	tartisma-meselesi	tartismali	
+tartisma-clermont-1095-urbanus-konusmasi-alti-versiyon	ekokuma_buyuk_devletler_a_1214.js	4	5	tartisma	tartismali	
+bizans-manzikert-1071-donum-noktasi	ekokuma_bizans_1215.js	3	3	tartisma-meselesi	tartismali	
+bizans-teodosius-surlari-447-onarim	ekokuma_bizans_1215.js	3	3	tartisma-meselesi	tartismali	
+devrim-ispanya-1923-primo-de-rivera-darbesi	ekokuma_devrim_a_1214.js	3	4	tartisma	tartismali	
+devrim-japonya-1868-meiji	ekokuma_devrim_b_1214.js	3	3	tartisma	tartismali	
+devrim-polonya-1791-3-mayis-anayasasi	ekokuma_devrim_a_1214.js	3	4	tartisma	tartismali	
+habesistan-ek5-ahmed-gran-kimdir	ekokuma_habesistan_ek5.js	3	6	kimdir	kismen	teyit
+habesistan-ek5-prester-john-efsane	ekokuma_habesistan_ek5.js	3	8	tartisma	tartismali	teyit
+habesistan-ek5-zeyla-ticaret-osmanli	ekokuma_habesistan_ek5.js	3	7	sebep-sonuc	kismen	teyit
+hindistan-ek4-fetihpur-sikri-terk-tartisma	ekokuma_hindistan_ek4.js	3	7	tartisma	tartismali	teyit
+hindistan-ek4-panipat-1526-1556-iki-savas	ekokuma_hindistan_ek4.js	3	8	olay	kesin	teyit
+ilginc-bayezid-demir-kafes	ekokuma_ilginc_1214_a.js	3	3	menkibeler	rivayet	
+ilginc-gemiler-karadan-halic	ekokuma_ilginc_1214_a.js	3	4	magazin	tartismali	
+iran-hafiz-timur-semerkand-beni	ekokuma_iran_1215.js	3	3	tartisma-meselesi	rivayet	
+iran-hataayi-turkce-siir-safevi-sarayi	ekokuma_iran_1215.js	3	3	tartisma-meselesi	tartismali	
+iran-nadir-sah-hindistan-ganimeti-1739	ekokuma_iran_1215.js	3	4	tartisma-meselesi	tartismali	
+kavram-papalik-yanilmazligi	ekokuma_kavram_lab_1215b.js	3	3	kavram	tartismali	
+kavram-sirket-devlet	ekokuma_kavram_lab_1215b.js	3	4	kavram	tartismali	
+kirilma-hicret-0622	ekokuma_kirilma_1214.js	3	3	tartisma	tartismali	
+komsu-leh-elcisi-bos-sandalye	ekokuma_komsu_1215.js	3	3	tartisma-meselesi	rivayet	
+komsu-viyana-1529-kusatma-neden-kalkti	ekokuma_komsu_1215.js	3	4	tartisma-meselesi	tartismali	
+memluk-ek4-osmanli-memluk-1485-sebep	ekokuma_memluk_ek4.js	3	9	sebep-sonuc	kaynakli	teyit
+memluk-ek5-selahaddin-kimdir	ekokuma_memluk_ek5.js	3	4	kimdir	kaynakli	teyit
+mogol-cengiz-han-dogum-tarihi	ekokuma_cin_mogol_1213.js	3	4	tartisma	tartismali	
+onem-biz-a-330-hristiyan-sehir-mi	ekokuma_onem_bizans_1214.js	3	3	tartisma	tartismali	
+onem-iran-a-erdesir-soy-efsanesi-224-226	ekokuma_onem_iran_1214.js	3	3	tartisma	tartismali	
+onem-iran-a-kudus-614-yahudi-payi-rakam	ekokuma_onem_iran_1214.js	3	4	tartisma	tartismali	
+onem-iran-b-buveyhi-halife-neden-kalkmadi	ekokuma_onem_iran_1214.js	3	3	tartisma	tartismali	
+onem-iran-b-gazne-gulam-komutanlar	ekokuma_onem_iran_1214.js	3	3	hanedan	kesin	
+onem-iran-b-mahmud-sultan-unvani	ekokuma_onem_iran_1214.js	3	3	hukuk-kurum	tartismali	
+sebep-sonuc-ur-iii-2004-sonu-ibbi-sin-esir-kindattu-simaski	ekokuma_genel_g9_1214.js	3	6	sebep-sonuc	tartismali	
+sistem-kahire-hilafeti-devir-toreni-rivayeti	ekokuma_sistem_1214_b.js	3	3	kavram	rivayet	
+sistem-meiji-anayasasi-anayasal-monarsi-kokutai	ekokuma_sistem_1214_b.js	3	5	kavram	tartismali	
+sv-pavia-1525	ekokuma_savas_1214.js	3	3	savas-hikayesi	kesin	
+tartisma-kardes-katli-kanunname	ekokuma_tartisma_1215b.js	3	4	tartisma-meselesi	tartismali	
+tartisma-kurulus-gaza-tezi-1299	ekokuma_tartisma_1215.js	3	5	tartisma-meselesi	tartismali	
+ulasim-panama-kanali-acilis	ekokuma_ulasim_1214.js	3	4	tartisma	tartismali	
+ulasim-suveys-kanali-acilis	ekokuma_ulasim_1214.js	3	4	sebep-sonuc	kesin	
+belge-molotov-ribbentrop-gizli-protokol-metni	ekokuma_buyuk_devletler_a_1214.js	2	2	hukuk-kurum	kesin	
+bizans-atina-iki-dusus-1456-1458	ekokuma_roma_bizans_b_1212.js	2	2	savas-hikayesi	kesin	teyit
+bizans-ipekbocegi-yumurtalari-6yy	ekokuma_bizans_1215.js	2	2	tartisma-meselesi	tartismali	
+bizans-irene-konstantinos-797	ekokuma_bizans_1215.js	2	2	tartisma-meselesi	tartismali	
+bizans-mora-fetih-tarihi-862-864	ekokuma_roma_bizans_b_1212.js	2	2	tartisma	tartismali	teyit
+bizans-yunan-atesi-formul	ekokuma_bizans_1215.js	2	2	tartisma-meselesi	tartismali	
+cin-cumhuriyeti-ek1-ultimatom-ve-antlasmalar	ekokuma_cin_cumhuriyeti_ek1.js	2	2	sebep-sonuc	tartismali	teyit
+cin-lin-an-teslimi-ve-yaishan-1279	ekokuma_cin_okuma2_1214.js	2	2	sebep-sonuc	kesin	
+cin-mongke-olumu-song-yirmi-yil-gecikti	ekokuma_cin_okuma2_1214.js	2	2	sebep-sonuc	kesin	
+cin-talas-751-islamlasma-sebebi-mi	ekokuma_cin_mogol_1213.js	2	3	tartisma	tartismali	
+devrim-cin-1911-xinhai	ekokuma_devrim_b_1214.js	2	3	tartisma	tartismali	
+fatimi-ek1-kahire-neden-yeni-sehir	ekokuma_fatimi_ek1.js	2	2	sebep-sonuc	kesin	teyit
+hindistan-ek4-lahor-sultanligin-dogdugu-sehir	ekokuma_hindistan_ek4.js	2	3	yer	kesin	teyit
+hindistan-ek5-panipat-1526-osmanli-nizami	ekokuma_hindistan_ek5.js	2	5	tartisma	tartismali	teyit
+ilginc-tumu-esir-imparator	ekokuma_ilginc_1214_a.js	2	3	magazin	kesin	
+iran-bayezid-demir-kafes-1402	ekokuma_iran_1215.js	2	2	tartisma-meselesi	tartismali	
+iran-caldiran-1514-topsuzluk	ekokuma_iran_1215.js	2	2	tartisma-meselesi	tartismali	
+iran-safevi-soyu-seyyid-kurt-turkmen	ekokuma_iran_1215.js	2	2	tartisma-meselesi	tartismali	
+iran-tutun-imtiyazi-boykotu-1891	ekokuma_iran_1215.js	2	2	tartisma-meselesi	tartismali	
+iran-uzun-hasan-venedik-otlukbeli-1473	ekokuma_iran_1215.js	2	3	tartisma-meselesi	tartismali	
+kavram-feodalizm-ikta-timar	ekokuma_kavram_lab_1215.js	2	3	kavram	tartismali	
+kavram-filioque-papalik-onceligi	ekokuma_kavram_lab_1215b.js	2	2	kavram	tartismali	
+kavram-kalvinci-kader	ekokuma_kavram_lab_1215b.js	2	2	kavram	tartismali	
+kavram-kolonyalizm-tordesillas	ekokuma_kavram_lab_1215b.js	2	2	kavram	tartismali	
+kavram-merkantilizm	ekokuma_kavram_lab_1215b.js	2	2	kavram	tartismali	
+kavram-mesruiyet-weber-saltanat	ekokuma_kavram_lab_1215b.js	2	2	kavram	tartismali	
+kavram-spinoza-panteizm	ekokuma_kavram_lab_1215b.js	2	2	kavram	tartismali	
+kavram-trent-kitab-gelenek	ekokuma_kavram_lab_1215b.js	2	2	kavram	tartismali	
+kirilma-bati-roma-0476	ekokuma_kirilma_1214.js	2	2	tartisma	tartismali	
+kirilma-gutenberg-1440	ekokuma_kirilma_1214.js	2	2	tartisma	tartismali	
+kirilma-kiev-1240	ekokuma_kirilma_1214.js	2	2	tartisma	tartismali	
+kirilma-kolomb-1492	ekokuma_kirilma_1214.js	2	2	tartisma	tartismali	
+kirilma-otrar-1219	ekokuma_kirilma_1214.js	2	2	tartisma	tartismali	
+kirilma-qin-birlesme-m0221	ekokuma_kirilma_1214.js	2	2	tartisma	tartismali	
+kirilma-qing-sonu-1912	ekokuma_kirilma_1214.js	2	2	tartisma	tartismali	
+komsu-bosna-1908-ilhak-boykot	ekokuma_komsu_1215.js	2	3	tartisma-meselesi	tartismali	
+komsu-kamanice-1672-bucas	ekokuma_komsu_1215.js	2	2	tartisma-meselesi	tartismali	
+komsu-kirim-ilhaki-1783-sahin-giray	ekokuma_komsu_1215.js	2	2	tartisma-meselesi	tartismali	
+komsu-kossuth-kutahya-1849-iade-yok	ekokuma_komsu_1215.js	2	2	tartisma-meselesi	tartismali	
+komsu-mohac-1526-neden-yenildi	ekokuma_komsu_1215.js	2	3	tartisma-meselesi	tartismali	
+komsu-viyana-1683-sobieski-yenilgi-nedenleri	ekokuma_komsu_1215.js	2	2	tartisma-meselesi	tartismali	
+kultur-1478-turkmen-minyatur	ekokuma_kultur_1214.js	2	2	kultur-sanat	tartismali	
+memluk-ek4-hicaz-baybars-kisve-1266	ekokuma_memluk_ek4.js	2	7	sebep-sonuc	kaynakli	teyit
+memluk-ek4-veba-748-749	ekokuma_memluk_ek4.js	2	4	tartisma	tartismali	teyit
+memluk-ek5-aynicalut-mogol-neden-durdu	ekokuma_memluk_ek5.js	2	5	tartisma	tartismali	teyit
+memluk-ek5-hittin-1187-reynald	ekokuma_memluk_ek5.js	2	5	savas-hikayesi	kaynakli	teyit
+memluk-ek5-kansu-gavri-kimdir	ekokuma_memluk_ek5.js	2	4	kimdir	rivayet	teyit
+memluk-ek5-kolemen-devsirme-ayni-mi	ekokuma_memluk_ek5.js	2	6	tartisma	tartismali	teyit
+muvahhidler-ek1-sevilla-ulu-camii-giralda	ekokuma_muvahhidler_ek1.js	2	2	mimari	tartismali	teyit
+nesne-cin-zheng-he-hazine-filosu-olculeri	ekokuma_cin2_1214.js	2	3	nesne-teknik	tartismali	
+nesne-ilk-tbmm-binasi-ittihat-terakki-kulubu-1920	ekokuma_d1_osm_b2_1212.js	2	3	nesne-teknik	kesin	
+onem-abbasi-ebu-hanife-kerpic	ekokuma_onem_abbasi_1214.js	2	3	merak	rivayet	
+onem-biz-a-681-bulgaristan-kurulus-tarihi	ekokuma_onem_bizans_1214.js	2	2	tartisma	tartismali	
+onem-biz-b-bonifacio-basi	ekokuma_onem_bizans_1214.js	2	3	tartisma	tartismali	
+onem-biz-b-bragadin-deri	ekokuma_onem_bizans_1214.js	2	2	tartisma	tartismali	
+onem-biz-b-venedik-baharat-tartisma	ekokuma_onem_bizans_1214.js	2	2	tartisma	tartismali	
+onem-iran-a-besasiri-bagdat-halife-hadise	ekokuma_onem_iran_1214.js	2	2	tartisma	tartismali	
+onem-iran-a-yezdicerd-degirmenci-651	ekokuma_onem_iran_1214.js	2	2	tartisma	rivayet	
+onem-memluk-nefis-kan-dolasimi-berlin-1924	ekokuma_onem_memluk_1214.js	2	2	teknik-bilimsel	tartismali	
+onem-ming-tek-kirbac	ekokuma_onem_song_ming_1214.js	2	2	hukuk-kurum	iddia	
+onem-mogol-ogedey-olumu-avrupa	ekokuma_onem_mogol_ilhanli_1214.js	2	2	tartisma	tartismali	
+samani-ek1-buhara-999-ve-muntasir	ekokuma_samani_ek1.js	2	2	sebep-sonuc	kesin	teyit
+sebep-sonuc-28-eylul-1939-litvanya-lublin-takasi	ekokuma_abd_rusya_1214.js	2	3	sebep-sonuc	kesin	
+sebep-sonuc-aleksandr2-1881-loris-melikov-projesi-anayasa-degildi	ekokuma_genel_g3_1214.js	2	3	sebep-sonuc	tartismali	
+sebep-sonuc-charles-viii-napoli-sevinc-dans-1495	ekokuma_italya_papalik_1214.js	2	3	sebep-sonuc	iddia	
+sebep-sonuc-tbmm-acilis-cuma-gunu-1920	ekokuma_d1_osm_b2_1212.js	2	4	sebep-sonuc	kesin	
+sebep-sonuc-utrecht-birligi-1579-uc-eyalet-savunma-ittifaki	ekokuma_genel_g5_1214.js	2	2	sebep-sonuc	kesin	
+sebep-sonuc-yalta-japonya-anlasmasi-8-agustos-1945	ekokuma_abd_rusya_1214.js	2	2	sebep-sonuc	kesin	
+seyahat-ibn-battuta-ahiler-1330	ekokuma_seyahat_1215.js	2	2	seyahat-ani	iddia	
+seyahat-ibn-battuta-kilve-1331	ekokuma_seyahat_1215.js	2	3	seyahat-ani	iddia	
+sistem-avustralya-federasyonu-federalizm	ekokuma_sistem_1214_b.js	2	3	kavram	kesin	
+sistem-iran-mesrutiyet-mesru-e-5-agustos-fermani	ekokuma_sistem_1214_b.js	2	4	kavram	kesin	
+sv-bailen-1808	ekokuma_savas_d2_1214.js	2	2	savas-hikayesi	tartismali	
+sv-granada-1492	ekokuma_savas_1214.js	2	4	savas-hikayesi	tartismali	
+sv-kolacel-1741	ekokuma_savas_d2_1214.js	2	3	savas-hikayesi	tartismali	
+sv-panipat-1761	ekokuma_savas_d2_1214.js	2	3	savas-hikayesi	tartismali	
+sv-racova-1475	ekokuma_savas_1214.js	2	2	savas-hikayesi	tartismali	
+tartisma-dusan-kanunu-1349-bizans-ve-orf	ekokuma_balkan_kafkas_1214.js	2	3	tartisma	tartismali	
+tartisma-genc-osman-katli-1622	ekokuma_tartisma_1215.js	2	3	tartisma-meselesi	tartismali	
+tartisma-halifelik-devri-1517	ekokuma_tartisma_1215.js	2	3	tartisma-meselesi	tartismali	
+tartisma-izmir-yangini-sorumlulari-1922	ekokuma_d1_osm_b2_1212.js	2	3	tartisma	tartismali	
+tartisma-lale-devri-adi	ekokuma_tartisma_1215b.js	2	3	tartisma-meselesi	tartismali	
+tartisma-sacco-roma-ilk-haberler-celiskili-1527	ekokuma_italya_papalik_1214.js	2	3	tartisma	rivayet	
+tartisma-sehzade-mustafa-1553	ekokuma_tartisma_1215.js	2	3	tartisma-meselesi	tartismali	
+tartisma-yalta-dogu-avrupa-teslim-edildi-mi-1945	ekokuma_abd_rusya_1214.js	2	3	tartisma	tartismali	
+tartisma-yildiz-mahkemesi-midhat-1881	ekokuma_tartisma_1215b.js	2	3	tartisma-meselesi	tartismali	
+ulasim-transsibirya-amur-1916	ekokuma_ulasim_1214.js	2	2	tartisma	tartismali	
+avrupa-a-orhan-ceneviz-1352	ekokuma_avrupa_a.js	1	1	sebep-sonuc	kesin	
+belge-lincoln-ilk-acilis-konusmasi-saldirgan-siz-olacaksiniz	ekokuma_buyuk_devletler_b_1214.js	1	1	hukuk-kurum	kesin	
+bizans-fatih-atina-ziyareti-1458	ekokuma_roma_bizans_b_1212.js	1	2	kultur-sanat	kesin	teyit
+bizans-kariye-tarih-1317	ekokuma_roma_bizans_b_1212.js	1	2	tartisma	tartismali	teyit
+bizans-metokhites-choumnos-uslup-kavgasi	ekokuma_roma_bizans_b_1212.js	1	1	kimdir	kesin	teyit
+bizans-plethon-kanunlar-yakildi-1454	ekokuma_roma_bizans_b_1212.js	1	1	tartisma	tartismali	teyit
+cin-basini-1908-osmanli-anayasasi-tek-despot-ulke	ekokuma_cin2_1214.js	1	2	sebep-sonuc	kesin	
+cin-bogu-kagan-karisi-tang-saflari	ekokuma_cin_okuma2_1214.js	1	2	sebep-sonuc	kesin	
+cin-cumhuriyeti-ek1-sian-olayi-nasil-gelisti	ekokuma_cin_cumhuriyeti_ek1.js	1	1	sebep-sonuc	tartismali	teyit
+cin-cumhuriyeti-ek1-sian-sonrasi-ic-savas-durdu	ekokuma_cin_cumhuriyeti_ek1.js	1	1	sebep-sonuc	tartismali	teyit
+cin-cumhuriyeti-ek1-yirmi-bir-talep-neden	ekokuma_cin_cumhuriyeti_ek1.js	1	1	sebep-sonuc	kesin	teyit
+cin-guney-song-1127-huizong-qinzong-gaozong	ekokuma_cin2_1214.js	1	2	sebep-sonuc	kesin	
+cin-ilhanli-cav-1294-denemesi	ekokuma_cin_okuma2_1214.js	1	2	nesne-teknik	kesin	
+cin-kubilay-kagit-para-1260	ekokuma_cin_okuma2_1214.js	1	3	nesne-teknik	kesin	
+cin-song-kagit-paralari-elli-gun	ekokuma_cin_okuma2_1214.js	1	2	hukuk-kurum	kesin	
+cin-tumu-1449-susuz-kale	ekokuma_cin_okuma2_1214.js	1	3	savas-hikayesi	tartismali	
+cin-tumu-sonrasi-kardes-tahta-yu-qian	ekokuma_cin_okuma2_1214.js	1	1	sebep-sonuc	kesin	
+cin-wang-zhu-ahmed-suikasti-1282	ekokuma_cin_okuma2_1214.js	1	2	sebep-sonuc	tartismali	
+cin-xiangyang-mancinik-ilhanli-muhendisleri	ekokuma_cin_okuma2_1214.js	1	2	nesne-teknik	kesin	
+cin-yeh-lu-chu-tsai-1229-kurultay	ekokuma_cin_okuma2_1214.js	1	2	kimdir	iddia	
+cin-yuz-gun-cixi-reformun-dusmani-miydi	ekokuma_cin2_1214.js	1	2	tartisma	tartismali	
+devrim-iran-1906-mesrutiyet	ekokuma_devrim_b_1214.js	1	2	tartisma	tartismali	
+fatimi-ek1-cevher-kimdir	ekokuma_fatimi_ek1.js	1	1	kimdir	kesin	teyit
+fatimi-ek1-ezher-neden-kuruldu	ekokuma_fatimi_ek1.js	1	1	mimari	kesin	teyit
+fatimi-ek1-karmati-kahire-onunde	ekokuma_fatimi_ek1.js	1	1	savas-hikayesi	kesin	teyit
+goryeo-ek1-1170-subay-darbesi	ekokuma_goryeo_ek1.js	1	1	sebep-sonuc	kesin	teyit
+goryeo-ek1-1259-baris-yuan	ekokuma_goryeo_ek1.js	1	1	sebep-sonuc	kesin	teyit
+goryeo-ek1-ganghwa-adasina-cekilis	ekokuma_goryeo_ek1.js	1	1	sebep-sonuc	kesin	teyit
+goryeo-ek1-myocheong-ayaklanmasi	ekokuma_goryeo_ek1.js	1	1	kimdir	kesin	teyit
+hb2-augsburg-cuius-regio-1555	ekokuma_habsburg_2_1214.js	1	1	antlasma	kesin	
+hindistan-a-din-i-ilahi	ekokuma_hindistan_a.js	1	1	tartisma	tartismali	
+hindistan-a-ekber-racput-evlilik	ekokuma_hindistan_a.js	1	1	sebep-sonuc	kesin	
+hindistan-a-timur-delhi-1398	ekokuma_hindistan_a.js	1	1	sebep-sonuc	kesin	
+hindistan-a-tugluk-esrarli-olum	ekokuma_hindistan_a.js	1	1	tartisma	tartismali	
+hindistan-ek4-kutub-minar-zafer-kulesi	ekokuma_hindistan_ek4.js	1	7	yer	kesin	teyit
+hindistan-ek4-nadir-sah-delhi-1739-tavus-tahti	ekokuma_hindistan_ek4.js	1	3	magazin	kesin	teyit
+hindistan-ek4-plassey-1757-sirket-bengal	ekokuma_hindistan_ek4.js	1	2	olay	kesin	teyit
+hindistan-ek4-vijayanagara-1564-ittifak-ve-son	ekokuma_hindistan_ek4.js	1	3	olay	kesin	teyit
+hindistan-ek5-somnat-1025-gazne-mahmud-amac	ekokuma_hindistan_ek5.js	1	7	tartisma	tartismali	teyit
+hukuk-louisiana-devri-1803-sinir-belirsizligi	ekokuma_buyuk_devletler_b_1214.js	1	3	hukuk-kurum	kesin	
+ilginc-qin-kitap-yakma-gomme	ekokuma_ilginc_1214_a.js	1	2	tartisma	tartismali	
+iran-f-abbas-bagdat-necef-kerbela	ekokuma_iran_f.js	1	2	sebep-sonuc	kesin	
+iran-f-abbas-ipek-bakir	ekokuma_iran_f.js	1	2	sebep-sonuc	kesin	
+iran-f-bagdat-1258-olu-sayisi	ekokuma_iran_f.js	1	2	tartisma	tartismali	
+iran-f-bagdat-uc-mektup	ekokuma_iran_f.js	1	1	sebep-sonuc	rivayet	
+iran-f-gaz-aniyye-kulliye	ekokuma_iran_f.js	1	1	mimari	kesin	
+iran-f-gazan-islam-samimi-mi	ekokuma_iran_f.js	1	2	tartisma	tartismali	
+iran-f-gazan-toprak-vergi	ekokuma_iran_f.js	1	1	sebep-sonuc	kesin	
+iran-f-hutbe-lanet-ferhad-pasa	ekokuma_iran_f.js	1	1	sebep-sonuc	kesin	
+iran-f-meliksah-olum-av-eti	ekokuma_iran_f.js	1	2	tartisma	tartismali	
+iran-f-mesrutiyet-1906-anayasa-sirasi	ekokuma_iran_f.js	1	1	tartisma	tartismali	
+iran-f-vadilhazindar-sam-hutbe	ekokuma_iran_f.js	1	1	savas-hikayesi	kesin	
+japonya-tartisma-bushido-icat	ekokuma_dev_japonya_01.js	1	1	tartisma	tartismali	teyit
+japonya-tartisma-zen-samuray	ekokuma_dev_japonya_01.js	1	1	tartisma	tartismali	teyit
+kabile-cartier-boyali-halk-1534	ekokuma_kabile_1215.js	1	2	kabile-halk	tartismali	
+kabile-champlain-otouacha-1615	ekokuma_kabile_1215.js	1	1	kabile-halk	iddia	
+kabile-hearne-matonabbee-1770	ekokuma_kabile_1215.js	1	1	kabile-halk	iddia	
+kabile-kelsey-ovalar-1690	ekokuma_kabile_1215.js	1	1	kabile-halk	tartismali	
+kavram-aydinlanma	ekokuma_kavram_lab_1215b.js	1	1	kavram	tartismali	
+kavram-baltalimani-cevrelesme	ekokuma_kavram_lab_1215b.js	1	1	kavram	tartismali	
+kavram-bilimsel-devrim	ekokuma_kavram_lab_1215b.js	1	1	kavram	tartismali	
+kavram-descartes-septik-cogito	ekokuma_kavram_lab_1215.js	1	1	kavram	tartismali	
+kavram-dogal-kolelik	ekokuma_kavram_lab_1215b.js	1	1	kavram	tartismali	
+kavram-emperyalizm-berlin	ekokuma_kavram_lab_1215.js	1	3	kavram	tartismali	
+kavram-galileo-din-bilim	ekokuma_kavram_lab_1215b.js	1	1	kavram	tartismali	
+kavram-gorunmez-el	ekokuma_kavram_lab_1215b.js	1	1	kavram	tartismali	
+kavram-grotius-mare-liberum	ekokuma_kavram_lab_1215b.js	1	1	kavram	tartismali	
+kavram-hukukun-ustunlugu	ekokuma_kavram_lab_1215b.js	1	1	kavram	tartismali	
+kavram-ibn-haldun-asabiyet-umran	ekokuma_kavram_lab_1215.js	1	2	kavram	tartismali	
+kavram-ikonoklazm	ekokuma_kavram_lab_1215b.js	1	2	kavram	tartismali	
+kavram-insan-haklari	ekokuma_kavram_lab_1215b.js	1	1	kavram	tartismali	
+kavram-irk-kavrami	ekokuma_kavram_lab_1215b.js	1	1	kavram	tartismali	
+kavram-kapitulasyon	ekokuma_kavram_lab_1215b.js	1	2	kavram	tartismali	
+kavram-keynes-buyuk-buhran	ekokuma_kavram_lab_1215b.js	1	1	kavram	tartismali	
+kavram-klasik-kosullanma-davranisicilik	ekokuma_kavram_lab_1215b.js	1	1	kavram	tartismali	
+kavram-locke-dogal-haklar-direnis	ekokuma_kavram_lab_1215.js	1	1	kavram	tartismali	
+kavram-luther-sola-fide-endulians	ekokuma_kavram_lab_1215.js	1	1	kavram	tartismali	
+kavram-makyavelizm	ekokuma_kavram_lab_1215b.js	1	1	kavram	tartismali	
+kavram-matbaa-iletisim-devrimi	ekokuma_kavram_lab_1215b.js	1	1	kavram	tartismali	
+kavram-mevlana-sems-askin-mursidi	ekokuma_kavram_lab_1215b.js	1	1	kavram	tartismali	
+kavram-neolitik-devrim-canak-comlek	ekokuma_kavram_lab_1215b.js	1	1	kavram	kesin	
+kavram-newton-evren	ekokuma_kavram_lab_1215b.js	1	1	kavram	tartismali	
+kavram-sanayi-devrimi-ayrisma	ekokuma_kavram_lab_1215b.js	1	1	kavram	tartismali	
+kavram-sinif-mucadelesi	ekokuma_kavram_lab_1215b.js	1	1	kavram	tartismali	
+kavram-sosyalizm-plan	ekokuma_kavram_lab_1215b.js	1	1	kavram	tartismali	
+kavram-teslis-ariusculuk	ekokuma_kavram_lab_1215b.js	1	2	kavram	tartismali	
+kavram-vahdet-i-vucud	ekokuma_kavram_lab_1215b.js	1	1	kavram	tartismali	
+kavram-vestfalya-efsanesi	ekokuma_kavram_lab_1215b.js	1	1	kavram	tartismali	
+kimdir-angrok-1222-haydut-kral-ve-pararaton	ekokuma_genel_g7_1214.js	1	2	kimdir	rivayet	
+kimdir-edebali-bilecik-zaviyesi	ekokuma_d1_osm_a_1212.js	1	2	kimdir	tartismali	
+kimdir-mir-ali-bey-mogadisu-fatihi-francisco-juliao	ekokuma_genel_g8_1214.js	1	2	kimdir	tartismali	
+kultur-1895-lumiere-sinema	ekokuma_kultur_1214.js	1	5	kultur-sanat	tartismali	
+lehistan-ek5-litvanya-slav-mi-litvan-mi	ekokuma_lehistan_ek5.js	1	9	tartisma	tartismali	teyit
+lehistan-ek5-sobieski-marysienka-mektubu	ekokuma_lehistan_ek5.js	1	7	magazin	kesin	teyit
+magazin-tarain-1191-samrat-prithviraj-filmi-ve-kronikler	ekokuma_genel_g4_1214.js	1	2	magazin	tartismali	
+memluk-ek4-misir-1517-sonrasi-hayir-bey	ekokuma_memluk_ek4.js	1	7	sebep-sonuc	kaynakli	teyit
+memluk-ek5-kahire-halifeligi-1261	ekokuma_memluk_ek5.js	1	5	sebep-sonuc	kaynakli	teyit
+misir-a-amr-misir-fethi	ekokuma_misir_a.js	1	1	sebep-sonuc	kesin	
+misir-a-barsbay-baharat-tekeli	ekokuma_misir_a.js	1	1	sebep-sonuc	kesin	
+misir-a-fatimi-hilafet-910	ekokuma_misir_a.js	1	1	tartisma	tartismali	
+misir-a-hittin-taberiye	ekokuma_misir_a.js	1	1	savas-hikayesi	kesin	
+misir-a-kahire-adi	ekokuma_misir_a.js	1	1	sebep-sonuc	kesin	
+misir-a-mervan-son-kacis	ekokuma_misir_a.js	1	1	sebep-sonuc	kesin	
+misir-a-zab-yenilgi-sebebi	ekokuma_misir_a.js	1	1	sebep-sonuc	kesin	
+mogol-japonya-elciler-du-sicung-1275	ekokuma_cin_okuma2_1214.js	1	2	tartisma	tartismali	
+mogol-kara-olum-altin-orda-veraset	ekokuma_cin_okuma2_1214.js	1	2	sebep-sonuc	iddia	
+mogol-kefe-1346-veba-mancinik-anlatisi	ekokuma_cin_okuma2_1214.js	1	3	tartisma	tartismali	
+mogol-tusi-bagdat-1258-tesvik-meselesi	ekokuma_cin_mogol_1213.js	1	2	tartisma	tartismali	
+muvahhidler-ek1-erek-zaferi-ve-ikab-yenilgisi	ekokuma_muvahhidler_ek1.js	1	1	savas-hikayesi	kesin	teyit
+muvahhidler-ek1-ibn-tumert-olumu-gizlendi	ekokuma_muvahhidler_ek1.js	1	1	kimdir	kesin	teyit
+muvahhidler-ek1-murabitlardan-muvahhidlere	ekokuma_muvahhidler_ek1.js	1	1	sebep-sonuc	tartismali	teyit
+nesne-pirireis-1513-dunya-haritasi	ekokuma_d1_osm_b3_1212.js	1	2	nesne-teknik	kesin	
+nesne-sancak-i-serif-ukab-1517	ekokuma_d1_osm_a_1212.js	1	2	nesne-teknik	tartismali	
+nesne-ulug-bey-rasathanesi-baslangic-yili-tarihsiz-mektuplar	ekokuma_genel_g4_1214.js	1	2	teknik-bilimsel	tartismali	
+onem-song-yue-fei-dovme	ekokuma_onem_song_ming_1214.js	1	1	tartisma	tartismali	
+roma-aspar-471-etnik-cephe-mi	ekokuma_roma_antik_b_1212.js	1	1	tartisma	tartismali	teyit
+roma-kartaca-149-onleyici-savas-tezi	ekokuma_roma_antik_b_1212.js	1	1	tartisma	tartismali	teyit
+roma-lucretia-krallik-sonu-rivayeti	ekokuma_roma_antik_1212.js	1	2	bu-ulke-neden-var	rivayet	
+roma-pharsalus-sag-sol-karisikligi	ekokuma_roma_antik_b_1212.js	1	1	tartisma	tartismali	teyit
+samani-ek1-dort-kardesten-devlete	ekokuma_samani_ek1.js	1	1	bu-ulke-neden-var	kesin	teyit
+samani-ek1-merv-ve-mansurun-gozleri	ekokuma_samani_ek1.js	1	1	savas-hikayesi	kesin	teyit
+samani-ek1-selcuklular-ve-bugra-han	ekokuma_samani_ek1.js	1	1	sebep-sonuc	kesin	teyit
+savas-hikayesi-17-eylul-1939-gece-stalin-schulenburg	ekokuma_abd_rusya_1214.js	1	2	savas-hikayesi	kesin	
+savas-hikayesi-angkor-1177-cinli-kazazede-ve-cam-donanmasi	ekokuma_genel_g7_1214.js	1	2	savas-hikayesi	kesin	
+savas-hikayesi-buyuk-taarruz-gizli-yuruyus-1922	ekokuma_d1_osm_b2_1212.js	1	2	savas-hikayesi	kesin	
+savas-hikayesi-didgori-1121-vadiyi-kapatan-kral	ekokuma_balkan_kafkas_1214.js	1	2	savas-hikayesi	tartismali	
+savas-hikayesi-durazzo-baspiskoposu-venedik-gecesi-1495	ekokuma_italya_papalik_1214.js	1	2	savas-hikayesi	iddia	
+savas-hikayesi-irakeyn-1534-tebrizden-bagdada-kar-ve-top	ekokuma_d1_osm_b3_1212.js	1	2	savas-hikayesi	tartismali	
+savas-hikayesi-kandiye-1667-lagim-savasi	ekokuma_venedik_macar_1214.js	1	7	savas-hikayesi	tartismali	
+savas-hikayesi-mombasa-1589-sehir-yandi-kadirgalar-alindi	ekokuma_genel_g8_1214.js	1	2	savas-hikayesi	tartismali	
+savas-hikayesi-taksim-kislasi-beyaz-bayrak-24-nisan-1909	ekokuma_d1_osm_c2_1214.js	1	2	savas-hikayesi	kesin	
+savas-hikayesi-zara-kusatmasi-1202	ekokuma_venedik_macar_1214.js	1	1	savas-hikayesi	kesin	
+savas-kalka-1223-rakamlar-ve-kaynaklar-yalvar	ekokuma_buyuk_devletler_d_1214.js	1	2	savas-hikayesi	iddia	
+sebep-sonuc-17-eylul-1939-turkiye-yardim-pakti-teklifi	ekokuma_abd_rusya_1214.js	1	2	sebep-sonuc	kesin	
+sebep-sonuc-akkoyunlu-venedik-ates-silah-1472-gelmeyen-toplar	ekokuma_genel_g4_1214.js	1	2	sebep-sonuc	tartismali	
+sebep-sonuc-anvers-1585-amsterdam-gocu-ne-kadar-belirleyici	ekokuma_genel_g5_1214.js	1	2	sebep-sonuc	tartismali	
+sebep-sonuc-belgrad-1521-avrupa-ikiye-bolundu	ekokuma_d1_osm_a_1212.js	1	1	sebep-sonuc	kesin	
+sebep-sonuc-caldiran-tebriz-surgunu-1514	ekokuma_d1_osm_a_1212.js	1	1	sebep-sonuc	iddia	
+sebep-sonuc-cumhuriyet-hukumet-bunalimi-28-29-ekim-1923	ekokuma_d1_osm_b2_1212.js	1	2	sebep-sonuc	kesin	
+sebep-sonuc-darcy-1901-sah-20-mayis-reddetti-28-mayis-imza	ekokuma_genel_g2_1214.js	1	2	sebep-sonuc	kesin	
+sebep-sonuc-den-briel-1572-geuzen-dayanak-isyan-yayilisi	ekokuma_genel_g5_1214.js	1	1	sebep-sonuc	kesin	
+sebep-sonuc-gazneli-lahor-1186-cakra-deo-hokar	ekokuma_mac2_devlet_b_1215.js	1	2	sebep-sonuc	yuksek	
+sebep-sonuc-harran-1104-arka-bolugun-savasmamasi	ekokuma_genel_g1_1214.js	1	2	sebep-sonuc	tartismali	
+sebep-sonuc-kahire-dustu-savas-ilan-edilmedi-pazvandoglu-1798	ekokuma_d1_osm_b4_1212.js	1	2	sebep-sonuc	tartismali	
+sebep-sonuc-kis-krali-1619-turke-karsi-siper-beyannamesi	ekokuma_genel_g3_1214.js	1	3	sebep-sonuc	iddia	
+sebep-sonuc-kongeloven-1665-ikinci-belge-neden-yazildi	ekokuma_genel_g10_1214.js	1	3	sebep-sonuc	kesin	
+sebep-sonuc-muhi-1241-kuman-kotony-cinayeti	ekokuma_venedik_macar_1214.js	1	3	sebep-sonuc	iddia	
+sebep-sonuc-opricnina-1564-sloboda-tahttan-vazgecme-tehdidi-1565	ekokuma_genel_g3_1214.js	1	3	sebep-sonuc	tartismali	
+sebep-sonuc-sacco-roma-papa-silahsizlandi-pesaro-mektubu-1527	ekokuma_italya_papalik_1214.js	1	1	sebep-sonuc	iddia	
+sebep-sonuc-sacco-roma-papadan-istenen-dort-sart-1527	ekokuma_italya_papalik_1214.js	1	2	sebep-sonuc	iddia	
+sebep-sonuc-saltanat-kaldirildi-halife-kaldi-1922	ekokuma_d1_osm_b2_1212.js	1	2	sebep-sonuc	kesin	
+sebep-sonuc-vestfalya-1648-pfalz-sekizinci-secicilik	ekokuma_genel_g3_1214.js	1	2	sebep-sonuc	kesin	
+sebep-sonuc-viyana-1529-kusatmanin-kaldirilmasi	ekokuma_d1_osm_b3_1212.js	1	2	sebep-sonuc	tartismali	
+sebep-sonuc-yalta-montreux-bogazlar-maddesi-1945	ekokuma_abd_rusya_1214.js	1	1	sebep-sonuc	kesin	
+sebep-sonuc-yildiz-garnizonu-teslim-25-nisan-1909	ekokuma_d1_osm_c2_1214.js	1	2	sebep-sonuc	tartismali	
+sebep-sonuc-zahir-el-omer-dususu-1775-akka	ekokuma_mac2_devlet_i_1215.js	1	4	sebep-sonuc	orta	
+sebep-sonuc-zara-34000-mark-borcu-1202	ekokuma_venedik_macar_1214.js	1	2	sebep-sonuc	tartismali	
+seyahat-evliya-habes-1672	ekokuma_seyahat_1215.js	1	2	seyahat-ani	tartismali	
+seyahat-evliya-zeyla-1673	ekokuma_seyahat_1215.js	1	2	seyahat-ani	iddia	
+seyahat-polo-ferlec-1292	ekokuma_seyahat_1215.js	1	2	seyahat-ani	iddia	
+seyahat-polo-kokocin-1291	ekokuma_seyahat_1215.js	1	1	seyahat-ani	tartismali	
+seyahat-polo-samudra-1292	ekokuma_seyahat_1215.js	1	1	seyahat-ani	iddia	
+sv-addi-karro-1579	ekokuma_savas_d2_1214.js	1	1	savas-hikayesi	tartismali	
+sv-alcantara-1580	ekokuma_savas_d2_1214.js	1	1	savas-hikayesi	tartismali	
+sv-babur-racput-savasi-1679	ekokuma_savas_d1_1214.js	1	2	savas-hikayesi	iddia	
+sv-balkan-savaslari-1912	ekokuma_savas_d1_1214.js	1	3	savas-hikayesi	tartismali	
+sv-beyaz-dag-1620	ekokuma_savas_d2_1214.js	1	1	savas-hikayesi	tartismali	
+sv-breitenfeld-1631	ekokuma_savas_d2_1214.js	1	1	savas-hikayesi	tartismali	
+sv-buganda-dini-ic-savasi-1892	ekokuma_savas_d1_1214.js	1	3	savas-hikayesi	tartismali	
+sv-buyuk-savas-toton-1409	ekokuma_savas_d1_1214.js	1	2	savas-hikayesi	tartismali	
+sv-caporetto-1917	ekokuma_savas_d2_1214.js	1	1	savas-hikayesi	tartismali	
+sv-diu-deniz-1509	ekokuma_savas_1214.js	1	3	savas-hikayesi	tartismali	
+sv-dunes-1658	ekokuma_savas_d2_1214.js	1	1	savas-hikayesi	tartismali	
+sv-enderta-1562	ekokuma_savas_d2_1214.js	1	1	savas-hikayesi	tartismali	
+sv-fin-savasi-1808	ekokuma_savas_d1_1214.js	1	2	savas-hikayesi	kesin	
+sv-gazze-1244	ekokuma_savas_d2_1214.js	1	1	savas-hikayesi	tartismali	
+sv-hacli-1101-1101	ekokuma_savas_d2_1214.js	1	2	savas-hikayesi	tartismali	
+sv-haldigati-1576	ekokuma_savas_d2_1214.js	1	1	savas-hikayesi	tartismali	
+sv-hurmuzgan-224	ekokuma_savas_d2_1214.js	1	3	savas-hikayesi	tartismali	
+sv-ivry-1590	ekokuma_savas_d2_1214.js	1	1	savas-hikayesi	tartismali	
+sv-java-savasi-1825	ekokuma_savas_d1_1214.js	1	1	savas-hikayesi	tartismali	
+sv-kadisiye-636	ekokuma_savas_1214.js	1	1	savas-hikayesi	tartismali	
+sv-kinsale-1601	ekokuma_savas_d2_1214.js	1	1	savas-hikayesi	tartismali	
+sv-kirkkilise-1912	ekokuma_savas_d2_1214.js	1	2	savas-hikayesi	tartismali	
+sv-kis-savasi-1939	ekokuma_savas_d1_1214.js	1	2	savas-hikayesi	kesin	
+sv-kucum-son-1598	ekokuma_savas_d2_1214.js	1	1	savas-hikayesi	tartismali	
+sv-kursk-1943	ekokuma_savas_d2_1214.js	1	2	savas-hikayesi	tartismali	
+sv-marignano-1515	ekokuma_savas_d2_1214.js	1	1	savas-hikayesi	tartismali	
+sv-montes-claros-1665	ekokuma_savas_d2_1214.js	1	1	savas-hikayesi	tartismali	
+sv-onin-savasi-1467	ekokuma_savas_d1_1214.js	1	2	savas-hikayesi	tartismali	
+sv-osmanli-safevi-1578	ekokuma_savas_d1_1214.js	1	2	savas-hikayesi	tartismali	
+sv-preveze-1538	ekokuma_savas_1214.js	1	2	savas-hikayesi	tartismali	
+sv-ren-gecisi-1672	ekokuma_savas_d2_1214.js	1	1	savas-hikayesi	kesin	
+sv-rocroi-1643	ekokuma_savas_d2_1214.js	1	1	savas-hikayesi	tartismali	
+sv-salihiye-1773	ekokuma_savas_d2_1214.js	1	2	savas-hikayesi	tartismali	
+sv-sekigahara-1600	ekokuma_savas_d2_1214.js	1	1	savas-hikayesi	tartismali	
+sv-seringapatam-1799	ekokuma_savas_d2_1214.js	1	2	savas-hikayesi	kesin	
+sv-simbra-kure-1529	ekokuma_savas_d2_1214.js	1	1	savas-hikayesi	tartismali	
+sv-sirp-osmanli-savasi-1876	ekokuma_savas_d1_1214.js	1	1	savas-hikayesi	tartismali	
+sv-soissons-923	ekokuma_savas_d2_1214.js	1	2	savas-hikayesi	tartismali	
+sv-stalingrad-1942	ekokuma_savas_1214.js	1	1	savas-hikayesi	tartismali	
+tartisma-31-mart-vakasi-1909	ekokuma_tartisma_1215b.js	1	2	tartisma-meselesi	tartismali	
+tartisma-akka-1191-esirler-2600-ve-karsilikli-suclama	ekokuma_genel_g1_1214.js	1	2	tartisma	tartismali	
+tartisma-alman-ittifak-madde2-bilmeden-mi-1914	ekokuma_d1_osm_b2_1212.js	1	2	tartisma	tartismali	
+tartisma-anagni-1303-bonifacius-esir-ve-istifa-talebi	ekokuma_papalik_a_1214.js	1	3	tartisma	iddia	
+tartisma-atina-akropolis-teslimi-haziran-1458-gun-kaynakta-yok	ekokuma_mac2_devlet_d_1215.js	1	3	tartisma	tartismali	
+tartisma-atina-nerio-akropolis-2-mayis-1388-gregorovius-1387	ekokuma_mac2_devlet_d_1215.js	1	2	tartisma	tartismali	
+tartisma-avignon-papaligi-yillari-1305-1309-1377-1378	ekokuma_papalik_a_1214.js	1	2	tartisma	tartismali	
+tartisma-bagdat-tahliyesi-harp-meclisi-10-mart-1917	ekokuma_d1_osm_c2_1214.js	1	3	tartisma	tartismali	
+tartisma-barbarossa-1190-selef-ata-dusme-mi-yikanma-mi	ekokuma_genel_g1_1214.js	1	2	tartisma	tartismali	
+tartisma-cem-sultan-1482	ekokuma_tartisma_1215b.js	1	2	tartisma-meselesi	tartismali	
+tartisma-charles-viii-asti-sforza-turk-vaadi-1494	ekokuma_italya_papalik_1214.js	1	3	tartisma	iddia	
+tartisma-devol-1108-bohemund-yemini-eylul-1108-mi-1109-mu	ekokuma_genel_g1_1214.js	1	1	tartisma	tartismali	
+tartisma-devsirme-zorunlu-mu	ekokuma_tartisma_1215b.js	1	2	tartisma-meselesi	tartismali	
+tartisma-didgori-1121-ordu-sayilari-nasil-okunur	ekokuma_balkan_kafkas_1214.js	1	2	tartisma	tartismali	
+tartisma-dimask-1148-ihanet-hikayesi-ve-takvim	ekokuma_genel_g1_1214.js	1	2	tartisma	tartismali	
+tartisma-dorduncu-hacli-sapma-kuramlari-harris	ekokuma_roma_d_1214.js	1	2	tartisma	tartismali	
+tartisma-duyun-i-umumiye-1881	ekokuma_tartisma_1215b.js	1	2	tartisma-meselesi	tartismali	
+tartisma-edirne-fethi-1361-1369	ekokuma_d1_osm_a_1212.js	1	1	tartisma	tartismali	
+tartisma-epir-manfred-corfu-avlonya-ceyiz-1259	ekokuma_mac2_devlet_g_1215.js	1	2	tartisma	tartismali	
+tartisma-evrengzib-1658-mektuplarinda-babasi-sah-cihan	ekokuma_genel_g4_1214.js	1	3	tartisma	tartismali	
+tartisma-gelibolu-1354-abluka-mi-deprem-mi	ekokuma_d1_osm_b3_1212.js	1	2	tartisma	tartismali	
+tartisma-gemiler-karadan-1453	ekokuma_tartisma_1215b.js	1	2	tartisma-meselesi	kesin	
+tartisma-halife-secimi-1922-istanbulda-mi-ankarada-mi	ekokuma_d1_osm_b3_1212.js	1	2	tartisma	kesin	
+tartisma-harsha-tahta-606-mi-612-mi-kannauj	ekokuma_mac2_devlet_c_1215.js	1	3	tartisma	tartismali	
+tartisma-hazar-yahudiligi-740-kuzari-ve-mesudi	ekokuma_genel_g6_1214.js	1	2	tartisma	tartismali	
+tartisma-hirka-i-saadet-istanbul-intikali	ekokuma_d1_osm_a_1212.js	1	2	tartisma	tartismali	
+tartisma-kahire-halki-ridaniye-sonrasi-1517	ekokuma_d1_osm_a_1212.js	1	1	tartisma	tartismali	
+tartisma-kanli-meydan-1119-balat-esirler-ve-rakamlar	ekokuma_genel_g1_1214.js	1	2	tartisma	tartismali	
+tartisma-kannauj-606-grahavarman-devagupta-sasanka	ekokuma_mac2_devlet_e_1215.js	1	2	tartisma	orta	
+tartisma-kapitulasyon-1536	ekokuma_tartisma_1215b.js	1	2	tartisma-meselesi	tartismali	
+tartisma-karantina-1838	ekokuma_tartisma_1215b.js	1	2	tartisma-meselesi	tartismali	
+tartisma-kudus-1099-latin-anlatilari-kan-ve-rakamlar	ekokuma_genel_g1_1214.js	1	1	tartisma	tartismali	
+tartisma-mansa-musa-hac-1324-altin-fiyati-ve-kafile-sayisi	ekokuma_genel_g8_1214.js	1	2	tartisma	tartismali	
+tartisma-mare-liberum-1609-voc-talimati-bolum-xii	ekokuma_genel_g5_1214.js	1	2	tartisma	tartismali	
+tartisma-meloria-1284-tuzak-mi-bilincli-savas-mi	ekokuma_venedik_macar_1214.js	1	1	tartisma	tartismali	
+tartisma-mieszko-chrzest-966-tarih-ve-aciklik-jurek	ekokuma_genel_g5_1214.js	1	2	tartisma	tartismali	
+tartisma-muhi-1241-sebok-bozgun-mu-direnis-mi	ekokuma_venedik_macar_1214.js	1	1	tartisma	tartismali	
+tartisma-munster-1535-anabaptizmin-gercek-yuzu-mu-sapma-mi	ekokuma_genel_g3_1214.js	1	2	tartisma	tartismali	
+tartisma-mutevekkil-hilafet-devri-rivayeti	ekokuma_d1_osm_a_1212.js	1	1	tartisma	rivayet	
+tartisma-ninova-612-sel-mi-yikti-diodoros-ve-nahum	ekokuma_genel_g9_1214.js	1	3	tartisma	tartismali	
+tartisma-osmanli-kurulus-1299-1302	ekokuma_d1_osm_a_1212.js	1	1	tartisma	tartismali	
+tartisma-rauf-orbay-cumhuriyet-demeci-1923	ekokuma_d1_osm_b2_1212.js	1	2	tartisma	tartismali	
+tartisma-rodos-lykia-karia-delos-167-164	ekokuma_mac2_devlet_h_1215.js	1	2	tartisma	tartismali	
+tartisma-rurik-varyag-cagrisi-nikolayev	ekokuma_buyuk_devletler_a_1214.js	1	1	tartisma	tartismali	
+tartisma-saltanat-lozan-daveti-sebep-mi-1922	ekokuma_d1_osm_b2_1212.js	1	2	tartisma	tartismali	
+tartisma-savoya-sardinya-unvani-1718-1720	ekokuma_mac2_devlet_c_1215.js	1	2	tartisma	tartismali	
+tartisma-sefarad-daveti-1492	ekokuma_tartisma_1215b.js	1	2	tartisma-meselesi	tartismali	
+tartisma-sicilya-aksami-kim-hazirladi-bes-okuma	ekokuma_italya_papalik_1214.js	1	2	tartisma	tartismali	
+tartisma-sigismund-1437-devrim-bitti-mi-xviii-louis-benzetmesi	ekokuma_genel_g10_1214.js	1	3	tartisma	tartismali	
+tartisma-sivas-kongresi-delege-sayisi-1919	ekokuma_d1_osm_c2_1214.js	1	2	tartisma	tartismali	
+tartisma-terek-1395-timur-mektubu-kilictan-gecirdik	ekokuma_genel_g2_1214.js	1	2	tartisma	tartismali	
+tartisma-timur-cin-seferi-1404-otrar-kis-ickinin-ve-ming-tahti	ekokuma_genel_g4_1214.js	1	2	tartisma	tartismali	
+tartisma-ulojenie-1649-serfligi-kurdu-mu	ekokuma_genel_g3_1214.js	1	3	tartisma	tartismali	
+tartisma-urfa-1144-zengi-23-24-25-aralik	ekokuma_genel_g1_1214.js	1	2	tartisma	tartismali	
+tartisma-viyana-1529-amac-viyana-mi-meydan-savasi-mi	ekokuma_d1_osm_b1_1212.js	1	2	tartisma	tartismali	
+tekno-malta-karantina-1764	ekokuma_teknoloji.js	1	1	teknik-bilimsel	tartismali	
+tekno-suveys-1869	ekokuma_teknoloji.js	1	1	teknik-bilimsel	kesin	
+ulasim-memluk-berid	ekokuma_ulasim_1214.js	1	1	tartisma	tartismali	
+ulasim-tongji-buyuk-kanal	ekokuma_ulasim_1214.js	1	3	tartisma	tartismali	
+venedik-kimdir-elena-cornaro-piscopia	ekokuma_venedik_ek17.js	1	1	kimdir	kesin	teyit
+venedik-magazin-casanova-piombi-1756	ekokuma_venedik_ek17.js	1	1	magazin	orta	teyit
+venedik-magazin-giovedi-grasso-boga-avi	ekokuma_venedik_ek17.js	1	2	magazin	orta	teyit
+venedik-magazin-sensa-denizle-evlilik	ekokuma_venedik_ek17.js	1	2	magazin	orta	teyit
+venedik-mimari-arsenal-1437-standart-galeri	ekokuma_venedik_ek17.js	1	2	mimari	orta	teyit
+venedik-mimari-bucintoro-1728-1798	ekokuma_venedik_ek17.js	1	1	mimari	orta	teyit
+venedik-mimari-fondaco-dei-turchi-1621	ekokuma_venedik_ek17.js	1	1	mimari	kesin	teyit
+venedik-sebep-sonuc-murano-cam-1291	ekokuma_venedik_ek17.js	1	3	sebep-sonuc	tartismali	teyit
+belge-nantes-fermani-metninde-gun-yok-nisan-1598	ekokuma_buyuk_devletler_b_1214.js	0	1	hukuk-kurum	kesin	
+cin-1911-demiryolu-borcu-wuchang-patlamasi	ekokuma_cin2_1214.js	0	1	sebep-sonuc	kesin	
+cin-an-lushan-kimdi-annesi-turk	ekokuma_cin2_1214.js	0	1	kimdir	tartismali	
+cin-boksor-protokolu-450-milyon-tael-39-yil	ekokuma_cin2_1214.js	0	1	sebep-sonuc	kesin	
+cin-boksor-protokolu-cezalar-sinav-askiya	ekokuma_cin2_1214.js	0	1	sebep-sonuc	kesin	
+cin-heqin-baideng-kardes-devlet	ekokuma_cin_okuma2_1214.js	0	1	hukuk-kurum	tartismali	
+cin-hu-shiqing-ankara-halifelik-devri-kapandi	ekokuma_cin2_1214.js	0	1	magazin	kesin	
+cin-kang-youwei-istanbul-1908-ortak-hastalik	ekokuma_cin2_1214.js	0	1	kimdir	kesin	
+cin-komunistler-lozan-sovyet-destegi-1922	ekokuma_cin2_1214.js	0	1	tartisma	iddia	
+cin-sekiz-sancak-pekin-1644-mancu-ordusu-degil	ekokuma_cin2_1214.js	0	1	sebep-sonuc	kesin	
+cin-taiping-olu-sayisi-yirmi-milyon-mu	ekokuma_cin2_1214.js	0	1	tartisma	tartismali	
+cin-tang-uygur-757-luoyang-yagma-anlasmasi	ekokuma_cin_okuma2_1214.js	0	1	sebep-sonuc	kesin	
+cin-yang-guifei-mawei-iki-anlati	ekokuma_cin2_1214.js	0	1	tartisma	tartismali	
+cin-zheng-he-amiral-secimi-fizyonomi-rivayeti	ekokuma_cin2_1214.js	0	1	magazin	rivayet	
+cin-zheng-he-nerede-gomuldu	ekokuma_cin2_1214.js	0	1	tartisma	tartismali	
+hanedan-angeloslar-venedik-borcu-1185-1204	ekokuma_roma_c_1213.js	0	1	hanedan	kesin	
+hanedan-julius-claudius-evlat-edinme-zinciri-tacitus	ekokuma_roma_c_1213.js	0	1	hanedan	iddia	
+hanedan-komnenoslar-venedik-imtiyazi-1082-1171	ekokuma_roma_c_1213.js	0	2	hanedan	kesin	
+hanedan-paleologlar-1261-nymphaion-ceneviz	ekokuma_roma_c_1213.js	0	1	hanedan	kesin	
+hanedan-severuslar-dio-ogut-ve-hanedanin-yarasi	ekokuma_roma_c_1213.js	0	1	hanedan	iddia	
+hindistan-ek5-babur-osmanli-iliskisi-okunmadi	ekokuma_hindistan_ek5.js	0	5	tartisma	tartismali	teyit
+hindistan-ek5-ekber-din-i-ilahi-hosgoru	ekokuma_hindistan_ek5.js	0	6	tartisma	tartismali	teyit
+hindistan-ek5-evrengzib-gerileme-tartismasi	ekokuma_hindistan_ek5.js	0	8	tartisma	tartismali	teyit
+hindistan-ek5-tac-mahal-rivayet-ve-kayit	ekokuma_hindistan_ek5.js	0	5	magazin	kesin	teyit
+hukuk-roma-cursus-honorum-on-yil-hizmet-polybios	ekokuma_roma_c_1213.js	0	1	hukuk-kurum	kesin	
+hukuk-roma-senato-polybios-yetkileri	ekokuma_roma_c_1213.js	0	1	hukuk-kurum	kesin	
+hukuk-vox-in-excelso-yargi-degil-idari-tedbir-1312	ekokuma_buyuk_devletler_c_1214.js	0	1	hukuk-kurum	kesin	
+islam-j-fatimi-909-aglebi-sonu-rakkade-sicilmase	ekokuma_islam_j_1214.js	0	1	tartisma	tartismali	
+islam-j-kufe-28-kasim-749-biat-zab-16-ocak-750	ekokuma_islam_j_1214.js	0	1	sebep-sonuc	kesin	
+islam-j-merv-15-ocak-748-ebu-muslim	ekokuma_islam_j_1214.js	0	1	tartisma	kesin	
+islam-j-talas-zilhicce-133-temmuz-751	ekokuma_islam_j_1214.js	0	1	tartisma	tartismali	
+islam-k-alparslan-ve-melikshah-olum-1072-1092	ekokuma_islam_k_1214.js	0	2	sebep-sonuc	kesin	
+islam-k-tugrul-ve-alparslan-1063-1064-tahta-gecis	ekokuma_islam_k_1214.js	0	1	tartisma	kesin	
+islam-l-aynuseylem-4-haziran-1086-suleyman-sah	ekokuma_islam_l_1214.js	0	2	tartisma	kesin	
+islam-l-kilicarslan-iznik-1092-habur-1107	ekokuma_islam_l_1214.js	0	2	tartisma	tartismali	
+islam-m-tutus-1095-berkyaruk-ve-danismend-1178	ekokuma_islam_m_1214.js	0	1	tartisma	tartismali	
+kabile-champlain-saint-john-1604	ekokuma_kabile_1215.js	0	1	kabile-halk	iddia	
+kabile-clark-charbonneau-1804	ekokuma_kabile_1215.js	0	1	kabile-halk	iddia	
+kabile-clark-ikram-1805	ekokuma_kabile_1215.js	0	1	kabile-halk	iddia	
+kabile-lewis-cameahwait-1805	ekokuma_kabile_1215.js	0	2	kabile-halk	iddia	
+kabile-livingstone-kazembe-1867	ekokuma_kabile_1215.js	0	1	kabile-halk	iddia	
+kavram-akil-hastaligi-darussifa	ekokuma_kavram_lab_1215b.js	0	1	kavram	tartismali	
+kavram-evrim-darwin	ekokuma_kavram_lab_1215.js	0	2	kavram	tartismali	
+kavram-freud-bilincdisi	ekokuma_kavram_lab_1215.js	0	3	kavram	tartismali	
+kavram-hesykhazm	ekokuma_roma_bizans_1212.js	0	1	kavram	kesin	
+kavram-oryantalizm	ekokuma_kavram_lab_1215b.js	0	1	kavram	tartismali	
+kavram-pronoia-komnenos-dogan-capan	ekokuma_roma_c_1213.js	0	1	kavram	kesin	
+kavram-tanzimat-ic-dis	ekokuma_kavram_lab_1215b.js	0	1	kavram	tartismali	
+kimdir-buyuk-komnenoslar-gurcu-bagi	ekokuma_roma_bizans_1212.js	0	1	kimdir	tartismali	
+kimdir-irene-797	ekokuma_roma_bizans_1212.js	0	1	kimdir	kesin	
+kimdir-mehmet-serif-bey-tbmm-acilis-1920	ekokuma_d1_osm_b2_1212.js	0	1	kimdir	tartismali	
+kimdir-uc-cafer-pasa-tebriz-muhafizi-hadim-cafer-1583-1591	ekokuma_d1_osm_c1_1214.js	0	1	kimdir	tartismali	
+kultur-1200-rustaveli-pars-postlu	ekokuma_kultur_1214.js	0	2	kultur-sanat	tartismali	
+kultur-1364-krakov-akademisi	ekokuma_kultur_1214.js	0	3	kultur-sanat	kesin	
+kultur-1440-gutenberg-matbaa	ekokuma_kultur_1214.js	0	5	kultur-sanat	tartismali	
+kultur-1512-sistina-tavan	ekokuma_kultur_1214.js	0	2	kultur-sanat	tartismali	
+magazin-aden-haberi-1824-hatt-i-humayun-debats	ekokuma_d1_osm_b4_1212.js	0	1	magazin	iddia	
+magazin-dyrrhachion-1081-gaita-kacanlara-homeros-rivayeti	ekokuma_genel_g1_1214.js	0	1	magazin	rivayet	
+magazin-esir-serdarin-konagi-murad-bey-gize-1799	ekokuma_d1_osm_b4_1212.js	0	1	magazin	kesin	
+magazin-kandiye-1667-ordugah-carsi	ekokuma_venedik_macar_1214.js	0	1	magazin	tartismali	
+magazin-padisah-baskini-bayram-sabahi-1914	ekokuma_d1_osm_b4_1212.js	0	2	magazin	iddia	
+magazin-sicilya-aksami-nohut-sinavi-sperlinga	ekokuma_italya_papalik_1214.js	0	1	magazin	rivayet	
+magazin-urban-vi-secimi-tebaldeschi-cubbesi-1378	ekokuma_italya_papalik_1214.js	0	1	magazin	tartismali	
+memluk-ek4-kalatulcebel-kimin-evi	ekokuma_memluk_ek4.js	0	4	yer-hikayesi	kaynakli	teyit
+nesne-ilk-osmanli-akcesi-yili-1326-1327-osman-bey	ekokuma_d1_osm_b4_1212.js	0	1	nesne-teknik	tartismali	
+nesne-moskof-tasi-beykoz-selvi-burnu-1833	ekokuma_d1_osm_c2_1214.js	0	1	nesne-teknik	kesin	
+nesne-roma-alesia-kusatma-tahkimati-caesar	ekokuma_roma_c_1213.js	0	1	nesne-teknik	iddia	
+nesne-roma-legion-ve-ordugah-polybios	ekokuma_roma_antik_1212.js	0	1	nesne-teknik	kesin	
+onem-ming-fang-xiaoru	ekokuma_onem_song_ming_1214.js	0	1	kahramanlik	rivayet	
+onem-ming-jianwen-kayip	ekokuma_onem_song_ming_1214.js	0	1	menkibeler	rivayet	
+onem-ming-murekkepli-at	ekokuma_onem_song_ming_1214.js	0	1	magazin	iddia	
+onem-tang-an-lushan-36-milyon	ekokuma_onem_tang_1214.js	0	2	tartisma	tartismali	
+onem-tang-iki-vergi-oluden-vergi	ekokuma_onem_tang_1214.js	0	1	sebep-sonuc	kesin	
+onem-tang-sarayda-kedi-yasagi	ekokuma_onem_tang_1214.js	0	2	magazin	rivayet	
+onem-tang-wu-bebek-uc-anlati	ekokuma_onem_tang_1214.js	0	4	tartisma	tartismali	
+roma-395-theodosius-olumu-iki-imparator	ekokuma_roma_antik_1212.js	0	1	bu-ulke-neden-var	kesin	
+roma-adrianopolis-valens-olumu-ammianus	ekokuma_roma_antik_1212.js	0	1	savas-hikayesi	tartismali	
+roma-aktion-kleopatra-antonius-kacisi	ekokuma_roma_antik_1212.js	0	1	savas-hikayesi	iddia	
+roma-alesia-caesar-rakamlari-ve-teslim	ekokuma_roma_c_1213.js	0	1	savas-hikayesi	iddia	
+roma-augustus-olumu-zehir-sayinti	ekokuma_roma_antik_1212.js	0	2	magazin	rivayet	
+roma-augustus-res-gestae-34	ekokuma_roma_antik_1212.js	0	3	tartisma	tartismali	
+roma-caesar-suikast-yirmi-uc-yara	ekokuma_roma_antik_1212.js	0	1	magazin	tartismali	
+roma-cannae-polybios-sayilari	ekokuma_roma_antik_1212.js	0	1	savas-hikayesi	iddia	
+roma-carrhae-surena-crassus-basi	ekokuma_roma_antik_1212.js	0	1	savas-hikayesi	tartismali	
+roma-catilina-idam-kararinin-tartismasi	ekokuma_roma_antik_1212.js	0	1	sebep-sonuc	kesin	
+roma-cicero-basi-ve-eli-rostrada	ekokuma_roma_antik_1212.js	0	1	sok-haberler	kesin	
+roma-gaiseric-455-roma-yagmasi-prokopios	ekokuma_roma_antik_1212.js	0	1	savas-hikayesi	iddia	
+roma-justinianos-vebasi-prokopios-sayilari	ekokuma_roma_antik_1212.js	0	1	sok-haberler	iddia	
+roma-kleopatra-olumu-asp-rivayeti	ekokuma_roma_antik_1212.js	0	1	magazin	rivayet	
+roma-marius-fakir-asker-ordu	ekokuma_roma_antik_1212.js	0	1	sebep-sonuc	iddia	
+roma-milvius-konstantinos-lactantius	ekokuma_roma_antik_1212.js	0	2	savas-hikayesi	tartismali	
+roma-nika-isyani-teodora-konusmasi	ekokuma_roma_antik_1212.js	0	1	savas-hikayesi	iddia	
+roma-pompeius-misir-oldurulus-caesar-tepkisi	ekokuma_roma_antik_1212.js	0	1	sok-haberler	kesin	
+roma-romulus-remus-kurulus-rivayeti	ekokuma_roma_antik_1212.js	0	2	menkibeler	rivayet	
+roma-rubicon-ve-calan-borazan-rivayeti	ekokuma_roma_antik_1212.js	0	1	menkibeler	rivayet	
+roma-spartacus-sayilar-ve-carmih	ekokuma_roma_antik_1212.js	0	2	savas-hikayesi	tartismali	
+roma-sulla-roma-yuruyusu-88	ekokuma_roma_antik_1212.js	0	1	sebep-sonuc	kesin	
+roma-sulla-yasaklilar-sayi-farki	ekokuma_roma_antik_1212.js	0	2	tartisma	tartismali	
+roma-totila-busta-gallorum-mizrak-gosterisi	ekokuma_roma_antik_1212.js	0	1	savas-hikayesi	tartismali	
+roma-trasimenus-sis-ve-pusu-polybios	ekokuma_roma_c_1213.js	0	1	savas-hikayesi	kesin	
+roma-varus-felaketi-augustus-tepkisi	ekokuma_roma_antik_1212.js	0	1	savas-hikayesi	iddia	
+roma-zama-hannibal-scipio-gorusmesi	ekokuma_roma_antik_b_1212.js	0	1	tartisma	tartismali	teyit
+savas-crecy-froissart-cenevizli-yaycilar-ve-kor-kral	ekokuma_buyuk_devletler_b_1214.js	0	1	savas-hikayesi	iddia	
+savas-david-komnenos-latin-ittifak-1206	ekokuma_roma_bizans_1212.js	0	1	savas-hikayesi	kesin	
+savas-hikayesi-aden-islali-pazarlik-bombardiman-1838-1839	ekokuma_d1_osm_b4_1212.js	0	1	savas-hikayesi	tartismali	
+savas-hikayesi-belgrad-1688-elci-yolda-zulfikar-pasa-zemun	ekokuma_d1_osm_c1_1214.js	0	1	savas-hikayesi	tartismali	
+savas-hikayesi-estergon-10-agustos-istolni-3-eylul-1543	ekokuma_osmanli_tdv_1214.js	0	1	savas-hikayesi	kesin	
+savas-hikayesi-halk-hacli-1096-iznik-yalan-haberi-ve-kemik-surlari	ekokuma_genel_g1_1214.js	0	1	savas-hikayesi	rivayet	
+savas-hikayesi-kanuni-alman-seferi-1532-guns-karli-bekledi	ekokuma_osmanli_tdv_1214.js	0	1	savas-hikayesi	kesin	
+savas-hikayesi-lefkosa-1570-yedi-burc-yedi-kol-fethin-gunu	ekokuma_d1_osm_b5_1214.js	0	1	savas-hikayesi	kesin	
+savas-hikayesi-mactan-1521-yardim-cagrisi-mi-ceza-seferi-mi	ekokuma_genel_g7_1214.js	0	1	savas-hikayesi	tartismali	
+savas-hikayesi-mehmandust-1729-nadir-esref	ekokuma_genel_g2_1214.js	0	1	savas-hikayesi	tartismali	
+savas-hikayesi-muhi-1241-sajo-koprusu-wagenburg	ekokuma_venedik_macar_1214.js	0	1	savas-hikayesi	tartismali	
+savas-hikayesi-raor-1-dahir-in-olumu-10-ramazan-93	ekokuma_genel_g6_1214.js	0	1	savas-hikayesi	tartismali	
+savas-hikayesi-sacco-roma-6-mayis-sis-borbone-1527	ekokuma_italya_papalik_1214.js	0	1	savas-hikayesi	iddia	
+savas-hikayesi-tebriz-1585-86-hadim-cafer-pasa-kusatma	ekokuma_d1_osm_c1_1214.js	0	1	savas-hikayesi	tartismali	
+savas-sinop-1214-aleksios-esir	ekokuma_roma_bizans_1212.js	0	1	savas-hikayesi	tartismali	
+sebep-sonuc-aga-muhammed-han-1796-nevruz-tac-tiflis-sonrasi	ekokuma_genel_g2_1214.js	0	1	sebep-sonuc	tartismali	
+sebep-sonuc-aglebi-fatimi-909-zayif-halef-ve-siilik	ekokuma_mac2_devlet_a_1215.js	0	1	sebep-sonuc	tartismali	
+sebep-sonuc-bagdat-1534-ebu-hanife-turbesi-ilk-is	ekokuma_d1_osm_b3_1212.js	0	1	sebep-sonuc	kesin	
+sebep-sonuc-bagdat-1534-kansiz-teslim	ekokuma_d1_osm_b3_1212.js	0	1	sebep-sonuc	kesin	
+sebep-sonuc-barlaam-palamas-iktidar	ekokuma_roma_bizans_1212.js	0	1	sebep-sonuc	kesin	
+sebep-sonuc-bogazlar-notasi-bes-ilke-ve-gerekce-1946	ekokuma_abd_rusya_1214.js	0	1	sebep-sonuc	kesin	
+sebep-sonuc-caldiran-yolu-20-mart-1514-ambargo-yiyecek-hemdem	ekokuma_osmanli_tdv_1214.js	0	2	sebep-sonuc	kesin	
+sebep-sonuc-cem-sultan-rehin-rodos-roma-120000-altin-1482-1489	ekokuma_osmanli_tdv_1214.js	0	2	sebep-sonuc	kesin	
+sebep-sonuc-chola-1025-tanjore-yazitinda-malay-denizi	ekokuma_genel_g7_1214.js	0	1	sebep-sonuc	kesin	
+sebep-sonuc-diriye-ittifaki-istanbul-ilk-haber-1761	ekokuma_d1_osm_b4_1212.js	0	1	sebep-sonuc	kesin	
+sebep-sonuc-dulkadir-1515-ordekli-1522-artukova-eyalet	ekokuma_osmanli_tdv_1214.js	0	1	sebep-sonuc	kesin	
+sebep-sonuc-ermenistan-1918-osmanli-ilk-tanidi-protokol	ekokuma_balkan_kafkas_1214.js	0	1	sebep-sonuc	tartismali	
+sebep-sonuc-erzurum-kongresi-10-temmuz-23-temmuz-1919	ekokuma_d1_osm_b5_1214.js	0	1	sebep-sonuc	tartismali	
+sebep-sonuc-erzurum-kongresi-butce-sofra-takimi-1919	ekokuma_d1_osm_b5_1214.js	0	1	sebep-sonuc	kesin	
+sebep-sonuc-gelibolu-1354-cinbi-iade-pazarligi	ekokuma_d1_osm_b3_1212.js	0	1	sebep-sonuc	tartismali	
+sebep-sonuc-gelibolu-1354-deprem-surlari-yikti	ekokuma_d1_osm_b3_1212.js	0	1	sebep-sonuc	kesin	
+sebep-sonuc-gelibolu-1354-konstantiniyyede-sok	ekokuma_d1_osm_b3_1212.js	0	1	sebep-sonuc	tartismali	
+sebep-sonuc-halife-secimi-1922-bos-makam-senet-ve-fetva	ekokuma_d1_osm_b3_1212.js	0	1	sebep-sonuc	kesin	
+sebep-sonuc-halife-secimi-1922-oylama-148-oy	ekokuma_d1_osm_b3_1212.js	0	1	sebep-sonuc	tartismali	
+sebep-sonuc-han-boris-864-vaftiz-bizans-baskisi	ekokuma_balkan_kafkas_1214.js	0	1	sebep-sonuc	tartismali	
+sebep-sonuc-istanbul-isgali-mutarekede-yok-despere-milne-1918	ekokuma_d1_osm_b4_1212.js	0	1	sebep-sonuc	tartismali	
+sebep-sonuc-ittifak-imza-gunu-seferberlik-meclis-1914	ekokuma_d1_osm_b2_1212.js	0	1	sebep-sonuc	kesin	
+sebep-sonuc-kanuni-son-sefer-1566-1-mayis-sigetvar-eger	ekokuma_osmanli_tdv_1214.js	0	1	sebep-sonuc	kesin	
+sebep-sonuc-karadeniz-baskini-emir-zinciri-1914	ekokuma_d1_osm_b4_1212.js	0	1	sebep-sonuc	tartismali	
+sebep-sonuc-kuba-karantina-neden-ablukaya-degil-1962	ekokuma_abd_rusya_1214.js	0	1	sebep-sonuc	kesin	
+sebep-sonuc-midhat-pasa-azli-113-madde-fikrasi-1877	ekokuma_d1_osm_c2_1214.js	0	1	sebep-sonuc	kesin	
+sebep-sonuc-misir-seferi-kudus-30-aralik-1516-gazze-ridaniye-22-ocak-1517	ekokuma_osmanli_tdv_1214.js	0	2	sebep-sonuc	kesin	
+sebep-sonuc-monroe-ortak-bildiri-tek-tarafli-oldu-1823	ekokuma_abd_rusya_1214.js	0	1	sebep-sonuc	kesin	
+sebep-sonuc-ozbek-han-islam-devlet-dini-berkeden-sonra	ekokuma_genel_g2_1214.js	0	1	sebep-sonuc	tartismali	
+sebep-sonuc-ozgurluk-bildirgesi-kimi-ozgur-kildi-1863	ekokuma_abd_rusya_1214.js	0	2	sebep-sonuc	kesin	
+sebep-sonuc-prizren-cemiyeti-1881-dervis-pasa-dagitma	ekokuma_balkan_kafkas_1214.js	0	1	sebep-sonuc	tartismali	
+sebep-sonuc-rus-berdaa-baskini-944	ekokuma_mac2_devlet_i_1215.js	0	4	sebep-sonuc	orta	
+sebep-sonuc-rus-ittifaki-neden-kadim-dost-fransa-1798	ekokuma_d1_osm_b4_1212.js	0	1	sebep-sonuc	tartismali	
+sebep-sonuc-rus-ittifaki-sonrasi-yenileme-talepleri-1805	ekokuma_d1_osm_b4_1212.js	0	1	sebep-sonuc	tartismali	
+sebep-sonuc-sevr-imzali-ama-onaysiz-tbmm-karari-1920	ekokuma_d1_osm_b4_1212.js	0	1	sebep-sonuc	kesin	
+sebep-sonuc-sevr-sura-i-saltanat-kabine-krizi-1920	ekokuma_d1_osm_b4_1212.js	0	1	sebep-sonuc	kesin	
+sebep-sonuc-sumter-lincoln-ilk-konusma-saldiran-kim-1861	ekokuma_abd_rusya_1214.js	0	1	sebep-sonuc	kesin	
+sebep-sonuc-tbmm-acilis-padisah-halife-duasi-1920	ekokuma_d1_osm_b2_1212.js	0	1	sebep-sonuc	kesin	
+sebep-sonuc-tebriz-1585-ilk-gunler-teslim-yagma-yasagi-hutbe	ekokuma_d1_osm_c1_1214.js	0	1	sebep-sonuc	tartismali	
+sebep-sonuc-tebriz-1603-odenmeyen-maaslar-gazi-bey-sah-abbas	ekokuma_d1_osm_c1_1214.js	0	1	sebep-sonuc	tartismali	
+sebep-sonuc-tiflis-1795-istanbulda-seyhulislam-konagi-toplantisi	ekokuma_genel_g2_1214.js	0	1	sebep-sonuc	kesin	
+sebep-sonuc-tiflis-1795-rus-karari-yagmadan-sonra-ulasti	ekokuma_balkan_kafkas_1214.js	0	1	sebep-sonuc	tartismali	
+sebep-sonuc-urban-vi-kardinal-pismanligi-anagni-fondi-1378	ekokuma_italya_papalik_1214.js	0	1	sebep-sonuc	tartismali	
+sebep-sonuc-urfa-1098-baudouin-thoros-evlat-edinme-ve-isyan	ekokuma_mac2_devlet_f_1215.js	0	1	sebep-sonuc	orta	
+sebep-sonuc-urfa-1144-zengi-edessa-dort-hafta-kusatma	ekokuma_mac2_devlet_f_1215.js	0	2	sebep-sonuc	orta	
+sebep-sonuc-ziyadi-zebid-kurulusu-204h-umara	ekokuma_mac1_devlet_1215.js	0	1	sebep-sonuc	tartismali	
+sebep-sonuc-zubeyri-misir-mervan-684-wellhausen	ekokuma_mac1_devlet_1215.js	0	1	sebep-sonuc	tartismali	
+sebep-sonuc-zureyi-turan-sah-aden-1174	ekokuma_mac1_devlet_1215.js	0	2	sebep-sonuc	tartismali	
+seyahat-evliya-tiflis-1647	ekokuma_seyahat_1215.js	0	1	seyahat-ani	iddia	
+seyahat-ibn-battuta-saray-kefe-1333	ekokuma_seyahat_1215.js	0	2	seyahat-ani	iddia	
+seyahat-polo-maabar-inci-1292	ekokuma_seyahat_1215.js	0	1	seyahat-ani	iddia	
+sok-kara-olum-istanbul-1347	ekokuma_roma_bizans_1212.js	0	1	sok-haberler	kesin	
+sv-abd-meksika-savasi-1846	ekokuma_savas_d1_1214.js	0	2	savas-hikayesi	kesin	
+sv-abydos-989	ekokuma_savas_d2_1214.js	0	3	savas-hikayesi	tartismali	
+sv-aibar-1451	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-aladag-1336	ekokuma_savas_d2_1214.js	0	2	savas-hikayesi	tartismali	
+sv-anarsi-1139	ekokuma_savas_d1_1214.js	0	1	savas-hikayesi	tartismali	
+sv-aragon-hacli-sonu-1285	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-ashingdon-1016	ekokuma_savas_d2_1214.js	0	3	savas-hikayesi	tartismali	
+sv-ayacucho-1824	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-ballon-845	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-bannockburn-1314	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-belh-900	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	iddia	
+sv-benevento-1266	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-birinci-barbary-savasi-1801	ekokuma_savas_d1_1214.js	0	1	savas-hikayesi	tartismali	
+sv-birinci-osmanli-venedik-savasi-1463	ekokuma_savas_d1_1214.js	0	1	savas-hikayesi	tartismali	
+sv-bitonto-1734	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-bogaz-1352	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-bornhoved-1227	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-boyne-1690	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	kesin	
+sv-brunanburh-937	ekokuma_savas_d2_1214.js	0	2	savas-hikayesi	tartismali	
+sv-burgonya-savaslari-1474	ekokuma_savas_d1_1214.js	0	2	savas-hikayesi	tartismali	
+sv-buyuk-kuzey-savasi-1700	ekokuma_savas_d1_1214.js	0	1	savas-hikayesi	tartismali	
+sv-camollia-1526	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-carabobo-1821	ekokuma_savas_d2_1214.js	0	2	savas-hikayesi	tartismali	
+sv-chioggia-savasi-1378	ekokuma_savas_d1_1214.js	0	1	savas-hikayesi	tartismali	
+sv-chrysopolis-324	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	kesin	
+sv-culloden-1746	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-cuvas-burnu-1582	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-danimarka-ic-savaslari-1157	ekokuma_savas_d1_1214.js	0	1	savas-hikayesi	tartismali	
+sv-devam-savasi-1941	ekokuma_savas_d1_1214.js	0	1	savas-hikayesi	tartismali	
+sv-domazlice-1431	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-dorylaeum-1147	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-dover-goodwin-1652	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-edessa-260	ekokuma_savas_d2_1214.js	0	2	savas-hikayesi	tartismali	
+sv-edington-878	ekokuma_savas_d2_1214.js	0	3	savas-hikayesi	tartismali	
+sv-ellendun-825	ekokuma_savas_d2_1214.js	0	2	savas-hikayesi	tartismali	
+sv-eskisehir-1097	ekokuma_savas_d2_1214.js	0	2	savas-hikayesi	tartismali	
+sv-evesham-1265	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-ferrara-1308	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-flodden-1513	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-fransiz-devrim-savaslari-1792	ekokuma_savas_d1_1214.js	0	1	savas-hikayesi	kesin	
+sv-genpei-savasi-1180	ekokuma_savas_d1_1214.js	0	2	savas-hikayesi	tartismali	
+sv-girit-savasi-1645	ekokuma_savas_d1_1214.js	0	2	savas-hikayesi	tartismali	
+sv-guadalete-711	ekokuma_savas_1214.js	0	1	savas-hikayesi	tartismali	
+sv-hanuva-1527	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-harran-1104	ekokuma_savas_d2_1214.js	0	2	savas-hikayesi	tartismali	
+sv-hindicini-savasi-1946	ekokuma_savas_d1_1214.js	0	1	savas-hikayesi	tartismali	
+sv-hulagu-bagdat-1258	ekokuma_savas_1214.js	0	1	savas-hikayesi	tartismali	
+sv-hulao-621	ekokuma_savas_d2_1214.js	0	3	savas-hikayesi	tartismali	
+sv-i-dunya-savasi-1914	ekokuma_savas_d1_1214.js	0	1	savas-hikayesi	kesin	
+sv-i-hacli-seferi-1097	ekokuma_savas_d1_1214.js	0	1	savas-hikayesi	kesin	
+sv-i-karlist-savasi-1833	ekokuma_savas_d1_1214.js	0	2	savas-hikayesi	tartismali	
+sv-i-rus-iran-savasi-1804	ekokuma_savas_d1_1214.js	0	1	savas-hikayesi	tartismali	
+sv-ii-dunya-savasi-1939	ekokuma_savas_d1_1214.js	0	1	savas-hikayesi	kesin	
+sv-ii-hacli-seferi-1146	ekokuma_savas_d1_1214.js	0	1	savas-hikayesi	kesin	
+sv-iii-hacli-seferi-1189	ekokuma_savas_d1_1214.js	0	1	savas-hikayesi	kesin	
+sv-ikinci-anglo-sih-savasi-1848	ekokuma_savas_d1_1214.js	0	1	savas-hikayesi	kesin	
+sv-ikinci-boer-savasi-1899	ekokuma_savas_d1_1214.js	0	1	savas-hikayesi	kesin	
+sv-iljecheon-936	ekokuma_savas_d2_1214.js	0	2	savas-hikayesi	iddia	
+sv-ingiliz-ic-savasi-1642	ekokuma_savas_d1_1214.js	0	2	savas-hikayesi	tartismali	
+sv-ingiliz-nepal-savasi-1814	ekokuma_savas_d1_1214.js	0	3	savas-hikayesi	tartismali	
+sv-ipsos-301bc	ekokuma_savas_d2_1214.js	0	4	savas-hikayesi	tartismali	
+sv-irlanda-bagimsizlik-savasi-1919	ekokuma_savas_d1_1214.js	0	1	savas-hikayesi	kesin	
+sv-ispanya-veraset-savasi-1701	ekokuma_savas_d1_1214.js	0	1	savas-hikayesi	tartismali	
+sv-ispanyol-amerikan-savasi-1898	ekokuma_savas_d1_1214.js	0	1	savas-hikayesi	kesin	
+sv-italya-savaslari-1494	ekokuma_savas_d1_1214.js	0	1	savas-hikayesi	kesin	
+sv-italyan-ii-bagimsizlik-savasi-1859	ekokuma_savas_d1_1214.js	0	2	savas-hikayesi	kesin	
+sv-iv-hacli-seferi-1202	ekokuma_savas_d1_1214.js	0	1	savas-hikayesi	kesin	
+sv-izmir-limani-1344	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-kanli-meydan-1119	ekokuma_savas_d2_1214.js	0	2	savas-hikayesi	tartismali	
+sv-katalan-ic-savasi-1462	ekokuma_savas_d1_1214.js	0	3	savas-hikayesi	iddia	
+sv-khongcom-1891	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-kirim-savasi-1853	ekokuma_savas_d1_1214.js	0	1	savas-hikayesi	tartismali	
+sv-kuba-bagimsizlik-savasi-1895	ekokuma_savas_d1_1214.js	0	2	savas-hikayesi	tartismali	
+sv-lechfeld-955	ekokuma_savas_d2_1214.js	0	3	savas-hikayesi	tartismali	
+sv-lehistan-veraset-savasi-1733	ekokuma_savas_d1_1214.js	0	1	savas-hikayesi	tartismali	
+sv-lewes-1264	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-lyndanise-1219	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-mari-1266	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-marne-1914	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	kesin	
+sv-marne-ikinci-1918	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-mavi-sular-1362	ekokuma_savas_d2_1214.js	0	2	savas-hikayesi	rivayet	
+sv-miyani-1843	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-montaperti-1260	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-muret-1213	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-musare-756	ekokuma_savas_d2_1214.js	0	3	savas-hikayesi	tartismali	
+sv-narva-1700	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-nepal-tibet-savasi-1788	ekokuma_savas_d1_1214.js	0	2	savas-hikayesi	tartismali	
+sv-nihavend-642	ekokuma_savas_d2_1214.js	0	2	savas-hikayesi	tartismali	
+sv-ninova-627	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-on-yil-savasi-kuba-1868	ekokuma_savas_d1_1214.js	0	2	savas-hikayesi	tartismali	
+sv-osmanli-iran-savasi-1723	ekokuma_savas_d1_1214.js	0	2	savas-hikayesi	tartismali	
+sv-osmanli-iran-savasi-1743	ekokuma_savas_d1_1214.js	0	1	savas-hikayesi	tartismali	
+sv-osmanli-safevi-1603	ekokuma_savas_d1_1214.js	0	2	savas-hikayesi	tartismali	
+sv-otuz-yil-savaslari-1618	ekokuma_savas_d1_1214.js	0	2	savas-hikayesi	tartismali	
+sv-pasifik-savasi-1879	ekokuma_savas_d1_1214.js	0	1	savas-hikayesi	kesin	
+sv-ponza-1435	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-puvatya-732	ekokuma_savas_d2_1214.js	0	3	savas-hikayesi	tartismali	
+sv-ravenna-1512	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-ridde-savaslari-632	ekokuma_savas_d1_1214.js	0	1	savas-hikayesi	kesin	
+sv-rus-ic-savasi-1917	ekokuma_savas_d1_1214.js	0	1	savas-hikayesi	tartismali	
+sv-salamis-480	ekokuma_savas_1214.js	0	4	savas-hikayesi	tartismali	
+sv-sanhace-magrave-savaslari-0971	ekokuma_savas_d1_1214.js	0	3	savas-hikayesi	iddia	
+sv-saule-1236	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-sehrinev-1338	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-sekiz-ulke-ittifaki-1900	ekokuma_savas_d1_1214.js	0	1	savas-hikayesi	kesin	
+sv-seleneko-1887	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-sezarin-ic-savasi-m49	ekokuma_savas_d1_1214.js	0	2	savas-hikayesi	tartismali	
+sv-solferino-1859	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-somme-1916	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-stiklestad-1030	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	rivayet	
+sv-suzdal-1445	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-talas-751	ekokuma_savas_1214.js	0	1	savas-hikayesi	tartismali	
+sv-tel-el-kebir-1882	ekokuma_savas_1214.js	0	1	savas-hikayesi	kesin	
+sv-tel-ifrin-1119	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-terain-1192	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-termopilai-480	ekokuma_savas_d2_1214.js	0	5	savas-hikayesi	tartismali	
+sv-tertry-687	ekokuma_savas_d2_1214.js	0	2	savas-hikayesi	tartismali	
+sv-tibet-cin-sinir-savaslari-0670	ekokuma_savas_d1_1214.js	0	2	savas-hikayesi	iddia	
+sv-tibet-ladakh-babur-savasi-1679	ekokuma_savas_d1_1214.js	0	1	savas-hikayesi	iddia	
+sv-tondibi-1591	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-toro-1476	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-towton-1461	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-v-hacli-seferi-1217	ekokuma_savas_d1_1214.js	0	1	savas-hikayesi	kesin	
+sv-varsova-1920	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	tartismali	
+sv-verdun-1916	ekokuma_savas_1214.js	0	1	savas-hikayesi	tartismali	
+sv-vii-hacli-seferi-1248	ekokuma_savas_d1_1214.js	0	1	savas-hikayesi	tartismali	
+sv-viii-hacli-seferi-1270	ekokuma_savas_d1_1214.js	0	1	savas-hikayesi	kesin	
+sv-vitoria-1813	ekokuma_savas_d2_1214.js	0	1	savas-hikayesi	kesin	
+sv-vittorio-veneto-1918	ekokuma_savas_d2_1214.js	0	2	savas-hikayesi	tartismali	
+sv-winwaed-655	ekokuma_savas_d2_1214.js	0	2	savas-hikayesi	tartismali	
+sv-yedi-yil-savaslari-1756	ekokuma_savas_d1_1214.js	0	1	savas-hikayesi	tartismali	
+sv-yermuk-636	ekokuma_savas_d2_1214.js	0	3	savas-hikayesi	tartismali	
+sv-yuzyil-savaslari-1337	ekokuma_savas_d1_1214.js	0	1	savas-hikayesi	kesin	
+sv-zellaka-1086	ekokuma_savas_d2_1214.js	0	3	savas-hikayesi	tartismali	
+tartisma-2viyana-1683-vasvar-uzatilmadi-tokoli-fransa	ekokuma_d1_osm_b1_1212.js	0	1	tartisma	tartismali	
+tartisma-aden-1839-ingiliz-yerlesmesi-1802-antlasmasi-tdv	ekokuma_osmanli_hakem_1214.js	0	2	tartisma	tartismali	
+tartisma-aden-kimin-toprakti-mehmed-ali-haines-1839	ekokuma_d1_osm_b4_1212.js	0	1	tartisma	tartismali	
+tartisma-aleksios-1081-istanbul-girisi-nemitzi-kulesi-ve-buyuk-cuma	ekokuma_genel_g1_1214.js	0	1	tartisma	tartismali	
+tartisma-alman-ittifak-imza-yeri-1914	ekokuma_d1_osm_b2_1212.js	0	1	tartisma	tartismali	
+tartisma-alman-ittifak-yetki-belgesi-tarihi-1914	ekokuma_d1_osm_b2_1212.js	0	1	tartisma	tartismali	
+tartisma-amarna-1347-akhetaton-yil-5-tektanricilik-mi-siyaset-mi	ekokuma_genel_g9_1214.js	0	1	tartisma	tartismali	
+tartisma-angostura-1819-gran-kolombiya-birligi-ve-cucuta-onayi	ekokuma_genel_g6_1214.js	0	1	tartisma	tartismali	
+tartisma-ates-kes-1609-ozgur-devletler-sozu-egemenlik	ekokuma_genel_g5_1214.js	0	1	tartisma	tartismali	
+tartisma-avaris-1529-hiksoslar-surulmedi-mi-ve-saruhen	ekokuma_genel_g9_1214.js	0	1	tartisma	tartismali	
+tartisma-bagdat-1534-alinis-gunu-tdv-28-kasim	ekokuma_osmanli_hakem_1214.js	0	2	tartisma	tartismali	
+tartisma-bahtiyar-nadiya-bengal-1202-1203	ekokuma_mac2_devlet_b_1215.js	0	1	tartisma	tartismali	
+tartisma-batak-1876-olu-sayilari-ve-anlatilar	ekokuma_balkan_kafkas_1214.js	0	1	tartisma	tartismali	
+tartisma-becket-cinayeti-grim-benedict-sozleri	ekokuma_buyuk_devletler_a_1214.js	0	1	tartisma	iddia	
+tartisma-behmeni-son-sultan-kelimullah-1528-1537	ekokuma_mac1_devlet_1215.js	0	1	tartisma	tartismali	
+tartisma-berlin-18-mart-1848-iki-el-silah-kazara-mi	ekokuma_genel_g3_1214.js	0	2	tartisma	tartismali	
+tartisma-birlik-guvenlik-senedi-1789-kabul-tarihi	ekokuma_mac2_devlet_e_1215.js	0	1	tartisma	tartismali	
+tartisma-bogazlar-notasi-abd-degerlendirmesi-amac-kontrol-mu-1946	ekokuma_abd_rusya_1214.js	0	1	tartisma	tartismali	
+tartisma-bosna-tvrtko-kotor-koyu-1382-1385-vs-1390	ekokuma_mac2_devlet_c_1215.js	0	1	tartisma	tartismali	
+tartisma-buyuk-orda-1502-saray-yikildi-mi	ekokuma_genel_g2_1214.js	0	1	tartisma	tartismali	
+tartisma-buyuk-orda-1502-sonu-ahmed-han-1481-saray	ekokuma_islam_h_1214.js	0	2	tartisma	tartismali	
+tartisma-carabobo-1821-sucre-plani-mi-bolivar-plani-mi	ekokuma_genel_g6_1214.js	0	1	tartisma	tartismali	
+tartisma-celaleddin-harezmsah-hindistana-gecis-26-kasim-1221	ekokuma_islam_g_1214.js	0	2	tartisma	iddia	
+tartisma-danismendli-gumustegin-oldu-1104-mu-1105-mi	ekokuma_mac2_devlet_a_1215.js	0	2	tartisma	tartismali	
+tartisma-david-komnenos-dogu-ittifaki-1459-mektubu	ekokuma_roma_c_1213.js	0	2	tartisma	tartismali	
+tartisma-dias-1488-umit-burnu-adini-kim-verdi-barros	ekokuma_genel_g5_1214.js	0	1	tartisma	tartismali	
+tartisma-dinh-bo-linh-968-imparator-mu-haracguzar-mi	ekokuma_genel_g6_1214.js	0	1	tartisma	tartismali	
+tartisma-diriye-galib-1793-tahriri-hareket-1143-merkez-bekledi	ekokuma_d1_osm_b4_1212.js	0	1	tartisma	tartismali	
+tartisma-diriye-osmanli-belge-dili-harici-rafizi-seyhulislam-sessizligi	ekokuma_d1_osm_b4_1212.js	0	1	tartisma	tartismali	
+tartisma-domazlice-1431-haclilar-isitme-mesafesinde-kacti-mi	ekokuma_genel_g10_1214.js	0	1	tartisma	tartismali	
+tartisma-dorylaion-1097-turkler-30-haziran-hucum-1-temmuz-geri-cekilis	ekokuma_islam_c_1214.js	0	2	tartisma	iddia	
+tartisma-ebul-heyca-abdullah-musul-valiligi-904-905	ekokuma_mac2_devlet_i_1215.js	0	1	tartisma	orta	
+tartisma-edebali-ruyasi-1299	ekokuma_d1_osm_a_1212.js	0	1	tartisma	rivayet	
+tartisma-epir-nikeforos-ii-1356-geri-donus-1358-olum	ekokuma_mac2_devlet_g_1215.js	0	1	tartisma	tartismali	
+tartisma-erzurum-kongresi-trabzon-delegeleri-mustafa-kemal-delegeligi-1919	ekokuma_d1_osm_b5_1214.js	0	1	tartisma	iddia	
+tartisma-filibe-1363-eman-mi-kusatma-mi-765-1364	ekokuma_osmanli_tdv_1214.js	0	2	tartisma	tartismali	
+tartisma-firuz-sah-tugluk-tahta-24-mart-1351-atlas-23-mart	ekokuma_islam_i_1214.js	0	1	tartisma	iddia	
+tartisma-frigya-kimmer-akini-midas-675	ekokuma_mac2_devlet_h_1215.js	0	2	tartisma	tartismali	
+tartisma-frigya-mita-midas-ozdeslik-717	ekokuma_mac2_devlet_h_1215.js	0	1	tartisma	tartismali	
+tartisma-gahadavala-1193-jayachandra-chandawar-savasta-mi-kacarken-mi	ekokuma_mac2_devlet_f_1215.js	0	1	tartisma	tartismali	
+tartisma-gahadavala-chandradeva-1090-kannauj-mu-benares-mi	ekokuma_mac2_devlet_f_1215.js	0	1	tartisma	tartismali	
+tartisma-goeben-ilk-karar-cavid-gunlugu-1914	ekokuma_d1_osm_b4_1212.js	0	1	tartisma	tartismali	
+tartisma-hareket-ordusu-istanbul-kayip-tahminleri-1909	ekokuma_d1_osm_c2_1214.js	0	1	tartisma	tartismali	
+tartisma-harre-683-uc-gun-mubah-iddiasi-ve-ravileri	ekokuma_genel_g1_1214.js	0	1	tartisma	tartismali	
+tartisma-hiksos-1649-apopi-seqenenra-su-aygiri-hikayesi-gercek-mi	ekokuma_genel_g9_1214.js	0	2	tartisma	tartismali	
+tartisma-hittin-1187-iki-gunluk-savas-ve-kudus-mirac-yildonumu	ekokuma_islam_d_1214.js	0	2	tartisma	kesin	
+tartisma-humayun-1556-kutuphane-merdiveni-gizlenen-olum-ve-iki-gun	ekokuma_genel_g4_1214.js	0	1	tartisma	tartismali	
+tartisma-huseyin-baykara-herat-1469-hutbe-ve-1470-yadigar	ekokuma_islam_e_1214.js	0	2	tartisma	tartismali	
+tartisma-idil-bulgarlari-922-islam-resmilesti-mi-yoksa-onceden-mi	ekokuma_genel_g6_1214.js	0	1	tartisma	tartismali	
+tartisma-ii-jayavarman-802-tek-yazitli-kurucu	ekokuma_genel_g7_1214.js	0	1	tartisma	tartismali	
+tartisma-ilk-osmanli-akcesi-1326-1327-tdv	ekokuma_osmanli_hakem_1214.js	0	1	tartisma	tartismali	
+tartisma-irakeyn-1534-bagdat-mi-tebriz-mi	ekokuma_d1_osm_b1_1212.js	0	1	tartisma	tartismali	
+tartisma-irakeyn-1534-sah-gerek-padisahi-cagirma	ekokuma_d1_osm_b1_1212.js	0	1	tartisma	tartismali	
+tartisma-irakeyn-1534-sefer-gerekcesi-mektup-van	ekokuma_d1_osm_b1_1212.js	0	1	tartisma	iddia	
+tartisma-iskender-bey-1444-les-din-mi-toprak-mi	ekokuma_balkan_kafkas_1214.js	0	1	tartisma	tartismali	
+tartisma-istanbul-isgali-13-kasim-sayilar-aksam-1918	ekokuma_d1_osm_b4_1212.js	0	1	tartisma	tartismali	
+tartisma-isvicre-ebedi-ittifak-1291-zschokke-hug-gun-yok	ekokuma_mac2_devlet_d_1215.js	0	1	tartisma	tartismali	
+tartisma-junigrundloven-1849-demokrasi-mi-sinirli-monarsi-mi	ekokuma_genel_g10_1214.js	0	1	tartisma	tartismali	
+tartisma-kades-1274-kim-kazandi-ve-antlasmanin-adi	ekokuma_genel_g8_1214.js	0	1	tartisma	tartismali	
+tartisma-kannauc-1540-humayun-surgun-1544-tdv	ekokuma_islam_f_1214.js	0	2	tartisma	iddia	
+tartisma-kanuni-culus-hilafet-unvani-1520	ekokuma_d1_osm_a_1212.js	0	1	tartisma	iddia	
+tartisma-kartaca-himera-selinus-409-hannibal	ekokuma_mac2_devlet_g_1215.js	0	1	tartisma	tartismali	
+tartisma-kartaca-yeni-kartaca-scipio-209-bahar	ekokuma_mac2_devlet_g_1215.js	0	1	tartisma	tartismali	
+tartisma-kartaca-zama-baris-sartlari-polybios-bosworth-smith	ekokuma_mac2_devlet_g_1215.js	0	1	tartisma	tartismali	
+tartisma-kartli-kaheti-1801-uc-bildiri-uc-tarih	ekokuma_balkan_kafkas_1214.js	0	1	tartisma	kesin	
+tartisma-kedukan-bukit-682-sriwijaya-kurulus-belgesi-mi	ekokuma_genel_g7_1214.js	0	2	tartisma	tartismali	
+tartisma-korint-aratos-akrokorinth-243-242	ekokuma_mac2_devlet_h_1215.js	0	2	tartisma	tartismali	
+tartisma-kosedag-1243-iki-gun-ibn-bibi-ve-ibnul-adim	ekokuma_islam_b_1214.js	0	1	tartisma	tartismali	
+tartisma-kuba-jupiter-fuzeleri-turkiye-1962	ekokuma_abd_rusya_1214.js	0	1	tartisma	tartismali	
+tartisma-kunduzca-1391-ve-terek-1395-timur-toktamis	ekokuma_islam_d_1214.js	0	2	tartisma	tartismali	
+tartisma-kyros-astyages-550-ordu-isyan-etti-mi-herodotos-nabonidus	ekokuma_genel_g9_1214.js	0	1	tartisma	tartismali	
+tartisma-lefkosa-fetihnamesi-mektubu-kimin-kaleminden-1570	ekokuma_d1_osm_b5_1214.js	0	1	tartisma	tartismali	
+tartisma-macellan-bogazi-1520-sekiz-sahit-az-sayfa	ekokuma_genel_g6_1214.js	0	1	tartisma	kesin	
+tartisma-mahmud-b-nasr-alparslan-hutbe-1070-07-30-31	ekokuma_mac2_devlet_i_1215.js	0	1	tartisma	tartismali	
+tartisma-malta-1565-gerilemenin-baslangici-mi-kroniklerde-yok-mu	ekokuma_d1_osm_b1_1212.js	0	1	tartisma	tartismali	
+tartisma-malta-1565-neden-1560-degil-1565	ekokuma_d1_osm_b1_1212.js	0	1	tartisma	tartismali	
+tartisma-malta-1565-turgut-reis-olumu-anlatilari	ekokuma_d1_osm_b1_1212.js	0	1	tartisma	tartismali	
+tartisma-mercidabik-hayir-bey-ihaneti-1516	ekokuma_d1_osm_a_1212.js	0	1	tartisma	tartismali	
+tartisma-mervani-kurulus-983-mu-990-mi	ekokuma_mac2_devlet_a_1215.js	0	1	tartisma	tartismali	
+tartisma-multan-1006-1008-1010-uc-fetih-gazneli-mahmud	ekokuma_islam_d_1214.js	0	3	tartisma	iddia	
+tartisma-muntzer-1525-komunist-onculer-mi-yoksa-vaiz-mi	ekokuma_genel_g3_1214.js	0	1	tartisma	tartismali	
+tartisma-nasiruddevle-hasan-musul-929-935-936	ekokuma_mac2_devlet_i_1215.js	0	1	tartisma	tartismali	
+tartisma-opricnina-1572-bitti-mi-osobnyj-dvor-1584	ekokuma_genel_g3_1214.js	0	1	tartisma	tartismali	
+tartisma-ozbek-han-islam-1320-muhtemelen	ekokuma_islam_a_1214.js	0	3	tartisma	tartismali	
+tartisma-parma-fransiz-ilhaki-1802-vs-1805	ekokuma_mac2_devlet_c_1215.js	0	1	tartisma	tartismali	
+tartisma-pelagonia-1259-akropolites-ve-mora-kroniki	ekokuma_roma_d_1214.js	0	1	tartisma	tartismali	
+tartisma-pirireis-1513-kolomb-haritasi-notu	ekokuma_d1_osm_b3_1212.js	0	1	tartisma	iddia	
+tartisma-ravenna-eksarhligi-ilk-eksark-smaragdus-585	ekokuma_mac1_devlet_1215.js	0	2	tartisma	tartismali	
+tartisma-resmi-savas-ilani-metni-sivastopol-1914	ekokuma_d1_osm_b4_1212.js	0	1	tartisma	iddia	
+tartisma-roma-kartaca-tuz-serpme-ridley	ekokuma_roma_c_1213.js	0	1	tartisma	tartismali	
+tartisma-rus-donanmasi-bogaz-1833-zorunluluk-mu-hesap-mi	ekokuma_d1_osm_c2_1214.js	0	1	tartisma	tartismali	
+tartisma-safevi-1501-osmanli-kronikleri-ve-yoneticiler	ekokuma_d1_osm_b3_1212.js	0	1	tartisma	tartismali	
+tartisma-safevi-kurci-kizilbas-ayni-mi-sah-abbas-reformu	ekokuma_genel_g2_1214.js	0	1	tartisma	tartismali	
+tartisma-salerno-1076-12-13-sehir-yagma-mi-teslim-mi-kale-1077	ekokuma_mac2_devlet_f_1215.js	0	4	tartisma	tartismali	
+tartisma-salih-b-mirdas-halep-1023-1024-1025	ekokuma_mac2_devlet_i_1215.js	0	1	tartisma	tartismali	
+tartisma-samani-nasir-ismail-devri-888-892	ekokuma_mac2_devlet_a_1215.js	0	1	tartisma	tartismali	
+tartisma-sardes-547-kroisos-odun-yigini-ve-nabonidus-kronigi	ekokuma_genel_g9_1214.js	0	1	tartisma	tartismali	
+tartisma-satuk-bugra-islam-920-ya-da-932-940-945	ekokuma_islam_c_1214.js	0	3	tartisma	tartismali	
+tartisma-selanik-1912-teslim-gunu-tdv-26-ekim	ekokuma_osmanli_hakem_1214.js	0	2	tartisma	tartismali	
+tartisma-selanik-bulgar-yunan-yarisi-1912	ekokuma_d1_osm_b4_1212.js	0	1	tartisma	tartismali	
+tartisma-selanik-protokol-uygulanmadi-1912	ekokuma_d1_osm_b4_1212.js	0	1	tartisma	tartismali	
+tartisma-selanik-teslim-gunu-8-9-kasim-1912	ekokuma_d1_osm_b4_1212.js	0	1	tartisma	tartismali	
+tartisma-selanik-teslim-olan-asker-sayisi-1912	ekokuma_d1_osm_b4_1212.js	0	1	tartisma	tartismali	
+tartisma-sencer-oguz-esareti-muharrem-548-nisan-1153	ekokuma_islam_b_1214.js	0	1	tartisma	kesin	
+tartisma-serrata-1297-kapanma-mi-1323-1282	ekokuma_venedik_macar_1214.js	0	1	tartisma	tartismali	
+tartisma-sevr-ekim-1920-onay-notasi-tadil-sorusu	ekokuma_d1_osm_b4_1212.js	0	1	tartisma	kesin	
+tartisma-seybani-han-herat-1507-timurlu-horasan-sonu	ekokuma_islam_e_1214.js	0	2	tartisma	tartismali	
+tartisma-sicilya-aksami-drouet-ve-gun-1282	ekokuma_italya_papalik_1214.js	0	1	tartisma	tartismali	
+tartisma-sivas-kongresi-manda-onerisi-8-eylul-1919	ekokuma_d1_osm_c2_1214.js	0	1	tartisma	kesin	
+tartisma-smolensk-1513-1514-moskova-aldi	ekokuma_mac2_devlet_e_1215.js	0	1	tartisma	tartismali	
+tartisma-tanegasima-1543-tufek-bir-mi-iki-mi	ekokuma_genel_g7_1214.js	0	1	tartisma	tartismali	
+tartisma-tarain-1192-120-bin-300-bin-ve-savas-oncesi-muzakere	ekokuma_genel_g4_1214.js	0	2	tartisma	tartismali	
+tartisma-tebriz-1585-muhafiz-sayisi-3500-mu-12000-mi	ekokuma_d1_osm_c1_1214.js	0	1	tartisma	tartismali	
+tartisma-teotihuacan-buyuk-yangin-550-wolfman-475-ve-nedenler	ekokuma_genel_g6_1214.js	0	1	tartisma	tartismali	
+tartisma-terek-1395-osmanliya-etkisi-yucel-tezi	ekokuma_genel_g2_1214.js	0	1	tartisma	tartismali	
+tartisma-timur-delhi-1398-cihat-gerekcesi-ve-yagma-hafizasi	ekokuma_genel_g4_1214.js	0	1	tartisma	tartismali	
+tartisma-toktamis-moskova-1382-kusatma-hilesi	ekokuma_islam_a_1214.js	0	2	tartisma	iddia	
+tartisma-tomanbay-idami-golge-oyunu-rivayeti	ekokuma_d1_osm_b3_1212.js	0	1	tartisma	rivayet	
+tartisma-tomar-1581-yemin-ve-uygulama-ozerklik-mi-kimlik-mi	ekokuma_genel_g5_1214.js	0	1	tartisma	tartismali	
+tartisma-trabzon-kurulus-1204	ekokuma_roma_bizans_1212.js	0	1	tartisma	tartismali	
+tartisma-turges-sulu-suikast-737-738-gibb	ekokuma_mac1_devlet_1215.js	0	1	tartisma	tartismali	
+tartisma-ulug-bey-olum-gunu-8-ya-da-10-ramazan-853	ekokuma_islam_a_1214.js	0	1	tartisma	tartismali	
+tartisma-urban-vi-secim-korku-altinda-miydi-1378	ekokuma_italya_papalik_1214.js	0	1	tartisma	tartismali	
+tartisma-vandal-kartaca-19-ekim-439-mi-23-ekim-mi	ekokuma_mac2_devlet_a_1215.js	0	1	tartisma	tartismali	
+tartisma-venedik-misir-gizli-antlasma-hopf-hanotaux	ekokuma_roma_d_1214.js	0	2	tartisma	tartismali	
+tartisma-venezuela-5-temmuz-1811-bildiri-mi-acta-mi	ekokuma_genel_g6_1214.js	0	1	tartisma	tartismali	
+tartisma-viyana-1529-ibrahim-pasha-rusvet-iddiasi	ekokuma_d1_osm_b3_1212.js	0	1	tartisma	iddia	
+tartisma-zulfikar-pasa-elciligi-pottendorf-komorn-elci-mi-tutsak-mi	ekokuma_d1_osm_c1_1214.js	0	1	tartisma	tartismali	
+tekno-atlantik-kablosu-1866	ekokuma_teknoloji.js	0	1	teknik-bilimsel	kesin	
+tekno-darcy-petrol-1901	ekokuma_teknoloji.js	0	1	teknik-bilimsel	kesin	
+tekno-memluk-tufekci-1510	ekokuma_teknoloji.js	0	1	teknik-bilimsel	tartismali	
+tekno-nagashino-1575	ekokuma_teknoloji.js	0	1	teknik-bilimsel	tartismali	
+tekno-stockton-1825	ekokuma_teknoloji.js	0	1	teknik-bilimsel	kesin	
+tekno-transsibirya-1891	ekokuma_teknoloji.js	0	1	teknik-bilimsel	tartismali	
+tekno-tufekci-safevi-1598	ekokuma_teknoloji.js	0	1	teknik-bilimsel	tartismali	
+venedik-magazin-arsenal-danimarka-krali-1709	ekokuma_venedik_ek17.js	0	1	magazin	orta	teyit
