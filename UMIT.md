@@ -1,11 +1,17 @@
-# UMIT raporu — 14.12.2026 13:57 — UMIT 14 ARALIK (yeni makine koordinatörü)
+# UMIT raporu — 15.12.2026 14:40 — UMIT (koordinatör devralan oturum)
 ## Yapılan (dal + commit)
-- Devralındı: önceki oturumun çift teyit turu bitti; origin/ek-okuma-genel-1214 @67a819686 (83 kart; 9 kartta yayin_adayi:false kaldırıldı; Tebriz 1585 x2, Uluğ Bey ifade düzeltmesi). Hakem: Harran 1104 → 7 Mayıs (Gibb 1932 s.60); Leş 1444 eşit, karar yok; Domažlice 1431 → 14 Ağustos adayı (Coufal). Ayrıntı git geçmişinde (UMIT.md 13:30).
+- origin/harita-geriye-umit-1215 @93983a15b: gün denetimi 1971-2000 (142 gün: 94 doğru, 22 teyitsiz, 23 teyitsiz-denendi) ve 1886-1899 (18 gün, verim %11 → durdu), BORÇ D-GUN-*.
+- origin/umit-altigun-1215 @f78dc6d7c: Altı Gün ayrımı (m-018712 / m-036902 / m-036903), 7 mükerrer birleştirme, Da'an m-016810 → 1911-10-09, Kaçarlar m-014280 → 1796-01-01, CELISKI Ç-GUN-12..17, BORÇ D-KUNYE-1215.
+- origin/umit-seyahat-1215 @da85ed266: 10 seyahat kartı (yayin_adayi:false).
+- origin/umit-kabile @f66212b77: 9 kabile/halk kartı + BORÇ D-KABILE-1215.
 ## Yarım (neden, nerede)
-- Yok. Ölçüm 13:56: ajan/süreç 0, stash 0, itilmemiş commit 0. Ana atlas'ta commit'siz 5 dosya (umit19_*.tsv + stackdump, eski işten kalma, dokunulmadı). atlas-push-0de452ql / -ejq8nmf1 push-kapısı geçici worktree'leri (dokunulmadı).
+- Yeni LAB borcu: Otrar m-006644 ve Da'an m-016810 hakem kararı; kaynak okuma yeni başladı, kimse yazmadı. Da'an için TDV 9 Ekim kararı umit-altigun-1215'te hazır (main'de hâlâ 13 Ekim); ikinci bağımsız akademik kaynak okunmadı. Otrar: main'de t 1219-01-01 gun "616 h. (1219); gün bilinmiyor"; LAB'ın "hicrî yıl dışı" gününün kaynağı bulunamadı.
 ## Yapılacak
-- Taranmayan kartlar düşük getirili (V6 0/15, V7 0/9); GENEL'de UMIT'e yeni görev yok. Genel koordinatörden görev bekleniyor.
+- Otrar ve Da'an için iki bağımsız akademik kaynak oku, ic_not'a yaz, kendi dalına it.
 ## Emre'den beklenen
-- Leş 1444: m-024526/m-024527 tek güne indirilsin mi (MAC/TDV bakınca). Domažlice 14 Ağustos düzeltmesi.
+- ALTERNET Medicine kaldırma: Emre kendisi "kaldıralım" dedi, ben başlattım; "ayrı iş" mesajı geldi; Emre'nin devam/durdurma kararı bekleniyor. Bitince kalıntı kontrolü.
+- Seyşeller, Vietnam, Yukarı Volta künye + BOYALAR onayı (D-KUNYE-1215).
 ## Ölçülemeyen
-- TDV okunmadı (bot kalkanı); Pamuk (isamveri 2015_66), Öncü-Ekinci TSA künyeleri doğrulanamadı.
+- TDV, UN, Britannica 403; ikinci akademik kaynak Cartier/Lewis-Clark/Livingstone için okunmadı; haftalık kullanım ölçülemez (koordinatör ölçer).
+## Ölçüm (devir.py olc --ad UMIT, 14:35)
+- Süren süreç 0, stash 0. Bu oturumun worktree'sinde itilmemiş commit yok, commit'siz dosya yok. Ana atlas'ta commit'siz 5 dosya (umit19_*.tsv + stackdump, eski, dokunulmadı); atlas-push-* iki geçici worktree KASA'nın, dokunulmadı.
