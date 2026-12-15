@@ -12,3 +12,4 @@ bayat (özet değişir) kuyruğu açılır. Doğrulanmamış: ajan gözlemidir.
 7. `OLAYLAR_EK:1394` — başlıkta "İstanbul'un sıkı kuşatması" (1453 öncesi); ar çevirisi القسطنطينية yazdı.
 8. `OLAYLAR_DUNYA_BOLGE_1109:1900s` — "altın çağ" gibi yorum cümleleri.
 9. de ajanı: bir olay metninde Calicut yerine "Kalküta" (Kalkutta), bir yerde fazladan ters eğik çizgi.
+10. `KRONOLOJI_ALMAN_1945_2000:1949-05-08` ve `:1949-08-14` (HAVVA, 15.12.2026, Almanya 29 dil çevirisi) — Türkçe `d:` sonunda okura görünen atlas-iç not: "(atlas künyesi BRD'nin f günü olarak 23 Mayıs'ı kullanır)" ve "(künyede 15 Eylül 1949 maddesi var)". 29 dilin çevirisinde bu parantez silindi; Türkçe düzeltilince iki maddenin çevirisi bayatlar, yeniden çevrilmeli. Daha hafif iç dil (çevirilerde kaldı): `KRONOLOJI_ALMAN_WEIMAR:1919-07-31` "atlasta ayrı madde", `KRONOLOJI_ALMAN_NAZI:1933-02-27` "atlasta ayrıca kayıtlıdır".
