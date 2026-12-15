@@ -1,0 +1,181 @@
+kesit	cs_a	cs_b	atlas_a	atlas_b	f	t	p95_km	kapsama	cs_km
+1950-06-15	Haiti	Dominican Republic	haiti	dominik-cumhuriyeti	1923-10-29	2000-12-31	3.96	0.968	256
+1950-06-15	Honduras	El Salvador	honduras-cumhuriyeti	el-salvador-cumhuriyeti	1923-10-29	2000-12-31	3.17	0.923	295
+1950-06-15	Costa Rica	Panama	kosta-rika-cumhuriyeti	panama-cumhuriyeti	1923-10-29	2000-12-31	4.14	0.946	281
+1950-06-15	Colombia	Venezuela	kolombiya-cumhuriyeti	venezuela-cumhuriyeti	1923-10-29	2000-12-31	2.25	0.954	2081
+1950-06-15	Colombia	Ecuador	kolombiya-cumhuriyeti	ekvador-cumhuriyeti	1942-01-29	2000-12-31	3.78	0.922	484
+1950-06-15	Colombia	Peru	kolombiya-cumhuriyeti	peru-cumhuriyeti	1942-01-29	2000-12-31	8.96	0.43	1097
+1950-06-15	Colombia	Brazil	kolombiya-cumhuriyeti	brezilya-cumhuriyeti	1923-10-29	2000-12-31	2.27	0.952	1416
+1950-06-15	Venezuela	Guyana	venezuela-cumhuriyeti	ingiliz-guyanasi	1923-10-29	1966-05-26	2.8	0.956	609
+1950-06-15	Venezuela	Brazil	venezuela-cumhuriyeti	brezilya-cumhuriyeti	1923-10-29	2000-12-31	2.57	0.959	1552
+1950-06-15	Guyana	Surinam	ingiliz-guyanasi	oyana-trio-halklari	1886-01-01	1966-05-26	3.3	0.959	617
+1950-06-15	Guyana	Brazil	ingiliz-guyanasi	brezilya-cumhuriyeti	1923-10-29	1966-05-26	2.69	0.953	1026
+1950-06-15	Surinam	Brazil	oyana-trio-halklari	brezilya-cumhuriyeti	1889-11-15	2000-12-31	4.46	0.838	325
+1950-06-15	Ecuador	Peru	ekvador-cumhuriyeti	peru-cumhuriyeti	1942-01-29	2000-12-31	2.51	0.936	1285
+1950-06-15	Peru	Brazil	peru-cumhuriyeti	brezilya-cumhuriyeti	1923-10-29	2000-12-31	3.15	0.935	1709
+1950-06-15	Peru	Bolivia	peru-cumhuriyeti	bolivya-cumhuriyeti	1923-10-29	2000-12-31	3.69	0.819	968
+1950-06-15	Brazil	Bolivia	brezilya-cumhuriyeti	bolivya-cumhuriyeti	1938-07-21	2000-12-31	3.09	0.927	2536
+1950-06-15	Brazil	Paraguay	brezilya-cumhuriyeti	paraguay-cumhuriyeti	1938-07-21	2000-12-31	2.95	0.927	1034
+1950-06-15	Brazil	Argentina	brezilya-cumhuriyeti	arjantin-cumhuriyeti	1923-10-29	2000-12-31	4.98	0.891	839
+1950-06-15	Brazil	Uruguay	brezilya-cumhuriyeti	uruguay-cumhuriyeti	1923-10-29	2000-12-31	2.5	0.938	765
+1950-06-15	Bolivia	Paraguay	bolivya-cumhuriyeti	paraguay-cumhuriyeti	1938-07-21	2000-12-31	5.66	0.71	741
+1950-06-15	Bolivia	Argentina	bolivya-cumhuriyeti	arjantin-cumhuriyeti	1938-07-21	2000-12-31	2.17	0.939	695
+1950-06-15	Paraguay	Argentina	paraguay-cumhuriyeti	arjantin-cumhuriyeti	1923-10-29	2000-12-31	2.75	0.936	1522
+1950-06-15	Chile	Argentina	sili-cumhuriyeti	arjantin-cumhuriyeti	1923-10-29	2000-12-31	2.97	0.906	4800
+1950-06-15	Argentina	Uruguay	arjantin-cumhuriyeti	uruguay-cumhuriyeti	1923-10-29	2000-12-31	7.45	0.941	299
+1950-06-15	United Kingdom	Ireland	ingiltere	irlanda-cumhuriyeti	1937-12-29	2000-12-31	3.13	0.959	366
+1950-06-15	Netherlands	Belgium	hollanda	belcika	1923-10-29	2000-12-31	2.07	0.987	379
+1950-06-15	Belgium	Luxembourg	belcika	luksemburg	1923-10-29	2000-12-31	2.54	0.899	96
+1950-06-15	Belgium	France	belcika	fransa-cumhuriyet	1923-10-29	2000-12-31	3.61	0.862	435
+1950-06-15	France	Switzerland	fransa-cumhuriyet	isvicre	1923-10-29	2000-12-31	2.93	0.928	425
+1950-06-15	France	Spain	fransa-cumhuriyet	ispanya	1923-10-29	2000-12-31	2.9	0.949	551
+1950-06-15	France	Italy/Sardinia	fransa-cumhuriyet	italya-cumhuriyeti	1946-06-18	2000-12-31	2.89	0.89	378
+1950-06-15	Switzerland	Austria	isvicre	avusturya-ikinci-cumhuriyet	1945-04-27	2000-12-31	2.31	0.904	151
+1950-06-15	Switzerland	Italy/Sardinia	isvicre	italya-cumhuriyeti	1946-06-18	2000-12-31	4.86	0.882	567
+1950-06-15	Spain	Portugal	ispanya	portekiz	1923-10-29	2000-12-31	3.03	0.856	1011
+1950-06-15	Austria	Hungary	avusturya-ikinci-cumhuriyet	macaristan-halk	1946-02-01	1989-10-23	3.01	0.915	248
+1950-06-15	Austria	Italy/Sardinia	avusturya-ikinci-cumhuriyet	italya-cumhuriyeti	1946-06-18	2000-12-31	2.64	0.954	367
+1950-06-15	Hungary	Rumania	macaristan-halk	romanya-halk	1947-12-30	1989-10-23	2.41	0.92	357
+1950-06-15	Albania	Greece	arnavutluk-halk-cumhuriyeti	yunanistan	1944-11-29	1973-06-01	3.1	0.875	206
+1950-06-15	Greece	Bulgaria	yunanistan	bulgaristan-halk	1946-09-15	1973-06-01	2.76	0.889	413
+1950-06-15	Greece	Turkey (Ottoman Empire)	yunanistan	turkiye-cumhuriyeti	1923-10-29	1973-06-01	3.37	0.947	153
+1950-06-15	Bulgaria	Rumania	bulgaristan-halk	romanya-halk	1947-12-30	1989-12-22	4.98	0.552	663
+1950-06-15	Bulgaria	Turkey (Ottoman Empire)	bulgaristan-halk	turkiye-cumhuriyeti	1946-09-15	1990-11-15	3.48	0.877	197
+1950-06-15	Niger	Nigeria	fransa-cumhuriyet	ingiltere	1923-10-29	1960-08-03	2.09	0.94	1365
+1950-06-15	Niger	Libya	fransa-cumhuriyet	libya-ingiliz-askeri-idaresi	1943-01-23	1951-12-24	2.12	0.824	340
+1950-06-15	Cote D'Ivoire	Liberia	fransa-cumhuriyet	liberya	1911-01-01	1960-08-07	4.64	0.849	518
+1950-06-15	Cote D'Ivoire	Ghana	fransa-cumhuriyet	ingiltere	1947-01-04	1957-03-06	3.48	0.878	644
+1950-06-15	Guinea	Liberia	fransa-cumhuriyet	liberya	1911-01-01	1958-10-02	6.06	0.793	393
+1950-06-15	Burkina Faso (Upper Volta)	Ghana	fransa-cumhuriyet	ingiltere	1923-10-29	1957-03-06	3.62	0.935	488
+1950-06-15	Ghana	Togo	ingiltere	fransiz-togo	1922-07-20	1956-03-06	292.91	0.896	44
+1950-06-15	Cameroon	Nigeria	fransiz-kamerun-mandasi	ingiltere	1922-07-20	1960-01-01	588.24	0.794	99
+1950-06-15	Cameroon	Gabon	fransiz-kamerun-mandasi	fransa-cumhuriyet	1922-07-20	1960-01-01	2.35	0.941	222
+1950-06-15	Cameroon	Central African Republic	fransiz-kamerun-mandasi	fransa-cumhuriyet	1922-07-20	1960-01-01	3.0	0.848	803
+1950-06-15	Cameroon	Chad	fransiz-kamerun-mandasi	fransa-cumhuriyet	1922-07-20	1960-01-01	2.78	0.851	1001
+1950-06-15	Cameroon	Congo	fransiz-kamerun-mandasi	fransa-cumhuriyet	1922-07-20	1960-01-01	3.64	0.916	394
+1950-06-15	Nigeria	Chad	ingiltere	fransa-cumhuriyet	1923-10-29	1960-08-11	2.24	0.716	94
+1950-06-15	Central African Republic	Congo, Democratic Republic of (Zaire)	fransa-cumhuriyet	belcika-kongo	1919-06-28	1960-06-30	2.83	0.943	1305
+1950-06-15	Chad	Libya	fransa-cumhuriyet	libya-ingiliz-askeri-idaresi	1943-01-23	1951-12-24	8.85	0.131	1018
+1950-06-15	Congo	Congo, Democratic Republic of (Zaire)	fransa-cumhuriyet	belcika-kongo	1908-11-15	1960-06-30	2.19	0.939	1547
+1950-06-15	Congo, Democratic Republic of (Zaire)	Uganda	belcika-kongo	ingiltere	1923-10-29	1960-06-30	2.59	0.872	762
+1950-06-15	Congo, Democratic Republic of (Zaire)	Tanzania (Tanganyika)	belcika-kongo	ingiliz-tanganika-mandasi	1923-10-29	1960-06-30	2.32	0.771	522
+1950-06-15	Congo, Democratic Republic of (Zaire)	Angola	belcika-kongo	portekiz-angola	1923-10-29	1960-06-30	2.41	0.953	2197
+1950-06-15	Congo, Democratic Republic of (Zaire)	Zambia	belcika-kongo	ingiltere	1923-10-29	1953-08-01	2.98	0.885	1959
+1950-06-15	Kenya	Ethiopia	ingiltere	habesistan	1941-11-30	1963-12-12	2.57	0.904	732
+1950-06-15	Kenya	Italian Somaliland	ingiltere	somali-italyan-vesayet	1950-04-01	1960-07-01	2.33	0.787	765
+1950-06-15	Tanzania (Tanganyika)	Mozambique	ingiliz-tanganika-mandasi	portekiz-mozambik	1923-10-29	1961-12-09	2.92	0.879	663
+1950-06-15	Tanzania (Tanganyika)	Zambia	ingiliz-tanganika-mandasi	ingiltere	1922-07-20	1953-08-01	2.43	0.862	307
+1950-06-15	Tanzania (Tanganyika)	Malawi	ingiliz-tanganika-mandasi	ingiltere	1922-07-20	1953-08-01	2.26	0.947	452
+1950-06-15	British Somaliland (Somaliland Republic)	Ethiopia	ingiltere	habesistan	1941-11-30	1960-06-26	2.13	0.895	727
+1950-06-15	British Somaliland (Somaliland Republic)	Italian Somaliland	ingiltere	somali-italyan-vesayet	1950-04-01	1960-06-26	28.48	0.016	448
+1950-06-15	Djibouti	Ethiopia	fransa-cumhuriyet	habesistan	1941-11-30	1952-09-15	2.35	0.843	331
+1950-06-15	Djibouti	Eritrea	fransa-cumhuriyet	eritre-ingiliz-askeri-idaresi	1941-04-01	1952-09-15	3.15	0.809	109
+1950-06-15	Ethiopia	Eritrea	habesistan	eritre-ingiliz-askeri-idaresi	1941-11-30	1952-09-15	2.44	0.806	878
+1950-06-15	Angola	Zambia	portekiz-angola	ingiltere	1911-08-18	1953-08-01	6.32	0.726	1107
+1950-06-15	Mozambique	Zimbabwe (Rhodesia)	portekiz-mozambik	ingiliz-guney-rodezya	1923-10-29	1953-08-01	2.92	0.775	1169
+1950-06-15	Mozambique	Malawi	portekiz-mozambik	ingiltere	1923-10-29	1953-08-01	4.33	0.734	1427
+1950-06-15	Mozambique	South Africa	portekiz-mozambik	guney-afrika-birligi	1923-10-29	1961-05-31	2.64	0.798	514
+1950-06-15	Mozambique	Swaziland (Eswatini)	portekiz-mozambik	ingiliz-svaziland	1903-01-01	1968-09-06	2.08	0.883	112
+1950-06-15	Zimbabwe (Rhodesia)	Botswana	ingiliz-guney-rodezya	ingiltere	1893-11-04	1953-08-01	3.16	0.824	772
+1950-06-15	South Africa	Namibia	guney-afrika-birligi	guneybati-afrika-mandasi	1920-12-17	1961-05-31	2.12	0.964	925
+1950-06-15	South Africa	Botswana	guney-afrika-birligi	ingiltere	1910-05-31	1961-05-31	2.98	0.892	1529
+1950-06-15	Algeria	Tunisia	fransa-cumhuriyet	tunus-beyligi-fransiz	1886-01-01	1956-03-20	2.29	0.841	887
+1950-06-15	Algeria	Libya	fransa-cumhuriyet	libya-ingiliz-askeri-idaresi	1943-01-23	1951-12-24	2.4	0.876	975
+1950-06-15	Tunisia	Libya	tunus-beyligi-fransiz	libya-ingiliz-askeri-idaresi	1943-01-23	1951-12-24	2.74	0.869	444
+1950-06-15	Libya	Egypt	libya-ingiliz-askeri-idaresi	misir-kralligi	1943-01-23	1951-12-24	2.04	0.896	1131
+1950-06-15	Iran (Persia)	Iraq	iran	irak-kralligi	1925-10-31	1958-07-14	3.6	0.759	1241
+1950-06-15	Turkey (Ottoman Empire)	Iraq	turkiye-cumhuriyeti	irak-kralligi	1923-10-29	1958-07-14	2.11	0.91	304
+1950-06-15	Turkey (Ottoman Empire)	Syria	turkiye-cumhuriyeti	suriye-cumhuriyeti-1946	1946-04-17	1958-02-22	2.64	0.917	776
+1950-06-15	Iraq	Syria	irak-kralligi	suriye-cumhuriyeti-1946	1946-04-17	1958-02-22	4.82	0.669	597
+1950-06-15	Iraq	Jordan	irak-kralligi	urdun-hasimi-krallik	1946-05-25	1958-07-14	2.83	0.456	181
+1950-06-15	Iraq	Saudi Arabia	irak-kralligi	suudi-arabistan	1932-09-23	1958-07-14	5.56	0.452	819
+1950-06-15	Egypt	Israel	misir-kralligi	israil-devleti	1948-05-14	1953-06-18	2.72	0.512	209
+1950-06-15	Syria	Lebanon	suriye-cumhuriyeti-1946	lubnan-cumhuriyeti	1946-04-17	1958-02-22	2.98	0.886	302
+1950-06-15	Syria	Jordan	suriye-cumhuriyeti-1946	urdun-hasimi-krallik	1946-05-25	1958-02-22	2.18	0.889	361
+1950-06-15	Syria	Israel	suriye-cumhuriyeti-1946	israil-devleti	1948-05-14	1958-02-22	22.86	0.0	72
+1950-06-15	Lebanon	Israel	lubnan-cumhuriyeti	israil-devleti	1948-05-14	1967-06-10	20.91	0.887	71
+1950-06-15	Jordan	Israel	urdun-hasimi-krallik	israil-devleti	1948-05-14	1967-06-10	3.33	0.767	271
+1950-06-15	Jordan	Saudi Arabia	urdun-hasimi-krallik	suudi-arabistan	1946-05-25	1965-01-01	3.06	0.909	738
+1950-06-15	Korea, People's Republic of	Korea, Republic of	kuzey-kore	guney-kore	1948-09-09	2000-12-31	3.79	0.781	213
+1950-06-15	India	Pakistan	hindistan-cumhuriyeti	pakistan	1949-01-05	1971-12-16	3.59	0.378	4935
+1950-06-15	Myanmar (Burma)	Thailand	myanmar-birmanya	siyam-chakri	1948-01-04	2000-12-31	4.05	0.528	1788
+1950-06-15	Thailand	Cambodia (Kampuchea)	siyam-chakri	fransiz-cinhindi	1923-10-29	1953-11-09	3.54	0.623	663
+1950-06-15	Thailand	Laos	siyam-chakri	fransiz-cinhindi	1923-10-29	1953-10-22	3.39	0.778	1546
+1938-06-15	Haiti	Dominican Republic	haiti	dominik-cumhuriyeti	1923-10-29	2000-12-31	3.96	0.968	256
+1938-06-15	Honduras	El Salvador	honduras-cumhuriyeti	el-salvador-cumhuriyeti	1923-10-29	2000-12-31	3.17	0.923	295
+1938-06-15	Costa Rica	Panama	kosta-rika-cumhuriyeti	panama-cumhuriyeti	1923-10-29	2000-12-31	4.14	0.946	281
+1938-06-15	Colombia	Venezuela	kolombiya-cumhuriyeti	venezuela-cumhuriyeti	1923-10-29	2000-12-31	2.25	0.954	2081
+1938-06-15	Colombia	Peru	kolombiya-cumhuriyeti	peru-cumhuriyeti	1923-10-29	1942-01-29	245.78	0.424	752
+1938-06-15	Colombia	Brazil	kolombiya-cumhuriyeti	brezilya-cumhuriyeti	1923-10-29	2000-12-31	2.27	0.952	1416
+1938-06-15	Venezuela	Guyana	venezuela-cumhuriyeti	ingiliz-guyanasi	1923-10-29	1966-05-26	2.8	0.956	609
+1938-06-15	Venezuela	Brazil	venezuela-cumhuriyeti	brezilya-cumhuriyeti	1923-10-29	2000-12-31	2.57	0.959	1552
+1938-06-15	Guyana	Surinam	ingiliz-guyanasi	oyana-trio-halklari	1886-01-01	1966-05-26	3.3	0.959	617
+1938-06-15	Guyana	Brazil	ingiliz-guyanasi	brezilya-cumhuriyeti	1923-10-29	1966-05-26	2.69	0.953	1026
+1938-06-15	Surinam	Brazil	oyana-trio-halklari	brezilya-cumhuriyeti	1889-11-15	2000-12-31	4.46	0.838	325
+1938-06-15	Peru	Brazil	peru-cumhuriyeti	brezilya-cumhuriyeti	1923-10-29	2000-12-31	3.15	0.935	1709
+1938-06-15	Peru	Bolivia	peru-cumhuriyeti	bolivya-cumhuriyeti	1923-10-29	2000-12-31	3.69	0.819	968
+1938-06-15	Brazil	Bolivia	brezilya-cumhuriyeti	bolivya-cumhuriyeti	1923-10-29	1938-07-21	3.09	0.894	2633
+1938-06-15	Brazil	Argentina	brezilya-cumhuriyeti	arjantin-cumhuriyeti	1923-10-29	2000-12-31	4.98	0.891	839
+1938-06-15	Brazil	Uruguay	brezilya-cumhuriyeti	uruguay-cumhuriyeti	1923-10-29	2000-12-31	2.5	0.938	765
+1938-06-15	Bolivia	Argentina	bolivya-cumhuriyeti	arjantin-cumhuriyeti	1923-10-29	1938-07-21	2.17	0.886	735
+1938-06-15	Chile	Argentina	sili-cumhuriyeti	arjantin-cumhuriyeti	1923-10-29	2000-12-31	2.97	0.906	4800
+1938-06-15	Argentina	Uruguay	arjantin-cumhuriyeti	uruguay-cumhuriyeti	1923-10-29	2000-12-31	7.45	0.941	299
+1938-06-15	United Kingdom	Ireland	ingiltere	irlanda-cumhuriyeti	1937-12-29	2000-12-31	3.13	0.959	366
+1938-06-15	Netherlands	Belgium	hollanda	belcika	1923-10-29	2000-12-31	2.07	0.987	379
+1938-06-15	Belgium	Luxembourg	belcika	luksemburg	1923-10-29	2000-12-31	2.54	0.899	96
+1938-06-15	Belgium	France	belcika	fransa-cumhuriyet	1923-10-29	2000-12-31	3.61	0.862	435
+1938-06-15	France	Switzerland	fransa-cumhuriyet	isvicre	1923-10-29	2000-12-31	2.93	0.928	425
+1938-06-15	France	Spain	fransa-cumhuriyet	ispanya	1923-10-29	2000-12-31	2.9	0.949	551
+1938-06-15	France	Italy/Sardinia	fransa-cumhuriyet	italya	1923-10-29	1946-06-18	2.89	0.89	378
+1938-06-15	Switzerland	Austria	isvicre	almanya	1938-03-13	1945-04-27	2.31	0.904	151
+1938-06-15	Switzerland	Italy/Sardinia	isvicre	italya	1923-10-29	1946-06-18	4.86	0.882	567
+1938-06-15	Spain	Portugal	ispanya	portekiz	1923-10-29	2000-12-31	3.03	0.856	1011
+1938-06-15	Austria	Hungary	almanya	macaristan-naiplik	1938-03-13	1945-04-27	3.01	0.915	248
+1938-06-15	Austria	Italy/Sardinia	almanya	italya	1938-03-13	1945-04-27	2.64	0.954	367
+1938-06-15	Albania	Greece	arnavutluk-bagimsiz	yunanistan	1923-10-29	1939-04-07	3.1	0.875	206
+1938-06-15	Greece	Bulgaria	yunanistan	bulgaristan-kralligi	1923-10-29	1946-09-15	2.76	0.889	413
+1938-06-15	Greece	Turkey (Ottoman Empire)	yunanistan	turkiye-cumhuriyeti	1923-10-29	1973-06-01	3.37	0.947	153
+1938-06-15	Bulgaria	Turkey (Ottoman Empire)	bulgaristan-kralligi	turkiye-cumhuriyeti	1923-10-29	1946-09-15	3.48	0.877	197
+1938-06-15	Estonia	Latvia	estonya	letonya	1923-10-29	1940-06-02	2.14	0.82	370
+1938-06-15	Niger	Libya	fransa-cumhuriyet	italya	1923-10-29	1943-01-23	2.12	0.824	340
+1938-06-15	Guinea	Liberia	fransa-cumhuriyet	liberya	1911-01-01	1958-10-02	6.06	0.793	393
+1938-06-15	Ghana	Togo	ingiltere	fransiz-togo	1922-07-20	1956-03-06	292.91	0.896	44
+1938-06-15	Cameroon	Nigeria	fransiz-kamerun-mandasi	ingiltere	1922-07-20	1960-01-01	588.24	0.794	99
+1938-06-15	Cameroon	Gabon	fransiz-kamerun-mandasi	fransa-cumhuriyet	1922-07-20	1960-01-01	2.35	0.941	222
+1938-06-15	Cameroon	Central African Republic	fransiz-kamerun-mandasi	fransa-cumhuriyet	1922-07-20	1960-01-01	3.0	0.848	803
+1938-06-15	Cameroon	Chad	fransiz-kamerun-mandasi	fransa-cumhuriyet	1922-07-20	1960-01-01	2.78	0.851	1001
+1938-06-15	Cameroon	Congo	fransiz-kamerun-mandasi	fransa-cumhuriyet	1922-07-20	1960-01-01	3.64	0.916	394
+1938-06-15	Central African Republic	Congo, Democratic Republic of (Zaire)	fransa-cumhuriyet	belcika-kongo	1919-06-28	1960-06-30	2.83	0.943	1305
+1938-06-15	Chad	Libya	fransa-cumhuriyet	italya	1934-07-20	1943-01-23	8.85	0.131	1018
+1938-06-15	Congo	Congo, Democratic Republic of (Zaire)	fransa-cumhuriyet	belcika-kongo	1908-11-15	1960-06-30	2.19	0.939	1547
+1938-06-15	Congo, Democratic Republic of (Zaire)	Uganda	belcika-kongo	ingiltere	1923-10-29	1960-06-30	2.59	0.872	762
+1938-06-15	Congo, Democratic Republic of (Zaire)	Tanzania (Tanganyika)	belcika-kongo	ingiliz-tanganika-mandasi	1923-10-29	1960-06-30	2.32	0.771	522
+1938-06-15	Congo, Democratic Republic of (Zaire)	Angola	belcika-kongo	portekiz-angola	1923-10-29	1960-06-30	2.41	0.953	2197
+1938-06-15	Congo, Democratic Republic of (Zaire)	Zambia	belcika-kongo	ingiltere	1923-10-29	1953-08-01	2.98	0.885	1959
+1938-06-15	Kenya	Ethiopia	ingiltere	italyan-dogu-afrikasi	1936-06-01	1941-11-30	2.57	0.904	732
+1938-06-15	Tanzania (Tanganyika)	Mozambique	ingiliz-tanganika-mandasi	portekiz-mozambik	1923-10-29	1961-12-09	2.92	0.879	663
+1938-06-15	British Somaliland (Somaliland Republic)	Ethiopia	ingiltere	italyan-dogu-afrikasi	1936-06-01	1941-11-30	2.13	0.895	727
+1938-06-15	Djibouti	Ethiopia	fransa-cumhuriyet	italyan-dogu-afrikasi	1936-06-01	1941-11-30	2.35	0.843	331
+1938-06-15	Djibouti	Eritrea	fransa-cumhuriyet	italyan-dogu-afrikasi	1936-06-01	1941-04-01	3.15	0.809	109
+1938-06-15	Angola	Zambia	portekiz-angola	ingiltere	1911-08-18	1953-08-01	6.32	0.726	1107
+1938-06-15	Mozambique	Zimbabwe (Rhodesia)	portekiz-mozambik	ingiliz-guney-rodezya	1923-10-29	1953-08-01	2.92	0.775	1169
+1938-06-15	Mozambique	South Africa	portekiz-mozambik	guney-afrika-birligi	1923-10-29	1961-05-31	2.64	0.798	514
+1938-06-15	Mozambique	Swaziland (Eswatini)	portekiz-mozambik	ingiliz-svaziland	1903-01-01	1968-09-06	2.08	0.883	112
+1938-06-15	South Africa	Namibia	guney-afrika-birligi	guneybati-afrika-mandasi	1920-12-17	1961-05-31	2.12	0.964	925
+1938-06-15	South Africa	Botswana	guney-afrika-birligi	ingiltere	1910-05-31	1961-05-31	2.98	0.892	1529
+1938-06-15	Algeria	Tunisia	fransa-cumhuriyet	tunus-beyligi-fransiz	1886-01-01	1956-03-20	2.29	0.841	887
+1938-06-15	Algeria	Libya	fransa-cumhuriyet	italya	1923-10-29	1943-01-23	2.4	0.876	975
+1938-06-15	Tunisia	Libya	tunus-beyligi-fransiz	italya	1923-10-29	1943-01-23	2.74	0.869	444
+1938-06-15	Libya	Egypt	italya	misir-kralligi	1925-12-06	1943-01-23	2.04	0.896	1131
+1938-06-15	Iran (Persia)	Iraq	iran	irak-kralligi	1925-10-31	1958-07-14	3.6	0.759	1241
+1938-06-15	Turkey (Ottoman Empire)	Iraq	turkiye-cumhuriyeti	irak-kralligi	1923-10-29	1958-07-14	2.11	0.91	304
+1938-06-15	Turkey (Ottoman Empire)	Syria	turkiye-cumhuriyeti	suriye-lubnan-mandasi	1923-10-29	1946-04-17	2.64	0.917	776
+1938-06-15	Iraq	Syria	irak-kralligi	suriye-lubnan-mandasi	1923-10-29	1946-04-17	4.82	0.669	597
+1938-06-15	Iraq	Jordan	irak-kralligi	urdun-emirligi	1923-10-29	1946-05-25	2.83	0.456	181
+1938-06-15	Iraq	Saudi Arabia	irak-kralligi	suudi-arabistan	1932-09-23	1958-07-14	5.56	0.452	819
+1938-06-15	Syria	Jordan	suriye-lubnan-mandasi	urdun-emirligi	1923-10-29	1946-04-17	2.18	0.889	361
+1938-06-15	Jordan	Saudi Arabia	urdun-emirligi	suudi-arabistan	1932-09-23	1946-05-25	3.06	0.909	738
+1938-06-15	Myanmar (Burma)	Thailand	ingiliz-burma	siyam-chakri	1937-04-01	1948-01-04	4.05	0.528	1788
+1938-06-15	Thailand	Cambodia (Kampuchea)	siyam-chakri	fransiz-cinhindi	1923-10-29	1953-11-09	3.54	0.623	663
+1938-06-15	Thailand	Laos	siyam-chakri	fransiz-cinhindi	1923-10-29	1953-10-22	3.39	0.778	1546
+1938-06-15	Indonesia	East Timor	hollanda-dogu-hint	portekiz-timor	1886-01-01	1942-02-24	5.47	0.63	186
