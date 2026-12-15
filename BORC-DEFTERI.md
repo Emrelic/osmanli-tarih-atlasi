@@ -115,6 +115,7 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 | B-HAVVA-1215-1 | 15.12 | HAVVA 15 ARALIK (harita-geri-d6-d7-1215) | 1931-1950 dilimi: denetle / paketle / surum_damgala ve koşu | KOŞMADI (yazma makinesi kipi); 15 kayıt düzeltildi (denetim/HARITA-GERIYE-D6-D7-HAVVA-1215.md) | KASA kapısı, koşu Emre | AÇIK |
 | B-HAVVA-1215-2 | 15.12 | HAVVA 15 ARALIK (harita-geri-d6-d7-1215) | 1931-1950 D/E/F sınır hatları (d_sinirlar) ve atlas→CShapes ters yön taraması | YAPILMADI; yalnız yerleşim sahipliği ölçüldü | sonraki tur | AÇIK |
 | B-HAVVA-1215-3 | 15.12 | HAVVA 15 ARALIK (harita-geri-d6-d7-1215) | Léva 1945 dönüş günü; Chaco 1932-35 fiilî Paraguay işgali (isg:) | OKUNMADI; Léva t komşudan beyanlı | sonraki tur | AÇIK |
+| B-HAVVA-1215-4 | 15.12 | HAVVA 15 ARALIK (harita-geri-d6-d7-1215) | 1936-1945 işgal/kukla rejim dönemlerinin s: mı isg: mı olduğu (ters yön taramasında ~600 nokta-kırılma) | SINANMADI; atlasın tahrir ölçütü kararı yerinde bırakıldı | ayrı tur, karar gerekirse Emre | AÇIK |
 | B1 | 19.11 | LAB 19 | Qatar Digital Library (qdl.qa) 403 Cloudflare | Arab Bulletin, Lorimer Gazetteer okunamadı | Rabigh/Râbiğ 1916, Hâil 1818, Rakka/Deyrizor 1918 | OKUNMADI |
 | B2 | 19.11 | LAB 19 | Tauber 1991 'Struggle for Dayr al-Zur' (Cambridge/IJMES) | paywall | Rakka/Deyrizor 1918-10 | OKUNMADI |
 | B3 | 19.11 | LAB 19 | archive.org ödünç/kısıtlı: Hovannisian 'Republic of Armenia' I, Kazemzadeh, Wilson 'Mesopotamia 1917-1920', Winder | ödünç kilidi | Gümrü 1918-12, Hâil, Altınköprü ek | OKUNMADI |
