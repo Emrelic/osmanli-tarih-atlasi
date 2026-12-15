@@ -69,6 +69,7 @@ window.EKOKUMA_IHTILAL = [
 // ══════════════════════════════════════════════════════════════════════════
 
 { id:"ihtilal-misir-seferi-ve-kavalali", tur:"tartisma",
+  teyit:"UYUSUR (TDV kismi) - TDV kavalali-mehmed-ali-pasa (8 Mart 1801, 300 asker, binbasi, Husrev Pasa, 3 Temmuz 1805) ve misir okundu (Chrome, 16.12). 21 Temmuz 1798 ve 2 Eylul 1801 gunleri TDV-disi (kart zaten beyan ediyor), sinanmadi.",
   baslik:"Napolyon'un Mısır'da bıraktığı boşluğu kim doldurdu?",
   olay:["1798-07-21|Kahire","1801-08-31|İskenderiye","1805-07-03|fermanı"],
   kisa:"Napolyon Mısır'ı üç yıl elinde tuttu, sonra eli boş gitti — ama işgalin açtığı otorite boşluğunu dolduran, ne geri gelen Memlükler ne Osmanlı valisiydi: Kavala doğumlu bir Arnavut subayıydı.",
@@ -161,6 +162,7 @@ window.EKOKUMA_IHTILAL = [
 // ══════════════════════════════════════════════════════════════════════════
 
 { id:"ihtilal-misir-istah-nedenleri", tur:"tartisma",
+  teyit:"UYUSUR (TDV kismi) - TDV misir (Bonapart, Hindistan, Osmanli Donemi) ve kavalali-mehmed-ali-pasa (1 Mart 1811, 1808, vakif, Tahir) okundu (Chrome, 16.12). Kartta anilan 'Yeniceri kefalet defterleri %40' gibi akademik kisimlar sinanmadi.",
   baslik:"Fransa Mısır'ı niçin istedi? Üç sebep",
   zincir:["ihtilal-misir-seferi-ve-kavalali"],
   olay:["1798-07-01|Mısır","1798-08-01|Nil Savaşı","1798-08-01|Ebukır"],

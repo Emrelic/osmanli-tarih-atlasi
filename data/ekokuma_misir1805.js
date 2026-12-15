@@ -41,6 +41,7 @@
 window.EKOKUMA_MISIR1805 = [
 
 { id:"misir1805-tarih-anlatisi", tur:"karsi-anlati",
+  teyit:"UYUSUR - TDV hursid-ahmed-pasa (10 Mayis 1805 hil'at, Cidde, 18 Haziran 1805, 9 Temmuz 1805, 6 Agustos 1805, fellah) ve kavalali-mehmed-ali-pasa (Hurşid/Tahir/Ali/Hüsrev bertarafi) okundu (Chrome, 16.12).",
   baslik:"Mayıs 1805: Kahire'nin vali düşürmesi Mısır tarih yazımında nasıl anlatılır?",
   olay:["1805-05|Mehmed Ali","1805-07-03|vali"],
   zincir:["bakis-misir"],
