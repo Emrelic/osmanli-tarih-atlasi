@@ -40,14 +40,14 @@ window.EKOKUMA_BIZANS_1215 = [
   ic_not: "duygu: şaşkınlık, tartışmalı. Atlas'ta ilgili madde bulunamadı (olay:[]); gün yok, '670'ler' dışında tarih yazılamaz. İkincil (Lehçe makale derlemesi) kaynaklar; Haldon'un kendi metni okunmadı."
 },
 {
-  id: "bizans-teodosius-surlari-447-onarim", tur: "tartisma-meselesi", yayin_adayi: false,
+  id: "bizans-teodosius-surlari-447-onarim", tur: "tartisma-meselesi",
   baslik: "447 depremi ve surların 'altmış günde' onarımı",
   olay: [],
   kisa: "Deprem günü ve onarımın süresi kaynaklarda ayrışır; yazıtlar 'altmış gün' der, kroniğe göre 'üç ay' sürdü.",
   metin: "447'de Konstantinopolis'i vuran depremde surlarda 57 kulenin yıkıldığı anlatılır (Marcellinus Comes). Onarım praetorian prefect Konstantinos'un gözetiminde yapıldı. Marcellinus onarımın 'üç ay içinde' bittiğini yazar; yazıtlar ise Yunanca'da 'altmış gün', Latince'de 'iki aydan az' der ve övgü diliyle yazılmıştır (Van Millingen 1899). Depremin günü de ayrışır: Malalas ve Synaxarium 26 Ocak 447 der, Chronicon Paschale 6 Kasım 447 verir (Guidoboni 1994). Zecchini'ye göre Kasım tarihi başka bir sarsıntıyı yansıtır, Grumel 450 Ocak'ı önerir. Yazıtlardaki ay sayısı retorik olabilir; kart kesin gün yazmaz.",
   kesinlik: "tartismali",
   kaynak: "Okundu: A. van Millingen, Byzantine Constantinople: The Walls of the City, London 1899, s.44-48 ve dn.167-168 (gutenberg.org/files/61475); E. Guidoboni (ed.), Catalogue of Ancient Earthquakes in the Mediterranean Area up to the 10th Century, INGV Roma 1994, kayıt 180 '26 Jan 447', s.292-295 (storing.ingv.it/cfti/cfti5/pdf_med/M10118-093201_EMB.pdf). Okunamadı: C. Kelly, Barbarians at the gates (şifreli PDF); Zecchini 1989 ve Grumel 1958 yalnız Guidoboni aktarımıyla.",
-  ic_not: "duygu: şaşkınlık, tartışmalı. Atlas'ta 447 depremi/onarımı maddesi bulunamadı (olay:[]). ÇELİŞKİ: deprem 26 Ocak ↔ 6 Kasım 447, madde yazılacaksa yıl hassasiyeti (447-01-01) ve beyan. Van Millingen 1899 eskidir; yazıt okumaları sonraki epigrafiyle teyit edilmedi."
+  ic_not: "duygu: şaşkınlık, tartışmalı. Atlas'ta 447 depremi/onarımı maddesi bulunamadı (olay:[]). ÇELİŞKİ: deprem 26 Ocak ↔ 6 Kasım 447, madde yazılacaksa yıl hassasiyeti (447-01-01) ve beyan. Van Millingen 1899 eskidir; yazıt okumaları sonraki epigrafiyle teyit edilmedi. teyit: EMRELIC Van Millingen 1899 (Gutenberg tam metin) ve Guidoboni 1994 (INGV PDF) tam metin, tum cumleler uyusur 16.12."
 },
 {
   id: "bizans-irene-konstantinos-797", tur: "tartisma-meselesi", yayin_adayi: false,
