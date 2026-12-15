@@ -40,7 +40,7 @@
 .auth-sosyal-dugme { display: flex; align-items: center; gap: 10px; width: 100%; box-sizing: border-box; padding: 9px 12px; border: 1px solid #c9b78a; border-radius: 8px; background: #fff; font: inherit; font-weight: 600; cursor: pointer; text-align: left; min-height: 42px; color: #2b1a14; }
 .auth-sosyal-dugme:hover { background: #f6eed8; }
 .auth-logo { width: 22px; height: 22px; border-radius: 4px; display: inline-flex; align-items: center; justify-content: center; font-weight: 800; color: #fff; flex: 0 0 auto; }
-.s-e .auth-logo { background: #6b1f2a; } .s-g .auth-logo { background: #4285f4; } .s-m .auth-logo { background: #00a4ef; } .s-f .auth-logo { background: #1877f2; border-radius: 50%; } .s-a .auth-logo { background: #000; } .s-h .auth-logo { background: #24292f; }
+.s-e .auth-logo { background: #6b1f2a; } .s-g .auth-logo { background: #4285f4; } .s-m .auth-logo { background: #00a4ef; } .s-f .auth-logo { background: #1877f2; border-radius: 50%; } .s-a .auth-logo, .s-x .auth-logo { background: #000; } .s-h .auth-logo { background: #24292f; }
 .auth-not { font-size: 12px; color: #6b5a4a; margin: 12px 0 0; }
 .auth-kunye { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 0 0 8px; }
 .auth-kunye dt { color: #6b5a4a; } .auth-kunye dd { margin: 0; font-weight: 600; word-break: break-all; }
