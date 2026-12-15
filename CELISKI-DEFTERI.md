@@ -59,6 +59,7 @@ araştırılmasın.** Borç defterinin (`BORC-DEFTERI.md`) kardeşidir; Emre'den
 | Ç26 | 10.12 | UMIT 9 ARALIK (roma-R5b-1210) | I. Geoffroi'nin ölümü | 1218 ↔ 1228/1231 | 1218 ↔ 1228/31 | teyit çıkmadı | Hakem bekliyor |
 | Ç-MAC2-1 | 15.12 | MAC 2 devlet-kart (dal claude/devlet-kart-mac2-1215-6d3d70) | Bahtiyâr Hılcî Nedîa/Bengal fethi yılı | atlas 1203 ↔ Haig (CHI III) 1202 (dipnotta ‘bir yıl sonra’ tereddüdü) ↔ Lane-Poole tablo başlığı 1202 | 1202 (iki kaynak) ↔ 1203 | üçüncü kaynak okunmadı | Hakem bekliyor |
 | Ç-MAC2-2 | 15.12 | MAC 2 devlet-kart (kart tartisma-vandal-kartaca-19-ekim-439-mi-23-ekim-mi) | Vandalların Kartaca'yı alış günü 439 | Idatius ve Prosper 19 Ekim ↔ Marcellinus 23 Ekim (Hodgkin, Italy and Her Invaders II ikisini de aktarır, seçmez); atlas yalnız yıl | 19 ↔ 23 Ekim | üçüncü/dördüncü kaynak okunmadı | Hakem bekliyor |
+| Ç-MAC2-3 | 15.12 | MAC 2 devlet-kart (data/ekokuma_mac2_devlet_C_1215.js) | Parma ilhakı/Dük Ferdinando ölümü; Savoya 1720 günleri; Harşa 612; Bosna 1390 | Parma atlas 1802-01-01 ↔ CMH IX: ölüm Ekim 1802, ilhak 23.9.1805; Savoya atlas 1720-08-02/08 ↔ CMH VI: Dörtlü İttifak 2.8.1718, Savoya 8.11.1718, İspanya 26.1.1720; Harşa 612 taç giyme (Smith) ↔ atlas Kannauj fethi; Bosna atlas 1390 ↔ Jackson 1382-85 | ayrıntı kartlarda | tek kaynak, hakem açılmadı | Hakem bekliyor |
 
 ## Kapalı çelişkiler (hakem sonucu çıktı — tekrar araştırılmaz)
 
