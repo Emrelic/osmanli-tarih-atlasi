@@ -16,6 +16,10 @@
 - C4 ek okuma ikinci okuyucu denetimi (24 kart): origin/lab-denetim-ekokuma-1214 @b36142b72,
   denetim/LAB-DENETIM-EKOKUMA-1214.md — 20 doğru (8 tek kaynak), 3 sapma, 1 çelişki (Tek Kırbaç). Worktree kaldırıldı.
 
+- 15.12 Dalga 2 ek okuma: origin/ek-okuma-onem-mogol-memluk-1214 @65d56ea81 (4 kart, 2 açık; denetle 0; loader KASA borcu).
+- 15.12 Emevî ikinci okuyucu + 1923 hat ucu ölçümü: origin/lab-denetim-1215 @48bd1f62d
+  (Emevî 5/4/2, 8 tek gelenek; 382 hat 1923-10-29'da yapay uçla bitiyor, 152 çift ardılsız).
+
 ## Yapılmakta
 - Yok. Genel koordinatör (MACAIR 14 ARALIK-B) yeni görev verecek.
 
