@@ -269,7 +269,7 @@ window.KRONOLOJI_IRAN = [
   kaynak:"Encyclopaedia Iranica, madde: LOṬF ʿALI KHAN ZAND", yer_id:"Kirman" },
 
 // === I) KAÇAR KURULUŞU VE RUSYA SAVAŞLARI (1796-1834) ==========================
-{ kimlik:"m-014280", t:"1796-03-21", b:"Ağa Muhammed Han taç giydi — Kaçar Devleti kuruldu", tur:"kurulus", onem:5, dunya:3, kapsam:"ic",
+{ kimlik:"m-014280", t:"1796-01-01", gun:"1796", ic_not_gun:"[yalnız yıl teyitli; gün teyitsiz] TDV KAÇARLAR (Faruk Sümer, DİA c.24 s.51-53) 1796 verir, gün vermiyor; atlasın önceki 1796-03-21 günü hiçbir okunan kaynakta yok (LAB 0bf385eda). teyit_uygula --yil-karari kuralı (14 Ekim 2026): sınır kırılmasına/künye ucuna bağlı değil (kacar künyesi f 1789-03-21; 1796-03-21 günü bir dönem ucu değil) → YYYY-01-01; eski gün ic_not_t alanında.", ic_not_t:"önceki gün 1796-03-21 (kaynaksız)", b:"Ağa Muhammed Han taç giydi — Kaçar Devleti kuruldu", tur:"kurulus", onem:5, dunya:3, kapsam:"ic",
   etiket:["kurulus","siyaset","konu-siyasi"],
   d:"[Kaçar] Türkmen Kaçar boyunun lideri Ağa Muhammed Han, İran'ı yeniden siyasi olarak birleştirip Tahran'ı başkent yaparak kendi hânedanını kurdu; İran tarihyazımında bu, yarım asırlık parçalanmışlığın (1747-1796) sona erip modern İran devletinin (bugünkü Tahran merkezli) doğrudan atasının kurulduğu tarihtir.",
   kaynak:"kacarlar (TDV, doğrulanmış — data/olaylar*.js kullanıyor)", yer_id:"Tahran" },

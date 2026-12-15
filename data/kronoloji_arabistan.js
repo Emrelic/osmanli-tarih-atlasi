@@ -246,11 +246,11 @@ window.KRONOLOJI_ARABISTAN = [
   d:"Osmanlı kuvvetleri beş ay içinde San'a'yı geri aldı; ama İmam Yahyâ'nın direnç kapasitesi kanıtlanmıştı ve altı yıl sonra Osmanlı, imametle doğrudan bir özerklik antlaşması imzalamak zorunda kalacaktı.",
   kaynak:"TDV `yemen`: 1905: Ahmed Feyzi Paşa San'a'ya girdi. — data/yerlesimler.js Sana kaydıyla (1905-09-01) çapraz doğrulandı." },
 
-{ kimlik:"m-016810", taraflar:["yemen-zeydi"], t:"1911-10-13", b:"Da'an Antlaşması — imamete geniş özerklik tanındı", tur:"antlasma",
+{ kimlik:"m-016810", taraflar:["yemen-zeydi"], t:"1911-10-09", b:"Da'an Antlaşması — imamete geniş özerklik tanındı", tur:"antlasma",
   onem:5, dunya:3, kapsam:"dis", etiket:["antlasma","siyaset","konu-siyasi","konu-diplomasi"],
   yer_id:"",
   d:"Ahmed İzzet Paşa ile İmam Yahyâ arasında imzalanan antlaşma, Zeydî bölgelerine geniş bir iç özerklik tanıdı — imamet artık Osmanlı çatısı altında fiilen kendi kendini yönetiyordu. Bu, yedi yıl sonraki tam bağımsızlığın önsözüydü.",
-  kaynak:"TDV `yemen`: 13 Ekim 1911: Ahmed İzzet Paşa ve İmam Yahyâ antlaşma yaptı.", yer_kon:[15.72,43.95] },
+  kaynak:"TDV `yemen`: 13 Ekim 1911: Ahmed İzzet Paşa ve İmam Yahyâ antlaşma yaptı. · TDV MÜTEVEKKİL-ALELLAH YAHYÂ HAMÎDÜDDİN (Mustafa Öz, DİA c.32 s.215-216): 9 Ekim 1911.", ic_not:"GÜN ÇELİŞKİSİ (UMIT 15.12.2026, LAB bulgusu 0bf385eda): atlas önceden 1911-10-13 (TDV yemen maddesi) yazıyordu; TDV MÜTEVEKKİL-ALELLAH YAHYÂ maddesi 9 Ekim 1911 veriyor. 13 Ekim gününü destekleyen ikinci bağımsız akademik kaynak yok; TDV esas olduğundan gün 1911-10-09'a çekildi. Künyedeki ikiz kayıt m-028808 zaten 1911-10-09. Çelişki: CELISKI-DEFTERI Ç-GUN-16; mükerrer birleştirme önerisi: m-016810 + m-028808.", yer_kon:[15.72,43.95] },
 
 { kimlik:"m-017362", taraflar:["yemen-zeydi"], t:"1918-10-30", b:"Mondros sonrası Osmanlı çekildi — imamet tam bağımsızlığını kazandı", tur:"son",
   onem:5, dunya:4, kapsam:"dis", etiket:["bagimsizlik","antlasma","konu-siyasi","konu-diplomasi"],
