@@ -1,0 +1,533 @@
+{
+ "ALB": {
+  "boundarySource": "geoBoundaries, Wikipedia",
+  "boundaryLicense": "Public Domain",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2003"
+ },
+ "DZA": {
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2017"
+ },
+ "AGO": {
+  "boundarySource": "Open Street Map",
+  "boundaryLicense": "Creative Commons Attribution-ShareAlike 2.0",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2021"
+ },
+ "ARG": {
+  "boundarySource": "geoBoundaries, Wikimedia",
+  "boundaryLicense": "Creative Commons Attribution 2.5 Generic",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2006"
+ },
+ "AUT": {
+  "boundarySource": "Federal Office for Metrology and Survey, Austria, Derived from ADM4 layer",
+  "boundaryLicense": "Creative Commons Attribution-ShareAlike 2.0",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2017"
+ },
+ "BEL": {
+  "boundarySource": "Eurostat- European Commission",
+  "boundaryLicense": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2022"
+ },
+ "BOL": {
+  "boundarySource": "GeoBolivia, Derived from ADM3 layer",
+  "boundaryLicense": "Public Domain",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2015"
+ },
+ "BWA": {
+  "boundarySource": "geoBoundaries, RCMRD",
+  "boundaryLicense": "Public Domain",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2015"
+ },
+ "BRA": {
+  "boundarySource": "Instituto Brasileiro de Geografia e Estatística (IBGE)",
+  "boundaryLicense": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2020"
+ },
+ "BGR": {
+  "boundarySource": "geoBoundaries, Wikimedia",
+  "boundaryLicense": "Public Domain",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2019"
+ },
+ "BFA": {
+  "boundarySource": "GeoBoundaries, World Bank",
+  "boundaryLicense": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2017"
+ },
+ "KHM": {
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2017"
+ },
+ "CMR": {
+  "boundarySource": "geoBoundaries, Wikimedia",
+  "boundaryLicense": "Creative Commons Attribution 3.0 License",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2016"
+ },
+ "CAF": {
+  "boundarySource": "geoBoundaries, Wikimedia",
+  "boundaryLicense": "Creative Commons Attribution 2.5 Generic",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2006"
+ },
+ "TCD": {
+  "boundarySource": "UNHCR Operational Data Portal",
+  "boundaryLicense": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "sourceDataUpdateDate": "Sun Nov 10 17:33:19 2024",
+  "boundaryYearRepresented": "2024"
+ },
+ "CHL": {
+  "boundarySource": "Natural Earth",
+  "boundaryLicense": "Public Domain",
+  "sourceDataUpdateDate": "Fri Apr 21 09:43:50 2023",
+  "boundaryYearRepresented": "2009"
+ },
+ "COL": {
+  "boundarySource": "Geoboundaries, Wikimedia",
+  "boundaryLicense": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2022"
+ },
+ "CRI": {
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2017"
+ },
+ "COD": {
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2017"
+ },
+ "DJI": {
+  "boundarySource": "Natural Earth",
+  "boundaryLicense": "Public Domain",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2021"
+ },
+ "DOM": {
+  "boundarySource": "Caribbean GeoPortal, N/A",
+  "boundaryLicense": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2020"
+ },
+ "TLS": {
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2017"
+ },
+ "ECU": {
+  "boundarySource": "geoBoundaries, Wikimedia Commons",
+  "boundaryLicense": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2011"
+ },
+ "EGY": {
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2017"
+ },
+ "SLV": {
+  "boundarySource": "Wikimedia Commons",
+  "boundaryLicense": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "sourceDataUpdateDate": "Sun Mar 2 19:49:19 2025",
+  "boundaryYearRepresented": "2014"
+ },
+ "ERI": {
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2017"
+ },
+ "EST": {
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2017"
+ },
+ "ETH": {
+  "boundarySource": "Open Africa, Code for Ethiopia",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2016"
+ },
+ "FRA": {
+  "boundarySource": "geoBoundaries, Wikipedia",
+  "boundaryLicense": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2016"
+ },
+ "GAB": {
+  "boundarySource": "geoBoundaries, Wikipedia",
+  "boundaryLicense": "Creative Commons Attribution-ShareAlike 3.0 Unported",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2005"
+ },
+ "GHA": {
+  "boundarySource": "Stanford Digital Repository",
+  "boundaryLicense": "Public Domain",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2007"
+ },
+ "GRC": {
+  "boundarySource": "EuroGeoGraphics, Regional IM Working Group - Europe",
+  "boundaryLicense": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2016"
+ },
+ "GIN": {
+  "boundarySource": "OSM Boundaries",
+  "boundaryLicense": "Creative Commons Attribution-ShareAlike 2.0",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2020"
+ },
+ "GUY": {
+  "boundarySource": "geoBoundaries, Wikimedia Commons",
+  "boundaryLicense": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "sourceDataUpdateDate": "Thu Mar 2 14:03:53 2023",
+  "boundaryYearRepresented": "2014"
+ },
+ "HTI": {
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2017"
+ },
+ "HND": {
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2017"
+ },
+ "HUN": {
+  "boundarySource": "geoBoundaries, Wikimedia Commons",
+  "boundaryLicense": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2011"
+ },
+ "IND": {
+  "boundarySource": "DataMeet India community, Election Commission of India",
+  "boundaryLicense": "Creative Commons Attribution 2.5 India (CC BY 2.5 IN)",
+  "sourceDataUpdateDate": "Mon Aug 11 08:31:52 2025",
+  "boundaryYearRepresented": "2011"
+ },
+ "IDN": {
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2017"
+ },
+ "IRN": {
+  "boundarySource": "Natural Earth",
+  "boundaryLicense": "Public Domain",
+  "sourceDataUpdateDate": "Fri Apr 21 10:32:53 2023",
+  "boundaryYearRepresented": "2009"
+ },
+ "IRQ": {
+  "boundarySource": "Natural Earth",
+  "boundaryLicense": "Public Domain",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2021"
+ },
+ "IRL": {
+  "boundarySource": "Ordnance Survey Ireland",
+  "boundaryLicense": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "sourceDataUpdateDate": "Sat Jul 6 13:11:20 2024 +0200",
+  "boundaryYearRepresented": "2024"
+ },
+ "ISR": {
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2017"
+ },
+ "ITA": {
+  "boundarySource": "ISTAT, National Institute of Statistics",
+  "boundaryLicense": "Creative Commons Attribution 3.0 License",
+  "sourceDataUpdateDate": "Wed Aug 16 14:36:52 2023",
+  "boundaryYearRepresented": "2023"
+ },
+ "CIV": {
+  "boundarySource": "Natural Earth",
+  "boundaryLicense": "Public Domain",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2018"
+ },
+ "JOR": {
+  "boundarySource": "geoBoundaries, Wikipedia",
+  "boundaryLicense": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2016"
+ },
+ "KEN": {
+  "boundarySource": "RCMRD GeoPortal, geoBoundaries",
+  "boundaryLicense": "Public Domain",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2020"
+ },
+ "LAO": {
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2017"
+ },
+ "LVA": {
+  "boundarySource": "Geoportal of Latvia",
+  "boundaryLicense": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "sourceDataUpdateDate": "Thu Mar 2 14:14:38 2023",
+  "boundaryYearRepresented": "2021"
+ },
+ "LBN": {
+  "boundarySource": "geoBoundaries, Wikimedia Commons",
+  "boundaryLicense": "Public Domain",
+  "sourceDataUpdateDate": "Tue Feb 13 12:18:30 2024",
+  "boundaryYearRepresented": "2010"
+ },
+ "LBR": {
+  "boundarySource": "UNMIL, OCHA ROWCA",
+  "boundaryLicense": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2021"
+ },
+ "LBY": {
+  "boundarySource": "Natural Earth",
+  "boundaryLicense": "Public Domain",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2021"
+ },
+ "LUX": {
+  "boundarySource": "INSPIRE Geoportal",
+  "boundaryLicense": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+  "sourceDataUpdateDate": "Sun Oct 6 18:23:22 2024",
+  "boundaryYearRepresented": "2017"
+ },
+ "MWI": {
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2017"
+ },
+ "MOZ": {
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2017"
+ },
+ "MMR": {
+  "boundarySource": "OpenStreetMap",
+  "boundaryLicense": "Creative Commons Attribution-ShareAlike 2.0",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2021"
+ },
+ "NAM": {
+  "boundarySource": "geoBoundaries, Wikimedia",
+  "boundaryLicense": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2014"
+ },
+ "NLD": {
+  "boundarySource": "National Georegister",
+  "boundaryLicense": "CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2022"
+ },
+ "NER": {
+  "boundarySource": "geoBoundaries, Open Street Map",
+  "boundaryLicense": "Creative Commons Attribution-ShareAlike 2.0",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2017"
+ },
+ "NGA": {
+  "boundarySource": "GRID3",
+  "boundaryLicense": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "sourceDataUpdateDate": "Sun Feb 26 12:23:59 2023",
+  "boundaryYearRepresented": "2022"
+ },
+ "PRK": {
+  "boundarySource": "World Food Programme, OCHA ROAP",
+  "boundaryLicense": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2018"
+ },
+ "PAK": {
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2017"
+ },
+ "PAN": {
+  "boundarySource": "The World Factbook - CIA",
+  "boundaryLicense": "Public Domain",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2022"
+ },
+ "PRY": {
+  "boundarySource": "Direcion General de Estadica, Encuestas y Censos",
+  "boundaryLicense": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2012"
+ },
+ "PER": {
+  "boundarySource": "Wikimedia Commons",
+  "boundaryLicense": "Public Domain",
+  "sourceDataUpdateDate": "Wed Feb 21 08:01:32 2024",
+  "boundaryYearRepresented": "2008"
+ },
+ "PRT": {
+  "boundarySource": "Wikimedia Commons",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "sourceDataUpdateDate": "Tue Oct 29 11:17:54 2024",
+  "boundaryYearRepresented": "2016"
+ },
+ "COG": {
+  "boundarySource": "Open Data Portal of the Republic of the Congo",
+  "boundaryLicense": "Open Data Commons Public Domain Dedication and License (PDDL) v1.0",
+  "sourceDataUpdateDate": "Fri Sep 27 16:03:48 2024",
+  "boundaryYearRepresented": "2021"
+ },
+ "ROU": {
+  "boundarySource": "StatSilk, geoBoundaries",
+  "boundaryLicense": "Creative Commons Attribution 3.0 License",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2018"
+ },
+ "SAU": {
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2017"
+ },
+ "SOM": {
+  "boundarySource": "United National Development Programme (UNDP), OCHA Somalia",
+  "boundaryLicense": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2021"
+ },
+ "SOL": {
+  "hata": "'gjDownloadURL'"
+ },
+ "ZAF": {
+  "boundarySource": "OCHA ROSEA, South African Municipal Demarcation Board",
+  "boundaryLicense": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2020"
+ },
+ "KOR": {
+  "boundarySource": "Natural Earth, geoBoundaries",
+  "boundaryLicense": "Public Domain",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2021"
+ },
+ "ESP": {
+  "boundarySource": "Instituto de Geografico Nacional",
+  "boundaryLicense": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2017"
+ },
+ "SUR": {
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2017"
+ },
+ "CHE": {
+  "boundarySource": "Federal Office of Topography swisstopo",
+  "boundaryLicense": "Federal Office of Topography swisstopo License",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2022"
+ },
+ "SYR": {
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2017"
+ },
+ "THA": {
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2017"
+ },
+ "TGO": {
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2017"
+ },
+ "TUN": {
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2017"
+ },
+ "TUR": {
+  "boundarySource": "Open Street Map",
+  "boundaryLicense": "Creative Commons Attribution-ShareAlike 2.0",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2021"
+ },
+ "UGA": {
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2017"
+ },
+ "GBR": {
+  "boundarySource": "Eurostat- European Commission",
+  "boundaryLicense": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2021"
+ },
+ "TZA": {
+  "boundarySource": "Sentinel-2 10-Meter Land Use/LandCover",
+  "boundaryLicense": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2021"
+ },
+ "URY": {
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2017"
+ },
+ "VEN": {
+  "boundarySource": "Natural Earth",
+  "boundaryLicense": "Public Domain",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2021"
+ },
+ "ZMB": {
+  "boundarySource": "Disaster Management and Mitigation Unit (DMMU) Zambia, OCHA ROSEA",
+  "boundaryLicense": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2020"
+ },
+ "ZWE": {
+  "boundarySource": "Zimbabwe National Statistics Agency (ZIMSTAT www.zimstat.co.zw) Central Statistics Office, OCHA ROSEA",
+  "boundaryLicense": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "boundaryYearRepresented": "2020"
+ },
+ "SWZ": {
+  "boundarySource": "OpenStreetMap, Wambacher",
+  "boundaryLicense": "Open Data Commons Open Database License 1.0",
+  "sourceDataUpdateDate": "Wed Apr 5 10:33:20 2023",
+  "boundaryYearRepresented": "2017"
+ }
+}
