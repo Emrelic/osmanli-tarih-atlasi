@@ -13,7 +13,7 @@ window.AUTH_AYAR = {
 
   // Sosyal giriş düğmeleri: Supabase panelinde o sağlayıcı AÇILIP anahtarları girildikten
   // sonra true yapılır (rehber §4-§6). Kapalıyken düğme hiç görünmez (ölü düğme yok).
-  saglayicilar: { google: true, azure: false, facebook: false, apple: false, github: false },
+  saglayicilar: { google: true, azure: true, facebook: false, apple: false, github: false },
 
   // CAPTCHA (Cloudflare Turnstile). Site anahtarı (herkese açık) buraya; gizli anahtar yalnız
   // Supabase panelinde (Authentication → Attack Protection). Boşsa CAPTCHA kutusu çıkmaz.
