@@ -1435,19 +1435,8 @@ def main():
                                          "BAGLANAMADI ⇒ 6. kosunun ILK isi",
         "data/yerlesimler_4ff22b.js":    "Arap-Iran nokta partisi; girdi.py'ye "
                                          "hic baglanmadi ⇒ 6. kosunun ILK isi",
-        # 15 Aralık 2026 (KASA 1215c): HAVVA harita-geri-d6-d7 kesit hatları. index.html'e
-        # bağlanınca motor MOTOR_SINIR_KISIT koşusunda duvar sayar ve denetle Değişmez 8
-        # onları ölçer; HAVVA'da denetle koşmadı ⇒ bağlama koşudan ÖNCE, ayrı kararla.
-        "data/d_sinirlar_1938.js":       "HAVVA kesit 1938 hatlari; koşu oncesi "
-                                         "baglanacak (MOTOR_SINIR_KISIT kararı)",
-        "data/d_sinirlar_1950.js":       "HAVVA kesit 1950 hatlari; koşu oncesi "
-                                         "baglanacak (MOTOR_SINIR_KISIT kararı)",
-        # 15 Aralık 2026 (KASA 1215h): harita-geri D2-D12 kesit hatları (HAVVA, EMRELIC, LAB).
-        # Aynı karar: bağlama yayında değil, motor koşusundan ÖNCE (MACAIR 15 ARALIK).
-        **{"data/d_sinirlar_%s.js" % _y: "harita-geri kesit %s hatlari; koşu oncesi "
-                                         "baglanacak (MOTOR_SINIR_KISIT kararı)" % _y
-           for _y in ("1890", "1895", "1898", "1900", "1905", "1910", "1922", "1925",
-                      "1960", "1965", "1970", "1975", "1980", "1990")},
+        # 15 Aralık 2026 (KASA 1215i): harita-geri kesit hatları (d_sinirlar_1890…1990, 16 dosya)
+        # koşu öncesi index.html'e BAĞLANDI; buradaki bekleme kayıtları kaldırıldı.
     }
     # 17 KASIM 2026 (KASA 16 KASIM, DUNYA SEHIR KRONOLOJISI): data/sehir_tarihce_*.js
     # TOPLU muafiyet. Her dosya 'sehir_tarihce semasi' arastirma birikimidir: motor,
