@@ -2238,6 +2238,7 @@ Ceviri.ekle("az","arayuz",{
 "🎭 Magazin":["🎭 Şou-aləm", "1ade1da6"],
 "🎯 Git":["🎯 Get", "f1638a83"],
 "🏅 Spor":["🏅 İdman", "9339fb42"],
+"🏕️ Kabile ve Halk":["🏕️ Tayfa və xalqlar", "ec094d43"],
 "🏙 Şehirler ve Kaleler":["🏙 Şəhərlər və Qalalar", "713019fb"],
 "🏛 Devletler":["🏛 Dövlətlər", "35e9a00d"],
 "🏛️ Mimari ve Şehircilik":["🏛️ Memarlıq və Şəhərsalma", "a26350df"],
@@ -2324,5 +2325,6 @@ Ceviri.ekle("az","arayuz",{
 "🛡️ Kahramanlık":["🛡️ Qəhrəmanlıq", "1b838fb3"],
 "🟡 kare oranı düşük":["🟡 kadr nisbəti aşağıdır", "7a5b2bef"],
 "🧭 Bölgesel olaylar":["🧭 Regional hadisələr", "47166da3"],
+"🧭 Seyahat Anısı":["🧭 Səyahət xatirəsi", "88aa1c8d"],
 "🪪 Kimdir?":["🪪 Kimdir?", "1f9bb427"]
 });

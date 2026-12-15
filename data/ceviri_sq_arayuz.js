@@ -2184,6 +2184,7 @@ Ceviri.ekle("sq","arayuz",{
 "🎭 Magazin":["🎭 Kronika rozë", "1ade1da6"],
 "🎯 Git":["🎯 Shko", "f1638a83"],
 "🏅 Spor":["🏅 Sport", "9339fb42"],
+"🏕️ Kabile ve Halk":["🏕️ Fiset dhe popujt", "ec094d43"],
 "🏙 Şehirler ve Kaleler":["🏙 Qytetet dhe kështjellat", "713019fb"],
 "🏛 Devletler":["🏛 Shtetet", "35e9a00d"],
 "🏛️ Mimari ve Şehircilik":["🏛️ Arkitektura dhe urbanistika", "a26350df"],
@@ -2269,5 +2270,6 @@ Ceviri.ekle("sq","arayuz",{
 "🛡️ Kahramanlık":["🛡️ Heroizëm", "1b838fb3"],
 "🟡 kare oranı düşük":["🟡 norma e kornizave e ulët", "7a5b2bef"],
 "🧭 Bölgesel olaylar":["🧭 Ngjarjet rajonale", "47166da3"],
+"🧭 Seyahat Anısı":["🧭 Kujtime udhëtimi", "88aa1c8d"],
 "🪪 Kimdir?":["🪪 Kush është?", "1f9bb427"]
 });

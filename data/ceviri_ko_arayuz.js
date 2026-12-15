@@ -2181,6 +2181,7 @@ Ceviri.ekle("ko","arayuz",{
 "🎭 Magazin":["🎭 사교계 소식", "1ade1da6"],
 "🎯 Git":["🎯 이동", "f1638a83"],
 "🏅 Spor":["🏅 스포츠", "9339fb42"],
+"🏕️ Kabile ve Halk":["🏕️ 부족과 민족", "ec094d43"],
 "🏙 Şehirler ve Kaleler":["🏙 도시와 요새", "713019fb"],
 "🏛 Devletler":["🏛 국가", "35e9a00d"],
 "🏛️ Mimari ve Şehircilik":["🏛️ 건축과 도시 계획", "a26350df"],
@@ -2266,5 +2267,6 @@ Ceviri.ekle("ko","arayuz",{
 "🛡️ Kahramanlık":["🛡️ 무용담", "1b838fb3"],
 "🟡 kare oranı düşük":["🟡 프레임 속도 낮음", "7a5b2bef"],
 "🧭 Bölgesel olaylar":["🧭 지역 사건", "47166da3"],
+"🧭 Seyahat Anısı":["🧭 여행기", "88aa1c8d"],
 "🪪 Kimdir?":["🪪 누구인가?", "1f9bb427"]
 });

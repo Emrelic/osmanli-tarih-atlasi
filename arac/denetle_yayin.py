@@ -1442,6 +1442,12 @@ def main():
                                          "baglanacak (MOTOR_SINIR_KISIT kararı)",
         "data/d_sinirlar_1950.js":       "HAVVA kesit 1950 hatlari; koşu oncesi "
                                          "baglanacak (MOTOR_SINIR_KISIT kararı)",
+        # 15 Aralık 2026 (KASA 1215h): harita-geri D2-D12 kesit hatları (HAVVA, EMRELIC, LAB).
+        # Aynı karar: bağlama yayında değil, motor koşusundan ÖNCE (MACAIR 15 ARALIK).
+        **{"data/d_sinirlar_%s.js" % _y: "harita-geri kesit %s hatlari; koşu oncesi "
+                                         "baglanacak (MOTOR_SINIR_KISIT kararı)" % _y
+           for _y in ("1890", "1895", "1898", "1900", "1905", "1910", "1922", "1925",
+                      "1960", "1965", "1970", "1975", "1980", "1990")},
     }
     # 17 KASIM 2026 (KASA 16 KASIM, DUNYA SEHIR KRONOLOJISI): data/sehir_tarihce_*.js
     # TOPLU muafiyet. Her dosya 'sehir_tarihce semasi' arastirma birikimidir: motor,

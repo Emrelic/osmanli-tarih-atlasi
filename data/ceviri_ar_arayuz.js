@@ -2411,6 +2411,7 @@ Ceviri.ekle("ar","arayuz",{
 "🎭 Magazin":["🎭 المنوعات", "1ade1da6"],
 "🎯 Git":["🎯 اذهب", "f1638a83"],
 "🏅 Spor":["🏅 الرياضة", "9339fb42"],
+"🏕️ Kabile ve Halk":["🏕️ القبائل والشعوب", "ec094d43"],
 "🏙 Şehirler ve Kaleler":["🏙 المدن والقلاع", "713019fb"],
 "🏛 Devletler":["🏛 الدول", "35e9a00d"],
 "🏛️ Mimari ve Şehircilik":["🏛️ العمارة والعمران", "a26350df"],
@@ -2551,5 +2552,6 @@ Ceviri.ekle("ar","arayuz",{
 "🧠 Opus":["🧠 Opus", "de42a0e2"],
 "🧭 Bölgesel olaylar":["🧭 الأحداث الإقليمية", "47166da3"],
 "🧭 Dış olaylar":["🧭 الأحداث الخارجية", "447a7e8b"],
+"🧭 Seyahat Anısı":["🧭 مذكرات رحلة", "88aa1c8d"],
 "🪪 Kimdir?":["🪪 من هو؟", "1f9bb427"]
 });

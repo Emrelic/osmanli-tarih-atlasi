@@ -2184,6 +2184,7 @@ Ceviri.ekle("bs","arayuz",{
 "🎭 Magazin":["🎭 Zabavne vijesti", "1ade1da6"],
 "🎯 Git":["🎯 Idi", "f1638a83"],
 "🏅 Spor":["🏅 Sport", "9339fb42"],
+"🏕️ Kabile ve Halk":["🏕️ Plemena i narodi", "ec094d43"],
 "🏙 Şehirler ve Kaleler":["🏙 Gradovi i tvrđave", "713019fb"],
 "🏛 Devletler":["🏛 Države", "35e9a00d"],
 "🏛️ Mimari ve Şehircilik":["🏛️ Arhitektura i urbanizam", "a26350df"],
@@ -2269,5 +2270,6 @@ Ceviri.ekle("bs","arayuz",{
 "🛡️ Kahramanlık":["🛡️ Junaštvo", "1b838fb3"],
 "🟡 kare oranı düşük":["🟡 niska stopa sličica", "7a5b2bef"],
 "🧭 Bölgesel olaylar":["🧭 Regionalni događaji", "47166da3"],
+"🧭 Seyahat Anısı":["🧭 Putopis", "88aa1c8d"],
 "🪪 Kimdir?":["🪪 Ko je to?", "1f9bb427"]
 });
