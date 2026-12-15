@@ -26,34 +26,37 @@ window.EKOKUMA_TARTISMA_1215B = [
   ic_not: "duygu: üzüntü, tartışmalı. Ekinci'nin Türkçe versiyonu aynı yazarın olduğundan bağımsız sayılmadı. Atlas m-012011 'Kardeş katli geleneğinin fiilen sona ermesi' 1603-12-23: bu kartın iki okunan kaynağında bu gün için dayanak YOK (Ekinci yalnız 'Ahmed I ile uygulama bırakıldı' der; son uygulamalar Osman II ve IV. Murad için anılır, yani 'fiilen sona erme' başlığı tartışmalıdır): BORÇ. Hükmün tarihi okunan kaynaklarda verilmiyor (Fatih dönemi 1451-1481; Paris nüshasında şehzade katli yok). Ekinci hukukçu ve savunmacı tondadır; ideolojik uyarı: 'devlet maslahatı' söylemi."
 },
 {
-  id: "tartisma-cem-sultan-1482", tur: "tartisma-meselesi", yayin_adayi: false,
+  id: "tartisma-cem-sultan-1482", tur: "tartisma-meselesi",
+  teyit: "TDV-disi tam metin okundu (curl+pdftotext, 16.12): Eyice: 29 temmuz Rodos, 26 ocak 1495 Charles, 25 subat 1495 olum, Thuasne/Burckard; Yavuz: 30 Temmuz, 27 Ocak, 25 Subat, 1 Eylul 1482. Gun farklari karttaki gibi.",
   baslik: "Cem Sultan'ın on dört yıllık sürgünü: günler tutmuyor",
   olay: ["1482-07-29|Cem Sultan'ın Rodos'a sığınması", "1495-02-25|Cem Sultan'ın ölümü — on dört yıllık rehinenin sonu"],
   kisa: "II. Bayezid'in kardeşi Cem, Avrupa'da Rodos, Fransa ve papalık arasında rehine gibi dolaştırıldı; kaynaklar günlerde 1 gün ayrışır.",
   metin: "Cem, kardeşiyle taht mücadelesini 1481'de kaybettikten sonra Mısır'a, oradan Rodos'a gitti. Rodos'a varışı Eyice (1973) 29 Temmuz 1482, Yavuz ise 30 Temmuz 1482 verir. Şövalyelerin onu Fransa'ya, oradan Roma'ya (papalığa) nakletmesi ve Fransa Kralı VIII. Charles'a teslimi için Eyice 26, Yavuz 27 Ocak 1495 der. Ölüm iki kaynakta da 25 Şubat 1495 sabaha karşıdır. 'Papa onu zehirletti' iddiasını Eyice 'hâlâ tartışmalı' diye geçer; kart bu iddiayı kullanmaz. Anlatılar Thuasne ve Burckard günlüğü gibi Avrupa kaynaklarına dayanır; Eyice sanat tarihçisidir, Yavuz biyografik-edebî bir yazı yazmıştır.",
   kesinlik: "tartismali",
   kaynak: "Okundu: S. Eyice, Sultan Cem'in Portreleri Hakkında, Belleten XXXVII/145, 1973, s.1-49, kronoloji s.5-14 (belleten.gov.tr/tam-metin-pdf/459/tur); K. Yavuz, Frengistan'da Ağlayan Bir Şair: Ölümünün 515. Yılında Cem Sultan, DergiPark (article-file/157490). Okunmadı: Thuasne, Caoursin, Vâkıât-ı Sultan Cem (birincil), Yatin 1997 (tanıtım yazısıyla anıldı).",
-  ic_not: "duygu: şaşkınlık, üzüntü. Atlas m-010128 1482-07-29 (Eyice) ile m-010268 1495-02-25 (iki kaynak) tutuyor; Yavuz'un 30 Temmuz'u ve teslim günü farkı (26/27 Ocak) ic_not adayı: günler DEĞİŞTİRİLMEDİ. Rodos'tan ayrılış 1 Eylül 1482 yalnız Yavuz; Eyice'de OCR'dan okunamadı."
+  ic_not: "duygu: şaşkınlık, üzüntü. Atlas m-010128 1482-07-29 (Eyice) ile m-010268 1495-02-25 (iki kaynak) tutuyor; Yavuz'un 30 Temmuz'u ve teslim günü farkı (26/27 Ocak) ic_not adayı: günler DEĞİŞTİRİLMEDİ. Rodos'tan ayrılış 1 Eylül 1482 yalnız Yavuz; Eyice'de OCR'dan okunamadı. hizli yol 16.12: EMRELIC tam metin sinamasi uyusur (denetim/HIZLI-YOL-SONUC-EMRELIC-1216.tsv)."
 },
 {
-  id: "tartisma-gemiler-karadan-1453", tur: "tartisma-meselesi", yayin_adayi: false,
+  id: "tartisma-gemiler-karadan-1453", tur: "tartisma-meselesi",
+  teyit: "TDV-disi tam metin okundu (curl+pdftotext, 16.12): Turan-Altinkaynak: 50-60 gemi, Iznik 1097, Umur Bey, Emecen, Tophane-Kasimpasa; Altan: 21 Nisan gece, 22 Nisan, 70 gemi.",
   baslik: "Gemiler karadan yürüdü: anlatının ayrıntıları nerede ayrışıyor?",
   olay: ["1453-04-22|Gemiler karadan Haliç'e indirildi"],
   kisa: "İstanbul kuşatmasında gemilerin Haliç'e karadan indirilmesi kaynaklarda kabul görür; gemi sayısı, güzergâh ve günü ayrışır.",
   metin: "Osmanlı, Bizans ve Latin kaynakları olayın kendisinde hemfikirdir (Turan ve Altınkaynak 2023). Altan (2017) gemilerin 21 Nisan gecesi indirildiğini, Haliç surlarındaki Bizans nöbetçilerinin 22 Nisan Pazar sabahı gemileri gördüğünü, sayının yaklaşık 70 olduğunu yazar; Turan-Altınkaynak 50-60 gemi der. Güzergâh için yaygın anlatı Tophane-Kasımpaşa'dır; Emecen'e dayanan görüş Beşiktaş koyunun ilerisindeki dere yatağını (Eyüp karşısı) önerir. Aynı çalışma daha önceki örnekleri (İznik 1097, Umur Bey) karşılaştırır. Kritovulos, Dukas ve Tursun Bey doğrudan okunmadı.",
   kesinlik: "kesin",
   kaynak: "Okundu: R. Turan - S. Altınkaynak, İstanbul'un Fethinde Gemilerin Karadan Yürütülmesinin Arka Planı, Gazi Türkiyat 32, 2023, s.1-11 (dergipark.org.tr/en/download/article-file/3097222); E. Altan, İstanbul'un Fethi Sırasında Şehirde Yaşananlar ve Psikolojik Durum, Tarih Dergisi 66, 2017, s.63-76, s.70 (dergipark.org.tr/en/download/article-file/359854). Okunmadı: Kritovulos, Dukas, Tursun Bey, Emecen (aktarım).",
-  ic_not: "duygu: komik/ilginç, şaşkınlık. kesinlik 'kesin' yalnız olayın kendisi içindir; gemi sayısı ve güzergâh tartışmalıdır. Atlas m-009721 1453-04-22 ('Gemiler karadan Haliç'e indirildi'): kaynaklarda indirme 21 Nisan gecesi, görülme 22 Nisan; atlas günü Bizans tarafının gördüğü gündür, gün DEĞİŞTİRİLMEDİ (borç: başlık 'görüldü' ya da 21-22 notu). 22 Nisan 1453 (Jülyen) Pazar'dır (ajan hesabı, Altan'la uyumlu). Gazete ve popüler 'karadan yürütülmedi' iddiaları kaynak değildir. 'II. Mehmed teknoloji transferi yaptı' yorumu Turan-Altınkaynak'ta çıkarımdır, teyit edilmedi."
+  ic_not: "duygu: komik/ilginç, şaşkınlık. kesinlik 'kesin' yalnız olayın kendisi içindir; gemi sayısı ve güzergâh tartışmalıdır. Atlas m-009721 1453-04-22 ('Gemiler karadan Haliç'e indirildi'): kaynaklarda indirme 21 Nisan gecesi, görülme 22 Nisan; atlas günü Bizans tarafının gördüğü gündür, gün DEĞİŞTİRİLMEDİ (borç: başlık 'görüldü' ya da 21-22 notu). 22 Nisan 1453 (Jülyen) Pazar'dır (ajan hesabı, Altan'la uyumlu). Gazete ve popüler 'karadan yürütülmedi' iddiaları kaynak değildir. 'II. Mehmed teknoloji transferi yaptı' yorumu Turan-Altınkaynak'ta çıkarımdır, teyit edilmedi. hizli yol 16.12: EMRELIC tam metin sinamasi uyusur (denetim/HIZLI-YOL-SONUC-EMRELIC-1216.tsv)."
 },
 {
-  id: "tartisma-lale-devri-adi", tur: "tartisma-meselesi", yayin_adayi: false,
+  id: "tartisma-lale-devri-adi", tur: "tartisma-meselesi",
+  teyit: "TDV-disi tam metin okundu (curl+pdftotext, 16.12): Yalcin Celik: Yahya Kemal 1918/1919, Ahmed Refik; Ozlu: 1331 h., Abou-El-Haj/Hamadeh/Erimtan/Faroqhi/Artan, yozlasma.",
   baslik: "'Lale Devri' adı kimin ve neyi anlatıyor?",
   olay: ["1718-07-21|Pasarofça Antlaşması — Mora kazanıldı, Belgrad ve Banat kaybedildi"],
   kisa: "Pasarofça'dan Patrona isyanına uzanan dönem 'Lale Devri' diye anılır; adın kökeni ve dönemin 'israf' ya da 'erken modernleşme' okunması tartışılır.",
   metin: "Yalçın Çelik (2011) dönemin bu isimle ilk olarak Yahya Kemal ile anıldığını, Ahmed Refik'in kitabıyla literatüre yerleştiğini yazar. Özlü (2021) ise Refik'in kitabını '1331 h. [1915]' tarihli verir; bu tarih tutarsızdır (1331 h. 1915 değildir), isim önceliği bu yüzden kesin değildir. Özlü, son yıllardaki çalışmaları (Abou-El-Haj, Hamadeh, Erimtan, Faroqhi) dönemi 'erken modern tarihin bir parçası' sayan revizyonist okuma olarak sınıflar; terimin Cumhuriyet'te 'yozlaşma' ile özdeşleştiğini yazar. Harcama bulgusu (Artan'ın hanedan inşaat giderlerinin arttığı yönünde) yalnız öğrenci yazarların derlemesi üzerinden aktarılır.",
   kesinlik: "tartismali",
   kaynak: "Okundu: N. Özlü, Mimarlık Tarih Yazımında 'Lale Devri', Megaron 16/1, 2021, s.39-52 (jag.journalagent.com/megaron/pdfs/MEGARON_16_1_39_52.pdf); S. D. Yalçın Çelik, Eski Şiirin Rüzgârıyle'de Lâle Devri ve Dönemin Ruhu, A.Ü. DTCF Türkoloji Dergisi 18/1, 2011, s.135-159, s.139 (dergipark.org.tr/en/download/article-file/649006); R. Dobra vd., SKAD 10/21, 2024, s.221-239 (öğrenci yazarlar, düşük ağırlık). Okunmadı: Erimtan 2008, Hamadeh, Artan, Karahasanoğlu.",
-  ic_not: "duygu: komik/ilginç, tartışmalı. ATLAS'TA LALE DEVRİ MADDESİ YOK; kart dönem başına bağlandı (Pasarofça, Özlü: dönemin sınırı). Yahya Kemal metinleri 7 ve 14 Mart 1918, 1 Nisan 1919 (Yalçın Çelik dn.2-6). ÇELİŞKİ ADAYI: 'ilk Yahya Kemal' ↔ Refik'in kitabı daha eski olabilir (yılı çözülmedi). Terim Batılılaşma övgüsü ya da yozlaşma anlatısı için ideolojik kullanılmıştır (Özlü)."
+  ic_not: "duygu: komik/ilginç, tartışmalı. ATLAS'TA LALE DEVRİ MADDESİ YOK; kart dönem başına bağlandı (Pasarofça, Özlü: dönemin sınırı). Yahya Kemal metinleri 7 ve 14 Mart 1918, 1 Nisan 1919 (Yalçın Çelik dn.2-6). ÇELİŞKİ ADAYI: 'ilk Yahya Kemal' ↔ Refik'in kitabı daha eski olabilir (yılı çözülmedi). Terim Batılılaşma övgüsü ya da yozlaşma anlatısı için ideolojik kullanılmıştır (Özlü). hizli yol 16.12: EMRELIC tam metin sinamasi uyusur (denetim/HIZLI-YOL-SONUC-EMRELIC-1216.tsv)."
 },
 {
   id: "tartisma-devsirme-zorunlu-mu", tur: "tartisma-meselesi", yayin_adayi: false,
@@ -66,14 +69,15 @@ window.EKOKUMA_TARTISMA_1215B = [
   ic_not: "duygu: üzüntü, tartışmalı. Atlas m-009375 'Devşirme sisteminin fiilen uygulanmaya başlaması' 1421-06-01: okunan iki kaynakta bu gün/yıl için dayanak YOK (Yılmaz yalnız 1603-4 Bursa kaydını verir): BORÇ, başlangıç tarihi hakemi. Bursa'da turnacıbaşı Ekim 1603'te şehre girdi, 1603-4 kaydı 530 çocuk (Yılmaz s.901, ~919)."
 },
 {
-  id: "tartisma-sefarad-daveti-1492", tur: "tartisma-meselesi", yayin_adayi: false,
+  id: "tartisma-sefarad-daveti-1492", tur: "tartisma-meselesi",
+  teyit: "TDV-disi tam metin okundu (curl+pdftotext, 16.12): Sonyel: decree + gemi, Franco/Feigl/Lewis, Capsali; Ogur: veri yok, 200-500 bin, 2 Ocak. Atlas 1 Agustos gunu kaynakta yok (kart zaten belirtiyor).",
   baslik: "II. Bayezid Sefarad Yahudilerini 'davet' etti mi?",
   olay: ["1492-08-01|İspanya'dan sürülen Sefarad Yahudilerinin Osmanlı'ya kabulü"],
   kisa: "İspanya'dan sürülen Yahudilerin Osmanlı'ya kabulü kesindir; 'Bayezid davet etti, gemi ve ferman gönderdi' anlatısı ise ikincil kaynaklara dayanır.",
   metin: "Sonyel (1992) Bayezid'in Yahudilere iyi muamele edilmesini emreden bir ferman çıkardığını ve göçü hızlandırmak için gemi gönderdiğini yazar; bu bilgi Franco (1897), Feigl (1986) ve Lewis'e dayanır ve çalışma savunmacı bir tondadır. 'İspanya kralını akılsız' bulduğu sözü Sonyel, Capsali'ye ait olduğunu, Bayezid'e atfının yanlış olduğunu belirtir. Oğur (2023) kabulün devlet dininin gerekleri, padişahın şahsî duygusu ve pragmatizm arasındaki nedenlerle açıklanabileceğini, resmî bir davetin siyasî elit düzeyindeki etkisine dair 'veri bulunamadığını' yazar. Okunan hiçbir kaynakta davet ya da ferman günü yoktur. Yahudi nüfusu için 200-500 bin gibi geniş aralıklar verilir.",
   kesinlik: "tartismali",
   kaynak: "Okundu: S. R. Sonyel, The Fifth Centenary of the First Jewish Migrations to the Ottoman Empire, Belleten, 1992, s.207- (belleten.gov.tr/tam-metin-pdf/2217/eng); F. Oğur, Osmanlı İmparatorluğu'nun Endülüs Yahudilerini Kabul Etme Nedenlerine Dair İnceleme, International Journal of Cultural and Social Studies 9/1, 2023, s.46-60, s.52-53 (dergipark.org.tr/en/download/article-file/3034311). Okunmadı: Shaw, Lewis, Hacker, Epstein (doğrudan).",
-  ic_not: "duygu: komik/ilginç, tartışmalı. Atlas m-010226 'Sefarad Yahudilerinin kabulü' t:1492-08-01: okunan kaynaklarda 1 Ağustos 1492 günü YOK (Granada 2 Ocak 1492 Oğur'da; Elhamra fermanı günü okunan iki makalede yok): gün 'yıl teyitli, gün teyitsiz' notuna adaydır, DEĞİŞTİRİLMEDİ. Birincil davet belgesi okunmadı. Sonyel Türk diplomat-tarihçi, savunmacı; Feigl (A Myth of Terror) güvenilirliği tartışmalıdır."
+  ic_not: "duygu: komik/ilginç, tartışmalı. Atlas m-010226 'Sefarad Yahudilerinin kabulü' t:1492-08-01: okunan kaynaklarda 1 Ağustos 1492 günü YOK (Granada 2 Ocak 1492 Oğur'da; Elhamra fermanı günü okunan iki makalede yok): gün 'yıl teyitli, gün teyitsiz' notuna adaydır, DEĞİŞTİRİLMEDİ. Birincil davet belgesi okunmadı. Sonyel Türk diplomat-tarihçi, savunmacı; Feigl (A Myth of Terror) güvenilirliği tartışmalıdır. hizli yol 16.12: EMRELIC tam metin sinamasi uyusur (denetim/HIZLI-YOL-SONUC-EMRELIC-1216.tsv)."
 },
 {
   id: "tartisma-kapitulasyon-1536", tur: "tartisma-meselesi", yayin_adayi: false,
@@ -96,14 +100,15 @@ window.EKOKUMA_TARTISMA_1215B = [
   ic_not: "duygu: skandal, öfke. Atlas m-016297 'Midhat Paşa'nın Tâif zindanında öldürülmesi' 1884-05-08: başlık 'öldürülmesi' diyerek hüküm içerir; kaynak yalnız Gediktaş 2024 tezi (tek ikincil, edebiyat tezi): ölüm gecesi 7/8 Mayıs 1884; ikinci akademik kaynakla teyit yok. BORÇ: başlık tarafsızlaştırma ('Midhat Paşa Taif'te öldü; koşulları tartışmalı') ve gün teyidi. 1881 yargılama için atlasta madde yok: önerilen 30 Haziran 1881 hüküm. Mahkemenin başlangıç günü okunamadı. Abdülhamid karşıtı/yanlısı anlatılar etkilidir; Aydemir-Yerdemir mahkemeyi arka plan olarak verir (edebî makale)."
 },
 {
-  id: "tartisma-duyun-i-umumiye-1881", tur: "tartisma-meselesi", yayin_adayi: false,
+  id: "tartisma-duyun-i-umumiye-1881", tur: "tartisma-meselesi",
+  teyit: "TDV-disi tam metin okundu (curl+pdftotext, 16.12): Ciftci: 28 Muharrem 1299 (20 Aralik), yedi uyeli kurul, ozel sirket gibi (Kazgan), ipek osru; Hatipler: egemenlik/himaye, IMF karsilastirmasi.",
   baslik: "Düyûn-ı Umûmiyye: mali düzen mi, egemenlik kaybı mı?",
   olay: ["1881-12-20|Muharrem Kararnâmesi ve Düyûn-ı Umûmiyye İdaresi'nin kuruluşu"],
   kisa: "Muharrem Kararnâmesi'yle kurulan idarenin niteliği, 'mali yeniden yapılandırma' ile 'egemenlik haklarının sona ermesi' arasında okunur.",
   metin: "Kararname 20 Aralık 1881'de (28 Muharrem 1299) yayımlandı; iki okunan makale bu günde birleşir. Çiftçi (2012), yedi üyeli kurulun alacaklılarla yapılmış bir mutabakat olduğunu, idarenin devlet temsilcisi değil 'düpedüz özel bir şirket gibi' çalıştığını (Kazgan'a atıfla) ve ipek öşrü örneğinde üretimi canlandırdığını anlatır. Hatipler (2013) ise bu düzenin 'egemenlik haklarının devri ve himaye' anlamına geldiğini, sonunda 'egemenlik haklarının sona ermesiyle sonuçlandığını' yazar. İki kaynak yorumda iki uca düşer; Hatipler'in metni IMF karşılaştırmalı bir deneme yazısıdır, tarih monografisi değildir.",
   kesinlik: "tartismali",
   kaynak: "Okundu: C. Çiftçi, Hudâvendigâr Vilayetinde İpekböcekçiliğinin Canlandırılmasında Düyûn-ı Umumiyye İdâresi'nin Rolü, Belleten 76/277, 2012, s.905-950, s.908 (belleten.gov.tr/tam-metin-pdf/2686/tur); M. Hatipler, Uluslararası Para Fonu'nun Türkiye'nin Duyun-u Umumiye'si Ol(a)mayışının Nedenleri, Bilgi 27, 2013, s.121-145 (dergipark.org.tr/tr/download/article-file/301289). Okunmadı: Blaisdell, Pamuk, Birdal, Clay.",
-  ic_not: "duygu: öfke, tartışmalı. Atlas m-016237 1881-12-20 iki kaynakla UYUMLU (çift teyit: 28 Muharrem 1299 = 20 Aralık 1881). İdeolojik uyarı: 'egemenlik kaybı' anlatısı milliyetçi-iktisat geleneğindedir; Çiftçi'nin mali düzen vurgusu ipek bağlamındadır."
+  ic_not: "duygu: öfke, tartışmalı. Atlas m-016237 1881-12-20 iki kaynakla UYUMLU (çift teyit: 28 Muharrem 1299 = 20 Aralık 1881). İdeolojik uyarı: 'egemenlik kaybı' anlatısı milliyetçi-iktisat geleneğindedir; Çiftçi'nin mali düzen vurgusu ipek bağlamındadır. hizli yol 16.12: EMRELIC tam metin sinamasi uyusur (denetim/HIZLI-YOL-SONUC-EMRELIC-1216.tsv)."
 },
 {
   id: "tartisma-31-mart-vakasi-1909", tur: "tartisma-meselesi", yayin_adayi: false,
@@ -116,13 +121,14 @@ window.EKOKUMA_TARTISMA_1215B = [
   ic_not: "duygu: skandal, tartışmalı. Atlas m-016755 1909-04-13 iki kaynakla UYUMLU. Hasan Fehmi'nin cenazesi 8 Nisan 1909 (Taş, Akşin'e atıfla), Hareket Ordusu'nun dönüşü 27 Nisan (Bengi'ye atıfla): ikincil, doğrulanmadı. Taş-Yetişgin bir derlemedir (özgün araştırma değil); 'irtica' etiketi İttihatçı/Cumhuriyet anlatısının, karşı anlatı (Ahrar/İslamcı çevre) farklıdır. Dergi adı/yılı Önal makalesinde PDF'ten okunamadı."
 },
 {
-  id: "tartisma-karantina-1838", tur: "tartisma-meselesi", yayin_adayi: false,
+  id: "tartisma-karantina-1838", tur: "tartisma-meselesi",
+  teyit: "TDV-disi tam metin okundu (curl+pdftotext, 16.12): Sariyildiz: kolera 1831-Istanbul, Canakkale 1835 (5 Nisan), 1838 Meclis, rical/ulema; Ayar-Kilic: kaderci degil pragmatik, sarkiyatci yaklasim. Panzac/Varlik/Lowry okunmadi (kart zaten belirtiyor).",
   baslik: "Osmanlı karantinayı neden geç ve itirazla kabul etti?",
   olay: [],
   kisa: "Karantina uygulamasına gösterilen direncin 'kaderci' bir tavırdan mı, pragmatik kaygılardan mı geldiği akademik literatürde tartışılır.",
   metin: "Karantina tedbirleri 1831'de İstanbul'a ulaşan kolera, 1835'te Çanakkale ve 1838'de II. Mahmud'un emriyle kurulan Karantina Meclisi (Meclis-i Tahaffuz) ile sistemleşti; Sarıyıldız (1994) padişahın karantinanın 'şer'î tarafının' ulema ve ricalden oluşan bir mecliste müzakere edilmesini istediğini yazar. Muhalefetin ağırlıkla çıkar ve 'dinî istismar' kaynaklı olduğu görüşünü de aktarır. Ayar ve Kılıç (2017) ise karantinaya itirazın kadercilikle değil pragmatik kaygılarla açıklanabileceğini söyler, 'kaderci Doğu' tespitini şarkiyatçı bir yakıştırma sayar ve şüphe uyandırıcı bulur; karantinanın 1840'lardan itibaren vebanın sönmesinde etkili olduğunu yazar. Panzac, Varlık ve Lowry'nin metinleri okunmadı. Kart hastalık ayrıntısı vermez.",
   kesinlik: "tartismali",
   kaynak: "Okundu: G. Sarıyıldız, Karantina Meclisi'nin Kuruluşu ve Faaliyetleri, Belleten 58/222, 1994, s.329-376 (belleten.gov.tr/tam-metin-pdf/2303/tur); M. Ayar - Y. Kılıç, Osmanlı'da Vebanın Sona Erişine Dair Bir Değerlendirme, Türk Dünyası İncelemeleri Dergisi 17/2, 2017, s.163-181 (dergipark.org.tr/en/download/article-file/386822). Okunmadı: Panzac, Varlık 2015, Yıldırım, Demirci, Lowry.",
-  ic_not: "duygu: tiksinti, üzüntü, tartışmalı. ATLAS'TA KARANTİNA/MECLİS-İ TAHAFFUZ MADDESİ YOK (olay:[]): önerilen madde 1838 (yıl hassasiyeti, YYYY-01-01 + 'gün teyitsiz'; iki kaynak da yalnız 1838 der, gün OKUNAMADI), ek: 5 Nisan 1835 Çanakkale karantinası (Sarıyıldız). İdeolojik uyarı: Oryantalist 'kaderci Doğu' anlatısı ve ona karşı savunmacı tepki; Sarıyıldız'ın 'dinî istismar' ifadesi Tanzimat-seküler bakıştır."
+  ic_not: "duygu: tiksinti, üzüntü, tartışmalı. ATLAS'TA KARANTİNA/MECLİS-İ TAHAFFUZ MADDESİ YOK (olay:[]): önerilen madde 1838 (yıl hassasiyeti, YYYY-01-01 + 'gün teyitsiz'; iki kaynak da yalnız 1838 der, gün OKUNAMADI), ek: 5 Nisan 1835 Çanakkale karantinası (Sarıyıldız). İdeolojik uyarı: Oryantalist 'kaderci Doğu' anlatısı ve ona karşı savunmacı tepki; Sarıyıldız'ın 'dinî istismar' ifadesi Tanzimat-seküler bakıştır. hizli yol 16.12: EMRELIC tam metin sinamasi uyusur (denetim/HIZLI-YOL-SONUC-EMRELIC-1216.tsv)."
 }
 ];
