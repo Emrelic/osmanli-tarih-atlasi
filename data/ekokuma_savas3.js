@@ -551,6 +551,7 @@ window.EKOKUMA_SAVAS3 = [
 
 // ── 27 · 1485-1491 Osmanlı-Memlük savaşı ────────────────────────────────
 { id:"savas-osmanli-memluk-1485", tur:"savas-hikayesi",
+  teyit:"TDV bayezid-ii + hersekzade-ahmed-pasa tam metin okundu (Chrome, 16.12): KISMI — 1485 baslangic, alti yil, kesin zafer yok, 1491 baris, Cukurova/Dulkadir ustunluk yarisi, Hersekzade 1486 serdar-yaralanip esir-bir yil Kahire, 1488 Adana Memluklere geri gecti: uyusur. Fark: 'iki sadrazam adayi esir dustu' ifadesinin ikinci kisisi bu iki maddede dogrulanmadi (yalniz Hersekzade esir).",
   baslik:"Osmanlı-Memlük Savaşı (1485-1491)",
   kisa:"Çukurova ve Dulkadır toprağı üzerindeki nüfuz yarışı altı yıllık bir savaşa döndü; iki sadrazam adayı esir düştü, kimse kesin zafer kazanamadı.",
   tarih_metin:"1485 (başlangıç) · 1486 (Hersekzâde'nin esareti) · 1488 (Ayas ve Adana) · 896 / 1491 (barış)",

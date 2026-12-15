@@ -55,6 +55,7 @@
 window.EKOKUMA_KOLEMEN = [
 
 { id:"kolemen-beyleri-kimdir", tur:"kimdir",
+  teyit:"TDV memlukler + ibrahim-bey tam metin okundu (Chrome, 16.12): UYUSUR — kolemen asker tanimi, kole pazari, 29 Zilhicce 922/23 Ocak 1517 Ridaniye, Tomanbay, 1738 yirmi dort Kolemen emiri (Ibrahim Bey). OKUNMADI: TDV misir maddesi alintilari ve kartin 1811-03-01/1821-01-04 tarihleri.",
   olay:["1811-03-01|Kölemen","1821-01-04|Dongola"],
   baslik:"Kölemen beyleri kimdi — 1517'de yıkılan bir devletin beyleri Mısır'ı üç yüzyıl daha nasıl yönetti?",
   kisa:"\"Kölemen bey\" bir hânedan değil bir meslektir: köle pazarından alınıp asker yetiştirilen, sonra sancak beyliğine oturan adam. Devletleri 1517'de yıkıldı, sınıfları yıkılmadı — 1738'de Mısır'ı yöneten yirmi dört emîrden biri hâlâ bir Kölemen beyiydi. 1 Mart 1811 o sınıfın siyasî sonudur, fizikî sonu değil.",

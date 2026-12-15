@@ -241,6 +241,7 @@ window.EKOKUMA_ANTLASMA4 = [
 
 // ── 1491 OSMANLI-MEMLÜK BARIŞI ─────────────────────────────────────────────
 { id:"antlasma4-memluk-1491", tur:"sebep-sonuc",
+  teyit:"TDV kayitbay + bayezid-ii tam metin okundu (Chrome, 16.12): UYUSUR — on bes yil sureli baris 896/1491, Tunus Hafsi sultani araciligi, Adana-Tarsus Haremeyn evkafi gerekcesiyle Memluklere birakildi, Kayitbay ertesi yil Nasrilerin yardim talepleri. KISMI: Karaman uzerindeki politika cumlesi bayezid-ii maddesinde Karaman ile degil Cukurova ve Dulkadir ile gecer. Gun/ay (1491-05-01) iki maddede de yok.",
   baslik:"Osmanlı-Memlük barışı (1491)",
   kisa:"Altı yıl Çukurova'da el değiştiren kaleler kimseye kesin zafer vermedi; Tunus sultanının aracılığıyla yapılan barış, Adana ve Tarsus'u Mekke-Medine vakfı sayıp Memlüklere bıraktı.",
   sebep:{ b:"Çukurova ve Dulkadıroğulları üzerinde nüfuz yarışı ile Memlüklerin Cem Sultan'ı desteklemesi", t:"1485" },
