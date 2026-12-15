@@ -57,6 +57,11 @@ araştırılmasın.** Borç defterinin (`BORC-DEFTERI.md`) kardeşidir; Emre'den
 | Ç28 | 10.12 | UMIT 9 ARALIK (celiski-hakem-1210 @7979f2904) | Hakem partisi 1: 10 aday | Ayrıntı denetim/CELISKI-HAKEM-1210.md. Hakem sonucu 4: Ridâniye 22 Ocak (hicrî çeviri farkı) · Baykara ölümü 5 Mayıs 1506 · Şâhruh 12 Mart 1447 · Pânîpet 20 Nisan 1526. Teyitsiz 6 (TDV günü kalır). | — | UYARI Pânîpet: 20 Nisan'ın dayanağı TDV + Bâbürnâme, modern ikinci kaynak yok, Şahin 2023 21 Nisan diyor → KASA teyidi ister, VERİYE UYGULANMAZ. TDV 403 (8 sayfa), Iranica 403, Runciman III/Setton II OKUNMADI | 4 sonuç çıktı (uygulama beklemede), 6 hakem bekliyor |
 | Ç27 | 10.12 | EMRELIC 9 ARALIK (roma-R1R2-1210 @59a459edc) | Principatus imparator doğum/ölüm tarihleri | Galba doğum yılı MÖ 5 ↔ MÖ 3; Titus doğumu, Nerva doğum+ölüm günü, Otho ölüm günü kaynaklarda çelişik/yaklaşık (kartlarda ic_not'ta) | ayrıntı kartlarda | hakem açılmadı | Hakem bekliyor |
 | Ç26 | 10.12 | UMIT 9 ARALIK (roma-R5b-1210) | I. Geoffroi'nin ölümü | 1218 ↔ 1228/1231 | 1218 ↔ 1228/31 | teyit çıkmadı | Hakem bekliyor |
+| Ç35 | 15.12 | HAVVA 14 ARALIK (ekokuma-havva-bant-1215 @d89d1b346) | Rüknüddevle/Büveyhî olayı 0967 | Iranica 8 Nisan 967 ↔ atlas 0967-04-01 | 0967-04-01 ↔ 967-04-08 | hakem açılmadı | Hakem bekliyor |
+| Ç36 | 15.12 | HAVVA 14 ARALIK (ekokuma-havva-bant-1215 @d89d1b346) | Tolunoğulları olayı 0747 | TDV Haziran 747 ↔ atlas 0747-01-01 | 0747-01-01 ↔ 747-06 | hakem açılmadı | Hakem bekliyor |
+| Ç37 | 15.12 | HAVVA 14 ARALIK (ekokuma-havva-bant-1215 @d89d1b346) | Abbâsî geçişi 0750 | TDV Ağustos 750 ↔ atlas 0750-01-01 | 0750-01-01 ↔ 750-08 | hakem açılmadı | Hakem bekliyor |
+| Ç38 | 15.12 | HAVVA 14 ARALIK (ekokuma-havva-bant-1215 @d89d1b346) | Büveyhî olayı 0983-03-26 | Iranica Şevvâl 372 / Mart 983 ifadesi kendi içinde tutarsız | Şevvâl 372 ↔ Mart 983 | hakem açılmadı | Hakem bekliyor |
+| Ç39 | 15.12 | HAVVA 14 ARALIK (ekokuma-havva-bant-1215 @d89d1b346) | Salbai antlaşması 1782 | Aitchison c.VI içindekiler 17 Mart 1782 (OCR şüphesi) ↔ atlas 1782-05-17 | 03-17 ↔ 05-17 | hakem açılmadı | Hakem bekliyor |
 
 ## Kapalı çelişkiler (hakem sonucu çıktı — tekrar araştırılmaz)
 
