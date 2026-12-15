@@ -14268,7 +14268,7 @@ var _EKOKUMA_DOSYA_ADLARI = [
   "ekokuma_onem_memluk_1214", "ekokuma_onem_mogol_ilhanli_1214",
   // UMIT tür pilotları (15 Aralık 2026): seyahat-ani 10 kart, kabile-halk 9 kart — hepsi gizli.
   "ekokuma_seyahat_1215", "ekokuma_kabile_1215", "ekokuma_kavram_lab_1215",
-  "ekokuma_tartisma_1215"
+  "ekokuma_tartisma_1215", "ekokuma_kavram_lab_1215b"
 ];
 // 🔴🔴 13 Eylül 2026 — SONSUZ ÖZ-ÖZYİNELEME (D029, canlı tarayıcıda
 // yakalandı, "Maximum call stack size exceeded"). ESKİ HÂLİ: `deneniyor`
