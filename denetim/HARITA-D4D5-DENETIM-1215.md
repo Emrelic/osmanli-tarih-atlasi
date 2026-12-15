@@ -40,3 +40,9 @@ Uyumlu (doğrulama amaçlı): Kuveyt 1961-06-19, Ruanda/Burundi 1962-07-01, Ceza
 
 ## 4. Sonraki adım önerisi
 MAC'ten ad eşleme tablosu gelince: bu dilimin 52 olayı için hat/künye yazılır; yukarıdaki 6 madde kaynak okunduktan sonra veriye girer. Kaynak okuma için TDV'ye Chrome gerekir (yalnız bu bilgisayar).
+
+## 5. TDV okuması (15.12, Chrome, bu bilgisayar) — Singapur, Maldivler, Kamerun, Arap-İsrail
+- **Singapur:** TDV «Singapur» (islamansiklopedisi.org.tr/singapur, okundu): «1963'te Malezya Federasyonu bünyesinde bağımsızlığını kazandı; 9 Ağustos 1965'te federasyondan ayrılarak tamamen bağımsız bir devlet oldu.» Gün TDV'de var: **1965-08-09**. Çift teyit için ikinci bağımsız akademik kaynak (Singapore Independence Act 1965 / Separation Agreement metni) **okunmadı**; madde tek kaynakla `yayin_adayi:false` benzeri işaretle yazılabilir, yazılmadı (veri dosyasına dokunmuyoruz, 1-2 günlük bayat dalda).
+- **Maldivler:** TDV «Maldivler» (okundu): «Temmuz 1965'te İngiltere'den tam bağımsız hale gelen Maldivler'de 1968 yılında yapılan referandumla cumhuriyet yeniden ilân edildi.» TDV yalnız ay veriyor (Temmuz 1965); gün (26 Temmuz) TDV'de yok, ikinci kaynak okunmadı ⇒ gün yazılamaz, ay hassasiyeti (1965-07-01 + beyan) geçerli.
+- **Kuzey Kamerun (1961):** TDV «Kamerun» yalnız ilk sayfa parçası okundu: «…İngiliz Kamerunu'nda da bir halk oylaması yapıldı (Şubat 1961) ve kuzeyde (…» — katılış günü TDV parçasında görünmedi; devamı okunamadı (aşağı bak).
+- **Altı Gün Savaşı bölge günleri:** TDV «Arap-İsrail Savaşları», «İsrail», «Golan», «Sina», «Kudüs» sayfaları **okunamadı**: TDV bu bilgisayardan Cloudflare doğrulaması ve 403 verdi (art arda çekim sonrası). Engel aşılmadı (Engel aşma yasağı); **okunmadı** olarak borca yazıldı.
