@@ -14254,7 +14254,12 @@ var _EKOKUMA_DOSYA_ADLARI = [
   // 🆕 14 Aralık 2026 — savaş kartları (pilot, D1, D2): 179 kartın hepsi yayin_adayi:false, süzgeçle gizli (C-SV-1214-1).
   "ekokuma_savas_1214", "ekokuma_savas_d1_1214", "ekokuma_savas_d2_1214",
   // 🆕 14 Aralık 2026 — Bizans / Latin Doğu / Bulgar önem dalgası: 10 kart, 5 açık, 5 gizli (D-ONEM-BIZANS-1214-1).
-  "ekokuma_onem_bizans_1214"
+  "ekokuma_onem_bizans_1214",
+  // 🆕 15 Aralık 2026 — devlet kartı kampanyası MAC-1 / MAC-2 (yayin_adayi:false kartlar gizli kalır).
+  "ekokuma_mac1_devlet_1215",
+  "ekokuma_mac2_devlet_A_1215", "ekokuma_mac2_devlet_B_1215", "ekokuma_mac2_devlet_C_1215",
+  "ekokuma_mac2_devlet_D_1215", "ekokuma_mac2_devlet_E_1215", "ekokuma_mac2_devlet_F_1215",
+  "ekokuma_mac2_devlet_G_1215", "ekokuma_mac2_devlet_H_1215", "ekokuma_mac2_devlet_I_1215"
 ];
 // 🔴🔴 13 Eylül 2026 — SONSUZ ÖZ-ÖZYİNELEME (D029, canlı tarayıcıda
 // yakalandı, "Maximum call stack size exceeded"). ESKİ HÂLİ: `deneniyor`
