@@ -11,16 +11,16 @@ dilim	gun	gwcode	cshapes_ulke	tur	fark_km2	esleme_durum	atlas_anahtar	kunye_canl
 1886-1895	1889-01-01	552	Zimbabwe (Rhodesia)	olusum		ELLE	ingiliz-guney-rodezya		E	10	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
 1886-1895	1889-01-10	437	Cote D'Ivoire	olusum		BOS			E	11	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
 1886-1895	1889-05-02	530	Ethiopia	sinir-degisimi	14140	ELLE	habesistan	habesistan	E	3	0	0	hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
-1886-1895	1889-05-02	531	Eritrea	sinir-degisimi	101867	BOS			E	3	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
-1886-1895	1889-08-10	420	Gambia	olusum		BOS			E	2	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
+1886-1895	1889-05-02	531	Eritrea	sinir-degisimi	101867	ELLE-KUNYE	italyan-eritre		E	3	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
+1886-1895	1889-08-10	420	Gambia	olusum		ELLE-KUNYE	gambiya-kolonisi|ingiliz-gambiya	gambiya-kolonisi|ingiliz-gambiya	E	2	0	0	hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
 1886-1895	1889-08-10	451	Sierra Leone	sinir-degisimi	10723	YAKIN	futa-callon|portekiz-gine|liberya	futa-callon|liberya|portekiz-gine	E	2	1	0	hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
 1886-1895	1889-11-19	5200	Italian Somaliland	olusum		YAKIN	somali	somali	E	3	0	0	hat-kirilmasi	gerekli	belirsiz	bolge kurali yok
-1886-1895	1890-07-01	511	Zanzibar	olusum		BOS			H	0	0	0	madde,kunye,hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
-1886-1895	1890-07-01	571	Botswana	sinir-degisimi	268137	BOS			H	0	0	0	madde,kunye,hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
+1886-1895	1890-07-01	511	Zanzibar	olusum		ELLE	umman-zengibar	umman-zengibar	H	0	0	0	madde,hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
+1886-1895	1890-07-01	571	Botswana	sinir-degisimi	268137	ELLE-KUNYE	ingiliz-becuanaland	ingiliz-becuanaland	H	0	1	1	madde	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
 1886-1895	1890-08-20	540	Angola	sinir-degisimi	627627	ELLE	portekiz-angola	portekiz-angola	E	2	1	0	hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
 1886-1895	1891-01-01	510	Tanzania (Tanganyika)	olusum		ELLE	alman-dogu-afrikasi	alman-dogu-afrikasi	E	9	0	0	hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
 1886-1895	1891-03-24	501	Kenya	sinir-degisimi	571831	BOS			E	4	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
-1886-1895	1891-06-10	553	Malawi	olusum		BOS			E	4	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
+1886-1895	1891-06-10	553	Malawi	olusum		ELLE-KUNYE	ingiliz-nyasaland	ingiliz-nyasaland	E	4	0	0	hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
 1886-1895	1891-06-11	490	Congo, Democratic Republic of (Zaire)	sinir-degisimi	209666	ELLE	kongo-serbest-devleti	kongo-serbest-devleti	E	4	0	0	hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
 1886-1895	1891-06-11	540	Angola	sinir-degisimi	307155	ELLE	portekiz-angola	portekiz-angola	E	4	1	0	hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
 1886-1895	1891-06-11	541	Mozambique	sinir-degisimi	152454	ELLE	portekiz-mozambik	portekiz-mozambik	E	4	1	1	-	gerekmez	-	-
@@ -28,23 +28,23 @@ dilim	gun	gwcode	cshapes_ulke	tur	fark_km2	esleme_durum	atlas_anahtar	kunye_canl
 1886-1895	1892-03-08	696	United Arab Emirates	olusum		ELLE	trucial-states	trucial-states	H	0	0	0	madde,hat-kirilmasi	gerekli	okunabilir-Chrome	TDV (WebFetch/curl 403; yalniz Emre Chrome) + DergiPark/TTK (acik)
 1886-1895	1893-03-15	940	Solomon Islands	olusum		BOS			E	1	0	0	kunye,hat-kirilmasi	gerekli	belirsiz	birincil nesir aranmadi
 1886-1895	1893-10-03	800	Thailand	sinir-degisimi	174273	ELLE	siyam-chakri	siyam-chakri	E	2	8	5	-	gerekmez	-	-
-1886-1895	1893-10-03	812	Laos	olusum		BOS			E	2	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-acik	Aitchison, Treaties, Engagements and Sanads (archive.org) + antlasma metinleri
+1886-1895	1893-10-03	812	Laos	olusum		ELLE	fransiz-cinhindi	fransiz-cinhindi	E	2	6	5	-	gerekmez	-	-
 1886-1895	1893-10-03	815	Vietnam (Annam/Cochin China/Tonkin)	sinir-degisimi	55631	ELLE	fransiz-cinhindi	fransiz-cinhindi	E	2	6	5	-	gerekmez	-	-
 1886-1895	1893-11-12	700	Afghanistan	sinir-degisimi	167083	ELLE	afganistan	afganistan	E	2	4	1	-	gerekmez	-	-
 1886-1895	1893-11-12	750	India	sinir-degisimi	167083	ELLE	ingiliz-hindistani	ingiliz-burma|ingiliz-hindistani	E	2	7	1	-	gerekmez	-	-
 1886-1895	1894-01-01	438	Guinea	olusum		ELLE	fransiz-bati-afrika		E	7	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
 1886-1895	1894-06-08	500	Uganda	olusum		ELLE	ingiliz-uganda-himayesi		E	5	0	0	kunye-gun-farki,hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
-1886-1895	1894-06-08	501	Kenya	sinir-degisimi	381359	BOS			E	5	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
+1886-1895	1894-06-08	501	Kenya	sinir-degisimi	381359	ELLE-KUNYE	ingiliz-kenya-kolonisi		E	5	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
 1886-1895	1894-08-14	490	Congo, Democratic Republic of (Zaire)	sinir-degisimi	159500	ELLE	kongo-serbest-devleti	kongo-serbest-devleti	E	3	0	0	hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
 1886-1895	1895-01-01	434	Benin	olusum		BOS			E	7	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
 1886-1895	1895-02-21	572	Swaziland (Eswatini)	olusum		ELLE	svazi	svazi	E	4	0	0	hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
-1886-1895	1895-04-17	710	China	sinir-degisimi	35990	BOS			E	4	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-acik	Aitchison, Treaties, Engagements and Sanads (archive.org) + antlasma metinleri
+1886-1895	1895-04-17	710	China	sinir-degisimi	35990	ELLE	qing-hanedani	qing-halha-aymaklari|qing-hanedani	E	4	13	2	-	gerekmez	-	-
 1886-1895	1895-04-17	713	Taiwan	olusum		ELLE	japon-tayvani|cin-cumhuriyeti	japon-tayvani	E	4	0	0	hat-kirilmasi	gerekli	okunabilir-acik	Aitchison, Treaties, Engagements and Sanads (archive.org) + antlasma metinleri
 1886-1895	1895-04-23	562	Natal	sinir-degisimi	28715	YAKIN	svazi|ingiliz-svaziland|oranj	oranj|svazi	E	5	0	0	hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
 1886-1895	1895-06-16	430	French West Africa	olusum		BOS			E	3	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
 1886-1895	1895-11-15	5612	British Bechuanaland	bitis		YAKIN	oranj|transvaal	oranj|transvaal	E	3	0	0	hat-kirilmasi	gerekli	belirsiz	bolge kurali yok
-1886-1895	1895-11-16	561	Cape Colony	sinir-degisimi	115300	BOS			E	3	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
-1886-1895	1895-11-16	571	Botswana	sinir-degisimi	54977	BOS			E	3	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
+1886-1895	1895-11-16	561	Cape Colony	sinir-degisimi	115300	ELLE-KUNYE	cape-ingiliz	cape-ingiliz	E	3	0	0	hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
+1886-1895	1895-11-16	571	Botswana	sinir-degisimi	54977	ELLE-KUNYE	ingiliz-becuanaland	ingiliz-becuanaland	E	3	1	0	hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
 1896-1905	1896-06-30	8203	Pahang	bitis		YAKIN	ingiliz-malaya|cohor-sultanligi|malay-sultanliklari	cohor-sultanligi|ingiliz-malaya|malay-sultanliklari	E	2	0	0	hat-kirilmasi	gerekli	okunabilir-acik	Aitchison, Treaties, Engagements and Sanads (archive.org) + antlasma metinleri
 1896-1905	1896-07-01	821	Federated Malay States	olusum		YAKIN	fed-malay-devletleri|ingiliz-malaya|cohor-sultanligi	cohor-sultanligi|fed-malay-devletleri|ingiliz-malaya	E	2	0	0	hat-kirilmasi	gerekli	okunabilir-acik	Aitchison, Treaties, Engagements and Sanads (archive.org) + antlasma metinleri
 1896-1905	1897-05-14	530	Ethiopia	sinir-degisimi	673369	ELLE	habesistan	habesistan	E	6	2	2	-	gerekmez	-	-
@@ -57,7 +57,7 @@ dilim	gun	gwcode	cshapes_ulke	tur	fark_km2	esleme_durum	atlas_anahtar	kunye_canl
 1896-1905	1899-01-01	4783	Southern Nigeria	olusum		YAKIN	nri|bamum|aro-konfederasyonu	aro-konfederasyonu|bamum|nri	E	10	0	0	hat-kirilmasi	gerekli	belirsiz	bolge kurali yok
 1896-1905	1899-01-01	4784	Northern Nigeria	olusum		YAKIN	nri|aro-konfederasyonu|tiv	aro-konfederasyonu|nri|tiv	E	10	0	0	hat-kirilmasi	gerekli	belirsiz	bolge kurali yok
 1896-1905	1899-01-19	625	Sudan	olusum		ELLE	ingiliz-sudani	ingiliz-sudani	E	12	1	1	-	gerekmez	-	-
-1896-1905	1899-01-19	651	Egypt	sinir-degisimi	615106	BOS			E	12	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-Chrome	TDV (WebFetch/curl 403; yalniz Emre Chrome) + DergiPark/TTK (acik)
+1896-1905	1899-01-19	651	Egypt	sinir-degisimi	615106	ELLE-KUNYE	misir-kavalali	misir-kavalali	E	12	1	1	-	gerekmez	-	-
 1896-1905	1899-03-24	155	Chile	sinir-degisimi	47292	ELLE	sili-cumhuriyeti	sili-cumhuriyeti	E	4	2	0	hat-kirilmasi	gerekli	okunabilir-acik	antlasma metinleri (Avalon, OAS/hakem kararlari RIAA - BM acik)
 1896-1905	1899-03-24	160	Argentina	sinir-degisimi	47292	ELLE	arjantin-cumhuriyeti	arjantin-cumhuriyeti	E	4	5	0	hat-kirilmasi	gerekli	okunabilir-acik	antlasma metinleri (Avalon, OAS/hakem kararlari RIAA - BM acik)
 1896-1905	1899-11-14	940	Solomon Islands	sinir-degisimi	7220	BOS			E	5	0	0	kunye,hat-kirilmasi	gerekli	belirsiz	birincil nesir aranmadi
@@ -68,13 +68,13 @@ dilim	gun	gwcode	cshapes_ulke	tur	fark_km2	esleme_durum	atlas_anahtar	kunye_canl
 1896-1905	1900-09-05	484	Congo	sinir-degisimi	1271888	BOS			E	2	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
 1896-1905	1901-01-01	900	Australia	olusum		ELLE	avustralya	avustralya	E	5	0	0	hat-kirilmasi	gerekli	belirsiz	birincil nesir aranmadi
 1896-1905	1902-05-15	500	Uganda	sinir-degisimi	112430	ELLE	ingiliz-uganda-himayesi	ingiliz-uganda-himayesi	E	4	0	0	hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
-1896-1905	1902-05-15	501	Kenya	sinir-degisimi	112430	BOS			E	4	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
+1896-1905	1902-05-15	501	Kenya	sinir-degisimi	112430	ELLE-KUNYE	ingiliz-kenya-kolonisi	ingiliz-kenya-kolonisi	E	4	0	0	hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
 1896-1905	1902-05-15	530	Ethiopia	sinir-degisimi	51621	ELLE	habesistan	habesistan	E	4	4	2	-	gerekmez	-	-
 1896-1905	1902-05-15	625	Sudan	sinir-degisimi	51643	ELLE	ingiliz-sudani	ingiliz-sudani	E	4	4	2	-	gerekmez	-	-
 1896-1905	1902-11-20	155	Chile	sinir-degisimi	44684	ELLE	sili-cumhuriyeti	sili-cumhuriyeti	H	0	9	8	madde	gerekli	okunabilir-acik	antlasma metinleri (Avalon, OAS/hakem kararlari RIAA - BM acik)
 1896-1905	1902-11-20	160	Argentina	sinir-degisimi	44684	ELLE	arjantin-cumhuriyeti	arjantin-cumhuriyeti	H	0	14	8	madde	gerekli	okunabilir-acik	antlasma metinleri (Avalon, OAS/hakem kararlari RIAA - BM acik)
 1896-1905	1902-12-25	430	French West Africa	sinir-degisimi	1786210	BOS			E	3	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
-1896-1905	1902-12-25	615	Algeria	sinir-degisimi	1786210	BOS			E	3	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-Chrome	TDV (WebFetch/curl 403; yalniz Emre Chrome) + DergiPark/TTK (acik)
+1896-1905	1902-12-25	615	Algeria	sinir-degisimi	1786210	ELLE-KUNYE	cezayir-fransiz	cezayir-fransiz	E	3	1	0	hat-kirilmasi	gerekli	okunabilir-Chrome	TDV (WebFetch/curl 403; yalniz Emre Chrome) + DergiPark/TTK (acik)
 1896-1905	1903-05-19	960	French Polynesia	olusum		BOS			E	1	0	0	kunye,hat-kirilmasi	gerekli	belirsiz	birincil nesir aranmadi
 1896-1905	1903-11-03	95	Panama	olusum		OTO	panama-cumhuriyeti|kosta-rika-cumhuriyeti|panama-kanali-bolgesi	kosta-rika-cumhuriyeti|panama-cumhuriyeti	E	3	7	3	-	gerekmez	-	-
 1896-1905	1903-11-03	100	Colombia	sinir-degisimi	74108	OTO	kolombiya-cumhuriyeti	kolombiya-cumhuriyeti	E	3	3	1	-	gerekmez	-	-
@@ -83,9 +83,9 @@ dilim	gun	gwcode	cshapes_ulke	tur	fark_km2	esleme_durum	atlas_anahtar	kunye_canl
 1896-1905	1904-02-18	800	Thailand	sinir-degisimi	19882	ELLE	siyam-chakri	siyam-chakri	E	3	13	4	-	gerekmez	-	-
 1896-1905	1904-02-18	811	Cambodia (Kampuchea)	sinir-degisimi	19882	BOS			E	3	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-acik	Aitchison, Treaties, Engagements and Sanads (archive.org) + antlasma metinleri
 1896-1905	1904-04-07	430	French West Africa	bitis		BOS			E	2	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
-1896-1905	1904-04-08	435	Mauritania	olusum		BOS			E	2	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
+1896-1905	1904-04-08	435	Mauritania	olusum		ELLE	moritanya-emirlikleri	moritanya-emirlikleri	E	2	0	0	hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
 1896-1905	1904-04-08	4784	Northern Nigeria	sinir-degisimi	66678	YAKIN	alman-togo|nri|ingiliz-nijerya	alman-togo|ingiliz-nijerya|nri	E	2	1	0	hat-kirilmasi	gerekli	belirsiz	bolge kurali yok
-1896-1905	1904-10-03	435	Mauritania	sinir-degisimi	28797	ELLE	fransiz-bati-afrika	fransiz-bati-afrika	E	2	4	0	hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
+1896-1905	1904-10-03	435	Mauritania	sinir-degisimi	28797	ELLE	fransiz-bati-afrika|moritanya-emirlikleri	fransiz-bati-afrika|moritanya-emirlikleri	E	2	4	0	hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
 1896-1905	1904-10-03	600	Morocco	sinir-degisimi	24108	ELLE	fas	fas	E	2	3	0	hat-kirilmasi	gerekli	okunabilir-Chrome	TDV (WebFetch/curl 403; yalniz Emre Chrome) + DergiPark/TTK (acik)
 1896-1905	1905-01-01	432	Mali	olusum		ELLE	fransiz-bati-afrika	fransiz-bati-afrika	E	8	4	0	hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
 1896-1905	1905-01-01	436	Niger	olusum		ELLE	fransiz-bati-afrika	fransiz-bati-afrika	E	8	4	0	hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
@@ -100,7 +100,7 @@ dilim	gun	gwcode	cshapes_ulke	tur	fark_km2	esleme_durum	atlas_anahtar	kunye_canl
 1906-1913	1906-02-16	4783	Southern Nigeria	sinir-degisimi	71766	YAKIN	bamum|nri|ingiliz-nijerya	bamum|ingiliz-nijerya|nri	E	2	1	0	hat-kirilmasi	gerekli	belirsiz	bolge kurali yok
 1906-1913	1907-03-23	800	Thailand	sinir-degisimi	32777	ELLE	siyam-chakri	siyam-chakri	E	1	16	6	-	gerekmez	-	-
 1906-1913	1907-03-23	811	Cambodia (Kampuchea)	sinir-degisimi	32777	BOS			E	1	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-acik	Aitchison, Treaties, Engagements and Sanads (archive.org) + antlasma metinleri
-1906-1913	1907-12-06	501	Kenya	sinir-degisimi	136683	BOS			E	8	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
+1906-1913	1907-12-06	501	Kenya	sinir-degisimi	136683	ELLE-KUNYE	ingiliz-kenya-kolonisi	ingiliz-kenya-kolonisi	E	8	1	1	-	gerekmez	-	-
 1906-1913	1907-12-06	530	Ethiopia	sinir-degisimi	136705	ELLE	habesistan|italyan-dogu-afrikasi	habesistan	E	8	5	1	-	gerekmez	-	-
 1906-1913	1908-10-07	300	Austria-Hungary	sinir-degisimi	51535	ELLE	avusturya|macaristan-habsburg	habsburg|macaristan-habsburg	E	9	22	2	-	gerekmez	-	-
 1906-1913	1909-03-10	800	Thailand	sinir-degisimi	40607	ELLE	siyam-chakri	siyam-chakri	E	1	13	0	hat-kirilmasi	gerekli	okunabilir-acik	Aitchison, Treaties, Engagements and Sanads (archive.org) + antlasma metinleri
@@ -109,7 +109,7 @@ dilim	gun	gwcode	cshapes_ulke	tur	fark_km2	esleme_durum	atlas_anahtar	kunye_canl
 1906-1913	1909-07-09	135	Peru	sinir-degisimi	79853	YAKIN	peru-cumhuriyeti	peru-cumhuriyeti	E	4	4	0	hat-kirilmasi	gerekli	okunabilir-acik	antlasma metinleri (Avalon, OAS/hakem kararlari RIAA - BM acik)
 1906-1913	1909-07-09	140	Brazil	sinir-degisimi	40745	ELLE	brezilya-cumhuriyeti	brezilya-cumhuriyeti	E	4	17	0	hat-kirilmasi	gerekli	okunabilir-acik	antlasma metinleri (Avalon, OAS/hakem kararlari RIAA - BM acik)
 1906-1913	1909-07-09	145	Bolivia	sinir-degisimi	39108	YAKIN	bolivya-cumhuriyeti	bolivya-cumhuriyeti	E	4	9	0	hat-kirilmasi	gerekli	okunabilir-acik	antlasma metinleri (Avalon, OAS/hakem kararlari RIAA - BM acik)
-1906-1913	1910-05-29	561	Cape Colony	bitis		BOS			E	4	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
+1906-1913	1910-05-29	561	Cape Colony	bitis		ELLE-KUNYE	cape-ingiliz	cape-ingiliz	E	4	0	0	hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
 1906-1913	1910-05-29	562	Natal	bitis		YAKIN	svazi|ingiliz-svaziland|oranj	ingiliz-svaziland	E	4	3	1	-	gerekmez	-	-
 1906-1913	1910-05-31	560	South Africa	olusum		ELLE	guney-afrika-cumhuriyeti		E	4	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
 1906-1913	1910-06-16	490	Congo, Democratic Republic of (Zaire)	sinir-degisimi	54360	ELLE	belcika-kongo	belcika-kongo	E	3	26	1	-	gerekmez	-	-
@@ -123,12 +123,12 @@ dilim	gun	gwcode	cshapes_ulke	tur	fark_km2	esleme_durum	atlas_anahtar	kunye_canl
 1906-1913	1912-03-30	482	Central African Republic	sinir-degisimi	123015	ELLE	fransiz-ekvator-afrikasi	fransiz-ekvator-afrikasi	E	4	2	0	hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
 1906-1913	1912-03-30	483	Chad	sinir-degisimi	50916	ELLE	fransiz-ekvator-afrikasi	fransiz-ekvator-afrikasi	E	4	2	0	hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
 1906-1913	1912-03-30	484	Congo	sinir-degisimi	81462	ELLE	fransiz-ekvator-afrikasi	fransiz-ekvator-afrikasi	E	4	2	0	hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
-1906-1913	1912-07-25	580	Madagascar (Malagasy)	sinir-degisimi	1701	BOS			E	4	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
-1906-1913	1912-10-18	620	Libya	olusum		BOS			E	38	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-Chrome	TDV (WebFetch/curl 403; yalniz Emre Chrome) + DergiPark/TTK (acik)
+1906-1913	1912-07-25	580	Madagascar (Malagasy)	sinir-degisimi	1701	ELLE-KUNYE	madagaskar-fransiz	madagaskar-fransiz	E	4	0	0	hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
+1906-1913	1912-10-18	620	Libya	olusum		ELLE-KUNYE	italyan-libya	italyan-libya	E	38	0	0	hat-kirilmasi	gerekli	okunabilir-Chrome	TDV (WebFetch/curl 403; yalniz Emre Chrome) + DergiPark/TTK (acik)
 1906-1913	1912-10-18	640	Turkey (Ottoman Empire)	sinir-degisimi	881872	OSMANLI-CEKIRDEK		osmanli	E	38	5	2	-	gerekmez	-	-
 1906-1913	1912-11-27	435	Mauritania	sinir-degisimi	92551	ELLE	fransiz-bati-afrika	fransiz-bati-afrika	E	24	8	0	hat-kirilmasi	gerekli	okunabilir-acik	Hertslet, Map of Africa by Treaty (archive.org) + antlasma metinleri
 1906-1913	1912-11-27	602	Spanish Morocco	olusum		ELLE	fas-ispanyol-himayesi	fas-ispanyol-himayesi	E	24	0	0	hat-kirilmasi	gerekli	okunabilir-Chrome	TDV (WebFetch/curl 403; yalniz Emre Chrome) + DergiPark/TTK (acik)
-1906-1913	1912-11-27	610	Spanish West Africa	sinir-degisimi	92551	BOS			E	24	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-Chrome	TDV (WebFetch/curl 403; yalniz Emre Chrome) + DergiPark/TTK (acik)
+1906-1913	1912-11-27	610	Spanish West Africa	sinir-degisimi	92551	ELLE-KUNYE	ispanyol-sahra	ispanyol-sahra	E	24	0	0	hat-kirilmasi	gerekli	okunabilir-Chrome	TDV (WebFetch/curl 403; yalniz Emre Chrome) + DergiPark/TTK (acik)
 1906-1913	1913-01-01	339	Albania	olusum		ELLE	arnavutluk-bagimsiz	arnavutluk-bagimsiz	E	6	0	0	hat-kirilmasi	gerekli	okunabilir-Chrome	TDV (WebFetch/curl 403; yalniz Emre Chrome) + DergiPark/TTK (acik)
 1906-1913	1913-01-01	640	Turkey (Ottoman Empire)	sinir-degisimi	28656	OSMANLI-CEKIRDEK		osmanli	E	6	3	0	hat-kirilmasi	gerekli	okunabilir-Chrome	TDV (WebFetch/curl 403; yalniz Emre Chrome) + DergiPark/TTK (acik)
 1906-1913	1913-01-01	710	China	sinir-degisimi	1886257	ELLE	cin-cumhuriyeti	cin-cumhuriyeti	E	6	21	0	hat-kirilmasi	gerekli	okunabilir-acik	Aitchison, Treaties, Engagements and Sanads (archive.org) + antlasma metinleri
@@ -147,7 +147,7 @@ dilim	gun	gwcode	cshapes_ulke	tur	fark_km2	esleme_durum	atlas_anahtar	kunye_canl
 1914-1920	1914-07-03	711	Tibet	sinir-degisimi	74661	ELLE	tibet-ganden-phodrang	tibet-ganden-phodrang	E	16	7	2	-	gerekmez	-	-
 1914-1920	1914-07-03	750	India	sinir-degisimi	74661	ELLE	ingiliz-hindistani	ingiliz-burma|ingiliz-hindistani	E	16	19	1	-	gerekmez	-	-
 1914-1920	1914-11-03	640	Turkey (Ottoman Empire)	sinir-degisimi	78705	OSMANLI-CEKIRDEK		osmanli	E	25	11	1	-	gerekmez	-	-
-1914-1920	1914-11-05	352	Cyprus	olusum		YAKIN	lubnan-cumhuriyeti|israil-devleti|suriye-cumhuriyeti-1946		E	25	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-Chrome	TDV (WebFetch/curl 403; yalniz Emre Chrome) + DergiPark/TTK (acik)
+1914-1920	1914-11-05	352	Cyprus	olusum		ELLE-KUNYE	kibris-ingiliz-kolonisi	kibris-ingiliz-kolonisi	E	25	0	0	hat-kirilmasi	gerekli	okunabilir-Chrome	TDV (WebFetch/curl 403; yalniz Emre Chrome) + DergiPark/TTK (acik)
 1914-1920	1916-11-03	694	Qatar	olusum		ELLE	katar	katar	E	11	0	0	hat-kirilmasi	gerekli	okunabilir-Chrome	TDV (WebFetch/curl 403; yalniz Emre Chrome) + DergiPark/TTK (acik)
 1914-1920	1917-12-06	365	Russia (Soviet Union)	sinir-degisimi	388768	ELLE	sovyet-rusya	sovyet-rusya	E	26	26	29	-	gerekmez	-	-
 1914-1920	1917-12-06	375	Finland	olusum		ELLE	finlandiya	finlandiya	E	26	2	5	-	gerekmez	-	-
@@ -189,8 +189,8 @@ dilim	gun	gwcode	cshapes_ulke	tur	fark_km2	esleme_durum	atlas_anahtar	kunye_canl
 1914-1920	1919-09-10	325	Italy/Sardinia	sinir-degisimi	15397	ELLE	italya	italya|oniki-ada-italyan	E	10	22	3	-	gerekmez	-	-
 1914-1920	1919-09-10	345	Yugoslavia	sinir-degisimi	33969	ELLE	yugoslavya	yugoslavya	E	10	4	0	hat-kirilmasi	gerekli	okunabilir-Chrome	TDV (WebFetch/curl 403; yalniz Emre Chrome) + DergiPark/TTK (acik)
 1914-1920	1919-09-10	360	Rumania	sinir-degisimi	12748	ELLE	romanya-kralligi	romanya-kralligi	E	10	4	1	-	gerekmez	-	-
-1914-1920	1919-09-12	615	Algeria	sinir-degisimi	124278	BOS			E	7	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-Chrome	TDV (WebFetch/curl 403; yalniz Emre Chrome) + DergiPark/TTK (acik)
-1914-1920	1919-09-12	620	Libya	sinir-degisimi	124278	BOS			E	7	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-Chrome	TDV (WebFetch/curl 403; yalniz Emre Chrome) + DergiPark/TTK (acik)
+1914-1920	1919-09-12	615	Algeria	sinir-degisimi	124278	ELLE-KUNYE	cezayir-fransiz	cezayir-fransiz	E	7	4	2	-	gerekmez	-	-
+1914-1920	1919-09-12	620	Libya	sinir-degisimi	124278	ELLE-KUNYE	italyan-libya	italyan-libya	E	7	0	0	hat-kirilmasi	gerekli	okunabilir-Chrome	TDV (WebFetch/curl 403; yalniz Emre Chrome) + DergiPark/TTK (acik)
 1914-1920	1919-11-27	350	Greece	sinir-degisimi	8216	YAKIN	yunanistan|oniki-ada-italyan|makedonya	oniki-ada-italyan|yunanistan	E	8	4	0	hat-kirilmasi	gerekli	okunabilir-Chrome	TDV (WebFetch/curl 403; yalniz Emre Chrome) + DergiPark/TTK (acik)
 1914-1920	1919-11-27	355	Bulgaria	sinir-degisimi	15903	ELLE	bulgaristan-kralligi	bulgaristan-kralligi	E	8	4	4	-	gerekmez	-	-
 1914-1920	1919-11-27	360	Rumania	sinir-degisimi	7687	ELLE	romanya-kralligi	romanya-kralligi	E	8	4	2	-	gerekmez	-	-
@@ -198,7 +198,7 @@ dilim	gun	gwcode	cshapes_ulke	tur	fark_km2	esleme_durum	atlas_anahtar	kunye_canl
 1914-1920	1920-02-10	255	Germany (Prussia)	sinir-degisimi	3950	ELLE	almanya	almanya	E	7	11	9	-	gerekmez	-	-
 1914-1920	1920-02-10	390	Denmark	sinir-degisimi	3950	ELLE	danimarka	danimarka|gronland-dan	E	7	0	1	-	gerekmez	-	-
 1914-1920	1920-04-26	640	Turkey (Ottoman Empire)	sinir-degisimi	877507	ELLE	tbmm-turkiye	osmanli|tbmm-turkiye	E	19	10	14	-	gerekmez	-	-
-1914-1920	1920-04-26	645	Iraq	olusum		BOS			E	19	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-Chrome	TDV (WebFetch/curl 403; yalniz Emre Chrome) + DergiPark/TTK (acik)
+1914-1920	1920-04-26	645	Iraq	olusum		ELLE-KUNYE	ingiliz-mezopotamya-idaresi	ingiliz-mezopotamya-idaresi	E	19	0	0	hat-kirilmasi	gerekli	okunabilir-Chrome	TDV (WebFetch/curl 403; yalniz Emre Chrome) + DergiPark/TTK (acik)
 1914-1920	1920-04-26	652	Syria	olusum		ELLE	suriye-lubnan-mandasi		E	19	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-Chrome	TDV (WebFetch/curl 403; yalniz Emre Chrome) + DergiPark/TTK (acik)
 1914-1920	1920-04-26	660	Lebanon	olusum		ELLE	suriye-lubnan-mandasi		E	19	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-Chrome	TDV (WebFetch/curl 403; yalniz Emre Chrome) + DergiPark/TTK (acik)
 1914-1920	1920-04-26	663	Jordan	olusum		BOS			E	19	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-Chrome	TDV (WebFetch/curl 403; yalniz Emre Chrome) + DergiPark/TTK (acik)
@@ -214,5 +214,5 @@ dilim	gun	gwcode	cshapes_ulke	tur	fark_km2	esleme_durum	atlas_anahtar	kunye_canl
 1914-1920	1920-10-07	368	Lithuania	sinir-degisimi	28024	YAKIN	litvanya|letonya|orta-litvanya	letonya|litvanya	E	11	2	2	-	gerekmez	-	-
 1914-1920	1920-10-28	360	Rumania	sinir-degisimi	44368	ELLE	romanya-kralligi	romanya-kralligi	E	16	7	0	hat-kirilmasi	gerekli	okunabilir-Chrome	TDV (WebFetch/curl 403; yalniz Emre Chrome) + DergiPark/TTK (acik)
 1914-1920	1920-10-28	365	Russia (Soviet Union)	sinir-degisimi	44368	ELLE	sovyet-rusya	sovyet-rusya	E	16	21	0	hat-kirilmasi	gerekli	okunabilir-acik	antlasma metinleri (Avalon, LoN Treaty Series - BM acik)
-1914-1920	1920-12-24	645	Iraq	sinir-degisimi	161509	ELLE	irak-kralligi		E	15	0	0	kunye,hat-kirilmasi	gerekli	okunabilir-Chrome	TDV (WebFetch/curl 403; yalniz Emre Chrome) + DergiPark/TTK (acik)
+1914-1920	1920-12-24	645	Iraq	sinir-degisimi	161509	ELLE-KUNYE	irak-kralligi|ingiliz-mezopotamya-idaresi	ingiliz-mezopotamya-idaresi	E	15	0	0	hat-kirilmasi	gerekli	okunabilir-Chrome	TDV (WebFetch/curl 403; yalniz Emre Chrome) + DergiPark/TTK (acik)
 1914-1920	1920-12-24	652	Syria	sinir-degisimi	5551	ELLE	suriye-lubnan-mandasi	suriye-lubnan-mandasi	E	15	0	1	-	gerekmez	-	-
