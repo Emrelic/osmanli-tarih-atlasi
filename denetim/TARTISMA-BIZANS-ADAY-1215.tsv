@@ -1,82 +1,41 @@
 no	konu	tur	donem	duygu	neden_tartisiliyor	akademik_kaynak_adayi	atlas_madde	durum
-
-1	Nika İsyanı: taraftar kavgası mı, siyasi darbe girişimi mi	tartisma	532	tartışmalı	Circus partileri (Mavi/Yeşil) siyasi parti mi, taraftar grubu mu; isyanın örgütlenmesi	Greatrex, JHS 117 (1997); Cameron, Circus Factions (1976) — aday, okunmadı	bakılmadı	ARASTIRILACAK
-
-2	İkonoklazmın başlangıcı: Chalke Kapısı ikonu efsanesi ve 726/730	tartisma	726-730	tartışmalı, şaşkınlık	Leon III'ün ilk fermanının tarihi ve Chalke olayının tarihselliği	Brubaker-Haldon, Byzantium in the Iconoclast Era (2011) — aday, okunmadı	bakılmadı	ARASTIRILACAK
-
-3	1054 Büyük Ayrılık: o gün gerçekten bölündü mü?	tartisma	1054	tartışmalı	Karşılıklı aforozun kapsamı; 'ayrılık' sürecinin uzun ve geç oluşu	Kolbaba, The Byzantine Lists (2000) — aday, okunmadı	bakılmadı	ARASTIRILACAK
-
-4	Justinianus Veba'sının etkisi: felaket mi, abartı mı	tartisma	541-549	tartışmalı, üzüntü	Ölüm oranı ve toplumsal etki tahminleri keskin biçimde ayrışır	Mordechai-Eisenberg, Past & Present 244 (2019); Little (ed.) (2007) — aday, okunmadı	bakılmadı	ARASTIRILACAK
-
-5	Manzikert 1071: dönüm noktası mı, abartılmış bir yenilgi mi	tartisma	1071	tartışmalı, üzüntü	Anadolu kaybının nedeni savaş mı, sonraki iç savaşlar mı	Haldon, Byzantium at War; Beihammer — aday, okunmadı	bakılmadı	ARASTIRILACAK
-
+1	Nika İsyanı: taraftar kavgası mı, siyasi darbe girişimi mi	tartisma	532	tartışmalı	Circus partileri (Mavi/Yeşil) siyasi parti mi, taraftar grubu mu; isyanın örgütlenmesi	Greatrex, JHS 117 (1997); Cameron, Circus Factions (1976) — aday, okunmadı	bakılmadı	ATLANDI (iki okunabilir bağımsız kaynak yok)
+2	İkonoklazmın başlangıcı: Chalke Kapısı ikonu efsanesi ve 726/730	tartisma	726-730	tartışmalı, şaşkınlık	Leon III'ün ilk fermanının tarihi ve Chalke olayının tarihselliği	Brubaker-Haldon, Byzantium in the Iconoclast Era (2011) — aday, okunmadı	bakılmadı	ATLANDI (iki okunabilir bağımsız kaynak yok)
+3	1054 Büyük Ayrılık: o gün gerçekten bölündü mü?	tartisma	1054	tartışmalı	Karşılıklı aforozun kapsamı; 'ayrılık' sürecinin uzun ve geç oluşu	Kolbaba, The Byzantine Lists (2000) — aday, okunmadı	bakılmadı	ATLANDI (iki okunabilir bağımsız kaynak yok)
+4	Justinianus Veba'sının etkisi: felaket mi, abartı mı	tartisma	541-549	tartışmalı, üzüntü	Ölüm oranı ve toplumsal etki tahminleri keskin biçimde ayrışır	Mordechai-Eisenberg, Past & Present 244 (2019); Little (ed.) (2007) — aday, okunmadı	bakılmadı	ATLANDI (iki okunabilir bağımsız kaynak yok)
+5	Manzikert 1071: dönüm noktası mı, abartılmış bir yenilgi mi	tartisma	1071	tartışmalı, üzüntü	Anadolu kaybının nedeni savaş mı, sonraki iç savaşlar mı	Haldon, Byzantium at War; Beihammer — aday, okunmadı	bakılmadı	KART (okundu; ekokuma_bizans_1215.js)
 6	Bizans'ın 'çöküş' anlatısı (Gibbon'dan bugüne)	tartisma	476-1453	tartışmalı	'Bizans' adının ve gerileme çerçevesinin kendisi sonradan icat	Kaldellis, Romanland (2019) — aday, okunmadı	bakılmadı	ARASTIRILACAK
-
 7	Theodora'nın geçmişi ve Prokopios'un Gizli Tarih'i	tartisma	527-548	tartışmalı, skandal	Gizli Tarih'in güvenilirliği; hakaretlerin ne kadarı gerçek	Cameron, Procopius and the Sixth Century (1985) — aday, okunmadı	bakılmadı	ARASTIRILACAK
-
-8	İpekböceği yumurtalarının kaçırılması	ilginc	yaklaşık 552	komik/ilginç	Anlatı tek kaynağa (Prokopios) dayanır; keşişlerin Çin'den dönüşü	Prokopios, Savaşlar VIII; Theophanes — aday, okunmadı	bakılmadı	ARASTIRILACAK
-
-9	Liutprand'ın Konstantinopolis'i: mekanik aslanlı taht	ilginc	949, 968	komik/ilginç, şaşkınlık	Elçinin taraflı anlatısı; otomatonların gerçekliği	Liutprand, Antapodosis/Relatio; Brett, Liutprand of Cremona (2019) — aday, okunmadı	bakılmadı	ARASTIRILACAK
-
+8	İpekböceği yumurtalarının kaçırılması	ilginc	yaklaşık 552	komik/ilginç	Anlatı tek kaynağa (Prokopios) dayanır; keşişlerin Çin'den dönüşü	Prokopios, Savaşlar VIII; Theophanes — aday, okunmadı	bakılmadı	KART (okundu; ekokuma_bizans_1215.js)
+9	Liutprand'ın Konstantinopolis'i: mekanik aslanlı taht	ilginc	949, 968	komik/ilginç, şaşkınlık	Elçinin taraflı anlatısı; otomatonların gerçekliği	Liutprand, Antapodosis/Relatio; Brett, Liutprand of Cremona (2019) — aday, okunmadı	bakılmadı	ATLANDI (iki okunabilir bağımsız kaynak yok)
 10	Aya Sofya'da Viking yazıtı	ilginc	9.-11. yy	komik/ilginç	Runik yazıtın tarihi ve okunuşu kesin değil	Jansson; Davidson — aday, okunmadı	bakılmadı	ARASTIRILACAK
-
 11	Bizans'ta imparatorluk protokolü: Kitâb et-Teşrifât	ilginc	10. yy	komik/ilginç	VII. Konstantinos'un tören kitabının amacı	Cameron, 'The Construction of Court Ritual' (1987) — aday, okunmadı	bakılmadı	ARASTIRILACAK
-
 12	Bizans diplomasisinde hediye ve unvan satışı	ilginc	10. yy	komik/ilginç	Yabancı hükümdarlara unvan ve ipek gönderilmesinin amacı	Obolensky, Byzantine Commonwealth (1971) — aday, okunmadı	bakılmadı	YEDEK
-
 13	Bizans'ta 'Porphyrogennetos' (mor odada doğan) unvanı	ilginc	10. yy	komik/ilginç	Unvanın anlamı ve hanedan meşruiyeti	Cameron — aday, okunmadı	bakılmadı	YEDEK
-
 14	Bizans'ta satranç ve zarlı oyunlar (Zeno'nun kaybı)	ilginc	480'ler	komik/ilginç	Zeno'nun tavla (tabula) oyununun bilinen kaydı	Austin-Kazhdan (derleme) — aday, okunmadı	bakılmadı	YEDEK
-
-15	IV. Haçlı Seferi'nin Konstantinopolis'e yönelmesi: plan mı, sapma mı	tartisma	1202-1204	skandal, öfke, tartışmalı	Yönelmenin tesadüf mü Venedik planı mı olduğu	Queller-Madden, The Fourth Crusade (1997); Phillips (2004) — aday, okunmadı	bakılmadı	ARASTIRILACAK
-
-16	VI. Leon'un dördüncü evliliği (Tetragamy)	tartisma	906	skandal, tartışmalı	Kilise kuralı ve imparatorun evliliği, patrik krizi	Tougher, The Reign of Leo VI (1997) — aday, okunmadı	bakılmadı	ARASTIRILACAK
-
-17	İrene'nin oğlundan tahtı alması (797)	tartisma	790-802	skandal, üzüntü	Kadın hükümdarlık, kaynakların taraflılığı (Theophanes)	Treadgold, Byzantine Revival; Herrin, Women in Purple (2001) — aday, okunmadı	bakılmadı	ARASTIRILACAK
-
+15	IV. Haçlı Seferi'nin Konstantinopolis'e yönelmesi: plan mı, sapma mı	tartisma	1202-1204	skandal, öfke, tartışmalı	Yönelmenin tesadüf mü Venedik planı mı olduğu	Queller-Madden, The Fourth Crusade (1997); Phillips (2004) — aday, okunmadı	bakılmadı	ATLANDI (iki okunabilir bağımsız kaynak yok)
+16	VI. Leon'un dördüncü evliliği (Tetragamy)	tartisma	906	skandal, tartışmalı	Kilise kuralı ve imparatorun evliliği, patrik krizi	Tougher, The Reign of Leo VI (1997) — aday, okunmadı	bakılmadı	ATLANDI (iki okunabilir bağımsız kaynak yok)
+17	İrene'nin oğlundan tahtı alması (797)	tartisma	790-802	skandal, üzüntü	Kadın hükümdarlık, kaynakların taraflılığı (Theophanes)	Treadgold, Byzantine Revival; Herrin, Women in Purple (2001) — aday, okunmadı	bakılmadı	KART (okundu; ekokuma_bizans_1215.js)
 18	Zoe ve Theodora'nın ortak yönetimi (1042)	tartisma	1042	skandal	Kız kardeşlerin ortak saltanatı, çok evlilik	Garland, Byzantine Empresses (1999) — aday, okunmadı	bakılmadı	YEDEK
-
 19	Romanos Lekapenos'un tahtı ele geçirmesi	tartisma	919-944	skandal	Genç imparator VII. Konstantinos'un sıkıştırılması	Runciman, Romanus Lecapenus — aday, okunmadı	bakılmadı	YEDEK
-
 20	Nikephoros II Phokas'ın öldürülmesi (969)	tartisma	969	skandal	Theophano'nun rolü ve Tzimiskes'in saray darbesi	Treadgold; Leo Diaconus — aday, okunmadı	bakılmadı	YEDEK
-
 21	1204 Konstantinopolis'in yağması: ne kaybedildi	tartisma	1204	öfke, üzüntü	Yağmanın boyutu ve sonrası; Batıya taşınan eserler	Madden; Harris, Byzantium, Crusades (2003) — aday, okunmadı	bakılmadı	YEDEK
-
 22	1182 Latin Katliamı (Konstantinopolis)	tartisma	1182	öfke	HASSAS: katliam ve ölü sayısı	Brand, Byzantium Confronts the West (1968) — aday, okunmadı	bakılmadı	HASSAS-atlandı
-
 23	II. Basileios'un Bulgar tutsaklara ceza uygulaması	tartisma	1014	öfke	HASSAS: toplu şiddet ayrıntısı, sayılar abartılı olabilir	Stephenson, Balkan Frontier (2000) — aday, okunmadı	bakılmadı	HASSAS-atlandı
-
 24	Vergi yükü ve Bizans köylüsü: 'Dynatoi' tartışması	tartisma	10. yy	öfke, tartışmalı	Büyük toprak sahiplerine karşı çıkarılan yasalar ne kadar uygulandı	Ostrogorsky; Kaplan — aday, okunmadı	bakılmadı	YEDEK
-
-25	Yunan ateşi: formül neden bilinmiyor	ilginc	7. yy	şaşkınlık, tartışmalı	Formülün sır olarak saklanması, içeriği	Haldon-Byrne, Byzantine Studies (1977) — aday, okunmadı	bakılmadı	ARASTIRILACAK
-
-26	Teodosius Surları'nın 447 depreminden sonra onarımı	ilginc	447	şaşkınlık	Onarımın kısa sürmesi ve yazıtların kaydı	Meyer-Plath; Müller-Wiener — aday, okunmadı	bakılmadı	ARASTIRILACAK
-
-27	Ayasofya'nın beş yılda yapılması	ilginc	532-537	şaşkınlık	İnşa süresi ve mimarların rolü (Anthemios, Isidoros)	Mainstone, Hagia Sophia (1988); Prokopios, Yapılar — aday, okunmadı	bakılmadı	ARASTIRILACAK
-
+25	Yunan ateşi: formül neden bilinmiyor	ilginc	7. yy	şaşkınlık, tartışmalı	Formülün sır olarak saklanması, içeriği	Haldon-Byrne, Byzantine Studies (1977) — aday, okunmadı	bakılmadı	KART (okundu; ekokuma_bizans_1215.js)
+26	Teodosius Surları'nın 447 depreminden sonra onarımı	ilginc	447	şaşkınlık	Onarımın kısa sürmesi ve yazıtların kaydı	Meyer-Plath; Müller-Wiener — aday, okunmadı	bakılmadı	KART (okundu; ekokuma_bizans_1215.js)
+27	Ayasofya'nın beş yılda yapılması	ilginc	532-537	şaşkınlık	İnşa süresi ve mimarların rolü (Anthemios, Isidoros)	Mainstone, Hagia Sophia (1988); Prokopios, Yapılar — aday, okunmadı	bakılmadı	ATLANDI (iki okunabilir bağımsız kaynak yok)
 28	Ayasofya kubbesinin çöküşü (558)	ilginc	558	şaşkınlık, üzüntü	Depremle çöküş ve yeniden inşa	Mainstone (1988) — aday, okunmadı	bakılmadı	YEDEK
-
 29	Konstantin'in Milvius Köprüsü rüyası	tartisma	312	şaşkınlık, tartışmalı	Haç görüntüsünün kaynakları (Lactantius/Eusebios) farklı anlatır	Barnes; Drake — aday, okunmadı	bakılmadı	YEDEK
-
 30	Bizans donanması ve Haliç zinciri	ilginc	717-718	şaşkınlık	Kuşatmada Arap donanmasının yenilgisi	Haldon — aday, okunmadı	bakılmadı	YEDEK
-
 31	Romanos IV Diogenes'in esareti ve sonu	tartisma	1071-1072	üzüntü	Manzikert sonrası kör edilmesi	Treadgold; Cheynet — aday, okunmadı	bakılmadı	YEDEK
-
 32	Amorium'un düşüşü (838)	tartisma	838	üzüntü	Şehrin düşüşü ve Kırk İki Şehit	Treadgold, Byzantine Revival — aday, okunmadı	bakılmadı	YEDEK
-
 33	Son imparator XI. Konstantinos'un sonu	tartisma	1453	üzüntü	Ölüm biçimi ve cesedinin bulunması anlatıları	Philippides-Hanak (2011) — aday, okunmadı	bakılmadı	YEDEK
-
 34	Konstantinopolis'te 1347 vebası	tartisma	1347-1348	üzüntü, tiksinti	HASSAS: ölü sayıları/yer kayıpları, kaynaklar abartılı	Horrox; Kantakuzenos — aday, okunmadı	bakılmadı	HASSAS-atlandı
-
-35	V. Konstantinos'un 'Kopronymos' lakabı	tartisma	741-775	tiksinti, tartışmalı	Lakabın İkonoklast karşıtı propaganda ürünü olması	Brubaker-Haldon (2011); Theophanes — aday, okunmadı	bakılmadı	ARASTIRILACAK
-
-36	II. Justinianos 'Rhinotmetos' (burnu kesik imparator)	tartisma	695, 705-711	tiksinti, şaşkınlık	Sakat bırakmanın yönetim hakkını kaybettirmesi ve geri dönüşü	Treadgold; Head, Justinian II (1972) — aday, okunmadı	bakılmadı	ARASTIRILACAK
-
+35	V. Konstantinos'un 'Kopronymos' lakabı	tartisma	741-775	tiksinti, tartışmalı	Lakabın İkonoklast karşıtı propaganda ürünü olması	Brubaker-Haldon (2011); Theophanes — aday, okunmadı	bakılmadı	ATLANDI (iki okunabilir bağımsız kaynak yok)
+36	II. Justinianos 'Rhinotmetos' (burnu kesik imparator)	tartisma	695, 705-711	tiksinti, şaşkınlık	Sakat bırakmanın yönetim hakkını kaybettirmesi ve geri dönüşü	Treadgold; Head, Justinian II (1972) — aday, okunmadı	bakılmadı	ATLANDI (iki okunabilir bağımsız kaynak yok)
 37	I. Andronikos Komnenos'un linç edilmesi (1185)	tartisma	1185	tiksinti, öfke	HASSAS: grafik şiddet ve kitlesel linç anlatısı	Magdalino; Niketas Khoniates — aday, okunmadı	bakılmadı	HASSAS-atlandı
-
 38	Bizans cezalarında kör etme ve sakat bırakma uygulaması	tartisma	7.-12. yy	tiksinti	HASSAS: şiddet ayrıntısı; neden cezanın 'insancıl' sayıldığı	Kazhdan; Patlagean — aday, okunmadı	bakılmadı	HASSAS-atlandı
-
 39	Bizans saray hadımları ve politik güçleri	ilginc	4.-12. yy	tiksinti, komik/ilginç	Hadımlığın siyasî rolü ve kaynakların tutumu	Tougher, The Eunuch in Byzantine History (2008) — aday, okunmadı	bakılmadı	YEDEK
-
 40	Konstantinopolis'in kanalizasyon ve su yapıları (Bazilika Sarnıcı)	ilginc	6. yy	komik/ilginç	Su kemerleri ve sarnıçların işlevi	Crow-Bardill, The Water Supply of Byzantine Constantinople (2008) — aday, okunmadı	bakılmadı	YEDEK
-
