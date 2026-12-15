@@ -18,7 +18,10 @@ import pyproj
 
 ESIK_KM = 5.0
 # denetle 8k: bu hat TAM KOR (hicbir gunu olculmedi) - kor defteri koşu sonrasi yazilir; kayit yazilmaz
-ATLA = {"bd-in", "jo-iq"}   # denetle 8k: bu hatlar TAM KOR (kor defteri kosu sonrasi) - yazilmaz
+# denetle 8k (15.12 Dalga 1): bu kayitlar defterde olmayan KORLESME uretti (hat,gun olculemedi) - yazilmaz, borc D-H2000-1215-7
+KOR = {"d2000-" + x for x in ("ae-sa am-ir hu-at hu-hr hu-si hu-yu ir-pk md-ro-1 md-ro-2 ni-cr-1 ni-cr-2 om-sa qa-sa-2 ro-bg ro-hu ro-yu "
+                              "sk-hu sr-br sr-gy-2 ua-hu ua-ro-1 ua-ro-2 ua-ro-3").split()}
+ATLA = {"bd-in", "jo-iq"}  # denetle 8k: bu hatlar TAM KOR (kor defteri kosu sonrasi) - yazilmaz
 cs_yol, cikti_js, olcum_json = sys.argv[1:4]
 tr = pyproj.Transformer.from_crs(4326, 6933, always_xy=True).transform
 
@@ -314,6 +317,8 @@ for idson, (na, nb), taraflar, f0, antlasma, tarih in CIFTLER:
         if not A.contains(sol):
             pts.reverse()
         kid = "d2000-%s%s" % (idson, "" if len(ps) == 1 else "-%d" % i)
+        if kid in KOR:
+            continue
         kayitlar.append({
             "id": kid, "taraflar": taraflar, "f": f0, "t": "2000-12-31", "kategori": "D", "sinif": "E",
             "sinif_not": "E: hat kesin, ancak tanima kaniti tablosu (denetim/TANINMA-1923-0916.json) 2000'i kapsamaz; F icin kanit gerekir",
@@ -322,7 +327,7 @@ for idson, (na, nb), taraflar, f0, antlasma, tarih in CIFTLER:
             "degisti": {"deger": False, "kaynak": "CShapes 2.0 (Schvitz vd. 2022, JCR) 2000-06-15 kesiti ile olcum", "not": "2000'den bugune NE cizgisi ile CShapes 2000 ortak siniri %.1f km (p95) icinde; degisim OLCULMEDI ayrica" % p95},
             "tahdit": {"t": None, "not": "yerinde isaretleme tarihi bu turda ARASTIRILMADI"},
             "kesinlik_km": ESIK_KM, "kesinlik_not": "olcum esigi: hat p95 <= %.0f km (CShapes'e gore); NE 10m ince olcek (~1:10M) - milimetrik DEGIL" % ESIK_KM,
-            "dayanak": [{"ad": antlasma, "tarih": tarih, "tur": "antlasma KAYDI (metin OKUNMADI)", "kaynak": "bu turda dogrulanmadi - BORC-DEFTERI"}],
+            "dayanak": [{"ad": antlasma, "tarih": tarih, "tur": "antlasma KAYDI (metin OKUNMADI)", "kaynak": "bu turda dogrulanmadi - BORC-DEFTERI. f (hat baslangici) = kunye ortak baslangici kesisim CShapes poligon baslangici; hukuki gun DEGIL, gun teyitsiz"}],
             "not": "FAZ 2 pilot (harita-2000-1214). Hat 2000 gunune gore; yalnizca ortak kara siniri; enklav/ihtilafli kesimler ayrica incelenmedi.",
         })
 
