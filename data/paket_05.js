@@ -29713,7 +29713,7 @@ window.DEVLETLER = [
 { id:"seyseller", ad:"Seyşeller Cumhuriyeti", tur:"cumhuriyet", bolge:"dogu-afrika", f:"1976-06-29", baskent:"Victoria", ozet:"29 Haziran 1976'da Britanya'dan bağımsız egemen cumhuriyet oldu; BM üyeliği ayrı olay (21 Eylül 1976).", kaynak:"Seychelles Act 1976 (c.19) s.1(1), legislation.gov.uk (okundu); UNTS vol. 1023, I-15022 (okundu)",
   
   kronoloji:[
-    { kimlik:"m-038133", odak_yer:["Seyşeller"], t:"1976-06-29", tur:"kurulus", b:"Seyşeller İngiliz egemenliğinden bağımsız egemen cumhuriyet oldu; İngiltere hükûmetinin yönetim sorumluluğu bu gün sona erdi.", kaynak:"Seychelles Act 1976 (c.19) s.1(1), legislation.gov.uk (okundu); UNTS vol. 1023, I-15022 (okundu)",  }
+    { kimlik:"m-038133", odak_yer:["Victoria (Mahé, Seyşeller)"], t:"1976-06-29", tur:"kurulus", b:"Seyşeller İngiliz egemenliğinden bağımsız egemen cumhuriyet oldu; İngiltere hükûmetinin yönetim sorumluluğu bu gün sona erdi.", kaynak:"Seychelles Act 1976 (c.19) s.1(1), legislation.gov.uk (okundu); UNTS vol. 1023, I-15022 (okundu)",  }
   ] },
 { id:"vietnam-sosyalist-cumhuriyeti", ad:"Vietnam Sosyalist Cumhuriyeti", tur:"cumhuriyet", bolge:"guneydogu-asya", f:"1976-07-02", baskent:"Hanoi", ozet:"2 Temmuz 1976'da Ulusal Meclis birleşmiş ülkenin adını Vietnam Sosyalist Cumhuriyeti olarak kabul etti; Kuzey ve Güney resmen tek devlet oldu.", kaynak:"Vietnam Anayasası 1992, Önsöz (ICL, servat.unibe.ch) (okundu); Vietnam Law Magazine, '1975-1986 state structure' (okundu); bpb.de (okundu)",
   
@@ -29723,8 +29723,8 @@ window.DEVLETLER = [
 { id:"yukari-volta-somurgesi", ad:"Yukarı Volta Sömürgesi (Fransız Batı Afrikası, 1919-1932)", tur:"somurge", bolge:"bati-afrika", f:"1919-03-01", t:"1932-09-05", baskent:"Wagadugu", ozet:"1 Mart 1919'da Fransız Batı Afrikası içinde ayrı sömürge olarak kuruldu; 5 Eylül 1932 kararnamesiyle kaldırılıp toprağı Fildişi Sahili, Fransız Sudanı ve Nijer arasında bölüştürüldü (yürürlük 1 Ocak 1933 makul). 4 Eylül 1947'de yeniden kuruldu (bu künyenin dışında; 1947-1960 dilimi künyesizdir, 1960'tan sonrası 'yukari-volta-burkina').", kaynak:"Digithèque MJP, 5 Eylül 1932 kararnamesi (mjp.univ-perp.fr/constit/bf1919.htm; 'dated 5 September 1932, signed at Rambouillet') (okundu); IBS 128 'Burkina Faso – Togo' (FSU Limits in the Seas, 1972; kuruluş 1 Mart 1919, kaldırılış 5 Eylül 1932, yeniden kuruluş 4 Eylül 1947)",
   
   kronoloji:[
-    { kimlik:"m-037980", odak_yer:["Wagadugu"], t:"1919-03-01", tur:"kurulus", b:"Yukarı Volta, Fransız Batı Afrikası içinde ayrı sömürge olarak kuruldu.", kaynak:"IBS 128 'Burkina Faso – Togo' (library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs128.pdf) (okundu)",  },
-    { kimlik:"m-038009", odak_yer:["Wagadugu"], t:"1932-09-05", tur:"bolunme", b:"Yukarı Volta sömürgesi kaldırıldı; toprağı Fildişi Sahili, Fransız Sudanı ve Nijer arasında bölüştürüldü (5 Eyl 1932 kararnamesi, yürürlük 1 Oca 1933).", kaynak:"Digithèque MJP 5 Eylül 1932 kararnamesi (mjp.univ-perp.fr/constit/bf1919.htm) (okundu); Kobi, Afrika Zamani, 2020 (okundu)",  }
+    { kimlik:"m-037980", odak_yer:["Vagadugu"], t:"1919-03-01", tur:"kurulus", b:"Yukarı Volta, Fransız Batı Afrikası içinde ayrı sömürge olarak kuruldu.", kaynak:"IBS 128 'Burkina Faso – Togo' (library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs128.pdf) (okundu)",  },
+    { kimlik:"m-038009", odak_yer:["Vagadugu"], t:"1932-09-05", tur:"bolunme", b:"Yukarı Volta sömürgesi kaldırıldı; toprağı Fildişi Sahili, Fransız Sudanı ve Nijer arasında bölüştürüldü (5 Eyl 1932 kararnamesi, yürürlük 1 Oca 1933).", kaynak:"Digithèque MJP 5 Eylül 1932 kararnamesi (mjp.univ-perp.fr/constit/bf1919.htm) (okundu); Kobi, Afrika Zamani, 2020 (okundu)",  }
   ] },
 ];
 
