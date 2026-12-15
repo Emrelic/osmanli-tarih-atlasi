@@ -1,103 +1,103 @@
-kesit	cs_a	cs_b	atlas_a	atlas_b	f	t	p95_km	kapsama	cs_km	ince_durum	ince_gb_p95
-1950-06-15	Haiti	Dominican Republic	haiti	dominik-cumhuriyeti	1923-10-29	2000-12-31	3.96	0.968	256	geoBoundaries DOM hatti bagimsiz sinamayi gecmedi	3.06
-1950-06-15	Colombia	Venezuela	kolombiya-cumhuriyeti	venezuela-cumhuriyeti	1923-10-29	2000-12-31	2.25	0.954	2081	geoBoundaries COL hatti bagimsiz sinamayi gecmedi	7.19
-1950-06-15	Colombia	Ecuador	kolombiya-cumhuriyeti	ekvador-cumhuriyeti	1942-01-29	2000-12-31	3.78	0.922	484	geoBoundaries ECU hatti bagimsiz sinamayi gecmedi	6.53
-1950-06-15	Colombia	Peru	kolombiya-cumhuriyeti	peru-cumhuriyeti	1942-01-29	2000-12-31	8.96	0.43	1097	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)	
-1950-06-15	Colombia	Brazil	kolombiya-cumhuriyeti	brezilya-cumhuriyeti	1923-10-29	2000-12-31	2.27	0.952	1416	geoBoundaries BRA hatti bagimsiz sinamayi gecmedi	24.62
-1950-06-15	Venezuela	Guyana	venezuela-cumhuriyeti	ingiliz-guyanasi	1923-10-29	1966-05-26	2.8	0.956	609	geoBoundaries GUY hatti bagimsiz sinamayi gecmedi	6.55
-1950-06-15	Guyana	Surinam	ingiliz-guyanasi	oyana-trio-halklari	1886-01-01	1966-05-26	3.3	0.959	617	geoBoundaries GUY hatti bagimsiz sinamayi gecmedi	2.45
-1950-06-15	Guyana	Brazil	ingiliz-guyanasi	brezilya-cumhuriyeti	1923-10-29	1966-05-26	2.69	0.953	1026	geoBoundaries GUY hatti bagimsiz sinamayi gecmedi	2.34
-1950-06-15	Ecuador	Peru	ekvador-cumhuriyeti	peru-cumhuriyeti	1942-01-29	2000-12-31	2.51	0.936	1285	geoBoundaries ECU hatti bagimsiz sinamayi gecmedi	5.36
-1950-06-15	Peru	Brazil	peru-cumhuriyeti	brezilya-cumhuriyeti	1923-10-29	2000-12-31	3.15	0.935	1709	geoBoundaries PER hatti bagimsiz sinamayi gecmedi	4.33
-1950-06-15	Peru	Bolivia	peru-cumhuriyeti	bolivya-cumhuriyeti	1923-10-29	2000-12-31	3.69	0.819	968	geoBoundaries PER hatti bagimsiz sinamayi gecmedi	21.71
-1950-06-15	Brazil	Argentina	brezilya-cumhuriyeti	arjantin-cumhuriyeti	1923-10-29	2000-12-31	4.98	0.891	839	geoBoundaries ARG hatti bagimsiz sinamayi gecmedi	2.11
-1950-06-15	Bolivia	Paraguay	bolivya-cumhuriyeti	paraguay-cumhuriyeti	1938-07-21	2000-12-31	5.66	0.71	741	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)	
-1950-06-15	Bolivia	Argentina	bolivya-cumhuriyeti	arjantin-cumhuriyeti	1938-07-21	2000-12-31	2.17	0.939	695	geoBoundaries BOL hatti bagimsiz sinamayi gecmedi	18.54
-1950-06-15	Paraguay	Argentina	paraguay-cumhuriyeti	arjantin-cumhuriyeti	1923-10-29	2000-12-31	2.75	0.936	1522	geoBoundaries ARG hatti bagimsiz sinamayi gecmedi	8.76
-1950-06-15	Chile	Argentina	sili-cumhuriyeti	arjantin-cumhuriyeti	1923-10-29	2000-12-31	2.97	0.906	4800	geoBoundaries CHL hatti bagimsiz sinamayi gecmedi	42.35
-1950-06-15	Argentina	Uruguay	arjantin-cumhuriyeti	uruguay-cumhuriyeti	1923-10-29	2000-12-31	7.45	0.941	299	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)	
-1950-06-15	Belgium	France	belcika	fransa-cumhuriyet	1923-10-29	2000-12-31	3.61	0.862	435	geoBoundaries FRA hatti bagimsiz sinamayi gecmedi	3.11
-1950-06-15	France	Switzerland	fransa-cumhuriyet	isvicre	1923-10-29	2000-12-31	2.93	0.928	425	geoBoundaries FRA hatti bagimsiz sinamayi gecmedi	19.38
-1950-06-15	France	Spain	fransa-cumhuriyet	ispanya	1923-10-29	2000-12-31	2.9	0.949	551	geoBoundaries FRA hatti bagimsiz sinamayi gecmedi	3.45
-1950-06-15	France	Italy/Sardinia	fransa-cumhuriyet	italya-cumhuriyeti	1946-06-18	2000-12-31	2.89	0.89	378	geoBoundaries FRA hatti bagimsiz sinamayi gecmedi	8.53
-1950-06-15	Hungary	Rumania	macaristan-halk	romanya-halk	1947-12-30	1989-10-23	2.41	0.92	357	geoBoundaries ROU hatti bagimsiz sinamayi gecmedi	3.07
-1950-06-15	Bulgaria	Rumania	bulgaristan-halk	romanya-halk	1947-12-30	1989-12-22	4.98	0.552	663	geoBoundaries ROU hatti bagimsiz sinamayi gecmedi	33.74
-1950-06-15	Niger	Libya	fransa-cumhuriyet	libya-ingiliz-askeri-idaresi	1943-01-23	1951-12-24	2.12	0.824	340	geoBoundaries LBY hatti bagimsiz sinamayi gecmedi	2.15
-1950-06-15	Guinea	Liberia	fransa-cumhuriyet	liberya	1911-01-01	1958-10-02	6.06	0.793	393	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)	
-1950-06-15	Ghana	Togo	ingiltere	fransiz-togo	1922-07-20	1956-03-06	292.91	0.896	44	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)	
-1950-06-15	Cameroon	Nigeria	fransiz-kamerun-mandasi	ingiltere	1922-07-20	1960-01-01	588.24	0.794	99	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)	
-1950-06-15	Cameroon	Gabon	fransiz-kamerun-mandasi	fransa-cumhuriyet	1922-07-20	1960-01-01	2.35	0.941	222	geoBoundaries CMR hatti bagimsiz sinamayi gecmedi	4.18
-1950-06-15	Cameroon	Chad	fransiz-kamerun-mandasi	fransa-cumhuriyet	1922-07-20	1960-01-01	2.78	0.851	1001	geoBoundaries CMR hatti bagimsiz sinamayi gecmedi	6.79
-1950-06-15	Cameroon	Congo	fransiz-kamerun-mandasi	fransa-cumhuriyet	1922-07-20	1960-01-01	3.64	0.916	394	geoBoundaries CMR hatti bagimsiz sinamayi gecmedi	2.72
-1950-06-15	Chad	Libya	fransa-cumhuriyet	libya-ingiliz-askeri-idaresi	1943-01-23	1951-12-24	8.85	0.131	1018	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)	
-1950-06-15	Congo	Congo, Democratic Republic of (Zaire)	fransa-cumhuriyet	belcika-kongo	1908-11-15	1960-06-30	2.19	0.939	1547	geoBoundaries COG hatti bagimsiz sinamayi gecmedi	37.98
-1950-06-15	Congo, Democratic Republic of (Zaire)	Uganda	belcika-kongo	ingiltere	1923-10-29	1960-06-30	2.59	0.872	762	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	51.41
-1950-06-15	Congo, Democratic Republic of (Zaire)	Tanzania (Tanganyika)	belcika-kongo	ingiliz-tanganika-mandasi	1923-10-29	1960-06-30	2.32	0.771	522	ince veride ortak sinir yok	
-1950-06-15	Congo, Democratic Republic of (Zaire)	Angola	belcika-kongo	portekiz-angola	1923-10-29	1960-06-30	2.41	0.953	2197	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	3.23
-1950-06-15	Congo, Democratic Republic of (Zaire)	Zambia	belcika-kongo	ingiltere	1923-10-29	1953-08-01	2.98	0.885	1959	geoBoundaries ZMB hatti bagimsiz sinamayi gecmedi	19.72
-1950-06-15	Kenya	Ethiopia	ingiltere	habesistan	1941-11-30	1963-12-12	2.57	0.904	732	geoBoundaries KEN hatti bagimsiz sinamayi gecmedi	3.09
-1950-06-15	Tanzania (Tanganyika)	Mozambique	ingiliz-tanganika-mandasi	portekiz-mozambik	1923-10-29	1961-12-09	2.92	0.879	663	geoBoundaries TZA hatti bagimsiz sinamayi gecmedi	4.58
-1950-06-15	Tanzania (Tanganyika)	Malawi	ingiliz-tanganika-mandasi	ingiltere	1922-07-20	1953-08-01	2.26	0.947	452	geoBoundaries TZA hatti bagimsiz sinamayi gecmedi	233.55
-1950-06-15	British Somaliland (Somaliland Republic)	Ethiopia	ingiltere	habesistan	1941-11-30	1960-06-26	2.13	0.895	727	ince veri yok (geoBoundaries SOL)	
-1950-06-15	British Somaliland (Somaliland Republic)	Italian Somaliland	ingiltere	somali-italyan-vesayet	1950-04-01	1960-06-26	28.48	0.016	448	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)	
-1950-06-15	Ethiopia	Eritrea	habesistan	eritre-ingiliz-askeri-idaresi	1941-11-30	1952-09-15	2.44	0.806	878	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	30.07
-1950-06-15	Angola	Zambia	portekiz-angola	ingiltere	1911-08-18	1953-08-01	6.32	0.726	1107	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)	
-1950-06-15	Mozambique	Malawi	portekiz-mozambik	ingiltere	1923-10-29	1953-08-01	4.33	0.734	1427	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	200.35
-1950-06-15	Mozambique	Swaziland (Eswatini)	portekiz-mozambik	ingiliz-svaziland	1903-01-01	1968-09-06	2.08	0.883	112	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	3.53
-1950-06-15	Algeria	Tunisia	fransa-cumhuriyet	tunus-beyligi-fransiz	1886-01-01	1956-03-20	2.29	0.841	887	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	4.2
-1950-06-15	Algeria	Libya	fransa-cumhuriyet	libya-ingiliz-askeri-idaresi	1943-01-23	1951-12-24	2.4	0.876	975	geoBoundaries LBY hatti bagimsiz sinamayi gecmedi	7.96
-1950-06-15	Tunisia	Libya	tunus-beyligi-fransiz	libya-ingiliz-askeri-idaresi	1943-01-23	1951-12-24	2.74	0.869	444	geoBoundaries LBY hatti bagimsiz sinamayi gecmedi	4.67
-1950-06-15	Libya	Egypt	libya-ingiliz-askeri-idaresi	misir-kralligi	1943-01-23	1951-12-24	2.04	0.896	1131	geoBoundaries LBY hatti bagimsiz sinamayi gecmedi	2.21
-1950-06-15	Turkey (Ottoman Empire)	Syria	turkiye-cumhuriyeti	suriye-cumhuriyeti-1946	1946-04-17	1958-02-22	2.64	0.917	776	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	2.1
-1950-06-15	Iraq	Saudi Arabia	irak-kralligi	suudi-arabistan	1932-09-23	1958-07-14	5.56	0.452	819	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)	
-1950-06-15	Egypt	Israel	misir-kralligi	israil-devleti	1948-05-14	1953-06-18	2.72	0.512	209	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	2.9
-1950-06-15	Syria	Jordan	suriye-cumhuriyeti-1946	urdun-hasimi-krallik	1946-05-25	1958-02-22	2.18	0.889	361	geoBoundaries JOR hatti bagimsiz sinamayi gecmedi	3.6
-1950-06-15	Syria	Israel	suriye-cumhuriyeti-1946	israil-devleti	1948-05-14	1958-02-22	22.86	0.0	72	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)	
-1950-06-15	Lebanon	Israel	lubnan-cumhuriyeti	israil-devleti	1948-05-14	1967-06-10	20.91	0.887	71	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)	
-1950-06-15	Korea, People's Republic of	Korea, Republic of	kuzey-kore	guney-kore	1948-09-09	2000-12-31	3.79	0.781	213	geoBoundaries KOR hatti bagimsiz sinamayi gecmedi	3.38
-1950-06-15	India	Pakistan	hindistan-cumhuriyeti	pakistan	1949-01-05	1971-12-16	3.59	0.378	4935	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)	
-1950-06-15	Myanmar (Burma)	Thailand	myanmar-birmanya	siyam-chakri	1948-01-04	2000-12-31	4.05	0.528	1788	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	2.65
-1950-06-15	Thailand	Cambodia (Kampuchea)	siyam-chakri	fransiz-cinhindi	1923-10-29	1953-11-09	3.54	0.623	663	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	2.66
-1950-06-15	Thailand	Laos	siyam-chakri	fransiz-cinhindi	1923-10-29	1953-10-22	3.39	0.778	1546	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	2.52
-1938-06-15	Haiti	Dominican Republic	haiti	dominik-cumhuriyeti	1923-10-29	2000-12-31	3.96	0.968	256	geoBoundaries DOM hatti bagimsiz sinamayi gecmedi	3.06
-1938-06-15	Colombia	Venezuela	kolombiya-cumhuriyeti	venezuela-cumhuriyeti	1923-10-29	2000-12-31	2.25	0.954	2081	geoBoundaries COL hatti bagimsiz sinamayi gecmedi	7.19
-1938-06-15	Colombia	Peru	kolombiya-cumhuriyeti	peru-cumhuriyeti	1923-10-29	1942-01-29	245.78	0.424	752	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)	
-1938-06-15	Colombia	Brazil	kolombiya-cumhuriyeti	brezilya-cumhuriyeti	1923-10-29	2000-12-31	2.27	0.952	1416	geoBoundaries BRA hatti bagimsiz sinamayi gecmedi	24.62
-1938-06-15	Venezuela	Guyana	venezuela-cumhuriyeti	ingiliz-guyanasi	1923-10-29	1966-05-26	2.8	0.956	609	geoBoundaries GUY hatti bagimsiz sinamayi gecmedi	6.55
-1938-06-15	Guyana	Surinam	ingiliz-guyanasi	oyana-trio-halklari	1886-01-01	1966-05-26	3.3	0.959	617	geoBoundaries GUY hatti bagimsiz sinamayi gecmedi	2.45
-1938-06-15	Guyana	Brazil	ingiliz-guyanasi	brezilya-cumhuriyeti	1923-10-29	1966-05-26	2.69	0.953	1026	geoBoundaries GUY hatti bagimsiz sinamayi gecmedi	2.34
-1938-06-15	Peru	Brazil	peru-cumhuriyeti	brezilya-cumhuriyeti	1923-10-29	2000-12-31	3.15	0.935	1709	geoBoundaries PER hatti bagimsiz sinamayi gecmedi	4.33
-1938-06-15	Peru	Bolivia	peru-cumhuriyeti	bolivya-cumhuriyeti	1923-10-29	2000-12-31	3.69	0.819	968	geoBoundaries PER hatti bagimsiz sinamayi gecmedi	21.71
-1938-06-15	Brazil	Argentina	brezilya-cumhuriyeti	arjantin-cumhuriyeti	1923-10-29	2000-12-31	4.98	0.891	839	geoBoundaries ARG hatti bagimsiz sinamayi gecmedi	2.11
-1938-06-15	Bolivia	Argentina	bolivya-cumhuriyeti	arjantin-cumhuriyeti	1923-10-29	1938-07-21	2.17	0.886	735	geoBoundaries BOL hatti bagimsiz sinamayi gecmedi	18.54
-1938-06-15	Chile	Argentina	sili-cumhuriyeti	arjantin-cumhuriyeti	1923-10-29	2000-12-31	2.97	0.906	4800	geoBoundaries CHL hatti bagimsiz sinamayi gecmedi	42.35
-1938-06-15	Argentina	Uruguay	arjantin-cumhuriyeti	uruguay-cumhuriyeti	1923-10-29	2000-12-31	7.45	0.941	299	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)	
-1938-06-15	Belgium	France	belcika	fransa-cumhuriyet	1923-10-29	2000-12-31	3.61	0.862	435	geoBoundaries FRA hatti bagimsiz sinamayi gecmedi	3.11
-1938-06-15	France	Switzerland	fransa-cumhuriyet	isvicre	1923-10-29	2000-12-31	2.93	0.928	425	geoBoundaries FRA hatti bagimsiz sinamayi gecmedi	19.38
-1938-06-15	France	Spain	fransa-cumhuriyet	ispanya	1923-10-29	2000-12-31	2.9	0.949	551	geoBoundaries FRA hatti bagimsiz sinamayi gecmedi	3.45
-1938-06-15	France	Italy/Sardinia	fransa-cumhuriyet	italya	1923-10-29	1946-06-18	2.89	0.89	378	geoBoundaries FRA hatti bagimsiz sinamayi gecmedi	8.53
-1938-06-15	Estonia	Latvia	estonya	letonya	1923-10-29	1940-06-02	2.14	0.82	370	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)	
-1938-06-15	Niger	Libya	fransa-cumhuriyet	italya	1923-10-29	1943-01-23	2.12	0.824	340	geoBoundaries LBY hatti bagimsiz sinamayi gecmedi	2.15
-1938-06-15	Ghana	Togo	ingiltere	fransiz-togo	1922-07-20	1956-03-06	292.91	0.896	44	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)	
-1938-06-15	Cameroon	Nigeria	fransiz-kamerun-mandasi	ingiltere	1922-07-20	1960-01-01	588.24	0.794	99	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)	
-1938-06-15	Chad	Libya	fransa-cumhuriyet	italya	1934-07-20	1943-01-23	8.85	0.131	1018	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)	
-1938-06-15	Congo, Democratic Republic of (Zaire)	Uganda	belcika-kongo	ingiltere	1923-10-29	1960-06-30	2.59	0.872	762	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	51.41
-1938-06-15	Congo, Democratic Republic of (Zaire)	Tanzania (Tanganyika)	belcika-kongo	ingiliz-tanganika-mandasi	1923-10-29	1960-06-30	2.32	0.771	522	ince veride ortak sinir yok	
-1938-06-15	Congo, Democratic Republic of (Zaire)	Angola	belcika-kongo	portekiz-angola	1923-10-29	1960-06-30	2.41	0.953	2197	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	3.23
-1938-06-15	Congo, Democratic Republic of (Zaire)	Zambia	belcika-kongo	ingiltere	1923-10-29	1953-08-01	2.98	0.885	1959	geoBoundaries ZMB hatti bagimsiz sinamayi gecmedi	19.72
-1938-06-15	Kenya	Ethiopia	ingiltere	italyan-dogu-afrikasi	1936-06-01	1941-11-30	2.57	0.904	732	geoBoundaries KEN hatti bagimsiz sinamayi gecmedi	3.09
-1938-06-15	Tanzania (Tanganyika)	Mozambique	ingiliz-tanganika-mandasi	portekiz-mozambik	1923-10-29	1961-12-09	2.92	0.879	663	geoBoundaries TZA hatti bagimsiz sinamayi gecmedi	4.58
-1938-06-15	British Somaliland (Somaliland Republic)	Ethiopia	ingiltere	italyan-dogu-afrikasi	1936-06-01	1941-11-30	2.13	0.895	727	ince veri yok (geoBoundaries SOL)	
-1938-06-15	Angola	Zambia	portekiz-angola	ingiltere	1911-08-18	1953-08-01	6.32	0.726	1107	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)	
-1938-06-15	Mozambique	Swaziland (Eswatini)	portekiz-mozambik	ingiliz-svaziland	1903-01-01	1968-09-06	2.08	0.883	112	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	3.53
-1938-06-15	Algeria	Tunisia	fransa-cumhuriyet	tunus-beyligi-fransiz	1886-01-01	1956-03-20	2.29	0.841	887	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	4.2
-1938-06-15	Algeria	Libya	fransa-cumhuriyet	italya	1923-10-29	1943-01-23	2.4	0.876	975	geoBoundaries LBY hatti bagimsiz sinamayi gecmedi	7.96
-1938-06-15	Tunisia	Libya	tunus-beyligi-fransiz	italya	1923-10-29	1943-01-23	2.74	0.869	444	geoBoundaries LBY hatti bagimsiz sinamayi gecmedi	4.67
-1938-06-15	Libya	Egypt	italya	misir-kralligi	1925-12-06	1943-01-23	2.04	0.896	1131	geoBoundaries LBY hatti bagimsiz sinamayi gecmedi	2.21
-1938-06-15	Turkey (Ottoman Empire)	Syria	turkiye-cumhuriyeti	suriye-lubnan-mandasi	1923-10-29	1946-04-17	2.64	0.917	776	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	2.1
-1938-06-15	Iraq	Saudi Arabia	irak-kralligi	suudi-arabistan	1932-09-23	1958-07-14	5.56	0.452	819	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)	
-1938-06-15	Syria	Jordan	suriye-lubnan-mandasi	urdun-emirligi	1923-10-29	1946-04-17	2.18	0.889	361	geoBoundaries JOR hatti bagimsiz sinamayi gecmedi	3.6
-1938-06-15	Myanmar (Burma)	Thailand	ingiliz-burma	siyam-chakri	1937-04-01	1948-01-04	4.05	0.528	1788	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	2.65
-1938-06-15	Thailand	Cambodia (Kampuchea)	siyam-chakri	fransiz-cinhindi	1923-10-29	1953-11-09	3.54	0.623	663	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	2.66
-1938-06-15	Thailand	Laos	siyam-chakri	fransiz-cinhindi	1923-10-29	1953-10-22	3.39	0.778	1546	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	2.52
-1938-06-15	Indonesia	East Timor	hollanda-dogu-hint	portekiz-timor	1886-01-01	1942-02-24	5.47	0.63	186	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)	
+kesit	cs_a	cs_b	atlas_a	atlas_b	f	t	p95_km	kapsama	cs_km	ince_durum	ince_gb_p95	kismi_parca	kismi_km	kismi_pay
+1950-06-15	Haiti	Dominican Republic	haiti	dominik-cumhuriyeti	1923-10-29	2000-12-31	3.96	0.968	256	geoBoundaries DOM hatti bagimsiz sinamayi gecmedi	3.06	4	167	0.61
+1950-06-15	Colombia	Venezuela	kolombiya-cumhuriyeti	venezuela-cumhuriyeti	1923-10-29	2000-12-31	2.25	0.954	2081	geoBoundaries COL hatti bagimsiz sinamayi gecmedi	7.19	26	770	0.35
+1950-06-15	Colombia	Ecuador	kolombiya-cumhuriyeti	ekvador-cumhuriyeti	1942-01-29	2000-12-31	3.78	0.922	484	geoBoundaries ECU hatti bagimsiz sinamayi gecmedi	6.53	7	112	0.22
+1950-06-15	Colombia	Peru	kolombiya-cumhuriyeti	peru-cumhuriyeti	1942-01-29	2000-12-31	8.96	0.43	1097	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)		3	42	0.03
+1950-06-15	Colombia	Brazil	kolombiya-cumhuriyeti	brezilya-cumhuriyeti	1923-10-29	2000-12-31	2.27	0.952	1416	geoBoundaries BRA hatti bagimsiz sinamayi gecmedi	24.62	8	170	0.32
+1950-06-15	Venezuela	Guyana	venezuela-cumhuriyeti	ingiliz-guyanasi	1923-10-29	1966-05-26	2.8	0.956	609	geoBoundaries GUY hatti bagimsiz sinamayi gecmedi	6.55	12	448	0.70
+1950-06-15	Guyana	Surinam	ingiliz-guyanasi	oyana-trio-halklari	1886-01-01	1966-05-26	3.3	0.959	617	geoBoundaries GUY hatti bagimsiz sinamayi gecmedi	2.45	18	556	0.78
+1950-06-15	Guyana	Brazil	ingiliz-guyanasi	brezilya-cumhuriyeti	1923-10-29	1966-05-26	2.69	0.953	1026	geoBoundaries GUY hatti bagimsiz sinamayi gecmedi	2.34	24	831	0.76
+1950-06-15	Ecuador	Peru	ekvador-cumhuriyeti	peru-cumhuriyeti	1942-01-29	2000-12-31	2.51	0.936	1285	geoBoundaries ECU hatti bagimsiz sinamayi gecmedi	5.36	10	351	0.27
+1950-06-15	Peru	Brazil	peru-cumhuriyeti	brezilya-cumhuriyeti	1923-10-29	2000-12-31	3.15	0.935	1709	geoBoundaries PER hatti bagimsiz sinamayi gecmedi	4.33	21	774	0.42
+1950-06-15	Peru	Bolivia	peru-cumhuriyeti	bolivya-cumhuriyeti	1923-10-29	2000-12-31	3.69	0.819	968	geoBoundaries PER hatti bagimsiz sinamayi gecmedi	21.71	4	56	0.06
+1950-06-15	Brazil	Argentina	brezilya-cumhuriyeti	arjantin-cumhuriyeti	1923-10-29	2000-12-31	4.98	0.891	839	geoBoundaries ARG hatti bagimsiz sinamayi gecmedi	2.11	0	0	
+1950-06-15	Bolivia	Paraguay	bolivya-cumhuriyeti	paraguay-cumhuriyeti	1938-07-21	2000-12-31	5.66	0.71	741	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)		4	516	0.69
+1950-06-15	Bolivia	Argentina	bolivya-cumhuriyeti	arjantin-cumhuriyeti	1938-07-21	2000-12-31	2.17	0.939	695	geoBoundaries BOL hatti bagimsiz sinamayi gecmedi	18.54	9	320	0.45
+1950-06-15	Paraguay	Argentina	paraguay-cumhuriyeti	arjantin-cumhuriyeti	1923-10-29	2000-12-31	2.75	0.936	1522	geoBoundaries ARG hatti bagimsiz sinamayi gecmedi	8.76	0	0	
+1950-06-15	Chile	Argentina	sili-cumhuriyeti	arjantin-cumhuriyeti	1923-10-29	2000-12-31	2.97	0.906	4800	geoBoundaries CHL hatti bagimsiz sinamayi gecmedi	42.35	61	1663	0.34
+1950-06-15	Argentina	Uruguay	arjantin-cumhuriyeti	uruguay-cumhuriyeti	1923-10-29	2000-12-31	7.45	0.941	299	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)		4	49	0.15
+1950-06-15	Belgium	France	belcika	fransa-cumhuriyet	1923-10-29	2000-12-31	3.61	0.862	435	geoBoundaries FRA hatti bagimsiz sinamayi gecmedi	3.11	0	0	
+1950-06-15	France	Switzerland	fransa-cumhuriyet	isvicre	1923-10-29	2000-12-31	2.93	0.928	425	geoBoundaries FRA hatti bagimsiz sinamayi gecmedi	19.38	0	0	
+1950-06-15	France	Spain	fransa-cumhuriyet	ispanya	1923-10-29	2000-12-31	2.9	0.949	551	geoBoundaries FRA hatti bagimsiz sinamayi gecmedi	3.45	0	0	
+1950-06-15	France	Italy/Sardinia	fransa-cumhuriyet	italya-cumhuriyeti	1946-06-18	2000-12-31	2.89	0.89	378	geoBoundaries FRA hatti bagimsiz sinamayi gecmedi	8.53	1	20	0.05
+1950-06-15	Hungary	Rumania	macaristan-halk	romanya-halk	1947-12-30	1989-10-23	2.41	0.92	357	geoBoundaries ROU hatti bagimsiz sinamayi gecmedi	3.07	5	165	0.51
+1950-06-15	Bulgaria	Rumania	bulgaristan-halk	romanya-halk	1947-12-30	1989-12-22	4.98	0.552	663	geoBoundaries ROU hatti bagimsiz sinamayi gecmedi	33.74	6	253	0.38
+1950-06-15	Niger	Libya	fransa-cumhuriyet	libya-ingiliz-askeri-idaresi	1943-01-23	1951-12-24	2.12	0.824	340	geoBoundaries LBY hatti bagimsiz sinamayi gecmedi	2.15	10	692	0.87
+1950-06-15	Guinea	Liberia	fransa-cumhuriyet	liberya	1911-01-01	1958-10-02	6.06	0.793	393	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)		11	344	0.71
+1950-06-15	Ghana	Togo	ingiltere	fransiz-togo	1922-07-20	1956-03-06	292.91	0.896	44	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)		2	32	0.04
+1950-06-15	Cameroon	Nigeria	fransiz-kamerun-mandasi	ingiltere	1922-07-20	1960-01-01	588.24	0.794	99	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)		2	44	0.03
+1950-06-15	Cameroon	Gabon	fransiz-kamerun-mandasi	fransa-cumhuriyet	1922-07-20	1960-01-01	2.35	0.941	222	geoBoundaries CMR hatti bagimsiz sinamayi gecmedi	4.18	16	773	0.77
+1950-06-15	Cameroon	Chad	fransiz-kamerun-mandasi	fransa-cumhuriyet	1922-07-20	1960-01-01	2.78	0.851	1001	geoBoundaries CMR hatti bagimsiz sinamayi gecmedi	6.79	16	773	0.50
+1950-06-15	Cameroon	Congo	fransiz-kamerun-mandasi	fransa-cumhuriyet	1922-07-20	1960-01-01	3.64	0.916	394	geoBoundaries CMR hatti bagimsiz sinamayi gecmedi	2.72	16	773	0.19
+1950-06-15	Chad	Libya	fransa-cumhuriyet	libya-ingiliz-askeri-idaresi	1943-01-23	1951-12-24	8.85	0.131	1018	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)		10	692	0.23
+1950-06-15	Congo	Congo, Democratic Republic of (Zaire)	fransa-cumhuriyet	belcika-kongo	1908-11-15	1960-06-30	2.19	0.939	1547	geoBoundaries COG hatti bagimsiz sinamayi gecmedi	37.98	22	660	0.42
+1950-06-15	Congo, Democratic Republic of (Zaire)	Uganda	belcika-kongo	ingiltere	1923-10-29	1960-06-30	2.59	0.872	762	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	51.41	0	0	
+1950-06-15	Congo, Democratic Republic of (Zaire)	Tanzania (Tanganyika)	belcika-kongo	ingiliz-tanganika-mandasi	1923-10-29	1960-06-30	2.32	0.771	522	ince veride ortak sinir yok		0	0	
+1950-06-15	Congo, Democratic Republic of (Zaire)	Angola	belcika-kongo	portekiz-angola	1923-10-29	1960-06-30	2.41	0.953	2197	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	3.23	0	0	
+1950-06-15	Congo, Democratic Republic of (Zaire)	Zambia	belcika-kongo	ingiltere	1923-10-29	1953-08-01	2.98	0.885	1959	geoBoundaries ZMB hatti bagimsiz sinamayi gecmedi	19.72	0	0	
+1950-06-15	Kenya	Ethiopia	ingiltere	habesistan	1941-11-30	1963-12-12	2.57	0.904	732	geoBoundaries KEN hatti bagimsiz sinamayi gecmedi	3.09	10	438	0.60
+1950-06-15	Tanzania (Tanganyika)	Mozambique	ingiliz-tanganika-mandasi	portekiz-mozambik	1923-10-29	1961-12-09	2.92	0.879	663	geoBoundaries TZA hatti bagimsiz sinamayi gecmedi	4.58	0	0	
+1950-06-15	Tanzania (Tanganyika)	Malawi	ingiliz-tanganika-mandasi	ingiltere	1922-07-20	1953-08-01	2.26	0.947	452	geoBoundaries TZA hatti bagimsiz sinamayi gecmedi	233.55	3	90	0.19
+1950-06-15	British Somaliland (Somaliland Republic)	Ethiopia	ingiltere	habesistan	1941-11-30	1960-06-26	2.13	0.895	727	ince veri yok (geoBoundaries SOL)		10	438	
+1950-06-15	British Somaliland (Somaliland Republic)	Italian Somaliland	ingiltere	somali-italyan-vesayet	1950-04-01	1960-06-26	28.48	0.016	448	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)		0	0	
+1950-06-15	Ethiopia	Eritrea	habesistan	eritre-ingiliz-askeri-idaresi	1941-11-30	1952-09-15	2.44	0.806	878	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	30.07	7	150	0.17
+1950-06-15	Angola	Zambia	portekiz-angola	ingiltere	1911-08-18	1953-08-01	6.32	0.726	1107	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)		8	636	0.56
+1950-06-15	Mozambique	Malawi	portekiz-mozambik	ingiltere	1923-10-29	1953-08-01	4.33	0.734	1427	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	200.35	14	760	0.50
+1950-06-15	Mozambique	Swaziland (Eswatini)	portekiz-mozambik	ingiliz-svaziland	1903-01-01	1968-09-06	2.08	0.883	112	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	3.53	3	58	0.50
+1950-06-15	Algeria	Tunisia	fransa-cumhuriyet	tunus-beyligi-fransiz	1886-01-01	1956-03-20	2.29	0.841	887	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	4.2	7	175	0.19
+1950-06-15	Algeria	Libya	fransa-cumhuriyet	libya-ingiliz-askeri-idaresi	1943-01-23	1951-12-24	2.4	0.876	975	geoBoundaries LBY hatti bagimsiz sinamayi gecmedi	7.96	10	692	0.16
+1950-06-15	Tunisia	Libya	tunus-beyligi-fransiz	libya-ingiliz-askeri-idaresi	1943-01-23	1951-12-24	2.74	0.869	444	geoBoundaries LBY hatti bagimsiz sinamayi gecmedi	4.67	4	114	0.25
+1950-06-15	Libya	Egypt	libya-ingiliz-askeri-idaresi	misir-kralligi	1943-01-23	1951-12-24	2.04	0.896	1131	geoBoundaries LBY hatti bagimsiz sinamayi gecmedi	2.21	9	992	0.87
+1950-06-15	Turkey (Ottoman Empire)	Syria	turkiye-cumhuriyeti	suriye-cumhuriyeti-1946	1946-04-17	1958-02-22	2.64	0.917	776	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	2.1	9	721	0.89
+1950-06-15	Iraq	Saudi Arabia	irak-kralligi	suudi-arabistan	1932-09-23	1958-07-14	5.56	0.452	819	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)		4	354	0.43
+1950-06-15	Egypt	Israel	misir-kralligi	israil-devleti	1948-05-14	1953-06-18	2.72	0.512	209	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	2.9	4	117	0.56
+1950-06-15	Syria	Jordan	suriye-cumhuriyeti-1946	urdun-hasimi-krallik	1946-05-25	1958-02-22	2.18	0.889	361	geoBoundaries JOR hatti bagimsiz sinamayi gecmedi	3.6	7	274	0.78
+1950-06-15	Syria	Israel	suriye-cumhuriyeti-1946	israil-devleti	1948-05-14	1958-02-22	22.86	0.0	72	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)		0	0	0.00
+1950-06-15	Lebanon	Israel	lubnan-cumhuriyeti	israil-devleti	1948-05-14	1967-06-10	20.91	0.887	71	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)		2	72	0.69
+1950-06-15	Korea, People's Republic of	Korea, Republic of	kuzey-kore	guney-kore	1948-09-09	2000-12-31	3.79	0.781	213	geoBoundaries KOR hatti bagimsiz sinamayi gecmedi	3.38	2	121	0.52
+1950-06-15	India	Pakistan	hindistan-cumhuriyeti	pakistan	1949-01-05	1971-12-16	3.59	0.378	4935	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)		31	868	0.32
+1950-06-15	Myanmar (Burma)	Thailand	myanmar-birmanya	siyam-chakri	1948-01-04	2000-12-31	4.05	0.528	1788	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	2.65	37	954	0.50
+1950-06-15	Thailand	Cambodia (Kampuchea)	siyam-chakri	fransiz-cinhindi	1923-10-29	1953-11-09	3.54	0.623	663	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	2.66	35	1657	0.63
+1950-06-15	Thailand	Laos	siyam-chakri	fransiz-cinhindi	1923-10-29	1953-10-22	3.39	0.778	1546	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	2.52	35	1657	0.73
+1938-06-15	Haiti	Dominican Republic	haiti	dominik-cumhuriyeti	1923-10-29	2000-12-31	3.96	0.968	256	geoBoundaries DOM hatti bagimsiz sinamayi gecmedi	3.06	0	0	
+1938-06-15	Colombia	Venezuela	kolombiya-cumhuriyeti	venezuela-cumhuriyeti	1923-10-29	2000-12-31	2.25	0.954	2081	geoBoundaries COL hatti bagimsiz sinamayi gecmedi	7.19	0	0	
+1938-06-15	Colombia	Peru	kolombiya-cumhuriyeti	peru-cumhuriyeti	1923-10-29	1942-01-29	245.78	0.424	752	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)		1	14	0.01
+1938-06-15	Colombia	Brazil	kolombiya-cumhuriyeti	brezilya-cumhuriyeti	1923-10-29	2000-12-31	2.27	0.952	1416	geoBoundaries BRA hatti bagimsiz sinamayi gecmedi	24.62	0	0	
+1938-06-15	Venezuela	Guyana	venezuela-cumhuriyeti	ingiliz-guyanasi	1923-10-29	1966-05-26	2.8	0.956	609	geoBoundaries GUY hatti bagimsiz sinamayi gecmedi	6.55	0	0	
+1938-06-15	Guyana	Surinam	ingiliz-guyanasi	oyana-trio-halklari	1886-01-01	1966-05-26	3.3	0.959	617	geoBoundaries GUY hatti bagimsiz sinamayi gecmedi	2.45	0	0	
+1938-06-15	Guyana	Brazil	ingiliz-guyanasi	brezilya-cumhuriyeti	1923-10-29	1966-05-26	2.69	0.953	1026	geoBoundaries GUY hatti bagimsiz sinamayi gecmedi	2.34	0	0	
+1938-06-15	Peru	Brazil	peru-cumhuriyeti	brezilya-cumhuriyeti	1923-10-29	2000-12-31	3.15	0.935	1709	geoBoundaries PER hatti bagimsiz sinamayi gecmedi	4.33	0	0	
+1938-06-15	Peru	Bolivia	peru-cumhuriyeti	bolivya-cumhuriyeti	1923-10-29	2000-12-31	3.69	0.819	968	geoBoundaries PER hatti bagimsiz sinamayi gecmedi	21.71	0	0	
+1938-06-15	Brazil	Argentina	brezilya-cumhuriyeti	arjantin-cumhuriyeti	1923-10-29	2000-12-31	4.98	0.891	839	geoBoundaries ARG hatti bagimsiz sinamayi gecmedi	2.11	0	0	
+1938-06-15	Bolivia	Argentina	bolivya-cumhuriyeti	arjantin-cumhuriyeti	1923-10-29	1938-07-21	2.17	0.886	735	geoBoundaries BOL hatti bagimsiz sinamayi gecmedi	18.54	9	320	0.45
+1938-06-15	Chile	Argentina	sili-cumhuriyeti	arjantin-cumhuriyeti	1923-10-29	2000-12-31	2.97	0.906	4800	geoBoundaries CHL hatti bagimsiz sinamayi gecmedi	42.35	0	0	
+1938-06-15	Argentina	Uruguay	arjantin-cumhuriyeti	uruguay-cumhuriyeti	1923-10-29	2000-12-31	7.45	0.941	299	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)		0	0	
+1938-06-15	Belgium	France	belcika	fransa-cumhuriyet	1923-10-29	2000-12-31	3.61	0.862	435	geoBoundaries FRA hatti bagimsiz sinamayi gecmedi	3.11	0	0	
+1938-06-15	France	Switzerland	fransa-cumhuriyet	isvicre	1923-10-29	2000-12-31	2.93	0.928	425	geoBoundaries FRA hatti bagimsiz sinamayi gecmedi	19.38	0	0	
+1938-06-15	France	Spain	fransa-cumhuriyet	ispanya	1923-10-29	2000-12-31	2.9	0.949	551	geoBoundaries FRA hatti bagimsiz sinamayi gecmedi	3.45	0	0	
+1938-06-15	France	Italy/Sardinia	fransa-cumhuriyet	italya	1923-10-29	1946-06-18	2.89	0.89	378	geoBoundaries FRA hatti bagimsiz sinamayi gecmedi	8.53	0	0	
+1938-06-15	Estonia	Latvia	estonya	letonya	1923-10-29	1940-06-02	2.14	0.82	370	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)		5	310	0.93
+1938-06-15	Niger	Libya	fransa-cumhuriyet	italya	1923-10-29	1943-01-23	2.12	0.824	340	geoBoundaries LBY hatti bagimsiz sinamayi gecmedi	2.15	0	0	
+1938-06-15	Ghana	Togo	ingiltere	fransiz-togo	1922-07-20	1956-03-06	292.91	0.896	44	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)		0	0	
+1938-06-15	Cameroon	Nigeria	fransiz-kamerun-mandasi	ingiltere	1922-07-20	1960-01-01	588.24	0.794	99	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)		0	0	
+1938-06-15	Chad	Libya	fransa-cumhuriyet	italya	1934-07-20	1943-01-23	8.85	0.131	1018	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)		0	0	
+1938-06-15	Congo, Democratic Republic of (Zaire)	Uganda	belcika-kongo	ingiltere	1923-10-29	1960-06-30	2.59	0.872	762	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	51.41	0	0	
+1938-06-15	Congo, Democratic Republic of (Zaire)	Tanzania (Tanganyika)	belcika-kongo	ingiliz-tanganika-mandasi	1923-10-29	1960-06-30	2.32	0.771	522	ince veride ortak sinir yok		0	0	
+1938-06-15	Congo, Democratic Republic of (Zaire)	Angola	belcika-kongo	portekiz-angola	1923-10-29	1960-06-30	2.41	0.953	2197	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	3.23	0	0	
+1938-06-15	Congo, Democratic Republic of (Zaire)	Zambia	belcika-kongo	ingiltere	1923-10-29	1953-08-01	2.98	0.885	1959	geoBoundaries ZMB hatti bagimsiz sinamayi gecmedi	19.72	0	0	
+1938-06-15	Kenya	Ethiopia	ingiltere	italyan-dogu-afrikasi	1936-06-01	1941-11-30	2.57	0.904	732	geoBoundaries KEN hatti bagimsiz sinamayi gecmedi	3.09	10	438	0.60
+1938-06-15	Tanzania (Tanganyika)	Mozambique	ingiliz-tanganika-mandasi	portekiz-mozambik	1923-10-29	1961-12-09	2.92	0.879	663	geoBoundaries TZA hatti bagimsiz sinamayi gecmedi	4.58	0	0	
+1938-06-15	British Somaliland (Somaliland Republic)	Ethiopia	ingiltere	italyan-dogu-afrikasi	1936-06-01	1941-11-30	2.13	0.895	727	ince veri yok (geoBoundaries SOL)		10	438	
+1938-06-15	Angola	Zambia	portekiz-angola	ingiltere	1911-08-18	1953-08-01	6.32	0.726	1107	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)		0	0	
+1938-06-15	Mozambique	Swaziland (Eswatini)	portekiz-mozambik	ingiliz-svaziland	1903-01-01	1968-09-06	2.08	0.883	112	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	3.53	0	0	
+1938-06-15	Algeria	Tunisia	fransa-cumhuriyet	tunus-beyligi-fransiz	1886-01-01	1956-03-20	2.29	0.841	887	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	4.2	0	0	
+1938-06-15	Algeria	Libya	fransa-cumhuriyet	italya	1923-10-29	1943-01-23	2.4	0.876	975	geoBoundaries LBY hatti bagimsiz sinamayi gecmedi	7.96	0	0	
+1938-06-15	Tunisia	Libya	tunus-beyligi-fransiz	italya	1923-10-29	1943-01-23	2.74	0.869	444	geoBoundaries LBY hatti bagimsiz sinamayi gecmedi	4.67	0	0	
+1938-06-15	Libya	Egypt	italya	misir-kralligi	1925-12-06	1943-01-23	2.04	0.896	1131	geoBoundaries LBY hatti bagimsiz sinamayi gecmedi	2.21	9	992	0.87
+1938-06-15	Turkey (Ottoman Empire)	Syria	turkiye-cumhuriyeti	suriye-lubnan-mandasi	1923-10-29	1946-04-17	2.64	0.917	776	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	2.1	3	441	0.89
+1938-06-15	Iraq	Saudi Arabia	irak-kralligi	suudi-arabistan	1932-09-23	1958-07-14	5.56	0.452	819	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)		0	0	
+1938-06-15	Syria	Jordan	suriye-lubnan-mandasi	urdun-emirligi	1923-10-29	1946-04-17	2.18	0.889	361	geoBoundaries JOR hatti bagimsiz sinamayi gecmedi	3.6	7	274	0.78
+1938-06-15	Myanmar (Burma)	Thailand	ingiliz-burma	siyam-chakri	1937-04-01	1948-01-04	4.05	0.528	1788	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	2.65	37	954	0.50
+1938-06-15	Thailand	Cambodia (Kampuchea)	siyam-chakri	fransiz-cinhindi	1923-10-29	1953-11-09	3.54	0.623	663	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	2.66	0	0	
+1938-06-15	Thailand	Laos	siyam-chakri	fransiz-cinhindi	1923-10-29	1953-10-22	3.39	0.778	1546	iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)	2.52	0	0	
+1938-06-15	Indonesia	East Timor	hollanda-dogu-hint	portekiz-timor	1886-01-01	1942-02-24	5.47	0.63	186	CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)		0	0	0.00
