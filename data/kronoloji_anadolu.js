@@ -823,11 +823,11 @@ window.KRONOLOJI_ANADOLU = [
   d:"Kösedağ bozgununun ardından vezir Müezzebüddin Ali, Moğol kumandanı Baycu Noyan ile görüşerek Selçuklu Devleti'nin Moğollara tâbi olmasını ve yıllık 360.000 dirhem, 10.000 koyun, 1000 sığır-deve haraç ödemeyi kabul etti.",
   kaynak:"keyhusrev-ii" },
 
-{ kimlik:"m-007059", taraflar:["selcuklu"], t:"1244-01-01", b:"Mevlânâ'nın Şems-i Tebrîzî ile karşılaşması", tur:"kultur",
+{ kimlik:"m-007059", taraflar:["selcuklu"], t:"1244-11-29", gun:"26 Cemâziyelâhir 642 (29 Kasım 1244, Jülyen); Eflâkî anlatısı", b:"Mevlânâ'nın Şems-i Tebrîzî ile karşılaşması", tur:"kultur",
   onem:4, dunya:1, kapsam:"ic", etiket:["Mevlânâ", "Şems-i Tebrîzî", "tasavvuf", "konu-din", "konu-kultur"],
   yer_id:"Konya",
   d:"1244 yılında Konya'da Şems-i Tebrîzî ile karşılaşan Mevlânâ Celâleddîn-i Rûmî'nin coşkulu tasavvuf anlayışı bu buluşmayla şekillendi; bu dönem Mevlevîliğin fikrî temellerinin atıldığı süreç olarak kabul edilir.",
-  kaynak:"celaleddin-i-rumi" },
+  kaynak:"celaleddin-i-rumi; TDV Şems-i Tebrîzî (Eflâkî: Konya'ya 26 Cemâziyelâhir 642 / 29 Kasım 1244); B. A. Çetinkaya, Mevlana'nın Hakikat Temaşa Ettiği Ayna: Tebrizli Şems, EKEV Akademi Dergisi 10/29 (2006), dn.52 (Füruzanfer, Mevlana Celaleddin s.75: 26 Cemazelahir 642 / 29 Kasım 1244)", ic_not_t:"UMIT 15.12.2026 (koordinatör görevi A2): t 1244-01-01 → 1244-11-29. Kaynaklar: TDV 'Şems-i Tebrîzî' (Eflâkî) ve Çetinkaya 2006 dn.52 (Füruzanfer'e atıfla) aynı günü verir; tabular hicrî çeviri 26 Cemâziyelâhir 642 = 29 Kasım 1244 Jülyen (1582 öncesi, kaynak günü yazıldı, çevrilmedi). BAĞIMSIZLIK SINIRI: iki kaynak da Eflâkî'ye (Menâkıbü'l-ârifîn) dayanır; ikinci BAĞIMSIZ birincil kaynak (Sipehsâlâr, Sultan Veled) okunmadı. ÇELİŞKİLER: (1) Çetinkaya gövdesi '23 Ekim 1244' yazar, kendi dn.52 ise 29 Kasım der (iç tutarsızlık); (2) Füruzanfer günü 'Cumartesi' verir, Jülyen 29 Kasım 1244 Salı'ya düşer (hafta günü güvenilmez); (3) Füruzanfer başka yerde yılı 1245 verir; (4) bazı kaynaklar ilk karşılaşmayı Konya değil Dımaşk/Halep gösterir (Eflâkî II s.193, Füruzanfer s.185; TDV aktarımı) — 1244 Konya karşılaşması Eflâkî'nin geleneğidir. İki bağımsız kaynakla çürütme yok → TDV günü esas. Geri alma kolay: bağımsız kaynak 23 Ekim ya da başka gün verirse t değişir; çift teyit yoksa 'kesin' sayılmaz (CELISKI Ç-TARTISMA-3)." },
 
 { kimlik:"m-007078", taraflar:["selcuklu"], t:"1246-01-01", b:"II. Gıyâseddin Keyhusrev'in ölümü, II. İzzeddin Keykâvus'un tahta çıkışı", tur:"hukumdar",
   onem:2, dunya:1, kapsam:"ic", etiket:["veraset", "Keykâvus", "konu-kisiler", "konu-hanedan"],
