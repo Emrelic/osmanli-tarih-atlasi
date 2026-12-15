@@ -10,6 +10,10 @@ Betik: `arac/harita2000_pilot.py` (Dalga 2 betiğine `D3` listesi + `Yugoslavia`
 - **f günleri:** `f = max(künye ortak başlangıcı, CShapes sabit-sınır başlangıcı)`; 15 yeni çiftte f ileri alındı (örn. 1991-09-06 Baltık tanınması, 1991-12-26 SSCB sonu, 1992-04-27 Yugoslavya Federal Cumhuriyeti, 1991-11-20 Makedonya). Bu günlere dayanan kronoloji maddeleri Dalga 0 listesinde (±30 gün) mevcut; antlaşma/tanınma günlerinin akademik kaynak okuması YAPILMADI.
 - **Kosova:** Kosova–Makedonya/Arnavutluk kesimleri `yugoslavya-federal-cumhuriyeti` taraflı yazıldı (CShapes 2000'de Kosova ayrı kayıt değil); `unmik-kosova` (1999-06-10→) gövdesi ile taraf uyumu motor deneyinde bakılacak.
 
+## Güncelleme (denetle sonrası)
+
+denetle 8k, defterde olmayan 24 kayıtta (23 hat) körleşme gösterdi; bunlar KOR kümesiyle çıkarıldı. Son durum: d_sinirlar_2000.js 99 kayıt, denetle çıkış 0 (8k ✓, 8a 290). Çıkarılanlar: ae-sa, am-ir, ir-pk, om-sa, ni-cr, qa-sa-2, sr-br, sr-gy-2 (Dalga 2) ve hu-at/hr/si/yu, md-ro, ro-bg/hu/yu, sk-hu, ua-hu, ua-ro (Dalga 1). Aşağıdaki/yukarıdaki 122 kayıt ve %29 rakamları bu çıkarma öncesidir. Hat f günleri: 1990-10-03, 1991-12-26, 1992-04-27, 1993-01-01 madde günüyle aynı; diğerleri için birebir madde yok (borç D-H2000-1215-8).
+
 ## Yazılmayan iş (sebebiyle)
 
 - Kronoloji maddesi yazılmadı: (a) Eritre hukukî bağımsızlığı 24 Mayıs 1993 — atlasta `eritre` künyesi 1991-05-24 (fiilî), 1993-05-24 maddesi YOK; kaynak (referandum 23-25 Nisan, BM kabulü 28 Mayıs 1993) okunmadı. (b) Cidde Antlaşması 12 Haziran 2000 (Yemen–Suudi) maddesi YOK; akademik kaynak okunmadı. İkisi borca.
