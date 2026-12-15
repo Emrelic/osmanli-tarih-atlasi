@@ -62,6 +62,8 @@ araştırılmasın.** Borç defterinin (`BORC-DEFTERI.md`) kardeşidir; Emre'den
 | Ç28 | 10.12 | UMIT 9 ARALIK (celiski-hakem-1210 @7979f2904) | Hakem partisi 1: 10 aday | Ayrıntı denetim/CELISKI-HAKEM-1210.md. Hakem sonucu 4: Ridâniye 22 Ocak (hicrî çeviri farkı) · Baykara ölümü 5 Mayıs 1506 · Şâhruh 12 Mart 1447 · Pânîpet 20 Nisan 1526. Teyitsiz 6 (TDV günü kalır). | — | UYARI Pânîpet: 20 Nisan'ın dayanağı TDV + Bâbürnâme, modern ikinci kaynak yok, Şahin 2023 21 Nisan diyor → KASA teyidi ister, VERİYE UYGULANMAZ. TDV 403 (8 sayfa), Iranica 403, Runciman III/Setton II OKUNMADI | 4 sonuç çıktı (uygulama beklemede), 6 hakem bekliyor |
 | Ç27 | 10.12 | EMRELIC 9 ARALIK (roma-R1R2-1210 @59a459edc) | Principatus imparator doğum/ölüm tarihleri | Galba doğum yılı MÖ 5 ↔ MÖ 3; Titus doğumu, Nerva doğum+ölüm günü, Otho ölüm günü kaynaklarda çelişik/yaklaşık (kartlarda ic_not'ta) | ayrıntı kartlarda | hakem açılmadı | Hakem bekliyor |
 | Ç26 | 10.12 | UMIT 9 ARALIK (roma-R5b-1210) | I. Geoffroi'nin ölümü | 1218 ↔ 1228/1231 | 1218 ↔ 1228/31 | teyit çıkmadı | Hakem bekliyor |
+| Ç-MAC2-1 | 15.12 | MAC 2 devlet-kart (dal claude/devlet-kart-mac2-1215-6d3d70) | Bahtiyâr Hılcî Nedîa/Bengal fethi yılı | atlas 1203 ↔ Haig (CHI III) 1202 (dipnotta ‘bir yıl sonra’ tereddüdü) ↔ Lane-Poole tablo başlığı 1202 | 1202 (iki kaynak) ↔ 1203 | üçüncü kaynak okunmadı | Hakem bekliyor |
+| Ç-MAC2-2 | 15.12 | MAC 2 devlet-kart (kart tartisma-vandal-kartaca-19-ekim-439-mi-23-ekim-mi) | Vandalların Kartaca'yı alış günü 439 | Idatius ve Prosper 19 Ekim ↔ Marcellinus 23 Ekim (Hodgkin, Italy and Her Invaders II ikisini de aktarır, seçmez); atlas yalnız yıl | 19 ↔ 23 Ekim | üçüncü/dördüncü kaynak okunmadı | Hakem bekliyor |
 
 ## Kapalı çelişkiler (hakem sonucu çıktı — tekrar araştırılmaz)
 
