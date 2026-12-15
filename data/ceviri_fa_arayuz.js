@@ -2228,6 +2228,7 @@ Ceviri.ekle("fa","arayuz",{
 "🎭 Magazin":["🎭 خبرهای سرگرمی", "1ade1da6"],
 "🎯 Git":["🎯 برو", "f1638a83"],
 "🏅 Spor":["🏅 ورزش", "9339fb42"],
+"🏕️ Kabile ve Halk":["🏕️ قبایل و مردمان", "ec094d43"],
 "🏙 Şehirler ve Kaleler":["🏙 شهرها و قلعه‌ها", "713019fb"],
 "🏛 Devletler":["🏛 دولت‌ها", "35e9a00d"],
 "🏛️ Mimari ve Şehircilik":["🏛️ معماری و شهرسازی", "a26350df"],
@@ -2314,5 +2315,6 @@ Ceviri.ekle("fa","arayuz",{
 "🛡️ Kahramanlık":["🛡️ قهرمانی", "1b838fb3"],
 "🟡 kare oranı düşük":["🟡 نسبت فریم پایین است", "7a5b2bef"],
 "🧭 Bölgesel olaylar":["🧭 رویدادهای منطقه‌ای", "47166da3"],
+"🧭 Seyahat Anısı":["🧭 سفرنامه", "88aa1c8d"],
 "🪪 Kimdir?":["🪪 کیست؟", "1f9bb427"]
 });

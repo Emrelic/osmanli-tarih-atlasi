@@ -2222,6 +2222,7 @@ Ceviri.ekle("bn","arayuz",{
 "🎭 Magazin":["🎭 মুখরোচক", "1ade1da6"],
 "🎯 Git":["🎯 যান", "f1638a83"],
 "🏅 Spor":["🏅 খেলাধুলা", "9339fb42"],
+"🏕️ Kabile ve Halk":["🏕️ গোত্র ও জনগোষ্ঠী", "ec094d43"],
 "🏙 Şehirler ve Kaleler":["🏙 শহর ও দুর্গ", "713019fb"],
 "🏛 Devletler":["🏛 রাষ্ট্র", "35e9a00d"],
 "🏛️ Mimari ve Şehircilik":["🏛️ স্থাপত্য ও নগরায়ন", "a26350df"],
@@ -2308,5 +2309,6 @@ Ceviri.ekle("bn","arayuz",{
 "🛡️ Kahramanlık":["🛡️ বীরত্ব", "1b838fb3"],
 "🟡 kare oranı düşük":["🟡 ফ্রেমের হার কম", "7a5b2bef"],
 "🧭 Bölgesel olaylar":["🧭 আঞ্চলিক ঘটনা", "47166da3"],
+"🧭 Seyahat Anısı":["🧭 ভ্রমণকাহিনি", "88aa1c8d"],
 "🪪 Kimdir?":["🪪 ইনি কে?", "1f9bb427"]
 });

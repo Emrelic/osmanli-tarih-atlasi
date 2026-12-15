@@ -2228,6 +2228,7 @@ Ceviri.ekle("ja","arayuz",{
 "🎭 Magazin":["🎭 ゴシップ", "1ade1da6"],
 "🎯 Git":["🎯 移動", "f1638a83"],
 "🏅 Spor":["🏅 スポーツ", "9339fb42"],
+"🏕️ Kabile ve Halk":["🏕️ 部族と民族", "ec094d43"],
 "🏙 Şehirler ve Kaleler":["🏙 都市と城塞", "713019fb"],
 "🏛 Devletler":["🏛 国家", "35e9a00d"],
 "🏛️ Mimari ve Şehircilik":["🏛️ 建築と都市計画", "a26350df"],
@@ -2314,5 +2315,6 @@ Ceviri.ekle("ja","arayuz",{
 "🛡️ Kahramanlık":["🛡️ 英雄的行為", "1b838fb3"],
 "🟡 kare oranı düşük":["🟡 フレームレートが低い", "7a5b2bef"],
 "🧭 Bölgesel olaylar":["🧭 地域の出来事", "47166da3"],
+"🧭 Seyahat Anısı":["🧭 旅行記", "88aa1c8d"],
 "🪪 Kimdir?":["🪪 何者か？", "1f9bb427"]
 });

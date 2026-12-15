@@ -2222,6 +2222,7 @@ Ceviri.ekle("nl","arayuz",{
 "🎭 Magazin":["🎭 Roddel", "1ade1da6"],
 "🎯 Git":["🎯 Ga", "f1638a83"],
 "🏅 Spor":["🏅 Sport", "9339fb42"],
+"🏕️ Kabile ve Halk":["🏕️ Stammen en volken", "ec094d43"],
 "🏙 Şehirler ve Kaleler":["🏙 Steden en kastelen", "713019fb"],
 "🏛 Devletler":["🏛 Staten", "35e9a00d"],
 "🏛️ Mimari ve Şehircilik":["🏛️ Architectuur en stedenbouw", "a26350df"],
@@ -2308,5 +2309,6 @@ Ceviri.ekle("nl","arayuz",{
 "🛡️ Kahramanlık":["🛡️ Heldendom", "1b838fb3"],
 "🟡 kare oranı düşük":["🟡 lage framesnelheid", "7a5b2bef"],
 "🧭 Bölgesel olaylar":["🧭 Regionale gebeurtenissen", "47166da3"],
+"🧭 Seyahat Anısı":["🧭 Reisverslag", "88aa1c8d"],
 "🪪 Kimdir?":["🪪 Wie is dit?", "1f9bb427"]
 });
