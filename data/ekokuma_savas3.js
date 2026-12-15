@@ -551,8 +551,9 @@ window.EKOKUMA_SAVAS3 = [
 
 // ── 27 · 1485-1491 Osmanlı-Memlük savaşı ────────────────────────────────
 { id:"savas-osmanli-memluk-1485", tur:"savas-hikayesi",
+  teyit:"DUZELTME 16.12 (kismi sonrasi): kisa metinden kaynakla desteklenmeyen 'iki sadrazam adayi esir dustu' ifadesi 'serdar Hersekzade Ahmed Pasa esir dustu' olarak daraltildi (TDV bayezid-ii + hersekzade-ahmed-pasa yalniz Hersekzade esirligini dogruluyor; ikinci esir bulunamadi). Yeni bilgi eklenmedi.",
   baslik:"Osmanlı-Memlük Savaşı (1485-1491)",
-  kisa:"Çukurova ve Dulkadır toprağı üzerindeki nüfuz yarışı altı yıllık bir savaşa döndü; iki sadrazam adayı esir düştü, kimse kesin zafer kazanamadı.",
+  kisa:"Çukurova ve Dulkadır toprağı üzerindeki nüfuz yarışı altı yıllık bir savaşa döndü; serdar Hersekzâde Ahmed Paşa esir düştü, kimse kesin zafer kazanamadı.",
   tarih_metin:"1485 (başlangıç) · 1486 (Hersekzâde'nin esareti) · 1488 (Ayas ve Adana) · 896 / 1491 (barış)",
   yer:"Çukurova (Adana, Tarsus, Gülek), Ayas ve İskenderun kıyıları",
   taraflar:[
