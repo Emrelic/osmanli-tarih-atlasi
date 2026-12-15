@@ -1,0 +1,1113 @@
+[
+ {
+  "cift": "mn-cn",
+  "ne_km": 4709,
+  "cs_km": 4671,
+  "hat_p95_km": 5.5,
+  "cs_kapsama": 0.945,
+  "parca": 1,
+  "yazildi": false
+ },
+ {
+  "cift": "np-in",
+  "ne_km": 1488,
+  "cs_km": 1389,
+  "hat_p95_km": 3.5,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "bd-in",
+  "ne_km": 2440,
+  "cs_km": 2219,
+  "hat_p95_km": 3.8,
+  "cs_kapsama": 1.0,
+  "parca": 2,
+  "yazildi": false
+ },
+ {
+  "cift": "kg-cn",
+  "ne_km": 879,
+  "cs_km": 858,
+  "hat_p95_km": 2.7,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "kw-iq",
+  "ne_km": 219,
+  "cs_km": 201,
+  "hat_p95_km": 2.0,
+  "cs_kapsama": 1.0,
+  "parca": 2,
+  "yazildi": true
+ },
+ {
+  "cift": "jo-il",
+  "ne_km": 310,
+  "cs_km": 381,
+  "hat_p95_km": 2.8,
+  "cs_kapsama": 0.781,
+  "parca": 2,
+  "yazildi": false
+ },
+ {
+  "cift": "af-pk",
+  "ne_km": 2265,
+  "cs_km": 2206,
+  "hat_p95_km": 2.9,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "ye-sa",
+  "ne_km": 1181,
+  "cs_km": 1153,
+  "hat_p95_km": 4.6,
+  "cs_kapsama": 0.98,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "kz-cn",
+  "ne_km": 1543,
+  "cs_km": 1518,
+  "hat_p95_km": 2.9,
+  "cs_kapsama": 0.996,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "pk-cn",
+  "ne_km": 361,
+  "cs_km": 450,
+  "hat_p95_km": 5.3,
+  "cs_kapsama": 0.751,
+  "parca": 1,
+  "yazildi": false
+ },
+ {
+  "cift": "sm-it",
+  "sonuc": "CShapes'te taraf yok (olculemedi) - YAZILMADI"
+ },
+ {
+  "cift": "jo-sa",
+  "ne_km": 739,
+  "cs_km": 738,
+  "hat_p95_km": 3.1,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "jo-sy",
+  "ne_km": 353,
+  "cs_km": 347,
+  "hat_p95_km": 2.2,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "jo-iq",
+  "ne_km": 184,
+  "cs_km": 180,
+  "hat_p95_km": 2.8,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": false
+ },
+ {
+  "cift": "tm-uz",
+  "ne_km": 1655,
+  "cs_km": 1603,
+  "hat_p95_km": 2.6,
+  "cs_kapsama": 0.997,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "tm-ir",
+  "ne_km": 992,
+  "cs_km": 959,
+  "hat_p95_km": 3.0,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "tm-af",
+  "ne_km": 741,
+  "cs_km": 712,
+  "hat_p95_km": 2.8,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "tm-kz",
+  "ne_km": 405,
+  "cs_km": 406,
+  "hat_p95_km": 2.4,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "bd-mm",
+  "ne_km": 228,
+  "cs_km": 198,
+  "hat_p95_km": 12.4,
+  "cs_kapsama": 0.956,
+  "parca": 2,
+  "yazildi": false
+ },
+ {
+  "cift": "bn-my",
+  "ne_km": 446,
+  "cs_km": 395,
+  "hat_p95_km": 6.7,
+  "cs_kapsama": 0.987,
+  "parca": 3,
+  "yazildi": false
+ },
+ {
+  "cift": "gm-sn",
+  "ne_km": 699,
+  "cs_km": 701,
+  "hat_p95_km": 1.7,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "ae-om",
+  "ne_km": 589,
+  "cs_km": 513,
+  "hat_p95_km": 33.4,
+  "cs_kapsama": 1.0,
+  "parca": 4,
+  "yazildi": false
+ },
+ {
+  "cift": "ae-sa",
+  "ne_km": 452,
+  "cs_km": 448,
+  "hat_p95_km": 2.4,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "om-sa",
+  "ne_km": 662,
+  "cs_km": 659,
+  "hat_p95_km": 2.0,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "om-ye",
+  "ne_km": 316,
+  "cs_km": 311,
+  "hat_p95_km": 6.5,
+  "cs_kapsama": 0.745,
+  "parca": 1,
+  "yazildi": false
+ },
+ {
+  "cift": "il-eg",
+  "ne_km": 210,
+  "cs_km": 224,
+  "hat_p95_km": 2.8,
+  "cs_kapsama": 0.961,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "lb-sy",
+  "ne_km": 310,
+  "cs_km": 282,
+  "hat_p95_km": 3.1,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "am-ge",
+  "ne_km": 181,
+  "cs_km": 160,
+  "hat_p95_km": 3.1,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "am-ir",
+  "ne_km": 46,
+  "cs_km": 42,
+  "hat_p95_km": 2.3,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "am-tr",
+  "ne_km": 267,
+  "cs_km": 253,
+  "hat_p95_km": 2.8,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "ge-tr",
+  "ne_km": 257,
+  "cs_km": 226,
+  "hat_p95_km": 5.4,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": false
+ },
+ {
+  "cift": "ge-az",
+  "ne_km": 320,
+  "cs_km": 302,
+  "hat_p95_km": 2.7,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "az-ir",
+  "ne_km": 618,
+  "cs_km": 608,
+  "hat_p95_km": 2.1,
+  "cs_kapsama": 0.999,
+  "parca": 2,
+  "yazildi": true
+ },
+ {
+  "cift": "pg-id",
+  "ne_km": 855,
+  "cs_km": 846,
+  "hat_p95_km": 3.1,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "sr-gy",
+  "ne_km": 709,
+  "cs_km": 617,
+  "hat_p95_km": 3.3,
+  "cs_kapsama": 1.0,
+  "parca": 2,
+  "yazildi": true
+ },
+ {
+  "cift": "sr-br",
+  "ne_km": 370,
+  "cs_km": 325,
+  "hat_p95_km": 4.5,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "gy-br",
+  "ne_km": 1097,
+  "cs_km": 1026,
+  "hat_p95_km": 2.7,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "ni-hn",
+  "ne_km": 774,
+  "cs_km": 645,
+  "hat_p95_km": 3.7,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "ni-cr",
+  "ne_km": 295,
+  "cs_km": 265,
+  "hat_p95_km": 3.2,
+  "cs_kapsama": 1.0,
+  "parca": 2,
+  "yazildi": true
+ },
+ {
+  "cift": "kg-kz",
+  "ne_km": 1110,
+  "cs_km": 1069,
+  "hat_p95_km": 2.9,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "kg-uz",
+  "ne_km": 1081,
+  "cs_km": 853,
+  "hat_p95_km": 24.2,
+  "cs_kapsama": 1.0,
+  "parca": 3,
+  "yazildi": false
+ },
+ {
+  "cift": "kg-tj",
+  "ne_km": 874,
+  "cs_km": 784,
+  "hat_p95_km": 5.2,
+  "cs_kapsama": 1.0,
+  "parca": 2,
+  "yazildi": false
+ },
+ {
+  "cift": "kw-sa",
+  "ne_km": 228,
+  "cs_km": 221,
+  "hat_p95_km": 2.2,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "af-ir",
+  "ne_km": 869,
+  "cs_km": 841,
+  "hat_p95_km": 2.7,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "af-uz",
+  "ne_km": 149,
+  "cs_km": 137,
+  "hat_p95_km": 2.4,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "af-tj",
+  "ne_km": 1192,
+  "cs_km": 1112,
+  "hat_p95_km": 2.4,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "sz-za",
+  "ne_km": 436,
+  "cs_km": 433,
+  "hat_p95_km": 2.0,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "sz-mz",
+  "ne_km": 117,
+  "cs_km": 112,
+  "hat_p95_km": 2.2,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "mn-ru",
+  "ne_km": 3374,
+  "cs_km": 3348,
+  "hat_p95_km": 2.5,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "uz-kz",
+  "ne_km": 2242,
+  "cs_km": 2206,
+  "hat_p95_km": 5.2,
+  "cs_kapsama": 0.95,
+  "parca": 1,
+  "yazildi": false
+ },
+ {
+  "cift": "uz-tj",
+  "ne_km": 1144,
+  "cs_km": 1037,
+  "hat_p95_km": 4.4,
+  "cs_kapsama": 1.0,
+  "parca": 2,
+  "yazildi": true
+ },
+ {
+  "cift": "bi-rw",
+  "ne_km": 272,
+  "cs_km": 261,
+  "hat_p95_km": 3.4,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "bi-tz",
+  "ne_km": 426,
+  "cs_km": 391,
+  "hat_p95_km": 4.3,
+  "cs_kapsama": 0.998,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "bt-in",
+  "ne_km": 609,
+  "cs_km": 560,
+  "hat_p95_km": 4.6,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "ls-za",
+  "ne_km": 784,
+  "cs_km": 732,
+  "hat_p95_km": 3.4,
+  "cs_kapsama": 0.999,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "qa-sa",
+  "ne_km": 80,
+  "cs_km": 62,
+  "hat_p95_km": 2.9,
+  "cs_kapsama": 1.0,
+  "parca": 2,
+  "yazildi": true
+ },
+ {
+  "cift": "bz-mx",
+  "ne_km": 170,
+  "cs_km": 153,
+  "hat_p95_km": 2.3,
+  "cs_kapsama": 1.0,
+  "parca": 2,
+  "yazildi": true
+ },
+ {
+  "cift": "si-hr",
+  "ne_km": 455,
+  "cs_km": 417,
+  "hat_p95_km": 4.1,
+  "cs_kapsama": 0.983,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "ru-kz",
+  "ne_km": 7397,
+  "cs_km": 7089,
+  "hat_p95_km": 2.7,
+  "cs_kapsama": 1.0,
+  "parca": 2,
+  "yazildi": true
+ },
+ {
+  "cift": "in-mm",
+  "ne_km": 1291,
+  "cs_km": 1221,
+  "hat_p95_km": 3.5,
+  "cs_kapsama": 0.998,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "ir-pk",
+  "ne_km": 828,
+  "cs_km": 804,
+  "hat_p95_km": 2.9,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "ir-tr",
+  "ne_km": 440,
+  "cs_km": 411,
+  "hat_p95_km": 4.4,
+  "cs_kapsama": 0.985,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "ir-iq",
+  "ne_km": 1320,
+  "cs_km": 1241,
+  "hat_p95_km": 3.6,
+  "cs_kapsama": 0.999,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "sy-tr",
+  "ne_km": 811,
+  "cs_km": 776,
+  "hat_p95_km": 2.6,
+  "cs_kapsama": 0.999,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "sy-iq",
+  "ne_km": 602,
+  "cs_km": 597,
+  "hat_p95_km": 4.8,
+  "cs_kapsama": 0.963,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "iq-sa",
+  "ne_km": 824,
+  "cs_km": 819,
+  "hat_p95_km": 5.6,
+  "cs_kapsama": 0.892,
+  "parca": 1,
+  "yazildi": false
+ },
+ {
+  "cift": "iq-tr",
+  "ne_km": 307,
+  "cs_km": 303,
+  "hat_p95_km": 2.1,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "tj-cn",
+  "ne_km": 408,
+  "cs_km": 396,
+  "hat_p95_km": 2.8,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "de-pl",
+  "ne_km": 381,
+  "cs_km": 345,
+  "hat_p95_km": 2.5,
+  "cs_kapsama": 1.0,
+  "parca": 3,
+  "yazildi": true
+ },
+ {
+  "cift": "de-cz",
+  "ne_km": 641,
+  "cs_km": 570,
+  "hat_p95_km": 3.6,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "de-at",
+  "ne_km": 707,
+  "cs_km": 637,
+  "hat_p95_km": 3.6,
+  "cs_kapsama": 0.998,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "de-ch",
+  "ne_km": 294,
+  "cs_km": 281,
+  "hat_p95_km": 2.6,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "de-fr",
+  "ne_km": 389,
+  "cs_km": 361,
+  "hat_p95_km": 3.4,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "de-lu",
+  "ne_km": 107,
+  "cs_km": 94,
+  "hat_p95_km": 1.9,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "de-be",
+  "ne_km": 128,
+  "cs_km": 96,
+  "hat_p95_km": 7.3,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": false
+ },
+ {
+  "cift": "de-nl",
+  "ne_km": 505,
+  "cs_km": 434,
+  "hat_p95_km": 3.5,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "de-dk",
+  "ne_km": 92,
+  "cs_km": 90,
+  "hat_p95_km": 1.9,
+  "cs_kapsama": 1.0,
+  "parca": 3,
+  "yazildi": true
+ },
+ {
+  "cift": "cz-sk",
+  "ne_km": 229,
+  "cs_km": 220,
+  "hat_p95_km": 3.5,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "cz-pl",
+  "ne_km": 657,
+  "cs_km": 588,
+  "hat_p95_km": 3.0,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "cz-at",
+  "ne_km": 379,
+  "cs_km": 349,
+  "hat_p95_km": 4.0,
+  "cs_kapsama": 0.999,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "sk-pl",
+  "ne_km": 459,
+  "cs_km": 429,
+  "hat_p95_km": 2.6,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "sk-at",
+  "ne_km": 83,
+  "cs_km": 76,
+  "hat_p95_km": 2.7,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "sk-hu",
+  "ne_km": 563,
+  "cs_km": 554,
+  "hat_p95_km": 2.3,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "sk-ua",
+  "ne_km": 84,
+  "cs_km": 79,
+  "hat_p95_km": 2.7,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "pl-lt",
+  "ne_km": 101,
+  "cs_km": 92,
+  "hat_p95_km": 3.5,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "pl-by",
+  "ne_km": 326,
+  "cs_km": 297,
+  "hat_p95_km": 2.5,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "pl-ua",
+  "ne_km": 426,
+  "cs_km": 394,
+  "hat_p95_km": 2.2,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "pl-ru",
+  "ne_km": 311,
+  "cs_km": 300,
+  "hat_p95_km": 4.3,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "ee-lv",
+  "ne_km": 332,
+  "cs_km": 322,
+  "hat_p95_km": 2.1,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "ee-ru",
+  "ne_km": 289,
+  "cs_km": 256,
+  "hat_p95_km": 3.8,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "lv-lt",
+  "ne_km": 574,
+  "cs_km": 572,
+  "hat_p95_km": 1.7,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "lv-ru",
+  "ne_km": 222,
+  "cs_km": 181,
+  "hat_p95_km": 6.6,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": false
+ },
+ {
+  "cift": "lv-by",
+  "ne_km": 171,
+  "cs_km": 168,
+  "hat_p95_km": 1.7,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "lt-by",
+  "ne_km": 550,
+  "cs_km": 525,
+  "hat_p95_km": 2.3,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "lt-ru",
+  "ne_km": 236,
+  "cs_km": 225,
+  "hat_p95_km": 2.0,
+  "cs_kapsama": 1.0,
+  "parca": 2,
+  "yazildi": true
+ },
+ {
+  "cift": "by-ru",
+  "ne_km": 1035,
+  "cs_km": 950,
+  "hat_p95_km": 2.9,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "by-ua",
+  "ne_km": 1006,
+  "cs_km": 949,
+  "hat_p95_km": 2.5,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "ua-ru",
+  "ne_km": 1836,
+  "cs_km": 1556,
+  "hat_p95_km": 377.3,
+  "cs_kapsama": 1.0,
+  "parca": 2,
+  "yazildi": false
+ },
+ {
+  "cift": "ua-hu",
+  "ne_km": 108,
+  "cs_km": 100,
+  "hat_p95_km": 2.0,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "ua-ro",
+  "ne_km": 602,
+  "cs_km": 567,
+  "hat_p95_km": 2.7,
+  "cs_kapsama": 1.0,
+  "parca": 3,
+  "yazildi": true
+ },
+ {
+  "cift": "ua-md",
+  "ne_km": 926,
+  "cs_km": 811,
+  "hat_p95_km": 4.2,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "md-ro",
+  "ne_km": 425,
+  "cs_km": 350,
+  "hat_p95_km": 2.8,
+  "cs_kapsama": 1.0,
+  "parca": 2,
+  "yazildi": true
+ },
+ {
+  "cift": "ro-hu",
+  "ne_km": 376,
+  "cs_km": 357,
+  "hat_p95_km": 2.4,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "ro-bg",
+  "ne_km": 665,
+  "cs_km": 663,
+  "hat_p95_km": 5.0,
+  "cs_kapsama": 0.948,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "ro-yu",
+  "ne_km": 483,
+  "cs_km": 468,
+  "hat_p95_km": 2.4,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "hu-at",
+  "ne_km": 297,
+  "cs_km": 249,
+  "hat_p95_km": 3.0,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "hu-hr",
+  "ne_km": 286,
+  "cs_km": 252,
+  "hat_p95_km": 4.5,
+  "cs_kapsama": 0.97,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "hu-yu",
+  "ne_km": 157,
+  "cs_km": 155,
+  "hat_p95_km": 2.2,
+  "cs_kapsama": 0.996,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "hu-si",
+  "ne_km": 78,
+  "cs_km": 75,
+  "hat_p95_km": 3.0,
+  "cs_kapsama": 0.964,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "ba-hr",
+  "ne_km": 851,
+  "cs_km": 781,
+  "hat_p95_km": 3.6,
+  "cs_kapsama": 0.995,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "ba-yu",
+  "ne_km": 507,
+  "cs_km": 467,
+  "hat_p95_km": 3.6,
+  "cs_kapsama": 0.992,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "hr-yu",
+  "ne_km": 271,
+  "cs_km": 218,
+  "hat_p95_km": 5.2,
+  "cs_kapsama": 0.976,
+  "parca": 2,
+  "yazildi": false
+ },
+ {
+  "cift": "mk-al",
+  "ne_km": 157,
+  "cs_km": 148,
+  "hat_p95_km": 2.5,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "mk-gr",
+  "ne_km": 234,
+  "cs_km": 221,
+  "hat_p95_km": 2.6,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "mk-bg",
+  "ne_km": 143,
+  "cs_km": 136,
+  "hat_p95_km": 2.1,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "mk-yu",
+  "ne_km": 225,
+  "cs_km": 207,
+  "hat_p95_km": 3.2,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "al-gr",
+  "ne_km": 227,
+  "cs_km": 206,
+  "hat_p95_km": 3.1,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "al-yu",
+  "ne_km": 256,
+  "cs_km": 249,
+  "hat_p95_km": 2.4,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "bg-gr",
+  "ne_km": 439,
+  "cs_km": 414,
+  "hat_p95_km": 2.7,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "bg-yu",
+  "ne_km": 300,
+  "cs_km": 278,
+  "hat_p95_km": 2.3,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "bg-tr",
+  "ne_km": 217,
+  "cs_km": 197,
+  "hat_p95_km": 3.5,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "gr-tr",
+  "ne_km": 194,
+  "cs_km": 153,
+  "hat_p95_km": 3.4,
+  "cs_kapsama": 1.0,
+  "parca": 2,
+  "yazildi": true
+ },
+ {
+  "cift": "si-at",
+  "ne_km": 282,
+  "cs_km": 254,
+  "hat_p95_km": 4.2,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ },
+ {
+  "cift": "si-it",
+  "ne_km": 199,
+  "cs_km": 192,
+  "hat_p95_km": 2.4,
+  "cs_kapsama": 1.0,
+  "parca": 1,
+  "yazildi": true
+ }
+]
