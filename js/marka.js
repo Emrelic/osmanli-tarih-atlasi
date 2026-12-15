@@ -242,7 +242,7 @@
   // ⑥ YAPIM AŞAMASINDADIR penceresi (Emre, 18 Kasım 2026: "tüm işler bittikten sonra
   //    açarız · Tamam butonu ile ortadan kalkar"). Her tarayıcı oturumunda bir kez
   //    çıkar (sessionStorage); geliştirici kipinde çıkmaz. KALDIRMA: YAPIM_ACIK = false.
-  var YAPIM_ACIK = true;
+  var YAPIM_ACIK = false;   // 15 Aralık 2026: Emre kapattı (Kabul/Reddet ziyaretçi kutusu ziyaret.js'te, ayrıdır)
   function yapimKur() {
     if (!YAPIM_ACIK || GELISTIRICI || document.getElementById("yapim-pencere")) return;
     try { if (sessionStorage.getItem("yapimGoruldu") === "1") return; } catch (e) { /* özel pencere: göster */ }

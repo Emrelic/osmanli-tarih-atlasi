@@ -113,6 +113,8 @@
     if (yeniId2 !== eskiId) {
       profilYukle().then(function () {
         dugmeleriBoya();
+        // Otomatik "uye_xxxxxxxx" adı varsa ve kullanıcı daha önce "atla" demediyse ad seçimine yönlendir (15 Aralık 2026).
+        if (yeniId2 && otoAdMi() && !adAtlandi()) { pencereAcikOlsun(); gorunumAc("adSec"); return; }
         if (kok && !kok.hidden && yeniId2 && (gorunum === "giris" || gorunum === "kayit" || gorunum === "sihirli" || gorunum === "kod")) gorunumAc("hesabim");
         if (kok && !kok.hidden && !yeniId2 && gorunum === "hesabim") gorunumAc("giris");
       });
@@ -255,7 +257,7 @@
       grup.appendChild(d); dugmeler.push(d);
       menu.insertBefore(grup, menu.firstChild);
     }
-    if (!TEL && !document.getElementById("btn-hesap-ust")) {   // masaüstü: üst çubukta da görünür; telefonda yalnız ☰ menüsünde
+    if (!document.getElementById("btn-hesap-ust")) {   // üst çubukta her cihazda görünür (telefonda da; 15 Aralık 2026: Emre telefonda düğmeyi göremedi)
       var yer = document.getElementById("dil-secici") || document.getElementById("btn-panel");
       var u = e("button", { type: "button", id: "btn-hesap-ust", sinif: "auth-ust-dugme", "data-kisa": "1", "aria-haspopup": "dialog", onclick: function () { ac(); } });
       if (yer && yer.parentNode) { yer.parentNode.insertBefore(u, yer.nextSibling); dugmeler.push(u); }
@@ -324,7 +326,7 @@
     pencereKur(); gorunum = ad; captchaJeton = null;
     if (ad === "giris" || ad === "kayit") sekme = ad;
     var f = { yapilandirilmadi: vYapilandirilmadi, giris: vGiris, kayit: vKayit, sihirli: vSihirli, kod: vKod, dogrula: vDogrula,
-      unuttum: vUnuttum, yeniSifre: vYeniSifre, hesabim: vHesabim, silOnay: vSil }[ad] || vGiris;
+      unuttum: vUnuttum, yeniSifre: vYeniSifre, hesabim: vHesabim, silOnay: vSil, adSec: vAdSec }[ad] || vGiris;
     f(veri || {});
   }
   window.addEventListener("pageshow", function () { /* geri-ileri önbelleği: pencere kapalı başlar */ });
@@ -585,6 +587,73 @@
   }
   function pencereAcikOlsun() { pencereKur(); kok.hidden = false; document.documentElement.classList.add("auth-acik"); }
 
+  // ─── üye adı seçimi (js/uye_adi.js sözlüğü) ─────────────────────────────────────────
+  function otoAdMi() { return !!(profil && /^uye_[0-9a-f]{8}$/.test(profil.kullanici_adi || "")); }
+  function adAtlandi() { try { return localStorage.getItem("uyeAdiAtla") === "1"; } catch (x) { return false; } }
+  function sozlukYukle() {
+    if (window.UYE_ADI) return Promise.resolve(window.UYE_ADI);
+    return new Promise(function (coz, red) {
+      var s = document.createElement("script"); s.src = "js/uye_adi.js?v=1"; s.onload = function () { coz(window.UYE_ADI); }; s.onerror = red;
+      document.head.appendChild(s);
+    });
+  }
+  function vAdSec() {
+    var durum = durumKutusu();
+    kabuk("Adınızı seçin", false, [e("p", { metin: "Yükleniyor…" })]);
+    sozlukYukle().then(function (U) {
+      var dil = (document.documentElement.lang || "tr");
+      var oneri = U.oner(dil);
+      var adSoyad = e("input", { type: "text", maxlength: "60", autocomplete: "name" });
+      var nick = e("input", { type: "text", maxlength: "30", autocomplete: "nickname", autocapitalize: "none", spellcheck: "false" });
+      var oneriYazi = e("strong", { metin: oneri.goruntu, "data-ceviri-yok": "" });
+      var yeniOneri = dugme("Başka öner", "button", function () { oneri = U.oner(dil); oneriYazi.textContent = oneri.goruntu; }, "ikincil");
+      var kaydet = dugme("Kaydet", "submit", null, "birincil");
+      var form = e("form", { onsubmit: function (ev) {
+        ev.preventDefault();
+        var as = adSoyad.value.trim(), nk = nick.value.trim();
+        var kadi = nk || (as ? U.slug(as) : oneri.kadi);
+        var gorunen = as || (nk ? null : oneri.goruntu);
+        if (!/^[a-zA-Z0-9_.]{3,30}$/.test(kadi)) { yaz(durum, "Takma ad 3-30 karakter olmalı; yalnız harf, rakam, _ ve . (Türkçe harf ve boşluk olmadan).", true); return; }
+        if (U.yasakliMi(kadi) || (gorunen && U.yasakliMi(gorunen))) { yaz(durum, "Bu ad uygun değil; başka bir ad deneyin.", true); return; }
+        kaydet.disabled = true; yaz(durum, "Kaydediliyor…");
+        var otomatik = !nk;    // ad kendi seçimi değilse çakışmada sayı eki eklenebilir
+        kutuphane().then(function (c) {
+          function dene(ad, kalan) {
+            return c.rpc("kullanici_adi_musait", { ad: ad }).then(function (r) {
+              var musait = r.error ? true : r.data !== false;
+              var benimki = profil && profil.kullanici_adi && profil.kullanici_adi.toLowerCase() === ad.toLowerCase();
+              if (!musait && !benimki) {
+                if (!otomatik || kalan <= 0) { var h = new Error("dolu"); h.dolu = true; throw h; }
+                return dene(kadi.slice(0, 26) + (10 + Math.floor(Math.random() * 990)), kalan - 1);
+              }
+              return c.from("profiller").update({ kullanici_adi: ad, gorunen_ad: gorunen }).eq("id", oturum.user.id).select("kullanici_adi,gorunen_ad").maybeSingle();
+            });
+          }
+          return dene(kadi, 5);
+        }).then(function (r) {
+          if (r && r.error) { throw r.error; }
+          return profilYukle();
+        }).then(function () { dugmeleriBoya(); gorunumAc("hesabim"); },
+          function (h) {
+            kaydet.disabled = false;
+            if (h && (h.dolu || h.code === "23505")) yaz(durum, "Bu takma ad alınmış; başka bir tane deneyin.", true); else genelHata(durum, h);
+          });
+      } },
+        e("p", { metin: "Forumda ve haritada görünecek adınızı seçin. Bu ad herkese açık görünür." }),
+        alan("1) Ad Soyad (isteğe bağlı gösterim adı)", adSoyad, "Boş bırakabilirsiniz."),
+        alan("2) Kendi takma adınız (nick)", nick, "Ad Soyad girmediyseniz kendi takma adınızı yazın: 3-30 karakter; harf, rakam, _ ve . kullanılır."),
+        e("p", { sinif: "auth-ipucu", metin: "3) İkisini de yazmazsanız bu tarihî adı kullanırız:" }),
+        e("p", {}, oneriYazi, e("span", { metin: " " }), yeniOneri),
+        kaydet, durum);
+      var atla = baglanti("Şimdilik atla (otomatik ad kalsın)", function () {
+        try { localStorage.setItem("uyeAdiAtla", "1"); } catch (x) { /* özel pencere */ }
+        gorunumAc("hesabim");
+      });
+      kabuk("Adınızı seçin", false, [form, atla]);
+      odakla(adSoyad);
+    }, function () { gorunumAc("hesabim"); });
+  }
+
   function vHesabim() {
     var durum = durumKutusu();
     if (!oturum) { gorunumAc("giris"); return; }
@@ -609,6 +678,7 @@
         e("dt", { metin: "Kullanıcı adı" }), e("dd", { metin: kadi ? "@" + kadi : "—", "data-ceviri-yok": "" }),
         e("dt", { metin: "E-posta" }), e("dd", { metin: posta, "data-ceviri-yok": "" })),
       e("div", { sinif: "auth-eylemler" }, cikis, indir),
+      e("p", {}, baglanti("Adımı değiştir / yeni ad öner", function () { gorunumAc("adSec"); })),
       e("p", { sinif: "auth-not" }, sayfaBaglantisi("Aydınlatma metni ve gizlilik politikası", "gizlilik/"), e("span", { metin: " · " }), e("a", { href: "forum/", metin: "Forum" })),
       e("div", { sinif: "auth-tehlike-bolge" }, sil), durum
     ]);
