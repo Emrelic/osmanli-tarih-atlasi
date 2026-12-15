@@ -5218,7 +5218,13 @@ D8_DEGME = 1.0       # km — parçanın hatta değdiği sayılan uzaklık
 #   ⚠️ Gövde hâlâ 2026-10-04 19:17 koşusunun çıktısı; Dobriç henüz gövdede YOK.
 #     Tam inşadan sonra bu üye yeniden ölçülecek — düşebilir de, kalabilir de.
 # ═══════════════════════════════════════════════════════════════════════════
-BEKLENEN_D8A = 1183  # 15 ARALIK 2026 (KASA kapisi, 1215h): 294 -> 1183. Kaynak: 1215h'nin yeni/uzatilan D hatlari
+BEKLENEN_D8A = 2751  # 15 ARALIK 2026 (KASA kapisi, 1215i): 1183 -> 2751. Kaynak: 1215i 18 harita-geri kesit dosyasini
+#   (d_sinirlar_1890…1990 + 1960gb/1965gb) index.html'e bagladi; hatlari 8a evrenine ILK KEZ girdi. --d8-defter-yaz +
+#   --d8-kor-defter-yaz ayni commit'te: 'a' 1183 -> 2751 (giren 1568, kapanan 0: d1950 868, d1938 218, d1965 166,
+#   d1895 44, d1910 43, d1960 40, d1990 30, d1970 28, d1980 24, d1898 22, d1925 20, d1905 18 ...), hat evreni
+#   567 -> 1249, korluk defteri 158 -> 570 uye. Yine ESKI govde (uret_petek 7e30df31). 8b/8k/8m ve diger degismezler temiz.
+#   ⇒ GECICI: MOTOR_SINIR_KISIT kosusundan sonra yeniden olculup INDIRILMELI.
+BEKLENEN_D8A_1215H_NOT = None  # 15 ARALIK 2026 (KASA kapisi, 1215h): 294 -> 1183. Kaynak: 1215h'nin yeni/uzatilan D hatlari
 #   (harita-2000 Dalga 1-3 d2000 hatlari, harita-geri D8-D12 kesitleri, 1923 uclari uzatilan d1923 hatlari) motorun
 #   ESKI govdesine (uret_petek 7e30df31, bu hatlar duvar olmadan uretilmis) karsi olculuyor. --d8-defter-yaz +
 #   --d8-kor-defter-yaz ayni commit'te: 'a' uyeligi 283 -> 1183 (giren 923: 2000'ler 728, 1920'ler 191, 1890'lar 2,
