@@ -11,7 +11,7 @@
 - B-HAVVA-1215-13: kendi 18 ek okuma dosyası (data/ekokuma_*_1214.js, yayında değil) 121 kart; 116 tek kaynak. WebFetch pilotu (Japonya+Kore 9 kart): tam teyit 0. Koordinatör kararı: kartlar yayin_adayi:false kalır, "çift teyit" yazılmaz; 19:00 sonrası Chrome ile dosya dosya, her dosyada 2-3 kart denemesi, isabet düşükse o dosyada dur ve rapora yaz. Dosya listesi: git log --grep session_014psqGmTU6PYS5SWNVmKD7a -- 'data/ekokuma*' (18 dosya). Pilot sonucu: scratchpad teyit/sonuc_japonya_kore.tsv (geçici).
 
 ## Yapılacak
-- B-HAVVA-1215-13 Chrome teyit turu (mesai dışı; Chrome tek sekme, tek alt ajan).
+- B-HAVVA-1215-13 Chrome teyit turu (mesai dışı; Chrome tek sekme, tek alt ajan). YÖNTEM (MACAIR 16.12): bağımsız okuyucu, kartın KENDİ kaynağının tam metni okunur, her olgu karşılaştırılır, karta `teyit:` alanı ("<sonuç> — <kaynak> tam metin okundu ... FARK: ...") eklenir; kart metni ve yayin_adayi değişmez; dosya başına 3 kart deneme, verim <%10 ise dur, MACAIR'e yaz. İLERLEME 16.12 00:30-01:10: havva-teyit-1215 @0a5746798 (origin/main üstü) — Japonya 7/7 kart: uyuşur 3, kısmi 4, uyuşmaz 0. Kalan 17 dosya (Kore ilk; sıra: git log yukarıdaki komut). Kaynakların çoğu curl ile iniyor (Columbia, redalyc, uwosh, Pitt, Rutgers, APJJF); TDV/OUP/Cambridge yalnız Chrome. Chrome'da İKİ tarayıcı bağlı (Windows + macOS): ilk Chrome adımında Emre'ye hangisi sorulmalı (AskUserQuestion), sessiz seçilmez.
 - B-HAVVA-1215-14: KRONOLOJI_ALMAN_1945_2000 1949-05-08 ve 1949-08-14 Türkçe d: sonundaki atlas-iç not (künye / f günü) çıkarılmalı; sonra iki madde 29 dilde yeniden çevrilir (denetim/CEVIRI-KAYNAK-METIN-HATALARI-1118.md md. 10).
 - Açık borçlar: B-HAVVA-1215-5 … -14 (10 satır; -11 Neuilly/Bükreş yerleşim işi başlatılmayacak).
 
