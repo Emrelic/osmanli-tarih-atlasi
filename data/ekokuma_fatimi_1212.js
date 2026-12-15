@@ -10,6 +10,7 @@
 window.EKOKUMA_FATIMI = [
 
 { id:"fatimi-cevher-sikilli-kimdir", tur:"kimdir",
+  teyit:"TDV cevher-es-sikilli tam metin okundu (Chrome, 16.12): UYUSUR - belirteclerin hepsi bulundu (958, 20.000 asker, 960 Fas, 969 Fustat, 3.400.000 dinar, 974 azil, 992 olum, Slav, Sicilya). Gun/rakam kontrolu token duzeyinde; kahire maddesi okunmadi.",
   baslik:"Cevher es-Sıkıllî kimdir? Mısır'ı alıp Kahire'nin temelini atan komutan",
   olay:["0969-07-06|Cevher es-Sıkıllî Fustat'a girdi: Fâtımîler Mısır'ı İhşîdîler'den aldı"],
   kisa:"Slav asıllı Sicilyalı bir köle olarak yetişen Cevher, önce Mağrib'i, sonra Mısır'ı Fâtımîler'e kazandırdı ve Kahire'nin temelini attı.",

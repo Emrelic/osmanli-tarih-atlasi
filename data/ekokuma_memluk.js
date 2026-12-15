@@ -60,6 +60,7 @@ window.EKOKUMA_MEMLUK = [
   kaynak:"TDV İslâm Ansiklopedisi, 'Kutuz' (İsmail Yiğit, c.26, 2002; islamansiklopedisi.org.tr/kutuz): 3 Eylül ve 23 Ekim 1260, Sâlihiye, av partisi · Lane-Poole, History of Egypt in the Middle Ages, s. 261-263 (Baybars Halep'ten mahrum kaldı; 'we want a fighting king') · Sir W. Muir, The Mameluke or Slave Dynasty of Egypt (1896), giriş bölümü (Halep vaadi, cariye ve el öpme ayrıntısı; Baybars'ın Ekim 1260 girişi)." },
 
 { id:"memluk-aynicalut-moğollar-nasil-durdu", tur:"sebep-sonuc",
+  teyit:"TDV kutuz (25 Ramazan 658 / 3 Eylul 1260) + Lane-Poole History of Egypt in the Middle Ages (archive.org tam metin, curl 16.12) okundu: UYUSUR - Goliath's Spring (Ayn Calut), Sept. 3, Zuweyla kapisi, Frank tarafsizligi, tehdit mektubu. Muir 1896 okunmadi (Hulagu'nun ayrilisi Muir'e atfedilen kismi).",
   baslik:"Aynicâlût (3 Eylül 1260): Moğollar neden bu kez durdu?",
   olay:["1260-09-03|Aynicâlût"],
   kisa:"Moğol ilerleyişinin ilk kalıcı durdurulması tek bir savaş değil, üç hazırlığın toplamıydı: elçilerin idamıyla kapanan müzakere kapısı, Frankların tarafsızlığı ve Moğol ordusunun küçük bırakılmış olması.",
@@ -85,6 +86,7 @@ window.EKOKUMA_MEMLUK = [
   kaynak:"Lane-Poole, History of Egypt in the Middle Ages, s. 263-265 + 265. dipnot (el-Müstansır 1261, el-Hâkim 1262, 'Kasim-Amir-el-mu'minin', halife listesi 1261-1538) · TDV İslâm Ansiklopedisi, 'Baybars I' (Kâzım Yaşar Kopraman; islamansiklopedisi.org.tr/baybars-i): yalnız hilâfetin Mısır'da yeniden kurulduğu cümlesi okundu, gün yok. Tek tam anlatım Lane-Poole." },
 
 { id:"memluk-kole-asker-sistemi", tur:"sebep-sonuc",
+  teyit:"Lane-Poole History of Egypt in the Middle Ages (archive.org tam metin, curl 16.12) okundu: UYUSUR - 'The Mamluk Guards', 'Mamluk Nobles' basliklari ve 'The only title to kingship among these nobles was personal prowess and the command of the largest number of adherents' alintisi birebir bulundu. Muir 1896 giris bolumu okunmadi.",
   baslik:"Köle-asker sultanlar: Memlük sistemi nasıl işledi, neden bu kadar sürdü?",
   olay:["1250-04-30|Memlük"],
   kisa:"Memlûk, 'sahip olunan' demektir: satın alınıp eğitilen köle askerler önce sultana, sonra kendi başlarına devlete dönüştü; tahta çıkmanın tek şartı en çok adamı olan emir olmaktı.",
