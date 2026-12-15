@@ -14259,7 +14259,13 @@ var _EKOKUMA_DOSYA_ADLARI = [
   "ekokuma_mac1_devlet_1215",
   "ekokuma_mac2_devlet_a_1215", "ekokuma_mac2_devlet_b_1215", "ekokuma_mac2_devlet_c_1215",
   "ekokuma_mac2_devlet_d_1215", "ekokuma_mac2_devlet_e_1215", "ekokuma_mac2_devlet_f_1215",
-  "ekokuma_mac2_devlet_g_1215", "ekokuma_mac2_devlet_h_1215", "ekokuma_mac2_devlet_i_1215"
+  "ekokuma_mac2_devlet_g_1215", "ekokuma_mac2_devlet_h_1215", "ekokuma_mac2_devlet_i_1215",
+  // 🆕 15 Aralık 2026 — LAB ikinci okuyucusundan geçen tür pilotları (lab-ac-1215: 62 kart, 6 açık)
+  // ve Memlûk/Moğol dalga 2 (4 kart, 2 açık). Gizliler yayin_adayi:false ile süzülür.
+  "ekokuma_devrim_a_1214", "ekokuma_devrim_b_1214", "ekokuma_ilginc_1214_a",
+  "ekokuma_kirilma_1214", "ekokuma_kultur_1214", "ekokuma_onem_iran_1214",
+  "ekokuma_sistem_1214_b", "ekokuma_teknoloji", "ekokuma_ulasim_1214",
+  "ekokuma_onem_memluk_1214", "ekokuma_onem_mogol_ilhanli_1214"
 ];
 // 🔴🔴 13 Eylül 2026 — SONSUZ ÖZ-ÖZYİNELEME (D029, canlı tarayıcıda
 // yakalandı, "Maximum call stack size exceeded"). ESKİ HÂLİ: `deneniyor`
