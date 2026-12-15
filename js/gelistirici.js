@@ -1524,7 +1524,17 @@
       '<a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">fine-grained token</a> · ' +
       'Repository access: <b>Only select → osmanli-tarih-atlasi</b> · Permissions: <b>Issues → Read and write</b>.';
     f.appendChild(y);
-    var g = el("input"); g.type = "password"; g.placeholder = "github_pat_…"; g.autocomplete = "off";
+    // 🔴 Chrome'un parola yöneticisi type=password alanı görünce kayıtlı kullanıcı adını (e-posta) ÖNCEKİ
+    // görünür metin kutusuna (Kronolojide ara, #kr-ara) yazar ve `?ara=<e-posta>` listeyi süzüp boşaltır
+    // (15 Aralık 2026, Emre). autocomplete="off" parola alanında yok sayılır. Çözüm: parola alanı OLMAYAN
+    // bir metin kutusu + -webkit-text-security (nokta gösterir); destek yoksa eski type=password.
+    var g = el("input");
+    var noktaDestek = window.CSS && CSS.supports && CSS.supports("-webkit-text-security", "disc");
+    g.type = noktaDestek ? "text" : "password";
+    if (noktaDestek) g.style.webkitTextSecurity = "disc";
+    g.placeholder = "github_pat_…"; g.autocomplete = "off"; g.name = "gn-pat-q"; g.spellcheck = false;
+    g.setAttribute("data-lpignore", "true"); g.setAttribute("data-1p-ignore", ""); g.setAttribute("data-form-type", "other");
+    g.setAttribute("autocapitalize", "off"); g.setAttribute("autocorrect", "off");
     f.appendChild(g);
     var dg = el("div", "gn-form-dugmeler");
     var iptal = el("button", null, "Vazgeç"), tamam = el("button", "gn-ana", "Aç");

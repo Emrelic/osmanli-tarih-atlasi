@@ -9481,6 +9481,9 @@ var aramaAdresSorgu = "";          // ?ara= ham metni — kutu bununla doldurulu
   try {
     var sp = new URL(window.location.href).searchParams;
     var q = sp.get("ara");
+    // Yalnız e-posta adresinden oluşan `?ara=` tarayıcı otomatik doldurmasının artığıdır (15 Aralık 2026):
+    // listeyi boşaltmasın diye yok sayılır.
+    if (q && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(q.trim())) q = "";
     if (q) { aramaAdresSorgu = q; aramaTerimler = window.ARAMA.basitAyristir(q); }
     var g = sp.get("arag");
     if (!g) return;
@@ -9916,6 +9919,13 @@ function aramaSonucYaz(gorunen) {
     suzgecUygula();
   }
   kutu.addEventListener("input", function () {
+    // 🔴 Tarayıcı parola yöneticisi başka bir alan (Geliştirici kipi token kutusu) için kayıtlı e-postayı
+    //    bu kutuya doldurursa (kutu odakta DEĞİLKEN, 15 Aralık 2026) madde listesini e-postayla süzüp
+    //    boşaltır; kullanıcı yazmadığı e-posta metni yok sayılır ve silinir.
+    if (document.activeElement !== kutu && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(kutu.value.trim())) {
+      kutu.value = "";
+      return;
+    }
     clearTimeout(zamanlayici);
     zamanlayici = setTimeout(basitUygula, 160);
   });
