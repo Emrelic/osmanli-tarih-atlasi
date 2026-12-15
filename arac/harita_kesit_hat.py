@@ -192,6 +192,56 @@ def ince_olc(ka, kb, A, B, cs_o, tum, ps):
     if not r["gecti"]: r["neden"] = "ince veriye gore de esik asildi"
     return r
 
+# --- geoBoundaries GEOMETRI kipi (--gbgeo; MACAIR 15.12: CC BY atifla kullanilabilir). Yalniz paylasim sarti
+# (SA/ODbL) ve ticari kisit TASIMAYAN ulke verisi: kamu mali, CC0, PDDL, CC BY (2.5/3.0/3.0 IGO/4.0).
+# Hat X ulkesinin ADM0 sinirindan alinir; BAGIMSIZ sinama Y ulkesinin AYRI sayisallastirmasina (baska kurum) karsi:
+# p95 <= ESIK ve kapsama >= %90; ayrica CShapes'e p95 <= 5 km.
+GBGEO = "--gbgeo" in a
+_GBLL = {}
+def lisans_uygun(lc):
+    lc = (lc or "").lower()
+    if "sharealike" in lc or "share-alike" in lc or "open database" in lc or "noncommercial" in lc: return False
+    return lc.startswith("public domain") or lc.startswith("cc0") or "(pddl)" in lc or lc.startswith("creative commons attribution")
+def gbll(iso):
+    if iso not in _GBLL:
+        yol = os.path.join(INCE, iso + ".geojson")
+        dd = json.load(open(yol, encoding="utf-8"))
+        _GBLL[iso] = make_valid(unary_union([shape(f["geometry"]) for f in dd["features"]])).simplify(0.0003)
+    return _GBLL[iso]
+def gb_parcalar(X, Y, ne_ps):
+    # X sinirinin NE ortak sinirina (~5 km) VE Y ulkesine (~5 km) yakin kesimi; Y'ye dar tampon iki sayisallastirmanin
+    # ayristigi yerde hatti parcalar (Libya-Misir 22 parca) - aykirilik zaten bagimsiz sinamada olculur
+    o = X.boundary.intersection(unary_union(ne_ps).buffer(0.05)).intersection(Y.buffer(0.05))
+    if o.is_empty: return []
+    gs = [g for g in (list(o.geoms) if hasattr(o, "geoms") else [o]) if g.geom_type in ("LineString", "MultiLineString")]
+    u = unary_union(gs)
+    m = u if u.geom_type == "LineString" else linemerge(u)
+    return [g for g in (list(m.geoms) if hasattr(m, "geoms") else [m]) if g.length > 0.03]
+def gb_geometri(ka, kb, cs_o, ne_ps):
+    na, nb = NE[CSNE[ka]][0], NE[CSNE[kb]][0]
+    ia, ib = ISO.get(na), ISO.get(nb)
+    en = {"gecti": False, "neden": "iki ulkenin geoBoundaries lisansi da uygun degil (SA/ODbL/ozel)"}
+    for x, y in ((ia, ib), (ib, ia)):
+        lic = (GBK.get(x) or {}).get("boundaryLicense")
+        if not lisans_uygun(lic): continue
+        X, Y = gbll(x), gbll(y)
+        ps_ = gb_parcalar(X, Y, ne_ps)
+        if not ps_: continue
+        tum_ = [transform(tr, p) for p in ps_]
+        karsi = gbgeo(y).boundary.intersection(gbgeo(x).buffer(2000))
+        if karsi.is_empty or karsi.length < 5000: continue
+        cp = _p95(tum_, karsi)
+        ck = karsi.intersection(unary_union(tum_).buffer(ESIK_KM * 1000)).length / karsi.length
+        csp = _p95(tum_, cs_o, 2000)
+        r = {"iso": x, "karsi": y, "lisans": lic, "kaynak": (GBK.get(x) or {}).get("boundarySource"),
+             "karsi_kaynak": (GBK.get(y) or {}).get("boundarySource"), "capraz_p95": round(cp, 2),
+             "capraz_kapsama": round(ck, 3), "cs_p95": round(csp, 2), "ps": ps_, "A": gbll(ia)}
+        r["gecti"] = cp <= ESIK_KM and ck >= 0.90 and csp <= 5
+        if not r["gecti"]: r["neden"] = "geoBoundaries %s hatti bagimsiz sinamayi gecmedi" % x
+        if r["gecti"] or en.get("capraz_p95", 1e9) > cp: en = r
+        if r["gecti"]: break
+    return en
+
 _IC = {}
 def sahip_penceresi(kod, sahibi):
     """kesitteki poligonun icindeki yerlesimlerin cogunluk (>=%60) sahibinin `sahibi` oldugu, GUN'u iceren en genis [f, t)."""
@@ -289,24 +339,37 @@ for x in range(len(kodlar)):
         p95 = ds[int(0.95 * (len(ds) - 1))]
         kapsama = cs_o.intersection(unary_union(tum).buffer(ESIK_KM * 1000)).length / cs_o.length
         kay.update({"p95_km": round(p95, 2), "kapsama": round(kapsama, 3), "ne": [NE[CSNE[ka]][0], NE[CSNE[kb]][0]]})
-        ince_not = ""
+        ince_not = ""; gb_lisans = ""
         if not (p95 <= ESIK_KM and kapsama >= 0.90):
             ince = ince_olc(ka, kb, A, B, cs_o, tum, ps) if INCE else None
-            if not ince or not ince["gecti"]:
+            gbg = gb_geometri(ka, kb, cs_o, ps) if (GBGEO and ince and ince.get("neden") == "ince veriye gore de esik asildi") else None
+            if gbg and gbg.get("gecti"):
+                ince["gbgeo"] = {k_: v_ for k_, v_ in gbg.items() if k_ not in ("ps", "A")}
+                ps, A = gbg["ps"], gbg["A"]
+                kay["ince"] = ince
+                gb_lisans = gbg["lisans"]
+                ince_not = (" | GEOMETRI geoBoundaries (Runfola vd. 2020) %s ADM0 sinirindan (%s; kaynak: %s); NE 10m bu sinirda kaba "
+                            "(NE->geoBoundaries p95 %.1f km). BAGIMSIZ SINAMA: hat -> %s'in ayri sayisallastirmasi (%s) p95 %.1f km, kapsama %%%d; "
+                            "CShapes'e p95 %.1f km (CShapes cozunurlugu), kesitten 2000'e degismedi (p95 %.1f km)") % (
+                    gbg["iso"], gbg["lisans"], gbg["kaynak"], ince["gb_p95"], gbg["karsi"], gbg["karsi_kaynak"], gbg["capraz_p95"],
+                    round(gbg["capraz_kapsama"] * 100), gbg["cs_p95"], ince["bugun_p95"])
+                kay["sonuc"] = "YAZILDI (geoBoundaries)"
+            elif not ince or not ince["gecti"]:
+                if gbg: ince["gbgeo"] = {k_: v_ for k_, v_ in gbg.items() if k_ not in ("ps", "A")}
                 kay["sonuc"] = "ESIK ASILDI (BORC)"
                 if INCE: kay["ince"] = ince or {"neden": "ince veri yok"}
                 continue
-            kay["ince"] = ince
-            ince_not = (" | INCE OLCUT: CShapes p95 %.1f km (CShapes cozunurlugu; ayni sinir, 5 km esigi), kesitten 2000'e degismedi "
+            if not gb_lisans: kay["ince"] = ince
+            if not gb_lisans: ince_not = (" | INCE OLCUT: CShapes p95 %.1f km (CShapes cozunurlugu; ayni sinir, 5 km esigi), kesitten 2000'e degismedi "
                         "(CShapes 2000 sinirlarina p95 %.1f km), NE -> geoBoundaries %s ortak siniri p95 %.1f km, kapsama %%%d "
                         "(geoBoundaries yalniz OLCUT, geometri DEGIL)") % (p95, ince["bugun_p95"], "/".join(ince["iso"]), ince["gb_p95"], round(ince["gb_kapsama"] * 100))
-        kay["sonuc"] = "YAZILDI" + (" (ince)" if ince_not else "")
+        if not gb_lisans: kay["sonuc"] = "YAZILDI" + (" (ince)" if ince_not else "")
         sid = "%s-%s" % (ta[:12], tb[:12])
         _say[sid] += 1
         if _say[sid] > 1: sid += "-%d" % _say[sid]   # ayni taraflar, ayri ortak sinir (Kenya-Tanganika / Uganda-Tanganika)
         for i, p in enumerate(ps, 1):
-            q = [(round(u, 4), round(v, 4)) for u, v in p.simplify(0.002).coords]
-            q, yama_not = yama_uygula(ta, tb, q)
+            q = [(round(u, 4), round(v, 4)) for u, v in p.simplify(0.001 if gb_lisans else 0.002).coords]
+            q, yama_not = yama_uygula(ta, tb, q) if not gb_lisans else (q, "")
             (x0, y0), (x1, y1) = q[0], q[1]
             dx, dy = x1 - x0, y1 - y0
             nn = (dx * dx + dy * dy) ** 0.5 or 1
@@ -320,6 +383,7 @@ for x in range(len(kodlar)):
                 "degisti": {"deger": False, "kaynak": "CShapes 2.0 (Schvitz vd. 2022, JCR) kayit dizisi", "not": "ortak sinir %s .. %s arasinda CShapes'te degismiyor (+-2 km/%%97); bugunku NE cizgisi kesitte p95 %.1f km" % (ilk.isoformat(), son.isoformat(), p95)},
                 "tahdit": {"t": None, "not": "yerinde isaretleme tarihi bu turda ARASTIRILMADI"},
                 "kesinlik_km": ESIK_KM, "kesinlik_not": "olcum esigi: hat p95 <= %.0f km (CShapes'e gore); NE 10m ince olcek (~1:10M) - milimetrik DEGIL" % ESIK_KM,
+                **({"lisans": gb_lisans, "geometri_kaynagi": ince_not[3:]} if gb_lisans else {}),
                 "dayanak": [{"ad": "CShapes 2.0 kayit gecisi + kunye omru", "tarih": f0, "tur": "OLCUT (antlasma metni OKUNMADI)", "kaynak": "bu turda dogrulanmadi - BORC-DEFTERI"}],
                 "not": "HARITA GERIYE kesit %s (harita_kesit_hat.py). f/t: CShapes pencere %s..%s ile kunye omru kesisimi.%s" % (GUN, ilk.isoformat(), son.isoformat(), (" " + yama_not) if yama_not else ""),
             })
@@ -327,7 +391,13 @@ for x in range(len(kodlar)):
 ADV = "D_SINIRLAR_" + AD
 with open(cikti_js, "w", encoding="utf-8") as f:
     f.write("// -*- coding: utf-8 -*-\n// %s - D/E/F SINIRLAR - kesit %s (HARITA GERIYE)\n" % (os.path.basename(cikti_js), GUN))
-    f.write("// Uretici: arac/harita_kesit_hat.py - ELLE DUZENLEME, yeniden uret. Sema: denetim/SEMA-D-0916.md\n\n")
+    f.write("// Uretici: arac/harita_kesit_hat.py - ELLE DUZENLEME, yeniden uret. Sema: denetim/SEMA-D-0916.md\n")
+    if any(k.get("lisans") for k in kayitlar):
+        f.write("// LISANS / ATIF: 'lisans' alani olan kayitlarin geometrisi geoBoundaries'tendir - Runfola, D. vd. (2020),\n"
+                "// geoBoundaries: A global database of political administrative boundaries, PLoS ONE 15(4): e0231866;\n"
+                "// https://www.geoboundaries.org (gbOpen ADM0). Ulke verisinin lisansi ve ilk kaynagi kaydin 'lisans' ve\n"
+                "// 'geometri_kaynagi' alanlarinda (yalniz kamu mali / CC0 / PDDL / CC BY - SA ve ODbL KULLANILMADI). Atif zorunlu.\n")
+    f.write("\n")
     f.write("window.%s = [\n" % ADV)
     f.write(",\n".join(json.dumps(k, ensure_ascii=False, separators=(",", ":")) for k in kayitlar))
     f.write("\n];\n")
