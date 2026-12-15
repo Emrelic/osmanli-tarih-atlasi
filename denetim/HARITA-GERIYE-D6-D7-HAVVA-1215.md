@@ -78,3 +78,18 @@ Toplam **1938 nokta-kırılma** (betik scratchpad `ters.py`). Sınıflama:
 - **Savaş dönemi işgal ve kukla rejimler** (1936-1945): İtalyan Doğu Afrikası, Japon işgali (Hollanda Doğu Hint 79, Filipinler, Malaya, Burma, Timor), Alman işgali (Polonya Genel Hükümeti, Ostland, Alman Ukrayna, Bohemya-Moravya, Sırbistan Nedić, Hırvatistan, Salò), İspanya iç savaşı, İngiliz askerî idareleri (Libya, Somali, Eritre). CShapes işgali modellemez; atlas `s:`/`isg:` ayrımını VERI-YAPISI tahrir ölçütüne göre yapmıştır. Bu turda tek tek sınanmadı (**B-HAVVA-1215-4**).
 - **Gerçek sınır olayı, CShapes eşiğinin altında** (≤200 km² ya da tek nokta): Leticia 1932-1934 (Milletler Cemiyeti idaresi `__BOSLUK__`), Zaolzie 1938-10, Hatay 1938-1939, Saar 1935, Memel 1939-03, Fortín Muñoz 1938-10-10, Oniki Ada 1947-09, Chandernagore 1950-05. Atlas günleri kaynaklı; dokunulmadı.
 - **Tutarlılık düzeltmesi:** San Ignacio de Zamucos, Fortín Muñoz'un hakem kararı günü 1938-10-10'a hizalandı.
+
+## Dalga 8 (1921-1930) — 15.12
+Ön adım: 1923-10-29 yapay uçlu 96 D hattının `t`'si uzatıldı (cf3b1b28c, `denetim/HARITA-UC-1923-UZATMA-1215.tsv`).
+Aynı yöntem (`--ince` 226 ülkelik yerel geoBoundaries, `--gbgeo --kismi`) iki kesitte koşturuldu:
+- **1926-06-15: yeni kayıt 0** (108 çift "mevcut hat var": uzatılmış 1923 hatları ve 1938/1950 hatları dönemi kapsıyor;
+  88 çiftte NE ülkesi CShapes ülkesini temsil etmiyor, 62'de atlas eşleşmesi yok). Boş dosya yazılmadı.
+- **1922-06-15: 5 kayıt üretildi, 2'si kaldı** → `data/d_sinirlar_1922.js`: Portekiz Mozambik–İngiliz Güney Rodezya
+  1900-01-29..1923-10-01 (geoBoundaries ZWE geometrisi; ardılı d1923-guney-rodezya-mozambik ile zincir tutarlı).
+  **Elle çıkarılan 3 kayıt** (dosya yeniden üretilirse yine çıkarılmalı):
+  `d1922-yunanistan-tbmm-turkiye-1/-2` (1920-04-23..1922-10-14: Doğu Trakya 1920-07..1922-10 Yunan idaresinde,
+  Meriç hattı TBMM-Yunanistan fiilî sınırı değildi) · `d1922-tbmm-turkiye-irak-krallig` (1921-08-23..1923-07-24,
+  araç D/E yazdı: hukukî sınır 1926 Ankara Antlaşması'yla, Musul meselesi; 1922-23 Revandiz). Borç: B-HAVVA-1215-7.
+- Taraf sınaması (kalan 2 hat): yanlış 0. Bütünlük (17 dosya, 1552 hat): tekrar 0, ters/sıfır dönem 0.
+- LAB betiği `hat_1923_uc.js` (48bd1f62d) bu ağaçta: 1923-10-29'da biten 286 hat (266 iki taraf sürer), 155 çiftin
+  48'inin ardılı var, **107 çift ardılsız** (çoğu C/D-YOK/fiili sınıfı; B-HAVVA-1215-6).
