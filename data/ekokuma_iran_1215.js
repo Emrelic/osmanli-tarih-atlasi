@@ -30,44 +30,48 @@ window.EKOKUMA_IRAN_1215 = [
   ic_not: "duygu: skandal, üzüntü, tartışmalı. Atlas m-009988 1473-08-11 Kılıç ile UYUMLU; savaş günü ikinci bir makalede teyit edilmedi (çift teyit YOK, tek kaynak). Venedik kaynakları Venedik çıkarına yazılmıştır; 'yardım ulaşsaydı' karşı-olgusaldır."
 },
 {
-  id: "iran-hataayi-turkce-siir-safevi-sarayi", tur: "tartisma-meselesi", yayin_adayi: false,
+  id: "iran-hataayi-turkce-siir-safevi-sarayi", tur: "tartisma-meselesi",
+  teyit: "TDV-disi tam metin okundu (curl+pdftotext, 16.12): Deniz: Hasan Rumlu, Hatayi, divan; Mustafayev: Farsca kaynaklarda Turkce terim, Turk takvimi. Aydogmusoglu 2011 okunmadi.",
   baslik: "Safevi şahı Türkçe şiir yazdı; saray dili neydi?",
   olay: ["1501-07-01|Şah İsmail'in Tebriz'i alması: Safevî Devleti'nin kuruluşu"],
   kisa: "Şah İsmail 'Hatâyî' mahlasıyla Türkçe şiir söyledi; ama Safevi resmî yazışması ve kroniklerinin dili Farsçaydı.",
   metin: "Deniz (2023), Hasan Rumlu'ya dayanarak Şah İsmail'in en çok Türkçe şiir söylemeye rağbet gösterdiğini, Hatâyî mahlasını kullandığını ve geniş bir divanı olduğunu yazar. Mustafayev (2018) Safevi kaynaklarının Farsça olmasına rağmen çok sayıda Türkçe terim içerdiğini, yıl adlarının Türk 12 hayvanlı takvimle verildiğini ve Çaldıran'ın 'İt' yılı olarak anıldığını belirtir. Aydoğmuşoğlu (2011) ise Safevi resmî belge ve yazışmalarının kuruluştan beri Farsça olduğunu, Çağatayca ve Osmanlıca yazışmaların istisna kaldığını yazar (makale Şah Abbas dönemine ait, İsmail dönemi için dolaylıdır). Böylece 'saray Türkçeydi' ile 'devlet Farsçaydı' iddiaları aynı kaynaklarda yan yana durur. Hatâyî adıyla dolaşan hece şiirlerinin hepsinin İsmail'e ait olup olmadığı ayrıca tartışılır (yalnız arama özeti okundu).",
   kesinlik: "tartismali",
   kaynak: "Okundu: Ş. Deniz, Safevî Devleti'nin Kurucusu Şah İsmail'in Ölümü, Türkiyat Mecmuası 33/2, 2023, s.753-779 (dergipark.org.tr/tr/download/article-file/3500102; tam metin); Ş. Mustafayev, Safevi Tarih Yazımında Osmanlılar (Şah İsmail ve Şah Tahmasb Devirleri), Türk Tarihi Araştırmaları Dergisi 3/1, 2018 (dergipark.org.tr/tr/download/article-file/494726; tam metin, sayfa aralığı okunamadı); C. Aydoğmuşoğlu, Şah Abbas (1587-1629) Devrinde İran'da Sosyal ve Kültürel Hayat, Türk Dünyası İncelemeleri Dergisi XI/2, 2011, s.261-276 (tam metin). Okunamadı: Macit, Köksal (yalnız arama özeti).",
-  ic_not: "duygu: komik/ilginç, tartışmalı. Gün yok; bağlanan atlas m-010367 (1501-07-01) yalnız dönem bağıdır, kaynaklarda doğrulanmadı. Propaganda ve Alevî-Bektaşî ideolojik okuma riski; Hatâyî nisbetleri tartışmalı."
+  ic_not: "duygu: komik/ilginç, tartışmalı. Gün yok; bağlanan atlas m-010367 (1501-07-01) yalnız dönem bağıdır, kaynaklarda doğrulanmadı. Propaganda ve Alevî-Bektaşî ideolojik okuma riski; Hatâyî nisbetleri tartışmalı. hizli yol 16.12: EMRELIC tam metin sinamasi uyusur (denetim/HIZLI-YOL-SONUC-EMRELIC-1216.tsv)."
 },
 {
-  id: "iran-hafiz-timur-semerkand-beni", tur: "tartisma-meselesi", yayin_adayi: false,
+  id: "iran-hafiz-timur-semerkand-beni", tur: "tartisma-meselesi",
+  teyit: "TDV-disi tam metin okundu (curl+pdftotext, 16.12): Muctebai: Devletsah-i Semerkandi s.305-306 Timur-Hafiz anekdotu, tezkireler, efsane. Tas (TEKE) sayfasi PDF degil (HTML), okunmadi.",
   baslik: "Hafız ile Timur'un 'Semerkand benine' hikâyesi gerçek mi?",
   olay: [],
   kisa: "Timur'un Hafız'ı çağırıp 'Semerkand ve Buhara'yı bir ben için mi bağışladın' dediği anlatı tezkirelerdeki bir menkıbedir.",
   metin: "Anlatıya göre Timur, Fars'ı alınca Hafız'ı çağırtıp bir beyitte sevgilinin benine karşılık Semerkand ve Buhara'yı bağışlamasını alaylı eleştirir; Hafız, 'bu cömertlik beni bu hale getirdi' diye karşılık verir. Taş (2019) bu anekdotun Hafız'dan yaklaşık bir asır sonra Devletşah'ın Tezkiretü'ş-Şuarâ'sında menkıbe olarak aktarıldığını yazar. Müctebâî ve arkadaşları (Kaska çevirisi, 2019), bu hikâyenin sonraki tezkirelerde (Âzer Begdelî, Hidâyet) tekrarlandığını, Hafız'ın o dönemiyle ilgili muteber kaynak bulunmadığını ve hikâyenin beyitlerden uydurulmuş efsane olduğunu söyler. İki makale tarihsellik konusunda hemfikirdir; Türk şerh geleneğinde ise anekdot yaygın biçimde nakledilir.",
   kesinlik: "rivayet",
   kaynak: "Okundu: B. Taş, Hâfız Şârihlerine göre Şirazlı Türk, TEKE Dergisi 8/1, 2019, s.262-274 (tekedergisi.com, tam metin; Devletşah 2011 s.389-390 aktarımıyla); S. Müctebâî, R. Emînî, Attârzâde, Hâfız-i Şîrâzî Kimdir? (çev. Ç. Kaska), Türk Dünyası İncelemeleri Dergisi 19/2, 2019, s.515-548 (dergipark.org.tr/en/download/article-file/894520; tam metin). Okunamadı: TDV 'Hâfız-ı Şîrâzî' (403), Devletşah'ın kendi metni.",
-  ic_not: "duygu: komik/ilginç. Atlas'ta ilgili madde yok (olay:[]), tarih yazılmadı (Hafız'ın ölüm yılı Taş'ta soru işaretli, Timur'un Şiraz fethi günü okunmadı). 'Kesinlik rivayet': tarihsel doğrulaması yok."
+  ic_not: "duygu: komik/ilginç. Atlas'ta ilgili madde yok (olay:[]), tarih yazılmadı (Hafız'ın ölüm yılı Taş'ta soru işaretli, Timur'un Şiraz fethi günü okunmadı). 'Kesinlik rivayet': tarihsel doğrulaması yok. hizli yol 16.12: EMRELIC tam metin sinamasi uyusur (denetim/HIZLI-YOL-SONUC-EMRELIC-1216.tsv)."
 },
 {
-  id: "iran-caldiran-1514-topsuzluk", tur: "tartisma-meselesi", yayin_adayi: false,
+  id: "iran-caldiran-1514-topsuzluk", tur: "tartisma-meselesi",
+  teyit: "TDV-disi tam metin okundu (curl+pdftotext, 16.12): Genc: yirmi bin suvari, 50-60 bin Osmanli, ates yok, taktik geri cekilme; Ekhtiari: Giovio, 23 Agustos; Mustafayev: Kizilbas ordusunda top kullanimi.",
   baslik: "Çaldıran'da Safevi ordusu neden yenildi? 'Topsuzluk' bir mazeret mi?",
   olay: ["1514-08-23|Çaldıran Zaferi"],
   kisa: "Safevi kronikleri yenilgiyi taktik geri çekilme sayar ve Osmanlı'nın top ve tüfeğine bağlar; bu anlatının mazeret söylemi olup olmadığı tartışılır.",
   metin: "Genç (2019), Safevi kroniklerinin (Habibüs-siyer, Hasan Bey Rumlu) Çaldıran'ı yenilgi değil taktik geri çekilme saydığını, Osmanlı kaynaklarının ise kesin zafer anlattığını yazar; Safevi anlatılarında Şah'ın yaklaşık 20 bin süvarisi var, ateşli silah ve piyade yoktur, Osmanlı ise 50-60 bin kişilik ve toplu tüfekli bir ordudur. Ekhtiari (2021), Alem-ârâ-yı Safevî yazarının yenilgiyi Osmanlı'nın top kullanmama sözüne uymamasına bağladığını, Safevilerin ateşli silahı yiğitliğe yakıştırmadığı için kullanmadığını ve Venedik kaynağı Giovio'nun Şah'ın topu ve piyadesi olmadığını yazdığını aktarır. Mustafayev (2018) Kızılbaş ordusunun Çaldıran'dan sonra top ve topçu kullanımını benimsediğini belirtir. Savaş günü iki makalede de 23 Ağustos 1514'tür.",
   kesinlik: "tartismali",
   kaynak: "Okundu: V. Genç, Safevi Kroniklerinde Çaldıran Savaşı, Osmanlı Medeniyeti Araştırmaları Dergisi 5/8, 2019, s.41-50 (dergipark.org.tr/en/download/article-file/660249; tam metin); M. Ekhtiari Charoymaghi, Venedik ve Safevî Kaynaklarına Göre Çaldıran Savaşı, Akademik Tarih ve Araştırmalar Dergisi 4, 2021, s.4-27 (dergipark.org.tr/en/download/article-file/1825051; tam metin). Okunamadı: Şenol 2018 yüksek lisans tezi, Varlık TDV maddesi.",
-  ic_not: "duygu: üzüntü, tartışmalı. Atlas m-010562 1514-08-23 iki makaleyle UYUMLU (çift teyit). 'Topsuzluk' Safevi kroniklerinin mazeret söylemi de olabilir; Osmanlı kaynakları dinî meşrulaştırma yapar."
+  ic_not: "duygu: üzüntü, tartışmalı. Atlas m-010562 1514-08-23 iki makaleyle UYUMLU (çift teyit). 'Topsuzluk' Safevi kroniklerinin mazeret söylemi de olabilir; Osmanlı kaynakları dinî meşrulaştırma yapar. hizli yol 16.12: EMRELIC tam metin sinamasi uyusur (denetim/HIZLI-YOL-SONUC-EMRELIC-1216.tsv)."
 },
 {
-  id: "iran-safevi-soyu-seyyid-kurt-turkmen", tur: "tartisma-meselesi", yayin_adayi: false,
+  id: "iran-safevi-soyu-seyyid-kurt-turkmen", tur: "tartisma-meselesi",
+  teyit: "TDV-disi tam metin okundu (curl+pdftotext, 16.12): Karadeniz+Dalkiran: Safvetu-s-Safa, Kesrevi, Togan, Minorsky, Efendiyev, Petrushevsky, Firuzsah, Sumer, Savory (okunan kismen).",
   baslik: "Safevîler kimdi? Seyyid mi, Kürt mü, Türk mü?",
   olay: ["1501-07-01|Şah İsmail'in Tebriz'i alması: Safevî Devleti'nin kuruluşu"],
   kisa: "Safevi hanedanının soyu için seyyid, Kürt ve Türk görüşleri vardır; Sümer'in Türkmen tezi daha çok devlet kadrosunu anlatır.",
   metin: "Karadeniz (2015) ve Dalkıran'ın makaleleri, Safevi ailesinin seyyidlik (Hz. Ali soyundan) iddiasının Safvetü's-Safa şeceresine dayandığını, bu şecerenin sonradan düzenlendiğini aktarır. Kesrevî ve Togan'ın Sincarlı Kürt Firuzşah soyunu, Minorsky'nin Kürt kökeni görüşünü, Efendiyev ve Petrushevsky'nin Türk soy görüşünü anarlar. Dalkıran'a göre Faruk Sümer'in kendisi de Firuzşah'ı muhtemelen Kürt kökenli sayar ve Anadolu Türkmenlerinin rolünü hanedanın soyuna değil devleti kuran kadroya bağlar. Savory'ye göre konu esrarlıdır. Yani 'Safevîler Türk'tür' iddiası, okunan makalelere göre ya hanedanın soyu ya da devletin askerî dayanağı olarak iki ayrı anlamda kullanılır.",
   kesinlik: "tartismali",
   kaynak: "Okundu: Y. Karadeniz, Safevi Tarikatı'nın Seyidliği ve Şiiliği Meselesi, Türk Kültürü ve Hacı Bektaş Veli Araştırma Dergisi 75, 2015 (dergipark.org.tr/en/download/article-file/2580832; tam metin); S. Dalkıran, İran Safevî Devleti'nin Kuruluşuna Şiî İnançların Etkisi ve Osmanlı'nın İran'a Bakışı Atatürk Üniversitesi İlahiyat Fakültesi Dergisi 18, 2002, s.49-96 (künye LAB tarafından DergiPark'tan doğrulandı; dergipark.org.tr/tr/download/article-file/30739; tam metin). Okunamadı (yalnız bu makalelerin atıflarıyla): Sümer, Togan, Kesrevî, Minorsky, Savory.",
-  ic_not: "duygu: tartışmalı. Gün yok; atlas bağı m-010367 yalnız dönem bağıdır. Türk milliyetçi (Sümer), Kürt/Fars merkezli (Kesrevî) ve Şii-seyyid (Safevi) anlatılar arasında taraflılık vardır. Kart 'Sümer Türk soylu dedi' dedirtmez."
+  ic_not: "duygu: tartışmalı. Gün yok; atlas bağı m-010367 yalnız dönem bağıdır. Türk milliyetçi (Sümer), Kürt/Fars merkezli (Kesrevî) ve Şii-seyyid (Safevi) anlatılar arasında taraflılık vardır. Kart 'Sümer Türk soylu dedi' dedirtmez. hizli yol 16.12: EMRELIC tam metin sinamasi uyusur (denetim/HIZLI-YOL-SONUC-EMRELIC-1216.tsv)."
 },
 {
   id: "iran-nadir-sah-hindistan-ganimeti-1739", tur: "tartisma-meselesi", yayin_adayi: false,
