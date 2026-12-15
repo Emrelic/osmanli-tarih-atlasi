@@ -426,10 +426,11 @@
       alan(kimEtiket, kim), alan("Şifre", sifre),
       e("div", { sinif: "auth-satir" }, baglanti("Şifremi unuttum", function () { gorunumAc("unuttum", { eposta: kim.value.indexOf("@") > 0 ? kim.value.trim() : "" }); })),
       e("div", { sinif: "auth-captcha-yer" }), gonder, durum);
-    var sosyal = sosyalDugmeleri(durum, null);
-    var ic = kabuk("Giriş", true, [sosyal, sosyal ? e("p", { sinif: "auth-ayrac", metin: "ya da" }) : null, form,
-      e("p", { sinif: "auth-ayrac", metin: "ya da" }),
-      dugme("Şifresiz giriş: e-postama bağlantı / kod gönder", "button", function () { gorunumAc("sihirli"); }, "ikincil"),
+    // Yöntem düğmeleri tek grupta: açık sağlayıcılar (Google, Microsoft…) + her zaman "e-posta kodu".
+    var yontemler = sosyalDugmeleri(durum, null) || e("div", { sinif: "auth-sosyal" });
+    yontemler.appendChild(e("button", { type: "button", sinif: "auth-sosyal-dugme s-e", onclick: function () { gorunumAc("sihirli"); } },
+      e("span", { sinif: "auth-logo", "aria-hidden": "true", metin: "@" }), e("span", { metin: "E-posta ile tek kullanımlık kod / bağlantı (şifresiz)" })));
+    var ic = kabuk("Giriş", true, [yontemler, e("p", { sinif: "auth-ayrac", metin: "ya da şifrenizle" }), form,
       gizlilikNotu()]);
     captchaKur(form.querySelector(".auth-captcha-yer"));
     odakla(kim);
