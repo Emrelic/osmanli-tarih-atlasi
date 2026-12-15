@@ -1435,6 +1435,13 @@ def main():
                                          "BAGLANAMADI ⇒ 6. kosunun ILK isi",
         "data/yerlesimler_4ff22b.js":    "Arap-Iran nokta partisi; girdi.py'ye "
                                          "hic baglanmadi ⇒ 6. kosunun ILK isi",
+        # 15 Aralık 2026 (KASA 1215c): HAVVA harita-geri-d6-d7 kesit hatları. index.html'e
+        # bağlanınca motor MOTOR_SINIR_KISIT koşusunda duvar sayar ve denetle Değişmez 8
+        # onları ölçer; HAVVA'da denetle koşmadı ⇒ bağlama koşudan ÖNCE, ayrı kararla.
+        "data/d_sinirlar_1938.js":       "HAVVA kesit 1938 hatlari; koşu oncesi "
+                                         "baglanacak (MOTOR_SINIR_KISIT kararı)",
+        "data/d_sinirlar_1950.js":       "HAVVA kesit 1950 hatlari; koşu oncesi "
+                                         "baglanacak (MOTOR_SINIR_KISIT kararı)",
     }
     # 17 KASIM 2026 (KASA 16 KASIM, DUNYA SEHIR KRONOLOJISI): data/sehir_tarihce_*.js
     # TOPLU muafiyet. Her dosya 'sehir_tarihce semasi' arastirma birikimidir: motor,
