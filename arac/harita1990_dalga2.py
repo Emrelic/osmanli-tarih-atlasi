@@ -4,11 +4,12 @@
 Kullanim: py -I arac/harita1990_dalga2.py <CShapes.geojson> <data/d_sinirlar_2000.js> <olcum.json>
 Ayni dosyaya 'd2000-s9-*' kayitlarini YAZAR (varsa once siler: idempotent). Pilot yeniden uretirse bu betik yeniden kosar.
 Geometri: Natural Earth 10m (kamu mali) bilesik varliklarin ortak siniri (SSCB = 15 cumhuriyet birlesimi; Yugoslavya = 6 cumhuriyet
-+ Kosova; Cekoslovakya = Cekya+Slovakya). Dogrulama (yalniz OLCUM): CShapes 2.0 1990-06-15 VE 1981-06-15 ortak siniri; hat p95 <= 5 km ve
++ Kosova; Cekoslovakya = Cekya+Slovakya). Dogrulama (yalniz OLCUM): CShapes 2.0 1989-06-15 VE 1981-06-15 ortak siniri; hat p95 <= 5 km ve
 kapsama >= %90 HER IKI gunde saglanmazsa yazilmaz. Pencere: kunye cifti kesisimi, 1981-01-01 ile kirpilir (Dalga 2 kapsami).
 """
 import datetime
 import json
+import os
 import sys
 from shapely.geometry import shape, Point
 from shapely.ops import transform, linemerge, unary_union
@@ -44,11 +45,25 @@ V = {
     "IT": (["Italy"], "Italy/Sardinia", [("italya-cumhuriyeti", "1946-06-18", None)]),
     "GR": (["Greece"], "Greece", [("yunanistan-cumhuriyeti", "1973-06-01", None)]),
     "AL": (["Albania"], "Albania", [("arnavutluk-halk-cumhuriyeti", "1944-11-29", "1991-04-29")]),
+    "DDR": (["Germany"], "German Democratic Republic", [("almanya-demokratik-cumhuriyeti", "1949-10-07", "1990-10-03")]),
+    "FRG": (["Germany"], "German Federal Republic", [("almanya-federal-cumhuriyeti-bati", "1949-05-23", "1990-10-03")]),
+    "YPDR": (["Yemen"], "Yemen, People's Republic of", [("guney-yemen", "1967-11-30", "1990-05-22")]),
+    "YAR": (["Yemen"], "Yemen (Arab Republic of Yemen)", [("yemen-arap-cumhuriyeti", "1962-09-26", "1990-05-22")]),
+    "DK": (["Denmark"], "Denmark", [("danimarka", "0950-01-01", None)]),
+    "NL": (["Netherlands"], "Netherlands", [("hollanda", "1581-07-26", None)]),
+    "BE": (["Belgium"], "Belgium", [("belcika", "1830-10-04", None)]),
+    "LU": (["Luxembourg"], "Luxembourg", [("luksemburg", "1890-11-23", None)]),
+    "FR": (["France"], "France", [("fransa-cumhuriyet", "1792-09-22", None)]),
+    "CH": (["Switzerland"], "Switzerland", [("isvicre", "1291-08-01", None)]),
+    "SA": (["Saudi Arabia"], "Saudi Arabia", [("suudi-arabistan", "1932-09-18", None)]),
+    "OM": (["Oman"], "Oman", [("umman", "1624-01-01", None)]),
 }
 CIFT = [("SSCB", "FI"), ("SSCB", "NO"), ("SSCB", "PL"), ("SSCB", "CSK"), ("SSCB", "HU"), ("SSCB", "RO"), ("SSCB", "CN"),
         ("SSCB", "MN"), ("SSCB", "KP"), ("SSCB", "AF"), ("SSCB", "IR"), ("SSCB", "TR"),
         ("CSK", "PL"), ("CSK", "HU"), ("CSK", "AT"),
         ("YUG", "IT"), ("YUG", "AT"), ("YUG", "HU"), ("YUG", "RO"), ("YUG", "BG"), ("YUG", "GR"), ("YUG", "AL"),
+        ("DDR", "FRG"), ("DDR", "PL"), ("DDR", "CSK"), ("FRG", "CSK"), ("FRG", "AT"), ("FRG", "CH"), ("FRG", "FR"), ("FRG", "LU"),
+        ("FRG", "BE"), ("FRG", "NL"), ("FRG", "DK"), ("YAR", "YPDR"), ("YAR", "SA"), ("YPDR", "SA"), ("YPDR", "OM"),
         ("PL", "SSCB")]
 CIFT = CIFT[:-1]  # PL-SSCB tekrar
 
@@ -68,8 +83,27 @@ def cs_gun(gun):
     return out
 
 
-CS = {g: cs_gun(g) for g in ("1981-06-15", "1990-06-15")}
+CS = {g: cs_gun(g) for g in ("1981-06-15", "1989-06-15")}
+sys.path.insert(0, "arac")
+import shp_oku
+A1 = shp_oku.oku(os.path.expanduser("~/Documents/atlas-kaynaklar/harita-2000/ne/a1/ne_10m_admin_1_states_provinces"))
+DDR_EY = {"Brandenburg", "Mecklenburg-Vorpommern", "Sachsen", "Sachsen-Anhalt", "Th\u00fcringen"}
+YPDR_EY = {"Hadramawt", "Al Mahrah", "Shabwah", "Abyan", "Lahij", '`' + "Adan", "Al Dali'"}
+
+
+def _a1(admin, adlar):
+    return make_valid(unary_union([g for d, g in A1 if d["admin"] == admin and d["name"] in adlar and g is not None]))
+
+
 GEO = {k: make_valid(unary_union([NE[a] for a in v[0]])) for k, v in V.items()}
+
+
+_ddr, _berlin = _a1("Germany", DDR_EY), _a1("Germany", {"Berlin"})
+GEO["DDR"] = _ddr
+GEO["FRG"] = make_valid(NE["Germany"].difference(_ddr.buffer(0.0005)).difference(_berlin.buffer(0.0005)))
+_yp = _a1("Yemen", YPDR_EY)
+GEO["YPDR"] = _yp
+GEO["YAR"] = make_valid(NE["Yemen"].difference(_yp.buffer(0.0005)))
 
 
 def parcalar(a, b):
@@ -143,7 +177,7 @@ for ka, kb in CIFT:
                 "id": kid, "taraflar": [ia, ib], "f": f, "t": t, "kategori": "D", "sinif": "E",
                 "sinif_not": "E: hat kesin, ancak tanima kaniti tablosu (denetim/TANINMA-1923-0916.json) 1981-2000'i kapsamaz; F icin kanit gerekir",
                 "sol_taraf": ia, "hat": [list(q) for q in pts], "uzunluk_km": round(transform(tr, p).length / 1000, 1),
-                "geometri_kaynagi": "Natural Earth 10m admin-0 bilesik varlik ortak siniri (kamu mali; BUGUNKU cizgi; %s=%s) - CShapes 2.0 1981-06-15 ve 1990-06-15 ortak siniriyla OLCULDU (hat p95 %.1f km, CShapes kapsama %%%d)" % (ka, "+".join(V[ka][0][:3]) + ("..." if len(V[ka][0]) > 3 else ""), p95, round(kap * 100)),
+                "geometri_kaynagi": "Natural Earth 10m admin-0 bilesik varlik ortak siniri (kamu mali; BUGUNKU cizgi; %s=%s) - CShapes 2.0 1981-06-15 ve 1989-06-15 ortak siniriyla OLCULDU (hat p95 %.1f km, CShapes kapsama %%%d)" % (ka, "+".join(V[ka][0][:3]) + ("..." if len(V[ka][0]) > 3 else ""), p95, round(kap * 100)),
                 "degisti": {"deger": False, "kaynak": "CShapes 2.0 (Schvitz vd. 2022, JCR) 1981 ve 1990 kesitleri", "not": "iki kesitte de ayni cizgi (p95 <= %.0f km); aradaki gun degisimi OLCULMEDI" % ESIK_KM},
                 "tahdit": {"t": None, "not": "yerinde isaretleme tarihi ARASTIRILMADI"},
                 "kesinlik_km": ESIK_KM, "kesinlik_not": "olcum esigi: hat p95 <= %.0f km (CShapes'e gore); NE 10m ince olcek" % ESIK_KM,
