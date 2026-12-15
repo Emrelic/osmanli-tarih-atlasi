@@ -110,6 +110,50 @@ D2 = [
  ("iq-sa", "Iraq", "Saudi Arabia", "irak-cumhuriyeti", "suudi-arabistan"), ("iq-tr", "Iraq", "Turkey", "irak-cumhuriyeti", "turkiye-cumhuriyeti"),
  ("tj-cn", "Tajikistan", "China", "tacikistan", "cin-halk-cumhuriyeti"),
 ]
+# --- DALGA 1 (harita-dalga1-1215): 1990-2000 olaylarinin yeni devletleri / sifir hatli komsuluklar.
+# 'Yugoslavia' = NE Serbia+Montenegro+Kosovo birlesimi (CShapes 2000: tek kayit). f = iki kunyenin ortak baslangici (+ CShapes sabit-sinir baslangici).
+FD.update({"almanya-birlesik": "1990-10-03", "polonya-iii-cumhuriyet": "1989-12-31", "cekya": "1993-01-01", "slovakya": "1993-01-01",
+           "avusturya-ikinci-cumhuriyet": "1945-04-27", "isvicre": "1291-08-01", "fransa-cumhuriyet": "1792-09-22", "luksemburg": "1890-11-23",
+           "belcika": "1830-10-04", "hollanda": "1581-07-26", "danimarka": "0950-01-01", "moldova": "1991-08-27", "romanya-cumhuriyeti": "1989-12-22",
+           "ukrayna": "1991-08-24", "belarus": "1991-08-25", "litvanya-cumhuriyeti-yeniden": "1990-03-11", "letonya-cumhuriyeti-yeniden": "1991-08-21",
+           "estonya-cumhuriyeti-yeniden": "1991-08-20", "macaristan-cumhuriyeti": "1989-10-23", "bosna-hersek": "1992-03-03",
+           "yugoslavya-federal-cumhuriyeti": "1992-04-27", "makedonya": "1991-09-08", "arnavutluk-cumhuriyeti": "1991-04-29",
+           "yunanistan-cumhuriyeti": "1973-06-01", "bulgaristan-cumhuriyeti": "1990-11-15", "italya-cumhuriyeti": "1946-06-18"})
+D3 = [
+ ("de-pl", "Germany", "Poland", "almanya-birlesik", "polonya-iii-cumhuriyet"), ("de-cz", "Germany", "Czechia", "almanya-birlesik", "cekya"),
+ ("de-at", "Germany", "Austria", "almanya-birlesik", "avusturya-ikinci-cumhuriyet"), ("de-ch", "Germany", "Switzerland", "almanya-birlesik", "isvicre"),
+ ("de-fr", "Germany", "France", "almanya-birlesik", "fransa-cumhuriyet"), ("de-lu", "Germany", "Luxembourg", "almanya-birlesik", "luksemburg"),
+ ("de-be", "Germany", "Belgium", "almanya-birlesik", "belcika"), ("de-nl", "Germany", "Netherlands", "almanya-birlesik", "hollanda"),
+ ("de-dk", "Germany", "Denmark", "almanya-birlesik", "danimarka"),
+ ("cz-sk", "Czechia", "Slovakia", "cekya", "slovakya"), ("cz-pl", "Czechia", "Poland", "cekya", "polonya-iii-cumhuriyet"),
+ ("cz-at", "Czechia", "Austria", "cekya", "avusturya-ikinci-cumhuriyet"), ("sk-pl", "Slovakia", "Poland", "slovakya", "polonya-iii-cumhuriyet"),
+ ("sk-at", "Slovakia", "Austria", "slovakya", "avusturya-ikinci-cumhuriyet"), ("sk-hu", "Slovakia", "Hungary", "slovakya", "macaristan-cumhuriyeti"),
+ ("sk-ua", "Slovakia", "Ukraine", "slovakya", "ukrayna"),
+ ("pl-lt", "Poland", "Lithuania", "polonya-iii-cumhuriyet", "litvanya-cumhuriyeti-yeniden"), ("pl-by", "Poland", "Belarus", "polonya-iii-cumhuriyet", "belarus"),
+ ("pl-ua", "Poland", "Ukraine", "polonya-iii-cumhuriyet", "ukrayna"), ("pl-ru", "Poland", "Russia", "polonya-iii-cumhuriyet", "rusya-federasyonu"),
+ ("ee-lv", "Estonia", "Latvia", "estonya-cumhuriyeti-yeniden", "letonya-cumhuriyeti-yeniden"), ("ee-ru", "Estonia", "Russia", "estonya-cumhuriyeti-yeniden", "rusya-federasyonu"),
+ ("lv-lt", "Latvia", "Lithuania", "letonya-cumhuriyeti-yeniden", "litvanya-cumhuriyeti-yeniden"), ("lv-ru", "Latvia", "Russia", "letonya-cumhuriyeti-yeniden", "rusya-federasyonu"),
+ ("lv-by", "Latvia", "Belarus", "letonya-cumhuriyeti-yeniden", "belarus"), ("lt-by", "Lithuania", "Belarus", "litvanya-cumhuriyeti-yeniden", "belarus"),
+ ("lt-ru", "Lithuania", "Russia", "litvanya-cumhuriyeti-yeniden", "rusya-federasyonu"),
+ ("by-ru", "Belarus", "Russia", "belarus", "rusya-federasyonu"), ("by-ua", "Belarus", "Ukraine", "belarus", "ukrayna"),
+ ("ua-ru", "Ukraine", "Russia", "ukrayna", "rusya-federasyonu"), ("ua-hu", "Ukraine", "Hungary", "ukrayna", "macaristan-cumhuriyeti"),
+ ("ua-ro", "Ukraine", "Romania", "ukrayna", "romanya-cumhuriyeti"), ("ua-md", "Ukraine", "Moldova", "ukrayna", "moldova"),
+ ("md-ro", "Moldova", "Romania", "moldova", "romanya-cumhuriyeti"),
+ ("ro-hu", "Romania", "Hungary", "romanya-cumhuriyeti", "macaristan-cumhuriyeti"), ("ro-bg", "Romania", "Bulgaria", "romanya-cumhuriyeti", "bulgaristan-cumhuriyeti"),
+ ("ro-yu", "Romania", "Yugoslavia", "romanya-cumhuriyeti", "yugoslavya-federal-cumhuriyeti"),
+ ("hu-at", "Hungary", "Austria", "macaristan-cumhuriyeti", "avusturya-ikinci-cumhuriyet"), ("hu-hr", "Hungary", "Croatia", "macaristan-cumhuriyeti", "hirvatistan"),
+ ("hu-yu", "Hungary", "Yugoslavia", "macaristan-cumhuriyeti", "yugoslavya-federal-cumhuriyeti"), ("hu-si", "Hungary", "Slovenia", "macaristan-cumhuriyeti", "slovenya"),
+ ("ba-hr", "Bosnia and Herzegovina", "Croatia", "bosna-hersek", "hirvatistan"), ("ba-yu", "Bosnia and Herzegovina", "Yugoslavia", "bosna-hersek", "yugoslavya-federal-cumhuriyeti"),
+ ("hr-yu", "Croatia", "Yugoslavia", "hirvatistan", "yugoslavya-federal-cumhuriyeti"),
+ ("mk-al", "North Macedonia", "Albania", "makedonya", "arnavutluk-cumhuriyeti"), ("mk-gr", "North Macedonia", "Greece", "makedonya", "yunanistan-cumhuriyeti"),
+ ("mk-bg", "North Macedonia", "Bulgaria", "makedonya", "bulgaristan-cumhuriyeti"), ("mk-yu", "North Macedonia", "Yugoslavia", "makedonya", "yugoslavya-federal-cumhuriyeti"),
+ ("al-gr", "Albania", "Greece", "arnavutluk-cumhuriyeti", "yunanistan-cumhuriyeti"), ("al-yu", "Albania", "Yugoslavia", "arnavutluk-cumhuriyeti", "yugoslavya-federal-cumhuriyeti"),
+ ("bg-gr", "Bulgaria", "Greece", "bulgaristan-cumhuriyeti", "yunanistan-cumhuriyeti"), ("bg-yu", "Bulgaria", "Yugoslavia", "bulgaristan-cumhuriyeti", "yugoslavya-federal-cumhuriyeti"),
+ ("bg-tr", "Bulgaria", "Turkey", "bulgaristan-cumhuriyeti", "turkiye-cumhuriyeti"), ("gr-tr", "Greece", "Turkey", "yunanistan-cumhuriyeti", "turkiye-cumhuriyeti"),
+ ("si-at", "Slovenia", "Austria", "slovenya", "avusturya-ikinci-cumhuriyet"), ("si-it", "Slovenia", "Italy", "slovenya", "italya-cumhuriyeti"),
+]
+D3_ID = {x[0] for x in D3}
+D2 = D2 + D3
 for _i, _a, _b, _ta, _tb in D2:
     _f = max(FD[_ta], FD[_tb])
     CIFTLER.append((_i, [_a, _b], [_ta, _tb], _f, "%s-%s siniri (antlasma metni OKUNMADI; f = iki kunyenin ortak baslangici)" % (_a, _b), _f))
@@ -127,6 +171,7 @@ NE = {}
 for f in ne["features"]:
     ad = f["properties"].get("ADMIN")
     NE[ad] = make_valid(shape(f["geometry"]))
+NE["Yugoslavia"] = unary_union([NE["Republic of Serbia"], NE["Montenegro"], NE["Kosovo"]])
 
 cs = json.load(open(cs_yol))
 gun = "2000-06-15"
@@ -144,6 +189,12 @@ CS_AD = {"Mongolia": "Mongolia", "China": "China", "Nepal": "Nepal", "India": "I
          "Syria": "Syria", "Turkmenistan": "Turkmenistan", "Uzbekistan": "Uzbekistan", "Iran": "Iran (Persia)"}
 
 
+CS_EK.update({"Germany": "German Federal Republic", "Poland": "Poland", "Czechia": "Czech Republic", "Slovakia": "Slovakia", "Austria": "Austria",
+              "Switzerland": "Switzerland", "France": "France", "Luxembourg": "Luxembourg", "Belgium": "Belgium", "Netherlands": "Netherlands",
+              "Denmark": "Denmark", "Lithuania": "Lithuania", "Belarus": "Belarus (Byelorussia)", "Ukraine": "Ukraine", "Estonia": "Estonia",
+              "Latvia": "Latvia", "Moldova": "Moldova", "Romania": "Rumania", "Hungary": "Hungary", "Bulgaria": "Bulgaria", "Greece": "Greece",
+              "Bosnia and Herzegovina": "Bosnia-Herzegovina", "Yugoslavia": "Yugoslavia", "North Macedonia": "Macedonia (FYROM/North Macedonia)",
+              "Albania": "Albania"})
 CS_AD.update(CS_EK)
 D2_ID = {x[0] for x in D2}
 
