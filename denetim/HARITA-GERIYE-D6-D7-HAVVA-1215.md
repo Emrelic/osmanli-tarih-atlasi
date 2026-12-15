@@ -11,7 +11,7 @@ Dal: `harita-geri-d6-d7-1215` (temel `origin/claude/harita-2000-dalga2-54e55e`).
 | Konu | Kayıt | Eski | Yeni | Dayanak |
 |---|---|---|---|---|
 | Birinci Viyana Hakemliği | Léva (Levice) | Çekoslovakya → Slovakya 1939-03-14 | Macaristan 1938-11-02 → 1945-04-04 | Gyebnár 2023 s.144 dn.7 (doi 10.17048/EKKETDIKonf.20.2023.143); dönüş günü komşudan, beyanlı |
-| Chaco Barışı | San Ignacio de Zamucos | Paraguay 1923-10-29 (atlasın eski zaman sınırı, olay değil) | Bolivya → Paraguay 1938-07-21 | kaydın kendi kaynağı (Buenos Aires Barışı 21 Temmuz 1938) + madde 1938-07-21 |
+| Chaco Barışı | San Ignacio de Zamucos | Paraguay 1923-10-29 (atlasın eski zaman sınırı, olay değil) | Bolivya → Paraguay 1938-10-10 | sınırı çizen hakem kararı (madde 1938-10-10; FRUS 1938 c. V belge 159); Fortín Muñoz kaydıyla aynı kalıp (KASA-1112). CShapes 1938-07-21 der, 81 gün fark beyanlı |
 | Craiova Antlaşması | Silistre, Balçık, Hacıoğlupazarcığı, Tutrakan, Küçük Kaynarca | Bulgaristan 1940-09-25 (fiilî) | 1940-09-07 | F8 + iki kronoloji maddesi 1940-09-07 |
 | Potsdam | Breslau, Liegnitz, Oppeln, Glatz, Gleiwitz, Elbing, Stettin; Königsberg | Polonya 1945-06-05; Königsberg Almanya → 1945-08-02 (künye aşımı) | almanya-muttefik-isgali 1945-06-05 → 1945-08-02, sonra Polonya / SSCB | F8 + maddeler 1945-08-02; Königsberg'in künye aşımı kalktı |
 
@@ -26,3 +26,10 @@ Fransız Batı Afrikası iç sınırları (Yukarı Volta 1932/1947, Mali-Moritan
 - Hat (D/E/F `d_sinirlar`) yazımı bu dilimde YAPILMADI: 1931-1950 sınır hatları için NE 10m + kaynak eşlemesi ayrı iş (B-HAVVA-1215-2).
 - Atlasta olup CShapes'te olmayan 1931-1950 kırılmaları (ters yön) taranmadı.
 - Léva'nın kendi 1945 dönüş günü ve Chaco'da 1932-1935 fiilî Paraguay işgali (`isg:`) okunmadı.
+
+## Ters yön taraması (atlasta 1931-1950 kırılması var, CShapes'te ±60 günde ülke değişmiyor)
+Toplam **1938 nokta-kırılma** (betik scratchpad `ters.py`). Sınıflama:
+- **Rejim/ad değişimi, aynı toprak** (çoğunluk): Çin Halk Cumhuriyeti 1949 (120), Yugoslavya federal 1945 (112), Hindistan 1947 (90+), İtalya Cumhuriyeti 1946 (79), Endonezya 1949 (74), Romanya Halk 1947 (57), Bulgaristan Halk 1946 (40), Japonya Devleti 1947 (35), Batı/Doğu Almanya 1949, Kore 1948, Filipinler 1935/1946, İrlanda 1937, Newfoundland 1934, prens devletlerinin Hindistan'a katılması 1947-1950. CShapes bunları aynı gwcode sayar; atlas künye değiştirir. **Hata değil.**
+- **Savaş dönemi işgal ve kukla rejimler** (1936-1945): İtalyan Doğu Afrikası, Japon işgali (Hollanda Doğu Hint 79, Filipinler, Malaya, Burma, Timor), Alman işgali (Polonya Genel Hükümeti, Ostland, Alman Ukrayna, Bohemya-Moravya, Sırbistan Nedić, Hırvatistan, Salò), İspanya iç savaşı, İngiliz askerî idareleri (Libya, Somali, Eritre). CShapes işgali modellemez; atlas `s:`/`isg:` ayrımını VERI-YAPISI tahrir ölçütüne göre yapmıştır. Bu turda tek tek sınanmadı (**B-HAVVA-1215-4**).
+- **Gerçek sınır olayı, CShapes eşiğinin altında** (≤200 km² ya da tek nokta): Leticia 1932-1934 (Milletler Cemiyeti idaresi `__BOSLUK__`), Zaolzie 1938-10, Hatay 1938-1939, Saar 1935, Memel 1939-03, Fortín Muñoz 1938-10-10, Oniki Ada 1947-09, Chandernagore 1950-05. Atlas günleri kaynaklı; dokunulmadı.
+- **Tutarlılık düzeltmesi:** San Ignacio de Zamucos, Fortín Muñoz'un hakem kararı günü 1938-10-10'a hizalandı.
