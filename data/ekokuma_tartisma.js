@@ -225,6 +225,7 @@ window.EKOKUMA_TARTISMA = [
   kaynak:"TDV: polonya · TDV: prusya · Hugo Lane, J. Lukowski'nin 'The Partitions of Poland 1772, 1793, 1795' (Longman 1999) kitabı hakkında eleştiri, H-Net HABSBURG, Ağustos 1999 — http://www.h-net.org/reviews/showrev.php?id=3315" },
 
 { id:"tartisma-kacar-sonrasi-iran-pehlevi", tur:"tartisma",
+  teyit:"UYUSUR (TDV kismi) - TDV riza-sah-pehlevi (Alasht, 1891 Kazak, 1921, ~2.500, savas bakani, 1923, 12 Aralik 1925, cumhuriyet) ve kacarlar (1796, 1925, Turkmen, Aga Muhammed, imtiyaz, Fransiz/Avusturya heyetleri, daimi ordu bolumu) okundu (Chrome, 16.12). 'Duzenli ordu kuramadi' cumlesinin birebir karsiligi aranmadi. Hassanpashaei ve Begdili makaleleri okunmadi.",
   baslik:"Kaçarlardan sonra İran'ı niçin bir Türk hanedanı yönetmedi?",
   kisa:"Kaçarlar, Türk kökenli hanedanların İran'daki son halkasıydı. Yerlerine geçen Pehlevîler bir aşiretten değil ordudan geldi ve İran'ı Fars dili ile İslâm öncesi geçmişe dayanan bir kimlik etrafında birleştirmeye çalıştı.",
   sebep:{ b:"Kazak Tugayı subayı Rıza Han'ın askerleriyle Tahran'a girerek hükümeti düşürmesi (darbe)", t:"1921-02-22" },

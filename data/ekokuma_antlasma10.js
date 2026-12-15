@@ -799,6 +799,7 @@ window.EKOKUMA_ANTLASMA10 = [
 },
 {
   "id": "antlasma10-rus-iran-hazar-dogusu-1869",
+ "teyit": "UYUSUR - IBS No.25 (FSU PDF, curl+pdftotext, 16.12): 13 Aralik 1869 ve ~30 mil, 9-21 Aralik 1881 Ahal-Horasan, Babadurmaz, 1893, Abbasabad, Hisar, Firuze, 1921, 1954 bulundu; TDV turkmenistan (1869, 24 Ocak 1881 Goktepe, 30 Ocak 1881 Askabat) ve merv (1884) okundu (Chrome). Kopet Dag ifadesi IBS metninde yazimla bulunamadi.",
   "baslik": "Rus-İran sınır sözleşmeleri: Atrek (1869), Ahal-Horasan (1881), Tahran (1893) — Hazar'ın doğusundaki sınır üç adımda çizildi",
   "tur": "antlasma",
   "olay": [
@@ -861,6 +862,7 @@ window.EKOKUMA_ANTLASMA10 = [
 },
 {
   "id": "antlasma10-somali-himaye-1884",
+ "teyit": "OKUNMADI/KISMI - TDV somali maddesi 1884 antlasmalarini ve Mısır'dan devri anlatmiyor (yalnız genel Somali tarihi); kartin dayanagi Hertslet (archive.org mapofafricabytr01hert) 16.12'de indirilemedi (HTTP 500/504); kabile antlasma gunleri ve 20 Temmuz 1887 bildirimi bu turda sinanmadi.",
   "baslik": "Somali kabileleriyle himaye antlaşmaları (1884–1886) — Mısır çekilince İngiltere kuzey Somali kıyısını himayesine aldı",
   "tur": "antlasma",
   "olay": [

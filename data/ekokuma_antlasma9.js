@@ -105,6 +105,7 @@ window.EKOKUMA_ANTLASMA9 = [
 // ── 1913 İSTANBUL PROTOKOLÜ (OSMANLI-İRAN SINIRI) ────────────────────────────
 {
   id: "antlasma9-istanbul-protokolu-1913",
+  teyit:"UYUSUR (TDV kismi) - TDV iran maddesi okundu (Chrome, 16.12): 1849 sinir tespiti, 1869, 1914 / I. Dunya Savasi oncesi tamamlanma mevcut. Encyclopaedia Iranica BOUNDARIES v okunmadi (17 Kasim 1913, 1905 statukosu, Kotur, 1929 Iranica'ya dayanir).",
   baslik: "İstanbul Protokolü (1913) — Osmanlı-İran sınırının tahdidi",
   tur: "antlasma",
   olay: ["1913-11-17|İstanbul Protokolü"],

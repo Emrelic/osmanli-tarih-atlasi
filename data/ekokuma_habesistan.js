@@ -34,6 +34,7 @@ window.EKOKUMA_HABESISTAN = [
   ic_not:"Tarih: atlasın 1855-02-11 günü LoC'ta yalnız 'Şubat 1855' diye geçer, EB1911 gün vermez; gün atlasın kendi kaydıdır (okunan kaynaklarda doğrulanmadı). 1847 Gondar'ın ele geçirilmesi yalnız LoC'a dayanır; EB1911 1841-47 aralığını 'Ras Ali'ye karşı savaş' diye verir (çelişmez). 'Davud ve Süleyman'ın oğlu' unvanı LoC'tan. Kaynakların hiçbirinde tarafsız modern tartışma okunmadığı için 'tartışma' iki ansiklopedik anlatının karşılaştırmasıdır." },
 
 { id:"habesistan-gundet-gura-misir", tur:"savas-hikayesi",
+  teyit:"UYUSUR - 1911 Britannica 'Abyssinia' (Wikisource, curl 16.12) okundu: Arendrup (Danimarkali), Mareb, Gundet 13 Kasim 1875, 14.000 kisi Ratib Pasa/Loring/Prens Hassan, Gura, Walad Michael, Gordon, Munzinger, Bogos, 1872/1865 bulundu. Eritrea maddesi (12 Eylul 1884) ve LoC okunmadi; TDV okunmadi.",
   baslik:"Gundet ve Gura (1875-76): Hidiv İsmail'in 'Büyük Mısır' Hayalini Tigray Kırdı",
   olay:["1875-11-13|Gundet","1876-03-25|Gura"],
   kisa:"Osmanlı'ya bağlı Mısır hidivi Habeşistan'ı ilhak etmek için üç koldan saldırdı; Tigray orduları 13 Kasım 1875'te Gundet'te, 25 Mart 1876'da Gura'da Mısır ordularını neredeyse yok etti.",
