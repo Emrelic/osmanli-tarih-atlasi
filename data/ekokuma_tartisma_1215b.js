@@ -37,7 +37,7 @@ window.EKOKUMA_TARTISMA_1215B = [
   ic_not: "duygu: şaşkınlık, üzüntü. Atlas m-010128 1482-07-29 (Eyice) ile m-010268 1495-02-25 (iki kaynak) tutuyor; Yavuz'un 30 Temmuz'u ve teslim günü farkı (26/27 Ocak) ic_not adayı: günler DEĞİŞTİRİLMEDİ. Rodos'tan ayrılış 1 Eylül 1482 yalnız Yavuz; Eyice'de OCR'dan okunamadı. hizli yol 16.12: EMRELIC tam metin sinamasi uyusur (denetim/HIZLI-YOL-SONUC-EMRELIC-1216.tsv)."
 },
 {
-  id: "tartisma-gemiler-karadan-1453", tur: "tartisma-meselesi",
+  id: "tartisma-gemiler-karadan-1453", tur: "tartisma-meselesi", yayin_adayi: false,
   teyit: "TDV-disi tam metin okundu (curl+pdftotext, 16.12): Turan-Altinkaynak: 50-60 gemi, Iznik 1097, Umur Bey, Emecen, Tophane-Kasimpasa; Altan: 21 Nisan gece, 22 Nisan, 70 gemi.",
   baslik: "Gemiler karadan yürüdü: anlatının ayrıntıları nerede ayrışıyor?",
   olay: ["1453-04-22|Gemiler karadan Haliç'e indirildi"],
