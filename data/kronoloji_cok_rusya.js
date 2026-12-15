@@ -567,6 +567,7 @@ window.KRONOLOJI_COK_RUSYA = [
   d:"Vostok 1 ile 108 dakikalık yörünge uçuşu yapan Gagarin, uzaya çıkan ilk insan oldu; uçuş Sovyet uzay programının zirvesi sayıldı.",
   kaynak:"Riasanovsky & Steinberg, A History of Russia (OUP, 8. bs. 2010) — kitap, sayfa açılmadı [bilgi; teyit bekler]" },
 { kimlik:"m-018779", t:"1979-12-24", b:"Sovyet kuvvetleri Afganistan'a girdi", tur:"isgal", onem:4, dunya:4, kapsam:"dis",
+  ic_not_gun:"HAKEM (LAB 15.12.2026, Ç-LAB-1215-3 kapandı): giriş/hava indirmesi 24 Aralık 1979 — TDV AFGANİSTAN (M. Saray, İ. Bilgü); 27 Aralık (6 Dey 1358) Amin'in devrilmesi, ayrı olay — Iranica 'Afghanistan x. Political history' (D. Balland). Gün kalır; çift teyit yok (CWIHP WP51 okunmadı).",
   devletler:["sovyet-rusya"], etiket:["savas", "konu-askeri", "konu-siyasi"],
   yer_id:"Moskova", gun:"24-27 Aralık 1979 (hava köprüsü 24 Aralık; Hafızullah Emin'in devrilişi 27 Aralık)",
   d:"Kabil'e kurulan hava köprüsüyle başlayan Sovyet müdahalesi, Emin'in devrilip Babrak Karmal'in iktidara getirilmesiyle sonuçlandı; 1989'a dek süren savaş SSCB'yi yıprattı ve Soğuk Savaş'ın gerilimini artırdı.",
