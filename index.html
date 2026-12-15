@@ -61,7 +61,7 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="icon" type="image/svg+xml" href="assets/ikon.svg">
 <link rel="manifest" href="manifest.webmanifest">
-<script src="js/marka.js?v=r220189128"></script>
+<script src="js/marka.js?v=r55470744"></script>
 <style>
 /* KRONOATLAS P3/P4 (16 Kasım 2026) — küçük, tek yerde; style.css'e dokunmaz. */
 .yalniz-okuyucu { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
@@ -85,10 +85,10 @@
 #hakkinda-pencere button, #yapim-pencere button { margin-top: 4px; padding: 6px 16px; border-radius: 6px; border: 1px solid #f3e6c8; background: #5c1020; color: #f3e6c8; cursor: pointer; font: 14px "Segoe UI", sans-serif; }
 </style>
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.css" integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous">
-<script>window.SURUM="r18577";</script>
+<script>window.SURUM="r18585";</script>
 <script>/* ACILIS-HIZI-1214: perde, açılış maddesi uygulanana kadar tutulur (app.js ATLAS_HAZIR_ISARETLE, js/acilis.js). ?acilis=yok kapatır. */window.ACILIS_BEKLE = typeof location === "undefined" || !/[?&]acilis=yok(&|$)/i.test(location.search);</script>
 <link rel="stylesheet" href="css/style.css?v=r105936117">
-<link rel="stylesheet" href="css/auth.css?v=r262311923">  <!-- ÜYELİK penceresi (GIRIS-1124) — js/auth.js -->
+<link rel="stylesheet" href="css/auth.css?v=r251219022">  <!-- ÜYELİK penceresi (GIRIS-1124) — js/auth.js -->
 <!-- Telefon/tablet (parmakla kullanım) kuralları: masaüstü (fare) bu dosyayı hiç uygulamaz. -->
 <link rel="stylesheet" href="css/telefon.css?v=r94154517" media="(pointer: coarse)" id="telefon-css">
 <script>
@@ -117,6 +117,7 @@
   } catch (e) { /* betik-denetçisi ya da eski tarayıcı */ }
 })();
 </script>
+
 
 
 
@@ -215,7 +216,7 @@
 <link rel="preload" as="script" href="data/kronoloji_sinir_maritim_1115b.js?v=r259935329">
 <link rel="preload" as="script" href="data/kronoloji_sinir_sehir_kuzey_avrupa_1116.js?v=r211986459">
 <link rel="preload" as="script" href="data/kronoloji_sinir_sehir_yakin_dogu_balkan_1116.js?v=r85749335">
-<link rel="preload" as="script" href="data/ceviri_dizin.js?v=r55430295">
+<link rel="preload" as="script" href="data/ceviri_dizin.js?v=r22335946">
 <link rel="preload" as="script" href="data/kisiler_roma_r1a.js?v=r43258786">
 <link rel="preload" as="script" href="data/kisiler_roma_r2a.js?v=r192032655">
 <link rel="preload" as="script" href="data/kisiler_roma_r5_atina.js?v=r45593962">
@@ -425,8 +426,8 @@
 <link rel="preload" as="script" href="data/tur_siniflari.js?v=r197039638">
 <link rel="preload" as="script" href="js/album.js?v=r82959085">
 <link rel="preload" as="script" href="js/tanitim.js?v=r235323973">
-<link rel="preload" as="script" href="data/auth_ayar.js?v=r264181190">
-<link rel="preload" as="script" href="js/auth.js?v=r263274252">
+<link rel="preload" as="script" href="data/auth_ayar.js?v=r95203990">
+<link rel="preload" as="script" href="js/auth.js?v=r218527393">
 <link rel="preload" as="script" href="data/acilis_tablosu.js?v=r262169018">
 <link rel="preload" as="script" href="js/acilis.js?v=r78887411">
 <link rel="preload" as="script" href="js/ziyaret.js?v=r138209528">
@@ -2859,7 +2860,7 @@
      app.js'ten HEMEN ÖNCE ve bütün data/*.js'ten SONRA: seçili dil Türkçe değilse
      data/ceviri_<dil>_*.js'i document.write ile araya ekler ve OLAYLAR*/DEVLETLER
      metnini app.js `olaylar`ı kurmadan çevirir. Türkçede hiçbir çeviri dosyası inmez. -->
-<script src="data/ceviri_dizin.js?v=r55430295"></script>
+<script src="data/ceviri_dizin.js?v=r22335946"></script>
 <!-- ROMA/BIZANS PROGRAMI (ROMA-BAGLA-1208, EMRELIC): kisiler -> data/roma_birlestir.js window.KISILER'e katar;
      savaslar SAVASLAR_* ve kronoloji KRONOLOJI_COK_* desenleriyle app.js'te kendiliginden okunur;
      ek okuma + gorsel dosyalari js/app.js _EKOKUMA_DOSYA_ADLARI listesinden yuklenir -->
@@ -3186,8 +3187,8 @@
 <script src="js/tanitim.js?v=r235323973"></script>  <!-- TANITIM TURU — açılışta + ☰ Butonlar → ℹ Siteyi tanı; app.js SONRASI -->
 <!-- ÜYELİK (GIRIS-1124): giriş / üye ol. Ayar (adres + herkese açık anahtar) data/auth_ayar.js'te; kimlik
      kütüphanesi (supabase-js) js/auth.js içinde TEMBEL yüklenir — açılışta inmez. Tasarım: denetim/GIRIS-TASARIM-1124.md -->
-<script src="data/auth_ayar.js?v=r264181190"></script>
-<script src="js/auth.js?v=r263274252"></script>
+<script src="data/auth_ayar.js?v=r95203990"></script>
+<script src="js/auth.js?v=r218527393"></script>
 <script src="data/acilis_tablosu.js?v=r262169018"></script>
   <!-- AÇILIŞ TABLOSU — ülke → devlet + gün + gerekçe (js/acilis.js okur) -->
 <script src="js/acilis.js?v=r78887411"></script>  <!-- AÇILIŞ MADDESİ (ACILIS-MADDESI-1110) — ülkeye göre odak + gün; ?acilis=XX dener, ?acilis=yok kapatır; app.js SONRASI -->
