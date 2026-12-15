@@ -170,14 +170,15 @@ window.EKOKUMA_TARTISMA_1215F = [
   ic_not: "duygu: üzüntü, tartışmalı. Atlas m-016099 t 1876-08-31 Vural'ın cülûs günüyle UYUMLU. Murad'ın hal günü ayrıca okunmadı. Vural yüksek lisans öğrencisi ve Abdülhamid'e sıcak; ikisi aynı yönde: karşıt görüş okunmadı (ZAYIF)."
 },
 {
-  id: "tartisma-harp-zenginleri-1914-1918", tur: "tartisma-meselesi", yayin_adayi: false,
+  id: "tartisma-harp-zenginleri-1914-1918", tur: "tartisma-meselesi",
+  teyit: "TDV-disi tam metin okundu (curl+pdftotext, 16.12): Vural: milli burjuvazi, Balkan, Kemal Tahir, yoz; Tuzun: Sabah/Tanin/Vakit, karaborsa.",
   baslik: "Harp zenginleri: 'millî burjuvazi' projesi mi, vurgunculuk mu?",
   olay: [],
   kisa: "Birinci Dünya Savaşı'nda ihtikâr ve karaborsayla servet yapanlar basında 'harp zengini' diye eleştirildi; tarihçiler bunu iktisat politikasıyla ilişkilendirir.",
   metin: "Vural (2016), Balkan kaybından sonra İttihatçıların Türkçülük ve Millî İktisat ile Müslüman-Türk bir 'millî burjuvazi' yaratmayı hedeflediğini, savaşı fırsat bildiğini, spekülatif kazançlara göz yumduğunu ve sonucun 'yoz bir savaş zengini' tipi olduğunu yazar; savaşın sonuna doğru basında yoğun eleştiri ve edebiyatta konu (Kemal Tahir) vardır. Tüzün (2019), ekonominin kötü, hazinenin orduya ayrılmış ve halkın aç olduğu bir ortamda ihtikâr ve karaborsayla servet yapan grubun Sabah, Tanin ve Vakit gazetelerinde eleştirildiğini, gazeteler arasında görüş ayrılıkları bulunduğunu aktarır. Tek bir gün ya da kişi kartta yoktur; genel çerçeve 1914-1918'dir. Vural Cumhuriyet-millî iktisat literatürüne, Tüzün basın yansımasına dayanır.",
   kesinlik: "tartismali",
   kaynak: "Okundu: M. K. Vural, Savaş Yıllarında Millî Bir Burjuvazi Oluşturma Çabası Olarak 'Harp Zenginleri' ve Buna Yönelik Eleştiriler, Çağdaş Türkiye Tarihi Araştırmaları Dergisi XVI/32, 2016, s.109-131 (dergipark.org.tr/en/download/article-file/472469; tam metin); N. Tüzün, Birinci Dünya Savaşı Sürecinde Ortaya Çıkan Harp Zenginlerinin Sabah, Tanin ve Vakit Gazetelerine Yansımaları, Tarih ve Gelecek Dergisi 5/2, 2019, s.375-392 (dergipark.org.tr/download/article-file/790278; tam metin). Özden 2025 (14 vagon şeker) yalnız künye ve özet okundu, kullanılmadı.",
-  ic_not: "duygu: tiksinti, öfke, tartışmalı. Atlas'ta ilgili madde yok (olay:[], yıl aralığı). 'Çanakkale sonrası' çerçevesi kaynaklarda yok. Kişi adı verilmedi. İki makale de millî iktisat/basın ekseninde; karşıt okuma (savaş ekonomisi zorunluluğu) okunmadı."
+  ic_not: "duygu: tiksinti, öfke, tartışmalı. Atlas'ta ilgili madde yok (olay:[], yıl aralığı). 'Çanakkale sonrası' çerçevesi kaynaklarda yok. Kişi adı verilmedi. İki makale de millî iktisat/basın ekseninde; karşıt okuma (savaş ekonomisi zorunluluğu) okunmadı. hizli yol 16.12: EMRELIC tam metin sinamasi uyusur (denetim/HIZLI-YOL-SONUC-EMRELIC-1216.tsv)."
 },
 {
   id: "tartisma-kizil-sultan-ulu-hakan", tur: "tartisma-meselesi", yayin_adayi: false,
@@ -190,14 +191,15 @@ window.EKOKUMA_TARTISMA_1215F = [
   ic_not: "duygu: öfke, tartışmalı. Atlas'ta ilgili madde yok (kavramsal kart, gün yok). İki yazar bağımsız (tarihçi/eğitim bilimci). Siyasî güncel tartışmaya girilmedi."
 },
 {
-  id: "tartisma-goeben-breslau-1914", tur: "tartisma-meselesi", yayin_adayi: false,
+  id: "tartisma-goeben-breslau-1914", tur: "tartisma-meselesi",
+  teyit: "TDV-disi tam metin okundu (curl+pdftotext, 16.12): Kis: 80 milyon mark, Sultan Osman, 10 ve 16 Agustos, aldatmaca; Bayramol: tarafsizlik, 10/11 Agustos, 29 Ekim, Enver.",
   baslik: "Goeben ve Breslau: gerçek bir satış mı, savaşa giriş aldatmacası mı?",
   olay: [],
   kisa: "1914'te Alman gemilerinin 'satın alınması' Osmanlı'nın savaşa girişinin mihenk taşı olarak yorumlanır; Rus belgeleri bunu tarafsızlığın sonu sayar.",
   metin: "Kış (2017), Goeben ve Breslau'nun satın alınmasının bir aldatmaca olduğunu (80 milyon mark, gerçekte savaş sonuna kadar satış yok), Sultan Osman-ı Evvel ve Reşadiye'ye İngiltere'de el konulmasından sonra yapıldığını ve Osmanlı'ya asıl katkının kendisine ait olmayan zırhlılar olduğunu yazar. Bayramol (2018), Rus diplomatik belgelerine dayanarak gemilerin Boğaz'dan geçmesinin Rusya'ca tarafsızlıktan vazgeçme sayıldığını, Karadeniz baskınının ise fiilî savaşa giriş olduğunu aktarır. Okunan günler: 2 Ağustos 1914 Osmanlı-Alman gizli ittifakı (ikisi), 10 Ağustos gemilerin Çanakkale'ye gelişi (Kış), 11 Ağustos İstanbul (Bayramol), 16 Ağustos devir-teslim töreni, 29 Ekim 1914 Karadeniz baskını. Kış'ın 'aldatmaca' vurgusu Türk-Alman donanma çizgisine, Bayramol'un 'zorunda kaldı' anlatımı ise Rus belgelerine dayanır.",
   kesinlik: "tartismali",
   kaynak: "Okundu: S. Kış, Birinci Dünya Savaşı'nın Seyrini Değiştiren Goeben ve Breslau Gerçeği, Çanakkale Araştırmaları Türk Yıllığı 15/22, 2017, s.63-86 (dergipark.org.tr/en/download/article-file/299670; tam metin); E. Bayramol, Rus Diplomatik Belgelerinde Goeben ve Breslau Krizi, Avrasya Uluslararası Araştırmalar Dergisi 6/15, 2018, s.359-369 (dergipark.org.tr/en/download/article-file/621740; tam metin). Okunamadı: Akalın (PAU, HTML donmuştu); karar mekanizması (Enver/Cemal/kabine) iki kaynakta ayrıntılı okunmadı.",
-  ic_not: "duygu: şaşkınlık, öfke, tartışmalı. Atlas'ta bu gemiler maddesi aranmadı (olay:[]): BORÇ. Gün kaynakta: Kış 'Çanakkale'ye 10 Ağustos'; Bayramol 'Boğaz'dan 10 Ağustos'ta geçti, 11 Ağustos İstanbul'a ulaştı' (farklı olaylar olabilir, çelişki sayılmadı); Bayramol 7-8 Ağustos Enver emri ile 8 Ağustos'u birlikte veriyor."
+  ic_not: "duygu: şaşkınlık, öfke, tartışmalı. Atlas'ta bu gemiler maddesi aranmadı (olay:[]): BORÇ. Gün kaynakta: Kış 'Çanakkale'ye 10 Ağustos'; Bayramol 'Boğaz'dan 10 Ağustos'ta geçti, 11 Ağustos İstanbul'a ulaştı' (farklı olaylar olabilir, çelişki sayılmadı); Bayramol 7-8 Ağustos Enver emri ile 8 Ağustos'u birlikte veriyor. hizli yol 16.12: EMRELIC tam metin sinamasi uyusur (denetim/HIZLI-YOL-SONUC-EMRELIC-1216.tsv)."
 },
 {
   id: "tartisma-mondros-sartlari-1918", tur: "tartisma-meselesi", yayin_adayi: false,
