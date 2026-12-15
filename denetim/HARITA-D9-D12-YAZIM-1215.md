@@ -41,3 +41,50 @@ Emir: MACAIR 15 ARALIK ②. Yöntem Dalga 6-7 ile aynı: `arac/harita_kesit_hat.
 ## Sıradaki
 - Dilim 1886-1895'te 39, 1896-1905'te 37 eksik olay var. Araç yöntemi Afrika'nın çoğunda atlas eşleşmesine takılıyor.
 - Sonraki tur, eşleme yerine olay listesinden çift seçmeli: CShapes olayının komşusu ile `cshapes_eslesme` künyesi. Bu tur Hertslet'ten okunan antlaşma başına yapılmalı.
+
+## 2. parça — antlaşma başına tur (1886-1905 Afrika + 5 Avrupa antlaşması), 15.12.2026 HAVVA
+
+**Yöntem.** `harita_kesit_hat.py` aracına `--esleme-tsv` yedeği eklendi. Yerleşim çoğunluğu kurulamayan CShapes kodunda (seyrek yerleşimli sömürge birimleri) `HARITA-CSHAPES-ESLEME-1215.tsv`deki, o gün canlı olan ilk künye kullanılır. Bu kodlarda sahip penceresi uygulanmaz.
+
+Kesitler 1895-06-15 ve 1905-06-15 (`--ince gb --gbgeo --kismi`). Çıkan her çiftin f/t günü Hertslet'ten (1909, c. II-III, archive.org düz metni) okunan **imza gününe** bağlandı. Onay günü metinde varsa dayanakta beyan edildi. CShapes günü yalnız ölçüt olarak kullanıldı.
+
+**Yazılan (46 kayıt, 9 antlaşma/belge):**
+
+| Çift | Parça | f | t | Dayanak (Hertslet 1909) |
+|---|---|---|---|---|
+| alman-kamerun – fransa (Campo–enlem) | 4 | 1885-12-24 | 1908-04-18 | c. II No. 195 s. 652-653; t: 1908 sözleşmesi c. III s. 1215 |
+| alman-kamerun – fransa (Ngoko/Sangha) | 3 | 1894-02-04 | 1908-04-18 | c. II s. 657 (1894 protokolü) |
+| fransa – portekiz-angola (Kabinda kuzeyi) | 1 | 1886-05-12 | 1902-01-01 | c. II No. 208 md. III s. 674; t = aynı çiftin ardılı |
+| portekiz-gine – fransa | 1 | 1886-05-12 | 1895-06-16 | c. II No. 208 md. I s. 673; t = FBA ardılı |
+| gambiya-kolonisi – fransa | 1 | 1889-08-10 | 1895-06-16 | c. II No. 226 s. 728-729; t = d1923-senegal-gambiya |
+| kongo-serbest-devleti – portekiz-angola (Aşağı Kongo, Kwango) | 8 | 1885-02-14 | 1908-11-15 | c. II No. 169 (onay 14.8.1885) + No. 171 md. III |
+| kongo-serbest-devleti – portekiz-angola (Kabinda, Lunda) | 21 | 1891-05-25 | 1908-11-15 | c. II No. 170 (onay 1.8.1891), No. 171 md. II |
+| alman-guneybati-afrikasi – ingiltere (Bechuanaland) | 1 | 1890-07-01 | 1915-07-09 | c. III No. 270 md. III |
+| habesistan – italya (Mareb-Belesa-Muna) | 3 | 1900-07-10 | 1908-05-16 | c. II No. 125 s. 459-460 |
+| habesistan – italya (Setit) | 3 | 1902-05-15 | 1908-05-16 | c. II No. 100 md. I (Tomat-Todluc yerine) |
+
+**Çıkarılan (116 parça):**
+- Hakem kararı ya da antlaşma öncesi anakronik Amerika hatları (53): BR-AR 1895, GY-BR 1904, CO-BR 1907, VE-GY 1899, PE-BO 1909. Atlasta hukukî hat karar gününde başlar.
+- Trucial–Umman (9): 1892 Münhasır Anlaşma sınır antlaşması değildir.
+- Liberya'nın 2 yanlış eşleşmesi: Futa Callon ve Portekiz Ginesi. Doğru komşu Fransız Ginesi.
+- FBA–Fransa iç hattı (3).
+- Mozambik–Svazi (3): Lebombo dayanağı okunamadı.
+- Mevcut `d1886-angola-almanya-swa` ile aynı olan Angola–GBA hattı (2).
+- Aynı hattın öteki kesitteki kopyaları (14 + 29).
+- Danakil parçası (1908 hattı).
+
+**Ölçüm.**
+- Taraf testi: 7 doğru / 0 yanlış. Parçaların çoğunun yakınında yerleşim yok, yani sınanamadı.
+- Bütünlük: 21 dosya, 1635 hat, 0 tekrar, 0 ters/sıfır dönem.
+- Kısmi örtüşme 0.
+- `denetle`, `paketle` ve koşu çalıştırılmadı (HAVVA). `index.html`e bağlanmadı.
+
+**5 Avrupa antlaşması: yeni hat yazılmadı (ölçüm).** Atlastaki hat günleri yerleşim sahipliği günleriyle eşleşiyor. Yalnız hat değiştirmek harita ile hattı çelişkiye sokar.
+
+| Antlaşma | Atlas hattı | Atlas yerleşimi | Hüküm |
+|---|---|---|---|
+| Saint-Germain 1919-09-10 | at-yu 1920-07-16 (yürürlük) | — | Kurala uygun (yürürlük günü). "Eksik" bayrağı ölçümün imza ±60 gün aralığından geliyor. |
+| Trianon 1920-06-04 | hu-ro/hu-yu 1921-07-26 (yürürlük); hu-ro fiilî 1920-03-31 | — | Kurala uygun. Aynı ölçüm sebebi. |
+| Paris (Besarabya) 1920-10-28 | ro-sovyet 1918-04-08'den beri | — | Hat değişmez (tanıma; antlaşma yürürlüğe girmedi). Hat gerekmez. |
+| Neuilly 1919-11-27 | bg-shs 1920-01-01, bg-ro Dobruca 1920-01-01, gr-bg-dogu 1921-01-01 (yıl hassasiyeti), yunan-isgal-bg 1920-07-01 | Ustrumca 1920-01-01; Gümülcine/İskeçe/Dedeağaç 1920-05-22 | Yerleşim, hat ve madde birlikte, yürürlük gününe (9.8.1920) ya da kaynaklı devir gününe taşınmalı. Değişmez 2 kapsamında ayrı iş (BORÇ). |
+| Bükreş 1918-05-07 | bg-ro 1913-08-10..1920 değişmiyor | Silistre/Balçık/Tutrakan 1913-1940 hep Romanya | Atlas haritası 1918 Dobruca devrini hiç göstermiyor. Yerleşim ve madde işi (BORÇ). |
