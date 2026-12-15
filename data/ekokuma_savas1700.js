@@ -1077,9 +1077,10 @@ window.EKOKUMA_SAVAS1700 = [
 
 {
  "id": "savas-meyselun-1920",
+ "teyit": "DUZELTME 16.12 (kismi sonrasi): ultimatom (14 Temmuz), Faysal kabulu (20 Temmuz) ve telgrafin 21 Temmuz ulasmasi cumleleri TDV hasimiler/faysal-i maddelerinde bulunmadi; kaynagi olan Aslan (DergiPark 3396011) makalesine baglandi ('Aslan a gore'). Yeni bilgi eklenmedi.",
  "tur": "savas-hikayesi",
  "baslik": "Han Meyselûn Muharebesi (24 Temmuz 1920)",
- "kisa": "Faysal ültimatomu kabul etmişti ama telgraf geç ulaştı; Şam yolundaki bir han önünde birkaç saat süren direniş, Arap krallığının sonu oldu.",
+ "kisa": "Aslan’a göre Faysal ültimatomu kabul etmişti ama telgraf geç ulaştı; Şam yolundaki bir han önünde birkaç saat süren direniş, Arap krallığının sonu oldu.",
  "tarih_metin": "24 Temmuz 1920 (TDV hasimiler; Aslan) · Gouraud’nun ültimatomu 14 Temmuz 1920 · Faysal’ın yazılı kabulü 20 Temmuz 1920",
  "yer": "Beyrut–Şam yolu, Anti-Lübnan dağlarında Han Meyselûn ve Vadi’l-Karn; Şam’a yaklaşık 25 km",
  "taraflar": [
@@ -1094,7 +1095,7 @@ window.EKOKUMA_SAVAS1700 = [
    "kuvvet": "Aslan’a göre en iyi ihtimalle 300 düzenli asker, el-Hindî’nin tümeninden 100 kadar asker ve bedevî deve süvarileri dahil gönüllüler; halk komiteleri cepheye en fazla 1000 gönüllü gönderebildi"
   }
  ],
- "oncesi": "Faysal Mart 1920’de Şam’da kral ilân edilmişti; Nisan 1920’deki San Remo Konferansı bunu tanımayıp Suriye’yi Fransız mandasına verdi. General Gouraud 14 Temmuz’da ültimatom gönderdi. Savunma Bakanı Yûsuf el-Azme savaştan yanaydı, ama 16 Temmuz’daki toplantıda subaylar asker başına 300’den az mermi, 70 topun her biri için 80 mermi kaldığını bildirdi. Faysal ültimatomu önce sözlü, 20 Temmuz’da yazılı kabul etti ve askerleri terhis etmeye başladı. Telgraf hatları kesildiği için kabul haberi Gouraud’ya ancak 21 Temmuz’da ulaştı; Fransız ordusu yürümeyi sürdürdü.",
+ "oncesi": "Faysal Mart 1920’de Şam’da kral ilân edilmişti; Nisan 1920’deki San Remo Konferansı bunu tanımayıp Suriye’yi Fransız mandasına verdi. Aslan’a göre General Gouraud 14 Temmuz’da ültimatom gönderdi. Savunma Bakanı Yûsuf el-Azme savaştan yanaydı, ama 16 Temmuz’daki toplantıda subaylar asker başına 300’den az mermi, 70 topun her biri için 80 mermi kaldığını bildirdi. Aslan’a göre Faysal ültimatomu önce sözlü, 20 Temmuz’da yazılı kabul etti ve askerleri terhis etmeye başladı. Aslan’a göre telgraf hatları kesildiği için kabul haberi Gouraud’ya ancak 21 Temmuz’da ulaştı; Fransız ordusu yürümeyi sürdürdü.",
  "akis": "Faysal, Eğitim Bakanı Sâtı el-Husrî’yi Gouraud’nun karargâhına gönderdi; Gouraud Şam’a bir Fransız denetim heyeti yerleştirilmesi gibi yeni şartlar koydu. 23 Temmuz’da Fransızlar suyu bol Meyselûn’a ilerlemek için izin isteyince Faysal ve Azme yeni şartları reddetti. 24 Temmuz şafağında Fransız tankları Arap mevzilerinin merkezine yüklendi, süvari kanatlardan kuşattı. Birkaç saat süren çarpışmada iki Fransız bölüğü kuşatıldıysa da merkez siperler düştü. Azme siperlere döşettiği mayınları patlatamadan komuta yerinde öldü; uçak bombardımanı geri çekilmeyi bozguna çevirdi ve muharebe sabah onda bitti.",
  "sonuc": "Fransızlar ardından Şam’ı işgal edip Suriye’deki Hâşimî krallığına son verdi; Faysal sürgüne gitti ve bir yıl sonra, 23 Ağustos 1921’de İngiliz desteğiyle Irak kralı oldu. Fransa Beyrut, Trablusşam ve Sayda’yı Lübnan’a katıp Suriye’yi ayrı yönetimlere böldü. Husrî yıllar sonra bu günü “Yevmu Meyselûn” adlı kitabında anlattı.",
  "tartisma": "TDV’nin Faysal I maddesi Fransızların Şam’ı 14 Temmuz 1920’de işgal ettiğini yazar; bu gün Aslan’a göre ültimatom günüdür, TDV’nin Hâşimîler maddesi de muharebeyi 24 Temmuz’a koyup Şam’ın işgalini ondan sonraya yerleştirir. TDV Suriye maddesi yalnız “Temmuz 1920” der.",
