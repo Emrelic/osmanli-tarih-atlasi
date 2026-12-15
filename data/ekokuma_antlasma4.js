@@ -496,6 +496,7 @@ window.EKOKUMA_ANTLASMA4 = [
 
 // ── 1724 İSTANBUL (İRAN) MUKĀSEMENÂMESİ ────────────────────────────────────
 { id:"antlasma4-iran-mukasemenamesi-1724", tur:"sebep-sonuc",
+  teyit:"TDV ahmed-iii + hemedan tam metin okundu (Chrome, 16.12): UYUSUR - 24 Haziran 1724 Bonnac araciligi, sehir listesi (Gence...Hemedan), Hemedan 31 Agustos 1724 elli dokuz gun kusatma, Tahmasb, Esref Han'in tanimamasi, Kasim 1726 Nihavend. Okunmadi: TDV iran maddesi 1136 ahidnamesi; Isfahan tesebbusu ve Mir Uveys ayrintisi.",
   baslik:"İstanbul (İran) Mukāsemenâmesi (1724)",
   kisa:"Çöken Safevî ülkesinin üzerinde iki imparatorluk karşı karşıya geldi; savaşmak yerine Fransız elçisinin aracılığıyla haritayı paylaştılar.",
   sebep:{ b:"Afgan istilâsıyla Safevî Devleti'nin çökmesi ve Rusya'nın Derbend ile Bakü'yü alması", t:"1722" },
@@ -784,6 +785,7 @@ window.EKOKUMA_ANTLASMA4 = [
 
 // ── 1828 İSKENDERİYE SÖZLEŞMESİ ────────────────────────────────────────────
 { id:"antlasma4-iskenderiye-1828", tur:"sebep-sonuc",
+  teyit:"TDV ibrahim-pasa-kavalali tam metin okundu (Chrome, 16.12): UYUSUR - Codrington ile 6 Agustos 1828 anlasma, Babiali'nin izni olmaksizin geri cekilme, Mora tahliye emri, 1832 Konya sonrasi Kutahya. Okunmadi: TDV yunanistan ve navarin maddeleri; 1828-10-05 tahliye gunu (ic_not'ta zaten belirtiliyor).",
   baslik:"İskenderiye Sözleşmesi (1828): Mısır kuvvetlerinin Mora'dan çekilmesi",
   kisa:"Donanması Navarin'de yakılan Mısır valisi, İstanbul'a sormadan bir İngiliz amiraliyle anlaştı ve oğlunun ordusunu Mora'dan çekti.",
   sebep:{ b:"Navarin baskını ve Avrupa devletlerinin Mehmed Ali Paşa'ya Mora'dan asker çekme ihtarı", t:"1827-10-20" },
@@ -811,6 +813,7 @@ window.EKOKUMA_ANTLASMA4 = [
 
 // ── 1840 LONDRA ANTLAŞMASI → 1841 İRSÎ VALİLİK FERMANI ─────────────────────
 { id:"antlasma4-misir-meselesi-1840-1841", tur:"sebep-sonuc",
+  teyit:"TDV kavalali-mehmed-ali-pasa + abdulmecid tam metin okundu (Chrome, 16.12): UYUSUR - 15 Temmuz 1840 Londra, 27 Kasim Napier anlasmasi, 24 Mayis 1841 ferman (irsi idare), nihai cozum + sakin son yillar, donanmanin geri alinmasi, 13 Temmuz 1841 Bogazlar Sozlesmesi. Okunmadi: Fransa'nin disarida birakilmasi cumlesi.",
   baslik:"Londra Antlaşması (1840) ve Mısır'ın irsî valiliği (1841)",
   kisa:"Mısır valisini padişaha karşı koruyan Fransa masaya çağrılmadı; dört büyük devlet Mehmed Ali'yi Mısır'a hapsetti, karşılığında Mısır'ı onun soyuna bıraktı.",
   sebep:{ b:"Mehmed Ali Paşa ile Bâbıâli mücadelesinin, Osmanlı donanmasının Mısır'a teslimiyle bir Avrupa meselesine dönüşmesi", t:"1839-07-27" },

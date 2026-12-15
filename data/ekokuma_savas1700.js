@@ -565,6 +565,7 @@ window.EKOKUMA_SAVAS1700 = [
 
 {
  "id": "savas-osmanli-iran-1820-1823",
+ "teyit": "TDV iran tam metin okundu (Chrome, 16.12): UYUSUR - Abbas Mirza Kars ve Bayazit'i aldi, Erzurum kusatildi, Erzurum Antlasmasi isgal edilen yerlerin geri verilmesi. Okunmadi: Yunan isyani baglami; kartin Dergipark makaleleri.",
  "tur": "savas-hikayesi",
  "baslik": "Osmanlı-İran Savaşı (1820/1821-1823)",
  "kisa": "Yunan isyanıyla uğraşan imparatorluğa doğudan Kaçar veliahdı yüklendi: Kars ve Bayezid düştü, Erzurum kuşatıldı — ama savaşı bitiren antlaşmada tek karış toprak verilmedi.",
@@ -1077,6 +1078,7 @@ window.EKOKUMA_SAVAS1700 = [
 
 {
  "id": "savas-meyselun-1920",
+ "teyit": "TDV hasimiler--hasan + suriye + faysal-i + sati-el-husri tam metin okundu (Chrome, 16.12): KISMI - 24 Temmuz 1920 Meyselun savasi, Fransizlarin Suriyelileri yenmesi ve ardindan Sam'in isgali TDV'de dogrulandi; 'Faysal ultimatomu kabul etmisti ama telgraf gec ulasti' ve 'birkac saat suren direnis' cumleleri bu TDV maddelerinde bulunamadi (kart bunlari Aslan makalesine (Dergipark) dayandiriyor; o makale okunmadi). Kart metni DEGISTIRILMEDI; Aslan makalesi okunana kadar bu iki cumle teyitsiz.",
  "tur": "savas-hikayesi",
  "baslik": "Han Meyselûn Muharebesi (24 Temmuz 1920)",
  "kisa": "Faysal ültimatomu kabul etmişti ama telgraf geç ulaştı; Şam yolundaki bir han önünde birkaç saat süren direniş, Arap krallığının sonu oldu.",

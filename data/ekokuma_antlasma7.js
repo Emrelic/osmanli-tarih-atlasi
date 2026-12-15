@@ -78,6 +78,7 @@ window.EKOKUMA_ANTLASMA7 = [
 // ── 1823 ERZURUM ─────────────────────────────────────────────────────────
 {
   id: "antlasma7-erzurum-1823",
+  teyit:"TDV erzurum + iran tam metin okundu (Chrome, 16.12): UYUSUR - 28 Temmuz 1823 Erzurum Antlasmasi, 30.000 kisilik Iran ordusu, kolera, yenicerilerin ciftcilik, Abbas Mirza Kars-Bayazit-Erzurum kusatmasi, Sulaymaniye-Bagdat isgali, 1847 Erzurum antlasmasi. Okunmadi: altmis gun hukmu ve Kerkuk kusatmasi (cikti kesildi).",
   baslik: "Birinci Erzurum Antlaşması (1823) — İran'la barış",
   tur: "antlasma",
   olay: ["1823-07-28|Erzurum"],

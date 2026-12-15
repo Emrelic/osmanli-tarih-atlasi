@@ -825,6 +825,7 @@ window.EKOKUMA_SAVAS3 = [
 
 // ── 41 · 1386-1388 Timur'un 'üç yıllık seferi' ve İran ──────────────────
 { id:"savas-timur-iran-1386-1388", tur:"savas-hikayesi",
+  teyit:"TDV timur + muzafferiler + ahmed-celayir tam metin okundu (Chrome, 16.12): UYUSUR - 1386-1388 uc yillik sefer, Isfahan'da Timur'un memurlarinin oldurulmesi uzerine yaklasik 200.000 kisinin kilictan gecirilmesi, Tebriz'e gelis. Okunmadi: Tebriz yagmasi ayrintisi ve Bagdat'a tasinma.",
   baslik:"Timur'un 'üç yıllık seferi' ve İran'ın boyun eğişi (1386-1388)",
   kisa:"İlhanlılardan kalan parça parça İran'ı Timur tek tek topladı; İsfahan'da memurlarının öldürülmesinin bedelini şehir korkunç bir katliamla ödedi.",
   tarih_metin:"788 (1386) – 1388 ('üç yıllık sefer') · 1393 (Muzafferîlere son)",
@@ -901,6 +902,7 @@ window.EKOKUMA_SAVAS3 = [
 
 // ── 45 · 1414-1418 Dulkadırlı-Memlük çekişmesi ──────────────────────────
 { id:"savas-dulkadir-memluk-1414-1418", tur:"savas-hikayesi",
+  teyit:"TDV dulkadirogullari tam metin okundu (Chrome, 16.12): UYUSUR - Sultan Seyh 1414'te Antep ve Darende'yi Dulkadirlilar'dan geri aldi; Mehmed Bey 1418'de Darende'yi tekrar alip Besni'yi ekledi. Okunmadi: kizini Celebi Mehmed'e verme ayrintisi.",
   baslik:"Antep, Darende ve Besni: Dulkadırlılar ile Memlükler (1414-1418)",
   kisa:"Kızını Çelebi Mehmed'e veren Dulkadır beyi Kahire'yi kuşkulandırdı; Memlük sultanı verdiği şehirleri geri aldı, dört yıl sonra Dulkadırlılar fazlasıyla geri kazandı.",
   tarih_metin:"1414 (Memlük seferi) · 1418 (Dulkadırlıların karşı hamlesi) — günleri kaynakta yok",
@@ -939,6 +941,7 @@ window.EKOKUMA_SAVAS3 = [
 
 // ── 47 · 1510 Merv ───────────────────────────────────────────────────────
 { id:"savas-merv-1510", tur:"savas-hikayesi",
+  teyit:"TDV seybani-han tam metin okundu (Chrome, 16.12): UYUSUR - Merv Kalesi'ne cekilme, Sah Ismail'in kusatmasi, Seybani Han'in basinin kesilmesi, kafatasinin Memluk sultani Kansu Gavri'ye, doldurulmus derisinin II. Bayezid'e gonderilmesi. Okunmadi: meydan okuma mektubu ve Murgab ayrintisi, sah-ismail ve safeviler maddeleri.",
   baslik:"Merv Savaşı: Şah İsmâil'e karşı Şeybânî Han (Aralık 1510)",
   kisa:"Kaleye kapanan Özbek hanı bir meydan okuma mektubuyla dışarı çıktı; Murgāb kıyısındaki yenilgiden sonra kafatası Kahire'ye, saman doldurulmuş derisi İstanbul'a gönderildi.",
   tarih_metin:"916 (1510) · Şeybânî Han'ın ölümü 29 Şâban 916 · 1 Aralık 1510",
