@@ -97,6 +97,22 @@ for kod, i in KES.items():
         if m / n >= 0.6:
             ESL[kod] = en
     esl_olc.append({"kod": kod, "ad": KAY[kod][i][2], "atlas": ESL.get(kod), "nokta": n, "dagilim": c.most_common(3)})
+# 1b. --esleme-tsv <HARITA-CSHAPES-ESLEME tsv>: yerlesim cogunlugu kurulamayan kod icin elle esleme tablosunun
+# o gun canli ilk kunyesi (yerlesimi seyrek somurge birimleri, 1886-1905 Afrika). Bu kodlarda sahip_penceresi
+# uygulanmaz (atlas cogunluk sahibi yok); pencere CShapes x kunye omru. Hat f/t sonradan kaynakla baglanir.
+ESL_YEDEK = set()
+if "--esleme-tsv" in a:
+    import csv as _csv
+    for _r in _csv.DictReader(open(a[a.index("--esleme-tsv") + 1], encoding="utf-8"), delimiter="\t"):
+        _kod = int(_r["gwcode"])
+        if _kod not in KES or _kod in ESL or not (_r["baslangic"] <= GUN <= _r["bitis"]):
+            continue
+        for _k in (x for x in _r["atlas_kunye_idleri"].split("|") if x):
+            if _k in KUNYE and KUNYE[_k][0] <= GUN < KUNYE[_k][1]:
+                ESL[_kod] = _k; ESL_YEDEK.add(_kod); break
+    for e_ in esl_olc:
+        if e_["kod"] in ESL_YEDEK:
+            e_["atlas"] = ESL[e_["kod"]]; e_["yedek"] = "esleme-tsv"
 
 # 2. CShapes -> NE
 ne = json.load(open(os.path.join(KOK, "veri-kaynak", "ne_10m_admin_0_countries.geojson"), encoding="utf-8"))
@@ -419,6 +435,8 @@ for x in range(len(kodlar)):
         t0 = min((son + datetime.timedelta(days=1)).isoformat(), KUNYE.get(ta, ["", "2000-12-31"])[1], KUNYE.get(tb, ["", "2000-12-31"])[1], "2000-12-31")
         # atlas cogunluk sahibi pencere boyunca ayni kalmali (CShapes ayni gwcode'da kunye degisimini gormez: Bechuanaland -> Botsvana)
         for kod, sahibi in ((ka, ta), (kb, tb)):
+            if kod in ESL_YEDEK:
+                continue
             fa, tz = sahip_penceresi(kod, sahibi)
             f0, t0 = max(f0, fa), min(t0, tz)
         kay.update({"atlas": [ta, tb], "f": f0, "t": t0})
