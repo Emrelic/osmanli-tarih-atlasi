@@ -260,6 +260,7 @@ window.EKOKUMA_P76D = [
 
 // ── H-0061 · İskenderiye'nin bombardımanı ve İngiliz çıkarması ────────────
 { id:"sebep-sonuc-iskenderiye-1882-ingiliz-cikarmasi", baslik:"İskenderiye bombardımanı ve Mısır'ın işgali (1882)", tur:"sebep-sonuc",
+  teyit:"TDV urabi-pasa tam metin okundu (Chrome, 16.12): KISMI - Derviş Pasa heyeti, 6 Eylul 1882 asi ilani, 13 Eylul Tellulkebir (asi ilani bir hafta once) uyusur. Bu maddede 11-12 Temmuz 1882 bombardimani ve 15 Temmuz cikarmasi gunleri bulunamadi; lozan-antlasmasi (17. madde) okunmadi. Kart metni degistirilmedi.",
   kisa:"Bir donanmanın limanda tehlikede olduğu gerekçesi, yetmiş yıl sürecek bir işgalin başlangıcı oldu.",
   metin:"■ Arka plan: Urâbî hareketi\n"
     +"Mısır'da yerli subaylar, Çerkez-Türk kökenli subayların kendilerine komplo kurduğu inancıyla huzursuzdu; maaş kesintileri ve görevden uzaklaştırmalar bu huzursuzluğu büyüttü. Hareketin başında Ahmed Urâbî (1841-1911) vardı. Mısır'ın yabancı malî denetim altına girdiği bir dönemde, ordu kaynaklı bu hareket ülke yönetiminde ağırlık kazandı.\n\n"
