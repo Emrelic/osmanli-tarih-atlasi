@@ -19,14 +19,15 @@ window.EKOKUMA_TARTISMA_1215G = [
   ic_not: "duygu: şaşkınlık, tartışmalı. Atlas m-015294 t 1839-11-03 Karal, İnalcık (Şaban 1255 / 3 Kasım 1839 Pazar'a eşler) ve Çadırcı ile UYUMLU. ZAYIF BAĞIMSIZLIK: iki makale aynı sayıda, aynı gün yayımlanmış; birbirine atıf yapıp yapmadıkları kontrol edilmedi. 1964 Belleten'inin Tanzimat = modernleşme/merkezileşme paradigmasında olduğu not edilir; yeni araştırma okunmadı. İnalcık'ta II. Mahmud'un ölümü 19 Rebiülevvel 1255 / 2 Haziran 1839 (atlasa bu kartta dokunulmadı)."
 },
 {
-  id: "tartisma-meclisin-tatili-1878", tur: "tartisma-meselesi", yayin_adayi: false,
+  id: "tartisma-meclisin-tatili-1878", tur: "tartisma-meselesi",
+  teyit: "TDV-disi tam metin okundu (curl+pdftotext, 16.12): Gazel: 13 Subat 1878, 96 mebus, 29 oturum, 31 Ocak, mazbata; Kiziltan: 13 Subat, tatil/askiya alma, 23 Aralik 1876, 13 Aralik 1877.",
   baslik: "1878'de Meclis tatil mi edildi, feshedildi mi, Kanûn-ı Esâsî askıya mı alındı?",
   olay: ["1878-02-13|II. Abdülhamid'in Meclis-i Meb'ûsan'ı süresiz tatil etmesi", "1876-12-23|Kanûn-ı Esâsî — I. Meşrutiyet"],
   kisa: "13 Şubat 1878'de Meclis-i Meb'ûsan'ın kapatılması hukuken 'tatil', siyaseten 'anayasanın askıya alınması' olarak adlandırılır.",
   metin: "Gazel (2022), fesih hakkının parlamenter özüne uygun işletilmediğini, 96 mebuslu ikinci Meclis'in 29 oturum sonra 13 Şubat 1878'de irade ile tatil edildiğini yazar; aynı gün Meclis-i Vükelâ mazbatası Kanûn-ı Esâsî gereği toplantı süresini uzatma ve kısaltmanın padişah yetkisinde olduğunu, olağanüstü durumun (Rus savaşı, İstanbul'a Rus tehdidi, 31 Ocak 1878 barışı) Âyân ve Meb'ûsan'ın tatilini gerektirdiğini belirtir. Kızıltan (2006) ise padişahın Kanûn-ı Esâsî'nin tanıdığı yetkiye dayanarak Meclis'i süresiz tatil edip 'anayasayı askıya aldığını' yazar. Fark kavramdadır: Gazel hukukî biçimi (tatil/fesih), Kızıltan siyasî sonucu vurgular. İki kaynakta da Kanûn-ı Esâsî 23 Aralık 1876, ikinci Meclis'in açılışı 13 Aralık 1877, tatil 13 Şubat 1878'dir.",
   kesinlik: "tartismali",
   kaynak: "Okundu: A. A. Gazel, Osmanlı Devleti'nde Parlamento Fesihleri (1877-1920), Çağdaş Türkiye Tarihi Araştırmaları Dergisi 18/35, Bahar 2022, s.67-101 (ctad.hacettepe.edu.tr/18_35/3.pdf; tam metin); Y. Kızıltan, I. Meşrutiyetin İlanı ve İlk Osmanlı Meclis-i Mebusanı, Gazi Eğitim Fakültesi Dergisi 26/1, 2006, s.251-272 (dergipark.org.tr/en/download/article-file/77224; tam metin). Okunamadı: Aksin 1986 (HÜEFD 4/1), TDV (403), '14 Şubat' diyen bir DergiPark makalesi (258089).",
-  ic_not: "duygu: öfke, tartışmalı. Atlas m-016146 t 1878-02-13 ve m-016104 1876-12-23 iki kaynakla UYUMLU (çift teyit). Başka bir DergiPark makalesinde geçen '14 Şubat' okunmadı; Gazel'e göre mebuslar ertesi gün haberdar oldu. İki yazar Cumhuriyet dönemi akademik, Abdülhamid eleştirisi hafif."
+  ic_not: "duygu: öfke, tartışmalı. Atlas m-016146 t 1878-02-13 ve m-016104 1876-12-23 iki kaynakla UYUMLU (çift teyit). Başka bir DergiPark makalesinde geçen '14 Şubat' okunmadı; Gazel'e göre mebuslar ertesi gün haberdar oldu. İki yazar Cumhuriyet dönemi akademik, Abdülhamid eleştirisi hafif. hizli yol 16.12: EMRELIC tam metin sinamasi uyusur (denetim/HIZLI-YOL-SONUC-EMRELIC-1216.tsv)."
 },
 {
   id: "tartisma-arap-isyani-hasimiler-1916", tur: "tartisma-meselesi", yayin_adayi: false,
