@@ -1,0 +1,3993 @@
+{
+ "toplam": 409,
+ "tur": {
+  "sinir-degisimi": 237,
+  "olusum": 122,
+  "bitis": 50
+ },
+ "onyil": {
+  "1880": [
+   16,
+   14,
+   13
+  ],
+  "1890": [
+   46,
+   42,
+   41
+  ],
+  "1900": [
+   48,
+   46,
+   35
+  ],
+  "1910": [
+   85,
+   85,
+   80
+  ],
+  "1920": [
+   40,
+   38,
+   36
+  ],
+  "1930": [
+   19,
+   17,
+   11
+  ],
+  "1940": [
+   56,
+   56,
+   54
+  ],
+  "1950": [
+   20,
+   18,
+   15
+  ],
+  "1960": [
+   30,
+   29,
+   29
+  ],
+  "1970": [
+   13,
+   12,
+   12
+  ],
+  "1990": [
+   34,
+   33,
+   33
+  ],
+  "2000": [
+   2,
+   0,
+   0
+  ]
+ },
+ "madde_var": 390,
+ "toprak_madde_var": 359,
+ "kron_madde_n": 2831,
+ "olaylar": [
+  {
+   "gun": "1886-12-30",
+   "ulke": "Namibia",
+   "kod": 565,
+   "tur": "sinir-degisimi",
+   "fark_km2": 124997,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 7
+  },
+  {
+   "gun": "1887-12-16",
+   "ulke": "Maldives",
+   "kod": 781,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 5
+  },
+  {
+   "gun": "1888-01-01",
+   "ulke": "Pahang",
+   "kod": 8203,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 6
+  },
+  {
+   "gun": "1888-05-12",
+   "ulke": "Sabah (North Borneo)",
+   "kod": 823,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1888-06-14",
+   "ulke": "Sarawak",
+   "kod": 824,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": false,
+   "n_madde": 3
+  },
+  {
+   "gun": "1888-09-17",
+   "ulke": "Brunei",
+   "kod": 835,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 5
+  },
+  {
+   "gun": "1888-10-15",
+   "ulke": "Kenya",
+   "kod": 501,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1888-12-01",
+   "ulke": "Ghana",
+   "kod": 452,
+   "tur": "sinir-degisimi",
+   "fark_km2": 59612,
+   "madde_var": false,
+   "toprak_madde_var": false,
+   "n_madde": 0
+  },
+  {
+   "gun": "1888-12-01",
+   "ulke": "German Togoland",
+   "kod": 460,
+   "tur": "sinir-degisimi",
+   "fark_km2": 46522,
+   "madde_var": false,
+   "toprak_madde_var": false,
+   "n_madde": 0
+  },
+  {
+   "gun": "1889-01-01",
+   "ulke": "Zimbabwe (Rhodesia)",
+   "kod": 552,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 10
+  },
+  {
+   "gun": "1889-01-10",
+   "ulke": "Cote D'Ivoire",
+   "kod": 437,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 11
+  },
+  {
+   "gun": "1889-05-02",
+   "ulke": "Ethiopia",
+   "kod": 530,
+   "tur": "sinir-degisimi",
+   "fark_km2": 14140,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1889-05-02",
+   "ulke": "Eritrea",
+   "kod": 531,
+   "tur": "sinir-degisimi",
+   "fark_km2": 101867,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1889-08-10",
+   "ulke": "Gambia",
+   "kod": 420,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1889-08-10",
+   "ulke": "Sierra Leone",
+   "kod": 451,
+   "tur": "sinir-degisimi",
+   "fark_km2": 10723,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1889-11-19",
+   "ulke": "Italian Somaliland",
+   "kod": 5200,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1890-07-01",
+   "ulke": "Zanzibar",
+   "kod": 511,
+   "tur": "olusum",
+   "madde_var": false,
+   "toprak_madde_var": false,
+   "n_madde": 0
+  },
+  {
+   "gun": "1890-07-01",
+   "ulke": "Botswana",
+   "kod": 571,
+   "tur": "sinir-degisimi",
+   "fark_km2": 268137,
+   "madde_var": false,
+   "toprak_madde_var": false,
+   "n_madde": 0
+  },
+  {
+   "gun": "1890-08-20",
+   "ulke": "Angola",
+   "kod": 540,
+   "tur": "sinir-degisimi",
+   "fark_km2": 627627,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1891-01-01",
+   "ulke": "Tanzania (Tanganyika)",
+   "kod": 510,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 9
+  },
+  {
+   "gun": "1891-03-24",
+   "ulke": "Kenya",
+   "kod": 501,
+   "tur": "sinir-degisimi",
+   "fark_km2": 571831,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1891-06-10",
+   "ulke": "Malawi",
+   "kod": 553,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1891-06-11",
+   "ulke": "Congo, Democratic Republic of (Zaire)",
+   "kod": 490,
+   "tur": "sinir-degisimi",
+   "fark_km2": 209666,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1891-06-11",
+   "ulke": "Angola",
+   "kod": 540,
+   "tur": "sinir-degisimi",
+   "fark_km2": 307155,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1891-06-11",
+   "ulke": "Mozambique",
+   "kod": 541,
+   "tur": "sinir-degisimi",
+   "fark_km2": 152454,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1891-06-11",
+   "ulke": "Zimbabwe (Rhodesia)",
+   "kod": 552,
+   "tur": "sinir-degisimi",
+   "fark_km2": 655005,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1892-03-08",
+   "ulke": "United Arab Emirates",
+   "kod": 696,
+   "tur": "olusum",
+   "madde_var": false,
+   "toprak_madde_var": false,
+   "n_madde": 0
+  },
+  {
+   "gun": "1893-03-15",
+   "ulke": "Solomon Islands",
+   "kod": 940,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": false,
+   "n_madde": 1
+  },
+  {
+   "gun": "1893-10-03",
+   "ulke": "Thailand",
+   "kod": 800,
+   "tur": "sinir-degisimi",
+   "fark_km2": 174273,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1893-10-03",
+   "ulke": "Laos",
+   "kod": 812,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1893-10-03",
+   "ulke": "Vietnam (Annam/Cochin China/Tonkin)",
+   "kod": 815,
+   "tur": "sinir-degisimi",
+   "fark_km2": 55631,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1893-11-12",
+   "ulke": "Afghanistan",
+   "kod": 700,
+   "tur": "sinir-degisimi",
+   "fark_km2": 167083,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1893-11-12",
+   "ulke": "India",
+   "kod": 750,
+   "tur": "sinir-degisimi",
+   "fark_km2": 167083,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1894-01-01",
+   "ulke": "Guinea",
+   "kod": 438,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 7
+  },
+  {
+   "gun": "1894-06-08",
+   "ulke": "Uganda",
+   "kod": 500,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 5
+  },
+  {
+   "gun": "1894-06-08",
+   "ulke": "Kenya",
+   "kod": 501,
+   "tur": "sinir-degisimi",
+   "fark_km2": 381359,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 5
+  },
+  {
+   "gun": "1894-08-14",
+   "ulke": "Congo, Democratic Republic of (Zaire)",
+   "kod": 490,
+   "tur": "sinir-degisimi",
+   "fark_km2": 159500,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1895-01-01",
+   "ulke": "Benin",
+   "kod": 434,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 7
+  },
+  {
+   "gun": "1895-02-21",
+   "ulke": "Swaziland (Eswatini)",
+   "kod": 572,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1895-04-17",
+   "ulke": "China",
+   "kod": 710,
+   "tur": "sinir-degisimi",
+   "fark_km2": 35990,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1895-04-17",
+   "ulke": "Taiwan",
+   "kod": 713,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1895-04-23",
+   "ulke": "Natal",
+   "kod": 562,
+   "tur": "sinir-degisimi",
+   "fark_km2": 28715,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 5
+  },
+  {
+   "gun": "1895-06-16",
+   "ulke": "French West Africa",
+   "kod": 430,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1895-11-15",
+   "ulke": "British Bechuanaland",
+   "kod": 5612,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1895-11-16",
+   "ulke": "Cape Colony",
+   "kod": 561,
+   "tur": "sinir-degisimi",
+   "fark_km2": 115300,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1895-11-16",
+   "ulke": "Botswana",
+   "kod": 571,
+   "tur": "sinir-degisimi",
+   "fark_km2": 54977,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1896-06-30",
+   "ulke": "Pahang",
+   "kod": 8203,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1896-07-01",
+   "ulke": "Federated Malay States",
+   "kod": 821,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1897-05-14",
+   "ulke": "Ethiopia",
+   "kod": 530,
+   "tur": "sinir-degisimi",
+   "fark_km2": 673369,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 6
+  },
+  {
+   "gun": "1897-07-09",
+   "ulke": "German Togoland",
+   "kod": 460,
+   "tur": "sinir-degisimi",
+   "fark_km2": 30384,
+   "madde_var": false,
+   "toprak_madde_var": false,
+   "n_madde": 0
+  },
+  {
+   "gun": "1898-06-14",
+   "ulke": "French West Africa",
+   "kod": 430,
+   "tur": "sinir-degisimi",
+   "fark_km2": 65414,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 5
+  },
+  {
+   "gun": "1898-06-14",
+   "ulke": "Benin",
+   "kod": 434,
+   "tur": "sinir-degisimi",
+   "fark_km2": 79966,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 5
+  },
+  {
+   "gun": "1898-06-14",
+   "ulke": "Ghana",
+   "kod": 452,
+   "tur": "sinir-degisimi",
+   "fark_km2": 84479,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 5
+  },
+  {
+   "gun": "1898-06-14",
+   "ulke": "Congo",
+   "kod": 484,
+   "tur": "sinir-degisimi",
+   "fark_km2": 1890518,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 5
+  },
+  {
+   "gun": "1898-07-06",
+   "ulke": "Hawaii",
+   "kod": 4,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 5
+  },
+  {
+   "gun": "1899-01-01",
+   "ulke": "Southern Nigeria",
+   "kod": 4783,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 10
+  },
+  {
+   "gun": "1899-01-01",
+   "ulke": "Northern Nigeria",
+   "kod": 4784,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 10
+  },
+  {
+   "gun": "1899-01-19",
+   "ulke": "Sudan",
+   "kod": 625,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 12
+  },
+  {
+   "gun": "1899-01-19",
+   "ulke": "Egypt",
+   "kod": 651,
+   "tur": "sinir-degisimi",
+   "fark_km2": 615106,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 12
+  },
+  {
+   "gun": "1899-03-24",
+   "ulke": "Chile",
+   "kod": 155,
+   "tur": "sinir-degisimi",
+   "fark_km2": 47292,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1899-03-24",
+   "ulke": "Argentina",
+   "kod": 160,
+   "tur": "sinir-degisimi",
+   "fark_km2": 47292,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1899-11-14",
+   "ulke": "Solomon Islands",
+   "kod": 940,
+   "tur": "sinir-degisimi",
+   "fark_km2": 7220,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 5
+  },
+  {
+   "gun": "1900-01-29",
+   "ulke": "Zimbabwe (Rhodesia)",
+   "kod": 552,
+   "tur": "sinir-degisimi",
+   "fark_km2": 655005,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 9
+  },
+  {
+   "gun": "1900-01-29",
+   "ulke": "Northeastern Rhodesia",
+   "kod": 5518,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 9
+  },
+  {
+   "gun": "1900-01-29",
+   "ulke": "Northwestern Rhodesia",
+   "kod": 5519,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 9
+  },
+  {
+   "gun": "1900-09-05",
+   "ulke": "Chad",
+   "kod": 483,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": false,
+   "n_madde": 2
+  },
+  {
+   "gun": "1900-09-05",
+   "ulke": "Congo",
+   "kod": 484,
+   "tur": "sinir-degisimi",
+   "fark_km2": 1271888,
+   "madde_var": true,
+   "toprak_madde_var": false,
+   "n_madde": 2
+  },
+  {
+   "gun": "1901-01-01",
+   "ulke": "Australia",
+   "kod": 900,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 5
+  },
+  {
+   "gun": "1902-05-15",
+   "ulke": "Uganda",
+   "kod": 500,
+   "tur": "sinir-degisimi",
+   "fark_km2": 112430,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1902-05-15",
+   "ulke": "Kenya",
+   "kod": 501,
+   "tur": "sinir-degisimi",
+   "fark_km2": 112430,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1902-05-15",
+   "ulke": "Ethiopia",
+   "kod": 530,
+   "tur": "sinir-degisimi",
+   "fark_km2": 51621,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1902-05-15",
+   "ulke": "Sudan",
+   "kod": 625,
+   "tur": "sinir-degisimi",
+   "fark_km2": 51643,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1902-11-20",
+   "ulke": "Chile",
+   "kod": 155,
+   "tur": "sinir-degisimi",
+   "fark_km2": 44684,
+   "madde_var": false,
+   "toprak_madde_var": false,
+   "n_madde": 0
+  },
+  {
+   "gun": "1902-11-20",
+   "ulke": "Argentina",
+   "kod": 160,
+   "tur": "sinir-degisimi",
+   "fark_km2": 44684,
+   "madde_var": false,
+   "toprak_madde_var": false,
+   "n_madde": 0
+  },
+  {
+   "gun": "1902-12-25",
+   "ulke": "French West Africa",
+   "kod": 430,
+   "tur": "sinir-degisimi",
+   "fark_km2": 1786210,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1902-12-25",
+   "ulke": "Algeria",
+   "kod": 615,
+   "tur": "sinir-degisimi",
+   "fark_km2": 1786210,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1903-05-19",
+   "ulke": "French Polynesia",
+   "kod": 960,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": false,
+   "n_madde": 1
+  },
+  {
+   "gun": "1903-11-03",
+   "ulke": "Panama",
+   "kod": 95,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1903-11-03",
+   "ulke": "Colombia",
+   "kod": 100,
+   "tur": "sinir-degisimi",
+   "fark_km2": 74108,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1903-11-17",
+   "ulke": "Brazil",
+   "kod": 140,
+   "tur": "sinir-degisimi",
+   "fark_km2": 133536,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1903-11-17",
+   "ulke": "Bolivia",
+   "kod": 145,
+   "tur": "sinir-degisimi",
+   "fark_km2": 133536,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1904-02-18",
+   "ulke": "Thailand",
+   "kod": 800,
+   "tur": "sinir-degisimi",
+   "fark_km2": 19882,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1904-02-18",
+   "ulke": "Cambodia (Kampuchea)",
+   "kod": 811,
+   "tur": "sinir-degisimi",
+   "fark_km2": 19882,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1904-04-07",
+   "ulke": "French West Africa",
+   "kod": 430,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": false,
+   "n_madde": 2
+  },
+  {
+   "gun": "1904-04-08",
+   "ulke": "Mauritania",
+   "kod": 435,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": false,
+   "n_madde": 2
+  },
+  {
+   "gun": "1904-04-08",
+   "ulke": "Northern Nigeria",
+   "kod": 4784,
+   "tur": "sinir-degisimi",
+   "fark_km2": 66678,
+   "madde_var": true,
+   "toprak_madde_var": false,
+   "n_madde": 2
+  },
+  {
+   "gun": "1904-10-03",
+   "ulke": "Mauritania",
+   "kod": 435,
+   "tur": "sinir-degisimi",
+   "fark_km2": 28797,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1904-10-03",
+   "ulke": "Morocco",
+   "kod": 600,
+   "tur": "sinir-degisimi",
+   "fark_km2": 24108,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1905-01-01",
+   "ulke": "Mali",
+   "kod": 432,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": false,
+   "n_madde": 8
+  },
+  {
+   "gun": "1905-01-01",
+   "ulke": "Niger",
+   "kod": 436,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": false,
+   "n_madde": 8
+  },
+  {
+   "gun": "1905-05-30",
+   "ulke": "Angola",
+   "kod": 540,
+   "tur": "sinir-degisimi",
+   "fark_km2": 96919,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 6
+  },
+  {
+   "gun": "1905-05-30",
+   "ulke": "Northwestern Rhodesia",
+   "kod": 5519,
+   "tur": "sinir-degisimi",
+   "fark_km2": 96919,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 6
+  },
+  {
+   "gun": "1905-08-26",
+   "ulke": "Sweden",
+   "kod": 380,
+   "tur": "sinir-degisimi",
+   "fark_km2": 320644,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 7
+  },
+  {
+   "gun": "1905-08-26",
+   "ulke": "Norway",
+   "kod": 385,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 7
+  },
+  {
+   "gun": "1905-09-05",
+   "ulke": "Russia (Soviet Union)",
+   "kod": 365,
+   "tur": "sinir-degisimi",
+   "fark_km2": 32065,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 7
+  },
+  {
+   "gun": "1905-09-05",
+   "ulke": "Southern Sakhalin Island",
+   "kod": 7351,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 7
+  },
+  {
+   "gun": "1906-02-11",
+   "ulke": "Central African Republic",
+   "kod": 482,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": false,
+   "n_madde": 2
+  },
+  {
+   "gun": "1906-02-11",
+   "ulke": "Congo",
+   "kod": 484,
+   "tur": "sinir-degisimi",
+   "fark_km2": 618630,
+   "madde_var": true,
+   "toprak_madde_var": false,
+   "n_madde": 2
+  },
+  {
+   "gun": "1906-02-16",
+   "ulke": "Southern Nigeria",
+   "kod": 4783,
+   "tur": "sinir-degisimi",
+   "fark_km2": 71766,
+   "madde_var": true,
+   "toprak_madde_var": false,
+   "n_madde": 2
+  },
+  {
+   "gun": "1907-03-23",
+   "ulke": "Thailand",
+   "kod": 800,
+   "tur": "sinir-degisimi",
+   "fark_km2": 32777,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 1
+  },
+  {
+   "gun": "1907-03-23",
+   "ulke": "Cambodia (Kampuchea)",
+   "kod": 811,
+   "tur": "sinir-degisimi",
+   "fark_km2": 32777,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 1
+  },
+  {
+   "gun": "1907-12-06",
+   "ulke": "Kenya",
+   "kod": 501,
+   "tur": "sinir-degisimi",
+   "fark_km2": 136683,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 8
+  },
+  {
+   "gun": "1907-12-06",
+   "ulke": "Ethiopia",
+   "kod": 530,
+   "tur": "sinir-degisimi",
+   "fark_km2": 136705,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 8
+  },
+  {
+   "gun": "1908-10-07",
+   "ulke": "Austria-Hungary",
+   "kod": 300,
+   "tur": "sinir-degisimi",
+   "fark_km2": 51535,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 9
+  },
+  {
+   "gun": "1909-03-10",
+   "ulke": "Thailand",
+   "kod": 800,
+   "tur": "sinir-degisimi",
+   "fark_km2": 40607,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 1
+  },
+  {
+   "gun": "1909-03-10",
+   "ulke": "Federated Malay States",
+   "kod": 821,
+   "tur": "sinir-degisimi",
+   "fark_km2": 2695,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 1
+  },
+  {
+   "gun": "1909-03-10",
+   "ulke": "Unfederated Malay States",
+   "kod": 822,
+   "tur": "sinir-degisimi",
+   "fark_km2": 37912,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 1
+  },
+  {
+   "gun": "1909-07-09",
+   "ulke": "Peru",
+   "kod": 135,
+   "tur": "sinir-degisimi",
+   "fark_km2": 79853,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1909-07-09",
+   "ulke": "Brazil",
+   "kod": 140,
+   "tur": "sinir-degisimi",
+   "fark_km2": 40745,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1909-07-09",
+   "ulke": "Bolivia",
+   "kod": 145,
+   "tur": "sinir-degisimi",
+   "fark_km2": 39108,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1910-05-29",
+   "ulke": "Cape Colony",
+   "kod": 561,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1910-05-29",
+   "ulke": "Natal",
+   "kod": 562,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1910-05-31",
+   "ulke": "South Africa",
+   "kod": 560,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1910-06-16",
+   "ulke": "Congo, Democratic Republic of (Zaire)",
+   "kod": 490,
+   "tur": "sinir-degisimi",
+   "fark_km2": 54360,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1910-06-16",
+   "ulke": "Uganda",
+   "kod": 500,
+   "tur": "sinir-degisimi",
+   "fark_km2": 13580,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1910-06-16",
+   "ulke": "Sudan",
+   "kod": 625,
+   "tur": "sinir-degisimi",
+   "fark_km2": 40780,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1911-08-17",
+   "ulke": "Northeastern Rhodesia",
+   "kod": 5518,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 6
+  },
+  {
+   "gun": "1911-08-17",
+   "ulke": "Northwestern Rhodesia",
+   "kod": 5519,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 6
+  },
+  {
+   "gun": "1911-08-18",
+   "ulke": "Zambia",
+   "kod": 551,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 6
+  },
+  {
+   "gun": "1912-03-30",
+   "ulke": "Kamerun",
+   "kod": 470,
+   "tur": "sinir-degisimi",
+   "fark_km2": 289441,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1912-03-30",
+   "ulke": "Gabon",
+   "kod": 481,
+   "tur": "sinir-degisimi",
+   "fark_km2": 34048,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1912-03-30",
+   "ulke": "Central African Republic",
+   "kod": 482,
+   "tur": "sinir-degisimi",
+   "fark_km2": 123015,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1912-03-30",
+   "ulke": "Chad",
+   "kod": 483,
+   "tur": "sinir-degisimi",
+   "fark_km2": 50916,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1912-03-30",
+   "ulke": "Congo",
+   "kod": 484,
+   "tur": "sinir-degisimi",
+   "fark_km2": 81462,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1912-07-25",
+   "ulke": "Madagascar (Malagasy)",
+   "kod": 580,
+   "tur": "sinir-degisimi",
+   "fark_km2": 1701,
+   "madde_var": true,
+   "toprak_madde_var": false,
+   "n_madde": 4
+  },
+  {
+   "gun": "1912-10-18",
+   "ulke": "Libya",
+   "kod": 620,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 38
+  },
+  {
+   "gun": "1912-10-18",
+   "ulke": "Turkey (Ottoman Empire)",
+   "kod": 640,
+   "tur": "sinir-degisimi",
+   "fark_km2": 881872,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 38
+  },
+  {
+   "gun": "1912-11-27",
+   "ulke": "Mauritania",
+   "kod": 435,
+   "tur": "sinir-degisimi",
+   "fark_km2": 92551,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 24
+  },
+  {
+   "gun": "1912-11-27",
+   "ulke": "Spanish Morocco",
+   "kod": 602,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 24
+  },
+  {
+   "gun": "1912-11-27",
+   "ulke": "Spanish West Africa",
+   "kod": 610,
+   "tur": "sinir-degisimi",
+   "fark_km2": 92551,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 24
+  },
+  {
+   "gun": "1913-01-01",
+   "ulke": "Albania",
+   "kod": 339,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": false,
+   "n_madde": 6
+  },
+  {
+   "gun": "1913-01-01",
+   "ulke": "Turkey (Ottoman Empire)",
+   "kod": 640,
+   "tur": "sinir-degisimi",
+   "fark_km2": 28656,
+   "madde_var": true,
+   "toprak_madde_var": false,
+   "n_madde": 6
+  },
+  {
+   "gun": "1913-01-01",
+   "ulke": "China",
+   "kod": 710,
+   "tur": "sinir-degisimi",
+   "fark_km2": 1886257,
+   "madde_var": true,
+   "toprak_madde_var": false,
+   "n_madde": 6
+  },
+  {
+   "gun": "1913-01-01",
+   "ulke": "Tibet",
+   "kod": 711,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": false,
+   "n_madde": 6
+  },
+  {
+   "gun": "1913-05-30",
+   "ulke": "Turkey (Ottoman Empire)",
+   "kod": 640,
+   "tur": "sinir-degisimi",
+   "fark_km2": 128080,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 12
+  },
+  {
+   "gun": "1913-08-10",
+   "ulke": "Serbia",
+   "kod": 340,
+   "tur": "sinir-degisimi",
+   "fark_km2": 38107,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 12
+  },
+  {
+   "gun": "1913-08-10",
+   "ulke": "Montenegro",
+   "kod": 341,
+   "tur": "sinir-degisimi",
+   "fark_km2": 5957,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 12
+  },
+  {
+   "gun": "1913-08-10",
+   "ulke": "Greece",
+   "kod": 350,
+   "tur": "sinir-degisimi",
+   "fark_km2": 57942,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 12
+  },
+  {
+   "gun": "1913-08-10",
+   "ulke": "Bulgaria",
+   "kod": 355,
+   "tur": "sinir-degisimi",
+   "fark_km2": 33761,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 12
+  },
+  {
+   "gun": "1913-08-10",
+   "ulke": "Rumania",
+   "kod": 360,
+   "tur": "sinir-degisimi",
+   "fark_km2": 7687,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 12
+  },
+  {
+   "gun": "1913-12-31",
+   "ulke": "Southern Nigeria",
+   "kod": 4783,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1913-12-31",
+   "ulke": "Northern Nigeria",
+   "kod": 4784,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1914-01-01",
+   "ulke": "Nigeria",
+   "kod": 475,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1914-04-17",
+   "ulke": "Russia (Soviet Union)",
+   "kod": 365,
+   "tur": "sinir-degisimi",
+   "fark_km2": 165053,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1914-04-17",
+   "ulke": "China",
+   "kod": 710,
+   "tur": "sinir-degisimi",
+   "fark_km2": 165053,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1914-07-03",
+   "ulke": "Tibet",
+   "kod": 711,
+   "tur": "sinir-degisimi",
+   "fark_km2": 74661,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 16
+  },
+  {
+   "gun": "1914-07-03",
+   "ulke": "India",
+   "kod": 750,
+   "tur": "sinir-degisimi",
+   "fark_km2": 74661,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 16
+  },
+  {
+   "gun": "1914-11-03",
+   "ulke": "Turkey (Ottoman Empire)",
+   "kod": 640,
+   "tur": "sinir-degisimi",
+   "fark_km2": 78705,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 25
+  },
+  {
+   "gun": "1914-11-05",
+   "ulke": "Cyprus",
+   "kod": 352,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 25
+  },
+  {
+   "gun": "1916-11-03",
+   "ulke": "Qatar",
+   "kod": 694,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 11
+  },
+  {
+   "gun": "1917-12-06",
+   "ulke": "Russia (Soviet Union)",
+   "kod": 365,
+   "tur": "sinir-degisimi",
+   "fark_km2": 388768,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 26
+  },
+  {
+   "gun": "1917-12-06",
+   "ulke": "Finland",
+   "kod": 375,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 26
+  },
+  {
+   "gun": "1918-02-16",
+   "ulke": "Russia (Soviet Union)",
+   "kod": 365,
+   "tur": "sinir-degisimi",
+   "fark_km2": 83882,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 30
+  },
+  {
+   "gun": "1918-02-16",
+   "ulke": "Lithuania",
+   "kod": 368,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 30
+  },
+  {
+   "gun": "1918-03-03",
+   "ulke": "Russia (Soviet Union)",
+   "kod": 365,
+   "tur": "sinir-degisimi",
+   "fark_km2": 26154,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 35
+  },
+  {
+   "gun": "1918-03-03",
+   "ulke": "Turkey (Ottoman Empire)",
+   "kod": 640,
+   "tur": "sinir-degisimi",
+   "fark_km2": 26077,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 35
+  },
+  {
+   "gun": "1918-05-07",
+   "ulke": "Bulgaria",
+   "kod": 355,
+   "tur": "sinir-degisimi",
+   "fark_km2": 7687,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 25
+  },
+  {
+   "gun": "1918-05-07",
+   "ulke": "Rumania",
+   "kod": 360,
+   "tur": "sinir-degisimi",
+   "fark_km2": 7687,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 25
+  },
+  {
+   "gun": "1918-10-30",
+   "ulke": "Turkey (Ottoman Empire)",
+   "kod": 640,
+   "tur": "sinir-degisimi",
+   "fark_km2": 74389,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 77
+  },
+  {
+   "gun": "1918-10-30",
+   "ulke": "Yemen (Arab Republic of Yemen)",
+   "kod": 678,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 77
+  },
+  {
+   "gun": "1918-11-02",
+   "ulke": "Austria-Hungary",
+   "kod": 300,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 81
+  },
+  {
+   "gun": "1918-11-03",
+   "ulke": "Austria",
+   "kod": 305,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 79
+  },
+  {
+   "gun": "1918-11-03",
+   "ulke": "Hungary",
+   "kod": 310,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 79
+  },
+  {
+   "gun": "1918-11-11",
+   "ulke": "Poland",
+   "kod": 290,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 78
+  },
+  {
+   "gun": "1918-11-11",
+   "ulke": "Czechoslovakia",
+   "kod": 315,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 78
+  },
+  {
+   "gun": "1918-11-11",
+   "ulke": "Russia (Soviet Union)",
+   "kod": 365,
+   "tur": "sinir-degisimi",
+   "fark_km2": 245465,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 78
+  },
+  {
+   "gun": "1918-11-11",
+   "ulke": "Estonia",
+   "kod": 366,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 78
+  },
+  {
+   "gun": "1918-11-18",
+   "ulke": "Latvia",
+   "kod": 367,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 77
+  },
+  {
+   "gun": "1918-12-01",
+   "ulke": "Hungary",
+   "kod": 310,
+   "tur": "sinir-degisimi",
+   "fark_km2": 52646,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 64
+  },
+  {
+   "gun": "1918-12-01",
+   "ulke": "Yugoslavia",
+   "kod": 345,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 64
+  },
+  {
+   "gun": "1919-03-01",
+   "ulke": "Mali",
+   "kod": 432,
+   "tur": "sinir-degisimi",
+   "fark_km2": 272338,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 6
+  },
+  {
+   "gun": "1919-03-01",
+   "ulke": "Burkina Faso (Upper Volta)",
+   "kod": 439,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 6
+  },
+  {
+   "gun": "1919-06-27",
+   "ulke": "Kamerun",
+   "kod": 470,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 19
+  },
+  {
+   "gun": "1919-06-28",
+   "ulke": "France",
+   "kod": 220,
+   "tur": "sinir-degisimi",
+   "fark_km2": 15734,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 19
+  },
+  {
+   "gun": "1919-06-28",
+   "ulke": "Germany (Prussia)",
+   "kod": 255,
+   "tur": "sinir-degisimi",
+   "fark_km2": 65329,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 19
+  },
+  {
+   "gun": "1919-06-28",
+   "ulke": "Poland",
+   "kod": 290,
+   "tur": "sinir-degisimi",
+   "fark_km2": 47557,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 19
+  },
+  {
+   "gun": "1919-06-28",
+   "ulke": "Danzig",
+   "kod": 291,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 19
+  },
+  {
+   "gun": "1919-06-28",
+   "ulke": "German Togoland",
+   "kod": 460,
+   "tur": "sinir-degisimi",
+   "fark_km2": 57094,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 19
+  },
+  {
+   "gun": "1919-06-28",
+   "ulke": "Cameroon",
+   "kod": 471,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 19
+  },
+  {
+   "gun": "1919-06-28",
+   "ulke": "British Cameroons",
+   "kod": 472,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 19
+  },
+  {
+   "gun": "1919-06-28",
+   "ulke": "Gabon",
+   "kod": 481,
+   "tur": "sinir-degisimi",
+   "fark_km2": 34048,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 19
+  },
+  {
+   "gun": "1919-06-28",
+   "ulke": "Central African Republic",
+   "kod": 482,
+   "tur": "sinir-degisimi",
+   "fark_km2": 123015,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 19
+  },
+  {
+   "gun": "1919-06-28",
+   "ulke": "Chad",
+   "kod": 483,
+   "tur": "sinir-degisimi",
+   "fark_km2": 50916,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 19
+  },
+  {
+   "gun": "1919-06-28",
+   "ulke": "Congo",
+   "kod": 484,
+   "tur": "sinir-degisimi",
+   "fark_km2": 81462,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 19
+  },
+  {
+   "gun": "1919-09-10",
+   "ulke": "Poland",
+   "kod": 290,
+   "tur": "sinir-degisimi",
+   "fark_km2": 78813,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 10
+  },
+  {
+   "gun": "1919-09-10",
+   "ulke": "Austria",
+   "kod": 305,
+   "tur": "sinir-degisimi",
+   "fark_km2": 127988,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 10
+  },
+  {
+   "gun": "1919-09-10",
+   "ulke": "Hungary",
+   "kod": 310,
+   "tur": "sinir-degisimi",
+   "fark_km2": 12748,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 10
+  },
+  {
+   "gun": "1919-09-10",
+   "ulke": "Italy/Sardinia",
+   "kod": 325,
+   "tur": "sinir-degisimi",
+   "fark_km2": 15397,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 10
+  },
+  {
+   "gun": "1919-09-10",
+   "ulke": "Yugoslavia",
+   "kod": 345,
+   "tur": "sinir-degisimi",
+   "fark_km2": 33969,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 10
+  },
+  {
+   "gun": "1919-09-10",
+   "ulke": "Rumania",
+   "kod": 360,
+   "tur": "sinir-degisimi",
+   "fark_km2": 12748,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 10
+  },
+  {
+   "gun": "1919-09-12",
+   "ulke": "Algeria",
+   "kod": 615,
+   "tur": "sinir-degisimi",
+   "fark_km2": 124278,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 7
+  },
+  {
+   "gun": "1919-09-12",
+   "ulke": "Libya",
+   "kod": 620,
+   "tur": "sinir-degisimi",
+   "fark_km2": 124278,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 7
+  },
+  {
+   "gun": "1919-11-27",
+   "ulke": "Greece",
+   "kod": 350,
+   "tur": "sinir-degisimi",
+   "fark_km2": 8216,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 8
+  },
+  {
+   "gun": "1919-11-27",
+   "ulke": "Bulgaria",
+   "kod": 355,
+   "tur": "sinir-degisimi",
+   "fark_km2": 15903,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 8
+  },
+  {
+   "gun": "1919-11-27",
+   "ulke": "Rumania",
+   "kod": 360,
+   "tur": "sinir-degisimi",
+   "fark_km2": 7687,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 8
+  },
+  {
+   "gun": "1920-02-02",
+   "ulke": "Russia (Soviet Union)",
+   "kod": 365,
+   "tur": "sinir-degisimi",
+   "fark_km2": 101601,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 15
+  },
+  {
+   "gun": "1920-02-10",
+   "ulke": "Germany (Prussia)",
+   "kod": 255,
+   "tur": "sinir-degisimi",
+   "fark_km2": 3950,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 7
+  },
+  {
+   "gun": "1920-02-10",
+   "ulke": "Denmark",
+   "kod": 390,
+   "tur": "sinir-degisimi",
+   "fark_km2": 3950,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 7
+  },
+  {
+   "gun": "1920-04-26",
+   "ulke": "Turkey (Ottoman Empire)",
+   "kod": 640,
+   "tur": "sinir-degisimi",
+   "fark_km2": 877507,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 19
+  },
+  {
+   "gun": "1920-04-26",
+   "ulke": "Iraq",
+   "kod": 645,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 19
+  },
+  {
+   "gun": "1920-04-26",
+   "ulke": "Syria",
+   "kod": 652,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 19
+  },
+  {
+   "gun": "1920-04-26",
+   "ulke": "Lebanon",
+   "kod": 660,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 19
+  },
+  {
+   "gun": "1920-04-26",
+   "ulke": "Jordan",
+   "kod": 663,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 19
+  },
+  {
+   "gun": "1920-04-26",
+   "ulke": "Palestine",
+   "kod": 665,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 19
+  },
+  {
+   "gun": "1920-06-04",
+   "ulke": "Hungary",
+   "kod": 310,
+   "tur": "sinir-degisimi",
+   "fark_km2": 164715,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 13
+  },
+  {
+   "gun": "1920-06-04",
+   "ulke": "Yugoslavia",
+   "kod": 345,
+   "tur": "sinir-degisimi",
+   "fark_km2": 63222,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 13
+  },
+  {
+   "gun": "1920-06-04",
+   "ulke": "Rumania",
+   "kod": 360,
+   "tur": "sinir-degisimi",
+   "fark_km2": 102785,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 13
+  },
+  {
+   "gun": "1920-06-28",
+   "ulke": "Tanzania (Tanganyika)",
+   "kod": 510,
+   "tur": "sinir-degisimi",
+   "fark_km2": 52326,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 23
+  },
+  {
+   "gun": "1920-06-28",
+   "ulke": "Rwanda-Urundi",
+   "kod": 515,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 23
+  },
+  {
+   "gun": "1920-06-28",
+   "ulke": "New Guinea (German New Guinea) (Kaiser Wilhelmsland)",
+   "kod": 912,
+   "tur": "sinir-degisimi",
+   "fark_km2": 9456,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 23
+  },
+  {
+   "gun": "1920-09-02",
+   "ulke": "Russia (Soviet Union)",
+   "kod": 365,
+   "tur": "sinir-degisimi",
+   "fark_km2": 194116,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 16
+  },
+  {
+   "gun": "1920-10-07",
+   "ulke": "Poland",
+   "kod": 290,
+   "tur": "sinir-degisimi",
+   "fark_km2": 28024,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 11
+  },
+  {
+   "gun": "1920-10-07",
+   "ulke": "Lithuania",
+   "kod": 368,
+   "tur": "sinir-degisimi",
+   "fark_km2": 28024,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 11
+  },
+  {
+   "gun": "1920-10-28",
+   "ulke": "Rumania",
+   "kod": 360,
+   "tur": "sinir-degisimi",
+   "fark_km2": 44368,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 16
+  },
+  {
+   "gun": "1920-10-28",
+   "ulke": "Russia (Soviet Union)",
+   "kod": 365,
+   "tur": "sinir-degisimi",
+   "fark_km2": 44368,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 16
+  },
+  {
+   "gun": "1920-12-24",
+   "ulke": "Iraq",
+   "kod": 645,
+   "tur": "sinir-degisimi",
+   "fark_km2": 161509,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 15
+  },
+  {
+   "gun": "1920-12-24",
+   "ulke": "Syria",
+   "kod": 652,
+   "tur": "sinir-degisimi",
+   "fark_km2": 5551,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 15
+  },
+  {
+   "gun": "1921-03-13",
+   "ulke": "China",
+   "kod": 710,
+   "tur": "sinir-degisimi",
+   "fark_km2": 1562924,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 21
+  },
+  {
+   "gun": "1921-03-13",
+   "ulke": "Mongolia",
+   "kod": 712,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 21
+  },
+  {
+   "gun": "1921-03-18",
+   "ulke": "Poland",
+   "kod": 290,
+   "tur": "sinir-degisimi",
+   "fark_km2": 103780,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 21
+  },
+  {
+   "gun": "1921-03-18",
+   "ulke": "Russia (Soviet Union)",
+   "kod": 365,
+   "tur": "sinir-degisimi",
+   "fark_km2": 103780,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 21
+  },
+  {
+   "gun": "1921-12-06",
+   "ulke": "United Kingdom",
+   "kod": 200,
+   "tur": "sinir-degisimi",
+   "fark_km2": 69578,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 17
+  },
+  {
+   "gun": "1921-12-06",
+   "ulke": "Ireland",
+   "kod": 205,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 17
+  },
+  {
+   "gun": "1922-03-24",
+   "ulke": "Colombia",
+   "kod": 100,
+   "tur": "sinir-degisimi",
+   "fark_km2": 41818,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 9
+  },
+  {
+   "gun": "1922-03-24",
+   "ulke": "Peru",
+   "kod": 135,
+   "tur": "sinir-degisimi",
+   "fark_km2": 41818,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 9
+  },
+  {
+   "gun": "1922-07-19",
+   "ulke": "German Togoland",
+   "kod": 460,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 8
+  },
+  {
+   "gun": "1922-07-20",
+   "ulke": "Togo",
+   "kod": 461,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 8
+  },
+  {
+   "gun": "1922-07-20",
+   "ulke": "British Togoland",
+   "kod": 462,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 8
+  },
+  {
+   "gun": "1923-09-29",
+   "ulke": "Jordan",
+   "kod": 663,
+   "tur": "sinir-degisimi",
+   "fark_km2": 44107,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 16
+  },
+  {
+   "gun": "1924-07-01",
+   "ulke": "Kenya",
+   "kod": 501,
+   "tur": "sinir-degisimi",
+   "fark_km2": 94405,
+   "madde_var": false,
+   "toprak_madde_var": false,
+   "n_madde": 0
+  },
+  {
+   "gun": "1924-07-01",
+   "ulke": "Italian Somaliland",
+   "kod": 5200,
+   "tur": "sinir-degisimi",
+   "fark_km2": 94405,
+   "madde_var": false,
+   "toprak_madde_var": false,
+   "n_madde": 0
+  },
+  {
+   "gun": "1925-12-06",
+   "ulke": "Libya",
+   "kod": 620,
+   "tur": "sinir-degisimi",
+   "fark_km2": 518834,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 8
+  },
+  {
+   "gun": "1925-12-06",
+   "ulke": "Egypt",
+   "kod": 651,
+   "tur": "sinir-degisimi",
+   "fark_km2": 518834,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 8
+  },
+  {
+   "gun": "1926-09-27",
+   "ulke": "Uganda",
+   "kod": 500,
+   "tur": "sinir-degisimi",
+   "fark_km2": 40429,
+   "madde_var": true,
+   "toprak_madde_var": false,
+   "n_madde": 1
+  },
+  {
+   "gun": "1926-09-27",
+   "ulke": "Kenya",
+   "kod": 501,
+   "tur": "sinir-degisimi",
+   "fark_km2": 40429,
+   "madde_var": true,
+   "toprak_madde_var": false,
+   "n_madde": 1
+  },
+  {
+   "gun": "1930-07-06",
+   "ulke": "French Guyana",
+   "kod": 120,
+   "tur": "sinir-degisimi",
+   "fark_km2": 70643,
+   "madde_var": false,
+   "toprak_madde_var": false,
+   "n_madde": 0
+  },
+  {
+   "gun": "1930-07-06",
+   "ulke": "Inini",
+   "kod": 1201,
+   "tur": "olusum",
+   "madde_var": false,
+   "toprak_madde_var": false,
+   "n_madde": 0
+  },
+  {
+   "gun": "1932-09-05",
+   "ulke": "Mali",
+   "kod": 432,
+   "tur": "sinir-degisimi",
+   "fark_km2": 48672,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 5
+  },
+  {
+   "gun": "1932-09-05",
+   "ulke": "Niger",
+   "kod": 436,
+   "tur": "sinir-degisimi",
+   "fark_km2": 77542,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 5
+  },
+  {
+   "gun": "1932-09-05",
+   "ulke": "Cote D'Ivoire",
+   "kod": 437,
+   "tur": "sinir-degisimi",
+   "fark_km2": 146123,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 5
+  },
+  {
+   "gun": "1932-09-23",
+   "ulke": "Saudi Arabia",
+   "kod": 670,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 5
+  },
+  {
+   "gun": "1934-07-20",
+   "ulke": "Libya",
+   "kod": 620,
+   "tur": "sinir-degisimi",
+   "fark_km2": 92581,
+   "madde_var": true,
+   "toprak_madde_var": false,
+   "n_madde": 5
+  },
+  {
+   "gun": "1934-07-20",
+   "ulke": "Sudan",
+   "kod": 625,
+   "tur": "sinir-degisimi",
+   "fark_km2": 92581,
+   "madde_var": true,
+   "toprak_madde_var": false,
+   "n_madde": 5
+  },
+  {
+   "gun": "1937-04-01",
+   "ulke": "Aden",
+   "kod": 681,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": false,
+   "n_madde": 3
+  },
+  {
+   "gun": "1937-04-01",
+   "ulke": "India",
+   "kod": 750,
+   "tur": "sinir-degisimi",
+   "fark_km2": 666947,
+   "madde_var": true,
+   "toprak_madde_var": false,
+   "n_madde": 3
+  },
+  {
+   "gun": "1937-04-01",
+   "ulke": "Myanmar (Burma)",
+   "kod": 775,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": false,
+   "n_madde": 3
+  },
+  {
+   "gun": "1937-04-01",
+   "ulke": "East Aden Protectorate",
+   "kod": 6812,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": false,
+   "n_madde": 3
+  },
+  {
+   "gun": "1938-07-21",
+   "ulke": "Bolivia",
+   "kod": 145,
+   "tur": "sinir-degisimi",
+   "fark_km2": 105267,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1938-07-21",
+   "ulke": "Paraguay",
+   "kod": 150,
+   "tur": "sinir-degisimi",
+   "fark_km2": 105267,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1938-08-31",
+   "ulke": "Danzig",
+   "kod": 291,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1938-09-30",
+   "ulke": "Germany (Prussia)",
+   "kod": 255,
+   "tur": "sinir-degisimi",
+   "fark_km2": 25819,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 10
+  },
+  {
+   "gun": "1938-09-30",
+   "ulke": "Czechoslovakia",
+   "kod": 315,
+   "tur": "sinir-degisimi",
+   "fark_km2": 23781,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 10
+  },
+  {
+   "gun": "1938-11-02",
+   "ulke": "Hungary",
+   "kod": 310,
+   "tur": "sinir-degisimi",
+   "fark_km2": 15794,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 10
+  },
+  {
+   "gun": "1938-11-02",
+   "ulke": "Czechoslovakia",
+   "kod": 315,
+   "tur": "sinir-degisimi",
+   "fark_km2": 15794,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 10
+  },
+  {
+   "gun": "1940-03-12",
+   "ulke": "Russia (Soviet Union)",
+   "kod": 365,
+   "tur": "sinir-degisimi",
+   "fark_km2": 53687,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 7
+  },
+  {
+   "gun": "1940-03-12",
+   "ulke": "Finland",
+   "kod": 375,
+   "tur": "sinir-degisimi",
+   "fark_km2": 53855,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 7
+  },
+  {
+   "gun": "1940-06-02",
+   "ulke": "Russia (Soviet Union)",
+   "kod": 365,
+   "tur": "sinir-degisimi",
+   "fark_km2": 171119,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 31
+  },
+  {
+   "gun": "1940-06-28",
+   "ulke": "Rumania",
+   "kod": 360,
+   "tur": "sinir-degisimi",
+   "fark_km2": 51020,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 23
+  },
+  {
+   "gun": "1940-06-28",
+   "ulke": "Russia (Soviet Union)",
+   "kod": 365,
+   "tur": "sinir-degisimi",
+   "fark_km2": 51020,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 23
+  },
+  {
+   "gun": "1940-09-07",
+   "ulke": "Bulgaria",
+   "kod": 355,
+   "tur": "sinir-degisimi",
+   "fark_km2": 7687,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 9
+  },
+  {
+   "gun": "1940-09-07",
+   "ulke": "Rumania",
+   "kod": 360,
+   "tur": "sinir-degisimi",
+   "fark_km2": 7687,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 9
+  },
+  {
+   "gun": "1942-01-29",
+   "ulke": "Ecuador",
+   "kod": 130,
+   "tur": "sinir-degisimi",
+   "fark_km2": 86491,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 16
+  },
+  {
+   "gun": "1942-01-29",
+   "ulke": "Peru",
+   "kod": 135,
+   "tur": "sinir-degisimi",
+   "fark_km2": 86491,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 16
+  },
+  {
+   "gun": "1944-07-05",
+   "ulke": "Mali",
+   "kod": 432,
+   "tur": "sinir-degisimi",
+   "fark_km2": 212117,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 30
+  },
+  {
+   "gun": "1944-07-05",
+   "ulke": "Mauritania",
+   "kod": 435,
+   "tur": "sinir-degisimi",
+   "fark_km2": 212117,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 30
+  },
+  {
+   "gun": "1945-05-07",
+   "ulke": "Germany (Prussia)",
+   "kod": 255,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 31
+  },
+  {
+   "gun": "1945-05-08",
+   "ulke": "German Federal Republic",
+   "kod": 260,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 31
+  },
+  {
+   "gun": "1945-05-08",
+   "ulke": "German Democratic Republic",
+   "kod": 265,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 31
+  },
+  {
+   "gun": "1945-05-08",
+   "ulke": "Poland",
+   "kod": 290,
+   "tur": "sinir-degisimi",
+   "fark_km2": 281594,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 31
+  },
+  {
+   "gun": "1945-05-08",
+   "ulke": "Czechoslovakia",
+   "kod": 315,
+   "tur": "sinir-degisimi",
+   "fark_km2": 36499,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 31
+  },
+  {
+   "gun": "1945-05-08",
+   "ulke": "Russia (Soviet Union)",
+   "kod": 365,
+   "tur": "sinir-degisimi",
+   "fark_km2": 205371,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 31
+  },
+  {
+   "gun": "1945-08-14",
+   "ulke": "Korea",
+   "kod": 730,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 29
+  },
+  {
+   "gun": "1945-08-14",
+   "ulke": "Southern Sakhalin Island",
+   "kod": 7351,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 29
+  },
+  {
+   "gun": "1945-08-15",
+   "ulke": "Russia (Soviet Union)",
+   "kod": 365,
+   "tur": "sinir-degisimi",
+   "fark_km2": 32065,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 29
+  },
+  {
+   "gun": "1945-08-15",
+   "ulke": "China",
+   "kod": 710,
+   "tur": "sinir-degisimi",
+   "fark_km2": 35990,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 29
+  },
+  {
+   "gun": "1945-08-15",
+   "ulke": "Korea, People's Republic of",
+   "kod": 731,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 29
+  },
+  {
+   "gun": "1945-08-15",
+   "ulke": "Korea, Republic of",
+   "kod": 732,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 29
+  },
+  {
+   "gun": "1946-03-18",
+   "ulke": "Inini",
+   "kod": 1201,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 8
+  },
+  {
+   "gun": "1946-03-19",
+   "ulke": "French Guyana",
+   "kod": 120,
+   "tur": "sinir-degisimi",
+   "fark_km2": 70643,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 8
+  },
+  {
+   "gun": "1946-03-31",
+   "ulke": "Federated Malay States",
+   "kod": 821,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 9
+  },
+  {
+   "gun": "1946-03-31",
+   "ulke": "Unfederated Malay States",
+   "kod": 822,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 9
+  },
+  {
+   "gun": "1946-04-01",
+   "ulke": "Malaysia",
+   "kod": 820,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 9
+  },
+  {
+   "gun": "1946-04-01",
+   "ulke": "Singapore",
+   "kod": 830,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 9
+  },
+  {
+   "gun": "1946-10-27",
+   "ulke": "Madagascar (Malagasy)",
+   "kod": 580,
+   "tur": "sinir-degisimi",
+   "fark_km2": 1701,
+   "madde_var": true,
+   "toprak_madde_var": false,
+   "n_madde": 1
+  },
+  {
+   "gun": "1946-10-27",
+   "ulke": "Comoros",
+   "kod": 581,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": false,
+   "n_madde": 1
+  },
+  {
+   "gun": "1947-01-04",
+   "ulke": "Mali",
+   "kod": 432,
+   "tur": "sinir-degisimi",
+   "fark_km2": 48672,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1947-01-04",
+   "ulke": "Niger",
+   "kod": 436,
+   "tur": "sinir-degisimi",
+   "fark_km2": 77542,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1947-01-04",
+   "ulke": "Cote D'Ivoire",
+   "kod": 437,
+   "tur": "sinir-degisimi",
+   "fark_km2": 146123,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1947-02-10",
+   "ulke": "Hungary",
+   "kod": 310,
+   "tur": "sinir-degisimi",
+   "fark_km2": 15794,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 1
+  },
+  {
+   "gun": "1947-02-10",
+   "ulke": "Czechoslovakia",
+   "kod": 315,
+   "tur": "sinir-degisimi",
+   "fark_km2": 15794,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 1
+  },
+  {
+   "gun": "1947-08-15",
+   "ulke": "China",
+   "kod": 710,
+   "tur": "sinir-degisimi",
+   "fark_km2": 61086,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 8
+  },
+  {
+   "gun": "1947-08-15",
+   "ulke": "India",
+   "kod": 750,
+   "tur": "sinir-degisimi",
+   "fark_km2": 1181313,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 8
+  },
+  {
+   "gun": "1947-08-15",
+   "ulke": "Pakistan",
+   "kod": 770,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 8
+  },
+  {
+   "gun": "1947-08-15",
+   "ulke": "Jammu and Kashmir",
+   "kod": 7506,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 8
+  },
+  {
+   "gun": "1947-08-15",
+   "ulke": "Kashmir (North, Azad)",
+   "kod": 7708,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 8
+  },
+  {
+   "gun": "1948-05-13",
+   "ulke": "Palestine",
+   "kod": 665,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 7
+  },
+  {
+   "gun": "1948-05-14",
+   "ulke": "Israel",
+   "kod": 666,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 7
+  },
+  {
+   "gun": "1948-05-14",
+   "ulke": "Gaza",
+   "kod": 6511,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 7
+  },
+  {
+   "gun": "1948-05-14",
+   "ulke": "West Bank",
+   "kod": 6631,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 7
+  },
+  {
+   "gun": "1948-07-22",
+   "ulke": "Canada",
+   "kod": 20,
+   "tur": "sinir-degisimi",
+   "fark_km2": 398423,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1949-01-04",
+   "ulke": "Jammu and Kashmir",
+   "kod": 7506,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1949-01-04",
+   "ulke": "Kashmir (North, Azad)",
+   "kod": 7708,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1949-01-05",
+   "ulke": "India",
+   "kod": 750,
+   "tur": "sinir-degisimi",
+   "fark_km2": 105845,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1949-01-05",
+   "ulke": "Pakistan",
+   "kod": 770,
+   "tur": "sinir-degisimi",
+   "fark_km2": 81689,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1949-06-30",
+   "ulke": "Papua",
+   "kod": 911,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1949-06-30",
+   "ulke": "New Guinea (German New Guinea) (Kaiser Wilhelmsland)",
+   "kod": 912,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1949-07-01",
+   "ulke": "Papua New Guinea",
+   "kod": 910,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1949-12-08",
+   "ulke": "China",
+   "kod": 710,
+   "tur": "sinir-degisimi",
+   "fark_km2": 35990,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1949-12-29",
+   "ulke": "Indonesia",
+   "kod": 850,
+   "tur": "sinir-degisimi",
+   "fark_km2": 410361,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1949-12-29",
+   "ulke": "West Irian (Dutch New Guinea)",
+   "kod": 851,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1950-10-01",
+   "ulke": "Tibet",
+   "kod": 711,
+   "tur": "bitis",
+   "madde_var": false,
+   "toprak_madde_var": false,
+   "n_madde": 0
+  },
+  {
+   "gun": "1950-10-02",
+   "ulke": "China",
+   "kod": 710,
+   "tur": "sinir-degisimi",
+   "fark_km2": 1811596,
+   "madde_var": false,
+   "toprak_madde_var": false,
+   "n_madde": 0
+  },
+  {
+   "gun": "1952-09-15",
+   "ulke": "Ethiopia",
+   "kod": 530,
+   "tur": "sinir-degisimi",
+   "fark_km2": 120897,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1953-08-01",
+   "ulke": "Federation of Rhodesia and Nyasaland",
+   "kod": 550,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 5
+  },
+  {
+   "gun": "1954-04-30",
+   "ulke": "Vietnam (Annam/Cochin China/Tonkin)",
+   "kod": 815,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 1
+  },
+  {
+   "gun": "1954-05-01",
+   "ulke": "Vietnam, Democratic Republic of",
+   "kod": 816,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 1
+  },
+  {
+   "gun": "1954-05-01",
+   "ulke": "Vietnam, Republic of",
+   "kod": 817,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 1
+  },
+  {
+   "gun": "1955-12-31",
+   "ulke": "British Togoland",
+   "kod": 462,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1956-03-06",
+   "ulke": "Ghana",
+   "kod": 452,
+   "tur": "sinir-degisimi",
+   "fark_km2": 26630,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 6
+  },
+  {
+   "gun": "1956-04-06",
+   "ulke": "Spanish Morocco",
+   "kod": 602,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1956-04-07",
+   "ulke": "Morocco",
+   "kod": 600,
+   "tur": "sinir-degisimi",
+   "fark_km2": 24108,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1956-04-07",
+   "ulke": "Southern zone of Spanish Morocco",
+   "kod": 6021,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1958-04-09",
+   "ulke": "Southern zone of Spanish Morocco",
+   "kod": 6021,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 1
+  },
+  {
+   "gun": "1958-04-10",
+   "ulke": "Morocco",
+   "kod": 600,
+   "tur": "sinir-degisimi",
+   "fark_km2": 28797,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 1
+  },
+  {
+   "gun": "1958-10-09",
+   "ulke": "Spanish West Africa",
+   "kod": 610,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 7
+  },
+  {
+   "gun": "1958-10-10",
+   "ulke": "Spanish Sahara",
+   "kod": 609,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 7
+  },
+  {
+   "gun": "1959-01-03",
+   "ulke": "United States of America",
+   "kod": 2,
+   "tur": "sinir-degisimi",
+   "fark_km2": 1506241,
+   "madde_var": true,
+   "toprak_madde_var": false,
+   "n_madde": 1
+  },
+  {
+   "gun": "1959-04-04",
+   "ulke": "Mali",
+   "kod": 432,
+   "tur": "sinir-degisimi",
+   "fark_km2": 195996,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 1
+  },
+  {
+   "gun": "1959-08-20",
+   "ulke": "Hawaii",
+   "kod": 4,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": false,
+   "n_madde": 1
+  },
+  {
+   "gun": "1959-08-21",
+   "ulke": "United States of America",
+   "kod": 2,
+   "tur": "sinir-degisimi",
+   "fark_km2": 16686,
+   "madde_var": true,
+   "toprak_madde_var": false,
+   "n_madde": 1
+  },
+  {
+   "gun": "1960-06-20",
+   "ulke": "Mali",
+   "kod": 432,
+   "tur": "sinir-degisimi",
+   "fark_km2": 195996,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 7
+  },
+  {
+   "gun": "1960-06-30",
+   "ulke": "British Somaliland (Somaliland Republic)",
+   "kod": 521,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 7
+  },
+  {
+   "gun": "1960-06-30",
+   "ulke": "Italian Somaliland",
+   "kod": 5200,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 7
+  },
+  {
+   "gun": "1960-07-01",
+   "ulke": "Somalia",
+   "kod": 520,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 7
+  },
+  {
+   "gun": "1961-06-19",
+   "ulke": "Kuwait",
+   "kod": 690,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1961-09-30",
+   "ulke": "British Cameroons",
+   "kod": 472,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1961-10-01",
+   "ulke": "Cameroon",
+   "kod": 471,
+   "tur": "sinir-degisimi",
+   "fark_km2": 41678,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1961-10-01",
+   "ulke": "Nigeria",
+   "kod": 475,
+   "tur": "sinir-degisimi",
+   "fark_km2": 45947,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1962-04-03",
+   "ulke": "Aden",
+   "kod": 681,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1962-04-03",
+   "ulke": "East Aden Protectorate",
+   "kod": 6812,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1962-04-04",
+   "ulke": "Federation of South Arabia",
+   "kod": 6801,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1962-06-30",
+   "ulke": "Rwanda-Urundi",
+   "kod": 515,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 6
+  },
+  {
+   "gun": "1962-07-01",
+   "ulke": "Burundi",
+   "kod": 516,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 5
+  },
+  {
+   "gun": "1962-07-01",
+   "ulke": "Rwanda",
+   "kod": 517,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 5
+  },
+  {
+   "gun": "1963-09-15",
+   "ulke": "Sabah (North Borneo)",
+   "kod": 823,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1963-09-15",
+   "ulke": "Sarawak",
+   "kod": 824,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1963-09-16",
+   "ulke": "Malaysia",
+   "kod": 820,
+   "tur": "sinir-degisimi",
+   "fark_km2": 197441,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1964-01-21",
+   "ulke": "Federation of Rhodesia and Nyasaland",
+   "kod": 550,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1964-04-25",
+   "ulke": "Zanzibar",
+   "kod": 511,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 1
+  },
+  {
+   "gun": "1964-04-26",
+   "ulke": "Tanzania (Tanganyika)",
+   "kod": 510,
+   "tur": "sinir-degisimi",
+   "fark_km2": 2591,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 1
+  },
+  {
+   "gun": "1965-08-09",
+   "ulke": "Malaysia",
+   "kod": 820,
+   "tur": "sinir-degisimi",
+   "fark_km2": 545,
+   "madde_var": false,
+   "toprak_madde_var": false,
+   "n_madde": 0
+  },
+  {
+   "gun": "1967-06-09",
+   "ulke": "Gaza",
+   "kod": 6511,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1967-06-09",
+   "ulke": "West Bank",
+   "kod": 6631,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1967-06-10",
+   "ulke": "Egypt",
+   "kod": 651,
+   "tur": "sinir-degisimi",
+   "fark_km2": 60568,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1967-06-10",
+   "ulke": "Syria",
+   "kod": 652,
+   "tur": "sinir-degisimi",
+   "fark_km2": 1112,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1967-06-10",
+   "ulke": "Israel",
+   "kod": 666,
+   "tur": "sinir-degisimi",
+   "fark_km2": 67925,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1967-11-29",
+   "ulke": "Federation of South Arabia",
+   "kod": 6801,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1967-11-30",
+   "ulke": "Yemen, People's Republic of",
+   "kod": 680,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1969-09-16",
+   "ulke": "West Irian (Dutch New Guinea)",
+   "kod": 851,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 1
+  },
+  {
+   "gun": "1969-09-17",
+   "ulke": "Indonesia",
+   "kod": 850,
+   "tur": "sinir-degisimi",
+   "fark_km2": 410361,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 1
+  },
+  {
+   "gun": "1971-08-15",
+   "ulke": "Bahrain",
+   "kod": 692,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 3
+  },
+  {
+   "gun": "1971-12-16",
+   "ulke": "Pakistan",
+   "kod": 770,
+   "tur": "sinir-degisimi",
+   "fark_km2": 137848,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1971-12-16",
+   "ulke": "Bangladesh",
+   "kod": 771,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1975-04-30",
+   "ulke": "Vietnam, Republic of",
+   "kod": 817,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1975-05-01",
+   "ulke": "Vietnam, Democratic Republic of",
+   "kod": 816,
+   "tur": "sinir-degisimi",
+   "fark_km2": 168562,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1975-11-13",
+   "ulke": "Spanish Sahara",
+   "kod": 609,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 6
+  },
+  {
+   "gun": "1975-11-14",
+   "ulke": "Mauritania",
+   "kod": 435,
+   "tur": "sinir-degisimi",
+   "fark_km2": 97774,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 6
+  },
+  {
+   "gun": "1975-11-14",
+   "ulke": "Morocco",
+   "kod": 600,
+   "tur": "sinir-degisimi",
+   "fark_km2": 171193,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 6
+  },
+  {
+   "gun": "1976-07-17",
+   "ulke": "Indonesia",
+   "kod": 850,
+   "tur": "sinir-degisimi",
+   "fark_km2": 15025,
+   "madde_var": false,
+   "toprak_madde_var": false,
+   "n_madde": 0
+  },
+  {
+   "gun": "1979-05-26",
+   "ulke": "Egypt",
+   "kod": 651,
+   "tur": "sinir-degisimi",
+   "fark_km2": 60568,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 1
+  },
+  {
+   "gun": "1979-05-26",
+   "ulke": "Israel",
+   "kod": 666,
+   "tur": "sinir-degisimi",
+   "fark_km2": 60568,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 1
+  },
+  {
+   "gun": "1979-08-05",
+   "ulke": "Mauritania",
+   "kod": 435,
+   "tur": "sinir-degisimi",
+   "fark_km2": 97774,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1979-08-05",
+   "ulke": "Morocco",
+   "kod": 600,
+   "tur": "sinir-degisimi",
+   "fark_km2": 97774,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1990-05-21",
+   "ulke": "Yemen, People's Republic of",
+   "kod": 680,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1990-05-22",
+   "ulke": "Yemen (Arab Republic of Yemen)",
+   "kod": 678,
+   "tur": "sinir-degisimi",
+   "fark_km2": 287135,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 4
+  },
+  {
+   "gun": "1990-10-02",
+   "ulke": "German Democratic Republic",
+   "kod": 265,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1990-10-03",
+   "ulke": "German Federal Republic",
+   "kod": 260,
+   "tur": "sinir-degisimi",
+   "fark_km2": 109254,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 1
+  },
+  {
+   "gun": "1991-08-25",
+   "ulke": "Moldova",
+   "kod": 359,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 15
+  },
+  {
+   "gun": "1991-08-25",
+   "ulke": "Russia (Soviet Union)",
+   "kod": 365,
+   "tur": "sinir-degisimi",
+   "fark_km2": 241393,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 15
+  },
+  {
+   "gun": "1991-08-25",
+   "ulke": "Belarus (Byelorussia)",
+   "kod": 370,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 15
+  },
+  {
+   "gun": "1991-09-01",
+   "ulke": "Russia (Soviet Union)",
+   "kod": 365,
+   "tur": "sinir-degisimi",
+   "fark_km2": 646156,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 15
+  },
+  {
+   "gun": "1991-09-01",
+   "ulke": "Kyrgyz Republic",
+   "kod": 703,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 15
+  },
+  {
+   "gun": "1991-09-01",
+   "ulke": "Uzbekistan",
+   "kod": 704,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 15
+  },
+  {
+   "gun": "1991-09-06",
+   "ulke": "Russia (Soviet Union)",
+   "kod": 365,
+   "tur": "sinir-degisimi",
+   "fark_km2": 388192,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 15
+  },
+  {
+   "gun": "1991-09-06",
+   "ulke": "Estonia",
+   "kod": 366,
+   "tur": "sinir-degisimi",
+   "fark_km2": 3383,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 15
+  },
+  {
+   "gun": "1991-09-06",
+   "ulke": "Latvia",
+   "kod": 367,
+   "tur": "sinir-degisimi",
+   "fark_km2": 1472,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 15
+  },
+  {
+   "gun": "1991-09-06",
+   "ulke": "Lithuania",
+   "kod": 368,
+   "tur": "sinir-degisimi",
+   "fark_km2": 9166,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 15
+  },
+  {
+   "gun": "1991-09-06",
+   "ulke": "Georgia",
+   "kod": 372,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 15
+  },
+  {
+   "gun": "1991-09-06",
+   "ulke": "Tajikistan",
+   "kod": 702,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 15
+  },
+  {
+   "gun": "1991-10-27",
+   "ulke": "Russia (Soviet Union)",
+   "kod": 365,
+   "tur": "sinir-degisimi",
+   "fark_km2": 472248,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 5
+  },
+  {
+   "gun": "1991-10-27",
+   "ulke": "Turkmenistan",
+   "kod": 701,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 5
+  },
+  {
+   "gun": "1991-11-20",
+   "ulke": "Macedonia (FYROM/North Macedonia)",
+   "kod": 343,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 7
+  },
+  {
+   "gun": "1991-11-20",
+   "ulke": "Yugoslavia",
+   "kod": 345,
+   "tur": "sinir-degisimi",
+   "fark_km2": 25461,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 7
+  },
+  {
+   "gun": "1991-12-01",
+   "ulke": "Russia (Soviet Union)",
+   "kod": 365,
+   "tur": "sinir-degisimi",
+   "fark_km2": 598246,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 10
+  },
+  {
+   "gun": "1991-12-21",
+   "ulke": "Russia (Soviet Union)",
+   "kod": 365,
+   "tur": "sinir-degisimi",
+   "fark_km2": 2838795,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 8
+  },
+  {
+   "gun": "1991-12-26",
+   "ulke": "Ukraine",
+   "kod": 369,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 8
+  },
+  {
+   "gun": "1991-12-26",
+   "ulke": "Armenia",
+   "kod": 371,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 8
+  },
+  {
+   "gun": "1991-12-26",
+   "ulke": "Azerbaijan",
+   "kod": 373,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 8
+  },
+  {
+   "gun": "1991-12-26",
+   "ulke": "Kazakhstan",
+   "kod": 705,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 8
+  },
+  {
+   "gun": "1992-04-27",
+   "ulke": "Croatia",
+   "kod": 344,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1992-04-27",
+   "ulke": "Yugoslavia",
+   "kod": 345,
+   "tur": "sinir-degisimi",
+   "fark_km2": 127795,
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1992-04-27",
+   "ulke": "Bosnia-Herzegovina",
+   "kod": 346,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1992-04-27",
+   "ulke": "Slovenia",
+   "kod": 349,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1992-12-31",
+   "ulke": "Czechoslovakia",
+   "kod": 315,
+   "tur": "bitis",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1993-01-01",
+   "ulke": "Czech Republic",
+   "kod": 316,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1993-01-01",
+   "ulke": "Slovakia",
+   "kod": 317,
+   "tur": "olusum",
+   "madde_var": true,
+   "toprak_madde_var": true,
+   "n_madde": 2
+  },
+  {
+   "gun": "1993-05-24",
+   "ulke": "Ethiopia",
+   "kod": 530,
+   "tur": "sinir-degisimi",
+   "fark_km2": 120897,
+   "madde_var": false,
+   "toprak_madde_var": false,
+   "n_madde": 0
+  },
+  {
+   "gun": "2000-06-12",
+   "ulke": "Saudi Arabia",
+   "kod": 670,
+   "tur": "sinir-degisimi",
+   "fark_km2": 29860,
+   "madde_var": false,
+   "toprak_madde_var": false,
+   "n_madde": 0
+  },
+  {
+   "gun": "2000-06-12",
+   "ulke": "Yemen (Arab Republic of Yemen)",
+   "kod": 678,
+   "tur": "sinir-degisimi",
+   "fark_km2": 29860,
+   "madde_var": false,
+   "toprak_madde_var": false,
+   "n_madde": 0
+  }
+ ]
+}
