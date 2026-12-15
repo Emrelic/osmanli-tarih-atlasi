@@ -54,6 +54,16 @@ window.EKOKUMA_MAC1_DEVLET_1215 = [
   kesinlik:"tartismali",
   kaynak:"OKUNAN: H. C. Kay, Yaman, Its Early Mediaeval History (Londra 1892), ‘Notes’ bölümü, Not 102, s. 296-297 (archive.org yamanitsearlymed00umar, OCR tam metin). OKUNMADI: TDV ‘Turan Şah’/‘Zürey‘îler’, Ibn Khaldun, El-Hazrecî.",
   ic_not:"Atlas günü 1174-01-01 (yıl); Kay'ın 569 Şevval tarihi tabular hesapla miladî 1174 Mayıs ortasına düşer (kesin gün çevrilmedi; Jülyen kaynağı). Atlas yılı uyuşur, ‘ay’ ve ‘Zebîd-San‘a’ ayrımı kaynakta yoktur; San‘a fethi bu pasajda yok (okunmadı). Kay'ın notu Sultan Abdünnebî (Mehdîler) ile ilgilidir; Zürey‘îlerin kendi sonu (Aden'in alınışı, Zürey‘î çocukları) bu pasajdan dolaylı çıkar. Tek kaynak, çift teyit yok ⇒ yayin_adayi:false.",
+  yayin_adayi:false },
+
+{ id:"tartisma-turges-sulu-suikast-737-738-gibb", tur:"tartisma",
+  baslik:"Su-lu Kağan'ın ölümü: Hareze'deki yenilgiden sonra kendi komutanı onu öldürdü, ama hangi yıl?",
+  olay:["0737-12-29|Türgiş Su-lu Kağan kumandanı Külçur'un suikastıyla öldürüldü; Türgiş birliği bozuldu"],
+  kisa:"Gibb'e göre Hârizm sınırındaki Kharistan yenilgisi (Aralık 737) Türgişler'in çöküşünün işaretiydi; Su-lu'yu Baga Tarkhan (Kürsül) öldürdü, Çin kayıtları ise suikastı 738'e koyar.",
+  metin:"Gibb'in anlatımında Su-lu'nun şahsî itibarına bağlı Türgiş gücü, Kharistan savaşından sonra çözüldü. Maveraünnehir ve Tohâristân beyleri Su-lu'ya Nevâkat'a dönerken hâlâ saygı gösterdi, ama ülkesinde Çinlilerin uzun süredir körüklediği çekişmeler patladı: Su-lu, Baga Tarkhan (Arap kaynaklarında Kürsül) tarafından öldürüldü, krallık dağıldı ve ‘Türkler birbirlerine saldırmaya başladı’. Kürsül'ün Çin destekli grubu Suyab'da 739'da hanlığa son vurdu; Gibb, Türgişlerle birlikte batı Asya'daki son büyük Türk konfederasyonunun iki yüzyıldan fazla bir süre için ortadan kalktığını yazar. Gibb ayrıca Çin kayıtlarındaki suikast tarihinin (738), Taberî'nin Aralık 737 Kharistan tarihiyle uyumlu olduğunu belirtir.",
+  kesinlik:"tartismali",
+  kaynak:"OKUNAN: H. A. R. Gibb, The Arab Conquests in Central Asia (Londra 1923), ‘The Turkish Counterstroke’ bölümü sonu, s. 82-90 ve notlar 21, 24, 25 (archive.org arabconquestsinc002734mbp, OCR tam metin). OKUNMADI: TDV ‘Türgişler’, Taberî, Çin kaynakları (Chavannes).",
+  ic_not:"Atlas 0737-12-29 gününü ‘suikast’ olarak yazar; Gibb Aralık 737'yi Kharistan savaşına bağlar, suikast için Çin kayıtlarındaki 738'i verir ve günü vermez ⇒ atlasın suikast günü bu kaynakta doğrulanmadı (yıl ve gün çelişir); ÇELİŞKİ-DEFTERİ Ç43. 1923 tarihli eski bir çalışma (sonraki Türgiş araştırmaları: Beckwith, Golden okunmadı). Tek kaynak, çift teyit yok ⇒ yayin_adayi:false.",
   yayin_adayi:false }
 
 ];
