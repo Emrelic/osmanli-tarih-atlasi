@@ -14280,7 +14280,11 @@ var _EKOKUMA_DOSYA_ADLARI = [
   "ekokuma_seyahat_1215", "ekokuma_kabile_1215", "ekokuma_kavram_lab_1215",
   "ekokuma_tartisma_1215", "ekokuma_kavram_lab_1215b",
   // UMIT tartışma meseleleri (15 Aralık 2026): Osmanlı 2. parti, Bizans, İran, komşu devletler — hepsi gizli.
-  "ekokuma_tartisma_1215b", "ekokuma_bizans_1215", "ekokuma_iran_1215", "ekokuma_komsu_1215"
+  "ekokuma_tartisma_1215b", "ekokuma_bizans_1215", "ekokuma_iran_1215", "ekokuma_komsu_1215",
+  // 16 Aralık 2026 (KASA 1215j): UMIT tartışma f/g/h/i (Osmanlı 3. parti, Akdeniz, Batı Avrupa, Roma),
+  // LAB kavram 3. parti ve LAB Bizans tartışma kartları — hepsi gizli.
+  "ekokuma_tartisma_1215f", "ekokuma_tartisma_1215g", "ekokuma_tartisma_1215h", "ekokuma_tartisma_1215i",
+  "ekokuma_kavram_lab_1215c", "ekokuma_bizans_lab_1215"
 ];
 // 🔴🔴 13 Eylül 2026 — SONSUZ ÖZ-ÖZYİNELEME (D029, canlı tarayıcıda
 // yakalandı, "Maximum call stack size exceeded"). ESKİ HÂLİ: `deneniyor`
