@@ -59,6 +59,15 @@ başka `d_sinirlar*.js` hattıyla örtüşen pencere kırpılır (çift kayıt y
   sınırları, Libya, Kamerun…) · 19 iki ülkenin lisansı da uygun değil (ODbL/SA) · 22 sınır kesitten bugüne değişmiş
   (Hindistan-Pakistan, Kore, İsrail komşuları) · 4 ince veri yok / ortak sınır yok.
   Antlaşma tahdit metinleri bu turda okunmadı.
+- **Kısmi hat turu** (`harita_kesit_hat.py --kismi`, 15.12): eşiği aşan çiftlerde NE hattı 500 m'de bir örneklendi;
+  bir nokta CShapes kesit sınırına ≤5 km **ve** iki ülkenin geoBoundaries sınırına ≤eşik ise geçer; ≥10 km ardışık
+  geçen kesimler ayrı kayıt (`<id>-kN`, notta "KISMI HAT") olarak yazıldı, kalan kesimler borçta.
+  Sonuç: **567 parça, ~22.100 km** (1950: 486, 1938: 81); 102 satırın 57'si kendi kesitinde parçalı, 18'i öteki
+  kesitin parçalarıyla örtülü, **27'si parçasız** (TSV'de yeni sütunlar `kismi_parca`, `kismi_km`, `kismi_pay`).
+  Eski 112 kayıt aynen korundu (kimlik ve içerik farkı 0; Kamerun-Fransa çiftinin kimlik çakışması giderildi).
+  Taraf sınamasında yanlış veren **12 parça çıkarıldı**: 1938 Türkiye-Suriye Hatay kesimi (k5-k9 + Kobani k3;
+  geoBoundaries bugünkü sınırı çiziyor, 1938'de Hatay Fransız mandasında), Moyale (Kenya-Habeşistan 1938/1950),
+  Çanad (Macaristan-Romanya), Leticia, Moloundou. Bütünlük (16 dosya, 1550 hat): tekrar 0, ters/sıfır dönem 0.
 - **`index.html`e `<script>` satırı EKLENMEDİ:** motor `MOTOR_SINIR_KISIT` hat girdisini index.html'den okur;
   bağlama KASA/koşu kararı (B-HAVVA-1215-5).
 - Léva'nın kendi 1945 dönüş günü ve Chaco'da 1932-1935 fiilî Paraguay işgali (`isg:`) okunmadı.
