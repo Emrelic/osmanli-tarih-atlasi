@@ -74,6 +74,47 @@ Eksik olayların türü: 89 sınır değişimi, 55 oluşum, 7 bitiş.
   - Kamerun 1912-03-30
   - Mali 1919-03-01
 
+## İkinci ölçüm: eşleme düzeltmesinden sonra (15.12, TSV bu ölçümdür)
+`arac/cshapes_eslesme.py` güncellendi; MAC dalındaki kopyanın üstüne HAVVA eki yapıldı. Değişiklikler:
+- `OVR_EK`: 27 kod. Kıbrıs (352) eski YAKIN adayının (Lübnan/İsrail/Suriye) yerine Kıbrıs künyelerine bağlandı. BOS kodlar atlastaki künyelere bağlandı: Gambiya, FBA, Dahomey, Moritanya, Togo, Kamerun, Kenya, Zengibar, Eritre, Nyasaland, Kap, Beçuanaland, Madagaskar, İspanyol Sahrası, Cezayir, Trablusgarp/İtalyan Libyası, Mezopotamya, Mısır, Qing, Kamboç, Laos ve öteki BOS kodlar.
+- **Künye geri dönüşü:** OVR'deki ad bir künye kimliğiyse ve harita anahtarı (dnm) yoksa etkinlik künyenin ömründen okunur (durum `ELLE-KUNYE`). Künye sütununa anahtarın kendisi de yazılır; sömürge künyelerinde bu sütun önceden boş kalıyordu.
+- Künye ve BOYALAR yazılmadı.
+
+Sonuç (`denetim/HARITA-CSHAPES-ESLEME-1215.tsv` yeniden üretildi; eşleme 710 kayıt: ELLE 450, ELLE-KUNYE 37, OTO 78, YAKIN 66, BOS 62, OSMANLI 6):
+
+| Dilim | Olay | Eksik | Hat yok | Künye yok | Madde yok |
+|---|---|---|---|---|---|
+| 1886-1895 | 46 | 39 | 38 | 10 (+1 gün farkı) | 5 |
+| 1896-1905 | 50 | 37 | 35 | 9 | 3 |
+| 1906-1913 | 46 | 30 | 30 | 4 | 0 |
+| 1914-1920 | 75 | 40 | 40 | 10 | 0 |
+| **Toplam** | **217** | **146** | **143** | **33 (+1)** | **8** |
+
+- Künye eksiği 56'dan 34'e indi.
+- Kaynak sınıfı: açık 107, Chrome 25 (`denetim/HARITA-D9-D12-CHROME-1215.md`), belirsiz 14.
+- **Hâlâ künyesiz 34 olay.** Atlasta anahtar ya da o gün canlı künye yok; künye ve BOYALAR yazmak motor tuzu olduğundan yazılmadı (B-HAVVA-1215-9):
+  - **Atlasta anahtar hiç yok:**
+    - Kenya 1888-1891 (IBEA)
+    - Fransız Kongosu 1886-1906
+    - Fildişi 1889-1902
+    - Benin 1895-1898
+    - Solomon, Fransız Polinezyası, Alman Yeni Ginesi
+    - İngiliz Kamerunu 1919
+    - Ürdün 1920-04 (OETA Doğu)
+    - Tanganika 1920 (İngiliz mandası)
+    - Kamboç 1904-1907 (Fransız himayesi)
+  - **Anahtar var ama harita dönemi ya da künye günü CShapes'ten >60 gün sonra:**
+    - FBA 1895-1904
+    - Güney Rodezya 1889
+    - Gine 1894
+    - Uganda 1894
+    - Kenya 1894
+    - Çad 1900
+    - Orta Afrika ve Kongo 1906
+    - Güney Afrika 1910
+    - Danzig 1919
+    - Suriye, Lübnan ve Filistin 1920-04-26
+
 ## Ölçülemeyen / sınır
 - Öteki dallardaki hatlar sayılmadı: EMRELIC D2-D5, UMIT, `claude/harita-dalga1-*`. Bunlar main'e inince ölçüm yeniden koşturulmalıdır (betik aynı).
 - Olay dosyası yalnız CShapes ülkesini veriyor, komşuyu vermiyor. "Hat kırılması" bu yüzden ülkenin herhangi bir hattında aranıyor. Komşu çifte göre ölçüm, olay geometrisinin farkı (CShapes) ile yapılabilir; bu turda yapılmadı.

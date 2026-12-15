@@ -67,6 +67,22 @@ OVR = {
     850: ['hollanda-dogu-hint', 'endonezya-cumhuriyeti'], 860: ['endonezya-dogu-timor'], 900: ['avustralya'], 910: ['papua-yeni-gine'],
     920: ['yeni-zelanda'], 950: ['fiji-kolonisi', 'fiji'], 640: ['tbmm-turkiye'],
 }
+# HAVVA 15.12 (MACAIR emri, Dalga 9-12 kapsama B-HAVVA-1215-8): 1886-1920 BOS eslemeleri ve Kibris duzeltmesi.
+# Degerler atlas KUNYE id'leridir (cogu somurge kunyesinde harita=metropol, kendi dnm anahtari yok);
+# main() bunlar icin etkinligi kunyenin f/t omrunden okur (durum ELLE-KUNYE). Kunye/BOYALAR yazilmadi.
+OVR_EK = {
+    352: ['kibris-ingiliz', 'kibris-ingiliz-kolonisi', 'kibris-cumhuriyeti', 'kktc', 'kibris-turk-federe-devleti'],  # YAKIN Lubnan/Israil hatasi
+    420: ['gambiya-kolonisi', 'ingiliz-gambiya'], 430: ['fransiz-bati-afrika'], 434: ['dahomey', 'fransiz-bati-afrika'],
+    435: ['moritanya-emirlikleri', 'fransiz-bati-afrika'], 437: ['fransiz-bati-afrika'], 460: ['alman-togo'],
+    470: ['alman-kamerun'], 484: ['fransiz-ekvator-afrikasi'], 501: ['ingiliz-kenya-kolonisi'], 510: ['alman-dogu-afrikasi'],
+    511: ['umman-zengibar'], 531: ['italyan-eritre'], 553: ['ingiliz-nyasaland'], 561: ['cape-ingiliz'],
+    571: ['ingiliz-becuanaland'], 580: ['merina', 'madagaskar-fransiz'], 610: ['ispanyol-sahra'], 615: ['cezayir-fransiz'],
+    620: ['trablusgarp-ocagi', 'italyan-libya'], 645: ['ingiliz-mezopotamya-idaresi'], 651: ['misir-kavalali', 'misir-sultanligi'],
+    710: ['qing-hanedani'], 811: ['kamboc-kralligi'], 812: ['laos-kralliklari', 'fransiz-cinhindi'],
+}
+YERINE = {352}  # bu kodlarda OVR_EK eski listenin yerine gecer (eski aday yanlis)
+for _gw, _ek in OVR_EK.items():
+    OVR[_gw] = list(dict.fromkeys((_ek if _gw in YERINE else OVR.get(_gw, []) + _ek)))
 OSMANLI_GW = {640}  # 1886-1920 Osmanli cekirdegi: DEVLET_HARITA disi (ana oyun)
 
 
@@ -139,8 +155,18 @@ def main():
             else:
                 durum = 'YAKIN'
         skor = []
+        kid = {u['id']: u for u in kun}
         for k in izin:
             dn = atl.get(k)
+            if not dn and k in kid:
+                # kunye geri donusu: harita anahtari olmayan (somurge) kunye; etkinlik kunye omrunden
+                u = kid[k]
+                n = sum(1 for gn in gunler if u['f'] <= gn and (not u.get('t') or gn < u['t']))
+                if n:
+                    skor.append((-n, 1e8, k))
+                    if durum == 'ELLE':
+                        durum = 'ELLE-KUNYE'
+                continue
             if not dn:
                 continue
             n = sum(1 for gn in gunler if any(f <= gn < t for f, t, _, _ in dn))
@@ -158,7 +184,7 @@ def main():
             kk = []
             for k in tum:
                 for u in kun:
-                    if (u.get('harita') or u['id']) == k and u['f'] < r['t'] and (not u.get('t') or u['t'] > r['f']):
+                    if ((u.get('harita') or u['id']) == k or u['id'] == k) and u['f'] < r['t'] and (not u.get('t') or u['t'] > r['f']):
                         kk.append(u['id'])
             r['kunye'] = '|'.join(dict.fromkeys(kk))
         sayac[r['durum']] = sayac.get(r['durum'], 0) + 1
