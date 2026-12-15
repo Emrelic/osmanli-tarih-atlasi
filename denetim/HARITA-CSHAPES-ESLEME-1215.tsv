@@ -1,0 +1,711 @@
+gwcode	cshapes_ad	baslangic	bitis	durum	atlas_harita_anahtari(ana|diger)	atlas_kunye_idleri
+2	United States of America	1886-01-01	1959-01-02	ELLE	abd	abd|filipin-commonwealth|amerikan-samoasi|pasifik-adalari-vesayet-toprak|puerto-riko|amerikan-filipinleri
+2	United States of America	1959-01-03	1959-08-20	ELLE	abd	abd|amerikan-samoasi|pasifik-adalari-vesayet-toprak|puerto-riko
+2	United States of America	1959-08-21	2019-12-31	ELLE	abd	abd|amerikan-samoasi|pasifik-adalari-vesayet-toprak|puerto-riko
+3	Alaska	1886-01-01	1959-01-02	ELLE	abd	abd|filipin-commonwealth|amerikan-samoasi|pasifik-adalari-vesayet-toprak|puerto-riko|amerikan-filipinleri
+4	Hawaii	1898-07-06	1959-08-20	ELLE	abd|hawaii-kralligi	abd|filipin-commonwealth|amerikan-samoasi|pasifik-adalari-vesayet-toprak|puerto-riko|amerikan-filipinleri|hawaii-cumhuriyeti
+6	Puerto Rico	1886-01-01	1898-12-09	ELLE	danimarka-bati-hint|abd	danimarka-bati-hint|abd
+6	Puerto Rico	1898-12-10	2019-12-31	ELLE	abd|danimarka-bati-hint	abd|filipin-commonwealth|amerikan-samoasi|pasifik-adalari-vesayet-toprak|puerto-riko|amerikan-filipinleri|danimarka-bati-hint
+20	Canada	1886-01-01	1948-07-21	ELLE	kanada	kanada
+20	Canada	1948-07-22	2019-12-31	ELLE	kanada	kanada
+21	Newfoundland	1886-01-01	1948-07-21	ELLE	newfoundland-dominyonu|newfoundland-komisyon-hukumeti	newfoundland-dominyonu|newfoundland-komisyon-hukumeti
+31	Bahamas	1886-01-01	1973-07-09	ELLE	bahama-ingiliz	bahama-ingiliz
+31	Bahamas	1973-07-10	2019-12-31	ELLE	bahamalar	bahamalar
+40	Cuba	1886-01-01	1898-12-09	ELLE	kuba	kuba
+40	Cuba	1898-12-10	1902-05-19	ELLE	kuba	kuba
+40	Cuba	1902-05-20	2019-12-31	ELLE	kuba-cumhuriyeti	kuba-cumhuriyeti
+41	Haiti	1886-01-01	1915-07-04	OTO	haiti|dominik-cumhuriyeti	haiti|dominik-cumhuriyeti
+41	Haiti	1915-07-05	1934-08-14	OTO	haiti|dominik-cumhuriyeti	haiti|dominik-cumhuriyeti
+41	Haiti	1934-08-15	2019-12-31	OTO	haiti|dominik-cumhuriyeti|jamaika	haiti|dominik-cumhuriyeti|jamaika
+42	Dominican Republic	1886-01-01	2019-12-31	OTO	dominik-cumhuriyeti|haiti|danimarka-bati-hint	dominik-cumhuriyeti|haiti|danimarka-bati-hint
+51	Jamaica	1886-01-01	1962-08-05	YAKIN	haiti|kuba-cumhuriyeti	haiti|kuba-cumhuriyeti
+51	Jamaica	1962-08-06	2019-12-31	OTO	jamaika|kuba-cumhuriyeti|haiti	jamaika|kuba-cumhuriyeti|haiti
+52	Trinidad and Tobago	1886-01-01	1962-08-30	ELLE	trinidad-tobago-ingiliz	trinidad-tobago-ingiliz
+52	Trinidad and Tobago	1962-08-31	2019-12-31	ELLE	trinidad-tobago	trinidad-tobago
+53	Barbados	1886-01-01	1966-11-29	BOS		
+53	Barbados	1966-11-30	2019-12-31	ELLE	barbados	barbados
+65	Guadeloupe	1886-01-01	2019-12-31	YAKIN	guadeloupe|dominika|antigua-barbuda	guadeloupe|dominika|antigua-barbuda
+66	Martinique	1886-01-01	2019-12-31	OTO	martinik|saint-lucia|dominika	martinik|saint-lucia|dominika
+70	Mexico	1886-01-01	2019-12-31	YAKIN	meksika	meksika
+80	Belize	1886-01-01	1970-08-02	YAKIN	guatemala|honduras-cumhuriyeti|el-salvador-cumhuriyeti	guatemala|honduras-cumhuriyeti|el-salvador-cumhuriyeti
+80	Belize	1970-08-03	1981-09-20	YAKIN	guatemala|honduras-cumhuriyeti|el-salvador-cumhuriyeti	guatemala|honduras-cumhuriyeti|el-salvador-cumhuriyeti
+80	Belize	1981-09-21	2019-12-31	OTO	belize|guatemala|honduras-cumhuriyeti	belize|guatemala|honduras-cumhuriyeti
+90	Guatemala	1886-01-01	2019-12-31	YAKIN	guatemala|el-salvador-cumhuriyeti|honduras-cumhuriyeti	guatemala|el-salvador-cumhuriyeti|honduras-cumhuriyeti
+91	Honduras	1886-01-01	2019-12-31	OTO	honduras-cumhuriyeti|el-salvador-cumhuriyeti|nikaragua-cumhuriyeti	honduras-cumhuriyeti|el-salvador-cumhuriyeti|nikaragua-cumhuriyeti
+92	El Salvador	1886-01-01	2019-12-31	OTO	el-salvador-cumhuriyeti|honduras-cumhuriyeti|guatemala	el-salvador-cumhuriyeti|honduras-cumhuriyeti|guatemala
+93	Nicaragua	1886-01-01	2019-12-31	OTO	nikaragua-cumhuriyeti|honduras-cumhuriyeti|kosta-rika-cumhuriyeti	nikaragua-cumhuriyeti|honduras-cumhuriyeti|kosta-rika-cumhuriyeti
+94	Costa Rica	1886-01-01	2019-12-31	OTO	kosta-rika-cumhuriyeti|nikaragua-cumhuriyeti|panama-cumhuriyeti	kosta-rika-cumhuriyeti|nikaragua-cumhuriyeti|panama-cumhuriyeti
+95	Panama	1903-11-03	2019-12-31	OTO	panama-cumhuriyeti|kosta-rika-cumhuriyeti|panama-kanali-bolgesi	panama-cumhuriyeti|kosta-rika-cumhuriyeti|panama-kanali-bolgesi
+100	Colombia	1886-01-01	1903-11-02	OTO	kolombiya-cumhuriyeti	kolombiya-cumhuriyeti
+100	Colombia	1903-11-03	1922-03-23	OTO	kolombiya-cumhuriyeti	kolombiya-cumhuriyeti
+100	Colombia	1922-03-24	2019-12-31	OTO	kolombiya-cumhuriyeti	kolombiya-cumhuriyeti
+101	Venezuela	1886-01-01	2019-12-31	OTO	venezuela-cumhuriyeti|aruba-ozerk|grenada	venezuela-cumhuriyeti|aruba-ozerk|grenada
+110	Guyana	1886-01-01	1966-05-25	ELLE	ingiliz-guyanasi	ingiliz-guyanasi
+110	Guyana	1966-05-26	2019-12-31	ELLE	guyana	guyana
+115	Surinam	1886-01-01	1954-12-14	ELLE	hollanda-guyanasi	hollanda-guyanasi
+115	Surinam	1954-12-15	1975-11-24	ELLE	hollanda-guyanasi	hollanda-guyanasi
+115	Surinam	1975-11-25	2019-12-31	ELLE	surinam	surinam
+120	French Guyana	1886-01-01	1930-07-05	OTO	fransiz-guyanasi|oyana-trio-halklari|hollanda-guyanasi	fransiz-guyanasi|oyana-trio-halklari|hollanda-guyanasi
+120	French Guyana	1930-07-06	1946-03-18	OTO	fransiz-guyanasi|hollanda-guyanasi|oyana-trio-halklari	fransiz-guyanasi|hollanda-guyanasi|oyana-trio-halklari
+120	French Guyana	1946-03-19	2019-12-31	OTO	fransiz-guyanasi|hollanda-guyanasi|surinam	fransiz-guyanasi|hollanda-guyanasi|surinam
+130	Ecuador	1886-01-01	1942-01-28	OTO	ekvador-cumhuriyeti	ekvador-cumhuriyeti
+130	Ecuador	1942-01-29	2019-12-31	OTO	ekvador-cumhuriyeti	ekvador-cumhuriyeti
+135	Peru	1886-01-01	1909-07-08	YAKIN	peru-cumhuriyeti	peru-cumhuriyeti
+135	Peru	1909-07-09	1922-03-23	YAKIN	peru-cumhuriyeti	peru-cumhuriyeti
+135	Peru	1922-03-24	1942-01-28	YAKIN	peru-cumhuriyeti	peru-cumhuriyeti
+135	Peru	1942-01-29	2019-12-31	YAKIN	peru-cumhuriyeti	peru-cumhuriyeti
+140	Brazil	1886-01-01	1903-11-16	ELLE	brezilya-cumhuriyeti|brezilya-imparatorlugu	brezilya-cumhuriyeti|brezilya-imparatorlugu
+140	Brazil	1903-11-17	1909-07-08	ELLE	brezilya-cumhuriyeti	brezilya-cumhuriyeti
+140	Brazil	1909-07-09	1960-04-20	ELLE	brezilya-cumhuriyeti	brezilya-cumhuriyeti
+140	Brazil	1960-04-21	2019-12-31	ELLE	brezilya-cumhuriyeti	brezilya-cumhuriyeti
+145	Bolivia	1886-01-01	1903-11-16	YAKIN	bolivya-cumhuriyeti	bolivya-cumhuriyeti
+145	Bolivia	1903-11-17	1909-07-08	YAKIN	bolivya-cumhuriyeti	bolivya-cumhuriyeti
+145	Bolivia	1909-07-09	1938-07-20	YAKIN	bolivya-cumhuriyeti	bolivya-cumhuriyeti
+145	Bolivia	1938-07-21	2019-12-31	YAKIN	bolivya-cumhuriyeti	bolivya-cumhuriyeti
+150	Paraguay	1886-01-01	1938-07-20	OTO	paraguay-cumhuriyeti	paraguay-cumhuriyeti
+150	Paraguay	1938-07-21	2019-12-31	OTO	paraguay-cumhuriyeti	paraguay-cumhuriyeti
+155	Chile	1886-01-01	1899-03-23	ELLE	sili-cumhuriyeti	sili-cumhuriyeti
+155	Chile	1899-03-24	1902-11-19	ELLE	sili-cumhuriyeti	sili-cumhuriyeti
+155	Chile	1902-11-20	2019-12-31	ELLE	sili-cumhuriyeti	sili-cumhuriyeti
+160	Argentina	1886-01-01	1899-03-23	ELLE	arjantin-cumhuriyeti	arjantin-cumhuriyeti
+160	Argentina	1899-03-24	1902-11-19	ELLE	arjantin-cumhuriyeti	arjantin-cumhuriyeti
+160	Argentina	1902-11-20	2019-12-31	ELLE	arjantin-cumhuriyeti	arjantin-cumhuriyeti
+165	Uruguay	1886-01-01	2019-12-31	OTO	uruguay-cumhuriyeti	uruguay-cumhuriyeti
+200	United Kingdom	1886-01-01	1921-12-05	ELLE	ingiltere	ingiltere|yeni-guney-galler|van-diemens-land|bati-avustralya|guney-avustralya|viktorya-kolonisi|queensland|kuzey-bolgesi-sa|guneybati-afrika-mandasi|ingiliz-nijerya|ingiliz-becuanaland|ingiliz-kenya-kolonisi|ingiliz-guney-rodezya|ingiliz-altin-kiyisi|ingiliz-kuzey-rodezya|ingiliz-nyasaland|ingiliz-siyera-leon|weihaiwei-ingiliz
+200	United Kingdom	1921-12-06	2019-12-31	ELLE	ingiltere	ingiltere|guneybati-afrika-mandasi|ingiliz-tanganika-mandasi|ingiliz-nijerya|ingiliz-becuanaland|ingiliz-kenya-kolonisi|ingiliz-guney-rodezya|ingiliz-altin-kiyisi|ingiliz-kuzey-rodezya|ingiliz-nyasaland|ingiliz-siyera-leon|weihaiwei-ingiliz
+205	Ireland	1921-12-06	2019-12-31	ELLE	irlanda-serbest-devlet	irlanda-serbest-devlet|irlanda-cumhuriyeti
+210	Netherlands	1886-01-01	2019-12-31	OTO	hollanda|belcika|almanya-federal-cumhuriyeti-bati	hollanda|belcika|ruanda-urundi-mandasi|belcika-kongo|almanya-federal-cumhuriyeti-bati
+211	Belgium	1886-01-01	2019-12-31	OTO	belcika|hollanda|luksemburg	belcika|ruanda-urundi-mandasi|belcika-kongo|hollanda|luksemburg
+212	Luxembourg	1886-01-01	2019-12-31	YAKIN	belcika|luksemburg|luksemburg-hollanda-birligi	belcika|ruanda-urundi-mandasi|belcika-kongo|luksemburg|luksemburg-hollanda-birligi
+220	France	1886-01-01	1919-06-27	ELLE	fransa-cumhuriyet	fransa-cumhuriyet|cezayir-fransiz|fransiz-bati-afrika|fransiz-ekvator-afrikasi
+220	France	1919-06-28	2019-12-31	ELLE	fransa-cumhuriyet	fransa-cumhuriyet|cezayir-fransiz|fransiz-kamerun-mandasi|fransiz-bati-afrika|fransiz-ekvator-afrikasi
+225	Switzerland	1886-01-01	2019-12-31	OTO	isvicre|liechtenstein|wurttemberg	isvicre|liechtenstein|wurttemberg
+230	Spain	1886-01-01	2019-12-31	OTO	ispanya|portekiz|andorra	ispanya|ispanya-cumhuriyet-2|ispanyol-sahra|portekiz|portekiz-mozambik|portekiz-angola|portekiz-gine|portekiz-cumhuriyet|makao-portekiz|portekiz-hindistani-goa|portekiz-timor|andorra
+235	Portugal	1886-01-01	2019-12-31	OTO	portekiz|ispanya	portekiz|portekiz-mozambik|portekiz-angola|portekiz-gine|portekiz-cumhuriyet|makao-portekiz|portekiz-hindistani-goa|portekiz-timor|ispanya|ispanya-cumhuriyet-2|ispanyol-sahra
+255	Germany (Prussia)	1886-01-01	1919-06-27	ELLE	almanya	almanya
+255	Germany (Prussia)	1919-06-28	1920-02-09	ELLE	almanya	almanya
+255	Germany (Prussia)	1920-02-10	1938-09-29	ELLE	almanya	almanya
+255	Germany (Prussia)	1938-09-30	1945-05-07	ELLE	almanya	almanya
+260	German Federal Republic	1945-05-08	1949-09-20	ELLE	almanya-federal-cumhuriyeti-bati	almanya-federal-cumhuriyeti-bati
+260	German Federal Republic	1949-09-21	1990-10-02	ELLE	almanya-federal-cumhuriyeti-bati	almanya-federal-cumhuriyeti-bati
+260	German Federal Republic	1990-10-03	2019-12-31	ELLE	almanya-birlesik	almanya-birlesik
+265	German Democratic Republic	1945-05-08	1949-10-04	BOS		
+265	German Democratic Republic	1949-10-05	1990-10-02	ELLE	almanya-demokratik-cumhuriyeti	almanya-demokratik-cumhuriyeti
+290	Poland	1918-11-11	1919-06-27	ELLE	polonya	polonya
+290	Poland	1919-06-28	1919-09-09	ELLE	polonya	polonya
+290	Poland	1919-09-10	1920-10-06	ELLE	polonya	polonya
+290	Poland	1920-10-07	1921-03-17	ELLE	polonya	polonya
+290	Poland	1921-03-18	1945-05-07	ELLE	polonya	polonya|polonya-halk|polonya-genel-hukumeti
+290	Poland	1945-05-08	2019-12-31	ELLE	polonya	polonya-halk|polonya-iii-cumhuriyet
+291	Danzig	1919-06-28	1938-08-31	ELLE	danzig-serbest-sehri	danzig-serbest-sehri
+300	Austria-Hungary	1886-01-01	1908-10-06	ELLE	avusturya|macaristan-habsburg	habsburg
+300	Austria-Hungary	1908-10-07	1918-11-02	ELLE	avusturya|macaristan-habsburg	habsburg
+305	Austria	1918-11-03	1919-09-09	ELLE	avusturya|avusturya-cumhuriyet	habsburg|avusturya-cumhuriyet
+305	Austria	1919-09-10	2019-12-31	ELLE	avusturya-ikinci-cumhuriyet|avusturya-cumhuriyet	avusturya-cumhuriyet|avusturya-ikinci-cumhuriyet
+310	Hungary	1918-11-03	1918-11-30	ELLE	macaristan-naiplik|macaristan-habsburg	
+310	Hungary	1918-12-01	1919-09-09	ELLE	macaristan-naiplik	
+310	Hungary	1919-09-10	1920-06-03	ELLE	macaristan-naiplik	
+310	Hungary	1920-06-04	1938-11-01	ELLE	macaristan-naiplik	
+310	Hungary	1938-11-02	1947-02-09	ELLE	macaristan-naiplik	macaristan-halk
+310	Hungary	1947-02-10	2019-12-31	ELLE	macaristan-naiplik	macaristan-halk|macaristan-cumhuriyeti
+315	Czechoslovakia	1918-11-11	1938-09-29	ELLE	cekoslovakya	cekoslovakya
+315	Czechoslovakia	1938-09-30	1938-11-01	ELLE	cekoslovakya	cekoslovakya
+315	Czechoslovakia	1938-11-02	1945-05-07	ELLE	bohemya-moravya-protektorasi|cekoslovakya	cekoslovakya|bohemya-moravya-protektorasi
+315	Czechoslovakia	1945-05-08	1947-02-09	ELLE	cekoslovakya	cekoslovakya|bohemya-moravya-protektorasi
+315	Czechoslovakia	1947-02-10	1992-12-31	ELLE	cekoslovakya	cekoslovakya
+316	Czech Republic	1993-01-01	2019-12-31	ELLE	cekya	cekya
+317	Slovakia	1993-01-01	2019-12-31	ELLE	slovakya	slovakya
+325	Italy/Sardinia	1886-01-01	1919-09-09	ELLE	italya	oniki-ada-italyan|italya
+325	Italy/Sardinia	1919-09-10	2019-12-31	ELLE	italya	oniki-ada-italyan|italya|italyan-dogu-afrikasi|italya-cumhuriyeti
+338	Malta	1886-01-01	1964-09-20	YAKIN	tunus-beyligi-fransiz|tunus	tunus-beyligi-fransiz|tunus
+338	Malta	1964-09-21	2019-12-31	OTO	malta|tunus	malta|tunus
+339	Albania	1913-01-01	1914-03-06	ELLE	arnavutluk-bagimsiz	
+339	Albania	1914-03-07	1920-02-10	ELLE	arnavutluk-bagimsiz	
+339	Albania	1920-02-11	2019-12-31	ELLE	arnavutluk|arnavutluk-halk-cumhuriyeti|arnavutluk-bagimsiz	arnavutluk-bagimsiz|arnavutluk-halk-cumhuriyeti|arnavutluk-cumhuriyeti|arnavutluk-italyan-koruma|arnavutluk-alman-himayesi
+340	Serbia	1886-01-01	1913-08-09	ELLE	sirbistan-kralligi	
+340	Serbia	1913-08-10	1915-10-01	ELLE	sirbistan-kralligi	
+340	Serbia	1915-10-02	1918-11-30	ELLE	sirbistan-kralligi	
+340	Serbia	2006-06-06	2008-02-16	ATLAS-DISI		
+340	Serbia	2008-02-17	2019-12-31	ATLAS-DISI		
+341	Montenegro	1886-01-01	1913-08-09	YAKIN	karadag|bosna-isgal|arnavutluk-bagimsiz	karadag|bosna-isgal
+341	Montenegro	1913-08-10	1915-07-01	OTO	karadag|arnavutluk-bagimsiz|sirbistan-kralligi	karadag
+341	Montenegro	1915-07-02	1918-11-30	OTO	arnavutluk-bagimsiz|avusturya|karadag	habsburg|karadag
+341	Montenegro	2006-06-12	2019-12-31	ATLAS-DISI		
+343	Macedonia (FYROM/North Macedonia)	1991-11-20	2019-12-31	YAKIN	makedonya|arnavutluk|unmik-kosova	makedonya|arnavutluk-cumhuriyeti|unmik-kosova
+344	Croatia	1992-04-27	2019-12-31	YAKIN	slovenya|hirvatistan|sirp-krajina-cumhuriyeti	slovenya|hirvatistan|sirp-krajina-cumhuriyeti
+345	Yugoslavia	1918-12-01	1919-09-09	ELLE	yugoslavya	yugoslavya
+345	Yugoslavia	1919-09-10	1920-06-03	ELLE	yugoslavya	yugoslavya
+345	Yugoslavia	1920-06-04	1991-11-19	ELLE	yugoslavya	yugoslavya|yugoslavya-federal
+345	Yugoslavia	1991-11-20	1992-04-26	ELLE	yugoslavya	yugoslavya-federal
+345	Yugoslavia	1992-04-27	2006-06-02	ELLE	yugoslavya	yugoslavya-federal-cumhuriyeti
+346	Bosnia-Herzegovina	1992-04-27	2019-12-31	OTO	bosna-hersek|herzeg-bosna|bosna-sirp-cumhuriyeti	bosna-hersek|herzeg-bosna|bosna-sirp-cumhuriyeti
+347	Kosovo	2008-02-20	2019-12-31	ATLAS-DISI		
+349	Slovenia	1992-04-27	2019-12-31	OTO	slovenya|hirvatistan|avusturya-ikinci-cumhuriyet	slovenya|hirvatistan
+350	Greece	1886-01-01	1913-08-09	OTO	yunanistan|arnavutluk-bagimsiz|bulgaristan-kralligi	yunanistan
+350	Greece	1913-08-10	1919-11-26	YAKIN	yunanistan|arnavutluk-bagimsiz|bulgaristan-kralligi	yunanistan
+350	Greece	1919-11-27	2019-12-31	YAKIN	yunanistan|oniki-ada-italyan|makedonya	yunanistan|yunanistan-cumhuriyeti|makedonya
+352	Cyprus	1914-11-05	1960-08-15	YAKIN	lubnan-cumhuriyeti|israil-devleti|suriye-cumhuriyeti-1946	lubnan-cumhuriyeti|israil-devleti|suriye-cumhuriyeti-1946
+352	Cyprus	1960-08-16	2019-12-31	YAKIN	kibris-cumhuriyeti|kktc|kibris-turk-federe-devleti	kibris-cumhuriyeti|kktc|kibris-turk-federe-devleti
+355	Bulgaria	1886-01-01	1913-08-09	ELLE	bulgaristan-prensligi|bulgaristan-kralligi	
+355	Bulgaria	1913-08-10	1918-05-06	ELLE	bulgaristan-kralligi	
+355	Bulgaria	1918-05-07	1919-11-26	ELLE	bulgaristan-kralligi	
+355	Bulgaria	1919-11-27	1940-09-06	ELLE	bulgaristan-kralligi	
+355	Bulgaria	1940-09-07	2019-12-31	ELLE	bulgaristan|bulgaristan-kralligi	bulgaristan-kralligi|bulgaristan-halk|bulgaristan-cumhuriyeti
+359	Moldova	1991-08-25	2019-12-31	YAKIN	transdinyester|ukrayna|moldova	transdinyester|ukrayna|moldova
+360	Rumania	1886-01-01	1913-08-09	ELLE	romanya-kralligi	
+360	Rumania	1913-08-10	1916-12-05	ELLE	romanya-kralligi	
+360	Rumania	1916-12-06	1918-05-06	ELLE	romanya-kralligi	
+360	Rumania	1918-05-07	1918-10-31	ELLE	romanya-kralligi	
+360	Rumania	1918-11-01	1919-09-09	ELLE	romanya-kralligi	
+360	Rumania	1919-09-10	1919-11-26	ELLE	romanya-kralligi	
+360	Rumania	1919-11-27	1920-06-03	ELLE	romanya-kralligi	
+360	Rumania	1920-06-04	1920-10-27	ELLE	romanya-kralligi	
+360	Rumania	1920-10-28	1940-06-27	ELLE	romanya-kralligi	
+360	Rumania	1940-06-28	1940-09-06	ELLE	romanya-kralligi	
+360	Rumania	1940-09-07	2019-12-31	ELLE	romanya-kralligi	romanya-halk|romanya-cumhuriyeti
+365	Russia (Soviet Union)	1886-01-01	1905-09-04	ELLE	rusya	rusya
+365	Russia (Soviet Union)	1905-09-05	1914-04-16	ELLE	rusya	rusya
+365	Russia (Soviet Union)	1914-04-17	1917-12-05	ELLE	rusya|sovyet-rusya	rusya|sovyet-rusya
+365	Russia (Soviet Union)	1917-12-06	1918-02-15	ELLE	sovyet-rusya	sovyet-rusya
+365	Russia (Soviet Union)	1918-02-16	1918-03-02	ELLE	sovyet-rusya	sovyet-rusya
+365	Russia (Soviet Union)	1918-03-03	1918-03-10	ELLE	sovyet-rusya	sovyet-rusya
+365	Russia (Soviet Union)	1918-03-11	1918-11-10	ELLE	sovyet-rusya	sovyet-rusya
+365	Russia (Soviet Union)	1918-11-11	1920-02-01	ELLE	sovyet-rusya	sovyet-rusya
+365	Russia (Soviet Union)	1920-02-02	1920-09-01	ELLE	sovyet-rusya	sovyet-rusya
+365	Russia (Soviet Union)	1920-09-02	1920-10-27	ELLE	sovyet-rusya	sovyet-rusya
+365	Russia (Soviet Union)	1920-10-28	1921-03-17	ELLE	sovyet-rusya	sovyet-rusya
+365	Russia (Soviet Union)	1921-03-18	1940-03-11	ELLE	sovyet-rusya	sovyet-rusya
+365	Russia (Soviet Union)	1940-03-12	1940-06-01	ELLE	sovyet-rusya	sovyet-rusya
+365	Russia (Soviet Union)	1940-06-02	1940-06-27	ELLE	sovyet-rusya	sovyet-rusya
+365	Russia (Soviet Union)	1940-06-28	1945-05-07	ELLE	sovyet-rusya	sovyet-rusya
+365	Russia (Soviet Union)	1945-05-08	1945-08-14	ELLE	sovyet-rusya	sovyet-rusya
+365	Russia (Soviet Union)	1945-08-15	1991-08-24	ELLE	sovyet-rusya	sovyet-rusya
+365	Russia (Soviet Union)	1991-08-25	1991-08-31	ELLE	sovyet-rusya	sovyet-rusya
+365	Russia (Soviet Union)	1991-09-01	1991-09-05	ELLE	sovyet-rusya	sovyet-rusya
+365	Russia (Soviet Union)	1991-09-06	1991-10-26	ELLE	sovyet-rusya	sovyet-rusya
+365	Russia (Soviet Union)	1991-10-27	1991-11-30	ELLE	sovyet-rusya	sovyet-rusya
+365	Russia (Soviet Union)	1991-12-01	1991-12-20	ELLE	sovyet-rusya	sovyet-rusya
+365	Russia (Soviet Union)	1991-12-21	2014-03-17	ELLE	sovyet-rusya	sovyet-rusya|rusya-federasyonu
+365	Russia (Soviet Union)	2014-03-18	2019-12-31	ATLAS-DISI		
+366	Estonia	1918-11-11	1940-06-01	OTO	estonya|litvanya|letonya	estonya|litvanya|letonya
+366	Estonia	1991-09-06	2019-12-31	OTO	estonya-cumhuriyeti-yeniden|letonya-cumhuriyeti-yeniden|litvanya-cumhuriyeti-yeniden	estonya-cumhuriyeti-yeniden|letonya-cumhuriyeti-yeniden|litvanya-cumhuriyeti-yeniden
+367	Latvia	1918-11-18	1940-06-01	OTO	letonya|litvanya|estonya	letonya|litvanya|estonya
+367	Latvia	1991-09-06	2019-12-31	OTO	letonya-cumhuriyeti-yeniden|estonya-cumhuriyeti-yeniden|litvanya-cumhuriyeti-yeniden	letonya-cumhuriyeti-yeniden|estonya-cumhuriyeti-yeniden|litvanya-cumhuriyeti-yeniden
+368	Lithuania	1918-02-16	1920-10-06	OTO	litvanya|estonya|letonya	litvanya|estonya|letonya
+368	Lithuania	1920-10-07	1922-04-17	YAKIN	litvanya|letonya|orta-litvanya	litvanya|letonya|orta-litvanya
+368	Lithuania	1922-04-18	1939-09-30	OTO	litvanya|letonya|polonya	litvanya|letonya|polonya
+368	Lithuania	1939-10-01	1940-06-01	OTO	litvanya|letonya|estonya	litvanya|letonya|estonya
+368	Lithuania	1991-09-06	2019-12-31	OTO	litvanya-cumhuriyeti-yeniden|letonya-cumhuriyeti-yeniden|belarus	litvanya-cumhuriyeti-yeniden|letonya-cumhuriyeti-yeniden|belarus
+369	Ukraine	1991-12-26	2014-03-17	YAKIN	ukrayna|transdinyester|belarus	ukrayna|transdinyester|belarus
+369	Ukraine	2014-03-18	2019-12-31	ATLAS-DISI		
+370	Belarus (Byelorussia)	1991-08-25	2019-12-31	OTO	belarus|litvanya-cumhuriyeti-yeniden|letonya-cumhuriyeti-yeniden	belarus|litvanya-cumhuriyeti-yeniden|letonya-cumhuriyeti-yeniden
+371	Armenia	1991-12-26	2019-12-31	OTO	ermenistan-cumhuriyeti|daglik-karabag|gurcistan-cumhuriyeti	ermenistan-cumhuriyeti|daglik-karabag|gurcistan-cumhuriyeti
+372	Georgia	1991-09-06	2019-12-31	YAKIN	gurcistan-cumhuriyeti|guney-osetya|ermenistan-cumhuriyeti	gurcistan-cumhuriyeti|guney-osetya|ermenistan-cumhuriyeti
+373	Azerbaijan	1991-12-26	2019-12-31	YAKIN	azerbaycan-cumhuriyeti|daglik-karabag|gurcistan-cumhuriyeti	azerbaycan-cumhuriyeti|daglik-karabag|gurcistan-cumhuriyeti
+375	Finland	1917-12-06	1940-03-11	ELLE	finlandiya	finlandiya
+375	Finland	1940-03-12	2019-12-31	ELLE	finlandiya	finlandiya
+380	Sweden	1886-01-01	1905-08-25	ELLE	isvec	isvec
+380	Sweden	1905-08-26	2019-12-31	ELLE	isvec	isvec
+385	Norway	1905-08-26	2019-12-31	ELLE	norvec	norvec
+390	Denmark	1886-01-01	1920-02-09	ELLE	danimarka	danimarka|gronland-dan
+390	Denmark	1920-02-10	2019-12-31	ELLE	danimarka	danimarka|gronland-dan
+395	Iceland	1886-01-01	1918-11-30	ELLE	izlanda-norvec-danimarka	izlanda-norvec-danimarka
+395	Iceland	1918-12-01	1942-04-21	ELLE	izlanda	izlanda
+395	Iceland	1942-04-22	1944-06-16	ELLE	izlanda	izlanda
+395	Iceland	1944-06-17	2019-12-31	ELLE	izlanda	izlanda
+402	Cape Verde	1886-01-01	1975-07-04	BOS		
+402	Cape Verde	1975-07-05	2019-12-31	ELLE	yesilburun	yesilburun
+404	Guinea-Bissau	1886-01-01	1886-05-11	ELLE	portekiz-gine	
+404	Guinea-Bissau	1886-05-12	1942-06-30	ELLE	portekiz-gine	
+404	Guinea-Bissau	1942-07-01	1974-09-09	ELLE	portekiz-gine	
+404	Guinea-Bissau	1974-09-10	2019-12-31	ELLE	gine-bissau	gine-bissau
+411	Equatorial Guinea	1886-01-01	1900-06-26	BOS		
+411	Equatorial Guinea	1900-06-27	1968-10-11	BOS		
+411	Equatorial Guinea	1968-10-12	2019-12-31	ELLE	ekvator-ginesi	ekvator-ginesi
+420	Gambia	1889-08-10	1965-02-17	BOS		
+420	Gambia	1965-02-18	2019-12-31	ELLE	gambiya	gambiya
+430	French West Africa	1895-06-16	1898-06-13	BOS		
+430	French West Africa	1898-06-14	1902-12-24	BOS		
+430	French West Africa	1902-12-25	1904-04-07	BOS		
+432	Mali	1905-01-01	1913-04-22	ELLE	fransiz-bati-afrika	
+432	Mali	1913-04-23	1919-02-28	ELLE	fransiz-bati-afrika	
+432	Mali	1919-03-01	1932-09-04	ELLE	fransiz-bati-afrika	
+432	Mali	1932-09-05	1944-07-04	ELLE	fransiz-bati-afrika	
+432	Mali	1944-07-05	1947-01-03	ELLE	fransiz-bati-afrika	
+432	Mali	1947-01-04	1959-04-03	ELLE	fransiz-bati-afrika	
+432	Mali	1959-04-04	1960-06-19	BOS		
+432	Mali	1960-06-20	1960-09-21	ELLE	mali-federasyonu	mali-federasyonu
+432	Mali	1960-09-22	2019-12-31	ELLE	mali	mali
+433	Senegal	1886-01-01	1959-04-03	ELLE	fransiz-bati-afrika	
+433	Senegal	1960-06-21	2019-12-31	ELLE	senegal	senegal
+434	Benin	1895-01-01	1897-07-22	BOS		
+434	Benin	1897-07-23	1898-06-13	BOS		
+434	Benin	1898-06-14	1960-07-31	ELLE	fransiz-bati-afrika	
+434	Benin	1960-08-01	2019-12-31	ELLE	dahomey-benin	dahomey-benin
+435	Mauritania	1904-04-08	1904-10-02	BOS		
+435	Mauritania	1904-10-03	1912-11-26	ELLE	fransiz-bati-afrika	
+435	Mauritania	1912-11-27	1913-04-22	ELLE	fransiz-bati-afrika	
+435	Mauritania	1913-04-23	1920-01-11	ELLE	fransiz-bati-afrika	
+435	Mauritania	1920-01-12	1944-07-04	ELLE	fransiz-bati-afrika	
+435	Mauritania	1944-07-05	1960-11-27	ELLE	fransiz-bati-afrika	
+435	Mauritania	1960-11-28	1975-11-13	ELLE	moritanya	moritanya
+435	Mauritania	1975-11-14	1979-08-04	ELLE	moritanya	moritanya
+435	Mauritania	1979-08-05	2019-12-31	ELLE	moritanya	moritanya
+436	Niger	1905-01-01	1926-12-27	ELLE	fransiz-bati-afrika	
+436	Niger	1926-12-28	1932-09-04	ELLE	fransiz-bati-afrika	
+436	Niger	1932-09-05	1947-01-03	ELLE	fransiz-bati-afrika	
+436	Niger	1947-01-04	1960-08-02	ELLE	fransiz-bati-afrika	
+436	Niger	1960-08-03	2019-12-31	ELLE	nijer	nijer
+437	Cote D'Ivoire	1889-01-10	1893-03-09	BOS		
+437	Cote D'Ivoire	1893-03-10	1900-11-14	BOS		
+437	Cote D'Ivoire	1900-11-15	1902-03-19	BOS		
+437	Cote D'Ivoire	1902-03-20	1932-09-04	ELLE	fransiz-bati-afrika	
+437	Cote D'Ivoire	1932-09-05	1933-08-09	ELLE	fransiz-bati-afrika	
+437	Cote D'Ivoire	1933-08-10	1947-01-03	ELLE	fransiz-bati-afrika	
+437	Cote D'Ivoire	1947-01-04	1960-08-06	ELLE	fransiz-bati-afrika	
+437	Cote D'Ivoire	1960-08-07	1983-03-20	ELLE	fildisi-sahili	fildisi-sahili
+437	Cote D'Ivoire	1983-03-21	2019-12-31	ELLE	fildisi-sahili	fildisi-sahili
+438	Guinea	1894-01-01	1958-10-01	ELLE	fransiz-bati-afrika	
+438	Guinea	1958-10-02	2019-12-31	ELLE	gine|fransiz-bati-afrika	gine
+439	Burkina Faso (Upper Volta)	1919-03-01	1932-09-04	ELLE	fransiz-bati-afrika	
+439	Burkina Faso (Upper Volta)	1947-01-04	1960-08-04	ELLE	fransiz-bati-afrika	
+439	Burkina Faso (Upper Volta)	1960-08-05	2019-12-31	ELLE	yukari-volta-burkina	yukari-volta-burkina
+450	Liberia	1886-01-01	1892-12-07	OTO	liberya|vasulu|dan-guro	liberya|vasulu|dan-guro
+450	Liberia	1892-12-08	2019-12-31	OTO	liberya|siyera-leon|gine	liberya|siyera-leon|gine
+451	Sierra Leone	1886-01-01	1889-08-09	YAKIN	futa-callon|vasulu|portekiz-gine	futa-callon|vasulu
+451	Sierra Leone	1889-08-10	1895-08-23	YAKIN	futa-callon|portekiz-gine|liberya	futa-callon|liberya
+451	Sierra Leone	1895-08-24	1961-04-26	YAKIN	portekiz-gine|futa-callon|gine	futa-callon|gine
+451	Sierra Leone	1961-04-27	2019-12-31	OTO	siyera-leon|gine|gine-bissau	siyera-leon|gine|gine-bissau
+452	Ghana	1886-01-01	1888-11-30	BOS		
+452	Ghana	1888-12-01	1898-06-13	ELLE	ingiliz-altin-kiyisi	
+452	Ghana	1898-06-14	1956-03-05	ELLE	ingiliz-altin-kiyisi	
+452	Ghana	1956-03-06	1957-03-05	ELLE	ingiliz-altin-kiyisi	
+452	Ghana	1957-03-06	2019-12-31	ELLE	gana	gana
+460	German Togoland	1886-01-01	1886-12-31	ELLE	alman-togo	alman-togo
+460	German Togoland	1887-01-01	1888-11-30	ELLE	alman-togo	alman-togo
+460	German Togoland	1888-12-01	1896-12-31	ELLE	alman-togo	alman-togo
+460	German Togoland	1897-01-01	1897-07-08	ELLE	alman-togo	alman-togo
+460	German Togoland	1897-07-09	1897-07-22	ELLE	alman-togo	alman-togo
+460	German Togoland	1897-07-23	1914-08-30	ELLE	alman-togo	alman-togo
+460	German Togoland	1914-08-31	1919-06-27	ELLE	alman-togo	alman-togo
+460	German Togoland	1919-06-28	1922-07-19	BOS		
+461	Togo	1922-07-20	1960-04-26	ELLE	fransiz-togo	fransiz-togo
+461	Togo	1960-04-27	2019-12-31	ELLE	togo	togo
+462	British Togoland	1922-07-20	1955-12-31	ELLE	ingiliz-togoland	ingiliz-togoland
+470	Kamerun	1886-01-01	1894-03-14	ELLE	alman-kamerun	alman-kamerun
+470	Kamerun	1894-03-15	1900-12-31	ELLE	alman-kamerun	alman-kamerun
+470	Kamerun	1901-01-01	1912-03-29	ELLE	alman-kamerun	alman-kamerun
+470	Kamerun	1912-03-30	1916-03-03	ELLE	alman-kamerun	alman-kamerun
+470	Kamerun	1916-03-04	1919-06-27	BOS		
+471	Cameroon	1919-06-28	1922-07-19	ELLE	fransiz-ekvator-afrikasi	
+471	Cameroon	1922-07-20	1959-12-31	ELLE	fransiz-ekvator-afrikasi	
+471	Cameroon	1960-01-01	1961-09-30	ELLE	kamerun	kamerun
+471	Cameroon	1961-10-01	2019-12-31	ELLE	kamerun	kamerun
+472	British Cameroons	1919-06-28	1922-07-19	BOS		
+472	British Cameroons	1922-07-20	1961-09-30	ELLE	ingiliz-kamerun	ingiliz-kamerun
+475	Nigeria	1914-01-01	1960-09-30	ELLE	ingiliz-nijerya	
+475	Nigeria	1960-10-01	1961-09-30	ELLE	nijerya	nijerya
+475	Nigeria	1961-10-01	2019-12-31	ELLE	nijerya	nijerya
+481	Gabon	1886-01-01	1903-12-28	BOS		
+481	Gabon	1903-12-29	1906-02-10	BOS		
+481	Gabon	1906-02-11	1912-03-29	ELLE	fransiz-ekvator-afrikasi	
+481	Gabon	1912-03-30	1919-06-27	ELLE	fransiz-ekvator-afrikasi	
+481	Gabon	1919-06-28	1960-08-16	ELLE	fransiz-ekvator-afrikasi	
+481	Gabon	1960-08-17	2019-12-31	ELLE	gabon	gabon
+482	Central African Republic	1906-02-11	1912-03-29	ELLE	fransiz-ekvator-afrikasi	
+482	Central African Republic	1912-03-30	1919-06-27	ELLE	fransiz-ekvator-afrikasi	
+482	Central African Republic	1919-06-28	1960-08-12	ELLE	fransiz-ekvator-afrikasi	
+482	Central African Republic	1960-08-13	2019-12-31	ELLE	orta-afrika-cumhuriyeti	orta-afrika-cumhuriyeti
+483	Chad	1900-09-05	1912-03-29	ELLE	fransiz-ekvator-afrikasi	
+483	Chad	1912-03-30	1919-06-27	ELLE	fransiz-ekvator-afrikasi	
+483	Chad	1919-06-28	1920-03-16	ELLE	fransiz-ekvator-afrikasi	
+483	Chad	1920-03-17	1960-08-10	ELLE	fransiz-ekvator-afrikasi	
+483	Chad	1960-08-11	2019-12-31	ELLE	cad	cad
+484	Congo	1886-01-01	1898-06-13	BOS		
+484	Congo	1898-06-14	1900-09-04	BOS		
+484	Congo	1900-09-05	1906-02-10	BOS		
+484	Congo	1906-02-11	1912-03-29	ELLE	fransiz-ekvator-afrikasi	
+484	Congo	1912-03-30	1919-06-27	ELLE	fransiz-ekvator-afrikasi	
+484	Congo	1919-06-28	1960-08-14	ELLE	fransiz-ekvator-afrikasi	
+484	Congo	1960-08-15	2019-12-31	ELLE	kongo-brazzaville	kongo-brazzaville
+490	Congo, Democratic Republic of (Zaire)	1886-01-01	1891-05-24	ELLE	kongo-serbest-devleti	kongo-serbest-devleti
+490	Congo, Democratic Republic of (Zaire)	1891-05-25	1891-06-10	ELLE	kongo-serbest-devleti	kongo-serbest-devleti
+490	Congo, Democratic Republic of (Zaire)	1891-06-11	1894-08-13	ELLE	kongo-serbest-devleti	kongo-serbest-devleti
+490	Congo, Democratic Republic of (Zaire)	1894-08-14	1908-10-17	ELLE	kongo-serbest-devleti	kongo-serbest-devleti
+490	Congo, Democratic Republic of (Zaire)	1908-10-18	1910-06-15	ELLE	belcika-kongo|kongo-serbest-devleti	kongo-serbest-devleti
+490	Congo, Democratic Republic of (Zaire)	1910-06-16	1960-06-29	ELLE	belcika-kongo	
+490	Congo, Democratic Republic of (Zaire)	1960-06-30	2019-12-31	ELLE	kongo-kinsasa	kongo-kinsasa
+500	Uganda	1894-06-08	1902-05-14	ELLE	ingiliz-uganda-himayesi	ingiliz-uganda-himayesi
+500	Uganda	1902-05-15	1910-06-15	ELLE	ingiliz-uganda-himayesi	ingiliz-uganda-himayesi
+500	Uganda	1910-06-16	1914-04-20	ELLE	ingiliz-uganda-himayesi	ingiliz-uganda-himayesi
+500	Uganda	1914-04-21	1926-09-26	ELLE	ingiliz-uganda-himayesi	ingiliz-uganda-himayesi
+500	Uganda	1926-09-27	1962-10-08	ELLE	ingiliz-uganda-himayesi	ingiliz-uganda-himayesi
+500	Uganda	1962-10-09	2019-12-31	ELLE	uganda	uganda
+501	Kenya	1888-10-15	1891-03-23	BOS		
+501	Kenya	1891-03-24	1894-06-07	BOS		
+501	Kenya	1894-06-08	1902-05-14	BOS		
+501	Kenya	1902-05-15	1906-12-31	BOS		
+501	Kenya	1907-01-01	1907-12-05	BOS		
+501	Kenya	1907-12-06	1914-04-20	BOS		
+501	Kenya	1914-04-21	1920-07-22	BOS		
+501	Kenya	1920-07-23	1924-06-30	BOS		
+501	Kenya	1924-07-01	1926-09-26	BOS		
+501	Kenya	1926-09-27	1963-12-11	BOS		
+501	Kenya	1963-12-12	2019-12-31	ELLE	kenya	kenya
+510	Tanzania (Tanganyika)	1891-01-01	1916-10-08	ELLE	alman-dogu-afrikasi	alman-dogu-afrikasi
+510	Tanzania (Tanganyika)	1916-10-09	1919-06-27	ELLE	alman-dogu-afrikasi	alman-dogu-afrikasi
+510	Tanzania (Tanganyika)	1919-06-28	1920-06-27	BOS		
+510	Tanzania (Tanganyika)	1920-06-28	1922-07-19	BOS		
+510	Tanzania (Tanganyika)	1922-07-20	1961-12-08	BOS		
+510	Tanzania (Tanganyika)	1961-12-09	1964-04-25	ELLE	tanganika	tanganika
+510	Tanzania (Tanganyika)	1964-04-26	2019-12-31	ELLE	tanzanya	tanzanya
+511	Zanzibar	1890-07-01	1895-06-30	BOS		
+511	Zanzibar	1895-07-01	1963-12-18	ELLE	zengibar-bagimsiz-sultanlik	zengibar-bagimsiz-sultanlik
+511	Zanzibar	1963-12-19	1964-04-25	ELLE	zengibar-halk-cumhuriyeti|zengibar-bagimsiz-sultanlik	zengibar-halk-cumhuriyeti|zengibar-bagimsiz-sultanlik
+515	Rwanda-Urundi	1920-06-28	1922-07-19	ELLE	belcika-kongo	
+515	Rwanda-Urundi	1922-07-20	1962-06-30	ELLE	belcika-kongo	
+516	Burundi	1962-07-01	2019-12-31	ELLE	burundi-cumhuriyeti|burundi-krallik	burundi-cumhuriyeti|burundi-krallik
+517	Rwanda	1962-07-01	2019-12-31	ELLE	ruanda-cumhuriyeti	ruanda-cumhuriyeti
+520	Somalia	1960-07-01	2019-12-31	ELLE	somali-cumhuriyeti	somali-cumhuriyeti
+521	British Somaliland (Somaliland Republic)	1886-01-01	1897-04-13	BOS		
+521	British Somaliland (Somaliland Republic)	1897-04-14	1960-06-30	ELLE	somaliland-1960	somaliland-1960
+522	Djibouti	1886-01-01	1900-01-23	YAKIN	lahic-sultanligi|habesistan|adal	lahic-sultanligi|habesistan|adal
+522	Djibouti	1900-01-24	1977-06-26	YAKIN	habesistan|lahic-sultanligi|yemen-arap-cumhuriyeti	habesistan|etiyopya-derg|lahic-sultanligi|yemen-arap-cumhuriyeti
+522	Djibouti	1977-06-27	2019-12-31	OTO	cibuti|yemen-arap-cumhuriyeti|somaliland-cumhuriyeti	cibuti|yemen-arap-cumhuriyeti|somaliland-cumhuriyeti
+530	Ethiopia	1886-01-01	1889-05-01	ELLE	habesistan	habesistan
+530	Ethiopia	1889-05-02	1897-05-13	ELLE	habesistan	habesistan
+530	Ethiopia	1897-05-14	1902-05-14	ELLE	habesistan	habesistan
+530	Ethiopia	1902-05-15	1907-12-05	ELLE	habesistan	habesistan
+530	Ethiopia	1907-12-06	1952-09-14	ELLE	habesistan|italyan-dogu-afrikasi	habesistan
+530	Ethiopia	1952-09-15	1993-05-23	ELLE	habesistan	habesistan|etiyopya-derg|etiyopya-gecis-hukumeti
+530	Ethiopia	1993-05-24	2019-12-31	ELLE	habesistan	etiyopya-gecis-hukumeti|etiyopya-federal
+531	Eritrea	1886-01-01	1889-05-01	BOS		
+531	Eritrea	1889-05-02	1900-01-23	BOS		
+531	Eritrea	1900-01-24	1941-05-18	ELLE	eritre-ingiliz-askeri-idaresi	eritre-ingiliz-askeri-idaresi
+531	Eritrea	1941-05-19	1952-09-14	ELLE	eritre-ingiliz-askeri-idaresi	eritre-ingiliz-askeri-idaresi
+531	Eritrea	1993-05-24	2019-12-31	ELLE	eritre	eritre
+540	Angola	1886-01-01	1890-08-19	ELLE	portekiz-angola	
+540	Angola	1890-08-20	1891-06-10	ELLE	portekiz-angola	
+540	Angola	1891-06-11	1905-05-29	ELLE	portekiz-angola	
+540	Angola	1905-05-30	1975-11-10	ELLE	portekiz-angola	
+540	Angola	1975-11-11	2019-12-31	ELLE	angola	angola
+541	Mozambique	1886-01-01	1891-06-10	ELLE	portekiz-mozambik	
+541	Mozambique	1891-06-11	1975-06-24	ELLE	portekiz-mozambik	
+541	Mozambique	1975-06-25	2019-12-31	ELLE	mozambik	mozambik
+550	Federation of Rhodesia and Nyasaland	1953-08-01	1964-01-21	ELLE	rodezya-nyasaland-federasyonu	rodezya-nyasaland-federasyonu
+551	Zambia	1911-08-18	1953-07-31	ELLE	ingiliz-kuzey-rodezya	
+551	Zambia	1964-01-22	2019-12-31	ELLE	zambiya|ingiliz-kuzey-rodezya	zambiya
+552	Zimbabwe (Rhodesia)	1889-01-01	1891-06-10	ELLE	ingiliz-guney-rodezya	
+552	Zimbabwe (Rhodesia)	1891-06-11	1900-01-28	ELLE	ingiliz-guney-rodezya	
+552	Zimbabwe (Rhodesia)	1900-01-29	1953-07-31	ELLE	ingiliz-guney-rodezya	
+552	Zimbabwe (Rhodesia)	1964-01-22	1965-11-10	ELLE	ingiliz-guney-rodezya	
+552	Zimbabwe (Rhodesia)	1965-11-11	2019-12-31	ELLE	zimbabve|rodezya-udi	zimbabve|rodezya-udi
+553	Malawi	1891-06-10	1953-07-31	BOS		
+553	Malawi	1964-01-22	1964-07-05	BOS		
+553	Malawi	1964-07-06	2019-12-31	ELLE	malavi	malavi
+560	South Africa	1910-05-31	2019-12-31	ELLE	guney-afrika-cumhuriyeti	guney-afrika-cumhuriyeti
+561	Cape Colony	1886-01-01	1895-11-15	BOS		
+561	Cape Colony	1895-11-16	1910-05-29	BOS		
+562	Natal	1886-01-01	1895-04-22	YAKIN	svazi|oranj|transvaal	svazi|oranj|transvaal
+562	Natal	1895-04-23	1910-05-29	YAKIN	svazi|ingiliz-svaziland|oranj	svazi|ingiliz-svaziland|oranj
+563	Transvaal	1886-01-01	1910-05-29	OTO	transvaal|svazi|ingiliz-svaziland	transvaal|svazi|ingiliz-svaziland
+564	Orange Free State	1886-01-01	1910-05-29	OTO	oranj|transvaal|svazi	oranj|transvaal|svazi
+565	Namibia	1886-01-01	1886-12-29	ELLE	alman-guneybati-afrikasi	alman-guneybati-afrikasi
+565	Namibia	1886-12-30	1915-08-15	ELLE	alman-guneybati-afrikasi	alman-guneybati-afrikasi
+565	Namibia	1915-08-16	1920-12-16	BOS		
+565	Namibia	1920-12-17	1966-10-26	ELLE	guneybati-afrika-mandasi	
+565	Namibia	1966-10-27	1990-03-20	ELLE	guneybati-afrika-mandasi	
+565	Namibia	1990-03-21	2019-12-31	ELLE	namibya	namibya
+570	Lesotho	1886-01-01	1966-10-03	OTO	guney-afrika-birligi|oranj|transvaal	guney-afrika-birligi|oranj|transvaal
+570	Lesotho	1966-10-04	2019-12-31	OTO	lesoto|transkei|ciskei	lesoto|transkei|ciskei
+571	Botswana	1886-01-01	1890-06-30	BOS		
+571	Botswana	1890-07-01	1895-11-15	BOS		
+571	Botswana	1895-11-16	1966-09-29	BOS		
+571	Botswana	1966-09-30	2019-12-31	ELLE	botsvana	botsvana
+572	Swaziland (Eswatini)	1895-02-21	1902-08-06	ELLE	svazi	svazi
+572	Swaziland (Eswatini)	1902-08-07	1968-09-05	ELLE	ingiliz-svaziland|svazi	ingiliz-svaziland|svazi
+572	Swaziland (Eswatini)	1968-09-06	2019-12-31	ELLE	svaziland	svaziland
+580	Madagascar (Malagasy)	1886-01-01	1896-08-05	ELLE	merina	merina
+580	Madagascar (Malagasy)	1896-08-06	1912-07-24	ELLE	merina	merina
+580	Madagascar (Malagasy)	1912-07-25	1946-10-26	BOS		
+580	Madagascar (Malagasy)	1946-10-27	1960-06-25	BOS		
+580	Madagascar (Malagasy)	1960-06-26	2019-12-31	ELLE	madagaskar	madagaskar
+581	Comoros	1946-10-27	1975-07-05	OTO	fransiz-komorlari	fransiz-komorlari
+581	Comoros	1975-07-06	2019-12-31	OTO	komorlar|anjuan-devleti	komorlar|anjuan-devleti
+585	Reunion	1886-01-01	2019-12-31	ELLE	fransa-cumhuriyet	fransa-cumhuriyet|cezayir-fransiz|fransiz-kamerun-mandasi|fransiz-bati-afrika|fransiz-ekvator-afrikasi
+590	Mauritius	1886-01-01	1968-03-11	ELLE	ingiliz-mauritius	ingiliz-mauritius
+590	Mauritius	1968-03-12	2019-12-31	ELLE	morityus	morityus
+600	Morocco	1886-01-01	1902-12-24	ELLE	fas	fas
+600	Morocco	1902-12-25	1904-01-01	ELLE	fas	fas
+600	Morocco	1904-01-02	1904-10-02	ELLE	fas	fas
+600	Morocco	1904-10-03	1912-11-26	ELLE	fas	fas|fas-fransiz-himayesi
+600	Morocco	1912-11-27	1956-03-01	ELLE	fas	fas|fas-fransiz-himayesi
+600	Morocco	1956-03-02	1956-04-06	ELLE	fas	fas|fas-krallik
+600	Morocco	1956-04-07	1958-04-09	ELLE	fas	fas|fas-krallik
+600	Morocco	1958-04-10	1975-11-13	ELLE	fas	fas|fas-krallik
+600	Morocco	1975-11-14	1979-08-04	ELLE	fas	fas|fas-krallik
+600	Morocco	1979-08-05	2019-12-31	ELLE	fas	fas|fas-krallik
+602	Spanish Morocco	1912-11-27	1956-04-06	ELLE	fas-ispanyol-himayesi	fas-ispanyol-himayesi
+609	Spanish Sahara	1958-10-10	1975-11-13	BOS		
+610	Spanish West Africa	1886-01-01	1900-06-26	BOS		
+610	Spanish West Africa	1900-06-27	1912-11-26	BOS		
+610	Spanish West Africa	1912-11-27	1958-10-09	BOS		
+615	Algeria	1886-01-01	1901-02-06	BOS		
+615	Algeria	1901-02-07	1902-12-24	BOS		
+615	Algeria	1902-12-25	1919-09-11	BOS		
+615	Algeria	1919-09-12	1962-07-04	BOS		
+615	Algeria	1962-07-05	2019-12-31	ELLE	cezayir	cezayir
+616	Tunisia	1886-01-01	1955-12-31	ELLE	tunus-beyligi-fransiz	tunus-beyligi-fransiz
+616	Tunisia	1956-01-01	2019-12-31	ELLE	tunus|tunus-beyligi-fransiz	tunus|tunus-beyligi-fransiz
+620	Libya	1912-10-18	1919-09-11	BOS		
+620	Libya	1919-09-12	1925-12-05	BOS		
+620	Libya	1925-12-06	1934-07-19	BOS		
+620	Libya	1934-07-20	1943-05-12	BOS		
+620	Libya	1943-05-13	1949-11-20	BOS		
+620	Libya	1949-11-21	1951-12-23	BOS		
+620	Libya	1951-12-24	2019-12-31	ELLE	libya-cumhuriyet-cemahiriye|libya-krallik	libya-cumhuriyet-cemahiriye|libya-krallik
+625	Sudan	1899-01-19	1902-05-14	ELLE	ingiliz-sudani	ingiliz-sudani
+625	Sudan	1902-05-15	1910-06-15	ELLE	ingiliz-sudani	ingiliz-sudani
+625	Sudan	1910-06-16	1914-04-20	ELLE	ingiliz-sudani	ingiliz-sudani
+625	Sudan	1914-04-21	1934-07-19	ELLE	ingiliz-sudani	ingiliz-sudani
+625	Sudan	1934-07-20	1955-12-31	ELLE	ingiliz-sudani	ingiliz-sudani
+625	Sudan	1956-01-01	2011-07-08	ELLE	sudan-cumhuriyeti	sudan-cumhuriyeti
+625	Sudan	2011-07-09	2019-12-31	ATLAS-DISI		
+626	South Sudan	2011-07-09	2019-12-31	ATLAS-DISI		
+630	Iran (Persia)	1886-01-01	2019-12-31	ELLE	iran|kacar	iran|kacar
+640	Turkey (Ottoman Empire)	1886-01-01	1912-10-17	OSMANLI-CEKIRDEK		
+640	Turkey (Ottoman Empire)	1912-10-18	1912-12-31	OSMANLI-CEKIRDEK		
+640	Turkey (Ottoman Empire)	1913-01-01	1913-05-29	OSMANLI-CEKIRDEK		
+640	Turkey (Ottoman Empire)	1913-05-30	1914-11-02	OSMANLI-CEKIRDEK		
+640	Turkey (Ottoman Empire)	1914-11-03	1918-03-02	OSMANLI-CEKIRDEK		
+640	Turkey (Ottoman Empire)	1918-03-03	1918-10-29	OSMANLI-CEKIRDEK		
+640	Turkey (Ottoman Empire)	1918-10-30	1920-04-25	ELLE	tbmm-turkiye	tbmm-turkiye
+640	Turkey (Ottoman Empire)	1920-04-26	1923-10-13	ELLE	tbmm-turkiye	tbmm-turkiye
+640	Turkey (Ottoman Empire)	1923-10-14	2019-12-31	ELLE	tbmm-turkiye	tbmm-turkiye|turkiye-cumhuriyeti
+645	Iraq	1920-04-26	1920-12-23	BOS		
+645	Iraq	1920-12-24	1922-12-01	ELLE	irak-kralligi	irak-kralligi
+645	Iraq	1922-12-02	1932-09-22	ELLE	irak-kralligi	irak-kralligi
+645	Iraq	1932-09-23	1932-10-02	ELLE	irak-kralligi	irak-kralligi
+645	Iraq	1932-10-03	2019-12-31	ELLE	irak-kralligi	irak-kralligi|irak-cumhuriyeti
+651	Egypt	1886-01-01	1899-01-18	BOS		
+651	Egypt	1899-01-19	1914-12-17	BOS		
+651	Egypt	1914-12-18	1922-02-27	ELLE	misir-sultanligi	misir-sultanligi
+651	Egypt	1922-02-28	1925-12-05	ELLE	misir-kralligi|misir-sultanligi	misir-kralligi|misir-sultanligi
+651	Egypt	1925-12-06	1967-06-09	ELLE	misir-kralligi	misir-kralligi|misir-cumhuriyeti
+651	Egypt	1967-06-10	1979-05-25	ELLE	misir-kralligi	misir-arap-cumhuriyeti
+651	Egypt	1979-05-26	2019-12-31	ELLE	misir-kralligi	misir-arap-cumhuriyeti
+652	Syria	1920-04-26	1920-12-23	ELLE	suriye-lubnan-mandasi	suriye-lubnan-mandasi
+652	Syria	1920-12-24	1922-12-01	ELLE	suriye-lubnan-mandasi	suriye-lubnan-mandasi
+652	Syria	1922-12-02	1945-12-31	ELLE	suriye-lubnan-mandasi	suriye-lubnan-mandasi
+652	Syria	1946-01-01	1967-06-09	ELLE	suriye-arap-cumhuriyeti|suriye-cumhuriyeti-1946|suriye-lubnan-mandasi	suriye-arap-cumhuriyeti|suriye-cumhuriyeti-1946|suriye-lubnan-mandasi
+652	Syria	1967-06-10	2019-12-31	ELLE	suriye-arap-cumhuriyeti	suriye-arap-cumhuriyeti
+660	Lebanon	1920-04-26	1920-12-23	ELLE	suriye-lubnan-mandasi	suriye-lubnan-mandasi
+660	Lebanon	1920-12-24	1944-11-21	ELLE	suriye-lubnan-mandasi|lubnan-cumhuriyeti	suriye-lubnan-mandasi|lubnan-cumhuriyeti
+660	Lebanon	1944-11-22	2019-12-31	ELLE	lubnan-cumhuriyeti|suriye-lubnan-mandasi	lubnan-cumhuriyeti|suriye-lubnan-mandasi
+663	Jordan	1920-04-26	1920-12-23	BOS		
+663	Jordan	1920-12-24	1923-09-28	ELLE	urdun-emirligi	urdun-emirligi
+663	Jordan	1923-09-29	1925-11-01	ELLE	urdun-emirligi	urdun-emirligi
+663	Jordan	1925-11-02	1946-05-24	ELLE	urdun-emirligi	urdun-emirligi
+663	Jordan	1946-05-25	2019-12-31	ELLE	urdun-emirligi	urdun-hasimi-krallik
+665	Palestine	1920-04-26	1920-12-23	ELLE	filistin-mandasi	filistin-mandasi
+665	Palestine	1920-12-24	1923-09-28	ELLE	filistin-mandasi	filistin-mandasi
+665	Palestine	1923-09-29	1948-05-13	ELLE	filistin-mandasi	filistin-mandasi
+666	Israel	1948-05-14	1967-06-09	ELLE	israil-devleti	israil-devleti
+666	Israel	1967-06-10	1979-05-25	ELLE	israil-devleti	israil-devleti
+666	Israel	1979-05-26	2019-12-31	ELLE	israil-devleti	israil-devleti
+670	Saudi Arabia	1932-09-23	1934-12-31	ELLE	suudi-arabistan	
+670	Saudi Arabia	1935-01-01	2000-06-11	ELLE	suudi-arabistan	
+670	Saudi Arabia	2000-06-12	2019-12-31	ELLE	suudi-arabistan	
+678	Yemen (Arab Republic of Yemen)	1918-10-30	1934-06-13	ELLE	yemen-zeydi	
+678	Yemen (Arab Republic of Yemen)	1934-06-14	1990-05-21	ELLE	yemen-zeydi|yemen-arap-cumhuriyeti	yemen-arap-cumhuriyeti
+678	Yemen (Arab Republic of Yemen)	1990-05-22	2000-06-11	ELLE	yemen-cumhuriyeti	yemen-cumhuriyeti
+678	Yemen (Arab Republic of Yemen)	2000-06-12	2019-12-31	ELLE	yemen-cumhuriyeti	yemen-cumhuriyeti
+680	Yemen, People's Republic of	1967-11-30	1990-05-21	ELLE	guney-yemen	guney-yemen
+681	Aden	1937-04-01	1962-04-03	OTO	lahic-sultanligi|yemen-zeydi|habesistan	lahic-sultanligi|habesistan
+690	Kuwait	1961-06-19	2019-12-31	ELLE	kuveyt	kuveyt
+692	Bahrain	1971-08-15	2019-12-31	OTO	bahreyn|katar|kuveyt	bahreyn|katar|kuveyt
+694	Qatar	1916-11-03	1971-09-02	ELLE	katar	katar
+694	Qatar	1971-09-03	2019-12-31	ELLE	katar	katar
+696	United Arab Emirates	1892-03-08	1913-07-28	ELLE	trucial-states	trucial-states
+696	United Arab Emirates	1913-07-29	1971-12-01	ELLE	trucial-states	trucial-states
+696	United Arab Emirates	1971-12-02	2019-12-31	ELLE	birlesik-arap-emirlikleri	birlesik-arap-emirlikleri
+698	Oman	1886-01-01	1990-02-22	ELLE	umman|umman-ic-imamlik	umman|umman-ic-imamlik
+698	Oman	1990-02-23	2019-12-31	ELLE	umman	umman
+700	Afghanistan	1886-01-01	1888-12-30	ELLE	afganistan	afganistan
+700	Afghanistan	1888-12-31	1893-11-11	ELLE	afganistan	afganistan
+700	Afghanistan	1893-11-12	1919-04-30	ELLE	afganistan	afganistan
+700	Afghanistan	1919-05-01	2019-12-31	ELLE	afganistan	afganistan
+701	Turkmenistan	1991-10-27	2019-12-31	ELLE	turkmenistan	turkmenistan
+702	Tajikistan	1991-09-06	2019-12-31	ELLE	tacikistan	tacikistan
+703	Kyrgyz Republic	1991-09-01	2019-12-31	ELLE	kirgizistan	kirgizistan
+704	Uzbekistan	1991-09-01	2019-12-31	ELLE	ozbekistan	ozbekistan
+705	Kazakhstan	1991-12-26	1997-12-09	ELLE	kazakistan	kazakistan
+705	Kazakhstan	1997-12-10	2019-12-31	ELLE	kazakistan	kazakistan
+710	China	1886-01-01	1895-04-16	BOS		
+710	China	1895-04-17	1898-12-31	BOS		
+710	China	1899-01-01	1912-12-31	ELLE	cin-cumhuriyeti	cin-cumhuriyeti
+710	China	1913-01-01	1914-04-16	ELLE	cin-cumhuriyeti	cin-cumhuriyeti
+710	China	1914-04-17	1921-03-12	ELLE	cin-cumhuriyeti	cin-cumhuriyeti
+710	China	1921-03-13	1945-08-14	ELLE	cin-cumhuriyeti	cin-cumhuriyeti
+710	China	1945-08-15	1947-08-14	ELLE	cin-cumhuriyeti	cin-cumhuriyeti
+710	China	1947-08-15	1949-12-07	ELLE	cin-cumhuriyeti|cin-halk-cumhuriyeti	cin-cumhuriyeti|cin-halk-cumhuriyeti
+710	China	1949-12-08	1950-10-01	ELLE	cin-halk-cumhuriyeti|cin-cumhuriyeti	cin-halk-cumhuriyeti|cin-cumhuriyeti
+710	China	1950-10-02	2019-12-31	ELLE	cin-halk-cumhuriyeti|cin-cumhuriyeti	cin-halk-cumhuriyeti|cin-cumhuriyeti
+711	Tibet	1913-01-01	1914-07-02	ELLE	tibet-ganden-phodrang	tibet-ganden-phodrang
+711	Tibet	1914-07-03	1950-10-01	ELLE	tibet-ganden-phodrang	tibet-ganden-phodrang
+712	Mongolia	1921-03-13	2019-12-31	ELLE	mogolistan-halk-cumhuriyeti|mogolistan	mogolistan|mogolistan-halk-cumhuriyeti
+713	Taiwan	1895-04-17	1945-08-14	ELLE	japon-tayvani|cin-cumhuriyeti	cin-cumhuriyeti
+713	Taiwan	1949-12-08	2019-12-31	ELLE	cin-cumhuriyeti	cin-cumhuriyeti
+730	Korea	1886-01-01	1910-08-22	ELLE	joseon	joseon
+730	Korea	1910-08-23	1945-08-14	ELLE	japon-kore|joseon	joseon
+731	Korea, People's Republic of	1945-08-15	1948-09-08	BOS		
+731	Korea, People's Republic of	1948-09-09	2019-12-31	ELLE	kuzey-kore	kuzey-kore
+732	Korea, Republic of	1945-08-15	1948-08-14	BOS		
+732	Korea, Republic of	1948-08-15	2019-12-31	ELLE	guney-kore	guney-kore
+740	Japan	1886-01-01	2019-12-31	ELLE	meiji-japonya	meiji-japonya|japon-kore|japon-tayvani|japonya-devleti
+750	India	1886-01-01	1893-11-11	ELLE	ingiliz-hindistani	ingiliz-hindistani|ingiliz-burma
+750	India	1893-11-12	1898-12-31	ELLE	ingiliz-hindistani	ingiliz-hindistani|ingiliz-burma
+750	India	1899-01-01	1914-07-02	ELLE	ingiliz-hindistani	ingiliz-hindistani|ingiliz-burma
+750	India	1914-07-03	1931-02-12	ELLE	ingiliz-hindistani	ingiliz-hindistani|ingiliz-burma
+750	India	1931-02-13	1937-03-31	ELLE	ingiliz-hindistani	ingiliz-hindistani|ingiliz-burma
+750	India	1937-04-01	1947-08-14	ELLE	ingiliz-hindistani	ingiliz-hindistani|ingiliz-burma
+750	India	1947-08-15	1949-01-04	ELLE	hindistan-cumhuriyeti	hindistan-cumhuriyeti
+750	India	1949-01-05	2019-12-31	ELLE	hindistan-cumhuriyeti	hindistan-cumhuriyeti
+760	Bhutan	1886-01-01	1947-08-14	OTO	bhutan|sikkim-krallik|koch-bihar	bhutan|sikkim-krallik|koch-bihar
+760	Bhutan	1947-08-15	1948-12-31	OTO	bhutan|sikkim-krallik|koch-bihar	bhutan|sikkim-krallik|koch-bihar
+760	Bhutan	1949-01-01	2019-12-31	OTO	bhutan|sikkim-krallik|tibet-ganden-phodrang	bhutan|sikkim-krallik|tibet-ganden-phodrang
+770	Pakistan	1947-08-15	1949-01-04	ELLE	pakistan	pakistan
+770	Pakistan	1949-01-05	1959-09-30	ELLE	pakistan	pakistan
+770	Pakistan	1959-10-01	1967-08-13	ELLE	pakistan	pakistan
+770	Pakistan	1967-08-14	1971-12-15	ELLE	pakistan	pakistan
+770	Pakistan	1971-12-16	2019-12-31	ELLE	pakistan	pakistan
+771	Bangladesh	1971-12-16	2019-12-31	ELLE	banglades	banglades
+775	Myanmar (Burma)	1937-04-01	1948-01-03	ELLE	ingiliz-burma	
+775	Myanmar (Burma)	1948-01-04	2005-11-05	ELLE	myanmar-birmanya	myanmar-birmanya
+775	Myanmar (Burma)	2005-11-06	2019-12-31	ATLAS-DISI		
+780	Sri Lanka (Ceylon)	1886-01-01	1948-02-03	ELLE	ingiliz-seylan	ingiliz-seylan
+780	Sri Lanka (Ceylon)	1948-02-04	2019-12-31	ELLE	sri-lanka	sri-lanka
+781	Maldives	1887-12-16	1965-05-25	ELLE	maldivler-sultanligi	maldivler-sultanligi
+781	Maldives	1965-05-26	2019-12-31	ELLE	maldivler-cumhuriyeti|maldivler-sultanligi	maldivler-cumhuriyeti|maldivler-sultanligi
+790	Nepal	1886-01-01	2019-12-31	ELLE	nepal	nepal
+800	Thailand	1886-01-01	1893-10-02	ELLE	siyam-chakri	siyam-chakri
+800	Thailand	1893-10-03	1904-02-17	ELLE	siyam-chakri	siyam-chakri
+800	Thailand	1904-02-18	1907-03-22	ELLE	siyam-chakri	siyam-chakri
+800	Thailand	1907-03-23	1909-03-09	ELLE	siyam-chakri	siyam-chakri
+800	Thailand	1909-03-10	2019-12-31	ELLE	siyam-chakri	siyam-chakri
+811	Cambodia (Kampuchea)	1886-01-01	1893-10-02	BOS		
+811	Cambodia (Kampuchea)	1893-10-03	1904-02-17	BOS		
+811	Cambodia (Kampuchea)	1904-02-18	1907-03-22	BOS		
+811	Cambodia (Kampuchea)	1907-03-23	1953-11-08	BOS		
+811	Cambodia (Kampuchea)	1953-11-09	2019-12-31	ELLE	kamboc-kralligi	kamboc-kralligi|demokratik-kampucya|khmer-cumhuriyeti|kampucya-halk-cumhuriyeti
+812	Laos	1893-10-03	1896-01-14	BOS		
+812	Laos	1896-01-15	1954-04-30	ELLE	laos-kralligi	laos-kralligi
+812	Laos	1954-05-01	2019-12-31	ELLE	laos-demokratik-halk-cumhuriyeti|laos-kralligi	laos-demokratik-halk-cumhuriyeti|laos-kralligi
+815	Vietnam (Annam/Cochin China/Tonkin)	1886-01-01	1887-05-31	ELLE	fransiz-cinhindi	fransiz-cinhindi
+815	Vietnam (Annam/Cochin China/Tonkin)	1887-06-01	1893-01-01	ELLE	fransiz-cinhindi	fransiz-cinhindi
+815	Vietnam (Annam/Cochin China/Tonkin)	1893-01-02	1893-10-02	ELLE	fransiz-cinhindi	fransiz-cinhindi
+815	Vietnam (Annam/Cochin China/Tonkin)	1893-10-03	1954-04-30	ELLE	fransiz-cinhindi	fransiz-cinhindi
+816	Vietnam, Democratic Republic of	1954-05-01	1975-04-30	ELLE	vietnam-dc	vietnam-dc
+816	Vietnam, Democratic Republic of	1975-05-01	2019-12-31	ELLE	vietnam-dc	vietnam-dc
+817	Vietnam, Republic of	1954-05-01	1975-04-30	ELLE	guney-vietnam	guney-vietnam
+820	Malaysia	1946-04-01	1957-08-30	ELLE	ingiliz-malaya|malaya-birligi	ingiliz-malaya|malaya-birligi|singapur-kolonisi
+820	Malaysia	1957-08-31	1963-09-15	ELLE	ingiliz-malaya	singapur-kolonisi|malezya
+820	Malaysia	1963-09-16	1965-08-08	ELLE	ingiliz-malaya	malezya
+820	Malaysia	1965-08-09	2019-12-31	ELLE	ingiliz-malaya	malezya
+821	Federated Malay States	1896-07-01	1909-03-09	YAKIN	fed-malay-devletleri|ingiliz-malaya|cohor-sultanligi	fed-malay-devletleri|ingiliz-malaya|cohor-sultanligi
+821	Federated Malay States	1909-03-10	1946-03-31	YAKIN	fed-malay-devletleri|ingiliz-malaya|cohor-sultanligi	fed-malay-devletleri|ingiliz-malaya|cohor-sultanligi|federe-olmayan-malay-devletleri
+822	Unfederated Malay States	1886-01-01	1909-03-09	OTO	cohor-sultanligi|ingiliz-malaya|fed-malay-devletleri	cohor-sultanligi|ingiliz-malaya|fed-malay-devletleri
+822	Unfederated Malay States	1909-03-10	1946-03-31	YAKIN	ingiliz-malaya|federe-olmayan-malay-devletleri|cohor-sultanligi	ingiliz-malaya|cohor-sultanligi|federe-olmayan-malay-devletleri
+823	Sabah (North Borneo)	1888-05-12	1889-06-19	OTO	kuzey-borneo|brunei-sultanligi|sulu-sultanligi	kuzey-borneo|brunei-sultanligi|sulu-sultanligi
+823	Sabah (North Borneo)	1889-06-20	1946-07-14	OTO	kuzey-borneo|brunei-sultanligi|sulu-sultanligi	kuzey-borneo|brunei-sultanligi|sulu-sultanligi
+823	Sabah (North Borneo)	1946-07-15	1963-09-15	YAKIN	kuzey-borneo-tac-kolonisi|brunei-sultanligi	kuzey-borneo-tac-kolonisi|brunei-sultanligi
+824	Sarawak	1888-06-14	1889-06-19	YAKIN	sarawak-brooke	sarawak-brooke
+824	Sarawak	1889-06-20	1946-06-30	YAKIN	sarawak-brooke|hollanda-dogu-hint	sarawak-brooke|hollanda-dogu-hint
+824	Sarawak	1946-07-01	1963-09-15	YAKIN	sarawak-brooke|endonezya-cumhuriyeti|hollanda-dogu-hint	sarawak-tac-kolonisi|endonezya-cumhuriyeti|hollanda-dogu-hint
+827	Straits Settlements	1886-01-01	1946-03-31	YAKIN	ingiliz-malaya|cohor-sultanligi|federe-olmayan-malay-devletleri	ingiliz-malaya|cohor-sultanligi|federe-olmayan-malay-devletleri
+830	Singapore	1946-04-01	1962-12-31	ELLE	singapur-kolonisi|singapur	singapur
+830	Singapore	1965-08-09	2019-12-31	ELLE	singapur	singapur
+835	Brunei	1888-09-17	1983-12-31	ELLE	brunei-sultanligi	brunei-sultanligi
+835	Brunei	1984-01-01	2019-12-31	ELLE	brunei-sultanligi	brunei-sultanligi
+840	Philippines	1886-01-01	1898-12-10	ELLE	ispanyol-filipinler	ispanyol-filipinler
+840	Philippines	1898-12-11	1946-07-03	ELLE	amerikan-filipinleri	
+840	Philippines	1946-07-04	1948-07-16	ELLE	filipinler-cumhuriyeti	filipinler-cumhuriyeti
+840	Philippines	1948-07-17	1976-05-28	ELLE	filipinler-cumhuriyeti	filipinler-cumhuriyeti
+840	Philippines	1976-05-29	2019-12-31	ELLE	filipinler-cumhuriyeti	filipinler-cumhuriyeti
+850	Indonesia	1886-01-01	1889-06-19	ELLE	hollanda-dogu-hint	hollanda-dogu-hint
+850	Indonesia	1889-06-20	1945-08-16	ELLE	hollanda-dogu-hint	hollanda-dogu-hint
+850	Indonesia	1945-08-17	1949-12-28	ELLE	endonezya-cumhuriyeti|hollanda-dogu-hint	endonezya-cumhuriyeti|hollanda-dogu-hint
+850	Indonesia	1949-12-29	1969-09-16	ELLE	endonezya-cumhuriyeti	endonezya-cumhuriyeti
+850	Indonesia	1969-09-17	1976-07-16	ELLE	endonezya-cumhuriyeti	endonezya-cumhuriyeti
+850	Indonesia	1976-07-17	2002-05-19	ELLE	endonezya-cumhuriyeti	endonezya-cumhuriyeti
+850	Indonesia	2002-05-20	2019-12-31	ATLAS-DISI		
+851	West Irian (Dutch New Guinea)	1949-12-29	1962-08-14	BOS		
+851	West Irian (Dutch New Guinea)	1962-08-15	1963-04-30	OTO	untea	untea
+851	West Irian (Dutch New Guinea)	1963-05-01	1969-09-16	BOS		
+860	East Timor	1886-01-01	1976-07-16	ELLE	endonezya-dogu-timor	endonezya-dogu-timor
+860	East Timor	2002-05-20	2019-12-31	ATLAS-DISI		
+900	Australia	1901-01-01	1927-05-08	ELLE	avustralya	avustralya
+900	Australia	1927-05-09	2019-12-31	ELLE	avustralya	avustralya|papua-yeni-gine-avustralya|nauru-vesayeti
+901	New South Wales	1886-01-01	1900-12-31	YAKIN	ingiltere	ingiltere|yeni-guney-galler|van-diemens-land|bati-avustralya|guney-avustralya|viktorya-kolonisi|queensland|kuzey-bolgesi-sa|ingiliz-nijerya|ingiliz-becuanaland|ingiliz-kenya-kolonisi|ingiliz-guney-rodezya|ingiliz-altin-kiyisi|ingiliz-kuzey-rodezya|ingiliz-nyasaland|ingiliz-siyera-leon|weihaiwei-ingiliz
+902	Western Australia	1886-01-01	1900-12-31	OTO	bati-avustralya|pilbara-murchison-aborijin	pilbara-murchison-aborijin
+903	South Australia	1886-01-01	1900-12-31	YAKIN	guney-avustralya|viktorya-kolonisi	
+904	Victoria	1886-01-01	1900-12-31	OTO	viktorya-kolonisi|tazmanya-aborijinleri|van-diemens-land	tazmanya-aborijinleri
+905	Queensland	1886-01-01	1900-12-31	BOS		
+906	Tasmania	1886-01-01	1900-12-31	YAKIN	van-diemens-land|tazmanya-aborijinleri	tazmanya-aborijinleri
+910	Papua New Guinea	1949-07-01	1975-09-15	BOS		
+910	Papua New Guinea	1975-09-16	2019-12-31	ELLE	papua-yeni-gine	papua-yeni-gine
+911	Papua	1886-01-01	1887-12-31	BOS		
+911	Papua	1888-01-01	1905-11-15	BOS		
+911	Papua	1905-11-16	1920-12-16	BOS		
+911	Papua	1920-12-17	1949-06-30	BOS		
+912	New Guinea (German New Guinea) (Kaiser Wilhelmsland)	1886-01-01	1890-12-31	BOS		
+912	New Guinea (German New Guinea) (Kaiser Wilhelmsland)	1891-01-01	1899-12-31	BOS		
+912	New Guinea (German New Guinea) (Kaiser Wilhelmsland)	1900-01-01	1909-12-31	BOS		
+912	New Guinea (German New Guinea) (Kaiser Wilhelmsland)	1910-01-01	1914-11-10	BOS		
+912	New Guinea (German New Guinea) (Kaiser Wilhelmsland)	1914-11-11	1920-06-27	BOS		
+912	New Guinea (German New Guinea) (Kaiser Wilhelmsland)	1920-06-28	1949-06-30	BOS		
+920	New Zealand	1886-01-01	1907-08-31	ELLE	yeni-zelanda	yeni-zelanda
+920	New Zealand	1907-09-01	2019-12-31	ELLE	yeni-zelanda	yeni-zelanda
+930	New Caledonia and Dependencies	1886-01-01	2019-12-31	BOS		
+940	Solomon Islands	1893-03-15	1899-11-13	BOS		
+940	Solomon Islands	1899-11-14	1951-12-31	BOS		
+940	Solomon Islands	1952-01-01	1978-07-06	BOS		
+940	Solomon Islands	1978-07-07	2019-12-31	OTO	solomon-adalari	solomon-adalari
+950	Fiji	1886-01-01	1970-10-09	ELLE	fiji-kolonisi	fiji-kolonisi
+950	Fiji	1970-10-10	2019-12-31	ELLE	fiji	fiji
+960	French Polynesia	1903-05-19	2019-12-31	BOS		
+1201	Inini	1930-07-06	1946-03-18	OTO	fransiz-guyanasi|hollanda-guyanasi|oyana-trio-halklari	fransiz-guyanasi|hollanda-guyanasi|oyana-trio-halklari
+3461	Bosnia	1886-01-01	1908-10-06	YAKIN	bosna-isgal|karadag|sirbistan-kralligi	bosna-isgal|karadag
+3462	Herzegovina	1886-01-01	1908-10-06	YAKIN	bosna-isgal|karadag|sirbistan-kralligi	bosna-isgal|karadag
+4781	Lagos	1886-01-01	1906-02-15	YAKIN	benin-kralligi|ibadan|dahomey	benin-kralligi|ibadan|dahomey
+4782	Oil Rivers Protectorate	1886-01-01	1898-12-31	YAKIN	aro-konfederasyonu|nri|bamum	aro-konfederasyonu|nri|bamum
+4783	Southern Nigeria	1899-01-01	1906-02-15	YAKIN	nri|bamum|aro-konfederasyonu	nri|bamum|aro-konfederasyonu
+4783	Southern Nigeria	1906-02-16	1913-12-31	YAKIN	bamum|nri|ingiliz-nijerya	bamum|nri
+4784	Northern Nigeria	1899-01-01	1902-12-31	YAKIN	nri|aro-konfederasyonu|tiv	nri|aro-konfederasyonu|tiv
+4784	Northern Nigeria	1903-01-01	1904-04-07	YAKIN	nri|alman-togo|sokoto	nri|alman-togo|sokoto
+4784	Northern Nigeria	1904-04-08	1913-12-31	YAKIN	alman-togo|nri|ingiliz-nijerya	alman-togo|nri
+5200	Italian Somaliland	1889-11-19	1897-03-19	YAKIN	somali	somali
+5200	Italian Somaliland	1897-03-20	1908-04-29	OTO	italya|somali	italya|somali|italyan-somali
+5200	Italian Somaliland	1908-04-30	1924-06-30	OTO	italya	oniki-ada-italyan|italya
+5200	Italian Somaliland	1924-07-01	1941-03-19	YAKIN	somali-ingiliz-askeri-idaresi	somali-ingiliz-askeri-idaresi
+5200	Italian Somaliland	1941-03-20	1950-03-31	YAKIN	somali-ingiliz-askeri-idaresi	somali-ingiliz-askeri-idaresi
+5200	Italian Somaliland	1950-04-01	1960-06-30	YAKIN	somali-italyan-vesayet	somali-italyan-vesayet
+5518	Northeastern Rhodesia	1900-01-29	1911-08-17	YAKIN	ingiltere|ingiliz-kuzey-rodezya	ingiltere|yeni-guney-galler|van-diemens-land|bati-avustralya|guney-avustralya|viktorya-kolonisi|queensland|kuzey-bolgesi-sa|ingiliz-nijerya|ingiliz-becuanaland|ingiliz-kenya-kolonisi|ingiliz-guney-rodezya|ingiliz-altin-kiyisi|ingiliz-kuzey-rodezya|ingiliz-nyasaland|ingiliz-siyera-leon|weihaiwei-ingiliz
+5519	Northwestern Rhodesia	1900-01-29	1905-05-29	OTO	alman-guneybati-afrikasi|ingiliz-guney-rodezya|ingiltere	alman-guneybati-afrikasi|ingiltere|yeni-guney-galler|van-diemens-land|bati-avustralya|guney-avustralya|viktorya-kolonisi|queensland|kuzey-bolgesi-sa|ingiliz-nijerya|ingiliz-becuanaland|ingiliz-kenya-kolonisi|ingiliz-guney-rodezya|ingiliz-altin-kiyisi|ingiliz-kuzey-rodezya|ingiliz-nyasaland|ingiliz-siyera-leon|weihaiwei-ingiliz
+5519	Northwestern Rhodesia	1905-05-30	1911-08-17	YAKIN	ingiliz-guney-rodezya|ingiltere	ingiltere|kuzey-bolgesi-sa|ingiliz-nijerya|ingiliz-becuanaland|ingiliz-kenya-kolonisi|ingiliz-guney-rodezya|ingiliz-altin-kiyisi|ingiliz-kuzey-rodezya|ingiliz-nyasaland|ingiliz-siyera-leon|weihaiwei-ingiliz
+5612	British Bechuanaland	1886-01-01	1890-06-29	YAKIN	oranj|transvaal|ingiltere	oranj|transvaal|ingiltere|yeni-guney-galler|van-diemens-land|bati-avustralya|guney-avustralya|viktorya-kolonisi|queensland|kuzey-bolgesi-sa|ingiliz-nijerya|ingiliz-becuanaland|ingiliz-guney-rodezya|ingiliz-altin-kiyisi|ingiliz-kuzey-rodezya|ingiliz-siyera-leon
+5612	British Bechuanaland	1890-06-30	1895-11-15	YAKIN	oranj|transvaal	oranj|transvaal
+6021	Southern zone of Spanish Morocco	1956-04-07	1958-04-09	BOS		
+6511	Gaza	1948-05-14	1967-06-09	OTO	israil-devleti|urdun-emirligi|lubnan-cumhuriyeti	israil-devleti|urdun-hasimi-krallik|lubnan-cumhuriyeti
+6631	West Bank	1948-05-14	1967-06-09	OTO	israil-devleti|urdun-emirligi|lubnan-cumhuriyeti	israil-devleti|urdun-hasimi-krallik|lubnan-cumhuriyeti
+6801	Federation of South Arabia	1962-04-04	1967-11-29	OTO	lahic-sultanligi|yemen-arap-cumhuriyeti|yemen-zeydi	lahic-sultanligi|yemen-arap-cumhuriyeti
+6812	East Aden Protectorate	1937-04-01	1962-04-03	YAKIN	kuayti-sultanligi|kesiri-sultanligi|lahic-sultanligi	kuayti-sultanligi|kesiri-sultanligi|lahic-sultanligi
+7020	Bokhara	1886-01-01	1920-09-01	OTO	buhara|turkistan-ossc|harezm-halk-cumhuriyeti	buhara|turkistan-ossc|harezm-halk-cumhuriyeti
+7030	Khiva	1886-01-01	1920-02-01	OTO	hive|buhara	hive|buhara
+7351	Southern Sakhalin Island	1905-09-05	1945-08-14	YAKIN	meiji-japonya	meiji-japonya|japon-kore|japon-tayvani
+7506	Jammu and Kashmir	1947-08-15	1949-01-04	OTO	swat-devleti|chamba|cammu-kesmir	swat-devleti|chamba|cammu-kesmir
+7708	Kashmir (North, Azad)	1947-08-15	1949-01-04	YAKIN	swat-devleti|chamba|cammu-kesmir	swat-devleti|chamba|cammu-kesmir
+8201	Perak	1886-01-01	1896-06-30	YAKIN	ingiliz-malaya|malay-sultanliklari|ace-sultanligi	ingiliz-malaya|malay-sultanliklari|ace-sultanligi
+8202	Selangore	1886-01-01	1896-06-30	OTO	ingiliz-malaya|malay-sultanliklari|cohor-sultanligi	ingiliz-malaya|malay-sultanliklari|cohor-sultanligi
+8203	Pahang	1888-01-01	1896-06-30	YAKIN	ingiliz-malaya|cohor-sultanligi|malay-sultanliklari	ingiliz-malaya|cohor-sultanligi|malay-sultanliklari
+9401	German Solomon Islands	1886-01-01	1899-11-13	BOS		
