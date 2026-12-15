@@ -13,3 +13,7 @@
 - Yok (push KASA'dan; dalları koordinatör iletir).
 ## Ölçülemeyen
 - 5 teyit kartı (B-EMRELIC-1215-7) okunmadı; Hertslet/Somali, bolge0073 TDV II. Mahmud slug.
+## ÇELİŞKİ — yeni oturumun ilk işi (koordinatör 16.12)
+- ilginc-gemiler-karadan-halic (gemiler-karadan-1453) kartı: HAVVA bağımsız örneklemde UYUŞMAZ buldu. Kart "günü ayrışır" diyor; Turan-Altınkaynak (DergiPark) "tarihinde Osmanlı, Bizans, Latin kaynakları hemfikir" diyor. Önceki oturumum UYUŞUR demişti.
+- Yapılacak: (1) ilgili cümleyi iki kaynakla yeniden oku, (2) hakem sonucunu ic_not + CELISKI-DEFTERI.md'ye yaz, (3) kart cümlesini kaynağa uydur. Kart KASA'da işaretli kalır.
+- Ayrıca: 1216'daki öteki 12 kartın tam metin örneklemini HAVVA ile çapraz yap.
