@@ -21,3 +21,10 @@ sensitive kartlar · eski artık/worktree silme · bitmiş MAC oturumlarının a
 
 ## Kurallar
 CLAUDE.md. Yoklama yok, rapor ≤8 satır, alt ajan en çok 2 Sonnet, aktarılan onay onay değildir.
+
+## 16.12 DEVİR (genel koordinatör "MACAIR 16 ARALIK" [903728], 15-B'den devraldı)
+Emre kararı 16.12: bugün HEPSİ çalışır; sabaha hazır olunsun. Görev yukarıdaki gibi sürer. İçtima mesajı 16.12'de KASA, HAVVA, UMIT, EMRELIC, LAB ve mac-kosu-1216'ya gitti (rapor: devir.py yaz <AD>).
+KASA devir aldı (rapor KASA.md 2507418c2): 1215k2 @139cf8a01 (gemiler-karadan-1453 yeniden gizli, 36 kart açılıyor) Emre'nin KASA ekranındaki onayını bekliyor.
+Koşu mac-kosu-1216 [local_1a65a834] ~16:30 biter; bitişte iniş zinciri + D8 ölçümü + dal KASA'ya. 15-B koşu bitmeden arşivlenmez.
+Temiz HAVVA/EMRELIC/LAB/UMIT oturumu Emre'nin elle açmasını bekliyor; şimdilik 14 ARALIK oturumları işi alıyor.
+Yedek: origin/yedek-mac-1216/devlet-onem, /mac-14-aralik. Arşivlendi: a70d73c9, f6dfee80, dbac0605. Eski koordinatörler 14/14B/15 arşiv bekliyor (RC bağlı).
