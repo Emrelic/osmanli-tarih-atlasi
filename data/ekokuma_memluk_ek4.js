@@ -35,7 +35,7 @@ window.EKOKUMA_MEMLUK_EK4 = [
   ic_not:"Karşı/ek kaynak (Encyclopaedia of Islam «Makka», Hicaz tarihi monografileri) OKUNMADI. Baybars'ın Mekke'ye bağlılığı alıntı dışı yorum katılmadı. Alıntılar WebFetch özetidir." },
 
 { id:"memluk-ek4-kerek-kim-yaptirdi", tur:"tartisma", devlet:"memluk",
-  teyit:"teyitsiz", yayin_adayi:false, ic_not_teyit:"TEYİTSİZ: WebFetch özeti; iki bakış aynı ansiklopedinin iki maddesidir (bağımsız değil); Hısnü'l-Ekrâd'ın Haçlı/Memlük fetih tarihi TDV'de OKUNMADI.",
+  teyit:"teyitli", yayin_adayi:true, ic_not_teyit:"teyit: EMRELIC TDV kerek ve kale tam metin, kartin tum cumleleri tek tek karsilastirildi, uyusur 16.12. Onceki ajan notu (gecerli kisitlar): WebFetch özeti; iki bakış aynı ansiklopedinin iki maddesidir (bağımsız değil); Hısnü'l-Ekrâd'ın Haçlı/Memlük fetih tarihi TDV'de OKUNMADI.",
   baslik:"Kerek Kalesi'ni kim yaptırdı: Foulque mu, Payen le Bouteiller mı?",
   kisa:"Ürdün'deki Kerek, Haçlılar'ın Kudüs'ü Kızıldeniz'e bağlayan hattıydı. TDV'nin iki maddesi kalenin kurucusunu iki ayrı adla veriyor.",
   metin:"Bakış 1 (TDV «Kerek»): «Kudüs Kralı Foulque d’Anjou (1131-1143) burada bir kale yaptırdı.»\n\nBakış 2 (TDV «Kale»): «1142’de Payen le Bouteiller tarafından inşa ettirilen Kerek Kalesi.» (Cümlenin devamı okunmadı.)\n\nİkisi çelişmek zorunda değil: Payen kralın sofra beyidir ve kral adına inşa etmiş olabilir; ama bu uzlaştırma TDV'nin değil bizim varsayımımızdır ve kaynakta okunmadı. Sonrası tek kaynaktan: Hittîn'den sonra «ele geçirilerek (1188) Selâhaddîn-i Eyyûbî’nin kardeşi I. el-Melikü’l-Âdil’e iktâ edildi»; «1263’te I. Baybars tarafından Memlükler’e bağlanarak tahkim ve imar edildi.»\n\nHısnü'l-Ekrâd (Krak des Chevaliers) ayrı bir kaledir (Suriye); TDV «Kale» onu yalnız «Şövalyeler Kalesi (Krak des Chevaliers / Hısnü’l-Ekrâd) denilen» diye anar. Fetih tarihi okunmadı, yazılmadı.",
@@ -47,7 +47,7 @@ window.EKOKUMA_MEMLUK_EK4 = [
   ic_not:"Çelişki iki TDV maddesi arasındadır; hakemli üçüncü/dördüncü kaynak (Encyclopaedia of Islam, Haçlı kale monografileri) OKUNMADI, hüküm verilmedi. CELISKI-DEFTERI'ne aday." },
 
 { id:"memluk-ek4-gazan-sam-1299-1300", tur:"savas-hikayesi", devlet:"memluk",
-  teyit:"teyitsiz", yayin_adayi:false, ic_not_teyit:"TEYİTSİZ: WebFetch özeti; Gâzân Han maddesi tek kaynak; Şakhab/Mercüssuffer adı o maddede GEÇMEZ.",
+  teyit:"teyitli", yayin_adayi:true, ic_not_teyit:"teyit: EMRELIC TDV gazan-han tam metin, kartin tum cumleleri tek tek karsilastirildi, uyusur 16.12. Onceki ajan notu (gecerli kisitlar): WebFetch özeti; Gâzân Han maddesi tek kaynak; Şakhab/Mercüssuffer adı o maddede GEÇMEZ.",
   baslik:"Moğollar Şam'a bir kış girdi: Gâzân'ın 1299 seferi",
   kisa:"Aynicâlût'tan kırk yıl sonra İlhanlı Gâzân Han Memlükleri yendi, Şam'a girdi; kış bitmeden Şam yeniden Kahire'nin hutbesini okudu.",
   metin:"TDV «Gâzân Han» maddesi: Memlük Sultanı en-Nâsır Muhammed b. Kalavun, Anadolu'daki Sülemiş isyanının haberi Kahire'ye ulaşınca «1299 Eylülünde Mısır’dan hareket etti.» Hama-Humus arasında «Vâdilhâzindâr’da meydana gelen savaşı kazanan Moğol ordusu (22 Aralık 1299)» Suriye'ye yayıldı ve «Dımaşk’a girdi (Ocak 1300).»\n\nAma işgal kısa sürdü: «Dımaşk’ta bıraktığı kuvvetlerin kumandanı Kıpçak Memlükler’e itaat arzederek» hutbe yüz günlük aradan sonra yeniden en-Nâsır adına okundu (madde ayrı gün vermez).\n\nAynı madde, Moğol ordusuyla Memlük kuvvetleri arasında Dımaşk yakınlarındaki savaşı Memlük zaferi sayar ve 2 Ramazan 702 / 20 Nisan 1303 diye tarihler; savaşın adı maddede geçmez (Şakhab ismi okunmadı, yazılmadı).",

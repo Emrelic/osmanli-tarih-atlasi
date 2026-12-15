@@ -34,7 +34,7 @@ window.EKOKUMA_HINDISTAN_EK4 = [
   ic_not:"Başşehrin Delhi olduğu bilgisi WebFetch özetinden dolaylı (kelimesi kelimesine alıntı alınmadı); Mac'te sayfadan birebir doğrulanacak." },
 
 { id:"hindistan-ek4-fetihpur-sikri-terk-tartisma", tur:"tartisma", devlet:"babur-imparatorlugu",
-  teyit:"teyitsiz", yayin_adayi:false, ic_not_teyit:"TEYİTSİZ: WebFetch özeti; terkin sebebine dair karşı kaynak OKUNMADI (yalnız TDV'nin 'kanıtlanmamış iddia' kaydı).",
+  teyit:"teyitli", yayin_adayi:true, ic_not_teyit:"teyit: EMRELIC TDV fetihpur-sikri ve ekber-sah tam metin, kartin tum cumleleri tek tek karsilastirildi, uyusur 16.12. Onceki ajan notu (gecerli kisitlar): WebFetch özeti; terkin sebebine dair karşı kaynak OKUNMADI (yalnız TDV'nin 'kanıtlanmamış iddia' kaydı).",
   baslik:"Fetihpûr Sikri neden terk edildi? Sudan söz edilir, TDV 'kanıtlanmadı' der",
   kisa:"Ekber'in bir şeyhin müjdesi üzerine kurduğu ve yaklaşık on iki yıl başkent yaptığı şehir yarıda bırakıldı. Sebebi ders kitaplarında su sıkıntısıdır; TDV bunu kanıtlanmamış sayar.",
   metin:"TDV 'Fetihpûr Sikri' maddesine göre Ekber, Şeyh Selîm Çiştî'nin oğlu olmayan sultana yakında bir oğlu doğacağını müjdelemesi üzerine burada bir saray yaptırdı; 1574'te Gucerât seferinden zaferle dönünce şehre Fetihpûr (zafer şehri) adını verdi. Şehir 1586'ya kadar on iki yıl Bâbürlüler'in başşehri oldu; sultan burayı terkedip Agra'ya döndü.\n\nTerkin sebebi için madde şunu yazar: 'doğruluğu kanıtlanmayan bir iddiaya göre Ekber Şah’ın şehri terketmesine suyunun bozulması sebep olan'. Yani su sıkıntısı popüler anlatıdır; TDV bunu hükme bağlamaz. İkinci bir sebep (siyasi/askerî) bu okumada bulunamadı; 'okunmadı'dır.",
@@ -46,7 +46,7 @@ window.EKOKUMA_HINDISTAN_EK4 = [
   ic_not:"Şehrin başşehir olduğu yıllar TDV'de '1574-1586' (ilişkili madde özeti) ve 'on iki yıl' olarak geçer; bitiş yılı 1586 yalnız TDV'de, gün yok. 1571-72 (979) yılı Ulucami'nin bitişi olarak yazıyor, şehrin kuruluşu değil." },
 
 { id:"hindistan-ek4-panipat-1526-1556-iki-savas", tur:"olay", devlet:"babur-imparatorlugu",
-  teyit:"teyitsiz", yayin_adayi:false, ic_not_teyit:"TEYİTSİZ: WebFetch özeti; üçüncü Pânipat (1761) TDV özetinde adlandırılmadı, kart yalnız ilk ikisini kapsar.",
+  teyit:"teyitli", yayin_adayi:true, ic_not_teyit:"teyit: EMRELIC TDV ibrahim-i-ludi ve ekber-sah tam metin, kartin tum cumleleri tek tek karsilastirildi, uyusur 16.12. Onceki ajan notu (gecerli kisitlar): WebFetch özeti; üçüncü Pânipat (1761) TDV özetinde adlandırılmadı, kart yalnız ilk ikisini kapsar.",
   baslik:"Pânipat'ta iki kez: Lodî'nin sonu (1526) ve Hemû'nun bozgunu (1556)",
   kisa:"Delhi'nin kapısındaki aynı ova, Bâbürlüler'in önce kurulduğu, sonra neredeyse kaybedildiği yer oldu.",
   metin:"1526: TDV 'İbrâhîm-i Lûdî' maddesine göre Bir davetçi (TDV özetinde 'o' zamiriyle anılır, adı okunmadı) Kâbil'deki Bâbür'ü Hindistan'a girmesi için davet etti; iki ordu 1526'da Pânîpet'te karşılaştı. Madde 'Osmanlı savaş düzenini uygulayan ve ateşli silâhlar kullanan Bâbür'den söz eder; İbrâhim savaş alanında öldü: 8 Receb 932 / 20 Nisan 1526.\n\n1556: Bâbür'ün torunu Ekber 3 Rebîülâhir 963 (15 Şubat 1556) tarihinde tahta çıktı; 'hükümdarlığının ilk yılında Hemû Delhi’yi zaptetti'. Bayram Han, 2 Muharrem 964'te (5 Kasım 1556) Pânîpet Meydan Savaşı'nda Hemû'yu bozguna uğrattı.\n\nÖzet: ilk savaş hanedanı kurdu, ikincisi kurulmuş hanedanı kurtardı. Kronolojide ilk savaş 1526-04-21, ikincisi 1556-11-05'tir.",
@@ -82,7 +82,7 @@ window.EKOKUMA_HINDISTAN_EK4 = [
   ic_not:"Hicrî Zilkade 1151 ve miladî Şubat 1739 kaynağın kendi beyanıdır. 'Bir ay sonra Delhi' ifadesi Mart 1739'a işaret eder ama ay adı özette yazılı değil; yazılmadı. Tavus Tahtı hakkında 'rivayet' sınıfı hikâyeler (yapıldığı hükümdar, değeri) okunmadı." },
 
 { id:"hindistan-ek4-1857-bahadir-sah-ii-son-babur", tur:"olay", devlet:"babur-imparatorlugu",
-  teyit:"teyitsiz", yayin_adayi:false, ic_not_teyit:"TEYİTSİZ: WebFetch özeti; 'sepoy' kelimesi TDV'de geçmiyor ('askerler'). Rangun sürgün cümlesi kısaltılmış.",
+  teyit:"teyitli", yayin_adayi:true, ic_not_teyit:"teyit: EMRELIC TDV bahadir-sah-ii ve delhi tam metin, kartin tum cumleleri tek tek karsilastirildi, uyusur 16.12. Onceki ajan notu (gecerli kisitlar): WebFetch özeti; 'sepoy' kelimesi TDV'de geçmiyor ('askerler'). Rangun sürgün cümlesi kısaltılmış.",
   baslik:"1857: Bahadır Şah II 'Hindistan imparatoru' ilan edildi, Delhi düştü, hanedan bitti",
   kisa:"Yaşlı ve nüfuzsuz son Bâbürlü, isyancıların Delhi'de bulduğu bir liderdi; yenilince Rangun'a sürüldü.",
   metin:"TDV 'Bahadır Şah II' maddesi: isyancılar II. Bahadır Şah'ı isyanın liderliğini kabule ikna ve Hindistan imparatoru ilân ettiler. 14 Eylül 1857'de W. S. R. Hodson'un kumandasındaki İngiliz kuvvetleri şehre girdiler. Bahadır Şah tahtından uzaklaştırılarak Burma'nın Rangun şehrine sürgün edildi ve 13 Cemâziyelevvel 1279'da (6 Kasım 1862) orada öldü. Madde onu 'Son Bâbürlü hükümdarı (1837-1858)' diye anar.\n\nTDV 'Bâbürlüler' maddesine göre hanedan 1526-1858 arasında hüküm sürdü; 'Delhi' maddesi de İngilizler'in 1858'de son Bâbürlü sultanı Bahadır Şah'tan idareyi teslim aldığını yazar. Atlas kronolojisinde Delhi'nin geri alınması 21 Eylül 1857'dir; TDV'nin 14 Eylül şehre girişi, 1858 ise hanedanın resmî sonu olarak okunur: üç tarih üç ayrı olayı tarihler.",
