@@ -1,0 +1,9 @@
+30.11 03:29:38 GRUP cozc BAŞLADI (kök C:/atlas-inis-1130)
+30.11 03:29:38 ▶ py arac/kodla.py coz-c data data/devletler_harita.js
+✓ data → data/devletler_harita.js  (392.26 MB, 83 sn)
+30.11 03:31:02 ◀ çıkış 0 · py arac/kodla.py coz-c data data/devletler_harita.js
+30.11 03:31:02 ▶ py arac/kodla.py coz-c data data/donemler.js donem
+hedef: donem  (donemler.js → donem_parcalar.js + donemler_ust.js)
+✓ data → data/donemler.js  (46.08 MB, 9 sn)
+30.11 03:31:10 ◀ çıkış 0 · py arac/kodla.py coz-c data data/donemler.js donem
+30.11 03:31:10 GRUP cozc BİTTİ: hepsi çıkış 0
