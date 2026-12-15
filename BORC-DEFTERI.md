@@ -587,3 +587,5 @@ Bulut oturumunda WebFetch/curl islamansiklopedisi.org.tr, archive.org, dergipark
 | D-GUN-1971-2000-8 | 15.12 | UMIT 15 ARALIK | **1971-2000 TEYİTSİZ yeniden okuma (kümülatif, 20 gün): DOGRU 17, TEYITSIZ-DENENDI 3** (denetim/GUN-DENETIMI-1971-2000-TUR2-1215.tsv; 'çift' notlu satırlar ~10) | İlk tur arama özetine dayanıyordu; sayfalar gerçekten açılınca verim ~%80. Kalan paketler sürüyor. | UMIT | AÇIK |
 =======
 | D-GUN-1971-2000-8 | 15.12 | UMIT 15 ARALIK | **1971-2000 TEYİTSİZ yeniden okuma (kümülatif, 40 gün): DOGRU 29, TEYITSIZ-DENENDI 11** (denetim/GUN-DENETIMI-1971-2000-TUR2-1215.tsv; 'çift' notlu satırlar ~15) | İlk tur arama özetine dayanıyordu; sayfalar gerçekten açılınca verim ~%80. Kalan paketler sürüyor. | UMIT | AÇIK |
+=======
+| D-GUN-1971-2000-8 | 15.12 | UMIT 15 ARALIK | **1971-2000 TEYİTSİZ yeniden okuma (kümülatif, 60 gün): DOGRU 41, TEYITSIZ-DENENDI 19** (denetim/GUN-DENETIMI-1971-2000-TUR2-1215.tsv; 'çift' notlu satırlar ~17) | İlk tur arama özetine dayanıyordu; sayfalar gerçekten açılınca verim ~%80. Kalan paketler sürüyor. | UMIT | AÇIK |
