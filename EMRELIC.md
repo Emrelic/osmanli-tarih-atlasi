@@ -1,15 +1,15 @@
-# EMRELIC raporu — 15.12.2026 — oturum emrelic-devlet-1215-1
-## Yapılan (dal + commit)
-- origin/emrelic-ek-okuma-aday-1215 @6a31c9cb8: önem 5 ek okuma adayı P1 (200 madde, 244 satır, A95/B90/C59) + P2 (200 madde, 201 satır, A→B kuralıyla A0/B158/C43); TEYIT-IMC-ADAY-1215.tsv (56 kart: 41 TDV bekliyor, 15 akademik okunmadı); BORC B-EMRELIC-1215-5 ve -6.
-- Harita: emrelic-harita-1215-D4D5 (denetim), -D4D5-hat (1960/65/70: 52 kayıt), -D2D3 @53b9450f6 (1975/80/90/1925: 18 kayıt, eşik sınıflaması, D8 dayanağı, ne_iso eki, Ç-D8-1/2 kapandı).
-- yedek-emrelic-* yerel dalların hepsi origin'de aynı SHA (fark 0).
-## Yarım (neden, nerede)
-- D2D3 geoBoundaries --ince --gbgeo turu (HAVVA harita-gbgeo-1215 @2069da50b, 135 ülke dosyası yerelde, commit'siz): bellek kıtlığı yüzünden 2 kez öldürüldü (1960 kesiti); sahip EMRELIC, bitiş: bellekli makinede kesit kesit koşu.
-- Ek okuma A doğrulaması ve 56 kart teyidi: TDV Cloudflare 403, WebSearch kotası dolu; sahip MAC Chrome / LAB.
-## Yapılacak
-- Bellek rahat olunca gb turu (1960→1925), yeni çiftleri d_sinirlar_<yıl>gb.js olarak bu dala.
-- Akademik 15 kart: URL listesi gelince oku.
+# EMRELIC raporu — 16.12.2026 — devir (bağlam ağır)
+## Yapılan (hepsi origin dalında; main'e itilmedi)
+- hizli-yol-ac-1216: 13 UMIT kartı açıldı · hizli-yol-ac-1216b: 15 kart · -1216c: 3 kart · -1216d: 6 kart · -1216e: selahaddin (tek kaynak TDV, ihtiyat ic_not'ta)
+- kart-duzelt-1216: 5 canlı kart düzeltildi · kart-duzelt-1216b: clermont + prut desteksiz cümleler · gizli-kart-aday-1216: aday ve sınama TSV · emrelic-teyit-1215: 33 kartta teyit notu
+## Yarım / açık
+- Borç: BORC-DEFTERI B-EMRELIC-1215-1…9 (-8 okunmayan kartlar, -9 sonraki 30 durumu; kart-duzelt-1216b dalında).
+- "Sonraki 30" sırası: $TEMP/top30b.json (aday TSV sıra 11-40; açılmışlar+hassaslar atlı). Yeniden üret: GIZLI-KART-ADAY-1216.tsv (origin/gizli-kart-aday-1216) üzerinden, scratchpad top30b.js mantığı.
+- TDV bloke kuralı: TDV 16.12'de Chrome'dan 403 verdi; aşılmaz, "okunmadı" yazılır. Selahaddin tam metni 403'ten önce okundu.
+- DergiPark/PDF adayları: onem-iran-a-hosrev-perviz (Argun PDF), onem-iran-b-adududdevle (Bilgin), onem-iran-b-bagrat-1064 (Güven, Sönmez), tartisma-abdulaziz-olumu-1876, ilginc-bayezid-demir-kafes (Zema açık erişim), bizans-manzikert (Neville/Theotokis), onem-iran-b-buhara-ibn-sina (Willinsky/Reisman), komsu-viyana-1529, tartisma-kardes-katli, tartisma-kurulus-gaza-tezi, iran-nadir-sah-hindistan-ganimeti, iran-hataayi-*, iran-hafiz-*; online: sv-pavia-1525 (HLS), sistem-meiji (NDL), ulasim-suveys/panama.
+- Yöntem: Treccani/CIUS Chrome'da JS-render olduğundan curl "yok" yanlış alarm; Chrome sayfa içi fetch (2.5 sn aralık) kullan. PDF: indir → $TEMP/umit_pdf, pdftotext, OCR için gevşek regex.
+- Açma kuralı: teyit:"teyitli", yayin_adayi:true + ic_not_teyit notu; hassas (devrim/darbe/soykırım…) atlanır; ≥8 kart/dal.
 ## Emre'den beklenen
-- MAC Chrome ile TDV okuma kararı (B-EMRELIC-1215-6); d_sinirlar dosyalarının index.html'e bağlanması (KASA/Emre).
+- Yok (push KASA'dan; dalları koordinatör iletir).
 ## Ölçülemeyen
-- devir.py olc --ad EMRELIC çıktı vermedi (zaman aşımı, ~130 worktree); itilmemiş commit: bu dalda 0; commit'siz: arac/devlet_onem_adaylar.py, arac/devlet_onem_yukle.js, denetim/EK-OKUMA-DEVLET-ONCELIK-180-1215.md (HAVVA/devlet-onem-1214 dalında zaten var), veri-kaynak/geoboundaries-adm0/ (HAVVA dalından kopya). Remote Control durumu bu oturumdan ölçülemedi.
+- 5 teyit kartı (B-EMRELIC-1215-7) okunmadı; Hertslet/Somali, bolge0073 TDV II. Mahmud slug.
