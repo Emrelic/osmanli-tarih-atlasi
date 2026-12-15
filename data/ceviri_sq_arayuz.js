@@ -2128,6 +2128,7 @@ Ceviri.ekle("sq","arayuz",{
 "⚔️ Savaş künyesi":["⚔️ Skeda e luftës", "859c9d80"],
 "⚔️ Savaşın Hikâyesi":["⚔️ Historia e luftës", "a0fd297a"],
 "⚖️ Hukuk / Kurum":["⚖️ E drejta / Institucioni", "6798d02a"],
+"⚖️ Tartışma Meselesi":["⚖️ Çështje e debatuar", "b14e0efa"],
 "⚙ Ayarlar":["⚙ Cilësimet", "4a9ee820"],
 "⚙ Bütün ek devletler (":["⚙ Të gjitha shtetet shtesë (", "9b884ab5"],
 "⚙ Bütün ekleri ayarla":["⚙ Cilëso të gjitha shtesat", "4378afda"],

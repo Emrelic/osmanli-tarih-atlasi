@@ -2181,6 +2181,7 @@ Ceviri.ekle("id","arayuz",{
 "⚔️ Savaş künyesi":["⚔️ Kartu perang", "859c9d80"],
 "⚔️ Savaşın Hikâyesi":["⚔️ Kisah Perang", "a0fd297a"],
 "⚖️ Hukuk / Kurum":["⚖️ Hukum / Lembaga", "6798d02a"],
+"⚖️ Tartışma Meselesi":["⚖️ Isu yang diperdebatkan", "b14e0efa"],
 "⚙ Ayarlar":["⚙ Pengaturan", "4a9ee820"],
 "⚙ Bütün ek devletler (":["⚙ Semua negara tambahan (", "9b884ab5"],
 "⚙ Bütün ekleri ayarla":["⚙ Atur semua tambahan", "4378afda"],

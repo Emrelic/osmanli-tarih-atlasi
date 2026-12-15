@@ -2181,6 +2181,7 @@ Ceviri.ekle("az","arayuz",{
 "⚔️ Savaş künyesi":["⚔️ Müharibə künyəsi", "859c9d80"],
 "⚔️ Savaşın Hikâyesi":["⚔️ Müharibənin Hekayəsi", "a0fd297a"],
 "⚖️ Hukuk / Kurum":["⚖️ Hüquq / Qurum", "6798d02a"],
+"⚖️ Tartışma Meselesi":["⚖️ Mübahisəli məsələ", "b14e0efa"],
 "⚙ Ayarlar":["⚙ Tənzimləmələr", "4a9ee820"],
 "⚙ Bütün ek devletler (":["⚙ Bütün əlavə dövlətlər (", "9b884ab5"],
 "⚙ Bütün ekleri ayarla":["⚙ Bütün əlavələri ayarla", "4378afda"],

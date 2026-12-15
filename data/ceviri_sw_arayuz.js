@@ -2181,6 +2181,7 @@ Ceviri.ekle("sw","arayuz",{
 "⚔️ Savaş künyesi":["⚔️ Kitambulisho cha vita", "859c9d80"],
 "⚔️ Savaşın Hikâyesi":["⚔️ Hadithi ya Vita", "a0fd297a"],
 "⚖️ Hukuk / Kurum":["⚖️ Sheria / Taasisi", "6798d02a"],
+"⚖️ Tartışma Meselesi":["⚖️ Suala linalobishaniwa", "b14e0efa"],
 "⚙ Ayarlar":["⚙ Mipangilio", "4a9ee820"],
 "⚙ Bütün ek devletler (":["⚙ Dola zote za ziada (", "9b884ab5"],
 "⚙ Bütün ekleri ayarla":["⚙ Weka mipangilio ya ziada zote", "4378afda"],

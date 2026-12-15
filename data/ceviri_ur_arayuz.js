@@ -2181,6 +2181,7 @@ Ceviri.ekle("ur","arayuz",{
 "⚔️ Savaş künyesi":["⚔️ جنگ کے کوائف", "859c9d80"],
 "⚔️ Savaşın Hikâyesi":["⚔️ جنگ کی کہانی", "a0fd297a"],
 "⚖️ Hukuk / Kurum":["⚖️ قانون / ادارہ", "6798d02a"],
+"⚖️ Tartışma Meselesi":["⚖️ متنازع مسئلہ", "b14e0efa"],
 "⚙ Ayarlar":["⚙ ترتیبات", "4a9ee820"],
 "⚙ Bütün ek devletler (":["⚙ تمام اضافی ریاستیں (", "9b884ab5"],
 "⚙ Bütün ekleri ayarla":["⚙ تمام اضافی کی ترتیب کریں", "4378afda"],

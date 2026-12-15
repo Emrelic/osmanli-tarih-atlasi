@@ -2125,6 +2125,7 @@ Ceviri.ekle("uk","arayuz",{
 "⚔️ Savaş künyesi":["⚔️ Картка війни", "859c9d80"],
 "⚔️ Savaşın Hikâyesi":["⚔️ Історія війни", "a0fd297a"],
 "⚖️ Hukuk / Kurum":["⚖️ Право / Інституція", "6798d02a"],
+"⚖️ Tartışma Meselesi":["⚖️ Дискусійне питання", "b14e0efa"],
 "⚙ Ayarlar":["⚙ Налаштування", "4a9ee820"],
 "⚙ Bütün ek devletler (":["⚙ Усі додаткові держави (", "9b884ab5"],
 "⚙ Bütün ekleri ayarla":["⚙ Налаштувати всі додаткові", "4378afda"],

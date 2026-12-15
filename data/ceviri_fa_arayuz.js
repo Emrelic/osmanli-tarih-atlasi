@@ -2187,6 +2187,7 @@ Ceviri.ekle("fa","arayuz",{
 "⚔️ Savaş künyesi":["⚔️ شناسنامهٔ جنگ", "859c9d80"],
 "⚔️ Savaşın Hikâyesi":["⚔️ داستان جنگ", "a0fd297a"],
 "⚖️ Hukuk / Kurum":["⚖️ حقوق / نهاد", "6798d02a"],
+"⚖️ Tartışma Meselesi":["⚖️ مسئله‌ی مورد بحث", "b14e0efa"],
 "⚙ Ayarlar":["⚙ تنظیمات", "4a9ee820"],
 "⚙ Bütün ek devletler (":["⚙ همهٔ دولت‌های افزوده (", "9b884ab5"],
 "⚙ Bütün ekleri ayarla":["⚙ تنظیم همهٔ افزوده‌ها", "4378afda"],

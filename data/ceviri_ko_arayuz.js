@@ -2125,6 +2125,7 @@ Ceviri.ekle("ko","arayuz",{
 "⚔️ Savaş künyesi":["⚔️ 전쟁 개요", "859c9d80"],
 "⚔️ Savaşın Hikâyesi":["⚔️ 전쟁 이야기", "a0fd297a"],
 "⚖️ Hukuk / Kurum":["⚖️ 법 / 제도", "6798d02a"],
+"⚖️ Tartışma Meselesi":["⚖️ 논쟁적 쟁점", "b14e0efa"],
 "⚙ Ayarlar":["⚙ 설정", "4a9ee820"],
 "⚙ Bütün ek devletler (":["⚙ 모든 추가 국가 (", "9b884ab5"],
 "⚙ Bütün ekleri ayarla":["⚙ 모든 추가 항목 설정", "4378afda"],

@@ -14267,7 +14267,8 @@ var _EKOKUMA_DOSYA_ADLARI = [
   "ekokuma_sistem_1214_b", "ekokuma_teknoloji", "ekokuma_ulasim_1214",
   "ekokuma_onem_memluk_1214", "ekokuma_onem_mogol_ilhanli_1214",
   // UMIT tür pilotları (15 Aralık 2026): seyahat-ani 10 kart, kabile-halk 9 kart — hepsi gizli.
-  "ekokuma_seyahat_1215", "ekokuma_kabile_1215", "ekokuma_kavram_lab_1215"
+  "ekokuma_seyahat_1215", "ekokuma_kabile_1215", "ekokuma_kavram_lab_1215",
+  "ekokuma_tartisma_1215"
 ];
 // 🔴🔴 13 Eylül 2026 — SONSUZ ÖZ-ÖZYİNELEME (D029, canlı tarayıcıda
 // yakalandı, "Maximum call stack size exceeded"). ESKİ HÂLİ: `deneniyor`
@@ -14518,6 +14519,8 @@ var EKOKUMA_TUR = {
   // ve kabile/halk anlatısı. Kartlar şimdilik yayin_adayi:false (ikinci okuyucu bekliyor).
   "seyahat-ani":     { etiket: "🧭 Seyahat Anısı",     kaynak: function () { return _ekHavuz(); } },
   "kabile-halk":     { etiket: "🏕️ Kabile ve Halk",    kaynak: function () { return _ekHavuz(); } },
+  // 15 Aralık 2026 — UMIT pilotu (umit-tartisma-1215): ülkelerin en çok tartışılan meseleleri.
+  "tartisma-meselesi": { etiket: "⚖️ Tartışma Meselesi", kaynak: function () { return _ekHavuz(); } },
   // 🆕 23 Eylül 2026 — parti 0076 / H-0008. Küçük ve "niçin ayrı devlet"
   // sorusu sorulan yapıların doğuş dinamiğini anlatan kategori. Kaynağı
   // ötekilerle AYNI havuz (`_ekHavuz`); kartları yalnız `tur` değeri ayırır.

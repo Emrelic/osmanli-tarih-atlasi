@@ -2327,6 +2327,7 @@ Ceviri.ekle("es","arayuz",{
 "⚔️ Savaş künyesi":["⚔️ Ficha de la guerra", "859c9d80"],
 "⚔️ Savaşın Hikâyesi":["⚔️ Historia de la guerra", "a0fd297a"],
 "⚖️ Hukuk / Kurum":["⚖️ Derecho / Institución", "6798d02a"],
+"⚖️ Tartışma Meselesi":["⚖️ Cuestión debatida", "b14e0efa"],
 "⚙ Ayarlar":["⚙ Ajustes", "4a9ee820"],
 "⚙ Bütün ek devletler (":["⚙ Todos los estados adicionales (", "9b884ab5"],
 "⚙ Bütün ekleri ayarla":["⚙ Ajustar todos los adicionales", "4378afda"],

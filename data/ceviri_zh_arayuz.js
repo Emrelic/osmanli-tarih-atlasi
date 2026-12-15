@@ -2187,6 +2187,7 @@ Ceviri.ekle("zh","arayuz",{
 "⚔️ Savaş künyesi":["⚔️ 战争档案", "859c9d80"],
 "⚔️ Savaşın Hikâyesi":["⚔️ 战争故事", "a0fd297a"],
 "⚖️ Hukuk / Kurum":["⚖️ 法律/制度", "6798d02a"],
+"⚖️ Tartışma Meselesi":["⚖️ 争议问题", "b14e0efa"],
 "⚙ Ayarlar":["⚙ 设置", "4a9ee820"],
 "⚙ Bütün ek devletler (":["⚙ 所有附加国家（", "9b884ab5"],
 "⚙ Bütün ekleri ayarla":["⚙ 设置所有附加项", "4378afda"],

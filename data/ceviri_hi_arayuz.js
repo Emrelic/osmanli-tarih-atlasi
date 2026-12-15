@@ -2187,6 +2187,7 @@ Ceviri.ekle("hi","arayuz",{
 "⚔️ Savaş künyesi":["⚔️ युद्ध का परिचय-पत्र", "859c9d80"],
 "⚔️ Savaşın Hikâyesi":["⚔️ युद्ध की कहानी", "a0fd297a"],
 "⚖️ Hukuk / Kurum":["⚖️ विधि / संस्था", "6798d02a"],
+"⚖️ Tartışma Meselesi":["⚖️ विवादित प्रश्न", "b14e0efa"],
 "⚙ Ayarlar":["⚙ सेटिंग", "4a9ee820"],
 "⚙ Bütün ek devletler (":["⚙ सभी अतिरिक्त राज्य (", "9b884ab5"],
 "⚙ Bütün ekleri ayarla":["⚙ सभी अतिरिक्त की सेटिंग करें", "4378afda"],
