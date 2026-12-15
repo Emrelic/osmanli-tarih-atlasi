@@ -242,6 +242,41 @@ def gb_geometri(ka, kb, cs_o, ne_ps):
         if r["gecti"]: break
     return en
 
+# --- KISMI kip (--kismi; MACAIR 15.12 harita borcu): butun cift esigi gecemiyorsa NE cizgisinin GECEN kesimleri yazilir.
+# Her 500 m'lik orneklem noktasi icin uc sart: (1) CShapes kesit ortak sinirinin 2000'e kadar DEGISMEYEN kesimine
+# (CShapes 2000 sinirlarina <= 2 km) <= 5 km (CShapes cozunurlugu); (2) geoBoundaries A ulkesi sinirina <= ESIK;
+# (3) geoBoundaries B ulkesi sinirina <= ESIK (iki ayri sayisallastirma da NE ile anlasmali). Ardisik gecen noktalarin
+# >= KISMI_MIN_KM uzunlugundaki kosusu bir hat parcasi olur; kalan kesim BORC'ta kalir. geoBoundaries yalniz OLCUT.
+KISMI = "--kismi" in a
+KISMI_MIN_KM = 10
+trg = pyproj.Transformer.from_crs(6933, 4326, always_xy=True).transform
+def kismi_parcalar(ka, kb, cs_o, tum):
+    na, nb = NE[CSNE[ka]][0], NE[CSNE[kb]][0]
+    ia, ib = ISO.get(na), ISO.get(nb)
+    ga, gb_ = gbgeo(ia), gbgeo(ib)
+    if ga is None or gb_ is None: return [], {"neden": "ince veri yok"}
+    ra, rb = ga.boundary, gb_.boundary
+    cs_deg = cs_o.intersection(bugun_sinir().buffer(2000))
+    if cs_deg.is_empty: return [], {"neden": "CShapes ortak sinirinin hicbir kesimi 2000'e kadar ayni kalmiyor"}
+    from shapely.ops import substring
+    adim, cikan, top, yaz = 500.0, [], 0.0, 0.0
+    for p in tum:
+        n = max(2, int(p.length / adim)); top += p.length
+        ok = []
+        for i in range(n + 1):
+            q = p.interpolate(i / n, normalized=True)
+            ok.append(q.distance(cs_deg) <= 5000 and q.distance(ra) <= ESIK_KM * 1000 and q.distance(rb) <= ESIK_KM * 1000)
+        i = 0
+        while i <= n:
+            if not ok[i]: i += 1; continue
+            j = i
+            while j + 1 <= n and ok[j + 1]: j += 1
+            d0, d1 = p.length * i / n, p.length * j / n
+            if d1 - d0 >= KISMI_MIN_KM * 1000:
+                cikan.append(transform(trg, substring(p, d0, d1))); yaz += d1 - d0
+            i = j + 1
+    return cikan, {"yazilan_km": round(yaz / 1000, 1), "toplam_km": round(top / 1000, 1), "pay": round(yaz / top, 3) if top else 0}
+
 _IC = {}
 def sahip_penceresi(kod, sahibi):
     """kesitteki poligonun icindeki yerlesimlerin cogunluk (>=%60) sahibinin `sahibi` oldugu, GUN'u iceren en genis [f, t)."""
@@ -288,6 +323,82 @@ def yama_uygula(ta, tb, q):
         if (q[i], q[i + 1]) == (u, v): return q[:i + 1] + ara + q[i + 1:], nt
         if (q[i], q[i + 1]) == (v, u): return q[:i + 1] + ara[::-1] + q[i + 1:], nt
     raise SystemExit("YAMA uygulanamadi: %s-%s koseleri bulunamadi" % (ta, tb))
+# --- UC UZATMA (--uc-uzat <rapor.tsv>; --gun 1923-10-28; MACAIR 15.12 + LAB-HAT-1923-UC-1215): 1923-10-29 eski proje
+# kapsaminin ucudur, sinir degisimi degil. t'si 1923-10-29 olan kategori D hatlarin t'si, ayni cift icin ILK su gune
+# uzatilir: CShapes ortak sinirinin degistigi/kaydin bittigi gun, iki kunyeden birinin sonu, atlas cogunluk sahibinin
+# degistigi gun, ayni ciftin bir sonraki hattinin basladigi gun, 2000-12-31. Sart: hat 1923 CShapes ortak sinirina p95 <= 5 km
+# (hat o sinirin kendisi). Geometriye dokunulmaz; yalniz t degisir ve "t_uzatma" alani eklenir.
+if "--uc-uzat" in a:
+    from shapely.geometry import LineString
+    UC = "1923-10-29"
+    rapor_yol = a[a.index("--uc-uzat") + 1]
+    js4 = ("const fs=require('fs'),vm=require('vm');const w={};w.window=w;vm.createContext(w);"
+           "vm.runInContext(fs.readFileSync(process.argv[1],'utf8'),w);const o=[];"
+           "for(const k of Object.keys(w)){if(!/^D_SINIRLAR/.test(k))continue;const v=w[k];if(Array.isArray(v))for(const d of v)if(d&&d.taraflar)o.push([d.id,d.taraflar,d.f,d.t,d.kategori,d.hat||null]);}"
+           "process.stdout.write(JSON.stringify(o))")
+    rapor, say = [], Counter()
+    for dos in [f.replace("\\", "/") for f in sorted(glob.glob("data/d_sinirlar*.js"))]:
+        recs = json.loads(subprocess.run(["node", "-e", js4, dos], capture_output=True, cwd=KOK).stdout.decode("utf-8"))
+        metin = open(dos, encoding="utf-8").read(); degisti_mi = False
+        for (i_, tf, f_, t_, kat, hat) in recs:
+            if t_ != UC: continue
+            r = {"dosya": dos, "id": i_, "taraflar": "|".join(tf), "kategori": kat}
+            rapor.append(r)
+            ta, tb = tf
+            if kat not in ("D", None) or not hat:   # kategori'siz eski kayit (afrika: sinif E + hat) D sayilir
+                r["sonuc"] = "UZATILMAZ: kategori %s%s" % (kat, "" if hat else ", hat yok"); continue
+            if min(KUNYE.get(ta, ["", UC])[1], KUNYE.get(tb, ["", UC])[1]) <= UC:
+                r["sonuc"] = "UZATILMAZ: bir taraf 1923-10-29'a kadar bitiyor"; continue
+            ka_ = [k for k in KES if ESL.get(k) == ta]; kb_ = [k for k in KES if ESL.get(k) == tb]
+            if not ka_ or not kb_:
+                r["sonuc"] = "BORC: CShapes 1923 eslesmesi yok (%s%s)" % ("" if ka_ else ta + " ", "" if kb_ else tb); continue
+            H = transform(tr, LineString(hat))
+            en = None
+            for ka in ka_:
+                for kb in kb_:
+                    o = ort(geo(ka, KES[ka]), geo(kb, KES[kb]))
+                    if o is None: continue
+                    pp = _p95([H], o, 1000)
+                    if en is None or pp < en[0]: en = (pp, ka, kb)
+            if en is None:
+                r["sonuc"] = "BORC: CShapes 1923'te iki tarafin ortak siniri yok"; continue
+            pp, ka, kb = en
+            r["cs_p95_km"] = round(pp, 2); r["cs"] = "%s|%s" % (KAY[ka][KES[ka]][2], KAY[kb][KES[kb]][2])
+            if pp > 5:
+                r["sonuc"] = "BORC: hat CShapes 1923 ortak sinirina p95 %.1f km (> 5 km) - ayni sinir oldugu olculemedi" % pp; continue
+            ilk, son = pencere(ka, kb)
+            ard = sorted(ff for (ff, tt, i2) in VAR[frozenset(tf)] if ff >= UC and i2 != i_)
+            if ard and ard[0] == UC:
+                r["sonuc"] = "GEREK YOK: ardil hat 1923-10-29'da basliyor"; continue
+            ad_ = [((son + datetime.timedelta(days=1)).isoformat(), "CShapes'te ortak sinir degisiyor ya da kayit bitiyor (%s)" % son.isoformat()),
+                   (KUNYE.get(ta, ["", "2000-12-31"])[1], "kunye sonu " + ta), (KUNYE.get(tb, ["", "2000-12-31"])[1], "kunye sonu " + tb),
+                   (sahip_penceresi(ka, ta)[1], "atlas cogunluk sahibi degisiyor (%s)" % ta),
+                   (sahip_penceresi(kb, tb)[1], "atlas cogunluk sahibi degisiyor (%s)" % tb), ("2000-12-31", "ust sinir 2000-12-31")]
+            if ard: ad_.append((ard[0], "ayni ciftin sonraki hatti basliyor"))
+            t_yeni, neden = min(ad_)
+            if t_yeni <= UC:
+                r["sonuc"] = "BORC: uzatilamaz (%s)" % neden; continue
+            m = re.search(r'"id":\s*"%s"' % re.escape(i_), metin)
+            sonraki = re.search(r'"id":\s*"', metin[m.end():]) if m else None
+            bit = m.end() + (sonraki.start() if sonraki else len(metin) - m.end()) if m else 0
+            mt = re.compile(r'"t":(\s*)"1923-10-29"').search(metin, m.end(), bit) if m else None
+            if not mt:
+                r["sonuc"] = "HATA: kayit metninde t bulunamadi"; continue
+            uz = {"eski_t": UC, "neden": neden, "olcut": "CShapes 2.0 ortak sinir %s: 1923 hatti p95 %.1f km; sinir %s..%s ayni (+-2 km/%%97)" % (r["cs"], pp, ilk.isoformat(), son.isoformat()),
+                  "kaynak": "LAB-HAT-1923-UC-1215 + harita_kesit_hat.py --uc-uzat (15.12.2026); antlasma metni OKUNMADI"}
+            yeni = '"t":%s"%s","t_uzatma":%s' % (mt.group(1), t_yeni, json.dumps(uz, ensure_ascii=False, separators=(",", ":")))
+            metin = metin[:mt.start()] + yeni + metin[mt.end():]; degisti_mi = True
+            r["sonuc"] = "UZATILDI"; r["t_yeni"] = t_yeni; r["neden"] = neden
+        if degisti_mi:
+            open(dos, "w", encoding="utf-8", newline="").write(metin)
+    for r in rapor: say[r["sonuc"].split(":")[0].split(" (")[0]] += 1
+    alan = ["dosya", "id", "taraflar", "kategori", "cs", "cs_p95_km", "sonuc", "t_yeni", "neden"]
+    with open(rapor_yol, "w", encoding="utf-8", newline="\n") as f:
+        f.write("\t".join(alan) + "\n")
+        for r in rapor: f.write("\t".join(str(r.get(k, "")) for k in alan) + "\n")
+    print("1923 uc kaydi:", len(rapor), dict(say))
+    sys.exit(0)
+
 kodlar = sorted(KES)
 _say = Counter()
 for x in range(len(kodlar)):
@@ -339,7 +450,7 @@ for x in range(len(kodlar)):
         p95 = ds[int(0.95 * (len(ds) - 1))]
         kapsama = cs_o.intersection(unary_union(tum).buffer(ESIK_KM * 1000)).length / cs_o.length
         kay.update({"p95_km": round(p95, 2), "kapsama": round(kapsama, 3), "ne": [NE[CSNE[ka]][0], NE[CSNE[kb]][0]]})
-        ince_not = ""; gb_lisans = ""
+        ince_not = ""; gb_lisans = ""; kismi_not = ""
         if not (p95 <= ESIK_KM and kapsama >= 0.90):
             ince = ince_olc(ka, kb, A, B, cs_o, tum, ps) if INCE else None
             gbg = gb_geometri(ka, kb, cs_o, ps) if (GBGEO and ince and ince.get("neden") == "ince veriye gore de esik asildi") else None
@@ -356,14 +467,26 @@ for x in range(len(kodlar)):
                 kay["sonuc"] = "YAZILDI (geoBoundaries)"
             elif not ince or not ince["gecti"]:
                 if gbg: ince["gbgeo"] = {k_: v_ for k_, v_ in gbg.items() if k_ not in ("ps", "A")}
-                kay["sonuc"] = "ESIK ASILDI (BORC)"
                 if INCE: kay["ince"] = ince or {"neden": "ince veri yok"}
-                continue
-            if not gb_lisans: kay["ince"] = ince
-            if not gb_lisans: ince_not = (" | INCE OLCUT: CShapes p95 %.1f km (CShapes cozunurlugu; ayni sinir, 5 km esigi), kesitten 2000'e degismedi "
+                kps, kst = kismi_parcalar(ka, kb, cs_o, tum) if (KISMI and INCE) else ([], {})
+                if kst: kay["kismi"] = kst
+                if not kps:
+                    kay["sonuc"] = "ESIK ASILDI (BORC)"
+                    continue
+                ps = kps
+                kismi_not = (" | KISMI HAT: butun cift esigi gecmedi (%s); yalniz NE cizgisinin su sartlari 500 m adimla ARALIKSIZ "
+                             "saglayan >= %d km kesimleri yazildi: CShapes kesit sinirinin 2000'e kadar degismeyen kesimine <= 5 km, "
+                             "geoBoundaries %s ve %s sinirlarinin IKISINE de <= %.0f km (geoBoundaries yalniz OLCUT). Yazilan %.1f / %.1f km "
+                             "(%%%d); KALAN KESIM BORC-DEFTERI B-HAVVA-1215-5") % (
+                    (ince or {}).get("neden", "?"), KISMI_MIN_KM, ince["iso"][0], ince["iso"][1], ESIK_KM,
+                    kst["yazilan_km"], kst["toplam_km"], round(kst["pay"] * 100))
+                ince_not = kismi_not
+                kay["sonuc"] = "YAZILDI (kismi)"
+            if not gb_lisans and not kismi_not: kay["ince"] = ince
+            if not gb_lisans and not kismi_not: ince_not = (" | INCE OLCUT: CShapes p95 %.1f km (CShapes cozunurlugu; ayni sinir, 5 km esigi), kesitten 2000'e degismedi "
                         "(CShapes 2000 sinirlarina p95 %.1f km), NE -> geoBoundaries %s ortak siniri p95 %.1f km, kapsama %%%d "
                         "(geoBoundaries yalniz OLCUT, geometri DEGIL)") % (p95, ince["bugun_p95"], "/".join(ince["iso"]), ince["gb_p95"], round(ince["gb_kapsama"] * 100))
-        if not gb_lisans: kay["sonuc"] = "YAZILDI" + (" (ince)" if ince_not else "")
+        if not gb_lisans and not kismi_not: kay["sonuc"] = "YAZILDI" + (" (ince)" if ince_not else "")
         sid = "%s-%s" % (ta[:12], tb[:12])
         _say[sid] += 1
         if _say[sid] > 1: sid += "-%d" % _say[sid]   # ayni taraflar, ayri ortak sinir (Kenya-Tanganika / Uganda-Tanganika)
