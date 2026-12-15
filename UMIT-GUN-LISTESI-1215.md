@@ -170,3 +170,21 @@ Kaynak tablo (kaynak künyeleri, notlar): `denetim/GUN-DENETIMI-1971-2000-1215.t
 | 1999-10-25 | TEYITSIZ | 1999-10-25 | BMGK 1272 ile UNTAET kurulusu | m-031998,m-031997,m-018874 |
 | 1999-12-20 | DOGRU | 1999-12-20 | Makao'nun Cin'e devri | m-032010,m-032009,m-032011 |
 | 1999-12-31 | TEYITSIZ | 1999-12-31 | Panama Kanali'nin Panama'ya devri | m-032015 |
+
+## DÜZELTME (15.12, UMIT) — 'EKSIK' ve 'TEYITSIZ-EKSIK' satırları hakkında
+
+Bu listedeki **EKSIK / TEYITSIZ-EKSIK** satırlarının çoğu YANLIŞ alarmdı: gün listem `antlasma` türünü dışarıda bırakmıştı. Atlasta ZATEN VAR: Palau 1994-10-01 (m-031796), BM GK 956 (m-031803), Brioni 1991-07-07 (m-031547/8), Belovej 1991-12-08 (m-031597), Alma-Ata 1991-12-21, Bosna referandumu 1992-03-01 (m-031628) ve AT tanıması 1992-04-06 (m-031644), Eritre referandumu 1993-04-23 (m-031706) ve BM üyeliği 1993-05-28 (m-031717), Dakka/Bahreyn günleri.
+
+**Gerçekten eksik 8 olay (hat işi için bu günler):**
+| gün | olay | durum |
+|---|---|---|
+| 1982-04-25 | İsrail Sina'dan çekildi, Mısır'a döndü | YAZILDI m-034426 (dal harita-geriye-umit-1215 @ef28e380f); iki ABD resmî belgesi okundu, akademik bağımsız kaynak okunmadı |
+| 1976-06-29 | Seyşeller bağımsızlığı | DOĞRULANDI (Seychelles Act 1976 s.1 + UNTS 1023 I-15022) ama atlasta KÜNYE YOK |
+| 1976-07-02 | Vietnam Sosyalist Cumhuriyeti, resmî birleşme | DOĞRULANDI (1992 Anayasa Önsözü + Vietnam Law Magazine) ama 1976 künyesi YOK |
+| 1975-10-01 | Tuvalu ayrı İngiliz bağımlılığı | kaynaksız |
+| 1971-11-30 | İran Abu Musa/Tunb | kaynaksız (29/30 Kasım ayrışıyor) |
+| 1981-12-14 | Golan Yasası | kaynaksız |
+| 1990-09-12 | Almanya Nihai Düzenleme Antlaşması | kaynaksız |
+| 1991-10-08 | Brioni moratoryumunun bitişi | kaynaksız |
+
+Hat işi notu: Seyşeller ve Vietnam (1976) künyesi açılmadan madde yazılamaz; künye/boya işi MAC/EMRELIC.
