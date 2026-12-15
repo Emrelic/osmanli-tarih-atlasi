@@ -5005,11 +5005,14 @@ BOYALAR = {
     "singapur-kolonisi": ("Singapur Kolonisi", "#188a24"),
     "sistan-mihribani": ("Mihribânîler (Sistan Melikleri)", "#d8cc2a"),
     "sunik-kralligi": ("Sünik (Bağk) Krallığı", "#96de24"),
+    "seyseller": ("Seyşeller Cumhuriyeti", "#1fa5b8"),
     "trinh-lordlari": ("Trịnh Lordları (Đàng Ngoài)", "#9cfc06"),
     "tripura-manikya": ("Tripura (Hill Tippera) Manikya Krallığı", "#f6fc06"),
     "van-diemens-land": ("Van Diemen's Land (Tazmanya) Kolonisi", "#f0a248"),
+    "vietnam-sosyalist-cumhuriyeti": ("Vietnam Sosyalist Cumhuriyeti", "#c4372b"),
     "viktorya-kolonisi": ("Viktorya Kolonisi", "#d23600"),
     "xi-liang-li-gao": ("Batı Liang (Li Gao, 西涼)", "#96de2a"),
+    "yukari-volta-somurgesi": ("Yukarı Volta Sömürgesi (1919-1932)", "#b8721f"),
 }
 
 
