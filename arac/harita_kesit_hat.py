@@ -126,6 +126,15 @@ for kod, i in KES.items():
         ka = cg.intersection(NEP[j]).area
         if ka / cg.area >= 0.85 and ka / NEP[j].area >= 0.85:
             CSNE[kod] = j
+# --ne-zorla 460=Togo,434=Benin : kesitteki CShapes birimi bugunku NE ulkesinin bir kismini/fazlasini kapsasa da
+# (Alman Togosu = Togo + Ingiliz Togosu) o NE ulkesi kullanilir. Ortak sinir yine CShapes siniriyla olculur
+# (p95/kapsama esigi gecerli); yalniz NE ve CShapes'te ayni kalan kesim yazilir (--kismi ile).
+if "--ne-zorla" in a:
+    _adlar = {n: j for j, (n, _) in enumerate(NE)}
+    for _p in a[a.index("--ne-zorla") + 1].split(","):
+        _k, _n = _p.split("=")
+        if int(_k) in KES and _n in _adlar:
+            CSNE[int(_k)] = _adlar[_n]
 
 def ort(ga, gb):
     if not ga.buffer(2000).intersects(gb): return None
