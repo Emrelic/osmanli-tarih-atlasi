@@ -1725,6 +1725,7 @@ Ceviri.ekle("en","arayuz",{
 "Vezirler ve Paşalar":["Viziers and Pashas", "172d0e02"],
 "Volkan, tsunami, kasırga":["Volcano, tsunami, hurricane", "d372f74f"],
 "Vuruş":["Strike", "e7783aad"],
+"X ile devam et":["Continue with X", "8addeb7b"],
 "XIV. yüzyıl başı — TDV tam tarih vermez":["early 14th century — TDV gives no full date", "34b928ed"],
 "XV. yüzyıl":["15th century", "a70bdf53"],
 "XVI. yüzyıl ortası":["mid-16th century", "ab6f65f6"],

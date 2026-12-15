@@ -1623,6 +1623,7 @@ Ceviri.ekle("el","arayuz",{
 "Vezirler ve Paşalar":["Βεζίρηδες και Πασάδες", "172d0e02"],
 "Volkan, tsunami, kasırga":["Ηφαίστειο, τσουνάμι, τυφώνας", "d372f74f"],
 "Vuruş":["Κρούση", "e7783aad"],
+"X ile devam et":["Συνέχεια με X", "8addeb7b"],
 "XIV. yüzyıl başı — TDV tam tarih vermez":["αρχές του 14ου αιώνα — το TDV δεν δίνει πλήρη ημερομηνία", "34b928ed"],
 "XV. yüzyıl":["15ος αιώνας", "a70bdf53"],
 "XVI. yüzyıl ortası":["μέσα του 16ου αιώνα", "ab6f65f6"],

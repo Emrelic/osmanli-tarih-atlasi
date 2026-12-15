@@ -1623,6 +1623,7 @@ Ceviri.ekle("bn","arayuz",{
 "Vezirler ve Paşalar":["উজির ও পাশা", "172d0e02"],
 "Volkan, tsunami, kasırga":["আগ্নেয়গিরি, সুনামি, ঘূর্ণিঝড়", "d372f74f"],
 "Vuruş":["আঘাত", "e7783aad"],
+"X ile devam et":["X দিয়ে চালিয়ে যান", "8addeb7b"],
 "XIV. yüzyıl başı — TDV tam tarih vermez":["চতুর্দশ শতকের শুরু — TDV পূর্ণ তারিখ দেয় না", "34b928ed"],
 "XV. yüzyıl":["পঞ্চদশ শতক", "a70bdf53"],
 "XVI. yüzyıl ortası":["ষোড়শ শতকের মাঝামাঝি", "ab6f65f6"],

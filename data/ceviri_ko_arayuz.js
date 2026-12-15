@@ -1587,6 +1587,7 @@ Ceviri.ekle("ko","arayuz",{
 "Vezirler ve Paşalar":["재상과 파샤", "172d0e02"],
 "Volkan, tsunami, kasırga":["화산, 지진해일, 허리케인", "d372f74f"],
 "Vuruş":["타격", "e7783aad"],
+"X ile devam et":["X로 계속하기", "8addeb7b"],
 "XIV. yüzyıl başı — TDV tam tarih vermez":["14세기 초 — TDV는 정확한 날짜를 제시하지 않음", "34b928ed"],
 "XV. yüzyıl":["15세기", "a70bdf53"],
 "XVI. yüzyıl ortası":["16세기 중엽", "ab6f65f6"],

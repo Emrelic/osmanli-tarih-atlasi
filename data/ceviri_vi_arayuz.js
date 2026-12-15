@@ -1590,6 +1590,7 @@ Ceviri.ekle("vi","arayuz",{
 "Vezirler ve Paşalar":["Tể tướng và pasha", "172d0e02"],
 "Volkan, tsunami, kasırga":["Núi lửa, sóng thần, bão", "d372f74f"],
 "Vuruş":["Đòn đánh", "e7783aad"],
+"X ile devam et":["Tiếp tục với X", "8addeb7b"],
 "XIV. yüzyıl başı — TDV tam tarih vermez":["đầu thế kỷ XIV — TDV không cho ngày đầy đủ", "34b928ed"],
 "XV. yüzyıl":["Thế kỷ XV", "a70bdf53"],
 "XVI. yüzyıl ortası":["giữa thế kỷ XVI", "ab6f65f6"],
