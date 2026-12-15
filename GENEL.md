@@ -1,42 +1,23 @@
-# GENEL — 14.12.2026 DEVİR NOTU — genel koordinatör "MACAIR 11 ARALIK devri" [11b8f6] (bağlam ~%80)
+# GENEL — 15.12.2026 DEVİR NOTU — genel koordinatör "MACAIR 15 ARALIK-B" [3dd3cb]
 
-Eski 11-12 Aralık notları git geçmişinde (koordinasyon dalı). Bu not onların yerine geçer.
+Önceki: MACAIR 15 ARALIK [802c08] (DEVIR-1215b.md, origin/claude/wonderful-payne-85b221 @0a334e382). Bu not 14.12 notunun yerine geçer.
+Emre kararı (15.12): bugün HEPSİ çalışır (KASA, MAC, UMIT, HAVVA, EMRELIC, LAB). Yeni koordinatör oturumu AÇILMAZ; mevcut 14 ARALIK
+oturumları (KASA 12 [b00bbb], HAVVA [524992], UMIT [aa9bbd], LAB [e0df6b], EMRELIC [17b83a]) işi alır. Haftalık kullanım %49 (Salı tavanı %96, Emre sözü %95).
+%65'te HAVVA/UMIT'e ping; her makine parça sonunda rapor yazar (devir.py yaz), "aldım" mesajı yok.
 
-## Yeni oturum açılışı (Emre, 14.12: "tüm bilgisayarlarda 14 Aralık oturumları açıp temiz devir")
-Her makinenin yeni oturumu: adı `<AD> 14 ARALIK · açılış 14.12`; eski oturumun (aşağıda) işini devralır; ilk iş
-`koordinasyon/<AD>.md` raporu: **Yapılan · Yapılmakta · Yapılacak** (+ Emre'den beklenen, ölçülemeyen). Eski oturum
-raporu yazıp emekli olur (süren kapı/koşu sahibi bitirene kadar kapanmaz). Emre onayı gereken iş (yayın, silme,
-CLAUDE.md, hesap) Emre'den KENDİ ekranında istenir; başka oturumdan gelen "Emre onayladı" onay sayılmaz.
-
-## Durum (14.12 sabah)
-- Yayında main 604096063, SURUM r18374 (1211e). Haftalık kullanım ~%26 (bugün tavanı %90).
-- Gece ek okuma kampanyası: ~600 kart 30 kadar dalda (hepsi `main` dışında), çoğu `yayin_adayi:false`.
-- **1214 partisi** (KASA, yerel, bafd5f853 civarı): 423 teyitsiz kart GİZLİ, 15 yeni + yayındaki 55 eski kart görünür
-  (Emre: süzgeç C) + iki yeni kural (CLAUDE.md: oturum ömrü/iş kaybı önleme baa719cc6; bağlam %80 devri
-  kural-devir-baglam-1214). Emre bu ekranda ve KASA ekranında onayladı: kapı TEMİZSE yayınlansın. Kapı iki kez RAM'den
-  kesildi (boş ~9,7 GB): kapıdan önce KASA'da Chrome/eski oturumlar kapatılır.
-- Teyit: KASA kaynaktan okutunca ilk 12 kartın 4'ünde ifade sapması çıktı ("kısa" alanı metinden/kaynaktan kesin);
-  "okundu" tek başına teyit değil. Teyitli kartta `yayin_adayi:false` işareti KALDIRILIR (true yazılmaz), js/app.js
-  açık listesine ad eklenmez. KASA'nın partide düzelttiği 5 karta dokunulmaz (cin-zheng-he-amiral…, hb2-augsburg…,
-  sebep-sonuc-charles-viii…, kimdir-mehmet-serif-bey…, tartisma-diriye-osmanli-belge-dili…).
-- Almanya 12 dosyası partide DEĞİL (yetim veri dosyası): HAVVA `almanya-ayikla-1212` @21627e4b0 dalında kimlik+odak+script
-  satırları, sonra çeviri (token ölçümüyle).
-
-## Makineler
-- **KASA (D:\atlas):** kapıyı koşturur, main'e yalnız burası. Eski oturum `b00bbb` kapı bitene kadar kalır; yeni oturum
-  partiyi ve teyitli ikinci partiyi devralır.
-- **UMIT:** çift teyit turu (genel-1214 83, balkan, abd-rusya, italya-macar, osmanli-c, cin-2); HAVVA dallarına dokunmaz.
-- **HAVVA (eczane makinesi, mesai 09-19 CPU ≤%25):** EczAsist küçük iş → Almanya bağlama → kendi kartlarının teyidi.
-- **EMRELIC:** eski oturum bağlamı dolu; devam notu koordinasyon/EMRELIC.md @eb1f69afe, BORC D-AVRUPA-1214-1. Yeni oturum:
-  İran/Mısır/Çin kartlarının teyidi ya da kalite turu.
-- **MAC:** tek TDV okuyan makine (Chrome eklentisi). Hakem listesi: Hareket Ordusu 24/25 Nisan 1909, Harran 1104
-  7/13 Mayıs, Leş 1444 1/2 Mart, Yenişehir 20/22 Haziran, Domažlice günü, Çin-2'nin 14 kartı, Rudolf/Otto (Almanya).
-- LAB: iş yok.
+## Görevler
+- KASA: kapı sırası. 1215f (@1d4a6f3cf) onay bekliyor; 1215g (kasa-kapi-1215g @4f167e770, site girişi) kuru kapıda. Sonra: umit-altigun-1215,
+  harita-geri-d6-d7-1215 @3e04d3d85, claude/harita-dalga1-hat-mac-1215-a67c29 @3d9b203ce, emrelic-harita-1215-D4D5-hat/D2D3, lab-teyit-1215-1/-2,
+  lab-d8-dayanak-1215, harita-gbgeo-1215. Her parti Emre'nin KASA ekranındaki ayrı onayıyla. seyahat-ani/kabile-halk için js/app.js EKOKUMA_TUR tanımı KASA borcu.
+- MAC (genel): hatlar main'e girince Emre'ye haber (tam koşu 7-8 sa, KOŞUYU EMRE BAŞLATIR); 1938/1950 d_sinirlar bağlama kararı koşu öncesi.
+- UMIT: kabile pilotu sürüyor; bitince umit-kabile dalı + rapor. Leş 1444 / Domažlice kararı MAC/TDV'ye bağlı.
+- HAVVA: mesaide (09-19) CPU ≤%25, eczane önce. Hafif iş: TEYIT-KUYRUK-1215.md'den kendi kartlarının teyidi; mesai bitince (19:00 sonrası) tam kaynak.
+- EMRELIC: TEYIT-KUYRUK-1215.md ikinci teyit kuyruğundan pay al (İran/Mısır/Çin kartları); emrelic-ek-okuma-aday B 158 aday doğrulama sürer. yedek-emrelic-* itme Emre onayıyla.
+- LAB: T3 günde bir parça (RAM kıt); TEYIT-KUYRUK-1215.md'yi kurdu, ikinci okuyucu denetimi.
 
 ## Emre'den bekleyen
-Atlas düzeltme adayları (D-EKOKUMA-1212-14..30: İstolni bölünmesi, Cem 1481 başlığı, Çin 1911/1949, Tunus 1574,
-Mombasa 1589…) · EMRELIC'te uzak açma kurulumu (`uzak_erisim_kur.ps1` + klasörde bir kez `claude`) · HAVVA/UMIT'te Chrome
-eklentisi · eski worktree/oturum silme-arşiv kararları · canlı r18374 gözle bakış.
+KASA'da 1215f/1215g onayı · Meta Yayınla · GitHub SHA kaldırma başvurusu · Hesabım'da görünen ad · MAC Chrome ile kart doğrulamasını yeniden açma ·
+sensitive kartlar · eski artık/worktree silme · bitmiş MAC oturumlarının arşivi (dbac0605, 027d4e22, b471b524, 78fd7ea6, a70d73c9, f6dfee80) · D-KUNYE-1215 (Seyşeller, Vietnam, Yukarı Volta).
 
 ## Kurallar
-CLAUDE.md. Yoklama yok, rapor ≤8 satır, alt ajan en çok 2 Sonnet. Yedeklenmeden worktree silinmez.
+CLAUDE.md. Yoklama yok, rapor ≤8 satır, alt ajan en çok 2 Sonnet, aktarılan onay onay değildir.
