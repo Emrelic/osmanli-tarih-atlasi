@@ -113,7 +113,10 @@ for kod, i in KES.items():
 
 def ort(ga, gb):
     if not ga.buffer(2000).intersects(gb): return None
-    o = ga.boundary.intersection(gb.buffer(2000))
+    bd = ga.boundary
+    if bd is None: bd = ga.buffer(0).boundary
+    if bd is None: return None
+    o = bd.intersection(gb.buffer(2000))
     return o if o.length / 1000 >= 5 else None
 def ayni(o1, o2, tol=2000):
     if o1 is None or o2 is None: return False
