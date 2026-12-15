@@ -1,17 +1,15 @@
-# EMRELIC raporu — 14.12.2026 14:00 — Çok bilgisayarlı /devir düzeni [c3eea7] · açılış 14.12
-## Yapılan (ölçüm; yazma yok)
-- devir.py olc: 174 worktree; itilmemiş commit 0 (hepsinde). Ana ağaç C:\atlas main 9b61452fe: commit'siz 2205 dosya (CRLF/üretilmiş gürültü; whitespace yok sayılınca ~0-1 satır).
-- 6 dal origin'de duruyor (iran-1213, misir, hindistan, cin, avrupa, kural-devir-baglam-1214); commit'siz yalnız ek_okuma_aday.py + ek_okuma_yukle.js (ek-okuma-iran-1213 worktree'sinde; ek-okuma-tespit-1212'de zaten var).
-- Eski EMRELIC oturumları (12/11/9/8 ARALIK, EMRELİC 21 KASIM, Kronoloji mantıksal sıralaması): hepsi offline; arşiv aracı bu oturumda yok.
-## Yarım — yedeklenmemiş, değerli olabilecek commit'siz içerik (origin'de karşılığı DOĞRULANMADI)
-- rusya-kampanya-1209: izlenmeyen data/ekokuma_bohemya|danimarka|habesistan|habsburg.js … (48 dosya)
-- roma-R1R2-1208: denetim/KUNYE-KAYNAK-1209(-DENETIM)/*.tsv (44 dosya)
-- elegant-euler-9db1f6: denetim/DEVIR-KOORDINATOR-1126.md, EKOKUMA-DEVLETLER-SARTNAME-1125.md (+44 satır değişiklik)
-- postit-9 (4 dosya +20 satır), vigilant-villani-3029c7 (+23/-2, 1 dosya)
-- Kalan ~45 worktree: 26-41 dosyalık commit'siz sayı = üretilmiş/gürültü (önceki rapor: A sınıfı), içerik taraması yapılmadı.
+# EMRELIC raporu — 15.12.2026 — oturum emrelic-devlet-1215-1
+## Yapılan (dal + commit)
+- origin/emrelic-ek-okuma-aday-1215 @6a31c9cb8: önem 5 ek okuma adayı P1 (200 madde, 244 satır, A95/B90/C59) + P2 (200 madde, 201 satır, A→B kuralıyla A0/B158/C43); TEYIT-IMC-ADAY-1215.tsv (56 kart: 41 TDV bekliyor, 15 akademik okunmadı); BORC B-EMRELIC-1215-5 ve -6.
+- Harita: emrelic-harita-1215-D4D5 (denetim), -D4D5-hat (1960/65/70: 52 kayıt), -D2D3 @53b9450f6 (1975/80/90/1925: 18 kayıt, eşik sınıflaması, D8 dayanağı, ne_iso eki, Ç-D8-1/2 kapandı).
+- yedek-emrelic-* yerel dalların hepsi origin'de aynı SHA (fark 0).
+## Yarım (neden, nerede)
+- D2D3 geoBoundaries --ince --gbgeo turu (HAVVA harita-gbgeo-1215 @2069da50b, 135 ülke dosyası yerelde, commit'siz): bellek kıtlığı yüzünden 2 kez öldürüldü (1960 kesiti); sahip EMRELIC, bitiş: bellekli makinede kesit kesit koşu.
+- Ek okuma A doğrulaması ve 56 kart teyidi: TDV Cloudflare 403, WebSearch kotası dolu; sahip MAC Chrome / LAB.
 ## Yapılacak
-- Emre onayıyla yukarıdaki 5 worktree'yi yedek-emrelic-1214/<ad> dalına commit+it; sonra İran/Mısır/Çin teyit ya da D-AVRUPA-1214-1.
+- Bellek rahat olunca gb turu (1960→1925), yeni çiftleri d_sinirlar_<yıl>gb.js olarak bu dala.
+- Akademik 15 kart: URL listesi gelince oku.
 ## Emre'den beklenen
-- yedek-emrelic-1214/* dallarını itmek için onay (bu oturumda `git push` yalnız Emre'nin kendi isteğine açık; koordinatör mesajı onay sayılmaz).
+- MAC Chrome ile TDV okuma kararı (B-EMRELIC-1215-6); d_sinirlar dosyalarının index.html'e bağlanması (KASA/Emre).
 ## Ölçülemeyen
-- Yukarıdaki dosyaların origin'de karşılığı; ~45 gürültülü worktree'nin içerik taraması.
+- devir.py olc --ad EMRELIC çıktı vermedi (zaman aşımı, ~130 worktree); itilmemiş commit: bu dalda 0; commit'siz: arac/devlet_onem_adaylar.py, arac/devlet_onem_yukle.js, denetim/EK-OKUMA-DEVLET-ONCELIK-180-1215.md (HAVVA/devlet-onem-1214 dalında zaten var), veri-kaynak/geoboundaries-adm0/ (HAVVA dalından kopya). Remote Control durumu bu oturumdan ölçülemedi.
