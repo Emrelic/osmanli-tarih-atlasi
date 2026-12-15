@@ -241,6 +241,7 @@ window.EKOKUMA_ANTLASMA4 = [
 
 // ── 1491 OSMANLI-MEMLÜK BARIŞI ─────────────────────────────────────────────
 { id:"antlasma4-memluk-1491", tur:"sebep-sonuc",
+  teyit:"DUZELTME 16.12 (kismi sonrasi): 'Karaman ve Dulkadirogullari uzerindeki politika' ifadesi TDV bayezid-ii maddesine uyacak sekilde 'Cukurova ve Dulkadirogullari' olarak duzeltildi.",
   baslik:"Osmanlı-Memlük barışı (1491)",
   kisa:"Altı yıl Çukurova'da el değiştiren kaleler kimseye kesin zafer vermedi; Tunus sultanının aracılığıyla yapılan barış, Adana ve Tarsus'u Mekke-Medine vakfı sayıp Memlüklere bıraktı.",
   sebep:{ b:"Çukurova ve Dulkadıroğulları üzerinde nüfuz yarışı ile Memlüklerin Cem Sultan'ı desteklemesi", t:"1485" },
@@ -251,7 +252,7 @@ window.EKOKUMA_ANTLASMA4 = [
     "On beş yıl süreli barış.",
     "Adana ve Tarsus kaleleri, Haremeyn (Mekke-Medine) evkafına bağlı oldukları gerekçesiyle Memlüklere bırakıldı."
   ],
-  metin:"Barış 896 (1491) yılında imzalandı. Dulkadırlı Alâüddevle bundan sonra iki tarafla da dostane ilişki kurmaya çalıştı. TDV'ye göre Mısır'la savaş, Osmanlıların Karaman ve Dulkadıroğulları üzerindeki politikasının bir parçasıydı; Adana-Tarsus düzenlemesi Memlüklere Çukurova'da bir dayanak bıraktı. Kayıtbay ertesi yıl Endülüs'teki son İslâm devleti Nasrîlerin yardım talepleriyle uğraşıyordu.",
+  metin:"Barış 896 (1491) yılında imzalandı. Dulkadırlı Alâüddevle bundan sonra iki tarafla da dostane ilişki kurmaya çalıştı. TDV'ye göre Mısır'la savaş, Osmanlıların Çukurova ve Dulkadıroğulları üzerindeki politikasının bir parçasıydı; Adana-Tarsus düzenlemesi Memlüklere Çukurova'da bir dayanak bıraktı. Kayıtbay ertesi yıl Endülüs'teki son İslâm devleti Nasrîlerin yardım talepleriyle uğraşıyordu.",
   kesinlik:"kesin",
   zincir:[],
   olay:["1491-05-01|Memlük","1491-01-01|On beş yıllık"],
