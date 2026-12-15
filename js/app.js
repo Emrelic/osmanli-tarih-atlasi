@@ -14257,9 +14257,9 @@ var _EKOKUMA_DOSYA_ADLARI = [
   "ekokuma_onem_bizans_1214",
   // 🆕 15 Aralık 2026 — devlet kartı kampanyası MAC-1 / MAC-2 (yayin_adayi:false kartlar gizli kalır).
   "ekokuma_mac1_devlet_1215",
-  "ekokuma_mac2_devlet_A_1215", "ekokuma_mac2_devlet_B_1215", "ekokuma_mac2_devlet_C_1215",
-  "ekokuma_mac2_devlet_D_1215", "ekokuma_mac2_devlet_E_1215", "ekokuma_mac2_devlet_F_1215",
-  "ekokuma_mac2_devlet_G_1215", "ekokuma_mac2_devlet_H_1215", "ekokuma_mac2_devlet_I_1215"
+  "ekokuma_mac2_devlet_a_1215", "ekokuma_mac2_devlet_b_1215", "ekokuma_mac2_devlet_c_1215",
+  "ekokuma_mac2_devlet_d_1215", "ekokuma_mac2_devlet_e_1215", "ekokuma_mac2_devlet_f_1215",
+  "ekokuma_mac2_devlet_g_1215", "ekokuma_mac2_devlet_h_1215", "ekokuma_mac2_devlet_i_1215"
 ];
 // 🔴🔴 13 Eylül 2026 — SONSUZ ÖZ-ÖZYİNELEME (D029, canlı tarayıcıda
 // yakalandı, "Maximum call stack size exceeded"). ESKİ HÂLİ: `deneniyor`
