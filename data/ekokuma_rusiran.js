@@ -41,6 +41,7 @@ window.EKOKUMA_RUSIRAN = [
   ic_not:"Atlas bu olayların günlerini Jülyen yazmış (1722-08-23 · 1723-07-26 · 1735-03-10); Gregoryen düzeltmesi ve Tarku/Ağraham'ın 1722-1735 sahipliği denetim/YAMA-0059-HAZAR.json'da öneri. `olay` iki anahtar taşıyor ki madde günü düzeltildiğinde bağ kopmasın. Reşt 1732'nin günü zayıf dayanaklı olduğu için karta yazılmadı. Kutsal Haç'ın kuruluş günü ve Derbend'in fiilen boşaltıldığı gün kaynakta bulunamadı." },
 
 { id:"rusiran-iran-paylasimi-1724-neden", tur:"tartisma",
+  teyit:"KISMI-OKUNMADI - TDV ahmed-iii okundu (Chrome, 16.12): Tiflis, Tebriz, Hemedan, Revan, 1724, Mahmud/Afgan, Rus mevcut; 'Kazvin' belirteci bulunamadi. Kartin asil dayanaklari BRE (1724 Istanbul, 1723 Petersburg) ve Encyclopaedia Iranica (RUSSIA i, BOUNDARIES ii) bu turda okunmadi.",
   baslik:"Osmanlı ve Rusya İran'ı Niçin Bölüştü (İstanbul Mukāsemenâmesi, 1724)",
   olay:["1724-06-24|Mukāsemenâmesi","1723-06-15|Tiflis"],
   kisa:"İki imparatorluk çöken Safevî ülkesine iki ayrı uçtan girdi; karşı karşıya geldiklerinde birbirleriyle savaşmak yerine haritayı paylaşmayı seçtiler.",
