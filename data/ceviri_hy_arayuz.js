@@ -1590,6 +1590,7 @@ Ceviri.ekle("hy","arayuz",{
 "Vezirler ve Paşalar":["Վեզիրներ և փաշաներ", "172d0e02"],
 "Volkan, tsunami, kasırga":["Հրաբուխ, ցունամի, փոթորիկ", "d372f74f"],
 "Vuruş":["Հարված", "e7783aad"],
+"X ile devam et":["Շարունակել X-ով", "8addeb7b"],
 "XIV. yüzyıl başı — TDV tam tarih vermez":["XIV դարի սկիզբ — TDV-ն ստույգ ամսաթիվ չի նշում", "34b928ed"],
 "XV. yüzyıl":["XV դար", "a70bdf53"],
 "XVI. yüzyıl ortası":["XVI դարի կեսեր", "ab6f65f6"],

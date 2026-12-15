@@ -1590,6 +1590,7 @@ Ceviri.ekle("ka","arayuz",{
 "Vezirler ve Paşalar":["ვეზირები და ფაშები", "172d0e02"],
 "Volkan, tsunami, kasırga":["ვულკანი, ცუნამი, ქარიშხალი", "d372f74f"],
 "Vuruş":["დარტყმა", "e7783aad"],
+"X ile devam et":["X-ით გაგრძელება", "8addeb7b"],
 "XIV. yüzyıl başı — TDV tam tarih vermez":["XIV საუკუნის დასაწყისი — TDV ზუსტ თარიღს არ ასახელებს", "34b928ed"],
 "XV. yüzyıl":["XV საუკუნე", "a70bdf53"],
 "XVI. yüzyıl ortası":["XVI საუკუნის შუა ხანები", "ab6f65f6"],

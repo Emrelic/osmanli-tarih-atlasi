@@ -1623,6 +1623,7 @@ Ceviri.ekle("sw","arayuz",{
 "Vezirler ve Paşalar":["Mawaziri na Pasha", "172d0e02"],
 "Volkan, tsunami, kasırga":["Volkano, tsunami, kimbunga", "d372f74f"],
 "Vuruş":["Pigo", "e7783aad"],
+"X ile devam et":["Endelea na X", "8addeb7b"],
 "XIV. yüzyıl başı — TDV tam tarih vermez":["Mwanzoni mwa karne ya XIV — TDV haitoi tarehe kamili", "34b928ed"],
 "XV. yüzyıl":["Karne ya XV", "a70bdf53"],
 "XVI. yüzyıl ortası":["Katikati ya karne ya XVI", "ab6f65f6"],

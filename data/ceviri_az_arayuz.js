@@ -1623,6 +1623,7 @@ Ceviri.ekle("az","arayuz",{
 "Vezirler ve Paşalar":["Vəzirlər və Paşalar", "172d0e02"],
 "Volkan, tsunami, kasırga":["Vulkan, sunami, qasırğa", "d372f74f"],
 "Vuruş":["Zərbə", "e7783aad"],
+"X ile devam et":["X ilə davam et", "8addeb7b"],
 "XIV. yüzyıl başı — TDV tam tarih vermez":["XIV əsrin əvvəli — TDV tam tarix vermir", "34b928ed"],
 "XV. yüzyıl":["XV əsr", "a70bdf53"],
 "XVI. yüzyıl ortası":["XVI əsrin ortası", "ab6f65f6"],

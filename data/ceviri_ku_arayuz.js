@@ -1590,6 +1590,7 @@ Ceviri.ekle("ku","arayuz",{
 "Vezirler ve Paşalar":["Wezîr û Paşa", "172d0e02"],
 "Volkan, tsunami, kasırga":["Volkan, tsunamî, bahoz", "d372f74f"],
 "Vuruş":["Lêdan", "e7783aad"],
+"X ile devam et":["Bi X re berdewam bike", "8addeb7b"],
 "XIV. yüzyıl başı — TDV tam tarih vermez":["Destpêka sedsala XIV. — TDV dîrokeke teqez nade", "34b928ed"],
 "XV. yüzyıl":["Sedsala XV.", "a70bdf53"],
 "XVI. yüzyıl ortası":["Nîvê sedsala XVI.", "ab6f65f6"],

@@ -1659,6 +1659,7 @@ Ceviri.ekle("ru","arayuz",{
 "Vezirler ve Paşalar":["Визири и паши", "172d0e02"],
 "Volkan, tsunami, kasırga":["Вулкан, цунами, ураган", "d372f74f"],
 "Vuruş":["Удар", "e7783aad"],
+"X ile devam et":["Продолжить через X", "8addeb7b"],
 "XIV. yüzyıl başı — TDV tam tarih vermez":["начало XIV века — TDV не даёт точной даты", "34b928ed"],
 "XV. yüzyıl":["XV век", "a70bdf53"],
 "XVI. yüzyıl ortası":["середина XVI века", "ab6f65f6"],
