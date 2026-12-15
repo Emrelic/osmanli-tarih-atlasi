@@ -23,3 +23,8 @@
 22:22:54  kosu SURUYOR - CPU 63.293 sn, bellek 1.129 MB
 23:22:55  kosu SURUYOR - CPU 66.791 sn, bellek 810 MB
 23:26:55  KOSU BITTI - donemler.js YENIDEN YAZILDI.
+00:30:56  BEKCI BASLADI - hedef donemler.js damgasi: 
+00:30:56  izlenen uretim PID: 8744
+01:30:57  kosu SURUYOR - CPU 0 sn, bellek 5 MB
+02:30:58  kosu SURUYOR - CPU 0 sn, bellek 5 MB
+03:14:59  [X] URETIM SURECI OLDU - donemler.js YAZILMADAN. KOSU BASARISIZ.
