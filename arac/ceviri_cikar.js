@@ -25,7 +25,12 @@ for (const s of srcs) { try { vm.runInContext(oku(s), ctx, { filename: s }); } c
 // (çevirisi yoksa Türkçe kalır), ama çıkarıcı yalnız bu listedekileri sayar — yoksa çeviri tavanı
 // bir anda 13.272 × 7 dil eksik gösterir. Yeni dizi = buraya ekle + ceviri.py kuyruk/yaz/uygula.
 // (KASA CUMA, 7 Kasım 2026, Adım 8 pilotu)
-const KRONO_CEVIRI = new Set(["KRONOLOJI_COK_ARABISTAN2"]);
+const KRONO_CEVIRI = new Set(["KRONOLOJI_COK_ARABISTAN2",
+  // Almanya 10 dizi, 195 madde (B-HAVVA-1214-2; Emre onayı HAVVA ekranında, 15.12.2026)
+  "KRONOLOJI_ALMAN_962_1337", "KRONOLOJI_ALMAN_1338_1517", "KRONOLOJI_ALMAN_1517_1648",
+  "KRONOLOJI_ALMAN_1648_1815", "KRONOLOJI_ALMAN_1815_1871", "KRONOLOJI_ALMAN_1871_1918",
+  "KRONOLOJI_ALMAN_WEIMAR", "KRONOLOJI_ALMAN_NAZI", "KRONOLOJI_ALMAN_1945_2000",
+  "KRONOLOJI_ALMAN_KUCUK_DEVLETLER"]);
 const olayDizisi = k => (/^OLAYLAR(_[A-Za-z0-9_]+)?$/.test(k) || KRONO_CEVIRI.has(k)) && Array.isArray(win[k]);
 const olay = [];
 for (const ad of Object.keys(win).filter(olayDizisi)) {
