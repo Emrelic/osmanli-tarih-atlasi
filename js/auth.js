@@ -337,6 +337,7 @@
       ["google", "Google ile devam et", "G", "g"],
       ["azure", "Microsoft ile devam et (Windows, Outlook, Hotmail)", "M", "m"],
       ["facebook", "Facebook ile devam et", "f", "f"],
+      ["x", "X ile devam et", "X", "x"],
       ["apple", "Apple ile devam et", "", "a"],
       ["github", "GitHub ile devam et", "", "h"]
     ];
