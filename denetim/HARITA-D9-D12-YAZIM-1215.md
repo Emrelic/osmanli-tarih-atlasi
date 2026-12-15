@@ -88,3 +88,45 @@ Kesitler 1895-06-15 ve 1905-06-15 (`--ince gb --gbgeo --kismi`). Çıkan her çi
 | Paris (Besarabya) 1920-10-28 | ro-sovyet 1918-04-08'den beri | — | Hat değişmez (tanıma; antlaşma yürürlüğe girmedi). Hat gerekmez. |
 | Neuilly 1919-11-27 | bg-shs 1920-01-01, bg-ro Dobruca 1920-01-01, gr-bg-dogu 1921-01-01 (yıl hassasiyeti), yunan-isgal-bg 1920-07-01 | Ustrumca 1920-01-01; Gümülcine/İskeçe/Dedeağaç 1920-05-22 | Yerleşim, hat ve madde birlikte, yürürlük gününe (9.8.1920) ya da kaynaklı devir gününe taşınmalı. Değişmez 2 kapsamında ayrı iş (BORÇ). |
 | Bükreş 1918-05-07 | bg-ro 1913-08-10..1920 değişmiyor | Silistre/Balçık/Tutrakan 1913-1940 hep Romanya | Atlas haritası 1918 Dobruca devrini hiç göstermiyor. Yerleşim ve madde işi (BORÇ). |
+
+## 3. parça — 1906-1920 Avrupa dışı turu, 15.12.2026 HAVVA
+
+**Ölçüm önce geldi.** `yakin.js` betiğiyle, 1906-1920 arasındaki her "hat-kırılması eksik" olay için ilgili atlas taraflarının ±400 gün içindeki en yakın hat kırılması bulundu. Sonuç:
+
+- **Ölçüm yanılgısı (hat var, yürürlük gününde kırılıyor):**
+  - Siyam–Malaya 1909-03-10 (hat 1909-07-09, Bangkok antlaşması yürürlüğü)
+  - Fransız-Siyam 1907-03-23 (hat aynı gün)
+  - Peru–Bolivya 1909 (hat 1909-11-09)
+  - Brezilya 1909 (hat 1909-10-30, Mirim)
+  - Lado 1910-06-16 (hat aynı gün)
+  - Kuzey Rodezya 1911 (hat 1911-05-17)
+  - Suriye ve Filistin 1920
+  - Irak 1920-12-24 (hat 1921-08-23)
+- **Hat gerektirmeyen:**
+  - iç birleşme: Nijerya 1913-1914, FBA içi Mali/Yukarı Volta 1919, Kap → Güney Afrika Birliği
+  - ada: Kıbrıs 1914, Madagaskar 1912
+  - antlaşma yok: Tibet ve Çin 1913, Simla imzalanmadı; fiilî hat var
+- **Chrome gerektiren (bu turda yok):** Libya 1912/1919, İspanyol Fas ve Sahra 1912, Katar 1916, Yemen 1918, Ürdün ve Irak 1920.
+
+**Yazılan (30 kayıt, 5 belge):**
+
+| Çift | Parça | f | t | Dayanak (Hertslet 1909) |
+|---|---|---|---|---|
+| fransiz-bati-afrika – alman-togo (Dahome) | 10 | 1897-07-23 | 1919-06-28 | c. II No. 199 s. 660-662 (onay 12.1.1898) |
+| ingiliz-altin-kiyisi – alman-togo (kıyı) | 1 | 1890-07-01 | 1919-06-28 | c. I s. 288; c. III No. 270 md. IV |
+| ingiliz-altin-kiyisi – alman-togo (Tarafsız Bölge) | 1 | 1899-11-14 | 1919-06-28 | c. III No. 277 s. 918 (onay 16.2.1900) |
+| alman-kamerun – fransa | 6 | 1908-04-18 | 1912-01-01* | c. III s. 1215-1222 (onay 28.7.1908) |
+| alman-kamerun – fransiz-ekvator-afrikasi | 11 | 1910-01-15 | 1912-01-01* | 1894 protokolü + 1908 sözleşmesi; f = FEA künye başı |
+| guney-afrika-birligi – alman-guneybati-afrikasi | 1 | 1910-05-31 | 1915-07-09 | c. III No. 270 md. III; f = Birlik künye başı |
+
+\* **Yıl hassasiyeti:** 4.11.1911 Fas-Kongo (Neukamerun) sözleşmesinin günü okunamadı. Hertslet 1909'da yok; archive.org'da açık metin bulunamadı. Yürürlük yılı 1912 alındı (CShapes ölçütü 1912-03-30); beyanlı yaklaşıklık.
+
+**Araç.** `--ne-zorla 460=Togo,434=Benin,452=Ghana` seçeneği eklendi. CShapes Alman Togosu bugünkü Togo'dan büyük olduğu için %85 NE örtüşme şartı düşüyordu. Zorlamada yalnız CShapes sınırıyla p95 eşiği içinde örtüşen kesim yazılır (kısmi).
+
+**Çıkarılanlar:**
+- Fransa–Altın Kıyısı ve FBA–Liberya: mevcut `d1923-altinkiyisi-fildisi-sahili` ve `d1892-liberya-fildisi-sahili-cavalla` ile aynı dönemde, başka künye adıyla çakışıyordu.
+- Önceki turdaki gerekçelerle çıkanlar: Fransız iç hatları, Gambiya ve Portekiz Ginesi kopyaları, Amerika anakronikleri, Trucial–Umman, Liberya yanlış eşlemesi, Angola–GBA kopyası, Svazi.
+- Arnavutluk–Yunanistan 1915: Avrupa, bu turun dışında.
+- Moloundou parçası: taraf testi yanlış verdi; yerleşim sınır ırmağının üstünde, 0,4 km.
+
+**Ölçüm sonuçları.** Taraf testi 2 doğru / 0 yanlış. Bütünlük: 23 dosya, 1665 hat, 0 tekrar, 0 ters/sıfır dönem. `denetle`, `paketle` ve koşu çalıştırılmadı.
