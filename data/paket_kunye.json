@@ -217,8 +217,8 @@
    "kaynak": [
     {
      "yol": "data/kronoloji_memluk.js",
-     "sha": "5756338335c1f6f9",
-     "bayt": 136846
+     "sha": "b05c84cc0f5c26d4",
+     "bayt": 137136
     },
     {
      "yol": "data/kronoloji_kirim.js",
@@ -319,8 +319,8 @@
     },
     {
      "yol": "data/kronoloji_italya.js",
-     "sha": "e49c6bc9a92ee344",
-     "bayt": 158471
+     "sha": "4351dfc489ada66d",
+     "bayt": 158970
     },
     {
      "yol": "data/kronoloji_ispanya.js",
@@ -1865,8 +1865,8 @@
     },
     {
      "yol": "data/kronoloji_cok_rusya.js",
-     "sha": "f8e825f3cc129808",
-     "bayt": 110003
+     "sha": "fe8720543c5edefc",
+     "bayt": 110318
     },
     {
      "yol": "data/kronoloji_cok_sirbistan.js",
@@ -2447,8 +2447,8 @@
     },
     {
      "yol": "data/kronoloji_cok_ms1_1000_ortadogu.js",
-     "sha": "4e1bd0d0ef37501d",
-     "bayt": 665465
+     "sha": "93ca312426894b4c",
+     "bayt": 665851
     },
     {
      "yol": "data/kronoloji_cok_derin_1024_islam.js",
