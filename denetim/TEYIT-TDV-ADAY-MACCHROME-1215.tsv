@@ -1,0 +1,42 @@
+kart_id	tdv_maddeleri_okunan	tdv_gun_uyusan	tdv_yil_uyusan	durum
+antlasma10-rus-iran-hazar-dogusu-1869	-	-	-	okunmadı (TDV'de uygun madde slug'ı bulunamadı)
+antlasma10-somali-himaye-1884	/somali	-	-	TDV'de kart tarihleri (1884, 1886) geçmiyor; uyuşma yok
+antlasma4-memluk-1491	/memlukler	-	1516	1491/1485 maddede geçmiyor; yalnız 1516 uyuşuyor; uyuşma zayıf
+antlasma4-iran-mukasemenamesi-1724	/istanbul-antlasmasi (kısa/yanlış olabilir), /safeviler	-	1722	31 Ağustos/24 Haziran 1724 TDV'de yok; okunmadı sayılır
+antlasma4-iskenderiye-1828	/kavalali-mehmed-ali-pasa, /mora	20 Ekim 1827	1827,1828,1832	Navarin günü uyuşuyor; 6 Ağustos 1828 TDV'de yok
+antlasma4-misir-meselesi-1840-1841	/kavalali-mehmed-ali-pasa	27 Temmuz 1839, 15 Temmuz 1840, 24 Mayıs 1841	1840,1841	3 gün uyuşuyor; 27 Kasım 1840 ve 13 Temmuz 1841 TDV'de yok
+antlasma7-erzurum-1823	/erzurum-antlasmasi (kısa/yanlış), /kacarlar	-	-	kart tarihleri (1823, 28 Temmuz 1823) bulunamadı; okunmadı
+antlasma9-istanbul-protokolu-1913	-	-	-	okunmadı (slug bulunamadı)
+bakis-iran	/safeviler	-	1514	yalnız yıl
+bakis-misir	/kavalali-mehmed-ali-pasa	-	1805	yalnız yıl
+bakis-azeri	/azerbaycan	-	1514,1768,1991	yalnız yıl
+tartisma-bolge0073-misir-osmanli-modernlesme	/kavalali-mehmed-ali-pasa	1 Mart 1811	1811,1826,1808	Memlûk kıyımı günü uyuşuyor; 15 Haziran/29 Mayıs 1826 yok
+dunya-iran-topraklari-tartisma	/safeviler	-	1514,1639,1534,1548,1585,1623,1638	yalnız yıl; yedi yıl uyuşuyor
+dunya6-iran-turk-hanedanlari-afsar-zend-ayrimi	/afsarlar, /zendler, /kacarlar	-	1736,1747,1796	1743/1746 bulunamadı
+fatimi-cevher-sikilli-kimdir	-	-	-	okunmadı (kart dosyası dalda yok)
+habesistan-gundet-gura-misir	/ismail-pasa (kısa/yanlış)	-	-	okunmadı
+ihtilal-misir-seferi-ve-kavalali	/kavalali-mehmed-ali-pasa	8 Mart 1801, 3 Temmuz 1805	1801,1805	iki gün uyuşuyor; 21 Temmuz 1798, 2 Eylül 1801 TDV'de yok
+ihtilal-misir-istah-nedenleri	/napolyon-bonapart (kısa/yanlış)	-	1798	21 Temmuz/1 Ağustos 1798 bulunamadı
+ing-imp-urabi-kimdir	/urabi-ahmed (kısa/yanlış)	-	-	okunmadı
+iran-emir-kebir-kimdir	/kacarlar	-	1807,1848	13 Eylül 1848 vb. gün yok
+iran-kacar-hanedaninin-sonu	/kacarlar, /pehlevi-hanedani (kısa)	-	1925	31 Ocak 1924 ve 31 Ekim 1925 günleri TDV'de yok; 1925 yılı var
+iran-kerim-han-vekil-kimdir	/kerim-han (kısa), /zendler	-	1751,1763,1774,1779	2 Mart 1779 günü yok
+iran-e-persepolis-mimari	/persepolis (kısa/yanlış)	-	-	okunmadı
+karsi-caldiran-1514	/caldiran-savasi	23 Ağustos 1514	1514	gün uyuşuyor
+kolemen-beyleri-kimdir	/memlukler, /kavalali-mehmed-ali-pasa	23 Ocak 1517, 1 Mart 1811	1517,1811,1816,1821	iki gün uyuşuyor
+tartisma-korfez-basra-1776-savas-ilani	/basra	-	-	kart tarihleri TDV'de yok; uyuşma yok
+lale-devri-tepkiler	/lale-devri	-	1724,1726,1730	yalnız yıl
+memluk-aynicalut-moğollar-nasil-durdu	/aynicalut-savasi, /memlukler	3 Eylül 1260	1260,1299,1303	gün uyuşuyor
+memluk-kole-asker-sistemi	/memlukler	-	1250,1517	yalnız yıl
+misir1805-tarih-anlatisi	/kavalali-mehmed-ali-pasa	-	1805	10 Mayıs vb. gün yok
+sebep-sonuc-iskenderiye-1882-ingiliz-cikarmasi	/urabi-ahmed (kısa/yanlış), /kavalali-mehmed-ali-pasa	-	1841	1882 günleri bulunamadı; okunmadı
+rusiran-iran-paylasimi-1724-neden	/istanbul-antlasmasi (kısa), /safeviler	-	1725,1722,1732,1736	24 Haziran 1724 yok
+rusiran-nadir-ruslari-cikardi	/nadir-sah (kısa/yanlış)	-	-	okunmadı
+rusiran-iliskiler-genel	/safeviler, /kacarlar	-	1556,1722,1828,1907,1921	yalnız yıl
+savas-osmanli-iran-1820-1823	/kacarlar	-	-	uyuşma yok; okunmadı sayılır
+savas-meyselun-1920	-	-	-	okunmadı (slug bulunamadı)
+savas-osmanli-memluk-1485	/memlukler	-	1516,1517	1485-1491 TDV'de geçmiyor
+savas-timur-iran-1386-1388	/timur	-	1380,1386,1387,1388,1392,1393	yalnız yıl; yıllar uyuşuyor
+savas-dulkadir-memluk-1414-1418	/dulkadiroglulari (kısa/yanlış), /memlukler	-	-	uyuşma yok
+savas-merv-1510	/seybani-muhammed-han (kısa/yanlış), /safeviler	-	1510,1512	1 Aralık 1510 günü yok
+tartisma-kacar-sonrasi-iran-pehlevi	/kacarlar	-	1796,1921,1923,1925	12 Aralık 1925 ve 22 Şubat 1921 günleri yok
