@@ -23,7 +23,7 @@ Fransız Batı Afrikası iç sınırları (Yukarı Volta 1932/1947, Mali-Moritan
 
 ## Yapılmayan / borç
 - `denetle`, `paketle`, `surum_damgala` HAVVA'da koşmadı (yazma makinesi kipi) → KASA kapısı.
-- Hat (D/E/F) yazımı aşağıdaki "Hatlar" bölümünde; eşiği aşan 131 çift B-HAVVA-1215-5.
+- Hat (D/E/F) yazımı aşağıdaki "Hatlar" bölümünde; eşiği aşan 102 çift B-HAVVA-1215-5.
 - Ters yön taraması yapıldı (aşağıda).
 
 ## Hatlar (D/E/F) — kesit 1950-06-15 ve 1938-06-15
@@ -39,19 +39,25 @@ başka `d_sinirlar*.js` hattıyla örtüşen pencere kırpılır (çift kayıt y
   bugünkü çizgi vekil olabilir); (c) NE çizgisi geoBoundaries gbOpen ADM0 (88 ülke indirildi; ulusal ajans/OSM)
   ortak sınırına p95 **≤2 km**, kapsama ≥%90. geoBoundaries yalnız ÖLÇÜTTÜR (lisansları karışık: ODbL 27,
   kamu malı 17, CC BY 26, CC BY-SA 7…); yazılan geometri hep NE'dir (kamu malı).
-- `data/d_sinirlar_1950.js` (`window.D_SINIRLAR_1950`): **58 kayıt / 48 çift** (CShapes 2 km'de 22, ince ölçütle 26).
-- `data/d_sinirlar_1938.js` (`window.D_SINIRLAR_1938`): **13 kayıt / 12 çift** (CShapes 2 km'de 2, ince ölçütle 10).
-  1938'in 1950 hattıyla örtüşen pencereleri kırpıldı (çift kayıt yok).
+- **geoBoundaries GEOMETRİ turu (MACAIR kararı 15.12):** NE 10m'in kaba kaldığı çiftlerde hat geoBoundaries gbOpen
+  ADM0 sınırından alındı — yalnız paylaşım şartı/ticari kısıt TAŞIMAYAN ülke verisi (kamu malı, CC0, PDDL, CC BY 2.5/3.0/
+  3.0 IGO/4.0; lisans API künyesinden ülke ülke okundu; ODbL 27 ve CC BY-SA 7 ülke KULLANILMADI). X ülkesinin sınırının
+  NE ortak sınırına ve Y ülkesine ~5 km yakın kesimi alınır. **Bağımsız sınama:** hat → Y ülkesinin AYRI kurumca
+  sayısallaştırılmış sınırı p95 ≤2 km, kapsama ≥%90; ayrıca CShapes'e p95 ≤5 km ve kesitten 2000'e değişmemiş.
+  Kayıtta `lisans` alanı + `geometri_kaynagi`nda kaynak ve atıf; dosya başında LİSANS/ATIF notu
+  (Runfola vd. 2020, PLoS ONE 15(4): e0231866).
+- `data/d_sinirlar_1950.js`: **89 kayıt / 64 çift** (CShapes 2 km 22 · ince ölçüt NE 26 · geoBoundaries geometri 16).
+- `data/d_sinirlar_1938.js`: **23 kayıt / 15 çift** (CShapes 2 km 2 · ince ölçüt NE 10 · geoBoundaries 3);
+  1950 hattıyla örtüşen pencereler kırpıldı (çift kayıt yok).
 - **Tornio elle düzeltildi:** NE Torne çizgisi Tornio'yu 0,34 km İsveç yanında bırakıyordu. Tornio-Haparanda kesimine
   geoBoundaries FIN sınırının Tornio'ya en yakın 3 noktası ara köşe olarak eklendi (`YAMA`, kayıt notunda "ELLE YAMA").
   Sonra Tornio Finlandiya yanında, çizgiye ~0,1 km.
 - Taraf sınaması (hattın 40 km çevresi, uç dışı): yakın (<1 km) yanlış yok; Rezve 0,03 km doğru (Bulgar) yanda.
   Kalan 3 "yanlış" (Newry 22 km, Hulst 19 km, Nzerekore 33 km) kıvrımlı hatta yerel yön sınamasının yanılgısı.
-- Eşiği hâlâ aşan **131 çift** (1950: 76, 1938: 55) `denetim/HARITA-GERIYE-D6-D7-ESIK-1215.tsv`, `ince_durum` sütunu:
-  105 "ince veri var, NE çizgisi ona p95 >2 km" (NE 10m kaba; ince geometri lisansı temiz olmalı — kamu malı/CC BY
-  ülkelerde geoBoundaries çizgisi kullanılabilir, iki ülkenin ayrı sayısallaştırması birbirini tutmaz) ·
-  22 "CShapes'e 5 km'de aynı sınır değil" (kesit ile bugün arasında değişmiş: Hindistan-Pakistan, Kore, İsrail
-  komşuları…) · 2 "ince veri yok" (Somaliland) · 2 "ince veride ortak sınır yok".
+- Eşiği hâlâ aşan **102 çift** (1950: 60, 1938: 42) `denetim/HARITA-GERIYE-D6-D7-ESIK-1215.tsv`, `ince_durum`:
+  57 geoBoundaries hattı bağımsız sınamayı geçmedi (iki ulusal sayısallaştırma >2 km ayrışıyor: Güney Amerika nehir
+  sınırları, Libya, Kamerun…) · 19 iki ülkenin lisansı da uygun değil (ODbL/SA) · 22 sınır kesitten bugüne değişmiş
+  (Hindistan-Pakistan, Kore, İsrail komşuları) · 4 ince veri yok / ortak sınır yok.
   Antlaşma tahdit metinleri bu turda okunmadı.
 - **`index.html`e `<script>` satırı EKLENMEDİ:** motor `MOTOR_SINIR_KISIT` hat girdisini index.html'den okur;
   bağlama KASA/koşu kararı (B-HAVVA-1215-5).
