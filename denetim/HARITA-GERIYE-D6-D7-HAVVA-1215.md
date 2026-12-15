@@ -23,7 +23,7 @@ Fransız Batı Afrikası iç sınırları (Yukarı Volta 1932/1947, Mali-Moritan
 
 ## Yapılmayan / borç
 - `denetle`, `paketle`, `surum_damgala` HAVVA'da koşmadı (yazma makinesi kipi) → KASA kapısı.
-- Hat (D/E/F) yazımı aşağıdaki "Hatlar" bölümünde; eşiği aşan 180 çift B-HAVVA-1215-5.
+- Hat (D/E/F) yazımı aşağıdaki "Hatlar" bölümünde; eşiği aşan 131 çift B-HAVVA-1215-5.
 - Ters yön taraması yapıldı (aşağıda).
 
 ## Hatlar (D/E/F) — kesit 1950-06-15 ve 1938-06-15
@@ -32,15 +32,27 @@ CShapes ülkesi → atlas künyesi: içindeki yerleşimlerin o günkü sahipleri
 CShapes → NE 10m: alan örtüşmesi iki yönde ≥%85. Ölçüt: NE ortak sınırı CShapes'e p95 **≤2 km**, kapsama ≥%90.
 f/t: CShapes'te ortak sınırın aynı kaldığı pencere ∩ iki künye ömrü ∩ atlas çoğunluk sahibinin aynı kaldığı pencere;
 başka `d_sinirlar*.js` hattıyla örtüşen pencere kırpılır (çift kayıt yok).
-- `data/d_sinirlar_1950.js` (`window.D_SINIRLAR_1950`): **21 hat** (Orta/Güney Amerika 6, Lüksemburg-Fransa,
-  Afrika sömürge sınırları 13, Burma-Fransız Çinhindi).
-- `data/d_sinirlar_1938.js` (`window.D_SINIRLAR_1938`): **2 hat** (Letonya-Litvanya, İngiliz Burması-Fransız Çinhindi).
-- Taraf sınaması (`taraf.py`, hattın 40 km çevresindeki yerleşimler hattın doğru yanında mı): 23 hatta yanlış 1 →
-  Finlandiya-İsveç (Tornio noktası NE Torne çizgisinin 0,34 km İsveç yanında) **elle atlandı** (Değişmez 8 riski).
-  Zeyla "yanlış" sayımı hattın 24,6 km uzağında uç uzantısı; hat geçerli.
-- Eşiği aşan **180 çift** (1950: 102, 1938: 78): `denetim/HARITA-GERIYE-D6-D7-ESIK-1215.tsv`. Başlıca neden NE'nin
-  bugünkü çizgisi ile CShapes'in kaba geometrisi arasındaki 2-5 km fark (Hindistan-Pakistan p95 3,6 / kapsama %38;
-  Kore 3,8; Avusturya-İtalya 2,6). Bunlar kaynaklı tek tek geometri ister.
+- **İnce ölçüt turu (MACAIR emri):** resmî Avusturya (BEV) / İtalya (ISTAT) sınırı bile CShapes'e p95 2,24 km
+  (1950 ve 2000'de aynı) — yani 2 km'yi aşan sapmanın çoğu sınır değişimi değil, CShapes'in kendi çözünürlüğü.
+  CShapes'le 2 km'de geçmeyen çift şu üçünü birden sağlarsa yazıldı (`--ince`): (a) NE çizgisi CShapes'e p95 ≤5 km,
+  kapsama ≥%90 (aynı sınır); (b) kesitteki CShapes sınırı 2000 CShapes sınırlarına p95 ≤2 km (bugüne değişmemiş,
+  bugünkü çizgi vekil olabilir); (c) NE çizgisi geoBoundaries gbOpen ADM0 (88 ülke indirildi; ulusal ajans/OSM)
+  ortak sınırına p95 **≤2 km**, kapsama ≥%90. geoBoundaries yalnız ÖLÇÜTTÜR (lisansları karışık: ODbL 27,
+  kamu malı 17, CC BY 26, CC BY-SA 7…); yazılan geometri hep NE'dir (kamu malı).
+- `data/d_sinirlar_1950.js` (`window.D_SINIRLAR_1950`): **58 kayıt / 48 çift** (CShapes 2 km'de 22, ince ölçütle 26).
+- `data/d_sinirlar_1938.js` (`window.D_SINIRLAR_1938`): **13 kayıt / 12 çift** (CShapes 2 km'de 2, ince ölçütle 10).
+  1938'in 1950 hattıyla örtüşen pencereleri kırpıldı (çift kayıt yok).
+- **Tornio elle düzeltildi:** NE Torne çizgisi Tornio'yu 0,34 km İsveç yanında bırakıyordu. Tornio-Haparanda kesimine
+  geoBoundaries FIN sınırının Tornio'ya en yakın 3 noktası ara köşe olarak eklendi (`YAMA`, kayıt notunda "ELLE YAMA").
+  Sonra Tornio Finlandiya yanında, çizgiye ~0,1 km.
+- Taraf sınaması (hattın 40 km çevresi, uç dışı): yakın (<1 km) yanlış yok; Rezve 0,03 km doğru (Bulgar) yanda.
+  Kalan 3 "yanlış" (Newry 22 km, Hulst 19 km, Nzerekore 33 km) kıvrımlı hatta yerel yön sınamasının yanılgısı.
+- Eşiği hâlâ aşan **131 çift** (1950: 76, 1938: 55) `denetim/HARITA-GERIYE-D6-D7-ESIK-1215.tsv`, `ince_durum` sütunu:
+  105 "ince veri var, NE çizgisi ona p95 >2 km" (NE 10m kaba; ince geometri lisansı temiz olmalı — kamu malı/CC BY
+  ülkelerde geoBoundaries çizgisi kullanılabilir, iki ülkenin ayrı sayısallaştırması birbirini tutmaz) ·
+  22 "CShapes'e 5 km'de aynı sınır değil" (kesit ile bugün arasında değişmiş: Hindistan-Pakistan, Kore, İsrail
+  komşuları…) · 2 "ince veri yok" (Somaliland) · 2 "ince veride ortak sınır yok".
+  Antlaşma tahdit metinleri bu turda okunmadı.
 - **`index.html`e `<script>` satırı EKLENMEDİ:** motor `MOTOR_SINIR_KISIT` hat girdisini index.html'den okur;
   bağlama KASA/koşu kararı (B-HAVVA-1215-5).
 - Léva'nın kendi 1945 dönüş günü ve Chaco'da 1932-1935 fiilî Paraguay işgali (`isg:`) okunmadı.

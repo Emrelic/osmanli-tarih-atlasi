@@ -139,6 +139,59 @@ def pencere(ka, kb):
         son = max(son, min(KAY[ka][ia][1], KAY[kb][ib][1]))
     return ilk, son
 
+# --- ince olcut (--ince <gbdir>): CShapes'in kendi cozunurlugu (~2-2,5 km p95; Avusturya-Italya resmi BEV/ISTAT
+# sinirinda bile 2,24 km) 2 km esigini olcemez. O zaman: (a) CShapes'e 5 km icinde ayni sinir, (b) sinir kesitten 2000'e
+# CShapes'te degismemis, (c) NE cizgisi bugunku ince resmi sinira (geoBoundaries gbOpen ADM0) p95 <= ESIK. geoBoundaries
+# yalniz OLCUTTUR (lisanslari karisik: CC BY / BY-SA / ODbL); yazilan geometri hep NE'dir (kamu mali).
+INCE = a[a.index("--ince") + 1] if "--ince" in a else None
+_GB, _B2000 = {}, []
+if INCE:
+    ISO = json.load(open(os.path.join(INCE, "ne_iso.json"), encoding="utf-8"))
+    GBK = json.load(open(os.path.join(INCE, "kunye.json"), encoding="utf-8"))
+def gbgeo(iso):
+    if iso not in _GB:
+        yol = os.path.join(INCE, iso + ".geojson")
+        if not os.path.exists(yol) or os.path.getsize(yol) < 1000: _GB[iso] = None
+        else:
+            dd = json.load(open(yol, encoding="utf-8"))
+            _GB[iso] = transform(tr, make_valid(unary_union([shape(f["geometry"]) for f in dd["features"]]))).simplify(100)
+    return _GB[iso]
+def bugun_sinir():
+    if not _B2000:
+        g2 = D("2000-06-15")
+        _B2000.append(unary_union([geo(kod, i).boundary for kod in KAY for i in [idx(kod, g2)] if i is not None]))
+    return _B2000[0]
+def _p95(hatlar, ref, adim=1000):
+    ds = []
+    for p in hatlar:
+        n = max(2, int(p.length / adim))
+        ds += [p.interpolate(i / n, normalized=True).distance(ref) / 1000 for i in range(n)]
+    ds.sort(); return ds[int(0.95 * (len(ds) - 1))]
+def ince_olc(ka, kb, A, B, cs_o, tum, ps):
+    na, nb = NE[CSNE[ka]][0], NE[CSNE[kb]][0]
+    ia, ib = ISO.get(na), ISO.get(nb)
+    r = {"iso": [ia, ib], "gecti": False}
+    r["cs_p95"] = round(_p95(tum, cs_o, 2000), 2)
+    r["cs_kapsama5"] = round(cs_o.intersection(unary_union(tum).buffer(5000)).length / cs_o.length, 3)
+    if not (r["cs_p95"] <= 5 and r["cs_kapsama5"] >= 0.90):
+        r["neden"] = "CShapes'e 5 km icinde ayni sinir degil (degisti ya da baska hat)"; return r
+    parcs = list(cs_o.geoms) if hasattr(cs_o, "geoms") else [cs_o]
+    r["bugun_p95"] = round(_p95([q for q in parcs if q.length > 0], bugun_sinir(), 2000), 2)
+    if r["bugun_p95"] > 2:
+        r["neden"] = "sinir kesitten 2000'e CShapes'te degisiyor (bugunku cizgi vekil olamaz)"; return r
+    ga, gb_ = gbgeo(ia), gbgeo(ib)
+    if ga is None or gb_ is None:
+        r["neden"] = "ince veri yok (geoBoundaries %s)" % ("/".join(x for x, g in ((ia, ga), (ib, gb_)) if g is None)); return r
+    ref = ga.boundary.intersection(gb_.buffer(2000))
+    if ref.is_empty or ref.length < 5000:
+        r["neden"] = "ince veride ortak sinir yok"; return r
+    r["gb_p95"] = round(_p95(tum, ref), 2)
+    r["gb_kapsama"] = round(ref.intersection(unary_union(tum).buffer(ESIK_KM * 1000)).length / ref.length, 3)
+    r["gb_kaynak"] = [GBK.get(ia, {}).get("boundarySource"), GBK.get(ib, {}).get("boundarySource")]
+    r["gecti"] = r["gb_p95"] <= ESIK_KM and r["gb_kapsama"] >= 0.90
+    if not r["gecti"]: r["neden"] = "ince veriye gore de esik asildi"
+    return r
+
 _IC = {}
 def sahip_penceresi(kod, sahibi):
     """kesitteki poligonun icindeki yerlesimlerin cogunluk (>=%60) sahibinin `sahibi` oldugu, GUN'u iceren en genis [f, t)."""
@@ -169,7 +222,22 @@ def parcalar(A, B):
 
 kayitlar, olc = [], {"gun": GUN, "esik_km": ESIK_KM, "esleme": esl_olc, "ciftler": []}
 # elle atlanan ciftler (gerekce olcumle): sehir noktasi NE cizgisinin yanlis yaninda kalir => Degismez 8 riski
-ATLA = {frozenset(("finlandiya", "isvec")): "Tornio noktasi NE Torne cizgisinin 0,34 km yanlis (Isvec) yaninda (HAVVA 15.12.2026)"}
+ATLA = {}
+# elle yama: NE cizgisi sehir noktasini yanlis yana birakiyorsa ara koseler eklenir (gerekce kaydin notuna yazilir).
+# Finlandiya-Isvec / Tornio: NE 10m Torne cizgisi Tornio noktasini (24.1436, 65.8482) 0,34 km Isvec yaninda birakir;
+# geoBoundaries FIN (OSM) sinirina gore nokta Finlandiya icinde, sinira 0,31 km. Tornio-Haparanda kesimine o sinirin
+# Tornio'ya en yakin 3 noktasi eklenir (3 kose; oz geometri NE).
+YAMA = {frozenset(("finlandiya", "isvec")): ((24.1634, 65.8408), (24.1244, 65.8689),
+        [(24.1454, 65.8401), (24.1405, 65.8441), (24.1439, 65.8622)],
+        "ELLE YAMA: Tornio-Haparanda kesiminde NE cizgisine 3 ara kose eklendi (geoBoundaries FIN/OSM sinirinin Tornio'ya en yakin noktalari); NE Tornio'yu 0,34 km Isvec yaninda birakiyordu (Degismez 8)")}
+def yama_uygula(ta, tb, q):
+    y = YAMA.get(frozenset((ta, tb)))
+    if not y: return q, ""
+    u, v, ara, nt = y
+    for i in range(len(q) - 1):
+        if (q[i], q[i + 1]) == (u, v): return q[:i + 1] + ara + q[i + 1:], nt
+        if (q[i], q[i + 1]) == (v, u): return q[:i + 1] + ara[::-1] + q[i + 1:], nt
+    raise SystemExit("YAMA uygulanamadi: %s-%s koseleri bulunamadi" % (ta, tb))
 kodlar = sorted(KES)
 _say = Counter()
 for x in range(len(kodlar)):
@@ -221,14 +289,24 @@ for x in range(len(kodlar)):
         p95 = ds[int(0.95 * (len(ds) - 1))]
         kapsama = cs_o.intersection(unary_union(tum).buffer(ESIK_KM * 1000)).length / cs_o.length
         kay.update({"p95_km": round(p95, 2), "kapsama": round(kapsama, 3), "ne": [NE[CSNE[ka]][0], NE[CSNE[kb]][0]]})
+        ince_not = ""
         if not (p95 <= ESIK_KM and kapsama >= 0.90):
-            kay["sonuc"] = "ESIK ASILDI (BORC)"; continue
-        kay["sonuc"] = "YAZILDI"
+            ince = ince_olc(ka, kb, A, B, cs_o, tum, ps) if INCE else None
+            if not ince or not ince["gecti"]:
+                kay["sonuc"] = "ESIK ASILDI (BORC)"
+                if INCE: kay["ince"] = ince or {"neden": "ince veri yok"}
+                continue
+            kay["ince"] = ince
+            ince_not = (" | INCE OLCUT: CShapes p95 %.1f km (CShapes cozunurlugu; ayni sinir, 5 km esigi), kesitten 2000'e degismedi "
+                        "(CShapes 2000 sinirlarina p95 %.1f km), NE -> geoBoundaries %s ortak siniri p95 %.1f km, kapsama %%%d "
+                        "(geoBoundaries yalniz OLCUT, geometri DEGIL)") % (p95, ince["bugun_p95"], "/".join(ince["iso"]), ince["gb_p95"], round(ince["gb_kapsama"] * 100))
+        kay["sonuc"] = "YAZILDI" + (" (ince)" if ince_not else "")
         sid = "%s-%s" % (ta[:12], tb[:12])
         _say[sid] += 1
         if _say[sid] > 1: sid += "-%d" % _say[sid]   # ayni taraflar, ayri ortak sinir (Kenya-Tanganika / Uganda-Tanganika)
         for i, p in enumerate(ps, 1):
             q = [(round(u, 4), round(v, 4)) for u, v in p.simplify(0.002).coords]
+            q, yama_not = yama_uygula(ta, tb, q)
             (x0, y0), (x1, y1) = q[0], q[1]
             dx, dy = x1 - x0, y1 - y0
             nn = (dx * dx + dy * dy) ** 0.5 or 1
@@ -238,12 +316,12 @@ for x in range(len(kodlar)):
                 "kategori": "D", "sinif": "E",
                 "sinif_not": "E: hat kesin; tanima kaniti tablosu (denetim/TANINMA-1923-0916.json) bu kesiti kapsamaz",
                 "sol_taraf": ta, "hat": [list(r) for r in q], "uzunluk_km": round(transform(tr, p).length / 1000, 1),
-                "geometri_kaynagi": "Natural Earth 10m admin-0 ortak siniri (%s / %s; kamu mali, BUGUNKU cizgi) - %s CShapes 2.0 ortak siniriyla OLCULDU (hat p95 %.1f km, kapsama %%%d)" % (NE[CSNE[ka]][0], NE[CSNE[kb]][0], GUN, p95, round(kapsama * 100)),
+                "geometri_kaynagi": "Natural Earth 10m admin-0 ortak siniri (%s / %s; kamu mali, BUGUNKU cizgi) - %s CShapes 2.0 ortak siniriyla OLCULDU (hat p95 %.1f km, kapsama %%%d)%s" % (NE[CSNE[ka]][0], NE[CSNE[kb]][0], GUN, p95, round(kapsama * 100), ince_not),
                 "degisti": {"deger": False, "kaynak": "CShapes 2.0 (Schvitz vd. 2022, JCR) kayit dizisi", "not": "ortak sinir %s .. %s arasinda CShapes'te degismiyor (+-2 km/%%97); bugunku NE cizgisi kesitte p95 %.1f km" % (ilk.isoformat(), son.isoformat(), p95)},
                 "tahdit": {"t": None, "not": "yerinde isaretleme tarihi bu turda ARASTIRILMADI"},
                 "kesinlik_km": ESIK_KM, "kesinlik_not": "olcum esigi: hat p95 <= %.0f km (CShapes'e gore); NE 10m ince olcek (~1:10M) - milimetrik DEGIL" % ESIK_KM,
                 "dayanak": [{"ad": "CShapes 2.0 kayit gecisi + kunye omru", "tarih": f0, "tur": "OLCUT (antlasma metni OKUNMADI)", "kaynak": "bu turda dogrulanmadi - BORC-DEFTERI"}],
-                "not": "HARITA GERIYE kesit %s (harita_kesit_hat.py). f/t: CShapes pencere %s..%s ile kunye omru kesisimi." % (GUN, ilk.isoformat(), son.isoformat()),
+                "not": "HARITA GERIYE kesit %s (harita_kesit_hat.py). f/t: CShapes pencere %s..%s ile kunye omru kesisimi.%s" % (GUN, ilk.isoformat(), son.isoformat(), (" " + yama_not) if yama_not else ""),
             })
 
 ADV = "D_SINIRLAR_" + AD
