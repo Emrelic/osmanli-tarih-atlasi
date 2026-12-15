@@ -435,6 +435,7 @@ window.KRONOLOJI_COK_ITALYA = [
   kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı", yer_id:"Torino" },
 
 { kimlik:"m-009727", devlet:"cenova", t:"1453-05-29", b:"İstanbul'un fethi — Galata'nın (Pera) Osmanlı'ya bağlanması", tur:"toprak-kayip", onem:5, dunya:5, kapsam:"dis", yer_id:"",
+  ic_not_gun:"HAKEM (LAB 15.12.2026, Ç-LAB-1215-5 kapandı): 29 Mayıs fetih günüdür, Galata'nın bağlanma günü değil. TDV GALATA (İ. Ortaylı, c.13 s.303-307) ahidnâme '857 Cemâziyelevveli sonlarında (1453 Haziran başları)'; Cemâziyelevvel 857 = 12 Mayıs–10 Haziran 1453 (tablo) ∩ Haziran → 1453-06-01; İnalcık, Ottoman Galata 1453-1553 (2010) özeti 'ahd-name of June 1, 1453'. Karar 1453-06-01; t taşıma (çeviri anahtarı + kırılma ±30 gün) yazıcı işi, borç.",
   etiket:["ceneviz","toprak-kayip","kriz","konu-askeri","konu-siyasi"],
   d:"II. Mehmed'in İstanbul'u fethiyle, Haliç karşısındaki Ceneviz kolonisi Galata (Pera) tarafsızlığını koruyamayıp teslim oldu; Osmanlı yönetimi kolonizasyon ayrıcalıklarının çoğunu tanısa da, cumhuriyetin Boğaz'daki bağımsız siyasî varlığı fiilen sona erdi. Bu, Cenova'nın Doğu Akdeniz koloni ağının çözülüşünün ilk büyük halkasıdır.",
   kaynak:"Projede zaten ilan edilmiş `dunya` hizalaması: 1453-05-29 → 5 — burada aynı değer kullanıldı; gün İstanbul'un fetih tarihiyle (proje çapında sabit) birebir", yer_id:"İstanbul" },
