@@ -157,7 +157,8 @@ window.EKOKUMA_P77A = [
     +"TDV'ye göre bu başarı Balkan Savaşı'ndan kalan ezikliği silen büyük bir askerî zaferdi ve İslâm dünyası ile ezilmiş milletler için yeni bir ışık oldu. Mehmed Âkif'in \"Çanakkale Şehidlerine\" şiirinden halk türküsüne kadar geniş bir edebiyat doğurdu.",
   kesinlik:"kesin",
   olay:["1915-03-18|Çanakkale Zaferi","1915-04-25|Gelibolu"],
-  kaynak:"TDV: canakkale-muharebeleri (Zekeriya Kurşun, gövde okundu — amaçlar, safhalar, tahliye tarihleri, asker ve kayıp rakamları, savaşın seyrine ve Rusya'ya etkisi; Mustafa İsmet Uzun, edebiyat bölümü) · TDV: birinci-dunya-savasi (Çanakkale'nin Rus ihtilaline payı, Bulgaristan'ın savaşa girişi)" },
+  kaynak:"TDV: canakkale-muharebeleri (Zekeriya Kurşun, gövde okundu — amaçlar, safhalar, tahliye tarihleri, asker ve kayıp rakamları, savaşın seyrine ve Rusya'ya etkisi; Mustafa İsmet Uzun, edebiyat bölümü) · TDV: birinci-dunya-savasi (Çanakkale'nin Rus ihtilaline payı, Bulgaristan'ın savaşa girişi)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, İtilaf amaçları; 18 Mart 1915 deniz saldırısı; 25 Nisan 1915 kara harekâtı; Arıburnu-Anafartalar tahliyesi 19-20 Aralık 1915 ve Seddülbahir tahliyesi 8-9 Ocak 1916): TDV Çanakkale Muharebeleri maddesi + Babüroğlu, Karatay SAD 2 (2019), s. 92-118 ve Semiz, 18 Mart 1915 Çanakkale Deniz Savaşı, s. 227-228. Gün düzeyi teyit edilmedi: asker sayıları, kayıp rakamları (213.882, 213.980), Mustafa Kemal'in 57. Alay emri ve 3 Kasım 1914 bombardımanı bu kaynaklarda sınanmadı." },
 
 // ── H-0022 · 26 Eylül 1915: Kût'un İngilizlerce alınışı ─────────────────────
 { id:"p77a-kut-1915-isgal-ve-1916-zafer", baslik:"Kûtülamâre — 1915 işgali ve 1916 zaferi", tur:"tartisma",
