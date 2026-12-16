@@ -1,0 +1,458 @@
+cs_a	cs_b	cs_km	atlas	kesitler	neden	detay_son_kesit	sahiplik_suphesi
+Pakistan	Myanmar (Burma)	198	pakistan|myanmar-birmanya	1950,1955,1960,1965,1970	NE ortak sinir yok		
+United States of America	Canada	6561	abd|kanada	1925,1930,1938,1945,1950,1955	NE ulkesi CShapes birimini temsil etmiyor		
+Russia (Soviet Union)	China	6340	sovyet-rusya|cin-halk-cumhuriyeti	1950,1955,1960,1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Russia (Soviet Union)	China	6308	sovyet-rusya|cin-cumhuriyeti	1925,1930,1938,1945	NE ulkesi CShapes birimini temsil etmiyor		
+China	Tibet	4717	cin-halk-cumhuriyeti|tibet-ganden-phodrang	1950	NE ulkesi CShapes birimini temsil etmiyor		
+China	Mongolia	4670	cin-cumhuriyeti|mogolistan-halk-cumhuriyeti	1925,1930,1938,1945	NE ulkesi CShapes birimini temsil etmiyor		
+China	Mongolia	4670	cin-halk-cumhuriyeti|mogolistan-halk-cumhuriyeti	1950	NE ulkesi CShapes birimini temsil etmiyor		
+China	Tibet	4481	cin-cumhuriyeti|tibet-ganden-phodrang	1925,1930,1938,1945	NE ulkesi CShapes birimini temsil etmiyor		
+Canada	Newfoundland	3573	kanada|newfoundland-dominyonu	1925,1930	NE ulkesi CShapes birimini temsil etmiyor		
+Canada	Newfoundland	3573	kanada|newfoundland-komisyon-hukumeti	1938,1945	NE ulkesi CShapes birimini temsil etmiyor		
+Russia (Soviet Union)	Mongolia	3347	sovyet-rusya|mogolistan-halk-cumhuriyeti	1925,1930,1938,1945,1950,1955,1960,1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Mozambique	Federation of Rhodesia and Nyasaland	2994	portekiz-mozambik|ingiltere	1955,1960	NE ulkesi CShapes birimini temsil etmiyor		
+United States of America	Mexico	2522	abd|meksika	1925,1930,1938,1945,1950,1955	NE ulkesi CShapes birimini temsil etmiyor		
+Afghanistan	India	2288	afganistan|ingiliz-hindistani	1925,1930,1938,1945	NE ulkesi CShapes birimini temsil etmiyor		
+Tibet	India	2250	tibet-ganden-phodrang|ingiliz-hindistani	1925,1930,1938,1945	NE ulkesi CShapes birimini temsil etmiyor		
+Ethiopia	Sudan	2234	habesistan|sudan-cumhuriyeti	1960,1965,1970	NE ulkesi CShapes birimini temsil etmiyor		
+Ethiopia	Sudan	2234	etiyopya-derg|sudan-cumhuriyeti	1975	NE ulkesi CShapes birimini temsil etmiyor		
+China	India	2085	cin-cumhuriyeti|ingiliz-hindistani	1925,1930,1938,1945	NE ulkesi CShapes birimini temsil etmiyor		
+Congo, Democratic Republic of (Zaire)	Federation of Rhodesia and Nyasaland	1959	belcika-kongo|ingiltere	1955,1960	NE ulkesi CShapes birimini temsil etmiyor		
+Russia (Soviet Union)	Afghanistan	1953	sovyet-rusya|afganistan	1925,1930,1938,1945,1950,1955,1960,1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Tibet	India	1922	tibet-ganden-phodrang|hindistan-cumhuriyeti	1950	NE ulkesi CShapes birimini temsil etmiyor		
+Chad	Sudan	1889	fransa-cumhuriyet|ingiliz-sudani	1925,1930,1938,1945,1950,1955	NE ulkesi CShapes birimini temsil etmiyor		
+Alaska	Canada	1851	abd|kanada	1925,1930,1938,1945,1950,1955	NE ulkesi CShapes birimini temsil etmiyor		
+Sweden	Norway	1841	isvec|norvec	1925,1930,1938,1945,1950,1955,1960,1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+India	Thailand	1788	ingiliz-hindistani|siyam-chakri	1925,1930	NE ulkesi CShapes birimini temsil etmiyor		
+Sudan	Egypt	1773	ingiliz-sudani|misir-kralligi	1925,1930,1938,1945,1950	NE ulkesi CShapes birimini temsil etmiyor		
+Libya	Egypt	1707	italya|misir-kralligi	1925	NE ulkesi CShapes birimini temsil etmiyor		
+Russia (Soviet Union)	Finland	1675	sovyet-rusya|finlandiya	1925,1930,1938,1945,1950,1955,1960,1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Ethiopia	Sudan	1639	habesistan|ingiliz-sudani	1925,1930,1945,1950,1955	NE ulkesi CShapes birimini temsil etmiyor		
+Ethiopia	Sudan	1639	italyan-dogu-afrikasi|ingiliz-sudani	1938	NE ulkesi CShapes birimini temsil etmiyor		
+Russia (Soviet Union)	Iran (Persia)	1597	sovyet-rusya|kacar	1925	NE ulkesi CShapes birimini temsil etmiyor		
+Russia (Soviet Union)	Iran (Persia)	1597	sovyet-rusya|iran	1930,1938,1945,1950,1955,1960,1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Somalia	Ethiopia	1568	somali-cumhuriyeti|habesistan	1965,1970	NE ulkesi CShapes birimini temsil etmiyor		
+Somalia	Ethiopia	1568	somali-cumhuriyeti|etiyopya-derg	1975	NE ulkesi CShapes birimini temsil etmiyor		
+Morocco	Algeria	1513	fas-krallik|fransa-cumhuriyet	1960	NE ulkesi CShapes birimini temsil etmiyor		
+Morocco	Algeria	1513	fas-krallik|cezayir	1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Germany (Prussia)	Poland	1494	almanya|polonya	1925,1930,1938	NE ulkesi CShapes birimini temsil etmiyor		
+China	Myanmar (Burma)	1493	cin-cumhuriyeti|ingiliz-burma	1938,1945	NE ulkesi CShapes birimini temsil etmiyor		
+China	Myanmar (Burma)	1493	cin-halk-cumhuriyeti|myanmar-birmanya	1950	NE ulkesi CShapes birimini temsil etmiyor		
+Paraguay	Argentina	1484	paraguay-cumhuriyeti|arjantin-cumhuriyeti	1925,1930,1938	NE ulkesi CShapes birimini temsil etmiyor		
+India	Myanmar (Burma)	1414	ingiliz-hindistani|ingiliz-burma	1938,1945	NE ulkesi CShapes birimini temsil etmiyor		
+Morocco	Algeria	1412	fas-fransiz-himayesi|fransa-cumhuriyet	1925,1930,1938,1945,1950,1955	NE ulkesi CShapes birimini temsil etmiyor		
+Cameroon	British Cameroons	1405	fransiz-kamerun-mandasi|ingiliz-kamerun	1925,1930,1938,1945,1950,1955	NE ulkesi CShapes birimini temsil etmiyor		
+Cameroon	British Cameroons	1405	kamerun|ingiliz-kamerun	1960	NE ulkesi CShapes birimini temsil etmiyor		
+Malaysia	Indonesia	1366	malezya|endonezya-cumhuriyeti	1965	NE ulkesi CShapes birimini temsil etmiyor		
+Chad	Sudan	1327	fransa-cumhuriyet|sudan-cumhuriyeti	1960	NE ulkesi CShapes birimini temsil etmiyor		
+Chad	Sudan	1327	cad|sudan-cumhuriyeti	1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+British Cameroons	Nigeria	1252	ingiliz-kamerun|ingiltere	1925,1930,1938,1945,1950,1955,1960	NE ulkesi CShapes birimini temsil etmiyor		
+Finland	Norway	1233	finlandiya|norvec	1925,1930,1938,1945,1950,1955,1960,1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Laos	Vietnam, Democratic Republic of	1207	laos-kralligi|vietnam-dc	1955,1960,1965,1970	NE ulkesi CShapes birimini temsil etmiyor		
+Sudan	Egypt	1199	ingiliz-sudani|misir-cumhuriyeti	1955	NE ulkesi CShapes birimini temsil etmiyor		
+Sudan	Egypt	1199	sudan-cumhuriyeti|birlesik-arap-cumhuriyeti	1960,1965,1970	NE ulkesi CShapes birimini temsil etmiyor		
+Sudan	Egypt	1199	sudan-cumhuriyeti|misir-arap-cumhuriyeti	1975	NE ulkesi CShapes birimini temsil etmiyor		
+Sarawak	Indonesia	1134	sarawak-brooke|hollanda-dogu-hint	1925,1930,1938	NE ulkesi CShapes birimini temsil etmiyor		
+Sarawak	Indonesia	1134	sarawak-brooke|meiji-japonya	1945	NE ulkesi CShapes birimini temsil etmiyor		
+Sarawak	Indonesia	1134	sarawak-tac-kolonisi|endonezya-cumhuriyeti	1950,1955,1960	NE ulkesi CShapes birimini temsil etmiyor		
+Cote D'Ivoire	Ghana	1126	fransa-cumhuriyet|ingiltere	1938,1945	NE ulkesi CShapes birimini temsil etmiyor		
+Angola	Federation of Rhodesia and Nyasaland	1107	portekiz-angola|ingiltere	1955,1960	NE ulkesi CShapes birimini temsil etmiyor		
+Ecuador	Peru	1098	ekvador-cumhuriyeti|peru-cumhuriyeti	1925,1930,1938	NE ulkesi CShapes birimini temsil etmiyor		
+Germany (Prussia)	Czechoslovakia	1079	almanya|cekoslovakya	1925,1930,1938	NE ulkesi CShapes birimini temsil etmiyor		
+Central African Republic	Sudan	1078	fransa-cumhuriyet|ingiliz-sudani	1925,1930,1938,1945,1950,1955	NE ulkesi CShapes birimini temsil etmiyor		
+Central African Republic	Sudan	1078	fransa-cumhuriyet|sudan-cumhuriyeti	1960	NE ulkesi CShapes birimini temsil etmiyor		
+Central African Republic	Sudan	1078	orta-afrika-cumhuriyeti|sudan-cumhuriyeti	1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Poland	Russia (Soviet Union)	1071	polonya-halk|sovyet-rusya	1945,1950,1955,1960,1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Poland	Czechoslovakia	1013	polonya-halk|cekoslovakya	1945,1950,1955,1960,1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Poland	Russia (Soviet Union)	981	polonya|sovyet-rusya	1925,1930,1938	NE ulkesi CShapes birimini temsil etmiyor		
+Algeria	Libya	975	fransa-cumhuriyet|italya	1925	NE ulkesi CShapes birimini temsil etmiyor		
+China	Vietnam (Annam/Cochin China/Tonkin)	965	cin-cumhuriyeti|fransiz-cinhindi	1925,1930,1938,1945	NE ulkesi CShapes birimini temsil etmiyor		
+China	Vietnam (Annam/Cochin China/Tonkin)	965	cin-halk-cumhuriyeti|fransiz-cinhindi	1950	NE ulkesi CShapes birimini temsil etmiyor		
+China	Vietnam, Democratic Republic of	965	cin-halk-cumhuriyeti|vietnam-dc	1955,1960,1965,1970	NE ulkesi CShapes birimini temsil etmiyor		
+Federated Malay States	Unfederated Malay States	954	fed-malay-devletleri|ingiliz-malaya	1925,1930,1938	NE ulkesi CShapes birimini temsil etmiyor		
+Federated Malay States	Unfederated Malay States	954	fed-malay-devletleri|meiji-japonya	1945	NE ulkesi CShapes birimini temsil etmiyor		
+Cambodia (Kampuchea)	Vietnam, Republic of	952	kamboc-kralligi|guney-vietnam	1955,1960,1965,1970	NE ulkesi CShapes birimini temsil etmiyor		
+Brazil	Paraguay	936	brezilya-cumhuriyeti|paraguay-cumhuriyeti	1925,1930,1938	NE ulkesi CShapes birimini temsil etmiyor		
+Rumania	Russia (Soviet Union)	909	romanya-halk|sovyet-rusya	1950,1955,1960,1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+China	Korea	884	cin-cumhuriyeti|japon-kore	1925,1930,1938,1945	NE ulkesi CShapes birimini temsil etmiyor		
+China	Korea, People's Republic of	884	cin-halk-cumhuriyeti|kuzey-kore	1950	NE ulkesi CShapes birimini temsil etmiyor		
+West Irian (Dutch New Guinea)	Papua New Guinea	846	hollanda|papua-yeni-gine-avustralya	1950,1955,1960	NE ulkesi CShapes birimini temsil etmiyor		
+West Irian (Dutch New Guinea)	Papua New Guinea	846	endonezya-cumhuriyeti|papua-yeni-gine-avustralya	1965	NE ulkesi CShapes birimini temsil etmiyor		
+Colombia	Ecuador	829	kolombiya-cumhuriyeti|ekvador-cumhuriyeti	1925,1930,1938	NE ulkesi CShapes birimini temsil etmiyor		
+Iran (Persia)	India	804	kacar|ingiliz-hindistani	1925	NE ulkesi CShapes birimini temsil etmiyor		
+Iran (Persia)	India	804	iran|ingiliz-hindistani	1930,1938,1945	NE ulkesi CShapes birimini temsil etmiyor		
+Ghana	British Togoland	801	ingiltere|ingiliz-togoland	1925,1930,1938,1945,1950,1955	NE ulkesi CShapes birimini temsil etmiyor		
+Togo	British Togoland	768	fransiz-togo|ingiliz-togoland	1925,1930,1938,1945,1950,1955	NE ulkesi CShapes birimini temsil etmiyor		
+Poland	Czechoslovakia	766	polonya|cekoslovakya	1925,1930,1938	NE ulkesi CShapes birimini temsil etmiyor		
+Kenya	Somalia	765	kenya|somali-cumhuriyeti	1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Tanzania (Tanganyika)	Federation of Rhodesia and Nyasaland	755	ingiliz-tanganika-mandasi|ingiltere	1955,1960	NE ulkesi CShapes birimini temsil etmiyor		
+Saudi Arabia	Yemen, People's Republic of	731	suudi-arabistan|guney-yemen	1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Hungary	Czechoslovakia	650	macaristan-naiplik|cekoslovakya	1925,1930,1938,1945	NE ulkesi CShapes birimini temsil etmiyor		
+Germany (Prussia)	Austria	637	almanya|avusturya-cumhuriyet	1925,1930	NE ulkesi CShapes birimini temsil etmiyor		
+German Federal Republic	Austria	637	almanya-muttefik-isgali|avusturya-ikinci-cumhuriyet	1945	NE ulkesi CShapes birimini temsil etmiyor		
+German Federal Republic	Austria	637	almanya-federal-cumhuriyeti-bati|avusturya-ikinci-cumhuriyet	1950,1955,1960,1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Uganda	Sudan	636	ingiltere|ingiliz-sudani	1925,1930,1938,1945,1950,1955	NE ulkesi CShapes birimini temsil etmiyor		
+Saudi Arabia	Yemen (Arab Republic of Yemen)	625	suudi-arabistan|yemen-zeydi	1938,1945,1950,1955,1960	NE ulkesi CShapes birimini temsil etmiyor		
+Saudi Arabia	Yemen (Arab Republic of Yemen)	625	suudi-arabistan|yemen-arap-cumhuriyeti	1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+German Federal Republic	German Democratic Republic	619	almanya-federal-cumhuriyeti-bati|almanya-demokratik-cumhuriyeti	1950,1955,1960,1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Bulgaria	Rumania	614	bulgaristan-kralligi|romanya-kralligi	1925,1930,1938	NE ulkesi CShapes birimini temsil etmiyor		
+Tanzania (Tanganyika)	Rwanda-Urundi	603	ingiliz-tanganika-mandasi|ruanda-urundi-mandasi	1925,1930,1938,1945,1950,1955,1960	NE ulkesi CShapes birimini temsil etmiyor		
+Eritrea	Sudan	600	italya|ingiliz-sudani	1925,1930	NE ulkesi CShapes birimini temsil etmiyor		
+Eritrea	Sudan	600	italyan-dogu-afrikasi|ingiliz-sudani	1938	NE ulkesi CShapes birimini temsil etmiyor		
+Eritrea	Sudan	600	eritre-ingiliz-askeri-idaresi|ingiliz-sudani	1945,1950	NE ulkesi CShapes birimini temsil etmiyor		
+Rumania	Russia (Soviet Union)	582	romanya-kralligi|sovyet-rusya	1925,1930,1938,1945	NE ulkesi CShapes birimini temsil etmiyor		
+Libya	Sudan	576	italya|ingiliz-sudani	1930,1938	NE ulkesi CShapes birimini temsil etmiyor		
+Congo, Democratic Republic of (Zaire)	Sudan	557	belcika-kongo|ingiliz-sudani	1925,1930,1938,1945,1950,1955	NE ulkesi CShapes birimini temsil etmiyor		
+Congo, Democratic Republic of (Zaire)	Sudan	557	belcika-kongo|sudan-cumhuriyeti	1960	NE ulkesi CShapes birimini temsil etmiyor		
+Congo, Democratic Republic of (Zaire)	Sudan	557	kongo-kinsasa|sudan-cumhuriyeti	1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Hungary	Czechoslovakia	554	macaristan-halk|cekoslovakya	1950,1955,1960,1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Cote D'Ivoire	Liberia	518	fransa-cumhuriyet|liberya	1938,1945	NE ulkesi CShapes birimini temsil etmiyor		
+Yemen (Arab Republic of Yemen)	Yemen, People's Republic of	493	yemen-arap-cumhuriyeti|guney-yemen	1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Russia (Soviet Union)	Turkey (Ottoman Empire)	481	sovyet-rusya|turkiye-cumhuriyeti	1925,1930,1938,1945,1950,1955,1960,1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Bolivia	Paraguay	480	bolivya-cumhuriyeti|paraguay-cumhuriyeti	1925,1930,1938	NE ulkesi CShapes birimini temsil etmiyor		
+Hungary	Yugoslavia	468	macaristan-naiplik|yugoslavya	1925,1930,1938,1945	NE ulkesi CShapes birimini temsil etmiyor		
+Yugoslavia	Rumania	468	yugoslavya|romanya-kralligi	1925,1930,1938,1945	NE ulkesi CShapes birimini temsil etmiyor		
+Hungary	Yugoslavia	468	macaristan-halk|yugoslavya-federal	1950,1955,1960,1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Yugoslavia	Rumania	468	yugoslavya-federal|romanya-halk	1950,1955,1960,1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Congo, Democratic Republic of (Zaire)	Rwanda-Urundi	451	belcika-kongo|ruanda-urundi-mandasi	1925,1930,1938,1945,1950,1955,1960	NE ulkesi CShapes birimini temsil etmiyor		
+China	Pakistan	446	cin-halk-cumhuriyeti|pakistan	1950	NE ulkesi CShapes birimini temsil etmiyor		
+Tunisia	Libya	444	tunus-beyligi-fransiz|italya	1925	NE ulkesi CShapes birimini temsil etmiyor		
+Poland	Lithuania	442	polonya|litvanya	1925,1930,1938	NE ulkesi CShapes birimini temsil etmiyor		
+Netherlands	Germany (Prussia)	434	hollanda|almanya	1925,1930,1938	NE ulkesi CShapes birimini temsil etmiyor		
+Netherlands	German Federal Republic	434	hollanda|almanya-muttefik-isgali	1945	NE ulkesi CShapes birimini temsil etmiyor		
+Netherlands	German Federal Republic	434	hollanda|almanya-federal-cumhuriyeti-bati	1950,1955,1960,1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Thailand	Malaysia	434	siyam-chakri|ingiliz-malaya	1950,1955	NE ulkesi CShapes birimini temsil etmiyor		
+Thailand	Malaysia	434	siyam-chakri|malezya	1960	NE ulkesi CShapes birimini temsil etmiyor		
+Uganda	Sudan	425	ingiltere|sudan-cumhuriyeti	1960	NE ulkesi CShapes birimini temsil etmiyor		
+Uganda	Sudan	425	uganda|sudan-cumhuriyeti	1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Austria	Czechoslovakia	422	avusturya-cumhuriyet|cekoslovakya	1925,1930	NE ulkesi CShapes birimini temsil etmiyor		
+Austria	Czechoslovakia	422	almanya|cekoslovakya	1938	NE ulkesi CShapes birimini temsil etmiyor		
+Austria	Czechoslovakia	422	avusturya-ikinci-cumhuriyet|cekoslovakya	1945,1950,1955,1960,1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Yugoslavia	Bulgaria	409	yugoslavya|bulgaristan-kralligi	1925,1930,1938,1945	NE ulkesi CShapes birimini temsil etmiyor		
+Yugoslavia	Bulgaria	409	yugoslavya-federal|bulgaristan-halk	1950,1955,1960,1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Laos	Vietnam, Republic of	408	laos-kralligi|guney-vietnam	1955,1960,1965,1970	NE ulkesi CShapes birimini temsil etmiyor		
+Libya	Sudan	398	libya-ingiliz-askeri-idaresi|ingiliz-sudani	1945,1950	NE ulkesi CShapes birimini temsil etmiyor		
+Libya	Sudan	398	libya-krallik|ingiliz-sudani	1955	NE ulkesi CShapes birimini temsil etmiyor		
+Libya	Sudan	398	libya-krallik|sudan-cumhuriyeti	1960,1965	NE ulkesi CShapes birimini temsil etmiyor		
+Libya	Sudan	398	libya-cumhuriyet-cemahiriye|sudan-cumhuriyeti	1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Albania	Yugoslavia	392	arnavutluk-bagimsiz|yugoslavya	1925,1930,1938	NE ulkesi CShapes birimini temsil etmiyor		
+Albania	Yugoslavia	392	arnavutluk-halk-cumhuriyeti|yugoslavya	1945	NE ulkesi CShapes birimini temsil etmiyor		
+Albania	Yugoslavia	392	arnavutluk-halk-cumhuriyeti|yugoslavya-federal	1950,1955,1960,1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Jordan	Israel	381	urdun-hasimi-krallik|israil-devleti	1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Jordan	Palestine	368	urdun-emirligi|filistin-mandasi	1925,1930,1938,1945	NE ulkesi CShapes birimini temsil etmiyor		
+France	Germany (Prussia)	361	fransa-cumhuriyet|almanya	1925,1930,1938	NE ulkesi CShapes birimini temsil etmiyor		
+France	German Federal Republic	361	fransa-cumhuriyet|almanya-muttefik-isgali	1945	NE ulkesi CShapes birimini temsil etmiyor		
+France	German Federal Republic	361	fransa-cumhuriyet|almanya-federal-cumhuriyeti-bati	1950,1955,1960,1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Hungary	Rumania	357	macaristan-naiplik|romanya-kralligi	1925,1930,1938	NE ulkesi CShapes birimini temsil etmiyor		
+Chad	Egypt	348	fransa-cumhuriyet|misir-kralligi	1925	NE ulkesi CShapes birimini temsil etmiyor		
+German Democratic Republic	Poland	345	almanya-muttefik-isgali|polonya-halk	1945	NE ulkesi CShapes birimini temsil etmiyor		
+German Democratic Republic	Poland	345	almanya-demokratik-cumhuriyeti|polonya-halk	1950,1955,1960,1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Niger	Libya	340	fransa-cumhuriyet|italya	1925	NE ulkesi CShapes birimini temsil etmiyor		
+China	Laos	336	cin-cumhuriyeti|fransiz-cinhindi	1925,1930,1938,1945	NE ulkesi CShapes birimini temsil etmiyor		
+China	Laos	336	cin-halk-cumhuriyeti|fransiz-cinhindi	1950	NE ulkesi CShapes birimini temsil etmiyor		
+Thailand	Unfederated Malay States	333	siyam-chakri|ingiliz-malaya	1925,1930,1938	NE ulkesi CShapes birimini temsil etmiyor		
+Thailand	Unfederated Malay States	333	siyam-chakri|meiji-japonya	1945	NE ulkesi CShapes birimini temsil etmiyor		
+Russia (Soviet Union)	Estonia	329	sovyet-rusya|estonya	1925,1930,1938	NE ulkesi CShapes birimini temsil etmiyor		
+Indonesia	New Guinea (German New Guinea) (Kaiser Wilhelmsland)	328	hollanda-dogu-hint|avustralya	1925,1930,1938	NE ulkesi CShapes birimini temsil etmiyor		
+German Democratic Republic	Czechoslovakia	328	almanya-muttefik-isgali|cekoslovakya	1945	NE ulkesi CShapes birimini temsil etmiyor		
+Indonesia	New Guinea (German New Guinea) (Kaiser Wilhelmsland)	328	meiji-japonya|avustralya	1945	NE ulkesi CShapes birimini temsil etmiyor		
+German Democratic Republic	Czechoslovakia	328	almanya-demokratik-cumhuriyeti|cekoslovakya	1950,1955,1960,1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Yemen, People's Republic of	Oman	310	guney-yemen|umman	1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Switzerland	Germany (Prussia)	281	isvicre|almanya	1925,1930,1938	NE ulkesi CShapes birimini temsil etmiyor		
+Switzerland	German Federal Republic	281	isvicre|almanya-muttefik-isgali	1945	NE ulkesi CShapes birimini temsil etmiyor		
+Switzerland	German Federal Republic	281	isvicre|almanya-federal-cumhuriyeti-bati	1950,1955,1960,1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Austria	Yugoslavia	253	avusturya-cumhuriyet|yugoslavya	1925,1930	NE ulkesi CShapes birimini temsil etmiyor		
+Austria	Yugoslavia	253	almanya|yugoslavya	1938	NE ulkesi CShapes birimini temsil etmiyor		
+Austria	Yugoslavia	253	avusturya-ikinci-cumhuriyet|yugoslavya	1945	NE ulkesi CShapes birimini temsil etmiyor		
+Austria	Yugoslavia	253	avusturya-ikinci-cumhuriyet|yugoslavya-federal	1950,1955,1960,1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Russia (Soviet Union)	Norway	251	sovyet-rusya|norvec	1945,1950,1955,1960,1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+German Federal Republic	Czechoslovakia	246	almanya-muttefik-isgali|cekoslovakya	1945	NE ulkesi CShapes birimini temsil etmiyor		
+German Federal Republic	Czechoslovakia	246	almanya-federal-cumhuriyeti-bati|cekoslovakya	1950,1955,1960,1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Sabah (North Borneo)	Indonesia	240	kuzey-borneo|hollanda-dogu-hint	1925,1930,1938	NE ulkesi CShapes birimini temsil etmiyor		
+Sabah (North Borneo)	Indonesia	240	kuzey-borneo|meiji-japonya	1945	NE ulkesi CShapes birimini temsil etmiyor		
+Sabah (North Borneo)	Indonesia	240	ingiltere|endonezya-cumhuriyeti	1950,1955,1960	NE ulkesi CShapes birimini temsil etmiyor		
+India	Laos	230	ingiliz-hindistani|fransiz-cinhindi	1925,1930	NE ulkesi CShapes birimini temsil etmiyor		
+China	India	229	cin-halk-cumhuriyeti|hindistan-cumhuriyeti	1950	NE ulkesi CShapes birimini temsil etmiyor		
+Germany (Prussia)	Lithuania	225	almanya|litvanya	1925,1930,1938	NE ulkesi CShapes birimini temsil etmiyor		
+Yugoslavia	Greece	221	yugoslavya|yunanistan	1925,1930,1938,1945	NE ulkesi CShapes birimini temsil etmiyor		
+Egypt	Palestine	221	misir-kralligi|filistin-mandasi	1925,1930,1938,1945	NE ulkesi CShapes birimini temsil etmiyor		
+Yugoslavia	Greece	221	yugoslavya-federal|yunanistan	1950,1955,1960,1965,1970	NE ulkesi CShapes birimini temsil etmiyor		
+Yugoslavia	Greece	221	yugoslavya-federal|yunanistan-cumhuriyeti	1975	NE ulkesi CShapes birimini temsil etmiyor		
+Poland	Rumania	216	polonya|romanya-kralligi	1925,1930,1938	NE ulkesi CShapes birimini temsil etmiyor		
+Kenya	Sudan	215	ingiltere|ingiliz-sudani	1930,1938,1945,1950,1955	NE ulkesi CShapes birimini temsil etmiyor		
+Kenya	Sudan	215	ingiltere|sudan-cumhuriyeti	1960	NE ulkesi CShapes birimini temsil etmiyor		
+Kenya	Sudan	215	kenya|sudan-cumhuriyeti	1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Federation of Rhodesia and Nyasaland	South Africa	205	ingiltere|guney-afrika-birligi	1955,1960	NE ulkesi CShapes birimini temsil etmiyor		
+Italy/Sardinia	Yugoslavia	197	italya|yugoslavya	1925,1930,1938,1945	NE ulkesi CShapes birimini temsil etmiyor		
+Russia (Soviet Union)	Latvia	197	sovyet-rusya|letonya	1925,1930,1938	NE ulkesi CShapes birimini temsil etmiyor		
+Italy/Sardinia	Yugoslavia	197	italya-cumhuriyeti|yugoslavya-federal	1950,1955,1960,1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Federation of Rhodesia and Nyasaland	Namibia	197	ingiltere|guneybati-afrika-mandasi	1955,1960	NE ulkesi CShapes birimini temsil etmiyor		
+Russia (Soviet Union)	Southern Sakhalin Island	189	sovyet-rusya|meiji-japonya	1925,1930,1938,1945	NE ulkesi CShapes birimini temsil etmiyor		
+Indonesia	East Timor	186	endonezya-cumhuriyeti|portekiz-timor	1950,1955,1960,1965	NE ulkesi CShapes birimini temsil etmiyor		
+Czechoslovakia	Rumania	169	cekoslovakya|romanya-kralligi	1925,1930,1938	NE ulkesi CShapes birimini temsil etmiyor		
+Egypt	Israel	154	birlesik-arap-cumhuriyeti|israil-devleti	1970	NE ulkesi CShapes birimini temsil etmiyor		
+Egypt	Israel	154	misir-arap-cumhuriyeti|israil-devleti	1975	NE ulkesi CShapes birimini temsil etmiyor		
+Uganda	Rwanda-Urundi	134	ingiltere|ruanda-urundi-mandasi	1925,1930,1938,1945,1950,1955,1960	NE ulkesi CShapes birimini temsil etmiyor		
+Hungary	Russia (Soviet Union)	134	macaristan-naiplik|sovyet-rusya	1945	NE ulkesi CShapes birimini temsil etmiyor		
+Chad	Libya	115	fransa-cumhuriyet|italya	1925	NE ulkesi CShapes birimini temsil etmiyor		
+Sabah (North Borneo)	Sarawak	114	kuzey-borneo|sarawak-brooke	1925,1930,1938,1945	NE ulkesi CShapes birimini temsil etmiyor		
+Sabah (North Borneo)	Sarawak	114	ingiltere|sarawak-tac-kolonisi	1950,1955,1960	NE ulkesi CShapes birimini temsil etmiyor		
+Poland	Latvia	113	polonya|letonya	1925,1930,1938	NE ulkesi CShapes birimini temsil etmiyor		
+Thailand	Federated Malay States	108	siyam-chakri|fed-malay-devletleri	1925,1930,1938,1945	NE ulkesi CShapes birimini temsil etmiyor		
+Hungary	Russia (Soviet Union)	100	macaristan-halk|sovyet-rusya	1950,1955,1960,1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Tibet	Myanmar (Burma)	97	tibet-ganden-phodrang|ingiliz-burma	1938,1945	NE ulkesi CShapes birimini temsil etmiyor		
+Tibet	Myanmar (Burma)	97	tibet-ganden-phodrang|myanmar-birmanya	1950	NE ulkesi CShapes birimini temsil etmiyor		
+Belgium	Germany (Prussia)	96	belcika|almanya	1925,1930,1938	NE ulkesi CShapes birimini temsil etmiyor		
+Belgium	German Federal Republic	96	belcika|almanya-muttefik-isgali	1945	NE ulkesi CShapes birimini temsil etmiyor		
+Belgium	German Federal Republic	96	belcika|almanya-federal-cumhuriyeti-bati	1950,1955,1960,1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Luxembourg	Germany (Prussia)	94	luksemburg|almanya	1925,1930,1938	NE ulkesi CShapes birimini temsil etmiyor		
+Luxembourg	German Federal Republic	94	luksemburg|almanya-muttefik-isgali	1945	NE ulkesi CShapes birimini temsil etmiyor		
+Luxembourg	German Federal Republic	94	luksemburg|almanya-federal-cumhuriyeti-bati	1950,1955,1960,1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Lebanon	Israel	91	lubnan-cumhuriyeti|israil-devleti	1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Germany (Prussia)	Denmark	90	almanya|danimarka	1925,1930,1938	NE ulkesi CShapes birimini temsil etmiyor		
+German Federal Republic	Denmark	90	almanya-muttefik-isgali|danimarka	1945	NE ulkesi CShapes birimini temsil etmiyor		
+German Federal Republic	Denmark	90	almanya-federal-cumhuriyeti-bati|danimarka	1950,1955,1960,1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Afghanistan	China	86	afganistan|cin-halk-cumhuriyeti	1950	NE ulkesi CShapes birimini temsil etmiyor		
+Syria	Israel	73	suriye-arap-cumhuriyeti|israil-devleti	1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Syria	Palestine	72	suriye-lubnan-mandasi|filistin-mandasi	1925,1930,1938,1945	NE ulkesi CShapes birimini temsil etmiyor		
+Lebanon	Palestine	71	suriye-lubnan-mandasi|filistin-mandasi	1925,1930,1938	NE ulkesi CShapes birimini temsil etmiyor		
+Lebanon	Palestine	71	lubnan-cumhuriyeti|filistin-mandasi	1945	NE ulkesi CShapes birimini temsil etmiyor		
+Somalia	Djibouti	71	somali-cumhuriyeti|fransa-cumhuriyet	1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Israel	Gaza	61	israil-devleti|misir-kralligi	1950	NE ulkesi CShapes birimini temsil etmiyor		
+Israel	Gaza	61	israil-devleti|misir-cumhuriyeti	1955	NE ulkesi CShapes birimini temsil etmiyor		
+Israel	Gaza	61	israil-devleti|birlesik-arap-cumhuriyeti	1960,1965	NE ulkesi CShapes birimini temsil etmiyor		
+Vietnam, Democratic Republic of	Vietnam, Republic of	60	vietnam-dc|guney-vietnam	1955,1960,1965,1970	NE ulkesi CShapes birimini temsil etmiyor		
+Czechoslovakia	Russia (Soviet Union)	49	cekoslovakya|sovyet-rusya	1945,1950,1955,1960,1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Russia (Soviet Union)	India	36	sovyet-rusya|ingiliz-hindistani	1925,1930,1938,1945	NE ulkesi CShapes birimini temsil etmiyor		
+Cote D'Ivoire	Togo	24	fransa-cumhuriyet|fransiz-togo	1938,1945	NE ulkesi CShapes birimini temsil etmiyor		
+Russia (Soviet Union)	Korea	22	sovyet-rusya|japon-kore	1925,1930,1938,1945	NE ulkesi CShapes birimini temsil etmiyor		
+Russia (Soviet Union)	Korea, People's Republic of	22	sovyet-rusya|kuzey-kore	1950,1955,1960,1965,1970,1975	NE ulkesi CShapes birimini temsil etmiyor		
+Mali	Mauritania	1633	fransa-cumhuriyet|fransa-cumhuriyet	1925,1930,1938,1945,1950,1955,1960	ayni kunye (ic sinir; kunye ayrimi yok)	fransa-cumhuriyet	
+Gabon	Congo	1633	fransa-cumhuriyet|fransa-cumhuriyet	1925,1930,1938,1945,1950,1955,1960	ayni kunye (ic sinir; kunye ayrimi yok)	fransa-cumhuriyet	
+Laos	Vietnam (Annam/Cochin China/Tonkin)	1611	fransiz-cinhindi|fransiz-cinhindi	1925,1930,1938,1945,1950	ayni kunye (ic sinir; kunye ayrimi yok)	fransiz-cinhindi	
+Mali	Algeria	1472	fransa-cumhuriyet|fransa-cumhuriyet	1925,1930,1938,1945,1950,1955,1960	ayni kunye (ic sinir; kunye ayrimi yok)	fransa-cumhuriyet	
+Niger	Chad	1235	fransa-cumhuriyet|fransa-cumhuriyet	1925,1930,1938,1945,1950,1955,1960	ayni kunye (ic sinir; kunye ayrimi yok)	fransa-cumhuriyet	
+Mali	Burkina Faso (Upper Volta)	1126	fransa-cumhuriyet|fransa-cumhuriyet	1925,1930,1950,1955,1960	ayni kunye (ic sinir; kunye ayrimi yok)	fransa-cumhuriyet	
+Central African Republic	Chad	1056	fransa-cumhuriyet|fransa-cumhuriyet	1925,1930,1938,1945,1950,1955,1960	ayni kunye (ic sinir; kunye ayrimi yok)	fransa-cumhuriyet	
+Cambodia (Kampuchea)	Vietnam (Annam/Cochin China/Tonkin)	952	fransiz-cinhindi|fransiz-cinhindi	1925,1930,1938,1945,1950	ayni kunye (ic sinir; kunye ayrimi yok)	fransiz-cinhindi	
+Niger	Algeria	930	fransa-cumhuriyet|fransa-cumhuriyet	1925,1930,1938,1945,1950,1955,1960	ayni kunye (ic sinir; kunye ayrimi yok)	fransa-cumhuriyet	
+Ethiopia	Eritrea	878	italyan-dogu-afrikasi|italyan-dogu-afrikasi	1938	ayni kunye (ic sinir; kunye ayrimi yok)	italyan-dogu-afrikasi	
+Mali	Niger	851	fransa-cumhuriyet|fransa-cumhuriyet	1925,1930,1938,1945,1950,1955,1960	ayni kunye (ic sinir; kunye ayrimi yok)	fransa-cumhuriyet	
+Uganda	Kenya	842	ingiltere|ingiltere	1925,1930,1938,1945,1950,1955,1960	ayni kunye (ic sinir; kunye ayrimi yok)	ingiltere	
+Mali	Guinea	821	fransa-cumhuriyet|fransa-cumhuriyet	1925,1930,1938,1945,1950,1955	ayni kunye (ic sinir; kunye ayrimi yok)	fransa-cumhuriyet	
+Federation of Rhodesia and Nyasaland	Botswana	773	ingiltere|ingiltere	1955,1960	ayni kunye (ic sinir; kunye ayrimi yok)	ingiltere	
+Zambia	Malawi	764	ingiltere|ingiltere	1925,1930,1938,1945,1950	ayni kunye (ic sinir; kunye ayrimi yok)	ingiltere	
+Germany (Prussia)	Austria	637	almanya|almanya	1938	ayni kunye (ic sinir; kunye ayrimi yok)	almanya	
+Senegal	Mauritania	627	fransa-cumhuriyet|fransa-cumhuriyet	1925,1930,1938,1945,1950,1955	ayni kunye (ic sinir; kunye ayrimi yok)	fransa-cumhuriyet	
+German Federal Republic	German Democratic Republic	619	almanya-muttefik-isgali|almanya-muttefik-isgali	1945	ayni kunye (ic sinir; kunye ayrimi yok)	almanya-muttefik-isgali	
+Niger	Burkina Faso (Upper Volta)	596	fransa-cumhuriyet|fransa-cumhuriyet	1925,1930,1950,1955,1960	ayni kunye (ic sinir; kunye ayrimi yok)	fransa-cumhuriyet	
+Cote D'Ivoire	Guinea	536	fransa-cumhuriyet|fransa-cumhuriyet	1925,1930,1938,1945,1950,1955	ayni kunye (ic sinir; kunye ayrimi yok)	fransa-cumhuriyet	
+Mali	Cote D'Ivoire	445	fransa-cumhuriyet|fransa-cumhuriyet	1925,1930,1938,1945,1950,1955,1960	ayni kunye (ic sinir; kunye ayrimi yok)	fransa-cumhuriyet	
+Central African Republic	Congo	420	fransa-cumhuriyet|fransa-cumhuriyet	1925,1930,1938,1945,1950,1955,1960	ayni kunye (ic sinir; kunye ayrimi yok)	fransa-cumhuriyet	
+Cote D'Ivoire	Burkina Faso (Upper Volta)	410	fransa-cumhuriyet|fransa-cumhuriyet	1925,1930,1950,1955,1960	ayni kunye (ic sinir; kunye ayrimi yok)	fransa-cumhuriyet	
+Cambodia (Kampuchea)	Laos	394	fransiz-cinhindi|fransiz-cinhindi	1925,1930,1938,1945,1950	ayni kunye (ic sinir; kunye ayrimi yok)	fransiz-cinhindi	
+Niger	Cote D'Ivoire	378	fransa-cumhuriyet|fransa-cumhuriyet	1938,1945	ayni kunye (ic sinir; kunye ayrimi yok)	fransa-cumhuriyet	
+Mali	Senegal	366	fransa-cumhuriyet|fransa-cumhuriyet	1925,1930,1938,1945,1950,1955	ayni kunye (ic sinir; kunye ayrimi yok)	fransa-cumhuriyet	
+Syria	Lebanon	302	suriye-lubnan-mandasi|suriye-lubnan-mandasi	1925,1930,1938	ayni kunye (ic sinir; kunye ayrimi yok)	suriye-lubnan-mandasi	
+Senegal	Guinea	278	fransa-cumhuriyet|fransa-cumhuriyet	1925,1930,1938,1945,1950,1955	ayni kunye (ic sinir; kunye ayrimi yok)	fransa-cumhuriyet	
+Mauritania	Algeria	232	fransa-cumhuriyet|fransa-cumhuriyet	1925,1930,1938,1945,1950,1955,1960	ayni kunye (ic sinir; kunye ayrimi yok)	fransa-cumhuriyet	
+Indonesia	East Timor	186	meiji-japonya|meiji-japonya	1945	ayni kunye (ic sinir; kunye ayrimi yok)	meiji-japonya	
+Mauritania	Spanish West Africa	1539	fransa-cumhuriyet|?	1925,1930,1938,1945,1950,1955	kunye eslesmiyor: <3 yerlesim noktasi	Spanish West Africa: n=2 [['ispanyol-sahra', 1], ['ispanya', 1]]	
+Mauritania	Spanish Sahara	1539	fransa-cumhuriyet|?	1960	kunye eslesmiyor: <3 yerlesim noktasi	Spanish Sahara: n=2 [['ispanyol-sahra', 1], ['ispanya', 1]]	
+Mauritania	Spanish Sahara	1539	moritanya|?	1965,1970,1975	kunye eslesmiyor: <3 yerlesim noktasi	Spanish Sahara: n=2 [['ispanyol-sahra', 1], ['ispanya', 1]]	
+India	Nepal	1389	ingiliz-hindistani|?	1925,1930,1938,1945	kunye eslesmiyor: <3 yerlesim noktasi	Nepal: n=1 [['nepal', 1]]	
+India	Nepal	1389	hindistan-cumhuriyeti|?	1950,1955,1960,1965,1970,1975	kunye eslesmiyor: <3 yerlesim noktasi	Nepal: n=1 [['nepal', 1]]	
+Tibet	Nepal	1038	tibet-ganden-phodrang|?	1925,1930,1938,1945,1950	kunye eslesmiyor: <3 yerlesim noktasi	Nepal: n=1 [['nepal', 1]]	
+China	Nepal	1038	cin-halk-cumhuriyeti|?	1955,1960,1965,1970,1975	kunye eslesmiyor: <3 yerlesim noktasi	Nepal: n=1 [['nepal', 1]]	
+Papua	New Guinea (German New Guinea) (Kaiser Wilhelmsland)	784	?|avustralya	1925,1930,1938,1945	kunye eslesmiyor: <3 yerlesim noktasi	Papua: n=2 [['avustralya', 2]]	
+Benin	Nigeria	772	?|ingiltere	1925,1930,1938,1945,1950,1955,1960	kunye eslesmiyor: <3 yerlesim noktasi	Benin: n=2 [['fransa-cumhuriyet', 2]]	
+Benin	Nigeria	772	?|nijerya	1965,1970,1975	kunye eslesmiyor: <3 yerlesim noktasi	Benin: n=2 [['dahomey-benin', 2]]	
+South Africa	Lesotho	732	guney-afrika-birligi|?	1925,1930,1938,1945,1950,1955,1960	kunye eslesmiyor: <3 yerlesim noktasi	Lesotho: n=2 [['ingiltere', 2]]	
+South Africa	Lesotho	732	guney-afrika-cumhuriyeti|?	1965,1970,1975	kunye eslesmiyor: <3 yerlesim noktasi	Lesotho: n=2 [['lesoto', 2]]	
+Gambia	Senegal	701	?|fransa-cumhuriyet	1925,1930,1938,1945,1950,1955	kunye eslesmiyor: <3 yerlesim noktasi	Gambia: n=1 [['ingiltere', 1]]	
+Gambia	Mali	701	?|fransa-cumhuriyet	1960	kunye eslesmiyor: <3 yerlesim noktasi	Gambia: n=1 [['ingiltere', 1]]	
+Gambia	Senegal	701	?|senegal	1965,1970,1975	kunye eslesmiyor: <3 yerlesim noktasi	Gambia: n=1 [['gambiya', 1]]	
+Benin	Togo	673	?|fransiz-togo	1925,1930,1938,1945,1950,1955	kunye eslesmiyor: <3 yerlesim noktasi	Benin: n=2 [['fransa-cumhuriyet', 2]]	
+Benin	Togo	673	?|togo	1960,1965,1970,1975	kunye eslesmiyor: <3 yerlesim noktasi	Benin: n=2 [['dahomey-benin', 2]]	
+Honduras	Nicaragua	644	honduras-cumhuriyeti|?	1925,1930	kunye eslesmiyor: <3 yerlesim noktasi	Nicaragua: n=2 [['nikaragua-cumhuriyeti', 2]]	
+Guinea	Sierra Leone	599	fransa-cumhuriyet|?	1925,1930,1938,1945,1950,1955	kunye eslesmiyor: <3 yerlesim noktasi	Sierra Leone: n=2 [['ingiltere', 2]]	
+Guinea	Sierra Leone	599	gine|?	1960,1965,1970,1975	kunye eslesmiyor: <3 yerlesim noktasi	Sierra Leone: n=2 [['siyera-leon', 2]]	
+India	Bhutan	560	ingiliz-hindistani|?	1925,1930,1938,1945	kunye eslesmiyor: <3 yerlesim noktasi	Bhutan: n=2 [['bhutan', 2]]	
+India	Bhutan	560	hindistan-cumhuriyeti|?	1950,1955,1960,1965,1970,1975	kunye eslesmiyor: <3 yerlesim noktasi	Bhutan: n=2 [['bhutan', 2]]	
+Indonesia	Papua	522	hollanda-dogu-hint|?	1925,1930,1938	kunye eslesmiyor: <3 yerlesim noktasi	Papua: n=2 [['avustralya', 2]]	
+Indonesia	Papua	522	meiji-japonya|?	1945	kunye eslesmiyor: <3 yerlesim noktasi	Papua: n=2 [['avustralya', 2]]	
+French Guyana	Brazil	498	?|brezilya-cumhuriyeti	1925,1930,1950,1955,1960,1965,1970,1975	kunye eslesmiyor: <3 yerlesim noktasi	French Guyana: n=1 [['fransiz-guyanasi', 1]]	
+Brazil	Inini	497	brezilya-cumhuriyeti|?	1938,1945	kunye eslesmiyor: <3 yerlesim noktasi	Inini: n=0 []	
+Yemen (Arab Republic of Yemen)	Aden	493	yemen-zeydi|?	1938,1945,1950,1955,1960	kunye eslesmiyor: <3 yerlesim noktasi	Aden: n=2 [['ingiltere', 1], ['lahic-sultanligi', 1]]	
+Surinam	French Guyana	486	oyana-trio-halklari|?	1925,1930,1938,1945,1950,1955,1960,1965,1970,1975	kunye eslesmiyor: <3 yerlesim noktasi	French Guyana: n=1 [['fransiz-guyanasi', 1]]	Surinam: cogunluk sahibi oyana-trio-halklari (Hollanda somurgesi beklenir): sahiplik/nokta eksigi
+Morocco	Spanish Sahara	439	fas-krallik|?	1960,1965,1970,1975	kunye eslesmiyor: <3 yerlesim noktasi	Spanish Sahara: n=2 [['ispanyol-sahra', 1], ['ispanya', 1]]	
+Surinam	Inini	400	oyana-trio-halklari|?	1938,1945	kunye eslesmiyor: <3 yerlesim noktasi	Inini: n=0 []	Surinam: cogunluk sahibi oyana-trio-halklari (Hollanda somurgesi beklenir): sahiplik/nokta eksigi
+Sarawak	Brunei	394	sarawak-brooke|?	1925,1930,1938,1945	kunye eslesmiyor: <3 yerlesim noktasi	Brunei: n=1 [['brunei-sultanligi', 1]]	
+Sarawak	Brunei	394	sarawak-tac-kolonisi|?	1950,1955,1960	kunye eslesmiyor: <3 yerlesim noktasi	Brunei: n=1 [['brunei-sultanligi', 1]]	
+Malaysia	Brunei	394	malezya|?	1965,1970,1975	kunye eslesmiyor: <3 yerlesim noktasi	Brunei: n=1 [['brunei-sultanligi', 1]]	
+Tanzania (Tanganyika)	Burundi	391	tanzanya|?	1965,1970,1975	kunye eslesmiyor: <3 yerlesim noktasi	Burundi: n=2 [['burundi-cumhuriyeti', 2]]	
+Tibet	Bhutan	386	tibet-ganden-phodrang|?	1925,1930,1938,1945,1950	kunye eslesmiyor: <3 yerlesim noktasi	Bhutan: n=2 [['bhutan', 2]]	
+China	Bhutan	386	cin-halk-cumhuriyeti|?	1955,1960,1965,1970,1975	kunye eslesmiyor: <3 yerlesim noktasi	Bhutan: n=2 [['bhutan', 2]]	
+French Guyana	Inini	368	?|?	1938,1945	kunye eslesmiyor: <3 yerlesim noktasi	French Guyana: n=1 [['fransiz-guyanasi', 1]]; Inini: n=0 []	
+Guinea-Bissau	Guinea	351	?|fransa-cumhuriyet	1925,1930,1938,1945,1950,1955	kunye eslesmiyor: <3 yerlesim noktasi	Guinea-Bissau: n=2 [['portekiz-gine', 2]]	
+Guinea-Bissau	Guinea	351	?|gine	1960,1965,1970,1975	kunye eslesmiyor: <3 yerlesim noktasi	Guinea-Bissau: n=2 [['gine-bissau', 2]]	
+Equatorial Guinea	Gabon	313	?|fransa-cumhuriyet	1925,1930,1938,1945,1950,1955,1960	kunye eslesmiyor: <3 yerlesim noktasi	Equatorial Guinea: n=1 [['ispanya', 1]]	
+Equatorial Guinea	Gabon	313	?|gabon	1965,1970,1975	kunye eslesmiyor: <3 yerlesim noktasi	Equatorial Guinea: n=1 [['ekvator-ginesi', 1]]	
+Guinea-Bissau	Senegal	312	?|fransa-cumhuriyet	1925,1930,1938,1945,1950,1955	kunye eslesmiyor: <3 yerlesim noktasi	Guinea-Bissau: n=2 [['portekiz-gine', 2]]	
+Guinea-Bissau	Mali	312	?|fransa-cumhuriyet	1960	kunye eslesmiyor: <3 yerlesim noktasi	Guinea-Bissau: n=2 [['portekiz-gine', 2]]	
+Guinea-Bissau	Senegal	312	?|senegal	1965,1970,1975	kunye eslesmiyor: <3 yerlesim noktasi	Guinea-Bissau: n=2 [['gine-bissau', 2]]	
+Israel	West Bank	279	israil-devleti|?	1950,1955,1960,1965	kunye eslesmiyor: <3 yerlesim noktasi	West Bank: n=2 [['israil-devleti', 1], ['urdun-hasimi-krallik', 1]]	
+Belize	Guatemala	270	?|guatemala	1925,1930,1938,1945,1950,1955,1960,1965,1970,1975	kunye eslesmiyor: <3 yerlesim noktasi	Belize: n=1 [['ingiltere', 1]]	
+Nicaragua	Costa Rica	265	?|kosta-rika-cumhuriyeti	1925,1930	kunye eslesmiyor: <3 yerlesim noktasi	Nicaragua: n=2 [['nikaragua-cumhuriyeti', 2]]	
+Burundi	Rwanda	261	?|ruanda-cumhuriyeti	1965,1970,1975	kunye eslesmiyor: <3 yerlesim noktasi	Burundi: n=2 [['burundi-cumhuriyeti', 2]]	
+Liberia	Sierra Leone	256	liberya|?	1925,1930,1938,1945,1950,1955,1960,1965,1970,1975	kunye eslesmiyor: <3 yerlesim noktasi	Sierra Leone: n=2 [['siyera-leon', 2]]	
+Congo, Democratic Republic of (Zaire)	Burundi	239	kongo-kinsasa|?	1965,1970,1975	kunye eslesmiyor: <3 yerlesim noktasi	Burundi: n=2 [['burundi-cumhuriyeti', 2]]	
+Benin	Burkina Faso (Upper Volta)	224	?|fransa-cumhuriyet	1925,1930,1950,1955,1960	kunye eslesmiyor: <3 yerlesim noktasi	Benin: n=2 [['fransa-cumhuriyet', 2]]	
+Benin	Burkina Faso (Upper Volta)	224	?|yukari-volta-burkina	1965,1970,1975	kunye eslesmiyor: <3 yerlesim noktasi	Benin: n=2 [['dahomey-benin', 2]]	
+Saudi Arabia	Kuwait	220	suudi-arabistan|?	1965,1970,1975	kunye eslesmiyor: <3 yerlesim noktasi	Kuwait: n=1 [['kuveyt', 1]]	
+Benin	Niger	218	?|fransa-cumhuriyet	1925,1930,1938,1945,1950,1955,1960	kunye eslesmiyor: <3 yerlesim noktasi	Benin: n=2 [['fransa-cumhuriyet', 2]]	
+Benin	Niger	218	?|nijer	1965,1970,1975	kunye eslesmiyor: <3 yerlesim noktasi	Benin: n=2 [['dahomey-benin', 2]]	
+Iraq	Kuwait	201	irak-cumhuriyeti|?	1965,1970,1975	kunye eslesmiyor: <3 yerlesim noktasi	Kuwait: n=1 [['kuveyt', 1]]	
+Equatorial Guinea	Cameroon	165	?|fransiz-kamerun-mandasi	1925,1930,1938,1945,1950,1955	kunye eslesmiyor: <3 yerlesim noktasi	Equatorial Guinea: n=1 [['ispanya', 1]]	
+Equatorial Guinea	Cameroon	165	?|kamerun	1960,1965,1970,1975	kunye eslesmiyor: <3 yerlesim noktasi	Equatorial Guinea: n=1 [['ekvator-ginesi', 1]]	
+Mexico	Belize	153	meksika|?	1925,1930,1938,1945,1950,1955,1960,1965,1970,1975	kunye eslesmiyor: <3 yerlesim noktasi	Belize: n=1 [['ingiltere', 1]]	
+Unfederated Malay States	Straits Settlements	140	ingiliz-malaya|?	1925,1930,1938	kunye eslesmiyor: <3 yerlesim noktasi	Straits Settlements: n=2 [['ingiliz-malaya', 2]]	
+Unfederated Malay States	Straits Settlements	140	meiji-japonya|?	1945	kunye eslesmiyor: <3 yerlesim noktasi	Straits Settlements: n=2 [['meiji-japonya', 2]]	
+Poland	Danzig	137	polonya|?	1925,1930,1938	kunye eslesmiyor: <3 yerlesim noktasi	Danzig: n=1 [['danzig-serbest-sehri', 1]]	
+Jordan	West Bank	105	urdun-hasimi-krallik|?	1950,1955,1960,1965	kunye eslesmiyor: <3 yerlesim noktasi	West Bank: n=2 [['israil-devleti', 1], ['urdun-hasimi-krallik', 1]]	
+Federated Malay States	Straits Settlements	93	fed-malay-devletleri|?	1925,1930,1938,1945	kunye eslesmiyor: <3 yerlesim noktasi	Straits Settlements: n=2 [['meiji-japonya', 2]]	
+Germany (Prussia)	Danzig	70	almanya|?	1925,1930,1938	kunye eslesmiyor: <3 yerlesim noktasi	Danzig: n=1 [['danzig-serbest-sehri', 1]]	
+Saudi Arabia	Aden	69	suudi-arabistan|?	1938,1945,1950,1955,1960	kunye eslesmiyor: <3 yerlesim noktasi	Aden: n=2 [['ingiltere', 1], ['lahic-sultanligi', 1]]	
+Saudi Arabia	Qatar	62	suudi-arabistan|?	1938,1945,1950,1955,1960,1965,1970,1975	kunye eslesmiyor: <3 yerlesim noktasi	Qatar: n=2 [['katar', 2]]	
+Spanish West Africa	Algeria	47	?|fransa-cumhuriyet	1925,1930,1938,1945,1950,1955	kunye eslesmiyor: <3 yerlesim noktasi	Spanish West Africa: n=2 [['ispanyol-sahra', 1], ['ispanya', 1]]	
+Spanish Sahara	Algeria	47	?|fransa-cumhuriyet	1960	kunye eslesmiyor: <3 yerlesim noktasi	Spanish Sahara: n=2 [['ispanyol-sahra', 1], ['ispanya', 1]]	
+Spanish Sahara	Algeria	47	?|cezayir	1965,1970,1975	kunye eslesmiyor: <3 yerlesim noktasi	Spanish Sahara: n=2 [['ispanyol-sahra', 1], ['ispanya', 1]]	
+Ethiopia	Italian Somaliland	845	habesistan|?	1925,1930	kunye eslesmiyor: cogunluk sahibi <%60	Italian Somaliland: n=29 [['italya', 16], ['italyan-somali', 13]]	Italian Somaliland: sahiplik iki kunyeye bolunmus (italya / somali ya da italyan-somali): kunye birlestirme
+Ethiopia	Italian Somaliland	845	italyan-dogu-afrikasi|?	1938	kunye eslesmiyor: cogunluk sahibi <%60	Italian Somaliland: n=29 [['italyan-dogu-afrikasi', 16], ['italyan-somali', 13]]	Italian Somaliland: sahiplik iki kunyeye bolunmus (italya / somali ya da italyan-somali): kunye birlestirme
+Kenya	Italian Somaliland	765	ingiltere|?	1925,1930,1938	kunye eslesmiyor: cogunluk sahibi <%60	Italian Somaliland: n=29 [['italyan-dogu-afrikasi', 16], ['italyan-somali', 13]]	Italian Somaliland: sahiplik iki kunyeye bolunmus (italya / somali ya da italyan-somali): kunye birlestirme
+Morocco	Spanish Morocco	737	fas-fransiz-himayesi|?	1925,1930,1938,1945,1950,1955	kunye eslesmiyor: cogunluk sahibi <%60	Spanish Morocco: n=9 [['fas-fransiz-himayesi', 5], ['ispanya', 2], ['fas', 1]]	Spanish Morocco: Ispanyol bolgesinde nokta cogunlugu fas-fransiz-himayesi: sahiplik yanlisligi suphesi
+Saudi Arabia	Federation of South Arabia	731	suudi-arabistan|?	1965	kunye eslesmiyor: cogunluk sahibi <%60	Federation of South Arabia: n=6 [['ingiltere', 2], ['mahra-sultanligi', 1], ['lahic-sultanligi', 1]]	
+Saudi Arabia	East Aden Protectorate	667	suudi-arabistan|?	1938,1945,1950,1955,1960	kunye eslesmiyor: cogunluk sahibi <%60	East Aden Protectorate: n=4 [['mahra-sultanligi', 1], ['ingiltere', 1], ['kuayti-sultanligi', 1]]	
+United Arab Emirates	Oman	513	?|umman	1925,1930,1938,1945,1950,1955,1960,1965,1970	kunye eslesmiyor: cogunluk sahibi <%60	United Arab Emirates: n=6 [['ingiltere', 3], ['trucial-states', 3]]	United Arab Emirates: sahiplik iki kunyeye bolunmus (ingiltere / trucial-states)
+Yemen (Arab Republic of Yemen)	Federation of South Arabia	493	yemen-arap-cumhuriyeti|?	1965	kunye eslesmiyor: cogunluk sahibi <%60	Federation of South Arabia: n=6 [['ingiltere', 2], ['mahra-sultanligi', 1], ['lahic-sultanligi', 1]]	
+British Somaliland (Somaliland Republic)	Italian Somaliland	448	ingiltere|?	1925,1930,1938	kunye eslesmiyor: cogunluk sahibi <%60	Italian Somaliland: n=29 [['italyan-dogu-afrikasi', 16], ['italyan-somali', 13]]	Italian Somaliland: sahiplik iki kunyeye bolunmus (italya / somali ya da italyan-somali): kunye birlestirme
+Saudi Arabia	United Arab Emirates	448	suudi-arabistan|?	1938,1945,1950,1955,1960,1965,1970	kunye eslesmiyor: cogunluk sahibi <%60	United Arab Emirates: n=6 [['ingiltere', 3], ['trucial-states', 3]]	United Arab Emirates: sahiplik iki kunyeye bolunmus (ingiltere / trucial-states)
+Spanish Morocco	Spanish West Africa	439	?|?	1925,1930,1938,1945,1950,1955	kunye eslesmiyor: cogunluk sahibi <%60	Spanish Morocco: n=9 [['fas-fransiz-himayesi', 5], ['ispanya', 2], ['fas', 1]]; Spanish West Africa: n=2 [['ispanyol-sahra', 1], ['ispanya', 1]]	Spanish Morocco: Ispanyol bolgesinde nokta cogunlugu fas-fransiz-himayesi: sahiplik yanlisligi suphesi
+Aden	East Aden Protectorate	325	?|?	1938,1945,1950,1955,1960	kunye eslesmiyor: cogunluk sahibi <%60	Aden: n=2 [['ingiltere', 1], ['lahic-sultanligi', 1]]; East Aden Protectorate: n=4 [['mahra-sultanligi', 1], ['ingiltere', 1], ['kuayti-sultanligi', 1]]	
+Oman	East Aden Protectorate	311	umman|?	1938,1945,1950,1955,1960	kunye eslesmiyor: cogunluk sahibi <%60	East Aden Protectorate: n=4 [['mahra-sultanligi', 1], ['ingiltere', 1], ['kuayti-sultanligi', 1]]	
+Oman	Federation of South Arabia	311	umman|?	1965	kunye eslesmiyor: cogunluk sahibi <%60	Federation of South Arabia: n=6 [['ingiltere', 2], ['mahra-sultanligi', 1], ['lahic-sultanligi', 1]]	
+Spanish Morocco	Algeria	105	?|fransa-cumhuriyet	1925,1930,1938,1945,1950,1955	kunye eslesmiyor: cogunluk sahibi <%60	Spanish Morocco: n=9 [['fas-fransiz-himayesi', 5], ['ispanya', 2], ['fas', 1]]	Spanish Morocco: Ispanyol bolgesinde nokta cogunlugu fas-fransiz-himayesi: sahiplik yanlisligi suphesi
+China	Mongolia	4670	cin-halk-cumhuriyeti|mogolistan-halk-cumhuriyeti	1955,1960,1965,1970,1975	p95>2 km	p95=5.45 km kapsama=0.758	
+India	Pakistan	2714	hindistan-cumhuriyeti|pakistan	1975	p95>2 km	p95=3.59 km kapsama=0.688	
+India	Bangladesh	2221	hindistan-cumhuriyeti|banglades	1975	p95>2 km	p95=3.72 km kapsama=0.634	
+Congo, Democratic Republic of (Zaire)	Angola	2197	kongo-kinsasa|portekiz-angola	1965,1970,1975	p95>2 km	p95=2.41 km kapsama=0.953	
+China	India	2147	cin-halk-cumhuriyeti|hindistan-cumhuriyeti	1955,1960,1965,1970,1975	p95>2 km	p95=6.19 km kapsama=0.584	
+Congo, Democratic Republic of (Zaire)	Zambia	1959	kongo-kinsasa|zambiya	1965,1970,1975	p95>2 km	p95=2.98 km kapsama=0.885	
+Gabon	Congo	1633	gabon|kongo-brazzaville	1965,1970,1975	p95>2 km	p95=3.2 km kapsama=0.823	
+Laos	Vietnam, Democratic Republic of	1611	laos-kralligi|vietnam-dc	1975	p95>2 km	p95=5.19 km kapsama=0.507	
+Cameroon	Nigeria	1601	kamerun|nijerya	1965,1970,1975	p95>2 km	p95=2.59 km kapsama=0.908	
+China	Myanmar (Burma)	1586	cin-halk-cumhuriyeti|myanmar-birmanya	1955,1960,1965,1970,1975	p95>2 km	p95=4.76 km kapsama=0.55	
+Congo	Congo, Democratic Republic of (Zaire)	1547	kongo-brazzaville|kongo-kinsasa	1965,1970,1975	p95>2 km	p95=2.19 km kapsama=0.939	
+Thailand	Laos	1546	siyam-chakri|laos-kralligi	1955,1960,1965,1970,1975	p95>2 km	p95=3.39 km kapsama=0.778	
+Mozambique	Malawi	1427	portekiz-mozambik|malavi	1965,1970	p95>2 km	p95=4.33 km kapsama=0.734	
+Mozambique	Malawi	1427	mozambik-gecis-hukumeti|malavi	1975	p95>2 km	p95=4.33 km kapsama=0.734	
+Malaysia	Indonesia	1366	malezya|endonezya-cumhuriyeti	1970,1975	p95>2 km	p95=5.13 km kapsama=0.567	
+Niger	Nigeria	1365	nijer|nijerya	1965,1970,1975	p95>2 km	p95=2.09 km kapsama=0.94	
+Central African Republic	Congo, Democratic Republic of (Zaire)	1305	orta-afrika-cumhuriyeti|kongo-kinsasa	1965,1970,1975	p95>2 km	p95=2.83 km kapsama=0.943	
+Mali	Algeria	1244	mali|cezayir	1965,1970,1975	p95>2 km	p95=3.26 km kapsama=0.665	
+Niger	Chad	1235	nijer|cad	1965,1970,1975	p95>2 km	p95=2.6 km kapsama=0.752	
+Mozambique	Zimbabwe (Rhodesia)	1169	portekiz-mozambik|ingiliz-guney-rodezya	1965	p95>2 km	p95=2.92 km kapsama=0.775	
+Mozambique	Zimbabwe (Rhodesia)	1169	portekiz-mozambik|rodezya-udi	1970	p95>2 km	p95=2.92 km kapsama=0.775	
+Mozambique	Zimbabwe (Rhodesia)	1169	mozambik-gecis-hukumeti|rodezya-udi	1975	p95>2 km	p95=2.92 km kapsama=0.775	
+Libya	Egypt	1131	libya-krallik|misir-cumhuriyeti	1955	p95>2 km	p95=2.04 km kapsama=0.896	
+Libya	Egypt	1131	libya-krallik|birlesik-arap-cumhuriyeti	1960,1965	p95>2 km	p95=2.04 km kapsama=0.896	
+Libya	Egypt	1131	libya-cumhuriyet-cemahiriye|birlesik-arap-cumhuriyeti	1970	p95>2 km	p95=2.04 km kapsama=0.896	
+Libya	Egypt	1131	libya-cumhuriyet-cemahiriye|misir-arap-cumhuriyeti	1975	p95>2 km	p95=2.04 km kapsama=0.896	
+Mali	Burkina Faso (Upper Volta)	1126	mali|yukari-volta-burkina	1965,1970,1975	p95>2 km	p95=4.59 km kapsama=0.861	
+Angola	Zambia	1107	portekiz-angola|zambiya	1965,1970,1975	p95>2 km	p95=6.32 km kapsama=0.726	
+Mali	Guinea	1095	fransa-cumhuriyet|gine	1960	p95>2 km	p95=3.44 km kapsama=0.657	
+Chad	Libya	1018	fransa-cumhuriyet|libya-krallik	1955,1960	p95>2 km	p95=8.85 km kapsama=0.131	
+Chad	Libya	1018	cad|libya-krallik	1965	p95>2 km	p95=8.85 km kapsama=0.131	
+Chad	Libya	1018	cad|libya-cumhuriyet-cemahiriye	1970,1975	p95>2 km	p95=8.85 km kapsama=0.131	
+Cameroon	Chad	1001	kamerun|cad	1965,1970,1975	p95>2 km	p95=2.78 km kapsama=0.851	
+Algeria	Libya	975	fransa-cumhuriyet|libya-krallik	1955,1960	p95>2 km	p95=2.4 km kapsama=0.876	
+Algeria	Libya	975	cezayir|libya-krallik	1965	p95>2 km	p95=2.4 km kapsama=0.876	
+Algeria	Libya	975	cezayir|libya-cumhuriyet-cemahiriye	1970,1975	p95>2 km	p95=2.4 km kapsama=0.876	
+China	Vietnam, Democratic Republic of	965	cin-halk-cumhuriyeti|vietnam-dc	1975	p95>2 km	p95=4.98 km kapsama=0.638	
+Cambodia (Kampuchea)	Vietnam, Democratic Republic of	952	demokratik-kampucya|vietnam-dc	1975	p95>2 km	p95=3.4 km kapsama=0.462	
+Niger	Algeria	930	nijer|cezayir	1965,1970,1975	p95>2 km	p95=2.02 km kapsama=0.935	
+Algeria	Tunisia	887	fransa-cumhuriyet|tunus	1960	p95>2 km	p95=2.29 km kapsama=0.841	
+Algeria	Tunisia	887	cezayir|tunus	1965,1970,1975	p95>2 km	p95=2.29 km kapsama=0.841	
+China	Korea, People's Republic of	884	cin-halk-cumhuriyeti|kuzey-kore	1955,1960,1965,1970,1975	p95>2 km	p95=3.39 km kapsama=0.862	
+Mali	Niger	851	mali|nijer	1965,1970,1975	p95>2 km	p95=2.61 km kapsama=0.883	
+Indonesia	Papua New Guinea	846	endonezya-cumhuriyeti|papua-yeni-gine-avustralya	1970,1975	p95>2 km	p95=3.09 km kapsama=0.102	
+Mali	Guinea	821	mali|gine	1965,1970,1975	p95>2 km	p95=3.44 km kapsama=0.874	
+Iraq	Saudi Arabia	819	irak-cumhuriyeti|suudi-arabistan	1960,1965,1970,1975	p95>2 km	p95=5.56 km kapsama=0.452	
+Ghana	Togo	797	gana|togo	1960,1965,1970,1975	p95>2 km	p95=4.44 km kapsama=0.762	
+Turkey (Ottoman Empire)	Syria	776	turkiye-cumhuriyeti|birlesik-arap-cumhuriyeti	1960	p95>2 km	p95=2.64 km kapsama=0.917	
+Kenya	Italian Somaliland	765	ingiltere|somali-ingiliz-askeri-idaresi	1945	p95>2 km	p95=2.33 km kapsama=0.787	Italian Somaliland: sahiplik iki kunyeye bolunmus (italya / somali ya da italyan-somali): kunye birlestirme
+Zambia	Malawi	764	zambiya|malavi	1965,1970,1975	p95>2 km	p95=4.54 km kapsama=0.79	
+Congo, Democratic Republic of (Zaire)	Uganda	762	kongo-kinsasa|uganda	1965,1970,1975	p95>2 km	p95=2.59 km kapsama=0.872	
+Uganda	Kenya	761	uganda|kenya	1965,1970,1975	p95>2 km	p95=4.14 km kapsama=0.652	
+Kenya	Ethiopia	732	kenya|habesistan	1965,1970	p95>2 km	p95=2.57 km kapsama=0.904	
+Kenya	Ethiopia	732	kenya|etiyopya-derg	1975	p95>2 km	p95=2.57 km kapsama=0.904	
+Bulgaria	Rumania	663	bulgaristan-kralligi|romanya-kralligi	1945	p95>2 km	p95=4.98 km kapsama=0.552	
+Thailand	Cambodia (Kampuchea)	663	siyam-chakri|kamboc-kralligi	1955,1960,1965,1970	p95>2 km	p95=3.54 km kapsama=0.623	
+Tanzania (Tanganyika)	Mozambique	663	tanzanya|portekiz-mozambik	1965,1970	p95>2 km	p95=2.92 km kapsama=0.879	
+Tanzania (Tanganyika)	Mozambique	663	tanzanya|mozambik-gecis-hukumeti	1975	p95>2 km	p95=2.92 km kapsama=0.879	
+Thailand	Cambodia (Kampuchea)	663	siyam-chakri|demokratik-kampucya	1975	p95>2 km	p95=3.54 km kapsama=0.623	
+Guyana	Surinam	617	guyana|oyana-trio-halklari	1970,1975	p95>2 km	p95=3.3 km kapsama=0.959	Surinam: cogunluk sahibi oyana-trio-halklari (Hollanda somurgesi beklenir): sahiplik/nokta eksigi
+Venezuela	Guyana	609	venezuela-cumhuriyeti|guyana	1970,1975	p95>2 km	p95=2.8 km kapsama=0.956	
+Iraq	Syria	597	irak-cumhuriyeti|birlesik-arap-cumhuriyeti	1960	p95>2 km	p95=4.82 km kapsama=0.669	
+Niger	Burkina Faso (Upper Volta)	596	nijer|yukari-volta-burkina	1965,1970,1975	p95>2 km	p95=2.58 km kapsama=0.812	
+Cote D'Ivoire	Guinea	536	fransa-cumhuriyet|gine	1960	p95>2 km	p95=3.67 km kapsama=0.916	
+Cote D'Ivoire	Guinea	536	fildisi-sahili|gine	1965,1970,1975	p95>2 km	p95=3.67 km kapsama=0.916	
+Congo, Democratic Republic of (Zaire)	Tanzania (Tanganyika)	522	kongo-kinsasa|tanzanya	1965,1970,1975	p95>2 km	p95=2.32 km kapsama=0.771	
+Mozambique	South Africa	514	portekiz-mozambik|guney-afrika-cumhuriyeti	1965,1970	p95>2 km	p95=2.64 km kapsama=0.798	
+Mozambique	South Africa	514	mozambik-gecis-hukumeti|guney-afrika-cumhuriyeti	1975	p95>2 km	p95=2.64 km kapsama=0.798	
+United Arab Emirates	Oman	513	birlesik-arap-emirlikleri|umman	1975	p95>2 km	p95=33.37 km kapsama=0.681	United Arab Emirates: sahiplik iki kunyeye bolunmus (ingiltere / trucial-states)
+Mauritania	Algeria	461	moritanya|cezayir	1965,1970,1975	p95>2 km	p95=3.05 km kapsama=0.362	
+Tanzania (Tanganyika)	Malawi	452	tanzanya|malavi	1965,1970,1975	p95>2 km	p95=2.26 km kapsama=0.947	
+British Somaliland (Somaliland Republic)	Italian Somaliland	448	ingiltere|somali-ingiliz-askeri-idaresi	1945	p95>2 km	p95=28.48 km kapsama=0.016	Italian Somaliland: sahiplik iki kunyeye bolunmus (italya / somali ya da italyan-somali): kunye birlestirme
+China	Pakistan	446	cin-halk-cumhuriyeti|pakistan	1955,1960,1965,1970,1975	p95>2 km	p95=5.29 km kapsama=0.484	
+Mali	Cote D'Ivoire	445	mali|fildisi-sahili	1965,1970,1975	p95>2 km	p95=4.85 km kapsama=0.868	
+Tunisia	Libya	444	tunus-beyligi-fransiz|libya-krallik	1955	p95>2 km	p95=2.74 km kapsama=0.869	
+Tunisia	Libya	444	tunus|libya-krallik	1960,1965	p95>2 km	p95=2.74 km kapsama=0.869	
+Tunisia	Libya	444	tunus|libya-cumhuriyet-cemahiriye	1970,1975	p95>2 km	p95=2.74 km kapsama=0.869	
+Djibouti	Ethiopia	436	fransa-cumhuriyet|habesistan	1955,1960,1965,1970	p95>2 km	p95=2.35 km kapsama=0.643	
+Djibouti	Ethiopia	436	fransa-cumhuriyet|etiyopya-derg	1975	p95>2 km	p95=2.35 km kapsama=0.643	
+Thailand	Malaysia	434	siyam-chakri|malezya	1965,1970,1975	p95>2 km	p95=3.47 km kapsama=0.509	
+Central African Republic	Congo	420	orta-afrika-cumhuriyeti|kongo-brazzaville	1965,1970,1975	p95>2 km	p95=2.48 km kapsama=0.926	
+Iran (Persia)	Turkey (Ottoman Empire)	411	kacar|turkiye-cumhuriyeti	1925	p95>2 km	p95=4.36 km kapsama=0.679	
+Cote D'Ivoire	Burkina Faso (Upper Volta)	410	fildisi-sahili|yukari-volta-burkina	1965,1970,1975	p95>2 km	p95=5.45 km kapsama=0.858	
+Cambodia (Kampuchea)	Laos	394	kamboc-kralligi|laos-kralligi	1955,1960,1965,1970	p95>2 km	p95=4.75 km kapsama=0.569	
+Cameroon	Congo	394	kamerun|kongo-brazzaville	1965,1970,1975	p95>2 km	p95=3.64 km kapsama=0.916	
+Cambodia (Kampuchea)	Laos	394	demokratik-kampucya|laos-kralligi	1975	p95>2 km	p95=4.75 km kapsama=0.569	
+Guinea	Liberia	393	gine|liberya	1960,1965,1970,1975	p95>2 km	p95=6.06 km kapsama=0.793	
+Austria	Italy/Sardinia	367	avusturya-ikinci-cumhuriyet|italya	1945	p95>2 km	p95=2.64 km kapsama=0.954	
+Syria	Jordan	361	birlesik-arap-cumhuriyeti|urdun-hasimi-krallik	1960	p95>2 km	p95=2.18 km kapsama=0.889	
+Niger	Libya	340	fransa-cumhuriyet|libya-krallik	1955,1960	p95>2 km	p95=2.12 km kapsama=0.824	
+Niger	Libya	340	nijer|libya-krallik	1965	p95>2 km	p95=2.12 km kapsama=0.824	
+Niger	Libya	340	nijer|libya-cumhuriyet-cemahiriye	1970,1975	p95>2 km	p95=2.12 km kapsama=0.824	
+China	Laos	336	cin-halk-cumhuriyeti|laos-kralligi	1955,1960,1965,1970,1975	p95>2 km	p95=6.44 km kapsama=0.492	
+Syria	Lebanon	302	suriye-lubnan-mandasi|lubnan-cumhuriyeti	1945	p95>2 km	p95=2.98 km kapsama=0.886	
+Syria	Lebanon	302	birlesik-arap-cumhuriyeti|lubnan-cumhuriyeti	1960	p95>2 km	p95=2.98 km kapsama=0.886	
+Syria	Lebanon	302	suriye-arap-cumhuriyeti|lubnan-cumhuriyeti	1965	p95>2 km	p95=2.98 km kapsama=0.886	
+Senegal	Guinea	278	senegal|gine	1965,1970,1975	p95>2 km	p95=2.17 km kapsama=0.957	
+Austria	Hungary	248	avusturya-ikinci-cumhuriyet|macaristan-naiplik	1945	p95>2 km	p95=3.01 km kapsama=0.915	
+Cameroon	Gabon	222	kamerun|gabon	1965,1970,1975	p95>2 km	p95=2.35 km kapsama=0.941	
+Congo, Democratic Republic of (Zaire)	Rwanda	217	kongo-kinsasa|ruanda-cumhuriyeti	1965,1970,1975	p95>2 km	p95=2.47 km kapsama=0.927	
+Tanzania (Tanganyika)	Rwanda	216	tanzanya|ruanda-cumhuriyeti	1965,1970,1975	p95>2 km	p95=2.72 km kapsama=0.911	
+Egypt	Israel	209	misir-cumhuriyeti|israil-devleti	1955	p95>2 km	p95=2.72 km kapsama=0.512	
+Egypt	Israel	209	birlesik-arap-cumhuriyeti|israil-devleti	1960,1965	p95>2 km	p95=2.72 km kapsama=0.512	
+Bangladesh	Myanmar (Burma)	198	banglades|myanmar-birmanya	1975	p95>2 km	p95=12.39 km kapsama=0.471	
+Indonesia	East Timor	186	hollanda-dogu-hint|portekiz-timor	1925,1930,1938	p95>2 km	p95=5.47 km kapsama=0.63	
+Indonesia	East Timor	186	endonezya-cumhuriyeti|portekiz-timor	1970,1975	p95>2 km	p95=5.47 km kapsama=0.63	
+Uganda	Rwanda	134	uganda|ruanda-cumhuriyeti	1965,1970,1975	p95>2 km	p95=2.33 km kapsama=0.938	
+Mozambique	Swaziland (Eswatini)	112	portekiz-mozambik|svaziland	1970	p95>2 km	p95=2.08 km kapsama=0.883	
+Mozambique	Swaziland (Eswatini)	112	mozambik-gecis-hukumeti|svaziland	1975	p95>2 km	p95=2.08 km kapsama=0.883	
+Cameroon	Nigeria	99	kamerun|ingiltere	1960	p95>2 km	p95=588.24 km kapsama=0.794	
+Afghanistan	China	86	afganistan|cin-halk-cumhuriyeti	1955,1960,1965,1970,1975	p95>2 km	p95=2.32 km kapsama=0.846	
+Syria	Israel	72	suriye-cumhuriyeti-1946|israil-devleti	1950,1955	p95>2 km	p95=22.86 km kapsama=0.0	
+Syria	Israel	72	birlesik-arap-cumhuriyeti|israil-devleti	1960	p95>2 km	p95=22.86 km kapsama=0.0	
+Syria	Israel	72	suriye-arap-cumhuriyeti|israil-devleti	1965	p95>2 km	p95=22.86 km kapsama=0.0	
