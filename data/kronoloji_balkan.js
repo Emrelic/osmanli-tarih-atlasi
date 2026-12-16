@@ -1033,7 +1033,7 @@ window.KRONOLOJI_BALKAN = [
 { kimlik:"m-017702", odak_yer:["Atina"], taraflar:["yunanistan"], t:"1922-08-26", b:"Büyük Taarruz'un başlaması", tur:"savas",
   onem:5, dunya:3, kapsam:"dis", etiket:["askeri","savas","toprak-kayip","konu-askeri"], yer_id:"",
   d:"Mustafa Kemal Paşa önderliğindeki Türk ordusunun Afyon-Dumlupınar hattında başlattığı taarruz, üç haftada Yunan cephesini tamamen çökertti. Yunanistan için savaşın kaderini belirleyen dönüm noktasıydı.",
-  kaynak:"data/savaslar.js:685 ('Büyük Taarruz (1922)', f:'1922-08-26', t:'1922-09-18') — zaten doğrulanmış kayıt, Yunanistan perspektifine uyarlandı." },
+  kaynak:"data/savaslar.js:685 ('Büyük Taarruz (1922)', f:'1922-08-26', t:'1922-09-18') — zaten doğrulanmış kayıt, Yunanistan perspektifine uyarlandı.", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-48) BULUNDU, tek kaynak, çift teyit YOK: 26 Ağustos 1922; \"26 Ağustos 1922 sabahı ... emir verdi\"; Atatürk Ansiklopedisi, https://ataturkansiklopedisi.gov.tr/detay/4929/Büyük-Taarruz" },
 
 { kimlik:"m-017711", taraflar:["yunanistan"], t:"1922-09-09", b:"İzmir'in Türk ordusunca geri alınması — 'Küçükasya Felâketi'", tur:"savas",
   onem:5, dunya:4, kapsam:"dis", etiket:["askeri","toprak-kayip","konu-askeri"], yer_id:"İzmir",

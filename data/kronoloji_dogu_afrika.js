@@ -367,12 +367,12 @@ window.KRONOLOJI_DOGU_AFRIKA = [
 { kimlik:"m-009546", taraflar:["habesistan"], t:"1438-01-01", b:"Zar'a Ya'kūb'dan Memlük Sultanı Barsbay'a dostane mektup", tur:"diplomasi", onem:2, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["diplomasi","konu-diplomasi"],
   d:"Habeş kralı Zar'a Ya'kūb, Memlük Sultanı Barsbay'a dostane bir mektup gönderdi. Kızıldeniz ticaretinin iki ucundaki bu iki güç arasındaki yazışmalar, Mısır'daki kıptî cemaatinin durumu ile Nil sularının kullanımı etrafında dönüyordu.",
-  kaynak:"kronoloji_memluk.js 1438-01-01 kaydı (onem 2, dunya 2) — aynı olay, dunya puanı DEVRALINDI", yer_id:"Aksum" },
+  kaynak:"kronoloji_memluk.js 1438-01-01 kaydı (onem 2, dunya 2) — aynı olay, dunya puanı DEVRALINDI", yer_id:"Aksum", ic_not:"16.12 MAC OKUYUCU K5 [celiski]: Mac okuyucu (K5, E-71) FARKLI GÜN/YIL, tek kaynak, çift teyit YOK: (yıl); 1437 (H. 841); \"841/1437 embassy and letter sent ... to al-Ašraf Barsbāy\"; Mamlūk mahkemesine Habeş elçilikleri makalesi, https://hal-amu.archives-ouvertes.fr/hal-02116473v1 pdf s.8, 10 [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir] ÖNERİ (uygulanmadı, karar KASA/Emre): atlas günü DEĞİŞTİRİLMEDİ (tek kaynak farkı → CELISKI-DEFTERI); ikinci bağımsız kaynak gelirse düzelt" },
 
 { kimlik:"m-009584", taraflar:["habesistan"], t:"1441-01-01", b:"Zar'a Ya'kūb'dan Sultan Çakmak'a Nil tehdidi içeren protesto", tur:"diplomasi", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["diplomasi","ekonomi","konu-diplomasi","konu-ekonomi"],
   d:"Habeş kralı Memlük Sultanı Çakmak'a, Mısır'daki kıptîlere yapılan muameleyi protesto eden ve Nil'in akışını kesmekle tehdit eden bir mektup gönderdi. Nil kaynaklarının Habeş yaylasında olması, Etiyopya'ya Mısır karşısında yüzyıllar sürecek bir koz verdi.",
-  kaynak:"kronoloji_memluk.js 1441-01-01 kaydı (onem 3, dunya 2) — aynı olay, dunya puanı DEVRALINDI", yer_id:"Aksum" },
+  kaynak:"kronoloji_memluk.js 1441-01-01 kaydı (onem 3, dunya 2) — aynı olay, dunya puanı DEVRALINDI", yer_id:"Aksum", ic_not:"16.12 MAC OKUYUCU K5 [celiski]: Mac okuyucu (K5, E-72) FARKLI GÜN/YIL, tek kaynak, çift teyit YOK: (yıl); Çakmak'a mektup/elçilik 1443 (H. 847) ve 1453; 1441 protestosu okunan kaynakta görülmedi; \"in 1443 and 1453 to al-Ẓāhir Jaqmaq\"; aynı makale, pdf s.10 [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir] ÖNERİ (uygulanmadı, karar KASA/Emre): atlas günü DEĞİŞTİRİLMEDİ (tek kaynak farkı → CELISKI-DEFTERI); ikinci bağımsız kaynak gelirse düzelt" },
 
 { kimlik:"m-010702", taraflar:["habesistan"], t:"1520-01-02", b:"Portekiz elçilik heyetinin Masavva'a çıkışı ve Lebna Dengel ile teması", tur:"diplomasi", onem:4, dunya:3, kapsam:"dis", yer_id:"Masavva",
   etiket:["diplomasi","ittifak","konu-diplomasi"],

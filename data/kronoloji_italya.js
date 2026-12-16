@@ -458,7 +458,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-010852", devlet:"cenova", t:"1528-09-12", b:"Andrea Doria'nın anayasa reformu", tur:"anayasa", onem:5, dunya:2, kapsam:"ic", yer_id:"Cenova",
   etiket:["ceneviz","anayasa","reform","islahat","konu-islahat","konu-hukuk"],
   d:"Amiral Andrea Doria, Fransız nüfuzundan koparıp İmparator V. Karl'la ittifaka giren cumhuriyette aristokratik bir anayasa reformu yaptı; iki yılda bir seçilen doge sistemiyle iç hizip çatışmalarını dizginleyen bu düzen, cumhuriyetin 1797'ye kadar sürecek son siyasî çerçevesi oldu.",
-  kaynak:"data/devletler.js `cenova` embedded kronoloji: \"Andrea Doria, Fransız nüfuzunu kırıp aristokratik cumhuriyet anayasasını kurdu\"" },
+  kaynak:"data/devletler.js `cenova` embedded kronoloji: \"Andrea Doria, Fransız nüfuzunu kırıp aristokratik cumhuriyet anayasasını kurdu\"", ic_not:"16.12 MAC OKUYUCU K5 [celiski]: Mac okuyucu (K5, E-51) FARKLI GÜN/YIL, tek kaynak, çift teyit YOK: Doria 9 Eylül 1528'de Cenova önüne geldi (EI Genova: 13'ünde şehri aldı); 12 Eylül ve reform günü görülmedi; \"il 9 settembre 1528\"; EI Andrea Doria, T andrea-doria_(Enciclopedia-Italiana)/ ; T genova_(Enciclopedia-Italiana)/ ÖNERİ (uygulanmadı, karar KASA/Emre): atlas günü DEĞİŞTİRİLMEDİ (tek kaynak farkı → CELISKI-DEFTERI); ikinci bağımsız kaynak gelirse düzelt" },
 
 { kimlik:"m-011456", devlet:"cenova", t:"1566-04-14", b:"Sakız Adası'nın Osmanlı'ya ilhakı — son Ege kolonisinin kaybı", tur:"toprak-kayip", onem:5, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["ceneviz","toprak-kayip","konu-askeri"],
@@ -497,7 +497,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-008996", devlet:"milano-dukaligi", t:"1395-05-11", b:"Gian Galeazzo Visconti'nin dük unvanını alması", tur:"kurulus", onem:5, dunya:3, kapsam:"ic", yer_id:"Milano",
   etiket:["milano","hanedan","kurulus","konu-siyasi","konu-hanedan"],
   d:"Visconti hanedanının başındaki Gian Galeazzo, İmparator Wenceslaus'tan büyük bir meblağ karşılığında \"Milano Dükü\" unvanını satın aldı; şehir devletinden hanedanlığa geçiş resmileşti. Gian Galeazzo, ölümüne kadar (1402) dükalığı Kuzey ve Orta İtalya'nın en güçlü devletine dönüştürecekti.",
-  kaynak:"data/devletler.js `milano-dukaligi` embedded kronoloji: \"Gian Galeazzo Visconti, İmparator Wenceslaus'tan dük unvanını satın aldı\"" },
+  kaynak:"data/devletler.js `milano-dukaligi` embedded kronoloji: \"Gian Galeazzo Visconti, İmparator Wenceslaus'tan dük unvanını satın aldı\"", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-52) BULUNDU, tek kaynak, çift teyit YOK: 11 Mayıs 1395; \"L'11 maggio 1395 ... l'atteso riconoscimento fu concesso\"; DBI Gian Galeazzo Visconti, T gian-galeazzo-visconti-duca-di-milano_(Dizionario-Biografico)/" },
 
 { kimlik:"m-009117", devlet:"milano-dukaligi", t:"1402-09-03", b:"Gian Galeazzo'nun ölümü — genişlemenin durması", tur:"olum", onem:4, dunya:2, kapsam:"ic", yer_id:"Milano",
   etiket:["milano","hanedan","konu-kisiler","konu-hanedan","afet","afet-salgin"],
@@ -562,7 +562,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-010970", devlet:"milano-dukaligi", t:"1535-11-01", b:"Son Sforza dükünün ölümü — Milano'nun İspanyol tacına katılması", tur:"bolunme", onem:5, dunya:4, kapsam:"dis", yer_id:"Milano",
   etiket:["milano","hanedan","toprak-kayip","konu-askeri","konu-siyasi","konu-kisiler","konu-hanedan"],
   d:"Francesco II Sforza'nın varissiz ölümüyle hanedan sona erdi; İmparator V. Karl dükalığı doğrudan kendi tacına (sonradan oğlu İspanya Kralı II. Felipe'ye) kattı. Milano bundan sonra bağımsız bir hanedanlık değil, İspanyol-Habsburg imparatorluğunun bir eyaleti olarak yönetilecekti.",
-  kaynak:"data/devletler.js `milano-dukaligi` embedded kronoloji: \"Son Sforza dükü öldü, V. Karl dükalığı İspanyol tacına kattı\"" },
+  kaynak:"data/devletler.js `milano-dukaligi` embedded kronoloji: \"Son Sforza dükü öldü, V. Karl dükalığı İspanyol tacına kattı\"", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-54) BULUNDU, tek kaynak, çift teyit YOK: 1/2 Kasım 1535 gecesi ölüm; \"nella notte tra il 1° e il 2 nov. 1535\"; DBI Francesco II Sforza, T francesco-ii-sforza-duca-di-milano_(Dizionario-Biografico)/" },
 
 { kimlik:"m-011362", devlet:"milano-dukaligi", t:"1559-04-03", b:"Cateau-Cambrésis Antlaşması — İspanyol Milano'sunun teyidi", tur:"antlasma", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["milano","antlasma","diplomasi","konu-diplomasi"],
@@ -582,7 +582,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-013216", devlet:"milano-dukaligi", t:"1714-01-01", b:"Milano'nun resmen Avusturya Habsburglarına geçmesi", tur:"toprak-kayip", onem:5, dunya:3, kapsam:"dis", yer_id:"Milano",
   etiket:["milano","antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
   d:"İspanyol Veraset Savaşı'nı bitiren Utrecht ve Rastatt antlaşmaları zinciri, Milano Dükalığı'nı İspanyol tacından Avusturya Habsburglarına devretti; dükalık bu tarihten Napolyon'a kadar Viyana'dan yönetilen bir eyalet olacaktı.",
-  kaynak:"data/devletler.js `milano-dukaligi` embedded kronoloji: \"İspanya Veraset Savaşı sonrası Avusturya Habsburglarına geçti\"" },
+  kaynak:"data/devletler.js `milano-dukaligi` embedded kronoloji: \"İspanya Veraset Savaşı sonrası Avusturya Habsburglarına geçti\"", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-55) BULUNDU, tek kaynak, çift teyit YOK: (yıl); 1714 (Rastatt, 7 Mart 1714); \"Fu conclusa il 7 marzo 1714\"; EI Rastatt, T rastatt_(Enciclopedia-Italiana)/ [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
 
 { kimlik:"m-014283", devlet:"milano-dukaligi", t:"1796-05-15", b:"Napolyon'un Milano'ya girmesi", tur:"isgal", onem:4, dunya:4, kapsam:"dis", yer_id:"Milano",
   etiket:["milano","isgal","askeri","konu-askeri"],
@@ -612,7 +612,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-015678", devlet:"milano-dukaligi", t:"1859-11-10", b:"Zürih Antlaşması — Lombardiya'nın Sardinya-Piyemonte'ye bırakılması", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["milano","antlasma","son","konu-siyasi","konu-diplomasi"],
   d:"II. Bağımsızlık Savaşı'nı resmen sonlandıran antlaşma, Avusturya'nın Lombardiya'dan (Venedik hariç) çekilmesini ve bölgenin Sardinya-Piyemonte'ye katılmasını tescil etti; Milano Dükalığı'nın bağımsız-taşra tarihi burada son buldu, şehir birleşecek İtalya'nın en büyük sanayi merkezi olacaktı.",
-  kaynak:"data/devletler.js `milano-dukaligi` (t:\"1859-11-10\"): \"Zürih Antlaşması ile Lombardiya Sardinya-Piyemonte'ye bırakıldı\"", yer_id:"Zürih" },
+  kaynak:"data/devletler.js `milano-dukaligi` (t:\"1859-11-10\"): \"Zürih Antlaşması ile Lombardiya Sardinya-Piyemonte'ye bırakıldı\"", yer_id:"Zürih", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-56) BULUNDU, tek kaynak, çift teyit YOK: 10 Kasım 1859; \"Le 10 novembre fut signée à Zurich la paix\"; HLS Autriche, https://hls-dhs-dss.ch/fr/articles/046995/" },
 
 // ══════════════════════════════════════════════════════════════════
 // V. FLORANSA CUMHURİYETİ / TOSKANA BÜYÜK DÜKALIĞI (Floransa) — Medici
@@ -621,7 +621,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-007788", devlet:"floransa", t:"1293-01-01", b:"Adalet Kararnâmeleri — lonca yönetiminin pekişmesi", tur:"anayasa", onem:4, dunya:2, kapsam:"ic", yer_id:"Floransa",
   etiket:["floransa","anayasa","reform","konu-islahat","konu-hukuk"],
   d:"Floransa, soylu (magnat) ailelerin siyasî haklarını kısıtlayıp yönetimi tüccar ve zanaatkâr loncalarının (popolo) eline veren kararnâmeleri kabul etti; cumhuriyetin sonraki iki asırlık lonca-temelli siyasî yapısının hukukî temelini attı.",
-  kaynak:"data/devletler.js `floransa` embedded kronoloji: \"Adalet Kararnâmeleri (Ordinances of Justice) ile popolo yönetimi pekişti\"" },
+  kaynak:"data/devletler.js `floransa` embedded kronoloji: \"Adalet Kararnâmeleri (Ordinances of Justice) ile popolo yönetimi pekişti\"", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-57) BULUNDU, tek kaynak, çift teyit YOK: (yıl); 1293; \"La severa politica antimagnatizia degli anni 1293-95\"; DBI Giano della Bella, T giano-della-bella_(Dizionario-Biografico)/ [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
 
 { kimlik:"m-007896", devlet:"floransa", t:"1302-03-10", b:"Dante Alighieri'nin sürgün edilmesi", tur:"siyaset", onem:4, dunya:2, kapsam:"ic", yer_id:"Floransa",
   etiket:["floransa","kultur","siyaset","konu-siyasi","konu-kultur","konu-demografi"],
@@ -716,7 +716,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-011509", devlet:"toskana", t:"1569-08-27", b:"Toskana Büyük Dükalığı unvanının kabulü", tur:"kurulus", onem:5, dunya:3, kapsam:"ic", yer_id:"Floransa",
   etiket:["floransa","toskana","hanedan","konu-siyasi","konu-hanedan"],
   d:"Papa V. Pius, Cosimo I'i \"Toskana Büyük Dükü\" unvanıyla taçlandırdı; Floransa merkezli devlet böylece bölgesel bir dükalıktan resmî bir büyük dükalığa yükseldi — Avrupa hanedan hiyerarşisinde krallığın hemen altındaki en yüksek unvanlardan biriydi.",
-  kaynak:"data/devletler.js `toskana` embedded kronoloji: \"I. Cosimo, Papa V. Pius tarafından Toskana Büyük Dükü ilan edildi\" (t:\"1569-08-27\")" },
+  kaynak:"data/devletler.js `toskana` embedded kronoloji: \"I. Cosimo, Papa V. Pius tarafından Toskana Büyük Dükü ilan edildi\" (t:\"1569-08-27\")", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-58) BULUNDU, tek kaynak, çift teyit YOK: 27 Ağustos 1569; \"la bolla con cui il 27 agosto 1569 Pio V\"; DBI Pio V, T pio-v-papa-santo_(Dizionario-Biografico)/" },
 
 { kimlik:"m-012095", devlet:"toskana", t:"1610-03-13", b:"Galileo'nun 'Sidereus Nuncius'unun yayımlanması", tur:"bilim", onem:4, dunya:4, kapsam:"ic", yer_id:"Floransa",
   etiket:["floransa","bilim","kultur","konu-bilim","konu-kultur"],
@@ -751,7 +751,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-015688", devlet:"toskana", t:"1860-03-22", b:"Halkoylamasıyla Sardinya-Piyemonte'ye katılım", tur:"birlesme", onem:5, dunya:4, kapsam:"ic", yer_id:"Floransa",
   etiket:["floransa","toskana","milliyetcilik","anayasa","konu-siyasi","konu-islahat","konu-hukuk"],
   d:"Toskana'da yapılan halkoylamasında ezici çoğunluk Sardinya-Piyemonte Krallığı'na katılım yönünde oy kullandı; üç asırlık ayrı Toskana devleti tarihi burada resmen son buldu.",
-  kaynak:"data/devletler.js `toskana` (t:\"1860-03-22\"): \"Halkoylamasıyla Sardinya-Piyemonte'ye (yakında İtalya Krallığı'na) katıldı\"" },
+  kaynak:"data/devletler.js `toskana` (t:\"1860-03-22\"): \"Halkoylamasıyla Sardinya-Piyemonte'ye (yakında İtalya Krallığı'na) katıldı\"", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-59) KISMEN, tek kaynak, çift teyit YOK: plebisit 11-12 Mart 1860 (EI Toscana: 15 Mart); 22 Mart kararnamesi görülmedi; EI Plebiscito, T plebiscito_(Enciclopedia-Italiana)/ [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
 
 { kimlik:"m-015831", devlet:"italya", t:"1865-02-03", b:"Floransa'nın İtalya Krallığı'nın geçici başkenti olması", tur:"idari", onem:3, dunya:2, kapsam:"ic", yer_id:"Floransa",
   etiket:["floransa","idari","konu-idari"],
@@ -765,7 +765,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-007355", devlet:"siena", t:"1260-09-04", b:"Montaperti Savaşı — Siena'nın Floransa'yı ağır yenilgiye uğratması", tur:"savas", onem:5, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["siena","askeri","konu-askeri"],
   d:"Ghibelline (İmparator yanlısı) Siena, sürgündeki Floransalı Ghibellinelerin ve Napoli Kralı Manfred'in desteğiyle Guelph (Papa yanlısı) Floransa ordusunu Montaperti'de ağır bir yenilgiye uğrattı— Dante bu savaşın kanla kızaran Arbia nehrini \\\"İlahi Komedya\\\"da anacaktı. Zafer kısa sürdü: dokuz yıl sonra Floransa aynı ittifak dengesiyle intikamını alacaktı.", ic_not_d:"(Bu olay `data/devletler.js`de zaten kayıtlı; pencere öncesi (1260) olduğu için açılış madde olarak, sonraki dönemin arka planını vermek üzere alındı.)",
-  kaynak:"data/devletler.js `siena` embedded kronoloji: \"Montaperti Savaşı'nda Floransa'yı ağır yenilgiye uğrattı\"", yer_kon:[43.32,11.451] },
+  kaynak:"data/devletler.js `siena` embedded kronoloji: \"Montaperti Savaşı'nda Floransa'yı ağır yenilgiye uğrattı\"", yer_kon:[43.32,11.451], ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-60) BULUNDU, tek kaynak, çift teyit YOK: 4 Eylül 1260; \"Il 4 settembre 1260 a Montaperti\"; DBI Provenzano Salvani, T provenzano-salvani_(Dizionario-Biografico)/" },
 
 { kimlik:"m-008411", devlet:"siena", t:"1348-01-01", b:"Kara Ölüm'ün Siena'yı vurması — katedral genişletme projesinin terki", tur:"salgin", onem:4, dunya:2, kapsam:"ic", yer_id:"",
   etiket:["siena","kriz","mimari","konu-siyasi","konu-imar","afet","afet-salgin"],
@@ -775,17 +775,17 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-011277", devlet:"siena", t:"1555-04-17", b:"Siena'nın Floransa-İspanyol kuvvetlerine teslimi", tur:"son", onem:5, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["siena","askeri","son","konu-askeri","konu-siyasi"],
   d:"Cosimo I'in Floransa'sı ile İspanya'nın müttefik kuvvetleri, on dört ay süren açlık kuşatmasının ardından cumhuriyeti teslim aldı; birkaç yıl sonra Cateau-Cambrésis Antlaşması Siena'yı resmen Toskana Büyük Dükalığı'na kattı. Üç yüz elli yıllık bağımsız cumhuriyet tarihi böylece sona erdi.",
-  kaynak:"data/devletler.js `siena` (t:\"1555-04-17\"): \"Uzun kuşatma sonunda Floransa-İspanya kuvvetlerine teslim oldu\"", yer_id:"Siena" },
+  kaynak:"data/devletler.js `siena` (t:\"1555-04-17\"): \"Uzun kuşatma sonunda Floransa-İspanya kuvvetlerine teslim oldu\"", yer_id:"Siena", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-61) BULUNDU, tek kaynak, çift teyit YOK: 17 Nisan 1555; \"si arrese a C. I il 17 apr. 1555\"; DBI Cosimo I, T cosimo-i-de-medici-duca-di-firenze-granduca-di-toscana_(Dizionario-Biografico)/" },
 
 { kimlik:"m-006983", devlet:"ferrara", t:"1240-01-01", b:"Este ailesinin Ferrara'da beyliğini kurması", tur:"kurulus", onem:4, dunya:1, kapsam:"ic", yer_id:"",
   etiket:["ferrara","este","kurulus","konu-siyasi"],
   d:"Kuzey İtalya'nın en eski hanedanlarından biri olan Este ailesi, Po nehri deltasındaki Ferrara'da kalıcı bir senyörlük kurdu; hanedan sonraki altı asır boyunca Rönesans İtalya'sının en uzun ömürlü küçük saraylarından birini yönetecekti.",
-  kaynak:"data/devletler.js `ferrara` embedded kronoloji: \"Este ailesi Ferrara'da beyliğini kurdu\"", yer_id:"Ferrara" },
+  kaynak:"data/devletler.js `ferrara` embedded kronoloji: \"Este ailesi Ferrara'da beyliğini kurdu\"", yer_id:"Ferrara", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-62) BULUNDU, tek kaynak, çift teyit YOK: (yıl); Haziran 1240; \"nel giugno del 1240 ... il plurisecolare dominio estense\"; DBI Salinguerra Torelli, T salinguerra-torelli_(Dizionario-Biografico)/ [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
 
 { kimlik:"m-009955", devlet:"ferrara", t:"1471-01-01", b:"Papalık'ın 'Ferrara Dükü' unvanını tanıması", tur:"kurulus", onem:3, dunya:1, kapsam:"ic", yer_id:"",
   etiket:["ferrara","este","hanedan","konu-siyasi","konu-hanedan"],
   d:"Papa, Este hanedanının beyliğini resmen dükalık statüsüne yükseltti; Ferrara sarayı bu dönemde İtalya'nın en zengin edebiyat ve müzik merkezlerinden birine dönüşecekti.",
-  kaynak:"data/devletler.js `ferrara` embedded kronoloji: \"Papa tarafından 'Ferrara Dükü' unvanı tanındı\"", yer_id:"Roma" },
+  kaynak:"data/devletler.js `ferrara` embedded kronoloji: \"Papa tarafından 'Ferrara Dükü' unvanı tanındı\"", yer_id:"Roma", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-63) BULUNDU, tek kaynak, çift teyit YOK: (yıl); 14 Nisan 1471 (yatırım töreni); \"a Roma il 14 apr. 1471\"; DBI Borso d'Este, T borso-d-este-duca-di-modena-reggio-e-ferrara_(Dizionario-Biografico)/ [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
 
 { kimlik:"m-010592", devlet:"ferrara", t:"1516-01-01", b:"Ariosto'nun 'Çılgın Orlando'yu yayımlaması", tur:"kultur", onem:4, dunya:3, kapsam:"ic", yer_id:"",
   etiket:["ferrara","este","kultur","kultur","konu-kultur"],
@@ -795,12 +795,12 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-011906", devlet:"ferrara", t:"1598-01-01", b:"Ferrara'nın Papalık Devleti'ne ilhakı", tur:"toprak-kayip", onem:5, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["ferrara","este","toprak-kayip","konu-askeri"],
   d:"Meşru (evlilik-içi) bir varis bırakmadan ölen dük Alfonso II'nin ardından Papa VIII. Clement, feodal hukuku gerekçe göstererek Ferrara'yı doğrudan Papalık Devleti'ne kattı; Este hanedanı payitahtını kuzeydeki Modena'ya taşımak zorunda kaldı.",
-  kaynak:"data/devletler.js `ferrara` embedded kronoloji: \"Ferrara, meşru varis yokluğuyla Papalık Devleti'ne ilhak edildi, hanedan Modena'ya çekildi\"", yer_id:"Ferrara" },
+  kaynak:"data/devletler.js `ferrara` embedded kronoloji: \"Ferrara, meşru varis yokluğuyla Papalık Devleti'ne ilhak edildi, hanedan Modena'ya çekildi\"", yer_id:"Ferrara", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-64) BULUNDU, tek kaynak, çift teyit YOK: (yıl); 1598; \"La devoluzione del ducato alla Chiesa (1598)\"; T ferrara/ [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
 
 { kimlik:"m-015653", devlet:"ferrara", t:"1859-01-01", b:"Modena'nın Sardinya-Piyemonte'ye katılması", tur:"birlesme", onem:5, dunya:3, kapsam:"ic", yer_id:"",
   etiket:["ferrara","este","milliyetcilik","son","konu-siyasi"],
   d:"II. Bağımsızlık Savaşı'nın yarattığı devrimci dalgada Modena'daki Este dükü tahtından indirildi ve bölge halkoylamasıyla Sardinya-Piyemonte'ye katıldı; altı asırlık Este hanedanlığı böylece son buldu.",
-  kaynak:"data/devletler.js `ferrara` (t:\"1859-01-01\"): \"İtalyan birleşme hareketiyle Modena da Sardinya-Piyemonte'ye katıldı\"", yer_id:"Modena" },
+  kaynak:"data/devletler.js `ferrara` (t:\"1859-01-01\"): \"İtalyan birleşme hareketiyle Modena da Sardinya-Piyemonte'ye katıldı\"", yer_id:"Modena", ic_not:"16.12 MAC OKUYUCU K5 [celiski]: Mac okuyucu (K5, E-65) FARKLI GÜN/YIL, tek kaynak, çift teyit YOK: (yıl); Sardinya'ya katılım plebisitle Mart 1860 (1859: dük ayrıldı, Farini diktatörlüğü); \"per il plebiscito del marzo 1860\"; EI Modena, T modena_(Enciclopedia-Italiana)/ [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir] ÖNERİ (uygulanmadı, karar KASA/Emre): atlas günü DEĞİŞTİRİLMEDİ (tek kaynak farkı → CELISKI-DEFTERI); ikinci bağımsız kaynak gelirse düzelt" },
 
 // ══════════════════════════════════════════════════════════════════
 // VII. SAVOYA → SARDİNYA-PİYEMONTE KRALLIĞI → İTALYA KRALLIĞI (Torino → Roma)
@@ -809,7 +809,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-009312", devlet:"savoya", t:"1416-02-19", b:"Savoya'nın dükalığa yükseltilmesi", tur:"kurulus", onem:4, dunya:2, kapsam:"ic", yer_id:"",
   etiket:["piyemonte","savoya","hanedan","konu-siyasi","konu-hanedan"],
   d:"İmparator Sigismund, VIII. Amedeo'yu Alp geçitlerini denetleyen kadim Savoya kontluğunun dükü ilan etti; hanedan bu unvanla üç asır boyunca Fransa ile İtalya arasındaki jeopolitik menteşe konumunu koruyacaktı.",
-  kaynak:"data/devletler.js `savoya` embedded kronoloji: \"İmparator Sigismund, VIII. Amedeo'yu Savoya Dükü ilan etti\"", yer_id:"Chambéry" },
+  kaynak:"data/devletler.js `savoya` embedded kronoloji: \"İmparator Sigismund, VIII. Amedeo'yu Savoya Dükü ilan etti\"", yer_id:"Chambéry", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-66) KISMEN, tek kaynak, çift teyit YOK: (yıl); 1416; 19 Şubat görülmedi; \"Due anni dopo (1416) ... Sigismondo concesse\"; DBI Amedeo VIII, T amedeo-viii-duca-di-savoia_(Dizionario-Biografico)/ [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
 
 { kimlik:"m-011404", devlet:"savoya", t:"1563-01-01", b:"Başkentin Chambéry'den Torino'ya taşınması", tur:"idari", onem:3, dunya:1, kapsam:"ic", yer_id:"Torino",
   etiket:["piyemonte","savoya","idari","konu-idari"],
@@ -819,7 +819,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-013304", devletler:["savoya","sardinya-piyemonte"], t:"1720-08-02", b:"Sardinya Krallığı unvanının alınması", tur:"kurulus", onem:5, dunya:3, kapsam:"dis", yer_id:"Torino",
   etiket:["piyemonte","savoya","hanedan","kurulus","konu-siyasi","konu-hanedan"],
   d:"II. Vittorio Amedeo, kısa süre önce elde ettiği Sicilya tacını Avusturya ile takas ederek Sardinya Krallığı unvanını aldı; Savoya hanedanı böylece \"dük\"lükten \"kral\"lığa yükseldi — bu unvan bir buçuk asır sonra birleşik İtalya'nın kraliyet çatısı olacaktı.",
-  kaynak:"data/devletler.js `sardinya-piyemonte` embedded kronoloji: \"Savoya Dükü Amedeo, Sicilya'yı Avusturya'ya devredip Sardinya Krallığı unvanını aldı\" (t:\"1720-08-02\")" },
+  kaynak:"data/devletler.js `sardinya-piyemonte` embedded kronoloji: \"Savoya Dükü Amedeo, Sicilya'yı Avusturya'ya devredip Sardinya Krallığı unvanını aldı\" (t:\"1720-08-02\")", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-67) KISMEN, tek kaynak, çift teyit YOK: (yıl); 1720 teslim (18 Mart 1720 Dörtlü İttifak'a katılım); 2 Ağustos görülmedi; DBI ve EI Vittorio Amedeo II, T vittorio-amedeo-ii-di-savoia_(Dizionario-Biografico)/ [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
 
 { kimlik:"m-014356", devlet:"sardinya-piyemonte", t:"1798-12-09", b:"Piyemonte'nin Fransa'ya ilhakı", tur:"isgal", onem:4, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["piyemonte","isgal","konu-askeri"],
@@ -844,7 +844,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-015443", devlet:"sardinya-piyemonte", t:"1848-03-23", b:"I. Bağımsızlık Savaşı'nın başlaması", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["piyemonte","askeri","milliyetcilik","konu-askeri","konu-siyasi"],
   d:"Milano'nun Avusturya'ya karşı ayaklanmasından cesaret alan Carlo Alberto, Lombardiya'yı \"kurtarma\" gerekçesiyle Avusturya'ya savaş açtı; savaş bir yıl sonra Piyemonte'nin Novara'da ağır yenilgisiyle sonuçlanacak olsa da, İtalyan milliyetçi hareketinin ilk düzenli ordu-devlet girişimiydi.",
-  kaynak:"data/devletler.js `sardinya-piyemonte` embedded kronoloji: \"I. Bağımsızlık Savaşı'nda Avusturya'ya karşı savaştı\" (t:\"1848-03-23\")", yer_id:"Torino" },
+  kaynak:"data/devletler.js `sardinya-piyemonte` embedded kronoloji: \"I. Bağımsızlık Savaşı'nda Avusturya'ya karşı savaştı\" (t:\"1848-03-23\")", yer_id:"Torino", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-68) BULUNDU, tek kaynak, çift teyit YOK: 23 Mart 1848 (savaş kararı); \"il 23 marzo ... decideva l'entrata in guerra\"; DBI Carlo Alberto, T carlo-alberto-re-di-sardegna_(Dizionario-Biografico)/" },
 
 { kimlik:"m-015471", devlet:"sardinya-piyemonte", t:"1849-03-23", b:"Novara Savaşı yenilgisi — Carlo Alberto'nun tahttan çekilmesi", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["piyemonte","askeri","konu-askeri"],
@@ -884,7 +884,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-015674", devlet:"sardinya-piyemonte", t:"1859-07-11", b:"Villafranca Ateşkesi", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["piyemonte","antlasma","diplomasi","konu-diplomasi"],
   d:"III. Napolyon, Prusya'nın müdahale tehdidinden ve savaşın beklenenden kanlı gitmesinden ürkerek Cavour'a danışmadan Avusturya ile ateşkes imzaladı; Piyemonte yalnız Lombardiya'yı aldı, Venedik Avusturya'da kaldı. Cavour öfkeyle istifa etti ama Lombardiya kazanımı kalıcı oldu.",
-  kaynak:"data/devletler.js `sardinya-piyemonte` embedded kronoloji: \"II. Bağımsızlık Savaşı'nda Fransa ile birlikte Avusturya'yı yenip Lombardiya'yı kazandı\" (t:\"1859-07-11\")", yer_kon:[45.352,10.845] },
+  kaynak:"data/devletler.js `sardinya-piyemonte` embedded kronoloji: \"II. Bağımsızlık Savaşı'nda Fransa ile birlikte Avusturya'yı yenip Lombardiya'yı kazandı\" (t:\"1859-07-11\")", yer_kon:[45.352,10.845], ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-69) BULUNDU, tek kaynak, çift teyit YOK: 11 Temmuz 1859 (ön barış; ateşkes 8-11 Temmuz); \"I preliminari di pace furono conclusi l'11 luglio\"; T armistizio-di-villafranca_(Dizionario-di-Storia)/" },
 
 { kimlik:"m-015689", devlet:"sardinya-piyemonte", t:"1860-03-24", b:"Torino Antlaşması — Nice ve Savoy'un Fransa'ya devri", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis", yer_id:"Torino",
   etiket:["piyemonte","toprak-kayip","antlasma","konu-askeri","konu-diplomasi"],

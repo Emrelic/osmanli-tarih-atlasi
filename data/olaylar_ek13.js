@@ -129,7 +129,7 @@ window.OLAYLAR_EK13 = [
   kapsam:"dis", b:"Safi'nin Portekiz nüfuzuna girmesi",
   gun:"1488", ic_not_gun:"(kaynaklar ayrışır: 1488 himaye · 1508 fiilî işgal. Gün hiçbirinde yok)",
   yer:"Safi (Asfi) — Fas Atlas kıyısı", yer_id:"Safi (Asfi)",
-  d:"Atlas kıyısının en işlek tahıl ve balıkçılık limanı olan Safi, 1488'de Portekiz nüfuzuna girdi; şehir bir süre yerli yöneticiler eliyle Portekiz himayesinde yönetildi ve 1508'de doğrudan işgal edildi. Kaynaklar bu iki aşamayı farklı ağırlıklandırdığı için başlangıç tarihi 1488 ile 1508 arasında değişir; ikisi de aynı sürecin uçlarıdır. Safi elli üç yıl Portekiz elinde kaldı ve 1541'de Agadir'in düşüşünün ardından boşaltıldı.", duygu:["🎌"] },
+  d:"Atlas kıyısının en işlek tahıl ve balıkçılık limanı olan Safi, 1488'de Portekiz nüfuzuna girdi; şehir bir süre yerli yöneticiler eliyle Portekiz himayesinde yönetildi ve 1508'de doğrudan işgal edildi. Kaynaklar bu iki aşamayı farklı ağırlıklandırdığı için başlangıç tarihi 1488 ile 1508 arasında değişir; ikisi de aynı sürecin uçlarıdır. Safi elli üç yıl Portekiz elinde kaldı ve 1541'de Agadir'in düşüşünün ardından boşaltıldı.", duygu:["🎌"], ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-21) BULUNDU, tek kaynak, çift teyit YOK: (yıl); 1488; \"demanda la protection de D. João II en 1488\"; Éphaistos, https://journals.openedition.org/ephaistos/777 (not: EI Safi, Portekiz yerleşmesini 1508 diye verir) [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
 
 // ---------------------------------------------------------------------------
 // A-5 — Santa Cruz do Cabo de Gué (Agadir)

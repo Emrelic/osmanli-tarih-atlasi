@@ -240,7 +240,7 @@ window.KRONOLOJI_LEHISTAN = [
   onem:4, dunya:3, kapsam:"dis", etiket:["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"],
   yer_id:"",
   d:"Moskova ile yapılan on dört buçuk yıllık mütareke Rzeczpospolita'ya doğuda en geniş sınırlarını verdi. Cumhuriyet bu tarihte yaklaşık bir milyon kilometrekareyle Avrupa'nın en büyük devletlerinden biriydi.",
-  kaynak:"Visuotinė lietuvių enciklopedija (VLE), «Deulino paliaubos» https://www.vle.lt/straipsnis/deulino-paliaubos/ — «pasirašyta 1618 12 11 Deulino kaime» ; el-kitabi", yer_kon:[56.35,38.08] },
+  kaynak:"Visuotinė lietuvių enciklopedija (VLE), «Deulino paliaubos» https://www.vle.lt/straipsnis/deulino-paliaubos/ — «pasirašyta 1618 12 11 Deulino kaime» ; el-kitabi", yer_kon:[56.35,38.08], ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-26) BULUNDU, tek kaynak, çift teyit YOK: 1 (11) Aralık 1618; \"1 (11) декабря 1618\"; Başkanlık Kütüphanesi (Rusya), https://www.prlib.ru/history/619800" },
 
 { kimlik:"m-012192", t:"1620-10-07", b:"Cecora (Ţuţora) bozgunu — Hatman Żółkiewski öldürüldü", tur:"savas",
   onem:4, dunya:2, kapsam:"dis", etiket:["savas","konu-askeri","konu-kisiler"],

@@ -153,12 +153,12 @@ window.KRONOLOJI_HOLLANDA = [
 { kimlik:"m-012200", t:"1621-04-09", b:"On İki Yıllık Ateşkesin sona ermesi — savaşın yeniden başlaması", tur:"savas", onem:4, dunya:3, kapsam:"dis", etiket:["askeri","konu-askeri"], yer_id:"Amsterdam",
   gun:"9 Nisan 1621 Gregoryen",
   d:"Ateşkes yenilenmedi ve İspanya ile savaş yeniden başladı. Bu ikinci evrede cumhuriyet artık isyancı bir vilâyet değil, denizaşırı imparatorluğu olan bir deniz gücüydü.",
-  kaynak:"depo `data/kronoloji_ispanya.js:414` — `dunya:3` oradan devralındı" },
+  kaynak:"depo `data/kronoloji_ispanya.js:414` — `dunya:3` oradan devralındı", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-80) KISMEN, tek kaynak, çift teyit YOK: (yıl); 1621; 9 Nisan görülmedi; \"Allo scadere della tregua nel 1621\"; EI Olanda, T olanda_(Enciclopedia-Italiana)/ [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
 
 { kimlik:"m-012233", t:"1625-06-05", b:"Breda'nın kaybı", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis", etiket:["askeri","kusatma","konu-askeri"], yer_id:"", odak_yer:["Rotterdam","Anvers","Utrecht"],
   gun:"5 Haziran 1625 Gregoryen",
   d:"Spínola'nın uzun kuşatması Breda'yı düşürdü; Velázquez'in tablosu teslim sahnesini İspanyol zaferinin simgesi yaptı. Kale 1637'de geri alındı.",
-  kaynak:"depo `data/kronoloji_ispanya.js:419` — `dunya:2` oradan devralındı · Dikkat: yer_id BOŞ: Breda yok" },
+  kaynak:"depo `data/kronoloji_ispanya.js:419` — `dunya:2` oradan devralındı · Dikkat: yer_id BOŞ: Breda yok", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-81) BULUNDU, tek kaynak, çift teyit YOK: 5 Haziran 1625; \"costrinse la città ... a capitolare, il 5 giugno 1625\"; DBI Ambrogio Spinola, T ambrogio-spinola_(Dizionario-Biografico)/" },
 
 { kimlik:"m-012262", t:"1629-04-14", b:"Christiaan Huygens'in doğumu", tur:"kultur", onem:3, dunya:4, kapsam:"ic", etiket:["bilim","konu-kisiler","konu-bilim","konu-kultur"], yer_id:"", odak_yer:"Rotterdam",
   gun:"14 Nisan 1629 Gregoryen",
@@ -178,12 +178,12 @@ window.KRONOLOJI_HOLLANDA = [
 { kimlik:"m-012397", t:"1639-10-21", b:"Downs Deniz Savaşı — İspanyol donanmasının imhası", tur:"savas", onem:4, dunya:3, kapsam:"dis", etiket:["askeri","konu-askeri"], yer_id:"", odak_yer:"Dover",
   gun:"21 Ekim 1639 Gregoryen",
   d:"Tromp komutasındaki Hollanda donanması İspanyol filosunu Downs açıklarında imha etti. İspanya'nın denizden Hollanda'ya asker taşıma imkânı bitti; deniz üstünlüğü kesin olarak el değiştirdi.",
-  kaynak:"depo `data/kronoloji_ispanya.js:429` — `dunya:3` oradan devralındı" },
+  kaynak:"depo `data/kronoloji_ispanya.js:429` — `dunya:3` oradan devralındı", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-82) KISMEN, tek kaynak, çift teyit YOK: Ekim 1639; 21'i okunan sayfada görülmedi; \"quella del 1639 (ottobre)\"; EI Downs, T downs_(Enciclopedia-Italiana)/ [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
 
 { kimlik:"m-012496", t:"1648-01-30", b:"Münster Antlaşması — bağımsızlığın tanınması", tur:"antlasma", onem:5, dunya:4, kapsam:"dis", etiket:["antlasma","anayasa","konu-diplomasi","konu-islahat","konu-hukuk"], yer_id:"Münster",
   gun:"30 Ocak 1648 Gregoryen",
   d:"İspanya, Birleşik Provinsler'in bağımsızlığını resmen tanıdı ve seksen yıllık savaş sona erdi. Schelde'nin kapalı kalması da kabul edildi; Anvers'in ticaretinin Amsterdam'a akışı antlaşmayla kalıcılaştırıldı.",
-  kaynak:"depo `data/kronoloji_ispanya.js:449` — `dunya:4` oradan devralındı" },
+  kaynak:"depo `data/kronoloji_ispanya.js:449` — `dunya:4` oradan devralındı", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-83) BULUNDU, tek kaynak, çift teyit YOK: 30 Ocak 1648; \"il 30 gennaio 1648 fu firmata a Münster\"; EI Olanda (E-80 adresi)" },
 
 { kimlik:"m-012513", t:"1648-10-24", b:"Vestfalya Barışı — Avrupa düzeninde cumhuriyetin yeri", tur:"antlasma", onem:4, dunya:5, kapsam:"dis", etiket:["antlasma","diplomasi","konu-diplomasi"], yer_id:"Münster",
   gun:"24 Ekim 1648 Gregoryen",

@@ -443,7 +443,7 @@ window.KRONOLOJI_ISPANYA = [
 { kimlik:"m-012403", t:"1640-06-07", b:"Katalan İsyanı (\"Kanlı Corpus\") başladı", tur:"isyan", onem:5, dunya:3, kapsam:"ic", yer_id:"Barselona",
   etiket:["isyan","kriz","konu-siyasi","konu-isyan"],
   d:"Barselona'da Corpus Christi bayramında kraliyet askerlerine karşı patlak veren şiddet, hızla Katalonya genelinde bir isyana dönüştü; Katalanlar geçici olarak Fransa'nın himayesine girdi. İsyan, on iki yıl sürecek ve 1652'de ancak İspanya'nın Katalan özerk kurumlarını (Generalitat) tanımasıyla sona erecekti.",
-  kaynak:"standart akademik kaynak (Elliott, The Revolt of the Catalans)" },
+  kaynak:"standart akademik kaynak (Elliott, The Revolt of the Catalans)", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-84) BULUNDU, tek kaynak, çift teyit YOK: 7 Haziran 1640; \"El dia 7 de juny, a les 8 del matí\"; Enciclopèdia Catalana, https://www.enciclopedia.cat/historia.-politica-societat-i-cultura-dels-paisos-catalans/el-corpus-de-sang" },
 
 { kimlik:"m-012406", t:"1640-12-01", b:"Portekiz'in bağımsızlık ayaklanması — Braganza hanedanı", tur:"toprak-kayip", onem:5, dunya:4, kapsam:"dis", yer_id:"Lizbon",
   etiket:["isyan","toprak-kayip","hanedan","konu-askeri","konu-isyan","konu-hanedan"],
@@ -642,7 +642,7 @@ window.KRONOLOJI_ISPANYA = [
 { kimlik:"m-014454", t:"1803-11-30", b:"Balmis Aşı Seferi'nin yola çıkışı", tur:"bilim", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["bilim","teknoloji","sosyal","konu-bilim","konu-sosyal","afet","afet-salgin"],
   d:"Doktor Francisco Javier de Balmis komutasındaki \"Kraliyet Hayırsever Aşı Seferi\", canlı çiçek aşısını yirmi iki yetim çocuğun kollarında zincirleme taşıyarak İspanya'nın bütün Amerika kolonilerine ve Filipinler'e ulaştırdı. Tarihteki ilk uluslararası kamu sağlığı seferi sayılır ve on binlerce kişiyi çiçek hastalığından korudu.",
-  kaynak:"standart akademik kaynak (genel tıp tarihi)", yer_id:"A Coruña" },
+  kaynak:"standart akademik kaynak (genel tıp tarihi)", yer_id:"A Coruña", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-86) BULUNDU, tek kaynak, çift teyit YOK: 30 Kasım 1803; \"El 30 de noviembre de 1803 la expedición de la vacuna\"; BNE blog, https://www.bne.es/es/blog/blog-bne/la-expedicion-de-la-vacuna-de-balmis-en-la-prensa-de-la-epoca" },
 
 { kimlik:"m-014497", t:"1805-10-21", b:"Trafalgar Deniz Savaşı — Fransız-İspanyol donanmasının imhası", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["askeri","toprak-kayip","konu-askeri"],
@@ -716,12 +716,12 @@ window.KRONOLOJI_ISPANYA = [
 { kimlik:"m-014895", t:"1821-09-27", b:"Meksika'nın bağımsızlığı", tur:"toprak-kayip", onem:5, dunya:4, kapsam:"dis", yer_id:"Tenochtitlan (Mexico City)",
   etiket:["toprak-kayip","milliyetcilik","konu-askeri","konu-siyasi"],
   d:"Agustín de Iturbide komutasındaki Üç Güvence Ordusu Meksika City'ye girerek üç asırlık İspanyol egemenliğini sona erdirdi; kayıp, İspanya'nın Kuzey Amerika'daki en büyük ve en zengin kolonisinin sonuydu.",
-  kaynak:"standart akademik kaynak (genel Latin Amerika tarihi)" },
+  kaynak:"standart akademik kaynak (genel Latin Amerika tarihi)", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-89) BULUNDU, tek kaynak, çift teyit YOK: 27 Eylül 1821; \"l'entrata trionfale ... il 27 settembre 1821\"; EI Messico, T messico_(Enciclopedia-Italiana)/" },
 
 { kimlik:"m-014947", t:"1824-12-09", b:"Ayacucho Savaşı — Güney Amerika'da İspanyol egemenliğinin fiilen sonu", tur:"toprak-kayip", onem:5, dunya:5, kapsam:"dis", yer_id:"",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"Antonio José de Sucre komutasındaki bağımsızlıkçı ordu, son büyük kraliyetçi orduyu Ayacucho'da yenilgiye uğrattı; bu zafer, üç asırlık İspanyol Güney Amerika imparatorluğunun fiilen sona ermesi anlamına geliyordu. Küba ve Porto Riko dışında bütün kıta Amerika kolonileri bu tarihe dek kaybedilmişti.",
-  kaynak:"standart akademik kaynak (genel Latin Amerika tarihi) — bir kıtasal imparatorluğun sonu, dünya güçler dengesini kalıcı biçimde değiştirdi", yer_kon:[-13.1588,-74.2239] },
+  kaynak:"standart akademik kaynak (genel Latin Amerika tarihi) — bir kıtasal imparatorluğun sonu, dünya güçler dengesini kalıcı biçimde değiştirdi", yer_kon:[-13.1588,-74.2239], ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-90) BULUNDU, tek kaynak, çift teyit YOK: 9 Aralık 1824; \"si venne a battaglia (9 dicembre 1824)\"; EI Ayacucho, T ayacucho_(Enciclopedia-Italiana)/" },
 
 // ───────────────────────────────────────────────────────────────────
 // VII. 19. YÜZYIL İÇ ÇATIŞMALARI VE SON (1833-1923)
@@ -876,7 +876,7 @@ window.KRONOLOJI_ISPANYA = [
 { kimlik:"m-014107", t:"1789-07-30", b:"Malaspina Seferi'nin yola çıkışı — bilimsel dünya turu", tur:"bilim", onem:3, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["bilim","kesif","konu-bilim","konu-kesif"],
   d:"İtalyan asıllı İspanyol denizci Alessandro Malaspina komutasındaki iki fırkateyn, beş yıl sürecek bir bilimsel-siyasî keşif seferiyle Amerika, Pasifik ve Filipinler kıyılarını haritalandırıp doğa örnekleri topladı. Sefer, Bourbon aydınlanmacılığının Cook ve La Pérouse seferleriyle yarışan en büyük bilimsel girişimiydi.",
-  kaynak:"standart akademik kaynak (genel bilim tarihi)", yer_id:"Cádiz" },
+  kaynak:"standart akademik kaynak (genel bilim tarihi)", yer_id:"Cádiz", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-92) BULUNDU, tek kaynak, çift teyit YOK: 30 Temmuz 1789; \"lasciò Cadice il 30 luglio 1789\"; DBI Alessandro Malaspina, T alessandro-malaspina_(Dizionario-Biografico)/" },
 
 { kimlik:"m-015630", t:"1857-09-09", b:"Moyano Kanunu — modern eğitim sisteminin kurulması", tur:"reform", onem:4, dunya:1, kapsam:"ic", yer_id:"Madrid",
   etiket:["reform","idari","bilim","konu-idari","konu-bilim","konu-islahat","konu-hukuk"],
@@ -911,7 +911,7 @@ window.KRONOLOJI_ISPANYA = [
 { kimlik:"m-016713", t:"1906-12-10", b:"Santiago Ramón y Cajal Nobel Tıp Ödülü'nü kazandı", tur:"bilim", onem:4, dunya:3, kapsam:"dis", yer_id:"Madrid",
   etiket:["bilim","teknoloji","konu-bilim"],
   d:"Sinir sisteminin hücresel yapısına (nöron doktrini) ilişkin çalışmalarıyla Ramón y Cajal, İtalyan Camillo Golgi ile birlikte Nobel Tıp Ödülü'nü paylaştı; bu, bir İspanyolun kazandığı ilk Nobel Ödülü'ydü ve modern nörobiliminin kurucu başarılarından sayılır.",
-  kaynak:"standart akademik kaynak (genel bilim tarihi)" },
+  kaynak:"standart akademik kaynak (genel bilim tarihi)", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-93) BULUNDU, tek kaynak, çift teyit YOK: 10 Aralık 1906 (ödül töreni konuşması); \"on December 10, 1906\"; https://www.nobelprize.org/prizes/medicine/1906/ceremony-speech/" },
 
 { kimlik:"m-017440", t:"1919-02-05", b:"La Canadiense Grevi — Barselona'da büyük genel grev", tur:"sosyal", onem:3, dunya:1, kapsam:"ic", yer_id:"Barselona",
   etiket:["sosyal","ekonomi","konu-ekonomi","konu-sosyal"],

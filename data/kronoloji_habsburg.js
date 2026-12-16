@@ -300,7 +300,7 @@ window.KRONOLOJI_HABSBURG = [
 { kimlik:"m-012897", t:"1687-08-12", b:"İkinci Mohaç (Harşan) zaferi", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Mohaç",
   etiket:["askeri","konu-askeri"],
   d:"Lorraine'li Karl komutasındaki ordu, 1526'daki bozgunun yaşandığı yerin yakınında Osmanlı ordusunu ağır yenilgiye uğrattı. Habsburg tarihyazımı bu simetriyi özellikle vurgular: Mohaç'ta kaybedilen Mohaç'ta geri alınmıştır.",
-  kaynak:"depo savaslar.js (1687-08-12)" },
+  kaynak:"depo savaslar.js (1687-08-12)", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-78) BULUNDU, tek kaynak, çift teyit YOK: 12 Ağustos 1687; \"1687. augusztus 12-én\"; Hadtörténelmi Közlemények 2014/1, https://epa.oszk.hu/00000/00018/00030/pdf/EPA00018_hadtortenelmi_2014_1_103-132.pdf" },
 
 { kimlik:"m-012907", t:"1687-12-09", b:"Pressburg Diyeti — Macar tacının Habsburg'da pekişmesi", tur:"reform", onem:4, dunya:1, kapsam:"ic", yer_id:"Bratislava",
   etiket:["anayasa","hanedan","konu-hanedan","konu-islahat","konu-hukuk"],
@@ -382,7 +382,7 @@ window.KRONOLOJI_HABSBURG = [
 { kimlik:"m-013533", t:"1739-07-22", b:"Hisarcık (Grocka) bozgunu", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["askeri","konu-askeri"],
   d:"Belgrad'ın hemen güneydoğusundaki bozgun, kalenin savunulamayacağını gösterdi ve barış görüşmelerini kaçınılmaz kıldı.",
-  kaynak:"depo savaslar.js (1739-07-22)", yer_kon:[44.67,20.72] },
+  kaynak:"depo savaslar.js (1739-07-22)", yer_kon:[44.67,20.72], ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-79) KISMEN, tek kaynak, çift teyit YOK: 21 Temmuz 1739 gecesi Grocka'ya yürüyüş (muharebe ertesi gün; \"22\" açıkça görülmedi); Tóth F., Hadtörténelmi Közlemények 2011/1, https://epa.oszk.hu/00000/00018/00052/pdf/EPA00018_hadtortenelmi_2011_1_157-170.pdf [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
 
 { kimlik:"m-013537", t:"1739-09-18", b:"Belgrad Antlaşması — Pasarofça kazançlarının kaybı", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis", yer_id:"Belgrad",
   etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
