@@ -303,7 +303,7 @@ window.EKOKUMA_MAGAZIN = [
   "not": "Yıldız Hamidiye Camii'ndeki gül ağacından bir cumba kafesinin onun kendi el işi olduğu belirtilir.",
   "kesinlik": "kesin",
   "kaynak": "TDV: abdulhamid-ii",
-  "ic_not": "ÇİFT TEYİT (LAB 16.12.2026, yalnız hal günü: 27 Nisan 1909): TDV abdulhamid-ii + \"I. Balkan Savaşı Sırasında II. Abdülhamit'in İstanbul'a Nakli\", Sayı 8 (2014). Sürgün saati, 38 kişi ve marangozluk ayrıntıları ikinci kaynakta okunmadı. TDV ayağı kartın kendi gövde-okundu kaydıdır (16.12 TDV WebFetch 403 verdi, yeniden açılamadı). (PAKET-EK-B) Bilgi TDV abdulhamid-ii'deki bir görsel altyazısından. | kısmi teyit (MAC 16.12; maiyetiyle özel trenle Selanik'e nakil, Alâtini Köşkü, kaybolan bavul): İ. H. Uzunçarşılı, 'II. Sultan Abdülhamid'in Hal'i ve Ölümüne Dair Bazı Vesikalar', Belleten c. X, s. 707-709, https://belleten.gov.tr/tam-metin-pdf/819/tur. 38 kişi, Sirkeci, Mahmud Şevket Paşa'nın kararı bu metinde bulunamadı."
+  "ic_not": "ÇİFT TEYİT (LAB 16.12.2026, yalnız hal günü: 27 Nisan 1909): TDV abdulhamid-ii + \"I. Balkan Savaşı Sırasında II. Abdülhamit'in İstanbul'a Nakli\", Sayı 8 (2014). Sürgün saati, 38 kişi ve marangozluk ayrıntıları ikinci kaynakta okunmadı. TDV ayağı kartın kendi gövde-okundu kaydıdır (16.12 TDV WebFetch 403 verdi, yeniden açılamadı). (PAKET-EK-B) Bilgi TDV abdulhamid-ii'deki bir görsel altyazısından."
 },
 
 {
@@ -499,7 +499,7 @@ window.EKOKUMA_MAGAZIN = [
   "not": "Selim'in öldürülüş biçimi kaynaklarda iki farklı anlatıyla verilir.",
   "kesinlik": "tartismali",
   "kaynak": "TDV: selim-iii · alemdar-mustafa-pasa · mahmud-ii--osmanli · mustafa-iv",
-  "ic_not": "(PAKET-EK-B) Eski `not` ikinci cümlesi: \"Mahmud'un nerede saklandığı ve nasıl kurtarıldığına dair yaygın ayrıntılar okunan TDV maddelerinde bulunamadı, yazılmadı.\" Eski `kaynak`: HTTP notları + 'ölü: mahmud-ii (302)'. || 16.12 PAY6 ÇİFT TEYİT: çift teyit: k1 TDV + k2 CMH IX: 28 Temmuz 1808, Selim'in öldürülüşü ve Mahmud'un tahta çıkışı uyumlu. Okunmadı: Selim'in yirmi katille boğuşması, Cevdet Paşa darp izleri, Arz Odası sahnesi (anlatı ayrıntıları). [k2: The Cambridge Modern History, c.IX (Cambridge 1906), s.388 (archive.org cambridgemodern09actouoft): Bayrakdar, Selim'in IV. Mustafa'nın hadımlarınca öldürülmesinden sonra II. Mahmud'u tahta çıkardı (28 Temmuz 1808)] | çift teyit (MAC 16.12; 28 Temmuz 1808 baskını, IV. Mustafa'nın Selim ve Mahmud'un öldürülmesini emretmesi, kapıların kırılması, Alemdar'ın Selim'in cesediyle karşılaşması, Mahmud'un kurtarılması): TDV selim-iii + Mensure Öztürk, 'Rusçuk Âyanı Alemdâr Mustafa Paşa ve Mallarının Müsâdere Sürecine Kısa Bir Bakış', Iğdır Üniversitesi Sosyal Bilimler Dergisi 7 (2015), s. 107-108, https://dergipark.org.tr/tr/download/article-file/2154106."
+  "ic_not": "(PAKET-EK-B) Eski `not` ikinci cümlesi: \"Mahmud'un nerede saklandığı ve nasıl kurtarıldığına dair yaygın ayrıntılar okunan TDV maddelerinde bulunamadı, yazılmadı.\" Eski `kaynak`: HTTP notları + 'ölü: mahmud-ii (302)'. || 16.12 PAY6 ÇİFT TEYİT: çift teyit: k1 TDV + k2 CMH IX: 28 Temmuz 1808, Selim'in öldürülüşü ve Mahmud'un tahta çıkışı uyumlu. Okunmadı: Selim'in yirmi katille boğuşması, Cevdet Paşa darp izleri, Arz Odası sahnesi (anlatı ayrıntıları). [k2: The Cambridge Modern History, c.IX (Cambridge 1906), s.388 (archive.org cambridgemodern09actouoft): Bayrakdar, Selim'in IV. Mustafa'nın hadımlarınca öldürülmesinden sonra II. Mahmud'u tahta çıkardı (28 Temmuz 1808)]"
 },
 
 {
