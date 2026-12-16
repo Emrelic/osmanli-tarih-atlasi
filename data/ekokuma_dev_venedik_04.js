@@ -164,7 +164,7 @@ window.EKOKUMA_DEVVENEDIK04 = [
     "Boccolini papalık diplomasisinin payını belirleyici bulur. İncelemesi bu açıdan yazılmıştır; Venedik içindeki tartışmayı yalnız sınırlı ölçüde gösterir.",
   kesinlik:"kesin",
   kaynak:"Alessandro Boccolini, \"'In mare et in terra': la Lega Santa del 1684 e la diplomazia pontificia\", Perspektywy Kultury / Perspectives on Culture 30 (3/2020), s. 179-196, czasopisma.ignatianum.edu.pl/pk/article/download/1665/1702 · \"GIUSTINIAN, Marcantonio\", Dizionario Biografico degli Italiani, treccani.it/enciclopedia/marcantonio-giustinian_(Dizionario-Biografico)/ · \"MOROSINI, Francesco\", Dizionario Biografico degli Italiani, treccani.it/enciclopedia/francesco-morosini_(Dizionario-Biografico)/",
-  ic_not:"Kronoloji maddesi 5 Mart 1684 diyor: Boccolini'ye göre 5 Mart gayriresmî sonuçlanma, 6 Mart imza. Makalede yemin törenine bir dipnotta 27 Mayıs tarihli rapor, metinde ve 66. notta 24 Mayıs geçiyor." },
+  ic_not:"ÇİFT TEYİT (LAB 16.12.2026, yıl düzeyi): Boccolini 2020 (Polonya, kartin kaynagi) ile Treccani 'Venezia' ve HE 'Venecija' bagimsiz: 1684 lig + Kahlenberg sonrasi. Gun (5/6 Mart 1684) hala yalniz Boccolini'de; Ozcelik TWS 2025 (DergiPark 1767321, acildi) metin taramasi 5 Mart/Linz eslesmedi (OCR Turkce karakter kaybi). Kronoloji maddesi 5 Mart 1684 diyor: Boccolini'ye göre 5 Mart gayriresmî sonuçlanma, 6 Mart imza. Makalede yemin törenine bir dipnotta 27 Mayıs tarihli rapor, metinde ve 66. notta 24 Mayıs geçiyor." },
 
 { id:"venedik-savas-padova-geri-alinis-1509", tur:"sebep-sonuc",
   teyit:"teyitli", yayin_adayi:true, ic_not_teyit:"Gritti maddesi tam okundu. Gritti mektubu, Priuli günlüğü ve sloganların doğrudan alıntıları karta alınmadı.",
