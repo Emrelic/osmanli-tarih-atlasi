@@ -182,7 +182,7 @@ window.EKOKUMA_ANTLASMA2 = [
 
 // ── 1812 BÜKREŞ ─────────────────────────────────────────────────────────────
 {
-  id: "antlasma-bukres-1812", baslik:"Bükreş Antlaşması (1812) — hükümler",
+  id: "antlasma-bukres-1812", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: 28 Mayıs 1812): TDV bogdan/rusya/sirbistan + Doğanay, ANKARAD 5(10) (2024), 55-81. 19 Aralık 1812 (Faş) okunmadı; ANKARAD dipnotunda bir BOA belgesi 29 Mayıs tarihli (onay/haber günü olabilir).", baslik:"Bükreş Antlaşması (1812) — hükümler",
   tur: "antlasma",
   olay: ["1812-05-28", "1812-12-19|Faş"],
   metin: "Hükümler, TDV İslâm Ansiklopedisi'nin Boğdan, Rusya ve Sırbistan maddelerinden derlenmiştir. ① Prut nehri Osmanlı-Rus sınırı oldu. ② Boğdan'ın doğu kısmı, en önemli yerleri olan Akkirman, Kili ve Bender ile birlikte Rusya'ya bırakıldı; Rusların Besarabya adını verdiği bu bölge 1918'e kadar 106 yıl Rus yönetiminde kaldı. ③ 1804'ten beri ayaklanma hâlindeki Sırplara kısmî özerklik verilmesi kabul edildi. TDV'nin Rusya maddesi, Napolyon'un Moskova seferine çıkması yüzünden savaşın pek ağır olmayan şartlarla sona erdiğini yazar.", ic_not_metin:"eski: TDV'de bu antlaşmanın müstakil maddesi bulunamadı (bukres-antlasmasi adresi ölü); hükümler … maddelerinden toplandı.",

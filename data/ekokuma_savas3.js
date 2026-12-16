@@ -347,7 +347,7 @@ window.EKOKUMA_SAVAS3 = [
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── 17 · 1416 Gelibolu ───────────────────────────────────────────────────
-{ id:"savas-gelibolu-1416", tur:"savas-hikayesi",
+{ id:"savas-gelibolu-1416", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: 29 Mayıs 1416): Çiftçi, OTAM 55 (2024) + DBI \"Loredan, Pietro\" (Gullino, 2005). Kartın \"12 gemi / 4000 ölü\" rakamları OTAM'da okunmadı.", tur:"savas-hikayesi",
   baslik:"Gelibolu deniz baskını (29 Mayıs 1416)",
   kisa:"Osmanlı filosu Ege'de Venedik adalarına akın edince Venedik cevabı Gelibolu limanında verdi: Osmanlı'nın ilk büyük deniz yenilgisi.",
   tarih_metin:"1 Rebîülâhir 819 · 29 Mayıs 1416",
