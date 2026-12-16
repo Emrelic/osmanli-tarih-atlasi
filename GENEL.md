@@ -57,3 +57,7 @@ Yedek: origin/yedek-mac-1216/devlet-onem, /mac-14-aralik. Arşivlendi: a70d73c9,
 - Yeni hat dalları (sırayla, KASA'ya bildirildi; hiçbiri tarayıcıda görülmedi, denetle yok): hat-ciz-1216 → mac-hat-bagla-1216 (45) → amerika2 (21) · asya2 (19) · afrika (129; yalnız uç) · avrupa (45; gün teyidi olmadan yayınlanmaz).
 - Kart: mac-kart-cift-1216 (9 kart, yayin_adayi:false). Teyitsiz listeler: denetim/CIFT-YOK-<MAKİNE>-1216.tsv (MAC 178 + EMRELIC listesinde ~200 denenmedi).
 - Emre 16.12: makineler 00:00'a kadar. 00:00'dan sonra Perşembe tavanı %25.
+
+## 16.12 23:05 eki — post-it
+- 27 açık not (MACAIR 15-B ölçümü): sahipsiz 16 (#216-#231), sırası Claude'da 9 (#132,175,186,187,193,194,206,208,212).
+- Dağıtıcı atanmadı; öneri: 00:00 sonrası temiz HAVVA oturumu, 1 not=1 oturum, en çok 1-2 eşzamanlı. Bu gece yeni oturum yok (haftalık pay bitiyor).
