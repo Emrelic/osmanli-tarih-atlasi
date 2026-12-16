@@ -946,6 +946,7 @@ window.KRONOLOJI_ORTA_ASYA = [
   etiket:["siyaset","askeri","konu-askeri","konu-siyasi"],
   yer_id:"",
   d:"Cengiz Han, Merkit ve Naymanlarla olan savaşları sırasında Kırgızları da itaat altına aldı (1207). Kaynak, Kırgızların Cengiz Han'a itaat eden ilk Türk kavmi olduğunu kaydeder. 1217'de direnmeye kalkıştılarsa da ertesi yıl Cengiz'in oğlu Cuci tarafından yenilgiye uğratılıp tekrar imparatorluğa bağlandılar.",
+  "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi «Kırgızlar» md. + Isakov, Yenisey Kırgızları ile Cengiz Oğullarının Siyasi Münasebetleri (XIII. Yüzyıl), DOI 10.7816/sad-01-03-03, s.3-4 (Barthold'dan: 1207'de Cengiz'e bağlanan ilk Türk kavmi; Cuci'nin 1207 Yenisey seferi).",
   kaynak:"kirgizlar (TDV, madde: kirgizlar — içerik okundu, 2026-08-22)" },
 
 { kimlik:"m-006633", t:"1218-01-01", b:"Cuci Kırgız direnişini bastırdı", tur:"savas", onem:2, dunya:1, kapsam:"dis",
