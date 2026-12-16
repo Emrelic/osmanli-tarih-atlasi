@@ -303,7 +303,7 @@ window.EKOKUMA_MAGAZIN = [
   "not": "Yıldız Hamidiye Camii'ndeki gül ağacından bir cumba kafesinin onun kendi el işi olduğu belirtilir.",
   "kesinlik": "kesin",
   "kaynak": "TDV: abdulhamid-ii",
-  "ic_not": "(PAKET-EK-B) Bilgi TDV abdulhamid-ii'deki bir görsel altyazısından."
+  "ic_not": "ÇİFT TEYİT (LAB 16.12.2026, yalnız hal günü: 27 Nisan 1909): TDV abdulhamid-ii + \"I. Balkan Savaşı Sırasında II. Abdülhamit'in İstanbul'a Nakli\", Sayı 8 (2014). Sürgün saati, 38 kişi ve marangozluk ayrıntıları ikinci kaynakta okunmadı. TDV ayağı kartın kendi gövde-okundu kaydıdır (16.12 TDV WebFetch 403 verdi, yeniden açılamadı). (PAKET-EK-B) Bilgi TDV abdulhamid-ii'deki bir görsel altyazısından."
 },
 
 {
