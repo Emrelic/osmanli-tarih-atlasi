@@ -78,6 +78,7 @@ window.EKOKUMA_KURUM2 = [
     +"Esham, bir vergi TÜRÜ değildi — mukātaa (vergi kaynağı) gelirinin hisselere bölünüp satıldığı bir BORÇLANMA yöntemiydi; Küçük Kaynarca'nın 7,5 milyon kuruşluk tazminat yükü karşısında 1775'te ihdas edildi (1775-06-01). Yani devlet doğrudan vergiyi artırmak yerine, gelecekteki vergi/mukātaa gelirini bugünden nakde çevirdi — bu, klasik tekâlîf sisteminin dışında, ona EK bir mali araçtı.",
   kesinlik:"kesin",
   olay:["1775-06-01|Esham sisteminin ihdası","1856-02-18|Islahat Fermanı"],
+  ic_not:"çift teyit: TDV (tekâlîf/cizye) + Koçak 2018 (BOA ve Kâmil Kepeci defterleri). Yalnız CİZYE kısmı teyit edildi: 21 Mart 1691 nişanıyla reform (ruus hesabı), a'lâ/evsat/ednâ 48/24/12 dirhem ya da 4/2/1 dinar; 1691 reformunda din adamlarının (rahip, keşiş, patrik) cizye muafiyetinin kaldırılması; üç yılda bir 'nev-yâfte yılı' genel teftiş; cizyenin 1856 Islahat Fermanı ile kaldırılıp 1907'ye dek bedel-i askerî adıyla sürmesi. Teyit EDİLEMEYEN: 1834'te 60/30/15 kuruş (Koçak'ın tablosu 1829'a kadar okunabildi, 1834 satırı net okunamadı); şer'î/örfî tekâlif sınıflaması, avârız, ağnam, Hicaz/İstanbul ayrıcalığı ve tahsil takvimi. Koçak Tablo 1'de 9/4,5/2,25 kuruşu 1696 satırında gösterir. [k2: Zülfiye Koçak, 'H. 1102 (M. 1690-1691) Tarihli Diyarbekir Eyâleti Cizye Defterinin Tanıtımı ve Tahlili', Türk Tarihi Araştırmaları/TAD 37/63 (2018), s. 219-265 (cizye bölümü yaklaşık s. 225-227). https://dergipark.org.tr/tr/download/article-file/780860]",
   kaynak:"TDV: vergi · cizye" },
 
 // ============================================================================
@@ -150,6 +151,7 @@ window.EKOKUMA_KURUM2 = [
   // UYGULA-KART-0930 (0068/H-0014): şikâyet edilen madde olaylar_ek7.js:129
   // t:"1792-06-01" "Nizâm-ı Cedîd ıslahat programı…" bağlı değildi — eklendi.
   olay:["1791-08-11|Kalas","1792-06-01|Nizâm-ı Cedîd ıslahat","1807-05-25|Kabakçı"],
+  ic_not:"çift teyit: TDV (Nizâm-ı Cedîd/III. Selim) + Yıldız 2016 (BOA, Vâsıf, Edîb Efendi mazbatası). Yalnız SEBEP kısmı teyit edildi: 9 Temmuz 1791 Maçin bozgunundan sonra ordudaki ocak ağaları, vezirler ve sivil ricalin savaşa devam edilemeyeceğine oy birliğiyle karar verip III. Selim'in iradesine karşı barış istemesi (padişah önce çok kızdı, sonra mütareke kabul etti); sadrazam Koca Yusuf Paşa'nın emriyle 11 Zilhicce 1205 / 11 Ağustos 1791'de orduda büyük meveret yapılması (kartın '11 Ağustos 1791' günü doğrulandı). Şumnu'nun meveretin yeri olduğu bu kaynakta doğrudan okunmadı (makalede ordunun Şumnu'ya dönüşü anlatılır, ancak 11 Ağustos toplantısının yeri açıkça yazılmamıştır). Teyit EDİLEMEYEN: Nizâm-ı Cedîd'in içeriği (İrâd-ı Cedîd, Mühendishâne 1795, matbaa 1797, kışlalar), direniş, Kabakçı isyanının 25-29 Mayıs 1807 günleri ve Atâullah Efendi'nin rolü. [k2: Aysel Yıldız, 'Osmanlı Tarihinde Bir Ordu Boykotu: Maçin Bozgunu (1791) Akabinde Yaşanan Tartışmalar', Cihannüma Tarih ve Coğrafya Araştırmaları Dergisi 2/2 (Aralık 2016), s. 123-162 (özet ve 'meveret' bölümü). https://dergipark.org.tr/tr/download/article-file/269195]",
   kaynak:"TDV: nizam-i-cedid" }
 
 ];
