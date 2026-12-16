@@ -97,7 +97,7 @@ window.EKOKUMA_MAGAZIN = [
   "not": "Kart iddiayı aktarır, doğrulamaz.",
   "kesinlik": "iddia",
   "kaynak": "TDV: mehmed-ii",
-  "ic_not": "(PAKET-EK-B) Eski `not`un ikinci cümlesi üretim notuydu: 'İddianın kimi suçladığına dair ayrıntılar TDV maddesinde yer almadığı için buraya yazılmadı.'"
+  "ic_not": "(PAKET-EK-B) Eski `not`un ikinci cümlesi üretim notuydu: 'İddianın kimi suçladığına dair ayrıntılar TDV maddesinde yer almadığı için buraya yazılmadı.' | kısmi teyit (MAC 16.12; Hünkârçayırı ordugâhı, nikris): TDV mehmed-ii + İ. H. Uzunçarşılı, 'Fatih Sultan Mehmed'in Ölümü', Belleten, s. 231-233, https://belleten.gov.tr/tam-metin-pdf/3279/tur (zehirlenme sorusu makalede bilerek ele alınmaz). ÇELİŞKİ: Uzunçarşılı ölüm gününü 4 Mayıs 1481 verir, kart 3 Mayıs."
 },
 
 {
@@ -191,7 +191,7 @@ window.EKOKUMA_MAGAZIN = [
   "metin": "Kanûnî 7 Eylül 1566'da Zigetvar kuşatması sürerken öldü, fakat ölümü büyük bir ustalıkla gizlendi. Sırrı bilen birkaç kişiden biri olan Feridun Bey'e göre iç organları alınıp amber ve miskle hazırlanan naaşı bir tabuta konarak geçici olarak tahtın altına gömüldü. Kırk iki gün sonra ceset gizlice bir arabaya yerleştirildi ve yol boyunca padişah hâlâ yaşıyormuş gibi davranıldı; ölüm ancak II. Selim Belgrad'a gelince resmen ilân edildi. Cenaze töreni üçüncü kez 23 Kasım'da İstanbul'da, Süleymaniye Camii'nde yapıldı ve padişah caminin yanındaki türbesine defnedildi.",
   "not": "Gizleme ayrıntıları olayın içinde bulunan Feridun Bey'in anlatısına dayanır.",
   "kesinlik": "kesin",
-  "kaynak": "TDV: suleyman-i"
+  "kaynak": "TDV: suleyman-i", "ic_not": "çift teyit (MAC 16.12; yalnız naaşın tahnit edilip misk-amberle tahtın altına geçici gömülmesi, 42 gün): TDV suleyman-i + A. U. Peker vd., 'Zigetvar Kanunî Sultan Süleyman Türbe-Palankası'nda Araştırma ve Arkeolojik Çalışmalar 2015-2017', Akdeniz Sanat c. 13 özel ek sayı, s. 92-95, https://dergipark.org.tr/en/download/article-file/821258 | ÇELİŞKİ: aynı makale (s. 95) Feridun Bey'in iç organlardan söz etmediğini yazar; kart iç organların alınmasını Feridun Bey'in anlatısına bağlıyor. Belgrad ilanı ve cenaze günü ikinci kaynakta okunmadı."
 },
 
 {
@@ -284,7 +284,7 @@ window.EKOKUMA_MAGAZIN = [
   "metin": "21 Temmuz 1905 cuma günü Yıldız Camii'ndeki cuma selamlığı töreninde Ermeni komitacılar II. Abdülhamid'e karşı bombalı bir suikast düzenledi. TDV'ye göre patlamada tören alanındaki yirmi altı kişi hayatını kaybetti, elli sekiz kişi yaralandı. Padişahı kurtaran şey, camiden çıkışta Şeyhülislâm Cemâleddin Efendi ile ayaküstü beklenenden biraz uzun konuşması oldu.",
   "not": "",
   "kesinlik": "kesin",
-  "kaynak": "TDV: yildiz-camii"
+  "kaynak": "TDV: yildiz-camii", "ic_not": "çift teyit (MAC 16.12; tarih 21 Temmuz 1905, 26 ölü, Şeyhülislâm Cemâleddin ile sohbet): TDV yildiz-camii + Vahdettin Engin, 'Sultan II. Abdülhamid'e Düzenlenen Ermeni Suikasti...', Belleten c. 59 sy. 225 (1995), s. 413-428, https://belleten.gov.tr/tam-metin/2343/tur | ÇELİŞKİ: Engin yaralı sayısını 56 verir (ilk zabıta raporu), kart 58."
 },
 
 {
@@ -303,7 +303,7 @@ window.EKOKUMA_MAGAZIN = [
   "not": "Yıldız Hamidiye Camii'ndeki gül ağacından bir cumba kafesinin onun kendi el işi olduğu belirtilir.",
   "kesinlik": "kesin",
   "kaynak": "TDV: abdulhamid-ii",
-  "ic_not": "ÇİFT TEYİT (LAB 16.12.2026, yalnız hal günü: 27 Nisan 1909): TDV abdulhamid-ii + \"I. Balkan Savaşı Sırasında II. Abdülhamit'in İstanbul'a Nakli\", Sayı 8 (2014). Sürgün saati, 38 kişi ve marangozluk ayrıntıları ikinci kaynakta okunmadı. TDV ayağı kartın kendi gövde-okundu kaydıdır (16.12 TDV WebFetch 403 verdi, yeniden açılamadı). (PAKET-EK-B) Bilgi TDV abdulhamid-ii'deki bir görsel altyazısından."
+  "ic_not": "ÇİFT TEYİT (LAB 16.12.2026, yalnız hal günü: 27 Nisan 1909): TDV abdulhamid-ii + \"I. Balkan Savaşı Sırasında II. Abdülhamit'in İstanbul'a Nakli\", Sayı 8 (2014). Sürgün saati, 38 kişi ve marangozluk ayrıntıları ikinci kaynakta okunmadı. TDV ayağı kartın kendi gövde-okundu kaydıdır (16.12 TDV WebFetch 403 verdi, yeniden açılamadı). (PAKET-EK-B) Bilgi TDV abdulhamid-ii'deki bir görsel altyazısından. | kısmi teyit (MAC 16.12; maiyetiyle özel trenle Selanik'e nakil, Alâtini Köşkü, kaybolan bavul): İ. H. Uzunçarşılı, 'II. Sultan Abdülhamid'in Hal'i ve Ölümüne Dair Bazı Vesikalar', Belleten c. X, s. 707-709, https://belleten.gov.tr/tam-metin-pdf/819/tur. 38 kişi, Sirkeci, Mahmud Şevket Paşa'nın kararı bu metinde bulunamadı."
 },
 
 {
@@ -401,7 +401,7 @@ window.EKOKUMA_MAGAZIN = [
   "not": "Ağanın iki kararda da rol oynadığı, farklı tarihçilerin anlatıları yan yana konunca ortaya çıkar; ağanın niyetine dair yorumlar o tarihçilere aittir.",
   "kesinlik": "tartismali",
   "kaynak": "TDV: mustafa-i",
-  "ic_not": "(PAKET-EK-B · kutu parti-emrelic-0050 H-0003) Kaynak TDV mustafa-i gövdesi (26.705 kr sayfa, okundu): Peçuylu Târih II, 360-361 (cülus telkini); Hasanbeyzâde (hal' haberi); Peçuylu + Fezleke I, 385-390 (garip haller); Topçular Kâtibi I, 666-670 (kendi isteğiyle çekildi); 'odanın kapıları üstüne kapanarak hapsedildikten sonra'. 'Doksan altı gün' = 22 Kasım 1617 → 26 Şubat 1618 (sayıldı: 96). Halk arasında anlatılan 'kızlarağasının onu odaya kilitlemesi' hikâyesi TDV'de YOK ⇒ yazılmadı. data/olaylar_ek17.js 1639-01-20 maddesinin OKURA GÖRÜNEN `d:` metninde '⚠️ RİVAYET DOĞRULANAMADI' geliştirici damgası duruyor — kronoloji sahibine raporlandı. Emre kartı hal' maddesine istedi ⇒ 1618-02-26 (tek madde); cülus maddesi 1617-11-22 iki madde taşır ⇒ '|ekberiyet'. data/padisahlar.js mustafa1 `skandal` 'Kızlar Ağası'nın … desteklediği rivayet edilir' der; TDV bunu Peçuylu'nun beyanı olarak verir — raporda."
+  "ic_not": "(PAKET-EK-B · kutu parti-emrelic-0050 H-0003) Kaynak TDV mustafa-i gövdesi (26.705 kr sayfa, okundu): Peçuylu Târih II, 360-361 (cülus telkini); Hasanbeyzâde (hal' haberi); Peçuylu + Fezleke I, 385-390 (garip haller); Topçular Kâtibi I, 666-670 (kendi isteğiyle çekildi); 'odanın kapıları üstüne kapanarak hapsedildikten sonra'. 'Doksan altı gün' = 22 Kasım 1617 → 26 Şubat 1618 (sayıldı: 96). Halk arasında anlatılan 'kızlarağasının onu odaya kilitlemesi' hikâyesi TDV'de YOK ⇒ yazılmadı. data/olaylar_ek17.js 1639-01-20 maddesinin OKURA GÖRÜNEN `d:` metninde '⚠️ RİVAYET DOĞRULANAMADI' geliştirici damgası duruyor — kronoloji sahibine raporlandı. Emre kartı hal' maddesine istedi ⇒ 1618-02-26 (tek madde); cülus maddesi 1617-11-22 iki madde taşır ⇒ '|ekberiyet'. data/padisahlar.js mustafa1 `skandal` 'Kızlar Ağası'nın … desteklediği rivayet edilir' der; TDV bunu Peçuylu'nun beyanı olarak verir — raporda. | kısmi teyit (MAC 16.12; 96 günlük saltanat, 26 Şubat 1618 hal'i, kaymakam ve şeyhülislâmın onayı): TDV mustafa-i + Avni Erdemir, Divan Edebiyatı Araştırmaları Dergisi 21 (2018), s. 162, https://dergipark.org.tr/en/download/article-file/3169869. Kızlar Ağası'nın rolü bu metinde yok."
 },
 
 {
@@ -420,7 +420,7 @@ window.EKOKUMA_MAGAZIN = [
   "not": "Fetvanın yırtılması ve kulak-burun ayrıntısı kaynaklarda \"ileri sürülür\" ya da \"bazı tarihçilere göre\" kaydıyla geçer; katlin kendisi kesindir.",
   "kesinlik": "tartismali",
   "kaynak": "TDV: osman-ii",
-  "ic_not": "(PAKET-EK-B) Eski `not` son cümlesi: \"Aynı olayın ay hassasiyetli '1622-05' maddesi (olaylar.js) de var; kart günlü maddeye (olaylar_ek7) bağlandı.\""
+  "ic_not": "(PAKET-EK-B) Eski `not` son cümlesi: \"Aynı olayın ay hassasiyetli '1622-05' maddesi (olaylar.js) de var; kart günlü maddeye (olaylar_ek7) bağlandı.\" | kısmi teyit (MAC 16.12; hac ısrarı ve yeniçeri ocağını kaldıracağı dedikodusu, Yedikule'de boğdurulma, 20 Mayıs 1622): TDV osman-ii + Avni Erdemir, 'Sultan II. Osman (Fârisî) ve Dîvânçesi', Divan Edebiyatı Araştırmaları Dergisi 21 (2018), s. 163-165, https://dergipark.org.tr/en/download/article-file/3169869. Venedik rivayeti (cami fetvası, fetvanın yırtılması) bu metinde yok."
 },
 
 {
