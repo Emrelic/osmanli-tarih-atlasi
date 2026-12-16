@@ -98,8 +98,9 @@ function dus(f, t, araliklar) {
 }
 
 const TANIM = fs.readdirSync(__dirname).filter(f => /^SINIR-HAT-AFRIKA-1216-tanim\d+\.js$/.test(f)).sort();
-const kayitlar = [], idler = new Set(), rapor = [];
+const kayitlar = [], idler = new Set(), rapor = [], okunmadi = [];
 for (const tf of TANIM) for (const h of require(path.join(__dirname, tf))) {
+  if (!h.ibs) { okunmadi.push([h.ad, h.ne.join('/'), h.donem.map(d => d[0] + '-' + d[1]).join(' '), 'kaynak bu turda okunmadi (IBS calismasi bulunamadi)'].join('\t')); continue; }
   const zincirler = ortakHat(h.ne[0], h.ne[1]);
   if (!zincirler.length) { rapor.push('HAT YOK ' + h.ad); continue; }
   for (const [a, b, f0, t0, sinif] of h.donem) {
@@ -125,7 +126,7 @@ for (const tf of TANIM) for (const h of require(path.join(__dirname, tf))) {
           uzunluk_km: +z.L.toFixed(1),
           geometri_kaynagi: 'Natural Earth 10m (kamu mali) admin-0 bugunku ortak sinir ' + h.ne.join('/'),
           kesinlik_km: h.km || 5, kesinlik_not: 'BEYANLI YAKLASIKLIK: bugunku hat vekil; donemin olculmus hatti ve nehir yatagi karsilastirilmadi (tahmin)',
-          dayanak: h.dayanak.map(d => ({ ad: d, kaynak: 'okunmadi (kunye bilgisi; madde/sayfa dogrulanmadi)' })),
+          dayanak: [{ ad: 'US Department of State, International Boundary Study No. ' + h.ibs, url: 'https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs' + String(h.ibs).padStart(3, '0') + '.pdf', sayfa: 'PDF s. ' + h.sayfa, kaynak: 'okundu (ilgili bolum, 16.12.2026)' }],
           not: 'hat-afrika 16.12.2026'
         });
       }
@@ -135,7 +136,9 @@ for (const tf of TANIM) for (const h of require(path.join(__dirname, tf))) {
 fs.writeFileSync(path.join(VERI, CIKTI),
   '// data/' + CIKTI + ' - Afrika somurge antlasmasi ve sonrasi sinir hatlari (16 Aralik 2026)\n' +
   '// Uretici: denetim/SINIR-HAT-AFRIKA-1216-uret.js - ELLE DUZENLEME. Sema: denetim/SEMA-D-0916.md\n' +
-  '// Geometri: Natural Earth (kamu mali). Antlasma metinleri bu turda OKUNMADI (kunye beyani).\n' +
+  '// Geometri: Natural Earth (kamu mali). Dayanak: kayitta okunan IBS calismasi (antlasma metinleri IBS aktarimidir).\n' +
   'window.D_SINIRLAR_AFRIKA_MODERN = [\n' + kayitlar.map(k => JSON.stringify(k)).join(',\n') + '\n];\n');
+fs.writeFileSync(path.join(__dirname, 'SINIR-HAT-AFRIKA-1216-OKUNMADI.tsv'), 'sinir\tne_kodlari\ttaraflar\tsebep\n' + okunmadi.join('\n') + '\n');
+console.log('okunmadi', okunmadi.length);
 console.log('kayit', kayitlar.length, 'km', Math.round(kayitlar.reduce((s, k) => s + k.uzunluk_km, 0)), 'byte', fs.statSync(path.join(VERI, CIKTI)).size);
 console.log(rapor.join('\n'));
