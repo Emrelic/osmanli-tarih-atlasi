@@ -408,3 +408,8 @@ Bulut oturumunda WebFetch/curl islamansiklopedisi.org.tr, archive.org, dergipark
 | A-DOLGU-KENAR-1 | 11.12 | MAC dolgu-sinir-1211 | **Dolgu sınır çizgisi düzeltmesi: KASA kapısını bekliyor** | Emre 11.12 bu oturumda itmeyi onayladı. Dal origin/worktree-dolgu-sinir-1211 (js/app.js; kod commit'i ba86d27ab). Veri/koşu yok; sürüm damgası kapıda. | KASA | AÇIK |
 | D-DOLGU-KENAR-2 | 11.12 | MAC dolgu-sinir-1211 | **Telefonda birleşim süresi ölçülmedi** | Mac'te tam hesap 1500: 0,2 sn · 1750: 0,3 sn · 1900/1914: 0,6 sn (dilimli). Zayıf cihaz ve himaye şeritli gövdeler gözle bakılmadı. | yayın sonrası bakış | AÇIK |
 | D-DOLGU-KENAR-3 | 11.12 | MAC dolgu-sinir-1211 | **Konsolda eski hata: "reading 'points'" (devlet/osmanli/vassal/himaye/imparatorluk kaynakları)** | kronoatlas.com'da bu düzeltme olmadan da var; tarih değişince düşüyor. Kök neden aranmadı. | ayrı iş | AÇIK |
+
+## 16.12 gece — MACAIR 16 ARALIK · sınır gösterim kuralı (D/E/F > C > A-B)
+- Açık: C hattı, aynı parçada D/E/F varken gizlenmiyor (js/d_katman.js: aynı fiziksel parçayı tanıtan ortak anahtar yok, öncelik yalnız çizim sırası). Parça anahtarı şemaya eklenmeli.
+- Açık: data/d_sinirlar_erken_*.js ve d_sinirlar_bosluk_*.js (mac-hat-* dalları) index.html'e bağlı değil; kaynak/geometri denetiminden sonra bağlanacak. Zayıf kaynaklar dosyalarda beyanlı.
+- Kapıda: hat-ciz-1216 (tarihli hatların çizilmesi).
