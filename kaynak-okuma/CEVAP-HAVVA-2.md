@@ -3,6 +3,54 @@
 Okuma: Mac'te gerçek Chrome + curl/PDF/archive.org düz metni. Arama özeti "okundu" sayılmadı. Alıntılar kısa.
 Romanin = S. Romanin, *Storia documentata di Venezia*, Venezia 1853-1861 (archive.org `romanin-storia-documentata-di-venezia-v-N`, OCR metni; rakam OCR hatası olabilir).
 
+## Parça 5 (TDV okumaları ve kalanlar)
+
+TDV URL kalıbı: https://islamansiklopedisi.org.tr/<slug> (Mac Chrome'da açıldı). TDV kartın kendi kaynağıysa bağımsız ikinci tanık sayılmaz.
+
+- **H-37** · BULUNDU (kısmen gün) · Patrona 25 Eylül 1730 (`patrona-isyani`); Kuleli cemiyet toplantısı 14 Eylül 1859 (`kuleli-vakasi`); 31 Mart = 13 Nisan 1909 (`otuzbir-mart-vakasi`); 1622 için `osman-ii`de yalnız yıl yakalandı (gün okunmadı).
+- **H-38** · BULUNDU · "10 Receb 1144'te (8 Ocak 1732) yapılan barış antlaşması ile Hemedan tekrar İran'a bırakıldı" · TDV `hemedan` · Fark: Vikipedi 10 Ocak (sayılmaz); 8 Ocak.
+- **H-43** · BULUNDU (TDV) · "1352 başlarında bir antlaşma imzalanmıştı. Bu antlaşmanın metni bugüne ulaşmamakla birlikte" · TDV `ceneviz` · 1351 kışı (Güngör/Fleet) ile çelişmez sayılabilir (çıkarım).
+- **H-44** · BULUNDU (TDV) / ÇELİŞKİ sürüyor · "8 Haziran 1387'de imzalanan" · TDV `ceneviz` · 7 Haziran (hicrî çeviri) için yeni hakem yok.
+- **H-45** · KISMEN · "24 Haziran 1713 Edirne Antlaşması" · TDV `prut-antlasmasi` · TDV ile uyum; bağımsız hakem okunmadı.
+- **H-47** · BULUNDU (TDV) · "yeni bir ittifak yaptı (1 Şubat 1553)" · TDV `fransa` · Akademik ikinci kaynak okunmadı.
+- **H-48** · BULUNDU · Gelibolu Antlaşması (Şubat 1403), Venedik-Ceneviz anlaşması (Haziran 1403) · TDV `fetret-devri` · Fark yok. (Aynı maddede Dennis'in Türkçe çevirisi: DTCFD 29, okunmadı.)
+- **H-53** · KISMEN · "İzmit önünde Orhan'la yapılan antlaşmaya göre... yılda 12.000 altın" (1333 yazı) · TDV `orhan` · Akademik ikinci kaynak okunmadı.
+- **H-55** · KISMEN · Konya kuşatması Muharrem 818 (1415 Mart-Nisan) · TDV `mehmed-i` · Barış şartları ve Memlük elçisi için ikinci kaynak yok.
+- **H-59** · KISMEN · "1491'de anlaşmaya varıldı" (Tunus hükümdarı Osman Hafsî aracılığı) · TDV `bayezid-ii` · On beş yıllık süre bu cümlede yok.
+- **H-60** · KISMEN · "1021'de (1612) yapılan İstanbul (Nasuh Paşa) Antlaşması" · TDV `iran` · 20 Kasım günü ve 200 yük ipek okunmadı.
+- **H-56 / H-58 (ek)** · BULUNDU · "17 Şâban 1159'da (4 Eylül 1746)... imzalanan Kerden Antlaşması" · TDV `iran`.
+- **H-57 (ek)** · BULUNDU · "29 Temmuz 1913'te Londra'da imzalanan, ancak yürürlüğe girmeyen antlaşma"; 3 Kasım 1916 Katar emîriyle antlaşma · TDV `katar`.
+- **H-63** · BULUNDU · 28 Temmuz 1808 (II. Mahmud), 29 Eylül (Çağlayan Kasrı), 7 Ekim (metin), 16 Kasım (Alemdar'ın ölümü) · TDV `sened-i-ittifak` · Dört gün de uyumlu.
+- **H-64** · ÇELİŞKİ (sürüyor) · "20 Ramazan 1027 (10 Eylül 1618) tarihinde yenilgiye uğrayan Osmanlı kuvvetleri" (`osman-ii`); Serâb 1027/1618 (`iran`) · Küpeli'nin 24-25 Ağustos'una karşı hakem yok; imza günü yok.
+- **H-66** · KISMEN · "3 Ekim 1540 Osmanlı-Venedik antlaşması"; "uzunca bir muhasaradan sonra şehri ve kalesini teslim alabildi" · TDV `anabolu` · Teslim günü yok; kartın 1 Kasım günü doğrulanmadı.
+- **H-76** · KISMEN · TDV `gurcistan` yalnız 1783 yılı. Takvim hesabı: 1783'te Jülyen-Gregoryen farkı 11 gün (24.07 → 04.08), 1801'de 12 gün (12.09 → 24.09); ikinci tarihin takvimi kaynakta yazmıyor.
+- **H-86** · KISMEN · Üç Şerefeli 841-851 (1437-1447); Selimiye 976-982 (1568-1574); Fatih Camii 1766 depreminde yıkıldı, Nisan 1771'de açıldı · TDV `uc-serefeli-cami-ve-kulliyesi`, `selimiye-camii-ve-kulliyesi--edirne`, `fatih-camii-ve-kulliyesi` · Nuruosmaniye okunmadı.
+- **H-40** · KISMEN · "Aynalıkavak Tenkihnâmesi'yle (10 Mart 1779)" · TDV arama sayfasındaki madde alıntısı (tam madde okunmadı).
+- **H-42** · OKUNMADI (yalnız TDV arama alıntısı: 1775 Bukovina; sözleşme günü ikinci kaynakta okunmadı).
+
+- **H-82** · BULUNDU (TDV) · "2 Mart 1354'te meydana gelen şiddetli zelzele surların yıkılmasına" · TDV `gelibolu` · Gelibolu'ya yerleşme deprem sonrası (1354); CMH dipnotundaki 1353 (Kantakouzenos) Çimpe aşamasıyla karışabilir (çıkarım).
+
+## Parça 6 (yetişmeyen / yeni tanık yok)
+
+- **H-36** · OKUNMADI (denenmedi; Belleten XLVI/181).
+- **H-39** · OKUNMADI (denenmedi; Atina 1913 ikinci anlatı).
+- **H-52** · OKUNMADI (TDV `kirim-savasi` slug'ı arama sayfasına düştü; 4 Ekim 1853 ayrımı için hakem okunmadı).
+- **H-54** · OKUNMADI (denenmedi; 1479 günü için kayıttaki TDV/Wright-MacKay dışında ek okuma yok).
+- **H-61** · OKUNMADI (denenmedi; oturum günleri). İmza günü 21 Temmuz uyuşuyor (istek notu).
+- **H-62** · OKUNMADI (TDV `kucuk-kaynarca-antlasmasi` ve `polonya` açıldı ama savaş ilanı cümlesi yakalanmadı).
+- **H-65** · KISMEN · istek notundaki değerlendirme dışında yeni tanık okunmadı; 10.000 ve 34.000 duka için kaynak bulunamadı.
+- **H-67** · OKUNMADI (Treccani "Amiens" maddesinde antlaşma günü alınamadı).
+- **H-72, H-73** · OKUNMADI (Treccani'de Dagno/Gaeta geçen madde bulunamadı; CEEOL Arnavutça makale yalnız arama özeti, sayılmadı).
+- **H-74, H-81, H-85, H-87, H-92** · OKUNMADI (bu turda açılabilen bağımsız tam metin yok / denenmedi).
+- **H-83** · OKUNMADI (Treccani "Manuele II" kısa maddesinde 1402-1403 dönüş günleri yok).
+- **H-88** · OKUNMADI (Lex "Dybbøl" adresleri 404).
+- **H-89** · KISMEN · Lex "Kalmarunionen" 1397 taç giyme ve 67 mühürlü taç mektubunu anar; birlik senedinin statüsü için hüküm okunmadı.
+- **H-94** · KISMEN · DBI "Dandolo, Enrico": körlük "tra il 1178 e il 1183" https://www.treccani.it/enciclopedia/enrico-dandolo_(Dizionario-Biografico)/ ; kartın kendi kaynağı olabilir, bağımsız ikinci tanık okunmadı.
+- **H-95** · OKUNMADI (tarih yazımı tartışması; yeni metin açılmadı, kart beyanlı).
+- **H-97** · OKUNMADI (DBI Calergi adresi boş; Romanin c. II OCR'sinde "Calergi" geçmiyor; arama özeti 28 Nisan 1299 der, sayılmadı).
+- **H-102** · KISMEN · DBI "Venier, Sebastiano": dogeliği sekiz ay, ölümü 3 Mart 1578 https://www.treccani.it/enciclopedia/sebastiano-venier_(Dizionario-Biografico)/ ; bağımsız ikinci tam metin yok (Romanin c. VI dosyası 1570'leri kapsamıyor).
+- **H-107** · BULUNAMADI (kuşatmanın bitiş günü için akademik ek kaynak çıkmadı).
+
 ## Parça 4 (TDV açıldı + ek okuma)
 
 - **H-46** · BULUNDU · "her iki taraf Tuna'yı aşmayacak, Bulgaristan üzerinde padişahın hâkimiyeti tanınacak, Eflak beyi padişaha tâbi olmaya devam edecek" (anlaşma 24 Safer 848 / 12 Haziran 1444; Sırp Despotluğu Vılkoğlu'na) · TDV "Murad II" https://islamansiklopedisi.org.tr/murad-ii · Kartın hükümleriyle karşılaştırma için hakemli ikinci metin.
