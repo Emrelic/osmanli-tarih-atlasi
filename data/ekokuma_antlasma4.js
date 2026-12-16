@@ -73,7 +73,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1718-07-21|Pasarofça"],
   kaynak:"TDV: pasarofca-antlasmasi (savaşın sebepleri, 13 Nisan 1716, Mustafa Paşa'nın teklifi, 11 Aralık 1717 mektubu, VI. Karl'ın şartları, 9 Mayıs 1718, görüşme yeri, heyetler ve aracılar, oturumlar, 21 Temmuz 1718, Avusturya/ticaret/Venedik antlaşmalarının maddeleri, onay ve elçilikler, değerlendirme) · ayrıca bk. ilgili ek okuma kartları antlasma-pasarofca-1718 ve sebep-sonuc-pasarofca-1718",
-  ic_not:"'diplomatlar' alanı bu karta özgü yeni bir alan (DALGA-0058 3a talebi); arayüz göstermiyorsa diye özeti `metin`in başında da var." },
+  ic_not:"'diplomatlar' alanı bu karta özgü yeni bir alan (DALGA-0058 3a talebi); arayüz göstermiyorsa diye özeti `metin`in başında da var. | K6 kısmî teyit (çift teyit DEĞİL): TDV pasarofca-antlasmasi + Şahin Allahverdi, Reyhan, «Pasarofça Müzakereleri ve Sınır Tahdidinde Yaşanan Diplomatik Krizler», SDÜ Fen-Edebiyat Fak. Sosyal Bilimler Dergisi 55 (2022) s. 292-307 (tam metin): heyetler (Wirmond, Talman, Ruzzini, Sutton, Colyer, tercüman Yanaki), 7 Haziran toplantısı, 24 yıllık barış, 21 Temmuz 1718 antlaşma günü, Rákóczi meselesi uyuşur; FARK: müzakere başlangıcı makalede 4 Haziran (TDV 5 Haziran); oturum günleri (14/15 Haziran, sekizinci oturum 26 Haziran, bitiş 10/19 Temmuz) kaynaklar arasında farklı." },
 
 // ═══ PARTİ 1 · 1333 – 1621 ═══════════════════════════════════════════════
 
@@ -115,7 +115,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1352-01-01|Ceneviz","1352-05-01|Orhan Gazi"],
   kaynak:"TDV: orhan (Boğaz savaşı, ittifak, 'ilk kapitülasyon 1352 başları', 6 Mayıs 1352 barışı) · TDV: imtiyazat (1352 kapitülasyonu, metnin kaybı)",
-  ic_not:"TDV imtiyazın tarihini '1352 başları' diye veriyor; madde t:1352-01-01 yıl hassasiyetinde." },
+  ic_not:"TDV imtiyazın tarihini '1352 başları' diye veriyor; madde t:1352-01-01 yıl hassasiyetinde. | K6 kısmî teyit (çift teyit DEĞİL): TDV orhan, imtiyazat + Güngör, PhD tezi, SOAS 2022, ilgili bölüm (Fleet ve Zachariadou'ya dayanarak) okundu: Cenevizlilerin Osmanlılarla 1351 kışında antlaşma yaptığı bilinir; metin günümüze ulaşmadı; FARK: Güngör 1351 kışı der, kart TDV'ye uyup 1352 başı yazıyor (muhtemelen yıl hesabı); 6 Mayıs 1352 barışı, 1000 okçu, Boğaz savaşı bu kaynakta yok; İnalcık Belleten 2009 TDV ile aynı yazar olduğundan sayılmadı" },
 
 // ── 1387 OSMANLI-CENEVİZ AHİDNÂMESİ ──────────────────────────────────────────
 { id:"antlasma4-ceneviz-1387", tur:"sebep-sonuc",
@@ -135,7 +135,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1387-06-08|Ceneviz","1387-06-08|Murad"],
   kaynak:"TDV: ceneviz (8 Haziran 1387, hükümler, 1385 tezinin reddi) · TDV: imtiyazat (19 Cemâziyelevvel 789) · TDV: murad-i (Yenişehir düğünü sırasında yenilenmesi)",
-  ic_not:"🔴 GÜN ÇELİŞKİSİ, hüküm verilmedi: TDV ceneviz '8 Haziran 1387', TDV imtiyazat '19 Cemâziyelevvel 789 (7 Haziran 1387)'. Madde t:1387-06-08. Bir günlük fark muhtemelen hicrî-milâdî çevrimidir; kaynak ayırmıyor." },
+  ic_not:"🔴 GÜN ÇELİŞKİSİ, hüküm verilmedi: TDV ceneviz '8 Haziran 1387', TDV imtiyazat '19 Cemâziyelevvel 789 (7 Haziran 1387)'. Madde t:1387-06-08. Bir günlük fark muhtemelen hicrî-milâdî çevrimidir; kaynak ayırmıyor. | K6 kısmî teyit (çift teyit DEĞİL): TDV ceneviz, imtiyazat, murad-i + Güngör, PhD tezi, SOAS 2022 (Fleet, BSOAS 56, 1993 s. 13-33'e dayanır), okundu: 1387 Murad I-Ceneviz antlaşması, madde 1 Orhan dönemi anlaşmalarını yeniler, serbest ticaret olağan vergiyle, Pera'daki Osmanlı tüccarına vergi indirimi; FARK: gün (8/7 Haziran) ve Yenişehir düğünü bu kaynakta yok, gün çelişkisi çözülmedi; Fleet birincil makalesi okunmadı" },
 
 // ── 1403 GELİBOLU ANTLAŞMASI ────────────────────────────────────────────────
 { id:"antlasma4-gelibolu-1403", tur:"sebep-sonuc",
@@ -157,7 +157,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1403-06-01|Selanik","1403-06-15|Gelibolu","1403-02-01|Gelibolu","1403-02-01|Süleyman Çelebi"],
   kaynak:"TDV: fetret-devri (Gelibolu Antlaşması Şubat 1403, hükümler, Haziran 1403 Venedik-Ceneviz anlaşması) · TDV: selanik (Selanik'in 1403'te resmen Bizans'a geçişi) · TDV: imtiyazat (806/1403 antlaşmasında ittifak üyelerine imtiyaz) · TDV: mehmed-i (antlaşmanın Osmanlılarca yorumu)",
-  ic_not:"🔴 TARİH FARKI — madde dosyası UYGULA'nın değil, dokunulmadı: TDV fetret-devri Gelibolu Antlaşması'nı ŞUBAT 1403'e koyuyor; Haziran 1403 Venedik ve Cenevizlilerle yapılan ticaret anlaşmasıdır. Çekirdekte İKİ madde var ve ikisi de Haziran'da: olaylar_ek.js 1403-06-01 'Süleyman Çelebi – Bizans antlaşması: Selanik'in iadesi' ve olaylar_ek3.js 1403-06-15 'Gelibolu Antlaşması — Bizans'a tavizler'. Kart ikisine de bağlandı; iki maddenin tek olay olduğu ve gününün Şubat olması gerektiği ayrıca koordinatöre bildirildi. TDV emir-suleyman gövdesi alınamadı (0 karakter)." },
+  ic_not:"🔴 TARİH FARKI — madde dosyası UYGULA'nın değil, dokunulmadı: TDV fetret-devri Gelibolu Antlaşması'nı ŞUBAT 1403'e koyuyor; Haziran 1403 Venedik ve Cenevizlilerle yapılan ticaret anlaşmasıdır. Çekirdekte İKİ madde var ve ikisi de Haziran'da: olaylar_ek.js 1403-06-01 'Süleyman Çelebi – Bizans antlaşması: Selanik'in iadesi' ve olaylar_ek3.js 1403-06-15 'Gelibolu Antlaşması — Bizans'a tavizler'. Kart ikisine de bağlandı; iki maddenin tek olay olduğu ve gününün Şubat olması gerektiği ayrıca koordinatöre bildirildi. TDV emir-suleyman gövdesi alınamadı (0 karakter). | K6 kısmî teyit (çift teyit DEĞİL): Dennis, 1403 Tarihli Bizans-Türk Antlaşması (OCP 33, 1967; çev. Delilbaşı), DergiPark tam metin: Süleyman'ın antlaşması Ocak/Şubat 1403'te Gelibolu'da yapıldı (Venedik arşiv belgeleri), Selanik, Kalamarya, Halkidikya, Panidos-Misivri karadeniz kıyısı Bizans'a, haraç yok, Manuel onayı Haziran 1403; Delilbaşı Belleten 1976 girişi de Selanik iadesini teyit eder. FARK: Dennis'te Venedik/Ceneviz/Rodos aynı Ocak-Şubat antlaşmasının tarafıdır (kart bunu Haziran 1403 ayrı anlaşma sayar); Tesalya, Kartal-Pendik-Gebze ve rehine (Kasım, Fatma) metinde doğrulanmadı" },
 
 // ── 1415 KARAMANOĞULLARI İLE ANTLAŞMA ───────────────────────────────────────
 { id:"antlasma4-karaman-1415", tur:"sebep-sonuc",
@@ -176,7 +176,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1415-03-01|Karaman"],
   kaynak:"TDV: mehmed-i (Bursa kuşatması, Memlük'e elçi, Konya kuşatması Mart 1415, barış ve toprak kazançları) · TDV: murad-ii (1423 İbrâhim Bey antlaşması)",
-  ic_not:"TDV antlaşmanın gününü vermiyor; 'Muharrem 818 / Mart 1415' kuşatmanın tarihidir. Madde t:1415-03-01 ay hassasiyetinde." },
+  ic_not:"TDV antlaşmanın gününü vermiyor; 'Muharrem 818 / Mart 1415' kuşatmanın tarihidir. Madde t:1415-03-01 ay hassasiyetinde. | K6 kısmî teyit (çift teyit DEĞİL): yalnız sebep tarafı; Belleten 78/283 (Aralık 2014), «Çağdaş Kaynaklarda Ankara Savaşı Sonrası Bursa Sarayı'nın Yağmalanması», Karamanoğlu Mehmed Bey'in Rumeli'de Mûsâ ile mücadele sırasında Bursa'yı 31 gün kuşatması, İvaz Paşa'nın savunması, Mûsâ'nın cenazesi gelince kuşatmayı kaldırması TDV ile uyuşuyor. Konya kuşatması (Mart 1415), barış ve Hamîd-ili/Said-ili iddiaları ikinci kaynakta okunmadı; FARK: yok (bu kısımlar için ikinci kaynak bulunamadı)." },
 
 // ── 1424 II. MURAD – BİZANS BARIŞI ─────────────────────────────────────────
 { id:"antlasma4-bizans-1424", tur:"sebep-sonuc",
@@ -194,7 +194,8 @@ window.EKOKUMA_ANTLASMA4 = [
   kesinlik:"kesin",
   zincir:[],
   olay:["1424-02-22|Bizans","1424-02-22|tâbiyet"],
-  kaynak:"TDV: murad-ii (Selanik bunalımı, Ceneviz aracılığı, 21 Rebîülevvel 827 / 22 Şubat 1424, 300.000 akçe, iade edilen yerler)" },
+  kaynak:"TDV: murad-ii (Selanik bunalımı, Ceneviz aracılığı, 21 Rebîülevvel 827 / 22 Şubat 1424, 300.000 akçe, iade edilen yerler)",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): TDV murad-ii + Delilbaşı, Selânik'in Venedik İdaresine Geçmesi ve Osmanlı-Venedik Savaşı (1423-1430), Belleten (TTK), s. 577, tam metin okundu: Cenevizlilerin aracılığıyla 22 Şubat 1424 barışı, yıllık 300.000 akçe, 1402'den sonra alınan kıyıların iadesi uyuşuyor; FARK: Delilbaşı iade dışı bırakılan hisarları Misivri ve Terkos yazar (kart: Silivri ve Terkos); dayanağı Dukas ve İslâm Ansiklopedisi Murad II maddesi olduğundan tam bağımsız sayılmadı" },
 
 // ── 1444 EDİRNE-SEGEDİN ANTLAŞMASI ─────────────────────────────────────────
 { id:"antlasma4-edirne-segedin-1444", tur:"sebep-sonuc",
@@ -215,7 +216,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1444-06-12|Edirne-Segedin","1444-08-15|Semendire","1444-11-10|Varna Zaferi","1444-08-15|Segedin"],
   kaynak:"TDV: murad-ii (Uzun Sefer, ateşkes temasları, 24 Safer 848 / 12 Haziran 1444 Edirne anlaşması ve hükümleri, yeminin bozdurulması, 4 Ağustos 1444) · TDV: segedin (Temmuz 1444 sonlarında Segedin'de antlaşma/tasdik)",
-  ic_not:"Edirne (12 Haziran) ile Segedin (Temmuz sonu) iki ayrı aşamadır: biri elçilerin imzası, öteki kralın tasdiki/yemini. 'Edirne-Segedin' adı ikisini birleştirir." },
+  ic_not:"Edirne (12 Haziran) ile Segedin (Temmuz sonu) iki ayrı aşamadır: biri elçilerin imzası, öteki kralın tasdiki/yemini. 'Edirne-Segedin' adı ikisini birleştirir. | K6 kısmî teyit (çift teyit DEĞİL): Babinger, Von Amurath zu Amurath (çev. Ercan), Harp Tarihi Dergisi 7 (2023) s.179-221, tam metin: II. Murad 12 Haziran 1444'te on yıllık ateşkes mektubunu elçilere verdi, Branković ile anlaşma, Karaman baskısı ve Mara Sultan'ın rolü, kralın Segedin'de teyidi (Temmuz sonu), Semendire ve Güvercinlik iadesi, despotun 22 Ağustos'ta Semendire'ye girişi, 4 Ağustos yemin bozma; FARK/okunmayan: hüküm listesi maddeleri (Bulgaristan, Eflak vergisi, 1427 sınırı) doğrulanmadı" },
 
 // ── 1479 İSTANBUL ANTLAŞMASI (VENEDİK) ─────────────────────────────────────
 { id:"antlasma4-istanbul-venedik-1479", tur:"sebep-sonuc",
@@ -237,7 +238,8 @@ window.EKOKUMA_ANTLASMA4 = [
   kesinlik:"kesin",
   zincir:[],
   olay:["1479-01-25|İstanbul Antlaşması"],
-  kaynak:"TDV: mehmed-ii (savaşın seyri, 1478 İşkodra kuşatması, 2 Zilkade 883 / 25 Ocak 1479 antlaşması ve hükümleri) · TDV: iskodra (şehrin antlaşmayla boş teslimi) · TDV: venedik (1463-1479 savaşı, antlaşma listesi)" },
+  kaynak:"TDV: mehmed-ii (savaşın seyri, 1478 İşkodra kuşatması, 2 Zilkade 883 / 25 Ocak 1479 antlaşması ve hükümleri) · TDV: iskodra (şehrin antlaşmayla boş teslimi) · TDV: venedik (1463-1479 savaşı, antlaşma listesi)",
+  ic_not:"çift teyit: TDV (mehmed-ii, iskodra, venedik; kart künyesi, bu oturumda okunmadı) + Wright-MacKay, When the Serenissima and the Gran Turco Made Love: The Peace Treaty of 1478, Studi Veneziani LIII (2007) 261-277 (ahidnâmenin çevirisi + not; s.261-264 ve madde 13-15 okundu; ASVE ve Sanudo dayanaklı): ahidnâme 25 Ocak 1478/1479 tarihli, yıllık 10.000 duka, şap borcu 100.000 duka iki yılda, İşkodra ve Limni teslimi, Mani'nin Osmanlı'ya dönüşü, Eğriboz iade edilmedi, balyoz hakları; FARK yok. 25 Haziran 1479 (İnalcık) iddiasını bu metin desteklemez. Akçahisar/Kruya hükmü ikinci kaynakta okunmadı." },
 
 // ── 1491 OSMANLI-MEMLÜK BARIŞI ─────────────────────────────────────────────
 { id:"antlasma4-memluk-1491", tur:"sebep-sonuc",
@@ -257,7 +259,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1491-05-01|Memlük","1491-01-01|On beş yıllık"],
   kaynak:"TDV: bayezid-ii (savaşın sebepleri, Tunus aracılığı, Adana-Tarsus'un Haremeyn vakfı gerekçesiyle bırakılışı) · TDV: kayitbay (1484 barış teklifi, 1485-1490 savaşları, on beş yıllık barış 896/1491)",
-  ic_not:"TDV yalnız YIL veriyor (896/1491); madde t:1491-05-01 gün/ay kaynaksız." },
+  ic_not:"TDV yalnız YIL veriyor (896/1491); madde t:1491-05-01 gün/ay kaynaksız. | K6 kısmî teyit (çift teyit DEĞİL): Tekindağ, «II. Bayezid Devrinde Çukur-Ova'da Nüfuz Mücadelesi: İlk Osmanlı-Memlûklu Savaşları (1485-1491)», Tarih Dergisi (DergiPark article-file 2755245), §6 Barış, s.371-373 — Tunus Emîri el-Mütevekkil Osman'ın elçisinin şefaatnâmeyle tavassutu, Memlük elçilerinin Tunus elçisi yardımıyla sulha varması, Adana ve Tarsus'un gelirlerinin Haremeyn'e tahsisi karşılığı anahtarların Kayıtbay'a sunulması TDV ile uyuşuyor. FARK: yok; 1491 tarihi ve on beş yıl süre okunan bölümde açık değil (Anonim 896/1491 yalnız dipnot)." },
 
 // ── 1502-1503 OSMANLI-VENEDİK BARIŞI ────────────────────────────────────────
 { id:"antlasma4-venedik-1503", tur:"sebep-sonuc",
@@ -278,7 +280,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1502-12-14|Venedik"],
   kaynak:"TDV: bayezid-ii (savaşın sebebi, Modon-Koron, antlaşmanın iki tarihi ve hükümleri, 1503 Macar antlaşması) · TDV: venedik (1499-1502 savaşı)",
-  ic_not:"Balyozun görev süresine dair hüküm TDV cümlesinde yarım kesiliyor ('üç yılda bi…'); bu yüzden kartta süre verilmedi." },
+  ic_not:"Balyozun görev süresine dair hüküm TDV cümlesinde yarım kesiliyor ('üç yılda bi…'); bu yüzden kartta süre verilmedi. | K6 kısmî teyit (çift teyit DEĞİL): Calia (çev. G. Doğan), Liber Graecus ve XV-XVI. yy. Osmanlı-Venedik İlişkileri, Hacettepe Türkiyat Araştırmaları Dergisi 22 (2015) s. 295-297 — barış maddeleri 14 Aralık 1502 (Grekçe; Osmanlıca 25 Aralık 1502), Venedik onayı 20 Mayıs 1503, Bayezid onayı 8 Ağustos 1503, Santa Maura talebi, baylosun görev süresi 1 yıldan 3 yıla (6 Ekim 1503). FARK/OKUNMADI: yıllık 10.000 duka ve 34.000 duka hükümleri makalede yok; bu hükümler TDV tek kaynaklı." },
 
 // ── 1533 İSTANBUL ANTLAŞMASI (HABSBURG) ────────────────────────────────────
 { id:"antlasma4-istanbul-habsburg-1533", tur:"sebep-sonuc",
@@ -315,7 +317,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1540-11-01|Anabolu","1540-10-02|Osmanlı-Venedik"],
   kaynak:"TDV: anabolu (3 Ekim 1540 antlaşması, Güzelce Kasım Paşa'nın muhasarası, teslim şartları) · TDV: suleyman-i (Preveze sonrası antlaşma, Ege adalarının statüsü) · TDV: kibris (1540 barışı ve Venedik'in korsanlara kayıtsızlığı)",
-  ic_not:"OKUR METNİNDEN TAŞINDI: Batı kaynaklarına göre Menekşe/Monemvasia da bırakıldı ve Venedik savaş tazminatı ödedi — TDV'de okunmadı.. Madde t:1540-11-01 'Anabolu'nun antlaşmayla devralınması' — antlaşmanın kendisi 3 Ekim 1540 (TDV anabolu); teslim günü kaynakta yok. Monemvasia ve tazminat bilgisi TDV'de OKUNMADI, parantez içinde kaynaksız olduğu belirtildi — istenirse kaldırılsın." },
+  ic_not:"OKUR METNİNDEN TAŞINDI: Batı kaynaklarına göre Menekşe/Monemvasia da bırakıldı ve Venedik savaş tazminatı ödedi — TDV'de okunmadı.. Madde t:1540-11-01 'Anabolu'nun antlaşmayla devralınması' — antlaşmanın kendisi 3 Ekim 1540 (TDV anabolu); teslim günü kaynakta yok. Monemvasia ve tazminat bilgisi TDV'de OKUNMADI, parantez içinde kaynaksız olduğu belirtildi — istenirse kaldırılsın. | K6 kısmî teyit (çift teyit DEĞİL): Oral, Tarih Dergisi 76 (2022/1) s. 149-151 ve dn. 25 (Romanin, Lütfi Paşa, Gökbilgin atıflı) — Venedik barış bedeli 300.000 altın ve Mora'da iki kale (Anabolu ve Menekşe/Monemvasia); Anabolu 21 Kasım 1540, Menekşe 23 Kasım 1540 teslim alındı. FARK: kart yalnız Anabolu der, Monemvasia ve 300.000 duka yok; kartın olay günü 1540-11-01, kaynaklı teslim günü 21 Kasım; antlaşma günü (3 Ekim) Oral'da yok." },
 
 // ── 1547 İSTANBUL ANTLAŞMASI (HABSBURG) ────────────────────────────────────
 { id:"antlasma4-istanbul-habsburg-1547", tur:"sebep-sonuc",
@@ -334,7 +336,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1547-06-19|Habsburg","1547-01-01|İstanbul Mütarekesi"],
   kaynak:"TDV: suleyman-i (Veltwyck ve Sicco, Kasım 1545 mütarekesi, 18 Haziran 1547 divan kabulü, beş yıllık antlaşma, haraç hükmü, antlaşmanın önemi, Martinuzzi) · TDV: avusturya ('haraç' / 'munus honoriarium')",
-  ic_not:"TDV haraç MİKTARINI vermiyor (literatürdeki yıllık 30.000 duka OKUNMADI, yazılmadı). Madde t:1547-06-19 ahidname/imza günüdür (Petritsch 1985/2015 s.263 + Aktaş Kütükçü 2022 s.194; hakemli karar 13 Kasım 2026); 18 Haziran elçilerin divana kabul günüdür (TDV); TDV imza gününü yalnız 'Haziran 1547' verir." },
+  ic_not:"TDV haraç MİKTARINI vermiyor (literatürdeki yıllık 30.000 duka OKUNMADI, yazılmadı). Madde t:1547-06-19 ahidname/imza günüdür (Petritsch 1985/2015 s.263 + Aktaş Kütükçü 2022 s.194; hakemli karar 13 Kasım 2026); 18 Haziran elçilerin divana kabul günüdür (TDV); TDV imza gününü yalnız 'Haziran 1547' verir. | K6 çift teyit: TDV (suleyman-i, avusturya; kart künyesi, TDV bu oturumda okunmadı) + Petritsch, Haraç mı Onursal-Hediye mi? Türk Kültürü İncelemeleri Dergisi 33 (2015) 263-276 (Özsoy çev.; orijinal MÖStA 38, 1985) — giriş ve s.265-266 okundu: 19 Haziran 1547 Veltwyck ile beş yıllık yazılı barış, Ferdinand'ın ilk kez yıllık ödemesi (30.000), Osmanlı tabirinde haraç / Habsburg tabirinde ululama hediyesi (munus honorarium), 1545 Secco görüşmesi; FARK yok. Petritsch'te okunmayan: Kasım 1545 mütarekesi, 18 Haziran divan kabulü, Elkas Mirza, Martinuzzi." },
 
 // ── 1553 OSMANLI-FRANSIZ İTTİFAKI ──────────────────────────────────────────
 { id:"antlasma4-fransa-1553", tur:"sebep-sonuc",
@@ -353,7 +355,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1553-02-01|Fransız"],
   kaynak:"TDV: fransa (1535 ilk dâimî elçi, 18 Şubat 1536 anlaşması, 1543 Nice, 1 Şubat 1553 ittifakı, 1569 fermanı, İnebahtı'ya katılmama, ittifakın Fransız dış siyasetindeki yeri) · TDV: suleyman-i (II. Henri'nin tutumu, 1551 sonrası ortak harekât)",
-  ic_not:"1536 ahidnâmesinin imzalanıp imzalanmadığı literatürde tartışmalıdır; TDV 'tasarı uzun süre imzalanmadan sadrazamın yanında kaldı' [TDV: fransa] diyor ve ayrıca '1536 ahidnâmesi' ifadesini kullanıyor — kart ikisini de aktardı, hüküm vermedi." },
+  ic_not:"1536 ahidnâmesinin imzalanıp imzalanmadığı literatürde tartışmalıdır; TDV 'tasarı uzun süre imzalanmadan sadrazamın yanında kaldı' [TDV: fransa] diyor ve ayrıca '1536 ahidnâmesi' ifadesini kullanıyor — kart ikisini de aktardı, hüküm vermedi. | K6 kısmî teyit (çift teyit DEĞİL): yalnız 1536 kısmı: Arıkan, Tarih Araştırmaları Dergisi 24/37 (2005) s.11-28, tam metin: 1536 ahidnâmesinin verilip verilmediği Iorga ve Zeller'den beri tartışmalı, İnalcık 15 Mart 1536'da İbrahim Paşa'nın idamıyla yürürlüğe girmediğini savunur, d'Aramon evrakında kopyası görülmüş; kartın ic_not beyanıyla uyuşur. 1 Şubat 1553 ittifakı, 1543 Nice, 1551 Trablusgarp sonrası ortak donanma ve 1569 fermanı için açık erişim akademik tam metin bulunamadı" },
 
 // ── 1573 OSMANLI-VENEDİK ANTLAŞMASI (KIBRIS) ───────────────────────────────
 { id:"antlasma4-venedik-kibris-1573", tur:"sebep-sonuc",
@@ -389,7 +391,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1580-01-01|İngiltere"],
   kaynak:"TDV: ingiltere (Jenkinson 1553, Harborne'ın gönderilişi Ekim 1578, Sokullu ve Hoca Sâdeddin'in desteği, 1580 ahidnâmesi ve hükmü, Levant Company 1581, Harborne 1583, Barton 1601, Paget 1699) · TDV: hollanda (1601 ve 1604 ahidnâmelerinde Hollanda gemilerine dair madde)",
-  ic_not:"TDV ahidnâmenin gününü vermiyor ('1580 tarihli'); madde t:1580-01-01 yıl hassasiyetinde." },
+  ic_not:"TDV ahidnâmenin gününü vermiyor ('1580 tarihli'); madde t:1580-01-01 yıl hassasiyetinde. | K6 kısmî teyit (çift teyit DEĞİL): TDV ingiltere + Ahmet Tekin, Osmanlı Devletinin İngiltereye Verdiği Ahidnâmelere Dair Bazı Yeni Tespitler, DEÜ Edebiyat Fak. Dergisi 10/2 (2023) s.574-578 (1580 ilk ahidnâme, III. Murad, Harborne girişimi; hakemli, tam metin) ve Steven Roy MA tezi CSU Long Beach 2012 (Skilliter 1977ye dayanır; Osborne-Staper sermayesi, Sokollu görüşmesi, 1580 sonu Mayıs); FARK: Turkey Company 11 Eylül 1581de kuruldu, Levant Company 1592de (kartta 1581 Levant Company); Ekim 1578 yola çıkış, Jenkinson 1553, Hoca Sadeddin ve hüküm metni doğrulanmadı" },
 
 // ── 1612 HOLLANDA'YA İLK AHİDNÂME ──────────────────────────────────────────
 { id:"antlasma4-hollanda-1612", tur:"sebep-sonuc",
@@ -409,7 +411,8 @@ window.EKOKUMA_ANTLASMA4 = [
   kesinlik:"kesin",
   zincir:[],
   olay:["1612-07-06|Hollanda"],
-  kaynak:"TDV: hollanda (bayrak meselesi, Haga'nın yolculuğu ve kabulü, 6 Temmuz 1612 ahidnâmesi ve hükümleri, Ömer Ağa, 1680 yenilemesi, Lozan'a kadar süren etkisi)" },
+  kaynak:"TDV: hollanda (bayrak meselesi, Haga'nın yolculuğu ve kabulü, 6 Temmuz 1612 ahidnâmesi ve hükümleri, Ömer Ağa, 1680 yenilemesi, Lozan'a kadar süren etkisi)",
+  ic_not:"çift teyit: TDV hollanda + Bülent Arı, Cornelis Haga ve 1612 Hollanda kapitülasyonları (Bilkent Ü. doktora tezi, 2003; tam metin okundu: Haga 7 Eylül 1611de yola çıktı, 17 Mart 1612de İstanbulda, 1 Mayıs 1612de padişah huzurunda, kapitülasyon 6 Temmuz 1612de teslim, tarihi 2-11 Temmuz; Halil Paşa desteği; Ömer Ağa Tunus ve Cezayire esir için; Haga 27 yıl elçi); FARK: Arıya göre Halil Paşa 1612de kaptanıderya değil vezirdi (azledilmiş, 1613te yeniden atandı); hükümlerin ayrıntısı ve 1680 yenilemesi bu okumada doğrulanmadı" },
 
 // ── 1612 NASUH PAŞA ANTLAŞMASI ─────────────────────────────────────────────
 { id:"antlasma4-nasuh-pasa-1612", tur:"sebep-sonuc",
@@ -427,7 +430,8 @@ window.EKOKUMA_ANTLASMA4 = [
   kesinlik:"kesin",
   zincir:[],
   olay:["1612-11-20|Nasuh"],
-  kaynak:"TDV: nasuh-pasa (barış teklifinin kabulü, İran elçilik heyeti, 26 Ramazan 1021 / 20 Kasım 1612, 1555 sulhunun esas alınması, 200 yük ipek) · TDV: abbas-i (Acıçay, taahhüdün yerine getirilmemesi, Revan seferi)" },
+  kaynak:"TDV: nasuh-pasa (barış teklifinin kabulü, İran elçilik heyeti, 26 Ramazan 1021 / 20 Kasım 1612, 1555 sulhunun esas alınması, 200 yük ipek) · TDV: abbas-i (Acıçay, taahhüdün yerine getirilmemesi, Revan seferi)",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Küpeli, Özer, «Transkafkasya'da Güç ve Rekabet», Cihannüma 1/1 (2015) s. 99-100: 1610 Kuyucu Murad Paşa Tebriz seferi, 1611 ölümü, halefi Nasuh Paşa, 1612 barışı, sınırın komisyona havalesi, Şah Abbas'ın sözü verilen ipeği; Heper-Öntuğ, Karadeniz Araştırmaları 73 (2022) s. 59-61: 1612 Nasuh Paşa barışı, 1615'te bozulma. 20 Kasım 1612 günü, 200 yük ipek ve Amasya 1555 esası iki makalede de yok; yalnız TDV'de kalır." },
 
 // ── 1618 SERAV ANTLAŞMASI ──────────────────────────────────────────────────
 { id:"antlasma4-serav-1618", tur:"sebep-sonuc",
@@ -446,7 +450,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1618-09-26|Serav","1618-09-10|Serav"],
   kaynak:"TDV: halil-pasa-kayserili (Erdebil yenilgisi 10 Eylül 1618, antlaşmanın hükmü, 29 Eylül 1618 tasdiki, 1624'e kadar yürürlük, azli) · TDV: osman-ii (Safevîlerin sulh istemesi, İstanbul'da tasdik, 18 Ocak 1619 azil) · TDV: abbas-i",
-  ic_not:"TDV imza gününü vermiyor; tasdik 29 Eylül 1618. Madde t:1618-09-26 (imza günü olabilir, kaynağı bu oturumda OKUNMADI)." },
+  ic_not:"TDV imza gününü vermiyor; tasdik 29 Eylül 1618. Madde t:1618-09-26 (imza günü olabilir, kaynağı bu oturumda OKUNMADI). | K6 kısmî teyit (çift teyit DEĞİL): TDV halil-pasa-kayserili/osman-ii + Küpeli, Özer, Cihannüma 1/1 (2015) s. 100-101 (tam metin): 1618 Serav Sahrası barışı, 1555 Amasya esası, yıllık 100 yük ipek, Halil Paşa'nın Erdebil yürüyüşü ve barış teklifi uyuşur; FARK: Küpeli Pol-i Şikeste bozgununu 24-25 Ağustos 1618 verir (TDV 10 Eylül 1618) ve mühürlü suretin teslimini 1619 Eylül sonu yazar (TDV tasdik 29 Eylül 1618)." },
 
 // ── 1621 HOTİN ANTLAŞMASI ──────────────────────────────────────────────────
 { id:"antlasma4-hotin-1621", tur:"sebep-sonuc",
@@ -464,7 +468,8 @@ window.EKOKUMA_ANTLASMA4 = [
   kesinlik:"kesin",
   zincir:[],
   olay:["1621-10-09|Hotin"],
-  kaynak:"TDV: hotin (Leh-Kazak tahkimatı, 9 Ekim 1621 antlaşması, Dinyester sınırı, Hotin'in Boğdan voyvodalarına bırakılışı) · TDV: osman-ii (seferin sebepleri, 1618 Habsburg anlaşması, Şehzade Mehmed'in katli, başarısızlık sebepleri, Dilâver Paşa, barış teklifinin kabulü, zafer ilânı, sonraki güvensizlik)" },
+  kaynak:"TDV: hotin (Leh-Kazak tahkimatı, 9 Ekim 1621 antlaşması, Dinyester sınırı, Hotin'in Boğdan voyvodalarına bırakılışı) · TDV: osman-ii (seferin sebepleri, 1618 Habsburg anlaşması, Şehzade Mehmed'in katli, başarısızlık sebepleri, Dilâver Paşa, barış teklifinin kabulü, zafer ilânı, sonraki güvensizlik)",
+  ic_not:"çift teyit: TDV hotin + osman-ii ile Kołodziejczyk, Ottoman-Polish Diplomatic Relations (Brill 2000) s.131-132 ve belge 35 (9 Ekim 1621) tam metin — Dilaver Paşa ve Leh komisyonerleri, belgeler 9 Ekim 1621de imzalanıp değiş tokuş edildi, Dinyester sınır olarak yeniden teyit, Hotin Boğdan voyvodasına iade; FARK: Kazalak-Gündüz (Osmanlı 1999) Lehistanın vergiyi sürdüreceğini de yazar, kart anmıyor; padişahın Hotinden ayrılış günü ve Dilaverin 17 Eylül ataması bu okumada doğrulanmadı" },
 
 // ═══ PARTİ 2 · 1713 – 1830 ═══════════════════════════════════════════════
 // Atlananlar (kendi antlaşma kartı zaten var — hükümler ekokuma/_antlasma2'de,
@@ -492,7 +497,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1713-06-24|Edirne Antlaşması"],
   kaynak:"TDV: ahmed-iii (24 Haziran 1713 Edirne antlaşması, Azak'ın geri alınması, Mora hedefi) · TDV: prut-antlasmasi (hükümlerin sürüncemesi, iki savaş ilânı, 1713 Edirne) · TDV: sehid-ali-pasa (27 Nisan 1713 sadâret, Prut maddelerinin açıklığa kavuşturulması) · TDV: azak (1713'te Osmanlı'ya bırakılış, 1736, 1739)",
-  ic_not:"OKUR METNİNDEN TAŞINDI: Sınır düzenlemesinin ayrıntıları TDV'de okunmadı.. TDV sehid-ali-pasa Ali Paşa'nın bu işini 'Temmuz 1713' diye tarihliyor; ahmed-iii ve prut-antlasmasi antlaşmayı 24 Haziran 1713 veriyor. Madde 24 Haziran'da; fark muhtemelen tasdik/uygulama aşamasıdır, hüküm verilmedi. Hüküm listesi bilerek kısa — antlaşmanın madde metni okunmadı." },
+  ic_not:"OKUR METNİNDEN TAŞINDI: Sınır düzenlemesinin ayrıntıları TDV'de okunmadı.. TDV sehid-ali-pasa Ali Paşa'nın bu işini 'Temmuz 1713' diye tarihliyor; ahmed-iii ve prut-antlasmasi antlaşmayı 24 Haziran 1713 veriyor. Madde 24 Haziran'da; fark muhtemelen tasdik/uygulama aşamasıdır, hüküm verilmedi. Hüküm listesi bilerek kısa — antlaşmanın madde metni okunmadı. | K6 kısmî teyit (çift teyit DEĞİL): Efe-Kızıl, KAÜİİBFD 9/17 (2018) Rusya-Osmanlı bölümü: 24 Haziran 1713 Edirne, Polonya iki ayda boşaltılacak, XII. Karl serbestçe dönecek, Azak Osmanlı'ya iade + Çiçek, TDA 127/250 (2021) s.43-44 (Rusya ahidname defteri): Edirne, Azak'tan çekilme ve Lehistan'a karışmama taahhüdü; FARK: Çiçek günü 27 Haziran 1713 verir (kart 24 Haziran, TDV ile aynı); Çiçek ayrıca 17 Nisan 1712 yedi maddelik önceki anlaşmayı anlatır; Silâhdar Ali Paşa/sınır ayrıntısı hiçbirinde okunmadı" },
 
 // ── 1724 İSTANBUL (İRAN) MUKĀSEMENÂMESİ ────────────────────────────────────
 { id:"antlasma4-iran-mukasemenamesi-1724", tur:"sebep-sonuc",
@@ -571,7 +576,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1736-09-01|Güney Kafkasya"],
   kaynak:"TDV: mahmud-i--osmanli (anlaşma zemini, Abdülbâki Han'ın teklifleri, Mustafa Ağa, 1149/1736 anlaşması ve şartları, 1736 Rus savaşı) · TDV: iran (1733-1735 kazanımları, 1735 Gence Antlaşması, 1736 Mugan kurultayı) · TDV: avsarlilar",
-  ic_not:"OKUR METNİNDEN TAŞINDI: Gence, Tiflis ve Revan 1733-1735'te zaten Nâdir'in eline geçmişti; antlaşmanın bu yerlere dair bir hükmü TDV'de okunmadı.. TDV yalnız YIL veriyor (1149/1736); madde t:1736-09-01 ay/gün kaynaksız (maddenin kendi gun alanı da '1736'). 1149 hicrî yılı 1736 Mayıs'ında başlar." },
+  ic_not:"OKUR METNİNDEN TAŞINDI: Gence, Tiflis ve Revan 1733-1735'te zaten Nâdir'in eline geçmişti; antlaşmanın bu yerlere dair bir hükmü TDV'de okunmadı.. TDV yalnız YIL veriyor (1149/1736); madde t:1736-09-01 ay/gün kaynaksız (maddenin kendi gun alanı da '1736'). 1149 hicrî yılı 1736 Mayıs'ında başlar. | K6 çift teyit: TDV (mahmud-i--osmanli, iran; kart künyesi, bu oturumda okunmadı) + Kırca, Nâdir Şah ve Caferîlik yaklaşımı 1736-1746, Tokat GOP Üniv. SBAD, Kış 2020, s.392-408 (s.396-397 okundu): Abdülbâki Han elçiliği, Caferîliğin beşinci mezhep olarak kabulü ve rükn şartı reddedildi, İran'ın Sünnîliği kabulü, tezyilde sınırın IV. Murad anlaşmasına (1639) göre düzenlenmesi. FARK: ahidname tarihi Cemaziyelâhir 1149 (Ekim 1736); karttaki 1736-09-01 kaynaksızdır ve Ekim 1736 ile uyuşmaz." },
 
 // ── 1740 FRANSA KAPİTÜLASYONLARI ───────────────────────────────────────────
 { id:"antlasma4-fransa-kapitulasyon-1740", tur:"sebep-sonuc",
@@ -592,7 +597,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1740-05-30|Kapitülasyon"],
   kaynak:"TDV: fransa (Villeneuve'ün gayretiyle 1740'ta devamlılık, teyit edilen imtiyazlar, dönüm noktası, III. Napolyon'un talebi) · TDV: imtiyazat (yenileme esası, 1716-1740 uzlaşması, halefler adına onay, Levant taşımacılığı) · TDV: mahmud-i--osmanli (Villeneuve, İsveç 4 Ocak 1740, İspanya ticaret antlaşması, 1768'e kadar barış)",
-  ic_not:"TDV yalnız YIL veriyor (1740); madde t:1740-05-30 gün kaynaksız. Kartın `sonuc.t` alanı bilerek '1740'." },
+  ic_not:"TDV yalnız YIL veriyor (1740); madde t:1740-05-30 gün kaynaksız. Kartın `sonuc.t` alanı bilerek '1740'. | K6 çift teyit: TDV fransa/imtiyazat (kartın kaynağı) + Kurtaran, Marquis de Villeneuve'nin İstanbul Elçiliği (1728-1741), Tarih Araştırmaları Dergisi 41/71 (2022) s.276-323, tam metin s.308-309: Villeneuve'ün 1739 Belgrad aracılığının karşılığı olarak Fransız kapitülasyonları 1740'ta genişletilerek yenilendi, süre şartı kaldırıldı, Katolik papazlar Fransa himayesinde, cizye muafiyeti; FARK: makale günü 28 Mayıs 1740 verir (BOA C.HR 146/7292 etiketi 30 Mayıs 1740); İsveç 4 Ocak 1740 okunmadı" },
 
 // ── 1746 KERDEN ANTLAŞMASI ─────────────────────────────────────────────────
 { id:"antlasma4-kerden-1746", tur:"sebep-sonuc",
@@ -613,7 +618,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1746-09-04|Kerden"],
   kaynak:"TDV: mahmud-i--osmanli (Nâdir'in 1743 saldırıları, Revan, Abdullah Paşa'nın akınları, Feth Ali Han, Nazif Mustafa Efendi, 17 Şâban 1159 / 4 Eylül 1746, hükümler, Taht-ı Tâvûs) · TDV: iran (1745 yenilgileri, Tahran yakınlarındaki ordugâh, esas madde)",
-  ic_not:"TDV mahmud-i Revan'da ölen seraskerin adını bu bölümde vermiyor; kartta da ad yazılmadı. TDV iran imza yerini 'Tahran yakınları', mahmud-i 'Bağdat Valisi Ahmed Paşa nezdinde' diyor; madde 'Kerden, Kazvin yakınları'. Yer hükmü verilmedi." },
+  ic_not:"TDV mahmud-i Revan'da ölen seraskerin adını bu bölümde vermiyor; kartta da ad yazılmadı. TDV iran imza yerini 'Tahran yakınları', mahmud-i 'Bağdat Valisi Ahmed Paşa nezdinde' diyor; madde 'Kerden, Kazvin yakınları'. Yer hükmü verilmedi. | K6 kısmî teyit (çift teyit DEĞİL): Soofzadeh, SUTAD 2017 (42): 437-449 ve Efe-Kızıl, Erzincan Üniv. SBE Dergisi X-I (2017) s.77-90 tam metin: Kerden, 1742-46 savaşını bitirdi ve 1639 Kasr-ı Şirin sınırını yeniden kabul etti, uzun bir barış açtı (1775'e kadar). FARK: iki makale imza gününü 14 Eylül 1746 verir, TDV 17 Şâban 1159 / 4 Eylül 1746; Caferîlik ve Kars/Ahıska hükümleri ikinci kaynakta okunmadı." },
 
 // ── 1779 AYNALIKAVAK TENKİHNÂMESİ ──────────────────────────────────────────
 { id:"antlasma4-aynalikavak-1779", tur:"sebep-sonuc",
@@ -679,7 +684,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1791-08-04|Ziştovi","1790-12-30|Ziştovi","1791-07-18|Ziştovi","1791-08-12|Ziştovi", "1791-08-31|Ziştovi"],
   kaynak:"TDV: zistovi-antlasmasi (Kemal Beydilli — savaşın seyri, Reichenbach, Yergöğü mütarekesi, yer seçimi, heyetler, status quo tartışması, Herbert'in çekilmesi, 4 Ağustos 1791, esas metin ve ayrı senet, onay ve teati, masraf, önem) · TDV: prusya (Reichenbach, Ziştovi)",
-  ic_not:"TDV 'Eski Hırsova' yazıyor; bu Tuna'daki Orsova'dır (Hırsova Dobruca'daki ayrı yer). Kartta kaynak ifadesi korunup parantez içinde 'Orsova' eklendi — bu parantez bir yorumdur." },
+  ic_not:"TDV 'Eski Hırsova' yazıyor; bu Tuna'daki Orsova'dır (Hırsova Dobruca'daki ayrı yer). Kartta kaynak ifadesi korunup parantez içinde 'Orsova' eklendi — bu parantez bir yorumdur. | K6 çift teyit: TDV zistovi-antlasmasi (Beydilli) + Koçak, Ziştovi Antlaşması, Gazi Akademik Bakış 11/22 (2018) s. 261-275 (BOA ve Londra arşivi) — Reichenbach 27 Temmuz 1790, görüşmelerin 30 Aralık 1790 açılışı, status quo tıkanıklığı, heyetin 18 Temmuz 1791 dönüşü, 4 Ağustos 1791 imza (14 maddelik antlaşma + 7 maddelik Muahede-i Mahsusa: Eski Orsova/Çerna, tahkimsiz), Hotin emanet. FARK: Yergöğü mütarekesi Koçak 8 Eylül 1790 (kart 18 Eylül); teati Koçak 22 Ağustos 1791 (kart 23 Ağustos)." },
 
 // ── 1802 PARİS ANTLAŞMASI (FRANSA) ─────────────────────────────────────────
 { id:"antlasma4-paris-1802", tur:"sebep-sonuc",
@@ -722,7 +727,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1808-10-07|Sened-i İttifak"],
   kaynak:"TDV: sened-i-ittifak (arka plan, davet, 29 Eylül 1808 kabul, 7 Ekim 1808 metni, imzacılar, tasdik, yedi madde ve sonuç, 16 Kasım 1808, değerlendirme)",
-  ic_not:"Bir devletlerarası antlaşma değil, iç sözleşme; envanterde 'antlaşma' etiketiyle geldiği için dahil edildi. Maddeler TDV'deki uzun anlatımın özetidir, metin kopyalanmadı." },
+  ic_not:"Bir devletlerarası antlaşma değil, iç sözleşme; envanterde 'antlaşma' etiketiyle geldiği için dahil edildi. Maddeler TDV'deki uzun anlatımın özetidir, metin kopyalanmadı. | K6 kısmî teyit (çift teyit DEĞİL): TDV sened-i-ittifak (Akyıldız) + Özkul, Yunus Emre, «Osmanlı Devleti'ndeki Güç İlişkileri Üzerinden Sened-i İttifak'a Dair Bir Değerlendirme», İzmir Sosyal Bilimler Dergisi (2021) (tam metin): yalnız dört âyanın imzası (Cebbarzade Süleyman, Karaosmanoğlu Hacı Ömer, Sirozlu İsmail, Çirmen mutasarrıfı Mustafa), Tepedelenli ve Kavalalı'nın gelmemesi, padişahın soğuk tavrı, Alemdar'ın birkaç hafta sonra ölümü uyuşur. Makale imzacıları Akyıldız'ın metin neşrine (1998) dayandırır, tam bağımsız değil; 28 Temmuz, 29 Eylül, 7 Ekim, 16 Kasım günleri makalede yok." },
 
 // ── 1809 KAL'A-İ SULTÂNİYYE ANTLAŞMASI ──────────────────────────────────────
 { id:"antlasma4-kalai-sultaniyye-1809", tur:"sebep-sonuc",
@@ -828,7 +833,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1840-07-15|Londra Antlaşması","1840-11-27|İskenderiye Konvansiyonu","1841-05-24|irsî"],
   kaynak:"TDV: kavalali-mehmed-ali-pasa (27 Temmuz 1839 notası, 15 Temmuz 1840 Londra ve hükümleri, Fransa'nın tutumu, Sayda-Beyrut-Hayfa, 4 Kasım Akkâ, 15 Eylül azil, 27 Kasım Napier anlaşması, 24 Mayıs 1841 fermanı) · TDV: abdulmecid (vesayet değerlendirmesi, Tanzimat'ın etkisi, Fransa'nın dışarıda bırakılması, donanmanın geri alınması)",
-  ic_not:"Nizip savaşı TDV kavalali maddesinin okunan parçasında adıyla geçmediği için kartta anılmadı. Maddenin 1840-11-27 bağı 'İskenderiye Konvansiyonu' b metnine göre." },
+  ic_not:"Nizip savaşı TDV kavalali maddesinin okunan parçasında adıyla geçmediği için kartta anılmadı. Maddenin 1840-11-27 bağı 'İskenderiye Konvansiyonu' b metnine göre. | K6 çift teyit: TDV (kavalali-mehmed-ali-pasa, abdulmecid) + Kalem Aslan, Rümeysa, «Avrupa Uyumu Bağlamında Mehmet Ali Paşa ve Mısır Sorunu (1831-1841)», Hacettepe Ü. doktora tezi, Ankara 2024 (tam metin; bölüm 3.2 Londra Antlaşması, 27 Kasım 1840 Napier-Boghos mutabakatı, 24 Mayıs 1841 ferman); FARK: Akkâ'nın düşüşü tezde 3 Kasım 1840 (TDV 4 Kasım); tez nihai Londra metnini 17 Eylül 1840'ta Osmanlı adına Şekip Efendi'nin de imzaladığını yazar (ilk imza 15 Temmuz); ferman müzakeresi 22 Mayıs, ilanı 24 Mayıs 1841." },
 
 // ── 1841 LONDRA BOĞAZLAR SÖZLEŞMESİ ────────────────────────────────────────
 { id:"antlasma4-bogazlar-1841", tur:"sebep-sonuc",
@@ -847,7 +852,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1841-07-13|Boğazlar"],
   kaynak:"TDV: abdulmecid (13 Temmuz 1841, Boğazlar üzerindeki hâkimiyet ve savaş gemisi esası) · TDV: hunkar-iskelesi-antlasmasi (sekiz yıllık süre, gizli madde, İngiliz-Fransız protestoları) · TDV: paris-antlasmasi (1854 Viyana programının 3. maddesi)",
-  ic_not:"OKUR METNİNDEN TAŞINDI: Barış zamanına dair istisnalar ve maddelerin tam metni TDV'de okunmadı.. TDV abdulmecid imzacıları 'yine aynı devletler' diye veriyor (İngiltere, Rusya, Avusturya, Prusya); Fransa'nın 1841 sözleşmesine katılıp katılmadığı bu turda OKUNMADI — kartta imzacı listesi bilerek yazılmadı." },
+  ic_not:"OKUR METNİNDEN TAŞINDI: Barış zamanına dair istisnalar ve maddelerin tam metni TDV'de okunmadı.. TDV abdulmecid imzacıları 'yine aynı devletler' diye veriyor (İngiltere, Rusya, Avusturya, Prusya); Fransa'nın 1841 sözleşmesine katılıp katılmadığı bu turda OKUNMADI — kartta imzacı listesi bilerek yazılmadı. | K6 çift teyit: TDV abdulmecid (kartın kaynağı) + Holland (ed.), The European Concert in the Eastern Question, Oxford 1885, Bölüm IV (Egypt 1839-1885), 1841 sözleşme metni (Wikisource transkripsiyonu) okundu: Londra, 13 Temmuz 1841; madde 1 Sultan barış zamanı yabancı savaş gemisine Boğazları kapalı tutar, beş güç eski kurala uyar; madde 2 elçilik hafif gemilerine ferman; FARK: metin imzacılar arasında Fransa'yı (Bourqueney) da gösterir, kartta imzacı listesi yazılmamıştı; Hünkâr İskelesi gizli maddesi ve 1854 programı bu turda teyit edilmedi" },
 
 // ── 1847 İKİNCİ ERZURUM ANTLAŞMASI ─────────────────────────────────────────
 { id:"antlasma4-erzurum-1847", tur:"sebep-sonuc",
@@ -871,7 +876,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1847-05-31|Erzurum"],
   kaynak:"Haydar Efe – Murat Kızıl, 'Sınır Kavramı ve Tarihsel Süreç İçinde Türkiye-İran Sınırının Oluşumu ve Önemi', Erzincan Üniversitesi Sosyal Bilimler Enstitüsü Dergisi X-I (2017), s. 77-90 — hakemli dergi; kendisi Soofizadeh 2013 ve As 2010'a dayanıyor (1823 antlaşması, 1842 gerginliği, 15 Mayıs 1843 konferansı, 1 Haziran 1847 antlaşması ve maddeleri, komisyon, 1869) · TDV: erzurum (1843 konferansına ev sahipliği, İran delegelerinin yol açtığı ayaklanma, 28 Temmuz 1823) · ekokuma_kasrisirin (Ateş aktarımı)",
-  ic_not:"🔴 TDV'de bu antlaşmanın maddelerini veren bir gövde BULUNAMADI (erzurum, iran, basra okundu; muhammere, hurremsehr, zuhab, suleymaniye, enveri-said-pasa 302). Metin denetim/_govde/turkiye-iran-sinir-makale.txt'den (başka bir oturumun çektiği hakemli makale) okundu. 🔴 GÜN FARKI: makale '1 Haziran 1847', madde t:1847-05-31 — bir gün; hüküm verilmedi, kartın `sonuc.t`si makaleye göre. ⚠️ Makale 'Şattülarab'ı İran'a bıraktı' diyor; nehrin kendisinin mi yoksa kıyı haklarının mı bırakıldığını ayırmıyor — kartta 'makalenin ifadesiyle' damgası bu yüzden var." },
+  ic_not:"🔴 TDV'de bu antlaşmanın maddelerini veren bir gövde BULUNAMADI (erzurum, iran, basra okundu; muhammere, hurremsehr, zuhab, suleymaniye, enveri-said-pasa 302). Metin denetim/_govde/turkiye-iran-sinir-makale.txt'den (başka bir oturumun çektiği hakemli makale) okundu. 🔴 GÜN FARKI: makale '1 Haziran 1847', madde t:1847-05-31 — bir gün; hüküm verilmedi, kartın `sonuc.t`si makaleye göre. ⚠️ Makale 'Şattülarab'ı İran'a bıraktı' diyor; nehrin kendisinin mi yoksa kıyı haklarının mı bırakıldığını ayırmıyor — kartta 'makalenin ifadesiyle' damgası bu yüzden var. | K6 çift teyit: Efe-Kızıl, ERZSOSDE X-I (2017) s.77-90 + Devebakan, EOGÜ İİBF Dergisi 21/1 (2026) s.154-178 (s.165-169: 1 Haziran 1847 imza; üçüncü madde ile sınır komisyonu; Zohab'ın düzlük batısı Osmanlı'ya dağlık doğusu İran'a; komisyon 28 Ocak 1850 Muhammere - 14 Eylül 1852 Ağrı Dağı; dört devlet; 1849 Derviş Paşa Kotur'u) + Uluerler, Bingöl SBED 8/16 (2018) s.148-150 (ikinci madde: Zohab, Süleymaniye, Muhammere, Şattülarap); FARK: imza günü 1 Haziran 1847 (kart 31 Mayıs); Devebakan konferansı 1844'e koyar, kart 15 Mayıs 1843; dokuz madde sayısı okunmadı" },
 
 // ── 1849 BALTALİMANI SÖZLEŞMESİ ────────────────────────────────────────────
 { id:"antlasma4-baltalimani-1849", tur:"sebep-sonuc",
@@ -890,7 +895,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1849-05-01|Baltalimanı","1849-01-01|Baltalimanı"],
   kaynak:"TDV: abdulmecid (Macar mülteciler, 1 Mayıs 1849 Baltalimanı Antlaşması'yla geçici sonuç, sonraki kriz) · TDV: eflak (1848 hareketi, regulamentul organik, Rus müdahalesi) · TDV: bogdan (Yaş ayaklanması, iki metbû devlet, mebusan meclisinin lağvı, Grigore Ghica, birleşme arzusu)",
-  ic_not:"OKUR METNİNDEN TAŞINDI: Sözleşmenin süre, işgal kuvvetleri ve beylerin tayin usulüne dair maddeleri TDV'de okunmadı.. Hüküm listesi bilerek kısa — sözleşme metni okunmadı. 'Bălcescu' TDV'de 'Balçesku'." },
+  ic_not:"OKUR METNİNDEN TAŞINDI: Sözleşmenin süre, işgal kuvvetleri ve beylerin tayin usulüne dair maddeleri TDV'de okunmadı.. Hüküm listesi bilerek kısa — sözleşme metni okunmadı. 'Bălcescu' TDV'de 'Balçesku'. | K6 çift teyit: TDV (abdulmecid, eflak, bogdan; kartın kaynağı) + Yenidünya, Sosyal Bilimler Araştırmaları Dergisi XV/1 (2020) s. 11-23, tam metin okundu: Balta Limanı Mukavelesi 1 Mayıs 1849, Osmanlı-Rus, 7 madde; voyvodalar ortak kararla atanır, 7 yıl; boyar meclisleri kaldırılır; Boğdan'da Ghica (Kiga), Eflak'ta Ştirbey; ortak işgal 1851 sonuna kadar (BOA Y.EE. 41/145 atfıyla); FARK: Macar mülteci ayrıntısı bu makalede yok" },
 
 // ── 1854 İNGİLTERE VE FRANSA İLE İTTİFAK ────────────────────────────────────
 { id:"antlasma4-ittifak-1854", tur:"sebep-sonuc",
@@ -908,7 +913,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1854-03-12|ittifak"],
   kaynak:"TDV: abdulmecid (mukaddes makamlar, Rus notası, Eflak-Boğdan işgali, 4 Ekim 1853, müttefikler, Islahat Fermanı) · TDV: paris-antlasmasi (Stratford de Redcliffe, 27-28 Mart 1854 savaş ilânları, Eylül 1854 çıkarma, Sivastopol)",
-  ic_not:"OKUR METNİNDEN TAŞINDI: Antlaşmanın maddeleri — kuvvetlerin çekilme şartı vb. — TDV'de okunmadı.. TDV'de 12 Mart 1854 ittifak antlaşmasının kendisini anlatan bir cümle BULUNAMADI; kart savaşın bağlamını veriyor, madde günü madde dosyasından. Hüküm listesi bilerek tek madde." },
+  ic_not:"OKUR METNİNDEN TAŞINDI: Antlaşmanın maddeleri — kuvvetlerin çekilme şartı vb. — TDV'de okunmadı.. TDV'de 12 Mart 1854 ittifak antlaşmasının kendisini anlatan bir cümle BULUNAMADI; kart savaşın bağlamını veriyor, madde günü madde dosyasından. Hüküm listesi bilerek tek madde. | K6 kısmî teyit (çift teyit DEĞİL): TDV (abdulmecid, paris-antlasmasi; bu oturumda okunmadı) + Demiray, Kırım Savaşı ve Sonrası Osmanlı-Rusya İlişkileri, Türkiyat Araştırmaları Enstitüsü Dergisi 71 (2021) 617-634 (ikincil, Poole 1988 ve Türkgeldi 1987'ye dayanır; ilgili paragraf okundu): 12 Mart 1854 İstanbul Muahedesi, dört maddelik ittifak, İngiltere ve Fransa Osmanlı topraklarını korur, Rusya ile ayrı müzakere yok, savaş sonunda çekilirler. FARK: Demiray 4 Ekim 1853'ü Gorçakof'a 15 günlük ültimatom olarak verir; kart 4 Ekim 1853'ü savaş ilanı yazar. Antlaşma metni (birincil neşir) okunamadı." },
 
 // ── 1913 LONDRA ANTLAŞMASI ─────────────────────────────────────────────────
 { id:"antlasma4-londra-1913", tur:"sebep-sonuc",
@@ -951,7 +956,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1913-07-29|Katar"],
   kaynak:"TDV: katar (1871 Osmanlı kontrolü, Câsim b. Sânî, Zübâre 1895, 1910 görüşmeleri, 29 Temmuz 1913 Londra antlaşması ve yürürlüğe girmeyişi, Abdullah'ın tayini, 3 Kasım 1916, 1971)",
-  ic_not:"Antlaşmanın Katar dışındaki maddeleri (Basra körfezi, Bağdat demiryolu vb.) TDV katar maddesinde yok, OKUNMADI." },
+  ic_not:"Antlaşmanın Katar dışındaki maddeleri (Basra körfezi, Bağdat demiryolu vb.) TDV katar maddesinde yok, OKUNMADI. | K6 kısmî teyit (çift teyit DEĞİL): Murat, Fırat Üniv. SBD 23/1 (2013) s.307-316 — Hakkı Paşa ile Grey 29 Temmuz 1913 Londra antlaşması, Katar'dan Osmanlı çekilmesi, savaş yüzünden uygulanmama; Bingöl, Vakanüvis 4/1 (2019) s.96-98 — Londra antlaşması yürürlüğe girmedi, Katar'a ilişkin madde ile Osmanlı feragat etti, Câsim b. Sânî ve haleflerine bırakıldı. FARK: Bingöl imza gününü 23 Temmuz 1913 yazar (kart ve Murat 29 Temmuz)." },
 
 // ── 1913 İSTANBUL ANTLAŞMASI (BULGARİSTAN) ─────────────────────────────────
 { id:"antlasma4-istanbul-1913", tur:"sebep-sonuc",
@@ -994,7 +999,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1913-11-14|Atina","1913-11-01|Bozcaada"],
   kaynak:"TDV: balkan-savasi (Selânik, Yanya, Londra 5. madde, 14 Kasım 1913 Atina ve hükümleri, 16 Aralık 1913 adalar kararı) · TDV: imroz (1912 işgali, Londra Konferansı'nda Osmanlı'ya bırakılış) · TDV: bozcaada (1912, Sevr 84. madde, 20 Eylül 1923)",
-  ic_not:"🔴 ÇELİŞKİ — madde dosyası bende değil: çekirdek madde 1913-11-01 'Bozcaada ve İmroz'un geri alınışı — Atina Antlaşması' diyor; TDV balkan-savasi adaların İmroz-Bozcaada-Meis'i büyük devletlerin 16 ARALIK 1913 kararıyla Türkiye'ye bıraktığını yazıyor (Atina değil), imroz maddesi 'Londra Konferansı' diyor. Bozcaada maddesi 1913 dönüşünü hiç anmıyor. Kart maddeye bağlandı ama metin TDV'yi izliyor; madde için sorun bildirildi." },
+  ic_not:"🔴 ÇELİŞKİ — madde dosyası bende değil: çekirdek madde 1913-11-01 'Bozcaada ve İmroz'un geri alınışı — Atina Antlaşması' diyor; TDV balkan-savasi adaların İmroz-Bozcaada-Meis'i büyük devletlerin 16 ARALIK 1913 kararıyla Türkiye'ye bıraktığını yazıyor (Atina değil), imroz maddesi 'Londra Konferansı' diyor. Bozcaada maddesi 1913 dönüşünü hiç anmıyor. Kart maddeye bağlandı ama metin TDV'yi izliyor; madde için sorun bildirildi. | K6 kısmî teyit (çift teyit DEĞİL): Dayıoğlu, Balkan Araştırma Enstitüsü Dergisi 8/1 (2019) 37-59, bölüm 2 (tam metin) — antlaşmanın 1/14 Kasım 1913'te imzalandığı, müftülerin Müslümanlarca seçileceği (md. 11/6) ve Ek Protokol 3 uyuşuyor; FARK/teyitsiz: Selânik 35.000, Yanya 6 Mart, 16 Aralık adalar kararı ve İmroz-Bozcaada iddiaları makalede yok." },
 
 // ── 1914 OSMANLI-ALMAN İTTİFAKI ────────────────────────────────────────────
 { id:"antlasma4-alman-ittifaki-1914", tur:"sebep-sonuc",
@@ -1152,7 +1157,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1775-05-07|Bukovina","1776-07-04|Bukovina","1791-08-04|Ziştovi"],
   kaynak:"TDV: mustafa-iii (6 Temmuz 1771 Osmanlı-Avusturya ittifakı ve değerlendirmesi) · TDV: zistovi-antlasmasi (1775 tarihli senet ve 4. maddesi; Ziştovi'de Bukovina'nın iadesi talebi ve reddi) · 1911 Encyclopædia Britannica, 'Bukovina' (Boğdan'ın parçası, Suceava, 1769 Rus ve 1774 Avusturya işgali, 1786 ve 1849 idarî değişiklikler; Wikisource neşri, kamu malı)",
-  ic_not:"DALGA-0066 H-0015. TDV'de müstakil madde YOK (bukovina, cernovic 302); boğdan, avusturya, kucuk-kaynarca, abdulhamid-i maddeleri Bukovina'yı anmıyor. 🔴 TARİH FARKI, bildirildi: çekirdek olaylar_ek5 1775-05-07 (gun alanı yalnız '1775'); TDV ziştovi '1775 tarihli senet'; 1911 Britannica 'In 1777 the Porte … ceded'; kuyruk kronoloji_sinir_avrupa_orta 1776-07-04 sınır senedi. Kart TDV'nin yılını izledi. 'İkinci cepheyi göze alamama' bir değerlendirmedir, okur metninde öyle işaretlendi." },
+  ic_not:"DALGA-0066 H-0015. TDV'de müstakil madde YOK (bukovina, cernovic 302); boğdan, avusturya, kucuk-kaynarca, abdulhamid-i maddeleri Bukovina'yı anmıyor. 🔴 TARİH FARKI, bildirildi: çekirdek olaylar_ek5 1775-05-07 (gun alanı yalnız '1775'); TDV ziştovi '1775 tarihli senet'; 1911 Britannica 'In 1777 the Porte … ceded'; kuyruk kronoloji_sinir_avrupa_orta 1776-07-04 sınır senedi. Kart TDV'nin yılını izledi. 'İkinci cepheyi göze alamama' bir değerlendirmedir, okur metninde öyle işaretlendi. | K6 kısmî teyit (çift teyit DEĞİL): TDV (mustafa-iii, zistovi) + Lavric, The Emergence of the Problem of Bukovina, Codrul Cosminului XVIII/1 (2012) s. 51-66, tam metin okundu: 1775'te Osmanlı rızasıyla Avusturya'ya devir (sözleşme), 1786'da Galiçya'ya katılma, 1849'da ayrı statü uyuşuyor; Orsova/Hırsova maddesi, 1771 ittifakı, 1791 Ziştovi iade talebi bu kaynakta yok; sözleşmenin gün tarihi tam metinle okunmadı" },
 
 // ═══ DALGA-0065 · H-0009 ═════════════════════════════════════════════════
 
@@ -1174,7 +1179,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1768-10-08|Balta","1768-10-06|Rus","1768-02-29|Bar","1769-04-26|Dinyester","1774-07-21|Kaynarca"],
   kaynak:"TDV: polonya (Rus taraftarları ve karşıtları, Poniatowski'nin seçimi, 5 Mart 1768 antlaşması, 29 Şubat 1768 Bar konfederasyonu, Rus kuvvetlerinin Osmanlı topraklarına girmesi, 6 Ekim 1768 savaş ilanı, 1772 paylaşımı) · TDV: kirim (Balta olayı, 1760 Kazak saldırısı, Kabartay kaleleri, Kırım Giray'ın 1769 akını, 1770-1771 istilalar) · TDV: muhsinzade-mehmed-pasa (sadrazamın ihtiyatı, 7 Ağustos 1768 azli) · TDV: hamza-pasa-silahdar (meclis kararı, kefil devletler, Obreşkov'un Yedikule'ye kapatılması, 6 Ekim 1768) · TDV: mustafa-iii (padişahın sorumluluğu) · TDV: kucuk-kaynarca-antlasmasi (haklı ama hazırlıksız savaş, önemi) · ilgili kartlar: ekokuma_antlasma2 sebep-sonuc-kucuk-kaynarca-1774, ekokuma antlasma-kucuk-kaynarca-1774",
-  ic_not:"DALGA-0065 H-0009. 🔴 TARİH FARKLARI, bildirildi (madde dosyaları bende değil): ① savaş ilanı — TDV polonya ve hamza-pasa-silahdar 6 Ekim 1768; çekirdek olaylar_ek5 maddesi 1768-10-08 (gun 'Ekim 1768'), kuyrukta 1768-10-06 maddeleri de var; kartın sonuc.t'si TDV'yi izliyor ve iki güne de bağlandı. TDV kucuk-kaynarca-antlasmasi ise 'Cemâziyelevvel 1182 / Eylül 1768' diyor. ② Poniatowski'nin seçimi — TDV polonya 7 Ekim 1764, kuyruk maddesi 1764-09-07; karta bağlanmadı, bildirildi. ③ Balta olayının günü TDV kirim'de YOK; sebep.t bilerek yıl hassasiyetinde." },
+  ic_not:"DALGA-0065 H-0009. 🔴 TARİH FARKLARI, bildirildi (madde dosyaları bende değil): ① savaş ilanı — TDV polonya ve hamza-pasa-silahdar 6 Ekim 1768; çekirdek olaylar_ek5 maddesi 1768-10-08 (gun 'Ekim 1768'), kuyrukta 1768-10-06 maddeleri de var; kartın sonuc.t'si TDV'yi izliyor ve iki güne de bağlandı. TDV kucuk-kaynarca-antlasmasi ise 'Cemâziyelevvel 1182 / Eylül 1768' diyor. ② Poniatowski'nin seçimi — TDV polonya 7 Ekim 1764, kuyruk maddesi 1764-09-07; karta bağlanmadı, bildirildi. ③ Balta olayının günü TDV kirim'de YOK; sebep.t bilerek yıl hassasiyetinde. | K6 kısmî teyit (çift teyit DEĞİL): Birinci, Onur - Derin Paşaoğlu, Derya, «Balta Hadisesi (Pierre Ruffin'in Günlüğü Işığında)», Crimean Historical Review 12/3 (2025) s. 16-41 (tam metin): Poniatowski'nin 1764 seçimi, Şubat 1768 Bar Konfederasyonu, Obreşkov'un Babıâli'ye çağrılması, Balta'nın yakılması, Sadrazam Muhsinzâde Mehmed Paşa, Balta'nın savaş sebebi sayılması uyuşur; FARK: makale savaş beyannamesini 8 Ekim 1768 (BOA TSMA.e 516) verir, kart/TDV 6 Ekim. Yedikule, 7 Ağustos azli, kefil devletler makalede yok." },
 
 // ═══ DALGA-0064 · H-0014 · H-0018 ════════════════════════════════════════
 
@@ -1200,7 +1205,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1352-01-01|Ceneviz","1536-02-18|kapitülasyon","1580-01-01|İngiltere"],
   kaynak:"TDV: imtiyazat — Halil İnalcık'ın 'Osmanlı Dönemi' bölümü (kapitülasyonların karakteri, eman şartı, fetva, padişahın gözettiği hususlar, konsolos ve yargı, deniz hukuku, gümrük oranları, 1352 Ceneviz, Yıldırım Bayezid ve hububat, 1403, Fâtih'in haraçgüzâr siyaseti ve gümrük artışları, 1479 sonrası Kefe-Trabzon imtiyazı, 1517, 1521, 1540, 1536 taslağı, 18 Ekim 1569, 1580 İngiliz kapitülasyonunun siyasî ve iktisadî gerekçeleri, 1601, 1683 sonrası dönüşüm) · ilgili kartlar: antlasma4-ceneviz-1352, antlasma4-fransa-1553, antlasma4-ingiltere-1580, antlasma4-fransa-kapitulasyon-1740, ekokuma_ekonomi kapitülasyon zinciri",
-  ic_not:"🔴 KAYNAK ÇELİŞKİLERİ, bildirildi: ① çekirdek 1536-02-18 maddesi 'Fransa'ya ilk kapsamlı kapitülasyonlar' diyor; İnalcık bu metni tasdik edilmemiş TASLAK sayıyor, ilk gerçek Fransız kapitülasyonu 18 Ekim 1569. TDV fransa maddesi ise '1536 ahidnâmesi' ifadesini kullanıyor (antlasma4-fransa-1553 kartında da not var). ② İnalcık 1479 Venedik antlaşmasını '4 Rebîülâhir 884 (25 Haziran 1479)' diye veriyor; TDV mehmed-ii '2 Zilkade 883 / 25 Ocak 1479' (çekirdek madde ve antlasma4-istanbul-venedik-1479 kartı Ocak'ı izliyor). ③ 1503: İnalcık '24 Mart 1503', TDV bayezid-ii 14 Aralık 1502 imza / 20 Mayıs 1503 onay. ④ 1540: İnalcık '2 Ekim', TDV anabolu '3 Ekim'. Hüküm verilmedi. Sonuç tarihi 1580 bir kapanış değil, sorunun kapsadığı dönemin sınırı." },
+  ic_not:"🔴 KAYNAK ÇELİŞKİLERİ, bildirildi: ① çekirdek 1536-02-18 maddesi 'Fransa'ya ilk kapsamlı kapitülasyonlar' diyor; İnalcık bu metni tasdik edilmemiş TASLAK sayıyor, ilk gerçek Fransız kapitülasyonu 18 Ekim 1569. TDV fransa maddesi ise '1536 ahidnâmesi' ifadesini kullanıyor (antlasma4-fransa-1553 kartında da not var). ② İnalcık 1479 Venedik antlaşmasını '4 Rebîülâhir 884 (25 Haziran 1479)' diye veriyor; TDV mehmed-ii '2 Zilkade 883 / 25 Ocak 1479' (çekirdek madde ve antlasma4-istanbul-venedik-1479 kartı Ocak'ı izliyor). ③ 1503: İnalcık '24 Mart 1503', TDV bayezid-ii 14 Aralık 1502 imza / 20 Mayıs 1503 onay. ④ 1540: İnalcık '2 Ekim', TDV anabolu '3 Ekim'. Hüküm verilmedi. Sonuç tarihi 1580 bir kapanış değil, sorunun kapsadığı dönemin sınırı. | K6 kısmî teyit (çift teyit DEĞİL): kart tek yazarlı (İnalcık, TDV imtiyazat). Bağımsız okunan: Belleten (TTK) Türk-Fransız konsolos arzları makalesi (belleten.gov.tr/tam-metin/2514, s.513): 1536 metni arşivde yok, Matuz geçerliliği şüpheli bulur, bazı kaynaklara göre Fransa'ya ilk kapitülasyon 1569 (II. Selim). Wright-MacKay, Studi Veneziani LIII (2007) 261-277: Venedik antlaşması 25 Ocak 1478/9 (İnalcık 25 Haziran desteklenmez). FARK: 18 Ekim 1569, gümrük oranları, 1352, 1403, 1517-1540, 1580 okunmadı." },
 
 // ── KASR-I ŞİRİN NİÇİN BU KADAR KALICI OLDU? ───────────────────────────────
 { id:"antlasma4-kasrisirin-dayanak-sayimi", tur:"sebep-sonuc",
@@ -1223,6 +1228,6 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1746-09-04|Kerden","1639-05-17|Kasr-ı Şirin","1847-05-31|Erzurum"],
   kaynak:"TDV: iran (1639 Zühâb barışı, Şattülarap, 75 yıllık barış, ticaret yasaklarının kalkması, ticaret yollarının savaş sebebi olması, 1722 sonrası, Kerden'in esas maddesi) · TDV: mahmud-i--osmanli (1736 anlaşma zemini, Nâdir'in talepleri, 1743 Kerkük) · Haydar Efe – Murat Kızıl, 'Sınır Kavramı ve Tarihsel Süreç İçinde Türkiye-İran Sınırının Oluşumu ve Önemi', Erzincan Üniv. SBE Dergisi X-I (2017) — hakemli (1732 güney kesimi, 'İkinci Kasr-ı Şirin', 1775 Zend savaşı, 1821-1823 ve I. Erzurum, 1847, komisyonlar, 1869, 1913 protokolü, 1932 ve 1937) · ayrıca bk. ekokuma_kasrisirin kartları (kalıcılık, tarih yazımı) ve antlasma4 kartları (1732, 1736, 1746, 1847)",
-  ic_not:"Mevcut ekokuma_kasrisirin 'sebep-sonuc-kasrisirin-kalicilik' kartı ile kısmen örtüşür; bu kart H-0018'in iki sorusunu (savaşların niçini ve dayanan barışların sayımı) ekler. 🔴 GÜN FARKLARI (makale–TDV): Kerden makalede '14 Eylül 1746', TDV '17 Şâban 1159 / 4 Eylül 1746' [TDV: mahmud-i--osmanli]; Ahmed Paşa makalede '16 Ocak 1732', TDV 10 veya 8 Ocak. Kart TDV'yi izledi. 'En az beş kez savaştı' sayımı: 1723-27 · 1730-36 · 1743-46 · 1775-79 · 1821-23 (okunan kaynaklardaki savaşlar). 1727 Hemedan barışı 1639'a dönmedi, büyük kazanç verdi; 1775-79 savaşının barışla mı Kerim Han'ın ölümüyle mi bittiği okunan kaynakta açık değil." },
+  ic_not:"Mevcut ekokuma_kasrisirin 'sebep-sonuc-kasrisirin-kalicilik' kartı ile kısmen örtüşür; bu kart H-0018'in iki sorusunu (savaşların niçini ve dayanan barışların sayımı) ekler. 🔴 GÜN FARKLARI (makale–TDV): Kerden makalede '14 Eylül 1746', TDV '17 Şâban 1159 / 4 Eylül 1746' [TDV: mahmud-i--osmanli]; Ahmed Paşa makalede '16 Ocak 1732', TDV 10 veya 8 Ocak. Kart TDV'yi izledi. 'En az beş kez savaştı' sayımı: 1723-27 · 1730-36 · 1743-46 · 1775-79 · 1821-23 (okunan kaynaklardaki savaşlar). 1727 Hemedan barışı 1639'a dönmedi, büyük kazanç verdi; 1775-79 savaşının barışla mı Kerim Han'ın ölümüyle mi bittiği okunan kaynakta açık değil. | K6 kısmî teyit (çift teyit DEĞİL): Soofzadeh, SUTAD 2017 (42): 437-449 tam metin, kartın iki kaynağından (TDV, Efe-Kızıl) bağımsız: Kasr-ı Şirin 17 Mayıs 1639, Kerden'in 1639 şartlarını kabulü, I. Erzurum 1823 (sınırlar Kerden/Kasr-ı Şirin esaslı) ve II. Erzurum (1847) uyuşuyor. FARK: Soofzadeh Kerden için 14 Eylül 1746 yazar (kart TDV'den 4 Eylül); İstanbul Protokolü 4 Kasım 1913 (kart 17 Kasım). 1732, 1736, 1775, 1821-23 savaş ve sayım ikinci kaynakta okunmadı." },
 
 ];

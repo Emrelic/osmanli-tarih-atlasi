@@ -51,7 +51,7 @@ window.EKOKUMA_ANTLASMA5 = [
   zincir:[],
   olay:["1360-05-08|Brétigny"],
   kaynak:"1911 Encyclopædia Britannica, 'Brétigny' (8 Mayıs 1360, görüşmeler, hükümler, rehineler, 24 Ekim 1360 Calais onayı; kendi kaynakçası: Rymer, Foedera III; Cosneau, Les Grands Traités de la guerre de cent ans, 1889) · 1911 Encyclopædia Britannica, 'Hundred Years' War' (savaşın sebepleri, Sluys, Crécy, Calais, Poitiers, 1369, Du Guesclin, Bruges ateşkesi) — ikisi de Wikisource neşri, kamu malı",
-  ic_not:"Kaynak 1911 tarihli; güncel literatürle bu turda karşılaştırılmadı. TDV'de müstakil madde yok (yuzyil-savaslari, yuz-yil-savaslari 302). Fidyenin para birimi kaynakta 'gold crowns' — kartta écu diye verildi." },
+  ic_not:"Kaynak 1911 tarihli; güncel literatürle bu turda karşılaştırılmadı. TDV'de müstakil madde yok (yuzyil-savaslari, yuz-yil-savaslari 302). Fidyenin para birimi kaynakta 'gold crowns' — kartta écu diye verildi. | K6 çift teyit: 1911 Britannica Brétigny + Delachenal, Histoire de Charles V, t. II (1909), La paix de Brétigny s. 196-208 ve Calais bölümü — anlaşma 8 Mayıs 1360 (7 Mayıs ateşkes), Calais yemini 24 Ekim 1360, 3 milyon altın écu, Poitou, Saintonge, Agenais, Périgord, Limousin, Quercy, Bigorre, Gaure, Angoumois, Rouergue, Ponthieu, Montreuil, Calais, Guînes; Normandiya, Touraine, Anjou, Maine, Bretanya ve Flandre feragati. FARK: konferans 1 Mayıs açılıp ~1 hafta sürdü (kart: Nisan başı, 1 aydan fazla); rehine Paris 4 + 18 şehirden 2; Sangatte, Ham okunmadı." },
 
 // ── 1420 TROYES ANTLAŞMASI ─────────────────────────────────────────────────
 { id:"antlasma5-troyes-1420", tur:"sebep-sonuc",
@@ -93,7 +93,7 @@ window.EKOKUMA_ANTLASMA5 = [
   zincir:[],
   olay:["1713-04-11|Utrecht","1713-07-13|Utrecht", "1714-03-07|Rastatt"],
   kaynak:"1911 Encyclopædia Britannica, 'Utrecht, Treaty of' (barış teklifleri, 1710-1711 değişimi, Londra ön şartları, kongre ve temsilciler, 10 Temmuz 1712 feragati, antlaşmaların hükümleri, Rastatt, Baden, bariyer antlaşmaları, önem değerlendirmesi; kaynakçası: Actes, mémoires… de la paix d'Utrecht 1714-1715; O. Weber, Der Friede von Utrecht) — Wikisource neşri, kamu malı",
-  ic_not:"Kaynak 1911 tarihli. TDV'de müstakil madde yok (utrecht 302). Çekirdekte iki madde var: kronoloji_fransa 1713-04-11 (İngiltere-Fransa) ve kronoloji_ispanya 1713-07-13 (İngiltere-İspanya); ikisi de aynı kaynakla uyumlu, kart ikisine bağlandı." },
+  ic_not:"Kaynak 1911 tarihli. TDV'de müstakil madde yok (utrecht 302). Çekirdekte iki madde var: kronoloji_fransa 1713-04-11 (İngiltere-Fransa) ve kronoloji_ispanya 1713-07-13 (İngiltere-İspanya); ikisi de aynı kaynakla uyumlu, kart ikisine bağlandı. | K6 kısmî teyit (çift teyit DEĞİL): 1911 Britannica (kart kaynağı) + İngiltere-İspanya antlaşma metni (Chalmers, Collection of Treaties, 1790 neşri; Wikisource aktarımı, ilk 100.000 karakter): Utrecht 2/13 Temmuz 1713, Md.10 Cebelitarık tam mülkiyet (kara bağlantısı ve yargı yetkisi yok), Md.8/12 asiento — 13 Temmuz günü, Cebelitarık ve asiento uyuşuyor; FARK: Minorka, Savoya-Sicilya, 11 Nisan İngiltere-Fransa hükümleri, Rastatt/Baden günleri okunmadı." },
 
 // ── 1763 PARİS ANTLAŞMASI ──────────────────────────────────────────────────
 { id:"antlasma5-paris-1763", tur:"sebep-sonuc",
@@ -115,7 +115,7 @@ window.EKOKUMA_ANTLASMA5 = [
   zincir:[],
   olay:["1763-02-10|Paris", "1762-11-03|Fontainebleau"],
   kaynak:"Encyclopaedia Britannica, 'Treaty of Paris (1763)' (taraflar, 10 Şubat 1763, hükümler, Hubertusburg bağlantısı, İngiliz kamuoyu) · TDV: ingiltere (İngiliz-Fransız rekabeti, Yedi Yıl Savaşı'ndaki kesin üstünlük, Bengal 1757, Pondichéry 1760, Kuzey Amerika kaleleri) · antlaşma metni: The Avalon Project, 'Treaty of Paris 1763' (çekildi; kart Britannica özetine dayanıyor)",
-  ic_not:"Britannica'nın bu sayfası curl ile 200 döndü ve okundu. Avalon metni 43.000 karakter; madde madde karşılaştırma bu turda YAPILMADI." },
+  ic_not:"Britannica'nın bu sayfası curl ile 200 döndü ve okundu. Avalon metni 43.000 karakter; madde madde karşılaştırma bu turda YAPILMADI. | K6 kısmî teyit (çift teyit DEĞİL): Definitive Treaty of Peace, Paris 10 Şubat 1763 (Avalon Project dökümü, Jenkinson neşri) — md. IV Kanada ve Cape Breton, md. VII Mississippi sınırı ve New Orleans Fransa'da, md. VIII Guadeloupe Marie-Galante Désirade Martinique Belle-Île iade, md. IX Grenada, St Vincent, Dominica, Tobago İngiltere, St Lucia Fransa, md. X Gorée iade, md. XIV Hanover boşaltma, md. XIX Havana İspanya'ya, md. XX Florida İngiltere'ye. FARK: kart Manila ve Louisiana'yı bu antlaşmaya bağlar; Paris metninde ikisi geçmez (Louisiana: Fontainebleau 3 Kasım 1762)." },
 
 // ── 1783 PARİS / VERSAY BARIŞI ─────────────────────────────────────────────
 { id:"antlasma5-paris-1783", tur:"sebep-sonuc",
@@ -137,7 +137,7 @@ window.EKOKUMA_ANTLASMA5 = [
   zincir:[],
   olay:["1783-09-03|Paris"],
   kaynak:"Office of the Historian (ABD Dışişleri Bakanlığı), 'Treaty of Paris, 1783' (Franklin'in tutumu, heyet, 27 Eylül 1782, 30 Kasım 1782 ön maddeleri ve içerikleri, Vergennes, 20 Ocak 1783, 3 Eylül 1783, West tablosu) · 1911 Encyclopædia Britannica, 'American War of Independence' (Yorktown, deniz savaşının yayılması, tahliye günleri; Wikisource neşri) · TDV: ingiltere · antlaşma metni: The Avalon Project, 'Treaty of Paris 1783' (çekildi)",
-  ic_not:"OKUR METNİNDEN TAŞINDI: Britanya'nın Fransa ve İspanya ile aynı gün yaptığı barışların toprak maddeleri bu turda OKUNMADI.. Çekirdekte üç kopya (kronoloji_fransa/ingiltere/ispanya) aynı günde; ispanya kopyası 'Paris/Versailles Antlaşması' diyor. Britanya'nın Fransa ve İspanya ile barışlarının imza yeri ve maddeleri bu turda kaynaktan OKUNMADI; kart bu ayrıntıya girmedi." },
+  ic_not:"OKUR METNİNDEN TAŞINDI: Britanya'nın Fransa ve İspanya ile aynı gün yaptığı barışların toprak maddeleri bu turda OKUNMADI.. Çekirdekte üç kopya (kronoloji_fransa/ingiltere/ispanya) aynı günde; ispanya kopyası 'Paris/Versailles Antlaşması' diyor. Britanya'nın Fransa ve İspanya ile barışlarının imza yeri ve maddeleri bu turda kaynaktan OKUNMADI; kart bu ayrıntıya girmedi. | K6 kısmî teyit (çift teyit DEĞİL): Office of the Historian (kart kaynağı) + antlaşma metni (Avalon Project/Yale, birincil belge neşri; Done at Paris, 3 Eylül 1783; Md.1 bağımsızlık, 2 sınırlar, 3 balıkçılık, 4 borçlar, 5-6 sadıkların mülkü, 7 çekilme) — kesin barış günü ve hükümler uyuşuyor; FARK: sebep/süreç iddiaları (1778 ittifakı, 27 Eylül 1782, 20 Ocak 1783, West tablosu) bağımsız akademik kaynakla teyit EDİLMEDİ." },
 
 // ── 1802 AMİENS BARIŞI ─────────────────────────────────────────────────────
 { id:"antlasma5-amiens-1802", tur:"sebep-sonuc",
@@ -160,7 +160,7 @@ window.EKOKUMA_ANTLASMA5 = [
   zincir:[],
   olay:["1802-03-25|Amiens"],
   kaynak:"1911 Encyclopædia Britannica, 'Napoleon I.' (barış arayışının sebepleri, Pitt'in istifası, 1 Ekim 1801 Londra ön şartları, Amiens hükümlerinin özeti, değerlendirme, barışın bozulması ve Malta meselesi; kaynakçası: H. M. Bowman, Preliminary Stages of the Peace of Amiens, 1900) · 1911 Encyclopædia Britannica, 'Amiens' (antlaşmanın taraflarının ve imza yerinin belirtilmesi) — Wikisource neşri, kamu malı",
-  ic_not:"🔴 GÜN FARKI, aynı eser içinde: 'Amiens' maddesi 25 Mart 1802 (belediye binasında imza), 'Napoleon I.' maddesi iki yerde 27 Mart 1802. Çekirdek madde 1802-03-25. Kartın sonuc.t'si bu yüzden ay hassasiyetinde. Savaşın yeniden başlama tarihi ('Mayıs 1803') kaynakta 'the rupture' diye 7 Mayıs önerisinden sonra anlatılıyor; gün verilmedi." },
+  ic_not:"🔴 GÜN FARKI, aynı eser içinde: 'Amiens' maddesi 25 Mart 1802 (belediye binasında imza), 'Napoleon I.' maddesi iki yerde 27 Mart 1802. Çekirdek madde 1802-03-25. Kartın sonuc.t'si bu yüzden ay hassasiyetinde. Savaşın yeniden başlama tarihi ('Mayıs 1803') kaynakta 'the rupture' diye 7 Mayıs önerisinden sonra anlatılıyor; gün verilmedi. | K6 kısmî teyit (çift teyit DEĞİL): Definitive Treaty of Peace, Amiens (Wikisource dökümü, 1802 resmî İngilizce metin) — Done at Amiens 4 Germinal yıl 10 (25 Mart 1802): Bonaparte, Cornwallis, Azara, Schimmelpenninck; md. III-VI Trinidad ve Seylan İngiltere'de, Ümit Burnu Batavya'da; md. VIII Porte bütünlüğü; md. IX Yedi Ada; md. X Malta; md. XI Napoli ve Papalık boşaltma; md. XVIII Nassau. Gün: 25 Mart doğrulandı, 27 Mart (Napoleon I maddesi) yanlış. OKUNMADI: Taranto, Elba, Mayıs 1803 savaşı için akademik kaynak." },
 
 // ── 1904 ENTENTE CORDIALE ──────────────────────────────────────────────────
 { id:"antlasma5-entente-cordiale-1904", tur:"sebep-sonuc",
