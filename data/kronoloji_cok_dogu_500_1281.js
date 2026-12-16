@@ -17731,7 +17731,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Simon Martin & Nikolai Grube, Chronicle of the Maya Kings and Queens, 2. bsk., Thames & Hudson, Londra 2008 (archive.org: chronicle-2008-martin-grube-ocr, OCR tam metin okundu; alıntılar OCR metninde birebir sınandı), «Yaxchilan»: \"Bonampak and, in 537, the Snake kingdom\"",
   "gun": "537 (M&G; gün verilmedi)",
   "kesinlik": "yil",
-  "ic_not": "Bu, Kaanul'un (Yılan krallığı) M&G'de okunan en eski tarihli dış kaydıdır (Dzibanché 'Captive stairway' tarihleri belirsiz, 5. yy'a inebilir)."
+  "ic_not": "Bu, Kaanul'un (Yılan krallığı) M&G'de okunan en eski tarihli dış kaydıdır (Dzibanché 'Captive stairway' tarihleri belirsiz, 5. yy'a inebilir). || 16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit (yıl 537, Kaan/Yılan hanedanı kralı Tuun K'ab Hix'in Yaxchilán'da anılması): M&G 2008 + Martin 2024. Uyarı: Martin 2024 olayı 'anılma/mention' olarak verir; 'K'inich Tatbu Skull II tutsak ediyor' ifadesi M&G'ye dayanır, Martin 2024'te bu ayrıntı okunmadı. Konvansiyon: yıl hassasiyeti, Maya gün dönüşümü gerekmez. [k2: Martin S. 2024, \"In search of the serpent kings: From Dzibanche to Calakmul\", Ancient Mesoamerica 35:822-838, doi:10.1017/S095653612200030X (açık metin okundu): \"Tuun K'ab Hix is mentioned on monuments at Yaxchilan in A.D. 537\" ve Naranjo 546]"
  },
  { "kimlik":"m-002325", "odak_yer":["Yaxchilán"], 
   "onem": 3,
@@ -17774,7 +17774,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Simon Martin & Nikolai Grube, Chronicle of the Maya Kings and Queens, 2. bsk., Thames & Hudson, Londra 2008 (archive.org: chronicle-2008-martin-grube-ocr, OCR tam metin okundu; alıntılar OCR metninde birebir sınandı), «Yaxchilan»: \"Stela 8 records the capture of one of Itzamnaaj Bahlam's lieutenants, a sajal, in 726\" … \"The 726 defeat by Piedras Negras is, unsurprisingly, omitted\"",
   "gun": "726 (M&G; gün verilmedi)",
   "kesinlik": "yil",
-  "ic_not": "Vikipedi 'Piedras Negras (Maya site)' aynı olayı '727' (Sharer & Traxler 2006) verir; M&G 726 → M&G esas."
+  "ic_not": "Vikipedi 'Piedras Negras (Maya site)' aynı olayı '727' (Sharer & Traxler 2006) verir; M&G 726 → M&G esas. || 16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: M&G 726 ↔ Sharer & Traxler 2006 (The Ancient Maya, 6. bsk., Stanford UP) 727. Üçüncü bağımsız akademik kaynak bulunamadı/okunmadı. Mevcut karar M&G esas; hakemli karar kuralı iki bağımsız akademik kaynağı gerektirir: şimdilik teyit çıkmadı, M&G kalır. [k2: Sharer & Traxler 2006 (atlas ic_not'ta anılıyor, açılmadı) 727 verir]"
  },
  { "kimlik":"m-001622", "odak_yer":["Teotihuacan"], 
   "onem": 2,
@@ -17818,7 +17818,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "14 Kasım 603 (M&G kenar yazısı)",
   "kesinlik": "gun",
   "ic_not_takvim": "ic_not_takvim: M&G'nin verdiği gün olduğu gibi yazıldı (Uzun Sayım → Jülyen, GMT korelasyonu 584285 ile uyumlu: 9.4.11.8.16 = 11 Şubat 526, 8.19.10.11.0 = 8 Eylül 426 elle hesapla sınandı; 584283 ile 2 gün önce); Gregoryen'e çevrilmedi. 9.8.10.6.16 → GMT 584283 ile 12 Kasım 603; M&G (584285) ile 14 Kasım — tutarlı.",
-  "ic_not": "Kenar çizelgenin uzun sayımı OCR'da '8.8.10.6.16' çıktı (9.8.10.6.16 olmalı; hesapla sınandı)."
+  "ic_not": "Kenar çizelgenin uzun sayımı OCR'da '8.8.10.6.16' çıktı (9.8.10.6.16 olmalı; hesapla sınandı). || 16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: 9.8.10.6.16 → GMT 584283 ile 12 Kasım 603 Jülyen; 584285 ile 14 Kasım 603 Jülyen. Atlas 14 Kasım M&G'nin günüdür = Thompson 584285 Jülyen; GMT 584283 beyanı bu maddeyle uyumsuzdur. Tek kaynak. [k2: ikinci bağımsız akademik kaynak okunmadı (arama Vikipedi türevi verdi)] ÖNERİ (uygulanmadı, karar KASA/Emre): ic_not beyan: '14 Kasım 603 = 584285 Jülyen (GMT 584283 ile 12 Kasım)'; gün değişmez"
  },
  { "kimlik":"m-002357", "odak_yer":["Dzibanché"], 
   "onem": 2,
@@ -17927,7 +17927,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Simon Martin & Nikolai Grube, Chronicle of the Maya Kings and Queens, 2. bsk., Thames & Hudson, Londra 2008 (archive.org: chronicle-2008-martin-grube-ocr, OCR tam metin okundu; alıntılar OCR metninde birebir sınandı), «Copan»: \"In April 738 he was seized by his vassal\" | Simon Martin & Nikolai Grube, Chronicle of the Maya Kings and Queens, 2. bsk., Thames & Hudson, Londra 2008 (archive.org: chronicle-2008-martin-grube-ocr, OCR tam metin okundu; alıntılar OCR metninde birebir sınandı), «Quirigua»: \"his lord Waxaklajuun Ub'aah K'awiil and decapitating\" … \"the 17-year silence\"",
   "ic_not_ham_gun":"Nisan 738 (M&G; gün okunmadı)", "gun": "Nisan 738 (günü bilinmiyor)",
   "kesinlik": "yil",
-  "ic_not": "Atlasın mevcut Copán kaydı 0738-05-03 (idam günü, Vikipedi/Looper); Vikipedi 'Quiriguá' yakalanma günü 27 Nisan 738 (Looper 2003 s.78; açılmadı). M&G yalnız 'April 738' — yıl hassasiyeti. Quiriguá yerleşiminin sahibi bu olayda DEĞİŞMEZ (zaten kendi kralı vardı; Copán'a tâbi müşteri, bkz. künye ic_not) — haritada toprak devri yok."
+  "ic_not": "Atlasın mevcut Copán kaydı 0738-05-03 (idam günü, Vikipedi/Looper); Vikipedi 'Quiriguá' yakalanma günü 27 Nisan 738 (Looper 2003 s.78; açılmadı). M&G yalnız 'April 738' — yıl hassasiyeti. Quiriguá yerleşiminin sahibi bu olayda DEĞİŞMEZ (zaten kendi kralı vardı; Copán'a tâbi müşteri, bkz. künye ic_not) — haritada toprak devri yok. || 16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: Yakalanma 'Nisan 738' (M&G). Atlasın Copán 0738-05-03 kaydı 9.15.6.14.6 idam gününe karşılık: 584285 ile 3 Mayıs 738 GREGORYEN (Jülyen 29 Nisan); GMT 584283 ile 1 Mayıs Gregoryen / 27 Nisan Jülyen. Atlasın 1582 öncesi 'Jülyen günü yaz' kuralıyla uyumsuz: Gregoryen yazılmış. Vikipedi'nin 27 Nisan'ı (yakalanma) ise 584283 Jülyen değeridir. Bu yüzden iki kayıt arası fark konvansiyondur, gerçek çelişki değil. [k2: ikinci akademik kaynak okunmadı; arama yalnız Vikipedi/Brewminate türevleri verdi (Looper 2003 açılmadı)] ÖNERİ (uygulanmadı, karar KASA/Emre): Copán 0738-05-03 kaydı: gün Jülyen karşılığıyla değişmeli mi? eski: 0738-05-03 (Gregoryen, 584285) → yeni: 0738-04-29 (Jülyen, 584285) ya da 0738-04-27 (GMT 584283 Jülyen); karar KASA/Emre'de, bu madde yıl hassasiyetinde kalır"
  },
  { "kimlik":"m-002786", "odak_yer":["Quiriguá"], 
   "onem": 2,
@@ -17971,7 +17971,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Simon Martin & Nikolai Grube, Chronicle of the Maya Kings and Queens, 2. bsk., Thames & Hudson, Londra 2008 (archive.org: chronicle-2008-martin-grube-ocr, OCR tam metin okundu; alıntılar OCR metninde birebir sınandı), «Calakmul»: \"attacks against Palenque in 599\" … \"(pp. 159-61)\"",
   "ic_not_ham_gun":"Nisan 611 (M&G; gün okunmadı)", "gun": "Nisan 611 (günü bilinmiyor)",
   "kesinlik": "yil",
-  "ic_not": "OCR'da kenar çizelgesi metne girmiş; '599' ve '611 (pp. 159-61)' ayrı parçalar halinde birebir okundu. Atlas Palenque'nin 0599-04-21 maddesi var (Vikipedi, ikincil); 611 saldırısı atlasta yok."
+  "ic_not": "OCR'da kenar çizelgesi metne girmiş; '599' ve '611 (pp. 159-61)' ayrı parçalar halinde birebir okundu. Atlas Palenque'nin 0599-04-21 maddesi var (Vikipedi, ikincil); 611 saldırısı atlasta yok. || 16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit (yıl 611): M&G 2008 + Martin 2024. 'Nisan 611' ayı M&G'dendir; Martin 2024'te ay okunmadı. Dikkat: Martin 2024'e göre Scroll Serpent döneminde Kaanul başkenti Dzibanché'dir (Calakmul değil); madde 'Kaanul kralı' diyor, doğrudur ama 'Calakmul kralı' diye okunmamalı. Yıl 01-01 hassasiyeti uygun. [k2: Martin 2024, Ancient Mesoamerica 35:822-838: Scroll Serpent (579, 593, 611); \"ch'ahkaj attack against its capital of lakamha' in 611\" (Palenque, Temple of Inscriptions East Panel; Martin 1997, 2000)]"
  },
  { "kimlik":"m-002108", "odak_yer":["Calakmul"], 
   "onem": 3,
@@ -17992,7 +17992,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Simon Martin & Nikolai Grube, Chronicle of the Maya Kings and Queens, 2. bsk., Thames & Hudson, Londra 2008 (archive.org: chronicle-2008-martin-grube-ocr, OCR tam metin okundu; alıntılar OCR metninde birebir sınandı), «Calakmul»: \"The first foreign references to Calakmul\" … \"to the city and some special reconstitution of the kingdom may have\" … \"taken place at this time\" … \"Classic king Yuknoom Ch'een on his accession in 636\" | Velásquez García & Balanzario Granados, Ancient Mesoamerica 2024, s.1-16 (atıf; Vikipedi 'Kaan kingdom' aracılığıyla: 'başkent 636'da Calakmul'a taşındı'; AÇILMADI)",
   "gun": "636 (yıl; M&G ve ikincil)",
   "kesinlik": "yil",
-  "ic_not": "BEYANLI YAKLAŞIKLIK: 'Calakmul'a taşınma' M&G'de açık bir cümle değildir (M&G: Calakmul 435-514 anıtlarında Yarasa amblemli başka bir hanedan, 'Calakmul did not host the ruling dynasty at this time'); 636 yılı Yuknoom Ch'een II'nin tahta çıkışıdır (M&G) ve Vikipedi/Velásquez-Balanzario 2024 yeniden konumlandırmayı 636'ya koyar. Calakmul yerleşiminin sahip devri bu gün-yıl ile sınırlanmıştır."
+  "ic_not": "BEYANLI YAKLAŞIKLIK: 'Calakmul'a taşınma' M&G'de açık bir cümle değildir (M&G: Calakmul 435-514 anıtlarında Yarasa amblemli başka bir hanedan, 'Calakmul did not host the ruling dynasty at this time'); 636 yılı Yuknoom Ch'een II'nin tahta çıkışıdır (M&G) ve Vikipedi/Velásquez-Balanzario 2024 yeniden konumlandırmayı 636'ya koyar. Calakmul yerleşiminin sahip devri bu gün-yıl ile sınırlanmıştır. || 16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit: M&G 2008 + Martin 2024 (yıl 635-636). Madde 'yaklaşık bilgi' beyanlı; 636 tahta çıkış yılıdır, yer değişimi için 635 kaj (La Corona) da anılır. Ardıl: Martin 2024 'serpent kings Calakmul'da ~115 yıl' der. Konvansiyon: yıl hassasiyeti. Öneri uygulanmaz, mevcut beyan yeterli; isteğe bağlı ic_not'a '635 La Corona Element 33 kaj' eklenebilir. [k2: Martin 2024, Ancient Mesoamerica 35:822-838: başkent 7. yy'da Dzibanché'den Calakmul'a geçer; La Corona Element 33 kaanul \"kaj (re)settling\" A.D. 635; Yuknoom Ch'een II 636 tahta çıkışı, 58 gün önce Caracol merdiveninde kayıtlı savaş] ÖNERİ (uygulanmadı, karar KASA/Emre): ic_not eki (isteğe bağlı): \"La Corona El. 33: kaanul kaj 635 (Martin 2024)\""
  },
  { "kimlik":"m-002354", "odak_yer":["Dzibanché"], 
   "onem": 3,
@@ -18014,7 +18014,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Simon Martin & Nikolai Grube, Chronicle of the Maya Kings and Queens, 2. bsk., Thames & Hudson, Londra 2008 (archive.org: chronicle-2008-martin-grube-ocr, OCR tam metin okundu; alıntılar OCR metninde birebir sınandı), «Calakmul»: \"Yich'aak K'ahk's formal enthronement in 686 was duly recorded by\" … \"probably early in 686\"",
   "ic_not_ham_gun":"686 (M&G; gün okunmadı)", "gun": "686 (yalnız yıl biliniyor)",
   "kesinlik": "yil",
-  "ic_not": "OCR'da 'El Perú' devamı okunamayacak biçimde bozuk; cümlenin 'recorded by both El Perú and Dos Pilas' kısmı birebir okunmadı (yukarıdaki alıntı kesildi)."
+  "ic_not": "OCR'da 'El Perú' devamı okunamayacak biçimde bozuk; cümlenin 'recorded by both El Perú and Dos Pilas' kısmı birebir okunmadı (yukarıdaki alıntı kesildi). || 16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit (yıl 686, ±1): M&G 2008 + Martin 2024 (Ch'een II ölümü 685 ya da 686; Yich'aak K'ahk' resmi tahta çıkışı M&G 686). Yıl hassasiyeti, belirsizlik 685/686 ic_not'ta beyan edilmeli. [k2: Martin 2024: \"Yuknoom Ch'een II's 50-year reign came to an end ... in either 685 or 686\"; ardıl Yich'aak K'ahk' (Chiiknahb'da tahta çıkış)] ÖNERİ (uygulanmadı, karar KASA/Emre): ic_not eki: \"ölüm 685 ya da 686 (Martin 2024)\""
  },
  { "kimlik":"m-001257", "odak_yer":["Tikal"], 
   "onem": 3,
@@ -18035,7 +18035,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Simon Martin & Nikolai Grube, Chronicle of the Maya Kings and Queens, 2. bsk., Thames & Hudson, Londra 2008 (archive.org: chronicle-2008-martin-grube-ocr, OCR tam metin okundu; alıntılar OCR metninde birebir sınandı), «Tikal»: \"the first contemporary date, on Stela 29, does not appear until 292\" … \"This monument provides our first sight of a Tikal ajaw\"",
   "gun": "292 (8.12.14.8.15; M&G)",
   "kesinlik": "yil",
-  "ic_not": "8.12.14.8.15 → GMT 584283 ile 6 Temmuz 292 (Jülyen, elle hesapla); başka kaynaklar korelasyona göre 8/9 Temmuz verir (Cambridge 9 Temmuz Gregoryen); M&G günü vermez → yıl hassasiyeti."
+  "ic_not": "8.12.14.8.15 → GMT 584283 ile 6 Temmuz 292 (Jülyen, elle hesapla); başka kaynaklar korelasyona göre 8/9 Temmuz verir (Cambridge 9 Temmuz Gregoryen); M&G günü vermez → yıl hassasiyeti. || 16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit: Martin & Grube 2008 + Cambridge Core makalesi (yıl 292, Stela 29, 8.12.14.8.15). Maya konvansiyonu: GMT 584283 (Jülyen) esas alındı; hesap: Uzun Sayım→JDN→Jülyen; kaynakların günleri 584285 (Thompson) ve/veya Gregoryen olabilir, 584283↔584285 arası 2 gün fark vardır. Hesap: 8.12.14.8.15 = 6 Temmuz 292 (GMT 584283; bu yıllarda Jülyen=Gregoryen), 8 Temmuz (584285); Cambridge 9 Temmuz yazar (korelasyon/okuma farkı, 3 gün). Yıl hassasiyeti doğrudur, 01-01 uygun; gün yazılmamalı. Korelasyon kaynağın açık belirtimi olmadığı için Cambridge sayfası künyesi tamamlanmalıdır. [k2: Cambridge Core makale (Tikal Stela 29, 8.12.14.8.15, \"earliest securely identified Long Count in the central Maya Lowlands\", 9 Temmuz 292): https://www.cambridge.org/core/product/CE9899861546A50ACE1819A6796D8694 (başlık/yazar künyesi sayfadan okunamadı); ayrıca Satterthwaite 1960, Penn Museum Expedition (penn.museum/sites/expedition/maya-long-count-numbers/) aynı tarihi 292 verir]"
  },
  { "kimlik":"m-001462", "odak_yer":["Palenque"], 
   "onem": 3,
@@ -18057,7 +18057,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "10 Mart 431 (M&G kenar yazısı: OCR '10 Mach 431')",
   "kesinlik": "gun",
   "ic_not_takvim": "ic_not_takvim: M&G'nin verdiği gün olduğu gibi yazıldı (Uzun Sayım → Jülyen, GMT korelasyonu 584285 ile uyumlu: 9.4.11.8.16 = 11 Şubat 526, 8.19.10.11.0 = 8 Eylül 426 elle hesapla sınandı; 584283 ile 2 gün önce); Gregoryen'e çevrilmedi.",
-  "ic_not": "Gün OCR'da '10 Mach 431' (Mart) okundu, Uzun Sayımı okunamadı → elle sınanamadı; yıl 431 ve '431-435' birebir okundu. Atlas devletler.js palenque-baak f=0431-01-01 (künyede 10 Mart notu var, dayanak değil)."
+  "ic_not": "Gün OCR'da '10 Mach 431' (Mart) okundu, Uzun Sayımı okunamadı → elle sınanamadı; yıl 431 ve '431-435' birebir okundu. Atlas devletler.js palenque-baak f=0431-01-01 (künyede 10 Mart notu var, dayanak değil). || 16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: Olay yılı (431) iki kaynakta aynı. Gün çelişkisi KONVANSİYONDAN: 8.19.15.3.4 → GMT 584283 ile 8 Mart 431 Jülyen (9 Mart Gregoryen); 584285 (Thompson) ile 10 Mart 431 Jülyen. Atlas 0431-03-10 = 584285 Jülyen; 'GMT 584283' beyanıyla uyumsuz. M&G ve Mesoweb'in 10 Mart'ı Thompson korelasyonuyla Jülyen çıkar. Mesoweb PDF hakemli değil; ikinci akademik kaynak (hakemli) okunmadı. [k2: Mesoweb, Palenque Rulers listesi (https://www.mesoweb.org/palenque/resources/rulers/PalenqueRulers-05.pdf): K'uk' Bahlam I, 8.19.15.3.4 1 K'an 2 K'ayab, 10 Mart 431; yazar/hakem durumu okunmadı (hakemli dergi değil)] ÖNERİ (uygulanmadı, karar KASA/Emre): alan: ic_not (beyan): eski→yeni: '10 Mart 431 (584285 Jülyen; GMT 584283 ile 8 Mart)' ekle; gün değişmez (kaynak günü 1582 öncesi kuralı); gerekçe: konvansiyon farkı 2 gün, gerçek uyumsuzluk beyansızlığı"
  },
  { "kimlik":"m-002828", "odak_yer":["Huari (Wari) arkeolojik alanı"], 
   "t": "0800-01-01",
@@ -18209,7 +18209,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "guven": "belirsiz",
    "tur": "donem-toplami"
   },
-  "ic_not": "donem-toplami: ORTA NOKTA ALINMADI, t = en eski uc. Atlas kunyesi f=0700 (Hirth 1984/1995, Epiklasik 700-900; kunye kaynagi, acilmadi) <-> UNESCO 650: CELISKI beyan; UNESCO 'donem' der, sehrin kendi kurulusu degil."
+  "ic_not": "donem-toplami: ORTA NOKTA ALINMADI, t = en eski uc. Atlas kunyesi f=0700 (Hirth 1984/1995, Epiklasik 700-900; kunye kaynagi, acilmadi) <-> UNESCO 650: CELISKI beyan; UNESCO 'donem' der, sehrin kendi kurulusu degil. || 16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit (650 alt uç): UNESCO + Nagao (yazar adı/yılı tam okunmadı; Estudios Indiana 13). Dönem toplamı beyanı doğru; INAH 650/700-900/1000 verir, künyedeki 700 ile 650 arası fark kaynakların alt uç farkıdır (Hirth 700-950 dönemleme). Orta nokta alınmamış, t=en eski uç beyanlı. [k2: Nagao, \"Xochicalco ...\" Estudios Indiana 13 / Ibero-Amerikanisches Institut Berlin (https://publications.iai.spk-berlin.de/servlets/MCRFileNodeServlet/iai_derivate_00000024/EI-13_Nagao.pdf): \"Epiclassic (AD 650-900) city of Xochicalco\"; ayrıca INAH Arqueología Mexicana makalesi: yerleşim ~400 yıl (650/700-900/1000) (revistas.inah.gob.mx, açıldı özetten)]"
  },
  { "kimlik":"m-002829", "odak_yer":["El Tajín"], 
   "t": "0800-01-01",
@@ -18404,7 +18404,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "9.9.0.0.0, 3 Ajaw 2 Sotz' (May 12, 613)",
   "kesinlik": "gun",
   "yer": "Cobá",
-  "ic_not": "D2S-ACIK-1114: olay niteliği kaynakta yalnız yazıt tarihi (monument date); hükümdar adı okunmadı. Cobá'nın 613 öncesi siyasi durumu bu işte okunmadı.",
+  "ic_not": "D2S-ACIK-1114: olay niteliği kaynakta yalnız yazıt tarihi (monument date); hükümdar adı okunmadı. Cobá'nın 613 öncesi siyasi durumu bu işte okunmadı. || 16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: Gronemeyer'in 'May 12, 613' günü 584285 + Gregoryen takvimdir (9.9.0.0.0: GMT 584283 ile 7 Mayıs 613 Jülyen / 10 Mayıs Gregoryen; 584285 ile 9 Mayıs Jülyen / 12 Mayıs Gregoryen). Atlas 0613-05-12 Gregoryen 584285 gününü Jülyen kuralı yerine yazmış. Wayeb Notes hakemli dergi değildir (Wayeb derneği yayını). [k2: ikinci bağımsız kaynak okunmadı] ÖNERİ (uygulanmadı, karar KASA/Emre): ic_not beyan: '12 Mayıs 613 Gregoryen, 584285; GMT 584283 Jülyen 7 Mayıs'; gün değişikliği kararı KASA/Emre'de (aynı durum m-002227, m-002330, m-002699, m-002774)",
   "ic_not_takvim": "Maya Uzun Sayim tarihi: kaynak Bati takvimi karsiligini ('May 12, 613' vb.) verir, hangi takvim (Julyen/Gregoryen) oldugunu belirtmez; kaynagin gunu aynen alindi, cevirisi yapilmadi."
  },
  { "kimlik":"m-002227", "odak_yer":["Cobá"],
@@ -18426,7 +18426,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "9.11.0.5.9, 4 Muluk 17 K'ayab (January 31, 653)",
   "kesinlik": "gun",
   "yer": "Cobá",
-  "ic_not": "Hukumdar adi/yukselis eylemi kaynakta okunmadi; yalniz Initial Series tarihi.",
+  "ic_not": "Hukumdar adi/yukselis eylemi kaynakta okunmadi; yalniz Initial Series tarihi. || 16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: 9.11.0.5.9: kaynak '31 Ocak 653' (584285 Gregoryen); GMT 584283 Jülyen 26 Ocak 653; 584285 Jülyen 28 Ocak. Atlas Gregoryen yazmış; Jülyen kuralıyla çelişir. [k2: okunmadı] ÖNERİ (uygulanmadı, karar KASA/Emre): m-001924 ile aynı beyan",
   "ic_not_takvim": "Maya Uzun Sayim tarihi: kaynak Bati takvimi karsiligini ('May 12, 613' vb.) verir, hangi takvim (Julyen/Gregoryen) oldugunu belirtmez; kaynagin gunu aynen alindi, cevirisi yapilmadi."
  },
  { "kimlik":"m-002330", "odak_yer":["Cobá"], 
@@ -18448,7 +18448,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "9.12.10.5.12, 4 Eb 10 Yax (August 30, 682)",
   "kesinlik": "gun",
   "yer": "Cobá",
-  "ic_not": "Olayin niteligi kaynakta belirsiz ('might then describe an important event'); yalniz tarih alindi.",
+  "ic_not": "Olayin niteligi kaynakta belirsiz ('might then describe an important event'); yalniz tarih alindi. || 16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: 9.12.10.5.12: kaynak '30 Ağustos 682' (584285 Gregoryen); GMT 584283 Jülyen 25 Ağustos 682. [k2: okunmadı] ÖNERİ (uygulanmadı, karar KASA/Emre): m-001924 ile aynı beyan",
   "ic_not_takvim": "Maya Uzun Sayim tarihi: kaynak Bati takvimi karsiligini ('May 12, 613' vb.) verir, hangi takvim (Julyen/Gregoryen) oldugunu belirtmez; kaynagin gunu aynen alindi, cevirisi yapilmadi."
  },
  { "kimlik":"m-002699", "odak_yer":["Cobá"], 
@@ -18470,7 +18470,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "9.16.7.2.8, 9 Lamat 6 Xul (May 20, 758)",
   "kesinlik": "gun",
   "yer": "Cobá",
-  "ic_not": "GRONEMEYER'IN KENDI OKUMASI (Thompson'un 3 secenegi arasindan); okuma tartismali olabilir; olay niteligi belirsiz.",
+  "ic_not": "GRONEMEYER'IN KENDI OKUMASI (Thompson'un 3 secenegi arasindan); okuma tartismali olabilir; olay niteligi belirsiz. || 16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: 9.16.7.2.8: kaynak '20 Mayıs 758' (584285 Gregoryen); GMT 584283 Jülyen 14 Mayıs 758. Gronemeyer'in kendi okuması (Thompson'ın 3 seçeneğinden); tartışmalı. [k2: okunmadı] ÖNERİ (uygulanmadı, karar KASA/Emre): m-001924 ile aynı beyan",
   "ic_not_takvim": "Maya Uzun Sayim tarihi: kaynak Bati takvimi karsiligini ('May 12, 613' vb.) verir, hangi takvim (Julyen/Gregoryen) oldugunu belirtmez; kaynagin gunu aynen alindi, cevirisi yapilmadi."
  },
  { "kimlik":"m-002774",
@@ -18495,7 +18495,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "9.17.10.0.0, 12 Ajaw 8 Pax (December 2, 780)",
   "kesinlik": "gun",
   "yer": "Cobá",
-  "ic_not": "D2S-ACIK-1114: olay niteliği kaynakta yalnız yazıt tarihi (monument date: k'atun sonu); Kaynak 780'in Cobá krallığının sonu olduğunu söylemez; atlas künye ucu bu yazıt tarihine bağlanmıştır. Cobá'nın 780 sonrası siyasi durumu okunmadı.",
+  "ic_not": "D2S-ACIK-1114: olay niteliği kaynakta yalnız yazıt tarihi (monument date: k'atun sonu); Kaynak 780'in Cobá krallığının sonu olduğunu söylemez; atlas künye ucu bu yazıt tarihine bağlanmıştır. Cobá'nın 780 sonrası siyasi durumu okunmadı. || 16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: 9.17.10.0.0: kaynak '2 Aralık 780' (584285 Gregoryen); GMT 584283 Jülyen 26 Kasım 780. K'atun sonu; olay niteliği yazıt tarihidir. [k2: okunmadı] ÖNERİ (uygulanmadı, karar KASA/Emre): m-001924 ile aynı beyan",
   "ic_not_takvim": "Maya Uzun Sayim tarihi: kaynak Bati takvimi karsiligini ('December 2, 780') verir, hangi takvim (Julyen/Gregoryen) oldugunu belirtmez; kaynagin gunu aynen alindi, cevirisi yapilmadi."
  },
  { "kimlik":"m-003733", "odak_yer":["Tula (Tollan)"], 
@@ -18516,7 +18516,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Richard A. Diehl, «Toltecs», Encyclopedia of Latin American History and Culture (encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/toltecs; sayfa okundu): \"Toltecs, a people who dominated central Mexico in the years 950–1150/1200 ce and exerted influence over much of the territory of modern Mexico and Central America.\" | Richard A. Diehl, «Toltecs», Encyclopedia of Latin American History and Culture (encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/toltecs; sayfa okundu): \"The evidence suggests the existence of a Toltec empire, but its extent and duration are unknown.\"",
   "gun": "950–1150/1200 (Diehl; başlangıç ucu yazıldı)",
   "kesinlik": "onyil",
-  "ic_not": "Aynı yazarın «Tula» maddesi Erken Postklasik'i 900–1250 verir; atlas künyesi 900–1150. 950 yalnız bu kaynağın 'hâkimiyet' başlangıcıdır, polity kuruluş günü değil. İmparatorluğun kapsamı ve süresi kaynakta 'bilinmiyor'."
+  "ic_not": "Aynı yazarın «Tula» maddesi Erken Postklasik'i 900–1250 verir; atlas künyesi 900–1150. 950 yalnız bu kaynağın 'hâkimiyet' başlangıcıdır, polity kuruluş günü değil. İmparatorluğun kapsamı ve süresi kaynakta 'bilinmiyor'. || 16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit (kısmi): Diehl 950-1150/1200 + Healan vd. 2021 (Tollan evresi ~900'den 1150'ye). 950 'hâkimiyet' başlangıcıdır; Healan vd. Tula Erken Tollan'ı 9. yy sonu/10. yy başına koyar. Künye 900-1150 ile uyumlu. Yıl değil onyıl hassasiyeti uygun. [k2: Healan, Cobean & Bowsher 2021, \"Revised chronology and settlement history of Tula and the Tula region\", Ancient Mesoamerica 32:165-186, doi:10.1017/S095653612000022X (açık metin okundu): Tollan evresi ~a.d. 900-1200/1250 (Cobean), Tollan sonu a.d. 1150; Terminal Corral/Tollan başı ~868 medyan 14C]"
  },
  { "kimlik":"m-005144", "odak_yer":["Tula (Tollan)"], 
   "t": "1101-01-01",
@@ -18536,7 +18536,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Richard A. Diehl, «Toltecs», Encyclopedia of Latin American History and Culture (encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/toltecs; sayfa okundu): \"The recorded legends suggest that famine, perhaps triggered by decreasing rainfall, led to civil war and, ultimately, Tula's abandonment in the twelfth century.\" | Richard A. Diehl, «Tula», Encyclopedia of Latin American History and Culture (encyclopedia.com/places/latin-america-and-caribbean/mexican-political-geography/tula; sayfa okundu): \"The reasons for Tula's demise are not clear. Aztec legends attribute it to drought, famine, and civil unrest, but archaeologists have not been able to verify these accounts.\"",
   "gun": "12. yüzyıl (yüzyılın ilk yılı yazıldı)",
   "kesinlik": "yuzyil",
-  "ic_not": "Yüzyıl hassasiyeti: 1101-01-01 yalnız '12. yüzyıl' demektir. Nedenler efsane anlatılarına dayanır, arkeolojik olarak doğrulanmamıştır (kaynak kendisi söylüyor). Künyedeki 1150 sonu ile çelişmez (aynı yüzyıl)."
+  "ic_not": "Yüzyıl hassasiyeti: 1101-01-01 yalnız '12. yüzyıl' demektir. Nedenler efsane anlatılarına dayanır, arkeolojik olarak doğrulanmamıştır (kaynak kendisi söylüyor). Künyedeki 1150 sonu ile çelişmez (aynı yüzyıl). || 16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit: Diehl (12. yy terk) + Healan vd. 2021 (Tollan sonu ~1150). Kıtlık/iç savaş nedeni yalnızca efsane anlatısıdır; Healan vd. 'yakılma, terk, yeniden iskân' sırasının tek olay olmadığını belirtir. Yüzyıl hassasiyeti 1101-01-01 doğru, ama arkeolojik tarih ~1150 daha dar: ic_not'a '~1150 (Healan vd. 2021)' eklenebilir. [k2: Healan, Cobean & Bowsher 2021, Ancient Mesoamerica 32:165-186: \"estimated end date of a.d. 1150 for the Tollan phase\" (Cobean 1978; dendrokronoloji: 1149-1167 uzun kuraklık; arkeomanyetik yakılma 1140-1190); Tula Grande ve Tollan kenti Aztek II gelmeden önce terk edilmiş ve harabe] ÖNERİ (uygulanmadı, karar KASA/Emre): ic_not eki: Tollan sonu ~1150"
  },
  { "kimlik":"m-004549", "odak_yer":["Chichén Itzá","Mayapán"], 
   "t": "1050-01-01",
@@ -18566,7 +18566,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "tur": "kalibre-14C"
   },
   "ic_not_d": "ARALIK→ORTA NOKTA: kaynak 'demise of Chichen Itza between 1000 and 1100 cal. CE' der (oluş zamanı belirsizliği; güven düzeyi verilmedi: 'belirsiz'); orta nokta 1050-01-01 alındı. Aralığın ham 14C mi kalibre mi olduğu kaynakta 'cal. CE' ile kalibre.",
-  "ic_not": "Aynı makale Mayapán'ın hüküm sürdüğü aralığı başka yerde 'en az 1100–1450', başka yerde '1200–1450 cal. CE' verir (iç çelişki; künye f=1100 bu kaynağın 'at least 1100' ifadesine dayanır)."
+  "ic_not": "Aynı makale Mayapán'ın hüküm sürdüğü aralığı başka yerde 'en az 1100–1450', başka yerde '1200–1450 cal. CE' verir (iç çelişki; künye f=1100 bu kaynağın 'at least 1100' ifadesine dayanır). || 16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit (Chichén Itzá'nın düşüşü 11. yüzyılda/1000-1100 cal CE): Kennett vd. 2022 + Andrews vd. 2003. Mayapán'ın doğuş tarihi ayrıdır (bkz. m-005125, çelişki). Onyıl hassasiyeti 1050 orta nokta: aralık 1000-1100 'orta nokta' ic_not beyanlı olmalı. [k2: Andrews, Andrews & Robles Castellanos 2003, \"The Northern Maya Collapse and Its Aftermath\", Ancient Mesoamerica 14(1):151-156, doi:10.1017/S095653610314103X: \"the fall of Chichen Itza in the eleventh century\"]"
  },
  { "kimlik":"m-005125", "odak_yer":["Mayapán"], 
   "t": "1100-01-01",
@@ -18595,7 +18595,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "tur": "yerlesim-suresi"
   },
   "ic_not_d": "ARALIK→EN ESKİ UÇ: 1100–1450 aralığı sürenin kendisidir (yerlesim-suresi); orta nokta ALINMADI, t = en eski uç (1100-01-01). Güven düzeyi kaynakta verilmedi.",
-  "ic_not": "Aynı makale özet/giriş bölümünde 'Mayapan (1200–1450 calendar year [cal.] CE)' yazar; 1100 'en az' alt sınırdır. Süre aralığı olduğu için orta nokta alınmadı."
+  "ic_not": "Aynı makale özet/giriş bölümünde 'Mayapan (1200–1450 calendar year [cal.] CE)' yazar; 1100 'en az' alt sınırdır. Süre aralığı olduğu için orta nokta alınmadı. || 16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: KAYNAKLAR AYRIŞIYOR: Kennett 2022 'en az 1100-1450' ve özet kısmında '1200-1450'; Milbrath & Peraza Lope 2003 geleneksel 1263, ama 11. yy'a inen erken kuruluş; Peraza Lope vd. 2006 (radyokarbon) 12. yy kuruluş/olası 11. yy. Yani 1100 alt sınırı tek akademik teyit zincirinde (radyokarbon) desteklenir, geleneksel 1263 ile çelişir. Süre aralığı olduğu için t=alt sınır beyanı doğru. [k2: Milbrath & Peraza Lope 2003, \"Revisiting Mayapan: Mexico's last Maya capital\", Ancient Mesoamerica 14(1):1-46, doi:10.1017/S0956536103132178: geleneksel kuruluş 1263 (Katun 13 Ahau sonu); en erken kuruluş olayı (Katun 8 Ahau) 11. yy'a gidebilir; Peraza Lope vd. 2006, \"The chronology of Mayapan\", Ancient Mesoamerica 17 (özet: 12. yy, belki 11. yy)] ÖNERİ (uygulanmadı, karar KASA/Emre): ic_not: 'geleneksel 1263 (Milbrath & Peraza Lope 2003), radyokarbon 1100-1200 (Peraza Lope vd. 2006; Kennett vd. 2022) — çelişki beyanı' ekle; tarih değişmez"
  },
  { "kimlik":"m-003974",
   "t": "0982-01-01",
@@ -18912,7 +18912,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Arthur A. Joyce, «Mixtec Empire», Univ. of Colorado Boulder, 2016 (colorado.edu/rioverdearchaeology/.../joyce_2016a.pdf; pdftotext ile okundu): \"The codices suggest that the movement of Mixtecs into the lower Verde was related to the activities of Lord 8 Deer “Jaguar Claw,” who was born in 1063 CE in the highland town of Tilantongo\" | Arthur A. Joyce, «Mixtec Empire», Univ. of Colorado Boulder, 2016 (colorado.edu/rioverdearchaeology/.../joyce_2016a.pdf; pdftotext ile okundu): \"When he was 18, Lord 8 Deer left Tilantongo and set out for the Pacific coast with the specific goal of founding a kingdom.\"",
   "gun": "doğum 1063 + 18 yaş = 1081 (hesap; kaynak yıl vermiyor)",
   "kesinlik": "onyil",
-  "ic_not": "HESAPLANMIŞ TARİH: kaynak 1063 doğum yılını ve '18 yaşında ayrıldı'yı verir; 1081 bu toplamdır (kodeks yılı kaynak metinde yok). Arkeolojik kuruluş (≈1100) ile çelişki beyanı: kodeks 1081 ↔ arkeoloji 1100."
+  "ic_not": "HESAPLANMIŞ TARİH: kaynak 1063 doğum yılını ve '18 yaşında ayrıldı'yı verir; 1081 bu toplamdır (kodeks yılı kaynak metinde yok). Arkeolojik kuruluş (≈1100) ile çelişki beyanı: kodeks 1081 ↔ arkeoloji 1100. || 16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit (doğum 1063): Joyce 2016 + Pohl (FAMSI). 1081 = 1063+18 hesaplanmış tarihtir; kodekslerde kesin 1081 yoktur. Vikipedi Tututepec saltanatını 1084 verir: kullanılmaz. Kodeks-arkeoloji (1081↔~1100) çelişkisi mevcut ic_not'ta beyanlı. Yıl hassasiyeti onyıl uygun. [k2: Pohl, J. M. D., Mixtec Codices (FAMSI) https://www.famsi.org/research/pohl/jpcodices/pohlmixtec7.html: 8 Deer doğumu 1063, ölüm 1115 (Twelve Reed); Joyce & Workinger 2004, Latin American Antiquity (Tututepec, 8 Deer 1063 doğum) (özet okundu)]"
  },
  { "kimlik":"m-005146", "odak_yer":["Tututepec"], 
   "t": "1101-01-01",
