@@ -1,6 +1,11 @@
-# HAVVA raporu — 16.12.2026 03:05 — HAVVA koordinatör oturumu [881aef] (bağlam şişik; temiz oturum bekleniyor)
-## Yapılan: havva-almanya-ceviri-1215 @aaf50d998 · havva-gb-tur-1215 @7eb924510 (+harita-gbgeo-1215 @2069da50b birlikte) · harita-geri-d6-d7-1215 @3e04d3d85 · havva-teyit-1215 @0a5746798 (Japonya 7/7: 3 uyuşur, 4 kısmi) · hizli-yol-ac-havva-1216 @835a578c0 (991→13 aday; 1215b düştü, yayin_adayi değişmedi) · yedek-havva-1215/* 20 dal + yedek-havva-1216/atlas-main-kosu38. Hepsi origin'de, main'e push yok.
-## Yapılmakta: yok. Süreç 0, stash 0, kilit 0; worktree: ek-okuma-alman-1214, havva-teyit-1215, hizli-yol-1216 (hepsi itildi, commit'siz yalnız çözülmüş/indirilmiş yerel kopya).
-## Yapılacak (gece 19:00+ sırası): ① B-HAVVA-1215-13 teyit turu, kendi 17 dosya (Kore → sırayla; curl, DergiPark'ta dosya başı ≥30 sn ara; TDV/OUP/Cambridge yalnız Chrome) ② hızlı yol 1215f + 1215h(ispanya) + 7 tek-adaylı dosya örneklemi ③ B-HAVVA-1215-14 (1949 iki madde Türkçe düzelt + 29 dil). Mesaide yalnız ① hafif, CPU ≤%25. Ayrıntılı devir (yöntem, açık borç B-HAVVA-1215-5…-14): git show b5dbf630f:HAVVA.md (koordinasyon dalı).
-## Emre'den beklenen: temiz HAVVA oturumunu elle açmak (/devir makine HAVVA); eski HAVVA oturumlarını arşivlemek; Chrome'da iki tarayıcı bağlı (Windows+macOS), ilk Chrome adımında hangisi seçilecek.
-## Ölçülemeyen: gemiler-karadan-1453 uyuşmazı EMRELIC hakeminde (HAVVA dokunmaz); kart başı token ölçülmedi (tahmin ~15k, şişik bağlam).
+# HAVVA raporu — 16.12.2026 03:20 — HAVVA 16 ARALIK [c1cb06]
+## Yapılan
+Devralındı (881aef raporu + koordinasyon). Ölçüm: süreç 0, stash 0, itilmemiş commit 0, commit'siz 1 dosya (denetim/KOSU38-DENETLE-1115.txt, izlenmeyen). Çar 03:14 = mesai dışı: tam kaynak.
+## Yarım
+Yok. Önceki oturumun bütün dalları origin'de.
+## Yapılacak
+① B-HAVVA-1215-14 (1949 iki madde Türkçe düzelt + 29 dil) ② B-HAVVA-1215-13 Chrome teyit turu (Kore→) ③ hızlı yol 1215f/1215h. Mesaide (09-19) yalnız hafif, CPU ≤%25.
+## Emre'den beklenen
+Chrome teyit turu için hangi tarayıcı (Windows/macOS); eski HAVVA oturumlarının arşivi.
+## Ölçülemeyen
+Haftalık token kullanımı (araç yok).
