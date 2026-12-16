@@ -1,11 +1,12 @@
-# HAVVA raporu — 16.12.2026 03:35 — HAVVA 16 ARALIK [c1cb06]
-## Yapılan
-MACAIR emri (commit→main→yayın): 4 worktree + ana ağaç ölçüldü; itilmemiş commit 0; commit'siz değerli iş 0 (tek izlenmeyen içerik veri-kaynak/geoboundaries-adm0, 135 dosya, harita-gbgeo-1215'te zaten var; denetim/KOSU38-DENETLE-1115.txt eski çıktı). Dallar KASA 16 ARALIK'a tek mesajla bildirildi (teyit-1215, hizli-yol-ac-havva-1216, gb-tur-1215 + gbgeo, almanya-ceviri-1215, geri-d6-d7).
-## Yarım
-Yok. Silme ve üretilmiş dosya birleştirme yapılmadı.
+# HAVVA raporu — 16.12.2026 04:10 — HAVVA 16 ARALIK [c1cb06] — K5 + B-HAVVA-1215-14 satırı: HAVVA, dal havva-teyit-1216-K5
+## Yapılan (dal havva-teyit-1216-K5 @25d8f7109, origin'de)
+B-HAVVA-1215-14 KAPANDI: 1949 iki maddenin Türkçe notları çıkarıldı, 29 dil hash'i yeniden damgalandı, ceviri denetim: tavan aşılmadı, borç 0 (@e798cceaf).
+K5: 9 kart tam metinle bakıldı (Rusya 1917 hassas, dokunulmadı): çift teyit 0 · kısmî 7 · okunamadı 2. Kartlar kapalı kalır, kart dosyalarına dokunulmadı. Ayrıntı denetim/K5-TEYIT-A/B-1216.md.
+## Defterler
+CELISKI Ç-K5-1 (Meclis tatili 13/14 Şubat 1878), Ç-K5-2 (Gutenberg yer/1440); BORC B-HAVVA-1216-K5 (okunamayan kaynaklar ayrı ayrı).
 ## Yapılacak
-B-HAVVA-1215-14 (1949 iki madde + 29 dil), sonra B-HAVVA-1215-13 teyit turu.
+Hızlı yol 1215f/1215h örneklemi; K5 ikinci tur Chrome ile (TDV/OUP/Cambridge).
 ## Emre'den beklenen
-Chrome tarayıcı seçimi (Windows/macOS); KASA onayları.
+Chrome tarayıcı seçimi (Windows/macOS). KASA kapısı: havva-teyit-1216-K5.
 ## Ölçülemeyen
-KASA mesajının okunduğu (geri bildirim yok).
+Alt ajan kaynak okumalarının bağımsız yeniden doğrulaması yapılmadı; token kullanımı (≈255k alt ajan).
