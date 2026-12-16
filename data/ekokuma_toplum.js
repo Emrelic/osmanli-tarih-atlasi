@@ -156,7 +156,8 @@ window.EKOKUMA_TOPLUM = [
   kesinlik:"kesin",
   zincir:[],
   olay:[],
-  kaynak:"TDV: darussaade" },
+  kaynak:"TDV: darussaade",
+  ic_not:"ÇİFT TEYİT (LAB 16.12.2026, yıl düzeyi: 1574-75 dârüssaâde ağalığının ayrılması, 1623 terfi): TDV darussaade + Merve Şakir Kolikoğlu, Milli Saraylar 28 (2025), 51-69. Hiyerarşi basamakları ve 1922 iddiası ikinci kaynakta okunmadı." },
 
 // ═══ H-0118 — kölelik ═══════════════════════════════════════════════════════
 
@@ -182,7 +183,8 @@ window.EKOKUMA_TOPLUM = [
   kesinlik:"kesin",
   zincir:[],
   olay:["1580-01-01|İngiliz"],
-  kaynak:"TDV: ingiltere" },
+  kaynak:"TDV: ingiltere",
+  ic_not:"ÇİFT TEYİT (LAB 16.12.2026, yıl düzeyi: 1580 ilk İngiliz ahidnâmesi, III. Murad): TDV ingiltere + Ali Tekin, DEÜ Edebiyat Fakültesi Dergisi 10/2 (2023). Harborne 1578 ve Sokullu aracılığı ikinci kaynakta açıkça okunmadı; gün yok." },
 
 // ═══ H-0120 — sanayi ════════════════════════════════════════════════════════
 

@@ -153,7 +153,7 @@ window.EKOKUMA_STATU = [
   kesinlik:"tartismali",
   olay:["1578-08-04","1659-01-01|Alevî"],
   kaynak:"TDV: fas",
-  ic_not:"Doğrulandı (bu tur): Abdülmelik'in 1578 savaşında öldüğü ve 8 Ocak 1554'te Fas'a girenlerin Osmanlı kuvvetleri olduğu TDV fas gövdesinde açık. 🔴 A3'E (kronoloji sahibi): olaylar_ek5.js 1578-08-04 madde başlığı 'Fas'ın Osmanlı himayesine girmesi' diyor; okunan TDV fas gövdesi 'himaye' demiyor (Abdülmelik 'Osmanlı desteğindeki', el-Mansûr hediye krizi, halife iddiası). Başlık kaynakla gerilimli — rapor §4'te. 1576 tahta çıkış günü (16 Temmuz 1576) TDV'de var, kartta yalnız yıl."
+  ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: Vâdilmehâzin 4 Ağustos 1578): TDV fas + İsmail Ceran, Belleten 60/228 (1996). Ceran ilişkiyi himaye/vassallığa yakın anlatır (hutbe Osmanlı sultanı adına); kartın statü değerlendirmesiyle gerilimli, bkz. CELISKI-DEFTERI Ç-LAB-1216. Doğrulandı (bu tur): Abdülmelik'in 1578 savaşında öldüğü ve 8 Ocak 1554'te Fas'a girenlerin Osmanlı kuvvetleri olduğu TDV fas gövdesinde açık. 🔴 A3'E (kronoloji sahibi): olaylar_ek5.js 1578-08-04 madde başlığı 'Fas'ın Osmanlı himayesine girmesi' diyor; okunan TDV fas gövdesi 'himaye' demiyor (Abdülmelik 'Osmanlı desteğindeki', el-Mansûr hediye krizi, halife iddiası). Başlık kaynakla gerilimli — rapor §4'te. 1576 tahta çıkış günü (16 Temmuz 1576) TDV'de var, kartta yalnız yıl."
 },
 
 { id:"statu-lehistan", tur:"tartisma",
