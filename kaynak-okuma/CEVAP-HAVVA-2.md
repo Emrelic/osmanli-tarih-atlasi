@@ -44,12 +44,12 @@ TDV URL kalıbı: https://islamansiklopedisi.org.tr/<slug> (Mac Chrome'da açıl
 - **H-92** · KISMEN · 1848 ayaklanması, 1850 Berlin barışı, 1863 IX. Christian ve ilhak bildirisi · Enciclopedia Treccani "Schleswig-Holstein" https://www.treccani.it/enciclopedia/schleswig-holstein/ · 1852-1863 ayrıntısı için Alman akademik metni okunmadı.
 - **H-95** · KISMEN · seferin Bizans'la mücadelede "deviazione"ye vardığını anlatır · DBI "Dandolo, Enrico" · Önceden plan olup olmadığına dair açık hüküm cümlesi yakalanmadı.
 - **H-74, H-81, H-85, H-87** · OKUNMADI (açılan metinlerde sorulan olgu çıkmadı ya da bağımsız tam metin bulunamadı).
-- **H-67** · OKUNMADI (ek deneme: HLS araması bot kontrolü gösterdi, bırakıldı).
+- **H-67** · BULUNDU · "the treaty concluded on 25 March 1802" — Conrad Gill, "The Relations between England and France in 1802", English Historical Review 24/93 (1909) 61-78, s.61-62, JSTOR https://www.jstor.org/stable/550272 · Fark: yok; antlaşma metnindeki 25 Mart ile uyumlu (Britannica 1911 Napoleon maddesindeki 27 Mart ayrışır).
 - **H-83** · OKUNMADI (Treccani "Manuele II" kısa maddesinde 1402-1403 dönüş günleri yok).
 - **H-88** · OKUNMADI (Lex "Dybbøl" adresleri 404).
 - **H-89** · KISMEN · Lex "Kalmarunionen" 1397 taç giyme ve 67 mühürlü taç mektubunu anar; birlik senedinin statüsü için hüküm okunmadı.
 - **H-94** · KISMEN · DBI "Dandolo, Enrico": körlük "tra il 1178 e il 1183" https://www.treccani.it/enciclopedia/enrico-dandolo_(Dizionario-Biografico)/ ; kartın kendi kaynağı olabilir, bağımsız ikinci tanık okunmadı.
-- **H-97** · OKUNMADI (DBI Calergi adresi boş; Romanin c. II OCR'sinde "Calergi" geçmiyor; arama özeti 28 Nisan 1299 der, sayılmadı).
+- **H-97** · KISMEN (yıl BULUNDU) · "the treaty signed between Venice and the powerful Cretan rebel leader Alexios Kallergis in 1299"; antlaşma Yunanca ve Latince, 33 maddeli, Girit aristokrasisinin Venedik'e karşı en uzun ve en önemli ayaklanmasını bitirdi — C. A. Maltezou, "Byzantine 'consuetudines' in Venetian Crete", Dumbarton Oaks Papers 49 (1995) 269-280, s.270, JSTOR açık erişim https://www.jstor.org/stable/1291715 · Fark: yıl uyumlu; 28 Nisan günü bu sayfada yok (makalenin kalanı okunmadı).
 - **H-102** · KISMEN · DBI "Venier, Sebastiano": dogeliği sekiz ay, ölümü 3 Mart 1578 https://www.treccani.it/enciclopedia/sebastiano-venier_(Dizionario-Biografico)/ ; bağımsız ikinci tam metin yok (Romanin c. VI dosyası 1570'leri kapsamıyor).
 - **H-107** · BULUNAMADI (kuşatmanın bitiş günü için akademik ek kaynak çıkmadı).
 
