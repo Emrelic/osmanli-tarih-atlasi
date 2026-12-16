@@ -35,3 +35,67 @@ Not: TDV, dördüncü ardışık JS isteğinden sonra güvenlik doğrulaması (b
 
 - **H-122** · BULUNDU · "Editto emanato il 13 aprile 1598 da Enrico IV"; iptal "Editto di Fontainebleau (18 ott. 1685)" — Treccani, Dizionario di Storia "Nantes, Editto di" https://www.treccani.it/enciclopedia/editto-di-nantes_(Dizionario-di-Storia)/ · Fark: yok (iki gün de doğrulanır).
 - **H-148** · KISMEN · Şah İsmail "Ḵaṭāʾī" mahlasıyla Azerî Türkçesiyle gazeller yazdı; divanında rubai, mesnevi ve "Naṣiḥat-nāma" var — Encyclopaedia Iranica "Azerbaijan x. Azeri Turkish Literature" https://www.iranicaonline.org/articles/azerbaijan-x/ · Fark: saray dili ve Minorsky (BSOAS 1942) ayrıntıları okunmadı.
+
+## Parça 5
+
+- **H-146** · BULUNDU (esham 1775) · "1775'ten itibaren Osmanlı maliyesinde bir iç borçlanma aracı olarak kullanıldı" — DergiPark 1494480 (s.2, Aydın 1998: 50'ye atıf) https://dergipark.org.tr/tr/download/article-file/1494480 ; DergiPark 4354425 (s.6): 1775'te İstanbul Tütün Gümrüğü faizleri satışa çıkarıldı https://dergipark.org.tr/tr/download/article-file/4354425 · Fark: kartın 1775'i uyumlu; Arslantaş'ın 1774'ü ayrıksı. Sanayi devrimi bağı okunmadı.
+- **H-176** · KISMEN · "10 ila 30 yıllık fasılalarla tekrarlanarak 17. yüzyılın başlarına kadar"; fetih ve yeni padişahın cülûsu tahrir sebebi — DergiPark 3173349 (s.3) https://dergipark.org.tr/tr/download/article-file/3173349 · Fark: "otuz yılda bir" sabit kural değil; 14. yy kökeni okunmadı.
+- **H-177** · BULUNDU / KISMEN · "Mühendishane ismine (böyle anılması 1781'den sonradır)"; Cezayirli Hasan Hoca Kılburun yenilgisi üzerine idam edildi (12 Kasım 1787); açılış 29 Nisan 1775, Tott nezaretinde, Kermovan idaresinde — K. Beydilli, "İstanbul'da Deniz ve Kara Mühendishanelerinin Kuruluşu ve Faaliyetleri (1775-1839)" https://istanbultarihi.ist/assets/uploads/pdf/istanbulda-deniz-ve-kara-muhendishanelerinin-kurulusu-ve-faaliyetleri-1775-1839-353.pdf · Fark: kartta "Seyyid Hasan" = Cezayirli Hasan Hoca; 1210 bölünmesi okunmadı. Beydilli kartın kaynağı olabilir, bağımsızlık sınanmalı.
+- **H-157** · KISMEN · Teslim günü: arama sonuçları 19 (29) Temmuz 1696 veriyor, fakat tam metin okunamadı (Prlib güvenlik denetimi geçilmedi) · Fark: teyit sayılmaz; 6 Ağustos'un kaynağı ayrıca sınanmalı. Nehir/yaya yürüyüşü okunmadı.
+- **H-160** · KISMEN · Buganda "was founded in the late 14th century" — Britannica "Buganda" https://www.britannica.com/place/Buganda · Fark: TDV'nin 13. yy başı ile uyuşmaz; Fegley 14. yy ile uyumlu. Kintu/Kimera adı süzülen cümlede yok; ansiklopedi, birincil araştırma değil.
+- **H-188** · KISMEN · Selâhaddin doğ. 1137/38 Tikrit, öl. 4 Mart 1193 Dımaşk, sultan 1169-1193 — Britannica "Saladin" https://www.britannica.com/biography/Saladin · Fark: kartın diğer iddiaları karşılaştırılmadı.
+- **H-128** · KISMEN · 9 Termidor (27 Temmuz 1794) oturumunda Robespierre, kardeşi, Saint-Just, Couthon, Le Bas itham edildi — W. Maturi, Enciclopedia Italiana "Termidoro, Giornata di" https://www.treccani.it/enciclopedia/giornata-di-termidoro_(Enciclopedia-Italiana)/ · Fark: Saint-Just'ün sözünü kimin kestiği süzülen metinde yok; Tallien/Billaud çelişkisi açık.
+- **H-171** · BULUNAMADI · DergiPark 603401 (s.3) yalnız 1550 Tilimsan olayını verir https://dergipark.org.tr/tr/download/article-file/603401 · Fark: 1578, 1631, 1830 cümlesi bulunmadı.
+- **H-182** · BULUNAMADI · DergiPark 112726 salyaneli eyalet tanımını verir, 1591/1609 sayımı süzülmedi https://dergipark.org.tr/tr/download/article-file/112726 · Fark: 32 eyalet (Ayn Ali) yalnız arama özetinde görüldü, sayılmaz.
+- **H-143** · BULUNAMADI · "Barkan'ın yayımladığı 1527-28 yılı bütçesi ... en erken tarihlidir" — B. Çakır, DergiPark 745220 (s.2) · Fark: yüzde 51/37/12 yine doğrulanamadı.
+- **H-129** · KISMEN · Peşva 6 Aralık'ta Bassein'e indi; antlaşmayla bağımsızlığını himaye karşılığı feda etti — J. Grant Duff, History of the Mahrattas c.III (1826) https://archive.org/details/india.history.resource.110411 · Fark: eski eser; Gordon ve Maratha kaynakları okunmadı.
+- **H-131** · BULUNAMADI · Duff c.II/III metninde Raghoba'nın ölüm günü süzülemedi; Britannica "Raghunath Rao" sayfasında gün görülmedi · Fark: yok.
+- **H-184** · KISMEN / ÇELİŞKİ · H-186 ile aynı: Bahriye Nezareti 12 Mart 1867 (Düzcü) · Fark: 17 Mart (kart/TDV), 11 Mart takrir / 8 Nisan (Pamir). Vezirlik tarihleri okunmadı.
+- **H-161** · BULUNAMADI · Iranica "Ottoman-Persian Relations ii" yalnız "1049/1639" sınırlarını anar; tasdik günü yok https://www.iranicaonline.org/articles/ottoman-persian-relations-ii-afsharid-and-zand-periods/ · Fark: Kasım 1639 / Ocak 1640 çelişkisi açık.
+- **H-162, H-163** · OKUNMADI · Ateş makalesi Cambridge'de yalnız özet sayfasına yönlendiriyor (abs); tam metin kapalı.
+- **H-166** · OKUNMADI · Britannica "dey" yalnız 1671-1830 dayılarını verir; kartın 1516 ve 1729-1731 iddiaları karşılaştırılmadı.
+- **H-119** · OKUNMADI · Nedîm'in ölümü için bağımsız metin bulunamadı. Not: Patrona başlangıcı 28 Eylül 1730 (bk. H-164); kart 25 Eylül esaslıysa ölüm anlatısı gözden geçirilmeli.
+- **H-183, H-187** · OKUNMADI · arama yapıldı/metin açılmadı; 1914, 1924, 1908, 1879/1884 günleri doğrulanmadı.
+
+## Okunmayanlar (bu turda denenmedi ya da sonuç alınmadı)
+
+Gerekçe: TDV bot denetimi (geçilmedi) veya açık tam metin aranmadı; hiçbiri "yok" demek değildir.
+
+- **H-117** · OKUNMADI
+- **H-118** · OKUNMADI
+- **H-121** · OKUNMADI
+- **H-123** · OKUNMADI
+- **H-124** · OKUNMADI
+- **H-125** · OKUNMADI
+- **H-126** · OKUNMADI
+- **H-127** · OKUNMADI
+- **H-134** · OKUNMADI (TDV Cinci Hoca: bot denetimi)
+- **H-138** · OKUNMADI (TDV: bot denetimi)
+- **H-140** · OKUNMADI
+- **H-141** · OKUNMADI
+- **H-142** · OKUNMADI
+- **H-144** · OKUNMADI
+- **H-145** · OKUNMADI
+- **H-147** · OKUNMADI
+- **H-149** · OKUNMADI
+- **H-151** · OKUNMADI
+- **H-153** · OKUNMADI
+- **H-154** · OKUNMADI
+- **H-158** · OKUNMADI
+- **H-159** · OKUNMADI
+- **H-165** · OKUNMADI
+- **H-167** · OKUNMADI
+- **H-168** · OKUNMADI
+- **H-169** · OKUNMADI
+- **H-170** · OKUNMADI
+- **H-172** · OKUNMADI
+- **H-173** · OKUNMADI
+- **H-174** · OKUNMADI
+- **H-175** · OKUNMADI
+- **H-178** · OKUNMADI (TDV: bot denetimi)
+- **H-180** · OKUNMADI
+- **H-189** · OKUNMADI (Cambridge core-reader yüklenmedi)
+- **H-190** · OKUNMADI
+- **H-191** · OKUNMADI
+- **H-192** · OKUNMADI
+- **H-193** · OKUNMADI
