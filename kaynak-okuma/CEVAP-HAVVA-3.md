@@ -89,12 +89,18 @@ Not: Bu noktada DergiPark "429 Too Many Requests" verdi; site bırakıldı.
 - **H-180** · KISMEN · 1485'te Viyana Mátyás'a kapılarını açtı; 1490'da öldü; seferlerinde ücretli (assoldato) orduya dayandı — Treccani, Enciclopedia Italiana "Mattia I Corvino" https://www.treccani.it/enciclopedia/mattia-i-corvino-re-d-ungheria_(Enciclopedia-Italiana)/ · Fark: yok; "Kara Ordu" adı, 30.000 sayısı ve 1494 dağılması okunmadı.
 - **H-144** · KISMEN (yalnız Avrupa ayağı) · 1076'da IV. Heinrich'in aforozu; 25 Ocak 1077 Canossa, papa aforozu kaldırdı — Treccani, Enciclopedia dei Papi "Gregorio VII" https://www.treccani.it/enciclopedia/santo-gregorio-vii_(Enciclopedia-dei-Papi)/ · Fark: kartın "1075-1077" aralığı uyumlu; papalık maliyesi ve ilmiye karşılaştırması okunmadı.
 
+## Parça 10
+
+- **H-125** · KISMEN · Bonaparte Beşyüzler'de hakaret fırtınasıyla karşılaşıp salondan çıktı; darbe Lucien Bonaparte, Sieyès ve Murat eliyle, grenadiyerlerle tamamlandı — Britannica "Coup of 18–19 Brumaire" https://www.britannica.com/event/Coup-of-18-19-Brumaire · Fark: hançer anlatısı bu cümlelerde yok; kart onu zaten Napolyon'un kendi anlatısı diye verir.
+- **H-124** · BULUNAMADI · Akademik metin bulunamadı; davulu kimin emrettiği popüler/ansiklopedik kopyalarda Santerre ya da Berruyer diye değişiyor, sayılmadı · Fark: Pinel'in "yaver" ifadesi teyitsiz.
+- **H-159** · KISMEN · Dubrovnik "darü'l-ahd / darü's-sulh" kategorisinde haraçgüzar statüdeydi — Bilecik Üniversitesi açık erişim tezi, özet (s.6) https://acikkaynak.bilecik.edu.tr/bitstreams/b6682cad-0055-4bff-b7b1-a0612c272e02/download · Fark: yok; 1564 hükmü ve Karlofça sözü okunmadı.
+- **H-168** · BULUNAMADI · İstanbul narh fiyatları makalesinin PDF'i yalnız tablo verdi https://istanbultarihi.ist/assets/uploads/pdf/istanbulda-temel-gida-maddelerinin-narh-fiyatlari-1524-1836-198.pdf · Fark: 1850'ler Narh Meclisi için kaynak yok.
+- **H-172** · OKUNMADI · Belleten (Beyazıt, mülâzemet) metni süzülemedi; atama/berat cümleleri yalnız arama özetinde.
+
 ## Okunmayanlar (bu turda denenmedi ya da sonuç alınmadı)
 
 Gerekçe: TDV bot denetimi (geçilmedi) veya açık tam metin aranmadı; hiçbiri "yok" demek değildir.
 
-- **H-124** · OKUNMADI
-- **H-125** · OKUNMADI
 - **H-126** · OKUNMADI
 - **H-127** · OKUNMADI
 - **H-138** · OKUNMADI (TDV: bot denetimi)
@@ -105,12 +111,9 @@ Gerekçe: TDV bot denetimi (geçilmedi) veya açık tam metin aranmadı; hiçbir
 - **H-147** · OKUNMADI
 - **H-149** · OKUNMADI
 - **H-154** · OKUNMADI
-- **H-159** · OKUNMADI
 - **H-167** · OKUNMADI
-- **H-168** · OKUNMADI
 - **H-169** · OKUNMADI
 - **H-170** · OKUNMADI
-- **H-172** · OKUNMADI
 - **H-173** · OKUNMADI
 - **H-174** · OKUNMADI
 - **H-175** · OKUNMADI
