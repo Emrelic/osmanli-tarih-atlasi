@@ -95,7 +95,8 @@ window.EKOKUMA_ANTLASMA7 = [
   olay: ["1916-05-16|Sykes-Picot"],
   metin: "TDV 'Sykes-Picot Antlaşması' maddesine göre antlaşma, Londra'da Mark Sykes (İngiltere) ile François Georges Picot (Fransa) arasında Kasım 1915'te başlayan görüşmelerin ürünüydü (taslak 3 Ocak 1916); Rusya Trabzon, Erzurum, Bitlis, Muş, Siirt ve Türk-İran sınırı kuşağını alma şartıyla onayladı (23 Mayıs) ve Sykes-Picot 16 Mayıs 1916'da imzalandı (9 ve 16 Mayıs'ta mektup teâtisiyle tasdik). Hükümler: Suriye'nin kıyı bölgesi ile Adana ve Mersin Fransa'ya; Basra ve Bağdat vilayetleri ile Hayfa ve Akkâ limanları İngiltere'ye; İskenderun serbest liman; Filistin uluslararası bölge. Arabistan toprakları Akkâ-Kerkük çizgisiyle ikiye bölünüyor, kuzey kısmı (Musul dahil, İran sınırına kadar) Fransız, güney kısmı İngiliz nüfuzuna bırakılıyordu; iki devlet kendi bölgelerinde Arap devletleri kurmayı ve korumayı taahhüt ediyordu. Önemi: TDV'ye göre bu, Şerîf Hüseyin'e vaad edilenden tamamen farklı bir düzendi; Bolşevikler gizli antlaşmaları 8 Kasım 1917'de açıkladı.",
   kesinlik: "kesin",
-  kaynak: "TDV: sykes-picot-antlasmasi (müzakere, Rusya onayı, 16 Mayıs 1916 hükümleri, Şerîf Hüseyin ile çelişkisi, Bolşevik ifşası)"
+  kaynak: "TDV: sykes-picot-antlasmasi (müzakere, Rusya onayı, 16 Mayıs 1916 hükümleri, Şerîf Hüseyin ile çelişkisi, Bolşevik ifşası)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, 16 Mayıs 1916 tarihi, Hayfa-Akkâ İngiltere, İskenderun serbest liman, Arap devleti taahhüdü): Küçük, TDV Sykes-Picot maddesi + Grey-Cambon notası metni, 16 Mayıs 1916 (bu.edu/mzank/Jerusalem/tx/Sykes-Picot.htm). Rusya onayı 23 Mayıs, Akkâ-Kerkük çizgisi, Basra-Bağdat ve Bolşevik ifşası 8 Kasım 1917 teyit edilmedi; Gün düzeyi başka noktalarda teyit edilmedi."
 },
 
 // ── 1917 SAINT-JEAN-DE-MAURIENNE ─────────────────────────────────────────

@@ -930,7 +930,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1913-05-30|Londra Antlaşması"],
   kaynak:"TDV: balkan-savasi (ittifaklar, Bâbıâli'nin gafleti, savaşın seyri, Bâbıâli Baskını, 31 Mart notası, 30 Mayıs 1913 Londra ve hükümleri, II. Balkan Savaşı, Edirne'nin geri alınışı, 16 Aralık 1913 adalar kararı, dönüm noktası) · TDV: edirne (26 Mart ve 21 Temmuz 1913) · TDV: yunanistan (30 Mayıs 1913 Londra)",
-  ic_not:"TDV Silistre'yi Londra hükümleri cümlesinde sayıyor; tarihsel olarak Silistre'nin Romanya'ya bırakılması ayrı bir düzenlemedir (St. Petersburg protokolü) — bu turda OKUNMADI, kart TDV cümlesini parantezle aktardı." },
+  ic_not:"TDV Silistre'yi Londra hükümleri cümlesinde sayıyor; tarihsel olarak Silistre'nin Romanya'ya bırakılması ayrı bir düzenlemedir (St. Petersburg protokolü) — bu turda OKUNMADI, kart TDV cümlesini parantezle aktardı. CIFT TEYIT (UMIT 16.12.2026, 30 Mayis 1913 Londra Antlasmasi, Midye-Enez siniri, Girit'ten feragat ve Ege adalarinin buyuk devletlere birakilmasi): TDV balkan-savasi + Ince, Ataturk Yolu 53 (2013) s. 108 + Bozkurt, Medeniyet Kulturel Arastirmalar Belleteni 5/9 (2025). Karttaki 16 Aralik 1913 adalar karari ve 21 Temmuz 1913 Edirne gunleri bu kaynaklarla uyusmadi (not)." },
 
 // ── 1913 LONDRA SÖZLEŞMESİ (KATAR) ─────────────────────────────────────────
 { id:"antlasma4-katar-1913", tur:"sebep-sonuc",
@@ -1012,7 +1012,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1914-08-02|ittifak"],
   kaynak:"TDV: enver-pasa (ittifak talebinin kaynağı, Wangenheim'ın reddi, Bethmann-Hollweg, II. Wilhelm'in emri, oldubitti tezinin reddi, savaşa girme meselesi) · TDV: birinci-dunya-savasi (2 Ağustos 1914, seferberlik, tarafsızlık niyeti, Goeben-Breslau, 27 Ekim, 2 Kasım 1914) · TDV: said-halim-pasa (yalıda imza, onaysız saldırı)",
-  ic_not:"OKUR METNİNDEN TAŞINDI: Madde metni TDV'de okunmadı.. TDV enver-pasa şansölyeyi 'Betmann-Hollweg' diye yazıyor; kartta yaygın yazım 'Bethmann-Hollweg' kullanıldı." },
+  ic_not:"OKUR METNİNDEN TAŞINDI: Madde metni TDV'de okunmadı.. TDV enver-pasa şansölyeyi 'Betmann-Hollweg' diye yazıyor; kartta yaygın yazım 'Bethmann-Hollweg' kullanıldı. CIFT TEYIT (UMIT 16.12.2026, 2 Agustos 1914 ittifak antlasmasinin imza gunu, Kayzer'in israri, seferberlik ilani): TDV enver-pasa/birinci-dunya-savasi + Ozguldur, AU SBF Dergisi 76/2 (2021) s. 481-484. Imza yeri teyit edilmedi (Ozguldur: Tarabya rezidansi, saat 16.00)." },
 
 // ── 1918 BREST-LİTOVSK ANTLAŞMASI ───────────────────────────────────────────
 { id:"antlasma4-brest-litovsk-1918", tur:"sebep-sonuc",

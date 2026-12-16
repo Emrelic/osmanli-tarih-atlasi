@@ -185,7 +185,7 @@ window.EKOKUMA_ANTLASMA5 = [
   zincir:[],
   olay:["1904-04-08|Cordiale"],
   kaynak:"The Avalon Project (Yale Law School), 'The Entente Cordiale Between England and France — April 8, 1904' (deklarasyonun 1-9. maddeleri ve gizli maddeler) · TDV: fransa (Batı Afrika, Fas meselesi, 1904 anlaşmaları, Algeciras 1906, 1907 işgali, 1912 Fas Antlaşması)",
-  ic_not:"Avalon metni bazı maddeleri üç noktayla kısaltılmış veriyor (ör. 1. madde); kart okunabildiği kadarını aktardı. Avalon'daki gizli madde 2 ve sonrası bu turda OKUNMADI." },
+  ic_not:"Avalon metni bazı maddeleri üç noktayla kısaltılmış veriyor (ör. 1. madde); kart okunabildiği kadarını aktardı. Avalon'daki gizli madde 2 ve sonrası bu turda OKUNMADI. ÇİFT TEYİT (UMIT 16.12.2026, 8 Nisan 1904 imzası; Mısır-Fas maddeleri 1-2, 6-7 ve gizli madde 1): Avalon Project (Yale) + Digithèque MJP (Perpignan, Fransızca metin) ve Hansard 18 Nisan 1904. Gizli madde 2 ve sonrası kart tarafından okunmadı; MJP'de madde 3 ve 5 var ama kartla karşılaştırılmadı. 1895 Fransız Batı Afrikası ve 1907-1912 sonrası bağlam teyit edilmedi." },
 
 // ── 1919 VERSAY ANTLAŞMASI ─────────────────────────────────────────────────
 { id:"antlasma5-versay-1919", tur:"sebep-sonuc",

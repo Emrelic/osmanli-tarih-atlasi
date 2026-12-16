@@ -126,7 +126,8 @@ window.EKOKUMA_P76C = [
   bag:"Baskının sebep gösterdiği barış görüşmeleri ve Edirne'nin âkıbeti için Londra Antlaşması ve Edirne'nin geri alınışı kartlarına; ordunun içindeki siyasî bölünme için Balkan bozgunu kartına bakınız.",
   kesinlik:"kesin",
   olay:["1913-01-23|Baskını"],
-  kaynak:"TDV: babiali-baskini (17 ve 22 Ocak 1913 notaları ve şûrâ-yı umûmî, baskının akışı, Nâfiz Bey, Kıbrıslızâde Tevfik Bey, Mustafa Necib, Celâl Bey ve Nâzım Paşa'nın öldürülmesi, istifa metnine 'ahali' kelimesinin eklettirilmesi, Mahmud Şevket Paşa'nın fermanı kendisinin okuması, Talat Bey'in telgrafı, tevkifler ve Londra Antlaşması) · TDV: balkan-savasi (Edirne'nin 21 Temmuz 1913'te mukavemetsiz geri alınışı; İttihat ve Terakkî'nin Kâmil Paşa'nın kabul etmediği şartları kabul etmek zorunda kalması)" },
+  kaynak:"TDV: babiali-baskini (17 ve 22 Ocak 1913 notaları ve şûrâ-yı umûmî, baskının akışı, Nâfiz Bey, Kıbrıslızâde Tevfik Bey, Mustafa Necib, Celâl Bey ve Nâzım Paşa'nın öldürülmesi, istifa metnine 'ahali' kelimesinin eklettirilmesi, Mahmud Şevket Paşa'nın fermanı kendisinin okuması, Talat Bey'in telgrafı, tevkifler ve Londra Antlaşması) · TDV: balkan-savasi (Edirne'nin 21 Temmuz 1913'te mukavemetsiz geri alınışı; İttihat ve Terakkî'nin Kâmil Paşa'nın kabul etmediği şartları kabul etmek zorunda kalması)",
+  ic_not:"CIFT TEYIT (UMIT 16.12.2026, 23 Ocak 1913 baskin, Nazim Pasa'nin olumu, Kamil Pasa'nin istifasi ve Mahmud Sevket'in sadrazamligi): TDV babiali-baskini + Polat, Firat Univ. SBD 35/3 (2025) s. 1458-1460. Nazim Pasa'yi vuranin Yakub Cemil oldugu yalniz Hasan Amca/Huseyin Kadri anlatisina dayanir, kesin degildir." },
 
 // ═══ ⑩ Balkan savaşlarının sonuçları ══════════════════════════════════════
 

@@ -174,7 +174,8 @@ window.EKOKUMA_P77A = [
     +"TDV, bu askerî başarının Haziran 1916'da Hicaz'da başlayan Şerif Hüseyin isyanını engelleyemediğini ve 1917'de dengenin yeniden döndüğünü de not eder: Şubat 1917'de Kûtülamâre, 11 Mart 1917'de Bağdat İngilizlerin eline geçti.",
   kesinlik:"kesin",
   olay:["1915-09-26|Kûtülamâre","1916-04-29|Kûtülamâre Zaferi"],
-  kaynak:"TDV: kutulamare (gövde okundu — 26 Eylül 1915 işgali, Yusuf Nureddin Bey, Selmânıpâk 22-26 Kasım 1915, kuşatmanın başlaması 5 Aralık 1915, 29 Nisan 1916 teslim ve 13.309 kişi, Şubat 1917'de şehrin yeniden kaybı) · TDV: birinci-dunya-savasi (Basra'nın işgali, 11 Mart 1917 Bağdat; bu madde teslimi 28 Nisan 1916 diye verir — müstakil madde 29 Nisan der, kart müstakil maddeyi esas aldı)" },
+  kaynak:"TDV: kutulamare (gövde okundu — 26 Eylül 1915 işgali, Yusuf Nureddin Bey, Selmânıpâk 22-26 Kasım 1915, kuşatmanın başlaması 5 Aralık 1915, 29 Nisan 1916 teslim ve 13.309 kişi, Şubat 1917'de şehrin yeniden kaybı) · TDV: birinci-dunya-savasi (Basra'nın işgali, 11 Mart 1917 Bağdat; bu madde teslimi 28 Nisan 1916 diye verir — müstakil madde 29 Nisan der, kart müstakil maddeyi esas aldı)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, Kûtülamâre’nin İngilizlerce 26 Eylül 1915te işgali, İngiliz birliklerinin 29 Nisan 1916 teslimi): TDV kutulamare maddesi + Polat, Asya Araştırmaları Uluslararası Sosyal Bilimler Dergisi 8/2 (2024), doi 10.58640/asyar.1593904. 5 Aralık 1915 kuşatma başlangıcı, Selmânıpâk günleri ve 13.309 sayısı teyit edilmedi." },
 
 // ── H-0026 · Kût zaferi nasıl kazanıldı ─────────────────────────────────────
 { id:"p77a-kut-zaferi-nasil", baslik:"Kûtülamâre zaferi nasıl kazanıldı? (1916)", tur:"sebep-sonuc",
@@ -312,7 +313,8 @@ window.EKOKUMA_P77A = [
     +"TDV'ye göre İngiliz işgali Kudüs'teki, yalnız Haçlı işgaliyle kesintiye uğramış yaklaşık 1200 yıllık Müslüman yönetimini sona erdirdi. Beş hafta önce, 2 Kasım 1917'de, Balfour Deklarasyonu yayımlanmıştı; şehir 1917-1920 arasında İngiliz askerî, sonra manda yönetiminde kaldı.",
   kesinlik:"kesin",
   olay:["1917-12-09|Kudüs"],
-  kaynak:"İsmet Üzen, \"Osmanlı Devleti'nin Kudüs'ü Terketmek Zorunda Kalış Süreci (1914-1917)\", Çankırı Karatekin Üniv. Türkiyat Araştırmaları Dergisi 6/1 (2026), DergiPark article-file/5420181 (8 Aralık tahliye emri ve gerekçesi, Yıldırım raporu, İzzet Bey'in 8/9 Aralık mektubunun metni, 9 Aralık 08.30 teslim, 11 Aralık yaya giriş ve beyanname, Haçlı sözlerinin kanıtlanamadığı) · TDV: kudus (Aralık 1917'de biten Osmanlı yönetimi, 1200 yıllık Müslüman yönetiminin sonu, askerî yönetim) · TDV: filistin (Allenby'nin 11 Aralık girişi ve Haçlı sözü — Üzen'le çelişir, kartta ikisi de verildi) · TDV: birinci-dunya-savasi (giriş 9 Aralık)" },
+  kaynak:"İsmet Üzen, \"Osmanlı Devleti'nin Kudüs'ü Terketmek Zorunda Kalış Süreci (1914-1917)\", Çankırı Karatekin Üniv. Türkiyat Araştırmaları Dergisi 6/1 (2026), DergiPark article-file/5420181 (8 Aralık tahliye emri ve gerekçesi, Yıldırım raporu, İzzet Bey'in 8/9 Aralık mektubunun metni, 9 Aralık 08.30 teslim, 11 Aralık yaya giriş ve beyanname, Haçlı sözlerinin kanıtlanamadığı) · TDV: kudus (Aralık 1917'de biten Osmanlı yönetimi, 1200 yıllık Müslüman yönetiminin sonu, askerî yönetim) · TDV: filistin (Allenby'nin 11 Aralık girişi ve Haçlı sözü — Üzen'le çelişir, kartta ikisi de verildi) · TDV: birinci-dunya-savasi (giriş 9 Aralık)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, Kudüs’ün 9 Aralık 1917 teslimi/boşaltılması ve Allenby’nin 11 Aralık 1917 girişi): Üzen, Türkiyat Araştırmaları Dergisi 6/1 (2026) + TDV Kudüs-Filistin + Atabey, TTK yayını PDF s.5, 8. Teslim mektubu, anahtar ve belediye başkanı ayrıntıları, 20. Kolordu komutan adı ve Haçlı sözü teyit edilmedi (Atabey kolordu komutanı olarak Ali Fuat Cebesoy yazar, Üzen anlatımıyla ayrı)." },
 
 // ── H-0038 · Doğu Anadolu: hangi şehir ne zaman düştü, ne zaman kurtuldu ────
 { id:"p77a-dogu-anadolu-isgal-kurtulus", baslik:"Doğu Anadolu'nun işgali ve kurtuluşu (1918)", tur:"sebep-sonuc",
