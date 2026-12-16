@@ -121,7 +121,7 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1669-09-06|Girit'in fethi","1669-09-06|Kandiye","1645-08-22|Hanya"],
   kaynak:"TDV: girit (savaşın sebebi, Hanya, Fâzıl Ahmed Paşa kuşatması, teslim anlaşması, eyalet düzeni) · TDV: kandiye (tabyalar, teslim sonrası nüfus, imar)",
-  ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: teslim 6 Eylül 1669): TDV kandiye/girit + Treccani DBI \"Morosini, Francesco\" (Gullino). Atlas kronolojisindeki 27 Eylül 1669 günü iki kaynakta da yok, bkz. CELISKI-DEFTERI Ç-LAB-1216-18. 🔴 GÜN ÇELİŞKİSİ — madde sahibine raporlandı: olaylar.js 1669-09-27 'Girit'in fethi tamamlandı' (gun: 'Eylül 1669 (Kandiye'nin teslimi)'), oysa TDV girit + kandiye teslim anlaşmasını 9 Rebîülâhir 1080 / 6 Eylül 1669'a koyuyor; kuyrukta kronoloji_venedik ve kronoloji_rodos_sovalyeleri 1669-09-06 taşıyor. 27 Eylül'ün dayanağı okunan gövdelerde YOK (bulunamadı). Kart her iki güne de bağlandı; hüküm verilmedi. Garnizon komutanı (madde 'Francesco Morosini' diyor) okunan TDV gövdelerinde geçmiyor — karta yazılmadı.",
+  ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: teslim 6 Eylül 1669): TDV kandiye/girit + Treccani DBI \"Morosini, Francesco\" (Gullino). Atlas kronolojisindeki 27 Eylül 1669 günü iki kaynakta da yok, bkz. CELISKI-DEFTERI Ç-LAB-1216-18. 🔴 GÜN ÇELİŞKİSİ — madde sahibine raporlandı: olaylar.js 1669-09-27 'Girit'in fethi tamamlandı' (gun: 'Eylül 1669 (Kandiye'nin teslimi)'), oysa TDV girit + kandiye teslim anlaşmasını 9 Rebîülâhir 1080 / 6 Eylül 1669'a koyuyor; kuyrukta kronoloji_venedik ve kronoloji_rodos_sovalyeleri 1669-09-06 taşıyor. 27 Eylül'ün dayanağı okunan gövdelerde YOK (bulunamadı). Kart her iki güne de bağlandı; hüküm verilmedi. Garnizon komutanı (madde 'Francesco Morosini' diyor) okunan TDV gövdelerinde geçmiyor — karta yazılmadı. HAKEM (MAC 16.12, Ç-LAB-1216-18): 6 Eylül 1669 teslim antlaşması (TDV, DBI Morosini), 27 Eylül kalenin fiilen teslimi (Mavi Atlas 5/2, 2017, 438-457, Karaçay Türkal 2012'ye atıfla); ikisi ayrı olaydır.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── 6 · 1672-08-27 Kamaniçe ───────────────────────────────────────────────
@@ -608,7 +608,7 @@ window.EKOKUMA_SAVAS3 = [
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── 30 · 1532 Alman Seferi ve Güns ──────────────────────────────────────
-{ id:"savas-alman-seferi-guns-1532", tur:"savas-hikayesi",
+{ id:"savas-alman-seferi-guns-1532", ic_not:"HAKEM (MAC 16.12, Ç-LAB-1216-40): 5 Ağustos ordunun Güns önüne gelişi, 9 Ağustos kuşatma emri, 28 Ağustos teslim (M. A. Erdoğru, TİD XXIX/1, 2014, ruznâme). Olay gününü 9 Ağustos'a taşımak tek kaynağa dayandığından yapılmadı.", tur:"savas-hikayesi",
   baslik:"Alman Seferi ve Güns (Kőszeg) kuşatması (1532)",
   kisa:"Kanûnî bu kez Viyana'yı değil imparatorun kendisini aradı: Güns önünde V. Karl'ın gelmesini bekledi, gelen olmadı.",
   tarih_metin:"25 Nisan 1532 (İstanbul'dan çıkış) · Ağustos 1532 (Güns) · Eylül 1532 (Gratz'a yöneliş) · 22 Kasım 1532 (İstanbul'a dönüş şenlikleri)",
@@ -703,7 +703,7 @@ window.EKOKUMA_SAVAS3 = [
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── 35 · 1594-1595 Cesur Mihai ve Eflak seferi ──────────────────────────
-{ id:"savas-eflak-mihai-1594-1595", tur:"savas-hikayesi",
+{ id:"savas-eflak-mihai-1594-1595", ic_not:"HAKEM (MAC 16.12, Ç-LAB-1216-34): Bükreş ayaklanması 13 Kasım 1594 Jülyen = 23 Kasım 1594 Gregoryen — Y. Heper & A. Tertecel, Crisia (2024) + GTTAD 5/10 (2023) 631-648. UYGULANACAK: atlas maddesi + kart olayı 1594-11-01→1594-11-23 birlikte (olay maddeye bağlı, tek başına değiştirilmedi).", tur:"savas-hikayesi",
   baslik:"Cesur Mihai'nin isyanı ve Koca Sinan Paşa'nın Eflak seferi (1594-1595)",
   kisa:"Eflak voyvodası vergiyi reddedip Tuna kalelerini yaktı; üstüne yürüyen sadrazam Kalugeran'da baskına uğradı ve sefer başarısızlıkla bitti.",
   tarih_metin:"1594 sonu (isyan) · Mart 1595 (İbrâil) · 1595 ilkbaharı (Silistre) · 23 Ağustos 1595 (Kalugeran) · Ekim 1595 (Yergöğü baskını)",
@@ -900,7 +900,7 @@ window.EKOKUMA_SAVAS3 = [
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── 45 · 1414-1418 Dulkadırlı-Memlük çekişmesi ──────────────────────────
-{ id:"savas-dulkadir-memluk-1414-1418", tur:"savas-hikayesi",
+{ id:"savas-dulkadir-memluk-1414-1418", ic_not:"HAKEM (MAC 16.12, Ç-LAB-1216-55): çelişki yok — 1417 Memlük seferi (Darende, Besni, Harput) ile 1418 Dulkadır karşı hamlesi farklı olaylardır (A. Kılıç, Avrasya 9/27, 2021; İbn Tağrîberdî çevirisi, TİD XXVII/2, 2012). 1418 geri alışı bu iki kaynakta teyit edilmedi.", tur:"savas-hikayesi",
   baslik:"Antep, Darende ve Besni: Dulkadırlılar ile Memlükler (1414-1418)",
   kisa:"Kızını Çelebi Mehmed'e veren Dulkadır beyi Kahire'yi kuşkulandırdı; Memlük sultanı verdiği şehirleri geri aldı, dört yıl sonra Dulkadırlılar fazlasıyla geri kazandı.",
   tarih_metin:"1414 (Memlük seferi) · 1418 (Dulkadırlıların karşı hamlesi) — günleri kaynakta yok",
@@ -938,7 +938,7 @@ window.EKOKUMA_SAVAS3 = [
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── 47 · 1510 Merv ───────────────────────────────────────────────────────
-{ id:"savas-merv-1510", tur:"savas-hikayesi",
+{ id:"savas-merv-1510", ic_not:"HAKEM (MAC 16.12, Ç-LAB-1216-43): TDV seybani-han 29 Şâban 916 (≈1 Aralık 1510) ↔ Cambridge History of Iran bölümü 2 Aralık; tek karşı kaynak, hicrî çeviri ±1 gün; TEYİTSİZ, olay değişmedi.", tur:"savas-hikayesi",
   baslik:"Merv Savaşı: Şah İsmâil'e karşı Şeybânî Han (Aralık 1510)",
   kisa:"Kaleye kapanan Özbek hanı bir meydan okuma mektubuyla dışarı çıktı; Murgāb kıyısındaki yenilgiden sonra kafatası Kahire'ye, saman doldurulmuş derisi İstanbul'a gönderildi.",
   tarih_metin:"916 (1510) · Şeybânî Han'ın ölümü 29 Şâban 916 · 1 Aralık 1510",

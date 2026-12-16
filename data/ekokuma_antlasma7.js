@@ -49,7 +49,7 @@ window.EKOKUMA_ANTLASMA7 = [
   metin: "TDV'ye göre 1672 Bucaş Antlaşması'nı Leh Meclisi ağır bulup reddedince 1673'ten itibaren Osmanlı-Leh savaşları yeniden başladı. Savaş, Zuravno (İzvança) Kalesi çevresindeki çarpışmaların ardından Lehistan kralının kabul ettiği anlaşmayla sona erdi (TDV IV. Mehmed maddesi: Şâban 1086 / Kasım 1676). TDV 'Bucaş Antlaşması' maddesi, 1676 ve 1678'de zaman zaman yapılan antlaşmalarda Bucaş'ın esas kabul edildiğini yazar; 'Kamaniçe' maddesi ise 1672 Bucaş ve Zuravno antlaşmalarının ve 1676-1678 anlaşmalarının Osmanlılar'ın Podolya üzerindeki hâkimiyetini yerleştirdiğini söyler. Yani Zuravno yeni bir düzen kurmadı, Bucaş'taki Podolya düzenini onayladı; bu düzen 1699 Karlofça'ya kadar sürdü. 1676 anlaşmasının kendi maddeleri TDV'de ayrıca sayılmıyor.",
   kesinlik: "kesin",
   kaynak: "TDV: mehmed-iv (Zuravno civarı çarpışmalar, kralın kabul ettiği anlaşma, Şâban 1086 / Kasım 1676) · TDV: bucas-antlasmasi (1676 ve 1678 antlaşmalarında Bucaş'ın esas alınması) · TDV: kamanice (Bucaş ve Zuravno, Podolya hâkimiyeti; Karlofça'da tahliye)",
-  ic_not: "TDV 'Kamaniçe' maddesi Zuravno (İzvança) antlaşmasını '18-23 Ekim 1672' ile birlikte anar; TDV IV. Mehmed maddesi ise Zuravno çevresindeki savaşı ve anlaşmayı Kasım 1676'ya koyar. İki ifade kaynaklar arasında çelişkilidir; kart 1676'yı kronoloji maddesiyle (27 Ekim 1676) uyumlu olduğu için esas aldı ve çelişkiyi bu notta bıraktı."
+  ic_not: "TDV 'Kamaniçe' maddesi Zuravno (İzvança) antlaşmasını '18-23 Ekim 1672' ile birlikte anar; TDV IV. Mehmed maddesi ise Zuravno çevresindeki savaşı ve anlaşmayı Kasım 1676'ya koyar. İki ifade kaynaklar arasında çelişkilidir; kart 1676'yı kronoloji maddesiyle (27 Ekim 1676) uyumlu olduğu için esas aldı ve çelişkiyi bu notta bıraktı. HAKEM (MAC 16.12, Ç-LAB-1216-21): gün 17 Ekim 1676 (Gregoryen) — N. Królikowska-Jedlińska, 'Rozejm w Żurawnie w 1676 roku' (Wilanów 2016) + K. Kossarzecki, 'Ziarna goryczy sukcesu żurawińskiego' (Wilanów 2017); 27 Ekim Chukhlib'in (Ukrayna Tarih Ans. c.3) çift tarihinden geliyor. UYGULANACAK: atlas kronoloji maddesi + bu kartın olayı 1676-10-27→1676-10-17 birlikte (olay maddeye bağlı, tek başına değiştirilmedi)."
 },
 
 // ── 1681 BAHÇESARAY ──────────────────────────────────────────────────────
@@ -66,7 +66,7 @@ window.EKOKUMA_ANTLASMA7 = [
 
 // ── 1784 İSTANBUL: KIRIM'IN İLHAKININ TANINMASI ──────────────────────────
 {
-  id: "antlasma7-istanbul-1784",
+  id: "antlasma7-istanbul-1784", ic_not:"HAKEM (MAC 16.12, Ç-LAB-1216-24): 8 Ocak 1784 (15 Safer 1198) — TDV kırım + Sarıcaoğlu, İslâm Tarihi ve Medeniyeti 13 (2018); 9 Ocak tek kaynakta. Olay kalır.",
   baslik: "İstanbul Antlaşması (1784) — Kırım'ın ilhakının tanınması",
   tur: "antlasma",
   olay: ["1784-01-08"],
@@ -123,7 +123,7 @@ window.EKOKUMA_ANTLASMA7 = [
 
 // ── 1740 İSVEÇ İTTİFAKI ──────────────────────────────────────────────────
 {
-  id: "antlasma7-isvec-ittifak-1740",
+  id: "antlasma7-isvec-ittifak-1740", ic_not:"HAKEM (MAC 16.12, Ç-LAB-1216-23): 22 Aralık 1739 temessük teatisi, 4 Ocak 1740 (TDV) ve 20 Ocak 1740 ahidname farklı aşamalardır (M. Öztürk, JIEES 2/1, 2020, s.162). Olay 01-04 kalır.",
   baslik: "Osmanlı-İsveç İttifakı (1740)",
   tur: "antlasma",
   olay: ["1740-01-04"],

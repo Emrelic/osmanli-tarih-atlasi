@@ -235,10 +235,10 @@ window.EKOKUMA_KURUM = [
   kaynak:"TDV: naima",
   ic_not:"ÇİFT TEYİT (LAB 16.12.2026, yıl düzeyi: 1655 doğum, 1702 eserin sunulması, 1716 ölüm, 1734 ilk baskı): TDV naima + Vildan Çalışkan, 'Mustafa Naîmâ Efendi'nin Târih-i Nâmâ Bağlamında Tarihçiliği', 2022 (dergipark). Gün düzeyi teyit edilmedi; vakanüvis unvanı ile eserin sunulması ayrı olgulardır." },
 
-{ id:"kimdir-ahmed-cevdet-pasa", tur:"kimdir",
+{ id:"kimdir-ahmed-cevdet-pasa", ic_not:"HAKEM (MAC 16.12, Ç-LAB-1216-2): doğum h.1238 (Mart 1823); h.1239 Eylül 1823'te başladığından Mart 1823 1239 olamaz. Teyit: M. Arslan, TEİS 'Cevdet Paşa'; R. Çiğdem, İHAD 6 (2005) 77-92. Metin 1239→1238 düzeltildi.", tur:"kimdir",
   ad:"Ahmed Cevdet Paşa kimdi? — hem tarihçi hem kanun yapan devlet adamı",
   kisa:"Bulgaristan'ın küçük bir kasabasından çıkıp Osmanlı'nın ilk medenî kanununu yazan adam, aynı zamanda imparatorluğun son büyük vakanüvisiydi.",
-  metin:"1239'da (1823) bugünkü Bulgaristan'daki Lofça'da doğdu, 1312'de (1895) öldü. İstanbul'da sıkı bir medrese ve dil eğitimi aldı, dönemin önde gelen âlimlerinden ders gördü. Kadılık, müfettişlik, valilik ve adliye nazırlığı gibi görevlerde bulunurken bir yandan da yoğun bir bilimsel üretim sürdürdü.\n\n"
+  metin:"1238'de (1823) bugünkü Bulgaristan'daki Lofça'da doğdu, 1312'de (1895) öldü. İstanbul'da sıkı bir medrese ve dil eğitimi aldı, dönemin önde gelen âlimlerinden ders gördü. Kadılık, müfettişlik, valilik ve adliye nazırlığı gibi görevlerde bulunurken bir yandan da yoğun bir bilimsel üretim sürdürdü.\n\n"
     +"En tanınmış eseri Târîh-i Cevdet'tir — 1774 Küçük Kaynarca Antlaşması'ndan 1826'da Yeniçeri Ocağı'nın kaldırılışına kadar uzanan olayları anlatan on iki ciltlik bir tarih. Klasik Osmanlı vakanüvisliğinden farklı olarak Avrupa tarihini de kapsamlı biçimde işler ve İbn Haldun'un tarih felsefesinden etkilenen, kurumsal çöküşü ve olaylar arası neden-sonuç bağını inceleyen analitik bir yöntem kullanır; dönemine göre sade bir dil tercih eder.\n\n"
     +"Tarihçiliğin ötesinde en kalıcı mirası hukuk alanındadır: Mecelle'nin (Osmanlı medenî kanunu, İslam devletleri arasında bu türün ilk derlemesi) hazırlanmasına öncülük etti; Fransız hukukunun toptan alınmasına karşı çıkıp yerli fıkıh birikiminin güncel ihtiyaca uyarlanmasını savundu. Ayrıca Dîvân-ı Ahkâm-ı Adliyye (temyiz mahkemesi) ve Mekteb-i Hukuk (hukuk okulu) gibi modern adlî kurumları kurdu — Osmanlı hukuk altyapısını kökten yeniden şekillendirdi.\n\n"
     +"TDV'ye göre klasik ve modern Osmanlı tarihçiliği arasında bir köprü kurdu: geleneksel anlatı biçimini sistemli kaynak değerlendirmesi ve karşılaştırmalı analizle birleştirdi; eğitim reformları ve dil çalışmalarıyla da Türk fikir hayatını etkiledi.",
@@ -250,10 +250,10 @@ window.EKOKUMA_KURUM = [
   kaynak:"TDV: cevdet-pasa" },
 
 // ── H-0093 · Cezayir'de dayı idaresi ────────────────────────────────────────
-{ id:"teknik-cezayir-dayilik", baslik:"Cezayir'de dayılık — İstanbul'un atadığı paşadan ocağın seçtiği daya", tur:"teknik-bilimsel",
+{ id:"teknik-cezayir-dayilik", ic_not:"HAKEM (MAC 16.12, Ç-LAB-1216-1): 1516 Oruç-Hızır'ın Cezayir'i alışı (Türk idaresi) ile 1519 Osmanlı'ya bağlanma ayrı aşamalardır — V. Çetin, Africania 3/1 s.1-17 (Ekim 1519 himaye mektubu) + İslam Medeniyeti Araştırmaları D. 5/2 (2020) 250-284 (BOA TS.MA.e 757/63). Olay alanı 1516 atlas maddesine bağlı olduğu için değişmedi.", baslik:"Cezayir'de dayılık — İstanbul'un atadığı paşadan ocağın seçtiği daya", tur:"teknik-bilimsel",
   kisa:"İstanbul'un atadığı bir yönetici sonunda göreve hiç gelemez oldu — Cezayir'de asıl gücü kendi seçtikleri dayılar toplamıştı.",
   metin:"■ Osmanlı hâkimiyetinin başlangıcı (1516'dan)\n"
-    +"Cezayir halkı İspanyol işgaline karşı yardım istedi; kardeşler Oruç ve Hızır (Barbaros) Reis 1516'da Cezayir'i aldı. Hayreddin Barbaros, Osmanlı padişahının desteğini alıp şehirde onun adına hutbe okutarak bölgeyi resmen Osmanlı idaresine bağladı.\n\n"
+    +"Cezayir halkı İspanyol işgaline karşı yardım istedi; kardeşler Oruç ve Hızır (Barbaros) Reis 1516'da Cezayir'i aldı. Hayreddin Barbaros, Osmanlı padişahının desteğini alıp şehirde onun adına hutbe okutarak bölgeyi resmen Osmanlı idaresine bağladı (1519; 1516 Türk idaresinin başlangıcıdır).\n\n"
     +"■ 'GARP OCAKLARI' — YARI ÖZERK BİR ASKERÎ SİSTEM\n"
     +"Cezayir, Garp Ocakları denen yarı özerk askerî-idarî yapı içinde yönetildi; sistem dört evreden geçti: beylerbeyilik dönemi (1518-1587), paşalar dönemi (1587-1659), ağalar dönemi (1659-1671) ve deyler dönemi (1671-1830).\n\n"
     +"■ İSTANBUL'LA İLİŞKİ — SIKI DEĞİL GEVŞEK\n"

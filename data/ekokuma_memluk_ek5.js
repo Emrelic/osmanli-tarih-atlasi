@@ -106,6 +106,6 @@ window.EKOKUMA_MEMLUK_EK5 = [
   kesinlik:"rivayet",
   olay:["1516-08-24|Kansu Gavri"],
   kaynak:"AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://islamansiklopedisi.org.tr/kansu-gavri — «bir rivayete göre atından düşerek ölmüş ve cesedi bulunamamıştır.» (Seyyid Muhammed es-Seyyid, c. 24, 2001, s. 314-316) · https://islamansiklopedisi.org.tr/ridaniye-savasi — «Tomanbay’ın yakalanıp idam edilmesiyle (21 Rebîülevvel 923 / 13 Nisan 1517)» (F. Emecen, c. 35, 2008, s. 87-88) · «Memlükler toplarının mevcudiyetine rağmen bunları kullanma becerisine sahip değillerdi.»",
-  ic_not:"Mercidâbık'ın günü bu kartın dayanağı değildir; atlas 1516-08-24 'gün' bu okumada TDV'den teyit edilmedi (okunmadı). Gavri'nin ölüm sebebi için ikinci rivayet okunmadı. Alıntılar WebFetch özeti." }
+  ic_not:"Mercidâbık'ın günü bu kartın dayanağı değildir; atlas 1516-08-24 'gün' bu okumada TDV'den teyit edilmedi (okunmadı). Gavri'nin ölüm sebebi için ikinci rivayet okunmadı. Alıntılar WebFetch özeti. HAKEM (MAC 16.12, Ç-LAB-1216-39): ölüm biçiminde iki rivayet vardır: attan düşme (TDV kansu-gavri) ve felç/oracıkta ölüm (İbn İyâs, Usûl 2016 aktarımı, dergipark 298811); tarih farkı yoktur, ikisi birlikte anılmalı." }
 
 ];
