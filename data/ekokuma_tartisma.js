@@ -182,6 +182,7 @@ window.EKOKUMA_TARTISMA = [
   kesinlik:"tartismali",
   zincir:[],
   olay:["1779-03-21|Aynalıkavak","1783-04-19|Kırım"],
+  "ic_not": "çift teyit (kısmî): k1 TDV sahin-giray (Emecen 2010) + k2. Teyit edilen: Şahin Giray'ın son Kırım hanı olması, Rusya'nın onun üzerinden nüfuz siyaseti yürütmesi (1779-1783), 1783 ilhakı (II. Katerina manifestosu 8 Nisan 1783; ilhak Nisan 1783), Aynalıkavak 1779 (olay 1779-03-21). Teyit edilmeyen: 1745 Edirne doğumu, Venedik eğitimi, han olma yılı 1777 (arama özetleri destekler, okunmadı), Ağustos 1787 Rodos'ta idam (Emecen'e atıf içeren arama özeti; Emecen = k1 yazarı, bağımsız değil), Kefe'ye başkent taşıma çabası. Olay 1783-04-19 (atlas) ile manifesto 8 Nisan 1783 farkı: kaynaklar 8 Nisan manifestosu, 19 Nisan Potemkin'in ilanı gibi farklı belge günleri olabilir; çelişki hükmü verilmedi. [k2: Tarih Dergisi TJH 2026 (Kırım Özel Sayısı) 79-96 (DergiPark article-file/5281616): 'Rusya, son Kırım Hanı Şahin Giray üzerinden ... 1779-1783'; MUTAD 4(11) 2017, 431-448 (DergiPark article-file/381295): 'Rusya'nın Kırım'ı ilhakına dair 8 Nisan 1783' manifesto - okundu]",
   kaynak:"TDV: sahin-giray (Feridun Emecen, 2010)" },
 
 // ══ EKO-TARTISMA (18 Eylül 2026) · DALGA-0067 H-0004 · DALGA-0068 H-0016 + H-0021 ═══
