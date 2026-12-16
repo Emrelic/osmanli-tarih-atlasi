@@ -130,7 +130,7 @@ window.EKOKUMA_DALGA2 = [
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── 8 · 1473-08-11 Otlukbeli Savaşı ────────────────────────────────────────
-{ id:"savas-otlukbeli-1473", tur:"savas-hikayesi",
+{ id:"savas-otlukbeli-1473", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: 11 Ağustos 1473): TDV Otlukbeli Savaşı (Afyoncu) + Narin, Tarih Kritik 2022 (Payda monografisinin tanıtımı). Kapsam: yalnız savaş günü; ikinci kaynak kitap tanıtımıdır (Payda'nın kendi kitabı okunmadı), İlhan Erdem OTAM 2005 yalnız yıl (1473) veriyor.", tur:"savas-hikayesi",
   baslik:"Otlukbeli Savaşı (11 Ağustos 1473)",
   kisa:"Bir hafta önce ağır bir bozgun yaşayan ordu sekiz saatte kazandı; Uzun Hasan ise kendisine çok benzeyen bir beyi geride bırakıp kaçtı.",
   tarih_metin:"16 Rebîülevvel 878 · 11 Ağustos 1473 (Çarşamba)",
