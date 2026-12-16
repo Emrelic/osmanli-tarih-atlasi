@@ -27,7 +27,7 @@
 // ============================================================================
 window.EKOKUMA_P80B = [
 
-{ id:"p80b-tahrir-defterleri-nasil-okunur", tur:"teknik-bilimsel",
+{ id:"p80b-tahrir-defterleri-nasil-okunur", ic_not:"[16.12 teyit-2] çift teyit (yalnız 835/1431 Arvanid defterinin günümüze ulaşan en eski tahrir defterlerinden olduğu ve İnalcık neşri): kartın TDV 'Tahrir' dayanağı + 'Dünden Bugüne Defteroloji', Osmanlı Medeniyeti Araştırmaları Dergisi 22 (2024) s. 38-79, dergipark.org.tr/en/download/article-file/3743434. Tahmini vergi ve yalnız mükellef erkeklerin yazılması sınırlılıkları ikinci kaynakta okunmadı.", tur:"teknik-bilimsel",
   baslik:"Tahrir defteri: kim yazdı, ne yazdı, tarihçi onu nasıl okur — ve 1431 defteri neden 'en eski'?",
   kisa:"Tahrir defterleri bir sancağın köy köy, erkek erkek, tarla tarla dökümüdür; klasik Osmanlı'nın en zengin kaynağıdır, ama gerçek vergiyi değil tahmini vergiyi, bütün nüfusu değil vergi veren erkekleri yazar.",
   metin:"■ Nedir\n"
