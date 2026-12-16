@@ -236,7 +236,7 @@ window.EKOKUMA_ANTLASMA6 = [
   zincir:[],
   olay:["1919-11-27|Neuilly", "1920-01-01|Neuilly"],
   kaynak:"TDV İslâm Ansiklopedisi, 'BULGARİSTAN' ('Savaşı sona erdiren Neully Antlaşması'yla (27 Kasım 1919) Bulgaristan Sırplar lehine belirli bir stratejik toprak kaybına uğramış, Batı Trakya'nın tamamını kaybetmiş, Ege denizi kıyısını Yunanistan'a bırakmak durumunda kalmış ve Güney Dobruca'yı Romanya'ya veren Bükreş Barış Antlaşması hükümlerini de onaylamıştır'; 5 Ekim 1908 bağımsızlık ilânı ve Ferdinand'ın Balkan ittifakındaki rolü; 1909 İstanbul protokolü, 1913 protokolü ve 1919 nizamnâmesi) · TDV İslâm Ansiklopedisi, 'BİRİNCİ DÜNYA SAVAŞI' (Bulgaristan'ın mütareke imzalayarak çekilmesi ve bunun Osmanlı hükümetini mütarekeye zorlaması; 30 Ekim 1918 Mondros)",
-  ic_not:"🔴 TDV ARAMA TUZAĞI (D211): TDV 'BULGARİSTAN' maddesi antlaşmanın adını 'Neully' diye yazıyor; sitede 'Neuilly' araması bu maddede SONUÇ VERMEZ ve `neuilly` slug'ı 302'dir (ölü). Kart okura doğru imlâ ile gelir, alıntı kaynak alanında TDV'nin yazdığı gibi durur. Mütarekenin günü (29 Eylül 1918) TDV'nin bu iki maddesinde geçmez; `sebep.t` alanına yazılan gün genel kabul gören tarihtir ve TDV ile DOĞRULANMADI — kartın metninde gün olarak iddia edilmedi." },
+  ic_not:"🔴 TDV ARAMA TUZAĞI (D211): TDV 'BULGARİSTAN' maddesi antlaşmanın adını 'Neully' diye yazıyor; sitede 'Neuilly' araması bu maddede SONUÇ VERMEZ ve `neuilly` slug'ı 302'dir (ölü). Kart okura doğru imlâ ile gelir, alıntı kaynak alanında TDV'nin yazdığı gibi durur. Mütarekenin günü (29 Eylül 1918) TDV'nin bu iki maddesinde geçmez; `sebep.t` alanına yazılan gün genel kabul gören tarihtir ve TDV ile DOĞRULANMADI — kartın metninde gün olarak iddia edilmedi. ÇİFT TEYİT (UMIT 16.12.2026, 27 Kasım 1919 imzası + Batı Trakya kaybı + Ege erişiminin kapanması + Dobruca): TDV BULGARİSTAN + Preshlenova, BRGÖ 2019/2 s.435. 29 Eylül 1918 mütareke günü bu kaynakta teyit edilmedi." },
 
 // ── 1920 · TRIANON ANTLAŞMASI ──────────────────────────────────────────────
 { id:"antlasma6-trianon-1920", tur:"sebep-sonuc",
@@ -254,6 +254,6 @@ window.EKOKUMA_ANTLASMA6 = [
   zincir:[],
   olay:["1920-06-04|Trianon"],
   kaynak:"TDV İslâm Ansiklopedisi, 'MACARİSTAN' ('4 Haziran günü imzalanan Trianon Antlaşması gereğince Macaristan toprak ve insan kaybına uğradı'; '1920-1938 yılları arasında bir yandan istikrarı sağlama, öte yandan Trianon Antlaşması'nın yeniden gözden geçirilme çabaları sürdürüldü'; Horthy'nin 16 Kasım 1919'da Budapeşte'ye girişi ve 1 Mart 1920'de kral nâibliğine getirilmesi; 1552'de Tımışvar'ın alınması ve ikinci eyaletin kurulması; 'toprakların beşte ikisinde yabancı bir sistemin uygulanması daha önceki tabii gelişmeleri aksattı')",
-  ic_not:"TDV maddesi kaybın miktarını (yüzde, nüfus, hangi bölgeler) VERMİYOR; kart da vermedi — rakam uydurulmadı. Ardıl devletlere geçen bölgelerin listesi için ayrı kaynak gerekir, bu turda okunmadı." }
+  ic_not:"TDV maddesi kaybın miktarını (yüzde, nüfus, hangi bölgeler) VERMİYOR; kart da vermedi — rakam uydurulmadı. Ardıl devletlere geçen bölgelerin listesi için ayrı kaynak gerekir, bu turda okunmadı. ÇİFT TEYİT (UMIT 16.12.2026, 4 Haziran 1920 imza günü + Macaristan'ın toprak ve nüfus kaybı): TDV MACARİSTAN + András Ludányi, Hungarian Cultural Studies 15 (2022) s.4. Horthy'nin 16 Kasım 1919 girişi ve 1 Mart 1920 naipliği teyit edilmedi." }
 
 ];

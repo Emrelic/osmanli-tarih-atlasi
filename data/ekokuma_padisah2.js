@@ -209,7 +209,7 @@ window.EKOKUMA_PADISAH2 = [
   kesinlik:"kesin",
   olay:["1922-11-17|Vahdeddin'in İstanbul'dan ayrılışı"],
   kaynak:"TDV: mehmed-vi (Cevdet Küçük)",
-  ic_not:"Malaya'nın 'zırhlı' (HMS Malaya, savaş gemisi) olduğu TDV'de 'Malaya adlı gemi' diye geçer; 'zırhlı' nitelemesi genel bilgi — Emre isterse 'gemi' denebilir. Harington'ın unvanı ('işgal kuvvetleri komutanı') TDV'de yok, yalnız adı var. Son cümle (paranın yetmemesi) TDV'nin San Remo bölümüne dayanır; ayrıntısı ikinci kartta.",
+  ic_not:"Malaya'nın 'zırhlı' (HMS Malaya, savaş gemisi) olduğu TDV'de 'Malaya adlı gemi' diye geçer; 'zırhlı' nitelemesi genel bilgi — Emre isterse 'gemi' denebilir. Harington'ın unvanı ('işgal kuvvetleri komutanı') TDV'de yok, yalnız adı var. Son cümle (paranın yetmemesi) TDV'nin San Remo bölümüne dayanır; ayrıntısı ikinci kartta. ÇİFT TEYİT (UMIT 16.12.2026, 17 Kasım 1922 Cuma sabahı Yıldız'dan ayrılış, Harington, HMS Malaya, Akdeniz filosu komutanının karşılaması, Malta yönü): TDV mehmed-vi (Cevdet Küçük) + Mengeş (Atatürk Yolu 75, 2024, s. 177-193; İngiliz Yüksek Komiser Vekili Henderson'ın 17 Kasım 1922 raporu ve İtalyan basını). Gün düzeyi: şömine/evrak, mücevher makbuzu, kutsal emanet ret, 20.000 lira ve 'Malta adı geçmesin' ricası ile son gecenin Cihannümâ Köşkü'nde geçirilmesi teyit edilmedi.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── VI. MEHMED (VAHDEDDİN) (2) ──────────────────────────────────────────────
