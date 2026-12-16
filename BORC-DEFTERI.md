@@ -376,6 +376,10 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 
 | Tarih | Ne | Kanıt |
 |---|---|---|
+| 16.12 | B-KAYNAK-1202-2a (kısmen): Malayâlî Muhtırası 11 Ocak 1891 (Shanlax 2018, tek akademik tanık, ic_not m-016428); Durbar Okulu 1853/1854 çelişkisi ic_not m-015570. KALAN: Durbar kesin gün, Malayâlî 2. kaynak | Mac okuyucu CEVAP-EMRELIC E-1/E-2, emrelic-borc-1216-1 |
+| 16.12 | B-KAYNAK-1202-2b (kısmen): Nepal-Tibet 1788 yıl teyitli (Michaels-Xu 2026), Mîrâ Bâî 1547=ölüm yılı çelişki, Bani Thani c.1750-75; De Lannoy 1745 ve Gouri Parvati Bai 17 Haziran 1817 OKUNMADI | CEVAP-EMRELIC E-3..E-7 |
+| 16.12 | B-HAVVA-1215-12 ① (kısmen): Fas-Kongo (Neukamerun) sözleşmesi imza günü 4 Kasım 1911 (AJIL 6 Suppl. 1912, Berlin); sınır maddesi okundu; YÜRÜRLÜK günü okunmadı, hatlar henüz yazılmadı | CEVAP-EMRELIC E-8 |
+| 16.12 | B-EMRELIC-1215-3 (kısmen): Inini kararnamesi 6 Haziran 1930 (Fransız Senatosu raporu 1961-62 no 228 s.12; 6 Mart görülmedi); Transürdün batı sınırı memorandumu 23 Eylül 1922 (Hansard 24.6.1925), 29 Eylül 1923 yürürlük OKUNMADI; Uganda-Kenya Order in Council 1 Şubat 1926 (arama özeti); Jubaland devri 29.6.1925 OKUNMADI. Atlasta Inini/Jubaland maddesi hâlâ YOK | CEVAP-EMRELIC E-9..E-12 |
 | 25.11 | B-POSTIT-197: post-it #197 cevabı, token yenilendikten sonra yazıldı (cozuldu); düzeltme e77378592 origin/main'de | issuecomment-7171485757 |
 | 19.11 | 20 aktif dilde çeviri borcu 0 (olay/devlet/arayüz) | HAVVA ve LAB ölçümü, `ceviri.py denetim` açık borç 0; yetim temizliği `cfbb53a7` |
 | 19.11 | 14 `worktree-agent-*` dalının `main`'de olduğu doğrulandı | HAVVA git cherry 16/16 |
