@@ -81,7 +81,7 @@ window.EKOKUMA_P76D = [
     +"Dört denemenin üçü aynı üç sebeple söndü: hoca yok, hazırlıklı öğrenci yok, para yok. Üniversite kurmanın bina ve kararname işi olmadığı, bir öğretim kademesinin kendisinden önceki kademeye dayandığı buradan görülür — nitekim kalıcı dârülfünun, idâdî ve rüşdiye ağının belli bir yoğunluğa ulaşmasından sonra tutunabilmiştir.",
   kesinlik:"kesin",
   olay:["1863-01-13|Dârülfünun"],
-  kaynak:"TDV: darulfunun (Ekmeleddin İhsanoğlu)" , "ic_not": "16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor."},
+  kaynak:"TDV: darulfunun (Ekmeleddin İhsanoğlu)" , "ic_not": "16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor. || 16.12 TEYİT2-2 [tek]: TDV: 1846 Meclis-i Maârif-i Umûmiyye ile dârülfünun kararı, 13 Ocak 1863 Derviş Paşa'nın fizik-kimya dersi (İbrâhim Edhem Paşa nezâretinde), 1863 serbest dersler, 1869 nizamnâme ile Dârülfünûn-ı Osmânî: kartla uyumlu. Kartın 20 Şubat 1870 açılışı ve Efgânî olayı okunan bölümde yok (maddenin ilk 7000 karakteri okundu); ikinci kaynak okunmadı. [k1: Ekmeleddin İhsanoğlu, 'Dârülfünun', TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/darulfunun]"},
 
 // ── H-0010 · Dârülfünun (② 1453 tartışması) ───────────────────────────────
 { id:"tartisma-universite-kurulus-yili-1453-mi-1863-mu", baslik:"Üniversitenin kuruluş yılı: 1453 mü, 1863 mü?", tur:"tartisma",
@@ -149,7 +149,7 @@ window.EKOKUMA_P76D = [
     +"Şûrâ-yı Devlet'in doğduğu bölünme, Dîvân-ı Ahkâm-ı Adliyye'nin de doğum belgesidir: yüksek yargı ile idarenin ayrılması aynı iradeyle olmuştur. Buna karşılık Dîvân-ı Muhâsebât'ın kuruluş tarihi ve yetkileri, taranan ansiklopedi maddeleri arasında müstakil bir madde olarak bulunamadı — bu kartta o kurum hakkında hüküm verilmemiştir. Anayasa mahkemesi türünden bir denetim mercii ise Osmanlı kurumsal düzeninde bu tarihlerde mevcut değildir; Kanûn-ı Esâsî'nin denetim düzeni meclis ve padişah yetkileri üzerinden kurulmuştur.",
   kesinlik:"kesin",
   olay:["1868-05-10|Şûrâ"],
-  kaynak:"TDV: sura-yi-devlet (Ali Akyıldız) · divan-i-muhasebat müstakil madde olarak bulunamadı" , "ic_not": "16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor."},
+  kaynak:"TDV: sura-yi-devlet (Ali Akyıldız) · divan-i-muhasebat müstakil madde olarak bulunamadı" , "ic_not": "16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor. || 16.12 TEYİT2-2 [tek]: TDV'de 5 Mart 1868 irade (Meclis-i Ahkâm-ı Adliyye ikiye bölündü), Midhat Paşa Şûrâ'nın, Cevdet Paşa Dîvân'ın başında, iç tüzük 1 Nisan 1868, açılış 10 Mayıs 1868, beş daire: kartla aynen uyumlu. İkinci bağımsız kaynak okunmadı. [k1: Ali Akyıldız, 'Şûrâ-yı Devlet', TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/sura-yi-devlet]"},
 
 // ── H-0019 · Galatasaray Mekteb-i Sultânîsi ───────────────────────────────
 { id:"teknik-galatasaray-mekteb-i-sultanisi-1868", baslik:"Galatasaray Mekteb-i Sultânîsi (1868)", tur:"teknik-bilimsel",
@@ -169,7 +169,7 @@ window.EKOKUMA_P76D = [
     +"Mektep, devlet kadrolarına — özellikle Hariciye'ye — Batı dili bilen memur yetiştiren ana kanallardan biri oldu. Osmanlı modernleşmesinde okul, kanun kadar belirleyici bir araçtır: bir nesil sonrasının kadrosu bu sıralarda kurulur.",
   kesinlik:"kesin",
   olay:["1868-09-01|Galatasaray"],
-  kaynak:"TDV: galatasaray-mekteb-i-sultanisi (Adnan Şişman)" , "ic_not": "16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor."},
+  kaynak:"TDV: galatasaray-mekteb-i-sultanisi (Adnan Şişman)" , "ic_not": "16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor. || 16.12 TEYİT2-2 [cift]: 1 Eylül 1868 törenle öğretim, açılışta 409 öğrenci ve Papalığın Katoliklere yasağı iki kaynakta uyumlu. TDV ayrıca 172 müslüman/237 gayrimüslim dağılımı, cemaat kırılımı, Duruy'nin programı hazırlaması, Mart 1870'te 640 öğrenci (273/367) ve ulemâdan muhalefet gelmemesini doğrular (tek kaynak). İhsanoğlu Duruy'nin programı hazırladığını yazmaz (yalnız destek sözü) ve açılış dağılımını vermez: bu iki iddia yalnız TDV'de. [k1: TDV 'Galatasaray Mekteb-i Sultânîsi', Adnan Şişman (islamansiklopedisi.org.tr/galatasaray-mekteb-i-sultanisi, Chrome ile tam okundu)] [k2: Ekmeleddin İhsanoğlu, 'Dârulfünûn Tarihçesine Giriş (II)', Belleten 57/218 (Nisan 1993), s. 201-240, belleten.gov.tr/tam-metin/2248/tur (okundu)]"},
 
 // ── H-0021 · Bulgar Eksarhlığı ────────────────────────────────────────────
 { id:"teknik-bulgar-eksarhligi-1870-kilise-ve-kimlik", baslik:"Bulgar Eksarhlığı (1870) — kilise ve millet", tur:"teknik-bilimsel",
@@ -222,7 +222,7 @@ window.EKOKUMA_P76D = [
     +"Çırağan Baskını, meşrutiyet muhalefetinin fikir alanından eylem alanına taştığı ender anlardan biridir ve sonucu ağır olmuştur: hadise, 1878'de meclisin tatil edildiği ve muhalefetin dağıtıldığı ortamda idarenin elini güçlendirmiş, V. Murad'ı tahta döndürme ihtimalini fiilen kapatmıştır.",
   kesinlik:"kesin",
   olay:["1878-05-20|Çırağan"],
-  kaynak:"TDV: ali-suavi (Abdullah Uçman) · yeni-osmanlilar-cemiyeti · “Yedi Sekiz Hasan Paşa” müstakil maddesi bulunamadı" , "ic_not": "16.12 TEYİT2 [okunmadi]: Arama (encyclopedia.com/archive.org) ilgili sayfa vermedi; TDV Chrome ile denenmedi."},
+  kaynak:"TDV: ali-suavi (Abdullah Uçman) · yeni-osmanlilar-cemiyeti · “Yedi Sekiz Hasan Paşa” müstakil maddesi bulunamadı" , "ic_not": "16.12 TEYİT2 [okunmadi]: Arama (encyclopedia.com/archive.org) ilgili sayfa vermedi; TDV Chrome ile denenmedi. || 16.12 TEYİT2-2 [cift]: 20 Mayıs 1878 Çırağan baskını, V. Murad'ı tahta çıkarma amacı, Balkan muhacirleriyle gelen Ali Suâvi'nin çatışmada ölümü üç kaynakta uyumlu (TDV: 1839-1878, ~250 kişi; Belleten: 20 Mayıs 1878, eski Yeni Osmanlı, 'bir saatten kısa sürede fiyasko'; FRUS: 20 Mayıs, ölenler arasında Ali Suavi). Katılımcı sayısı kaynaklarda değişir (TDV ~250; FRUS 'birkaç yüz'; Belleten 40-50 ölü); kartın ~250'si TDV ile uyumlu. [k1: Abdullah Uçman, 'Ali Suâvi', TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/ali-suavi] [k2: Burhan Çağlar, 'Turmoil in the Capital', Belleten 85/302 (2021), s.133-153, belleten.gov.tr/eng/full-text/3651/eng; FRUS 1878 d518, history.state.gov/historicaldocuments/frus1878/d518]"},
 
 // ── H-0006 · Kuleli Vak'ası ───────────────────────────────────────────────
 { id:"sebep-sonuc-kuleli-vakasi-1859", baslik:"Kuleli Vakası (1859) — padişaha karşı ilk gizli cemiyet", tur:"sebep-sonuc",
