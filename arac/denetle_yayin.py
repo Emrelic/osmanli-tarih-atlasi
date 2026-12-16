@@ -1241,6 +1241,10 @@ def main():
         "data/donemler.js":              "kodlandı (29 Eyl 2026) — yayına donem_parcalar.js + donemler_ust.js gidiyor (54,79 → 10,94 MB, ×5,03, gidiş-dönüş BİREBİR); bu dosya ARAÇ girdisi, yerelde `py arac/kodla.py coz-c data data/donemler.js donem` ile üretilir",
         "data/petek_govde.js":           "kodlandı (29 Eyl 2026) — yayına petek_govde_parca.js + petek_govde_ust.js gidiyor (11,06 → 2,12 MB, ×5,2, gidiş-dönüş BİREBİR); açılışta değil, antlaşma farkı kutusu açılınca yükleniyor; `uret_devirler.py` girdisi, yerelde `py arac/kodla.py coz-c data data/petek_govde.js govde` ile üretilir",
         "data/ad_esanlam.js":            "eşanlamlı ad sözlüğü — ARAÇ girdisi (Budin↔Buda, Üsküp↔Skopje); tarayıcıya gitmez",
+        "data/ekokuma_kart_1216_2a.js":  "EMRELIC 16 Ara 2026: ek okuma kartları (ikinci kaynak turu); siteye BAĞLI DEĞİL — js/app.js _EKOKUMA_DOSYA_ADLARI'na eklemek Mac işi (kart görünürlüğü yayin_adayi işaretlerine bağlı)",
+        "data/ekokuma_kart_1216_2b.js":  "EMRELIC 16 Ara 2026: ek okuma kartları (yeni önem-5); siteye BAĞLI DEĞİL — js/app.js _EKOKUMA_DOSYA_ADLARI'na eklemek Mac işi (yayin_adayi işaretleri önce gözden geçirilecek)",
+        "data/ekokuma_tartisma_1216m1.js": "UMIT 16 Ara 2026: Hollanda/Danimarka tartışma kartları (hepsi yayin_adayi:false); siteye bağlama sonraki parti",
+        "data/ekokuma_tartisma_1216m2.js": "UMIT 16 Ara 2026: Hollanda/Danimarka tartışma kartları (hepsi yayin_adayi:false); siteye bağlama sonraki parti",
         "data/devletler_bk_ok106.js":    "`bk:` zamanlı başkent yaması — koordinatör işler, tarayıcıya gitmez",
         "data/gecitler.js":              "geçit verisi — motor/araç girdisi, tarayıcıya gitmez",
 
