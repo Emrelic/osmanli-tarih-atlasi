@@ -1,12 +1,13 @@
 # UMIT raporu — 16.12.2026 — UMIT 16 ARALIK
 ## Yapılan (dal + commit)
-- T2 gün teyidi 117 satır: umit-teyit-1216-1 @ce45c437d, -2 @6b736c90a, -3 @7fa10bc26 (≈11 çift teyit, 12 tek kaynak, 10 çelişki).
-- Hollanda/Danimarka 5 tartışma kartı: umit-teyit-1216-4 @3b668eb4d (data/ekokuma_tartisma_1216m1.js 3 kart, m2.js 2 kart, hepsi yayin_adayi:false; Hollanda-korsan kartı ZAYIF: tek kaynak günü, 2. kaynak LAB'a). BORC: D-KABILE-VARSAYILAN-1216, D-TEYIT-T2-KALAN-1216 (@0d1efb331).
+- T2 gün teyidi: umit-teyit-1216-1/-2/-3. Hollanda/Danimarka 5 kart: -4 @3b668eb4d. Pay8 id listesi (100 kart): -5 @4dd28253a.
+- BORÇ ödeme (kısmi, tümü tek kaynak): -6 @0d83bbf29 (denetim/BORC-ODENDI-UMIT-1216.md + U1/U2/U3.tsv): Hansetag Haziran 1669, Antalya 28 Mart 1919 (çift), Sakız TDV kalır, Tarawa/Funafuti/Boston/Zencan/Rey/5 antik madde.
+- kaynak-okuma-istek @51ac07d7c: ISTEK-UMIT.tsv 16 istek (TDV/Iranica/ödünç-kilitli).
 ## Yarım
-- Chrome (Browser 1) ile yeniden okuma: Craiova'da denendi, yalnız Vikipedi/popüler site çıktı; ~25 satır borçta (denendi/denenmedi ayrı). Kartların KASA'da tür kaydı (tartisma-meselesi) gerek.
+- Ödenmeyen: B14 (22 Osmanlı yeri), Venedik borçları, B13 Daru/Vanimo, Cezayir yerleşimleri (denenmedi); B9/B10 çoğu okunmadı.
 ## Yapılacak
-- Yeni görev bekliyorum: ③ yeni ülke adayları (lab-teyit-1216-pay2'deki 100 id'ye ve öncelik-143'e dokunmadan).
+- Pay8: 100 kartın teyidi şimdi başlıyor; sonra yeni ülke adayları.
 ## Emre'den beklenen
-- Yok (kapsam varsayılanı BORC'ta).
+- Yok.
 ## Ölçülemeyen
-- Teyitlerin çoğu arama özetine dayalı; kart m2 token ≈ 70-110k/ajan.
+- Veri dosyalarına yazılmadı; kararlar öneridir (KASA/LAB uygular).
