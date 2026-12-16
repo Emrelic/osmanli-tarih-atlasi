@@ -61,7 +61,8 @@ window.EKOKUMA_KADIN = [
   not:"Şehzade Mustafa'nın idamındaki payının büyüklüğü tartışmalı; evlilik/vakıf/ölüm tarihleri kesindir.",
   kesinlik:"tartismali",
   olay:["1534-01-01|Hürrem","1536-03-15","1553-10-05|Mustafa","1555-09-29","1558-04-15"],
-  kaynak:"TDV: hurrem-sultan" },
+  kaynak:"TDV: hurrem-sultan",
+  ic_not:"ÇİFT TEYİT (LAB 16.12.2026, yalnız ölüm günü: 15 Nisan 1558): TDV hurrem-sultan + Edebiyat Kuramları ve Eleştiri, Özel Sayı, Ekim 2024, 296-316. Nikâh (1533-34) yalnız yıl düzeyinde; 1536/1553/1555 olay günleri okunmadı. TDV ayağı kartın kendi gövde-okundu kaydıdır (16.12 TDV WebFetch 403 verdi, yeniden açılamadı)." },
 
 { id:"kimdir-nurbanu-sultan", tur:"kimdir",
   ad:"Nurbânû Sultan",
@@ -85,7 +86,8 @@ window.EKOKUMA_KADIN = [
   metin:"I. Ahmed'in hasekisi; IV. Murad ve Sultan İbrahim'in annesi, IV. Mehmed'in büyükannesiydi. IV. Murad on bir-on iki yaşında tahta çıktığında (1623) devlet işlerini fiilen yürüttü. İbrahim'in akıl sağlığı sorunları nedeniyle onun döneminde de (1640-48) etkisini sürdürdü. IV. Mehmed'in 1648'de yedi yaşında cülûsundan sonra \"Büyük Vâlide\" sıfatıyla nâiplik yaptı, ama bu kez genç padişahın öz annesi Turhan Hatice Sultan ile bir güç mücadelesine girdi. Bu çekişme 2 Eylül 1651'de, Turhan tarafını tutan bir grup ağanın Kösem'i harem içinde öldürmesiyle sonuçlandı — Osmanlı tarihinde bir vâlide sultanın bu şekilde öldürülmesinin tek örneğidir.",
   kesinlik:"kesin",
   olay:["1623-09-10","1640-02-09","1648-08-08","1651-09-02"],
-  kaynak:"TDV: kosem-sultan" },
+  kaynak:"TDV: kosem-sultan",
+  ic_not:"ÇİFT TEYİT (LAB 16.12.2026, yalnız ölüm günü: 2 Eylül 1651): TDV kosem-sultan + Cihannüma Tarih ve Coğrafya Araştırmaları Dergisi I/2 (2015), 131-143. Murad IV cülusu (1623) ve 1640/1648 olayları okunmadı. TDV ayağı kartın kendi gövde-okundu kaydıdır (16.12 TDV WebFetch 403 verdi, yeniden açılamadı)." },
 
 { id:"kimdir-turhan-hatice-sultan", tur:"kimdir",
   ad:"Turhan Hatice Sultan",

@@ -157,7 +157,8 @@ window.EKOKUMA_KURUM = [
     +"Bu dönemde Fransa (ferme générale) ve başka Avrupa devletlerinin de benzer vergi-iltizamı usulleri uyguladığı genel tarih bilgisidir, ama bu kart için okunan TDV kaynağı (malikâne maddesi) bu kıyası KENDİSİ yapmıyor — karşılaştırmalı rakam ya da doğrudan atıf vermiyor. §4 kuralı gereği bu kıyas burada YAZILMADI; ayrı bir akademik kaynak taraması gerektirir, `bulunamadı`.",
   kesinlik:"kesin",
   olay:["1695-01-01|malikâne"],
-  kaynak:"TDV: malikane" },
+  kaynak:"TDV: malikane",
+  ic_not:"ÇİFT TEYİT (LAB 16.12.2026, yıl düzeyi: 1695 malikâne, ömür boyu süre, sabit yıllık vergi, muaccele): TDV malikane + Ayşe Şimşek, 'The Malikane System in Ottoman Tax Law', Afro Eurasian Studies 10/2 (2022), 5-26. Gün yok; olay tarihi 1695-01-01 yıl yer tutucusudur." },
 
 // ── H-0085 · Osmanlı'da doğrudan-olmayan yönetim statüleri ──────────────────
 { id:"teknik-osmanli-tabi-statu-listesi", baslik:"Osmanlı'ya tâbi topraklar ve statüleri", tur:"teknik-bilimsel",
@@ -231,7 +232,8 @@ window.EKOKUMA_KURUM = [
     +"Ana eseri Ravzatü'l-Hüseyn (halk arasında 'Naîmâ Tarihi'), büyük ölçüde daha önceki bir yazarın (Ahmed Efendi) notlarına dayanır; son hâli yaklaşık 1000-1070 (1592-1660) yıllarını kapsar ve ölümünden sonra, 1147'de (1734) İbrâhim Müteferrika tarafından iki cilt hâlinde basıldı — Türkçe olarak matbaada basılan ilk büyük tarih eserlerinden biridir. TDV'ye göre eseri canlı anlatımı, olayların arka planına dair titiz dikkati ve çok sayıda kaynağı ustalıkla birleştirmesiyle sonraki Osmanlı tarihçileri ve modern araştırmacılar için etkili bir örnek oldu.",
   kesinlik:"kesin",
   olay:["1702-01-01|Naîmâ vakanüvis oldu","1734-01-01|Ravzatü'l-Hüseyn basıldı"],
-  kaynak:"TDV: naima" },
+  kaynak:"TDV: naima",
+  ic_not:"ÇİFT TEYİT (LAB 16.12.2026, yıl düzeyi: 1655 doğum, 1702 eserin sunulması, 1716 ölüm, 1734 ilk baskı): TDV naima + Vildan Çalışkan, 'Mustafa Naîmâ Efendi'nin Târih-i Nâmâ Bağlamında Tarihçiliği', 2022 (dergipark). Gün düzeyi teyit edilmedi; vakanüvis unvanı ile eserin sunulması ayrı olgulardır." },
 
 { id:"kimdir-ahmed-cevdet-pasa", tur:"kimdir",
   ad:"Ahmed Cevdet Paşa kimdi? — hem tarihçi hem kanun yapan devlet adamı",

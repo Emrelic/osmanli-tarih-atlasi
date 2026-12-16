@@ -1,0 +1,56 @@
+ad_alani	id	tur	ilk_gun	baslik	kaynak_kisa	tek
+EKOKUMA	yeniceri-ocagi-kurulusu	sebep-sonuc	1352-03-01		KAYNAK<20	
+EKOKUMA	antlasma-karlofca-1699	antlasma	1699-01-26	Karlofça Antlaşması (1699) — cephe cephe hükümler	KAYNAK<20	
+EKOKUMA_ANTLASMA2	antlasma-yas-1792	antlasma	1792-01-09	Yaş Antlaşması (1792) — hükümler	KAYNAK<20	
+EKOKUMA_ANTLASMA2	sebep-sonuc-yas-1792	sebep-sonuc	1783-04-19		KAYNAK<20	
+EKOKUMA_ANTLASMA2	sebep-sonuc-karlofca-1699	sebep-sonuc	1697-09-11		KAYNAK<20	
+EKOKUMA_MAGAZIN	fatih-gizli-mektup-1451	magazin	1451-02-18	Düğünden tahta: Çandarlı'nın gizli mektubu	KAYNAK<20	
+EKOKUMA_MAGAZIN	fatih-zehir-iddiasi	magazin	1481-05-03	Fâtih'in ölümü: nikris mi, zehir mi?	KAYNAK<20	
+EKOKUMA_MAGAZIN	yavuz-olum-ur	magazin	1520-09-21	Sırttaki ur: Yavuz'un son iki ayı	KAYNAK<20	
+EKOKUMA_MAGAZIN	kanuni-olumu-gizlendi	magazin	1566-09-07	Tahtın altındaki tabut	KAYNAK<20	
+EKOKUMA_MAGAZIN	murad4-tebdil-machiavelli-rivayeti	magazin	1623-09-10	Kılık değiştiren padişah ve Machiavelli rivayeti	KAYNAK<20	
+EKOKUMA_MAGAZIN	murad4-revan-senligi-gecesi	magazin	1635-08-08	Zafer şenliğinin ilk gecesi	KAYNAK<20	
+EKOKUMA_MAGAZIN	abdulhamid-yildiz-suikasti-sohbet	magazin	1905-07-21	Uzayan bir sohbet ve patlayan bomba	KAYNAK<20	
+EKOKUMA_MAGAZIN	abdulhamid-selanik-marangoz	magazin	1909-04-27	Gece yarısı sürgün ve marangoz padişah	KAYNAK<20	
+EKOKUMA_MAGAZIN	mehmed3-culus-gecesi-1595	magazin	1595-01-27	Cülus gecesi: cevap veremeyen padişah	KAYNAK<20	
+EKOKUMA_MAGAZIN	mehmed3-sehzade-mahmud-fal-1603	magazin	1603-12-20	Falcının kâğıdı: Şehzade Mahmud'un sonu	KAYNAK<20	
+EKOKUMA_MAGAZIN	mustafa1-kizlar-agasi-cikaran-indiren-1618	magazin	1617-11-22	Doksan altı gün arayla: tahta çıkaran da indiren de aynı ağa	KAYNAK<20	
+EKOKUMA_MAGAZIN	osman2-hac-niyeti-katl-1622	magazin	1622-05-20	Yırtılan fetva ve Yedikule	KAYNAK<20	
+EKOKUMA_MAGAZIN	mustafa1-kubbeyi-delen-asiler-1622	magazin	1622-05-20	Kubbeyi delip padişah çıkaran âsiler	KAYNAK<20	
+EKOKUMA_MAGAZIN	mehmed4-avci-sultan-hal-1687	magazin	1687-08-01	Tazılarını dağıtan padişah	KAYNAK<20	
+EKOKUMA_MAGAZIN	abdulaziz-olumu-intihar-cinayet-1876	magazin	1876-05-30	Makas, yarım muayene ve Yıldız Mahkemesi	KAYNAK<20	
+EKOKUMA_MAGAZIN	murad5-kisa-saltanat-kacirma-1876	magazin	1876-08-31	Havuza atlayan padişah, kadın kılığındaki kurtarıcılar	KAYNAK<20	
+EKOKUMA_MIMARI	mimari-mostar-koprusu	mimari	1566-01-01	Mostar Köprüsü — 28,59 metrelik tek kemer	KAYNAK<20	
+EKOKUMA_SH104	topkapi-sarayi-insasi	sebep-sonuc	1453-05-29		KAYNAK<20	
+EKOKUMA_KADIN	kimdir-hurrem-sultan	kimdir	1534-01-01		KAYNAK<20	
+EKOKUMA_KADIN	kimdir-safiye-sultan	kimdir	1595-01-17		KAYNAK<20	
+EKOKUMA_KADIN	kimdir-kosem-sultan	kimdir	1623-09-10		KAYNAK<20	
+EKOKUMA_KADIN	kimdir-turhan-hatice-sultan	kimdir	1648-08-08		KAYNAK<20	
+EKOKUMA_STATU	statu-kirim-hanligi	tartisma	1475-06-06		KAYNAK<20	
+EKOKUMA_STATU	statu-fas	tartisma	1578-08-04		KAYNAK<20	
+EKOKUMA_KURUM	teknik-narh-defterleri	teknik-bilimsel	1640-01-01	Narh defterleri — fiyatı kim belirlerdi?	KAYNAK<20	
+EKOKUMA_KURUM	teknik-osmanli-egitim-sistemi	teknik-bilimsel	1470-01-01	Osmanlı eğitim sistemi — medrese ve basamakları	KAYNAK<20	
+EKOKUMA_KURUM	teknik-iltizam-sistemi	teknik-bilimsel	1695-01-01	İltizam sistemi — vergiyi satışa çıkaran devlet	KAYNAK<20	
+EKOKUMA_KURUM	kimdir-nesri	kimdir			KAYNAK<20	
+EKOKUMA_KURUM	kimdir-naima	kimdir	1702-01-01		KAYNAK<20	
+EKOKUMA_KURUM	kimdir-ahmed-cevdet-pasa	kimdir	1774-07-21		KAYNAK<20	
+EKOKUMA_KURUM	teknik-cezayir-dayilik	teknik-bilimsel	1516-01-01	Cezayir'de dayılık — İstanbul'un atadığı paşadan ocağın seçtiği daya	KAYNAK<20	
+EKOKUMA_KURUM	teknik-osmanli-fas-iliskileri	teknik-bilimsel	1554-01-01	Osmanlı-Fas ilişkileri	KAYNAK<20	
+EKOKUMA_TOPLUM	kahve-kahvehane-yasagi	sebep-sonuc	1554-06-01		KAYNAK<20	
+EKOKUMA_TOPLUM	tutun-yasagi-kaldirilmasi	sebep-sonuc	1633-10-01		KAYNAK<20	
+EKOKUMA_TOPLUM	timar-avrupa-feodalizm-farki	tartisma	1827-02-01		KAYNAK<20	
+EKOKUMA_TOPLUM	mahalle-teskilati-sorumluluk	tartisma	1864-06-01		KAYNAK<20	
+EKOKUMA_TOPLUM	mehter-yeniceriyle-birlikte-lagvi	sebep-sonuc	1826-06-15		KAYNAK<20	
+EKOKUMA_TOPLUM	muteferrika-matbaasi-kurulusu	sebep-sonuc	1727-07-05		KAYNAK<20	
+EKOKUMA_TOPLUM	darussaade-agasi-harem-hiyerarsisi	sebep-sonuc			KAYNAK<20	
+EKOKUMA_TOPLUM	kolelik-pencik-kanunundan-kalkisa	sebep-sonuc	1362-03		KAYNAK<20	
+EKOKUMA_TOPLUM	osmanli-ingiliz-ticaret-mekanizmasi-1580	sebep-sonuc	1580-01-01		KAYNAK<20	
+EKOKUMA_TOPLUM	feshane-osmanli-sanayilesme-girisimi	sebep-sonuc	1833-06-01		KAYNAK<20	
+EKOKUMA_TOPLUM	lonca-esnaf-teskilati	sebep-sonuc	1230-06-01		KAYNAK<20	
+EKOKUMA_TOPLUM	hat-sanati-sheyh-hamdullah-hafiz-osman	sebep-sonuc	1520-01-01		KAYNAK<20	
+EKOKUMA_TOPLUM	ebru-sanati-ipek-yolundan-istanbula	sebep-sonuc			KAYNAK<20	
+EKOKUMA_TOPLUM	iznik-cinicilik-cokusu	sebep-sonuc			KAYNAK<20	
+EKOKUMA_DUNYA	dunya5-demirbas-sarl-bender-kalabalik	kimdir	1711-07-21	Demirbaş Şarl Bender'de — Osmanlı'nın konuğu olan İsveç kralı		TEK
+EKOKUMA_VEZIR	kimdir-evliya-celebi	kimdir	1611-03-25		KAYNAK<20	
+EKOKUMA_VEZIR	tartisma-evliya-celebi-guvenilirlik	tartisma	1632-01-01		KAYNAK<20	
+EKOKUMA_VEZIR	kimdir-rustem-pasa	kimdir	1544-12-02		KAYNAK<20	
