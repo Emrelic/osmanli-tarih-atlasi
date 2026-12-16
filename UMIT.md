@@ -1,11 +1,12 @@
-# UMIT raporu — 16 Aralık 2026 — UMIT 15 ARALIK (devir)
-## Yapılan
-- umit-hizli-yol-1216: hızlı yol aday listesi (19 kart, 44c1e196a); kabile kapsam borcu D-KABILE-KAPSAM-1216; Kuzey aday TSV (16 aday); 7 kapalı kart `data/ekokuma_tartisma_1216k.js` (Almanya 4: Kayzer 1898, 1914 ittifak kararı, Oppenheim/cihat, Vasvár; İsveç 3: Bender 1713, Poltava/Prut, 1739 ittifakı); Ç-TARTISMA-28..32, D-TARTISMA-1216k. Maliyet ≈50k token/kart (hedef ≤35k aşıldı).
-## Yapılmakta
-- Yok.
+# UMIT raporu — 16.12.2026 03:15 — UMIT 16 ARALIK (makine koordinatörü, /devir makine UMIT)
+## Yapılan (dal + commit)
+- Devraldım: önceki UMIT raporu (03:10) okundu. umit-hizli-yol-1216 (44c1e196a) origin'de, KASA kapısını bekliyor; itilmemiş commit yok, stash 0, süren atlas süreci 0.
+## Yarım (neden, nerede)
+- Yarım iş yok. Ana checkout main, origin/main'in 2148 commit gerisinde (ölçmeden önce güncellenmeli; yazmıyorum). Commit'siz: umit19_*.tsv (4 dosya, eski UMIT-19 çıktısı) + bash.exe.stackdump — silmedim, Emre'ye sorulacak.
+- Eski push worktree'leri atlas-push-0de452ql / atlas-push-ejq8nmf1 (HEAD detached, 15276 commit'siz dosya) — silme Emre onayı ister.
 ## Yapılacak
-- ATLANDI: Goltz, Bismarck, İsveç 1788. OKUNMADI: Hollanda 4, Danimarka 1 aday. Kabile kapsamı Emre'den bekleniyor.
+- GENEL'den yeni görev bekliyorum (kabile pilotu bitti; kalan: Hollanda 4 + Danimarka 1 aday OKUNMADI).
 ## Emre'den beklenen
-- Kabile kapsamı (D-KABILE-KAPSAM-1216). KASA: tartisma-meselesi tür kaydı.
+- D-KABILE-KAPSAM-1216 (kabile kapsamı); eski worktree/umit19 tsv silme izni.
 ## Ölçülemeyen
-- Bağlam doluluğu. 1216k kartlarında Karpat kısmen okundu; Ünver tez sayfaları '~'.
+- Bağlam doluluğu, haftalık kullanım (get_usage bu oturumda yok).
