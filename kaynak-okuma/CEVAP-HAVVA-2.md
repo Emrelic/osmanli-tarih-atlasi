@@ -3,6 +3,18 @@
 Okuma: Mac'te gerçek Chrome + curl/PDF/archive.org düz metni. Arama özeti "okundu" sayılmadı. Alıntılar kısa.
 Romanin = S. Romanin, *Storia documentata di Venezia*, Venezia 1853-1861 (archive.org `romanin-storia-documentata-di-venezia-v-N`, OCR metni; rakam OCR hatası olabilir).
 
+## Parça 3 (okunamayan / kısmî)
+
+- **H-70** · BULUNDU · "Concluso il 21 maggio 1420 tra Enrico V d'Inghilterra e Carlo VI di Francia" · Enciclopedia Treccani "Troyes" https://www.treccani.it/enciclopedia/troyes/ · Henry V vâris; "E. V" maddesi naiplik de yazar (https://www.treccani.it/enciclopedia/enrico-v-re-d-inghilterra/). Fark yok.
+- **H-71** · BULUNDU (ana hüküm) · Fransa tekil antlaşmaları 11 Nisan 1713, İspanya 13 Temmuz; İspanya "cedette alla Gran Bretagna Gibilterra e l'isola di Minorca" · Enciclopedia Treccani "Utrecht" https://www.treccani.it/enciclopedia/utrecht/ · Md.11 metni ayrıca okunmadı.
+- **H-68** · ÇELİŞKİ açıklaması · "XXIII. All the countries and territories, which may have been conquered... which are not included in the present treaty" (iadesiz geri verilir) · Paris 1763 metni, Avalon https://avalon.law.yale.edu/18th_century/paris763.asp · Fark: Manila adıyla geçmez ama **XXIII. madde** kapsamında İspanya'ya döner (çıkarım), yani kartın Manila hükmü yanlış değil; Louisiana bu metinle değil (Fontainebleau 1762).
+- **H-69** · BULUNDU (gün) · "a formal peace of Paris signed on September..." ve ön barış 30 Kasım 1782 · US Office of the Historian, "Treaty of Paris, 1783" https://history.state.gov/milestones/1776-1783/treaty · Resmî tarihçilik sayfası; 3 Eylül cümlesinin gün rakamı çıktıda kesildi: yalnız Eylül 1783 ve ön barış doğrulandı.
+- **H-91** · KISMEN · 1807 bombardımanı "2.-5. september 1807"; Reden muharebesi 2 Nisan 1801 · Lex (Ole Louis Frantzen) https://lex.dk/K%C3%B8benhavns_bombardement ; https://lex.dk/Slaget_p%C3%A5_Reden_-_1801 (404 sayfasındaki arama listesi) · 1807 günleri uyumlu; 1801 için madde metni okunmadı.
+- **H-90** · KISMEN · "Enevoldsarveregeringsakten af 10.1.1661" ve Ekim 1660 devrimi · Lex "enevælde" https://lex.dk/enev%C3%A6lde · Fark yok; öteki günler aranmadı.
+- **H-105** · KISMEN · Senato Aralık 1587'de Rialto için üç provveditore atadı; Da Ponte'nin köprü işi 1588'de başladı · DBI "Da Ponte, Antonio" https://www.treccani.it/enciclopedia/antonio-da-ponte_(Dizionario-Biografico)/ · 20 Ocak ve 9 Haziran 1588 günleri metinde bulunmadı.
+- **H-112** · KISMEN · "Guidò nel 1784-86 la guerra contro il bey di Tunisi" · Enciclopedia on line "Emo, Angelo" https://www.treccani.it/enciclopedia/angelo-emo/ · Susa/Sfaks/Goletta günleri okunmadı (DBI gövdesi taranamadı).
+- **H-101** · BULUNDU · Andrea Dandolo 7 Eylül 1354'te öldü, yeni doge 5 Ekim 1354'te Venedik'e girdi, ihtilal günü 15 Nisan (1355) · Romanin c. III (OCR) · DBI Falier'in 11 Eylül 1354 / 5 Ekim / 15 Nisan / 17 Nisan 1355 günleriyle uyumlu; kart için bağımsız ikinci tanık.
+
 ## Parça 2 (çelişkiler)
 
 - **H-41** · BULUNDU · "except the fortresses which he had been unable to take by force, such as Mesembria, Derkoi" + "annual tribute of three hundred thousand silver coins" · Doukas, *Decline and Fall* (Magoulias çev.), PDF s.167 https://ia801803.us.archive.org/9/items/doukas_decline_fall_byzantium_to_ottoman_turks/doukas_decline_fall_byzantium_to_ottoman_turks.pdf · Fark: **Misivri-Terkos** (Delilbaşı) doğrulanır; TDV "Silivri-Terkos" bu metinle uyuşmuyor. Haraç 300.000 gümüş; 100.000 düka için tanık yok.
