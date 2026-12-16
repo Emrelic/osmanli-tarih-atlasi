@@ -223,7 +223,8 @@ window.EKOKUMA_KURUM = [
     +"TDV onu 'gerçeği aramaya çalışan ilk Osmanlı tarihçisi' sayar: kaynaklarını (özellikle Âşıkpaşazâde'yi) sistemli biçimde karşılaştırıp olayları yalnız sıralamak yerine neden-sonuç ilişkisiyle açıklamaya çalıştı — Osmanlı tarihçiliğinde eleştirel yöntemin ilk belirtisi sayılır.",
   kesinlik:"kesin",
   olay:[],
-  kaynak:"TDV: nesri" },
+  kaynak:"TDV: nesri",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): F.R. Unat, Neşri Tarihi Üzerinde Yapılan Çalışmalara Toplu Bir Bakış, Belleten 7/25 (1943) s.177-181: ö. H.926 (1520) üzerinde ittifak, Bursa da yetişti, bazı kaynaklara göre Bursa Sultâniye Medresesi müderrisi, eserin yalnız altıncı (Osmanlı) kısmı elde, H.890 (1485) e kadar. FARK: Unat adı Mehmed der, doğum yeri bilinmez (Evliya Çelebi: Germiyanlı); karttaki Hüseyin b. Eyne Bey ve Karamanlı kökeni burada yok." },
 
 { id:"kimdir-naima", tur:"kimdir",
   ad:"Naîmâ kimdi? — imparatorluğun ilk RESMÎ tarihçisi",
