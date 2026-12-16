@@ -133,7 +133,7 @@ window.EKOKUMA_ANTLASMA7 = [
 
 // ── 1789 İSVEÇ İTTİFAKI ──────────────────────────────────────────────────
 {
-  id: "antlasma7-isvec-ittifak-1789",
+  id: "antlasma7-isvec-ittifak-1789", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: 11 Temmuz 1789 Beykoz ittifakı, 20.000 kese yardım): TDV isvec + M. Ünver, \"18. yüzyılda Osmanlı-İsveç diplomatik ilişkileri\", KMÜ yüksek lisans tezi 2018 (BOA kaynaklı).",
   baslik: "Osmanlı-İsveç İttifakı (1789) — Rusya'ya karşı",
   tur: "antlasma",
   olay: ["1789-07-11"],
@@ -155,7 +155,7 @@ window.EKOKUMA_ANTLASMA7 = [
 
 // ── 1761 PRUSYA ──────────────────────────────────────────────────────────
 {
-  id: "antlasma7-prusya-1761",
+  id: "antlasma7-prusya-1761", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: 22 Mart 1761 dostluk ve ticaret antlaşması): TDV prusya + U. Kurtaran, \"Prusya Delegesi Karl Adolf von Rexin'in Osmanlı-Prusya İlişkilerinin Gelişimindeki Etkileri\", Uluslararası İlişkiler 12/47 (2015).",
   baslik: "Osmanlı-Prusya Dostluk ve Ticaret Antlaşması (1761)",
   tur: "antlasma",
   olay: ["1761-03-22|Prusya"],
