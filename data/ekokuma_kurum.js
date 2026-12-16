@@ -79,7 +79,8 @@ window.EKOKUMA_KURUM = [
   // ② kartın konusu Divan-ı Hümayun → Bâbıâli geçişi, ocağın kaldırılışı değil.
   // Kendi konusunun maddesine taşındı (OLAYLAR_EK14, 1451-06-01).
   olay:["1451-06-01|Divan-ı Hümayun"],
-  kaynak:"TDV: divan-i-humayun" },
+  kaynak:"TDV: divan-i-humayun",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Bayram-Tuğluca, Selanik'ten Âsitâne'ye Yakınma, tam metin s.1-2 — 18. yy ortasında Bâb-ı Âsafî güçlenip Divan-ı Hümayun işleri ona geçti; FARK: makale Bâbıâli'nin kuruluşunu 1844 verir, kart II. Mahmud'da nezaretlerle kapanmayı söyler; divan üyeleri, şeyhülislam, ikindi divanı, arz, taşra kısmı bağımsız kaynakla okunmadı." },
 
 // ── H-0051 · Narh defterleri ─────────────────────────────────────────────────
 { id:"teknik-narh-defterleri", baslik:"Narh defterleri — fiyatı kim belirlerdi?", tur:"teknik-bilimsel",
@@ -114,7 +115,8 @@ window.EKOKUMA_KURUM = [
     +"Klasik tahrir sistemi 16. yüzyıl sonundan itibaren giderek terk edildi. Savaşlar, isyanlar ve merkezi hazineye artan bağımlılık tımar düzenini zayıflatınca, 17. yüzyılda olağanüstü vergi (avârız) sayımları geleneksel tahrirlerin yerini almaya başladı.",
   kesinlik:"kesin",
   olay:["1431-01-01|en eski tahrir defteri"],
-  kaynak:"TDV: tahrir" },
+  kaynak:"TDV: tahrir",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Güneş, Osmanlı Dönemi Nüfus Sayımları, Akademik Bakış 8/15 (2014), s.223-224 — emin+kâtip+kadı, kayıt içeriği, tımarın zayıflayıp avarız sayımlarının geçmesi uyuşuyor (ancak fn.1 TDV Tahrir maddesine atıf); Özgül, Osmanlı Araştırmaları 47 (2016), s.69-71 — Arvanid defteri 1431/32 en eski; otuz yılda bir/cülûs yenileme ve 14. yy kökeni okunmadı." },
 
 // ── H-0055 · Osmanlı eğitim sistemi ─────────────────────────────────────────
 { id:"teknik-osmanli-egitim-sistemi", baslik:"Osmanlı eğitim sistemi — medrese ve basamakları", tur:"teknik-bilimsel",
@@ -145,7 +147,8 @@ window.EKOKUMA_KURUM = [
     +"Hukukun ikinci ayağı fetva mekanizmasıydı: şeyhülislam (ya da yerel müftüler) hanefî fıkhına göre soruları cevaplar, bu fetvalar mahkemelerde ve idari kararlarda ağırlık taşırdı — kimi zaman padişahın tahttan indirilmesi gibi son derece siyasi konularda bile (bkz. ayrı kart: devlet kademeleri).",
   kesinlik:"kesin",
   olay:["1425-01-01|Molla Fenârî"],
-  kaynak:"TDV: kadi · seyhulislam" },
+  kaynak:"TDV: kadi · seyhulislam",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Yıldız, Osmanlı Kadı Sicilleri ve Kanunî Dönemi Sicillerinden İstisnaî Örnekler, Arşiv Dünyası 6/1 (2019), s.53-54 tam metin — kadının yargı yanında noterlik, vakıf denetimi, çarşı-narh teftişi, sefer iaşesi/lojistik, asayiş görevleri uyuşuyor; berat/rûznâmçe/mülâzemet, kale bakımı, yetim malı, fetva-şeyhülislam kısımları okunmadı (bağımsız kaynak bulunamadı)." },
 
 // ── H-0075 · İltizam sistemi ─────────────────────────────────────────────────
 { id:"teknik-iltizam-sistemi", baslik:"İltizam sistemi — vergiyi satışa çıkaran devlet", tur:"teknik-bilimsel",
@@ -181,7 +184,8 @@ window.EKOKUMA_KURUM = [
     +"Dördü de (Kırım hariç) aynı iskeleti paylaşır: yerli/seçilmiş yönetici + sabit ya da artan haraç + dış siyasette bağımlılık + (başlangıçta) garnizonsuzluk. Ayrışan eksen askerî yükümlülüktür (Kırım) ve zamanla merkezîleşme derecesidir (Eflak/Boğdan 18. yüzyılda Fenerli idareyle, Hicaz 19. yüzyılda doğrudan valilik ağırlığıyla merkeze yaklaştı).",
   kesinlik:"kesin",
   olay:["1373-01-01|Eflak tâbiiyeti","1455-01-01|Boğdan tâbiiyeti","1541-01-01|Erdel voyvodalığı","1475-01-01|Kırım himayesi","1840-01-01|Hicaz"],
-  kaynak:"TDV: eflak · bogdan · erdel · kirim · hicaz" },
+  kaynak:"TDV: eflak · bogdan · erdel · kirim · hicaz",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Daş Darıcı, Eflak-Boğdan-Erdel Voyvodaları, Stratejik ve Sosyal Araştırmalar Dergisi 3/1 (2019), tam metin — iç özerklik, haraç, dış siyasete uyma, 1541 Erdel, 1716 Fenerli hospodar uyuşuyor; FARK: makale Eflak 1391, Boğdan 1456 verir (kart 1373, 1455); haraç miktarları, Kırım 1475 ve Hicaz okunmadı." },
 
 // ── H-0086 · Eflak-Boğdan-Erdel'in iç/dış hakları ───────────────────────────
 { id:"teknik-eflak-bogdan-erdel-haklari", baslik:"Eflak, Boğdan ve Erdel'in hakları ve yükümlülükleri", tur:"teknik-bilimsel",
@@ -216,7 +220,8 @@ window.EKOKUMA_KURUM = [
     +"Vecihî Hasan Efendi (17. yüzyıl vakanüvisi) için denenen TDV sluğu (`vecihi`) ölü çıktı; alternatif slug aranmadı — `bulunamadı`, ayrı kart yazılmadı.",
   kesinlik:"kesin",
   olay:[],
-  kaynak:"TDV: naima · nesri · cevdet-pasa" },
+  kaynak:"TDV: naima · nesri · cevdet-pasa",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Bedir, 17. Yüzyıl Osmanlı Düşünce Hayatında İbn Haldun Etkisi: Tarih-i Naima Örneği, Akademik Tarih ve Düşünce Dergisi 6/4, tam metin — Naima (1655-1716) 1702'de vekayinüvis, eseri 1592-1660'ı kapsar; kart ile uyuşuyor; Neşrî (ö. 1520) ve Cevdet Paşa iddiaları bağımsız tam metinle okunmadı." },
 
 { id:"kimdir-nesri", tur:"kimdir",
   ad:"Neşrî kimdi? — Türkçe yazan ilk 'eleştirel' Osmanlı tarihçisi",
@@ -292,6 +297,7 @@ window.EKOKUMA_KURUM = [
     +"Okunan TDV maddesine göre Fas hiçbir dönemde Eflak/Boğdan/Erdel/Kırım gibi haraç ödeyen bir tâbi statüsüne girmedi, resmî bir himaye anlaşması da kurulmadı — ilişki baştan sona iki bağımsız Müslüman devlet arasındaki diplomatik/dinî nezaket düzeyinde kaldı; açık bir savaş hâli de madde metninde geçmiyor (Vâdiülmehâzin bir Osmanlı-Fas savaşı değil, Fas'ın kendi taht mücadelesiydi).",
   kesinlik:"kesin",
   olay:["1554-01-01|Fas şehri","1578-08-04|Vâdiülmehâzin"],
-  kaynak:"TDV: fas" }
+  kaynak:"TDV: fas",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Yeşilmen, Osmanlı Devleti'nin Fas Siyaseti Üzerine Bir Değerlendirme, Medeniyet ve Toplum 2/2 (2018), s.108-112 tam metin okundu — Fas'ta 8 Ocak 1554 giriş, 23 Eylül 1554 kayıp, yaklaşık dokuz ay; ilişki elçi ve hediye teatisinden öte değil; ancak dokuz ay verisi TDV Osmanlı-Fas Münasebetleri maddesine (fn.6) dayanır, bağımsız değil; 1578 Vâdiülmehâzin, Alavî ve 1830 Tilimsan okunmadı." }
 
 ];
