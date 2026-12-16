@@ -13,7 +13,7 @@ window.EKOKUMA_DEVCIN01 = [
   kesinlik:"tartismali",
   teyit:"teyitli",
   kaynak:"Peter C. Perdue, \"The First Opium War: The Anglo-Chinese War of 1839–1842\", MIT Visualizing Cultures, 1. bölüm \"The Opium Trade\": https://visualizingcultures.mit.edu/opium_wars_01/ow1_essay01.html",
-  ic_not:"Tam bölüm okundu (curl + düz metin). İthalat tablosu kaynakta Spence, Chinese Roundabout (1992) 233-35'ten; Spence okunmadı. Kaynaktaki 'Daoguang imparatoru bağımlıydı' iddiası tartışmalı olabileceği için karta alınmadı." },
+  ic_not:"Tam bölüm okundu (curl + düz metin). İthalat tablosu kaynakta Spence, Chinese Roundabout (1992) 233-35'ten; Spence okunmadı. Kaynaktaki 'Daoguang imparatoru bağımlıydı' iddiası tartışmalı olabileceği için karta alınmadı. || 16.12 PAY6 ÇİFT TEYİT: Kısmî teyit: afyon ithalatı ~4.000 sandık/yıl düzeyinden 1836-39'da yıllık ortalama 30.000 sandığa (CMH XI); Perdue savaş arifesi 40.000 diyor (tepe yıl ile ortalama farkı, çelişki sayılmadı). Afyonun 18. yy sonunda Çin'de tümüyle yasaklandığı CMH XI'de de var. OKUNMADI: 1800'de Doğu Hindistan Şirketi'nin yıllık 23 milyon libre çay alımı, 10 milyon içici/2 milyon bağımlı tahmini, 1689/1727 antlaşmaları ve Perdue'nün 'savaşın adı doğru' yorumu (bağımsız kaynak yok). [k2: The Cambridge Modern History, vol. XI (The Growth of Nationalities), Cambridge UP 1909 (archive.org cambridgemodernh11actouoft), s.806-807 (afyon ticareti): 'Before 1773 ... never exceeded 200 chests ... From 1787 to 1830 the average quantity sold for export was about 4000 chests ... in 1836-9 the average was 30,000 chests']" },
 
 { id:"cin-lin-zexu-afyon-yakildi-mi", tur:"karsi-anlati",
   baslik:"Lin Zexu afyonu yaktı mı? Hayır, eritti",
@@ -40,7 +40,7 @@ window.EKOKUMA_DEVCIN01 = [
   kesinlik:"kesin",
   teyit:"teyitli",
   kaynak:"Peter C. Perdue, \"The First Opium War\", MIT Visualizing Cultures, 2. ve 3. bölümler: https://visualizingcultures.mit.edu/opium_wars_01/ow1_essay02.html · https://visualizingcultures.mit.edu/opium_wars_01/ow1_essay03.html",
-  ic_not:"Mektubun kendisi okunmadı, metninden alıntı yapılmadı. Son cümle değerlendirme." },
+  ic_not:"Mektubun kendisi okunmadı, metninden alıntı yapılmadı. Son cümle değerlendirme. || 16.12 PAY6 ÇİFT TEYİT: Kısmî teyit: mektup Şubat 1840'ta Kantondaki Chinese Repository'de yayımlandı (Fordham künyesi), yani kartın 'metin Chinese Repository'ye verildi, Şubat 1840'ta basıldı' kısmı teyitli. OKUNMADI/teyitsiz: ilk metnin gönderilmediği, ikincisinin Thomas Coutts gemisiyle gittiği ve Ocak 1840'ta Londra'ya ulaştığı, Palmerston'un kabul etmediği, kraliçenin eline geçmediği ve Lin'in afyonun İngiltere'de yasak sandığı (arama özetlerinde 'kraliçenin okuyup okumadığı belirsiz' deniyor; ayrıntı bağımsız makalede okunmadı). [k2: Lin Zexu, 'Letter to Queen Victoria', Chinese Repository vol. 8 (Şubat 1840), s.497-503 (Fordham University Modern History Sourcebook sourcebooks.web.fordham.edu/mod/1839lin2.asp; McNeil-Iriye, Modern Asia and Africa, Oxford UP 1971, s.111-118)]" },
 
 { id:"cin-nemesis-demir-gemi", tur:"savas-hikayesi",
   baslik:"Nemesis: Çin sularına gelen demir canavar",
@@ -95,7 +95,7 @@ window.EKOKUMA_DEVCIN01 = [
   kesinlik:"kesin",
   teyit:"teyitli",
   kaynak:"Lillian M. Li, \"The Garden of Perfect Brightness, III: Destruction, Looting, and Memory\", MIT Visualizing Cultures: https://visualizingcultures.mit.edu/garden_perfect_brightness_03/ymy303/index.htm",
-  ic_not:"e101, e102, e103, e201, e202, e301, e501 sayfaları okundu. Gordon ve Hugo alıntılanmadı, özetlendi. Tutuklu/ölü heyetteki toplam sayı verilmedi." },
+  ic_not:"e101, e102, e103, e201, e202, e301, e501 sayfaları okundu. Gordon ve Hugo alıntılanmadı, özetlendi. Tutuklu/ölü heyetteki toplam sayı verilmedi. || 16.12 PAY6 ÇİFT TEYİT: Kısmî çift teyit: önce Fransızlar saraya ulaşıp yağmaladı ve ateşe verdi; sonra Parkes/Loch'un da bulunduğu esirlere işkence (ikisi üçü ölü) öğrenilince Lord Elgin'in yıkımı 'ceza' olarak tamamlatması (CMH XI). 18-19 Ekim 1860 günü, 19 ölü rakamı, Montauban'ın karşı çıkması, Gordon'un mektubu, Hugo ve İngiliz açık artırma yöntemi bağımsız okunmadı. Atlas olayı 1860-10-18 CMH'de rakamla yok (yalnız 'Ekim 1860' çıkarımı: Pekin'e girişten sonra). [k2: The Cambridge Modern History, vol. XI (The Growth of Nationalities), Cambridge UP 1909 (archive.org cambridgemodernh11actouoft), Çin bölümü (s.~818-819): 'The French were the first to reach the Summer Palace, which they pillaged and set on fire. Later ... Lord Elgin insisted on completing the work of destruction as a penalty upon the Chinese Court ... for the barbarous treatment of the prisoners']" },
 
 { id:"cin-boksorler-kimdi", tur:"sebep-sonuc",
   baslik:"Boksörler kimdi? Kıtlık, dövüş sanatı ve misyoner kavgası",
@@ -122,7 +122,7 @@ window.EKOKUMA_DEVCIN01 = [
   kesinlik:"kesin",
   teyit:"teyitli",
   kaynak:"Peter C. Perdue (ve Ellen Sebring), \"The Boxer Uprising\", MIT Visualizing Cultures, 2. bölüm \"Carving up China\": https://visualizingcultures.mit.edu/boxer_uprising/bx_essay02.html",
-  ic_not:"Bölümün tamamı okundu. Kaynak Hollandalı çizerin adını 'Braakensick/Braaksick' diye tutarsız yazıyor; doğru yazım Braakensiek (genel bilgi, kaynaktan değil) - yayından önce teyit." },
+  ic_not:"Bölümün tamamı okundu. Kaynak Hollandalı çizerin adını 'Braakensick/Braaksick' diye tutarsız yazıyor; doğru yazım Braakensiek (genel bilgi, kaynaktan değil) - yayından önce teyit. || 16.12 PAY6 ÇİFT TEYİT: Kısmî çift teyit: 1895 tarihli Federlithographie, Kaiser'in taslağı, Hermann Knackfuß'un icrası; Eylül 1895'te Nikolay II'ye mektup: Avrupa güçleri 'Başmelek Mikail' tarafından 'Budizm, putperestlik ve barbarlığın akınına karşı haçın savunması' için toplanır; Kaiser resmi Boksör seferine giden askerî nakliyelere dağıttı. UYARI: EGO girdisi resimde Buda/haç/savaşçı kadınlar ayrıntısını ve Kladderadatsch, Braakensiek, 1896 Berlin hicivlerini anmaz; resmin 'Sarı Tehlike'yi açıkça adlandırmadığını da söyler (kartın 'Sarı Tehlike resmi' adlandırması MIT kaynağına dayanıyor). Karikatür ayrıntıları bağımsız teyitsiz. [k2: EGO | Europäische Geschichte Online (Leibniz-Institut für Europäische Geschichte, Mainz; EGO-Redaktion), 'Völker Europas wahret Eure heiligsten Güter' mediainfo girdisi, ego-plone.uni-trier.de/en/mediainfo/voelker-europas-wahret-eure-heiligsten-guter]" },
 
 { id:"cin-macartney-hediyeler", tur:"karsi-anlati",
   baslik:"Qianlong İngiliz hediyelerini küçümsedi mi?",
@@ -188,5 +188,5 @@ window.EKOKUMA_DEVCIN01 = [
   kesinlik:"kesin",
   teyit:"teyitli",
   kaynak:"John W. Dower, \"Throwing Off Asia II: Woodblock Prints of the Sino-Japanese War (1894-95)\", MIT Visualizing Cultures, \"Prints & Propaganda\": https://visualizingcultures.mit.edu/throwing_off_asia_02/toa_essay01.html",
-  ic_not:"Bölümün yaklaşık tamamı okundu. Port Arthur sivil ölüm tahmini (60.000'e varan) tartışmalı olduğu ve ikinci kaynak okunmadığı için karta alınmadı. Keene doğrudan okunmadı." }
+  ic_not:"Bölümün yaklaşık tamamı okundu. Port Arthur sivil ölüm tahmini (60.000'e varan) tartışmalı olduğu ve ikinci kaynak okunmadığı için karta alınmadı. Keene doğrudan okunmadı. || 16.12 PAY6 ÇİFT TEYİT: Kısmî teyit: savaşın Temmuz 1894'te başlayıp Nisan 1895'te Şimonoseki ile bitmesi (CMH XII: 25 Temmuz 1894 deniz harbi, 17 Nisan 1895 antlaşma) = atlas olayı 1894-07-25. OKUNMADI: Donald Keene'nin 'yaklaşık 3.000 baskı / günde 10 yeni görüntü' hesabı, sanatçıların cepheye gitmemesi, baskı kalıpları ve Çin tarafında karşılık yokluğu (Dower k1; Keene'in kendi eseri açık bulunamadı). [k2: The Cambridge Modern History, vol. XII (The Latest Age), Cambridge UP 1910 (archive.org cambridgemodernh12actouoft), China-Japan bölümü s.610-612: 25 Temmuz 1894 deniz çarpışması, Kowshing batışı; Pingyang 14-15 Eylül; Şimonoseki 17 Nisan 1895]" }
 ];
