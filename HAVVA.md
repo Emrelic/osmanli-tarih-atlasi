@@ -1,11 +1,11 @@
-# HAVVA raporu — 16.12.2026 03:20 — HAVVA 16 ARALIK [c1cb06]
+# HAVVA raporu — 16.12.2026 03:35 — HAVVA 16 ARALIK [c1cb06]
 ## Yapılan
-Devralındı (881aef raporu + koordinasyon). Ölçüm: süreç 0, stash 0, itilmemiş commit 0, commit'siz 1 dosya (denetim/KOSU38-DENETLE-1115.txt, izlenmeyen). Çar 03:14 = mesai dışı: tam kaynak.
+MACAIR emri (commit→main→yayın): 4 worktree + ana ağaç ölçüldü; itilmemiş commit 0; commit'siz değerli iş 0 (tek izlenmeyen içerik veri-kaynak/geoboundaries-adm0, 135 dosya, harita-gbgeo-1215'te zaten var; denetim/KOSU38-DENETLE-1115.txt eski çıktı). Dallar KASA 16 ARALIK'a tek mesajla bildirildi (teyit-1215, hizli-yol-ac-havva-1216, gb-tur-1215 + gbgeo, almanya-ceviri-1215, geri-d6-d7).
 ## Yarım
-Yok. Önceki oturumun bütün dalları origin'de.
+Yok. Silme ve üretilmiş dosya birleştirme yapılmadı.
 ## Yapılacak
-① B-HAVVA-1215-14 (1949 iki madde Türkçe düzelt + 29 dil) ② B-HAVVA-1215-13 Chrome teyit turu (Kore→) ③ hızlı yol 1215f/1215h. Mesaide (09-19) yalnız hafif, CPU ≤%25.
+B-HAVVA-1215-14 (1949 iki madde + 29 dil), sonra B-HAVVA-1215-13 teyit turu.
 ## Emre'den beklenen
-Chrome teyit turu için hangi tarayıcı (Windows/macOS); eski HAVVA oturumlarının arşivi.
+Chrome tarayıcı seçimi (Windows/macOS); KASA onayları.
 ## Ölçülemeyen
-Haftalık token kullanımı (araç yok).
+KASA mesajının okunduğu (geri bildirim yok).
