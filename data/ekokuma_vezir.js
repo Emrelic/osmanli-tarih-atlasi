@@ -101,7 +101,8 @@ window.EKOKUMA_VEZIR = [
   not:"İdam gerekçesi doğrudan bir ihanet değil, yeteneğinden duyulan kuşkuydu — TDV bunu açıkça 'nüfuzundan duyulan kaygı' diye kaydeder.",
   kesinlik:"kesin",
   olay:["1482-11-18"],
-  kaynak:"TDV: gedik-ahmed-pasa" },
+  kaynak:"TDV: gedik-ahmed-pasa",
+  ic_not:"HAKEM KARARI (UMIT 16.12.2026, Opus hakem, CLAUDE.md Hakemli karar): KALIR - seçilen değer: 1482-11-18. Teyit edenler: H. İnalcık, The Ottoman Turks and the Crusades 1451-1522, Setton (ed.) A History of the Crusades VI (1989) s.332 (archive.org okundu): execution of Gedik Ahmed Pasha (November 18); Uzunçarşılı nın kendi hicrî günü 6 Şevval 887 tablo hesabıyla 18 Kasım 1482 Pazartesi (metindeki pazartesi gecesi ile uyumlu). Karşı/okunmayan: Uzunçarşılı, Belleten 29/115 (1965): 18 Aralık 1482 (mîlâdî çeviri) / yok. Gerekçe: Uzunçarşılı nın Aralık ı kendi verdiği 6 Şevval 887 ile ve 14 Kasım Edirne ye gidişle çelişen çeviri sürçmesidir; İnalcık 18 Kasım verir; kart günü kalır" },
 
 // ── 7 · Sokullu Mehmed Paşa (H-0061) ────────────────────────────────────────
 { id:"kimdir-sokullu-mehmed-pasa", tur:"kimdir",
@@ -184,7 +185,8 @@ window.EKOKUMA_VEZIR = [
   not:"Köprülüler hanedanı bu dört isimle sınırlı değildir: torun Amcazâde Hüseyin Paşa (Karlofça'yı imzalayan sadrazam) ve daha sonraki nesiller de sadaret makamına ulaştı; ",
   kesinlik:"kesin",
   olay:["1656-09-15"],
-  kaynak:"TDV: koprulu-mehmed-pasa" },
+  kaynak:"TDV: koprulu-mehmed-pasa",
+  ic_not:"HAKEM KARARI (UMIT 16.12.2026, Opus hakem, CLAUDE.md Hakemli karar): DEĞİŞTİR - seçilen değer: 1656-09-14. Teyit edenler: C. Whitehead, The Early Career of Köprülü Mehmed Pasha: An Archival Reconstruction (Cambridge Core makalesi): Köprülü became grand vizier on 14 September 1656 | S. Tınas, ABAD 7/14 (2024) s.427: 14 Eylül 1656 | hesap: TDV nin kendi hicrî günü 26 Zilkade 1066 tablo ile 14 Eylül 1656 (Gregoryen, Perşembe) eder. Karşı/okunmayan: TDV Köprülü Mehmed Paşa (kart): 15 Eylül 1656 / TDV madde gövdesi 403 (arama özeti okundu); Leiden tezi indirilemedi. Gerekçe: İki bağımsız akademik kaynak (Whitehead arşiv çalışması, Tınas) 14 Eylül 1656 verir ve TDV nin kendi hicrî tarihi 26 Zilkade 1066 da tabloyla 14 Eylül e düşer; Hakemli karar koşulu sağlanıyor. Uygulama: kartın olay günü ve metni henüz değişmedi (KASA)" },
 
 // ── 15 · Köprülüzade Fazıl Ahmed Paşa (H-0067) ──────────────────────────────
 { id:"kimdir-koprulu-fazil-ahmed-pasa", tur:"kimdir",
@@ -205,7 +207,8 @@ window.EKOKUMA_VEZIR = [
   not:"Viyana bozgunu Osmanlı'nın Orta Avrupa'daki en uzun genişleme dönemini bitiren dönüm noktasıdır; Merzifonlu'nun idamı cepheyi düzeltmedi, yalnız sorumluluğu bir kişiye yükledi.",
   kesinlik:"kesin",
   olay:["1676-11-05"],
-  kaynak:"TDV: merzifonlu-kara-mustafa-pasa" },
+  kaynak:"TDV: merzifonlu-kara-mustafa-pasa",
+  ic_not:"HAKEM KARARI (UMIT 16.12.2026, Opus hakem, CLAUDE.md Hakemli karar): KALIR - seçilen değer: Viyana kuşatması başı 14 Temmuz 1683 (metin); olay 1676-11-05 konu dışı. Teyit edenler: TDV Merzifonlu Kara Mustafa Paşa; ABAD 6/11 (2023) s.39 da ordunun 14 Temmuz'da Viyana önünde göründüğünü yazar. Karşı/okunmayan: ABAD 6/11 s.39: kale kuşatmasına 16 Temmuz'da başlandı / Phaidra (Univ. Wien) ve ZČU (Plzeň) tezleri indirilemedi. Gerekçe: Ordu 14 Temmuz'da geldi ve kuşatma hattı kuruldu; 16 Temmuz'u veren tek kaynak İnalcık-Jorga'ya dayanan film incelemesi makalesi, ikinci bağımsız teyit yok; TDV günü kalır" },
 
 // ── 17 · Mustafa Reşid Paşa (H-0068) ────────────────────────────────────────
 { id:"kimdir-mustafa-resid-pasa", tur:"kimdir",
@@ -329,7 +332,7 @@ window.EKOKUMA_VEZIR = [
   kesinlik:"tartismali",
   olay:["1683-10-09"],
   kaynak:"Polish History (Lehistan Tarih Müzesi'nin kamuya açık tarih portalı), \"The Battle of Párkány (7-9 October 1683)\" · TDV: estergon (yalnız Estergon'un kaybı ve 27 Ekim tarihi için)",
-  ic_not:"Atlasın kendi kaydı (olaylar_ek3.js, t:1683-10-09, kaynak:'estergon') zaten 'Parkan'da ikinci kez bozguna uğradı' diyor — bu kart HANGİ mekanizmayla (nehir+köprü tuzağı, topçu üstünlüğü) ikinci kez yenildiğini ekliyor, tekrar üretmiyor. Akademik tekil kaynak (hakemli makale) bu savaş için bu oturumda bulunamadı; §4 kırmızı çizgisi gereği kurumsal müze portalı 'standart akademik referans' değildir — bu yüzden kesinlik:'tartismali' ve ikinci kaynak arayışı bir sonraki oturuma bırakılmalı.",
+  ic_not:"Atlasın kendi kaydı (olaylar_ek3.js, t:1683-10-09, kaynak:'estergon') zaten 'Parkan'da ikinci kez bozguna uğradı' diyor — bu kart HANGİ mekanizmayla (nehir+köprü tuzağı, topçu üstünlüğü) ikinci kez yenildiğini ekliyor, tekrar üretmiyor. Akademik tekil kaynak (hakemli makale) bu savaş için bu oturumda bulunamadı; §4 kırmızı çizgisi gereği kurumsal müze portalı 'standart akademik referans' değildir — bu yüzden kesinlik:'tartismali' ve ikinci kaynak arayışı bir sonraki oturuma bırakılmalı. HAKEM KARARI (UMIT 16.12.2026, Opus hakem, CLAUDE.md Hakemli karar): KALIR - seçilen değer: 1683-10-27 (Estergon). Teyit edenler: TDV Estergon: 27 Ekim 1683; 1683 tarihli çağdaş baskı (Library of Congress 2016646754, arama özeti; sayılmadı): 27 Ekimde fethedildi. Karşı/okunmayan: G. Dilbaş, SOBBİAD 26/56 (2025) s.86: 28 Ekim; Sobieski nin 28 Ekim tarihli Estergon mektubu teslimin o gece olduğunu yazar (Wilanów Sarayı Müzesi sayfası, arama özeti; okunmadı) / Banlaky (Arcanum, 403); MNL (403); Yılmaz 2015 Purdue tezi (403); Wilanów sayfası (okunmadı). Gerekçe: TDV ye karşı yalnız bir akademik kaynak 28 Ekim verir; 27/28 Ekim gecesi teslim ihtimali farkı açıklar; ikinci bağımsız akademik teyit yok, TDV günü kalır; ic_not ta 27/28 Ekim gecesi beyan edilebilir",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── 26 · Merzifonlu'nun idamı ve Budin beylerbeyinin son sözleri (H-0007) ──

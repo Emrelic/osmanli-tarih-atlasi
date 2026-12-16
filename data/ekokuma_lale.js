@@ -77,7 +77,8 @@ window.EKOKUMA_LALE = [
   bag:"Önemi: TDV'ye göre nazik, zeki ve uyumlu kişiliği Paris'teki Türk imgesinin değişmesinde rol oynadı; dönüşte Mareşal Villeroi'ya dostça mektup yazması bunun bir örneğidir.",
   not:"Ölüm yılı kaynaklar arasında çelişkili: bazı kayıtlar 1732 verirken, TDV mezar kitâbesine göre 1731'dir.",
   kesinlik:"kesin",
-  kaynak:"TDV: yirmisekiz-celebi-mehmed-efendi · lale-devri" },
+  kaynak:"TDV: yirmisekiz-celebi-mehmed-efendi · lale-devri",
+  ic_not:"HAKEM KARARI (UMIT 16.12.2026, Opus hakem, CLAUDE.md Hakemli karar): DEĞİŞTİR - seçilen değer: 1720-10-07. Teyit edenler: TDV/DİA Yirmisekiz Çelebi Mehmed Efendi (Zeki Arıkan; kureansiklopedi.com aynası okundu): 7 Ekim 1720 de yola çıktı, 16 Zilhicce 1133 (8 Ekim 1721) dönüş; Ö. Gezer, Belleten 88/311 (2024) s.163: 7 Ekim 1720 İstanbul dan ayrılış, Toulon 22 Kasım (46. gün). Karşı/okunmayan: Kart 1720-10-08 (kaynağı TDV gösterilmiş ama TDV 7 Ekim der; 8 Ekim dönüş yılının günüyle karışmış görünüyor) / Sefâretnâme neşri (Tuncer, Belleten 1943) gün için açılmadı. Gerekçe: Kartın gösterdiği ana kaynak TDV ve bağımsız Belleten makalesi aynı günü (7 Ekim 1720) verir; 8 Ekim hiçbir okunan kaynakta ayrılış günü değil, 1721 dönüş günüyle karışıklık Uygulama: kartın olay günü ve metni henüz değişmedi (KASA)" },
 
 { id:"yirmisekiz-elciligin-onemi", tur:"sebep-sonuc",
   baslik:"Yirmisekiz Çelebi'nin Paris elçiliği niçin önemli",

@@ -118,7 +118,8 @@ window.EKOKUMA_TOPLUM = [
   kesinlik:"kesin",
   zincir:[],
   olay:["1727-07-05"],
-  kaynak:"TDV: matbaa" },
+  kaynak:"TDV: matbaa",
+  ic_not:"HAKEM KARARI (UMIT 16.12.2026, Opus hakem, CLAUDE.md Hakemli karar): KALIR - seçilen değer: 1727-07-05 (evâsıt-ı Zilkade 1139, Temmuz başları). Teyit edenler: TDV Müteferrika Matbaası: imtiyaz beratı Evâsıt-ı Zilkade 1139 (1727 Temmuz başları) | TDV Dârüttıbâa: 1139 Zilkade ortaları (1727 Temmuz başları). Karşı/okunmayan: Z. S. Zengin, Belleten 87/309 (2023) dn.6 (BOA HH 1665/56): 29 Zilhicce 1139 (17 Ağustos 1727) / O. Sabev, The Müteferrika Press (De Gruyter açık erişim) indirilemedi; TDV sayfaları 403 (arama özetinden okundu). Gerekçe: Ferman/berat için TDV nin iki ayrı maddesi Zilkade 1139 ortasını verir (tabloda 15 Zilkade 1139 = 3 Temmuz 1727 Gregoryen); Zengin in tek belgesi (HH) başka bir evrak olabilir ve ikinci bağımsız teyidi yok; kart günü kalır, Zengin belgesi ic_notta ayrı belge olarak anılmalı." },
 
 // ═══ H-0115 — şenlikler (sünnet düğünü) ════════════════════════════════════
 
@@ -131,7 +132,8 @@ window.EKOKUMA_TOPLUM = [
   kesinlik:"kesin",
   zincir:[],
   olay:["1582-05-29"],
-  kaynak:"TDV: mehmed-iii · surname" },
+  kaynak:"TDV: mehmed-iii · surname",
+  ic_not:"HAKEM KARARI (UMIT 16.12.2026, Opus hakem, CLAUDE.md Hakemli karar): TEYİTSİZ (mevcut değer kalır) - seçilen değer: 1582-05-29 (kalır, tartışmalı). Teyit edenler: TDV Mehmed III / Surnâme (kart). Karşı/okunmayan: Özkan, U.Ü. FEF Sos. Bil. Der. 4/4 (2003): 1 Haziran toplanma, 52 gün; Leiden el yazması tanımı: 6 Haziran-16 Temmuz 1582; G. E. Korkmaz, Sûrnâmelerde 1582 Şenliği, Bilkent YL tezi 2004: Haziran 1582, kaynaklara göre 43-55 gün / Yıllık 1 (2019) makalesi (10 MB sınırı, okunmadı); Atasoy 1997 açılmadı. Gerekçe: Korkmaz başlangıç ve bitişin kaynaklar arasında (aynı metin içinde bile) ayrıştığını yazar; 29 Mayıs'a karşı tek bir alternatif gün iki bağımsız kaynakta çıkmadı (1 Haziran ve 6 Haziran ayrı); TDV günü kalır, süre 52 gün (Sûrnâme-i Hümâyûn) metinde düzeltilebilir" },
 
 // ═══ H-0116 — hanedanda evlilik/nikah/cariyelik ════════════════════════════
 

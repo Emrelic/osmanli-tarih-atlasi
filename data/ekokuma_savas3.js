@@ -103,7 +103,7 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1394-10-10"],
   kaynak:"TDV: bayezid-i (Balkan harekâtı, Argeş, Vlad, Şişman) · TDV: eflak (Mircea'nın geçmişi ve sonrası, Rovine)",
-  ic_not:"Bağlanan olaylar_ek.js 1394-10-10 maddesinin kaynak alanı 'bulgaristan'; madde metni 'sonucu tartışmalı' diyor — okunan iki TDV maddesi bu nitelemeyi taşımıyor (ölçülmedi: bulgaristan gövdesi okunmadı). Yıl çelişkisi (1394/1395) madde sahibine (A3) raporda bildirildi.",
+  ic_not:"Bağlanan olaylar_ek.js 1394-10-10 maddesinin kaynak alanı 'bulgaristan'; madde metni 'sonucu tartışmalı' diyor — okunan iki TDV maddesi bu nitelemeyi taşımıyor (ölçülmedi: bulgaristan gövdesi okunmadı). Yıl çelişkisi (1394/1395) madde sahibine (A3) raporda bildirildi. HAKEM KARARI (UMIT 16.12.2026, Opus hakem, CLAUDE.md Hakemli karar): TEYİTSİZ (mevcut değer kalır) - seçilen değer: karar yok: kart içi ikilik sürüyor (olay 1394-10-10, metin 17 Mayıs 1395). Teyit edenler: 1394-10-10 için: Al. Madgearu, Revista de istorie militară 2023 (özet: Sırp yıllıklarındaki 10 Ekim 1394'ü reddetmek için güçlü sebep yok); Sırp kronikleri 10 Ekim 6903 (Czamańska aktarımıyla). Karşı/okunmayan: 17 Mayıs 1395 için: TDV I. Bayezid; Czamańska, Balcanica Posnaniensia 31 (2024) (şartlı kabul); Radojičić 1928 geleneği / Mediaevalia Transilvanica 1998 (1394 sonbaharı savunan makale; Hungaricana 403); Rezachevici 1994 ve Constantinescu 1990 açılmadı. Gerekçe: TDV'nin kendi iki maddesi ayrışıyor (Bayezid 1395, Eflak 1394); 1394 lehine tek modern akademik metin okundu (Madgearu, Sırp yıllıklarına dayanır), ikinci bağımsız teyit yok; 1395 tarafı da şartlı; kart içi tutarsızlık (olay ↔ metin) ayrıca giderilmeli",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── 5 · 1669 Kandiye / Girit ──────────────────────────────────────────────
@@ -385,7 +385,8 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1422-06-10|İstanbul"],
   kaynak:"TDV: murad-ii (Düzme Mustafa, kuşatma, Küçük Mustafa, genel saldırı) · TDV: istanbul (kuşatmalar listesi)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı",
+  ic_not:"HAKEM KARARI (UMIT 16.12.2026, Opus hakem, CLAUDE.md Hakemli karar): KALIR - seçilen değer: 1422-06-10. Teyit edenler: TDV II. Murad / İstanbul (kart); Bizans kısa kroniği (Schreiner, Kleinchroniken; c.1425): 10 Haziran Çarşamba Mihaloğlu İstanbul'a saldırdı (ikincil aktarımla). Karşı/okunmayan: Magoulias, Doukas çevirisi dn 159 (Barker'e dayanır): 20 Haziran; Kananos: Murad ana orduyla 20 Haziran'da geldi / History of the Crusades VI (Wisconsin dijital, zaman aşımı); Schreiner kısa kronik metni doğrudan okunmadı. Gerekçe: 20 Haziran padişahın ana orduyla gelişi, 10 Haziran öncü Mihaloğlu saldırısı; Barker ve Magoulias Kananos'a dayandığından bağımsız iki kaynak sayılmaz; TDV günü kalır, metinde 20 Haziran asıl kuşatmanın başı olarak anılabilir" },
 
 // ── 19 · 1423 Hexamilion ─────────────────────────────────────────────────
 { id:"savas-hexamilion-1423", tur:"savas-hikayesi",
@@ -444,7 +445,7 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1443-11-24|İzladi"],
   kaynak:"TDV: murad-ii (Hunyadi'nin Tuna geçişi, Niş ve Sofya, 24 Kasım 1443, Turahan Bey'in cezası) · TDV: izladi (derbent savaşı, Filibe ovası, kış)",
-  ic_not:"Madde günü 1443-11-01; TDV murad-ii geçit çarpışmasını 1 Şâban 847 / 24 Kasım 1443'e koyar — gün düzeltmesi madde sahibine önerilmeli (yazılmadı).",
+  ic_not:"Madde günü 1443-11-01; TDV murad-ii geçit çarpışmasını 1 Şâban 847 / 24 Kasım 1443'e koyar — gün düzeltmesi madde sahibine önerilmeli (yazılmadı). HAKEM KARARI (UMIT 16.12.2026, Opus hakem, CLAUDE.md Hakemli karar): DEĞİŞTİR - seçilen değer: 1443-12-12. Teyit edenler: L. Cîmpeanu, JBBSS 7/12 (2024) s.19-56: Zlatitsa geçidinde kesin çarpışma 12 Aralık 1443; F. Babinger, Murad dan Murad a (çev. Ercan, Harp Tarihi Dergisi 7, 2023; özgün Almanca 1950 ler): 12 Aralık 1443 İzladi yakınında. Karşı/okunmayan: TDV II. Murad: 1 Şâban 847 = 24 Kasım 1443 (kart); M. Chasin, The Crusade of Varna, Setton (ed.) A History of the Crusades VI (1989) s.292 (archive.org okundu): ana çarpışma 24 Aralık 1443 / Imber, The Crusade of Varna (2006) (okunmadı); Jefferson, Holy Wars of King Wladislas (2012) (okunmadı). Gerekçe: Birbirinden bağımsız iki akademik kaynak 12 Aralık verir; Chasin e göre haçlılar Sofya ya Kasım sonu ya da Aralık başında vardı, bu yüzden 24 Kasım geçit savaşı için erkendir (TDV günü geçidin tutulması ya da başka safha olabilir); Chasin in 24 Aralık ı tek kaynak; ic_not a 24 Kasım (TDV) ve 24 Aralık (Chasin) beyan edilmeli Uygulama: kartın olay günü ve metni henüz değişmedi (KASA)",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ════════════════════════════════════════════════════════════════════════════
@@ -553,7 +554,7 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1481-06-22|Yenişehir"],
   kaynak:"TDV: bayezid-ii (taht kavgası, paylaşım teklifi, 22 Haziran, Rodos anlaşması) · TDV: cem-sultan (Bursa'daki 18 gün, sürgün) · TDV: gedik-ahmed-pasa (savaşa katılımı ve sonu)",
-  ic_not:"Madde günü 1481-06-20; TDV bayezid-ii 22 Haziran der — gün düzeltmesi madde sahibine önerilmeli (yazılmadı).",
+  ic_not:"Madde günü 1481-06-20; TDV bayezid-ii 22 Haziran der — gün düzeltmesi madde sahibine önerilmeli (yazılmadı). HAKEM KARARI (UMIT 16.12.2026, Opus hakem, CLAUDE.md Hakemli karar): KALIR - seçilen değer: 1481-06-22 (TDV II. Bayezid). Teyit edenler: TDV II. Bayezid: 22 Haziran 1481; TDV Cem Sultan: yalnız Haziran 1481. Karşı/okunmayan: S. Eyice, Belleten 37/145 (1973) (okundu): 20 haziran günü Yenişehir yakınında ikinci karşılaşma (dipnotsuz) / İnalcık, EI2 Djem (okunmadı); Vatin, Sultan Djem (okunmadı); EBSCO 20 Haziran (akademik sayılmadı). Gerekçe: TDV ye karşı yalnız Eyice 20 Haziran verir, cümle dipnotsuz; Uzunçarşılı Belleten 39/155 (1975) gün vermez; ikinci bağımsız akademik teyit yok, TDV günü kalır; atlas maddesi 1481-06-20 de kartla ayrışıyor, madde ile kart birlikte ele alınmalı",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── 27 · 1485-1491 Osmanlı-Memlük savaşı ────────────────────────────────
@@ -632,7 +633,8 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1532-08-05|Güns"],
   kaynak:"TDV: suleyman-i (seferin sebebi ve hedefi, güzergâh, Güns, Gratz, dönüş) · TDV: ibrahim-pasa-makbul (Alman seferi ve 1533 barışı)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı",
+  ic_not:"HAKEM KARARI (UMIT 16.12.2026, Opus hakem, CLAUDE.md Hakemli karar): KALIR - seçilen değer: 1532-08-05. Teyit edenler: István Bariska, A Contribution to the History of the Turkish Campaign of 1532, ISES Szombathely-Kőszeg 2007 (Türk öncüleri 5 Ağustos'ta Kőszeg önüne geldi ve kuşatmaya başladı; Jurisics'in 6 Ağustos mektubu: bugün bütün gün kuşatıldım); Barcza Leander 1932, Kőszeg hősi védelme 1532. aug. 5-30 (Bariska kaynakçasından, başlık). Karşı/okunmayan: Erdoğru, Tarih İncelemeleri Dergisi 29/1 (2014), ruznâme: 9 Ağustos kuşatma emri, 10 Ağustos padişah Köseg önünde / Barcza 1932 kitabı açılmadı (yalnız başlık). Gerekçe: İki tarih ayrı aşamalar: 5 Ağustos öncü kuvvetlerin gelişi ve çevirme, 10 Ağustos padişahın ordugâhı ve tam abluka (Bariska Celâlzâde'den 10 Ağustos'u da aktarır); kartın 5 Ağustos günü Macar arşiv belgeleriyle teyitli, değişiklik gerekmez" },
 
 // ── 31 · 1537 Korfu ──────────────────────────────────────────────────────
 { id:"savas-korfu-1537", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: 25 Ağustos 1537 çıkarma, 6 Eylül saldırıların sonu): TDV korfu + M. Otman, \"The Crescent, the Lion and the Eagle\", Bilkent doktora tezi 2018. Venedik kaynağı Gullino 26 Ağustos/15 Eylül verir (bkz. venedik-savas-korfu-1537, Gullino okunmadı).", tur:"savas-hikayesi",
@@ -690,7 +692,8 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1565-05-18|Malta"],
   kaynak:"TDV: malta (Osmanlı dönemi bölümü — sebepler, sefer günlüğü, Saint Elmo, yardım kuvveti, kayıplar) · TDV: turgut-reis (katılımı ve ölümü) · TDV: piyale-pasa (240 gemi) · TDV: suleyman-i (bozgunun etkisi)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı",
+  ic_not:"HAKEM KARARI (UMIT 16.12.2026, Opus hakem, CLAUDE.md Hakemli karar): KALIR - seçilen değer: 1565-05-18 / 1565-09-12 (TDV). Teyit edenler: TDV (kart): 18 Mayıs - 12 Eylül 1565. Karşı/okunmayan: V. Göger, Bingöl Üniv. (DergiPark 336857) s.103 tablo: 20/21 Mayıs (Bostan) - 11 Eylül (Turan) / İ. Bostan ve E. Turan eserleri doğrudan okunmadı (Göger üzerinden). Gerekçe: Göger tablosundaki günler iki ayrı ikincil kaynaktan derlenmiştir ve farklı olayları tarihler (karaya çıkış 20/21 Mayıs, son çarpışma 11 Eylül; kartın kendi tarih_metin alanı 19 Mayıs varış, 21 Mayıs çıkarma, 8 Eylül kuşatmanın kalkışı, 12 Eylül ayrılış der); iki bağımsız akademik kaynak aynı alternatif günde birleşmiyor, TDV kalır. Kart başlığı ile tarih_metin arasındaki 18/19 Mayıs farkı ic_notta açıklanmalı." },
 
 // ── 34 · 1583 Meşale Savaşı ──────────────────────────────────────────────
 { id:"savas-mesale-1583", tur:"savas-hikayesi",
@@ -911,7 +914,8 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1406-10-15|Aras","1408-04-13|Serdrûd"],
   kaynak:"TDV: karakoyunlular (Aras ve Serdrûd tarihleri, Azerbaycan, Bistam Bey) · TDV: ahmed-celayir (hapis ve serbest kalış, 1410 savaşı)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı",
+  ic_not:"HAKEM KARARI (UMIT 16.12.2026, Opus hakem, CLAUDE.md Hakemli karar): KALIR - seçilen değer: 1408-04-13 (16 Zilkade 810, TDV). Teyit edenler: TDV Karakoyunlular: 16 Zilkade 810 = 13 Nisan 1408 (tablo hesabı Cuma, uyumlu); Roemer, CHI VI (1986, archive.org okundu): 810/1408 Serdrûd, gün vermez. Karşı/okunmayan: M. Şahin, Iğdır Üniv. SBD 23 (2020): 24 Zilkade 810 = 21 Nisan 1408 (İbn Arabşah ve Tâcü s-Selmânî ye atıfla) / İbn Arabşah neşri ve Tâcü s-Selmânî (TTK 1988) (okunmadı); TDV Kara Yûsuf maddesi (403); Sümer, Kara Koyunlular (okunmadı); dergipark 2861107 (429). Gerekçe: TDV ye karşı yalnız bir akademik kaynak (Şahin) 21 Nisan verir; atıf yaptığı birincil neşirler okunmadı, sayılmadı; Roemer gün vermez; ikinci bağımsız teyit yok, TDV günü kalır, ic_not ta 24 Zilkade varyantı beyan edilmeli" },
 
 // ── 45 · 1414-1418 Dulkadırlı-Memlük çekişmesi ──────────────────────────
 { id:"savas-dulkadir-memluk-1414-1418", tur:"savas-hikayesi",
