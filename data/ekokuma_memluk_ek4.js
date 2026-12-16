@@ -20,7 +20,7 @@ window.EKOKUMA_MEMLUK_EK4 = [
   kesinlik:"kaynakli",
   olay:[],
   kaynak:"AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://islamansiklopedisi.org.tr/kahire — «Bu maksatla Mukattam dağına yakın bir tepeyi seçti ve Kal‘atülcebel’i yaptırdı.» · «Kal‘atülcebel’de sürekli ikamet etmedi.» · «Kal‘atülcebel’e taşınan ve Kahire’yi merkez edinen ilk Eyyûbî sultanı el-Melikü’l-Kâmil Muhammed’dir.» (TDV, «Kahire» maddesi).",
-  ic_not:"Karşı kaynak (Encyclopaedia of Islam «al-Ḳāhira», Creswell vb.) OKUNMADI. Memlük dönemi genişletmeleri yazılmadı. Alıntılar WebFetch özetidir, ham metin değil." },
+  ic_not:"Karşı kaynak (Encyclopaedia of Islam «al-Ḳāhira», Creswell vb.) OKUNMADI. Memlük dönemi genişletmeleri yazılmadı. Alıntılar WebFetch özetidir, ham metin değil. || 16.12 TEYİT2 [okunmadi]: Ikinci bagimsiz kaynak sayfasi acilip okunamadi (sure/butce); teyitsiz." },
 
 { id:"memluk-ek4-hicaz-baybars-kisve-1266", tur:"sebep-sonuc", devlet:"memluk",
   teyit:"teyitsiz", yayin_adayi:false, ic_not_teyit:"TEYİTSİZ: WebFetch özeti; TDV Memlükler maddesi 100.000 karakterden sonrası okunmadı; Mekke maddesinin Memlük bölümünde Benî Katâde/Hasan b. Aclân GEÇMEZ (okunmadı).",
@@ -32,7 +32,7 @@ window.EKOKUMA_MEMLUK_EK4 = [
   kesinlik:"kaynakli",
   olay:[],
   kaynak:"AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://islamansiklopedisi.org.tr/memlukler — «Mekke şerifinin güvenini sağlayarak mukaddes bölgeyi ve Kızıldeniz’i de hâkimiyeti altına aldı.» · https://islamansiklopedisi.org.tr/mekke — «Mekke Emirliği Memlükler’e bağlandı.» · «Kâbe’ye 664 (1266) yılında ilk defa mahmil ve örtü gönderen I. Baybars’tan» · «Mekke Emîri Şerîf Berekât’ın, oğlu Ebû Nümey başkanlığında bir heyeti» (923, 1517) · https://islamansiklopedisi.org.tr/baybars-i — «Mısır ve Suriye’deki Memlük hâkimiyetini kuvvetlendirmek için Bağdat Abbâsî hilâfetini Mısır’da yeniden kurmuştur.» · «Hâdimü’l-Haremeyn» sıfatı.",
-  ic_not:"Karşı/ek kaynak (Encyclopaedia of Islam «Makka», Hicaz tarihi monografileri) OKUNMADI. Baybars'ın Mekke'ye bağlılığı alıntı dışı yorum katılmadı. Alıntılar WebFetch özetidir." },
+  ic_not:"Karşı/ek kaynak (Encyclopaedia of Islam «Makka», Hicaz tarihi monografileri) OKUNMADI. Baybars'ın Mekke'ye bağlılığı alıntı dışı yorum katılmadı. Alıntılar WebFetch özetidir. || 16.12 TEYİT2 [okunmadi]: Ikinci bagimsiz kaynak sayfasi acilip okunamadi (sure/butce); teyitsiz." },
 
 { id:"memluk-ek4-kerek-kim-yaptirdi", tur:"tartisma", devlet:"memluk",
   teyit:"teyitli", yayin_adayi:true, ic_not_teyit:"teyit: EMRELIC TDV kerek ve kale tam metin, kartin tum cumleleri tek tek karsilastirildi, uyusur 16.12. Onceki ajan notu (gecerli kisitlar): WebFetch özeti; iki bakış aynı ansiklopedinin iki maddesidir (bağımsız değil); Hısnü'l-Ekrâd'ın Haçlı/Memlük fetih tarihi TDV'de OKUNMADI.",
@@ -44,7 +44,7 @@ window.EKOKUMA_MEMLUK_EK4 = [
   kesinlik:"tartismali",
   olay:[],
   kaynak:"AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://islamansiklopedisi.org.tr/kerek — «Kudüs Kralı Foulque d’Anjou (1131-1143) burada bir kale yaptırdı» · «Hittîn Savaşı’ndan sonra ele geçirilerek (1188) Selâhaddîn-i Eyyûbî’nin kardeşi I. el-Melikü’l-Âdil’e iktâ edildi.» · «1263’te I. Baybars tarafından Memlükler’e bağlanarak tahkim ve imar edildi.» · https://islamansiklopedisi.org.tr/kale — «1142’de Payen le Bouteiller tarafından inşa ettirilen Kerek Kalesi» · «Şövalyeler Kalesi (Krak des Chevaliers / Hısnü’l-Ekrâd) denilen» (TDV, 'Kerek', 'Kale').",
-  ic_not:"Çelişki iki TDV maddesi arasındadır; hakemli üçüncü/dördüncü kaynak (Encyclopaedia of Islam, Haçlı kale monografileri) OKUNMADI, hüküm verilmedi. CELISKI-DEFTERI'ne aday." },
+  ic_not:"Çelişki iki TDV maddesi arasındadır; hakemli üçüncü/dördüncü kaynak (Encyclopaedia of Islam, Haçlı kale monografileri) OKUNMADI, hüküm verilmedi. CELISKI-DEFTERI'ne aday. || 16.12 TEYİT2 [okunmadi]: Encyclopedia.com 'Al Karak' açıldı: Haçlıların XII. yy'da kale yaptığı yazılı, kurucu ve yıl yok. Arama özetinde Payen le Bouteiller ~1140 çıktı, kaynağı açılmadı." },
 
 { id:"memluk-ek4-gazan-sam-1299-1300", tur:"savas-hikayesi", devlet:"memluk",
   teyit:"teyitli", yayin_adayi:true, ic_not_teyit:"teyit: EMRELIC TDV gazan-han tam metin, kartin tum cumleleri tek tek karsilastirildi, uyusur 16.12. Onceki ajan notu (gecerli kisitlar): WebFetch özeti; Gâzân Han maddesi tek kaynak; Şakhab/Mercüssuffer adı o maddede GEÇMEZ.",
@@ -56,7 +56,7 @@ window.EKOKUMA_MEMLUK_EK4 = [
   kesinlik:"kaynakli",
   olay:[],
   kaynak:"AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://islamansiklopedisi.org.tr/gazan-han — «Hama-Humus arasındaki Vâdilhâzindâr’da meydana gelen savaşı kazanan Moğol ordusu (22 Aralık 1299)» · «Dımaşk’a girdi (Ocak 1300)» · «Ancak Dımaşk’ta bıraktığı kuvvetlerin kumandanı Kıpçak Memlükler’e itaat arzederek» · «Moğol ordusuyla Memlük kuvvetleri arasında Dımaşk yakınlarında meydana gelen savaş Memlükler’in zaferiyle neticelendi» (2 Ramazan 702 / 20 Nisan 1303) · «Bu haber Kahire’ye ulaşınca Memlük Sultanı el-Melikü’n-Nâsır Muhammed b. Kalavun 1299 Eylülünde Mısır’dan hareket etti.» (TDV, «Gâzân Han»).",
-  ic_not:"Hiç karşı kaynak okunmadı (Iranica «Ḡāzān Khan», EI). 22 Aralık 1299'un hicrî karşılığı maddede verilmediği için hicrî beyanı yazılmadı. Alıntılar WebFetch özetidir." },
+  ic_not:"Hiç karşı kaynak okunmadı (Iranica «Ḡāzān Khan», EI). 22 Aralık 1299'un hicrî karşılığı maddede verilmediği için hicrî beyanı yazılmadı. Alıntılar WebFetch özetidir. || 16.12 TEYİT2 [okunmadi]: Arama özeti (Hoover, Ibn Taymiyya) Vâdilhâzindâr savaşını 1299 sonu, Gâzân'ın Şubat 1300'de ayrılışını verdi; PDF açılıp okunmadı." },
 
 { id:"memluk-ek4-veba-748-749", tur:"tartisma", devlet:"memluk",
   teyit:"teyitsiz", yayin_adayi:false, ic_not_teyit:"TEYİTSİZ: WebFetch özeti; iki bakış aynı ansiklopedinin iki maddesidir; ikisi de ayrı bir veba monografisiyle sınanmadı.",
@@ -68,7 +68,7 @@ window.EKOKUMA_MEMLUK_EK4 = [
   kesinlik:"tartismali",
   olay:[],
   kaynak:"AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://islamansiklopedisi.org.tr/memlukler — «Memlük ekonomisi 748 (1347) yılındaki veba salgını yüzünden büyük bir kriz yaşadı.» · https://islamansiklopedisi.org.tr/kahire — «Fakat 749’da (1348) başlayıp on beş yıl ve 776’da (1374) başlayıp iki yıl süren veba salgınlarında pek çok kişi ölmüştür.» (TDV, «Memlükler», «Kahire»; Kahire maddesinin yalnız ilk 100.000 karakteri okundu).",
-  ic_not:"Çelişki iki TDV maddesi arasındadır; hakemli üçüncü kaynak (Dols, The Black Death in the Middle East vb.) OKUNMADI. 'Kara Ölüm' adı TDV cümlelerinde geçmez, kart başlığındaki kullanım özetimizdir." },
+  ic_not:"Çelişki iki TDV maddesi arasındadır; hakemli üçüncü kaynak (Dols, The Black Death in the Middle East vb.) OKUNMADI. 'Kara Ölüm' adı TDV cümlelerinde geçmez, kart başlığındaki kullanım özetimizdir. || 16.12 TEYİT2 [okunmadi]: Ikinci bagimsiz kaynak sayfasi acilip okunamadi (sure/butce); teyitsiz." },
 
 { id:"memluk-ek4-osmanli-memluk-1485-sebep", tur:"sebep-sonuc", devlet:"memluk",
   teyit:"teyitsiz", yayin_adayi:false, ic_not_teyit:"TEYİTSİZ: WebFetch özeti; üç TDV maddesi birbirinden bağımsız sayılmaz; Kayıtbay maddesinin savaş günü okunmadı, savaşın genel adı 'Osmanlı-Memlük savaşı'.",
@@ -80,7 +80,7 @@ window.EKOKUMA_MEMLUK_EK4 = [
   kesinlik:"kaynakli",
   olay:[],
   kaynak:"AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://islamansiklopedisi.org.tr/dulkadirogullari — «Alâüddevle Bey, damadına karşı mücadele eden Cem Sultan’ın takibine çıktı.» · «Cem’in Mısır’a kaçmasından sonra Memlükler’in elinde bulunan Malatya’yı kuşattı.» · «Sultan Kayıtbay derhal Dulkadırlılar’a karşı bir sefer açtıysa da» · «1484’te Memlük ordusunu büyük bir yenilgiye uğrattı.» · «Her iki devlet arasında Çukurova’da başlayan savaş altı yıl sürdü ve genellikle Osmanlılar’ın mağlûbiyetiyle sonuçlandı.» · https://islamansiklopedisi.org.tr/kayitbay — «Cem Sultan’ı Kayıtbay’ın ülkesine kabul ederek ona yardımcı olması iki devleti savaşın eşiğine getirdi.» · «Osmanlı kuvvetleri daha onlar ülkelerine ulaşmadan sınırı geçerek Memlük topraklarına girdi (890/1485).» · «Sonuçta Osmanlılar’la on beş yıl süreli bir barış imzalandı (896/1491).»",
-  ic_not:"Karşı kaynak (Belleten, Yınanç/Emecen vb. akademik monografi) OKUNMADI. Mevcut atlas kayıtları savas-osmanli-memluk-1485 ve antlasma4-memluk-1491 ile mükerrer olabilir (kart sebep açısından yazıldı); gün bu okumada verilmedi. Alıntılar WebFetch özetidir." },
+  ic_not:"Karşı kaynak (Belleten, Yınanç/Emecen vb. akademik monografi) OKUNMADI. Mevcut atlas kayıtları savas-osmanli-memluk-1485 ve antlasma4-memluk-1491 ile mükerrer olabilir (kart sebep açısından yazıldı); gün bu okumada verilmedi. Alıntılar WebFetch özetidir. || 16.12 TEYİT2 [okunmadi]: Ikinci bagimsiz kaynak sayfasi acilip okunamadi (sure/butce); teyitsiz." },
 
 { id:"memluk-ek4-misir-1517-sonrasi-hayir-bey", tur:"sebep-sonuc", devlet:"osmanli",
   teyit:"teyitsiz", yayin_adayi:false, ic_not_teyit:"TEYİTSİZ: WebFetch özeti; Hayır Bey maddesi tek kaynak; Kânûnnâme-i Mısır'ın yılı (1525) okunmadı.",
@@ -92,6 +92,6 @@ window.EKOKUMA_MEMLUK_EK4 = [
   kesinlik:"kaynakli",
   olay:[],
   kaynak:"AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://islamansiklopedisi.org.tr/hayir-bey — «Yûnus Paşa’nın Mısır idaresinden alındığı gün beylerbeyiliğe tayin edilen Hayır Bey, itaat ve sadakatlerinden emin olduğu Memlük idarecilerine görevler verdi.» · «Kal‘atülcebel’e çıkıp Mısır eyaletini idare etmeye başladı.» · «Yavuz Sultan Selim ile Kansu Gavri arasındaki mektuplaşmalar da onun vasıtasıyla yapıldı.» · «14 Zilkade 928’de (5 Ekim 1522) vefat eden Hayır Bey» · https://islamansiklopedisi.org.tr/memlukler — «Böylece Memlükler Devleti tarihe karıştı ve toprakları Osmanlılar’ın eline geçti.» · https://islamansiklopedisi.org.tr/misir (özet, birebir değil).",
-  ic_not:"Karşı kaynak (Encyclopaedia of Islam «Miṣr», Shaw, Ottoman Egypt, 1517-1798 vb.) OKUNMADI. Mısır maddesi cümleleri özet olduğundan alıntı sayılmadı. Alıntılar WebFetch özetidir, ham metin değil." }
+  ic_not:"Karşı kaynak (Encyclopaedia of Islam «Miṣr», Shaw, Ottoman Egypt, 1517-1798 vb.) OKUNMADI. Mısır maddesi cümleleri özet olduğundan alıntı sayılmadı. Alıntılar WebFetch özetidir, ham metin değil. || 16.12 TEYİT2 [okunmadi]: Ikinci bagimsiz kaynak sayfasi acilip okunamadi (sure/butce); teyitsiz." }
 
 ];

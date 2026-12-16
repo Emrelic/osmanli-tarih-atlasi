@@ -34,7 +34,7 @@ window.EKOKUMA_STATU = [
   kesinlik:"kesin",
   olay:["1444-06-12","1459-03-07","1475-06-06"],
   kaynak:"TDV: haracguzar · TDV: himaye · TDV: eflak · TDV: dubrovnik · TDV: kirim",
-  ic_not:"Ölü sluglar (302): vassal · tabi · kirim-hanligi · haracguzar'ın alternatifi aranmadı (canlı). 'Bağlı devlet' ve 'özerk' kavramları için TDV'de müstakil madde denenmedi/yok: imtiyazli-eyalet 302. XIX. yy protectorate cümlesi genel bir ayrımdır; tarih ya da örnek devlet verilmedi (kaynağa bağlanmadı)."
+  ic_not:"Ölü sluglar (302): vassal · tabi · kirim-hanligi · haracguzar'ın alternatifi aranmadı (canlı). 'Bağlı devlet' ve 'özerk' kavramları için TDV'de müstakil madde denenmedi/yok: imtiyazli-eyalet 302. XIX. yy protectorate cümlesi genel bir ayrımdır; tarih ya da örnek devlet verilmedi (kaynağa bağlanmadı). || 16.12 TEYİT2 [okunmadi]: Ikinci bagimsiz kaynak sayfasi acilip okunamadi (sure/butce); teyitsiz."
 },
 
 { id:"statu-terim-muhtar-imtiyazli-bagli", tur:"tartisma",
@@ -45,7 +45,7 @@ window.EKOKUMA_STATU = [
   kesinlik:"kesin",
   olay:["1517-07-06","1541-08-29|ilhakı","1671-01-01"],
   kaynak:"TDV: erdel · TDV: sirbistan · TDV: hicaz · TDV: garp-ocaklari · TDV: ahidname",
-  ic_not:"'Kaynaklarda tek bir hukuki kalıp terimi bulunmaz' cümlesi okunan TDV maddeleri (haracguzar · ahidname · eyalet · sancak · yurtluk · hukumet · garp-ocaklari) kapsamında bir ölçümdür; Osmanlı hukuk literatürünün tamamı taranmadı. 1830 fermanı için atlasta çekirdek madde yok (kontrol: gun.js) → kart 1830'a bağlanmadı."
+  ic_not:"'Kaynaklarda tek bir hukuki kalıp terimi bulunmaz' cümlesi okunan TDV maddeleri (haracguzar · ahidname · eyalet · sancak · yurtluk · hukumet · garp-ocaklari) kapsamında bir ölçümdür; Osmanlı hukuk literatürünün tamamı taranmadı. 1830 fermanı için atlasta çekirdek madde yok (kontrol: gun.js) → kart 1830'a bağlanmadı. || 16.12 TEYİT2 [okunmadi]: Ikinci bagimsiz kaynak sayfasi acilip okunamadi (sure/butce); teyitsiz."
 },
 
 { id:"statu-terim-eyalet-sancak-ocaklik", tur:"tartisma",
@@ -56,7 +56,7 @@ window.EKOKUMA_STATU = [
   kesinlik:"kesin",
   olay:["1519-09-01","1534-09-22","1551-08-15"],
   kaynak:"TDV: eyalet · TDV: sancak · TDV: yurtluk · TDV: hukumet · TDV: garp-ocaklari · TDV: cezayir · TDV: ocak · TDV: trablusgarp",
-  ic_not:"yurtluk-ocaklik 302; TDV `yurtluk` maddesi 'bk. OCAKLIK' diyor — `ocaklik` slugu DENENMEDİ (zaman), sonraki dalga için aday. Kürt hükümet/yurtluk-ocaklık sancaklarının adlı listesi bu yüzden yazılmadı."
+  ic_not:"yurtluk-ocaklik 302; TDV `yurtluk` maddesi 'bk. OCAKLIK' diyor — `ocaklik` slugu DENENMEDİ (zaman), sonraki dalga için aday. Kürt hükümet/yurtluk-ocaklık sancaklarının adlı listesi bu yüzden yazılmadı. || 16.12 TEYİT2 [okunmadi]: Ikinci bagimsiz kaynak sayfasi acilip okunamadi (sure/butce); teyitsiz."
 },
 
 { id:"statu-iki-tarihyazimi", tur:"tartisma",
@@ -79,7 +79,7 @@ window.EKOKUMA_STATU = [
   kesinlik:"kesin",
   olay:["1444-06-12","1462-06-01|Eflak","1594-08-28","1595-10-01","1859-02-05"],
   kaynak:"TDV: eflak · TDV: murad-ii · TDV: bogdan · TDV: haracguzar",
-  ic_not:"'Niçin eyalet değil' cümlesi ekokuma.js `tabi-devlet-vassallik` kartının TDV eflak/murad-ii dayanağına yaslanıyor; o kartın bağ listesi okunmadan tekrar edilmedi. 1849 Baltalimanı ortak Osmanlı-Rus himayesi TDV eflak gövdesinde aranmadı → kartta yok."
+  ic_not:"'Niçin eyalet değil' cümlesi ekokuma.js `tabi-devlet-vassallik` kartının TDV eflak/murad-ii dayanağına yaslanıyor; o kartın bağ listesi okunmadan tekrar edilmedi. 1849 Baltalimanı ortak Osmanlı-Rus himayesi TDV eflak gövdesinde aranmadı → kartta yok. || 16.12 TEYİT2 [tek]: Teyitli: Eflak Macar kralının tâbiliğinden doğdu (1290/1330), Osmanlı üstünlüğü 1417'de tanındı. 1444 Segedin, 1462 Radu ve haraç bu sayfada yok. [k1: Encyclopedia.com, Walachia (encyclopedia.com/places/spain-portugal-italy-greece-and-balkans/romanian-political-geography/walachia)]"
 },
 
 { id:"statu-bogdan", tur:"tartisma",
@@ -89,7 +89,7 @@ window.EKOKUMA_STATU = [
   kesinlik:"kesin",
   olay:["1456-06-01","1475-01-10","1538-09-01|Boğdan","1713-06-24|Hotin","1859-02-05"],
   kaynak:"TDV: bogdan · TDV: haracguzar",
-  ic_not:"'Prut-Dinyester 1812' — TDV bogdan, Rusların Besarabya adını verdiği bölgenin 1918'e dek 106 yıl Rus idaresinde kaldığını yazıyor ⇒ 1918-106 = 1812 TÜRETİLDİ (§4: iki cümleden türetmek meşru, alıntıya yazılmadı). Hotin sancağı cümlesinin tarihi atlasın 1713-06-24 maddesinden değil; kart tarih vermedi, yalnız bağlandı — TDV gövdesinde Hotin tarihi ARANMADI."
+  ic_not:"'Prut-Dinyester 1812' — TDV bogdan, Rusların Besarabya adını verdiği bölgenin 1918'e dek 106 yıl Rus idaresinde kaldığını yazıyor ⇒ 1918-106 = 1812 TÜRETİLDİ (§4: iki cümleden türetmek meşru, alıntıya yazılmadı). Hotin sancağı cümlesinin tarihi atlasın 1713-06-24 maddesinden değil; kart tarih vermedi, yalnız bağlandı — TDV gövdesinde Hotin tarihi ARANMADI. || 16.12 TEYİT2 [okunmadi]: Okunmadı (Eflak sayfasında Boğdan yok)."
 },
 
 { id:"statu-erdel", tur:"tartisma",
@@ -99,7 +99,7 @@ window.EKOKUMA_STATU = [
   kesinlik:"kesin",
   olay:["1541-08-29|ilhakı","1594-08-28","1658-08-27","1687-08-12","1699-01-26|ilk büyük toprak"],
   kaynak:"TDV: erdel · TDV: haracguzar · TDV: suleyman-i",
-  ic_not:"'Budin doğrudan idareye alındı' cümlesi bu turda TDV suleyman-i gövdesinden doğrulandı: küçük krala Erdel tarafları verildi, Budin doğrudan Osmanlı beylerbeyilik merkezi oldu (1541)."
+  ic_not:"'Budin doğrudan idareye alındı' cümlesi bu turda TDV suleyman-i gövdesinden doğrulandı: küçük krala Erdel tarafları verildi, Budin doğrudan Osmanlı beylerbeyilik merkezi oldu (1541). || 16.12 TEYİT2 [tek]: Teyitli: Erdel 1657-60 olaylarında Osmanlı vasalı (yıllık 40.000 altın haraç, 1660'ta Varat alınınca vasal statü yenilendi). Kartın 1541 bölünmesi (Budin doğrudan idare) Encyclopedia.com Ottoman Empire: France and Austria-Hungary ile uyumlu. [k1: EBSCO Research Starters, Ottoman Empire's Brief Recovery (aynı URL)]"
 },
 
 { id:"statu-kirim-hanligi", tur:"tartisma",
@@ -110,7 +110,7 @@ window.EKOKUMA_STATU = [
   kesinlik:"kesin",
   olay:["1475-06-06","1774-07-21","1779-03-21","1783-04-19"],
   kaynak:"TDV: kirim",
-  ic_not:"Kaynarca sonrası hilâfet/dinî bağ maddesi TDV kirim gövdesinde bu turda okunmadı (atlas madde başlığı bunu söylüyor ama atlas dayanak değil) → kartta yazılmadı. İslâm Giray'ın hanlık yılları gövdede verilmedi (bağlamdan XVI. yy ortası) → yıl yazılmadı."
+  ic_not:"Kaynarca sonrası hilâfet/dinî bağ maddesi TDV kirim gövdesinde bu turda okunmadı (atlas madde başlığı bunu söylüyor ama atlas dayanak değil) → kartta yazılmadı. İslâm Giray'ın hanlık yılları gövdede verilmedi (bağlamdan XVI. yy ortası) → yıl yazılmadı. || 16.12 TEYİT2 [okunmadi]: Ikinci bagimsiz kaynak sayfasi acilip okunamadi (sure/butce); teyitsiz."
 },
 
 { id:"statu-hicaz-mekke-serifligi", tur:"tartisma",
@@ -121,7 +121,7 @@ window.EKOKUMA_STATU = [
   kesinlik:"kesin",
   olay:["1517-07-06","1803-04-30|Mekke","1813-01-23","1916-06-10"],
   kaynak:"TDV: mekke · TDV: hicaz · TDV: serif",
-  ic_not:"Ölü: mekke-serifligi · mekke-emirligi · mekke-emirleri (302). `serif` 200 ama 2,5 KB yönlendirme kütüğü (gövde yok) — kaynak listesinde duruyor çünkü slug canlı, ama içerik dayanağı mekke+hicaz. 'Tersine işleyen vergi' notu bir çıkarımdır: TDV mekke surre/tahsisat akışını yazıyor, 'haraç göndermiyordu' cümlesi haracguzar listesinde Hicaz'ın bulunmamasından ve mekke gövdesinde haraç geçmemesinden çıkarıldı."
+  ic_not:"Ölü: mekke-serifligi · mekke-emirligi · mekke-emirleri (302). `serif` 200 ama 2,5 KB yönlendirme kütüğü (gövde yok) — kaynak listesinde duruyor çünkü slug canlı, ama içerik dayanağı mekke+hicaz. 'Tersine işleyen vergi' notu bir çıkarımdır: TDV mekke surre/tahsisat akışını yazıyor, 'haraç göndermiyordu' cümlesi haracguzar listesinde Hicaz'ın bulunmamasından ve mekke gövdesinde haraç geçmemesinden çıkarıldı. || 16.12 TEYİT2 [okunmadi]: Ikinci bagimsiz kaynak sayfasi acilip okunamadi (sure/butce); teyitsiz."
 },
 
 { id:"statu-garp-ocaklari-cezayir", tur:"tartisma",
@@ -131,7 +131,7 @@ window.EKOKUMA_STATU = [
   kesinlik:"kesin",
   olay:["1519-09-01","1534-09-22","1551-08-15","1574-08-25","1671-01-01","1711-07-29|Karamanlı","1830-07-05"],
   kaynak:"TDV: garp-ocaklari · TDV: cezayir · TDV: eyalet · TDV: trablusgarp",
-  ic_not:"1835 cümlesi ilk yazımda doğrulanmamıştı; aynı turda TDV `trablusgarp` gövdesinden DOĞRULANDI ('Karamanlılar döneminde (1711-1835)' + 'merkezî idareye doğrudan bağlandığı ikinci valiler dönemi') ve cümle kaynağın söylediği biçime çekildi. Tunus 1574 ve Trablusgarp 1551 TDV garp-ocaklari'nda okundu. Cezayir 1516 (TDV cezayir: şehir 1516'da alındı); atlas maddesi 1519-09-01 'bağlanması' — ikisi farklı olay, çelişki değil."
+  ic_not:"1835 cümlesi ilk yazımda doğrulanmamıştı; aynı turda TDV `trablusgarp` gövdesinden DOĞRULANDI ('Karamanlılar döneminde (1711-1835)' + 'merkezî idareye doğrudan bağlandığı ikinci valiler dönemi') ve cümle kaynağın söylediği biçime çekildi. Tunus 1574 ve Trablusgarp 1551 TDV garp-ocaklari'nda okundu. Cezayir 1516 (TDV cezayir: şehir 1516'da alındı); atlas maddesi 1519-09-01 'bağlanması' — ikisi farklı olay, çelişki değil. || 16.12 TEYİT2 [tek]: Teyitli: Cezayir Naipliği teknik olarak Osmanlı'ya bağlı, 17. yy sonundan fiilen bağımsız, gerçek güç yeniçeri/ocak elinde, dey ve beyler. 1516 Oruç-Hızır ve 1534/1835 ayrıntıları bu sayfada yok (1835 için Karamanlı Treccani teyidi var). [k1: Encyclopedia.com, Algeria: Overview (encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/algeria-overview)]"
 },
 
 { id:"statu-dubrovnik", tur:"tartisma",
@@ -142,7 +142,7 @@ window.EKOKUMA_STATU = [
   kesinlik:"kesin",
   olay:["1459-03-07","1806-05-27"],
   kaynak:"TDV: dubrovnik · TDV: haracguzar",
-  ic_not:"Not alanındaki 'vali ya da asker bulundurmadı' cümlesi TDV dubrovnik gövdesinde garnizon/vali geçmemesinden çıkarıldı (okunan 22 hit); açık bir TDV cümlesi DEĞİL — 'yokluktan çıkarım'. Kaldırılması tercih edilirse yalnız `not` alanı değişir."
+  ic_not:"Not alanındaki 'vali ya da asker bulundurmadı' cümlesi TDV dubrovnik gövdesinde garnizon/vali geçmemesinden çıkarıldı (okunan 22 hit); açık bir TDV cümlesi DEĞİL — 'yokluktan çıkarım'. Kaldırılması tercih edilirse yalnız `not` alanı değişir. || 16.12 TEYİT2 [okunmadi]: Dubrovnik 1358 sonrası özerklik, Osmanlı-Venedik arasında dengeli ilişki, ticaret teyitli; 1365 ahidnâme ve haraç iddiası bu sayfada yok, bağımsız teyit bulunamadı. [k1: Encyclopedia.com, Dubrovnik (okundu)]"
 },
 
 { id:"statu-fas", tur:"tartisma",
@@ -163,7 +163,7 @@ window.EKOKUMA_STATU = [
   kesinlik:"kesin",
   olay:["1672-10-18","1699-01-26|Podolya"],
   kaynak:"TDV: polonya · TDV: haracguzar · TDV: lehistan",
-  ic_not:"`lehistan` 200 ama 2,5 KB 'bk. POLONYA' kütüğü; içerik `polonya`dan. 1553 ahidnâmesinin 'ebedî barış' adı TDV'de Kołodziejczyk'e atıfla geçiyor (gövdede 'Kotodziejczyk' diye bozuk yazılmış)."
+  ic_not:"`lehistan` 200 ama 2,5 KB 'bk. POLONYA' kütüğü; içerik `polonya`dan. 1553 ahidnâmesinin 'ebedî barış' adı TDV'de Kołodziejczyk'e atıfla geçiyor (gövdede 'Kotodziejczyk' diye bozuk yazılmış). || 16.12 TEYİT2 [okunmadi]: Ikinci bagimsiz kaynak sayfasi acilip okunamadi (sure/butce); teyitsiz."
 },
 
 { id:"statu-ukrayna-kazak-hatmanligi", tur:"tartisma",
@@ -173,7 +173,7 @@ window.EKOKUMA_STATU = [
   kesinlik:"kesin",
   olay:["1654-01-18","1667-02-09","1672-10-18"],
   kaynak:"TDV: ukrayna · TDV: polonya",
-  ic_not:"Ölü: dorosenko · petro-dorosenko · hmelnitski · bogdan-hmelnitski · zaporog-kazaklari · kazak-hetmanligi · hetman (302). `kazaklar` 200 ama Orta Asya KAZAKLARI maddesi (yanlış madde, §4②) — kullanılmadı. Doroşenko'nun Osmanlı'ya tâbiiyetinin kesin başlangıç yılı TDV ukrayna'da tek bir tarih olarak verilmiyor (1668 unvan · 1672 nâme) → başlıkta 'dolayı'."
+  ic_not:"Ölü: dorosenko · petro-dorosenko · hmelnitski · bogdan-hmelnitski · zaporog-kazaklari · kazak-hetmanligi · hetman (302). `kazaklar` 200 ama Orta Asya KAZAKLARI maddesi (yanlış madde, §4②) — kullanılmadı. Doroşenko'nun Osmanlı'ya tâbiiyetinin kesin başlangıç yılı TDV ukrayna'da tek bir tarih olarak verilmiyor (1668 unvan · 1672 nâme) → başlıkta 'dolayı'. || 16.12 TEYİT2 [okunmadi]: Ikinci bagimsiz kaynak sayfasi acilip okunamadi (sure/butce); teyitsiz."
 },
 
 { id:"statu-bizans-haracguzar", tur:"tartisma",
@@ -184,7 +184,7 @@ window.EKOKUMA_STATU = [
   kesinlik:"kesin",
   olay:["1333-08-01","1373-05-01","1373-05-15","1403-06-15","1453-05-29|Bizans İmparatorluğu sona erdi"],
   kaynak:"TDV: orhan · TDV: bizans · TDV: haracguzar",
-  ic_not:"🔴 A3'E: olaylar_ek.js 1373-05-01 'Bizans'ın Osmanlı vasallığına girişi' — TDV orhan ve bizans vasallığı 1371 Meriç/Çirmen zaferinin sonucu olarak veriyor; 1373 TDV'de Savcı-Andronikos isyanının yılı. Başlığın günü kaynakla gerilimli, rapor §4. 1403-06-15 Gelibolu Antlaşması'na bağ yalnız kronolojik bağlam içindir, kartta 1403 hakkında iddia yok."
+  ic_not:"🔴 A3'E: olaylar_ek.js 1373-05-01 'Bizans'ın Osmanlı vasallığına girişi' — TDV orhan ve bizans vasallığı 1371 Meriç/Çirmen zaferinin sonucu olarak veriyor; 1373 TDV'de Savcı-Andronikos isyanının yılı. Başlığın günü kaynakla gerilimli, rapor §4. 1403-06-15 Gelibolu Antlaşması'na bağ yalnız kronolojik bağlam içindir, kartta 1403 hakkında iddia yok. || 16.12 TEYİT2 [okunmadi]: Okunmadı."
 },
 
 // ─── 1800 SONRASI: HARİTADA OSMANLI GÖRÜNEN TOPRAKLAR (7 bölge, ayrı kart) ─────
@@ -214,7 +214,7 @@ window.EKOKUMA_STATU = [
   kesinlik:"tartismali",
   olay:["1705-07-12|Hüseynî","1881-05-12|Tunus","1883-06-08|Mersâ"],
   kaynak:"TDV: tunus (Osmanlı ve Sömürge dönemi: Ahmet Kavas) · TDV: huseyniler (Atilla Çetin) · TDV: garp-ocaklari (Atilla Çetin)",
-  ic_not:"Vergi ödememe + hediye, seçim-Kaptanıderya-onay, 2-3 yılda bir ferman, Ahmed Bey 1837 başa geçiş / paşalık / 1854 ölüm, Hayreddin 1864, 1871 ferman şartları (savaş-barış, toprak verilmemesi, asker talebi), Fransa'nın tanımaması, 1877 asker göndermeme, 12 Mayıs 1881, 8 Haziran 1883, salnâmelerde 'eyâlet-i mümtâze' (TDV'de 1882 İngiliz işgali cümlesinden SONRA, yani himaye sonrası bağlamda), 1956 → TDV tunus. Hutbe-sikke şartı, Kırım'a 14.000 asker, 'Osmanlı işgali ve antlaşmayı tanımadı', donanma girişiminin sonuçsuz kalışı, Nisan 1881 giriş, 1957 → TDV huseyniler. 1838 Arapça yazışma → TDV garp-ocaklari. TARİH ÇELİŞKİSİ: ferman günü TDV tunus'ta 23 Ekim 1871, TDV huseyniler'de 24 Ekim 1871 ⇒ kartta yalnız 'Ekim 1871' yazıldı. Fransız girişi tunus'ta 'Mart 1881' (asker gönderme kararı), huseyniler'de 'Nisan 1881' ⇒ '1881 baharı' yazıldı. Ahmed Bey'in ölümü TDV tunus'ta 1854, oysa aynı yıl Kırım'a asker gönderen bey de huseyniler'de Ahmed Paşa — çelişki değil, kartta Kırım yardımı bey adı verilmeden yazıldı. TDV tunus 1857 Ahd-i Emân, 1861 anayasa ve Lozan'dan söz etmiyor (okunan 0-100000 aralığında) — yazılmadı. Atlas kronolojisinde 1871 fermanı için madde BULUNAMADI. Not: atlas yerlesimler.js'te Tunus v: başlangıcı 1705-07-12, kronoloji maddesi 1705-07-17 (5 gün fark, bu kartın işi değil)."
+  ic_not:"Vergi ödememe + hediye, seçim-Kaptanıderya-onay, 2-3 yılda bir ferman, Ahmed Bey 1837 başa geçiş / paşalık / 1854 ölüm, Hayreddin 1864, 1871 ferman şartları (savaş-barış, toprak verilmemesi, asker talebi), Fransa'nın tanımaması, 1877 asker göndermeme, 12 Mayıs 1881, 8 Haziran 1883, salnâmelerde 'eyâlet-i mümtâze' (TDV'de 1882 İngiliz işgali cümlesinden SONRA, yani himaye sonrası bağlamda), 1956 → TDV tunus. Hutbe-sikke şartı, Kırım'a 14.000 asker, 'Osmanlı işgali ve antlaşmayı tanımadı', donanma girişiminin sonuçsuz kalışı, Nisan 1881 giriş, 1957 → TDV huseyniler. 1838 Arapça yazışma → TDV garp-ocaklari. TARİH ÇELİŞKİSİ: ferman günü TDV tunus'ta 23 Ekim 1871, TDV huseyniler'de 24 Ekim 1871 ⇒ kartta yalnız 'Ekim 1871' yazıldı. Fransız girişi tunus'ta 'Mart 1881' (asker gönderme kararı), huseyniler'de 'Nisan 1881' ⇒ '1881 baharı' yazıldı. Ahmed Bey'in ölümü TDV tunus'ta 1854, oysa aynı yıl Kırım'a asker gönderen bey de huseyniler'de Ahmed Paşa — çelişki değil, kartta Kırım yardımı bey adı verilmeden yazıldı. TDV tunus 1857 Ahd-i Emân, 1861 anayasa ve Lozan'dan söz etmiyor (okunan 0-100000 aralığında) — yazılmadı. Atlas kronolojisinde 1871 fermanı için madde BULUNAMADI. Not: atlas yerlesimler.js'te Tunus v: başlangıcı 1705-07-12, kronoloji maddesi 1705-07-17 (5 gün fark, bu kartın işi değil). || 16.12 TEYİT2 [okunmadi]: Ikinci bagimsiz kaynak sayfasi acilip okunamadi (sure/butce); teyitsiz."
 },
 
 { id:"tartisma-1800-misir", tur:"tartisma",
@@ -238,7 +238,7 @@ window.EKOKUMA_STATU = [
   kesinlik:"tartismali",
   olay:["1804-02-14|Sırp","1830-10-17|özerklik","1867-04-18|garnizon","1859-02-05|Cuza","1878-07-13|Berlin","1878-07-29|Bosna","1908-10-05|Bulgaristan"],
   kaynak:"TDV: sirbistan · TDV: eflak · TDV: edirne-antlasmasi · TDV: karadag · TDV: bulgaristan · TDV: berlin-antlasmasi · TDV: bosna-hersek",
-  ic_not:"Sırbistan cümleleri (1804, 1812 kısmî özerklik, 1813, 1815, 17 Ekim 1830 imtiyaz fermanı + garnizon dışında Türk oturmaması, 1867 dört kale, 1878) TDV sirbistan gövdesinden. TDV sirbistan 1830 metnine 'hatt-ı şerif' demiyor, 'imtiyaz fermanı' diyor; 1833 altı nahiye bu maddede yok. Edirne maddeleri (14 Eylül 1829, voyvodaların boyarlarca seçilip ömür boyu görev, Rusya kefil, Sırbistan'a altı nahiyenin iadesi m.6) TDV edirne-antlasmasi'ndan; antlaşma prensliklere haraç rakamı vermiyor. Eflak 1828-1834 işgal, 1831-1848 regulamentul organik, 1848 Rus müdahalesi, 1853-1856 işgal, 1856 Paris 'büyük devlet garantisiyle Osmanlı hükümranlığı', 1859 Cuza, 1866 Karl Osmanlı onayıyla, 1878 bağımsızlık TDV eflak'tan. Eflak gövdesinde 1806-1812 işgali, 1849 Baltalimanı ve 1861-62 birleşme tanınması YOK → yazılmadı. Organik Nizamname'nin Rus etkisiyle hazırlandığı gövdede açık olmadığından yazılmadı; yalnız 'yarı-anayasa' nitelemesi ve 1848 Rus müdahalesi alındı. Karadağ: Danilo 1852-1860 tâbilik bağlarını kesti, 1858 Grahova, 1862 Nikola, istiklâl 1878'e kadar tanınmadı — TDV karadag. 1852'de prenslik ilânı TDV'de bu biçimde yok → yazılmadı. Bulgaristan: tâbi muhtar prenslik, Doğu Rumeli vilâyeti, 1885 katılma, 5 Ekim 1908 TDV bulgaristan (gövdenin son 35 bin karakteri okunmadı); 'iç işlerinde serbest' ve Bâbıâli'nin Hıristiyan vali ataması TDV berlin-antlasmasi. Bulgaristan'ın vergi/haraç yükümlülüğü iki maddede de geçmiyor → kartta haraç iddiası yok. Bosna: 29 Temmuz-20 Ekim 1878 işgal, 'Osmanlı Devleti'nin hakları 1908'deki kati ilhaka kadar resmen sürmüştü' TDV bosna-hersek; Yenipazar sancağı ve 1909 uzlaşması bu maddede yok → yazılmadı. Statu-eflak/statu-bogdan kartlarının 1800 öncesi içeriği tekrar edilmedi. Eşleşen olay maddeleri olaylar*.js'te Grep ile doğrulandı."
+  ic_not:"Sırbistan cümleleri (1804, 1812 kısmî özerklik, 1813, 1815, 17 Ekim 1830 imtiyaz fermanı + garnizon dışında Türk oturmaması, 1867 dört kale, 1878) TDV sirbistan gövdesinden. TDV sirbistan 1830 metnine 'hatt-ı şerif' demiyor, 'imtiyaz fermanı' diyor; 1833 altı nahiye bu maddede yok. Edirne maddeleri (14 Eylül 1829, voyvodaların boyarlarca seçilip ömür boyu görev, Rusya kefil, Sırbistan'a altı nahiyenin iadesi m.6) TDV edirne-antlasmasi'ndan; antlaşma prensliklere haraç rakamı vermiyor. Eflak 1828-1834 işgal, 1831-1848 regulamentul organik, 1848 Rus müdahalesi, 1853-1856 işgal, 1856 Paris 'büyük devlet garantisiyle Osmanlı hükümranlığı', 1859 Cuza, 1866 Karl Osmanlı onayıyla, 1878 bağımsızlık TDV eflak'tan. Eflak gövdesinde 1806-1812 işgali, 1849 Baltalimanı ve 1861-62 birleşme tanınması YOK → yazılmadı. Organik Nizamname'nin Rus etkisiyle hazırlandığı gövdede açık olmadığından yazılmadı; yalnız 'yarı-anayasa' nitelemesi ve 1848 Rus müdahalesi alındı. Karadağ: Danilo 1852-1860 tâbilik bağlarını kesti, 1858 Grahova, 1862 Nikola, istiklâl 1878'e kadar tanınmadı — TDV karadag. 1852'de prenslik ilânı TDV'de bu biçimde yok → yazılmadı. Bulgaristan: tâbi muhtar prenslik, Doğu Rumeli vilâyeti, 1885 katılma, 5 Ekim 1908 TDV bulgaristan (gövdenin son 35 bin karakteri okunmadı); 'iç işlerinde serbest' ve Bâbıâli'nin Hıristiyan vali ataması TDV berlin-antlasmasi. Bulgaristan'ın vergi/haraç yükümlülüğü iki maddede de geçmiyor → kartta haraç iddiası yok. Bosna: 29 Temmuz-20 Ekim 1878 işgal, 'Osmanlı Devleti'nin hakları 1908'deki kati ilhaka kadar resmen sürmüştü' TDV bosna-hersek; Yenipazar sancağı ve 1909 uzlaşması bu maddede yok → yazılmadı. Statu-eflak/statu-bogdan kartlarının 1800 öncesi içeriği tekrar edilmedi. Eşleşen olay maddeleri olaylar*.js'te Grep ile doğrulandı. || 16.12 TEYİT2 [okunmadi]: Ikinci bagimsiz kaynak sayfasi acilip okunamadi (sure/butce); teyitsiz."
 },
 
 { id:"tartisma-1800-kafkaslar", tur:"tartisma",
@@ -250,7 +250,7 @@ window.EKOKUMA_STATU = [
   kesinlik:"tartismali",
   olay:["1810-07-11|Sohum","1812-05-28|Bükreş","1829-09-14|Ahıska","1864-07-01|Çerkes","1878-07-13|Berlin"],
   kaynak:"TDV: gurcistan · TDV: sohum · TDV: cerkezler · TDV: edirne-antlasmasi · TDV: ahiska · TDV: kars · TDV: batum · TDV: berlin-antlasmasi",
-  ic_not:"Ölü slug: 'abhazya' ve 'cerkesler' arama sayfasına düşüyor (madde gövdesi yok) → Abhazya için TDV sohum, Çerkesler için TDV cerkezler okundu. Gürcistan cümleleri (1783 himaye, 1800 fesih, 12 Eylül 1801 emir, Megreliya 1803, İmeretiya-Guriya 1804, Abhaz knezliği 1810, Svanetiya 1856) TDV gurcistan. Sohum cümleleri (17 Şubat 1810 ilhak ilânı, 11 Temmuz 1810 kale, Bükreş m.6, 7 Ekim 1826 Akkirman, Mayıs 1854, 10 Temmuz 1856, 1864 doğrudan bağlanma, 12 Ağustos 1877 tahliye) TDV sohum. Çerkes cümleleri ('Osmanlı hâkimiyetini tanıdı', hukuken Kırım'a bağlı fiilen bağımsız, Kuban sınırı, Anapa'yı Ferah Ali Paşa'nın yapması, Edirne'de haklardan vazgeçiş, 1861-1864 Abzeh/Şapsığ/Ubıh, 1858-1878 1,2-1,5 milyon) TDV cerkezler. Çerkeslerin Edirne'yi reddettiği iddiası TDV cerkezler'de YOK → yazılmadı; 'fiilen bağımsız ... 1861-1864 işgaline kadar' Okuma B'de iki TDV cümlesinin (fiilen bağımsız yaşadılar + 1861-1864 işgal) birleştirilmesidir, savaşın bitiş günü kaynakta yok. Anapa ve Poti'nin Rusya'ya bırakılması TDV edirne-antlasmasi m.9; 'Anapa'dan Batum'a kıyı' TDV gurcistan'da geçiyor ama edirne-antlasmasi'nda Kuban-St. Nikola kıyısı açıkça yok → kartta kıyı sınırı verilmedi. Ahıska: TDV ahiska 1828'i ele geçiş günü olarak vermiyor, yalnız 1828-1829 savaşı sonunda Edirne'de terk → öyle yazıldı. Kars 1828/1855/1877 işgal + 1878 Berlin + 3 Mart 1918 TDV kars; Batum serbest liman TDV batum (berlin-antlasmasi maddesi serbest limanı anmıyor). Olay maddeleri: Kars/Batum/Gürcistan 1801 için olaylar*.js'te madde YOK (Grep: b alanında Kars, Gürcistan, Kartli, Batum, Ardahan geçmiyor) → bağlanamadı; 1878 Berlin maddesi Kars'ı kapsar. 1864-07-01 Çerkes sürgünü maddesinin günü atlasındır (ic_not_gun: TDV kesin gün vermiyor) — kart o güne dayanmıyor, yalnız bağlıyor."
+  ic_not:"Ölü slug: 'abhazya' ve 'cerkesler' arama sayfasına düşüyor (madde gövdesi yok) → Abhazya için TDV sohum, Çerkesler için TDV cerkezler okundu. Gürcistan cümleleri (1783 himaye, 1800 fesih, 12 Eylül 1801 emir, Megreliya 1803, İmeretiya-Guriya 1804, Abhaz knezliği 1810, Svanetiya 1856) TDV gurcistan. Sohum cümleleri (17 Şubat 1810 ilhak ilânı, 11 Temmuz 1810 kale, Bükreş m.6, 7 Ekim 1826 Akkirman, Mayıs 1854, 10 Temmuz 1856, 1864 doğrudan bağlanma, 12 Ağustos 1877 tahliye) TDV sohum. Çerkes cümleleri ('Osmanlı hâkimiyetini tanıdı', hukuken Kırım'a bağlı fiilen bağımsız, Kuban sınırı, Anapa'yı Ferah Ali Paşa'nın yapması, Edirne'de haklardan vazgeçiş, 1861-1864 Abzeh/Şapsığ/Ubıh, 1858-1878 1,2-1,5 milyon) TDV cerkezler. Çerkeslerin Edirne'yi reddettiği iddiası TDV cerkezler'de YOK → yazılmadı; 'fiilen bağımsız ... 1861-1864 işgaline kadar' Okuma B'de iki TDV cümlesinin (fiilen bağımsız yaşadılar + 1861-1864 işgal) birleştirilmesidir, savaşın bitiş günü kaynakta yok. Anapa ve Poti'nin Rusya'ya bırakılması TDV edirne-antlasmasi m.9; 'Anapa'dan Batum'a kıyı' TDV gurcistan'da geçiyor ama edirne-antlasmasi'nda Kuban-St. Nikola kıyısı açıkça yok → kartta kıyı sınırı verilmedi. Ahıska: TDV ahiska 1828'i ele geçiş günü olarak vermiyor, yalnız 1828-1829 savaşı sonunda Edirne'de terk → öyle yazıldı. Kars 1828/1855/1877 işgal + 1878 Berlin + 3 Mart 1918 TDV kars; Batum serbest liman TDV batum (berlin-antlasmasi maddesi serbest limanı anmıyor). Olay maddeleri: Kars/Batum/Gürcistan 1801 için olaylar*.js'te madde YOK (Grep: b alanında Kars, Gürcistan, Kartli, Batum, Ardahan geçmiyor) → bağlanamadı; 1878 Berlin maddesi Kars'ı kapsar. 1864-07-01 Çerkes sürgünü maddesinin günü atlasındır (ic_not_gun: TDV kesin gün vermiyor) — kart o güne dayanmıyor, yalnız bağlıyor. || 16.12 TEYİT2 [okunmadi]: Ikinci bagimsiz kaynak sayfasi acilip okunamadi (sure/butce); teyitsiz."
 },
 
 { id:"tartisma-1800-kibris", tur:"tartisma",

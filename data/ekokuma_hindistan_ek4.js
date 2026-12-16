@@ -19,7 +19,7 @@ window.EKOKUMA_HINDISTAN_EK4 = [
   kesinlik:"kesin",
   olay:["1206-06-25|Aybeg Lahor"],
   kaynak:"AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://islamansiklopedisi.org.tr/kutub-minar — «Kutbüddin Aybeg’in meliklik döneminde 1193’te inşasını başlattığı» · «Sultan İltutmış tarafından dört kat halinde tamamlatılan yapı» · «yüksekliği mevcut haliyle 72,59 m.» · «Hindistan’ın Delhi şehrinde bulunan Kuvvetü’l-İslâm Camii’nin» · https://islamansiklopedisi.org.tr/aybeg-kutbuddin — «Kutup Mînâr’ın birinci katı ve Mescid-i Cuma olmak üzere çok sayıda cami ve dinî müessese yaptırmıştır.» · «Hindistan’ın Delhi şehrinde bulunan Kuvvetü’l-İslâm Camii’nin aynı zamanda zafer âbidesi olarak yapılan minaresi.»",
-  ic_not:"Yalnız miladî yıllar okundu (1193, 1225, 1235, 1368); hicrî karşılık TDV özetinde yok, yazılmadı. Alıntılar WebFetch özetinden; sayfa ham metni Mac'te doğrulanacak." },
+  ic_not:"Yalnız miladî yıllar okundu (1193, 1225, 1235, 1368); hicrî karşılık TDV özetinde yok, yazılmadı. Alıntılar WebFetch özetinden; sayfa ham metni Mac'te doğrulanacak. || 16.12 TEYİT2 [celiski]: Kart (TDV): Aybeg 1193te baslatti, Iltutmis tamamladi. encyclopedia.com yalniz \"c.1230 Iltutmis\" yazar, Aybeg ve 1193 yok; yukseklik c.73 m kartin 72,59 m ile uyumlu. Baslangic yili teyitsiz. Ikinci kaynak okunmadi. [k1: encyclopedia.com \"Qutb Minar\" https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/qutb-minar]" },
 
 { id:"hindistan-ek4-lahor-sultanligin-dogdugu-sehir", tur:"yer", devlet:"delhi-sultanligi",
   teyit:"teyitsiz", yayin_adayi:false, ic_not_teyit:"TEYİTSİZ: WebFetch özeti; yalnız TDV 'Aybeg'. Lahor'un başkentlik süresi ve Ekber dönemi Lahor'u okunmadı.",
@@ -31,7 +31,7 @@ window.EKOKUMA_HINDISTAN_EK4 = [
   kesinlik:"kesin",
   olay:["1206-06-25|Aybeg Lahor","1210-11-04|çevgân"],
   kaynak:"AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://islamansiklopedisi.org.tr/aybeg-kutbuddin — «25 Haziran 1206’da Lahor’da tahta çıktı.» · «4 Kasım 1210’da, çok hoşlandığı çevgân oyunu sırasında attan düşerek öldü» (cümlenin devamında cenazenin Lahor'da toprağa verildiği özetle bildirildi)",
-  ic_not:"Başşehrin Delhi olduğu bilgisi WebFetch özetinden dolaylı (kelimesi kelimesine alıntı alınmadı); Mac'te sayfadan birebir doğrulanacak." },
+  ic_not:"Başşehrin Delhi olduğu bilgisi WebFetch özetinden dolaylı (kelimesi kelimesine alıntı alınmadı); Mac'te sayfadan birebir doğrulanacak. || 16.12 TEYİT2 [tek]: Aybeg 1206da bagimsiz hukumdar, Iltutmis 1211-1236: yalniz yil teyitli; Lahor, 25 Haziran 1206 gunu, 1210 olum ve Lahor mezari okunmadi (Iranica Aybak 403 verdi, atlandi). [k1: encyclopedia.com \"Sultanates: Delhi\" https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/sultanates-delhi]" },
 
 { id:"hindistan-ek4-fetihpur-sikri-terk-tartisma", tur:"tartisma", devlet:"babur-imparatorlugu",
   teyit:"teyitli", yayin_adayi:true, ic_not_teyit:"teyit: EMRELIC TDV fetihpur-sikri ve ekber-sah tam metin, kartin tum cumleleri tek tek karsilastirildi, uyusur 16.12. Onceki ajan notu (gecerli kisitlar): WebFetch özeti; terkin sebebine dair karşı kaynak OKUNMADI (yalnız TDV'nin 'kanıtlanmamış iddia' kaydı).",
@@ -43,7 +43,7 @@ window.EKOKUMA_HINDISTAN_EK4 = [
   kesinlik:"tartismali",
   olay:[],
   kaynak:"AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://islamansiklopedisi.org.tr/fetihpur-sikri — «şeyhin erkek çocuğu olmayan sultana yakında bir oğlunun doğacağını müjdelemesi üzerine burada bir saray inşa ettirdi» · «1574’te Gucerât seferinden zaferle dönünce de buraya Fetihpûr adını verdi.» · «1586’ya kadar on iki yıl süreyle Bâbürlüler’in başşehri olan Fetihpûr Sikri’yi» · «doğruluğu kanıtlanmayan bir iddiaya göre Ekber Şah’ın şehri terketmesine suyunun bozulması sebep olan» · «burayı terkedip Agra’ya döndükten sonra da sürdürdü» · https://islamansiklopedisi.org.tr/ekber-sah — «3 Rebîülâhir 963 (15 Şubat 1556) tarihinde Celâleddin Ekber Şah adıyla tahta çıktı.»",
-  ic_not:"Şehrin başşehir olduğu yıllar TDV'de '1574-1586' (ilişkili madde özeti) ve 'on iki yıl' olarak geçer; bitiş yılı 1586 yalnız TDV'de, gün yok. 1571-72 (979) yılı Ulucami'nin bitişi olarak yazıyor, şehrin kuruluşu değil." },
+  ic_not:"Şehrin başşehir olduğu yıllar TDV'de '1574-1586' (ilişkili madde özeti) ve 'on iki yıl' olarak geçer; bitiş yılı 1586 yalnız TDV'de, gün yok. 1571-72 (979) yılı Ulucami'nin bitişi olarak yazıyor, şehrin kuruluşu değil. || 16.12 TEYİT2 [tek]: 1569'da Ekber'in Şeyh Selim Çişti'nin (Cihangir'in doğumunu önceden bildiren) şerefine kurması, 1584'e kadar başkent olması ve 1605'e dek büyük ölçüde terk edilmesi, nedeninin yetersiz su olarak verilmesi uyumlu. Kartın TDV'nin 'kanıtlanmadı' notu bu sayfada yok (ders kitabı açıklaması olarak su geçer). [k1: Encyclopedia.com, 'Fatehpur Sikri' (https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/fatehpur-sikri)]" },
 
 { id:"hindistan-ek4-panipat-1526-1556-iki-savas", tur:"olay", devlet:"babur-imparatorlugu",
   teyit:"teyitli", yayin_adayi:true, ic_not_teyit:"teyit: EMRELIC TDV ibrahim-i-ludi ve ekber-sah tam metin, kartin tum cumleleri tek tek karsilastirildi, uyusur 16.12. Onceki ajan notu (gecerli kisitlar): WebFetch özeti; üçüncü Pânipat (1761) TDV özetinde adlandırılmadı, kart yalnız ilk ikisini kapsar.",
@@ -55,7 +55,7 @@ window.EKOKUMA_HINDISTAN_EK4 = [
   kesinlik:"kesin",
   olay:["1526-04-21|Birinci Pânipat","1556-11-05|İkinci Pânipat"],
   kaynak:"AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://islamansiklopedisi.org.tr/ibrahim-i-ludi — «iki ordu 1526’da Pânîpet’te karşılaştı» · «Osmanlı savaş düzenini uygulayan ve ateşli silâhlar kullanan Bâbür» · «o sırada Kâbil’de bulunan Bâbür’ü davet ederek Hindistan’a girmesini istedi» · «İbrâhim savaş alanında öldü» · «(8 Receb 932 / 20 Nisan 1526)» · https://islamansiklopedisi.org.tr/ekber-sah — «2 Muharrem 964’te (5 Kasım 1556) cereyan eden Pânîpet Meydan Savaşı’nda Bayram Han tarafından bozguna uğratıldığı için» · «Nitekim Ekber Şah’ın hükümdarlığının ilk yılında Hemû Delhi’yi zaptetti»",
-  ic_not:"Davet eden kişinin adı okunmadı, yazılmadı. 20 Nisan (TDV) / 21 Nisan (atlas) farkı çelişki defterine Mac'te işlenecek; bu karta karar yazılmadı." },
+  ic_not:"Davet eden kişinin adı okunmadı, yazılmadı. 20 Nisan (TDV) / 21 Nisan (atlas) farkı çelişki defterine Mac'te işlenecek; bu karta karar yazılmadı. || 16.12 TEYİT2 [tek]: 1526'da Babür'ün Delhi Sultanlığı'nı yenmesi ve 1556'da Ekber'in Afganları yenerek Bâbürlü hâkimiyetini kurması uyumlu. Sayfada İbrahim Lodi, Hemu, Bayram Han ve savaş günleri yok; 1556 'neredeyse kaybedilen' çerçevesi teyitsiz. [k1: Encyclopedia.com, 'Panipat' (https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/panipat)]" },
 
 { id:"hindistan-ek4-plassey-1757-sirket-bengal", tur:"olay", devlet:"ingiliz-hindistani",
   teyit:"teyitsiz", yayin_adayi:false, ic_not_teyit:"TEYİTSİZ: WebFetch özeti; TDV maddesi savaşı tek cümlede anar, Clive/Sirâcüddevle/Mir Cafer adları sayfada okunmadı.",
@@ -79,7 +79,7 @@ window.EKOKUMA_HINDISTAN_EK4 = [
   kesinlik:"kesin",
   olay:[],
   kaynak:"AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://islamansiklopedisi.org.tr/nadir-sah--iran — «Zilkade 1151’de (Şubat 1739) Lahor’a, bir ay sonra Delhi’ye hâkim oldu.» · «Bâbürlü hazinesine el koydu ve ünlü Taht-ı Tâvûs ile “kûh-i nûr” elması dahil olmak üzere»",
-  ic_not:"Hicrî Zilkade 1151 ve miladî Şubat 1739 kaynağın kendi beyanıdır. 'Bir ay sonra Delhi' ifadesi Mart 1739'a işaret eder ama ay adı özette yazılı değil; yazılmadı. Tavus Tahtı hakkında 'rivayet' sınıfı hikâyeler (yapıldığı hükümdar, değeri) okunmadı." },
+  ic_not:"Hicrî Zilkade 1151 ve miladî Şubat 1739 kaynağın kendi beyanıdır. 'Bir ay sonra Delhi' ifadesi Mart 1739'a işaret eder ama ay adı özette yazılı değil; yazılmadı. Tavus Tahtı hakkında 'rivayet' sınıfı hikâyeler (yapıldığı hükümdar, değeri) okunmadı. || 16.12 TEYİT2 [tek]: \"1739da Nader Hindistan i isgal etti, Mughal ordusunu yendi, Delhi yi yagmaladi\": yil uyumlu; Tavus Tahti ve Kuh-i Nur sayfada yok, okunmadi. Iranica Nader Shah 403 verdi. [k1: encyclopedia.com \"Nader Shah Afshar\" https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/nader-shah-afshar-1688-1747]" },
 
 { id:"hindistan-ek4-1857-bahadir-sah-ii-son-babur", tur:"olay", devlet:"babur-imparatorlugu",
   teyit:"teyitli", yayin_adayi:true, ic_not_teyit:"teyit: EMRELIC TDV bahadir-sah-ii ve delhi tam metin, kartin tum cumleleri tek tek karsilastirildi, uyusur 16.12. Onceki ajan notu (gecerli kisitlar): WebFetch özeti; 'sepoy' kelimesi TDV'de geçmiyor ('askerler'). Rangun sürgün cümlesi kısaltılmış.",
@@ -91,7 +91,7 @@ window.EKOKUMA_HINDISTAN_EK4 = [
   kesinlik:"kesin",
   olay:["1857-09-21|Delhi'nin İngilizlerce geri alınması"],
   kaynak:"AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://islamansiklopedisi.org.tr/bahadir-sah-ii — «II. Bahadır Şah’ı da bu isyan hareketinin liderliğini kabule ikna ve Hindistan imparatoru ilân ettiler.» · «14 Eylül 1857’de W. S. R. Hodson’un kumandasındaki İngiliz kuvvetleri şehre girdiler.» · «Son Bâbürlü hükümdarı (1837-1858).» · «13 Cemâziyelevvel 1279’da (6 Kasım 1862) orada öldü.» · https://islamansiklopedisi.org.tr/delhi — «1858'de İngilizler'in son Bâbürlü sultanı Bahadır Şah’tan idareyi teslim almalarına kadar sürdürmüştür.»",
-  ic_not:"İki sayfa da özet olarak okundu. Hanedan sonu için 1857 (isyan/Delhi düşüşü) ile 1858 (resmî ilga) iki yıl vardır; künyedeki 1857-09-21 kararı bu kartta değerlendirilmedi. 'Delhi' alıntısı özette aralık tırnağıyla verildi (düzgün tırnak değil); Mac'te birebir doğrulanacak." },
+  ic_not:"İki sayfa da özet olarak okundu. Hanedan sonu için 1857 (isyan/Delhi düşüşü) ile 1858 (resmî ilga) iki yıl vardır; künyedeki 1857-09-21 kararı bu kartta değerlendirilmedi. 'Delhi' alıntısı özette aralık tırnağıyla verildi (düzgün tırnak değil); Mac'te birebir doğrulanacak. || 16.12 TEYİT2 [tek]: 1837-1857 arası Doğu Hindistan Şirketi denetiminde sembolik hükümdar, 82 yaşında 1857'de isyanla bağlantılı mahkûmiyet, Rangoon'a sürgün, ömrü 1775-1862 uyumlu. Delhi'nin düşüş günü sayfada yok; 'imparator ilanı' bu sayfada ayrıntılı değil. [k1: Encyclopedia.com, 'Bahadur Shah II' (https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/bahadur-shah-ii)]" },
 
 { id:"hindistan-ek4-vijayanagara-1564-ittifak-ve-son", tur:"olay", devlet:"vijayanagara",
   teyit:"teyitsiz", yayin_adayi:false, ic_not_teyit:"TEYİTSİZ: WebFetch özeti; 'Talikota/1565' günü ve Râma Râya adı TDV 'Âdilşâhîler' özetinde 'yok'. Yalnız 1564 ittifakı ve son cümle okundu.",
@@ -103,6 +103,6 @@ window.EKOKUMA_HINDISTAN_EK4 = [
   kesinlik:"kesin",
   olay:[],
   kaynak:"AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://islamansiklopedisi.org.tr/adilsahiler — «Bu sebeple 1564’te dört müslüman devlet onun gayretiyle Vicayanagar’a karşı birleşti» (özette kesik) · «Bu savaşı kazanan müslümanlar, Vicayanagar Hindu Krallığı’na son verdiler.»",
-  ic_not:"1565 yılı ve Talikota adı bu okumada TDV'den ALINMADI; yalnız ajan görevinde verildi (atlas referans değildir). Mac teyidi: TDV Vicayanagar/Behmenîler maddeleri ve EI 'Vidjayanagar'." }
+  ic_not:"1565 yılı ve Talikota adı bu okumada TDV'den ALINMADI; yalnız ajan görevinde verildi (atlas referans değildir). Mac teyidi: TDV Vicayanagar/Behmenîler maddeleri ve EI 'Vidjayanagar'. || 16.12 TEYİT2 [tek]: 1564te Ahmednagar, Bidar, Bijapur, Golconda ittifaki; 1565 Talikota bozgunu: kartin 1564 ittifak iddiasi ve dort devlet adi uyumlu; savasin 1565 yili teyitli; gun ve Rama Raya okunmadi. [k1: encyclopedia.com \"Mogul Conquest of India (1526-1707)\" https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/mogul-conquest-india-1526-1707]" }
 
 ];

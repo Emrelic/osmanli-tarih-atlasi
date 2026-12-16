@@ -91,7 +91,7 @@ window.EKOKUMA_P75B = [
   not:"Fevzi Paşa'ya TDV'nin Hüsrev Paşa maddesi 'Firârî, Hâin' der; Dönmez ise olayı hizip çatışmasının sonucu olarak yorumlar. Kişilik tarifleri (kararsızlık, korku) tek bir rapordan çıkıyor; ikinci bir bağımsız tanık bulunamadı.",
   kesinlik:"tartismali",
   olay:["1839-07-14|İskenderiye"],
-  kaynak:"Ahmet Dönmez, SUTAD 40 (Güz 2016), s. 43-57 · TDV: hunkar-iskelesi-antlasmasi (Kemal Beydilli) · husrev-pasa-koca (Halil İnalcık) · abdulmecid (Cevdet Küçük) · kavalali-mehmed-ali-pasa — TDV'de müstakil 'Ahmed Fevzi Paşa' maddesi BULUNAMADI (slug 302)." },
+  kaynak:"Ahmet Dönmez, SUTAD 40 (Güz 2016), s. 43-57 · TDV: hunkar-iskelesi-antlasmasi (Kemal Beydilli) · husrev-pasa-koca (Halil İnalcık) · abdulmecid (Cevdet Küçük) · kavalali-mehmed-ali-pasa — TDV'de müstakil 'Ahmed Fevzi Paşa' maddesi BULUNAMADI (slug 302)." , "ic_not": "16.12 TEYİT2 [okunmadi]: Bu turda ikinci kaynak sayfası açılmadı."},
 
 // ── 4 · H-0034 (b) — HÜSREV DONANMAYI RUSYA'YA VERİR MİYDİ ─────────────────
 { id:"tartisma-p75b-husrev-donanma-rusya-vehmi", tur:"tartisma",
@@ -103,7 +103,7 @@ window.EKOKUMA_P75B = [
   zincir:["sebep-sonuc-p75b-donanma-iskenderiye-1839","kimdir-p75b-ahmed-fevzi-pasa"],
   olay:["1839-07-14|İskenderiye"],
   kaynak:"Ahmet Dönmez, SUTAD 40 (Güz 2016), s. 43-57 (Avidick raporu: NA FO 78/360 nr. 327 ek. 1; Nisan 1839 MacGuffog bilgisi: PB GRE/E/378/153 — makalenin dipnotlarından) · TDV: husrev-pasa-koca (Halil İnalcık) · hunkar-iskelesi-antlasmasi (Kemal Beydilli) · kavalali-mehmed-ali-pasa · ibrahim-pasa-kavalali.",
-  ic_not:"H-0034. Şartname 'iki tarafı da yaz, hüküm verme' dedi; ② ve ③ eşit ağırlıkla yazıldı. ⑤ açıkça 'sayfanın yorumlaması' diye damgalandı. Kronoloji maddesinin (Fevzi Paşa'nın Rusya şüphesi) kaynağı 'TDV osmanlilar' — bu oturumda TDV'nin okunan maddelerinde Rusya şüphesi cümlesi BULUNAMADI, gerekçe Dönmez'e dayandırıldı; kronoloji maddesinin kaynağının yeniden açılması önerilir." },
+  ic_not:"H-0034. Şartname 'iki tarafı da yaz, hüküm verme' dedi; ② ve ③ eşit ağırlıkla yazıldı. ⑤ açıkça 'sayfanın yorumlaması' diye damgalandı. Kronoloji maddesinin (Fevzi Paşa'nın Rusya şüphesi) kaynağı 'TDV osmanlilar' — bu oturumda TDV'nin okunan maddelerinde Rusya şüphesi cümlesi BULUNAMADI, gerekçe Dönmez'e dayandırıldı; kronoloji maddesinin kaynağının yeniden açılması önerilir. || 16.12 TEYİT2 [okunmadi]: Bu turda ikinci kaynak sayfası açılmadı." },
 
 // ── 5 · H-0044 — SİNOP BASKINI ─────────────────────────────────────────────
 { id:"savas-p75b-sinop-1853", tur:"savas-hikayesi",
@@ -145,7 +145,7 @@ window.EKOKUMA_P75B = [
   not:"TDV'de müstakil 'Nightingale' maddesi bulunamadı; bilgi Selimiye Kışlası maddesi ve Hatipoğlu'nun mektup özetinden alındı. Mektupların kendisi okunmadı (ikinci el özet).",
   kesinlik:"kesin",
   olay:["1853-10-04|Kırım"],
-  kaynak:"TDV: selimiye-kislasi · Sevgi Hatipoğlu, 'Selimiye'den Geleceğe Notlar', Hacettepe Üniversitesi Sağlık Bilimleri Fakültesi Hemşirelik Dergisi (2011), s. 103-111 (S. M. Goldie, Florence Nightingale: Letters from the Crimea 1854-1856 kitabının tanıtımı)." },
+  kaynak:"TDV: selimiye-kislasi · Sevgi Hatipoğlu, 'Selimiye'den Geleceğe Notlar', Hacettepe Üniversitesi Sağlık Bilimleri Fakültesi Hemşirelik Dergisi (2011), s. 103-111 (S. M. Goldie, Florence Nightingale: Letters from the Crimea 1854-1856 kitabının tanıtımı)." , "ic_not": "16.12 TEYİT2 [tek]: Nightingale'in Kasım 1854'te 38 hemşireyle Üsküdar'a gelmesi, Barrack Hospital'da çalışması ve 1856 yazında ayrılması uyumlu (4 Kasım günü ve Selimiye adı teyitsiz; Temmuz 1856 ayrılış yalnız ay). [k1: Encyclopedia.com, 'Florence Nightingale' (Gale tıp biyografileri), https://www.encyclopedia.com/people/medicine/medicine-biographies/florence-nightingale]"},
 
 // ── 8 · H-0045 — KIRIM CEPHELERİ ────────────────────────────────────────────
 { id:"savas-p75b-kirim-cepheleri", tur:"savas-hikayesi",
@@ -164,7 +164,7 @@ window.EKOKUMA_P75B = [
   kesinlik:"tartismali",
   olay:["1853-11-11|Oltenitsa","1853-10-04|Kırım"],
   kaynak:"İbrahim Köremezli, 'Kırım Savaşı'nda Osmanlı Stratejisi: Rus Ordusuna Karşı Tuna'yı Savunmak', Vakanüvis 6/2 (Güz 2021), s. 758-785 · Hasan Şahin, 'Kırım Harbi'nde (1853-1856) Doğu Anadolu Cephesi'nde Cereyan Eden Muharebelerde Başı-bozuk Birlikleri', A. Ü. Türkiyat Araştırmaları Enstitüsü Dergisi 49 (2013), s. 343-358 · Abdullah Taha İmamoğlu, '1853-1856 Kırım Savaşına Dair Bir Cihad Risalesi', Kafkas Üniversitesi İlahiyat Fakültesi Dergisi 6/11 (2019), s. 39-48 · TDV: paris-antlasmasi (Kemal Beydilli) · silistre · kirim · kars.",
-  ic_not:"H-0045. Şartname 'Sivastopol çıkarması, yarımada muharebeleri' istedi; yarımadanın kaynaklı ayrıntısı YAZILAMADI (bkz. tartisma ③) — eksik bir kart sahte kesinlikten iyidir. Öneri: Badem 2010 erişilirse Kırım bölümü ayrı bir kart olarak eklensin. Olteniçe günü kronoloji maddesinde yanlış olabilir (7 gün fark) — olaylar_ek5.js:372, koordinatöre bildirildi.",
+  ic_not:"H-0045. Şartname 'Sivastopol çıkarması, yarımada muharebeleri' istedi; yarımadanın kaynaklı ayrıntısı YAZILAMADI (bkz. tartisma ③) — eksik bir kart sahte kesinlikten iyidir. Öneri: Badem 2010 erişilirse Kırım bölümü ayrı bir kart olarak eklensin. Olteniçe günü kronoloji maddesinde yanlış olabilir (7 gün fark) — olaylar_ek5.js:372, koordinatöre bildirildi. || 16.12 TEYİT2 [tek]: Sivastopol kuşatmasının Eylül 1854 - Eylül 1855 sürmesi ve Rusların 9-11 Eylül 1855'te Malakov'un düşmesinden sonra terk etmesi uyumlu. Tuna cephesi (Silistre, Kalafat), Sinop ve Kars'ın düşüşü bu sayfada yok; teyitsiz. [k1: Encyclopedia.com, 'Crimean War (1853-1856)', https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/crimean-war-1853-1856]",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── 9 · H-0046 — DÖRT DONANMA FELAKETİ: ORTAK SEBEP VAR MI? ─────────────────
@@ -177,7 +177,7 @@ window.EKOKUMA_P75B = [
   zincir:["dunya-donanmanin-talihsiz-anlari","savas-p75b-sinop-1853","savas-cesme-1770","savas-inebahti-1571","deniz-ebukir-1798","sebep-sonuc-p75b-donanma-iskenderiye-1839"],
   olay:["1853-11-30|Sinop"],
   kaynak:"TDV: cesme-vakasi (M. Münir Aktepe) · navarin (İdris Bostan) · inebahti-deniz-savasi (İdris Bostan) · inebahti · bahriye (DİA IV) · sinop (Mehmet Öz) · Besim Özcan, Uluslararası Karadeniz İncelemeleri Dergisi 1/2 (2007), s. 7-18 · Ahmet Dönmez, SUTAD 40 (Güz 2016) · mevcut kartlar: deniz-ebukir-1798 (TDV Ebûkīr + RMG), savas-preveze-1538, savas-cerbe-1560.",
-  ic_not:"H-0046. Şartname 'ortak sebep bulunamıyorsa bulunamadı yaz, uydurma tez kurma' dedi: ⑧ tam olarak bunu yapıyor. ⑦ etiketli ve hüküm değil. TDV İnebahtı kaybı (200-250 vs 190 gemi) iki maddede farklı; kartta ikisi de anıldı. Sinop günü TDV `sinop`ta 'yıl başları 1854' — kartta 30 Kasım 1853 (Özcan, Dönmez, kronoloji). Navarin: TDV 6000 denizci, mevcut `dunya-donanmanin-talihsiz-anlari` 'yaklaşık 3.000' diyor — o kartta düzeltme önerisi koordinatöre." },
+  ic_not:"H-0046. Şartname 'ortak sebep bulunamıyorsa bulunamadı yaz, uydurma tez kurma' dedi: ⑧ tam olarak bunu yapıyor. ⑦ etiketli ve hüküm değil. TDV İnebahtı kaybı (200-250 vs 190 gemi) iki maddede farklı; kartta ikisi de anıldı. Sinop günü TDV `sinop`ta 'yıl başları 1854' — kartta 30 Kasım 1853 (Özcan, Dönmez, kronoloji). Navarin: TDV 6000 denizci, mevcut `dunya-donanmanin-talihsiz-anlari` 'yaklaşık 3.000' diyor — o kartta düzeltme önerisi koordinatöre. || 16.12 TEYİT2 [okunmadi]: Bu turda ikinci kaynak sayfası açılmadı." },
 
 // ── 10 · H-0026 — SOÇİ VE TUAPSE'NİN ALINMASI ──────────────────────────────
 { id:"sebep-sonuc-p75b-soci-tuapse-1838", tur:"sebep-sonuc",
@@ -190,7 +190,7 @@ window.EKOKUMA_P75B = [
   zincir:["tartisma-p75b-cerkes-surgunu-1864"],
   olay:["1838-01-01|Soçi"],
   kaynak:"TDV: cerkezler (Sadık Müfit Bilge, 2020) · abazalar (Mustafa Aydın, 2020) · edirne-antlasmasi · kafkasya (Davut Dursun, 2001) — TDV'de müstakil Soçi veya Tuapse maddesi BULUNAMADI (slug 302).",
-  ic_not:"H-0026 (birinci yarı). Yıl damgası kronoloji maddesinde `kesinlik:'yil'` ile tutuluyor, gün eklenmedi (§4 tarih uydurma yasağı). Edirne Antlaşması kartındaki tarih 14 Eylül 1829 kronoloji/`olay`taki Edirne maddesinden; TDV `edirne-antlasmasi` gövdesinden gün okunmadı — `sebep.t` yalnız zincir düzeni için." },
+  ic_not:"H-0026 (birinci yarı). Yıl damgası kronoloji maddesinde `kesinlik:'yil'` ile tutuluyor, gün eklenmedi (§4 tarih uydurma yasağı). Edirne Antlaşması kartındaki tarih 14 Eylül 1829 kronoloji/`olay`taki Edirne maddesinden; TDV `edirne-antlasmasi` gövdesinden gün okunmadı — `sebep.t` yalnız zincir düzeni için. || 16.12 TEYİT2 [okunmadi]: Arama özetinde kıyı hattının 1837-1839'da kurulduğu (Kafkasya atlası, arşiv) ve Edirne'nin Kafkasya hükümlerinin Çerkes kıyısını fiilen kapsamadığı görüldü; Soçi/Tuapse 1838 teyidi sayfa açılarak yapılmadı." },
 
 // ── 11 · H-0026 — ÇERKES SÜRGÜNÜ ────────────────────────────────────────────
 { id:"tartisma-p75b-cerkes-surgunu-1864", tur:"tartisma",

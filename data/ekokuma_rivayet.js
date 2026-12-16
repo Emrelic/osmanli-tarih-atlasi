@@ -45,7 +45,7 @@ window.EKOKUMA_RIVAYET = [
   not:"② bölümündeki taktik ayrıntılar yalnızca ikincil Türkçe anlatı kaynaklarında bulundu; TDV'nin `tiryaki-hasan-pasa`/`kanije` maddelerinin kendisinde açıkça yok — kaynak listesinde bu yüzden ayrı işaretlendi.",
   kesinlik:"tartismali",
   olay:["1600-10-20|Kanije","1601-09-10|Kanije"],
-  kaynak:"TDV: tiryaki-hasan-pasa · kanije (belgeli çekirdek) · Osmanlı anlatı geleneği (Peçevî/Naîmâ aktarımına dayanan ikincil Türkçe yazın — taktik ayrıntılar için, TDV'de doğrulanmadı)" },
+  kaynak:"TDV: tiryaki-hasan-pasa · kanije (belgeli çekirdek) · Osmanlı anlatı geleneği (Peçevî/Naîmâ aktarımına dayanan ikincil Türkçe yazın — taktik ayrıntılar için, TDV'de doğrulanmadı)" , "ic_not": "16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor."},
 
 // ── 3 · H-0042 — Hezarfen Ahmed Çelebi'nin uçuşu: hangi yıl, tek kaynak mı ──
 { id:"tartisma-hezarfen-ahmed-celebi-tarihlendirme", tur:"tartisma",
@@ -55,7 +55,7 @@ window.EKOKUMA_RIVAYET = [
   bag:"Lagari Hasan Çelebi'nin roket uçuşu (1632 dolayı) ile aynı yöntem sorusunu taşıyor: ikisi de tek kaynaklı (Evliya Çelebi), ikisi de teknik olarak sorgulanabilir, ikisi de dönemin İstanbul'unda gerçekten anlatılan hikâyeler. Fark: Lagari'nin kaydı zaten `kesinlik` alanı taşımıyor gibi görünse de anlatı üslubuyla 'rivayete göre' diyerek mesafe koyuyor; Hezarfen'in 1638 kaydı bu mesafeyi kaybetmiş.",
   kesinlik:"tartismali",
   olay:["1638-06-01"],
-  ic_not:"17 Eylül 2026: YAMA-RIVAYET-0916.json'daki öneri uygulandı — atlas iki ayrı tarihli (1632/1638) mükerrer kaydı TEK kayda (1638-06-01, başlığa '(rivayet)' eklenerek) indirdi; bu kartın olay bağı güncellendi.",
+  ic_not:"17 Eylül 2026: YAMA-RIVAYET-0916.json'daki öneri uygulandı — atlas iki ayrı tarihli (1632/1638) mükerrer kaydı TEK kayda (1638-06-01, başlığa '(rivayet)' eklenerek) indirdi; bu kartın olay bağı güncellendi. || 16.12 TEYİT2 [okunmadi]: Bağımsız akademik kaynak bulunamadı/okunmadı.",
   kaynak:"TDV: hezarfen-ahmed-celebi" },
 
 // ── 4 · H-0020 — Bağdat 1623: savaş ilanı var mıydı? ────────────────────────
@@ -75,7 +75,7 @@ window.EKOKUMA_RIVAYET = [
   metin:"Kâtib Çelebi, 1055'te (1645) katıldığı Girit seferi sırasında haritalara ve coğrafya kitaplarına ilgi duymaya başladı. Kendi önsözünde yazdığına göre coğrafya, evinde oturan bir insanın bir gezgin gibi dünyayı dolaşmasını sağlar ve böyle eserleri okumak bir ömür boyu seyahat etmekten daha çok bilgi verir. Cihannümâ'yı yazma sebebini de açıkça koyuyor: Arapça, Farsça ve Türkçe yazılmış coğrafya kitaplarını yetersiz buluyor, Batı'nın bu bilim dalına verdiği önemi örnek gösteriyordu.\n\nEser iki ana bölümden oluşur: birincisi yalnız denizler, nehirler ve adaları; ikincisi ülkeleri ve şehirleri alfabetik sırayla, 7. (hicrî) yüzyıldan sonra keşfedilen ülkeleri de kapsayacak biçimde ele alır. Cihannümâ Osmanlı topraklarının ilk sistematik coğrafya kitabı sayılır ve Batılı kaynakları da (Mercator ve Hondius'un Atlas Minor'u başta olmak üzere) kullanan öncü yaklaşımıyla tanınır.\n\nEserin kaderi kendi de bir hikâye: elde kalan yazmalara göre Kâtib Çelebi Cihannümâ'yı farklı dönemlerde, farklı kaynak ve plana göre iki kez yazdı ve ikisi de yarım kaldı. İlk telifini bırakıp Aralık 1654 sonunda yeni baştan yazmaya girişti; bu ikinci versiyon da Van'a geldiğinde yazarın 1657'deki ölümüyle tamamlanamadı. Eser bu yarım hâliyle ancak 1732'de İbrâhim Müteferrika'nın matbaasında basıldı — Türk matbaacılığının ilk kitaplarından biri olarak.",
   kesinlik:"kesin",
   olay:["1654-12-01","1657-10-06"],
-  kaynak:"TDV: cihannuma--katip-celebi" },
+  kaynak:"TDV: cihannuma--katip-celebi" , "ic_not": "16.12 TEYİT2 [tek]: Teyitli: Cihannümâ 1648, Ortelius Theatrum Orbis Terrarum (1570) kaynaklı, İngiliz Adaları/İzlanda için Türk-Fars-Arap kaynak eksikliği önsözde. 1645 dönüşü teyitli; Girit seferi kaynakta yok (kaynak Hemedan/Bağdat/Revan seferlerini sayar) -> \"1055 (1645) Girit seferi\" ifadesi teyitsiz/ayrışıyor. [k1: EBSCO Research Starters, Kâtib Çelebî (ebsco.com/research-starters/history/katib-celebi)]"},
 
 // ── 6 · H-0082 — Keşfü'z-Zünûn ──────────────────────────────────────────────
 { id:"teknik-kesfuzzunun-katib-celebi", baslik:"Keşfü'z-zunûn — Kâtib Çelebi'nin kitaplar kataloğu", tur:"teknik-bilimsel",
@@ -83,7 +83,7 @@ window.EKOKUMA_RIVAYET = [
   metin:"Keşfü'z-Zünûn 'an Esâmi'l-Kütüb ve'l-Fünûn, Kâtib Çelebi'nin bibliyografik başyapıtıdır: İslâm dünyasında o güne kadar yazılmış Arapça, Farsça ve Türkçe eserleri konularına göre sınıflandırıp yazar adı, eser adı ve içeriği hakkında kısa bilgi veren dev bir kütüphane kataloğudur. Kâtib Çelebi bu malzemeyi toplamaya 1633'te Halep'te başladı; yirmi yıl sürecek çalışma boyunca gittiği şehirlerin kütüphanelerini ve kitapçılarını tek tek taradı, IV. Murad'ın doğu seferlerine kâtip olarak katıldığı yıllarda bile bu araştırmayı sürdürdü.\n\nEser, ortaya çıktığı dönemde benzeri olmayan bir kapsam iddiası taşır: TDV'nin tarifiyle Kâtib Çelebi bu çalışmasıyla Batılı araştırmacılarca Celâleddin es-Süyûtî'ye benzetilmiş, yirminci yüzyıla kadar İslâm dünyasının bilgi üretimini araştıran Batılı ve Doğulu araştırmacılar için vazgeçilmez bir başvuru kaynağı olmuştur. Yazarın medrese düşüncesine eleştirel yaklaşımı ve mezhep taassubuna karşı duruşu bu eserin de karakterini belirler: Keşfü'z-Zünûn bir mezhebin ya da ekolün eserlerini değil, ulaşabildiği her eseri kaydetmeye çalışır.",
   kesinlik:"kesin",
   olay:["1633-01-01|Kâtib Çelebi"],
-  kaynak:"TDV: katib-celebi" },
+  kaynak:"TDV: katib-celebi" , "ic_not": "16.12 TEYİT2 [tek]: Teyitli: Keşfü'z-zünûn Arapça, Farsça, Türkçe binlerce eseri yazar bilgisiyle listeleyen bibliyografik sözlük. 1633 Halep başlangıç tarihi bu kaynakta yok (EBSCO 1652? verir, kesin değil); Iranica (1633-35 verdiği özetlendi) WebFetch 403 verdi, okunmadı. [k1: EBSCO Research Starters, Kâtib Çelebî (ebsco.com/research-starters/history/katib-celebi)]"},
 
 // ── 7 · 51/H-0005 — Kâtib Çelebi kimdir ─────────────────────────────────────
 { id:"kimdir-katib-celebi", tur:"kimdir",
@@ -105,7 +105,7 @@ window.EKOKUMA_RIVAYET = [
   kesinlik:"kesin",
   zincir:[],
   olay:["1656-03-04"],
-  kaynak:"TDV: cinar-vakasi · TDV: koprulu-mehmed-pasa" },
+  kaynak:"TDV: cinar-vakasi · TDV: koprulu-mehmed-pasa" , "ic_not": "16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor."},
 
 // ── 9 · H-0083 / 51-H-0006 — Yanova, Erdel seferi ve Rákóczi zinciri ────────
 // ── 10 · 0048/H-0015 (2. tur) — Ferhad Paşa/İstanbul Antlaşması 1590 ────────
@@ -118,7 +118,7 @@ window.EKOKUMA_RIVAYET = [
   kesinlik:"kesin",
   zincir:[],
   olay:["1588-09-01","1590-03-21"],
-  kaynak:"TDV: safeviler · murad-iii · luristan · ferhad-pasa · tebriz" },
+  kaynak:"TDV: safeviler · murad-iii · luristan · ferhad-pasa · tebriz" , "ic_not": "16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor."},
 
 // ── 11 · 0048/H-0015 (2. tur) — İstanbul Antlaşması 1700 (Azak) ─────────────
 { id:"sebep-sonuc-istanbul-1700-azak", tur:"sebep-sonuc",
@@ -130,7 +130,7 @@ window.EKOKUMA_RIVAYET = [
   kesinlik:"kesin",
   zincir:["sebep-sonuc-karlofca-1699","sebep-sonuc-kucuk-kaynarca-1774"],
   olay:["1699-01-26","1700-07-14"],
-  kaynak:"TDV: karlofca · azak · mustafa-ii · rusya" },
+  kaynak:"TDV: karlofca · azak · mustafa-ii · rusya" , "ic_not": "16.12 TEYİT2 [tek]: 1700 Istanbul Antlaşması: Rusya'ya Istanbul'da daimî temsilcilik ve Kırım hanına yıllık haracın kalkması teyitli. Kartın \"Azak Rusya'da kaldı\", 14 madde, 14 Temmuz 1700, Rami Mehmed Efendi/Ukraintsev iddiaları bu kaynakta yok (Azak'ın tutulması ayrıca teyitsiz). [k1: EBSCO Research Starters, Ottoman Wars with Russia, Venice, and Austria (ebsco.com/research-starters/history/ottoman-wars-russia-venice-and-austria/)]"},
 
 // ── 12 · 0048/H-0015 (2. tur) — Prut Antlaşması 1711 ────────────────────────
 { id:"sebep-sonuc-prut-1711", tur:"sebep-sonuc",
@@ -142,7 +142,7 @@ window.EKOKUMA_RIVAYET = [
   kesinlik:"tartismali",
   zincir:[],
   olay:["1711-07-21|Azak ve Taygan"],
-  kaynak:"TDV: prut-antlasmasi" },
+  kaynak:"TDV: prut-antlasmasi" , "ic_not": "16.12 TEYİT2 [celiski]: İçerik uyumlu: Baltacı komutasında Osmanlı Petro'nun ordusunu kuşattı, Azak iade, Taganrog/Dinyeper kaleleri bırakıldı-yıkıldı, Lehistan'dan çekilme, XII. Karl serbest dönüş. GÜN ÇELİŞKİSİ: kart t=1711-07-21; EBSCO: 20 Temmuz teslim, antlaşma 23 Temmuz 1711; Encyclopedia.com: 12 Temmuz (Jülyen = 23 Temmuz Gregoryen). Kart \"Taygan ve Yenikale yıkıldı\" diyor; kaynaklar Taganrog'un terki/Dinyeper kalelerini söyler (Yenikale teyitsiz). [k1: EBSCO Research Starters, Ahmed III (ebsco.com/research-starters/history/ahmed-iii/); EBSCO Ottoman Wars with Russia, Venice, and Austria] [k2: Encyclopedia.com, Pruth River, Campaign and Treaty of (encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/pruth-river-campaign-and-treaty)]"},
 
 // ── 13 · 0048/H-0015 (2. tur) — 93 Harbi'nin başlangıcı → Ayastefanos ───────
 { id:"sebep-sonuc-doksanuc-harbi-1877-ayastefanos", tur:"sebep-sonuc",
@@ -166,7 +166,7 @@ window.EKOKUMA_RIVAYET = [
   not:"Ölüm sebebi (doğal/cinayet) tartışmalı; hal' kararında kızlarağasının etkisi kesin; on beş yıllık boşluk döneminin içeriği kaynakta yok.",
   kesinlik:"tartismali",
   olay:["1623-09-10","1639-01-20"],
-  kaynak:"TDV: mustafa-i" },
+  kaynak:"TDV: mustafa-i" , "ic_not": "16.12 TEYİT2 [okunmadi]: Okunmadı."},
 
 // ── 15 · 0050/H-0008 — Varvar Ali Paşa isyanı ───────────────────────────────
 { id:"magazin-varvar-ali-pasa-isyani-1647", tur:"magazin",
@@ -176,7 +176,7 @@ window.EKOKUMA_RIVAYET = [
   not:"Varvar Ali Paşa aynı zamanda şair olarak da anılır. İsyanının Sultan İbrahim'in hal'inden (Ağustos 1648) yalnız üç ay önce bastırılmış olması, döneme özgü genel otorite krizinin bir başka yüzüdür.",
   kesinlik:"kesin",
   olay:["1648-08-08"],
-  kaynak:"TDV: varvar-ali-pasa" },
+  kaynak:"TDV: varvar-ali-pasa" , "ic_not": "16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor."},
 
 // ── 16 · 0050/H-0008 — 'şişman kadın' anlatısı: BULUNAMADI ──────────────────
 { id:"tartisma-ibrahim-sisman-kadin-arastirmasi", tur:"tartisma",
@@ -186,7 +186,7 @@ window.EKOKUMA_RIVAYET = [
   not:"Anlatı, güvenilir bir kaynakla doğrulanamadığı için olgu olarak değil yalnızca rivayet olarak anılır.",
   kesinlik:"tartismali",
   olay:["1644-01-01|Deli İbrahim"],
-  kaynak:"TDV: ibrahim--padisah (anlatı bu maddede yer almıyor); akademik yazında doğrulanamadı" },
+  kaynak:"TDV: ibrahim--padisah (anlatı bu maddede yer almıyor); akademik yazında doğrulanamadı" , "ic_not": "16.12 TEYİT2 [okunmadi]: Okunmadı."},
 
 // ── 17 · DALGA-0053 H-0001 — Bahçesaray Antlaşması 1681 ─────────────────────
 { id:"sebep-sonuc-bahcesaray-1681", tur:"sebep-sonuc",
@@ -198,7 +198,7 @@ window.EKOKUMA_RIVAYET = [
   kesinlik:"kesin",
   zincir:[],
   olay:["1678-08-21","1681-02-13"],
-  kaynak:"TDV: cehrin-seferi · bahcesaray" },
+  kaynak:"TDV: cehrin-seferi · bahcesaray" , "ic_not": "16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor."},
 
 // ── 18 · DALGA-0053 H-0012 — Macaristan'ın fethi ve kaybı: kaç yıl? ─────────
 { id:"tartisma-macaristan-fetih-kayip-sureleri", tur:"tartisma",
@@ -209,7 +209,7 @@ window.EKOKUMA_RIVAYET = [
   not:"'145 yıl' rakamı TDV budin maddesinin kendi ifadesidir. Fetih ile idari kuruluş arasındaki 15 yıllık fark ve çöküşün fiilî 3-4 yıllık çekirdeği bu kartın kendi hesaplamasıdır (1526→1541 = 15; 1683→1687 = 4).",
   kesinlik:"tartismali",
   olay:["1526-08-29","1686-09-02","1687-08-12"],
-  kaynak:"TDV: budin · mohac-muharebesi" },
+  kaynak:"TDV: budin · mohac-muharebesi" , "ic_not": "16.12 TEYİT2 [tek]: Yalnız şu iddia teyitli: 1541'de Süleyman Budin'e Osmanlı valisi ve idaresi kurdu; Macaristan üçe bölündü; Karlofça (1699) ile Habsburg'a geçiş. 15/16/145 yıllık süre hesapları ve 1526 Mohaç günü bu kaynaklarda doğrulanmadı. [k1: EBSCO Research Starters, Ottoman Empire: France and Austria-Hungary, Encyclopedia.com (encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/ottoman-empire-france-and-austria-hungary)]"},
 
 // ── 19 · DALGA-0053 H-0016 — Kaleler tek tek düşerken ordu ne yapıyordu? ────
 { id:"tartisma-macaristan-kale-kayiplari-ordu-1683-1699", tur:"tartisma",
@@ -220,7 +220,7 @@ window.EKOKUMA_RIVAYET = [
   not:"Sarı Süleyman Paşa'nın kendisi bu çöküşün hem faili hem kurbanı oldu: azledilip 14 Ekim 1687'de idam edildi.",
   kesinlik:"tartismali",
   olay:["1686-09-02","1687-08-12"],
-  kaynak:"TDV: budin · suleyman-pasa-sari" },
+  kaynak:"TDV: budin · suleyman-pasa-sari" , "ic_not": "16.12 TEYİT2 [okunmadi]: Okunmadı."},
 
 // ── 20 · DALGA-0053 H-0017 — İkinci Mohaç: aynı ova, ters sonuç ─────────────
 { id:"tartisma-ikinci-mohac-1687-ayni-ova-ters-sonuc", tur:"tartisma",
@@ -231,7 +231,7 @@ window.EKOKUMA_RIVAYET = [
   not:"Kayıp rakamları (10.000 ölü vb.) TDV'nin okunan maddelerinde yok — yalnız ikincil literatürden aktarıldı, ayrıca işaretlendi.",
   kesinlik:"tartismali",
   olay:["1526-08-29","1686-09-02","1687-08-12"],
-  kaynak:"TDV: mohac-muharebesi · suleyman-pasa-sari (1526 ve genel bağlam) · ikincil literatür (kayıp rakamları için, TDV'de yok)" },
+  kaynak:"TDV: mohac-muharebesi · suleyman-pasa-sari (1526 ve genel bağlam) · ikincil literatür (kayıp rakamları için, TDV'de yok)" , "ic_not": "16.12 TEYİT2 [okunmadi]: 1687 Mohaç için bağımsız akademik sayfa okunmadı."},
 
 // ── 21 · DALGA-0054 H-0004 — Salankamen bozgunu 1691 ────────────────────────
 { id:"savas-salankamen-1691", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: 19 Ağustos 1691): TDV kopruluzade-fazil-mustafa-pasa + ABAD 7/13 (2024), 2-32 (DOI 10.32953/abad.1445500; yazar adı çıktıda okunamadı). Fâzıl Mustafa Paşa'nın kurşunla ölümü ayrıntısı sınanmadı.", tur:"savas-hikayesi",
@@ -280,7 +280,7 @@ window.EKOKUMA_RIVAYET = [
   not:"Prens Eugen'in Zenta'daki zaferinin 'sefer planını öğrenmiş olması'na dayandığı bazı kaynaklarda geçer; bu istihbarat iddiası TDV'nin okunan maddesinde ayrıca doğrulanmadı.",
   kesinlik:"tartismali",
   olay:["1697-09-11","1711-07-21|Azak ve Taygan"],
-  kaynak:"TDV: elmas-mehmed-pasa · prut-antlasmasi (Prut örneği için)" },
+  kaynak:"TDV: elmas-mehmed-pasa · prut-antlasmasi (Prut örneği için)" , "ic_not": "16.12 TEYİT2 [okunmadi]: Okunmadı (genel askerî-tarih iddiası; Prut kısmı için bkz. savas-prut-1711)."},
 
 // ── 24 · DALGA-0054 H-0019 — Karlofça'nın diplomatik yeniliği ───────────────
 { id:"teknik-karlofca-yuvarlak-masa-protokolu", baslik:"Karlofça'da yuvarlak masa — diplomatik protokol", tur:"teknik-bilimsel",
@@ -301,7 +301,7 @@ window.EKOKUMA_RIVAYET = [
   kesinlik:"kesin",
   zincir:["statu-garp-ocaklari-cezayir"],
   olay:["1705-07-12"],
-  kaynak:"TDV: huseyniler · huseyin-pasa-tunus-beyi (aktarım) · statu-garp-ocaklari-cezayir kartının TDV kaynakları (eyalet, garp-ocaklari, cezayir)" },
+  kaynak:"TDV: huseyniler · huseyin-pasa-tunus-beyi (aktarım) · statu-garp-ocaklari-cezayir kartının TDV kaynakları (eyalet, garp-ocaklari, cezayir)" , "ic_not": "16.12 TEYİT2 [okunmadi]: Husaynî hanedanı/1705 için bağımsız akademik sayfa açılamadı (arama yalnız Cezayir/Tunus 1574 genel bilgisi verdi)."},
 
 // ── 26 · DALGA-0055 H-0008 (genel) — Doğu Afrika eyaletleri: Mısır, Sudan, Habeş ──
 { id:"teknik-dogu-afrika-eyaletleri-idari-yapi", baslik:"Doğu Afrika eyaletlerinin idarî yapısı", tur:"teknik-bilimsel",
@@ -310,7 +310,7 @@ window.EKOKUMA_RIVAYET = [
   kesinlik:"kesin",
   zincir:["statu-garp-ocaklari-cezayir"],
   olay:["1517-01-22|Ridaniye","1557-01-01|Habeş","1559-01-01|Habeş"],
-  kaynak:"TDV: misir · sudan · habes-eyaleti · eyalet" },
+  kaynak:"TDV: misir · sudan · habes-eyaleti · eyalet" , "ic_not": "16.12 TEYİT2 [okunmadi]: Okunmadı."},
 
 // ── 27 · DALGA-0055 H-0010 — Itrî kimdir ────────────────────────────────────
 { id:"kimdir-itri", tur:"kimdir",
@@ -319,7 +319,7 @@ window.EKOKUMA_RIVAYET = [
   metin:"Muhtemelen 1630-1640 dolaylarında İstanbul'da (Yayla mahallesinde) doğdu, asıl adı Mustafa'ydı; 'Itrî' mahlasını babasının tütsü ('ıtır') satıcılığından aldığı söylenir. IV. Mehmed'in (saltanatı 1648-1687) has odasında müzisyen ve hânende olarak görev yaptı, kendi isteğiyle sonradan silahdarlığa yükseldi. Müzik eğitiminde kesin bir hoca zinciri bilinmiyor; Rauf Yektâ Bey'e göre Yenikapı Mevlevîhânesi'ne devam edip neyzenlikte dervişlerden ders almış olabilir, Derviş Ömer ve Koca Osman gibi isimlerle de ilişkilendirilir. Mezarının yeri kesin değil — bir rivayet Yenikapı Mevlevîhânesi yakınını, başka bir rivayet Edirnekapı dışını gösterir.\n\nItrî hemen hemen bütün Türk mûsikisi formlarında eser verdi. En tanınmış yapıtı segâh tekbir'idir: serbest ölçülü, dar bir ses aralığında büyük bir anlatım gücüne ulaşan bu beste, kabul görüp bugün hâlâ İslâm dünyasının pek çok yerinde bayram namazlarından önce okunur — üç yüz yılı aşkın bir sürekliliktir. Din dışı repertuvarından nevâ kâr, Hâfız-ı Şîrâzî'nin 'Gülbün-i iyş mîdemed sâkī-i gül'izâr kû?' mısraıyla başlayan Farsça bir şiir üzerine bestelenmiştir ve saz girişi olmadan doğrudan güfteyle başlaması bakımından türünün başyapıtlarından sayılır. Ayrıca Segâh Salât-ı Ümmiyye, Rast Na't ve bir Segâh Mevlevî âyini de önemli eserleri arasındadır. Mehmed Esad Efendi bin eserinden söz etse de, modern araştırmacılar günümüze ulaşan yapıtlarını kırk iki ile kırk dokuz arasında sayar. 1123'te (1711), bazı kaynaklara göre 1124'te (1712) öldü.",
   kesinlik:"tartismali",
   olay:["1711-01-01|Itrî"],
-  kaynak:"TDV: itri-efendi-buhurizade" },
+  kaynak:"TDV: itri-efendi-buhurizade" , "ic_not": "16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor."},
 
 // ── 28 · DALGA-0056 madde 1 — Trablusgarp: valilerden Karamanlılara ────────
 { id:"sebep-sonuc-trablusgarp-karamanlilar-1711", tur:"sebep-sonuc",
@@ -332,7 +332,7 @@ window.EKOKUMA_RIVAYET = [
   zincir:["statu-garp-ocaklari-cezayir","sebep-sonuc-tunus-huseyniler-1705"],
   olay:["1711-07-29"],
   kaynak:"TDV: trablusgarp · karamanli",
-  ic_not:"17 Eylül 2026: YAMA-RIVAYET-0916.json'daki öneri uygulandı — atlas kaydının t'si 1711-03-01'den TDV'nin verdiği kesin güne (29 Temmuz 1711) çekildi; bu kartın olay bağı güncellendi." },
+  ic_not:"17 Eylül 2026: YAMA-RIVAYET-0916.json'daki öneri uygulandı — atlas kaydının t'si 1711-03-01'den TDV'nin verdiği kesin güne (29 Temmuz 1711) çekildi; bu kartın olay bağı güncellendi. || 16.12 TEYİT2 [celiski]: 1711-1835 Karamanlı hanedanı, Ahmed ilk (1711-1745), 1835 Osmanlı donanmasının dönüşü teyitli (27 Mayıs 1835). GÜN: Treccani Ahmed'in Trablus'a girişini 28 Temmuz 1711 verir; kartın ic_notu TDV'den 29 Temmuz 1711 alındı (1 gün fark). Halil Paşa 29 Ağustos 1711'de öldü (Treccani). 1551 Sinan Paşa/Turgut Reis kısmı okunmadı. [k1: Treccani, Caramanli, Enciclopedia Italiana (treccani.it/enciclopedia/caramanli_(Enciclopedia-Italiana)/)] [k2: Encyclopedia.com, Qaramanli Dynasty (encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/qaramanli-dynasty)]" },
 
 // ── 29 · DALGA-0064 H-0022 — I. Mahmud 'canlı canlı gömüldü' mü? ────────────
 { id:"tartisma-i-mahmud-diri-gomulme-rivayeti", tur:"tartisma",
@@ -343,7 +343,7 @@ window.EKOKUMA_RIVAYET = [
   not:"'Attan düşüp komaya girme, iki yıllık hastalık' ayrıntısı TDV'de doğrulanamadı; yalnız ikincil bir aktarımda var. 'Canlı canlı gömülme' rivayeti TDV'de yok ve kaynağı (Baron de Tott) olayı zaten I. Mahmud'a değil III. Osman'ın cenazesine bağlıyor.",
   kesinlik:"tartismali",
   olay:["1754-12-13"],
-  kaynak:"TDV: mahmud-i--osmanli · Ekrem Buğra Ekinci, \"Diri Diri Gömülen Padişah Masalı\" (Baron de Tott'un hatıratına dayanan analiz)" },
+  kaynak:"TDV: mahmud-i--osmanli · Ekrem Buğra Ekinci, \"Diri Diri Gömülen Padişah Masalı\" (Baron de Tott'un hatıratına dayanan analiz)" , "ic_not": "16.12 TEYİT2 [okunmadi]: Okunmadı."},
 
 // ── 30 · DALGA-0065 madde 3 (1/4) — III. Mustafa'nın müneccim merakı ────────
 { id:"tartisma-iii-mustafa-muneccim-merakι", tur:"tartisma",
@@ -388,7 +388,7 @@ window.EKOKUMA_RIVAYET = [
   kesinlik:"tartismali",
   zincir:["savas-cesme-1770"],
   olay:["1770-07-06"],
-  kaynak:"Bernard Lewis, The Emergence of Modern Turkey, Oxford University Press, 1961 (ikincil aktarım, birincil metin okunmadı)" },
+  kaynak:"Bernard Lewis, The Emergence of Modern Turkey, Oxford University Press, 1961 (ikincil aktarım, birincil metin okunmadı)" , "ic_not": "16.12 TEYİT2 [okunmadi]: Lewis aktarımı ve Venedik notası için ikinci akademik kaynak bulunamadı."},
 
 // ── 34 · DALGA-0068 madde 4 — I. Abdülhamid'in ölümüne yol açan haber ───────
 { id:"tartisma-i-abdulhamid-ozi-haberi-gizlenmesi", tur:"tartisma",
@@ -399,7 +399,7 @@ window.EKOKUMA_RIVAYET = [
   not:"Haberin bilerek gizlendiği, gizleyenlerin cezalandırıldığı kısmı bulunamadı; yalnız kâimenin okunduğu anda gelen felç ve ertesi güne kadar süren ölüm süreci kaynaklıdır.",
   kesinlik:"tartismali",
   olay:["1789-04-07"],
-  kaynak:"TDV: abdulhamid-i · Ekrem Buğra Ekinci, \"Felaketlerle Gelen Ölüm — Sultan I. Abdülhamid\" (gizleme/cezalandırma ayrıntısı bu kaynakta da YOK)" },
+  kaynak:"TDV: abdulhamid-i · Ekrem Buğra Ekinci, \"Felaketlerle Gelen Ölüm — Sultan I. Abdülhamid\" (gizleme/cezalandırma ayrıntısı bu kaynakta da YOK)" , "ic_not": "16.12 TEYİT2 [okunmadi]: Okunmadı (I. Abdülhamid için ikinci kaynak açılmadı)."},
 
 { id:"sebep-sonuc-rakoczi-erdel-seferi-1658-1664", tur:"sebep-sonuc",
   kisa:"Bir prens izinsiz Lehistan'a girdi — ve iki yıl sonra kendi ölümünü, altı yıl sonra da yeni bir Osmanlı-Avusturya savaşını doğurdu.",
@@ -410,6 +410,6 @@ window.EKOKUMA_RIVAYET = [
   kesinlik:"kesin",
   zincir:["sebep-sonuc-vasvar-1664"],
   olay:["1658-08-27","1660-08-27"],
-  kaynak:"TDV: koprulu-mehmed-pasa" }
+  kaynak:"TDV: koprulu-mehmed-pasa" , "ic_not": "16.12 TEYİT2 [tek]: Teyitli: II. Rákóczi 1657'de padişah izni olmadan Lehistan'a girdi; Köprülü Mehmed Paşa Ekim 1657'de sahaya çıkıp Diet'e Rákóczi'yi azlettirdi; 1660'ta Varat alınıp Erdel yeniden vasal oldu. Yanova (Ineu) kalesi ve 27 Ağustos 1658 günü kaynakta yok (teyitsiz); kaynak sefer yılını Ekim 1657 verir. [k1: EBSCO Research Starters, Ottoman Empire's Brief Recovery (ebsco.com/research-starters/history/ottoman-empires-brief-recovery/)]"}
 
 ];
