@@ -75,7 +75,7 @@ window.EKOKUMA_DALGA2 = [
   kaynak:"TDV: orhan (doğum çıkarımı, İbn Battûta, ölüm ve türbe) · osman-i (1305'ten beri komutanlık, İznik 1331)" },
 
 // ── 4 · 1413-07 Çelebi Mehmed birliği yeniden kurdu ────────────────────────
-{ id:"fetret-sonu-mehmed-birlik-1413", tur:"sebep-sonuc",
+{ id:"fetret-sonu-mehmed-birlik-1413", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, yıl: 1413): CMH IV + Ostrogorsky. Kapsam sınırı: 5 Temmuz günü ve Edirne ayrıntısı bu iki kaynakta yok (TDV tek).", tur:"sebep-sonuc",
   kisa:"On bir yıllık kardeş savaşını en sert şehzade değil, düşmanına bile \"baba\" diyecek kadar uzlaşmacı olanı kazandı.",
   sebep:{ b:"Ankara yenilgisinden sonra Bayezid'in oğulları Süleyman, Îsâ, Mûsâ ve Mehmed'in \"dârüssaltana\" Bursa ile Rumeli merkezi Edirne için birbirleriyle savaşması", t:"1402-07-28" },
   sonuc:{ b:"Mehmed Çelebi'nin 5 Temmuz 1413'te Mûsâ'yı saf dışı bırakıp Edirne'de ülkenin tek hükümdarı olarak tahta çıkması", t:"1413-07" },
@@ -99,7 +99,7 @@ window.EKOKUMA_DALGA2 = [
   kaynak:"TDV: mehmed-ii (Halil İnalcık; yaralanma, Haçlı tepkisi) · belgrad (1440 ve 1521 kuşatmaları, İstanbul'a iskân) · suleyman-i (Feridun Emecen; Belgrad'ın sembolik hedef oluşu)" },
 
 // ── 6 · 1460-05-29 Mora'nın fethi ──────────────────────────────────────────
-{ id:"mora-despot-kardesler-1460", tur:"sebep-sonuc",
+{ id:"mora-despot-kardesler-1460", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, yıl: 1460): CMH IV + Ostrogorsky. Kapsam sınırı: 29 Mayıs günü ve 1458 vergi reddi ikinci kaynakta yok; Thomas 1465 Roma ve Demetrios 1470 keşiş yalnız CMH IV.", tur:"sebep-sonuc",
   kisa:"Mora'yı Osmanlı'ya iki kardeş despotun birbirine duyduğu kin teslim etti; biri Edirne'de keşiş olarak, öteki Roma'da papanın maaşıyla öldü.",
   sebep:{ b:"1449'dan sonra Mora'yı paylaşan despot kardeşler Thomas ve Dimitrios Palaiologos'un birbirleriyle sürekli savaşması ve Thomas'ın 1458'de vergiyi açıkça reddetmesi", t:"1458-01-01" },
   sonuc:{ b:"Fâtih'in 1460 seferinde Venedik'in kıyı kaleleri dışında bütün yarımadayı alarak Mora Despotluğu'na son vermesi", t:"1460-05-29" },
@@ -111,7 +111,7 @@ window.EKOKUMA_DALGA2 = [
   kaynak:"TDV: mora (Machiel Kiel – John Alexander) · mehmed-ii (Halil İnalcık)" },
 
 // ── 7 · 1461-08-15 Trabzon'un fethi ────────────────────────────────────────
-{ id:"savas-trabzon-1461", tur:"savas-hikayesi",
+{ id:"savas-trabzon-1461", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, yıl: 1461): Ostrogorsky (Eylül 1461) + CMH IV (1461). Kapsam sınırı: 15 Ağustos günü yok; Ostrogorsky Eylül der (TDV'nin 'Ağustos veya Eylül'ünün ikinci ucu).", tur:"savas-hikayesi",
   baslik:"Trabzon'un teslimi (1461)",
   kisa:"Bizans dünyasının son kalıntısını surlardan çok dağlar koruyordu; Fâtih o dağları aşınca imparator ailesiyle gemiye bindirilip İstanbul'a gönderildi.",
   tarih_metin:"1461 yazı · TDV: \"Ağustos veya Eylül 1461\"",
