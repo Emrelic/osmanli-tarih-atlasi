@@ -119,7 +119,8 @@ window.EKOKUMA_EDEBIYAT = [
     alinti:{ metin:"bulunamadı — kamu malı doğrulanmış bir neşirden beyit alıntısı yapılmadı", kaynak:null },
     gorsel:null, gorsel_kaynak:"bulunamadı — dönemsel portre yok, görsel taraması yapılmadı",
     kesinlik:"kesin", olay:["1635-01-01|Nef'î"],
-    kaynak:"TDV İslâm Ansiklopedisi, \"Nef'î\" (Metin Akkuş, 2006) — https://islamansiklopedisi.org.tr/nefi" },
+    kaynak:"TDV İslâm Ansiklopedisi, \"Nef'î\" (Metin Akkuş, 2006) — https://islamansiklopedisi.org.tr/nefi",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): TDV Nef'î (Akkuş) + Yiğit, HİKMET 4/9 (2018) s.233 — idam 1635, boğdurulma, Bayram Paşa'ya hiciv padişaha ulaştı anlatısı uyuşur; FARK: Yiğit sebepte ihtilaf bildirir (Naîmâ: Bayram Paşa hicviyesi; ayrıca padişah dörtlüğü; Akkuş hiciv sebebine ihtimal vermez), ceset denize atıldı ya da saray zindanında kaldı; odunluk, Sihâm-ı Kazâ sebebi ve sadrazamlık ikinci kaynakta yok" },
 
 { id:"edebiyat-idam-edilen-sair-alim", tur:"edebiyat",
     baslik:"Kalemi ya da inancı yüzünden ölenler: Osmanlı'da idam edilen şair, âlim ve sûfîler",
