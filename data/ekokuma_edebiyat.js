@@ -42,7 +42,8 @@ window.EKOKUMA_EDEBIYAT = [
     alinti:{ metin:"bulunamadı — kamu malı doğrulanmış bir neşirden beyit alıntısı yapılmadı", kaynak:null },
     gorsel:null, gorsel_kaynak:"bulunamadı — dönemsel portre yok, görsel taraması yapılmadı",
     kesinlik:"kesin", olay:["1566-09-07","1566-09-08"],
-    kaynak:"TDV İslâm Ansiklopedisi, \"Bâkî\" (Mehmed Çavuşoğlu, 1991) — https://islamansiklopedisi.org.tr/baki--sair" },
+    kaynak:"TDV İslâm Ansiklopedisi, \"Bâkî\" (Mehmed Çavuşoğlu, 1991) — https://islamansiklopedisi.org.tr/baki--sair",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): TDV Bâkî (Çavuşoğlu) okunamadı (403); karşılaştırma Aktaş, Bâkî Hakkında Bir Bibliyografya Denemesi, Littera Turca 4/4 (2018) ve Toraman, Osmanlı Araştırmaları LII (2018) s. 1-40, tam metin. Uyuşan: doğum 1526-27 İstanbul, asıl ad Mahmud Abdülbâkî, baba Fâtih Camii müezzini Mehmed, fakir aile, saraçlık sonra medrese; ölüm 1008/1600; Bâkî Kanûnî mersiyesinin yazarı. FARK: Toraman'a göre mersiyenin son (8.) bendi Sokollu Mehmed Paşa'yı över, II. Selim'e zemin hazırlama iddiası kartta teyitsiz; ölüm haberi günü ve olay günleri 7-8 Eylül ikinci kaynakta yok." },
 
   { id:"baki-selim-culusiyesi", tur:"edebiyat",
     baslik:"Bâkî'nin II. Selim'e cülûsiye sunması",
@@ -54,7 +55,8 @@ window.EKOKUMA_EDEBIYAT = [
     alinti:{ metin:"\"Bi-hamdillâh şeref buldu yine mülk-i Süleymânî / Cülûs etti saâdet tahtına İskender-i sânî\" — cülûsiyenin matla' beyti, TDV \"Cülûs\" maddesinin aktardığı biçimiyle (kasidenin kalanı bulunamadı)", kaynak:"TDV: culus" },
     gorsel:null, gorsel_kaynak:"bulunamadı — bkz. \"baki-kanuni-mersiyesi\" kaydı",
     kesinlik:"kesin", olay:["1566-09-24","1566-09-30"],
-    kaynak:"TDV İslâm Ansiklopedisi, \"Bâkî\" (Mehmed Çavuşoğlu, 1991) — https://islamansiklopedisi.org.tr/baki--sair" },
+    kaynak:"TDV İslâm Ansiklopedisi, \"Bâkî\" (Mehmed Çavuşoğlu, 1991) — https://islamansiklopedisi.org.tr/baki--sair",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): TDV Bâkî (okunamadı, 403); Toraman, Osmanlı Araştırmaları LII (2018) s. 1-40 + Aktaş, Littera Turca 4/4 (2018), tam metin. Uyuşan: Bâkî II. Selim'e cülûsiye sundu ve beklediği iltifatı görmedi (Toraman, Şentürk'e dayanır); Bâkî ölümü 1008/1600; doğum/baba/saraçlık-medrese. FARK: cülûs günü 15 Rebîülevvel 974 / 30 Eylül 1566, Murad Paşa müderrisliğinden azil ve 1569'da mâzullük sonu ikinci kaynakta bulunamadı (okunmadı)." },
 
   { id:"fuzuli-bagdat-kasidesi", tur:"edebiyat",
     baslik:"Fuzûlî'nin Bağdat'ın fethi sonrası Kanûnî'ye kasidesi",
@@ -66,7 +68,8 @@ window.EKOKUMA_EDEBIYAT = [
     alinti:{ metin:"\"Geldi burc-ı evliyâya pâdişâh-ı nâmdâr\" — kasidenin ilk mısraı, TDV maddesinin aktardığı biçimiyle", kaynak:"TDV: fuzuli" },
     gorsel:null, gorsel_kaynak:"bulunamadı — dönemsel portre yok, görsel taraması yapılmadı",
     kesinlik:"kesin", olay:["1534-12-04"],
-    kaynak:"TDV İslâm Ansiklopedisi, \"Fuzûlî\" (Abdülkadir Karahan, 1996) — https://islamansiklopedisi.org.tr/fuzuli" },
+    kaynak:"TDV İslâm Ansiklopedisi, \"Fuzûlî\" (Abdülkadir Karahan, 1996) — https://islamansiklopedisi.org.tr/fuzuli",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): TDV Fuzûlî (Karahan) kartın kendi kaynağı (bu oturumda tam metni açılmadı) + Şahin, Çanakkale Araştırmaları Türk Yıllığı 24 (2018) s.389-405 ve Güler, Littera 3/4 (2017) s.93-100 tam metin: «Geldi burc-ı evliyâya pâdişâh-ı nâmdâr» mısraı ebcedle hicrî 941/1534; Bağdat Osmanlıya geçince Fuzûlî Kanûnî ve paşalara kaside sunmaya başladı; FARK: Şahin Kanûnî için toplam beş medhiye sayar (Divanda 3 kaside + 1 terkîb-bend + Leylâ girişindeki bölüm), kartın «fetihten sonra beş kaside» ifadesiyle tam örtüşmez." },
 
   { id:"fuzuli-leyla-vu-mecnun", tur:"edebiyat",
     baslik:"Fuzûlî'nin Leylâ vü Mecnûn mesnevisini tamamlaması",
@@ -90,7 +93,8 @@ window.EKOKUMA_EDEBIYAT = [
     alinti:{ metin:"bulunamadı — kamu malı doğrulanmış bir neşirden beyit alıntısı yapılmadı", kaynak:null },
     gorsel:null, gorsel_kaynak:"bulunamadı — dönemsel portre yok, görsel taraması yapılmadı",
     kesinlik:"kesin", olay:["1718-01-01|Nedîm","1718-05-09"],
-    kaynak:"TDV İslâm Ansiklopedisi, \"Nedîm\" (Muhsin Macit) — https://islamansiklopedisi.org.tr/nedim--divan-sairi" },
+    kaynak:"TDV İslâm Ansiklopedisi, \"Nedîm\" (Muhsin Macit) — https://islamansiklopedisi.org.tr/nedim--divan-sairi",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): TDV Nedîm (Macit) kartın kendi kaynağı (tam metin açılmadı) + Memiş, Gazi Üniv. (Oldu Hep şerhi) ve Altın, Bitig 2021/2 s.67-91 tam metin: Nedîm 1718-1730 Lâle Devri şairi, yerlilik ve sade söyleyiş; ancak her iki makale Macit 2006ya dayandığından bağımsız sayılmaz; FARK yok." },
 
   { id:"nedim-olumu", tur:"edebiyat",
     baslik:"Nedîm'in Patrona Halil isyanı sırasında ölümü",
@@ -102,7 +106,8 @@ window.EKOKUMA_EDEBIYAT = [
     alinti:{ metin:"bulunamadı — kamu malı doğrulanmış bir neşirden beyit alıntısı yapılmadı", kaynak:null },
     gorsel:null, gorsel_kaynak:"bulunamadı — dönemsel portre yok, görsel taraması yapılmadı",
     kesinlik:"tartismali", olay:["1730-09-25","1730-10-28"],
-    kaynak:"TDV İslâm Ansiklopedisi, \"Nedîm\" (Muhsin Macit) — https://islamansiklopedisi.org.tr/nedim--divan-sairi" },
+    kaynak:"TDV İslâm Ansiklopedisi, \"Nedîm\" (Muhsin Macit) — https://islamansiklopedisi.org.tr/nedim--divan-sairi",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): TDV Nedîm (Macit) kartın kendi kaynağı (tam metin açılmadı) + Çağlayan, YASAD 3/2 (2024) s.109-120; Altın, Bitig 2021/2 s.67-91; Memiş (Gazi Üniv.) tam metin: ölüm Patrona isyanı sırasında/ardından; Râmiz tezkiresi vehim ve içki titremesi, Müstakimzâde damdan dama atlarken ölüm; Altın: çatıdan düşme rivayeti, kabir Karacaahmed; hepsi Macit/Pala/Erdem tabanlı ikincil makale, birincil neşir okunmadı; FARK yok, kart ölüm şeklinin ayrıştığını zaten beyan eder." },
 
   { id:"nefi-idami", tur:"edebiyat",
     baslik:"Nef'î'nin hicivleri yüzünden idam edilmesi",
@@ -129,6 +134,7 @@ window.EKOKUMA_EDEBIYAT = [
   }
 
   ,{ id:"kinalizade-ahlak-i-alai", tur:"edebiyat",
+    ic_not:"kısmî teyit (çift teyit DEĞİL): TDV Kınalızâde Ali Efendi / Ahlâk-ı Alâî (kartın kendi kaynağı, tam metin açılmadı) + Demirkol, Eskiyeni 33 (2016) s.51-78 ve Alandağlı, Yalova Sosyal Bilimler Dergisi 13/2 (2023) s.192-207 tam metin: Şam kadılığı (Temmuz 1563), üç ana bölüm, Semiz Ali Paşaya nisbet, doğum 1510 Isparta, ölüm 1572; FARK: Demirkol yazımın bir yıl önce başlayıp 25 Safer 973 = 21 Eylül 1565te bitirildiğini, Unana göre Semiz Ali Paşa 28 Haziran 1565te öldüğü için takdimin mümkün olmayabileceğini yazar; kart 1564 ve takdim der.",
     baslik:"Kınalızâde Ali Çelebi ve Ahlâk-ı Alâî",
     eser:{ ad:"Ahlâk-ı Alâî", tur:"ahlâk kitabı (Türkçe)" },
     sanatci:{ ad:"Kınalızâde Ali Efendi (Ali Çelebi)",
