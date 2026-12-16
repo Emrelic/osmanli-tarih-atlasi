@@ -1413,7 +1413,10 @@ function devletGuncelle(t) {
         for (var k = 0; k < mp.length; k++) {
           var dis = mp[k][0];
           if (!dis || dis.length < 4) continue;
-          et.push({ ad: etAd, id: s.id, c: etiketNoktasi(dis), alan: halkaAlan(dis),
+          // Post-it #216: San Marino'nun petegi Monte Titano'yu icermiyor; govde
+          // hatta yaslaninca (d_katman.js) yazi eski yerde, Italya'nin ustunde kaliyordu.
+          et.push({ ad: etAd, id: s.id, alan: halkaAlan(dis),
+                    c: s.id === "san-marino" ? [12.446, 43.86] : etiketNoktasi(dis),
                     tb: tabiYazisi(s.id, t) });
         }
         break;
