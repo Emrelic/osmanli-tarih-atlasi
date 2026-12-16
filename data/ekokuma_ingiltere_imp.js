@@ -96,7 +96,7 @@ window.EKOKUMA_INGILTERE_IMP = [
    "kesinlik": "kesin", "olay": ["1854-01-01"],
    "kaynak": "TDV «Selimiye Kışlası» (M. Gözde Ramazanoğlu, 2009, c. 36, s. 436-437) — okundu",
    "not": "TDV Nightingale'in geliş gününü, hemşire sayısını ve kışlanın hastane olarak kullanım tarihlerini vermez; yazılmadı (atlasın 1854-01-01 günü yıl hassasiyetidir). Kişi kartı için kimdir-p75b-florence-nightingale kartı vardır; bu kart yalnız yapıyı anlatır. Hakemli ikinci kaynak okunmadı.",
-  "ic_not":"ÇİFT TEYİT (UMIT 16.12.2026, Selimiye Kışlası İngiliz askerlerine verildi ve hastane olarak kullanıldı): TDV Selimiye Kışlası (Ramazanoğlu) + Karayaman, Uşak Üniv. SBD 1/2 (2008) s.60. Gün düzeyi teyit edilmedi; kule/Nightingale odası ve ölçüler teyit edilmedi."},
+  "ic_not":"ÇİFT TEYİT (LAB 16.12.2026, yil: 1911): CHI VI (1932) + Treccani 'Delhi'. Kapsam siniri: 1911 baskent nakli ve Sah Cihan'in Delhi'yi baskent yapmasi (Treccani 1649); 1639 Kizil Kale temel gunu teyitsiz. ÇİFT TEYİT (UMIT 16.12.2026, Selimiye Kışlası İngiliz askerlerine verildi ve hastane olarak kullanıldı): TDV Selimiye Kışlası (Ramazanoğlu) + Karayaman, Uşak Üniv. SBD 1/2 (2008) s.60. Gün düzeyi teyit edilmedi; kule/Nightingale odası ve ölçüler teyit edilmedi."},
 
   {"id": "ing-imp-disraeli-hisse-magazin", "tur": "magazin", "baslik": "Disraeli Süveyş hisselerini nasıl aldı? Meclis tatildeydi, para Rothschild'den geldi", "ad": "Disraeli Süveyş hisselerini nasıl aldı? Meclis tatildeydi, para Rothschild'den geldi",
    "kisa": "Başbakan Disraeli, Parlamento toplanmadığı için hisse bedelini Rothschild'lerden 4 milyon sterlin borçla karşıladı; Meclis parayı ancak Şubat 1876'da onayladı.",
