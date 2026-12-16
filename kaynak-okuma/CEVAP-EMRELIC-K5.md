@@ -20,7 +20,7 @@ T = https://www.treccani.it/enciclopedia/ · DBI = Dizionario Biografico degli I
 - E-27 (m-012558) · BULUNDU · 8 (18) Ocak 1654 · "8 (18) января 1654 г." · https://www.prlib.ru/history/618958
 - E-28 (m-012564) · KISMEN (yıl) · 1654 · "Solo nel 1654 l'esercito moscovita riprese Smolensk" · EI Smolensk, T smolensk_(Enciclopedia-Italiana)/
 - E-29 (m-013103) · BULUNDU · 16 (27) Mayıs 1703 · "il 16 (27) maggio 1703" · EI Leningrado, T leningrado_(Enciclopedia-Italiana)/
-- E-30 (m-014614) · OKUNMADI · gün için sayfa okunamadı (BRE 401)
+- E-30 (m-014614) · BULUNDU · 20 Şubat 1810 (Jülyen; Gregoryen 4 Mart = atlas günü) tahttan indirme bildirisi İmereti kiliselerinde okundu · "İmparator Aleksandr adına yayınlanan bildiri, 20 Şubat 1810'da İmereti kiliselerinde okundu" · Ö. Yılmaz & F. Saraç, Mavi Atlas 9/2 (2021), 108-132 (DOI 10.18795/gumusmaviatlas.990128), pdf s.6, https://dergipark.org.tr/tr/download/article-file/1953619 · (Jülyen beyanı metinde aranıp görülmedi; çevirme çıkarımdır)
 - E-31 (m-009715) · KISMEN (yıl) · 1452 · "si arrese al generale inglese Talbot, nel 1452" · EI Bordeaux, T bordeaux_(Enciclopedia-Italiana)/
 - E-32 (m-009741) · FARKLI GÜN · kuşatma 1 Ağustos - 9 Ekim 1453; 19 Ekim (Fransız girişi?) görülmedi · "(1° agosto-9 ottobre 1453)" · EI Bordeaux (aynı adres)
 - E-33 (m-013146) · OKUNMADI · raco.cat 403 (aday: 29 Eylül 1708 teslim belgesi, yalnız arama özeti)
@@ -40,7 +40,7 @@ T = https://www.treccani.it/enciclopedia/ · DBI = Dizionario Biografico degli I
 - E-47 (m-010617) · BULUNDU · 28 Ağustos 1516 · "Osmanlı hâkimiyeti altına giren şehir (28 Ağustos 1516)" · TDV Halep, https://islamansiklopedisi.org.tr/halep
 - E-48 (m-017702) · BULUNDU · 26 Ağustos 1922 · "26 Ağustos 1922 sabahı ... emir verdi" · Atatürk Ansiklopedisi, https://ataturkansiklopedisi.gov.tr/detay/4929/Büyük-Taarruz
 - E-49 (Moundville) · BULUNDU · y. 1120; üç yüzyılı aşkın iskân · "founded around 1120" · Encyclopedia of Alabama, https://encyclopediaofalabama.org/article/moundville-archaeological-park/
-- E-50 (m-014518) · OKUNMADI
+- E-50 (m-014518) · KISMEN (yıl) · 1806; 30 Mart görülmedi, Giuseppe Bonaparte'nin Napoli'ye girişi 16 Şubat 1806 · "l'ingresso di Giuseppe Bonaparte (16 febbraio 1806)" · EI Napoli, T napoli_(Enciclopedia-Italiana)/
 - E-51 (m-010852) · FARKLI GÜN · Doria 9 Eylül 1528'de Cenova önüne geldi (EI Genova: 13'ünde şehri aldı); 12 Eylül ve reform günü görülmedi · "il 9 settembre 1528" · EI Andrea Doria, T andrea-doria_(Enciclopedia-Italiana)/ ; T genova_(Enciclopedia-Italiana)/
 - E-52 (m-008996) · BULUNDU · 11 Mayıs 1395 · "L'11 maggio 1395 ... l'atteso riconoscimento fu concesso" · DBI Gian Galeazzo Visconti, T gian-galeazzo-visconti-duca-di-milano_(Dizionario-Biografico)/
 - E-53 (m-009681) · FARKLI GÜN · 25 Mart görülmedi: 11 Mart 1450 meclis onayı; 22 Mart şehre giriş, dükalık simgeleri ve sadakat yemini; 24 Mart yerleşmek üzere dönüş · "Solo il giorno 22 di quel mese ... ricevette i simboli del potere" · DBI Francesco I Sforza, T francesco-i-sforza-duca-di-milano_(Dizionario-Biografico)/
@@ -66,7 +66,7 @@ T = https://www.treccani.it/enciclopedia/ · DBI = Dizionario Biografico degli I
 - E-73 (m-007958) · BULUNDU · 13 Ekim 1307 · "Arrestati con un tranello, il 13 ottobre 1307" · EI Templari, T templari_(Enciclopedia-Italiana)/
 - E-74 (m-014525) · BULUNDU · 6 Ağustos 1806 · "rinunciò (6 agosto 1806) alla corona" · T sacro-romano-impero_(Dizionario-di-Storia)/
 - E-75 (m-010202) · OKUNMADI
-- E-76 (m-014615) · OKUNMADI · E-30 ile aynı
+- E-76 (m-014615) · BULUNDU · E-30 ile aynı (20 Şubat 1810 Jülyen bildirisi; Gregoryen 4 Mart). Kral 28 Mart 1810'da Tiflis'e gitti · Yılmaz & Saraç 2021, s.6
 - E-77 (m-017630) · KISMEN · 16 Mart 1921 Moskova Antlaşması'nın günü; şehrin düşüş günü görülmedi (madde "düşüş" diyor) · "16 Mart 1921'de ... Moskova Antlaşması" · TDV Batum, https://islamansiklopedisi.org.tr/batum
 - E-78 (m-012897) · BULUNDU · 12 Ağustos 1687 · "1687. augusztus 12-én" · Hadtörténelmi Közlemények 2014/1, https://epa.oszk.hu/00000/00018/00030/pdf/EPA00018_hadtortenelmi_2014_1_103-132.pdf
 - E-79 (m-013533) · KISMEN · 21 Temmuz 1739 gecesi Grocka'ya yürüyüş (muharebe ertesi gün; "22" açıkça görülmedi) · Tóth F., Hadtörténelmi Közlemények 2011/1, https://epa.oszk.hu/00000/00018/00052/pdf/EPA00018_hadtortenelmi_2011_1_157-170.pdf
@@ -75,9 +75,9 @@ T = https://www.treccani.it/enciclopedia/ · DBI = Dizionario Biografico degli I
 - E-82 (m-012397) · KISMEN · Ekim 1639; 21'i okunan sayfada görülmedi · "quella del 1639 (ottobre)" · EI Downs, T downs_(Enciclopedia-Italiana)/
 - E-83 (m-012496) · BULUNDU · 30 Ocak 1648 · "il 30 gennaio 1648 fu firmata a Münster" · EI Olanda (E-80 adresi)
 - E-84 (m-012403) · BULUNDU · 7 Haziran 1640 · "El dia 7 de juny, a les 8 del matí" · Enciclopèdia Catalana, https://www.enciclopedia.cat/historia.-politica-societat-i-cultura-dels-paisos-catalans/el-corpus-de-sang
-- E-85 (m-014016) · OKUNMADI · EI Colombia seferi anıyor, yıl görülmedi
+- E-85 (m-014016) · BULUNDU · 29 Nisan 1783 (ilk bilimsel gezi; atlas yalnız yıl) · "El 29 de abril de 1783 se dio inicio a la excursión científica" · ICANH, "El Contexto Histórico de la Real Expedición Botánica del Nuevo Reino de Granada", pdf s.4, https://www.icanh.gov.co/wp-content/uploads/2025/05/El-Contexto-Historico-de-la-Real-Expedicion-Botanica-del-Nuevo-Reino-de-Granada.pdf (Real Cédula 1 Kasım 1783 yalnız arama özetinde)
 - E-86 (m-014454) · BULUNDU · 30 Kasım 1803 · "El 30 de noviembre de 1803 la expedición de la vacuna" · BNE blog, https://www.bne.es/es/blog/blog-bne/la-expedicion-de-la-vacuna-de-balmis-en-la-prensa-de-la-epoca
-- E-87 (m-014618) · OKUNMADI
+- E-87 (m-014618) · BULUNDU · 25 Mayıs 1810 · "la rivoluzione del 25 maggio 1810 ... faceva di Buenos Aires il centro del movimento" · EI Buenos Aires, T buenos-aires_(Enciclopedia-Italiana)/
 - E-88 (m-014715) · OKUNMADI · Prado bot doğrulaması (geçilmedi)
 - E-89 (m-014895) · BULUNDU · 27 Eylül 1821 · "l'entrata trionfale ... il 27 settembre 1821" · EI Messico, T messico_(Enciclopedia-Italiana)/
 - E-90 (m-014947) · BULUNDU · 9 Aralık 1824 · "si venne a battaglia (9 dicembre 1824)" · EI Ayacucho, T ayacucho_(Enciclopedia-Italiana)/
