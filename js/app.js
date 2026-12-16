@@ -1892,6 +1892,73 @@ window.guvenKapat = function () { window.guvenAc(null); };
 window.guvenStil = function (stil) { GUVEN_STIL = stil; guvenStilUygula(); guvenBanner(
   GUVEN_ODAK_DEVLET ? guvenAktifNoktalar(GUVEN_ODAK_DEVLET, suanki).length : 0); };
 
+// ---------- HARİTADAKİ DEVLET ADINA SAĞ TIK → ODAK / EK DEVLET (Emre, 16 Aralık 2026) ----------
+// Etiket HARİTA kimliği taşır, kronoloji KÜNYE kimliğiyle açılır (avusturya → 1600'de habsburg):
+// o gün yaşayan künyelerden önce kimliği birebir aynı olan, yoksa en son kurulan seçilir.
+function haritaKunyesi(hid, t) {
+  var en = null, enFi = 0, ayni = null;
+  (window.DEVLETLER || []).forEach(function (d) {
+    if (!d || (d.id !== hid && d.harita !== hid)) return;
+    if (d.id === hid) ayni = d;
+    if (!d.f) return;
+    var fi = gunIdx(d.f);
+    if (!aktifAralik(fi, d.t ? gunIdx(d.t) : VERI_SONU, t)) return;
+    if (!en || (en.id !== hid && (d.id === hid || fi > enFi))) { en = d; enFi = fi; }
+  });
+  return en || ayni;
+}
+// Tâbi etiketi yalnız AD taşır (`vl[].k` = `v:` döneminin `k`si, yoksa `kid`i); kimlik
+// yerleşimlerin o günkü `v:` döneminden bulunur. `kid`siz dönem künyesiz sayılır.
+function tabiKunyesi(ad, t) {
+  var Y = window.YERLESIMLER || [];
+  for (var i = 0; i < Y.length; i++) {
+    var v = Y[i].v || [];
+    for (var k = 0; k < v.length; k++) {
+      if (v[k].kid && (v[k].k || v[k].kid) === ad && v[k].f && v[k].t &&
+          aktifAralik(gunIdx(v[k].f), gunIdx(v[k].t), t)) return haritaKunyesi(v[k].kid, t);
+    }
+  }
+  return null;
+}
+// İmlecin altındaki devlet / tâbi devlet adı. Tâbi etiketi `pointer-events: none` olduğu için
+// olayın hedefinden değil, ekrandaki kutusundan bulunur.
+function haritaAdiBul(ce) {
+  var hepsi = devletEtiketleri.concat(vassalEtiketleri);
+  for (var i = 0; i < hepsi.length; i++) {
+    var el = hepsi[i].getElement(), r = el.getBoundingClientRect();
+    if (r.width && ce.clientX >= r.left && ce.clientX <= r.right &&
+        ce.clientY >= r.top && ce.clientY <= r.bottom) return el;
+  }
+  return null;
+}
+// true = menü açıldı (ölçüm başlamasın).
+function haritaAdMenusuAc(ce) {
+  var el = ce && window.ODAK_DURUM ? haritaAdiBul(ce) : null;
+  if (!el) return false;
+  var d = el.dataset.devletId ? haritaKunyesi(el.dataset.devletId, suanki)
+                              : tabiKunyesi(el.dataset.tabiAd, suanki);
+  var secenekler = [];
+  if (!d || (d.id !== "osmanli" && !(d.kronoloji && d.kronoloji.length))) {
+    secenekler.push(["Bu devletin kronolojisi henüz yok", null]);
+  } else {
+    var durum = window.ODAK_DURUM();
+    // Sonuç kronoloji akışında görünsün: Detay / Ek okuma açıksa Kronoloji sekmesine geçilir.
+    var uygula = function (ayarla) {
+      return function () { ayarla(d.id); if (window.sekmeListeAc) window.sekmeListeAc(); };
+    };
+    if (durum.odak === d.id) {
+      secenekler.push(["◉ Odak devlet bu", null]);
+    } else {
+      secenekler.push(["◉ Odak devlet yap", uygula(window.ODAK_AYARLA)]);
+      secenekler.push([durum.ek.indexOf(d.id) >= 0 ? "☑ Ek devletlerden çıkar" : "☐ Ek devlet olarak ekle",
+                       uygula(window.EK_AYARLA)]);
+    }
+  }
+  _kopyaMenusuKapat();
+  _kopyaMenuGoster(ce, secenekler, d ? d.ad : el.textContent);
+  return true;
+}
+
 // p5/H-0003 — kullanıcı: "haritaya yay" düğmesi: devlete tıkla, sınırlarını
 // ekrana sığdır, üstten alttan taşırma. `devletler_harita.js` her devletin
 // dönem gövdesini (dnm[].ft, MultiPolygon) zaten taşıyor — ayrı bir bbox
@@ -2251,6 +2318,7 @@ function etiketleriYerlestir() {
     vel.className = "vassal-etiket" +
                     (vst.bilinen ? "" : " vassal-etiket-bilinmeyen");
     vel.style.fontSize = VASSAL_PUNTO.toFixed(1) + "px";
+    vel.dataset.tabiAd = ve.k;                  // sağ tık menüsü künyeyi bundan bulur
     // Ad ile statü AYRI düğüm: statü sönük yazılıyor ki tâbi devletin ADI
     // okunur kalsın. Metnin TAMAMI yukarıdaki `vyazi` ile aynı uzunlukta —
     // ad + " " + "· " + statü = ad + " · " + statü.
@@ -4163,6 +4231,8 @@ harita.on("load", function () {
     // yok, kullanıcı ✕/Esc'e basana kadar zincir açık kalır.
     harita.on("contextmenu", function (e) {
       if (e.originalEvent && e.originalEvent.preventDefault) e.originalEvent.preventDefault();
+      // Devlet adının üstünde sağ tık ölçüm değil odak/ek menüsüdür; açık bir ölçüm zinciri bölünmez.
+      if (!OLCUM.duraklar.length && haritaAdMenusuAc(e.originalEvent)) return;
       var nokta = [e.lngLat.lng, e.lngLat.lat];
       OLCUM.duraklar.push(nokta);
       OLCUM.aktif = true;
@@ -9349,15 +9419,23 @@ function ekKopyaMenusuAc(e, baslikMetni, icerikMetni) {
   _kopyaMenuGoster(e, secenekler);
 }
 
-function _kopyaMenuGoster(e, secenekler) {
+// `baslik` isteğe bağlı (menünün neye ait olduğu); eylemi `null` olan satır yalnız bilgidir.
+function _kopyaMenuGoster(e, secenekler, baslik) {
   if (!secenekler.length) return;
 
   var m = document.createElement("div");
   m.className = "kopya-menu";
+  if (baslik) {
+    var bs = document.createElement("div");
+    bs.className = "kopya-menu-baslik";
+    bs.textContent = baslik;
+    m.appendChild(bs);
+  }
   secenekler.forEach(function (par) {
     var b = document.createElement("button");
     b.type = "button";
     b.textContent = par[0];
+    b.disabled = par[1] === null;
     b.addEventListener("click", function (ev) {
       ev.stopPropagation();
       // 🆕 30 Eylül 2026 — ikinci alan METİN ya da İŞLEV olabilir. Geriye
@@ -19969,6 +20047,12 @@ function kronoTemsilEdiliyor(k, derin) {
   window.ODAK_AYARLA = function (id) { satirTikla(id); };
   // GEZINME-TARIH-SEHIR-1201 (js/gezinme.js): seçili kronolojiyi okur — odak devlet ("osmanli" = ana) + ek devletler.
   window.ODAK_DURUM = function () { return { odak: odakSahibiId(), ek: EK_SECILI.slice() }; };
+  // Haritadaki devlet adı menüsü: EK ekle/çıkar — seçicideki ☐ ile aynı yol. Bölge kipinde
+  // `satirTikla` her tıkı ODAK sayar; burada istenen açıkça EK, o yüzden önce bölgeden çıkılır.
+  window.EK_AYARLA = function (id) {
+    if (BOLGE) { BOLGE = null; if (bolgeSec) bolgeSec.value = ""; bolgeBilgiYaz(); }
+    satirTikla(id, true);
+  };
   function birlesikCiz() {
     birlesikListe = birlesikTopla();
     gezI = -1;                                  // liste yeniden kuruldu: eski indeks bayat
