@@ -14706,7 +14706,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "TDV İslâm Ansiklopedisi, Mustafa Kafalı, \"Cengiz Han\" md., 1993, https://islamansiklopedisi.org.tr/cengiz-han («1208 yılının kış mevsiminde Nayman Hükümdarı Tayang Han’ın oğlu Güçlüg’ün Merkitler’le ittifak yapması üzerine Cengiz Han harekete geçerek onları mağlûp etti; Merkit hükümdarı öldü, kardeşleri ve çocukları Uygur ülkesine kaçtılar. Nayman Güçlüg ise daha batıdaki Karahıtay Hükümdarı Gür Han’a sığındı. Fakat Güçlüg burada da rahat durmayarak Gür Han’ı öldürdü ve ülkesine hâkim oldu.»)",
   "gun": "1208 kışı (ay-gün yok)",
   "kesinlik": "yil",
-  "ic_not": "ÇELİŞKİ: TDV Cengiz Han md. Küçlüğ'ün Gür Han'ı «öldürdüğünü», TDV Karahıtaylar md. «kayınpederi Ch’e-lu-ku’yu esir ederek bu devlete son verdiğini (1211)» yazar; ikisi de TDV, olayın biçimi için Karahıtaylar md. esas alınır (kuclug-karahitay künyesi 1211)."
+  "ic_not": "ÇELİŞKİ: TDV Cengiz Han md. Küçlüğ'ün Gür Han'ı «öldürdüğünü», TDV Karahıtaylar md. «kayınpederi Ch’e-lu-ku’yu esir ederek bu devlete son verdiğini (1211)» yazar; ikisi de TDV, olayın biçimi için Karahıtaylar md. esas alınır (kuclug-karahitay künyesi 1211). || 16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit (yıl): TDV + Barthold; [yalnız yıl teyitli; gün teyitsiz]. Kayıttaki mevcut ÇELİŞKİ notu (Küçlüğ'ün Gürhan'ı öldürüp öldürmediği) bu turda ele alınmadı; Barthold gürhanın öldürülmediğini, bir-iki yıl sonra öldüğünü söyler (m-006536 ile aynı not). [k2: V. V. Barthold, Turkestan (London 1928), Chronological Summary: «1208 Flight of Kuchluk and the Naimans to the territories of the Qara-Khitays» — https://archive.org/details/in.ernet.dli.2015.282460]"
  },
  { "kimlik":"m-006529",
   "t": "1210-06-25",
@@ -15889,7 +15889,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "TDV İslâm Ansiklopedisi, «Hârizmşahlar» md., https://islamansiklopedisi.org.tr/harizmsahlar: «Sonuçta bunu başardı ve Buhara’yı zaptetti (1207); daha sonra da İlâmış sahrasında Karahıtay ordusunu tekrar yenerek Endican ve çevresine hâkim oldu (1210).» · TDV İslâm Ansiklopedisi, «Taşkent» md., https://islamansiklopedisi.org.tr/taskent: «VII. (XIII.) yüzyılın başlarında Hârizmşahlar’ın eline geçen şehir 1220’de Cengiz Han tarafından istilâ edildi.»",
   "gun": "1210 (Taşkent için yıl TDV'de yok)",
   "kesinlik": "yil",
-  "ic_not": "BEYANLI YAKLAŞIKLIK: TDV Taşkent yalnız «XIII. yüzyılın başlarında» der; 1210 TDV Hârizmşahlar/Endican'ın İlâmış zaferi yılıdır (Şâş'ın geçişi için komşudan alındı). Karahıtay künyesi t=1211 ile uyumlu."
+  "ic_not": "BEYANLI YAKLAŞIKLIK: TDV Taşkent yalnız «XIII. yüzyılın başlarında» der; 1210 TDV Hârizmşahlar/Endican'ın İlâmış zaferi yılıdır (Şâş'ın geçişi için komşudan alındı). Karahıtay künyesi t=1211 ile uyumlu. || 16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit (yıl): TDV + Barthold; [yalnız yıl teyitli; gün teyitsiz]. Barthold Ilamış zaferini 1210'a koyar ama aynı anlatıda 1211-12 tarihli ikinci bir zafer iddiasını (Juzjani) yalnız tek kaynakta bulur; atlasın 1210'u Barthold ile uyumlu. Kayıttaki 'beyanlı yaklaşıklık' notu hafifletilebilir. [k2: V. V. Barthold, Turkestan (London 1928), Chronological Summary: «1210 ... victory of the Khwarazm-shah in the plain of Ilamish» (ayrıca ana metin s. 383 civarı: Tayanku'nun Ilamish ovasında yenilmesi) — https://archive.org/details/in.ernet.dli.2015.282460]"
  },
  { "kimlik":"m-002030", "odak_yer":["Xi'an"], 
   "onem": 2,
@@ -16517,7 +16517,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "TDV İslâm Ansiklopedisi, «Cengiz Han» md. (Mustafa Kafalı, 1993), https://islamansiklopedisi.org.tr/cengiz-han: «Nayman Güçlüg ise daha batıdaki Karahıtay Hükümdarı Gür Han’a sığındı. Fakat Güçlüg burada da rahat durmayarak Gür Han’ı öldürdü ve ülkesine hâkim oldu.»",
   "gun": "1208 kışı",
   "kesinlik": "yil",
-  "ic_not": "Naiman künyesi (t=1204) bitmiştir; Güçlüg’ün 1211 sonrası Karahıtay’daki rejimi ayrı polity (kuclug-karahitay, bozkir2 önerisi). taraflar: 1206 öncesi Timuçin’in Moğol birliği için atlasta ayrı kimlik yok; ardıl «mogol-imparatorlugu» kimliği kullanıldı (1206 künye başlangıcıdır, madde ondan önce)."
+  "ic_not": "Naiman künyesi (t=1204) bitmiştir; Güçlüg’ün 1211 sonrası Karahıtay’daki rejimi ayrı polity (kuclug-karahitay, bozkir2 önerisi). taraflar: 1206 öncesi Timuçin’in Moğol birliği için atlasta ayrı kimlik yok; ardıl «mogol-imparatorlugu» kimliği kullanıldı (1206 künye başlangıcıdır, madde ondan önce). || 16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit (yıl): TDV + Barthold; [yalnız yıl teyitli; gün teyitsiz]. Barthold Merkit ittifakını (Tokta-biki) da anar; atlas 'ittifak yaptı' ifadesi TDV'ye dayanır, Barthold'da Naiman-Merkit birlikte yenilgisi var. [k2: V. V. Barthold, Turkestan (London 1928), Chronological Summary: «1208 ... Flight of Kuchluk and the Naimans to the territories of the Qara-Khitays» ve metin: Cengiz 1208'de Irtış kıyısında Naimanları ve Merkitleri yendi — https://archive.org/details/in.ernet.dli.2015.282460]"
  },
  { "kimlik":"m-006542", "odak_yer":["Balasagun"], 
   "t": "1211-01-01",
@@ -16538,7 +16538,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "TDV İslâm Ansiklopedisi, «Karahıtaylar» md., https://islamansiklopedisi.org.tr/karahitaylar: «Böylece Karahıtaylar’a son darbeyi vuran Küçlüğ kayınpederi Ch’e-lu-ku’yu esir ederek bu devlete son verdi (1211).»",
   "gun": "1211",
   "kesinlik": "yil",
-  "ic_not": "Karahıtay künyesi t=1211 ile uyumlu (atlas künyesi referans sayılmadı; TDV esas). Madde Naiman künye ömrü (t=1204) dışındaki Nayman kalıntısı hakkındadır."
+  "ic_not": "Karahıtay künyesi t=1211 ile uyumlu (atlas künyesi referans sayılmadı; TDV esas). Madde Naiman künye ömrü (t=1204) dışındaki Nayman kalıntısı hakkındadır. || 16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit (yıl): TDV + Barthold; [yalnız yıl teyitli; gün teyitsiz]; bkz. m-006536 (esir alma nüansı). [k2: V. V. Barthold, Turkestan (London 1928), Chronological Summary: «1211 Deposition of the Gurkhan; transfer of power into the hands of Kuchluk» — https://archive.org/details/in.ernet.dli.2015.282460]"
  },
  { "kimlik":"m-002484", "odak_yer":["Karakurum"], 
   "t": "0716-01-01",
