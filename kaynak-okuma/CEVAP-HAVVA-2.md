@@ -32,21 +32,23 @@ TDV URL kalıbı: https://islamansiklopedisi.org.tr/<slug> (Mac Chrome'da açıl
 
 ## Parça 6 (yetişmeyen / yeni tanık yok)
 
-- **H-36** · OKUNMADI (denenmedi; Belleten XLVI/181).
-- **H-39** · OKUNMADI (denenmedi; Atina 1913 ikinci anlatı).
-- **H-52** · OKUNMADI (TDV `kirim-savasi` slug'ı arama sayfasına düştü; 4 Ekim 1853 ayrımı için hakem okunmadı).
-- **H-54** · OKUNMADI (denenmedi; 1479 günü için kayıttaki TDV/Wright-MacKay dışında ek okuma yok).
-- **H-61** · OKUNMADI (denenmedi; oturum günleri). İmza günü 21 Temmuz uyuşuyor (istek notu).
-- **H-62** · OKUNMADI (TDV `kucuk-kaynarca-antlasmasi` ve `polonya` açıldı ama savaş ilanı cümlesi yakalanmadı).
+- **H-36** · OKUNMADI (Belleten XLVI/181 açılmadı; TDV `bukres-antlasmasi` slug'ı arama sayfasına düştü, TDV `rusya` yalnız "(1806-1812)" savaşını anar, sebep vermez).
+- **H-39** · OKUNMADI (Atina 1913 ikinci anlatı için açılabilen akademik metin yok).
+- **H-52** · OKUNMADI (TDV `kirim-harbi`/`kirim-savasi` arama sayfası; Treccani "guerra di Crimea"da 4 Ekim cümlesi yok).
+- **H-54** · KISMEN · kapitülasyon yenilemeleri 17 Aralık 1521, 2 Ekim 1540; "İlk gerçek Osmanlı kapitülasyonu, 7 Cemâziyelevvel 977 (18 Ekim 1569) tarihli olanıdır" · TDV `imtiyazat` (İnalcık'ın maddesi; kartın zinciriyle bağımlı olabilir) · 1479, 1517, 1683 sonrası ayrıca denetlenmedi.
+- **H-61** · KISMEN · "10 Temmuz 1718'de gerçekleştirilen sekizinci toplantı ile görüşmeler sona erdi"; Çuka iade; gümrük "% 5'ten % 3'e" · TDV `pasarofca-antlasmasi` · 27 Temmuz ticaret antlaşması günü okunmadı.
+- **H-62** · KISMEN · "23 Rebîülevvel 1182'de (7 Ağustos 1768) görevinden alındı" · TDV `muhsinzade-mehmed-pasa` · Azil günü TDV ile doğrulandı; savaş ilanı günü (6/8 Ekim) için yeni hakem yok.
 - **H-65** · KISMEN · istek notundaki değerlendirme dışında yeni tanık okunmadı; 10.000 ve 34.000 duka için kaynak bulunamadı.
-- **H-67** · OKUNMADI (Treccani "Amiens" maddesinde antlaşma günü alınamadı).
-- **H-72, H-73** · OKUNMADI (Treccani'de Dagno/Gaeta geçen madde bulunamadı; CEEOL Arnavutça makale yalnız arama özeti, sayılmadı).
-- **H-74, H-81, H-85, H-87, H-92** · OKUNMADI (bu turda açılabilen bağımsız tam metin yok / denenmedi).
+- **H-72** · KISMEN · "4 Ekim 1448'de imzaladığı anlaşma ile Dagno üzerindeki taleplerinden vazgeçti" · TDV `iskender-bey` · Gün TDV'de de 4 Ekim; 1400 düka hükmü için hakemli ikinci kaynak yok.
+- **H-73** · BULUNDU (TDV) · "26 Mart 1451'de yapılan anlaşmaya göre İskender Bey kralın tâbii oldu. Haziran ayında kralın askerleri..." · TDV `iskender-bey` · Fark yok: antlaşma 26 Mart, askerlerin gelişi Haziran. 1500 düka ve Vaquer doğrulanmadı.
+- **H-92** · KISMEN · 1848 ayaklanması, 1850 Berlin barışı, 1863 IX. Christian ve ilhak bildirisi · Enciclopedia Treccani "Schleswig-Holstein" https://www.treccani.it/enciclopedia/schleswig-holstein/ · 1852-1863 ayrıntısı için Alman akademik metni okunmadı.
+- **H-95** · KISMEN · seferin Bizans'la mücadelede "deviazione"ye vardığını anlatır · DBI "Dandolo, Enrico" · Önceden plan olup olmadığına dair açık hüküm cümlesi yakalanmadı.
+- **H-74, H-81, H-85, H-87** · OKUNMADI (açılan metinlerde sorulan olgu çıkmadı ya da bağımsız tam metin bulunamadı).
+- **H-67** · OKUNMADI (ek deneme: HLS araması bot kontrolü gösterdi, bırakıldı).
 - **H-83** · OKUNMADI (Treccani "Manuele II" kısa maddesinde 1402-1403 dönüş günleri yok).
 - **H-88** · OKUNMADI (Lex "Dybbøl" adresleri 404).
 - **H-89** · KISMEN · Lex "Kalmarunionen" 1397 taç giyme ve 67 mühürlü taç mektubunu anar; birlik senedinin statüsü için hüküm okunmadı.
 - **H-94** · KISMEN · DBI "Dandolo, Enrico": körlük "tra il 1178 e il 1183" https://www.treccani.it/enciclopedia/enrico-dandolo_(Dizionario-Biografico)/ ; kartın kendi kaynağı olabilir, bağımsız ikinci tanık okunmadı.
-- **H-95** · OKUNMADI (tarih yazımı tartışması; yeni metin açılmadı, kart beyanlı).
 - **H-97** · OKUNMADI (DBI Calergi adresi boş; Romanin c. II OCR'sinde "Calergi" geçmiyor; arama özeti 28 Nisan 1299 der, sayılmadı).
 - **H-102** · KISMEN · DBI "Venier, Sebastiano": dogeliği sekiz ay, ölümü 3 Mart 1578 https://www.treccani.it/enciclopedia/sebastiano-venier_(Dizionario-Biografico)/ ; bağımsız ikinci tam metin yok (Romanin c. VI dosyası 1570'leri kapsamıyor).
 - **H-107** · BULUNAMADI (kuşatmanın bitiş günü için akademik ek kaynak çıkmadı).
