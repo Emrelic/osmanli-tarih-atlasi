@@ -47,5 +47,5 @@ Okuma: gerçek Chrome + curl/PDF metni. Arama özeti "okundu" sayılmadı. Alın
   - Zhang 2020, Noordam 2012, Alyagon 2016: OKUNMADI (önceki turda engelli; yeniden denenmedi).
 
 ## Sayım
-BULUNDU: H-1, 2, 3, 4, 6, 7, 9, 10, 17, 19, 21, 24, 26, 27, 32 · KISMEN: H-5, 11, 12, 13, 15, 20, 23, 28, 34, 35 · ÇELİŞKİ (küçük, H-14 içinde): H-14 · BULUNAMADI: H-18 · OKUNMADI: H-8, 16, 22, 25, 29, 30, 31, 33.
+BULUNDU: H-1, 2, 3, 4, 6, 7, 9, 10, 17, 19, 21, 24, 26, 27, 32 · KISMEN: H-5, 8, 11, 12, 13, 15, 20, 23, 28, 33, 34, 35 · ÇELİŞKİ (küçük, H-14 içinde): H-14 · BULUNAMADI: H-18 · OKUNMADI: H-16, 22, 25, 29, 30, 31.
 Karta aykırı bulgular: H-4 (ölüm 1629), H-6 (tutuklama 1618), H-7 (paraf 15 Kasım), H-14 (TDV 16 Kasım).
