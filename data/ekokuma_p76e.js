@@ -342,7 +342,8 @@ window.EKOKUMA_P76E = [
     +"Hattın güney kesimi bir daha tam olarak işletilemedi. Kum altında kalan traversler, devrilmiş lokomotifler ve yarım kalan istasyonlar, bir imparatorluğun son büyük mühendislik eserinin bugüne ulaşan hâlidir. Şam-Amman kesimi kullanılmaya devam etti; Medine'ye giden kesim ise durdu.",
   kesinlik:"kesin",
   olay:["1908-09-01|Hicaz Demiryolu"],
-  kaynak:"TDV: hicaz-demiryolu (gövde okundu — askerî/siyasî/dinî amaçlar ve hac yolunun 40-50 günden 4-5 güne inmesi, bağış finansmanı ve üçte bir/üçte iki oranı, 2 Mayıs 1900 emri, 1 Eylül 1900 resmî açılış, 1903 Amman · 1904 Maan · 1905 Hayfa şubesi, 1908'de Medine ve 1464 km, 1,05 m dar hat, 43 mühendis ve milliyet dağılımı, I. Dünya Savaşı'nda askerî rolü, 1916 Şerîf Hüseyin isyanı, 10 Ocak 1919'da Medine'nin teslimi)" },
+  kaynak:"TDV: hicaz-demiryolu (gövde okundu — askerî/siyasî/dinî amaçlar ve hac yolunun 40-50 günden 4-5 güne inmesi, bağış finansmanı ve üçte bir/üçte iki oranı, 2 Mayıs 1900 emri, 1 Eylül 1900 resmî açılış, 1903 Amman · 1904 Maan · 1905 Hayfa şubesi, 1908'de Medine ve 1464 km, 1,05 m dar hat, 43 mühendis ve milliyet dağılımı, I. Dünya Savaşı'nda askerî rolü, 1916 Şerîf Hüseyin isyanı, 10 Ocak 1919'da Medine'nin teslimi)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, 2 Mayıs 1900 irade, 1 Eylül 1900 başlangıç, 1 Eylül 1908 Medine açılışı, bağış katkısı): TDV Hicaz Demiryolu + Kanberoğlu, Vakanüvis 3 (2018), s.169-170. Gün düzeyi bu üç gün için teyitli; 1464 km, 1,05 m hat, 43 mühendis, bağış oranları ve 10 Ocak 1919 Medine teslimi bu kaynakta okunmadı, teyit edilmedi." },
 
 // ── Meclis-i Meb'ûsan ve seçim ──────────────────────────────────────────────
 { id:"teknik-1908-secimleri-ve-meclis", baslik:"1908 seçimleri — kim oy kullandı, kim kullanamadı?", tur:"teknik-bilimsel",

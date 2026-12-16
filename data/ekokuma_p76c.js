@@ -55,7 +55,8 @@ window.EKOKUMA_P76C = [
   bag:"Ayaklanmayı bastıran kuvvet ve padişahın tahttan indirilişi için Hareket Ordusu kartlarına; İttihatçıların bundan dört yıl sonraki ikinci iktidar hamlesi için Bâbıâli Baskını kartına bakınız.",
   kesinlik:"tartışmalı",
   olay:["1909-04-13|31 Mart"],
-  kaynak:"TDV: otuzbir-mart-vakasi (olayın akışı, isyancıların talepleri, dört ayrı değerlendirme, 'planlayanların kim olduğu henüz açıklığa kavuşmamıştır' hükmü, İngiliz raporları, sebepler listesi, Hasan Fehmi cinayeti) · TDV: abdulhamid-ii (Birinci Ordu teklifinin reddi, Hareket Ordusu'na gönderilen heyet, hal' fetvası ve Fetva Emini Hacı Nûri Efendi'nin çekincesi, Said Paşa'nın sözü) — iki madde farklı müelliflerin kalemindendir ve padişahın rolünü farklı ağırlıkla değerlendirir" },
+  kaynak:"TDV: otuzbir-mart-vakasi (olayın akışı, isyancıların talepleri, dört ayrı değerlendirme, 'planlayanların kim olduğu henüz açıklığa kavuşmamıştır' hükmü, İngiliz raporları, sebepler listesi, Hasan Fehmi cinayeti) · TDV: abdulhamid-ii (Birinci Ordu teklifinin reddi, Hareket Ordusu'na gönderilen heyet, hal' fetvası ve Fetva Emini Hacı Nûri Efendi'nin çekincesi, Said Paşa'nın sözü) — iki madde farklı müelliflerin kalemindendir ve padişahın rolünü farklı ağırlıkla değerlendirir",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, 13 Nisan 1909 ayaklanma, 7 Nisan Hasan Fehmi cinayeti, Hareket Ordusu'nun Nisan sonunda şehre hâkim olması ve 27 Nisan hal'i, Abdülhamid'in direnilmemesini istemesi): TDV (Otuzbir Mart Vak'ası, II. Abdülhamid) + Uçar ve Saygılı, Turkophone 11/2 (2024). Gün düzeyi teyitli (13 Nisan, 7 Nisan, 24 ve 27 Nisan); dört görüşlü tasnifin kendisi ve İngiliz raporları bu kaynakta teyit edilmedi." },
 
 // ═══ ④ Sansür ve jurnal ═══════════════════════════════════════════════════
 
