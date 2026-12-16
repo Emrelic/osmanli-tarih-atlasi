@@ -440,6 +440,7 @@ window.EKOKUMA_VEZIR = [
   not:"Sonuç itibariyle Osmanlı 1713'te istediğini aldı — ama savaş meydanındaki üstünlüğünü doğrudan diplomatik kazanca çeviremedi, iki yıllık bir zorlama sürecinden geçmek zorunda kaldı. Bu, 'net kazanç sağlanamaması' değil 'kazancın gecikmesi'dir; nihai sonuç Osmanlı lehine kapandı.",
   kesinlik:"kesin",
   olay:["1713-06-24"],
+  "ic_not": "çift teyit (kısmî): k1 (Türkal, Selçuklu Araştırmaları Dergisi) + k2 (Ülker 2025): Azak'ın geri verilmesi, Leh/Kazak/Kırım işlerine karışmama, İsveç Kralı XII. Karl'ın dönüşüne engel olmama; Çar'ın bu hükümleri uygulamayıp Baltacı'nın azline giden süreci hızlandırması. Teyit edilmeyen: Taygan-Kamenka yıkılması k2'de yok; kartın olay günü 24 Haziran 1713 (Edirne) k2'de okunmadı. Prut gününün kendisi kaynaklarda ayrışıyor (arama özetleri: TDV 22 Temmuz, Belleten 79/285 Kurtaran 2015 s.589-610 '21 Temmuz 1711' okundu) — kart gün yazmadığı için etkilenmez. [k2: Dilek Seniha Cenez Ülker, 'Baltacı Mehmed Paşa'dan Leh Memleketine Mektup: 1711 Prut Antlaşmasının Osmanlı, Rus, İsveç ve Leh İlişkilerine Yansımaları', Karadeniz İncelemeleri Dergisi 19/38 (2025), s. 127-148, DOI 10.18220/kid.1680151, https://dergipark.org.tr/tr/pub/kid/article/1680151 (okundu: özet/sayfa)]",
   kaynak:"Merve Karaçay Türkal, \"Baltacı Mehmed Paşa'nın Azil Süreci ve Valide Gülnuş Sultan'a Gönderdiği Mektuplar\", Selçuk Üniversitesi Selçuklu Araştırmaları Dergisi (hakemli) · TDV: baltaci-mehmed-pasa, ahmed-iii" },
 
 { id:"tartisma-prut-kim-kazandi-okullar", tur:"tartisma",
