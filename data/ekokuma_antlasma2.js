@@ -120,7 +120,8 @@ window.EKOKUMA_ANTLASMA2 = [
   kesinlik: "kesin",
   zincir: [],
   olay: ["1638-12-24|Bağdat", "1639-05-17", "1736-03-08", "1746-09-04", "1847-05-31"],
-  kaynak: "TDV: kasrisirin-antlasmasi · murad-iv"
+  kaynak: "TDV: kasrisirin-antlasmasi · murad-iv",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV kasrisirin-antlasmasi + R. Kılıç, Osmanlı-İran Arasında Kasr-ı Şirin Barış Antlaşması (1639), Fırat Üniversitesi dergisi sayı 5 (Elazığ 2000), s. ~46 (14 Muharrem 1049/17 Mayıs 1639 da Kasr-ı Şirin Barış Antlaşması; Bağdat tarafı hudut ve Irak Osmanlı da kalır; R. Mantran a göre de 17 Mayıs 1639). İpek ihracatı rakamları ve 1736 bu çifte dahil DEĞİLDİR."
 },
 
 // ── 1739 BELGRAD ────────────────────────────────────────────────────────────

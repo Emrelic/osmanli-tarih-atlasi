@@ -43,7 +43,8 @@ window.EKOKUMA_P76C = [
   bag:"II. Meşrutiyet'in ilânı ve ilk meclisin unsurlar arası mücadeleye dönüşmesi için Meşrutiyet kartlarına; ittihâd-ı İslâm siyasetinin dış yüzü için hilâfetin tanınması kartına bakınız.",
   kesinlik:"kesin",
   olay:["1908-07-23|Meşrutiyet"],
-  kaynak:"TDV: osmanlicilik (II. Mahmud'un 1826 sözü, Tanzimat-Islahat fermanları, 1876 Anayasası md. 8, Akçura'nın tarifi, Balkan savaşlarının söylemi bitirmesi) · TDV: turkculuk (Thomsen 1893, Gaspıralı ve Tercüman, Kahire'de Türk gazetesi 5 Kasım 1903, 'Üç Tarz-ı Siyâset' nr. 24 / 14 Nisan 1904, Babanzâde Ahmed Naim'in ayırımı, Gökalp 1913) · TDV: islamcilik (tanım; ittihâd-ı İslâm'ın 1860'lardan itibaren etkisi; Akçura'nın üçlü tasnifi)" },
+  kaynak:"TDV: osmanlicilik (II. Mahmud'un 1826 sözü, Tanzimat-Islahat fermanları, 1876 Anayasası md. 8, Akçura'nın tarifi, Balkan savaşlarının söylemi bitirmesi) · TDV: turkculuk (Thomsen 1893, Gaspıralı ve Tercüman, Kahire'de Türk gazetesi 5 Kasım 1903, 'Üç Tarz-ı Siyâset' nr. 24 / 14 Nisan 1904, Babanzâde Ahmed Naim'in ayırımı, Gökalp 1913) · TDV: islamcilik (tanım; ittihâd-ı İslâm'ın 1860'lardan itibaren etkisi; Akçura'nın üçlü tasnifi)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV osmanlicilik + turkculuk + islamcilik + Yusuf Akçura, Üç Tarz-ı Siyaset, Türk (Kahire) nr. 24, 14 Nisan 1904 (Ersoy çevirisi, Modernism: The Creation of Nation-States, CEU Press 2010, s. 218-226; books.openedition.org/ceup/1994: yayın sayıları 24/26/27 ve üç siyaset türü) ve M. Hakan Özçelik, ABMYO Dergisi 38 (2015), s. 55-68 (1904, Kahire, Türk; üç tarz Osmanlılık, İslamcılık, Türkçülük). Not: CEU çevirisinin özetinde Akçura nın sonucu İslam ve Türk birliği için eşit fayda-zarar olarak geçer; kartın Türkçülük en uygulanabilirdir ifadesi metin üzerinden yeniden kontrol edilmeli." },
 
 // ═══ ③ 31 Mart Vak'ası ve Abdülhamid ══════════════════════════════════════
 

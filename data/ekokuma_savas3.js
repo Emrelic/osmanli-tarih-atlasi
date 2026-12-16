@@ -230,7 +230,8 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1385-09-18|Savra"],
   kaynak:"TDV: arnavutluk (Topya'nın çağrısı, 18 Eylül 1385, Venedik rekabeti, Kastriyotalar) · TDV: murad-i (Timurtaş'ın harekâtı, sonrasında tâbi olan beyler)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV arnavutluk + murad-i + H. A. Gibbons, The Foundation of the Ottoman Empire (OUP 1916), s. 159 (1385: Charles Thopia nın çağrısı üzerine Khaireddin paşa, Elbasan dan güneye döndü; Osmanlıların Arnavutluk taki ilk savaşı Devol nehrinin sol yakasındaki Savra tuzlalarında yapıldı; Balsa öldürüldü). Not: Gibbons komutanı Khaireddin (Hayreddin) paşa olarak verir, TDV Timurtaş; gün 18 Eylül Gibbons ta yok." },
 
 // ── 11 · 1386 Frenkyazısı ────────────────────────────────────────────────
 { id:"savas-frenkyazisi-1386", tur:"savas-hikayesi",

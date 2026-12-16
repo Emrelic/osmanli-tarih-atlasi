@@ -241,7 +241,8 @@ window.EKOKUMA_P76E = [
     +"KAYNAKLAR AYRILIYOR: Savaşın başlangıç günü için kaynaklarda hem 17 hem 18 Nisan 1897 geçer; ilkin sınırdaki çarpışmaların, ikincisinin ise resmî ilânın tarihi olduğu anlaşılmaktadır.",
   kesinlik:"kesin",
   olay:["1897-04-17|Osmanlı-Yunan Savaşı"],
-  kaynak:"TDV: gazi-edhem-pasa (gövde okundu — 18 Nisan 1897 savaş ilânı, Alasonya'dan başkumandanlığa geçiş, 18 Nisan Milona, 25 Nisan Yenişehir, 12 Mayıs Tırhala, 17 Mayıs 1897 Dömeke, Termopil geçidinin 24 saatte aşılması, \"gazi\" unvanı ve murassa' İmtiyaz nişanı). NOT: `domeke-muharebesi` slugu 0 sonuç verdi; TDV'nin arama sayfası \"dömeke\"yi gazi-edhem-pasa · izzet-pasa-ahmed · tesalya maddelerinin GÖVDESİNDE buldu — olay maddesi değil kişi maddesi okundu." },
+  kaynak:"TDV: gazi-edhem-pasa (gövde okundu — 18 Nisan 1897 savaş ilânı, Alasonya'dan başkumandanlığa geçiş, 18 Nisan Milona, 25 Nisan Yenişehir, 12 Mayıs Tırhala, 17 Mayıs 1897 Dömeke, Termopil geçidinin 24 saatte aşılması, \"gazi\" unvanı ve murassa' İmtiyaz nişanı). NOT: `domeke-muharebesi` slugu 0 sonuç verdi; TDV'nin arama sayfası \"dömeke\"yi gazi-edhem-pasa · izzet-pasa-ahmed · tesalya maddelerinin GÖVDESİNDE buldu — olay maddesi değil kişi maddesi okundu.",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV gazi-edhem-pasa + Ahmet Köksal, Karadeniz İncelemeleri Dergisi 24 (2018), s. 246-247 (Edhem Paşa komutasında Türk ordusu 18 Nisan da Milona da, 25 Nisan da Larissa, 17 Mayıs ta Dömeke Meydan Muharebesi nde Yunanlıları bozguna uğrattı; 20 Mayıs 1897 de mütareke kararı). Uyarı: Köksal Tırhala yı 24 Nisan a koyar; kart 12 Mayıs der, kart metni gözden geçirilmeli." },
 
 // ── Alman yakınlaşması ──────────────────────────────────────────────────────
 { id:"sebep-sonuc-alman-osmanli-yakinlasmasi-1898", baslik:"II. Wilhelm'in ziyareti (1898) ve Alman-Osmanlı yakınlaşması", tur:"sebep-sonuc",
