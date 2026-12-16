@@ -21,7 +21,7 @@ window.EKOKUMA_HINDISTAN_EK5 = [
   kesinlik:"tartismali",
   olay:["1526-04-21|Pânipat"],
   kaynak:"AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://islamansiklopedisi.org.tr/babur — «Osmanlı savaş nizamını uygulayan ve ateşli silâhlar kullanan» (özet alıntısı; Nisan 1526, İbrâhim Lûdî) · https://islamansiklopedisi.org.tr/baburluler — «Bâbür Şah 1526’da Pânîpet Meydan Savaşı’nı kazanarak Lûdî Sultanlığı’nı ortadan kaldırdı ve Bâbürlü hânedanını kurdu.» · «Top kullananlara “topçu”, tüfek kullananlara ise “tüfengendâz” adı verilirdi.»",
-  ic_not:"Kronolojideki 1526-04-21 günü TDV özetlerinde okunmadı (özet yalnız 'Nisan 1526' verir). Mustafa Rûmî Han ve Ustâd Ali Kulı adı bu okumada hiçbir kaynakta görülmedi; iddia kartta yazılmadı. 'Osmanlı nizamı' ifadesi TDV 'Bâbür' maddesinden WebFetch özetiyle alındı, cümlenin tam bağlamı okunmadı." },
+  ic_not:"CIFT TEYIT (LAB 16.12.2026, gun: 21 Nisan 1526): TDV Delhi Sultanligi + TDV Babur + Lane-Poole 1899. Lane-Poole gunu OCR'da bulunamadi; gun yalniz TDV. Osmanli katkisinin boyutu okunmadi. Kronolojideki 1526-04-21 günü TDV özetlerinde okunmadı (özet yalnız 'Nisan 1526' verir). Mustafa Rûmî Han ve Ustâd Ali Kulı adı bu okumada hiçbir kaynakta görülmedi; iddia kartta yazılmadı. 'Osmanlı nizamı' ifadesi TDV 'Bâbür' maddesinden WebFetch özetiyle alındı, cümlenin tam bağlamı okunmadı." },
 
 { id:"hindistan-ek5-somnat-1025-gazne-mahmud-amac", tur:"tartisma", devlet:"gazneli",
   teyit:"teyitsiz", yayin_adayi:false, ic_not_teyit:"TEYİTSİZ: WebFetch özeti; aynı TDV'nin iki maddesi amaç konusunda farklı vurgu veriyor, hakem yok; Encyclopaedia Iranica (servet vurgusu) 403 yüzünden OKUNMADI.",
@@ -105,6 +105,6 @@ window.EKOKUMA_HINDISTAN_EK5 = [
   kesinlik:"tartismali",
   olay:["1526-04-21|Pânipat"],
   kaynak:"AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://islamansiklopedisi.org.tr/babur — «Osmanlı savaş nizamını uygulayan ve ateşli silâhlar kullanan» · https://islamansiklopedisi.org.tr/baburluler — «Top kullananlara “topçu”, tüfek kullananlara ise “tüfengendâz” adı verilirdi.» · https://islamansiklopedisi.org.tr/gucerat — «Yavuz Sultan Selim’e bir mektup gönderdi» (özet alıntısı; Çaldıran zaferini kutlayan mektup, tarih yok)",
-  ic_not:"Mac teyidi için: TDV 'Bâbür' ve 'Bâbürlüler' tam metninde Ustâd Ali Kulı / Mustafa Rûmî Han adı aranmalı; Bâbürnâme neşri ve Encyclopaedia of Islam 'Bābur' maddesi okunmadı. 'Bulunamadı' değil 'okunmadı': Bâbürnâme TDV'de açılmadı." }
+  ic_not:"CIFT TEYIT (LAB 16.12.2026, kapsam: askeri duzen): TDV Babur + Lane-Poole 1899. Padisahlarla yazisma ve Mustafa Rumi Han bu kaynaklarda okunmadi. Mac teyidi için: TDV 'Bâbür' ve 'Bâbürlüler' tam metninde Ustâd Ali Kulı / Mustafa Rûmî Han adı aranmalı; Bâbürnâme neşri ve Encyclopaedia of Islam 'Bābur' maddesi okunmadı. 'Bulunamadı' değil 'okunmadı': Bâbürnâme TDV'de açılmadı." }
 
 ];
