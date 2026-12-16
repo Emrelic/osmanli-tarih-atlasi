@@ -215,7 +215,7 @@ window.KRONOLOJI_OZBEK = [
   etiket:["siyaset","toprak-kayip","buhara","hokand","konu-askeri","konu-siyasi"],
   yer_id:"Hokand",
   d:"Fergana vadisindeki Ming boyundan Şahruh Bey, merkezi zayıflayan Canoğulları hanlığından ayrılıp Hokand'ı başkent yaparak bağımsız bir hanlık kurdu (bkz. ayrı madde). Bu, Mâverâünnehir'in artık üç rakip Özbek hanlığına (Buhara, Hîve, Hokand) bölündüğü çağın başlangıcıydı.",
-  kaynak:"TDV, madde: hokand-hanligi" },
+  kaynak:"TDV, madde: hokand-hanligi", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: Çelişki: Bosworth NID no.157: Şâhruh Ataliq'ın ölümü 1709-21 arasında; Hokand kenti 1153/1740'ta Abdülkerim'ce kuruldu; hanlık 'Âlim b. Narbuta 1213/1798'de' resmen başlar. Schuyler (App. I): Şâhruh Bek yalnız üç ay hüküm sürdü, Narbuta (öl. 1800) ve Âlim hanlığı kurdu. 'Hokand 1710'da bağımsız hanlık kurdu' ifadesi iki yayında yok. [k2: C. E. Bosworth, The New Islamic Dynasties, Edinburgh 1996, no. 153-157 (Şeybânîler, Canoğulları, Mangıtlar, Kunduratlar-Hîve, Mingler-Hokand) — https://archive.org/details/bosworth-1996-dynastic-tables-03 ; Eugene Schuyler, Turkistan: Notes of a Journey in Russian Turkistan, Khokand, Bukhara and Kuldja, London 1876, c.1 (s.113-114; Appendix I 'History of Khokand' s.339-347) ve c.2 — https://archive.org/details/turkistannoteso01schu ; https://archive.org/details/turkistannotesa02schugoog] ÖNERİ (uygulanmadı, karar KASA/Emre): Öneri: 1710 olayı 'Şâhruh Bey Mingler hanedanı atasıdır (ölümü 1709-21)' diye yeniden yazılmalı; 'bağımsız hanlık' 1798 (Bosworth 1213/1798). Kaynakla karar gerekir (silme önerilmez)." },
 
 { kimlik:"m-013553", taraflar:["buhara"], t:"1740-01-01",
   b:"Nâdir Şah'ın istilası — Buhara ve Hîve nominal vassal oldu",
@@ -231,7 +231,7 @@ window.KRONOLOJI_OZBEK = [
   etiket:["siyaset","hukumdar","son","kurulus","buhara","konu-siyasi","konu-hanedan"],
   yer_id:"Buhara",
   d:"Nâdir Şah'ın istilasından sonra zayıflayan Canoğulları hanedanının fiilî iktidarını, Mangıt boyundan Şah Murad Bey ele geçirdi; kendini 'han' değil 'emir' unvanıyla andırarak Buhara Emirliği'ni kurdu. Mangıt hanedanı 1920'ye kadar sürecekti.",
-  kaynak:"TDV, madde: buhara-hanligi" },
+  kaynak:"TDV, madde: buhara-hanligi", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: Kısmen çelişki: Bosworth NID: Mangıt Muhammed Rahîm Ataliq 'defacto 1160/1747'den başlar, 1166/1753'te tek hükümdar; Şâh Murâd 1199/1785'te Cânî kuklasını kaldırıp egemen emir oldu. Atlas 1785 'Canoğulları sonu — Mangıt emirliği kuruluşu'; kaynakta 1747 (fiili) ve 1785 (resmî, AH 1199 ≈ 1784-11..1785-11) iki eşik var; Cânî kuklaları 18. yy sonuna kadar sürer. [k2: C. E. Bosworth, The New Islamic Dynasties, Edinburgh 1996, no. 153-157 (Şeybânîler, Canoğulları, Mangıtlar, Kunduratlar-Hîve, Mingler-Hokand) — https://archive.org/details/bosworth-1996-dynastic-tables-03] ÖNERİ (uygulanmadı, karar KASA/Emre): Öneri: madde başlığı 'Şâh Murâd egemen emir oldu (Bosworth 1199/1785); Mangıtlar 1747'den fiilen iktidarda' diye ayrılmalı." },
 
 // ══════════════ BUHARA — MANGIT EMİRLİĞİ (1785-1920) ══════════════
 
@@ -265,7 +265,7 @@ window.KRONOLOJI_OZBEK = [
   etiket:["askeri","toprak-kazanc","buhara","hokand","konu-askeri"],
   yer_id:"Hokand",
   d:"Aynı yıl Nasrullah Han, komşu Hokand Hanlığı'nı istila edip hükümdarı Muhammed Ali Han'ı idam ettirdi ve hanlığı kısa süreliğine Buhara'ya bağladı; ancak Hokandlılar aynı yıl içinde ayaklanıp bağımsızlıklarını yeniden kazandı. Bu, üç Özbek hanlığı arasındaki rekabetin en şiddetli anlarından biriydi.",
-  kaynak:"E. Schuyler, Turkistan: Notes of a Journey in Russian Turkistan, Khokand, Bukhara and Kuldja, I (New York 1877), Appendix I «History of Khokand», s. 337-345 (archive.org turkistannotesof01schu; okundu 15 Kasım 2026): Nasrullah Nisan 1842 ortasında Buhara'dan 18.000 askerle çıktı, Hokand'ı aldı (aynı yıl)" },
+  kaynak:"E. Schuyler, Turkistan: Notes of a Journey in Russian Turkistan, Khokand, Bukhara and Kuldja, I (New York 1877), Appendix I «History of Khokand», s. 337-345 (archive.org turkistannotesof01schu; okundu 15 Kasım 2026): Nasrullah Nisan 1842 ortasında Buhara'dan 18.000 askerle çıktı, Hokand'ı aldı (aynı yıl)", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Çift teyit (yıl): Schuyler App.I: Buhara Emiri Nasrullah 1842 Nisan ortasında 18.000 askerle Hokand'a yürüdü, şehri aldı, kampanya 54 gün sürdü, sonra Hokand isyan edip Buharalıları kovdu (geçici ilhak); Bosworth NID: Şîr Ali '1258/1842'de han (Buhara işgali sonrası). AH 1258 ≈ 1842-02-12..1843-01-31. [k2: Eugene Schuyler, Turkistan: Notes of a Journey in Russian Turkistan, Khokand, Bukhara and Kuldja, London 1876, c.1 (s.113-114; Appendix I 'History of Khokand' s.339-347) ve c.2 — https://archive.org/details/turkistannoteso01schu ; https://archive.org/details/turkistannotesa02schugoog ; C. E. Bosworth, The New Islamic Dynasties, Edinburgh 1996, no. 153-157 (Şeybânîler, Canoğulları, Mangıtlar, Kunduratlar-Hîve, Mingler-Hokand) — https://archive.org/details/bosworth-1996-dynastic-tables-03]" },
 
 { kimlik:"m-015681", taraflar:["buhara"], t:"1860-01-01",
   b:"Nasrullah Han'ın ölümü, Muzafferüddin'in tahta çıkışı",
@@ -273,7 +273,7 @@ window.KRONOLOJI_OZBEK = [
   etiket:["siyaset","hukumdar","buhara","konu-siyasi","konu-kisiler","konu-hanedan"],
   yer_id:"Buhara",
   d:"Nasrullah Han'ın ölümüyle oğlu Muzafferüddin tahta çıktı; saltanatı, Rus istilasının başlayıp emirliğin bağımsızlığını kaybettiği döneme denk geldi.",
-  kaynak:"standart akademik kaynak (Cambridge History of Central Asia)" },
+  kaynak:"standart akademik kaynak (Cambridge History of Central Asia)", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Çift teyit (yıl): Bosworth NID: Muzaffereddin b. Nasrullah '1277/1860' (AH 1277 ≈ 1860-07-20..1861-07-08); Schuyler c.1: 'Emir'in ölümü 1860'ta', Muzaffer altı ay sonra... Gün/ay okunmadı. [k2: C. E. Bosworth, The New Islamic Dynasties, Edinburgh 1996, no. 153-157 (Şeybânîler, Canoğulları, Mangıtlar, Kunduratlar-Hîve, Mingler-Hokand) — https://archive.org/details/bosworth-1996-dynastic-tables-03 ; Eugene Schuyler, Turkistan: Notes of a Journey in Russian Turkistan, Khokand, Bukhara and Kuldja, London 1876, c.1 (s.113-114; Appendix I 'History of Khokand' s.339-347) ve c.2 — https://archive.org/details/turkistannoteso01schu ; https://archive.org/details/turkistannotesa02schugoog]" },
 
 { kimlik:"m-015914", taraflar:["buhara"], t:"1868-07-05",
   b:"Buhara Emirliği Rus himayesine girdi",
@@ -282,7 +282,7 @@ window.KRONOLOJI_OZBEK = [
   yer_id:"Buhara",
   d:"Semerkant'ın Rus kuvvetlerince ele geçirilmesinin ardından Emir Muzafferüddin, Rusya'nın himayesini kabul eden bir antlaşma imzaladı; Buhara dış politikada Rusya'ya bağlı ama iç yönetiminde özerk bir vasal devlet olarak 1920'ye kadar varlığını sürdürdü.", ic_not_d:"`dunya` değeri kronoloji_rusya.js'teki aynı olayla BİREBİR aynıdır.",
   kaynak:"TDV, madde: buhara-hanligi + kronoloji_rusya.js ile çapraz doğrulandı · Schuyler, Turkistan II (1876) · Büyük Rus Ansiklopedisi, «Russko-bukharskii dogovor 1868» · Becker, Russia's Protectorates in Central Asia (1968) s.41-42",
-  ic_not_gun:"Hakem (15 Kas 2026): atlasın eski 1868-06-02 günü Zerabulak savaşının (Jülyen 2 Haziran = Gregoryen 14 Haziran) ve ateşkes süresinin bitiş günüdür, himaye/antlaşma günü değildir (Becker 1968 s.41). Antlaşma: Schuyler, Turkistan II (1876), Bukhara bölümü, «signed on June 23 (July 5), 1868» + Büyük Rus Ansiklopedisi «Russko-bukharskii dogovor 1868» (önleyici barış, Semerkant, 23 Haziran/5 Temmuz): bağımsız iki kaynak; Jülyen 23 Haziran 1868 = Gregoryen 5 Temmuz 1868 (Rusya, 1582 sonrası: Gregoryen yazıldı). Çelişen: Becker 1968 s.42 emirin barış koşullarını Karşı'da 18 Temmuz'da imzaladığını söyler (takvim belirtilmemiş; ayrı olay: emirin kendi imzası); mooflife 18 Haziran (akademik değil, sayılmadı). TDV buhara-hanligi bu oturumda okunamadı (sayfa gövdesi çekilemedi). Seçilen gün: 1868-07-05." },
+  ic_not_gun:"Hakem (15 Kas 2026): atlasın eski 1868-06-02 günü Zerabulak savaşının (Jülyen 2 Haziran = Gregoryen 14 Haziran) ve ateşkes süresinin bitiş günüdür, himaye/antlaşma günü değildir (Becker 1968 s.41). Antlaşma: Schuyler, Turkistan II (1876), Bukhara bölümü, «signed on June 23 (July 5), 1868» + Büyük Rus Ansiklopedisi «Russko-bukharskii dogovor 1868» (önleyici barış, Semerkant, 23 Haziran/5 Temmuz): bağımsız iki kaynak; Jülyen 23 Haziran 1868 = Gregoryen 5 Temmuz 1868 (Rusya, 1582 sonrası: Gregoryen yazıldı). Çelişen: Becker 1968 s.42 emirin barış koşullarını Karşı'da 18 Temmuz'da imzaladığını söyler (takvim belirtilmemiş; ayrı olay: emirin kendi imzası); mooflife 18 Haziran (akademik değil, sayılmadı). TDV buhara-hanligi bu oturumda okunamadı (sayfa gövdesi çekilemedi). Seçilen gün: 1868-07-05.", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Çift teyit: Schuyler c.2: 'antlaşma 23 Haziran (5 Temmuz) 1868'de imzalandı' (Rus eski takvim gün/Gregoryen karşılığı kaynakta yan yana verilmiş); Bosworth NID: Muzaffereddin 'bağımsızlığını fiilen yitirdi 1285/1868' (AH 1285 ≈ 1868-04-24..1869-04-12). Konvansiyon: 1582 sonrası atlas günü Gregoryen: 1868-07-05 doğru. Not: ilkinde 'Rus himayesi' anlamı kaynakta antlaşma maddeleriyledir; 'protektora' sözcüğü kaynakta yok. [k2: Eugene Schuyler, Turkistan: Notes of a Journey in Russian Turkistan, Khokand, Bukhara and Kuldja, London 1876, c.1 (s.113-114; Appendix I 'History of Khokand' s.339-347) ve c.2 — https://archive.org/details/turkistannoteso01schu ; https://archive.org/details/turkistannotesa02schugoog ; C. E. Bosworth, The New Islamic Dynasties, Edinburgh 1996, no. 153-157 (Şeybânîler, Canoğulları, Mangıtlar, Kunduratlar-Hîve, Mingler-Hokand) — https://archive.org/details/bosworth-1996-dynastic-tables-03]" },
 
 { kimlik:"m-016316", taraflar:["buhara"], t:"1885-01-01",
   b:"Muzafferüddin'in ölümü, Abdülahad Han'ın tahta çıkışı",
@@ -332,7 +332,7 @@ window.KRONOLOJI_OZBEK = [
   etiket:["askeri","kurulus","hive","konu-askeri","konu-siyasi"],
   yer_id:"", odak_yer:["Hîve", "Köhne Ürgenç (Gürgenç)"],
   d:"Şeybânî soyundan Arabşah'ın torunları İlbars ve Bilbars, Özbek-Türkmen kuvvetleriyle Harzem'i ele geçirip 'Yadigâroğulları' ya da 'Arabşahlılar' olarak anılan yeni bir Özbek hanlığı kurdu; başkent önce Köhne Ürgenç (Gürgenç) oldu.",
-  kaynak:"TDV, madde: hive-hanligi" },
+  kaynak:"TDV, madde: hive-hanligi", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: Çelişki: Bosworth NID: Arabşâhîlerden İlbars b. Büreke 'Ürgenç'te 917/1511'de han oldu (AH 917 ≈ 1511-04-10..1512-03-28). Atlas: 'Yadigâroğulları Harzem'i fethetti, 1512'. 1511-1512 örtüşüyor ancak kurucu hane (Yadigâroğulları değil Arabşâhîler) farklı. İkinci kaynak okunmadı. [k2: C. E. Bosworth, The New Islamic Dynasties, Edinburgh 1996, no. 153-157 (Şeybânîler, Canoğulları, Mangıtlar, Kunduratlar-Hîve, Mingler-Hokand) — https://archive.org/details/bosworth-1996-dynastic-tables-03] ÖNERİ (uygulanmadı, karar KASA/Emre): Kontrol: TDV 'Hîve Hanlığı' maddesi (kronoloji'nin kendi kaynağı) tam metniyle Yadigâr-oğulları/İlbars ilişkisi netleştirilmeli." },
 
 { kimlik:"m-011994", taraflar:["hive"], t:"1603-01-01",
   b:"Başkentin Ürgenç'ten Hîve'ye taşınması",
@@ -340,7 +340,7 @@ window.KRONOLOJI_OZBEK = [
   etiket:["idari","sehircilik","hive","konu-idari","konu-hanedan","konu-imar"],
   yer_id:"Köhne Ürgenç (Gürgenç)",
   d:"Arap Muhammed Han döneminde hanlığın başkenti Ürgenç'ten (Ceyhun'un yatak değiştirmesiyle giderek elverişsizleşen bir konumdan) güneydeki Hîve şehrine taşındı; hanlık bu tarihten sonra 'Hîve Hanlığı' adıyla anılır oldu. Ebulgazi Bahadır Han'ın kendi biyografisi, bu taşınmanın 1619'dan önce tamamlanmış olduğunu doğrular.",
-  kaynak:"TDV, madde: hive-hanligi + TDV, madde: ebulgazi-bahadir-han (çapraz doğrulama)" },
+  kaynak:"TDV, madde: hive-hanligi + TDV, madde: ebulgazi-bahadir-han (çapraz doğrulama)", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: Çelişki: Bosworth NID: hanlar başkenti Hîve'ye 'c. 1008/c. 1600'de' (AH 1008 ≈ 1599-07-24..1600-07-11) taşıdı; atlas 1603. Üç yıl fark. İkinci kaynak okunmadı. [k2: C. E. Bosworth, The New Islamic Dynasties, Edinburgh 1996, no. 153-157 (Şeybânîler, Canoğulları, Mangıtlar, Kunduratlar-Hîve, Mingler-Hokand) — https://archive.org/details/bosworth-1996-dynastic-tables-03] ÖNERİ (uygulanmadı, karar KASA/Emre): Kontrol: atlas 1603 TDV'den ise TDV-Bosworth çelişkisi hakemli karara (ic_not) bağlanmalı." },
 
 { kimlik:"m-012236", taraflar:["hive"], t:"1626-01-01",
   b:"Ebulgazi'nin iktidar mücadelesinde başarısızlığı",
@@ -444,7 +444,7 @@ window.KRONOLOJI_OZBEK = [
   etiket:["askeri","vassal","toprak-kayip","hive","konu-askeri","konu-siyasi"],
   yer_id:"", odak_kimlik:["hive"],
   d:"General Kaufmann'ın seferi Hîve'yi 10 Haziran 1873'te (Jülyen 29 Mayıs) teslim olmaya zorladı; üç ay sonra imzalanan Gendemiyan Antlaşması'yla hanlık resmen Rusya'nın himayesine girdi, dış işlerini kaybetti ama iç yönetimini 1920'ye kadar sürdürdü.", ic_not_d:"`dunya` değeri kronoloji_rusya.js'teki aynı olayla BİREBİR aynıdır.",
-  kaynak:"TDV, madde: hive-hanligi + kronoloji_rusya.js ile çapraz doğrulandı" },
+  kaynak:"TDV, madde: hive-hanligi + kronoloji_rusya.js ile çapraz doğrulandı", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Çift teyit (yıl), gün tek kaynak: Schuyler c.2: Kaufmann'ın Hîve Hanı'yla barış antlaşması 24 Ağustos (1873); Bosworth NID: Rus işgali 'AH 1290' (≈ 1873-03-01..1874-02-17) — kitaptaki '1878' miladî yılı AH 1290 ile çelişen basım hatasıdır; hicrî değer 1873 verir. Schuyler'in takvimi (Eski/Yeni) belirtilmemiş; atlas 1873-08-24 Gregoryen kabul edilmiş. [k2: Eugene Schuyler, Turkistan: Notes of a Journey in Russian Turkistan, Khokand, Bukhara and Kuldja, London 1876, c.1 (s.113-114; Appendix I 'History of Khokand' s.339-347) ve c.2 — https://archive.org/details/turkistannoteso01schu ; https://archive.org/details/turkistannotesa02schugoog ; C. E. Bosworth, The New Islamic Dynasties, Edinburgh 1996, no. 153-157 (Şeybânîler, Canoğulları, Mangıtlar, Kunduratlar-Hîve, Mingler-Hokand) — https://archive.org/details/bosworth-1996-dynastic-tables-03] ÖNERİ (uygulanmadı, karar KASA/Emre): Uyarı: Rus kaynaklarında antlaşma '12 Ağustos (24 Ağustos)' diye çift yazılır; Schuyler'in 24 Ağustos'u Gregoryen gibi okunmuştur ama kaynak takvim vermez." },
 
 { kimlik:"m-016020", taraflar:["hive"], t:"1873-01-01",
   b:"Osmanlı'nın Hîve'ye ittifak girişimi",
@@ -460,7 +460,7 @@ window.KRONOLOJI_OZBEK = [
   etiket:["siyaset","son","hive","konu-siyasi"],
   yer_id:"", odak_kimlik:["hive"],
   d:"Kongirat hanedanının son hanı Seyyid Abdullah Han, Sovyet baskısı altında tahttan çekildi; hanlığın üç asırlık siyasi varlığı fiilen sona erdi.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Hîve Hanlığı» (islamansiklopedisi.org.tr/hive-hanligi; gövde okundu 15 Kasım 2026): Kongirat Hanı Seyyid Abdullah'ın 2 Şubat 1920'de tahttan çekildiği" },
+  kaynak:"TDV İslâm Ansiklopedisi, «Hîve Hanlığı» (islamansiklopedisi.org.tr/hive-hanligi; gövde okundu 15 Kasım 2026): Kongirat Hanı Seyyid Abdullah'ın 2 Şubat 1920'de tahttan çekildiği", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: Çelişki: Bosworth NID (Hîve): 'Nisan 1920'de son han Seyyid Abdullah tahttan indirildi ve Hîve Halk Cumhuriyeti ilan edildi'; atlas 2 Şubat 1920'de tahttan çekilme yazar (1920-04-26 ayrı madde). TDV kaynak gösteriliyor; TDV metni okunmadı. Bağımsız ikinci kaynak yok. [k2: C. E. Bosworth, The New Islamic Dynasties, Edinburgh 1996, no. 153-157 (Şeybânîler, Canoğulları, Mangıtlar, Kunduratlar-Hîve, Mingler-Hokand) — https://archive.org/details/bosworth-1996-dynastic-tables-03] ÖNERİ (uygulanmadı, karar KASA/Emre): Kontrol: iki kaynak (TDV ve akademik) ile 2 Şubat/Nisan hakemli kararı; şimdilik Bosworth Nisan der." },
 
 { kimlik:"m-017550", t:"1920-04-26",
   b:"Harezm Halk Cumhuriyeti ilan edildi",
@@ -478,7 +478,7 @@ window.KRONOLOJI_OZBEK = [
   etiket:["siyaset","kurulus","hokand","konu-siyasi"],
   yer_id:"Hokand",
   d:"Fergana vadisindeki yerel Ming boyu beyi Şahruh, Buhara'nın merkezi zayıflarken bağımsızlığını ilan edip Hokand'ı başkent yaptı; bu, üç Özbek hanlığından üçüncüsünün, Mâverâünnehir'in en doğu ucunda doğuşuydu.",
-  kaynak:"TDV, madde: hokand-hanligi" },
+  kaynak:"TDV, madde: hokand-hanligi", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: Çelişki: Aynı gerekçe (m-013167): Şâhruh kuruculuğu iki yayında hanlık kuruculuğu değil, ata ve Ataliq olarak anılır; 1710 yıl desteği yok (ölüm 1709-21). [k2: C. E. Bosworth, The New Islamic Dynasties, Edinburgh 1996, no. 153-157 (Şeybânîler, Canoğulları, Mangıtlar, Kunduratlar-Hîve, Mingler-Hokand) — https://archive.org/details/bosworth-1996-dynastic-tables-03 ; Eugene Schuyler, Turkistan: Notes of a Journey in Russian Turkistan, Khokand, Bukhara and Kuldja, London 1876, c.1 (s.113-114; Appendix I 'History of Khokand' s.339-347) ve c.2 — https://archive.org/details/turkistannoteso01schu ; https://archive.org/details/turkistannotesa02schugoog] ÖNERİ (uygulanmadı, karar KASA/Emre): Aynı öneri." },
 
 { kimlik:"m-013314", taraflar:["hokand"], t:"1721-01-01",
   b:"Şahruh Bey'in ölümü, Abdülkerim'in tahta çıkışı",
@@ -504,7 +504,7 @@ window.KRONOLOJI_OZBEK = [
   etiket:["askeri","toprak-kazanc","hokand","konu-askeri"],
   yer_id:"Taşkent",
   d:"Âlim Han, Taşkent, Çimkent ve Sayram'ı fethederek Hokand'ı bölgenin en güçlü hanlığı hâline getirdi; Taşkent'in kazanılması hanlığa hem ticari hem stratejik büyük bir avantaj sağladı.",
-  kaynak:"TDV, madde: hokand-hanligi" },
+  kaynak:"TDV, madde: hokand-hanligi", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: Üç kaynak, üç yıl: Schuyler App.I: Âlim Han Taşkent'i '1803 ya da 1805'te' aldı (yazar da bilmiyor); Bosworth NID: Mingler Taşkent'i '1224/1809' (AH 1224 ≈ 1809-02-16..1810-02-05); atlas 1808. Çelişki çözülmedi. [k2: C. E. Bosworth, The New Islamic Dynasties, Edinburgh 1996, no. 153-157 (Şeybânîler, Canoğulları, Mangıtlar, Kunduratlar-Hîve, Mingler-Hokand) — https://archive.org/details/bosworth-1996-dynastic-tables-03 ; Eugene Schuyler, Turkistan: Notes of a Journey in Russian Turkistan, Khokand, Bukhara and Kuldja, London 1876, c.1 (s.113-114; Appendix I 'History of Khokand' s.339-347) ve c.2 — https://archive.org/details/turkistannoteso01schu ; https://archive.org/details/turkistannotesa02schugoog] ÖNERİ (uygulanmadı, karar KASA/Emre): Hakemli karar için üçüncü kaynak (TDV Hokand Hanlığı; Bregel, Central Asia in the 19th century) gerek. Atlas yılı (1808) iki kaynaktan hiçbiriyle örtüşmüyor; ic_not'ta üç değer beyan edilmeli." },
 
 { kimlik:"m-014661", taraflar:["hokand"], t:"1812-01-01",
   b:"Muhammed Ömer Han'ın Rusya ile diplomatik ilişki başlatması",
@@ -520,7 +520,7 @@ window.KRONOLOJI_OZBEK = [
   etiket:["siyaset","hukumdar","hokand","konu-siyasi","konu-hanedan"],
   yer_id:"Hokand",
   d:"Âlim Han'ın oğlu Muhammed Ali Han (Medeli Han) tahta çıktı; yirmi yıllık saltanatı hanlığın en geniş sınırlarına ulaştığı ama aynı zamanda Buhara ile yıkıcı bir savaşla sona ereceği dönem oldu.",
-  kaynak:"E. Schuyler, Turkistan: Notes of a Journey in Russian Turkistan, Khokand, Bukhara and Kuldja, I (New York 1877), Appendix I «History of Khokand», s. 337-345 (archive.org turkistannotesof01schu; okundu 15 Kasım 2026): Ömer Han 1822'de öldü, Muhammed Ali (Madali) Han 1822'de han oldu" },
+  kaynak:"E. Schuyler, Turkistan: Notes of a Journey in Russian Turkistan, Khokand, Bukhara and Kuldja, I (New York 1877), Appendix I «History of Khokand», s. 337-345 (archive.org turkistannotesof01schu; okundu 15 Kasım 2026): Ömer Han 1822'de öldü, Muhammed Ali (Madali) Han 1822'de han oldu", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Çift teyit (yıl): Bosworth NID: Muhammed Ali b. Narbuta '1238/1822' (AH 1238 ≈ 1822-09-18..1823-09-06); Schuyler App.I: 'Ömer Han 1822'de öldü, oğlu Muhammed Ali (Madalı Han) han oldu'. Yıl 1822 iki bağımsız yayında aynı; ay/gün yok. [k2: C. E. Bosworth, The New Islamic Dynasties, Edinburgh 1996, no. 153-157 (Şeybânîler, Canoğulları, Mangıtlar, Kunduratlar-Hîve, Mingler-Hokand) — https://archive.org/details/bosworth-1996-dynastic-tables-03 ; Eugene Schuyler, Turkistan: Notes of a Journey in Russian Turkistan, Khokand, Bukhara and Kuldja, London 1876, c.1 (s.113-114; Appendix I 'History of Khokand' s.339-347) ve c.2 — https://archive.org/details/turkistannoteso01schu ; https://archive.org/details/turkistannotesa02schugoog]" },
 
 { kimlik:"m-014973", taraflar:["hokand"], t:"1826-01-01",
   b:"Doğu Türkistan'a askerî destek gönderilmesi",
@@ -555,7 +555,7 @@ window.KRONOLOJI_OZBEK = [
   yer_id:"Hokand",
   d:"Buhara Emiri Nasrullah Han'ın istilası sırasında Muhammed Ali Han yakalanıp idam edildi; Hokand kısa süreliğine Buhara'ya bağlandıysa da aynı yıl içinde bir halk ayaklanmasıyla bağımsızlığını geri kazandı (bkz. Buhara dosyasındaki karşılık gelen madde).",
   kaynak:"E. Schuyler, Turkistan: Notes of a Journey in Russian Turkistan, Khokand, Bukhara and Kuldja, I (New York 1877), Appendix I «History of Khokand», s. 337-345 (archive.org turkistannotesof01schu; okundu 15 Kasım 2026): Nasrullah Hokand'a girince Madali'yi, annesini ve oğlu Madamin'i idam ettirdi (Nisan 1842 ortasından sonra, ay verilmez)",
-  ic_not_kaynak:"UMIT-1115 ortaasya: atlas ay hassasiyeti Haziran 1842 yazıyor; Schuyler yalnız seferin Nisan 1842 ortasında çıktığını ve şehre iki hafta sonra ulaştığını verir ⇒ idam Mayıs-Haziran; ay teyitsiz. TDV hokand-hanligi yalnız 1842 yılını verir (okundu)." },
+  ic_not_kaynak:"UMIT-1115 ortaasya: atlas ay hassasiyeti Haziran 1842 yazıyor; Schuyler yalnız seferin Nisan 1842 ortasında çıktığını ve şehre iki hafta sonra ulaştığını verir ⇒ idam Mayıs-Haziran; ay teyitsiz. TDV hokand-hanligi yalnız 1842 yılını verir (okundu).", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Çift teyit (yıl), gün teyitsiz: Schuyler: Nisan 1842 ortasında yola çıkan emir 'iki hafta sonra' Hokand önüne gelir, Madalı Han ve oğlu idam edilir, kampanya 54 gün sürmüş (idam yaklaşık Haziran başı olur — atlas 1842-06-01 ile uyumlu ama Schuyler gün vermez); Bosworth '1258/1842' Şîr Ali. Hesaplanan gün çıkarımdır, kaynak günü değildir. [k2: Eugene Schuyler, Turkistan: Notes of a Journey in Russian Turkistan, Khokand, Bukhara and Kuldja, London 1876, c.1 (s.113-114; Appendix I 'History of Khokand' s.339-347) ve c.2 — https://archive.org/details/turkistannoteso01schu ; https://archive.org/details/turkistannotesa02schugoog ; C. E. Bosworth, The New Islamic Dynasties, Edinburgh 1996, no. 153-157 (Şeybânîler, Canoğulları, Mangıtlar, Kunduratlar-Hîve, Mingler-Hokand) — https://archive.org/details/bosworth-1996-dynastic-tables-03] ÖNERİ (uygulanmadı, karar KASA/Emre): Öneri: gün için 'yalnız yıl/ay teyitli' notu." },
 
 { kimlik:"m-015797", taraflar:["hokand"], t:"1864-01-01",
   b:"Rus ilerleyişi — Evliyaata ve Çimkent'in kaybı",
@@ -572,7 +572,7 @@ window.KRONOLOJI_OZBEK = [
   yer_id:"Taşkent",
   d:"[Hokand açısından] General Çernyayev'in kuvvetleri, hanlığın en zengin ve stratejik şehri Taşkent'i ele geçirdi; Hokand bu kayıpla en önemli ticaret merkezini ve ekonomik gücünün büyük bölümünü yitirdi.", ic_not_d:"`dunya` değeri kronoloji_rusya.js'teki aynı olayla BİREBİR aynıdır.",
   ic_not_t:"UMIT-1115 ortaasya 2. tur: gün 1865-06-29 TEYİT (okundu): E. Schuyler, Turkistan I (1877; archive.org turkistannotesof01schu): Taşkent hücumu 27 Haziran 1865 (Gregoryen) sabah 3'te, 28'inde sokak çatışması, «on the following morning» (29 Haziran) şehir koşulsuz teslim oldu. Jülyen karşılığı 17 Haziran; hücum 15 Haziran Jülyen (Rusça arama özeti, okunmadı). Yerleşim penceresi (yerlesimler_ek15.js Taşkent) önceden Jülyen 1865-06-17'ydi, 1865-06-29'a çevrildi.",
-  kaynak:"E. Schuyler, Turkistan: Notes of a Journey in Russian Turkistan, Khokand, Bukhara and Kuldja, I (New York 1877), Taşkent'in ele geçirilişi bölümü (hücum 27 Haziran, teslim 29 Haziran 1865) · kronoloji_rusya.js ile çapraz (atlas-içi, dayanak değil)" },
+  kaynak:"E. Schuyler, Turkistan: Notes of a Journey in Russian Turkistan, Khokand, Bukhara and Kuldja, I (New York 1877), Taşkent'in ele geçirilişi bölümü (hücum 27 Haziran, teslim 29 Haziran 1865) · kronoloji_rusya.js ile çapraz (atlas-içi, dayanak değil)", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Çift teyit: Schuyler c.1 s.113-114: Çernyayev saldırısı 27 Haziran sabahı Kamelan kapısına, surların aşılması ardından teslim ('ertesi gün'); Bosworth NID: 'Taşkent 1282/1865'te alındı' (AH 1282 ≈ 1865-05-27..1866-05-15). Gün: Schuyler teslimi 27-29 Haziran arasında verir; atlas 29 Haziran (teslim) uyumlu. Schuyler tarih takvimini belirtmez. [k2: Eugene Schuyler, Turkistan: Notes of a Journey in Russian Turkistan, Khokand, Bukhara and Kuldja, London 1876, c.1 (s.113-114; Appendix I 'History of Khokand' s.339-347) ve c.2 — https://archive.org/details/turkistannoteso01schu ; https://archive.org/details/turkistannotesa02schugoog ; C. E. Bosworth, The New Islamic Dynasties, Edinburgh 1996, no. 153-157 (Şeybânîler, Canoğulları, Mangıtlar, Kunduratlar-Hîve, Mingler-Hokand) — https://archive.org/details/bosworth-1996-dynastic-tables-03]" },
 
 { kimlik:"m-015896", t:"1868-01-01",
   b:"Hudayâr Han, Rusya ile antlaşma imzaladı",
@@ -588,7 +588,7 @@ window.KRONOLOJI_OZBEK = [
   etiket:["siyaset","isyan","hokand","konu-siyasi","konu-isyan"],
   yer_id:"Hokand",
   d:"Hudayâr Han'ın ağır vergileri ve Rus baskısına boyun eğmesi, geniş bir halk ayaklanmasını tetikledi; isyan üç yıl sürecek bir çöküş sürecini başlattı ve sonunda Rusya'nın doğrudan müdahalesine (1876 ilhakı) zemin hazırladı.",
-  kaynak:"standart akademik kaynak (Cambridge History of Central Asia)" },
+  kaynak:"standart akademik kaynak (Cambridge History of Central Asia)", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Çift teyit (yıl): Schuyler c.2: 'Hokand'da 1873'te isyan çıktı, 1874'te yenilendi, 1875'te Rus işgaliyle sonuçlanan savaşa dönüştü'; Bosworth NID: 1292/1875 iç isyanın Rus ordusunu getirmesi (AH 1292 ≈ 1875-02-07..1876-01-27). Atlas 1873 başlangıç yılı Schuyler'le uyumlu. [k2: Eugene Schuyler, Turkistan: Notes of a Journey in Russian Turkistan, Khokand, Bukhara and Kuldja, London 1876, c.1 (s.113-114; Appendix I 'History of Khokand' s.339-347) ve c.2 — https://archive.org/details/turkistannoteso01schu ; https://archive.org/details/turkistannotesa02schugoog ; C. E. Bosworth, The New Islamic Dynasties, Edinburgh 1996, no. 153-157 (Şeybânîler, Canoğulları, Mangıtlar, Kunduratlar-Hîve, Mingler-Hokand) — https://archive.org/details/bosworth-1996-dynastic-tables-03]" },
 
 { kimlik:"m-016088", t:"1876-02-19",
   b:"Hokand Hanlığı ilhak edildi",
