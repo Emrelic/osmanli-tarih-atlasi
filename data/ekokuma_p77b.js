@@ -116,7 +116,8 @@ window.EKOKUMA_P77B = [
     +"Padişahın ilkesel tavrı kaynaklarda tartışmasızdır: devlet toprağını borç karşılığı devretmeyi reddetti. Tartışmalı olan, bu tavrın sahada ne kadar karşılık bulduğudur. Kaynakların verdiği cevap, merkezî yasağın göçü yavaşlattığı ama durduramadığıdır.",
   kesinlik:"tartışmalı",
   olay:["1909-04-27|Abdülhamid"],
-  kaynak:"TDV: abdulhamid-ii (Filistin meselesi, para tekliflerinin reddi, kısmen başarı hükmü) · TDV: siyonizm (Herzl ve Basel 1897, iki girişim ve iki teklif, kırmızı tezkere, Oliphant 1879, göç dalgalarının sayıları, Yahudi Millî Fonu 1901, 1908 sonrası gevşeme, Tel Aviv 1909, Süleyman Fethi Bey lâyihası 1911, 1914'te 60.000'e yaklaşan nüfus)" },
+  kaynak:"TDV: abdulhamid-ii (Filistin meselesi, para tekliflerinin reddi, kısmen başarı hükmü) · TDV: siyonizm (Herzl ve Basel 1897, iki girişim ve iki teklif, kırmızı tezkere, Oliphant 1879, göç dalgalarının sayıları, Yahudi Millî Fonu 1901, 1908 sonrası gevşeme, Tel Aviv 1909, Süleyman Fethi Bey lâyihası 1911, 1914'te 60.000'e yaklaşan nüfus)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, Herzl tekliflerinin reddi, Filistin'de yahudilere toprak satış yasağı ve kırmızı izin uygulaması, yasağa rağmen süren göç, 1908 sonrası gevşeme): TDV abdulhamid-ii ve siyonizm + Barış Ertem, İletişim ve Diplomasi (2025) s. 126-128. Gün düzeyi teyit edilmedi: Basel Kongresi günü (Ertem 27-30 Ağustos 1897, kart 29 Ağustos), göç sayıları, Millî Fon, Tel Aviv, Oliphant 1879, Süleyman Fethi lâyihası." },
 
 // ── II. Abdülhamid tartışmaları (2): İttihad-ı İslâm ────────────────────────
 { id:"p77b-abdulhamid-ittihad-i-islam-guc-mu-koz-mu", tur:"tartisma",

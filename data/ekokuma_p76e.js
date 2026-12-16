@@ -268,7 +268,8 @@ window.EKOKUMA_P76E = [
     +"Yani Mürzsteg, Makedonya'yı kurtarmadı; Makedonya'yı kaybetmemek için ayaklanan bir subay kuşağı yarattı.",
   kesinlik:"kesin",
   olay:["1903-10-02|Mürzsteg"],
-  kaynak:"TDV: makedonya (gövde okundu — Ayastefanos'un Büyük Bulgaristan'ı ve Berlin Antlaşması'nın düzeltmesi, Bulgar-Sırp-Yunan kültür ve istatistik mücadelesi, 1893'te IMRO'nun kuruluşu ve 1903 İlinden isyanı, Ekim 1903 Mürzsteg programının Rusya-Avusturya imparatorlarınca hazırlanışı, Avrupalı temsilcilerin umumi müfettişle işbirliği ve Osmanlı'nın isteksiz kabulü, 1908 Reval söylentileri ve 24 Temmuz 1908 ilânı)" },
+  kaynak:"TDV: makedonya (gövde okundu — Ayastefanos'un Büyük Bulgaristan'ı ve Berlin Antlaşması'nın düzeltmesi, Bulgar-Sırp-Yunan kültür ve istatistik mücadelesi, 1893'te IMRO'nun kuruluşu ve 1903 İlinden isyanı, Ekim 1903 Mürzsteg programının Rusya-Avusturya imparatorlarınca hazırlanışı, Avrupalı temsilcilerin umumi müfettişle işbirliği ve Osmanlı'nın isteksiz kabulü, 1908 Reval söylentileri ve 24 Temmuz 1908 ilânı)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, program 2 Ekim 1903, 9 madde, umumi müfettiş ve Avusturya-Rus sivil memurları): TDV makedonya + Ali Dikici, Karadeniz Araştırmaları 6/24 (2010) s. 81. Gün düzeyi teyit edilmedi: 1893 IMRO kuruluşu, 1908 Reval söylentisi ve 24 Temmuz 1908 ilânı." },
 
 // ── Yemen vizyonu ───────────────────────────────────────────────────────────
 { id:"sebep-sonuc-yemen-israri", baslik:"Osmanlı Yemen'i neden bırakmadı?", tur:"sebep-sonuc",
@@ -363,7 +364,8 @@ window.EKOKUMA_P76E = [
     +"Yani 1876 anayasası bir padişah bağışı olarak doğmuştu; 1909'da meclisin kendi eliyle değiştirdiği bir metne dönüştü. Aradaki fark, meşrutiyetin sözden kuruma geçtiği andır.",
   kesinlik:"kesin",
   olay:["1908-12-17|Meclis-i Meb"],
-  kaynak:"TDV: meclis-i-mebusan (gövde okundu — iki dereceli seçim usulü, sancak başına mebus ve 25.000-75.000 erkek nüfus ölçüsü, seçmen için 25 / mebus için 30 yaş, erkek seçmen esası, nüfus cüzdanı ve mükerrer oyun önlenmesi, İttihatçıların ezici çoğunluğu, meclisin yetkileri ve 1909'da Kıbrıslı Kâmil Paşa hükûmetinin düşürülmesi, 1909 değişikliğinde hükûmetin meclise karşı sorumluluğu ve fesih yetkisinin sınırlanması) · TDV: mesrutiyet (17 Aralık 1908 açılışı, 1909 tâdilâtının yasama lehine dengeyi değiştirmesi, 53. madde ile 10. ve 118. maddeler). BULUNAMADI: toplam mebus sayısı ve etnik/dinî dağılım — iki maddenin de çekilen gövdesi rakam vermiyor, karta YAZILMADI." },
+  kaynak:"TDV: meclis-i-mebusan (gövde okundu — iki dereceli seçim usulü, sancak başına mebus ve 25.000-75.000 erkek nüfus ölçüsü, seçmen için 25 / mebus için 30 yaş, erkek seçmen esası, nüfus cüzdanı ve mükerrer oyun önlenmesi, İttihatçıların ezici çoğunluğu, meclisin yetkileri ve 1909'da Kıbrıslı Kâmil Paşa hükûmetinin düşürülmesi, 1909 değişikliğinde hükûmetin meclise karşı sorumluluğu ve fesih yetkisinin sınırlanması) · TDV: mesrutiyet (17 Aralık 1908 açılışı, 1909 tâdilâtının yasama lehine dengeyi değiştirmesi, 53. madde ile 10. ve 118. maddeler). BULUNAMADI: toplam mebus sayısı ve etnik/dinî dağılım — iki maddenin de çekilen gövdesi rakam vermiyor, karta YAZILMADI.",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, iki dereceli seçim, seçmen 25 yaş, mebus 30 yaş, Meclis-i Mebusan açılışı 17 Aralık 1908): TDV meclis-i-mebusan + Kenan Olgun, Atatürk Araştırma Merkezi Dergisi 82 (2012) s. 3-5. Gün düzeyi teyit edilmedi: sancak başına 25.000-75.000 erkek nüfus ölçüsü (Olgun md. 65: her 50.000 erkek nüfusa bir mebus), nüfus cüzdanı, Kâmil Paşa hükûmetinin düşürülmesi." },
 
 // ── 31 Mart ─────────────────────────────────────────────────────────────────
 { id:"tartisma-otuzbir-mart-1909", baslik:"31 Mart Vakası (1909) — meşrutiyete kimler karşıydı?", tur:"tartisma",

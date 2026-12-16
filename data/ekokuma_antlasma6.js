@@ -178,7 +178,7 @@ window.EKOKUMA_ANTLASMA6 = [
   zincir:[],
   olay:["1906-10-01|Refah"],
   kaynak:"TDV İslâm Ansiklopedisi, 'AKABE MESELESİ' (Hicaz demiryolu ve Akabe'nin önemi; İngilizler'in Akabe-Küveyt-San'a üçgeni ve Süveyş hedefi, 1882'den itibaren hareket üssü; Rüşdü Bey'in Akabe'yi ve ardından Tâbe'yi işgali; '3 Mayıs 1906'da verdiği ültimatomla, on gün içinde Sînâ yarımadasının boşaltılmasını istedi'; komisyonun Türk ve Mısırlılar'dan teşekkülü; '1 Ekim 1906'da imzalanan ve sekiz maddeden meydana gelen itilâfnâmeyle yeni sınır tesbit edildi. Buna göre Tâbe Mısır'a, Akabe Osmanlı Devleti'ne bırakıldı ve direklerle tesbit edilecek düz hattın Refah'ta son bulması kararlaştırıldı'; meselenin halli ve rekabetin I. Dünya Savaşı sonlarına kadar sürmesi)",
-  ic_not:"TDV maddesi sınırın Mısır-Osmanlı arasında çizildiğini söyler; Mısır o tarihte hukuken Osmanlı'ya bağlı ama fiilen İngiliz işgali altındadır — kart bu ikiliği 'Mısır'ı kendi mülkiyetinde sayan ve İngiliz işgalini reddeden' ifadesiyle kaynağın kendi cümlesinden aktarır." },
+  ic_not:"TDV maddesi sınırın Mısır-Osmanlı arasında çizildiğini söyler; Mısır o tarihte hukuken Osmanlı'ya bağlı ama fiilen İngiliz işgali altındadır — kart bu ikiliği 'Mısır'ı kendi mülkiyetinde sayan ve İngiliz işgalini reddeden' ifadesiyle kaynağın kendi cümlesinden aktarır. ÇİFT TEYİT (UMIT 16.12.2026, ültimatom 3 Mayıs 1906 ve 10 gün, Tâbe'nin tahliyesi, Refah'ta 1 Ekim 1906 anlaşması ve sınır hattı): TDV Akabe Meselesi + Taba Hakem Kararı, UN RIAA XX s. 1-118 (par. 32, 46). Gün düzeyi teyit edilmedi: sekiz madde, Akabe'nin Osmanlı'da kalması ve Rüşdü Bey'in işgali." },
 
 // ── 1913 · BÜKREŞ ANTLAŞMASI ───────────────────────────────────────────────
 { id:"antlasma6-bukres-1913", tur:"sebep-sonuc",
