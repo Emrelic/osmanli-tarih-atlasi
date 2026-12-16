@@ -88,6 +88,6 @@ window.EKOKUMA_KASRISIRIN = [
   kesinlik:"tartismali",
   olay:["1639-05-17|Kasr-ı Şirin","1847-05-31|Erzurum"],
   kaynak:"TDV: kasrisirin-antlasmasi · TDV: safeviler · TDV: iran · Sabri Ateş, \"Treaty of Zohab, 1639: Foundational Myth or Foundational Document?\", Iranian Studies 52 (2019), makale özeti",
-  ic_not:"İRAN TARAFININ KENDİ KRONİKLERİ (ör. Safevî vakayinameleri) OKUNMADI — 'İran açısından' cümlesi yalnız TDV iran/safeviler gövdelerine dayanıyor ve öyle yazıldı. Ateş'in görüşü makale ÖZETİNDEN; tam metin (Cambridge Core / T&F) erişilemedi ⇒ nüshaların HANGİ maddede ayrıştığı YAZILMADI. TDV bibliyografyasındaki Remzi Kılıç (2001) OKUNMADI, kaynak diye konmadı." }
+  ic_not:"İRAN TARAFININ KENDİ KRONİKLERİ (ör. Safevî vakayinameleri) OKUNMADI — 'İran açısından' cümlesi yalnız TDV iran/safeviler gövdelerine dayanıyor ve öyle yazıldı. Ateş'in görüşü makale ÖZETİNDEN; tam metin (Cambridge Core / T&F) erişilemedi ⇒ nüshaların HANGİ maddede ayrıştığı YAZILMADI. TDV bibliyografyasındaki Remzi Kılıç (2001) OKUNMADI, kaynak diye konmadı. | K6 K6 oturumlu tur 16.12 (H-163): S. Ates, Treaty of Zohab, 1639: Foundational Myth or Foundational Document?, Iranian Studies (Cambridge Core, acik tam metin okundu): Osmanlilar ve Iranlilar antlasmanin aslini gosteremedi; Osmanli iki ayri nushayi Naima tarihi ile Gulsen-i Maarif'ten cikardi, S. Canning Viyana'dan baska bir nusha getirdi (divergent versions). Onceki 'tam metin erisilemedi' kaydi gecersiz; Iran kronikleri okunmadi." }
 
 ];
