@@ -1,0 +1,7 @@
+# Çift teyit turu devamı (HAVVA satırları) — MAC, 16 Aralık 2026
+
+Yalnız açılıp cümlesi okunan kaynak sayıldı. OS = Jülyen, NS = Gregoryen.
+
+- **HAVVA:H-42** (Bukovina 1775) · "În 7 mai 1775 a fost semnată la Istanbul" (İngilizce özette: Osmanlı Bukovina'yı bıraktı; 12 Mayıs açıklayıcı sözleşme) · C. Ungureanu, «Ocuparea și anexarea Bucovinei (1774–1776)», Analele Bucovinei 1/2025, doi 10.56308/AB.2025.1.03, pdf s.1 https://analelebucovinei.ro/01_2025/3Analele_Bucovinei_1_2025_bucovina.cultur%C4%83_%C8%99i_civiliza%C8%9Bie.pdf · Sonuç: 7 Mayıs 1775 çift teyit.
+- **HAVVA:H-58** (Kerden 1746) · "4 Eylül 1746‘da İran ile Osmanlı Devleti arasında yapılan antlaşma" · Uğur Kurtaran, «Nadir Şah-I. Mahmud Düellosu», KMÜ EFAD 6/2 (2023), pdf s.12, doi 10.47948/efad.1394066 https://dergipark.org.tr/en/download/article-file/3551357 · Sonuç: TDV mahmud-i (17 Şâban 1159 = 4 Eylül) yönünde ikinci tanık; 14 Eylül desteklenmedi. İhtiyat: Kurtaran'ın gün için dayanağı okunmadı; Iranica (arama özeti, okunmadı) 6 Eylül.
+- **HAVVA:H-45** (Edirne 1713) · "The Peace of Adrianople (June 13, 1713) ended the Russian-Turkish war" (Jülyen) · Т. А. Базарова, Vestnik VolGU, ser. 4, 28/2 (2023) 15-26, doi 10.15688/jvolsu4.2023.2.2, pdf s.1 https://hfrir.jvolsu.com/index.php/en/component/attachments/download/3068 · Sonuç: 13 Haziran OS = 24 Haziran NS; TDV ile çift teyit. Çiçek'in 27 Haziran'ı desteklenmedi (aynı makale: metin teatisi 22 Haziran OS = 3 Temmuz NS).
