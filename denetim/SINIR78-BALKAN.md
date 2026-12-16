@@ -1,0 +1,11 @@
+# SINIR78-BALKAN: Balkanlar ve Doğu Akdeniz 1878-01-01..1885-12-31 sınır teyidi (16 Aralık 2026, UMIT)
+
+Dosya: `denetim/SINIR78-BALKAN.tsv` (30 satır). Yalnız okuma; `data/` değişmedi.
+
+- **Ölçüm:** 30 olay satırı. Eksik: hat 14 (Osmanlı–Bulgaristan/D.Rumeli, Osmanlı–Sırbistan, Osmanlı–Karadağ, Osmanlı–Yunanistan, Rusya–Osmanlı 1878 yeni hat, Sırbistan–Bulgaristan, Bosna–Yenipazar, Alaşkirt/Hotur), künye 1 (Mısır İngiliz işgali), madde 3 (Kıbrıs devir günü, Alaşkirt/Hotur, Doğu Rumeli komisyon günleri).
+- **Önemli bulgu:** `d_sinirlar*.js` içinde 1878-1885 için Osmanlı–Balkan devletleri (Bulgaristan, D.Rumeli, Sırbistan, Karadağ, Yunanistan) hattı HİÇ yok; yalnız Rusya–Romanya, Romanya–Bulgaristan (Dobruca/Tuna), Sırbistan/Karadağ–Bosna/Habsburg hatları var. `d1829-osm-rus-*` 1878-07-13'te kapanıyor, yerine yeni Rusya–Osmanlı (Kars-Ardahan-Batum) hattı yok.
+- **Teyit:** CİFT 11 (Berlin Antlaşması imza 13 Tem 1878 ve Md.2,13-14,24,25,28-29,34-36,45-46,58-60 metinleri: FRUS 1878 d523 + AJIL baskısı archive.org jstor-2212670; IBS 53 ile imza/tasdik 3 Ağu), TEK 3, ÇELİŞKİ 4 (satır), OKUNMADI 12.
+- **Çelişkiler:** Kıbrıs idare devri (11 Tem Belleten TTK / 12 Tem bayrak / 22-23 Tem Wolseley); Kuzey Dobruca devri (atlas 26 Kas, Rumen kaynak 14 Kas); Ülgün teslimi (atlas 27 Kas, arama özeti 23-26 Kas); Tesalya-Arta (24 May / 14 Haz tasdik teatisi, Hansard / 2 Tem; fiili devir kesit kesit 1881 Tem-Kas); Romanya–Bulgaristan düzeltmesi (hat f=1880-01-01, IBS Ağu-Eyl 1880). Ek adaylar: Niş 10 vs 11 Ocak 1878; Saraybosna 19 Ağu vs Ekim 1878.
+- **Okunmayanlar (sayılmadı):** TDV (403, tüm TDV atıfları), Ennas 2024 Karadağ-Osmanlı sınır makalesi (403), Buridava Dobruca makalesi (403), Hertslet IV baskısı (doğrudan okunmadı, IBS atfıyla), Batum/Alaşkirt fiili devir günleri, sınır komisyonu günleri 1879, Sudan olayları (Afrika dilimi), Mısır 1882 akademik kaynak (yalnız arama özeti).
+- **Sınır:** Vikipedi kullanılmadı; popüler site özetleri (bnr.bg, novinite vb.) kaynak olarak SAYILMADI. İkinci akademik bağımsız kaynak olmayan günler TEK/OKUNMADI.
+- **Yapılacak (koordinatör):** Ennas 2024 ve Hertslet IV (archive.org tam metin) okunmalı; Doğu Rumeli ve Osmanlı–Balkan hatları için komisyon tutanakları.
