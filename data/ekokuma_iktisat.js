@@ -43,7 +43,7 @@ window.EKOKUMA_IKTISAT = [
   kesinlik:"kesin",
   olay:["1536-02-18|kapitülasyonlar","1740-05-30|Kapitülasyonlar sürekli"],
   kaynak:"TDV: osmanlilar §E İktisadî ve Ticarî Yapı (Mehmet Genç) · TDV: avrupa §III Tarih (Kemal Beydilli)",
-  ic_not:"'Provizyonizm, fiskalizm, gelenekçilik' terimleri Genç'indir; karttaki Türkçe karşılıklar (iaşe, hazine, gelenek) okura kolaylık için. Kapitülasyonlarla bağ Genç'in kendi cümlesine dayanır; siyasî 'zaaf mı araç mı' tartışması ekokuma_tartisma'daki kartta.",
+  ic_not:"'Provizyonizm, fiskalizm, gelenekçilik' terimleri Genç'indir; karttaki Türkçe karşılıklar (iaşe, hazine, gelenek) okura kolaylık için. Kapitülasyonlarla bağ Genç'in kendi cümlesine dayanır; siyasî 'zaaf mı araç mı' tartışması ekokuma_tartisma'daki kartta. | K6 kısmî teyit (çift teyit DEĞİL): A. M. Köktaş, Niğde Üniv. İİBF Dergisi 9/2 (2016) s.219+ (1500-1700 İstanbul kadı sicilleri narh) tam metin okundu: provizyon ilkesi gereği ithalat desteklenmiş, ihracat engellenmiş/yasaklanmış, Avrupa merkantilizminin tersi — kartın birinci ilke ve fark kısmıyla uyuşur. FARK: Köktaş kavramı Genç'ten alır (bağımsız çerçeve değil); fiskalizm, hazine feda edilmesi, gelenek/kadim, 1580-1780 bütçe iddiası bağımsız okunmadı.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 { id:"iktisat-devletin-gelirleri-butce",
@@ -66,7 +66,7 @@ window.EKOKUMA_IKTISAT = [
   olay:["1432-06-01|Tımar sisteminin","1858-06-06|Arazi Kanunnâmesi"],
   kaynak:"TDV: osmanlilar §E İktisadî ve Ticarî Yapı (Mehmet Genç; Barkan'a atıfla) · TDV: avrupa §III Tarih (Kemal Beydilli)",
   zincir:["timar-avrupa-feodalizm-farki"],
-  ic_not:"kesinlik 'tartismali': serflik benzetmesi literatürde tartışılan bir konudur; kart Genç-Barkan görüşünü aktarır, karşı görüşü okumadım (yazılmadı). 1858 Arazi Kanunnâmesi bağı Genç'in 'toprak üzerindeki kontrol hariç' cümlesine dayanır; kanunnâmenin içeriği bu kartta anlatılmadı (TDV arazi-kanunnamesi okunmadı).",
+  ic_not:"kesinlik 'tartismali': serflik benzetmesi literatürde tartışılan bir konudur; kart Genç-Barkan görüşünü aktarır, karşı görüşü okumadım (yazılmadı). 1858 Arazi Kanunnâmesi bağı Genç'in 'toprak üzerindeki kontrol hariç' cümlesine dayanır; kanunnâmenin içeriği bu kartta anlatılmadı (TDV arazi-kanunnamesi okunmadı). | K6 kısmî teyit (çift teyit DEĞİL): Ö. L. Barkan, Türkiye'de Servaj Var mıydı?, Belleten (belleten.gov.tr tam metin PDF, ~s.237-247) tam metin okundu: kul/ortakçı payı 1530'da Rumeli %2, Anadolu %0,5; çiftbozan/levendlik akçesi tazminatı ve kaçak reayanın on yıl içinde geri getirilmesi kartla uyuşur. FARK: Barkan «bir nevi toprağa bağlılık» notu düşer; 60-150 dönüm, üç yıl boş bırakma, satış yasağı, 7-10 kat çiftbozan Barkan'da okunmadı; Barkan Genç'in kendi dayanağıdır, TDV okunamadı (403).",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 { id:"iktisat-esnaf-burjuvazi-neden-yok",
@@ -89,7 +89,7 @@ window.EKOKUMA_IKTISAT = [
   kesinlik:"tartismali",
   olay:["1425-01-01|Şeyhülislamlık makamının","1634-01-08|şeyhülislâm idamı"],
   kaynak:"TDV: avrupa §III Tarih (Kemal Beydilli) · TDV: avrupa §II Din (Kürşat Demirci) · TDV: ilmiye (Mehmet İpşirli)",
-  ic_not:"kesinlik 'tartismali': kilise-ilmiye karşılaştırmasını TDV tek bir maddede yapmaz; kart üç TDV bölümünü yan yana koyar. Âlî ve Selânikî'nin şikâyeti TDV ilmiye'de 'XVI. yüzyıl sonları' bağlamında anılır. 1634 Ahîzâde idamı bağı, 'idam çok nâdir' hükmünün istisnasını göstermek için. Kronolojide 1075-77 aforoz ve 1773 Cizvit maddesi yok.",
+  ic_not:"kesinlik 'tartismali': kilise-ilmiye karşılaştırmasını TDV tek bir maddede yapmaz; kart üç TDV bölümünü yan yana koyar. Âlî ve Selânikî'nin şikâyeti TDV ilmiye'de 'XVI. yüzyıl sonları' bağlamında anılır. 1634 Ahîzâde idamı bağı, 'idam çok nâdir' hükmünün istisnasını göstermek için. Kronolojide 1075-77 aforoz ve 1773 Cizvit maddesi yok. | K6 kısmî teyit (çift teyit DEĞİL): Kars, MECMUA 10 (2020) s.347-368 tam metin s.1-2 — ilmiyeye vergi muafiyeti, büyük çoğunlukla idam muafiyeti, usulsüzlükte genellikle azil ve sürgün (TDV ilmiye İpşirli ile uyumlu). Avrupa yarısı (VII. Gregorius-IV. Heinrich aforozu 1075-77, Demirci/Beydilli) için bağımsız kaynak okunmadı; atama zinciri (şeyhülislam teklifi, arz, hatt-ı hümâyun) ve ayrıcalık genişliği sınanmadı.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 { id:"iktisat-sanayi-devrimi-yatirim-cozulmesi",
@@ -101,7 +101,7 @@ window.EKOKUMA_IKTISAT = [
   olay:["1775-06-01|Esham","1838-08-16|Balta Limanı"],
   kaynak:"TDV: osmanlilar §E İktisadî ve Ticarî Yapı (Mehmet Genç) · TDV: avrupa §III Tarih (Kemal Beydilli)",
   zincir:["feshane-osmanli-sanayilesme-girisimi"],
-  ic_not:"Balta Limanı'nın tekelleri kaldırdığı bilgisi ekokuma_ekonomi'deki TDV baltalimani-muahedesi okumasına dayanır (o kart: 'tekel kaldırma'). Sanayi devriminin icatları ekokuma_dunya'da; burada tekrarlanmadı. Kronolojide yed-i vâhid (1826) maddesi yok.",
+  ic_not:"Balta Limanı'nın tekelleri kaldırdığı bilgisi ekokuma_ekonomi'deki TDV baltalimani-muahedesi okumasına dayanır (o kart: 'tekel kaldırma'). Sanayi devriminin icatları ekokuma_dunya'da; burada tekrarlanmadı. Kronolojide yed-i vâhid (1826) maddesi yok. | K6 kısmî teyit (çift teyit DEĞİL): E. Arslantaş, Confiscation by the Ruler (LSE doktora tezi 2018, açık erişim PDF, tam metin) müsadere sayısının 1770'lerden sonra arttığını, 1768-74 savaşı sonrası maliye bozulmasıyla çakıştığını, esham'ın 1774'te çıktığını yazar; N. A. Günay, Belleten 76/277 (2012) s.793-816 aynı artışı 1770 sonrası olarak aktarır. FARK: esham 1774 (kartın olay günü 1775); «yatırım çözülmesi», zorunlu borç/esham karşılığı ve yetmiş yıl iddiası okunmadı; Beydilli'nin sanayi devrimi kısmı doğrulanmadı.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 { id:"iktisat-aydinlanma-osmanliya-etkisi",
