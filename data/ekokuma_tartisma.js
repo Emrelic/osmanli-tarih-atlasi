@@ -90,7 +90,7 @@ window.EKOKUMA_TARTISMA = [
   kesinlik:"tartismali",
   zincir:[],
   olay:["1577-01-01|Rasathane","1580-01-22"],
-  kaynak:"TDV: takiyyuddin-er-rasid" },
+  kaynak:"TDV: takiyyuddin-er-rasid" , "ic_not": "16.12 TEYİT2 [celiski]: Yikim 22 Ocak 1580 (kartla ayni gun), gerekce \"siyasi nedenler ve Takiyyuddin in yanlis astrolojik kehanetleri\"; BEA kurulus fermanini 1579 basina koyar, kartin 1577 kurulus tarihiyle ayrisiyor; Kadizade fetvasi bu kaynakta yok. Ikinci kaynak okunmadi. [k1: McGill RASI, Biographical Encyclopedia of Astronomers \"Taqi al-Din\" https://islamsci.mcgill.ca/RASI/BEA/Taqi_al-Din_BEA.htm]"},
 
 { id:"ingiltere-kapitulasyon-1580-tartisma", baslik:"İngiltere'ye verilen kapitülasyon (1580) — jest mi, hesap mı?", tur:"tartisma",
   kisa:"İngiltere'ye verilen bu imtiyaz bir hoşgörü jesti miydi, yoksa hesaplı bir dış politika hamlesi mi?",
@@ -101,7 +101,7 @@ window.EKOKUMA_TARTISMA = [
   kesinlik:"tartismali",
   zincir:[],
   olay:["1580-01-01|İngiltere"],
-  kaynak:"TDV: ingiltere · imtiyazat · ahidname" },
+  kaynak:"TDV: ingiltere · imtiyazat · ahidname" , "ic_not": "16.12 TEYİT2 [tek]: \"unilateral gesture\": Murad III Ingilizleri Fransizlarla esit saydi (1580); kartin 1580 yili uyumlu; Ingiliz tarafinin stratejik ihtiyaci (1578 Iran savasi, Ispanya) hesap okumasini destekler. Levant Company 1581 sayfada yok. [k1: encyclopedia.com \"Capitulations, Middle East\" https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/capitulations-middle-east]"},
 
 // ══ PAKET-A2 (13 Eylül 2026) · paket 0032 H-0014 — OTRANTO ════════════════
 // Emre: "Otranto tahliyesi maddesine ek okuma, merak gibi butonları
@@ -156,7 +156,7 @@ window.EKOKUMA_TARTISMA = [
   kesinlik:"tartismali",
   zincir:[],
   olay:["1768-10-08|Rusya'ya savaş ilanı","1772-08-05|Birinci Paylaşım","1793-01-23|İkinci Paylaşım","1795-10-24|Üçüncü Paylaşım"],
-  kaynak:"TDV: polonya · TDV: prusya · Hugo Lane, J. Lukowski'nin 'The Partitions of Poland 1772, 1793, 1795' (Longman 1999) kitabı hakkında eleştiri, H-Net HABSBURG, Ağustos 1999 — http://www.h-net.org/reviews/showrev.php?id=3315" },
+  kaynak:"TDV: polonya · TDV: prusya · Hugo Lane, J. Lukowski'nin 'The Partitions of Poland 1772, 1793, 1795' (Longman 1999) kitabı hakkında eleştiri, H-Net HABSBURG, Ağustos 1999 — http://www.h-net.org/reviews/showrev.php?id=3315" , "ic_not": "16.12 TEYİT2 [tek]: 3 Ocak 1795 ucuncu paylasim ve Poniatowski nin \"bir ay sonra\" tahttan cekilmesi yil/ay uyumlu; 25 Kasim 1795 gunu sayfada yok; 1768 Bar ve 1772 gunu teyitsiz. [k1: encyclopedia.com \"Partitions of Poland\" https://www.encyclopedia.com/history/modern-europe/polish-history/partitions-poland]"},
 
 { id:"tartisma-murad-giray-1683-viyana", tur:"tartisma",
   baslik:"1683'te Kırım hanı ihanet mi etti?",
@@ -169,7 +169,7 @@ window.EKOKUMA_TARTISMA = [
   kesinlik:"tartismali",
   zincir:[],
   olay:["1683-09-12|Viyana","1683-12-25|Kara Mustafa"],
-  kaynak:"TDV: merzifonlu-kara-mustafa-pasa · TDV: kirim · Cihan Yalvar, 'Suçlamaların Gölgesinde Bir Kırım Hanı: Murad Giray Han', Yeditepe Üniversitesi Tarih Bölümü Araştırma Dergisi 3/6 (2019), s. 1-18 · Nurettin Gemici, 'Evliya Çelebi'ye Göre II. Viyana Muhasarasında Kırım Hanı'nın Yanlış Tutumunun Sebepleri', Türkiyat Mecmuası 26/1 (2016), s. 131-146, doi:10.18345/tm.45308" },
+  kaynak:"TDV: merzifonlu-kara-mustafa-pasa · TDV: kirim · Cihan Yalvar, 'Suçlamaların Gölgesinde Bir Kırım Hanı: Murad Giray Han', Yeditepe Üniversitesi Tarih Bölümü Araştırma Dergisi 3/6 (2019), s. 1-18 · Nurettin Gemici, 'Evliya Çelebi'ye Göre II. Viyana Muhasarasında Kırım Hanı'nın Yanlış Tutumunun Sebepleri', Türkiyat Mecmuası 26/1 (2016), s. 131-146, doi:10.18345/tm.45308" , "ic_not": "16.12 TEYİT2 [okunmadi]: Ikinci bagimsiz kaynak sayfasi acilip okunamadi (sure/butce); teyitsiz."},
 
 { id:"tartisma-sahin-giray-hain-mi", tur:"tartisma",
   baslik:"Şahin Giray bir hain miydi, yoksa kandırılmış bir reformcu mu?",
@@ -210,7 +210,7 @@ window.EKOKUMA_TARTISMA = [
   kesinlik:"tartismali",
   zincir:[],
   olay:["1770-07-06|Çeşme","1770-08-01|Kartal","1772-10-01|Topçu","1774-07-21|Küçük Kaynarca"],
-  kaynak:"Gábor Ágoston, 'Military Transformation in the Ottoman Empire and Russia, 1500-1800', Kritika: Explorations in Russian and Eurasian History 12/2 (2011), s. 281-319 · Bora Efe, 'Osmanlı Tarihinde Bir Felaket: Kartal Sahrası (Kagul) Muharebesi', Uluslararası Doğu Avrupa Araştırmaları Dergisi 6/1 (2024), s. 117-156 · TDV: mustafa-iii · ordu" },
+  kaynak:"Gábor Ágoston, 'Military Transformation in the Ottoman Empire and Russia, 1500-1800', Kritika: Explorations in Russian and Eurasian History 12/2 (2011), s. 281-319 · Bora Efe, 'Osmanlı Tarihinde Bir Felaket: Kartal Sahrası (Kagul) Muharebesi', Uluslararası Doğu Avrupa Araştırmaları Dergisi 6/1 (2024), s. 117-156 · TDV: mustafa-iii · ordu" , "ic_not": "16.12 TEYİT2 [okunmadi]: Ikinci bagimsiz kaynak sayfasi acilip okunamadi (sure/butce); teyitsiz."},
 
 { id:"tartisma-lehistan-ikinci-paylasim-1793", tur:"tartisma",
   baslik:"Lehistan'ın ikinci paylaşımı: reform mu felaketi getirdi, yoksa felaket zaten planlanmış mıydı?",
@@ -223,7 +223,7 @@ window.EKOKUMA_TARTISMA = [
   kesinlik:"tartismali",
   zincir:[],
   olay:["1790-01-31|Prusya","1791-05-03|Anayasa","1793-01-23|İkinci"],
-  kaynak:"TDV: polonya · TDV: prusya · Hugo Lane, J. Lukowski'nin 'The Partitions of Poland 1772, 1793, 1795' (Longman 1999) kitabı hakkında eleştiri, H-Net HABSBURG, Ağustos 1999 — http://www.h-net.org/reviews/showrev.php?id=3315" },
+  kaynak:"TDV: polonya · TDV: prusya · Hugo Lane, J. Lukowski'nin 'The Partitions of Poland 1772, 1793, 1795' (Longman 1999) kitabı hakkında eleştiri, H-Net HABSBURG, Ağustos 1999 — http://www.h-net.org/reviews/showrev.php?id=3315" , "ic_not": "16.12 TEYİT2 [celiski]: Anayasa 3 Mayis 1791 (iki sayfada uyumlu, ama ikinci sayfa 1793 tarihi vermez); Partitions maddesi ikinci paylasim antlasmasini 4 Ocak 1793 verir, kartin sonuc tarihi 1793-01-23: gun ayrisiyor. Yil 1793 teyitli. [k1: encyclopedia.com \"Partitions of Poland\" https://www.encyclopedia.com/history/modern-europe/polish-history/partitions-poland] [k2: encyclopedia.com \"3 May Constitution\" https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/3-may-constitution]"},
 
 { id:"tartisma-kacar-sonrasi-iran-pehlevi", tur:"tartisma",
   baslik:"Kaçarlardan sonra İran'ı niçin bir Türk hanedanı yönetmedi?",
