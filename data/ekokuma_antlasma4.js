@@ -741,7 +741,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1809-01-05|Sultâniyye"],
   kaynak:"TDV: canakkale (5 Ocak 1809, Adair ve Vâhid Efendi, savaş gemilerinin geçişi, antlaşmanın adı) · TDV: mahmud-ii--osmanli (9 Ocak 1809 Kal'a-i Sultâniyye Antlaşması'yla İngiltere savaşının sonu, Bükreş 1812) · TDV: ingiltere (1806-1807 olayları, Şubat 1807, İskenderiye çıkarması) · TDV: selim-iii (1806 savaş durumu)",
-  ic_not:"OKUR METNİNDEN TAŞINDI: Ticarî imtiyazlara dair maddeler ve hükümlerin metni TDV'de okunmadı.. 🔴 GÜN FARKI, TDV içinde: canakkale '5 Ocak 1809', mahmud-ii--osmanli '9 Ocak 1809'. Madde t:1809-01-05; kartın `sonuc.t` bilerek ay hassasiyetinde. Maddenin kisiler alanı Osmanlı imzacısını 'Mustafa Reşid' diye veriyor; TDV canakkale 'Vâhid Efendi' diyor — madde dosyası bende değil, bildirildi." },
+  ic_not:"OKUR METNİNDEN TAŞINDI: Ticarî imtiyazlara dair maddeler ve hükümlerin metni TDV'de okunmadı.. 🔴 GÜN FARKI, TDV içinde: canakkale '5 Ocak 1809', mahmud-ii--osmanli '9 Ocak 1809'. Madde t:1809-01-05; kartın `sonuc.t` bilerek ay hassasiyetinde. Maddenin kisiler alanı Osmanlı imzacısını 'Mustafa Reşid' diye veriyor; TDV canakkale 'Vâhid Efendi' diyor — madde dosyası bende değil, bildirildi. ÇİFT TEYİT (UMIT 16.12.2026, antlaşmanın 5 Ocak 1809'da İngiltere ile Kal'a-i Sultâniyye (Çanakkale) adıyla imzalanması ve boğazların barışta yabancı savaş gemilerine kapalılık maddesi): TDV canakkale + Şener 2014 (Tarih Okulu Dergisi 7/XVII, s.474). İmzacı adları (Adair, Vâhid Efendi) bu kaynakta okunmadı." },
 
 // ── 1826 AKKİRMAN ANTLAŞMASI ───────────────────────────────────────────────
 { id:"antlasma4-akkirman-1826", tur:"sebep-sonuc",
@@ -760,7 +760,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1826-10-07|Akkirman"],
   kaynak:"TDV: akkirman (1812, 1820'ler sürtüşmesi, imzacılar, Sırp muhtariyeti ve Rus nüfuzu, 7 Ekim 1826) · TDV: mahmud-ii--osmanli (15 Haziran 1826, Akkirman'ın Rusya'ya kazandırdıkları, sonraki savaş) · TDV: sirbistan (hakların genişletilmesi garantisi, 1829, 17 Ekim 1830)",
-  ic_not:"OKUR METNİNDEN TAŞINDI: Eflak-Boğdan ve öteki maddeler TDV'de okunmadı.. TDV akkirman Rus imzacıyı 'A. I. Ripob' diye yazıyor; madde 'Ribeaupierre'. Aynı kişi olduğu kabul edildi (yazım farkı), ayrıca doğrulanmadı." },
+  ic_not:"OKUR METNİNDEN TAŞINDI: Eflak-Boğdan ve öteki maddeler TDV'de okunmadı.. TDV akkirman Rus imzacıyı 'A. I. Ripob' diye yazıyor; madde 'Ribeaupierre'. Aynı kişi olduğu kabul edildi (yazım farkı), ayrıca doğrulanmadı. ÇİFT TEYİT (UMIT 16.12.2026, Akkerman Antlaşması'nın 7 Ekim 1826'da yapılması ve Eflak-Boğdan ile Sırbistan imtiyazlarının genişletilmesi): TDV akkirman + Turan (1829 Edirne Andlaşması, DergiPark 2152649, s.112). İmzacı adları ve 15 Haziran 1826 yeniçeri olayı bu kaynakta okunmadı." },
 
 // ── 1827 LONDRA ANTLAŞMASI → 1830 LONDRA PROTOKOLÜ ─────────────────────────
 { id:"antlasma4-londra-yunan-1827-1830", tur:"sebep-sonuc",
@@ -931,7 +931,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1913-05-30|Londra Antlaşması"],
   kaynak:"TDV: balkan-savasi (ittifaklar, Bâbıâli'nin gafleti, savaşın seyri, Bâbıâli Baskını, 31 Mart notası, 30 Mayıs 1913 Londra ve hükümleri, II. Balkan Savaşı, Edirne'nin geri alınışı, 16 Aralık 1913 adalar kararı, dönüm noktası) · TDV: edirne (26 Mart ve 21 Temmuz 1913) · TDV: yunanistan (30 Mayıs 1913 Londra)",
-  ic_not:"TDV Silistre'yi Londra hükümleri cümlesinde sayıyor; tarihsel olarak Silistre'nin Romanya'ya bırakılması ayrı bir düzenlemedir (St. Petersburg protokolü) — bu turda OKUNMADI, kart TDV cümlesini parantezle aktardı." },
+  ic_not:"TDV Silistre'yi Londra hükümleri cümlesinde sayıyor; tarihsel olarak Silistre'nin Romanya'ya bırakılması ayrı bir düzenlemedir (St. Petersburg protokolü) — bu turda OKUNMADI, kart TDV cümlesini parantezle aktardı. ÇİFT TEYİT (UMIT 16.12.2026, 30 Mayıs 1913 Londra Antlaşması, Midye-Enez sınırı, Girit'ten feragat ve Ege adalarının büyük devletlere bırakılması): TDV balkan-savasi + İnce, Atatürk Yolu 53 (2013) s. 108 + Bozkurt, Medeniyet Kültürel Araştırmalar Belleteni 5/9 (2025). Karttaki 16 Aralık 1913 adalar kararı ve 21 Temmuz 1913 Edirne günleri bu kaynaklarla uyuşmadı (not)." },
 
 // ── 1913 LONDRA SÖZLEŞMESİ (KATAR) ─────────────────────────────────────────
 { id:"antlasma4-katar-1913", tur:"sebep-sonuc",
@@ -1013,7 +1013,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1914-08-02|ittifak"],
   kaynak:"TDV: enver-pasa (ittifak talebinin kaynağı, Wangenheim'ın reddi, Bethmann-Hollweg, II. Wilhelm'in emri, oldubitti tezinin reddi, savaşa girme meselesi) · TDV: birinci-dunya-savasi (2 Ağustos 1914, seferberlik, tarafsızlık niyeti, Goeben-Breslau, 27 Ekim, 2 Kasım 1914) · TDV: said-halim-pasa (yalıda imza, onaysız saldırı)",
-  ic_not:"OKUR METNİNDEN TAŞINDI: Madde metni TDV'de okunmadı.. TDV enver-pasa şansölyeyi 'Betmann-Hollweg' diye yazıyor; kartta yaygın yazım 'Bethmann-Hollweg' kullanıldı." },
+  ic_not:"OKUR METNİNDEN TAŞINDI: Madde metni TDV'de okunmadı.. TDV enver-pasa şansölyeyi 'Betmann-Hollweg' diye yazıyor; kartta yaygın yazım 'Bethmann-Hollweg' kullanıldı. ÇİFT TEYİT (UMIT 16.12.2026, 2 Ağustos 1914 ittifak antlaşmasının imza günü, Kayzer'in ısrarı, seferberlik ilanı): TDV enver-pasa/birinci-dunya-savasi + Özgüldür, AÜ SBF Dergisi 76/2 (2021) s. 481-484. İmza yeri teyit edilmedi (Özgüldür: Tarabya rezidansı, saat 16.00)." },
 
 // ── 1918 BREST-LİTOVSK ANTLAŞMASI ───────────────────────────────────────────
 { id:"antlasma4-brest-litovsk-1918", tur:"sebep-sonuc",
@@ -1031,7 +1031,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1918-03-03|Brest","1918-04-25|Elviye"],
   kaynak:"TDV: elviye-i-selase (1878 terki ve maddeleri, göç, 3 Mart 1918 iadesi, Ermeni tepkisi, Haziran 1918 plebisiti, Mondros, Kars İslâm Şûrası, 12 Nisan 1919) · TDV: kazim-karabekir (25 Nisan 1918 Kars, 15 Mayıs Gümrü) · TDV: kars (23 Nisan 1918 harekât, 5 Kasım 1918 şûra)",
-  ic_not:"OKUR METNİNDEN TAŞINDI: Antlaşmanın Osmanlı'yı ilgilendiren öteki maddeleri ve halk oylaması hükmünün metni TDV'de okunmadı; TDV oylamanın sonradan 'kararlaştırıldığını' yazıyor.. TDV içinde gün farkları: Kars'ın alınışı kazim-karabekir'de 25 Nisan, kars maddesinde 'ileri harekâta geçerek 23 Nisan'; Kars İslâm Şûrası elviye'de 6 Kasım, kars'ta 5 Kasım 1918. Kartta ikisi de verildi. 1918-05-25 maddesinin günü TDV'de OKUNMADI." },
+  ic_not:"OKUR METNİNDEN TAŞINDI: Antlaşmanın Osmanlı'yı ilgilendiren öteki maddeleri ve halk oylaması hükmünün metni TDV'de okunmadı; TDV oylamanın sonradan 'kararlaştırıldığını' yazıyor.. TDV içinde gün farkları: Kars'ın alınışı kazim-karabekir'de 25 Nisan, kars maddesinde 'ileri harekâta geçerek 23 Nisan'; Kars İslâm Şûrası elviye'de 6 Kasım, kars'ta 5 Kasım 1918. Kartta ikisi de verildi. 1918-05-25 maddesinin günü TDV'de OKUNMADI. ÇİFT TEYİT (UMIT 16.12.2026, 3 Mart 1918 imza ve Ardahan-Kars-Batum'un Rus birliklerinden boşaltılması, birincil metin neşri): TDV elviye-i-selase + Brest-Litovsk antlaşma metni md. IV (Avalon Project, avalon.law.yale.edu/20th_century/brest.asp). Metindeki fiil boşaltmadır, Osmanlı'ya devir ve halk oylaması Türk-Rus ek metinlerinde olup okunmadı; 25 Nisan 1918 Kars'ın alınışı ve Haziran 1918 oylaması teyit edilmedi. Gün düzeyi: yalnız 3 Mart teyit edildi." },
 
 // ── 1919 AMASYA PROTOKOLÜ ──────────────────────────────────────────────────
 { id:"antlasma4-amasya-1919", tur:"sebep-sonuc",
@@ -1090,7 +1090,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1921-03-16|Moskova Antlaşması"],
   kaynak:"TDV: milli-mucadele (Bekir Sâmi Bey'in sözleşmeleri, 16 Mart 1921 dostluk antlaşması ve hükümleri, Kars'a devredilen sorunlar, 23 Mart Yunan taarruzu) · TDV: elviye-i-selase (Moskova ve Kars'la tanınan sınır, Artvin, Sürmeli, Batum-Acara-Çürüksu) · TDV: kars",
-  ic_not:"Sınır maddesi TDV elviye-i-selase'de Moskova ile Kars'a BİRLİKTE atfediliyor; hangi yerin hangi metinde düzenlendiği bu turda ayrılmadı." },
+  ic_not:"Sınır maddesi TDV elviye-i-selase'de Moskova ile Kars'a BİRLİKTE atfediliyor; hangi yerin hangi metinde düzenlendiği bu turda ayrılmadı. ÇİFT TEYİT (UMIT 16.12.2026, 16 Mart 1921 Moskova Antlaşması imzası; Batum Sovyet Gürcistanı’na bırakıldı; sorunların Ekim 1921 Kars Antlaşması’yla tasdiki): TDV milli-mucadele + elviye-i-selase + kars + Sarı, Elviye-i Selâse (TÜBA, DOI 10.53478/TUBA.978-625-8352-71-9.ch04). Kars Antlaşması’nın 13 Ekim 1921 günü ve Kars ile Ardahan’ın hukuki durumu bu kaynakta gün düzeyinde okunmadı; gün düzeyi teyit edilmedi." },
 
 // ── 1921 KARS ANTLAŞMASI ───────────────────────────────────────────────────
 { id:"antlasma4-kars-1921", tur:"sebep-sonuc",
@@ -1130,7 +1130,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1921-10-20|Ankara"],
   kaynak:"TDV: milli-mucadele (Sakarya, 19 Eylül, 20 Ekim 1921 Ankara Antlaşması ve hükümleri, diplomatik zafer değerlendirmesi, Ermenilerin göçü, birliklerin kaydırılması, 23 Ekim esir mübadelesi)",
-  ic_not:"Hatay maddesi (TDV hatay) bir yönlendirme kütüğü döndü (0 karakter), okunmadı. Fransız imzacı Franklin-Bouillon adı TDV'nin okunan parçasında yok; kartta yazılmadı." },
+  ic_not:"Hatay maddesi (TDV hatay) bir yönlendirme kütüğü döndü (0 karakter), okunmadı. Fransız imzacı Franklin-Bouillon adı TDV'nin okunan parçasında yok; kartta yazılmadı. ÇİFT TEYİT (UMIT 16.12.2026, Ankara Antlaşması'nın 20 Ekim 1921 günü, Sakarya sonrası imzası, Kilikya tahliyesi, Suriye sınırı, İskenderun özel rejimi): TDV milli-mucadele + Başarır, Selçuk Türkiyat 57 (2023) ss. 185-213. Fransız imzacı Franklin-Bouillon adı bu kaynakta teyit edildi; Ermeni göçü ve 23 Ekim esir mübadelesi teyit edilmedi." },
 
 // ═══ DALGA-0066 · H-0015 ═════════════════════════════════════════════════
 

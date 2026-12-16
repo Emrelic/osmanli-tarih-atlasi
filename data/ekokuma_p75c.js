@@ -82,7 +82,8 @@ window.EKOKUMA_P75C = [
   bag:"Yemen'in ilk fethi ve tutulamama sebepleri için bkz. 'dunya-yemende-osmanli-hakimiyeti' kartı; Mehmed Ali Paşa'nın Arabistan seferi için bkz. Mısır seferi kartları.",
   kesinlik:"tartismali",
   olay:["1849-01-01|Tihâme"],
-  kaynak:"TDV: yemen (Osmanlı Dönemi bölümü: 1516, 1539, 1635, XIX. yüzyıl, 1871-72 vilâyet, 1911 antlaşması, Mondros ve 1919 teslim, stratejik konum) · TDV: tihame (1849'da geri alınış) · TDV: hudeyde (1849 kuvvet ve kumandası) · TDV'de bulunamadı: Zebîd ve Muhâ'nın 1849'da alınması, Birinci Dünya Savaşı'nda Yemen'in savunulma gerekçesi" },
+  kaynak:"TDV: yemen (Osmanlı Dönemi bölümü: 1516, 1539, 1635, XIX. yüzyıl, 1871-72 vilâyet, 1911 antlaşması, Mondros ve 1919 teslim, stratejik konum) · TDV: tihame (1849'da geri alınış) · TDV: hudeyde (1849 kuvvet ve kumandası) · TDV'de bulunamadı: Zebîd ve Muhâ'nın 1849'da alınması, Birinci Dünya Savaşı'nda Yemen'in savunulma gerekçesi",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, 1849 Tevfik Paşa-Hudeyde 3000 kişilik kuvvet, 1871-72 Ahmed Muhtar Paşa, San'a merkezli Yemen vilayeti, 7. Ordu, Asir-Taiz-Hudeyde sancakları): TDV yemen/tihame/hudeyde + Akalın-Şimşek, ÇTTAD 17/34 (2017) s.5-42. Gün düzeyi: yalnız 19 Nisan 1849 Hudeyde; 1911 antlaşması, 1919 teslim ve Zebîd-Muhâ teyit edilmedi." },
 
 // ═══ H-0041 — 1848 ihtilâlleri ═════════════════════════════════════════════
 

@@ -209,7 +209,7 @@ window.EKOKUMA_DEVJAPONYA01 = [
     "■ SONRASI\n" +
     "1870'lerin başında Tokyo ile Yokohama arasında ilk demiryolu açıldı. Gerçek dumanlar çıkaran trenler yeni Japonya'nın ressamlarının en sevdiği konulardan biri oldu. Telgraf telleri de aynı yıllarda görünmeye başladı. Hediye trenin bu hattı \"doğurduğunu\" söylemek abartı olur. Yine de iki sahne yan yana konunca, ülkenin yirmi yılda kat ettiği yol görülüyor.",
   kaynak:"John W. Dower, \"Black Ships & Samurai\", MIT Visualizing Cultures, \"Gifts\" bölümü — https://visualizingcultures.mit.edu/black_ships_and_samurai/bss_essay07.html ; aynı yazar, \"Throwing Off Asia\", \"Civilization & Enlightenment\" — https://visualizingcultures.mit.edu/throwing_off_asia_01/toa_essay02.html",
-  ic_not:"Tam metin okundu (bss_essay07, toa_essay02). 'Beş kilometre' = 3 mil çevirisi." },
+  ic_not:"Tam metin okundu (bss_essay07, toa_essay02). 'Beş kilometre' = 3 mil çevirisi. ÇİFT TEYİT (UMIT 16.12.2026, 13 Mart 1854 hediyelerin teslimi, telgraf cihazları, küçük lokomotif ve vagon, Audubon, viski ve patates): Dower MIT Visualizing Cultures + Perry Narrative 1856 cilt I (birincil metin neşri, hediye listesi ve teslim bölümü). Gün düzeyi teyit edilmedi: 370 yarda ray, 3 mil tel, çeyrek ölçek, 1872 demiryolu ve Dower yorumları okunmadı." },
 
 // ── 11 · Meiji sloganı ─────────────────────────────────────────────────────
 { id:"japonya-sebep-barbarlari-kov", tur:"sebep-sonuc",
@@ -245,7 +245,7 @@ window.EKOKUMA_DEVJAPONYA01 = [
     "■ TARİHÇİ NE DİYOR\n" +
     "Dower bu süreci imparatorun \"yeniden icadı\" olarak anlatır. Kurum yeni değildir. Yeni olan, onun modern ulusçuluğun merkezine yerleştirilmesi ve gelenek ile yeniliğin aynı yüzde birleştirilmesidir.",
   kaynak:"John W. Dower, \"Throwing Off Asia\", MIT Visualizing Cultures, \"Civilization & Enlightenment\" ve \"Wealth & Power\" bölümleri — https://visualizingcultures.mit.edu/throwing_off_asia_01/toa_essay02.html ; https://visualizingcultures.mit.edu/throwing_off_asia_01/toa_essay03.html",
-  ic_not:"Tam metin okundu. Dower anayasa için 'adoption … in 1890' der (yürürlük); kronolojideki ilan günü 1889-02-11. Kartta yıl yazılmadı. Dower'ın 'sacred and inviolable' ve soy ifadeleri özetle verildi." },
+  ic_not:"Tam metin okundu. Dower anayasa için 'adoption … in 1890' der (yürürlük); kronolojideki ilan günü 1889-02-11. Kartta yıl yazılmadı. Dower'ın 'sacred and inviolable' ve soy ifadeleri özetle verildi. ÇİFT TEYİT (UMIT 16.12.2026, Anayasa'nın 11 Şubat 1889 ilanı, Madde 1 soy sürekliliği, Madde 3 kutsal ve dokunulmaz, seçimle gelen meclis): Dower, MIT Visualizing Cultures + Japonya Ulusal Diet Kütüphanesi Meiji Anayasası metni (ndl.go.jp/constitution/e/etc/c02.html). Dower'ın yorumu (imparatorun yeniden icadı), 1882 Asker Fermanı, Yasukuni, baskılardaki üniforma imgesi ve Alman danışmanların itirazı ikinci kaynakta teyit edilmedi." },
 
 // ── 13 · Savaş baskıları ───────────────────────────────────────────────────
 { id:"japonya-savas-baski-muhabirleri", tur:"savas-hikayesi",

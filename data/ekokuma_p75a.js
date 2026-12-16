@@ -67,7 +67,8 @@ window.EKOKUMA_P75A = [
     +"Bütün erkek nüfusun yazılıp her üç ayda bir vukuat defterlerinin İstanbul'a gönderilmesi kararlaştırıldı; sancaklara nüfus nâzırları, kazalara nüfus memurları, nahiyelere mukayyidler atandıysa da istenen sonuç alınamadı. Taşra teşkilâtı sonra önce Tahrîr-i Emlâk, kısa süre sonra Ahz-ı Asker idarelerine bağlanarak asıl işlevini yitirdi. TDV, Osmanlı Devleti'nin “ilk defa genel ve güvenilir” nüfus bilgisine ancak 1881'de kurulan Sicill-i Nüfûs İdaresi ile sahip olduğunu söyler.",
   kesinlik:"kesin",
   olay:["1830-12-01|nüfus"],
-  kaynak:"TDV: nufus (Nebi Bozkurt; Osmanlı Dönemi bölümü Yunus Koç) · ceride-nezareti (Cevdet Küçük) · Mehmet Başaran, “1830–1842 Yılları Arasında Nüfus Defterleri Kapsamında Ödemiş ve Köyleri”, Adnan Menderes Üniversitesi Sosyal Bilimler Enstitüsü Dergisi 4/3, s. 307-321 (Karal 1943 ve Aydın 1990'a atıfla; dergipark.org.tr makale 392896)" },
+  kaynak:"TDV: nufus (Nebi Bozkurt; Osmanlı Dönemi bölümü Yunus Koç) · ceride-nezareti (Cevdet Küçük) · Mehmet Başaran, “1830–1842 Yılları Arasında Nüfus Defterleri Kapsamında Ödemiş ve Köyleri”, Adnan Menderes Üniversitesi Sosyal Bilimler Enstitüsü Dergisi 4/3, s. 307-321 (Karal 1943 ve Aydın 1990'a atıfla; dergipark.org.tr makale 392896)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, ilk genel nüfus sayımının 1830'da başlayıp 1831'de tamamlanması, yalnız erkeklerin sayılması ve askerî amaç): TDV nufus + Başaran (ADÜ SBE Dergisi 4/3) + Doğan 2014 (Mediterranean Journal of Humanities IV/2, s.71-88). Gün düzeyi teyit edilmedi (kartın 1830-12-01 günü kaynaklarda yok); rakam tabloları bağımsız doğrulanmadı." },
 
 // ── H-0008 · Takvîm-i Vekāyi — resmî gazete ─────────────────────────────────
 { id:"teknik-takvim-i-vekayi-resmi-gazete", baslik:"Takvîm-i Vekāyi — ilk resmî gazete (1831)", tur:"teknik-bilimsel",
@@ -86,7 +87,8 @@ window.EKOKUMA_P75A = [
     +"İlk dönem 16 Mart 1878'de 2119. sayıyla sona erdi (TDV bunu Rus savaşı ve toprak kayıplarıyla ilişkilendirir); ikinci dönem 26 Mart 1891'den 16 Mayıs 1892'ye sürdü; üçüncü dönem 28 Eylül 1908'den İstanbul hükümetinin sona erdiği 4 Kasım 1922'ye kadar 4608 sayı yayımladı. TDV gazetenin hedefine tamamen ulaşmakta yeterli bulunmadığını söyler; Cumhuriyet döneminde Cerîde-i Resmiyye / Resmî Gazete adıyla bir bakıma devamlılık gösterdi.",
   kesinlik:"kesin",
   olay:["1831-11-01|Takvîm"],
-  kaynak:"TDV: takvim-i-vekayi (Nesimi Yazıcı) · vakanuvis (Bekir Kütükoğlu) · dellal (Yusuf Halaçoğlu) · ulak (Yusuf Halaçoğlu) · kahvehane (Ahmet Yaşar)" },
+  kaynak:"TDV: takvim-i-vekayi (Nesimi Yazıcı) · vakanuvis (Bekir Kütükoğlu) · dellal (Yusuf Halaçoğlu) · ulak (Yusuf Halaçoğlu) · kahvehane (Ahmet Yaşar)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, Takvîm-i Vekāyi ilk sayısı 25 Cemâziyelevvel 1247 / 1 Kasım 1831): TDV takvim-i-vekayi (N. Yazıcı) + A. Tekin, Trakya Üniv. Sosyal Bilimler Dergisi 13/1 (2011) s.209-221 dipnot 5 (Takvim-i Vekayi nr.1 s.1) + Keskenler ve Keskenler (Atatürk Üniv.). Bir DergiPark editörlük yazısı (Takvim-i Vekayi'ye Armağan) 11 Kasım 1831 yazar; çoğunluk ve birincil dipnot 1 Kasım." },
 
 // ── H-0009 · Gazetecilik ve ilk Osmanlı gazeteleri ─────────────────────────
 { id:"teknik-gazetecilik-dogusu-ilk-osmanli-gazeteleri", baslik:"Gazetecilik nasıl doğdu? İlk Osmanlı gazeteleri", tur:"teknik-bilimsel",
@@ -204,7 +206,8 @@ window.EKOKUMA_P75A = [
     +"Çin ve Fransa örneklerinde kaynaklar aşırı basımın değer kaybına yol açtığını yazıyor; Osmanlı kāimesinde de TDV 1861 ve 1877 düşüşlerini anlatıyor. Bu üç durumu birbirine bağlayan bir çıkarım — karşılıksız ve gizlice artırılan basım güveni bitirir — sayfanın yorumlamasıdır; okunan kaynakların hiçbiri bu karşılaştırmayı Osmanlı için yapmıyor.",
   kesinlik:"kesin",
   olay:["1840-01-01|kâime"],
-  kaynak:"TDV: kaime (Ali Akyıldız) · esham (Mehmet Genç) · Richard von Glahn, “The Rise and Demise of Paper Money in Imperial China”, Hoover Institution (hoover.org/research/rise-and-demise-paper-money-imperial-china) · NBB Museum (Belçika Ulusal Bankası): “The first notes from a European bank, a Swedish product” (museum.nbb.be) · Bank of England: About > History (bankofengland.co.uk/about/history) · New York Fed Liberty Street Economics, “Crisis Chronicles: The Collapse of the French Assignat…” (2014)" },
+  kaynak:"TDV: kaime (Ali Akyıldız) · esham (Mehmet Genç) · Richard von Glahn, “The Rise and Demise of Paper Money in Imperial China”, Hoover Institution (hoover.org/research/rise-and-demise-paper-money-imperial-china) · NBB Museum (Belçika Ulusal Bankası): “The first notes from a European bank, a Swedish product” (museum.nbb.be) · Bank of England: About > History (bankofengland.co.uk/about/history) · New York Fed Liberty Street Economics, “Crisis Chronicles: The Collapse of the French Assignat…” (2014)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, 1840'ta el yazması kâime, 8 yıl tedavül, %12,5 faiz, 32 bin kese): TDV kaime (Akyıldız) + Açıkgöz, ZKÜ Sosyal Bilimler Dergisi 6/12 (2010), s. 371-392. Gün/ay düzeyi teyit edilmedi (Açıkgöz Ağustos 1840 der; kart muhtemelen Haziran 1840)." },
 
 // ── H-0043a · Şirket-i Hayriyye öncesi Boğaz ve Haliç ulaşımı ────────────────
 { id:"teknik-bogaz-ulasimi-sirket-i-hayriyye-oncesi", baslik:"Boğaz'da ulaşım ve Şirket-i Hayriyye", tur:"teknik-bilimsel",

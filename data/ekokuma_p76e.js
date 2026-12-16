@@ -106,7 +106,8 @@ window.EKOKUMA_P76E = [
     +"Bu usulün bedeli yalnız para değildi. 1878'den sonra Rumeli hattının önemli bir kesimi artık Osmanlı toprağında değildi; 1909'da devlet, Doğu Rumeli'deki hatları 42 milyon franklık bir tazminat karşılığında Bulgarlara bıraktı. Yani devlet, kaybettiği toprakta kendi yaptırdığı hattın bedelini ikinci kez ödedi.",
   kesinlik:"kesin",
   olay:["1888-09-24|Haydarpaşa-Ankara demiryolu"],
-  kaynak:"TDV: rumeli-demiryolu (gövde okundu — 17 Nisan 1869 mukavelesi, güzergâh, 28 milyon frank/yıl taahhüdü, 4 Ocak 1871 · 17 Haziran 1873 · 1875 · 12 Ağustos 1888 tarihleri, toplam yük ve Hirsch'in kazancı, 1909'da 42 milyon franklık tazminat) · TDV: bagdat-demiryolu (24 Eylül 1888 imtiyazı, 4 Ekim 1888 sözleşmesi, 15.000 frank/km garantisi, 4 Mart 1889 şirket kuruluşu). NOT: müstakil bir `demiryolu` maddesi bulunamadı; bilgi iki hattın kendi maddelerinden derlendi." },
+  kaynak:"TDV: rumeli-demiryolu (gövde okundu — 17 Nisan 1869 mukavelesi, güzergâh, 28 milyon frank/yıl taahhüdü, 4 Ocak 1871 · 17 Haziran 1873 · 1875 · 12 Ağustos 1888 tarihleri, toplam yük ve Hirsch'in kazancı, 1909'da 42 milyon franklık tazminat) · TDV: bagdat-demiryolu (24 Eylül 1888 imtiyazı, 4 Ekim 1888 sözleşmesi, 15.000 frank/km garantisi, 4 Mart 1889 şirket kuruluşu). NOT: müstakil bir `demiryolu` maddesi bulunamadı; bilgi iki hattın kendi maddelerinden derlendi.",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, Anadolu hattı 4 Ekim 1888 sözleşmesi ve kilometre garantisi usulü): TDV rumeli-demiryolu + bagdat-demiryolu + Ayla Efe, Almanya'ya Verilen İkinci Demiryolu İmtiyazı: Hububat Hattı (DergiPark). Rumeli hattı (17 Nisan 1869, 28 milyon frank, 1871-1888 açılışları, 1909 tazminatı), 24 Eylül 1888 imtiyaz günü ve 15.000 frank/km rakamı bu kaynakta teyit edilmedi; gün düzeyi teyit edilmedi." },
 
 // ── Alman imtiyazının anlamı ────────────────────────────────────────────────
 { id:"sebep-sonuc-alman-imtiyazi-1888", baslik:"Haydarpaşa-Ankara imtiyazı (1888) — Alman ittifakına giden yol", tur:"sebep-sonuc",
@@ -127,7 +128,8 @@ window.EKOKUMA_P76E = [
     +"İstanbul-Bağdat bağlantısı ancak Ekim 1918'de tamamlanabildi; hat 10 Ocak 1928'de Türkiye Cumhuriyeti tarafından satın alınarak devletleştirildi.",
   kesinlik:"kesin",
   olay:["1888-09-24|Haydarpaşa-Ankara demiryolu"],
-  kaynak:"TDV: bagdat-demiryolu (gövde okundu — 24 Eylül 1888 imtiyazı ve Alfred von Kaulla, 4 Ekim 1888 sözleşmesi, 15.000 frank/km, 4 Mart 1889 şirket, 1899-1903 uzatma takvimi, 275.000 franklık tahviller, 99 yıllık imtiyaz, Ekim 1918 bağlantı, 10 Ocak 1928 devletleştirme) · TDV: almanya (Osmanlı'nın Almanya'yı tercih sebebi, Moltke 1835-1839, von der Goltz ve Krupp-Mauser alımları, Deutsche Bank'ın 1888 imtiyazı) · TDV: hicaz-demiryolu (bağış finansmanı ve üçte bir/üçte iki oranı)" },
+  kaynak:"TDV: bagdat-demiryolu (gövde okundu — 24 Eylül 1888 imtiyazı ve Alfred von Kaulla, 4 Ekim 1888 sözleşmesi, 15.000 frank/km, 4 Mart 1889 şirket, 1899-1903 uzatma takvimi, 275.000 franklık tahviller, 99 yıllık imtiyaz, Ekim 1918 bağlantı, 10 Ocak 1928 devletleştirme) · TDV: almanya (Osmanlı'nın Almanya'yı tercih sebebi, Moltke 1835-1839, von der Goltz ve Krupp-Mauser alımları, Deutsche Bank'ın 1888 imtiyazı) · TDV: hicaz-demiryolu (bağış finansmanı ve üçte bir/üçte iki oranı)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, Haydarpaşa-Ankara imtiyaz sözleşmesi 4 Ekim 1888 Deutsche Bank ile imza, Haydarpaşa-İzmit hattının devri ve Ankara uzatma hakkı, Alfred von Kaulla'nın imtiyazı alması): TDV Bağdat Demiryolu, Almanya + Ayla Efe, Almanya'ya Verilen İkinci Demiryolu İmtiyazı: Hububat Hattı, DergiPark makale dosyası 114107, s. 96-100. Gün düzeyi 24 Eylül 1888 irade tarihi, 15.000 frank/km garanti ve 4 Mart 1889 şirket kuruluşu teyit edilmedi." },
 
 // ── İttihâd-ı Osmânî ────────────────────────────────────────────────────────
 { id:"sebep-sonuc-ittihadi-osmani-1889", baslik:"İttihâd-ı Osmânî Cemiyeti (1889) — tıbbiyeli dört öğrenci", tur:"sebep-sonuc",
@@ -271,7 +273,8 @@ window.EKOKUMA_P76E = [
     +"Yani Mürzsteg, Makedonya'yı kurtarmadı; Makedonya'yı kaybetmemek için ayaklanan bir subay kuşağı yarattı.",
   kesinlik:"kesin",
   olay:["1903-10-02|Mürzsteg"],
-  kaynak:"TDV: makedonya (gövde okundu — Ayastefanos'un Büyük Bulgaristan'ı ve Berlin Antlaşması'nın düzeltmesi, Bulgar-Sırp-Yunan kültür ve istatistik mücadelesi, 1893'te IMRO'nun kuruluşu ve 1903 İlinden isyanı, Ekim 1903 Mürzsteg programının Rusya-Avusturya imparatorlarınca hazırlanışı, Avrupalı temsilcilerin umumi müfettişle işbirliği ve Osmanlı'nın isteksiz kabulü, 1908 Reval söylentileri ve 24 Temmuz 1908 ilânı)" },
+  kaynak:"TDV: makedonya (gövde okundu — Ayastefanos'un Büyük Bulgaristan'ı ve Berlin Antlaşması'nın düzeltmesi, Bulgar-Sırp-Yunan kültür ve istatistik mücadelesi, 1893'te IMRO'nun kuruluşu ve 1903 İlinden isyanı, Ekim 1903 Mürzsteg programının Rusya-Avusturya imparatorlarınca hazırlanışı, Avrupalı temsilcilerin umumi müfettişle işbirliği ve Osmanlı'nın isteksiz kabulü, 1908 Reval söylentileri ve 24 Temmuz 1908 ilânı)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, program 2 Ekim 1903, 9 madde, umumi müfettiş ve Avusturya-Rus sivil memurları): TDV makedonya + Ali Dikici, Karadeniz Araştırmaları 6/24 (2010) s. 81. Gün düzeyi teyit edilmedi: 1893 IMRO kuruluşu, 1908 Reval söylentisi ve 24 Temmuz 1908 ilânı." },
 
 // ── Yemen vizyonu ───────────────────────────────────────────────────────────
 { id:"sebep-sonuc-yemen-israri", baslik:"Osmanlı Yemen'i neden bırakmadı?", tur:"sebep-sonuc",
@@ -324,7 +327,8 @@ window.EKOKUMA_P76E = [
     +"İlânı izleyen günlerde şehirlerde büyük kutlamalar yapıldı; farklı din ve milletlerden toplulukların birlikte kutladığı sahneler, devrin en çok anlatılan görüntüleridir. Bu birliktelik havasının ne kadar sürdüğü ise ayrı bir meseledir: aynı anayasa, dokuz ay sonra İstanbul'da silâhla tartışılacaktı.",
   kesinlik:"kesin",
   olay:["1908-07-23|Meşrutiyet'in ilanı"],
-  kaynak:"TDV: ittihat-ve-terakki-cemiyeti (gövde okundu — 2 Haziran 1889 kuruluşu ve dört kurucu, 1895'te ad değişikliği ve Ahmed Rızâ, Paris-Cenevre şubeleri, hücre ve yemin usulü, Resneli Niyazi ve Enver Bey'in dağa çıkışı, önde gelen isimler) · TDV: mesrutiyet (23-24 Temmuz 1908 ilânı ve 1908 İhtilâli, cemiyetin propaganda faaliyeti) · TDV: makedonya (1908 Reval söylentileri ve 24 Temmuz 1908 ilânı arasındaki bağ)" },
+  kaynak:"TDV: ittihat-ve-terakki-cemiyeti (gövde okundu — 2 Haziran 1889 kuruluşu ve dört kurucu, 1895'te ad değişikliği ve Ahmed Rızâ, Paris-Cenevre şubeleri, hücre ve yemin usulü, Resneli Niyazi ve Enver Bey'in dağa çıkışı, önde gelen isimler) · TDV: mesrutiyet (23-24 Temmuz 1908 ilânı ve 1908 İhtilâli, cemiyetin propaganda faaliyeti) · TDV: makedonya (1908 Reval söylentileri ve 24 Temmuz 1908 ilânı arasındaki bağ)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, 23 Temmuz 1908 anayasanın yeniden yürürlüğe konması): TDV meşrutiyet + ittihat-ve-terakki-cemiyeti ve M. Ertaş, Akademik Tarih ve Düşünce Dergisi 12/4 (2025), s. 692. 24 Temmuz karşılığı, telgraf, Niyazi-Enver dağa çıkışı, Reval söylentisi ve 2 Haziran 1889 kuruluş günü teyit edilmedi. Gün düzeyi: yalnız 23 Temmuz." },
 
 // ── Hicaz Demiryolu ─────────────────────────────────────────────────────────
 { id:"teknik-hicaz-demiryolu", baslik:"Hicaz Demiryolu — yapılışı ve yıkılışı", tur:"teknik-bilimsel",
@@ -342,7 +346,8 @@ window.EKOKUMA_P76E = [
     +"Hattın güney kesimi bir daha tam olarak işletilemedi. Kum altında kalan traversler, devrilmiş lokomotifler ve yarım kalan istasyonlar, bir imparatorluğun son büyük mühendislik eserinin bugüne ulaşan hâlidir. Şam-Amman kesimi kullanılmaya devam etti; Medine'ye giden kesim ise durdu.",
   kesinlik:"kesin",
   olay:["1908-09-01|Hicaz Demiryolu"],
-  kaynak:"TDV: hicaz-demiryolu (gövde okundu — askerî/siyasî/dinî amaçlar ve hac yolunun 40-50 günden 4-5 güne inmesi, bağış finansmanı ve üçte bir/üçte iki oranı, 2 Mayıs 1900 emri, 1 Eylül 1900 resmî açılış, 1903 Amman · 1904 Maan · 1905 Hayfa şubesi, 1908'de Medine ve 1464 km, 1,05 m dar hat, 43 mühendis ve milliyet dağılımı, I. Dünya Savaşı'nda askerî rolü, 1916 Şerîf Hüseyin isyanı, 10 Ocak 1919'da Medine'nin teslimi)" },
+  kaynak:"TDV: hicaz-demiryolu (gövde okundu — askerî/siyasî/dinî amaçlar ve hac yolunun 40-50 günden 4-5 güne inmesi, bağış finansmanı ve üçte bir/üçte iki oranı, 2 Mayıs 1900 emri, 1 Eylül 1900 resmî açılış, 1903 Amman · 1904 Maan · 1905 Hayfa şubesi, 1908'de Medine ve 1464 km, 1,05 m dar hat, 43 mühendis ve milliyet dağılımı, I. Dünya Savaşı'nda askerî rolü, 1916 Şerîf Hüseyin isyanı, 10 Ocak 1919'da Medine'nin teslimi)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, 2 Mayıs 1900 irade, 1 Eylül 1900 başlangıç, 1 Eylül 1908 Medine açılışı, bağış katkısı): TDV Hicaz Demiryolu + Kanberoğlu, Vakanüvis 3 (2018), s.169-170. Gün düzeyi bu üç gün için teyitli; 1464 km, 1,05 m hat, 43 mühendis, bağış oranları ve 10 Ocak 1919 Medine teslimi bu kaynakta okunmadı, teyit edilmedi." },
 
 // ── Meclis-i Meb'ûsan ve seçim ──────────────────────────────────────────────
 { id:"teknik-1908-secimleri-ve-meclis", baslik:"1908 seçimleri — kim oy kullandı, kim kullanamadı?", tur:"teknik-bilimsel",
@@ -365,7 +370,8 @@ window.EKOKUMA_P76E = [
     +"Yani 1876 anayasası bir padişah bağışı olarak doğmuştu; 1909'da meclisin kendi eliyle değiştirdiği bir metne dönüştü. Aradaki fark, meşrutiyetin sözden kuruma geçtiği andır.",
   kesinlik:"kesin",
   olay:["1908-12-17|Meclis-i Meb"],
-  kaynak:"TDV: meclis-i-mebusan (gövde okundu — iki dereceli seçim usulü, sancak başına mebus ve 25.000-75.000 erkek nüfus ölçüsü, seçmen için 25 / mebus için 30 yaş, erkek seçmen esası, nüfus cüzdanı ve mükerrer oyun önlenmesi, İttihatçıların ezici çoğunluğu, meclisin yetkileri ve 1909'da Kıbrıslı Kâmil Paşa hükûmetinin düşürülmesi, 1909 değişikliğinde hükûmetin meclise karşı sorumluluğu ve fesih yetkisinin sınırlanması) · TDV: mesrutiyet (17 Aralık 1908 açılışı, 1909 tâdilâtının yasama lehine dengeyi değiştirmesi, 53. madde ile 10. ve 118. maddeler). BULUNAMADI: toplam mebus sayısı ve etnik/dinî dağılım — iki maddenin de çekilen gövdesi rakam vermiyor, karta YAZILMADI." },
+  kaynak:"TDV: meclis-i-mebusan (gövde okundu — iki dereceli seçim usulü, sancak başına mebus ve 25.000-75.000 erkek nüfus ölçüsü, seçmen için 25 / mebus için 30 yaş, erkek seçmen esası, nüfus cüzdanı ve mükerrer oyun önlenmesi, İttihatçıların ezici çoğunluğu, meclisin yetkileri ve 1909'da Kıbrıslı Kâmil Paşa hükûmetinin düşürülmesi, 1909 değişikliğinde hükûmetin meclise karşı sorumluluğu ve fesih yetkisinin sınırlanması) · TDV: mesrutiyet (17 Aralık 1908 açılışı, 1909 tâdilâtının yasama lehine dengeyi değiştirmesi, 53. madde ile 10. ve 118. maddeler). BULUNAMADI: toplam mebus sayısı ve etnik/dinî dağılım — iki maddenin de çekilen gövdesi rakam vermiyor, karta YAZILMADI.",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, iki dereceli seçim, seçmen 25 yaş, mebus 30 yaş, Meclis-i Mebusan açılışı 17 Aralık 1908): TDV meclis-i-mebusan + Kenan Olgun, Atatürk Araştırma Merkezi Dergisi 82 (2012) s. 3-5. Gün düzeyi teyit edilmedi: sancak başına 25.000-75.000 erkek nüfus ölçüsü (Olgun md. 65: her 50.000 erkek nüfusa bir mebus), nüfus cüzdanı, Kâmil Paşa hükûmetinin düşürülmesi." },
 
 // ── 31 Mart ─────────────────────────────────────────────────────────────────
 { id:"tartisma-otuzbir-mart-1909", baslik:"31 Mart Vakası (1909) — meşrutiyete kimler karşıydı?", tur:"tartisma",
@@ -387,7 +393,8 @@ window.EKOKUMA_P76E = [
     +"Padişahın olaydaki rolü, bu devrin en çok tartışılan meselelerinden biridir ve kaynaklar burada keskin biçimde ayrılır. Ayaklanmanın sonucunda tahtını kaybeden kişinin aynı ayaklanmayı düzenlemiş olması iddiası, taraftarlarınca ve karşıtlarınca bugüne kadar farklı okunmuştur. Bu kartta bir hüküm verilmemiştir: ayaklanmanın bastırılmasından sonra hal' edildiği kesindir, ayaklanmanın çıkarılmasındaki payı ise kesin değildir.",
   kesinlik:"tartismali",
   olay:["1909-04-13|31 Mart Vakası"],
-  kaynak:"TDV: otuzbir-mart-vakasi (gövde okundu — Rûmî 31 Mart 1325 / 13 Nisan 1909, İttihat ve Terakkî'nin müdahaleci tutumu, alaylı-mektepli çatışması ve alaylıların tasfiyesi, eski kadroların imtiyaz kaybı, Ahrar Fırkası ve muhafazakâr muhalefet, 7 Nisan 1909 Hasan Fehmi cinayeti, 12-13 Nisan gecesi 4. Avcı Taburu, bayraklar ve 3-4000 isyancı, Ayasofya meydanı ve meclisin işgali, Kâmil Paşa ve cemiyetin ilgası talepleri, Hareket Ordusu'nun 19 Nisan'dan itibaren gelişi ve 24 Nisan'da kontrolü alması, 27 Nisan 1909 hal'i ve Mehmed Reşad, Derviş Vahdetî'nin idamı)" },
+  kaynak:"TDV: otuzbir-mart-vakasi (gövde okundu — Rûmî 31 Mart 1325 / 13 Nisan 1909, İttihat ve Terakkî'nin müdahaleci tutumu, alaylı-mektepli çatışması ve alaylıların tasfiyesi, eski kadroların imtiyaz kaybı, Ahrar Fırkası ve muhafazakâr muhalefet, 7 Nisan 1909 Hasan Fehmi cinayeti, 12-13 Nisan gecesi 4. Avcı Taburu, bayraklar ve 3-4000 isyancı, Ayasofya meydanı ve meclisin işgali, Kâmil Paşa ve cemiyetin ilgası talepleri, Hareket Ordusu'nun 19 Nisan'dan itibaren gelişi ve 24 Nisan'da kontrolü alması, 27 Nisan 1909 hal'i ve Mehmed Reşad, Derviş Vahdetî'nin idamı)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, 13 Nisan 1909 ayaklanma; 4. Avcı Taburu; Hasan Fehmi katli 7 Nisan; Hareket Ordusu 24 Nisan): TDV otuzbir-mart-vakasi + F. Ertekin, Osmanlı Medeniyeti Araştırmaları Dergisi 21 (2024), s. 2, 8, 11, 18. 12-13 gece saati (Ertekin 13 Nisan sabaha karşı 03.00, ayrıca 14 Nisan sabahı anlatıları), 27 Nisan hal'i, 19 Nisan Hareket Ordusu gelişi, 3-4 bin isyancı ve Kâmil Paşa talebi teyit edilmedi." },
 
 // ── Bulgaristan sınırı ──────────────────────────────────────────────────────
 { id:"teknik-bulgaristan-sinirinin-cizilisi", baslik:"Bulgaristan sınırı nasıl çizildi? (1878-1909)", tur:"teknik-bilimsel",

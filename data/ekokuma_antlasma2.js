@@ -330,7 +330,8 @@ window.EKOKUMA_ANTLASMA2 = [
   ],
   "metin": "93 Harbi'nde Rus orduları doğuda Erzurum'a, batıda İstanbul önlerine gelince Bâbıâli 31 Ocak 1878'de Edirne Mütarekesi'ni imzaladı. Osmanlı adına Hariciye Nâzırı Safvet Paşa ile Berlin sefiri Sâdullah Bey'in, Rusya adına İgnatyev ile Nelidof'un yürüttüğü görüşmeler sonunda 3 Mart 1878'de Ayastefanos'ta yirmi dokuz maddelik antlaşma imzalandı. Başlıca hükümler: ① Romanya, Karadağ ve Sırbistan bağımsız devlet olarak tanındı; Karadağ'ın toprakları Adriyatik kıyısına ulaşacak, Niş Sırbistan'a geçecekti. ② Besarabya Romanya'dan Rusya'ya geçecek, bunun karşılığı olarak Dobruca Romanya'ya bırakılacaktı. ③ Bulgaristan, Tuna'dan Ege'ye, Arnavutluk'tan Karadeniz'e uzanan, Osmanlı'ya bağlı özerk bir prenslik olacaktı; prensini halk serbestçe seçecek, Avrupa devletleri onaylayacak, Osmanlı tasdik edecek, prens Avrupa hânedanlarından olmayacaktı. ④ Bosna-Hersek'te, Rumeli'nin Hristiyan bölgelerinde ve Doğu Anadolu'da Ermenilerin yaşadığı yerlerde Rusya ve Avusturya denetiminde ıslahat yapılacak; Girit'te 1868 nizamnâmesi uygulanacaktı. ⑤ Osmanlı'ya 1.410.000.000 rublelik savaş tazminatı yüklendi. Borcun büyük bölümü toprakla kapatılacaktı: Rumeli'den bazı yerler ile Kars, Ardahan, Batum ve Doğubayazıt Rusya'ya geçecekti. Tazminattan geriye 300.000.000 ruble kalıyordu; o da nakden kapatılacaktı. ⑥ Rus ordusu, Bulgaristan bu hükmün dışında tutularak, Rumeli'den üç ay, Doğu Anadolu'dan altı ay içinde çekilecekti. ⑦ Rus tebaası savaş öncesindeki gibi ticaret yapabilecek, Rus konsoloslukları onları resmen himaye edebilecekti. TDV antlaşmayı panslavizm siyasetinin zaferi sayar; dengeyi tek taraflı bozduğu için başta İngiltere itiraz etti ve hükümler 13 Haziran 1878'de toplanan Berlin Kongresi'nde yeniden ele alınıp değiştirildi.",
   "kesinlik": "kesin",
-  "kaynak": "TDV: ayastefanos-antlasmasi", "ic_not_kaynak": "eski kaynak: TDV: ayastefanos-antlasmasi (gövde okundu, HTTP 200) · ölü: ayastefanos (302)"
+  "kaynak": "TDV: ayastefanos-antlasmasi", "ic_not_kaynak": "eski kaynak: TDV: ayastefanos-antlasmasi (gövde okundu, HTTP 200) · ölü: ayastefanos (302)",
+  "ic_not":"ÇİFT TEYİT (UMIT 16.12.2026, 3 Mart 1878 imza ve 29 madde, bağımsızlıklar, Bulgaristan prensliği, 1.410 milyon ruble tazminat, Kars-Ardahan-Batum-Bayezid, Girit 1868, tahliye süreleri): TDV Ayastefanos Antlaşması + Perpignan Digithèque Grands traités de paix (birincil metin neşri). Gün düzeyi teyit edilmedi: 31 Ocak 1878 Edirne Mütarekesi okunmadı; Niş'in Sırbistan'a geçişi ve Besarabya-Dobruca takası birincil metinde madde adıyla doğrulanmadı (Tulça sancağı md. 19)."
 },
 
 {
@@ -341,7 +342,8 @@ window.EKOKUMA_ANTLASMA2 = [
   ],
   "metin": "Bulgaristan'ın 29 Eylül 1918'de ateşkes imzalayıp savaştan çekilmesiyle Osmanlı'nın müttefikleriyle kara bağlantısı koptu. Ahmed İzzet Paşa hükümetinin barış teklifi Amiral Calthorpe'a iletildi; Bahriye Nâzırı Rauf Bey başkanlığındaki heyet, Limni'nin Mondros Limanı'ndaki Agamemnon zırhlısında dört günlük görüşmeden sonra 30 Ekim 1918'de Calthorpe'un dikte ettirdiği metni imzaladı. Başlıca hükümler: ① Sınırların korunması ve iç güvenlik için gerekenden fazla asker derhal terhis edilecekti. ② Osmanlı donanması elinde yalnız kıyı güvenliğine yetecek küçük gemileri tutacak, geri kalan savaş gemilerini İtilâf devletlerine bırakacaktı. ③ Arap vilayetlerindeki birlikler (Hicaz, Asîr, Yemen, Suriye, Irak) silah bırakacak; Trablus ile Bingazi'de bulunan Osmanlı subayları da teslim olacaktı. ④ Boğazlar serbest geçişe açılacak; Türk sularındaki torpil tarlalarının yerleri gösterilip temizlenmesine yardım edilecekti. ⑤ Resmî kullanım dışındaki telsiz, telgraf ve telefon haberleşmesi İtilâf memurlarınca denetlenecekti. ⑥ Demiryolları ve limanlar İtilâf kuvvetlerine açılacak, Toros tünelleri işgal edilecekti. ⑦ Osmanlı, İttifak devletleriyle bütün ilişkisini kesecek; Alman ve Avusturya subay, memur ve vatandaşları ülkeyi en kısa zamanda terk edecekti. ⑧ İran'ın kuzeybatısı ve Güney Kafkasya'daki Osmanlı kuvvetleri savaş öncesi sınırlara çekilecekti. ⑨ 7. madde, müttefiklerin güvenliğini tehdit eden bir durumda herhangi bir stratejik noktanın işgaline imkân veriyordu. ⑩ 24. madde, İngilizce metinde 'Ermeni vilâyetleri' diye geçen altı vilâyette (Erzurum, Van, Harput, Diyarbakır, Sivas, Bitlis) karışıklık çıkması hâlinde İtilâf kuvvetlerine işgal hakkı tanıyordu. Birkaç gün sonra İngilizlerin 7. maddeye dayanarak Musul'u işgal etmesi kuşkuları doğruladı; Kasım 1918'den itibaren işgaller ülkenin her yanına yayıldı.",
   "kesinlik": "kesin",
-  "kaynak": "TDV: mondros-mutarekesi", "ic_not_kaynak": "eski kaynak: TDV: mondros-mutarekesi (gövde okundu, HTTP 200) · ölü: mondros (302)"
+  "kaynak": "TDV: mondros-mutarekesi", "ic_not_kaynak": "eski kaynak: TDV: mondros-mutarekesi (gövde okundu, HTTP 200) · ölü: mondros (302)",
+  "ic_not":"ÇİFT TEYİT (UMIT 16.12.2026, 30 Ekim 1918 imza günü + 24. madde hükmü + Musul'un Kasım 1918 başında işgali): TDV mondros-mutarekesi + Ersoy Zengin, Türk Dünyası Araştırmaları 123/243 (2019) s.371,376. Agamemnon zırhlısı, heyet kadrosu ve 1-23. maddelerin ayrıntısı teyit edilmedi."
 },
 
 {
@@ -389,7 +391,8 @@ window.EKOKUMA_ANTLASMA2 = [
     "1918-09-29",
     "1918-10-30|Mondros Mütarekesi"
   ],
-  "kaynak": "TDV: mondros-mutarekesi", "ic_not_kaynak": "eski kaynak: TDV: mondros-mutarekesi (gövde okundu, HTTP 200)"
+  "kaynak": "TDV: mondros-mutarekesi", "ic_not_kaynak": "eski kaynak: TDV: mondros-mutarekesi (gövde okundu, HTTP 200)",
+  "ic_not":"ÇİFT TEYİT (UMIT 16.12.2026, Mondros imzası 30 Ekim 1918, İzzet Paşa hükümeti 14 Ekim, Townshend aracılığı, 7. madde): TDV mondros-mutarekesi + G. Jaeschke, Mondros'a Giden Yol, Belleten 28/109 (1964), s.141-152. 29 Eylül Bulgaristan çekilişi, İspanya aracılığıyla 5 ve 12 Ekim teklifleri ve 24. madde bu kaynakta teyit edilmedi."
 },
 
 // ══ PAKET-EK2 (13 Eylül 2026) · paket 0048 H-0015 — "her antlaşmaya: ① hükümler ② önem, sebep-sonuç" ══
@@ -490,6 +493,7 @@ window.EKOKUMA_ANTLASMA2 = [
   kesinlik:"kesin",
   zincir:[],
   olay:["1877-04-24|Harbi","1878-03-03|Ayastefanos","1878-07-13|Berlin"],
-  kaynak:"TDV: berlin-antlasmasi" }
+  kaynak:"TDV: berlin-antlasmasi",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, Berlin Antlaşması 13 Temmuz 1878, 64 madde, Bulgaristan prensliği ve Doğu Rumeli, Bosna işgali, Kars-Ardahan-Batum, Kotur, Girit 1868, Tuna, Ermeni ıslahatı): TDV Berlin Antlaşması + AJIL Official Documents 1908 s. 401-424 (birincil metin neşri). Gün düzeyi teyit edilmedi: Kıbrıs devri 4 Haziran, 1 Temmuz ek antlaşması, kongre 13 Haziran açılışı ve heyet üyeleri okunmadı; Boğazlar 1841 atfı metinde yok (md. LXIII 1856 Paris ve 1871 Londra'yı sürdürür)." }
 
 ];

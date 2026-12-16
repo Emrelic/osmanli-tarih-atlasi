@@ -78,7 +78,8 @@ window.EKOKUMA_P76B = [
     +"Romanya, \"Latin kökenli bir halkın Slav ve Macar denizinde ayrı kalma iddiası\" olarak anlatılır; ama devlet olarak var oluşunun somut sebebi, iki ayrı vassal prensliğin kendi meclislerini kullanarak birleşmesi ve bunun büyük devletlerce geri alınamamasıdır. Yani sebep etnik değil kurumsal: ayrı meclisler vardı, o meclisler birleşmeyi seçti.",
   kesinlik:"kesin",
   olay:["1859-02-05","1862-02-21","1881-03-26"],
-  kaynak:"TDV: abdulaziz (Cevdet Küçük) · berlin-antlasmasi (Ali İhsan Gencer) · doksanuc-harbi (Mahir Aydın) · sark-meselesi (Kemal Beydilli)" },
+  kaynak:"TDV: abdulaziz (Cevdet Küçük) · berlin-antlasmasi (Ali İhsan Gencer) · doksanuc-harbi (Mahir Aydın) · sark-meselesi (Kemal Beydilli)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, Cuza'nın Boğdan 17 Ocak ve Eflak 5 Şubat 1859 seçimi, 1862 birleşik meclis ve Romanya adı yıl düzeyi): TDV (abdulaziz, berlin-antlasmasi, doksanuc-harbi, sark-meselesi) + Birbudak, ABAD 6(12) 2023, s.307-318. Gün düzeyi: 1862-02-21 ve 1881-03-26 teyit edilmedi." },
 
 { id:"bunv-lubnan-1861", baslik:"Lübnan neden Suriye'den ayrı? 1861 özel statüsü", tur:"bu-ulke-neden-var",
   kisa:"Lübnan'ın sınırını çizen şey dağ değil bir katliamdı: 1860'ın iç savaşından sonra Avrupa'nın dayattığı özel statü, Suriye'den ayrı bir idarî varlık yarattı.",
@@ -191,7 +192,8 @@ window.EKOKUMA_P76B = [
     +"Gemi yolculuğunun ara limanları, Belçika-Prusya-Avusturya ayağındaki şehirler ve o duraklardaki günler, başvurulan ansiklopedi maddesinde ve incelenen iki akademik makalede gün gün verilmiyor; bu ayrıntı için seyahate ayrılmış müstakil bir monografi gerekir. Burada uydurulmuş bir güzergâh YAZILMADI.",
   kesinlik:"kesin",
   olay:["1867-06-21","1867-07-01|Abdülaziz"],
-  kaynak:"TDV: abdulaziz (Cevdet Küçük) · Aziz Tekdemir, “1867 Paris Sergisi ve Sultan Abdülaziz'in Sergiyi Ziyareti”, Trakya Üniversitesi Edebiyat Fakültesi Dergisi 3/6 (Temmuz 2013), s. 1-19 (Ruznamçe-i Cerîde-i Havâdis ve Ahmed Lütfî Efendi Vak'anüvis tarihine dayanarak). Ayrıntılı güzergâh için işaret edilen monografi: Nihat Karaer, Paris, Londra, Viyana: Abdülaziz'in Avrupa Seyahati, Ankara 2007" },
+  kaynak:"TDV: abdulaziz (Cevdet Küçük) · Aziz Tekdemir, “1867 Paris Sergisi ve Sultan Abdülaziz'in Sergiyi Ziyareti”, Trakya Üniversitesi Edebiyat Fakültesi Dergisi 3/6 (Temmuz 2013), s. 1-19 (Ruznamçe-i Cerîde-i Havâdis ve Ahmed Lütfî Efendi Vak'anüvis tarihine dayanarak). Ayrıntılı güzergâh için işaret edilen monografi: Nihat Karaer, Paris, Londra, Viyana: Abdülaziz'in Avrupa Seyahati, Ankara 2007",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, 21 Haziran ayrılış, 7 Ağustos dönüş, Napolyon daveti, refakat edenler, Toulon girişi, Belçika-Prusya-Avusturya uğrakları): TDV Abdülaziz + Tekdemir 2013 + Yurtbilir, Eklektik Sosyal Bilimler Dergisi 2/1 (2024), s. 129-160. Gün düzeyi teyit edilmedi: 1 Temmuz ödül töreni (okunmadı); Paris'ten ayrılış Yurtbilir'de 11 Temmuz akşamı geç saat (kart 12 Temmuz diyor); Londra ziyaretinin talebi Yurtbilir'e göre Osmanlı hükûmetinden gelmiş (kart Victoria davetini yazıyor)." },
 
 { id:"seyahat-abdulaziz-1867-ingiltere", baslik:"Abdülaziz Londra'da (1867) — dokuz günlük İngiltere ziyareti", tur:"sebep-sonuc",
   kisa:"Londra ayağı dokuz gün sürdü: Dover'a çıktı, Buckingham Sarayı'nda kaldı, Spithead'de kendisi için donanma geçit töreni yapıldı ve Dizbağı nişanı verildi.",
@@ -304,7 +306,8 @@ window.EKOKUMA_P76B = [
     +"\"Ne yapmadığı için hal'edildi?\" sorusunun dürüst cevabı: mali çöküşü durduramadığı ve yetkiyi paylaşmayı reddettiği için. Ama hal'i yapan güç, bir halk hareketi ya da kurumsal bir denetim değil, sarayın içindeki bir ekipti — ve o ekip, dört ay sonra ikinci bir padişahı daha tahttan indirecekti.",
   kesinlik:"kesin",
   olay:["1876-05-30"],
-  kaynak:"TDV: abdulaziz (Cevdet Küçük) · midhat-pasa (Tufan Buzpınar, Gökhan Çetinsaya) · duyun-i-umumiyye (Cevdet Küçük, Tevfik Ertüzün)" },
+  kaynak:"TDV: abdulaziz (Cevdet Küçük) · midhat-pasa (Tufan Buzpınar, Gökhan Çetinsaya) · duyun-i-umumiyye (Cevdet Küçük, Tevfik Ertüzün)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, 30 Mayıs 1876 hal'i, 10-12 Mayıs medrese gösterileri ve Kara Halil Efendi'nin Midhat Paşa konağında hal fetvası): TDV (Abdülaziz, Midhat Paşa) + Satı (KMÜ Edebiyat Fak. Dergisi 5/1, 2022, s. 62-86). Borç rakamları ve fetva sorusunun tam sözleri bu turda karşılaştırılmadı." },
 
 { id:"abdulaziz-nasil-bilirdiniz", baslik:"Abdülaziz'i nasıl bilirdiniz? Hâmi mi, müsrif mi?", tur:"tartisma",
   kisa:"Millî kültürün hâmisi mi, imparatorluğu batıran müsrif mi? İki yargı da aynı sayfadan çıkar — çünkü ikisi de doğrudur, farklı yıllara bakarlar.",
@@ -322,7 +325,8 @@ window.EKOKUMA_P76B = [
     +"Hal'inden beş gün sonraki ölümü, intihar mı cinayet mi sorusuyla bugüne kadar geldi. Bu mesele bu kartın konusu değildir; ayrı bir kartta ele alınmıştır.",
   kesinlik:"tartismali",
   olay:["1876-05-30","1876-06-04","1861-06-25"],
-  kaynak:"TDV: abdulaziz (Cevdet Küçük)" },
+  kaynak:"TDV: abdulaziz (Cevdet Küçük)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, ney ve lavta çalması, bestecilik, Batı müziği ve tiyatroya tutumunun Avrupa seyahati sonrası yumuşaması): TDV Abdülaziz + İnönü Üniversitesi Uluslararası Sosyal Bilimler Dergisi 7/2 (2018). Gün düzeyi teyit edilmedi: israf, donanma harcamaları, saray orkestrasının kaldırılıp yeniden kurulması ve genel hüküm okunmadı." },
 
 // ══════════════════════════════════════════════════════════════════════════
 // H-0031 · Tersane (İstanbul) Konferansı — dayatma ve dağılmanın sonucu
@@ -403,7 +407,8 @@ window.EKOKUMA_P76B = [
     +"Döneme yöneltilen en yaygın eleştirilerden biri, selefinin kurduğu donanmanın Haliç'te bağlı tutularak çürümeye terkedildiğidir. Başvurulan ansiklopedi maddesi bu konuda bir şey söylememektedir; iddia burada NE DOĞRULANMIŞ NE ÇÜRÜTÜLMÜŞTÜR — `bulunamadı` olarak kaydedilmiştir. Yalnız şu bağlam verilebilir: 1877-1878 savaşında Karadeniz'deki donanmanın hiçbir varlık gösterememesi, savaşın kaybedilme sebepleri arasında sayılır ve bu, padişahın tahta çıkışından yalnız bir yıl sonrasıdır.",
   kesinlik:"tartismali",
   olay:["1876-08-31","1878-02-13"],
-  kaynak:"TDV: abdulhamid-ii (Cevdet Küçük) · meclis-i-mebusan (Ali Akyıldız) · mesrutiyet (Şükrü Hanioğlu) · doksanuc-harbi (Mahir Aydın). Dikkat: \"Donanmanın Haliç'te çürütülmesi\" iddiası okunan maddelerde `bulunamadı`" },
+  kaynak:"TDV: abdulhamid-ii (Cevdet Küçük) · meclis-i-mebusan (Ali Akyıldız) · mesrutiyet (Şükrü Hanioğlu) · doksanuc-harbi (Mahir Aydın). Dikkat: \"Donanmanın Haliç'te çürütülmesi\" iddiası okunan maddelerde `bulunamadı`",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, Kanun-ı Esasi 23 Aralık 1876 ve Meclis-i Mebusan'ın 13 Şubat 1878'de süresiz tatili): TDV (abdulhamid-ii, meclis-i-mebusan, mesrutiyet, doksanuc-harbi) + Kızıltan, Gazi Eğitim Fak. Dergisi 26(1) 2006, s.251-272. Hafiye, sansür ve 1876-08-31 günü teyit edilmedi." },
 
 { id:"abdulhamid-donemi-toprak-kayiplari", baslik:"II. Abdülhamid döneminde kaybedilen topraklar", tur:"tartisma",
   kisa:"Otuz üç yılda kaybedilen toprağın tek bir km² rakamı yok — ama kaybın nasıl olduğu bellidir: dördü savaşla değil, oldubittiyle gitti.",
@@ -535,7 +540,8 @@ window.EKOKUMA_P76B = [
     +"Doğu cephesi, Balkanlar'ın gölgesinde kaldığı için az anlatılır. Oysa buradaki hikâye, savaşın genel dersini tek başına özetler: bir ordu taktik olarak üst üste kazanabilir ve yine de sayı, ikmal ve yedek üstünlüğü karşısında geri çekilmek zorunda kalır.",
   kesinlik:"kesin",
   olay:["1877-11-18","1878-01-31"],
-  kaynak:"TDV: gazi-ahmed-muhtar-pasa (Rifat Uçarol) · kars (Tufan Gündüz) · doksanuc-harbi (Mahir Aydın)" },
+  kaynak:"TDV: gazi-ahmed-muhtar-pasa (Rifat Uçarol) · kars (Tufan Gündüz) · doksanuc-harbi (Mahir Aydın)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, Kars'ın düşüş günü 18 Kasım 1877 ve Aziziye zaferi 8-9 Kasım 1877 gecesi): TDV gazi-ahmed-muhtar-pasa (Uçarol) + Turan, GTTAD 7(14) 2025, s.521-538. Dört zafer, Deveboynu 4 Kasım ve 31 Ocak 1878 olayı teyit edilmedi." },
 
 { id:"harp93-ayastefanos-ne-getirdi", baslik:"Ayastefanos Antlaşması ne getirdi? (1878)", tur:"sebep-sonuc",
   kisa:"Ayastefanos, Rus ordusunun İstanbul'un hemen dışına taşıdığı karargâhta imzalandı ve Ege'ye uzanan bir Bulgaristan kurdu — dört ay yaşadı.",
@@ -549,7 +555,8 @@ window.EKOKUMA_P76B = [
     +"Hukuken ölmüş bir antlaşmanın siyasî ömrü çok daha uzun oldu: Ayastefanos'taki geniş sınır, sonraki kırk yıl boyunca Bulgar millî hedefinin haritası olarak yaşadı. 1885'te Doğu Rumeli'nin katılması, 1912-1913 Balkan savaşları ve I. Dünya Savaşı'ndaki tercihler bu haritayla açıklanır. Yani dört ay yaşamış bir metin, dört savaşın sebebi oldu.",
   kesinlik:"kesin",
   olay:["1878-03-03","1878-01-31"],
-  kaynak:"TDV: ayastefanos-antlasmasi (Ali İhsan Gencer) · berlin-antlasmasi (Ali İhsan Gencer) · doksanuc-harbi (Mahir Aydın)" },
+  kaynak:"TDV: ayastefanos-antlasmasi (Ali İhsan Gencer) · berlin-antlasmasi (Ali İhsan Gencer) · doksanuc-harbi (Mahir Aydın)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, Ayastefanos Antlaşması'nın 3 Mart 1878'de Yeşilköy'de 29 madde ile imzalanması ve 31 Ocak 1878 ateşkes teklifi): TDV (Ayastefanos, Berlin, Doksanüç Harbi) + Öztürk (Avrasya Uluslararası Araştırmalar Dergisi 6/15, 2018, s. 676-687). Berlin Kongresi'nin 13 Haziran 1878 açılışı ve Ege'ye uzanan Bulgaristan teyit edilmedi." },
 
 { id:"harp93-balkan-goc-dalgasi", baslik:"93 Harbi'nin Balkan göç dalgası", tur:"sebep-sonuc",
   kisa:"Savaşın en kalıcı sonucu sınır değil nüfustu: Balkanlar'dan gelen muhacirlerin sayısı İstanbul'da yüz binlerle anılır oldu ve Anadolu'nun yerleşim haritası değişti.",
@@ -565,7 +572,8 @@ window.EKOKUMA_P76B = [
     +"Haritada bir sınır çizgisi değişir ve gözle görülür. Nüfusun yer değiştirmesi haritada görünmez ama etkisi daha uzun sürer: sonraki elli yılın siyasî kadroları, göç etmiş ailelerin çocuklarıdır.",
   kesinlik:"kesin",
   olay:["1878-08-01","1878-03-03"],
-  kaynak:"TDV: doksanuc-harbi (Mahir Aydın) · kars (Tufan Gündüz) · abdulhamid-ii (Cevdet Küçük) · bulgaristan (Mehmet İpşirli vd.). Dikkat: Toplam muhacir sayısı için rakam verilmemiş; \"yüz binlerle ifade edilir\" ifadesi aynen aktarıldı, sayı UYDURULMADI" },
+  kaynak:"TDV: doksanuc-harbi (Mahir Aydın) · kars (Tufan Gündüz) · abdulhamid-ii (Cevdet Küçük) · bulgaristan (Mehmet İpşirli vd.). Dikkat: Toplam muhacir sayısı için rakam verilmemiş; \"yüz binlerle ifade edilir\" ifadesi aynen aktarıldı, sayı UYDURULMADI",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, 93 Harbi sonrası yüz binleri bulan muhacir akını, İstanbul'a ve Anadolu'ya göç, Anadolu'da iskân): TDV Doksanüç Harbi/Kars/Abdülhamid II/Bulgaristan + Çaparlar-Kalaycı, Avrasya Uluslararası Araştırmalar Dergisi 10/33 (2022), s. 183-197. Gün düzeyi teyit edilmedi: 20 Mayıs 1878 baskın girişimi, Kars bölgesi iskânı ve 1897 sayımı okunmadı." },
 
 { id:"harp93-kibris-ve-ingiltereye-yaslanma", baslik:"Kıbrıs'ın İngiltere'ye bırakılması (1878) — Berlin'in bedeli", tur:"sebep-sonuc",
   kisa:"Ayastefanos'tan kurtulmanın bedeli bir ada oldu: Kıbrıs'ın idaresi, Berlin'de alınacak destek karşılığında kongreden bir ay önce İngiltere'ye devredildi.",

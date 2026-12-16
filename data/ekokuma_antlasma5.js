@@ -185,7 +185,7 @@ window.EKOKUMA_ANTLASMA5 = [
   zincir:[],
   olay:["1904-04-08|Cordiale"],
   kaynak:"The Avalon Project (Yale Law School), 'The Entente Cordiale Between England and France — April 8, 1904' (deklarasyonun 1-9. maddeleri ve gizli maddeler) · TDV: fransa (Batı Afrika, Fas meselesi, 1904 anlaşmaları, Algeciras 1906, 1907 işgali, 1912 Fas Antlaşması)",
-  ic_not:"Avalon metni bazı maddeleri üç noktayla kısaltılmış veriyor (ör. 1. madde); kart okunabildiği kadarını aktardı. Avalon'daki gizli madde 2 ve sonrası bu turda OKUNMADI." },
+  ic_not:"Avalon metni bazı maddeleri üç noktayla kısaltılmış veriyor (ör. 1. madde); kart okunabildiği kadarını aktardı. Avalon'daki gizli madde 2 ve sonrası bu turda OKUNMADI. ÇİFT TEYİT (UMIT 16.12.2026, 8 Nisan 1904 imzası; Mısır-Fas maddeleri 1-2, 6-7 ve gizli madde 1): Avalon Project (Yale) + Digithèque MJP (Perpignan, Fransızca metin) ve Hansard 18 Nisan 1904. Gizli madde 2 ve sonrası kart tarafından okunmadı; MJP'de madde 3 ve 5 var ama kartla karşılaştırılmadı. 1895 Fransız Batı Afrikası ve 1907-1912 sonrası bağlam teyit edilmedi." },
 
 // ── 1919 VERSAY ANTLAŞMASI ─────────────────────────────────────────────────
 { id:"antlasma5-versay-1919", tur:"sebep-sonuc",
@@ -209,6 +209,6 @@ window.EKOKUMA_ANTLASMA5 = [
   zincir:[],
   olay:["1919-06-28|Versay","1919-06-28|Versailles"],
   kaynak:"The Avalon Project (Yale Law School), 'The Versailles Treaty June 28, 1919' — Kısım III (md. 42, 51, 80, 87, 102), Kısım IV (md. 119), Kısım V (md. 160, 173, 181, 198), Kısım VIII (md. 231, 233) · TDV: birinci-dunya-savasi (mütarekeler, 18 Ocak 1919 konferansı, barış antlaşmalarının günleri) · TDV: almanya (Weimar, 9 Temmuz 1919 onayı, hükümlerin özeti ve etkileri, Ruhr, Hitler)",
-  ic_not:"Britannica 'Treaty of Versailles' sayfası bot doğrulaması döndürdü, okunmadı. Md. 51 dönüşü 'mütareke tarihinden itibaren' sayıyor; atlastaki 1920-01-10 yürürlük maddeleriyle karşılaştırma yapılmadı. Md. 160'taki 100.000 kişilik üst sınır bu turda OKUNMADI (alıntı parçası kesik)." },
+  ic_not:"Britannica 'Treaty of Versailles' sayfası bot doğrulaması döndürdü, okunmadı. Md. 51 dönüşü 'mütareke tarihinden itibaren' sayıyor; atlastaki 1920-01-10 yürürlük maddeleriyle karşılaştırma yapılmadı. Md. 160'taki 100.000 kişilik üst sınır bu turda OKUNMADI (alıntı parçası kesik). ÇİFT TEYİT (UMIT 16.12.2026, 28 Haziran 1919 kabulü, Alsace-Lorraine'in Fransa'ya dönüşü, Danzig'in kaybı): Avalon Project (Versay metni) + TDV almanya ve birinci-dunya-savasi + Nilüfer Şahin, Tarih Kritik 4/4 (2018), kitap değerlendirmesi. Ren askerden arındırması, ordu sınırı, md.231 ve md.160 sayıları bu kaynakta ayrıca teyit edilmedi." },
 
 ];

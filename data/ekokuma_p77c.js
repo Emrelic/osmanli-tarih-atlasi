@@ -81,7 +81,8 @@ window.EKOKUMA_P77C = [
   bag:"Ana tartışma için '1915: soykırım mı, tehcir mi, mukatele mi?' kartına bakınız.",
   kesinlik:"tartismali",
   olay:["1915-05-27|Tehcir","1918-04-02|Van"],
-  kaynak:"TDV: tehcir (Lewy dökümü 438.000-1 milyon sevk, 56.000-2 milyon kayıp; Talat defteri; McCarthy; 7 Aralık 1916 raporu) · van (1914 istatistiği; şehir nüfusu) · erzurum (Cuinet ve Kāmûsü'l-a'lâm) · adana (1308 salnamesi, Cuinet, 1918) · mus · nufus (1927 sayımı) · osmanlilar · USHMM Holocaust Encyclopedia, 'The Armenian Genocide (1915–16): Overview' (1,5 milyon; 664.000-1,2 milyon) — https://encyclopedia.ushmm.org/content/en/article/the-armenian-genocide-1915-16-overview" },
+  kaynak:"TDV: tehcir (Lewy dökümü 438.000-1 milyon sevk, 56.000-2 milyon kayıp; Talat defteri; McCarthy; 7 Aralık 1916 raporu) · van (1914 istatistiği; şehir nüfusu) · erzurum (Cuinet ve Kāmûsü'l-a'lâm) · adana (1308 salnamesi, Cuinet, 1918) · mus · nufus (1927 sayımı) · osmanlilar · USHMM Holocaust Encyclopedia, 'The Armenian Genocide (1915–16): Overview' (1,5 milyon; 664.000-1,2 milyon) — https://encyclopedia.ushmm.org/content/en/article/the-armenian-genocide-1915-16-overview",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, SINIRLI: savaş öncesi toplam yaklaşık 1,5 milyon düzeyi, Patrikhane ve Osmanlı sayımlarının uyuşmazlığı, 1927 sayımında yaklaşık 140 bin): TDV tehcir, van, erzurum maddeleri ve USHMM Holocaust Encyclopedia + Sonyel, Belleten XXXVI (belleten.gov.tr/tam-metin-pdf/426/tur) ve Demirel, Atatürk Araştırma Merkezi Dergisi (atamdergi.gov.tr/tam-metin-pdf/176/tur). Kayıp aralıkları (56 bin-2 milyon, 664 bin-1,2 milyon), sevk edilen sayıları (438 bin-1 milyon), McCarthy Müslüman kayıpları ve vilâyet rakamları teyit edilmedi; iki yeni kaynak da Türk tarihyazımındandır. Gün düzeyi teyit edilmedi." },
 
 // ═══ ③ KOMİTACILIK VE İSYANLAR (1887-1909) ════════════════════════════════
 
