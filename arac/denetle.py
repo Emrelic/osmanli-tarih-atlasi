@@ -5218,7 +5218,8 @@ D8_DEGME = 1.0       # km — parçanın hatta değdiği sayılan uzaklık
 #   ⚠️ Gövde hâlâ 2026-10-04 19:17 koşusunun çıktısı; Dobriç henüz gövdede YOK.
 #     Tam inşadan sonra bu üye yeniden ölçülecek — düşebilir de, kalabilir de.
 # ═══════════════════════════════════════════════════════════════════════════
-BEKLENEN_D8A = 2751  # 15 ARALIK 2026 (KASA kapisi, 1215i): 1183 -> 2751. Kaynak: 1215i 18 harita-geri kesit dosyasini
+BEKLENEN_D8A = 1163  # 16 ARALIK 2026 (KOSU 1216 inisi): 2751 -> 1159 (IYILESME: 1215i kesit dosyalari motora yansidi) -> 1163 (+4): kosu taban commit'i 9367e5a62 ile inis rebase'i 367943d07 arasinda d_sinirlar/yerlesimler/arac DEGISMEDI; tek veri farki yeni-dunya-duzelt-1216-3r2 (gun duzeltmeleri) — KAYNAK KESIN OLCULMEDI, olasi neden o. Tavan acildi (Emre 1 Kasim: tavan onayi sorulmaz), KASA raporlar.
+BEKLENEN_D8A_1215I_NOT = None  # 15 ARALIK 2026 (KASA kapisi, 1215i): 1183 -> 2751. Kaynak: 1215i 18 harita-geri kesit dosyasini
 #   (d_sinirlar_1890…1990 + 1960gb/1965gb) index.html'e bagladi; hatlari 8a evrenine ILK KEZ girdi. --d8-defter-yaz +
 #   --d8-kor-defter-yaz ayni commit'te: 'a' 1183 -> 2751 (giren 1568, kapanan 0: d1950 868, d1938 218, d1965 166,
 #   d1895 44, d1910 43, d1960 40, d1990 30, d1970 28, d1980 24, d1898 22, d1925 20, d1905 18 ...), hat evreni
