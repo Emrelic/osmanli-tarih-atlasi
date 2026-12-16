@@ -95,7 +95,7 @@ window.EKOKUMA_PORTEKIZ_D = [
   kesinlik:"kismen",
   olay:["1917-01-01|Sidónio","1918-01-01|Sidónio"],
   kaynak:"Solsten (ed.), Portugal: A Country Study (LoC 1994), «The First Republic» https://countrystudies.us/portugal/41.htm («paved the way for a second military intervention in December 1917, led by Major Sidónio Pais… In December 1918, Pais was assassinated by a radical republican corporal recently returned from the front»)",
-  ic_not:"TEK KAYNAK (LoC Country Study); ikinci akademik kaynak (EB1911 bu döneme ulaşmaz) okunmadı. Gün: darbe ve suikast günleri LoC'de yok, yalnız ay; atlas maddeleri 1917-01-01 ve 1918-01-01 yıl hassasiyetinde ve darbe tarihi 'Aralık 1917' ile 1917-01-01 arasındaki fark atlasın kendi yıl-gün konvansiyonundandır (bu karta dokunulmadı). 'Kimdir' bu yüzden 'kismen'." },
+  ic_not:"TEK KAYNAK (LoC Country Study); ikinci akademik kaynak (EB1911 bu döneme ulaşmaz) okunmadı. Gün: darbe ve suikast günleri LoC'de yok, yalnız ay; atlas maddeleri 1917-01-01 ve 1918-01-01 yıl hassasiyetinde ve darbe tarihi 'Aralık 1917' ile 1917-01-01 arasındaki fark atlasın kendi yıl-gün konvansiyonundandır (bu karta dokunulmadı). 'Kimdir' bu yüzden 'kismen'. | K6 K6-2: Villaverde Cabral, Análise Social XV(58) 1979: sidonista darbe 5 Aralık 1917; TDV Portekiz maddesi: 14 Aralık 1918 öldürüldü. Fark yok; iki kaynak bağımsız." },
 
 { id:"portekiz-d-kimdir-salazar", tur:"kimdir",
   ad:"António de Oliveira Salazar kimdi?",
@@ -106,7 +106,7 @@ window.EKOKUMA_PORTEKIZ_D = [
   kesinlik:"kismen",
   olay:["1932-07-05|Salazar"],
   kaynak:"Solsten (ed.), Portugal: A Country Study (LoC 1994) https://countrystudies.us/portugal/42.htm («Salazar accepted the post on April 27, 1928, only after he had demanded and had been granted complete control over the expenditures of all government ministries») ve https://countrystudies.us/portugal/43.htm («The New State»: köken, 5 Temmuz 1932, 1933 anayasası, 1958, 1968)",
-  ic_not:"TEK KAYNAK (LoC Country Study, 1994; ABD Kongre Kütüphanesi): ikinci akademik biyografi (TDV, Britannica'nın modern baskısı, hakemli biyografi) bu turda okunmadı. Günler: 27 Nisan 1928 ve 5 Temmuz 1932 atlas maddeleriyle aynı (atlas da aynı kaynağa dayanıyor — bağımsız teyit sayılmaz). Doğum/ölüm günü kaynakta yok, yazılmadı." },
+  ic_not:"TEK KAYNAK (LoC Country Study, 1994; ABD Kongre Kütüphanesi): ikinci akademik biyografi (TDV, Britannica'nın modern baskısı, hakemli biyografi) bu turda okunmadı. Günler: 27 Nisan 1928 ve 5 Temmuz 1932 atlas maddeleriyle aynı (atlas da aynı kaynağa dayanıyor — bağımsız teyit sayılmaz). Doğum/ölüm günü kaynakta yok, yazılmadı. | K6 K6-2: A. J. Telo, A obra financeira de Salazar, Análise Social 29(128) 1994 s.779: Maliye Bakanlığı 27 Nisan 1928; başbakanlık 5 Temmuz 1932. Fark yok." },
 
 ];
 
