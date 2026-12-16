@@ -149,7 +149,8 @@ window.EKOKUMA_P76E = [
     +"Cemiyet 1918 Mondros Mütarekesi'nden sonra resmen feshedildi, mensupları 1926'da tasfiye edildi. Kuruluşundan tasfiyesine otuz yedi yıl geçti; bu sürenin ilk on dokuz yılı gizlilikte, sonraki on yılı iktidarda geçti.",
   kesinlik:"kesin",
   olay:["1889-06-02|İttihâd-ı Osmânî"],
-  kaynak:"TDV: ittihat-ve-terakki-cemiyeti (gövde okundu — 2 Haziran 1889 kuruluşu, dört kurucu ve Mekteb-i Tıbbiyye-i Şâhâne, 1895'te ad değişikliği ve Ahmed Rızâ, hücre ve yemin usulü, Resneli Niyazi ve Enver Bey, önde gelen isimler, 1918 feshi ve 1926 tasfiyesi)" },
+  kaynak:"TDV: ittihat-ve-terakki-cemiyeti (gövde okundu — 2 Haziran 1889 kuruluşu, dört kurucu ve Mekteb-i Tıbbiyye-i Şâhâne, 1895'te ad değişikliği ve Ahmed Rızâ, hücre ve yemin usulü, Resneli Niyazi ve Enver Bey, önde gelen isimler, 1918 feshi ve 1926 tasfiyesi)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV ittihat-ve-terakki-cemiyeti + M. Şükrü Hanioğlu, Genesis of the Young Turk Revolution of 1908, Osmanlı Araştırmaları III (1982): Ottoman Union Committee 21 Mayıs 1305 Rumî [1889], kurucular İbrahim Temo ve İshak Sükûtî, sonra Abdullah Cevdet, Mehmed Reşid ve Hikmet Emin; Rumî 21 Mayıs 1305 Jülyen takvimle 12 gün fark ekleyince 2 Haziran 1889 Gregoryen düşer (çevirme UMIT hesabıdır)." },
 
 // ── Şammar / Hâil Râşidîleri ────────────────────────────────────────────────
 { id:"kimdir-sammar-hail-residileri", tur:"kimdir",
@@ -259,7 +260,8 @@ window.EKOKUMA_P76E = [
     +"Denge siyasetinin bilinen bir zaafı vardır: dengelediğin güç bir gün kendi ağırlığını dayatır. Sömürgesi olmadığı için seçilen ortak, on altı yıl sonra imparatorluğu kendi savaşına ortak edecekti.",
   kesinlik:"kesin",
   olay:["1898-10-18|Wilhelm"],
-  kaynak:"TDV: almanya (gövde okundu — 1790 ittifakı, 1798'de ilk elçi, Moltke 1835-1839, von der Goltz ve Krupp-Mauser alımları, 1889 ve 1898 ziyaretleri, 18 Ekim İstanbul · 25 Ekim Hayfa · 29 Ekim Kudüs takvimi, \"üç yüz milyon müslümanın dostu\" ilânı ve Zeytindağı kilisesi, Almanya'nın ve Osmanlı'nın yaklaşma sebepleri, 5 Mart 1903 Bağdat Demiryolu anlaşması ve İngiliz tepkisi)" },
+  kaynak:"TDV: almanya (gövde okundu — 1790 ittifakı, 1798'de ilk elçi, Moltke 1835-1839, von der Goltz ve Krupp-Mauser alımları, 1889 ve 1898 ziyaretleri, 18 Ekim İstanbul · 25 Ekim Hayfa · 29 Ekim Kudüs takvimi, \"üç yüz milyon müslümanın dostu\" ilânı ve Zeytindağı kilisesi, Almanya'nın ve Osmanlı'nın yaklaşma sebepleri, 5 Mart 1903 Bağdat Demiryolu anlaşması ve İngiliz tepkisi)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV almanya + Ö. Kürşad Karacagil, II. Wilhelm'in Osmanlı İmparatorluğu'nu Ziyareti ve Mihmandarı Mehmed Şakir Paşa'nın Günlüğü (1898), Türkiyat Mecmuası 24 (2014) s. 73-97 [dergipark article-file/173120]; 18 Ekim Dolmabahçe, 25 Ekim akşamı Hayfa, 29 Ekim Kudüs'e hareket." },
 
 // ── Mürzsteg ────────────────────────────────────────────────────────────────
 { id:"sebep-sonuc-murzsteg-1903", baslik:"Mürzsteg reform programı (1903) — Makedonya meselesi", tur:"sebep-sonuc",
@@ -418,6 +420,7 @@ window.EKOKUMA_P76E = [
     +"Bir sınırın çizilmesi bir harita işlemidir; o sınırın iki yanındaki insanların yer değiştirmesi ise onlarca yıl sürer.",
   kesinlik:"kesin",
   olay:["1909-04-19|Türk-Bulgar Protokolü","1885-09-18|Doğu Rumeli"],
-  kaynak:"TDV: bulgaristan (gövde okundu — Ayastefanos'un Büyük Bulgaristan'ı ve Berlin'in küçültmesi, prensliğe giren şehirlerin listesi, Doğu Rumeli vilâyetini oluşturan altı sancak, 1885'te birleşme, 5 Ekim 1908 bağımsızlık ilânı, 1909 İstanbul protokolünün Rumeli demiryolu ve tazminat meselelerini kapsaması, 500.000-600.000 rakamı, Filibe sancağında 1875'te 300.000 → 1878'de 15.000, 1893-1902 arası 72.524 göçmen, 1913'te 115.883 iskân talebi) · TDV: rumeli-demiryolu (1909'da 42 milyon franklık tazminat) · TDV: makedonya (Ayastefanos-Berlin farkı ve Makedonya'nın Osmanlı'da kalması)" }
+  kaynak:"TDV: bulgaristan (gövde okundu — Ayastefanos'un Büyük Bulgaristan'ı ve Berlin'in küçültmesi, prensliğe giren şehirlerin listesi, Doğu Rumeli vilâyetini oluşturan altı sancak, 1885'te birleşme, 5 Ekim 1908 bağımsızlık ilânı, 1909 İstanbul protokolünün Rumeli demiryolu ve tazminat meselelerini kapsaması, 500.000-600.000 rakamı, Filibe sancağında 1875'te 300.000 → 1878'de 15.000, 1893-1902 arası 72.524 göçmen, 1913'te 115.883 iskân talebi) · TDV: rumeli-demiryolu (1909'da 42 milyon franklık tazminat) · TDV: makedonya (Ayastefanos-Berlin farkı ve Makedonya'nın Osmanlı'da kalması)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV bulgaristan + Şahin Doğan, Rus Kaynakları Işığında Bulgaristan'ın Bağımsızlık İlanı, Balkan Araştırma Enstitüsü Dergisi 9/2 (2020) s. 305-329: 5 Ekim 1908 Tırnova'da bağımsızlık töreni, 19 Nisan 1909'da Bulgar temsilci Lyapçev'in İstanbul'da Türk-Bulgar protokolünü imzalaması ve Osmanlı'nın bağımsızlığı tanıması." }
 
 ];

@@ -249,7 +249,8 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1386-06-01|Frenkyazısı"],
   kaynak:"TDV: murad-i (savaşın sebebi ve önemi, Sırp askerlerinin cezası, Nefîse Hatun'un aracılığı) · TDV: karamanogullari (işgal edilen yerler, Beyşehir, 1397)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV murad-i ve karamanogullari + Feridun M. Emecen, Osmanlı Araştırmaları 49 (2017) s. 57-88 ve Tunay Karakök, 19 Mayıs Sosyal Bilimler Dergisi 7/2 (2026) s. 63-82: savaş 1386 sonu - 1387 başı (1386/1387) arasında, Neşrî'deki fetihnâmeye dayanır." },
 
 // ── 12 · 1391-1402 İstanbul ablukası ─────────────────────────────────────
 { id:"savas-istanbul-ablukasi-1391-1402", tur:"savas-hikayesi",
@@ -268,7 +269,8 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1391-10-01|İstanbul","1394-01-01|İstanbul"],
   kaynak:"TDV: bizans (Manuel'in tahta çıkışı, 1391 ablukası ve şartları, Ankara'nın Bizans'a etkisi) · TDV: bayezid-i (1394 kuşatması, Niğbolu, Anadoluhisarı, Boucicaut, Timur) · TDV: istanbul (kuşatmaların sayısı)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV bayezid-i + Ferhan Kırlıdökme Mollaoğlu, Sultan I. Bayezid Dönemine Ait Grekçe Bir Anlatı (Paul Gautier, Revue des Études Byzantines 23, 1965, s. 100-117 neşrine dayanır): Osmanlıların İstanbul kuşatması 1394-1402, kuşatma 1402'ye kadar sürdü." },
 
 // ── 13 · 1403 Ulubat ─────────────────────────────────────────────────────
 { id:"savas-ulubat-1403", tur:"savas-hikayesi",
@@ -535,7 +537,8 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1480-07-28|Rodos"],
   kaynak:"TDV: rodos (filo, süre, d'Aubusson, 28 Temmuz ve 3 Ağustos, surların yenilenmesi) · TDV: mehmed-ii (şövalyelerle ilişkiler, iki yönlü sefer, 23 Mayıs başlangıcı) · TDV: mesih-pasa (azil) · TDV: mehmed-ii (Otranto)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV rodos + Tuğrulhan Karaduman, Akademik Tarih ve Düşünce Dergisi 7/2 (2020) s. 1221-1236: Mesih Paşa donanması 23 Mayıs 1480'de harekete geçti, üç ay kuşatma, 28 Temmuz'daki son hücum başarısız, donanma kuşatmayı kaldırıp ayrıldı." },
 
 // ── 26 · 1481 Yenişehir: Bayezid ve Cem ─────────────────────────────────
 { id:"savas-yenisehir-cem-1481", tur:"savas-hikayesi",
@@ -614,7 +617,8 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1516-08-02|Aden"],
   kaynak:"TDV: selman-reis (Süveyş donanması, Hindistan seferi, Zebîd, Aden kuşatması, Cidde savunması) · TDV: aden (1538 fethi)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV selman-reis + Yasemin Barlak, Pamukkale Üniversitesi İlahiyat Fakültesi Dergisi 8/1 (2021) s. 336-359: Memlûk donanması 1516 başında Cidde ve Kamarân'a geldi, Zebid'e girdi, Aden'e ulaştı ve Aden alınamadı (s. 343-344)." },
 
 // ── 30 · 1532 Alman Seferi ve Güns ──────────────────────────────────────
 { id:"savas-alman-seferi-guns-1532", tur:"savas-hikayesi",
@@ -857,7 +861,8 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"rivayet",
   olay:["1387-11-01|İran"],
   kaynak:"TDV: timur (İran'ın parçalanmışlığı, üç yıllık sefer, Toktamış, beş yıllık sefer) · TDV: muzafferiler (İsfahan'ın teslimi ve katliam, Muzafferîlerin sonu) · TDV: ahmed-celayir (Tebriz'in yağması, Bağdat'a taşınma)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV timur ve muzafferiler + Soylar ve Yıldırım, Avrasya Uluslararası Araştırmalar Dergisi 12/41 (2024) s. 281-296: Timur 1386-1388 yıllarını kapsayan ve dönemin kaynaklarında İran'a yapılan üç yıllık sefer olarak anılan harekâtı yaptı (Yezdî, Mar'aşî atıflı)." },
 
 // ── 42 · 1393 ve 1401 Timur'un Bağdat işgalleri ─────────────────────────
 { id:"savas-timur-bagdat-1393-1401", tur:"savas-hikayesi",
@@ -876,7 +881,8 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1393-08-29|Bağdat","1401-01-01|Bağdat"],
   kaynak:"TDV: timur (1393 işgali ve sonrası) · TDV: bagdat (iki işgalin sonuçları) · TDV: ahmed-celayir (kaçışlar, Osmanlı'ya iltica, 1405, 1410) · TDV: celayirliler (Ankara'ya giden süreç)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV timur ve bagdat + Tia Wheeler, Baghdad during the Early Timurid Era, Medinetü's-Selam Sempozyumu (İstanbul, 7-9 Kasım 2008): Timur'un 1393 ve 1401 Bağdat saldırıları (İbn Arabşah ve Yezdî)." },
 
 // ── 43 · 1402 Timur'un İzmir kuşatması ──────────────────────────────────
 { id:"savas-timur-izmir-1402", tur:"savas-hikayesi",
@@ -934,7 +940,8 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1414-01-01|Antep","1418-01-01|Darende"],
   kaynak:"TDV: dulkadirogullari (Antep valiliği, Osmanlı dostluğu, 1414 ve 1418, Karaman seferi, Kayseri)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV dulkadirogullari + Ayegül Kılıç, Avrasya Uluslararası Araştırmalar Dergisi 9/27 (2021) s. 438-460: Sultan Şeyh 1414'te Antep ve Darende'yi Dulkadirli'den aldı; Mehmed Bey Darende'yi geri alsa da 1417'de Darende, Besni ve Harput Dulkadirlilerden alındı." },
 
 // ── 46 · 1467-1469 Karakoyunlu Devleti'nin sonu ─────────────────────────
 { id:"savas-karakoyunlu-sonu-1467-1469", tur:"savas-hikayesi",
@@ -973,7 +980,8 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1510-12-02|Merv"],
   kaynak:"TDV: seybani-han (Merv kuşatması, mektuplar, kuvvetler, ölüm, kafatası ve deri) · TDV: sah-ismail (1512 Ubeydullah Han) · TDV: safeviler (Horasan'ın durumu, Merv ve Herat)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV seybani-han + Abdulkadir Macit, Eskişehir Osmangazi Üniversitesi İlahiyat Fakültesi Dergisi 11/2 (2024) s. 666-688 ve Remziye Çelik, Türk Dünyası Araştırmaları 130/257 (2022) s. 287-308: Merv Savaşı 1510 (H. 916), Şeybânî Han savaşta öldürüldü." },
 
 // ── 48 · 1519 Centla (KUTU-VERI-1015, 0045/H-0007) ─────────────────────────
 { id:"savas-centla-1519", tur:"savas-hikayesi",

@@ -136,7 +136,8 @@ window.EKOKUMA_P77B = [
     +"TDV'nin hükmü ölçülüdür: bu faaliyetler belli ölçüde başarı sağladı, ama karşılaşılan siyasî ve fikrî güçlükler umulan somut sonuçlara ulaşılmasına daima engel oldu. Avrupa'nın korkusu gerçekti; korkunun büyüklüğü ise kısmen İstanbul'da imal ediliyordu. İki okuma birbirini dışlamaz: caydırıcılık, karşı tarafın inandığı kadar işler.",
   kesinlik:"tartışmalı",
   olay:["1876-08-31|Abdülhamid"],
-  kaynak:"TDV: ittihad-i-islam (Kanûn-ı Esâsî md. 3, 1878 kayıpları ve nüfus oranı, halife unvanının öne çıkarılması, propaganda yayınları, Hindistan müslümanları, Buharalı Süleyman Efendi ve Vámbéry raporları, başarı değerlendirmesi) · TDV: abdulhamid-ii (panislâmizm siyaseti, Kureyş iddiası ve Mısır hidivi, uzak ülkelere gönderilen âlimler, Hicaz Demiryolu, İslâmiyet yeniden hortluyor raporları, Arabistan değerlendirmesi)" },
+  kaynak:"TDV: ittihad-i-islam (Kanûn-ı Esâsî md. 3, 1878 kayıpları ve nüfus oranı, halife unvanının öne çıkarılması, propaganda yayınları, Hindistan müslümanları, Buharalı Süleyman Efendi ve Vámbéry raporları, başarı değerlendirmesi) · TDV: abdulhamid-ii (panislâmizm siyaseti, Kureyş iddiası ve Mısır hidivi, uzak ülkelere gönderilen âlimler, Hicaz Demiryolu, İslâmiyet yeniden hortluyor raporları, Arabistan değerlendirmesi)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV ittihad-i-islam + Gün, Dicle Akademi Dergisi 4/2 (2024) s. 164-182 ve Sancak, Gümüşhane Üniversitesi Sosyal Bilimler Dergisi 14/2 (2023) s. 632-646: Hindistan'da konsolosluk açma siyaseti, 23 Aralık 1876 Tersane Konferansı günü meşrutiyetin ilanı." },
 
 // ── V. Mehmed Reşad ─────────────────────────────────────────────────────────
 { id:"p77b-kimdir-mehmed-v-resad-sahsiyet", tur:"kimdir",
