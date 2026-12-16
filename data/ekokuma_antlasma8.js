@@ -22,7 +22,7 @@ window.EKOKUMA_ANTLASMA8 = [
   metin: "TDV 'Yemen' maddesine göre Habeş beylerbeyiliğinden Yemen'e tayin edilen Câfer Paşa (1607-1612) döneminde, Osmanlı idaresiyle Zeydî imamı Kāsım b. Muhammed arasındaki anlaşmazlık on senelik bir antlaşmayla çözüldü (1608). Maddede şartlar sayılmaz; hüküm olarak yalnız on yıllık süre ve anlaşmazlığın bu yolla yatıştırılması kayıtlıdır. Bu düzen kalıcı olmadı: 1612-1616 arasında Kāsım'ın Sa'de'de yeniden ayaklanması ve iki yıl süren mücadeleyle bu düzen bozuldu. Toprak devri veya sınır çizgisi maddede verilmiyor.",
   kesinlik: "kesin",
   kaynak: "TDV: yemen (Osmanlılar dönemi — Câfer Paşa, İmam Kāsım b. Muhammed'le on senelik antlaşma, 1608; Kāsım'ın Sa'de'de ayaklanması)",
-  ic_not: "Gün TDV'de yok: kronoloji maddesi 1608-01-01 yıl hassasiyetindedir. Şartlar (sınır, vergi) TDV'de verilmediğinden yazılmadı."
+  ic_not: "Gün TDV'de yok: kronoloji maddesi 1608-01-01 yıl hassasiyetindedir. Şartlar (sınır, vergi) TDV'de verilmediğinden yazılmadı. | K6 çift teyit: TDV yemen + Tuchscherer, Chronologie du Yémen (1506-1635), Chroniques Yéménites 8 (2000), journals.openedition.org/cy/11, tam metin (1607 ve 1608 girişleri). Câfer Paşa Sinân Paşa'nın yerine 1607'de atanır, Mart 1608'de imam Kāsım'la on yıllık barış imzalar: yıl ve süre uyuşuyor. EK: Tuchscherer ayı Mart verir, imamın elinde kalan yerler Ahnûm, Şahâra, Hayma, Zulayma, Berat, Vâdi'a. FARK: kartın 1612-1616 Sa'de ayaklanması iddiası okunmadı."
 },
 
 // ── 1619 YEMEN: MEHMED PAŞA — ZEYDÎLER ───────────────────────────────────
@@ -34,7 +34,7 @@ window.EKOKUMA_ANTLASMA8 = [
   metin: "TDV 'Yemen' maddesine göre Yemen beylerbeyi Mehmed Paşa (1616-1622) San'a'ya geldiğinde 1608 antlaşması süresini doldurduğundan çatışmalar yeniden başlamıştı. Nihayet barış sağlandı ve Mehmed Paşa ile Zeydîler arasında on yıl sürmesi planlanan bir antlaşma imzalandı (1028/1619). Verilen tek somut hüküm şudur: Osmanlı askerleri İmam Kāsım'ın ele geçirdiği topraklardan geri çekilecekti. Barış planlanan on yılı doldurmadı: 1626'da İmam Müeyyed barışı bozdu.",
   kesinlik: "kesin",
   kaynak: "TDV: yemen (Mehmed Paşa 1616-1622; 'on yıl sürmesi planlanan bir antlaşma' 1028/1619; askerlerin İmam Kāsım'ın ele geçirdiği topraklardan çekilmesi)",
-  ic_not: "Gün TDV'de yok (1028/1619: yıl hassasiyeti). Çekilen toprakların adı maddede sayılmaz; haritaya konmadı."
+  ic_not: "Gün TDV'de yok (1028/1619: yıl hassasiyeti). Çekilen toprakların adı maddede sayılmaz; haritaya konmadı. | K6 kısmî teyit (çift teyit DEĞİL): TDV Yemen + TDV Müeyyed-Billâh (kureansiklopedi.com yansısı; farklı madde ama aynı ansiklopedi, bağımsızlık sınırlı) — Mehmed Paşa ile imam Kāsım antlaşması Cemâziyelevvel 1028 (Nisan-Mayıs 1619) ve barışın Ramazan 1035 (1626) bozulması uyuşur; FARK/okunmadı: on yıl süre ve askerlerin geri çekilmesi ikinci kaynakta yok, Baştürk 2013 (Fırat Üniv. OADA IX/1) 1619'u kapsamıyor."
 },
 
 // ── 1626 YEMEN: BARIŞIN BOZULMASI, SAN'A KUŞATILIR ───────────────────────
@@ -46,7 +46,7 @@ window.EKOKUMA_ANTLASMA8 = [
   metin: "TDV 'Yemen' maddesine göre 1036'da (1626) İmam Müeyyed ile barış bozuldu; Zeydîler San'a'nın kuzey kesimini zaptetti. İmam Müeyyed kardeşleriyle San'a'yı kuşattı ve şehre erzak girişini yasakladı; bunun üzerine beylerbeyi Haydar Paşa ordusuyla birlikte San'a'dan ayrıldı. Haydar Paşa'nın yerine getirilen Ahmed Paşa yolda Cidde'de Mekke şerifi tarafından zehirletilerek öldürüldü; Habeş beylerbeyi Aydın Paşa 1628'de Yemen beylerbeyi tayin edildiyse kuşatılan şehre giremedi. Haydar Paşa 1629'da bir anlaşmayla San'a'yı İmam Müeyyed'e bırakmak zorunda kaldı. Bu madde bir antlaşma değil, 1619 on yıllık barışının çöküşüdür; TDV 1619 barışının bozulduğu yıl olarak 1626'yı verir.",
   kesinlik: "kesin",
   kaynak: "TDV: yemen (1036/1626 barışın bozulması; San'a'nın kuzeyinin zaptı ve kuşatma; Ahmed Paşa'nın Cidde'de zehirlenmesi; Aydın Paşa 1628; 1038/1629 San'a'nın İmam Müeyyed'e bırakılması)",
-  ic_not: "Kuşatmanın gün ve ayı TDV'de yok (1626: yıl hassasiyeti)."
+  ic_not: "Kuşatmanın gün ve ayı TDV'de yok (1626: yıl hassasiyeti). | K6 kısmî teyit (çift teyit DEĞİL): TDV yemen + Tuchscherer, Chronologie du Yémen (1506-1635), Chroniques Yéménites 8 (2000), journals.openedition.org/cy/11, tam metin. Barışın 1626'da bozulması (Ekim başı, imamın kadısının öldürülmesi), Sana'nın kuşatılması (1627), Haydar Paşa'nın 1629'da Sana'dan ayrılması uyuşuyor. FARK: kuşatma 1627'ye konur; Ahmed Paşa'nın Cidde'de zehirlenmesi ve Aydın Paşa 1628 kaynakta yok."
 },
 
 // ── 1630 YEMEN: KANSU PAŞA — İMAM MÜEYYED ────────────────────────────────
@@ -58,7 +58,7 @@ window.EKOKUMA_ANTLASMA8 = [
   metin: "TDV 'Yemen' maddesine göre 1629'da Yemen'e vezir ve serasker olarak gönderilen Kansu Paşa 20.000'den fazla askerle geldi. Kethüdâsının Taiz'e yolladığı 7-8000 kişilik ordu 1039 Ramazanında (Nisan 1630) yaklaşık 100.000 Zeydî tarafından kuşatılıp ağır kayıp verince Kansu Paşa Muhâ'ya çekilip surları tahkim ettirdi; ardından Muharrem 1040'ta (Ağustos 1630) İmam Müeyyed'le bir anlaşma yaptı. Anlaşmanın şartları maddede verilmez. Anlaşma 1043'te (1633) bozuldu: Zebîd teslim oldu, Kansu Paşa Hasan b. Kāsım'la anlaşıp Yemen'i terk etti ve Muhâ da 22 Ekim 1635'te boşaltıldı.",
   kesinlik: "kesin",
   kaynak: "TDV: yemen (Kansu Paşa 1629; Taiz bozgunu 1039 Ramazanı / Nisan 1630; Muharrem 1040 / Ağustos 1630 anlaşması; 1043/1633 bozulması; 10 Cemâziyelevvel 1045 / 22 Ekim 1635 Muhâ'nın boşaltılması)",
-  ic_not: "Muharrem 1040 = Ağustos 1630 TDV ifadesidir; kronolojideki 1630-08-01 ayın ilk günü olarak genişletilmiş ay hassasiyetidir, günü kaynakta yok."
+  ic_not: "Muharrem 1040 = Ağustos 1630 TDV ifadesidir; kronolojideki 1630-08-01 ayın ilk günü olarak genişletilmiş ay hassasiyetidir, günü kaynakta yok. | K6 kısmî teyit (çift teyit DEĞİL): TDV yemen + Tuchscherer, Chronologie du Yémen (1506-1635), Chroniques Yéménites 8 (2000), journals.openedition.org/cy/11, tam metin. Kansu Paşa 1629'da atanır, Mısır'dan asker getirir, Mayıs 1630'da Taiz'de başarısız olur, Ağustos başında imamla anlaşma yapar (Muharrem 1040 = Ağustos 1630 uyuşuyor, gün verilmez); anlaşmayı 1634'te bozar (kart 1043/1633: Hicrî yıl 1633-34'e denk); Osmanlılar Ekim 1635 ortası ayrılır. FARK: 100.000 Zeydî ve 7-8000 asker sayıları, Zebîd'in teslimi (Tuchscherer: 1635) kaynakta yok."
 },
 
 // ── 1448 DAGNO BARIŞI ────────────────────────────────────────────────────
@@ -94,7 +94,7 @@ window.EKOKUMA_ANTLASMA8 = [
   metin: "TDV 'Eflak' maddesine göre Nicolae Alexandru'nun oğlu Vlaicu (1364-1377) Macar Kralı Lajos'tan zeâmet şeklinde toprak alıp onun tâbiliğini kabul etmişti; Osmanlı Padişahı I. Murad'ın tâbiliğini kabul eden Bulgar Çarı Şişman'a karşı mücadele verdi. Bu sırada Vlaicu'nun kuvvetleri Osmanlı birlikleriyle de savaşıp küçük başarılar kazandı (1368); TDV bunu Osmanlılar'la Romenler'in ilk karşılaşması sayar. Türkler'in Balkanlar'daki ilerlemesinin önemini anlayan Vlaicu 1373'te I. Murad'la antlaşma imzaladı. Maddede şartlar (haraç, tâbilik derecesi) sayılmaz; kayıtlı olan yalnız antlaşmanın yapıldığıdır.",
   kesinlik: "kesin",
   kaynak: "TDV: eflak (Vlaicu 1364-1377; Macar tâbiliği; 1368 çarpışması; 1373'te I. Murad ile antlaşma)",
-  ic_not: "Yalnız yıl (1373) kaynakta var; kronolojideki 1373-01-01 yıl hassasiyetidir. Haraç veya sınır hükmü yazılmadı: TDV vermiyor."
+  ic_not: "Yalnız yıl (1373) kaynakta var; kronolojideki 1373-01-01 yıl hassasiyetidir. Haraç veya sınır hükmü yazılmadı: TDV vermiyor. | K6 kısmî teyit (çift teyit DEĞİL): TDV eflak + Marculeț, Buridava 9 (Vâlcea müzesi yıllığı), s.163-174 (tam metin). Vlaicu-Osmanlı çarpışması Vidin 1368 veya 1369 (kart 1368, makale 1368 en olası): uyuşuyor. FARK: makale barışı/ilişkilerin düzenlenmesini 1373 diye değil Eylül 1371 (post quem) ile Mayıs 1373 (ante quem) arasına koyar, kesin yıl vermez; Osmanlı tâbiliği olmadığını belirtir; yazılı antlaşma metni yok."
 },
 
 // ── 1881 BARDO ANTLAŞMASI ────────────────────────────────────────────────
@@ -142,7 +142,7 @@ window.EKOKUMA_ANTLASMA8 = [
   metin: "TDV 'İran' maddesine göre Nâdir, 1730'da İsfahan'ı ele geçirip II. Tahmasb'ı tahta oturttuktan sonra beş yıl boyunca giriştiği savaşlarla Osmanlılar'a kaptırılan bütün toprakları geri aldı; 1733'te kuşattığı Bağdat'ı zaptedemese de Gence, Tiflis ve Erivan'ı yeniden topraklarına kattı. Aynı şekilde Ruslar'la da başarılı mücadele edip 1735 tarihli Gence Antlaşması ile Derbend ve Bakü'yü geri aldı. Bu iki kronoloji maddesi aynı antlaşmayı iki yönden anlatır (Derbend-Bakü'nün iadesi; Rusya'nın Hazar kıyısından çekilmesi).",
   kesinlik: "kesin",
   kaynak: "TDV: iran (Nâdir 1730-1735 savaşları; 1733 Gence, Tiflis, Erivan; 1735 tarihli Gence Antlaşması ile Derbend ve Bakü'nün geri alınması)",
-  ic_not: "TDV yalnız yıl (1735) verir; kronolojideki 21 Mart 1735 günü TDV iran gövdesiyle doğrulanmadı, başka kaynağa dayanır. Rusya'nın Hazar kıyısından çekilme ayrıntıları TDV iran gövdesinde yok."
+  ic_not: "TDV yalnız yıl (1735) verir; kronolojideki 21 Mart 1735 günü TDV iran gövdesiyle doğrulanmadı, başka kaynağa dayanır. Rusya'nın Hazar kıyısından çekilme ayrıntıları TDV iran gövdesinde yok. | K6 kısmî teyit (çift teyit DEĞİL): TDV iran + Gozalova, Reconstructing the Past: J. Historical Studies 2/2 (2024), 40-50 (tam metin, Treaty of Ganja bölümü). Gence Antlaşması 10 Mart 1735, Rusya Bakü'yü bir haftada Derbend'i iki ayda boşaltır, Hazar toprakları Nâdir'e döner: uyuşuyor. FARK: makale takvimi belirtmiyor (Rus kaynakları Jülyen; 10 Mart Jülyen = 21 Mart Gregoryen, kronoloji gününü destekler ama kaynakta açık değil); 1733 Gence-Tiflis-Erivan iddiası makalede yok."
 },
 
 // ── 1783 GEORGIEVSK ──────────────────────────────────────────────────────
@@ -154,7 +154,7 @@ window.EKOKUMA_ANTLASMA8 = [
   metin: "TDV 'Gürcistan' maddesine göre bölge Osmanlı Devleti, İran ve Rusya arasında nüfuz mücadelesine sahne olunca Kartli Çarı II. Irakli, Rusya himayesini tercih etti ve siyasî bağımsızlığının tanınması şartıyla Ruslar'la anlaşma imzaladı (1783). TDV'ye göre bunun devamında 1795'te İran Şahı Âgā Muhammed Gürcistan'a sefer düzenleyip Tiflis'i tahrip etti; Rus Çarı I. Pavel 1800'de Kartli ve Kahet çarlığını feshedip 12 Eylül 1801'de Rusya'nın bir eyaleti ilân etti.",
   kesinlik: "kesin",
   kaynak: "TDV: gurcistan (II. Irakli'nin 1783'te Rusya himayesini kabul eden anlaşması; 1795 İran seferi; 1800-1801 çarlığın feshi ve Rus eyaleti ilânı)",
-  ic_not: "Anlaşmanın günü (24 Temmuz) TDV gürcistan gövdesinde yok, yalnız 1783."
+  ic_not: "Anlaşmanın günü (24 Temmuz) TDV gürcistan gövdesinde yok, yalnız 1783. | K6 kısmî teyit (çift teyit DEĞİL): TDV gürcistan + Morkva, Cappadocia J. of Area Studies 3/2 (2021), 160-175 (tam metin, Georgievsk bölümü). 1783 Georgievsk Rus himayesi, 1795 Tiflis'in İran'ca yağması (23 Eylül), 12 Eylül 1801 manifestosu uyuşuyor. FARK: makale antlaşmayı 24 Temmuz (4 Ağustos) 1783 verir; 24 Temmuz Jülyendir, Gregoryen gün 4 Ağustos. Makaleye göre madde 4 bağımsız dış politikayı kaldırır; bağımsızlığın tanınması şartı okunmadı. 22 Aralık 1800 fesih manifestosunu Pavel imzaladı, 12 Eylül 1801 manifestosu I. Aleksandr'a aittir."
 }
 
 ];
