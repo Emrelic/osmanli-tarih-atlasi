@@ -191,7 +191,8 @@ window.EKOKUMA_P76B = [
     +"Gemi yolculuğunun ara limanları, Belçika-Prusya-Avusturya ayağındaki şehirler ve o duraklardaki günler, başvurulan ansiklopedi maddesinde ve incelenen iki akademik makalede gün gün verilmiyor; bu ayrıntı için seyahate ayrılmış müstakil bir monografi gerekir. Burada uydurulmuş bir güzergâh YAZILMADI.",
   kesinlik:"kesin",
   olay:["1867-06-21","1867-07-01|Abdülaziz"],
-  kaynak:"TDV: abdulaziz (Cevdet Küçük) · Aziz Tekdemir, “1867 Paris Sergisi ve Sultan Abdülaziz'in Sergiyi Ziyareti”, Trakya Üniversitesi Edebiyat Fakültesi Dergisi 3/6 (Temmuz 2013), s. 1-19 (Ruznamçe-i Cerîde-i Havâdis ve Ahmed Lütfî Efendi Vak'anüvis tarihine dayanarak). Ayrıntılı güzergâh için işaret edilen monografi: Nihat Karaer, Paris, Londra, Viyana: Abdülaziz'in Avrupa Seyahati, Ankara 2007" },
+  kaynak:"TDV: abdulaziz (Cevdet Küçük) · Aziz Tekdemir, “1867 Paris Sergisi ve Sultan Abdülaziz'in Sergiyi Ziyareti”, Trakya Üniversitesi Edebiyat Fakültesi Dergisi 3/6 (Temmuz 2013), s. 1-19 (Ruznamçe-i Cerîde-i Havâdis ve Ahmed Lütfî Efendi Vak'anüvis tarihine dayanarak). Ayrıntılı güzergâh için işaret edilen monografi: Nihat Karaer, Paris, Londra, Viyana: Abdülaziz'in Avrupa Seyahati, Ankara 2007",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, 21 Haziran ayrılış, 7 Ağustos dönüş, Napolyon daveti, refakat edenler, Toulon girişi, Belçika-Prusya-Avusturya uğrakları): TDV Abdülaziz + Tekdemir 2013 + Yurtbilir, Eklektik Sosyal Bilimler Dergisi 2/1 (2024), s. 129-160. Gün düzeyi teyit edilmedi: 1 Temmuz ödül töreni (okunmadı); Paris'ten ayrılış Yurtbilir'de 11 Temmuz akşamı geç saat (kart 12 Temmuz diyor); Londra ziyaretinin talebi Yurtbilir'e göre Osmanlı hükûmetinden gelmiş (kart Victoria davetini yazıyor)." },
 
 { id:"seyahat-abdulaziz-1867-ingiltere", baslik:"Abdülaziz Londra'da (1867) — dokuz günlük İngiltere ziyareti", tur:"sebep-sonuc",
   kisa:"Londra ayağı dokuz gün sürdü: Dover'a çıktı, Buckingham Sarayı'nda kaldı, Spithead'de kendisi için donanma geçit töreni yapıldı ve Dizbağı nişanı verildi.",
@@ -321,7 +322,8 @@ window.EKOKUMA_P76B = [
     +"Hal'inden beş gün sonraki ölümü, intihar mı cinayet mi sorusuyla bugüne kadar geldi. Bu mesele bu kartın konusu değildir; ayrı bir kartta ele alınmıştır.",
   kesinlik:"tartismali",
   olay:["1876-05-30","1876-06-04","1861-06-25"],
-  kaynak:"TDV: abdulaziz (Cevdet Küçük)" },
+  kaynak:"TDV: abdulaziz (Cevdet Küçük)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, ney ve lavta çalması, bestecilik, Batı müziği ve tiyatroya tutumunun Avrupa seyahati sonrası yumuşaması): TDV Abdülaziz + İnönü Üniversitesi Uluslararası Sosyal Bilimler Dergisi 7/2 (2018). Gün düzeyi teyit edilmedi: israf, donanma harcamaları, saray orkestrasının kaldırılıp yeniden kurulması ve genel hüküm okunmadı." },
 
 // ══════════════════════════════════════════════════════════════════════════
 // H-0031 · Tersane (İstanbul) Konferansı — dayatma ve dağılmanın sonucu
@@ -562,7 +564,8 @@ window.EKOKUMA_P76B = [
     +"Haritada bir sınır çizgisi değişir ve gözle görülür. Nüfusun yer değiştirmesi haritada görünmez ama etkisi daha uzun sürer: sonraki elli yılın siyasî kadroları, göç etmiş ailelerin çocuklarıdır.",
   kesinlik:"kesin",
   olay:["1878-08-01","1878-03-03"],
-  kaynak:"TDV: doksanuc-harbi (Mahir Aydın) · kars (Tufan Gündüz) · abdulhamid-ii (Cevdet Küçük) · bulgaristan (Mehmet İpşirli vd.). Dikkat: Toplam muhacir sayısı için rakam verilmemiş; \"yüz binlerle ifade edilir\" ifadesi aynen aktarıldı, sayı UYDURULMADI" },
+  kaynak:"TDV: doksanuc-harbi (Mahir Aydın) · kars (Tufan Gündüz) · abdulhamid-ii (Cevdet Küçük) · bulgaristan (Mehmet İpşirli vd.). Dikkat: Toplam muhacir sayısı için rakam verilmemiş; \"yüz binlerle ifade edilir\" ifadesi aynen aktarıldı, sayı UYDURULMADI",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, 93 Harbi sonrası yüz binleri bulan muhacir akını, İstanbul'a ve Anadolu'ya göç, Anadolu'da iskân): TDV Doksanüç Harbi/Kars/Abdülhamid II/Bulgaristan + Çaparlar-Kalaycı, Avrasya Uluslararası Araştırmalar Dergisi 10/33 (2022), s. 183-197. Gün düzeyi teyit edilmedi: 20 Mayıs 1878 baskın girişimi, Kars bölgesi iskânı ve 1897 sayımı okunmadı." },
 
 { id:"harp93-kibris-ve-ingiltereye-yaslanma", baslik:"Kıbrıs'ın İngiltere'ye bırakılması (1878) — Berlin'in bedeli", tur:"sebep-sonuc",
   kisa:"Ayastefanos'tan kurtulmanın bedeli bir ada oldu: Kıbrıs'ın idaresi, Berlin'de alınacak destek karşılığında kongreden bir ay önce İngiltere'ye devredildi.",

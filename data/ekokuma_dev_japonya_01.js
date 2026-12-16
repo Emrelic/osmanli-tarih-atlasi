@@ -209,7 +209,7 @@ window.EKOKUMA_DEVJAPONYA01 = [
     "■ SONRASI\n" +
     "1870'lerin başında Tokyo ile Yokohama arasında ilk demiryolu açıldı. Gerçek dumanlar çıkaran trenler yeni Japonya'nın ressamlarının en sevdiği konulardan biri oldu. Telgraf telleri de aynı yıllarda görünmeye başladı. Hediye trenin bu hattı \"doğurduğunu\" söylemek abartı olur. Yine de iki sahne yan yana konunca, ülkenin yirmi yılda kat ettiği yol görülüyor.",
   kaynak:"John W. Dower, \"Black Ships & Samurai\", MIT Visualizing Cultures, \"Gifts\" bölümü — https://visualizingcultures.mit.edu/black_ships_and_samurai/bss_essay07.html ; aynı yazar, \"Throwing Off Asia\", \"Civilization & Enlightenment\" — https://visualizingcultures.mit.edu/throwing_off_asia_01/toa_essay02.html",
-  ic_not:"Tam metin okundu (bss_essay07, toa_essay02). 'Beş kilometre' = 3 mil çevirisi." },
+  ic_not:"Tam metin okundu (bss_essay07, toa_essay02). 'Beş kilometre' = 3 mil çevirisi. ÇİFT TEYİT (UMIT 16.12.2026, 13 Mart 1854 hediyelerin teslimi, telgraf cihazları, küçük lokomotif ve vagon, Audubon, viski ve patates): Dower MIT Visualizing Cultures + Perry Narrative 1856 cilt I (birincil metin neşri, hediye listesi ve teslim bölümü). Gün düzeyi teyit edilmedi: 370 yarda ray, 3 mil tel, çeyrek ölçek, 1872 demiryolu ve Dower yorumları okunmadı." },
 
 // ── 11 · Meiji sloganı ─────────────────────────────────────────────────────
 { id:"japonya-sebep-barbarlari-kov", tur:"sebep-sonuc",

@@ -127,7 +127,8 @@ window.EKOKUMA_P76E = [
     +"İstanbul-Bağdat bağlantısı ancak Ekim 1918'de tamamlanabildi; hat 10 Ocak 1928'de Türkiye Cumhuriyeti tarafından satın alınarak devletleştirildi.",
   kesinlik:"kesin",
   olay:["1888-09-24|Haydarpaşa-Ankara demiryolu"],
-  kaynak:"TDV: bagdat-demiryolu (gövde okundu — 24 Eylül 1888 imtiyazı ve Alfred von Kaulla, 4 Ekim 1888 sözleşmesi, 15.000 frank/km, 4 Mart 1889 şirket, 1899-1903 uzatma takvimi, 275.000 franklık tahviller, 99 yıllık imtiyaz, Ekim 1918 bağlantı, 10 Ocak 1928 devletleştirme) · TDV: almanya (Osmanlı'nın Almanya'yı tercih sebebi, Moltke 1835-1839, von der Goltz ve Krupp-Mauser alımları, Deutsche Bank'ın 1888 imtiyazı) · TDV: hicaz-demiryolu (bağış finansmanı ve üçte bir/üçte iki oranı)" },
+  kaynak:"TDV: bagdat-demiryolu (gövde okundu — 24 Eylül 1888 imtiyazı ve Alfred von Kaulla, 4 Ekim 1888 sözleşmesi, 15.000 frank/km, 4 Mart 1889 şirket, 1899-1903 uzatma takvimi, 275.000 franklık tahviller, 99 yıllık imtiyaz, Ekim 1918 bağlantı, 10 Ocak 1928 devletleştirme) · TDV: almanya (Osmanlı'nın Almanya'yı tercih sebebi, Moltke 1835-1839, von der Goltz ve Krupp-Mauser alımları, Deutsche Bank'ın 1888 imtiyazı) · TDV: hicaz-demiryolu (bağış finansmanı ve üçte bir/üçte iki oranı)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, Haydarpaşa-Ankara imtiyaz sözleşmesi 4 Ekim 1888 Deutsche Bank ile imza, Haydarpaşa-İzmit hattının devri ve Ankara uzatma hakkı, Alfred von Kaulla'nın imtiyazı alması): TDV Bağdat Demiryolu, Almanya + Ayla Efe, Almanya'ya Verilen İkinci Demiryolu İmtiyazı: Hububat Hattı, DergiPark makale dosyası 114107, s. 96-100. Gün düzeyi 24 Eylül 1888 irade tarihi, 15.000 frank/km garanti ve 4 Mart 1889 şirket kuruluşu teyit edilmedi." },
 
 // ── İttihâd-ı Osmânî ────────────────────────────────────────────────────────
 { id:"sebep-sonuc-ittihadi-osmani-1889", baslik:"İttihâd-ı Osmânî Cemiyeti (1889) — tıbbiyeli dört öğrenci", tur:"sebep-sonuc",
