@@ -202,7 +202,7 @@ window.EKOKUMA_MAKAM = [
   ic_not:"kısmî teyit (çift teyit DEĞİL): Kelen, Asâkir-i Mansûre-i Muhammediyye Kanunnâmesi (Kastamonu Eğitim Dergisi 14/1, 2006, s.227-240; tam metin) — Temmuz 1826 (Gurre-i Zilhicce 1241) kanunnâmesi, Serasker Paşa ile nâzır, Serasker Kapısı, İstanbul asayişi uyuşur; OKUNMADI: Ağa Hüseyin, Hacı Sâib, Yektâ adları, 1836, 1863/1874, 1879/1884 ve 22 Temmuz 1908 bu metinde yok; TDV Serasker/Harbiye Nezâreti ve Acar 2002 tezi okunamadı." },
 
 // ── 10 · Meclis-i Vükelâ — kabine ───────────────────────────────────────────
-{ id:"makam-meclis-i-vukela-kabine", baslik:"Meclis-i Vükelâ — Osmanlı'da kabine nasıl doğdu?", tur:"teknik-bilimsel",
+{ id:"makam-meclis-i-vukela-kabine", ic_not:"HAKEM (MAC 16.12, Ç-K6-T2I-9): 1876 metninde kabine Meb'ûsan'a karşı sorumlu değildir, md. 35 fesih; Meclise sorumluluk 1909 tadiliyle — Türkiyat Araştırmaları D. (Birinci Meşrutiyet'te parlamenter denetim, dergipark 258089) + TBMM anayasa metinleri derlemesi (1909 md. 30, 35). Metin düzeltildi.", baslik:"Meclis-i Vükelâ — Osmanlı'da kabine nasıl doğdu?", tur:"teknik-bilimsel",
   kisa:"Divan'ın ve ikindi divanının yerini alan bakanlar kurulu, 1922'de son sadrazamın istifasına kadar çalıştı — ama kuruluş tarihi bilinmiyor.",
   metin:"■ DOĞUŞ\n"
     +"TDV'ye göre Meclis-i Vükelâ II. Mahmud döneminde merkezî idarede yapılan düzenlemelerle ve nezaretlerin kurulmasıyla oluştu; kuruluş tarihi bilinmez, çünkü muhtemelen Meclis-i Meşveret'ten geçişle doğdu. Belgelerde Encümen-i Mahsûs, Meclis-i Hâss-ı Vükelâ, Meclis-i Âlî-i Vükelâ ve Hey'et-i Vükelâ gibi adlarla geçer.\n\n"
@@ -211,7 +211,7 @@ window.EKOKUMA_MAKAM = [
     +"■ YEMİN ve HUKUKÎ ÇERÇEVE\n"
     +"1839'da vükelânın padişah huzurunda yemin etmesi zorunlu kılındı; 11 Aralık 1849'da yemin nizamnâmesi hazırlandı. 1 Temmuz 1872 düzenlemesiyle kanun değişiklikleri önce Şûrâ-yı Devlet'te, ardından Meclis-i Vükelâ'da görüşülüp padişaha sunulacaktı.\n\n"
     +"■ MEŞRUTİYET: SORUMLU KABİNE\n"
-    +"Kānûn-ı Esâsî meclisin görev ve sorumluluğunu belirledi ve onu Meclis-i Meb'ûsan'a karşı sorumlu kıldı: sadrazam hükûmet başkanı olarak üyeleri seçer, padişah onaylardı; Meb'ûsan hükûmeti düşürebilirdi. 31 Mart 1909'da iç tüzük meclisin toplanma ve karar usullerini düzenledi; 1912'de görev alanı üç gruba ayrıldı (genel siyaset, ortak sorumluluk gerektiren işler, başka kanunların verdiği görevler).\n\n"
+    +"Kānûn-ı Esâsî meclisin görev ve sorumluluğunu belirledi ve kabineyi padişaha karşı sorumlu tuttu: sadrazam üyeleri seçer, padişah onaylardı; Meb'ûsan'ın güvensizlikle hükûmeti düşürme yetkisi yoktu, anlaşmazlıkta padişah kabineyi değiştirir ya da Meclisi feshederdi (md. 35). Kabinenin Meclise siyasî sorumluluğu 1909 tadiliyle geldi. 31 Mart 1909'da iç tüzük meclisin toplanma ve karar usullerini düzenledi; 1912'de görev alanı üç gruba ayrıldı (genel siyaset, ortak sorumluluk gerektiren işler, başka kanunların verdiği görevler).\n\n"
     +"■ SON\n"
     +"Meclis kuruluşundan 4 Kasım 1922'de son sadrazam Ahmed Tevfik Paşa'nın istifasına kadar işledi.",
   kesinlik:"kesin",
