@@ -97,7 +97,8 @@ window.EKOKUMA_LALE = [
   kisa:"Bir önceki Osmanlı elçisinin kabulünden kalan kırgınlık, bir komedide Türkleri alaya alan sahnelere dönüşmüştü.",
   metin:"XIV. Louis döneminde Paris'e giden Müteferrika Süleyman Ağa'nın kabulünde protokol sorunları yaşanmıştı. TDV'ye göre kralın isteği üzerine Molière'in 'Bourgeois gentilhomme' (Kibarlık Budalası) adlı komedisine Türk elçisini küçük düşüren sahneler kondu.\n\nYarım asır sonra gelen Yirmisekiz Çelebi Mehmed Efendi'nin Paris'e girişi görkemli oldu ve halkın ilgi odağı hâline geldi. TDV, bu elçiliğin o olumsuz imgenin yıkılması açısından büyük önem taşıdığını yazar.",
   kesinlik:"kesin",
-  kaynak:"TDV: yirmisekiz-celebi-mehmed-efendi" },
+  kaynak:"TDV: yirmisekiz-celebi-mehmed-efendi",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV Yirmisekiz Çelebi Mehmed Efendi + D. E. Monson, Replacing the Image of the Ottoman Turk: Le Bourgeois Gentilhomme and Turquerie as Resistance, PhD diss., University of Washington, 2021, s. 3, 18 (Müteferrika Süleyman Ağa'nın 1669 ziyareti; Louis XIV'in siparişi ve oyunun ziyarete alayı olduğu görüşü, Landweber atfıyla; kralın alayın biçimini belirtmediği notuyla)." },
 
 { id:"yirmisekiz-merak-yolculuk", tur:"magazin",
   baslik:"İstanbul'dan Paris'e: kalyon, karantina, kanallar",
