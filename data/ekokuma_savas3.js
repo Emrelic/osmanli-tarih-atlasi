@@ -907,7 +907,7 @@ window.EKOKUMA_SAVAS3 = [
   ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi; ay düzeyi Aralık 1402): TDV Timur/İzmir/İsa Çelebi + Roman Kryvokhyzha, Politychni prychyny ta naslidky oblohy Smirny emirom Tymurom v 1402 rotsi, Aktualni pytannia humanitarnykh nauk 92/1 (2025), s. 64 (Timur İbn Arabşah'a göre 1402 Aralık'ında Smirna surları önüne geldi). Gün düzeyi YOK." },
 
 // ── 44 · 1406-1408 Aras ve Serdrûd ───────────────────────────────────────
-{ id:"savas-aras-serdrud-1406-1408", tur:"savas-hikayesi",
+{ id:"savas-aras-serdrud-1406-1408", ic_not:"HAKEM (MAC 16.12, Ç-LAB-1216-56): Serdrûd 21 Nisan 1408 (24 Zilkade 810) — M. Şahin, Iğdır Üniv. SBD 23 (2020) + Tarih Araştırmaları Dergisi 40/70 (2021) 129-147 (Kazvînî); 13 Nisan (16 Zilkade) tek dayanak. UYGULANACAK: m-009206, m-009207 ve yerleşim kırılmaları 1408-04-13→1408-04-21 birlikte.", tur:"savas-hikayesi",
   baslik:"Kara Yûsuf'un Aras ve Serdrûd zaferleri (1406, 1408)",
   kisa:"Timur ölünce Mısır zindanından çıkan Karakoyunlu beyi, Timur'un torununu iki savaşta yenip Azerbaycan'ı Türkmenlere kazandırdı.",
   tarih_metin:"2 Cemâziyelevvel 809 · 15 Ekim 1406 (Aras) · 16 Zilkade 810 · 13 Nisan 1408 (Serdrûd)",
