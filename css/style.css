@@ -4379,3 +4379,40 @@ body.gn-oge-kipi * { cursor: crosshair !important; }
 #bolge-kr-sec { flex: 1 1 200px; }
 #dsp-secilenler[hidden] { display: none; }
 .ek-rozet.bolge-rozet { display: inline-block; max-width: 11em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; vertical-align: bottom; }
+
+/* ---------- KÜNYE ZİNCİRİ (js/kunye_zincir.js) — ardıl devlete geçiş penceresi ---------- */
+/* Haritayı karartmaz: kullanıcı son sınırı görürken karar verir. */
+#zincir-pencere {
+  position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 65;
+  width: min(400px, 92vw); max-height: 80vh; display: flex; flex-direction: column; gap: 8px;
+  padding: 14px 16px; background: var(--panel); color: var(--metin);
+  border: 2px solid var(--altin); border-radius: 10px; box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+  font-size: 13px; line-height: 1.4;
+}
+#zincir-pencere.gizli { display: none; }
+#zincir-baslik { padding-right: 24px; }
+#zincir-baslik b { display: block; font-size: 15px; }
+#zincir-pencere .zincir-soru { font-weight: 600; }
+#zincir-pencere .zincir-x {
+  position: absolute; top: 6px; right: 8px; border: 0; background: none; color: inherit;
+  font-size: 16px; padding: 4px; cursor: pointer;
+}
+.zincir-liste { display: flex; flex-direction: column; gap: 6px; overflow-y: auto; min-height: 0; padding: 2px; }
+.zincir-secenek {
+  flex: none; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 10px; text-align: left;
+  padding: 8px 10px; background: rgba(255,255,255,0.55); color: inherit; font: inherit; cursor: pointer;
+  border: 1px solid rgba(0,0,0,0.25); border-left: 6px solid var(--altin); border-radius: 6px;
+}
+.zincir-secenek b { flex: 1 1 60%; }
+.zincir-secenek small { flex: 1 0 100%; opacity: .75; }
+.zincir-secenek:hover:not(:disabled), .zincir-secenek:focus-visible { background: #fff; outline: 2px solid var(--altin); }
+.zincir-secenek:disabled { opacity: .55; cursor: default; }
+.zincir-kal {
+  align-self: flex-end; padding: 6px 12px; background: none; color: inherit; font: inherit; cursor: pointer;
+  border: 1px solid rgba(0,0,0,0.35); border-radius: 6px;
+}
+.zincir-satir {
+  display: block; width: 100%; margin: 8px 0; padding: 8px 10px; text-align: left; cursor: pointer;
+  background: none; color: inherit; font: inherit; border: 1px dashed var(--altin); border-radius: 6px;
+}
+.zincir-satir span { margin-right: 6px; opacity: .8; }

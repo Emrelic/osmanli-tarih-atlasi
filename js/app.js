@@ -15137,6 +15137,7 @@ function olayIndexTazele() {
 // `if (!zamanlayici)` denetimini geçip YENİSİYLE birlikte koşuyordu (iki tarihAyarla /
 // kare → takvim iki kat hızlı). Her durdurma nesli artırır; zincir kendi neslini taşır.
 var _oynatNesil = 0;
+var _oynatAdimi = false;   // KÜNYE ZİNCİRİ: adımı oynatma mı attı (seçimden sonra oynatma sürsün mü)
 // 24 Kasım 2026 (Emre): yatay telefonda düğme adlı gösterilir ("Oynat"/"Duraklat"); simge + ad ayrı span,
 // ad yalnız CSS ile yatay telefonda görünür. textContent yazmak adı SİLERDİ — hep bu işlev.
 function oynatSimge(oynuyor) {
@@ -15167,7 +15168,10 @@ function oynatDurdur() {
     var akisBitti = function () { if (zamanlayici) oynatDurdur(); else { bitti = true; oynatSimge(false); } };
     var adimla = function () {
       if (odakGezintiAktif()) {                  // odak devletin kronolojisi (H-79:16)
-        if (ODAK_GEZINTI.adim(1) === "son") akisBitti();
+        _oynatAdimi = true;
+        var _as;
+        try { _as = ODAK_GEZINTI.adim(1); } finally { _oynatAdimi = false; }
+        if (_as === "son" || _as === "zincir") akisBitti();
         return;
       }
       // ZAMAN-GENİŞ-1008 — ⚠️ `oynatDurdur()` bir GEÇİŞ anahtarıdır: ilk adım
@@ -15181,6 +15185,7 @@ function oynatDurdur() {
       olayIndexTazele();
       var i = suankiOlayI + 1;
       while (i < olaylar.length && suzulduMu(i)) i++;   // süzülmüş: atla (H-0003)
+      if (osmanliZincirKapisi(i, true)) { akisBitti(); return; }
       if (i >= olaylar.length) { akisBitti(); return; }
       suankiOlayI = i;
       olayaGit(olaylar[i]);                      // otomatik akış, KAMERA hakemli
@@ -15249,6 +15254,8 @@ function oynatDurdur() {
       if (suanki < VERI_BASI) {
         if (_simdi - _sonHop < Math.max(120, Math.min(1200, 108000 / gunSn))) { requestAnimationFrame(_tik); return; }
         _sonHop = _simdi;
+        if (window.KUNYE_ZINCIR_KAPI && window.KUNYE_ZINCIR_KAPI(suanki, kureselKomsu(suanki, 1),
+              { oynuyor: true, devam: function () { kureselAdim(1); } })) { oynatDurdur(); return; }
         if (kureselAdim(1) !== true) { oynatDurdur(); return; }
         if (zamanlayici) requestAnimationFrame(_tik);
         return;
@@ -15262,6 +15269,9 @@ function oynatDurdur() {
       var _adim = Math.floor(_artik);
       if (_adim < 1) { requestAnimationFrame(_tik); return; }   // `zamanlayici` BAYRAK, dokunma
       _artik -= _adim;
+      // KÜNYE ZİNCİRİ — zaman akışında da: odak devletin bitiş / bölünme günü geçilirken dur ve sor.
+      if (window.KUNYE_ZINCIR_KAPI && window.KUNYE_ZINCIR_KAPI(suanki, suanki + _adim,
+            { oynuyor: true, devam: function () { tarihAyarla(suanki + _adim); } })) { oynatDurdur(); return; }
       tarihAyarla(suanki + _adim);
       // Aralıkta kalan SON olayı işaretle. Birden çok olay varsa hepsini
       // ard arda yakmak titreme üretirdi; sonuncusu "gelinen an"dır.
@@ -18094,12 +18104,19 @@ function geriAdim() {
 document.getElementById("btn-ileri").addEventListener("click", function (e) {
   agirAdim(e, ileriAdim);
 });
+// KÜNYE ZİNCİRİ — Osmanlı ana akışı: `i` bir sonraki (süzülmemiş) maddenin sırası.
+function osmanliZincirKapisi(i, oynuyor) {
+  var s = olaylar[suankiOlayI];
+  return !!(s && window.KUNYE_ZINCIR_KAPI && window.KUNYE_ZINCIR_KAPI(s.gi, i < olaylar.length ? olaylar[i].gi : null,
+    { oynuyor: oynuyor, devam: function () { suankiOlayI = i; olayaGit(olaylar[i], false, true); } }));
+}
 function ileriAdim() {
   if (odakGezintiAktif()) { ODAK_GEZINTI.adim(1); return; }    // H-79:15
   if (osmanliAkisiBos()) { if (kureselAdim(1) !== true) tarihAyarla(BITIS); return; }   // ZAMAN-ATLAMA-1021
   olayIndexTazele();
   var ii2 = suankiOlayI + 1;
   while (ii2 < olaylar.length && suzulduMu(ii2)) ii2++;   // süzülmüş: atla (H-0003)
+  if (osmanliZincirKapisi(ii2, false)) return;
   if (ii2 >= olaylar.length) { if (kureselAdim(1) !== true) tarihAyarla(BITIS); return; }
   suankiOlayI = ii2;
   olayaGit(olaylar[suankiOlayI], false, true);   // ⏭ — aynı gerekçe
@@ -19942,10 +19959,14 @@ function kronoTemsilEdiliyor(k, derin) {
   }
   ODAK_GEZINTI = {
     aktif: function () { var l = gezListesi(); return !!(l && l.length); },
-    adim: function (yon) {
+    adim: function (yon, zincirsiz) {
       var l = gezListesi();
       gezTazele(l);
       var k = gezI + yon;
+      // KÜNYE ZİNCİRİ (js/kunye_zincir.js): kronoloji bitiyor / devlet bölünüyorsa pencere sorar, adım bekler.
+      if (yon > 0 && !zincirsiz && gezI >= 0 && window.KUNYE_ZINCIR_KAPI &&
+          window.KUNYE_ZINCIR_KAPI(l[gezI].gi, k < l.length ? l[k].gi : null,
+            { oynuyor: _oynatAdimi, devam: function () { ODAK_GEZINTI.adim(1, true); } })) return "zincir";
       if (k < 0) return "bas";
       if (k >= l.length) return "son";
       gezGit(l[k]);
@@ -19968,7 +19989,7 @@ function kronoTemsilEdiliyor(k, derin) {
   // odak mekanizması yok. "osmanli" = ana kronoloji.
   window.ODAK_AYARLA = function (id) { satirTikla(id); };
   // GEZINME-TARIH-SEHIR-1201 (js/gezinme.js): seçili kronolojiyi okur — odak devlet ("osmanli" = ana) + ek devletler.
-  window.ODAK_DURUM = function () { return { odak: odakSahibiId(), ek: EK_SECILI.slice() }; };
+  window.ODAK_DURUM = function () { return { odak: odakSahibiId(), ek: EK_SECILI.slice(), bolge: !!BOLGE }; };
   function birlesikCiz() {
     birlesikListe = birlesikTopla();
     gezI = -1;                                  // liste yeniden kuruldu: eski indeks bayat
@@ -20105,6 +20126,7 @@ function kronoTemsilEdiliyor(k, derin) {
       liste.appendChild(el);
       return el;
     });
+    if (window.KUNYE_ZINCIR_SATIR) window.KUNYE_ZINCIR_SATIR(d.id, liste);
     sonVurgulananO = -1;
     // 🔴 SAYAÇ ÇİZİLENİ SAYAR, KAYNAĞI DEĞİL. Eskiden `d.kronoloji.length`
     // yazıyordu ve o an DOĞRUYDU — süzgeç yoktu. Süzgeç inince aynı satır
