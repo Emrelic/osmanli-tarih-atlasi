@@ -982,7 +982,7 @@ window.KRONOLOJI_FRANSA = [
 { kimlik:"m-017380", t:"1918-11-11", b:"Compiègne Ateşkesi — I. Dünya Savaşı'nın Batı Cephesi'nde sona ermesi", tur:"antlasma", onem:5, dunya:5, kapsam:"dis", yer_id:"",
   etiket:["antlasma","askeri","diplomasi","konu-askeri","konu-diplomasi"],
   d:"Almanya, Compiègne ormanında bir tren vagonunda imzalanan ateşkesle silah bırakmayı kabul etti; dört yıllık, Fransız topraklarının büyük bölümünü harabeye çeviren savaş sona erdi. TDV maddesindeki 30 Ekim 1918 Mondros Mütarekesi ile aynı haftaya denk gelen bu tarih, Osmanlı ve Almanya cephelerinin aynı anda çöktüğü küresel dönüm noktasıdır.",
-  kaynak:"standart ders kitabı bilgisi · dunya:5 — Habsburg kronolojisiyle birebir aynı (Cihan Harbi'nin sonu)", yer_kon:[49.417,2.826] },
+  kaynak:"standart ders kitabı bilgisi · dunya:5 — Habsburg kronolojisiyle birebir aynı (Cihan Harbi'nin sonu)", yer_kon:[49.417,2.826], ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Okundu: 'The present armistice was signed on the 11th day of November, 1918, at 5 o'clock a.m. (French time)'; ateşkes 6 saat sonra (11:00) yürürlükte. Atlas günü (1918-11-11) ile uyumlu. Tek okunmuş kaynak; çift teyit yok." },
 
 { kimlik:"m-017469", t:"1919-06-28", b:"Versay Antlaşması'nın imzalanması", tur:"antlasma", onem:5, dunya:5, kapsam:"dis", yer_id:"",
   etiket:["antlasma","diplomasi","toprak-kazanc","konu-askeri","konu-diplomasi"],

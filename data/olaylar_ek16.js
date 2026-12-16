@@ -137,7 +137,7 @@ window.OLAYLAR_EK16 = [
   yer:"Split (Spalato), Zadar (Zara), Şibenik (Sebenico), Dubrovnik çevresi, Kotor (Cattaro), Korfu, Kefalonya, Zaklise (Zakynthos), Ayamavra (Lefkada), Preveze, Parga",
   yer_id:"Split (Spalato)", kisiler:"Napolyon Bonapart, Ludwig von Cobenzl",
   d:"Napolyon Bonapart ile Avusturya temsilcisi Kont Cobenzl arasında 17 Ekim 1797'de imzalanan Campo Formio Antlaşması, bin yıllık Venedik Cumhuriyeti'ni resmen ortadan kaldırdı ve topraklarını paylaştırdı: Adige nehrinin doğusu, İstria ve Dalmaçya kıyısı (Split, Zadar, Şibenik, Kotor dahil) Avusturya'ya bırakıldı, İyon Adaları (Korfu, Kefalonya, Zakynthos, Lefkada, Preveze ve Parga dahil Venedik'in Arnavutluk-Mora kıyısındaki üsleri) ise Fransa'ya geçti. Avusturya ayrıca Alçak Ülkeler'deki (bugünkü Belçika) topraklarını Fransa'ya bıraktı.", ic_not_d:"⚠️ TDV'de bu antlaşmanın müstakil maddesi yoktur; dayanak standart akademik kaynak (Encyclopaedia Britannica, 'Treaty of Campo Formio').",
-  kaynak:"bulunamadı", duygu:["⚔️","😔"] },
+  kaynak:"bulunamadı", duygu:["⚔️","😔"], ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Sayfada \"La signature du traité définitif eut lieu au château de Campoformio le 17 octobre\" cümlesi okundu; madde 6 Venedik şehir ve lagünlerini Avusturya imparatoruna veriyor. Atlas günüyle uyumlu." },
 
 { kimlik:"m-014597", onem:4, dunya:2, bolge_onem:4, puan_s:"v2", tur:"antlasma", bolge:1, t:"1809-09-17", k:"antlasma", etiket:["toprak-kayip","konu-askeri","konu-diplomasi"],
   kapsam:"dis", b:"Fredrikshamn (Hamina) Antlaşması — İsveç'in Finlandiya'yı Rusya'ya bırakışı",

@@ -188,7 +188,7 @@ window.KRONOLOJI_HOLLANDA = [
 { kimlik:"m-012513", t:"1648-10-24", b:"Vestfalya Barışı — Avrupa düzeninde cumhuriyetin yeri", tur:"antlasma", onem:4, dunya:5, kapsam:"dis", etiket:["antlasma","diplomasi","konu-diplomasi"], yer_id:"Münster",
   gun:"24 Ekim 1648 Gregoryen",
   d:"Genel barışla Birleşik Provinsler, İmparatorluk'tan ayrılmış egemen bir devlet olarak Avrupa sistemine girdi. Bir tüccar cumhuriyeti, kral hanedanlarının kurduğu düzende eşit taraf sayıldı.",
-  kaynak:"depo `data/kronoloji_habsburg.js` (aynı çalışma) — `dunya:5`, daha önce ilan edilen değerle birebir" },
+  kaynak:"depo `data/kronoloji_habsburg.js` (aynı çalışma) — `dunya:5`, daha önce ilan edilen değerle birebir", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Okundu: 'Done, pass'd and concluded at Munster in Westphalia, the 24th Day of October, 1648.' Atlas günü (1648-10-24) ile uyumlu. Tek okunmuş kaynak; çift teyit yok." },
 
 { kimlik:"m-012546", t:"1652-04-06", b:"Kap kolonisinin kurulması", tur:"kurulus", onem:4, dunya:3, kapsam:"dis", etiket:["toprak-kazanc","ekonomi","konu-askeri","konu-siyasi","konu-ekonomi"], yer_id:"Kap (Cape Town)",
   gun:"6 Nisan 1652 Gregoryen",

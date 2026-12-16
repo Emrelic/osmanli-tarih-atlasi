@@ -393,7 +393,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-015728", devlet:"napoli", t:"1861-02-13", b:"Gaeta'nın düşüşü — Bourbon direnişinin sonu", tur:"son", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["napoli","askeri","son","konu-askeri","konu-siyasi"],
   d:"II. Francesco'nun sığındığı son kale Gaeta, üç aylık kuşatmanın ardından İtalyan-Piyemonte kuvvetlerine teslim oldu; kral sürgüne çıktı. İki Sicilya Krallığı'nın altı yüzyıllık kesintisiz siyasî varlığı böylece fiilen sona erdi.",
-  kaynak:"data/devletler.js `napoli` (t:\"1861-02-13\") — dosyanın kendi kapanış tarihiyle birebir uyumlu", yer_kon:[41.213,13.571] },
+  kaynak:"data/devletler.js `napoli` (t:\"1861-02-13\") — dosyanın kendi kapanış tarihiyle birebir uyumlu", yer_kon:[41.213,13.571], ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: DBI: \"capitolazione, conclusa il 13 febbr. 1861\" cümlesi okundu; atlas günüyle uyumlu. Tek kaynak; ikinci kaynak okunmadı." },
 
 // ══════════════════════════════════════════════════════════════════
 // III. CENOVA (CENEVİZ) CUMHURİYETİ (Cenova)
