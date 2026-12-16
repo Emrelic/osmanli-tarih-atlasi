@@ -74,6 +74,16 @@ Not: Bu noktada DergiPark "429 Too Many Requests" verdi; site bırakıldı.
 - **H-153** · BULUNAMADI · J. Nordin'in iki açık metni (Lund deposu) tüzüğün 2 Aralık 1766'da kral imzasıyla yürürlüğe girdiğini verir; hakaret yasağı ve altı nüsha cümlesi süzülmedi https://lup.lub.lu.se/search/files/239239230/Tryckfrihet_Svenska_begreppshistorier.pdf · Fark: yazar aynı, bağımsız teyit yok.
 - **H-165** · BULUNAMADI · Bağımsız metin yok: KÜRE maddesi TDV ile aynı çizgide, sayılmadı · Fark: yok.
 
+## Parça 8
+
+- **H-178** · KISMEN (1808 dönüş BULUNDU) · "mühendishane 1808 senesi başlarında eski binasına tekrar geri dönmüştür"; Kara Mühendishanesi (1795) başhocası "müderris Abdurrahman Efendi" — K. Beydilli (İstanbul Tarihi makalesi, s.5 ve s.19) https://istanbultarihi.ist/assets/uploads/pdf/istanbulda-deniz-ve-kara-muhendishanelerinin-kurulusu-ve-faaliyetleri-1775-1839-353.pdf · Fark: başhoca için kart doğrulanır; Beydilli kartın TDV kaynağıyla aynı yazar, bağımsızlık zayıf. 1806 Eyüp taşınması, 1908, 1801 okunmadı.
+- **H-189** · KISMEN · Yemin metni: kuzeyin askerî giderlerine yardım olarak yılda "200,000 bolts of silk and 100,000 taels of silver" — Reed College, Song-Liao metinleri (çev. H. Tsao) https://www.reed.edu/chinese/chin-hum/materials/shanyuan/shanyuan.html · Fark: yok; kartın kendi kaynağı, bağımsız ikinci metin yok.
+- **H-192** · KISMEN · Bencao 1596'da Nanjing'de basıldı — M. Hayek, Studies in Japanese Literature and Culture 4 (2021), PDF s.103 https://www.nijl.ac.jp/wp/wp-content/uploads/2025/02/sjlc04.pdf · Fark: kartın kendi kaynağı; oğulların rolü için bağımsız metin yok.
+- **H-193** · KISMEN · Razan kitabı 1604'te "görülen kitaplar" listesine yazdı; 1607'de Nagasaki'de aldığı nüshayı Ieyasu'ya sundu; ilk Japon baskısı 1637 (Noda Yajiemon) — Hayek 2021, PDF s.109-110 (aynı URL) · Fark: yok; kartın kendi kaynağı, bağımsız teyit sayılmaz.
+- **H-190, H-191** · OKUNMADI · Tremml-Werner açık kitabı (OAPEN) bot denetimi gösterdi; geçilmedi.
+- **H-183** · OKUNMADI · Belleten PDF'inden metin süzülemedi; 1914 ve 1924 için başka açık metin bulunamadı.
+- **H-187** · OKUNMADI · Anadolu Üniversitesi tezi (Acar) PDF yerine HTML verdi; 1879/1884/1908 günleri yalnız arama özetinde, sayılmadı.
+
 ## Okunmayanlar (bu turda denenmedi ya da sonuç alınmadı)
 
 Gerekçe: TDV bot denetimi (geçilmedi) veya açık tam metin aranmadı; hiçbiri "yok" demek değildir.
@@ -100,10 +110,6 @@ Gerekçe: TDV bot denetimi (geçilmedi) veya açık tam metin aranmadı; hiçbir
 - **H-173** · OKUNMADI
 - **H-174** · OKUNMADI
 - **H-175** · OKUNMADI
-- **H-178** · OKUNMADI (TDV: bot denetimi)
 - **H-180** · OKUNMADI
-- **H-189** · OKUNMADI (Cambridge core-reader yüklenmedi)
 - **H-190** · OKUNMADI
 - **H-191** · OKUNMADI
-- **H-192** · OKUNMADI
-- **H-193** · OKUNMADI
