@@ -236,6 +236,7 @@ window.EKOKUMA_ANTLASMA2 = [
   kesinlik: "kesin",
   zincir: [],
   olay: ["1821-03-25", "1827-07-06", "1827-10-20", "1828-04-26", "1829-09-14", "1830-02-03", "1834-01-01|Eflak"],  // PAKET-A2 13 Eyl: 1834-01-01'de 6 madde (Zollverein, Ladakh…), yalnız Eflak-Boğdan çekilmesi ilgili
+  "ic_not": "k1 TDV + k2 Hertslet: Edirne 14 Eylül 1829 ve 29 Ocak 1834 indirim sözleşmesi (kartın 'Ocak 1834'ü) uyumlu. ÇELİŞKİ: kart 1834'te tazminatın '5 milyona' indiğini yazar; Hertslet No.170 'toplam tazminatlar 4.000.000 duka' der (savaş tazminatı 2 milyon indirimle). Tek ikinci kaynak olduğundan hakem eşiği (iki bağımsız kaynak) sağlanmadı; TDV rakamı kalır. 1830'da 8 milyon/1 milyon silinme, 22 Ağustos 1829 Edirne'ye giriş, Silistre 8 Nisan 1836 k2'de okunmadı (Hertslet'te Petersburg 14 Nisan 1830 metni bulunamadı). [k2: E. Hertslet, The Map of Europe by Treaty, c.II (Londra 1875; archive.org mapeuropebytrea00hertgoog), No.145 (Edirne, 14 Eylül 1829; Separate Act Art.III: savaş tazminatı 10.000.000 Felemenk duka) ve No.170 (Petersburg Sözleşmesi, 29 Ocak 1834: savaş tazminatından 2.000.000 duka indirim = üçte biri; kalan toplam tazminat 4.000.000 duka; Eflak-Boğdan yıllık ödeme 600.000'e); CMH X (1907) s.202-203 (Edirne 14 Eylül 1829)]",
   kaynak: "TDV: edirne-antlasmasi"
 },
 
@@ -266,6 +267,7 @@ window.EKOKUMA_ANTLASMA2 = [
   kesinlik: "kesin",
   zincir: [],
   olay: ["1853-10-04", "1856-02-18", "1856-03-30", "1877-04-24", "1878-07-13"],
+  "ic_not": "çift teyit: k1 TDV (paris-antlasmasi) + k2 CMH XII kronoloji tablosu: Rusya'nın Paris Antlaşması'nı (Karadeniz maddesi) 1870'te fesih ilanı ve 1871 Londra Konferansı. Okunmadı: TDV'nin Berlin 1878 Osmanlı delegeleri anekdotu ve Islahat Fermanı uygulama çatışmaları (k2'de yok). CMH tablosu yalnız ay/yıl verir; gün iddiası kartta yok. [k2: The Cambridge Modern History, c.XII (Cambridge 1910), Chronological Table (archive.org cambridgemodernh12actouoft, s.978-979): 'October [1870]. Russia denounces Treaty of Paris (1856)'; '1871 January. Conference of London partly abrogates Treaty of Paris']",
   kaynak: "TDV: paris-antlasmasi"
 },
 
@@ -362,6 +364,7 @@ window.EKOKUMA_ANTLASMA2 = [
     "1833-07-08",
     "1841-07-13"
   ],
+  "ic_not": "çift teyit: k1 TDV + k2 CMH X: 20 Şubat filo, 5 Nisan çıkarma, 8 Temmuz antlaşma, 9-10 Temmuz çekilme uyumlu. Küçük fark: CMH 'May 5' (OCR 'May S') firman der, TDV 6 Mayıs; tek ikinci kaynak olduğundan TDV günü kalır. Konya 21 Aralık 1832, Kütahya'ya varış 2 Şubat ve Büyükdere k2'de okunmadı. [k2: The Cambridge Modern History, c.X (Cambridge 1907), s.552-555 (archive.org cambridgemodhist10actouoft): Rus filosu 20 Şubat'ta Boğaz'da, 5 Nisan'da ikinci bölük ve 6000 asker Asya yakasında; 8 Nisan Kütahya ön sözleşmesi; Adana fermanı Mayıs'ın 5'i; Orlov 4 Mayıs; 8 Temmuz 1833 Hünkâr İskelesi; 9-10 Temmuz Rus çekilmesi]",
   "kaynak": "TDV: hunkar-iskelesi-antlasmasi", "ic_not_kaynak": "eski kaynak: TDV: hunkar-iskelesi-antlasmasi (gövde okundu, HTTP 200)"
 },
 

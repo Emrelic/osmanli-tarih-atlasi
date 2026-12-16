@@ -257,6 +257,7 @@ window.EKOKUMA_P76D = [
     +"Antlaşmanın Osmanlı'ya beklenen desteği sağlayıp sağlamadığına dair açık bir değerlendirme taranan maddede bulunamadı; yukarıdaki iki okuma, maddedeki tarihlerin karşılaştırılmasıyla kurulmuştur.",
   kesinlik:"tartismali",
   olay:["1878-06-04|Kıbrıs"],
+  "ic_not": "çift teyit: k1 TDV + k2 Hertslet belge metinleri: savunma ittifakı vaadi (Rusya Anadolu'da ilerlerse), idare devri, gelir fazlası, şer'î mahkeme, vakıflar uyumlu. Not: Hertslet'te taahhüt koşulu 'Rusya Batum/Ardahan/Kars'ı elde tutarsa'dır. 'Vaat tutuldu mu' (1882 Mısır) yorumu k2'de değil (CMH XII 1882 İskenderiye'yi anlatır). [k2: Hertslet, The Map of Europe by Treaty, c.IV (Londra 1891; archive.org mapofeuropebytre04hert), No.524 (4 Haziran 1878, Md.I: Rusya Batum/Ardahan/Kars'ı elde tutarsa ve Asya'da yeni toprak almaya kalkarsa İngiltere Sultan'ı silahla savunmayı üstlenir; karşılığında Kıbrıs işgal ve idare için bırakılır; Sultan Asya'da ıslahat vaat eder) ve No.525 (1 Temmuz 1878 ek)]",
   kaynak:"TDV: kibris (İngiliz İşgali ve İdaresi bölümü, Halil Fikret Alasya) · lozan-antlasmasi (Şerafettin Turan)" },
 
 // ── H-0061 · İskenderiye'nin bombardımanı ve İngiliz çıkarması ────────────
@@ -274,6 +275,7 @@ window.EKOKUMA_P76D = [
     +"Fiilî hâkimiyet ile hukukî hâkimiyetin ayrı şeyler olduğu buradan görülür: bir ülkenin haritada hangi renge boyanacağı sorusu, oranın kimin askeriyle yönetildiği sorusundan farklıdır — ve ikisi kırk yıl boyunca farklı cevaplar verebilir.",
   kesinlik:"kesin",
   olay:["1882-07-11|İskenderiye"],
+  "ic_not": "çift teyit: k1 TDV + k2 CMH XII: 11-12 Temmuz bombardıman ve 13 Eylül Tel el-Kebir uyumlu; Sultan'ın Arabi'yi âsi ilan etmeye hazır olduğu ve askerî sözleşmenin 13 Eylül'e dek imzasız kaldığı CMH'de var. Okunmadı: 15 Temmuz çıkarma günü, 6 Eylül âsi ilanı günü (CMH gün vermez), Derviş Paşa görevi. [k2: The Cambridge Modern History, c.XII (Cambridge 1910), s.436-438 (archive.org cambridgemodernh12actouoft): 11 Temmuz 1882 İskenderiye bombardımanı, 12 Temmuz bataryalar susturuldu; Sultan'ın Arabi'yi âsi ilanına istekli olması; 13 Eylül Tel el-Kebir]",
   kaynak:"TDV: urabi-pasa (Hilal Görgün) · lozan-antlasmasi (Şerafettin Turan)" },
 
 // ── H-0062 · İngiltere dost muydu düşman mıydı ────────────────────────────
@@ -293,6 +295,7 @@ window.EKOKUMA_P76D = [
     +"Bu kart, Fransa'nın Cezayir (1830) ve Tunus (1881) üzerindeki hamlelerini ölçmemiştir; oradaki hükmü vermek için o başlıkların kendi kaynakları okunmalıdır. Burada yalnız İngiltere ekseni, kaynağı gösterilebilen üç tarih üzerinden tartılmıştır.",
   kesinlik:"tartismali",
   olay:["1882-07-11|İskenderiye"],
+  "ic_not": "çift teyit (üç tarih): k1 TDV + k2: Kırım Savaşı/Paris, 4 Haziran 1878 Kıbrıs, 11-12 Temmuz 1882 İskenderiye uyumlu. Okunmadı: 15 Temmuz çıkarma günü, 'Cezayir ve Tunus ekseni' (kartta ölçülmedi), tutarlılık/çelişki yorumları. [k2: Hertslet IV (1891) No.524-525 (4 Haziran/1 Temmuz 1878 Kıbrıs); CMH XII (1910) s.436-437 (11 Temmuz 1882 İskenderiye bombardımanı, 12 Temmuz, Fransız filosunun ayrılması, 13 Eylül Tel el-Kebir); CMH XII kronoloji (Haziran 1878 Kıbrıs Sözleşmesi)]",
   kaynak:"TDV: urabi-pasa (Hilal Görgün) · kibris (Halil Fikret Alasya) · islahat-fermani (Ufuk Gülsoy) — Cezayir ve Tunus ekseni ÖLÇÜLMEDİ" },
 
 // ── H-0056 · Ayastefanos ile Berlin arasındaki fark ───────────────────────

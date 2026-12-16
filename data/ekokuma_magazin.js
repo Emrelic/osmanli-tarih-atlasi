@@ -499,7 +499,7 @@ window.EKOKUMA_MAGAZIN = [
   "not": "Selim'in öldürülüş biçimi kaynaklarda iki farklı anlatıyla verilir.",
   "kesinlik": "tartismali",
   "kaynak": "TDV: selim-iii · alemdar-mustafa-pasa · mahmud-ii--osmanli · mustafa-iv",
-  "ic_not": "(PAKET-EK-B) Eski `not` ikinci cümlesi: \"Mahmud'un nerede saklandığı ve nasıl kurtarıldığına dair yaygın ayrıntılar okunan TDV maddelerinde bulunamadı, yazılmadı.\" Eski `kaynak`: HTTP notları + 'ölü: mahmud-ii (302)'."
+  "ic_not": "(PAKET-EK-B) Eski `not` ikinci cümlesi: \"Mahmud'un nerede saklandığı ve nasıl kurtarıldığına dair yaygın ayrıntılar okunan TDV maddelerinde bulunamadı, yazılmadı.\" Eski `kaynak`: HTTP notları + 'ölü: mahmud-ii (302)'. || 16.12 PAY6 ÇİFT TEYİT: çift teyit: k1 TDV + k2 CMH IX: 28 Temmuz 1808, Selim'in öldürülüşü ve Mahmud'un tahta çıkışı uyumlu. Okunmadı: Selim'in yirmi katille boğuşması, Cevdet Paşa darp izleri, Arz Odası sahnesi (anlatı ayrıntıları). [k2: The Cambridge Modern History, c.IX (Cambridge 1906), s.388 (archive.org cambridgemodern09actouoft): Bayrakdar, Selim'in IV. Mustafa'nın hadımlarınca öldürülmesinden sonra II. Mahmud'u tahta çıkardı (28 Temmuz 1808)]"
 },
 
 {

@@ -45,6 +45,7 @@ window.EKOKUMA_P75C = [
   bag:"Antlaşmanın Osmanlı-Mısır rekabetindeki yeri için bkz. 'balta-limani-mehmed-ali-ticaret-acilimi' kartı; Tanzimat'ın ilk yıllarındaki ticaret nezâreti için bkz. 'tanzimat-fermani-maddeleri-ve-etkileri-1839' kartı.",
   kesinlik:"kesin",
   olay:["1838-08-16"],
+  "ic_not": "Kısmî çift teyit (TDV'den bağımsız): ticaret antlaşması 16 Ağustos 1838'de imzalandı ve Mehmed Ali'yi vurma hesabı taşıdı (CMH X) = atlas olayı 1838-08-16. %3 ithalat resmi, tarifelerin 14 yıl süresi, yed-i vâhid tekeli ve müzakerecilerin adları (Reşid Paşa, Kâni, Nûri, Bulwer, Cartwright) bağımsız teyitsiz. [k2: The Cambridge Modern History, vol. X (The Restoration), Cambridge UP 1907 (archive.org cambridgemodernh10actouoft), s.561: 'The commercial treaty with Great Britain was signed on August 16, 1838, by the Sultan, the more readily since he knew that it dealt a shrewd blow to his enemy [Mehemet Ali]']",
   kaynak:"TDV: baltalimani-muahedesi (sebepler, maddelerin tahlili, 1839 tarifesi, tatbik, diğer devletlerle antlaşmalar, 1846 Rus muahedesi) · TDV: tanzimat (gümrük gelirlerinin düşmesi, Ticaret Nezâreti 24 Mayıs 1839)" },
 
 // ═══ H-0035 — Tanzimat Fermanı ═════════════════════════════════════════════
