@@ -63,7 +63,7 @@ window.EKOKUMA_KADIN = [
   olay:["1534-01-01|Hürrem","1536-03-15","1553-10-05|Mustafa","1555-09-29","1558-04-15"],
   kaynak:"TDV: hurrem-sultan" },
 
-{ id:"kimdir-nurbanu-sultan", tur:"kimdir",
+{ id:"kimdir-nurbanu-sultan", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, günler: III. Murad cülusu 22 Aralık 1574, ölüm 7 Aralık 1583): TDV nurbanu-sultan + B. Arbel, \"Nur Banu: Venedikli Bir Sultan? (1530-1583)\", Belleten 73/266 (2009), 201-220. Kimlik/doğum iddiası ayrıca teyit edilmedi.", tur:"kimdir",
   ad:"Nurbânû Sultan",
   kisa:"1574'te ilk resmî \"Vâlide Sultan\": kurumu fiilen başlatan kadın.",
   metin:"II. Selim'in hasekisi ve III. Murad'ın annesiydi. Oğlunun 1574'te tahta çıkmasıyla \"Vâlide Sultan\" unvanını resmen taşıyan ilk kişi oldu ve devlet işlerinde, atamalarda etkili oldu. TDV'ye göre Venedik ile sürdürdüğü yakın diplomatik temas, dönemin Osmanlı-Venedik gerginliklerinin yumuşamasına katkı sağladı; Fransa Kraliçesi Catherine de Medici ile de mektuplaştığı, ticaret ilişkilerinin gelişmesinde rol oynadığı aktarılır. Üsküdar'daki Atik Vâlide Külliyesi'ni (cami, medrese, imaret, kütüphane) yaptırdı — külliyedeki kütüphane, bir kadın banisi tarafından kurulan ilk kütüphane olarak anılır. 7 Aralık 1583'te öldü, cenazesine oğlu III. Murad bizzat katıldı.",

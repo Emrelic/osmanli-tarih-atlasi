@@ -34,7 +34,7 @@ window.EKOKUMA_ANTLASMA2 = [
 
 // ── 1555 AMASYA ─────────────────────────────────────────────────────────────
 {
-  id: "antlasma-amasya-1555", baslik:"Amasya Antlaşması (1555) — hükümler",
+  id: "antlasma-amasya-1555", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: 29 Mayıs 1555 = 8 Receb 962): TDV amasya-antlasmasi + A. Soofzadeh, OTAM 43 (2018), 165-179 ve Köhbach, \"Amasya, Peace of\", Encyclopaedia Iranica I/9 (1989). TDV mektubun elçiye verildiği günü 1 Haziran olarak ayırır.", baslik:"Amasya Antlaşması (1555) — hükümler",
   tur: "antlasma",
   olay: ["1555-05-29","1554-09-26|Osmanlı–Safevî mütarekesi"],
   metin: "TDV'ye göre Amasya barışı madde madde imzalanmış bir metinden çok, Kanûnî'nin Şah Tahmasb'a gönderdiği cevap mektubuna dayanır; antlaşmanın esaslarını belirleyen bu mektup Safevî elçisine divanda 1 Haziran 1555'te verildi. Üç temel hüküm: ① Safevî elçisi, İran'da ilk üç halifeye, sahabeye ve Hz. Âişe'ye lanet okuma törenlerinin (teberrâîlik) yasaklanacağına dair teminat verdi. ② Karşı taraftan bir saldırı gelmedikçe Osmanlı sınır beyleri İran'a karşı harekete geçmeyecekti. ③ Kutsal yerleri ziyarete gidecek İranlı hacıların Osmanlı topraklarından geçmesine izin verildi. Metin sınırları tek tek saymasa da antlaşma; Basra, Bağdat, Şehrizor, Van, Bitlis, Erzurum, Kars ve Atabegler yurdu üzerindeki Osmanlı hâkimiyetinin Safevîlerce tanınması anlamına geliyordu. Barış, Tahmasb'ın ölümünden sonra II. İsmâil tahta çıkana kadar yaklaşık yirmi beş yıl yürürlükte kaldı.",
@@ -282,7 +282,8 @@ window.EKOKUMA_ANTLASMA2 = [
 },
 
 {
-  "id": "antlasma-ferhad-pasa-istanbul-1590", "baslik": "Ferhad Paşa Antlaşması (1590) — hükümler",
+  "id": "antlasma-ferhad-pasa-istanbul-1590",
+  "ic_not": "ÇİFT TEYİT (LAB 16.12.2026, gün: 21 Mart 1590): TDV safeviler/murad-iii/ferhad-pasa + Dicle Üniv. SBD 42 (2026), 1-21 ve H. S. Şimşek, \"Koca Sinan Paşa ve Serdar Ferhad Paşa Mücadelesi\" (DergiPark 2025). Bir arama özeti 12 Mart verir; açılan iki makale 21 Mart.", "baslik": "Ferhad Paşa Antlaşması (1590) — hükümler",
   "tur": "antlasma",
   "olay": [
     "1590-03-21",
