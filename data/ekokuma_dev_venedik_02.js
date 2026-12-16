@@ -306,7 +306,7 @@ window.EKOKUMA_DEVVENEDIK02 = [
     "Barışın arkasında hem müttefiklerin ayrışması hem de dar bir kurulun gizli yürüttüğü diplomasi görülüyor. Barbaro hizmetinin karşılığında 1573'te San Marco prokuratörlüğüne seçildi.",
   kesinlik:"kesin",
   kaynak:"Franco Gaeta, \"Barbaro, Marcantonio\", Dizionario Biografico degli Italiani c. 6 (1964), treccani.it/enciclopedia/marcantonio-barbaro_(Dizionario-Biografico)/ · Gaetano Cozzi, \"Donà, Leonardo\", Dizionario Biografico degli Italiani c. 40 (1991), treccani.it/enciclopedia/leonardo-dona_(Dizionario-Biografico)/",
-  ic_not:"7 Mart 1573 günü yalnız Donà maddesinden; Barbaro maddesi 'marzo 1573' taslak, mayıs onay der. Prokuratörlük yılı maddede '1574 ilkbaharı ... nell'anno precedente' ifadesinden 1573'tür. Antlaşma hükümleri aynı maddedeki öteki karta bırakıldı. OKUNMADI: Barbaro'nun İstanbul relazione'leri (Albèri); Yriarte 1874." },
+  ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: 7 Mart 1573): DBI \"Donà, Leonardo\" (Cozzi 1991) + Ö. Oral, \"II. Selim'in Venedik'e Verdiği 1573 Ahidnamesi\", Tarih Dergisi 76 (2022), 145-160. 7 Mart 1573 günü yalnız Donà maddesinden; Barbaro maddesi 'marzo 1573' taslak, mayıs onay der. Prokuratörlük yılı maddede '1574 ilkbaharı ... nell'anno precedente' ifadesinden 1573'tür. Antlaşma hükümleri aynı maddedeki öteki karta bırakıldı. OKUNMADI: Barbaro'nun İstanbul relazione'leri (Albèri); Yriarte 1874." },
 
 // 4 Rialto
 { id:"venedik-mimari-rialto-tas-koprusu", tur:"mimari",

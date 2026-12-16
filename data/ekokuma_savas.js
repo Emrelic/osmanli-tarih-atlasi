@@ -47,7 +47,7 @@
 // gerekçe ve çakışma listesi denetim/EKOKUMA-DAGITIM-0913.md. Kart METİNLERİNE dokunulmadı.
 window.EKOKUMA_SAVAS = [
 
-{ id:"savas-inebahti-1571", tur:"savas-hikayesi",
+{ id:"savas-inebahti-1571", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: 7 Ekim 1571 = 17 Cemâziyelevvel 979): TDV inebahti-deniz-savasi + Tarih Dergisi 76 (2022/1), 35-62 (Ebussuud'un Kıbrıs ve İnebahtı fetvaları).", tur:"savas-hikayesi",
   baslik:"İnebahtı Deniz Savaşı (7 Ekim 1571)",
   kisa:"Donanmanın büyük kısmı bir öğleden sonra yok oldu; ama ertesi yaz denizde karşısına çıkacak bir düşman bulamadı.",
   tarih_metin:"7 Ekim 1571 · 17 Cemâziyelevvel 979",
@@ -65,7 +65,7 @@ window.EKOKUMA_SAVAS = [
   kaynak:"TDV: inebahti-deniz-savasi (DİA 22, 2000, s. 287-289)",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
-{ id:"savas-preveze-1538", tur:"savas-hikayesi",
+{ id:"savas-preveze-1538", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: 28 Eylül 1538): TDV preveze-deniz-muharebesi + A. Büyüktuğrul, \"Preveze Deniz Muharebesine İlişkin Gerçekler\", Belleten (TTK). Kartın olay[] alanında 28 Eylül günü yok (1537-10-01, 1538-09); kontrol edilmeli.", tur:"savas-hikayesi",
   baslik:"Preveze Deniz Muharebesi (28 Eylül 1538)",
   kisa:"Sayıca geride kalan ve rüzgârı da karşısına alan donanma, rüzgâr dinince üstünlüğü ele geçirdi.",
   tarih_metin:"27-28 Eylül 1538 · asıl çarpışma 4 Cemâziyelevvel 945 (28 Eylül)",
@@ -101,7 +101,7 @@ window.EKOKUMA_SAVAS = [
   kaynak:"TDV: cerbe (DİA 7, 1993, s. 391-392) · TDV: piyale-pasa (DİA 34, 2007, s. 296-297)",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
-{ id:"savas-mohac-1526", tur:"savas-hikayesi",
+{ id:"savas-mohac-1526", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: 29 Ağustos 1526): TDV mohac-muharebesi + Ö. Kumrular, \"Orta Avrupa'nın Kaderini Değiştiren Savaş: Mohaç Öncesi, Sonrası ve Kastilya'da Yankısı\", Belleten. Ordu mevcudu ve kayıp rakamları okunmadı.", tur:"savas-hikayesi",
   baslik:"Mohaç Meydan Muharebesi (29 Ağustos 1526)",
   kisa:"Yaklaşık iki saat sürdü; bir krallığı üçe böldü ve bir buçuk asırlık bir mücadeleyi başlattı.",
   tarih_metin:"29 Ağustos 1526 · 20 Zilkade 932",
@@ -227,7 +227,7 @@ window.EKOKUMA_SAVAS = [
   kaynak:"TDV: kosova-savaslari (DİA 26, 2002, s. 221-224) · TDV: bayezid-i (Yâkub'un öldürülmesi)",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
-{ id:"savas-varna-1444", tur:"savas-hikayesi",
+{ id:"savas-varna-1444", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: 10 Kasım 1444 = 28 Receb 848): TDV \"Varna Muharebesi\" (F. Emecen, DİA 42) + F. Babinger, \"Murad'dan Murad'a: Varna Savaşı'nın Öncesi ve Sonrası\", Harp Tarihi Dergisi 7 (2023, çeviri, Oriens III/2 1950). Kartın olay listesindeki 1444-06-12 ayrı iddiadır, sınanmadı.", tur:"savas-hikayesi",
   baslik:"Varna Muharebesi (10 Kasım 1444)",
   kisa:"Tahttan çekilmiş bir sultan orduya geri çağrıldı; meydandan ayrılmayı reddetmesi savaşın gidişini değiştirdi.",
   tarih_metin:"10 Kasım 1444 · 28 Receb 848",
@@ -333,6 +333,7 @@ window.EKOKUMA_SAVAS = [
 
 {
   "id": "savas-hacova-1596",
+  "ic_not": "ÇİFT TEYİT (LAB 16.12.2026, gün: 25-26 Ekim 1596): TDV hacova-meydan-savasi + H. Yiğit Türker, \"III. Mehmed'in Eğri Seferi (1596)\", OSMED 21 (2024), 196-215.",
   "tur": "savas-hikayesi",
   "baslik": "Haçova Meydan Savaşı (26 Ekim 1596)",
   "kisa": "Merkezi yarılıp ağırlıkları yağmalanan Osmanlı ordusu, padişahın sahadan ayrılmaması sayesinde toparlandı ve bozguna dönmek üzere olan günü kesin bir zaferle kapattı.",

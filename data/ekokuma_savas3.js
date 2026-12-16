@@ -570,7 +570,7 @@ window.EKOKUMA_SAVAS3 = [
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── 28 · 1516 Koçhisar ───────────────────────────────────────────────────
-{ id:"savas-kochisar-1516", tur:"savas-hikayesi",
+{ id:"savas-kochisar-1516", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, yalnız ay düzeyi: Mayıs 1516; olay[] 1516-05-01 ayın 1'i yer tutucudur): TDV biyikli-mehmed-pasa + mardin ve H. Tan, \"Koçhisar (Dede Kargın) Savaşı\", Kadim Akademi SBD 5/1 (2021), 18-33.", tur:"savas-hikayesi",
   baslik:"Koçhisar (Dede Garkın) Savaşı (Mayıs 1516)",
   kisa:"Çaldıran'dan sonra Diyarbekir'i geri almaya gelen Safevî Kara Han, bütün gün süren bir savaşta başını kaybetti; Doğu Anadolu'nun fethi hemen hemen tamamlandı.",
   tarih_metin:"Mayıs 1516",
@@ -627,7 +627,7 @@ window.EKOKUMA_SAVAS3 = [
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── 31 · 1537 Korfu ──────────────────────────────────────────────────────
-{ id:"savas-korfu-1537", tur:"savas-hikayesi",
+{ id:"savas-korfu-1537", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: 25 Ağustos 1537 çıkarma, 6 Eylül saldırıların sonu): TDV korfu + M. Otman, \"The Crescent, the Lion and the Eagle\", Bilkent doktora tezi 2018. Venedik kaynağı Gullino 26 Ağustos/15 Eylül verir (bkz. venedik-savas-korfu-1537, Gullino okunmadı).", tur:"savas-hikayesi",
   baslik:"Korfu kuşatması (25 Ağustos – 6 Eylül 1537)",
   kisa:"İtalya'nın istilasına hazırlık olarak tasarlanan sefer, Venedik'in 'sağ gözü' Korfu'nun kalesinde tıkandı; Kanûnî ani bir kararla geri döndü.",
   tarih_metin:"17 Mayıs 1537 (donanma ve ordu İstanbul'dan çıkar) · 18 Rebîülevvel 944 · 25 Ağustos 1537 (çıkarma) · 30 Rebîülevvel 944 · 6 Eylül 1537 (kuşatma kalkar)",

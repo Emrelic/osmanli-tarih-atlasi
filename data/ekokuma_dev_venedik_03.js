@@ -293,7 +293,7 @@ window.EKOKUMA_DEVVENEDIK03 = [
   tartisma:"■ KAYNAK NE KADARINI SÖYLÜYOR\nBiyografiyi yazan Piero Pieri bozgunu iki komutanın görüş ayrılığının sonucu sayar. Alviano'nun genel çizgisini de aynı ölçüyle değerlendirir: başkomutan ile ikinci komutan birbirini anlayıp birlikte hareket ettiğinde büyük başarı geldi, uyum olmayınca Agnadello'da olduğu gibi yenilgi. Okunan madde iki ordunun mevcudunu ve kayıplarını vermez.",
   kesinlik:"kesin",
   kaynak:"Piero Pieri, \"Alviano, Bartolomeo d'\", Dizionario Biografico degli Italiani c. 2 (1960), https://www.treccani.it/enciclopedia/bartolomeo-d-alviano_(Dizionario-Biografico)/",
-  ic_not:"14 Mayıs 1509 kaynakla uyumlu. Fransız komutanın adı maddede verilmediği için boş. Pitigliano biyografisi ve 1960 sonrası literatür okunmadı; Pieri'nin hükmü tek yazarın görüşüdür. 1515 savaşı maddede Melegnano adıyla, 13-14 Eylül günleriyle geçer." },
+  ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: 14 Mayıs 1509): DBI \"Alviano, Bartolomeo d'\" (Pieri, c.2, 1960) + R. Ruggiero, \"Agnadello, battaglia di\", Enciclopedia machiavelliana (2014). Pitigliano'nun müdahale etmeme gerekçesi iki kaynakta ayrışır (görüş ayrılığı / Senato talimatı). 14 Mayıs 1509 kaynakla uyumlu. Fransız komutanın adı maddede verilmediği için boş. Pitigliano biyografisi ve 1960 sonrası literatür okunmadı; Pieri'nin hükmü tek yazarın görüşüdür. 1515 savaşı maddede Melegnano adıyla, 13-14 Eylül günleriyle geçer." },
 
 { id:"venedik-sebep-ferrara-savasi-1482", tur:"sebep-sonuc",
   teyit:"teyitli", yayin_adayi:true,
