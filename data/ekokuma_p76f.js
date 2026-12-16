@@ -109,7 +109,7 @@ window.EKOKUMA_P76F = [
   kesinlik:"kesin",
   olay:["1913-09-29|İstanbul Antlaşması"],
   kaynak:"TDV İslâm Ansiklopedisi — «Balkan Savaşı» maddesi (gövdesi okundu): 29 Eylül 1913 tarihli yirmi maddelik antlaşmanın Edirne'yi geri vermesi, AYNEN «çapı 30 km. tutan yarım daire şeklinde bir toprak parçası» [TDV: balkan-savasi] ve Meriç nehrinin sınır olması.",
-  ic_not:"CIFT TEYIT (UMIT 16.12.2026, 29 Eylul 1913 Istanbul Antlasmasi, Meriç siniri, Edirne-Kirklareli-Dimetoka'nin Turkiye'de kalmasi): TDV balkan-savasi + Okte, Ataturk Yolu 74 (2024) s. 131 ve 146. Yarim daire/30 km ve yirmi madde ayrintisi teyit edilmedi." },
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, 29 Eylül 1913 İstanbul Antlaşması, Meriç sınırı, Edirne-Kırklareli-Dimetoka'nın Türkiye'de kalması): TDV balkan-savasi + Ökte, Atatürk Yolu 74 (2024) s. 131 ve 146. Yarım daire/30 km ve yirmi madde ayrıntısı teyit edilmedi." },
 
 // ── 11 · OSMANLI-ALMAN İTTİFAKI ─────────────────────────────────────────────
 { id:"p76f-osmanli-alman-ittifak", tur:"tartisma",

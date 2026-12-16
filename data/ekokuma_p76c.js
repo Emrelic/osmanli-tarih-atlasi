@@ -30,7 +30,8 @@ window.EKOKUMA_P76C = [
   bag:"Aynı kongrenin Balkanlar'daki hükümleri ve Kıbrıs'ın İngiltere'ye devri için Berlin Antlaşması'nın öteki kartlarına; doğu sınırının 1913'teki tarifi için Türk-İran sınır protokolü maddesine bakınız.",
   kesinlik:"kesin",
   olay:["1878-07-13|Berlin"],
-  kaynak:"TDV: berlin-antlasmasi (13 Temmuz 1878, altmış dört madde; 'Kotur ise İran'a verilecekti'; Paris ilkesinin ihlâli ve 'konu ile alâkaları olmamasına rağmen' değerlendirmesi) · TDV: maku (1639 Kasrışîrin çerçevesinde Kotur ve Mâkû kalelerinin yıkılması, IV. Murad'ın ölümünden sonra yeniden işgali) · TDV: van (Mahmûdî ve Kotur'un Van eyaletinin devamlılığı olan sancakları oluşu) · 1913 protokolü ve 1932 değişikliği: ABD Dışişleri Bakanlığı International Boundary Study nr. 28 (Iran-Turkey Boundary)" },
+  kaynak:"TDV: berlin-antlasmasi (13 Temmuz 1878, altmış dört madde; 'Kotur ise İran'a verilecekti'; Paris ilkesinin ihlâli ve 'konu ile alâkaları olmamasına rağmen' değerlendirmesi) · TDV: maku (1639 Kasrışîrin çerçevesinde Kotur ve Mâkû kalelerinin yıkılması, IV. Murad'ın ölümünden sonra yeniden işgali) · TDV: van (Mahmûdî ve Kotur'un Van eyaletinin devamlılığı olan sancakları oluşu) · 1913 protokolü ve 1932 değişikliği: ABD Dışişleri Bakanlığı International Boundary Study nr. 28 (Iran-Turkey Boundary)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, Berlin Antlaşması 13 Temmuz 1878 ve Kotur'un İran'a terki hükmü): TDV (berlin-antlasmasi, maku, van) + Uluerler, Bingöl Üniv. SBE Dergisi 8(16) 2018, s.145-172. Antlaşma madde sayısı, 1639 kale yıkımı ve 1932 değişikliği teyit edilmedi." },
 
 // ═══ ② Üç tarz-ı siyaset ═══════════════════════════════════════════════════
 
@@ -127,7 +128,7 @@ window.EKOKUMA_P76C = [
   kesinlik:"kesin",
   olay:["1913-01-23|Baskını"],
   kaynak:"TDV: babiali-baskini (17 ve 22 Ocak 1913 notaları ve şûrâ-yı umûmî, baskının akışı, Nâfiz Bey, Kıbrıslızâde Tevfik Bey, Mustafa Necib, Celâl Bey ve Nâzım Paşa'nın öldürülmesi, istifa metnine 'ahali' kelimesinin eklettirilmesi, Mahmud Şevket Paşa'nın fermanı kendisinin okuması, Talat Bey'in telgrafı, tevkifler ve Londra Antlaşması) · TDV: balkan-savasi (Edirne'nin 21 Temmuz 1913'te mukavemetsiz geri alınışı; İttihat ve Terakkî'nin Kâmil Paşa'nın kabul etmediği şartları kabul etmek zorunda kalması)",
-  ic_not:"CIFT TEYIT (UMIT 16.12.2026, 23 Ocak 1913 baskin, Nazim Pasa'nin olumu, Kamil Pasa'nin istifasi ve Mahmud Sevket'in sadrazamligi): TDV babiali-baskini + Polat, Firat Univ. SBD 35/3 (2025) s. 1458-1460. Nazim Pasa'yi vuranin Yakub Cemil oldugu yalniz Hasan Amca/Huseyin Kadri anlatisina dayanir, kesin degildir." },
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, 23 Ocak 1913 baskın, Nâzım Paşa'nın ölümü, Kâmil Paşa'nın istifası ve Mahmud Şevket'in sadrazamlığı): TDV babiali-baskini + Polat, Fırat Üniv. SBD 35/3 (2025) s. 1458-1460. Nâzım Paşa'yı vuranın Yakub Cemil olduğu yalnız Hasan Amca/Hüseyin Kadri anlatısına dayanır, kesin değildir." },
 
 // ═══ ⑩ Balkan savaşlarının sonuçları ══════════════════════════════════════
 

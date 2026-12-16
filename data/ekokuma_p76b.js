@@ -78,7 +78,8 @@ window.EKOKUMA_P76B = [
     +"Romanya, \"Latin kökenli bir halkın Slav ve Macar denizinde ayrı kalma iddiası\" olarak anlatılır; ama devlet olarak var oluşunun somut sebebi, iki ayrı vassal prensliğin kendi meclislerini kullanarak birleşmesi ve bunun büyük devletlerce geri alınamamasıdır. Yani sebep etnik değil kurumsal: ayrı meclisler vardı, o meclisler birleşmeyi seçti.",
   kesinlik:"kesin",
   olay:["1859-02-05","1862-02-21","1881-03-26"],
-  kaynak:"TDV: abdulaziz (Cevdet Küçük) · berlin-antlasmasi (Ali İhsan Gencer) · doksanuc-harbi (Mahir Aydın) · sark-meselesi (Kemal Beydilli)" },
+  kaynak:"TDV: abdulaziz (Cevdet Küçük) · berlin-antlasmasi (Ali İhsan Gencer) · doksanuc-harbi (Mahir Aydın) · sark-meselesi (Kemal Beydilli)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, Cuza'nın Boğdan 17 Ocak ve Eflak 5 Şubat 1859 seçimi, 1862 birleşik meclis ve Romanya adı yıl düzeyi): TDV (abdulaziz, berlin-antlasmasi, doksanuc-harbi, sark-meselesi) + Birbudak, ABAD 6(12) 2023, s.307-318. Gün düzeyi: 1862-02-21 ve 1881-03-26 teyit edilmedi." },
 
 { id:"bunv-lubnan-1861", baslik:"Lübnan neden Suriye'den ayrı? 1861 özel statüsü", tur:"bu-ulke-neden-var",
   kisa:"Lübnan'ın sınırını çizen şey dağ değil bir katliamdı: 1860'ın iç savaşından sonra Avrupa'nın dayattığı özel statü, Suriye'den ayrı bir idarî varlık yarattı.",
@@ -398,7 +399,8 @@ window.EKOKUMA_P76B = [
     +"Döneme yöneltilen en yaygın eleştirilerden biri, selefinin kurduğu donanmanın Haliç'te bağlı tutularak çürümeye terkedildiğidir. Başvurulan ansiklopedi maddesi bu konuda bir şey söylememektedir; iddia burada NE DOĞRULANMIŞ NE ÇÜRÜTÜLMÜŞTÜR — `bulunamadı` olarak kaydedilmiştir. Yalnız şu bağlam verilebilir: 1877-1878 savaşında Karadeniz'deki donanmanın hiçbir varlık gösterememesi, savaşın kaybedilme sebepleri arasında sayılır ve bu, padişahın tahta çıkışından yalnız bir yıl sonrasıdır.",
   kesinlik:"tartismali",
   olay:["1876-08-31","1878-02-13"],
-  kaynak:"TDV: abdulhamid-ii (Cevdet Küçük) · meclis-i-mebusan (Ali Akyıldız) · mesrutiyet (Şükrü Hanioğlu) · doksanuc-harbi (Mahir Aydın). Dikkat: \"Donanmanın Haliç'te çürütülmesi\" iddiası okunan maddelerde `bulunamadı`" },
+  kaynak:"TDV: abdulhamid-ii (Cevdet Küçük) · meclis-i-mebusan (Ali Akyıldız) · mesrutiyet (Şükrü Hanioğlu) · doksanuc-harbi (Mahir Aydın). Dikkat: \"Donanmanın Haliç'te çürütülmesi\" iddiası okunan maddelerde `bulunamadı`",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, Kanun-ı Esasi 23 Aralık 1876 ve Meclis-i Mebusan'ın 13 Şubat 1878'de süresiz tatili): TDV (abdulhamid-ii, meclis-i-mebusan, mesrutiyet, doksanuc-harbi) + Kızıltan, Gazi Eğitim Fak. Dergisi 26(1) 2006, s.251-272. Hafiye, sansür ve 1876-08-31 günü teyit edilmedi." },
 
 { id:"abdulhamid-donemi-toprak-kayiplari", baslik:"II. Abdülhamid döneminde kaybedilen topraklar", tur:"tartisma",
   kisa:"Otuz üç yılda kaybedilen toprağın tek bir km² rakamı yok — ama kaybın nasıl olduğu bellidir: dördü savaşla değil, oldubittiyle gitti.",
@@ -527,7 +529,8 @@ window.EKOKUMA_P76B = [
     +"Doğu cephesi, Balkanlar'ın gölgesinde kaldığı için az anlatılır. Oysa buradaki hikâye, savaşın genel dersini tek başına özetler: bir ordu taktik olarak üst üste kazanabilir ve yine de sayı, ikmal ve yedek üstünlüğü karşısında geri çekilmek zorunda kalır.",
   kesinlik:"kesin",
   olay:["1877-11-18","1878-01-31"],
-  kaynak:"TDV: gazi-ahmed-muhtar-pasa (Rifat Uçarol) · kars (Tufan Gündüz) · doksanuc-harbi (Mahir Aydın)" },
+  kaynak:"TDV: gazi-ahmed-muhtar-pasa (Rifat Uçarol) · kars (Tufan Gündüz) · doksanuc-harbi (Mahir Aydın)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, Kars'ın düşüş günü 18 Kasım 1877 ve Aziziye zaferi 8-9 Kasım 1877 gecesi): TDV gazi-ahmed-muhtar-pasa (Uçarol) + Turan, GTTAD 7(14) 2025, s.521-538. Dört zafer, Deveboynu 4 Kasım ve 31 Ocak 1878 olayı teyit edilmedi." },
 
 { id:"harp93-ayastefanos-ne-getirdi", baslik:"Ayastefanos Antlaşması ne getirdi? (1878)", tur:"sebep-sonuc",
   kisa:"Ayastefanos, Rus ordusunun İstanbul'un hemen dışına taşıdığı karargâhta imzalandı ve Ege'ye uzanan bir Bulgaristan kurdu — dört ay yaşadı.",

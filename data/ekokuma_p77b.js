@@ -156,7 +156,7 @@ window.EKOKUMA_P77B = [
   kesinlik:"kesin",
   olay:["1909-04-27|Reşad","1918-07-03|Reşad"],
   kaynak:"TDV: mehmed-v (gövde okundu — doğum, şehzadelik ve gözetim, 27 Nisan 1909 cülûsu ve Beşinci Mehmed unvanı, Selânik sürgünü, on hükümet, Rumeli gezisi, Sâlih Paşa'nın idamı, savaşa giriş ve cihâd-ı ekber, Eskişehir meselesi, şahsiyeti ve iki alıntı, 3 Temmuz 1918 vefatı; maddenin kendi atıfları Danişmend ve Mufassal Osmanlı Tarihi)",
-  ic_not:"CIFT TEYIT (UMIT 16.12.2026, 27 Nisan 1909 hal ve Resad culuzu): TDV mehmed-v + Polat-Akandere, Vakanuvis 5/1 (2020) s. 342-343 (Acar-Gok, J. of Awareness 5/3, 2020 de 27 Nisan 1909 meclis karari). 3 Temmuz 1918 vefat gunu ve kisilik yorumlari teyit edilmedi." },
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, 27 Nisan 1909 hal ve Reşad cülûsu): TDV mehmed-v + Polat-Akandere, Vakanüvis 5/1 (2020) s. 342-343 (Acar-Gök, J. of Awareness 5/3, 2020 de 27 Nisan 1909 meclis kararı). 3 Temmuz 1918 vefat günü ve kişilik yorumları teyit edilmedi." },
 
 // ── Kafkas cephesi ve Kafkas İslâm Ordusu ──────────────────────────────────
 { id:"p77b-kafkas-cephesi-ve-kafkas-islam-ordusu", tur:"savas-hikayesi",
