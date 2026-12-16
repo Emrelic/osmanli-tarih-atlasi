@@ -37,7 +37,8 @@ window.EKOKUMA_CELALI = [
   kesinlik:"kesin",
   zincir:[],
   olay:["1519-03-01|Celâlî","1599-01-01|Karayazıcı","1603-03-01|Deli Hasan","1607-10-24|Canbolatoğlu","1608-08-09|Kalenderoğlu"],
-  kaynak:"TDV: celali-isyanlari · TDV: karayazici-abdulhalim · TDV: mehmed-iii" },
+  kaynak:"TDV: celali-isyanlari · TDV: karayazici-abdulhalim · TDV: mehmed-iii",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi 'CELÂLÎ İSYANLARI' + Süleyman Polat, Kuyucu Murat Paşa'nın Celâlî Sefer Finansmanı, Tarih İncelemeleri Dergisi 29/2 (2014), s.563-603: Kuyucu'nun yaklaşık bir buçuk yıllık seferi (1607-1608) Celâlî reislerini bertaraf etti; 1599 sebep evresi bu makalede yoktur." },
 
 // ── 2 · SEBEPLER TARTIŞMASI ─────────────────────────────────────────────────
 { id:"tartisma-celali-sebepleri", tur:"tartisma",
@@ -58,7 +59,8 @@ window.EKOKUMA_CELALI = [
   not:"Tarihlerin çoğu yıl ya da ay düzeyindedir; gün yalnız kaynağın verdiği yerde yazıldı. Oruç ovası savaşının günü kaynaklarda 23 ve 24 Ekim 1607 olarak ikiye ayrılır (çatışmalar 23'ünde başlamış, asıl savaş ertesi gün olmuştur). Kalenderoğlu'nun yenilgisi bir TDV maddesinde yalnız 'Ağustos 1608', ötekinde 9 Ağustos 1608'dir.",
   kesinlik:"kesin",
   olay:["1519-03-01|Celâlî","1599-01-01|Karayazıcı","1602-02-15|Karayazıcı","1603-03-01|Deli Hasan","1607-10-24|Canbolatoğlu","1608-08-09|Kalenderoğlu","1628-09-22|Abaza","1659-02-16|Abaza"],
-  kaynak:"TDV: celali-isyanlari · TDV: karayazici-abdulhalim · TDV: mehmed-iii · TDV: ahmed-i · TDV: canbolatogullari · TDV: kalenderoglu-mehmed · TDV: katircioglu-mehmed-pasa · TDV: kuyucu-murad-pasa" },
+  kaynak:"TDV: celali-isyanlari · TDV: karayazici-abdulhalim · TDV: mehmed-iii · TDV: ahmed-i · TDV: canbolatogullari · TDV: kalenderoglu-mehmed · TDV: katircioglu-mehmed-pasa · TDV: kuyucu-murad-pasa",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi 'CELÂLÎ İSYANLARI' + Süleyman Polat, Kuyucu Murat Paşa'nın Celâlî Sefer Finansmanı, Tarih İncelemeleri Dergisi 29/2 (2014), s.563-603: Kuyucu 15 Haziran 1607'de Üsküdar'dan çıktı, Canbolatoğlu Ali Paşa, Kalenderoğlu ve başka reisleri bertaraf etti, 18 Aralık 1608'de İstanbul'a döndü; Canbolatoğlu 24 Ekim 1607'de Oruç Ovası'nda yenildi (gün düzeyi, s.573)." },
 
 // ── 4 · KUYUCU MURAD PAŞA (H-0016) ──────────────────────────────────────────
 { id:"kimdir-kuyucu-murad-pasa", tur:"kimdir",
@@ -68,7 +70,8 @@ window.EKOKUMA_CELALI = [
   not:"Rivayet: Peçuylu İbrâhim'e dayanan bir anlatıya göre 60-70.000 kadar Celâlî'yi öldürdü, konakladığı yerlerde kazdırdığı kuyulara cesetleri doldurdu. Başka bir rivayete göre rakibi Nasuh Paşa onu bir ziyafette zehirletti. İkisi de çağdaş belgeyle doğrulanmış olgu değildir. Seferin başlangıç günü kaynaklarda farklıdır (15 Haziran, 2 Temmuz ya da yalnız 'Temmuz 1607').",
   kesinlik:"tartismali",
   olay:["1606-11-11|Zitvatorok","1607-10-24|Canbolatoğlu","1608-08-09|Kalenderoğlu"],
-  kaynak:"TDV: kuyucu-murad-pasa · TDV: canbolatogullari · TDV: kalenderoglu-mehmed · TDV: tiryaki-hasan-pasa · TDV: ahmed-i · TDV: celali-isyanlari" },
+  kaynak:"TDV: kuyucu-murad-pasa · TDV: canbolatogullari · TDV: kalenderoglu-mehmed · TDV: tiryaki-hasan-pasa · TDV: ahmed-i · TDV: celali-isyanlari",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV: kuyucu-murad-pasa + Köse, Ensar. İçel'de Bir Celâlî: Muslu Çavuş İsyanı (1606-1610). Tarih Dergisi 67 (2018/1), 23-58, s.33 (11 Aralık 1606 sadaret mührü); Polat, Süleyman. Kuyucu Murat Paşa'nın Celali Seferi Finansmanı. Tarih İncelemeleri Dergisi 29/2 (2014), 563-603, s.573-574 (24 Ekim 1607 Oruç ovası), s.565 (18 Aralık 1608 İstanbul)." },
 
 { id:"menkibe-kuyucu-lakabi", tur:"menkibeler",
   baslik:"'Kuyucu' lakabı nereden geliyor?",

@@ -44,7 +44,8 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1302-07-27|Koyunhisar","1302-08-01|İznik"],
   kaynak:"TDV: osman-i (Pachymeres aktarımı, Anonim Tevârîh, kuruluş tarihi değerlendirmesi)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV Osman I + İnalcık, Belleten (Failler Bapheus savaşını 27 Temmuz 1302'ye koyar, Osmanlı rivayeti de bunu doğrular) ve Önen, Bellek 3/2 (2021), s. 120-141 (Bapheus Savaşı 27 Temmuz 1302)." },
 
 // ── 2 · 1329-06-01 Pelekanon ──────────────────────────────────────────────
 { id:"savas-pelekanon-1329", tur:"savas-hikayesi",
@@ -82,7 +83,8 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1371-09-26|Çirmen"],
   kaynak:"TDV: murad-i (Çirmen öncesi ittifak, gece baskını, sonuçlar) · TDV: cirmen (zaferin anlamı)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV Murad I ve TDV Çirmen + KutBilim 3/1 (2023) Bektashi Tradition in North Macedonia (1371 Çirmen veya Meriç muharebesi Osmanlı zaferiyle sonuçlandı)." },
 
 // ── 4 · 1394-10-10 Rovine ─────────────────────────────────────────────────
 { id:"savas-rovine-1395", tur:"savas-hikayesi",
@@ -170,7 +172,8 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"rivayet",
   olay:["1285-01-01|Kulacahisar"],
   kaynak:"TDV: osman-i (Halil İnalcık — göç yolu ve İnegöl düşmanlığı, Kulaca baskını, Domaniç beli savaşı, Karacahisar)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV Osman I + Önen, Bellek 3/2 (2021), s. 120-141 (Osman Gazi 1285'te İnegöl yakınındaki Kulaca Hisarı'na baskın yaptı) ve İnalcık, Belleten Osman Beg (684/1285)." },
 
 // ── 8 · 1303 Dimbos ──────────────────────────────────────────────────────
 { id:"savas-dimbos-1303", tur:"savas-hikayesi",
@@ -401,7 +404,8 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1423-05-01|Hexamilion"],
   kaynak:"TDV: mora (berzah, 1402-1423 barışı, 1423 seferi ve barış şartları, 1446) · TDV: turahan-bey (Mayıs 1423 hücumu, Chalkokondyles) · TDV: murad-ii (Selânik)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl-ay düzeyi): TDV Mora ve TDV Turahan Bey + Kul, ATDD 2018 (Turahan Bey 21 Mayıs 1423'te 10.000 süvari ile Germe hisarına hücum etti) ve Mollaoğlu, AÜ DTCF Dergisi 49/2 (2009), s. 173-185, dn 4 (Heksamilion 1423 Mayıs/Haziran'ında yıkıldı)." },
 
 // ── 20 · 1440 Belgrad ────────────────────────────────────────────────────
 { id:"savas-belgrad-1440", tur:"savas-hikayesi",
@@ -420,7 +424,8 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1440-04-01|Belgrad"],
   kaynak:"TDV: belgrad (kara ve nehirden altı aylık kuşatma, salgın, 1456) · TDV: murad-ii (Sırp mirası, Semendire, tüfek ateşi, dönüm noktası)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV Belgrad ve TDV II. Murad + Doukas (Magoulias çev., Wayne State UP 1975): Murad Belgrad'ı altı ay kuşattı, kara ve nehirde sonuç alamadı, salgın ve kale topları yüzünden ağır kayıp verdi; editör kronolojisi: Murad II Belgrad'ı başarısızlıkla kuşatır (1440)." },
 
 // ── 21 · 1443 İzladi / Uzun Sefer ────────────────────────────────────────
 { id:"savas-izladi-uzun-sefer-1443", tur:"savas-hikayesi",
@@ -469,7 +474,8 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1454-07-14|Kefe"],
   kaynak:"TDV: haci-giray-i (1434, 1454 anlaşması ve kuşatma, vergi, Haydar) · TDV: kefe (Ceneviz Kefe'si, nüfus, 1475 fethi)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV Hacı Giray ve TDV Kefe + Ünal, Karadeniz Araştırmaları 20/79 (2023), s. 619-638 (858/1454'te Osmanlı-Kırım birlikleri Kefe'yi muhasara etti, Kefe vergiye bağlandı)." },
 
 // ── 23 · 1463 Osmanlı-Venedik savaşının başlaması ───────────────────────
 { id:"savas-osmanli-venedik-1463", tur:"savas-hikayesi",
@@ -508,7 +514,8 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1466-06-01|Arnavutluk"],
   kaynak:"TDV: iskender-bey (öncesi, 1466 ve 1467 seferleri, İlbasan, Roma yolculuğu) · TDV: arnavutluk (İlbasan sancağı, fethin tamamlanması)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İskender Bey + Balkan Araştırma Enstitüsü Dergisi 4/2 (2015), s. 193-203 (Elbasan 1466'larda Fatih tarafından İskender Bey'e karşı kuruldu)." },
 
 // ── 25 · 1480 Rodos ──────────────────────────────────────────────────────
 { id:"savas-rodos-1480", tur:"savas-hikayesi",
@@ -567,7 +574,8 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1485-01-01|Memlük"],
   kaynak:"TDV: bayezid-ii (sebepler, 1491 barışı, Adana ve Tarsus) · TDV: hersekzade-ahmed-pasa (1486 esareti, 1488 deniz harekâtı, Adana'nın kaybı)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV bayezid-ii + TDV hersekzade-ahmed-pasa + Kızıltoprak, Har-El kitap tanıtımı, Belleten 64/239 (Nisan 2000) s.235-236: savaş 1485-1491 yılları arasındadır (yalnız savaşın yıl aralığı teyitli; Hersekzade esareti 1486, 1488 Ayas-Adana ve 1491 barışı bu metinde geçmiyor)." },
 
 // ── 28 · 1516 Koçhisar ───────────────────────────────────────────────────
 { id:"savas-kochisar-1516", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, yalnız ay düzeyi: Mayıs 1516; olay[] 1516-05-01 ayın 1'i yer tutucudur): TDV biyikli-mehmed-pasa + mardin ve H. Tan, \"Koçhisar (Dede Kargın) Savaşı\", Kadim Akademi SBD 5/1 (2021), 18-33.", tur:"savas-hikayesi",
@@ -662,7 +670,8 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1559-05-30|Konya"],
   kaynak:"TDV: bayezid-sehzade (taht kavgasının sebepleri, nakiller, fetvalar, Konya savaşı, İran'a iltica ve sonu)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV Bayezid (Şehzade) + Turkish Journal of Islamic Studies makalesi (1559 çarpışmasında Bayezid'in güçleri Selim'in ordusuna yenildi, Safevîlere sığındı)." },
 
 // ── 33 · 1565 Malta ──────────────────────────────────────────────────────
 { id:"savas-malta-1565", tur:"savas-hikayesi",
@@ -700,7 +709,8 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1583-05-09|Meşale"],
   kaynak:"TDV: osman-pasa-ozdemiroglu (Çıldır ve Koyungeçidi, Yâkub Bey, Meşale savaşı, Şamahı) · TDV: sirvan (Şirvan'da Osmanlı idaresi, 1590 antlaşması)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV Osman Paşa (Özdemiroğlu) + Erzincan Üniv. SBE Dergisi 18/2 (2025) (Meşaleler savaşında 8-11 Mayıs 1583'te Osman Paşa Safevileri ağır yenilgiye uğrattı)." },
 
 // ── 35 · 1594-1595 Cesur Mihai ve Eflak seferi ──────────────────────────
 { id:"savas-eflak-mihai-1594-1595", tur:"savas-hikayesi",
@@ -719,7 +729,8 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1594-11-01|Bükreş","1595-01-01|Mihail","1595-08-23|Kalûgerân"],
   kaynak:"TDV: eflak (Mihai'nin isyanı, Kalugeran, sonrası) · TDV: bogdan (1594 ittifakı, Bükreş ve Yaş) · TDV: ibrail (Mart 1595) · TDV: silistre (1595 yağması) · TDV: yergogu (Ekim 1595) · TDV: koca-sinan-pasa · TDV: mehmed-iii",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV Eflak ve TDV Koca Sinan Paşa + Alkan, Akademik Bakış 7/13 (2013) (1595'te Eflak Voyvodası Mihal'in isyanında Sinan Paşa yenildi, Yergöğü köprüsü olayı)." },
 
 // ── 36 · 1684 Budin savunması ────────────────────────────────────────────
 { id:"savas-budin-savunmasi-1684", tur:"savas-hikayesi",
@@ -738,7 +749,8 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1684-07-14|Budin"],
   kaynak:"TDV: ibrahim-pasa-melek (Budin savunması, 29 Ekim 1684, Kırım haberi, lakap) · TDV: mehmed-iv (Vaç sonrası, 1686) · TDV: ibrahim-pasa-kara (Kara Mustafa'nın idamı, kıskançlık)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV İbrahim Paşa (Melek) + Özçelik, Türk Savaş Çalışmaları Dergisi 6/2 (2025), s. 188-221 (Dük Karl 13 Temmuz'da Budin'e ulaştı, 14 Temmuz'da bombardıman başladı; kuşatma dört ay sürdü)." },
 
 // ── 37 · 1688 Eğriboz ────────────────────────────────────────────────────
 { id:"savas-egriboz-1688", tur:"savas-hikayesi",
@@ -802,7 +814,8 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1291-05-18|Akkâ"],
   kaynak:"TDV: halil-b-kalavun (sefer hazırlığı, tarihler, Kral Henry, 18 ve 28 Mayıs, kıyı şehirleri) · TDV: memlukler (Kalavun'un ölümü, iki yüz yıllık Haçlı varlığı) · TDV: akka (şehrin geçmişi)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV Halîl b. Kalavun + Belleten 63/237 (1999) Memlûk-Haçlı Münasebetleri (Sultan 18 Mayıs 1291 günü genel taarruzu başlattı)." },
 
 // ── 40 · 1303-1305 Katalan Bölüğü ────────────────────────────────────────
 { id:"savas-katalan-bolugu-1303-1305", tur:"savas-hikayesi",
@@ -821,7 +834,8 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1305-06-01|Katalan"],
   kaynak:"TDV: bizans (6500 kişi, 1303, Alaşehir 1304, Roger de Flor'un öldürülmesi 1305, Atina devleti) · TDV: gelibolu (Gelibolu'ya yerleşme, Karesili Türkmenler) · TDV: osman-i (1304'te İstanbul Boğazı'na kadar akınlar)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV Bizans ve TDV Gelibolu + Nasırov, OTAM 49 (2021), s. 91-103 (Katalanlar Eylül 1303'te İstanbul'a geldi; 1303-1304 arası Anadolu; 1304 sonunda Gelibolu'ya yerleşti)." },
 
 // ── 41 · 1386-1388 Timur'un 'üç yıllık seferi' ve İran ──────────────────
 { id:"savas-timur-iran-1386-1388", tur:"savas-hikayesi",
@@ -935,7 +949,8 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1467-11-10|Cihan Şah","1469-04-01|Karakoyunlu"],
   kaynak:"TDV: karakoyunlular (Cihan Şah devri, 1457, Sancak baskını, Hasan Ali, Uğurlu Mehmed, Bağdat kolu)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV Karakoyunlular + Baykal, Belleten (Uzun Hasan Cihanşah'ı 1467'de meydan muharebesiyle yok etti, devlet merkezi Tebriz'e geçti)." },
 
 // ── 47 · 1510 Merv ───────────────────────────────────────────────────────
 { id:"savas-merv-1510", tur:"savas-hikayesi",

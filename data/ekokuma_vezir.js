@@ -58,7 +58,8 @@ window.EKOKUMA_VEZIR = [
   not:"Bu atlasta Evliya Çelebi kaynaklı bir madde 'rivayet' etiketi taşıyorsa, bu Evliya'nın yalan söylediği anlamına gelmez — yalnız başka bir tanıkla doğrulanmadığı anlamına gelir.",
   kesinlik:"tartismali",
   olay:["1632-01-01|Evliya Çelebi"],
-  kaynak:"TDV: evliya-celebi" },
+  kaynak:"TDV: evliya-celebi",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, tarihsiz değerlendirme): TDV: evliya-celebi + Tezcan, Nuran. 1814'ten 2011'e Seyahatname Araştırmalarının Tarihçesi (Bilkent Üniversitesi açık erişim deposu): Seyahatname'de mübalağa ve bilgilerin güvenirliğinin denetlenmesi gereği." },
 
 // ── 3 · İdam edilen devlet adamları — genel örüntü (H-0030) ────────────────
 { id:"tartisma-idam-edilen-devlet-adamlari", tur:"tartisma",
@@ -68,7 +69,8 @@ window.EKOKUMA_VEZIR = [
   not:"Bu kart bir sayım değil bir örüntü kartıdır; idam edilen her isim için ayrı kişi kartları aynı dosyada (Gedik Ahmed Paşa · Pargalı İbrahim Paşa · Kemankeş Mustafa Paşa · İpşir Mustafa Paşa · Merzifonlu Kara Mustafa Paşa · Nevşehirli Damad İbrahim Paşa · Çandarlı Halil Paşa) ve Ahîzâde Hüseyin Efendi'nin kendi kartında bulunabilir.",
   kesinlik:"kesin",
   olay:["1634-01-08"],
-  kaynak:"TDV: candarli-halil-pasa · ibrahim-pasa-makbul · kemankes-mustafa-pasa · merzifonlu-kara-mustafa-pasa · damad-ibrahim-pasa-nevsehirli · ahizade-huseyin-efendi" },
+  kaynak:"TDV: candarli-halil-pasa · ibrahim-pasa-makbul · kemankes-mustafa-pasa · merzifonlu-kara-mustafa-pasa · damad-ibrahim-pasa-nevsehirli · ahizade-huseyin-efendi",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV: candarli-halil-pasa, ibrahim-pasa-makbul, kemankes-mustafa-pasa, merzifonlu-kara-mustafa-pasa, damad-ibrahim-pasa-nevsehirli, ahizade-huseyin-efendi + Kırca, Ersin. Dönemin Yazarlarının Gözünden Kemankeş Kara Mustafa Paşa (1639-1644). Hazine-i Evrak Arşiv ve Tarih Araştırmaları Dergisi 5/5 (2023), 33-62 s.46; Öztaş, Sezai - Hacıoğlu, Uğur. Batı Sinemasında Türk İmajı Yansıması: 11 Eylül 1683 Filmi Örneği. ABAD (Anadolu ve Balkan Araştırmaları Dergisi) 6/11 (2023), 31-67 s.64." },
 
 // ── 4 · Ahîzâde Hüseyin Efendi (H-0030) ─────────────────────────────────────
 { id:"kimdir-ahizade-huseyin-efendi", tur:"kimdir",
@@ -88,7 +90,8 @@ window.EKOKUMA_VEZIR = [
   not:"Devlete kazandırdığı fayda (mali disiplin, Kasr-ı Şirin sınırı) ile idam gerekçesi (yolsuzluk suçlaması) aynı kaynağın işaret ettiği kişilerin — sıkı denetiminden rahatsız olan saray çevresinin — elinden çıktı; TDV bu ikisini doğrudan birbirine bağlar.",
   kesinlik:"kesin",
   olay:["1638-12-24"],
-  kaynak:"TDV: kemankes-mustafa-pasa" },
+  kaynak:"TDV: kemankes-mustafa-pasa",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV: kemankes-mustafa-pasa + Kırca, Ersin. Dönemin Yazarlarının Gözünden Kemankeş Kara Mustafa Paşa (1639-1644). Hazine-i Evrak Arşiv ve Tarih Araştırmaları Dergisi 5/5 (2023), 33-62, s.35 (24 Aralık 1638 sadaret, 17 Mayıs 1639 Kasr-ı Şirin), s.46 (31 Ocak 1644 boğdurulma)." },
 
 // ── 6 · Gedik Ahmed Paşa (H-0060) ───────────────────────────────────────────
 { id:"kimdir-gedik-ahmed-pasa", tur:"kimdir",
@@ -128,7 +131,8 @@ window.EKOKUMA_VEZIR = [
   not:"Rüstem Paşa tabii ölümle öldü; onu Şehzade Mustafa idamıyla anmak farklı bir tartışmadır — kendi ölümüyle karıştırılmamalı.",
   kesinlik:"kesin",
   olay:["1544-12-02"],
-  kaynak:"TDV: rustem-pasa" },
+  kaynak:"TDV: rustem-pasa",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV: rustem-pasa + Atçıl, Zahit. Kanuni Sultan Süleyman Oğlu Şehzade Mustafa'yı 1553'te Neden Boğdurttu? Osmanlı Araştırmaları 48 (2016), 67-103, s.81 (1544 sadaret), s.93 (29 Eylül 1555 yeniden sadaret), s.67-68 özet (1553 azil, ölüm 1561)." },
 
 // ── 10 · Koca Ragıp Paşa (H-0063) ───────────────────────────────────────────
 { id:"kimdir-koca-ragib-pasa", tur:"kimdir",
@@ -190,7 +194,8 @@ window.EKOKUMA_VEZIR = [
   not:"Baba-oğul karşılaştırması kaynağın kendi vurgusu: sert disiplinci baba, hoşgörülü ve bilgin oğul — ama ikisi de aynı askerî başarı çizgisini sürdürdü. TDV ayrıca Batılı kaynakların Osmanlı yenilgilerini abartıp başarılarını küçümseme eğilimine dikkat çeker; Saint Gotthard'ın Avrupa tarih yazımında 'Türkleri durduran zafer' diye büyütülmesi buna örnektir — oysa savaş sonrası masada kaybeden taraf Avusturya oldu.",
   kesinlik:"kesin",
   olay:["1661-11-01"],
-  kaynak:"TDV: kopruluzade-fazil-ahmed-pasa (kart genişletildi: Saint Gotthard/Vasvar, Köprülü Kütüphanesi ve himaye ettiği isimler, ölüm sebebi)" },
+  kaynak:"TDV: kopruluzade-fazil-ahmed-pasa (kart genişletildi: Saint Gotthard/Vasvar, Köprülü Kütüphanesi ve himaye ettiği isimler, ölüm sebebi)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV: kopruluzade-fazil-ahmed-pasa + Kılıç, Leyla Aksu. Uyvar'ın Fethi ve Tımarlı Sipahiler: Bir Sefer ve Fetih Analizi. History Studies 14/4 (2022), 927-953, s.933-934 (sadaret 1661-1676; Uyvar 1663, Kandiye 1669, Kamaniçe 1672-76; selefin vefatı H.1071/30 Ekim 1661)." },
 
 // ── 16 · Merzifonlu Kara Mustafa Paşa (H-0067) ──────────────────────────────
 { id:"kimdir-merzifonlu-kara-mustafa-pasa", tur:"kimdir",
@@ -242,7 +247,8 @@ window.EKOKUMA_VEZIR = [
   not:"'Deyyûs-i ekber' lakabının gerekçesi çözülemedi — okunan TDV kaydı yalnız lakabı anıyor, hangi olaya dayandığını söylemiyor. Bu yüzden lakabın hangi olaydan doğduğu burada belirtilmiyor.",
   kesinlik:"tartismali",
   olay:["1648-05-01|Varvar"],
-  kaynak:"TDV: ipsir-mustafa-pasa" },
+  kaynak:"TDV: ipsir-mustafa-pasa",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV: ipsir-mustafa-pasa + Yörük, Gamze. 17. Yüzyıl Osmanlı Siyasetinde Bir Taşra Beyinin Yükselişi: İpşir Mustafa Paşa Örneği. Akademik Tarih ve Araştırmalar Dergisi 12 (2025), 117-143, s.128 (1648 Varvar Ali Paşa'nın yenilgiye uğratılması), s.133 (8 Mayıs 1655 isyanı, idam 1655)." },
 
 // ── 21 · Osmanlı'nın en başarılı sadrazamları (H-0080) ──────────────────────
 { id:"tartisma-en-basarili-sadrazamlar", tur:"tartisma",
@@ -252,7 +258,8 @@ window.EKOKUMA_VEZIR = [
   not:"Bu bir sıralama değil bir derlemedir; 'en başarılı 10' iddiası öznel olduğu için sayı sabitlenmedi — burada TDV'nin kendi metninde somut icraatla desteklenen isimler bir araya getirildi. Mahmutpaşa ve Çandarlı Mehmed Paşa (önerilen listedeki iki isim) için ayrı TDV doğrulaması yapılamadı; kart bu ikisini içermiyor.",
   kesinlik:"tartismali",
   olay:["1656-09-15"],
-  kaynak:"TDV: sokullu-mehmed-pasa · koprulu-mehmed-pasa · kopruluzade-fazil-ahmed-pasa · kuyucu-murad-pasa · kemankes-mustafa-pasa · ragib-pasa · mustafa-resid-pasa · ali-pasa-mehmed-emin · midhat-pasa · ibrahim-pasa-makbul · merzifonlu-kara-mustafa-pasa" },
+  kaynak:"TDV: sokullu-mehmed-pasa · koprulu-mehmed-pasa · kopruluzade-fazil-ahmed-pasa · kuyucu-murad-pasa · kemankes-mustafa-pasa · ragib-pasa · mustafa-resid-pasa · ali-pasa-mehmed-emin · midhat-pasa · ibrahim-pasa-makbul · merzifonlu-kara-mustafa-pasa",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV: sokullu-mehmed-pasa, koprulu-mehmed-pasa, kopruluzade-fazil-ahmed-pasa, kuyucu-murad-pasa, kemankes-mustafa-pasa + Kılıç, Leyla Aksu. Uyvar'ın Fethi ve Tımarlı Sipahiler: Bir Sefer ve Fetih Analizi. History Studies 14/4 (2022), 927-953 s.933; Polat, Süleyman. Kuyucu Murat Paşa'nın Celali Seferi Finansmanı. Tarih İncelemeleri Dergisi 29/2 (2014), 563-603; Kırca, Ersin. Dönemin Yazarlarının Gözünden Kemankeş Kara Mustafa Paşa (1639-1644). Hazine-i Evrak Arşiv ve Tarih Araştırmaları Dergisi 5/5 (2023), 33-62." },
 
 // ============================================================================
 // DALGA-0053 EKİ (16 Eylül 2026 gece) — maddeler H-0003 H-0004 H-0005 H-0006 H-0007
@@ -280,7 +287,7 @@ window.EKOKUMA_VEZIR = [
   zincir:[],
   olay:["1683-07-14"],
   kaynak:"Şuayp Ateş, ETÜSBED S.14 (2022), s.204-206 — Silahdâr Tarihi (1928) II/39 · Uzunçarşılı, Osmanlı Tarihi III (2011) 461-473, 471-473 · Çolak, Bitmeyen Hesaplaşma (2008) 1-14 · Madlen, Viyana 1683 (2005) 24-26",
-  ic_not:"Emre'nin isteği ayrıca bir KRONOLOJİ MADDESİ istiyordu ('2. Viyana kuşatmasına giden süreci anlatan bir kronoloji maddesi') — bu ek okuma dosyası olaylar_*.js'e yazamaz (§7, dosya yetkisi yok); kronoloji maddesi ihtiyacı koordinatöre ayrıca bildirilecek." },
+  ic_not:"Emre'nin isteği ayrıca bir KRONOLOJİ MADDESİ istiyordu ('2. Viyana kuşatmasına giden süreci anlatan bir kronoloji maddesi') — bu ek okuma dosyası olaylar_*.js'e yazamaz (§7, dosya yetkisi yok); kronoloji maddesi ihtiyacı koordinatöre ayrıca bildirilecek. ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): Şuayp Ateş ETÜSBED 14 (2022) s.204-206 + Öztaş, Sezai - Hacıoğlu, Uğur. Batı Sinemasında Türk İmajı Yansıması: 11 Eylül 1683 Filmi Örneği. ABAD (Anadolu ve Balkan Araştırmaları Dergisi) 6/11 (2023), 31-67, s.37-38 (27 Haziran 1683 meşveret), s.39 (14 Temmuz 1683 Viyana önlerinde)." },
 
 // ── 23 · Neden Viyana, neden değil Yanıkkale? (H-0004) ─────────────────────
 { id:"tartisma-2viyana-neden-viyana-degil-yanikkale", tur:"tartisma",
@@ -291,7 +298,8 @@ window.EKOKUMA_VEZIR = [
   not:"Kara Mustafa Paşa'nın şehri tahrip etmeden, 'kendisine bir ödül gibi' teslim alınmasını umarak kuşatmayı uzun tuttuğu (yağmayı geciktirdiği) da bir başka ayrı tercih hatası olarak kaynaklarda geçer — açgözlülük zamanı Osmanlı aleyhine işletti.",
   kesinlik:"kesin",
   olay:["1683-07-14"],
-  kaynak:"Şuayp Ateş, ETÜSBED S.14 (2022), s.205-206 (Kreutel 1970: 30-31, 86 · Madlen 2005: 49-51) · TDV: merzifonlu-kara-mustafa-pasa" },
+  kaynak:"Şuayp Ateş, ETÜSBED S.14 (2022), s.205-206 (Kreutel 1970: 30-31, 86 · Madlen 2005: 49-51) · TDV: merzifonlu-kara-mustafa-pasa",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): Şuayp Ateş ETÜSBED 14 (2022) s.205-206 + Öztaş, Sezai - Hacıoğlu, Uğur. Batı Sinemasında Türk İmajı Yansıması: 11 Eylül 1683 Filmi Örneği. ABAD (Anadolu ve Balkan Araştırmaları Dergisi) 6/11 (2023), 31-67, s.37-38 (Viyana kararı ve itirazlar), s.40 (ağır top eksikliği)." },
 
 // ── 24 · Bozgunun sebepleri: teçhizat, taktik, ihanet (H-0005) ─────────────
 { id:"tartisma-2viyana-bozgun-sebepleri", tur:"tartisma",
@@ -301,7 +309,8 @@ window.EKOKUMA_VEZIR = [
   not:"Bir görgü tanığı müzesi karşılaştırması ilginç bir çelişki taşır: Prof. Nevzat Tarhan, Viyana Arsenal Müzesi'nde sergilenen Avusturya silahlarının Osmanlı'nınkilerden 'çok daha eski ve gelişmemiş' göründüğünü aktarır — bu, kaynakların çoğunluğunun 'Avusturya topçusu üstündü' hükmüyle çelişir; makale bu çelişkiyi çözmeden yan yana bırakır.",
   kesinlik:"tartismali",
   olay:["1683-09-12"],
-  kaynak:"Şuayp Ateş, ETÜSBED S.14 (2022), s.206-208 (Jorga 2009: II/148-151 · Danişmend 1972: III/454-456 · İnalcık 2017: 187-222 · Madlen 2005: 49-51)" },
+  kaynak:"Şuayp Ateş, ETÜSBED S.14 (2022), s.206-208 (Jorga 2009: II/148-151 · Danişmend 1972: III/454-456 · İnalcık 2017: 187-222 · Madlen 2005: 49-51)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): Şuayp Ateş ETÜSBED 14 (2022) s.206-208 + Öztaş, Sezai - Hacıoğlu, Uğur. Batı Sinemasında Türk İmajı Yansıması: 11 Eylül 1683 Filmi Örneği. ABAD (Anadolu ve Balkan Araştırmaları Dergisi) 6/11 (2023), 31-67, s.40 (ağır top eksikliği), s.41 (12 Eylül 1683 hücum), s.42 (Han-İbrahim Paşa sürtüşmesi)." },
 
 // ── 25 · Parkan'ın ikinci bozgunu (H-0006) ──────────────────────────────────
 { id:"savas-hikayesi-parkan-1683", tur:"savas-hikayesi",
@@ -331,7 +340,8 @@ window.EKOKUMA_VEZIR = [
   not:"Merzifonlu'yu 'bu hale getiren' şeyin kibir mi hırs mı olduğu sorusuna kaynaklar aynı yönde cevap verir: ünlü edebiyatçı Tanpınar'ın 'hiçbir şey imparatorluğa onun hırsı kadar zararlı olmamıştır' sözü ve çağdaş kroniğin onu 'inatçı, garazkâr, haddinden fazla mağrur ve şöhret düşkünü' diye tarif etmesi (Kreutel) aynı portreyi çizer — ama aynı akademik makale bunun tek taraflı bir mahkûmiyet olabileceğini, sorumluluğun devrin diğer aktörlerine (Kırım hanı, Budin beylerbeyi dahil) de düştüğünü hatırlatır. İstanbul'da düşmanlarının 'göbek attığı' yönünde bir iddia okunan kaynaklarda bulunamadı — uydurulmadı, yazılmadı.",
   kesinlik:"kesin",
   olay:["1683-12-25"],
-  kaynak:"Şuayp Ateş, ETÜSBED S.14 (2022), s.217-218 (Vekâyi-i Viyana vr. 22b, 26b-27a) · Öztuna, Büyük Türkiye Tarihi (1978), s.123, ETÜSBED dn.6 üzerinden aktarıldı · TDV: merzifonlu-kara-mustafa-pasa" },
+  kaynak:"Şuayp Ateş, ETÜSBED S.14 (2022), s.217-218 (Vekâyi-i Viyana vr. 22b, 26b-27a) · Öztuna, Büyük Türkiye Tarihi (1978), s.123, ETÜSBED dn.6 üzerinden aktarıldı · TDV: merzifonlu-kara-mustafa-pasa",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): Şuayp Ateş ETÜSBED 14 (2022) s.217-218 + Öztaş, Sezai - Hacıoğlu, Uğur. Batı Sinemasında Türk İmajı Yansıması: 11 Eylül 1683 Filmi Örneği. ABAD (Anadolu ve Balkan Araştırmaları Dergisi) 6/11 (2023), 31-67, s.42 (İbrahim Paşa'nın Kara Mustafa tarafından boğdurulması), s.37-38 (27 Haziran 1683 meşveret), s.64 (25 Aralık 1683 Belgrad)." },
 
 // ============================================================================
 // DALGA-0054 EKİ (16 Eylül 2026 gece) — maddeler H-0002 H-0009 H-0010 H-0012
@@ -353,7 +363,8 @@ window.EKOKUMA_VEZIR = [
   not:"Mezemorta'nın kariyeri, korsanlıktan (Cezayir) resmî donanma komutanlığına (kaptan-ı deryalık) yükselen bir yol izler — 17. yüzyıl Osmanlı deniz gücünün Cezayir/Trablusgarp ocaklarıyla İstanbul donanması arasındaki personel akışının tipik bir örneğidir.",
   kesinlik:"kesin",
   olay:["1695-02-22"],
-  kaynak:"TDV: mezemorta-huseyin-pasa" },
+  kaynak:"TDV: mezemorta-huseyin-pasa",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV: mezemorta-huseyin-pasa + Orakçı, Zehra. Mezemorta Hüseyin Paşa. Yayımlanmamış yüksek lisans tezi, Fatih Sultan Mehmet Vakıf Üniversitesi, İstanbul 2021 (açık erişim özeti okundu, https://hdl.handle.net/11352/3807; tam metin okunmadı): Cezayir 1683-1688, Sakız'ın geri alınışı sonrası 6 Mayıs 1695 kaptanıderya." },
 
 // ── 28 · Azak Kalesi'nin Rusya için önemi (H-0010) ──────────────────────────
 { id:"tartisma-azak-kalesinin-onemi", tur:"tartisma",
@@ -377,7 +388,7 @@ window.EKOKUMA_VEZIR = [
   zincir:[],
   olay:["1569-01-01|Don-Volga","1569-04-01","1569-06-01"],
   kaynak:"TDV: sokullu-mehmed-pasa · astarhan-hanligi",
-  ic_not:"H-0012 'kronoloji maddemiz var mı' diye soruyordu — CEVAP: EVET, ZATEN VAR ve zengin: kronoloji_orta_asya.js (1557-01-01 hac yolu · 1569-04-01 arazide çöküş — mühendislik ayrıntısıyla), kronoloji_kirim.js (1569-01-01 Devlet Giray'ın gizli muhalefeti), kronoloji_rusya.js (1569-01-01 sefer) ve kronoloji_orta_asya.js (1569-06-01 Nogay desteksizliği). Bu yüzden denetim/YAMA-0054-VEZIR.json'a YENİ BİR KRONOLOJİ ÖNERİSİ YAZILMADI — önerilen dosya boş kalacaktı, üretilmedi (D001 sınıfı: var olan kaydı tekrar üretme). Bu kart yalnız dağınık dört kronoloji maddesini TEK bir sebep-sonuç anlatısında birleştirdi." },
+  ic_not:"H-0012 'kronoloji maddemiz var mı' diye soruyordu — CEVAP: EVET, ZATEN VAR ve zengin: kronoloji_orta_asya.js (1557-01-01 hac yolu · 1569-04-01 arazide çöküş — mühendislik ayrıntısıyla), kronoloji_kirim.js (1569-01-01 Devlet Giray'ın gizli muhalefeti), kronoloji_rusya.js (1569-01-01 sefer) ve kronoloji_orta_asya.js (1569-06-01 Nogay desteksizliği). Bu yüzden denetim/YAMA-0054-VEZIR.json'a YENİ BİR KRONOLOJİ ÖNERİSİ YAZILMADI — önerilen dosya boş kalacaktı, üretilmedi (D001 sınıfı: var olan kaydı tekrar üretme). Bu kart yalnız dağınık dört kronoloji maddesini TEK bir sebep-sonuç anlatısında birleştirdi. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV: sokullu-mehmed-pasa, astarhan-hanligi + Işık, Mustafa. Ejderhan Seferi ve Don-Volga Kanal Projesi. Vakanüvis 3 (2018), özel sayı: 1569 kanal girişimi, Sokullu'nun Kasım Paşa'yı Kefe sancakbeyi yapıp görevlendirmesi, Devlet Giray isteksizliği, Kıbrıs'ın öne geçmesi." },
 
 // ============================================================================
 // DALGA-0055 EKİ, Bölüm A (16 Eylül 2026 gece) — maddeler H-0003 H-0007
@@ -477,5 +488,5 @@ window.EKOKUMA_VEZIR = [
   kesinlik:"tartismali",
   olay:["1685-10-15|Tököli"],
   kaynak:"TDV: tokoli-imre (Sándor Papp, 2012) · ibrahim-pasa-melek (Abdülkadir Özcan)",
-  ic_not:"Görev metni tutuklayanı 'Varad beylerbeyi/Şeytan İbrahim Paşa' diye veriyordu — TDV tokoli-imre'ye göre emri veren Serdar Melek İbrâhim Paşa, yakalatan Varad Beylerbeyi Ahmed Paşa'dır; 'Şeytan' Melek İbrâhim Paşa'nın eski lakabıdır (TDV ibrahim-pasa-melek), Varad beylerbeyi değildir. Kart buna göre yazıldı. Kaynak okuma (14 Ekim 2026): tokoli-imre gövdesi denetim/GLM1-TDV-ONBELLEK/tokoli-imre.txt'ten TAM okundu (13.418 bayt, müellif Sándor Papp, 2012, c.41 s.277-278) ve WebFetch ile canlı sayfa çapraz kontrol edildi; ibrahim-pasa-melek iki kez WebFetch ile okundu (gövde yerelde çekilemedi, WinError 10054) — bu maddenin cümleleri özet modelden geldiği için birebir alıntı yapılmadı; serdar tayin günü ve barış teklifinin günü maddede YOK (bulunamadı). Fülek'teki 'Budin Beylerbeyi İbrâhim Paşa' = Melek İbrâhim Paşa özdeşliği, tokoli-imre sayfasının 'İlişkili Maddeler' bölümündeki 'Prenslik alâmetlerini veren kişi: İBRÂHİM PAŞA, Melek' satırına dayanır. Akademik ikinci kaynak aranmak istendi: dergipark araması insan doğrulaması (CAPTCHA) istedi, geçilmedi — TDV dışı değerlendirme eklenmedi; §⑦ yalnız iki TDV maddesindeki olgulardan kurulmuş bir tartışmadır. TDV bibliyografyasındaki J. Varga (Válaszúton, 2007) ve R. Várkonyi (2005) okunmadı. olay bağı grep ile doğrulandı: olaylar_ek3.js t:'1685-10-15' b:'Tököli'nin Varad'da tutuklanması — Orta Macar Krallığı dağıldı…'. 1686-01-02 (serbest bırakılış) ve 1690-08-21 (Zernyest) için data/olaylar*.js'de madde BULUNAMADI; bağlanmadı." }
+  ic_not:"Görev metni tutuklayanı 'Varad beylerbeyi/Şeytan İbrahim Paşa' diye veriyordu — TDV tokoli-imre'ye göre emri veren Serdar Melek İbrâhim Paşa, yakalatan Varad Beylerbeyi Ahmed Paşa'dır; 'Şeytan' Melek İbrâhim Paşa'nın eski lakabıdır (TDV ibrahim-pasa-melek), Varad beylerbeyi değildir. Kart buna göre yazıldı. Kaynak okuma (14 Ekim 2026): tokoli-imre gövdesi denetim/GLM1-TDV-ONBELLEK/tokoli-imre.txt'ten TAM okundu (13.418 bayt, müellif Sándor Papp, 2012, c.41 s.277-278) ve WebFetch ile canlı sayfa çapraz kontrol edildi; ibrahim-pasa-melek iki kez WebFetch ile okundu (gövde yerelde çekilemedi, WinError 10054) — bu maddenin cümleleri özet modelden geldiği için birebir alıntı yapılmadı; serdar tayin günü ve barış teklifinin günü maddede YOK (bulunamadı). Fülek'teki 'Budin Beylerbeyi İbrâhim Paşa' = Melek İbrâhim Paşa özdeşliği, tokoli-imre sayfasının 'İlişkili Maddeler' bölümündeki 'Prenslik alâmetlerini veren kişi: İBRÂHİM PAŞA, Melek' satırına dayanır. Akademik ikinci kaynak aranmak istendi: dergipark araması insan doğrulaması (CAPTCHA) istedi, geçilmedi — TDV dışı değerlendirme eklenmedi; §⑦ yalnız iki TDV maddesindeki olgulardan kurulmuş bir tartışmadır. TDV bibliyografyasındaki J. Varga (Válaszúton, 2007) ve R. Várkonyi (2005) okunmadı. olay bağı grep ile doğrulandı: olaylar_ek3.js t:'1685-10-15' b:'Tököli'nin Varad'da tutuklanması — Orta Macar Krallığı dağıldı…'. 1686-01-02 (serbest bırakılış) ve 1690-08-21 (Zernyest) için data/olaylar*.js'de madde BULUNAMADI; bağlanmadı. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV: tokoli-imre (Sándor Papp), ibrahim-pasa-melek + Papp Klára. Thököly Imre politikai pályája és felkelése. Bocskai István Múzeum Évkönyve IV, 155-178 (tndi.unideb.hu): 1685'te Ahmed Varad paşası tarafından yakalanma, Jenő ve Belgrad." }
 ];

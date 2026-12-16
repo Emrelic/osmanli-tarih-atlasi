@@ -116,7 +116,7 @@ window.EKOKUMA_ANTLASMA6 = [
   zincir:[],
   olay:["1792-02-10|Yaş", "1792-01-27|Yaş"],
   kaynak:"TDV İslâm Ansiklopedisi, 'YAŞ ANTLAŞMASI' (19 Ağustos 1791 tâlimatı, 31 Ağustos 1791 Ziştovi tasdiknâme mübadelesi ve 7 Eylül'de Silistre; 10 Kasım 1791'de başlayan on beş oturum; Turla meselesi ve III. Selim'in değerlendirmesi; mukaddime-i sulhiyyenin beş maddesi; antlaşmanın mukaddime + on üç madde + hâtime yapısı; 11. ve 12. maddelerin mübadele hükmü; '16 Cemâziyelâhir 1206 (10 Şubat 1792) tarihinde yapılan on yedinci toplantıda gönderilen tasdiknâmelerin mübadele merasimi icra edildi, böylece barış devletler hukuku açısından da kesinlik kazandı'; 'Yaş Antlaşması ile Turla'dan sınır kesildi ve yine toprak kaybedilerek Kırım'ın geri alınması hayali sona erdi')",
-  ic_not:"İmza günü (10 Ocak 1792) ile mübadele günü (10 Şubat 1792) AYRI maddelerdir; bu kart mübadele maddesine bağlıdır ve imza gününü yalnız bağlam olarak anar." },
+  ic_not:"İmza günü (10 Ocak 1792) ile mübadele günü (10 Şubat 1792) AYRI maddelerdir; bu kart mübadele maddesine bağlıdır ve imza gününü yalnız bağlam olarak anar. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi 'YAŞ ANTLAŞMASI' + Zülfiye Koçak, 1787-1792 Osmanlı Rus Savaşında Değişen Dengeler ve Yaş Antlaşması, Tarih İncelemeleri Dergisi 32/2, s.459-490: görüşmeler 10 Kasım 1791'de başlayıp on beş oturum sürdü, antlaşma 10 Ocak 1792'de imzalandı, Turla sınır kabul edildi; mübadele günü (10 Şubat 1792) bu makalede yoktur." },
 
 // ── 1815 · VİYANA KONGRESİ NİHAÎ SENEDİ ────────────────────────────────────
 { id:"antlasma6-viyana-1815", tur:"sebep-sonuc",
@@ -138,7 +138,7 @@ window.EKOKUMA_ANTLASMA6 = [
   zincir:[],
   olay:["1815-06-09|Viyana", "1815-06-09|Ren Eyaleti"],
   kaynak:"BU KARTIN BİRİNCİL KAYNAĞI TDV DEĞİLDİR — TDV İslâm Ansiklopedisi'nde Viyana Kongresi'nin müstakil maddesi yoktur (`viyana-kongresi` slug'ı 302 döner) ve 'VİYANA' maddesi kongreyi yalnız yıl düzeyinde anar. Kullanılanlar: ① TDV İslâm Ansiklopedisi, 'VİYANA' ('Napolyon'un hükümranlığının çökmesinin ardından Viyana'da Avrupa'yı yeniden düzene sokacak büyük kongre toplandı (1814-1815) ve şehir yeni muhafazakâr dönemin (restorasyon) siyasî merkezi haline geldi'; 1848 ayaklanmalarının restorasyon dönemini sona erdirmesi) — yıl ve dönem çerçevesi buradan. ② 1911 Encyclopædia Britannica, 'Vienna, Congress of' (Wikisource neşri, KAMU MALI): 'The Final Act, embodying all the separate treaties, was signed on the 9th of June 1815, a few days before the battle of Waterloo'; kongrenin 1814 sonbaharına ertelenmesi; Polonya, Saksonya, Hollanda, İtalya, İsviçre ve Prusya'nın Ren kazanımlarına dair hükümler — GÜN ve hükümler buradan.",
-  ic_not:"Kaynak ② 1911 tarihlidir, güncel literatürle bu turda karşılaştırılmamıştır; emsali `data/ekokuma_antlasma5.js`teki aynı yöntemdir. Osmanlı Devleti kongreye taraf değildi; kartın son cümlesindeki 'Avrupa ahengi' çerçevelemesi bir tarih iddiası değil, okura verilen bağlamdır." },
+  ic_not:"Kaynak ② 1911 tarihlidir, güncel literatürle bu turda karşılaştırılmamıştır; emsali `data/ekokuma_antlasma5.js`teki aynı yöntemdir. Osmanlı Devleti kongreye taraf değildi; kartın son cümlesindeki 'Avrupa ahengi' çerçevelemesi bir tarih iddiası değil, okura verilen bağlamdır. ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV İslâm Ansiklopedisi 'VİYANA' (yıl çerçevesi) + Acte du Congrès de Vienne du 9 juin 1815, avec ses annexes (birincil belge neşri, archive.org acteducongresdev00cong): 'Fait à Vienne, le 9 Juin de l'an de grâce 1815' (OCR satır 5768); Kraków/Saksonya bölümleri dizinde." },
 
 // ── 1899 · SUDAN KONDOMİNYUMU ──────────────────────────────────────────────
 { id:"antlasma6-sudan-1899", tur:"sebep-sonuc",
@@ -157,7 +157,7 @@ window.EKOKUMA_ANTLASMA6 = [
   zincir:[],
   olay:["1899-01-19|Kondominyum"],
   kaynak:"TDV İslâm Ansiklopedisi, 'SUDAN' ('19 Ocak 1899'da Sudan'da yönetimin çerçevesini oluşturan bir antlaşmanın imzalanmasıyla Sudan'ın kontrolü fiilen İngiltere'nin eline geçmiş oldu'; 'Kahire'de İngiltere adına en üst yetkili olarak bulunan Lord Cromer, Sudan'da Mısırlılar'ın nüfuzunu göz önünde bulundurarak 19 Ocak 1899'da \"condominium\" (iki devletin ortak hâkimiyeti) adı verilen yeni bir idare başlattı'; Mehdî devletinin 1899'a kadar ayakta kalması; 1883'te Mısır birliklerinin çekilmesi; Wingate'in 1899-1916 arası; '1920'ye kadar ortak yönetim en geniş anlamıyla İngilizler'in elinde kalırken giderler Mısır tarafından finanse edildi'; demiryolu ve liman; 1945 antlaşması)",
-  ic_not:"TDV gövdesinde 'kondominyum' Türkçe imlâsı geçmez, 'condominium' geçer; kart okura Türkçe başlıkla gelir, alıntı kaynak alanında aslıyla durur." },
+  ic_not:"TDV gövdesinde 'kondominyum' Türkçe imlâsı geçmez, 'condominium' geçer; kart okura Türkçe başlıkla gelir, alıntı kaynak alanında aslıyla durur. ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV İslâm Ansiklopedisi 'SUDAN' + Winston S. Churchill, The River War (Longmans, 1899), Ek B: antlaşma metni 'Done in Cairo, the 19th of January, 1899. Signed: Boutros Ghali-Cromer'; gövde Mısır-İngiltere ortak hâkimiyetini (joint-possessors) anlatır." },
 
 // ── 1906 · REFAH İTİLÂFNÂMESİ (AKABE MESELESİ) ─────────────────────────────
 { id:"antlasma6-akabe-1906", tur:"sebep-sonuc",
@@ -215,7 +215,7 @@ window.EKOKUMA_ANTLASMA6 = [
   zincir:[],
   olay:["1919-09-10|Saint-Germain"],
   kaynak:"TDV İslâm Ansiklopedisi, 'AVUSTURYA' ('Savaştan sonra Avusturya müttefiklerle Saint-Germain Barış Antlaşması'nı imzaladı (10 Eylül 1919)'; tamirat borcunun yükü, Milletler Cemiyeti yardımları, 1926 ve 1929; 'Saint-Germain Antlaşması'nın Almanya ile ilişkileri ileri götürmesine imkân vermemesi, Avusturya'yı İtalya ile ilişkileri geliştirmeye yöneltti ve 1930'da iki devlet arasında bir dostluk antlaşması imzalandı'; 16 Şubat 1919 seçimleri ve 1 Ekim 1920 anayasası) · TDV İslâm Ansiklopedisi, 'BİRİNCİ DÜNYA SAVAŞI' (30 Ekim 1918 Mondros Mütarekesi)",
-  ic_not:"TDV'nin 'AVUSTURYA' maddesi antlaşmanın toprak hükümlerini madde madde vermiyor; kart bu yüzden toprak listesi YAZMADI — hüküm listesi bilerek kısadır. Ardıl devletlerin sınırları için ayrı kaynak gerekir; bu turda okunmadı." },
+  ic_not:"TDV'nin 'AVUSTURYA' maddesi antlaşmanın toprak hükümlerini madde madde vermiyor; kart bu yüzden toprak listesi YAZMADI — hüküm listesi bilerek kısadır. Ardıl devletlerin sınırları için ayrı kaynak gerekir; bu turda okunmadı. ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV İslâm Ansiklopedisi 'AVUSTURYA' + US Department of State Office of the Historian, Foreign Relations of the United States 1919 Paris Peace Conference c.XIII ch.31 (Saint-Germain-en-Laye 10 Eylül 1919 imzası) ve c.VIII d.2 (Avusturya'nın bağımsızlığı Milletler Cemiyeti Konseyi izni olmadan devredilemez), history.state.gov." },
 
 // ── 1919 · NEUILLY ANTLAŞMASI ──────────────────────────────────────────────
 { id:"antlasma6-neuilly-1919", tur:"sebep-sonuc",
