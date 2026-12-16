@@ -84,6 +84,11 @@ Not: Bu noktada DergiPark "429 Too Many Requests" verdi; site bırakıldı.
 - **H-183** · OKUNMADI · Belleten PDF'inden metin süzülemedi; 1914 ve 1924 için başka açık metin bulunamadı.
 - **H-187** · OKUNMADI · Anadolu Üniversitesi tezi (Acar) PDF yerine HTML verdi; 1879/1884/1908 günleri yalnız arama özetinde, sayılmadı.
 
+## Parça 9
+
+- **H-180** · KISMEN · 1485'te Viyana Mátyás'a kapılarını açtı; 1490'da öldü; seferlerinde ücretli (assoldato) orduya dayandı — Treccani, Enciclopedia Italiana "Mattia I Corvino" https://www.treccani.it/enciclopedia/mattia-i-corvino-re-d-ungheria_(Enciclopedia-Italiana)/ · Fark: yok; "Kara Ordu" adı, 30.000 sayısı ve 1494 dağılması okunmadı.
+- **H-144** · KISMEN (yalnız Avrupa ayağı) · 1076'da IV. Heinrich'in aforozu; 25 Ocak 1077 Canossa, papa aforozu kaldırdı — Treccani, Enciclopedia dei Papi "Gregorio VII" https://www.treccani.it/enciclopedia/santo-gregorio-vii_(Enciclopedia-dei-Papi)/ · Fark: kartın "1075-1077" aralığı uyumlu; papalık maliyesi ve ilmiye karşılaştırması okunmadı.
+
 ## Okunmayanlar (bu turda denenmedi ya da sonuç alınmadı)
 
 Gerekçe: TDV bot denetimi (geçilmedi) veya açık tam metin aranmadı; hiçbiri "yok" demek değildir.
@@ -96,7 +101,6 @@ Gerekçe: TDV bot denetimi (geçilmedi) veya açık tam metin aranmadı; hiçbir
 - **H-140** · OKUNMADI
 - **H-141** · OKUNMADI
 - **H-142** · OKUNMADI
-- **H-144** · OKUNMADI
 - **H-145** · OKUNMADI
 - **H-147** · OKUNMADI
 - **H-149** · OKUNMADI
@@ -110,6 +114,5 @@ Gerekçe: TDV bot denetimi (geçilmedi) veya açık tam metin aranmadı; hiçbir
 - **H-173** · OKUNMADI
 - **H-174** · OKUNMADI
 - **H-175** · OKUNMADI
-- **H-180** · OKUNMADI
 - **H-190** · OKUNMADI
 - **H-191** · OKUNMADI
