@@ -601,10 +601,17 @@ def _paylas_surtunme(alan, adaylar, izg):
     for _gj, v in rfe.shapes(lab, transform=tr, connectivity=4):
         kova[int(v)].append(shape(_gj))
     out = []
-    for v, kim in ((1, k1), (2, k2)):
-        if not kova[v]:
-            continue
-        par = _temiz(unary_union(kova[v]).intersection(alan))
+    if kova[1] and kova[2]:
+        # POSTIT-232: hücre kenarları haritada basamak (testere dişi) olarak görünüyordu. Ayrım
+        # çizgisi 1,2 hücre toleransla düzlenir; ikinci pay `alan − birinci` olduğundan iki parça
+        # arasında boşluk/bindirme yine oluşmaz. Kayma en çok 1,2 hücre.
+        g1 = _temiz(unary_union(kova[1]).simplify(ad * 1.2, preserve_topology=True))
+        paylar = ((k1, alan.intersection(g1)), (k2, alan.difference(g1)))
+    else:
+        paylar = tuple((kim, unary_union(kova[v]).intersection(alan))
+                       for v, kim in ((1, k1), (2, k2)) if kova[v])
+    for kim, par in paylar:
+        par = _temiz(par)
         if not par.is_empty:
             out.append((kim, par))
     return out or None
