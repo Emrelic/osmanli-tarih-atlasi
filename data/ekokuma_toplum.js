@@ -170,7 +170,8 @@ window.EKOKUMA_TOPLUM = [
   kesinlik:"kesin",
   zincir:[],
   olay:["1362-03"],
-  kaynak:"TDV: kole" },
+  kaynak:"TDV: kole",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV kole + Parlatır, Türk Sosyal Hayatında Kölelik, Belleten 47/187 (1983) s.805-830: pençik kanunu 1362'de benimsendi; 1847'de zenci ticareti yasaklandı ve esir pazarları kapandı; 1857'de zenci ticareti yasağı yinelendi; 1890 Brüksel Konferansı. Kartın 1909 ve Hicaz ayrıntısı ile Murad I adı bu kaynakta teyitsiz; ay (1362-03) teyitsiz." },
 
 // ═══ H-0119 — ticaret ═══════════════════════════════════════════════════════
 

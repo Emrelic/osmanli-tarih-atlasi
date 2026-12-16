@@ -207,6 +207,7 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
   onem:5, dunya:5, kapsam:"dis", etiket:["askeri","toprak","din","yikim","konu-askeri","konu-din"],
   yer_id:"Bağdat",
   d:"Hülâgû 1258'de Bağdat'ı zaptederek beş yüz yıllık Abbâsî hilâfetini ortadan kaldırdı; son halife Müsta'sım-Billâh öldürüldü, şehir günlerce yağmalandı ve Beytülhikme'nin kitapları Dicle'ye atıldı. İslâm dünyasının siyasî merkezi ortadan kalktı ve hilâfet fikri Kahire'ye taşındı. Bu olay yalnız bir şehrin düşmesi değil, İslâm siyasî tarihinde bir çağın kapanmasıdır.",
+  "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): ilhanlilar maddesi + Jackson, The Mongols and the West, 2018, s.119-120 (Bağdat 6 Şubat 1258'de alındı, Halife el-Müstasım idam edildi: 1258).",
   kaynak:"ilhanlilar" },
 
 { kimlik:"m-007301", taraflar:["ilhanli"], t:"1259-01-01", b:"Merâga Rasathanesi kuruldu — Nasîrüddin Tûsî'nin yönetiminde", gun:"1259", ic_not_gun:"1259 — yıl hassasiyeti · TDV `ilhanlilar`, `celayirliler`, `muzafferiler`, `serbedariler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"bilim",
@@ -219,6 +220,7 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
   onem:5, dunya:5, kapsam:"dis", etiket:["askeri","toprak-kayip","konu-askeri"],
   yer_id:"", odak_yer:"Nablus",
   d:"Hülâgû, ağabeyi Mengü'nün ölümü üzerine Karakorum'a giderken ordusunu Ketboğa Noyan'a bıraktı. Filistin'de Aynicâlût'ta Memlük Sultanı Kutuz Moğol ordusunu bozguna uğrattı (3 Eylül 1260) ve Ketboğa öldürüldü. İlhanlı kuvvetleri Fırat kıyılarına çekildi; Suriye, Filistin ve Kuzey Irak tahliye edildi. Moğol istilâsı Mısır ve Mağrib'e hiç ulaşamadı — İslâm dünyasının batı yarısı bu savaşla kurtuldu.", ic_not_d:"⚠️ YER HAKKINDA: Aynicâlût (Ayn Câlût) veride kayıtlı değildir.",
+  "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): ilhanlilar maddesi + Jackson, The Mongols and the West, 2018, s.122 (3 Eylül 1260 Ayn Câlût; Memlük zaferi, Moğollar Suriye'de durduruldu).",
   kaynak:"ilhanlilar" },
 
 { kimlik:"m-007426", taraflar:["ilhanli"], t:"1265-02-08", b:"Hülâgû'nun ölümü — devlet Amuderya'dan Fırat'a uzanıyordu", tur:"olum",
@@ -239,6 +241,7 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
   onem:4, dunya:3, kapsam:"dis", etiket:["askeri","toprak","konu-askeri"],
   yer_id:"Elbistan",
   d:"Memlük Sultanı I. Baybars Anadolu'ya girdi ve Elbistan'da İlhanlı ordusunu yendi (1277). Abaka'nın buna cevabı, Baybars'ı davet eden Selçuklu ümerâsına duyduğu öfkeyle binlerce insanı öldürtmek oldu; bu kıyım müslümanların hâfızasında yıllarca silinmeyen bir iz bıraktı. Anadolu'nun İlhanlı'ya karşı duyduğu husumetin kökeni bu olaydadır.", ic_not_d:"⚠️ YER HAKKINDA: Elbistan veride kayıtlı değildir.",
+  "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): ilhanlilar maddesi + Jackson, The Mongols and the West, 2018 (Baybars 1277'de Anadolu seferinden dönerken Şam'da öldü; Abaka karşılık vermedi).",
   kaynak:"ilhanlilar" },
 
 { kimlik:"m-007673", taraflar:["ilhanli"], t:"1282-01-01", b:"Ahmed Teküder tahta çıktı — ilk müslüman ilhan", gun:"1282", ic_not_gun:"1282 — yıl hassasiyeti · eski t 1282-04-01'in AYI kaynakta YOK (d ve TDV yalnız yıl veriyor; TDV `ilhanlilar`, `celayirliler`, `muzafferiler`, `serbedariler` …) → yıla indirildi (KRONO-DOGU-ISLAM-0929)", tur:"hukumdar",

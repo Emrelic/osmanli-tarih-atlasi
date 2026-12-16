@@ -4418,7 +4418,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Kim Busik, Samguk sagi 卷04 (zh.wikisource.org/wiki/三國史記/卷04, okundu): «秋七月，修築明活城。百濟王明襛與加良，來攻管山城，軍主角干于德、伊飡耽知等，逆戰失利。新州軍主金武力，以州兵赴之，及交戰，裨將三年山郡高干原本-{「}-于-{」}-都刀，急擊殺百濟王。於是，諸軍乘勝，大克之，斬佐平四人，士卒二萬九千六百人，匹馬無反者。» · Kim Busik, Samguk sagi 卷26 (zh.wikisource.org/wiki/三國史記/卷26, okundu): «三十二年，秋七月，王欲襲新羅，親帥步騎五十，夜至狗川，新羅伏兵發與戰，為亂兵所害薨。諡曰聖。»",
   "gun": "Jinheung 15 / Seong 32, 7. ay (ay-güneş)",
   "kesinlik": "yil",
-  "ic_not": "Gün yok (7. ay): yıl. Samguk sagi iki yerde (Silla ve Baekje bon-gi) aynı olayı verir."
+  "ic_not": "Gün yok (7. ay): yıl. Samguk sagi iki yerde (Silla ve Baekje bon-gi) aynı olayı verir. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Samguk sagi (zh.wikisource) + Korea Akademisi encykorea Gwansanseong jeontu (No Jung-guk) ve Jinheung-wang (Jeon Deok-jae) maddeleri, 554 (encykorea Samguk sagi geleneğine dayanır, tam bağımsız değildir)."
  },
  { "kimlik":"m-001766", "odak_yer":["Çungcu"], 
   "t": "0557-01-01",
@@ -4439,7 +4439,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Kim Busik, Samguk sagi 卷04 (zh.wikisource.org/wiki/三國史記/卷04, okundu): «十八年，以國原爲小京。廢沙伐州，置甘文州，以沙飡起宗爲軍主。廢新州，置北漢山州。»",
   "gun": "Jinheung 18",
   "kesinlik": "yil",
-  "ic_not": "Gün yok: yıl."
+  "ic_not": "Gün yok: yıl. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Samguk sagi 卷04 (zh.wikisource) + Korea Akademisi encykorea Jungwongyeong (Han Jun-su), 557, Samguk sagi geleneğine bağlı (encykorea okundu)."
  },
  { "kimlik":"m-001785", "odak_yer":["Goryeong"], 
   "t": "0562-01-01",
@@ -4461,7 +4461,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Kim Busik, Samguk sagi 卷04 (zh.wikisource.org/wiki/三國史記/卷04, okundu): «九月，加耶叛，王命異斯夫討之，斯多含副之。斯多含領五千騎先馳，入栴檀門，立白旗，城中恐懼，不知所爲。異斯夫引兵臨之，一時盡降。» · Nihon Shoki 卷第十九 (zh.wikisource.org/wiki/日本書紀/卷第十九, okundu): «廿三年春正月。新羅打滅任那官家。» · Iryeon, Samguk yusa 卷第二 (zh.wikisource.org/wiki/三國遺事/卷第二, okundu): «保定二年壬午九月。新羅第二十四君真興王。興兵薄伐。»",
   "gun": "Jinheung 23 (562); SS 9. ay, NS 1. ay",
   "kesinlik": "yil",
-  "ic_not": "ÇELİŞKİ: Samguk sagi 9. ay, Nihon Shoki 1. ay (aynı yıl 562); gün/ay seçilmedi."
+  "ic_not": "ÇELİŞKİ: Samguk sagi 9. ay, Nihon Shoki 1. ay (aynı yıl 562); gün/ay seçilmedi. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Samguk sagi (zh.wikisource) + Korea Akademisi encykorea Jinheung-wang (Jeon Deok-jae), 562 (okundu; Samguk sagi geleneğine bağlı)."
  },
  { "kimlik":"m-002543", "odak_yer":["Xi'an"], 
   "t": "0735-01-01",
@@ -4483,7 +4483,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Kim Busik, Samguk sagi 卷08 (zh.wikisource.org/wiki/三國史記/卷08, okundu): «三十四年，春正月，熒惑犯月。遣金義忠入唐賀正。二月，副使金榮在唐身死，贈光祿少卿。義忠廻，勅賜浿江以南地。» · Kim Busik, Samguk sagi 卷08 (zh.wikisource.org/wiki/三國史記/卷08, okundu): «伏奉恩勅，賜浿江以南地境。»",
   "gun": "Seongdeok 34 (735)",
   "kesinlik": "yil",
-  "ic_not": "Gün yok: yıl. 'Paegang' kimliği tartışmalıdır (Taedong/Yesong); kaynak 浿江以南 der, nehir adı verilmez."
+  "ic_not": "Gün yok: yıl. 'Paegang' kimliği tartışmalıdır (Taedong/Yesong); kaynak 浿江以南 der, nehir adı verilmez. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Samguk sagi 卷08 (zh.wikisource) + Korea Akademisi encykorea Gim Chung-sin (Kim Hye-wan), 735 (okundu; Samguk sagi geleneğine bağlı)."
  },
  { "kimlik":"m-003617", "odak_yer":["Kaesong"], 
   "t": "0936-01-08",
@@ -4505,7 +4505,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Goryeosa (Jeong Inji vd.) 卷二 (zh.wikisource.org/wiki/高麗史/卷二, okundu): «十二月辛酉，群臣奏曰「天無二日，土無二王，一國二君，民何以堪？願聽羅王之請。」壬申，御天德殿，會百僚曰：「朕與新羅，歃血同盟，庶幾兩國永好，各保社稷。今羅王固請稱臣，卿等亦以爲可，朕心雖愧，衆意難違。」乃受羅王庭見之禮，群臣稱賀，聲動宮掖。於是，拜金傅爲政丞，位太子上，歲給祿千碩，創神鸞宮賜之。其從者並收錄，優賜田祿。除新羅國爲慶州，仍賜爲食邑。» · Goryeosa (Jeong Inji vd.) 卷五十七 (zh.wikisource.org/wiki/高麗史/卷五十七, okundu): «太祖十八年，敬順王金傅來降，國除爲慶州。»",
   "gun": "Taejo 18 (935) 12. ay 壬申",
   "kesinlik": "gun",
-  "ic_not": "Künye t = 0936-01-08 (KOJA_REF). Samguk sagi Silla'yı MÖ 57-MS 935 tek devlet olarak verir; Gyeongsun'un 935-11'deki Kaesong yolculuğu Goryeosa'da 11. ay 甲午/癸卯 günleridir.",
+  "ic_not": "Künye t = 0936-01-08 (KOJA_REF). Samguk sagi Silla'yı MÖ 57-MS 935 tek devlet olarak verir; Gyeongsun'un 935-11'deki Kaesong yolculuğu Goryeosa'da 11. ay 甲午/癸卯 günleridir. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Goryeosa 卷二 (zh.wikisource) + Korea Akademisi encykorea Gyeongsun-wang, teslim kararı 935 (Ay takvimi 12. ay = Gregoryen Ocak 936 olabilir) (okundu).",
   "ic_not_takvim": "Jülyen: 935 (Taejo 18) 12. ay 壬申 = 936-01-08; Jülyen; sexagenary gün işareti + ortalama yeniay hesabı (±1 gün), KOJA_RAPOR2.md ile aynı sonuç"
  },
  { "kimlik":"m-001526", "odak_yer":["Jolbon"], 
@@ -4528,7 +4528,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Kim Busik, Samguk sagi 卷18 (zh.wikisource.org/wiki/三國史記/卷18, okundu): «九月，王帥兵三萬，侵百濟，陷王所都漢城，殺其王扶餘慶，虜男女八千而歸。» · Goryeosa (Jeong Inji vd.) 卷五十六 (zh.wikisource.org/wiki/高麗史/卷五十六, okundu): «南京留守官楊州本高句麗北漢山郡，百濟近肖古王，取之。二十五年，自南漢山，徙都之。至蓋鹵王二十年，高句麗慈悲王，來圍漢城，蓋鹵出走，爲麗兵所害。»",
   "gun": "Jangsu 63 (475) 9. ay",
   "kesinlik": "yil",
-  "ic_not": "Pencere öncesi (475) ama pencere başının sahibini kanıtlar. Gün yok (9. ay): yıl."
+  "ic_not": "Pencere öncesi (475) ama pencere başının sahibini kanıtlar. Gün yok (9. ay): yıl. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Samguk sagi 卷18 (zh.wikisource) + Korea Akademisi encykorea Ungjin cheondo (Yang Gi-seok), 475 Eylül, 30.000 asker, 8.000 esir (okundu; Samguk sagi geleneğine bağlı)."
  },
  { "kimlik":"m-001863", "odak_yer":["Jolbon"], 
   "t": "0586-01-01",
@@ -4549,7 +4549,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Kim Busik, Samguk sagi 卷19 (zh.wikisource.org/wiki/三國史記/卷19, okundu): «八年，築長安城。» · Kim Busik, Samguk sagi 卷19 (zh.wikisource.org/wiki/三國史記/卷19, okundu): «二十八年，移都長安城。»",
   "gun": "Pyeongwon 28 (586)",
   "kesinlik": "yil",
-  "ic_not": "BEYANLI YAKLAŞIKLIK: Jangan-seong'un Pyongyang'la özdeşliği bu kaynakta açık değil (Pyongyang 427'de başkent: Jangsu 15 «移都平壤»); Pyongyang bölgesi içinde yeni şehir kabul edildi. Gün yok: yıl."
+  "ic_not": "BEYANLI YAKLAŞIKLIK: Jangan-seong'un Pyongyang'la özdeşliği bu kaynakta açık değil (Pyongyang 427'de başkent: Jangsu 15 «移都平壤»); Pyongyang bölgesi içinde yeni şehir kabul edildi. Gün yok: yıl. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Kim Busik, Samguk sagi 卷19 + Sieun Yang, Korea Journal 65(1), 2025, s. 151-176 (Pyeongwon 28. yılı = 586, başkent Pyongyang içindeki Jangan Kalesine taşındı; inşaat Yangwon 8 = 552)."
  },
  { "kimlik":"m-002283", "odak_yer":["Pyongyang"], 
   "t": "0668-10-22",
@@ -4572,7 +4572,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Jiu Tangshu 卷5 (zh.wikisource.org/wiki/舊唐書/卷5, okundu): «九月癸巳，司空、英國公勣破高麗，拔平壤城，擒其王高藏及其大臣男建等以歸。境內盡降，其城一百七十，戶六十九萬七千，以其地為安東都護府，分置四十二州。» · Sima Guang, Zizhi tongjian 卷201 (zh.wikisource.org/wiki/資治通鑑/卷201, okundu): «九月，癸巳，李勣拔平壤。» · Sima Guang, Zizhi tongjian 卷201 (zh.wikisource.org/wiki/資治通鑑/卷201, okundu): «置安東都護府於平壤以統之。»",
   "gun": "Zongzhang 1 (668) 9. ay 癸巳",
   "kesinlik": "gun",
-  "ic_not": "Jiu Tangshu 5 Zongzhang 1 9. ay 癸巳 ve Zizhi tongjian 201 aynı gün; Samguk sagi Silla kayıtlarında 9/21 (KOJA_RAPOR2).",
+  "ic_not": "Jiu Tangshu 5 Zongzhang 1 9. ay 癸巳 ve Zizhi tongjian 201 aynı gün; Samguk sagi Silla kayıtlarında 9/21 (KOJA_RAPOR2). ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Jiu Tangshu 卷5 + Sieun Yang, Korea Journal 65(1), 2025, s. 151-176 (Bojang 27. yılı = 668, Goguryeo düştü). Gün (22 Ekim) ikinci kaynakta yok. Metin zh.wikisource transkripsiyonundan okundu.",
   "ic_not_takvim": "Jülyen: 總章元年 9. ay 癸巳 = 668-10-22; Jülyen; sexagenary gün işareti + ortalama yeniay hesabı (±1 gün), KOJA_RAPOR2.md ile aynı sonuç"
  },
  { "kimlik":"m-001527", "odak_yer":["Jolbon"], 
@@ -4595,7 +4595,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Kim Busik, Samguk sagi 卷26 (zh.wikisource.org/wiki/三國史記/卷26, okundu): «蓋鹵在位二十一年，高句麗來侵，圍漢城。蓋鹵嬰城自固，使文周求救於新羅，得兵一萬廻。麗兵雖退，城破王死，遂卽位。性柔不斷，而亦愛民，百姓愛之。冬十月，移原本缺刻都於熊津。»",
   "gun": "Munju 1 (475) 10. ay",
   "kesinlik": "yil",
-  "ic_not": "Pencere öncesi (475) ama pencere başının sahibini kanıtlar. Gün yok: yıl."
+  "ic_not": "Pencere öncesi (475) ama pencere başının sahibini kanıtlar. Gün yok: yıl. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Kim Busik, Samguk sagi 卷26 + Jonathan W. Best, JNAH 4(1) (Jangsu 475te Hanseongu alıp Kral Garoyu öldürdü; ardından Baekje başkenti Ungjine (Gongju) taşındı; Best sonraki kayıtları 476dan başlatır)."
  },
  { "kimlik":"m-001706", "odak_yer":["Pungnaptoseong (Wiryeseong/Hanseong, Seul)"], 
   "t": "0538-01-01",
@@ -4639,7 +4639,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Kim Busik, Samguk sagi 卷05 (zh.wikisource.org/wiki/三國史記/卷05, okundu): «十三日，義慈率左右，夜遁走，保熊津城，義慈子隆與大佐平千福等，出降。法敏跪隆於馬前，唾面罵曰：「向者，汝父枉殺我妹，埋之獄中，使我二十年間，痛心疾首，今日汝命在吾手中！」隆伏地無言。十八日，義慈率太子及熊津方領軍等，自熊津城來降。» · Jiu Tangshu 卷4 (zh.wikisource.org/wiki/舊唐書/卷4, okundu): «八月庚辰，蘇定方等討平百濟，面縛其王扶餘義慈。國分為五部，郡三十七，城二百，戶七十六萬，以其地分置熊津等五都督府。»",
   "gun": "Taejong 7 (660) 7. ay 13-18 (ay-güneş)",
   "kesinlik": "ay",
-  "ic_not": "KORE-JAPONYA 29 Ekim 2026: gün 0660-08-01 (ay başı) → 0660-08-29: Samguk sagi 武烈王 7/7/18 Uija'nın teslimi [O] (Silla 元嘉曆, ±1 gün); Jiu Tangshu 顯慶5/8/庚辰 = 660-09-21 Tang sarayına haber günüdür [O] (çelişki beyanı). Samguk sagi Taejong 7 (660) 7. ay 13-18 (ay-güneş; 7. ay başı ≈ 660-08-11): Uija 13'ünde Ungjin'e kaçtı, 18'inde teslim oldu; Jiu Tangshu 4 haberi 八月庚辰 (= 660-09-21) tarihler. Künye t = 0660-08-01 (ay).",
+  "ic_not": "KORE-JAPONYA 29 Ekim 2026: gün 0660-08-01 (ay başı) → 0660-08-29: Samguk sagi 武烈王 7/7/18 Uija'nın teslimi [O] (Silla 元嘉曆, ±1 gün); Jiu Tangshu 顯慶5/8/庚辰 = 660-09-21 Tang sarayına haber günüdür [O] (çelişki beyanı). Samguk sagi Taejong 7 (660) 7. ay 13-18 (ay-güneş; 7. ay başı ≈ 660-08-11): Uija 13'ünde Ungjin'e kaçtı, 18'inde teslim oldu; Jiu Tangshu 4 haberi 八月庚辰 (= 660-09-21) tarihler. Künye t = 0660-08-01 (ay). ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Kim Busik, Samguk sagi 卷05 + Jonathan W. Best, JNAH 4(1) (660ta Tang-Silla ortak saldırısı; Sabi düştü, Kral Uija Çine esir götürüldü). Gün (08-29) ikinci kaynakta yok.",
   "ic_not_takvim": "Ay hassasiyeti: 660 Ağustos (7/18 ≈ 660-08-28 ±1; gün seçilmedi)"
  },
  { "kimlik":"m-002256", "odak_yer":["Xi'an"], 
@@ -5103,7 +5103,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Xin Tangshu 卷219 (zh.wikisource.org/wiki/新唐書/卷219, okundu): «寶應元年，詔以渤海爲國，欽茂王之，進檢校太尉。»",
   "gun": "Baoying 1 (762)",
   "kesinlik": "yil",
-  "ic_not": "Gün yok: yıl."
+  "ic_not": "Gün yok: yıl. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Xin Tangshu 卷219 + Jiu Tangshu 卷199下 (Bohai Mohe bölümü: 欽茂 ... 寶應元年，進封國王). Metin zh.wikisource transkripsiyonundan okundu; basili neşirle karşılaştırılmadı."
  },
  { "kimlik":"m-002957", "odak_yer":["Dongjingcheng (Sanggyeong / Shangjing Longquanfu)"], 
   "t": "0830-01-01",
@@ -5235,7 +5235,8 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Goryeosa j.16 Injong 13-14 — zh.wikisource.org/wiki/高麗史/卷十六 (okundu): «十四年…夏四月己亥朔，…庚子，金富軾凱還，王謁景靈殿，告平西賊。五月甲戌，…己卯，以西京平赦。»",
   "gun": "Injong 14. yıl 4. ay 2. gün (庚子)",
   "kesinlik": "gun",
-  "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 庚子 -> Jülyen 1136-05-05 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1136-05-12"
+  "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 庚子 -> Jülyen 1136-05-05 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1136-05-12",
+  "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Goryeosa 卷十六 + Goryeosa jeoryo 卷十 (仁宗14 夏四月 金富軾凱還; gün yazılmamış). Metin zh.wikisource transkripsiyonundan okundu; basili neşirle karşılaştırılmadı."
  },
  { "kimlik":"m-005529", "odak_yer":["Kaesong"], 
   "t": "1136-06-13",
@@ -5256,7 +5257,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Goryeosa j.16 Injong 13-14 — zh.wikisource.org/wiki/高麗史/卷十六 (okundu): «十四年…夏四月己亥朔，…庚子，金富軾凱還，王謁景靈殿，告平西賊。五月甲戌，…己卯，以西京平赦。»",
   "gun": "Injong 14. yıl 5. ay (己卯 günü)",
   "kesinlik": "gun",
-  "ic_not": "Ay başlığı «五月甲戌», giriş günü 己卯; ay içi sıra günü hesaplanmadı, tarih ganzhi ile Jülyen'e çevrildi (yaklaşık aralık 29 gün içinde tek eşleşme).",
+  "ic_not": "Ay başlığı «五月甲戌», giriş günü 己卯; ay içi sıra günü hesaplanmadı, tarih ganzhi ile Jülyen'e çevrildi (yaklaşık aralık 29 gün içinde tek eşleşme). ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Goryeosa 卷十六 + Goryeosa jeoryo 卷十 (仁宗14 五月 以西京平，下詔赦; gün yazılmamış). Metin zh.wikisource transkripsiyonundan okundu; basili neşirle karşılaştırılmadı.",
   "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 己卯 -> Jülyen 1136-06-13 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1136-06-20"
  },
  { "kimlik":"m-006088", "odak_yer":["Yashima (Takamatsu)"], 
@@ -5565,7 +5566,8 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Goryeosa j.27 Wonjong 12-14 — zh.wikisource.org/wiki/高麗史/卷二十七 (okundu): «(辛未)十二年…五月癸亥朔，…丁丑，金方慶、忻都、茶丘、熙、雍等率三軍，討珍島，大破之，斬僞王承化侯溫。賊將金通精，率餘衆，竄入耽羅。»",
   "gun": "Wonjong 12. yıl 5. ay 15. gün (丁丑)",
   "kesinlik": "gun",
-  "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 丁丑 -> Jülyen 1271-06-23 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1271-06-30"
+  "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 丁丑 -> Jülyen 1271-06-23 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1271-06-30",
+  "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Goryeosa 卷二十七 + Yuanshi 卷208 ve 卷154 (至元八年 [1271] 五月, 忻都/欣都 ve 洪茶丘 Jindo'yu aldı, 承化侯 öldürüldü, 金通精 耽羅'ya kaçtı). Metin zh.wikisource transkripsiyonundan okundu; basili neşirle karşılaştırılmadı."
  },
  { "kimlik":"m-007500", "odak_yer":["Kaesong"], 
   "t": "1270-11-17",
@@ -5610,7 +5612,8 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Goryeosa j.27 Wonjong 12-14 — zh.wikisource.org/wiki/高麗史/卷二十七 (okundu): «(癸酉)十四年…夏四月癸未朔，…庚戌，金方慶與忻都、茶丘等，以全羅道一百六十艘、水陸兵一萬餘人至耽羅，與賊戰，殺獲甚衆，賊衆大潰。斬金元允等六人，…於是賊悉平，使將軍宋甫演等，留鎭而還。»",
   "gun": "Wonjong 14. yıl 4. ay 28. gün (庚戌)",
   "kesinlik": "gun",
-  "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 庚戌 -> Jülyen 1273-05-16 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1273-05-23"
+  "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 庚戌 -> Jülyen 1273-05-16 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1273-05-23",
+  "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Goryeosa 卷二十七 + Yuanshi 卷208 ve 卷154 (至元十年 [1273] 四月 耽羅 alındı, 金通精 yakalanıp öldürüldü). Metin zh.wikisource transkripsiyonundan okundu; basili neşirle karşılaştırılmadı."
  },
  { "kimlik":"m-007541", "odak_yer":["Pekin"], 
   "t": "1273-07-21",
@@ -5632,7 +5635,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Goryeosa j.27 Wonjong 12-14 — zh.wikisource.org/wiki/高麗史/卷二十七 (okundu): «(癸酉)十四年…六月壬午朔，…閏月丙辰，耽羅留鎭將軍宋甫演，得賊魁金通精屍，以聞。又搜捕賊將金革正、李奇等七十餘人，送于茶丘，皆殺之。元置達魯花赤于耽羅。己未，…»",
   "gun": "Wonjong 14. yıl artık 6. ay (丙辰 – 己未 girişleri arası)",
   "kesinlik": "ay",
-  "ic_not": "«元置達魯花赤于耽羅» cümlesi 閏月丙辰 ve 己未 girişleri arasındaki kayıtta günsüz geçer; tarih ilk sınır olan 丙辰 (1273-07-21) günüdür, gerçek gün 己未 (3 gün sonrası) ile arasında olabilir (kesinlik ay). Jiri-ji'ye göre Chungnyeol 20'de (1294) Tamna Goryeo'ya iade edilmiştir; mevcut atlas zinciri (yuan 1281-1356) bununla çelişir: ÖNERİ bkz. RAPOR.md.",
+  "ic_not": "«元置達魯花赤于耽羅» cümlesi 閏月丙辰 ve 己未 girişleri arasındaki kayıtta günsüz geçer; tarih ilk sınır olan 丙辰 (1273-07-21) günüdür, gerçek gün 己未 (3 gün sonrası) ile arasında olabilir (kesinlik ay). Jiri-ji'ye göre Chungnyeol 20'de (1294) Tamna Goryeo'ya iade edilmiştir; mevcut atlas zinciri (yuan 1281-1356) bununla çelişir: ÖNERİ bkz. RAPOR.md. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Goryeosa 卷二十七 + Yuanshi 卷208 (至元十年 六月 耽羅 國招討司 kuruldu, 1700 garnizon; 達魯花赤 unvanı sonradan 軍民都達魯花赤總管府 adıyla). Metin zh.wikisource transkripsiyonundan okundu; basili neşirle karşılaştırılmadı.",
   "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 丙辰 -> Jülyen 1273-07-21 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1273-07-28"
  },
  { "kimlik":"m-006953", "odak_yer":["Urasoe Gusuku"], 
@@ -8798,7 +8801,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Taylor, K. W., A History of the Vietnamese (Cambridge: Cambridge University Press, 2013); archive.org/details/cambridge-concise-histories-k.-w.-taylor-a-history-of-the-vietnamese-cambridge-university-press-2013 (djvu tam metni okundu), Bölüm 4, s. 124-125: «Uriyangqadai occupied Thang Long, where he found his envoys trussed up in a dungeon» · «From when battle was joined until the Mongols retreated upriver was only twelve days»",
   "gun": "1257 son ayı (Trần takvimi; gün yok)",
   "kesinlik": "yil",
-  "ic_not": "Taylor 'the last month of the year' der; Vietnam takvim yılının son ayı Batı takvimine göre Ocak 1258'e düşebilir (çevrilmedi); yıl hassasiyeti, YYYY-01-01. ic_not_takvim: yıl sonu aylar belirsiz.",
+  "ic_not": "Taylor 'the last month of the year' der; Vietnam takvim yılının son ayı Batı takvimine göre Ocak 1258'e düşebilir (çevrilmedi); yıl hassasiyeti, YYYY-01-01. ic_not_takvim: yıl sonu aylar belirsiz. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Taylor, A History of the Vietnamese (2013) + Yuanshi 卷209 (憲宗7 [1257] Kasım-Aralık: 兀良合台 Annam'a girdi, 日煚 adaya kaçtı). Metin zh.wikisource transkripsiyonundan okundu; basili neşirle karşılaştırılmadı.",
   "ic_not_takvim": "Annam yılı sonu → Batı karşılığı (Ocak 1258 olasılığı) tablo ile çevrilmedi; yıl hassasiyeti."
  },
  { "kimlik":"m-007612", "odak_yer":["Hanoi"], 
@@ -8821,7 +8824,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Taylor, K. W., A History of the Vietnamese (Cambridge: Cambridge University Press, 2013); archive.org/details/cambridge-concise-histories-k.-w.-taylor-a-history-of-the-vietnamese-cambridge-university-press-2013 (djvu tam metni okundu), Bölüm 4, s. 130: «In 1278, led by a man named Chai Zhuang, Mongol envoys for the first time»",
   "gun": "1278 (yıl)",
   "kesinlik": "yil",
-  "ic_not": "Taylor sayfa numarası yaklaşık (s. 129-131 aralığı)."
+  "ic_not": "Taylor sayfa numarası yaklaşık (s. 129-131 aralığı). ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Taylor, A History of the Vietnamese (2013) + Yuanshi 卷209 (至元15 [1278] Ağustos, 禮部尚書柴椿 Annam'a elçi). Metin zh.wikisource transkripsiyonundan okundu; basili neşirle karşılaştırılmadı."
  },
  { "kimlik":"m-006833", "odak_yer":["Chiang Hung"], 
   "onem": 2,
@@ -14664,7 +14667,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "TDV İslâm Ansiklopedisi, Mustafa Kafalı, \"Cengiz Han\" md., 1993, https://islamansiklopedisi.org.tr/cengiz-han («Büyük han ilân edilen Camoha-Seçen ile Ong Han ve oğlu Senggün 1203’te Timuçin’e suikast tertiplediler. Fakat bunu önceden haber alan Timuçin âni bir baskınla Ong Han’ın yurdunu ve Kerayit ülkesini yağmaladı. Ong Han ile oğlu kaçtılar.»)",
   "gun": "1203 (ay-gün yok)",
   "kesinlik": "yil",
-  "ic_not": "Kerâyit hanlığının sonu için ayrıca yıl veren kaynak bulunamadı (TDV md. yok): künye t=1203 bu olaya dayanır."
+  "ic_not": "Kerâyit hanlığının sonu için ayrıca yıl veren kaynak bulunamadı (TDV md. yok): künye t=1203 bu olaya dayanır. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi, Mustafa Kafalı, Cengiz Han md. (1993) + Çetin Kaya, Temüçin Ne Zaman Çinggis Kagan/Han Ünvanını Aldı?, Journal of Universal History Studies 7(2), 2024, 312-324 (https://dergipark.org.tr/tr/pub/juhis/article/1440864): 1203te Temüçin Kereyid hanı Ong Hanı yendi."
  },
  { "kimlik":"m-006394", "odak_yer":["Kobdo (Hovd)"], 
   "t": "1204-01-01",
@@ -14684,7 +14687,8 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "d": "Ongut hükümdarı Alakuş Tigin Nayman hükümdarı Tayang Han'ın Merkit Kutuku ile anlaştığını bildirince Timuçin hazırlıklarını tamamlayıp müttefik kuvvetleri yurtlarında bastı ve dağıttı; 1206'da bozkırın bütün hükümdarları onun hâkimiyetinde toplandı.",
   "kaynak": "TDV İslâm Ansiklopedisi, Mustafa Kafalı, \"Cengiz Han\" md., 1993, https://islamansiklopedisi.org.tr/cengiz-han («1204 yılında Ongut Hükümdarı Alakuş Tigin, Timuçin’e haber göndererek Nayman Hükümdarı Tayang Han’ın Merkit Hükümdarı Kutuku ile anlaşma yaptığını ve onlara Katagin ve Salciyut gibi kavimlerin iltihak ettiğini haber verdi. Timuçin süratle hazırlıklarını tamamlayarak müttefik kuvvetleri yurtlarında bastı ve hepsini dağıttı.»)",
   "gun": "1204 (ay-gün yok)",
-  "kesinlik": "yil"
+  "kesinlik": "yil",
+  "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi, Mustafa Kafalı, Cengiz Han md. (1993) + Anıl Yasin Oğuz (çev.), Naymanlar Türk mü Yoksa Moğol mu?, ETÜSBED 12, Nisan 2021 (https://dergipark.org.tr/tr/download/article-file/1553782): 1204 Nayman-Moğol savaşı."
  },
  { "kimlik":"m-006489", "odak_yer":["Balasagun"], 
   "t": "1208-01-01",
@@ -15135,7 +15139,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Jiu Tang shu juan 5 «Gaozong ji xia» (Wikisource 舊唐書/卷5) (咸亨元年): «夏四月，吐蕃寇陷白州等一十八州，又與於闐合眾襲龜茲撥換城，陷之。罷安西四鎮。» · Jiu Tang shu (Liu Xu vd., 945) juan 198 «Xirong» (Wikisource 舊唐書/卷198): «其後吐蕃大入，焉耆已西四鎮城堡，並為賊所陷。»",
   "gun": "咸亨元年夏四月 (ayın günü kaynakta yok)",
   "kesinlik": "ay",
-  "ic_not": "ÇELİŞKİ: Xin Tang shu 221 shang «儀鳳時 (676-679), 吐蕃攻焉耆以西，四鎮皆沒» der; Jiu Tang 5 ise 675-676'da Kuça kralı Bai Suji'nin (庚午) ve Hotan'ın (上元二年) Tang'a bağlı elçi gönderdiğini yazar. Tibet'in Dört Garnizon'u 670'te mi 676-679'da mı aldığı iki Çin kaynağı arasında çelişkilidir; Jiu Tang 5 (gün-ay verdiği) esas alındı. Hotan'ın Tibet'le «合眾» ifadesi Jiu Tang 5'te geçer, 675'te Tang yanında Tibet'le savaşan olarak anılır — kaynaklar çelişkili, `ic_not`ta beyan.",
+  "ic_not": "ÇELİŞKİ: Xin Tang shu 221 shang «儀鳳時 (676-679), 吐蕃攻焉耆以西，四鎮皆沒» der; Jiu Tang 5 ise 675-676'da Kuça kralı Bai Suji'nin (庚午) ve Hotan'ın (上元二年) Tang'a bağlı elçi gönderdiğini yazar. Tibet'in Dört Garnizon'u 670'te mi 676-679'da mı aldığı iki Çin kaynağı arasında çelişkilidir; Jiu Tang 5 (gün-ay verdiği) esas alındı. Hotan'ın Tibet'le «合眾» ifadesi Jiu Tang 5'te geçer, 675'te Tang yanında Tibet'le savaşan olarak anılır — kaynaklar çelişkili, `ic_not`ta beyan. ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): Jiu Tang shu juan 5 + Xin Tang shu (Ouyang Xiu vd., 1060) juan 3, zh.wikisource.org/wiki/新唐書/卷003 (咸亨元年 四月癸卯: 吐蕃陷龜茲撥換城，廢安西四鎮; 癸卯 = 670-04-25 Jülyen; metin zh.wikisource transkripsiyonundan okundu).",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 咸亨元年夏四月 ayı başı → Jülyen 0670-04-25; astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, gün-sayacı gz() ile), ±1-2 gün; Jülyen kalır (1582 öncesi)."
  },
  { "kimlik":"m-002374", "odak_yer":["Hotan","Kuça"], 
@@ -15246,7 +15250,8 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Jiu Tang shu juan 5 «Gaozong ji xia» (Wikisource 舊唐書/卷5) (上元二年): «丙寅，以於闐為毗沙都督府，以尉遲伏闍雄為毗沙都督，分其境內為十州，以伏闍雄有擊吐蕃功故也。»",
   "gun": "上元二年春正月丙寅",
   "kesinlik": "gun",
-  "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 上元二年正月丙寅 → Jülyen 0675-02-21 (1. ay başı 0675-01-31 乙巳 + 丙寅 = 21. gün); astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, gün-sayacı gz() ile), ±1-2 gün; Jülyen kalır (1582 öncesi)."
+  "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 上元二年正月丙寅 → Jülyen 0675-02-21 (1. ay başı 0675-01-31 乙巳 + 丙寅 = 21. gün); astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, gün-sayacı gz() ile), ±1-2 gün; Jülyen kalır (1582 öncesi).",
+  "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): Jiu Tang shu juan 5 + Sima Guang, Zizhi tongjian juan 202, zh.wikisource.org/wiki/資治通鑑/卷202 (上元二年 正月丙寅: 以于闐國為毘沙都督府，尉遲伏闍雄為都督; 丙寅 = 675-02-21 Jülyen; metin zh.wikisource transkripsiyonundan okundu)."
  },
  { "kimlik":"m-002356", "odak_yer":["Hotan"], 
   "onem": 2,
@@ -15423,7 +15428,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Jiu Tang shu juan 5 «Gaozong ji xia» (Wikisource 舊唐書/卷5) (咸亨四年): «十二月丙午，弓月、疏勒二國王入朝請降。»",
   "gun": "咸亨四年十二月丙午",
   "kesinlik": "gun",
-  "ic_not": "«入朝請降» ifadesi: krallar saraya gelip tâbiiyet/teslimiyet istedi; Tibet hâkimiyeti (670) altındayken Tang'a döndüklerine mi, Tang'a ilk biat mı olduğu metinden kesin okunmaz. Kâşgar'ın 670-692 Tibet hâkimiyeti yamada bu çelişkiyle beyanlı.",
+  "ic_not": "«入朝請降» ifadesi: krallar saraya gelip tâbiiyet/teslimiyet istedi; Tibet hâkimiyeti (670) altındayken Tang'a döndüklerine mi, Tang'a ilk biat mı olduğu metinden kesin okunmaz. Kâşgar'ın 670-692 Tibet hâkimiyeti yamada bu çelişkiyle beyanlı. ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): Jiu Tang shu juan 5 + Sima Guang, Zizhi tongjian juan 202, zh.wikisource.org/wiki/資治通鑑/卷202 (咸亨四年 十二月丙午: 弓月、疏勒二王來降/入朝; 丙午 = 674-02-06 Jülyen; metin zh.wikisource transkripsiyonundan okundu).",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 咸亨四年十二月丙午 → Jülyen 0674-02-06 (12. ay başı 0674-01-13); astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, gün-sayacı gz() ile), ±1-2 gün; Jülyen kalır (1582 öncesi)."
  },
  { "kimlik":"m-002477", "odak_yer":["Kûfe"], 
@@ -16387,7 +16392,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "TDV İslâm Ansiklopedisi, «Cengiz Han» md. (Mustafa Kafalı, 1993), https://islamansiklopedisi.org.tr/cengiz-han: «1204 yılında Ongut Hükümdarı Alakuş Tigin, Timuçin’e haber göndererek Nayman Hükümdarı Tayang Han’ın Merkit Hükümdarı Kutuku ile anlaşma yaptığını … haber verdi. Timuçin süratle hazırlıklarını tamamlayarak müttefik kuvvetleri yurtlarında bastı ve hepsini dağıttı.»",
   "gun": "1204",
   "kesinlik": "yil",
-  "ic_not": "taraflar: 1206 öncesi Timuçin’in Moğol birliği için atlasta ayrı kimlik yok; ardıl «mogol-imparatorlugu» kimliği kullanıldı (1206 künye başlangıcıdır, madde ondan önce)."
+  "ic_not": "taraflar: 1206 öncesi Timuçin’in Moğol birliği için atlasta ayrı kimlik yok; ardıl «mogol-imparatorlugu» kimliği kullanıldı (1206 künye başlangıcıdır, madde ondan önce). ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi, Mustafa Kafalı, Cengiz Han md. (1993) + Anıl Yasin Oğuz (çev.), Naymanlar Türk mü Yoksa Moğol mu?, ETÜSBED 12, Nisan 2021 (https://dergipark.org.tr/tr/download/article-file/1553782): 1204 Nayman-Moğol savaşı."
  },
  { "kimlik":"m-006501", "odak_yer":["Karakurum"], 
   "t": "1209-01-01",
@@ -16495,7 +16500,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "TDV İslâm Ansiklopedisi, «Cengiz Han» md. (Mustafa Kafalı, 1993), https://islamansiklopedisi.org.tr/cengiz-han: «Timuçin süratle hazırlıklarını tamamlayarak müttefik kuvvetleri yurtlarında bastı ve hepsini dağıttı.»",
   "gun": "1204",
   "kesinlik": "yil",
-  "ic_not": "taraflar: 1206 öncesi Timuçin’in Moğol birliği için atlasta ayrı kimlik yok; ardıl «mogol-imparatorlugu» kimliği kullanıldı (1206 künye başlangıcıdır, madde ondan önce). TDV 1206 maddesinde Tayang Han’ı hâlâ anar (aynı md.: «1206 yılında, Nayman Tayang Han, Ong Han ve Kutuku-Beki başta olmak üzere bütün bozkır hükümdarlarını hâkimiyeti altında toplamıştı») — Tayang’ın 1204’te mi 1206’ya kadar mı ayakta kaldığı TDV’de iç çelişkidir; künye t=1204 (savaş yılı) seçildi."
+  "ic_not": "taraflar: 1206 öncesi Timuçin’in Moğol birliği için atlasta ayrı kimlik yok; ardıl «mogol-imparatorlugu» kimliği kullanıldı (1206 künye başlangıcıdır, madde ondan önce). TDV 1206 maddesinde Tayang Han’ı hâlâ anar (aynı md.: «1206 yılında, Nayman Tayang Han, Ong Han ve Kutuku-Beki başta olmak üzere bütün bozkır hükümdarlarını hâkimiyeti altında toplamıştı») — Tayang’ın 1204’te mi 1206’ya kadar mı ayakta kaldığı TDV’de iç çelişkidir; künye t=1204 (savaş yılı) seçildi. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi 'Cengiz Han' md. (Kafalı) + Ruth W. Dunnell, The Cambridge History of the Mongol Empire (CUP 2023) bölüm 1, önizleme PDF s.54: 'By the end of 1204, the Naiman-led resistance had been shattered'; Tayang Han adı ve gün bu pasajda yok."
  },
  { "kimlik":"m-006490", "odak_yer":["Karakurum"], 
   "t": "1208-01-01",
@@ -16517,7 +16522,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "TDV İslâm Ansiklopedisi, «Cengiz Han» md. (Mustafa Kafalı, 1993), https://islamansiklopedisi.org.tr/cengiz-han: «Nayman Güçlüg ise daha batıdaki Karahıtay Hükümdarı Gür Han’a sığındı. Fakat Güçlüg burada da rahat durmayarak Gür Han’ı öldürdü ve ülkesine hâkim oldu.»",
   "gun": "1208 kışı",
   "kesinlik": "yil",
-  "ic_not": "Naiman künyesi (t=1204) bitmiştir; Güçlüg’ün 1211 sonrası Karahıtay’daki rejimi ayrı polity (kuclug-karahitay, bozkir2 önerisi). taraflar: 1206 öncesi Timuçin’in Moğol birliği için atlasta ayrı kimlik yok; ardıl «mogol-imparatorlugu» kimliği kullanıldı (1206 künye başlangıcıdır, madde ondan önce)."
+  "ic_not": "Naiman künyesi (t=1204) bitmiştir; Güçlüg’ün 1211 sonrası Karahıtay’daki rejimi ayrı polity (kuclug-karahitay, bozkir2 önerisi). taraflar: 1206 öncesi Timuçin’in Moğol birliği için atlasta ayrı kimlik yok; ardıl «mogol-imparatorlugu» kimliği kullanıldı (1206 künye başlangıcıdır, madde ondan önce). ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi 'Cengiz Han' md. (Kafalı) + Ruth W. Dunnell, The Cambridge History of the Mongol Empire (CUP 2023) bölüm 1, önizleme PDF s.55: Güchülük 1204'te Altay'ın batısına kaçtı; 1206-1209 Mongol harekâtları kalıntıları 1208'e kadar Orta Asya'ya sürdü, Güchülük Karahıtay sarayına girdi; yıl 1208 tam olarak bu sürgün sonu için uyuşuyor."
  },
  { "kimlik":"m-006542", "odak_yer":["Balasagun"], 
   "t": "1211-01-01",
@@ -16622,7 +16627,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "TDV İslâm Ansiklopedisi, «Cengiz Han» md. (Mustafa Kafalı, 1993), https://islamansiklopedisi.org.tr/cengiz-han: «1204 yılında Ongut Hükümdarı Alakuş Tigin, Timuçin’e haber göndererek Nayman Hükümdarı Tayang Han’ın Merkit Hükümdarı Kutuku ile anlaşma yaptığını … haber verdi.» | TDV İslâm Ansiklopedisi, «Tatarlar» md. (Faruk Sümer, 2011), https://islamansiklopedisi.org.tr/tatarlar: «Bunların arasındaki Öngütler’in başında Cengiz Han zamanında Alakuş Tegin vardı.»",
   "gun": "1204",
   "kesinlik": "yil",
-  "ic_not": "taraflar: 1206 öncesi Timuçin’in Moğol birliği için atlasta ayrı kimlik yok; ardıl «mogol-imparatorlugu» kimliği kullanıldı (1206 künye başlangıcıdır, madde ondan önce)."
+  "ic_not": "taraflar: 1206 öncesi Timuçin’in Moğol birliği için atlasta ayrı kimlik yok; ardıl «mogol-imparatorlugu» kimliği kullanıldı (1206 künye başlangıcıdır, madde ondan önce). ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi 'Cengiz Han' md. (Kafalı) + Ruth W. Dunnell, The Cambridge History of the Mongol Empire (CUP 2023) bölüm 1, önizleme PDF s.54: Tayang Han'ın ittifak çağrısını Önggüt reisi Alaqush Digit Quri Temüjin'e bildirdi; Nayman direnişi 1204 sonunda kırıldı."
  },
  { "kimlik":"m-002757", "odak_yer":["Kûfe"], 
   "t": "0775-01-01",
