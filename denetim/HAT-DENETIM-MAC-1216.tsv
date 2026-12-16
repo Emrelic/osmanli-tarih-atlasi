@@ -1,0 +1,14 @@
+dosya	id	sonuc	gerekce
+d_sinirlar_erken_bati.js	d1801-es-pt-olivenza	ALINMADI	MUKERRER: d1923-es-pt-olivenza (d_sinirlar_avrupa_bati.js, D, 1801-06-06..1923) ayni hatti zaten ciziyor
+d_sinirlar_erken_bati.js	d1751-no-se-1751	ALINMADI	MUKERRER: dg6-dk-se-stromstad (d_sinirlar_avrupa_bati.js, E, 1751-10-02..1814-01-14) ayni 198 nokta
+d_sinirlar_erken_bati.js	d1600-at-ch-ren	ALINMADI	TIP: C isaretli, antlasma metni/tarifi yok (yalniz HLS maddeleri, asamali orfi sinir)
+d_sinirlar_erken_bati.js	d1600-at-hu-morava	ALINMADI	TIP: C isaretli, antlasma metni/tarifi yok (tez + ansiklopedi, orfi nehir siniri)
+d_sinirlar_erken_bati.js	-	ALINDI 15	kaynak, tip, kunye araligi, koordinat ve taraf yonu sinandi
+d_sinirlar_erken_amerika.js	e1777-fr-es-masacre	ALINMADI	KUNYE: t=1795-07-22 > fransa t=1792-09-22; 1792de bolunmeli (fransa-cumhuriyet)
+d_sinirlar_erken_amerika.js	e1777-fr-es-pedernales	ALINMADI	KUNYE: t=1795-07-22 > fransa t=1792-09-22; 1792de bolunmeli (fransa-cumhuriyet)
+d_sinirlar_erken_amerika.js	-	ALINDI 12	kaynak, tip, kunye araligi, koordinat ve taraf yonu sinandi
+d_sinirlar_erken_osmanli.js	d1561-kurland-lh-daugava	ALINMADI	KUNYE: f=1561-11-28 < lehistan f=1569-07-01 (f kirpilirsa ya da litvanya tarafiyla alinabilir)
+d_sinirlar_erken_osmanli.js	d1561-kurland-lh-latgale	ALINMADI	KUNYE: f=1561-11-28 < lehistan f=1569-07-01 (f kirpilirsa ya da litvanya tarafiyla alinabilir)
+d_sinirlar_erken_osmanli.js	-	ALINDI 11	kaynak, tip, kunye araligi, koordinat ve taraf yonu sinandi
+d_sinirlar_erken_asya.js	-	ALINDI 7	kaynak, tip, kunye araligi, koordinat ve taraf yonu sinandi
+d_sinirlar_bosluk_1945.js	dbosluk_1945-habesistan-somali-ingil	ALINMADI	TIP: E (hukuki) isaretli ama antlasma metni yok (yalniz CShapes kaydi + kunye omru); cizgi bugunku NE siniri. Denetci bilgisi, kaynaktan okunmadi: 1942-1948 Ogaden Ingiliz askeri idaresindeydi (1944 Ingiliz-Habes anlasmasi)
