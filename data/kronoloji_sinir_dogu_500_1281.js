@@ -7398,7 +7398,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Yuan shi, juan 8 「阿里海牙入江陵」 (1275-05-03).",
   "ic_not_ham_gun":"1275-05-03 (Jülyen; kaynak ifadesine göre gün düzeyi)", "gun": "1275-05-03 (Jülyen takvimi)",
   "kesinlik": "gun",
-  "ic_not": "Çin ay-güneş takvimi → Jülyen çevirisi ±1 gün (cin2/_cal.py). Kuyrukcin yama dilimi devri.",
+  "ic_not": "Çin ay-güneş takvimi → Jülyen çevirisi ±1 gün (cin2/_cal.py). Kuyrukcin yama dilimi devri. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Yuan shi, juan 8 «阿里海牙入江陵» (1275-05-03) + Tuotuo vd., Song shi, juan 47, 德祐元年四月戊申 «以江陵降» (Song tarafı kaydı; metin zh.wikisource transkripsiyonundan okundu; 戊申 günü Jülyen hesabıyla 1275-05-04, yani 1 gün fark; Song shi ile Yuan shi kısmen aynı kaynak geleneğidir).",
   "sinir_id": []
  },
  { "kimlik":"m-006887",
@@ -7424,7 +7424,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Tuotuo vd., Jin shi, juan 18 «Aizong ji xia» (zh.wikisource.org/wiki/金史/卷18): 「己酉，承麟即皇帝位。…帝自縊于幽蘭軒。…末帝為亂兵所害，金亡。」 (天興三年 1. ay 己酉 = 1234-02-09 Jülyen; Jin künye t ile aynı) ‖ BİTİŞ: Moğol künye t=1260-01-01 · Song Lian vd., Yuan shi, juan 4 «Shizu ji 1» (zh.wikisource.org/wiki/元史/卷004): 「中統元年春三月戊辰朔，車駕至開平。…辛卯，帝即皇帝位」 ; «丙戌，建元中統，詔曰…可自庚申年五月十九日，建元為中統元年» · devir günü künye f=1260-01-01 (YIL DÜZEYİ; gerçek ilan 1260 3. ay 辛卯, ad 'Da Yuan' 1271: Yuan shi 7 «可建國號曰大元»)",
   "ic_not_ham_gun":"1234-02-09 (Jülyen; kaynak ifadesine göre gün düzeyi)", "gun": "1234-02-09 (Jülyen takvimi)",
   "kesinlik": "gun",
-  "ic_not": "Çin ay-güneş takvimi → Jülyen çevirisi ±1 gün (cin2/_cal.py). Kuyrukcin yama dilimi devri.",
+  "ic_not": "Çin ay-güneş takvimi → Jülyen çevirisi ±1 gün (cin2/_cal.py). Kuyrukcin yama dilimi devri. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi; Boyle'a göre ay aralığı 2 Şubat-3 Mart 1234 ile uyumlu): Tuotuo vd., Jin shi, juan 18 «Aizong ji xia» (zh.wikisource.org/wiki/金史/卷18) + Rashid al-Din, Cami'ü't-tevarih, Boyle çevirisi (Successors of Genghis Khan, 1971) s. 40: Altan-Khan (Aizong) Ts'ai-chou'da yakıldı, Kitay ülkelerinin fethi morin yil = at yılı, Cemaziyelevvel 631 [2 Şubat-3 Mart 1234].",
   "sinir_id": []
  },
  { "kimlik":"m-005402",
@@ -7658,7 +7658,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Yuan shi 9 「克潭州」 (1276-01-18) · Yuan shi 9 (至元十四年): 「潭州行省遣使上言：「廣南西路慶遠、欝林…皆降」」 (Tanzhou'da Yuan eyalet idaresi).",
   "ic_not_ham_gun":"1276-01-18 (Jülyen; kaynak ifadesine göre gün düzeyi)", "gun": "1276-01-18 (Jülyen takvimi)",
   "kesinlik": "gun",
-  "ic_not": "Çin ay-güneş takvimi → Jülyen çevirisi ±1 gün (cin2/_cal.py). Kuyrukcin yama dilimi devri.",
+  "ic_not": "Çin ay-güneş takvimi → Jülyen çevirisi ±1 gün (cin2/_cal.py). Kuyrukcin yama dilimi devri. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi; ay düzeyinde uyumlu): Yuan shi, juan 9 «克潭州» (1276-01-18) + Tuotuo vd., Song shi, juan 47, 德祐二年春正月丁卯朔 (丁卯 = Jülyen 1276-01-18, hesapla): Tanzhou kuşatması 1275-10'dan, Li Fu ölümü ve şehrin düşüşü 1276 Ocak (metin zh.wikisource transkripsiyonundan okundu).",
   "sinir_id": []
  },
  { "kimlik":"m-006595",
@@ -7813,7 +7813,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "TDV İslâm Ansiklopedisi, «Kıpçaklar» md., https://islamansiklopedisi.org.tr/kipcaklar (22.10.2026'da okundu): «1238’de Rusya’nın kuzeyi tamamen Cengiz’in torunu Batu Han’ın eline geçti.» · «Başbuğ Köten kumandasındaki Kıpçak kuvvetleri Don ve Donets havzasında darmadağın oldu, kaçabilenler Macaristan’a sığındılar (1239).» | BEYANLI YAKLAŞIKLIK: Astrahan adı geçmez; Kıpçak bozkırının Moğol istilâsı (1239 Köten yenilgisi) bu şehrin bulunduğu İdil aşağı havzasını da kapsar varsayıldı. Altın Orda künyesi f=1242; TDV Kıpçaklar kuruluşu 1241 verir (künye 1242): çelişki künyede.",
   "ic_not_ham_gun":"1239-01-01 (kaynak ifadesine göre yıl düzeyi)", "gun": "1239 (yalnız yıl biliniyor)",
   "kesinlik": "yil",
-  "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri.",
+  "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi «Kıpçaklar» md. + Gökbel, Balkanlarda Osmanlı Öncesi Kuman/Kıpçak Türkleri, JUHIS 3 (2020) s. 99-111: «1239'da Doneç havzasında Batu Han yönetimindeki Moğol güçleri ile Kumanlar arasındaki savaşta Kuman ordusu yenilmiş ve Kotyan (Köten) önderliğindeki 40 binin üzerinde Kuman Macaristan'a sığınmıştır».",
   "sinir_id": []
  },
  { "kimlik":"m-007029",
@@ -8100,7 +8100,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "ABİ MERKEZ: Gazne — Bâmiyân Gazne’nin kuzeybatısındadır ve kaderini Gazne ile paylaşmıştır: TDV İslâm Ansiklopedisi, «Gazne» md., https://islamansiklopedisi.org.tr/gazne (22.10.2026'da okundu): «Gazne, Cihansûz hadisesinden sonra en büyük tahribata 1221’de mâruz kalmış ve eski canlılığını kaybetmiştir.» | TDV İslâm Ansiklopedisi, «Kâbil» md., https://islamansiklopedisi.org.tr/kabil--afganistan (22.10.2026'da okundu): «Cengiz Han’ın saldırısı ile de harabeye döndü.» | BEYANLI YAKLAŞIKLIK: Bâmiyân adı geçmiyor. t=1260-01-01: mogol-imparatorlugu künye t; TDV Çağatay’a göre Algu Afganistan’ı 1260’ta aldı (sonraki dilim). ‖ TDV İslâm Ansiklopedisi, «Gazne» md., https://islamansiklopedisi.org.tr/gazne (22.10.2026'da okundu): «Moğollar Ögedey Han kumandasında Gazne önlerine geldiler. Ögedey halkı acımasızca kılıçtan geçirdi» · «Gazne, Cihansûz hadisesinden sonra en büyük tahribata 1221’de mâruz kalmış ve eski canlılığını kaybetmiştir.» | TDV İslâm Ansiklopedisi, «Hârizmşahlar» md., https://islamansiklopedisi.org.tr/harizmsahlar (22.10.2026'da okundu): «Celâleddin» | f=1221-11-26: Celâleddin’in Gazne’den ayrıldığı/İndus yenilgisi (bozkir2’deki dilim sonu). t=1260-01-01: mogol-imparatorlugu künye t; TDV Gazne “Kısa süren Moğol fırtınasından sonra… Ardından Çağataylılar” (yıl vermez). BEYAN: TDV Gazne’de Ögedey’in komutanlığı yazılır (tarihsel olarak Cengiz Han’ın Afganistan seferi 1221). ‖ TDV İslâm Ansiklopedisi, «Kâbil» md., https://islamansiklopedisi.org.tr/kabil--afganistan (22.10.2026'da okundu): «Cengiz Han’ın saldırısı ile de harabeye döndü.» | TDV İslâm Ansiklopedisi, «Gazne» md., https://islamansiklopedisi.org.tr/gazne (22.10.2026'da okundu): «Gazne, Cihansûz hadisesinden sonra en büyük tahribata 1221’de mâruz kalmış ve eski canlılığını kaybetmiştir.» | BEYANLI YAKLAŞIKLIK: ABİ MERKEZ Gazne (zincir devralındı); t=1260-01-01 mogol künye t.",
   "ic_not_ham_gun":"1221-11-26 (kaynak ifadesine göre yıl düzeyi)", "gun": "1221-11-26 (gün kesin değil)",
   "kesinlik": "yil",
-  "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri.",
+  "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi «Gazne» md. (abi merkez) + Juvaini, History of the World-Conqueror (Boyle 1958) I, s. 132: Bamiyan'ın Cengiz Han'ca zaptı ve yıkımı «618/1221-22» yılında (Mu'u-Baligh 'Kötü Şehir').",
   "sinir_id": []
  },
  { "kimlik":"m-002314",
@@ -8230,7 +8230,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "ABİ MERKEZ: Semerkant — Üsrûşene Semerkant’ın doğusundadır, Mâverâünnehir’de aynı egemenler zincirinde yer alır: TDV İslâm Ansiklopedisi, «Semerkant» md., https://islamansiklopedisi.org.tr/semerkant (22.10.2026'da okundu): «Buhara’dan sonra Semerkant üzerine yürüyen Cengiz Han kuşatmanın dördüncü günü teslim olmak zorunda kalan şehri tahrip etti (Muharrem 617 / Mart 1220).» | BEYANLI YAKLAŞIKLIK (Üsrûşene adı geçmez); f: Mart 1220 ay hassasiyeti, ayın 1’i. t=1227-01-01: Çağatay künye f.",
   "ic_not_ham_gun":"1220-03-01 (kaynak ifadesine göre ay düzeyi)", "gun": "1220-03-01 (gün kesin değil)",
   "kesinlik": "ay",
-  "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri.",
+  "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi «Semerkant» md. + Juvaini, History of the World-Conqueror (Boyle 1958) I, XVIII. bölüm dn. 22: Semerkant'ın düşüşü 617 AH, Cüzcani'ye göre 10 Muharrem 617 = 19 Mart 1220.",
   "sinir_id": []
  },
  { "kimlik":"m-003107",
@@ -8412,7 +8412,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "TDV İslâm Ansiklopedisi, «Hoten» md., https://islamansiklopedisi.org.tr/hoten (22.10.2026'da okundu): «1270 yıllarında Hoten Kubilay Han’a, Yârkend ise Çağatay Hükümdarı Kaydu Han’a bağlı idi.» | BEYANLI YAKLAŞIKLIK: “1270 yıllarında” on yıl düzeyinde; başlangıç ve bitiş günü yok (f=1270-01-01 onyıl başı). yuan-hanedani künyesi f=1260-01-01. Mevcut zincir cagatay 1281-01-01.",
   "ic_not_ham_gun":"1270-01-01 (kaynak ifadesine göre onyıl düzeyi)", "gun": "1270 (yalnız yıl biliniyor)",
   "kesinlik": "onyil",
-  "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri.",
+  "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi; yalnız Hotan kısmı): TDV İslâm Ansiklopedisi «Hoten» md. + Biran, Qaidu and the Rise of the Independent Mongol State in Central Asia (1997): Kubilay 1271'de Hotan'da nüfus sayımı, 1272'de Hotan ve Kaşgar'a sanatkâr gönderdi, 1274 başında Hotan ve Yarkend yakınında 13 menzil kurdu; Hotan Kubilay yönetimindeydi.",
   "sinir_id": []
  },
  { "kimlik":"m-003996",
@@ -8537,7 +8537,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "TDV İslâm Ansiklopedisi, «Uygurlar» md., https://islamansiklopedisi.org.tr/uygurlar (22.10.2026'da okundu): «Turfan Uygur Devleti 1209’da Cengiz Han’a bağlanıp 1368 yılına kadar Moğol idaresinde varlığını sürdürdü.» | TDV İslâm Ansiklopedisi, «Hoten» md., https://islamansiklopedisi.org.tr/hoten (22.10.2026'da okundu): «Ögedey Han zamanında (1227-1241) Türkistan, Mâverâünnehir, Otrar, Uygur ülkesi, Hoten, Kâşgar, Cend, Hârizm ve Fergana toprakları Vezir Mahmud Yalavaç ve oğlu Mesud Bey’in idaresine bırakılmıştı.» | BEYANLI YAKLAŞIKLIK: Karaşar adı geçmez; Uygur ülkesi dahilindeki Karaşar Moğol idaresine Koço ile birlikte girdi varsayıldı (Küçlüğ’ün 1211-1218 hâkimiyeti Kâşgar-Hoten ağırlıklıydı; Karaşar’a uzandığı okunmadı). ‖ TDV İslâm Ansiklopedisi, «Uygurlar» md., https://islamansiklopedisi.org.tr/uygurlar (22.10.2026'da okundu): «Turfan Uygur Devleti 1209’da Cengiz Han’a bağlanıp 1368 yılına kadar Moğol idaresinde varlığını sürdürdü.» | BEYANLI YAKLAŞIKLIK: Kuça adı geçmez (Karaşar ile aynı gerekçe).",
   "ic_not_ham_gun":"1209-01-01 (kaynak ifadesine göre yıl düzeyi)", "gun": "1209 (yalnız yıl biliniyor)",
   "kesinlik": "yil",
-  "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri.",
+  "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi «Uygurlar» md. + Juvaini, History of the World-Conqueror (Boyle 1958) I, s. 44 dn. 4: İdikut Barçuk'un Karahıtay şahnesini öldürüp Cengiz'e bağlanması «hem Çin kaynaklarına hem Reşidüddin'e göre 1209'da» olmuştur.",
   "sinir_id": []
  },
  { "kimlik":"m-006236",
@@ -8846,7 +8846,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Takvim: Yuan shi j.4, Zhongtong 1, 3. ay 辛卯 → Jülyen 1260-05-05 | Yuan shi j.4 «Shizu 1» (zh.wikisource.org/wiki/元史/卷004; açıldı, okundu): «中統元年 春三月戊辰朔，車駕至開平…辛卯，帝即皇帝位»; Yuan shi j.58 «Dili 1» (zh.wikisource.org/wiki/元史/卷058; açıldı, okundu): «河間路… 唐瀛州。宋河間府。元至元二年，置河間路總管府。»; Ming shi j.40 «Dili 1» (zh.wikisource.org/wiki/明史/卷40; açıldı, okundu): «獻府南。元獻州。洪武初，省州治樂壽縣入焉。» (Yuan’da Xian zhou, Hejian lu)",
   "kesinlik": "gun",
   "sinir_id": [],
-  "ic_not": "Atlas künyesi mogol t = yuan f = 1260-01-01 (yıl); kaynaktaki taht günü 1260-05-05 Jülyen: künye düzeltme önerisi. Leshou için Moğol→Yuan geçişi kuşak devri (aynı Kubilay yönetimi).",
+  "ic_not": "Atlas künyesi mogol t = yuan f = 1260-01-01 (yıl); kaynaktaki taht günü 1260-05-05 Jülyen: künye düzeltme önerisi. Leshou için Moğol→Yuan geçişi kuşak devri (aynı Kubilay yönetimi). ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Yuan shi, juan 4 «Shizu 1» (中統元年三月辛卯, 1260-05-05 Jülyen) + Rashid al-Din, Boyle 1971, s. 251-252: Kubilay maymun yılında (658/1259-60) Kai-p'ing'de tahta çıkarıldı; dn. 38 yıl 1260, dn. 39 'Yuan shi'ye göre 5 Mayıs'.",
   "ic_not_takvim": "Yuan shi 中統元年三月辛卯 = Jülyen 1260-05-05 (gan-zhi çevrimi)"
  },
  { "kimlik":"m-008646",
