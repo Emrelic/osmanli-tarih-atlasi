@@ -145,6 +145,7 @@ window.EKOKUMA_ANTLASMA2 = [
   kesinlik: "kesin",
   zincir: [],
   olay: ["1738-08-01", "1739-07-22", "1739-09-18", "1739-10-03"],
+  "ic_not": "çift teyit: k1 (TDV avusturya/rusya/sirbistan/belgrad) + k2 (CMH VI). Teyit edilen: Belgrad'ın 1739'da Avusturya'nın Pasarofça (1718) kazanımlarını yitirmesiyle Osmanlı'ya dönmesi (21 yıl önce kaybedilmişti), Rusya'nın savaşı daha etkili yürütmesi (Münnich Stavuçane 27 Ağustos, Hotin, Yaş), CMH 'Austria... conduct of their ally' (müttefik ihaneti vurgusu). Teyit edilmeyen: 1741 tahririne göre 1546 köyün 721'inin terki, Belgrad Kalesi'nin yeniden yapımı, II. Friedrich'in ittifak teklifleri ve Osmanlı'nın veraset savaşlarında tarafsız kalması. Olay günleri (1739-07-22, 09-18, 10-03) CMH'de yok. [k2: The Cambridge Modern History vol. VI (1909), s. 307-308: 'Peace of Belgrade 1739, whereby Austria sacrificed all the fruits of the Peace of Passarowitz'; Münnich'in 1739 Hotin/Yaş seferi; İstanbul Antlaşması 1739 ile Rusya'nın Azak hariç fetihlerini bırakması - okundu]",
   kaynak: "TDV: avusturya · rusya · sirbistan · belgrad"
 },
 
@@ -472,6 +473,7 @@ window.EKOKUMA_ANTLASMA2 = [
   kesinlik:"kesin",
   zincir:[],
   olay:["1768-10-06|Rus","1774-06-25|Kozluca","1774-07-21|Kaynarca"],
+  "ic_not": "çift teyit: k1 (TDV) + k2 (CMH VI). Teyit edilen: 21 Temmuz 1774 imza (Gregoryen), 1772 Fokşan ve 1773 Bükreş müzakerelerinin Kırım bağımsızlığı/kara-su meselesi yüzünden dağılması, savaşın yeniden başlaması, Rusya'nın Pugaçev isyanı yüzünden barışa yönelmesi, III. Katerina'nın şartları 'en avantajlı antlaşmalardan' sayması (CMH), Kırım'a bağımsızlık. Teyit edilmeyen: Kozluca yenilgisi 25 Haziran (CMH Şumnu/'Shumla' der, gün yok), Rumyantsov mektubunun tercümesizliği, 7-8000 kişilik ordugâh, 16-17-21 Temmuz üç görüşme günü, Büyük Friedrich'in 'körlerle tek gözlü' sözü, Mart 1773 savaşın yeniden başlaması. ÇELİŞKİ (gün): Uzunçarşılı, Belleten XXII (1958) s. 596 (DergiPark article-file/3017990) Küçük Kaynarca'yı '8 Cemaziyelevvel 1188 ve 17 Temmuz 1774' verir (tablo çevirisi 8 C.I. 1188 = 17 Temmuz ile uyumlu; 21 Temmuz = 12 C.I.); CMH VI ve TDV 21 Temmuz; TDV günü kalır, iki kaynak (TDV+CMH) lehine. [k2: The Cambridge Modern History vol. VI, The Eighteenth Century (1909), archive.org cambridgemodernh0006vari, s. 634 ve 674 (ayrıca kronoloji): 'Focktchany April 1772', 'Bucharest following year', 'Treaty of Kutchuk-Kainardji of July 21, 1774', Pugachov isyanı barışa yöneltti - okundu]",
   kaynak:"TDV: kucuk-kaynarca-antlasmasi" },
 { id:"tartisma-kucuk-kaynarca-rivayetleri", tur:"tartisma",
   baslik:"Küçük Kaynarca hakkında anlatılan üç hikâye — ve kaynakların cevabı",

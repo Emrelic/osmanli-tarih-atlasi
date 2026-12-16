@@ -457,6 +457,7 @@ window.EKOKUMA_DUNYA = [
   bag:"TDV'nin verdiği olgular (Baltık'ın 1721'de siyasi engelinin kalkması, ama Karadeniz arayışının hâlâ 'coğrafi bir gereklilik' diye sürmesi) bir arada okunduğunda, sorunun yalnız 'engel var mı yok mu' değil 'hangi deniz daha iyi' olduğu ortaya çıkıyor — bu yorum TDV'nin doğrudan cümlesi değil, bu kartın verdiği sentezdir.",
   kesinlik:"tartismali",
   olay:["1774-07-21|Küçük Kaynarca"],
+  "ic_not": "kısmî çift teyit: k1 (TDV rusya) + k2 (CMH VI): Nystad 10 Eylül 1721'de Rusya Finlandiya'dan Kurlandiya'ya kıyıyı elinde tuttu; Küçük Kaynarca 'Temmuz 1774' (olay günü 21 Temmuz yalnız ay düzeyinde teyit). Teyit edilmeyen: Petersburg'un buzla kapanması, Arkhangelsk/Kamçatka (1639/1728/1867), 'sıcak deniz zorunluluğu' yorumu ve 75 yıllık mücadele (k2'de bulunamadı; kart zaten 'kartın kendi sentezi' diyor). [k2: The Cambridge Modern History, c. VI (1909), archive.org cambridgemodernh0006vari: Peace of Nystad (10 Eylül 1721) ve Kuchuk-Kainardji (Temmuz 1774) bölümleri (sayfa OCR'dan çıkarılamadı)]",
   kaynak:"TDV: rusya (gövde okundu — Baltık/Nystad 1721, Karadeniz'in 'coğrafi gereklilik' çerçevesi, 75 yıllık mücadele, Pasifik 1639/1728/1867)." },
 
 // ══════════════════════════════════════════════════════════════════════════
@@ -510,6 +511,7 @@ window.EKOKUMA_DUNYA = [
   kesinlik:"kesin",
   // UYGULA-KART-0930 (0064/H-0017): sorunun sorulduğu 1744-01-01 Dir'iye İttifakı maddesine bağ eklendi.
   olay:["1744-01-01|Dir'iye","1818-09-09|Dir'iye"],
+  "ic_not": "k1 TDV vehhabilik/necid/uman + k2 (Wynbrandt 2004, JRAS makalesi). Teyit edilen: ittifakın (Dir'iye antlaşması) 1744 dolayında olması, hareketin Necid bedevî/vahası kökenli ve Dir'iye merkezli olması, İlk Suûdî Devleti'nin 1818'de Dir'iye'nin yıkımıyla bitmesi (Wynbrandt başlığı 1745-1818). ÇELİŞKİ (yıl): kart 'İbn Abdülvehhâb 1745'te Dir'iye'ye göç etti' (TDV) der, olay t 1744-01-01; JRAS makalesi göç yılını 1744, ittifakı 'geleneksel anlatıya göre 1744 dolayı' verir (yazar anlaşmanın varlığını bile sorgular); Wynbrandt 1744-45 der. Yıl bandı 1744-45; hakem için üçüncü kaynak okunmadı. Teyit edilmeyen: 1803-1805 Mekke-Medine alınışı, Kavalalı eliyle müdahale, Umman/Yemen/Portekiz ayrıntıları. ÖNERİ: '1745'te Dir'iye'ye göç etti' -> '1744-45 (kaynaklara göre)' [k2: James Wynbrandt, A Brief History of Saudi Arabia (New York: Facts On File, 2004; archive.org islamichistory_201411): 'Muhammad ibn Abd al-Wahhab settled in Diriya in 1744-45'; 'The First Saudi State (1745-1818)'; JRAS makalesi 'Arabians for guns: Wahhabi matchlocks, world trade, and the rise of the first Saudi state' (Cambridge): 'the emirate was established around 1744 by a pact between Muhammad ibn Saud and Ibn Abd al-Wahhab ... migration in 1744' - okundu (JRAS: giriş bölümü)]",
   kaynak:"TDV: vehhabilik · necid · uman (üçü de gövdesi okundu)." },
 
 // ══════════════════════════════════════════════════════════════════════════
