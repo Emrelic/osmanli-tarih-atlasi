@@ -1,7 +1,7 @@
 # UMIT raporu — 16 Aralık 2026 23:31 — UMIT 16 ARALIK
 
 ## Yapılan (dal + commit)
-- origin/umit-teyit2-1216-r7 @d1d716559 (origin/main üstüne kümülatif; KASA'ya bildirildi; r4/r5/r6 yerine r7).
+- origin/umit-teyit2-1216-r8 @24d226ad1 (origin/main 1010a0f3b merge, ceviri denetim temiz; r7 yerine r8; main henuz r8i almadi: KASA kapisinda bekliyor).
 - 1878-85 sınır teyidi: denetim/SINIR78-BALKAN (52 olay) · AFRIKA (44) · ASYA (31) + data/d_sinirlar_1878.js (10 D-YOK, geometri yok) + index.html bağlantısı.
 - Hakem: 73 çelişki (16 DEĞİŞTİR, 40 KALIR, 17 TEYİTSİZ), 45 ekokuma kartına HAKEM KARARI notu.
 - Teyit3: 211 TEK-KAYNAK karttan 79 ÇİFT/YIL-ÇİFT ic_not; 17 çelişki CELISKI-DEFTERI.md'de.
