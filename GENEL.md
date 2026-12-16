@@ -38,3 +38,15 @@ Yedek: origin/yedek-mac-1216/devlet-onem, /mac-14-aralik. Arşivlendi: a70d73c9,
 - EMRELIC: CShapes indirme onayı Emre'den alındı (iletildi); ters-taraf taraması emrelic-hat-ters-1216-2.
 - Emre'ye açık soru: Mac'e poppler+tesseract kurulsun mu. Makinelerde giriş sekmeleri açık (UMIT, HAVVA, EMRELIC: archive.org/JSTOR/Cambridge/OUP…).
 - Kullanım 18:10: haftalık %77, sıfırlanma 00:00; sıfırlanınca Perşembe tavanı %25.
+
+## 16.12 21:00 — MACAIR 16 ARALIK devir notu 2 (bağlam %78, haftalık %89)
+- YENİ KOORDİNATÖR BURADAN DEVRALIR. Perşembe 00:00'da sıfırlanır, tavan %25.
+- İniş: local_1a65a834 (mac-kosu-1216) kuru kapı + D8 ölçümünde; sonra dal -> KASA -> yayın.
+- KASA kuyruğunda: hat-ciz-1216 @edec6d021 (tarihli 1045 E hattı çizilsin + D/E, C'yi ezer), teyit/kart dalları, iniş dalı.
+- Bağlı olmayan yeni hatlar (denetim gerek): mac-hat-erken-{bati,osmanli,asya,amerika}-1216, mac-hat-1920-1216; envanter mac-sinir-1815-1216.
+- Mac teyit dalları: mac-teyit2-1216-{a,b,c}, mac-hakem-1216 (hakem ajanı sürüyor olabilir).
+- Mac okuyucu local_c8b91789: 23:00'te kapanır; cevaplar kaynak-okuma-cevap.
+- Ölçüm: hat-eksik-1216 (denetim/HAT-EKSIK-KESIT-1216.tsv; 1600-1830'da 388 tekil çift hatsız, vekil ölçü).
+- Sınır dilimleri: UMIT 1878-85 (d_sinirlar_1878 yazacak), HAVVA 1856-78, EMRELIC 1886-1920.
+- Borç: borc-mac-1216-gece dalı (BORC-DEFTERI).
+- Emre bekliyor/bekleniyor: 5 makinede giriş sayfaları açık (şifreyi Emre girer); Mac'e poppler+tesseract sorusu açık; KASA ekranında CLAUDE.md + 11 MB onayı.
