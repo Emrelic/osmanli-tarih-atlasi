@@ -112,7 +112,8 @@ window.EKOKUMA_P75A = [
     +"Takvîm-i Vekāyi'in 1832'de başına Takvîm-i Vekāyi‘hâne-i Âmire ve Tab‘hâne-i Ma‘mûre nâzırı unvanıyla getirilen ilk yöneticisi Esad Efendi'dir; TDV, gazetenin Mukaddime'sini Sahaflar Şeyhîzâde Esad Efendi'nin yazdığını, aynı adı taşıyan bir Esad Efendi'nin de II. Mahmud'un atadığı vak‘anüvis olduğunu ayrı maddelerde yazar — iki maddenin aynı kişiyi kastetmesi muhtemeldir ama TDV bunu açıkça birleştirmez (sayfanın yorumlaması). Bâbıâli haberlerini Sârım Efendi, Seraskerî haberlerini Said Bey topladı. Fransızca nüshada Alexandre Blacque çalıştı. Cerîde-i Havâdis'in sahibi William Churchill, ilk yıllardaki yazarları arasında Münif (sonradan Maarif nâzırı), Ahmed Tevfik, Emin Firdevsî, Karslızâde Cemâleddin Mehmed sayılır. Tercümân-ı Ahvâl'in sahibi Âgâh Efendi, başmuharriri Şinâsi'dir. Cerîde-i Havâdis'te yazılar imzasızdı; yazarlar dolaylı kaynaklardan öğrenilebiliyor.",
   kesinlik:"kesin",
   olay:["1831-11-01|Takvîm","1862-06-27|Tasvir"],
-  kaynak:"TDV: takvim-i-vekayi (Nesimi Yazıcı) · ceride-i-havadis (Ziyad Ebüzziya) · tercuman-i-ahval (Hamza Çakır) · tasvir-i-efkar (Nesimi Yazıcı) · vakanuvis (Bekir Kütükoğlu) · dellal · ulak (Yusuf Halaçoğlu) · kahvehane (Ahmet Yaşar)" },
+  kaynak:"TDV: takvim-i-vekayi (Nesimi Yazıcı) · ceride-i-havadis (Ziyad Ebüzziya) · tercuman-i-ahval (Hamza Çakır) · tasvir-i-efkar (Nesimi Yazıcı) · vakanuvis (Bekir Kütükoğlu) · dellal · ulak (Yusuf Halaçoğlu) · kahvehane (Ahmet Yaşar)",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): T. Yusuf, Tercümân-ı Ahvâl Gazetesi Üzerine Bir Değerlendirme (DergiPark 757436, tam metin) ve Erzurum Teknik Üniv. İbret makalesi (DergiPark 2052303, giriş bölümü): Takvîm-i Vekâyi 1 Kasım 1831, Cerîde-i Havâdis 31 Temmuz 1840 (Churchill), Tercümân-ı Ahvâl 792 sayı, özel girişim/devlet yardımı yok uyuşuyor. FARK: Yusuf ilk sayıyı 21 Ekim 1860 (Tercümân No.1, 6 Rebiülâhir 1277) verir; kart/TDV 22 Ekim." },
 
 // ── H-0016 · Osmanlı'da ilk fabrikalar ve atölyeler ─────────────────────────
 { id:"teknik-osmanli-ilk-fabrikalar-atolyeler", baslik:"İlk Osmanlı fabrikaları — devlet imalathanelerinden Feshâne'ye", tur:"teknik-bilimsel",
@@ -129,7 +130,8 @@ window.EKOKUMA_P75A = [
     +"TDV'nin Feshâne anlatısından çıkan ortak çizgi: kuruluşun nedeni ordu ihtiyacı ve dış ticaret dengesiydi; yüksek kaliteli ham madde (ör. ince yapağı) ithal edildiği için ilk yıllar zararla kapandı; devlet fabrikadan 1864'te maliyet fiyatına mal almaya başlayınca kâr yalnız piyasa satışlarına dayandı; 1877'den itibaren Feshâne'nin bütün üretimi askerî ihtiyaca ayrıldı. Bu fabrikaların sivil sanayi burjuvazisi doğurup doğurmadığı TDV'de tartışılmıyor — kart bu soruya girmiyor.",
   kesinlik:"kesin",
   olay:["1833-06-01|Feshâne"],
-  kaynak:"TDV: feshane (Tevfik Güran) · islimye (Machiel Kiel) · izmit (Metin Tuncel, İdris Bostan) · kagit (Osman Ersoy) · baruthane (Semavi Eyice)" },
+  kaynak:"TDV: feshane (Tevfik Güran) · islimye (Machiel Kiel) · izmit (Metin Tuncel, İdris Bostan) · kagit (Osman Ersoy) · baruthane (Semavi Eyice)",
+  ic_not:"ÇELİŞKİ (çift teyit DEĞİL): kart Feshâne'nin 1833'te Kadırga'da üretime başlayıp 1839'da Eyüp'e taştığını yazar (TDV). Kabadayı, IRSH 54 (2009) s.69-90 (Kadırga'dan 1833'te Eyüp'e nakil) + Boyacıoğlu, İTÜ doktora tezi 2013 s.132 (BOA C.İKTS.20/982: Kadırga fes imalathanesi 1830'da var, 1833'te yeni binaya taşındı) taşınmayı 1833 verir. İzmit çuha fabrikası: Boyacıoğlu 1843 yapım, 1844 işletme (kart 1845). İslimye 1834 uyuşur (1835 ferman). 1833 Eyüp / 1839 TDV hakemli karar bekliyor." },
 
 // ── H-0027a · Klasik yüksek bürokrasi — nişancılık ve kalem ayağı ───────────
 { id:"teknik-klasik-burokrasi-nisanci-kalem-defterhane", baslik:"Nişancı, kalem ve defterhane — klasik bürokrasi", tur:"teknik-bilimsel",
@@ -146,7 +148,8 @@ window.EKOKUMA_P75A = [
     +"TDV, 1836'da nişancılığın kaldırılmasından sonra tuğra çekme işlerinin defter eminine verildiğini yazar; ancak 1836'da nişancılığın tamamen kaldırılıp kaldırılmadığı ya da yalnız tuğra işlerinin mi alındığı “açıkça belli değildir”. Tahrir defterlerindeki tashihlerin 1908'e kadar yine “tevkī‘” imzasıyla nişancılar tarafından yapıldığı görülür; bu, makamın imparatorluğun son zamanlarına kadar var olduğuna işaret eder. Yani kurum bir günde silinmedi; işlevleri Tanzimat'a giden yolda yeni bakanlıklara ve Bâbıâli'ye dağıldı. Bunun ayrıntısı için bk. ayrı kart: sultanın divanından nezâretlere (1836-1841).",
   kesinlik:"kesin",
   olay:["1838-02-28|Maliye"],
-  kaynak:"TDV: nisanci (Erhan Afyoncu) · defterdar (Mübahat S. Kütükoğlu) · sadrazam (Mehmet İpşirli)" },
+  kaynak:"TDV: nisanci (Erhan Afyoncu) · defterdar (Mübahat S. Kütükoğlu) · sadrazam (Mehmet İpşirli)",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): M. Akgündüz, Osmanlı Devletinde Nişancılık Müessesesi (DergiPark 2299749, 3 sayfa, tam metin okundu; dergi adı PDF'te yok): tuğra çekme, Divan üyeliği, müftî-i kânun, tahrir defteri tashihi yalnız nişancıda, Karamânî Mehmed Paşa/Celâlzâde, XVIII. yüzyıl gerilemesi uyuşuyor. FARK: Akgündüz 1836'da nişancılığın tamamen kaldırıldığını ve görevlerin defter eminine verildiğini yazar (hicrî 1263 ile birlikte, tutarsız); TDV kaldırılıp kaldırılmadığı belirsiz; bakanlığa devir ifadesi yok. Gökbilgin İA'ya dayanır." },
 
 // ── H-0027b · Divandan nezâretlere: 1836-1841 ───────────────────────────────
 { id:"teknik-divandan-nezaretlere-maliye-nezareti", baslik:"Divandan nezaretlere — Maliye Nezâreti'nin kuruluşu", tur:"teknik-bilimsel",
@@ -166,7 +169,8 @@ window.EKOKUMA_P75A = [
   kesinlik:"tartismali",
   olay:["1838-02-28|Maliye"],
   "ic_not": "ÇELİŞKİ: kart 'kalıcı geçiş 1841' (TDV defterdar) diyor; Ezici-Türker 2023 Maliye Nezareti'nin 1838'de kurulduğunu (kartla uyumlu) ama KALICI yeniden kuruluşun 1840'ta olduğunu yazar. Belleten 1988 ise 1836 bağlamında 'defterdarlıklar kaldırılarak hazineler yeni Umûr-ı Maliye Nezareti'ne bağlandı' diyerek farklı bir çerçeve verir (günü yok). 1838 eşiği iki kaynakta (TDV Cerîde + Ezici-Türker) uyumlu; 1840 mı 1841 mi sorusu için üçüncü bağımsız kaynak (Findley, Bureaucratic Reform; Shaw) bulunamadı: hakem sonucu çıkmadı, TDV 1841 kalır. 28 Şubat 1838 günü Ezici-Türker'de yok (yalnız yıl). Bu turda 11 Mart 1836 Hariciye/Dahiliye eşiği de Ezici-Türker'de (1836 yılı) teyitlendi. ÖNERİ: Çelişkiyi CELISKI-DEFTERI'ne yaz: 'kalıcı Maliye Nezareti: 1840 (Ezici-Türker 2023) / 1841 (TDV defterdar)'; kartta 'kalıcı geçiş 1840-1841' notu düşünülebilir, atlas olay günü değişmez. [k2: Erhan Ezici - Tansu Türker, Ankara HBV Üniv. İİBF Dergisi 25/1 (2023), s.95-120 (DergiPark 2830389): 'Hariciye ve Dahiliye 1836; 1838'de oluşturulan Maliye Nezareti kısa bir süre sonra Hazine-i Âmire Defterdarlığı ve Hazine-i Mukataat Defterdarlığı olarak bölünmüş, Nezaret 1840 yılında tekrar oluşturulmuştur'; Belleten 52/203 (1988) 'Tanzimat Döneminde Türkiye'de Yönetim (1839-1856)' (belleten.gov.tr/tam-metin/2035)]",
-  kaynak:"TDV: defterdar (Mübahat S. Kütükoğlu) · ceride-nezareti (Cevdet Küçük) · dahiliye-nezareti (Mehmet İpşirli) · hariciye-nezareti (Carter Vaughn Findley) · meclis-i-vukela (Ali Akyıldız) · sadrazam (Mehmet İpşirli)" },
+  kaynak:"TDV: defterdar (Mübahat S. Kütükoğlu) · ceride-nezareti (Cevdet Küçük) · dahiliye-nezareti (Mehmet İpşirli) · hariciye-nezareti (Carter Vaughn Findley) · meclis-i-vukela (Ali Akyıldız) · sadrazam (Mehmet İpşirli)",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): A. Nakiboğlu, Niğde Üniv. İİBF Dergisi 5/2 (2012) s.74-94 tam metin okundu: defterdarlık 1838'de Maliye Nezâreti'ne dönüştü, 28 Şubat günü anılıyor (metinde yıl 1847 basılmış, Rüsûmât Salnamesi 1330'a atıf; yazım hatası görünüyor), iki yıl sonra defterdarlığa dönüş, nezâret 1840'ta kuruldu, 1841 de geçiyor. FARK: kalıcı geçiş 1840 (Nakiboğlu, Ezici-Türker) / 1841 (TDV defterdar)." },
 
 // ── H-0028 · Meclis-i Vâlâ-yı Ahkâm-ı Adliyye ───────────────────────────────
 { id:"teknik-meclis-i-vala-yi-ahkam-i-adliyye", baslik:"Meclis-i Vâlâ — hem kanun yapan hem yargılayan meclis", tur:"teknik-bilimsel",
@@ -183,7 +187,8 @@ window.EKOKUMA_P75A = [
     +"TDV'ye göre üyelik “mansıp” şeklinde verilirdi ve bir dönem iltimasla üye tayini yüzünden üye sayısı kırka çıkmış, kargaşa yüzünden hazırlanan mazbatalar imzalanamaz olmuştur; ardından sayı on dörde indirilmiştir (1858). Yani bugünkü anlamda seçimle gelen bir meclis değil, atamayla kurulan bir kuruldu (sayfanın yorumlaması: TDV'nin ifadelerinden çıkarım).",
   kesinlik:"kesin",
   olay:["1838-03-24|Meclis-i"],
-  kaynak:"TDV: meclis-i-vala-yi-ahkam-i-adliyye (Ali Akyıldız) · sura-yi-devlet (Ali Akyıldız) · meclis-i-vukela (Ali Akyıldız) · ceride-nezareti (Cevdet Küçük)" },
+  kaynak:"TDV: meclis-i-vala-yi-ahkam-i-adliyye (Ali Akyıldız) · sura-yi-devlet (Ali Akyıldız) · meclis-i-vukela (Ali Akyıldız) · ceride-nezareti (Cevdet Küçük)",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Kekil, Bellek 7/2 (2025) 112-125 (tam metin) + Ceylan, Meclis-i Vâlâ-yı Ahkâm-ı Adliye'de Yargı (DergiPark, tam metin tarandı) — 24 Mart 1838 kuruluş, Hüsrev Paşa başkan, 26 Eylül 1854 Meclis-i Âli-i Tanzimat, 1861 birleşme, 1868 Şûrâ-yı Devlet + Dîvân-ı Ahkâm-ı Adliyye uyuşuyor. FARK: Hüsrev Paşa'nın yargılanma gerekçesi iki kaynakta rüşvet (kartta Tanzimat'a aykırılık); Kekil 1858'de 38 üye der (kart 14); Ceylan sanıklar arasında Akif, Nâfiz, Davud Paşa sayar (Tâhir, Hasib yok). 31 Mart 1838, 12 Ağustos 1839, 8 Mart 1840 ve 15 Temmuz 1861 günleri teyitsiz." },
 
 // ── H-0036 · Kâime — Osmanlı'nın ilk kâğıt parası ────────────────────────────
 { id:"teknik-kaime-kagit-para", baslik:"Kâime — ilk Osmanlı kâğıt parası", tur:"teknik-bilimsel",
@@ -222,7 +227,8 @@ window.EKOKUMA_P75A = [
     +"Şirketin imtiyazı Haliç'i kapsamıyordu; iki yaka arası Haliç'ten geçilirdi. TDV Haliç maddesine göre iki yakayı bağlayan ilk köprü 1836'da tamamlanan Hayrâtiye Köprüsü'ydü; 1453'te Fâtih'in kurduğu geçici fıçılı köprü uzun ömürlü olmamıştı, Leonardo da Vinci ve Michelangelo'nun köprü yapımı için çağrılması düşünülmüş ama sonuçlanmamıştı. Bu, köprülerden önce Haliç'in kayıkla geçildiği anlamına gelir (sayfanın yorumlaması: TDV bu geçişi kayıkçılık diye açıkça yazmıyor, ama sonraki köprülerin sandalcıları etkilediğini anlatıyor; bk. kart: Galata Köprüsü). 1836-1845 arasındaki ulaşımın ayrıntısı (kaç kayık, hangi iskele, ücret) okunan maddelerde `bulunamadı`.",
   kesinlik:"kesin",
   olay:["1851-01-01|Şirket-i Hayriyye"],
-  kaynak:"TDV: sirket-i-hayriyye (Ali Akyıldız) · bogazici (M. Tayyib Gökbilgin; Boğaziçi'nde Nakil Vasıtaları ve Mesireler bölümü) · halic (Semavi Eyice)" },
+  kaynak:"TDV: sirket-i-hayriyye (Ali Akyıldız) · bogazici (M. Tayyib Gökbilgin; Boğaziçi'nde Nakil Vasıtaları ve Mesireler bölümü) · halic (Semavi Eyice)",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): F. Şensoy, Şirket-i Hayriye: Osmanlı Boğaziçi Taşımacılık Şirketi, Muhasebe ve Finans Tarihi Araş. Dergisi Özel Sayı (Eylül 2018) tam metin okundu; 25 yıl imtiyaz, Haliç hariç, 45.000 lira/1500 hisse+500, 830 hisse (7 Aralık 1850), iltizam 3 Ocak 1852, çarklı vapur 1852, ilk idare meclisi 27 Haziran 1854, nizamname 31 Aralık 1872 uyuşuyor; ama Şensoy Akyıldız'a atıflı (bağımsız sayılmadı). FARK: Şensoy kuruluşu 1850 (irade 30 Eylül 1850) alıyor, TDV Boğaziçi 1851; perem/altı kürek ayrıntısı Şensoy'da yok." },
 
 // ── H-0043b · Galata Köprüsü ─────────────────────────────────────────────────
 { id:"teknik-galata-koprusu-ne-zaman-acildi", baslik:"Galata Köprüsü ne zaman açıldı? 1844 mü, 1845 mi?", tur:"mimari",
@@ -240,7 +246,8 @@ window.EKOKUMA_P75A = [
     +"TDV, köprü geldikten sonra bile “köprüyü yaya geçmek istemeyenlerin” bindiği Eminönü-Karaköy kayık seferlerinin yakın tarihlere kadar sürdüğünü, Haliç'te köprülerin, vapurların ve fabrikaların Haliç'in gezinti-sayfiye özelliğini ortadan kaldırdığını yazar. Sandalcıların Yahudi Köprüsü'nü yakması, kayıkçılıkla köprü arasındaki rekabetin somut ifadesidir.",
   kesinlik:"tartismali",
   olay:["1851-01-01|Şirket-i Hayriyye"],
-  kaynak:"TDV: halic (Semavi Eyice, bölüm: Haliç Köprüleri) · bezmialem-valide-sultan (M. Hüdai Şentürk; Galata Köprüsü başlığı) · galata-koprusu (bk. HALİÇ yönlendirmesi)" },
+  kaynak:"TDV: halic (Semavi Eyice, bölüm: Haliç Köprüleri) · bezmialem-valide-sultan (M. Hüdai Şentürk; Galata Köprüsü başlığı) · galata-koprusu (bk. HALİÇ yönlendirmesi)",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Y. Dora, Haliç Köprülerinin Resim Sanatında Var Olma Süreci, Sanat Tarihi Dergisi 31/1 (2022) s.155-207, köprü tarihi bölümü okundu: Hayratiye 1836, ahşap dubalı Cisr-i Cedid 1845'te açıldı, 18 yıl sonra 1863 ikinci köprü, dördüncü 1912; H.İ. Gül, Gaziantep Üniv. SBD 20/2 (2021) yalnız anahtar kelimeyle tarandı (ödemeli geçiş 1845). FARK: Dora üçüncü köprüyü 1875 başlayıp 1877 açılmış verir; açılış günü yok." },
 
 // ── H-0043c · Tünel ──────────────────────────────────────────────────────────
 { id:"teknik-tunel-karakoy-beyoglu-1875", baslik:"Tünel (1875) — Karaköy-Beyoğlu yeraltı demiryolu", tur:"mimari",
@@ -257,7 +264,8 @@ window.EKOKUMA_P75A = [
     +"Makale, 1869'u İstanbul toplu taşımacılığında dönüm noktası sayar: aynı yıl tren (Train), tramvay (Tram) ve Tünel (Tunnel) imtiyazları verildi. Sayfanın yorumlaması: Tünel'in yeni ulaşım araçlarından biri olarak birlikte anılması, Şirket-i Hayriyye'nin (1851) açtığı çizginin devamı sayılabilir.",
   kesinlik:"kesin",
   olay:["1851-01-01|Şirket-i Hayriyye"],
-  kaynak:"TDV: beyoglu-mezarligi (Necdet İşli) · galata (Semavi Eyice, İlber Ortaylı) · Eren Kayaoğlu, Adem Candaş, Y. Ziya Kocabal, C. Erdem İmrak (İTÜ Makine Mühendisliği Fakültesi), “Early Application of Underground Funicular ‘Tunnel’ in Istanbul” (transport.itu.edu.tr, 2014) · TDV'de TÜNEL maddesi: bulunamadı" },
+  kaynak:"TDV: beyoglu-mezarligi (Necdet İşli) · galata (Semavi Eyice, İlber Ortaylı) · Eren Kayaoğlu, Adem Candaş, Y. Ziya Kocabal, C. Erdem İmrak (İTÜ Makine Mühendisliği Fakültesi), “Early Application of Underground Funicular ‘Tunnel’ in Istanbul” (transport.itu.edu.tr, 2014) · TDV'de TÜNEL maddesi: bulunamadı",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Kara, İTÜ yüksek lisans tezi 2014 (Metro Han ve Cer Binası, s.13-16, bölüm 3 tam okundu; Gavand 1876'ya dayanır, İTÜ makalesine atıf yok) + kartın İTÜ makalesi — Gavand'ın 1867 ziyareti, günde 40.000 kişi, %24 eğim, 6 m genişlik, Şûrâ-yı Devlet görüşmesi ve 10 Haziran 1869 fermanı, 17 Ocak 1875 açılış, Gavand'ın törende olmaması uyuşuyor. 6 Kasım 1869 sözleşme, Dâvud Paşa, 42 yıl, %1,5, 550,80 m, 626 m, maliyet ve yolcu sayıları tek kaynaklı (teyitsiz). FARK: Kara inşaat başlangıcını 1 Eylül 1871 verir." },
 
 // ── H-0047 · Dış borç: klasik dönemde var mıydı ───────────────────────────────
 { id:"teknik-klasik-donemde-dis-borc-var-miydi", baslik:"Klasik dönemde dış borç var mıydı? İlk borç 1854", tur:"teknik-bilimsel",
@@ -277,6 +285,7 @@ window.EKOKUMA_P75A = [
     +"1854'ten 1874'e kadar on beş dış borç anlaşması imzalandı; anapara toplamı 238.773.272 lira olduğu hâlde tahvillerin düşük fiyata satılması ve komisyonlar yüzünden ele geçen 127.120.220 liradır. Bu borçların yalnız %7,8'i Rumeli demiryoluna harcandı; büyük kısmı bütçe açığını kapatmaya, iç ve dış borç taksitlerine ve değeri düşen kâğıt-bakır paraların toplanmasına gitti. Sarraf maddesi ekliyor: İstanbul'da banker aileleri (Baltazzi, Zarifi, Kamondo ve başkaları) Avrupa finans çevrelerinden düşük faizle ve uzun vadeli aldıkları paraları devlete kısa vadeli ve yüksek faizli avans olarak veriyordu. 6 Ekim 1875 kararnâmesiyle dış borç taksitinin yarısı ödenip yarısı için yeni tahvil verileceği ilân edildi; Nisan 1876'da ödemeler durdu. Alacaklıları temsil eden Düyûn-ı Umûmiyye İdaresi 1881 Muharrem Kararnâmesi'yle kuruldu. TDV, 1854'te başlayan dış borçlanmanın Cumhuriyet'in 1928 anlaşmasıyla devamı da hesaba katılınca tam yüz yıl sürdüğünü yazar.",
   kesinlik:"kesin",
   olay:["1854-08-24|dış borç"],
-  kaynak:"TDV: duyun-i-umumiyye (Cevdet Küçük, Tevfik Ertüzün) · esham (Mehmet Genç) · sarraflik (Ali Akyıldız, Nebi Bozkurt) · kaime (Ali Akyıldız)" },
+  kaynak:"TDV: duyun-i-umumiyye (Cevdet Küçük, Tevfik Ertüzün) · esham (Mehmet Genç) · sarraflik (Ali Akyıldız, Nebi Bozkurt) · kaime (Ali Akyıldız)",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): B.E. Yılmaz, Akdeniz İİBF Dergisi 4 (2002) s.186-198 (ilgili bölüm) ve A. Uğur-R. Karabulut, Muhasebe ve Finans Tarihi Araş. Dergisi 23 (2022) (ilgili bölüm): ilk dış borç 24 Ağustos 1854, %6, anapara 3,3 milyon; 1855 27 Haziran, anapara 5,5 milyon, ele geçen 5.644 bin, %4; Reşid Paşa'nın padişahça onaylanmayan sözleşmesi; 15 sözleşme 1854-74, ele geçen 127 milyon uyuşuyor. FARK: Yılmaz tazminatı 2.200.000 FRANK yazar (kart lira); 1850-51 yılı Yılmaz'da yok; 1854 ele geçen Uğur tablosunda 2.574 bin (kart 2.640 bin)." },
 
 ];
