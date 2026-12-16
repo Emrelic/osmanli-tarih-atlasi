@@ -54,7 +54,7 @@ window.EKOKUMA_DEVCIN01 = [
   kesinlik:"kesin",
   teyit:"teyitli",
   kaynak:"Peter C. Perdue, \"The First Opium War\", MIT Visualizing Cultures, 3. bölüm \"Hostilities\": https://visualizingcultures.mit.edu/opium_wars_01/ow1_essay03.html",
-  ic_not:"Kayıp sayıları kaynağın andığı 1847 raporundan; rapor görülmedi. 'Büyük bölümü' = kaynakta 'a large percentage'." },
+  ic_not:"Kayıp sayıları kaynağın andığı 1847 raporundan; rapor görülmedi. 'Büyük bölümü' = kaynakta 'a large percentage'. || 16.12 PAY5 ÇİFT TEYİT: çift teyit: k1 Perdue (MIT) + k2 Hall/Bernard (birincil tanıklık anlatısı): Chuanbi (Chuenpee) saldırısı 7 Ocak 1841; Nemesis tam yükte yalnız 6 fit su çeker (sığ nehirlere girebilir); Congreve roketi bir cunkayı havaya uçurdu; 32 librelik iki pivot top. 660 ton, Liverpool, 1840 Kasım'da katılış, 69 ölü/451 yaralı, hastane 5.329 yatış okunmadı (1847 raporu). İngiliz filosu 48 gemi/4.000 asker (Haziran 1840) k2'de okunmadı. [k2: Capt. W.H. Hall / W.D. Bernard, Narrative of the Voyages and Services of the Nemesis from 1840 to 1843, Londra 1844, Gutenberg 43669 (gutenberg.org/ebooks/43669): Chuenpee 7 Ocak 1841; \"mean load draught ... only six feet\"; Congreve roketiyle cunkanın havaya uçuşu]" },
 
 { id:"cin-nanking-1842-afyonsuz-antlasma", tur:"antlasma",
   baslik:"Nanking 1842: Afyon Savaşı'nı bitiren antlaşma afyon ticaretine ne dedi?",
@@ -68,7 +68,7 @@ window.EKOKUMA_DEVCIN01 = [
   kesinlik:"kesin",
   teyit:"teyitli",
   kaynak:"Peter C. Perdue, \"The First Opium War\", MIT Visualizing Cultures, 3. ve 4. bölümler: https://visualizingcultures.mit.edu/opium_wars_01/ow1_essay04.html",
-  ic_not:"Antlaşma metni okunmadı. Kaynak tazminat toplamını 20 milyon gümüş dolar verip afyon payını bir yerde 5, bir yerde 6 milyon yazıyor (iç tutarsızlık); bu yüzden kartta tutar yazılmadı. Antlaşma metninden teyit edilmeli." },
+  ic_not:"Antlaşma metni okunmadı. Kaynak tazminat toplamını 20 milyon gümüş dolar verip afyon payını bir yerde 5, bir yerde 6 milyon yazıyor (iç tutarsızlık); bu yüzden kartta tutar yazılmadı. Antlaşma metninden teyit edilmeli. || 16.12 PAY5 ÇİFT TEYİT: çift teyit: k1 Perdue (MIT) + k2 Mayers (antlaşma metni başlığı) ve Hall/Bernard 1844 (imza 29 Ağustos, HMS Cornwallis; imparatorun tam onayı 15 Eylül'de Nanking'e ulaştı): 29 Ağustos 1842. Hükümler (beş liman, Cohong, tarife, Hong Kong, tazminat tutarı) madde madde okunmadı; kartta tutar yazılmadığı için etkisiz. Mayers: Çin tarihi \"7. ayın 24. günü, Daoguang 22. yıl\". [k2: W.F. Mayers, Treaties between the Empire of China and Foreign Powers (1877; 1906 baskısı), archive.org cu31924023464278: \"Treaty of Peace, Friendship, and Commerce ... Signed ... at Nanking, 29th August 1842. Ratifications exchanged at Hongkong, 26th June 1843\"; Edward H. Bernard (Hall), Narrative of the Voyages and Services of the Nemesis (1844), Gutenberg 43669: \"on the 29th of August ... signature ... on board the Cornwallis\"]" },
 
 { id:"cin-zheng-he-amerika-1421", tur:"karsi-anlati",
   baslik:"Zheng He'nin filosu Amerika'yı Kolomb'dan önce mi keşfetti?",

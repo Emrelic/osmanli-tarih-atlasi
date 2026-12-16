@@ -245,6 +245,7 @@ window.EKOKUMA_DUNYA = [
   tartisma:"Okunan TDV kaynağı (Paris Antlaşması maddesi) savaşın asker/sivil kaybına dair toplam bir rakam vermiyor; Sinop'un kaybı somut sayılarla belgeli ama Sivastopol cephesinin bütünü için bu kartta bir toplam kayıp rakamı verilmedi (uydurulmadı).",
   kesinlik:"kesin",
   olay:["1853-10-04|Kırım","1853-11-30|Sinop","1856-03-30|Paris"],
+  "ic_not": "çift teyit: k1 TDV (sinop, paris-antlasmasi) + k2 Hertslet (Osmanlı'nın savaş ilanı Konstantiniyye 4 Ekim 1853; Rus ilanı 20 Ekim/1 Kasım 1853; Paris 30 Mart 1856) ve CMH XI (30 Kasım 1853 Sinop; kronoloji tablosu). Sivastopol ayrıntısı kartta zaten TDV'den doğrulanamamıştı; k2'de de okunmadı. İlk dış borç iddiası k2'de okunmadı. [k2: Edward Hertslet, The Map of Europe by Treaty, Londra 1875, c.II (archive.org mapeuropebytrea06hertgoog; 1853-56 ciltleri mapeuropebytrea04hertgoog/12hertgoog) (1853-56 ciltleri): No.234 Türk savaş ilanı 4 Ekim 1853; Paris 30 Mart 1856; The Cambridge Modern History, c.XI (Cambridge 1909), archive.org cambridgemodernh11actouoft: \"Sinope ... November 30\"]",
   kaynak:"TDV: sinop · paris-antlasmasi (ikisi de gövdesi okundu) — Sivastopol kuşatmasının ayrıntıları ve toplam kayıp rakamları TDV'den doğrulanamadı, akademik kaynak ayrıca aranmadı (bulunamadı).",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
@@ -263,6 +264,7 @@ window.EKOKUMA_DUNYA = [
   tartisma:"Bu kartta yalnız Ayastefanos'un ilk hükümleri anlatıldı; Berlin Antlaşması'nın Ayastefanos'u ne ölçüde değiştirdiği (Büyük Bulgaristan'ın küçültülmesi gibi) ayrıca doğrulanmadı, TDV'nin okunan gövdesi bu ayrıntıyı vermiyor.",
   kesinlik:"kesin",
   olay:["1877-04|93 Harbi","1878-01-31","1878-03-03|Ayastefanos"],
+  "ic_not": "çift teyit: k1 TDV (doksanuc-harbi) + k2 Greene (savaş ilanı 24 Nisan 1877; Plevna'nın düşüşü 10 Aralık 1877; 3 Mart 1878 San Stefano) ve Hertslet IV (Rus manifestosu No.493, 24 Nisan 1877; San Stefano 3 Mart 1878). 31 Ocak 1878 Edirne mütarekesi yalnız Hertslet içindekiler listesinde (Adrianople ateşkes konvansiyonu) görüldü, metni okunmadı. [k2: Francis V. Greene, The Russian Army and its Campaigns in Turkey in 1877-1878, New York 1879 (archive.org russianarmyitsca00greeuoft), \"On the 24th of April, 1877, the Emperor of Russia promulgated at Kishineff his manifesto\"; Plevna 10 Aralık; Edward Hertslet, The Map of Europe by Treaty, c.IV (1875-1891), Londra 1891 (archive.org mapofeuropebytre04hert), No.493 (Rus Manifestosu 24 Nisan 1877) ve No.518 (San Stefano 3 Mart 1878)]",
   kaynak:"TDV: doksanuc-harbi (gövde okundu)",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
