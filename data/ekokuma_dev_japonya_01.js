@@ -245,7 +245,7 @@ window.EKOKUMA_DEVJAPONYA01 = [
     "■ TARİHÇİ NE DİYOR\n" +
     "Dower bu süreci imparatorun \"yeniden icadı\" olarak anlatır. Kurum yeni değildir. Yeni olan, onun modern ulusçuluğun merkezine yerleştirilmesi ve gelenek ile yeniliğin aynı yüzde birleştirilmesidir.",
   kaynak:"John W. Dower, \"Throwing Off Asia\", MIT Visualizing Cultures, \"Civilization & Enlightenment\" ve \"Wealth & Power\" bölümleri — https://visualizingcultures.mit.edu/throwing_off_asia_01/toa_essay02.html ; https://visualizingcultures.mit.edu/throwing_off_asia_01/toa_essay03.html",
-  ic_not:"Tam metin okundu. Dower anayasa için 'adoption … in 1890' der (yürürlük); kronolojideki ilan günü 1889-02-11. Kartta yıl yazılmadı. Dower'ın 'sacred and inviolable' ve soy ifadeleri özetle verildi." },
+  ic_not:"Tam metin okundu. Dower anayasa için 'adoption … in 1890' der (yürürlük); kronolojideki ilan günü 1889-02-11. Kartta yıl yazılmadı. Dower'ın 'sacred and inviolable' ve soy ifadeleri özetle verildi. ÇİFT TEYİT (UMIT 16.12.2026, Anayasa'nın 11 Şubat 1889 ilanı, Madde 1 soy sürekliliği, Madde 3 kutsal ve dokunulmaz, seçimle gelen meclis): Dower, MIT Visualizing Cultures + Japonya Ulusal Diet Kütüphanesi Meiji Anayasası metni (ndl.go.jp/constitution/e/etc/c02.html). Dower'ın yorumu (imparatorun yeniden icadı), 1882 Asker Fermanı, Yasukuni, baskılardaki üniforma imgesi ve Alman danışmanların itirazı ikinci kaynakta teyit edilmedi." },
 
 // ── 13 · Savaş baskıları ───────────────────────────────────────────────────
 { id:"japonya-savas-baski-muhabirleri", tur:"savas-hikayesi",

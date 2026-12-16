@@ -86,7 +86,8 @@ window.EKOKUMA_P75A = [
     +"İlk dönem 16 Mart 1878'de 2119. sayıyla sona erdi (TDV bunu Rus savaşı ve toprak kayıplarıyla ilişkilendirir); ikinci dönem 26 Mart 1891'den 16 Mayıs 1892'ye sürdü; üçüncü dönem 28 Eylül 1908'den İstanbul hükümetinin sona erdiği 4 Kasım 1922'ye kadar 4608 sayı yayımladı. TDV gazetenin hedefine tamamen ulaşmakta yeterli bulunmadığını söyler; Cumhuriyet döneminde Cerîde-i Resmiyye / Resmî Gazete adıyla bir bakıma devamlılık gösterdi.",
   kesinlik:"kesin",
   olay:["1831-11-01|Takvîm"],
-  kaynak:"TDV: takvim-i-vekayi (Nesimi Yazıcı) · vakanuvis (Bekir Kütükoğlu) · dellal (Yusuf Halaçoğlu) · ulak (Yusuf Halaçoğlu) · kahvehane (Ahmet Yaşar)" },
+  kaynak:"TDV: takvim-i-vekayi (Nesimi Yazıcı) · vakanuvis (Bekir Kütükoğlu) · dellal (Yusuf Halaçoğlu) · ulak (Yusuf Halaçoğlu) · kahvehane (Ahmet Yaşar)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, Takvîm-i Vekāyi ilk sayısı 25 Cemâziyelevvel 1247 / 1 Kasım 1831): TDV takvim-i-vekayi (N. Yazıcı) + A. Tekin, Trakya Üniv. Sosyal Bilimler Dergisi 13/1 (2011) s.209-221 dipnot 5 (Takvim-i Vekayi nr.1 s.1) + Keskenler ve Keskenler (Atatürk Üniv.). Bir DergiPark editörlük yazısı (Takvim-i Vekayi'ye Armağan) 11 Kasım 1831 yazar; çoğunluk ve birincil dipnot 1 Kasım." },
 
 // ── H-0009 · Gazetecilik ve ilk Osmanlı gazeteleri ─────────────────────────
 { id:"teknik-gazetecilik-dogusu-ilk-osmanli-gazeteleri", baslik:"Gazetecilik nasıl doğdu? İlk Osmanlı gazeteleri", tur:"teknik-bilimsel",
