@@ -4418,7 +4418,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Kim Busik, Samguk sagi 卷04 (zh.wikisource.org/wiki/三國史記/卷04, okundu): «秋七月，修築明活城。百濟王明襛與加良，來攻管山城，軍主角干于德、伊飡耽知等，逆戰失利。新州軍主金武力，以州兵赴之，及交戰，裨將三年山郡高干原本-{「}-于-{」}-都刀，急擊殺百濟王。於是，諸軍乘勝，大克之，斬佐平四人，士卒二萬九千六百人，匹馬無反者。» · Kim Busik, Samguk sagi 卷26 (zh.wikisource.org/wiki/三國史記/卷26, okundu): «三十二年，秋七月，王欲襲新羅，親帥步騎五十，夜至狗川，新羅伏兵發與戰，為亂兵所害薨。諡曰聖。»",
   "gun": "Jinheung 15 / Seong 32, 7. ay (ay-güneş)",
   "kesinlik": "yil",
-  "ic_not": "Gün yok (7. ay): yıl. Samguk sagi iki yerde (Silla ve Baekje bon-gi) aynı olayı verir."
+  "ic_not": "Gün yok (7. ay): yıl. Samguk sagi iki yerde (Silla ve Baekje bon-gi) aynı olayı verir. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Samguk sagi (zh.wikisource) + Korea Akademisi encykorea Gwansanseong jeontu (No Jung-guk) ve Jinheung-wang (Jeon Deok-jae) maddeleri, 554 (encykorea Samguk sagi geleneğine dayanır, tam bağımsız değildir)."
  },
  { "kimlik":"m-001766", "odak_yer":["Çungcu"], 
   "t": "0557-01-01",
@@ -4439,7 +4439,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Kim Busik, Samguk sagi 卷04 (zh.wikisource.org/wiki/三國史記/卷04, okundu): «十八年，以國原爲小京。廢沙伐州，置甘文州，以沙飡起宗爲軍主。廢新州，置北漢山州。»",
   "gun": "Jinheung 18",
   "kesinlik": "yil",
-  "ic_not": "Gün yok: yıl."
+  "ic_not": "Gün yok: yıl. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Samguk sagi 卷04 (zh.wikisource) + Korea Akademisi encykorea Jungwongyeong (Han Jun-su), 557, Samguk sagi geleneğine bağlı (encykorea okundu)."
  },
  { "kimlik":"m-001785", "odak_yer":["Goryeong"], 
   "t": "0562-01-01",
@@ -4461,7 +4461,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Kim Busik, Samguk sagi 卷04 (zh.wikisource.org/wiki/三國史記/卷04, okundu): «九月，加耶叛，王命異斯夫討之，斯多含副之。斯多含領五千騎先馳，入栴檀門，立白旗，城中恐懼，不知所爲。異斯夫引兵臨之，一時盡降。» · Nihon Shoki 卷第十九 (zh.wikisource.org/wiki/日本書紀/卷第十九, okundu): «廿三年春正月。新羅打滅任那官家。» · Iryeon, Samguk yusa 卷第二 (zh.wikisource.org/wiki/三國遺事/卷第二, okundu): «保定二年壬午九月。新羅第二十四君真興王。興兵薄伐。»",
   "gun": "Jinheung 23 (562); SS 9. ay, NS 1. ay",
   "kesinlik": "yil",
-  "ic_not": "ÇELİŞKİ: Samguk sagi 9. ay, Nihon Shoki 1. ay (aynı yıl 562); gün/ay seçilmedi."
+  "ic_not": "ÇELİŞKİ: Samguk sagi 9. ay, Nihon Shoki 1. ay (aynı yıl 562); gün/ay seçilmedi. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Samguk sagi (zh.wikisource) + Korea Akademisi encykorea Jinheung-wang (Jeon Deok-jae), 562 (okundu; Samguk sagi geleneğine bağlı)."
  },
  { "kimlik":"m-002543", "odak_yer":["Xi'an"], 
   "t": "0735-01-01",
@@ -4483,7 +4483,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Kim Busik, Samguk sagi 卷08 (zh.wikisource.org/wiki/三國史記/卷08, okundu): «三十四年，春正月，熒惑犯月。遣金義忠入唐賀正。二月，副使金榮在唐身死，贈光祿少卿。義忠廻，勅賜浿江以南地。» · Kim Busik, Samguk sagi 卷08 (zh.wikisource.org/wiki/三國史記/卷08, okundu): «伏奉恩勅，賜浿江以南地境。»",
   "gun": "Seongdeok 34 (735)",
   "kesinlik": "yil",
-  "ic_not": "Gün yok: yıl. 'Paegang' kimliği tartışmalıdır (Taedong/Yesong); kaynak 浿江以南 der, nehir adı verilmez."
+  "ic_not": "Gün yok: yıl. 'Paegang' kimliği tartışmalıdır (Taedong/Yesong); kaynak 浿江以南 der, nehir adı verilmez. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Samguk sagi 卷08 (zh.wikisource) + Korea Akademisi encykorea Gim Chung-sin (Kim Hye-wan), 735 (okundu; Samguk sagi geleneğine bağlı)."
  },
  { "kimlik":"m-003617", "odak_yer":["Kaesong"], 
   "t": "0936-01-08",
@@ -4505,7 +4505,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Goryeosa (Jeong Inji vd.) 卷二 (zh.wikisource.org/wiki/高麗史/卷二, okundu): «十二月辛酉，群臣奏曰「天無二日，土無二王，一國二君，民何以堪？願聽羅王之請。」壬申，御天德殿，會百僚曰：「朕與新羅，歃血同盟，庶幾兩國永好，各保社稷。今羅王固請稱臣，卿等亦以爲可，朕心雖愧，衆意難違。」乃受羅王庭見之禮，群臣稱賀，聲動宮掖。於是，拜金傅爲政丞，位太子上，歲給祿千碩，創神鸞宮賜之。其從者並收錄，優賜田祿。除新羅國爲慶州，仍賜爲食邑。» · Goryeosa (Jeong Inji vd.) 卷五十七 (zh.wikisource.org/wiki/高麗史/卷五十七, okundu): «太祖十八年，敬順王金傅來降，國除爲慶州。»",
   "gun": "Taejo 18 (935) 12. ay 壬申",
   "kesinlik": "gun",
-  "ic_not": "Künye t = 0936-01-08 (KOJA_REF). Samguk sagi Silla'yı MÖ 57-MS 935 tek devlet olarak verir; Gyeongsun'un 935-11'deki Kaesong yolculuğu Goryeosa'da 11. ay 甲午/癸卯 günleridir.",
+  "ic_not": "Künye t = 0936-01-08 (KOJA_REF). Samguk sagi Silla'yı MÖ 57-MS 935 tek devlet olarak verir; Gyeongsun'un 935-11'deki Kaesong yolculuğu Goryeosa'da 11. ay 甲午/癸卯 günleridir. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Goryeosa 卷二 (zh.wikisource) + Korea Akademisi encykorea Gyeongsun-wang, teslim kararı 935 (Ay takvimi 12. ay = Gregoryen Ocak 936 olabilir) (okundu).",
   "ic_not_takvim": "Jülyen: 935 (Taejo 18) 12. ay 壬申 = 936-01-08; Jülyen; sexagenary gün işareti + ortalama yeniay hesabı (±1 gün), KOJA_RAPOR2.md ile aynı sonuç"
  },
  { "kimlik":"m-001526", "odak_yer":["Jolbon"], 
@@ -4528,7 +4528,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Kim Busik, Samguk sagi 卷18 (zh.wikisource.org/wiki/三國史記/卷18, okundu): «九月，王帥兵三萬，侵百濟，陷王所都漢城，殺其王扶餘慶，虜男女八千而歸。» · Goryeosa (Jeong Inji vd.) 卷五十六 (zh.wikisource.org/wiki/高麗史/卷五十六, okundu): «南京留守官楊州本高句麗北漢山郡，百濟近肖古王，取之。二十五年，自南漢山，徙都之。至蓋鹵王二十年，高句麗慈悲王，來圍漢城，蓋鹵出走，爲麗兵所害。»",
   "gun": "Jangsu 63 (475) 9. ay",
   "kesinlik": "yil",
-  "ic_not": "Pencere öncesi (475) ama pencere başının sahibini kanıtlar. Gün yok (9. ay): yıl."
+  "ic_not": "Pencere öncesi (475) ama pencere başının sahibini kanıtlar. Gün yok (9. ay): yıl. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Samguk sagi 卷18 (zh.wikisource) + Korea Akademisi encykorea Ungjin cheondo (Yang Gi-seok), 475 Eylül, 30.000 asker, 8.000 esir (okundu; Samguk sagi geleneğine bağlı)."
  },
  { "kimlik":"m-001863", "odak_yer":["Jolbon"], 
   "t": "0586-01-01",
