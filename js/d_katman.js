@@ -239,9 +239,18 @@ var _D_AILELER = [
   // BİTİR-1923-0078 (24 Eylül 2026) — sınır kolunun dört yeni ailesi
   "D_SINIRLAR_ARABISTAN", "D_SINIRLAR_GDASYA", "D_SINIRLAR_ICASYA", "D_SINIRLAR_UZAKDOGU"
 ];
+// 16.12.2026 — tarihli kesit dosyaları (D_SINIRLAR_1890 … _2000) index.html'de
+// yüklüydü ama elle yazılan listede olmadıkları için HİÇ çizilmiyordu. Liste artık
+// window'daki D_SINIRLAR* dizileriyle tamamlanır (eski aileler önce).
+function _dAileAdlari(temel) {
+  var ek = Object.keys(window).filter(function (ad) {
+    return /^D_SINIRLAR(_|$)/.test(ad) && temel.indexOf(ad) < 0 && Array.isArray(window[ad]);
+  }).sort();
+  return temel.concat(ek);
+}
 function _dKayitlariTopla() {
   var out = [];
-  _D_AILELER.forEach(function (ad) {
+  _dAileAdlari(_D_AILELER).forEach(function (ad) {
     var dizi = window[ad];
     if (Array.isArray(dizi)) out = out.concat(dizi);
   });
@@ -658,7 +667,7 @@ function _dYaslaAdaylari(gun) {
   // kazanır; ötekinin yaması yapılmaz (iki yama aynı şeridi zıt boyardı).
   // Taraf-çifti eşleşmesiyle BASTIRMA yapılmaz (bkz. _dAktifKayitlar notu).
   var grup = {};
-  _D_YASLA_AILELER.forEach(function (ad) {
+  _dAileAdlari(_D_YASLA_AILELER).forEach(function (ad) {
     var dizi = window[ad];
     if (!Array.isArray(dizi)) return;
     dizi.forEach(function (k) {
@@ -701,7 +710,7 @@ function _dHukukiDEkle(liste, gun) {
     hatlar[JSON.stringify(a.kayit.hat)] = 1;
   });
   var ek = [];
-  _D_YASLA_AILELER.forEach(function (ad) {
+  _dAileAdlari(_D_YASLA_AILELER).forEach(function (ad) {
     var dizi = window[ad];
     if (!Array.isArray(dizi)) return;
     dizi.forEach(function (k) {
