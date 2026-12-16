@@ -1317,7 +1317,7 @@ function* _dYaslaAdim(gun, isler, atlanan, imza, sonucAnahtari) {
         // Tirol'de Avusturya, Melilla'da Fas — yaslanmaz).
         var tekYanTasmasi = !(solYanlis > solDogru && sagYanlis > sagDogru) &&
           (solDogru >= 3 * solYanlis || sagDogru >= 3 * sagYanlis) &&
-          solDogru >= _D_YASLA_EN_AZ_KM2 && sagDogru >= _D_YASLA_EN_AZ_KM2;
+          solDogru >= (x.kayit.yasla_en_az_km2 || _D_YASLA_EN_AZ_KM2) && sagDogru >= (x.kayit.yasla_en_az_km2 || _D_YASLA_EN_AZ_KM2);  // mikro devlet: kayit kendi esigini verebilir (post-it #221)
         if (!(solDogru > solYanlis && sagDogru > sagYanlis) && !tekYanTasmasi) {
           throw { atla: "yön doğrulanamadı (sol gövde doğru/yanlış yanda " + Math.round(solDogru) + "/" +
                         Math.round(solYanlis) + " km², sağ " + Math.round(sagDogru) + "/" + Math.round(sagYanlis) + ")" };
