@@ -13,7 +13,7 @@ Sonuç sözlüğü: BULUNDU · KISMEN · BULUNAMADI (okundu, geçmiyor) · OKUNM
 
 ## B-HAVVA-1214-1 (Alman/Habsburg kartları) — KISMEN
 - TDV «Matbaa» (Kemal Beydilli): "Müteharrik basımın ilk olarak Almanya’da Mainz şehrinde Johann Gutenberg tarafından 1440 yılında gerçekleştirildiği kabul edilir. 1454-1455 yıllarında Mainz’de madenî harflerle baskı yapan matbaada basılan ilk kitaplara ait örnekler bugüne ulaşmıştır." Aralık 1454 takvimi (Türkenkalender) bu cümlelerde geçmiyor. Etkilenen: ekokuma_alman_habsburg_1214 matbaa kartı.
-- TDV «Avusturya»: Morgarten/1315 geçmiyor (süzgeç: Morgarten|1315|Rudolf|1278). HLS: OKUNMADI (sırada).
+- TDV «Avusturya»: Morgarten/1315 geçmiyor (süzgeç: Morgarten|1315|Rudolf|1278). HLS «Morgartenkrieg» (Josef Wiget, hls-dhs-dss.ch/de/articles/008726/): BULUNDU, muharebe 15 Kasım 1315 ("zog am Morgen des 15. November 1315 ... gegen Sattel").
 
 ## B7 (Burgaz, Seyûn, Beykoz)
 - Lüleburgaz — BULUNDU: TDV «Lüleburgaz» (Machiel Kiel): ilk Osmanlı kaynakları kalenin "759-761 (1358-1360)" arasında alındığında birleşir. Not: atlasta hangi "Burgaz" kastedildiği defterde yazmıyor.

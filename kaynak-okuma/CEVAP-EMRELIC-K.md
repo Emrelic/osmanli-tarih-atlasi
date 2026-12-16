@@ -26,4 +26,4 @@ Biçim: id · durum · alıntı · künye+URL · birinci kaynakla fark. Yalnız 
 - **K-22 (m-013045) · KISMEN** · yapım 1593; alınış yılında ayrılık. · "In 1593 the Portuguese began construction of Fort Jesus" · "Indian Ocean Trade", https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/indian-ocean-trade ; 1698: "Mazrui" (aynı site) ; 1699: HPIP "Fort Jesus", https://hpip.org/en/heritage/details/2029 · Fark: 13 Aralık 1698 günü açılan kaynaklarda görülmedi; 1592 okunmadı. Strandes, Boxer okunmadı.
 - **K-23 (m-016138) · KISMEN** · yıl 1877; Yâkub Bey Mayıs 1877 sonunda öldü. · "Yaʿqūb Beg died at the end of May 1877" · Iranica "Chinese Turkestan vi", https://www.iranicaonline.org/articles/chinese-turkestan-vi/ (Kâşgar maddesi: isyan 1865-1877) · Fark: Kâşgar'ın geri alınış günü (18 Aralık) bulunamadı; EB ile aynı düzeyde, yalnız ölüm ayı ek.
 
-Sayım: BULUNDU 11 (K-1,3,5,6,7,8,10,15,18,19,20) · KISMEN 7 (K-2,4,9,12,17,22,23) · ÇELİŞKİ 4 (K-11,13,16,21) · OKUNMADI 1 (K-14).
+Sayım: BULUNDU 12 (K-1,3,5,6,7,8,10,14,15,18,19,20) · KISMEN 7 (K-2,4,9,12,17,22,23) · ÇELİŞKİ 4 (K-11,13,16,21) · OKUNMADI 0.
