@@ -33,7 +33,7 @@ TDV URL kalıbı: https://islamansiklopedisi.org.tr/<slug> (Mac Chrome'da açıl
 ## Parça 6 (yetişmeyen / yeni tanık yok)
 
 - **H-36** · OKUNMADI (Belleten XLVI/181 açılmadı; TDV `bukres-antlasmasi` slug'ı arama sayfasına düştü, TDV `rusya` yalnız "(1806-1812)" savaşını anar, sebep vermez).
-- **H-39** · OKUNMADI (Atina 1913 ikinci anlatı için açılabilen akademik metin yok).
+- **H-39** · BULUNDU · "signed in the Hellenic capital as the Treaty of Athens on November 14, 1913"; savaş halini bitirdi, ilişkileri geri getirdi, Makedonya ve Epir'deki Müslümanların haklarını güvenceye aldı, ada sorununa dokunmadı — W. P. Kaldis, "Background for Conflict: Greece, Turkey, and the Aegean Islands, 1912-1914", Journal of Modern History 51/2 (1979) Supplement, D1132, JSTOR https://www.jstor.org/stable/1881125 · Fark: yok; kartın çerçevesiyle uyumlu.
 - **H-52** · KISMEN · "4 Ekim 1853’te Osmanlı Devleti’nin, 27 ve 28 Mart 1854’te İngiltere ve Fransa’nın Rusya’ya savaş ilânı"; Eylül 1854 çıkarma · TDV https://islamansiklopedisi.org.tr/paris-antlasmasi, https://islamansiklopedisi.org.tr/abdulmecid · Fark: yok; 12 Mart 1854 ittifak metni okunmadı. · TDV ikinci tur 16.12 (kartın kendi kaynağı; bağımsız ikinci tanık değil).
 - **H-54** · KISMEN · kapitülasyon yenilemeleri 17 Aralık 1521, 2 Ekim 1540; "İlk gerçek Osmanlı kapitülasyonu, 7 Cemâziyelevvel 977 (18 Ekim 1569) tarihli olanıdır" · TDV `imtiyazat` (İnalcık'ın maddesi; kartın zinciriyle bağımlı olabilir) · 1479, 1517, 1683 sonrası ayrıca denetlenmedi.
 - **H-61** · KISMEN · "10 Temmuz 1718'de gerçekleştirilen sekizinci toplantı ile görüşmeler sona erdi"; Çuka iade; gümrük "% 5'ten % 3'e" · TDV `pasarofca-antlasmasi` · 27 Temmuz ticaret antlaşması günü okunmadı.
