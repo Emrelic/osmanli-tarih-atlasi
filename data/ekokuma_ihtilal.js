@@ -93,7 +93,7 @@ window.EKOKUMA_IHTILAL = [
 // H-0003d · RUSYA — DÜŞMANDAN GEÇİCİ MÜTTEFİKE, SONRA YENİDEN DÜŞMANA
 // ══════════════════════════════════════════════════════════════════════════
 
-{ id:"ihtilal-rusya-etkisi", tur:"dis-yankilar",
+{ id:"ihtilal-rusya-etkisi", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, yil: 1789): TDV Rusya + Treccani Dizionario di Storia 'Caterina II'. Kapsam siniri: yalniz Katerina'nin Ihtilal'e tepkisi (yil duzeyi); Austerlitz/Tilsit/1812 gunleri ayri (CELISKI satiri).", tur:"dis-yankilar",
   baslik:"Rusya İhtilâl'e nasıl tepki verdi: Katerina'dan 1812'ye",
   olay:["1805-11-20","1807-07-07|Tilsit","1812-06-24"],
   kisa:"II. Katerina İhtilali bir tehdit olarak gördü; torunu I. Aleksandr ise önce Osmanlı ile aynı safta Fransa'ya karşı savaştı, sonra Napolyon'a iki kez yenildi, sonunda 1812'de kazanan taraf oldu.",
