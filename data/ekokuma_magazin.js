@@ -118,7 +118,7 @@ window.EKOKUMA_MAGAZIN = [
   "not": "Kaynaklar vurguda ayrışır: biri zehirlenme ihtimalini açık bırakır, öteki bunun Selim'e yüklenmesini başka kaynaklarla desteklenmiş saymaz. Kart taraf tutmaz.",
   "kesinlik": "tartismali",
   "kaynak": "TDV: bayezid-ii · selim-i",
-  "ic_not": "(PAKET-EK-B) Eski `not`: 'İki TDV maddesi vurguda ayrışır…' — ayrışan maddeler TDV bayezid-ii ve selim-i."
+  "ic_not": "(PAKET-EK-B) Eski `not`: 'İki TDV maddesi vurguda ayrışır…' — ayrışan maddeler TDV bayezid-ii ve selim-i. | çift teyit (MAC 16.12; Çorlu'da rahatsızlanma, 10 Haziran 1512 Abalar köyünde ölüm, zehirlenme tartışması ve Batı kaynaklarındaki söylenti): TDV bayezid-ii ve selim-i + Ahmet Önal, 'II. Bâyezid'in Ölümü Meselesi' (2019), https://dergipark.org.tr/en/download/article-file/3173235."
 },
 
 {
@@ -136,7 +136,7 @@ window.EKOKUMA_MAGAZIN = [
   "metin": "I. Selim 1520 yazında İstanbul'dan Edirne'ye doğru yola çıktı; TDV bu yolculuğun bozulan sağlığı ve şehirdeki veba salgınıyla ilgili olmasını kuvvetle muhtemel sayar. Sırtında çıkan büyük bir ur yüzünden Çorlu'dan öteye gidemedi, iki ay süren tedavi sonuç vermedi ve 21-22 Eylül 1520 gecesi öldü. Ansiklopedi urun 'muhtemelen veba yumrusu' olduğunu yazar; yani teşhis bir ihtimaldir, kesin değildir. Yakın adamı Hasan Can'ın oğlu Hoca Sâdeddin'e anlattığına göre padişah, Hasan Can'ın okuduğu Yâsîn suresini tekrarlarken son nefesini verdi.",
   "not": "Son anlara dair anlatı tek bir tanığa, Hasan Can'a dayanır ve oğlunun eseri aracılığıyla bize ulaşır.",
   "kesinlik": "tartismali",
-  "kaynak": "TDV: selim-i"
+  "kaynak": "TDV: selim-i", "ic_not": "kısmi teyit (MAC 16.12; 1520'de İstanbul'dan Edirne yolunda sırtta çıban/şirpençe, Çorlu civarı, yaklaşık iki ay, 22 Eylül 1520): TDV selim-i + Tüzün, 'Arşiv Belgeleri Işığında Osmanlı Devleti'nde Çıban', KSÜ Sosyal Bilimler Dergisi (2025), https://dergipark.org.tr/tr/download/article-file/3582072. Veba yumrusu ihtimali ve Yâsîn ayrıntısı ikinci kaynakta yok."
 },
 
 {
@@ -173,7 +173,7 @@ window.EKOKUMA_MAGAZIN = [
   "not": "İdamın kendisi kesindir; tartışmalı olan Hürrem'in payıdır. Kaynaklar idam gününü 5 ya da 6 Ekim 1553 olarak verir.",
   "kesinlik": "tartismali",
   "kaynak": "TDV: hurrem-sultan · mustafa-celebi · suleyman-i",
-  "ic_not": "(PAKET-EK-B) Gün ayrışması: TDV suleyman-i 5 Ekim, TDV mustafa-celebi 6 Ekim 1553 Cuma. ekokuma_hanedan.js liste-hanedan-ici-katl-1 '6 Ekim 1553' kullanır; kronoloji maddesi 1553-10-05."
+  "ic_not": "(PAKET-EK-B) Gün ayrışması: TDV suleyman-i 5 Ekim, TDV mustafa-celebi 6 Ekim 1553 Cuma. ekokuma_hanedan.js liste-hanedan-ici-katl-1 '6 Ekim 1553' kullanır; kronoloji maddesi 1553-10-05. | kısmi teyit (MAC 16.12; Nahçıvan seferi yolunda Ereğli ordugâhında idam, yaygın Hürrem-Rüstem anlatısı ve ona yöneltilen yapısal eleştiri): TDV mustafa-celebi + Zahit Atçıl, 'Why Did Süleyman the Magnificent Execute His Son Şehzade Mustafa in 1553?', Osmanlı Araştırmaları 48 (2016), s. 67-103, https://dergipark.org.tr/tr/download/article-file/752469 (idam günü 6 Ekim 1553)."
 },
 
 {
@@ -361,7 +361,7 @@ window.EKOKUMA_MAGAZIN = [
   "not": "Falaka ve fal ayrıntıları İngiliz elçisi Lello'nun raporuna dayanır. Bu olayın padişahın ömrünün sonunda iyice içine kapanmasına yol açtığı belirtilir.",
   "kesinlik": "rivayet",
   "kaynak": "TDV: mehmed-iii",
-  "ic_not": "(PAKET-EK-B) Eski `not`: 'Katlin kendi günü (7 Haziran 1603) için kronolojide madde bulunamadı; kart padişahın altı ay sonraki vefat maddesine bağlandı.' Eski `kaynak`: 'TDV: mehmed-iii (gövde okundu, HTTP 200) · 1603-06-07 kronoloji maddesi: bulunamadı'."
+  "ic_not": "(PAKET-EK-B) Eski `not`: 'Katlin kendi günü (7 Haziran 1603) için kronolojide madde bulunamadı; kart padişahın altı ay sonraki vefat maddesine bağlandı.' Eski `kaynak`: 'TDV: mehmed-iii (gövde okundu, HTTP 200) · 1603-06-07 kronoloji maddesi: bulunamadı'. | çift teyit (MAC 16.12; Lello'nun anlatısı, fal/vefk kâğıdı, 7 Haziran 1603 boğdurulma, annesi ve yaklaşık otuz adamın denize atılması): TDV mehmed-iii + İ. H. Uzunçarşılı, 'Üçüncü Mehmed'in Oğlu Şehzade Mahmud'un Ölümü', Belleten sy. 94 (1960), s. 263-268, https://dergipark.org.tr/tr/download/article-file/2999441. İki günlük falaka ayrıntısı ikinci kaynakta bulunamadı."
 },
 
 {
@@ -381,7 +381,7 @@ window.EKOKUMA_MAGAZIN = [
   "not": "Ani rahatsızlık ve fırtına ayrıntıları yalnız Venedik elçisi Contarini'nin raporuna dayanır. Bu padişahtan itibaren hanedanın en büyüğünün tahta geçmesi (ekberiyet) benimsendi ve öteki şehzadeler sarayda kafes arkasında tutulmaya başladı.",
   "kesinlik": "rivayet",
   "kaynak": "TDV: mustafa-i · ahmed-i",
-  "ic_not": "(PAKET-EK-B) Eski `not`: 'Osmanlı kaynaklarından bir karşılığı TDV'de bulunamadı.' Eski `kaynak` HTTP notları taşıyordu. TEKRAR: aynı Contarini rivayeti ekokuma_hanedan.js 'tartisma-ahmed1-kardes-katli-terki' GÖRÜŞ 1'de de geçer — tür farklı (magazin sahne / tartışma açıklama), bilinçli bırakıldı."
+  "ic_not": "(PAKET-EK-B) Eski `not`: 'Osmanlı kaynaklarından bir karşılığı TDV'de bulunamadı.' Eski `kaynak` HTTP notları taşıyordu. TEKRAR: aynı Contarini rivayeti ekokuma_hanedan.js 'tartisma-ahmed1-kardes-katli-terki' GÖRÜŞ 1'de de geçer — tür farklı (magazin sahne / tartışma açıklama), bilinçli bırakıldı. | çift teyit (MAC 16.12; Contarini 1612 raporu: iki kez öldürtme girişimi, ilkinde şiddetli karın ağrısı, ikincisinde fırtına): TDV mustafa-i + Günhan Börekçi, 'İnkırâzın Eşiğinde Bir Hanedan: III. Mehmed, I. Ahmed, I. Mustafa ve 17. Yüzyıl Osmanlı Siyasî Krizi', Dîvân c. 14 sy. 26 (2009/1), s. 45-96 (ilgili s. 61), https://dergipark.org.tr/tr/download/article-file/254564."
 },
 
 {
@@ -519,7 +519,7 @@ window.EKOKUMA_MAGAZIN = [
   "not": "Yıldız Mahkemesi kararı bir yargı hükmüdür, ama mesele günümüze kadar tartışılır; kart taraf tutmaz. Mahkûmlar cezalarını Tâif'te çekti.",
   "kesinlik": "tartismali",
   "kaynak": "TDV: abdulaziz",
-  "ic_not": "(PAKET-EK-B) Eski `not`tan taşındı: \"⚠️ Bağlı madde (olaylar_ek7, 1876-06-04) ölüm yerini 'Çırağan Sarayı' ve soruşturma sonucunu 'intihar' diye veriyor; TDV abdulaziz ölümün Fer'iye Sarayı'nda olduğunu ve 1881 soruşturmasının cinayet kanaatine vardığını yazıyor — madde koordinatörce sınanmalı.\" (hâlâ AÇIK — raporda)"
+  "ic_not": "(PAKET-EK-B) Eski `not`tan taşındı: \"⚠️ Bağlı madde (olaylar_ek7, 1876-06-04) ölüm yerini 'Çırağan Sarayı' ve soruşturma sonucunu 'intihar' diye veriyor; TDV abdulaziz ölümün Fer'iye Sarayı'nda olduğunu ve 1881 soruşturmasının cinayet kanaatine vardığını yazıyor — madde koordinatörce sınanmalı.\" (hâlâ AÇIK — raporda) | kısmi teyit (MAC 16.12; makasla bilek damarları, Hüseyin Avni Paşa'nın ayrıntılı muayeneye izin vermemesi, müphem hekim raporu, sonradan yargılama ve idam hükümleri): TDV abdulaziz + Elif Soylu, 'Sultan Abdülaziz'e Yapılan Darbe ve Şüpheli Ölümü', Telakki Sosyal Bilimler Dergisi c. 4 sy. 6 (2025), s. 11-14, https://dergipark.org.tr/tr/download/article-file/4144604. ÇELİŞKİ: Soylu ölüm gününü 5 Haziran verir, kart 4 Haziran."
 },
 
 {
