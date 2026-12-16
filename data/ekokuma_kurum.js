@@ -79,7 +79,8 @@ window.EKOKUMA_KURUM = [
   // ② kartın konusu Divan-ı Hümayun → Bâbıâli geçişi, ocağın kaldırılışı değil.
   // Kendi konusunun maddesine taşındı (OLAYLAR_EK14, 1451-06-01).
   olay:["1451-06-01|Divan-ı Hümayun"],
-  kaynak:"TDV: divan-i-humayun" },
+  kaynak:"TDV: divan-i-humayun",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Lybyer, Government of the Ottoman Empire in the Time of Suleiman (Harvard 1913) s.187-193 + Uzunçarşılı, Saray Teşkilâtı (TTK 1984; sefer ve Paşa kapısında ikindi divanı) ve İlmiye Teşkilâtı (kadı tâyini divan-ı hümâyun gününde arz) — Divan: sadrazam, kubbealtı vezirleri, kazaskerler (ilmiye yalnız kazaskerlerle temsil), defterdar, nişancı; yürütme ve en yüksek mahkeme; sadrazam öğleden sonra kendi divanını kurardı. TEYİTSİZ: 17. yy kayma, 18. yy törensel kabuk, II. Mahmud nezaretleri (tam metin okunamadı)." },
 
 // ── H-0051 · Narh defterleri ─────────────────────────────────────────────────
 { id:"teknik-narh-defterleri", baslik:"Narh defterleri — fiyatı kim belirlerdi?", tur:"teknik-bilimsel",
@@ -147,7 +148,7 @@ window.EKOKUMA_KURUM = [
   kesinlik:"kesin",
   olay:["1425-01-01|Molla Fenârî"],
   kaynak:"TDV: kadi · seyhulislam",
-  ic_not:"K6 MAC teyit turu 16.12 (H-172): DergiPark derleme makalesi, pdf s.2  | Sonuc: beratla atama çift teyit (Ortaylı'ya dayanır)." },
+  ic_not:"K6 MAC teyit turu 16.12 (H-172): DergiPark derleme makalesi, pdf s.2  | Sonuc: beratla atama çift teyit (Ortaylı'ya dayanır). | K6 çift teyit: Uzunçarşılı, Osmanlı Devletinin İlmiye Teşkilâtı (TTK, 3. bs. 1988; Kadılık bölümü s.83-118: kadı tâyini, berat, mülâzemet, ruznâmçe, şer'î mahkemeler) + Uzun, İhya 11/2 (2025) s.728-755 ve Erkul, Sinop SBD 7/1 (2023) s.732-751 (kadı şer'î ve örfî hukuku birlikte uygular; fetva) + Habib, Kadim (2024) (Molla Fenârî ilk şeyhülislâm, 828/1425). Nikâh-miras-yetim-vasi-vakıf, narh, zahire-asker tedariki, sicil/hüccet uyuşuyor. FARK: kale bakımı geçmedi, ordu ikmali yalnız zahire/amele/asker toplama olarak teyitli." },
 
 // ── H-0075 · İltizam sistemi ─────────────────────────────────────────────────
 { id:"teknik-iltizam-sistemi", baslik:"İltizam sistemi — vergiyi satışa çıkaran devlet", tur:"teknik-bilimsel",
@@ -183,7 +184,8 @@ window.EKOKUMA_KURUM = [
     +"Dördü de (Kırım hariç) aynı iskeleti paylaşır: yerli/seçilmiş yönetici + sabit ya da artan haraç + dış siyasette bağımlılık + (başlangıçta) garnizonsuzluk. Ayrışan eksen askerî yükümlülüktür (Kırım) ve zamanla merkezîleşme derecesidir (Eflak/Boğdan 18. yüzyılda Fenerli idareyle, Hicaz 19. yüzyılda doğrudan valilik ağırlığıyla merkeze yaklaştı).",
   kesinlik:"kesin",
   olay:["1373-01-01|Eflak tâbiiyeti","1455-01-01|Boğdan tâbiiyeti","1541-01-01|Erdel voyvodalığı","1475-01-01|Kırım himayesi","1840-01-01|Hicaz"],
-  kaynak:"TDV: eflak · bogdan · erdel · kirim · hicaz" },
+  kaynak:"TDV: eflak · bogdan · erdel · kirim · hicaz",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Xénopol, Histoire des Roumains (Paris 1896; Boğdan: Petru Aron yıllık 2000 düka haraç, Rareş 3000 den 12000 düka) + Szilágyi, A magyar nemzet története (1895; 25 Mayıs 1541 sultanın Erdel'i János Zsigmond'a vermesi, Erdel yıllık 10.000 altın, 1554 tablosu: Erdel 10.000, Eflak-Boğdan 20.000) + Smirnov, Krymskoe khanstvo (1887; Mengli Giray 1475 Osmanlı vasalı, Kefe vb. doğrudan Osmanlı, han yardımcı ordu). FARK: Petru Aron 1456 (kart 1455); Mircea antlaşması Xénopol'de 1391 (kart 1417); Vlaicu 1373, Segedin, Hicaz ve Bethlen 1613 okunmadı." },
 
 // ── H-0086 · Eflak-Boğdan-Erdel'in iç/dış hakları ───────────────────────────
 { id:"teknik-eflak-bogdan-erdel-haklari", baslik:"Eflak, Boğdan ve Erdel'in hakları ve yükümlülükleri", tur:"teknik-bilimsel",
@@ -219,7 +221,7 @@ window.EKOKUMA_KURUM = [
   kesinlik:"kesin",
   olay:[],
   kaynak:"TDV: naima · nesri · cevdet-pasa",
-  ic_not:"K6 MAC teyit turu 16.12 (H-175): E. Rossi, «Gevdet Pascià, Aḥmed», Treccani Enciclopedia Italiana  | Sonuc: 1895 ve vakanüvislik teyitli; Naîmâ ve Neşrî tarihleri bakılmadı." },
+  ic_not:"K6 MAC teyit turu 16.12 (H-175): E. Rossi, «Gevdet Pascià, Aḥmed», Treccani Enciclopedia Italiana  | Sonuc: 1895 ve vakanüvislik teyitli; Naîmâ ve Neşrî tarihleri bakılmadı. | K6 kısmî teyit (çift teyit DEĞİL): Babinger, Osmanlı Tarih Yazarları ve Eserleri (Türkçe çev. 1992; Geschichtsschreiber 1927) no.177 Hüseyn Vecihî var, Naîmâ (ö. 1128/1716 Patras; eser 1000/1591-1070/1659), Neşrî (ö. muhtemelen 926/1520), + Yıldıran, Ahmed Cevdet Paşa (Marmara YL tezi 1994; 1823-1895, klasik ve modern tenkit sentezi). FARK: Neşrî derleme sayılır (Wittek), eser 1485'e kadar; Naîmâ vakanüvisliğe 1121/1709'da atanmış, ilk resmî vakanüvis Abdurrahman Abdi Paşa diye anılır." },
 
 { id:"kimdir-nesri", tur:"kimdir",
   ad:"Neşrî kimdi? — Türkçe yazan ilk 'eleştirel' Osmanlı tarihçisi",
@@ -295,6 +297,6 @@ window.EKOKUMA_KURUM = [
   kesinlik:"kesin",
   olay:["1554-01-01|Fas şehri","1578-08-04|Vâdiülmehâzin"],
   kaynak:"TDV: fas",
-  ic_not:"K6 MAC teyit turu 16.12 (H-171): İsmail Ceran, «Vâdilmehâzin Savaşı (4 Ağustos 1578)», Belleten, pdf s.1  | Sonuc: 1578 (4 Ağustos) teyitli; kartın 1631 ve 1830 iddiaları bakılmadı." }
+  ic_not:"K6 MAC teyit turu 16.12 (H-171): İsmail Ceran, «Vâdilmehâzin Savaşı (4 Ağustos 1578)», Belleten, pdf s.1  | Sonuc: 1578 (4 Ağustos) teyitli; kartın 1631 ve 1830 iddiaları bakılmadı. | K6 kısmî teyit (çift teyit DEĞİL): Cour, L'établissement des dynasties des chérifs au Maroc (Paris 1904; İng. çev. B. A. Smith 2021, archive.org tam metin) böl. 5-6 + Lévi-Provençal, Les historiens des Chorfa (Paris 1922) s.130-135 — Salih Reis 1554 başında (Safer 961) Fas'a girdi, Vâdiülmehâzin 4 Ağustos 1578 ve Osmanlı destekli Abdülmelik (1576 seferi) uyuşuyor; kalıcı hâkimiyet kurulmadı. FARK: dokuz ay Osmanlı elinde kalış değil, Osmanlı destekli Ebû Hassûn'un saltanatıdır (6 Ocak-23 Eylül 1554); Türkler daha erken ayrıldı." }
 
 ];

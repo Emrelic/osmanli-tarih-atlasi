@@ -44,6 +44,7 @@ window.EKOKUMA_SH104 = [
   kesinlik:"kesin",
   zincir:[],
   olay:["1453-05-29","1478-01-01|Topkapı","1478-09-01"],  // PAKET-A2 13 Eyl: 1478-01-01'de 'Mengli Giray üçüncü kez tahta çıktı' maddesi de vardı
-  kaynak:"TDV: topkapi-sarayi" }
+  kaynak:"TDV: topkapi-sarayi",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Uzunçarşılı, Osmanlı Devletinin Saray Teşkilâtı (TTK 1984) Yeni Saray bölümü: Sarây-ı Cedîd-i Âmire, inşa 870/1465 den sonra başlayıp 883/1478'de bitti, Bâb-ı Hümâyun kitabesi 883 Ramazan, Topkapı adı sonradan, Bâb-ı Hümâyun-Orta Kapı-Bâbüssaâde dizisi, Enderun ve Harem. Aynı olgular kartın TDV kaynağıyla örtüşür, fakat TDV okunamadı ve ikinci bağımsız kaynak yok. FARK: kitabe Ramazan 883 (Kasım-Aralık 1478), kartın 1478-09-01 günü kaynaksız." }
 
 ];
