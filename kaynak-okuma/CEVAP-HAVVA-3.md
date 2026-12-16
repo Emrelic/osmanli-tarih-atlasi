@@ -67,6 +67,13 @@ Not: TDV, dördüncü ardışık JS isteğinden sonra güvenlik doğrulaması (b
 
 Not: Bu noktada DergiPark "429 Too Many Requests" verdi; site bırakıldı.
 
+## Parça 7
+
+- **H-158** · KISMEN (1393 ve 1459 BULUNDU) · "La conquista ottomana del 1393" (Tırnova patrikliği); Sırp despotluğu "annullarsi nel 1459" — Treccani, Enciclopedia Italiana "Bulgaria" https://www.treccani.it/enciclopedia/bulgaria_(Enciclopedia-Italiana)/ ve "Serbia" https://www.treccani.it/enciclopedia/serbia_(Enciclopedia-Italiana)/ · Fark: yok; Bosna 1463 ve iaşe cümlesi okunmadı.
+- **H-151** · BULUNAMADI · Açık makale (Acta Hispanica, Szeged) yalnız 1545 keşfini ve Porco'nun önceliğini anar https://ojs.bibl.u-szeged.hu/index.php/acthist/article/download/9871/9763/10227 · Fark: Guallpa ifadesi ve 1538 sessizliği için ikinci metin yok; Platt-Quisbert PDF'i (Dialnet) açılmadı.
+- **H-153** · BULUNAMADI · J. Nordin'in iki açık metni (Lund deposu) tüzüğün 2 Aralık 1766'da kral imzasıyla yürürlüğe girdiğini verir; hakaret yasağı ve altı nüsha cümlesi süzülmedi https://lup.lub.lu.se/search/files/239239230/Tryckfrihet_Svenska_begreppshistorier.pdf · Fark: yazar aynı, bağımsız teyit yok.
+- **H-165** · BULUNAMADI · Bağımsız metin yok: KÜRE maddesi TDV ile aynı çizgide, sayılmadı · Fark: yok.
+
 ## Okunmayanlar (bu turda denenmedi ya da sonuç alınmadı)
 
 Gerekçe: TDV bot denetimi (geçilmedi) veya açık tam metin aranmadı; hiçbiri "yok" demek değildir.
@@ -83,12 +90,8 @@ Gerekçe: TDV bot denetimi (geçilmedi) veya açık tam metin aranmadı; hiçbir
 - **H-145** · OKUNMADI
 - **H-147** · OKUNMADI
 - **H-149** · OKUNMADI
-- **H-151** · OKUNMADI
-- **H-153** · OKUNMADI
 - **H-154** · OKUNMADI
-- **H-158** · OKUNMADI
 - **H-159** · OKUNMADI
-- **H-165** · OKUNMADI
 - **H-167** · OKUNMADI
 - **H-168** · OKUNMADI
 - **H-169** · OKUNMADI
