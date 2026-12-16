@@ -1,0 +1,13 @@
+id	dosya	tur	baslik
+kimdir-kuyucu-murad-pasa	data/ekokuma_celali.js	kimdir	
+menkibe-kuyucu-lakabi	data/ekokuma_celali.js	menkibeler	'Kuyucu' lakabı nereden geliyor?
+sebep-sonuc-celali-isyanlari	data/ekokuma_celali.js	sebep-sonuc	
+tartisma-celali-sebepleri	data/ekokuma_celali.js	tartisma	Celâlîleri ne doğurdu? — tek bir sebep yok, sekiz açıklama var
+tartisma-isyanciya-makam	data/ekokuma_celali.js	tartisma	İsyanı makamla yatıştırmak — Osmanlı âsilere niçin paşalık verdi?
+deniz-ebukir-merak	data/ekokuma_deniz.js	magazin	İskenderiye'den duyulan patlama ve 'Nil Baronu'
+deniz-ebukir-osmanli-ittifak	data/ekokuma_deniz.js	sebep-sonuc	
+deniz-trafalgar-1805	data/ekokuma_deniz.js	sebep-sonuc	
+venedik-antlasma-milano-1299	data/ekokuma_dev_venedik_05.js	antlasma	Milano 1299: Büyük yenilgiden sonra nasıl bir barış yapıldı?
+venedik-antlasma-sur-warmund-1124	data/ekokuma_dev_venedik_05.js	antlasma	Sûr 1124: Venedik donanmasının fiyatı şehrin üçte biri
+venedik-karsi-knin-1688-atlagic	data/ekokuma_dev_venedik_05.js	karsi-anlati	Knin 1688: Son Osmanlı savunucusu kaleyi bile bile mi teslim etti?
+venedik-kimdir-sabellico-friuli-1477	data/ekokuma_dev_venedik_05.js	kimdir	1477'de Friuli yanarken bir Latince hocası neye tanık oldu?

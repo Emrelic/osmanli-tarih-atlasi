@@ -1,6 +1,9 @@
 /* ÇEVİRİ es · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("es","olay",{
+"OLAYLAR_ORTACAG_IBERYA_MAGRIB:0810-01-01:1":{"b": ["Alfonso II traslada la capital de Cangas a Oviedo (hacia 810).", "6eccb0ae"], "d": ["Alfonso II traslada la capital de Cangas a Oviedo (hacia 810).", "6eccb0ae"]},
+"OLAYLAR_ORTACAG_IBERYA_MAGRIB:0812-01-01:0":{"b": ["Ibrahim b. Aglab muere sin haber podido someter al jefe ibadí Abd al-Wahhab, que sitiaba Trípoli; su hijo Abd Allah se convierte en emir.", "192bb140"], "d": ["Ibrahim b. Aglab muere sin haber podido someter al jefe ibadí Abd al-Wahhab, que sitiaba Trípoli; su hijo Abd Allah se convierte en emir.", "192bb140"]},
+"OLAYLAR_ORTACAG_IBERYA_MAGRIB:0817-01-01:0":{"b": ["Ziyadat Allah I b. Ibrahim se convierte en emir (817-838).", "382757e1"], "d": ["Ziyadat Allah I b. Ibrahim se convierte en emir (817-838).", "382757e1"]},
 "OLAYLAR_ORTACAG_IBERYA_MAGRIB:0827-06-14:0":{"b": ["Asad b. al-Furat y la flota de Eufemio derrotan al ejército bizantino en Mazara; comienza la conquista de Sicilia.", "ba5512a1"], "d": ["Asad b. al-Furat y la flota de Eufemio derrotan al ejército bizantino en Mazara; comienza la conquista de Sicilia.", "ba5512a1"]},
 "OLAYLAR_ORTACAG_IBERYA_MAGRIB:0828-03-22:0":{"b": ["Muhammad b. Idris II sube al trono y reparte el país entre sus hermanos (213, 828).", "8707e90f"], "d": ["Muhammad b. Idris II sube al trono y reparte el país entre sus hermanos (213, 828).", "8707e90f"]},
 "OLAYLAR_ORTACAG_IBERYA_MAGRIB:0836-01-01:0":{"b": ["Muere Muhammad; Ali I b. Muhammad, de nueve años, sube al trono (221, 836).", "0554831c"], "d": ["Muere Muhammad; Ali I b. Muhammad, de nueve años, sube al trono (221, 836).", "0554831c"]},
