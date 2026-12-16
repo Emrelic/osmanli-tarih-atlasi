@@ -183,7 +183,8 @@ window.EKOKUMA_ANTLASMA2 = [
   // ilanı maddesini TDV yas-antlasmasi'na göre 16 Ağustos'a çekti (0035/H-0090); bu bağ SESSİZCE koptu
   // ve yalnız ARAC-A2-BAG-0913.js --hepsi yakaladı ("o gün evrende madde YOK"). sebep.t zaten 16'ydı.
   olay: ["1783-04-19", "1787-08-16", "1792-01-10", "1792-06-01"],
-  kaynak: "TDV: yas-antlasmasi"
+  kaynak: "TDV: yas-antlasmasi",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi: antlaşma günü ve Turla sınırı): TDV Yaş Antlaşması + Zülfiye Koçak, 1787-1792 Osmanlı Rus Savaşında Değişen Dengeler ve Yaş Antlaşması, Tarih İncelemeleri Dergisi 32/2, 2017, s. 459-490 (10 Ocak 1792 imza; Turla sınır). Maçin 9 Temmuz 1791 ve ordu boykotu bu kaynakta teyit edilmedi."
 },
 
 // ── 1812 BÜKREŞ ─────────────────────────────────────────────────────────────
