@@ -57,19 +57,24 @@ Not: TDV, dördüncü ardışık JS isteğinden sonra güvenlik doğrulaması (b
 - **H-119** · OKUNMADI · Nedîm'in ölümü için bağımsız metin bulunamadı. Not: Patrona başlangıcı 28 Eylül 1730 (bk. H-164); kart 25 Eylül esaslıysa ölüm anlatısı gözden geçirilmeli.
 - **H-183, H-187** · OKUNMADI · arama yapıldı/metin açılmadı; 1914, 1924, 1908, 1879/1884 günleri doğrulanmadı.
 
+## Parça 6
+
+- **H-117** · KISMEN · Kınalızâde, Tûsî ve Devvânî'nin ifadelerini tercümeyle yetinmeyip özgün görüş kattığını kendisi söyler — DergiPark 471934 (s.4) https://dergipark.org.tr/tr/download/article-file/471934 · Fark: kartın "çeviri ya da derleme değil" sözü fazla kesin; aynı metin Ahlâk-ı Nâsırî/Celâlî'ye yaslanışı da gösterir. "Yetmişten fazla nüsha" bulunamadı.
+- **H-118** · BULUNDU (yerlileşme) · "mahallîleşme", "Nedîm ile zirveye taşınır" — H. Ezilmez, "Nedîm'in Şiirinde Mahallîleşme" (2019, s.272-294) https://dergipark.org.tr/tr/download/article-file/1518350 · Fark: yok; Damad İbrahim Paşa çevresi ve 1718 başlangıcı bu cümlelerde sınanmadı.
+- **H-121** · KISMEN · Theodosius kara surları Marmara kıyısından Blahernai'ye 5600 m'den uzun; hendek 15-20 m geniş, 5-7 m derin — Treccani, Enciclopedia dell'Arte Medievale "Costantinopoli" https://www.treccani.it/enciclopedia/costantinopoli_(Enciclopedia-dell'-Arte-Medievale)/ · Fark: toplam 22 km, Haliç 5,5 / Marmara 8 km bu metinde süzülmedi.
+- **H-123** · KISMEN (Gouges BULUNDU) · md.1 "Woman is born free and remains equal to man in rights"; md.10 idam sehpasına çıkma hakkı varsa kürsüye de — Liberty, Equality, Fraternity (CHNM/GMU), belge 477 https://www.revolution.chnm.org/d/477/ · Fark: yok; 1804 Medeni Kanun md.213/217 metni okunmadı.
+- **H-134** · KISMEN / ÇELİŞKİ · Evi basılınca "kaçarak bir odada hasırın altına saklanmıştır"; iki sandık altın-mücevher, elliden fazla samur kürk; paralara Cinci akçesi — N. Sağlam, TİAD 5/2 (2021) https://dergipark.org.tr/tr/download/article-file/2055764 (PDF s.10-11) · Fark: kartın "damdan komşunun evine atladı" ayrıntısı bu metinde yok.
+
+Not: Bu noktada DergiPark "429 Too Many Requests" verdi; site bırakıldı.
+
 ## Okunmayanlar (bu turda denenmedi ya da sonuç alınmadı)
 
 Gerekçe: TDV bot denetimi (geçilmedi) veya açık tam metin aranmadı; hiçbiri "yok" demek değildir.
 
-- **H-117** · OKUNMADI
-- **H-118** · OKUNMADI
-- **H-121** · OKUNMADI
-- **H-123** · OKUNMADI
 - **H-124** · OKUNMADI
 - **H-125** · OKUNMADI
 - **H-126** · OKUNMADI
 - **H-127** · OKUNMADI
-- **H-134** · OKUNMADI (TDV Cinci Hoca: bot denetimi)
 - **H-138** · OKUNMADI (TDV: bot denetimi)
 - **H-140** · OKUNMADI
 - **H-141** · OKUNMADI
