@@ -66,7 +66,7 @@ window.EKOKUMA_IKTISAT = [
   olay:["1432-06-01|Tımar sisteminin","1858-06-06|Arazi Kanunnâmesi"],
   kaynak:"TDV: osmanlilar §E İktisadî ve Ticarî Yapı (Mehmet Genç; Barkan'a atıfla) · TDV: avrupa §III Tarih (Kemal Beydilli)",
   zincir:["timar-avrupa-feodalizm-farki"],
-  ic_not:"kesinlik 'tartismali': serflik benzetmesi literatürde tartışılan bir konudur; kart Genç-Barkan görüşünü aktarır, karşı görüşü okumadım (yazılmadı). 1858 Arazi Kanunnâmesi bağı Genç'in 'toprak üzerindeki kontrol hariç' cümlesine dayanır; kanunnâmenin içeriği bu kartta anlatılmadı (TDV arazi-kanunnamesi okunmadı).",
+  ic_not:"kesinlik 'tartismali': serflik benzetmesi literatürde tartışılan bir konudur; kart Genç-Barkan görüşünü aktarır, karşı görüşü okumadım (yazılmadı). 1858 Arazi Kanunnâmesi bağı Genç'in 'toprak üzerindeki kontrol hariç' cümlesine dayanır; kanunnâmenin içeriği bu kartta anlatılmadı (TDV arazi-kanunnamesi okunmadı). | K6 kısmî teyit (çift teyit DEĞİL): Öztakın, Atatürk Üniv. KKEF Dergisi (2007) Osmanlı Reayası ile Avrupa Serfinin Karşılaştırılması (DergiPark ataunikkefd/37242, tam metin): köylünün dirlik sahibinin serfi olmadığı, tapuyla toprak verildiği, toprağı bırakanın çiftbozan resmi ödediği, sipahi-reaya ilişkisinin senyör-serf ilişkisine benzetilemeyeceği yazılır (Barkan, Beldiceanu atfıyla); FARK: 60-150 dönüm, üç yıl kuralı ve 7-10 kat okunmadı; Barkan ortak dayanak",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 { id:"iktisat-esnaf-burjuvazi-neden-yok",
@@ -112,7 +112,7 @@ window.EKOKUMA_IKTISAT = [
   kesinlik:"kesin",
   olay:["1789-07-14|Bastille"],
   kaynak:"TDV: avrupa §III Tarih (Kemal Beydilli)",
-  ic_not:"Viyana sonrası milliyetçilik-hürriyetçilik cümlesi Beydilli'nin 'Viyana Sistemi ve İhtilâller' paragrafından. Kronolojide Aydınlanmaya özgü madde yok; kart 1789 Bastille maddesine bağlandı. Aydınlanmanın Osmanlı aydınlarına (Yeni Osmanlılar vb.) etkisi bu kartta anlatılmadı — ayrı kart adayı.",
+  ic_not:"Viyana sonrası milliyetçilik-hürriyetçilik cümlesi Beydilli'nin 'Viyana Sistemi ve İhtilâller' paragrafından. Kronolojide Aydınlanmaya özgü madde yok; kart 1789 Bastille maddesine bağlandı. Aydınlanmanın Osmanlı aydınlarına (Yeni Osmanlılar vb.) etkisi bu kartta anlatılmadı — ayrı kart adayı. | K6 kısmî teyit (çift teyit DEĞİL): Türkiyat Mecmuası 30/2 (2020) s.411-440, Ayvalık Akademisi ve Batı Anadolu'da Yunan Ulusçuluğunun Kökenleri (DergiPark iuturkiyat/716139, tam metin): Aydınlanmanın Osmanlı'da önce Rum cemaatine eğitim ve ticaretle ulaştığı, öteki Ortodoks Balkan toplumlarından önce etkilediği ve Rum ulusçuluğunu beslediği yazılır; FARK: Beydilli'nin genel Aydınlanma tarifi bu metinde sınanmadı",
   gorsel:null, gorsel_kaynak:"aranmadı" }
 
 ];

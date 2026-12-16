@@ -81,7 +81,8 @@ window.EKOKUMA_EDEBIYAT = [
     alinti:{ metin:"Çölde buluşan Leylâ'nın Mecnûn'a sözü: \"Ger ben ben isem nesin sen ey yâr / V'er sen sen isen neyim men-i zâr\" — TDV'nin Leylâ vü Mecnûn maddesinin aktardığı beyit", kaynak:"TDV: leyla-vu-mecnun" },
     gorsel:null, gorsel_kaynak:"bulunamadı — dönemsel portre yok, görsel taraması yapılmadı",
     kesinlik:"kesin", olay:["1535-01-01|Leylâ"],  // PAKET-A2 13 Eyl: 1535-01-01'de Tigre ve Çitor maddeleri de vardı
-    kaynak:"TDV İslâm Ansiklopedisi, \"Fuzûlî\" (Abdülkadir Karahan, 1996) — https://islamansiklopedisi.org.tr/fuzuli" },
+    kaynak:"TDV İslâm Ansiklopedisi, \"Fuzûlî\" (Abdülkadir Karahan, 1996) — https://islamansiklopedisi.org.tr/fuzuli",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Eren, M. (2022), Korkut Ata Türkiyat Araştırmaları Dergisi 9, s. 554-567 (DergiPark tam metin, giriş bölümü): eser 1535te bitirilip Bağdat Beylerbeyi Veys Paşaya sunuldu (3098 beyit). Yıl uyuşuyor; «İstanbullu şairlerin isteği» ayrıntısını Eren vermiyor (okunan bölümde yok). Dergipark 2121932 (Çukurova SBE Dergisi 30/3, 2021, Derdiyok, Kânûnî methiyesi) bu ayrıntıyı vermedi." },
 
   { id:"nedim-lale-devri", tur:"edebiyat",
     baslik:"Nedîm'in Lâle Devri şiirinin öncüsü olarak öne çıkması",
@@ -94,7 +95,7 @@ window.EKOKUMA_EDEBIYAT = [
     gorsel:null, gorsel_kaynak:"bulunamadı — dönemsel portre yok, görsel taraması yapılmadı",
     kesinlik:"kesin", olay:["1718-01-01|Nedîm","1718-05-09"],
     kaynak:"TDV İslâm Ansiklopedisi, \"Nedîm\" (Muhsin Macit) — https://islamansiklopedisi.org.tr/nedim--divan-sairi",
-  ic_not:"kısmî teyit (çift teyit DEĞİL): TDV Nedîm (Macit) kartın kendi kaynağı (tam metin açılmadı) + Memiş, Gazi Üniv. (Oldu Hep şerhi) ve Altın, Bitig 2021/2 s.67-91 tam metin: Nedîm 1718-1730 Lâle Devri şairi, yerlilik ve sade söyleyiş; ancak her iki makale Macit 2006ya dayandığından bağımsız sayılmaz; FARK yok. | K6 kısmî teyit (çift teyit DEĞİL): H. Ezilmez, Nedîm'in Şiirinde Mahallîleşme (2019, DergiPark 1518350): «Nedîm ile zirveye taşınır» (cevaba göre, doğrulanmadı). FARK: Damad İbrahim Paşa çevresi ve 1718 başlangıcı sınanmadı." },
+  ic_not:"kısmî teyit (çift teyit DEĞİL): TDV Nedîm (Macit) kartın kendi kaynağı (tam metin açılmadı) + Memiş, Gazi Üniv. (Oldu Hep şerhi) ve Altın, Bitig 2021/2 s.67-91 tam metin: Nedîm 1718-1730 Lâle Devri şairi, yerlilik ve sade söyleyiş; ancak her iki makale Macit 2006ya dayandığından bağımsız sayılmaz; FARK yok. | K6 kısmî teyit (çift teyit DEĞİL): H. Ezilmez, Nedîm'in Şiirinde Mahallîleşme (2019, DergiPark 1518350): «Nedîm ile zirveye taşınır» (cevaba göre, doğrulanmadı). FARK: Damad İbrahim Paşa çevresi ve 1718 başlangıcı sınanmadı. | K6 kısmî teyit (çift teyit DEĞİL): Eren, M. (2022), Korkut Ata Türkiyat Araştırmaları Dergisi 9, s. 554-567 (DergiPark tam metin, giriş bölümü): eser 1535te bitirilip Bağdat Beylerbeyi Veys Paşaya sunuldu (3098 beyit). Yıl uyuşuyor; «İstanbullu şairlerin isteği» ayrıntısını Eren vermiyor (okunan bölümde yok). Dergipark 2121932 (Çukurova SBE Dergisi 30/3, 2021, Derdiyok, Kânûnî methiyesi) bu ayrıntıyı vermedi." },
 
   { id:"nedim-olumu", tur:"edebiyat",
     baslik:"Nedîm'in Patrona Halil isyanı sırasında ölümü",
