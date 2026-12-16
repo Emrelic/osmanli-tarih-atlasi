@@ -60,7 +60,8 @@ window.EKOKUMA_KURUM = [
     +"Padişah bizzat sefere çıkmadığında orduya tam yetkiyle kumanda eden vezire verilen unvandır — çoğunlukla sadrazamın kendisiydi, ama başka bir vezire de verilebilirdi; yetkisi padişah adına savaş ve barış kararı almaya kadar uzanırdı.",
   kesinlik:"kesin",
   olay:["1453-06-01|Çandarlı Halil","1425-01-01|Molla Fenârî"],
-  kaynak:"TDV: vezir · kazasker · defterdar · seyhulislam · kethuda" },
+  kaynak:"TDV: vezir · kazasker · defterdar · seyhulislam · kethuda",
+  ic_not:"kismi teyit (cift teyit DEGIL): Ipsirli, Osmanli Devletinde Kazaskerlik (XVII. yuzyila kadar), Belleten 1997 tam metin okundu: kurulus 762 (Anonim, Idris-i Bitlisi) ve 763 (Saadeddin) kayitlari, ilk kazasker Candarli Kara Halil, Fatih in son yilinda Rumeli ve Anadolu diye bolunme, Yavuz doneminde Arap-Acem kazaskerligi. Ancak Ipsirli TDV Kazasker maddesinin de yazaridir: bagimsiz kaynak sayilmaz. Vezir, defterdar, seyhulislam, kethuda kisimlari okunmadi." },
 
 // ── H-0032 · Osmanlı idari yapısı ve değişimi ───────────────────────────────
 { id:"teknik-osmanli-idari-yapi-degisimi", baslik:"Osmanlı idarî yapısı nasıl değişti? Divandan Bâbıâli'ye", tur:"teknik-bilimsel",
@@ -78,7 +79,8 @@ window.EKOKUMA_KURUM = [
   // ② kartın konusu Divan-ı Hümayun → Bâbıâli geçişi, ocağın kaldırılışı değil.
   // Kendi konusunun maddesine taşındı (OLAYLAR_EK14, 1451-06-01).
   olay:["1451-06-01|Divan-ı Hümayun"],
-  kaynak:"TDV: divan-i-humayun" },
+  kaynak:"TDV: divan-i-humayun",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Lybyer, Government of the Ottoman Empire in the Time of Suleiman (Harvard 1913) s.187-193 + Uzunçarşılı, Saray Teşkilâtı (TTK 1984; sefer ve Paşa kapısında ikindi divanı) ve İlmiye Teşkilâtı (kadı tâyini divan-ı hümâyun gününde arz) — Divan: sadrazam, kubbealtı vezirleri, kazaskerler (ilmiye yalnız kazaskerlerle temsil), defterdar, nişancı; yürütme ve en yüksek mahkeme; sadrazam öğleden sonra kendi divanını kurardı. TEYİTSİZ: 17. yy kayma, 18. yy törensel kabuk, II. Mahmud nezaretleri (tam metin okunamadı)." },
 
 // ── H-0051 · Narh defterleri ─────────────────────────────────────────────────
 { id:"teknik-narh-defterleri", baslik:"Narh defterleri — fiyatı kim belirlerdi?", tur:"teknik-bilimsel",
@@ -95,7 +97,8 @@ window.EKOKUMA_KURUM = [
     +"Kadıların bu yetkisi 19. yüzyıl ortasına kadar sürdü. 1851'de kurulan bir Fiyat Dairesi etkisiz kaldı, 1854'te yerini Şehremaneti'ne bağlı bir Narh Meclisi'ne bıraktı. 1856'ya gelindiğinde mahkeme sicillerinde fiyat kayıtları görünmez oldu ve sebze-meyve-ekmek dışındaki narh uygulamaları serbest piyasaya bırakılarak büyük ölçüde kaldırıldı.",
   kesinlik:"kesin",
   olay:["1640-01-01|narh defteri"],
-  kaynak:"TDV: narh" },
+  kaynak:"TDV: narh",
+  ic_not:"kismi teyit (cift teyit DEGIL): Bayrakci, Narh sistemi ve Ankarada bir narh kaydi ornegi (GTTAD 6/11, 2024, s. 166 vd.) kadinin narh vermesi, esnaf loncasi yoneticilerine birakilan kalemler (1640 defteri), muhtesibin denetimi, 1851 Es'ar Nezareti, 1854 Es'ar Meclisi, 1856 dan sicillerde narh kaydi yok, sebze-meyve ve ekmek disinda serbest; Kavak, Belgelerle Osmanli narh uygulamalari 1745-1813 (Fiscaoeconomia 2026): kadi, naib, muhtesib, kethuda rolleri. FARK: kurum adi Fiyat Dairesi/Narh Meclisi degil Es'ar Nezareti/Meclisi; iki defter sayisi dogrulanmadi." },
 
 // ── H-0052 · Tahrir defterleri ───────────────────────────────────────────────
 { id:"teknik-tahrir-defterleri", baslik:"Tahrir defterleri — imparatorluk kendini nasıl sayardı?", tur:"teknik-bilimsel",
@@ -112,7 +115,8 @@ window.EKOKUMA_KURUM = [
     +"Klasik tahrir sistemi 16. yüzyıl sonundan itibaren giderek terk edildi. Savaşlar, isyanlar ve merkezi hazineye artan bağımlılık tımar düzenini zayıflatınca, 17. yüzyılda olağanüstü vergi (avârız) sayımları geleneksel tahrirlerin yerini almaya başladı.",
   kesinlik:"kesin",
   olay:["1431-01-01|en eski tahrir defteri"],
-  kaynak:"TDV: tahrir" },
+  kaynak:"TDV: tahrir",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): DergiPark 3173349 (s.3): tahrirler 10-30 yıl aralıkla 17. yy başına dek, sebep fetih ve cülûs (cevaba göre, doğrulanmadı). FARK: «otuz yılda bir» sabit kural değil." },
 
 // ── H-0055 · Osmanlı eğitim sistemi ─────────────────────────────────────────
 { id:"teknik-osmanli-egitim-sistemi", baslik:"Osmanlı eğitim sistemi — medrese ve basamakları", tur:"teknik-bilimsel",
@@ -127,7 +131,8 @@ window.EKOKUMA_KURUM = [
     +"Süleymaniye külliyesi (1550-1557) sistemin doruk noktasıydı. 18. yüzyıldan itibaren medreseler 'hantallaşıp esnekliğini kaybetti', teknik eğitim Mühendishâne gibi ayrı askerî okullara kaydı. 19. yüzyıl ıslahat girişimleri kalıcı olmadı; 1924'teki Tevhîd-i Tedrîsat kanunuyla medreseler Maarif Nezâreti'ne devredildi ve kısa süre sonra kapatıldı.",
   kesinlik:"kesin",
   olay:["1470-01-01|Sahn-ı Semân","1924-03-03|Tevhîd-i Tedrîsat"],
-  kaynak:"TDV: medrese" },
+  kaynak:"TDV: medrese",
+  ic_not:"K6 MAC teyit turu 16.12 (H-170): Çelik-Özgencil 2012, pdf s.4  | Sonuc: 1470 (875) teyitli; Süleymaniye 1550-1557 ve 1924 bakılmadı." },
 
 // ── H-0056 · Osmanlı hukuk sistemi ──────────────────────────────────────────
 { id:"teknik-osmanli-hukuk-sistemi", baslik:"Osmanlı hukuk sistemi — kadı, şeriat ve kanun", tur:"teknik-bilimsel",
@@ -142,7 +147,8 @@ window.EKOKUMA_KURUM = [
     +"Hukukun ikinci ayağı fetva mekanizmasıydı: şeyhülislam (ya da yerel müftüler) hanefî fıkhına göre soruları cevaplar, bu fetvalar mahkemelerde ve idari kararlarda ağırlık taşırdı — kimi zaman padişahın tahttan indirilmesi gibi son derece siyasi konularda bile (bkz. ayrı kart: devlet kademeleri).",
   kesinlik:"kesin",
   olay:["1425-01-01|Molla Fenârî"],
-  kaynak:"TDV: kadi · seyhulislam" },
+  kaynak:"TDV: kadi · seyhulislam",
+  ic_not:"K6 MAC teyit turu 16.12 (H-172): DergiPark derleme makalesi, pdf s.2  | Sonuc: beratla atama çift teyit (Ortaylı'ya dayanır). | K6 çift teyit: Uzunçarşılı, Osmanlı Devletinin İlmiye Teşkilâtı (TTK, 3. bs. 1988; Kadılık bölümü s.83-118: kadı tâyini, berat, mülâzemet, ruznâmçe, şer'î mahkemeler) + Uzun, İhya 11/2 (2025) s.728-755 ve Erkul, Sinop SBD 7/1 (2023) s.732-751 (kadı şer'î ve örfî hukuku birlikte uygular; fetva) + Habib, Kadim (2024) (Molla Fenârî ilk şeyhülislâm, 828/1425). Nikâh-miras-yetim-vasi-vakıf, narh, zahire-asker tedariki, sicil/hüccet uyuşuyor. FARK: kale bakımı geçmedi, ordu ikmali yalnız zahire/amele/asker toplama olarak teyitli." },
 
 // ── H-0075 · İltizam sistemi ─────────────────────────────────────────────────
 { id:"teknik-iltizam-sistemi", baslik:"İltizam sistemi — vergiyi satışa çıkaran devlet", tur:"teknik-bilimsel",
@@ -178,7 +184,8 @@ window.EKOKUMA_KURUM = [
     +"Dördü de (Kırım hariç) aynı iskeleti paylaşır: yerli/seçilmiş yönetici + sabit ya da artan haraç + dış siyasette bağımlılık + (başlangıçta) garnizonsuzluk. Ayrışan eksen askerî yükümlülüktür (Kırım) ve zamanla merkezîleşme derecesidir (Eflak/Boğdan 18. yüzyılda Fenerli idareyle, Hicaz 19. yüzyılda doğrudan valilik ağırlığıyla merkeze yaklaştı).",
   kesinlik:"kesin",
   olay:["1373-01-01|Eflak tâbiiyeti","1455-01-01|Boğdan tâbiiyeti","1541-01-01|Erdel voyvodalığı","1475-01-01|Kırım himayesi","1840-01-01|Hicaz"],
-  kaynak:"TDV: eflak · bogdan · erdel · kirim · hicaz" },
+  kaynak:"TDV: eflak · bogdan · erdel · kirim · hicaz",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Xénopol, Histoire des Roumains (Paris 1896; Boğdan: Petru Aron yıllık 2000 düka haraç, Rareş 3000 den 12000 düka) + Szilágyi, A magyar nemzet története (1895; 25 Mayıs 1541 sultanın Erdel'i János Zsigmond'a vermesi, Erdel yıllık 10.000 altın, 1554 tablosu: Erdel 10.000, Eflak-Boğdan 20.000) + Smirnov, Krymskoe khanstvo (1887; Mengli Giray 1475 Osmanlı vasalı, Kefe vb. doğrudan Osmanlı, han yardımcı ordu). FARK: Petru Aron 1456 (kart 1455); Mircea antlaşması Xénopol'de 1391 (kart 1417); Vlaicu 1373, Segedin, Hicaz ve Bethlen 1613 okunmadı." },
 
 // ── H-0086 · Eflak-Boğdan-Erdel'in iç/dış hakları ───────────────────────────
 { id:"teknik-eflak-bogdan-erdel-haklari", baslik:"Eflak, Boğdan ve Erdel'in hakları ve yükümlülükleri", tur:"teknik-bilimsel",
@@ -196,7 +203,8 @@ window.EKOKUMA_KURUM = [
     +"Klasik dönemde üçünde de kalıcı Osmanlı garnizonu YOKTU (Eflak maddesi bunu açıkça belirtiyor); bu, kıyı kalelerine (Kefe vb.) doğrudan garnizon konan Kırım'la tezat oluşturur.",
   kesinlik:"kesin",
   olay:["1613-01-01|Bethlen Gábor","1716-01-01|Fenerli idare"],
-  kaynak:"TDV: eflak · bogdan · erdel" },
+  kaynak:"TDV: eflak · bogdan · erdel",
+  ic_not:"kismi teyit (cift teyit DEGIL): Xenopol, Istoria romanilor din Dacia Traiana IV (ed. III 1925, Rumence) Bogdan haraci Petru Aron 2000 altin, Petru Rares 12000 altin harac (3000 yerine), 500 Turk suvari muhafiz; Kovari, Erdely tortenete (1876, Macarca) Erdel yilligi 10000 altin, 1660 da 40000 altina cikarma sarti, vergi odenirse prens serbest secimi, Bethlen Gabor 1613 vezirin tanimasi ve Vaskapi uzerinden Osmanli ordusuyla girisi. Her olgu tek kaynakta; Eflak ve 1716 Fener atamasi okunmadi." },
 
 // ── H-0091a · Osmanlı tarihçiliğinin kaynakları (genel) ─────────────────────
 { id:"teknik-osmanli-tarihciligi-kaynaklari", baslik:"Osmanlı tarihçiliği ve kaynakları", tur:"teknik-bilimsel",
@@ -212,7 +220,8 @@ window.EKOKUMA_KURUM = [
     +"Vecihî Hasan Efendi (17. yüzyıl vakanüvisi) için denenen TDV sluğu (`vecihi`) ölü çıktı; alternatif slug aranmadı — `bulunamadı`, ayrı kart yazılmadı.",
   kesinlik:"kesin",
   olay:[],
-  kaynak:"TDV: naima · nesri · cevdet-pasa" },
+  kaynak:"TDV: naima · nesri · cevdet-pasa",
+  ic_not:"K6 MAC teyit turu 16.12 (H-175): E. Rossi, «Gevdet Pascià, Aḥmed», Treccani Enciclopedia Italiana  | Sonuc: 1895 ve vakanüvislik teyitli; Naîmâ ve Neşrî tarihleri bakılmadı. | K6 kısmî teyit (çift teyit DEĞİL): Babinger, Osmanlı Tarih Yazarları ve Eserleri (Türkçe çev. 1992; Geschichtsschreiber 1927) no.177 Hüseyn Vecihî var, Naîmâ (ö. 1128/1716 Patras; eser 1000/1591-1070/1659), Neşrî (ö. muhtemelen 926/1520), + Yıldıran, Ahmed Cevdet Paşa (Marmara YL tezi 1994; 1823-1895, klasik ve modern tenkit sentezi). FARK: Neşrî derleme sayılır (Wittek), eser 1485'e kadar; Naîmâ vakanüvisliğe 1121/1709'da atanmış, ilk resmî vakanüvis Abdurrahman Abdi Paşa diye anılır." },
 
 { id:"kimdir-nesri", tur:"kimdir",
   ad:"Neşrî kimdi? — Türkçe yazan ilk 'eleştirel' Osmanlı tarihçisi",
@@ -222,7 +231,8 @@ window.EKOKUMA_KURUM = [
     +"TDV onu 'gerçeği aramaya çalışan ilk Osmanlı tarihçisi' sayar: kaynaklarını (özellikle Âşıkpaşazâde'yi) sistemli biçimde karşılaştırıp olayları yalnız sıralamak yerine neden-sonuç ilişkisiyle açıklamaya çalıştı — Osmanlı tarihçiliğinde eleştirel yöntemin ilk belirtisi sayılır.",
   kesinlik:"kesin",
   olay:[],
-  kaynak:"TDV: nesri" },
+  kaynak:"TDV: nesri",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): F.R. Unat, Neşri Tarihi Üzerinde Yapılan Çalışmalara Toplu Bir Bakış, Belleten 7/25 (1943) s.177-181: ö. H.926 (1520) üzerinde ittifak, Bursa da yetişti, bazı kaynaklara göre Bursa Sultâniye Medresesi müderrisi, eserin yalnız altıncı (Osmanlı) kısmı elde, H.890 (1485) e kadar. FARK: Unat adı Mehmed der, doğum yeri bilinmez (Evliya Çelebi: Germiyanlı); karttaki Hüseyin b. Eyne Bey ve Karamanlı kökeni burada yok." },
 
 { id:"kimdir-naima", tur:"kimdir",
   ad:"Naîmâ kimdi? — imparatorluğun ilk RESMÎ tarihçisi",
@@ -268,7 +278,8 @@ window.EKOKUMA_KURUM = [
     +"Bu bölgeler için aynı analiz henüz YAPILAMADI — `bulunamadı`, sonraki bir tura bırakılmalı.",
   kesinlik:"kesin",
   olay:["1516-01-01|Cezayir'in Osmanlı'ya bağlanması"],
-  kaynak:"TDV: cezayir" },
+  kaynak:"TDV: cezayir",
+  ic_not:"kismi teyit (cift teyit DEGIL): Grammont, Histoire d'Alger sous la domination turque (Paris 1887; Fransizca asil metin archive.org taramasi) Beylerbeyi 1510-1587, Pasalar 1587-1659, Deyler 1659-1830 donemlestirmesi ve Aghalarin 12 yil surmesi; Plantet, Correspondance des deys d'Alger I (Paris 1889) giris s. XX-XXII: 1659 Agha divani, 1671 secimle Dey, Pasa onursal. Kart 1659-1671 aga, 1671 dey ile uyusur. FARK: kartin 1518 baslangici, 1729-31 ve 1630 lardaki 20000 asker bu okumalarda dogrulanmadi." },
 
 // ── H-0094 · Osmanlı-Fas ilişkileri ─────────────────────────────────────────
 { id:"teknik-osmanli-fas-iliskileri", baslik:"Osmanlı-Fas ilişkileri", tur:"teknik-bilimsel",
@@ -285,6 +296,7 @@ window.EKOKUMA_KURUM = [
     +"Okunan TDV maddesine göre Fas hiçbir dönemde Eflak/Boğdan/Erdel/Kırım gibi haraç ödeyen bir tâbi statüsüne girmedi, resmî bir himaye anlaşması da kurulmadı — ilişki baştan sona iki bağımsız Müslüman devlet arasındaki diplomatik/dinî nezaket düzeyinde kaldı; açık bir savaş hâli de madde metninde geçmiyor (Vâdiülmehâzin bir Osmanlı-Fas savaşı değil, Fas'ın kendi taht mücadelesiydi).",
   kesinlik:"kesin",
   olay:["1554-01-01|Fas şehri","1578-08-04|Vâdiülmehâzin"],
-  kaynak:"TDV: fas" }
+  kaynak:"TDV: fas",
+  ic_not:"K6 MAC teyit turu 16.12 (H-171): İsmail Ceran, «Vâdilmehâzin Savaşı (4 Ağustos 1578)», Belleten, pdf s.1  | Sonuc: 1578 (4 Ağustos) teyitli; kartın 1631 ve 1830 iddiaları bakılmadı. | K6 kısmî teyit (çift teyit DEĞİL): Cour, L'établissement des dynasties des chérifs au Maroc (Paris 1904; İng. çev. B. A. Smith 2021, archive.org tam metin) böl. 5-6 + Lévi-Provençal, Les historiens des Chorfa (Paris 1922) s.130-135 — Salih Reis 1554 başında (Safer 961) Fas'a girdi, Vâdiülmehâzin 4 Ağustos 1578 ve Osmanlı destekli Abdülmelik (1576 seferi) uyuşuyor; kalıcı hâkimiyet kurulmadı. FARK: dokuz ay Osmanlı elinde kalış değil, Osmanlı destekli Ebû Hassûn'un saltanatıdır (6 Ocak-23 Eylül 1554); Türkler daha erken ayrıldı." }
 
 ];

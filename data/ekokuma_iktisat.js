@@ -66,7 +66,7 @@ window.EKOKUMA_IKTISAT = [
   olay:["1432-06-01|Tımar sisteminin","1858-06-06|Arazi Kanunnâmesi"],
   kaynak:"TDV: osmanlilar §E İktisadî ve Ticarî Yapı (Mehmet Genç; Barkan'a atıfla) · TDV: avrupa §III Tarih (Kemal Beydilli)",
   zincir:["timar-avrupa-feodalizm-farki"],
-  ic_not:"kesinlik 'tartismali': serflik benzetmesi literatürde tartışılan bir konudur; kart Genç-Barkan görüşünü aktarır, karşı görüşü okumadım (yazılmadı). 1858 Arazi Kanunnâmesi bağı Genç'in 'toprak üzerindeki kontrol hariç' cümlesine dayanır; kanunnâmenin içeriği bu kartta anlatılmadı (TDV arazi-kanunnamesi okunmadı).",
+  ic_not:"kesinlik 'tartismali': serflik benzetmesi literatürde tartışılan bir konudur; kart Genç-Barkan görüşünü aktarır, karşı görüşü okumadım (yazılmadı). 1858 Arazi Kanunnâmesi bağı Genç'in 'toprak üzerindeki kontrol hariç' cümlesine dayanır; kanunnâmenin içeriği bu kartta anlatılmadı (TDV arazi-kanunnamesi okunmadı). | K6 kısmî teyit (çift teyit DEĞİL): Öztakın, Atatürk Üniv. KKEF Dergisi (2007) Osmanlı Reayası ile Avrupa Serfinin Karşılaştırılması (DergiPark ataunikkefd/37242, tam metin): köylünün dirlik sahibinin serfi olmadığı, tapuyla toprak verildiği, toprağı bırakanın çiftbozan resmi ödediği, sipahi-reaya ilişkisinin senyör-serf ilişkisine benzetilemeyeceği yazılır (Barkan, Beldiceanu atfıyla); FARK: 60-150 dönüm, üç yıl kuralı ve 7-10 kat okunmadı; Barkan ortak dayanak",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 { id:"iktisat-esnaf-burjuvazi-neden-yok",
@@ -89,7 +89,7 @@ window.EKOKUMA_IKTISAT = [
   kesinlik:"tartismali",
   olay:["1425-01-01|Şeyhülislamlık makamının","1634-01-08|şeyhülislâm idamı"],
   kaynak:"TDV: avrupa §III Tarih (Kemal Beydilli) · TDV: avrupa §II Din (Kürşat Demirci) · TDV: ilmiye (Mehmet İpşirli)",
-  ic_not:"kesinlik 'tartismali': kilise-ilmiye karşılaştırmasını TDV tek bir maddede yapmaz; kart üç TDV bölümünü yan yana koyar. Âlî ve Selânikî'nin şikâyeti TDV ilmiye'de 'XVI. yüzyıl sonları' bağlamında anılır. 1634 Ahîzâde idamı bağı, 'idam çok nâdir' hükmünün istisnasını göstermek için. Kronolojide 1075-77 aforoz ve 1773 Cizvit maddesi yok.",
+  ic_not:"kesinlik 'tartismali': kilise-ilmiye karşılaştırmasını TDV tek bir maddede yapmaz; kart üç TDV bölümünü yan yana koyar. Âlî ve Selânikî'nin şikâyeti TDV ilmiye'de 'XVI. yüzyıl sonları' bağlamında anılır. 1634 Ahîzâde idamı bağı, 'idam çok nâdir' hükmünün istisnasını göstermek için. Kronolojide 1075-77 aforoz ve 1773 Cizvit maddesi yok. | K6 kısmî teyit (çift teyit DEĞİL): Enciclopedia dei Papi «Gregorio VII»: 1076 aforoz, 25 Ocak 1077 Canossa (cevaba göre; yalnız Avrupa ayağı). FARK: papalık maliyesi ve ilmiye karşılaştırması okunmadı. | K6 K6 MAC teyit turu 16.12 (H-144): VII. Gregorius'un Alman prenslerine mektubu (birincil belge neşri, Yale Avalon)  | Sonuc: 1077 Ocak ve aforozun kaldırılması teyitli; mektup kaldırma gününü ayrıca vermez, yemin/mektup tarihi 28 Ocak'tır. Kart/Treccani '25 Ocak kaldırdı' derse gözden geçirilmeli (25 Ocak varış/üç günlük bekleyişin başı olarak bilinir; bu okunan metinde 25 yok). İlmiye ayağı bakılmadı.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 { id:"iktisat-sanayi-devrimi-yatirim-cozulmesi",
@@ -101,7 +101,7 @@ window.EKOKUMA_IKTISAT = [
   olay:["1775-06-01|Esham","1838-08-16|Balta Limanı"],
   kaynak:"TDV: osmanlilar §E İktisadî ve Ticarî Yapı (Mehmet Genç) · TDV: avrupa §III Tarih (Kemal Beydilli)",
   zincir:["feshane-osmanli-sanayilesme-girisimi"],
-  ic_not:"Balta Limanı'nın tekelleri kaldırdığı bilgisi ekokuma_ekonomi'deki TDV baltalimani-muahedesi okumasına dayanır (o kart: 'tekel kaldırma'). Sanayi devriminin icatları ekokuma_dunya'da; burada tekrarlanmadı. Kronolojide yed-i vâhid (1826) maddesi yok.",
+  ic_not:"Balta Limanı'nın tekelleri kaldırdığı bilgisi ekokuma_ekonomi'deki TDV baltalimani-muahedesi okumasına dayanır (o kart: 'tekel kaldırma'). Sanayi devriminin icatları ekokuma_dunya'da; burada tekrarlanmadı. Kronolojide yed-i vâhid (1826) maddesi yok. | K6 çift teyit (esham 1775): SUTAD 2019 (47) s.313-334 (DergiPark 1494480): «1775'ten itibaren esham iç borçlanma aracı» (Genç 2003 ve Aydın 1998'e atıfla) + DergiPark 4354425 (2025, sayı 9): esham 1775'te İstanbul Tütün Gümrüğü faizlerinin satışıyla başladı. FARK: Arslantaş 1774 ayrıksı; sanayi devrimi bağı okunmadı.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 { id:"iktisat-aydinlanma-osmanliya-etkisi",
@@ -112,7 +112,7 @@ window.EKOKUMA_IKTISAT = [
   kesinlik:"kesin",
   olay:["1789-07-14|Bastille"],
   kaynak:"TDV: avrupa §III Tarih (Kemal Beydilli)",
-  ic_not:"Viyana sonrası milliyetçilik-hürriyetçilik cümlesi Beydilli'nin 'Viyana Sistemi ve İhtilâller' paragrafından. Kronolojide Aydınlanmaya özgü madde yok; kart 1789 Bastille maddesine bağlandı. Aydınlanmanın Osmanlı aydınlarına (Yeni Osmanlılar vb.) etkisi bu kartta anlatılmadı — ayrı kart adayı.",
+  ic_not:"Viyana sonrası milliyetçilik-hürriyetçilik cümlesi Beydilli'nin 'Viyana Sistemi ve İhtilâller' paragrafından. Kronolojide Aydınlanmaya özgü madde yok; kart 1789 Bastille maddesine bağlandı. Aydınlanmanın Osmanlı aydınlarına (Yeni Osmanlılar vb.) etkisi bu kartta anlatılmadı — ayrı kart adayı. | K6 kısmî teyit (çift teyit DEĞİL): Türkiyat Mecmuası 30/2 (2020) s.411-440, Ayvalık Akademisi ve Batı Anadolu'da Yunan Ulusçuluğunun Kökenleri (DergiPark iuturkiyat/716139, tam metin): Aydınlanmanın Osmanlı'da önce Rum cemaatine eğitim ve ticaretle ulaştığı, öteki Ortodoks Balkan toplumlarından önce etkilediği ve Rum ulusçuluğunu beslediği yazılır; FARK: Beydilli'nin genel Aydınlanma tarifi bu metinde sınanmadı",
   gorsel:null, gorsel_kaynak:"aranmadı" }
 
 ];
