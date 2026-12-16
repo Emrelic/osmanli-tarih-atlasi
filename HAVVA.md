@@ -1,16 +1,15 @@
-# HAVVA SON raporu — 16.12.2026 ~22:00 — HAVVA 16 ARALIK
+# HAVVA SON raporu — 17.12.2026 00:05 — HAVVA 16 ARALIK
 ## Yapılan (dal + commit)
-- teyit2: ACIK 317 kartın tamamı + KAPALI k1-k17; son dal `havva-teyit2-1216-r18` (r13-r17 + oturumlu tur R: H-39/67/85/163 KISMÎ, H-191 çelişki; KASA'ya bildirildi). Yalnız `ic_not`; çelişkiler yalnız kaydedildi.
-- MAC okuyucu cevapları H-36..193 doğrulanıp işlendi (parti L); H-194..290 harita tabloları doğrulandı.
-- Harita 1856-78: ölçüm + teyit tabloları + UYGULAMA-ADAYLARI.tsv — `havva-harita-1856-1216` (veriye yazılmadı; MACAIR kararı: ≥2 bağımsız akademik ölçüt gevşetilmez, karşılıksız madde yazılmaz).
-- `kaynak-okuma-istek` ISTEK-HAVVA.tsv 290 satır.
+- teyit2 zinciri: son dal `havva-teyit2-1216-r28` @aacba9cc5 (r13-r27 hepsini içerir; KASA'ya bildirildi). ACIK 317 kart + KAPALI k1-k33 işlendi (k34 + k33'ün 6 kartı UMIT dalında, main'de yok); ulusal dil turu ul1-ul18 (108 okunamayan kart); MAC teyit turu H (31 kart notu); oturumlu tur R. Yalnız `ic_not`; çelişkiler CELISKI-DEFTERI'nde, hakemlik MAC'te.
+- Harita 1856-78: `havva-harita-1856-1216` @5d1cb3860 (ölçüm/teyit tabloları + UYGULAMA-ADAYLARI.tsv; veriye yazılmadı, MACAIR kararı).
+- `denetim/CIFT-YOK-HAVVA-1216.tsv`: çift teyit bulunamayan 389 kart (eksik ne, dil/ülke, denenen).
 ## Yarım (neden, nerede)
-- KAPALI k18-k34 (~100 kart) → B-HAVVA-1216-T2-KAPALI-1 (verim düşük, kota bitti).
-- Harita 1856-78: 21 aday + 25 okunamayan olay → B-HAVVA-1216-HARITA-1856-1/-2.
-- Yeni çift teyitli ek okuma kartı: başlanmadı (MACAIR: yeni dalga açma).
+- k33/k34 + yd-1216-* kart notları: kart dosyaları UMIT dalı P8'de (main'de yok); JSON'lar scratchpad'de, `denetim/K6-TEYIT-PX/PAA` raporlarında. Dosyalar main'e girince uygulanacak (BORC-DEFTERI).
+- Ulusal dil aramaları WebSearch limiti dolunca Danca/Almanca/Fransızca için "denenmedi"; ücretli kaynaklar (Cambridge kitap, Brill, MUSE, OUP) borçta (B-HAVVA-1216-UCRETLI-1).
+- Harita 21 aday + H-194+ olaylar: B-HAVVA-1216-HARITA-1856-1/-2, MACTEYIT-1.
 ## Yapılacak
-- KASA r17 + harita dalını alır; çelişki hakemliği MAC'te.
+- KASA r28 + harita dalını alır. Post-it #216-#231: HAVVA oturum açma aracına sahip değil; yeni oturum/başka makine (sıra #132,175,186,187,193,194,206,208,212).
 ## Emre'den beklenen
-- Kurumsal giriş (Cambridge, MUSE, JSTOR, OUP, Brill; archive.org açık); ödünç kitap izni Emre'den gelmeli.
+- Brill/MUSE/OUP kurumsal girişi (sekmeler açık); ödünç/satın alma izni (yapılmadı).
 ## Ölçülemeyen
-- Haftalık token kullanımı; main'le denetle taban çizgisi (Değişmez 3b).
+- Haftalık token kullanımı; denetle taban çizgisi (Değişmez 3b) çalıştırılmadı (KASA belleği dar).
