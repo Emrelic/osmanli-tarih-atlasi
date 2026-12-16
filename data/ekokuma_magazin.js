@@ -228,7 +228,7 @@ window.EKOKUMA_MAGAZIN = [
   "not": "Anlatılan cinayetler, fetih haberinin İstanbul'a ulaşmasıyla başlayan şenliklerin ilk gecesine aittir.",
   "kesinlik": "kesin",
   "kaynak": "TDV: murad-iv",
-  "ic_not": "(PAKET-EK-B) Eski `not` bağlama notuydu: kart fethin kronoloji maddesine (1635-08-08) bağlı; şehzadelerin katli 27 Ağustos 1635, kendi maddesi yok."
+  "ic_not": "(PAKET-EK-B) Eski `not` bağlama notuydu: kart fethin kronoloji maddesine (1635-08-08) bağlı; şehzadelerin katli 27 Ağustos 1635, kendi maddesi yok. | çift teyit (MAC 16.12; Şehzade Bayezid ve Süleyman'ın 26-27 Ağustos 1635'te öldürülmesi): TDV murad-iv + Bekir Gökpınar, ETÜSBED 10 (2020), s. 2, https://dergipark.org.tr/tr/download/article-file/1067687. Şenlik gecesi ve halkın tepkisi ikinci kaynakta okunmadı."
 },
 
 {
@@ -247,7 +247,7 @@ window.EKOKUMA_MAGAZIN = [
   "not": "Bilinç kaybı ayrıntısı tek bir tanığa dayanır. Ölüm günü kaynaklarda 8 ya da 9 Şubat 1640 olarak geçer.",
   "kesinlik": "kesin",
   "kaynak": "TDV: murad-iv · bagdat-kosku",
-  "ic_not": "(PAKET-EK-B) Eski `not`: TDV '15 Şevval 1049 (8 Şubat 1640) Perşembe' der, oysa 8 Şubat 1640 çarşambaya denk gelir. TDV ibrahim--padisah biat törenini 16 Şevval / 9 Şubat Perşembe verir; Gökpınar 2020 (Topçular Kâtibi) ölümü 9 Şubat verir. data/padisahlar.js murad4 olum '1640-02-08' — TUTARSIZLIK, padisahlar.js sahibine raporlandı (denetim/PAKET-EK-B-0914.md)."
+  "ic_not": "(PAKET-EK-B) Eski `not`: TDV '15 Şevval 1049 (8 Şubat 1640) Perşembe' der, oysa 8 Şubat 1640 çarşambaya denk gelir. TDV ibrahim--padisah biat törenini 16 Şevval / 9 Şubat Perşembe verir; Gökpınar 2020 (Topçular Kâtibi) ölümü 9 Şubat verir. data/padisahlar.js murad4 olum '1640-02-08' — TUTARSIZLIK, padisahlar.js sahibine raporlandı (denetim/PAKET-EK-B-0914.md). | kısmi teyit (MAC 16.12; hastalık, 9 Şubat 1640 ölüm, yerine İbrahim, Kasım'ın Bağdat seferinden önce 1638'de öldürülmesi): TDV murad-iv + Bekir Gökpınar, ETÜSBED 10 (2020), s. 2-3, https://dergipark.org.tr/tr/download/article-file/1067687. Aynı odada ölüm ayrıntısı ikinci kaynakta yok."
 },
 
 {
@@ -323,7 +323,7 @@ window.EKOKUMA_MAGAZIN = [
   "not": "",
   "kesinlik": "kesin",
   "kaynak": "TDV: bayezid-i · ankara-savasi · timur",
-  "ic_not": "(PAKET-EK-B) Metin kişinin akıbetine odaklanacak biçimde yeniden sıralandı (olgular aynı, yeni bilgi eklenmedi). Eski `not`: \"Popüler 'demir kafes' rivayeti okunan üç TDV maddesinde (bayezid-i, ankara-savasi, timur) GEÇMİYOR; akademik dayanağı da bulunamadı, bu yüzden karta yazılmadı. Bağlı madde günü '8-9 Mart' diyor, TDV bayezid-i 8 Mart 1403 veriyor.\" Eski `kaynak`: 'TDV: bayezid-i (gövde okundu, HTTP 200) · ankara-savasi (gövde okundu, HTTP 200) · timur (gövde okundu, HTTP 200) · demir kafes rivayeti: bulunamadı'."
+  "ic_not": "(PAKET-EK-B) Metin kişinin akıbetine odaklanacak biçimde yeniden sıralandı (olgular aynı, yeni bilgi eklenmedi). Eski `not`: \"Popüler 'demir kafes' rivayeti okunan üç TDV maddesinde (bayezid-i, ankara-savasi, timur) GEÇMİYOR; akademik dayanağı da bulunamadı, bu yüzden karta yazılmadı. Bağlı madde günü '8-9 Mart' diyor, TDV bayezid-i 8 Mart 1403 veriyor.\" Eski `kaynak`: 'TDV: bayezid-i (gövde okundu, HTTP 200) · ankara-savasi (gövde okundu, HTTP 200) · timur (gövde okundu, HTTP 200) · demir kafes rivayeti: bulunamadı'. | kısmi teyit (MAC 16.12; esaret ve Akşehir'de ölüm): TDV bayezid-i + M. Fuad Köprülü, 'Yıldırım Bayezid'in İntiharı Mes'elesi', Belleten, https://belleten.gov.tr/tam-metin-pdf/720/tur (Köprülü intihar görüşünü savunur; kart ölüm sebebi söylemiyor). 8 Mart günü ikinci kaynakta okunmadı."
 },
 
 {
@@ -342,7 +342,7 @@ window.EKOKUMA_MAGAZIN = [
   "not": "Tebrik ve af isteği sahnesi yalnız adı verilmeyen bir yabancı gözlemcinin anlatısıdır. Bu katlin ağırlığını padişahın saltanatı boyunca üzerinden muhtemelen atamadığı da yazılır.",
   "kesinlik": "rivayet",
   "kaynak": "TDV: mehmed-iii",
-  "ic_not": "(PAKET-EK-B) Eski `not` son cümlesi: \"Aynı güne bağlı 'kardes-katli-karsilastirmali' merak kartı uygulamanın kurumsal yanını anlatır; bu kart yalnız cülus gecesinin sahnesini taşır.\" Eski `kaynak`: 'TDV: mehmed-iii (gövde okundu, HTTP 200)'."
+  "ic_not": "(PAKET-EK-B) Eski `not` son cümlesi: \"Aynı güne bağlı 'kardes-katli-karsilastirmali' merak kartı uygulamanın kurumsal yanını anlatır; bu kart yalnız cülus gecesinin sahnesini taşır.\" Eski `kaynak`: 'TDV: mehmed-iii (gövde okundu, HTTP 200)'. | kısmi teyit (MAC 16.12; 1595 cülusunda on dokuz şehzadenin öldürülmesi): TDV mehmed-iii + Tuğba Demirci, 'Osmanlı Tarih Kitaplarında III. Mehmed'in Cülusunda Öldürülen On Dokuz Şehzade Meselesi', SKAD c. 5 sy. 9 (2019), s. 147-167, https://dergipark.org.tr/tr/download/article-file/711424. Sahne ayrıntıları ikinci kaynakta okunmadı."
 },
 
 {
@@ -458,7 +458,7 @@ window.EKOKUMA_MAGAZIN = [
   "not": "Kâtib Çelebi idamın cellat Kara Ali eliyle yapıldığını yazar. Tahttan indirildiği günün anlatısı ayrı bir kartta, \"Deli\" lakabının tartışması ise 1644 tarihli maddede yer alır.",
   "kesinlik": "tartismali",
   "kaynak": "TDV: ibrahim--padisah",
-  "ic_not": "(PAKET-EK-B) Eski `not`: \"TDV, Fezleke'deki günün 18 Ağustos olması gerektiğini not eder. Bağlı madde hal ve katli birlikte taşır (8-18 Ağustos). TDV ayrıca XX. yüzyılda yaygınlaşan 'Deli' lakabını reddeder (ayrı madde: 1644-01-01).\" Eski `kaynak`: 'TDV: ibrahim--padisah (gövde okundu, HTTP 200) · ölü: ibrahim (302), ibrahim--osmanli-padisahi (302) · ibrahim-i (200 ama YANLIŞ MADDE: Ağlebî İbrâhim b. el-Ağleb)'. Hal' günü kartı: data/ekokuma_ibrahim.js 'ibrahim-hal-gunu-yumruk-ve-oda-1648'."
+  "ic_not": "(PAKET-EK-B) Eski `not`: \"TDV, Fezleke'deki günün 18 Ağustos olması gerektiğini not eder. Bağlı madde hal ve katli birlikte taşır (8-18 Ağustos). TDV ayrıca XX. yüzyılda yaygınlaşan 'Deli' lakabını reddeder (ayrı madde: 1644-01-01).\" Eski `kaynak`: 'TDV: ibrahim--padisah (gövde okundu, HTTP 200) · ölü: ibrahim (302), ibrahim--osmanli-padisahi (302) · ibrahim-i (200 ama YANLIŞ MADDE: Ağlebî İbrâhim b. el-Ağleb)'. Hal' günü kartı: data/ekokuma_ibrahim.js 'ibrahim-hal-gunu-yumruk-ve-oda-1648'. | çift teyit (MAC 16.12; kilide kurşun akıtılması (Karaçelebizâde), sipahilerin yeniden tahta çıkarma isteği, sadrazam-şeyhülislâm-nakîbüleşraf kararı, hal'den on gün sonra boğulma): TDV ibrahim--padisah + Bekir Gökpınar, 'Osmanlı Kronikleri Işığında Sultan İbrahim ve Dönemi (1640-1648)', ETÜSBED 10 (Nisan 2020), s. 1-22, https://dergipark.org.tr/tr/download/article-file/1067687. Kösem Sultan'a ilişkin ayrışma ikinci kaynakta okunmadı."
 },
 
 {
@@ -499,7 +499,7 @@ window.EKOKUMA_MAGAZIN = [
   "not": "Selim'in öldürülüş biçimi kaynaklarda iki farklı anlatıyla verilir.",
   "kesinlik": "tartismali",
   "kaynak": "TDV: selim-iii · alemdar-mustafa-pasa · mahmud-ii--osmanli · mustafa-iv",
-  "ic_not": "(PAKET-EK-B) Eski `not` ikinci cümlesi: \"Mahmud'un nerede saklandığı ve nasıl kurtarıldığına dair yaygın ayrıntılar okunan TDV maddelerinde bulunamadı, yazılmadı.\" Eski `kaynak`: HTTP notları + 'ölü: mahmud-ii (302)'. || 16.12 PAY6 ÇİFT TEYİT: çift teyit: k1 TDV + k2 CMH IX: 28 Temmuz 1808, Selim'in öldürülüşü ve Mahmud'un tahta çıkışı uyumlu. Okunmadı: Selim'in yirmi katille boğuşması, Cevdet Paşa darp izleri, Arz Odası sahnesi (anlatı ayrıntıları). [k2: The Cambridge Modern History, c.IX (Cambridge 1906), s.388 (archive.org cambridgemodern09actouoft): Bayrakdar, Selim'in IV. Mustafa'nın hadımlarınca öldürülmesinden sonra II. Mahmud'u tahta çıkardı (28 Temmuz 1808)]"
+  "ic_not": "(PAKET-EK-B) Eski `not` ikinci cümlesi: \"Mahmud'un nerede saklandığı ve nasıl kurtarıldığına dair yaygın ayrıntılar okunan TDV maddelerinde bulunamadı, yazılmadı.\" Eski `kaynak`: HTTP notları + 'ölü: mahmud-ii (302)'. || 16.12 PAY6 ÇİFT TEYİT: çift teyit: k1 TDV + k2 CMH IX: 28 Temmuz 1808, Selim'in öldürülüşü ve Mahmud'un tahta çıkışı uyumlu. Okunmadı: Selim'in yirmi katille boğuşması, Cevdet Paşa darp izleri, Arz Odası sahnesi (anlatı ayrıntıları). [k2: The Cambridge Modern History, c.IX (Cambridge 1906), s.388 (archive.org cambridgemodern09actouoft): Bayrakdar, Selim'in IV. Mustafa'nın hadımlarınca öldürülmesinden sonra II. Mahmud'u tahta çıkardı (28 Temmuz 1808)] | çift teyit (MAC 16.12; 28 Temmuz 1808 baskını, IV. Mustafa'nın Selim ve Mahmud'un öldürülmesini emretmesi, kapıların kırılması, Alemdar'ın Selim'in cesediyle karşılaşması, Mahmud'un kurtarılması): TDV selim-iii + Mensure Öztürk, 'Rusçuk Âyanı Alemdâr Mustafa Paşa ve Mallarının Müsâdere Sürecine Kısa Bir Bakış', Iğdır Üniversitesi Sosyal Bilimler Dergisi 7 (2015), s. 107-108, https://dergipark.org.tr/tr/download/article-file/2154106."
 },
 
 {
