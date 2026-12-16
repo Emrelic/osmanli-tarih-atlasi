@@ -66,7 +66,7 @@ window.EKOKUMA_DEVVENEDIK03 = [
     "Dogenin biyografisi sikkenin yılını, değerini, ilk tasvirini ve işlevini verir. Basım kararının gününü, altının nereden geldiğini ve ayarını anlatmaz.",
   kesinlik:"kesin",
   kaynak:"Gerhard Rösch, \"Dandolo, Giovanni\", Dizionario Biografico degli Italiani c. 32 (1986), https://www.treccani.it/enciclopedia/giovanni-dandolo_res-cf80ef38-87eb-11dc-8e9d-0016357eee51_(Dizionario-Biografico)/",
-  ic_not:"Kronoloji maddesinin günü 31 Ekim 1284; okunan madde yalnız yıl verir, gün karta yazılmadı. Basım kararı metni, ağırlık ve ayar için kaynak okunmadı. Treccani genel 'ducato' sayfası ham indirmede metin vermedi." },
+  ic_not:"ÇİFT TEYİT (LAB 16.12.2026, yıl düzeyi): 1284 altin dukanin basim yili Rosch DBI 32 + Hrvatska enciklopedija (bagimsiz). Gun (31 Ekim 1284) hala yok. Kronoloji maddesinin günü 31 Ekim 1284; okunan madde yalnız yıl verir, gün karta yazılmadı. Basım kararı metni, ağırlık ve ayar için kaynak okunmadı. Treccani genel 'ducato' sayfası ham indirmede metin vermedi." },
 
 { id:"venedik-savas-curzola-1298", tur:"savas-hikayesi",
   teyit:"teyitli", yayin_adayi:true,
@@ -336,7 +336,7 @@ window.EKOKUMA_DEVVENEDIK03 = [
     "Topluluğu anlatan ansiklopedi maddesi 1937 tarihlidir. Bu kart onun temel olay sırasını verir; Uskokların nasıl değerlendirileceğine ilişkin sonraki araştırmaları kapsamaz.",
   kesinlik:"kesin",
   kaynak:"Giuseppe Praga, \"Uscocchi\", Enciclopedia Italiana (1937), treccani.it/enciclopedia/uscocchi_(Enciclopedia-Italiana)/ · Dario Busolini, \"Giustiniani, Pompeo\", Dizionario Biografico degli Italiani c. 57 (2001), treccani.it/enciclopedia/pompeo-giustiniani_(Dizionario-Biografico)/",
-  ic_not:"Madde günü 1615-01-01 (yıl hassasiyeti); kaynaklara göre açık savaş 1615 sonunda (Aralık) başlar, 26 Eylül 1617'de biter (Praga). Busolini Mart 1616'da görüşmelerin ilerleyişi bir aylık sıkı kuşatmadan sonra durdurduğunu, Praga Gradisca kuşatmasının şubatta başladığını yazar. Praga 1937 tarihli; güncel hakemli Uskok literatürü (ör. C.W. Bracewell) OKUNMADI. TDV'de Uskok maddesi bu turda bulunamadı (yalnız bir slug denendi, arama sayfasına yönlendi)." },
+  ic_not:"ÇİFT TEYİT (LAB 16.12.2026, yıl düzeyi): bagimsiz yayinci (Leksikografski zavod Miroslav Krleza, Zagreb) ve Treccani/DBI: Venedik-Habsburg savasi 1615-17, Gradisca, Madrid Baris'i 1617. Sebep zincirindeki ayrintilar (Uskok-Venedik ticareti vb.) iki kaynakta yil duzeyinde. Madde günü 1615-01-01 (yıl hassasiyeti); kaynaklara göre açık savaş 1615 sonunda (Aralık) başlar, 26 Eylül 1617'de biter (Praga). Busolini Mart 1616'da görüşmelerin ilerleyişi bir aylık sıkı kuşatmadan sonra durdurduğunu, Praga Gradisca kuşatmasının şubatta başladığını yazar. Praga 1937 tarihli; güncel hakemli Uskok literatürü (ör. C.W. Bracewell) OKUNMADI. TDV'de Uskok maddesi bu turda bulunamadı (yalnız bir slug denendi, arama sayfasına yönlendi)." },
 
 { id:"venedik-mimari-salute-longhena", teyit:"teyitli", yayin_adayi:true,
   ic_not_teyit:"DBI 'Longhena, Baldassare' (Hopkins) tam okundu; Temanza alıntıları karta alınmadı. Veba salgınının kendisine ilişkin rakam ve adak kararı bu maddede olmadığı için yazılmadı.",
@@ -360,7 +360,7 @@ window.EKOKUMA_DEVVENEDIK03 = [
     "Okunan metin bir mimarın yaşamöyküsüdür. Salgının kaç can aldığını ve kilisenin hangi törenlerle adandığını anlatmaz; bu kart da o konulara girmez.",
   kesinlik:"kesin",
   kaynak:"Andrew Hopkins, \"Longhena, Baldassare\", Dizionario Biografico degli Italiani c. 65 (2005), treccani.it/enciclopedia/baldassare-longhena_(Dizionario-Biografico)/",
-  ic_not:"Bağlanan madde 'Büyük veba' (1630-01-01); kart kiliseyi/mimarı anlatır. Senato adak kararı (arama özetinde 22 Ekim 1630) ve temel atma OKUNMADI, yazılmadı. DBI 'Contarini, Nicolò' okunmadı." },
+  ic_not:"ÇİFT TEYİT (LAB 16.12.2026, yıl düzeyi): Longhena Salute'nin mimari, insaat baslangici 1631 HE (Hrvatska enciklopedija) ile DBI/Treccani'de. Kartta 1630 (veba adagi/Senato karari) kullaniliyorsa o yil HE'de yok, yalniz DBI; kart 1630'u 'adak/karar', 1631'i 'insaat' diye ayirmali. 'Kendini hep onunla tanitti' ayrintisi ikinci kaynakta yok. Bağlanan madde 'Büyük veba' (1630-01-01); kart kiliseyi/mimarı anlatır. Senato adak kararı (arama özetinde 22 Ekim 1630) ve temel atma OKUNMADI, yazılmadı. DBI 'Contarini, Nicolò' okunmadı." },
 
 {
   "id": "venedik-sebep-kandiye-1669",
