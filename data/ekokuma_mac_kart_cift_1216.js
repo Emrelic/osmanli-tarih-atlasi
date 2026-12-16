@@ -73,5 +73,25 @@ window.EKOKUMA_MAC_KART_CIFT_1216 = [
   kesinlik: "kesin",
   kaynak: "U.S. National Park Service, Puʻukoholā Heiau NHS, \"Liholiho (Kamehameha II)\", nps.gov/puhe/learn/historyculture/kamehameha2.htm · U.S. National Library of Medicine, Native Voices timeline, nlm.nih.gov/nativevoices/timeline/267.html",
   ic_not: "NLM, Kaʻahumanu'nun 'Hıristiyan değerlerini yaymak için' kaldırdığını yazar; misyonerler 1820'de geldiğinden bu gerekçe kartta KULLANILMADI. Olay günü (ay) iki sayfada verilmiyor; atlas maddesinin 1819-11-01 günü burada teyit edilmedi (arama sonuçları Ekim/Kasım ayrışıyor). Sayfalar WebFetch ile okundu."
+},
+{
+  id: "mc1216-koniggratz-1866", tur: "savas-hikayesi", yayin_adayi: false,
+  baslik: "Königgrätz 1866: telgraf, demiryolu ve arkadan dolan tüfek",
+  olay: ["1866-07-03|Königgrätz (Sadowa) Muharebesi: Prusya Avusturya ve Saksonya'yı yendi", "1866-07-03|Königgrätz — Almanya'daki üstünlüğün kaybı", "1866-07-03|Königgrätz bozgununun Ausgleich'i kaçınılmaz kılması"],
+  kisa: "3 Temmuz 1866'da Bohemya'da Prusya orduları, Benedek komutasındaki Avusturya-Sakson ordusunu kesin biçimde yendi.",
+  metin: "Genelkurmay başkanı Helmuth von Moltke, büyük birlikleri telgraf ve demiryoluyla hızla Bohemya'nın kuzeyine aktardı; ayrı yürüyen üç Prusya ordusu savaş alanında birleşti. Deutsches Historisches Museum'a göre iki tarafta yaklaşık 200.000'er asker karşı karşıya geldi. Prusya piyadesinin arkadan dolan tüfeği dakikada beş-altı atış yapabiliyor, Avusturya'nın namludan dolan tüfeği ise iki-üç atışta kalıyordu; buna karşılık Avusturya topçusu yivliydi. Avusturya yaklaşık 45.000 asker, Prusya ise yaklaşık 9.000 asker yitirdi; iki kaynak da ayrıntıda farklı kalemler verse de kaybın Avusturya aleyhine ağır olduğunda birleşir. Benedek güneydoğuya çekildi, Prusyalılar Pressburg'a doğru ilerledi; ikmal sıkıntısı ve kolera ile diplomatik görüşmeler araya girdi. 23 Ağustos'taki Prag Antlaşması savaşı bitirdi, Avusturya Alman siyasetinin dışında kaldı ve 1871'deki birleşmenin yolu açıldı.",
+  kesinlik: "kesin",
+  kaynak: "Arnulf Scriba, \"Königgrätz 1866\", LeMO, Deutsches Historisches Museum, dhm.de/lemo/kapitel/reaktionszeit/deutscher-bund-und-nationale-frage/koeniggraetz-1866 · Nathan J. Latta, \"Battle of Königgrätz\", EBSCO Research Starters (2023), ebsco.com/research-starters/military-history-and-science/battle-koniggratz",
+  ic_not: "Gün iki kaynakta 3 Temmuz (EBSCO girişi 3-4 der). Kayıp: DHM Avusturya 43.000, Saksonya 1.500, Prusya 2.000 ölü + 7.000; EBSCO Avusturya ~45.000, Prusya ~9.000. Mevcut kuvvet: DHM ~200.000'er, EBSCO toplam ~475.000 (Prusya ~255.000): ayrışma var, kartta DHM rakamı. Sayfalar WebFetch ile okundu."
+},
+{
+  id: "mc1216-arktik-adalar-1880", tur: "hukuk-kurum", yayin_adayi: false,
+  baslik: "Sınırı çizilmeden devredilen adalar: Arktik 1880",
+  olay: ["1880-09-01|Britanya, Arktik Takımadalar'ı Kanada'ya devretti"],
+  kisa: "Britanya 31 Temmuz 1880 tarihli emirnameyle Kuzey Amerika'da Kanada'ya henüz katılmamış bütün topraklarını, adalarıyla birlikte, 1 Eylül'den itibaren Kanada'ya bağladı.",
+  metin: "Kraliçe Victoria'nın Wight Adası'ndaki Osborne House'ta çıkardığı emirname, Newfoundland sömürgesi ve bağlıları dışında Kuzey Amerika'daki bütün Britanya toprak ve mülklerini komşu adalarla birlikte Kanada Dominyonu'na kattı; bu topraklarda, uygulanabildiği ölçüde Kanada yasaları geçerli olacaktı. Devrin kökü Kanada Parlamentosu'nun Mayıs 1878'de gönderdiği talep metnine uzanır. Gordon W. Smith'in resmî yazışmalara dayanan incelemesine göre Amirallik hidrografı Ocak 1879'da Britanya iddiasının 78°30' kuzey enleminde durmasını, kısmen Amerikan kutup keşiflerine saygıyla, önerdi; sonunda yetkililer toprağı kesin olarak tanımlamaktan vazgeçti. Bu yüzden emirname sınır çizmeden genel bir ifade kullandı. 1895'te çıkarılan Colonial Boundaries Act bu tür emirnameyle yapılan ilhakları doğruladı; aynı yıl Kanada Ungava, Yukon, Mackenzie ve Franklin geçici bölgelerini kurdu.",
+  kesinlik: "kesin",
+  kaynak: "Gordon W. Smith, \"The Transfer of Arctic Territories from Great Britain to Canada in 1880\", Arctic 14/1 (1961), s. 62-65 (metin canadianmysteries.ca/sites/franklin/archive/text/TransferTerritories_en.htm) · Adjacent Territories Order, 31 Temmuz 1880, PrimaryDocuments.ca, primarydocuments.ca/adjacent-territories-order/",
+  ic_not: "Yürürlük 1 Eylül 1880 ve emirname günü 31 Temmuz iki yerde aynı. Smith'in PDF'i (AINA) taranmış görüntü; metin canadianmysteries kopyasından WebFetch ile okundu."
 }
 ];
