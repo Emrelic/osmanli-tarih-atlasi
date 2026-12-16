@@ -1,0 +1,201 @@
+[
+ {
+  "kimlik": "ÖNERİ-001",
+  "durum": "ONERILEBILIR",
+  "bolge": "3 Güney Amerika/And",
+  "t": "0600-01-01",
+  "hassasiyet": "yil (en geç; 'shortly before AD 600')",
+  "b": "Wari kuvvetleri Moquegua vadisi yaylasına girer; Cerro Baúl kolonisi kurulur (en geç ≈600)",
+  "d": "Moseley ve ark.na göre Wari kuvvetleri Moquegua vadisinin yaylalarına 'milâdî 600'den kısa süre önce' girdi ve koloni yaklaşık 600-1000 arasında dört yüzyıl sürdü. Valverde ve ark. Wari devletinin Ayacucho'da yaklaşık 600'de kurulduğunu, Orta Ufuk'un 650-1100 arasına düştüğünü yazar.",
+  "devlet": "wari",
+  "yer_ad": "Cerro Baúl (Moquegua), Peru",
+  "yer_kon": null,
+  "kaynak": "(1) Moseley M. E., Nash D. J., Williams P. R., deFrance S. D., Miranda A., Ruales M., «Burning down the brewery: Establishing and evacuating an ancient imperial colony at Cerro Baúl, Peru», PNAS 102(48), 2005, s.17264-17271, doi:10.1073/pnas.0508673102, https://pmc.ncbi.nlm.nih.gov/articles/PMC1297684/ (tam metin okundu; 'shortly before A.D. 600', 'between ca. A.D. 600 and 1000') · (2) Valverde G., Barreto Romero M. I., Flores Espinoza I., Cooper A., Fehren-Schmitz L., Llamas B., Haak W., «Ancient DNA Analysis Suggests Negligible Impact of the Wari Empire Expansion in Peru's Central Coast during the Middle Horizon», PLoS ONE 11(6): e0155508, 2016, doi:10.1371/journal.pone.0155508, https://pmc.ncbi.nlm.nih.gov/articles/PMC4889149/ (okundu; 'Wari state established in Ayacucho around 600 AD'; MH 650-1100) · (3) Lima M. ve ark., PLoS ONE 18(11): e0278730, 2023, doi:10.1371/journal.pone.0278730, https://pmc.ncbi.nlm.nih.gov/articles/PMC10688747/ (okundu; 'Middle Horizon AD ~600-1000'; SHCal20)",
+  "ic_not": "çift teyit: Moseley vd. 2005 (Moquegua, ≈600 öncesi) + Valverde vd. 2016 (Ayacucho ≈600) [+ Lima vd. 2023 OH 600-1000]. KONVANSİYON: kaynaklar kalibre milâdî yıl verir; Moseley 2005 metni kalibrasyon yöntemini açıklamaz (Tablo 1 BP + 1σ/2σ), Valverde OxCal 4.2 IntCal13/SHCal13, Lima SHCal20. t=0600 'en geç' beyanıdır, ölçülmüş tek yıl değil; OH başlangıcı kaynaklar arasında 600/650 oynar (Valverde 650-1100, Lima ~600-1000) — hakemli seçim: iki kaynakta 'yaklaşık 600'. MÜKERRER TARAMASI: m-002828 (Cerro Baúl iki evre ≈800) ve m-004117 (Wari+Tiwanaku gerileme ≈1000) farklı olay; bu madde koloninin KURULUŞU. Kaynak 1'de koloni yılı için gün/yıl yok, 'yalnız yıl teyitli; gün teyitsiz'."
+ },
+ {
+  "kimlik": "ÖNERİ-002",
+  "durum": "ONERILEBILIR",
+  "bolge": "3 Güney Amerika/And",
+  "t": "1010-01-01",
+  "hassasiyet": "yil (aralık AD 970-1050, %95)",
+  "b": "Tiwanaku kentinde kalıcı iskân sona erer: kent çapında hızlı çöküş (≈1010-1050)",
+  "d": "Marsh ve ark.nın Bayes modeli Tiwanaku'da kalıcı yerleşimin sonunu yaklaşık 1010'a (970-1050, %95) koyar; çöküş kent genelinde yaklaşık 20 yılda gerçekleşti. Arkush ve Lima ve ark. Wari ve Tiwanaku'nun çöküşünü bağımsız olarak yaklaşık 1000'e yerleştirir.",
+  "devlet": "tiwanaku",
+  "yer_ad": "Tiwanaku, Bolivya",
+  "yer_kon": null,
+  "aralik": {
+   "bas": "0970-01-01",
+   "son": "1050-01-01",
+   "guven": "95",
+   "tur": "kalibre-14C (Bayes)"
+  },
+  "kaynak": "(1) Marsh E. J., Vranich A., Blom D., Bruno M., Davis K., Augustine J., Couture N. C., Ancapichún S., Knudson K. J., Popović D., Cunietti G., «The center cannot hold: A Bayesian chronology for the collapse of Tiwanaku», PLoS ONE 18(11): e0288798, 2023, doi:10.1371/journal.pone.0288798, https://pmc.ncbi.nlm.nih.gov/articles/PMC10664893 (tam metin ilk 100 bin karakter okundu; 'end of permanent residence ~AD 1010 (970-1050, 95%)'; 'rapid, city-wide collapse at ~AD 1010-1050'; SHCal20+IntCal20 karışımı) · (2) Arkush E., «War, Chronology, and Causality in the Titicaca Basin», Latin American Antiquity 19(4), 2008, s.339-373, doi:10.1017/S1045663500004338, https://www.cambridge.org/core/journals/latin-american-antiquity/article/war-chronology-and-causality-in-the-titicaca-basin/8E60EC1A9071164BF73C5CEBB74D9828 (özet okundu: 'collapse of ... Wari and Tiwanaku around A.D. 1000'; tam metin PDF okunmadı) · (3) Lima M. ve ark., PLoS ONE 18(11): e0278730, 2023, https://pmc.ncbi.nlm.nih.gov/articles/PMC10688747/ (okundu; 'demise of the Tiwanaku and Wari empires in AD ~1000')",
+  "ic_not": "çift teyit: Marsh vd. 2023 + Arkush 2008 (özet) + Lima vd. 2023. KONVANSİYON: kalibre milâdî yıl (SHCal20/IntCal20 karışımı, Marsh); t=ARALIK→ORTA NOKTA (970-1050 → 1010). Marsh çöküşü ŞEHRİN çöküşü olarak niteler, devletin değil. MÜKERRER TARAMASI: m-004117 'Wari ve Tiwanaku gerilemeye girer (≈1000)' (Moseley, 10 yıl fark, kapsam: iki imparatorluk gerilemesi) ve m-005127 'kuraklık MS 1100' (başka olay) VAR; bu madde Marsh 2023'ün yeni, daha kesin kent-sonu tarihi — ÖNERİ: m-004117'ye ek madde ya da düzeltme-beyanı olarak ele alınmalı, KASA kararı."
+ },
+ {
+  "kimlik": "ÖNERİ-003",
+  "durum": "ONERILEBILIR",
+  "bolge": "3 Güney Amerika/And",
+  "t": "0200-01-01",
+  "hassasiyet": "yil (kaynaklar arası 200/300 farkı beyanlı)",
+  "b": "Moche geleneği kuzey kıyısında belirginleşir (≈cal AD 200; kaynaklara göre 200-300)",
+  "d": "Koons ve Alex'in Bayes modelleri mutlak tarihlere göre Moche uygarlığının kalibre 200-900 arasına yayıldığını gösterir. Olah ve ark. Moche'yi yaklaşık 200-850, Quilter ve ark. yaklaşık 300-950 olarak verir.",
+  "devlet": "moche",
+  "yer_ad": "Peru kuzey kıyısı",
+  "yer_kon": null,
+  "kaynak": "(1) Koons M. L., Alex B. A., «Revised Moche Chronology Based on Bayesian Models of Reliable Radiocarbon Dates», Radiocarbon 56(3), 2014, s.1039-1055, doi:10.2458/56.16919, https://www.cambridge.org/core/journals/radiocarbon/article/revised-moche-chronology-based-on-bayesian-models-of-reliable-radiocarbon-dates/B7D194E701B349C52952B1F0E795A755 (yalnız özet okundu: 'Moche civilization appears to have spanned between cal AD 200-900'; tam metin ücretli, okunmadı) · (2) Olah G., Bover P., Llamas B., Heiniger H., Segura Llanos R., Shimada I., «Ancient DNA and spatial modeling reveal a pre-Inca trans-Andean parrot trade», Nature Communications 17, 2117, 2026, doi:10.1038/s41467-026-69167-9, https://pmc.ncbi.nlm.nih.gov/articles/PMC12976122 ('Moche (Mochica; ca. 200-850 CE)') · (3) Quilter J. ve ark., «Family relations of Moche elite burials on the North Coast of Peru (~500 CE)», PNAS 122(1): e2416321121, 2025, doi:10.1073/pnas.2416321121, https://pmc.ncbi.nlm.nih.gov/articles/PMC11725780/ ('circa 300 to 950 CE'; SHCal20, OxCal 4.4)",
+  "ic_not": "çift teyit: Koons-Alex 2014 (200) + Olah vd. 2026 (200); Quilter vd. 2025 300 verir. HAKEMLİ KARAR: iki kaynak 200, bir kaynak 300 → 200 seçildi; Koons-Alex yalnız ÖZETTEN okundu (Bayes model ayrıntısı okunmadı) — bu yüzden madde 'tarih ≈' ve KASA/LAB tam metin teyidi önerilir. Quilter'in 300'ü Millaire (PNAS 107(14), 2010) 'multivalley expansionist state around A.D. 300' ile örtüşür (Millaire bunu önceki araştırmaya atfeder). KONVANSİYON: kalibre milâdî yıl; Koons-Alex kalibrasyon eğrisi özette yok (okunmadı). MÜKERRER: m-003055 (Huacas de Moche sonu ≈850) var, bu başlangıç maddesi farklı olay. Moche tek devlet değil, bağımsız siyasetler kümesi olabilir (Koons-Alex özet ve Millaire) — 'devlet' yerine 'kültür/gelenek' ifadesi kullanıldı."
+ },
+ {
+  "kimlik": "ÖNERİ-004",
+  "durum": "ONERILEBILIR",
+  "bolge": "3 Güney Amerika/And",
+  "t": "1420-01-01",
+  "hassasiyet": "yil (aralık AD 1401-1437, %95 hpd)",
+  "b": "Inka yönetimi Yukarı Loa havzasında (Kuzey Şili) başlar (≈1420, geleneksel kronolojiden önce)",
+  "d": "Murphy ve ark.nın 34 radiocarbon tarihli Bayes modeli Inka yönetiminin Yukarı Loa'da başlangıcını 1401-1437 (%95), ortanca 1420 olarak verir. Marsh ve ark. benzer biçimde Ekvador (Chamical) ve Arjantin (Mendoza) için geleneksel 1463/1471 tarihlerinden önceki başlangıçlar bulur.",
+  "devlet": "inka-imparatorlugu",
+  "yer_ad": "Yukarı Loa Nehri bölgesi, Şili",
+  "yer_kon": null,
+  "aralik": {
+   "bas": "1401-01-01",
+   "son": "1437-01-01",
+   "guven": "95",
+   "tur": "kalibre-14C (Bayes)"
+  },
+  "kaynak": "(1) Murphy B., Salazar D., Dee M. W., Hayashida F. M., Troncoso A., Parcero-Oubiña C., Berenguer J., Erdil P., «A high-precision radiocarbon chronology of Inka rule in the Upper Loa River Region of northern Chile», Radiocarbon, 2024 (ilk yayın 14 Ekim 2024), doi:10.1017/RDC.2024.91, https://cambridge.org/core/services/aop-cambridge-core/content/view/S0033822224000912 (PDF indirilip metni okundu; özet + yöntem; 'AD 1401-1437 (95% hpd), median AD 1420', OxCal 4.4, SHCal20) · (2) Marsh E. J., Kidd R., Ogburn D., Durán V., «Dating the Expansion of the Inca Empire: Bayesian Models from Ecuador and Argentina», Radiocarbon 59(1), 2017, s.117-140, doi:10.1017/RDC.2016.118, https://www.cambridge.org/core/product/0BBB00F5551A6C9506DC30D5204BD656 (özet okundu: Chamical cal AD 1410-1480; Mendoza cal AD 1350-1440; geleneksel 1463/1471'den erken)",
+  "ic_not": "çift teyit: Murphy vd. 2024 (Şili) + Marsh vd. 2017 (Ekvador/Arjantin; BÖLGESEL FARKLI model, aynı yöne işaret eder). KONVANSİYON: kalibre milâdî yıl, SHCal20 (Murphy; ITCZ gerekçesi ve karışık eğri duyarlılığı makalede tartışılır). t=ARALIK→ORTA NOKTA (1401-1437→1419≈ortanca 1420, kaynağın ortancası alındı). UYARI: Inka kronolojisi tartışmalıdır; geleneksel kronoloji (Rowe: Pachacuti ≈1438; Tupac Inka ≈1471) 'post hoc etnotarihsel'dir (Murphy özeti). Atlas künyesindeki Inka tarihleriyle ÇELİŞKİ olasıdır — KASA kontrol etsin; madde yalnız 'bölgesel kuruluş' tanıklığıdır, imparatorluğun tümü için değil."
+ },
+ {
+  "kimlik": "ÖNERİ-005",
+  "durum": "ONERILEBILIR",
+  "bolge": "3 Güney Amerika/And",
+  "t": "1470-01-01",
+  "hassasiyet": "yil (kaynaklar 'yaklaşık 1470' / '1460-70')",
+  "b": "Inka Chachapoya ülkesini boyunduruk altına alır (≈1460-1470)",
+  "d": "Wild ve ark.na göre Chachapoya halkı bölgede yaklaşık 800'den beri oturmaktaydı ve Inka onları yaklaşık 1470'te fethetti; Olah ve ark. aynı olayı yaklaşık 1460-70 diye verir. Laguna de los Cóndores'te Inka dönemine ait 14C tarihleri ve mezar geleneği değişimi Inka iskânını gösterir.",
+  "devlet": "inka-imparatorlugu",
+  "yer_ad": "Chachapoya ülkesi (Amazonas), Peru",
+  "yer_kon": null,
+  "kaynak": "(1) Wild E. M., Guillén S., Kutschera W., Seidler H., Steier P., «Radiocarbon dating of the Peruvian Chachapoya/Inca site at the Laguna de los Condores», Nuclear Instruments and Methods in Physics Research B 259, 2007 (çevrimiçi 11.02.2007), https://lehre4.rad.univie.ac.at/share/WWW_Exchange/SEKRETARIAT/Publikationen/Publikationen%20-%20Nur%20VERA/Electronic%20version%20of%20Papers/0116_Radiocarbon%20dating%20of%20the%20Peruvian%20Chachapoya_Inca%20site%20at%20the%20Laguna%20de%20los%20Condores.pdf (PDF metni okundu: 'Chachapoya ... from about 800 AD on'; 'the Inca who conquered the region around 1470 AD'; 27 AMS tarihi, Inka dönemi kullanımı) · (2) Olah G. ve ark., Nature Communications 17, 2117, 2026, doi:10.1038/s41467-026-69167-9, https://pmc.ncbi.nlm.nih.gov/articles/PMC12976122 ('Chachapoyas culture that was subjugated by the Incas around 1460-70 CE'; 'Late Horizon ca. 1470-1533 CE')",
+  "ic_not": "çift teyit: Wild vd. 2007 (≈1470) + Olah vd. 2026 (1460-70). KONVANSİYON: kalibre milâdî yıl (Wild: VERA 14C-AMS, kalibre aralıklar tablosunda %95,4); 'fetih yılı' ölçülmüş değil, literatürdeki yaklaşık tarihtir (iki kaynakta da 'around'); t=1470-01-01 'yalnız yıl teyitli; gün teyitsiz'. Murphy 2024 ve Marsh 2017 radyokarbon kronolojisi geleneksel fetih tarihlerini kaydırdığını gösterir (ÖNERİ-004) — bölgesel fetih tarihi hâlâ ≈1460-1470 kuşağında kaldığı için çelişki beyanıyla birlikte yazılır. Dinî/ritüel içerikli mumya ayrıntısı bilerek maddeye alınmadı."
+ },
+ {
+  "kimlik": "ÖNERİ-006",
+  "durum": "ONERILEBILIR-KISMI-BAGIMSIZ",
+  "bolge": "3 Güney Amerika/And",
+  "t": "-0299-01-01",
+  "hassasiyet": "yil (aralık MÖ 400-200; t=orta nokta MÖ 300)",
+  "b": "Cerro del Gentil'de (Chincha) geç Paracas dönemi batık avlu ve topluluk ziyafetleri (≈MÖ 400-200)",
+  "d": "Tantaleán ve ark. ile Stanish ve ark., Chincha vadisindeki Cerro del Gentil höyüğünde geç Paracas batık avlusunun bir dizi radiocarbon tarihle MÖ 4.-3. yüzyıllara (≈MÖ 400-200) oturduğunu bildirir; Paracas MÖ 8.-3. yüzyıllar arası bir toplum olarak anılır.",
+  "devlet": "paracas-kultur",
+  "yer_ad": "Cerro del Gentil, Yukarı Chincha vadisi, Peru",
+  "yer_kon": null,
+  "aralik": {
+   "bas": "-0399-01-01",
+   "son": "-0199-01-01",
+   "guven": "belirsiz",
+   "tur": "kalibre-14C"
+  },
+  "kaynak": "(1) Tantaleán H., Stanish C., Rodríguez A., Pérez K., «The Final Days of Paracas in Cerro del Gentil, Chincha Valley, Peru», PLoS ONE 11(5): e0153465, 2016, doi:10.1371/journal.pone.0153465, https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0153465 (okundu: 'late Paracas (400-200 BCE) sunken patio'; 'Paracas Cavernas ... began no later than 550 BCE'; Topará ca. 200 BCE-AD 100; kalibrasyon eğrisi metinde adlandırılmıyor) · (2) Stanish C., Tantaleán H., Knudson K., «Feasting and the evolution of cooperative social organizations circa 2300 B.P. in Paracas culture, southern Peru», PNAS 115(29): E6716-E6721, 2018, doi:10.1073/pnas.1806632115, https://pmc.ncbi.nlm.nih.gov/articles/PMC6055157/ (okundu: 'the later Paracas period ~400-200 BCE'; 'Paracas ... circa the eighth to third century BCE')",
+  "ic_not": "KISMİ teyit: iki makale AYNI kazı projesinin (Tantaleán/Stanish, Cerro del Gentil) yayınlarıdır — BAĞIMSIZ değil; yine de iki ayrı hakemli dergide aynı tarih. Bağımsız üçüncü kaynak (Unkel vd. 2007, Radiocarbon 49(2), Paracas/Nasca AMS kronolojisi) okunmadı. KONVANSİYON: MÖ astronomik yıl yazımı (MÖ 300 → -0299); BP→takvim dönüştürmesi yapılmadı, kaynaklar BCE verir; kalibrasyon eğrisi Tantaleán 2016 ve Stanish 2018 metninde belirtilmemiş. MÜKERRER: olaylar_arkeoloji_d3-amerika-pasifik.js'te Paracas 'yerleşik düzey -0789' ve 'Geç Paracas sona erer -0039' var; bu madde ayrı olay (Cerro del Gentil ziyafet avlusu), ancak 'sona erer' maddesiyle (-0039) 160 yıl tutarsızlığı var → KASA o maddenin kaynağını denetlesin."
+ },
+ {
+  "kimlik": "ÖNERİ-007",
+  "durum": "ONERILEBILIR-KISMI-BAGIMSIZ",
+  "bolge": "3 Güney Amerika/And",
+  "t": "0180-01-01",
+  "hassasiyet": "yil (Marsh 2023: medyan AD 180, %95 40-320; Marsh 2012: AD 110, 1σ 50-170)",
+  "b": "Tiwanaku Titicaca havzasında kurulur (≈AD 110-180; eski ≈MÖ 300 tarihi reddedilir)",
+  "d": "Marsh'ın Bayes modelleri Tiwanaku'nun kuruluşunu eski kabul edilen ≈MÖ 300 yerine yaklaşık milâdî 110-180'e koyar; 600 civarında bölgenin başlıca göç merkezi olur.",
+  "devlet": "tiwanaku",
+  "yer_ad": "Tiwanaku, Bolivya",
+  "yer_kon": null,
+  "aralik": {
+   "bas": "0040-01-01",
+   "son": "0320-01-01",
+   "guven": "95",
+   "tur": "kalibre-14C (Bayes)"
+  },
+  "kaynak": "(1) Marsh E. J., «A Bayesian Re-Assessment of the Earliest Radiocarbon Dates from Tiwanaku, Bolivia», Radiocarbon 54(2), 2012, s.203-218, doi:10.2458/azu_js_rc.v54i2.15826, https://www.cambridge.org/core/journals/radiocarbon/article/bayesian-reassessment-of-the-earliest-radiocarbon-dates-from-tiwanaku-bolivia/573C3AD785E47B14DE6285C17888AA2E (yalnız özet okundu: 'most likely around AD 110 (50-170, 1σ)'; 'consensus ... around 300 BC') · (2) Marsh E. J. ve ark., PLoS ONE 18(11): e0288798, 2023, https://pmc.ncbi.nlm.nih.gov/articles/PMC10664893 ('Tiwanaku was founded around ~AD 180 and around ~AD 600, it became the region's principal destination for migrants'; Tablo 1 medyan AD 180 (95%: 40-320); SHCal20/IntCal20 karışımı)",
+  "ic_not": "KISMİ teyit: iki kaynak AYNI yazarın (Marsh) farklı veri/modelleridir (2012: iki bağımsız kazıdan iki Bayes modeli; 2023: 102 tarih, 45 yayımlanmamış) — farklı yazar ekibi/bağımsız ikinci grup bulunamadı. 2012 makalesinin tam metni ve kalibrasyon eğrisi okunmadı (arşiv yönlendirmesi). HAKEMLİ SEÇİM: daha yeni ve daha geniş veri (2023) → t=AD 180; 2012 AD 110 ile %95 aralığı örtüşür; aralık 40-320 'aralik' alanına yazıldı. KONVANSİYON: kalibre milâdî yıl. Kuruluş 'yerleşimin başlangıcı' tarihidir, devlet kuruluşu değildir (devlet olgunlaşması ≈600 sonrası). MÜKERRER: yok (Tiwanaku kuruluş maddesi bulunmadı)."
+ },
+ {
+  "kimlik": "ADAY-008",
+  "durum": "TEK-BAGIMSIZ-KAYNAK-ONERILMEZ",
+  "bolge": "3 Güney Amerika/And",
+  "t": "0500-01-01",
+  "b": "Señora de Cao ve akrabalarının Moche seçkin gömüleri (≈500)",
+  "d": "Quilter ve ark.nın Bayes modeli beş gömüyü ≈500 CE'ye (440-540, %95), B4'ü ≈460'a (390-500) koyar.",
+  "devlet": "moche",
+  "kaynak": "Quilter J. ve ark., PNAS 122(1): e2416321121, 2025, https://pmc.ncbi.nlm.nih.gov/articles/PMC11725780/ (okundu; SHCal20, OxCal 4.4, ΔR −270±72)",
+  "ic_not": "Tek kaynak. İkinci bağımsız kaynak (ör. Franco/Gálvez, El Brujo yayınları) okunamadı. Ritüel/ölü gömme konusu: hassas alana yaklaşıyor — yalnız tarihleme."
+ },
+ {
+  "kimlik": "ADAY-009",
+  "durum": "TEK-BAGIMSIZ-KAYNAK-ONERILMEZ",
+  "bolge": "3 Güney Amerika/And",
+  "t": "-0199-01-01",
+  "b": "Gallinazo/Virú vadisinde işlevsel devletin ortaya çıkışı (MÖ 2. yüzyıl)",
+  "d": "Millaire'e göre Virú vadisinde bir devlet büyük olasılıkla MÖ 2. yüzyılda ortaya çıktı; Huaca Gallinazo MÖ 1. yüzyıldan MS 7. yüzyıla iskân edildi.",
+  "devlet": "(kimlik yok: gallinazo/virú)",
+  "kaynak": "Millaire J.-F., «Primary State Formation in the Virú Valley, North Coast of Peru», PNAS 107(14), 2010, s.6186-6191, doi:10.1073/pnas.0911226107, https://pmc.ncbi.nlm.nih.gov/articles/PMC2851941/ (okundu; INTCAL04, 2σ)",
+  "ic_not": "Tek kaynak; ikinci bağımsız yayın bulunamadı/okunamadı. 'Devlet' yorum, kaynak 'probably' der. t aralıktan: MÖ 200-101 (2. yy) → orta nokta eşleştirmesi KASA kararı."
+ },
+ {
+  "kimlik": "ADAY-010",
+  "durum": "TEK-BAGIMSIZ-KAYNAK-ONERILMEZ",
+  "bolge": "3 Güney Amerika/And",
+  "t": "0800-01-01",
+  "b": "Wari Lima/Huaca Pucllana'da yerleşir (≈800-1000)",
+  "d": "Valverde ve ark.: Wari kültürü Huaca Pucllana'da Orta Ufuk'ta (800-1000) ikinci yerleşim tabakasını oluşturur; Lima kültürü (500-700) öncesinde yerleşikti.",
+  "devlet": "wari",
+  "kaynak": "Valverde ve ark., PLoS ONE 11(6): e0155508, 2016, https://pmc.ncbi.nlm.nih.gov/articles/PMC4889149/ (okundu)",
+  "ic_not": "Tek kaynak; arkeolojik tabaka tarihi, devlet kuruluşu değil."
+ },
+ {
+  "kimlik": "ADAY-011",
+  "durum": "TEK-BAGIMSIZ-KAYNAK-ONERILMEZ",
+  "bolge": "3 Güney Amerika/And",
+  "t": "0850-01-01",
+  "b": "Sicán kültürü kuzey kıyısında başlar (≈850-1375)",
+  "d": "Olah ve ark. Sicán kültürünü 850-1375 CE arasına koyar.",
+  "devlet": "sican",
+  "kaynak": "Olah G. ve ark., Nature Communications 17, 2117, 2026, https://pmc.ncbi.nlm.nih.gov/articles/PMC12976122 (okundu)",
+  "ic_not": "Tek kaynak; atlasta 'sican' için BOŞLUK beyanı var (BOYALAR eksik) — yeni bağımsız kaynak (Shimada vb.) okunmadı."
+ },
+ {
+  "kimlik": "ADAY-012",
+  "durum": "TEK-BAGIMSIZ-KAYNAK-ONERILMEZ",
+  "bolge": "3 Güney Amerika/And",
+  "t": "1350-01-01",
+  "b": "Inka Mendoza (Arjantin) ve Ekvador'da erken iskân (Mendoza 1350-1440; Chamical 1410-1480)",
+  "d": "Marsh ve ark.: Mendoza'da Inka iskânı cal AD 1350-1440'ta başlar ve 70-230 yıl sürer; Chamical (Ekvador) ilk iskân cal AD 1410-1480.",
+  "devlet": "inka-imparatorlugu",
+  "kaynak": "Marsh E. J. ve ark., Radiocarbon 59(1), 2017, https://www.cambridge.org/core/product/0BBB00F5551A6C9506DC30D5204BD656 (yalnız özet okundu)",
+  "ic_not": "ÖNERİ-004'te yardımcı kaynak olarak kullanıldı; ayrı madde için tam metin gerekli."
+ },
+ {
+  "kimlik": "ADAY-013",
+  "durum": "TEK-BAGIMSIZ-KAYNAK-ONERILMEZ",
+  "bolge": "3 Güney Amerika/And",
+  "t": "1300-01-01",
+  "b": "Titicaca havzasında pukara (tepe kalesi) inşası yaygınlaşır (≈1300 sonrası)",
+  "d": "Arkush: radiocarbon tarihleri tepe kalelerinin Geç Ara Dönem'in geç evresinde, yaklaşık 1300'den sonra yaygınlaştığını gösterir.",
+  "devlet": "(kimlik yok: Kolla/Lupaqa için 'lupaqa-krallik','aymara-senyorlukler' var)",
+  "kaynak": "Arkush E., Latin American Antiquity 19(4), 2008, s.339-373, doi:10.1017/S1045663500004338 (yalnız özet okundu)",
+  "ic_not": "Tek kaynak, yalnız özet; Kolla/Lupaqa bağlantısı kaynakta yok. Savaş konusu — yalnız tarihleme."
+ },
+ {
+  "kimlik": "ADAY-014",
+  "durum": "TEK-BAGIMSIZ-KAYNAK-ONERILMEZ",
+  "bolge": "3 Güney Amerika/And",
+  "t": "-0949-01-01",
+  "b": "Chavín de Huántar/Wacheqsa: Urabarroid evre başlar (≈MÖ 1023-904, %68) — MEVCUT 'başlar' maddesiyle (≈MÖ 1200) ÇELİŞKİ",
+  "d": "Mesía-Montenegro'nun aktardığı Bayes modeli Urabarroid evresinin başlangıcını 1023-904 cal BCE'ye; Janabarroid sonunu 760-581 cal BCE'ye koyar; Wacheqsa ≈1100-550 cal BCE iskân edilmiş.",
+  "devlet": "chavin",
+  "kaynak": "Mesía-Montenegro C., PLoS ONE 21(10): e0361889, 2026, doi:10.1371/journal.pone.0361889, https://pmc.ncbi.nlm.nih.gov/articles/PMC13718927 (ilk 100 bin karakter okundu; model Mesía-Montenegro ve Weber 2024'ten ikincil aktarım)",
+  "ic_not": "İKİNCİL aktarım; Burger 2019 (Latin American Antiquity: Urabarriu 950-800, site ≈950 cal BC kuruldu, ≈400 cal BC terk) yalnız arama özeti olarak görüldü, Cambridge sayfası zaman aşımı: OKUNMADI. Kembel & Haas 2015 (J Archaeol Method Theory 22: 32 AMS, anıtsal inşa ≈1200-500 cal BC) Springer erişim kapısı: OKUNMADI. Mevcut atlas kaydı olaylar_arkeoloji_amerika.js 'Chavín: başlar' -1199 ve 'sona erer' -0499 → düzeltme için Burger+Kembel tam metni lazım."
+ }
+]

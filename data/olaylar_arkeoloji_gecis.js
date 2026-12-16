@@ -180,7 +180,7 @@ window.OLAYLAR_ARKEOLOJI_GECIS = [
   "kesinlik": "yuzyil",
   "odak_yer": [
    "Teotihuacan"
-  ]
+  ], ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: Atlasın 'sahip dönemi 0550 sona erer' kaydı yalnız gerileme başlangıcıdır; yakılma/devlet çöküşü Cowgill'e göre 600/650 CE. Aynı kaynak iki hassasiyeti ayırır. Bağımsız ikinci kaynak: Beramendi-Orosco vd. 2009 (550), okunmadı. Konvansiyon: radyokarbon/arkeomanyetik, kalibreli yıl. [k2: Cowgill 2015 böl. 9 (okundu): \"By 550 CE or perhaps a little earlier\" nüfus gerileme; yakılma \"around 600/650 CE\"; Beramendi-Orosco vd. 2009 yakılma ~550 (arkeomanyetik); Cowgill: yakılma Metepec fazı sonuna yakın] ÖNERİ (uygulanmadı, karar KASA/Emre): ic_not eki: 'gerileme ≤550, yakılma ~600/650 (Cowgill 2015; Beramendi-Orosco 2009: 550)'; t=0550 'dönem sonu' ise 0600-0650 aralığı gözden geçirilmeli (karar Emre/KASA)"
  },
  { kimlik:"m-002399", onem:4, dunya:1, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0700-01-01",

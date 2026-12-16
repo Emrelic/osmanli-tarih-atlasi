@@ -2962,7 +2962,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   ],
   "d": "Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.",
   "kaynak": "Kennett D. J. ve ark., «Drought-induced civil conflict among the ancient Maya», Nature Communications 13, 3911 (2022), doi:10.1038/s41467-022-31522-x (Europe PMC PMC9296624 tam metin okundu): \"But northern and coastal Maya populations subsequently recovered quickly and the political capital of Mayapan arose and governed from at least 1100 to 1450 cal. CE\" | BEYANLI ÇELİŞKİ: aynı makale '(1200–1450 cal. CE)' de yazar; f=1100 'en az' alt sınırı ve atlas künyesi f=1100.",
-  "sinir_id": []
+  "sinir_id": [], ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: m-005125 ile aynı: Mayapán egemenliğinin başlangıcı 1100 (alt sınır) ↔ 1200 ↔ geleneksel 1263. [k2: Milbrath & Peraza Lope 2003] ÖNERİ (uygulanmadı, karar KASA/Emre): m-005125 ile aynı"
  },
  { "kimlik":"m-005115",
   "t": "1100-01-01",
@@ -4284,7 +4284,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Susan Toby Evans, Ancient Mexico and Central America, 2001, s.139-141 (Tlachihualtepetl evresi CE 700-1200; Olmeca-Xicalanca ele geçişi bu evre içinde; atıf; kitap AÇILMADI, Vikipedi 'Cholula (Mesoamerican site)' aracılığıyla)",
   "gun": "evre başı 700",
   "kesinlik": "yuzyil",
-  "ic_not": "BEYANLI YAKLAŞIKLIK / ZAYIF: devir günü bilinmiyor; 0500-0700 dilimi __BOSLUK__ (kimin elinde olduğu okunmadı)."
+  "ic_not": "BEYANLI YAKLAŞIKLIK / ZAYIF: devir günü bilinmiyor; 0500-0700 dilimi __BOSLUK__ (kimin elinde olduğu okunmadı). || 16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Bkz. CD m-002395: aynı kaynak zinciri; teyit. [k2: McCafferty 2001 (Cotsen/UCLA) Tlachihualtepetl 700-1200 CE]"
  },
  { "kimlik":"m-002396",
   "t": "0700-01-01",
@@ -11643,7 +11643,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   ],
   "d": "Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).",
   "kaynak": "BOŞLUK BEYANI: sahip palenque-baak (renkler.py BOYALAR'da yok → boya gerekli; boya eklenince d:\"palenque-baak\" geri yazılır) · Simon Martin & Nikolai Grube, Chronicle of the Maya Kings and Queens, 2. bsk., Thames & Hudson, Londra 2008 (archive.org: chronicle-2008-martin-grube-ocr, OCR tam metin okundu; alıntılar OCR metninde birebir sınandı), «Palenque»: \"His reign began in 431\" … \"431-435\" | gün OCR '10 Mach 431' (Mart); Jülyen/korelasyon sınanamadı | bitiş = künye palenque-baak t'si 0799-01-01 (Janaab Pakal III 799; M&G 'acceded in 799'; girdi 0814 — dar olan alındı).",
-  "sinir_id": []
+  "sinir_id": [], ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: m-001462 ile aynı olay/gün: 10 Mart 431 = 584285 Jülyen; GMT 584283 ile 8 Mart. Konvansiyon beyanı eksik. [k2: Mesoweb Palenque Rulers (yukarıdaki aynı kaynak)] ÖNERİ (uygulanmadı, karar KASA/Emre): ic_not beyanı (m-001462 ile aynı)"
  },
  { "kimlik":"m-001451",
   "t": "0426-09-08",

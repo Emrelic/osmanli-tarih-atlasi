@@ -1,0 +1,176 @@
+[
+ {
+  "kimlik": "ÖNERİ-001",
+  "bolge": "Avustralya",
+  "t": null,
+  "kesinlik": "belirsiz",
+  "gun": "yaklaşık 65 000 yıl önce (BP; yıl yazılmaz). Aralık: 65 ka (Clarkson 2017) · 53–65 ka (Gandini 2025'in aktardığı aralık)",
+  "tur": "kurulus",
+  "b": "Madjedbebe (Arnhem Land): Avustralya'da bilinen en eski insan yerleşimi tabakası (~65 bin yıl önce)",
+  "d": "Kuzey Avustralya'daki Madjedbebe kaya sığınağında (Mirarr Ülkesi) yeniden kazılan alt tabakalar, OSL tarihlemesiyle yaklaşık 65 000 yıl önceki insan varlığını; öğütme taşları, öğütülmüş aşı boyası ve sapı kenarlı balta başlarını gösterir.",
+  "devlet": "ÖNERİ-YENİ: 'sahul-ilk-yerlesim' (ya da yolngu-aborijin/orta-avustralya-aborijin ile ilişkilendirme Emre/KASA kararı; künye ömrü f/t bu çağı kapsamaz)",
+  "kaynak": "(1) Clarkson C. ve ark. 2017, 'Human occupation of northern Australia by 65,000 years ago', Nature 547: 306-310, doi:10.1038/nature22968 (yazar el yazması PDF: https://faculty.washington.edu/bmarwick/PDFs/Clarkson_Jacobs_Marwick_2017.pdf — TAM METİN OKUNDU). (2) Gandini F. ve ark. 2025, 'Genomic evidence supports the long chronology for the peopling of Sahul', Science Advances 11(48): eady9493, doi:10.1126/sciadv.ady9493, https://pmc.ncbi.nlm.nih.gov/articles/PMC12662211/ (TAM METİN OKUNDU).",
+  "ic_not": "ÇİFT TEYİT (kısmi-bağımsız): k1 = Clarkson ve ark. 2017 (birincil kazı + OSL; özet: 'Human occupation began around 65,000 years ago'; öncesi tahminler 47-60 ka); k2 = Gandini ve ark. 2025 (bağımsız mitogenom çalışması; Clarkson'un 53-65 ka tahminini aktarır, alt yerleşim ufkunda dikey yer değiştirme izleri ve 53-60 ka aralığı olasılığını belirtir, 'uzun kronoloji 60-65 ka' ile 'kısa kronoloji 47-51 ka' ayrımını verir). ÇELİŞKİ BEYANI: tarih tartışmalıdır (53-65 ka); atlas 'yaklaşık 65 ka' ile birlikte 'tartışmalı, en erken tahmin' diye beyan etmelidir. KONVANSİYON: OSL/ka (BP), takvim dönüşümü YAPILMAZ; motor MÖ 9999'dan eski yılı kabul etmediği için t alanı BOŞ bırakıldı (yıl uydurulmadı); gün/yıl alanı yerine 'gun' metni kullanılır. Kaynak 2 adı geçen birincil Nature makalesinin kendisi değildir (ikincil değerlendirme).",
+  "yer_kon": [
+   132.883,
+   -12.5
+  ],
+  "yer_kon_not": "Clarkson 2017 metni: 12°30'S, 132°53'E (~20 m yükseklik)",
+  "okunan": [
+   "Clarkson 2017 tam metin (yazar PDF)",
+   "Gandini 2025 tam metin (PMC)"
+  ]
+ },
+ {
+  "kimlik": "ÖNERİ-002",
+  "bolge": "Avustralya",
+  "t": null,
+  "kesinlik": "belirsiz",
+  "gun": "yaklaşık 46-49 bin yıl önce (BP; yıl yazılmaz)",
+  "tur": "kurulus",
+  "b": "Warratyi kaya sığınağı (Flinders Dağları, Güney Avustralya): iç bölgede yaklaşık 46-49 bin yıl önceki insan varlığı",
+  "d": "Güney Avustralya'nın kurak iç kesimindeki Warratyi sığınağı, pigment buluntularına dayanan OSL ve radyokarbon tarihlemesiyle kıtanın iç bölgelerinin de yaklaşık 46-49 bin yıl önce iskân edildiğini gösterir.",
+  "devlet": "ÖNERİ-YENİ: 'sahul-ilk-yerlesim' (ya da guney-avustralya-aborijin; künye ömrü bu çağı kapsamaz)",
+  "kaynak": "(1) Gandini F. ve ark. 2025, Science Advances 11(48): eady9493, https://pmc.ncbi.nlm.nih.gov/articles/PMC12662211/ ('Warratyi ... dated by OSL and radiocarbon to ~49 ka, with artifacts only appearing after 40 ka') — TAM METİN OKUNDU. (2) Salles T. ve ark. 2024, 'Physiography, foraging mobility, and the first peopling of Sahul', Nature Communications 15: 3430, doi:10.1038/s41467-024-47662-1, https://pmc.ncbi.nlm.nih.gov/articles/PMC11039755/ ('presence of humans in the southern interior of the continent by 46 ka') — TAM METİN OKUNDU.",
+  "ic_not": "ÇİFT TEYİT (iki ikincil kaynak; birincil Hamm ve ark. 2016 Nature OKUNMADI). k1 = Gandini 2025: ~49 ka; k2 = Salles 2024: 46 ka (kendi Warratyi atfına göre). İki kaynağın değerleri farklı: 46 ve ~49 ka → atlas 'yaklaşık 46-49 ka' yazmalı; hakem kararı için birincil makale (Hamm 2016) okunmalı. KONVANSİYON: ka BP, takvim dönüşümü yapılmaz; t alanı boş (motor eski yılı kabul etmez).",
+  "yer_kon": null,
+  "okunan": [
+   "Gandini 2025 tam metin",
+   "Salles 2024 tam metin"
+  ]
+ },
+ {
+  "kimlik": "ÖNERİ-003",
+  "bolge": "Okyanusya/Pasifik",
+  "t": "-1349-01-01",
+  "kesinlik": "yuzyil",
+  "gun": "MÖ ~1350 (aralık: 3500-3100 cal BP ≈ MÖ ~1550-1150; orta nokta)",
+  "tur": "kurulus",
+  "b": "Mariana Adaları'na ilk insan iskânı (Ritidian, Guam): Uzak Okyanusya'nın en eski yerleşimlerinden",
+  "d": "Guam'daki Ritidian alanında, 3500-3100 yıl öncesine (radyokarbon) tarihlenen 'Marianas Red' çanak-çömlek üzerinde pirinç fitolitleri bulunmuştur; Filipinler'den yaklaşık 2300 km açık deniz yolculuğuyla gelen ilk Mariana halkı Uzak Okyanusya'nın en eski sakinleri arasındadır.",
+  "devlet": "chamorro (mevcut kimlik; künye f/t bu çağı kapsamıyorsa ÖNERİ-YENİ: 'kadim-marianalar')",
+  "kaynak": "(1) Carson M.T. ve ark. 2025, 'Earliest evidence of rice cultivation in Remote Oceania: Ritual use by the first islanders in the Marianas 3500 years ago', Science Advances 11(26): eadw3591, doi:10.1126/sciadv.adw3591, https://pmc.ncbi.nlm.nih.gov/articles/PMC12189969/ — TAM METİN OKUNDU. (2) Almeida M. ve ark. 2025, 'Leveraging known Pacific colonisation times to test models for the ancestry of Southeast Asians', Scientific Reports 15: 37044, doi:10.1038/s41598-025-20856-3, https://pmc.ncbi.nlm.nih.gov/articles/PMC12550076/ ('Marianas ... first settled at a similar date [~3.25 ka]') — TAM METİN OKUNDU. (3) Liu Y.-C. ve ark. 2026, 'Papuan admixture predated the settlement of Palau', Cell (PMC13025617) ('The first people reached Remote Oceania before 3000 BP, arriving roughly simultaneously in the southwest Pacific, the Marianas Archipelago, and Palau') — TAM METİN OKUNDU.",
+  "ic_not": "ÇİFT TEYİT (3 kaynak): k1 = Carson 2025 (Ritidian, radyokarbon 3500-3100 yıl önce; sitenin en eski katmanlarının derinde gömülü olduğunu, bilinen en eski Mariana buluntularının ise 3500 yıl önceki iskâna işaret ettiğini söyler); k2 = Almeida 2025 (~3.25 ka, Lapita'nın Bismarck başlangıcına yakın tarih); k3 = Liu 2026 (3000 BP öncesi). KONVANSİYON: cal BP → takvim: yıl = 1950 − BP; aralık orta noktası 3300 BP → MÖ 1350 → astronomik −1349 (VERI-YAPISI MÖ yazım kuralı); kesinlik yüzyıl. gun metni: 'MÖ ~1350 (3500-3100 cal BP)'. Carson'ın radyokarbon aralığı Ritidian'ın pirinç-çanak buluntusuna aittir, tüm adaların iskânına değil; 'ilk' iddiası atlasta 'bilinen en eski' diye beyan edilmeli (daha eski katman deniz seviyesi altında kalmış olabilir).",
+  "yer_kon": null,
+  "okunan": [
+   "Carson 2025",
+   "Almeida 2025",
+   "Liu 2026"
+  ]
+ },
+ {
+  "kimlik": "ÖNERİ-004",
+  "bolge": "Okyanusya/Pasifik",
+  "t": "-1249-01-01",
+  "kesinlik": "yuzyil",
+  "gun": "MÖ ~1250 (yaklaşık 3200 BP; Kolonizasyon Dönemi 3200-2800 BP)",
+  "tur": "kurulus",
+  "b": "Palau'ya ilk insan iskânı (Rock Islands ve Babeldaob, ~3200 BP)",
+  "d": "Palau'nun kireçtaşı Rock Adaları ve volkanik Babeldaob adası yaklaşık 3200 yıl önce iskân edildi; bu, Mariana Adaları ve Güneybatı Pasifik'in ayrı göç akımlarıyla iskânıyla aynı döneme düşer.",
+  "devlet": "palau (mevcut kimlik; künye ömrü kontrol edilmeli)",
+  "kaynak": "(1) Liu Y.-C. ve ark. 2026, 'Papuan admixture predated the settlement of Palau', Cell, https://pmc.ncbi.nlm.nih.gov/articles/PMC13025617/ ('Humans first occupied Palau's limestone Rock Islands and volcanic Babeldaob about 3200 BP'; 'Colonization Period 3200–2800 BP') — TAM METİN OKUNDU. (2) Almeida M. ve ark. 2025, Scientific Reports 15: 37044, https://pmc.ncbi.nlm.nih.gov/articles/PMC12550076/ ('Mariana Islands and Palau may have been settled coevally') — TAM METİN OKUNDU.",
+  "ic_not": "KISMİ TEYİT: k1 = Liu 2026 (aDNA + arkeolojik dönemleme, 'about 3200 BP'; Tablo S1 Ek Materyal ayrıca okunmadı); k2 = Almeida 2025 (Palau'nun Marianalarla eşzamanlı iskân edilmiş OLABİLECEĞİNİ söyler; sayı vermez). İkinci kaynak olgusal tarih vermediği için 'çift teyit' yazılmaz; KASA/Emre onayıyla 'kısmi' kalır. KONVANSİYON: BP → takvim: yıl = 1950 − BP; 3200 BP → MÖ 1250 → astronomik −1249; kesinlik yüzyıl.",
+  "yer_kon": null,
+  "okunan": [
+   "Liu 2026 tam metin",
+   "Almeida 2025 tam metin"
+  ]
+ },
+ {
+  "kimlik": "ÖNERİ-005",
+  "bolge": "Okyanusya/Pasifik",
+  "t": "-745-01-01",
+  "kesinlik": "yuzyil",
+  "gun": "MÖ ~746 (2785-2607 cal BP, %68 olasılık; orta nokta 2696 BP)",
+  "tur": "kurulus",
+  "b": "Samoa'da Lapita'dan 'Polinezya Düz Seramiği' dönemine geçiş (To'aga, Ofu, Manu'a)",
+  "d": "Manu'a'daki Ofu Adası'nda To'aga alanının yeniden tarihlenmesi, Samoa'da Polinezya Düz Seramiği (Polynesian Plainware) döneminin en erken kullanımını 2785-2607 cal BP arasına yerleştirir; Lapita seramiğinin yerini bu çağda sade seramik alır.",
+  "devlet": "samoa-kralligi (künye ömrü bu çağı kapsamıyorsa ÖNERİ-YENİ: 'batı-polinezya-erken')",
+  "kaynak": "(1) Petchey F., Kirch P.V. 2019, 'The importance of shell: Redating of the To'aga site (Ofu Island, Manu'a) and a revised chronology for the Lapita to Polynesian Plainware transition in Tonga and Samoa', PLoS ONE 14(9): e0211990, https://pmc.ncbi.nlm.nih.gov/articles/PMC6728074/ — TAM METİN OKUNDU. (2) Burley D., Edinborough K., Weisler M., Zhao J.-X. 2015, PLoS ONE 10(3): e0120795, https://pmc.ncbi.nlm.nih.gov/articles/PMC4370570/ (Tonga'da kısa Lapita evresi ve Polinezya Düz Seramiği'ne ani geçiş) — TAM METİN OKUNDU; (3) Almeida 2025, Sci Rep 15: 37044 ('Lapita complex ... disappeared by ~2.7 ka'; Samoa 2900-2600 cal BP).",
+  "ic_not": "KISMİ TEYİT: k1 = Petchey & Kirch 2019 (To'aga, Bayes modeli, 68% olasılık); k2 = Burley 2015 (Tonga'da Lapita sonu 2703-2683 cal BP; geçişin 'abrupt' olduğunu söyler) ve Almeida 2025 (Lapita ~2.7 ka'da kaybolur). Üç kaynak aynı çağı (~2.7 ka) verir ama biri Samoa'ya özgü değildir. Tongatapu için atlasta zaten 'Tongatapu Lapita evresi sona erer' (MÖ 743) maddesi var; BU MADDE ±3 yıl içinde aynı çağdadır ama FARKLI ADA ve FARKLI KAYNAK olduğundan mükerrer sayılmadı — KASA gerekirse birleştirir. KONVANSİYON: cal BP; yıl = 1950 − BP; orta nokta 2696 BP → MÖ 746 → −745. Kaynak 1 aralığı 'earliest use' içindir (ilk kullanım), tek bir gün değildir.",
+  "yer_kon": null,
+  "okunan": [
+   "Petchey & Kirch 2019",
+   "Burley 2015",
+   "Almeida 2025"
+  ]
+ },
+ {
+  "kimlik": "ÖNERİ-006",
+  "bolge": "Okyanusya/Pasifik",
+  "t": "1190-01-01",
+  "kesinlik": "onyil",
+  "gun": "MS 1180-1200 (230Th/U mercan; orta nokta 1190). Daha erken anıt evresi için bkz. ic_not",
+  "tur": "kurulus",
+  "b": "Nan Madol'da (Pohnpei) Nandowas Kraliyet Mezar Kompleksi inşa edildi — Pasifik'in uzak adalarında bilinen en eski anıtsal yapı",
+  "d": "Pohnpei'deki Nan Madol'un ilk şef mezarı Nandowas'ın inşasında kullanılan canlı toplanmış mercanların uranyum-toryum tarihlemesi, inşaatı MS 1180-1200'e koyar; bu, Saudeleur Hanedanı'nın yükselişiyle ilişkilendirilen anıtsal mimarinin başlangıcıdır.",
+  "devlet": "saudeleur (mevcut kimlik)",
+  "kaynak": "(1) McCoy M.D., Alderson H.A., Hemi R., Cheng H., Edwards R.L. 2016, 'Earliest direct evidence of monument building at the archaeological site of Nan Madol (Pohnpei, Micronesia) identified using 230Th/U coral dating and geochemical sourcing of megalithic architectural stone', Quaternary Research 86(3): 295-303 (Cambridge UP yayıncı sayfası, https://www.cambridge.org/core/journals/quaternary-research/article/0338E86D312973BA0B32D56A5D297FAF — ÖZET OKUNDU, tam metin PDF okunamadı). (2) Shen C.-C. ve ark. 2024, 'Links between climatic histories and the rise and fall of a Pacific chiefdom', PNAS Nexus 3(10): pgae399, doi:10.1093/pnasnexus/pgae399, https://pmc.ncbi.nlm.nih.gov/articles/PMC11443547/ — TAM METİN OKUNDU. (3) Sefton J.P. ve ark. 2022, PNAS 119(52): e2210863119, doi:10.1073/pnas.2210863119 (PDF okundu).",
+  "ic_not": "ÇİFT TEYİT + HAKEMLİ UYARI: k1 = McCoy 2016 özeti (AD 1180-1200); k2 = Shen 2024 (171 mercan + kömür; 'Nandowas ... CE 1180–1200' değerini aktarır AMA 171 mercanlık yeni veriyle ilk inşaat evresini 10.-12. yy'a, 20 yıllık tepe noktasını MS 1055-1075'e koyar ve Saudeleur hanedanının McCoy'un 1180-1200 tarihinden daha erken kurulmuş olabileceğini söyler); k3 = Sefton 2022 (anıtın ~770-750 BP'de, yani yaklaşık MS 1180-1200'de inşa edildiğini kabul eden görecel deniz seviyesi çalışması; McCoy'a dayanır, bağımsız ölçüm DEĞİLDİR). SONUÇ: Bu madde yalnız 'Nandowas mezar kompleksi MS 1180-1200' olgusunu önerir; Shen 2024'ün daha erken evresi (MS ~1055-1075 tepe) ayrı madde olarak ve tek kaynakla yazılmadı (ikinci bağımsız kaynak okunamadı). Gelenek tarihi (Saudeleur sonu ~1628) ÖNERİLMEDİ — yalnızca Sefton'daki '~350 BP' atfı okundu. KONVANSİYON: 230Th/U takvim yılı (MS); aralık orta noktası 1190; kesinlik onyıl. McCoy tam metni okunamadı (yalnız özet).",
+  "yer_kon": [
+   158.34,
+   6.84
+  ],
+  "yer_kon_not": "Sefton 2022 Şekil 2: Nan Madol 6.84°N, 158.34°E",
+  "okunan": [
+   "McCoy 2016 özet",
+   "Shen 2024 tam metin",
+   "Sefton 2022 tam metin"
+  ]
+ },
+ {
+  "kimlik": "ÖNERİ-007",
+  "bolge": "Okyanusya/Pasifik",
+  "t": "1072-01-01",
+  "kesinlik": "yuzyil",
+  "gun": "MS ~1025-1120 (orta nokta 1072); genetik tahmin ~1069",
+  "tur": "kurulus",
+  "b": "Doğu Polinezya'nın ilk iskânı: Toplum (Society) Adaları'na yerleşim",
+  "d": "Yüksek hassasiyetli radyokarbon meta-analizi, Doğu Polinezya'nın iskânının Toplum Adaları'nda MS yaklaşık 1025-1120'de başladığını gösterir; kalan uzak adalar 70-265 yıl sonra tek büyük dalgada iskân edilir.",
+  "devlet": "tahiti (mevcut kimlik; künye ömrü bu çağı kapsamıyorsa ÖNERİ-YENİ: 'doğu-polinezya-erken')",
+  "kaynak": "(1) Wilmshurst J.M., Hunt T.L., Lipo C.P., Anderson A.J. 2011, 'High-precision radiocarbon dating shows recent and rapid initial human colonization of East Polynesia', PNAS 108(5): 1815-1820, doi:10.1073/pnas.1015876108, https://pmc.ncbi.nlm.nih.gov/articles/PMC3033267/ — TAM METİN OKUNDU. (2) Shanks C. ve ark. 2026, 'Message in a bottleneck: Nested founder effects from French Polynesia to Rapa Nui and Hawai'i', Science 394(6820): 216-221, doi:10.1126/science.aec7662, https://pmc.ncbi.nlm.nih.gov/articles/PMC13681287/ — TAM METİN OKUNDU.",
+  "ic_not": "ÇİFT TEYİT (yöntem bağımsız): k1 = Wilmshurst 2011 (1.434 radyokarbon tarihi, güvenilir kısa ömürlü örnekler; 'earliest in the Society Islands A.D. ~1025–1120, four centuries later than previously assumed'); k2 = Shanks 2026 (tüm genom darboğaz analizi: Tahiti kurucu darboğazı 952 yıl öncesi = MS 1069; 'matches previous radiocarbon ... ~1025–1120 AD'). KONVANSİYON: kalibre radyokarbon (MS); aralık orta noktası 1072 (atlasın arkeoloji katmanı konvansiyonu 'aralık → orta nokta'); kesinlik yüzyıl. Gambier'in de ilk dalgada olabileceği Wilmshurst'te belirtilir (EAEM-LAEM ~1108-1275).",
+  "yer_kon": null,
+  "okunan": [
+   "Wilmshurst 2011",
+   "Shanks 2026"
+  ]
+ },
+ {
+  "kimlik": "ÖNERİ-008",
+  "bolge": "Okyanusya/Pasifik",
+  "t": "1226-01-01",
+  "kesinlik": "yuzyil",
+  "gun": "MS ~1200-1253 (Wilmshurst 2011 EAEM-LAEM; orta nokta 1226); Anakena en alt katmanı MS 1000-1300 (Berenguer 2024)",
+  "tur": "kurulus",
+  "b": "Rapa Nui (Paskalya Adası) Polinezyalılarca iskân edildi",
+  "d": "Yüksek hassasiyetli radyokarbon modeline göre Rapa Nui, Doğu Polinezya'nın uzak adaları arasında MS yaklaşık 1200-1253 arasında iskân edildi; Anakena'nın en alt katmanından alınan taş aletlerde Pasifik'e özgü kültür bitkileri (taro, yam, ekmek ağacı) ve Güney Amerika kökenli bitki nişastası izleri saptanmıştır.",
+  "devlet": "rapa-nui (mevcut kimlik; künye ömrü kontrol edilmeli)",
+  "kaynak": "(1) Wilmshurst J.M. ve ark. 2011, PNAS 108(5): 1815-1820, https://pmc.ncbi.nlm.nih.gov/articles/PMC3033267/ (Rapa Nui için 'EAEM–LAEM range ... A.D. ~1200–1253') — TAM METİN OKUNDU. (2) Berenguer J. ve ark. 2024, 'Identification of breadfruit (Artocarpus altilis) and South American crops introduced during early settlement of Rapa Nui', PLoS ONE 19(3): e0298896, https://pmc.ncbi.nlm.nih.gov/articles/PMC10954183/ ('deposits dated to AD 1000–1300 ... earliest evidence of human settlement on this island') — ÖZET + GİRİŞ OKUNDU. (3) Shanks 2026, Science (Rapa Nui ile Hawai'i'nin Mangareva kökenli aynı yolcu grubunca iskân edildiği; tarih vermez).",
+  "ic_not": "KISMİ TEYİT: k1 = Wilmshurst 2011 (dar aralık 1200-1253); k2 = Berenguer 2024 (geniş aralık 1000-1300; k1 ile çelişmez, onu kapsar). İki kaynak da kalibre radyokarbon; k2 bağımsız bir dar tarih sunmaz. KONVANSİYON: aralık orta noktası 1226; kesinlik yüzyıl. Güney Amerika kökenli bitkiler (tatlı patates vb.) bulgusu Berenguer'in, yani tek kaynağın iddiasıdır — maddede olgu olarak değil 'saptanmıştır (Berenguer 2024)' diye atfedilmeli; 'Polinezya-Amerika teması' çıkarımı YAZILMAZ.",
+  "yer_kon": null,
+  "okunan": [
+   "Wilmshurst 2011",
+   "Berenguer 2024",
+   "Shanks 2026"
+  ]
+ },
+ {
+  "kimlik": "ÖNERİ-009",
+  "bolge": "Yeni Zelanda",
+  "t": "1262-01-01",
+  "kesinlik": "onyil",
+  "gun": "MS 1250-1275 (Bunbury 2022, Kuzey Ada; orta nokta 1262). Wilmshurst 2011: NZ MS ~1230-1282",
+  "tur": "kurulus",
+  "b": "Aotearoa (Yeni Zelanda) Kuzey Adası'na Polinezyalıların ilk yerleşimi (MS ~1250-1275)",
+  "d": "Büyük bir kara ve deniz radyokarbon veri kümesinin modellenmesi, Maori yerleşiminin 13. yüzyılın ortasında Kuzey Ada'da (MS 1250-1275) başladığını, Güney Ada'ya yaklaşık on yıl sonra (MS 1280-1295) ulaşıldığını gösterir.",
+  "devlet": "maori-iwi (mevcut kimlik; künye f/t bu çağı kapsamıyorsa ÖNERİ-YENİ: 'aotearoa-erken-maori')",
+  "kaynak": "(1) Bunbury M.M.E., Petchey F., Bickler S.H. 2022, 'A new chronology for the Māori settlement of Aotearoa (NZ) and the potential role of climate change in demographic developments', PNAS 119(46): e2207609119, doi:10.1073/pnas.2207609119, https://pmc.ncbi.nlm.nih.gov/articles/PMC9674228/ — TAM METİN OKUNDU. (2) Wilmshurst J.M. ve ark. 2011, PNAS 108(5): 1815-1820, https://pmc.ncbi.nlm.nih.gov/articles/PMC3033267/ (Yeni Zelanda 'EAEM–LAEM range: A.D. ~1230–1282') — TAM METİN OKUNDU.",
+  "ic_not": "ÇİFT TEYİT: k1 = Bunbury 2022 (çok daha geniş veri; 'human settlement in the mid to late 13th century AD is unambiguous', Kuzey Ada MS 1250-1275, Güney Ada MS 1280-1295); k2 = Wilmshurst 2011 (MS ~1230-1282). İkisi örtüşür; Bunbury 2022 yeni deniz-rezervuarı düzeltmesi kullanır ve Wilmshurst 2011'i 'önceki modeller' arasında sayar → dar aralık (1250-1275) seçildi. 'Moa avının başlangıcı MS 1300-1415', 'nüfusun MS 1380-1420 arası azalması' Bunbury'nin ayrı iddialarıdır, tek kaynaklı olduğundan ÖNERİLMEDİ. Güney Ada maddesi de (MS 1280-1295) tek kaynaklı olduğundan yazılmadı. KONVANSİYON: kalibre radyokarbon (MS); orta nokta 1262; kesinlik onyıl. Wairau Bar/Pasifik sıçanı (Wilmshurst 2008) birincil metinleri okunamadığından kullanılmadı.",
+  "yer_kon": null,
+  "okunan": [
+   "Bunbury 2022",
+   "Wilmshurst 2011"
+  ]
+ }
+]
