@@ -173,7 +173,8 @@ window.EKOKUMA_MAKAM = [
     +"II. Mahmud reîsülküttâba “Hariciye nâzırı” unvanını verdi ve 1836'da Hariciye Nezâreti'ni kurdu (TDV'nin Hariciye Nezareti maddesine göre ilk nâzır Mehmed Âkif Paşa). Nezâret “rütbe-i ûlâ” pâyesi aldı; kısa süre sonra iç işleriyle ilgili kalemler ondan ayrıldı, 1838'de Dahiliye ve Hariciye memurları ilk kez ayrıldı. Nezâret önce Viyana sefiri Rıfat Bey'in konağında çalıştı. Mustafa Reşid, Fuad ve Âlî Paşalar zamanı nezâretin en parlak dönemidir; hariciye nâzırlığından sadrazamlığa yükselmek olağan hâle geldi. 1885-1909 arasında yalnız iki nâzır atandı (Kürd Said Paşa ve Ahmed Tevfik Paşa); II. Abdülhamid dış politikada doğrudan rol oynuyordu. Nezâretin ilk genel nizamnâmesi Şubat 1914'te yayımlandı.",
   kesinlik:"kesin",
   olay:["1836-06-01|Hariciye Nezareti"],
-  kaynak:"TDV: reisulkuttab · hariciye-nezareti · nisanci · sadrazam" },
+  kaynak:"TDV: reisulkuttab · hariciye-nezareti · nisanci · sadrazam",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, reîsülküttâblığın nişancı nezaretindeki kâtip amirliğinden 1836'da Hariciye Nezareti'ne dönüşmesi ve son reîsülküttâb Mehmed Akif Efendi'nin Hariciye Nazırı olması): TDV reisulkuttab + hariciye-nezareti + Akyılmaz (TTK, Reisü'l-küttâblıktan Hariciye Nezaretine Uzanan Yol, s.13). Gün düzeyi teyit edilmedi (kartın 1836-06-01 günü kaynakta yok; yalnız 1836 yılı)." },
 
 // ── 9 · Seraskerlik ve Harbiye ──────────────────────────────────────────────
 { id:"makam-seraskerlik-harbiye-nezareti", baslik:"Seraskerlik — Yeniçeri Ocağı'nın yerini alan ağa kapısı", tur:"teknik-bilimsel",

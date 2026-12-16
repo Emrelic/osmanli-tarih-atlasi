@@ -240,7 +240,8 @@ window.EKOKUMA_P76D = [
     +"Başarısız bir teşebbüs, başarılı olandan daha çok şey anlatır: kimin rahatsız olduğunu, hangi gerekçenin kalabalık toplayabildiğini ve devletin bu rahatsızlığı nasıl cezalandırmayı seçtiğini gösterir. Buradaki cezanın idamdan kalebendliğe çevrilmesi, Tanzimat devletinin muhalefetle ilişkisinde belirgin bir üslûp farkıdır.",
   kesinlik:"kesin",
   olay:["1859-09-14|Kuleli"],
-  kaynak:"TDV: kuleli-vakasi (Zekeriya Türkmen) · islahat-fermani (Ufuk Gülsoy)" },
+  kaynak:"TDV: kuleli-vakasi (Zekeriya Türkmen) · islahat-fermani (Ufuk Gülsoy)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, 14 Eylül 1859 Kılıç Ali Paşa Camii baskını, ihbar, idamların müebbet kalebentliğe çevrilmesi, Câferdem Paşa'nın ölümü): TDV Kuleli Vak'ası (Türkmen) + Düzen, Trakya Ü. Sosyal Bilimler Dergisi 19/1 (2017), s. 107-128. Gün düzeyi teyit edildi (14 Eylül 1859)." },
 
 // ── H-0055 · Kıbrıs'ın İngiliz idaresine bırakılması ──────────────────────
 { id:"tartisma-kibris-1878-beklenen-ingiliz-destegi", baslik:"Kıbrıs karşılığı vaat edilen İngiliz desteği geldi mi?", tur:"tartisma",

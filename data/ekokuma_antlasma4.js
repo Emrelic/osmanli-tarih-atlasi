@@ -740,7 +740,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1809-01-05|Sultâniyye"],
   kaynak:"TDV: canakkale (5 Ocak 1809, Adair ve Vâhid Efendi, savaş gemilerinin geçişi, antlaşmanın adı) · TDV: mahmud-ii--osmanli (9 Ocak 1809 Kal'a-i Sultâniyye Antlaşması'yla İngiltere savaşının sonu, Bükreş 1812) · TDV: ingiltere (1806-1807 olayları, Şubat 1807, İskenderiye çıkarması) · TDV: selim-iii (1806 savaş durumu)",
-  ic_not:"OKUR METNİNDEN TAŞINDI: Ticarî imtiyazlara dair maddeler ve hükümlerin metni TDV'de okunmadı.. 🔴 GÜN FARKI, TDV içinde: canakkale '5 Ocak 1809', mahmud-ii--osmanli '9 Ocak 1809'. Madde t:1809-01-05; kartın `sonuc.t` bilerek ay hassasiyetinde. Maddenin kisiler alanı Osmanlı imzacısını 'Mustafa Reşid' diye veriyor; TDV canakkale 'Vâhid Efendi' diyor — madde dosyası bende değil, bildirildi." },
+  ic_not:"OKUR METNİNDEN TAŞINDI: Ticarî imtiyazlara dair maddeler ve hükümlerin metni TDV'de okunmadı.. 🔴 GÜN FARKI, TDV içinde: canakkale '5 Ocak 1809', mahmud-ii--osmanli '9 Ocak 1809'. Madde t:1809-01-05; kartın `sonuc.t` bilerek ay hassasiyetinde. Maddenin kisiler alanı Osmanlı imzacısını 'Mustafa Reşid' diye veriyor; TDV canakkale 'Vâhid Efendi' diyor — madde dosyası bende değil, bildirildi. ÇİFT TEYİT (UMIT 16.12.2026, antlaşmanın 5 Ocak 1809'da İngiltere ile Kal'a-i Sultâniyye (Çanakkale) adıyla imzalanması ve boğazların barışta yabancı savaş gemilerine kapalılık maddesi): TDV canakkale + Şener 2014 (Tarih Okulu Dergisi 7/XVII, s.474). İmzacı adları (Adair, Vâhid Efendi) bu kaynakta okunmadı." },
 
 // ── 1826 AKKİRMAN ANTLAŞMASI ───────────────────────────────────────────────
 { id:"antlasma4-akkirman-1826", tur:"sebep-sonuc",
@@ -759,7 +759,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1826-10-07|Akkirman"],
   kaynak:"TDV: akkirman (1812, 1820'ler sürtüşmesi, imzacılar, Sırp muhtariyeti ve Rus nüfuzu, 7 Ekim 1826) · TDV: mahmud-ii--osmanli (15 Haziran 1826, Akkirman'ın Rusya'ya kazandırdıkları, sonraki savaş) · TDV: sirbistan (hakların genişletilmesi garantisi, 1829, 17 Ekim 1830)",
-  ic_not:"OKUR METNİNDEN TAŞINDI: Eflak-Boğdan ve öteki maddeler TDV'de okunmadı.. TDV akkirman Rus imzacıyı 'A. I. Ripob' diye yazıyor; madde 'Ribeaupierre'. Aynı kişi olduğu kabul edildi (yazım farkı), ayrıca doğrulanmadı." },
+  ic_not:"OKUR METNİNDEN TAŞINDI: Eflak-Boğdan ve öteki maddeler TDV'de okunmadı.. TDV akkirman Rus imzacıyı 'A. I. Ripob' diye yazıyor; madde 'Ribeaupierre'. Aynı kişi olduğu kabul edildi (yazım farkı), ayrıca doğrulanmadı. ÇİFT TEYİT (UMIT 16.12.2026, Akkerman Antlaşması'nın 7 Ekim 1826'da yapılması ve Eflak-Boğdan ile Sırbistan imtiyazlarının genişletilmesi): TDV akkirman + Turan (1829 Edirne Andlaşması, DergiPark 2152649, s.112). İmzacı adları ve 15 Haziran 1826 yeniçeri olayı bu kaynakta okunmadı." },
 
 // ── 1827 LONDRA ANTLAŞMASI → 1830 LONDRA PROTOKOLÜ ─────────────────────────
 { id:"antlasma4-londra-yunan-1827-1830", tur:"sebep-sonuc",
@@ -1129,7 +1129,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1921-10-20|Ankara"],
   kaynak:"TDV: milli-mucadele (Sakarya, 19 Eylül, 20 Ekim 1921 Ankara Antlaşması ve hükümleri, diplomatik zafer değerlendirmesi, Ermenilerin göçü, birliklerin kaydırılması, 23 Ekim esir mübadelesi)",
-  ic_not:"Hatay maddesi (TDV hatay) bir yönlendirme kütüğü döndü (0 karakter), okunmadı. Fransız imzacı Franklin-Bouillon adı TDV'nin okunan parçasında yok; kartta yazılmadı." },
+  ic_not:"Hatay maddesi (TDV hatay) bir yönlendirme kütüğü döndü (0 karakter), okunmadı. Fransız imzacı Franklin-Bouillon adı TDV'nin okunan parçasında yok; kartta yazılmadı. ÇİFT TEYİT (UMIT 16.12.2026, Ankara Antlaşması'nın 20 Ekim 1921 günü, Sakarya sonrası imzası, Kilikya tahliyesi, Suriye sınırı, İskenderun özel rejimi): TDV milli-mucadele + Başarır, Selçuk Türkiyat 57 (2023) ss. 185-213. Fransız imzacı Franklin-Bouillon adı bu kaynakta teyit edildi; Ermeni göçü ve 23 Ekim esir mübadelesi teyit edilmedi." },
 
 // ═══ DALGA-0066 · H-0015 ═════════════════════════════════════════════════
 

@@ -221,7 +221,7 @@ window.EKOKUMA_PADISAH2 = [
   kesinlik:"kesin",
   olay:["1922-11-17|Vahdeddin'in İstanbul'dan ayrılışı"],
   kaynak:"TDV: mehmed-vi (Cevdet Küçük)",
-  ic_not:"Kronolojide VI. Mehmed'in vefat maddesi (16 Mayıs 1926) yok; kart sürgünün başladığı 1922-11-17 maddesine bağlandı — vefat maddesi eklenirse oraya taşınmalı. TDV villayı 'Villa Mamolya' diye yazar; metinde TDV yazımı korundu. 'Süleymaniye Camii'nin yanına' — TDV 'Şam'daki Süleymaniye Camii'ne gömülmesi kararlaştırıldı' der; hazîre/kabristan ayrıntısı TDV'de yok.",
+  ic_not:"Kronolojide VI. Mehmed'in vefat maddesi (16 Mayıs 1926) yok; kart sürgünün başladığı 1922-11-17 maddesine bağlandı — vefat maddesi eklenirse oraya taşınmalı. TDV villayı 'Villa Mamolya' diye yazar; metinde TDV yazımı korundu. 'Süleymaniye Camii'nin yanına' — TDV 'Şam'daki Süleymaniye Camii'ne gömülmesi kararlaştırıldı' der; hazîre/kabristan ayrıntısı TDV'de yok. ÇİFT TEYİT (UMIT 16.12.2026, VI. Mehmed'in 17 Kasım 1922'de İstanbul'dan ayrılışı ve San Remo'da vefatına kadar ikameti): TDV mehmed-vi + Çelik, ÇTTAD XVI/33 (2016) ss. 183-209. Gün düzeyi yalnız 17 Kasım 1922 için teyit edildi; 60.000 liret borç, haciz, cenazenin bir ay beklemesi ve 16 Mayıs 1926 vefat günü teyit edilmedi.",
   gorsel:null, gorsel_kaynak:"aranmadı" }
 
 ];
