@@ -112,12 +112,12 @@ window.EKOKUMA_TARTISMA_1215F = [
 {
   id: "tartisma-patrona-halil-1730", tur: "tartisma-meselesi", yayin_adayi: false,
   baslik: "Patrona Halil isyanı: Lale Devri'nin cezası mı, iktidar kavgası mı?",
-  olay: ["1730-09-25|Patrona Halil İsyanı"],
+  olay: ["1730-09-28|Patrona Halil İsyanı"],
   kisa: "1730 isyanının nedeni israf eleştirisi, ekonomik sıkıntı, siyasî rekabet ve Batıya yakınlaşma karşıtlığı arasında tartışılır.",
   metin: "Gül (2022), isyanı kurumsal bir güce dayanmayan, taşra kaynaklı alt sınıf askerlerin girişimi olarak Osmanlı muhalefet geleneği içinde okur (28 Eylül 1730 Perşembe başlangıcı, III. Ahmed ertesi gün tahttan ayrılır). Eravcı ve Kiremit (2010), nedenlerin çok yönlü olduğunu, 'ahlâkî bozukluk' tezinin sorgulanması gerektiğini, enflasyon, kıtlık, esnaf sıkıntısı ve İran seferinin etkili olduğunu yazar. Literatürde Aktepe (kaptan-ı derya Mustafa Paşa çevresindeki muhalefet), Karahasanoğlu (organize iktidar çekişmesi, İspirizâde Ahmed Efendi), Olson (Avrupa'ya yakınlaşmaya karşı askerî elit ve ulema), Mardin (esnafın sınıf bilinci) ve Ahmed Refik (Lale Devri israfı) çizgileri ayrışır; bunlar yalnız bu iki makalenin aktarımıyla anılır.",
   kesinlik: "tartismali",
   kaynak: "Okundu: A. Gül, Patrona İsyanı ve Yeniçeriler, Dîvân 27/52, 2022/1, s.71-124, giriş ve literatür (dergipark.org.tr/tr/download/article-file/2004198); H. M. Eravcı - İ. Kiremit, Lale Dönemi ve Patrona Halil İsyanı Üzerine Yeni Değerlendirmeler, Tarih Okulu VIII, 2010, s.79-93, nedenler bölümü tam (dergipark.org.tr/en/download/article-file/144842). Gül, Eravcı'ye atıf yapmıyor. Okunamadı: Aktepe, Karahasanoğlu, Olson, Mardin, Ahmed Refik.",
-  ic_not: "duygu: öfke, tartışmalı. ÇELİŞKİ: atlas m-013419 t 1730-09-25 ↔ Gül s.72: isyan 28 Eylül 1730 Perşembe günü başladı; 25 Eylül 1730 Pazartesi'ye düşer (Gregoryen): gün farkı KALDIRILMADI, DEĞİŞTİRİLMEDİ (tek kaynak, takvim çevirisi okunmadı); CELISKI Ç-TARTISMA-12. Atlas m-013422 III. Ahmed'in çekilişi 1730-10-02 ↔ Gül 'ertesi gün'."
+  ic_not: "duygu: öfke, tartışmalı. ÇELİŞKİ: atlas m-013419 t 1730-09-25 ↔ Gül s.72: isyan 28 Eylül 1730 Perşembe günü başladı; 25 Eylül 1730 Pazartesi'ye düşer (Gregoryen): gün farkı KALDIRILMADI, DEĞİŞTİRİLMEDİ (tek kaynak, takvim çevirisi okunmadı); CELISKI Ç-TARTISMA-12. Atlas m-013422 III. Ahmed'in çekilişi 1730-10-02 ↔ Gül 'ertesi gün'. || 16.12 HAKEMLİ KARAR ÇÖZÜLDÜ (EMRELIC): Patrona isyanının başlangıcı 28 Eylül 1730 (15 Rebîülevvel 1143, Perşembe) — Gül 2022 (Dîvân 27/52, s.72) + Aykan 2025 (YILLIK 7, s.10, 22; Fransız diplomatik kaynakları) ↔ TDV patrona-isyani 25 Eylül; olay maddeleri m-013419/m-013420 1730-09-28'e taşındı. Ç-TARTISMA-12 kapandı."
 },
 {
   id: "tartisma-kolelik-kadi-sicilleri", tur: "tartisma-meselesi", yayin_adayi: false,

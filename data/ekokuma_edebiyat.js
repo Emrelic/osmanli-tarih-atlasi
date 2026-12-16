@@ -105,9 +105,9 @@ window.EKOKUMA_EDEBIYAT = [
     metin:"1730'daki Patrona Halil isyanı sırasında Nedîm hayatını kaybetti; kaynaklara göre ya isyan dehşetinden hastalanarak ya da kaçmaya çalışırken evinin damından düşerek öldü — ölüm şeklinin ayrıntısı kaynaklarda ayrışıyor. Ölümüyle birlikte Lâle Devri'nin şiirdeki en parlak sesi de susmuş oldu; devrin kendisi de aynı isyanla sona erdi.",
     alinti:{ metin:"bulunamadı — kamu malı doğrulanmış bir neşirden beyit alıntısı yapılmadı", kaynak:null },
     gorsel:null, gorsel_kaynak:"bulunamadı — dönemsel portre yok, görsel taraması yapılmadı",
-    kesinlik:"tartismali", olay:["1730-09-25","1730-10-28"],
+    kesinlik:"tartismali", olay:["1730-09-28","1730-10-28"],
     kaynak:"TDV İslâm Ansiklopedisi, \"Nedîm\" (Muhsin Macit) — https://islamansiklopedisi.org.tr/nedim--divan-sairi",
-  ic_not:"kısmî teyit (çift teyit DEĞİL): TDV Nedîm (Macit) kartın kendi kaynağı (tam metin açılmadı) + Çağlayan, YASAD 3/2 (2024) s.109-120; Altın, Bitig 2021/2 s.67-91; Memiş (Gazi Üniv.) tam metin: ölüm Patrona isyanı sırasında/ardından; Râmiz tezkiresi vehim ve içki titremesi, Müstakimzâde damdan dama atlarken ölüm; Altın: çatıdan düşme rivayeti, kabir Karacaahmed; hepsi Macit/Pala/Erdem tabanlı ikincil makale, birincil neşir okunmadı; FARK yok, kart ölüm şeklinin ayrıştığını zaten beyan eder." },
+  ic_not:"kısmî teyit (çift teyit DEĞİL): TDV Nedîm (Macit) kartın kendi kaynağı (tam metin açılmadı) + Çağlayan, YASAD 3/2 (2024) s.109-120; Altın, Bitig 2021/2 s.67-91; Memiş (Gazi Üniv.) tam metin: ölüm Patrona isyanı sırasında/ardından; Râmiz tezkiresi vehim ve içki titremesi, Müstakimzâde damdan dama atlarken ölüm; Altın: çatıdan düşme rivayeti, kabir Karacaahmed; hepsi Macit/Pala/Erdem tabanlı ikincil makale, birincil neşir okunmadı; FARK yok, kart ölüm şeklinin ayrıştığını zaten beyan eder. || HAKEMLİ KARAR (EMRELIC 16.12): olay 28 Eylül 1730 (Patrona isyanı), duzelt-1216-2 hakemli kararıyla; HEAD'deki 25 Eylül HAVVA teyit2 notu çelişki olarak kayıtlıdır (CELISKI-DEFTERI)" },
 
   { id:"nefi-idami", tur:"edebiyat",
     baslik:"Nef'î'nin hicivleri yüzünden idam edilmesi",
