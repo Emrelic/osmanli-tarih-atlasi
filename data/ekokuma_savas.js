@@ -463,6 +463,7 @@ window.EKOKUMA_SAVAS = [
     "1877-12-10|Plevne'nin düşüşü: Tuna",
     "1877-12-10|Plevne'nin düşüşü — Gazi"
   ],
+  "ic_not": "çift teyit: k1 TDV + k2 Greene (Gregoryen günlerle): Osman Paşa Vidin'den gelip Plevna'yı tuttu, ilk saldırı 20 Temmuz 1877 (püskürtüldü), ikinci 30 Temmuz, üçüncü 11 Eylül, tam kuşatma sonrası 10 Aralık 1877'de teslim (39.000 kişi teslim). Atlas t=19 Temmuz: Greene 19 Temmuz öğleden sonra Türklerin Grivitsa'da Rus kolunu karşıladığını yazar (Osman'ın o gün Plevna'da olduğuyla uyumlu). Kartın \"üç büyük taarruz\" ifadesi Greene ile uyumlu. [k2: Francis V. Greene, The Russian Army and its Campaigns in Turkey in 1877-1878, New York 1879 (archive.org russianarmyitsca00greeuoft), Plevna: 20 Temmuz (ilk muharebe), 30 Temmuz (ikinci), 11 Eylül (üçüncü), 24 Ekim Gorni Dubnik, 10 Aralık teslim]",
   "kaynak": "TDV: plevne-muharebeleri · TDV: gazi-osman-pasa · TDV: plevne", "ic_not_kaynak": "eski kaynak: TDV: plevne-muharebeleri (gövde okundu, HTTP 200) · TDV: gazi-osman-pasa (gövde okundu, HTTP 200) · TDV: plevne (gövde okundu, HTTP 200) · ölü: plevne-muharebesi, plevne--sehir, 93-harbi, osmanli-rus-savasi-1877-1878, osman-pasa--topal (302) · osman-pasa-gazi (HTTP 200, madde gövdesi gelmedi)",
   "gorsel": null,
   "gorsel_kaynak": "aranmadı"

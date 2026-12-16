@@ -106,7 +106,7 @@ window.EKOKUMA_ANTLASMA8 = [
   metin: "TDV 'Tunus' maddesine göre Fransızlar, İtalyanlar'dan önce harekete geçip Tunus sınırındaki düzmece bir kavgayı bahane ederek 1881 Mart'ında Tunus'a asker sevkettiler ve 12 Mayıs 1881'de Tunus beyiyle Bardo Antlaşması'nı imzalayarak eyaleti kendi himayelerine aldıklarını duyurdular. Tunus resmen Fransa'nın idaresine ise 8 Haziran 1883 tarihli Mersâ Antlaşması'yla girdi. TDV ayrıca Tunus'un bundan sonra Osmanlı salnâmelerinde 'eyâlet-i mümtâze' diye yer aldığını kaydeder.",
   kesinlik: "kesin",
   kaynak: "TDV: tunus (1881 Mart askerî sevki; 12 Mayıs 1881 Bardo Antlaşması; 8 Haziran 1883 Mersâ Antlaşması; salnâmelerde 'eyâlet-i mümtâze')",
-  ic_not: ""
+  ic_not: " || 16.12 PAY5 ÇİFT TEYİT: çift teyit (Bardo günü): k1 TDV (tunus) + k2 CMH XII: Bardo Antlaşması 12 Mayıs 1881, Kroumir bahanesi 31 Mart 1881. Mersâ (La Marsa) Antlaşması 8 Haziran 1883 gün olarak k2'de okunmadı; \"eyâlet-i mümtâze\" salnâme bilgisi TDV tek kaynak. [k2: The Cambridge Modern History, c.XII (Cambridge 1910), archive.org cambridgemodernh12actouoft: \"The Treaty of Bardo, concluded with the Bey on May 12, 1881, placed the country under the protectorate of the Republic\"; Kroumir olayı 31 Mart 1881]"
 },
 
 // ── 1877 DOKSANÜÇ HARBİ ──────────────────────────────────────────────────
@@ -118,7 +118,7 @@ window.EKOKUMA_ANTLASMA8 = [
   metin: "TDV 'Doksanüç Harbi' maddesine göre Avrupa devletleri 1877'de Londra Protokolü'nü imzaladılar; İstanbul Konferansı'ndan pek farklı olmayan bu protokolün kararları da Bâbıâli tarafından reddedildi. Bunun üzerine Rusya, Avrupa'nın hukukunu müdafaa iddiasıyla 24 Nisan 1877'de Osmanlı Devleti'ne savaş ilân etti. Rumî takvimde 1293'e denk geldiği için 93 Harbi adıyla anılan savaş, önceki Osmanlı-Rus savaşları gibi Tuna ve Doğu Anadolu olmak üzere iki cephede yürüdü ve Osmanlı ordularının yenilgisiyle sonuçlandı; barış görüşmeleri Rus karargâhının Yeşilköy'e (Ayastefanos) taşınmasıyla sürdü ve 3 Mart 1878'de Ayastefanos Antlaşması imzalandı. Bu madde savaş ilânıdır, antlaşma değil; Ayastefanos'un Berlin ile değiştiği TDV Doksanüç Harbi gövdesinde anılmaz.",
   kesinlik: "kesin",
   kaynak: "TDV: doksanuc-harbi (Londra Protokolü'nün Bâbıâli'ce reddi; 24 Nisan 1877 Rus savaş ilânı; iki cephe; 3 Mart 1878 Ayastefanos)",
-  ic_not: "Kronoloji başlığındaki 'Berlin antlaşmasına giden' bölümü TDV doksanuc-harbi gövdesinde geçmez; Berlin için ayrı kayıt (berlin-1878) vardır."
+  ic_not: "Kronoloji başlığındaki 'Berlin antlaşmasına giden' bölümü TDV doksanuc-harbi gövdesinde geçmez; Berlin için ayrı kayıt (berlin-1878) vardır. || 16.12 PAY5 ÇİFT TEYİT: çift teyit (savaş ilanı günü): k1 TDV + k2 Hertslet No.493, Greene ve CMH XII: Rusya'nın savaş ilanı 24 Nisan 1877 (Gregoryen; Kişinev manifestosu); Osmanlı karşı manifestosu 26 Nisan 1877. 3 Mart 1878 Ayastefanos Hertslet No.518 ile doğrulandı. Londra Protokolü'nün tarihi ve Bâbıâli'nin reddi k2'de okunmadı; \"Rumî 1293\" TDV bilgisi. [k2: Edward Hertslet, The Map of Europe by Treaty, c.IV (1875-1891), Londra 1891 (archive.org mapofeuropebytre04hert), No.493 \"Manifesto of the Emperor of Russia announcing War with Turkey, St Petersburgh, 24th April 1877\" ve No.495 (Türk manifestosu 26 Nisan 1877); Francis V. Greene, The Russian Army and its Campaigns in Turkey in 1877-1878, New York 1879 (archive.org russianarmyitsca00greeuoft); The Cambridge Modern History, c.XII (Cambridge 1910), archive.org cambridgemodernh12actouoft]"
 },
 
 // ── 1588 FERHAD PAŞA — KARTLİ SİMON ──────────────────────────────────────

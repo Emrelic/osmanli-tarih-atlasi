@@ -314,6 +314,7 @@ window.EKOKUMA_P76D = [
     +"Yenipazar sancağı için Berlin'de kararlaştırılan düzenlemeye dair açık bir cümle taranan maddede bulunamadı; bu kart o sancak hakkında hüküm vermez.",
   kesinlik:"kesin",
   olay:["1878-07-13|Berlin"],
+  "ic_not": "çift teyit: k1 TDV (berlin-antlasmasi) + k2 Hertslet IV: San Stefano 3 Mart 1878, Berlin Kongresi 13 Haziran-13 Temmuz, antlaşma 13 Temmuz 1878; Doğu Rumeli beş yıllık vali; Hertslet notu \"Berlin Antlaşması San Stefano'nun bütün konularını ele aldı\". Bosna işgali, Sırbistan/Karadağ/Romanya bağımsızlığı ve Kars-Ardahan-Batum maddelerinin tek tek madde metni okunmadı. Yenipazar sancağı kapsam dışı (kartta da hüküm yok). [k2: Edward Hertslet, The Map of Europe by Treaty, c.IV (1875-1891), Londra 1891 (archive.org mapofeuropebytre04hert), Berlin Antlaşması No.530 (13 Temmuz 1878), San Stefano No.518 (3 Mart 1878); The Cambridge Modern History, c.XI (Cambridge 1909), archive.org cambridgemodernh11actouoft / The Cambridge Modern History, c.XII (Cambridge 1910), archive.org cambridgemodernh12actouoft Berlin Kongresi anlatıları]",
   kaynak:"TDV: berlin-antlasmasi (Ali İhsan Gencer)" },
 
 ];

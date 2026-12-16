@@ -210,6 +210,7 @@ window.EKOKUMA_VEZIR = [
   not:"TDV'nin okunan gövdesi kesin ölüm tarihini vermiyor; yalnız '1800-1858' aralığı geçiyor, bu yüzden ölüm günü karta yazılmadı.",
   kesinlik:"kesin",
   olay:["1839-11-03"],
+  "ic_not": "çift teyit (yalnız olay günü): k1 TDV + k2 CMH XI: Gülhane Hatt-ı Şerifi 3 Kasım 1839. Kartın öteki iddiaları (1800 doğum, 1858 ölüm, altı sadâret, Kırım'da Batılı devletleri yanına çekmesi) yalnız TDV'ye dayanır; k2'de okunmadı. [k2: The Cambridge Modern History, c.XI (Cambridge 1909), archive.org cambridgemodernh11actouoft, Osmanlı/Tanzimat bölümü: \"on November 3, 1839 ... hatt-i Sherif of Gulhane had been promulgated\"]",
   kaynak:"TDV: mustafa-resid-pasa" },
 
 // ── 18 · Mehmed Emin Âli Paşa (H-0068) ──────────────────────────────────────

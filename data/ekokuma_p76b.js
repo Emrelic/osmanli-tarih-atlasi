@@ -260,6 +260,7 @@ window.EKOKUMA_P76B = [
     +"Aynı kaynak hükmü şöyle bağlar: bütün bunlarla beraber Midhat Paşa, Türk siyasî hayatında anayasal ve parlamenter rejimin TARİHÎ BİR SİMGESİ sayılır. Şahsiyeti tartışmalıdır; sembol değeri tartışmasızdır.",
   kesinlik:"kesin",
   olay:["1876-12-23","1877-03-19"],
+  "ic_not": "çift teyit (23 Aralık 1876): k1 TDV + k2 CMH XII: Konferansın açıldığı gün (23 Aralık) Midhat Kanûn-ı Esâsî/meclis kararnamesini yayımlattı. 19 Mart 1877 Meclis açılışı, 30 Ocak/5 Şubat 1877 tezkire-azil, \"kırk dokuz gün\" ve kartın kişilik alıntısı TDV tek kaynaklı; k2'de okunmadı. CMH XII Midhat'ın sürgünde öldüğünü ve meclisin dağıtıldığını doğrular. [k2: The Cambridge Modern History, c.XII (Cambridge 1910), archive.org cambridgemodernh12actouoft: \"On the day of its opening (December 23), Midhat Pasha, who had just returned to power, obtained ... a Turkish Parliament composed of two Chambers\"]",
   kaynak:"TDV: midhat-pasa (Tufan Buzpınar, Gökhan Çetinsaya) · kanun-i-esasi (Mehmet Âkif Aydın) · mesrutiyet (Şükrü Hanioğlu) · istanbul-konferansi (Mithat Aydın)" },
 
 { id:"kimdir-cevdet-pasa-sahsiyet", baslik:"Ahmed Cevdet Paşa kimdir? Mecelle'nin mimarı", tur:"kimdir",
@@ -380,6 +381,7 @@ window.EKOKUMA_P76B = [
     +"Bu portre, hakkında en çok tartışılan Osmanlı padişahının BİR kaynaktan çıkan görüntüsüdür ve olumlu tarafı ağır basar. Karşı okuma ayrı bir kartta verilmiştir; ikisi birlikte okunmadan hüküm kurulmamalıdır.",
   kesinlik:"kesin",
   olay:["1876-08-31"],
+  "ic_not": "çift teyit (yalnız tahta çıkış günü): k1 TDV (Cevdet Küçük) + k2 CMH XII: 31 Ağustos 1876. Kartın asıl gövdesi (görünüş, hafıza, vehim, hafiye teşkilatı, malî tutum) TDV tek kaynaklı kişilik portresidir; k2'de okunmadı. 1878 iki saray baskını girişimi k2'de okunmadı. [k2: The Cambridge Modern History, c.XII (Cambridge 1910), archive.org cambridgemodernh12actouoft, Osmanlı bölümü: \"On August 31 he was deposed ... his brother Abd-ul-Hamid II took his place\"]",
   kaynak:"TDV: abdulhamid-ii (Cevdet Küçük)" },
 
 { id:"abdulhamid-istibdat-tartismasi", baslik:"II. Abdülhamid müstebit miydi?", tur:"tartisma",
@@ -493,6 +495,7 @@ window.EKOKUMA_P76B = [
     +"Plevne Türk hâfızasında bir kahramanlık destanıdır ve haklı olarak öyledir; ama savaşın kaybedilme sebepleri arasında kuvvetlerin geniş bir alana yayılması, kumandanlar arasındaki irtibatsızlık, harekâtın İstanbul'dan idare edilmesi, malzeme ve mühimmat noksanlığı ve Karadeniz'deki donanmanın hiçbir varlık gösterememesi sayılır. Plevne bu sorunları örtmez, tersine gösterir: bir kolordu beş ay dayanabiliyorsa mesele askerde değil sevk ve idarededir.",
   kesinlik:"kesin",
   olay:["1877-07-19","1877-12-10"],
+  "ic_not": "çift teyit: k1 TDV (gazi-osman-pasha, plevne, doksanuc-harbi) + k2 Greene ve CMH XII: savaş ilanı 24 Nisan 1877; Plevna'ya ilk saldırı 20 Temmuz, ikinci 30 Temmuz, üçüncü 11 Eylül, düşüş/teslim 10 Aralık 1877 (Greene 39.000 teslim). TAKVİM UYARISI: kart metnindeki \"7 Temmuz'da ulaştı, 8 Temmuz ilk saldırı, 18 Temmuz ikinci\" günleri Jülyen/Rumî günlerdir (8 Tem. Jülyen = 20 Tem. Gregoryen; 18 Tem. Jülyen = 30 Tem. Gregoryen); atlas ilkesi Gregoryen'dir. \"7-11 Eylül üçüncü\" Greene'de 11 Eylül muharebesiyle uyumludur. \"13 Eylül kuşatma\" k2'de okunmadı. \"40.000 neferlik ordu\" Greene 39.000 teslim ile yaklaşık uyumlu. ÖNERİ: metin: \"7 Temmuz'da Plevne'ye ulaştı ... 8 Temmuz ... 18 Temmuz\" -> \"(Gregoryen) 19 Temmuz civarı ulaştı ... 20 Temmuz ilk saldırı ... 30 Temmuz ikinci saldırı\" (TDV Jülyen gün: 7/8/18 Temmuz; Greene Gregoryen: 20 ve 30 Temmuz) [k2: Francis V. Greene, The Russian Army and its Campaigns in Turkey in 1877-1878, New York 1879 (archive.org russianarmyitsca00greeuoft); The Cambridge Modern History, c.XII (Cambridge 1910), archive.org cambridgemodernh12actouoft (Plevna'nın düşüşü 10 Aralık 1877; savaş ilanı 24 Nisan 1877)]",
   kaynak:"TDV: gazi-osman-pasa (Metin Hülagü) · plevne (Machiel Kiel) · doksanuc-harbi (Mahir Aydın)" },
 
 { id:"kimdir-gazi-osman-pasa", baslik:"Gazi Osman Paşa kimdir? Plevne'nin kahramanı", tur:"kimdir",
@@ -509,6 +512,7 @@ window.EKOKUMA_P76B = [
     +"Plevne, kaybedilen bir savaşın içinden çıkan tek büyük gurur kaynağıydı ve bu yüzden Osman Paşa'nın adı bir savunma taktiğinin değil, bir tutumun adı oldu. Yenilginin ağırlığı ne kadar büyükse, o tutumun sembolik değeri de o kadar büyüdü.",
   kesinlik:"kesin",
   olay:["1877-07-19|Plevne","1877-12-10"],
+  "ic_not": "çift teyit (olay günleri): k1 TDV + k2 Greene/CMH XII: Plevna'ya ilk saldırı 20 Temmuz 1877, 10 Aralık 1877'de teslim. UYARI (çelişki, kısmî): kartın \"Sırp Prensi Milan'ın 2 Temmuz 1876'da savaş ilân etmesi\" cümlesi - CMH XII Sırbistan'ın savaşı 1 Temmuz (Karadağ 2 Temmuz) 1876'da ilan ettiğini yazar; Özkan (2023, DergiPark) da 1 Temmuz verir (iki bağımsız kaynak TDV'ye karşı 1 Temmuz). Gazilik unvanının \"yalnız üç kişiye\" verilmesi, çarın çifte kartal nişanı ve esaret yerleri k2'de okunmadı (TDV tek kaynak). ÖNERİ: metin: \"2 Temmuz 1876'da savaş ilân etmesi\" -> \"1 Temmuz 1876'da savaş ilân etmesi\" (CMH XII + Özkan 2023; TDV 2 Temmuz; Karadağ 2 Temmuz) [k2: Francis V. Greene, The Russian Army and its Campaigns in Turkey in 1877-1878, New York 1879 (archive.org russianarmyitsca00greeuoft); The Cambridge Modern History, c.XII (Cambridge 1910), archive.org cambridgemodernh12actouoft (Plevna 10 Aralık 1877; Sırbistan savaş ilanı 1 Temmuz 1876)]",
   kaynak:"TDV: gazi-osman-pasa (Metin Hülagü) · abdulhamid-ii (Cevdet Küçük) · doksanuc-harbi (Mahir Aydın)" },
 
 { id:"kimdir-gazi-ahmed-muhtar-pasa", baslik:"Gazi Ahmed Muhtar Paşa kimdir? 93 Harbi'nin doğu cephesi", tur:"kimdir",
