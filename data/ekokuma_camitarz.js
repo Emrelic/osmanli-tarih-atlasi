@@ -13,7 +13,7 @@
 window.EKOKUMA_CAMITARZ = [
   {
     id: "camitarz-bes-donem",
-    ic_not: "kısmî teyit (çift teyit DEĞİL): kart sentez; yalnız iki dayanak ayağı ikinci kaynakla okundu — Bursa Ulucami (Yıldırım-Kara, 21. Yüzyılda Eğitim ve Toplum 4/12, 2015: 1396-1399 inşa, 20 kubbe) ve Nusretiye (Arslan, Arış Dergisi; Oral Patacı, Akademik Bakış 59, 2017: 1823-1826, barok-ampir). Üç Şerefeli, Selimiye, Nuruosmaniye 1749, Fatih Camii 1767-71, Sâdâbâd, Lâle Devri bağı akademik kaynakla okunmadı.",
+    ic_not: "kısmî teyit (çift teyit DEĞİL): kart sentez; yalnız iki dayanak ayağı ikinci kaynakla okundu — Bursa Ulucami (Yıldırım-Kara, 21. Yüzyılda Eğitim ve Toplum 4/12, 2015: 1396-1399 inşa, 20 kubbe) ve Nusretiye (Arslan, Arış Dergisi; Oral Patacı, Akademik Bakış 59, 2017: 1823-1826, barok-ampir). Üç Şerefeli, Selimiye, Nuruosmaniye 1749, Fatih Camii 1767-71, Sâdâbâd, Lâle Devri bağı akademik kaynakla okunmadı. | K6 kısmî teyit (çift teyit DEĞİL): TDV uc-serefeli, selimiye-edirne, fatih-camii maddeleri; Nuruosmaniye okunmadı; FARK/teyitsiz: kartın kendi kaynağı olduğundan bağımsız ikinci tanık sayılmadı, bağımsız akademik tam metin okunmadı",
     tur: "mimari",
     baslik: "Osmanlı Cami Mimarisinde Beş Üslup Dönemi",
     kisa: "Erken Osmanlı'dan 19. yüzyıl ampir-eklektik üsluba, yaklaşık beş asırlık bir mimari yolculuk.",

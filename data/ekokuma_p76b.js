@@ -373,7 +373,8 @@ window.EKOKUMA_P76B = [
   kesinlik:"kesin",
   olay:["1876-12-23","1877-04-24"],
   "ic_not": "Kısmî teyit: konferans 23 Aralık 1876'da açıldı ve aynı gün Midhat Paşa Kânûn-ı Esâsî'yi ilân ettirdi (CMH XII); Rusya 24 Nisan 1877'de savaş ilan etti, Rus ordusu aynı gün sınırı geçti (CMH XII) = atlas olayları 1876-12-23 ve 1877-04-24. OKUNMADI: 18 Ocak 1877'deki 180 kişilik Meclis-i Umûmî, 15 Ocak son teklifi, 20 Ocak son oturum (CMH XII bunları vermiyor; Harris/Hertslet ve TDV dışı akademik kaynak bulunamadı); Ayastefanos/Berlin sonuçları ve 'İngiliz temsilci çatlağı' da bağımsız teyitsiz. [k2: The Cambridge Modern History, vol. XII (The Latest Age), Cambridge UP 1910 (archive.org cambridgemodernh12actouoft), Londra/İstanbul Konferansı ve Rus savaş ilanı bölümü (Doğu Sorunu bölümü; 23 Aralık 1876 açılış, 24 Nisan 1877 savaş ilanı)]",
-  kaynak:"TDV: istanbul-konferansi (Mithat Aydın) · doksanuc-harbi (Mahir Aydın) · berlin-antlasmasi (Ali İhsan Gencer) · ayastefanos-antlasmasi (Ali İhsan Gencer)" },
+  kaynak:"TDV: istanbul-konferansi (Mithat Aydın) · doksanuc-harbi (Mahir Aydın) · berlin-antlasmasi (Ali İhsan Gencer) · ayastefanos-antlasmasi (Ali İhsan Gencer)",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Hacıoğlu, Troyacademy 5(2) 2020, 187-217 (tam metin, BOA HR.SYS dayanaklı) sekizinci oturum 15 Ocak 1877 hafifletilmiş son öneri + 18 Ocak'a kadar cevap şartı, son oturum 20 Ocak, red, sefirlerin maslahatgüzar bırakıp ayrılması ile uyuşur; Meclis-i Umumî'nin 18 Ocak günü ve 180 kişi Hacıoğlu'nda YOK (yalnız «olağanüstü Şûra»). FARK: Ali Haydar Midhat 1903 (Midhat'ın oğlu, tarafgir) 237 kişi verir. Rus savaş ilanı, sonraki antlaşmalar, İngiliz çatlağı okunmadı." },
 
 // ══════════════════════════════════════════════════════════════════════════
 // H-0032 · II. Abdülhamid — şahsiyet · istibdat tartışması · toprak kaybı ·

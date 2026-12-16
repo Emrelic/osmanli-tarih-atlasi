@@ -24,7 +24,7 @@ window.EKOKUMA_PORTEKIZ_D = [
   kesinlik:"kismen",
   olay:["1509-02-03|Diu"],
   kaynak:"H. Morse Stephens, Portugal (Gutenberg #45581) https://www.gutenberg.org/cache/epub/45581/pg45581.txt — bölüm Almeida/Alboquerque («on February 2, 1509, off the island of Diu») · 1911 Encyclopaedia Britannica «Almeida, Dom Francisco de» https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Almeida,_Dom_Francisco_de («off Diu in February 1509») · Khaliq Ahmad Nizami, «Diû», TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/diu (9. cilt, s. 375-376)",
-  ic_not:"ÇELİŞKİ (gün): Stephens 2 Şubat 1509; atlas m-010480/m-010479/m-010481 3 Şubat (Winter 2024, okunmadı); EB1911 ve TDV gün vermez. Atlas gününe dokunulmadı: çelişki hakemli araştırmaya bırakıldı (CELISKI-DEFTERI önerisi). Not: aynı savaşın Memlük/Hint kroniklerindeki günü okunmadı. Karta bağlı atlas günü m-010480 (1509-02-03)." },
+  ic_not:"ÇELİŞKİ (gün): Stephens 2 Şubat 1509; atlas m-010480/m-010479/m-010481 3 Şubat (Winter 2024, okunmadı); EB1911 ve TDV gün vermez. Atlas gününe dokunulmadı: çelişki hakemli araştırmaya bırakıldı (CELISKI-DEFTERI önerisi). Not: aynı savaşın Memlük/Hint kroniklerindeki günü okunmadı. Karta bağlı atlas günü m-010480 (1509-02-03). | K6 kısmî teyit (çift teyit DEĞİL; aynı Portekiz kronik geleneği): Whiteway, Rise of Portuguese Power in India (1899) s.119-125 tam metin — Diu önüne 2 Şubat 1509 varış, 3 Şubat saldırı ve çarpışma; yani 2 Şubat (Stephens) varış, 3 Şubat (atlas) savaş günü olarak uzlaşabilir. FARK: Whiteway 18 gemi/1200 adam, kart 19 gemi. Winter 2024 okunmadı." },
 
 { id:"portekiz-d-goa-1510-uc-kez", tur:"sebep-sonuc",
   baslik:"Goa neden «Estado da Índia»nın başkenti oldu? Üç seferde alınan şehir (1510)",
@@ -106,7 +106,7 @@ window.EKOKUMA_PORTEKIZ_D = [
   kesinlik:"kismen",
   olay:["1932-07-05|Salazar"],
   kaynak:"Solsten (ed.), Portugal: A Country Study (LoC 1994) https://countrystudies.us/portugal/42.htm («Salazar accepted the post on April 27, 1928, only after he had demanded and had been granted complete control over the expenditures of all government ministries») ve https://countrystudies.us/portugal/43.htm («The New State»: köken, 5 Temmuz 1932, 1933 anayasası, 1958, 1968)",
-  ic_not:"TEK KAYNAK (LoC Country Study, 1994; ABD Kongre Kütüphanesi): ikinci akademik biyografi (TDV, Britannica'nın modern baskısı, hakemli biyografi) bu turda okunmadı. Günler: 27 Nisan 1928 ve 5 Temmuz 1932 atlas maddeleriyle aynı (atlas da aynı kaynağa dayanıyor — bağımsız teyit sayılmaz). Doğum/ölüm günü kaynakta yok, yazılmadı." },
+  ic_not:"TEK KAYNAK (LoC Country Study, 1994; ABD Kongre Kütüphanesi): ikinci akademik biyografi (TDV, Britannica'nın modern baskısı, hakemli biyografi) bu turda okunmadı. Günler: 27 Nisan 1928 ve 5 Temmuz 1932 atlas maddeleriyle aynı (atlas da aynı kaynağa dayanıyor — bağımsız teyit sayılmaz). Doğum/ölüm günü kaynakta yok, yazılmadı. | K6 kısmî teyit (çift teyit DEĞİL): Costa Pinto, Totalitarian Movements and Political Religions 7/2 (2006) s.205-206 tam metin — mütevazı köylü ailesi, seminer, Coimbra hocalığı, 1928 maliye bakanlığı (harcamalar üzerinde tam denetim şartıyla), 1932 başbakanlık, 1933 anayasa plebisiti kartla uyumlu. 27 Nisan 1928 ve 5 Temmuz 1932 günleri, 1958, 1968 bu kaynakta yok." },
 
 ];
 

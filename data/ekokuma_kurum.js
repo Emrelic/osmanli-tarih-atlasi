@@ -116,7 +116,7 @@ window.EKOKUMA_KURUM = [
   kesinlik:"kesin",
   olay:["1431-01-01|en eski tahrir defteri"],
   kaynak:"TDV: tahrir",
-  ic_not:"kısmî teyit (çift teyit DEĞİL): Güneş, Osmanlı Dönemi Nüfus Sayımları, Akademik Bakış 8/15 (2014), s.223-224 — emin+kâtip+kadı, kayıt içeriği, tımarın zayıflayıp avarız sayımlarının geçmesi uyuşuyor (ancak fn.1 TDV Tahrir maddesine atıf); Özgül, Osmanlı Araştırmaları 47 (2016), s.69-71 — Arvanid defteri 1431/32 en eski; otuz yılda bir/cülûs yenileme ve 14. yy kökeni okunmadı." },
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Güneş, Osmanlı Dönemi Nüfus Sayımları, Akademik Bakış 8/15 (2014), s.223-224 — emin+kâtip+kadı, kayıt içeriği, tımarın zayıflayıp avarız sayımlarının geçmesi uyuşuyor (ancak fn.1 TDV Tahrir maddesine atıf); Özgül, Osmanlı Araştırmaları 47 (2016), s.69-71 — Arvanid defteri 1431/32 en eski; otuz yılda bir/cülûs yenileme ve 14. yy kökeni okunmadı. | K6 kısmî teyit (çift teyit DEĞİL): DergiPark 3173349 (s.3): tahrirler 10-30 yıl aralıkla 17. yy başına dek, sebep fetih ve cülûs (cevaba göre, doğrulanmadı). FARK: «otuz yılda bir» sabit kural değil." },
 
 // ── H-0055 · Osmanlı eğitim sistemi ─────────────────────────────────────────
 { id:"teknik-osmanli-egitim-sistemi", baslik:"Osmanlı eğitim sistemi — medrese ve basamakları", tur:"teknik-bilimsel",

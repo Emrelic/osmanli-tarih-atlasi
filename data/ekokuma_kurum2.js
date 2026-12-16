@@ -58,7 +58,7 @@ window.EKOKUMA_KURUM2 = [
   // metni de ayrılışı 1210/1795 diye anlatıyor ⇒ bağ o maddeye taşındı.
   olay:["1775-04-29|Mühendishâne","1795-09-01|Mühendishâne-i Berrî-i Hümâyun"],
   kaynak:"TDV: muhendishane-i-bahri-i-humayun",
-  ic_not:"kısmî teyit (çift teyit DEĞİL): TDV (Beydilli) + Kaçar, Tersâne Hendesehânesi'nden Bahriye Mektebi'ne, Osmanlı Bilimi Araştırmaları IX/1-2 (2007-08) tam metin — açılış 29 Nisan 1775, Derviş Mehmed Paşa 3. sadâreti, Kermovan, Seyyid Hasan, 1784 Halil Hamid/Lafitte-Clavé/Monnier, Le Brun 1793, Heybeliada 1830 uyuşur. FARK: Kaçar'da okul Tott nezaretinde Kermovan idaresinde açıldı (Tott «ilk müdür» değil); Heybeliada 1830 sonra 1838 Kasımpaşa, kalıcı 1845." },
+  ic_not:"kısmî teyit (çift teyit DEĞİL): TDV (Beydilli) + Kaçar, Tersâne Hendesehânesi'nden Bahriye Mektebi'ne, Osmanlı Bilimi Araştırmaları IX/1-2 (2007-08) tam metin — açılış 29 Nisan 1775, Derviş Mehmed Paşa 3. sadâreti, Kermovan, Seyyid Hasan, 1784 Halil Hamid/Lafitte-Clavé/Monnier, Le Brun 1793, Heybeliada 1830 uyuşur. FARK: Kaçar'da okul Tott nezaretinde Kermovan idaresinde açıldı (Tott «ilk müdür» değil); Heybeliada 1830 sonra 1838 Kasımpaşa, kalıcı 1845. | K6 kısmî teyit (çift teyit DEĞİL): Beydilli (İstanbul Tarihi PDF): Mühendishane adı 1781 sonrası, açılış 29 Nisan 1775 Tott nezareti Kermovan idaresi (cevaba göre). FARK: Beydilli kartın kaynağıyla aynı yazar olabilir, bağımsız sayılmaz; 1210 bölünmesi okunmadı." },
 
 // ── H-0016 · Osmanlı vergi sistemi ──────────────────────────────────────────
 { id:"teknik-osmanli-vergi-sistemi", baslik:"Osmanlı vergi sistemi — şer'î ve örfî vergiler", tur:"teknik-bilimsel",
@@ -130,7 +130,7 @@ window.EKOKUMA_KURUM2 = [
   // (olaylar_ek5.js:304, 1795-09-01) hiçbir karta bağlı değildi — eklendi.
   olay:["1793-07-14|Mühendishâne-i Berrî-i Hümâyun","1795-09-01|Mühendishâne-i Berrî-i Hümâyun","1883-11-03|Hendese-i Mülkiyye Mektebi"],
   kaynak:"TDV: muhendishane-i-berri-i-humayun · muhendishane-i-bahri-i-humayun",
-  ic_not:"kısmî teyit (çift teyit DEĞİL): TDV (Beydilli) + Acar-Bir-Kaçar, Hendese-i Mülkiye Mektebi, Osmanlı Bilimi Araştırmaları XVII/2 (2016) tam metin — Berrî 1795 Hasköy açılışı, Nizâm-ı Cedîd, Hendese-i Mülkiye 1883 (Berrî'ye bağlı), 1944 İTÜ, 1834 Harbiye uyuşur. FARK: bu makalede Berrî'nin ilk başhocası Hüseyin Rıfkı Tamânî; kart/Beydilli Abdurrahman Efendi der. 1806-08 Eyüp taşınması ve 1908 bu kaynakta doğrulanmadı." },
+  ic_not:"kısmî teyit (çift teyit DEĞİL): TDV (Beydilli) + Acar-Bir-Kaçar, Hendese-i Mülkiye Mektebi, Osmanlı Bilimi Araştırmaları XVII/2 (2016) tam metin — Berrî 1795 Hasköy açılışı, Nizâm-ı Cedîd, Hendese-i Mülkiye 1883 (Berrî'ye bağlı), 1944 İTÜ, 1834 Harbiye uyuşur. FARK: bu makalede Berrî'nin ilk başhocası Hüseyin Rıfkı Tamânî; kart/Beydilli Abdurrahman Efendi der. 1806-08 Eyüp taşınması ve 1908 bu kaynakta doğrulanmadı. | K6 kısmî teyit (çift teyit DEĞİL): Beydilli (İstanbul Tarihi PDF s.5, s.19): 1808 başlarında eski binaya dönüş; Kara Mühendishanesi başhocası Abdurrahman Efendi (cevaba göre). FARK: Beydilli kartın TDV kaynağıyla aynı yazar, bağımsızlık zayıf; Acar-Bir-Kaçar (Tamânî) farkı sürer." },
 
 // ── H-0014 (DALGA-0068) · Nizâm-ı Cedîd ─────────────────────────────────────
 { id:"teknik-nizam-i-cedid", tur:"teknik-bilimsel",
