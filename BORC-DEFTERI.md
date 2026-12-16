@@ -413,3 +413,6 @@ Bulut oturumunda WebFetch/curl islamansiklopedisi.org.tr, archive.org, dergipark
 - Açık: C hattı, aynı parçada D/E/F varken gizlenmiyor (js/d_katman.js: aynı fiziksel parçayı tanıtan ortak anahtar yok, öncelik yalnız çizim sırası). Parça anahtarı şemaya eklenmeli.
 - Açık: data/d_sinirlar_erken_*.js ve d_sinirlar_bosluk_*.js (mac-hat-* dalları) index.html'e bağlı değil; kaynak/geometri denetiminden sonra bağlanacak. Zayıf kaynaklar dosyalarda beyanlı.
 - Kapıda: hat-ciz-1216 (tarihli hatların çizilmesi).
+
+- **BORÇ (LAB, 16.12 23:22):** ~40 kart "denenmedi (süre)" (bulunamadı DEĞİL); ödünç kilitli kitaplar: Barthold, Runciman, Rice, Manz, Shaw, Boxer, Crosby, Hevia, Hovannisian, Kazemzadeh; 403: Britannica, NZHistory, Te Ara. Tam liste `denetim/CIFT-YOK-LAB-1216.tsv` (dal lab-teyit2-1216-7, 147 kart); Ç-LAB-1216-58..60 yazılmadı.
+- **Açık (MAC, 16.12 gece):** KASA kuyruğundaki hat dalları (mac-hat-bagla/amerika2/asya2/afrika/avrupa-1216) tarayıcıda görülmedi; avrupa'nın bazı f/t günleri teyitsiz. Sahipsiz post-it: #217-#220, #222-#234.
