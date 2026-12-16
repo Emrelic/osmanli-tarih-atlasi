@@ -511,7 +511,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1724-06-24|Mukāsemenâmesi"],
   kaynak:"TDV: ahmed-iii (Derbend-Bakü meselesi, Bonnac aracılığı, 24 Haziran 1724, sonraki fetihler, Eşref Han) · TDV: iran (Rusya-Tahmasb anlaşması, 1136/1724 ahidnâmesi, paylaşımın resmîleşmesi) · TDV: hemedan (31 Ağustos 1724 fethi)",
-  ic_not:"TDV antlaşmanın paylaşım çizgisini ayrıntılı VERMİYOR (hangi vilâyetin kime düştüğü okunmadı); kart bilerek genel kaldı." },
+  ic_not:"TDV antlaşmanın paylaşım çizgisini ayrıntılı VERMİYOR (hangi vilâyetin kime düştüğü okunmadı); kart bilerek genel kaldı. || 16.12 PAY7 ÇİFT TEYİT: çift teyit: k1 (TDV ahmed-iii/iran/hemedan) + k2 (CHI 7): 24 Haziran 1724'te Fransız elçisinin arabuluculuğuyla Rusya ile Babıâli arasında KB İran'ı paylaşan antlaşma. Teyit edilmeyen: Hemedan 31 Ağustos 1724 (59 gün kuşatma), Kasım 1726 Nihâvend yenilgisi, şehir listesi (k2'de aranmadı/bulunamadı). Paylaşım çizgisi ayrıntısı TDV'de de k2'de de okunmadı (kart bilerek genel). [k2: The Cambridge History of Iran, c. 7 (ed. Avery-Hambly-Melville, Cambridge UP 1991), Safevî sonu / Rus-Osmanlı bölümü, archive.org tam metin OCR (sayfa numarası OCR'dan çıkarılamadı)]" },
 
 // ── 1727 HEMEDAN ANTLAŞMASI ────────────────────────────────────────────────
 { id:"antlasma4-hemedan-1727", tur:"sebep-sonuc",
@@ -655,7 +655,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1790-01-31|Prusya"],
   kaynak:"TDV: prusya (Hertzberg planı, 31 Ocak 1790 ittifakı, Berlin'in tepkisi, Diez, Reichenbach, Ahmed Azmî Efendi, Yaş) · TDV: zistovi-antlasmasi (ilk madde, savunma antlaşması tasarısı, ittifakın hükümsüz kalması)",
-  ic_not:"Hükümlerin tam madde listesi TDV'de OKUNMADI; yalnız anılan iki husus yazıldı. Hertzberg planının unsurları TDV prusya maddesinde; ziştovi maddesi planı biraz farklı özetliyor (Pasarofça esası), kart prusya'yı esas aldı." },
+  ic_not:"Hükümlerin tam madde listesi TDV'de OKUNMADI; yalnız anılan iki husus yazıldı. Hertzberg planının unsurları TDV prusya maddesinde; ziştovi maddesi planı biraz farklı özetliyor (Pasarofça esası), kart prusya'yı esas aldı. || 16.12 PAY7 ÇİFT TEYİT: k2 ile kısmî teyit + gün çelişkileri. Teyit: Prusya'nın Osmanlı ile anlaşması (1790) ve Reichenbach Konvansiyonu'nun Avusturya'yı savaştan çekmesi, Yaş'ın Kaynarca'yı doğrulaması. ÇELİŞKİ (küçük): CMH VI Prusya-Osmanlı anlaşmasını 'January 30, 1790' verir, TDV/kart 31 Ocak 1790 (1 gün); Reichenbach'ı CMH VI metinde ve kronolojide 'June 1790' verir, kart/TDV 27 Temmuz 1790; Yaş için CMH VI 'January 9, 1792' (kart 10 Ocak 1792, TDV). Üçüncü bağımsız kaynak okunmadı (Reichenbach 27 Temmuz için ikinci kaynak bu turda bulunamadı); hakem çıkmadığı için TDV günleri kalır. CMH'nin 'June' ifadesi (OCR/kronoloji sapması olası) tek kaynak. Hertzberg planı/Diez/Ahmed Azmî Efendi ayrıntıları k2'de aranmadı. ÖNERİ: gün değişikliği önerilmiyor (TDV günleri kalır); 31 Ocak 1790 ↔ CMH VI 30 Ocak hakem bekliyor [k2: The Cambridge Modern History, c. VI 'The Eighteenth Century' (Cambridge UP 1909), archive.org cambridgemodernh0006vari tam metin OCR (Prusya/Fransız Devrimi bölümleri; sayfa OCR'dan çıkarılamadı)]" },
 
 // ── 1791 ZİŞTOVİ ANTLAŞMASI ────────────────────────────────────────────────
 { id:"antlasma4-zistovi-1791", tur:"sebep-sonuc",
@@ -974,6 +974,7 @@ window.EKOKUMA_ANTLASMA4 = [
   kesinlik:"kesin",
   zincir:[],
   olay:["1913-09-29|Bulgaristan"],
+  "ic_not": "çift teyit (yalnız yıl düzeyinde): k1 (TDV balkan-savasi) + k2 (Öztaş-Koçan 2023): '1913 tarihinde imzalanan İstanbul Antlaşması ile Edirne ...' ifadesi; '29 Eylül' ibaresi OCR'da sayfa üstbilgisiyle kırılmış, günü kesin okunamadı. [yalnız yıl teyitli; gün teyitsiz]. Teyit edilmeyen: müftülük/Müslüman hakları maddeleri, Atina 14 Kasım 1913, Sırbistan 14 Mart 1914 (k2'de bulunamadı). Arama özeti (okunmadı): TUBA ch01 PDF '29 Eylül 1913 İstanbul Antlaşması' ve Vikipedi benzeri sayfalar — sayılmadı. [k2: Sezai Öztaş - Şenol Koçan, 'II. Balkan Savaşı'nda Doğu Trakya'nın Bulgar İşgalinden Kurtarılması', Humanitas 11 (INCSOS VIII Özel Sayısı), 2023, s. 273-297 (DergiPark article-file/3042960, pdftotext OCR)]",
   kaynak:"TDV: balkan-savasi (II. Balkan Savaşı, 19 ve 21 Temmuz 1913, Bükreş, 29 Eylül 1913 İstanbul Antlaşması'nın yirmi maddesi, müftüler protokolü ayrıntıları, sonraki baskılar, Sırbistan 1914) · TDV: edirne (21 Temmuz 1913)" },
 
 // ── 1913 ATİNA ANTLAŞMASI ──────────────────────────────────────────────────
@@ -1049,7 +1050,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1919-10-22|Amasya"],
   kaynak:"TDV: milli-mucadele (Sivas Kongresi'nin niteliği, 2 Ekim 1919, 20-22 Ekim Amasya görüşmeleri, Sivas kararlarının tanınması, Milne hattı)",
-  ic_not:"OKUR METNİNDEN TAŞINDI: Protokolün maddeleri — meclisin toplanma yeri, seçimler vb. — TDV milli-mucadele maddesinde okunmadı.. Bir devletlerarası antlaşma değil, iç protokol; madde envanterde antlaşma etiketiyle geldi. Hüküm listesi bilerek kısa." },
+  ic_not:"OKUR METNİNDEN TAŞINDI: Protokolün maddeleri — meclisin toplanma yeri, seçimler vb. — TDV milli-mucadele maddesinde okunmadı.. Bir devletlerarası antlaşma değil, iç protokol; madde envanterde antlaşma etiketiyle geldi. Hüküm listesi bilerek kısa. || 16.12 PAY7 ÇİFT TEYİT: çift teyit: k1 (TDV milli-mucadele) + k2 (Evsile, TÜBA): Amasya Görüşmeleri 20-22 Ekim 1919; Temsil Heyeti adına Mustafa Kemal, Rauf Bey, Bekir Sami Bey ↔ İstanbul Hükümeti adına Bahriye Nâzırı Salih Paşa; protokollerle Meclis-i Mebusan'ın açılmasının yolu açıldığı. 22 Ekim görüşmelerin son günü (olay günü ile uyumlu). Teyit edilmeyen: Milne hattı (7 Ekim, 3 Kasım) ve Harbiye'nin reddi k2'de bulunamadı; protokol madde ayrıntısı kısmen okundu, bu kart bilerek genel. [k2: Mehmet Evsile, 'Millî Mücadele Döneminde Amasya', TÜBA Millî Mücadele Yerel Tarihi c.5, bölüm 14, DOI 10.53478/TUBA.978-625-8352-67-2.ch14 (pdftotext)]" },
 
 // ── 1920 GÜMRÜ ANTLAŞMASI ──────────────────────────────────────────────────
 { id:"antlasma4-gumru-1920", tur:"sebep-sonuc",
@@ -1110,7 +1111,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1921-10-13|Kars Antlaşması"],
   kaynak:"TDV: elviye-i-selase (13 Ekim 1921 Kars Muahedesi, üç cumhuriyetin tanıması, sınır hükümleri, Artvin, Batum) · TDV: kars (Moskova ve Kars antlaşmalarıyla son sınır düzeltmeleri, il merkezi) · TDV: milli-mucadele (Kars'a devredilen sorunlar)",
-  ic_not:"Sovyet Rusya'nın Kars Antlaşması'na katılımı TDV'nin okunan parçalarında geçmiyor; kartta taraf olarak yazılmadı. Nahçıvan'a dair hüküm bu turda OKUNMADI." },
+  ic_not:"Sovyet Rusya'nın Kars Antlaşması'na katılımı TDV'nin okunan parçalarında geçmiyor; kartta taraf olarak yazılmadı. Nahçıvan'a dair hüküm bu turda OKUNMADI. || 16.12 PAY7 ÇİFT TEYİT: çift teyit: k1 (TDV elviye-i-selase/kars) + k2 (Karabulut): 13 Ekim 1921'de Kars'ta imzalanan antlaşma; Türkiye ile Azerbaycan, Ermenistan ve Gürcistan arasında; Nahçıvan'ın Azerbaycan'a bağlı özerk statüsünün/sınırlarının Moskova (16 Mart 1921) ile birlikte netleştiği. UYARI: k2 aynı metinde bir yerde 'Türkiye ile Rusya, Ermenistan, Gürcistan ve Azerbaycan' diye Rusya'yı da sayıyor (içsel tutarsızlık); kart Sovyet Rusya'yı taraf yazmadığı için dokunulmadı. Batum hükmü ve Artvin k2'de okunmadı. [k2: Kerem Karabulut, 'Kars Antlaşmasının Nahçıvan ve Karabağ Zaferi Açısından Önemi', DergiPark article-file/2645907 (7 sayfalık makale, pdftotext; dergi adı PDF'ten çıkarılamadı)]" },
 
 // ── 1921 ANKARA İTİLÂFNÂMESİ ───────────────────────────────────────────────
 { id:"antlasma4-ankara-1921", tur:"sebep-sonuc",
