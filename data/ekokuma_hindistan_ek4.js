@@ -67,7 +67,7 @@ window.EKOKUMA_HINDISTAN_EK4 = [
   kesinlik:"kesin",
   olay:["1757-06-23|Plasi"],
   kaynak:"AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://islamansiklopedisi.org.tr/ingiliz-dogu-hindistan-sirketi — «1757’de Plassey zaferiyle fiilen Bengal’e hâkim olan şirket 1765’ten itibaren de burayı kendi adına yönetmeye başladı.»",
-  ic_not:"Tek cümle okundu; komşu cümleler (sebep, Bengal Nevabı) sayfada aranmadı → okunmadı." },
+  ic_not:"Tek cümle okundu; komşu cümleler (sebep, Bengal Nevabı) sayfada aranmadı → okunmadı. || 16.12 PAY7 ÇİFT TEYİT: çift teyit (yıl düzeyinde): k1 (TDV ingiliz-dogu-hindistan-sirketi) + k2 (CMH VI): Plassey savaşı 1757 (kronoloji: Haziran 1757); Clive 1765'te Şirket adına Bengal diwani'sini üstlendi (gelir toplama/yönetim hakkı) — kartın 'fiilî hâkimiyet 1757, hukukî yönetim 1765' ayrımıyla uyumlu. Gün 23 Haziran yalnız ay düzeyinde (Haziran) teyit: [gün teyitsiz]. Teyit edilmeyen: Sirâcüddevle/Mir Cafer ayrıntıları kartta zaten yok. [k2: The Cambridge Modern History, c. VI (1909), Hindistan bölümü (Plassey ve Clive'ın 1765 diwani'si), archive.org cambridgemodernh0006vari]" },
 
 { id:"hindistan-ek4-nadir-sah-delhi-1739-tavus-tahti", tur:"magazin", devlet:"babur-imparatorlugu",
   teyit:"teyitsiz", yayin_adayi:false, ic_not_teyit:"TEYİTSİZ: WebFetch özeti; Karnal günü, katliam ve Tahtırevan TDV 'Nâdir Şah (İran)' özetinde 'yok'. Yalnız Delhi'ye girişin ayı ve hazine yağması okundu.",

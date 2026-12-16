@@ -142,6 +142,7 @@ window.EKOKUMA_RIVAYET = [
   kesinlik:"tartismali",
   zincir:[],
   olay:["1711-07-21|Azak ve Taygan"],
+  "ic_not": "k1 TDV prut-antlasmasi + k2 CMH V. Teyit edilen: Baltacı'nın Prut'ta Petro'yu kuşatması, Rus ordusunun erzaksız-çaresiz olması ve Şafirov'un barış teklifiyle gelmesi, vezirin barışa yatkınlığı, şartlar: Azak'ın geri verilmesi, Taganrog ve Azak denizindeki kalelerin yıkılması, Lehistan işlerine karışılmaması, XII. Karl'a serbest geçiş. Teyit edilmeyen: Taygan/Kamenka/Yenikale ayrıntısı, esirler, Türkçe-Rusça metin farkı, Kantemir. ÇELİŞKİ (gün): CMH V olayları 'August 11-12' ve kronolojide 'August' verir (tarihleri tutarsız; CMH Peter'in Yaş'a 16 Temmuz'da varışını yazar, oysa Prut sonrası belgeler Temmuz ortasıdır); TDV 21 Temmuz mütareke. CMH V'in gün tarihleri güvenilir bulunmadı, hakem için üçüncü kaynak (örn. Rus arşivi neşri, Veinstein/Davison) okunmadı; TDV günü kalır. [k2: The Cambridge Modern History vol. V, The Age of Louis XIV (1908), archive.org cambridgemodernh05actouoft, s. 604-605 (Prut seferi ve barışı) ve kronoloji ('August. Peace of the Pruth') - okundu]",
   kaynak:"TDV: prut-antlasmasi" },
 
 // ── 13 · 0048/H-0015 (2. tur) — 93 Harbi'nin başlangıcı → Ayastefanos ───────
@@ -365,6 +366,7 @@ window.EKOKUMA_RIVAYET = [
   not:"Borç verenler TDV'de 'oğlu Selim ile kızı Şah Sultan' diye geçiyor; Mihrişah'ın adı ve kese miktarları yalnız ikincil/popüler kaynaklarda var.",
   kesinlik:"tartismali",
   olay:["1774-01-21"],
+  "ic_not": "çift teyit: k1 (TDV mustafa-iii) + k2 (Uzunçarşılı 1958, senet metni neşri). Teyit edilen: III. Mustafa'nın savaş masrafları için iç ve dış hazineyi tükettiği, 1187/1773'te oğlu Selim ve kızlarının doğumunda gelen hediye paralarını annelerinden ödünç alması, Mihrişah (Selim'in annesi)'dan 237 kese 55 kuruş borç ve mühürlü borç senedi, senedin Topkapı Sarayı Arşivi'nde bugüne kalması, 21 Ocak 1774 vefatı (Küçük Kaynarca'dan yaklaşık altı ay önce). Teyit edilmeyen: Şah Sultan'dan 340 kese (Uzunçarşılı'nın ayrı Belleten 1961 notu 'Şah Sultan'a Borç Senedi' arama özeti olarak görüldü, metni okunmadı); 'popüler tarih yazını' ibaresi artık akademik kaynakla desteklenir: kaynak alanındaki 'akademik olarak ayrıca doğrulanmadı' uyarısı Mihrişah senedi için kaldırılabilir. Uzunçarşılı Küçük Kaynarca'yı 17 Temmuz diye yazar (bkz. kucuk-kaynarca kartı). ÖNERİ: kaynak alanına 'Uzunçarşılı, Belleten XXII (1958) 595-598' eklenebilir; 340 kese ibaresi Belleten 1961 notu okununcaya kadar 'yalnız anlatıda' kalmalı [k2: İ. H. Uzunçarşılı, 'Sultan III. Mustafa'nın Hüzün Verici Bir Borç Senedi', Belleten XXII (1958) 595-598 (DergiPark article-file/3017990): 237 kese 55 kuruşluk senet, Topkapı Sarayı Arşivi No. 1783, altında mühr-i hümâyun, 21 Ocak 1774 vefat - okundu]",
   kaynak:"TDV: mustafa-iii (borç alma olgusu) · popüler tarih yazını (senet ayrıntıları, akademik olarak ayrıca doğrulanmadı)" },
 
 // ── 32 · DALGA-0065 madde 3 (3/4) — III. Mustafa'nın Rusya'ya savaş hırsı ──
