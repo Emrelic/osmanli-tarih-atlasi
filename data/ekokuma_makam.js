@@ -55,7 +55,8 @@ window.EKOKUMA_MAKAM = [
     +"1843'ten itibaren sadrazamın has, pîşkeş ve câize gelirleri kaldırılıp maaş bağlandı; TDV 1838'de “başvekil” adının kısa süreli kullanıldığını da kaydeder. Kānûn-ı Esâsî'ye göre Meclis-i Vükelâ sadrazamın başkanlığında toplanacaktı; II. Meşrutiyet'te kabine Meclis-i Meb'ûsan'a karşı sorumlu oldu. Son sadrazam Ahmed Tevfik Paşa'nın 4 Kasım 1922'de istifasıyla makam fiilen sona erdi; yerini Ankara hükûmetinin başvekili aldı.",
   kesinlik:"kesin",
   olay:["1523-06-27|İbrahim Paşa","1656-09-15|Köprülü","1453-06-01|Çandarlı Halil"],
-  kaynak:"TDV: sadrazam (Mehmet İpşirli) · vezir · serasker (seraskerlik/Kanûnî dönemi İbrâhim Paşa) · bab-i-ali (kısa tanım) · meclis-i-vukela · divan-i-humayun" },
+  kaynak:"TDV: sadrazam (Mehmet İpşirli) · vezir · serasker (seraskerlik/Kanûnî dönemi İbrâhim Paşa) · bab-i-ali (kısa tanım) · meclis-i-vukela · divan-i-humayun",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Kaplan, Osmanlı Devletinde Vezir-i Azamlık Kurumu (Anadolu Ü. yüksek lisans tezi, 1998; tam metin, anahtar kelimeyle taranıp ilgili bölümler okundu) — ilk vezirler Alaaddin/Ahmed b. Mahmud/Hacı Paşa(1348)/Sinaneddin Yusuf, Kara Halil Hayreddin 1385-87 vezirlik+ordu komutanlığı, 1453 sonrası Zağanos, caize 1843'te kaldırıldı uyuşur; FARK: TDV'nin 71 sadrazam/9 Türk sayımı tezde doğrulanamadı; Köprülü/1703/4 Kasım 1922 okunmadı." },
 
 // ── 2 · Vezirler: ulemâdan kula, kuldan saraya ──────────────────────────────
 { id:"makam-vezirler-ulemadan-kula", baslik:"Vezirler kimdi? Ulemâdan kula, kuldan saray çevresine", tur:"teknik-bilimsel",
@@ -72,7 +73,8 @@ window.EKOKUMA_MAKAM = [
     +"Viyana bozgunundan (1683) Karlofça'ya (1699) kadar süren savaşlarda Celâlî çevrelerinden de yararlanıldı: Bozoklu Mustafa Paşa 1693-1694'te sadrazamdı. Reîsülküttâb Râmi Mehmed Efendi'nin 1703'te sadrazam olması, TDV'ye göre vezirlerin niteliğinin ve kökeninin değiştiği sürecin işaretidir.",
   kesinlik:"kesin",
   olay:["1453-06-01|Çandarlı Halil","1656-09-15|Köprülü"],
-  kaynak:"TDV: vezir (metin 1703'te kesiliyor; kubbealtı vezirlerinin rütbe/tuğ ayrıntısı bu maddede yok, yazılmadı) · sadrazam" },
+  kaynak:"TDV: vezir (metin 1703'te kesiliyor; kubbealtı vezirlerinin rütbe/tuğ ayrıntısı bu maddede yok, yazılmadı) · sadrazam",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Kaplan, Osmanlı Devletinde Vezir-i Azamlık Kurumu (Anadolu Ü. yüksek lisans tezi, 1998; anahtar kelimeyle taranıp bölümler okundu) — ilk vezir ulemâdan Alaaddin Paşa (Orhan'ın kardeşi değil), Ahmed b. Mahmud, Hacı Paşa 1348, Sinaneddin Yusuf, ilk vezirlerin ulemâ kökenli olması uyuşur; FARK: Kaplan Hacı Paşa'yı Haziran 1348'e bağlar (kart Temmuz temliknâmesi); 1443-1453 Şehâbeddin, 1481 Nişancı Mehmed, Bozoklu 1693 okunmadı." },
 
 // ── 3 · Divan-ı Hümâyun'un işleyişi ─────────────────────────────────────────
 { id:"makam-divan-i-humayun-uyeleri-toplanti", baslik:"Kubbealtı'nda bir sabah — Divan-ı Hümâyun'da kim otururdu?", tur:"teknik-bilimsel",
@@ -105,7 +107,8 @@ window.EKOKUMA_MAKAM = [
     +"Hilâfetin kaldırıldığı 1924'te Şer'iyye ve Evkaf Vekâleti dağıtıldı ve yerine Diyanet İşleri Reisliği kuruldu; şeyhülislâmlık tarihe karıştı.",
   kesinlik:"kesin",
   olay:["1425-01-01|Şeyhülislamlık","1545-10-01|Ebüssuûd","1634-01-08|şeyhülislâm"],
-  kaynak:"TDV: seyhulislam · ilmiye (Mehmet İpşirli) · kazasker" },
+  kaynak:"TDV: seyhulislam · ilmiye (Mehmet İpşirli) · kazasker",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Yurdakul-Aydın, Şeyhülislamlık Kurumunun Tarihçesi (Türkiye Araştırmaları Literatür Dergisi 12/23, 2014, s.379-417; tam metin, tarihçe bölümü ve anahtar kelimeyle tarandı) — Molla Fenârî ilk, Zenbilli/Kemalpaşazâde/Ebüssuûd dönemi yükseliş, 1826 Fetvahane/Bâb-ı Meşîhat, 1924 son uyuşur; FARK: makale başlangıcı 1424-1924 verir (kart 1425/828); tayin yetkisi makalede 1574'ten (kart 17. yy)." },
 
 // ── 5 · Kazasker, kadı ve ilmiye merdiveni ──────────────────────────────────
 { id:"makam-kazasker-kadi-ilmiye-merdiveni", baslik:"Kazasker, kadı, müderris — ilmiye nasıl yükselirdi?", tur:"teknik-bilimsel",
@@ -191,7 +194,8 @@ window.EKOKUMA_MAKAM = [
     +"22 Temmuz 1908'de Küçük Said Paşa sadrazam olunca önceki hükûmetin serasker Mehmed Rızâ Paşa'sını kabinesine almadı ve Ömer Rüşdü Paşa'yı harbiye nâzırı atadı; Harbiye Nezâreti aynı gün kuruldu ve seksen iki yıllık seraskerlik sona erdi — II. Meşrutiyet'in ilanından bir gün önce.",
   kesinlik:"kesin",
   olay:["1826-06-15|Vak'a-i Hayriyye"],
-  kaynak:"TDV: serasker (Yüksel Çelik) · sadrazam · seyhulislam" },
+  kaynak:"TDV: serasker (Yüksel Çelik) · sadrazam · seyhulislam",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Kelen, Asâkir-i Mansûre-i Muhammediyye Kanunnâmesi (Kastamonu Eğitim Dergisi 14/1, 2006, s.227-240; tam metin) — Temmuz 1826 (Gurre-i Zilhicce 1241) kanunnâmesi, Serasker Paşa ile nâzır, Serasker Kapısı, İstanbul asayişi uyuşur; OKUNMADI: Ağa Hüseyin, Hacı Sâib, Yektâ adları, 1836, 1863/1874, 1879/1884 ve 22 Temmuz 1908 bu metinde yok; TDV Serasker/Harbiye Nezâreti ve Acar 2002 tezi okunamadı." },
 
 // ── 10 · Meclis-i Vükelâ — kabine ───────────────────────────────────────────
 { id:"makam-meclis-i-vukela-kabine", baslik:"Meclis-i Vükelâ — Osmanlı'da kabine nasıl doğdu?", tur:"teknik-bilimsel",

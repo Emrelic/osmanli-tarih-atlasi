@@ -149,7 +149,8 @@ window.EKOKUMA_P76B = [
     +"Osmanlı'da bankacılığa geçiş sıfırdan bir kurum icadı değil, var olan sarraf ağının şirketleşmesidir. Bankalar taşrada şube açıp kredi işlerini üstlenince taşra sarrafları ve tefecileri bankalara düşmanca bir tavır takındı — çünkü işlerini kaybediyorlardı.",
   kesinlik:"kesin",
   olay:["1863-06-01"],
-  kaynak:"TDV: sarraflik (Ali Akyıldız, Nebi Bozkurt) · galata (Semavi Eyice, İlber Ortaylı) · kaime (Ali Akyıldız) · esham (Mehmet Genç)" },
+  kaynak:"TDV: sarraflik (Ali Akyıldız, Nebi Bozkurt) · galata (Semavi Eyice, İlber Ortaylı) · kaime (Ali Akyıldız) · esham (Mehmet Genç)",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Bölükbaşı, Türk Kültürü İncelemeleri Dergisi 30 (2014) s.19-96 (özet ve sonuç bölümleri okundu; tam metin değil) + Belleten 88/313 (2024) sarraf kredileri ve vakıflar makalesi (HTML tam metin) + Birdal 2010 (ilgili bölüm) — sarrafların bankacılık işlevi, iltizamda kefalet ve kredi, Galata bankerleri, sarrafların gayrimüslim ve Ermeni ağırlığı, bankalar gelene kadar rol uyuşuyor. FARK: yüzde 85 Ermeni oranı ve mukataa sarrafı tayininin zorunluluğu (darphane nazırı onayı) teyitsiz; Manav 2018 sarraflık bilgisini TDV'den aldığı için bağımsız sayılmadı." },
 
 { id:"banka-ilk-osmanli-bankalari", baslik:"İlk Osmanlı bankaları — kâime krizinden Osmanlı Bankası'na", tur:"teknik-bilimsel",
   kisa:"İlk Osmanlı bankası bir tasarruf kurumu değil, kâğıt paranın değerini tutmak için kurulmuş bir kurtarma aracıydı — ve kurtaramadı.",
@@ -170,7 +171,8 @@ window.EKOKUMA_P76B = [
   kesinlik:"kesin",
   olay:["1863-06-01","1881-12-20"],
   "ic_not": "ÇELİŞKİ: kart 'Dersaadet Bankası'nın 1849'daki kuruluşu' diyor; iki bağımsız akademik kaynak (Autheman 1996; Apak-Tay, DergiPark) bu bankanın (Bank-ı Dersaadet / Banque de Constantinople, Alléon ve Baltazzi) 1847'de kurulduğunu, sermayesiz olup 1852'de çöktüğünü yazar; Clay 'Banque de Constantinople'u Alléon-Baltazzi'nin kâime kurunu tutan bankası olarak anar (yıl ch.1 alıntısında yok). 1849'u destekleyen akademik kaynak bu turda bulunamadı (TDV 'sarraflık/kaime' maddelerinde yıl okunmadı). 1863 Osmanlı Bankası ve 1856 öncülü için Autheman uyumlu (1863'te Pereire temelinde kurulduğu; 1 Haziran 1863 gün ve 13 Aralık 1861 panik günü bağımsız teyitsiz). Hakemli karar: 1847 (iki bağımsız akademik kaynak) 1849'a karşı. ÖNERİ: Kart: 'Bankacılığın kurumsal başlangıcı olarak Dersaadet Bankası'nın 1849'daki kuruluşu' -> '1847' (iki kaynak: Autheman 1996; Apak-Tay DergiPark); 1849'un TDV'de yazıp yazmadığı ölçülüp 'TDV 1849 / Autheman+Apak 1847' diye CELISKI-DEFTERI'ne yazılsın. [k2: P. Autheman, Tanzimat'tan Cumhuriyet'e Osmanlı Bankası (Çankaya Üniv. bölüm 1 PDF; Banque Impériale Ottomane, 1996) s.17: 'Bu bankerler... 1847'de örtaklıkları Banque de Constantinople [Dersaadet Bankası] adını aldı'; Sudi Apak - Arzu Tay, 'Osmanlı Devleti'nin 19. Yüzyıldaki Finansal Sisteminde Osmanlı Bankası'nın Yeri ve Faaliyetleri', DergiPark article-file/319956: 'iki banker... 1847 yılında Bank-ı Dersaadet adı altında ilk bankayı kurmuşlardır... 1852'de'; Clay, Gold for the Sultan (2000) ch.1]",
-  kaynak:"TDV: kaime (Ali Akyıldız) · sarraflik (Ali Akyıldız, Nebi Bozkurt) · duyun-i-umumiyye (Cevdet Küçük, Tevfik Ertüzün) · esham (Mehmet Genç). Dikkat: TDV'de müstakil \"Osmanlı Bankası\" maddesi `bulunamadı` (aranan sluglar ölü çıktı)" },
+  kaynak:"TDV: kaime (Ali Akyıldız) · sarraflik (Ali Akyıldız, Nebi Bozkurt) · duyun-i-umumiyye (Cevdet Küçük, Tevfik Ertüzün) · esham (Mehmet Genç). Dikkat: TDV'de müstakil \"Osmanlı Bankası\" maddesi `bulunamadı` (aranan sluglar ölü çıktı)",
+  ic_not:"ÇELİŞKİ (çift teyit DEĞİL): kart Dersaadet Bankası 1849 der. Manav, Osmanlı Medeniyeti Araştırmaları Dergisi 4/7 (2018) s.89-105 (BOA belgeli; 3 Mart 1849 banka kararı, 1849 kuruluş, Alléon-Baltazzi, 250.000 lira sermaye) 1849'u destekler; Apak-Tay 2012 ve Autheman 1996 (önceki not) 1847 verir (Manav'a göre 1847 dördüncü kambiyo sözleşmesi yılıdır). Birdal (2010, I.B. Tauris) kâime 1840, 1861 rekor kâime, 1863 BIO imtiyazı, banknot tekeli ve yüzde 1 komisyon ile uyuşur. 1861 panik günü, 1877-78 ve 1881 ayrıntıları teyitsiz." },
 
 // ══════════════════════════════════════════════════════════════════════════
 // H-0015 · Abdülaziz'in 1867 Avrupa seyahati — güzergâh, İngiltere, yankılar
@@ -443,7 +445,8 @@ window.EKOKUMA_P76B = [
     +"Bu liste, aynı dönemin sansür ve hafiye listesiyle yan yana durur. İkisi birbirini çürütmez: rejim, yetişmiş kadro üreten okulları bizzat açtı ve o okullardan yetişen kadro, otuz yıl sonra rejimi sona erdiren hareketin omurgasını oluşturdu. Dönemin en tutarlı özeti budur — kendi muhalefetini kendi kurduğu kurumlarda yetiştirdi.",
   kesinlik:"kesin",
   olay:["1876-08-31","1888-10-04"],
-  kaynak:"TDV: abdulhamid-ii (Cevdet Küçük) · duyun-i-umumiyye (Cevdet Küçük, Tevfik Ertüzün)" },
+  kaynak:"TDV: abdulhamid-ii (Cevdet Küçük) · duyun-i-umumiyye (Cevdet Küçük, Tevfik Ertüzün)",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Zürcher, Turkey: A Modern History, bölüm 7 (tam okundu) + Özcanlı-Varol, TÜBAD 7/2 (2022) (eğitim bölümü tam okundu) — 1881 Muharrem kararnâmesi ile Düyûn-ı Umûmiyye, Hicaz demiryolu 1901-08, telgrafın taşra yayılması, Anadolu hattı Ankara 1892, Hukuk (1880), Sanâyi-i Nefîse (1882), Dârülfünun-ı Şâhâne uyuşuyor. FARK: Zürcher idareyi gelirin yaklaşık üçte biri yönetir der (kart yüzde otuz borca ayrıldı); 1888 uzatma girişimi, Hicaz-Basra telgraf hattı ve Yıldız Çini Fabrikası teyitsiz." },
 
 // ══════════════════════════════════════════════════════════════════════════
 // H-0033 · İlk Meclis-i Meb'ûsan — seçim, yapı, yetki, âkıbet
