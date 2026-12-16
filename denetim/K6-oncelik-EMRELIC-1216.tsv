@@ -1,0 +1,56 @@
+ad_alani	id	tur	ilk_gun	baslik	kaynak_kisa	tek
+EKOKUMA_VEZIR	kimdir-koca-ragib-pasa	kimdir	1763-04-08		KAYNAK<20	
+EKOKUMA_VEZIR	kimdir-midhat-pasa	kimdir	1884-05-08		KAYNAK<20	
+EKOKUMA_VEZIR	tartisma-azak-kalesinin-onemi	tartisma	1696-07-19		KAYNAK<20	
+EKOKUMA_RIVAYET	sebep-sonuc-1594-uc-voyvodalik-isyani	sebep-sonuc	1594-11-13		KAYNAK<20	
+EKOKUMA_RIVAYET	tartisma-bagdat-1623-savas-ilani-mi	tartisma	1623-11-28	1623'te Bağdat'a savaş mı açıldı, yoksa Şah bir isyanı mı devraldı?	KAYNAK<20	
+EKOKUMA_RIVAYET	teknik-kesfuzzunun-katib-celebi	teknik-bilimsel	1633-01-01	Keşfü'z-zunûn — Kâtib Çelebi'nin kitaplar kataloğu	KAYNAK<20	
+EKOKUMA_RIVAYET	kimdir-katib-celebi	kimdir	1633-01-01		KAYNAK<20	
+EKOKUMA_RIVAYET	tartisma-i-mustafa-kizlaragasi-rivayeti	tartisma	1623-09-10	Kızlarağası'nın rolü — ve on beş yıllık bir sessizlik	KAYNAK<20	
+EKOKUMA_RIVAYET	teknik-karlofca-yuvarlak-masa-protokolu	teknik-bilimsel	1698-11-13	Karlofça'da yuvarlak masa — diplomatik protokol	KAYNAK<20	
+EKOKUMA_RIVAYET	tartisma-iii-mustafa-muneccim-merakι	tartisma	1757-10-30	Bir padişah, uğurlu saat gelmeden hiçbir iş görmezdi	KAYNAK<20	
+EKOKUMA_RIVAYET	tartisma-iii-mustafa-rusya-savas-hirsi	tartisma	1757-10-30	Savaşı sadrazam mı istedi, padişah mı?	KAYNAK<20	
+EKOKUMA_PADISAH	tartisma-sehzade-mahmud-tarih-bulgusu	tartisma	1603-06-07	Şehzade Mahmud'un ölüm tarihi (1603)	KAYNAK<20	
+EKOKUMA_PADISAH	supheli-olum-orhan-kor-fetret	tartisma		Fetret Devri'nde kör edilen Şehzade Orhan	KAYNAK<20	
+EKOKUMA_PADISAH	supheli-olum-cem-oguz-han	tartisma		Cem Sultan'ın oğlu Oğuz Han'ın ölümü	KAYNAK<20	
+EKOKUMA_PADISAH	supheli-olum-cem-sultan-1495	tartisma	1495-02-25	Cem Sultan'ın ölümü (1495) — zehirlendi mi?	KAYNAK<20	
+EKOKUMA_PADISAH	supheli-olum-mustafa-i-1639	tartisma	1639-01-20	I. Mustafa'nın ölümü (1639)	KAYNAK<20	
+EKOKUMA_PADISAH	supheli-olum-mehmed-iv-girisim	tartisma		IV. Mehmed kardeşlerini öldürtmek istedi mi?	KAYNAK<20	
+EKOKUMA_PADISAH	supheli-olum-abdulaziz-1876	tartisma	1876-06-04	Abdülaziz'in ölümü (1876) — intihar mı, cinayet mi?	KAYNAK<20	
+EKOKUMA_PADISAH	olum-osman-ii-1622	tartisma	1622-05-20	II. Osman'ın katli (1622)	KAYNAK<20	
+EKOKUMA_PADISAH	olum-kosem-sultan-1651	tartisma	1651-09-02	Kösem Sultan'ın öldürülmesi (1651)	KAYNAK<20	
+EKOKUMA_KARADENIZ	tartisma-karadeniz-ruslar-ukraynalilar	tartisma	1774-07-21			TEK
+EKOKUMA_LALE	kimdir-patrona-halil	kimdir	1730-09-25	Patrona Halil	KAYNAK<20	
+EKOKUMA_LALE	patrona-isyancilarin-yaptiklari	savas-hikayesi	1730-09-25	İsyancıların İstanbul'u: yağmalar, sürüklenen cesetler, yıkılan köşkler (Ekim–Kasım 1730)	KAYNAK<20	
+EKOKUMA_TAMAMLA	teknik-osmanli-kiyafet-statu	kultur-sanat		Osmanlı'da kıyafet ve statü	KAYNAK<20	
+EKOKUMA_TAMAMLA	sebep-sonuc-hibetullah-sultan-dogum-senligi	sebep-sonuc			KAYNAK<20	
+EKOKUMA_KURUM2	teknik-osmanli-vergi-sistemi	teknik-bilimsel	1775-06-01	Osmanlı vergi sistemi — şer'î ve örfî vergiler	KAYNAK<20	
+EKOKUMA_KURUM2	teknik-nizam-i-cedid	teknik-bilimsel	1791-08-11	Nizâm-ı Cedîd (1792-1807): sebebi, içeriği, direnişi ve sonu	KAYNAK<20	
+EKOKUMA_KARSI	karsi-inebahti-1571	karsi-anlati	1571-10-07	İnebahtı Deniz Savaşı: Kutsal İttifak gözünden		TEK
+EKOKUMA_KARSI	karsi-kirim-1783	karsi-anlati	1783-04-19	Kırım'ın Rusya'ya ilhakı: Rus İmparatorluğu ve Kırım Tatarları gözünden		TEK
+EKOKUMA_P76D	teknik-kanun-i-esasi-1876-sistem	teknik-bilimsel	1876-12-23	Kānûn-ı Esâsî (1876) — ilk anayasa ne öngörüyordu?	KAYNAK<20	
+EKOKUMA_INGILTERE_MERKEZ	ingiltere-sanayi-devrimi-1700-1830	teknik-bilimsel	1769-01-05	Sanayi Devrimi İngiltere'de Neden Başladı (1700-1830)		TEK
+EKOKUMA_HOLLANDA	hollanda-delta-plani-mimari	mimari	1953-02-21	Delta Works: 1953'ün Ardından Denizi Kapıdan Çevirmek		TEK
+EKOKUMA_PORTEKIZ_A	portekiz-ines-de-castro-1361-taciyla-mezar	magazin	1361-04-24	Ölüsüne Taç Giydirilen Kraliçe: Inês de Castro (1355-1361)		TEK
+EKOKUMA_PORTEKIZ_A	portekiz-gama-kalikut-1498-sebep-sonuc	sebep-sonuc	1498-05-20	Gama'nın Kalikut'u (20 Mayıs 1498): Deniz Yolu Neden Açıldı, Ne Değişti?		TEK
+EKOKUMA_ISPANYA	ispanya-ourique-1139-efsane-ve-kronik	tartisma	1139-07-25	Ourique (25 Temmuz 1139): Portekiz Bağımsızlığının «Mucizesi» mi, Sınır Akını mı?		TEK
+EKOKUMA_ISPANYA	ispanya-sebastianizm-1580-iber-birligi	sebep-sonuc	1580-01-31	Gizli Kral Sebastyan ve 1580: Portekiz Tahtı Nasıl İspanya'ya Geçti?		TEK
+EKOKUMA_DEVVENEDIK01	venedik-sebep-getto-1516	sebep-sonuc	1516-03-29	"Getto" sözü Venedik'ten çıktı. Yahudiler ilk kez orada mı kapatıldı?		TEK
+EKOKUMA_HABSBURG	habsburg-marchfeld-1278-yukselis	sebep-sonuc	1278-08-26	Marchfeld (Dürnkrut) 1278: Habsburglar Avusturya'ya nasıl yerleşti?		TEK
+EKOKUMA_HABSBURG	habsburg-sempach-winkelried-tartisma	tartisma	1386-07-09	Sempach 1386 ve Winkelried: kucağına mızrak toplayan adam gerçekten vardı mı?		TEK
+EKOKUMA_HABSBURG	habsburg-maximilian-mary-burgonya-1477	sebep-sonuc	1477-01-05	Maximilian ile Burgonyalı Mary'nin evliliği: Burgonya mirası Habsburg'a nasıl geçti?		TEK
+EKOKUMA_HABSBURG	habsburg-pragmatik-yaptirim-sebep-sonuc	sebep-sonuc	1713-04-19	Pragmatik Yaptırım (1713): bir aile kanunu nasıl Avrupa savaşına dönüştü?		TEK
+EKOKUMA_HABSBURG	habsburg-maria-theresia-moriamur-magazin	magazin	1740-10-20	Maria Theresa ve 'Moriamur pro rege nostro': bebek Joseph'i kucağında tutan kraliçe hikâyesi gerçek mi?		TEK
+EKOKUMA_HABSBURG	habsburg-josephin-reformlar-tartisma	tartisma	1780-11-29	II. Joseph'in reformları: aydınlanmış mutlakiyet mi, 'Jakobenlere yakın' bir zorbalık mı?		TEK
+EKOKUMA_HABSBURG	habsburg-metternich-sistemi-karsi-anlati	karsi-anlati	1815-06-09	Metternich sistemi: 'barış mimarı' mı, 'gericiliğin simgesi' mi?		TEK
+EKOKUMA_HABSBURG	habsburg-maximilian-son-sovalye-magazin	magazin	1508-02-04	Maximilian I: 'son şövalye'nin kendi destanını yazdırması		TEK
+EKOKUMA_MEMLUK	memluk-mansura-1221-nil-bentleri	sebep-sonuc	1221-08-26	Mansûra'da Nil'in kesilen bentleri: Beşinci Haçlı Seferi nasıl battı (1221)		TEK
+EKOKUMA_MEMLUK	memluk-kole-asker-sistemi	sebep-sonuc	1250-04-30	Köle-asker sultanlar: Memlük sistemi nasıl işledi, neden bu kadar sürdü?		TEK
+EKOKUMA_HABESISTAN	habesistan-weyane-1943	sebep-sonuc	1943-05-22	Weyane (1943): Tigray'ın İmparator Haile Selassie'ye Karşı İsyanı		TEK
+EKOKUMA_HABESISTAN	habesistan-darbe-1960	sebep-sonuc	1960-12-13	1960 Darbe Girişimi: Muhafız Kolordusu Neden Başaramadı?		TEK
+EKOKUMA_HABESISTAN	habesistan-devrim-1974	sebep-sonuc	1974-01-12	1974 Devrimi: Bir Ordu İsyanı Haile Selassie'yi Nasıl Devirdi?		TEK
+EKOKUMA_HABESISTAN_EK5	habesistan-ek5-tewodros-magdala-1868	kimdir	1855-02-11	II. Tewodros (Teodoro II) kimdir — küçük soyluluktan imparatorluğa, Magdala'da intihara		TEK
+EKOKUMA_ISVEC	isvec-stockholm-kanli-banyo-1520	tartisma	1520-09-07	Stockholm Kanlı Banyosu (1520): Kaç Kişi Öldü, Neden Hukuk Kılıfı Giydirildi?		TEK
+EKOKUMA_ISVEC	isvec-lutzen-gustav-adolf-olumu-1632	tartisma	1632-11-16	Lützen 1632: Gustav II Adolf Sisin İçinde Nasıl Öldü?		TEK
+EKOKUMA_ISVEC	isvec-descartes-stockholm-1649	magazin	1649-10-01	Descartes Stockholm'de: Sabah Beşteki Dersler Onu Gerçekten Öldürdü mü?		TEK
+EKOKUMA_ISVEC	isvec-xii-karl-saksonya-mi-moskova-mi-1700-1709	tartisma	1700-11-30	XII. Karl Narva'dan Sonra Neden Moskova'ya Değil Polonya'ya Yürüdü?		TEK
