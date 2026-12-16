@@ -1,6 +1,8 @@
 /* ÇEVİRİ ku · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("ku","olay",{
+"OLAYLAR_T5_1000A:1064-01-01:0":{"b": ["Alparslan şahîtiya Nexçîwanê bi dawî kir", "5620360e"], "d": ["Alparslan, ku Rewadî têk bir, şahîtiya Nexçîwanê ya ku Dulefiyan ava kiribû ji holê rakir.", "f9fd7d73"]},
+"OLAYLAR_T5_1000A:1071-01-01:0":{"b": ["Mîr Saltuk Erzîrom fetih kir", "f52c09dd"], "d": ["Piştî Melazgirê Alparslan derdora Erzîromê wek îqta da Mîr Saltuk; Saltuk di heman salê de bajar girt û Begtiya Saltuklu hat avakirin (li gorî Yinanç 1080).", "505fcc25"]},
 "OLAYLAR_T5_1000A:1071-01-01:1":{"b": ["Danişmend Xazî Sêwas fetih kir", "348d7ad3"], "d": ["Danişmend Xazî, ku Sêwasa ku piştî Melazgirê wek îqta jê re hatibû dayîn girt, li vir navika xanedanê ava kir (dîroka fethê nîqaşbar e; rîwayeta 1080 jî heye).", "b9b5dd65"]},
 "OLAYLAR_T5_1000A:1074-01-01:0":{"b": ["Philaretos Meletî zeft kir", "9c80e3bd"], "d": ["Philaretos, ku li Kîlîkyayê prensîtiyeke Ermenî ava kiribû, xwe wek nûnerê Bîzansê nîşan da û Meletî girt û bi destê walîyan (Gabriel û yên din) rêve bir.", "958ede64"]},
 "OLAYLAR_T5_1000A:1074-01-01:1":{"b": ["Mîr Danişmend Tokat fetih kir", "c9321fb6"], "d": ["Piştî serketina Melazgirê Mîr Danişmend Tokat ji Bîzansê girt.", "dcc7f8e2"]},

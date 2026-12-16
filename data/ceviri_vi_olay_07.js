@@ -1,6 +1,7 @@
 /* ÇEVİRİ vi · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("vi","olay",{
+"OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA:1263-12-16:0":{"b": ["Haakon IV qua đời tại Orkney sau trận Largs", "7df398fd"], "d": ["Haakon IV, người năm 1263 tiến hành chiến dịch đến Hebrides để củng cố các yêu sách của Na Uy ở Scotland, qua đời tại Orkney sau trận Largs; triều đại kéo dài từ năm 1217 chấm dứt. Con trai ông Magnus Lagabøte chấm dứt chiến tranh với Scotland.", "a7f678c4"]},
 "OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA:1266-02-26:0":{"b": ["Trận Benevento: Charles d'Anjou đánh bại và giết Manfred; vương quốc thuộc về Anjou", "40101cec"], "d": ["Ngày 26 tháng 2 năm 1266 tại Benevento, Bá tước Anjou Charles đánh tan quân đội Manfred; Manfred tử trận trên chiến trường. Vương quốc Sicilia chuyển từ nhà Hohenstaufen sang vương triều Anjou.", "35ac3334"]},
 "OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA:1268-01-01:0":{"b": ["Pietro II qua đời; em trai Filippo I trở thành Bá tước Savoia", "26cea9a1"], "d": ["Khi Pietro II qua đời năm 1268 không có con trai, quyền của Tommaso III lại bị bỏ qua; em trai Filippo I trở thành Bá tước Savoia. Với cái chết của Filippo (1285), bá quốc thuộc về Amedeo V.", "74420d2e"]},
 "OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA:1272-01-01:0":{"b": ["Lev Danylovych dời kinh đô đến Lviv", "1c030990"], "d": ["Lev Danylovych dời kinh đô đến Lviv.", "d6c8561a"]},

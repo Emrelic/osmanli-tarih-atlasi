@@ -1,6 +1,8 @@
 /* ÇEVİRİ sq · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("sq","olay",{
+"OLAYLAR_T5_1000A:1148-01-01:0":{"b": ["Nakhçivani iu bashkua Ildenizidëve", "774400cc"], "d": ["Me shpërbërjen e Selxhukëve Nakhçivani iu bashkua Shtetit të Ildenizidëve dhe deri në 1174 qe qendra e tyre (viti i bashkimit nuk specifikohet; u mor fillimi i dinastisë).", "9f7c001c"]},
+"OLAYLAR_T5_1000A:1149-01-01:0":{"b": ["Tikriti u kaloi Begteginidëve (EI2)", "a2caf5af"], "d": ["Sipas asaj që TDV përcjell nga EI2, Tikriti midis viteve 1149-1190 ishte nën sundimin e Begteginidëve.", "d10d23e8"]},
 "OLAYLAR_T5_1000A:1150-04-30:0":{"b": ["Sulltan Mesudi ia dha Hillën Salarkerdit", "4bdbd034"], "d": ["Pas vdekjes së mezjedidit Ali, Sulltan Mesudi ia dha Hillën komandantit të tij Salarkerd.", "059e9aeb"]},
 "OLAYLAR_T5_1000A:1152-04-08:0":{"b": ["Sulltan Mesudi vdiq; kalifi Muktefi u bë zot i vetëm në Irak, mori Hillën, Kufën dhe Vasitin", "21192405"], "d": ["Me vdekjen e Sulltan Mesudit, kalifi Muktefi-Li-emrillah vendosi në Bagdad dhe Irak një sundim të pavarur nga ndikimi selxhuk; veziri i kalifit pushtoi Hillën, u pushtuan edhe Kufa dhe Vasiti.", "cd348b82"]},
 "OLAYLAR_T5_1000A:1156-01-01:0":{"b": ["Jagëbasani pushtoi Elbistanin", "824708d3"], "d": ["Pas vdekjes së Mesudit, meliku danishmendid i Sivasit, Jagëbasani, mori Elbistanin; me marrëveshje administrata iu la atij.", "d413e508"]},

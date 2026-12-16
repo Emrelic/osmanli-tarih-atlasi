@@ -1055,7 +1055,7 @@ window.OLAY_TARAF = {
  "1005-01-01|Son Sâmânî emîri İsmâil el-Müntasır Merv civarında bir Arap kabilesince öldürüldü; Sâmânîler tarihe karıştı": ["samani","karahanli"],
  "1006-01-01|Kiev Rus Knezliği ile İdil Bulgarları arasında ticaret anlaşması imzalandı": ["kiev-rusu","idil-bulgar"],
  "1006-09-01|Karahanlı Nasr b. Ali'nin Horasan'a gönderdiği iki ordu Mahmud tarafından geri püskürtüldü": ["karahanli","gazneli"],
- "1007-12-01|Mahmud Belh civarında Karahanlı Nasr b. Ali ile Yûsuf Kadır Han'ın birleşik ordusunu yendi": ["gazneli","karahanli"],
+ "1008-01-04|Mahmud Belh civarında Karahanlı Nasr b. Ali ile Yûsuf Kadır Han'ın birleşik ordusunu yendi": ["gazneli","karahanli"],
  "1008-01-01|Batum Gürcistan Krallığı/Krallıkları hâkimiyetinde — kaynaktaki tarihli tanıklık": ["gurcistan"],
  "1009-01-01|Lý Công Uẩn Lê hanedanının ardından tahta çıktı; Lý hanedanı kuruldu (1009-1225)": ["ly-hanedani","tien-le-hanedani"],
  "1010-08-15|Belensiye (Valencia) Âmirî âzatlıları Mübârek ve Muzaffer'in eline geçti": ["endulus-tavaif"],
