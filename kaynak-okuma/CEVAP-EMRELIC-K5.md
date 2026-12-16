@@ -27,7 +27,7 @@ T = https://www.treccani.it/enciclopedia/ · DBI = Dizionario Biografico degli I
 - E-34 (m-015859) · KISMEN (yıl) · 1866 · "1866'da Hucend ve Cizak'ı aldılar" · TDV, https://islamansiklopedisi.org.tr/cizak · UYARI: arama özetine göre 18 Ekim Jülyen (Gregoryen 30 Ekim); okunmadı, kontrol edilmeli
 - E-35 (m-016246) · KISMEN · Mart 1882 (10'u görülmedi) · "nel marzo del 1882" · DBI Raffaele Rubattino, T raffaele-rubattino_(Dizionario-Biografico)/
 - E-36 (m-018199) · BULUNDU · 17 Ağustos 1941 · "hõivas Narva 17. VIII 1941" · Eesti Entsüklopeedia, http://entsyklopeedia.ee/artikkel/narva3
-- E-37 (m-016458) · OKUNMADI · ADB sayfası açılmadı, Te Ara bot doğrulaması (geçilmedi)
+- E-37 (m-016458) · BULUNDU (müze kaydı; hakemli metin değil) · 18 Şubat 1893 I. George Tupou'nun ölümü · "18 February 1893" · Museum of New Zealand Te Papa, kişi kaydı, https://collections.tepapa.govt.nz/agent/56383 (ADB/Te Ara okunmadı)
 - E-38 (m-008442) · BULUNDU (gün) · 16 Temmuz 1349 · "le 16 juillet 1349, s'accomplit au couvent des Jacobins" · R. Delachenal, Histoire de Charles V, t. I, https://archive.org/details/histoiredecharl01dela · UYARI: tören LYON'da; madde "Grenoble" diyor
 - E-39 (m-018381) · KISMEN · Ekim 1944 başı (6'sı görülmedi) · "In early October 1944 ... government of general Nedić" · N. Stambolija, Istorija 20. veka 2022/2, https://istorija20veka.rs/wp-content/uploads/2022/07/2022_2_3_sta_323-344.pdf s.339 dolayı (pdf s.17)
 - E-40 (m-014563) · BULUNDU · 10 Aralık 1807 (hanedanın Floransa'dan ayrılışı) · "il 10 dicembre 1807 abbandonavano Firenze" · EI Etruria, T regno-d-etruria_(Enciclopedia-Italiana)/
@@ -81,7 +81,7 @@ T = https://www.treccani.it/enciclopedia/ · DBI = Dizionario Biografico degli I
 - E-88 (m-014715) · OKUNMADI · Prado bot doğrulaması (geçilmedi)
 - E-89 (m-014895) · BULUNDU · 27 Eylül 1821 · "l'entrata trionfale ... il 27 settembre 1821" · EI Messico, T messico_(Enciclopedia-Italiana)/
 - E-90 (m-014947) · BULUNDU · 9 Aralık 1824 · "si venne a battaglia (9 dicembre 1824)" · EI Ayacucho, T ayacucho_(Enciclopedia-Italiana)/
-- E-91 (m-012979) · OKUNMADI · aday: Sevilla 1692, II. cilt (yalnız arama özeti; sayfalar 403)
+- E-91 (m-012979) · BULUNDU · 1692, Sevilla (Segundo volumen) · "En el Segundo volumen, publicado en Sevilla (1692), se encuentra la silva conocida como Primero sueño." · Enciclopedia de la Literatura en México (FLM), https://www.elem.mx/autor/datos/1161 (Cervantes Virtual 403, bırakıldı)
 - E-92 (m-014107) · BULUNDU · 30 Temmuz 1789 · "lasciò Cadice il 30 luglio 1789" · DBI Alessandro Malaspina, T alessandro-malaspina_(Dizionario-Biografico)/
 - E-93 (m-016713) · BULUNDU · 10 Aralık 1906 (ödül töreni konuşması) · "on December 10, 1906" · https://www.nobelprize.org/prizes/medicine/1906/ceremony-speech/
 - E-94 (m-008678) · BULUNDU (yıl) · 773 H (1371-72); gün yok · "773 (1371-72) yılında İbnü’ş-Şâtır Emeviyye Camii’nin kuzeye bakan minaresine büyük bir güneş saati yapmıştı" · TDV ibnus-satir
