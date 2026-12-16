@@ -83,7 +83,7 @@ window.EKOKUMA_EKONOMI = [
   kesinlik:"tartismali",
   zincir:["iltizam-malikane-esham-zinciri"],
   olay:["1578-08-09|Çıldır","1585-01-01|tağşiş","1589-06-01","1599-01-01|Karayazıcı"],
-  kaynak:"TDV: akce · abdulkadir-seyhi-efendi", ic_not_kaynak:"eski kaynak: TDV: akce · abdulkadir-seyhi-efendi · atlasın 1585-01-01 kaydının kendi metni (kaynak: akce) — Amerikan gümüşü bağlantısı ikinci bir TDV sayfasıyla ayrıca doğrulanmadı" },
+  kaynak:"TDV: akce · abdulkadir-seyhi-efendi", ic_not_kaynak:"eski kaynak: TDV: akce · abdulkadir-seyhi-efendi · atlasın 1585-01-01 kaydının kendi metni (kaynak: akce) — Amerikan gümüşü bağlantısı ikinci bir TDV sayfasıyla ayrıca doğrulanmadı" , "ic_not": "16.12 TEYİT2 [okunmadi]: Akademik teyit yok. [k1: Okunan tek sayfa Typelish (akademik değil); akademik makaleler okunamadı]"},
 
 { id:"iltizam-malikane-esham-zinciri", tur:"sebep-sonuc",
   kisa:"Devlet vergi toplama hakkını üç kez yeniden tasarladı — her seferinde bir önceki kriz doğurduğu için.",
@@ -99,7 +99,7 @@ window.EKOKUMA_EKONOMI = [
   // tazminat yüküyle bağ esham maddesinde (1775-06-01) kurulu; ayırt edici
   // eklemek aynı maddeye tutacağı için çare değildi.
   olay:["1650-01-01|İltizam","1695-01-01|Malikâne","1775-06-01|Esham"],  // PAKET-A2 13 Eyl: 1650-01-01'de 6, 1775-06-01'de 2 madde vardı (Maskat, Kathakali, Ebu'z-Zeheb…)
-  kaynak:"TDV: malikane · esham" },
+  kaynak:"TDV: malikane · esham" , "ic_not": "16.12 TEYİT2 [okunmadi]: Kart TDV Mâlikâne/Esham maddelerine dayanıyor; bağımsız ikinci akademik sayfa açılıp okunamadı (WebSearch özeti okuma sayılmaz)."},
 
 { id:"balta-limani-mehmed-ali-ticaret-acilimi", tur:"sebep-sonuc",
   kisa:"II. Mahmud'un Mehmed Ali'ye karşı İngiliz desteği araması, Osmanlı pazarını serbest ticarete açtı.",
@@ -110,7 +110,7 @@ window.EKOKUMA_EKONOMI = [
   kesinlik:"kesin",
   zincir:["kapitulasyon-diplomatik-araçtan-mali-bagimliliga"],
   olay:["1832-11-21","1838-08-16"],
-  kaynak:"TDV: baltalimani-muahedesi" },
+  kaynak:"TDV: baltalimani-muahedesi" , "ic_not": "16.12 TEYİT2 [okunmadi]: Akademik teyit yok. [k1: TTK PDF okunamadı]"},
 
 { id:"1875-iflasi-duyun-i-umumiye", tur:"sebep-sonuc",
   kisa:"Devlet borcunu ödeyemedi — ve alacaklılar kendi gelir idarelerini kurdu.",
@@ -121,7 +121,7 @@ window.EKOKUMA_EKONOMI = [
   kesinlik:"kesin",
   zincir:[],
   olay:["1875-10-06","1881-12-20"],
-  kaynak:"TDV: duyun-i-umumiyye" },
+  kaynak:"TDV: duyun-i-umumiyye" , "ic_not": "16.12 TEYİT2 [okunmadi]: Akademik teyit yok. [k1: DergiPark PDF taranmış görüntü, metin okunamadı]"},
 
 { id:"kapitulasyon-diplomatik-araçtan-mali-bagimliliga", tur:"sebep-sonuc",
   kisa:"562 yıl önce bir ittifak hediyesi olarak başladı, gümrük egemenliğini elinden alarak bitti.",
@@ -132,7 +132,7 @@ window.EKOKUMA_EKONOMI = [
   kesinlik:"tartismali",
   zincir:["balta-limani-mehmed-ali-ticaret-acilimi"],
   olay:["1352-01-01|kapitülasyon","1536-02-18","1580-01-01|İngiltere","1612-07-06","1740-05-30","1838-08-16","1914-09-09","1923-07-24"],  // PAKET-A2 13 Eyl: 1352-01-01'de Çimpe ve Kirman maddeleri de vardı
-  kaynak:"TDV: fransa · kapitulasyon · ahidname · baltalimani-muahedesi", ic_not_kaynak:"eski kaynak: TDV: fransa · kapitulasyon (kısa tanım sayfası, tam madde çekilemedi) · ahidname · baltalimani-muahedesi · atlasın 1536-02-18 ve 1740-05-30 kayıtlarının kendi metni" },
+  kaynak:"TDV: fransa · kapitulasyon · ahidname · baltalimani-muahedesi", ic_not_kaynak:"eski kaynak: TDV: fransa · kapitulasyon (kısa tanım sayfası, tam madde çekilemedi) · ahidname · baltalimani-muahedesi · atlasın 1536-02-18 ve 1740-05-30 kayıtlarının kendi metni" , "ic_not": "16.12 TEYİT2 [tek]: 1536 Fransa'ya ilk kapitülasyon (Süleyman), 14. yy ortasına izleyen az sayıda araştırmacı, 1914'te Babıâli'nin tek taraflı kaldırışı, Lozan'ın resmen kaldırması uyumlu. Sayfada Cenova/1352 yok; 1914 kaldırışı 'yürürlük 1 Ekim 1914' diye geçer, kartın 1914-09-09'u (ilan günü) teyitsiz; DergiPark makalesi 429 verdi. [k1: Encyclopedia.com, 'Capitulations, Middle East' (https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/capitulations-middle-east)]"},
 
 // ── UYGULA-KART-0930 · 0082/H-0099 — Tashîh-i sikke, mecidiye ve çift metal düzeni ──
 // Emre: "çift metal sistemi nedir, mecidiye sistemi nedir, önemi nedir? Ek okuma yapalım."
@@ -158,6 +158,6 @@ window.EKOKUMA_EKONOMI = [
   kesinlik:"kesin",
   olay:["1844-01-01|Tashîh-i sikke"],
   kaynak:"TDV: kurus (Şevket Pamuk — gümüş içeriği 1720/1824/1844, fiyatlar, 1844 standardı, 15,1 paritesi, 1914'e kadar kalıcılık, 1879) · mecidiye (DİA — mağşûş sikkeler, 29 Nisan 1840 fermanı, Londra aletleri, 23 Temmuz 1843, 22 Nisan / 18-19 Mayıs 1844, basım adetleri) — ikisi 30 Eylül 2026'da okundu",
-  ic_not:"Kronoloji maddesi (olaylar_ek2.js:21) d: 'altın lira (Mecidiye) esaslı' der; TDV mecidiye'ye göre ad asıl 20 kuruşluk GÜMÜŞ sikkede genelleşti — madde metni UYGULA-OLAYLAR/koordinatöre bildirildi, bu kart ona dokunmadı. Madde günü 1844-01-01 (yıl) Pamuk'un '1844 tarihli'siyle uyumlu; ilk mecidiyenin darbı 22 Nisan 1844 (DİA)." }
+  ic_not:"Kronoloji maddesi (olaylar_ek2.js:21) d: 'altın lira (Mecidiye) esaslı' der; TDV mecidiye'ye göre ad asıl 20 kuruşluk GÜMÜŞ sikkede genelleşti — madde metni UYGULA-OLAYLAR/koordinatöre bildirildi, bu kart ona dokunmadı. Madde günü 1844-01-01 (yıl) Pamuk'un '1844 tarihli'siyle uyumlu; ilk mecidiyenin darbı 22 Nisan 1844 (DİA). || 16.12 TEYİT2 [okunmadi]: DergiPark kaynakları (Pamuk'un TDV sayısı; makale dosyaları) 429 Too Many Requests verdi; arama özeti dışında sayfa okunamadı. 1 gr gümüş/6,6 gr altın/100 kuruş oranı yalnız arama özetinde (okuma sayılmaz)." }
 
 ];

@@ -50,7 +50,7 @@ window.EKOKUMA_P76D = [
     +"Bir hukukî eşitlik ilânının, eşitlenen tarafça da direnişle karşılanabileceği buradaki en öğretici nokta: imtiyaz ile eşitlik her zaman aynı şey değildir, ve bir statüyü kaybetmek kadar bir muafiyeti kaybetmek de kayıptır.",
   kesinlik:"kesin",
   olay:["1856-02-18|Islahat"],
-  kaynak:"TDV: islahat-fermani (Ufuk Gülsoy)" },
+  kaynak:"TDV: islahat-fermani (Ufuk Gülsoy)" , "ic_not": "16.12 TEYİT2 [tek]: 1856 Islahat Fermani ve cizyenin yerine gayrimuslimlere askerlik bedeli vergisi uyumlu; 18 Subat gunu, Paris Antlasmasi ve ote ayrintilar ikinci kaynakta yok. [k1: Ottoman Empire, encyclopedia.com (https://www.encyclopedia.com/history/modern-europe/turkish-and-ottoman-history/ottoman-empire)]"},
 
 // ── H-0005 · Arazi Kanunnâmesi ─────────────────────────────────────────────
 { id:"teknik-arazi-kanunnamesi-1858", baslik:"Arazi Kanunnâmesi (1858) — beş türlü toprak", tur:"teknik-bilimsel",
@@ -65,7 +65,7 @@ window.EKOKUMA_P76D = [
     +"Toprak kimin sorusu, vergi kimden ve asker nereden sorularının da cevabıdır. Tasarruf hakkının kayıt altına alınması, imparatorluğun son yarım asrında hem tapu düzeninin hem taşra maliyesinin temelini kurmuştur.",
   kesinlik:"kesin",
   olay:["1858-06-06|Arazi"],
-  kaynak:"TDV: arazi-kanunnamesi (Mehmet Âkif Aydın)" },
+  kaynak:"TDV: arazi-kanunnamesi (Mehmet Âkif Aydın)" , "ic_not": "16.12 TEYİT2 [tek]: Ikinci kaynakta 1858 ve bes sinif (mulk, miri, vakif, metruk, mevat) uyumlu; 6 Haziran gunu ve mirasci sayilari (3->8, 9->3) bu sayfada yok: yalniz yil ve sinif teyitli. [k1: Land Code of 1858, encyclopedia.com (https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/land-code-1858)]"},
 
 // ── H-0010 · Dârülfünun (① kuruluş denemeleri) ─────────────────────────────
 { id:"teknik-darulfunun-dort-deneme", baslik:"Dârülfünun — dört kez kurulan üniversite", tur:"teknik-bilimsel",
@@ -81,7 +81,7 @@ window.EKOKUMA_P76D = [
     +"Dört denemenin üçü aynı üç sebeple söndü: hoca yok, hazırlıklı öğrenci yok, para yok. Üniversite kurmanın bina ve kararname işi olmadığı, bir öğretim kademesinin kendisinden önceki kademeye dayandığı buradan görülür — nitekim kalıcı dârülfünun, idâdî ve rüşdiye ağının belli bir yoğunluğa ulaşmasından sonra tutunabilmiştir.",
   kesinlik:"kesin",
   olay:["1863-01-13|Dârülfünun"],
-  kaynak:"TDV: darulfunun (Ekmeleddin İhsanoğlu)" },
+  kaynak:"TDV: darulfunun (Ekmeleddin İhsanoğlu)" , "ic_not": "16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor."},
 
 // ── H-0010 · Dârülfünun (② 1453 tartışması) ───────────────────────────────
 { id:"tartisma-universite-kurulus-yili-1453-mi-1863-mu", baslik:"Üniversitenin kuruluş yılı: 1453 mü, 1863 mü?", tur:"tartisma",
@@ -99,7 +99,7 @@ window.EKOKUMA_P76D = [
     +"Dârülfünun'un dört kuruluş denemesi ve tarihleri kaynakta açıkça yazılıdır. Buna karşılık 1453'ü kuruluş yılı sayan resmî gerekçenin kendisi taranan ansiklopedi maddelerinde bulunamadı; iddianın dayandığı belge burada tartılmamıştır. Okurun elinde kesin olan şudur: ilk dârülfünun dersi 1863'tedir, kalıcı kuruluş 1900'dür.",
   kesinlik:"tartismali",
   olay:["1863-01-13|Dârülfünun"],
-  kaynak:"TDV: darulfunun (Ekmeleddin İhsanoğlu) — 1453 iddiasının gerekçesi taranan maddede bulunamadı" },
+  kaynak:"TDV: darulfunun (Ekmeleddin İhsanoğlu) — 1453 iddiasının gerekçesi taranan maddede bulunamadı" , "ic_not": "16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor."},
 
 // ── H-0013 · Vilâyet Nizamnâmesi ──────────────────────────────────────────
 { id:"teknik-eyaletten-vilayete-1864", baslik:"Eyaletten vilâyete — 1864 Vilâyet Nizamnâmesi", tur:"teknik-bilimsel",
@@ -117,7 +117,7 @@ window.EKOKUMA_P76D = [
     +"Yeni düzenin sahada nasıl işlediği — meclislerin gerçekte ne kadar karar ürettiği — bu kartın dayandığı maddede ölçülmemiştir; kart yalnız hukukî çerçevenin değişimini anlatır.",
   kesinlik:"kesin",
   olay:["1864-11-08|Vilâyet"],
-  kaynak:"TDV: eyalet (Halil İnalcık) · vilayet maddesi gövdesizdir (bk. EYALET, VALİ)" },
+  kaynak:"TDV: eyalet (Halil İnalcık) · vilayet maddesi gövdesizdir (bk. EYALET, VALİ)" , "ic_not": "16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor."},
 
 // ── H-0016 · Yeni Osmanlılar ──────────────────────────────────────────────
 { id:"kimdir-yeni-osmanlilar-cemiyeti", baslik:"Yeni Osmanlılar kimdir?", tur:"kimdir",
@@ -134,7 +134,7 @@ window.EKOKUMA_P76D = [
     +"Topluluk nisbeten çabuk dağıldı. Buna rağmen 1876 Kanûn-ı Esâsî'si üzerinde etkili oldu ve kendisinden sonraki Jön Türk hareketine ilham verdi. Adlandırma da buradan gelir: Genç Osmanlılar ile Yeni Osmanlılar aynı topluluğu anlatır; Jön Türkler ise onları takip eden sonraki kuşağın adıdır.",
   kesinlik:"tartismali",
   olay:["1867-08-30|Yeni Osmanlılar"],
-  kaynak:"TDV: yeni-osmanlilar-cemiyeti (Kaya Bilgegil'in Baden-Baden tesbiti madde içinde aktarılmaktadır) · ali-suavi (Abdullah Uçman)" },
+  kaynak:"TDV: yeni-osmanlilar-cemiyeti (Kaya Bilgegil'in Baden-Baden tesbiti madde içinde aktarılmaktadır) · ali-suavi (Abdullah Uçman)" , "ic_not": "16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor."},
 
 // ── H-0018 · Şûrâ-yı Devlet ───────────────────────────────────────────────
 { id:"teknik-sura-yi-devlet-1868-idari-yargi", baslik:"Şûrâ-yı Devlet (1868) — idarî yargının doğuşu", tur:"teknik-bilimsel",
@@ -149,7 +149,7 @@ window.EKOKUMA_P76D = [
     +"Şûrâ-yı Devlet'in doğduğu bölünme, Dîvân-ı Ahkâm-ı Adliyye'nin de doğum belgesidir: yüksek yargı ile idarenin ayrılması aynı iradeyle olmuştur. Buna karşılık Dîvân-ı Muhâsebât'ın kuruluş tarihi ve yetkileri, taranan ansiklopedi maddeleri arasında müstakil bir madde olarak bulunamadı — bu kartta o kurum hakkında hüküm verilmemiştir. Anayasa mahkemesi türünden bir denetim mercii ise Osmanlı kurumsal düzeninde bu tarihlerde mevcut değildir; Kanûn-ı Esâsî'nin denetim düzeni meclis ve padişah yetkileri üzerinden kurulmuştur.",
   kesinlik:"kesin",
   olay:["1868-05-10|Şûrâ"],
-  kaynak:"TDV: sura-yi-devlet (Ali Akyıldız) · divan-i-muhasebat müstakil madde olarak bulunamadı" },
+  kaynak:"TDV: sura-yi-devlet (Ali Akyıldız) · divan-i-muhasebat müstakil madde olarak bulunamadı" , "ic_not": "16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor."},
 
 // ── H-0019 · Galatasaray Mekteb-i Sultânîsi ───────────────────────────────
 { id:"teknik-galatasaray-mekteb-i-sultanisi-1868", baslik:"Galatasaray Mekteb-i Sultânîsi (1868)", tur:"teknik-bilimsel",
@@ -169,7 +169,7 @@ window.EKOKUMA_P76D = [
     +"Mektep, devlet kadrolarına — özellikle Hariciye'ye — Batı dili bilen memur yetiştiren ana kanallardan biri oldu. Osmanlı modernleşmesinde okul, kanun kadar belirleyici bir araçtır: bir nesil sonrasının kadrosu bu sıralarda kurulur.",
   kesinlik:"kesin",
   olay:["1868-09-01|Galatasaray"],
-  kaynak:"TDV: galatasaray-mekteb-i-sultanisi (Adnan Şişman)" },
+  kaynak:"TDV: galatasaray-mekteb-i-sultanisi (Adnan Şişman)" , "ic_not": "16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor."},
 
 // ── H-0021 · Bulgar Eksarhlığı ────────────────────────────────────────────
 { id:"teknik-bulgar-eksarhligi-1870-kilise-ve-kimlik", baslik:"Bulgar Eksarhlığı (1870) — kilise ve millet", tur:"teknik-bilimsel",
@@ -222,7 +222,7 @@ window.EKOKUMA_P76D = [
     +"Çırağan Baskını, meşrutiyet muhalefetinin fikir alanından eylem alanına taştığı ender anlardan biridir ve sonucu ağır olmuştur: hadise, 1878'de meclisin tatil edildiği ve muhalefetin dağıtıldığı ortamda idarenin elini güçlendirmiş, V. Murad'ı tahta döndürme ihtimalini fiilen kapatmıştır.",
   kesinlik:"kesin",
   olay:["1878-05-20|Çırağan"],
-  kaynak:"TDV: ali-suavi (Abdullah Uçman) · yeni-osmanlilar-cemiyeti · “Yedi Sekiz Hasan Paşa” müstakil maddesi bulunamadı" },
+  kaynak:"TDV: ali-suavi (Abdullah Uçman) · yeni-osmanlilar-cemiyeti · “Yedi Sekiz Hasan Paşa” müstakil maddesi bulunamadı" , "ic_not": "16.12 TEYİT2 [okunmadi]: Arama (encyclopedia.com/archive.org) ilgili sayfa vermedi; TDV Chrome ile denenmedi."},
 
 // ── H-0006 · Kuleli Vak'ası ───────────────────────────────────────────────
 { id:"sebep-sonuc-kuleli-vakasi-1859", baslik:"Kuleli Vakası (1859) — padişaha karşı ilk gizli cemiyet", tur:"sebep-sonuc",
