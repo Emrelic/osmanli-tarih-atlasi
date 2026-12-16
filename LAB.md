@@ -1,9 +1,13 @@
-# LAB raporu — 16.12.2026 — LAB 16 ARALIK — K6 sayımı (okumaya BAŞLAMADIM)
-## Yapılan
-- K6 betikle (modelsiz, origin/main 6d88c5603, js/app.js _EKOKUMA_DOSYA_ADLARI 268 dosya, yayin_adayi:false süzgeci + 8 işaretli-açık ad alanı): AÇIK 1790 kart, ic_not'ta "çift teyit" olan 68 → K6 = 1722 kart.
-- Dağılım: tür tartışma 439 · sebep-sonuç 413 · antlaşma 187 · savaş 181 · kimdir 128 · magazin 107 · teknik 84 · karşı-anlatı 60. Yüzyıl: 1800'ler 405 · 1700'ler 238 · 1600'ler 239 · 1500'ler 226 · 1900'ler 207 · 1400'ler 158 · ≤1300'ler ~270 · yıl yok 41. 151 ad alanı; en büyük ANTLASMA10 95, ANTLASMA4 57, SAVAS3 49.
-- Hassas (başlıkta soykırım/tehcir/ermeni/din/ihtilaf anahtarı, sezgisel) 79 kart işaretli — dokunulmaz; kalan ≈1643. ic_not boş 628 · "tek kaynak/gelenek" geçen 83 · kaynak alanı <20 karakter 82 (önce bunlar).
-- Tahmini token (35-50k/kart, ölçülmüş birim): 1643 kart ≈ 58-82 M token. Tek makine/gün ≈ 40-60 kart ⇒ 6-8 makine·hafta düzeyi: "yarına kadar" TÜMÜ gerçekçi DEĞİL; öncelik önerisi: kaynak<20 (82) + tek kaynak (83) + 1500-1900 antlaşma/savaş.
-- Dosyalar (LAB makinesi): Documents\atlas-kaynaklar\lab-t3\K6-liste-1216.tsv (kart başına ad alanı, id, tür, yıl, başlık) + k6_listele.js. Bölmek için hazır.
+# LAB raporu — 16.12.2026 — LAB 16 ARALIK — K6 payı + T1 ikinci tur bitti
+## Yapılan (dal + commit)
+- lab-teyit-1216-1 @68a10bcf4: K6 payı 55 kart okundu; 9 karta çift teyit (kapsamı ic_not'ta), 10 çelişki CELISKI-DEFTERI Ç-LAB-1216-1..10; TEK 17, YIL-YALNIZ 8, OKUNMADI 6, hassas 1 atlandı.
+- lab-teyit-1216-2 @e54657a6b: T1 ikinci tur 106 satır → 6 olay (10 madde) çift teyit; kalan TEK/OKUNMADI. Hiçbir gün değişmedi.
+- lab-teyit-1216-liste: K6 öncelik listesi LAB/EMRELIC/HAVVA TSV.
+## Yarım
+- Yok. Alt ajanlar bitti.
 ## Yapılacak
-- Bölüşümü bekliyorum; T3 parti 1 K6'nın arkasında. Çelişki/ölçülemeyen: hassas işareti sezgisel, kesin liste Emre/KASA onayıyla.
+- T1 OKUNMADI ~40 satırı doğrudan Chrome'la; K6'nın kalan ~1580 kartı koordinatör bölüşümüyle.
+## Emre'den beklenen
+- Yok (Chrome Browser 1 seçildi).
+## Ölçülemeyen
+- denetle koşturulmadı (RAM), kapı ölçer; TDV bu turda 403, TDV ayağı kartın kendi kaydı.
