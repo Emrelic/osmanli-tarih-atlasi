@@ -113,6 +113,7 @@ for (const tf of TANIM) for (const h of require(path.join(__dirname, tf))) {
     if (f >= t) { rapor.push('BOS ' + h.ad + ' ' + a + '/' + b); continue; }
     zincirler.forEach((z, zi) => {
       const ort = MEVCUT.filter(m => m.f < t && m.t > f && kapsar(m, z.hat)).map(m => [m.f, m.t]);
+      if (process.env.DOK && ort.length) rapor.push(h.ad + " " + a + "/" + b + " " + f + ".." + t + " <- " + MEVCUT.filter(m => m.f < t && m.t > f && kapsar(m, z.hat)).map(m => m.id + ":" + m.f + ".." + m.t).join(" "));
       for (const [x, y] of dus(f, t, ort)) {
         if ((Date.parse(y) - Date.parse(x)) < 40 * 864e5) continue;
         const id = 'afm-' + h.ad + '-' + x.slice(0, 4) + '-' + a.split('-')[0] + (zincirler.length > 1 ? '-' + (zi + 1) : '');
