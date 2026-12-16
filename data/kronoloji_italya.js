@@ -512,7 +512,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-009681", devlet:"milano-dukaligi", t:"1450-03-25", b:"Francesco Sforza'nın dük olması", tur:"hukumdar", onem:5, dunya:3, kapsam:"ic", yer_id:"Milano",
   etiket:["milano","hanedan","kurulus","konu-siyasi","konu-hanedan"],
   d:"Ünlü paralı asker kumandanı Francesco Sforza, Visconti'nin kızıyla evliliğinden gelen iddiasını orduyla destekleyip Ambrosian Cumhuriyeti'ne son verdi ve dükalığı yeni bir hanedanla yeniden kurdu. Sforza hattı, bir asır boyunca dükalığı Rönesans'ın en zengin saraylarından birine dönüştürecekti.",
-  kaynak:"data/devletler.js `milano-dukaligi` embedded kronoloji: \"Francesco Sforza, Ambrosian Cumhuriyeti'ne son verip dük oldu\"" },
+  kaynak:"data/devletler.js `milano-dukaligi` embedded kronoloji: \"Francesco Sforza, Ambrosian Cumhuriyeti'ne son verip dük oldu\"", ic_not:"16.12 EMRELIC K5-KALAN [celiski]:  [k2: DBI: 25 Şubat 1450 ayaklanma, 26 Şubat ilk giriş, 3 Mart ducal gücün devri (11 Mart genel meclis onayı), 22 Mart tören/biat, 24 Mart Milano'ya kalıcı dönüş; '25 Mart' DBI'de geçmiyor (25 Mart yalnız Vikipedi/Wikidata). Atlas 25 Mart 1450; DBI'ye göre dük olma 3 Mart (devir)/22 Mart (biat) arası. İkinci kaynak okunmadı.]" },
 
 { kimlik:"m-009752", devlet:"milano-dukaligi", t:"1454-04-09", b:"Lodi Barışı — İtalyan Ligi'nin kurulması", tur:"antlasma", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["milano","antlasma","diplomasi","konu-diplomasi"],
