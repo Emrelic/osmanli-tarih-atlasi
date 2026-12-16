@@ -1,0 +1,8 @@
+# KART-RAPOR-U2 (UMIT, 16 Aralık 2026) — data/ekokuma_tartisma_1216u2.js, 5 kart, hepsi yayin_adayi:false
+Kartlar: tartisma-almanya-1903-bagdat-demiryolu-amaci (aday 1) · tartisma-almanya-1883-goltz-askeri-heyet-etkisi (2) · tartisma-almanya-1914-ittifak-karari-kim-verdi (3) · tartisma-almanya-1878-bismarck-namuslu-simsar (5) · tartisma-habsburg-1664-vasvar-zafer-mi-baris-mi (6).
+Okunan: Avcı, Mukaddime 6/2 (2015) s.263-282; Alperen, 21. Yüzyılda Eğitim ve Toplum 7/19 (2018) s.1-22; Akcan, Atatürk Dergisi 4/1 (2015) s.13-35; Gülcü, Mediterranean J. Humanities 9/2 (2019) s.311-317; Özgüldür, AÜ SBF Dergisi 76/2 (2021) s.475-492; Gazel, PESA 5/2 (2019) s.169-; Altıntaş, İÜ YL tezi 2012 (nek.istanbul.edu.tr/ekos/TEZ/49408.pdf) s.98-108; Karakuş-Özcan, Vakanüvis 10/1 (2025) (özet+giriş); Michels, AHEA 5 (2012); Kolçak, Tarih Dergisi 54 (2012) s.55-89.
+Okunmadı/kısmen: TDV Goltz, Berlin Antlaşması, Vasvar (Vasvar 403; diğerleri yalnız arama özeti); Kolçak Tarih Dergisi 79 (2023) yalnız başlık/özet; Gazel'in arşiv bölümü ve Karakuş-Özcan gövdesi ayrıntılı değil; Bayur, Türkgeldi, Mahmud Muhtar, Pauler, Marosi (ikinci el); BOA belgeleri.
+Atlandı: aday 4 (Oppenheim/cihat) konu hassas olabilir diye işlenmedi; çerçeve kontrolü yapılmadı (ayrı not: atlandı, okunmadı).
+Açık hakem işleri: Vasvar günü 9 mu 10 Ağustos (Kolçak 2012: 9, tercüman hatası; Kolçak 2023: 10; TDV okunamadı); Bağdat yetki/ön imtiyaz 1899-12-24 ve 25/31 Temmuz 1914 yetki belgesi günü teyitsiz, olay yazılmadı.
+Takvim: bu beş kartta Jülyen kaynaklı gün yok (Almanya/Habsburg/Rumî karşılıkları Miladî verilmiş); 'takvim belirtilmedi' notu ic_not'ta.
+Not: Altıntaş bir yüksek lisans tezidir (hakemli dergi değil); Almanya kartlarında bağımsız ikinci kaynak zayıf yönleri ic_not'ta.
