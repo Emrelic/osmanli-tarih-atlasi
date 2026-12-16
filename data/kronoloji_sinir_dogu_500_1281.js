@@ -11623,7 +11623,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": []
  },
  { "kimlik":"m-001461",
-  "t": "0431-03-10",
+  "t": "0431-03-08",
   "devlet": "palenque-baak",
   "taraflar": [
    "palenque-baak"
@@ -11643,7 +11643,8 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   ],
   "d": "Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).",
   "kaynak": "BOŞLUK BEYANI: sahip palenque-baak (renkler.py BOYALAR'da yok → boya gerekli; boya eklenince d:\"palenque-baak\" geri yazılır) · Simon Martin & Nikolai Grube, Chronicle of the Maya Kings and Queens, 2. bsk., Thames & Hudson, Londra 2008 (archive.org: chronicle-2008-martin-grube-ocr, OCR tam metin okundu; alıntılar OCR metninde birebir sınandı), «Palenque»: \"His reign began in 431\" … \"431-435\" | gün OCR '10 Mach 431' (Mart); Jülyen/korelasyon sınanamadı | bitiş = künye palenque-baak t'si 0799-01-01 (Janaab Pakal III 799; M&G 'acceded in 799'; girdi 0814 — dar olan alındı).",
-  "sinir_id": [], ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: m-001462 ile aynı olay/gün: 10 Mart 431 = 584285 Jülyen; GMT 584283 ile 8 Mart. Konvansiyon beyanı eksik. [k2: Mesoweb Palenque Rulers (yukarıdaki aynı kaynak)] ÖNERİ (uygulanmadı, karar KASA/Emre): ic_not beyanı (m-001462 ile aynı)"
+  "ic_not": "16.12 MAYA KONVANSİYONU: GMT 584283 (Thompson), Jülyen; Martin-Skidmore 584285 ile fark 2 gün; eski t 0431-03-10 → yeni t 0431-03-08; Uzun Sayım 8.19.15.3.4 1 K'an 2 K'ayab (Mesoweb; M&G '10 Mart 431' = 584285 Jülyen, hesapla birebir) — m-001462 ile aynı gün. Bağlı Palenque yerleşimi kur/f 0431-03-10 kaldı (fark 2 gün, ±30 içinde; borç). || 16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: m-001462 ile aynı olay/gün: 10 Mart 431 = 584285 Jülyen; GMT 584283 ile 8 Mart. Konvansiyon beyanı eksik. [k2: Mesoweb Palenque Rulers (yukarıdaki aynı kaynak)] ÖNERİ (uygulanmadı, karar KASA/Emre): ic_not beyanı (m-001462 ile aynı)",
+  "sinir_id": []
  },
  { "kimlik":"m-001451",
   "t": "0426-09-08",
