@@ -154,6 +154,7 @@ window.EKOKUMA_RIVAYET = [
   kesinlik:"kesin",
   zincir:["sebep-sonuc-berlin-1878"],
   olay:["1877-04-24","1878-01-31","1878-03-03"],
+  "ic_not": "çift teyit: k1 TDV + k2 CMH XII: 24 Nisan 1877, 31 Ocak 1878 ateşkes ve 3 Mart 1878 Ayastefanos günleri uyumlu; Aralık 1876 İstanbul Konferansı kronolojide var. Okunmadı: Abdülkerim/Ahmed Muhtar komutaları, muhacir sayıları ve Hamidiye köyleri. [k2: The Cambridge Modern History, c.XII (Cambridge 1910), s.387-392 (archive.org cambridgemodernh12actouoft): Rusya 24 Nisan 1877'de savaş ilan etti; Plevne; 31 Ocak 1878 Edirne'de ateşkes; 3 Mart 1878 San Stefano]",
   kaynak:"TDV: doksanuc-harbi · ayastefanos-antlasmasi" },
 
 // ── 14 · 0050/H-0003 — I. Mustafa'nın hal'i ve kızlarağası rivayeti ─────────

@@ -57,6 +57,7 @@ window.EKOKUMA_P76E = [
     +"Şeykan'dan sonra Sudan'da devlet otoritesi fiilen çözüldü. Mehdî 26 Ocak 1885'te Hartum'a girdi ve büyük camide kılınan cuma namazında bizzat imamlık etti. Bu, bir isyanın bittiği değil, bir devletin kurulduğu andır.",
   kesinlik:"kesin",
   olay:["1883-11-05|Şeykan bozgunu"],
+  "ic_not": "Kısmî teyit (yıl-bölge): Hicks (İngiliz komutan) Mısır askerleriyle 8 Eylül 1883'te Duem'den yürüdü, çölde susuzluk ve Mehdî'nin kuvvetleriyle El-Ubeyyid'in yaklaşık 30 mil güneyinde yok edildi (CMH XII). [yalnız yıl teyitli; gün teyitsiz]: 5 Kasım 1883 günü CMH'de yok (TDV günü kalır; ikinci kaynak bulunamadı). 10.000 asker rakamı, Ocak 1883'te Ubeyyid'in düşüşü, Rauf Paşa teklifi bağımsız teyitsiz. Kartın 'kumandan emekli İngiliz subayı' Hicks için uyumlu. [k2: The Cambridge Modern History, vol. XII (The Latest Age), Cambridge UP 1910 (archive.org cambridgemodernh12actouoft), ch. XV Mısır (s.440): 'Hicks ... allowed to start from Duem on September 8, 1883, to attempt the reconquest of Kordofan ... about 30 miles south of El Obeid ... Hicks and his staff died fighting'; kronoloji 1883: 'Egyptian army under Hicks destroyed near El Obeid']",
   kaynak:"TDV: sudan (gövde okundu — Muhammed Ahmed el-Mehdî'nin ortaya çıkışı, Rauf Paşa'nın teklifi, Ubeyyid'in alınışı, Hartum'a giriş 26 Ocak 1885) · TDV: osman-dikne (Mısır birliklerinin bu dönemdeki durumu için)" },
 
 // ── Doğu Sudan: Mehdî oraya nasıl ulaştı ────────────────────────────────────
@@ -216,6 +217,7 @@ window.EKOKUMA_P76E = [
     +"Bu toprak, hukuken hâlâ Mısır hidivliği üzerinden Osmanlı'ya bağlı sayılan bir alandı. Ama karar İstanbul'da alınmadı, para İstanbul'dan çıkmadı, asker İstanbul'dan gitmedi. Sudan'ın yeniden fethi, bir imparatorluğun kâğıt üzerindeki hakları ile fiilî gücü arasındaki mesafenin en açık ölçüsüdür.",
   kesinlik:"kesin",
   olay:["1896-09-23|Dongola"],
+  "ic_not": "Çift teyit (k1 TDV Sudan + k2 CMH XII): Dongola 23 Eylül 1896 (CMH XII, atlas olayı 1896-09-23 ile uyumlu), Ömdürman'ın 2 Eylül 1898'de Kitchener'in ordusunca alınması ve Mehdî Devleti'nin yıkılışı, Hartum'un Ocak 1885'te düşmesi. 1896'da demiryolu inşaatının seferin omurgası olması CMH XII'de de (çöl demiryolu 'on which the army was dependent') geçer. 'Rakip Avrupalıların Nil'e yaklaşması' (Fashoda) gerekçesi CMH XII bölümünde okunmadı, yorum olarak kaldı. [k2: The Cambridge Modern History, vol. XII (The Latest Age), Cambridge UP 1910 (archive.org cambridgemodernh12actouoft), ch. XV s.443-449: 'Dongola was occupied on September 23 [1896]'; 'On September 2 Sir Herbert Kitchener's victorious army captured Omdurman'; 'Mahdi had entered the capital [Khartum]' 27 Ocak 1885; 'Khalifa ... killed ... by a force under Sir Reginald Wingate']",
   kaynak:"TDV: sudan (gövde okundu — Kitchener'in Abdullah et-Teâyişî üzerine sevki, 2 Eylül 1898 Kerkeri savaşı ve Mehdî Devleti'nin yıkılışı, Gordon'un ölümünün İngiliz işgaline zemin hazırlaması) · TDV: osman-dikne (Doğu Sudan cephesi)" },
 
 // ── Dömeke ──────────────────────────────────────────────────────────────────
