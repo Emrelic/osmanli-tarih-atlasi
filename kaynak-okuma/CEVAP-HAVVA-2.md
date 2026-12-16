@@ -3,6 +3,21 @@
 Okuma: Mac'te gerçek Chrome + curl/PDF/archive.org düz metni. Arama özeti "okundu" sayılmadı. Alıntılar kısa.
 Romanin = S. Romanin, *Storia documentata di Venezia*, Venezia 1853-1861 (archive.org `romanin-storia-documentata-di-venezia-v-N`, OCR metni; rakam OCR hatası olabilir).
 
+## Parça 4 (TDV açıldı + ek okuma)
+
+- **H-46** · BULUNDU · "her iki taraf Tuna'yı aşmayacak, Bulgaristan üzerinde padişahın hâkimiyeti tanınacak, Eflak beyi padişaha tâbi olmaya devam edecek" (anlaşma 24 Safer 848 / 12 Haziran 1444; Sırp Despotluğu Vılkoğlu'na) · TDV "Murad II" https://islamansiklopedisi.org.tr/murad-ii · Kartın hükümleriyle karşılaştırma için hakemli ikinci metin.
+- **H-41 (ek)** · ÇELİŞKİ · TDV "Murad II": "300.000 akçe haraç... Silivri ve Terkos hisarları hariç" (22 Şubat 1424) https://islamansiklopedisi.org.tr/murad-ii · Doukas ise Mesembria + Derkoi der (aşağıda). Haraç 300.000 akçe iki kaynakta uyumlu; hisar adı TDV/Silivri ↔ Doukas/Misivri.
+- **H-50** · BULUNDU (yıl) · "1581'de Londra'da Levant Company adlı bir şirket kuruldu" (ahidnâme 1580) · TDV "İngiltere" https://islamansiklopedisi.org.tr/ingiltere ; "the Turkey Company in 1581" · *Cultural and Social History* makalesi (PMC9678017) https://pmc.ncbi.nlm.nih.gov/articles/PMC9678017/ · Fark yok; Woodhead/Roy'un "Eylül 1581" günü ayrıca doğrulanmadı.
+- **H-78** · KISMEN · "1036'da (1626) İmam Müeyyed ile barış bozulduğundan" · TDV "Yemen" https://islamansiklopedisi.org.tr/yemen · Yıl uyumlu; ay (Haziran/Ekim) vermiyor. Ahmed Paşa Cidde'de zehirletildi, Aydın Paşa 1037 (1628).
+- **H-79** · BULUNDU (TDV) · Kethüdâ Yûsuf ordusu "1039 Ramazanında (Nisan 1630)" yenildi; anlaşma Ağustos 1630, 1043'te (1633) bozuldu, ardından Zebîd teslim; Muhâ'dan ayrılış 22 Ekim 1635 · TDV "Yemen" · Fark: Taiz bozgunu TDV'de Nisan 1630 (Tuchscherer Mayıs); Zebîd'in teslim yılı TDV'de açık değil (1633 sonrası).
+- **H-80** · BULUNDU · "on yıl sürmesi planlanan bir antlaşma imzalandı (1028/1619)" · TDV "Yemen" · On yıllık süre doğrulanır (kartın kaynağı TDV ise bağımsız ikinci tanık değildir).
+- **H-84** · BULUNDU · "Il 18 ott. 1081 B. ebbe parte decisiva nella vittoria su Alessio riportata davanti a Durazzo" (kuşatma 13 Ekim'de başladı satırı aynı maddede) · DBI "Boemondo I" https://www.treccani.it/enciclopedia/boemondo-i_(Dizionario-Biografico)/ · Fark yok.
+- **H-98** · KISMEN · Onlar Konseyi'nin komplocular için 12 Mayıs 1618 emri ve asılan "Renon (Renaud)" · Romanin c. VII (bağımsız tarihçi, arşiv belgeli) https://archive.org/details/romanin-storia-documentata-di-venezia-v-7 · Kartın öteki günleri tek tek karşılaştırılmadı.
+- **H-111** · KISMEN · "Atto di riforma del Maggior Consiglio della Repubblica di Venezia (1297)" · Enciclopedia on line "serrata del Maggior Consiglio" https://www.treccani.it/enciclopedia/serrata-del-maggior-consiglio/ ; Romanin c. II: Eylül 1299 teyidi · Rösch/Chojnacki okunmadı.
+- **H-75** · KISMEN · "signed a defensive alliance in March 1735 at Ganja" · Iranica "Nāder Shah" https://www.iranicaonline.org/articles/nader-shah/ · Gün ve takvim vermiyor; soru açık.
+- **H-113** · BULUNDU · "Son kısmı yeni padişaha intisap vesilesi olan mersiyenin ardından da..." · TDV "Bâkî" https://islamansiklopedisi.org.tr/baki--sair · Karttaki "Selim'e zemin hazırlar" cümlesi desteklenir.
+- **H-114** · KISMEN · cülûsiye sundu, "Murad Paşa müderrisliğinden de azledildi"; "Temmuz 1569'da Mahmud Paşa müderrisliğine" · TDV "Bâkî" · Azil/1569 doğrulandı (TDV); cülûs günü için ikinci kaynak okunmadı.
+
 ## Parça 3 (okunamayan / kısmî)
 
 - **H-70** · BULUNDU · "Concluso il 21 maggio 1420 tra Enrico V d'Inghilterra e Carlo VI di Francia" · Enciclopedia Treccani "Troyes" https://www.treccani.it/enciclopedia/troyes/ · Henry V vâris; "E. V" maddesi naiplik de yazar (https://www.treccani.it/enciclopedia/enrico-v-re-d-inghilterra/). Fark yok.
