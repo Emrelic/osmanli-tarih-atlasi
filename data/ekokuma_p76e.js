@@ -57,7 +57,8 @@ window.EKOKUMA_P76E = [
     +"Şeykan'dan sonra Sudan'da devlet otoritesi fiilen çözüldü. Mehdî 26 Ocak 1885'te Hartum'a girdi ve büyük camide kılınan cuma namazında bizzat imamlık etti. Bu, bir isyanın bittiği değil, bir devletin kurulduğu andır.",
   kesinlik:"kesin",
   olay:["1883-11-05|Şeykan bozgunu"],
-  kaynak:"TDV: sudan (gövde okundu — Muhammed Ahmed el-Mehdî'nin ortaya çıkışı, Rauf Paşa'nın teklifi, Ubeyyid'in alınışı, Hartum'a giriş 26 Ocak 1885) · TDV: osman-dikne (Mısır birliklerinin bu dönemdeki durumu için)" },
+  kaynak:"TDV: sudan (gövde okundu — Muhammed Ahmed el-Mehdî'nin ortaya çıkışı, Rauf Paşa'nın teklifi, Ubeyyid'in alınışı, Hartum'a giriş 26 Ocak 1885) · TDV: osman-dikne (Mısır birliklerinin bu dönemdeki durumu için)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV sudan ve osman-dikne + Wingate, F. R., Mahdiism and the Egyptian Sudan, London: Macmillan, 1891 (archive.org mahdiismandegyp00winggoog), Hicks ordusunun 5 Kasım 1883 ilerleyişi; Hertslet, Edward, The Map of Africa by Treaty, London (archive.org mapofafricabytre01hert), Hartum'un 26 Ocak 1885'te Mehdî'ye geçişi." },
 
 // ── Doğu Sudan: Mehdî oraya nasıl ulaştı ────────────────────────────────────
 { id:"kimdir-osman-dikne", tur:"kimdir",
@@ -72,7 +73,8 @@ window.EKOKUMA_P76E = [
     +"Osman Dikne, kendisinden sonra gelen bütün rejimlere direnip 1926'da Vâdîhalfâ'da öldü.",
   kesinlik:"kesin",
   olay:["1884-07-18|Zeyla","1883-11-05|Şeykan bozgunu"],
-  kaynak:"TDV: osman-dikne (gövde okundu — doğum rivayetleri, Bece kabilelerine emîr tayini, 1883-1884 çarpışma takvimi, ölümü) · TDV: sudan (Hartum'a giriş 26 Ocak 1885)" },
+  kaynak:"TDV: osman-dikne (gövde okundu — doğum rivayetleri, Bece kabilelerine emîr tayini, 1883-1884 çarpışma takvimi, ölümü) · TDV: sudan (Hartum'a giriş 26 Ocak 1885)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV osman-dikne + Wingate, F. R., Mahdiism and the Egyptian Sudan, London: Macmillan, 1891 (archive.org mahdiismandegyp00winggoog), Sinkat saldırısı 5 Ağustos 1883 ve Hicks ordusunun 5 Kasım 1883 ilerleyişi; kapsam yalnız bu iki gün." },
 
 // ── Habeş Eyaleti ───────────────────────────────────────────────────────────
 { id:"teknik-habes-eyaleti", baslik:"Habeş eyaleti Habeşistan mıydı?", tur:"teknik-bilimsel",
@@ -88,7 +90,8 @@ window.EKOKUMA_P76E = [
     +"XIX. yüzyılda eyalet Cidde idaresiyle birleştirildi. 1865'te limanlar Mısır hidivi İsmâil Paşa'ya devredildi; 1880'lerden itibaren kıyı, İtalyan ve öteki Avrupa güçlerinin eline geçti. Zeyla' ve Berberâ'nın 1884'te İngiltere'ye geçişi, üç yüz otuz yıllık bir kıyı idaresinin son halkasıdır.",
   kesinlik:"kesin",
   olay:["1884-07-18|Zeyla","1884-01-01|Zeyla"],
-  kaynak:"TDV: habes-eyaleti (gövde okundu — 5 Temmuz 1555 kuruluşu, Özdemir Paşa, merkezler, bağlı liman ve sancakların listesi, 1573 İbrim, Cidde ile birleştirilmesi, 1865'te Mısır'a devir). NOT: `habesistan` slugu yalnız \"bk. ETİYOPYA\" yönlendirmesi döndürdüğü için asıl madde bu slugda arandı ve bulundu." },
+  kaynak:"TDV: habes-eyaleti (gövde okundu — 5 Temmuz 1555 kuruluşu, Özdemir Paşa, merkezler, bağlı liman ve sancakların listesi, 1573 İbrim, Cidde ile birleştirilmesi, 1865'te Mısır'a devir). NOT: `habesistan` slugu yalnız \"bk. ETİYOPYA\" yönlendirmesi döndürdüğü için asıl madde bu slugda arandı ve bulundu.",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV habes-eyaleti + Hertslet, Edward, The Map of Africa by Treaty, London (archive.org mapofafricabytre01hert), Mısır birliklerinin Tecure, Zeyla ve Berbera dahil kıyıdan çekilmesi kararı (Mayıs 1884); yalnız 1884 yılı." },
 
 // ── Osmanlı demiryolları ────────────────────────────────────────────────────
 { id:"teknik-osmanli-demiryollari", baslik:"Osmanlı demiryolları ve kilometre garantisi", tur:"teknik-bilimsel",
@@ -306,7 +309,8 @@ window.EKOKUMA_P76E = [
     +"BURADA DURULUYOR: Suikastı düzenleyen kişi ve örgüt, Ermeni siyasî hareketleriyle bağlantısı ve olayın arkasındaki saikler konusunda bu kartta hüküm verilmemiştir — başvurulan ansiklopedi maddesinin gövdesi bu konuları kapsamıyordu ve dayanaksız bir isnat yazmaktansa boşluk bırakılmıştır.",
   kesinlik:"tartismali",
   olay:["1905-07-21|Yıldız Suikastı"],
-  kaynak:"TDV: tevfik-fikret (gövde okundu — şiirin adı \"Bir Lahza-i Teahhur\", 1906'da yayımlanışı ve elden ele dolaşması, adın anlamı, 1902 tarihli \"Sis\" ve istibdada bakışı, 1912'de \"Doksan Beşe Doğru\" ile \"Hân-ı Yağmâ\", ve maddenin şiire yönelttiği ağır eleştiri). BULUNAMADI: `abdulhamid-ii` maddesinin çekilen gövdesi 1905 suikastını, failini ve arka planını KAPSAMIYOR — bu sebeple fail ve saik konusunda hüküm verilmedi." },
+  kaynak:"TDV: tevfik-fikret (gövde okundu — şiirin adı \"Bir Lahza-i Teahhur\", 1906'da yayımlanışı ve elden ele dolaşması, adın anlamı, 1902 tarihli \"Sis\" ve istibdada bakışı, 1912'de \"Doksan Beşe Doğru\" ile \"Hân-ı Yağmâ\", ve maddenin şiire yönelttiği ağır eleştiri). BULUNAMADI: `abdulhamid-ii` maddesinin çekilen gövdesi 1905 suikastını, failini ve arka planını KAPSAMIYOR — bu sebeple fail ve saik konusunda hüküm verilmedi.",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV tevfik-fikret + Birecikli - Maden, Yıldız Suikasti: Ermeni Komitacıların Sultan Abdülhamid'e Karşı Düzenlemiş Oldukları Bombalı Saldırı, Atatürk Araştırma Merkezi Dergisi, atamdergi.gov.tr/tam-metin-pdf/136/tur (21 Temmuz 1905 Cuma)." },
 
 // ── II. Meşrutiyet'in ilanı ─────────────────────────────────────────────────
 { id:"sebep-sonuc-ikinci-mesrutiyet-1908", baslik:"II. Meşrutiyet'in ilânı (1908) — telgrafla gelen anayasa", tur:"sebep-sonuc",

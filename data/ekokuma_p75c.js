@@ -57,7 +57,8 @@ window.EKOKUMA_P75C = [
   bag:"Ferman öncesi Baltalimanı ticaret antlaşması için bkz. 'balta-limani-getirdikleri-goturdukleri-1838' kartı; Nizip yenilgisi ve Mısır meselesi için bkz. Nizip kartları.",
   kesinlik:"kesin",
   olay:["1839-11-03"],
-  kaynak:"TDV: tanzimat (ferman özeti, sebepler, uygulama, malî reformlar, askerlik, hukuk, haberleşme, eğitim, değerlendirme) · TDV: gulhane-hatt-i-humayunu (yalnız yönlendirme: Tanzimat'a) · TDV: baltalimani-muahedesi (ticaret bağlantısı)" },
+  kaynak:"TDV: tanzimat (ferman özeti, sebepler, uygulama, malî reformlar, askerlik, hukuk, haberleşme, eğitim, değerlendirme) · TDV: gulhane-hatt-i-humayunu (yalnız yönlendirme: Tanzimat'a) · TDV: baltalimani-muahedesi (ticaret bağlantısı)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV tanzimat + Gülhane Hatt-ı Hümâyunu metni (çeviri), RRCHNM World History Sources, chnm.gmu.edu/worldhistorysources/analyzing/documents/gulhane.html; yalnız 1839 yılı ve hükümler, gün teyitsiz." },
 
 // ═══ H-0038 — Londra Boğazlar Sözleşmesi ═══════════════════════════════════
 
@@ -94,7 +95,8 @@ window.EKOKUMA_P75C = [
   bag:"Baltalimanı Sözleşmesi'nin ayrıntısı için bkz. 'antlasma4-baltalimani-1849' kartı; Macar mültecilerin iadesi meselesi için bkz. 1849 Macar mültecileri kronoloji maddesi.",
   kesinlik:"kesin",
   olay:["1849-05-01|Baltalimanı","1849-08-16|Macar"],
-  kaynak:"TDV: macaristan (15 Mart 1848 Peşte, Batthyány, Világos 13 Ağustos 1849, Kossuth'un Kütahya'ya gönderilmesi) · TDV: abdulmecid (iade edilmeyen mülteciler, Eflak-Boğdan, 1 Mayıs 1849) · TDV: eflak (Balçesku, regulamentul organik, Süleyman Paşa ve Fuad Paşa) · TDV: bogdan (Yaş ayaklanması, mebusan meclisinin kaldırılması) · TDV: ahmed-vefik-pasa (Baltalimanı Konferansı, mülteciler) · genel Avrupa özeti: Britannica ve Encyclopedia.com (ikincil özet)" },
+  kaynak:"TDV: macaristan (15 Mart 1848 Peşte, Batthyány, Világos 13 Ağustos 1849, Kossuth'un Kütahya'ya gönderilmesi) · TDV: abdulmecid (iade edilmeyen mülteciler, Eflak-Boğdan, 1 Mayıs 1849) · TDV: eflak (Balçesku, regulamentul organik, Süleyman Paşa ve Fuad Paşa) · TDV: bogdan (Yaş ayaklanması, mebusan meclisinin kaldırılması) · TDV: ahmed-vefik-pasa (Baltalimanı Konferansı, mülteciler) · genel Avrupa özeti: Britannica ve Encyclopedia.com (ikincil özet)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, ay düzeyi (Ağustos 1849)): TDV macaristan + abdulmecid + eflak + bogdan + B. Nazır, Kütahya'daki Macar ve Polonyalı Mültecilerin Serbest Bırakılması, Düşünce Dünyasında Türkiz 8/42, Şubat 2017, s. 15 vd.." },
 
 // ═══ H-0042 — Ba'lebek'te Harfûş ailesi ════════════════════════════════════
 

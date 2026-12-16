@@ -58,7 +58,8 @@ window.EKOKUMA_ANTLASMA2 = [
   kesinlik: "kesin",
   zincir: [],
   olay: ["1555-05-29"],
-  kaynak: "TDV: amasya-antlasmasi"
+  kaynak: "TDV: amasya-antlasmasi",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi: 29 Mayıs 1555): TDV amasya-antlasmasi + Noradounghian, Recueil d'actes internationaux de l'Empire ottoman, c. 1 (1300-1789), Paris 1897, archive.org recueildactesin03turkgoog, kronolojik dizin (OCR metni okundu; sayfa no belirlenmedi), 1555 Mayıs 29 ve 1568 kaydı."
 },
 
 // ── 1606 ZİTVATOROK ─────────────────────────────────────────────────────────
@@ -68,7 +69,8 @@ window.EKOKUMA_ANTLASMA2 = [
   olay: ["1606-11-11"],
   metin: "Görüşmeler Zsitva'nın Tuna'ya karıştığı yerde 29 Ekim 1606'da başladı ve antlaşma 11 Kasım 1606'da imzalandı; Osmanlı tarafını Budin Beylerbeyi Kadızâde Ali Paşa temsil etti. TDV'nin saydığı başlıca hükümler: ① Habsburg imparatoru ile padişah arasında baba-oğul ilişkisi kuruldu; Osmanlılar bundan sonra Habsburg hükümdarı için 'Beç kralı' yerine imparator (çasar/kayzer) unvanını kullanacaktı. ② Savaş sırasında hangi taraf nereyi aldıysa orası onda kaldı; Eğri, Kanije ve Estergon Osmanlı'da kaldı, ancak imparatorun elçileri onay aşamasında Kanije'yi isteyebilecekti. ③ Habsburglar yıllık vergi ödemeyecek, bir defaya mahsus 200.000 kuruş değerinde hediye gönderecekti. ④ Kale işgal etmek ve esir almak yasaklandı, eldeki esirler iade edilecekti. ⑤ Osmanlı'ya bağlı köylerin vergisini Osmanlı memurları değil köy muhtarları toplayacak, krala vergi vermeyen soylular Osmanlı'ya da vermeyecekti. ⑥ Habsburg imparatoru ile Macarlar arasındaki Viyana barışının kararları tanındı. ⑦ Barış yirmi yıl için yapıldı. Tarafların elindeki metinler birbirini tutmuyordu (Vác Kalesi, köylünün vergi ödeme biçimi, geri alınan yerlerdeki vergiler); İstanbul'da sunulan metin, Habsburgların üç yıl sonra yeniden vergi ödeyeceğini ve Erdel'in Osmanlı hâkimiyetinde olduğunu da yazıyordu. Habsburgların istediği metin ancak padişahın barışı 1615'te yeniden onaylamasıyla tanındı.", ic_not_metin:"eski önek: ⚠️",
   kesinlik: "tartismali",
-  kaynak: "TDV: zitvatorok-antlasmasi", ic_not_kaynak:"eski kaynak: TDV: zitvatorok-antlasmasi (gövde okundu)"
+  kaynak: "TDV: zitvatorok-antlasmasi", ic_not_kaynak:"eski kaynak: TDV: zitvatorok-antlasmasi (gövde okundu)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV zitvatorok-antlasmasi + Noradounghian, Recueil d'actes internationaux de l'Empire ottoman, c. 1 (1300-1789), Paris 1897, archive.org recueildactesin03turkgoog, kronolojik dizin (OCR metni okundu; sayfa no belirlenmedi), 1606 Kasım 11 kaydı ve metin başlığı."
 },
 {
   id: "sebep-sonuc-zitvatorok-1606",
@@ -87,7 +89,8 @@ window.EKOKUMA_ANTLASMA2 = [
   kesinlik: "kesin",
   zincir: [],
   olay: ["1593-07-01", "1606-11-11"],
-  kaynak: "TDV: zitvatorok-antlasmasi"
+  kaynak: "TDV: zitvatorok-antlasmasi",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV zitvatorok-antlasmasi + Noradounghian, Recueil d'actes internationaux de l'Empire ottoman, c. 1 (1300-1789), Paris 1897, archive.org recueildactesin03turkgoog, kronolojik dizin (OCR metni okundu; sayfa no belirlenmedi), 1606 ve yenileme kayıtları."
 },
 
 // ── 1639 KASR-I ŞİRİN ───────────────────────────────────────────────────────
@@ -97,7 +100,8 @@ window.EKOKUMA_ANTLASMA2 = [
   olay: ["1639-05-17"],
   metin: "Müzakereler Kasr-ı Şirin yakınında, dağ eteğindeki Zühâb'da 14 Mayıs 1639'da başladı, üç gün sürdü ve antlaşma 17 Mayıs'ta imzalandı; bu yüzden bazı kaynaklar onu Zühâb Antlaşması diye anar. Başlıca hükümler (TDV): ① Irâk-ı Arab denilen Bağdat, Basra ve Şehrizor bölgesi Osmanlı'da kaldı. ② Revan Safevîlere bırakıldı. ③ Safevîlerin Irak'a ve Kars, Ahıska, Van yönüne saldırıları önlenecekti. ④ Safevîler Osmanlı'nın Basra körfezindeki hâkimiyetini kabul etti. Görüşmelerden önce Sadrazam Kemankeş Kara Mustafa Paşa, Kars'ın İran'a verilmesi karşılığında önerilen barışı reddetmişti. IV. Murad İstanbul'a dönmüş olduğu için metin Safevî elçisi Muhammed Kulı Han tarafından İstanbul'a götürüldü ve antlaşma 1639 Kasımı sonunda kesin olarak onaylandı. TDV, iki devlet arasındaki 2185 km'lik sınırın yalnız Ağrı Dağı ile Şattülarap arasındaki 1296 km'lik kısmının tartışmalı olduğunu kaydeder.",
   kesinlik: "kesin",
-  kaynak: "TDV: kasrisirin-antlasmasi · murad-iv", ic_not_kaynak:"eski kaynak: TDV: kasrisirin-antlasmasi · murad-iv (gövde okundu)"
+  kaynak: "TDV: kasrisirin-antlasmasi · murad-iv", ic_not_kaynak:"eski kaynak: TDV: kasrisirin-antlasmasi · murad-iv (gövde okundu)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV kasrisirin-antlasmasi, murad-iv + Noradounghian, Recueil d'actes internationaux de l'Empire ottoman, c. 1 (1300-1789), Paris 1897, archive.org recueildactesin03turkgoog, kronolojik dizin (OCR metni okundu; sayfa no belirlenmedi), 1639 Mayıs kaydı (gün OCR'dan okunamadı)."
 },
 {
   id: "sebep-sonuc-kasr-i-sirin-1639",
@@ -126,7 +130,8 @@ window.EKOKUMA_ANTLASMA2 = [
   olay: ["1739-09-18", "1739-10-03"],
   metin: "Hükümler, TDV İslâm Ansiklopedisi'nin Avusturya, Rusya, Sırbistan ve Belgrad maddelerinden derlenmiştir. Avusturya ile: ① Avusturya, 1718 Pasarofça'da kazandığı yerleri — Banat hariç — geri verdi. ② Belgrad Osmanlı'ya teslim edildi; Avusturya'ya geçmiş olan Kuzey Sırbistan'ın bir kısmı yeniden Osmanlı yönetimine girdi. Rusya ile: ③ Rusya, savaşın sonlarında ele geçirdiği Özi'yi ve Hotin'i, işgal ettiği Boğdan'la birlikte terk etti. ④ Azak Kalesi yıkılacak ve bulunduğu bölge iki tarafın da uzak duracağı 'boş arazi' sayılacaktı; TDV bunu Osmanlı için önemli bir kazanım olarak değerlendirir.", ic_not_metin:"eski: TDV'de bu antlaşmanın müstakil maddesi bulunamadı (belgrad-antlasmasi adresi ölü); hükümler … maddelerinden toplandı.",
   kesinlik: "kesin",
-  kaynak: "TDV: avusturya · rusya · sirbistan · belgrad", ic_not_kaynak:"eski kaynak: TDV: avusturya · rusya · sirbistan · belgrad (gövde okundu; müstakil madde bulunamadı)"
+  kaynak: "TDV: avusturya · rusya · sirbistan · belgrad", ic_not_kaynak:"eski kaynak: TDV: avusturya · rusya · sirbistan · belgrad (gövde okundu; müstakil madde bulunamadı)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV avusturya, rusya, sirbistan, belgrad + Noradounghian, Recueil d'actes internationaux de l'Empire ottoman, c. 1 (1300-1789), Paris 1897, archive.org recueildactesin03turkgoog, kronolojik dizin (OCR metni okundu; sayfa no belirlenmedi)."
 },
 {
   id: "sebep-sonuc-belgrad-1739",
@@ -206,7 +211,8 @@ window.EKOKUMA_ANTLASMA2 = [
   kesinlik: "kesin",
   zincir: [],
   olay: ["1804-02-14", "1806-12-22", "1812-05-28", "1813-10-05", "1815-04-23"],
-  kaynak: "TDV: rusya · sirbistan · bogdan"
+  kaynak: "TDV: rusya · sirbistan · bogdan",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV rusya, sirbistan, bogdan + Fehmi İsmail, Bükreş Andlaşmasının Müzakeresi 1811-1812, Belleten 46/181, 1982, 73-120, belleten.gov.tr/tam-metin/1705."
 },
 
 // ── 1829 EDİRNE ─────────────────────────────────────────────────────────────
@@ -301,7 +307,8 @@ window.EKOKUMA_ANTLASMA2 = [
   ],
   "metin": "Prut Antlaşması'nın özgün Türkçe metni mevcut değildir; TDV, Nâme-i Hümâyûn Defteri'ndeki kaydın yedi hususa vurgu yaptığını, Rusça metnin de özgün olmayan, yedi madde hâlinde bir kopya olduğunu belirtir. Belge, asıl barışın İstanbul'da yapılacağını söyleyen, mütareke niteliğinde bir temessüktür ('Prut Amannâmesi'); 21 Temmuz 1711'de imzalandı, 22 Temmuz'da çarca onaylandı, 23 Temmuz'da teati edildi. Hükümler: ① Rusya Azak Kalesi'ni çevresi ve cephanesiyle birlikte geri verecekti. Taygan ile Kamenka kaleleri ve Samara ırmağı kıyısına kurulan Yenikale yerle bir edilecek, Kamenka'daki toplar ve cephane Osmanlı'ya bırakılacak; iki taraf da bu yerlerde bir daha kale kurmayacaktı. ② Lehistan'a, bu devlete ve Kırım'a tâbi Kazaklara müdahale edilmeyecekti. ③ Tüccarlar karadan ve denizden İstanbul'a gelip gidebilecek, ancak elçi sıfatıyla kimse ikamet etmeyecekti. ④ Müslüman esirler serbest bırakılacaktı. ⑤ İsveç kralının güvenle ülkesine dönmesine engel olunmayacaktı. ⑥ İki taraf birbirinin ahalisine zarar vermeyecekti. Ayrıca Rus ordusunun serbestçe çekilip yolda Tatar ve İsveç saldırılarından korunması, Şafirov ile Mihail Şeremetyev'in şartlar yerine gelene kadar rehin kalması öngörüldü. İki metin arasında fark vardı: Türkçe metin Lehistan'a müdahaleyi Rusya'ya yasaklarken Rusça metin bunu iki devlete teşmil ediyordu. Rus toplarının ve Azak donanmasının teslimi, Kantemir'in iadesi, savaş tazminatı gibi istenmesi düşünülen şartlar temessüke girmedi.",
   "kesinlik": "kesin",
-  "kaynak": "TDV: prut-antlasmasi", "ic_not_kaynak": "eski kaynak: TDV: prut-antlasmasi (gövde okundu, HTTP 200) · ölü: prut-savasi (302), prut (302)"
+  "kaynak": "TDV: prut-antlasmasi", "ic_not_kaynak": "eski kaynak: TDV: prut-antlasmasi (gövde okundu, HTTP 200) · ölü: prut-savasi (302), prut (302)",
+  "ic_not":"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV prut-antlasmasi + Noradounghian, Recueil d'actes internationaux de l'Empire ottoman, c. 1 (1300-1789), Paris 1897, archive.org recueildactesin03turkgoog, kronolojik dizin (OCR metni okundu; sayfa no belirlenmedi), 1711 Temmuz 21 kaydı."
 },
 
 {
@@ -402,7 +409,8 @@ window.EKOKUMA_ANTLASMA2 = [
   olay:["1664-08-09","1664-08-09|Vasvár"],
   metin:"On madde, Türkçe ve Latince iki nüsha. ① Osmanlı ve Habsburg birlikleri Erdel'den aynı anda çekilecek, Erdel'deki imparatorluk garnizonları ülkeyi terk edecek, Erdel prensi serbest seçimle belirlenecekti. ② Szatmár ve Szabolcs bölgeleri Habsburg yönetimine bağlandı. ③ Székelyhíd Kalesi bir daha kullanılmamak üzere yıkılacaktı. ④-⑤ Rákóczi ve Kemény aileleri başta olmak üzere kimse Erdel'e dışarıdan karışmayacak; iki devlet birbirinin düşmanına yardım etmeyecekti. ⑥ Zrínyi'nin Kanije karşısında yaptırdığı ve 1664 yazında Osmanlılarca alınıp yakılan Yenikale yeniden yapılmayacaktı. ⑦ Karışıklıkta iki tarafa sığınan Erdel soyluları memleketlerine dönüp aile mülklerine sahip çıkabilecekti. ⑧ I. Leopold'e, topraklarını korumak için Vág nehrinin öte yakasında yeni bir kale yapma izni verildi. ⑨ Sınırlarda çete faaliyetleri önlenecekti. ⑩ Antlaşma yirmi yıl yürürlükte kalacak, dört ay içinde büyükelçiler karşılıklı gönderilecekti. Metne yazılmayan ama sonucu belirleyen iki nokta: 'alâ hâlihî' ilkesiyle antlaşmadan önce alınan Uyvar ve Novigrad Osmanlı'da kaldı; Fâzıl Ahmed Paşa nakit para isteğinden vazgeçti, Habsburglar 200.000 kara kuruş değerinde hediye göndermeyi kabul etti.",
   kesinlik:"kesin",
-  kaynak:"TDV: vasvar-antlasmasi" },
+  kaynak:"TDV: vasvar-antlasmasi",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV vasvar-antlasmasi + Noradounghian, Recueil d'actes internationaux de l'Empire ottoman, c. 1 (1300-1789), Paris 1897, archive.org recueildactesin03turkgoog, kronolojik dizin (OCR metni okundu; sayfa no belirlenmedi): imza 10 Ağustos 1664 (Batı günü), onay 25 Eylül." },
 { id:"sebep-sonuc-vasvar-1664", tur:"sebep-sonuc",
   kisa:"Sen Gotar'da ağır kayıp, masada kazanç — Macaristan'daki en geniş Osmanlı sınırı nasıl çizildi?",
   sebep:{ b:"Erdel'e Habsburg müdahalesi, Zrínyi'nin Kanije karşısına kale kurması ve Fâzıl Ahmed Paşa'nın 1663'te Uyvar'ı alan seferi", t:"1663-09-24" },
@@ -412,14 +420,16 @@ window.EKOKUMA_ANTLASMA2 = [
   kesinlik:"kesin",
   zincir:[],
   olay:["1663-09-24|Uyvar","1664-08-01|Sen Gotar","1664-08-09","1664-08-09|Vasvár"],
-  kaynak:"TDV: vasvar-antlasmasi" },
+  kaynak:"TDV: vasvar-antlasmasi",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV vasvar-antlasmasi + Noradounghian, Recueil d'actes internationaux de l'Empire ottoman, c. 1 (1300-1789), Paris 1897, archive.org recueildactesin03turkgoog, kronolojik dizin (OCR metni okundu; sayfa no belirlenmedi): imza 10 Ağustos 1664, onay 25 Eylül." },
 
 // ── 1672 BUCAŞ ──────────────────────────────────────────────────────────────
 { id:"antlasma-bucas-1672", baslik:"Bucaş Antlaşması (1672) — hükümler", tur:"antlasma",
   olay:["1672-10-18|Bucaş"],
   metin:"Dört gün süren görüşmelerden sonra dört madde. ① Lehistan'dan ayrılıp Osmanlı ordusuna katılan Lipka Tatarlarına ve mallarına dokunulmayacak, Osmanlı ülkesine göçmek isteyenlere engel olunmayacaktı. ② Leh kralı Osmanlı hazinesine her yıl 22.000 altın pîşkeş ödeyecekti; Leh topraklarına Tatar ya da Kazak saldırısı olursa kral durumu önce Kamaniçe beyine, sonuç alınamazsa İstanbul'a bildirecekti. ③ Podolya bütünüyle Osmanlı'ya bırakıldı: teslim edilmemiş kalelerdeki Leh askerleri malları ve silahlarıyla çıkabilecek ama top ve cephane bırakacaktı; Podolya dışında alınan Rus kale ve palankaları iade edilecek, sınır anlaşmazlıkları hakemlerle çözülecekti. Palanka sahibi Leh soyluları vergilerini vermek şartıyla yerlerinde kalabilecek, onlardan devşirme alınmayacak, camiye çevrilenler dışındaki kiliselere dokunulmayacaktı. ④ Ukrayna Kazaklara bırakıldı: oradaki kalelerden Leh askeri iki ay içinde çıkacaktı. Padişahın 23 Ekim tarihli ahidnâmesi ayrıntıları ekledi: karşılıklı saldırmazlık, Lehistan'ın Kırım'a verdiği yıllık vergiyi sürdürmesi ve Kırım hanının Leh ülkesine akınları önlemesi, Lehistan'ın Osmanlı düşmanlarına asker ya da para yardımı yapmaması, Lviv (İlbav) için 80.000 kuruş pîşkeş ve Kamaniçe dışında kırk sekiz palankanın Osmanlıya teslimi.",
   kesinlik:"kesin",
-  kaynak:"TDV: bucas-antlasmasi" },
+  kaynak:"TDV: bucas-antlasmasi",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV bucas-antlasmasi + Noradounghian, Recueil d'actes internationaux de l'Empire ottoman, c. 1 (1300-1789), Paris 1897, archive.org recueildactesin03turkgoog, kronolojik dizin (OCR metni okundu; sayfa no belirlenmedi), 1672 Ekim 18 kaydı." },
 { id:"sebep-sonuc-bucas-1672", tur:"sebep-sonuc",
   kisa:"Podolya'yı kazandıran barış niçin bir yıl bile dayanmadı?",
   sebep:{ b:"IV. Mehmed'in Lehistan seferi: Kamaniçe'nin on günlük kuşatmayla alınması ve Lviv'in (İlbav) sıkıştırılması", t:"1672-08-27" },
@@ -429,7 +439,8 @@ window.EKOKUMA_ANTLASMA2 = [
   kesinlik:"kesin",
   zincir:[],
   olay:["1672-08-27|Kamaniçe","1672-10-18|Bucaş","1673-11-11|Hotin","1699-01-26|Kamaniçe"],
-  kaynak:"TDV: bucas-antlasmasi" },
+  kaynak:"TDV: bucas-antlasmasi",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi: 18 Ekim 1672): TDV bucas-antlasmasi + Noradounghian, Recueil d'actes internationaux de l'Empire ottoman, c. 1 (1300-1789), Paris 1897, archive.org recueildactesin03turkgoog, kronolojik dizin (OCR metni okundu; sayfa no belirlenmedi), 1672 Ekim 18 kaydı." },
 
 // ── 1699 KARLOFÇA — önem / sebep-sonuç (hüküm kartı: data/ekokuma.js) ────────
 { id:"sebep-sonuc-karlofca-1699", tur:"sebep-sonuc",
@@ -441,7 +452,8 @@ window.EKOKUMA_ANTLASMA2 = [
   kesinlik:"kesin",
   zincir:[],
   olay:["1697-09-11|Zenta","1698-11-13|Karlofça","1699-01-26|Karlofça"],
-  kaynak:"TDV: karlofca" },
+  kaynak:"TDV: karlofca",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi: 26 Ocak 1699): TDV karlofca + Noradounghian, Recueil d'actes internationaux de l'Empire ottoman, c. 1 (1300-1789), Paris 1897, archive.org recueildactesin03turkgoog, kronolojik dizin (OCR metni okundu; sayfa no belirlenmedi), 1699 Ocak 26 kayıtları." },
 
 // ── 1718 PASAROFÇA — önem / sebep-sonuç (hüküm kartı: data/ekokuma.js) ───────
 { id:"sebep-sonuc-pasarofca-1718", tur:"sebep-sonuc",
@@ -453,7 +465,8 @@ window.EKOKUMA_ANTLASMA2 = [
   kesinlik:"kesin",
   zincir:[],
   olay:["1714-12-08|Venedik","1716-08-05|Varadin","1717-08-18|Belgrad","1718-07-21|Pasarofça"],
-  kaynak:"TDV: pasarofca-antlasmasi" },
+  kaynak:"TDV: pasarofca-antlasmasi",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi: 21 Temmuz 1718): TDV pasarofca-antlasmasi + Noradounghian, Recueil d'actes internationaux de l'Empire ottoman, c. 1 (1300-1789), Paris 1897, archive.org recueildactesin03turkgoog, kronolojik dizin (OCR metni okundu; sayfa no belirlenmedi), 1718 Temmuz 21 kaydı." },
 
 // ── 1774 KÜÇÜK KAYNARCA — önem / sebep-sonuç (hüküm kartı: data/ekokuma.js) ─
 { id:"sebep-sonuc-kucuk-kaynarca-1774", tur:"sebep-sonuc",
