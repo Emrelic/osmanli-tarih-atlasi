@@ -12,3 +12,19 @@ Ayrıntı: `denetim/BORC-ODENDI-1216-U1.tsv`, `-U2.tsv`, `-U3.tsv`. Veri (data/*
 
 ## Ödenmeyen (Mac kaynak okuyucuya: kaynak-okuma/ISTEK-UMIT.tsv U-1…U-16)
 B9 (Apia, Tumbes, Cajamarca, Quito, Niani, Tio), B13 (Pago Pago, Daru, Vanimo denenmedi), B14 (22 Osmanlı yeri, DENENMEDİ), B17 Mahmudâbâd (hangisi belirsiz), B-EKOKUMA-VENEDIK-* (denenmedi; ISTEK'te yok), B10'un geri kalanı (Shaw/Bryce/Frayne ödünç-kilitli; UCLA UEE/ORACC/CDLI/OI denenmedi), Cezayir yerleşimleri (Pellissier archive.org'da açık: annalesalgrienn00reyngoog, annalesalgrienn01unkngoog, bub_gb_PwQOAQAAMAAJ; yerleşim adı listesi gerek).
+
+## Mac kaynak-okuma CEVAP-UMIT.md işlendi (16.12, hakemli karar kuralı; veri DEĞİŞTİRİLMEDİ, karar önerileri)
+- **B-KASA-1209a Hansetag 1669: KARAR 29.05–13.06.1669 (Temmuz YANLIŞ)** (genel koordinatör bildirimi + Huang/Steinführer 2020). Ödendi.
+- **805 Antalya: SEÇİLEN GÜN 28 Mart 1919** — iki bağımsız akademik kaynak (Çelebi TÜBA 2024; Gönüllü, SUTAD 27, 2010, s.589-635; ayrıca Bertuccelli DergiPark 2023) TDV'ye (29 Nisan) karşı aynı günü veriyor. Atlas 28 Nisan tutmuyor. TDV'nin 29 Nisan'ı sonraki aşama olabilir (OKUNMADI). Ödendi (karar önerisi).
+- **719 Sakız: TDV 22 Şubat 1695 KALIR** (çıkarma + kale alınışı, A. F. Örenç); Sevinç 21 Şubat liman savaşı; atlas 9 Şubat filonun yaklaşma günü, geri alma günü değil → atlas günü düzeltilmeli (22 Şubat). Ödendi.
+- **717 Atina: TDV 21 Eylül 1687 = kuşatma günü; patlama aynı cümleye bağlı**; Chatziaslani 26 Eylül gecesi patlama (tek kaynak); Setton OKUNMADI → hakemli teyit çıkmadı, TDV günü kalır, atlas 26.09 iki kaynakla beyanlı AÇIK.
+- **830 Eğri 1552:** TDV 9-11 Eylül yürüyüş + ~40 gün kuşatma; Csiffáry 11 Eylül başlangıç; 4 Eylül ikisinde de yok → atlas 04.09 desteksiz, AÇIK (öneri: kuşatma başı 1552-09-11, çekiliş 17-18 Ekim; bitiş TDV'de yok).
+- **765 Balkan 2. savaş:** TDV 23 Haziran 1913; Carnegie 1914 16/29 Haziran gecesi; 23 hiçbir takvimle uyuşmuyor → AÇIK (Hall 2000 OKUNMADI).
+- **762 Dir'iye:** TDV 1158/1745 ↔ Halevi 1157/1744 (tek kaynak) → TDV 1745 KALIR; Halevi OKUNMADI.
+- **822 Tiflis:** Iranica (Kartli) 1122 ↔ TDV 1121 → eşit, TDV 1121 KALIR; gün yok.
+- **888 Kahire 24.01.1517:** TDV (selim-i) 24 Ocak = Osmanlı birliklerinin Kahire'ye girişi; Ridâniyye savaşı 22 Ocak (23); Selim'in törenle girişi 15 Şubat. Atlas 24.01 = birliklerin girişi ile UYUMLU; maddenin hangi olayı tarihlediği açık yazılmalı. Ödendi (uyumlu).
+- **758/760/778/779/862:** TDV: Hamza Bey ölümü Receb 848 (Ekim 1444) [akkoyunlular maddesinde Âmid, Ekim 1447: TDV iç çelişkisi]; Ahmed b. Saîd, Seyf II ölümü 1156/1743 sonrası; Kefe Cenevizliler ~1266 (1346 değil); Şeyh Mahmudî Karaman seferi 1419 ilkbahar (822/1419). Atlasla karşılaştırma celiski-5.md'den ayrıca yapılacak: AÇIK.
+- **B12 Zencan:** TDV zencan: 607/1211 Alamut hâkimi Celâleddin Hasan'a; 614 (1217-18) Zencan katıldı (fail 'Tekiş' dizgi hatası olabilir); atlasın 1217-04-10 günü için dayanak yok. Rey: Büveyhî kuzey emirliği başkenti, Gazneli Mahmud fethi 1029 (Iranica Ziyarids); Irak Selçuklu/1194/Moğol OKUNMADI. Erdebil: Büyük Selçuklu sonunda Azerbaycan Atabeglerine tâbi; Moğol sonrası Azerbaycan'ın merkezi Tebriz (Iranica ARDABIL i): Tebriz'e bağlılık için doğrudan cümle yok → KISMEN.
+- **Hollanda-korsan 1627 (U-15):** Baybatur-Hecin-Cevrioğlu (ANKARAD 5/10, 2024) Haga'nın 1627 mektubunu/esir listesini verir; '12 Haziran' günü ve 1622 anlaşması bağı özette YOK → kart m2 günü TEK kaynak kalır.
+- **Charleston 15.04.1670:** Salley (1911) 'April 1670' yalnız ay; gün YOK → atlasın 1670-04-15'i gün-teyitsiz (yıl/ay düzeyi).
+- **U-13 / U-14:** Gilson, Levtzion, Vansina, Shaw, Bryce, Grayson, Frayne OKUNMADI (ödünç-kilitli/telifli): B9, B10 kalan borçta.
