@@ -28,3 +28,13 @@ KASA devir aldı (rapor KASA.md 2507418c2): 1215k2 @139cf8a01 (gemiler-karadan-1
 Koşu mac-kosu-1216 [local_1a65a834] ~16:30 biter; bitişte iniş zinciri + D8 ölçümü + dal KASA'ya. 15-B koşu bitmeden arşivlenmez.
 Temiz HAVVA/EMRELIC/LAB/UMIT oturumu Emre'nin elle açmasını bekliyor; şimdilik 14 ARALIK oturumları işi alıyor.
 Yedek: origin/yedek-mac-1216/devlet-onem, /mac-14-aralik. Arşivlendi: a70d73c9, f6dfee80, dbac0605. Eski koordinatörler 14/14B/15 arşiv bekliyor (RC bağlı).
+
+## 16.12 18:15 — MACAIR 16 ARALIK devir notu (bağlam %82)
+- Koordinatör: MACAIR 16 ARALIK [903728]. Yeni oturum açılırsa bu bölümden devralır.
+- Koşu mac-kosu-1216 [local_1a65a834]: motor 10:28 çıkış 0, dolgu 18:03'te hâlâ sürüyor; bitince iniş zinciri + D8 → dal → KASA (main onayı Emre, KASA ekranı).
+- KASA: Emre bugün "sormadan it" verdi; main dc302eccd (16:03). CLAUDE.md commit c7e9c6819 + 11 MB ikili ayrı Emre onayı.
+- Çift teyitsiz kart işi: origin/teyit-liste-1216 (denetim/TEYIT-EKSIK-<MAKİNE>-1216.tsv, 1890 kart, 1269 açık, dosya bazında); dallar <makine>-teyit2-1216-N. EMRELIC/UMIT/HAVVA/LAB'a gönderildi.
+- Mac kaynak okuyucu [local_c8b91789]: istek dalı kaynak-okuma-istek, cevap kaynak-okuma-cevap; H-1/H-2 okunuyor; 23:00'e dek.
+- EMRELIC: CShapes indirme onayı Emre'den alındı (iletildi); ters-taraf taraması emrelic-hat-ters-1216-2.
+- Emre'ye açık soru: Mac'e poppler+tesseract kurulsun mu. Makinelerde giriş sekmeleri açık (UMIT, HAVVA, EMRELIC: archive.org/JSTOR/Cambridge/OUP…).
+- Kullanım 18:10: haftalık %77, sıfırlanma 00:00; sıfırlanınca Perşembe tavanı %25.
