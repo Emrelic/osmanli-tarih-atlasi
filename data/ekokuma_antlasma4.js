@@ -73,7 +73,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1718-07-21|Pasarofça"],
   kaynak:"TDV: pasarofca-antlasmasi (savaşın sebepleri, 13 Nisan 1716, Mustafa Paşa'nın teklifi, 11 Aralık 1717 mektubu, VI. Karl'ın şartları, 9 Mayıs 1718, görüşme yeri, heyetler ve aracılar, oturumlar, 21 Temmuz 1718, Avusturya/ticaret/Venedik antlaşmalarının maddeleri, onay ve elçilikler, değerlendirme) · ayrıca bk. ilgili ek okuma kartları antlasma-pasarofca-1718 ve sebep-sonuc-pasarofca-1718",
-  ic_not:"'diplomatlar' alanı bu karta özgü yeni bir alan (DALGA-0058 3a talebi); arayüz göstermiyorsa diye özeti `metin`in başında da var." },
+  ic_not:"'diplomatlar' alanı bu karta özgü yeni bir alan (DALGA-0058 3a talebi); arayüz göstermiyorsa diye özeti `metin`in başında da var. | K6 kısmî teyit (çift teyit DEĞİL): TDV pasarofca-antlasmasi + Şahin Allahverdi, Reyhan, «Pasarofça Müzakereleri ve Sınır Tahdidinde Yaşanan Diplomatik Krizler», SDÜ Fen-Edebiyat Fak. Sosyal Bilimler Dergisi 55 (2022) s. 292-307 (tam metin): heyetler (Wirmond, Talman, Ruzzini, Sutton, Colyer, tercüman Yanaki), 7 Haziran toplantısı, 24 yıllık barış, 21 Temmuz 1718 antlaşma günü, Rákóczi meselesi uyuşur; FARK: müzakere başlangıcı makalede 4 Haziran (TDV 5 Haziran); oturum günleri (14/15 Haziran, sekizinci oturum 26 Haziran, bitiş 10/19 Temmuz) kaynaklar arasında farklı." },
 
 // ═══ PARTİ 1 · 1333 – 1621 ═══════════════════════════════════════════════
 
@@ -280,7 +280,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1502-12-14|Venedik"],
   kaynak:"TDV: bayezid-ii (savaşın sebebi, Modon-Koron, antlaşmanın iki tarihi ve hükümleri, 1503 Macar antlaşması) · TDV: venedik (1499-1502 savaşı)",
-  ic_not:"Balyozun görev süresine dair hüküm TDV cümlesinde yarım kesiliyor ('üç yılda bi…'); bu yüzden kartta süre verilmedi." },
+  ic_not:"Balyozun görev süresine dair hüküm TDV cümlesinde yarım kesiliyor ('üç yılda bi…'); bu yüzden kartta süre verilmedi. | K6 kısmî teyit (çift teyit DEĞİL): Calia (çev. G. Doğan), Liber Graecus ve XV-XVI. yy. Osmanlı-Venedik İlişkileri, Hacettepe Türkiyat Araştırmaları Dergisi 22 (2015) s. 295-297 — barış maddeleri 14 Aralık 1502 (Grekçe; Osmanlıca 25 Aralık 1502), Venedik onayı 20 Mayıs 1503, Bayezid onayı 8 Ağustos 1503, Santa Maura talebi, baylosun görev süresi 1 yıldan 3 yıla (6 Ekim 1503). FARK/OKUNMADI: yıllık 10.000 duka ve 34.000 duka hükümleri makalede yok; bu hükümler TDV tek kaynaklı." },
 
 // ── 1533 İSTANBUL ANTLAŞMASI (HABSBURG) ────────────────────────────────────
 { id:"antlasma4-istanbul-habsburg-1533", tur:"sebep-sonuc",
@@ -317,7 +317,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1540-11-01|Anabolu","1540-10-02|Osmanlı-Venedik"],
   kaynak:"TDV: anabolu (3 Ekim 1540 antlaşması, Güzelce Kasım Paşa'nın muhasarası, teslim şartları) · TDV: suleyman-i (Preveze sonrası antlaşma, Ege adalarının statüsü) · TDV: kibris (1540 barışı ve Venedik'in korsanlara kayıtsızlığı)",
-  ic_not:"OKUR METNİNDEN TAŞINDI: Batı kaynaklarına göre Menekşe/Monemvasia da bırakıldı ve Venedik savaş tazminatı ödedi — TDV'de okunmadı.. Madde t:1540-11-01 'Anabolu'nun antlaşmayla devralınması' — antlaşmanın kendisi 3 Ekim 1540 (TDV anabolu); teslim günü kaynakta yok. Monemvasia ve tazminat bilgisi TDV'de OKUNMADI, parantez içinde kaynaksız olduğu belirtildi — istenirse kaldırılsın." },
+  ic_not:"OKUR METNİNDEN TAŞINDI: Batı kaynaklarına göre Menekşe/Monemvasia da bırakıldı ve Venedik savaş tazminatı ödedi — TDV'de okunmadı.. Madde t:1540-11-01 'Anabolu'nun antlaşmayla devralınması' — antlaşmanın kendisi 3 Ekim 1540 (TDV anabolu); teslim günü kaynakta yok. Monemvasia ve tazminat bilgisi TDV'de OKUNMADI, parantez içinde kaynaksız olduğu belirtildi — istenirse kaldırılsın. | K6 kısmî teyit (çift teyit DEĞİL): Oral, Tarih Dergisi 76 (2022/1) s. 149-151 ve dn. 25 (Romanin, Lütfi Paşa, Gökbilgin atıflı) — Venedik barış bedeli 300.000 altın ve Mora'da iki kale (Anabolu ve Menekşe/Monemvasia); Anabolu 21 Kasım 1540, Menekşe 23 Kasım 1540 teslim alındı. FARK: kart yalnız Anabolu der, Monemvasia ve 300.000 duka yok; kartın olay günü 1540-11-01, kaynaklı teslim günü 21 Kasım; antlaşma günü (3 Ekim) Oral'da yok." },
 
 // ── 1547 İSTANBUL ANTLAŞMASI (HABSBURG) ────────────────────────────────────
 { id:"antlasma4-istanbul-habsburg-1547", tur:"sebep-sonuc",
@@ -430,7 +430,8 @@ window.EKOKUMA_ANTLASMA4 = [
   kesinlik:"kesin",
   zincir:[],
   olay:["1612-11-20|Nasuh"],
-  kaynak:"TDV: nasuh-pasa (barış teklifinin kabulü, İran elçilik heyeti, 26 Ramazan 1021 / 20 Kasım 1612, 1555 sulhunun esas alınması, 200 yük ipek) · TDV: abbas-i (Acıçay, taahhüdün yerine getirilmemesi, Revan seferi)" },
+  kaynak:"TDV: nasuh-pasa (barış teklifinin kabulü, İran elçilik heyeti, 26 Ramazan 1021 / 20 Kasım 1612, 1555 sulhunun esas alınması, 200 yük ipek) · TDV: abbas-i (Acıçay, taahhüdün yerine getirilmemesi, Revan seferi)",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Küpeli, Özer, «Transkafkasya'da Güç ve Rekabet», Cihannüma 1/1 (2015) s. 99-100: 1610 Kuyucu Murad Paşa Tebriz seferi, 1611 ölümü, halefi Nasuh Paşa, 1612 barışı, sınırın komisyona havalesi, Şah Abbas'ın sözü verilen ipeği; Heper-Öntuğ, Karadeniz Araştırmaları 73 (2022) s. 59-61: 1612 Nasuh Paşa barışı, 1615'te bozulma. 20 Kasım 1612 günü, 200 yük ipek ve Amasya 1555 esası iki makalede de yok; yalnız TDV'de kalır." },
 
 // ── 1618 SERAV ANTLAŞMASI ──────────────────────────────────────────────────
 { id:"antlasma4-serav-1618", tur:"sebep-sonuc",
@@ -449,7 +450,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1618-09-26|Serav","1618-09-10|Serav"],
   kaynak:"TDV: halil-pasa-kayserili (Erdebil yenilgisi 10 Eylül 1618, antlaşmanın hükmü, 29 Eylül 1618 tasdiki, 1624'e kadar yürürlük, azli) · TDV: osman-ii (Safevîlerin sulh istemesi, İstanbul'da tasdik, 18 Ocak 1619 azil) · TDV: abbas-i",
-  ic_not:"TDV imza gününü vermiyor; tasdik 29 Eylül 1618. Madde t:1618-09-26 (imza günü olabilir, kaynağı bu oturumda OKUNMADI)." },
+  ic_not:"TDV imza gününü vermiyor; tasdik 29 Eylül 1618. Madde t:1618-09-26 (imza günü olabilir, kaynağı bu oturumda OKUNMADI). | K6 kısmî teyit (çift teyit DEĞİL): TDV halil-pasa-kayserili/osman-ii + Küpeli, Özer, Cihannüma 1/1 (2015) s. 100-101 (tam metin): 1618 Serav Sahrası barışı, 1555 Amasya esası, yıllık 100 yük ipek, Halil Paşa'nın Erdebil yürüyüşü ve barış teklifi uyuşur; FARK: Küpeli Pol-i Şikeste bozgununu 24-25 Ağustos 1618 verir (TDV 10 Eylül 1618) ve mühürlü suretin teslimini 1619 Eylül sonu yazar (TDV tasdik 29 Eylül 1618)." },
 
 // ── 1621 HOTİN ANTLAŞMASI ──────────────────────────────────────────────────
 { id:"antlasma4-hotin-1621", tur:"sebep-sonuc",
@@ -683,7 +684,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1791-08-04|Ziştovi","1790-12-30|Ziştovi","1791-07-18|Ziştovi","1791-08-12|Ziştovi", "1791-08-31|Ziştovi"],
   kaynak:"TDV: zistovi-antlasmasi (Kemal Beydilli — savaşın seyri, Reichenbach, Yergöğü mütarekesi, yer seçimi, heyetler, status quo tartışması, Herbert'in çekilmesi, 4 Ağustos 1791, esas metin ve ayrı senet, onay ve teati, masraf, önem) · TDV: prusya (Reichenbach, Ziştovi)",
-  ic_not:"TDV 'Eski Hırsova' yazıyor; bu Tuna'daki Orsova'dır (Hırsova Dobruca'daki ayrı yer). Kartta kaynak ifadesi korunup parantez içinde 'Orsova' eklendi — bu parantez bir yorumdur." },
+  ic_not:"TDV 'Eski Hırsova' yazıyor; bu Tuna'daki Orsova'dır (Hırsova Dobruca'daki ayrı yer). Kartta kaynak ifadesi korunup parantez içinde 'Orsova' eklendi — bu parantez bir yorumdur. | K6 çift teyit: TDV zistovi-antlasmasi (Beydilli) + Koçak, Ziştovi Antlaşması, Gazi Akademik Bakış 11/22 (2018) s. 261-275 (BOA ve Londra arşivi) — Reichenbach 27 Temmuz 1790, görüşmelerin 30 Aralık 1790 açılışı, status quo tıkanıklığı, heyetin 18 Temmuz 1791 dönüşü, 4 Ağustos 1791 imza (14 maddelik antlaşma + 7 maddelik Muahede-i Mahsusa: Eski Orsova/Çerna, tahkimsiz), Hotin emanet. FARK: Yergöğü mütarekesi Koçak 8 Eylül 1790 (kart 18 Eylül); teati Koçak 22 Ağustos 1791 (kart 23 Ağustos)." },
 
 // ── 1802 PARİS ANTLAŞMASI (FRANSA) ─────────────────────────────────────────
 { id:"antlasma4-paris-1802", tur:"sebep-sonuc",
@@ -726,7 +727,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1808-10-07|Sened-i İttifak"],
   kaynak:"TDV: sened-i-ittifak (arka plan, davet, 29 Eylül 1808 kabul, 7 Ekim 1808 metni, imzacılar, tasdik, yedi madde ve sonuç, 16 Kasım 1808, değerlendirme)",
-  ic_not:"Bir devletlerarası antlaşma değil, iç sözleşme; envanterde 'antlaşma' etiketiyle geldiği için dahil edildi. Maddeler TDV'deki uzun anlatımın özetidir, metin kopyalanmadı." },
+  ic_not:"Bir devletlerarası antlaşma değil, iç sözleşme; envanterde 'antlaşma' etiketiyle geldiği için dahil edildi. Maddeler TDV'deki uzun anlatımın özetidir, metin kopyalanmadı. | K6 kısmî teyit (çift teyit DEĞİL): TDV sened-i-ittifak (Akyıldız) + Özkul, Yunus Emre, «Osmanlı Devleti'ndeki Güç İlişkileri Üzerinden Sened-i İttifak'a Dair Bir Değerlendirme», İzmir Sosyal Bilimler Dergisi (2021) (tam metin): yalnız dört âyanın imzası (Cebbarzade Süleyman, Karaosmanoğlu Hacı Ömer, Sirozlu İsmail, Çirmen mutasarrıfı Mustafa), Tepedelenli ve Kavalalı'nın gelmemesi, padişahın soğuk tavrı, Alemdar'ın birkaç hafta sonra ölümü uyuşur. Makale imzacıları Akyıldız'ın metin neşrine (1998) dayandırır, tam bağımsız değil; 28 Temmuz, 29 Eylül, 7 Ekim, 16 Kasım günleri makalede yok." },
 
 // ── 1809 KAL'A-İ SULTÂNİYYE ANTLAŞMASI ──────────────────────────────────────
 { id:"antlasma4-kalai-sultaniyye-1809", tur:"sebep-sonuc",
@@ -832,7 +833,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1840-07-15|Londra Antlaşması","1840-11-27|İskenderiye Konvansiyonu","1841-05-24|irsî"],
   kaynak:"TDV: kavalali-mehmed-ali-pasa (27 Temmuz 1839 notası, 15 Temmuz 1840 Londra ve hükümleri, Fransa'nın tutumu, Sayda-Beyrut-Hayfa, 4 Kasım Akkâ, 15 Eylül azil, 27 Kasım Napier anlaşması, 24 Mayıs 1841 fermanı) · TDV: abdulmecid (vesayet değerlendirmesi, Tanzimat'ın etkisi, Fransa'nın dışarıda bırakılması, donanmanın geri alınması)",
-  ic_not:"Nizip savaşı TDV kavalali maddesinin okunan parçasında adıyla geçmediği için kartta anılmadı. Maddenin 1840-11-27 bağı 'İskenderiye Konvansiyonu' b metnine göre." },
+  ic_not:"Nizip savaşı TDV kavalali maddesinin okunan parçasında adıyla geçmediği için kartta anılmadı. Maddenin 1840-11-27 bağı 'İskenderiye Konvansiyonu' b metnine göre. | K6 çift teyit: TDV (kavalali-mehmed-ali-pasa, abdulmecid) + Kalem Aslan, Rümeysa, «Avrupa Uyumu Bağlamında Mehmet Ali Paşa ve Mısır Sorunu (1831-1841)», Hacettepe Ü. doktora tezi, Ankara 2024 (tam metin; bölüm 3.2 Londra Antlaşması, 27 Kasım 1840 Napier-Boghos mutabakatı, 24 Mayıs 1841 ferman); FARK: Akkâ'nın düşüşü tezde 3 Kasım 1840 (TDV 4 Kasım); tez nihai Londra metnini 17 Eylül 1840'ta Osmanlı adına Şekip Efendi'nin de imzaladığını yazar (ilk imza 15 Temmuz); ferman müzakeresi 22 Mayıs, ilanı 24 Mayıs 1841." },
 
 // ── 1841 LONDRA BOĞAZLAR SÖZLEŞMESİ ────────────────────────────────────────
 { id:"antlasma4-bogazlar-1841", tur:"sebep-sonuc",
@@ -1178,7 +1179,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1768-10-08|Balta","1768-10-06|Rus","1768-02-29|Bar","1769-04-26|Dinyester","1774-07-21|Kaynarca"],
   kaynak:"TDV: polonya (Rus taraftarları ve karşıtları, Poniatowski'nin seçimi, 5 Mart 1768 antlaşması, 29 Şubat 1768 Bar konfederasyonu, Rus kuvvetlerinin Osmanlı topraklarına girmesi, 6 Ekim 1768 savaş ilanı, 1772 paylaşımı) · TDV: kirim (Balta olayı, 1760 Kazak saldırısı, Kabartay kaleleri, Kırım Giray'ın 1769 akını, 1770-1771 istilalar) · TDV: muhsinzade-mehmed-pasa (sadrazamın ihtiyatı, 7 Ağustos 1768 azli) · TDV: hamza-pasa-silahdar (meclis kararı, kefil devletler, Obreşkov'un Yedikule'ye kapatılması, 6 Ekim 1768) · TDV: mustafa-iii (padişahın sorumluluğu) · TDV: kucuk-kaynarca-antlasmasi (haklı ama hazırlıksız savaş, önemi) · ilgili kartlar: ekokuma_antlasma2 sebep-sonuc-kucuk-kaynarca-1774, ekokuma antlasma-kucuk-kaynarca-1774",
-  ic_not:"DALGA-0065 H-0009. 🔴 TARİH FARKLARI, bildirildi (madde dosyaları bende değil): ① savaş ilanı — TDV polonya ve hamza-pasa-silahdar 6 Ekim 1768; çekirdek olaylar_ek5 maddesi 1768-10-08 (gun 'Ekim 1768'), kuyrukta 1768-10-06 maddeleri de var; kartın sonuc.t'si TDV'yi izliyor ve iki güne de bağlandı. TDV kucuk-kaynarca-antlasmasi ise 'Cemâziyelevvel 1182 / Eylül 1768' diyor. ② Poniatowski'nin seçimi — TDV polonya 7 Ekim 1764, kuyruk maddesi 1764-09-07; karta bağlanmadı, bildirildi. ③ Balta olayının günü TDV kirim'de YOK; sebep.t bilerek yıl hassasiyetinde." },
+  ic_not:"DALGA-0065 H-0009. 🔴 TARİH FARKLARI, bildirildi (madde dosyaları bende değil): ① savaş ilanı — TDV polonya ve hamza-pasa-silahdar 6 Ekim 1768; çekirdek olaylar_ek5 maddesi 1768-10-08 (gun 'Ekim 1768'), kuyrukta 1768-10-06 maddeleri de var; kartın sonuc.t'si TDV'yi izliyor ve iki güne de bağlandı. TDV kucuk-kaynarca-antlasmasi ise 'Cemâziyelevvel 1182 / Eylül 1768' diyor. ② Poniatowski'nin seçimi — TDV polonya 7 Ekim 1764, kuyruk maddesi 1764-09-07; karta bağlanmadı, bildirildi. ③ Balta olayının günü TDV kirim'de YOK; sebep.t bilerek yıl hassasiyetinde. | K6 kısmî teyit (çift teyit DEĞİL): Birinci, Onur - Derin Paşaoğlu, Derya, «Balta Hadisesi (Pierre Ruffin'in Günlüğü Işığında)», Crimean Historical Review 12/3 (2025) s. 16-41 (tam metin): Poniatowski'nin 1764 seçimi, Şubat 1768 Bar Konfederasyonu, Obreşkov'un Babıâli'ye çağrılması, Balta'nın yakılması, Sadrazam Muhsinzâde Mehmed Paşa, Balta'nın savaş sebebi sayılması uyuşur; FARK: makale savaş beyannamesini 8 Ekim 1768 (BOA TSMA.e 516) verir, kart/TDV 6 Ekim. Yedikule, 7 Ağustos azli, kefil devletler makalede yok." },
 
 // ═══ DALGA-0064 · H-0014 · H-0018 ════════════════════════════════════════
 

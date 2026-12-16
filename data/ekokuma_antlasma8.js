@@ -130,7 +130,7 @@ window.EKOKUMA_ANTLASMA8 = [
   metin: "TDV 'Gürcistan' maddesine göre 1578-1584'te fethedilen topraklarda karışıklık çıkarmak isteyen Şah Tahmasb, 1569'dan beri elinde tuttuğu Kartli'nin eski hâkimi Şimon'u serbest bırakıp Kartli'ye gönderdi. Yapılan savaşlar sonunda Serdar Ferhad Paşa ile Simon arasında bir antlaşma imzalandı (1588): Simon Kartli hâkimi sıfatıyla Osmanlı hâkimiyetini vasal olarak kabul etti ve haraca bağlandı. Osmanlı idaresinde kalan kaleler hariç Kartli'nin öteki bölgelerinin Simon'ca idaresini III. Murad 1589'da onayladı. Simon sonradan isyan edip Gori Kalesi'ni ele geçirdi.",
   kesinlik: "kesin",
   kaynak: "TDV: gurcistan (Simon'un serbest bırakılması; Serdar Ferhad Paşa ile 1588 antlaşması; vasallik ve haraç; III. Murad onayı 1589; Gori isyanı)",
-  ic_not: "Gün TDV'de yok (1588: yıl hassasiyeti). Osmanlı idaresinde kalan kalelerin adları maddede sayılmaz; haritaya konmadı."
+  ic_not: "Gün TDV'de yok (1588: yıl hassasiyeti). Osmanlı idaresinde kalan kalelerin adları maddede sayılmaz; haritaya konmadı. | K6 kısmî teyit (çift teyit DEĞİL): TDV Gürcistan (kart kaynağı) + Halit Serkan Şimen, Toplumsal Tarih Akademi 7 (2025), Koca Sinan Paşa ve Serdar Ferhad Paşa makalesi, tam metin (dn. 60-68): Simon teslim olup bağlılığını bildirdi; Sinan Paşa, Ferhad Paşa için «Simon'u haraca kestim» yazar — vasallik ve haraç uyuşuyor; FARK: 1588 yılı, Tahmasb'ın Simon'u salması ve III. Murad'ın 1589 onayı makalede geçmiyor, teyit edilmedi."
 },
 
 // ── 1735 GENCE ANTLAŞMASI (iki kronoloji maddesi) ────────────────────────
