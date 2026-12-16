@@ -634,7 +634,7 @@ window.OLAYLAR_LAB19_2S_P6 = [
   d:"Milan Nedić 6 Ekim 1944'te Belgrad'ı ve Sırbistan topraklarını terk etti; Başbakanlığa atanan Ivan Petković görevi fiilen hiç üstlenmedi. Şehir 20 Ekim 1944'te Partizanlarca kurtarılana kadar Alman askerî denetiminde kaldı.",
   ikiz_cekirdek:"devletler.js",
   ic_not_d:"ayna: devletler.js sirbistan-nedic künyesi kronoloji listesi (t 1944-10-06). archontology.org sayfası bu oturumda okundu: 'Nedić left Belgrade and the territory of Serbia on 6 Oct 1944'; Petković 'apparently never took office'. Atlas yerleşim kaydında Belgrad dönemi sirbistan-nedic→yugoslavya 1944-10-06'da kırılıyor; şehir fiilen 20 Ekim 1944'te geçtiği için bu kırılma 14 gün erkendir (UMIT'e C önerisi: 1944-10-20).",
-  kaynak:"archontology.org, 'Serbia: Government of National Salvation 1941-1944' (https://archontology.org/nations/serbia/00_1941_44_s.php), 19 Kasım 2026 okundu: 'Nedić left Belgrade and the territory of Serbia on 6 Oct 1944' · hassasiyet: GÜN" },
+  kaynak:"archontology.org, 'Serbia: Government of National Salvation 1941-1944' (https://archontology.org/nations/serbia/00_1941_44_s.php), 19 Kasım 2026 okundu: 'Nedić left Belgrade and the territory of Serbia on 6 Oct 1944' · hassasiyet: GÜN", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-39) KISMEN, tek kaynak, çift teyit YOK: Ekim 1944 başı (6'sı görülmedi); \"In early October 1944 ... government of general Nedić\"; N. Stambolija, Istorija 20. veka 2022/2, https://istorija20veka.rs/wp-content/uploads/2022/07/2022_2_3_sta_323-344.pdf s.339 dolayı (pdf s.17) [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
 
 { kimlik:"m-018390", t:"1944-10-20",
   k:"fetih",

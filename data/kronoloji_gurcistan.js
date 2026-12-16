@@ -328,6 +328,6 @@ window.KRONOLOJI_GURCISTAN = [
   etiket:["askeri","siyaset","konu-askeri","konu-siyasi"],
   yer_id:"Batum",
   d:"Direnişin son kalesi Batum'un düşüşüyle Gürcistan Demokratik Cumhuriyeti kesin olarak sona erdi; ülke Gürcistan Sovyet Sosyalist Cumhuriyeti'ne dönüştürüldü ve 1991'e kadar sürecek Sovyet dönemi başladı.",
-  kaynak:"devletler.js gurcistan-demokratik-cumhuriyeti künyesi (TDV)" }
+  kaynak:"devletler.js gurcistan-demokratik-cumhuriyeti künyesi (TDV)", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-77) KISMEN, tek kaynak, çift teyit YOK: 16 Mart 1921 Moskova Antlaşması'nın günü; şehrin düşüş günü görülmedi (madde \"düşüş\" diyor); \"16 Mart 1921'de ... Moskova Antlaşması\"; TDV Batum, https://islamansiklopedisi.org.tr/batum [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" }
 
 ];

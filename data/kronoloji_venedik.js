@@ -396,22 +396,22 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-012045", t:"1606-04-17", b:"Aforoz krizi (Interdetto) — kilise karşısında devletin üstünlüğü", tur:"kriz", onem:5, dunya:2, kapsam:"ic", yer_id:"Venedik",
   etiket:["din","anayasa","diplomasi","konu-siyasi","konu-diplomasi","konu-din","konu-islahat","konu-hukuk"],
   d:"Papa V. Paulus, ruhbanı devlet mahkemesinde yargılayan cumhuriyeti aforoz etti. Venedik boyun eğmedi; Paolo Sarpi'nin savunmasıyla devletin dünyevî işlerde kiliseden bağımsızlığını savundu ve kriz Venedik lehine kapandı. Avrupa'da devlet-kilise tartışmasının dönüm noktalarından biridir.",
-  kaynak:"bulunamadı — Treccani'de müstakil sayfa açılamadı, GÜN DOĞRULANMADI · 📌 Sarpi'nin çevresindeki 'giovani' hizbi Treccani 'Le riforme' maddesinde \"gruppo sarpiano favorevole all'affermazione dell'autorità dello Stato\" diye anılıyor" },
+  kaynak:"bulunamadı — Treccani'de müstakil sayfa açılamadı, GÜN DOĞRULANMADI · 📌 Sarpi'nin çevresindeki 'giovani' hizbi Treccani 'Le riforme' maddesinde \"gruppo sarpiano favorevole all'affermazione dell'autorità dello Stato\" diye anılıyor", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-13) BULUNDU, tek kaynak, çift teyit YOK: 17 Nisan 1606; \"nel concistoro del 17 apr. 1606\"; DBI Orazio Mattei, T orazio-mattei_(Dizionario-Biografico)/" },
 
 { kimlik:"m-012137", odak_yer:["Fiume (Rijeka)","Gradisca d'Isonzo","Venedik"], t:"1615-01-01", b:"Uskok Savaşı — Avusturya ile Adriyatik çatışması", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["askeri","konu-askeri"],
   d:"Adriyatik'te korsanlık yapan Uskoklar yüzünden Venedik ile Habsburg Avusturyası çatıştı. Savaş, cumhuriyetin Adriyatik'i \"kendi körfezi\" sayan iddiasını savunmak için verdiği son büyük mücadeledir.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI (yıl damgası)", kapsam_genis:true },
+  kaynak:"bulunamadı — gün DOĞRULANMADI (yıl damgası)", kapsam_genis:true, ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-14) BULUNDU, tek kaynak, çift teyit YOK: (yıl); 1615 (19 Aralık 1615 Venedik taarruzu); \"Il 19 dicembre 1615 i Veneziani piombarono\"; EI Uscocchi, T uscocchi_(Enciclopedia-Italiana)/ [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
 
 { kimlik:"m-012167", t:"1618-05-18", b:"\"İspanya tertibi\" — gerçekliği tartışmalı bir komplo", tur:"kriz", onem:3, dunya:1, kapsam:"ic", yer_id:"Venedik",
   etiket:["kriz","diplomasi","konu-siyasi","konu-diplomasi"],
   d:"Onlar Konseyi, İspanyol elçiliğinin cumhuriyeti devirmeyi planladığı gerekçesiyle toplu infazlar yaptırdı. Tertibin gerçekten var olup olmadığı bugün de tartışmalıdır; vaka, Venedik'in gizli yargı düzeninin hem gücünü hem gölgesini gösterir.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI Dikkat: olayın GERÇEKLİĞİ literatürde tartışmalıdır ve bu, metinde açıkça yazıldı" },
+  kaynak:"bulunamadı — gün DOĞRULANMADI Dikkat: olayın GERÇEKLİĞİ literatürde tartışmalıdır ve bu, metinde açıkça yazıldı", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-15) KISMEN, tek kaynak, çift teyit YOK: 12-18 Mayıs 1618 arası olaylar; tek gün olarak 18 görülmedi; \"tra il 12 e il 18 maggio 1618\"; Storia di Venezia, T le-paure-della-societa-veneziana-le-calamita-le-sconfitte-i-nemici-esterni-ed-interni_(Storia-di-Venezia)/ [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
 
 { kimlik:"m-012269", t:"1630-01-01", b:"Büyük veba", tur:"kriz", onem:5, dunya:2, kapsam:"ic", yer_id:"Venedik",
   etiket:["kriz","ekonomi","konu-siyasi","konu-ekonomi","afet","afet-salgin"],
   d:"1630-31 salgını şehir nüfusunun büyük bir bölümünü götürdü ve iş gücünü, denizciliği, imalatı birlikte vurdu. Salgın sonrası adanan Santa Maria della Salute kilisesi felaketin kalıcı anıtı oldu; ekonomik toparlanma bir daha eski düzeye ulaşmadı.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI; nüfus kaybının ORANI doğrulanamadığı için metinde SAYI VERİLMEDİ" },
+  kaynak:"bulunamadı — gün DOĞRULANMADI; nüfus kaybının ORANI doğrulanamadığı için metinde SAYI VERİLMEDİ", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-16) BULUNDU, tek kaynak, çift teyit YOK: (yıl); 1630-31; \"peste del 1630-31\"; EI Venezia, T venezia_(Enciclopedia-Italiana)/ [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
 
 // ══════════════════════════════════════════════════════════════════
 // VI. GİRİT SAVAŞI VE MORA (1645-1699)
@@ -523,18 +523,18 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-013293", odak_yer:["Venedik"], t:"1720-01-01", b:"Silahlı tarafsızlık siyasetine geçiş", tur:"diplomasi", onem:4, dunya:1, kapsam:"dis", yer_id:"", kapsam_genis:true,
   etiket:["diplomasi","konu-diplomasi"],
   d:"Pasarofça'dan sonra cumhuriyet bütün Avrupa savaşlarının dışında kalmayı ilke edindi ve donanmasını yalnız Barbaresk korsanlara karşı kullandı. Bu tercih yetmiş yıl barış getirdi ama Venedik'i Avrupa siyasetinde giderek görünmez kıldı.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI (yıl damgası)" },
+  kaynak:"bulunamadı — gün DOĞRULANMADI (yıl damgası)", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-17) KISMEN, tek kaynak, çift teyit YOK: tarafsızlık siyaseti 1718 Pasarofça sonrasına bağlanıyor; 1720 yılı görülmedi; EI Venezia (aynı adres) [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
 
 { kimlik:"m-013664", t:"1755-01-01", b:"Angelo Querini vakası — anayasal muhalefetin bastırılması", tur:"kriz", onem:3, dunya:1, kapsam:"ic", yer_id:"Venedik",
   etiket:["anayasa","kriz","konu-siyasi","konu-islahat","konu-hukuk"],
   d:"Devlet Engizisyoncularının yetkilerini sınırlamak isteyen patrisyen Angelo Querini tutuklandı ve reform tartışması bastırıldı. Cumhuriyetin son yüzyılında anayasal düzeltme girişimlerinin neden sonuçsuz kaldığının tipik örneğidir.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI" },
+  kaynak:"bulunamadı — gün DOĞRULANMADI", ic_not:"16.12 MAC OKUYUCU K5 [celiski]: Mac okuyucu (K5, E-18) FARKLI GÜN/YIL, tek kaynak, çift teyit YOK: (yıl); Querini'nin tutuklanması 12/13 Ağustos 1761; inquisitorlerle açık çatışma 1758 sonrası; 1755'te bir \"vaka\" görülmedi; \"nella notte tra il 12 e il 13 agosto 1761\"; DBI Angelo Querini, T angelo-querini_(Dizionario-Biografico)/ [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir] ÖNERİ (uygulanmadı, karar KASA/Emre): atlas günü DEĞİŞTİRİLMEDİ (tek kaynak farkı → CELISKI-DEFTERI); ikinci bağımsız kaynak gelirse düzelt" },
 
 { kimlik:"m-014040", t:"1784-05-01", b:"Angelo Emo'nun Kuzey Afrika seferi — donanmanın son harekâtı", tur:"savas", onem:3, dunya:1, kapsam:"dis", yer_id:"Tunus",
   etiket:["askeri","konu-askeri"],
   d:"Amiral Angelo Emo, Venedik ticaretine saldıran Tunus'a karşı bir bombardıman harekâtı yürüttü. Cumhuriyetin son ciddi deniz seferidir; Emo'nun ölümünden sonra donanma bir daha büyük bir harekât yapmadı.",
   kaynak:"Treccani, DBI 'EMO, Angelo' (https://www.treccani.it/enciclopedia/angelo-emo_res-b26e58d3-87ec-11dc-8e9d-0016357eee51_(Dizionario-Biografico)/) — AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): «Il 6 marzo 1784 fu nominato capitano straordinario della flotta inviata contro Tunisi» · «il 5 ottobre attaccò Susa, nell'aprile 1785 ripeté l'assalto per tre notti consecutive» · «dal 15 al 17 agosto bombardò Sfax» (yıl cümlede yok; 1785 bağlamı).",
-  ic_not:"V9c: atlas t=1784-05-01 (sefer başı) DOĞRULANMADI: DBI 6 Mart 1784 (görevlendirme), 5 Ekim 1784 (Susa), Ağustos 1785 (Sfax; 15-17). 'Tunus bombardımanı Haziran 1784' iddiası (DBI Carburi, arama özeti) okunmadı. t değişmedi; madde birden çok aşamayı kapsıyor." },
+  ic_not:"V9c: atlas t=1784-05-01 (sefer başı) DOĞRULANMADI: DBI 6 Mart 1784 (görevlendirme), 5 Ekim 1784 (Susa), Ağustos 1785 (Sfax; 15-17). 'Tunus bombardımanı Haziran 1784' iddiası (DBI Carburi, arama özeti) okunmadı. t değişmedi; madde birden çok aşamayı kapsıyor. || 16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-19) KISMEN, tek kaynak, çift teyit YOK: (yıl doğru); 6 Mart 1784 komutan atandı, 5 Ekim Susa'ya saldırdı; 1 Mayıs görülmedi; \"Il 6 marzo 1784 fu nominato capitano straordinario\"; DBI Angelo Emo, T angelo-emo_res-b26e58d3-87ec-11dc-8e9d-0016357eee51_(Dizionario-Biografico)/ [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
 
 { kimlik:"m-014095", t:"1789-03-09", b:"Ludovico Manin'in doge seçilmesi — son doge", tur:"hanedan", onem:3, dunya:1, kapsam:"ic", yer_id:"Venedik",
   etiket:["anayasa","konu-hanedan","konu-islahat","konu-hukuk"],

@@ -265,7 +265,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { kimlik:"m-014068", taraflar:["nepal"], t:"1788-01-01", b:"Nepal-Tibet savaşı başladı", tur:"savas", onem:4, dunya:3, kapsam:"dis",
   etiket:["askeri","ticaret","konu-askeri","konu-ekonomi"], yer_id:"Şigatse",
   d:"[Nepal — Gorkha] Sikke ayarı ve tuz-ticaret imtiyazları yüzünden çıkan anlaşmazlık savaşa dönüştü; Gorkha kuvvetleri Tibet'in güney vadilerine girdi ve 1791'de Taşilhunpo Manastırı'nı yağmaladı. Himalaya'nın iki yakası arasındaki ticaret dengesi bir daha eskisi gibi olmadı.",
-  kaynak:"bulunamadı — dayanak: L. Petech, Nepal-Tibet ilişkileri; Cambridge History of India" },
+  kaynak:"bulunamadı — dayanak: L. Petech, Nepal-Tibet ilişkileri; Cambridge History of India", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Mac okuyucu 16.12 (B-KAYNAK-1202-2b): 'Bahadur Shah initiated a significant incursion into Tibet in 1788'; Kyirong antlaşması 1789. Yalnız yıl teyitli; gün teyitsiz." },
 
 { kimlik:"m-014204", taraflar:["nepal"], t:"1792-10-02", b:"Betravati Antlaşması: Çin ordusu Nepal'i barışa zorladı", tur:"antlasma", onem:5, dunya:4, kapsam:"dis",
   etiket:["antlasma","yenilgi","konu-askeri","konu-diplomasi"], yer_id:"Katmandu",
@@ -601,7 +601,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { kimlik:"m-016428", taraflar:["travankur"], t:"1891-01-01", b:"Malayâlî Muhtırası devlet görevlerinde yerli halka pay istedi", tur:"sosyal", onem:4, dunya:2, kapsam:"ic",
   etiket:["sosyal","siyaset","dilekce","konu-siyasi","konu-sosyal","konu-hukuk"], yer_id:"Trivandrum (Thiruvananthapuram)",
   d:"[Travankur] On binden fazla imzayla krala sunulan dilekçe, üst düzey memurlukların Tamil brahmanlarının elinde toplanmasına itiraz etti. Hindistan'da kitlesel imza toplayan ilk siyasî dilekçelerden biridir ve bölge siyasetinin temsil eksenini belirlemiştir.",
-  kaynak:"bulunamadı — dayanak: Robin Jeffrey, The Decline of Nayar Dominance" },
+  kaynak:"bulunamadı — dayanak: Robin Jeffrey, The Decline of Nayar Dominance", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Mac okuyucu 16.12 (B-KAYNAK-1202-2a): muhtıra Maharaja Sri Moolam Thirunal'a 11 Ocak 1891'de, 10038 imzayla sunuldu. Tek akademik tanık (çift teyit YOK); atlas 1891-01-01 gün placeholder'ı. ÖNERİ (uygulanmadı, karar KASA/Emre): tek kaynak olduğu için gün değiştirilmedi; ikinci bağımsız kaynak bulunursa 1891-01-11" },
 
 // ═══════════════════════════════════════════════════════════════════════════
 // MANİPUR — Ningthouca hânedanı
@@ -733,7 +733,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { kimlik:"m-011136", taraflar:["racput"], t:"1547-01-01", b:"Mîrâ Bâî'nin bhakti şiiri Racputana'da yayıldı", tur:"din", onem:4, dunya:2, kapsam:"ic",
   etiket:["edebiyat","din","kadin","konu-din","konu-kultur","konu-sosyal"], yer_id:"Çitor (Chittorgarh)",
   d:"[Racput — Mevâr] Mevâr sarayına gelin gelen prenses, saray hayatını bırakıp Krişna'ya adanmış şiirler söyledi. Kast ve cinsiyet sınırlarını aşan bhakti hareketinin en tanınmış sesi oldu; şiirleri bugün de Kuzey Hindistan'ın ortak repertuvarındadır. (Ölüm yılı kaynaklarda 1546-1548 arasında verilir.)",
-  kaynak:"bulunamadı — TDV'de müstakil madde bulunamadı. Dayanak: J. S. Hawley – M. Juergensmeyer, Songs of the Saints of India; Cambridge History of India, IV" },
+  kaynak:"bulunamadı — TDV'de müstakil madde bulunamadı. Dayanak: J. S. Hawley – M. Juergensmeyer, Songs of the Saints of India; Cambridge History of India, IV", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: Mac okuyucu 16.12: 1547 Mîrâ Bâî'nin ÖLÜM yılıdır ('died in Dwarka in 1547; some sources cite 1573'); öteki sayfalar 1546. Maddenin 'şiir Racputana'da yayıldı' ifadesinin 1547 ile tarihlenmesi dayanaksız; Hawley okunmadı. ÖNERİ (uygulanmadı, karar KASA/Emre): madde yıl tarihi ölüm yılına bağlıysa başlık yeniden yazılmalı (karar KASA/Emre)" },
 
 { kimlik:"m-011826", taraflar:["racput"], t:"1592-01-01", b:"Man Singh Amber Sarayı'nı inşa ettirdi", tur:"kultur", onem:4, dunya:2, kapsam:"ic",
   etiket:["mimari","saray","imar","konu-hanedan","konu-kultur","konu-imar"], yer_id:"Caypûr (Jaipur)",
@@ -743,7 +743,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { kimlik:"m-013716", taraflar:["racput"], t:"1760-01-01", b:"Kişangarh ekolünde Bani Thani üslûbu doğdu", tur:"kultur", onem:3, dunya:2, kapsam:"ic",
   etiket:["kultur","minyatur","konu-kisiler","konu-sanat","konu-kultur"], yer_id:"Ecmîr (Ajmer)",
   d:"[Racput — Kişangarh] Uzun boyun, keskin burun ve badem gözle tanınan üslûp, Racput minyatürünün en özgün dalını oluşturdu. Bâbürlü sarayının çöküşüyle başkentten dağılan ressamların taşra saraylarında bulduğu himaye, Hint resminde bir merkezsizleşme ve çeşitlenme dönemi başlattı. (Kişangarh, Ecmîr'in kuzeyindedir.)", ic_not_d:"yer_id yakın kayıtlı yerleşime bağlandı; konum açıklaması okur metninde bırakıldı",
-  kaynak:"bulunamadı — dayanak: B. N. Goswamy, Indian painting üzerine çalışmaları; Cambridge History of India, IV" },
+  kaynak:"bulunamadı — dayanak: B. N. Goswamy, Indian painting üzerine çalışmaları; Cambridge History of India, IV", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: Mac okuyucu 16.12: Kişangarh eseri 'circa 1750-1775'; Savant Singh saltanatı 1748-1757. 1760 tek yıl olarak kesin değil; kesin yıl veren akademik metin okunmadı." },
 
 { kimlik:"m-015899", taraflar:["racput"], t:"1868-01-01", b:"Racputana'da büyük kıtlık yaşandı", tur:"sosyal", onem:4, dunya:2, kapsam:"ic",
   etiket:["kitlik","salgin","demografi","konu-sosyal","konu-demografi","afet","afet-kitlik","afet-salgin"], yer_id:"Codhpûr (Jodhpur)",
@@ -772,7 +772,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { kimlik:"m-015570", taraflar:["nepal"], t:"1854-06-01", b:"Durbar Okulu açıldı: Nepal'de modern eğitimin başlangıcı", tur:"idari", onem:4, dunya:2, kapsam:"ic",
   etiket:["egitim","reform","konu-idari","konu-egitim","konu-islahat"], yer_id:"Katmandu",
   d:"[Nepal — Rana] İngiltere seyahatinden dönen Jung Bahadur, saray çevresinin çocukları için İngilizce eğitim veren bir okul kurdurdu. Eğitim uzun süre yalnız yönetici sınıfa açık kaldı; Nepal'in XX. yüzyıla çok düşük okuryazarlıkla girmesinin sebebi bu sınırlamadır.",
-  kaynak:"bulunamadı — dayanak: John Whelpton, A History of Nepal; Cambridge History of India, VI" },
+  kaynak:"bulunamadı — dayanak: John Whelpton, A History of Nepal; Cambridge History of India, VI", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: Mac okuyucu 16.12 (B-KAYNAK-1202-2a): özet 'established in 1854 AD by Janga Bahadur Rana'; metin s.5 İngiliz okulu Thapathali'de 7 Ashoj 1910 B.S. (yaklaşık Eylül 1853) açıldı, s.2 '1853 AD'. Haziran 1854 için dayanak yok; yıl 1853/1854 ayrışıyor (makale kendi içinde). ÖNERİ (uygulanmadı, karar KASA/Emre): gün/ay teyitsiz; ikinci kaynak gelene dek atlas günü yıl hassasiyetinde okunmalı" },
 
 { kimlik:"m-016388", taraflar:["nepal"], t:"1889-01-01", b:"Bîr Hastahanesi kuruldu: Nepal'in ilk modern hastahanesi", tur:"bilim", onem:4, dunya:2, kapsam:"ic",
   etiket:["tip","saglik","kurum","islahat","imar","konu-burokrasi","konu-bilim","konu-imar","konu-islahat"], yer_id:"Katmandu",

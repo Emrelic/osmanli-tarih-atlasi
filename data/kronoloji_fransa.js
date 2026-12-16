@@ -102,7 +102,7 @@ window.KRONOLOJI_FRANSA = [
 { kimlik:"m-007958", t:"1307-10-13", b:"Tapınak Şövalyeleri'nin tutuklanması", tur:"din", onem:4, dunya:3, kapsam:"ic", yer_id:"Paris",
   etiket:["din","siyaset","kriz","konu-siyasi","konu-din"],
   d:"Philippe le Bel, borçlu olduğu ve topraklarına göz koyduğu Tapınak Şövalyeleri Tarikatı'nın bütün üyelerini aynı sabah tutuklattı; işkenceyle alınan itiraflarla tarikat sapkınlıkla suçlandı. Beş yıl sonra Viyana Konsili tarikatı resmen feshetti (1312) ve son büyük üstat Jacques de Molay 1314'te yakılarak idam edildi.",
-  kaynak:"standart ders kitabı bilgisi — tarih (13 Ekim 1307, 'Cuma günü') geniş kabul görür, WebFetch ile doğrulanmadı" },
+  kaynak:"standart ders kitabı bilgisi — tarih (13 Ekim 1307, 'Cuma günü') geniş kabul görür, WebFetch ile doğrulanmadı", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-73) BULUNDU, tek kaynak, çift teyit YOK: 13 Ekim 1307; \"Arrestati con un tranello, il 13 ottobre 1307\"; EI Templari, T templari_(Enciclopedia-Italiana)/" },
 
 { kimlik:"m-008158", t:"1328-02-01", b:"Kapetiyen hanedanının doğrudan hattının sona ermesi", tur:"hanedan", onem:4, dunya:2, kapsam:"ic", yer_id:"Paris",
   etiket:["hanedan","taht","konu-hanedan"],
@@ -677,7 +677,7 @@ window.KRONOLOJI_FRANSA = [
 { kimlik:"m-014525", t:"1806-08-06", b:"Kutsal Roma-Germen İmparatorluğu'nun sona ermesi", tur:"son", onem:4, dunya:5, kapsam:"dis", yer_id:"",
   etiket:["diplomasi","siyaset","konu-siyasi","konu-diplomasi"],
   d:"Napolyon'un kurduğu Ren Konfederasyonu'nun baskısı altında II. Franz, sekiz asırlık Kutsal Roma-Germen İmparatorluğu tacından resmen feragat etti. Fransa'nın dolaylı ama belirleyici rolü, Avrupa'nın en eski siyasî kurumunu tarihe gömdü.",
-  kaynak:"standart ders kitabı bilgisi · dunya:5 — Habsburg kronolojisiyle birebir aynı", yer_id:"Viyana" },
+  kaynak:"standart ders kitabı bilgisi · dunya:5 — Habsburg kronolojisiyle birebir aynı", yer_id:"Viyana", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-74) BULUNDU, tek kaynak, çift teyit YOK: 6 Ağustos 1806; \"rinunciò (6 agosto 1806) alla corona\"; T sacro-romano-impero_(Dizionario-di-Storia)/" },
 
 { kimlik:"m-014530", t:"1806-11-21", b:"Kıta Ablukası'nın (Berlin Kararnamesi) ilanı", tur:"ekonomi", onem:4, dunya:4, kapsam:"dis", yer_id:"Berlin",
   etiket:["ekonomi","ekonomi","diplomasi","konu-diplomasi","konu-ekonomi"],
@@ -982,7 +982,7 @@ window.KRONOLOJI_FRANSA = [
 { kimlik:"m-017380", t:"1918-11-11", b:"Compiègne Ateşkesi — I. Dünya Savaşı'nın Batı Cephesi'nde sona ermesi", tur:"antlasma", onem:5, dunya:5, kapsam:"dis", yer_id:"",
   etiket:["antlasma","askeri","diplomasi","konu-askeri","konu-diplomasi"],
   d:"Almanya, Compiègne ormanında bir tren vagonunda imzalanan ateşkesle silah bırakmayı kabul etti; dört yıllık, Fransız topraklarının büyük bölümünü harabeye çeviren savaş sona erdi. TDV maddesindeki 30 Ekim 1918 Mondros Mütarekesi ile aynı haftaya denk gelen bu tarih, Osmanlı ve Almanya cephelerinin aynı anda çöktüğü küresel dönüm noktasıdır.",
-  kaynak:"standart ders kitabı bilgisi · dunya:5 — Habsburg kronolojisiyle birebir aynı (Cihan Harbi'nin sonu)", yer_kon:[49.417,2.826] },
+  kaynak:"standart ders kitabı bilgisi · dunya:5 — Habsburg kronolojisiyle birebir aynı (Cihan Harbi'nin sonu)", yer_kon:[49.417,2.826], ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Okundu: 'The present armistice was signed on the 11th day of November, 1918, at 5 o'clock a.m. (French time)'; ateşkes 6 saat sonra (11:00) yürürlükte. Atlas günü (1918-11-11) ile uyumlu. Tek okunmuş kaynak; çift teyit yok." },
 
 { kimlik:"m-017469", t:"1919-06-28", b:"Versay Antlaşması'nın imzalanması", tur:"antlasma", onem:5, dunya:5, kapsam:"dis", yer_id:"",
   etiket:["antlasma","diplomasi","toprak-kazanc","konu-askeri","konu-diplomasi"],

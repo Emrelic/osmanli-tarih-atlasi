@@ -129,7 +129,7 @@ window.OLAYLAR_EK16 = [
   yer:"Bergen, Trondheim, Oslo, Stavanger, Tromsø, Bodø, Ålesund, Hamar, Kristiansund, Molde, Alta, Vardø, Akureyri, Reykjavík",
   yer_id:"Oslo", kisiler:"III. Christian",
   d:"Danimarka Kralı III. Christian, 1536'daki taç giyme tüzüğünde (håndfæstning) Norveç'in artık ayrı bir krallık sayılmayacağını, Danimarka'nın bir eyaleti olarak yönetileceğini ve Norveç Devlet Konseyi'nin (riksråd) lağvedildiğini ilân etti; bu karar 1537'de Danimarka Kilise Nizamnâmesi'nin Norveç'e de uygulanmasıyla fiilî hâle geldi ve İskoç-Norveç piskoposu Olav Engelbriktsson'un direnişi kırıldı. Norveç pratikte kendi yasalarını ve kurumlarını bir süre daha korusa da, siyasî statüsü artık bağımsız bir krallık değil Danimarka tacına bağlı bir eyaletti — bu durum 1814'e kadar sürecektir.", ic_not_d:"⚠️ Bu olayın TDV'de karşılığı yoktur (İskandinavya, TDV'nin coğrafî kapsamı dışındadır); dayanak standart akademik kaynaktır (Britannica, 'Kalmar Union'; Danimarka Ulusal Tarih Merkezi, 'Reformation and Power, 1523-1660').",
-  kaynak:"bulunamadı", duygu:["😔","👑"] },
+  kaynak:"bulunamadı", duygu:["😔","👑"], ic_not:"16.12 MAC OKUYUCU K5 [celiski]: Mac okuyucu (K5, E-22) FARKLI GÜN/YIL, tek kaynak, çift teyit YOK: (yıl); 1536 (III. Christian'ın håndfestning'i); \"håndfestning av 1536\"; Store norske leksikon, https://snl.no/Norgesparagrafen [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir] ÖNERİ (uygulanmadı, karar KASA/Emre): atlas günü DEĞİŞTİRİLMEDİ (tek kaynak farkı → CELISKI-DEFTERI); ikinci bağımsız kaynak gelirse düzelt" },
 
 { kimlik:"m-014323", dunya:3, bolge_onem:5, puan_s:"v2", tur:"antlasma", bolge:4, t:"1797-10-17", k:"antlasma", etiket:["toprak-kazanc","toprak-kayip","konu-askeri","konu-diplomasi"],
   kapsam:"dis", onem:4, b:"Campo Formio Antlaşması — Venedik'in Avusturya ve Fransa arasında paylaşılması",
@@ -137,7 +137,7 @@ window.OLAYLAR_EK16 = [
   yer:"Split (Spalato), Zadar (Zara), Şibenik (Sebenico), Dubrovnik çevresi, Kotor (Cattaro), Korfu, Kefalonya, Zaklise (Zakynthos), Ayamavra (Lefkada), Preveze, Parga",
   yer_id:"Split (Spalato)", kisiler:"Napolyon Bonapart, Ludwig von Cobenzl",
   d:"Napolyon Bonapart ile Avusturya temsilcisi Kont Cobenzl arasında 17 Ekim 1797'de imzalanan Campo Formio Antlaşması, bin yıllık Venedik Cumhuriyeti'ni resmen ortadan kaldırdı ve topraklarını paylaştırdı: Adige nehrinin doğusu, İstria ve Dalmaçya kıyısı (Split, Zadar, Şibenik, Kotor dahil) Avusturya'ya bırakıldı, İyon Adaları (Korfu, Kefalonya, Zakynthos, Lefkada, Preveze ve Parga dahil Venedik'in Arnavutluk-Mora kıyısındaki üsleri) ise Fransa'ya geçti. Avusturya ayrıca Alçak Ülkeler'deki (bugünkü Belçika) topraklarını Fransa'ya bıraktı.", ic_not_d:"⚠️ TDV'de bu antlaşmanın müstakil maddesi yoktur; dayanak standart akademik kaynak (Encyclopaedia Britannica, 'Treaty of Campo Formio').",
-  kaynak:"bulunamadı", duygu:["⚔️","😔"] },
+  kaynak:"bulunamadı", duygu:["⚔️","😔"], ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Sayfada \"La signature du traité définitif eut lieu au château de Campoformio le 17 octobre\" cümlesi okundu; madde 6 Venedik şehir ve lagünlerini Avusturya imparatoruna veriyor. Atlas günüyle uyumlu." },
 
 { kimlik:"m-014597", onem:4, dunya:2, bolge_onem:4, puan_s:"v2", tur:"antlasma", bolge:1, t:"1809-09-17", k:"antlasma", etiket:["toprak-kayip","konu-askeri","konu-diplomasi"],
   kapsam:"dis", b:"Fredrikshamn (Hamina) Antlaşması — İsveç'in Finlandiya'yı Rusya'ya bırakışı",
@@ -185,7 +185,7 @@ window.OLAYLAR_EK16 = [
   yer:"Brüksel, Gent, Anvers (Antwerpen), Brüj (Brugge), Amsterdam, Rotterdam, Utrecht, Groningen, Leeuwarden, Maastricht, Nijmegen, Mons, Namur, Arras, Lille, Ypres, Lüksemburg, Besançon, Middelburg",
   yer_id:"Brüksel", kisiler:"II. Ferdinand (Aragon), Şarlken (V. Karl)",
   d:"Aragon Kralı II. Ferdinand'ın 23 Ocak 1516'da ölümüyle, 1506'dan beri Burgonya Dükü sıfatıyla Alçak Ülkeler'i (bugünkü Belçika-Hollanda-Lüksemburg ve kuzey Fransa'nın bir kısmı) zaten yöneten torunu Şarlken, Kastilya ve Aragon tahtlarının da mirasçısı oldu ve 14 Mart 1516'da Brüksel'de İspanya kralı ilân edildi. Böylece bu topraklar, kişisel birlik yoluyla Habsburg hânedanının Almanya/Avusturya koluna değil doğrudan İspanya tacına bağlı sayılmaya başladı — 1519'da Şarlken'in Kutsal Roma İmparatoru seçilmesiyle bu iki kimlik (İspanya kralı ve Alman-Roma imparatoru) aynı kişide birleşecek, bölgenin İspanya'ya bağlılığı ise 1556'da Şarlken'in tahttan çekilip mirasını oğlu II. Filip'e bırakmasına kadar sürecektir.", ic_not_d:"⚠️ TDV'de bu olayın müstakil maddesi yoktur; dayanak standart akademik kaynak (Encyclopaedia Britannica, 'Charles V, Holy Roman Emperor').",
-  kaynak:"bulunamadı", duygu:["👑"] },
+  kaynak:"bulunamadı", duygu:["👑"], ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-23) BULUNDU, tek kaynak, çift teyit YOK: 23 Ocak 1516 (Ferdinand'ın ölümü); \"Madrigalejo (Cáceres), 23.I.1516\"; RAH Historia Hispánica, https://historia-hispanica.rah.es/biografias/16453-fernando-ii-de-aragon-y-v-de-castilla" },
 
 
 { kimlik:"m-014213", dunya:2, bolge_onem:4, puan_s:"v2", tur:"antlasma", bolge:5, t:"1793-01-23", ic_not_takvim:"TAKVİM-1015 (Emre #10: atlas günleri Gregoryen; gün DEĞİŞMEDİ, iptal edilen 1e8b2db53'ün hedefiydi): Jülyen 1793-01-12 (II. Paylaşım; Jülyen günü ÇEVİRİYLE: Gregoryen − 11, Jülyen gün veren birincil kaynak okunamadı) = Gregoryen 1793-01-23", k:"antlasma", etiket:["toprak-kazanc","toprak-kayip","konu-askeri","konu-diplomasi"],
@@ -254,7 +254,7 @@ window.OLAYLAR_EK16 = [
   yer:"Amsterdam, Rotterdam, Utrecht, Groningen, Leeuwarden, Nijmegen, Middelburg",
   yer_id:"Amsterdam", kisiler:"II. Felipe, Oranya Prensi Sessiz Willem",
   d:"Seksen Yıl Savaşları sürerken Utrecht Birliği'ne bağlı Hollanda eyaletlerinin Genel Meclisi (Staten-Generaal), 26 Temmuz 1581'de kabul ettiği Feragat Bildirgesi'yle İspanya Kralı II. Felipe'yi 'zalim' ilan ederek ona bağlılığı reddetti; bu belge fiilen bağımsız Birleşik Eyaletler'in (Hollanda Cumhuriyeti) kuruluş beyannamesi sayılır. İspanya'nın nihai tanıması 1648 Vestfalya'yı bekleyecekti, ama fiilî kopuş bu gündür.",
-  kaynak:"bulunamadı — TDV bu olayı müstakil ele almıyor, dayanak: standart akademik kaynak (Act of Abjuration tarihyazımı)", duygu:["🎉"] },
+  kaynak:"bulunamadı — TDV bu olayı müstakil ele almıyor, dayanak: standart akademik kaynak (Act of Abjuration tarihyazımı)", duygu:["🎉"], ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-24) BULUNDU, tek kaynak, çift teyit YOK: 26 Temmuz 1581; \"op 26 juli 1581 ondertekend\"; Canon van Nederland, https://www.canonvannederland.nl/nl/kalender/07/1581-07-26" },
 
 { kimlik:"m-013222", onem:4, dunya:3, bolge_onem:4, puan_s:"v2", tur:"antlasma", bolge:3, t:"1714-03-07", k:"antlasma", etiket:["toprak-kazanc","konu-askeri","konu-diplomasi"],
   kapsam:"dis", b:"Rastatt Antlaşması — İspanyol Veraset Savaşı sona erdi, İspanyol Hollandası ve Milano Avusturya'ya geçti",
@@ -295,7 +295,7 @@ window.OLAYLAR_EK16 = [
   yer:"Smolensk",
   yer_id:"Smolensk", kisiler:"III. Zygmunt (Lehistan), Şeyn (Rus komutan)",
   d:"Kargaşalar Dönemi'nde (Smuta) Lehistan Kralı III. Zygmunt'un ordusu, Eylül 1609'dan beri kuşattığı Smolensk'in surlarına 13 Haziran 1611'de bir lağım patlatarak gedik açtı ve şehri ele geçirdi; 20 aylık direniş sona erdi. Smolensk 1654'e kadar Lehistan-Litvanya'da kaldı ve bu düşüş, yedi yıl sonra imzalanacak Deulino Mütarekesi'nin (1618) zeminini hazırladı.",
-  kaynak:"bulunamadı — TDV bu kuşatmayı müstakil ele almıyor, dayanak olarak adlandırılmış kaynak YOK; 24.11.2026: akademik kaynak denenmedi (bütçe) — «standart akademik kaynak» boş vaattir", duygu:["😔"] },
+  kaynak:"bulunamadı — TDV bu kuşatmayı müstakil ele almıyor, dayanak olarak adlandırılmış kaynak YOK; 24.11.2026: akademik kaynak denenmedi (bütçe) — «standart akademik kaynak» boş vaattir", duygu:["😔"], ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-25) KISMEN, tek kaynak, çift teyit YOK: (yıl); 1611; EI Polonia, T polonia_(Enciclopedia-Italiana)/ (aday: 3/13 Haziran 1611, BRE arama özeti; okunmadı) [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
 
 { kimlik:"m-012158", onem:3, dunya:2, bolge_onem:3, puan_s:"v2", tur:"antlasma", bolge:1, t:"1617-03-09", k:"antlasma", etiket:["toprak-kayip","konu-askeri","konu-diplomasi"],
   kapsam:"dis", b:"Stolbova Antlaşması — Rusya Baltık kıyısını (İngriya) İsveç'e kaybetti",
@@ -319,7 +319,7 @@ window.OLAYLAR_EK16 = [
   yer:"Çernigov, Novgorod-Seversk, Baturin, Sloboda bozkırı",
   yer_id:"Çernigov", odak_yer:["Çernigov","Novgorod-Seversk","Sloboda bozkırı"], kisiler:"Bohdan Hmelnitski, I. Aleksey Mihayloviç",
   d:"1648'den beri Lehistan-Litvanya'ya karşı ayaklanan Zaporojye Kazakları Hetmanı Bohdan Hmelnitski, Moskova'dan Vasili Buturlin başkanlığında gelen heyetin katıldığı 18 Ocak 1654 (Jülyen 8 Ocak) tarihli Pereyaslav Radası'nda Çar I. Aleksey Mihayloviç'e bağlılık yemini etti; bu, Ukrayna Kazak Hetmanlığı'nın Rusya himayesine girişinin başlangıcı sayılır ve Çernigov-Seversk bölgesinin fiilî denetimini Lehistan'dan Rusya'ya kaydırdı — resmî sınır ise 1667 Andrusovo Mütarekesi'yle çizilecekti.",
-  kaynak:"bulunamadı — TDV bu olayı müstakil ele almıyor, dayanak: ESBE «Переяславская рада» '8 января 1654 г.' (ic_not_takvim'den; OKUNMADI); akademik kaynak 24.11.2026 denenmedi (bütçe)", duygu:["😔"] },
+  kaynak:"bulunamadı — TDV bu olayı müstakil ele almıyor, dayanak: ESBE «Переяславская рада» '8 января 1654 г.' (ic_not_takvim'den; OKUNMADI); akademik kaynak 24.11.2026 denenmedi (bütçe)", duygu:["😔"], ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-27) BULUNDU, tek kaynak, çift teyit YOK: 8 (18) Ocak 1654; \"8 (18) января 1654 г.\"; https://www.prlib.ru/history/618958" },
 
 { kimlik:"m-012564", onem:3, dunya:1, bolge_onem:3, puan_s:"v2", bolge:2, t:"1654-10-03", k:"fetih", etiket:["toprak-kazanc","konu-askeri"],
   kapsam:"dis", b:"Smolensk'in Rusya tarafından geri alınışı",
@@ -327,7 +327,7 @@ window.OLAYLAR_EK16 = [
   yer:"Smolensk",
   yer_id:"Smolensk", kisiler:"I. Aleksey Mihayloviç",
   d:"1654'te başlayan Lehistan-Rus Savaşı sırasında Rus ordusu Temmuz'dan beri kuşattığı Smolensk'i 3 Ekim 1654'te Lehistan garnizonunun teslim olmasıyla geri aldı; 1611'de Lehistan'a kaybedilen şehir 43 yıl sonra Rusya'ya döndü. Bu, Rusya'nın Kargaşalar Dönemi kayıplarını tersine çevirme sürecinin en önemli adımlarından biriydi ve 1667 Andrusovo Mütarekesi'yle kalıcı hâle geldi.",
-  kaynak:"bulunamadı — TDV bu kuşatmayı müstakil ele almıyor, dayanak olarak adlandırılmış kaynak YOK; 24.11.2026: akademik kaynak denenmedi (bütçe) — «standart akademik kaynak» boş vaattir", duygu:["😔"] },
+  kaynak:"bulunamadı — TDV bu kuşatmayı müstakil ele almıyor, dayanak olarak adlandırılmış kaynak YOK; 24.11.2026: akademik kaynak denenmedi (bütçe) — «standart akademik kaynak» boş vaattir", duygu:["😔"], ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-28) KISMEN, tek kaynak, çift teyit YOK: (yıl); 1654; \"Solo nel 1654 l'esercito moscovita riprese Smolensk\"; EI Smolensk, T smolensk_(Enciclopedia-Italiana)/ [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
 
 { kimlik:"m-012696", onem:4, dunya:2, bolge_onem:4, puan_s:"v2", tur:"antlasma", bolge:3, t:"1667-02-09", ic_not_takvim:"TAKVİM-1015 (Emre #10: atlas günleri Gregoryen; gün DEĞİŞMEDİ, iptal edilen 1e8b2db53'ün hedefiydi): Jülyen 1667-01-30 (Andrusovo Mütarekesi; VE (Sytin) «Андрусовское перемирие» '30 янв. 1667 г.', eski takvim) = Gregoryen 1667-02-09", k:"antlasma", etiket:["toprak-kayip","konu-askeri","konu-diplomasi"],
   kapsam:"dis", b:"Andrusovo Mütarekesi — Kiev ve Sol Yaka Ukrayna Rusya'ya geçti",
@@ -343,7 +343,7 @@ window.OLAYLAR_EK16 = [
   yer:"St. Petersburg",
   yer_id:"St. Petersburg", kisiler:"I. Petro (Büyük Petro)",
   d:"Büyük Kuzey Savaşı sırasında İsveç'ten yeni geri alınan Neva deltasındaki Tavşan Adası'nda, Büyük Petro 16/27 Mayıs 1703'te Petropavlovsk Kalesi'nin (Peter-Pavel Kalesi) temelini attı; bu gün St. Petersburg şehrinin kuruluş tarihi kabul edilir. Petro, bataklık deltayı Batı'ya açılan 'pencere' olarak tasarladı ve şehir 1712'de Rusya'nın yeni başkenti oldu — bölge resmen 1721 Nystad Antlaşması'yla Rusya'ya bağlanacaktı.",
-  kaynak:"bulunamadı — TDV bu olayı müstakil ele almıyor, dayanak olarak adlandırılmış kaynak YOK; 24.11.2026: akademik kaynak denenmedi (bütçe) — «standart akademik kaynak» boş vaattir", duygu:["🎉"] },
+  kaynak:"bulunamadı — TDV bu olayı müstakil ele almıyor, dayanak olarak adlandırılmış kaynak YOK; 24.11.2026: akademik kaynak denenmedi (bütçe) — «standart akademik kaynak» boş vaattir", duygu:["🎉"], ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-29) BULUNDU, tek kaynak, çift teyit YOK: 16 (27) Mayıs 1703; \"il 16 (27) maggio 1703\"; EI Leningrado, T leningrado_(Enciclopedia-Italiana)/" },
 
 { kimlik:"m-014423", onem:3, dunya:2, bolge_onem:3, puan_s:"v2", tur:"antlasma", bolge:1, t:"1802-03-25", k:"antlasma", etiket:["toprak-kazanc","konu-askeri","konu-diplomasi"],
   kapsam:"dis", b:"Amiens Antlaşması — Menorka İspanya'ya geri verildi",
@@ -416,7 +416,7 @@ window.OLAYLAR_EK16 = [
   yer:"Bordo",
   yer_id:"Bordo", kisiler:"John Talbot (Shrewsbury Kontu)",
   d:"1451'de Fransızlara kaybedilen Bordeaux, halkının Fransız garnizonuna karşı ayaklanıp kapıları açmasıyla, yaşlı komutan John Talbot liderliğindeki İngiliz ordusuna 22-23 Ekim 1452 gecesi teslim oldu; bu, Yüz Yıl Savaşları'nda İngiltere'nin Gaskonya'daki son ve kısa ömürlü zaferiydi. Bordeaux bir yıl sonra Castillon Savaşı'nın ardından kalıcı olarak Fransa'ya dönecekti.",
-  kaynak:"bulunamadı — TDV bu olayı müstakil ele almıyor, 24.11.2026: Vale, 'The Last Years of English Gascony 1451-1453', TRHS 19 (1969) s. 119-138 (cambridge.org özet sayfası) arandı — 23 Ekim 1452 günü o sayfadan okunamadı; bulunamadı", duygu:["⚔️"] },
+  kaynak:"bulunamadı — TDV bu olayı müstakil ele almıyor, 24.11.2026: Vale, 'The Last Years of English Gascony 1451-1453', TRHS 19 (1969) s. 119-138 (cambridge.org özet sayfası) arandı — 23 Ekim 1452 günü o sayfadan okunamadı; bulunamadı", duygu:["⚔️"], ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-31) KISMEN, tek kaynak, çift teyit YOK: (yıl); 1452; \"si arrese al generale inglese Talbot, nel 1452\"; EI Bordeaux, T bordeaux_(Enciclopedia-Italiana)/ [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
 
 { kimlik:"m-009741", onem:4, dunya:3, bolge_onem:4, puan_s:"v2", bolge:1, t:"1453-10-19", k:"fetih", etiket:["toprak-kayip","konu-askeri"],
   kapsam:"dis", b:"Bordeaux'nun Fransa'ya kalıcı dönüşü — Yüz Yıl Savaşları'nın fiilî sonu",
@@ -424,7 +424,7 @@ window.OLAYLAR_EK16 = [
   yer:"Bordo",
   yer_id:"Bordo", kisiler:"VII. Charles (Fransa)",
   d:"17 Temmuz 1453'te Castillon Savaşı'nda John Talbot'ın ölümü ve ordusunun yok olmasıyla Gaskonya'daki İngiliz direnci çöktü; kuşatma altındaki Bordeaux, 19 Ekim 1453'te Fransız kuvvetlerine teslim oldu. Bu teslim, 116 yıldır süren Yüz Yıl Savaşları'nın fiilen sona erdiği an kabul edilir (resmî bir barış antlaşması hiç imzalanmadı) ve İngiltere'nin Kıta Avrupası'ndaki hâkimiyetini Calais'e kadar daralttı.",
-  kaynak:"bulunamadı — TDV bu olayı müstakil ele almıyor, 24.11.2026: Vale, 'The Last Years of English Gascony 1451-1453', TRHS 19 (1969) s. 119-138 (cambridge.org özet sayfası) arandı — yalnız dipnotta 18 Ekim 1453 emri, Camoys harcamaları 17 Temmuz-20 Ekim 1453 görüldü; 19 Ekim teslim günü doğrulanamadı (yalnız yıl teyitli; gün teyitsiz)", duygu:["😔"] },
+  kaynak:"bulunamadı — TDV bu olayı müstakil ele almıyor, 24.11.2026: Vale, 'The Last Years of English Gascony 1451-1453', TRHS 19 (1969) s. 119-138 (cambridge.org özet sayfası) arandı — yalnız dipnotta 18 Ekim 1453 emri, Camoys harcamaları 17 Temmuz-20 Ekim 1453 görüldü; 19 Ekim teslim günü doğrulanamadı (yalnız yıl teyitli; gün teyitsiz)", duygu:["😔"], ic_not:"16.12 MAC OKUYUCU K5 [celiski]: Mac okuyucu (K5, E-32) FARKLI GÜN/YIL, tek kaynak, çift teyit YOK: kuşatma 1 Ağustos - 9 Ekim 1453; 19 Ekim (Fransız girişi?) görülmedi; \"(1° agosto-9 ottobre 1453)\"; EI Bordeaux (aynı adres) ÖNERİ (uygulanmadı, karar KASA/Emre): atlas günü DEĞİŞTİRİLMEDİ (tek kaynak farkı → CELISKI-DEFTERI); ikinci bağımsız kaynak gelirse düzelt" },
 
 { kimlik:"m-013146", onem:2, dunya:1, bolge_onem:2, puan_s:"v2", bolge:1, t:"1708-09-29", k:"fetih", etiket:["toprak-kayip","konu-askeri"],
   kapsam:"dis", b:"Menorka'nın İngiltere-Hollanda kuvvetlerince ele geçirilişi",
@@ -440,7 +440,7 @@ window.OLAYLAR_EK16 = [
   yer:"Cizzah",
   yer_id:"Cizzah", kisiler:"General Dmitri Romanovski",
   d:"Rusya'nın Orta Asya'daki ilerleyişi sırasında General Çernyayev'in Şubat 1866'daki başarısız girişiminin ardından, yerine atanan General Dmitri Romanovski komutasındaki Rus kuvvetleri Ekim 1866'da yedi günlük bir kuşatma ve şiddetli bir saldırıyla Buhara Emirliği'nin Sirderya vadisindeki son büyük kalesi Cizzah'ı ele geçirdi; bu düşüş, bölgede Buhara direncini fiilen sona erdirdi ve Rus ordusunun Semerkant'a giden yolunu açtı.",
-  kaynak:"bulunamadı — TDV bu olayı müstakil ele almıyor, dayanak olarak adlandırılmış kaynak YOK; 24.11.2026: akademik kaynak denenmedi (bütçe) — «standart akademik kaynak» boş vaattir", duygu:["😔"] },
+  kaynak:"bulunamadı — TDV bu olayı müstakil ele almıyor, dayanak olarak adlandırılmış kaynak YOK; 24.11.2026: akademik kaynak denenmedi (bütçe) — «standart akademik kaynak» boş vaattir", duygu:["😔"], ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-34) KISMEN, tek kaynak, çift teyit YOK: (yıl); 1866; \"1866'da Hucend ve Cizak'ı aldılar\"; TDV, https://islamansiklopedisi.org.tr/cizak; UYARI: arama özetine göre 18 Ekim Jülyen (Gregoryen 30 Ekim); okunmadı, kontrol edilmeli [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
 
 { kimlik:"m-016246", onem:3, dunya:2, bolge_onem:3, puan_s:"v2", bolge:2, t:"1882-03-10", k:"siyaset", etiket:["toprak-kayip","konu-askeri","konu-siyasi"],
   kapsam:"dis", b:"Assab'ın İtalyan devlet mülkiyetine geçişi — İtalya'nın ilk sömürgesinin temeli",
@@ -448,7 +448,7 @@ window.OLAYLAR_EK16 = [
   yer:"Aseb",
   yer_id:"Aseb", kisiler:"Rubattino Gemicilik Şirketi",
   d:"Kızıldeniz kıyısındaki Assab limanı 1869'da özel bir İtalyan gemicilik şirketi (Rubattino) tarafından yerel Afar liderlerinden satın alınmıştı; İngiltere'nin onayıyla İtalyan hükûmeti 10 Mart 1882'de limanın doğrudan devlet mülkiyetini üstlendi ve Temmuz'da çıkardığı yasayla Assab'ı resmen İtalya'nın ilk sömürgesi ilan etti. Bu, İtalya'nın sonradan Eritre Kolonisi'ne (1890) dönüşecek Kızıldeniz kıyısı yayılmasının başlangıç noktasıydı.",
-  kaynak:"bulunamadı — TDV bu olayı müstakil ele almıyor, 24.11.2026: arama yapıldı, hakemli kaynak bulunamadı; ikincil özetler 10 Mart 1882'yi devlet devri olarak veriyor (Columbia Univ. Zampaglione tezi ipucu, okunmadı)", duygu:["😔"] },
+  kaynak:"bulunamadı — TDV bu olayı müstakil ele almıyor, 24.11.2026: arama yapıldı, hakemli kaynak bulunamadı; ikincil özetler 10 Mart 1882'yi devlet devri olarak veriyor (Columbia Univ. Zampaglione tezi ipucu, okunmadı)", duygu:["😔"], ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-35) KISMEN, tek kaynak, çift teyit YOK: Mart 1882 (10'u görülmedi); \"nel marzo del 1882\"; DBI Raffaele Rubattino, T raffaele-rubattino_(Dizionario-Biografico)/ [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
 
 { kimlik:"m-017168", dunya:1, bolge_onem:2, puan_s:"v2", tur:"antlasma", bolge:4, t:"1916-11-03", k:"antlasma", etiket:["toprak-kayip","konu-askeri","konu-diplomasi"],
   kapsam:"dis", onem:4, b:"İngiliz-Katar Antlaşması — Katar İngiliz himayesine girdi",
@@ -577,7 +577,7 @@ window.OLAYLAR_EK16 = [
   kaynak:"Yad Vashem Untold Stories; Battle of Bryansk (1941) — arama özeti [özet]" },
 { kimlik:"m-018199", onem:2, dunya:1, bolge_onem:2, puan_s:"v2", bolge:1, t:"1941-08-17", k:"diger", kapsam:"dis", etiket:["isgal","konu-askeri","toprak-kazanc"], b:"Narva Alman-Eston kuvvetlerince alındı", gun:"17 Ağustos 1941", yer:"Narva", yer_id:"Narva",
   d:"Yaz Savaşı'nda Eston gönüllüleri ve Wehrmacht Narva'yı aldı; şehir Ostland'a dahil edildi, 26 Temmuz 1944'e dek Alman idaresinde kaldı.",
-  kaynak:"«Summer War» (Vikipedi) — arama özeti [özet]; gün teyit bekler" },
+  kaynak:"«Summer War» (Vikipedi) — arama özeti [özet]; gün teyit bekler", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-36) BULUNDU, tek kaynak, çift teyit YOK: 17 Ağustos 1941; \"hõivas Narva 17. VIII 1941\"; Eesti Entsüklopeedia, http://entsyklopeedia.ee/artikkel/narva3" },
 { kimlik:"m-018203", onem:3, dunya:2, bolge_onem:3, puan_s:"v2", bolge:1, t:"1941-08-28", k:"diger", kapsam:"dis", etiket:["isgal","konu-askeri","toprak-kazanc"], b:"Tallinn Alman 18. Ordusu'nca alındı", gun:"28 Ağustos 1941", yer:"Tallinn", yer_id:"Tallinn",
   d:"Sovyet Baltık Filosu'nun Kronştadt'a kanlı tahliyesiyle Tallinn düştü; Estonya Ostland içinde Generalbezirk Estland oldu (5 Aralık 1941'de sivil idare).",
   kaynak:"«Summer War» (Vikipedi); esm.ee «In the footsteps of the Second World War from Vaivara to Viimsi» — arama özeti [özet]" },
