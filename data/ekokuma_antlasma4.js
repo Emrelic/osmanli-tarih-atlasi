@@ -1089,7 +1089,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1921-03-16|Moskova Antlaşması"],
   kaynak:"TDV: milli-mucadele (Bekir Sâmi Bey'in sözleşmeleri, 16 Mart 1921 dostluk antlaşması ve hükümleri, Kars'a devredilen sorunlar, 23 Mart Yunan taarruzu) · TDV: elviye-i-selase (Moskova ve Kars'la tanınan sınır, Artvin, Sürmeli, Batum-Acara-Çürüksu) · TDV: kars",
-  ic_not:"Sınır maddesi TDV elviye-i-selase'de Moskova ile Kars'a BİRLİKTE atfediliyor; hangi yerin hangi metinde düzenlendiği bu turda ayrılmadı." },
+  ic_not:"Sınır maddesi TDV elviye-i-selase'de Moskova ile Kars'a BİRLİKTE atfediliyor; hangi yerin hangi metinde düzenlendiği bu turda ayrılmadı. ÇİFT TEYİT (UMIT 16.12.2026, 16 Mart 1921 Moskova Antlaşması imzası; Batum Sovyet Gürcistanı’na bırakıldı; sorunların Ekim 1921 Kars Antlaşması’yla tasdiki): TDV milli-mucadele + elviye-i-selase + kars + Sarı, Elviye-i Selâse (TÜBA, DOI 10.53478/TUBA.978-625-8352-71-9.ch04). Kars Antlaşması’nın 13 Ekim 1921 günü ve Kars ile Ardahan’ın hukuki durumu bu kaynakta gün düzeyinde okunmadı; gün düzeyi teyit edilmedi." },
 
 // ── 1921 KARS ANTLAŞMASI ───────────────────────────────────────────────────
 { id:"antlasma4-kars-1921", tur:"sebep-sonuc",

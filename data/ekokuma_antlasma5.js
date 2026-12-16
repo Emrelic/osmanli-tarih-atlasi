@@ -209,6 +209,6 @@ window.EKOKUMA_ANTLASMA5 = [
   zincir:[],
   olay:["1919-06-28|Versay","1919-06-28|Versailles"],
   kaynak:"The Avalon Project (Yale Law School), 'The Versailles Treaty June 28, 1919' — Kısım III (md. 42, 51, 80, 87, 102), Kısım IV (md. 119), Kısım V (md. 160, 173, 181, 198), Kısım VIII (md. 231, 233) · TDV: birinci-dunya-savasi (mütarekeler, 18 Ocak 1919 konferansı, barış antlaşmalarının günleri) · TDV: almanya (Weimar, 9 Temmuz 1919 onayı, hükümlerin özeti ve etkileri, Ruhr, Hitler)",
-  ic_not:"Britannica 'Treaty of Versailles' sayfası bot doğrulaması döndürdü, okunmadı. Md. 51 dönüşü 'mütareke tarihinden itibaren' sayıyor; atlastaki 1920-01-10 yürürlük maddeleriyle karşılaştırma yapılmadı. Md. 160'taki 100.000 kişilik üst sınır bu turda OKUNMADI (alıntı parçası kesik)." },
+  ic_not:"Britannica 'Treaty of Versailles' sayfası bot doğrulaması döndürdü, okunmadı. Md. 51 dönüşü 'mütareke tarihinden itibaren' sayıyor; atlastaki 1920-01-10 yürürlük maddeleriyle karşılaştırma yapılmadı. Md. 160'taki 100.000 kişilik üst sınır bu turda OKUNMADI (alıntı parçası kesik). ÇİFT TEYİT (UMIT 16.12.2026, 28 Haziran 1919 kabulü, Alsace-Lorraine'in Fransa'ya dönüşü, Danzig'in kaybı): Avalon Project (Versay metni) + TDV almanya ve birinci-dunya-savasi + Nilüfer Şahin, Tarih Kritik 4/4 (2018), kitap değerlendirmesi. Ren askerden arındırması, ordu sınırı, md.231 ve md.160 sayıları bu kaynakta ayrıca teyit edilmedi." },
 
 ];

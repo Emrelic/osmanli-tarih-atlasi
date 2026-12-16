@@ -195,7 +195,8 @@ window.EKOKUMA_P77B = [
   not:"Hatırası hâlâ tartışmalıdır. Akademik kaynağa göre kuşatma, halef devletlerin kuruluş sancıları arasında uzun süre unutuldu; Türkiye'de 1960 sonrasında eski silah arkadaşlarının yayımladığı hatıralar onu bir Türk-müslüman kahraman olarak yeniden canlandırdı. Arap anlatısında ise aynı kuşatma halkın çektiği açlık ve zorla tahliye ile hatırlanır. Bu ayrışma 2017'de diplomatik bir krize kadar vardı: Birleşik Arap Emirlikleri dışişleri bakanının paylaştığı bir mesaj Fahreddin Paşa'yı Medine halkına zulmetmek ve mallarını çalmakla suçladı; Ankara bunun üzerine BAE büyükelçiliğinin bulunduğu sokağa Fahreddin Paşa adını verdi.",
   kesinlik:"kesin",
   olay:["1919-01-10|Medine"],
-  kaynak:"TDV: fahreddin-pasa (gövde okundu — hayatı, Medine'ye gidiş, isyanın seyri ve günleri, emanetlerin nakli, İstanbul'a cevabı, mütareke sonrası direniş, 10 ve 13 Ocak 1919 günleri, Malta ve sonrası) · Hasan Kayalı, Medina, Siege of; 1914-1918-online. International Encyclopedia of the First World War, Freie Universität Berlin (sivil nüfus ve tahliye, 3000 kişilik kuvvet, mütarekenin diplomatik bedeli, hafıza tartışması ve 2017 olayı)" },
+  kaynak:"TDV: fahreddin-pasa (gövde okundu — hayatı, Medine'ye gidiş, isyanın seyri ve günleri, emanetlerin nakli, İstanbul'a cevabı, mütareke sonrası direniş, 10 ve 13 Ocak 1919 günleri, Malta ve sonrası) · Hasan Kayalı, Medina, Siege of; 1914-1918-online. International Encyclopedia of the First World War, Freie Universität Berlin (sivil nüfus ve tahliye, 3000 kişilik kuvvet, mütarekenin diplomatik bedeli, hafıza tartışması ve 2017 olayı)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, Fahreddin Paşa’nın 10 Ocak 1919 da Medine’de teslimi (Bir Derviş karargâhı), 13 Ocak 1919 da Emir Abdullah’ın Medine’ye girişi): TDV Fahreddin Paşa + Kayalı 1914-1918-online + Sonyel, Belleten 36/143 (1972). Kartın biyografik bölümü (doğum, görevler, Malta) bu turda teyit edilmedi." },
 
 // ── Büyük Romanya ───────────────────────────────────────────────────────────
 { id:"p77b-buyuk-romanya-1918", tur:"sebep-sonuc",
@@ -331,7 +332,8 @@ window.EKOKUMA_P77B = [
     +"İlk Osmanlı Meclis-i Mebusanı da yabancı bir ordunun başkent önünde durduğu bir sırada kapanmıştı: II. Abdülhamid Doksanüç Harbi sonunda, 13 Şubat 1878'de meclisi anayasanın kendisine verdiği yetkiyle süresiz tatil etmişti. İki kapanış arasındaki fark, 1920'de meclisin kapanmadan önce bir millî program bırakmış olmasıdır.",
   kesinlik:"kesin",
   olay:["1920-04-11|Mebusan"],
-  kaynak:"TDV: meclis-i-mebusan (dördüncü seçimler, 12 Ocak 1920 açılış ve yetmiş iki mebus, Misâk-ı Millî, 16 Mart baskını ve Limni-Malta sürgünü, meclisin kendi iradesiyle ara vermesi, 11 Nisan feshi, 23 Nisan) · TDV: misak-i-milli (28 Ocak imza, 17 Şubat kabul, 18 Mart ara verme) · TDV: milli-mucadele (5 ve 8 Nisan, beyanname ve fesih) · TDV: abdulhamid-ii (13 Şubat 1878 tatili)" },
+  kaynak:"TDV: meclis-i-mebusan (dördüncü seçimler, 12 Ocak 1920 açılış ve yetmiş iki mebus, Misâk-ı Millî, 16 Mart baskını ve Limni-Malta sürgünü, meclisin kendi iradesiyle ara vermesi, 11 Nisan feshi, 23 Nisan) · TDV: misak-i-milli (28 Ocak imza, 17 Şubat kabul, 18 Mart ara verme) · TDV: milli-mucadele (5 ve 8 Nisan, beyanname ve fesih) · TDV: abdulhamid-ii (13 Şubat 1878 tatili)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, 16 Mart 1920 İstanbul’un işgali, 18 Mart 1920 meclisin ara verme kararı, 11 Nisan 1920 irade-i seniyye ile fesih, 23 Nisan 1920 Ankara’da açılış): TDV meclis-i-mebusan + misak-i-milli + milli-mucadele + Erdem, Fırat Üniv. SBD 2021 (DOI 10.18069/firatsbed.885945); ayrıca Kendirci, DEÜ SBE Dergisi 26/4 (2024) s.1791-1817. Misâk-ı Millî’nin 28 Ocak ve 17 Şubat günleri ve 12 Ocak açılış bu turda okunmadı." },
 
 // ── Misâk-ı Millî ───────────────────────────────────────────────────────────
 { id:"p77b-misak-i-milli-nedir", tur:"tartisma",

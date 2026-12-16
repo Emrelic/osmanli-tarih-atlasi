@@ -383,7 +383,8 @@ window.EKOKUMA_ANTLASMA2 = [
     "1918-09-29",
     "1918-10-30|Mondros Mütarekesi"
   ],
-  "kaynak": "TDV: mondros-mutarekesi", "ic_not_kaynak": "eski kaynak: TDV: mondros-mutarekesi (gövde okundu, HTTP 200)"
+  "kaynak": "TDV: mondros-mutarekesi", "ic_not_kaynak": "eski kaynak: TDV: mondros-mutarekesi (gövde okundu, HTTP 200)",
+  "ic_not":"ÇİFT TEYİT (UMIT 16.12.2026, Mondros imzası 30 Ekim 1918, İzzet Paşa hükümeti 14 Ekim, Townshend aracılığı, 7. madde): TDV mondros-mutarekesi + G. Jaeschke, Mondros'a Giden Yol, Belleten 28/109 (1964), s.141-152. 29 Eylül Bulgaristan çekilişi, İspanya aracılığıyla 5 ve 12 Ekim teklifleri ve 24. madde bu kaynakta teyit edilmedi."
 },
 
 // ══ PAKET-EK2 (13 Eylül 2026) · paket 0048 H-0015 — "her antlaşmaya: ① hükümler ② önem, sebep-sonuç" ══
