@@ -289,7 +289,7 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1403-09-01|Ulubat"],
   kaynak:"TDV: isa-celebi (Domaniç geçidi, paylaşım teklifi, Ulubat, sonrası) · TDV: suleyman-celebi-emir (ölümüne dair farklı rivayetler) · TDV: fetret-devri",
-  ic_not:"Madde günü 1403-09-01; TDV savaşı 1403 ilkbaharı-yazına koyar ve Clavijo'ya göre Îsâ Eylül 1403'te ölmüştür — Ulubat ondan önce olmalı. Gün düzeltmesi önerilmedi (kaynakta gün yok).",
+  ic_not:"Madde günü 1403-09-01; TDV savaşı 1403 ilkbaharı-yazına koyar ve Clavijo'ya göre Îsâ Eylül 1403'te ölmüştür — Ulubat ondan önce olmalı. Gün düzeltmesi önerilmedi (kaynakta gün yok). ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV isa-celebi + Şahin Kılıç, Musa Çelebi 1403'te Sultan Oldu mu?, Uludağ Üniv. Fen-Edebiyat Fak. Sosyal Bilimler Dergisi 13/23 (2012/2), DergiPark article-file/214272: Ulubat Savaşı 1403 ilkbaharında, 9 Mart-18 Mayıs 1403 aralığında yer alır; madde günü 1403-09-01 bu pencerenin dışındadır, gün teyitsizdir.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── 14 · 1404-1405 Emîr Süleyman Anadolu'da ─────────────────────────────
@@ -328,7 +328,7 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1406-06-18|Musa Çelebi","1410-02-13|Yanbolu","1410-05-06|Bursa","1410-06-15|Kosmidion"],
   kaynak:"TDV: musa-celebi (Eflak'a geçiş, Yanbolu, Kosmidion, 1411) · TDV: suleyman-celebi-emir (Süleyman'ın Rumeli'ye dönüşü, Mehmed'in Bursa ve Ankara'yı alışı) · TDV: mehmed-i",
-  ic_not:"1409-02-01 maddesi (Mûsâ Rumeli'ye geçti) için TDV 1406 diyor — madde sahibine bildirilmeli; kart bağlandı çünkü maddenin anlattığı olay kartın öncesi bölümündedir.",
+  ic_not:"1409-02-01 maddesi (Mûsâ Rumeli'ye geçti) için TDV 1406 diyor — madde sahibine bildirilmeli; kart bağlandı çünkü maddenin anlattığı olay kartın öncesi bölümündedir. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV musa-celebi + suleyman-celebi-emir + Nilgün Elam, Musa Çelebi'nin Rumeli'ye Geçişinde Hıristiyan Aktörlerin Rolü (1403-1410), SDÜ Sosyal Bilimler Enstitüsü Dergisi 13 (2011/1), s.6, 20, 25: Musa isyanı 1409-1410, Süleyman ile karşılaşma 1410; Yanbolu ve Kosmidion günleri bu kaynakta yoktur. Not: Elam Kastritsis'e dayanarak 1406 Eflak geçişini zayıf bulur (1406'da olsaydı Süleyman 1410'a dek beklemezdi); TDV 1406 verir.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── 16 · 1411-1412 Mûsâ'nın İstanbul kuşatması ve İnceğiz ───────────────

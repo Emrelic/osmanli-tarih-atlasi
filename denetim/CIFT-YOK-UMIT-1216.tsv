@@ -49,30 +49,11 @@ savas-pelekanon-1329	data/ekokuma_savas3.js	TEK-KAYNAK	TEK-KAYNAK		dil=Türkçe/
 savas-savra-1385	data/ekokuma_savas3.js	TEK-KAYNAK	Sırpça/Arnavutça/İngilizce akademik makale bulunamadı (Mihaljčić, Istorijski časopis; Arnavutluk Akademisi) DENENMEDİ	İngilizce/Sırpça/Arnavutça	WebSearch (Savra 1385 Balšić Karl Thopia): yalnız Vikipedi ve ayna siteler çıktı
 savas-suleyman-anadolu-yenisehir-1404	data/ekokuma_savas3.js	OKUNMADI	Mart 1404 Emir Süleyman Anadolu ve Yenişehir ovası için okunmuş makale; Vikipedi (Mart 1404 Bursa) sayılmadı	Türkçe	WebSearch: Köse ve Peker, Fetret Devrinde Osmanlı 1402-1413 (avys.omu.edu.tr PDF, bağlantı hatası 000), Ankara Savaşı ve Fetret Devri PDF (aynı hata)
 savas-timur-izmir-1402	data/ekokuma_savas3.js	OKUNMADI	OKUNMADI		dil=İngilizce; denenen=Setton, A History of the Crusades (Wisconsin sayısal, search.library.wisc.edu) iki sayfa ETIMEDOUT (ikinci kez); ayrıca Ukrayna aphn-jour
-savas-ulubat-1403	data/ekokuma_savas3.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: Mollaoğlu, Düzmece Mustafa ve Bizans, AÜ DTCF Dergisi 49/2 (2009) indirildi ama Ulubat savaşını içer
-savas-yanbolu-kosmidion-1410	data/ekokuma_savas3.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: 
-tartisma-selim-ii-kibris-sarap-efsanesi	data/ekokuma_tamamla.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: Kiss, CEU tezi 2016 yönlendirme OKUNMADI
-teknik-osmanli-spor-gelenekleri	data/ekokuma_tamamla.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: 
-ebru-sanati-ipek-yolundan-istanbula	data/ekokuma_toplum.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: 
-hanedan-evlilik-cariyelik-nikahi	data/ekokuma_toplum.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: 
-hat-sanati-sheyh-hamdullah-hafiz-osman	data/ekokuma_toplum.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: Ömer Faruk Dere, Hat sanatında Hâfız Osman Efendi ve ekolü, Marmara Üniv. tezi 2001 (hdl.handle.net/
-iznik-cinicilik-cokusu	data/ekokuma_toplum.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: 
-kahve-kahvehane-yasagi	data/ekokuma_toplum.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: 
-lonca-esnaf-teskilati	data/ekokuma_toplum.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: 
-mahalle-teskilati-sorumluluk	data/ekokuma_toplum.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: 
-mehter-yeniceriyle-birlikte-lagvi	data/ekokuma_toplum.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: 
-timar-avrupa-feodalizm-farki	data/ekokuma_toplum.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: core.ac.uk 154805128 403 OKUNMADI
-tutun-yasagi-kaldirilmasi	data/ekokuma_toplum.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: 
-kimdir-ali-pasa-mehmed-emin	data/ekokuma_vezir.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: Salt Research, Cambridge IJMES özetleri yalnız arama özeti; açılıp okunmadı
-kimdir-evliya-celebi	data/ekokuma_vezir.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: Chicago Ottoman Historians sayfası HTTP 503 OKUNMADI
-kimdir-rami-mehmed-pasa	data/ekokuma_vezir.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: 
-kimdir-sokullu-mehmed-pasa	data/ekokuma_vezir.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: 
-tartisma-bagdat-kolemenleri	data/ekokuma_vezir.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: 
-tartisma-baltaci-prut-firsat-mi-kacirdi	data/ekokuma_vezir.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: 
-tartisma-candarli-halil-pasa-idami	data/ekokuma_vezir.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: 
-tartisma-prut-asker-sayilari-ve-rus-okumasi	data/ekokuma_vezir.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: 
-tartisma-prut-kim-kazandi-okullar	data/ekokuma_vezir.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: 
-tartisma-becket-cinayeti-grim-benedict-sozleri	data/ekokuma_buyuk_devletler_a_1214.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: 
+lonca-esnaf-teskilati	data/ekokuma_toplum.js	TEK-KAYNAK	1230 Ahi Evran ve 1727 gedik düzenlemesi yılları bağımsız kaynakta bulunamadı (yalnız yüzyıl uyuşuyor, yıl düzeyi teyit yok); Bayram'ın yazar adı pdftotext çıktısında okunamadı, yazar 'Bayram' arama ö	Türkçe	Bayram 2012 (İÜ İlahiyat Dergisi 21) açılıp okundu, ayrıca Karagöz 2020 (Hacettepe İlahiyat 10/2) taranıp lonca/gedik için kullanılmadı
+mehter-yeniceriyle-birlikte-lagvi	data/ekokuma_toplum.js	CELISKI	CELISKI		Karataş 15 Haziran 1826 gününü (ocak isyanı) verir ve mehterhanenin 1826'da değil 1828'de lağvedildiğini yazar (Tanrıkorur 2003 atfıyla, ikinci elden). Kart 'me
+timar-avrupa-feodalizm-farki	data/ekokuma_toplum.js	CELISKI	CELISKI		Kayaoğlu (Belleten) Beldiceanu'nun tımarın feodal bir sistem olmadığı sonucunu aktarır (kart ile uyumlu). Açıkel-Pekdoğan: sipahi ölünce tımar mahlûl sayılır ve
+kimdir-rami-mehmed-pasa	data/ekokuma_vezir.js	CELISKI	CELISKI		Kart: 1702de Feyzullah Efendi vezir yaptı ve sadrazamlığa getirdi. Kırca: Râmi, Nişancı Ahmed ve Morali Damad Hasan paşaların sadaretlerini kapsayan dönem 24 Oc
+tartisma-candarli-halil-pasa-idami	data/ekokuma_vezir.js	TEK-KAYNAK	TEK-KAYNAK		dil=Türkçe/İngilizce; denenen=TDV Çandarlı Halil Paşa (kartın kendi kaynağı, arama özeti), 4 arama (Türkçe ve İngilizce, İnalcık/Uzunçarşılı/Belleten/OTAM adayl
 tartisma-clermont-1095-urbanus-konusmasi-alti-versiyon	data/ekokuma_buyuk_devletler_a_1214.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: 
 tartisma-rurik-varyag-cagrisi-nikolayev	data/ekokuma_buyuk_devletler_a_1214.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: Franklin & Shepard, The Emergence of Rus 750-1200 (OKUNMADI, archive.org 401)
 cin-hu-shiqing-ankara-halifelik-devri-kapandi	data/ekokuma_cin2_1214.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: 

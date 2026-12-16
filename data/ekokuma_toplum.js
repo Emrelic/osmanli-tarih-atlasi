@@ -59,7 +59,8 @@ window.EKOKUMA_TOPLUM = [
   kesinlik:"tartismali",
   zincir:[],
   olay:["1554-06-01"],
-  kaynak:"TDV: kahve" },
+  kaynak:"TDV: kahve",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV kahve + Fatma Gül Karagöz, Hacettepe Üniv. İlahiyat Fak. Dergisi 10/2 (2020), s.494-554: Peçevî'ye göre kahve ve kahvehaneler 1554-55 (H.962) tarihinde İstanbul'da görülür; Naîmâ'ya göre Ağustos 1633 yangınından sonra IV. Murad'ın fetva ve 2 Eylül 1633 tarihli ferman ile kahvehaneleri kapattığı anlatılır." },
 
 { id:"tutun-yasagi-kaldirilmasi", tur:"sebep-sonuc",
   kisa:"Amerika'dan gelen bir bitki, Osmanlı'da otuz yıl boyunca dört ayrı fermanla yasaklandı — ve bir vergiyle resmen kabul edildi.",
@@ -93,7 +94,8 @@ window.EKOKUMA_TOPLUM = [
   not:"Bu kurumun kesin kuruluş tarihi TDV'de verilmiyor — İslam/Osmanlı şehirlerinde uzun süredir yerleşik bir gelenek olarak anlatılıyor, tek bir kuruluş ânı yok. `olay:` bu yüzden yalnız dönüşüm maddesine bağlandı: 1864 Vilâyet Nizamnâmesi ile muhtarlık ve ihtiyar meclisi düzeni (kronolojide 1864 maddesi). Önceki bağ (1827-02-01) o gündeki 'Tımar sisteminin tasfiyesi' maddesine düşüyordu; mahalleyle ilgisi yoktu.",
   kesinlik:"kesin",
   olay:["1864-06-01|muhtarlık"],
-  kaynak:"TDV: mahalle" },
+  kaynak:"TDV: mahalle",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV mahalle + Onur Aydoğdu ve Aziz Tuncer, Tanzimat Sürecinin Dönüştürücü Etkisi ve Mahalle Muhtarlıklarının Kurulması (DergiPark article-file/473750): imam mahalleye yerleşenlerin müteselsil sorumluluğunda mahalleye kefil olurdu; muhtarlık 1829'da İstanbul'da kuruldu, gayrimüslim mahallelerde 1864 Vilayet Nizamnamesi'ne kadar eski yöneticiler görevde kaldı." },
 
 // ═══ H-0053 — mehter ════════════════════════════════════════════════════════
 
@@ -146,7 +148,8 @@ window.EKOKUMA_TOPLUM = [
   not:"'Çokeşlilik' — İslâm hukuku padişaha en çok dört nikâhlı eş hakkı tanır, ama pratikte hanedan üyeleri genellikle nikahsız cariye ilişkisini tercih etti; bu iki ayrı kurumun (nikâh ve cariyelik) neden karıştırılmaması gerektiği bu kartın asıl konusu.",
   kesinlik:"tartismali",
   olay:["1534-01-01|Hürrem"],
-  kaynak:"TDV: hurrem-sultan · haseki" },
+  kaynak:"TDV: hurrem-sultan · haseki",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV hurrem-sultan + haseki ile Doğan Gün, Bir Saraylı Hanım Sultan: Hürrem (Ankara Üniv. DSpace): Kanuni eski gelenekleri çiğneyerek Hürrem'le evlenmiş, onu azat edilip yasal eş yapılan ilk cariye kılmış; evliliğin tarihi belli değildir, Haziran 1534'te veya daha önce gerçekleşmiş olmalıdır; Nejat R. Üçtüm, Belleten 44/176 (1980) Hürrem'in nikâhlı olduğunu verir." },
 
 // ═══ H-0117 — harem teşkilatı ═══════════════════════════════════════════════
 
@@ -230,7 +233,8 @@ window.EKOKUMA_TOPLUM = [
   kesinlik:"kesin",
   zincir:[],
   olay:["1520-01-01|Hamdullah","1695-01-01|Hâfız Osman"],
-  kaynak:"TDV: hat" },
+  kaynak:"TDV: hat",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV hat + Hasan ADSAN (yazım pdftotext çıktısında bozuk), Hattat Yahyâ Hilmî Efendi ve Eserleri (DergiPark article-file/1713066, 2021): Şeyh Hamdullah ölümü 926/1520, Hâfız Osman ölümü 1110/1698; kartın 1695 olayı bu kaynakta yoktur." },
 
 { id:"ebru-sanati-ipek-yolundan-istanbula", tur:"sebep-sonuc",
   kisa:"Bir kâğıt boyama tekniği, Türkistan'dan İpek Yolu'yla İstanbul'a geldi — sonra Avrupa'ya 'Türk mermer kâğıdı' diye geri gitti.",
@@ -241,7 +245,8 @@ window.EKOKUMA_TOPLUM = [
   kesinlik:"tartismali",
   zincir:[],
   olay:[],
-  kaynak:"TDV: ebru" },
+  kaynak:"TDV: ebru",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV ebru + Hicabi Gülgen, Türk Ebru Tarihi'nde Ustalar ve Üslup Değişimi, Uludağ Üniv. İlahiyat Fak. Dergisi 25 (2016/1): Ebru Türkistan menşeli kabul edilir, yeri ve ustaları netlik kazanmamıştır, tarihi XV-XVI. yüzyıllara dayanır, Herat'tan Orta Asya, Hindistan ve Türkiye'ye ulaştığı anlaşılır; Babaoğlu (2025): ebru Avrupa'ya gitmeden İstanbul'da yapılıyordu (Sandys 1621; Derman 1994)." },
 
 { id:"iznik-cinicilik-cokusu", tur:"sebep-sonuc",
   kisa:"Bir gezgin 1648'de dokuz imalathane saydı — bir asır önce onlarca vardı.",
@@ -252,6 +257,7 @@ window.EKOKUMA_TOPLUM = [
   kesinlik:"tartismali",
   zincir:[],
   olay:[],
-  kaynak:"TDV: iznik" }
+  kaynak:"TDV: iznik",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV iznik + E. Emine Naza[n] Dönmez, Topkapı Sarayı Bağdat Köşkü Çinileri, Art-Sanat 15 (2021), s.203-227: Evliya Çelebi I. Ahmed (1603-1617) zamanında üç yüzden fazla atölyeden söz eder, 1648'de İznik'te yalnız dokuz atölyenin açık olduğunu söyler; Sultan Ahmed Camii inşasından sonra atölyelerin çoğu işsiz kalmış, Kütahya ikinci merkez olmuştur." }
 
 ];
