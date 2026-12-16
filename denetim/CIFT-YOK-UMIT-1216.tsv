@@ -1,8 +1,6 @@
 kart	dosya	durum	eksik	dil	denenen
-alman-buyuk-friedrich-kimdir	data/ekokuma_alman.js	TEK-KAYNAK	1740/1786 tarihleri için NDB dışı açılıp okunmuş ikinci akademik kaynak bulunamadı; Almanca ADB/Preußen akademik yayınları denenmedi	Almanca/İngilizce	ADB deutsche-biographie.de (yanlış sfz kimliği döndü, Friedrich maddesi açılmadı)
 ah-altin-ferman-ekmek-su-1356	data/ekokuma_alman_habsburg_1214.js	TEK-KAYNAK	TEK-KAYNAK		Aynı birincil belgenin iki ayrı çeviri/neşri; bağımsız yorum değil, metin teyidi | UMIT: iki kaynak ayni birincil belgenin neşri/çevirisi, bağımsız sayılmadı
-ah-friedrich-aeiou-1452	data/ekokuma_alman_habsburg_1214.js	TEK-KAYNAK	Lhotsky 1952 MIÖG 60 ve Habsburg akademik kaynağı açılıp okunmadı (DENENMEDİ); 1440 tahta çıkış ve 1452 taç için ikinci kaynak yok	Almanca	arama özeti yalnız
-isvec-vasa-gemisi-1628	data/ekokuma_isvec.js	TEK-KAYNAK	Hocker/Cederlund yayınları açık erişimde bulunamadı; İsveççe akademik dergi ve riksarkivet neşri DENENMEDİ	İsveççe/İngilizce	yok açık akademik (müze sayfası kaynak sayılmaz)
+isvec-vasa-gemisi-1628	data/ekokuma_isvec.js	TEK-KAYNAK	TEK-KAYNAK		dil=İngilizce/İsveççe; denenen=Freckelton, The 1628 Vasa Inquest in Sweden, Journal of Law and Medicine 26/2 (2018), s. 285-299 (ResearchGate 403, açık metin bu
 jap14-47-ronin-hagakure-1703	data/ekokuma_japonya_1214.js	TEK-KAYNAK	Hagakure akademik neşri (Wilson, Sources of Japanese Tradition) açık metin DENENMEDİ; Japonca ulusal akademik kaynak DENENMEDİ	Japonca/İngilizce	yok
 jap14-sakoku-cocuklar-1636	data/ekokuma_japonya_1214.js	TEK-KAYNAK	Boxer Christian Century açık tam metin DENENMEDİ; Japonca akademik kaynak DENENMEDİ	Japonca/İngilizce	yok
 jap14-shimabara-din-mi-vergi-mi-1637	data/ekokuma_japonya_1214.js	TEK-KAYNAK	açık erişimli ikinci akademik kaynak bu turda aranmadı (DENENMEDİ); J-STAGE Japonca makale DENENMEDİ	Japonca/İngilizce	Brill ön izleme 403 (önceki tur)
@@ -54,17 +52,8 @@ mehter-yeniceriyle-birlikte-lagvi	data/ekokuma_toplum.js	CELISKI	CELISKI		Karata
 timar-avrupa-feodalizm-farki	data/ekokuma_toplum.js	CELISKI	CELISKI		Kayaoğlu (Belleten) Beldiceanu'nun tımarın feodal bir sistem olmadığı sonucunu aktarır (kart ile uyumlu). Açıkel-Pekdoğan: sipahi ölünce tımar mahlûl sayılır ve
 kimdir-rami-mehmed-pasa	data/ekokuma_vezir.js	CELISKI	CELISKI		Kart: 1702de Feyzullah Efendi vezir yaptı ve sadrazamlığa getirdi. Kırca: Râmi, Nişancı Ahmed ve Morali Damad Hasan paşaların sadaretlerini kapsayan dönem 24 Oc
 tartisma-candarli-halil-pasa-idami	data/ekokuma_vezir.js	TEK-KAYNAK	TEK-KAYNAK		dil=Türkçe/İngilizce; denenen=TDV Çandarlı Halil Paşa (kartın kendi kaynağı, arama özeti), 4 arama (Türkçe ve İngilizce, İnalcık/Uzunçarşılı/Belleten/OTAM adayl
-tartisma-clermont-1095-urbanus-konusmasi-alti-versiyon	data/ekokuma_buyuk_devletler_a_1214.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: 
-tartisma-rurik-varyag-cagrisi-nikolayev	data/ekokuma_buyuk_devletler_a_1214.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: Franklin & Shepard, The Emergence of Rus 750-1200 (OKUNMADI, archive.org 401)
-cin-hu-shiqing-ankara-halifelik-devri-kapandi	data/ekokuma_cin2_1214.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: 
-cin-taiping-olu-sayisi-yirmi-milyon-mu	data/ekokuma_cin2_1214.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: 
-cin-yang-guifei-mawei-iki-anlati	data/ekokuma_cin2_1214.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: 
-cin-zheng-he-amiral-secimi-fizyonomi-rivayeti	data/ekokuma_cin2_1214.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: 
-nesne-cin-zheng-he-hazine-filosu-olculeri	data/ekokuma_cin2_1214.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: 
-cin-bogu-kagan-karisi-tang-saflari	data/ekokuma_cin_okuma2_1214.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: 
-cin-heqin-baideng-kardes-devlet	data/ekokuma_cin_okuma2_1214.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: 
-cin-kubilay-kagit-para-1260	data/ekokuma_cin_okuma2_1214.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: 
-cin-lin-an-teslimi-ve-yaishan-1279	data/ekokuma_cin_okuma2_1214.js	DENENMEDI	bu turda islenmedi (kapsam/zaman)		onceki tur: 
+cin-hu-shiqing-ankara-halifelik-devri-kapandi	data/ekokuma_cin2_1214.js	TEK-KAYNAK	TEK-KAYNAK		dil=Çince/Türkçe/İngilizce; denenen=Öztürk, Hu Hanmin'in Türkiye Gözlemleri (DergiPark 502857, Hu Shiqing adı geçmiyor) ve Türkiyat Araştırmaları Dergisi 105 At
+nesne-cin-zheng-he-hazine-filosu-olculeri	data/ekokuma_cin2_1214.js	CELISKI	CELISKI		dil=Ukraynaca/Çince; ÇELİŞKİ: Parlakyiğit, tersane kalıntısı kuru rıhtımın büyüklüğünün 146 m gemiyi olası kıldığını yazar; Dolyk-Kozlovskyi, Longjiang tersanes
 cin-mongke-olumu-song-yirmi-yil-gecikti	data/ekokuma_cin_okuma2_1214.js	TEK-KAYNAK	TEK-KAYNAK		BULUNAMADI (açık tam metin yok): Rossabi/Cambridge History of China archive.org'da yalnız ödünç (kısıtlı), okunmadı; DergiPark doğrudan indirme 429 verdi.
 cin-song-kagit-paralari-elli-gun	data/ekokuma_cin_okuma2_1214.js	TEK-KAYNAK	TEK-KAYNAK		BULUNAMADI (açık tam metin yok): Rossabi/Cambridge History of China archive.org'da yalnız ödünç (kısıtlı), okunmadı; DergiPark doğrudan indirme 429 verdi.
 cin-tang-uygur-757-luoyang-yagma-anlasmasi	data/ekokuma_cin_okuma2_1214.js	TEK-KAYNAK	TEK-KAYNAK		BULUNAMADI (açık tam metin yok): Rossabi/Cambridge History of China archive.org'da yalnız ödünç (kısıtlı), okunmadı; DergiPark doğrudan indirme 429 verdi.
