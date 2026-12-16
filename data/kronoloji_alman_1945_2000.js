@@ -61,13 +61,13 @@ window.KRONOLOJI_ALMAN_1945_2000 = [
 
 { kimlik:"m-034518", odak_yer:["Bonn"], t:"1949-05-08", devlet:"almanya-muttefik-isgali", b:"Parlamentarischer Rat Temel Yasa'yı 53'e 12 oyla kabul etti", tur:"anayasa", onem:4, dunya:3, kapsam:"ic", yer_id:"",
   etiket:["siyaset","anayasa","konu-siyasi","konu-hukuk"],
-  d:"Parlamentarischer Rat, üçüncü okumada Temel Yasa'yı 53 oya karşı 12 oyla kabul etti. Üç Batılı askerî vali 12 Mayıs'ta onayladı, 11 eyalet parlamentosundan 10'u uygun buldu; metin 23 Mayıs 1949'da ilan edildi ve 24 Mayıs'ta yürürlüğe girdi (atlas künyesi BRD'nin f günü olarak 23 Mayıs'ı kullanır).",
+  d:"Parlamentarischer Rat, üçüncü okumada Temel Yasa'yı 53 oya karşı 12 oyla kabul etti. Üç Batılı askerî vali 12 Mayıs'ta onayladı, 11 eyalet parlamentosundan 10'u uygun buldu; metin 23 Mayıs 1949'da ilan edildi ve 24 Mayıs'ta yürürlüğe girdi.",
   kaynak:"AÇILDI/OKUNDU: bpb «Grundgesetz und Parlamentarischer Rat — Kurzüberblick» (bpb.de/geschichte/deutsche-geschichte/grundgesetz-und-parlamentarischer-rat/38975/kurzueberblick) — «8. Mai 1949 … mit 53 gegen 12 Stimmen»; 12 Mayıs vali onayı; 23 Mayıs 'verkündet'; 24 Mayıs yürürlük",
   ic_not:"Kaynak 23 Mayıs'ı 'verkündet' (ilan), 24 Mayıs'ı yürürlük günü verir; devletler.js künyesi BRD f=1949-05-23. İki gün farkı çelişki değil, ilan/yürürlük ayrımıdır; künye kararı bu maddede değiştirilmedi." },
 
 { kimlik:"m-034520", odak_yer:["Bonn"], t:"1949-08-14", devlet:"almanya-federal-cumhuriyeti-bati", b:"İlk Federal Meclis (Bundestag) seçimi", tur:"siyaset", onem:4, dunya:3, kapsam:"ic", yer_id:"",
   etiket:["siyaset","konu-siyasi"],
-  d:"Batı Almanya'nın ilk Bundestag seçimi yapıldı: CDU/CSU 139, SPD 131 sandalye aldı. Milletvekillerinin %60'ı bölge çoğunluk oyuyla, %40'ı liste nispî oyuyla belirlendi; %5 barajı getirildi. Seçimin ardından Adenauer şansölye oldu (künyede 15 Eylül 1949 maddesi var).",
+  d:"Batı Almanya'nın ilk Bundestag seçimi yapıldı: CDU/CSU 139, SPD 131 sandalye aldı. Milletvekillerinin %60'ı bölge çoğunluk oyuyla, %40'ı liste nispî oyuyla belirlendi; %5 barajı getirildi. Seçimin ardından Adenauer şansölye oldu.",
   kaynak:"AÇILDI/OKUNDU: bpb Deutschland-Chronik «14. August 1949» (bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131322/14-august-1949/) — «knapp vor der SPD (131 Mandate)»; %60 doğrudan / %40 liste; %5 baraj",
   ic_not:"CDU/CSU'nun 139 sandalyesi bpb sayfasında açıkça değil, Bundestag Kalenderblatt arama özetinde (sayfa açılmadı) yazar; bpb sayfası yalnız SPD 131'i verir." },
 
