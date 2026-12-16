@@ -161,7 +161,7 @@ window.EKOKUMA_DALGA2 = [
   kaynak:"TDV: kirim (taht kavgası, Eminek, tâbiiyet belgesi) · kefe (Yücel Öztürk; 100 gemi, Eminek görüşmeleri, Kefe sancağı)" },
 
 // ── 10 · 1519-09-01 Cezayir'in Osmanlı'ya bağlanması ───────────────────────
-{ id:"cezayir-oruc-reis-olumu-1519", tur:"sebep-sonuc",
+{ id:"cezayir-oruc-reis-olumu-1519", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: yıl düzeyi 1518 / 1519): Merriman 1944 + Otman 2018 (Bilkent tezi). Kapsam: yıl düzeyi; kartın 'Ekim 1519 arîza' günü, 2000 kişilik birlik ve eylül-başı olay tarihi ikinci kaynakta yok (teyitsiz).", tur:"sebep-sonuc",
   kisa:"Ağabeyini bir ağılda kaybeden korsan, Cezayir'i ayakta tutabilmek için şehri İstanbul'a bağladı — ve padişahtan yeni bir ad aldı.",
   sebep:{ b:"Oruç Reis'in 1518 yazında Tilimsân'ı savunduktan sonra bir İspanyol müfrezesince sıkıştırılıp öldürülmesi; kardeşi Hızır'ın İspanya karşısında yalnız kalması", t:"1518-01-01" },
   sonuc:{ b:"Cezayir halkının Ekim 1519 tarihli arîzasıyla şehrin Yavuz Sultan Selim'e bağlanması ve hutbenin padişah adına okunması", t:"1519-09-01" },
