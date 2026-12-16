@@ -41,20 +41,20 @@ Not: TDV, dördüncü ardışık JS isteğinden sonra güvenlik doğrulaması (b
 - **H-146** · BULUNDU (esham 1775) · "1775'ten itibaren Osmanlı maliyesinde bir iç borçlanma aracı olarak kullanıldı" — DergiPark 1494480 (s.2, Aydın 1998: 50'ye atıf) https://dergipark.org.tr/tr/download/article-file/1494480 ; DergiPark 4354425 (s.6): 1775'te İstanbul Tütün Gümrüğü faizleri satışa çıkarıldı https://dergipark.org.tr/tr/download/article-file/4354425 · Fark: kartın 1775'i uyumlu; Arslantaş'ın 1774'ü ayrıksı. Sanayi devrimi bağı okunmadı.
 - **H-176** · KISMEN · "10 ila 30 yıllık fasılalarla tekrarlanarak 17. yüzyılın başlarına kadar"; fetih ve yeni padişahın cülûsu tahrir sebebi — DergiPark 3173349 (s.3) https://dergipark.org.tr/tr/download/article-file/3173349 · Fark: "otuz yılda bir" sabit kural değil; 14. yy kökeni okunmadı.
 - **H-177** · BULUNDU / KISMEN · "Mühendishane ismine (böyle anılması 1781'den sonradır)"; Cezayirli Hasan Hoca Kılburun yenilgisi üzerine idam edildi (12 Kasım 1787); açılış 29 Nisan 1775, Tott nezaretinde, Kermovan idaresinde — K. Beydilli, "İstanbul'da Deniz ve Kara Mühendishanelerinin Kuruluşu ve Faaliyetleri (1775-1839)" https://istanbultarihi.ist/assets/uploads/pdf/istanbulda-deniz-ve-kara-muhendishanelerinin-kurulusu-ve-faaliyetleri-1775-1839-353.pdf · Fark: kartta "Seyyid Hasan" = Cezayirli Hasan Hoca; 1210 bölünmesi okunmadı. Beydilli kartın kaynağı olabilir, bağımsızlık sınanmalı.
-- **H-157** · KISMEN · Teslim günü: arama sonuçları 19 (29) Temmuz 1696 veriyor, fakat tam metin okunamadı (Prlib güvenlik denetimi geçilmedi) · Fark: teyit sayılmaz; 6 Ağustos'un kaynağı ayrıca sınanmalı. Nehir/yaya yürüyüşü okunmadı.
+- **H-157** · KISMEN · "Azak Kalesi’ni karadan ve denizden 31.000 asker ve 170 topla muhasara ederek teslim aldı (6 Ağustos 1696)" · TDV https://islamansiklopedisi.org.tr/azak · Fark: teslim günü Stoyanov 18 Temmuz ve Ukrayna ans. 19 Temmuz ile çelişiyor (6 Ağustos için takvim açıklaması yok); Don yürüyüş biçimi TDV'de yok. · TDV ikinci tur 16.12 (kartın kendi kaynağı; bağımsız ikinci tanık değil).
 - **H-160** · KISMEN · Buganda "was founded in the late 14th century" — Britannica "Buganda" https://www.britannica.com/place/Buganda · Fark: TDV'nin 13. yy başı ile uyuşmaz; Fegley 14. yy ile uyumlu. Kintu/Kimera adı süzülen cümlede yok; ansiklopedi, birincil araştırma değil.
 - **H-188** · KISMEN · Selâhaddin doğ. 1137/38 Tikrit, öl. 4 Mart 1193 Dımaşk, sultan 1169-1193 — Britannica "Saladin" https://www.britannica.com/biography/Saladin · Fark: kartın diğer iddiaları karşılaştırılmadı.
 - **H-128** · KISMEN · 9 Termidor (27 Temmuz 1794) oturumunda Robespierre, kardeşi, Saint-Just, Couthon, Le Bas itham edildi — W. Maturi, Enciclopedia Italiana "Termidoro, Giornata di" https://www.treccani.it/enciclopedia/giornata-di-termidoro_(Enciclopedia-Italiana)/ · Fark: Saint-Just'ün sözünü kimin kestiği süzülen metinde yok; Tallien/Billaud çelişkisi açık.
-- **H-171** · BULUNAMADI · DergiPark 603401 (s.3) yalnız 1550 Tilimsan olayını verir https://dergipark.org.tr/tr/download/article-file/603401 · Fark: 1578, 1631, 1830 cümlesi bulunmadı.
-- **H-182** · BULUNAMADI · DergiPark 112726 salyaneli eyalet tanımını verir, 1591/1609 sayımı süzülmedi https://dergipark.org.tr/tr/download/article-file/112726 · Fark: 32 eyalet (Ayn Ali) yalnız arama özetinde görüldü, sayılmaz.
-- **H-143** · BULUNAMADI · "Barkan'ın yayımladığı 1527-28 yılı bütçesi ... en erken tarihlidir" — B. Çakır, DergiPark 745220 (s.2) · Fark: yüzde 51/37/12 yine doğrulanamadı.
+- **H-171** · KISMEN · 1578 Vâdilmehâzin (Kasrülkebîr), Don Sebastian, Osmanlı desteğindeki Abdülmelik; Filâlîler 1630'lardan, Mevlây Reşîd 1664 · TDV https://islamansiklopedisi.org.tr/fas · Fark: kartın 1631 ve 1830 Tilimsan iddiaları süzülen cümlelerde yok. · TDV ikinci tur 16.12 (kartın kendi kaynağı; bağımsız ikinci tanık değil).
+- **H-182** · KISMEN · "1609 tarihli Ayn Ali Efendi’nin verdiği listede imparatorlukta otuz iki eyaletin adı zikredilmektedir"; 1591 eyalet; 1520 sancak sayıları; 1640 vezirlere · TDV https://islamansiklopedisi.org.tr/eyalet, https://islamansiklopedisi.org.tr/beylerbeyi · Fark: yok; 23 timarlı/9 sâlyâneli ayrımı süzülmedi. · TDV ikinci tur 16.12 (kartın kendi kaynağı; bağımsız ikinci tanık değil).
+- **H-143** · BULUNDU (TDV) · "malî gelirlerin % 51’i merkezî hazineye, % 37’si dirliklere ve % 12’si evkaf ve emlâke gitmekteydi" (Barkan yayını, 1527-1528) · TDV https://islamansiklopedisi.org.tr/osmanlilar · Fark: yok; 51/37/12 doğrulandı. · TDV ikinci tur 16.12 (kartın kendi kaynağı; bağımsız ikinci tanık değil).
 - **H-129** · KISMEN · Peşva 6 Aralık'ta Bassein'e indi; antlaşmayla bağımsızlığını himaye karşılığı feda etti — J. Grant Duff, History of the Mahrattas c.III (1826) https://archive.org/details/india.history.resource.110411 · Fark: eski eser; Gordon ve Maratha kaynakları okunmadı.
 - **H-131** · BULUNAMADI · Duff c.II/III metninde Raghoba'nın ölüm günü süzülemedi; Britannica "Raghunath Rao" sayfasında gün görülmedi · Fark: yok.
-- **H-184** · KISMEN / ÇELİŞKİ · H-186 ile aynı: Bahriye Nezareti 12 Mart 1867 (Düzcü) · Fark: 17 Mart (kart/TDV), 11 Mart takrir / 8 Nisan (Pamir). Vezirlik tarihleri okunmadı.
-- **H-161** · BULUNAMADI · Iranica "Ottoman-Persian Relations ii" yalnız "1049/1639" sınırlarını anar; tasdik günü yok https://www.iranicaonline.org/articles/ottoman-persian-relations-ii-afsharid-and-zand-periods/ · Fark: Kasım 1639 / Ocak 1640 çelişkisi açık.
+- **H-184** · KISMEN / ÇELİŞKİ · "1867’de Bahriye Nezâreti’nin kurulması ile bu unvan kaldırılmıştır"; 1390 Sarıca, 1551, 1565, 1567, 1587 kayıtları · TDV https://islamansiklopedisi.org.tr/kapudan-pasa · Fark: TDV maddesinde süzülen cümle yalnız yıl veriyor; kartın "17 Mart 1867 (TDV)" günü doğrulanmadı (Düzcü 12 Mart, Pamir 11 Mart takrir / 8 Nisan). · TDV ikinci tur 16.12 (kartın kendi kaynağı; bağımsız ikinci tanık değil).
+- **H-161** · ÇELİŞKİ · "1049 yılı Şâban ayı başlarında (Kasım 1639 sonu) kesin olarak tasdik edilmiş oldu (Feridun Bey, II, 217-219)"; antlaşma 17 Mayıs 1639 · TDV https://islamansiklopedisi.org.tr/kasrisirin-antlasmasi · Fark: Kılıç Ocak 1640 der; hakem yok. · TDV ikinci tur 16.12 (kartın kendi kaynağı; bağımsız ikinci tanık değil).
 - **H-162, H-163** · OKUNMADI · Ateş makalesi Cambridge'de yalnız özet sayfasına yönlendiriyor (abs); tam metin kapalı.
-- **H-166** · OKUNMADI · Britannica "dey" yalnız 1671-1830 dayılarını verir; kartın 1516 ve 1729-1731 iddiaları karşılaştırılmadı.
-- **H-119** · OKUNMADI · Nedîm'in ölümü için bağımsız metin bulunamadı. Not: Patrona başlangıcı 28 Eylül 1730 (bk. H-164); kart 25 Eylül esaslıysa ölüm anlatısı gözden geçirilmeli.
+- **H-166** · KISMEN · dört devir (1518-1587, 1587-1659, 1659-1671, 1671-1830); "1634’te Cezayir’de 20.000 civarında yeniçeri vardı"; 1729 tarihli itaat uyarısı · TDV https://islamansiklopedisi.org.tr/cezayir · Fark: kart 20.000'i "kuvvetler, 1630'larda" diye veriyor, TDV yalnız yeniçeri sayısı; 1729-1731 zor kullanma ayrıntısı süzülmedi. · TDV ikinci tur 16.12 (kartın kendi kaynağı; bağımsız ikinci tanık değil).
+- **H-119** · KISMEN · isyanı izleyen günlerde hastalıktan öldüğü ya da (Müstakimzâde) korkuyla çıktığı damdan düşerek öldüğü rivayetleri · TDV https://islamansiklopedisi.org.tr/nedim--divan-sairi · Fark: ölüm biçimi kartla uyumlu; 25 Eylül/28 Ekim günleri süzülen cümlelerde yok. · TDV ikinci tur 16.12 (kartın kendi kaynağı; bağımsız ikinci tanık değil).
 
 ## Parça 6
 
@@ -71,7 +71,7 @@ Not: Bu noktada DergiPark "429 Too Many Requests" verdi; site bırakıldı.
 - **H-158** · KISMEN (1393 ve 1459 BULUNDU) · "La conquista ottomana del 1393" (Tırnova patrikliği); Sırp despotluğu "annullarsi nel 1459" — Treccani, Enciclopedia Italiana "Bulgaria" https://www.treccani.it/enciclopedia/bulgaria_(Enciclopedia-Italiana)/ ve "Serbia" https://www.treccani.it/enciclopedia/serbia_(Enciclopedia-Italiana)/ · Fark: yok; Bosna 1463 ve iaşe cümlesi okunmadı.
 - **H-151** · BULUNAMADI · Açık makale (Acta Hispanica, Szeged) yalnız 1545 keşfini ve Porco'nun önceliğini anar https://ojs.bibl.u-szeged.hu/index.php/acthist/article/download/9871/9763/10227 · Fark: Guallpa ifadesi ve 1538 sessizliği için ikinci metin yok; Platt-Quisbert PDF'i (Dialnet) açılmadı.
 - **H-153** · BULUNAMADI · J. Nordin'in iki açık metni (Lund deposu) tüzüğün 2 Aralık 1766'da kral imzasıyla yürürlüğe girdiğini verir; hakaret yasağı ve altı nüsha cümlesi süzülmedi https://lup.lub.lu.se/search/files/239239230/Tryckfrihet_Svenska_begreppshistorier.pdf · Fark: yazar aynı, bağımsız teyit yok.
-- **H-165** · BULUNAMADI · Bağımsız metin yok: KÜRE maddesi TDV ile aynı çizgide, sayılmadı · Fark: yok.
+- **H-165** · KISMEN · ö. muhtemelen 926 (1520) veya 927; Cihannümâ altı bölüm, nüshalar 1485, 1512, 1516'ya gelir · TDV https://islamansiklopedisi.org.tr/nesri · Fark: kart 1520'yi kesin yazıyor, TDV "muhtemelen"; II. Bayezid dönemi müderrisliği de "çıkarılabilirse de" kaydıyla. · TDV ikinci tur 16.12 (kartın kendi kaynağı; bağımsız ikinci tanık değil).
 
 ## Parça 8
 
@@ -80,8 +80,8 @@ Not: Bu noktada DergiPark "429 Too Many Requests" verdi; site bırakıldı.
 - **H-192** · KISMEN · Bencao 1596'da Nanjing'de basıldı — M. Hayek, Studies in Japanese Literature and Culture 4 (2021), PDF s.103 https://www.nijl.ac.jp/wp/wp-content/uploads/2025/02/sjlc04.pdf · Fark: kartın kendi kaynağı; oğulların rolü için bağımsız metin yok.
 - **H-193** · KISMEN · Razan kitabı 1604'te "görülen kitaplar" listesine yazdı; 1607'de Nagasaki'de aldığı nüshayı Ieyasu'ya sundu; ilk Japon baskısı 1637 (Noda Yajiemon) — Hayek 2021, PDF s.109-110 (aynı URL) · Fark: yok; kartın kendi kaynağı, bağımsız teyit sayılmaz.
 - **H-190, H-191** · OKUNMADI · Tremml-Werner açık kitabı (OAPEN) bot denetimi gösterdi; geçilmedi.
-- **H-183** · OKUNMADI · Belleten PDF'inden metin süzülemedi; 1914 ve 1924 için başka açık metin bulunamadı.
-- **H-187** · OKUNMADI · Anadolu Üniversitesi tezi (Acar) PDF yerine HTML verdi; 1879/1884/1908 günleri yalnız arama özetinde, sayılmadı.
+- **H-183** · KISMEN · "Rumeli ve Anadolu kazaskerliği mahkemeleri 1914’te bir mahkeme haline getirildi"; Arap ve Acem kazaskerliği; mevâlîzâde eleştirisi · TDV https://islamansiklopedisi.org.tr/kazasker, https://islamansiklopedisi.org.tr/ilmiye · Fark: yok; 9 Nisan 1924 günü süzülmedi. · TDV ikinci tur 16.12 (kartın kendi kaynağı; bağımsız ikinci tanık değil).
+- **H-187** · KISMEN · "1879’da kapsamlı düzenlemeler" ile Harbiye Nezâreti, 1884'te ihya; 22 Temmuz 1908'de Harbiye Nezâreti · TDV https://islamansiklopedisi.org.tr/serasker · Fark: yok. · TDV ikinci tur 16.12 (kartın kendi kaynağı; bağımsız ikinci tanık değil).
 
 ## Parça 9
 
@@ -93,8 +93,8 @@ Not: Bu noktada DergiPark "429 Too Many Requests" verdi; site bırakıldı.
 - **H-125** · KISMEN · Bonaparte Beşyüzler'de hakaret fırtınasıyla karşılaşıp salondan çıktı; darbe Lucien Bonaparte, Sieyès ve Murat eliyle, grenadiyerlerle tamamlandı — Britannica "Coup of 18–19 Brumaire" https://www.britannica.com/event/Coup-of-18-19-Brumaire · Fark: hançer anlatısı bu cümlelerde yok; kart onu zaten Napolyon'un kendi anlatısı diye verir.
 - **H-124** · BULUNAMADI · Akademik metin bulunamadı; davulu kimin emrettiği popüler/ansiklopedik kopyalarda Santerre ya da Berruyer diye değişiyor, sayılmadı · Fark: Pinel'in "yaver" ifadesi teyitsiz.
 - **H-159** · KISMEN · Dubrovnik "darü'l-ahd / darü's-sulh" kategorisinde haraçgüzar statüdeydi — Bilecik Üniversitesi açık erişim tezi, özet (s.6) https://acikkaynak.bilecik.edu.tr/bitstreams/b6682cad-0055-4bff-b7b1-a0612c272e02/download · Fark: yok; 1564 hükmü ve Karlofça sözü okunmadı.
-- **H-168** · BULUNAMADI · İstanbul narh fiyatları makalesinin PDF'i yalnız tablo verdi https://istanbultarihi.ist/assets/uploads/pdf/istanbulda-temel-gida-maddelerinin-narh-fiyatlari-1524-1836-198.pdf · Fark: 1850'ler Narh Meclisi için kaynak yok.
-- **H-172** · OKUNMADI · Belleten (Beyazıt, mülâzemet) metni süzülemedi; atama/berat cümleleri yalnız arama özetinde.
+- **H-168** · ÇELİŞKİ · "1851’de ... Es‘ar Nezâreti kurulduysa da ... 1854’te İhtisap Nezâreti’ne bağlı Es‘ar Meclisi teşkil edildi" · TDV https://islamansiklopedisi.org.tr/narh · Fark: kart (kaynağı yine TDV narh) "Fiyat Dairesi" ve "Şehremaneti'ne bağlı Narh Meclisi" diyor; TDV'de bağlı olduğu yer İhtisap Nezâreti. Kart düzeltilmeli. · TDV ikinci tur 16.12 (kartın kendi kaynağı; bağımsız ikinci tanık değil).
+- **H-172** · KISMEN · "Kadıların tayini mutlaka padişah beratı ile olur"; işlemler rûznâmçeye kaydedilir; mülâzemet · TDV https://islamansiklopedisi.org.tr/kadi#2-osmanli-devletinde-kadi · Fark: atama zinciri uyumlu; kale bakımı/yetim malı (Osmanlı) süzülmedi. · TDV ikinci tur 16.12 (kartın kendi kaynağı; bağımsız ikinci tanık değil).
 
 ## Okunmayanlar (bu turda denenmedi ya da sonuç alınmadı)
 
@@ -102,19 +102,19 @@ Gerekçe: TDV bot denetimi (geçilmedi) veya açık tam metin aranmadı; hiçbir
 
 - **H-126** · OKUNMADI
 - **H-127** · OKUNMADI
-- **H-138** · OKUNMADI (TDV: bot denetimi)
-- **H-140** · OKUNMADI
-- **H-141** · OKUNMADI
-- **H-142** · OKUNMADI
-- **H-145** · OKUNMADI
-- **H-147** · OKUNMADI
+- **H-138** · KISMEN · "sekiz gözde câriyesini haseki yaptığını ... güzide eyalet ve sancakların bunlara paşmaklık olarak dağıtıldığını yazar" (Vecîhî) · TDV https://islamansiklopedisi.org.tr/ibrahim--padisah, https://islamansiklopedisi.org.tr/haseki, https://islamansiklopedisi.org.tr/varvar-ali-pasa · Fark: kart "yedi haseki" diyor, TDV Vecîhî'den "sekiz" aktarıyor (kartın yedi sayısı başka dönem kaynağına dayanıyor olabilir: kontrol edilmeli). Varvar'ın "devlet işleri kadınların elinde" gerekçesi uyumlu. · TDV ikinci tur 16.12 (kartın kendi kaynağı; bağımsız ikinci tanık değil).
+- **H-140** · KISMEN · Vecîhî: taşra vüzerâsına köşkleri samurla döşeme fermanı, içi dışı samur elbise hediyesi · TDV https://islamansiklopedisi.org.tr/ibrahim--padisah · Fark: ferman/elbise uyumlu; falcı kadın hikâyesi süzülen cümlelerde yok. · TDV ikinci tur 16.12 (kartın kendi kaynağı; bağımsız ikinci tanık değil).
+- **H-141** · KISMEN · Telli Haseki (Hümâşah) nikâhı ve düğünü; İbrâhim Paşa Sarayı için "gece yarısı hanlar, bedestenler açılarak" mallar zorla alındı · TDV https://islamansiklopedisi.org.tr/ibrahim--padisah · Fark: yok. · TDV ikinci tur 16.12 (kartın kendi kaynağı; bağımsız ikinci tanık değil).
+- **H-142** · KISMEN · "Aydınlanma devri Avrupa’sının ekonomik sistemi, ticareti ön planda tutan “merkantilizm” idi"; Aydınlanma laik karakterli, akla dayalı · TDV https://islamansiklopedisi.org.tr/avrupa · Fark: genel çerçeve uyumlu; Osmanlı'ya etki cümleleri tek tek karşılaştırılmadı. · TDV ikinci tur 16.12 (kartın kendi kaynağı; bağımsız ikinci tanık değil).
+- **H-145** · KISMEN · 60-150 dönüm; üç yıl boş bırakma; on yıl içinde geri getirme / çiftbozan resmi; serf benzetmesi mümkün değil (Barkan'a atıf) · TDV https://islamansiklopedisi.org.tr/osmanlilar · Fark: yok. · TDV ikinci tur 16.12 (kartın kendi kaynağı; bağımsız ikinci tanık değil).
+- **H-147** · KISMEN · "Dikkate aldıkları birinci ilke provizyonizm idi"; ithalât düşük gümrük dışında sınırlanmaz, teşvik edilirdi · TDV https://islamansiklopedisi.org.tr/osmanlilar, https://islamansiklopedisi.org.tr/avrupa · Fark: yok; 1580-1780 bütçe büyümemesi cümlesi süzülmedi. · TDV ikinci tur 16.12 (kartın kendi kaynağı; bağımsız ikinci tanık değil).
 - **H-149** · OKUNMADI
 - **H-154** · OKUNMADI
-- **H-167** · OKUNMADI
-- **H-169** · OKUNMADI
-- **H-170** · OKUNMADI
-- **H-173** · OKUNMADI
-- **H-174** · OKUNMADI
-- **H-175** · OKUNMADI
+- **H-167** · KISMEN · Boğdan 2000 altın (1455), 12.000 duka; Erdel 10.000'den 40.000 altına; Eflak 1716-1821 Fenerli · TDV https://islamansiklopedisi.org.tr/eflak, https://islamansiklopedisi.org.tr/bogdan, https://islamansiklopedisi.org.tr/erdel · Fark: yok (Boğdan Fenerli dönemi 1711, kart "1710'lar"); garnizon cümlesi süzülmedi. · TDV ikinci tur 16.12 (kartın kendi kaynağı; bağımsız ikinci tanık değil).
+- **H-169** · KISMEN · "Molla Fenârî’nin 828’de (1425) Bursa müftülüğüne tayin edilmesi ... başlangıcı kabul edilmiştir"; 1385-1453 Çandarlı vezirliği · TDV https://islamansiklopedisi.org.tr/seyhulislam, https://islamansiklopedisi.org.tr/vezir, https://islamansiklopedisi.org.tr/kazasker, https://islamansiklopedisi.org.tr/defterdar · Fark: yok; Fenârî hem Bursa kadısıyken müftü olmuş (TDV şeyhülislâm), "müftü mü kadı mı" ayrımı çelişki değil. · TDV ikinci tur 16.12 (kartın kendi kaynağı; bağımsız ikinci tanık değil).
+- **H-170** · KISMEN · Sahn-ı Semân 875 (1470); Süleymaniye (1550-1557) "en yüksek noktayı temsil ediyordu" · TDV https://islamansiklopedisi.org.tr/medrese · Fark: yevmiye aralığı ve 1924 cümlesi süzülmedi. · TDV ikinci tur 16.12 (kartın kendi kaynağı; bağımsız ikinci tanık değil).
+- **H-173** · KISMEN · şeyhülislâm Dîvân-ı Hümâyun üyesi değildi; yetkiler yavaş yavaş ikindi divanına geçti · TDV https://islamansiklopedisi.org.tr/divan-i-humayun · Fark: yok; II. Mahmud/nezaret ve eyalet-sancak cümleleri süzülmedi. · TDV ikinci tur 16.12 (kartın kendi kaynağı; bağımsız ikinci tanık değil).
+- **H-174** · KISMEN · Eflak 1373 Vlaicu, 1417 kabul; Boğdan 1455; Erdel 1541; Hicaz 1840'ta Bâbıâli, Haziran 1916 isyanı · TDV https://islamansiklopedisi.org.tr/eflak, https://islamansiklopedisi.org.tr/bogdan, https://islamansiklopedisi.org.tr/erdel, https://islamansiklopedisi.org.tr/hicaz · Fark: yok; Kırım bölümü okunamadı (`kirim-hanligi` arama sayfasına düştü). · TDV ikinci tur 16.12 (kartın kendi kaynağı; bağımsız ikinci tanık değil).
+- **H-175** · KISMEN · Naîmâ "ilk resmî Osmanlı vak‘anüvisi" (ö. Ağustos 1716); Cevdet Paşa 1823-1895; Neşrî ö. 926/1520 [?] · TDV https://islamansiklopedisi.org.tr/naima, https://islamansiklopedisi.org.tr/cevdet-pasa, https://islamansiklopedisi.org.tr/nesri · Fark: Naîmâ'nın 1702 ataması için TDV "1114 (1702) yılından önce" bilgisini aktarıyor; kartın 1592-1660 kapsamı süzülmedi. · TDV ikinci tur 16.12 (kartın kendi kaynağı; bağımsız ikinci tanık değil).
 - **H-190** · OKUNMADI
 - **H-191** · OKUNMADI

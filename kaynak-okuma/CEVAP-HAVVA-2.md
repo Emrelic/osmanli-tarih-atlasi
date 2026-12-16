@@ -26,7 +26,7 @@ TDV URL kalıbı: https://islamansiklopedisi.org.tr/<slug> (Mac Chrome'da açıl
 - **H-76** · KISMEN · TDV `gurcistan` yalnız 1783 yılı. Takvim hesabı: 1783'te Jülyen-Gregoryen farkı 11 gün (24.07 → 04.08), 1801'de 12 gün (12.09 → 24.09); ikinci tarihin takvimi kaynakta yazmıyor.
 - **H-86** · KISMEN · Üç Şerefeli 841-851 (1437-1447); Selimiye 976-982 (1568-1574); Fatih Camii 1766 depreminde yıkıldı, Nisan 1771'de açıldı · TDV `uc-serefeli-cami-ve-kulliyesi`, `selimiye-camii-ve-kulliyesi--edirne`, `fatih-camii-ve-kulliyesi` · Nuruosmaniye okunmadı.
 - **H-40** · KISMEN · "Aynalıkavak Tenkihnâmesi'yle (10 Mart 1779)" · TDV arama sayfasındaki madde alıntısı (tam madde okunmadı).
-- **H-42** · OKUNMADI (yalnız TDV arama alıntısı: 1775 Bukovina; sözleşme günü ikinci kaynakta okunmadı).
+- **H-42** · KISMEN · "Bukovina’yı terkeden 1775 tarihli senedin 4. maddesinde ... Avusturya’nın Bukovina’ya karşılık Hırsova’dan vazgeçmeyi kabul etmesi"; Ziştovi'de iade talebi · TDV https://islamansiklopedisi.org.tr/zistovi-antlasmasi · Fark: Hırsova ve Ziştovi talebi doğrulandı; 7 Mayıs 1775 günü okunmadı (`bukovina` slug arama sayfası). · TDV ikinci tur 16.12 (kartın kendi kaynağı; bağımsız ikinci tanık değil).
 
 - **H-82** · BULUNDU (TDV) · "2 Mart 1354'te meydana gelen şiddetli zelzele surların yıkılmasına" · TDV `gelibolu` · Gelibolu'ya yerleşme deprem sonrası (1354); CMH dipnotundaki 1353 (Kantakouzenos) Çimpe aşamasıyla karışabilir (çıkarım).
 
@@ -34,7 +34,7 @@ TDV URL kalıbı: https://islamansiklopedisi.org.tr/<slug> (Mac Chrome'da açıl
 
 - **H-36** · OKUNMADI (Belleten XLVI/181 açılmadı; TDV `bukres-antlasmasi` slug'ı arama sayfasına düştü, TDV `rusya` yalnız "(1806-1812)" savaşını anar, sebep vermez).
 - **H-39** · OKUNMADI (Atina 1913 ikinci anlatı için açılabilen akademik metin yok).
-- **H-52** · OKUNMADI (TDV `kirim-harbi`/`kirim-savasi` arama sayfası; Treccani "guerra di Crimea"da 4 Ekim cümlesi yok).
+- **H-52** · KISMEN · "4 Ekim 1853’te Osmanlı Devleti’nin, 27 ve 28 Mart 1854’te İngiltere ve Fransa’nın Rusya’ya savaş ilânı"; Eylül 1854 çıkarma · TDV https://islamansiklopedisi.org.tr/paris-antlasmasi, https://islamansiklopedisi.org.tr/abdulmecid · Fark: yok; 12 Mart 1854 ittifak metni okunmadı. · TDV ikinci tur 16.12 (kartın kendi kaynağı; bağımsız ikinci tanık değil).
 - **H-54** · KISMEN · kapitülasyon yenilemeleri 17 Aralık 1521, 2 Ekim 1540; "İlk gerçek Osmanlı kapitülasyonu, 7 Cemâziyelevvel 977 (18 Ekim 1569) tarihli olanıdır" · TDV `imtiyazat` (İnalcık'ın maddesi; kartın zinciriyle bağımlı olabilir) · 1479, 1517, 1683 sonrası ayrıca denetlenmedi.
 - **H-61** · KISMEN · "10 Temmuz 1718'de gerçekleştirilen sekizinci toplantı ile görüşmeler sona erdi"; Çuka iade; gümrük "% 5'ten % 3'e" · TDV `pasarofca-antlasmasi` · 27 Temmuz ticaret antlaşması günü okunmadı.
 - **H-62** · KISMEN · "23 Rebîülevvel 1182'de (7 Ağustos 1768) görevinden alındı" · TDV `muhsinzade-mehmed-pasa` · Azil günü TDV ile doğrulandı; savaş ilanı günü (6/8 Ekim) için yeni hakem yok.
