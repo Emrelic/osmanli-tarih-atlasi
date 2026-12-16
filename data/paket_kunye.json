@@ -170,11 +170,11 @@
     },
     {
      "yol": "data/devletler.js",
-     "sha": "6ea3dc9f454cf3fb",
-     "bayt": 6708402
+     "sha": "2d6c72ad80f59a62",
+     "bayt": 6709034
     }
    ],
-   "bayt": 5988954
+   "bayt": 5988958
   },
   {
    "paket": "data/paket_06.js",
@@ -269,8 +269,8 @@
     },
     {
      "yol": "data/kronoloji_sinir_guney_g8.js",
-     "sha": "12ff6485a5cfbf9b",
-     "bayt": 64359
+     "sha": "7d0320d143895a8b",
+     "bayt": 96283
     },
     {
      "yol": "data/kronoloji_sinir_avrupa_orta.js",
@@ -289,13 +289,13 @@
     },
     {
      "yol": "data/kronoloji_sinir_afrika.js",
-     "sha": "86f6cffb8b2a4856",
-     "bayt": 43686
+     "sha": "549e907662e1f838",
+     "bayt": 45244
     },
     {
      "yol": "data/kronoloji_sinir_asya.js",
-     "sha": "cdcc886de6589de9",
-     "bayt": 92680
+     "sha": "1119cac2b19082bd",
+     "bayt": 93157
     },
     {
      "yol": "data/kronoloji_sinir_amerika.js",
@@ -364,8 +364,8 @@
     },
     {
      "yol": "data/kronoloji_sinir_halef_1923_2000.js",
-     "sha": "2b1a4a3a1c141663",
-     "bayt": 380104
+     "sha": "f305b02db1168d0e",
+     "bayt": 406544
     },
     {
      "yol": "data/kronoloji_sinir_once1281_geriye.js",
@@ -394,8 +394,8 @@
     },
     {
      "yol": "data/kronoloji_sinir_dogu_500_1281.js",
-     "sha": "bfa36bf1f7d884b0",
-     "bayt": 848795
+     "sha": "7b49c1f6c9fe2bc0",
+     "bayt": 849505
     },
     {
      "yol": "data/kronoloji_sinir_cin_sanguo.js",
@@ -439,8 +439,8 @@
     },
     {
      "yol": "data/kronoloji_sinir_karayip_adalar.js",
-     "sha": "c0f46490fe7760f4",
-     "bayt": 11921
+     "sha": "8f82d501864a6356",
+     "bayt": 14062
     },
     {
      "yol": "data/kronoloji_sinir_adalar_dogu_asya.js",
@@ -546,8 +546,8 @@
     },
     {
      "yol": "data/kronoloji_ozbek.js",
-     "sha": "66b3a6cbeeb7a46f",
-     "bayt": 53497
+     "sha": "f69f7227d39c51d4",
+     "bayt": 66814
     },
     {
      "yol": "data/kronoloji_timurlu.js",
@@ -582,8 +582,8 @@
     },
     {
      "yol": "data/kronoloji_dogu_afrika.js",
-     "sha": "0ea3ff065765f14c",
-     "bayt": 174548
+     "sha": "d606b2757a4a028a",
+     "bayt": 227632
     },
     {
      "yol": "data/kronoloji_guney_asya.js",
@@ -672,8 +672,8 @@
     },
     {
      "yol": "data/kronoloji_orta_asya.js",
-     "sha": "9284944063968d06",
-     "bayt": 150799
+     "sha": "e861f136defda504",
+     "bayt": 196620
     },
     {
      "yol": "data/kronoloji_rodos_sovalyeleri.js",
@@ -1586,8 +1586,8 @@
     },
     {
      "yol": "data/olaylar_kamerika.js",
-     "sha": "55ad1cb68dd78be7",
-     "bayt": 18743
+     "sha": "e8130cc1974b3113",
+     "bayt": 22777
     },
     {
      "yol": "data/savaslar_ok104.js",
@@ -1830,8 +1830,8 @@
     },
     {
      "yol": "data/kronoloji_cok_kuzey_amerika.js",
-     "sha": "e31109d479fe0a94",
-     "bayt": 29394
+     "sha": "413091727bc3bc59",
+     "bayt": 30495
     },
     {
      "yol": "data/kronoloji_cok_lehistan.js",
@@ -1845,8 +1845,8 @@
     },
     {
      "yol": "data/kronoloji_cok_okyanusya.js",
-     "sha": "8e0514aaa2551d22",
-     "bayt": 53641
+     "sha": "e9bae00d97ee01ff",
+     "bayt": 54950
     },
     {
      "yol": "data/kronoloji_cok_orta_asya2.js",
@@ -1865,8 +1865,8 @@
     },
     {
      "yol": "data/kronoloji_cok_rusya.js",
-     "sha": "fe8720543c5edefc",
-     "bayt": 110318
+     "sha": "b7c715eb1d02d7fb",
+     "bayt": 113078
     },
     {
      "yol": "data/kronoloji_cok_sirbistan.js",
@@ -1905,8 +1905,8 @@
     },
     {
      "yol": "data/kronoloji_cok_guney_amerika.js",
-     "sha": "096b23e8067a91ca",
-     "bayt": 83035
+     "sha": "a9dbca90571c52f3",
+     "bayt": 87960
     },
     {
      "yol": "data/kronoloji_cok_gurcistan.js",
@@ -2285,8 +2285,8 @@
    "kaynak": [
     {
      "yol": "data/olaylar_arkeoloji_gecis.js",
-     "sha": "bf605e7c258fbdc7",
-     "bayt": 12894
+     "sha": "46672af92ac031fa",
+     "bayt": 13703
     },
     {
      "yol": "data/olaylar_arkeoloji_d2-iran-orta-asya.js",
@@ -2335,8 +2335,8 @@
     },
     {
      "yol": "data/olaylar_arkeoloji_amerika.js",
-     "sha": "75d358966967e64a",
-     "bayt": 25647
+     "sha": "2908cee566575e39",
+     "bayt": 26496
     },
     {
      "yol": "data/olaylar_arkeoloji_hint.js",
@@ -2371,8 +2371,8 @@
     },
     {
      "yol": "data/olaylar_arkeoloji_d3-amerika-pasifik.js",
-     "sha": "b2295c4d8cd940b5",
-     "bayt": 79529
+     "sha": "54491e0f93436858",
+     "bayt": 80297
     },
     {
      "yol": "data/olaylar_arkeoloji_d3-hint-cin.js",
@@ -2447,8 +2447,8 @@
     },
     {
      "yol": "data/kronoloji_cok_ms1_1000_ortadogu.js",
-     "sha": "93ca312426894b4c",
-     "bayt": 665851
+     "sha": "93c25762380609e1",
+     "bayt": 715325
     },
     {
      "yol": "data/kronoloji_cok_derin_1024_islam.js",
@@ -2457,13 +2457,13 @@
     },
     {
      "yol": "data/kronoloji_cok_once1281_iran.js",
-     "sha": "b211a5316dc86774",
-     "bayt": 123437
+     "sha": "5958f64553d4b33e",
+     "bayt": 136338
     },
     {
      "yol": "data/kronoloji_cok_once1281_dogu_asya.js",
-     "sha": "8fe86c95b5f08229",
-     "bayt": 127951
+     "sha": "822e6e1ba7f4ebb0",
+     "bayt": 128439
     },
     {
      "yol": "data/kronoloji_cok_ms1_1000_ortaavrupa_italya.js",
@@ -2477,8 +2477,8 @@
     },
     {
      "yol": "data/kronoloji_cok_once1281_hint_amerika.js",
-     "sha": "02aafb9bc3849531",
-     "bayt": 46325
+     "sha": "0879f6b27a6a224e",
+     "bayt": 46808
     },
     {
      "yol": "data/kronoloji_cok_once1281_afrika.js",
@@ -2502,8 +2502,8 @@
     },
     {
      "yol": "data/kronoloji_cok_once1281_guney_okyanusya.js",
-     "sha": "8961181c47521081",
-     "bayt": 4331
+     "sha": "7265a11fd6121816",
+     "bayt": 5590
     },
     {
      "yol": "data/kronoloji_cok_ms1_1000_iber_balkan.js",
@@ -2512,18 +2512,18 @@
     },
     {
      "yol": "data/kronoloji_cok_once1281_amerika2.js",
-     "sha": "b1f4a8694d5768f2",
-     "bayt": 15776
+     "sha": "a984df2a0f4c21b5",
+     "bayt": 16930
     },
     {
      "yol": "data/kronoloji_cok_dogu_500_1281.js",
-     "sha": "f34c25f9bfc25b1f",
-     "bayt": 1109461
+     "sha": "77504eb3b3fa0348",
+     "bayt": 1131659
     },
     {
      "yol": "data/kronoloji_cok_1923_1945.js",
-     "sha": "d3d24bc9479a0572",
-     "bayt": 531809
+     "sha": "b122cc606d371a12",
+     "bayt": 536907
     },
     {
      "yol": "data/kronoloji_cok_500_1000.js",
@@ -2542,8 +2542,8 @@
     },
     {
      "yol": "data/kronoloji_cok_ince_bati_afrika.js",
-     "sha": "1d8098f37d2cfc4c",
-     "bayt": 19772
+     "sha": "3e4dd020f48be83f",
+     "bayt": 20415
     },
     {
      "yol": "data/kronoloji_cok_safrika_denetim_1028.js",
@@ -2557,8 +2557,8 @@
     },
     {
      "yol": "data/kronoloji_cok_ince_dg_afrika.js",
-     "sha": "edd48f7fe39f81d0",
-     "bayt": 23062
+     "sha": "a647f05535ae3504",
+     "bayt": 28657
     },
     {
      "yol": "data/kronoloji_cok_ince_gd_asya.js",
@@ -2572,13 +2572,13 @@
     },
     {
      "yol": "data/kronoloji_cok_ince_kuzey_amerika.js",
-     "sha": "a0b62639136d1d92",
-     "bayt": 15596
+     "sha": "50f0855770036efc",
+     "bayt": 22050
     },
     {
      "yol": "data/kronoloji_cok_kuzey_amerika_k2.js",
-     "sha": "287d79575d3aa96d",
-     "bayt": 34577
+     "sha": "67e4de8bf09e82e7",
+     "bayt": 36029
     },
     {
      "yol": "data/kronoloji_cok_ince_misir_orta_asya.js",
@@ -2593,8 +2593,8 @@
    "kaynak": [
     {
      "yol": "data/kronoloji_cok_derin_asya_afrika_1024.js",
-     "sha": "18155952318e46cb",
-     "bayt": 45631
+     "sha": "5c9d8224c614e46b",
+     "bayt": 46700
     },
     {
      "yol": "data/kronoloji_cok_senkron_0930.js",
