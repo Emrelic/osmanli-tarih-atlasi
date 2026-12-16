@@ -60,12 +60,12 @@ T = https://www.treccani.it/enciclopedia/ · DBI = Dizionario Biografico degli I
 - E-67 (m-013304) · KISMEN (yıl) · 1720 teslim (18 Mart 1720 Dörtlü İttifak'a katılım); 2 Ağustos görülmedi · DBI ve EI Vittorio Amedeo II, T vittorio-amedeo-ii-di-savoia_(Dizionario-Biografico)/
 - E-68 (m-015443) · BULUNDU · 23 Mart 1848 (savaş kararı) · "il 23 marzo ... decideva l'entrata in guerra" · DBI Carlo Alberto, T carlo-alberto-re-di-sardegna_(Dizionario-Biografico)/
 - E-69 (m-015674) · BULUNDU · 11 Temmuz 1859 (ön barış; ateşkes 8-11 Temmuz) · "I preliminari di pace furono conclusi l'11 luglio" · T armistizio-di-villafranca_(Dizionario-di-Storia)/
-- E-70 (m-016453) · OKUNMADI
+- E-70 (m-016453) · BULUNDU · 1893 (Temmuz sonu inşaat başladı) · "at the end of July, the military engineer Captain A. Serebrennikov began construction of the Pamirsky Post" · University of Central Asia, Cultural Heritage and Humanities Unit Research Paper 2 (2019), pdf s.43, https://ucentralasia.org/media/vkdpeen4/chhu-rp2.pdf
 - E-71 (m-009546) · FARKLI GÜN (yıl) · 1437 (H. 841) · "841/1437 embassy and letter sent ... to al-Ašraf Barsbāy" · Mamlūk mahkemesine Habeş elçilikleri makalesi, https://hal-amu.archives-ouvertes.fr/hal-02116473v1 pdf s.8, 10
 - E-72 (m-009584) · FARKLI GÜN (yıl) · Çakmak'a mektup/elçilik 1443 (H. 847) ve 1453; 1441 protestosu okunan kaynakta görülmedi · "in 1443 and 1453 to al-Ẓāhir Jaqmaq" · aynı makale, pdf s.10
 - E-73 (m-007958) · BULUNDU · 13 Ekim 1307 · "Arrestati con un tranello, il 13 ottobre 1307" · EI Templari, T templari_(Enciclopedia-Italiana)/
 - E-74 (m-014525) · BULUNDU · 6 Ağustos 1806 · "rinunciò (6 agosto 1806) alla corona" · T sacro-romano-impero_(Dizionario-di-Storia)/
-- E-75 (m-010202) · OKUNMADI
+- E-75 (m-010202) · KISMEN · 1490 bir kuruluş günü/yılı olarak görülmedi; Bagrat 1463 Chikori sonrası Kartli-İmereti'de krallık sürer, ardından oğlu Aleksandr İmereti'nin başına; "yüzyılın sonlarında" birleşik krallık fiilen biter · Onur Güven, "Gürcü Kaynaklarına Göre XV. Yüzyılda Türk-Gürcü İlişkileri...", Karadeniz Araştırmaları Enstitüsü Dergisi 12/25 (2026), 141-160 (DOI 10.31765/karen.1741172), pdf s.7
 - E-76 (m-014615) · BULUNDU · E-30 ile aynı (20 Şubat 1810 Jülyen bildirisi; Gregoryen 4 Mart). Kral 28 Mart 1810'da Tiflis'e gitti · Yılmaz & Saraç 2021, s.6
 - E-77 (m-017630) · KISMEN · 16 Mart 1921 Moskova Antlaşması'nın günü; şehrin düşüş günü görülmedi (madde "düşüş" diyor) · "16 Mart 1921'de ... Moskova Antlaşması" · TDV Batum, https://islamansiklopedisi.org.tr/batum
 - E-78 (m-012897) · BULUNDU · 12 Ağustos 1687 · "1687. augusztus 12-én" · Hadtörténelmi Közlemények 2014/1, https://epa.oszk.hu/00000/00018/00030/pdf/EPA00018_hadtortenelmi_2014_1_103-132.pdf
