@@ -1245,6 +1245,7 @@ def main():
         "data/ekokuma_kart_1216_2b.js":  "EMRELIC 16 Ara 2026: ek okuma kartları (yeni önem-5); siteye BAĞLI DEĞİL — js/app.js _EKOKUMA_DOSYA_ADLARI'na eklemek Mac işi (yayin_adayi işaretleri önce gözden geçirilecek)",
         "data/ekokuma_tartisma_1216m1.js": "UMIT 16 Ara 2026: Hollanda/Danimarka tartışma kartları (hepsi yayin_adayi:false); siteye bağlama sonraki parti",
         "data/ekokuma_tartisma_1216m2.js": "UMIT 16 Ara 2026: Hollanda/Danimarka tartışma kartları (hepsi yayin_adayi:false); siteye bağlama sonraki parti",
+        "data/ekokuma_tartisma_1216k.js": "UMIT 16 Ara 2026: 7 kapalı tartışma kartı (yayin_adayi:false); siteye bağlama sonraki parti",
         "data/devletler_bk_ok106.js":    "`bk:` zamanlı başkent yaması — koordinatör işler, tarayıcıya gitmez",
         "data/gecitler.js":              "geçit verisi — motor/araç girdisi, tarayıcıya gitmez",
 
