@@ -70,7 +70,8 @@ window.EKOKUMA_TOPLUM = [
   kesinlik:"tartismali",
   zincir:[],
   olay:["1633-10-01|tütün"],
-  kaynak:"TDV: tutun" },
+  kaynak:"TDV: tutun",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV Tütün maddesi + Şenol Saylan, Tütün Kullanımına Mutedil Bir Yaklaşım, Tasavvur Tekirdağ İlahiyat Dergisi 6/2 (2020), 1399-1439 ve Fatma Gül Karagöz, Hacettepe Hukuk Fakültesi Dergisi 10/2 (2020), 494-554 (1609 ilk yasak, 1633 İstanbul yangını sonrası sıkı uygulama, 1649 Bahâî Efendi şeyhülislâmlığı ve mubah fetvası, 1688 vergilendirme)." },
 
 // ═══ H-0033 — ekonomi (Avrupa karşılaştırmalı) ═════════════════════════════
 

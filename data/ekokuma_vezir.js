@@ -48,7 +48,8 @@ window.EKOKUMA_VEZIR = [
   not:"Ölüm sebebini veya kesin gününü veren bir kayıt okunan TDV gövdesinde yoktu; 'yaklaşık 1684' ifadesi kaynağın kendi belirsizliğidir.",
   kesinlik:"kesin",
   olay:["1611-03-25"],
-  kaynak:"TDV: evliya-celebi" },
+  kaynak:"TDV: evliya-celebi",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV Evliya Çelebi maddesi + Nurettin Gemici, Evliyâ Çelebi Seyâhatnâmesi'nde Hz. Peygamber ve Medine, İÜ İlahiyat Fakültesi Dergisi 22 (2010), 245-266 (10 Muharrem 1020 = 25 Mart 1611 doğum; 1040 Muharrem aşure gecesi = 19 Ağustos 1630 rüyası; 1640 Bursa gezisi)." },
 
 // ── 2 · Evliya Çelebi'nin güvenilirliği (H-0026) ───────────────────────────
 { id:"tartisma-evliya-celebi-guvenilirlik", tur:"tartisma",
@@ -112,7 +113,8 @@ window.EKOKUMA_VEZIR = [
   not:"Suikastin arkasındaki asıl fail ve saik TDV'de dahi kesinleşmemiş, birden fazla açıklama yan yana aktarılır.",
   kesinlik:"tartismali",
   olay:["1579-10-12"],
-  kaynak:"TDV: sokullu-mehmed-pasa" },
+  kaynak:"TDV: sokullu-mehmed-pasa",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV Sokollu Mehmed Paşa maddesi + Marcin Mikołajczak, Balcanica Posnaniensia 16 (2009), 59-70, DOI 10.14746/bp.2009.16.5 (12 Ekim 1579da divandan çıkarken suikast; fail Bosnalı, muhalefet adına hareket etmiş, III. Murad'dan da şüphelenilir)." },
 
 // ── 8 · Pargalı (Makbul/Maktul) İbrahim Paşa (H-0062) ──────────────────────
 { id:"kimdir-pargali-ibrahim-pasa", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: idam 15 Mart 1536 = 22 Ramazan 942 gecesi): TDV ibrahim-pasa-makbul + B. Çelik, \"Pargalı İbrahim Paşa'nın İdamı Üzerine Yazılan Mersiyeler\", Marmara Üniv. Türkoloji Dergisi 13/1 (2026), 73-99. İdam sebepleri ikinci kaynakta okunmadı.", tur:"kimdir",
@@ -229,7 +231,8 @@ window.EKOKUMA_VEZIR = [
   not:"Ölümünden sonraki beş yıl içinde maliye iflas etti, Balkanlar ayaklandı ve saltanat değişikliği kaçınılmaz hâle geldi — bu sayfanın kendi kaydı Âli Paşa'nın ölümünü Tanzimat kadrosunun sonu olarak işaretler.",
   kesinlik:"kesin",
   olay:["1871-09-07"],
-  kaynak:"TDV: ali-pasa-mehmed-emin" },
+  kaynak:"TDV: ali-pasa-mehmed-emin",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV Ali Paşa Mehmed Emin maddesi + Mustafa Gençer, Rasim Marz'ın Avrupa'nın Unutulmuş Devlet Adamı Âli Paşa incelemesi, Tarih Kritik 3/4 (Ekim 2017), 85 vd. (7 Eylül 1871 vefat; 6 Ağustos 1852 en genç sadrazam; yedi kez hariciye nazırlığı, beş kez sadrazamlık)." },
 
 // ── 19 · Midhat Paşa (H-0068) ───────────────────────────────────────────────
 { id:"kimdir-midhat-pasa", tur:"kimdir",
@@ -423,7 +426,8 @@ window.EKOKUMA_VEZIR = [
   not:"Mısır'ın 1811 Kal'a Vak'ası'nda (Kavalalı Mehmed Ali'nin kölemen beylerini toplu katliamla tasfiyesi) ile Bağdat'ın 1831'deki sonu arasındaki fark da öğretici: Mısır'da kölemenler bir yabancı güce (Mehmed Ali) karşı direnip yok edildi, Bağdat'ta ise 'isyan eden vali' gerekçesiyle bizzat merkezî devlet tarafından tasfiye edildiler — ikisi de kölemen döneminin sonu ama farklı bir siyasi mantıkla.",
   kesinlik:"kesin",
   olay:["1704-01-01|Kölemen"],
-  kaynak:"TDV: bagdat · Britannica: \"Hasan Pasha\" (Gürcü/Çerkes kökeni, Tiflis köle pazarı — TDV bu ayrıntıyı vermiyor, akademik ansiklopediden tamamlandı)" },
+  kaynak:"TDV: bagdat · Britannica: \"Hasan Pasha\" (Gürcü/Çerkes kökeni, Tiflis köle pazarı — TDV bu ayrıntıyı vermiyor, akademik ansiklopediden tamamlandı)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV Bağdat maddesi + Murat Çelikdemir ve Avni Ömer Lütfioğlu, Gaziantep Üniversitesi Ayintab Araştırmaları Dergisi 7/2 (2024) (Kölemen Hasan Paşa - oğlu Ahmed Paşa 1724-1747 - damadı Süleyman Paşa hanedan zinciri; Süleyman Paşa 1750 dolayı valilik)." },
 
 // ============================================================================
 // DALGA-0056 EKİ (16 Eylül 2026 gece, ACİL — 0055'ten önce sevk edildi) —
@@ -444,7 +448,8 @@ window.EKOKUMA_VEZIR = [
   not:"Bu kart bir hüküm vermez: iki görüş de kaynaklı olarak yan yana konmuştur. Osmanlı'nın bu barıştan net bir kazanç sağlayıp sağlayamadığı sorusu ayrı bir kartta (`tartisma-prut-net-kazanc-neden-saglanamadi`) ele alınmıştır.",
   kesinlik:"tartismali",
   olay:["1711-07-21|Prut Antlaşması — Azak"],
-  kaynak:"Merve Karaçay Türkal, \"Baltacı Mehmed Paşa'nın Azil Süreci ve Valide Gülnuş Sultan'a Gönderdiği Mektuplar\", Selçuk Üniversitesi Selçuklu Araştırmaları Dergisi (hakemli dergi, dergipark.org.tr/tr/pub/usad) · TDV: baltaci-mehmed-pasa" },
+  kaynak:"Merve Karaçay Türkal, \"Baltacı Mehmed Paşa'nın Azil Süreci ve Valide Gülnuş Sultan'a Gönderdiği Mektuplar\", Selçuk Üniversitesi Selçuklu Araştırmaları Dergisi (hakemli dergi, dergipark.org.tr/tr/pub/usad) · TDV: baltaci-mehmed-pasa",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Türkal, Selçuklu Araştırmaları Dergisi + TDV Baltacı Mehmed Paşa maddesi + Dilek Seniha Cenez Ülker, Karadeniz İncelemeleri Dergisi 19/38 (2025), 127-148 (1711 Prut Antlaşması, Azak'ın Osmanlı'ya iadesi, Petro'nun hükümleri uygulamaması)." },
 
 // ── 33 · Prut'ta Osmanlı neden net bir kazanç sağlayamadı? (H-0002, 2c) ────
 { id:"tartisma-prut-net-kazanc-neden-saglanamadi", tur:"tartisma",
@@ -465,7 +470,8 @@ window.EKOKUMA_VEZIR = [
   not:"Asker sayıları bilerek yazılmadı: TDV yalnız İsakça'dan geçen 40.000'lik Osmanlı öncüsünü verir (Râşid'e dayanarak), iki ordunun toplamını vermez. Kaynağı Vikipedi olan 38.000/120.000-250.000 gibi aralıklar dayanak sayılmadı. Belleten makalesi ve Danubius makalesi için yalnız özet okundu; tam metin okunmadan bu iki görüşün ayrıntısı yazılmadı. Sayılar ve Rus tarihyazımı için `tartisma-prut-asker-sayilari-ve-rus-okumasi` kartına bakınız; Göynüklü Ahmed'in tenkitli metni (2022) henüz okunmadı.",
   kesinlik:"tartismali",
   olay:["1711-07-21|Prut Antlaşması — Azak"],
-  kaynak:"TDV: prut-antlasmasi (WebFetch özetiyle okundu; sayfa gövdesi tam okunmadı) · Şevket Rado, \"Hazine-i Bîrun Kâtibi Ahmet bin Mahmud Efendi'nin Tuttuğu Prut Seferine Ait Defterden Koparılan Sahifelerde Neler Vardı?\", Belleten 50/198 (1986), 807-824 (belleten.gov.tr/ozet/1923/tur — yalnız özet) · Marian Stroia, \"Campania de la Prut din 1711 și cantacuzinii români\", Danubius XVIII (2001), 11-20 (yalnız özet)" },
+  kaynak:"TDV: prut-antlasmasi (WebFetch özetiyle okundu; sayfa gövdesi tam okunmadı) · Şevket Rado, \"Hazine-i Bîrun Kâtibi Ahmet bin Mahmud Efendi'nin Tuttuğu Prut Seferine Ait Defterden Koparılan Sahifelerde Neler Vardı?\", Belleten 50/198 (1986), 807-824 (belleten.gov.tr/ozet/1923/tur — yalnız özet) · Marian Stroia, \"Campania de la Prut din 1711 și cantacuzinii români\", Danubius XVIII (2001), 11-20 (yalnız özet)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV Prut Antlaşması + Belleten Rado 1986 + Merve Karaçay Türkal, Selçuk Üniversitesi USAD 15 (2021), 161-194 ve Dilek Seniha Cenez Ülker, Karadeniz İncelemeleri Dergisi 19/38 (2025), 127-148 (1711, Azak'ın iadesi, Petro'nun barış istemesi)." },
 
 { id:"tartisma-prut-asker-sayilari-ve-rus-okumasi", tur:"tartisma",
   ad:"Prut'ta kaç kişi vardı? Sayılar, kayıplar ve Rus tarihyazımının kendi içindeki kavgası",
@@ -475,7 +481,8 @@ window.EKOKUMA_VEZIR = [
   not:"Takvim notu: Volkov tarihleri eski takvimle verir (Stănileşti'ye varış 7 Temmuz, ordugâhın kuşatılışı 9 Temmuz, barış '12 (23) Temmuz'). Gregoryen karşılıkları +11 gündür (18, 20, 23 Temmuz). TDV kuşatmayı 19, imzayı 21, teatiyi 23 Temmuz yazdığından Volkov'un 'imza' günü TDV'nin teati gününe denk gelir; kuşatma günü de bir gün farklıdır. Fark çözülmedi, savaş kartındaki tartışma kutusundaki gün farklarıyla birlikte okunmalıdır. Volkov makalesi metin olarak okundu; Rado makalesi Belleten tam metin sayfasından özetle okundu (yazarın sayfa numarası vermediği yerler belirtilmedi); Artamonov, Kurat ve Myşlaevski ikinci elden (Volkov ve Rado üzerinden) aktarıldı.",
   kesinlik:"tartismali",
   olay:["1711-07-21|Prut Antlaşması — Azak"],
-  kaynak:"V. A. Volkov, \"Gorkiy Prutskiy urok\" (Acı Prut dersi), Vestnik MGPU, Seriya Istoricheskie nauki, 2022, 48/4, s. 6-13, DOI 10.25688/20-76-9105.2022.48.4.01 (vestnik-historicalsciences.mgpu.ru, tam metin okundu) · Şevket Rado, Belleten 50/198 (1986), 807-824 (belleten.gov.tr/tam-metin/1923/tur; sayılar ve Kurat-Rado ayrımı bu sayfadan) · TDV: prut-antlasmasi (40.000'lik öncü)" },
+  kaynak:"V. A. Volkov, \"Gorkiy Prutskiy urok\" (Acı Prut dersi), Vestnik MGPU, Seriya Istoricheskie nauki, 2022, 48/4, s. 6-13, DOI 10.25688/20-76-9105.2022.48.4.01 (vestnik-historicalsciences.mgpu.ru, tam metin okundu) · Şevket Rado, Belleten 50/198 (1986), 807-824 (belleten.gov.tr/tam-metin/1923/tur; sayılar ve Kurat-Rado ayrımı bu sayfadan) · TDV: prut-antlasmasi (40.000'lik öncü)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Volkov 2022 + Belleten Rado 1986 + TDV Prut Antlaşması maddesi + Merve Karaçay Türkal, USAD 15 (2021), 161-194 (muharebenin 18 Temmuz 1711de başlayıp dört gün sürmesi; Petro'nun barış isteği ve Prut Antlaşması)." },
 
 { id:"tartisma-tokoli-varad-1685", tur:"tartisma",
   ad:"Müttefikini tutuklamak: İmre Tököli'nin Varad'da yakalanması (15 Ekim 1685) bir diplomatik hata mıydı?",
