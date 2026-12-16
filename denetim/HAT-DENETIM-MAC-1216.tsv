@@ -7,3 +7,6 @@ d_sinirlar_erken_bati.js	-	ALINDI 15	kaynak, tip, kunye araligi, koordinat ve ta
 d_sinirlar_erken_amerika.js	e1777-fr-es-masacre	ALINMADI	KUNYE: t=1795-07-22 > fransa t=1792-09-22; 1792de bolunmeli (fransa-cumhuriyet)
 d_sinirlar_erken_amerika.js	e1777-fr-es-pedernales	ALINMADI	KUNYE: t=1795-07-22 > fransa t=1792-09-22; 1792de bolunmeli (fransa-cumhuriyet)
 d_sinirlar_erken_amerika.js	-	ALINDI 12	kaynak, tip, kunye araligi, koordinat ve taraf yonu sinandi
+d_sinirlar_erken_osmanli.js	d1561-kurland-lh-daugava	ALINMADI	KUNYE: f=1561-11-28 < lehistan f=1569-07-01 (f kirpilirsa ya da litvanya tarafiyla alinabilir)
+d_sinirlar_erken_osmanli.js	d1561-kurland-lh-latgale	ALINMADI	KUNYE: f=1561-11-28 < lehistan f=1569-07-01 (f kirpilirsa ya da litvanya tarafiyla alinabilir)
+d_sinirlar_erken_osmanli.js	-	ALINDI 11	kaynak, tip, kunye araligi, koordinat ve taraf yonu sinandi
