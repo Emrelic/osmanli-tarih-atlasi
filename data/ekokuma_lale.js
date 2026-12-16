@@ -219,7 +219,7 @@ window.EKOKUMA_LALE = [
   kesinlik:"kesin",
   kaynak:"TDV: patrona-isyani" },
 
-{ id:"mahmud-i-patrona-isyancilarini-derdest", tur:"savas-hikayesi",
+{ id:"mahmud-i-patrona-isyancilarini-derdest", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: 25 Kasım 1730): TDV patrona-isyani + T. Mustafazade, Yakın Dönem Türkiye Araştırmaları 17/33 (2018). Sünnet Odası ayrıntıları yalnız TDV'de; ikinci kaynakta günü okundu.", tur:"savas-hikayesi",
   baslik:"I. Mahmud isyancıları nasıl ortadan kaldırdı: Sünnet Odası tuzağı (25 Kasım 1730)",
   olay:["1730-11-25|tuzağa"],
   kisa:"Beylerbeyilik ve vezirlik hil'atleri giydirilecekken dolaplardan otuz iki silâhlı adam çıktı; Patrona Halil, Muslu Beşe ve Kel Mehmed aynı anda öldürüldü.",

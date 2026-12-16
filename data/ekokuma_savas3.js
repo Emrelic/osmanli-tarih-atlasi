@@ -121,7 +121,7 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1669-09-06|Girit'in fethi","1669-09-06|Kandiye","1645-08-22|Hanya"],
   kaynak:"TDV: girit (savaşın sebebi, Hanya, Fâzıl Ahmed Paşa kuşatması, teslim anlaşması, eyalet düzeni) · TDV: kandiye (tabyalar, teslim sonrası nüfus, imar)",
-  ic_not:"🔴 GÜN ÇELİŞKİSİ — madde sahibine raporlandı: olaylar.js 1669-09-27 'Girit'in fethi tamamlandı' (gun: 'Eylül 1669 (Kandiye'nin teslimi)'), oysa TDV girit + kandiye teslim anlaşmasını 9 Rebîülâhir 1080 / 6 Eylül 1669'a koyuyor; kuyrukta kronoloji_venedik ve kronoloji_rodos_sovalyeleri 1669-09-06 taşıyor. 27 Eylül'ün dayanağı okunan gövdelerde YOK (bulunamadı). Kart her iki güne de bağlandı; hüküm verilmedi. Garnizon komutanı (madde 'Francesco Morosini' diyor) okunan TDV gövdelerinde geçmiyor — karta yazılmadı.",
+  ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: teslim 6 Eylül 1669): TDV kandiye/girit + Treccani DBI \"Morosini, Francesco\" (Gullino). Atlas kronolojisindeki 27 Eylül 1669 günü iki kaynakta da yok, bkz. CELISKI-DEFTERI Ç-LAB-1216-18. 🔴 GÜN ÇELİŞKİSİ — madde sahibine raporlandı: olaylar.js 1669-09-27 'Girit'in fethi tamamlandı' (gun: 'Eylül 1669 (Kandiye'nin teslimi)'), oysa TDV girit + kandiye teslim anlaşmasını 9 Rebîülâhir 1080 / 6 Eylül 1669'a koyuyor; kuyrukta kronoloji_venedik ve kronoloji_rodos_sovalyeleri 1669-09-06 taşıyor. 27 Eylül'ün dayanağı okunan gövdelerde YOK (bulunamadı). Kart her iki güne de bağlandı; hüküm verilmedi. Garnizon komutanı (madde 'Francesco Morosini' diyor) okunan TDV gövdelerinde geçmiyor — karta yazılmadı.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── 6 · 1672-08-27 Kamaniçe ───────────────────────────────────────────────
@@ -141,7 +141,7 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1672-08-27|Kamaniçe"],
   kaynak:"TDV: kamanice (Dariusz Kolodziejczyk)",
-  ic_not:"TDV kamanice, Bucaş (Bučač) ile İzvança (Zuravno) antlaşmalarını aynı cümlede '18-23 Ekim 1672' diye anıyor, hemen ardından '1676 ve 1678'deki anlaşmalar'dan söz ediyor — İzvança'nın hangi yıla ait olduğu gövdeden kesin okunamadı; karta yalnız Bucaş yazıldı (ölçülemedi). Bucaş için ayrı kart zaten var: ekokuma_antlasma2 sebep-sonuc-bucas-1672.",
+  ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: 27 Ağustos 1672): TDV kamanice + Z. Hundert, \"Garnizon wojskowy Kamieńca Podolskiego 1667-1672\", Saeculum Christianum 21 (2014), 141-153. TDV kamanice, Bucaş (Bučač) ile İzvança (Zuravno) antlaşmalarını aynı cümlede '18-23 Ekim 1672' diye anıyor, hemen ardından '1676 ve 1678'deki anlaşmalar'dan söz ediyor — İzvança'nın hangi yıla ait olduğu gövdeden kesin okunamadı; karta yalnız Bucaş yazıldı (ölçülemedi). Bucaş için ayrı kart zaten var: ekokuma_antlasma2 sebep-sonuc-bucas-1672.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ════════════════════════════════════════════════════════════════════════════
