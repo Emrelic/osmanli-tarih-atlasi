@@ -55,7 +55,6 @@ Not: TDV, dördüncü ardışık JS isteğinden sonra güvenlik doğrulaması (b
 - **H-162, H-163** · OKUNMADI · Ateş makalesi Cambridge'de yalnız özet sayfasına yönlendiriyor (abs); tam metin kapalı.
 - **H-166** · OKUNMADI · Britannica "dey" yalnız 1671-1830 dayılarını verir; kartın 1516 ve 1729-1731 iddiaları karşılaştırılmadı.
 - **H-119** · OKUNMADI · Nedîm'in ölümü için bağımsız metin bulunamadı. Not: Patrona başlangıcı 28 Eylül 1730 (bk. H-164); kart 25 Eylül esaslıysa ölüm anlatısı gözden geçirilmeli.
-- **H-183, H-187** · OKUNMADI · arama yapıldı/metin açılmadı; 1914, 1924, 1908, 1879/1884 günleri doğrulanmadı.
 
 ## Parça 6
 
