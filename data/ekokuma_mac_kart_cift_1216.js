@@ -53,5 +53,25 @@ window.EKOKUMA_MAC_KART_CIFT_1216 = [
   kesinlik: "kesin",
   kaynak: "South Africa Act 1909, §26, §35, §44 (metin, en.wikisource.org/wiki/South_Africa_Act,_1909) · Eugene Larson, \"Formation of the Union of South Africa\", EBSCO Research Starters (2021), ebsco.com/research-starters/history/formation-union-south-africa",
   ic_not: "31 Mayıs 1910 iki kaynakta (yasa sayfasının giriş notu ve Larson). Yasa birincil metin (Wikisource dizgisi). Schreiner heyetinin adı kartta yazılmadı (okunan ikinci kaynakta yok). Sayfalar WebFetch ile okundu."
+},
+{
+  id: "mc1216-uc-imparator-1881", tur: "antlasma", yayin_adayi: false,
+  baslik: "1881 Üç İmparator antlaşması: Boğazlar ve Balkanlar için gizli uzlaşma",
+  olay: ["1881-06-18|Üç İmparator Ligi (ikinci) — Boğazlar, Bosna-Hersek ve Doğu Rumeli üzerinde gizli uzlaşma", "1881-06-18|Drei-Kaiser-Bündnis (üç yıl süreli gizli ittifak)"],
+  kisa: "Almanya, Avusturya-Macaristan ve Rusya 18 Haziran 1881'de Berlin'de, ek protokolüyle birlikte gizli tutulacak üç yıllık bir antlaşma imzaladı.",
+  metin: "Antlaşmaya göre üç devletten biri dördüncü bir büyük güçle savaşırsa öteki ikisi dostane tarafsız kalacak ve çatışmayı sınırlamaya çalışacaktı; Osmanlı ile savaşta bu kural ancak savaşın sonuçları önceden kararlaştırılmışsa geçerliydi. Balkanlar'daki Avrupa topraklarında değişiklik ortak onaya bağlandı. İstanbul ve Çanakkale boğazlarının savaş gemilerine kapalılığı ilkesi karşılıklı bağlayıcı sayıldı: Osmanlı bir savaşan devlete geçit verirse, üç saray onu zarar gören tarafla savaş hâlinde sayacaktı. Ek protokol Avusturya-Macaristan'a Bosna-Hersek'i uygun gördüğü anda ilhak etme hakkını saklı tuttu; Bulgaristan ile Doğu Rumeli'nin birleşmesine üç devlet karşı çıkmayacak, Bulgaristan'ı saldırgan davranıştan uyaracaktı. German History in Documents'ın giriş notu, antlaşmanın resmî bir ittifaka varmadan üç imparatorluk ilişkisini onardığını ve Rusya'nın gelecekteki bir Fransız-Alman savaşında Fransa'yı desteklemesinin yolunu kestiğini belirtir. Onay belgeleri 27 Haziran'da Berlin'de değiş tokuş edildi.",
+  kesinlik: "kesin",
+  kaynak: "\"The Three Emperors' League, June 18, 1881\", Avalon Project, Yale Law School, avalon.law.yale.edu/19th_century/empleagu.asp (metin + protokol) · \"Three Emperors' Treaty with Austria and Russia (June 18, 1881)\", German History in Documents and Images (GHDI, Alman Tarih Enstitüsü Washington), germanhistorydocs.org (metin kısaltılmış + editör girişi)",
+  ic_not: "Gün iki kaynakta aynı. Protokol yalnız Avalon'dan (GHDI kesilmiş). GHDI ve Avalon aynı antlaşmanın iki neşridir; yorum GHDI girişinden. Süre 'onaydan itibaren üç yıl'; yenileme/sona erme tartışmalı olduğu için kartta yazılmadı. Sayfalar WebFetch ile okundu."
+},
+{
+  id: "mc1216-hawaii-kapu-1819", tur: "sebep-sonuc", yayin_adayi: false,
+  baslik: "ʻAi Noa: Hawaii'de yemek yasağı bir sofrada yıkıldı",
+  olay: ["1819-11-01|ʻAi Noa — Hawaii'de geleneksel kapu sisteminin sona erdirilmesi"],
+  kisa: "1819'da, I. Kamehameha'nın ölümünden kısa süre sonra, genç kral Liholiho ve saraydaki güçlü kadınlar kapu yasaklarını kaldırdı.",
+  metin: "Kapu, Avrupalılar gelmeden önce Hawaii'de gündelik hayatı düzenleyen geniş yasak sistemiydi. ABD Ulusal Park Servisi'ne göre Kamehameha'nın ölümünden hemen sonra oğlu Liholiho (II. Kamehameha) hem kapu düzenini hem buna bağlı tapınak törenlerini bir anda sona erdirdi. Amerikan Ulusal Tıp Kütüphanesi'nin zaman çizelgesi ise kararı öne çıkaran adı Kraliçe Kaʻahumanu olarak verir: Kamehameha'nın gözde eşi olan Kaʻahumanu yönetimi genç kralla paylaşıyordu. İki anlatım da sonucun aynı olduğunu söyler: birçok heiau (tapınak) yıkıldı ya da terk edildi. İlk New England Protestan misyonerleri ancak ertesi yıl, 1820'de, Liholiho'nun temkinli izniyle yerleşebildi; eski dinî düzen onlar gelmeden çözülmüştü.",
+  kesinlik: "kesin",
+  kaynak: "U.S. National Park Service, Puʻukoholā Heiau NHS, \"Liholiho (Kamehameha II)\", nps.gov/puhe/learn/historyculture/kamehameha2.htm · U.S. National Library of Medicine, Native Voices timeline, nlm.nih.gov/nativevoices/timeline/267.html",
+  ic_not: "NLM, Kaʻahumanu'nun 'Hıristiyan değerlerini yaymak için' kaldırdığını yazar; misyonerler 1820'de geldiğinden bu gerekçe kartta KULLANILMADI. Olay günü (ay) iki sayfada verilmiyor; atlas maddesinin 1819-11-01 günü burada teyit edilmedi (arama sonuçları Ekim/Kasım ayrışıyor). Sayfalar WebFetch ile okundu."
 }
 ];
