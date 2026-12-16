@@ -64,7 +64,7 @@ window.EKOKUMA = [
   olay:["1352-03-01","1361-01-01|Pençik","1362-03","1362-06-01|Yeniçeri Ocağı","1826-06-15|Hayriyye"],
   kaynak:"TDV: yeniceri" },
 
-{ id:"tabi-devlet-vassallik", tur:"sebep-sonuc",
+{ id:"tabi-devlet-vassallik", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, yalnız yıl: 1439, 1444): Hrvatska enciklopedija ve Treccani, TDV ile aynı yıl-sonuç çerçevesini verir (Sırbistan 1439 ilhak, 1444 Segedin'de geri; Eflak aynı dönemde ilhak edilmeyip ikili denge siyaseti izledi). KAPSAM SINIRI: kartın günleri (1439-08-27, 1444-06-12) ve 'neden iki zıt çözüm' yorumu bu turda teyit edilmedi; kart yorumlu 'kesinlik tartışmalı'dır.", tur:"sebep-sonuc",
   kisa:"Sırbistan ilhak edildi, Eflak edilmedi — aynı devlet beş yıl arayla niçin iki zıt çözüm seçti?",
   sebep:{ b:"Sırbistan'ın 1439'da doğrudan ilhak edilip sancak hâline getirilmesinin, Tuna'nın ötesindeki uzak toprakları savunma ve idare masrafı bakımından tutulamaz kılması", t:"1439-08-27" },
   sonuc:{ b:"Edirne-Segedin Antlaşması'nda Eflak'ın haraç veren, kendi voyvodasınca yönetilen tâbi (vasal) bir statüde tanınması — sonraki üç asrın Eflak-Boğdan-Erdel-Kırım modeli", t:"1444-06-12" },
