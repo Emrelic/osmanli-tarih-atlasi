@@ -1,3 +1,4 @@
+
 # GENEL — 15.12.2026 DEVİR NOTU — genel koordinatör "MACAIR 15 ARALIK-B" [3dd3cb]
 
 Önceki: MACAIR 15 ARALIK [802c08] (DEVIR-1215b.md, origin/claude/wonderful-payne-85b221 @0a334e382). Bu not 14.12 notunun yerine geçer.
@@ -50,3 +51,9 @@ Yedek: origin/yedek-mac-1216/devlet-onem, /mac-14-aralik. Arşivlendi: a70d73c9,
 - Sınır dilimleri: UMIT 1878-85 (d_sinirlar_1878 yazacak), HAVVA 1856-78, EMRELIC 1886-1920.
 - Borç: borc-mac-1216-gece dalı (BORC-DEFTERI).
 - Emre bekliyor/bekleniyor: 5 makinede giriş sayfaları açık (şifreyi Emre girer); Mac'e poppler+tesseract sorusu açık; KASA ekranında CLAUDE.md + 11 MB onayı.
+
+## 16.12 22:55 eki
+- YAYIN BEKLİYOR: KASA ekranında "yeniden başlatayım mı" sorusu Emre'de (bellek baskısı; iniş kosu-1216-de259e).
+- Yeni hat dalları (sırayla, KASA'ya bildirildi; hiçbiri tarayıcıda görülmedi, denetle yok): hat-ciz-1216 → mac-hat-bagla-1216 (45) → amerika2 (21) · asya2 (19) · afrika (129; yalnız uç) · avrupa (45; gün teyidi olmadan yayınlanmaz).
+- Kart: mac-kart-cift-1216 (9 kart, yayin_adayi:false). Teyitsiz listeler: denetim/CIFT-YOK-<MAKİNE>-1216.tsv (MAC 178 + EMRELIC listesinde ~200 denenmedi).
+- Emre 16.12: makineler 00:00'a kadar. 00:00'dan sonra Perşembe tavanı %25.
