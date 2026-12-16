@@ -33,5 +33,25 @@ window.EKOKUMA_MAC_KART_CIFT_1216 = [
   kesinlik: "kesin",
   kaynak: "University of Hawaiʻi at Mānoa, Ka Punawaiola, \"July 6, 1887: Constitution of 1887\", manoa.hawaii.edu/punawaiola/?p=380 (J. K. Osorio, Dismembering Lāhui alıntısıyla) · U.S. National Library of Medicine, Native Voices timeline, nlm.nih.gov/nativevoices/timeline/372.html",
   ic_not: "İmza günü iki kaynak ve atlas maddesinde 6 Temmuz; yürürlük/ilan 7 Temmuz (UH). Osorio kitabı okunmadı, yalnız UH sayfasındaki alıntı. Sayfalar WebFetch ile okundu."
+},
+{
+  id: "mc1216-fransiz-rus-ittifaki-1894", tur: "antlasma", yayin_adayi: false,
+  baslik: "Fransız-Rus ittifakı: gizli askerî sözleşme ne vaat ediyordu?",
+  olay: ["1894-01-04|Fransız-Rus İttifakı resmîleşti", "1894-01-04|Fransa ile ittifak resmileşti"],
+  kisa: "1891'deki siyasî mektuplaşma ve 1892'deki askerî sözleşme, 1893 sonu - 4 Ocak 1894 onaylarıyla bağlayıcı bir ittifaka dönüştü.",
+  metin: "İki devlet önce Ağustos 1891'de dışişleri bakanları Giers ve Ribot'nun mektuplarıyla genel barışı tehdit eden her konuda birbirine danışmayı kabul etti. Ardından genelkurmaylar (Fransa adına Boisdeffre, Rusya adına Obruçev) askerî bir sözleşme hazırladı. Metne göre Fransa'ya Almanya, ya da Almanya'nın desteklediği İtalya saldırırsa Rusya bütün kuvvetleriyle Almanya'ya yüklenecekti; Rusya'ya Almanya ya da Almanya destekli Avusturya saldırırsa Fransa aynısını yapacaktı. Üçlü İttifak'tan biri seferberlik ilan ederse iki ülke de önceden danışmaya gerek kalmadan seferber olacaktı. Almanya'ya karşı 1.300.000 Fransız ve 700-800 bin Rus askeri öngörülüyor, hiçbir tarafın ayrı barış yapamayacağı yazılıyordu. Sözleşme Üçlü İttifak sürdükçe geçerliydi ve bütün maddeleri gizli tutulacaktı. Çar 1893 Aralık'ında, Cumhurbaşkanı Sadi Carnot 4 Ocak 1894'te onayladı.",
+  kesinlik: "kesin",
+  kaynak: "\"The Franco-Russian Alliance Military Convention\", Avalon Project, Yale Law School, avalon.law.yale.edu/19th_century/frrumil.asp · Jean-Pierre Maury (Université de Perpignan), Digithèque MJP, \"Alliance franco-russe\", mjp.univ-perp.fr/traites/1893petersbourg.htm (Documents diplomatiques français, 1. seri, c. VIII, 1919)",
+  ic_not: "Askerî sözleşmenin yılında iki sayfa ayrışıyor: Avalon 1892, MJP giriş notu 1891 ('5/17 août 1891'). Kartta 1892 yazıldı (Avalon; siyasî mektuplaşma 1891); MJP notu basım hatası görünüyor. Onay günleri MJP: Çar 15/27 Aralık 1893, Carnot 24 Aralık 1893/4 Ocak 1894. Metin iki yerde aynı birincil belgedir, bağımsız yorum değil."
+},
+{
+  id: "mc1216-guney-afrika-birligi-1910", tur: "hukuk-kurum", yayin_adayi: false,
+  baslik: "Güney Afrika Birliği: kimler seçilebilecekti?",
+  olay: ["1910-05-31|Güney Afrika Birliği kuruldu"],
+  kisa: "31 Mayıs 1910'da dört sömürge tek devlet oldu; kuruluş yasası Meclis üyeliğini Avrupa kökenli Britanya uyruklarıyla sınırladı.",
+  metin: "Kap, Natal, Transvaal ve Orange River sömürgeleri Güney Afrika Birliği'nde birleşti. 1909 tarihli South Africa Act'e göre her eyalet kendi eski seçmen kurallarını sürdürdü: oy hakkı büyük ölçüde beyazlarındı, yalnız Kap Eyaleti'nde mülk sahibi bazı siyahlar oy kullanabiliyordu. Yasanın 35. maddesi Kap seçmenlerinin yalnız ırk ya da renk gerekçesiyle oy hakkından çıkarılmasını, iki meclisin ortak oturumunda üçte iki çoğunlukla geçen bir yasa dışında engelliyordu. Buna karşılık hem senatörler hem Meclis üyeleri için \"Avrupa kökenli Britanya uyruğu\" olmak şartı kondu; yani Kap'taki beyaz olmayan seçmen oy verebiliyor, seçilemiyordu. Siyah seçkinler ve bazı beyaz Güney Afrikalılar bu beyazlara özgü düzene karşı Londra'ya heyetler gönderdi, ancak sistem yürürlüğe girdi.",
+  kesinlik: "kesin",
+  kaynak: "South Africa Act 1909, §26, §35, §44 (metin, en.wikisource.org/wiki/South_Africa_Act,_1909) · Eugene Larson, \"Formation of the Union of South Africa\", EBSCO Research Starters (2021), ebsco.com/research-starters/history/formation-union-south-africa",
+  ic_not: "31 Mayıs 1910 iki kaynakta (yasa sayfasının giriş notu ve Larson). Yasa birincil metin (Wikisource dizgisi). Schreiner heyetinin adı kartta yazılmadı (okunan ikinci kaynakta yok). Sayfalar WebFetch ile okundu."
 }
 ];
