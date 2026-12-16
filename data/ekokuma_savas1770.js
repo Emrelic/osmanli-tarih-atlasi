@@ -15,7 +15,7 @@
 // (KITA 20'nin şemasıyla birebir aynı alan seti kullanıldı).
 window.EKOKUMA_SAVAS1770 = [
   {
-    id: "savas-kartal-kagul-1770",
+    id: "savas-kartal-kagul-1770", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: 1 Ağustos 1770, gece 01.00 Rus gece baskını): TDV + B. Efe, \"Osmanlı Tarihinde Bir Felaket: Kartal Sahrası (Kagul) Muharebesi\", JIEES 6/1 (2024). Rus kuvvet rakamları kaynaklarda ayrışır, kart beyan ediyor.",
     tur: "savas-hikayesi",
     baslik: "Kartal (Kagul) Bozgunu (1 Ağustos 1770)",
     kisa: "Çeşme'de donanma yanmasından üç hafta sonra, sayıca kat kat üstün ana Osmanlı ordusu Tuna boyunda bir gece baskınıyla dağıldı; asıl can kaybı meydanda değil, köprüsüz nehir geçişinde yaşandı.",

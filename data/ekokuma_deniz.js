@@ -45,7 +45,7 @@ window.EKOKUMA_DENIZ = [
   olay:["1798-08-01|Ebukır","1798-08-01|Nil Savaşı","1798-07-01|Mısır'ı işgali"],
   gorsel:null,
   kaynak:"TDV İslâm Ansiklopedisi, \"Ebûkīr\" maddesi (1 Ağustos 1798, Nelson'ın Fransız donanmasını imhası) · Royal Museums Greenwich (National Maritime Museum) koleksiyon kayıtları: \"The Destruction of 'L'Orient' at the Battle of the Nile, 1 August 1798\" ve \"The Battle of the Nile, 1 August 1798: End of the Action\" (Toulon'dan çıkış, gemi sayıları, saat 22.00 patlaması, kaçan ve ele geçirilen gemiler) · Fondation Napoléon, \"The destruction of l'Orient during the Battle of the Nile (Aboukir)\". · [TDV: ebukir]",
-  ic_not:"Şartname '1-2 Ağustos' diyor; açılan kaynaklar yalnız 1 Ağustos'u ve gece boyu süren çarpışmayı veriyor, 2 Ağustos günü bu oturumda KAYNAKTAN OKUNMADI — başlıkta ve tarih_metin'de yazılmadı. 'İskenderiye'nin 15 mil doğusu' (RMG) → ~24 km çevrildi. Nelson'ın Fransız hattı ile kıyı arasına girme manevrası açılan kaynaklarda yok — yazılmadı." },
+  ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: 1 Ağustos 1798, L'Orient yaklaşık 22.00'de patladı): TDV ebukir + Fondation Napoléon (napoleon.org), \"The destruction of l'Orient during the Battle of the Nile (Aboukir)\". Brueys ayrıntıları ve RMG kaydı okunmadı. Şartname '1-2 Ağustos' diyor; açılan kaynaklar yalnız 1 Ağustos'u ve gece boyu süren çarpışmayı veriyor, 2 Ağustos günü bu oturumda KAYNAKTAN OKUNMADI — başlıkta ve tarih_metin'de yazılmadı. 'İskenderiye'nin 15 mil doğusu' (RMG) → ~24 km çevrildi. Nelson'ın Fransız hattı ile kıyı arasına girme manevrası açılan kaynaklarda yok — yazılmadı." },
 
 { id:"deniz-ebukir-osmanli-ittifak", tur:"sebep-sonuc",
   zincir:["deniz-ebukir-1798","ihtilal-misir-seferi-ve-kavalali"],
