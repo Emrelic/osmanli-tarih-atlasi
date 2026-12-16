@@ -1,12 +1,11 @@
-# UMIT raporu — 16.12.2026 03:15 — UMIT 16 ARALIK (makine koordinatörü, /devir makine UMIT)
-## Yapılan (dal + commit)
-- Devraldım: önceki UMIT raporu (03:10) okundu. umit-hizli-yol-1216 (44c1e196a) origin'de, KASA kapısını bekliyor; itilmemiş commit yok, stash 0, süren atlas süreci 0.
-## Yarım (neden, nerede)
-- Yarım iş yok. Ana checkout main, origin/main'in 2148 commit gerisinde (ölçmeden önce güncellenmeli; yazmıyorum). Commit'siz: umit19_*.tsv (4 dosya, eski UMIT-19 çıktısı) + bash.exe.stackdump — silmedim, Emre'ye sorulacak.
-- Eski push worktree'leri atlas-push-0de452ql / atlas-push-ejq8nmf1 (HEAD detached, 15276 commit'siz dosya) — silme Emre onayı ister.
+# UMIT raporu — 16.12.2026 — UMIT 16 ARALIK (makine koordinatörü)
+## Yapılan
+- Commit'siz değerli iş yok; her şey origin'de. KASA 16 ARALIK'a tek mesajla dallar bildirildi: umit-hizli-yol-1216 @f9c7af7b8 (+4) öncelikli; umit-kabile, -seyahat-1215, -artik-1214, -tartisma-1215..i (+1..+4); umit-altigun/hakem/kunye-1215 (+34..36, rebase gerek).
+## Yarım
+- Yok. umit19_*.tsv (4) ve atlas-push-0de452ql/-ejq8nmf1 worktree'leri Emre onayına kadar durur; silmedim, commit'lemedim.
 ## Yapılacak
-- GENEL'den yeni görev bekliyorum (kabile pilotu bitti; kalan: Hollanda 4 + Danimarka 1 aday OKUNMADI).
+- Yeni görev bekliyorum (GENEL). Okunmayan: Hollanda 4, Danimarka 1 aday.
 ## Emre'den beklenen
-- D-KABILE-KAPSAM-1216 (kabile kapsamı); eski worktree/umit19 tsv silme izni.
+- D-KABILE-KAPSAM-1216; umit19 tsv ve atlas-push-* için karar.
 ## Ölçülemeyen
-- Bağlam doluluğu, haftalık kullanım (get_usage bu oturumda yok).
+- Bu dalların bir kısmının cherry-pick ile main'e girip girmediği (ancestry yetmez).
