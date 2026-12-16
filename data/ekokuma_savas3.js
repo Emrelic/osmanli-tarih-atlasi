@@ -310,7 +310,8 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1404-03-01|Emîr Süleyman","1405-01-01|Yenişehir"],
   kaynak:"TDV: suleyman-celebi-emir (Mart 1404, Clavijo, Anadolu'daki beş yıl) · TDV: mehmed-i (Bursa ve Ankara'nın kaybı, Tokat-Amasya) · TDV: fetret-devri (Yenişehir ovası, Mûsâ'nın gönderilmesi)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV Süleyman Çelebi (Emir) + Feridun M. Emecen, Mevlid Müellifi Süleyman Çelebi'nin Yaşadığı Çağa Genel Bir Bakış, TÜBA 978-625-8352-50-4, 1. bölüm (Emir Süleyman'ın birlikleri 1404'te Bursa'ya tam olarak hakim oldu; Çelebi Mehmed Bursa'dan ayrılmak zorunda kaldı). Gün (Mart 1404) ve Yenişehir ovası savaşı bu kaynakta YOK." },
 
 // ── 15 · 1409-1410 Mûsâ-Süleyman: Yanbolu ve Kosmidion ───────────────────
 { id:"savas-yanbolu-kosmidion-1410", tur:"savas-hikayesi",
@@ -498,7 +499,7 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1463-07-28|Venedik"],
   kaynak:"TDV: mehmed-ii (1454 antlaşması, Mora, Argos, 28 Temmuz 1463, Haçlı planı, Sultâniye ve Kilitbahir) · TDV: iskender-bey (20 Ağustos 1463) · TDV: venedik",
-  ic_not:"Madde günü 1463-07-01; TDV mehmed-ii savaş kararını 11 Zilkade 867 / 28 Temmuz 1463'e koyar — gün düzeltmesi madde sahibine önerilmeli (yazılmadı).",
+  ic_not:"Madde günü 1463-07-01; TDV mehmed-ii savaş kararını 11 Zilkade 867 / 28 Temmuz 1463'e koyar — gün düzeltmesi madde sahibine önerilmeli (yazılmadı). ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV Fatih/Venedik maddeleri + Kate Fleet, The Ottomans in the Mediterranean in the Later Fifteenth Century: the Strategy of Mehmed II, Storja 2015, s. 21-22 (Venedik-Mehmed savaşı 1463'te patladı; Sphrantzes'e göre Venedik Mora'yı almak için savaşı planladı). Gün düzeyi (28 Temmuz 1463 Venedik kararı) bu kaynakta YOK.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── 24 · 1466-1467 Fâtih'in Arnavutluk seferleri ────────────────────────
@@ -902,7 +903,8 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1402-12-14|İzmir"],
   kaynak:"TDV: timur (Ankara sonrası güzergâh, İzmir, Rumeli niyeti) · TDV: izmir (Latin hâkimiyeti, 1390, Cüneyd, 1415 ve 1424) · TDV: isa-celebi (16 Aralık 1402, Foça) · TDV: mehmed-i (kuşatma aralığı, Süleyman'a yarlık)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi; ay düzeyi Aralık 1402): TDV Timur/İzmir/İsa Çelebi + Roman Kryvokhyzha, Politychni prychyny ta naslidky oblohy Smirny emirom Tymurom v 1402 rotsi, Aktualni pytannia humanitarnykh nauk 92/1 (2025), s. 64 (Timur İbn Arabşah'a göre 1402 Aralık'ında Smirna surları önüne geldi). Gün düzeyi YOK." },
 
 // ── 44 · 1406-1408 Aras ve Serdrûd ───────────────────────────────────────
 { id:"savas-aras-serdrud-1406-1408", tur:"savas-hikayesi",
@@ -1021,7 +1023,7 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1596-05-10|Lippa"],
   kaynak:"Bánlaky József, A magyar nemzet hadtörténelme (Budapest 1928-1942), 14. kötet — 1596 seferi https://mek.oszk.hu/09400/09477/html/0014/1137.html ('április 28.-án 17.000 főnyi török és tatár hadával Lippa alatt termett' · 'Május 10-ről 11-re menő éjjel Borbély György főkapitány … elsüttette összes ágyúit' · 'a pasa tehát május 11.-én sietve elvonult Lippa alól') · 1595 alınışı https://mek.oszk.hu/09400/09477/html/0014/1134.html ('Augusztus 18.-án az alkudozások eredményre vezettek s másnap megtörtént a kivonulás') — Magyar Elektronikus Könyvtár (Országos Széchényi Könyvtár)",
-  ic_not:"KUTU-VERI-1015 (0045/H-0007): 15 Ekim 2026 MEK'ten ham metin okundu (iso-8859-2). Vikipedi kullanılmadı.",
+  ic_not:"KUTU-VERI-1015 (0045/H-0007): 15 Ekim 2026 MEK'ten ham metin okundu (iso-8859-2). Vikipedi kullanılmadı. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Bánlaky József, A magyar nemzet hadtörténelme 14 (MEK) + Yusuf Heper, Uzun Savaşlar Döneminden Bir Kesit: Erdel'in Temeşvar'ı Geri Alma Teşebbüsleri (1596-97), Karadeniz İncelemeleri Dergisi 30 (2021), s. 439 (Süleyman Paşa komutasındaki Türk-Tatar ordusu 1596'da Lipova'yı geri almak için kuşattı; Gheorghe Broberly savundu, kale alınamadı). Gün düzeyi teyit YOK: Heper kuşatmayı Báthory'nin 10 Mayıs 1596'da yola çıkışı ve 26 Mayıs Ilia varışının çevresinde anlatır, kartın 28 Nisan-11 Mayıs günleriyle birebir örtüşmez.",
   gorsel:null, gorsel_kaynak:"aranmadı" }
 
 ];
