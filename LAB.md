@@ -1,21 +1,13 @@
-# LAB raporu — 15.12.2026 gece — LAB 14 ARALIK [e0df6b] → yeni LAB oturumuna devir (genel koordinatör: MACAIR 15 ARALIK-B)
+# LAB raporu — 16.12.2026 03:00 — LAB 14 ARALIK [e0df6b] (bağlamı şişik, devirde) · genel koordinatör: MACAIR 16 ARALIK [903728]
 
 ## Yapılan (dal + commit; hepsi main dışında, KASA kuyruğunda)
-- lab-hakem-1215b @cd5e7fb41 — Ç-LAB-1215-1..5 hakem kararları, 4 madde ic_not_gun.
-- Kavram kampanyası (DURDU, 125 kart): lab-kavram-1215 @e036863dc (8) · lab-kavram-1215b @c0b50f78c (40) · lab-kavram-1215c @ebab57700 (77).
-- lab-bizans-1215 @98bbb0d32 — 2 tartışma kartı (Nika, Kopronymos).
-- Silindi (Emre onayı, yedekli): C:\atlas-tahta, stash f1f4f43, 3 eski worktree.
-- Dalkıran künyesi UMIT'e: Atatürk Üniv. İlahiyat Fak. Dergisi 18 (2002) s. 49-96.
-
-## Yarım
-- T3: ~1.378 önem-5 madde. Emre (bu ekranda): YENİ LAB oturumunda, TDV'li önce, 200'erlik partiler, gece de sürer.
-  Devir notu ve araçlar: C:\Users\ikizler1\Documents\atlas-kaynaklar\lab-t3\DEVIR-T3-1215.md
-
-## Yapılacak
-- Yeni LAB oturumu: `/devir makine LAB` + devir notunu oku + T3 parti 1.
-
+- lab-hakem-1215b @cd5e7fb41 (Ç-LAB-1215-1..5) · kavram: lab-kavram-1215 @e036863dc (8) · -1215b @c0b50f78c (40) · -1215c @ebab57700 (77) · lab-bizans-1215 @98bbb0d32 (2).
+- Erişim ölçümü 16.12: Chrome'da TDV/DergiPark/İSAM/MUSE/archive/Cambridge açık; OUP CAPTCHA; JSTOR girişsiz. curl: TDV/Cambridge/OUP 403.
+## Yapılmakta
+- Yok. devir.py olc LAB: yarım worktree 0, stash 0, süreç 0; bu oturumun bütün commitleri itili.
+## Yapılacak (sabaha kadar sıra; YENİ LAB oturumunda — devir notu Documents\atlas-kaynaklar\lab-t3\DEVIR-T3-1215.md)
+- ① T3 parti 1 (200 madde, TDV'li önce; günde bir parti, RAM kıt) ② TEYIT-KUYRUK-1215 ikinci okuyucu denetimi ③ 8 zayıf kavram kartı.
 ## Emre'den beklenen
-- Yeni LAB oturumunu açmak (bu oturum açamıyor). İLAÇ TARİF'e dokunulmuyor.
-
+- Yeni LAB oturumunu açmak: `/devir makine LAB` (bu oturum açamıyor) · OUP/JSTOR Cloudflare doğrulaması bir kez · İLAÇ TARİF'e dokunulmuyor.
 ## Ölçülemeyen
 - Kavram dallarında denetle koşturulmadı (RAM); kapı ölçer.
