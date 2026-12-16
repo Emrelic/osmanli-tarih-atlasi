@@ -4549,7 +4549,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Kim Busik, Samguk sagi 卷19 (zh.wikisource.org/wiki/三國史記/卷19, okundu): «八年，築長安城。» · Kim Busik, Samguk sagi 卷19 (zh.wikisource.org/wiki/三國史記/卷19, okundu): «二十八年，移都長安城。»",
   "gun": "Pyeongwon 28 (586)",
   "kesinlik": "yil",
-  "ic_not": "BEYANLI YAKLAŞIKLIK: Jangan-seong'un Pyongyang'la özdeşliği bu kaynakta açık değil (Pyongyang 427'de başkent: Jangsu 15 «移都平壤»); Pyongyang bölgesi içinde yeni şehir kabul edildi. Gün yok: yıl."
+  "ic_not": "BEYANLI YAKLAŞIKLIK: Jangan-seong'un Pyongyang'la özdeşliği bu kaynakta açık değil (Pyongyang 427'de başkent: Jangsu 15 «移都平壤»); Pyongyang bölgesi içinde yeni şehir kabul edildi. Gün yok: yıl. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Kim Busik, Samguk sagi 卷19 + Sieun Yang, Korea Journal 65(1), 2025, s. 151-176 (Pyeongwon 28. yılı = 586, başkent Pyongyang içindeki Jangan Kalesine taşındı; inşaat Yangwon 8 = 552)."
  },
  { "kimlik":"m-002283", "odak_yer":["Pyongyang"], 
   "t": "0668-10-22",
@@ -4572,7 +4572,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Jiu Tangshu 卷5 (zh.wikisource.org/wiki/舊唐書/卷5, okundu): «九月癸巳，司空、英國公勣破高麗，拔平壤城，擒其王高藏及其大臣男建等以歸。境內盡降，其城一百七十，戶六十九萬七千，以其地為安東都護府，分置四十二州。» · Sima Guang, Zizhi tongjian 卷201 (zh.wikisource.org/wiki/資治通鑑/卷201, okundu): «九月，癸巳，李勣拔平壤。» · Sima Guang, Zizhi tongjian 卷201 (zh.wikisource.org/wiki/資治通鑑/卷201, okundu): «置安東都護府於平壤以統之。»",
   "gun": "Zongzhang 1 (668) 9. ay 癸巳",
   "kesinlik": "gun",
-  "ic_not": "Jiu Tangshu 5 Zongzhang 1 9. ay 癸巳 ve Zizhi tongjian 201 aynı gün; Samguk sagi Silla kayıtlarında 9/21 (KOJA_RAPOR2).",
+  "ic_not": "Jiu Tangshu 5 Zongzhang 1 9. ay 癸巳 ve Zizhi tongjian 201 aynı gün; Samguk sagi Silla kayıtlarında 9/21 (KOJA_RAPOR2). ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Jiu Tangshu 卷5 + Sieun Yang, Korea Journal 65(1), 2025, s. 151-176 (Bojang 27. yılı = 668, Goguryeo düştü). Gün (22 Ekim) ikinci kaynakta yok. Metin zh.wikisource transkripsiyonundan okundu.",
   "ic_not_takvim": "Jülyen: 總章元年 9. ay 癸巳 = 668-10-22; Jülyen; sexagenary gün işareti + ortalama yeniay hesabı (±1 gün), KOJA_RAPOR2.md ile aynı sonuç"
  },
  { "kimlik":"m-001527", "odak_yer":["Jolbon"], 
@@ -4595,7 +4595,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Kim Busik, Samguk sagi 卷26 (zh.wikisource.org/wiki/三國史記/卷26, okundu): «蓋鹵在位二十一年，高句麗來侵，圍漢城。蓋鹵嬰城自固，使文周求救於新羅，得兵一萬廻。麗兵雖退，城破王死，遂卽位。性柔不斷，而亦愛民，百姓愛之。冬十月，移原本缺刻都於熊津。»",
   "gun": "Munju 1 (475) 10. ay",
   "kesinlik": "yil",
-  "ic_not": "Pencere öncesi (475) ama pencere başının sahibini kanıtlar. Gün yok: yıl."
+  "ic_not": "Pencere öncesi (475) ama pencere başının sahibini kanıtlar. Gün yok: yıl. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Kim Busik, Samguk sagi 卷26 + Jonathan W. Best, JNAH 4(1) (Jangsu 475te Hanseongu alıp Kral Garoyu öldürdü; ardından Baekje başkenti Ungjine (Gongju) taşındı; Best sonraki kayıtları 476dan başlatır)."
  },
  { "kimlik":"m-001706", "odak_yer":["Pungnaptoseong (Wiryeseong/Hanseong, Seul)"], 
   "t": "0538-01-01",
@@ -4639,7 +4639,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Kim Busik, Samguk sagi 卷05 (zh.wikisource.org/wiki/三國史記/卷05, okundu): «十三日，義慈率左右，夜遁走，保熊津城，義慈子隆與大佐平千福等，出降。法敏跪隆於馬前，唾面罵曰：「向者，汝父枉殺我妹，埋之獄中，使我二十年間，痛心疾首，今日汝命在吾手中！」隆伏地無言。十八日，義慈率太子及熊津方領軍等，自熊津城來降。» · Jiu Tangshu 卷4 (zh.wikisource.org/wiki/舊唐書/卷4, okundu): «八月庚辰，蘇定方等討平百濟，面縛其王扶餘義慈。國分為五部，郡三十七，城二百，戶七十六萬，以其地分置熊津等五都督府。»",
   "gun": "Taejong 7 (660) 7. ay 13-18 (ay-güneş)",
   "kesinlik": "ay",
-  "ic_not": "KORE-JAPONYA 29 Ekim 2026: gün 0660-08-01 (ay başı) → 0660-08-29: Samguk sagi 武烈王 7/7/18 Uija'nın teslimi [O] (Silla 元嘉曆, ±1 gün); Jiu Tangshu 顯慶5/8/庚辰 = 660-09-21 Tang sarayına haber günüdür [O] (çelişki beyanı). Samguk sagi Taejong 7 (660) 7. ay 13-18 (ay-güneş; 7. ay başı ≈ 660-08-11): Uija 13'ünde Ungjin'e kaçtı, 18'inde teslim oldu; Jiu Tangshu 4 haberi 八月庚辰 (= 660-09-21) tarihler. Künye t = 0660-08-01 (ay).",
+  "ic_not": "KORE-JAPONYA 29 Ekim 2026: gün 0660-08-01 (ay başı) → 0660-08-29: Samguk sagi 武烈王 7/7/18 Uija'nın teslimi [O] (Silla 元嘉曆, ±1 gün); Jiu Tangshu 顯慶5/8/庚辰 = 660-09-21 Tang sarayına haber günüdür [O] (çelişki beyanı). Samguk sagi Taejong 7 (660) 7. ay 13-18 (ay-güneş; 7. ay başı ≈ 660-08-11): Uija 13'ünde Ungjin'e kaçtı, 18'inde teslim oldu; Jiu Tangshu 4 haberi 八月庚辰 (= 660-09-21) tarihler. Künye t = 0660-08-01 (ay). ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Kim Busik, Samguk sagi 卷05 + Jonathan W. Best, JNAH 4(1) (660ta Tang-Silla ortak saldırısı; Sabi düştü, Kral Uija Çine esir götürüldü). Gün (08-29) ikinci kaynakta yok.",
   "ic_not_takvim": "Ay hassasiyeti: 660 Ağustos (7/18 ≈ 660-08-28 ±1; gün seçilmedi)"
  },
  { "kimlik":"m-002256", "odak_yer":["Xi'an"], 
@@ -5103,7 +5103,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Xin Tangshu 卷219 (zh.wikisource.org/wiki/新唐書/卷219, okundu): «寶應元年，詔以渤海爲國，欽茂王之，進檢校太尉。»",
   "gun": "Baoying 1 (762)",
   "kesinlik": "yil",
-  "ic_not": "Gün yok: yıl."
+  "ic_not": "Gün yok: yıl. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Xin Tangshu 卷219 + Jiu Tangshu 卷199下 (Bohai Mohe bölümü: 欽茂 ... 寶應元年，進封國王). Metin zh.wikisource transkripsiyonundan okundu; basili neşirle karşılaştırılmadı."
  },
  { "kimlik":"m-002957", "odak_yer":["Dongjingcheng (Sanggyeong / Shangjing Longquanfu)"], 
   "t": "0830-01-01",
@@ -5235,7 +5235,8 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Goryeosa j.16 Injong 13-14 — zh.wikisource.org/wiki/高麗史/卷十六 (okundu): «十四年…夏四月己亥朔，…庚子，金富軾凱還，王謁景靈殿，告平西賊。五月甲戌，…己卯，以西京平赦。»",
   "gun": "Injong 14. yıl 4. ay 2. gün (庚子)",
   "kesinlik": "gun",
-  "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 庚子 -> Jülyen 1136-05-05 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1136-05-12"
+  "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 庚子 -> Jülyen 1136-05-05 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1136-05-12",
+  "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Goryeosa 卷十六 + Goryeosa jeoryo 卷十 (仁宗14 夏四月 金富軾凱還; gün yazılmamış). Metin zh.wikisource transkripsiyonundan okundu; basili neşirle karşılaştırılmadı."
  },
  { "kimlik":"m-005529", "odak_yer":["Kaesong"], 
   "t": "1136-06-13",
@@ -5256,7 +5257,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Goryeosa j.16 Injong 13-14 — zh.wikisource.org/wiki/高麗史/卷十六 (okundu): «十四年…夏四月己亥朔，…庚子，金富軾凱還，王謁景靈殿，告平西賊。五月甲戌，…己卯，以西京平赦。»",
   "gun": "Injong 14. yıl 5. ay (己卯 günü)",
   "kesinlik": "gun",
-  "ic_not": "Ay başlığı «五月甲戌», giriş günü 己卯; ay içi sıra günü hesaplanmadı, tarih ganzhi ile Jülyen'e çevrildi (yaklaşık aralık 29 gün içinde tek eşleşme).",
+  "ic_not": "Ay başlığı «五月甲戌», giriş günü 己卯; ay içi sıra günü hesaplanmadı, tarih ganzhi ile Jülyen'e çevrildi (yaklaşık aralık 29 gün içinde tek eşleşme). ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Goryeosa 卷十六 + Goryeosa jeoryo 卷十 (仁宗14 五月 以西京平，下詔赦; gün yazılmamış). Metin zh.wikisource transkripsiyonundan okundu; basili neşirle karşılaştırılmadı.",
   "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 己卯 -> Jülyen 1136-06-13 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1136-06-20"
  },
  { "kimlik":"m-006088", "odak_yer":["Yashima (Takamatsu)"], 
@@ -5565,7 +5566,8 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Goryeosa j.27 Wonjong 12-14 — zh.wikisource.org/wiki/高麗史/卷二十七 (okundu): «(辛未)十二年…五月癸亥朔，…丁丑，金方慶、忻都、茶丘、熙、雍等率三軍，討珍島，大破之，斬僞王承化侯溫。賊將金通精，率餘衆，竄入耽羅。»",
   "gun": "Wonjong 12. yıl 5. ay 15. gün (丁丑)",
   "kesinlik": "gun",
-  "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 丁丑 -> Jülyen 1271-06-23 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1271-06-30"
+  "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 丁丑 -> Jülyen 1271-06-23 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1271-06-30",
+  "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Goryeosa 卷二十七 + Yuanshi 卷208 ve 卷154 (至元八年 [1271] 五月, 忻都/欣都 ve 洪茶丘 Jindo'yu aldı, 承化侯 öldürüldü, 金通精 耽羅'ya kaçtı). Metin zh.wikisource transkripsiyonundan okundu; basili neşirle karşılaştırılmadı."
  },
  { "kimlik":"m-007500", "odak_yer":["Kaesong"], 
   "t": "1270-11-17",
@@ -5610,7 +5612,8 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Goryeosa j.27 Wonjong 12-14 — zh.wikisource.org/wiki/高麗史/卷二十七 (okundu): «(癸酉)十四年…夏四月癸未朔，…庚戌，金方慶與忻都、茶丘等，以全羅道一百六十艘、水陸兵一萬餘人至耽羅，與賊戰，殺獲甚衆，賊衆大潰。斬金元允等六人，…於是賊悉平，使將軍宋甫演等，留鎭而還。»",
   "gun": "Wonjong 14. yıl 4. ay 28. gün (庚戌)",
   "kesinlik": "gun",
-  "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 庚戌 -> Jülyen 1273-05-16 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1273-05-23"
+  "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 庚戌 -> Jülyen 1273-05-16 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1273-05-23",
+  "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Goryeosa 卷二十七 + Yuanshi 卷208 ve 卷154 (至元十年 [1273] 四月 耽羅 alındı, 金通精 yakalanıp öldürüldü). Metin zh.wikisource transkripsiyonundan okundu; basili neşirle karşılaştırılmadı."
  },
  { "kimlik":"m-007541", "odak_yer":["Pekin"], 
   "t": "1273-07-21",
@@ -5632,7 +5635,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Goryeosa j.27 Wonjong 12-14 — zh.wikisource.org/wiki/高麗史/卷二十七 (okundu): «(癸酉)十四年…六月壬午朔，…閏月丙辰，耽羅留鎭將軍宋甫演，得賊魁金通精屍，以聞。又搜捕賊將金革正、李奇等七十餘人，送于茶丘，皆殺之。元置達魯花赤于耽羅。己未，…»",
   "gun": "Wonjong 14. yıl artık 6. ay (丙辰 – 己未 girişleri arası)",
   "kesinlik": "ay",
-  "ic_not": "«元置達魯花赤于耽羅» cümlesi 閏月丙辰 ve 己未 girişleri arasındaki kayıtta günsüz geçer; tarih ilk sınır olan 丙辰 (1273-07-21) günüdür, gerçek gün 己未 (3 gün sonrası) ile arasında olabilir (kesinlik ay). Jiri-ji'ye göre Chungnyeol 20'de (1294) Tamna Goryeo'ya iade edilmiştir; mevcut atlas zinciri (yuan 1281-1356) bununla çelişir: ÖNERİ bkz. RAPOR.md.",
+  "ic_not": "«元置達魯花赤于耽羅» cümlesi 閏月丙辰 ve 己未 girişleri arasındaki kayıtta günsüz geçer; tarih ilk sınır olan 丙辰 (1273-07-21) günüdür, gerçek gün 己未 (3 gün sonrası) ile arasında olabilir (kesinlik ay). Jiri-ji'ye göre Chungnyeol 20'de (1294) Tamna Goryeo'ya iade edilmiştir; mevcut atlas zinciri (yuan 1281-1356) bununla çelişir: ÖNERİ bkz. RAPOR.md. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Goryeosa 卷二十七 + Yuanshi 卷208 (至元十年 六月 耽羅 國招討司 kuruldu, 1700 garnizon; 達魯花赤 unvanı sonradan 軍民都達魯花赤總管府 adıyla). Metin zh.wikisource transkripsiyonundan okundu; basili neşirle karşılaştırılmadı.",
   "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 丙辰 -> Jülyen 1273-07-21 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1273-07-28"
  },
  { "kimlik":"m-006953", "odak_yer":["Urasoe Gusuku"], 
@@ -8798,7 +8801,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Taylor, K. W., A History of the Vietnamese (Cambridge: Cambridge University Press, 2013); archive.org/details/cambridge-concise-histories-k.-w.-taylor-a-history-of-the-vietnamese-cambridge-university-press-2013 (djvu tam metni okundu), Bölüm 4, s. 124-125: «Uriyangqadai occupied Thang Long, where he found his envoys trussed up in a dungeon» · «From when battle was joined until the Mongols retreated upriver was only twelve days»",
   "gun": "1257 son ayı (Trần takvimi; gün yok)",
   "kesinlik": "yil",
-  "ic_not": "Taylor 'the last month of the year' der; Vietnam takvim yılının son ayı Batı takvimine göre Ocak 1258'e düşebilir (çevrilmedi); yıl hassasiyeti, YYYY-01-01. ic_not_takvim: yıl sonu aylar belirsiz.",
+  "ic_not": "Taylor 'the last month of the year' der; Vietnam takvim yılının son ayı Batı takvimine göre Ocak 1258'e düşebilir (çevrilmedi); yıl hassasiyeti, YYYY-01-01. ic_not_takvim: yıl sonu aylar belirsiz. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Taylor, A History of the Vietnamese (2013) + Yuanshi 卷209 (憲宗7 [1257] Kasım-Aralık: 兀良合台 Annam'a girdi, 日煚 adaya kaçtı). Metin zh.wikisource transkripsiyonundan okundu; basili neşirle karşılaştırılmadı.",
   "ic_not_takvim": "Annam yılı sonu → Batı karşılığı (Ocak 1258 olasılığı) tablo ile çevrilmedi; yıl hassasiyeti."
  },
  { "kimlik":"m-007612", "odak_yer":["Hanoi"], 
@@ -8821,7 +8824,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Taylor, K. W., A History of the Vietnamese (Cambridge: Cambridge University Press, 2013); archive.org/details/cambridge-concise-histories-k.-w.-taylor-a-history-of-the-vietnamese-cambridge-university-press-2013 (djvu tam metni okundu), Bölüm 4, s. 130: «In 1278, led by a man named Chai Zhuang, Mongol envoys for the first time»",
   "gun": "1278 (yıl)",
   "kesinlik": "yil",
-  "ic_not": "Taylor sayfa numarası yaklaşık (s. 129-131 aralığı)."
+  "ic_not": "Taylor sayfa numarası yaklaşık (s. 129-131 aralığı). ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Taylor, A History of the Vietnamese (2013) + Yuanshi 卷209 (至元15 [1278] Ağustos, 禮部尚書柴椿 Annam'a elçi). Metin zh.wikisource transkripsiyonundan okundu; basili neşirle karşılaştırılmadı."
  },
  { "kimlik":"m-006833", "odak_yer":["Chiang Hung"], 
   "onem": 2,
