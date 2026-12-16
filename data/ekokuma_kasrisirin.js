@@ -77,7 +77,7 @@ window.EKOKUMA_KASRISIRIN = [
   zincir:[],
   olay:["1639-05-17|Kasr-ı Şirin","1746-09-04|Kerden","1847-05-31|Erzurum"],
   kaynak:"TDV: kasrisirin-antlasmasi · TDV: erzurum · Sabri Ateş, \"Treaty of Zohab, 1639: Foundational Myth or Foundational Document?\", Iranian Studies 52 (2019), makale özeti",
-  ic_not:"1823 I. Erzurum Antlaşması için evrende MADDE YOK (1818-1825 tarandı) — bağ kurulamadı; TDV erzurum gövdesi günü veriyor: 28 Temmuz 1823. Kerden ve 1847 maddelerinin gün doğruluğu bu oturumda SINANMADI (bağ yalnız başlık eşleşmesi). 'Irak-İran' cümlesi coğrafî tespittir, TDV'de o kelimelerle geçmez; TDV'nin tanım satırı 'bugünkü Türkiye-İran doğu sınırını belirleyen antlaşma'. İpek %50 TDV'nin EI2 Suppl. atfıyla verdiği rakam." },
+  ic_not:"1823 I. Erzurum Antlaşması için evrende MADDE YOK (1818-1825 tarandı) — bağ kurulamadı; TDV erzurum gövdesi günü veriyor: 28 Temmuz 1823. Kerden ve 1847 maddelerinin gün doğruluğu bu oturumda SINANMADI (bağ yalnız başlık eşleşmesi). 'Irak-İran' cümlesi coğrafî tespittir, TDV'de o kelimelerle geçmez; TDV'nin tanım satırı 'bugünkü Türkiye-İran doğu sınırını belirleyen antlaşma'. İpek %50 TDV'nin EI2 Suppl. atfıyla verdiği rakam. | K6 K6 MAC teyit turu 16.12 (H-162): Encyclopaedia Iranica «ṢAFI I, SHAH»  | Sonuc: 1639 yılı teyitli (17 Mayıs günü bu metinde yok)." },
 
 // ── 5 · TARİH YAZIMINDA KASR-I ŞİRİN ────────────────────────────────────────
 { id:"tartisma-kasrisirin-tarih-yazimi", tur:"tartisma",

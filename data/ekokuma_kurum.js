@@ -128,7 +128,8 @@ window.EKOKUMA_KURUM = [
     +"Süleymaniye külliyesi (1550-1557) sistemin doruk noktasıydı. 18. yüzyıldan itibaren medreseler 'hantallaşıp esnekliğini kaybetti', teknik eğitim Mühendishâne gibi ayrı askerî okullara kaydı. 19. yüzyıl ıslahat girişimleri kalıcı olmadı; 1924'teki Tevhîd-i Tedrîsat kanunuyla medreseler Maarif Nezâreti'ne devredildi ve kısa süre sonra kapatıldı.",
   kesinlik:"kesin",
   olay:["1470-01-01|Sahn-ı Semân","1924-03-03|Tevhîd-i Tedrîsat"],
-  kaynak:"TDV: medrese" },
+  kaynak:"TDV: medrese",
+  ic_not:"K6 MAC teyit turu 16.12 (H-170): Çelik-Özgencil 2012, pdf s.4  | Sonuc: 1470 (875) teyitli; Süleymaniye 1550-1557 ve 1924 bakılmadı." },
 
 // ── H-0056 · Osmanlı hukuk sistemi ──────────────────────────────────────────
 { id:"teknik-osmanli-hukuk-sistemi", baslik:"Osmanlı hukuk sistemi — kadı, şeriat ve kanun", tur:"teknik-bilimsel",
@@ -143,7 +144,8 @@ window.EKOKUMA_KURUM = [
     +"Hukukun ikinci ayağı fetva mekanizmasıydı: şeyhülislam (ya da yerel müftüler) hanefî fıkhına göre soruları cevaplar, bu fetvalar mahkemelerde ve idari kararlarda ağırlık taşırdı — kimi zaman padişahın tahttan indirilmesi gibi son derece siyasi konularda bile (bkz. ayrı kart: devlet kademeleri).",
   kesinlik:"kesin",
   olay:["1425-01-01|Molla Fenârî"],
-  kaynak:"TDV: kadi · seyhulislam" },
+  kaynak:"TDV: kadi · seyhulislam",
+  ic_not:"K6 MAC teyit turu 16.12 (H-172): DergiPark derleme makalesi, pdf s.2  | Sonuc: beratla atama çift teyit (Ortaylı'ya dayanır)." },
 
 // ── H-0075 · İltizam sistemi ─────────────────────────────────────────────────
 { id:"teknik-iltizam-sistemi", baslik:"İltizam sistemi — vergiyi satışa çıkaran devlet", tur:"teknik-bilimsel",
@@ -213,7 +215,8 @@ window.EKOKUMA_KURUM = [
     +"Vecihî Hasan Efendi (17. yüzyıl vakanüvisi) için denenen TDV sluğu (`vecihi`) ölü çıktı; alternatif slug aranmadı — `bulunamadı`, ayrı kart yazılmadı.",
   kesinlik:"kesin",
   olay:[],
-  kaynak:"TDV: naima · nesri · cevdet-pasa" },
+  kaynak:"TDV: naima · nesri · cevdet-pasa",
+  ic_not:"K6 MAC teyit turu 16.12 (H-175): E. Rossi, «Gevdet Pascià, Aḥmed», Treccani Enciclopedia Italiana  | Sonuc: 1895 ve vakanüvislik teyitli; Naîmâ ve Neşrî tarihleri bakılmadı." },
 
 { id:"kimdir-nesri", tur:"kimdir",
   ad:"Neşrî kimdi? — Türkçe yazan ilk 'eleştirel' Osmanlı tarihçisi",
@@ -287,6 +290,7 @@ window.EKOKUMA_KURUM = [
     +"Okunan TDV maddesine göre Fas hiçbir dönemde Eflak/Boğdan/Erdel/Kırım gibi haraç ödeyen bir tâbi statüsüne girmedi, resmî bir himaye anlaşması da kurulmadı — ilişki baştan sona iki bağımsız Müslüman devlet arasındaki diplomatik/dinî nezaket düzeyinde kaldı; açık bir savaş hâli de madde metninde geçmiyor (Vâdiülmehâzin bir Osmanlı-Fas savaşı değil, Fas'ın kendi taht mücadelesiydi).",
   kesinlik:"kesin",
   olay:["1554-01-01|Fas şehri","1578-08-04|Vâdiülmehâzin"],
-  kaynak:"TDV: fas" }
+  kaynak:"TDV: fas",
+  ic_not:"K6 MAC teyit turu 16.12 (H-171): İsmail Ceran, «Vâdilmehâzin Savaşı (4 Ağustos 1578)», Belleten, pdf s.1  | Sonuc: 1578 (4 Ağustos) teyitli; kartın 1631 ve 1830 iddiaları bakılmadı." }
 
 ];

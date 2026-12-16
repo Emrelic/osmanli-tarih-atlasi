@@ -142,7 +142,8 @@ window.EKOKUMA_MAKAM = [
     +"18. yüzyılda timar düzeni bozuldu, vergi iltizamla toplanmaya başladı; âyanlar güçlendi ve bazı yerlerde yerel hanedanlar kuruldu. II. Mahmud 1812'den itibaren merkezî otoriteyi yeniden kurmaya çalıştı: 1826'da eyaletler müşirliklere verildi, 1839 Tanzimatı'yla malî işler muhassıllara devredildi. 1864'te eyalet sistemi yerini vilâyetlere bıraktı.",
   kesinlik:"kesin",
   olay:["1362-09-01|Rumeli Beylerbeyliği","1393-01-01|Anadolu Beylerbeyliği","1864-11-08|Vilâyet"],
-  kaynak:"TDV: beylerbeyi (Mehmet İpşirli) · eyalet" },
+  kaynak:"TDV: beylerbeyi (Mehmet İpşirli) · eyalet",
+  ic_not:"K6 MAC teyit turu 16.12 (H-182): İlhan Gök, Mavi Atlas 9/1 (2021) 178-197, pdf s.2  | Sonuc: 32 eyalet TDV ile çift teyit; 1520 sancak sayıları ve 1640 vezirler okunmadı." },
 
 // ── 7 · Kapudan paşa ────────────────────────────────────────────────────────
 { id:"makam-kapudan-pasa-donanma-komutani", baslik:"Kapudan paşa — Gelibolu sancakbeyinden Bahriye Nâzırı'na", tur:"teknik-bilimsel",
