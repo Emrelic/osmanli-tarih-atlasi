@@ -302,7 +302,8 @@ window.EKOKUMA_P76B = [
     +"\"Ne yapmadığı için hal'edildi?\" sorusunun dürüst cevabı: mali çöküşü durduramadığı ve yetkiyi paylaşmayı reddettiği için. Ama hal'i yapan güç, bir halk hareketi ya da kurumsal bir denetim değil, sarayın içindeki bir ekipti — ve o ekip, dört ay sonra ikinci bir padişahı daha tahttan indirecekti.",
   kesinlik:"kesin",
   olay:["1876-05-30"],
-  kaynak:"TDV: abdulaziz (Cevdet Küçük) · midhat-pasa (Tufan Buzpınar, Gökhan Çetinsaya) · duyun-i-umumiyye (Cevdet Küçük, Tevfik Ertüzün)" },
+  kaynak:"TDV: abdulaziz (Cevdet Küçük) · midhat-pasa (Tufan Buzpınar, Gökhan Çetinsaya) · duyun-i-umumiyye (Cevdet Küçük, Tevfik Ertüzün)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, 30 Mayıs 1876 hal'i, 10-12 Mayıs medrese gösterileri ve Kara Halil Efendi'nin Midhat Paşa konağında hal fetvası): TDV (Abdülaziz, Midhat Paşa) + Satı (KMÜ Edebiyat Fak. Dergisi 5/1, 2022, s. 62-86). Borç rakamları ve fetva sorusunun tam sözleri bu turda karşılaştırılmadı." },
 
 { id:"abdulaziz-nasil-bilirdiniz", baslik:"Abdülaziz'i nasıl bilirdiniz? Hâmi mi, müsrif mi?", tur:"tartisma",
   kisa:"Millî kültürün hâmisi mi, imparatorluğu batıran müsrif mi? İki yargı da aynı sayfadan çıkar — çünkü ikisi de doğrudur, farklı yıllara bakarlar.",
@@ -544,7 +545,8 @@ window.EKOKUMA_P76B = [
     +"Hukuken ölmüş bir antlaşmanın siyasî ömrü çok daha uzun oldu: Ayastefanos'taki geniş sınır, sonraki kırk yıl boyunca Bulgar millî hedefinin haritası olarak yaşadı. 1885'te Doğu Rumeli'nin katılması, 1912-1913 Balkan savaşları ve I. Dünya Savaşı'ndaki tercihler bu haritayla açıklanır. Yani dört ay yaşamış bir metin, dört savaşın sebebi oldu.",
   kesinlik:"kesin",
   olay:["1878-03-03","1878-01-31"],
-  kaynak:"TDV: ayastefanos-antlasmasi (Ali İhsan Gencer) · berlin-antlasmasi (Ali İhsan Gencer) · doksanuc-harbi (Mahir Aydın)" },
+  kaynak:"TDV: ayastefanos-antlasmasi (Ali İhsan Gencer) · berlin-antlasmasi (Ali İhsan Gencer) · doksanuc-harbi (Mahir Aydın)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, Ayastefanos Antlaşması'nın 3 Mart 1878'de Yeşilköy'de 29 madde ile imzalanması ve 31 Ocak 1878 ateşkes teklifi): TDV (Ayastefanos, Berlin, Doksanüç Harbi) + Öztürk (Avrasya Uluslararası Araştırmalar Dergisi 6/15, 2018, s. 676-687). Berlin Kongresi'nin 13 Haziran 1878 açılışı ve Ege'ye uzanan Bulgaristan teyit edilmedi." },
 
 { id:"harp93-balkan-goc-dalgasi", baslik:"93 Harbi'nin Balkan göç dalgası", tur:"sebep-sonuc",
   kisa:"Savaşın en kalıcı sonucu sınır değil nüfustu: Balkanlar'dan gelen muhacirlerin sayısı İstanbul'da yüz binlerle anılır oldu ve Anadolu'nun yerleşim haritası değişti.",
