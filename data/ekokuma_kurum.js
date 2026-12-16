@@ -60,7 +60,8 @@ window.EKOKUMA_KURUM = [
     +"Padişah bizzat sefere çıkmadığında orduya tam yetkiyle kumanda eden vezire verilen unvandır — çoğunlukla sadrazamın kendisiydi, ama başka bir vezire de verilebilirdi; yetkisi padişah adına savaş ve barış kararı almaya kadar uzanırdı.",
   kesinlik:"kesin",
   olay:["1453-06-01|Çandarlı Halil","1425-01-01|Molla Fenârî"],
-  kaynak:"TDV: vezir · kazasker · defterdar · seyhulislam · kethuda" },
+  kaynak:"TDV: vezir · kazasker · defterdar · seyhulislam · kethuda",
+  ic_not:"kismi teyit (cift teyit DEGIL): Ipsirli, Osmanli Devletinde Kazaskerlik (XVII. yuzyila kadar), Belleten 1997 tam metin okundu: kurulus 762 (Anonim, Idris-i Bitlisi) ve 763 (Saadeddin) kayitlari, ilk kazasker Candarli Kara Halil, Fatih in son yilinda Rumeli ve Anadolu diye bolunme, Yavuz doneminde Arap-Acem kazaskerligi. Ancak Ipsirli TDV Kazasker maddesinin de yazaridir: bagimsiz kaynak sayilmaz. Vezir, defterdar, seyhulislam, kethuda kisimlari okunmadi." },
 
 // ── H-0032 · Osmanlı idari yapısı ve değişimi ───────────────────────────────
 { id:"teknik-osmanli-idari-yapi-degisimi", baslik:"Osmanlı idarî yapısı nasıl değişti? Divandan Bâbıâli'ye", tur:"teknik-bilimsel",
@@ -95,7 +96,8 @@ window.EKOKUMA_KURUM = [
     +"Kadıların bu yetkisi 19. yüzyıl ortasına kadar sürdü. 1851'de kurulan bir Fiyat Dairesi etkisiz kaldı, 1854'te yerini Şehremaneti'ne bağlı bir Narh Meclisi'ne bıraktı. 1856'ya gelindiğinde mahkeme sicillerinde fiyat kayıtları görünmez oldu ve sebze-meyve-ekmek dışındaki narh uygulamaları serbest piyasaya bırakılarak büyük ölçüde kaldırıldı.",
   kesinlik:"kesin",
   olay:["1640-01-01|narh defteri"],
-  kaynak:"TDV: narh" },
+  kaynak:"TDV: narh",
+  ic_not:"kismi teyit (cift teyit DEGIL): Bayrakci, Narh sistemi ve Ankarada bir narh kaydi ornegi (GTTAD 6/11, 2024, s. 166 vd.) kadinin narh vermesi, esnaf loncasi yoneticilerine birakilan kalemler (1640 defteri), muhtesibin denetimi, 1851 Es'ar Nezareti, 1854 Es'ar Meclisi, 1856 dan sicillerde narh kaydi yok, sebze-meyve ve ekmek disinda serbest; Kavak, Belgelerle Osmanli narh uygulamalari 1745-1813 (Fiscaoeconomia 2026): kadi, naib, muhtesib, kethuda rolleri. FARK: kurum adi Fiyat Dairesi/Narh Meclisi degil Es'ar Nezareti/Meclisi; iki defter sayisi dogrulanmadi." },
 
 // ── H-0052 · Tahrir defterleri ───────────────────────────────────────────────
 { id:"teknik-tahrir-defterleri", baslik:"Tahrir defterleri — imparatorluk kendini nasıl sayardı?", tur:"teknik-bilimsel",
@@ -199,7 +201,8 @@ window.EKOKUMA_KURUM = [
     +"Klasik dönemde üçünde de kalıcı Osmanlı garnizonu YOKTU (Eflak maddesi bunu açıkça belirtiyor); bu, kıyı kalelerine (Kefe vb.) doğrudan garnizon konan Kırım'la tezat oluşturur.",
   kesinlik:"kesin",
   olay:["1613-01-01|Bethlen Gábor","1716-01-01|Fenerli idare"],
-  kaynak:"TDV: eflak · bogdan · erdel" },
+  kaynak:"TDV: eflak · bogdan · erdel",
+  ic_not:"kismi teyit (cift teyit DEGIL): Xenopol, Istoria romanilor din Dacia Traiana IV (ed. III 1925, Rumence) Bogdan haraci Petru Aron 2000 altin, Petru Rares 12000 altin harac (3000 yerine), 500 Turk suvari muhafiz; Kovari, Erdely tortenete (1876, Macarca) Erdel yilligi 10000 altin, 1660 da 40000 altina cikarma sarti, vergi odenirse prens serbest secimi, Bethlen Gabor 1613 vezirin tanimasi ve Vaskapi uzerinden Osmanli ordusuyla girisi. Her olgu tek kaynakta; Eflak ve 1716 Fener atamasi okunmadi." },
 
 // ── H-0091a · Osmanlı tarihçiliğinin kaynakları (genel) ─────────────────────
 { id:"teknik-osmanli-tarihciligi-kaynaklari", baslik:"Osmanlı tarihçiliği ve kaynakları", tur:"teknik-bilimsel",
@@ -273,7 +276,8 @@ window.EKOKUMA_KURUM = [
     +"Bu bölgeler için aynı analiz henüz YAPILAMADI — `bulunamadı`, sonraki bir tura bırakılmalı.",
   kesinlik:"kesin",
   olay:["1516-01-01|Cezayir'in Osmanlı'ya bağlanması"],
-  kaynak:"TDV: cezayir" },
+  kaynak:"TDV: cezayir",
+  ic_not:"kismi teyit (cift teyit DEGIL): Grammont, Histoire d'Alger sous la domination turque (Paris 1887; Fransizca asil metin archive.org taramasi) Beylerbeyi 1510-1587, Pasalar 1587-1659, Deyler 1659-1830 donemlestirmesi ve Aghalarin 12 yil surmesi; Plantet, Correspondance des deys d'Alger I (Paris 1889) giris s. XX-XXII: 1659 Agha divani, 1671 secimle Dey, Pasa onursal. Kart 1659-1671 aga, 1671 dey ile uyusur. FARK: kartin 1518 baslangici, 1729-31 ve 1630 lardaki 20000 asker bu okumalarda dogrulanmadi." },
 
 // ── H-0094 · Osmanlı-Fas ilişkileri ─────────────────────────────────────────
 { id:"teknik-osmanli-fas-iliskileri", baslik:"Osmanlı-Fas ilişkileri", tur:"teknik-bilimsel",
