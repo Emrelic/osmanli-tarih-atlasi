@@ -226,9 +226,17 @@ seri("av-li-ch", modern("CHE-LIE"), [9.3, 47.15], ["hls"], "D",
 seri("av-li-at", modern("AUT-LIE"), [9.75, 47.15], ["hls"], "D", "geleneksel Vorarlberg sınırı; modern hat vekil.",
      [("habsburg", "liechtenstein", "1719-01-23", "1918-11-12"),
       ("avusturya-cumhuriyet", "liechtenstein", "1918-11-12", "1923-10-29")])
-for a, f, t in (("papalik", "1815-12-31", "1860-03-22"), ("sardinya-piyemonte", "1860-03-22", "1861-03-17"),
-                ("italya", "1861-03-17", "1923-10-29")):
-    seri("av-sm", modern("ITA-SMR"), [12.6, 43.95], ["trec_sm"], "D", "1463 kazanımlarından sonraki alan; modern hat vekil.",
+# Post-it #216: komsu zinciri Rimini kaydindan; 1797'den sonrasi kesintisiz (oncesi d1463-sm-papalik).
+for k, a, f, t in (("av-sm-a", "fransa-cumhuriyet", "1797-02-19", "1797-07-09"),
+                   ("av-sm-b", "italya-napolyon", "1797-07-09", "1799-04-27"),
+                   ("av-sm-c", "avusturya", "1799-04-27", "1800-06-04"),
+                   ("av-sm-d", "italya-napolyon", "1800-06-04", "1814-04-16"),
+                   ("av-sm-e", "avusturya", "1814-04-16", "1815-06-09"),
+                   ("av-sm", "papalik", "1815-06-09", "1860-03-18"),
+                   ("av-sm", "sardinya-piyemonte", "1860-03-18", "1861-03-17"),
+                   ("av-sm", "italya", "1861-03-17", "1946-06-18"),
+                   ("av-sm", "italya-cumhuriyeti", "1946-06-18", "2000-12-31")):
+    seri(k, modern("ITA-SMR"), [12.6, 43.95], ["trec_sm"], "D", "1463 kazanımlarından sonraki alan; modern hat vekil.",
          [(a, "san-marino", f, t)])
 FD = modern("DEU-FRA")
 seri("av-fr-baden", kes(FD, [7.586, 47.585], [8.19, 48.97], 20), [7.3, 48.3], ["paris"], "C",
