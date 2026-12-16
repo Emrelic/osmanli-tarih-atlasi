@@ -10,7 +10,7 @@ T = https://www.treccani.it/enciclopedia/ · DBI = Dizionario Biografico degli I
 - E-17 (m-013293) · KISMEN · tarafsızlık siyaseti 1718 Pasarofça sonrasına bağlanıyor; 1720 yılı görülmedi · EI Venezia (aynı adres)
 - E-18 (m-013664) · FARKLI GÜN (yıl) · Querini'nin tutuklanması 12/13 Ağustos 1761; inquisitorlerle açık çatışma 1758 sonrası; 1755'te bir "vaka" görülmedi · "nella notte tra il 12 e il 13 agosto 1761" · DBI Angelo Querini, T angelo-querini_(Dizionario-Biografico)/
 - E-19 (m-014040) · KISMEN (yıl doğru) · 6 Mart 1784 komutan atandı, 5 Ekim Susa'ya saldırdı; 1 Mayıs görülmedi · "Il 6 marzo 1784 fu nominato capitano straordinario" · DBI Angelo Emo, T angelo-emo_res-b26e58d3-87ec-11dc-8e9d-0016357eee51_(Dizionario-Biografico)/
-- E-20 (m-014310) · OKUNMADI · akademik sayfa okunamadı
+- E-20 (m-014310) · BULUNDU · 20 Nisan 1797 (akşam) · "Verso le ore 23.30 (2) del 20 aprile" (Laugier'nin gemisi Lido önünde) · "Domenico Pizzamano" makalesi, Nuovo Archivio Veneto n.s. 23 (1912; tarama OCR), https://archive.org/details/nuovoarchiviovenetons23
 - E-21 (m-010170) · BULUNDU (yıl) · 1488 · "demanda la protection de D. João II en 1488" · Éphaistos, https://journals.openedition.org/ephaistos/777 (not: EI Safi, Portekiz yerleşmesini 1508 diye verir)
 - E-22 (m-010989) · FARKLI GÜN (yıl) · 1536 (III. Christian'ın håndfestning'i) · "håndfestning av 1536" · Store norske leksikon, https://snl.no/Norgesparagrafen
 - E-23 (m-010597) · BULUNDU · 23 Ocak 1516 (Ferdinand'ın ölümü) · "Madrigalejo (Cáceres), 23.I.1516" · RAH Historia Hispánica, https://historia-hispanica.rah.es/biografias/16453-fernando-ii-de-aragon-y-v-de-castilla
@@ -34,7 +34,7 @@ T = https://www.treccani.it/enciclopedia/ · DBI = Dizionario Biografico degli I
 - E-41 (m-014745) · FARKLI GÜN · 15 Temmuz 1814 (şehre giriş) · "il nuovo duca entrava finalmente in città il 15 luglio" · DBI Francesco IV, T francesco-iv-d-austria-este-duca-di-modena-e-reggio_(Dizionario-Biografico)/
 - E-42 (m-003110) · BULUNDU (yıl) · 868 (Kont Vímara Peres, III. Alfonso devri) · "El año 868 el conde Vímara Pérez" · Antigüedad y Cristianismo XXVIII, https://revistas.um.es/ayc/article/download/380271/264531/1274861 pdf s.13
 - E-43 (m-003252) · BULUNDU (yıl) · 893 · "El año 893 el propio monarca Alfonso III" · aynı makale, pdf s.13
-- E-44 (m-002871) · OKUNMADI · yalnız arama özeti (8. yy sonu / 9. yy başı); RAH biyografisi açılmadı
+- E-44 (m-002871) · KISMEN · başkentin Oviedo'ya taşınma yılı RAH biyografisinin açılan metninde görülmedi (808 yalnız Cruz de los Ángeles bağışı) · RAH Historia Hispánica, https://historia-hispanica.rah.es/biografias/1313-alfonso-ii (810 teyitsiz)
 - E-45 (m-006759) · OKUNMADI · TDV yemen/zemar/resuliler'de 1226 yenilgisi görülmedi
 - E-46 (m-007741) · OKUNMADI
 - E-47 (m-010617) · BULUNDU · 28 Ağustos 1516 · "Osmanlı hâkimiyeti altına giren şehir (28 Ağustos 1516)" · TDV Halep, https://islamansiklopedisi.org.tr/halep
@@ -43,7 +43,7 @@ T = https://www.treccani.it/enciclopedia/ · DBI = Dizionario Biografico degli I
 - E-50 (m-014518) · OKUNMADI
 - E-51 (m-010852) · FARKLI GÜN · Doria 9 Eylül 1528'de Cenova önüne geldi (EI Genova: 13'ünde şehri aldı); 12 Eylül ve reform günü görülmedi · "il 9 settembre 1528" · EI Andrea Doria, T andrea-doria_(Enciclopedia-Italiana)/ ; T genova_(Enciclopedia-Italiana)/
 - E-52 (m-008996) · BULUNDU · 11 Mayıs 1395 · "L'11 maggio 1395 ... l'atteso riconoscimento fu concesso" · DBI Gian Galeazzo Visconti, T gian-galeazzo-visconti-duca-di-milano_(Dizionario-Biografico)/
-- E-53 (m-009681) · OKUNMADI · DBI Francesco Sforza okundu, 25 Mart 1450 cümlesi yakalanmadı
+- E-53 (m-009681) · FARKLI GÜN · 25 Mart görülmedi: 11 Mart 1450 meclis onayı; 22 Mart şehre giriş, dükalık simgeleri ve sadakat yemini; 24 Mart yerleşmek üzere dönüş · "Solo il giorno 22 di quel mese ... ricevette i simboli del potere" · DBI Francesco I Sforza, T francesco-i-sforza-duca-di-milano_(Dizionario-Biografico)/
 - E-54 (m-010970) · BULUNDU · 1/2 Kasım 1535 gecesi ölüm · "nella notte tra il 1° e il 2 nov. 1535" · DBI Francesco II Sforza, T francesco-ii-sforza-duca-di-milano_(Dizionario-Biografico)/
 - E-55 (m-013216) · BULUNDU (yıl) · 1714 (Rastatt, 7 Mart 1714) · "Fu conclusa il 7 marzo 1714" · EI Rastatt, T rastatt_(Enciclopedia-Italiana)/
 - E-56 (m-015678) · BULUNDU · 10 Kasım 1859 · "Le 10 novembre fut signée à Zurich la paix" · HLS Autriche, https://hls-dhs-dss.ch/fr/articles/046995/
@@ -84,4 +84,4 @@ T = https://www.treccani.it/enciclopedia/ · DBI = Dizionario Biografico degli I
 - E-91 (m-012979) · OKUNMADI · aday: Sevilla 1692, II. cilt (yalnız arama özeti; sayfalar 403)
 - E-92 (m-014107) · BULUNDU · 30 Temmuz 1789 · "lasciò Cadice il 30 luglio 1789" · DBI Alessandro Malaspina, T alessandro-malaspina_(Dizionario-Biografico)/
 - E-93 (m-016713) · BULUNDU · 10 Aralık 1906 (ödül töreni konuşması) · "on December 10, 1906" · https://www.nobelprize.org/prizes/medicine/1906/ceremony-speech/
-- E-94 (m-008678) · OKUNMADI
+- E-94 (m-008678) · BULUNDU (yıl) · 773 H (1371-72); gün yok · "773 (1371-72) yılında İbnü’ş-Şâtır Emeviyye Camii’nin kuzeye bakan minaresine büyük bir güneş saati yapmıştı" · TDV ibnus-satir
