@@ -187,7 +187,7 @@ window.GORSEL_MADDE = [
   {
     id:            "1718-01-01-lale-devri-sultan-ahmed",
     tur:           "madde",
-    olay:          ["1718-01-01", "1730-09-25"],
+    olay:          ["1718-01-01", "1730-09-28"],
     url:           "assets/gorseller/1718-01-01-lale-devri-sultan-ahmed.jpg",
     baslik:        "Lâle Devri — Levni minyatürü, Surnâme-i Vehbî",
     gorsel_alt:    "III. Ahmed'in şehzadelerin sünnet şenliğinde halka altın para saçtığını gösteren, Levni'nin Surnâme-i Vehbî'sinden bir minyatür",
