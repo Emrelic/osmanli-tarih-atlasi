@@ -30,18 +30,19 @@
 //    Bu yüzden damgada `yuruyus` alanı EN ÖNEMLİ alandır.
 
 window.KOSU_DAMGA = {
+  // KOŞU 1216 (MacAir): ~/atlas-kosu-1216.noindex/{zaman,bayraklar,taban}.txt; bayraklar 1210 ile aynı.
   // KOŞU 25 ELLE yazıldı (HAVVA, 15 Ekim 2026). KOŞU 22-24 çıktıları da yayına indi ama bu dosya
   // GÜNCELLENMEDİ (Emre sitede "KOŞU 21" gördü, 15 Ekim). Değerler atlas-kosu25/kosu25-20261015-002715
   // -bayraklar.log ve aynı koşunun logundan birebir okundu. Çıktı commit'i: e2ca9be62 (yayın r12414).
   // KOŞU 1210 ELLE yazıldı (MacAir, 10 Aralık 2026). Değerler ~/atlas-kosu-1210.noindex/zaman.txt,
   // bayraklar.txt ve taban.txt dosyalarından birebir okundu. Sıra numarası VERİLMEDİ: Mac koşuları
   // (kosu-1203, kosu-1208, kosu-1210) numaralı diziye bağlanmadı; "1210" koşu kimliğinin gün kısmıdır.
-  no: "1210",                     // koşu kimliği kosu-1210-032345 — arayüzde "KOŞU 1210"
-  tarih: "2026-12-10",             // koşunun bittiği gün
+  no: "1216",                     // koşu kimliği kosu-1216-022738 — arayüzde "KOŞU 1216"
+  tarih: "2026-12-16",             // koşunun bittiği gün
   makine: "MACAIR",                // koşuyu KOŞTURAN makine
-  commit: "1cc7975b",              // koşu ağacı (dal kosu-hazirlik-1210): motor dalı 225de1a30 + main 69df9a8fb + dolgu.py 7d23fa704
-  temel: "69df9a8f",               // koşunun girdi temeli = origin/main
-  sure: "14 sa 10 dk",             // motor 03:23→10:00 (çıkış 0) + Ⓑ dolgu 10:00→17:33 (çıkış 0, 5 işçi)
+  commit: "6d88c560",              // koşu ağacı = origin/main 6d88c5603 (1215j)
+  temel: "6d88c560",               // koşunun girdi temeli = origin/main
+  sure: "18 sa 3 dk",              // motor 02:27→10:28 (çıkış 0) + Ⓑ dolgu 10:28→20:30 (çıkış 0, 5 işçi)
   bayraklar: {
     yuruyus: true,                 // MOTOR_YURUYUS=1
     yuruyus_saat: 40,              // MOTOR_YURUYUS_SAAT=40
