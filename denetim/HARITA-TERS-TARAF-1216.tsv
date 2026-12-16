@@ -1,0 +1,843 @@
+kesit	hat_id	yerlesim	lon	lat	sahip	taraflar	beklenen_yan	bulunan_yan	mesafe_km	durum	dosya
+1890-06-15	d1847-osm-kacar-erzurum	Bacirge (Esendere)	44.601	37.7114	osmanli	osmanli|kacar	sag	sol	0.32	TERS+HATTA<2km	yerlesimler_sinir_dogu.js
+1890-06-15	d1923-ca-us-dogu	Sault Ste. Marie (Ontario)	-84.3362	46.5063	kanada	kanada|abd	sag	sol	0.85	TERS+HATTA<2km	yerlesimler_kamerika.js
+1890-06-15	d1923-ch-de	Konstanz	9.175	47.66	almanya	isvicre|almanya	sol	sag	1.15	TERS+HATTA<2km	yerlesimler_avrupa.js
+1890-06-15	d1923-ch-de	Basel	7.588	47.559	isvicre	isvicre|almanya	sag	sol	1.75	TERS+HATTA<2km	yerlesimler_avrupa.js
+1890-06-15	g3-bg-ro-tuna-p3	Oltenița	26.637	44.087	romanya-kralligi	bulgaristan-prensligi|romanya-kralligi	sol	sag	0.38	TERS+HATTA<2km	yerlesimler_ek29.js
+1890-06-15	g3-bg-ro-tuna-p3	Corabia	24.503	43.775	romanya-kralligi	bulgaristan-prensligi|romanya-kralligi	sol	sag	2.47	TERS	yerlesimler_ek29.js
+1890-06-15	g4-rus-ir-DEGISTI-aras-talis	Culfa	45.63	38.955	rusya	rusya|kacar	sag	sol	0.05	TERS+HATTA<2km	yerlesimler.js
+1895-06-15	d1847-osm-kacar-erzurum	Bacirge (Esendere)	44.601	37.7114	osmanli	osmanli|kacar	sag	sol	0.32	TERS+HATTA<2km	yerlesimler_sinir_dogu.js
+1895-06-15	d1923-ca-us-dogu	Sault Ste. Marie (Ontario)	-84.3362	46.5063	kanada	kanada|abd	sag	sol	0.85	TERS+HATTA<2km	yerlesimler_kamerika.js
+1895-06-15	d1923-ch-de	Konstanz	9.175	47.66	almanya	isvicre|almanya	sol	sag	1.15	TERS+HATTA<2km	yerlesimler_avrupa.js
+1895-06-15	d1923-ch-de	Basel	7.588	47.559	isvicre	isvicre|almanya	sag	sol	1.75	TERS+HATTA<2km	yerlesimler_avrupa.js
+1895-06-15	g3-bg-ro-tuna-p3	Oltenița	26.637	44.087	romanya-kralligi	bulgaristan-prensligi|romanya-kralligi	sol	sag	0.38	TERS+HATTA<2km	yerlesimler_ek29.js
+1895-06-15	g3-bg-ro-tuna-p3	Corabia	24.503	43.775	romanya-kralligi	bulgaristan-prensligi|romanya-kralligi	sol	sag	2.47	TERS	yerlesimler_ek29.js
+1895-06-15	g3-rus-ir-DEGISTI-aras-talis-1893	Culfa	45.63	38.955	rusya	rusya|kacar	sag	sol	0.05	TERS+HATTA<2km	yerlesimler.js
+1898-06-15	d1847-osm-kacar-erzurum	Bacirge (Esendere)	44.601	37.7114	osmanli	osmanli|kacar	sag	sol	0.32	TERS+HATTA<2km	yerlesimler_sinir_dogu.js
+1898-06-15	d1923-ca-us-dogu	Sault Ste. Marie (Ontario)	-84.3362	46.5063	kanada	kanada|abd	sag	sol	0.85	TERS+HATTA<2km	yerlesimler_kamerika.js
+1898-06-15	d1923-ch-de	Konstanz	9.175	47.66	almanya	isvicre|almanya	sol	sag	1.15	TERS+HATTA<2km	yerlesimler_avrupa.js
+1898-06-15	d1923-ch-de	Basel	7.588	47.559	isvicre	isvicre|almanya	sag	sol	1.75	TERS+HATTA<2km	yerlesimler_avrupa.js
+1898-06-15	g3-bg-ro-tuna-p3	Oltenița	26.637	44.087	romanya-kralligi	bulgaristan-prensligi|romanya-kralligi	sol	sag	0.38	TERS+HATTA<2km	yerlesimler_ek29.js
+1898-06-15	g3-bg-ro-tuna-p3	Corabia	24.503	43.775	romanya-kralligi	bulgaristan-prensligi|romanya-kralligi	sol	sag	2.47	TERS	yerlesimler_ek29.js
+1898-06-15	g3-rus-ir-DEGISTI-aras-talis-1893	Culfa	45.63	38.955	rusya	rusya|kacar	sag	sol	0.05	TERS+HATTA<2km	yerlesimler.js
+1900-06-15	d1847-osm-kacar-erzurum	Bacirge (Esendere)	44.601	37.7114	osmanli	osmanli|kacar	sag	sol	0.32	TERS+HATTA<2km	yerlesimler_sinir_dogu.js
+1900-06-15	d1922-portekiz-moz-ingiliz-gune-1	Zumbo	30.45	-15.61	portekiz-mozambik	portekiz-mozambik|ingiliz-guney-rodezya	sol	sag	3.1	TERS	yerlesimler_afrika2.js
+1900-06-15	d1923-ca-us-dogu	Sault Ste. Marie (Ontario)	-84.3362	46.5063	kanada	kanada|abd	sag	sol	0.85	TERS+HATTA<2km	yerlesimler_kamerika.js
+1900-06-15	d1923-ch-de	Konstanz	9.175	47.66	almanya	isvicre|almanya	sol	sag	1.15	TERS+HATTA<2km	yerlesimler_avrupa.js
+1900-06-15	d1923-ch-de	Basel	7.588	47.559	isvicre	isvicre|almanya	sag	sol	1.75	TERS+HATTA<2km	yerlesimler_avrupa.js
+1900-06-15	g3-bg-ro-tuna-p3	Oltenița	26.637	44.087	romanya-kralligi	bulgaristan-prensligi|romanya-kralligi	sol	sag	0.38	TERS+HATTA<2km	yerlesimler_ek29.js
+1900-06-15	g3-bg-ro-tuna-p3	Corabia	24.503	43.775	romanya-kralligi	bulgaristan-prensligi|romanya-kralligi	sol	sag	2.47	TERS	yerlesimler_ek29.js
+1900-06-15	g3-rus-ir-DEGISTI-aras-talis-1893	Culfa	45.63	38.955	rusya	rusya|kacar	sag	sol	0.05	TERS+HATTA<2km	yerlesimler.js
+1905-06-15	d1847-osm-kacar-erzurum	Bacirge (Esendere)	44.601	37.7114	osmanli	osmanli|kacar	sag	sol	0.32	TERS+HATTA<2km	yerlesimler_sinir_dogu.js
+1905-06-15	d1922-portekiz-moz-ingiliz-gune-1	Zumbo	30.45	-15.61	portekiz-mozambik	portekiz-mozambik|ingiliz-guney-rodezya	sol	sag	3.1	TERS	yerlesimler_afrika2.js
+1905-06-15	d1923-ca-us-dogu	Sault Ste. Marie (Ontario)	-84.3362	46.5063	kanada	kanada|abd	sag	sol	0.85	TERS+HATTA<2km	yerlesimler_kamerika.js
+1905-06-15	d1923-ch-de	Konstanz	9.175	47.66	almanya	isvicre|almanya	sol	sag	1.15	TERS+HATTA<2km	yerlesimler_avrupa.js
+1905-06-15	d1923-ch-de	Basel	7.588	47.559	isvicre	isvicre|almanya	sag	sol	1.75	TERS+HATTA<2km	yerlesimler_avrupa.js
+1905-06-15	g3-bg-ro-tuna-p3	Oltenița	26.637	44.087	romanya-kralligi	bulgaristan-prensligi|romanya-kralligi	sol	sag	0.38	TERS+HATTA<2km	yerlesimler_ek29.js
+1905-06-15	g3-bg-ro-tuna-p3	Corabia	24.503	43.775	romanya-kralligi	bulgaristan-prensligi|romanya-kralligi	sol	sag	2.47	TERS	yerlesimler_ek29.js
+1905-06-15	g3-rus-ir-DEGISTI-aras-talis-1893	Culfa	45.63	38.955	rusya	rusya|kacar	sag	sol	0.05	TERS+HATTA<2km	yerlesimler.js
+1910-06-15	d1847-osm-kacar-erzurum	Bacirge (Esendere)	44.601	37.7114	osmanli	osmanli|kacar	sag	sol	0.32	TERS+HATTA<2km	yerlesimler_sinir_dogu.js
+1910-06-15	d1909-osm-bg-eski	Malak Dervent (Lalkovo)	26.7201	42.0752	osmanli	osmanli|bulgaristan-kralligi	sag	sol	11.23	TERS	yerlesimler_sinir_kuzey.js
+1910-06-15	d1909-osm-bg-eski	Umur Fakih (Fakia)	27.0859	42.1899	osmanli	osmanli|bulgaristan-kralligi	sag	sol	12.03	TERS	yerlesimler_sinir_kuzey.js
+1910-06-15	d1922-portekiz-moz-ingiliz-gune-1	Zumbo	30.45	-15.61	portekiz-mozambik	portekiz-mozambik|ingiliz-guney-rodezya	sol	sag	3.1	TERS	yerlesimler_afrika2.js
+1910-06-15	d1923-ca-us-dogu	Sault Ste. Marie (Ontario)	-84.3362	46.5063	kanada	kanada|abd	sag	sol	0.85	TERS+HATTA<2km	yerlesimler_kamerika.js
+1910-06-15	d1923-ch-de	Konstanz	9.175	47.66	almanya	isvicre|almanya	sol	sag	1.15	TERS+HATTA<2km	yerlesimler_avrupa.js
+1910-06-15	d1923-ch-de	Basel	7.588	47.559	isvicre	isvicre|almanya	sag	sol	1.75	TERS+HATTA<2km	yerlesimler_avrupa.js
+1910-06-15	g2-hd-pt-orta-1908	Maucatar	125.235	-9.237	hollanda-dogu-hint	hollanda-dogu-hint|portekiz	sag	sol	10.9	TERS	yerlesimler_a78_asya.js
+1910-06-15	g3-bg-ro-tuna-p4	Oltenița	26.637	44.087	romanya-kralligi	bulgaristan-kralligi|romanya-kralligi	sol	sag	0.38	TERS+HATTA<2km	yerlesimler_ek29.js
+1910-06-15	g3-bg-ro-tuna-p4	Corabia	24.503	43.775	romanya-kralligi	bulgaristan-kralligi|romanya-kralligi	sol	sag	2.47	TERS	yerlesimler_ek29.js
+1910-06-15	g3-rus-ir-DEGISTI-aras-talis-1893	Culfa	45.63	38.955	rusya	rusya|kacar	sag	sol	0.05	TERS+HATTA<2km	yerlesimler.js
+1922-06-15	d1922-portekiz-moz-ingiliz-gune-1	Zumbo	30.45	-15.61	portekiz-mozambik	portekiz-mozambik|ingiliz-guney-rodezya	sol	sag	3.1	TERS	yerlesimler_afrika2.js
+1922-06-15	d1923-bg-ro-tuna	Corabia	24.503	43.775	romanya-kralligi	bulgaristan-kralligi|romanya-kralligi	sol	sag	2.47	TERS	yerlesimler_ek29.js
+1922-06-15	d1923-ca-us-dogu	Sault Ste. Marie (Ontario)	-84.3362	46.5063	kanada	kanada|abd	sag	sol	0.85	TERS+HATTA<2km	yerlesimler_kamerika.js
+1922-06-15	d1923-ch-de	Konstanz	9.175	47.66	almanya	isvicre|almanya	sol	sag	1.15	TERS+HATTA<2km	yerlesimler_avrupa.js
+1922-06-15	d1923-ch-de	Basel	7.588	47.559	isvicre	isvicre|almanya	sag	sol	1.75	TERS+HATTA<2km	yerlesimler_avrupa.js
+1922-06-15	d1923-cs-pl-1	Ostrava (Mährisch Ostrau)	18.282	49.835	cekoslovakya	cekoslovakya|polonya	sag	sol	10.95	TERS	yerlesimler_avrupa.js
+1922-06-15	d1923-fi-se	Tornio	24.1436	65.8482	finlandiya	finlandiya|isvec	sag	sol	0.38	TERS+HATTA<2km	yerlesimler_ek8.js
+1922-06-15	d1923-filistin-misir	Taba	34.8957	29.492	misir-kralligi	misir-kralligi|filistin-mandasi	sol	sag	0.9	TERS+HATTA<2km	yerlesimler_ek28.js
+1922-06-15	d1923-gr-al	Delvine	20.0972	39.95	arnavutluk-bagimsiz	yunanistan|arnavutluk-bagimsiz	sag	sol	17.59	TERS	yerlesimler_epir.js
+1922-06-15	d1923-ro-su	Akkirman	30.3431	46.1968	romanya-kralligi	romanya-kralligi|sovyet-rusya	sag	sol	14.84	TERS	yerlesimler.js
+1922-06-15	d1923-ro-yu-tuna	Turnu Severin	22.656	44.632	romanya-kralligi	romanya-kralligi|yugoslavya	sol	sag	0.27	TERS+HATTA<2km	yerlesimler.js
+1922-06-15	d1923-sscb-ir-DEGISTI-aras-talis	Culfa	45.63	38.955	sovyet-rusya	sovyet-rusya|kacar	sag	sol	0.05	TERS+HATTA<2km	yerlesimler.js
+1922-06-15	d1923-tr-sscb-gurcistan	Sarp	41.545	41.517	tbmm-turkiye	tbmm-turkiye|sovyet-rusya	sag	sol	1.03	TERS+HATTA<2km	yerlesimler_ek27.js
+1922-06-15	d1923-tr-sy-dogu	Ayn el-Arab (Kobani)	38.353	36.891	suriye-lubnan-mandasi	tbmm-turkiye|suriye-lubnan-mandasi	sol	sag	0.49	TERS+HATTA<2km	yerlesimler_ek25.js
+1925-06-15	d1923-ca-us-dogu	Sault Ste. Marie (Ontario)	-84.3362	46.5063	kanada	kanada|abd	sag	sol	0.85	TERS+HATTA<2km	yerlesimler_kamerika.js
+1925-06-15	d1923-ch-de	Konstanz	9.175	47.66	almanya	isvicre|almanya	sol	sag	1.15	TERS+HATTA<2km	yerlesimler_avrupa.js
+1925-06-15	d1923-ch-de	Basel	7.588	47.559	isvicre	isvicre|almanya	sag	sol	1.75	TERS+HATTA<2km	yerlesimler_avrupa.js
+1925-06-15	d1923-filistin-misir	Taba	34.8957	29.492	misir-kralligi	misir-kralligi|filistin-mandasi	sol	sag	0.9	TERS+HATTA<2km	yerlesimler_ek28.js
+1925-06-15	d1925-ingiltere-irlanda-serb-1	Monaghan	-6.969	54.249	irlanda-serbest-devlet	ingiltere|irlanda-serbest-devlet	sag	sol	6.46	TERS	yerlesimler_avrupa.js
+1925-06-15	d1950-honduras-cum-el-salvador-	La Unión (El Salvador)	-87.843	13.337	el-salvador-cumhuriyeti	honduras-cumhuriyeti|el-salvador-cumhuriyeti	sag	sol	8.23	TERS	yerlesimler_halef_1946.js
+1925-06-15	d1950-portekiz-moz-ingiliz-gune-1	Zumbo	30.45	-15.61	portekiz-mozambik	portekiz-mozambik|ingiliz-guney-rodezya	sol	sag	3.1	TERS	yerlesimler_afrika2.js
+1938-06-15	d1923-ca-us-dogu	Sault Ste. Marie (Ontario)	-84.3362	46.5063	kanada	kanada|abd	sag	sol	0.85	TERS+HATTA<2km	yerlesimler_kamerika.js
+1938-06-15	d1923-filistin-misir	Taba	34.8957	29.492	misir-kralligi	misir-kralligi|filistin-mandasi	sol	sag	0.9	TERS+HATTA<2km	yerlesimler_ek28.js
+1938-06-15	d1950-honduras-cum-el-salvador-	La Unión (El Salvador)	-87.843	13.337	el-salvador-cumhuriyeti	honduras-cumhuriyeti|el-salvador-cumhuriyeti	sag	sol	8.23	TERS	yerlesimler_halef_1946.js
+1938-06-15	d1950-ingiltere-irlanda-cumh-1	Monaghan	-6.969	54.249	irlanda-cumhuriyeti	ingiltere|irlanda-cumhuriyeti	sag	sol	6.46	TERS	yerlesimler_avrupa.js
+1938-06-15	d1950-portekiz-moz-ingiliz-gune-1	Zumbo	30.45	-15.61	portekiz-mozambik	portekiz-mozambik|ingiliz-guney-rodezya	sol	sag	3.1	TERS	yerlesimler_afrika2.js
+1938-06-15	d2000-ir-tr	Bacirge (Esendere)	44.601	37.7114	turkiye-cumhuriyeti	iran|turkiye-cumhuriyeti	sag	sol	0.32	TERS+HATTA<2km	yerlesimler_sinir_dogu.js
+1950-06-15	d1923-ca-us-dogu	Sault Ste. Marie (Ontario)	-84.3362	46.5063	kanada	kanada|abd	sag	sol	0.85	TERS+HATTA<2km	yerlesimler_kamerika.js
+1950-06-15	d1950-bulgaristan--romanya-halk-k6	Mangalya (Mangalia)	28.583	43.817	romanya-halk	bulgaristan-halk|romanya-halk	sag	sol	8.43	TERS	yerlesimler_ek29.js
+1950-06-15	d1950-honduras-cum-el-salvador-	La Unión (El Salvador)	-87.843	13.337	el-salvador-cumhuriyeti	honduras-cumhuriyeti|el-salvador-cumhuriyeti	sag	sol	8.23	TERS	yerlesimler_halef_1946.js
+1950-06-15	d1950-ingiltere-irlanda-cumh-1	Monaghan	-6.969	54.249	irlanda-cumhuriyeti	ingiltere|irlanda-cumhuriyeti	sag	sol	6.46	TERS	yerlesimler_avrupa.js
+1950-06-15	d1950-lubnan-cumhu-israil-devle-k2	Akkâ	35.082	32.928	israil-devleti	lubnan-cumhuriyeti|israil-devleti	sag	sol	18.03	TERS	yerlesimler.js
+1950-06-15	d1950-portekiz-moz-ingiliz-gune-1	Zumbo	30.45	-15.61	portekiz-mozambik	portekiz-mozambik|ingiliz-guney-rodezya	sol	sag	3.1	TERS	yerlesimler_afrika2.js
+1950-06-15	d2000-ir-tr	Bacirge (Esendere)	44.601	37.7114	turkiye-cumhuriyeti	iran|turkiye-cumhuriyeti	sag	sol	0.32	TERS+HATTA<2km	yerlesimler_sinir_dogu.js
+1955-06-15	d1923-ca-us-dogu	Sault Ste. Marie (Ontario)	-84.3362	46.5063	kanada	kanada|abd	sag	sol	0.85	TERS+HATTA<2km	yerlesimler_kamerika.js
+1955-06-15	d1950-bulgaristan--romanya-halk-k6	Mangalya (Mangalia)	28.583	43.817	romanya-halk	bulgaristan-halk|romanya-halk	sag	sol	8.43	TERS	yerlesimler_ek29.js
+1955-06-15	d1950-honduras-cum-el-salvador-	La Unión (El Salvador)	-87.843	13.337	el-salvador-cumhuriyeti	honduras-cumhuriyeti|el-salvador-cumhuriyeti	sag	sol	8.23	TERS	yerlesimler_halef_1946.js
+1955-06-15	d1950-ingiltere-irlanda-cumh-1	Monaghan	-6.969	54.249	irlanda-cumhuriyeti	ingiltere|irlanda-cumhuriyeti	sag	sol	6.46	TERS	yerlesimler_avrupa.js
+1955-06-15	d1950-lubnan-cumhu-israil-devle-k2	Akkâ	35.082	32.928	israil-devleti	lubnan-cumhuriyeti|israil-devleti	sag	sol	18.03	TERS	yerlesimler.js
+1955-06-15	d2000-ir-tr	Bacirge (Esendere)	44.601	37.7114	turkiye-cumhuriyeti	iran|turkiye-cumhuriyeti	sag	sol	0.32	TERS+HATTA<2km	yerlesimler_sinir_dogu.js
+1960-06-15	d1950-bulgaristan--romanya-halk-k6	Mangalya (Mangalia)	28.583	43.817	romanya-halk	bulgaristan-halk|romanya-halk	sag	sol	8.43	TERS	yerlesimler_ek29.js
+1960-06-15	d1950-honduras-cum-el-salvador-	La Unión (El Salvador)	-87.843	13.337	el-salvador-cumhuriyeti	honduras-cumhuriyeti|el-salvador-cumhuriyeti	sag	sol	8.23	TERS	yerlesimler_halef_1946.js
+1960-06-15	d1950-ingiltere-irlanda-cumh-1	Monaghan	-6.969	54.249	irlanda-cumhuriyeti	ingiltere|irlanda-cumhuriyeti	sag	sol	6.46	TERS	yerlesimler_avrupa.js
+1960-06-15	d1950-lubnan-cumhu-israil-devle-k2	Akkâ	35.082	32.928	israil-devleti	lubnan-cumhuriyeti|israil-devleti	sag	sol	18.03	TERS	yerlesimler.js
+1960-06-15	d1965-abd-kanada-7	Sault Ste. Marie (Ontario)	-84.3362	46.5063	kanada	abd|kanada	sag	sol	0.85	TERS+HATTA<2km	yerlesimler_kamerika.js
+1960-06-15	d2000-ir-tr	Bacirge (Esendere)	44.601	37.7114	turkiye-cumhuriyeti	iran|turkiye-cumhuriyeti	sag	sol	0.32	TERS+HATTA<2km	yerlesimler_sinir_dogu.js
+1965-06-15	d1950-bulgaristan--romanya-halk-k6	Mangalya (Mangalia)	28.583	43.817	romanya-halk	bulgaristan-halk|romanya-halk	sag	sol	8.43	TERS	yerlesimler_ek29.js
+1965-06-15	d1950-honduras-cum-el-salvador-	La Unión (El Salvador)	-87.843	13.337	el-salvador-cumhuriyeti	honduras-cumhuriyeti|el-salvador-cumhuriyeti	sag	sol	8.23	TERS	yerlesimler_halef_1946.js
+1965-06-15	d1950-ingiltere-irlanda-cumh-1	Monaghan	-6.969	54.249	irlanda-cumhuriyeti	ingiltere|irlanda-cumhuriyeti	sag	sol	6.46	TERS	yerlesimler_avrupa.js
+1965-06-15	d1950-lubnan-cumhu-israil-devle-k2	Akkâ	35.082	32.928	israil-devleti	lubnan-cumhuriyeti|israil-devleti	sag	sol	18.03	TERS	yerlesimler.js
+1965-06-15	d1965-abd-kanada-7	Sault Ste. Marie (Ontario)	-84.3362	46.5063	kanada	abd|kanada	sag	sol	0.85	TERS+HATTA<2km	yerlesimler_kamerika.js
+1965-06-15	d1965gb-senegal-moritanya	Saint-Louis (Ndar)	-16.51	16.03	moritanya	senegal|moritanya	sag	sol	0.2	TERS+HATTA<2km	yerlesimler_afrika2.js
+1965-06-15	d1965gb-senegal-moritanya	Kaedi	-13.5	16.15	senegal	senegal|moritanya	sol	sag	1.1	TERS+HATTA<2km	yerlesimler_afrika2.js
+1965-06-15	d2000-ir-tr	Bacirge (Esendere)	44.601	37.7114	turkiye-cumhuriyeti	iran|turkiye-cumhuriyeti	sag	sol	0.32	TERS+HATTA<2km	yerlesimler_sinir_dogu.js
+1970-06-15	d1950-bulgaristan--romanya-halk-k6	Mangalya (Mangalia)	28.583	43.817	romanya-halk	bulgaristan-halk|romanya-halk	sag	sol	8.43	TERS	yerlesimler_ek29.js
+1970-06-15	d1950-honduras-cum-el-salvador-	La Unión (El Salvador)	-87.843	13.337	el-salvador-cumhuriyeti	honduras-cumhuriyeti|el-salvador-cumhuriyeti	sag	sol	8.23	TERS	yerlesimler_halef_1946.js
+1970-06-15	d1950-ingiltere-irlanda-cumh-1	Monaghan	-6.969	54.249	irlanda-cumhuriyeti	ingiltere|irlanda-cumhuriyeti	sag	sol	6.46	TERS	yerlesimler_avrupa.js
+1970-06-15	d1965-abd-kanada-7	Sault Ste. Marie (Ontario)	-84.3362	46.5063	kanada	abd|kanada	sag	sol	0.85	TERS+HATTA<2km	yerlesimler_kamerika.js
+1970-06-15	d1965gb-senegal-moritanya	Saint-Louis (Ndar)	-16.51	16.03	moritanya	senegal|moritanya	sag	sol	0.2	TERS+HATTA<2km	yerlesimler_afrika2.js
+1970-06-15	d1965gb-senegal-moritanya	Kaedi	-13.5	16.15	senegal	senegal|moritanya	sol	sag	1.1	TERS+HATTA<2km	yerlesimler_afrika2.js
+1970-06-15	d2000-ir-tr	Bacirge (Esendere)	44.601	37.7114	turkiye-cumhuriyeti	iran|turkiye-cumhuriyeti	sag	sol	0.32	TERS+HATTA<2km	yerlesimler_sinir_dogu.js
+1975-06-15	d1950-bulgaristan--romanya-halk-k6	Mangalya (Mangalia)	28.583	43.817	romanya-halk	bulgaristan-halk|romanya-halk	sag	sol	8.43	TERS	yerlesimler_ek29.js
+1975-06-15	d1950-honduras-cum-el-salvador-	La Unión (El Salvador)	-87.843	13.337	el-salvador-cumhuriyeti	honduras-cumhuriyeti|el-salvador-cumhuriyeti	sag	sol	8.23	TERS	yerlesimler_halef_1946.js
+1975-06-15	d1950-ingiltere-irlanda-cumh-1	Monaghan	-6.969	54.249	irlanda-cumhuriyeti	ingiltere|irlanda-cumhuriyeti	sag	sol	6.46	TERS	yerlesimler_avrupa.js
+1975-06-15	d1965-abd-kanada-7	Sault Ste. Marie (Ontario)	-84.3362	46.5063	kanada	abd|kanada	sag	sol	0.85	TERS+HATTA<2km	yerlesimler_kamerika.js
+1975-06-15	d1965gb-senegal-moritanya	Saint-Louis (Ndar)	-16.51	16.03	moritanya	senegal|moritanya	sag	sol	0.2	TERS+HATTA<2km	yerlesimler_afrika2.js
+1975-06-15	d1965gb-senegal-moritanya	Kaedi	-13.5	16.15	senegal	senegal|moritanya	sol	sag	1.1	TERS+HATTA<2km	yerlesimler_afrika2.js
+1975-06-15	d2000-ir-tr	Bacirge (Esendere)	44.601	37.7114	turkiye-cumhuriyeti	iran|turkiye-cumhuriyeti	sag	sol	0.32	TERS+HATTA<2km	yerlesimler_sinir_dogu.js
+1980-06-15	d1950-bulgaristan--romanya-halk-k6	Mangalya (Mangalia)	28.583	43.817	romanya-halk	bulgaristan-halk|romanya-halk	sag	sol	8.43	TERS	yerlesimler_ek29.js
+1980-06-15	d1950-honduras-cum-el-salvador-	La Unión (El Salvador)	-87.843	13.337	el-salvador-cumhuriyeti	honduras-cumhuriyeti|el-salvador-cumhuriyeti	sag	sol	8.23	TERS	yerlesimler_halef_1946.js
+1980-06-15	d1950-ingiltere-irlanda-cumh-1	Monaghan	-6.969	54.249	irlanda-cumhuriyeti	ingiltere|irlanda-cumhuriyeti	sag	sol	6.46	TERS	yerlesimler_avrupa.js
+1980-06-15	d1965-abd-kanada-7	Sault Ste. Marie (Ontario)	-84.3362	46.5063	kanada	abd|kanada	sag	sol	0.85	TERS+HATTA<2km	yerlesimler_kamerika.js
+1980-06-15	d1965gb-senegal-moritanya	Saint-Louis (Ndar)	-16.51	16.03	moritanya	senegal|moritanya	sag	sol	0.2	TERS+HATTA<2km	yerlesimler_afrika2.js
+1980-06-15	d1965gb-senegal-moritanya	Kaedi	-13.5	16.15	senegal	senegal|moritanya	sol	sag	1.1	TERS+HATTA<2km	yerlesimler_afrika2.js
+1980-06-15	d2000-il-eg	Taba	34.8957	29.492	misir-arap-cumhuriyeti	israil-devleti|misir-arap-cumhuriyeti	sag	sol	0.22	TERS+HATTA<2km	yerlesimler_ek28.js
+1980-06-15	d2000-ir-tr	Bacirge (Esendere)	44.601	37.7114	turkiye-cumhuriyeti	iran|turkiye-cumhuriyeti	sag	sol	0.32	TERS+HATTA<2km	yerlesimler_sinir_dogu.js
+1985-06-15	d1950-bulgaristan--romanya-halk-k6	Mangalya (Mangalia)	28.583	43.817	romanya-halk	bulgaristan-halk|romanya-halk	sag	sol	8.43	TERS	yerlesimler_ek29.js
+1985-06-15	d1950-honduras-cum-el-salvador-	La Unión (El Salvador)	-87.843	13.337	el-salvador-cumhuriyeti	honduras-cumhuriyeti|el-salvador-cumhuriyeti	sag	sol	8.23	TERS	yerlesimler_halef_1946.js
+1985-06-15	d1950-ingiltere-irlanda-cumh-1	Monaghan	-6.969	54.249	irlanda-cumhuriyeti	ingiltere|irlanda-cumhuriyeti	sag	sol	6.46	TERS	yerlesimler_avrupa.js
+1985-06-15	d1965-abd-kanada-7	Sault Ste. Marie (Ontario)	-84.3362	46.5063	kanada	abd|kanada	sag	sol	0.85	TERS+HATTA<2km	yerlesimler_kamerika.js
+1985-06-15	d1965gb-senegal-moritanya	Saint-Louis (Ndar)	-16.51	16.03	moritanya	senegal|moritanya	sag	sol	0.2	TERS+HATTA<2km	yerlesimler_afrika2.js
+1985-06-15	d1965gb-senegal-moritanya	Kaedi	-13.5	16.15	senegal	senegal|moritanya	sol	sag	1.1	TERS+HATTA<2km	yerlesimler_afrika2.js
+1985-06-15	d2000-il-eg	Taba	34.8957	29.492	misir-arap-cumhuriyeti	israil-devleti|misir-arap-cumhuriyeti	sag	sol	0.22	TERS+HATTA<2km	yerlesimler_ek28.js
+1985-06-15	d2000-ir-tr	Bacirge (Esendere)	44.601	37.7114	turkiye-cumhuriyeti	iran|turkiye-cumhuriyeti	sag	sol	0.32	TERS+HATTA<2km	yerlesimler_sinir_dogu.js
+1985-06-15	d2000-s9-frg-ch-1981	Konstanz	9.175	47.66	almanya-federal-cumhuriyeti-bati	almanya-federal-cumhuriyeti-bati|isvicre	sol	sag	1.15	TERS+HATTA<2km	yerlesimler_avrupa.js
+1985-06-15	d2000-s9-frg-ch-1981	Basel	7.588	47.559	isvicre	almanya-federal-cumhuriyeti-bati|isvicre	sag	sol	1.75	TERS+HATTA<2km	yerlesimler_avrupa.js
+1985-06-15	d2000-s9-sscb-ir-1981-1	Culfa	45.63	38.955	sovyet-rusya	sovyet-rusya|iran	sol	sag	0.05	TERS+HATTA<2km	yerlesimler.js
+1985-06-15	d2000-s9-sscb-tr-1981	Sarp	41.545	41.517	turkiye-cumhuriyeti	sovyet-rusya|turkiye-cumhuriyeti	sag	sol	1.03	TERS+HATTA<2km	yerlesimler_ek27.js
+1985-06-15	d2000-s9-yug-al-1981	Leş (Alessio)	19.644	41.783	arnavutluk-halk-cumhuriyeti	yugoslavya-federal|arnavutluk-halk-cumhuriyeti	sag	sol	24.38	TERS	yerlesimler_ok104.js
+1985-06-15	d2000-s9-yug-it-1981	Görz (Gorizia)	13.62	45.941	italya-cumhuriyeti	yugoslavya-federal|italya-cumhuriyeti	sag	sol	0.49	TERS+HATTA<2km	yerlesimler_avrupa.js
+1985-06-15	d2000-s9-yug-it-1981	Umag (B bölgesi)	13.521	45.434	yugoslavya-federal	yugoslavya-federal|italya-cumhuriyeti	sol	sag	22.87	TERS	yerlesimler_halef_1946.js
+1985-06-15	d2000-s9-yug-ro-1981	Turnu Severin	22.656	44.632	romanya-halk	yugoslavya-federal|romanya-halk	sag	sol	0.27	TERS+HATTA<2km	yerlesimler.js
+1990-06-15	d1950-honduras-cum-el-salvador-	La Unión (El Salvador)	-87.843	13.337	el-salvador-cumhuriyeti	honduras-cumhuriyeti|el-salvador-cumhuriyeti	sag	sol	8.23	TERS	yerlesimler_halef_1946.js
+1990-06-15	d1950-ingiltere-irlanda-cumh-1	Monaghan	-6.969	54.249	irlanda-cumhuriyeti	ingiltere|irlanda-cumhuriyeti	sag	sol	6.46	TERS	yerlesimler_avrupa.js
+1990-06-15	d1965-abd-kanada-7	Sault Ste. Marie (Ontario)	-84.3362	46.5063	kanada	abd|kanada	sag	sol	0.85	TERS+HATTA<2km	yerlesimler_kamerika.js
+1990-06-15	d1965gb-senegal-moritanya	Saint-Louis (Ndar)	-16.51	16.03	moritanya	senegal|moritanya	sag	sol	0.2	TERS+HATTA<2km	yerlesimler_afrika2.js
+1990-06-15	d1965gb-senegal-moritanya	Kaedi	-13.5	16.15	senegal	senegal|moritanya	sol	sag	1.1	TERS+HATTA<2km	yerlesimler_afrika2.js
+1990-06-15	d2000-hu-ro	Çanad (Csanád / Cenad)	20.4608	46.1739	romanya-cumhuriyeti	macaristan-cumhuriyeti|romanya-cumhuriyeti	sag	sol	0.49	TERS+HATTA<2km	yerlesimler_ek_macaristan.js
+1990-06-15	d2000-il-eg	Taba	34.8957	29.492	misir-arap-cumhuriyeti	israil-devleti|misir-arap-cumhuriyeti	sag	sol	0.22	TERS+HATTA<2km	yerlesimler_ek28.js
+1990-06-15	d2000-ir-tr	Bacirge (Esendere)	44.601	37.7114	turkiye-cumhuriyeti	iran|turkiye-cumhuriyeti	sag	sol	0.32	TERS+HATTA<2km	yerlesimler_sinir_dogu.js
+1990-06-15	d2000-s9-frg-ch-1981	Konstanz	9.175	47.66	almanya-federal-cumhuriyeti-bati	almanya-federal-cumhuriyeti-bati|isvicre	sol	sag	1.15	TERS+HATTA<2km	yerlesimler_avrupa.js
+1990-06-15	d2000-s9-frg-ch-1981	Basel	7.588	47.559	isvicre	almanya-federal-cumhuriyeti-bati|isvicre	sag	sol	1.75	TERS+HATTA<2km	yerlesimler_avrupa.js
+1990-06-15	d2000-s9-sscb-ir-1981-1	Culfa	45.63	38.955	sovyet-rusya	sovyet-rusya|iran	sol	sag	0.05	TERS+HATTA<2km	yerlesimler.js
+1990-06-15	d2000-s9-sscb-tr-1981	Sarp	41.545	41.517	turkiye-cumhuriyeti	sovyet-rusya|turkiye-cumhuriyeti	sag	sol	1.03	TERS+HATTA<2km	yerlesimler_ek27.js
+1990-06-15	d2000-s9-yug-al-1981	Leş (Alessio)	19.644	41.783	arnavutluk-halk-cumhuriyeti	yugoslavya-federal|arnavutluk-halk-cumhuriyeti	sag	sol	24.38	TERS	yerlesimler_ok104.js
+1990-06-15	d2000-s9-yug-it-1981	Görz (Gorizia)	13.62	45.941	italya-cumhuriyeti	yugoslavya-federal|italya-cumhuriyeti	sag	sol	0.49	TERS+HATTA<2km	yerlesimler_avrupa.js
+1990-06-15	d2000-s9-yug-it-1981	Umag (B bölgesi)	13.521	45.434	yugoslavya-federal	yugoslavya-federal|italya-cumhuriyeti	sol	sag	22.87	TERS	yerlesimler_halef_1946.js
+1990-06-15	d2000-s9-yug-ro-1989	Turnu Severin	22.656	44.632	romanya-cumhuriyeti	yugoslavya-federal|romanya-cumhuriyeti	sag	sol	0.27	TERS+HATTA<2km	yerlesimler.js
+2000-06-15	d1950-honduras-cum-el-salvador-	La Unión (El Salvador)	-87.843	13.337	el-salvador-cumhuriyeti	honduras-cumhuriyeti|el-salvador-cumhuriyeti	sag	sol	8.23	TERS	yerlesimler_halef_1946.js
+2000-06-15	d1950-ingiltere-irlanda-cumh-1	Monaghan	-6.969	54.249	irlanda-cumhuriyeti	ingiltere|irlanda-cumhuriyeti	sag	sol	6.46	TERS	yerlesimler_avrupa.js
+2000-06-15	d1965-abd-kanada-7	Sault Ste. Marie (Ontario)	-84.3362	46.5063	kanada	abd|kanada	sag	sol	0.85	TERS+HATTA<2km	yerlesimler_kamerika.js
+2000-06-15	d1965gb-senegal-moritanya	Saint-Louis (Ndar)	-16.51	16.03	moritanya	senegal|moritanya	sag	sol	0.2	TERS+HATTA<2km	yerlesimler_afrika2.js
+2000-06-15	d1965gb-senegal-moritanya	Kaedi	-13.5	16.15	senegal	senegal|moritanya	sol	sag	1.1	TERS+HATTA<2km	yerlesimler_afrika2.js
+2000-06-15	d2000-az-ir-1	Culfa	45.63	38.955	azerbaycan-cumhuriyeti	azerbaycan-cumhuriyeti|iran	sol	sag	0.05	TERS+HATTA<2km	yerlesimler.js
+2000-06-15	d2000-de-ch	Konstanz	9.175	47.66	almanya-birlesik	almanya-birlesik|isvicre	sol	sag	1.15	TERS+HATTA<2km	yerlesimler_avrupa.js
+2000-06-15	d2000-de-ch	Basel	7.588	47.559	isvicre	almanya-birlesik|isvicre	sag	sol	1.75	TERS+HATTA<2km	yerlesimler_avrupa.js
+2000-06-15	d2000-ee-ru	Narva	28.19	59.377	estonya-cumhuriyeti-yeniden	estonya-cumhuriyeti-yeniden|rusya-federasyonu	sol	sag	0.3	TERS+HATTA<2km	yerlesimler_ek11.js
+2000-06-15	d2000-hu-ro	Çanad (Csanád / Cenad)	20.4608	46.1739	romanya-cumhuriyeti	macaristan-cumhuriyeti|romanya-cumhuriyeti	sag	sol	0.49	TERS+HATTA<2km	yerlesimler_ek_macaristan.js
+2000-06-15	d2000-il-eg	Taba	34.8957	29.492	misir-arap-cumhuriyeti	israil-devleti|misir-arap-cumhuriyeti	sag	sol	0.22	TERS+HATTA<2km	yerlesimler_ek28.js
+2000-06-15	d2000-ir-tr	Bacirge (Esendere)	44.601	37.7114	turkiye-cumhuriyeti	iran|turkiye-cumhuriyeti	sag	sol	0.32	TERS+HATTA<2km	yerlesimler_sinir_dogu.js
+2000-06-15	d2000-si-it	Görz (Gorizia)	13.62	45.941	italya-cumhuriyeti	slovenya|italya-cumhuriyeti	sag	sol	0.49	TERS+HATTA<2km	yerlesimler_avrupa.js
+2000-06-15	d2000-yu-ro	Turnu Severin	22.656	44.632	romanya-cumhuriyeti	yugoslavya-federal-cumhuriyeti|romanya-cumhuriyeti	sag	sol	0.27	TERS+HATTA<2km	yerlesimler.js
+1890-06-15	d1878-ru-ro-tuna-rus-rk	İshakçı (Isaccea)	28.46	45.2736	romanya-kralligi	rusya|romanya-kralligi	sag	sag	1.24	HATTA<2km	yerlesimler_ek29.js
+1890-06-15	d1890-fransa-cumhu-kongo-serbes-3	İmpfondo	18.06	1.62	fransa-cumhuriyet	fransa-cumhuriyet|kongo-serbest-devleti	sol	sol	1.38	HATTA<2km	yerlesimler_afrika2.js
+1890-06-15	d1923-be-nl-2	Hoogstraten	4.7618	51.4021	belcika	belcika|hollanda	sag	sag	1.15	HATTA<2km	yerlesimler_sahne1108.js
+1890-06-15	d1923-ca-us-dogu	Fort St. Pierre (Rainy Lake)	-93.4	48.61	kanada	kanada|abd	sag	sol	0.0	HATTA<2km	yerlesimler_kamerika.js
+1890-06-15	d1923-ca-us-dogu	Detroit (Fort Pontchartrain du Détroit)	-83.0494	42.3356	abd	kanada|abd	sol	sol	0.8	HATTA<2km	yerlesimler_amerika.js
+1890-06-15	d1923-ca-us-dogu	Madawaska (Maliseet)	-68.3251	47.3737	kanada	kanada|abd	sag	sag	1.16	HATTA<2km	yerlesimler_kamerika.js
+1890-06-15	d1923-fr-ch-savoy-2	Annemasse	6.234	46.193	fransa-cumhuriyet	fransa-cumhuriyet|isvicre	sol	sol	1.69	HATTA<2km	yerlesimler_a78_avrupa.js
+1890-06-15	d1923-us-mx-rio-grande-1	El Paso del Norte	-106.49	31.76	abd	abd|meksika	sol	sol	0.17	HATTA<2km	yerlesimler_kamerika.js
+1890-06-15	d1923-us-mx-rio-grande-2	Laredo	-99.507	27.506	abd	abd|meksika	sol	sol	0.23	HATTA<2km	yerlesimler_kamerika.js
+1890-06-15	d1923-us-mx-rio-grande-2	La Junta de los Ríos (Presidio)	-104.37	29.56	abd	abd|meksika	sol	sol	1.04	HATTA<2km	yerlesimler_kamerika.js
+1890-06-15	g3-bg-ro-tuna-p3	Zimnicea	25.365	43.654	romanya-kralligi	bulgaristan-prensligi|romanya-kralligi	sol	sol	0.02	HATTA<2km	yerlesimler_ek29.js
+1890-06-15	g3-bg-ro-tuna-p3	Kule (Turnu Măgurele)	24.871	43.749	romanya-kralligi	bulgaristan-prensligi|romanya-kralligi	sol	sol	0.46	HATTA<2km	yerlesimler_ek29.js
+1890-06-15	g3-bg-ro-tuna-p3	Yergöğü (Giurgiu)	25.97	43.904	romanya-kralligi	bulgaristan-prensligi|romanya-kralligi	sol	sol	1.3	HATTA<2km	yerlesimler.js
+1890-06-15	g3-sscb-cn-dogu-argun-amur-rusya-qing	Albazin	124.093	53.38	rusya	rusya|qing-hanedani	sol	sol	0.68	HATTA<2km	yerlesimler_ek9.js
+1890-06-15	g3-sscb-cn-dogu-argun-amur-rusya-qing	Aigun	127.463	50.243	qing-hanedani	rusya|qing-hanedani	sag	sag	1.44	HATTA<2km	yerlesimler_asya.js
+1890-06-15	g4-rus-ir-DEGISTI-aras-talis	Astara	48.8728	38.4292	kacar	rusya|kacar	sol	sol	0.56	HATTA<2km	yerlesimler.js
+1890-06-15	g4-rus-ir-DEGISTI-aras-talis	Ordubad	46.0242	38.9053	rusya	rusya|kacar	sag	sag	1.59	HATTA<2km	yerlesimler.js
+1895-06-15	d1878-ru-ro-tuna-rus-rk	İshakçı (Isaccea)	28.46	45.2736	romanya-kralligi	rusya|romanya-kralligi	sag	sag	1.24	HATTA<2km	yerlesimler_ek29.js
+1895-06-15	d1890-fransa-cumhu-kongo-serbes-3	İmpfondo	18.06	1.62	fransa-cumhuriyet	fransa-cumhuriyet|kongo-serbest-devleti	sol	sol	1.38	HATTA<2km	yerlesimler_afrika2.js
+1895-06-15	d1923-be-lu	Arlon	5.817	49.683	belcika	belcika|luksemburg	sag	sag	2.0	HATTA<2km	yerlesimler_a78_avrupa.js
+1895-06-15	d1923-be-nl-2	Hoogstraten	4.7618	51.4021	belcika	belcika|hollanda	sag	sag	1.15	HATTA<2km	yerlesimler_sahne1108.js
+1895-06-15	d1923-ca-us-dogu	Fort St. Pierre (Rainy Lake)	-93.4	48.61	kanada	kanada|abd	sag	sol	0.0	HATTA<2km	yerlesimler_kamerika.js
+1895-06-15	d1923-ca-us-dogu	Detroit (Fort Pontchartrain du Détroit)	-83.0494	42.3356	abd	kanada|abd	sol	sol	0.8	HATTA<2km	yerlesimler_amerika.js
+1895-06-15	d1923-ca-us-dogu	Madawaska (Maliseet)	-68.3251	47.3737	kanada	kanada|abd	sag	sag	1.16	HATTA<2km	yerlesimler_kamerika.js
+1895-06-15	d1923-co-ve	Arauca	-70.7617	7.0903	kolombiya-cumhuriyeti	kolombiya-cumhuriyeti|venezuela-cumhuriyeti	sag	sag	0.24	HATTA<2km	yerlesimler_a78_amerika.js
+1895-06-15	d1923-co-ve	San Carlos de Río Negro	-67.0611	1.92	venezuela-cumhuriyeti	kolombiya-cumhuriyeti|venezuela-cumhuriyeti	sol	sol	1.91	HATTA<2km	yerlesimler_a78_amerika.js
+1895-06-15	d1923-co-ve	Maroa	-67.5667	2.7333	venezuela-cumhuriyeti	kolombiya-cumhuriyeti|venezuela-cumhuriyeti	sol	sol	1.91	HATTA<2km	yerlesimler_a78_amerika.js
+1895-06-15	d1923-fr-ch-savoy-2	Annemasse	6.234	46.193	fransa-cumhuriyet	fransa-cumhuriyet|isvicre	sol	sol	1.69	HATTA<2km	yerlesimler_a78_avrupa.js
+1895-06-15	d1923-us-mx-rio-grande-1	El Paso del Norte	-106.49	31.76	abd	abd|meksika	sol	sol	0.17	HATTA<2km	yerlesimler_kamerika.js
+1895-06-15	d1923-us-mx-rio-grande-2	Laredo	-99.507	27.506	abd	abd|meksika	sol	sol	0.23	HATTA<2km	yerlesimler_kamerika.js
+1895-06-15	d1923-us-mx-rio-grande-2	La Junta de los Ríos (Presidio)	-104.37	29.56	abd	abd|meksika	sol	sol	1.04	HATTA<2km	yerlesimler_kamerika.js
+1895-06-15	g3-bg-ro-tuna-p3	Zimnicea	25.365	43.654	romanya-kralligi	bulgaristan-prensligi|romanya-kralligi	sol	sol	0.02	HATTA<2km	yerlesimler_ek29.js
+1895-06-15	g3-bg-ro-tuna-p3	Kule (Turnu Măgurele)	24.871	43.749	romanya-kralligi	bulgaristan-prensligi|romanya-kralligi	sol	sol	0.46	HATTA<2km	yerlesimler_ek29.js
+1895-06-15	g3-bg-ro-tuna-p3	Yergöğü (Giurgiu)	25.97	43.904	romanya-kralligi	bulgaristan-prensligi|romanya-kralligi	sol	sol	1.3	HATTA<2km	yerlesimler.js
+1895-06-15	g3-rus-ir-DEGISTI-aras-talis-1893	Astara	48.8728	38.4292	kacar	rusya|kacar	sol	sol	0.56	HATTA<2km	yerlesimler.js
+1895-06-15	g3-rus-ir-DEGISTI-aras-talis-1893	Ordubad	46.0242	38.9053	rusya	rusya|kacar	sag	sag	1.59	HATTA<2km	yerlesimler.js
+1895-06-15	g3-rus-ir-DEGISTI-hazar-serahs-1893	Serahs	61.1611	36.5386	kacar	rusya|kacar	sag	sag	1.57	HATTA<2km	yerlesimler.js
+1895-06-15	g3-sscb-cn-dogu-argun-amur-rusya-qing	Albazin	124.093	53.38	rusya	rusya|qing-hanedani	sol	sol	0.68	HATTA<2km	yerlesimler_ek9.js
+1895-06-15	g3-sscb-cn-dogu-argun-amur-rusya-qing	Aigun	127.463	50.243	qing-hanedani	rusya|qing-hanedani	sag	sag	1.44	HATTA<2km	yerlesimler_asya.js
+1895-06-15	gdasya-si-fc-mekong-1893-2	Savannakhet	104.75	16.56	fransiz-cinhindi	siyam-chakri|fransiz-cinhindi	sag	sag	0.11	HATTA<2km	yerlesimler_gdasya.js
+1898-06-15	d1878-ru-ro-tuna-rus-rk	İshakçı (Isaccea)	28.46	45.2736	romanya-kralligi	rusya|romanya-kralligi	sag	sag	1.24	HATTA<2km	yerlesimler_ek29.js
+1898-06-15	d1890-fransa-cumhu-kongo-serbes-3	İmpfondo	18.06	1.62	fransa-cumhuriyet	fransa-cumhuriyet|kongo-serbest-devleti	sol	sol	1.38	HATTA<2km	yerlesimler_afrika2.js
+1898-06-15	d1923-be-lu	Arlon	5.817	49.683	belcika	belcika|luksemburg	sag	sag	2.0	HATTA<2km	yerlesimler_a78_avrupa.js
+1898-06-15	d1923-be-nl-2	Hoogstraten	4.7618	51.4021	belcika	belcika|hollanda	sag	sag	1.15	HATTA<2km	yerlesimler_sahne1108.js
+1898-06-15	d1923-ca-us-dogu	Fort St. Pierre (Rainy Lake)	-93.4	48.61	kanada	kanada|abd	sag	sol	0.0	HATTA<2km	yerlesimler_kamerika.js
+1898-06-15	d1923-ca-us-dogu	Detroit (Fort Pontchartrain du Détroit)	-83.0494	42.3356	abd	kanada|abd	sol	sol	0.8	HATTA<2km	yerlesimler_amerika.js
+1898-06-15	d1923-ca-us-dogu	Madawaska (Maliseet)	-68.3251	47.3737	kanada	kanada|abd	sag	sag	1.16	HATTA<2km	yerlesimler_kamerika.js
+1898-06-15	d1923-co-ve	Arauca	-70.7617	7.0903	kolombiya-cumhuriyeti	kolombiya-cumhuriyeti|venezuela-cumhuriyeti	sag	sag	0.24	HATTA<2km	yerlesimler_a78_amerika.js
+1898-06-15	d1923-co-ve	San Carlos de Río Negro	-67.0611	1.92	venezuela-cumhuriyeti	kolombiya-cumhuriyeti|venezuela-cumhuriyeti	sol	sol	1.91	HATTA<2km	yerlesimler_a78_amerika.js
+1898-06-15	d1923-co-ve	Maroa	-67.5667	2.7333	venezuela-cumhuriyeti	kolombiya-cumhuriyeti|venezuela-cumhuriyeti	sol	sol	1.91	HATTA<2km	yerlesimler_a78_amerika.js
+1898-06-15	d1923-fr-ch-savoy-2	Annemasse	6.234	46.193	fransa-cumhuriyet	fransa-cumhuriyet|isvicre	sol	sol	1.69	HATTA<2km	yerlesimler_a78_avrupa.js
+1898-06-15	d1923-habesistan-ingiliz-somalisi	Buhodle	46.32	8.24	ingiltere	habesistan|ingiltere	sol	sol	1.39	HATTA<2km	yerlesimler_h2_afrika.js
+1898-06-15	d1923-us-mx-rio-grande-1	El Paso del Norte	-106.49	31.76	abd	abd|meksika	sol	sol	0.17	HATTA<2km	yerlesimler_kamerika.js
+1898-06-15	d1923-us-mx-rio-grande-2	Laredo	-99.507	27.506	abd	abd|meksika	sol	sol	0.23	HATTA<2km	yerlesimler_kamerika.js
+1898-06-15	d1923-us-mx-rio-grande-2	La Junta de los Ríos (Presidio)	-104.37	29.56	abd	abd|meksika	sol	sol	1.04	HATTA<2km	yerlesimler_kamerika.js
+1898-06-15	g3-bg-ro-tuna-p3	Zimnicea	25.365	43.654	romanya-kralligi	bulgaristan-prensligi|romanya-kralligi	sol	sol	0.02	HATTA<2km	yerlesimler_ek29.js
+1898-06-15	g3-bg-ro-tuna-p3	Kule (Turnu Măgurele)	24.871	43.749	romanya-kralligi	bulgaristan-prensligi|romanya-kralligi	sol	sol	0.46	HATTA<2km	yerlesimler_ek29.js
+1898-06-15	g3-bg-ro-tuna-p3	Yergöğü (Giurgiu)	25.97	43.904	romanya-kralligi	bulgaristan-prensligi|romanya-kralligi	sol	sol	1.3	HATTA<2km	yerlesimler.js
+1898-06-15	g3-rus-ir-DEGISTI-aras-talis-1893	Astara	48.8728	38.4292	kacar	rusya|kacar	sol	sol	0.56	HATTA<2km	yerlesimler.js
+1898-06-15	g3-rus-ir-DEGISTI-aras-talis-1893	Ordubad	46.0242	38.9053	rusya	rusya|kacar	sag	sag	1.59	HATTA<2km	yerlesimler.js
+1898-06-15	g3-rus-ir-DEGISTI-hazar-serahs-1893	Serahs	61.1611	36.5386	kacar	rusya|kacar	sag	sag	1.57	HATTA<2km	yerlesimler.js
+1898-06-15	g3-sscb-cn-dogu-argun-amur-rusya-qing	Albazin	124.093	53.38	rusya	rusya|qing-hanedani	sol	sol	0.68	HATTA<2km	yerlesimler_ek9.js
+1898-06-15	g3-sscb-cn-dogu-argun-amur-rusya-qing	Aigun	127.463	50.243	qing-hanedani	rusya|qing-hanedani	sag	sag	1.44	HATTA<2km	yerlesimler_asya.js
+1898-06-15	gdasya-si-fc-mekong-1893-2	Savannakhet	104.75	16.56	fransiz-cinhindi	siyam-chakri|fransiz-cinhindi	sag	sag	0.11	HATTA<2km	yerlesimler_gdasya.js
+1900-06-15	d1878-ru-ro-tuna-rus-rk	İshakçı (Isaccea)	28.46	45.2736	romanya-kralligi	rusya|romanya-kralligi	sag	sag	1.24	HATTA<2km	yerlesimler_ek29.js
+1900-06-15	d1890-fransa-cumhu-kongo-serbes-3	İmpfondo	18.06	1.62	fransa-cumhuriyet	fransa-cumhuriyet|kongo-serbest-devleti	sol	sol	1.38	HATTA<2km	yerlesimler_afrika2.js
+1900-06-15	d1895-alman-kameru-fransa-cumhu-2-2	Moloundou	15.2	2.03	fransa-cumhuriyet	alman-kamerun|fransa-cumhuriyet	sag	sag	0.54	HATTA<2km	yerlesimler_afrika2.js
+1900-06-15	d1922-portekiz-moz-ingiliz-gune-2	Cikualakuala	31.68	-22.09	portekiz-mozambik	portekiz-mozambik|ingiliz-guney-rodezya	sol	sol	1.41	HATTA<2km	yerlesimler_afrika2.js
+1900-06-15	d1923-be-lu	Arlon	5.817	49.683	belcika	belcika|luksemburg	sag	sag	2.0	HATTA<2km	yerlesimler_a78_avrupa.js
+1900-06-15	d1923-be-nl-2	Hoogstraten	4.7618	51.4021	belcika	belcika|hollanda	sag	sag	1.15	HATTA<2km	yerlesimler_sahne1108.js
+1900-06-15	d1923-ca-us-dogu	Fort St. Pierre (Rainy Lake)	-93.4	48.61	kanada	kanada|abd	sag	sol	0.0	HATTA<2km	yerlesimler_kamerika.js
+1900-06-15	d1923-ca-us-dogu	Detroit (Fort Pontchartrain du Détroit)	-83.0494	42.3356	abd	kanada|abd	sol	sol	0.8	HATTA<2km	yerlesimler_amerika.js
+1900-06-15	d1923-ca-us-dogu	Madawaska (Maliseet)	-68.3251	47.3737	kanada	kanada|abd	sag	sag	1.16	HATTA<2km	yerlesimler_kamerika.js
+1900-06-15	d1923-co-ve	Arauca	-70.7617	7.0903	kolombiya-cumhuriyeti	kolombiya-cumhuriyeti|venezuela-cumhuriyeti	sag	sag	0.24	HATTA<2km	yerlesimler_a78_amerika.js
+1900-06-15	d1923-co-ve	San Carlos de Río Negro	-67.0611	1.92	venezuela-cumhuriyeti	kolombiya-cumhuriyeti|venezuela-cumhuriyeti	sol	sol	1.91	HATTA<2km	yerlesimler_a78_amerika.js
+1900-06-15	d1923-co-ve	Maroa	-67.5667	2.7333	venezuela-cumhuriyeti	kolombiya-cumhuriyeti|venezuela-cumhuriyeti	sol	sol	1.91	HATTA<2km	yerlesimler_a78_amerika.js
+1900-06-15	d1923-fr-ch-savoy-2	Annemasse	6.234	46.193	fransa-cumhuriyet	fransa-cumhuriyet|isvicre	sol	sol	1.69	HATTA<2km	yerlesimler_a78_avrupa.js
+1900-06-15	d1923-habesistan-ingiliz-somalisi	Buhodle	46.32	8.24	ingiltere	habesistan|ingiltere	sol	sol	1.39	HATTA<2km	yerlesimler_h2_afrika.js
+1900-06-15	d1923-us-mx-rio-grande-1	El Paso del Norte	-106.49	31.76	abd	abd|meksika	sol	sol	0.17	HATTA<2km	yerlesimler_kamerika.js
+1900-06-15	d1923-us-mx-rio-grande-2	Laredo	-99.507	27.506	abd	abd|meksika	sol	sol	0.23	HATTA<2km	yerlesimler_kamerika.js
+1900-06-15	d1923-us-mx-rio-grande-2	La Junta de los Ríos (Presidio)	-104.37	29.56	abd	abd|meksika	sol	sol	1.04	HATTA<2km	yerlesimler_kamerika.js
+1900-06-15	g3-bg-ro-tuna-p3	Zimnicea	25.365	43.654	romanya-kralligi	bulgaristan-prensligi|romanya-kralligi	sol	sol	0.02	HATTA<2km	yerlesimler_ek29.js
+1900-06-15	g3-bg-ro-tuna-p3	Kule (Turnu Măgurele)	24.871	43.749	romanya-kralligi	bulgaristan-prensligi|romanya-kralligi	sol	sol	0.46	HATTA<2km	yerlesimler_ek29.js
+1900-06-15	g3-bg-ro-tuna-p3	Yergöğü (Giurgiu)	25.97	43.904	romanya-kralligi	bulgaristan-prensligi|romanya-kralligi	sol	sol	1.3	HATTA<2km	yerlesimler.js
+1900-06-15	g3-rus-ir-DEGISTI-aras-talis-1893	Astara	48.8728	38.4292	kacar	rusya|kacar	sol	sol	0.56	HATTA<2km	yerlesimler.js
+1900-06-15	g3-rus-ir-DEGISTI-aras-talis-1893	Ordubad	46.0242	38.9053	rusya	rusya|kacar	sag	sag	1.59	HATTA<2km	yerlesimler.js
+1900-06-15	g3-rus-ir-DEGISTI-hazar-serahs-1893	Serahs	61.1611	36.5386	kacar	rusya|kacar	sag	sag	1.57	HATTA<2km	yerlesimler.js
+1900-06-15	g3-sscb-cn-dogu-argun-amur-rusya-qing	Albazin	124.093	53.38	rusya	rusya|qing-hanedani	sol	sol	0.68	HATTA<2km	yerlesimler_ek9.js
+1900-06-15	g3-sscb-cn-dogu-argun-amur-rusya-qing	Aigun	127.463	50.243	qing-hanedani	rusya|qing-hanedani	sag	sag	1.44	HATTA<2km	yerlesimler_asya.js
+1900-06-15	gdasya-si-fc-mekong-1893-2	Savannakhet	104.75	16.56	fransiz-cinhindi	siyam-chakri|fransiz-cinhindi	sag	sag	0.11	HATTA<2km	yerlesimler_gdasya.js
+1905-06-15	d1878-ru-ro-tuna-rus-rk	İshakçı (Isaccea)	28.46	45.2736	romanya-kralligi	rusya|romanya-kralligi	sag	sag	1.24	HATTA<2km	yerlesimler_ek29.js
+1905-06-15	d1886-angola-almanya-swa	Kuangar	18.61	-17.58	portekiz-angola	portekiz-angola|almanya	sag	sag	0.61	HATTA<2km	yerlesimler_afrika2.js
+1905-06-15	d1890-fransa-cumhu-kongo-serbes-3	İmpfondo	18.06	1.62	fransa-cumhuriyet	fransa-cumhuriyet|kongo-serbest-devleti	sol	sol	1.38	HATTA<2km	yerlesimler_afrika2.js
+1905-06-15	d1895-alman-kameru-fransa-cumhu-2-2	Moloundou	15.2	2.03	fransa-cumhuriyet	alman-kamerun|fransa-cumhuriyet	sag	sag	0.54	HATTA<2km	yerlesimler_afrika2.js
+1905-06-15	d1922-portekiz-moz-ingiliz-gune-2	Cikualakuala	31.68	-22.09	portekiz-mozambik	portekiz-mozambik|ingiliz-guney-rodezya	sol	sol	1.41	HATTA<2km	yerlesimler_afrika2.js
+1905-06-15	d1923-be-lu	Arlon	5.817	49.683	belcika	belcika|luksemburg	sag	sag	2.0	HATTA<2km	yerlesimler_a78_avrupa.js
+1905-06-15	d1923-be-nl-2	Hoogstraten	4.7618	51.4021	belcika	belcika|hollanda	sag	sag	1.15	HATTA<2km	yerlesimler_sahne1108.js
+1905-06-15	d1923-bo-br	Forte Príncipe da Beira	-64.42	-12.4181	brezilya-cumhuriyeti	bolivya-cumhuriyeti|brezilya-cumhuriyeti	sol	sol	1.26	HATTA<2km	yerlesimler_amerika3.js
+1905-06-15	d1923-ca-us-dogu	Fort St. Pierre (Rainy Lake)	-93.4	48.61	kanada	kanada|abd	sag	sol	0.0	HATTA<2km	yerlesimler_kamerika.js
+1905-06-15	d1923-ca-us-dogu	Detroit (Fort Pontchartrain du Détroit)	-83.0494	42.3356	abd	kanada|abd	sol	sol	0.8	HATTA<2km	yerlesimler_amerika.js
+1905-06-15	d1923-ca-us-dogu	Madawaska (Maliseet)	-68.3251	47.3737	kanada	kanada|abd	sag	sag	1.16	HATTA<2km	yerlesimler_kamerika.js
+1905-06-15	d1923-co-ve	Arauca	-70.7617	7.0903	kolombiya-cumhuriyeti	kolombiya-cumhuriyeti|venezuela-cumhuriyeti	sag	sag	0.24	HATTA<2km	yerlesimler_a78_amerika.js
+1905-06-15	d1923-co-ve	San Carlos de Río Negro	-67.0611	1.92	venezuela-cumhuriyeti	kolombiya-cumhuriyeti|venezuela-cumhuriyeti	sol	sol	1.91	HATTA<2km	yerlesimler_a78_amerika.js
+1905-06-15	d1923-co-ve	Maroa	-67.5667	2.7333	venezuela-cumhuriyeti	kolombiya-cumhuriyeti|venezuela-cumhuriyeti	sol	sol	1.91	HATTA<2km	yerlesimler_a78_amerika.js
+1905-06-15	d1923-fr-ch-savoy-2	Annemasse	6.234	46.193	fransa-cumhuriyet	fransa-cumhuriyet|isvicre	sol	sol	1.69	HATTA<2km	yerlesimler_a78_avrupa.js
+1905-06-15	d1923-habesistan-ingiliz-somalisi	Buhodle	46.32	8.24	ingiltere	habesistan|ingiltere	sol	sol	1.39	HATTA<2km	yerlesimler_h2_afrika.js
+1905-06-15	d1923-sudan-habesistan	Metemma	36.155	12.968	habesistan	habesistan|ingiliz-sudani	sag	sag	1.17	HATTA<2km	yerlesimler_afrika.js
+1905-06-15	d1923-us-mx-gadsden	Douglas (Arizona)	-109.5453	31.3445	abd	abd|meksika	sol	sol	1.91	HATTA<2km	yerlesimler_a78_amerika.js
+1905-06-15	d1923-us-mx-rio-grande-1	El Paso del Norte	-106.49	31.76	abd	abd|meksika	sol	sol	0.17	HATTA<2km	yerlesimler_kamerika.js
+1905-06-15	d1923-us-mx-rio-grande-2	Laredo	-99.507	27.506	abd	abd|meksika	sol	sol	0.23	HATTA<2km	yerlesimler_kamerika.js
+1905-06-15	d1923-us-mx-rio-grande-2	La Junta de los Ríos (Presidio)	-104.37	29.56	abd	abd|meksika	sol	sol	1.04	HATTA<2km	yerlesimler_kamerika.js
+1905-06-15	g3-bg-ro-tuna-p3	Zimnicea	25.365	43.654	romanya-kralligi	bulgaristan-prensligi|romanya-kralligi	sol	sol	0.02	HATTA<2km	yerlesimler_ek29.js
+1905-06-15	g3-bg-ro-tuna-p3	Kule (Turnu Măgurele)	24.871	43.749	romanya-kralligi	bulgaristan-prensligi|romanya-kralligi	sol	sol	0.46	HATTA<2km	yerlesimler_ek29.js
+1905-06-15	g3-bg-ro-tuna-p3	Yergöğü (Giurgiu)	25.97	43.904	romanya-kralligi	bulgaristan-prensligi|romanya-kralligi	sol	sol	1.3	HATTA<2km	yerlesimler.js
+1905-06-15	g3-rus-ir-DEGISTI-aras-talis-1893	Astara	48.8728	38.4292	kacar	rusya|kacar	sol	sol	0.56	HATTA<2km	yerlesimler.js
+1905-06-15	g3-rus-ir-DEGISTI-aras-talis-1893	Ordubad	46.0242	38.9053	rusya	rusya|kacar	sag	sag	1.59	HATTA<2km	yerlesimler.js
+1905-06-15	g3-rus-ir-DEGISTI-hazar-serahs-1893	Serahs	61.1611	36.5386	kacar	rusya|kacar	sag	sag	1.57	HATTA<2km	yerlesimler.js
+1905-06-15	g3-sscb-cn-dogu-argun-amur-rusya-qing	Albazin	124.093	53.38	rusya	rusya|qing-hanedani	sol	sol	0.68	HATTA<2km	yerlesimler_ek9.js
+1905-06-15	g3-sscb-cn-dogu-argun-amur-rusya-qing	Aigun	127.463	50.243	qing-hanedani	rusya|qing-hanedani	sag	sag	1.44	HATTA<2km	yerlesimler_asya.js
+1905-06-15	gdasya-si-fc-mekong-1893-2	Savannakhet	104.75	16.56	fransiz-cinhindi	siyam-chakri|fransiz-cinhindi	sag	sag	0.11	HATTA<2km	yerlesimler_gdasya.js
+1910-06-15	d1878-ru-ro-tuna-rus-rk	İshakçı (Isaccea)	28.46	45.2736	romanya-kralligi	rusya|romanya-kralligi	sag	sag	1.24	HATTA<2km	yerlesimler_ek29.js
+1910-06-15	d1886-angola-almanya-swa	Kuangar	18.61	-17.58	portekiz-angola	portekiz-angola|almanya	sag	sag	0.61	HATTA<2km	yerlesimler_afrika2.js
+1910-06-15	d1922-portekiz-moz-ingiliz-gune-2	Cikualakuala	31.68	-22.09	portekiz-mozambik	portekiz-mozambik|ingiliz-guney-rodezya	sol	sol	1.41	HATTA<2km	yerlesimler_afrika2.js
+1910-06-15	d1923-be-lu	Arlon	5.817	49.683	belcika	belcika|luksemburg	sag	sag	2.0	HATTA<2km	yerlesimler_a78_avrupa.js
+1910-06-15	d1923-be-nl-2	Hoogstraten	4.7618	51.4021	belcika	belcika|hollanda	sag	sag	1.15	HATTA<2km	yerlesimler_sahne1108.js
+1910-06-15	d1923-bo-br	Forte Príncipe da Beira	-64.42	-12.4181	brezilya-cumhuriyeti	bolivya-cumhuriyeti|brezilya-cumhuriyeti	sol	sol	1.26	HATTA<2km	yerlesimler_amerika3.js
+1910-06-15	d1923-ca-us-dogu	Fort St. Pierre (Rainy Lake)	-93.4	48.61	kanada	kanada|abd	sag	sol	0.0	HATTA<2km	yerlesimler_kamerika.js
+1910-06-15	d1923-ca-us-dogu	Detroit (Fort Pontchartrain du Détroit)	-83.0494	42.3356	abd	kanada|abd	sol	sol	0.8	HATTA<2km	yerlesimler_amerika.js
+1910-06-15	d1923-ca-us-dogu	Madawaska (Maliseet)	-68.3251	47.3737	kanada	kanada|abd	sag	sag	1.16	HATTA<2km	yerlesimler_kamerika.js
+1910-06-15	d1923-co-ve	Arauca	-70.7617	7.0903	kolombiya-cumhuriyeti	kolombiya-cumhuriyeti|venezuela-cumhuriyeti	sag	sag	0.24	HATTA<2km	yerlesimler_a78_amerika.js
+1910-06-15	d1923-co-ve	San Carlos de Río Negro	-67.0611	1.92	venezuela-cumhuriyeti	kolombiya-cumhuriyeti|venezuela-cumhuriyeti	sol	sol	1.91	HATTA<2km	yerlesimler_a78_amerika.js
+1910-06-15	d1923-co-ve	Maroa	-67.5667	2.7333	venezuela-cumhuriyeti	kolombiya-cumhuriyeti|venezuela-cumhuriyeti	sol	sol	1.91	HATTA<2km	yerlesimler_a78_amerika.js
+1910-06-15	d1923-fr-ch-savoy-2	Annemasse	6.234	46.193	fransa-cumhuriyet	fransa-cumhuriyet|isvicre	sol	sol	1.69	HATTA<2km	yerlesimler_a78_avrupa.js
+1910-06-15	d1923-habesistan-ingiliz-somalisi	Buhodle	46.32	8.24	ingiltere	habesistan|ingiltere	sol	sol	1.39	HATTA<2km	yerlesimler_h2_afrika.js
+1910-06-15	d1923-kenya-habesistan	Moyale	39.05	3.533	habesistan	habesistan|ingiliz-kenya-kolonisi	sag	sag	1.11	HATTA<2km	yerlesimler_h2_afrika.js
+1910-06-15	d1923-sudan-habesistan	Metemma	36.155	12.968	habesistan	habesistan|ingiliz-sudani	sag	sag	1.17	HATTA<2km	yerlesimler_afrika.js
+1910-06-15	d1923-us-mx-gadsden	Douglas (Arizona)	-109.5453	31.3445	abd	abd|meksika	sol	sol	1.91	HATTA<2km	yerlesimler_a78_amerika.js
+1910-06-15	d1923-us-mx-rio-grande-1	El Paso del Norte	-106.49	31.76	abd	abd|meksika	sol	sol	0.17	HATTA<2km	yerlesimler_kamerika.js
+1910-06-15	d1923-us-mx-rio-grande-2	Laredo	-99.507	27.506	abd	abd|meksika	sol	sol	0.23	HATTA<2km	yerlesimler_kamerika.js
+1910-06-15	d1923-us-mx-rio-grande-2	La Junta de los Ríos (Presidio)	-104.37	29.56	abd	abd|meksika	sol	sol	1.04	HATTA<2km	yerlesimler_kamerika.js
+1910-06-15	d1950-fransa-cumhu-belcika-kong-k3	İmpfondo	18.06	1.62	fransa-cumhuriyet	fransa-cumhuriyet|belcika-kongo	sol	sol	1.38	HATTA<2km	yerlesimler_afrika2.js
+1910-06-15	g3-bg-ro-dobruca-p4	Silistre	27.26	44.117	bulgaristan-kralligi	bulgaristan-kralligi|romanya-kralligi	sag	sag	0.04	HATTA<2km	yerlesimler.js
+1910-06-15	g3-bg-ro-tuna-p4	Zimnicea	25.365	43.654	romanya-kralligi	bulgaristan-kralligi|romanya-kralligi	sol	sol	0.02	HATTA<2km	yerlesimler_ek29.js
+1910-06-15	g3-bg-ro-tuna-p4	Kule (Turnu Măgurele)	24.871	43.749	romanya-kralligi	bulgaristan-kralligi|romanya-kralligi	sol	sol	0.46	HATTA<2km	yerlesimler_ek29.js
+1910-06-15	g3-bg-ro-tuna-p4	Vidin	22.873	43.992	bulgaristan-kralligi	bulgaristan-kralligi|romanya-kralligi	sag	sag	0.88	HATTA<2km	yerlesimler.js
+1910-06-15	g3-bg-ro-tuna-p4	Yergöğü (Giurgiu)	25.97	43.904	romanya-kralligi	bulgaristan-kralligi|romanya-kralligi	sol	sol	1.3	HATTA<2km	yerlesimler.js
+1910-06-15	g3-rus-ir-DEGISTI-aras-talis-1893	Astara	48.8728	38.4292	kacar	rusya|kacar	sol	sol	0.56	HATTA<2km	yerlesimler.js
+1910-06-15	g3-rus-ir-DEGISTI-aras-talis-1893	Ordubad	46.0242	38.9053	rusya	rusya|kacar	sag	sag	1.59	HATTA<2km	yerlesimler.js
+1910-06-15	g3-rus-ir-DEGISTI-hazar-serahs-1893	Serahs	61.1611	36.5386	kacar	rusya|kacar	sag	sag	1.57	HATTA<2km	yerlesimler.js
+1910-06-15	g3-sscb-cn-dogu-argun-amur-rusya-qing	Albazin	124.093	53.38	rusya	rusya|qing-hanedani	sol	sol	0.68	HATTA<2km	yerlesimler_ek9.js
+1910-06-15	g3-sscb-cn-dogu-argun-amur-rusya-qing	Aigun	127.463	50.243	qing-hanedani	rusya|qing-hanedani	sag	sag	1.44	HATTA<2km	yerlesimler_asya.js
+1910-06-15	gdasya-si-fc-mekong-1893-2	Savannakhet	104.75	16.56	fransiz-cinhindi	siyam-chakri|fransiz-cinhindi	sag	sag	0.11	HATTA<2km	yerlesimler_gdasya.js
+1922-06-15	d1922-portekiz-moz-ingiliz-gune-2	Cikualakuala	31.68	-22.09	portekiz-mozambik	portekiz-mozambik|ingiliz-guney-rodezya	sol	sol	1.41	HATTA<2km	yerlesimler_afrika2.js
+1922-06-15	d1923-angola-guneybati-afrika	Kuangar	18.61	-17.58	portekiz-angola	portekiz-angola|guneybati-afrika-mandasi	sag	sag	0.61	HATTA<2km	yerlesimler_afrika2.js
+1922-06-15	d1923-be-lu	Arlon	5.817	49.683	belcika	belcika|luksemburg	sag	sag	2.0	HATTA<2km	yerlesimler_a78_avrupa.js
+1922-06-15	d1923-be-nl-2	Hoogstraten	4.7618	51.4021	belcika	belcika|hollanda	sag	sag	1.15	HATTA<2km	yerlesimler_sahne1108.js
+1922-06-15	d1923-bg-ro-tuna	Zimnicea	25.365	43.654	romanya-kralligi	bulgaristan-kralligi|romanya-kralligi	sol	sol	0.02	HATTA<2km	yerlesimler_ek29.js
+1922-06-15	d1923-bg-ro-tuna	Kule (Turnu Măgurele)	24.871	43.749	romanya-kralligi	bulgaristan-kralligi|romanya-kralligi	sol	sol	0.46	HATTA<2km	yerlesimler_ek29.js
+1922-06-15	d1923-bg-ro-tuna	Vidin	22.873	43.992	bulgaristan-kralligi	bulgaristan-kralligi|romanya-kralligi	sag	sag	0.88	HATTA<2km	yerlesimler.js
+1922-06-15	d1923-bg-ro-tuna	Yergöğü (Giurgiu)	25.97	43.904	romanya-kralligi	bulgaristan-kralligi|romanya-kralligi	sol	sol	1.3	HATTA<2km	yerlesimler.js
+1922-06-15	d1923-bo-br	Forte Príncipe da Beira	-64.42	-12.4181	brezilya-cumhuriyeti	bolivya-cumhuriyeti|brezilya-cumhuriyeti	sol	sol	1.26	HATTA<2km	yerlesimler_amerika3.js
+1922-06-15	d1923-ca-us-dogu	Fort St. Pierre (Rainy Lake)	-93.4	48.61	kanada	kanada|abd	sag	sol	0.0	HATTA<2km	yerlesimler_kamerika.js
+1922-06-15	d1923-ca-us-dogu	Detroit (Fort Pontchartrain du Détroit)	-83.0494	42.3356	abd	kanada|abd	sol	sol	0.8	HATTA<2km	yerlesimler_amerika.js
+1922-06-15	d1923-ca-us-dogu	Madawaska (Maliseet)	-68.3251	47.3737	kanada	kanada|abd	sag	sag	1.16	HATTA<2km	yerlesimler_kamerika.js
+1922-06-15	d1923-co-ve	Arauca	-70.7617	7.0903	kolombiya-cumhuriyeti	kolombiya-cumhuriyeti|venezuela-cumhuriyeti	sag	sag	0.24	HATTA<2km	yerlesimler_a78_amerika.js
+1922-06-15	d1923-co-ve	Puerto Carreño	-67.4836	6.1903	kolombiya-cumhuriyeti	kolombiya-cumhuriyeti|venezuela-cumhuriyeti	sag	sag	1.18	HATTA<2km	yerlesimler_a78_amerika.js
+1922-06-15	d1923-co-ve	San Carlos de Río Negro	-67.0611	1.92	venezuela-cumhuriyeti	kolombiya-cumhuriyeti|venezuela-cumhuriyeti	sol	sol	1.91	HATTA<2km	yerlesimler_a78_amerika.js
+1922-06-15	d1923-co-ve	Maroa	-67.5667	2.7333	venezuela-cumhuriyeti	kolombiya-cumhuriyeti|venezuela-cumhuriyeti	sol	sol	1.91	HATTA<2km	yerlesimler_a78_amerika.js
+1922-06-15	d1923-cs-pl-1	Karviná (Fryštát)	18.543	49.854	cekoslovakya	cekoslovakya|polonya	sag	sag	1.93	HATTA<2km	yerlesimler_avrupa.js
+1922-06-15	d1923-fr-ch-savoy-2	Annemasse	6.234	46.193	fransa-cumhuriyet	fransa-cumhuriyet|isvicre	sol	sol	1.69	HATTA<2km	yerlesimler_a78_avrupa.js
+1922-06-15	d1923-gr-shs-2	Doyran	22.717	41.183	yugoslavya	yunanistan|yugoslavya	sol	sol	1.19	HATTA<2km	yerlesimler_ok107.js
+1922-06-15	d1923-habesistan-ingiliz-somalisi	Buhodle	46.32	8.24	ingiltere	habesistan|ingiltere	sol	sol	1.39	HATTA<2km	yerlesimler_h2_afrika.js
+1922-06-15	d1923-hu-cs-1	Komárom (Komárno)	18.125	47.7625	cekoslovakya	macaristan-naiplik|cekoslovakya	sol	sol	0.1	HATTA<2km	yerlesimler_ek29.js
+1922-06-15	d1923-hu-cs-1	Estergon	18.74	47.795	macaristan-naiplik	macaristan-naiplik|cekoslovakya	sag	sag	0.78	HATTA<2km	yerlesimler.js
+1922-06-15	d1923-hu-yu-hirvatistan	Barcs	17.4586	45.96	macaristan-naiplik	macaristan-naiplik|yugoslavya	sol	sol	0.48	HATTA<2km	yerlesimler_zincir64.js
+1922-06-15	d1923-hu-yu-slovenya	Lendava (Alsólendva)	16.452	46.563	yugoslavya	macaristan-naiplik|yugoslavya	sol	sol	1.07	HATTA<2km	yerlesimler_a78_avrupa.js
+1922-06-15	d1923-iq-ir-DEGISTI-sattularap	Fâv	48.4722	29.9764	irak-kralligi	irak-kralligi|kacar	sol	sol	0.72	HATTA<2km	yerlesimler.js
+1922-06-15	d1923-iq-ir-DEGISTI-sattularap	Muhammere	48.1664	30.4392	kacar	irak-kralligi|kacar	sag	sag	1.59	HATTA<2km	yerlesimler.js
+1922-06-15	d1923-kenya-habesistan	Moyale	39.05	3.533	habesistan	habesistan|ingiliz-kenya-kolonisi	sag	sag	1.11	HATTA<2km	yerlesimler_h2_afrika.js
+1922-06-15	d1923-ro-su	Bender	29.481	46.831	romanya-kralligi	romanya-kralligi|sovyet-rusya	sag	sag	1.02	HATTA<2km	yerlesimler.js
+1922-06-15	d1923-ro-su	Soroka (Soroca)	28.299	48.158	romanya-kralligi	romanya-kralligi|sovyet-rusya	sag	sag	1.42	HATTA<2km	yerlesimler.js
+1922-06-15	d1923-ro-su	Hotin	26.492	48.51	romanya-kralligi	romanya-kralligi|sovyet-rusya	sag	sag	1.53	HATTA<2km	yerlesimler.js
+1922-06-15	d1923-ro-yu-banat	Haram (Banatska Palanka)	21.3318	44.8453	yugoslavya	romanya-kralligi|yugoslavya	sag	sag	1.13	HATTA<2km	yerlesimler.js
+1922-06-15	d1923-ro-yu-tuna	Orsova (Eski Orsova)	22.4	44.72	romanya-kralligi	romanya-kralligi|yugoslavya	sol	sol	0.33	HATTA<2km	yerlesimler.js
+1922-06-15	d1923-sscb-cn-dogu-argun-amur	Albazin	124.093	53.38	sovyet-rusya	sovyet-rusya|cin-cumhuriyeti	sol	sol	0.68	HATTA<2km	yerlesimler_ek9.js
+1922-06-15	d1923-sscb-cn-dogu-argun-amur	Aigun	127.463	50.243	cin-cumhuriyeti	sovyet-rusya|cin-cumhuriyeti	sag	sag	1.44	HATTA<2km	yerlesimler_asya.js
+1922-06-15	d1923-sscb-ir-DEGISTI-aras-talis	Astara	48.8728	38.4292	kacar	sovyet-rusya|kacar	sol	sol	0.56	HATTA<2km	yerlesimler.js
+1922-06-15	d1923-sscb-ir-DEGISTI-aras-talis	Ordubad	46.0242	38.9053	sovyet-rusya	sovyet-rusya|kacar	sag	sag	1.59	HATTA<2km	yerlesimler.js
+1922-06-15	d1923-sscb-ir-DEGISTI-hazar-serahs	Serahs	61.1611	36.5386	kacar	sovyet-rusya|kacar	sag	sag	1.57	HATTA<2km	yerlesimler.js
+1922-06-15	d1923-sudan-habesistan	Metemma	36.155	12.968	habesistan	habesistan|ingiliz-sudani	sag	sag	1.17	HATTA<2km	yerlesimler_afrika.js
+1922-06-15	d1923-tr-sy-bati	Payas	36.213	36.755	tbmm-turkiye	tbmm-turkiye|suriye-lubnan-mandasi	sol	sol	1.64	HATTA<2km	yerlesimler_ek28.js
+1922-06-15	d1923-tr-sy-dogu	Cerablus	38.014	36.825	suriye-lubnan-mandasi	tbmm-turkiye|suriye-lubnan-mandasi	sol	sol	0.37	HATTA<2km	yerlesimler_ek25.js
+1922-06-15	d1923-tr-sy-dogu	Ceylanpınar	40.043	36.845	tbmm-turkiye	tbmm-turkiye|suriye-lubnan-mandasi	sag	sag	0.72	HATTA<2km	yerlesimler_ek25.js
+1922-06-15	d1923-tr-sy-dogu	Nusaybin	41.215	37.077	tbmm-turkiye	tbmm-turkiye|suriye-lubnan-mandasi	sag	sag	1.27	HATTA<2km	yerlesimler_ek25.js
+1922-06-15	d1923-tr-sy-dogu	Cizre	42.19	37.33	tbmm-turkiye	tbmm-turkiye|suriye-lubnan-mandasi	sag	sag	1.55	HATTA<2km	yerlesimler_ok107.js
+1922-06-15	d1923-tr-sy-dogu	Akçakale	38.947	36.71	tbmm-turkiye	tbmm-turkiye|suriye-lubnan-mandasi	sag	sag	1.95	HATTA<2km	yerlesimler_ek25.js
+1922-06-15	d1923-us-mx-gadsden	Douglas (Arizona)	-109.5453	31.3445	abd	abd|meksika	sol	sol	1.91	HATTA<2km	yerlesimler_a78_amerika.js
+1922-06-15	d1923-us-mx-rio-grande-1	El Paso del Norte	-106.49	31.76	abd	abd|meksika	sol	sol	0.17	HATTA<2km	yerlesimler_kamerika.js
+1922-06-15	d1923-us-mx-rio-grande-2	Laredo	-99.507	27.506	abd	abd|meksika	sol	sol	0.23	HATTA<2km	yerlesimler_kamerika.js
+1922-06-15	d1923-us-mx-rio-grande-2	La Junta de los Ríos (Presidio)	-104.37	29.56	abd	abd|meksika	sol	sol	1.04	HATTA<2km	yerlesimler_kamerika.js
+1922-06-15	d1950-fransa-cumhu-belcika-kong	Bangi (Bangui)	18.56	4.37	fransa-cumhuriyet	fransa-cumhuriyet|belcika-kongo	sol	sol	1.03	HATTA<2km	yerlesimler_afrika2.js
+1922-06-15	d1950-fransa-cumhu-belcika-kong	Zemio	25.14	5.03	fransa-cumhuriyet	fransa-cumhuriyet|belcika-kongo	sol	sol	1.33	HATTA<2km	yerlesimler_afrika2.js
+1922-06-15	d1950-fransa-cumhu-belcika-kong	Bangassu	22.82	4.74	fransa-cumhuriyet	fransa-cumhuriyet|belcika-kongo	sol	sol	1.76	HATTA<2km	yerlesimler_afrika2.js
+1922-06-15	d1950-fransa-cumhu-belcika-kong-k3	İmpfondo	18.06	1.62	fransa-cumhuriyet	fransa-cumhuriyet|belcika-kongo	sol	sol	1.38	HATTA<2km	yerlesimler_afrika2.js
+1922-06-15	d1950-ingiltere-guneybati-af	Seşeke (Sesheke)	24.3	-17.48	ingiltere	ingiltere|guneybati-afrika-mandasi	sol	sol	0.25	HATTA<2km	yerlesimler_afrika2.js
+1922-06-15	gdasya-si-fc-mekong-1893-2	Savannakhet	104.75	16.56	fransiz-cinhindi	siyam-chakri|fransiz-cinhindi	sag	sag	0.11	HATTA<2km	yerlesimler_gdasya.js
+1925-06-15	d1923-ca-us-dogu	Fort St. Pierre (Rainy Lake)	-93.4	48.61	kanada	kanada|abd	sag	sol	0.0	HATTA<2km	yerlesimler_kamerika.js
+1925-06-15	d1923-ca-us-dogu	Detroit (Fort Pontchartrain du Détroit)	-83.0494	42.3356	abd	kanada|abd	sol	sol	0.8	HATTA<2km	yerlesimler_amerika.js
+1925-06-15	d1923-ca-us-dogu	Madawaska (Maliseet)	-68.3251	47.3737	kanada	kanada|abd	sag	sag	1.16	HATTA<2km	yerlesimler_kamerika.js
+1925-06-15	d1923-fr-ch-savoy-2	Annemasse	6.234	46.193	fransa-cumhuriyet	fransa-cumhuriyet|isvicre	sol	sol	1.69	HATTA<2km	yerlesimler_a78_avrupa.js
+1925-06-15	d1923-gr-shs-2	Doyran	22.717	41.183	yugoslavya	yunanistan|yugoslavya	sol	sol	1.19	HATTA<2km	yerlesimler_ok107.js
+1925-06-15	d1923-habesistan-ingiliz-somalisi	Buhodle	46.32	8.24	ingiltere	habesistan|ingiltere	sol	sol	1.39	HATTA<2km	yerlesimler_h2_afrika.js
+1925-06-15	d1923-hu-cs-1	Komárom (Komárno)	18.125	47.7625	cekoslovakya	macaristan-naiplik|cekoslovakya	sol	sol	0.1	HATTA<2km	yerlesimler_ek29.js
+1925-06-15	d1923-hu-cs-1	Estergon	18.74	47.795	macaristan-naiplik	macaristan-naiplik|cekoslovakya	sag	sag	0.78	HATTA<2km	yerlesimler.js
+1925-06-15	d1923-hu-yu-hirvatistan	Barcs	17.4586	45.96	macaristan-naiplik	macaristan-naiplik|yugoslavya	sol	sol	0.48	HATTA<2km	yerlesimler_zincir64.js
+1925-06-15	d1923-hu-yu-slovenya	Lendava (Alsólendva)	16.452	46.563	yugoslavya	macaristan-naiplik|yugoslavya	sol	sol	1.07	HATTA<2km	yerlesimler_a78_avrupa.js
+1925-06-15	d1923-sudan-habesistan	Metemma	36.155	12.968	habesistan	habesistan|ingiliz-sudani	sag	sag	1.17	HATTA<2km	yerlesimler_afrika.js
+1925-06-15	d1925-kacar-irak-krallig	Fâv	48.4722	29.9764	irak-kralligi	kacar|irak-kralligi	sag	sag	0.8	HATTA<2km	yerlesimler.js
+1925-06-15	d1925-kacar-irak-krallig	Muhammere	48.1664	30.4392	kacar	kacar|irak-kralligi	sol	sol	1.62	HATTA<2km	yerlesimler.js
+1925-06-15	d1938-brezilya-cum-bolivya-cumh-6	Forte Príncipe da Beira	-64.42	-12.4181	brezilya-cumhuriyeti	brezilya-cumhuriyeti|bolivya-cumhuriyeti	sol	sol	1.29	HATTA<2km	yerlesimler_amerika3.js
+1925-06-15	d1938-bulgaristan--turkiye-cumh	Rezve (Rezovo)	28.0192	41.9935	bulgaristan-kralligi	bulgaristan-kralligi|turkiye-cumhuriyeti	sol	sol	0.05	HATTA<2km	yerlesimler_ek24.js
+1925-06-15	d1938-turkiye-cumh-suriye-lubna-k1	Ceylanpınar	40.043	36.845	turkiye-cumhuriyeti	turkiye-cumhuriyeti|suriye-lubnan-mandasi	sol	sol	0.72	HATTA<2km	yerlesimler_ek25.js
+1925-06-15	d1938-turkiye-cumh-suriye-lubna-k1	Nusaybin	41.215	37.077	turkiye-cumhuriyeti	turkiye-cumhuriyeti|suriye-lubnan-mandasi	sol	sol	1.27	HATTA<2km	yerlesimler_ek25.js
+1925-06-15	d1938-turkiye-cumh-suriye-lubna-k1	Cizre	42.19	37.33	turkiye-cumhuriyeti	turkiye-cumhuriyeti|suriye-lubnan-mandasi	sol	sol	1.55	HATTA<2km	yerlesimler_ok107.js
+1925-06-15	d1938-turkiye-cumh-suriye-lubna-k1	Akçakale	38.947	36.71	turkiye-cumhuriyeti	turkiye-cumhuriyeti|suriye-lubnan-mandasi	sol	sol	1.95	HATTA<2km	yerlesimler_ek25.js
+1925-06-15	d1938-yunanistan-bulgaristan-	Mustafapaşa (Svilengrad)	26.207	41.766	bulgaristan-kralligi	yunanistan|bulgaristan-kralligi	sag	sag	1.77	HATTA<2km	yerlesimler_ek24.js
+1925-06-15	d1938-yunanistan-bulgaristan-	Çirmen	26.2	41.72	yunanistan	yunanistan|bulgaristan-kralligi	sol	sol	1.84	HATTA<2km	yerlesimler.js
+1925-06-15	d1950-finlandiya-isvec	Tornio	24.1436	65.8482	finlandiya	finlandiya|isvec	sol	sol	0.11	HATTA<2km	yerlesimler_ek8.js
+1925-06-15	d1950-fransa-cumhu-belcika-kong	Bangi (Bangui)	18.56	4.37	fransa-cumhuriyet	fransa-cumhuriyet|belcika-kongo	sol	sol	1.03	HATTA<2km	yerlesimler_afrika2.js
+1925-06-15	d1950-fransa-cumhu-belcika-kong	Zemio	25.14	5.03	fransa-cumhuriyet	fransa-cumhuriyet|belcika-kongo	sol	sol	1.33	HATTA<2km	yerlesimler_afrika2.js
+1925-06-15	d1950-fransa-cumhu-belcika-kong	Bangassu	22.82	4.74	fransa-cumhuriyet	fransa-cumhuriyet|belcika-kongo	sol	sol	1.76	HATTA<2km	yerlesimler_afrika2.js
+1925-06-15	d1950-fransa-cumhu-belcika-kong-k3	İmpfondo	18.06	1.62	fransa-cumhuriyet	fransa-cumhuriyet|belcika-kongo	sol	sol	1.38	HATTA<2km	yerlesimler_afrika2.js
+1925-06-15	d1950-fransiz-kame-fransa-cumhu-k9	Ndjamena	15.045	12.107	fransa-cumhuriyet	fransiz-kamerun-mandasi|fransa-cumhuriyet	sag	sag	1.56	HATTA<2km	yerlesimler.js
+1925-06-15	d1950-hollanda-belcika-2	Hoogstraten	4.7618	51.4021	belcika	hollanda|belcika	sag	sag	1.15	HATTA<2km	yerlesimler_sahne1108.js
+1925-06-15	d1950-ingiltere-guneybati-af	Seşeke (Sesheke)	24.3	-17.48	ingiltere	ingiltere|guneybati-afrika-mandasi	sol	sol	0.25	HATTA<2km	yerlesimler_afrika2.js
+1925-06-15	d1950-kolombiya-cu-venezuela-cu-k14	Arauca	-70.7617	7.0903	kolombiya-cumhuriyeti	kolombiya-cumhuriyeti|venezuela-cumhuriyeti	sol	sol	0.24	HATTA<2km	yerlesimler_a78_amerika.js
+1925-06-15	d1950-portekiz-ang-guneybati-af	Kuangar	18.61	-17.58	portekiz-angola	portekiz-angola|guneybati-afrika-mandasi	sol	sol	0.61	HATTA<2km	yerlesimler_afrika2.js
+1925-06-15	d1950-portekiz-moz-ingiliz-gune-2	Cikualakuala	31.68	-22.09	portekiz-mozambik	portekiz-mozambik|ingiliz-guney-rodezya	sol	sol	1.41	HATTA<2km	yerlesimler_afrika2.js
+1925-06-15	d1950-siyam-chakri-fransiz-cinh-k28	Savannakhet	104.75	16.56	fransiz-cinhindi	siyam-chakri|fransiz-cinhindi	sag	sag	0.11	HATTA<2km	yerlesimler_gdasya.js
+1925-06-15	d1950-yunanistan-turkiye-cumh-1	Enez	26.075	40.724	turkiye-cumhuriyeti	yunanistan|turkiye-cumhuriyeti	sag	sag	1.34	HATTA<2km	yerlesimler.js
+1925-06-15	d1960gb-abd-meksika	El Paso del Norte	-106.49	31.76	abd	abd|meksika	sol	sol	0.17	HATTA<2km	yerlesimler_kamerika.js
+1925-06-15	d1960gb-abd-meksika	Laredo	-99.507	27.506	abd	abd|meksika	sol	sol	0.23	HATTA<2km	yerlesimler_kamerika.js
+1925-06-15	d1960gb-abd-meksika	La Junta de los Ríos (Presidio)	-104.37	29.56	abd	abd|meksika	sol	sol	1.04	HATTA<2km	yerlesimler_kamerika.js
+1925-06-15	d1960gb-abd-meksika	Douglas (Arizona)	-109.5453	31.3445	abd	abd|meksika	sol	sol	1.91	HATTA<2km	yerlesimler_a78_amerika.js
+1938-06-15	d1923-ca-us-dogu	Fort St. Pierre (Rainy Lake)	-93.4	48.61	kanada	kanada|abd	sag	sol	0.0	HATTA<2km	yerlesimler_kamerika.js
+1938-06-15	d1923-ca-us-dogu	Detroit (Fort Pontchartrain du Détroit)	-83.0494	42.3356	abd	kanada|abd	sol	sol	0.8	HATTA<2km	yerlesimler_amerika.js
+1938-06-15	d1923-ca-us-dogu	Madawaska (Maliseet)	-68.3251	47.3737	kanada	kanada|abd	sag	sag	1.16	HATTA<2km	yerlesimler_kamerika.js
+1938-06-15	d1923-fr-ch-savoy-2	Annemasse	6.234	46.193	fransa-cumhuriyet	fransa-cumhuriyet|isvicre	sol	sol	1.69	HATTA<2km	yerlesimler_a78_avrupa.js
+1938-06-15	d1923-gr-shs-2	Doyran	22.717	41.183	yugoslavya	yunanistan|yugoslavya	sol	sol	1.19	HATTA<2km	yerlesimler_ok107.js
+1938-06-15	d1923-hu-cs-1	Komárom (Komárno)	18.125	47.7625	cekoslovakya	macaristan-naiplik|cekoslovakya	sol	sol	0.1	HATTA<2km	yerlesimler_ek29.js
+1938-06-15	d1923-hu-cs-1	Estergon	18.74	47.795	macaristan-naiplik	macaristan-naiplik|cekoslovakya	sag	sag	0.78	HATTA<2km	yerlesimler.js
+1938-06-15	d1923-hu-yu-hirvatistan	Barcs	17.4586	45.96	macaristan-naiplik	macaristan-naiplik|yugoslavya	sol	sol	0.48	HATTA<2km	yerlesimler_zincir64.js
+1938-06-15	d1923-hu-yu-slovenya	Lendava (Alsólendva)	16.452	46.563	yugoslavya	macaristan-naiplik|yugoslavya	sol	sol	1.07	HATTA<2km	yerlesimler_a78_avrupa.js
+1938-06-15	d1938-brezilya-cum-bolivya-cumh-6	Forte Príncipe da Beira	-64.42	-12.4181	brezilya-cumhuriyeti	brezilya-cumhuriyeti|bolivya-cumhuriyeti	sol	sol	1.29	HATTA<2km	yerlesimler_amerika3.js
+1938-06-15	d1938-bulgaristan--turkiye-cumh	Rezve (Rezovo)	28.0192	41.9935	bulgaristan-kralligi	bulgaristan-kralligi|turkiye-cumhuriyeti	sol	sol	0.05	HATTA<2km	yerlesimler_ek24.js
+1938-06-15	d1938-ingiltere-italyan-dogu-k6	Moyale	39.05	3.533	italyan-dogu-afrikasi	ingiltere|italyan-dogu-afrikasi	sag	sag	1.11	HATTA<2km	yerlesimler_h2_afrika.js
+1938-06-15	d1938-turkiye-cumh-suriye-lubna-k1	Ceylanpınar	40.043	36.845	turkiye-cumhuriyeti	turkiye-cumhuriyeti|suriye-lubnan-mandasi	sol	sol	0.72	HATTA<2km	yerlesimler_ek25.js
+1938-06-15	d1938-turkiye-cumh-suriye-lubna-k1	Nusaybin	41.215	37.077	turkiye-cumhuriyeti	turkiye-cumhuriyeti|suriye-lubnan-mandasi	sol	sol	1.27	HATTA<2km	yerlesimler_ek25.js
+1938-06-15	d1938-turkiye-cumh-suriye-lubna-k1	Cizre	42.19	37.33	turkiye-cumhuriyeti	turkiye-cumhuriyeti|suriye-lubnan-mandasi	sol	sol	1.55	HATTA<2km	yerlesimler_ok107.js
+1938-06-15	d1938-turkiye-cumh-suriye-lubna-k1	Akçakale	38.947	36.71	turkiye-cumhuriyeti	turkiye-cumhuriyeti|suriye-lubnan-mandasi	sol	sol	1.95	HATTA<2km	yerlesimler_ek25.js
+1938-06-15	d1938-yunanistan-bulgaristan-	Mustafapaşa (Svilengrad)	26.207	41.766	bulgaristan-kralligi	yunanistan|bulgaristan-kralligi	sag	sag	1.77	HATTA<2km	yerlesimler_ek24.js
+1938-06-15	d1938-yunanistan-bulgaristan-	Çirmen	26.2	41.72	yunanistan	yunanistan|bulgaristan-kralligi	sol	sol	1.84	HATTA<2km	yerlesimler.js
+1938-06-15	d1950-finlandiya-isvec	Tornio	24.1436	65.8482	finlandiya	finlandiya|isvec	sol	sol	0.11	HATTA<2km	yerlesimler_ek8.js
+1938-06-15	d1950-fransa-cumhu-belcika-kong	Bangi (Bangui)	18.56	4.37	fransa-cumhuriyet	fransa-cumhuriyet|belcika-kongo	sol	sol	1.03	HATTA<2km	yerlesimler_afrika2.js
+1938-06-15	d1950-fransa-cumhu-belcika-kong	Zemio	25.14	5.03	fransa-cumhuriyet	fransa-cumhuriyet|belcika-kongo	sol	sol	1.33	HATTA<2km	yerlesimler_afrika2.js
+1938-06-15	d1950-fransa-cumhu-belcika-kong	Bangassu	22.82	4.74	fransa-cumhuriyet	fransa-cumhuriyet|belcika-kongo	sol	sol	1.76	HATTA<2km	yerlesimler_afrika2.js
+1938-06-15	d1950-fransa-cumhu-belcika-kong-k3	İmpfondo	18.06	1.62	fransa-cumhuriyet	fransa-cumhuriyet|belcika-kongo	sol	sol	1.38	HATTA<2km	yerlesimler_afrika2.js
+1938-06-15	d1950-fransiz-kame-fransa-cumhu-k9	Ndjamena	15.045	12.107	fransa-cumhuriyet	fransiz-kamerun-mandasi|fransa-cumhuriyet	sag	sag	1.56	HATTA<2km	yerlesimler.js
+1938-06-15	d1950-hollanda-belcika-2	Hoogstraten	4.7618	51.4021	belcika	hollanda|belcika	sag	sag	1.15	HATTA<2km	yerlesimler_sahne1108.js
+1938-06-15	d1950-ingiltere-guneybati-af	Seşeke (Sesheke)	24.3	-17.48	ingiltere	ingiltere|guneybati-afrika-mandasi	sol	sol	0.25	HATTA<2km	yerlesimler_afrika2.js
+1938-06-15	d1950-iran-irak-krallig	Fâv	48.4722	29.9764	irak-kralligi	iran|irak-kralligi	sag	sag	0.8	HATTA<2km	yerlesimler.js
+1938-06-15	d1950-iran-irak-krallig	Muhammere	48.1664	30.4392	iran	iran|irak-kralligi	sol	sol	1.62	HATTA<2km	yerlesimler.js
+1938-06-15	d1950-kolombiya-cu-venezuela-cu-k14	Arauca	-70.7617	7.0903	kolombiya-cumhuriyeti	kolombiya-cumhuriyeti|venezuela-cumhuriyeti	sol	sol	0.24	HATTA<2km	yerlesimler_a78_amerika.js
+1938-06-15	d1950-portekiz-ang-guneybati-af	Kuangar	18.61	-17.58	portekiz-angola	portekiz-angola|guneybati-afrika-mandasi	sol	sol	0.61	HATTA<2km	yerlesimler_afrika2.js
+1938-06-15	d1950-portekiz-moz-ingiliz-gune-2	Cikualakuala	31.68	-22.09	portekiz-mozambik	portekiz-mozambik|ingiliz-guney-rodezya	sol	sol	1.41	HATTA<2km	yerlesimler_afrika2.js
+1938-06-15	d1950-siyam-chakri-fransiz-cinh-k28	Savannakhet	104.75	16.56	fransiz-cinhindi	siyam-chakri|fransiz-cinhindi	sag	sag	0.11	HATTA<2km	yerlesimler_gdasya.js
+1938-06-15	d1950-yunanistan-turkiye-cumh-1	Enez	26.075	40.724	turkiye-cumhuriyeti	yunanistan|turkiye-cumhuriyeti	sag	sag	1.34	HATTA<2km	yerlesimler.js
+1938-06-15	d1960gb-abd-meksika	El Paso del Norte	-106.49	31.76	abd	abd|meksika	sol	sol	0.17	HATTA<2km	yerlesimler_kamerika.js
+1938-06-15	d1960gb-abd-meksika	Laredo	-99.507	27.506	abd	abd|meksika	sol	sol	0.23	HATTA<2km	yerlesimler_kamerika.js
+1938-06-15	d1960gb-abd-meksika	La Junta de los Ríos (Presidio)	-104.37	29.56	abd	abd|meksika	sol	sol	1.04	HATTA<2km	yerlesimler_kamerika.js
+1938-06-15	d1960gb-abd-meksika	Douglas (Arizona)	-109.5453	31.3445	abd	abd|meksika	sol	sol	1.91	HATTA<2km	yerlesimler_a78_amerika.js
+1950-06-15	d1923-ca-us-dogu	Fort St. Pierre (Rainy Lake)	-93.4	48.61	kanada	kanada|abd	sag	sol	0.0	HATTA<2km	yerlesimler_kamerika.js
+1950-06-15	d1923-ca-us-dogu	Detroit (Fort Pontchartrain du Détroit)	-83.0494	42.3356	abd	kanada|abd	sol	sol	0.8	HATTA<2km	yerlesimler_amerika.js
+1950-06-15	d1923-ca-us-dogu	Madawaska (Maliseet)	-68.3251	47.3737	kanada	kanada|abd	sag	sag	1.16	HATTA<2km	yerlesimler_kamerika.js
+1950-06-15	d1923-fr-ch-savoy-2	Annemasse	6.234	46.193	fransa-cumhuriyet	fransa-cumhuriyet|isvicre	sol	sol	1.69	HATTA<2km	yerlesimler_a78_avrupa.js
+1950-06-15	d1950-brezilya-cum-bolivya-cumh-6	Forte Príncipe da Beira	-64.42	-12.4181	brezilya-cumhuriyeti	brezilya-cumhuriyeti|bolivya-cumhuriyeti	sol	sol	1.29	HATTA<2km	yerlesimler_amerika3.js
+1950-06-15	d1950-brezilya-cum-paraguay-cum-1	Fuerte Olimpo (Borbón)	-57.87	-21.04	paraguay-cumhuriyeti	brezilya-cumhuriyeti|paraguay-cumhuriyeti	sag	sag	0.26	HATTA<2km	yerlesimler_gamerika.js
+1950-06-15	d1950-bulgaristan--romanya-halk-k1	Vidin	22.873	43.992	bulgaristan-halk	bulgaristan-halk|romanya-halk	sol	sol	0.88	HATTA<2km	yerlesimler.js
+1950-06-15	d1950-bulgaristan--romanya-halk-k3	Yergöğü (Giurgiu)	25.97	43.904	romanya-halk	bulgaristan-halk|romanya-halk	sag	sag	1.3	HATTA<2km	yerlesimler.js
+1950-06-15	d1950-bulgaristan--romanya-halk-k4	Silistre	27.26	44.117	bulgaristan-halk	bulgaristan-halk|romanya-halk	sol	sol	0.04	HATTA<2km	yerlesimler.js
+1950-06-15	d1950-bulgaristan--turkiye-cumh	Rezve (Rezovo)	28.0192	41.9935	bulgaristan-halk	bulgaristan-halk|turkiye-cumhuriyeti	sol	sol	0.05	HATTA<2km	yerlesimler_ek24.js
+1950-06-15	d1950-finlandiya-isvec	Tornio	24.1436	65.8482	finlandiya	finlandiya|isvec	sol	sol	0.11	HATTA<2km	yerlesimler_ek8.js
+1950-06-15	d1950-fransa-cumhu-belcika-kong	Bangi (Bangui)	18.56	4.37	fransa-cumhuriyet	fransa-cumhuriyet|belcika-kongo	sol	sol	1.03	HATTA<2km	yerlesimler_afrika2.js
+1950-06-15	d1950-fransa-cumhu-belcika-kong	Zemio	25.14	5.03	fransa-cumhuriyet	fransa-cumhuriyet|belcika-kongo	sol	sol	1.33	HATTA<2km	yerlesimler_afrika2.js
+1950-06-15	d1950-fransa-cumhu-belcika-kong	Bangassu	22.82	4.74	fransa-cumhuriyet	fransa-cumhuriyet|belcika-kongo	sol	sol	1.76	HATTA<2km	yerlesimler_afrika2.js
+1950-06-15	d1950-fransa-cumhu-belcika-kong-k3	İmpfondo	18.06	1.62	fransa-cumhuriyet	fransa-cumhuriyet|belcika-kongo	sol	sol	1.38	HATTA<2km	yerlesimler_afrika2.js
+1950-06-15	d1950-fransiz-kame-fransa-cumhu-k9	Ndjamena	15.045	12.107	fransa-cumhuriyet	fransiz-kamerun-mandasi|fransa-cumhuriyet	sag	sag	1.56	HATTA<2km	yerlesimler.js
+1950-06-15	d1950-habesistan-somali-italy	Dolo Odo	42.05	4.167	habesistan	habesistan|somali-italyan-vesayet	sol	sol	0.61	HATTA<2km	yerlesimler_h2_afrika.js
+1950-06-15	d1950-hollanda-belcika-2	Hoogstraten	4.7618	51.4021	belcika	hollanda|belcika	sag	sag	1.15	HATTA<2km	yerlesimler_sahne1108.js
+1950-06-15	d1950-ingiltere-guneybati-af	Seşeke (Sesheke)	24.3	-17.48	ingiltere	ingiltere|guneybati-afrika-mandasi	sol	sol	0.25	HATTA<2km	yerlesimler_afrika2.js
+1950-06-15	d1950-ingiltere-habesistan-k6	Moyale	39.05	3.533	habesistan	ingiltere|habesistan	sag	sag	1.11	HATTA<2km	yerlesimler_h2_afrika.js
+1950-06-15	d1950-iran-irak-krallig	Fâv	48.4722	29.9764	irak-kralligi	iran|irak-kralligi	sag	sag	0.8	HATTA<2km	yerlesimler.js
+1950-06-15	d1950-iran-irak-krallig	Muhammere	48.1664	30.4392	iran	iran|irak-kralligi	sol	sol	1.62	HATTA<2km	yerlesimler.js
+1950-06-15	d1950-kolombiya-cu-venezuela-cu-k14	Arauca	-70.7617	7.0903	kolombiya-cumhuriyeti	kolombiya-cumhuriyeti|venezuela-cumhuriyeti	sol	sol	0.24	HATTA<2km	yerlesimler_a78_amerika.js
+1950-06-15	d1950-portekiz-ang-guneybati-af	Kuangar	18.61	-17.58	portekiz-angola	portekiz-angola|guneybati-afrika-mandasi	sol	sol	0.61	HATTA<2km	yerlesimler_afrika2.js
+1950-06-15	d1950-portekiz-moz-ingiliz-gune-2	Cikualakuala	31.68	-22.09	portekiz-mozambik	portekiz-mozambik|ingiliz-guney-rodezya	sol	sol	1.41	HATTA<2km	yerlesimler_afrika2.js
+1950-06-15	d1950-siyam-chakri-fransiz-cinh-k28	Savannakhet	104.75	16.56	fransiz-cinhindi	siyam-chakri|fransiz-cinhindi	sag	sag	0.11	HATTA<2km	yerlesimler_gdasya.js
+1950-06-15	d1950-turkiye-cumh-suriye-cumhu-k1	Ceylanpınar	40.043	36.845	turkiye-cumhuriyeti	turkiye-cumhuriyeti|suriye-cumhuriyeti-1946	sol	sol	0.72	HATTA<2km	yerlesimler_ek25.js
+1950-06-15	d1950-turkiye-cumh-suriye-cumhu-k1	Nusaybin	41.215	37.077	turkiye-cumhuriyeti	turkiye-cumhuriyeti|suriye-cumhuriyeti-1946	sol	sol	1.27	HATTA<2km	yerlesimler_ek25.js
+1950-06-15	d1950-turkiye-cumh-suriye-cumhu-k1	Cizre	42.19	37.33	turkiye-cumhuriyeti	turkiye-cumhuriyeti|suriye-cumhuriyeti-1946	sol	sol	1.55	HATTA<2km	yerlesimler_ok107.js
+1950-06-15	d1950-turkiye-cumh-suriye-cumhu-k1	Akçakale	38.947	36.71	turkiye-cumhuriyeti	turkiye-cumhuriyeti|suriye-cumhuriyeti-1946	sol	sol	1.95	HATTA<2km	yerlesimler_ek25.js
+1950-06-15	d1950-turkiye-cumh-suriye-cumhu-k3	Cerablus	38.014	36.825	suriye-cumhuriyeti-1946	turkiye-cumhuriyeti|suriye-cumhuriyeti-1946	sag	sag	0.37	HATTA<2km	yerlesimler_ek25.js
+1950-06-15	d1950-turkiye-cumh-suriye-cumhu-k3	Ayn el-Arab (Kobani)	38.353	36.891	turkiye-cumhuriyeti	turkiye-cumhuriyeti|suriye-cumhuriyeti-1946	sol	sol	0.48	HATTA<2km	yerlesimler_ek25.js
+1950-06-15	d1950-yunanistan-bulgaristan-	Mustafapaşa (Svilengrad)	26.207	41.766	bulgaristan-halk	yunanistan|bulgaristan-halk	sag	sag	1.77	HATTA<2km	yerlesimler_ek24.js
+1950-06-15	d1950-yunanistan-bulgaristan-	Çirmen	26.2	41.72	yunanistan	yunanistan|bulgaristan-halk	sol	sol	1.84	HATTA<2km	yerlesimler.js
+1950-06-15	d1950-yunanistan-turkiye-cumh-1	Enez	26.075	40.724	turkiye-cumhuriyeti	yunanistan|turkiye-cumhuriyeti	sag	sag	1.34	HATTA<2km	yerlesimler.js
+1950-06-15	d1960gb-abd-meksika	El Paso del Norte	-106.49	31.76	abd	abd|meksika	sol	sol	0.17	HATTA<2km	yerlesimler_kamerika.js
+1950-06-15	d1960gb-abd-meksika	Laredo	-99.507	27.506	abd	abd|meksika	sol	sol	0.23	HATTA<2km	yerlesimler_kamerika.js
+1950-06-15	d1960gb-abd-meksika	La Junta de los Ríos (Presidio)	-104.37	29.56	abd	abd|meksika	sol	sol	1.04	HATTA<2km	yerlesimler_kamerika.js
+1950-06-15	d1960gb-abd-meksika	Douglas (Arizona)	-109.5453	31.3445	abd	abd|meksika	sol	sol	1.91	HATTA<2km	yerlesimler_a78_amerika.js
+1955-06-15	d1923-ca-us-dogu	Fort St. Pierre (Rainy Lake)	-93.4	48.61	kanada	kanada|abd	sag	sol	0.0	HATTA<2km	yerlesimler_kamerika.js
+1955-06-15	d1923-ca-us-dogu	Detroit (Fort Pontchartrain du Détroit)	-83.0494	42.3356	abd	kanada|abd	sol	sol	0.8	HATTA<2km	yerlesimler_amerika.js
+1955-06-15	d1923-ca-us-dogu	Madawaska (Maliseet)	-68.3251	47.3737	kanada	kanada|abd	sag	sag	1.16	HATTA<2km	yerlesimler_kamerika.js
+1955-06-15	d1923-fr-ch-savoy-2	Annemasse	6.234	46.193	fransa-cumhuriyet	fransa-cumhuriyet|isvicre	sol	sol	1.69	HATTA<2km	yerlesimler_a78_avrupa.js
+1955-06-15	d1950-brezilya-cum-bolivya-cumh-6	Forte Príncipe da Beira	-64.42	-12.4181	brezilya-cumhuriyeti	brezilya-cumhuriyeti|bolivya-cumhuriyeti	sol	sol	1.29	HATTA<2km	yerlesimler_amerika3.js
+1955-06-15	d1950-brezilya-cum-paraguay-cum-1	Fuerte Olimpo (Borbón)	-57.87	-21.04	paraguay-cumhuriyeti	brezilya-cumhuriyeti|paraguay-cumhuriyeti	sag	sag	0.26	HATTA<2km	yerlesimler_gamerika.js
+1955-06-15	d1950-bulgaristan--romanya-halk-k1	Vidin	22.873	43.992	bulgaristan-halk	bulgaristan-halk|romanya-halk	sol	sol	0.88	HATTA<2km	yerlesimler.js
+1955-06-15	d1950-bulgaristan--romanya-halk-k3	Yergöğü (Giurgiu)	25.97	43.904	romanya-halk	bulgaristan-halk|romanya-halk	sag	sag	1.3	HATTA<2km	yerlesimler.js
+1955-06-15	d1950-bulgaristan--romanya-halk-k4	Silistre	27.26	44.117	bulgaristan-halk	bulgaristan-halk|romanya-halk	sol	sol	0.04	HATTA<2km	yerlesimler.js
+1955-06-15	d1950-bulgaristan--turkiye-cumh	Rezve (Rezovo)	28.0192	41.9935	bulgaristan-halk	bulgaristan-halk|turkiye-cumhuriyeti	sol	sol	0.05	HATTA<2km	yerlesimler_ek24.js
+1955-06-15	d1950-finlandiya-isvec	Tornio	24.1436	65.8482	finlandiya	finlandiya|isvec	sol	sol	0.11	HATTA<2km	yerlesimler_ek8.js
+1955-06-15	d1950-fransa-cumhu-belcika-kong	Bangi (Bangui)	18.56	4.37	fransa-cumhuriyet	fransa-cumhuriyet|belcika-kongo	sol	sol	1.03	HATTA<2km	yerlesimler_afrika2.js
+1955-06-15	d1950-fransa-cumhu-belcika-kong	Zemio	25.14	5.03	fransa-cumhuriyet	fransa-cumhuriyet|belcika-kongo	sol	sol	1.33	HATTA<2km	yerlesimler_afrika2.js
+1955-06-15	d1950-fransa-cumhu-belcika-kong	Bangassu	22.82	4.74	fransa-cumhuriyet	fransa-cumhuriyet|belcika-kongo	sol	sol	1.76	HATTA<2km	yerlesimler_afrika2.js
+1955-06-15	d1950-fransa-cumhu-belcika-kong-k3	İmpfondo	18.06	1.62	fransa-cumhuriyet	fransa-cumhuriyet|belcika-kongo	sol	sol	1.38	HATTA<2km	yerlesimler_afrika2.js
+1955-06-15	d1950-fransiz-kame-fransa-cumhu-k9	Ndjamena	15.045	12.107	fransa-cumhuriyet	fransiz-kamerun-mandasi|fransa-cumhuriyet	sag	sag	1.56	HATTA<2km	yerlesimler.js
+1955-06-15	d1950-habesistan-somali-italy	Dolo Odo	42.05	4.167	habesistan	habesistan|somali-italyan-vesayet	sol	sol	0.61	HATTA<2km	yerlesimler_h2_afrika.js
+1955-06-15	d1950-hollanda-belcika-2	Hoogstraten	4.7618	51.4021	belcika	hollanda|belcika	sag	sag	1.15	HATTA<2km	yerlesimler_sahne1108.js
+1955-06-15	d1950-ingiltere-habesistan-k6	Moyale	39.05	3.533	habesistan	ingiltere|habesistan	sag	sag	1.11	HATTA<2km	yerlesimler_h2_afrika.js
+1955-06-15	d1950-iran-irak-krallig	Fâv	48.4722	29.9764	irak-kralligi	iran|irak-kralligi	sag	sag	0.8	HATTA<2km	yerlesimler.js
+1955-06-15	d1950-iran-irak-krallig	Muhammere	48.1664	30.4392	iran	iran|irak-kralligi	sol	sol	1.62	HATTA<2km	yerlesimler.js
+1955-06-15	d1950-kolombiya-cu-venezuela-cu-k14	Arauca	-70.7617	7.0903	kolombiya-cumhuriyeti	kolombiya-cumhuriyeti|venezuela-cumhuriyeti	sol	sol	0.24	HATTA<2km	yerlesimler_a78_amerika.js
+1955-06-15	d1950-portekiz-ang-guneybati-af	Kuangar	18.61	-17.58	portekiz-angola	portekiz-angola|guneybati-afrika-mandasi	sol	sol	0.61	HATTA<2km	yerlesimler_afrika2.js
+1955-06-15	d1950-turkiye-cumh-suriye-cumhu-k1	Ceylanpınar	40.043	36.845	turkiye-cumhuriyeti	turkiye-cumhuriyeti|suriye-cumhuriyeti-1946	sol	sol	0.72	HATTA<2km	yerlesimler_ek25.js
+1955-06-15	d1950-turkiye-cumh-suriye-cumhu-k1	Nusaybin	41.215	37.077	turkiye-cumhuriyeti	turkiye-cumhuriyeti|suriye-cumhuriyeti-1946	sol	sol	1.27	HATTA<2km	yerlesimler_ek25.js
+1955-06-15	d1950-turkiye-cumh-suriye-cumhu-k1	Cizre	42.19	37.33	turkiye-cumhuriyeti	turkiye-cumhuriyeti|suriye-cumhuriyeti-1946	sol	sol	1.55	HATTA<2km	yerlesimler_ok107.js
+1955-06-15	d1950-turkiye-cumh-suriye-cumhu-k1	Akçakale	38.947	36.71	turkiye-cumhuriyeti	turkiye-cumhuriyeti|suriye-cumhuriyeti-1946	sol	sol	1.95	HATTA<2km	yerlesimler_ek25.js
+1955-06-15	d1950-turkiye-cumh-suriye-cumhu-k3	Cerablus	38.014	36.825	suriye-cumhuriyeti-1946	turkiye-cumhuriyeti|suriye-cumhuriyeti-1946	sag	sag	0.37	HATTA<2km	yerlesimler_ek25.js
+1955-06-15	d1950-turkiye-cumh-suriye-cumhu-k3	Ayn el-Arab (Kobani)	38.353	36.891	turkiye-cumhuriyeti	turkiye-cumhuriyeti|suriye-cumhuriyeti-1946	sol	sol	0.48	HATTA<2km	yerlesimler_ek25.js
+1955-06-15	d1950-yunanistan-bulgaristan-	Mustafapaşa (Svilengrad)	26.207	41.766	bulgaristan-halk	yunanistan|bulgaristan-halk	sag	sag	1.77	HATTA<2km	yerlesimler_ek24.js
+1955-06-15	d1950-yunanistan-bulgaristan-	Çirmen	26.2	41.72	yunanistan	yunanistan|bulgaristan-halk	sol	sol	1.84	HATTA<2km	yerlesimler.js
+1955-06-15	d1950-yunanistan-turkiye-cumh-1	Enez	26.075	40.724	turkiye-cumhuriyeti	yunanistan|turkiye-cumhuriyeti	sag	sag	1.34	HATTA<2km	yerlesimler.js
+1955-06-15	d1960gb-abd-meksika	El Paso del Norte	-106.49	31.76	abd	abd|meksika	sol	sol	0.17	HATTA<2km	yerlesimler_kamerika.js
+1955-06-15	d1960gb-abd-meksika	Laredo	-99.507	27.506	abd	abd|meksika	sol	sol	0.23	HATTA<2km	yerlesimler_kamerika.js
+1955-06-15	d1960gb-abd-meksika	La Junta de los Ríos (Presidio)	-104.37	29.56	abd	abd|meksika	sol	sol	1.04	HATTA<2km	yerlesimler_kamerika.js
+1955-06-15	d1960gb-abd-meksika	Douglas (Arizona)	-109.5453	31.3445	abd	abd|meksika	sol	sol	1.91	HATTA<2km	yerlesimler_a78_amerika.js
+1960-06-15	d1923-fr-ch-savoy-2	Annemasse	6.234	46.193	fransa-cumhuriyet	fransa-cumhuriyet|isvicre	sol	sol	1.69	HATTA<2km	yerlesimler_a78_avrupa.js
+1960-06-15	d1950-brezilya-cum-bolivya-cumh-6	Forte Príncipe da Beira	-64.42	-12.4181	brezilya-cumhuriyeti	brezilya-cumhuriyeti|bolivya-cumhuriyeti	sol	sol	1.29	HATTA<2km	yerlesimler_amerika3.js
+1960-06-15	d1950-brezilya-cum-paraguay-cum-1	Fuerte Olimpo (Borbón)	-57.87	-21.04	paraguay-cumhuriyeti	brezilya-cumhuriyeti|paraguay-cumhuriyeti	sag	sag	0.26	HATTA<2km	yerlesimler_gamerika.js
+1960-06-15	d1950-bulgaristan--romanya-halk-k1	Vidin	22.873	43.992	bulgaristan-halk	bulgaristan-halk|romanya-halk	sol	sol	0.88	HATTA<2km	yerlesimler.js
+1960-06-15	d1950-bulgaristan--romanya-halk-k3	Yergöğü (Giurgiu)	25.97	43.904	romanya-halk	bulgaristan-halk|romanya-halk	sag	sag	1.3	HATTA<2km	yerlesimler.js
+1960-06-15	d1950-bulgaristan--romanya-halk-k4	Silistre	27.26	44.117	bulgaristan-halk	bulgaristan-halk|romanya-halk	sol	sol	0.04	HATTA<2km	yerlesimler.js
+1960-06-15	d1950-bulgaristan--turkiye-cumh	Rezve (Rezovo)	28.0192	41.9935	bulgaristan-halk	bulgaristan-halk|turkiye-cumhuriyeti	sol	sol	0.05	HATTA<2km	yerlesimler_ek24.js
+1960-06-15	d1950-finlandiya-isvec	Tornio	24.1436	65.8482	finlandiya	finlandiya|isvec	sol	sol	0.11	HATTA<2km	yerlesimler_ek8.js
+1960-06-15	d1950-fransa-cumhu-belcika-kong	Bangi (Bangui)	18.56	4.37	fransa-cumhuriyet	fransa-cumhuriyet|belcika-kongo	sol	sol	1.03	HATTA<2km	yerlesimler_afrika2.js
+1960-06-15	d1950-fransa-cumhu-belcika-kong	Zemio	25.14	5.03	fransa-cumhuriyet	fransa-cumhuriyet|belcika-kongo	sol	sol	1.33	HATTA<2km	yerlesimler_afrika2.js
+1960-06-15	d1950-fransa-cumhu-belcika-kong	Bangassu	22.82	4.74	fransa-cumhuriyet	fransa-cumhuriyet|belcika-kongo	sol	sol	1.76	HATTA<2km	yerlesimler_afrika2.js
+1960-06-15	d1950-fransa-cumhu-belcika-kong-k3	İmpfondo	18.06	1.62	fransa-cumhuriyet	fransa-cumhuriyet|belcika-kongo	sol	sol	1.38	HATTA<2km	yerlesimler_afrika2.js
+1960-06-15	d1950-habesistan-somali-italy	Dolo Odo	42.05	4.167	habesistan	habesistan|somali-italyan-vesayet	sol	sol	0.61	HATTA<2km	yerlesimler_h2_afrika.js
+1960-06-15	d1950-hollanda-belcika-2	Hoogstraten	4.7618	51.4021	belcika	hollanda|belcika	sag	sag	1.15	HATTA<2km	yerlesimler_sahne1108.js
+1960-06-15	d1950-ingiltere-habesistan-k6	Moyale	39.05	3.533	habesistan	ingiltere|habesistan	sag	sag	1.11	HATTA<2km	yerlesimler_h2_afrika.js
+1960-06-15	d1950-kolombiya-cu-venezuela-cu-k14	Arauca	-70.7617	7.0903	kolombiya-cumhuriyeti	kolombiya-cumhuriyeti|venezuela-cumhuriyeti	sol	sol	0.24	HATTA<2km	yerlesimler_a78_amerika.js
+1960-06-15	d1950-portekiz-ang-guneybati-af	Kuangar	18.61	-17.58	portekiz-angola	portekiz-angola|guneybati-afrika-mandasi	sol	sol	0.61	HATTA<2km	yerlesimler_afrika2.js
+1960-06-15	d1950-yunanistan-bulgaristan-	Mustafapaşa (Svilengrad)	26.207	41.766	bulgaristan-halk	yunanistan|bulgaristan-halk	sag	sag	1.77	HATTA<2km	yerlesimler_ek24.js
+1960-06-15	d1950-yunanistan-bulgaristan-	Çirmen	26.2	41.72	yunanistan	yunanistan|bulgaristan-halk	sol	sol	1.84	HATTA<2km	yerlesimler.js
+1960-06-15	d1950-yunanistan-turkiye-cumh-1	Enez	26.075	40.724	turkiye-cumhuriyeti	yunanistan|turkiye-cumhuriyeti	sag	sag	1.34	HATTA<2km	yerlesimler.js
+1960-06-15	d1960gb-abd-meksika	El Paso del Norte	-106.49	31.76	abd	abd|meksika	sol	sol	0.17	HATTA<2km	yerlesimler_kamerika.js
+1960-06-15	d1960gb-abd-meksika	Laredo	-99.507	27.506	abd	abd|meksika	sol	sol	0.23	HATTA<2km	yerlesimler_kamerika.js
+1960-06-15	d1960gb-abd-meksika	La Junta de los Ríos (Presidio)	-104.37	29.56	abd	abd|meksika	sol	sol	1.04	HATTA<2km	yerlesimler_kamerika.js
+1960-06-15	d1960gb-abd-meksika	Douglas (Arizona)	-109.5453	31.3445	abd	abd|meksika	sol	sol	1.91	HATTA<2km	yerlesimler_a78_amerika.js
+1960-06-15	d1965-abd-kanada-7	Fort St. Pierre (Rainy Lake)	-93.4	48.61	kanada	abd|kanada	sag	sol	0.0	HATTA<2km	yerlesimler_kamerika.js
+1960-06-15	d1965-abd-kanada-7	Detroit (Fort Pontchartrain du Détroit)	-83.0494	42.3356	abd	abd|kanada	sol	sol	0.8	HATTA<2km	yerlesimler_amerika.js
+1960-06-15	d1965-abd-kanada-7	Madawaska (Maliseet)	-68.3251	47.3737	kanada	abd|kanada	sag	sag	1.16	HATTA<2km	yerlesimler_kamerika.js
+1960-06-15	d2000-ir-iq	Fâv	48.4722	29.9764	irak-cumhuriyeti	iran|irak-cumhuriyeti	sag	sag	0.8	HATTA<2km	yerlesimler.js
+1960-06-15	d2000-ir-iq	Muhammere	48.1664	30.4392	iran	iran|irak-cumhuriyeti	sol	sol	1.62	HATTA<2km	yerlesimler.js
+1965-06-15	d1923-fr-ch-savoy-2	Annemasse	6.234	46.193	fransa-cumhuriyet	fransa-cumhuriyet|isvicre	sol	sol	1.69	HATTA<2km	yerlesimler_a78_avrupa.js
+1965-06-15	d1950-brezilya-cum-bolivya-cumh-6	Forte Príncipe da Beira	-64.42	-12.4181	brezilya-cumhuriyeti	brezilya-cumhuriyeti|bolivya-cumhuriyeti	sol	sol	1.29	HATTA<2km	yerlesimler_amerika3.js
+1965-06-15	d1950-brezilya-cum-paraguay-cum-1	Fuerte Olimpo (Borbón)	-57.87	-21.04	paraguay-cumhuriyeti	brezilya-cumhuriyeti|paraguay-cumhuriyeti	sag	sag	0.26	HATTA<2km	yerlesimler_gamerika.js
+1965-06-15	d1950-bulgaristan--romanya-halk-k1	Vidin	22.873	43.992	bulgaristan-halk	bulgaristan-halk|romanya-halk	sol	sol	0.88	HATTA<2km	yerlesimler.js
+1965-06-15	d1950-bulgaristan--romanya-halk-k3	Yergöğü (Giurgiu)	25.97	43.904	romanya-halk	bulgaristan-halk|romanya-halk	sag	sag	1.3	HATTA<2km	yerlesimler.js
+1965-06-15	d1950-bulgaristan--romanya-halk-k4	Silistre	27.26	44.117	bulgaristan-halk	bulgaristan-halk|romanya-halk	sol	sol	0.04	HATTA<2km	yerlesimler.js
+1965-06-15	d1950-bulgaristan--turkiye-cumh	Rezve (Rezovo)	28.0192	41.9935	bulgaristan-halk	bulgaristan-halk|turkiye-cumhuriyeti	sol	sol	0.05	HATTA<2km	yerlesimler_ek24.js
+1965-06-15	d1950-finlandiya-isvec	Tornio	24.1436	65.8482	finlandiya	finlandiya|isvec	sol	sol	0.11	HATTA<2km	yerlesimler_ek8.js
+1965-06-15	d1950-hollanda-belcika-2	Hoogstraten	4.7618	51.4021	belcika	hollanda|belcika	sag	sag	1.15	HATTA<2km	yerlesimler_sahne1108.js
+1965-06-15	d1950-kolombiya-cu-venezuela-cu-k14	Arauca	-70.7617	7.0903	kolombiya-cumhuriyeti	kolombiya-cumhuriyeti|venezuela-cumhuriyeti	sol	sol	0.24	HATTA<2km	yerlesimler_a78_amerika.js
+1965-06-15	d1950-portekiz-ang-guneybati-af	Kuangar	18.61	-17.58	portekiz-angola	portekiz-angola|guneybati-afrika-mandasi	sol	sol	0.61	HATTA<2km	yerlesimler_afrika2.js
+1965-06-15	d1950-yunanistan-bulgaristan-	Mustafapaşa (Svilengrad)	26.207	41.766	bulgaristan-halk	yunanistan|bulgaristan-halk	sag	sag	1.77	HATTA<2km	yerlesimler_ek24.js
+1965-06-15	d1950-yunanistan-bulgaristan-	Çirmen	26.2	41.72	yunanistan	yunanistan|bulgaristan-halk	sol	sol	1.84	HATTA<2km	yerlesimler.js
+1965-06-15	d1950-yunanistan-turkiye-cumh-1	Enez	26.075	40.724	turkiye-cumhuriyeti	yunanistan|turkiye-cumhuriyeti	sag	sag	1.34	HATTA<2km	yerlesimler.js
+1965-06-15	d1960gb-abd-meksika	El Paso del Norte	-106.49	31.76	abd	abd|meksika	sol	sol	0.17	HATTA<2km	yerlesimler_kamerika.js
+1965-06-15	d1960gb-abd-meksika	Laredo	-99.507	27.506	abd	abd|meksika	sol	sol	0.23	HATTA<2km	yerlesimler_kamerika.js
+1965-06-15	d1960gb-abd-meksika	La Junta de los Ríos (Presidio)	-104.37	29.56	abd	abd|meksika	sol	sol	1.04	HATTA<2km	yerlesimler_kamerika.js
+1965-06-15	d1960gb-abd-meksika	Douglas (Arizona)	-109.5453	31.3445	abd	abd|meksika	sol	sol	1.91	HATTA<2km	yerlesimler_a78_amerika.js
+1965-06-15	d1965-abd-kanada-7	Fort St. Pierre (Rainy Lake)	-93.4	48.61	kanada	abd|kanada	sag	sol	0.0	HATTA<2km	yerlesimler_kamerika.js
+1965-06-15	d1965-abd-kanada-7	Detroit (Fort Pontchartrain du Détroit)	-83.0494	42.3356	abd	abd|kanada	sol	sol	0.8	HATTA<2km	yerlesimler_amerika.js
+1965-06-15	d1965-abd-kanada-7	Madawaska (Maliseet)	-68.3251	47.3737	kanada	abd|kanada	sag	sag	1.16	HATTA<2km	yerlesimler_kamerika.js
+1965-06-15	d1965-zambiya-guneybati-af	Seşeke (Sesheke)	24.3	-17.48	zambiya	zambiya|guneybati-afrika-mandasi	sol	sol	0.25	HATTA<2km	yerlesimler_afrika2.js
+1965-06-15	d1965gb-senegal-moritanya	Podor	-14.96	16.65	senegal	senegal|moritanya	sol	sol	0.7	HATTA<2km	yerlesimler_afrika2.js
+1965-06-15	d1965gb-senegal-moritanya	Bakel	-12.46	14.9	senegal	senegal|moritanya	sol	sol	1.15	HATTA<2km	yerlesimler_afrika2.js
+1965-06-15	d2000-ir-iq	Fâv	48.4722	29.9764	irak-cumhuriyeti	iran|irak-cumhuriyeti	sag	sag	0.8	HATTA<2km	yerlesimler.js
+1965-06-15	d2000-ir-iq	Muhammere	48.1664	30.4392	iran	iran|irak-cumhuriyeti	sol	sol	1.62	HATTA<2km	yerlesimler.js
+1965-06-15	d2000-sy-tr	Cerablus	38.014	36.825	suriye-arap-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sol	sol	0.37	HATTA<2km	yerlesimler_ek25.js
+1965-06-15	d2000-sy-tr	Ayn el-Arab (Kobani)	38.353	36.891	turkiye-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	0.49	HATTA<2km	yerlesimler_ek25.js
+1965-06-15	d2000-sy-tr	Ceylanpınar	40.043	36.845	turkiye-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	0.72	HATTA<2km	yerlesimler_ek25.js
+1965-06-15	d2000-sy-tr	Nusaybin	41.215	37.077	turkiye-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	1.27	HATTA<2km	yerlesimler_ek25.js
+1965-06-15	d2000-sy-tr	Cizre	42.19	37.33	turkiye-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	1.55	HATTA<2km	yerlesimler_ok107.js
+1965-06-15	d2000-sy-tr	Akçakale	38.947	36.71	turkiye-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	1.95	HATTA<2km	yerlesimler_ek25.js
+1970-06-15	d1923-fr-ch-savoy-2	Annemasse	6.234	46.193	fransa-cumhuriyet	fransa-cumhuriyet|isvicre	sol	sol	1.69	HATTA<2km	yerlesimler_a78_avrupa.js
+1970-06-15	d1950-brezilya-cum-bolivya-cumh-6	Forte Príncipe da Beira	-64.42	-12.4181	brezilya-cumhuriyeti	brezilya-cumhuriyeti|bolivya-cumhuriyeti	sol	sol	1.29	HATTA<2km	yerlesimler_amerika3.js
+1970-06-15	d1950-brezilya-cum-paraguay-cum-1	Fuerte Olimpo (Borbón)	-57.87	-21.04	paraguay-cumhuriyeti	brezilya-cumhuriyeti|paraguay-cumhuriyeti	sag	sag	0.26	HATTA<2km	yerlesimler_gamerika.js
+1970-06-15	d1950-bulgaristan--romanya-halk-k1	Vidin	22.873	43.992	bulgaristan-halk	bulgaristan-halk|romanya-halk	sol	sol	0.88	HATTA<2km	yerlesimler.js
+1970-06-15	d1950-bulgaristan--romanya-halk-k3	Yergöğü (Giurgiu)	25.97	43.904	romanya-halk	bulgaristan-halk|romanya-halk	sag	sag	1.3	HATTA<2km	yerlesimler.js
+1970-06-15	d1950-bulgaristan--romanya-halk-k4	Silistre	27.26	44.117	bulgaristan-halk	bulgaristan-halk|romanya-halk	sol	sol	0.04	HATTA<2km	yerlesimler.js
+1970-06-15	d1950-bulgaristan--turkiye-cumh	Rezve (Rezovo)	28.0192	41.9935	bulgaristan-halk	bulgaristan-halk|turkiye-cumhuriyeti	sol	sol	0.05	HATTA<2km	yerlesimler_ek24.js
+1970-06-15	d1950-finlandiya-isvec	Tornio	24.1436	65.8482	finlandiya	finlandiya|isvec	sol	sol	0.11	HATTA<2km	yerlesimler_ek8.js
+1970-06-15	d1950-hollanda-belcika-2	Hoogstraten	4.7618	51.4021	belcika	hollanda|belcika	sag	sag	1.15	HATTA<2km	yerlesimler_sahne1108.js
+1970-06-15	d1950-kolombiya-cu-venezuela-cu-k14	Arauca	-70.7617	7.0903	kolombiya-cumhuriyeti	kolombiya-cumhuriyeti|venezuela-cumhuriyeti	sol	sol	0.24	HATTA<2km	yerlesimler_a78_amerika.js
+1970-06-15	d1950-portekiz-ang-guneybati-af	Kuangar	18.61	-17.58	portekiz-angola	portekiz-angola|guneybati-afrika-mandasi	sol	sol	0.61	HATTA<2km	yerlesimler_afrika2.js
+1970-06-15	d1950-yunanistan-bulgaristan-	Mustafapaşa (Svilengrad)	26.207	41.766	bulgaristan-halk	yunanistan|bulgaristan-halk	sag	sag	1.77	HATTA<2km	yerlesimler_ek24.js
+1970-06-15	d1950-yunanistan-bulgaristan-	Çirmen	26.2	41.72	yunanistan	yunanistan|bulgaristan-halk	sol	sol	1.84	HATTA<2km	yerlesimler.js
+1970-06-15	d1950-yunanistan-turkiye-cumh-1	Enez	26.075	40.724	turkiye-cumhuriyeti	yunanistan|turkiye-cumhuriyeti	sag	sag	1.34	HATTA<2km	yerlesimler.js
+1970-06-15	d1960gb-abd-meksika	El Paso del Norte	-106.49	31.76	abd	abd|meksika	sol	sol	0.17	HATTA<2km	yerlesimler_kamerika.js
+1970-06-15	d1960gb-abd-meksika	Laredo	-99.507	27.506	abd	abd|meksika	sol	sol	0.23	HATTA<2km	yerlesimler_kamerika.js
+1970-06-15	d1960gb-abd-meksika	La Junta de los Ríos (Presidio)	-104.37	29.56	abd	abd|meksika	sol	sol	1.04	HATTA<2km	yerlesimler_kamerika.js
+1970-06-15	d1960gb-abd-meksika	Douglas (Arizona)	-109.5453	31.3445	abd	abd|meksika	sol	sol	1.91	HATTA<2km	yerlesimler_a78_amerika.js
+1970-06-15	d1965-abd-kanada-7	Fort St. Pierre (Rainy Lake)	-93.4	48.61	kanada	abd|kanada	sag	sol	0.0	HATTA<2km	yerlesimler_kamerika.js
+1970-06-15	d1965-abd-kanada-7	Detroit (Fort Pontchartrain du Détroit)	-83.0494	42.3356	abd	abd|kanada	sol	sol	0.8	HATTA<2km	yerlesimler_amerika.js
+1970-06-15	d1965-abd-kanada-7	Madawaska (Maliseet)	-68.3251	47.3737	kanada	abd|kanada	sag	sag	1.16	HATTA<2km	yerlesimler_kamerika.js
+1970-06-15	d1965-zambiya-guneybati-af	Seşeke (Sesheke)	24.3	-17.48	zambiya	zambiya|guneybati-afrika-mandasi	sol	sol	0.25	HATTA<2km	yerlesimler_afrika2.js
+1970-06-15	d1965gb-senegal-moritanya	Podor	-14.96	16.65	senegal	senegal|moritanya	sol	sol	0.7	HATTA<2km	yerlesimler_afrika2.js
+1970-06-15	d1965gb-senegal-moritanya	Bakel	-12.46	14.9	senegal	senegal|moritanya	sol	sol	1.15	HATTA<2km	yerlesimler_afrika2.js
+1970-06-15	d2000-ir-iq	Fâv	48.4722	29.9764	irak-cumhuriyeti	iran|irak-cumhuriyeti	sag	sag	0.8	HATTA<2km	yerlesimler.js
+1970-06-15	d2000-ir-iq	Muhammere	48.1664	30.4392	iran	iran|irak-cumhuriyeti	sol	sol	1.62	HATTA<2km	yerlesimler.js
+1970-06-15	d2000-sy-tr	Cerablus	38.014	36.825	suriye-arap-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sol	sol	0.37	HATTA<2km	yerlesimler_ek25.js
+1970-06-15	d2000-sy-tr	Ayn el-Arab (Kobani)	38.353	36.891	turkiye-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	0.49	HATTA<2km	yerlesimler_ek25.js
+1970-06-15	d2000-sy-tr	Ceylanpınar	40.043	36.845	turkiye-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	0.72	HATTA<2km	yerlesimler_ek25.js
+1970-06-15	d2000-sy-tr	Nusaybin	41.215	37.077	turkiye-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	1.27	HATTA<2km	yerlesimler_ek25.js
+1970-06-15	d2000-sy-tr	Cizre	42.19	37.33	turkiye-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	1.55	HATTA<2km	yerlesimler_ok107.js
+1970-06-15	d2000-sy-tr	Akçakale	38.947	36.71	turkiye-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	1.95	HATTA<2km	yerlesimler_ek25.js
+1975-06-15	d1923-fr-ch-savoy-2	Annemasse	6.234	46.193	fransa-cumhuriyet	fransa-cumhuriyet|isvicre	sol	sol	1.69	HATTA<2km	yerlesimler_a78_avrupa.js
+1975-06-15	d1950-brezilya-cum-bolivya-cumh-6	Forte Príncipe da Beira	-64.42	-12.4181	brezilya-cumhuriyeti	brezilya-cumhuriyeti|bolivya-cumhuriyeti	sol	sol	1.29	HATTA<2km	yerlesimler_amerika3.js
+1975-06-15	d1950-brezilya-cum-paraguay-cum-1	Fuerte Olimpo (Borbón)	-57.87	-21.04	paraguay-cumhuriyeti	brezilya-cumhuriyeti|paraguay-cumhuriyeti	sag	sag	0.26	HATTA<2km	yerlesimler_gamerika.js
+1975-06-15	d1950-bulgaristan--romanya-halk-k1	Vidin	22.873	43.992	bulgaristan-halk	bulgaristan-halk|romanya-halk	sol	sol	0.88	HATTA<2km	yerlesimler.js
+1975-06-15	d1950-bulgaristan--romanya-halk-k3	Yergöğü (Giurgiu)	25.97	43.904	romanya-halk	bulgaristan-halk|romanya-halk	sag	sag	1.3	HATTA<2km	yerlesimler.js
+1975-06-15	d1950-bulgaristan--romanya-halk-k4	Silistre	27.26	44.117	bulgaristan-halk	bulgaristan-halk|romanya-halk	sol	sol	0.04	HATTA<2km	yerlesimler.js
+1975-06-15	d1950-bulgaristan--turkiye-cumh	Rezve (Rezovo)	28.0192	41.9935	bulgaristan-halk	bulgaristan-halk|turkiye-cumhuriyeti	sol	sol	0.05	HATTA<2km	yerlesimler_ek24.js
+1975-06-15	d1950-finlandiya-isvec	Tornio	24.1436	65.8482	finlandiya	finlandiya|isvec	sol	sol	0.11	HATTA<2km	yerlesimler_ek8.js
+1975-06-15	d1950-hollanda-belcika-2	Hoogstraten	4.7618	51.4021	belcika	hollanda|belcika	sag	sag	1.15	HATTA<2km	yerlesimler_sahne1108.js
+1975-06-15	d1950-kolombiya-cu-venezuela-cu-k14	Arauca	-70.7617	7.0903	kolombiya-cumhuriyeti	kolombiya-cumhuriyeti|venezuela-cumhuriyeti	sol	sol	0.24	HATTA<2km	yerlesimler_a78_amerika.js
+1975-06-15	d1950-portekiz-ang-guneybati-af	Kuangar	18.61	-17.58	portekiz-angola	portekiz-angola|guneybati-afrika-mandasi	sol	sol	0.61	HATTA<2km	yerlesimler_afrika2.js
+1975-06-15	d1960gb-abd-meksika	El Paso del Norte	-106.49	31.76	abd	abd|meksika	sol	sol	0.17	HATTA<2km	yerlesimler_kamerika.js
+1975-06-15	d1960gb-abd-meksika	Laredo	-99.507	27.506	abd	abd|meksika	sol	sol	0.23	HATTA<2km	yerlesimler_kamerika.js
+1975-06-15	d1960gb-abd-meksika	La Junta de los Ríos (Presidio)	-104.37	29.56	abd	abd|meksika	sol	sol	1.04	HATTA<2km	yerlesimler_kamerika.js
+1975-06-15	d1960gb-abd-meksika	Douglas (Arizona)	-109.5453	31.3445	abd	abd|meksika	sol	sol	1.91	HATTA<2km	yerlesimler_a78_amerika.js
+1975-06-15	d1965-abd-kanada-7	Fort St. Pierre (Rainy Lake)	-93.4	48.61	kanada	abd|kanada	sag	sol	0.0	HATTA<2km	yerlesimler_kamerika.js
+1975-06-15	d1965-abd-kanada-7	Detroit (Fort Pontchartrain du Détroit)	-83.0494	42.3356	abd	abd|kanada	sol	sol	0.8	HATTA<2km	yerlesimler_amerika.js
+1975-06-15	d1965-abd-kanada-7	Madawaska (Maliseet)	-68.3251	47.3737	kanada	abd|kanada	sag	sag	1.16	HATTA<2km	yerlesimler_kamerika.js
+1975-06-15	d1965-zambiya-guneybati-af	Seşeke (Sesheke)	24.3	-17.48	zambiya	zambiya|guneybati-afrika-mandasi	sol	sol	0.25	HATTA<2km	yerlesimler_afrika2.js
+1975-06-15	d1965gb-senegal-moritanya	Podor	-14.96	16.65	senegal	senegal|moritanya	sol	sol	0.7	HATTA<2km	yerlesimler_afrika2.js
+1975-06-15	d1965gb-senegal-moritanya	Bakel	-12.46	14.9	senegal	senegal|moritanya	sol	sol	1.15	HATTA<2km	yerlesimler_afrika2.js
+1975-06-15	d1975-yunanistan-c-bulgaristan-	Mustafapaşa (Svilengrad)	26.207	41.766	bulgaristan-halk	yunanistan-cumhuriyeti|bulgaristan-halk	sag	sag	1.77	HATTA<2km	yerlesimler_ek24.js
+1975-06-15	d1975-yunanistan-c-bulgaristan-	Çirmen	26.2	41.72	yunanistan-cumhuriyeti	yunanistan-cumhuriyeti|bulgaristan-halk	sol	sol	1.84	HATTA<2km	yerlesimler.js
+1975-06-15	d2000-gr-tr-1	Enez	26.075	40.724	turkiye-cumhuriyeti	yunanistan-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	1.34	HATTA<2km	yerlesimler.js
+1975-06-15	d2000-ir-iq	Fâv	48.4722	29.9764	irak-cumhuriyeti	iran|irak-cumhuriyeti	sag	sag	0.8	HATTA<2km	yerlesimler.js
+1975-06-15	d2000-ir-iq	Muhammere	48.1664	30.4392	iran	iran|irak-cumhuriyeti	sol	sol	1.62	HATTA<2km	yerlesimler.js
+1975-06-15	d2000-sy-tr	Cerablus	38.014	36.825	suriye-arap-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sol	sol	0.37	HATTA<2km	yerlesimler_ek25.js
+1975-06-15	d2000-sy-tr	Ayn el-Arab (Kobani)	38.353	36.891	turkiye-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	0.49	HATTA<2km	yerlesimler_ek25.js
+1975-06-15	d2000-sy-tr	Ceylanpınar	40.043	36.845	turkiye-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	0.72	HATTA<2km	yerlesimler_ek25.js
+1975-06-15	d2000-sy-tr	Nusaybin	41.215	37.077	turkiye-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	1.27	HATTA<2km	yerlesimler_ek25.js
+1975-06-15	d2000-sy-tr	Cizre	42.19	37.33	turkiye-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	1.55	HATTA<2km	yerlesimler_ok107.js
+1975-06-15	d2000-sy-tr	Akçakale	38.947	36.71	turkiye-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	1.95	HATTA<2km	yerlesimler_ek25.js
+1980-06-15	d1923-fr-ch-savoy-2	Annemasse	6.234	46.193	fransa-cumhuriyet	fransa-cumhuriyet|isvicre	sol	sol	1.69	HATTA<2km	yerlesimler_a78_avrupa.js
+1980-06-15	d1950-brezilya-cum-bolivya-cumh-6	Forte Príncipe da Beira	-64.42	-12.4181	brezilya-cumhuriyeti	brezilya-cumhuriyeti|bolivya-cumhuriyeti	sol	sol	1.29	HATTA<2km	yerlesimler_amerika3.js
+1980-06-15	d1950-brezilya-cum-paraguay-cum-1	Fuerte Olimpo (Borbón)	-57.87	-21.04	paraguay-cumhuriyeti	brezilya-cumhuriyeti|paraguay-cumhuriyeti	sag	sag	0.26	HATTA<2km	yerlesimler_gamerika.js
+1980-06-15	d1950-bulgaristan--romanya-halk-k1	Vidin	22.873	43.992	bulgaristan-halk	bulgaristan-halk|romanya-halk	sol	sol	0.88	HATTA<2km	yerlesimler.js
+1980-06-15	d1950-bulgaristan--romanya-halk-k3	Yergöğü (Giurgiu)	25.97	43.904	romanya-halk	bulgaristan-halk|romanya-halk	sag	sag	1.3	HATTA<2km	yerlesimler.js
+1980-06-15	d1950-bulgaristan--romanya-halk-k4	Silistre	27.26	44.117	bulgaristan-halk	bulgaristan-halk|romanya-halk	sol	sol	0.04	HATTA<2km	yerlesimler.js
+1980-06-15	d1950-bulgaristan--turkiye-cumh	Rezve (Rezovo)	28.0192	41.9935	bulgaristan-halk	bulgaristan-halk|turkiye-cumhuriyeti	sol	sol	0.05	HATTA<2km	yerlesimler_ek24.js
+1980-06-15	d1950-finlandiya-isvec	Tornio	24.1436	65.8482	finlandiya	finlandiya|isvec	sol	sol	0.11	HATTA<2km	yerlesimler_ek8.js
+1980-06-15	d1950-hollanda-belcika-2	Hoogstraten	4.7618	51.4021	belcika	hollanda|belcika	sag	sag	1.15	HATTA<2km	yerlesimler_sahne1108.js
+1980-06-15	d1950-kolombiya-cu-venezuela-cu-k14	Arauca	-70.7617	7.0903	kolombiya-cumhuriyeti	kolombiya-cumhuriyeti|venezuela-cumhuriyeti	sol	sol	0.24	HATTA<2km	yerlesimler_a78_amerika.js
+1980-06-15	d1960gb-abd-meksika	El Paso del Norte	-106.49	31.76	abd	abd|meksika	sol	sol	0.17	HATTA<2km	yerlesimler_kamerika.js
+1980-06-15	d1960gb-abd-meksika	Laredo	-99.507	27.506	abd	abd|meksika	sol	sol	0.23	HATTA<2km	yerlesimler_kamerika.js
+1980-06-15	d1960gb-abd-meksika	La Junta de los Ríos (Presidio)	-104.37	29.56	abd	abd|meksika	sol	sol	1.04	HATTA<2km	yerlesimler_kamerika.js
+1980-06-15	d1960gb-abd-meksika	Douglas (Arizona)	-109.5453	31.3445	abd	abd|meksika	sol	sol	1.91	HATTA<2km	yerlesimler_a78_amerika.js
+1980-06-15	d1965-abd-kanada-7	Fort St. Pierre (Rainy Lake)	-93.4	48.61	kanada	abd|kanada	sag	sol	0.0	HATTA<2km	yerlesimler_kamerika.js
+1980-06-15	d1965-abd-kanada-7	Detroit (Fort Pontchartrain du Détroit)	-83.0494	42.3356	abd	abd|kanada	sol	sol	0.8	HATTA<2km	yerlesimler_amerika.js
+1980-06-15	d1965-abd-kanada-7	Madawaska (Maliseet)	-68.3251	47.3737	kanada	abd|kanada	sag	sag	1.16	HATTA<2km	yerlesimler_kamerika.js
+1980-06-15	d1965-zambiya-guneybati-af	Seşeke (Sesheke)	24.3	-17.48	zambiya	zambiya|guneybati-afrika-mandasi	sol	sol	0.25	HATTA<2km	yerlesimler_afrika2.js
+1980-06-15	d1965gb-senegal-moritanya	Podor	-14.96	16.65	senegal	senegal|moritanya	sol	sol	0.7	HATTA<2km	yerlesimler_afrika2.js
+1980-06-15	d1965gb-senegal-moritanya	Bakel	-12.46	14.9	senegal	senegal|moritanya	sol	sol	1.15	HATTA<2km	yerlesimler_afrika2.js
+1980-06-15	d1975-yunanistan-c-bulgaristan-	Mustafapaşa (Svilengrad)	26.207	41.766	bulgaristan-halk	yunanistan-cumhuriyeti|bulgaristan-halk	sag	sag	1.77	HATTA<2km	yerlesimler_ek24.js
+1980-06-15	d1975-yunanistan-c-bulgaristan-	Çirmen	26.2	41.72	yunanistan-cumhuriyeti	yunanistan-cumhuriyeti|bulgaristan-halk	sol	sol	1.84	HATTA<2km	yerlesimler.js
+1980-06-15	d1980-angola-guneybati-af	Kuangar	18.61	-17.58	angola	angola|guneybati-afrika-mandasi	sol	sol	0.61	HATTA<2km	yerlesimler_afrika2.js
+1980-06-15	d2000-gr-tr-1	Enez	26.075	40.724	turkiye-cumhuriyeti	yunanistan-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	1.34	HATTA<2km	yerlesimler.js
+1980-06-15	d2000-ir-iq	Fâv	48.4722	29.9764	irak-cumhuriyeti	iran|irak-cumhuriyeti	sag	sag	0.8	HATTA<2km	yerlesimler.js
+1980-06-15	d2000-ir-iq	Muhammere	48.1664	30.4392	iran	iran|irak-cumhuriyeti	sol	sol	1.62	HATTA<2km	yerlesimler.js
+1980-06-15	d2000-sy-tr	Cerablus	38.014	36.825	suriye-arap-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sol	sol	0.37	HATTA<2km	yerlesimler_ek25.js
+1980-06-15	d2000-sy-tr	Ayn el-Arab (Kobani)	38.353	36.891	turkiye-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	0.49	HATTA<2km	yerlesimler_ek25.js
+1980-06-15	d2000-sy-tr	Ceylanpınar	40.043	36.845	turkiye-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	0.72	HATTA<2km	yerlesimler_ek25.js
+1980-06-15	d2000-sy-tr	Nusaybin	41.215	37.077	turkiye-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	1.27	HATTA<2km	yerlesimler_ek25.js
+1980-06-15	d2000-sy-tr	Cizre	42.19	37.33	turkiye-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	1.55	HATTA<2km	yerlesimler_ok107.js
+1980-06-15	d2000-sy-tr	Akçakale	38.947	36.71	turkiye-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	1.95	HATTA<2km	yerlesimler_ek25.js
+1985-06-15	d1923-fr-ch-savoy-2	Annemasse	6.234	46.193	fransa-cumhuriyet	fransa-cumhuriyet|isvicre	sol	sol	1.69	HATTA<2km	yerlesimler_a78_avrupa.js
+1985-06-15	d1950-brezilya-cum-bolivya-cumh-6	Forte Príncipe da Beira	-64.42	-12.4181	brezilya-cumhuriyeti	brezilya-cumhuriyeti|bolivya-cumhuriyeti	sol	sol	1.29	HATTA<2km	yerlesimler_amerika3.js
+1985-06-15	d1950-brezilya-cum-paraguay-cum-1	Fuerte Olimpo (Borbón)	-57.87	-21.04	paraguay-cumhuriyeti	brezilya-cumhuriyeti|paraguay-cumhuriyeti	sag	sag	0.26	HATTA<2km	yerlesimler_gamerika.js
+1985-06-15	d1950-bulgaristan--romanya-halk-k1	Vidin	22.873	43.992	bulgaristan-halk	bulgaristan-halk|romanya-halk	sol	sol	0.88	HATTA<2km	yerlesimler.js
+1985-06-15	d1950-bulgaristan--romanya-halk-k3	Yergöğü (Giurgiu)	25.97	43.904	romanya-halk	bulgaristan-halk|romanya-halk	sag	sag	1.3	HATTA<2km	yerlesimler.js
+1985-06-15	d1950-bulgaristan--romanya-halk-k4	Silistre	27.26	44.117	bulgaristan-halk	bulgaristan-halk|romanya-halk	sol	sol	0.04	HATTA<2km	yerlesimler.js
+1985-06-15	d1950-bulgaristan--turkiye-cumh	Rezve (Rezovo)	28.0192	41.9935	bulgaristan-halk	bulgaristan-halk|turkiye-cumhuriyeti	sol	sol	0.05	HATTA<2km	yerlesimler_ek24.js
+1985-06-15	d1950-finlandiya-isvec	Tornio	24.1436	65.8482	finlandiya	finlandiya|isvec	sol	sol	0.11	HATTA<2km	yerlesimler_ek8.js
+1985-06-15	d1950-hollanda-belcika-2	Hoogstraten	4.7618	51.4021	belcika	hollanda|belcika	sag	sag	1.15	HATTA<2km	yerlesimler_sahne1108.js
+1985-06-15	d1950-kolombiya-cu-venezuela-cu-k14	Arauca	-70.7617	7.0903	kolombiya-cumhuriyeti	kolombiya-cumhuriyeti|venezuela-cumhuriyeti	sol	sol	0.24	HATTA<2km	yerlesimler_a78_amerika.js
+1985-06-15	d1960gb-abd-meksika	El Paso del Norte	-106.49	31.76	abd	abd|meksika	sol	sol	0.17	HATTA<2km	yerlesimler_kamerika.js
+1985-06-15	d1960gb-abd-meksika	Laredo	-99.507	27.506	abd	abd|meksika	sol	sol	0.23	HATTA<2km	yerlesimler_kamerika.js
+1985-06-15	d1960gb-abd-meksika	La Junta de los Ríos (Presidio)	-104.37	29.56	abd	abd|meksika	sol	sol	1.04	HATTA<2km	yerlesimler_kamerika.js
+1985-06-15	d1960gb-abd-meksika	Douglas (Arizona)	-109.5453	31.3445	abd	abd|meksika	sol	sol	1.91	HATTA<2km	yerlesimler_a78_amerika.js
+1985-06-15	d1965-abd-kanada-7	Fort St. Pierre (Rainy Lake)	-93.4	48.61	kanada	abd|kanada	sag	sol	0.0	HATTA<2km	yerlesimler_kamerika.js
+1985-06-15	d1965-abd-kanada-7	Detroit (Fort Pontchartrain du Détroit)	-83.0494	42.3356	abd	abd|kanada	sol	sol	0.8	HATTA<2km	yerlesimler_amerika.js
+1985-06-15	d1965-abd-kanada-7	Madawaska (Maliseet)	-68.3251	47.3737	kanada	abd|kanada	sag	sag	1.16	HATTA<2km	yerlesimler_kamerika.js
+1985-06-15	d1965-zambiya-guneybati-af	Seşeke (Sesheke)	24.3	-17.48	zambiya	zambiya|guneybati-afrika-mandasi	sol	sol	0.25	HATTA<2km	yerlesimler_afrika2.js
+1985-06-15	d1965gb-senegal-moritanya	Podor	-14.96	16.65	senegal	senegal|moritanya	sol	sol	0.7	HATTA<2km	yerlesimler_afrika2.js
+1985-06-15	d1965gb-senegal-moritanya	Bakel	-12.46	14.9	senegal	senegal|moritanya	sol	sol	1.15	HATTA<2km	yerlesimler_afrika2.js
+1985-06-15	d1975-yunanistan-c-bulgaristan-	Mustafapaşa (Svilengrad)	26.207	41.766	bulgaristan-halk	yunanistan-cumhuriyeti|bulgaristan-halk	sag	sag	1.77	HATTA<2km	yerlesimler_ek24.js
+1985-06-15	d1975-yunanistan-c-bulgaristan-	Çirmen	26.2	41.72	yunanistan-cumhuriyeti	yunanistan-cumhuriyeti|bulgaristan-halk	sol	sol	1.84	HATTA<2km	yerlesimler.js
+1985-06-15	d1980-angola-guneybati-af	Kuangar	18.61	-17.58	angola	angola|guneybati-afrika-mandasi	sol	sol	0.61	HATTA<2km	yerlesimler_afrika2.js
+1985-06-15	d2000-gr-tr-1	Enez	26.075	40.724	turkiye-cumhuriyeti	yunanistan-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	1.34	HATTA<2km	yerlesimler.js
+1985-06-15	d2000-ir-iq	Fâv	48.4722	29.9764	irak-cumhuriyeti	iran|irak-cumhuriyeti	sag	sag	0.8	HATTA<2km	yerlesimler.js
+1985-06-15	d2000-ir-iq	Muhammere	48.1664	30.4392	iran	iran|irak-cumhuriyeti	sol	sol	1.62	HATTA<2km	yerlesimler.js
+1985-06-15	d2000-s9-csk-hu-1981	Komárom (Komárno)	18.125	47.7625	cekoslovakya	cekoslovakya|macaristan-halk	sol	sol	0.1	HATTA<2km	yerlesimler_ek29.js
+1985-06-15	d2000-s9-csk-hu-1981	Estergon	18.74	47.795	macaristan-halk	cekoslovakya|macaristan-halk	sag	sag	0.78	HATTA<2km	yerlesimler.js
+1985-06-15	d2000-s9-csk-pl-1981	Karviná (Fryštát)	18.543	49.854	cekoslovakya	cekoslovakya|polonya-halk	sol	sol	1.93	HATTA<2km	yerlesimler_avrupa.js
+1985-06-15	d2000-s9-ddr-pl-1981-2	Frankfurt (Oder)	14.55	52.347	almanya-demokratik-cumhuriyeti	almanya-demokratik-cumhuriyeti|polonya-halk	sol	sol	0.94	HATTA<2km	yerlesimler_halef_1946.js
+1985-06-15	d2000-s9-frg-dk-1981-2	Flensburg	9.436	54.783	almanya-federal-cumhuriyeti-bati	almanya-federal-cumhuriyeti-bati|danimarka	sol	sag	2.82	YON?	yerlesimler_avrupa.js
+1985-06-15	d2000-s9-frg-dk-1981-2	Tønder	8.866	54.934	danimarka	almanya-federal-cumhuriyeti-bati|danimarka	sag	sol	3.54	YON?	yerlesimler_avrupa.js
+1985-06-15	d2000-s9-sscb-af-1981	İşkâşim (Pamir)	71.61	36.72	sovyet-rusya	sovyet-rusya|afganistan	sol	sol	1.09	HATTA<2km	yerlesimler_a78_asya.js
+1985-06-15	d2000-s9-sscb-af-1981	Kala-i Vamar (Rûşan)	71.55	37.95	sovyet-rusya	sovyet-rusya|afganistan	sol	sol	1.15	HATTA<2km	yerlesimler_a78_asya.js
+1985-06-15	d2000-s9-sscb-cn-1981-2	Albazin	124.093	53.38	sovyet-rusya	sovyet-rusya|cin-halk-cumhuriyeti	sol	sol	0.68	HATTA<2km	yerlesimler_ek9.js
+1985-06-15	d2000-s9-sscb-cn-1981-2	Aigun	127.463	50.243	cin-halk-cumhuriyeti	sovyet-rusya|cin-halk-cumhuriyeti	sag	sag	1.44	HATTA<2km	yerlesimler_asya.js
+1985-06-15	d2000-s9-sscb-cn-1981-2	Kazakevičevo (Kazakevičeva stanitsası)	134.7381	48.2692	sovyet-rusya	sovyet-rusya|cin-halk-cumhuriyeti	sol	sol	1.58	HATTA<2km	yerlesimler_nokta_sibirya_0917.js
+1985-06-15	d2000-s9-sscb-ir-1981-1	Astara	48.8728	38.4292	iran	sovyet-rusya|iran	sag	sag	0.56	HATTA<2km	yerlesimler.js
+1985-06-15	d2000-s9-sscb-ir-1981-1	Ordubad	46.0242	38.9053	sovyet-rusya	sovyet-rusya|iran	sol	sol	1.59	HATTA<2km	yerlesimler.js
+1985-06-15	d2000-s9-sscb-ir-1981-2	Serahs	61.1611	36.5386	iran	sovyet-rusya|iran	sag	sag	1.57	HATTA<2km	yerlesimler.js
+1985-06-15	d2000-s9-sscb-ro-1981	İshakçı (Isaccea)	28.46	45.2736	romanya-halk	sovyet-rusya|romanya-halk	sag	sag	1.24	HATTA<2km	yerlesimler_ek29.js
+1985-06-15	d2000-s9-yug-gr-1981	Doyran	22.717	41.183	yugoslavya-federal	yugoslavya-federal|yunanistan-cumhuriyeti	sol	sol	1.19	HATTA<2km	yerlesimler_ok107.js
+1985-06-15	d2000-s9-yug-hu-1981	Barcs	17.4586	45.96	macaristan-halk	yugoslavya-federal|macaristan-halk	sag	sag	0.48	HATTA<2km	yerlesimler_zincir64.js
+1985-06-15	d2000-s9-yug-hu-1981	Lendava (Alsólendva)	16.452	46.563	yugoslavya-federal	yugoslavya-federal|macaristan-halk	sol	sol	1.07	HATTA<2km	yerlesimler_a78_avrupa.js
+1985-06-15	d2000-s9-yug-ro-1981	Orsova (Eski Orsova)	22.4	44.72	romanya-halk	yugoslavya-federal|romanya-halk	sag	sag	0.42	HATTA<2km	yerlesimler.js
+1985-06-15	d2000-s9-yug-ro-1981	Haram (Banatska Palanka)	21.3318	44.8453	yugoslavya-federal	yugoslavya-federal|romanya-halk	sol	sol	1.13	HATTA<2km	yerlesimler.js
+1985-06-15	d2000-sy-tr	Cerablus	38.014	36.825	suriye-arap-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sol	sol	0.37	HATTA<2km	yerlesimler_ek25.js
+1985-06-15	d2000-sy-tr	Ayn el-Arab (Kobani)	38.353	36.891	turkiye-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	0.49	HATTA<2km	yerlesimler_ek25.js
+1985-06-15	d2000-sy-tr	Ceylanpınar	40.043	36.845	turkiye-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	0.72	HATTA<2km	yerlesimler_ek25.js
+1985-06-15	d2000-sy-tr	Nusaybin	41.215	37.077	turkiye-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	1.27	HATTA<2km	yerlesimler_ek25.js
+1985-06-15	d2000-sy-tr	Cizre	42.19	37.33	turkiye-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	1.55	HATTA<2km	yerlesimler_ok107.js
+1985-06-15	d2000-sy-tr	Akçakale	38.947	36.71	turkiye-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	1.95	HATTA<2km	yerlesimler_ek25.js
+1990-06-15	d1923-fr-ch-savoy-2	Annemasse	6.234	46.193	fransa-cumhuriyet	fransa-cumhuriyet|isvicre	sol	sol	1.69	HATTA<2km	yerlesimler_a78_avrupa.js
+1990-06-15	d1950-brezilya-cum-bolivya-cumh-6	Forte Príncipe da Beira	-64.42	-12.4181	brezilya-cumhuriyeti	brezilya-cumhuriyeti|bolivya-cumhuriyeti	sol	sol	1.29	HATTA<2km	yerlesimler_amerika3.js
+1990-06-15	d1950-brezilya-cum-paraguay-cum-1	Fuerte Olimpo (Borbón)	-57.87	-21.04	paraguay-cumhuriyeti	brezilya-cumhuriyeti|paraguay-cumhuriyeti	sag	sag	0.26	HATTA<2km	yerlesimler_gamerika.js
+1990-06-15	d1950-bulgaristan--turkiye-cumh	Rezve (Rezovo)	28.0192	41.9935	bulgaristan-halk	bulgaristan-halk|turkiye-cumhuriyeti	sol	sol	0.05	HATTA<2km	yerlesimler_ek24.js
+1990-06-15	d1950-finlandiya-isvec	Tornio	24.1436	65.8482	finlandiya	finlandiya|isvec	sol	sol	0.11	HATTA<2km	yerlesimler_ek8.js
+1990-06-15	d1950-hollanda-belcika-2	Hoogstraten	4.7618	51.4021	belcika	hollanda|belcika	sag	sag	1.15	HATTA<2km	yerlesimler_sahne1108.js
+1990-06-15	d1950-kolombiya-cu-venezuela-cu-k14	Arauca	-70.7617	7.0903	kolombiya-cumhuriyeti	kolombiya-cumhuriyeti|venezuela-cumhuriyeti	sol	sol	0.24	HATTA<2km	yerlesimler_a78_amerika.js
+1990-06-15	d1960gb-abd-meksika	El Paso del Norte	-106.49	31.76	abd	abd|meksika	sol	sol	0.17	HATTA<2km	yerlesimler_kamerika.js
+1990-06-15	d1960gb-abd-meksika	Laredo	-99.507	27.506	abd	abd|meksika	sol	sol	0.23	HATTA<2km	yerlesimler_kamerika.js
+1990-06-15	d1960gb-abd-meksika	La Junta de los Ríos (Presidio)	-104.37	29.56	abd	abd|meksika	sol	sol	1.04	HATTA<2km	yerlesimler_kamerika.js
+1990-06-15	d1960gb-abd-meksika	Douglas (Arizona)	-109.5453	31.3445	abd	abd|meksika	sol	sol	1.91	HATTA<2km	yerlesimler_a78_amerika.js
+1990-06-15	d1965-abd-kanada-7	Fort St. Pierre (Rainy Lake)	-93.4	48.61	kanada	abd|kanada	sag	sol	0.0	HATTA<2km	yerlesimler_kamerika.js
+1990-06-15	d1965-abd-kanada-7	Detroit (Fort Pontchartrain du Détroit)	-83.0494	42.3356	abd	abd|kanada	sol	sol	0.8	HATTA<2km	yerlesimler_amerika.js
+1990-06-15	d1965-abd-kanada-7	Madawaska (Maliseet)	-68.3251	47.3737	kanada	abd|kanada	sag	sag	1.16	HATTA<2km	yerlesimler_kamerika.js
+1990-06-15	d1965gb-senegal-moritanya	Podor	-14.96	16.65	senegal	senegal|moritanya	sol	sol	0.7	HATTA<2km	yerlesimler_afrika2.js
+1990-06-15	d1965gb-senegal-moritanya	Bakel	-12.46	14.9	senegal	senegal|moritanya	sol	sol	1.15	HATTA<2km	yerlesimler_afrika2.js
+1990-06-15	d1975-yunanistan-c-bulgaristan-	Mustafapaşa (Svilengrad)	26.207	41.766	bulgaristan-halk	yunanistan-cumhuriyeti|bulgaristan-halk	sag	sag	1.77	HATTA<2km	yerlesimler_ek24.js
+1990-06-15	d1975-yunanistan-c-bulgaristan-	Çirmen	26.2	41.72	yunanistan-cumhuriyeti	yunanistan-cumhuriyeti|bulgaristan-halk	sol	sol	1.84	HATTA<2km	yerlesimler.js
+1990-06-15	d1990-angola-namibya	Kuangar	18.61	-17.58	angola	angola|namibya	sol	sol	0.61	HATTA<2km	yerlesimler_afrika2.js
+1990-06-15	d1990-zambiya-namibya	Seşeke (Sesheke)	24.3	-17.48	zambiya	zambiya|namibya	sol	sol	0.25	HATTA<2km	yerlesimler_afrika2.js
+1990-06-15	d2000-gr-tr-1	Enez	26.075	40.724	turkiye-cumhuriyeti	yunanistan-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	1.34	HATTA<2km	yerlesimler.js
+1990-06-15	d2000-ir-iq	Fâv	48.4722	29.9764	irak-cumhuriyeti	iran|irak-cumhuriyeti	sag	sag	0.8	HATTA<2km	yerlesimler.js
+1990-06-15	d2000-ir-iq	Muhammere	48.1664	30.4392	iran	iran|irak-cumhuriyeti	sol	sol	1.62	HATTA<2km	yerlesimler.js
+1990-06-15	d2000-s9-csk-hu-1989	Komárom (Komárno)	18.125	47.7625	cekoslovakya	cekoslovakya|macaristan-cumhuriyeti	sol	sol	0.1	HATTA<2km	yerlesimler_ek29.js
+1990-06-15	d2000-s9-csk-hu-1989	Estergon	18.74	47.795	macaristan-cumhuriyeti	cekoslovakya|macaristan-cumhuriyeti	sag	sag	0.78	HATTA<2km	yerlesimler.js
+1990-06-15	d2000-s9-csk-pl-1989	Karviná (Fryštát)	18.543	49.854	cekoslovakya	cekoslovakya|polonya-iii-cumhuriyet	sol	sol	1.93	HATTA<2km	yerlesimler_avrupa.js
+1990-06-15	d2000-s9-ddr-pl-1989-2	Frankfurt (Oder)	14.55	52.347	almanya-demokratik-cumhuriyeti	almanya-demokratik-cumhuriyeti|polonya-iii-cumhuriyet	sol	sol	0.94	HATTA<2km	yerlesimler_halef_1946.js
+1990-06-15	d2000-s9-frg-dk-1981-2	Flensburg	9.436	54.783	almanya-federal-cumhuriyeti-bati	almanya-federal-cumhuriyeti-bati|danimarka	sol	sag	2.82	YON?	yerlesimler_avrupa.js
+1990-06-15	d2000-s9-frg-dk-1981-2	Tønder	8.866	54.934	danimarka	almanya-federal-cumhuriyeti-bati|danimarka	sag	sol	3.54	YON?	yerlesimler_avrupa.js
+1990-06-15	d2000-s9-sscb-af-1981	İşkâşim (Pamir)	71.61	36.72	sovyet-rusya	sovyet-rusya|afganistan	sol	sol	1.09	HATTA<2km	yerlesimler_a78_asya.js
+1990-06-15	d2000-s9-sscb-af-1981	Kala-i Vamar (Rûşan)	71.55	37.95	sovyet-rusya	sovyet-rusya|afganistan	sol	sol	1.15	HATTA<2km	yerlesimler_a78_asya.js
+1990-06-15	d2000-s9-sscb-cn-1981-2	Albazin	124.093	53.38	sovyet-rusya	sovyet-rusya|cin-halk-cumhuriyeti	sol	sol	0.68	HATTA<2km	yerlesimler_ek9.js
+1990-06-15	d2000-s9-sscb-cn-1981-2	Aigun	127.463	50.243	cin-halk-cumhuriyeti	sovyet-rusya|cin-halk-cumhuriyeti	sag	sag	1.44	HATTA<2km	yerlesimler_asya.js
+1990-06-15	d2000-s9-sscb-cn-1981-2	Kazakevičevo (Kazakevičeva stanitsası)	134.7381	48.2692	sovyet-rusya	sovyet-rusya|cin-halk-cumhuriyeti	sol	sol	1.58	HATTA<2km	yerlesimler_nokta_sibirya_0917.js
+1990-06-15	d2000-s9-sscb-ir-1981-1	Astara	48.8728	38.4292	iran	sovyet-rusya|iran	sag	sag	0.56	HATTA<2km	yerlesimler.js
+1990-06-15	d2000-s9-sscb-ir-1981-1	Ordubad	46.0242	38.9053	sovyet-rusya	sovyet-rusya|iran	sol	sol	1.59	HATTA<2km	yerlesimler.js
+1990-06-15	d2000-s9-sscb-ir-1981-2	Serahs	61.1611	36.5386	iran	sovyet-rusya|iran	sag	sag	1.57	HATTA<2km	yerlesimler.js
+1990-06-15	d2000-s9-sscb-ro-1989	İshakçı (Isaccea)	28.46	45.2736	romanya-cumhuriyeti	sovyet-rusya|romanya-cumhuriyeti	sag	sag	1.24	HATTA<2km	yerlesimler_ek29.js
+1990-06-15	d2000-s9-yug-gr-1981	Doyran	22.717	41.183	yugoslavya-federal	yugoslavya-federal|yunanistan-cumhuriyeti	sol	sol	1.19	HATTA<2km	yerlesimler_ok107.js
+1990-06-15	d2000-s9-yug-hu-1989	Barcs	17.4586	45.96	macaristan-cumhuriyeti	yugoslavya-federal|macaristan-cumhuriyeti	sag	sag	0.48	HATTA<2km	yerlesimler_zincir64.js
+1990-06-15	d2000-s9-yug-hu-1989	Lendava (Alsólendva)	16.452	46.563	yugoslavya-federal	yugoslavya-federal|macaristan-cumhuriyeti	sol	sol	1.07	HATTA<2km	yerlesimler_a78_avrupa.js
+1990-06-15	d2000-s9-yug-ro-1989	Orsova (Eski Orsova)	22.4	44.72	romanya-cumhuriyeti	yugoslavya-federal|romanya-cumhuriyeti	sag	sag	0.42	HATTA<2km	yerlesimler.js
+1990-06-15	d2000-s9-yug-ro-1989	Haram (Banatska Palanka)	21.3318	44.8453	yugoslavya-federal	yugoslavya-federal|romanya-cumhuriyeti	sol	sol	1.13	HATTA<2km	yerlesimler.js
+1990-06-15	d2000-sy-tr	Cerablus	38.014	36.825	suriye-arap-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sol	sol	0.37	HATTA<2km	yerlesimler_ek25.js
+1990-06-15	d2000-sy-tr	Ayn el-Arab (Kobani)	38.353	36.891	turkiye-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	0.49	HATTA<2km	yerlesimler_ek25.js
+1990-06-15	d2000-sy-tr	Ceylanpınar	40.043	36.845	turkiye-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	0.72	HATTA<2km	yerlesimler_ek25.js
+1990-06-15	d2000-sy-tr	Nusaybin	41.215	37.077	turkiye-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	1.27	HATTA<2km	yerlesimler_ek25.js
+1990-06-15	d2000-sy-tr	Cizre	42.19	37.33	turkiye-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	1.55	HATTA<2km	yerlesimler_ok107.js
+1990-06-15	d2000-sy-tr	Akçakale	38.947	36.71	turkiye-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	1.95	HATTA<2km	yerlesimler_ek25.js
+2000-06-15	d1923-fr-ch-savoy-2	Annemasse	6.234	46.193	fransa-cumhuriyet	fransa-cumhuriyet|isvicre	sol	sol	1.69	HATTA<2km	yerlesimler_a78_avrupa.js
+2000-06-15	d1950-brezilya-cum-bolivya-cumh-6	Forte Príncipe da Beira	-64.42	-12.4181	brezilya-cumhuriyeti	brezilya-cumhuriyeti|bolivya-cumhuriyeti	sol	sol	1.29	HATTA<2km	yerlesimler_amerika3.js
+2000-06-15	d1950-brezilya-cum-paraguay-cum-1	Fuerte Olimpo (Borbón)	-57.87	-21.04	paraguay-cumhuriyeti	brezilya-cumhuriyeti|paraguay-cumhuriyeti	sag	sag	0.26	HATTA<2km	yerlesimler_gamerika.js
+2000-06-15	d1950-finlandiya-isvec	Tornio	24.1436	65.8482	finlandiya	finlandiya|isvec	sol	sol	0.11	HATTA<2km	yerlesimler_ek8.js
+2000-06-15	d1950-hollanda-belcika-2	Hoogstraten	4.7618	51.4021	belcika	hollanda|belcika	sag	sag	1.15	HATTA<2km	yerlesimler_sahne1108.js
+2000-06-15	d1950-kolombiya-cu-venezuela-cu-k14	Arauca	-70.7617	7.0903	kolombiya-cumhuriyeti	kolombiya-cumhuriyeti|venezuela-cumhuriyeti	sol	sol	0.24	HATTA<2km	yerlesimler_a78_amerika.js
+2000-06-15	d1960gb-abd-meksika	El Paso del Norte	-106.49	31.76	abd	abd|meksika	sol	sol	0.17	HATTA<2km	yerlesimler_kamerika.js
+2000-06-15	d1960gb-abd-meksika	Laredo	-99.507	27.506	abd	abd|meksika	sol	sol	0.23	HATTA<2km	yerlesimler_kamerika.js
+2000-06-15	d1960gb-abd-meksika	La Junta de los Ríos (Presidio)	-104.37	29.56	abd	abd|meksika	sol	sol	1.04	HATTA<2km	yerlesimler_kamerika.js
+2000-06-15	d1960gb-abd-meksika	Douglas (Arizona)	-109.5453	31.3445	abd	abd|meksika	sol	sol	1.91	HATTA<2km	yerlesimler_a78_amerika.js
+2000-06-15	d1965-abd-kanada-7	Fort St. Pierre (Rainy Lake)	-93.4	48.61	kanada	abd|kanada	sag	sol	0.0	HATTA<2km	yerlesimler_kamerika.js
+2000-06-15	d1965-abd-kanada-7	Detroit (Fort Pontchartrain du Détroit)	-83.0494	42.3356	abd	abd|kanada	sol	sol	0.8	HATTA<2km	yerlesimler_amerika.js
+2000-06-15	d1965-abd-kanada-7	Madawaska (Maliseet)	-68.3251	47.3737	kanada	abd|kanada	sag	sag	1.16	HATTA<2km	yerlesimler_kamerika.js
+2000-06-15	d1965gb-senegal-moritanya	Podor	-14.96	16.65	senegal	senegal|moritanya	sol	sol	0.7	HATTA<2km	yerlesimler_afrika2.js
+2000-06-15	d1965gb-senegal-moritanya	Bakel	-12.46	14.9	senegal	senegal|moritanya	sol	sol	1.15	HATTA<2km	yerlesimler_afrika2.js
+2000-06-15	d1990-angola-namibya	Kuangar	18.61	-17.58	angola	angola|namibya	sol	sol	0.61	HATTA<2km	yerlesimler_afrika2.js
+2000-06-15	d1990-zambiya-namibya	Seşeke (Sesheke)	24.3	-17.48	zambiya	zambiya|namibya	sol	sol	0.25	HATTA<2km	yerlesimler_afrika2.js
+2000-06-15	d2000-af-tj	İşkâşim (Pamir)	71.61	36.72	tacikistan	afganistan|tacikistan	sag	sag	1.09	HATTA<2km	yerlesimler_a78_asya.js
+2000-06-15	d2000-af-tj	Kala-i Vamar (Rûşan)	71.55	37.95	tacikistan	afganistan|tacikistan	sag	sag	1.15	HATTA<2km	yerlesimler_a78_asya.js
+2000-06-15	d2000-az-ir-1	Ordubad	46.0242	38.9053	azerbaycan-cumhuriyeti	azerbaycan-cumhuriyeti|iran	sol	sol	1.59	HATTA<2km	yerlesimler.js
+2000-06-15	d2000-az-ir-2	Astara	48.8728	38.4292	iran	azerbaycan-cumhuriyeti|iran	sag	sag	0.56	HATTA<2km	yerlesimler.js
+2000-06-15	d2000-ba-hr	Jasenovaç (Jasenovac)	16.917	45.281	hirvatistan	bosna-hersek|hirvatistan	sag	sag	0.08	HATTA<2km	yerlesimler_ek29.js
+2000-06-15	d2000-ba-hr	Bosna Brod'u (Bosanski Brod)	17.988	45.138	bosna-hersek	bosna-hersek|hirvatistan	sol	sol	0.39	HATTA<2km	yerlesimler_ek29.js
+2000-06-15	d2000-ba-hr	Bosna Dubiçası (Bosanska Dubica)	16.81	45.174	bosna-hersek	bosna-hersek|hirvatistan	sol	sol	0.78	HATTA<2km	yerlesimler_ek29.js
+2000-06-15	d2000-ba-hr	Kostayniçe (Kostajnica)	16.539	45.232	hirvatistan	bosna-hersek|hirvatistan	sag	sag	1.11	HATTA<2km	yerlesimler_ek29.js
+2000-06-15	d2000-ba-hr	Bosna Novi'si (Bosanski Novi)	16.377	45.048	bosna-hersek	bosna-hersek|hirvatistan	sol	sol	1.43	HATTA<2km	yerlesimler_ek29.js
+2000-06-15	d2000-ba-hr	Orašje	18.694	45.034	bosna-hersek	bosna-hersek|hirvatistan	sol	sol	1.9	HATTA<2km	yerlesimler_halef_1946.js
+2000-06-15	d2000-ba-yu	İzvornik (Zvornik)	19.103	44.386	bosna-hersek	bosna-hersek|yugoslavya-federal-cumhuriyeti	sol	sol	0.42	HATTA<2km	yerlesimler.js
+2000-06-15	d2000-bg-gr	Mustafapaşa (Svilengrad)	26.207	41.766	bulgaristan-cumhuriyeti	bulgaristan-cumhuriyeti|yunanistan-cumhuriyeti	sol	sol	1.77	HATTA<2km	yerlesimler_ek24.js
+2000-06-15	d2000-bg-gr	Çirmen	26.2	41.72	yunanistan-cumhuriyeti	bulgaristan-cumhuriyeti|yunanistan-cumhuriyeti	sag	sag	1.84	HATTA<2km	yerlesimler.js
+2000-06-15	d2000-bg-tr	Rezve (Rezovo)	28.0192	41.9935	bulgaristan-cumhuriyeti	bulgaristan-cumhuriyeti|turkiye-cumhuriyeti	sol	sol	0.05	HATTA<2km	yerlesimler_ek24.js
+2000-06-15	d2000-cz-pl	Karviná (Fryštát)	18.543	49.854	cekya	cekya|polonya-iii-cumhuriyet	sol	sol	1.93	HATTA<2km	yerlesimler_avrupa.js
+2000-06-15	d2000-de-dk-2	Flensburg	9.436	54.783	almanya-birlesik	almanya-birlesik|danimarka	sol	sag	2.82	YON?	yerlesimler_avrupa.js
+2000-06-15	d2000-de-dk-2	Tønder	8.866	54.934	danimarka	almanya-birlesik|danimarka	sag	sol	3.54	YON?	yerlesimler_avrupa.js
+2000-06-15	d2000-de-pl-2	Frankfurt (Oder)	14.55	52.347	almanya-birlesik	almanya-birlesik|polonya-iii-cumhuriyet	sol	sol	0.94	HATTA<2km	yerlesimler_halef_1946.js
+2000-06-15	d2000-ee-ru	Petseri (Peçori)	27.609	57.815	rusya-federasyonu	estonya-cumhuriyeti-yeniden|rusya-federasyonu	sag	sag	0.26	HATTA<2km	yerlesimler_a78_avrupa.js
+2000-06-15	d2000-gr-tr-1	Enez	26.075	40.724	turkiye-cumhuriyeti	yunanistan-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	1.34	HATTA<2km	yerlesimler.js
+2000-06-15	d2000-hr-hu	Barcs	17.4586	45.96	macaristan-cumhuriyeti	hirvatistan|macaristan-cumhuriyeti	sag	sag	0.48	HATTA<2km	yerlesimler_zincir64.js
+2000-06-15	d2000-ir-iq	Fâv	48.4722	29.9764	irak-cumhuriyeti	iran|irak-cumhuriyeti	sag	sag	0.8	HATTA<2km	yerlesimler.js
+2000-06-15	d2000-ir-iq	Muhammere	48.1664	30.4392	iran	iran|irak-cumhuriyeti	sol	sol	1.62	HATTA<2km	yerlesimler.js
+2000-06-15	d2000-mk-gr	Doyran	22.717	41.183	makedonya	makedonya|yunanistan-cumhuriyeti	sol	sol	1.19	HATTA<2km	yerlesimler_ok107.js
+2000-06-15	d2000-ru-cn-2	Albazin	124.093	53.38	rusya-federasyonu	rusya-federasyonu|cin-halk-cumhuriyeti	sol	sol	0.68	HATTA<2km	yerlesimler_ek9.js
+2000-06-15	d2000-ru-cn-2	Aigun	127.463	50.243	cin-halk-cumhuriyeti	rusya-federasyonu|cin-halk-cumhuriyeti	sag	sag	1.44	HATTA<2km	yerlesimler_asya.js
+2000-06-15	d2000-ru-cn-2	Kazakevičevo (Kazakevičeva stanitsası)	134.7381	48.2692	rusya-federasyonu	rusya-federasyonu|cin-halk-cumhuriyeti	sol	sol	1.58	HATTA<2km	yerlesimler_nokta_sibirya_0917.js
+2000-06-15	d2000-si-hu	Lendava (Alsólendva)	16.452	46.563	slovenya	slovenya|macaristan-cumhuriyeti	sol	sol	1.07	HATTA<2km	yerlesimler_a78_avrupa.js
+2000-06-15	d2000-sk-hu	Komárom (Komárno)	18.125	47.7625	slovakya	slovakya|macaristan-cumhuriyeti	sol	sol	0.1	HATTA<2km	yerlesimler_ek29.js
+2000-06-15	d2000-sk-hu	Estergon	18.74	47.795	macaristan-cumhuriyeti	slovakya|macaristan-cumhuriyeti	sag	sag	0.78	HATTA<2km	yerlesimler.js
+2000-06-15	d2000-sy-tr	Cerablus	38.014	36.825	suriye-arap-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sol	sol	0.37	HATTA<2km	yerlesimler_ek25.js
+2000-06-15	d2000-sy-tr	Ayn el-Arab (Kobani)	38.353	36.891	turkiye-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	0.49	HATTA<2km	yerlesimler_ek25.js
+2000-06-15	d2000-sy-tr	Ceylanpınar	40.043	36.845	turkiye-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	0.72	HATTA<2km	yerlesimler_ek25.js
+2000-06-15	d2000-sy-tr	Nusaybin	41.215	37.077	turkiye-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	1.27	HATTA<2km	yerlesimler_ek25.js
+2000-06-15	d2000-sy-tr	Cizre	42.19	37.33	turkiye-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	1.55	HATTA<2km	yerlesimler_ok107.js
+2000-06-15	d2000-sy-tr	Akçakale	38.947	36.71	turkiye-cumhuriyeti	suriye-arap-cumhuriyeti|turkiye-cumhuriyeti	sag	sag	1.95	HATTA<2km	yerlesimler_ek25.js
+2000-06-15	d2000-tm-ir	Serahs	61.1611	36.5386	iran	turkmenistan|iran	sag	sag	1.57	HATTA<2km	yerlesimler.js
+2000-06-15	d2000-ua-md	Soroka (Soroca)	28.299	48.158	moldova	ukrayna|moldova	sag	sag	1.47	HATTA<2km	yerlesimler.js
+2000-06-15	d2000-ua-ro-3	İshakçı (Isaccea)	28.46	45.2736	romanya-cumhuriyeti	ukrayna|romanya-cumhuriyeti	sag	sag	1.24	HATTA<2km	yerlesimler_ek29.js
+2000-06-15	d2000-yu-ro	Orsova (Eski Orsova)	22.4	44.72	romanya-cumhuriyeti	yugoslavya-federal-cumhuriyeti|romanya-cumhuriyeti	sag	sag	0.42	HATTA<2km	yerlesimler.js
+2000-06-15	d2000-yu-ro	Haram (Banatska Palanka)	21.3318	44.8453	yugoslavya-federal-cumhuriyeti	yugoslavya-federal-cumhuriyeti|romanya-cumhuriyeti	sol	sol	1.13	HATTA<2km	yerlesimler.js
