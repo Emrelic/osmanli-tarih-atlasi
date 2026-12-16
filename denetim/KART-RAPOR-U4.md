@@ -1,0 +1,7 @@
+# KART-RAPOR-U4 (UMIT, 16 Aralık 2026) — data/ekokuma_tartisma_1216u4.js, 5 kart, hepsi yayin_adayi:false
+Kartlar: tartisma-aceh-1567-osmanli-yardimi-ne-kadar-ulasti · tartisma-1569-astarhan-seferi-don-volga-amaci · tartisma-fas-1576-abdulmelik-osmanli-tabi-mi-mustakil-mi · tartisma-bayezid-1562-tahmasb-teslim-karari-neden · tartisma-seydi-ali-reis-1554-umman-denizi-cikarmasi-sonuc.
+Okunan: Hakim-Murodi-Rahman, Historia Madania 8/2 (2024) s.139-155; van Bruinessen, J. Islamic Studies 28/2 (2017) s.251-254; İnalcık, Belleten 12/46 (1948) s.349-402; Işık, Vakanüvis 3 (2018) ~s.129-144; Ceran, Belleten 60/228 (1996) (sayfa no HTML'de yok); Yeşilmen, Medeniyet ve Toplum 2/2 (2018) s.107-; Deniz, OMAD 20 (2024) s.123-138; TDV İA 'Bayezid, Şehzade' (c.5, sayfa belirsiz); Manav, FSMVÜ YL tezi (2020); Durdu, Tarih İncelemeleri 39/1 (2024) ~s.113.
+Okunmayan: Önalp OTAM 2009 (DergiPark dosyası başka makale döndü); GTTAD 1569 Astarhan makalesi (429 / yanlış dosya); TDV Sa'dîler/Fas/Murad III (403); Reid, Casale, Özbaran, Asrar, Kurat, Turan, Efendiyev asılları (2. el).
+Çift teyit: yalnız Bayezid 23.07.1562 (TDV + Deniz/Safevî kaynakları); öteki günler tek kaynak. Atlas günleriyle uyum: 1562-07-23, 1578-08-04, 1554-08-25.
+Yayın adayı olamaz uyarısı: Fas kartı (Ceran sayfa no yok), Bayezid kartı (TDV sayfa belirsiz).
+Atlanan: Süveyş kanalı 1568 (akademik kaynak bulunamadı, yalnız popüler/blog); Kıbrıs 1570, Çaldıran, Diu, Piri Reis-Hürmüz, Amasya, Habeşistan (mevcut kartlar var); Babür-Osmanlı (ek5'te kart var). Hassas konu çıkmadı.
