@@ -176,7 +176,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1415-03-01|Karaman"],
   kaynak:"TDV: mehmed-i (Bursa kuşatması, Memlük'e elçi, Konya kuşatması Mart 1415, barış ve toprak kazançları) · TDV: murad-ii (1423 İbrâhim Bey antlaşması)",
-  ic_not:"TDV antlaşmanın gününü vermiyor; 'Muharrem 818 / Mart 1415' kuşatmanın tarihidir. Madde t:1415-03-01 ay hassasiyetinde." },
+  ic_not:"TDV antlaşmanın gününü vermiyor; 'Muharrem 818 / Mart 1415' kuşatmanın tarihidir. Madde t:1415-03-01 ay hassasiyetinde. | K6 kısmî teyit (çift teyit DEĞİL): yalnız sebep tarafı; Belleten 78/283 (Aralık 2014), «Çağdaş Kaynaklarda Ankara Savaşı Sonrası Bursa Sarayı'nın Yağmalanması», Karamanoğlu Mehmed Bey'in Rumeli'de Mûsâ ile mücadele sırasında Bursa'yı 31 gün kuşatması, İvaz Paşa'nın savunması, Mûsâ'nın cenazesi gelince kuşatmayı kaldırması TDV ile uyuşuyor. Konya kuşatması (Mart 1415), barış ve Hamîd-ili/Said-ili iddiaları ikinci kaynakta okunmadı; FARK: yok (bu kısımlar için ikinci kaynak bulunamadı)." },
 
 // ── 1424 II. MURAD – BİZANS BARIŞI ─────────────────────────────────────────
 { id:"antlasma4-bizans-1424", tur:"sebep-sonuc",
@@ -238,7 +238,8 @@ window.EKOKUMA_ANTLASMA4 = [
   kesinlik:"kesin",
   zincir:[],
   olay:["1479-01-25|İstanbul Antlaşması"],
-  kaynak:"TDV: mehmed-ii (savaşın seyri, 1478 İşkodra kuşatması, 2 Zilkade 883 / 25 Ocak 1479 antlaşması ve hükümleri) · TDV: iskodra (şehrin antlaşmayla boş teslimi) · TDV: venedik (1463-1479 savaşı, antlaşma listesi)" },
+  kaynak:"TDV: mehmed-ii (savaşın seyri, 1478 İşkodra kuşatması, 2 Zilkade 883 / 25 Ocak 1479 antlaşması ve hükümleri) · TDV: iskodra (şehrin antlaşmayla boş teslimi) · TDV: venedik (1463-1479 savaşı, antlaşma listesi)",
+  ic_not:"çift teyit: TDV (mehmed-ii, iskodra, venedik; kart künyesi, bu oturumda okunmadı) + Wright-MacKay, When the Serenissima and the Gran Turco Made Love: The Peace Treaty of 1478, Studi Veneziani LIII (2007) 261-277 (ahidnâmenin çevirisi + not; s.261-264 ve madde 13-15 okundu; ASVE ve Sanudo dayanaklı): ahidnâme 25 Ocak 1478/1479 tarihli, yıllık 10.000 duka, şap borcu 100.000 duka iki yılda, İşkodra ve Limni teslimi, Mani'nin Osmanlı'ya dönüşü, Eğriboz iade edilmedi, balyoz hakları; FARK yok. 25 Haziran 1479 (İnalcık) iddiasını bu metin desteklemez. Akçahisar/Kruya hükmü ikinci kaynakta okunmadı." },
 
 // ── 1491 OSMANLI-MEMLÜK BARIŞI ─────────────────────────────────────────────
 { id:"antlasma4-memluk-1491", tur:"sebep-sonuc",
@@ -258,7 +259,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1491-05-01|Memlük","1491-01-01|On beş yıllık"],
   kaynak:"TDV: bayezid-ii (savaşın sebepleri, Tunus aracılığı, Adana-Tarsus'un Haremeyn vakfı gerekçesiyle bırakılışı) · TDV: kayitbay (1484 barış teklifi, 1485-1490 savaşları, on beş yıllık barış 896/1491)",
-  ic_not:"TDV yalnız YIL veriyor (896/1491); madde t:1491-05-01 gün/ay kaynaksız." },
+  ic_not:"TDV yalnız YIL veriyor (896/1491); madde t:1491-05-01 gün/ay kaynaksız. | K6 kısmî teyit (çift teyit DEĞİL): Tekindağ, «II. Bayezid Devrinde Çukur-Ova'da Nüfuz Mücadelesi: İlk Osmanlı-Memlûklu Savaşları (1485-1491)», Tarih Dergisi (DergiPark article-file 2755245), §6 Barış, s.371-373 — Tunus Emîri el-Mütevekkil Osman'ın elçisinin şefaatnâmeyle tavassutu, Memlük elçilerinin Tunus elçisi yardımıyla sulha varması, Adana ve Tarsus'un gelirlerinin Haremeyn'e tahsisi karşılığı anahtarların Kayıtbay'a sunulması TDV ile uyuşuyor. FARK: yok; 1491 tarihi ve on beş yıl süre okunan bölümde açık değil (Anonim 896/1491 yalnız dipnot)." },
 
 // ── 1502-1503 OSMANLI-VENEDİK BARIŞI ────────────────────────────────────────
 { id:"antlasma4-venedik-1503", tur:"sebep-sonuc",
@@ -335,7 +336,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1547-06-19|Habsburg","1547-01-01|İstanbul Mütarekesi"],
   kaynak:"TDV: suleyman-i (Veltwyck ve Sicco, Kasım 1545 mütarekesi, 18 Haziran 1547 divan kabulü, beş yıllık antlaşma, haraç hükmü, antlaşmanın önemi, Martinuzzi) · TDV: avusturya ('haraç' / 'munus honoriarium')",
-  ic_not:"TDV haraç MİKTARINI vermiyor (literatürdeki yıllık 30.000 duka OKUNMADI, yazılmadı). Madde t:1547-06-19 ahidname/imza günüdür (Petritsch 1985/2015 s.263 + Aktaş Kütükçü 2022 s.194; hakemli karar 13 Kasım 2026); 18 Haziran elçilerin divana kabul günüdür (TDV); TDV imza gününü yalnız 'Haziran 1547' verir." },
+  ic_not:"TDV haraç MİKTARINI vermiyor (literatürdeki yıllık 30.000 duka OKUNMADI, yazılmadı). Madde t:1547-06-19 ahidname/imza günüdür (Petritsch 1985/2015 s.263 + Aktaş Kütükçü 2022 s.194; hakemli karar 13 Kasım 2026); 18 Haziran elçilerin divana kabul günüdür (TDV); TDV imza gününü yalnız 'Haziran 1547' verir. | K6 çift teyit: TDV (suleyman-i, avusturya; kart künyesi, TDV bu oturumda okunmadı) + Petritsch, Haraç mı Onursal-Hediye mi? Türk Kültürü İncelemeleri Dergisi 33 (2015) 263-276 (Özsoy çev.; orijinal MÖStA 38, 1985) — giriş ve s.265-266 okundu: 19 Haziran 1547 Veltwyck ile beş yıllık yazılı barış, Ferdinand'ın ilk kez yıllık ödemesi (30.000), Osmanlı tabirinde haraç / Habsburg tabirinde ululama hediyesi (munus honorarium), 1545 Secco görüşmesi; FARK yok. Petritsch'te okunmayan: Kasım 1545 mütarekesi, 18 Haziran divan kabulü, Elkas Mirza, Martinuzzi." },
 
 // ── 1553 OSMANLI-FRANSIZ İTTİFAKI ──────────────────────────────────────────
 { id:"antlasma4-fransa-1553", tur:"sebep-sonuc",
@@ -574,7 +575,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1736-09-01|Güney Kafkasya"],
   kaynak:"TDV: mahmud-i--osmanli (anlaşma zemini, Abdülbâki Han'ın teklifleri, Mustafa Ağa, 1149/1736 anlaşması ve şartları, 1736 Rus savaşı) · TDV: iran (1733-1735 kazanımları, 1735 Gence Antlaşması, 1736 Mugan kurultayı) · TDV: avsarlilar",
-  ic_not:"OKUR METNİNDEN TAŞINDI: Gence, Tiflis ve Revan 1733-1735'te zaten Nâdir'in eline geçmişti; antlaşmanın bu yerlere dair bir hükmü TDV'de okunmadı.. TDV yalnız YIL veriyor (1149/1736); madde t:1736-09-01 ay/gün kaynaksız (maddenin kendi gun alanı da '1736'). 1149 hicrî yılı 1736 Mayıs'ında başlar." },
+  ic_not:"OKUR METNİNDEN TAŞINDI: Gence, Tiflis ve Revan 1733-1735'te zaten Nâdir'in eline geçmişti; antlaşmanın bu yerlere dair bir hükmü TDV'de okunmadı.. TDV yalnız YIL veriyor (1149/1736); madde t:1736-09-01 ay/gün kaynaksız (maddenin kendi gun alanı da '1736'). 1149 hicrî yılı 1736 Mayıs'ında başlar. | K6 çift teyit: TDV (mahmud-i--osmanli, iran; kart künyesi, bu oturumda okunmadı) + Kırca, Nâdir Şah ve Caferîlik yaklaşımı 1736-1746, Tokat GOP Üniv. SBAD, Kış 2020, s.392-408 (s.396-397 okundu): Abdülbâki Han elçiliği, Caferîliğin beşinci mezhep olarak kabulü ve rükn şartı reddedildi, İran'ın Sünnîliği kabulü, tezyilde sınırın IV. Murad anlaşmasına (1639) göre düzenlenmesi. FARK: ahidname tarihi Cemaziyelâhir 1149 (Ekim 1736); karttaki 1736-09-01 kaynaksızdır ve Ekim 1736 ile uyuşmaz." },
 
 // ── 1740 FRANSA KAPİTÜLASYONLARI ───────────────────────────────────────────
 { id:"antlasma4-fransa-kapitulasyon-1740", tur:"sebep-sonuc",
@@ -616,7 +617,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1746-09-04|Kerden"],
   kaynak:"TDV: mahmud-i--osmanli (Nâdir'in 1743 saldırıları, Revan, Abdullah Paşa'nın akınları, Feth Ali Han, Nazif Mustafa Efendi, 17 Şâban 1159 / 4 Eylül 1746, hükümler, Taht-ı Tâvûs) · TDV: iran (1745 yenilgileri, Tahran yakınlarındaki ordugâh, esas madde)",
-  ic_not:"TDV mahmud-i Revan'da ölen seraskerin adını bu bölümde vermiyor; kartta da ad yazılmadı. TDV iran imza yerini 'Tahran yakınları', mahmud-i 'Bağdat Valisi Ahmed Paşa nezdinde' diyor; madde 'Kerden, Kazvin yakınları'. Yer hükmü verilmedi." },
+  ic_not:"TDV mahmud-i Revan'da ölen seraskerin adını bu bölümde vermiyor; kartta da ad yazılmadı. TDV iran imza yerini 'Tahran yakınları', mahmud-i 'Bağdat Valisi Ahmed Paşa nezdinde' diyor; madde 'Kerden, Kazvin yakınları'. Yer hükmü verilmedi. | K6 kısmî teyit (çift teyit DEĞİL): Soofzadeh, SUTAD 2017 (42): 437-449 ve Efe-Kızıl, Erzincan Üniv. SBE Dergisi X-I (2017) s.77-90 tam metin: Kerden, 1742-46 savaşını bitirdi ve 1639 Kasr-ı Şirin sınırını yeniden kabul etti, uzun bir barış açtı (1775'e kadar). FARK: iki makale imza gününü 14 Eylül 1746 verir, TDV 17 Şâban 1159 / 4 Eylül 1746; Caferîlik ve Kars/Ahıska hükümleri ikinci kaynakta okunmadı." },
 
 // ── 1779 AYNALIKAVAK TENKİHNÂMESİ ──────────────────────────────────────────
 { id:"antlasma4-aynalikavak-1779", tur:"sebep-sonuc",
@@ -911,7 +912,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1854-03-12|ittifak"],
   kaynak:"TDV: abdulmecid (mukaddes makamlar, Rus notası, Eflak-Boğdan işgali, 4 Ekim 1853, müttefikler, Islahat Fermanı) · TDV: paris-antlasmasi (Stratford de Redcliffe, 27-28 Mart 1854 savaş ilânları, Eylül 1854 çıkarma, Sivastopol)",
-  ic_not:"OKUR METNİNDEN TAŞINDI: Antlaşmanın maddeleri — kuvvetlerin çekilme şartı vb. — TDV'de okunmadı.. TDV'de 12 Mart 1854 ittifak antlaşmasının kendisini anlatan bir cümle BULUNAMADI; kart savaşın bağlamını veriyor, madde günü madde dosyasından. Hüküm listesi bilerek tek madde." },
+  ic_not:"OKUR METNİNDEN TAŞINDI: Antlaşmanın maddeleri — kuvvetlerin çekilme şartı vb. — TDV'de okunmadı.. TDV'de 12 Mart 1854 ittifak antlaşmasının kendisini anlatan bir cümle BULUNAMADI; kart savaşın bağlamını veriyor, madde günü madde dosyasından. Hüküm listesi bilerek tek madde. | K6 kısmî teyit (çift teyit DEĞİL): TDV (abdulmecid, paris-antlasmasi; bu oturumda okunmadı) + Demiray, Kırım Savaşı ve Sonrası Osmanlı-Rusya İlişkileri, Türkiyat Araştırmaları Enstitüsü Dergisi 71 (2021) 617-634 (ikincil, Poole 1988 ve Türkgeldi 1987'ye dayanır; ilgili paragraf okundu): 12 Mart 1854 İstanbul Muahedesi, dört maddelik ittifak, İngiltere ve Fransa Osmanlı topraklarını korur, Rusya ile ayrı müzakere yok, savaş sonunda çekilirler. FARK: Demiray 4 Ekim 1853'ü Gorçakof'a 15 günlük ültimatom olarak verir; kart 4 Ekim 1853'ü savaş ilanı yazar. Antlaşma metni (birincil neşir) okunamadı." },
 
 // ── 1913 LONDRA ANTLAŞMASI ─────────────────────────────────────────────────
 { id:"antlasma4-londra-1913", tur:"sebep-sonuc",
@@ -954,7 +955,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1913-07-29|Katar"],
   kaynak:"TDV: katar (1871 Osmanlı kontrolü, Câsim b. Sânî, Zübâre 1895, 1910 görüşmeleri, 29 Temmuz 1913 Londra antlaşması ve yürürlüğe girmeyişi, Abdullah'ın tayini, 3 Kasım 1916, 1971)",
-  ic_not:"Antlaşmanın Katar dışındaki maddeleri (Basra körfezi, Bağdat demiryolu vb.) TDV katar maddesinde yok, OKUNMADI." },
+  ic_not:"Antlaşmanın Katar dışındaki maddeleri (Basra körfezi, Bağdat demiryolu vb.) TDV katar maddesinde yok, OKUNMADI. | K6 kısmî teyit (çift teyit DEĞİL): Murat, Fırat Üniv. SBD 23/1 (2013) s.307-316 — Hakkı Paşa ile Grey 29 Temmuz 1913 Londra antlaşması, Katar'dan Osmanlı çekilmesi, savaş yüzünden uygulanmama; Bingöl, Vakanüvis 4/1 (2019) s.96-98 — Londra antlaşması yürürlüğe girmedi, Katar'a ilişkin madde ile Osmanlı feragat etti, Câsim b. Sânî ve haleflerine bırakıldı. FARK: Bingöl imza gününü 23 Temmuz 1913 yazar (kart ve Murat 29 Temmuz)." },
 
 // ── 1913 İSTANBUL ANTLAŞMASI (BULGARİSTAN) ─────────────────────────────────
 { id:"antlasma4-istanbul-1913", tur:"sebep-sonuc",
@@ -1203,7 +1204,7 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1352-01-01|Ceneviz","1536-02-18|kapitülasyon","1580-01-01|İngiltere"],
   kaynak:"TDV: imtiyazat — Halil İnalcık'ın 'Osmanlı Dönemi' bölümü (kapitülasyonların karakteri, eman şartı, fetva, padişahın gözettiği hususlar, konsolos ve yargı, deniz hukuku, gümrük oranları, 1352 Ceneviz, Yıldırım Bayezid ve hububat, 1403, Fâtih'in haraçgüzâr siyaseti ve gümrük artışları, 1479 sonrası Kefe-Trabzon imtiyazı, 1517, 1521, 1540, 1536 taslağı, 18 Ekim 1569, 1580 İngiliz kapitülasyonunun siyasî ve iktisadî gerekçeleri, 1601, 1683 sonrası dönüşüm) · ilgili kartlar: antlasma4-ceneviz-1352, antlasma4-fransa-1553, antlasma4-ingiltere-1580, antlasma4-fransa-kapitulasyon-1740, ekokuma_ekonomi kapitülasyon zinciri",
-  ic_not:"🔴 KAYNAK ÇELİŞKİLERİ, bildirildi: ① çekirdek 1536-02-18 maddesi 'Fransa'ya ilk kapsamlı kapitülasyonlar' diyor; İnalcık bu metni tasdik edilmemiş TASLAK sayıyor, ilk gerçek Fransız kapitülasyonu 18 Ekim 1569. TDV fransa maddesi ise '1536 ahidnâmesi' ifadesini kullanıyor (antlasma4-fransa-1553 kartında da not var). ② İnalcık 1479 Venedik antlaşmasını '4 Rebîülâhir 884 (25 Haziran 1479)' diye veriyor; TDV mehmed-ii '2 Zilkade 883 / 25 Ocak 1479' (çekirdek madde ve antlasma4-istanbul-venedik-1479 kartı Ocak'ı izliyor). ③ 1503: İnalcık '24 Mart 1503', TDV bayezid-ii 14 Aralık 1502 imza / 20 Mayıs 1503 onay. ④ 1540: İnalcık '2 Ekim', TDV anabolu '3 Ekim'. Hüküm verilmedi. Sonuç tarihi 1580 bir kapanış değil, sorunun kapsadığı dönemin sınırı." },
+  ic_not:"🔴 KAYNAK ÇELİŞKİLERİ, bildirildi: ① çekirdek 1536-02-18 maddesi 'Fransa'ya ilk kapsamlı kapitülasyonlar' diyor; İnalcık bu metni tasdik edilmemiş TASLAK sayıyor, ilk gerçek Fransız kapitülasyonu 18 Ekim 1569. TDV fransa maddesi ise '1536 ahidnâmesi' ifadesini kullanıyor (antlasma4-fransa-1553 kartında da not var). ② İnalcık 1479 Venedik antlaşmasını '4 Rebîülâhir 884 (25 Haziran 1479)' diye veriyor; TDV mehmed-ii '2 Zilkade 883 / 25 Ocak 1479' (çekirdek madde ve antlasma4-istanbul-venedik-1479 kartı Ocak'ı izliyor). ③ 1503: İnalcık '24 Mart 1503', TDV bayezid-ii 14 Aralık 1502 imza / 20 Mayıs 1503 onay. ④ 1540: İnalcık '2 Ekim', TDV anabolu '3 Ekim'. Hüküm verilmedi. Sonuç tarihi 1580 bir kapanış değil, sorunun kapsadığı dönemin sınırı. | K6 kısmî teyit (çift teyit DEĞİL): kart tek yazarlı (İnalcık, TDV imtiyazat). Bağımsız okunan: Belleten (TTK) Türk-Fransız konsolos arzları makalesi (belleten.gov.tr/tam-metin/2514, s.513): 1536 metni arşivde yok, Matuz geçerliliği şüpheli bulur, bazı kaynaklara göre Fransa'ya ilk kapitülasyon 1569 (II. Selim). Wright-MacKay, Studi Veneziani LIII (2007) 261-277: Venedik antlaşması 25 Ocak 1478/9 (İnalcık 25 Haziran desteklenmez). FARK: 18 Ekim 1569, gümrük oranları, 1352, 1403, 1517-1540, 1580 okunmadı." },
 
 // ── KASR-I ŞİRİN NİÇİN BU KADAR KALICI OLDU? ───────────────────────────────
 { id:"antlasma4-kasrisirin-dayanak-sayimi", tur:"sebep-sonuc",
@@ -1226,6 +1227,6 @@ window.EKOKUMA_ANTLASMA4 = [
   zincir:[],
   olay:["1746-09-04|Kerden","1639-05-17|Kasr-ı Şirin","1847-05-31|Erzurum"],
   kaynak:"TDV: iran (1639 Zühâb barışı, Şattülarap, 75 yıllık barış, ticaret yasaklarının kalkması, ticaret yollarının savaş sebebi olması, 1722 sonrası, Kerden'in esas maddesi) · TDV: mahmud-i--osmanli (1736 anlaşma zemini, Nâdir'in talepleri, 1743 Kerkük) · Haydar Efe – Murat Kızıl, 'Sınır Kavramı ve Tarihsel Süreç İçinde Türkiye-İran Sınırının Oluşumu ve Önemi', Erzincan Üniv. SBE Dergisi X-I (2017) — hakemli (1732 güney kesimi, 'İkinci Kasr-ı Şirin', 1775 Zend savaşı, 1821-1823 ve I. Erzurum, 1847, komisyonlar, 1869, 1913 protokolü, 1932 ve 1937) · ayrıca bk. ekokuma_kasrisirin kartları (kalıcılık, tarih yazımı) ve antlasma4 kartları (1732, 1736, 1746, 1847)",
-  ic_not:"Mevcut ekokuma_kasrisirin 'sebep-sonuc-kasrisirin-kalicilik' kartı ile kısmen örtüşür; bu kart H-0018'in iki sorusunu (savaşların niçini ve dayanan barışların sayımı) ekler. 🔴 GÜN FARKLARI (makale–TDV): Kerden makalede '14 Eylül 1746', TDV '17 Şâban 1159 / 4 Eylül 1746' [TDV: mahmud-i--osmanli]; Ahmed Paşa makalede '16 Ocak 1732', TDV 10 veya 8 Ocak. Kart TDV'yi izledi. 'En az beş kez savaştı' sayımı: 1723-27 · 1730-36 · 1743-46 · 1775-79 · 1821-23 (okunan kaynaklardaki savaşlar). 1727 Hemedan barışı 1639'a dönmedi, büyük kazanç verdi; 1775-79 savaşının barışla mı Kerim Han'ın ölümüyle mi bittiği okunan kaynakta açık değil." },
+  ic_not:"Mevcut ekokuma_kasrisirin 'sebep-sonuc-kasrisirin-kalicilik' kartı ile kısmen örtüşür; bu kart H-0018'in iki sorusunu (savaşların niçini ve dayanan barışların sayımı) ekler. 🔴 GÜN FARKLARI (makale–TDV): Kerden makalede '14 Eylül 1746', TDV '17 Şâban 1159 / 4 Eylül 1746' [TDV: mahmud-i--osmanli]; Ahmed Paşa makalede '16 Ocak 1732', TDV 10 veya 8 Ocak. Kart TDV'yi izledi. 'En az beş kez savaştı' sayımı: 1723-27 · 1730-36 · 1743-46 · 1775-79 · 1821-23 (okunan kaynaklardaki savaşlar). 1727 Hemedan barışı 1639'a dönmedi, büyük kazanç verdi; 1775-79 savaşının barışla mı Kerim Han'ın ölümüyle mi bittiği okunan kaynakta açık değil. | K6 kısmî teyit (çift teyit DEĞİL): Soofzadeh, SUTAD 2017 (42): 437-449 tam metin, kartın iki kaynağından (TDV, Efe-Kızıl) bağımsız: Kasr-ı Şirin 17 Mayıs 1639, Kerden'in 1639 şartlarını kabulü, I. Erzurum 1823 (sınırlar Kerden/Kasr-ı Şirin esaslı) ve II. Erzurum (1847) uyuşuyor. FARK: Soofzadeh Kerden için 14 Eylül 1746 yazar (kart TDV'den 4 Eylül); İstanbul Protokolü 4 Kasım 1913 (kart 17 Kasım). 1732, 1736, 1775, 1821-23 savaş ve sayım ikinci kaynakta okunmadı." },
 
 ];
