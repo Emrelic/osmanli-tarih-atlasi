@@ -151,7 +151,7 @@ window.EKOKUMA_VEZIR = [
   kaynak:"TDV: candarli-halil-pasa" },
 
 // ── 12 · Nevşehirli Damad İbrahim Paşa (H-0065) ─────────────────────────────
-{ id:"kimdir-nevsehirli-damad-ibrahim-pasa", tur:"kimdir",
+{ id:"kimdir-nevsehirli-damad-ibrahim-pasa", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, yalnız idam günü: 1 Ekim 1730): TDV damad-ibrahim-pasa-nevsehirli + T. Mustafazade, \"Bir Yabancının Gözüyle Eylül 1730 İstanbul İsyanı\", Yakın Dönem Türkiye Araştırmaları 17/33 (2018), 1-27. Doğum, evlilik ve diğer günler okunmadı.", tur:"kimdir",
   baslik:"Nevşehirli Damad İbrahim Paşa",
   ad:"Nevşehirli Damad İbrahim Paşa",
   kisa:"Helvacılar Ocağı'ndan sadrazamlığa yükselen bu adam Lâle Devri'ni ve Osmanlı'nın ilk Türk matbaasını başlattı — ama halkın 'zevk ve sefahat' dediği o devri bir isyan bitirdi, cesedi İstanbul sokaklarında sürüklendi.",

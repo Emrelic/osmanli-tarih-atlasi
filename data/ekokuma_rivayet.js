@@ -230,7 +230,7 @@ window.EKOKUMA_RIVAYET = [
   kaynak:"TDV: mohac-muharebesi · suleyman-pasa-sari (1526 ve genel bağlam) · ikincil literatür (kayıp rakamları için, TDV'de yok)" },
 
 // ── 21 · DALGA-0054 H-0004 — Salankamen bozgunu 1691 ────────────────────────
-{ id:"savas-salankamen-1691", tur:"savas-hikayesi",
+{ id:"savas-salankamen-1691", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: 19 Ağustos 1691): TDV kopruluzade-fazil-mustafa-pasa + ABAD 7/13 (2024), 2-32 (DOI 10.32953/abad.1445500; yazar adı çıktıda okunamadı). Fâzıl Mustafa Paşa'nın kurşunla ölümü ayrıntısı sınanmadı.", tur:"savas-hikayesi",
   baslik:"Salankamen Muharebesi (19 Ağustos 1691)",
   kisa:"Reformcu bir sadrazam cepheye bizzat daldı, bir kurşunla düştü — ve cesedi bir daha hiç bulunamadı.",
   tarih_metin:"19 Ağustos 1691 öğleden sonra",
@@ -249,7 +249,7 @@ window.EKOKUMA_RIVAYET = [
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── 22 · DALGA-0054 H-0016 — Zenta bozgunu 1697 ─────────────────────────────
-{ id:"savas-zenta-1697", tur:"savas-hikayesi",
+{ id:"savas-zenta-1697", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: 11 Eylül 1697): TDV elmas-mehmed-pasa + G. Dilbaş, \"Zenta Muharebesi (11 Eylül 1697)\", Sobbiad 26/56 (2025). Elmas Mehmed Paşa'nın kendi askerince öldürülmesi ayrıntısı sınanmadı.", tur:"savas-hikayesi",
   baslik:"Zenta Muharebesi (11 Eylül 1697)",
   kisa:"Ordu bir nehri ikiye bölünmüş hâlde geçerken yakalandı — sadrazam, kendi kestirdiği köprünün başında kılıcıyla dururken öldü.",
   tarih_metin:"11 Eylül 1697",
