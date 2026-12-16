@@ -130,11 +130,11 @@ window.KRONOLOJI_IRAN_B1 = [
   kaynak:"TDV İslâm Ansiklopedisi, «Mahmûd-ı Gaznevî» (https://islamansiklopedisi.org.tr/mahmud-i-gaznevi) — okundu: halife unvan verdi «Zilhicce 389 (Kasım 999)».",
   ic_not:"Gün YOK: ay hassasiyeti. Zilhicce 389 ≈ 999-11-14 → 12-12 (tabular) ∩ Kasım 999 → ilk gün 999-11-14. 'Horasan hâkimi olarak tanıdı' ifadesi madde alıntısı değildir (çıkarım). Tek ana kaynak." },
 
-{ t:"1007-12-01", b:"Mahmud Belh yakınında Karahanlı ordusunu yendi", tur:"savas", onem:4, dunya:3, kapsam:"dis",
+{ t:"1008-01-04", b:"Mahmud Belh yakınında Karahanlı ordusunu yendi", tur:"savas", onem:4, dunya:3, kapsam:"dis",
   etiket:["askeri","savas","konu-askeri"], yer_id:"Belh",
   d:"Karahanlı hakanlarının birleşik ordusu Amu Derya’yı aşıp Gazneli Horasan’ına girdi; Mahmud Belh civarında bu orduyu bozguna uğrattı ve Amu Derya’nın güneyini Gaznelilerde tuttu. Kazanılan zaferle Karahanlılar iki yüzyıl boyunca kuzey sınırda Gazneliler’le bir denge çizgisinde kaldı.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Mahmûd-ı Gaznevî» (https://islamansiklopedisi.org.tr/mahmud-i-gaznevi) — okundu: «Rebîülevvel 398 (Aralık 1007)» Belh civarında birleşik Karahanlı ordusunun yenilgisi; ikinci yenilgi «410/1019».",
-  ic_not:"Gün YOK: ay hassasiyeti; Rebîülevvel 398 ≈ 1007-11-17 → 12-15 (tabular) ∩ Aralık 1007 → 1007-12-01. 'Karahanlılar iki yüzyıl dengede kaldı' ve 'Amu Derya’yı aştı' ifadeleri madde alıntısı değildir (çıkarım, okunmadı). Mahmud maddesi bir de «410/1019» ikinci Belh yenilgisi verir; bu maddeye girmedi." },
+  kaynak:"TDV İslâm Ansiklopedisi, «Mahmûd-ı Gaznevî» (https://islamansiklopedisi.org.tr/mahmud-i-gaznevi) — okundu: «Rebîülevvel 398 (Aralık 1007)» Belh civarında birleşik Karahanlı ordusunun yenilgisi; ikinci yenilgi «410/1019». · V. V. Barthold, Turkestan Down to the Mongol Invasion, 3. bs. (ed. C. E. Bosworth), Luzac, London 1968 (Gerdîzî'ye dayanarak: «Pazar 22 Rebîülâhir 398 / 4 Ocak 1008») · C. E. Bosworth, 'The Early Ghaznavids', The Cambridge History of Iran c.4, 1975 («398/1008»)",
+  ic_not:"16.12 HAKEMLİ KARAR (yeni-dunya-duzelt-1216-3): t 1007-12-01 → 1008-01-04; ikizler m-004174/m-004178 ile birlikte. TDV (Aralık 1007) ↔ Barthold 1968 (Gerdîzî: 22 Rebîülâhir 398 = 4 Ocak 1008, Jülyen) + Bosworth CHI4 1975 (398/1008); gün tek kaynak. ESKİ NOT: Gün YOK: ay hassasiyeti; Rebîülevvel 398 ≈ 1007-11-17 → 12-15 (tabular) ∩ Aralık 1007 → 1007-12-01. 'Karahanlılar iki yüzyıl dengede kaldı' ve 'Amu Derya’yı aştı' ifadeleri madde alıntısı değildir (çıkarım, okunmadı). Mahmud maddesi bir de «410/1019» ikinci Belh yenilgisi verir; bu maddeye girmedi." },
 
 { t:"1012-01-01", b:"Ziyârî hükümdarı Kābûs devrildi ve öldürüldü; oğlu Menûçihr geçti", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
   etiket:["siyaset","hukumdar","konu-siyasi"], yer_id:"Cürcân",

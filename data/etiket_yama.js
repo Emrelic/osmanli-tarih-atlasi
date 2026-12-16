@@ -4145,7 +4145,7 @@ window.ETIKET_YAMA = {
     ]
    },
    {
-    "t": "1592-01-01",
+    "t": "1593-04-11",
     "b": "Fort Jesus'un (Îsâ Kalesi) inşasına başlanması",
     "kume": "YAB",
     "etiket_ekle": [
