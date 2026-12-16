@@ -3,6 +3,18 @@
 Okuma: Mac'te gerçek Chrome + curl/PDF/archive.org düz metni. Arama özeti "okundu" sayılmadı. Alıntılar kısa.
 Romanin = S. Romanin, *Storia documentata di Venezia*, Venezia 1853-1861 (archive.org `romanin-storia-documentata-di-venezia-v-N`, OCR metni; rakam OCR hatası olabilir).
 
+## Parça 2 (çelişkiler)
+
+- **H-41** · BULUNDU · "except the fortresses which he had been unable to take by force, such as Mesembria, Derkoi" + "annual tribute of three hundred thousand silver coins" · Doukas, *Decline and Fall* (Magoulias çev.), PDF s.167 https://ia801803.us.archive.org/9/items/doukas_decline_fall_byzantium_to_ottoman_turks/doukas_decline_fall_byzantium_to_ottoman_turks.pdf · Fark: **Misivri-Terkos** (Delilbaşı) doğrulanır; TDV "Silivri-Terkos" bu metinle uyuşmuyor. Haraç 300.000 gümüş; 100.000 düka için tanık yok.
+- **H-56 / H-58** · BULUNDU (gün) · "4 Eylül 1746'da imzalanan Kerden Antlaşması" · FSM İlmî Araştırmalar 16 (2020) (PDF s.5, Kurtaran tezine atıfla) https://dergipark.org.tr/tr/download/article-file/1475254 ; E. Öztürkci, Akademik Tarih ve Düşünce Dergisi 8/1 (s.4) https://dergipark.org.tr/tr/download/article-file/1598588 · TDV'nin 17 Şâban 1159 günüyle aynı. **4 Eylül** kalır; 14 Eylül için yeni tanık bulunmadı.
+- **H-99** · KISMEN · "Approdarono il sei o sette di maggio al porto di Fraschia" (1364; ardından Candia teslim olur) · Romanin c. III · Fark: karaya çıkış 6-7 Mayıs; **9 Mayıs** (Borsari) ile uyumlu, Haziran (Magnani) desteklenmedi. Teslim günü bu parçada okunmadı.
+- **H-108** · KISMEN · "non venne posta in dubbio l'alta sovranità bizantina sulla regione" · DBI "Pietro II Orseolo" https://www.treccani.it/enciclopedia/pietro-ii-orseolo_(Dizionario-Biografico)/ · Biçimsel Bizans egemenliği + Venedik üstünlüğü: Gullino ile Ortalli arasında derece farkı; kartta ikisi birlikte verilebilir.
+- **H-109** · BULUNDU · "fu prorogata fino al 1335, quando divenne permanente" · Enciclopedia Treccani, "Consiglio dei Dieci" https://www.treccani.it/enciclopedia/consiglio-dei-dieci/ (Romanin c. III dipnotu da 20 Temmuz 1335 kaydını verir) · **1335**.
+- **H-104** · BULUNDU · "Probabilmente verso la fine del 1480 il B. ritornò a Venezia" · DBI "Bellini, Gentile" https://www.treccani.it/enciclopedia/gentile-bellini_(Dizionario-Biografico)/ · Schmitt ile uyumlu (1480 sonu, "muhtemelen"); "1481'e kadar" desteklenmedi.
+- **H-96** · KISMEN · "Atene, dove Morosini fece il suo ingresso il 29 settembre, dopo che una palla di cannone aveva sciaguratamente fatto saltare il Partenone" · DBI "Morosini, Francesco" https://www.treccani.it/enciclopedia/francesco-morosini_(Dizionario-Biografico)/ · Fark: 29 Eylül **giriş** günü (Akropolis'in teslim günü değil); Chatziaslani 28-29 ile bağdaşır, Eyice 27 ayrı olay olabilir (çıkarım). Kasıt/kaza için hüküm vermiyor.
+- **H-93** · ÇELİŞKİ (sürüyor) · Frankopan, *Journal of Medieval History* 30/2 (2004) 135-160, DOI 10.1016/j.jmedhist.2004.03.005, 1092 tezini savunur (künye/özet arama sonucundan; makale okunmadı). 1082 geleneksel tarih; kartın beyanı yeterli.
+- **H-77** · ÇELİŞKİ (sürüyor) · TDV eflak bugün açıldı: Vlaicu için 1373 https://islamansiklopedisi.org.tr/eflak · Marculeț'in "kesin yıl bilinmiyor" görüşüne karşı üçüncü hakem metin okunamadı (DergiPark 1356648 PDF yerine HTML döndü).
+
 ## Parça 1 (çelişkiler)
 
 - **H-103** · ÇELİŞKİ ÇÖZÜLDÜ (kart yanlış olabilir) · "Riuscì finalmente l'elezione il 9 marzo 1789 nella persona di Lodovico Manin" · Romanin, c. VIII, bölüm 9 https://archive.org/details/romanin-storia-documentata-di-venezia-v-8 · Fark: karttaki "9 Mayıs 1789" (DBI, Raines) yerine **9 Mart** (kronoloji maddesiyle uyumlu).
