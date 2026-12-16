@@ -1,11 +1,11 @@
 # UMIT raporu — 16 Aralık 2026 — UMIT 15 ARALIK (devir)
 ## Yapılan
-- umit-hizli-yol-1216 (44c1e196a): HIZLI-YOL-ADAY-UMIT-1216.tsv, 19 aday kart; itildi. 1215..1215i dalları ve Ç-TARTISMA-1..27 / D-TARTISMA-1215b..i: önceki devir notunda (d8484ea49).
+- umit-hizli-yol-1216: hızlı yol aday listesi (19 kart, 44c1e196a); kabile kapsam borcu D-KABILE-KAPSAM-1216; Kuzey aday TSV (16 aday); 7 kapalı kart `data/ekokuma_tartisma_1216k.js` (Almanya 4: Kayzer 1898, 1914 ittifak kararı, Oppenheim/cihat, Vasvár; İsveç 3: Bender 1713, Poltava/Prut, 1739 ittifakı); Ç-TARTISMA-28..32, D-TARTISMA-1216k. Maliyet ≈50k token/kart (hedef ≤35k aşıldı).
 ## Yapılmakta
-- Yok. Kabile pilotu için brif almadım, başlatmadım.
+- Yok.
 ## Yapılacak
-- Kabile pilotu: koordinatör kapsamı (kabile listesi, kart sayısı) yazarsa umit-kabile dalından sürer. Sonra kalan ülke listesi (devir notunda).
+- ATLANDI: Goltz, Bismarck, İsveç 1788. OKUNMADI: Hollanda 4, Danimarka 1 aday. Kabile kapsamı Emre'den bekleniyor.
 ## Emre'den beklenen
-- Yok. Leş 1444/Domažlice MAC/TDV'de.
+- Kabile kapsamı (D-KABILE-KAPSAM-1216). KASA: tartisma-meselesi tür kaydı.
 ## Ölçülemeyen
-- Bu rapor yazıldığında origin'e ulaşılamadı (github.com çözülemedi): rapor itilemedi, yerelde. Yedek ölçümü (devir.py olc) ağ gelince yapılacak. Bağlam doluluğu ölçülemedi.
+- Bağlam doluluğu. 1216k kartlarında Karpat kısmen okundu; Ünver tez sayfaları '~'.
