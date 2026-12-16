@@ -14667,7 +14667,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "TDV İslâm Ansiklopedisi, Mustafa Kafalı, \"Cengiz Han\" md., 1993, https://islamansiklopedisi.org.tr/cengiz-han («Büyük han ilân edilen Camoha-Seçen ile Ong Han ve oğlu Senggün 1203’te Timuçin’e suikast tertiplediler. Fakat bunu önceden haber alan Timuçin âni bir baskınla Ong Han’ın yurdunu ve Kerayit ülkesini yağmaladı. Ong Han ile oğlu kaçtılar.»)",
   "gun": "1203 (ay-gün yok)",
   "kesinlik": "yil",
-  "ic_not": "Kerâyit hanlığının sonu için ayrıca yıl veren kaynak bulunamadı (TDV md. yok): künye t=1203 bu olaya dayanır."
+  "ic_not": "Kerâyit hanlığının sonu için ayrıca yıl veren kaynak bulunamadı (TDV md. yok): künye t=1203 bu olaya dayanır. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi, Mustafa Kafalı, Cengiz Han md. (1993) + Çetin Kaya, Temüçin Ne Zaman Çinggis Kagan/Han Ünvanını Aldı?, Journal of Universal History Studies 7(2), 2024, 312-324 (https://dergipark.org.tr/tr/pub/juhis/article/1440864): 1203te Temüçin Kereyid hanı Ong Hanı yendi."
  },
  { "kimlik":"m-006394", "odak_yer":["Kobdo (Hovd)"], 
   "t": "1204-01-01",
@@ -14687,7 +14687,8 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "d": "Ongut hükümdarı Alakuş Tigin Nayman hükümdarı Tayang Han'ın Merkit Kutuku ile anlaştığını bildirince Timuçin hazırlıklarını tamamlayıp müttefik kuvvetleri yurtlarında bastı ve dağıttı; 1206'da bozkırın bütün hükümdarları onun hâkimiyetinde toplandı.",
   "kaynak": "TDV İslâm Ansiklopedisi, Mustafa Kafalı, \"Cengiz Han\" md., 1993, https://islamansiklopedisi.org.tr/cengiz-han («1204 yılında Ongut Hükümdarı Alakuş Tigin, Timuçin’e haber göndererek Nayman Hükümdarı Tayang Han’ın Merkit Hükümdarı Kutuku ile anlaşma yaptığını ve onlara Katagin ve Salciyut gibi kavimlerin iltihak ettiğini haber verdi. Timuçin süratle hazırlıklarını tamamlayarak müttefik kuvvetleri yurtlarında bastı ve hepsini dağıttı.»)",
   "gun": "1204 (ay-gün yok)",
-  "kesinlik": "yil"
+  "kesinlik": "yil",
+  "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi, Mustafa Kafalı, Cengiz Han md. (1993) + Anıl Yasin Oğuz (çev.), Naymanlar Türk mü Yoksa Moğol mu?, ETÜSBED 12, Nisan 2021 (https://dergipark.org.tr/tr/download/article-file/1553782): 1204 Nayman-Moğol savaşı."
  },
  { "kimlik":"m-006489", "odak_yer":["Balasagun"], 
   "t": "1208-01-01",
@@ -15138,7 +15139,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Jiu Tang shu juan 5 «Gaozong ji xia» (Wikisource 舊唐書/卷5) (咸亨元年): «夏四月，吐蕃寇陷白州等一十八州，又與於闐合眾襲龜茲撥換城，陷之。罷安西四鎮。» · Jiu Tang shu (Liu Xu vd., 945) juan 198 «Xirong» (Wikisource 舊唐書/卷198): «其後吐蕃大入，焉耆已西四鎮城堡，並為賊所陷。»",
   "gun": "咸亨元年夏四月 (ayın günü kaynakta yok)",
   "kesinlik": "ay",
-  "ic_not": "ÇELİŞKİ: Xin Tang shu 221 shang «儀鳳時 (676-679), 吐蕃攻焉耆以西，四鎮皆沒» der; Jiu Tang 5 ise 675-676'da Kuça kralı Bai Suji'nin (庚午) ve Hotan'ın (上元二年) Tang'a bağlı elçi gönderdiğini yazar. Tibet'in Dört Garnizon'u 670'te mi 676-679'da mı aldığı iki Çin kaynağı arasında çelişkilidir; Jiu Tang 5 (gün-ay verdiği) esas alındı. Hotan'ın Tibet'le «合眾» ifadesi Jiu Tang 5'te geçer, 675'te Tang yanında Tibet'le savaşan olarak anılır — kaynaklar çelişkili, `ic_not`ta beyan.",
+  "ic_not": "ÇELİŞKİ: Xin Tang shu 221 shang «儀鳳時 (676-679), 吐蕃攻焉耆以西，四鎮皆沒» der; Jiu Tang 5 ise 675-676'da Kuça kralı Bai Suji'nin (庚午) ve Hotan'ın (上元二年) Tang'a bağlı elçi gönderdiğini yazar. Tibet'in Dört Garnizon'u 670'te mi 676-679'da mı aldığı iki Çin kaynağı arasında çelişkilidir; Jiu Tang 5 (gün-ay verdiği) esas alındı. Hotan'ın Tibet'le «合眾» ifadesi Jiu Tang 5'te geçer, 675'te Tang yanında Tibet'le savaşan olarak anılır — kaynaklar çelişkili, `ic_not`ta beyan. ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): Jiu Tang shu juan 5 + Xin Tang shu (Ouyang Xiu vd., 1060) juan 3, zh.wikisource.org/wiki/新唐書/卷003 (咸亨元年 四月癸卯: 吐蕃陷龜茲撥換城，廢安西四鎮; 癸卯 = 670-04-25 Jülyen; metin zh.wikisource transkripsiyonundan okundu).",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 咸亨元年夏四月 ayı başı → Jülyen 0670-04-25; astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, gün-sayacı gz() ile), ±1-2 gün; Jülyen kalır (1582 öncesi)."
  },
  { "kimlik":"m-002374", "odak_yer":["Hotan","Kuça"], 
@@ -15249,7 +15250,8 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Jiu Tang shu juan 5 «Gaozong ji xia» (Wikisource 舊唐書/卷5) (上元二年): «丙寅，以於闐為毗沙都督府，以尉遲伏闍雄為毗沙都督，分其境內為十州，以伏闍雄有擊吐蕃功故也。»",
   "gun": "上元二年春正月丙寅",
   "kesinlik": "gun",
-  "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 上元二年正月丙寅 → Jülyen 0675-02-21 (1. ay başı 0675-01-31 乙巳 + 丙寅 = 21. gün); astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, gün-sayacı gz() ile), ±1-2 gün; Jülyen kalır (1582 öncesi)."
+  "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 上元二年正月丙寅 → Jülyen 0675-02-21 (1. ay başı 0675-01-31 乙巳 + 丙寅 = 21. gün); astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, gün-sayacı gz() ile), ±1-2 gün; Jülyen kalır (1582 öncesi).",
+  "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): Jiu Tang shu juan 5 + Sima Guang, Zizhi tongjian juan 202, zh.wikisource.org/wiki/資治通鑑/卷202 (上元二年 正月丙寅: 以于闐國為毘沙都督府，尉遲伏闍雄為都督; 丙寅 = 675-02-21 Jülyen; metin zh.wikisource transkripsiyonundan okundu)."
  },
  { "kimlik":"m-002356", "odak_yer":["Hotan"], 
   "onem": 2,
@@ -15426,7 +15428,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Jiu Tang shu juan 5 «Gaozong ji xia» (Wikisource 舊唐書/卷5) (咸亨四年): «十二月丙午，弓月、疏勒二國王入朝請降。»",
   "gun": "咸亨四年十二月丙午",
   "kesinlik": "gun",
-  "ic_not": "«入朝請降» ifadesi: krallar saraya gelip tâbiiyet/teslimiyet istedi; Tibet hâkimiyeti (670) altındayken Tang'a döndüklerine mi, Tang'a ilk biat mı olduğu metinden kesin okunmaz. Kâşgar'ın 670-692 Tibet hâkimiyeti yamada bu çelişkiyle beyanlı.",
+  "ic_not": "«入朝請降» ifadesi: krallar saraya gelip tâbiiyet/teslimiyet istedi; Tibet hâkimiyeti (670) altındayken Tang'a döndüklerine mi, Tang'a ilk biat mı olduğu metinden kesin okunmaz. Kâşgar'ın 670-692 Tibet hâkimiyeti yamada bu çelişkiyle beyanlı. ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): Jiu Tang shu juan 5 + Sima Guang, Zizhi tongjian juan 202, zh.wikisource.org/wiki/資治通鑑/卷202 (咸亨四年 十二月丙午: 弓月、疏勒二王來降/入朝; 丙午 = 674-02-06 Jülyen; metin zh.wikisource transkripsiyonundan okundu).",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 咸亨四年十二月丙午 → Jülyen 0674-02-06 (12. ay başı 0674-01-13); astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, gün-sayacı gz() ile), ±1-2 gün; Jülyen kalır (1582 öncesi)."
  },
  { "kimlik":"m-002477", "odak_yer":["Kûfe"], 
@@ -16390,7 +16392,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "TDV İslâm Ansiklopedisi, «Cengiz Han» md. (Mustafa Kafalı, 1993), https://islamansiklopedisi.org.tr/cengiz-han: «1204 yılında Ongut Hükümdarı Alakuş Tigin, Timuçin’e haber göndererek Nayman Hükümdarı Tayang Han’ın Merkit Hükümdarı Kutuku ile anlaşma yaptığını … haber verdi. Timuçin süratle hazırlıklarını tamamlayarak müttefik kuvvetleri yurtlarında bastı ve hepsini dağıttı.»",
   "gun": "1204",
   "kesinlik": "yil",
-  "ic_not": "taraflar: 1206 öncesi Timuçin’in Moğol birliği için atlasta ayrı kimlik yok; ardıl «mogol-imparatorlugu» kimliği kullanıldı (1206 künye başlangıcıdır, madde ondan önce)."
+  "ic_not": "taraflar: 1206 öncesi Timuçin’in Moğol birliği için atlasta ayrı kimlik yok; ardıl «mogol-imparatorlugu» kimliği kullanıldı (1206 künye başlangıcıdır, madde ondan önce). ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi, Mustafa Kafalı, Cengiz Han md. (1993) + Anıl Yasin Oğuz (çev.), Naymanlar Türk mü Yoksa Moğol mu?, ETÜSBED 12, Nisan 2021 (https://dergipark.org.tr/tr/download/article-file/1553782): 1204 Nayman-Moğol savaşı."
  },
  { "kimlik":"m-006501", "odak_yer":["Karakurum"], 
   "t": "1209-01-01",
@@ -16498,7 +16500,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "TDV İslâm Ansiklopedisi, «Cengiz Han» md. (Mustafa Kafalı, 1993), https://islamansiklopedisi.org.tr/cengiz-han: «Timuçin süratle hazırlıklarını tamamlayarak müttefik kuvvetleri yurtlarında bastı ve hepsini dağıttı.»",
   "gun": "1204",
   "kesinlik": "yil",
-  "ic_not": "taraflar: 1206 öncesi Timuçin’in Moğol birliği için atlasta ayrı kimlik yok; ardıl «mogol-imparatorlugu» kimliği kullanıldı (1206 künye başlangıcıdır, madde ondan önce). TDV 1206 maddesinde Tayang Han’ı hâlâ anar (aynı md.: «1206 yılında, Nayman Tayang Han, Ong Han ve Kutuku-Beki başta olmak üzere bütün bozkır hükümdarlarını hâkimiyeti altında toplamıştı») — Tayang’ın 1204’te mi 1206’ya kadar mı ayakta kaldığı TDV’de iç çelişkidir; künye t=1204 (savaş yılı) seçildi."
+  "ic_not": "taraflar: 1206 öncesi Timuçin’in Moğol birliği için atlasta ayrı kimlik yok; ardıl «mogol-imparatorlugu» kimliği kullanıldı (1206 künye başlangıcıdır, madde ondan önce). TDV 1206 maddesinde Tayang Han’ı hâlâ anar (aynı md.: «1206 yılında, Nayman Tayang Han, Ong Han ve Kutuku-Beki başta olmak üzere bütün bozkır hükümdarlarını hâkimiyeti altında toplamıştı») — Tayang’ın 1204’te mi 1206’ya kadar mı ayakta kaldığı TDV’de iç çelişkidir; künye t=1204 (savaş yılı) seçildi. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi 'Cengiz Han' md. (Kafalı) + Ruth W. Dunnell, The Cambridge History of the Mongol Empire (CUP 2023) bölüm 1, önizleme PDF s.54: 'By the end of 1204, the Naiman-led resistance had been shattered'; Tayang Han adı ve gün bu pasajda yok."
  },
  { "kimlik":"m-006490", "odak_yer":["Karakurum"], 
   "t": "1208-01-01",
@@ -16520,7 +16522,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "TDV İslâm Ansiklopedisi, «Cengiz Han» md. (Mustafa Kafalı, 1993), https://islamansiklopedisi.org.tr/cengiz-han: «Nayman Güçlüg ise daha batıdaki Karahıtay Hükümdarı Gür Han’a sığındı. Fakat Güçlüg burada da rahat durmayarak Gür Han’ı öldürdü ve ülkesine hâkim oldu.»",
   "gun": "1208 kışı",
   "kesinlik": "yil",
-  "ic_not": "Naiman künyesi (t=1204) bitmiştir; Güçlüg’ün 1211 sonrası Karahıtay’daki rejimi ayrı polity (kuclug-karahitay, bozkir2 önerisi). taraflar: 1206 öncesi Timuçin’in Moğol birliği için atlasta ayrı kimlik yok; ardıl «mogol-imparatorlugu» kimliği kullanıldı (1206 künye başlangıcıdır, madde ondan önce)."
+  "ic_not": "Naiman künyesi (t=1204) bitmiştir; Güçlüg’ün 1211 sonrası Karahıtay’daki rejimi ayrı polity (kuclug-karahitay, bozkir2 önerisi). taraflar: 1206 öncesi Timuçin’in Moğol birliği için atlasta ayrı kimlik yok; ardıl «mogol-imparatorlugu» kimliği kullanıldı (1206 künye başlangıcıdır, madde ondan önce). ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi 'Cengiz Han' md. (Kafalı) + Ruth W. Dunnell, The Cambridge History of the Mongol Empire (CUP 2023) bölüm 1, önizleme PDF s.55: Güchülük 1204'te Altay'ın batısına kaçtı; 1206-1209 Mongol harekâtları kalıntıları 1208'e kadar Orta Asya'ya sürdü, Güchülük Karahıtay sarayına girdi; yıl 1208 tam olarak bu sürgün sonu için uyuşuyor."
  },
  { "kimlik":"m-006542", "odak_yer":["Balasagun"], 
   "t": "1211-01-01",
@@ -16625,7 +16627,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "TDV İslâm Ansiklopedisi, «Cengiz Han» md. (Mustafa Kafalı, 1993), https://islamansiklopedisi.org.tr/cengiz-han: «1204 yılında Ongut Hükümdarı Alakuş Tigin, Timuçin’e haber göndererek Nayman Hükümdarı Tayang Han’ın Merkit Hükümdarı Kutuku ile anlaşma yaptığını … haber verdi.» | TDV İslâm Ansiklopedisi, «Tatarlar» md. (Faruk Sümer, 2011), https://islamansiklopedisi.org.tr/tatarlar: «Bunların arasındaki Öngütler’in başında Cengiz Han zamanında Alakuş Tegin vardı.»",
   "gun": "1204",
   "kesinlik": "yil",
-  "ic_not": "taraflar: 1206 öncesi Timuçin’in Moğol birliği için atlasta ayrı kimlik yok; ardıl «mogol-imparatorlugu» kimliği kullanıldı (1206 künye başlangıcıdır, madde ondan önce)."
+  "ic_not": "taraflar: 1206 öncesi Timuçin’in Moğol birliği için atlasta ayrı kimlik yok; ardıl «mogol-imparatorlugu» kimliği kullanıldı (1206 künye başlangıcıdır, madde ondan önce). ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi 'Cengiz Han' md. (Kafalı) + Ruth W. Dunnell, The Cambridge History of the Mongol Empire (CUP 2023) bölüm 1, önizleme PDF s.54: Tayang Han'ın ittifak çağrısını Önggüt reisi Alaqush Digit Quri Temüjin'e bildirdi; Nayman direnişi 1204 sonunda kırıldı."
  },
  { "kimlik":"m-002757", "odak_yer":["Kûfe"], 
   "t": "0775-01-01",
