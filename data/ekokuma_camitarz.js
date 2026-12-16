@@ -13,6 +13,7 @@
 window.EKOKUMA_CAMITARZ = [
   {
     id: "camitarz-bes-donem",
+    ic_not: "kısmî teyit (çift teyit DEĞİL): kart sentez; yalnız iki dayanak ayağı ikinci kaynakla okundu — Bursa Ulucami (Yıldırım-Kara, 21. Yüzyılda Eğitim ve Toplum 4/12, 2015: 1396-1399 inşa, 20 kubbe) ve Nusretiye (Arslan, Arış Dergisi; Oral Patacı, Akademik Bakış 59, 2017: 1823-1826, barok-ampir). Üç Şerefeli, Selimiye, Nuruosmaniye 1749, Fatih Camii 1767-71, Sâdâbâd, Lâle Devri bağı akademik kaynakla okunmadı.",
     tur: "mimari",
     baslik: "Osmanlı Cami Mimarisinde Beş Üslup Dönemi",
     kisa: "Erken Osmanlı'dan 19. yüzyıl ampir-eklektik üsluba, yaklaşık beş asırlık bir mimari yolculuk.",
@@ -32,6 +33,7 @@ window.EKOKUMA_CAMITARZ = [
   },
   {
     id: "camitarz-bursa-ulucami",
+    ic_not: "kısmî teyit (çift teyit DEĞİL): TDV Ulucami + Yıldırım-Kara, Bursa Ulu Camii Mihrap Yazıları, 21. Yüzyılda Eğitim ve Toplum 4/12 (2015), s.30 — 1396 başlangıç (Niğbolu ganimeti), 1399 bitiş, mimar İvaz Paşa ya da Ali Neccar belirsiz, uyuşur. FARK: mihrap tezyinatının 1862 Tevfik Paşa onarımı olduğu teyit edilmedi; Yıldırım-Kara Ressam Tevfik Paşa'yı Abdülmecid devrine (E. Yücel) ve rivayetle 19. yy sonuna bağlar, bugünkü mihrabı 1904 Mehmed'e verir; 55x69 m ve minber kitabe 802 ikinci kaynakta okunmadı.",
     tur: "mimari",
     baslik: "Bursa Ulu Camii — Erken Osmanlı'nın Çok Kubbeli Başyapıtı",
     kisa: "1399-1400'de tamamlanan yirmi kubbeli Ulu Cami, merkezî tek kubbeye henüz ulaşmamış erken Osmanlı mimarisinin anıtsal örneğidir.",
@@ -46,6 +48,7 @@ window.EKOKUMA_CAMITARZ = [
   },
   {
     id: "camitarz-nusretiye-camii",
+    ic_not: "çift teyit: TDV Nusretiye Camii (kartın kaynağı) + D. Arslan, Tarihsel Konumu ve Mimarisiyle Nusretiye Camii, Arış Dergisi (Mehmed Raif, Mir'at-ı İstanbul 1238 Ca 12 yangın) + Ö. Oral Patacı, Ampir Üslubunda Bir Sultan Camii: Nusretiye, Akademik Bakış 59 (2017) — yangın 24 Şubat 1823, inşa Haziran 1823, açılış 8 Nisan 1826, barok-ampir, Tophane Camii adı uyuşur; FARK: mimar Krikor Balyan; Arslan Abdülhalim Bey/Rasim Ağa görüşünü de anar; Arslan nusret adını Allah'ın yardımı diye de okur; Arslan TDV'yi de kullanır.",
     tur: "mimari",
     baslik: "Nusretiye Camii — 19. Yüzyıl Ampir-Barok Karışımı Üslup",
     kisa: "Tophane'de 1823-1826 arasında inşa edilen Nusretiye Camii, Avrupa'nın barok ve empire (ampir) üsluplarını harmanlayan bir 19. yüzyıl Osmanlı cami örneğidir.",
