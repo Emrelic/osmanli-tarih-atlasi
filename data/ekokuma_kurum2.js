@@ -57,7 +57,8 @@ window.EKOKUMA_KURUM2 = [
   // İran). Berrî'nin açılış maddesi olaylar_ek5.js:304 t:"1795-09-01"; kart
   // metni de ayrılışı 1210/1795 diye anlatıyor ⇒ bağ o maddeye taşındı.
   olay:["1775-04-29|Mühendishâne","1795-09-01|Mühendishâne-i Berrî-i Hümâyun"],
-  kaynak:"TDV: muhendishane-i-bahri-i-humayun" },
+  kaynak:"TDV: muhendishane-i-bahri-i-humayun",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Beydilli (İstanbul Tarihi PDF): Mühendishane adı 1781 sonrası, açılış 29 Nisan 1775 Tott nezareti Kermovan idaresi (cevaba göre). FARK: Beydilli kartın kaynağıyla aynı yazar olabilir, bağımsız sayılmaz; 1210 bölünmesi okunmadı." },
 
 // ── H-0016 · Osmanlı vergi sistemi ──────────────────────────────────────────
 { id:"teknik-osmanli-vergi-sistemi", baslik:"Osmanlı vergi sistemi — şer'î ve örfî vergiler", tur:"teknik-bilimsel",
@@ -129,7 +130,8 @@ window.EKOKUMA_KURUM2 = [
   // (olaylar_ek5.js:304, 1795-09-01) hiçbir karta bağlı değildi — eklendi.
   olay:["1793-07-14|Mühendishâne-i Berrî-i Hümâyun","1795-09-01|Mühendishâne-i Berrî-i Hümâyun","1883-11-03|Hendese-i Mülkiyye Mektebi"],
   "ic_not": "k1 TDV muhendishane-i-berri/bahri + k2 (İTÜ 2020-lerin makalesi + Sisad 2025). Teyit edilen: Berrî'nin 1795'te (Selim III, Nizâm-ı Cedîd) Hasköy'de kurulması, 1808 kanunnâmesi, 1883 Hendese-i Mülkiyye (arama özeti: Osmanlı Bilimi Araştırmaları makalesi) ve İTÜ/Harp Okulu soyu. ÇELİŞKİ (yıl): kart Bahrî'yi 1775'te (TDV) kurulmuş sayar ve Berrî'yi 'yirmi yıl sonra' diye ona bağlar; İTÜ makalesi Bahrî'yi 1773 (Kasımpaşa; arama özeti 18 Kasım 1773) verir, bir Fransız-arşivli çalışma (arama özeti, okunmadı) 29 Nisan 1775'te Tersâne'de 'Hendese Odası'nı, 1781'de Mühendishâne adını verir. Yani 1773 (Bahrî'nin ilk kuruluşu) ile 1775 (Hendese Odası/TDV) iki ayrı aşama olabilir; kesin hüküm için üçüncü bağımsız kaynak (Belleten 'Heybeliada Bahriye Mektebi' makalesi) okunmadı. Teyit edilmeyen: 1806 Eyüp taşınması, Abdurrahman Efendi, 1801 İngiliz mühtedi, İTÜ'nün 1944 resmî kuruluşu. ÖNERİ: '1775' -> '1773/1775 (kaynaklara göre aşamalar)'; 'yirmi yıl sonra' ifadesi 1795'e göre 20-22 yıl olarak kalır [k2: '1773'den Günümüze İTÜ'de Gemi İnşaatı ve Deniz Teknolojisi Mühendisliği Eğitimi' (İTÜ, DergiPark article-file/1044909): 'III. Mustafa döneminde, 1773 yılında ... Mühendishâne-i Bahrî-i Hümâyûn kurulmuştur' (Çeşme yenilgisi tetikledi); Sisad dergisi 9(2) Temmuz 2025 (DergiPark article-file/4825369): 'Mühendishâne-i Berrî-i Hümâyun 1795 yılında kurulan ... Hasköy', 12 Ocak 1808 Kanunnâme - okundu]",
-  kaynak:"TDV: muhendishane-i-berri-i-humayun · muhendishane-i-bahri-i-humayun" },
+  kaynak:"TDV: muhendishane-i-berri-i-humayun · muhendishane-i-bahri-i-humayun",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Beydilli (İstanbul Tarihi PDF s.5, s.19): 1808 başlarında eski binaya dönüş; Kara Mühendishanesi başhocası Abdurrahman Efendi (cevaba göre). FARK: Beydilli kartın TDV kaynağıyla aynı yazar, bağımsızlık zayıf; Acar-Bir-Kaçar (Tamânî) farkı sürer." },
 
 // ── H-0014 (DALGA-0068) · Nizâm-ı Cedîd ─────────────────────────────────────
 { id:"teknik-nizam-i-cedid", tur:"teknik-bilimsel",

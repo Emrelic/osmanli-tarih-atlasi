@@ -112,7 +112,8 @@ window.EKOKUMA_KURUM = [
     +"Klasik tahrir sistemi 16. yüzyıl sonundan itibaren giderek terk edildi. Savaşlar, isyanlar ve merkezi hazineye artan bağımlılık tımar düzenini zayıflatınca, 17. yüzyılda olağanüstü vergi (avârız) sayımları geleneksel tahrirlerin yerini almaya başladı.",
   kesinlik:"kesin",
   olay:["1431-01-01|en eski tahrir defteri"],
-  kaynak:"TDV: tahrir" },
+  kaynak:"TDV: tahrir",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): DergiPark 3173349 (s.3): tahrirler 10-30 yıl aralıkla 17. yy başına dek, sebep fetih ve cülûs (cevaba göre, doğrulanmadı). FARK: «otuz yılda bir» sabit kural değil." },
 
 // ── H-0055 · Osmanlı eğitim sistemi ─────────────────────────────────────────
 { id:"teknik-osmanli-egitim-sistemi", baslik:"Osmanlı eğitim sistemi — medrese ve basamakları", tur:"teknik-bilimsel",

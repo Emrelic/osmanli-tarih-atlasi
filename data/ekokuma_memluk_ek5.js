@@ -58,7 +58,7 @@ window.EKOKUMA_MEMLUK_EK5 = [
   kesinlik:"kaynakli",
   olay:[],
   kaynak:"AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://islamansiklopedisi.org.tr/selahaddin-i-eyyubi — «27 Receb 583 (2 Ekim 1187) Cuma günü Kudüs’ü fethetti.» · «27 Safer 589’da (4 Mart 1193) Dımaşk’ta vefat etti.» · «Eman verdiği kişileri kesinlikle cezalandırmamış.» (Ramazan Şeşen, «Selâhaddîn-i Eyyûbî», c. 36, 2009, s. 337-340).",
-  ic_not:"Kudüs'te halka davranış (fidye, katliam yok iddiası) TDV'nin bu maddesinde ayrıntılı okunmadı; Haçlı kaynakları okunmadı. Hıttîn ve Kudüs günleri iki ayrı TDV maddesinde (Hittin Savaşı / Selâhaddîn) aynı çıktı." },
+  ic_not:"Kudüs'te halka davranış (fidye, katliam yok iddiası) TDV'nin bu maddesinde ayrıntılı okunmadı; Haçlı kaynakları okunmadı. Hıttîn ve Kudüs günleri iki ayrı TDV maddesinde (Hittin Savaşı / Selâhaddîn) aynı çıktı. | K6 kısmî teyit (çift teyit DEĞİL): Britannica «Saladin»: doğum 1137/38 Tikrit, ölüm 4 Mart 1193 Dımaşk, sultan 1169-1193 (cevaba göre; ansiklopedi). FARK: kartın öteki iddiaları karşılaştırılmadı." },
 
 { id:"memluk-ek5-seceruddur-ilk-sultan-mi", tur:"tartisma", devlet:"memluk",
   teyit:"teyitli", yayin_adayi:true, ic_not_teyit:"teyit: EMRELIC TDV memlukler ve seceruddur tam metin, kartin tum cumleleri tek tek karsilastirildi, uyusur 16.12. Onceki ajan notu (gecerli kisitlar): WebFetch özeti; tahta çıkış günü ÇELİŞKİ-1113 (açık) konusudur, kartta hakem kararı verilmedi.",

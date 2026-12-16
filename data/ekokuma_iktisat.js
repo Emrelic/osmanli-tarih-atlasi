@@ -89,7 +89,7 @@ window.EKOKUMA_IKTISAT = [
   kesinlik:"tartismali",
   olay:["1425-01-01|Şeyhülislamlık makamının","1634-01-08|şeyhülislâm idamı"],
   kaynak:"TDV: avrupa §III Tarih (Kemal Beydilli) · TDV: avrupa §II Din (Kürşat Demirci) · TDV: ilmiye (Mehmet İpşirli)",
-  ic_not:"kesinlik 'tartismali': kilise-ilmiye karşılaştırmasını TDV tek bir maddede yapmaz; kart üç TDV bölümünü yan yana koyar. Âlî ve Selânikî'nin şikâyeti TDV ilmiye'de 'XVI. yüzyıl sonları' bağlamında anılır. 1634 Ahîzâde idamı bağı, 'idam çok nâdir' hükmünün istisnasını göstermek için. Kronolojide 1075-77 aforoz ve 1773 Cizvit maddesi yok.",
+  ic_not:"kesinlik 'tartismali': kilise-ilmiye karşılaştırmasını TDV tek bir maddede yapmaz; kart üç TDV bölümünü yan yana koyar. Âlî ve Selânikî'nin şikâyeti TDV ilmiye'de 'XVI. yüzyıl sonları' bağlamında anılır. 1634 Ahîzâde idamı bağı, 'idam çok nâdir' hükmünün istisnasını göstermek için. Kronolojide 1075-77 aforoz ve 1773 Cizvit maddesi yok. | K6 kısmî teyit (çift teyit DEĞİL): Enciclopedia dei Papi «Gregorio VII»: 1076 aforoz, 25 Ocak 1077 Canossa (cevaba göre; yalnız Avrupa ayağı). FARK: papalık maliyesi ve ilmiye karşılaştırması okunmadı.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 { id:"iktisat-sanayi-devrimi-yatirim-cozulmesi",
@@ -101,7 +101,7 @@ window.EKOKUMA_IKTISAT = [
   olay:["1775-06-01|Esham","1838-08-16|Balta Limanı"],
   kaynak:"TDV: osmanlilar §E İktisadî ve Ticarî Yapı (Mehmet Genç) · TDV: avrupa §III Tarih (Kemal Beydilli)",
   zincir:["feshane-osmanli-sanayilesme-girisimi"],
-  ic_not:"Balta Limanı'nın tekelleri kaldırdığı bilgisi ekokuma_ekonomi'deki TDV baltalimani-muahedesi okumasına dayanır (o kart: 'tekel kaldırma'). Sanayi devriminin icatları ekokuma_dunya'da; burada tekrarlanmadı. Kronolojide yed-i vâhid (1826) maddesi yok.",
+  ic_not:"Balta Limanı'nın tekelleri kaldırdığı bilgisi ekokuma_ekonomi'deki TDV baltalimani-muahedesi okumasına dayanır (o kart: 'tekel kaldırma'). Sanayi devriminin icatları ekokuma_dunya'da; burada tekrarlanmadı. Kronolojide yed-i vâhid (1826) maddesi yok. | K6 çift teyit (esham 1775): SUTAD 2019 (47) s.313-334 (DergiPark 1494480): «1775'ten itibaren esham iç borçlanma aracı» (Genç 2003 ve Aydın 1998'e atıfla) + DergiPark 4354425 (2025, sayı 9): esham 1775'te İstanbul Tütün Gümrüğü faizlerinin satışıyla başladı. FARK: Arslantaş 1774 ayrıksı; sanayi devrimi bağı okunmadı.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 { id:"iktisat-aydinlanma-osmanliya-etkisi",

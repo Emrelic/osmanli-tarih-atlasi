@@ -161,7 +161,8 @@ window.EKOKUMA_MAKAM = [
     +"İnebahtı (1571) yenilgisinden sonra Kılıç Ali Paşa, Çeşme (1770) sonrası Cezayirli Gazi Hasan Paşa donanmayı yeniden kurdu; Navarin (1827) sonrasında Dârendeli İzzet Mehmed Paşa bu işe ağırlık verdi. Kapudan paşalık 17 Mart 1867'de Bahriye Nezâreti'nin kurulmasıyla kaldırıldı.",
   kesinlik:"kesin",
   olay:["1534-04-06|Barbaros"],
-  kaynak:"TDV: kapudan-pasa (İdris Bostan; “kaptan-ı derya” slug'ı yalnız yönlendirme) · beylerbeyi · vezir" },
+  kaynak:"TDV: kapudan-pasa (İdris Bostan; “kaptan-ı derya” slug'ı yalnız yönlendirme) · beylerbeyi · vezir",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Düzcü (DergiPark 73985, okundu): Bahriye Nezareti 12 Mart 1867. FARK: kart/TDV 17 Mart; Pamir 11 Mart takrir, 8 Nisan; vezirlik tarihleri okunmadı." },
 
 // ── 8 · Reîsülküttâb → Hariciye ─────────────────────────────────────────────
 { id:"makam-reisulkuttab-hariciye-nezareti", baslik:"Reîsülküttâb — Divan kâtiplerinin başı nasıl dışişleri bakanı oldu?", tur:"teknik-bilimsel",
@@ -212,7 +213,8 @@ window.EKOKUMA_MAKAM = [
     +"Meclis kuruluşundan 4 Kasım 1922'de son sadrazam Ahmed Tevfik Paşa'nın istifasına kadar işledi.",
   kesinlik:"kesin",
   olay:["1877-03-19|Meb'ûsan","1868-03-05|Şûrâ-yı Devlet","1838-03-24|Meclis-i Vâlâ"],
-  kaynak:"TDV: meclis-i-vukela · sadrazam" },
+  kaynak:"TDV: meclis-i-vukela · sadrazam",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): 1876 Kânûn-ı Esâsî metni, AYM (URL okundu): md.35 vekillerin değiştirilmesi/Meclisin feshi «münhasırran yedi iktidarı hazreti padişahidedir». FARK: kartın «Meb'ûsan hükûmeti düşürebilirdi» ifadesi metne uymaz; Çınar-Yıldız (hükûmet Padişah'a karşı sorumlu) metinle uyumlu. 1909/1912 değişiklikleri okunmadı." },
 
 // ── 11 · Dönüşüm tablosu ────────────────────────────────────────────────────
 { id:"makam-klasik-makamlarin-nezarete-donusumu", baslik:"Klasik makamların akıbeti — kim hangi nezârete dönüştü?", tur:"teknik-bilimsel",
@@ -239,6 +241,7 @@ window.EKOKUMA_MAKAM = [
   kesinlik:"kesin",
   olay:["1838-02-28|Defterdarlığın","1836-06-01|Hariciye Nezareti","1826-06-15|Vak'a-i Hayriyye"],
   "ic_not": "Kısmî teyit: Hariciye ve Dahiliye Nezaretleri II. Mahmud'un fermanıyla 1836'da kuruldu (Ezici-Türker; TDV 11 Mart 1836 ile uyumlu); Maliye Nezareti 1838'de kuruldu, kısa sürede iki defterdarlığa bölündü, 1840'ta yeniden kuruldu (bu, kart satırındaki 'kalıcı birleşme 1841' ile 1 yıl fark: bkz. teknik-divandan-nezaretlere-maliye-nezareti çelişkisi); Harbiye Nezareti kuruluşu 1879 (kart 1879 denemesi ile uyumlu). OKUNMADI/teyitsiz: Bahriye Nezareti 17 Mart 1867, vilâyet 1864, Seraskerlik/Harbiye 22 Temmuz 1908, sadrazamlığın 4 Kasım 1922'de sonu, Şer'iyye 1924, nişancılık 1836 notu: bu satırların bağımsız akademik kaynağı bu turda okunmadı. [k2: Erhan Ezici - Tansu Türker (PDF başlığına göre), 'Foreign Ministry and Its Peculiar Position in General Administration of Ottoman Empire in the Era of Reforms (1836-1871)', Ankara Hacı Bayram Veli Üniv. İİBF Dergisi 25/1 (2023), s.95-120 (DergiPark article-file/2830389)]",
-  kaynak:"TDV: nisanci · reisulkuttab · hariciye-nezareti · defterdar · kapudan-pasa · serasker · beylerbeyi · eyalet · kazasker · kadi · seyhulislam · sadrazam · meclis-i-vukela" },
+  kaynak:"TDV: nisanci · reisulkuttab · hariciye-nezareti · defterdar · kapudan-pasa · serasker · beylerbeyi · eyalet · kazasker · kadi · seyhulislam · sadrazam · meclis-i-vukela",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): L. Düzcü, Akademik Bakış, DergiPark 73985 (PDF s.2, okundu): Sadaret takriri üzerine 12 Mart 1867'de Bahriye Nezareti kuruldu. FARK: kart/TDV 17 Mart; Pamir 11 Mart takrir ve 8 Nisan; farklı aşamalar olabilir, BOA irade okunmadı." },
 
 ];
