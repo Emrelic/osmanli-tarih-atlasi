@@ -27,7 +27,7 @@ window.EKOKUMA_DEVCIN01 = [
   kesinlik:"kesin",
   teyit:"teyitli",
   kaynak:"Peter C. Perdue, \"The First Opium War\", MIT Visualizing Cultures, 2. bölüm: https://visualizingcultures.mit.edu/opium_wars_01/ow1_essay02.html",
-  ic_not:"Tam bölüm okundu. Hendek ölçüsü kaynakta 150x75x7 fit. İmhanın yeri kaynakta 'Chuanbi by the bay at Canton' diye geçiyor, atlas maddesi Humen diyor; kartta yer adı verilmedi." },
+  ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: imha 3-25 Haziran 1839, 23 gün): Perdue + Chang Hsin-pao 1964. Kapsam sınırı: 3 Haziran başlangıç günü Chang'da açık yazmıyor (25 Haziran bitiş ve 23 gün ile tutarlı); 500 işçi sayısı kontrol edilmedi. Tam bölüm okundu. Hendek ölçüsü kaynakta 150x75x7 fit. İmhanın yeri kaynakta 'Chuanbi by the bay at Canton' diye geçiyor, atlas maddesi Humen diyor; kartta yer adı verilmedi." },
 
 { id:"cin-lin-victoria-mektubu", tur:"magazin",
   baslik:"Kraliçe Victoria'ya hiç ulaşmayan mektup",
