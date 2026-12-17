@@ -1,0 +1,1072 @@
+[
+ {
+  "kok": "u17-benin-nijer",
+  "cift": "BEN-NER",
+  "ref": [
+   3.0,
+   11.6
+  ],
+  "donemler": [
+   [
+    "dahomey-benin",
+    "nijer",
+    "1960-08-03",
+    null
+   ]
+  ],
+  "sinif_not": "Nijer ve Mekrou ırmakları; 27 Ekim 1938 Fransız kararnamesine dayanan sömürge sınırı. UAD 12 Temmuz 2005 kararı Mekrou orta çizgisini ve Nijer adalarının aidiyetini belirledi (ana hat değişmedi).",
+  "kaynak": [
+   {
+    "ad": "US Department of State, International Boundary Study No. 140 (FSU College of Law arşivi)",
+    "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs140.pdf",
+    "yer": "s.2-3",
+    "not": "Sınır Nijer ve Mekrou ırmaklarını izler; 1938 kararnamesi belirler.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "ICJ, Frontier Dispute (Benin/Niger), 12 Temmuz 2005",
+    "url": "https://www.icj-cij.org/en/case/125",
+    "yer": "karar özeti (arama sonucu)",
+    "not": "Mekrou orta çizgisi; Lété Goungou adası Nijer'in. Sayfa açılmadı.",
+    "okuma": "ozet"
+   }
+  ]
+ },
+ {
+  "kok": "u17-benin-togo",
+  "cift": "BEN-TGO",
+  "ref": [
+   1.75,
+   8.4
+  ],
+  "donemler": [
+   [
+    "dahomey-benin",
+    "togo",
+    "1960-08-01",
+    null
+   ]
+  ],
+  "sinif_not": "23 Temmuz 1897 Fransız-Alman sözleşmesi ve onu ayrıntılandıran 28 Eylül 1912 bildirisi.",
+  "kaynak": [
+   {
+    "ad": "US Department of State, International Boundary Study No. 124 (FSU College of Law arşivi)",
+    "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs124.pdf",
+    "yer": "s.2-4",
+    "not": "1912 bildirisi bugünkü hattın temelidir.",
+    "okuma": "ozet"
+   }
+  ]
+ },
+ {
+  "kok": "u17-burkina-gana",
+  "cift": "BFA-GHA",
+  "ref": [
+   -0.84,
+   11.2
+  ],
+  "donemler": [
+   [
+    "yukari-volta-burkina",
+    "gana",
+    "1960-08-05",
+    null
+   ]
+  ],
+  "sinif_not": "14 Haziran 1898 İngiliz-Fransız sözleşmesi; 18 Mart/25 Nisan 1904 nota teatisiyle yeniden tahdit, 1906'da düzeltme ve işaretleme.",
+  "kaynak": [
+   {
+    "ad": "US Department of State, International Boundary Study No. 128 (FSU College of Law arşivi)",
+    "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs128.pdf",
+    "yer": "s.2",
+    "not": "1898 sözleşmesi ve 1904-1906 notaları Gold Coast-Fransız Sudanı sınırını tahdit etti.",
+    "okuma": "ozet"
+   },
+   {
+    "ad": "US Department of State, International Boundary Study No. 138 (FSU College of Law arşivi)",
+    "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs138.pdf",
+    "yer": "s.3",
+    "not": "1898 sözleşmesi sınırı Kara Volta boyunca 11. paralele uzattı.",
+    "okuma": "ozet"
+   }
+  ]
+ },
+ {
+  "kok": "u17-burkina-mali",
+  "cift": "BFA-MLI",
+  "ref": [
+   -3.45,
+   13.0
+  ],
+  "donemler": [
+   [
+    "yukari-volta-burkina",
+    "mali",
+    "1986-12-22",
+    null
+   ]
+  ],
+  "sinif_not": "İhtilaflı doğu kesimi (Koro-Djibo'dan Béli'ye) UAD Dairesi'nin 22 Aralık 1986 kararıyla çizildi; dönem karardan başlatıldı. Batı kesimi karar konusu değildi.",
+  "kaynak": [
+   {
+    "ad": "ICJ, Frontier Dispute (Burkina Faso/Mali), Judgment, 22 Aralık 1986",
+    "url": "https://www.icj-cij.org/node/103114",
+    "yer": "par.50 ve par.179",
+    "not": "Daire ihtilaflı alandaki sınır hattını oybirliğiyle belirledi.",
+    "okuma": "ozet"
+   }
+  ]
+ },
+ {
+  "kok": "u17-kamerun-ekvatorginesi",
+  "cift": "CMR-GNQ",
+  "ref": [
+   10.7,
+   2.35
+  ],
+  "donemler": [
+   [
+    "kamerun",
+    "ekvator-ginesi",
+    "1968-10-12",
+    null
+   ]
+  ],
+  "sinif_not": "24 Aralık 1885 Fransız-Alman protokolü: Campo (Ntem) ırmağı 10. boylama kadar, sonra paralel (1900-1903 komisyonu 2°10'20\" K). İspanya ile Almanya/Kamerun arasında ayrı bir sözleşme okunmadı.",
+  "kaynak": [
+   {
+    "ad": "US Department of State, International Boundary Study No. 115 (FSU College of Law arşivi)",
+    "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs115.pdf",
+    "yer": "s.3 ve dipnot 1",
+    "not": "1885 protokolü Campo boyunca 10. boylama, sonra paralel sınır koydu.",
+    "okuma": "ozet"
+   },
+   {
+    "ad": "Store norske leksikon, Ekvatorial-Guineas historie",
+    "url": "https://snl.no/Ekvatorial-Guineas_historie",
+    "yer": "bağımsızlık",
+    "not": "Bağımsızlık 12 Ekim 1968.",
+    "okuma": "ozet"
+   }
+  ]
+ },
+ {
+  "kok": "u17-gabon-ekvatorginesi",
+  "cift": "GAB-GNQ",
+  "ref": [
+   10.7,
+   0.85
+  ],
+  "donemler": [
+   [
+    "gabon",
+    "ekvator-ginesi",
+    "1968-10-12",
+    null
+   ]
+  ],
+  "sinif_not": "27 Haziran 1900 Fransız-İspanyol sözleşmesi (doğuda 11°20' D boylamı). UAD 19 Mayıs 2025 kararı kara sınırında hukukî dayanağın 1900 sözleşmesi olduğunu saptadı.",
+  "kaynak": [
+   {
+    "ad": "US Department of State, International Boundary Study No. 115 (FSU College of Law arşivi)",
+    "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs115.pdf",
+    "yer": "s.4 dipnot 2",
+    "not": "11°20' D boylamı 1900 sözleşmesiyle kuruldu.",
+    "okuma": "ozet"
+   },
+   {
+    "ad": "ICJ, Gabon/Equatorial Guinea, Judgment, 19 Mayıs 2025",
+    "url": "https://www.icj-cij.org/en/case/179",
+    "yer": "arama sonucu özeti",
+    "not": "Kara sınırı unvanı 1900 sözleşmesidir. Özet PDF'si 403 verdi, okunmadı.",
+    "okuma": "ozet"
+   },
+   {
+    "ad": "Store norske leksikon, Ekvatorial-Guineas historie",
+    "url": "https://snl.no/Ekvatorial-Guineas_historie",
+    "yer": "bağımsızlık",
+    "not": "Bağımsızlık 12 Ekim 1968.",
+    "okuma": "ozet"
+   }
+  ]
+ },
+ {
+  "kok": "u17-kongo-zambiya",
+  "cift": "COD-ZMB",
+  "ref": [
+   27.48,
+   -11.6
+  ],
+  "donemler": [
+   [
+    "kongo-kinsasa",
+    "zambiya",
+    "1964-10-24",
+    null
+   ]
+  ],
+  "sinif_not": "1894 İngiliz-Kongo anlaşması; 1911-14 ve 1927-33 İngiliz-Belçika komisyonları (1933 nota teatisi). İHTİYAT: Mweru-Tanganyika kesimi işaretlenmemiş ve ihtilaflı (Kaputa); 19 Eylül 1989 antlaşmasının metni yayımlanmadı, onayı belirsiz.",
+  "kaynak": [
+   {
+    "ad": "John W. Donaldson, Marking Territory: Demarcation of the DRC-Zambia Boundary, doktora tezi, Durham, 2010",
+    "url": "https://etheses.durham.ac.uk/id/eprint/328/1/Donaldson_-_Marking_Territory_2010.pdf",
+    "yer": "6. bölüm, s.189-191",
+    "not": "Mweru-Tanganyika kesimi hiç işaretlenmedi; 1989 metni yayımlanmadı.",
+    "okuma": "ozet"
+   },
+   {
+    "ad": "US Department of State, International Boundary Study No. 119 (FSU College of Law arşivi)",
+    "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs119.pdf",
+    "yer": "tarihçe",
+    "not": "Zambiya 24 Ekim 1964'te bağımsız oldu.",
+    "okuma": "ozet"
+   }
+  ]
+ },
+ {
+  "kok": "u17-cezayir-fas",
+  "cift": "DZA-MAR",
+  "ref": [
+   -2.2,
+   31.6
+  ],
+  "donemler": [
+   [
+    "cezayir",
+    "fas",
+    "1972-06-15",
+    null
+   ]
+  ],
+  "sinif_not": "Rabat Sözleşmesi, 15 Haziran 1972 (Teniet Sassi'den 8°40' B boylamına); yürürlüğe giriş 14 Mayıs 1989. Dönem imza gününden.",
+  "kaynak": [
+   {
+    "ad": "UNTS cilt 2189, No. 38587, Convention concerning the State frontier line (Morocco-Algeria)",
+    "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%202189/v2189.pdf",
+    "yer": "I-38587, md.1 ve md.8",
+    "not": "Rabat, 15 Haziran 1972; yürürlük 14 Mayıs 1989.",
+    "okuma": "ozet"
+   }
+  ]
+ },
+ {
+  "kok": "u17-cezayir-tunus",
+  "cift": "DZA-TUN",
+  "ref": [
+   7.9,
+   34.6
+  ],
+  "donemler": [
+   [
+    "cezayir",
+    "tunus",
+    "1962-07-05",
+    null
+   ]
+  ],
+  "sinif_not": "Sömürge dönemi hattı. Güneyde Tunus, Fort-Saint ile 233 numaralı taş arasındaki talebinden 6 Ocak 1970 anlaşmasıyla vazgeçti; kuzey kesimi 19 Mart 1983 anlaşmasıyla işaretlendi. Fiilî hat değişmediğinden dönem Cezayir bağımsızlığından.",
+  "kaynak": [
+   {
+    "ad": "UNTS cilt 1760, No. 30621, Agreement on the frontier line between Algeria and Tunisia",
+    "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201760/v1760.pdf",
+    "yer": "I-30621, giriş ve md.1-3",
+    "not": "6 Ocak 1970; Tunus güneydeki talebinden vazgeçti.",
+    "okuma": "ozet"
+   },
+   {
+    "ad": "UNTS cilt 1936, 19 Mart 1983 sınır taşı anlaşması",
+    "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201936/v1936.pdf",
+    "yer": "md.5 eki, sınır tasviri",
+    "not": "Akdeniz'den Bir Romane'ye hat tasviri.",
+    "okuma": "ozet"
+   },
+   {
+    "ad": "US Department of State, International Boundary Study No. 96 (FSU College of Law arşivi)",
+    "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs096.pdf",
+    "yer": "tarihçe",
+    "not": "Cezayir 5 Temmuz 1962'de bağımsız oldu.",
+    "okuma": "ozet"
+   }
+  ]
+ },
+ {
+  "kok": "u17-eritre-sudan",
+  "cift": "ERI-SDN",
+  "ref": [
+   37.4,
+   16.4
+  ],
+  "donemler": [
+   [
+    "eritre",
+    "sudan-cumhuriyeti",
+    "1991-05-24",
+    null
+   ]
+  ],
+  "sinif_not": "16 Nisan ve 26 Kasım 1901 İngiliz-İtalyan anlaşmaları (kuzey ucu Ras Kasar 1887 nota teatisiyle); 1902 Addis Ababa antlaşmasıyla Setit kesimi düzeltildi, 1903'te işaretlendi; 1924'te bir kesim daha düzeltildi (bkz. tez dipnotu). Eritre fiilî bağımsızlığından itibaren.",
+  "kaynak": [
+   {
+    "ad": "Taha Hassan Nur, The Sudan-Ethiopia Boundary, doktora tezi, Durham University, 1971",
+    "url": "https://etheses.durham.ac.uk/id/eprint/7922/1/7922_4919.PDF",
+    "yer": "s.101 çevresi ve Sudan-Eritre kesimi",
+    "not": "Sınır 1901-1909 İngiliz-İtalyan anlaşmalarıyla kuruldu.",
+    "okuma": "ozet"
+   },
+   {
+    "ad": "Bundeszentrale für politische Bildung, Vor 25 Jahren: Eritrea",
+    "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/269599/vor-25-jahren-eritrea-ein-neuer-staat-in-ostafrika/",
+    "yer": "1991",
+    "not": "24 Mayıs 1991'de Asmara isyancıların eline geçti.",
+    "okuma": "ozet"
+   }
+  ]
+ },
+ {
+  "kok": "u17-gana-togo",
+  "cift": "GHA-TGO",
+  "ref": [
+   0.3,
+   7.7
+  ],
+  "donemler": [
+   [
+    "gana",
+    "togo",
+    "1960-04-27",
+    null
+   ]
+  ],
+  "sinif_not": "İngiliz-Fransız işaretleme komisyonunun 21 Ekim 1929 nihaî raporu (Alman dönemi hattının manda sınırına dönüşmüş biçimi). İngiliz Togolandı 6 Mart 1957'de Gana'ya katılmıştı.",
+  "kaynak": [
+   {
+    "ad": "US Department of State, International Boundary Study No. 126 (FSU College of Law arşivi)",
+    "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs126.pdf",
+    "yer": "s.3",
+    "not": "21 Ekim 1929 raporu bugünkü hattı belirler.",
+    "okuma": "ozet"
+   }
+  ]
+ },
+ {
+  "kok": "u17-ita-svn",
+  "cift": "ITA-SVN",
+  "ref": [
+   13.45,
+   45.93
+  ],
+  "donemler": [
+   [
+    "italya-cumhuriyeti",
+    "yugoslavya-federal",
+    "1954-10-26",
+    "1991-06-25"
+   ],
+   [
+    "italya-cumhuriyeti",
+    "slovenya",
+    "1991-06-25",
+    null
+   ]
+  ],
+  "sinif_not": "1947 Paris Barışı (kuzey kesim) + 5.10.1954 Londra Muhtırası hattı (Trieste; 26.10.1954te uygulandı); 10.11.1975 Osimo Antlaşması (yürürlük 3.4.1977) kesinleştirdi. 1954-1977 arası Trieste kesimi hukuken geçiciydi.",
+  "kaynak": [
+   {
+    "ad": "BM Güvenlik Konseyi S/3351",
+    "url": "https://digitallibrary.un.org/record/572214/files/S_3351-EN.pdf",
+    "yer": "belge",
+    "not": "26 Ekim 1954te A bölgesindeki askerî idare sona erdi",
+    "okuma": "ozet"
+   },
+   {
+    "ad": "Osimo Antlaşması, UNTS cilt 1466, I-24848",
+    "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201466/volume-1466-I-24848-French.pdf",
+    "yer": "md. 1 ve dipnot 1",
+    "not": "Barış antlaşmasında gösterilmeyen kesimi çizer; yürürlük 3 Nisan 1977",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "u17-cze-pol",
+  "cift": "CZE-POL",
+  "ref": [
+   15.91,
+   50.56
+  ],
+  "donemler": [
+   [
+    "cekoslovakya",
+    "polonya-halk",
+    "1959-02-14",
+    "1989-12-31"
+   ],
+   [
+    "cekoslovakya",
+    "polonya-iii-cumhuriyet",
+    "1989-12-31",
+    "1992-12-31"
+   ],
+   [
+    "cekya",
+    "polonya-iii-cumhuriyet",
+    "1993-01-01",
+    null
+   ]
+  ],
+  "sinif_not": "Varşova, 13.06.1958 sınırın kesin tespiti antlaşması (yürürlük 14.02.1959). Hat 1945ten beri fiilen uygulanıyordu; 1958 küçük düzeltmeleri içerebilir. Sonraki küçük değişiklikler taranmadı.",
+  "kaynak": [
+   {
+    "ad": "Dziennik Ustaw 1959 poz. 159: Polonya-Çekoslovakya sınır antlaşması, 13.06.1958",
+    "url": "https://eli.gov.pl/eli/DU/1959/159/ogl/pol/pdf",
+    "yer": "md. 4 (OCR)",
+    "not": "Ratifikasyon belgelerinin değişimi günü yürürlüğe girer",
+    "okuma": "tam"
+   },
+   {
+    "ad": "Dziennik Ustaw 1959 poz. 160: hükümet bildirisi",
+    "url": "https://eli.gov.pl/eli/DU/1959/160/ogl/pol/pdf",
+    "yer": "poz. 160",
+    "not": "Onay belgeleri 14 Şubat 1959da Prag'da değişildi",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "u17-pol-svk",
+  "cift": "POL-SVK",
+  "ref": [
+   19.95,
+   49.33
+  ],
+  "donemler": [
+   [
+    "polonya-halk",
+    "cekoslovakya",
+    "1959-02-14",
+    "1989-12-31"
+   ],
+   [
+    "polonya-iii-cumhuriyet",
+    "cekoslovakya",
+    "1989-12-31",
+    "1992-12-31"
+   ],
+   [
+    "polonya-iii-cumhuriyet",
+    "slovakya",
+    "1993-01-01",
+    null
+   ]
+  ],
+  "sinif_not": "Varşova, 13.06.1958 antlaşması (yürürlük 14.02.1959). Sonraki küçük takaslar taranmadı.",
+  "kaynak": [
+   {
+    "ad": "Dziennik Ustaw 1959 poz. 159: Polonya-Çekoslovakya sınır antlaşması, 13.06.1958",
+    "url": "https://eli.gov.pl/eli/DU/1959/159/ogl/pol/pdf",
+    "yer": "md. 4 (OCR)",
+    "not": "Ratifikasyon belgelerinin değişimi günü yürürlüğe girer",
+    "okuma": "tam"
+   },
+   {
+    "ad": "Dziennik Ustaw 1959 poz. 160: hükümet bildirisi",
+    "url": "https://eli.gov.pl/eli/DU/1959/160/ogl/pol/pdf",
+    "yer": "poz. 160",
+    "not": "Onay belgeleri 14 Şubat 1959da Prag'da değişildi",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "u17-alb-mne",
+  "cift": "ALB-MNE",
+  "ref": [
+   19.5,
+   42.1
+  ],
+  "donemler": [
+   [
+    "arnavutluk-halk-cumhuriyeti",
+    "yugoslavya-federal",
+    "1945-11-29",
+    "1991-04-29"
+   ]
+  ],
+  "sinif_not": "1913 Londra / 9.11.1921 Büyükelçiler Konferansı hattı, 30.07.1926 Paris demarkasyon senedi; 1945ten sonra savaş öncesi sınır geri geldi (dönem başı: Yugoslav federal devletinin ilanı).",
+  "kaynak": [
+   {
+    "ad": "US Dept of State, International Boundary Study No. 116, Albania-Yugoslavia (1971)",
+    "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs116.pdf",
+    "yer": "s. 5-6",
+    "not": "1921 Büyükelçiler Konferansı hattı; son demarkasyon senedi 30 Temmuz 1926; savaş sonrası eski hat geri geldi",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "u17-alb-kos",
+  "cift": "ALB-KOS",
+  "ref": [
+   20.4,
+   42.09
+  ],
+  "donemler": [
+   [
+    "arnavutluk-halk-cumhuriyeti",
+    "yugoslavya-federal",
+    "1945-11-29",
+    "1991-04-29"
+   ]
+  ],
+  "sinif_not": "1913 Londra / 9.11.1921 Büyükelçiler Konferansı hattı, 30.07.1926 Paris demarkasyon senedi; 1945ten sonra savaş öncesi sınır geri geldi (dönem başı: Yugoslav federal devletinin ilanı).",
+  "kaynak": [
+   {
+    "ad": "US Dept of State, International Boundary Study No. 116, Albania-Yugoslavia (1971)",
+    "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs116.pdf",
+    "yer": "s. 5-6",
+    "not": "1921 Büyükelçiler Konferansı hattı; son demarkasyon senedi 30 Temmuz 1926; savaş sonrası eski hat geri geldi",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "u17-alb-mkd",
+  "cift": "ALB-MKD",
+  "ref": [
+   20.43,
+   41.69
+  ],
+  "donemler": [
+   [
+    "arnavutluk-halk-cumhuriyeti",
+    "yugoslavya-federal",
+    "1945-11-29",
+    "1991-04-29"
+   ]
+  ],
+  "sinif_not": "1913 Londra / 9.11.1921 Büyükelçiler Konferansı hattı, 30.07.1926 Paris demarkasyon senedi; 1945ten sonra savaş öncesi sınır geri geldi (dönem başı: Yugoslav federal devletinin ilanı).",
+  "kaynak": [
+   {
+    "ad": "US Dept of State, International Boundary Study No. 116, Albania-Yugoslavia (1971)",
+    "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs116.pdf",
+    "yer": "s. 5-6",
+    "not": "1921 Büyükelçiler Konferansı hattı; son demarkasyon senedi 30 Temmuz 1926; savaş sonrası eski hat geri geldi",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "u17-bgr-srb",
+  "cift": "BGR-SRB",
+  "ref": [
+   22.95,
+   42.92
+  ],
+  "donemler": [
+   [
+    "bulgaristan-halk",
+    "yugoslavya-federal",
+    "1947-09-15",
+    "1990-11-15"
+   ]
+  ],
+  "sinif_not": "Neuilly 1919 hattı; 1947 Paris Barışı (yürürlük 15.09.1947) 1.1.1941 sınırlarını teyit etti (bu teyit maddesinin metni açılmadı).",
+  "kaynak": [
+   {
+    "ad": "US Dept of State, International Boundary Study No. 130, Bulgaria-Yugoslavia (1972)",
+    "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs130.pdf",
+    "yer": "III. Analysis",
+    "not": "Hat 27 Kasım 1919 Neuilly md. 27 ile çizildi, 1920-22de işaretlendi",
+    "okuma": "tam"
+   },
+   {
+    "ad": "Avalon Project (Yale): Treaty of Peace with Bulgaria, 1947",
+    "url": "https://avalon.law.yale.edu/20th_century/usmu012.asp",
+    "yer": "başlık bilgisi",
+    "not": "İmza 10 Şubat 1947, yürürlük 15 Eylül 1947 (arama özeti)",
+    "okuma": "ozet"
+   }
+  ]
+ },
+ {
+  "kok": "u17-bgr-mkd",
+  "cift": "BGR-MKD",
+  "ref": [
+   22.72,
+   42.27
+  ],
+  "donemler": [
+   [
+    "bulgaristan-halk",
+    "yugoslavya-federal",
+    "1947-09-15",
+    "1990-11-15"
+   ]
+  ],
+  "sinif_not": "Neuilly 1919 hattı; 1947 Paris Barışı (yürürlük 15.09.1947) 1.1.1941 sınırlarını teyit etti (bu teyit maddesinin metni açılmadı).",
+  "kaynak": [
+   {
+    "ad": "US Dept of State, International Boundary Study No. 130, Bulgaria-Yugoslavia (1972)",
+    "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs130.pdf",
+    "yer": "III. Analysis",
+    "not": "Hat 27 Kasım 1919 Neuilly md. 27 ile çizildi, 1920-22de işaretlendi",
+    "okuma": "tam"
+   },
+   {
+    "ad": "Avalon Project (Yale): Treaty of Peace with Bulgaria, 1947",
+    "url": "https://avalon.law.yale.edu/20th_century/usmu012.asp",
+    "yer": "başlık bilgisi",
+    "not": "İmza 10 Şubat 1947, yürürlük 15 Eylül 1947 (arama özeti)",
+    "okuma": "ozet"
+   }
+  ]
+ },
+ {
+  "kok": "u17-aut-cze",
+  "cift": "AUT-CZE",
+  "ref": [
+   15.66,
+   48.7
+  ],
+  "donemler": [
+   [
+    "avusturya-ikinci-cumhuriyet",
+    "cekoslovakya",
+    "1955-07-27",
+    "1992-12-31"
+   ],
+   [
+    "avusturya-ikinci-cumhuriyet",
+    "cekya",
+    "1993-01-01",
+    null
+   ]
+  ],
+  "sinif_not": "Saint-Germain (1919) hattı; 1955 Avusturya Devlet Antlaşması md. 5 sınırları 1.1.1938deki hâliyle teyit etti (yürürlük 27.07.1955).",
+  "kaynak": [
+   {
+    "ad": "Avusturya Devlet Antlaşması 1955, md. 5; FRUS 1955-57 v05 d76 (yürürlük)",
+    "url": "https://history.state.gov/historicaldocuments/frus1955-57v05/d76",
+    "yer": "Editorial Note 76",
+    "not": "Antlaşma 27 Temmuz 1955te yürürlüğe girdi",
+    "okuma": "ozet"
+   },
+   {
+    "ad": "CVCE: State Treaty for the Re-establishment of Austria (md. 5 metni, arama özeti; sayfa 403)",
+    "url": "https://www.cvce.eu/content/publication/1999/3/2/5c586461-7528-4a74-92c3-d3eba73c2d7d/publishable_en.pdf",
+    "yer": "md. 5",
+    "not": "Sınırlar 1 Ocak 1938deki gibi kalır",
+    "okuma": "ozet"
+   }
+  ]
+ },
+ {
+  "kok": "u17-aut-svk",
+  "cift": "AUT-SVK",
+  "ref": [
+   16.75,
+   48.35
+  ],
+  "donemler": [
+   [
+    "avusturya-ikinci-cumhuriyet",
+    "cekoslovakya",
+    "1955-07-27",
+    "1992-12-31"
+   ],
+   [
+    "avusturya-ikinci-cumhuriyet",
+    "slovakya",
+    "1993-01-01",
+    null
+   ]
+  ],
+  "sinif_not": "Saint-Germain (1919) hattı; 1955 Avusturya Devlet Antlaşması md. 5 sınırları 1.1.1938deki hâliyle teyit etti (yürürlük 27.07.1955).",
+  "kaynak": [
+   {
+    "ad": "Avusturya Devlet Antlaşması 1955, md. 5; FRUS 1955-57 v05 d76 (yürürlük)",
+    "url": "https://history.state.gov/historicaldocuments/frus1955-57v05/d76",
+    "yer": "Editorial Note 76",
+    "not": "Antlaşma 27 Temmuz 1955te yürürlüğe girdi",
+    "okuma": "ozet"
+   },
+   {
+    "ad": "CVCE: State Treaty for the Re-establishment of Austria (md. 5 metni, arama özeti; sayfa 403)",
+    "url": "https://www.cvce.eu/content/publication/1999/3/2/5c586461-7528-4a74-92c3-d3eba73c2d7d/publishable_en.pdf",
+    "yer": "md. 5",
+    "not": "Sınırlar 1 Ocak 1938deki gibi kalır",
+    "okuma": "ozet"
+   }
+  ]
+ },
+ {
+  "kok": "u17-aut-svn",
+  "cift": "AUT-SVN",
+  "ref": [
+   15.54,
+   46.78
+  ],
+  "donemler": [
+   [
+    "avusturya-ikinci-cumhuriyet",
+    "yugoslavya-federal",
+    "1955-07-27",
+    "1991-06-25"
+   ],
+   [
+    "avusturya-ikinci-cumhuriyet",
+    "slovenya",
+    "1991-06-25",
+    null
+   ]
+  ],
+  "sinif_not": "Saint-Germain (1919) hattı; 1955 Avusturya Devlet Antlaşması md. 5 sınırları 1.1.1938deki hâliyle teyit etti (yürürlük 27.07.1955).",
+  "kaynak": [
+   {
+    "ad": "Avusturya Devlet Antlaşması 1955, md. 5; FRUS 1955-57 v05 d76 (yürürlük)",
+    "url": "https://history.state.gov/historicaldocuments/frus1955-57v05/d76",
+    "yer": "Editorial Note 76",
+    "not": "Antlaşma 27 Temmuz 1955te yürürlüğe girdi",
+    "okuma": "ozet"
+   },
+   {
+    "ad": "CVCE: State Treaty for the Re-establishment of Austria (md. 5 metni, arama özeti; sayfa 403)",
+    "url": "https://www.cvce.eu/content/publication/1999/3/2/5c586461-7528-4a74-92c3-d3eba73c2d7d/publishable_en.pdf",
+    "yer": "md. 5",
+    "not": "Sınırlar 1 Ocak 1938deki gibi kalır",
+    "okuma": "ozet"
+   }
+  ]
+ },
+ {
+  "kok": "u17-deu-lux",
+  "cift": "DEU-LUX",
+  "ref": [
+   6.64,
+   49.76
+  ],
+  "donemler": [
+   [
+    "almanya-federal-cumhuriyeti-bati",
+    "luksemburg",
+    "1959-07-11",
+    "1990-10-03"
+   ],
+   [
+    "almanya-birlesik",
+    "luksemburg",
+    "1990-10-03",
+    null
+   ]
+  ],
+  "sinif_not": "1815-1816 antlaşmaları hattı; 1949da Lüksemburg idaresine verilen Kammerwald 11.07.1959 antlaşmasıyla geri döndü (antlaşmanın yürürlüğü 1961, günü okunmadı; dönem imzadan başlatıldı). 19.12.1984 antlaşması (yürürlük 1.9.1988) nehir kesimlerini ortak egemenlik alanı olarak düzenledi.",
+  "kaynak": [
+   {
+    "ad": "GR-Atlas (Université du Luxembourg), GR-ATLAS_26",
+    "url": "https://orbilu.uni.lu/bitstream/10993/27719/1/GR-ATLAS_26.pdf",
+    "yer": "Kammerwald bölümü",
+    "not": "11 Temmuz 1959 antlaşmasıyla Lüksemburg Kammerwalddan vazgeçti",
+    "okuma": "tam"
+   },
+   {
+    "ad": "UNTS cilt 2735, I-45359: 1984 sınır antlaşması",
+    "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%202735/Part/volume-2735-I-45359.pdf",
+    "yer": "başlık, dibace, md. 1",
+    "not": "Sınır 1815-1816 antlaşmaları temelinde; yürürlük 1 Eylül 1988",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "u17-che-deu",
+  "cift": "CHE-DEU",
+  "ref": [
+   8.22,
+   47.7
+  ],
+  "donemler": [
+   [
+    "almanya-federal-cumhuriyeti-bati",
+    "isvicre",
+    "1967-10-04",
+    "1990-10-03"
+   ],
+   [
+    "almanya-birlesik",
+    "isvicre",
+    "1990-10-03",
+    null
+   ]
+  ],
+  "sinif_not": "Eski antlaşmalar hattı; 23.11.1964 Konstanz-Neuhausen sınır düzeltme antlaşması (eşit alan takası, yürürlük 4.10.1967). Hattın büyük bölümü daha eskidir; dönem bu son düzeltmeden başlatıldı.",
+  "kaynak": [
+   {
+    "ad": "SR 0.132.136.3 (LexFind): Konstanz-Neuhausen sınır antlaşması",
+    "url": "https://www.lexfind.ch/tolv/157343/de",
+    "yer": "başlık bilgisi",
+    "not": "23.11.1964 imza, 4.10.1967 yürürlük; eşit alan takası",
+    "okuma": "ozet"
+   }
+  ]
+ },
+ {
+  "kok": "u17-idn-tls",
+  "cift": "IDN-TLS",
+  "ref": [
+   124.89,
+   -9.11
+  ],
+  "donemler": [
+   [
+    "endonezya-cumhuriyeti",
+    "portekiz-timor",
+    "1949-12-27",
+    "1975-11-28"
+   ]
+  ],
+  "sinif_not": "1904 Lahey Sözleşmesi + 25.06.1914 hakem kararı (Hollanda-Portekiz); Endonezya 27.12.1949da devraldı. Noel Besi-Citrana kesimi bugün de tartışmalı; Oecusse dahildir.",
+  "kaynak": [
+   {
+    "ad": "PCA hakem kararı, Boundaries in the Island of Timor, 25.06.1914",
+    "url": "https://pcacases.com/web/sendAttach/641",
+    "yer": "karar",
+    "not": "1914te Lardy hakemliğiyle sınır hükme bağlandı (metin taranmış, tarih arama özetinden)",
+    "okuma": "ozet"
+   },
+   {
+    "ad": "Revista Juridica (rcaap): Noel Besi-Citrana makalesi",
+    "url": "https://revistas.rcaap.pt/juridica/article/view/34773/25130",
+    "yer": "özet",
+    "not": "1904 antlaşması ve 1914 kararı iki devletçe hukuki temel kabul edildi",
+    "okuma": "ozet"
+   }
+  ]
+ },
+ {
+  "kok": "u17-idn-mys",
+  "cift": "IDN-MYS",
+  "ref": [
+   110.4,
+   0.8
+  ],
+  "donemler": [
+   [
+    "endonezya-cumhuriyeti",
+    "malezya",
+    "1963-09-16",
+    null
+   ]
+  ],
+  "sinif_not": "İngiliz-Hollanda sözleşmeleri: 20.06.1891, 28.09.1915, 26.03.1928; Borneo kara sınırı. Sebatik ve bazı kesimlerde sonradan ölçüm anlaşmazlıkları/protokoller taranmadı.",
+  "kaynak": [
+   {
+    "ad": "US Dept of State, International Boundary Study No. 45, Indonesia-Malaysia Boundary (Borneo)",
+    "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs045.pdf",
+    "yer": "s. 8-10",
+    "not": "1891, 1915, 1928 İngiliz-Hollanda belgeleri sınırı tanımlar",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "u17-chn-mmr",
+  "cift": "CHN-MMR",
+  "ref": [
+   98.58,
+   24.43
+  ],
+  "donemler": [
+   [
+    "cin-halk-cumhuriyeti",
+    "myanmar-birmanya",
+    "1961-01-04",
+    null
+   ]
+  ],
+  "sinif_not": "1.10.1960 Çin-Birmanya Sınır Antlaşması (yürürlük 4.1.1961; 13.10.1961 protokolü).",
+  "kaynak": [
+   {
+    "ad": "US Dept of State, International Boundary Study No. 42, Burma-China",
+    "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs042.pdf",
+    "yer": "s. 8-9",
+    "not": "1960 antlaşması sınırı bütünüyle tanımlar, toprak takası yapar",
+    "okuma": "tam"
+   },
+   {
+    "ad": "UNTS cilt 1010, I-14847",
+    "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201010/volume-1010-I-14847-English.pdf",
+    "yer": "dipnot",
+    "not": "Onay değişimiyle 4 Ocak 1961de yürürlüğe girdi",
+    "okuma": "ozet"
+   }
+  ]
+ },
+ {
+  "kok": "u17-lao-tha",
+  "cift": "LAO-THA",
+  "ref": [
+   101.7,
+   19.2
+  ],
+  "donemler": [
+   [
+    "laos-kralligi",
+    "siyam-chakri",
+    "1953-10-22",
+    "1975-12-02"
+   ],
+   [
+    "laos-demokratik-halk-cumhuriyeti",
+    "siyam-chakri",
+    "1975-12-02",
+    null
+   ]
+  ],
+  "sinif_not": "1904 ve 1907 Fransa-Siyam antlaşmaları, 1926 Mekong sözleşmesi; 1941 devri 17.11.1946 anlaşmasıyla iptal edildi. Bazı kesimlerde (Ban Romklao vb.) anlaşmazlık sürmüştür, taranmadı.",
+  "kaynak": [
+   {
+    "ad": "US Dept of State, International Boundary Study No. 20, Laos-Thailand",
+    "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs020.pdf",
+    "yer": "s. 3-5",
+    "not": "1946 anlaşması 1893/1904/1907/1925 sınırlarını geri getirdi",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "u17-lao-vnm",
+  "cift": "LAO-VNM",
+  "ref": [
+   106.2,
+   16.7
+  ],
+  "donemler": [
+   [
+    "laos-demokratik-halk-cumhuriyeti",
+    "vietnam-sosyalist-cumhuriyeti",
+    "1977-07-18",
+    null
+   ]
+  ],
+  "sinif_not": "18.07.1977 Laos-Vietnam sınır antlaşması (imza; yürürlük günü okunmadı); 24.01.1986 ek antlaşma küçük düzeltmeler yaptı. 1977 öncesi Fransız idarî hattı (IBS 35) yazılmadı.",
+  "kaynak": [
+   {
+    "ad": "ASEAS, Austrian Journal of South-East Asian Studies, makale 2473",
+    "url": "https://aseas.univie.ac.at/index.php/aseas/article/download/2473/2062/2451",
+    "yer": "sınır antlaşmaları bölümü",
+    "not": "18 Temmuz 1977de kara sınırını çizen antlaşma imzalandı",
+    "okuma": "tam"
+   },
+   {
+    "ad": "US Dept of State, International Boundary Study No. 35, Laos-Vietnam",
+    "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs035.pdf",
+    "yer": "s. 2",
+    "not": "Sınır Fransız Çinhindi dönemindeki idarî işlemlerden gelir",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "u17-mda-rou",
+  "cift": "MDA-ROU",
+  "ref": [
+   27.55,
+   47.17
+  ],
+  "donemler": [
+   [
+    "romanya-halk",
+    "sovyet-rusya",
+    "1947-12-30",
+    "1989-12-22"
+   ],
+   [
+    "romanya-cumhuriyeti",
+    "sovyet-rusya",
+    "1989-12-22",
+    "1991-12-26"
+   ]
+  ],
+  "sinif_not": "28.06.1940 hattı, 10.02.1947 Paris Barışı ile teyit (yürürlük 15.09.1947); dönem Romanya Halk Cumhuriyetinin ilanından başlar.",
+  "kaynak": [
+   {
+    "ad": "US Dept of State, International Boundary Study No. 43, Rumania-USSR",
+    "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs043.pdf",
+    "yer": "s. 6, 10-11",
+    "not": "1947 barışı Haziran 1940 hattını teyit etti; 1961 antlaşması genel yeri değiştirmedi",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "u17-rou-ukr",
+  "cift": "ROU-UKR",
+  "ref": [
+   25.92,
+   47.83
+  ],
+  "donemler": [
+   [
+    "romanya-halk",
+    "sovyet-rusya",
+    "1947-12-30",
+    "1989-12-22"
+   ],
+   [
+    "romanya-cumhuriyeti",
+    "sovyet-rusya",
+    "1989-12-22",
+    "1991-12-26"
+   ]
+  ],
+  "sinif_not": "1940 hattı, 1947 Paris Barışı; 1948-49 demarkasyonu (Tuna ağzında 1948 ada devri dahil, ayrıca doğrulanmadı); 27.02.1961 sınır rejimi antlaşması genel yeri değiştirmedi.",
+  "kaynak": [
+   {
+    "ad": "US Dept of State, International Boundary Study No. 43, Rumania-USSR",
+    "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs043.pdf",
+    "yer": "s. 6, 10-11",
+    "not": "1947 barışı Haziran 1940 hattını teyit etti; 1961 antlaşması genel yeri değiştirmedi",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "u17-fin-rus",
+  "cift": "FIN-RUS",
+  "ref": [
+   29.76,
+   62.6
+  ],
+  "donemler": [
+   [
+    "finlandiya",
+    "sovyet-rusya",
+    "1947-09-15",
+    "1991-12-26"
+   ],
+   [
+    "finlandiya",
+    "rusya-federasyonu",
+    "1991-12-26",
+    null
+   ]
+  ],
+  "sinif_not": "10.02.1947 Paris Barışı: 1.1.1941 sınırı (Petsamo SSCBde); 3.2.1947 Jäniskoski devri dahil. Porkkala (1955 iade) ve Saimaa kirası kara sınırını değiştirmedi.",
+  "kaynak": [
+   {
+    "ad": "US Dept of State, International Boundary Study No. 74, Finland-USSR",
+    "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs074.pdf",
+    "yer": "s. 9-11",
+    "not": "1947 antlaşması sınırları 1 Ocak 1941 hâliyle belirler; sonraki belgeler hattı değiştirmedi",
+    "okuma": "tam"
+   },
+   {
+    "ad": "FRUS 1947 v03 d359 (15 Eylül onay belgeleri tevdii)",
+    "url": "https://history.state.gov/historicaldocuments/frus1947v03/d359",
+    "yer": "telgraf",
+    "not": "Finlandiya dahil onay belgeleri 15 Eylülde tevdi edildi",
+    "okuma": "ozet"
+   }
+  ]
+ }
+]
