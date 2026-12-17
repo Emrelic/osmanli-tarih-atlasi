@@ -6,7 +6,7 @@
 // =====================================================================
 window.KRONOLOJI_VENEDIK_SAVASLAR_SERI = [
 
-{ t:"1666-05-15", devlet:"osmanli", devletler:["osmanli","venedik"], b:"Köprülüzâde Fâzıl Ahmed Paşa Girit seferine çıktı", tur:"savas", onem:3, dunya:2, kapsam:"ic",
+{ kimlik:"m-038835", t:"1666-05-15", devlet:"osmanli", devletler:["osmanli","venedik"], b:"Köprülüzâde Fâzıl Ahmed Paşa Girit seferine çıktı", tur:"savas", onem:3, dunya:2, kapsam:"ic",
   etiket:["savas","askeri"], gun:"15 Mayıs 1666 (11 Zilkade 1076)", yer:"Girit (Kandiye)", kisiler:"Köprülüzâde Fâzıl Ahmed Paşa",
   d:"Sadrazam Fâzıl Ahmed Paşa, Girit seferine çıktı (15 Mayıs 1666: sefere ÇIKIŞ günü; adaya varış günü değildir ve okunmadı).",
   kaynak:"KOORDİNATÖR OKUDU (Mac tarayıcısı, 9 Aralık 2026; cümle birebir): TDV İslâm Ansiklopedisi «Köprülüzâde Fâzıl Ahmed Paşa» (islamansiklopedisi.org.tr/kopruluzade-fazil-ahmed-pasa) — «Nihayet Ahmed Paşa Girit seferine çıktı (11 Zilkade 1076 / 15 Mayıs 1666).»",
