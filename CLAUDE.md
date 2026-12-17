@@ -366,6 +366,9 @@ push kapısındaki rebase'de buluşur: farklı satırlar kendiliğinden birleşi
 - Push worktree'nin içinden: `py arac/push_kapisi.py --kim "<AD>"` (dalı `origin/main`e rebase
   edip `main`e iter). Sonra `ExitWorktree` `remove`.
 - Paralel alt ajanlar da aynı dosyaya yazacaksa `isolation: "worktree"` ile açılır.
+- 🔴 **İşi biten worktree sorulmadan silinir** (Emre, 17 Aralık 2026) — başka oturumlardan kalanlar
+  da. "Bitti" ölçülür: commit'siz değerli dosya yok (varsa repo dışına taşınır), itilmemiş commit
+  yok, içinde süren iş yok. Sağlamayan silinmez, bildirilir. Dallar silinmez.
 
 ## Git, kilit, push
 
