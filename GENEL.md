@@ -87,3 +87,6 @@ Haftalık kullanım %5; bugünün tavanı %25. main: b614356fb (koşu inişi + P
 - HAVVA: HAKEM-DEGISTIR listesi, post-it #226/#229/#235, D-IRAN-1213 / D-MISIR-1214 (mesaide hafif).
 - UMIT: 6 parti sürüyor. KASA: P10/P11, sonra yeni dallar.
 - Ek okuma taraması bu dalgaya alınmadı (verim 4/32, ~600 bin token; koşuya değmiyor).
+
+## 17.12 ~13:15 — borç (UMIT)
+- BORÇ: UMIT ~/.atlas_gh_token (14.10) GitHub 401 veriyor; #235 alınamadı, veri yazılmadı. Yeni anahtar Emre'de; o zamana dek #235 MAC'te (kart açık).
