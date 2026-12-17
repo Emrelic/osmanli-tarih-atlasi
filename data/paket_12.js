@@ -301,10 +301,11 @@ window.KRONOLOJI_BALKAN = [
   d:"1861 Hersek isyanını Karadağlılar destekleyince Osmanlı kuvvetleri 1862 baharında iki kol hâlinde Karadağ'a girdi; Prens Nikola anlaşmak zorunda kaldı, ama arkasından Rusya'yı harekete geçirerek İşkodra-Hersek yolundaki Osmanlı kulelerini yıktırdı. TDV bu hükümdarı 'II. Nikola' diye anıyor; yerel veri ve akademik konsensüs 'I. Nikola' der — Karadağ'da bu isimde ikinci bir hükümdar hiç olmadı, TDV'nin adlandırma tutarsızlığı not edilir, düzeltilmeden bırakılmadı.",
   kaynak:"TDV `karadag`: '1862 baharında iki kol halinde Karadağ'a girdi... Rusya'yı harekete geçirerek... kuleleri yıktırttı.'" },
 
-{ kimlik:"m-016095", odak_yer:["Cetinje","Belgrad"], taraflar:["karadag"], t:"1876-06-30", b:"Sırbistan'ın müttefiki olarak Osmanlı'ya savaş ilan etti", tur:"savas",
+{ kimlik:"m-016095", odak_yer:["Cetinje","Belgrad"], taraflar:["karadag"], t:"1876-07-02", b:"Sırbistan'ın müttefiki olarak Osmanlı'ya savaş ilan etti", tur:"savas",
   onem:4, dunya:3, kapsam:"dis", etiket:["savas","ittifak","konu-askeri","konu-diplomasi"], yer_id:"", kapsam_genis:true,
   d:"1875'te başlayan Hristiyan köylü ayaklanmalarının yayılması üzerine, Sırbistan'la eşzamanlı olarak Karadağ da Osmanlı'ya savaş ilan etti.",
-  kaynak:"TDV `karadag`: '1876'da Sırbistan Osmanlılar'a karşı savaş ilân edince müttefiki sıfatıyla Karadağ da ona katıldı.' Gün/dunya: kronoloji_sirbistan.js (1876-06-30, dunya:3) ile eşleştirildi." },
+  kaynak:"TDV `karadag` (yalnız yıl): '1876'da Sırbistan Osmanlılar'a karşı savaş ilân edince müttefiki sıfatıyla Karadağ da ona katıldı.' · Gün: E. Hertslet, The Map of Europe by Treaty c.IV, No.464 ('Cettigne, 2nd July, 1876') · DHM LeMO Jahreschronik 1876",
+   },
 
 { kimlik:"m-016097", odak_yer:["Cetinje","Trebinye","Podgorica"], taraflar:["karadag"], t:"1876-07-18", b:"Vučji Do Savaşı — Osman ve Selim Paşa'nın esir düşmesi", tur:"savas",
   onem:4, dunya:2, kapsam:"dis", etiket:["savas","konu-askeri"], yer_id:"", kapsam_genis:true,
