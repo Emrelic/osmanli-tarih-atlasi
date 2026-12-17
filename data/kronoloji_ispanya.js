@@ -676,7 +676,7 @@ window.KRONOLOJI_ISPANYA = [
 { kimlik:"m-014618", t:"1810-05-25", b:"Buenos Aires'te Mayıs Devrimi — Amerika'da bağımsızlık sürecinin başlaması", tur:"toprak-kayip", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["isyan","toprak-kayip","konu-askeri","konu-isyan"],
   d:"İspanya'nın Napolyon işgali altında meşruiyetinin sarsılmasından yararlanan Buenos Aires kreolleri, kraliyet valisini görevden alıp kendi geçici hükümetini kurdu; bu, sonraki on beş yılda bütün kıta Amerika'sının bağımsızlaşacağı sürecin ilk büyük kıvılcımıydı.",
-  kaynak:"standart akademik kaynak (genel Latin Amerika tarihi)", yer_id:"Buenos Aires" },
+  kaynak:"standart akademik kaynak (genel Latin Amerika tarihi)", yer_id:"Buenos Aires", ic_not:"17.12 EMRELIC K5-KALAN [teyit]: 25 Mayıs 1810 ve cuntanın kurulması iki kaynakta uyumlu. [k2: encyclopedia.com, 'Buenos Aires', https://www.encyclopedia.com/places/latin-america-and-caribbean/south-american-political-geography/buenos-aires]" },
 
 { kimlik:"m-014629", t:"1810-09-24", b:"Cádiz Kortesleri'nin toplanması", tur:"reform", onem:5, dunya:3, kapsam:"ic", yer_id:"",
   etiket:["reform","anayasa","konu-islahat","konu-hukuk"],
@@ -701,7 +701,7 @@ window.KRONOLOJI_ISPANYA = [
 { kimlik:"m-014715", t:"1814-01-01", b:"Goya'nın \"3 Mayıs 1808\" tablosunu tamamlaması", tur:"kultur", onem:3, dunya:3, kapsam:"ic", yer_id:"Madrid",
   etiket:["kultur","kultur","konu-kultur"],
   d:"Francisco de Goya, Napolyon işgaline direnen Madridlilerin infazını konu alan tabloyu, savaşın hemen ardından yeni kral VII. Fernando'ya sundu. Eser, savaşın vahşetini idealize etmeden anlatan modern anlamda ilk \"savaş karşıtı\" resim sayılır ve dünya sanat tarihinde geniş etki bıraktı.",
-  kaynak:"standart akademik kaynak (genel sanat tarihi)" },
+  kaynak:"standart akademik kaynak (genel sanat tarihi)", ic_not:"17.12 EMRELIC K5-KALAN [teyit]: 1814 yılı iki kaynakta uyumlu. Karttaki 'VII. Fernando'ya sundu' iddiası teyit edilmedi (önceki tur: Regencia'ya başvuru); Prado sayfası güvenlik doğrulaması nedeniyle okunmadı. [k2: Fundación Goya en Aragón, 'Third of May 1808' katalog kaydı, https://fundaciongoyaenaragon.es/eng/obra/el-tres-de-mayo-de-1808/181]" },
 
 { kimlik:"m-014844", t:"1820-01-01", b:"Riego Ayaklanması — Liberal Üçyıl'ın başlaması", tur:"isyan", onem:4, dunya:2, kapsam:"ic", yer_id:"",
   etiket:["isyan","reform","konu-isyan","konu-islahat"],
@@ -856,7 +856,7 @@ window.KRONOLOJI_ISPANYA = [
 { kimlik:"m-012979", t:"1692-01-01", b:"Sor Juana Inés de la Cruz'un Primero sueño'yu yayımlaması (Yeni İspanya)", tur:"kultur", onem:2, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["kultur","felsefe","konu-din","konu-kultur"],
   d:"Meksika'daki (Yeni İspanya) manastırında yaşayan şair-bilgin Sor Juana, dönemin en özgün felsefî şiirlerinden birini yayımladı; İspanyol dilindeki Barok edebiyatının sömürge coğrafyasındaki en yüksek noktalarından biri sayılır.",
-  kaynak:"standart akademik kaynak (genel edebiyat tarihi)", yer_id:"Tenochtitlan (Mexico City)" },
+  kaynak:"standart akademik kaynak (genel edebiyat tarihi)", yer_id:"Tenochtitlan (Mexico City)", ic_not:"17.12 EMRELIC K5-KALAN [teyit]: İlk basım 1692, Sevilla (Segundo volumen): iki kaynak uyumlu. Kartın d metni Meksika'da yayımlandığı izlenimi verebilir; baskı yeri Sevilla. [k2: F. Ruiz, '¿El Sueño o Primero Sueño?', Anales de Literatura Hispanoamericana 49, 2020, s. 309-319 (özet), https://revistas.ucm.es/index.php/ALHI/en/article/view/73133]" },
 
 { kimlik:"m-013655", t:"1752-04-12", b:"San Fernando Güzel Sanatlar Akademisi'nin kuruluşu", tur:"kultur", onem:2, dunya:1, kapsam:"ic", yer_id:"Madrid",
   etiket:["kultur","kultur","konu-kultur"],
