@@ -91,6 +91,7 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 | A-MAC-1208a | 08.12 | MACBOOK AIR 29 KASIM / motor oturumu | **A∪dolgu sınır çizgisi ve desen sınırlaması** | Emre kararı bekliyor. (A-MAC-1207a'nın koşu izni kısmı verildi: V3 koşusu 7.12; silme kararı hâlâ açık.) | AÇIK — Emre |
 | A-MAC-1206a | 06.12 | MACBOOK AIR 29 KASIM (Emre sorusu) | **Yeni Mac koşusunun haritası: 'beyanla indir' mi, 'tasarımı düzelt + koşu yenile' mi** | Koşu 6.12 04:42'de çıkış 0 bitti ama kök neden bayrak seti (MOTOR_MO_SINIR=9999-12-31 + 5 gün erişim + MOTOR_TARIH_BASI_MERKEZ=1) yeni eksikler üretiyor; ayrıntı denetim/INIS-NEDEN-1206.md, motor oturumu local_94e25da6. İniş yapılmadı. | AÇIK — Emre |
 | A-KASA-1209a | 09.12 | KASA 9 ARALIK (MACAIR 9 / UMIT iletisi) | **Hanse m-025820 kaldırma** | m-025820, m-012716 ile mükerrer; kaldırma Emre onayı bekliyor (almanya-A12-1209 LAB denetimi). Silme yapılmadı. | Emre | AÇIK — Emre |
+| A-PI226-1217 | 17.12 | HAVVA post-it #226 | **MÖ 753 İtalya: boyasız yarıklar ve yarımadanın Roma Krallığı'na boyanması (dolgu)** | Canlı sitede ölçüldü: yarıklar 21-46 km², ne gövde ne dolgu; arac/dolgu.py ESIK_KM2=200 altı parçayı yazmıyor (büyük olasılık; motorla yeniden üretilmedi). Seçenek a) yalnız yarık düzeltmesi b) yarık + MÖ'de dolguyu kısmak (önerilen). Kod değişmedi; cevap gelene dek değişmez. | AÇIK — Emre |
 
 ## B. KAYNAK / ERİŞİM ENGELİ (bulunamadı · okunamadı · paywall · şifre · hata)
 
