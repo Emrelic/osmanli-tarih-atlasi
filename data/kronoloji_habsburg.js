@@ -103,12 +103,12 @@ window.KRONOLOJI_HABSBURG = [
 { kimlik:"m-010814", t:"1526-08-29", b:"Mohaç Meydan Savaşı ve Habsburg mirasının doğuşu", tur:"kurulus", onem:5, dunya:5, kapsam:"dis", yer_id:"Mohaç",
   etiket:["askeri","hanedan","toprak-kazanc","konu-askeri","konu-siyasi","konu-hanedan"],
   d:"Macar Kralı II. Lajos'un Mohaç'ta ölmesiyle Jagellon hanedanı sona erdi ve Bohemya ile Macaristan taçları eniştesi Habsburglu Ferdinand'a kaldı. Avusturya tarihyazımı bu günü, Alpler'deki bir arşidüklüğü Orta Avrupa imparatorluğuna dönüştüren dönüm noktası sayar. Aynı gün üç asır sürecek Osmanlı-Habsburg mücadelesini de başlattı.",
-  kaynak:"TDV `avusturya`: \"1526 Mohaç Meydan Savaşı sonunda Macar Krallığı'nın yıkılması… XVI. yüzyıl boyunca devam edecek olan Osmanlı-Avusturya mücadelelerinin başlıca sebebini teşkil\" · Die Welt der Habsburger: 1526 Wendepunkt, Ferdinand Bohemya ve Macaristan'ı miras aldı · depo savaslar.js" },
+  kaynak:"TDV `avusturya`: \"1526 Mohaç Meydan Savaşı sonunda Macar Krallığı'nın yıkılması… XVI. yüzyıl boyunca devam edecek olan Osmanlı-Avusturya mücadelelerinin başlıca sebebini teşkil\" · Die Welt der Habsburger: 1526 Wendepunkt, Ferdinand Bohemya ve Macaristan'ı miras aldı", ic_not_kaynak:"depo savaslar.js" },
 
 { kimlik:"m-010871", t:"1529-09-27", b:"I. Viyana Kuşatması", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"Viyana",
   etiket:["askeri","kusatma","konu-askeri"],
   d:"Kanûnî Sultan Süleyman Viyana önlerine geldi ve şehri kuşattı; kuşatma kaldırıldı, ama Osmanlı ordusunun Habsburg başkentinin surlarına dayanması Avrupa'da derin bir sarsıntı yarattı. Avusturya anlatısında 1529 ve 1683, Türk savaşlarının iki dönüm noktasıdır.",
-  kaynak:"depo savaslar.js (1529-09-27) · Die Welt der Habsburger: \"the two sieges of Vienna in 1529 and 1683 as their key turning points\" · TDV `avusturya`" },
+  kaynak:"Die Welt der Habsburger: \"the two sieges of Vienna in 1529 and 1683 as their key turning points\" · TDV `avusturya`", ic_not_kaynak:"depo savaslar.js (1529-09-27)" },
 
 { kimlik:"m-010905", t:"1532-08-05", b:"Güns (Kőszeg) kuşatması ve Alaman seferinin dönüşü", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["askeri","kusatma","konu-askeri"],
@@ -173,7 +173,7 @@ window.KRONOLOJI_HABSBURG = [
 { kimlik:"m-011847", odak_yer:["Sisak","Yanıkkale (Győr)","Estergon"], t:"1593-07-01", b:"Uzun Türk Savaşı'nın başlaması", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"", kapsam_genis:true,
   etiket:["askeri","konu-askeri"],
   d:"On üç yıl sürecek savaş başladı; iki taraf da kesin sonuç alamadı ama Macaristan yıkıma uğradı. Savaş Habsburg maliyesini imparatorluk yardımlarına ve Alman prenslerine bağımlı hâle getirdi.",
-  kaynak:"TDV `avusturya`: \"1593-1606 arası devam eden savaş\" · depo savaslar.js (savas_basi 1593-07-01)" },
+  kaynak:"TDV `avusturya`: \"1593-1606 arası devam eden savaş\"", ic_not_kaynak:"depo savaslar.js (savas_basi 1593-07-01)" },
 
 { kimlik:"m-011895", t:"1596-10-26", b:"Haçova bozgunu", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["askeri","konu-askeri"],
@@ -202,7 +202,7 @@ window.KRONOLOJI_HABSBURG = [
 { kimlik:"m-012053", t:"1606-11-11", b:"Zitvatorok Antlaşması — protokolde eşitlik", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["diplomasi","antlasma","konu-diplomasi"],
   d:"Uzun Türk Savaşı'nı bitiren antlaşma, Habsburg imparatorunu Osmanlı padişahıyla protokolde eşit saydı ve yıllık ödemeyi tek seferlik bir armağana çevirdi. Avusturya tarihyazımı bunu, Osmanlı üstünlüğünün simgesel olarak kırıldığı ilk belge sayar.",
-  kaynak:"TDV `avusturya`: \"1593-1606 arası devam eden ve Avrupa’da “Uzun Türk savaşları” adıyla anılan savaş, nihayet Zitvatorok Antlaşması (1606) ile sona ermiştir.\" · depo savaslar.js (1606-11-11) · TDV `zitvatorok-antlasmasi` slug CANLI", yer_kon:[47.855,18.242] },
+  kaynak:"TDV `avusturya`: \"1593-1606 arası devam eden ve Avrupa’da “Uzun Türk savaşları” adıyla anılan savaş, nihayet Zitvatorok Antlaşması (1606) ile sona ermiştir.\" · TDV `zitvatorok-antlasmasi` slug CANLI", ic_not_kaynak:"depo savaslar.js (1606-11-11)", yer_kon:[47.855,18.242] },
 
 // ══════════════════════════════════════════════════════════════════
 // II. OTUZ YIL SAVAŞLARI VE KARŞI-REFORM (1608-1648)
@@ -255,7 +255,7 @@ window.KRONOLOJI_HABSBURG = [
 { kimlik:"m-012654", t:"1663-09-24", b:"Uyvar'ın kaybı", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis", yer_id:"Uyvar",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"Osmanlı ordusu Uyvar'ı (Nové Zámky) aldı ve Habsburg savunma hattı Viyana'ya doğru geriledi. Kalenin düşüşü, Avrupa'da Türk tehdidinin geri döndüğü duygusunu canlandırdı.",
-  kaynak:"depo savaslar.js (1663-09-24) · TDV `uyvar` slug CANLI · TDV `avusturya`: Avusturya \"Uyvar gibi önemli serhad kalelerinden bazılarını elden çıkarmak zorunda\" kaldı" },
+  kaynak:"TDV `uyvar` slug CANLI · TDV `avusturya`: Avusturya \"Uyvar gibi önemli serhad kalelerinden bazılarını elden çıkarmak zorunda\" kaldı", ic_not_kaynak:"depo savaslar.js (1663-09-24)" },
 
 { kimlik:"m-012659", t:"1664-08-01", b:"Sen Gotar (St. Gotthard) zaferi", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["askeri","konu-askeri"],
@@ -275,17 +275,17 @@ window.KRONOLOJI_HABSBURG = [
 { kimlik:"m-012825", t:"1683-07-14", b:"II. Viyana Kuşatmasının başlaması", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Viyana",
   etiket:["askeri","kusatma","konu-askeri"],
   d:"Merzifonlu Kara Mustafa Paşa'nın ordusu Viyana'yı kuşattı; imparator şehri terk etti ve savunma Starhemberg'in elinde iki ay dayandı. Kuşatma, Avrupa'da Kutsal İttifak'ın kurulmasına giden süreci hızlandırdı.",
-  kaynak:"depo savaslar.js (savas_basi 1683-07-14) · TDV `avusturya`" },
+  kaynak:"TDV `avusturya`", ic_not_kaynak:"depo savaslar.js (savas_basi 1683-07-14)" },
 
 { kimlik:"m-012829", t:"1683-09-12", b:"Viyana'nın kurtarılması — Kahlenberg Muharebesi", tur:"savas", onem:5, dunya:5, kapsam:"dis", yer_id:"Viyana",
   etiket:["askeri","ittifak","konu-askeri","konu-diplomasi"],
   d:"Lehistan Kralı Sobieski ile imparatorluk kuvvetlerinin ortak taarruzu kuşatmayı kaldırdı ve Osmanlı ordusu bozguna uğradı. Avusturya ulusal anlatısında 1683, Türk tehdidinin kırıldığı ve Habsburg'un taarruza geçtiği andır. TDV de bunu, Hıristiyan dünyasının Türklere karşı ittifak etmesine vesile olan olay diye anlatır.",
-  kaynak:"TDV `avusturya`: \"II. Viyana Kuşatması ile başlayan… savaşlar, hıristiyan dünyasının Türkler'e karşı ittifak etmesine vesile teşkil etti\" · Die Welt der Habsburger: 1529 ve 1683 Türk savaşlarının iki dönüm noktası · depo savaslar.js" },
+  kaynak:"TDV `avusturya`: \"II. Viyana Kuşatması ile başlayan… savaşlar, hıristiyan dünyasının Türkler'e karşı ittifak etmesine vesile teşkil etti\" · Die Welt der Habsburger: 1529 ve 1683 Türk savaşlarının iki dönüm noktası", ic_not_kaynak:"depo savaslar.js" },
 
 { kimlik:"m-012835", t:"1683-10-09", b:"Parkan zaferi ve Estergon'un geri alınışı", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"Estergon",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Viyana bozgununun ardından takip harekâtı Parkan'da Osmanlı artçısını dağıttı ve Estergon geri alındı. Habsburg taarruzunun ilk somut toprak kazancıdır.",
-  kaynak:"depo savaslar.js (1683-10-09) · TDV `estergon` slug CANLI" },
+  kaynak:"TDV `estergon` slug CANLI", ic_not_kaynak:"depo savaslar.js (1683-10-09)" },
 
 { kimlik:"m-012846", t:"1684-03-05", b:"Kutsal İttifak'ın kurulması", tur:"ittifak", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["ittifak","diplomasi","konu-diplomasi"],
@@ -315,12 +315,12 @@ window.KRONOLOJI_HABSBURG = [
 { kimlik:"m-013033", t:"1697-09-11", b:"Zenta zaferi — Prens Eugen'in yükselişi", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["askeri","konu-askeri"],
   d:"Savoyalı Prens Eugen, Tisa'yı geçmekte olan Osmanlı ordusunu Zenta'da imha etti. TDV bu yenilginin Osmanlı'yı barışa mecbur ettiğini yazar; Avusturya anlatısında ise Eugen'in efsanesi ve imparatorluğun büyük güç hâline gelişi buradan başlar.",
-  kaynak:"TDV `avusturya`: \"Osmanlı ordusunun Zenta'daki mağlûbiyeti (1697), nihayet Türkler'i kayıplarını sineye çekecek bir barışa mecbur\" etti · depo savaslar.js (1697-09-11) · TDV `zenta` slug CANLI", yer_kon:[45.93,20.09] },
+  kaynak:"TDV `avusturya`: \"Osmanlı ordusunun Zenta'daki mağlûbiyeti (1697), nihayet Türkler'i kayıplarını sineye çekecek bir barışa mecbur\" etti · TDV `zenta` slug CANLI", ic_not_kaynak:"depo savaslar.js (1697-09-11)", yer_kon:[45.93,20.09] },
 
 { kimlik:"m-013050", t:"1699-01-26", b:"Karlofça Antlaşması — Macaristan'ın Habsburg'a geçişi", tur:"toprak-kazanc", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["antlasma","toprak-kazanc","diplomasi","konu-askeri","konu-diplomasi"],
   d:"Antlaşmayla Macaristan ve Erdel Habsburg'a bırakıldı; iki yüz yıllık savaşın toprak hesabı kesin biçimde kapandı. TDV bunu Osmanlı-Avrupa ilişkilerinde bir dönüm noktası, gücün Avusturya ve Rusya'ya devri diye anlatır. Habsburg açısından ise imparatorluk, Tuna havzasında büyük bir toprak devleti hâline geldi.",
-  kaynak:"TDV `avusturya`: \"bu antlaşmayla gerileyen Osmanlı gücü yerini Avusturya ve Rusya'ya bırakmıştır\" · depo savaslar.js (1699-01-26) · TDV `karlofca` slug CANLI", yer_id:"Varadin (Petrovaradin)" },
+  kaynak:"TDV `avusturya`: \"bu antlaşmayla gerileyen Osmanlı gücü yerini Avusturya ve Rusya'ya bırakmıştır\" · TDV `karlofca` slug CANLI", ic_not_kaynak:"depo savaslar.js (1699-01-26)", yer_id:"Varadin (Petrovaradin)" },
 
 // ══════════════════════════════════════════════════════════════════
 // IV. BÜYÜK GÜÇ VE VERASET MESELESİ (1700-1740)
@@ -353,17 +353,17 @@ window.KRONOLOJI_HABSBURG = [
 { kimlik:"m-013255", t:"1716-08-05", b:"Varadin (Petrovaradin) zaferi", tur:"savas", onem:3, dunya:3, kapsam:"dis", yer_id:"Varadin (Petrovaradin)",
   etiket:["askeri","konu-askeri"],
   d:"Prens Eugen komutasındaki Avusturya kuvvetleri Osmanlı ordusunu Varadin'de ağır yenilgiye uğrattı. Zafer, ertesi yıl Belgrad'ın alınmasının yolunu açtı.",
-  kaynak:"TDV `avusturya`: \"Prens Eugène idaresindeki Avusturya kuvvetleri…Osmanlı ordusunu Varadin'de ağır bir yenilgiye uğratmış (1716)\" · depo savaslar.js (1716-08-05) · TDV `varadin` slug CANLI" },
+  kaynak:"TDV `avusturya`: \"Prens Eugène idaresindeki Avusturya kuvvetleri…Osmanlı ordusunu Varadin'de ağır bir yenilgiye uğratmış (1716)\" · TDV `varadin` slug CANLI", ic_not_kaynak:"depo savaslar.js (1716-08-05)" },
 
 { kimlik:"m-013270", t:"1717-08-18", b:"Belgrad'ın alınması", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"Belgrad",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Prens Eugen Belgrad'ı aldı; kale, Habsburg için Tuna'nın güneyine açılan kapıydı. Avusturya halk belleğinde bu sefer, Eugen'i konu alan türküler ve baskılarla uzun süre yaşadı.",
-  kaynak:"TDV `avusturya`: \"Belgrad tekrar Avusturya'nın eline geçmiştir\" · depo savaslar.js (1717-08-18) · TDV `belgrad` slug CANLI" },
+  kaynak:"TDV `avusturya`: \"Belgrad tekrar Avusturya'nın eline geçmiştir\" · TDV `belgrad` slug CANLI", ic_not_kaynak:"depo savaslar.js (1717-08-18)" },
 
 { kimlik:"m-013279", t:"1718-07-21", b:"Pasarofça Antlaşması — imparatorluğun en geniş sınırı", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"],
   d:"Tımışvar, Belgrad, kuzey Sırbistan ve Küçük Eflak Habsburg'a bırakıldı. İmparatorluğun güneydoğudaki sınırı tarihindeki en uzak noktaya ulaştı; bu genişleme yirmi bir yıl sürecekti.",
-  kaynak:"TDV `avusturya`: \"Tımışvar ve Belgrad Avusturya'ya bırakılmakta\" · depo savaslar.js (1718-07-21) · TDV `pasarofca-antlasmasi` slug CANLI · TDV `temesvar` slug CANLI", yer_kon:[44.62,21.19] },
+  kaynak:"TDV `avusturya`: \"Tımışvar ve Belgrad Avusturya'ya bırakılmakta\" · TDV `pasarofca-antlasmasi` slug CANLI · TDV `temesvar` slug CANLI", ic_not_kaynak:"depo savaslar.js (1718-07-21)", yer_kon:[44.62,21.19] },
 
 { kimlik:"m-013292", odak_yer:["Viyana","Prag","Bratislava"], t:"1720-01-01", b:"Pragmatik Yaptırım'ın eyalet meclislerince kabulü", tur:"reform", onem:3, dunya:1, kapsam:"ic", yer_id:"", kapsam_genis:true,
   etiket:["anayasa","diplomasi","konu-idari","konu-diplomasi","konu-islahat","konu-hukuk"],
@@ -387,7 +387,7 @@ window.KRONOLOJI_HABSBURG = [
 { kimlik:"m-013537", t:"1739-09-18", b:"Belgrad Antlaşması — Pasarofça kazançlarının kaybı", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis", yer_id:"Belgrad",
   etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
   d:"Avusturya, Pasarofça'da kazandığı yerleri ve Belgrad'ı geri verdi. Tuna'nın güneyindeki Habsburg genişlemesi burada durdu ve bir daha kalıcı biçimde aşılamadı.",
-  kaynak:"TDV `avusturya`: Avusturya \"Pasarofça'da kazandığı yerleri…ve Belgrad'ı geri vermiştir\" · depo savaslar.js (1739-09-18)" },
+  kaynak:"TDV `avusturya`: Avusturya \"Pasarofça'da kazandığı yerleri…ve Belgrad'ı geri vermiştir\"", ic_not_kaynak:"depo savaslar.js (1739-09-18)" },
 
 // ══════════════════════════════════════════════════════════════════
 // V. MARIA THERESIA VE II. JOSEPH (1740-1790)
@@ -475,7 +475,7 @@ window.KRONOLOJI_HABSBURG = [
 { kimlik:"m-014075", t:"1788-02-09", b:"Son Osmanlı-Habsburg savaşının başlaması", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["askeri","konu-askeri"],
   d:"II. Joseph, Rusya'nın müttefiki olarak Osmanlı'ya savaş açtı. Savaş beklenen sonucu vermedi ve imparatorun iç reformlarına duyulan tepkiyle birleşerek saltanatının sonunu gölgeledi.",
-  kaynak:"depo savaslar.js (savas_basi 1788-02-09) · TDV `avusturya`", yer_id:"İstanbul" },
+  kaynak:"TDV `avusturya`", ic_not_kaynak:"depo savaslar.js (savas_basi 1788-02-09)", yer_id:"İstanbul" },
 
 { kimlik:"m-014129", t:"1790-02-20", b:"II. Joseph'in ölümü ve reformların geri alınması", tur:"hanedan", onem:4, dunya:1, kapsam:"ic", yer_id:"Viyana",
   etiket:["hanedan","reform","isyan","konu-kisiler","konu-isyan","konu-hanedan","konu-islahat"],
@@ -485,7 +485,7 @@ window.KRONOLOJI_HABSBURG = [
 { kimlik:"m-014160", t:"1791-08-04", b:"Ziştovi Antlaşması — son Osmanlı-Habsburg barışı", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["antlasma","diplomasi","konu-diplomasi"],
   d:"Savaş öncesi sınıra dönülerek imzalanan antlaşma, iki devlet arasındaki savaşlar çağını kapattı. TDV bunu açıkça \"son Avusturya-Osmanlı savaşı\" diye niteler; bundan sonra Viyana, Osmanlı'yı yıkılmaması gereken bir denge unsuru olarak görecektir.",
-  kaynak:"TDV `avusturya`: \"Ziştovi Antlaşması ile biten savaş, son Avusturya-Osmanlı savaşı olmuştur\" · depo savaslar.js (1791-08-04)", yer_kon:[43.6167,25.35] },
+  kaynak:"TDV `avusturya`: \"Ziştovi Antlaşması ile biten savaş, son Avusturya-Osmanlı savaşı olmuştur\"", ic_not_kaynak:"depo savaslar.js (1791-08-04)", yer_kon:[43.6167,25.35] },
 
 // ══════════════════════════════════════════════════════════════════
 // VI. FRANSIZ SAVAŞLARI VE İMPARATORLUĞUN İLANI (1792-1815)
@@ -658,7 +658,7 @@ window.KRONOLOJI_HABSBURG = [
 { kimlik:"m-016160", t:"1878-07-13", b:"Berlin Kongresi — Bosna-Hersek'in işgal ve idare yetkisi", tur:"toprak-kazanc", onem:4, dunya:4, kapsam:"dis", yer_id:"Berlin",
   etiket:["diplomasi","toprak-kazanc","konu-askeri","konu-diplomasi"],
   d:"Avusturya-Macaristan, Balkanlar'da Rus üstünlüğünü dengelemek üzere Bosna-Hersek'i işgal ve idare etme hakkını aldı. Toprak hukuken Osmanlı'da kaldı; bu ikili durum otuz yıl sürecek ve 1908 krizini doğuracaktı.",
-  kaynak:"Die Welt der Habsburger, 'Okkupation Bosniens 1878': Avusturya-Macaristan, Balkanlar'da Rus üstünlüğünü dengelemek için Bosna-Hersek'i işgal ve idare hakkını aldı · TDV `bosna-hersek` slug CANLI · Dikkat: GÜN DOĞRULANMADI (mevcut künyenin tarihi korundu)" },
+  kaynak:"Die Welt der Habsburger, 'Okkupation Bosniens 1878': Avusturya-Macaristan, Balkanlar'da Rus üstünlüğünü dengelemek için Bosna-Hersek'i işgal ve idare hakkını aldı · TDV `bosna-hersek` slug CANLI · Dikkat: GÜN DOĞRULANMADI", ic_not_kaynak:"(mevcut künyenin tarihi korundu)" },
 
 { kimlik:"m-016197", t:"1879-10-07", b:"Zweibund — Almanya ile ittifak", tur:"ittifak", onem:4, dunya:3, kapsam:"dis", yer_id:"Viyana",
   etiket:["ittifak","diplomasi","konu-diplomasi"],
@@ -692,7 +692,7 @@ window.KRONOLOJI_HABSBURG = [
 { kimlik:"m-016950", t:"1914-07-28", b:"Sırbistan'a savaş ilanı — I. Dünya Savaşı'nın başlaması", tur:"savas", onem:5, dunya:5, kapsam:"dis", yer_id:"Viyana",
   etiket:["savas-ilani","askeri","konu-askeri"],
   d:"İmparator Franz Joseph Sırbistan'a savaş ilanını imzaladı ve bu, I. Dünya Savaşı'nı başlattı. TDV, suikastın savaş ilanını kaçınılmaz kıldığını yazar; Avusturya tarihyazımında ise kararın kaçınılmaz olup olmadığı hâlâ tartışmalıdır — ww1 portalı bu tartışmayı \"o gün yönetenlerin akılsızlığı\" başlığı altında işler.",
-  kaynak:"Der Erste Weltkrieg (ww1.habsburger.net), 'Die Kriegserklärung' ve 'Die Torheit der damals Regierenden': Franz Joseph 1914'te Sırbistan'a savaş ilanını imzaladı, bu I. Dünya Savaşı'nı tetikledi · TDV `avusturya` · Dikkat: GÜN DOĞRULANMADI (mevcut künyenin tarihi korundu)" },
+  kaynak:"Der Erste Weltkrieg (ww1.habsburger.net), 'Die Kriegserklärung' ve 'Die Torheit der damals Regierenden': Franz Joseph 1914'te Sırbistan'a savaş ilanını imzaladı, bu I. Dünya Savaşı'nı tetikledi · TDV `avusturya` · Dikkat: GÜN DOĞRULANMADI", ic_not_kaynak:"(mevcut künyenin tarihi korundu)" },
 
 { kimlik:"m-017172", t:"1916-11-21", b:"Franz Joseph'in ölümü", tur:"hanedan", onem:4, dunya:3, kapsam:"ic", yer_id:"Viyana",
   etiket:["hanedan","konu-kisiler","konu-hanedan"],
@@ -702,6 +702,6 @@ window.KRONOLOJI_HABSBURG = [
 { kimlik:"m-017378", t:"1918-11-11", b:"I. Karl'ın devlet işlerinden çekilmesi ve monarşinin sonu", tur:"son", onem:5, dunya:5, kapsam:"ic", yer_id:"Viyana",
   etiket:["anayasa","hanedan","konu-siyasi","konu-hanedan","konu-islahat","konu-hukuk"],
   d:"Savaşın kaybedilmesiyle imparatorluk halklarına ayrıldı ve I. Karl devlet işlerine katılmaktan çekildiğini açıkladı; ertesi gün Avusturya cumhuriyet ilan etti. Habsburg monarşisi Kasım 1918'de sona erdi — 1526'da Mohaç'ta kurulan miras dört yüz doksan iki yıl sonra dağıldı.",
-  kaynak:"Der Erste Weltkrieg / Die Welt der Habsburger: \"In November 1918, the Habsburg monarchy came to an end\" · TDV `avusturya`: \"Savaş her iki imparatorluğun da yıkılması ile sonuçlanmış\" · Dikkat: GÜN DOĞRULANMADI (mevcut künyenin tarihi korundu)" },
+  kaynak:"Der Erste Weltkrieg / Die Welt der Habsburger: \"In November 1918, the Habsburg monarchy came to an end\" · TDV `avusturya`: \"Savaş her iki imparatorluğun da yıkılması ile sonuçlanmış\" · Dikkat: GÜN DOĞRULANMADI", ic_not_kaynak:"(mevcut künyenin tarihi korundu)" },
 
 ];

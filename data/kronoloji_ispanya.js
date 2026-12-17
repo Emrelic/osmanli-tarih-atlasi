@@ -87,7 +87,7 @@ window.KRONOLOJI_ISPANYA = [
 { kimlik:"m-008313", t:"1340-10-30", b:"Río Salado Savaşı — Merînî-Nasrî ittifakının kesin yenilgisi", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Kastilya, Aragon ve Portekiz müttefik kuvvetleri, Gırnata Emirliği ile onu destekleyen Fas Merînî ordusunu Río Salado'da ağır yenilgiye uğrattı. Yenilgi, Kuzey Afrika hanedanlarının İber yarımadasına asker çıkarmasının fiilen son örneğiydi ve Gırnata'yı 150 yıl boyunca dış yardımdan yoksun bıraktı.",
-  kaynak:"TDV `nasriler` maddesi (aynı olay `data/devletler.js` içindeki `granada` künyesinde de kayıtlı) · standart akademik kaynak (Kamen)", yer_kon:[36.05,-5.65] },
+  kaynak:"TDV `nasriler` maddesi · standart akademik kaynak (Kamen)", ic_not_kaynak:"(aynı olay `data/devletler.js` içindeki `granada` künyesinde de kayıtlı)", yer_kon:[36.05,-5.65] },
 
 { kimlik:"m-008839", t:"1385-08-14", b:"Aljubarrota Savaşı — Portekiz bağımsızlığı Kastilya karşısında pekişti", tur:"savas", onem:2, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["askeri","konu-askeri"],
@@ -128,7 +128,7 @@ window.KRONOLOJI_ISPANYA = [
 { kimlik:"m-010220", t:"1492-01-02", b:"Gırnata'nın düşüşü — Endülüs'te sekiz asırlık İslâm hâkimiyeti sona erdi", tur:"toprak-kazanc", onem:5, dunya:4, kapsam:"dis", yer_id:"Granada",
   etiket:["askeri","toprak-kazanc","din","konu-askeri","konu-din"],
   d:"On yıllık kuşatma savaşının ardından son Nasrî emiri Ebû Abdullah (Boabdil), Gırnata'yı Katolik krallara teslim etti.", ic_not_d:"TDV `endulus` maddesi bunu \\\"İslâm hâkimiyetinin Endülüs'teki en son kalesi de düşmüş oldu\\\" diye özetler; Osmanlı donanması (Kemal Reis) sonraki yıllarda kaçan müslümanları Kuzey Afrika'ya taşıdı.",
-  kaynak:"TDV `endulus`: \"1492'de teslim olmak zorunda kaldılar\" (gövdesi OKUNDU) · `data/devletler.js` `granada` künyesi" },
+  kaynak:"TDV `endulus`: \"1492'de teslim olmak zorunda kaldılar\" (gövdesi OKUNDU)", ic_not_kaynak:"`data/devletler.js` `granada` künyesi" },
 
 { kimlik:"m-010221", odak_yer:["Granada"], t:"1492-03-31", b:"Alhambra Fermanı — Yahudilerin sürgünü", tur:"din", onem:5, dunya:4, kapsam:"ic", yer_id:"", kapsam_genis:true,
   etiket:["din","sosyal","kriz","konu-siyasi","konu-din","konu-sosyal","konu-demografi"],
@@ -267,7 +267,7 @@ window.KRONOLOJI_ISPANYA = [
 { kimlik:"m-010967", t:"1535-07-21", b:"Şarlken Tunus Seferi — şehir geri alındı, İspanyol garnizonu kuruldu", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Tunus",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Şarlken bizzat komuta ettiği büyük bir donanmayla Tunus'u geri aldı, eski Hafsî hükümdarı Mevlây Hasan'ı vasal olarak tahta oturttu ve limanı koruyan Halkulvâdî (La Goletta) kalesine İspanyol garnizonu yerleştirdi. Zafer Avrupa'da büyük yankı uyandırdı ama Osmanlı'nın Akdeniz'deki ağırlığını kalıcı olarak kıramadı.",
-  kaynak:"TDV `barbaros-hayreddin-pasa` (dolaylı, Tunus'un kaybı bağlamında) · `data/devletler.js` `ispanya` künyesi (tarih korunuyor)" },
+  kaynak:"TDV `barbaros-hayreddin-pasa` (dolaylı, Tunus'un kaybı bağlamında)", ic_not_kaynak:"`data/devletler.js` `ispanya` künyesi (tarih korunuyor)" },
 
 { kimlik:"m-011027", t:"1538-09-28", b:"Preveze Deniz Savaşı — Osmanlı'nın Akdeniz'de üstünlüğü", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Preveze",
   etiket:["askeri","toprak-kayip","konu-askeri"],
@@ -344,7 +344,7 @@ window.KRONOLOJI_ISPANYA = [
 { kimlik:"m-011543", t:"1571-10-07", b:"İnebahtı Deniz Savaşı — Kutsal İttifak donanmasının zaferi", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"İnebahtı",
   etiket:["askeri","kusatma","konu-askeri"],
   d:"İspanya, Venedik ve Papalık'ın oluşturduğu Kutsal İttifak donanması, Don Juan de Austria komutasında Osmanlı filosunu İnebahtı'da imha etti; İspanyol gemileri filonun en büyük tek unsuruydu. TDV'nin kaydına göre savaş 7 Ekim 1571'de İnebahtı körfezinde gerçekleşti; zafer sembolik önemine rağmen Kıbrıs'ı geri kazandırmadı ve Osmanlı donanması bir yıl içinde yeniden inşa edildi.",
-  kaynak:"TDV `inebahti-deniz-savasi` (eski slug `inebahti-savasi` ölü, HTTP 302; canlı karşılık başlık aramasıyla bulundu — UMIT-W49 6 Ekim 2026): 1571 yılının 7 Ekim günü İnebahtı körfezinde Osmanlı donanması ile müttefik Hıristiyan filoları arasında gerçekleşen deniz savaşı — Dikkat: TIRNAK KALDIRILDI (tırnak yalnız TDV gövdesinden birebir alıntıyı gösterir): bu ifade canlı gövdede BİREBİR YOK. Gövdenin tarih cümlesi: 'İki donanma 17 Cemâziyelevvel 979’da (7 Ekim 1571) İnebahtı körfezinde karşı karşıya geldi'. Eski 'gövdesi OKUNDU' ibaresi ölü slug için geçersizdi, kaldırıldı · `data/kronoloji_venedik.js` ile BİREBİR hizalı (t ve dunya aynı)" },
+  kaynak:"TDV `inebahti-deniz-savasi` (eski slug `inebahti-savasi` ölü, HTTP 302; canlı karşılık başlık aramasıyla bulundu — UMIT-W49 6 Ekim 2026): 1571 yılının 7 Ekim günü İnebahtı körfezinde Osmanlı donanması ile müttefik Hıristiyan filoları arasında gerçekleşen deniz savaşı — Dikkat: TIRNAK KALDIRILDI (tırnak yalnız TDV gövdesinden birebir alıntıyı gösterir): bu ifade canlı gövdede BİREBİR YOK. Gövdenin tarih cümlesi: 'İki donanma 17 Cemâziyelevvel 979’da (7 Ekim 1571) İnebahtı körfezinde karşı karşıya geldi'. Eski 'gövdesi OKUNDU' ibaresi ölü slug için geçersizdi, kaldırıldı", ic_not_kaynak:"`data/kronoloji_venedik.js` ile BİREBİR hizalı (t ve dunya aynı)" },
 
 { kimlik:"m-011578", t:"1573-10-10", b:"İspanya Tunus'u yeniden ele geçirdi", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"Tunus",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
@@ -354,7 +354,7 @@ window.KRONOLOJI_ISPANYA = [
 { kimlik:"m-011591", t:"1574-09-12", gun:"12 Eylül 1574 Tunus (TDV); Halkulvâdî 24 Ağustos 1574", b:"Osmanlı Tunus'u kesin olarak geri aldı", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis", yer_id:"Tunus",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"Koca Sinan Paşa ile Kaptanıderyâ Kılıç Ali Paşa kumandasındaki Osmanlı donanması önce Halkulvâdî kalesini (24 Ağustos), altı günlük muhasaradan sonra da Tunus'u aldı; kısa süreli İspanyol hâkimiyeti sona erdi. Şehir bundan sonra üç asır boyunca Osmanlı'ya bağlı bir ocaklık olarak kaldı ve bu tarih İspanya'nın Kuzey Afrika'daki genişleme hırsının fiilen sonu sayılır.",
-  kaynak:"TDV `tunus`: Halkulvâdî 6 Cemâziyelevvel 982 (24 Ağustos 1574); \"12 Eylül 1574'te Tunus'u geri aldı\" · (eski dayanak atlas kaydıydı, kaldırıldı)" },
+  kaynak:"TDV `tunus`: Halkulvâdî 6 Cemâziyelevvel 982 (24 Ağustos 1574); \"12 Eylül 1574'te Tunus'u geri aldı\" ·", ic_not_kaynak:"(eski dayanak atlas kaydıydı, kaldırıldı)" },
 
 { kimlik:"m-011621", t:"1577-01-01", b:"El Greco Toledo'ya yerleşti", tur:"kultur", onem:2, dunya:2, kapsam:"ic", yer_id:"Toledo",
   etiket:["kultur","kultur","konu-kultur"],
@@ -861,7 +861,7 @@ window.KRONOLOJI_ISPANYA = [
 { kimlik:"m-013655", t:"1752-04-12", b:"San Fernando Güzel Sanatlar Akademisi'nin kuruluşu", tur:"kultur", onem:2, dunya:1, kapsam:"ic", yer_id:"Madrid",
   etiket:["kultur","kultur","konu-kultur"],
   d:"Ferdinand VI'nın fermanıyla kurulan akademi, resim, heykel ve mimarlık eğitimini devlet gözetiminde kurumsallaştırdı; 18. yüzyıl sonunda Goya'nın da hocalık yaptığı kurum, modern İspanyol sanat eğitiminin temelini attı.",
-  kaynak:"Real Academia de Bellas Artes de San Fernando, Dosier de prensa (2021) s.6 — kurumun resmî belgesi (EMRELİC okuması) — ««La Academia fue inaugurada oficialmente el 12 de abril de 1752»» (KASA SALI kuyruğu L2-269; KASA PAZAR 4 Kasım 2026) · önceki: standart akademik kaynak" },
+  kaynak:"Real Academia de Bellas Artes de San Fernando, Dosier de prensa (2021) s.6 — kurumun resmî belgesi — ««La Academia fue inaugurada oficialmente el 12 de abril de 1752»» (KASA SALI kuyruğu L2-269; KASA PAZAR 4 Kasım 2026) · önceki: standart akademik kaynak", ic_not_kaynak:"(EMRELİC okuması)" },
 
 { kimlik:"m-013983", t:"1781-01-01", b:"Real Jardín Botánico'nun (Kraliyet Botanik Bahçesi) bugünkü yerine taşınması", tur:"bilim", onem:2, dunya:1, kapsam:"ic", yer_id:"Madrid",
   etiket:["bilim","konu-bilim"],

@@ -291,7 +291,7 @@ window.YER_YAMA_ITALYA = [
   yer_id:"Ferrara",
   kaynak:"Ilhak edilen sehir Ferrara — standart akademik cografi referans + maddenin kendi kaynak alani" },
 
-{ dosya:"kronoloji_italya.js", t:"1859-01-01",
+{ dosya:"kronoloji_italya.js", t:"1860-03-18",
   b:"Modena'nın Sardinya-Piyemonte'ye katılması",
   yer_id:"Modena",
   kaynak:"Katilim karari Modena'da alindi — standart akademik cografi referans + maddenin kendi kaynak alani" },

@@ -127,7 +127,7 @@ window.KRONOLOJI_MACARISTAN = [
   etiket:["hanedan","hukumdar","konu-siyasi","konu-hanedan"],
   yer_id:"",
   d:"Rákos mecliste soyluların çoğunluğu Anjoulu Károly Róbert'i tanıdı; taç giyme töreni asıl kutsal taçla ancak 1310'da tamamlanabildi çünkü taç bir süre rakip beylerin elindeydi. Anjou hanedanı merkezî otoriteyi yeniden kurmaya girişti.",
-  kaynak:"akademik: Engel (2001), s. 124-131 · daha önce künyede 1308-06-15 yazılıydı, kaynaksızdı; D2c'de bu maddenin gününe çekilmişti; mükerrer olarak kaldırıldı", yer_id:"Peşte" },
+  kaynak:"akademik: Engel (2001), s. 124-131; D2c'de bu maddenin gününe çekilmişti; mükerrer olarak kaldırıldı", ic_not_kaynak:"daha önce künyede 1308-06-15 yazılıydı, kaynaksızdı", yer_id:"Peşte" },
 
 { kimlik:"m-008012", t:"1312-06-15", devlet:"macaristan", b:"Rozgony Muharebesi — Csák Máté'nin gücünün kırılması", tur:"savas", onem:4, dunya:1, kapsam:"ic",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
@@ -389,7 +389,7 @@ window.KRONOLOJI_MACARISTAN = [
   etiket:["askeri","hanedan","toprak-kayip","son","konu-askeri","konu-siyasi","konu-hanedan"],
   yer_id:"Mohaç",
   d:"Kanuni Sultan Süleyman'ın ordusu, II. Lajos'un komutasındaki Macar ordusunu iki saatten kısa bir sürede yok etti; kral, savaş alanından kaçarken bir bataklıkta boğularak öldü, Macar soylu ve din adamlarının büyük bölümü savaş meydanında can verdi. Bu yenilgiyle 895'ten beri süregelen bağımsız Macar krallığı fiilen sona erdi ve ülke üç asır sürecek bir bölünme ve yabancı hâkimiyeti dönemine girdi.",
-  kaynak:"TDV `mohac`: II. Lajos'un ordusunun ağır bir bozguna uğradığı, kralın kaçarken öldüğü, Macaristan'ın bu yenilgiyle merkezî otoritesini yitirdiği anlatılır · depo savaslar.js (1526-08-29)" },
+  kaynak:"TDV `mohac`: II. Lajos'un ordusunun ağır bir bozguna uğradığı, kralın kaçarken öldüğü, Macaristan'ın bu yenilgiyle merkezî otoritesini yitirdiği anlatılır", ic_not_kaynak:"depo savaslar.js (1526-08-29)" },
 
 // ══════════════════════════════════════════════════════════════════
 // VI. ÜÇE BÖLÜNME — KRALİYET MACARİSTANI, BUDİN EYALETİ, ERDEL (1526-1606)
@@ -435,7 +435,7 @@ window.KRONOLOJI_MACARISTAN = [
   etiket:["askeri","kusatma","olum","konu-askeri","konu-kisiler","konu-hukuk"],
   yer_id:"",
   d:"Zrínyi Miklós komutasındaki küçük garnizon, aylar süren kuşatmaya direndikten sonra son bir çıkışla neredeyse tamamen yok oldu; kale düşmeden hemen önce Kanuni Sultan Süleyman ordugâhında yaşlılıktan öldü, ölümü savaş bitene dek gizli tutuldu. Zrínyi'nin direnişi Macar-Hırvat millî hafızasında Eğri'ninkine benzer bir kahramanlık efsanesine dönüştü.",
-  kaynak:"TDV `suleyman-i` (sayfa okundu, KRONO-ORTA-AVRUPA-0929): \"20-21 Safer 974 (6-7 Eylül 1566) gecesi hayata gözlerini yumdu\" · TDV `sigetvar`: kuşatmanın 5 Ağustos 1566'da başladığını ve 5 Eylül'de açılan lağımı anlatır, düşüş günü vermez · Düzeltme: önceki gün 1566-09-08 TDV sigetvar'a dayandırılmıştı ama o maddede 8 Eylül YOK; çekirdek olaylar.js 1566-09-07 ile hizalandı", yer_id:"Zigetvar" },
+  kaynak:"TDV `suleyman-i` (sayfa okundu, KRONO-ORTA-AVRUPA-0929): \"20-21 Safer 974 (6-7 Eylül 1566) gecesi hayata gözlerini yumdu\" · TDV `sigetvar`: kuşatmanın 5 Ağustos 1566'da başladığını ve 5 Eylül'de açılan lağımı anlatır, düşüş günü vermez · Düzeltme: önceki gün 1566-09-08 TDV sigetvar'a dayandırılmıştı ama o maddede 8 Eylül YOK", ic_not_kaynak:"çekirdek olaylar.js 1566-09-07 ile hizalandı", yer_id:"Zigetvar" },
 
 { kimlik:"m-011539", t:"1571-08-16", devlet:"erdel", b:"Torda Edikti — Erdel'de din özgürlüğünün yasalaşması", tur:"kanun", onem:4, dunya:1, kapsam:"ic",
   etiket:["din","kanun","konu-din","konu-hukuk"],
@@ -721,7 +721,7 @@ window.KRONOLOJI_MACARISTAN = [
   etiket:["isyan","kanun","kultur","konu-isyan","konu-kultur","konu-hukuk"],
   yer_id:"Peşte",
   d:"Petőfi Sándor ve genç radikallerin önderliğinde Pest sokaklarına dökülen kalabalık, sansürsüz bir matbaadan '12 Nokta' bildirisini bastı ve basın özgürlüğünü fiilen ilan etti; aynı gün Viyana'daki devrimin haberiyle birleşen bu hareket, Macaristan'ı Habsburg tarihinin en köklü anayasal dönüşümüne sürükledi.",
-  kaynak:"akademik: Kontler (2002), s. 224-226 — bkz. `kronoloji_habsburg.js` 1848-03-13 Viyana Mart Devrimi (dunya:4), Pest 03-15 ayrı ve bağımsız bir olay" },
+  kaynak:"akademik: Kontler (2002), s. 224-226", ic_not_kaynak:"bkz. `kronoloji_habsburg.js` 1848-03-13 Viyana Mart Devrimi (dunya:4), Pest 03-15 ayrı ve bağımsız bir olay" },
 
 { kimlik:"m-015444", t:"1848-04-11", devlet:"macaristan-habsburg", b:"Nisan Yasaları'nın (April Laws) onaylanması", tur:"kanun", onem:5, dunya:4, kapsam:"ic",
   etiket:["kanun","reform","konu-islahat","konu-hukuk"],
@@ -745,13 +745,13 @@ window.KRONOLOJI_MACARISTAN = [
   etiket:["son","isyan","hukumdar","darbe-siyasi","konu-siyasi","konu-isyan","konu-darbe","konu-hanedan"],
   yer_id:"",
   d:"Debrecen'e sığınan Macar Meclisi, Kossuth Lajos'un önerisiyle Habsburg hanedanını tahttan indirdiğini ve Macaristan'ın bağımsız bir devlet olduğunu ilan etti; Kossuth 'kormányzó-elnök' (naip-başkan) seçildi. Bu radikal adım uluslararası tanınma getirmedi ve Rus askerî müdahalesini kaçınılmaz kıldı.",
-  kaynak:"akademik: Kontler (2002), s. 230-231 — bkz. `kronoloji_habsburg.js` aynı tarih, dunya:2 (BİREBİR aynı olay)", yer_kon:[47.5316,21.6273] },
+  kaynak:"akademik: Kontler (2002), s. 230-231", ic_not_kaynak:"bkz. `kronoloji_habsburg.js` aynı tarih, dunya:2 (BİREBİR aynı olay)", yer_kon:[47.5316,21.6273] },
 
 { kimlik:"m-015488", t:"1849-08-13", devlet:"macaristan-habsburg", b:"Világos'ta teslim — ayaklanmanın Rus yardımıyla bastırılması", tur:"savas", onem:5, dunya:3, kapsam:"ic",
   etiket:["askeri","son","konu-askeri","konu-siyasi","konu-isyan"],
   yer_id:"",
   d:"Çar I. Nikolay'ın gönderdiği 200.000 kişilik Rus ordusunun da katılımıyla Macar direnişi çöktü; General Görgei Artúr ordusunu Rus kuvvetlerine (Habsburg'a değil) teslim etti. On beş ay süren bağımsızlık savaşı böyle son buldu ve ülkeyi on yıl sürecek bir neo-mutlakiyet dönemine soktu.",
-  kaynak:"akademik: Kontler (2002), s. 231-232 — bkz. `kronoloji_habsburg.js` aynı olay, dunya:3 (BİREBİR aynı)", yer_kon:[46.2667,21.6667] },
+  kaynak:"akademik: Kontler (2002), s. 231-232", ic_not_kaynak:"bkz. `kronoloji_habsburg.js` aynı olay, dunya:3 (BİREBİR aynı)", yer_kon:[46.2667,21.6667] },
 
 { kimlik:"m-015492", t:"1849-10-06", devlet:"macaristan-habsburg", b:"Aradi Vértanúk — on üç Macar generalinin idamı", tur:"olum", onem:5, dunya:2, kapsam:"ic",
   etiket:["darbe","olum","isyan","konu-kisiler","konu-isyan","konu-darbe"],
@@ -779,7 +779,7 @@ window.KRONOLOJI_MACARISTAN = [
   etiket:["askeri","kriz","konu-askeri","konu-siyasi"],
   yer_id:"",
   d:"İtalya'daki bozgun, Viyana'nın malî ve siyasî krizini derinleştirdi; Macaristan'da pasif direniş siyaseti bu zayıflamadan güç alarak anayasal müzakere zeminini genişletti — Ausgleich'a giden sürecin ilk ciddi kırılma noktalarından biriydi.",
-  kaynak:"akademik: Kontler (2002), s. 236 — bkz. `kronoloji_habsburg.js` aynı tarih, dunya:4", yer_kon:[45.3833,10.7667] },
+  kaynak:"akademik: Kontler (2002), s. 236", ic_not_kaynak:"bkz. `kronoloji_habsburg.js` aynı tarih, dunya:4", yer_kon:[45.3833,10.7667] },
 
 { kimlik:"m-015736", t:"1861-04-02", devlet:"macaristan-habsburg", b:"Deák Ferenc'in 'Húsvéti cikk' (Paskalya Makalesi) ile uzlaşma çerçevesini önermesi", tur:"siyaset", onem:4, dunya:2, kapsam:"ic",
   etiket:["siyaset","diplomasi","konu-siyasi","konu-diplomasi"],
@@ -791,7 +791,7 @@ window.KRONOLOJI_MACARISTAN = [
   etiket:["askeri","kriz","konu-askeri","konu-siyasi"],
   yer_id:"",
   d:"Prusya karşısındaki ağır yenilgi, Habsburg monarşisinin Almanya'daki üstünlüğünü bitirirken Viyana'yı Macaristan'la bir an önce anlaşmaya zorladı; savaş sonrası müzakereler sekiz ay içinde Ausgleich'ı doğurdu.",
-  kaynak:"akademik: Kontler (2002), s. 238-239 — bkz. `kronoloji_habsburg.js` aynı tarih, dunya:4", yer_kon:[50.2092,15.8328] },
+  kaynak:"akademik: Kontler (2002), s. 238-239", ic_not_kaynak:"bkz. `kronoloji_habsburg.js` aynı tarih, dunya:4", yer_kon:[50.2092,15.8328] },
 
 { kimlik:"m-015869", t:"1867-02-17", devlet:"macaristan-habsburg", b:"Andrássy Gyula'nın Macaristan başbakanı olması", tur:"hukumdar", onem:4, dunya:1, kapsam:"ic",
   etiket:["hukumdar","idari","konu-idari","konu-hanedan"],
@@ -803,7 +803,7 @@ window.KRONOLOJI_MACARISTAN = [
   etiket:["bolunme","reform","kanun","konu-siyasi","konu-islahat","konu-hukuk"],
   yer_id:"",
   d:"Deák'ın formülü üzerine kurulan uzlaşma, Macaristan'ı ortak hükümdar, ortak dışişleri-savunma-maliye altında ama kendi meclisi, hükümeti ve iç idaresiyle Avusturya'nın tam eşit ortağı yaptı; on sekiz yıllık mutlakiyetçi ilhaktan sonra Macaristan tarihinin en köklü dönüşümlerinden biri gerçekleşti.",
-  kaynak:"akademik: Kontler (2002), s. 240-241 — bkz. `kronoloji_habsburg.js` aynı olay, dunya:2 (BİREBİR aynı)", yer_id:"Viyana" },
+  kaynak:"akademik: Kontler (2002), s. 240-241", ic_not_kaynak:"bkz. `kronoloji_habsburg.js` aynı olay, dunya:2 (BİREBİR aynı)", yer_id:"Viyana" },
 
 { kimlik:"m-015878", t:"1867-06-08", devlet:"macaristan-habsburg", b:"I. Ferenc József'in Budin'de Macar kralı olarak taç giymesi", tur:"hukumdar", onem:4, dunya:1, kapsam:"ic",
   etiket:["hukumdar","konu-hanedan"],
@@ -843,7 +843,7 @@ window.KRONOLOJI_MACARISTAN = [
   etiket:["ekonomi","kriz","konu-siyasi","konu-ekonomi"],
   yer_id:"",
   d:"Viyana'daki spekülatif çöküş kısa sürede Peşte borsasına ve genç Macar bankacılık sektörüne de yayıldı; kriz, yeni birleşen Budapeşte'nin ilk büyük malî sınavı oldu ve daha ihtiyatlı bir sermaye piyasası düzenlemesine yol açtı.",
-  kaynak:"akademik: Kontler (2002), s. 249 — bkz. `kronoloji_habsburg.js` aynı tarih, dunya:3 (BİREBİR aynı)", yer_id:"Viyana" },
+  kaynak:"akademik: Kontler (2002), s. 249", ic_not_kaynak:"bkz. `kronoloji_habsburg.js` aynı tarih, dunya:3 (BİREBİR aynı)", yer_id:"Viyana" },
 
 { kimlik:"m-016043", t:"1873-11-17", devlet:"macaristan-habsburg", b:"Buda, Óbuda ve Pest'in birleşerek Budapeşte'yi oluşturması", tur:"idari", onem:5, dunya:2, kapsam:"ic",
   etiket:["idari","kurulus","kultur","konu-siyasi","konu-idari","konu-kultur"],
@@ -903,7 +903,7 @@ window.KRONOLOJI_MACARISTAN = [
   etiket:["askeri","siyaset","konu-askeri","konu-siyasi"],
   yer_id:"",
   d:"Macar Başbakanı Tisza István, hükümet toplantılarında savaşa en son razı olan isim olsa da nihayetinde savaş kararını destekledi; Macaristan, ortak ordu içindeki geniş askere alma katkısıyla Birinci Dünya Savaşı'na tam olarak girdi.",
-  kaynak:"akademik: Kontler (2002), s. 265-266 — bkz. `kronoloji_habsburg.js` aynı olay, dunya:5 (BİREBİR aynı)", yer_kon:[47.7113,13.6221], yer_id:"Viyana" },
+  kaynak:"akademik: Kontler (2002), s. 265-266", ic_not_kaynak:"bkz. `kronoloji_habsburg.js` aynı olay, dunya:5 (BİREBİR aynı)", yer_kon:[47.7113,13.6221], yer_id:"Viyana" },
 
 { kimlik:"m-017364", t:"1918-10-31", devlet:"macaristan-habsburg", b:"Aster Devrimi (Őszirózsás forradalom) — Károlyi Mihály'nın iktidara gelmesi", tur:"isyan", onem:5, dunya:3, kapsam:"ic",
   etiket:["isyan","siyaset","hukumdar","konu-siyasi","konu-isyan","konu-hanedan"],

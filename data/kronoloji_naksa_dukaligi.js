@@ -21,7 +21,7 @@ window.KRONOLOJI_NAKSA_DUKALIGI = [
 { kimlik:"m-006479", t:"1207-01-01", b:"Sanudo'nun 'Egeopelagos Dukası' unvanını alması — dukalığın kuruluşu", tur:"kurulus", onem:5, dunya:2, kapsam:"dis", yer_id:"Nakşa",
   etiket:["siyaset","kurulus","konu-siyasi"],
   d:"Latin İmparatoru Henri, Sanudo'ya Nakşa merkezli 'Egeopelagos (Denizler) Dukası' unvanını verdi ve on yedi adayı kapsayan dukalık resmen doğdu. Sanudo böylece Venedik'in değil Latin İmparatorluğu'nun vassalı oldu; bu ikili bağ dukalığın bütün tarihini belirleyecektir. Merkez, Nakşa şehrindeki Kastro'ydu.",
-  kaynak:"TDV 'naksa' md.: Sanudo received the title 'Duke of Naxos' from the Latin Emperor in Constantinople (1207) · Lock, The Franks in the Aegean · 🟢 `dunya:2` referansı BEN kuruyorum" },
+  kaynak:"TDV 'naksa' md.: Sanudo received the title 'Duke of Naxos' from the Latin Emperor in Constantinople (1207) · Lock, The Franks in the Aegean", ic_not_kaynak:"🟢 `dunya:2` referansı BEN kuruyorum" },
 
 { kimlik:"m-006524", t:"1210-01-01", b:"Nakşa Latin Başpiskoposluğu'nun kurulması", tur:"din", onem:4, dunya:2, kapsam:"ic", yer_id:"Nakşa",
   etiket:["din","idari","konu-idari","konu-din"],
@@ -87,7 +87,7 @@ window.KRONOLOJI_NAKSA_DUKALIGI = [
 { kimlik:"m-011004", t:"1537-11-01", b:"Barbaros Hayreddin Paşa'nın Kiklad seferi — dukalığın haraca bağlanması", tur:"vassal", onem:5, dunya:2, kapsam:"dis", yer_id:"Nakşa",
   etiket:["askeri","vassal","antlasma","konu-askeri","konu-siyasi","konu-diplomasi"],
   d:"Barbaros Hayreddin Paşa'nın ada seferi sırasında Kikladlar'ın büyük bölümü alındı ve Duka IV. Giovanni Crispo yıllık ağır bir haraç karşılığında yerinde bırakıldı. Dukalık artık bir Osmanlı tâbi devletidir; duka Latin, tebaası Ortodoks, hükümdarı Osmanlı padişahıdır. Bu tuhaf üçlü düzen kırk yıl sürecektir.",
-  kaynak:"TDV `naksa`: \"Nakşa ve civarındaki adalar, 944-945 (1537-1538) yıllarında Barbaros Hayreddin Paşa’nın adalar seferiyle Osmanlı kontrolü altına girdi.\" (944 H = Haziran 1537 – Mayıs 1538) · Slot, Archipelagus Turbatus (doğrulanmadı) · gün: bulunamadı — 11-01 yaklaşıktır, kaynak gün vermiyor. Önceki İngilizce tırnaklı cümle TDV gövdesinde YOK, kaldırıldı · daha önce künyede 1537-01-01 yazılıydı, kaynaksız (yıl hassasiyeti); mükerrer olarak kaldırıldı" },
+  kaynak:"TDV `naksa`: \"Nakşa ve civarındaki adalar, 944-945 (1537-1538) yıllarında Barbaros Hayreddin Paşa’nın adalar seferiyle Osmanlı kontrolü altına girdi.\" (944 H = Haziran 1537 – Mayıs 1538) · Slot, Archipelagus Turbatus (doğrulanmadı) · gün: bulunamadı — 11-01 yaklaşıktır, kaynak gün vermiyor. Önceki İngilizce tırnaklı cümle TDV gövdesinde YOK, kaldırıldı; mükerrer olarak kaldırıldı", ic_not_kaynak:"daha önce künyede 1537-01-01 yazılıydı, kaynaksız (yıl hassasiyeti)" },
 
 { kimlik:"m-011056", t:"1540-10-02", b:"Osmanlı-Venedik antlaşmasıyla hükümranlığın resmen devri", tur:"antlasma", onem:4, dunya:2, kapsam:"dis", yer_id:"Nakşa",
   etiket:["antlasma","diplomasi","konu-diplomasi"],
@@ -102,7 +102,7 @@ window.KRONOLOJI_NAKSA_DUKALIGI = [
 { kimlik:"m-011663", t:"1579-01-01", b:"Crispo restorasyon teşebbüsünün başarısızlığı — dukalığın sonu", tur:"son", onem:5, dunya:1, kapsam:"dis", yer_id:"Nakşa",
   etiket:["son","siyaset","konu-siyasi"],
   d:"Yasef Nasi'nin ölümünden sonra Giacomo Crispo dukalığı geri almaya çalıştı ve başaramadı; adalar doğrudan Kaptanpaşa eyaletine bağlandı. Böylece 1207'de kurulan Egeopelagos Dukalığı 372 yıl sonra sona erdi. Katolik cemaat ve Latin aileler adada kaldı; giden yalnız devletti.",
-  kaynak:"TDV 'naksa' md.: 1579: Following Nasi's death, Giacomo (Crispo) failed to reclaim the duchy · Slot, Archipelagus Turbatus · 🟢 `dunya:1` referansı BEN kuruyorum · gün bilinmiyor" },
+  kaynak:"TDV 'naksa' md.: 1579: Following Nasi's death, Giacomo (Crispo) failed to reclaim the duchy · Slot, Archipelagus Turbatus · gün bilinmiyor", ic_not_kaynak:"🟢 `dunya:1` referansı BEN kuruyorum" },
 
 { kimlik:"m-012715", t:"1669-01-01", b:"Osmanlı sayımında Nakşa'nın Latin ve Ortodoks nüfusu", tur:"sosyal", onem:3, dunya:1, kapsam:"ic", yer_id:"Nakşa",
   etiket:["sosyal","idari","konu-idari","konu-sosyal"],

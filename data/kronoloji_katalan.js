@@ -19,12 +19,12 @@ window.KRONOLOJI_KATALAN = [
 { kimlik:"m-007941", t:"1305-04-30", b:"Roger de Flor'un öldürülmesi ve 'Katalan İntikamı'nın başlaması", tur:"kriz", onem:5, dunya:2, kapsam:"dis", yer_id:"Edirne",
   etiket:["kriz","askeri","isyan","konu-askeri","konu-siyasi","konu-kisiler","konu-isyan"],
   d:"Roger de Flor, Bizans ortak imparatoru IX. Mihail'in adamlarınca Edirne'de öldürüldü. Kumpanya buna karşılık Trakya ve Makedonya'yı iki yıl boyunca sistemli biçimde yağmaladı; bu yağma Katalan kaynaklarında 'Katalan İntikamı' diye anılır. Bölgenin uğradığı tahribat, Osmanlı'nın kırk yıl sonra Trakya'ya girişini kolaylaştıran şartlardan biri sayılır.",
-  kaynak:"Setton, Catalan Domination of Athens 1311-1388 · Ramon Muntaner, Crònica (14. yy birincil kaynak, standart neşir) · devletler.js künye kronolojisi" },
+  kaynak:"Setton, Catalan Domination of Athens 1311-1388 · Ramon Muntaner, Crònica (14. yy birincil kaynak, standart neşir)", ic_not_kaynak:"devletler.js künye kronolojisi" },
 
 { kimlik:"m-007999", t:"1311-03-15", b:"Katalanlar Atina Düklüğü'nü ele geçirdi", tur:"kurulus", onem:5, dunya:2, kapsam:"dis", yer_id:"Livadya",
   etiket:["askeri","kurulus","toprak-kazanc","konu-askeri","konu-siyasi"],
   d:"Halmyros (Kifisos) Savaşı'nda Kumpanya, kendisini ücretini ödemeden dağıtmak isteyen Atina Dukası Brienne'li Gautier V'i ve ağır süvarisini imha etti. Katalanlar dukalığı ele geçirip yetmiş yedi yıl ellerinde tuttular. Bir paralı asker şirketinin işvereninin devletini devralması, Orta Çağ'da eşi az bulunur bir vakadır.",
-  kaynak:"Setton, Catalan Domination of Athens 1311-1388, rev. ed. (Variorum, 1975) · `dunya:2` ve başlık `data/kronoloji_bizans.js` ile BİREBİR aynı" },
+  kaynak:"Setton, Catalan Domination of Athens 1311-1388, rev. ed. (Variorum, 1975)", ic_not_kaynak:"`dunya:2` ve başlık `data/kronoloji_bizans.js` ile BİREBİR aynı" },
 
 { kimlik:"m-008009", t:"1312-01-01", b:"Sicilya Aragon hanedanının hükümranlığının kabulü", tur:"vassal", onem:5, dunya:1, kapsam:"dis", yer_id:"Atina",
   etiket:["siyaset","vassal","idari","konu-siyasi","konu-idari","konu-hanedan"],
