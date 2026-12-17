@@ -203,7 +203,7 @@ window.OLAYLAR_ARKEOLOJI_D2_CIN_DOGU_ASYA = [
   "kaynak_turu": "arkeoloji",
   "ic_not_d": "TEK DEĞER MÖ 1900 (kaynak aralık vermiyor) → orta nokta uygulanmaz. Kaynak sınıfı: akademik-ikincil (birincil kazı yayını okunmadı). Kaynaktan okunan: «遗址绝对年代为公元前2300年至公元前1900年». Kaynak 14C tablosu vermez, 'sistematik tarih verisi'ne atıf yapar; faz sınırları (erken/orta/geç) sayfada yok. ÇİFT TEYİT sayılmadı: Gao Jiangtao (高江涛, CASS), Guangming Daily/CSSN 10.03.2025: Taosi 'distance to present ≈ 4300–3900 yıl' (BP−1950 ile ≈ 2350–1950 MÖ; çeviri bu oturumda; kalibre durumu belirtilmemiş) — https://cssn.cn/kgxc/kgxc_kgdz/202503/t20250310_5856614.shtml. Medya düzeyi faz değerleri (erken 4300–4100, orta 4100–4000, geç 4000–3900 BP; Thepaper.cn/He Nu) kayda alınmadı. Taosi erken evresinin Shimao A segmentinden hafif eski olduğu belirtilir (Shao Jing)."
  },
- { kimlik:"m-000205", onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, "odak_yer":["Erlitou"],
+ { "etiket": ["arkeoloji"], "ic_not_gece": "gece kararı (18.12.2026, devletsiz): devleti olmayan arkeoloji maddesi; 🏺 Arkeoloji sekmesine etiketlendi.", kimlik:"m-000205", onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, "odak_yer":["Erlitou"],
   "t": "-2069-01-01",
   "k": "ilk_anilis",
   "b": "Xia hanedanı (yazılı gelenek / Dönemlendirme Projesi kronolojisi — arkeolojik tarih DEĞİL): Xia hanedanı başlar (yazılı gelenek, Dönemlendirme Projesi)",

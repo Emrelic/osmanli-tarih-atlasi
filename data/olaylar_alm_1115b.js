@@ -195,7 +195,7 @@ window.OLAYLAR_ALM1115B = [
   ic_not_d:"Belge günü 17.9.1156 (Deutsche Biographie 'vom 17.9.1156'); Bavyera'nın Aslan Heinrich'e verilişi aynı Regensburg düzenlemesi olarak arama özetinde okundu, ayrıca NDB sayfasında tek tek teyit edilmedi.",
   kaynak:"Deutsche Biographie, 'Friedrich I. Barbarossa' (deutsche-biographie.de/sfz69823.html, okundu): Privilegium minus «vom 17.9.1156»; Avusturya'nın dükalığa yükseltilmesi «Fürstenspruch zu Regensburg» · hassasiyet: GÜN" },
 // ---------------- postit #220 · St. Gallen ----------------
-{ kimlik:"m-038136", t:"1454-01-01", kesinlik:"yil", k:"siyaset", onem:3, dunya:3, kapsam:"dis",
+{ "taraflar": ["isvicre"], "ic_not_gece": "gece kararı (18.12.2026, devletsiz): taraf eklendi: isvicre (madde metnindeki taraf, künye penceresi içinde).", kimlik:"m-038136", t:"1454-01-01", kesinlik:"yil", k:"siyaset", onem:3, dunya:3, kapsam:"dis",
   yer_id:"St. Gallen",
   b:"St. Gallen şehri İsviçre Konfederasyonu ile koruma ittifakı kurdu",
   gun:"1454",
