@@ -607,6 +607,27 @@ window.YERLESIMLER_AVRUPA = [
      {f:"1945-05-03",t:"1993-01-01",d:"cekoslovakya",kaynak:"Karviná belediyesi basın bülteni 2017 (spark.karvina.cz): 3 Mayıs 1945 kurtuluş"},
      {f:"1993-01-01",t:"2000-12-31",d:"cekya",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin açılış kırılmasını anlatan kronoloji maddesi «Çekoslovakya'nın dağılması: Moravya (Olomouc, Brno, Jeseník) Çek Cumhuriyeti'ne kaldı» (1993-01-01, taraf kolu) kaynağı — Office of the Historian, U.S. Department of State, Czech Republic/Slovakia Country Profile; Library of Congress Country Studies, Czechoslovakia/Czech Republic · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"}] },
 
+// #266 (18 Aralık 2026) — Beskid üçlü sınırı: bölgede nokta yoktu, toprak Karviná peteğine emilip Çek rengi alıyordu.
+{ ad:"Żywiec", tur:"sehir", lat:49.685, lon:19.192, g:0, k:3, d:[], kur:"1308-01-01", kesinlik:"yil", neden:"kur: KURULUŞ DEĞİL, ilk yazılı tanık — zywiec.pl «Historia Żywca» (Urząd Miejski, https://zywiec.pl/historia?pdf=1): 1308 papalık vergi (świętopietrze) kaydında Żywiec kilise cemaati",
+  s:[{f:"1308-01-01",t:"1335-08-24",d:"silezya-piast",kaynak:"zywiec.pl «Historia Żywca» (Urząd Miejski, https://zywiec.pl/historia?pdf=1): önce Cieszyn, sonra Oświęcim Piast düklerinin toprağı"},
+     {f:"1335-08-24",t:"1456-01-01",d:"bohemya",kaynak:"BEYANLI YAKLAŞIKLIK: Oświęcim Dükalığı Bohemya Tacı'na tâbi Silezya dükalığı (en.wikipedia «Duchy of Oświęcim» — tek dayanak sayılmaz); gün Silezya komşu zincirinden (1335 Trentschin/Visegrád, «Gleiwitz»). 1433-1456 Skrzyński ailesinin elinde (zywiec.pl «Historia Żywca» (Urząd Miejski, https://zywiec.pl/historia?pdf=1))"},
+     {f:"1456-01-01",t:"1569-07-01",d:"polonya-erken",kesinlik:{f:"yil"},kaynak:"zywiec.pl «Historia Żywca» (Urząd Miejski, https://zywiec.pl/historia?pdf=1): 1456'da Kral Kazimierz Jagiellończyk Żywiec toprağını satın aldı (YIL). Dükalığın 1457 satışı ayrı işlemdir"},
+     {f:"1569-07-01",t:"1772-08-05",d:"lehistan",kaynak:"DEVRALMA (#266): Polonya devlet düzeyi zinciri «Krakov» kaydıyla aynı künye uçları; Lublin Birliği"},
+     {f:"1772-08-05",t:"1918-11-11",d:"avusturya",kaynak:"Birinci Taksim (1772-08-05): Żywiec Avusturya Galiçyası'na geçti (en.wikipedia «Żywiec» + Galiçya paylaşımı; madde m-013858)"},
+     {f:"1918-11-11",t:"1939-10-06",d:"polonya",kaynak:"DEVRALMA (#266): Polonya devlet düzeyi zinciri «Krakov» kaydıyla aynı künye uçları; II. Cumhuriyet"},
+     {f:"1939-10-06",t:"1945-04-05",d:"almanya",kaynak:"zywiec.pl «Historia Żywca» (Urząd Miejski, https://zywiec.pl/historia?pdf=1): II. Dünya Savaşı'nda Reich'a katıldı; gün komşudan: Reich'a ilhak («Karviná», «Gleiwitz» hattı, m-018076)"},
+     {f:"1945-04-05",t:"1989-12-31",d:"polonya-halk",kaynak:"IPN, «Wsio wystrelam. Armia Czerwona w Małopolsce w 1945 roku» cz. 1 (ipn.gov.pl): Kızıl Ordu Żywiec'e 5 Nisan 1945'te girdi"},
+     {f:"1989-12-31",t:"2000-12-31",d:"polonya-iii-cumhuriyet",kaynak:"DEVRALMA (#266): Polonya devlet düzeyi zinciri «Krakov» kaydıyla aynı künye uçları; III. Cumhuriyet"}] },
+
+{ ad:"Žilina (Zsolna)", tur:"sehir", lat:49.223, lon:18.740, g:0, k:3, d:[], kaynak:"koordinat: genel coğrafya · #266; ilk yazılı kayıt 1208 «terra de Selinan» (en.wikipedia «Žilina»)",
+  s:[{f:"1281-01-01",t:"1526-12-17",d:"macaristan",kaynak:"ABİ MERKEZ: Trenčín (Trencsén) — Žilina Trencsén vármegyesinin bir ilçe merkeziydi (en.wikipedia «Trencsén County», tek dayanak; BEYANLI YAKLAŞIKLIK); zincir «Trencsén (Trenčín)» kaydından devralındı"},
+     {f:"1526-12-17",t:"1918-11-16",d:"macaristan-habsburg",kaynak:"ABİ MERKEZ: Trenčín (Trencsén) — Žilina Trencsén vármegyesinin bir ilçe merkeziydi (en.wikipedia «Trencsén County», tek dayanak; BEYANLI YAKLAŞIKLIK); zincir «Trencsén (Trenčín)» kaydından devralındı"},
+     {f:"1918-11-16",t:"1920-06-04",d:"macaristan-naiplik",kaynak:"ABİ MERKEZ: Trenčín (Trencsén) — Žilina Trencsén vármegyesinin bir ilçe merkeziydi (en.wikipedia «Trencsén County», tek dayanak; BEYANLI YAKLAŞIKLIK); zincir «Trencsén (Trenčín)» kaydından devralındı"},
+     {f:"1920-06-04",t:"1939-03-14",d:"cekoslovakya",kaynak:"ABİ MERKEZ: Trenčín (Trencsén) — Žilina Trencsén vármegyesinin bir ilçe merkeziydi (en.wikipedia «Trencsén County», tek dayanak; BEYANLI YAKLAŞIKLIK); zincir «Trencsén (Trenčín)» kaydından devralındı"},
+     {f:"1939-03-14",t:"1945-04-04",d:"slovakya-cumhuriyeti",kaynak:"ABİ MERKEZ: Trenčín (Trencsén) — Žilina Trencsén vármegyesinin bir ilçe merkeziydi (en.wikipedia «Trencsén County», tek dayanak; BEYANLI YAKLAŞIKLIK); zincir «Trencsén (Trenčín)» kaydından devralındı"},
+     {f:"1945-04-04",t:"1993-01-01",d:"cekoslovakya",kaynak:"ABİ MERKEZ: Trenčín (Trencsén) — Žilina Trencsén vármegyesinin bir ilçe merkeziydi (en.wikipedia «Trencsén County», tek dayanak; BEYANLI YAKLAŞIKLIK); zincir «Trencsén (Trenčín)» kaydından devralındı"},
+     {f:"1993-01-01",t:"2000-12-31",d:"slovakya",kaynak:"ABİ MERKEZ: Trenčín (Trencsén) — Žilina Trencsén vármegyesinin bir ilçe merkeziydi (en.wikipedia «Trencsén County», tek dayanak; BEYANLI YAKLAŞIKLIK); zincir «Trencsén (Trenčín)» kaydından devralındı"}] },
+
 // 0077/H-0049 — Pula (Pola): Hrvatska enciklopedija «Pula» + Istrapedia «Pula». Krk/Cres/Zadar emsali.
 { ad:"Pula (Pola)", tur:"liman", lat:44.867, lon:13.850, g:1, k:0, d:[], kaynak:"koordinat: genel coğrafya · KUTU-F1-1014",
   isg:[{f:"1918-11-05",t:"1919-09-10",d:"italya",kaynak:"Istrapedia «Pula»: İtalyan birlikleri 5 Kasım 1918'de şehre girdi (HE «dört gün sonra» der — çelişki, Istrapedia'nın açık günü esas)"},
