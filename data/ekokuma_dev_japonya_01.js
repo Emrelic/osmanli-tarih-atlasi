@@ -190,7 +190,7 @@ window.EKOKUMA_DEVJAPONYA01 = [
     "■ TARİHÇİLER BUGÜN NE DİYOR\n" +
     "Zen ile savaşçıların hiç teması olmadığı söylenemez. Tartışmalı olan, bu temasın \"samurayın ruhu\" denecek kadar derin ve eski olduğu iddiasıdır. Benesch'e göre yaygın kabul gören bu bağ büyük ölçüde 19. yüzyıl sonu ile 20. yüzyıl başında kurulmuştur.",
   kaynak:"Oleg Benesch, \"Reconsidering Zen, Samurai, and the Martial Arts\", The Asia-Pacific Journal: Japan Focus 14/17/7 (Eylül 2016) — https://eprints.whiterose.ac.uk/108831/1/article_4921.pdf",
-  ic_not:"Tam metin okundu. Colcutt (Collcutt), Hurst, Friday, Dumoulin Benesch üzerinden aktarım. Benesch'in Hōjō Tokimune için kullandığı 'shogun' unvanı hatalıdır (şikken); karta alınmadı. Bağlama zayıf: kronolojide Zen/bushido maddesi yok (boşluk)." },
+  ic_not:"Tam metin okundu. Colcutt (Collcutt), Hurst, Friday, Dumoulin Benesch üzerinden aktarım. Benesch'in Hōjō Tokimune için kullandığı 'shogun' unvanı hatalıdır (şikken); karta alınmadı. Bağlama zayıf: kronolojide Zen/bushido maddesi yok (boşluk). || 17.12 P4 [celiski]: Ansiklopedi samurayın ölümü küçümsemesinin Zen eğilimiyle güçlendiğini ve bunun baştan beri sürdüğünü yazar; bu, kartın (Benesch) güçlü bağın Meiji'de kurulduğu savıyla ayrışır. Yamaga Sokō'nun rolü anılır. Kart zaten tartışma kartıdır; Benesch dışında bağımsız hakemli destek okunmadı. [k1: 'Bushido', encyclopedia.com (Japon tarihi), https://www.encyclopedia.com/history/asia-and-africa/japanese-history/bushido]" },
 
 // ── 10 · Perry'nin hediyeleri ──────────────────────────────────────────────
 { id:"japonya-teknik-perry-hediyeleri", tur:"teknik-bilimsel",
