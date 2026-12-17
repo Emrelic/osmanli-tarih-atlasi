@@ -284,6 +284,8 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 | B-DEVLETSIZ-1217-C1 | 17.12 | devletsiz-bağla oturumu | **99 madde devletsiz kaldı** (güncel main üstünde 3.535'ten) | künye penceresi dışında 36 · künye yok/belirsiz 50 · sahipsiz aralık maddesi 7 · yalnız-osmanli (ana listede eşi var) 3. main'de sonradan gelen eşlenmemiş 3. Satır satır: `denetim/DEVLETSIZ-KALAN-1217.tsv`; yeniden ölçüm `node arac/devletsiz_olc.js`. Künye yok/pencere için künye açma ya da künye gününü kaynakla düzeltme gerekir (körlemesine bağlanmadı) | künye oturumu | Açık |
 | B-DEVLETSIZ-1217-C2 | 17.12 | devletsiz-bağla oturumu | **1.706 maddenin devlet eşlemesi alt ajan (Sonnet) yargısı; kaynaktan teyit edilmedi** | Betikle yalnız kimlik + künye penceresi doğrulandı. Gezgin güzergâhlarında geçilen toprağın o günkü devleti yazıldı. Sonraki `toprak:true/false` oturumu yanlış eşleme görürse düzeltir. İran Çobanlıları künyesi yok; ilgili maddeler ilhanli/incu/altinorda'ya bağlandı | sonraki oturum | Açık |
 
+- **D-223-SERIT-1218** (HAVVA, post-it #223, 18.12.2026, gece kararı: koda yalnız son gün düzeltmesi): ABD–Meksika sınırı güneyinde ham devlet gövdesi (üretilmiş veri, 32,2° K örneği) ABD/Meksika şeritleri hâlinde. Şeritler, hatta oturtma hesabı bitene kadar ekranda kalıyor; denenen sekmede ~11 dk sonra da bitmemişti (bitmiş hâli ÖLÇÜLMEDİ). Açık: şeridin motordaki nedeni (bakılmadı) ve gövdelerin önceden hesaplanması (#35, motor, Emre kararı).
+
 ## D. HATA VEREN · YAPILAMAYAN · ŞÜPHELİ/TEYİTSİZ
 
 | No | Tarih | Oturum | Ne | Ayrıntı | Durum |
