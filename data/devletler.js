@@ -2150,8 +2150,6 @@ window.DEVLETLER = [
   tabi:[{f:"1243-07-01", t:"1308-01-01", yazi:"Moğol vesayeti", kaynak:"POSTIT-178 (Emre: 'Moğol vesayeti yazalım') · TDV kosedag-savasi (Faruk Sümer, C.26 s.272-273): 'Anadolu Selçukluları Kösedağ bozgunuyla tâbi devlet durumuna düşmüş' · savaş günü İbn Bîbî 11 Muharrem 641 (1 Temmuz 1243), İbnü'l-Adîm 13 Muharrem (3 Temmuz) — erken uç seçildi · TDV diyarbakir: 'Moğollar'a tâbi olan Anadolu Selçuklu Devleti' (1259) · t: künye sonu 1308. Yalnız ETİKET: ust yok, gövde rengi değişmez; 1243-1256 üst Büyük Moğol, sonra İlhanlı olduğu için tek ad yazılmadı."}],
   kronoloji:[
     { kimlik:"m-022088", odak_yer:["İznik"], t:"1071-08-26", tur:"savas", b:"Malazgirt zaferi Anadolu'nun kapısını açtı" },
-    { kimlik:"m-022109", odak_yer:["İznik"], t:"1078-01-01", ic_not:"Çelişki: TDV «İznik» 1078 ↔ Azîmî aktarımı 1075 (467). m-004806, m-004846 ve İznik dilimiyle aynı yıl alındı; CELISKI-DEFTERI Ç-POSTIT-1216-1 (post-it #227).", tur:"kurulus", b:"I. Süleyman Şah tarafından kuruldu, İznik başkent oldu" },
-    { kimlik:"m-022273", odak_yer:["İznik","Konya"], t:"1097-06-19", tur:"toprak-kayip", b:"I. Haçlı Seferi: İznik Bizans'a teslim edildi, başkent Konya'ya taşındı" },
     { kimlik:"m-022780", odak_yer:["İznik"], t:"1176-09-17", tur:"savas", b:"II. Kılıçarslan, Myriokephalon'da Bizans'ı yendi" },
     { kimlik:"m-023232", odak_yer:["İznik"], t:"1243-01-01", tur:"savas", b:"Kösedağ'da Moğollara yenildi, İlhanlı tâbiliği başladı" },
     { kimlik:"m-023695", odak_yer:["İznik"], t:"1308-01-01", tur:"son", b:"Son Selçuklu sultanının ölümüyle devlet fiilen sona erdi, toprakları beyliklere kaldı" }
