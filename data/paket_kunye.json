@@ -196,8 +196,8 @@
     },
     {
      "yol": "data/kronoloji_venedik.js",
-     "sha": "1bd2506a505417d6",
-     "bayt": 87848
+     "sha": "eabc3bfcb541d15b",
+     "bayt": 88197
     },
     {
      "yol": "data/kronoloji_iran.js",
@@ -319,13 +319,13 @@
     },
     {
      "yol": "data/kronoloji_italya.js",
-     "sha": "5a164f796aee48d0",
-     "bayt": 165794
+     "sha": "e05cdbd4c9f17a98",
+     "bayt": 166247
     },
     {
      "yol": "data/kronoloji_ispanya.js",
-     "sha": "c0f533745d55299b",
-     "bayt": 116458
+     "sha": "343573d4a77a715d",
+     "bayt": 117450
     },
     {
      "yol": "data/kronoloji_portekiz.js",
@@ -592,8 +592,8 @@
     },
     {
      "yol": "data/kronoloji_gurcistan.js",
-     "sha": "2ddb97372af3c09b",
-     "bayt": 34784
+     "sha": "461ddec8aa5ebb94",
+     "bayt": 35194
     },
     {
      "yol": "data/kronoloji_iran_ardillari.js",
@@ -2194,8 +2194,8 @@
     },
     {
      "yol": "data/olaylar_ortacag_ortadogu.js",
-     "sha": "4f71fca796afb710",
-     "bayt": 140563
+     "sha": "47657a3759764b25",
+     "bayt": 140896
     },
     {
      "yol": "data/olaylar_ortacag_iran_turan.js",
@@ -2204,8 +2204,8 @@
     },
     {
      "yol": "data/olaylar_ortacag_iberya_magrib.js",
-     "sha": "3d19bce98e5ee6ce",
-     "bayt": 76302
+     "sha": "2ca5142cf5c03d06",
+     "bayt": 76723
     },
     {
      "yol": "data/olaylar_ortacag_bizans_balkan.js",
