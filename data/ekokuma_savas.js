@@ -135,7 +135,7 @@ window.EKOKUMA_SAVAS = [
   kesinlik:"kesin",
   olay:["1514-08","1514-09-06","1514-09-15","1515-05-19","1515-06-13","1515-09-19"],
   kaynak:"TDV: caldiran-savasi (DİA 8, 1993, s. 193-195)",
-  gorsel:null, gorsel_kaynak:"aranmadı" , "ic_not": "16.12 TEYİT2 [tek]: Teyitli: 23 Ağustos 1514, I. Selim vs Şah İsmail, topçu ve yeniçeri tüfekleri, İsmail yaralı geri çekildi. Tebriz'in alınışı bu sayfada yok. [k1: EBSCO Research Starters, Battle of Caldiran (ebsco.com/research-starters/military-history-and-science/battle-caldiran)]"},
+  gorsel:null, gorsel_kaynak:"aranmadı" , "ic_not": "16.12 TEYİT2 [tek]: Teyitli: 23 Ağustos 1514, I. Selim vs Şah İsmail, topçu ve yeniçeri tüfekleri, İsmail yaralı geri çekildi. Tebriz'in alınışı bu sayfada yok. [k1: EBSCO Research Starters, Battle of Caldiran (ebsco.com/research-starters/military-history-and-science/battle-caldiran)] || 16.12 TEYİT2-2 [cift]: 1514 Çaldıran Selim zaferi uyumlu; 23 Ağustos k1'de, k2 yalnız yıl. [k1: EBSCO Research Starters, Battle of Caldiran (ebsco.com/research-starters/military-history-and-science/battle-caldiran)] [k2: Dizionario di Storia, \"Selim I\", https://www.treccani.it/enciclopedia/selim-i_(Dizionario-di-Storia)/]"},
 
 { id:"savas-ridaniye-1517", tur:"savas-hikayesi",
   baslik:"Ridâniye Savaşı (22 Ocak 1517)",
@@ -153,7 +153,7 @@ window.EKOKUMA_SAVAS = [
   kesinlik:"kesin",
   olay:["1516-12-21","1517-01-02|Gazze","1517-01-22|Ridaniye","1517-01-27","1517-02-15","1517-03-30|Tomanbay","1517-04-13"],
   kaynak:"TDV: ridaniye-savasi (DİA 35, 2008, s. 87-88) · TDV: tomanbay (Terrûce'de yakalanış, 30 Mart ve 13 Nisan 1517)",
-  gorsel:null, gorsel_kaynak:"aranmadı" , "ic_not": "16.12 TEYİT2 [tek]: Teyitli: Ridâniye 22 Ocak 1517, Kahire yakınında Memlük yenilgisi. Tomanbay'ın yakalanma/idam günleri bu kaynakta yok. [k1: EBSCO Research Starters, Mamluk-Ottoman Wars (aynı URL)]"},
+  gorsel:null, gorsel_kaynak:"aranmadı" , "ic_not": "16.12 TEYİT2 [tek]: Teyitli: Ridâniye 22 Ocak 1517, Kahire yakınında Memlük yenilgisi. Tomanbay'ın yakalanma/idam günleri bu kaynakta yok. [k1: EBSCO Research Starters, Mamluk-Ottoman Wars (aynı URL)] || 16.12 TEYİT2-2 [cift]: 1517 Ridâniye ve sultanlığın sonu uyumlu; 22 Ocak günü k1'de, k2 yalnız yıl. Tomanbay günleri teyitsiz. [k1: EBSCO Research Starters, Mamluk-Ottoman Wars (aynı URL)] [k2: Dizionario di Storia, \"Mamelucco, sultanato\", https://www.treccani.it/enciclopedia/sultanato-mamelucco_(Dizionario-di-Storia)/]"},
 
 { id:"savas-mercidabik-1516", tur:"savas-hikayesi",
   baslik:"Mercidâbık Muharebesi (24 Ağustos 1516)",
@@ -171,7 +171,7 @@ window.EKOKUMA_SAVAS = [
   kesinlik:"kesin",
   olay:["1516-07-30","1516-08-24","1516-08-28","1516-08-29","1516-09-27"],
   kaynak:"TDV: mercidabik-muharebesi (DİA 29, 2004, s. 174-176)",
-  gorsel:null, gorsel_kaynak:"aranmadı" , "ic_not": "16.12 TEYİT2 [tek]: Teyitli: Mercidâbık 24 Ağustos 1516, Osmanlı top-tüfek ateşi Memlük süvarisini bozdu; Gavri sefer sırasında felçle öldü (kaynağa göre savaşta öldürülmedi - kartın ölüm anlatısı kontrol edilmeli). [k1: EBSCO Research Starters, Mamluk-Ottoman Wars (ebsco.com/research-starters/history/mamluk-ottoman-wars)]"},
+  gorsel:null, gorsel_kaynak:"aranmadı" , "ic_not": "16.12 TEYİT2 [tek]: Teyitli: Mercidâbık 24 Ağustos 1516, Osmanlı top-tüfek ateşi Memlük süvarisini bozdu; Gavri sefer sırasında felçle öldü (kaynağa göre savaşta öldürülmedi - kartın ölüm anlatısı kontrol edilmeli). [k1: EBSCO Research Starters, Mamluk-Ottoman Wars (ebsco.com/research-starters/history/mamluk-ottoman-wars)] || 16.12 TEYİT2-2 [cift]: 24 Ağustos 1516 Mercidâbık, Kansu Gavri'ye karşı Selim zaferi aynen uyumlu; Gavri'nin ölüm biçimi teyitsiz. [k1: EBSCO Research Starters, Mamluk-Ottoman Wars (ebsco.com/research-starters/history/mamluk-ottoman-wars)] [k2: \"Siria\", Enciclopedia Italiana, https://www.treccani.it/enciclopedia/siria_(Enciclopedia-Italiana)/]"},
 
 { id:"savas-ankara-1402", tur:"savas-hikayesi",
   baslik:"Ankara Savaşı (28 Temmuz 1402)",
@@ -189,7 +189,7 @@ window.EKOKUMA_SAVAS = [
   kesinlik:"kesin",
   olay:["1399-11-01","1400-08-01","1401-02-01","1402-03-13","1402-07-28","1402-08-01|Şehzade","1402-09-15","1403-03-09"],  // PAKET-A2 13 Eyl: 1402-08-01'de 'Kara Yûsuf Bursa'dan Hille'ye gitti' maddesi de vardı
   kaynak:"TDV: ankara-savasi (DİA 3, 1991, s. 210-211) · TDV: bayezid-i (ölüm günü ve yeri)",
-  gorsel:null, gorsel_kaynak:"aranmadı" , "ic_not": "16.12 TEYİT2 [tek]: Teyitli: 28 Temmuz 1402, Timur Bayezid'i yendi, Bayezid esir (1403'te öldü), Tatar/Türkmen birlikleri Timur'a geçti, Sırp süvarileri Bayezid'in yanında savaştı; sonuçta iç savaş (Fetret). Ölüm yeri (Akşehir) kaynakta yok. [k1: EBSCO Research Starters, Battle of Ankara (ebsco.com/research-starters/military-history-and-science/battle-ankara)]"},
+  gorsel:null, gorsel_kaynak:"aranmadı" , "ic_not": "16.12 TEYİT2 [tek]: Teyitli: 28 Temmuz 1402, Timur Bayezid'i yendi, Bayezid esir (1403'te öldü), Tatar/Türkmen birlikleri Timur'a geçti, Sırp süvarileri Bayezid'in yanında savaştı; sonuçta iç savaş (Fetret). Ölüm yeri (Akşehir) kaynakta yok. [k1: EBSCO Research Starters, Battle of Ankara (ebsco.com/research-starters/military-history-and-science/battle-ankara)] || 16.12 TEYİT2-2 [cift]: 28 Temmuz 1402, Bayezid'in esareti uyumlu; ölümü 8 Mart 1403 (kart metniyle aynı; kartın olay listesindeki 1403-03-09 bağı ayrıca bakılmalı). [k1: EBSCO Research Starters, Battle of Ankara (ebsco.com/research-starters/military-history-and-science/battle-ankara)] [k2: \"Bāyazīd I\", Enciclopedia Italiana, https://www.treccani.it/enciclopedia/bayazid-i_(Enciclopedia-Italiana)/]"},
 
 { id:"savas-nigbolu-1396", tur:"savas-hikayesi",
   baslik:"Niğbolu Savaşı (25 Eylül 1396)",
@@ -207,7 +207,7 @@ window.EKOKUMA_SAVAS = [
   kesinlik:"kesin",
   olay:["1395-01-01|Niğbolu","1396-09-25"],  // PAKET-A2 13 Eyl: 1395-01-01'de 6 madde (Altın Orda, Atina, Memlük…), yalnız Niğbolu'nun fethi ilgili
   kaynak:"TDV: nigbolu-savasi (DİA 33, 2007, s. 89-92)",
-  gorsel:null, gorsel_kaynak:"aranmadı" , "ic_not": "16.12 TEYİT2 [tek]: Teyitli: 25 Eylül 1396, Bulgaristan, Sigismund kıyıdan nehirle kaçtı, Burgonya/Fransız şövalyeleri (Boucicault, Nevers, Coucy) saldırıyı ısrarla yönetti, Haçlılar yenildi. Esirlerin idamı kaynakta yok. [k1: EBSCO Research Starters, Battle of Nicopolis (ebsco.com/research-starters/military-history-and-science/battle-nicopolis/)]"},
+  gorsel:null, gorsel_kaynak:"aranmadı" , "ic_not": "16.12 TEYİT2 [tek]: Teyitli: 25 Eylül 1396, Bulgaristan, Sigismund kıyıdan nehirle kaçtı, Burgonya/Fransız şövalyeleri (Boucicault, Nevers, Coucy) saldırıyı ısrarla yönetti, Haçlılar yenildi. Esirlerin idamı kaynakta yok. [k1: EBSCO Research Starters, Battle of Nicopolis (ebsco.com/research-starters/military-history-and-science/battle-nicopolis/)] || 16.12 TEYİT2-2 [cift]: 25 Eylül 1396, Bayezid zaferi, Sigismund'un gemiyle kaçışı aynen uyumlu. [k1: EBSCO Research Starters, Battle of Nicopolis (ebsco.com/research-starters/military-history-and-science/battle-nicopolis/)] [k2: M. Pozza, \"Venier, Antonio\", Dizionario Biografico degli Italiani, https://www.treccani.it/enciclopedia/antonio-venier_(Dizionario-Biografico)/]"},
 
 { id:"savas-kosova-1389", tur:"savas-hikayesi",
   baslik:"I. Kosova Savaşı (1389)",
@@ -261,7 +261,7 @@ window.EKOKUMA_SAVAS = [
   kesinlik:"kesin",
   olay:["1448-10-17"],
   kaynak:"TDV: kosova-savaslari (DİA 26, 2002, s. 221-224)",
-  gorsel:null, gorsel_kaynak:"aranmadı" , "ic_not": "16.12 TEYİT2 [tek]: Yalnız: 1448 Kosova'da Hunyadi yenildi (Osmanlı zaferi). Kaynak II. Murad'ı 1448'den önce ölmüş gösteren bir hata içeriyor (Murad II 1451'de öldü) - güvenilirliği düşük; Ekim günleri bu sayfada yok. [k1: EBSCO Research Starters, Turkish Conquest of Serbia (aynı URL)]"},
+  gorsel:null, gorsel_kaynak:"aranmadı" , "ic_not": "16.12 TEYİT2 [tek]: Yalnız: 1448 Kosova'da Hunyadi yenildi (Osmanlı zaferi). Kaynak II. Murad'ı 1448'den önce ölmüş gösteren bir hata içeriyor (Murad II 1451'de öldü) - güvenilirliği düşük; Ekim günleri bu sayfada yok. [k1: EBSCO Research Starters, Turkish Conquest of Serbia (aynı URL)] || 16.12 TEYİT2-2 [cift]: Ekim 1448, II. Murad'ın Hunyadi'yi yenmesi uyumlu; k2 18 Ekim der, kart 17 Ekim'de başlayıp üç gün sürdü (uyumlu). [k1: EBSCO Research Starters, Turkish Conquest of Serbia (aynı URL)] [k2: \"Kosovo polje\", Enciclopedia Italiana, https://www.treccani.it/enciclopedia/kosovo-polje_(Enciclopedia-Italiana)/]"},
 
 // ══ PAKET-A2 (13 Eylül 2026) · paket 0032 H-0014 — OTRANTO ════════════════
 // Rapor: denetim/PAKET-A2-EKOKUMA-0913.md · denetim: denetim/ARAC-A2-BAG-0913.js
@@ -283,7 +283,7 @@ window.EKOKUMA_SAVAS = [
   kesinlik:"kesin",
   olay:["1480-08-11|Otranto","1481-09-10|Otranto"],
   kaynak:"TDV: otranto-seferi (Metin Ziya Köse) · TDV: gedik-ahmed-pasa · TDV: bayezid-ii (tahliye sonrası anlaşma)", ic_not_kaynak:"eski kaynak: TDV: otranto-seferi (Metin Ziya Köse; gövde okundu, HTTP 200) · TDV: gedik-ahmed-pasa (gövde okundu, HTTP 200) · TDV: bayezid-ii (gövde okundu, HTTP 200 — tahliye sonrası anlaşma) · ⚠️ 'otranto' ve 'otranto-kusatmasi' 302 ÖLÜ",
-  gorsel:null, gorsel_kaynak:"aranmadı" , "ic_not": "16.12 TEYİT2 [tek]: Teyitli: Gedik Ahmed Paşa 1480 Otranto seferini yönetti; sonra II. Bayezid onu öldürttü. Çıkarma günleri, 1481 tahliye ve işgal süresi okunmadı. [k1: Treccani, Ahmed Pasha Gedik (treccani.it/enciclopedia/gedik-ahmed-pascia/)]"},
+  gorsel:null, gorsel_kaynak:"aranmadı" , "ic_not": "16.12 TEYİT2 [tek]: Teyitli: Gedik Ahmed Paşa 1480 Otranto seferini yönetti; sonra II. Bayezid onu öldürttü. Çıkarma günleri, 1481 tahliye ve işgal süresi okunmadı. [k1: Treccani, Ahmed Pasha Gedik (treccani.it/enciclopedia/gedik-ahmed-pascia/)] || 16.12 TEYİT2-2 [celiski]: Alınış günü: k2 8 Ağustos 1480, kart 11 Ağustos 1480. 1481'de geri alınış uyumlu (10 Eylül k2 maddesinde yok). [k1: Treccani, Ahmed Pasha Gedik (treccani.it/enciclopedia/gedik-ahmed-pascia/)] [k2: \"Otranto\", Enciclopedia Italiana, https://www.treccani.it/enciclopedia/otranto_(Enciclopedia-Italiana)/]"},
 
 // ══ PAKET-A2 (13 Eylül 2026) · paket 0045 H-0007 — SAVAŞ HİKÂYELERİ, DALGA 3 ══════════
 // Budin 1541 · Haçova 1596 · Prut 1711 · Çeşme 1770 · Plevne 1877. Nizip 1839 ve Sinop 1853
@@ -329,7 +329,7 @@ window.EKOKUMA_SAVAS = [
   "kaynak": "TDV: budin · TDV: suleyman-i", "ic_not_kaynak": "eski kaynak: TDV: budin (gövde okundu, HTTP 200) · TDV: suleyman-i (gövde okundu, HTTP 200) · ölü: budin-eyaleti (302) · kuvvet sayıları ve kuşatmanın kaldırılış biçimi: bulunamadı",
   "gorsel": null,
   "gorsel_kaynak": "aranmadı"
-, "ic_not": "16.12 TEYİT2 [tek]: Teyitli: 1541 Süleyman Budin'e Osmanlı valisi ve eyalet idaresi getirdi. Kartın günleri/ayrıntıları okunmadı. [k1: EBSCO Research Starters, Ottoman Empire: France and Austria-Hungary, Encyclopedia.com (encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/ottoman-empire-france-and-austria-hungary)]"},
+, "ic_not": "16.12 TEYİT2 [tek]: Teyitli: 1541 Süleyman Budin'e Osmanlı valisi ve eyalet idaresi getirdi. Kartın günleri/ayrıntıları okunmadı. [k1: EBSCO Research Starters, Ottoman Empire: France and Austria-Hungary, Encyclopedia.com (encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/ottoman-empire-france-and-austria-hungary)] || 16.12 TEYİT2-2 [cift]: 1541 Budin'in Osmanlılarca alınması ve Macaristan'ın parçalanması uyumlu (yalnız yıl teyitli); 29 Ağustos teyitsiz. [k1: EBSCO Research Starters, Ottoman Empire: France and Austria-Hungary, Encyclopedia.com (encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/ottoman-empire-france-and-austria-hungary)] [k2: Dizionario di Storia, \"Ungheria\", https://www.treccani.it/enciclopedia/ungheria_(Dizionario-di-Storia)/]"},
 
 {
   "id": "savas-hacova-1596",

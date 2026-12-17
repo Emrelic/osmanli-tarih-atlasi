@@ -246,11 +246,11 @@ window.EKOKUMA_P76E = [
 
 // ── Alman yakınlaşması ──────────────────────────────────────────────────────
 { id:"sebep-sonuc-alman-osmanli-yakinlasmasi-1898", baslik:"II. Wilhelm'in ziyareti (1898) ve Alman-Osmanlı yakınlaşması", tur:"sebep-sonuc",
-  kisa:"Bir imparator Kudüs'te \"üç yüz milyon müslümanın dostuyum\" dedi. Bu cümle kime söylenmişti?",
-  metin:"II. Wilhelm 18 Ekim 1898'de İstanbul'a geldi, 25 Ekim'de Hayfa'da, 29 Ekim'de Kudüs'teydi. Kudüs'te kendini üç yüz milyon müslümanın dostu ilân etti ve Zeytindağı'nda bir Alman kilisesi açtı. Bu yolculuk, iki devletin birbirinde aradığı şeyin en açık sergisidir.\n\n"
+  kisa:"Bir imparator Doğu gezisinde \"üç yüz milyon müslümanın dostuyum\" dedi. Bu cümle kime söylenmişti?",
+  metin:"II. Wilhelm 18 Ekim 1898'de İstanbul'a geldi, 25 Ekim'de Hayfa'da, 29 Ekim'de Kudüs'teydi. Bu gezide kendini üç yüz milyon müslümanın dostu ilân etti; Kudüs'te de Zeytindağı'nda bir Alman kilisesi açtı. Bu yolculuk, iki devletin birbirinde aradığı şeyin en açık sergisidir.\n\n"
     +"■ ALMANYA NE ARIYORDU\n"
     +"Hızla sanayileşen bir ülke için Osmanlı toprağı üç şeydi: pazar, ham madde kaynağı ve Doğu'ya açılan yol. Buna bir dördüncüsü eklenir — İngiltere, Fransa ve Rusya'nın Osmanlı üzerindeki nüfuzunu dengeleme isteği. \"Doğu'ya açılım\" Almanya'da bir prestij ve propaganda meselesi hâline gelmişti.\n"
-    +"Kudüs'teki cümle bu yüzden asıl Osmanlılara değil, İngiltere'ye söylenmiştir. İngiltere'nin idaresindeki müslüman sömürgeler dünyanın en kalabalık müslüman nüfusunu barındırıyordu; Alman imparatorunun kendini o nüfusun dostu ilân etmesi, doğrudan o sömürgelere gönderilmiş bir mesajdı.\n\n"
+    +"Bu cümle bu yüzden asıl Osmanlılara değil, İngiltere'ye söylenmiştir. İngiltere'nin idaresindeki müslüman sömürgeler dünyanın en kalabalık müslüman nüfusunu barındırıyordu; Alman imparatorunun kendini o nüfusun dostu ilân etmesi, doğrudan o sömürgelere gönderilmiş bir mesajdı.\n\n"
     +"■ OSMANLI NE ARIYORDU\n"
     +"Cevap yine olumsuzdadır. İngiltere Mısır'daydı, Fransa Kuzey Afrika'daydı, Rusya doğuda toprak istiyordu. Almanya'nın ise müslüman bir sömürgesi yoktu; II. Abdülhamid'in Almanya'yı tercih etmesinin başında bu gelir. Toprak istemeyen bir büyük devlet, toprak isteyen üçünü dengelemenin en ucuz aracıydı.\n\n"
     +"■ ZEMİN ZATEN HAZIRDI\n"
@@ -262,7 +262,7 @@ window.EKOKUMA_P76E = [
   kesinlik:"kesin",
   olay:["1898-10-18|Wilhelm"],
   kaynak:"TDV: almanya (gövde okundu — 1790 ittifakı, 1798'de ilk elçi, Moltke 1835-1839, von der Goltz ve Krupp-Mauser alımları, 1889 ve 1898 ziyaretleri, 18 Ekim İstanbul · 25 Ekim Hayfa · 29 Ekim Kudüs takvimi, \"üç yüz milyon müslümanın dostu\" ilânı ve Zeytindağı kilisesi, Almanya'nın ve Osmanlı'nın yaklaşma sebepleri, 5 Mart 1903 Bağdat Demiryolu anlaşması ve İngiliz tepkisi)",
-  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV almanya + Ö. Kürşad Karacagil, II. Wilhelm'in Osmanlı İmparatorluğu'nu Ziyareti ve Mihmandarı Mehmed Şakir Paşa'nın Günlüğü (1898), Türkiyat Mecmuası 24 (2014) s. 73-97 [dergipark article-file/173120]; 18 Ekim Dolmabahçe, 25 Ekim akşamı Hayfa, 29 Ekim Kudüs'e hareket." },
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV almanya + Ö. Kürşad Karacagil, II. Wilhelm'in Osmanlı İmparatorluğu'nu Ziyareti ve Mihmandarı Mehmed Şakir Paşa'nın Günlüğü (1898), Türkiyat Mecmuası 24 (2014) s. 73-97 [dergipark article-file/173120]; 18 Ekim Dolmabahçe, 25 Ekim akşamı Hayfa, 29 Ekim Kudüs'e hareket. DÜZELTME (UMIT 17.12.2026): sözün yeri metinden çıkarıldı; Karacagil (Türkiyat Mecmuası 24, 2014) sözü Kudüs değil Şam olarak verir, TDV ile karşılaştırması ve günü açık." },
 
 // ── Mürzsteg ────────────────────────────────────────────────────────────────
 { id:"sebep-sonuc-murzsteg-1903", baslik:"Mürzsteg reform programı (1903) — Makedonya meselesi", tur:"sebep-sonuc",

@@ -333,7 +333,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-014518", devlet:"napoli", t:"1806-03-30", b:"Napolyon'un Napoli'yi işgal etmesi", tur:"isgal", onem:4, dunya:3, kapsam:"dis", yer_id:"Napoli",
   etiket:["napoli","isgal","hanedan","konu-askeri","konu-hanedan"],
   d:"Napolyon'un ordusu krallığı işgal edince Bourbon hanedanı Sicilya'ya sürüldü; Napolyon önce ağabeyi Joseph Bonaparte'ı, sonra kız kardeşinin kocası Joachim Murat'ı Napoli tahtına oturttu. Krallık böylece bir Fransız vasal devletine dönüştü.",
-  kaynak:"data/devletler.js `napoli` embedded kronoloji: \"Napolyon'un ordusu krallığı işgal etti, Bourbon hanedanını Sicilya'ya sürüp ağabeyi Joseph Bonaparte'ı (sonra Joachim Murat'ı) tahta oturttu\"" },
+  kaynak:"data/devletler.js `napoli` embedded kronoloji: \"Napolyon'un ordusu krallığı işgal etti, Bourbon hanedanını Sicilya'ya sürüp ağabeyi Joseph Bonaparte'ı (sonra Joachim Murat'ı) tahta oturttu\"", ic_not:"17.12 EMRELIC K5-KALAN [celiski]: 30 Mart 1806 işgal günü değil: DBI'ye göre ordu Ocak 1806'da sınırı geçti, Joseph 15 Şubat'ta Napoli'ye girdi; Tulard tacı 31 Mart 1806'ya koyuyor. Enciclopedia Italiana (1933) 30 Mart'tan itibaren yönettiğini yazıyor; yani 30 Mart krallık tarihi. [k2: J. Tulard, Dictionnaire Napoléon, 1999, II, s. 85-86, https://www.napoleon.org/en/history-of-the-two-empires/biographies/bonaparte-joseph/]" },
 
 { kimlik:"m-014772", devlet:"napoli", t:"1815-05-20", b:"Joachim Murat'ın yenilgisi — Napolyoncu Napoli'nin sonu", tur:"son", onem:4, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["napoli","askeri","konu-askeri","konu-siyasi"],
