@@ -177,3 +177,6 @@ Bu plan itme/yayın/silme onayı DEĞİLDİR; o onaylar her makinenin kendi ekra
 
 ## BORÇ (deftere işlenecek) 17.12 #227
 - TDV iznik + selcuklular 403, 1078 yeniden okunmadı (Ç-POSTIT-1216-1 açık). Selçuklu künye f:1075 ve Alaşehir/Niğde 1075 dilimleri 1078 kuruluşuyla uyumsuz, araştırılmadı. Emre kararı: İznik çevresindeki mükerrer maddeler a) kalsın b) birleşsin (öneri b).
+
+## BORÇ (deftere işlenecek) 17.12 #230
+- TDV HAVVA dan betikle 403 (22 madde: ukayliler, numeyriler, mervaniler, mirdasiler, menbic, rakka, sincar, nusaybin vb.) = okunmadı. 1075 Cezire/kuzey Suriye/Irak dolgusu yapılmadı, Emre a/b kararı bekliyor (issue #230).
