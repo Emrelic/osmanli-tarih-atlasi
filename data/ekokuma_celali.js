@@ -49,7 +49,8 @@ window.EKOKUMA_CELALI = [
   not:"TDV'ye göre birkaç istisna dışında Celâlî reislerinin Anadolu'yu Osmanlı'dan koparma hedefi yoktu; çoğu bir sancak ya da beylerbeyilik elde etmeyi amaçlıyordu.",
   kesinlik:"tartismali",
   olay:["1519-03-01|Celâlî","1596-10-26|Haçova","1599-01-01|Karayazıcı","1585-01-01|tağşiş"],
-  kaynak:"TDV: celali-isyanlari · TDV: karayazici-abdulhalim · TDV: hacova-meydan-savasi · TDV: cigalazade-sinan-pasa" },
+  kaynak:"TDV: celali-isyanlari · TDV: karayazici-abdulhalim · TDV: hacova-meydan-savasi · TDV: cigalazade-sinan-pasa",
+  ic_not:"ÇİFT TEYİT (UMIT 17.12.2026, yıl düzeyi): TDV Celâlî İsyanları + Orhan Türkdoğan, Sosyal Hareketler Olarak Celâli Ayaklanmaları, Belleten 60/228 (1996) (belleten.gov.tr/tam-metin/2387/tur); Şeniz Anbarlı Bozatay, Çatışma Temelleri Açısından Celali İsyanları, TURAN-SAM 13/49 (2021) (acikerisim.balikesir.edu.tr) (isyanlar tek etkene indirgenemez; tımar düzeninin bozulması, vergi usulsüzlükleri, nüfus artışı, mezhep etkeni)." },
 
 // ── 3 · BÜYÜK REİSLER VE TARİHLERİ ──────────────────────────────────────────
 { id:"kimdir-celali-reisleri", tur:"kimdir",
@@ -79,7 +80,8 @@ window.EKOKUMA_CELALI = [
   metin:"Birinci rivayet: Murad Paşa Celâlî seferlerinde öldürttüğü âsilerin cesetlerini, konakladığı yerlerde kazdırdığı derin kuyulara doldurtmuştu; lakabı bu yüzden 'Kuyucu' oldu. Bu anlatı, onun 60-70.000 Celâlî'yi ortadan kaldırdığı iddiasıyla birlikte aktarılır.\n\nİkinci rivayet: Lakap çok daha eski bir olaydan gelir. 1585 Tebriz Seferi'nde Karaman beylerbeyi olarak Safevîlerle gece karanlığına kadar süren bir çarpışmada geri çekilirken atıyla birlikte derin bir kuyuya düştü ve İranlılara esir oldu; beş yıl kadar Alamut Kalesi'nde tutuldu.\n\nİkinci olayın kendisi (kuyuya düşüp esir alınması) Selânikî'nin kaydıyla belgelidir; tartışmalı olan, lakabın hangi olaydan doğduğudur. TDV iki rivayeti de aktarır ve birini seçmez. 'Koca' lakabı ise doksanı aşan yaşından gelir.",
   kesinlik:"rivayet",
   olay:["1607-10-24|Canbolatoğlu","1608-08-09|Kalenderoğlu"],
-  kaynak:"TDV: kuyucu-murad-pasa" },
+  kaynak:"TDV: kuyucu-murad-pasa",
+  ic_not:"ÇİFT TEYİT (UMIT 17.12.2026, yıl düzeyi): TDV Kuyucu Murad Paşa + Abdulkasim Gül, Kuyucu Murad Paşa, yüksek lisans tezi, Atatürk Üniversitesi, Erzurum 2015, s. 28-29 ve 114 (1585 Tebriz savaşında atıyla kuyuya düşüp esir edildi; lakap için iki rivayet: Celâli cesetlerini kuyulara doldurtması ve kuyuya düşmesi)." },
 
 // ── 5 · İSYANCIYA MAKAM (H-0012) ────────────────────────────────────────────
 { id:"tartisma-isyanciya-makam", tur:"tartisma",
@@ -90,6 +92,7 @@ window.EKOKUMA_CELALI = [
   not:"Örneklerin ortak zemini, devletin aynı anda iki cephede (Avusturya ve İran; 1799'da Fransa) savaşıyor olmasıdır. Kalenderoğlu ve Muslu Çavuş örneği ayrı tutulmalıdır: orada makam bir uzlaşma değil, bastırma planının parçasıydı.",
   kesinlik:"kesin",
   olay:["1603-03-01|Deli Hasan","1599-01-01|Karayazıcı","1602-02-15|Karayazıcı","1607-10-24|Canbolatoğlu","1608-08-09|Kalenderoğlu","1795-03-01|Pazvandoğlu"],
-  kaynak:"TDV: celali-isyanlari · TDV: karayazici-abdulhalim · TDV: mehmed-iii · TDV: ahmed-i · TDV: canbolatogullari · TDV: kuyucu-murad-pasa · TDV: kalenderoglu-mehmed · TDV: katircioglu-mehmed-pasa · TDV: pazvandoglu-osman" }
+  kaynak:"TDV: celali-isyanlari · TDV: karayazici-abdulhalim · TDV: mehmed-iii · TDV: ahmed-i · TDV: canbolatogullari · TDV: kuyucu-murad-pasa · TDV: kalenderoglu-mehmed · TDV: katircioglu-mehmed-pasa · TDV: pazvandoglu-osman",
+  ic_not:"ÇİFT TEYİT (UMIT 17.12.2026, yıl düzeyi): TDV maddeleri + Abdulkasim Gül, Kuyucu Murad Paşa, yüksek lisans tezi, Atatürk Üniversitesi, Erzurum 2015, s. 54-55 (Karayazıcı’ya Amasya ve Çorum sancağı; Nisan 1603’te Deli Hasan’a Bosna beylerbeyliği; Tavil’e Şehrizor beylerbeyliği teklifi, kabul edilmedi)." }
 
 ];
