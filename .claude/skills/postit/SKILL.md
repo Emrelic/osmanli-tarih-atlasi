@@ -83,8 +83,11 @@ oturuma devreder ve kendini emekli eder. **Yukarı çevirme (Sonnet → Opus) de
 
 **Opus ister** (motor/geometri notu): zikzak, sivri çıkıntı, ince girinti/koridor, üçgen/üçken
 toprak, katmanların üst üste binmesi, ızgara izi, ya da önceki Claude yorumu teşhisi "motor"
-koymuşsa. **Sonnet yeter**: tarih/sahiplik/kaynak soruları, yerleşim eksikliğinden doğan boşluklar,
-basit arayüz işleri.
+koymuşsa. **Emre kuralı (17.12):** karar, kaynak çelişkisi, tasarım ya da kod isteyen not da Opus ister.
+**Sonnet yeter**: araştırma ve mekanik iş (tek yönlü tarih/sahiplik/kaynak sorusu, yerleşim
+eksikliğinden doğan boşluk). Notu her alışta bu değerlendirmeyi yap; Sonnet isen ve Opus gerekiyorsa
+işe girişmeden **Opus'a çevirmeyi öner** (aşağıdaki tablo). İş sırasında çelişki ya da karar çıkarsa
+aynı öneriyi o anda yap.
 
 | Oturum | Not | Ne yap |
 |---|---|---|
