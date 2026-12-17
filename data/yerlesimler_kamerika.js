@@ -1592,13 +1592,16 @@ window.YERLESIMLER_KAMERIKA = [
   { ad:"Corpus Christi", tur:"liman", lat:27.800, lon:-97.396, g:0,
     kur:"1839-01-01",
     s:[{f:"1839-01-01",t:"1848-02-02",d:"meksika",kaynak:"City of Corpus Christi, City Secretary, «Corpus Christi History», corpuschristitx.gov (okundu 17.12.2026): Kinney'in ticaret karakolu 1838-39'da kuruldu; Temmuz 1845'te ABD ordusu geldi. BEYANLI YAKLAŞIKLIK: Nueces–Rio Grande şeridi 1836-1848 arası ihtilaflıydı (Teksas/ABD hak iddia ediyor, Meksika tanımıyor; 1845'ten sonra fiilen ABD ordusu). Hukukî devir günü Guadalupe Hidalgo (Laredo kaydıyla aynı)"},{f:"1848-02-02",t:"2000-12-31",d:"abd",kaynak:"Treaty of Guadalupe Hidalgo, imza 2 Şubat 1848 (Avalon Project, Yale): Rio Grande sınırı"}],
+    kaynak:"City of Corpus Christi, «Corpus Christi History», corpuschristitx.gov; Guadalupe Hidalgo 2 Şubat 1848 (Avalon Project, Yale)",
     not:"postit #240 (Güney Teksas'ta nokta yoktu, toprak Meksika peteklerine emiliyordu) · kur yıl hassasiyetinde" },
   { ad:"Rio Grande City (Carnestolendas)", tur:"sehir", lat:26.380, lon:-98.820, g:0,
     kur:"1752-01-01",
     s:[{f:"1752-01-01",t:"1821-09-27",d:"yeni-ispanya",kaynak:"Texas Beyond History (University of Texas at Austin), «Early Ranching on the Northern Frontier of New Spain», texasbeyondhistory.net/st-plains/images/he14.html (okundu 17.12.2026): Carnestolendas çiftliği 1752'de nehrin kuzey yakasında 15 aileyle kuruldu; sonradan Rancho Davis, 1848'de Rio Grande City"},{f:"1821-09-27",t:"1848-02-02",d:"meksika",kaynak:"Meksika bağımsızlığı 27 Eylül 1821 (Laredo kaydıyla aynı kırılma)"},{f:"1848-02-02",t:"2000-12-31",d:"abd",kaynak:"Treaty of Guadalupe Hidalgo, imza 2 Şubat 1848 (Avalon Project, Yale): Rio Grande sınırı"}],
+    kaynak:"Texas Beyond History (University of Texas at Austin), «Early Ranching on the Northern Frontier of New Spain»; Guadalupe Hidalgo (Avalon Project, Yale)",
     not:"postit #240 · kur yıl hassasiyetinde" },
   { ad:"Brownsville", tur:"sehir", lat:25.915, lon:-97.497, g:0,
     kur:"1848-02-02",
     s:[{f:"1848-02-02",t:"2000-12-31",d:"abd",kaynak:"Brownsville Historical Association, «Brownsville History», brownsvillehistory.org/brownsville-history.html (okundu 17.12.2026): Guadalupe Hidalgo'nun 1848'de imzalanmasından sonra Charles Stillman Fort Brown yanında arazi alıp şehri kurdu"}],
+    kaynak:"Brownsville Historical Association, «Brownsville History», brownsvillehistory.org",
     not:"postit #240 · kuruluş günü kaynakta yok (yalnız 1848); antlaşmadan sonra olduğu için kur antlaşma gününe konuldu (beyanlı)" }
 ];
