@@ -2033,6 +2033,7 @@ Ceviri.ekle("bs","arayuz",{
 "Şimdilik atla (otomatik ad kalsın)":["Preskoči za sada (zadrži automatsko ime)", "6624258b"],
 "Şubat":["Februar", "e77340f0"],
 "Şubat #":["Februar #.", "1fc887a9"],
+"Şubat # (Miller; gün yok)":["Februar # (Miller; bez dana)", "6e5ffb81"],
 "Şubat # (TDV ay verir, gün bilinmiyor)":["Februar #. (TDV navodi mjesec, dan nepoznat)", "6371ca48"],
 "Şubat # (ay hassasiyeti; geçiş günü kaynakta yok)":["Februar #. (preciznost do mjeseca; dan prijelaza nije naveden u izvoru)", "0452f975"],
 "Şubat # (gün kaynakta yok)":["Februar #. (dan nije naveden u izvoru)", "d4d75725"],

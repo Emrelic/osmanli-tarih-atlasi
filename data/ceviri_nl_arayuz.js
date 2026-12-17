@@ -2077,6 +2077,7 @@ Ceviri.ekle("nl","arayuz",{
 "Şimdilik atla (otomatik ad kalsın)":["Nu overslaan (automatische naam behouden)", "6624258b"],
 "Şubat":["februari", "e77340f0"],
 "Şubat #":["februari #", "1fc887a9"],
+"Şubat # (Miller; gün yok)":["Februari # (Miller; geen dag)", "6e5ffb81"],
 "Şubat # (TDV ay verir, gün bilinmiyor)":["februari # (TDV geeft de maand, dag onbekend)", "6371ca48"],
 "Şubat # (ay hassasiyeti; geçiş günü kaynakta yok)":["februari # (maandprecisie; de dag van de overgang ontbreekt in de bron)", "0452f975"],
 "Şubat # (gün kaynakta yok)":["februari # (dag ontbreekt in de bron)", "d4d75725"],

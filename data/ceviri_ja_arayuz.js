@@ -2081,6 +2081,7 @@ Ceviri.ekle("ja","arayuz",{
 "Şimdilik atla (otomatik ad kalsın)":["今はスキップ（自動の名前のままにする）", "6624258b"],
 "Şubat":["2月", "e77340f0"],
 "Şubat #":["#年2月", "1fc887a9"],
+"Şubat # (Miller; gün yok)":["#年2月（ミラー；日付なし）", "6e5ffb81"],
 "Şubat # (TDV ay verir, gün bilinmiyor)":["#年2月(TDVは月を示すが、日は不明)", "6371ca48"],
 "Şubat # (ay hassasiyeti; geçiş günü kaynakta yok)":["#年2月(月単位の精度; 移行日は史料にない)", "0452f975"],
 "Şubat # (gün kaynakta yok)":["#年2月(日は史料にない)", "d4d75725"],

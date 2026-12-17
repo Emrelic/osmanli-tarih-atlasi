@@ -2077,6 +2077,7 @@ Ceviri.ekle("ur","arayuz",{
 "Şimdilik atla (otomatik ad kalsın)":["فی الحال چھوڑیں (خودکار نام رہنے دیں)", "6624258b"],
 "Şubat":["فروری", "e77340f0"],
 "Şubat #":["فروری #", "1fc887a9"],
+"Şubat # (Miller; gün yok)":["فروری # (ملر؛ دن درج نہیں)", "6e5ffb81"],
 "Şubat # (TDV ay verir, gün bilinmiyor)":["فروری # (TDV ماہ دیتا ہے، دن معلوم نہیں)", "6371ca48"],
 "Şubat # (ay hassasiyeti; geçiş günü kaynakta yok)":["فروری # (ماہ کی درستی؛ منتقلی کا دن ماخذ میں نہیں)", "0452f975"],
 "Şubat # (gün kaynakta yok)":["فروری # (دن ماخذ میں نہیں)", "d4d75725"],

@@ -2081,6 +2081,7 @@ Ceviri.ekle("hi","arayuz",{
 "Şimdilik atla (otomatik ad kalsın)":["अभी छोड़ें (स्वचालित नाम रहने दें)", "6624258b"],
 "Şubat":["फ़रवरी", "e77340f0"],
 "Şubat #":["फ़रवरी #", "1fc887a9"],
+"Şubat # (Miller; gün yok)":["फ़रवरी # (मिलर; दिन नहीं)", "6e5ffb81"],
 "Şubat # (TDV ay verir, gün bilinmiyor)":["फ़रवरी # (TDV माह देता है, दिन अज्ञात)", "6371ca48"],
 "Şubat # (ay hassasiyeti; geçiş günü kaynakta yok)":["फ़रवरी # (माह की सूक्ष्मता; संक्रमण का दिन स्रोत में नहीं)", "0452f975"],
 "Şubat # (gün kaynakta yok)":["फ़रवरी # (दिन स्रोत में नहीं है)", "d4d75725"],

@@ -2217,6 +2217,7 @@ Ceviri.ekle("pt","arayuz",{
 "Şimdilik atla (otomatik ad kalsın)":["Pular por enquanto (manter o nome automático)", "6624258b"],
 "Şubat":["fevereiro", "e77340f0"],
 "Şubat #":["fevereiro de #", "1fc887a9"],
+"Şubat # (Miller; gün yok)":["Fevereiro de # (Miller; sem dia)", "6e5ffb81"],
 "Şubat # (TDV ay verir, gün bilinmiyor)":["fevereiro de # (o TDV indica o mês, o dia é desconhecido)", "6371ca48"],
 "Şubat # (ay hassasiyeti; geçiş günü kaynakta yok)":["fevereiro de # (precisão mensal; o dia da mudança não consta na fonte)", "0452f975"],
 "Şubat # (gün belirsiz)":["fevereiro de # (dia incerto)", "ebe8a3e4"],

@@ -2081,6 +2081,7 @@ Ceviri.ekle("fa","arayuz",{
 "Şimdilik atla (otomatik ad kalsın)":["فعلاً رد شو (نام خودکار بماند)", "6624258b"],
 "Şubat":["فوریه", "e77340f0"],
 "Şubat #":["فوریه #", "1fc887a9"],
+"Şubat # (Miller; gün yok)":["فوریه # (میلر؛ بدون روز)", "6e5ffb81"],
 "Şubat # (TDV ay verir, gün bilinmiyor)":["فوریه # (TDV ماه می‌دهد، روز معلوم نیست)", "6371ca48"],
 "Şubat # (ay hassasiyeti; geçiş günü kaynakta yok)":["فوریه # (دقت ماه؛ روز گذار در منبع نیست)", "0452f975"],
 "Şubat # (gün kaynakta yok)":["فوریه # (روز در منبع نیست)", "d4d75725"],

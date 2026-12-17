@@ -2033,6 +2033,7 @@ Ceviri.ekle("ku","arayuz",{
 "Şimdilik atla (otomatik ad kalsın)":["Niha derbas bike (navê otomatîk bimîne)", "6624258b"],
 "Şubat":["Sibat", "e77340f0"],
 "Şubat #":["Sibat #", "1fc887a9"],
+"Şubat # (Miller; gün yok)":["Sibat # (Miller; roj tune)", "6e5ffb81"],
 "Şubat # (TDV ay verir, gün bilinmiyor)":["Sibat # (TDV mehê dide, roj nayê zanîn)", "6371ca48"],
 "Şubat # (ay hassasiyeti; geçiş günü kaynakta yok)":["Sibat # (hûrgiliya mehê; roja derbasbûnê di çavkaniyê de tune ye)", "0452f975"],
 "Şubat # (gün kaynakta yok)":["Sibat # (roj di çavkaniyê de tune ye)", "d4d75725"],

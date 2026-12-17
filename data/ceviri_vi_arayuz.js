@@ -2033,6 +2033,7 @@ Ceviri.ekle("vi","arayuz",{
 "Şimdilik atla (otomatik ad kalsın)":["Bỏ qua lúc này (giữ tên tự động)", "6624258b"],
 "Şubat":["Tháng 2", "e77340f0"],
 "Şubat #":["Tháng 2 năm #", "1fc887a9"],
+"Şubat # (Miller; gün yok)":["Tháng 2 năm # (Miller; không rõ ngày)", "6e5ffb81"],
 "Şubat # (TDV ay verir, gün bilinmiyor)":["Tháng 2 năm # (TDV cho biết tháng, không rõ ngày)", "6371ca48"],
 "Şubat # (ay hassasiyeti; geçiş günü kaynakta yok)":["Tháng 2 năm # (chính xác đến tháng; nguồn không ghi ngày chuyển giao)", "0452f975"],
 "Şubat # (gün kaynakta yok)":["Tháng 2 năm # (nguồn không ghi ngày)", "d4d75725"],

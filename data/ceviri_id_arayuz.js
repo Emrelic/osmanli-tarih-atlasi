@@ -2077,6 +2077,7 @@ Ceviri.ekle("id","arayuz",{
 "Şimdilik atla (otomatik ad kalsın)":["Lewati dulu (tetap pakai nama otomatis)", "6624258b"],
 "Şubat":["Februari", "e77340f0"],
 "Şubat #":["Februari #", "1fc887a9"],
+"Şubat # (Miller; gün yok)":["Februari # (Miller; tanpa tanggal)", "6e5ffb81"],
 "Şubat # (TDV ay verir, gün bilinmiyor)":["Februari # (TDV memberikan bulan, hari tidak diketahui)", "6371ca48"],
 "Şubat # (ay hassasiyeti; geçiş günü kaynakta yok)":["Februari # (ketelitian bulan; hari peralihan tidak ada dalam sumber)", "0452f975"],
 "Şubat # (gün kaynakta yok)":["Februari # (hari tidak ada dalam sumber)", "d4d75725"],

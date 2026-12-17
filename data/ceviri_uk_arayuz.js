@@ -2030,6 +2030,7 @@ Ceviri.ekle("uk","arayuz",{
 "Şimdilik atla (otomatik ad kalsın)":["Поки пропустити (залишити автоматичне ім'я)", "6624258b"],
 "Şubat":["Лютий", "e77340f0"],
 "Şubat #":["Лютий #", "1fc887a9"],
+"Şubat # (Miller; gün yok)":["Лютий # (Міллер; без дня)", "6e5ffb81"],
 "Şubat # (TDV ay verir, gün bilinmiyor)":["Лютий # (TDV подає місяць, день невідомий)", "6371ca48"],
 "Şubat # (ay hassasiyeti; geçiş günü kaynakta yok)":["Лютий # (точність до місяця; дня переходу в джерелі немає)", "0452f975"],
 "Şubat # (gün kaynakta yok)":["Лютий # (дня в джерелі немає)", "d4d75725"],

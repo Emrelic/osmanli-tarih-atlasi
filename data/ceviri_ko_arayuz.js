@@ -2030,6 +2030,7 @@ Ceviri.ekle("ko","arayuz",{
 "Şimdilik atla (otomatik ad kalsın)":["지금은 건너뛰기(자동 이름 유지)", "6624258b"],
 "Şubat":["2월", "e77340f0"],
 "Şubat #":["#년 2월", "1fc887a9"],
+"Şubat # (Miller; gün yok)":["#년 2월 (밀러; 날짜 없음)", "6e5ffb81"],
 "Şubat # (TDV ay verir, gün bilinmiyor)":["#년 2월 (TDV는 월만 제시하며 날짜는 미상)", "6371ca48"],
 "Şubat # (ay hassasiyeti; geçiş günü kaynakta yok)":["#년 2월 (월 단위 정밀도; 전환일은 사료에 없음)", "0452f975"],
 "Şubat # (gün kaynakta yok)":["#년 2월 (날짜는 사료에 없음)", "d4d75725"],

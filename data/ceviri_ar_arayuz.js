@@ -2237,6 +2237,7 @@ Ceviri.ekle("ar","arayuz",{
 "Şimdilik atla (otomatik ad kalsın)":["تخطَّ الآن (أبقوا الاسم التلقائي)", "6624258b"],
 "Şubat":["فبراير", "e77340f0"],
 "Şubat #":["فبراير #", "1fc887a9"],
+"Şubat # (Miller; gün yok)":["فبراير # (ميلر؛ دون ذكر اليوم)", "6e5ffb81"],
 "Şubat # (TDV ay verir, gün bilinmiyor)":["فبراير # (TDV يذكر الشهر، واليوم غير معروف)", "6371ca48"],
 "Şubat # (ay hassasiyeti; geçiş günü kaynakta yok)":["فبراير # (دقة الشهر؛ يوم الانتقال غير مذكور في المصدر)", "0452f975"],
 "Şubat # (gün belirsiz)":["فبراير # (اليوم غير محدد)", "ebe8a3e4"],

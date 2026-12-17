@@ -2033,6 +2033,7 @@ Ceviri.ekle("sq","arayuz",{
 "Şimdilik atla (otomatik ad kalsın)":["Kapërce tani (mbaje emrin automatik)", "6624258b"],
 "Şubat":["Shkurt", "e77340f0"],
 "Şubat #":["shkurt #", "1fc887a9"],
+"Şubat # (Miller; gün yok)":["Shkurt # (Miller; pa ditë)", "6e5ffb81"],
 "Şubat # (TDV ay verir, gün bilinmiyor)":["shkurt # (TDV jep muajin, dita nuk dihet)", "6371ca48"],
 "Şubat # (ay hassasiyeti; geçiş günü kaynakta yok)":["shkurt # (saktësi muaji; dita e kalimit mungon te burimi)", "0452f975"],
 "Şubat # (gün kaynakta yok)":["shkurt # (dita mungon te burimi)", "d4d75725"],

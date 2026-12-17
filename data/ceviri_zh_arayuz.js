@@ -2081,6 +2081,7 @@ Ceviri.ekle("zh","arayuz",{
 "Şimdilik atla (otomatik ad kalsın)":["暂时跳过（保留自动名称）", "6624258b"],
 "Şubat":["2月", "e77340f0"],
 "Şubat #":["#年2月", "1fc887a9"],
+"Şubat # (Miller; gün yok)":["#年2月（米勒；无日期）", "6e5ffb81"],
 "Şubat # (TDV ay verir, gün bilinmiyor)":["#年2月（TDV给出月份，日期不详）", "6371ca48"],
 "Şubat # (ay hassasiyeti; geçiş günü kaynakta yok)":["#年2月（月份精度；过渡日期史料无载）", "0452f975"],
 "Şubat # (gün kaynakta yok)":["#年2月（史料无日期）", "d4d75725"],
