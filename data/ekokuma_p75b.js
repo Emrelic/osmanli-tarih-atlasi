@@ -91,7 +91,7 @@ window.EKOKUMA_P75B = [
   not:"Fevzi Paşa'ya TDV'nin Hüsrev Paşa maddesi 'Firârî, Hâin' der; Dönmez ise olayı hizip çatışmasının sonucu olarak yorumlar. Kişilik tarifleri (kararsızlık, korku) tek bir rapordan çıkıyor; ikinci bir bağımsız tanık bulunamadı.",
   kesinlik:"tartismali",
   olay:["1839-07-14|İskenderiye"],
-  kaynak:"Ahmet Dönmez, SUTAD 40 (Güz 2016), s. 43-57 · TDV: hunkar-iskelesi-antlasmasi (Kemal Beydilli) · husrev-pasa-koca (Halil İnalcık) · abdulmecid (Cevdet Küçük) · kavalali-mehmed-ali-pasa — TDV'de müstakil 'Ahmed Fevzi Paşa' maddesi BULUNAMADI (slug 302)." , "ic_not": "16.12 TEYİT2 [okunmadi]: Bu turda ikinci kaynak sayfası açılmadı."},
+  kaynak:"Ahmet Dönmez, SUTAD 40 (Güz 2016), s. 43-57 · TDV: hunkar-iskelesi-antlasmasi (Kemal Beydilli) · husrev-pasa-koca (Halil İnalcık) · abdulmecid (Cevdet Küçük) · kavalali-mehmed-ali-pasa — TDV'de müstakil 'Ahmed Fevzi Paşa' maddesi BULUNAMADI (slug 302)." , "ic_not": "16.12 TEYİT2 [okunmadi]: Bu turda ikinci kaynak sayfası açılmadı. || 17.12 P6 [tek]: Yalniz 1839'da Osmanli donanmasinin Mehmed Ali'ye kendiliginden teslim olmasi dogrulandi; metin pasanin adini anmiyor. Kisilik, rekabet ve gorusme ayrintilari teyitsiz. [k1: Fred H. Lawson, 'Nizip, Battle of (1839)', Encyclopedia of the Modern Middle East and North Africa, https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/nizip-battle-1839]"},
 
 // ── 4 · H-0034 (b) — HÜSREV DONANMAYI RUSYA'YA VERİR MİYDİ ─────────────────
 { id:"tartisma-p75b-husrev-donanma-rusya-vehmi", tur:"tartisma",
