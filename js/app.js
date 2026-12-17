@@ -2461,7 +2461,7 @@ var harita = new maplibregl.Map({
         //    beyan ediyor (HTML: CC BY-NC · ZIP: Open Publication License) ve
         //    aralarında seçim YAPILMADI — daha DAR olana uyuluyor, böylece
         //    hangisi geçerli olursa olsun ihlal doğmuyor.
-        attribution: "Altlık: Esri World Physical Map | Coğrafya verisi: Natural Earth (kamu malı) | Koridor ağı: OWTRAD (T. M. Ciolek, ANU) — CC BY-NC 2.5, kaynak harita: İnalcık 2000 | Tarihî sınırlar: bu projenin kendi verisi"
+        attribution: "Altlık: Esri World Physical Map | Coğrafya verisi: Natural Earth (kamu malı) | Koridor ağı: OWTRAD (T. M. Ciolek, ANU) — CC BY-NC 2.5, kaynak harita: İnalcık 2000 | Tarihî sınırlar: bu projenin kendi verisi | Bazı sınır çizgileri: geoBoundaries — ISTAT (CC BY 3.0); © OpenStreetMap katkıcıları (ODbL 1.0, CC BY-SA 2.0)"
       }
     },
     layers: [
