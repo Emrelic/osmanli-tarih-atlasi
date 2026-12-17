@@ -139,3 +139,13 @@ Haftalık tavan %25 (17.12 20:15 ölçümü %14). LAB ve eczane makinelerinde ec
 
 ## 17.12 ~21:05 — KASA ya dal bildirimi (#216)
 - origin/postit-216 @9d8f3d51d (taban origin/emrelic-hat-ft-1217-1). #216 oturumunun bildirdiği: lisans için Emre "atıfla kalsın" dedi; denetle koşmadı; 1860 öncesi yeniden ölçülmedi. Bu aktarma onay yerine geçmez; yayın kapısı kendi kurallarıyla işler.
+
+## 17.12 gece — PLAN (Emre onayladı, koordinatör oturumunda) — genel koordinatör MACAIR 17 ARALIK-C
+Bu plan itme/yayın/silme onayı DEĞİLDİR; o onaylar her makinenin kendi ekranında Emre den istenir.
+- KASA: kapıdaki demet, sonra postit-216 ve Emre nin onayladığı dallar. Yeni içerik yazmaz. Bitti: main de, denetle 0.
+- EMRELIC (1): emrelic-toprak-1217-2 yi itsin (Emre onayı gerekli); veriye henüz işlemesin. (3): HAVVA nın devletsiz işi main e girdikten SONRA toprak etiketini veriye işlesin; 450 belirsiz boş kalsın.
+- HAVVA (2): #226 yı bitirsin, sonra 99 devletsiz maddeyi sıfırlasın (node arac/devletsiz_olc.js çıkış 0; MAC yerel claude/devletsiz-main-1217 ile örtüşme: o dal itilmedi, 15 Osmanlı maddesini ana listeye taşıyor). (4): 1923 post-it leri #236-#239, sonra #225 #232 #234; birer birer, 1 not = 1 oturum.
+- UMIT (2): 80 tarih çelişkisinin hakemliği (denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv); küçük parti, alt ajan Sonnet; her satır karar ya da "teyit çıkmadı".
+- LAB: iş yok.
+- Ertelendi: yeni ek okuma kartı, 82 kartın ikinci kaynağı, LAB teyit2 dalları.
+- Haftalık kullanım %22 ye gelince yeni parça başlatılmaz (bugünün tavanı %25).
