@@ -56,7 +56,7 @@ window.EKOKUMA_IHTILAL = [
 // H-0003a · OSMANLI — İLHAM VE DÜŞMAN AYNI ANDA
 // ══════════════════════════════════════════════════════════════════════════
 
-{ id:"ihtilal-osmanli-genel-baglam", tur:"tartisma",
+{ id:"ihtilal-osmanli-genel-baglam", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, yil: 1796-1798): TDV Selim III + CMH IX s.386-387: Selim III Fransiz subay/topcu uzmanlariyla ordu islahi yapti (Fransiz elcisi Aubert Dubayet 1796'da subaylarla geldi), 1798'de Bonaparte'in Misir seferiyle Fransa ile kopus oldu; Amiens barisi 25 Mart 1802. Kapsam siniri: CMH gun vermez (Temmuz 1798 yalniz TDV); 1536'dan beri Fransa dostlugu ve Nizam-i Cedid kavraminin Ihtilal'den ilhami ikinci kaynakla sinanmadi (TDV nizam-i cedid tek).", tur:"tartisma",
   baslik:"İhtilâl Osmanlı'da: düşman ilan edilen Fransa, ödünç alınan bir kavram",
   olay:["1789-07-14|Bastille","1798-07-01|Mısır"],
   kisa:"Fransa 1536'dan beri Osmanlı'nın en eski Hıristiyan dostuydu; 1798'de birden düşman oldu — ama İhtilâl'in fikirleri, düşman ilan edilmeden önce zaten III. Selim'in reform sözlüğüne girmişti.",
@@ -93,7 +93,7 @@ window.EKOKUMA_IHTILAL = [
 // H-0003d · RUSYA — DÜŞMANDAN GEÇİCİ MÜTTEFİKE, SONRA YENİDEN DÜŞMANA
 // ══════════════════════════════════════════════════════════════════════════
 
-{ id:"ihtilal-rusya-etkisi", tur:"dis-yankilar",
+{ id:"ihtilal-rusya-etkisi", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, yil: 1789): TDV Rusya + Treccani Dizionario di Storia 'Caterina II'. Kapsam siniri: yalniz Katerina'nin Ihtilal'e tepkisi (yil duzeyi); Austerlitz/Tilsit/1812 gunleri ayri (CELISKI satiri).", tur:"dis-yankilar",
   baslik:"Rusya İhtilâl'e nasıl tepki verdi: Katerina'dan 1812'ye",
   olay:["1805-11-20","1807-07-07|Tilsit","1812-06-24"],
   kisa:"II. Katerina İhtilali bir tehdit olarak gördü; torunu I. Aleksandr ise önce Osmanlı ile aynı safta Fransa'ya karşı savaştı, sonra Napolyon'a iki kez yenildi, sonunda 1812'de kazanan taraf oldu.",

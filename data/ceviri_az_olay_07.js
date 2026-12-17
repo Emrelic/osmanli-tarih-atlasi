@@ -1,6 +1,10 @@
 /* ÇEVİRİ az · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("az","olay",{
+"OLAYLAR_T5_1000A:1055-12-18:0":{"b": ["Tuğrul bəy Bağdada daxil oldu", "38af55c2"], "d": ["Xəlifə Qaim-Biəmrillahın dəvəti ilə Bağdada gələn Tuğrul bəy Büveyhi hakimiyyətinə son verdi.", "f7f905d1"]},
+"OLAYLAR_T5_1000A:1056-01-01:0":{"b": ["Mosul Səlcuqların əlinə keçdi", "20b8da93"], "d": ["Mosul İraqla birlikdə Səlcuqlara keçdi; Besasirinin qısa işğalına baxmayaraq dörd il Səlcuq əlində qaldı.", "a55cff1d"]},
+"OLAYLAR_T5_1000A:1061-01-01:0":{"b": ["Mosul yenidən Üqeylilərdə", "8b7c0603"], "d": ["Mosul 1061-də təkrar Üqeyli hakimiyyətinə girdi; 1084-cü il Səlcuq zəbtindən sonra da Məlikşah şəhəri Üqeyli əmirinə qaytardı.", "71824a2b"]},
+"OLAYLAR_T5_1000A:1064-01-01:0":{"b": ["Alp Arslan Naxçıvan şahlığına son verdi", "5620360e"], "d": ["Rəvvadiləri məğlub edən Alp Arslan, Düləfilərin qurduğu Naxçıvan şahlığını aradan qaldırdı.", "f9fd7d73"]},
 "OLAYLAR_T5_1000A:1071-01-01:0":{"b": ["Əmir Saltuq Ərzurumu fəth etdi", "f52c09dd"], "d": ["Malazgirtdən sonra Alp Arslan Ərzurum ətrafını Əmir Saltuqa iqta etdi; Saltuq həmin il şəhəri aldı və Saltuqlu Bəyliyi quruldu (Yinançın fikrincə 1080).", "505fcc25"]},
 "OLAYLAR_T5_1000A:1071-01-01:1":{"b": ["Danişmənd Qazi Sivası fəth etdi", "348d7ad3"], "d": ["Malazgirtdən sonra özünə iqta edilən Sivası alan Danişmənd Qazi burada sülalənin nüvəsini qurdu (fəth tarixi mübahisəlidir; 1080 rəvayəti də var).", "b9b5dd65"]},
 "OLAYLAR_T5_1000A:1074-01-01:0":{"b": ["Filaretos Malatyanı zəbt etdi", "9c80e3bd"], "d": ["Kilikiyada Erməni knyazlığı quran Filaretos, Bizans nümayəndəsi görünərək Malatyanı aldı və valilər (Qabriel və b.) vasitəsilə idarə etdi.", "958ede64"]},

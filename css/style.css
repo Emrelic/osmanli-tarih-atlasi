@@ -48,6 +48,16 @@
   white-space: nowrap;
 }
 .kopya-menu button:hover { background: var(--panel-koyu); }
+.kopya-menu button:disabled { opacity: 0.65; cursor: default; background: none; }
+.kopya-menu-baslik {
+  padding: 5px 10px;
+  margin-bottom: 3px;
+  border-bottom: 1px solid var(--altin);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--metin);
+  max-width: 320px;
+}
 
 /* ARAYUZ-0077-B · H-79:9 — 3 sn hareketsiz bekleyince ipucu balonu (js: ipucuKur) */
 #ipucu-balon {

@@ -432,7 +432,7 @@ window.OLAYLAR_EK16 = [
   yer:"Menorka (Mahon)",
   yer_id:"Menorka (Mahon)", kisiler:"General James Stanhope",
   d:"İspanyol Veraset Savaşı sırasında Avusturya arşidükü VI. Karl'ın müttefiki olarak hareket eden İngiliz-Hollanda kuvvetleri, General James Stanhope komutasında 14 Eylül 1708'de adaya çıktı ve 28-29 Eylül'de İspanyol savunmasını çökertip Menorka'nın kontrolünü ele geçirdi (ana kale Fort St. Philip'in resmî teslimi 24 Kasım'ı buldu). Menorka'nın stratejik limanı Mahon, sonraki bir asır boyunca İngiliz-Fransız-İspanyol mücadelesinin odağı olacaktı.",
-  kaynak:"bulunamadı — TDV bu olayı müstakil ele almıyor, dayanak olarak adlandırılmış kaynak YOK; 24.11.2026: akademik kaynak denenmedi (bütçe) — «standart akademik kaynak» boş vaattir", duygu:["😔"] },
+  kaynak:"bulunamadı — TDV bu olayı müstakil ele almıyor, dayanak olarak adlandırılmış kaynak YOK; 24.11.2026: akademik kaynak denenmedi (bütçe) — «standart akademik kaynak» boş vaattir", duygu:["😔"], ic_not:"16.12 EMRELIC K5-KALAN [celiski]: DNB 'Petit des Etans, Lewis' (en.wikisource.org/wiki/Dictionary_of_National_Biography,_1885-1900/Petit_des_Etans,_Lewis): 'The place fell on 30 Sept.' [k2: Atlas t 29 Eylül 1708. İki DNB maddesi (aynı eser, bağımsızlığı sınırlı) 29 vs 30 Eylül veriyor; çıkarma 14 Eylül (Stanhope) ile Petit maddesindeki 26 Ağustos da tutmuyor. Atlas d'sindeki 'ana kale 24 Kasım' iddiası hiçbirinde yok. Gün teyitsiz; hakem için çağdaş akademik kaynak (örn. Francis, Spanish Succession) lazım.]" },
 
 { kimlik:"m-015859", onem:3, dunya:1, bolge_onem:3, puan_s:"v2", bolge:1, t:"1866-10-18", k:"fetih", etiket:["toprak-kayip","konu-askeri"],
   kapsam:"dis", b:"Cizzah'ın (Jizzakh) Rusya'ya düşüşü — Buhara Emirliği'nin Sirderya hattındaki son kalesi",

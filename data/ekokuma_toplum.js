@@ -59,7 +59,8 @@ window.EKOKUMA_TOPLUM = [
   kesinlik:"tartismali",
   zincir:[],
   olay:["1554-06-01"],
-  kaynak:"TDV: kahve" },
+  kaynak:"TDV: kahve",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV kahve + Fatma Gül Karagöz, Hacettepe Üniv. İlahiyat Fak. Dergisi 10/2 (2020), s.494-554: Peçevî'ye göre kahve ve kahvehaneler 1554-55 (H.962) tarihinde İstanbul'da görülür; Naîmâ'ya göre Ağustos 1633 yangınından sonra IV. Murad'ın fetva ve 2 Eylül 1633 tarihli ferman ile kahvehaneleri kapattığı anlatılır." },
 
 { id:"tutun-yasagi-kaldirilmasi", tur:"sebep-sonuc",
   kisa:"Amerika'dan gelen bir bitki, Osmanlı'da otuz yıl boyunca dört ayrı fermanla yasaklandı — ve bir vergiyle resmen kabul edildi.",
@@ -70,7 +71,8 @@ window.EKOKUMA_TOPLUM = [
   kesinlik:"tartismali",
   zincir:[],
   olay:["1633-10-01|tütün"],
-  kaynak:"TDV: tutun" },
+  kaynak:"TDV: tutun",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV Tütün maddesi + Şenol Saylan, Tütün Kullanımına Mutedil Bir Yaklaşım, Tasavvur Tekirdağ İlahiyat Dergisi 6/2 (2020), 1399-1439 ve Fatma Gül Karagöz, Hacettepe Hukuk Fakültesi Dergisi 10/2 (2020), 494-554 (1609 ilk yasak, 1633 İstanbul yangını sonrası sıkı uygulama, 1649 Bahâî Efendi şeyhülislâmlığı ve mubah fetvası, 1688 vergilendirme)." },
 
 // ═══ H-0033 — ekonomi (Avrupa karşılaştırmalı) ═════════════════════════════
 
@@ -92,7 +94,8 @@ window.EKOKUMA_TOPLUM = [
   not:"Bu kurumun kesin kuruluş tarihi TDV'de verilmiyor — İslam/Osmanlı şehirlerinde uzun süredir yerleşik bir gelenek olarak anlatılıyor, tek bir kuruluş ânı yok. `olay:` bu yüzden yalnız dönüşüm maddesine bağlandı: 1864 Vilâyet Nizamnâmesi ile muhtarlık ve ihtiyar meclisi düzeni (kronolojide 1864 maddesi). Önceki bağ (1827-02-01) o gündeki 'Tımar sisteminin tasfiyesi' maddesine düşüyordu; mahalleyle ilgisi yoktu.",
   kesinlik:"kesin",
   olay:["1864-06-01|muhtarlık"],
-  kaynak:"TDV: mahalle" },
+  kaynak:"TDV: mahalle",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV mahalle + Onur Aydoğdu ve Aziz Tuncer, Tanzimat Sürecinin Dönüştürücü Etkisi ve Mahalle Muhtarlıklarının Kurulması (DergiPark article-file/473750): imam mahalleye yerleşenlerin müteselsil sorumluluğunda mahalleye kefil olurdu; muhtarlık 1829'da İstanbul'da kuruldu, gayrimüslim mahallelerde 1864 Vilayet Nizamnamesi'ne kadar eski yöneticiler görevde kaldı." },
 
 // ═══ H-0053 — mehter ════════════════════════════════════════════════════════
 
@@ -118,7 +121,8 @@ window.EKOKUMA_TOPLUM = [
   kesinlik:"kesin",
   zincir:[],
   olay:["1727-07-05"],
-  kaynak:"TDV: matbaa" },
+  kaynak:"TDV: matbaa",
+  ic_not:"HAKEM KARARI (UMIT 16.12.2026, Opus hakem, CLAUDE.md Hakemli karar): KALIR - seçilen değer: 1727-07-05 (evâsıt-ı Zilkade 1139, Temmuz başları). Teyit edenler: TDV Müteferrika Matbaası: imtiyaz beratı Evâsıt-ı Zilkade 1139 (1727 Temmuz başları) | TDV Dârüttıbâa: 1139 Zilkade ortaları (1727 Temmuz başları). Karşı/okunmayan: Z. S. Zengin, Belleten 87/309 (2023) dn.6 (BOA HH 1665/56): 29 Zilhicce 1139 (17 Ağustos 1727) / O. Sabev, The Müteferrika Press (De Gruyter açık erişim) indirilemedi; TDV sayfaları 403 (arama özetinden okundu). Gerekçe: Ferman/berat için TDV nin iki ayrı maddesi Zilkade 1139 ortasını verir (tabloda 15 Zilkade 1139 = 3 Temmuz 1727 Gregoryen); Zengin in tek belgesi (HH) başka bir evrak olabilir ve ikinci bağımsız teyidi yok; kart günü kalır, Zengin belgesi ic_notta ayrı belge olarak anılmalı." },
 
 // ═══ H-0115 — şenlikler (sünnet düğünü) ════════════════════════════════════
 
@@ -131,7 +135,8 @@ window.EKOKUMA_TOPLUM = [
   kesinlik:"kesin",
   zincir:[],
   olay:["1582-05-29"],
-  kaynak:"TDV: mehmed-iii · surname" },
+  kaynak:"TDV: mehmed-iii · surname",
+  ic_not:"HAKEM KARARI (UMIT 16.12.2026, Opus hakem, CLAUDE.md Hakemli karar): TEYİTSİZ (mevcut değer kalır) - seçilen değer: 1582-05-29 (kalır, tartışmalı). Teyit edenler: TDV Mehmed III / Surnâme (kart). Karşı/okunmayan: Özkan, U.Ü. FEF Sos. Bil. Der. 4/4 (2003): 1 Haziran toplanma, 52 gün; Leiden el yazması tanımı: 6 Haziran-16 Temmuz 1582; G. E. Korkmaz, Sûrnâmelerde 1582 Şenliği, Bilkent YL tezi 2004: Haziran 1582, kaynaklara göre 43-55 gün / Yıllık 1 (2019) makalesi (10 MB sınırı, okunmadı); Atasoy 1997 açılmadı. Gerekçe: Korkmaz başlangıç ve bitişin kaynaklar arasında (aynı metin içinde bile) ayrıştığını yazar; 29 Mayıs'a karşı tek bir alternatif gün iki bağımsız kaynakta çıkmadı (1 Haziran ve 6 Haziran ayrı); TDV günü kalır, süre 52 gün (Sûrnâme-i Hümâyûn) metinde düzeltilebilir" },
 
 // ═══ H-0116 — hanedanda evlilik/nikah/cariyelik ════════════════════════════
 
@@ -143,7 +148,8 @@ window.EKOKUMA_TOPLUM = [
   not:"'Çokeşlilik' — İslâm hukuku padişaha en çok dört nikâhlı eş hakkı tanır, ama pratikte hanedan üyeleri genellikle nikahsız cariye ilişkisini tercih etti; bu iki ayrı kurumun (nikâh ve cariyelik) neden karıştırılmaması gerektiği bu kartın asıl konusu.",
   kesinlik:"tartismali",
   olay:["1534-01-01|Hürrem"],
-  kaynak:"TDV: hurrem-sultan · haseki" },
+  kaynak:"TDV: hurrem-sultan · haseki",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV hurrem-sultan + haseki ile Doğan Gün, Bir Saraylı Hanım Sultan: Hürrem (Ankara Üniv. DSpace): Kanuni eski gelenekleri çiğneyerek Hürrem'le evlenmiş, onu azat edilip yasal eş yapılan ilk cariye kılmış; evliliğin tarihi belli değildir, Haziran 1534'te veya daha önce gerçekleşmiş olmalıdır; Nejat R. Üçtüm, Belleten 44/176 (1980) Hürrem'in nikâhlı olduğunu verir." },
 
 // ═══ H-0117 — harem teşkilatı ═══════════════════════════════════════════════
 
@@ -170,7 +176,8 @@ window.EKOKUMA_TOPLUM = [
   kesinlik:"kesin",
   zincir:[],
   olay:["1362-03"],
-  kaynak:"TDV: kole" },
+  kaynak:"TDV: kole",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV kole + Parlatır, Türk Sosyal Hayatında Kölelik, Belleten 47/187 (1983) s.805-830: pençik kanunu 1362'de benimsendi; 1847'de zenci ticareti yasaklandı ve esir pazarları kapandı; 1857'de zenci ticareti yasağı yinelendi; 1890 Brüksel Konferansı. Kartın 1909 ve Hicaz ayrıntısı ile Murad I adı bu kaynakta teyitsiz; ay (1362-03) teyitsiz." },
 
 // ═══ H-0119 — ticaret ═══════════════════════════════════════════════════════
 
@@ -226,7 +233,8 @@ window.EKOKUMA_TOPLUM = [
   kesinlik:"kesin",
   zincir:[],
   olay:["1520-01-01|Hamdullah","1695-01-01|Hâfız Osman"],
-  kaynak:"TDV: hat" },
+  kaynak:"TDV: hat",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV hat + Hasan ADSAN (yazım pdftotext çıktısında bozuk), Hattat Yahyâ Hilmî Efendi ve Eserleri (DergiPark article-file/1713066, 2021): Şeyh Hamdullah ölümü 926/1520, Hâfız Osman ölümü 1110/1698; kartın 1695 olayı bu kaynakta yoktur." },
 
 { id:"ebru-sanati-ipek-yolundan-istanbula", tur:"sebep-sonuc",
   kisa:"Bir kâğıt boyama tekniği, Türkistan'dan İpek Yolu'yla İstanbul'a geldi — sonra Avrupa'ya 'Türk mermer kâğıdı' diye geri gitti.",
@@ -237,7 +245,8 @@ window.EKOKUMA_TOPLUM = [
   kesinlik:"tartismali",
   zincir:[],
   olay:[],
-  kaynak:"TDV: ebru" },
+  kaynak:"TDV: ebru",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV ebru + Hicabi Gülgen, Türk Ebru Tarihi'nde Ustalar ve Üslup Değişimi, Uludağ Üniv. İlahiyat Fak. Dergisi 25 (2016/1): Ebru Türkistan menşeli kabul edilir, yeri ve ustaları netlik kazanmamıştır, tarihi XV-XVI. yüzyıllara dayanır, Herat'tan Orta Asya, Hindistan ve Türkiye'ye ulaştığı anlaşılır; Babaoğlu (2025): ebru Avrupa'ya gitmeden İstanbul'da yapılıyordu (Sandys 1621; Derman 1994)." },
 
 { id:"iznik-cinicilik-cokusu", tur:"sebep-sonuc",
   kisa:"Bir gezgin 1648'de dokuz imalathane saydı — bir asır önce onlarca vardı.",
@@ -248,6 +257,7 @@ window.EKOKUMA_TOPLUM = [
   kesinlik:"tartismali",
   zincir:[],
   olay:[],
-  kaynak:"TDV: iznik" }
+  kaynak:"TDV: iznik",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV iznik + E. Emine Naza[n] Dönmez, Topkapı Sarayı Bağdat Köşkü Çinileri, Art-Sanat 15 (2021), s.203-227: Evliya Çelebi I. Ahmed (1603-1617) zamanında üç yüzden fazla atölyeden söz eder, 1648'de İznik'te yalnız dokuz atölyenin açık olduğunu söyler; Sultan Ahmed Camii inşasından sonra atölyelerin çoğu işsiz kalmış, Kütahya ikinci merkez olmuştur." }
 
 ];

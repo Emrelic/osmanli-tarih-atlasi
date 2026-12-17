@@ -99,7 +99,7 @@ window.EKOKUMA_SAVAS = [
   kesinlik:"kesin",
   olay:["1560-03-12","1560-05-14","1560-07-30"],
   kaynak:"TDV: cerbe (DİA 7, 1993, s. 391-392) · TDV: piyale-pasa (DİA 34, 2007, s. 296-297)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı" , "ic_not": "16.12 TEYİT2 [okunmadi]: Arama (Treccani Gerba/Dragut) ham özet verdi, sayfa açılmadı."},
 
 { id:"savas-mohac-1526", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: 29 Ağustos 1526): TDV mohac-muharebesi + Ö. Kumrular, \"Orta Avrupa'nın Kaderini Değiştiren Savaş: Mohaç Öncesi, Sonrası ve Kastilya'da Yankısı\", Belleten. Ordu mevcudu ve kayıp rakamları okunmadı.", tur:"savas-hikayesi",
   baslik:"Mohaç Meydan Muharebesi (29 Ağustos 1526)",
@@ -135,7 +135,7 @@ window.EKOKUMA_SAVAS = [
   kesinlik:"kesin",
   olay:["1514-08","1514-09-06","1514-09-15","1515-05-19","1515-06-13","1515-09-19"],
   kaynak:"TDV: caldiran-savasi (DİA 8, 1993, s. 193-195)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı" , "ic_not": "16.12 TEYİT2 [tek]: Teyitli: 23 Ağustos 1514, I. Selim vs Şah İsmail, topçu ve yeniçeri tüfekleri, İsmail yaralı geri çekildi. Tebriz'in alınışı bu sayfada yok. [k1: EBSCO Research Starters, Battle of Caldiran (ebsco.com/research-starters/military-history-and-science/battle-caldiran)]"},
 
 { id:"savas-ridaniye-1517", tur:"savas-hikayesi",
   baslik:"Ridâniye Savaşı (22 Ocak 1517)",
@@ -153,7 +153,7 @@ window.EKOKUMA_SAVAS = [
   kesinlik:"kesin",
   olay:["1516-12-21","1517-01-02|Gazze","1517-01-22|Ridaniye","1517-01-27","1517-02-15","1517-03-30|Tomanbay","1517-04-13"],
   kaynak:"TDV: ridaniye-savasi (DİA 35, 2008, s. 87-88) · TDV: tomanbay (Terrûce'de yakalanış, 30 Mart ve 13 Nisan 1517)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı" , "ic_not": "16.12 TEYİT2 [tek]: Teyitli: Ridâniye 22 Ocak 1517, Kahire yakınında Memlük yenilgisi. Tomanbay'ın yakalanma/idam günleri bu kaynakta yok. [k1: EBSCO Research Starters, Mamluk-Ottoman Wars (aynı URL)]"},
 
 { id:"savas-mercidabik-1516", tur:"savas-hikayesi",
   baslik:"Mercidâbık Muharebesi (24 Ağustos 1516)",
@@ -171,7 +171,7 @@ window.EKOKUMA_SAVAS = [
   kesinlik:"kesin",
   olay:["1516-07-30","1516-08-24","1516-08-28","1516-08-29","1516-09-27"],
   kaynak:"TDV: mercidabik-muharebesi (DİA 29, 2004, s. 174-176)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı" , "ic_not": "16.12 TEYİT2 [tek]: Teyitli: Mercidâbık 24 Ağustos 1516, Osmanlı top-tüfek ateşi Memlük süvarisini bozdu; Gavri sefer sırasında felçle öldü (kaynağa göre savaşta öldürülmedi - kartın ölüm anlatısı kontrol edilmeli). [k1: EBSCO Research Starters, Mamluk-Ottoman Wars (ebsco.com/research-starters/history/mamluk-ottoman-wars)]"},
 
 { id:"savas-ankara-1402", tur:"savas-hikayesi",
   baslik:"Ankara Savaşı (28 Temmuz 1402)",
@@ -189,7 +189,7 @@ window.EKOKUMA_SAVAS = [
   kesinlik:"kesin",
   olay:["1399-11-01","1400-08-01","1401-02-01","1402-03-13","1402-07-28","1402-08-01|Şehzade","1402-09-15","1403-03-09"],  // PAKET-A2 13 Eyl: 1402-08-01'de 'Kara Yûsuf Bursa'dan Hille'ye gitti' maddesi de vardı
   kaynak:"TDV: ankara-savasi (DİA 3, 1991, s. 210-211) · TDV: bayezid-i (ölüm günü ve yeri)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı" , "ic_not": "16.12 TEYİT2 [tek]: Teyitli: 28 Temmuz 1402, Timur Bayezid'i yendi, Bayezid esir (1403'te öldü), Tatar/Türkmen birlikleri Timur'a geçti, Sırp süvarileri Bayezid'in yanında savaştı; sonuçta iç savaş (Fetret). Ölüm yeri (Akşehir) kaynakta yok. [k1: EBSCO Research Starters, Battle of Ankara (ebsco.com/research-starters/military-history-and-science/battle-ankara)]"},
 
 { id:"savas-nigbolu-1396", tur:"savas-hikayesi",
   baslik:"Niğbolu Savaşı (25 Eylül 1396)",
@@ -207,7 +207,7 @@ window.EKOKUMA_SAVAS = [
   kesinlik:"kesin",
   olay:["1395-01-01|Niğbolu","1396-09-25"],  // PAKET-A2 13 Eyl: 1395-01-01'de 6 madde (Altın Orda, Atina, Memlük…), yalnız Niğbolu'nun fethi ilgili
   kaynak:"TDV: nigbolu-savasi (DİA 33, 2007, s. 89-92)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı" , "ic_not": "16.12 TEYİT2 [tek]: Teyitli: 25 Eylül 1396, Bulgaristan, Sigismund kıyıdan nehirle kaçtı, Burgonya/Fransız şövalyeleri (Boucicault, Nevers, Coucy) saldırıyı ısrarla yönetti, Haçlılar yenildi. Esirlerin idamı kaynakta yok. [k1: EBSCO Research Starters, Battle of Nicopolis (ebsco.com/research-starters/military-history-and-science/battle-nicopolis/)]"},
 
 { id:"savas-kosova-1389", tur:"savas-hikayesi",
   baslik:"I. Kosova Savaşı (1389)",
@@ -225,7 +225,7 @@ window.EKOKUMA_SAVAS = [
   kesinlik:"tartismali",
   olay:["1388-08-27","1389-06-15"],
   kaynak:"TDV: kosova-savaslari (DİA 26, 2002, s. 221-224) · TDV: bayezid-i (Yâkub'un öldürülmesi)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı" , "ic_not": "16.12 TEYİT2 [cift]: Uyumlu: Kosova 1389, I. Murad savaşta öldürüldü (Miloş Obiliç), Lazar yakalanıp idam, Bayezid padişah olup karşı taarruz yaptı; Osmanlı zaferi. Tarih: bir sayfa 15 Haziran (Jülyen), öteki 28 Haziran (Gregoryen) - aynı gün. Yâkub'un öldürülmesi kaynaklarda yok. [k1: EBSCO Research Starters, Battle of Kosovo (ebsco.com/research-starters/history/battle-kosovo/)] [k2: EBSCO Research Starters, Turkish Conquest of Serbia (ebsco.com/research-starters/history/turkish-conquest-serbia/)]"},
 
 { id:"savas-varna-1444", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: 10 Kasım 1444 = 28 Receb 848): TDV \"Varna Muharebesi\" (F. Emecen, DİA 42) + F. Babinger, \"Murad'dan Murad'a: Varna Savaşı'nın Öncesi ve Sonrası\", Harp Tarihi Dergisi 7 (2023, çeviri, Oriens III/2 1950). Kartın olay listesindeki 1444-06-12 ayrı iddiadır, sınanmadı.", tur:"savas-hikayesi",
   baslik:"Varna Muharebesi (10 Kasım 1444)",
@@ -261,7 +261,7 @@ window.EKOKUMA_SAVAS = [
   kesinlik:"kesin",
   olay:["1448-10-17"],
   kaynak:"TDV: kosova-savaslari (DİA 26, 2002, s. 221-224)",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı" , "ic_not": "16.12 TEYİT2 [tek]: Yalnız: 1448 Kosova'da Hunyadi yenildi (Osmanlı zaferi). Kaynak II. Murad'ı 1448'den önce ölmüş gösteren bir hata içeriyor (Murad II 1451'de öldü) - güvenilirliği düşük; Ekim günleri bu sayfada yok. [k1: EBSCO Research Starters, Turkish Conquest of Serbia (aynı URL)]"},
 
 // ══ PAKET-A2 (13 Eylül 2026) · paket 0032 H-0014 — OTRANTO ════════════════
 // Rapor: denetim/PAKET-A2-EKOKUMA-0913.md · denetim: denetim/ARAC-A2-BAG-0913.js
@@ -283,7 +283,7 @@ window.EKOKUMA_SAVAS = [
   kesinlik:"kesin",
   olay:["1480-08-11|Otranto","1481-09-10|Otranto"],
   kaynak:"TDV: otranto-seferi (Metin Ziya Köse) · TDV: gedik-ahmed-pasa · TDV: bayezid-ii (tahliye sonrası anlaşma)", ic_not_kaynak:"eski kaynak: TDV: otranto-seferi (Metin Ziya Köse; gövde okundu, HTTP 200) · TDV: gedik-ahmed-pasa (gövde okundu, HTTP 200) · TDV: bayezid-ii (gövde okundu, HTTP 200 — tahliye sonrası anlaşma) · ⚠️ 'otranto' ve 'otranto-kusatmasi' 302 ÖLÜ",
-  gorsel:null, gorsel_kaynak:"aranmadı" },
+  gorsel:null, gorsel_kaynak:"aranmadı" , "ic_not": "16.12 TEYİT2 [tek]: Teyitli: Gedik Ahmed Paşa 1480 Otranto seferini yönetti; sonra II. Bayezid onu öldürttü. Çıkarma günleri, 1481 tahliye ve işgal süresi okunmadı. [k1: Treccani, Ahmed Pasha Gedik (treccani.it/enciclopedia/gedik-ahmed-pascia/)]"},
 
 // ══ PAKET-A2 (13 Eylül 2026) · paket 0045 H-0007 — SAVAŞ HİKÂYELERİ, DALGA 3 ══════════
 // Budin 1541 · Haçova 1596 · Prut 1711 · Çeşme 1770 · Plevne 1877. Nizip 1839 ve Sinop 1853
@@ -329,7 +329,7 @@ window.EKOKUMA_SAVAS = [
   "kaynak": "TDV: budin · TDV: suleyman-i", "ic_not_kaynak": "eski kaynak: TDV: budin (gövde okundu, HTTP 200) · TDV: suleyman-i (gövde okundu, HTTP 200) · ölü: budin-eyaleti (302) · kuvvet sayıları ve kuşatmanın kaldırılış biçimi: bulunamadı",
   "gorsel": null,
   "gorsel_kaynak": "aranmadı"
-},
+, "ic_not": "16.12 TEYİT2 [tek]: Teyitli: 1541 Süleyman Budin'e Osmanlı valisi ve eyalet idaresi getirdi. Kartın günleri/ayrıntıları okunmadı. [k1: EBSCO Research Starters, Ottoman Empire: France and Austria-Hungary, Encyclopedia.com (encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/ottoman-empire-france-and-austria-hungary)]"},
 
 {
   "id": "savas-hacova-1596",
@@ -400,7 +400,7 @@ window.EKOKUMA_SAVAS = [
   "kaynak": "TDV: prut-antlasmasi · TDV: baltaci-mehmed-pasa", "ic_not_kaynak": "eski kaynak: TDV: prut-antlasmasi (gövde okundu, HTTP 200) · TDV: baltaci-mehmed-pasa (gövde okundu, HTTP 200) · ölü: prut-seferi, prut, prut-savasi (302) · iki ordunun toplam kuvveti: bulunamadı",
   "gorsel": null,
   "gorsel_kaynak": "aranmadı"
-},
+, "ic_not": "16.12 TEYİT2 [cift]: Uyumlu: Baltacı Mehmed Paşa komutasındaki Osmanlı ordusu Petro'yu Prut'ta kuşattı, Azak iade, Taganrog ve Dinyeper kaleleri bırakıldı, XII. Karl'a geçiş, Rus ordusu çekildi. Gün: kuşatma 21 Temmuz (Rus. Encyc.), teslim 20 Temmuz, antlaşma 23 Temmuz (EBSCO), 12 Temmuz Jülyen (Encyc.com) - kartın 19-21 Temmuz ve imza 21 Temmuz günü 23 Temmuz ile ayrışabilir; ayrıntı için bkz. sebep-sonuc-prut-1711. [k1: EBSCO Research Starters, Ottoman Wars with Russia, Venice, and Austria; EBSCO Ahmed III] [k2: Encyclopedia.com, Pruth River, Campaign and Treaty of; Encyclopedia.com, Russo-Ottoman Wars (encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/russo-ottoman-wars-1710-1711-1736-1739-1768-1774-1787)]"},
 
 {
   "id": "savas-cesme-1770",
@@ -432,7 +432,7 @@ window.EKOKUMA_SAVAS = [
   "kaynak": "TDV: cesme-vakasi · TDV: mustafa-iii", "ic_not_kaynak": "eski kaynak: TDV: cesme-vakasi (gövde okundu, HTTP 200) · TDV: mustafa-iii (gövde okundu, HTTP 200) · tuzak: cesme (HTTP 200 ama madde su yapısı 'çeşme'dir, olay değil) · hasan-pasa-cezayirli (HTTP 200, madde gövdesi gelmedi) · ölü: cesme-baskini, cesme-savasi, gazi-hasan-pasa-cezayirli, hasan-pasa--cezayirli, gazi-hasan-pasa (302) · kuvvet sayıları: bulunamadı",
   "gorsel": null,
   "gorsel_kaynak": "aranmadı"
-},
+, "ic_not": "16.12 TEYİT2 [celiski]: Çeşme limanında Osmanlı filosunun imhası teyitli (15 hatlı gemi, 6 fırkateyn, ~50 küçük gemi, ~10.000 denizci; Orlov komutan, yangın gemileri). GÜN: kaynak \"5-6 Temmuz 1770 gecesi\" verir; kart 6-7 Temmuz (Gregoryen) - 1 gün ayrışma, aynı olayın evre/saat farkı olabilir. [k1: Encyclopedia.com, Chesme, Battle of (encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/chesme-battle)]"},
 
 {
   "id": "savas-plevne-1877",
@@ -507,7 +507,7 @@ window.EKOKUMA_SAVAS = [
   "kaynak": "TDV: kanije · TDV: tiryaki-hasan-pasa · TDV: mehmed-iii",
   "gorsel": null,
   "gorsel_kaynak": "aranmadı"
-},
+, "ic_not": "16.12 TEYİT2 [okunmadi]: Kanije 1601 için bağımsız akademik sayfa bulunamadı (EBSCO/Encyclopedia.com taramaları Kanizsa'yı anmıyor)."},
 
 { id:"kahramanlik-kanije-destani", tur:"kahramanlik",
   baslik:"Kanije müdafaası nasıl bir destana dönüştü?",
@@ -516,7 +516,7 @@ window.EKOKUMA_SAVAS = [
   not:"Gazavatnâme ve roman anlatıları, çağdaş kroniklerle karşılaştırılmadan olgu sayılmamalıdır; TDV bu anlatıların destansı bir üslupla ve türlü rivayetlerle aktarıldığını belirtir.",
   kesinlik:"kesin",
   olay:["1601-09-10|Kanije","1690-04-13|Kanije"],
-  kaynak:"TDV: kanije · TDV: tiryaki-hasan-pasa" },
+  kaynak:"TDV: kanije · TDV: tiryaki-hasan-pasa" , "ic_not": "16.12 TEYİT2 [okunmadi]: Gazavatnâme edebiyatı için bağımsız akademik sayfa bulunamadı."},
 
 { id:"tartisma-hacova-firarileri-celali", tur:"tartisma",
   baslik:"Haçova'dan kaçanlar Celâlî mi oldu? — bir yoklamanın bedeli",
@@ -526,6 +526,6 @@ window.EKOKUMA_SAVAS = [
   not:"Zaferden sonra Cigalazâde'nin, Eğri'ye gelmeyip savaşa az kuvvet gönderen Kırım Hanı Gazi Giray'ı azlettirmesi de rakiplerince aleyhine kullanıldı.",
   kesinlik:"tartismali",
   olay:["1596-10-26|Haçova","1596-10-26|Haçova bozgunu","1599-01-01|Karayazıcı"],
-  kaynak:"TDV: hacova-meydan-savasi · TDV: cigalazade-sinan-pasa · TDV: celali-isyanlari" }
+  kaynak:"TDV: hacova-meydan-savasi · TDV: cigalazade-sinan-pasa · TDV: celali-isyanlari" , "ic_not": "16.12 TEYİT2 [tek]: Teyitli: 1596 Mezőkeresztes zaferi; yoklamada bulunmayan sipahiler firari sayılıp aranmış/idam edilmiş, toprakları alınmış, kaçanlar Celâlî güçlerine katılmış. FARK: kaynak emri Kuyucu Murad Paşa'ya yazar; kart Cigalazade Sinan Paşa'ya; 30.000 sayısı kaynakta yok. [k1: EBSCO Research Starters, Great Jelali Revolts (ebsco.com/research-starters/history/great-jelali-revolts/)]"}
 
 ];

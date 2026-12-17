@@ -57,7 +57,7 @@ window.EKOKUMA_P76E = [
     +"Şeykan'dan sonra Sudan'da devlet otoritesi fiilen çözüldü. Mehdî 26 Ocak 1885'te Hartum'a girdi ve büyük camide kılınan cuma namazında bizzat imamlık etti. Bu, bir isyanın bittiği değil, bir devletin kurulduğu andır.",
   kesinlik:"kesin",
   olay:["1883-11-05|Şeykan bozgunu"],
-  "ic_not": "Kısmî teyit (yıl-bölge): Hicks (İngiliz komutan) Mısır askerleriyle 8 Eylül 1883'te Duem'den yürüdü, çölde susuzluk ve Mehdî'nin kuvvetleriyle El-Ubeyyid'in yaklaşık 30 mil güneyinde yok edildi (CMH XII). [yalnız yıl teyitli; gün teyitsiz]: 5 Kasım 1883 günü CMH'de yok (TDV günü kalır; ikinci kaynak bulunamadı). 10.000 asker rakamı, Ocak 1883'te Ubeyyid'in düşüşü, Rauf Paşa teklifi bağımsız teyitsiz. Kartın 'kumandan emekli İngiliz subayı' Hicks için uyumlu. [k2: The Cambridge Modern History, vol. XII (The Latest Age), Cambridge UP 1910 (archive.org cambridgemodernh12actouoft), ch. XV Mısır (s.440): 'Hicks ... allowed to start from Duem on September 8, 1883, to attempt the reconquest of Kordofan ... about 30 miles south of El Obeid ... Hicks and his staff died fighting'; kronoloji 1883: 'Egyptian army under Hicks destroyed near El Obeid']",
+  "ic_not": "Kısmî teyit (yıl-bölge): Hicks (İngiliz komutan) Mısır askerleriyle 8 Eylül 1883'te Duem'den yürüdü, çölde susuzluk ve Mehdî'nin kuvvetleriyle El-Ubeyyid'in yaklaşık 30 mil güneyinde yok edildi (CMH XII). [yalnız yıl teyitli; gün teyitsiz]: 5 Kasım 1883 günü CMH'de yok (TDV günü kalır; ikinci kaynak bulunamadı). 10.000 asker rakamı, Ocak 1883'te Ubeyyid'in düşüşü, Rauf Paşa teklifi bağımsız teyitsiz. Kartın 'kumandan emekli İngiliz subayı' Hicks için uyumlu. [k2: The Cambridge Modern History, vol. XII (The Latest Age), Cambridge UP 1910 (archive.org cambridgemodernh12actouoft), ch. XV Mısır (s.440): 'Hicks ... allowed to start from Duem on September 8, 1883, to attempt the reconquest of Kordofan ... about 30 miles south of El Obeid ... Hicks and his staff died fighting'; kronoloji 1883: 'Egyptian army under Hicks destroyed near El Obeid'] ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV sudan ve osman-dikne + Wingate, F. R., Mahdiism and the Egyptian Sudan, London: Macmillan, 1891 (archive.org mahdiismandegyp00winggoog), Hicks ordusunun 5 Kasım 1883 ilerleyişi; Hertslet, Edward, The Map of Africa by Treaty, London (archive.org mapofafricabytre01hert), Hartum'un 26 Ocak 1885'te Mehdî'ye geçişi.",
   kaynak:"TDV: sudan (gövde okundu — Muhammed Ahmed el-Mehdî'nin ortaya çıkışı, Rauf Paşa'nın teklifi, Ubeyyid'in alınışı, Hartum'a giriş 26 Ocak 1885) · TDV: osman-dikne (Mısır birliklerinin bu dönemdeki durumu için)" },
 
 // ── Doğu Sudan: Mehdî oraya nasıl ulaştı ────────────────────────────────────
@@ -73,7 +73,8 @@ window.EKOKUMA_P76E = [
     +"Osman Dikne, kendisinden sonra gelen bütün rejimlere direnip 1926'da Vâdîhalfâ'da öldü.",
   kesinlik:"kesin",
   olay:["1884-07-18|Zeyla","1883-11-05|Şeykan bozgunu"],
-  kaynak:"TDV: osman-dikne (gövde okundu — doğum rivayetleri, Bece kabilelerine emîr tayini, 1883-1884 çarpışma takvimi, ölümü) · TDV: sudan (Hartum'a giriş 26 Ocak 1885)" },
+  kaynak:"TDV: osman-dikne (gövde okundu — doğum rivayetleri, Bece kabilelerine emîr tayini, 1883-1884 çarpışma takvimi, ölümü) · TDV: sudan (Hartum'a giriş 26 Ocak 1885)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV osman-dikne + Wingate, F. R., Mahdiism and the Egyptian Sudan, London: Macmillan, 1891 (archive.org mahdiismandegyp00winggoog), Sinkat saldırısı 5 Ağustos 1883 ve Hicks ordusunun 5 Kasım 1883 ilerleyişi; kapsam yalnız bu iki gün." },
 
 // ── Habeş Eyaleti ───────────────────────────────────────────────────────────
 { id:"teknik-habes-eyaleti", baslik:"Habeş eyaleti Habeşistan mıydı?", tur:"teknik-bilimsel",
@@ -89,7 +90,8 @@ window.EKOKUMA_P76E = [
     +"XIX. yüzyılda eyalet Cidde idaresiyle birleştirildi. 1865'te limanlar Mısır hidivi İsmâil Paşa'ya devredildi; 1880'lerden itibaren kıyı, İtalyan ve öteki Avrupa güçlerinin eline geçti. Zeyla' ve Berberâ'nın 1884'te İngiltere'ye geçişi, üç yüz otuz yıllık bir kıyı idaresinin son halkasıdır.",
   kesinlik:"kesin",
   olay:["1884-07-18|Zeyla","1884-01-01|Zeyla"],
-  kaynak:"TDV: habes-eyaleti (gövde okundu — 5 Temmuz 1555 kuruluşu, Özdemir Paşa, merkezler, bağlı liman ve sancakların listesi, 1573 İbrim, Cidde ile birleştirilmesi, 1865'te Mısır'a devir). NOT: `habesistan` slugu yalnız \"bk. ETİYOPYA\" yönlendirmesi döndürdüğü için asıl madde bu slugda arandı ve bulundu." },
+  kaynak:"TDV: habes-eyaleti (gövde okundu — 5 Temmuz 1555 kuruluşu, Özdemir Paşa, merkezler, bağlı liman ve sancakların listesi, 1573 İbrim, Cidde ile birleştirilmesi, 1865'te Mısır'a devir). NOT: `habesistan` slugu yalnız \"bk. ETİYOPYA\" yönlendirmesi döndürdüğü için asıl madde bu slugda arandı ve bulundu.",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV habes-eyaleti + Hertslet, Edward, The Map of Africa by Treaty, London (archive.org mapofafricabytre01hert), Mısır birliklerinin Tecure, Zeyla ve Berbera dahil kıyıdan çekilmesi kararı (Mayıs 1884); yalnız 1884 yılı." },
 
 // ── Osmanlı demiryolları ────────────────────────────────────────────────────
 { id:"teknik-osmanli-demiryollari", baslik:"Osmanlı demiryolları ve kilometre garantisi", tur:"teknik-bilimsel",
@@ -147,7 +149,8 @@ window.EKOKUMA_P76E = [
     +"Cemiyet 1918 Mondros Mütarekesi'nden sonra resmen feshedildi, mensupları 1926'da tasfiye edildi. Kuruluşundan tasfiyesine otuz yedi yıl geçti; bu sürenin ilk on dokuz yılı gizlilikte, sonraki on yılı iktidarda geçti.",
   kesinlik:"kesin",
   olay:["1889-06-02|İttihâd-ı Osmânî"],
-  kaynak:"TDV: ittihat-ve-terakki-cemiyeti (gövde okundu — 2 Haziran 1889 kuruluşu, dört kurucu ve Mekteb-i Tıbbiyye-i Şâhâne, 1895'te ad değişikliği ve Ahmed Rızâ, hücre ve yemin usulü, Resneli Niyazi ve Enver Bey, önde gelen isimler, 1918 feshi ve 1926 tasfiyesi)" },
+  kaynak:"TDV: ittihat-ve-terakki-cemiyeti (gövde okundu — 2 Haziran 1889 kuruluşu, dört kurucu ve Mekteb-i Tıbbiyye-i Şâhâne, 1895'te ad değişikliği ve Ahmed Rızâ, hücre ve yemin usulü, Resneli Niyazi ve Enver Bey, önde gelen isimler, 1918 feshi ve 1926 tasfiyesi)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV ittihat-ve-terakki-cemiyeti + M. Şükrü Hanioğlu, Genesis of the Young Turk Revolution of 1908, Osmanlı Araştırmaları III (1982): Ottoman Union Committee 21 Mayıs 1305 Rumî [1889], kurucular İbrahim Temo ve İshak Sükûtî, sonra Abdullah Cevdet, Mehmed Reşid ve Hikmet Emin; Rumî 21 Mayıs 1305 Jülyen takvimle 12 gün fark ekleyince 2 Haziran 1889 Gregoryen düşer (çevirme UMIT hesabıdır)." },
 
 // ── Şammar / Hâil Râşidîleri ────────────────────────────────────────────────
 { id:"kimdir-sammar-hail-residileri", tur:"kimdir",
@@ -183,7 +186,8 @@ window.EKOKUMA_P76E = [
     +"Bu olayların kaydı vakayinâmelerde, resmî fermanlarda ve onarım defterlerinde tutulmuştur. Bir yapının hangi yıl hangi mimarla yeniden yapıldığı çoğu zaman depremin şiddetini, yazılı tasvirlerden daha kesin anlatır.",
   kesinlik:"kesin",
   olay:["1894-07-10|1894 İstanbul depremi","1509-09-14|Küçük Kıyamet","1766-05-01|İstanbul depremi"],
-  kaynak:"TDV: zelzele (gövde okundu — 1509 \"küçük kıyamet\", 1719, 1766 ve 10 Temmuz 1894 depremlerinin büyük Marmara depremleri arasında sayılması; depremin ahlâkî yorumu, şarap ve eğlence yasakları, kıyamet alâmeti telakkisi; kaynak türleri) · TDV: istanbul (1509 için) · TDV: fatih-camii-ve-kulliyesi (1766'da kubbenin çökmesi, 1767-1771 yeniden inşası, mimarları). BULUNAMADI: 1894 depreminin can kaybı — çekilen rakamların hangi depremi tarihlediği ayırt edilemediği için karta YAZILMADI." },
+  kaynak:"TDV: zelzele (gövde okundu — 1509 \"küçük kıyamet\", 1719, 1766 ve 10 Temmuz 1894 depremlerinin büyük Marmara depremleri arasında sayılması; depremin ahlâkî yorumu, şarap ve eğlence yasakları, kıyamet alâmeti telakkisi; kaynak türleri) · TDV: istanbul (1509 için) · TDV: fatih-camii-ve-kulliyesi (1766'da kubbenin çökmesi, 1767-1771 yeniden inşası, mimarları). BULUNAMADI: 1894 depreminin can kaybı — çekilen rakamların hangi depremi tarihlediği ayırt edilemediği için karta YAZILMADI.",
+  ic_not:"HAKEM KARARI (UMIT 16.12.2026, Opus hakem, CLAUDE.md Hakemli karar): KALIR - seçilen değer: 1509-09-14 (TDV) — ic_notta 10 Eylül 1509 beyanı. Teyit edenler: TDV (kart): 14 Eylül 1509. Karşı/okunmayan: Ambraseys-Finkel 1990 Terra Nova; Ambraseys-Jackson 2000 GJI 141/3; Ambraseys 2001 BSSA 91/6: 10 Eylül 1509 | Gürcan, Medeniyet Belleten s.200 ve Cantürk-Köksal-Yalçın 2024 (DergiPark 4364243, 3600838): 10 Eylül 1509, ikisi de Ambraseys e dayanır / Ambraseys 2001 BSSA tam metni ve Ambraseys-Finkel 1990 okunmadı (yalnız atıf); TDV deprem maddesi 403. Gerekçe: 10 Eylül tarihini veren bütün okunabilen akademik kaynaklar tek bir araştırma hattına (Ambraseys ve ortakları) dayanır, bağımsız ikinci teyit yok; Hakemli karar gereği TDV günü kalır. Not: hicrî 25-26 Cemâziyelevvel 915 tabloda 9-10 Eylül 1509 (Jülyen) eder; tarihçi tarafından bağımsız bir Osmanlı kronik okuması bulunursa 10 Eylül e geçilmeli." },
 
 // ── Dârülaceze ve hayır kurumları ───────────────────────────────────────────
 { id:"teknik-darulaceze-ve-hayir-kurumlari", baslik:"Dârülaceze (1896) ve hayır kurumları", tur:"teknik-bilimsel",
@@ -237,7 +241,8 @@ window.EKOKUMA_P76E = [
     +"KAYNAKLAR AYRILIYOR: Savaşın başlangıç günü için kaynaklarda hem 17 hem 18 Nisan 1897 geçer; ilkin sınırdaki çarpışmaların, ikincisinin ise resmî ilânın tarihi olduğu anlaşılmaktadır.",
   kesinlik:"kesin",
   olay:["1897-04-17|Osmanlı-Yunan Savaşı"],
-  kaynak:"TDV: gazi-edhem-pasa (gövde okundu — 18 Nisan 1897 savaş ilânı, Alasonya'dan başkumandanlığa geçiş, 18 Nisan Milona, 25 Nisan Yenişehir, 12 Mayıs Tırhala, 17 Mayıs 1897 Dömeke, Termopil geçidinin 24 saatte aşılması, \"gazi\" unvanı ve murassa' İmtiyaz nişanı). NOT: `domeke-muharebesi` slugu 0 sonuç verdi; TDV'nin arama sayfası \"dömeke\"yi gazi-edhem-pasa · izzet-pasa-ahmed · tesalya maddelerinin GÖVDESİNDE buldu — olay maddesi değil kişi maddesi okundu." },
+  kaynak:"TDV: gazi-edhem-pasa (gövde okundu — 18 Nisan 1897 savaş ilânı, Alasonya'dan başkumandanlığa geçiş, 18 Nisan Milona, 25 Nisan Yenişehir, 12 Mayıs Tırhala, 17 Mayıs 1897 Dömeke, Termopil geçidinin 24 saatte aşılması, \"gazi\" unvanı ve murassa' İmtiyaz nişanı). NOT: `domeke-muharebesi` slugu 0 sonuç verdi; TDV'nin arama sayfası \"dömeke\"yi gazi-edhem-pasa · izzet-pasa-ahmed · tesalya maddelerinin GÖVDESİNDE buldu — olay maddesi değil kişi maddesi okundu.",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV gazi-edhem-pasa + Ahmet Köksal, Karadeniz İncelemeleri Dergisi 24 (2018), s. 246-247 (Edhem Paşa komutasında Türk ordusu 18 Nisan da Milona da, 25 Nisan da Larissa, 17 Mayıs ta Dömeke Meydan Muharebesi nde Yunanlıları bozguna uğrattı; 20 Mayıs 1897 de mütareke kararı). Uyarı: Köksal Tırhala yı 24 Nisan a koyar; kart 12 Mayıs der, kart metni gözden geçirilmeli." },
 
 // ── Alman yakınlaşması ──────────────────────────────────────────────────────
 { id:"sebep-sonuc-alman-osmanli-yakinlasmasi-1898", baslik:"II. Wilhelm'in ziyareti (1898) ve Alman-Osmanlı yakınlaşması", tur:"sebep-sonuc",
@@ -256,7 +261,8 @@ window.EKOKUMA_P76E = [
     +"Denge siyasetinin bilinen bir zaafı vardır: dengelediğin güç bir gün kendi ağırlığını dayatır. Sömürgesi olmadığı için seçilen ortak, on altı yıl sonra imparatorluğu kendi savaşına ortak edecekti.",
   kesinlik:"kesin",
   olay:["1898-10-18|Wilhelm"],
-  kaynak:"TDV: almanya (gövde okundu — 1790 ittifakı, 1798'de ilk elçi, Moltke 1835-1839, von der Goltz ve Krupp-Mauser alımları, 1889 ve 1898 ziyaretleri, 18 Ekim İstanbul · 25 Ekim Hayfa · 29 Ekim Kudüs takvimi, \"üç yüz milyon müslümanın dostu\" ilânı ve Zeytindağı kilisesi, Almanya'nın ve Osmanlı'nın yaklaşma sebepleri, 5 Mart 1903 Bağdat Demiryolu anlaşması ve İngiliz tepkisi)" },
+  kaynak:"TDV: almanya (gövde okundu — 1790 ittifakı, 1798'de ilk elçi, Moltke 1835-1839, von der Goltz ve Krupp-Mauser alımları, 1889 ve 1898 ziyaretleri, 18 Ekim İstanbul · 25 Ekim Hayfa · 29 Ekim Kudüs takvimi, \"üç yüz milyon müslümanın dostu\" ilânı ve Zeytindağı kilisesi, Almanya'nın ve Osmanlı'nın yaklaşma sebepleri, 5 Mart 1903 Bağdat Demiryolu anlaşması ve İngiliz tepkisi)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV almanya + Ö. Kürşad Karacagil, II. Wilhelm'in Osmanlı İmparatorluğu'nu Ziyareti ve Mihmandarı Mehmed Şakir Paşa'nın Günlüğü (1898), Türkiyat Mecmuası 24 (2014) s. 73-97 [dergipark article-file/173120]; 18 Ekim Dolmabahçe, 25 Ekim akşamı Hayfa, 29 Ekim Kudüs'e hareket." },
 
 // ── Mürzsteg ────────────────────────────────────────────────────────────────
 { id:"sebep-sonuc-murzsteg-1903", baslik:"Mürzsteg reform programı (1903) — Makedonya meselesi", tur:"sebep-sonuc",
@@ -309,7 +315,8 @@ window.EKOKUMA_P76E = [
     +"BURADA DURULUYOR: Suikastı düzenleyen kişi ve örgüt, Ermeni siyasî hareketleriyle bağlantısı ve olayın arkasındaki saikler konusunda bu kartta hüküm verilmemiştir — başvurulan ansiklopedi maddesinin gövdesi bu konuları kapsamıyordu ve dayanaksız bir isnat yazmaktansa boşluk bırakılmıştır.",
   kesinlik:"tartismali",
   olay:["1905-07-21|Yıldız Suikastı"],
-  kaynak:"TDV: tevfik-fikret (gövde okundu — şiirin adı \"Bir Lahza-i Teahhur\", 1906'da yayımlanışı ve elden ele dolaşması, adın anlamı, 1902 tarihli \"Sis\" ve istibdada bakışı, 1912'de \"Doksan Beşe Doğru\" ile \"Hân-ı Yağmâ\", ve maddenin şiire yönelttiği ağır eleştiri). BULUNAMADI: `abdulhamid-ii` maddesinin çekilen gövdesi 1905 suikastını, failini ve arka planını KAPSAMIYOR — bu sebeple fail ve saik konusunda hüküm verilmedi." },
+  kaynak:"TDV: tevfik-fikret (gövde okundu — şiirin adı \"Bir Lahza-i Teahhur\", 1906'da yayımlanışı ve elden ele dolaşması, adın anlamı, 1902 tarihli \"Sis\" ve istibdada bakışı, 1912'de \"Doksan Beşe Doğru\" ile \"Hân-ı Yağmâ\", ve maddenin şiire yönelttiği ağır eleştiri). BULUNAMADI: `abdulhamid-ii` maddesinin çekilen gövdesi 1905 suikastını, failini ve arka planını KAPSAMIYOR — bu sebeple fail ve saik konusunda hüküm verilmedi.",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV tevfik-fikret + Birecikli - Maden, Yıldız Suikasti: Ermeni Komitacıların Sultan Abdülhamid'e Karşı Düzenlemiş Oldukları Bombalı Saldırı, Atatürk Araştırma Merkezi Dergisi, atamdergi.gov.tr/tam-metin-pdf/136/tur (21 Temmuz 1905 Cuma)." },
 
 // ── II. Meşrutiyet'in ilanı ─────────────────────────────────────────────────
 { id:"sebep-sonuc-ikinci-mesrutiyet-1908", baslik:"II. Meşrutiyet'in ilânı (1908) — telgrafla gelen anayasa", tur:"sebep-sonuc",
@@ -414,6 +421,7 @@ window.EKOKUMA_P76E = [
     +"Bir sınırın çizilmesi bir harita işlemidir; o sınırın iki yanındaki insanların yer değiştirmesi ise onlarca yıl sürer.",
   kesinlik:"kesin",
   olay:["1909-04-19|Türk-Bulgar Protokolü","1885-09-18|Doğu Rumeli"],
-  kaynak:"TDV: bulgaristan (gövde okundu — Ayastefanos'un Büyük Bulgaristan'ı ve Berlin'in küçültmesi, prensliğe giren şehirlerin listesi, Doğu Rumeli vilâyetini oluşturan altı sancak, 1885'te birleşme, 5 Ekim 1908 bağımsızlık ilânı, 1909 İstanbul protokolünün Rumeli demiryolu ve tazminat meselelerini kapsaması, 500.000-600.000 rakamı, Filibe sancağında 1875'te 300.000 → 1878'de 15.000, 1893-1902 arası 72.524 göçmen, 1913'te 115.883 iskân talebi) · TDV: rumeli-demiryolu (1909'da 42 milyon franklık tazminat) · TDV: makedonya (Ayastefanos-Berlin farkı ve Makedonya'nın Osmanlı'da kalması)" }
+  kaynak:"TDV: bulgaristan (gövde okundu — Ayastefanos'un Büyük Bulgaristan'ı ve Berlin'in küçültmesi, prensliğe giren şehirlerin listesi, Doğu Rumeli vilâyetini oluşturan altı sancak, 1885'te birleşme, 5 Ekim 1908 bağımsızlık ilânı, 1909 İstanbul protokolünün Rumeli demiryolu ve tazminat meselelerini kapsaması, 500.000-600.000 rakamı, Filibe sancağında 1875'te 300.000 → 1878'de 15.000, 1893-1902 arası 72.524 göçmen, 1913'te 115.883 iskân talebi) · TDV: rumeli-demiryolu (1909'da 42 milyon franklık tazminat) · TDV: makedonya (Ayastefanos-Berlin farkı ve Makedonya'nın Osmanlı'da kalması)",
+  ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV bulgaristan + Şahin Doğan, Rus Kaynakları Işığında Bulgaristan'ın Bağımsızlık İlanı, Balkan Araştırma Enstitüsü Dergisi 9/2 (2020) s. 305-329: 5 Ekim 1908 Tırnova'da bağımsızlık töreni, 19 Nisan 1909'da Bulgar temsilci Lyapçev'in İstanbul'da Türk-Bulgar protokolünü imzalaması ve Osmanlı'nın bağımsızlığı tanıması." }
 
 ];

@@ -195,12 +195,14 @@ window.KRONOLOJI_COK_INCE_GD_ASYA = [
   gun:"1170 (yıl; eylül)", yer:"Gaegyeong", kisiler:"Jeong Jung-bu",
   d:"1170'te Jeong Jung-bu önderliğindeki subaylar sarayda sivil memurları katletti, Kral Uijong'u tahttan indirdi. Sonraki yüzyılın büyük kısmında gerçek iktidar askerî liderlerde kaldı; en uzun süre hüküm süren Choe ailesidir (1196-1258).",
   kaynak:"Ki-baik Lee, A New History of Korea (Harvard UP, 1984) · John B. Duncan, The Origins of the Chosŏn Dynasty (University of Washington Press, 2000). Sayfa verilmedi.",
+  "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Ki-baik Lee, A New History of Korea (Harvard UP, 1984) + Goryeosa sega 19, Uijong 24. yıl (庚寅 = 1170) 8. ay: Yi Ko ve Yi Ui-bang sahte emirle birlik topladı, elliden fazla sivil memur öldürüldü; 9. ay Uijong Geoje'ye sürüldü, Chong Chung-bu'lar kardeşi Ikyang Gong Ho'yu (Myeongjong) tahta çıkardı (metin zh.wikisource/ctext transkripsiyonundan okundu).",
   taraflar:["goryeo"], etiket:["konu-siyasi"] },
 
 { kimlik:"m-007299", onem:4, dunya:2, bolge_onem:4, puan_s:"v2", t:"1259-01-01", k:"siyasi",tur:"siyasi", b:"Goryeo Moğollarla barış yaptı — Gaegyeong'a dönüş ve vasallık yolu açıldı",
   gun:"1259 (yıl)", yer:"Ganghwa", yer_id:"Ganghwa",
   d:"Moğol istilalarının otuz yılı aşan baskısı karşısında Goryeo sarayı 1259'da Moğollarla barışı kabul etti; Choe ailesinin hükümeti devrildi ve 1270'te başkent Ganghwa'dan Gaegyeong'a döndü. Goryeo bundan sonra Yuan'ın tâbi krallığı ve damat devleti oldu.",
   kaynak:"Ki-baik Lee, A New History of Korea (Harvard UP, 1984) · John B. Duncan, The Origins of the Chosŏn Dynasty (University of Washington Press, 2000). Sayfa verilmedi.",
+  "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Ki-baik Lee, A New History of Korea (Harvard UP, 1984) + Goryeosa sega 24, Gojong 46. yıl (己未 = 1259): 4. ay veliaht Chon Moğollara gönderildi, 6. ay Moğol komutanlar orduyu durdurdu ve Ganghwa (Gangdo) surlarının yıkılmasını istedi (metin zh.wikisource/ctext transkripsiyonundan okundu).",
   taraflar:["goryeo","mogol-imparatorlugu"], etiket:["konu-siyasi","konu-diplomasi"] },
 
 { kimlik:"m-008883", onem:5, dunya:2, bolge_onem:3, puan_s:"v2", odak_yer:["Pekin"], t:"1388-01-01", k:"askeri",tur:"askeri", b:"Yi Seong-gye Wihwa Adası'ndan geri döndü — Goryeo'yu devirmenin eşiği",
@@ -222,6 +224,7 @@ window.KRONOLOJI_COK_INCE_GD_ASYA = [
   d:"Yuan ve Goryeo gemileri 1274 sonbaharında Tsushima ve Iki'yi alıp Hakata Körfezi'ne çıktı; Kamakura savaşçılarıyla yapılan çatışmadan sonra fırtına filonun büyük kısmını batırdı ve sefer başarısız kaldı. 1281'deki ikinci sefer de yenilince savunma giderleri ödenemeyen vassalları (gokenin) tatmin edememesi Kamakura'nın zayıflamasına yol açtı.",
   kaynak:"Thomas D. Conlan, In Little Need of Divine Intervention: Takezaki Suenaga's Scrolls of the Mongol Invasions of Japan (Cornell East Asia Series, 2001). Sayfa verilmedi.",
   taraflar:["kamakura","yuan-hanedani"], etiket:["konu-askeri","konu-siyasi"],
+  "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Thomas D. Conlan, In Little Need of Divine Intervention (Cornell East Asia Series, 2001) + Goryeosa sega 27-28, Wonjong 15. yıl (1274): Ocak'ta gemi inşası, Kim Bang-gyeong başkomutan, Ekim'de ordu Iki adasına çıktı, o gece fırtınada gemiler battı, Kasım'da Hapo'ya dönüş (metin zh.wikisource/ctext transkripsiyonundan okundu).",
   ic_not_t:"Yıl kaynaklı; gün ay takvimidir, çevrim uydurulmadı." },
 
 // ── TAY SƠN ────────────────────────────────────────────────────────

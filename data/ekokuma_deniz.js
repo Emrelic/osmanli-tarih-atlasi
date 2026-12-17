@@ -69,7 +69,7 @@ window.EKOKUMA_DENIZ = [
   kesinlik:"kesin",
   olay:["1805-10-21|Trafalgar"],
   kaynak:"TDV İslâm Ansiklopedisi, \"Fransa\" (1805 Trafalgar yenilgisi, İngiltere'yi işgal planının akamete uğraması, Kıta Avrupası'na yöneliş) · Fondation Napoléon, \"The destruction of l'Orient during the Battle of the Nile (Aboukir)\" (Nil ve Trafalgar dönemin iki büyük Fransız-İngiliz deniz muharebesi) · Royal Museums Greenwich koleksiyon kaydı \"The Battle of Trafalgar, 21 October 1805: Death of Nelson\".",
-  ic_not:"21 Ekim 1805 günü yalnız RMG kayıt BAŞLIĞINDAN okundu (sayfa gövdesi boş geldi); Villeneuve adı ve kuvvet sayıları açılan kaynaklarda yok — yazılmadı." },
+  ic_not:"21 Ekim 1805 günü yalnız RMG kayıt BAŞLIĞINDAN okundu (sayfa gövdesi boş geldi); Villeneuve adı ve kuvvet sayıları açılan kaynaklarda yok — yazılmadı. ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV İslâm Ansiklopedisi 'FRANSA' + A. T. Mahan, The Life of Nelson, c.II (Gutenberg 16915): Trafalgar bölümü 'Events and incidents of October 20' ve 'Conditions at daybreak of the 21st' başlıklarıyla 21 Ekim sabahını anlatır; Nelson savaşta ölür." },
 
 { id:"deniz-ebukir-merak", tur:"magazin",
   t:"1798-08-01",
@@ -79,6 +79,6 @@ window.EKOKUMA_DENIZ = [
   kesinlik:"kesin",
   olay:["1798-08-01|Ebukır","1798-08-01|Nil Savaşı","1799-07-25|Ebukır"],
   kaynak:"Fondation Napoléon, \"The destruction of l'Orient during the Battle of the Nile (Aboukir)\" (patlamanın İskenderiye'den duyulması, 15 dakikalık ateşkes, mürettebat, John Nichol'un tanıklığı, 'Nil Baronu' ve armadaki timsah) · TDV İslâm Ansiklopedisi, \"Ebûkīr\" (25 Temmuz 1799 kara muharebesi, 8 Mart 1801 İngiliz çıkarması).",
-  ic_not:"Nichol alıntısı çevrilerek özetlendi, kelimesi kelimesine aktarılmadı. 'Küçük balıkçı kasabası' TDV ebukir'in 'kasaba fazla mâmur değildi' ve göldeki balıkçılık bilgisine dayanıyor. 1798-08-01 ve 1799-07-25 Ebukır bağları çekirdekte data/olaylar_ebukir_0919.js maddelerine düşer." }
+  ic_not:"Nichol alıntısı çevrilerek özetlendi, kelimesi kelimesine aktarılmadı. 'Küçük balıkçı kasabası' TDV ebukir'in 'kasaba fazla mâmur değildi' ve göldeki balıkçılık bilgisine dayanıyor. 1798-08-01 ve 1799-07-25 Ebukır bağları çekirdekte data/olaylar_ebukir_0919.js maddelerine düşer. ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): Fondation Napoléon + TDV İslâm Ansiklopedisi 'EBÛKĪR' + A. T. Mahan, The Life of Nelson, c.I (Gutenberg 16914): kovalamaca 'the 1st of August in the Battle of the Nile' ile sonuçlandı." }
 
 ];

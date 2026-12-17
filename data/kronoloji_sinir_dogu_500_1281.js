@@ -347,7 +347,8 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   ],
   "d": "Yarlung vadisinin hükümdarı Songtsen Gampo'nun tahta çıkışıyla Yarlung krallığı yerini Tibet İmparatorluğu'na bıraktı (gün yok, yıl hassasiyeti).",
   "kaynak": "Britannica, «Srong-brtsan-sgam-po»: «was a Tibetan king (crowned 629) …» — atıf; açılmadı | TDV «Tibet»: «VII. yüzyılda Srong Btsan Sgam Po adında yetenekli bir kral … başşehir Lhasa kuruldu» — https://islamansiklopedisi.org.tr/tibet (okundu; yıl vermez)",
-  "sinir_id": []
+  "sinir_id": [],
+  "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi «Tibet» + Britannica + Shakabpa, Tibet: A Political History (Yale UP 1967) PDF s. 26: Songtsen Gampo 629-49 hüküm sürdü, 13 yaşında tahta çıktı."
  },
  { "kimlik":"m-001988",
   "t": "0621-05-28",
@@ -1902,7 +1903,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "gun": "yıl hassasiyeti (gün yok)",
   "kesinlik": "yil",
   "sinir_id": [],
-  "ic_not": "Nihon Shoki Kinmei 12 (551); Samguk sagi bu geri alışı yazmaz. Aynı kaynak 13. yıl (552): «百濟棄漢城與平壤。新羅因此入居漢城。» [Nihon Shoki'nin 'Hanseong' = Seul çevresi Han havzası; kaynak yer adını yalnız böyle verir]. Gün yok: yıl. | BEYANLI YAKLAŞIKLIK (ABİ MERKEZ: Hanseong/Han havzası): bu yerin kendi adı kaynakta ayrı geçmez; Han Nehri havzası olayı (Hanseong) bölge sahibini belirler."
+  "ic_not": "Nihon Shoki Kinmei 12 (551); Samguk sagi bu geri alışı yazmaz. Aynı kaynak 13. yıl (552): «百濟棄漢城與平壤。新羅因此入居漢城。» [Nihon Shoki'nin 'Hanseong' = Seul çevresi Han havzası; kaynak yer adını yalnız böyle verir]. Gün yok: yıl. | BEYANLI YAKLAŞIKLIK (ABİ MERKEZ: Hanseong/Han havzası): bu yerin kendi adı kaynakta ayrı geçmez; Han Nehri havzası olayı (Hanseong) bölge sahibini belirler. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Nihon Shoki 欽明紀 (Seong-wang'ın Hanseong ve Pyongyang seferi) + Hanguk Minjok Munhwa Daebaekgwa Sajeon «Najae Dongmaeng» md. (encykorea E0011456): 551'de Baekje-Silla-Gaya üçlü ittifakıyla Goguryeo'ya saldırı; sonuç olarak Baekje Han Nehri aşağı havzasındaki 6 gun'u geri aldı."
  },
  { "kimlik":"m-001744",
   "t": "0553-01-01",
@@ -1928,7 +1929,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "gun": "yıl hassasiyeti (gün yok)",
   "kesinlik": "yil",
   "sinir_id": [],
-  "ic_not": "Samguk sagi 553 (Jinheung 14 = Seong 31) 7. ay (ay-güneş); Nihon Shoki aynı olayı 552'ye koyar (çelişki: 553 SS esas alındı). Gün yok: yıl. | BEYANLI YAKLAŞIKLIK (ABİ MERKEZ: Hanseong/Han havzası): bu yerin kendi adı kaynakta ayrı geçmez; Han Nehri havzası olayı (Hanseong) bölge sahibini belirler."
+  "ic_not": "Samguk sagi 553 (Jinheung 14 = Seong 31) 7. ay (ay-güneş); Nihon Shoki aynı olayı 552'ye koyar (çelişki: 553 SS esas alındı). Gün yok: yıl. | BEYANLI YAKLAŞIKLIK (ABİ MERKEZ: Hanseong/Han havzası): bu yerin kendi adı kaynakta ayrı geçmez; Han Nehri havzası olayı (Hanseong) bölge sahibini belirler. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Samguk sagi juan 4 + Hanguk Minjok Munhwa Daebaekgwa Sajeon «Hansanju» md. (encykorea E0061691): Silla 553'te (Jinheung 14) 7. ayda Baekje'den Han Nehri havzasını aldı ve Sinju'yu kurdu."
  },
  { "kimlik":"m-003309",
   "t": "0901-01-01",
@@ -1982,7 +1983,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not_ham_gun":"0918-07-25 (gün hassasiyeti)", "gun": "0918-07-25",
   "kesinlik": "gun",
   "sinir_id": [],
-  "ic_not": "Goryeosa j.1: 6. ay 乙卯 gecesi (918-07-24) Gung Ye kaçtı, 丙辰 (918-07-25) Wang Geon tahta çıktı. | BOŞLUK BEYANI: arandı, bulunamadı: Gongju'nun 918-07-25 ile 936-09 arasındaki sahibi (Goryeosa j.1-2 ve Samguk sagi j.50'de 'Gongju' yalnız 904 teslimi ve Goryeosa j.56 'Taejo 23 (940) yeniden adlandırdı' kayıtlarında geçer; Hubaekje/Goryeo hâkimiyeti dönemi okunmadı).",
+  "ic_not": "Goryeosa j.1: 6. ay 乙卯 gecesi (918-07-24) Gung Ye kaçtı, 丙辰 (918-07-25) Wang Geon tahta çıktı. | BOŞLUK BEYANI: arandı, bulunamadı: Gongju'nun 918-07-25 ile 936-09 arasındaki sahibi (Goryeosa j.1-2 ve Samguk sagi j.50'de 'Gongju' yalnız 904 teslimi ve Goryeosa j.56 'Taejo 23 (940) yeniden adlandırdı' kayıtlarında geçer; Hubaekje/Goryeo hâkimiyeti dönemi okunmadı). ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Goryeosa juan 1 + Hanguk Minjok Munhwa Daebaekgwa Sajeon «Gungye» md. (encykorea E0006789): 918 Haziran'da (6월) darbe, Gungye tahttan indirilip öldürüldü.",
   "ic_not_takvim": "Jülyen: 丙辰 = 918-07-25 (乙卯 = 918-07-24); Jülyen; sexagenary gün işareti + ortalama yeniay hesabı (±1 gün), KOJA_RAPOR2.md ile aynı sonuç"
  },
  { "kimlik":"m-003616",
@@ -2009,7 +2010,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not_ham_gun":"0936-01-08 (gün hassasiyeti)", "gun": "0936-01-08",
   "kesinlik": "gun",
   "sinir_id": [],
-  "ic_not": "Goryeosa j.2 Taejo 18 (935) 12. ay 壬申: Taejo Silla Kralı'nın teslimini kabul etti ve Silla ülkesi Gyeongju oldu.",
+  "ic_not": "Goryeosa j.2 Taejo 18 (935) 12. ay 壬申: Taejo Silla Kralı'nın teslimini kabul etti ve Silla ülkesi Gyeongju oldu. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Goryeosa juan 2 + Hanguk Minjok Munhwa Daebaekgwa Sajeon «Gyeongsun-wang» md. (encykorea E0002611): 935'te Gyeongsun-wang Silla'yı Goryeo'ya devretmeye karar verip Kim Bonghyu ile teslim belgesini gönderdi; Wang Geon Silla'yı Gyeongju yaptı.",
   "ic_not_takvim": "Jülyen: 935 (Taejo 18) 12. ay 壬申 = 936-01-08; Jülyen; sexagenary gün işareti + ortalama yeniay hesabı (±1 gün), KOJA_RAPOR2.md ile aynı sonuç"
  },
  { "kimlik":"m-002252",
@@ -2036,7 +2037,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "gun": "ay hassasiyeti (gün yok)",
   "kesinlik": "ay",
   "sinir_id": [],
-  "ic_not": "KORE-JAPONYA 29 Ekim 2026: gün 0660-08-01 (ay başı) → 0660-08-29: Samguk sagi 武烈王 7/7/18 Uija'nın teslimi [O] (Silla 元嘉曆, ±1 gün); Jiu Tangshu 顯慶5/8/庚辰 = 660-09-21 Tang sarayına haber günüdür [O] (çelişki beyanı). Samguk sagi Taejong 7 (660) 7. ay 13-18 (ay-güneş; 7. ay başı ≈ 660-08-11): Uija 13'ünde Ungjin'e kaçtı, 18'inde teslim oldu; Jiu Tangshu 4 haberi 八月庚辰 (= 660-09-21) tarihler. Künye t = 0660-08-01 (ay).",
+  "ic_not": "KORE-JAPONYA 29 Ekim 2026: gün 0660-08-01 (ay başı) → 0660-08-29: Samguk sagi 武烈王 7/7/18 Uija'nın teslimi [O] (Silla 元嘉曆, ±1 gün); Jiu Tangshu 顯慶5/8/庚辰 = 660-09-21 Tang sarayına haber günüdür [O] (çelişki beyanı). Samguk sagi Taejong 7 (660) 7. ay 13-18 (ay-güneş; 7. ay başı ≈ 660-08-11): Uija 13'ünde Ungjin'e kaçtı, 18'inde teslim oldu; Jiu Tangshu 4 haberi 八月庚辰 (= 660-09-21) tarihler. Künye t = 0660-08-01 (ay). ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Samguk sagi juan 5 + Hanguk Minjok Munhwa Daebaekgwa Sajeon «Ungjin Dodokbu» md. (encykorea E0040554): 660'ta 7. ayda Uija-wang teslim olunca Tang eski Baekje topraklarında 5 dodokbu kurdu.",
   "ic_not_takvim": "Ay hassasiyeti: 660 Ağustos (7/18 ≈ 660-08-28 ±1; gün seçilmedi)"
  },
  { "kimlik":"m-002309",
@@ -2064,7 +2065,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not_ham_gun":"0676-02-24 (gün hassasiyeti)", "gun": "0676-02-24",
   "kesinlik": "gun",
   "sinir_id": [],
-  "ic_not": "Jiu Tangshu 5 Gaozong, Yifeng 1 (676) 2. ay 甲戌; Zizhi tongjian 202 aynı gün (iki kaynak). 676'da artık ay 3. aydan sonra (閏三月己巳朔, Jiu Tangshu 5): 1-2. ay numaralaması etkilenmez. | BOŞLUK BEYANI: arandı, bulunamadı: Songak'ın 676-02-24 (Tang'ın Andong'dan çekilişi) ile 694 (Silla'nın Songak kalesini inşası) arası sahibi (Samguk sagi j.5-8 ve Goryeosa j.56'da bu aralık için Songak'a atıf yok).",
+  "ic_not": "Jiu Tangshu 5 Gaozong, Yifeng 1 (676) 2. ay 甲戌; Zizhi tongjian 202 aynı gün (iki kaynak). 676'da artık ay 3. aydan sonra (閏三月己巳朔, Jiu Tangshu 5): 1-2. ay numaralaması etkilenmez. | BOŞLUK BEYANI: arandı, bulunamadı: Songak'ın 676-02-24 (Tang'ın Andong'dan çekilişi) ile 694 (Silla'nın Songak kalesini inşası) arası sahibi (Samguk sagi j.5-8 ve Goryeosa j.56'da bu aralık için Songak'a atıf yok). ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Jiu Tangshu juan 5 ve Zizhi tongjian juan 202 + Hanguk Minjok Munhwa Daebaekgwa Sajeon «Ungjin Dodokbu» md. (encykorea E0040554): Tang 676 Şubat'ta Ungjin Dodokbu'yu Liaodong'daki Geonan Kalesi'ne taşıdı, bu fiilen Baekje topraklarından çekilişti.",
   "ic_not_takvim": "Jülyen: 儀鳳元年 2. ay 甲戌 = 676-02-24 (2. ay başı ≈ 676-02-19, ortalama yeniay ±1); Jülyen; sexagenary gün işareti + ortalama yeniay hesabı (±1 gün), KOJA_RAPOR2.md ile aynı sonuç"
  },
  { "kimlik":"m-003337",
@@ -2091,7 +2092,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "gun": "yıl hassasiyeti (gün yok)",
   "kesinlik": "yil",
   "sinir_id": [],
-  "ic_not": "BEYANLI YAKLAŞIKLIK: Samguk sagi j.50 olayı 天祐元年 (904) yılına koyar; Gung Ye'nin ülke adı Majin 904 (künyede Taebong). Hubaekje'nin sonraki Gongju hâkimiyeti dilim olarak yazılmadı (bkz. Gongju BOŞLUK dilimi)."
+  "ic_not": "BEYANLI YAKLAŞIKLIK: Samguk sagi j.50 olayı 天祐元年 (904) yılına koyar; Gung Ye'nin ülke adı Majin 904 (künyede Taebong). Hubaekje'nin sonraki Gongju hâkimiyeti dilim olarak yazılmadı (bkz. Gongju BOŞLUK dilimi). ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Samguk sagi juan 50 + Hanguk Minjok Munhwa Daebaekgwa Sajeon «Gungye» md. (encykorea E0006789): 904'te Gungye ülke adını Majin, yıl adını Mutae yaptı."
  },
  { "kimlik":"m-003300",
   "t": "0900-01-01",
@@ -2166,7 +2167,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not_ham_gun":"0668-10-22 (gün hassasiyeti)", "gun": "0668-10-22",
   "kesinlik": "gun",
   "sinir_id": [],
-  "ic_not": "Jiu Tangshu 5 Zongzhang 1 9. ay 癸巳 ve Zizhi tongjian 201 aynı gün; Samguk sagi Silla kayıtlarında 9/21 (KOJA_RAPOR2).",
+  "ic_not": "Jiu Tangshu 5 Zongzhang 1 9. ay 癸巳 ve Zizhi tongjian 201 aynı gün; Samguk sagi Silla kayıtlarında 9/21 (KOJA_RAPOR2). ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Jiu Tangshu 5 + Samguk sagi 6 Munmu 8 (9. ay 21. gün Silla kaydı; Xin Tangshu 220 Pyongyang kuşatması ve Bojang esiri).",
   "ic_not_takvim": "Jülyen: 總章元年 9. ay 癸巳 = 668-10-22; Jülyen; sexagenary gün işareti + ortalama yeniay hesabı (±1 gün), KOJA_RAPOR2.md ile aynı sonuç"
  },
  { "kimlik":"m-002375",
@@ -2218,7 +2219,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "gun": "yıl hassasiyeti (gün yok)",
   "kesinlik": "yil",
   "sinir_id": [],
-  "ic_not": "Samguk sagi Beopheung 19 (532). Samguk yusa farklı tarih verir (562 civarı; «兩存之»). Gün yok: yıl."
+  "ic_not": "Samguk sagi Beopheung 19 (532). Samguk yusa farklı tarih verir (562 civarı; «兩存之»). Gün yok: yıl. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Samguk sagi 4 Beopheung 19 + Samguk yusa (Garakguk-gi, Liang Zhongdatong 4 = 532, 壬子)."
  },
  { "kimlik":"m-001782",
   "t": "0562-01-01",
@@ -2244,7 +2245,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "gun": "yıl hassasiyeti (gün yok)",
   "kesinlik": "yil",
   "sinir_id": [],
-  "ic_not": "ÇELİŞKİ: Samguk sagi Jinheung 23 (562) 9. ay (ay-güneş); Nihon Shoki Kinmei 23 (562) 1. ay. Samguk yusa: «保定二年壬午九月。新羅第二十四君真興王。興兵薄伐。» (562). Yıl 562'de üç kaynak uyuşur; gün/ay çelişkisi nedeniyle yıl hassasiyeti."
+  "ic_not": "ÇELİŞKİ: Samguk sagi Jinheung 23 (562) 9. ay (ay-güneş); Nihon Shoki Kinmei 23 (562) 1. ay. Samguk yusa: «保定二年壬午九月。新羅第二十四君真興王。興兵薄伐。» (562). Yıl 562'de üç kaynak uyuşur; gün/ay çelişkisi nedeniyle yıl hassasiyeti. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Samguk sagi 4 + Nihon Shoki 19 + Samguk yusa kitap 2 (保定二年壬午 = 562)."
  },
  { "kimlik":"m-001783",
   "t": "0562-01-01",
@@ -2371,7 +2372,8 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "gun": "Wonjong 14. yıl 4. ay 庚戌",
   "kesinlik": "gun",
   "sinir_id": [],
-  "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 庚戌 -> Jülyen 1273-05-16 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1273-05-23"
+  "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 庚戌 -> Jülyen 1273-05-16 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1273-05-23",
+  "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Goryeosa 27 Wonjong 14 + Yuanshi 208 (至元十年四月 Tamna kalesi alındı, Kim Tong-jeong yakalandı)."
  },
  { "kimlik":"m-007540",
   "t": "1273-07-21",
@@ -2397,7 +2399,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "gun": "Wonjong 14. yıl artık 6. ay (丙辰–己未)",
   "kesinlik": "ay",
   "sinir_id": [],
-  "ic_not": "Gün kesin değil (günsüz cümle, 丙辰–己未 aralığı).",
+  "ic_not": "Gün kesin değil (günsüz cümle, 丙辰–己未 aralığı). ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Goryeosa 27 + Yuanshi 208 (至元十年六月 Tamna yönetimi kuruldu, 達魯花赤 komutanlığı).",
   "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 丙辰 -> Jülyen 1273-07-21 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1273-07-28"
  },
  { "kimlik":"m-007496",
@@ -2424,7 +2426,8 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "gun": "Wonjong 11. yıl 8. ay 丙戌",
   "kesinlik": "gun",
   "sinir_id": [],
-  "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 丙戌 -> Jülyen 1270-09-05 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1270-09-12"
+  "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 丙戌 -> Jülyen 1270-09-05 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1270-09-12",
+  "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Goryeosa 26 Wonjong 11 + Yuanshi 208 (至元七年 Samseongbyeolcho isyanı)."
  },
  { "kimlik":"m-007514",
   "t": "1271-06-23",
@@ -2450,7 +2453,8 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "gun": "Wonjong 12. yıl 5. ay 丁丑",
   "kesinlik": "gun",
   "sinir_id": [],
-  "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 丁丑 -> Jülyen 1271-06-23 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1271-06-30"
+  "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 丁丑 -> Jülyen 1271-06-23 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1271-06-30",
+  "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Goryeosa 27 Wonjong 12 + Yuanshi 208 (至元八年五月 Jindo alındı)."
  },
  { "kimlik":"m-001632",
   "t": "0519-01-01",
@@ -3213,7 +3217,8 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "d": "Endican Moğol İmparatorluğu (bölünmemiş) egemenliğine geçti: Cengiz Han Mâverâünnehir'i aldı; Fergana emîrleri Moğollara tâbi oldu. ‖ Hokand Moğol İmparatorluğu (bölünmemiş) egemenliğine geçti: Cengiz Han Mâverâünnehir'i aldı; Fergana emîrleri Moğollara tâbi oldu.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Fergana» md., https://islamansiklopedisi.org.tr/fergana: «Ahsîkes ve Kâsân emîrlerinin Moğollar’a tâbi olmaları eyaletin Moğollar’ın eline düşmesine yol açtı ve onlar adına XIII. yüzyılda uzun süre Mahmud ve onun oğlu Mesud Yalvaç tarafından yönetildi.» · TDV İslâm Ansiklopedisi, «Taşkent» md., https://islamansiklopedisi.org.tr/taskent: «1220’de Cengiz Han tarafından istilâ edildi» | BEYAN: Fergana için fetih yılı TDV Fergana'da yok; 1220 TDV Taşkent'in Cengiz yılı (gün/yıl komşudan: Taşkent). | BEYANLI YAKLAŞIKLIK (bölge, şehir tanıklığı DEĞİL): Andican Fergana vadisinin petek temsilcisidir; TDV Endican: «Tarihi IX. yüzyıla kadar giden bölgenin ismini İbn Havkal Endigân … şeklinde yazmıştır.» Yerleşimin 0500 öncesi var olduğu kanıtlanamadı; ABİ MERKEZ: Kâsân/Ahsîkes (Fergana başkenti, TDV Fergana). Kâsân koordinat tanığı yok (yeni yerleşim yazılmadı). ‖ TDV İslâm Ansiklopedisi, «Fergana» md., https://islamansiklopedisi.org.tr/fergana: «Ahsîkes ve Kâsân emîrlerinin Moğollar’a tâbi olmaları eyaletin Moğollar’ın eline düşmesine yol açtı ve onlar adına XIII. yüzyılda uzun süre Mahmud ve onun oğlu Mesud Yalvaç tarafından yönetildi.» · TDV İslâm Ansiklopedisi, «Taşkent» md., https://islamansiklopedisi.org.tr/taskent: «1220’de Cengiz Han tarafından istilâ edildi» | BEYAN: Fergana için fetih yılı TDV Fergana'da yok; 1220 TDV Taşkent'in Cengiz yılı (gün/yıl komşudan: Taşkent). | BEYANLI YAKLAŞIKLIK (bölge, şehir tanıklığı DEĞİL): Hokand Fergana vadisinin petek temsilcisidir; TDV Hokand: «Şehrin ne zaman kurulduğu hakkında bir bilgi bulunmamakla beraber buranın adının X. yüzyıl Arap coğrafyacılarının eserlerinde geçmesi tarihinin daha da eskiye indiğini gösterir.» Yerleşimin 0500 öncesi var olduğu kanıtlanamadı; ABİ MERKEZ: Kâsân/Ahsîkes (Fergana başkenti, TDV Fergana). Kâsân koordinat tanığı yok (yeni yerleşim yazılmadı).",
   "sinir_id": [],
-  "kesinlik": "yil"
+  "kesinlik": "yil",
+  "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV Fergana ve Taşkent + Özkan, Akademik Tarih ve Düşünce Dergisi 12/3 (2025) s. 285-305: 1220 ilkbaharından itibaren Cengiz Han Mâverâünnehir in hâkimi."
  },
  { "kimlik":"m-003356",
   "onem": 2,
@@ -3968,7 +3973,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "TDV İslâm Ansiklopedisi, «Cengiz Han» md., https://islamansiklopedisi.org.tr/cengiz-han (22.10.2026'da okundu): «Timuçin 1206 yılında, Nayman Tayang Han, Ong Han ve Kutuku-Beki başta olmak üzere bütün bozkır hükümdarlarını hâkimiyeti altında toplamıştı.» | TDV İslâm Ansiklopedisi, «Karakorum» md., https://islamansiklopedisi.org.tr/karakorum (22.10.2026'da okundu): «Karakorum adını taşıyan ikinci şehir ise Cengiz Han tarafından 1220’de Orhon nehrinin sağ kıyısında ilk şehrin güneyinde kurulmuştur.» · «Moğol İmparatorluğu’nun başşehri olan Karakorum devrin kaynaklarında zaman zaman Ordubalık resmî adıyla zikredilmiştir» | f=1206-01-01 yıl; t=1260-01-01 mogol künye t (Kubilay).",
   "ic_not_ham_gun":"1206-01-01 (kaynak ifadesine göre yıl düzeyi)", "gun": "1206 (yalnız yıl biliniyor)",
   "kesinlik": "yil",
-  "ic_not": "kuyruk2a birleşik önek dilimi devri.",
+  "ic_not": "kuyruk2a birleşik önek dilimi devri. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV Cengiz Han + Özkan, Akademik Tarih ve Düşünce Dergisi 12/3 (2025) s. 285-305: 1206 kurultayı ve Cengiz unvanı.",
   "sinir_id": []
  },
  { "kimlik":"m-002890",
@@ -4180,7 +4185,8 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "TDV İslâm Ansiklopedisi, Nuri Yüce, \"Bulgar\" md., 1992, https://islamansiklopedisi.org.tr/bulgar («Nitekim Batu Han’ın emriyle Moğollar uzun bir hazırlıktan sonra 1236’da Bulgarlar’a saldırdılar ve bütün şehirlerini yakıp yıktılar, halkı da kılıçtan geçirdiler.»)",
   "gun": "yıl",
   "kesinlik": "yil",
-  "sinir_id": []
+  "sinir_id": [],
+  "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV Bulgar + Özkan, Akademik Tarih ve Düşünce Dergisi 12/3 (2025) s. 285-305: 1236 da Moğollar İdil-Bulgar topraklarında, aynı yıl fetih."
  },
  { "kimlik":"m-007271",
   "t": "1258-01-01",
@@ -5066,7 +5072,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Yuan shi, juan 1 「取甘、肅等州」 (1226) ‖ BİTİŞ: Moğol künye t=1260-01-01 · Song Lian vd., Yuan shi, juan 4 «Shizu ji 1» (zh.wikisource.org/wiki/元史/卷004): 「中統元年春三月戊辰朔，車駕至開平。…辛卯，帝即皇帝位」 ; «丙戌，建元中統，詔曰…可自庚申年五月十九日，建元為中統元年» · devir günü künye f=1260-01-01 (YIL DÜZEYİ; gerçek ilan 1260 3. ay 辛卯, ad 'Da Yuan' 1271: Yuan shi 7 «可建國號曰大元») · ic_not: Batı Xia künye t=1227-01-01; Zhangye 1226'da önce düştü.",
   "ic_not_ham_gun":"1226-01-01 (Jülyen; kaynak ifadesine göre yıl düzeyi)", "gun": "1226 (yalnız yıl biliniyor; Jülyen takvimi)",
   "kesinlik": "yil",
-  "ic_not": "Çin ay-güneş takvimi → Jülyen çevirisi ±1 gün (cin2/_cal.py). Kuyrukcin yama dilimi devri.",
+  "ic_not": "Çin ay-güneş takvimi → Jülyen çevirisi ±1 gün (cin2/_cal.py). Kuyrukcin yama dilimi devri. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Yuan shi 1 + Karaduman, GTTAD 8/17 (2026) s. 569-594 dn. 47: 1226-1227 Batı Xia seferiyle Xining ve Gansu Koridoru Moğol idaresine girdi.",
   "sinir_id": []
  },
  { "kimlik":"m-007034",
@@ -6020,7 +6026,8 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "d": "Kuça Tibet İmparatorluğu (Tubo / Yarlung) egemenliğine geçti: Tibet Bahuan'ı aldı, Dört Garnizon kaldırıldı; Kuça Tibet hâkimiyetine girdi (Jiu Tang 5, ay hassasiyeti). ‖ Kâşgar Tibet İmparatorluğu (Tubo / Yarlung) egemenliğine geçti: Tibet Dört Garnizon'u aldı, Kâşgar Tibet hâkimiyetine girdi (Jiu Tang 5/198, ay hassasiyeti). ‖ Hotan yerleşiminin sahibi Tang Hanedanı iken Tibet İmparatorluğu oldu. Gerekçe ve kaynak aşağıdadır.",
   "kaynak": "Jiu Tang shu juan 5 «Gaozong ji xia» (Wikisource 舊唐書/卷5) (咸亨元年): «夏四月，吐蕃寇陷白州等一十八州，又與於闐合眾襲龜茲撥換城，陷之。罷安西四鎮。» · Jiu Tang shu (Liu Xu vd., 945) juan 198 «Xirong» (Wikisource 舊唐書/卷198): «其後吐蕃大入，焉耆已西四鎮城堡，並為賊所陷。» | BEYAN: Kuça şehrinin kendisi için ayrı fetih günü yok; Dört Garnizon kaldırıldı (670-04). Xin Tang 221 shang Tibet fethini 儀鳳 (676-679) verir ve Jiu Tang 5 675-676'da Kuça kralı Bai Suji'nin Tang'a elçi gönderdiğini yazar — çelişki; Jiu Tang 5 esas alındı. Çin ay-güneş takvimi → Jülyen: 咸亨元年夏四月 ayı başı → 0670-04-25; astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, gün-sayacı gz() ile), ±1-2 gün; Jülyen kalır (1582 öncesi). ‖ Jiu Tang shu (Liu Xu vd., 945) juan 198 «Xirong» (Wikisource 舊唐書/卷198): «其後吐蕃大入，焉耆已西四鎮城堡，並為賊所陷。» · Jiu Tang shu juan 5 «Gaozong ji xia» (Wikisource 舊唐書/卷5) (咸亨元年): «罷安西四鎮。» | BEYAN: Kâşgar için ayrı gün yok; Dört Garnizon'un düşüşü (670-04). Jiu Tang 5 咸亨四年十二月丙午 «疏勒二國王入朝請降» (673) ve Xin Tang 221 shang «儀鳳時，吐蕃破其國» (676-679) ile çelişkili; Jiu Tang 5 (670) esas alındı. Çin ay-güneş takvimi → Jülyen: 咸亨元年夏四月 ayı başı → 0670-04-25; astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, gün-sayacı gz() ile), ±1-2 gün; Jülyen kalır (1582 öncesi). ‖ 舊唐書 juan 5 (zh.wikisource.org/wiki/舊唐書/卷5): «吐蕃寇陷白州等一十八州，又與於闐合眾襲龜茲撥換城，陷之。罷安西四鎮。» | 舊唐書 juan 198 (zh.wikisource.org/wiki/舊唐書/卷198): «其後吐蕃大入，焉耆已西四鎮城堡，並為賊所陷。» | BEYANLI YAKLAŞIKLIK: Hotan’ın Tibet idaresine giriş günü ayrı yok; Dört Garnizon’un kaldırılışı (670-04) ve Tibet-Hotan ittifakı. t=692-11-14: Jiu Tang 198 “長壽元年…克復龜茲、於闐等四鎮” (Kuça zinciriyle aynı gün). Ay-güneş → Jülyen: Kuça zinciri (bozkir3 _cal.py) ±1-2 gün.",
   "sinir_id": [],
-  "kesinlik": "ay"
+  "kesinlik": "ay",
+  "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Jiu Tangshu 5 + Salman, Belleten 54/211 (1990): 670 de Tibet baskını, Dört Garnizon terk."
  },
  { "kimlik":"m-002373",
   "t": "0692-11-14",
@@ -6045,7 +6052,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "舊唐書 juan 198 (zh.wikisource.org/wiki/舊唐書/卷198): «則天臨朝，長壽元年，武威軍總管王孝傑、阿史那忠節大破吐蕃，克復龜茲、於闐等四鎮，自此復於龜茲置安西都護府» | 舊唐書 juan 196下 (zh.wikisource.org/wiki/舊唐書/卷196下): «自是安西阻絕，莫知存否。» | f: Jiu Tang 6 «冬十月» 長壽元年 (692-11-14; bozkir3 hesabı); t=791-01-01 yıl (貞元七年): Anxi ile bağ koptu, Kuça’nın Tibet’e fiilî düşüş yılı okunmadı (BEYAN). ‖ 舊唐書 juan 198 (zh.wikisource.org/wiki/舊唐書/卷198): «則天臨朝，長壽元年，武威軍總管王孝傑、阿史那忠節大破吐蕃，克復龜茲、於闐等四鎮» | 舊唐書 juan 6 (zh.wikisource.org/wiki/舊唐書/卷6): «冬十月，武威軍總管王孝傑大破吐蕃，復龜茲、于闐、疏勒、碎葉鎮。» | 舊唐書 juan 196下 (zh.wikisource.org/wiki/舊唐書/卷196下): «自是安西阻絕，莫知存否。» | BEYAN: t=0791-01-01 yıl (貞元七年 ≈ 791; yıl numarası sayfa bağlamından, ay/gün yok): Beiting 790’da düştü, Anxi (Dört Garnizon) ile bağ 791’de koptu; Hotan’ın fiilî düşüş yılı okunmadı. TDV Hoten 744’ten itibaren Hoten’i Uygur Kağanlığı sınırlarında sayar → bu yüzden ÇELİŞKİ: aşağıdaki dilim TDV’yi (esas) izler; 744-791 arası Çin kaynağında Tang garnizonu görünür. ‖ Jiu Tang shu juan 6 «Zetian ji» (Wikisource 舊唐書/卷6) (長壽元年): «冬十月，武威軍總管王孝傑大破吐蕃，復龜茲、于闐、疏勒、碎葉鎮。» · Xin Tang shu (Ouyang Xiu vd., 1060) juan 221 shang «Xiyu» (Wikisource 新唐書/卷221上): «開元十六年，始遣大理正喬夢松攝鴻臚少卿，冊其君安定為疏勒王。天寶十二載，首領裴國良來朝，授折沖都尉» | BEYAN: bitiş 0766-01-01 karluk künyesinin f'sidir (hayalet devlet önlemi). ÇELİŞKİ: TDV Kâşgar «Karluklar 750’de şehri tekrar ele geçirdiler» der (TDV Karluklar md. devleti 766'da kurulmuş sayar); Çin metni Pei Guoliang'ın 753'te Tang unvanı aldığını yazar — üç kaynak çelişkili, çözüm RAPOR.md künye düzeltme önerisi (karluk f 0750). TDV 715 Kuteybe akını (TDV Kâşgar) kalıcı hâkimiyet sayılmadı. Çin ay-güneş takvimi → Jülyen: 長壽元年冬十月 ayı başı → 0692-11-14; astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, gün-sayacı gz() ile), ±1-2 gün; Jülyen kalır (1582 öncesi).",
   "ic_not_ham_gun":"0692-11-14 (kaynak ifadesine göre ay düzeyi)", "gun": "0692-11-14 (gün kesin değil)",
   "kesinlik": "ay",
-  "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri.",
+  "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Jiu Tangshu 6 ve 198 + Salman, Belleten 54/211 (1990) ss. 921-934: 692 de Wang Xiaojie nin zaferi ve Dört Garnizon un yeniden tesisi.",
   "sinir_id": []
  },
  { "kimlik":"m-002629",
@@ -7391,7 +7398,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Yuan shi, juan 8 「阿里海牙入江陵」 (1275-05-03).",
   "ic_not_ham_gun":"1275-05-03 (Jülyen; kaynak ifadesine göre gün düzeyi)", "gun": "1275-05-03 (Jülyen takvimi)",
   "kesinlik": "gun",
-  "ic_not": "Çin ay-güneş takvimi → Jülyen çevirisi ±1 gün (cin2/_cal.py). Kuyrukcin yama dilimi devri.",
+  "ic_not": "Çin ay-güneş takvimi → Jülyen çevirisi ±1 gün (cin2/_cal.py). Kuyrukcin yama dilimi devri. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Yuan shi, juan 8 «阿里海牙入江陵» (1275-05-03) + Tuotuo vd., Song shi, juan 47, 德祐元年四月戊申 «以江陵降» (Song tarafı kaydı; metin zh.wikisource transkripsiyonundan okundu; 戊申 günü Jülyen hesabıyla 1275-05-04, yani 1 gün fark; Song shi ile Yuan shi kısmen aynı kaynak geleneğidir).",
   "sinir_id": []
  },
  { "kimlik":"m-006887",
@@ -7417,7 +7424,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Tuotuo vd., Jin shi, juan 18 «Aizong ji xia» (zh.wikisource.org/wiki/金史/卷18): 「己酉，承麟即皇帝位。…帝自縊于幽蘭軒。…末帝為亂兵所害，金亡。」 (天興三年 1. ay 己酉 = 1234-02-09 Jülyen; Jin künye t ile aynı) ‖ BİTİŞ: Moğol künye t=1260-01-01 · Song Lian vd., Yuan shi, juan 4 «Shizu ji 1» (zh.wikisource.org/wiki/元史/卷004): 「中統元年春三月戊辰朔，車駕至開平。…辛卯，帝即皇帝位」 ; «丙戌，建元中統，詔曰…可自庚申年五月十九日，建元為中統元年» · devir günü künye f=1260-01-01 (YIL DÜZEYİ; gerçek ilan 1260 3. ay 辛卯, ad 'Da Yuan' 1271: Yuan shi 7 «可建國號曰大元»)",
   "ic_not_ham_gun":"1234-02-09 (Jülyen; kaynak ifadesine göre gün düzeyi)", "gun": "1234-02-09 (Jülyen takvimi)",
   "kesinlik": "gun",
-  "ic_not": "Çin ay-güneş takvimi → Jülyen çevirisi ±1 gün (cin2/_cal.py). Kuyrukcin yama dilimi devri.",
+  "ic_not": "Çin ay-güneş takvimi → Jülyen çevirisi ±1 gün (cin2/_cal.py). Kuyrukcin yama dilimi devri. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi; Boyle'a göre ay aralığı 2 Şubat-3 Mart 1234 ile uyumlu): Tuotuo vd., Jin shi, juan 18 «Aizong ji xia» (zh.wikisource.org/wiki/金史/卷18) + Rashid al-Din, Cami'ü't-tevarih, Boyle çevirisi (Successors of Genghis Khan, 1971) s. 40: Altan-Khan (Aizong) Ts'ai-chou'da yakıldı, Kitay ülkelerinin fethi morin yil = at yılı, Cemaziyelevvel 631 [2 Şubat-3 Mart 1234].",
   "sinir_id": []
  },
  { "kimlik":"m-005402",
@@ -7651,7 +7658,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Yuan shi 9 「克潭州」 (1276-01-18) · Yuan shi 9 (至元十四年): 「潭州行省遣使上言：「廣南西路慶遠、欝林…皆降」」 (Tanzhou'da Yuan eyalet idaresi).",
   "ic_not_ham_gun":"1276-01-18 (Jülyen; kaynak ifadesine göre gün düzeyi)", "gun": "1276-01-18 (Jülyen takvimi)",
   "kesinlik": "gun",
-  "ic_not": "Çin ay-güneş takvimi → Jülyen çevirisi ±1 gün (cin2/_cal.py). Kuyrukcin yama dilimi devri.",
+  "ic_not": "Çin ay-güneş takvimi → Jülyen çevirisi ±1 gün (cin2/_cal.py). Kuyrukcin yama dilimi devri. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi; ay düzeyinde uyumlu): Yuan shi, juan 9 «克潭州» (1276-01-18) + Tuotuo vd., Song shi, juan 47, 德祐二年春正月丁卯朔 (丁卯 = Jülyen 1276-01-18, hesapla): Tanzhou kuşatması 1275-10'dan, Li Fu ölümü ve şehrin düşüşü 1276 Ocak (metin zh.wikisource transkripsiyonundan okundu).",
   "sinir_id": []
  },
  { "kimlik":"m-006595",
@@ -7806,7 +7813,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "TDV İslâm Ansiklopedisi, «Kıpçaklar» md., https://islamansiklopedisi.org.tr/kipcaklar (22.10.2026'da okundu): «1238’de Rusya’nın kuzeyi tamamen Cengiz’in torunu Batu Han’ın eline geçti.» · «Başbuğ Köten kumandasındaki Kıpçak kuvvetleri Don ve Donets havzasında darmadağın oldu, kaçabilenler Macaristan’a sığındılar (1239).» | BEYANLI YAKLAŞIKLIK: Astrahan adı geçmez; Kıpçak bozkırının Moğol istilâsı (1239 Köten yenilgisi) bu şehrin bulunduğu İdil aşağı havzasını da kapsar varsayıldı. Altın Orda künyesi f=1242; TDV Kıpçaklar kuruluşu 1241 verir (künye 1242): çelişki künyede.",
   "ic_not_ham_gun":"1239-01-01 (kaynak ifadesine göre yıl düzeyi)", "gun": "1239 (yalnız yıl biliniyor)",
   "kesinlik": "yil",
-  "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri.",
+  "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi «Kıpçaklar» md. + Gökbel, Balkanlarda Osmanlı Öncesi Kuman/Kıpçak Türkleri, JUHIS 3 (2020) s. 99-111: «1239'da Doneç havzasında Batu Han yönetimindeki Moğol güçleri ile Kumanlar arasındaki savaşta Kuman ordusu yenilmiş ve Kotyan (Köten) önderliğindeki 40 binin üzerinde Kuman Macaristan'a sığınmıştır».",
   "sinir_id": []
  },
  { "kimlik":"m-007029",
@@ -8093,7 +8100,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "ABİ MERKEZ: Gazne — Bâmiyân Gazne’nin kuzeybatısındadır ve kaderini Gazne ile paylaşmıştır: TDV İslâm Ansiklopedisi, «Gazne» md., https://islamansiklopedisi.org.tr/gazne (22.10.2026'da okundu): «Gazne, Cihansûz hadisesinden sonra en büyük tahribata 1221’de mâruz kalmış ve eski canlılığını kaybetmiştir.» | TDV İslâm Ansiklopedisi, «Kâbil» md., https://islamansiklopedisi.org.tr/kabil--afganistan (22.10.2026'da okundu): «Cengiz Han’ın saldırısı ile de harabeye döndü.» | BEYANLI YAKLAŞIKLIK: Bâmiyân adı geçmiyor. t=1260-01-01: mogol-imparatorlugu künye t; TDV Çağatay’a göre Algu Afganistan’ı 1260’ta aldı (sonraki dilim). ‖ TDV İslâm Ansiklopedisi, «Gazne» md., https://islamansiklopedisi.org.tr/gazne (22.10.2026'da okundu): «Moğollar Ögedey Han kumandasında Gazne önlerine geldiler. Ögedey halkı acımasızca kılıçtan geçirdi» · «Gazne, Cihansûz hadisesinden sonra en büyük tahribata 1221’de mâruz kalmış ve eski canlılığını kaybetmiştir.» | TDV İslâm Ansiklopedisi, «Hârizmşahlar» md., https://islamansiklopedisi.org.tr/harizmsahlar (22.10.2026'da okundu): «Celâleddin» | f=1221-11-26: Celâleddin’in Gazne’den ayrıldığı/İndus yenilgisi (bozkir2’deki dilim sonu). t=1260-01-01: mogol-imparatorlugu künye t; TDV Gazne “Kısa süren Moğol fırtınasından sonra… Ardından Çağataylılar” (yıl vermez). BEYAN: TDV Gazne’de Ögedey’in komutanlığı yazılır (tarihsel olarak Cengiz Han’ın Afganistan seferi 1221). ‖ TDV İslâm Ansiklopedisi, «Kâbil» md., https://islamansiklopedisi.org.tr/kabil--afganistan (22.10.2026'da okundu): «Cengiz Han’ın saldırısı ile de harabeye döndü.» | TDV İslâm Ansiklopedisi, «Gazne» md., https://islamansiklopedisi.org.tr/gazne (22.10.2026'da okundu): «Gazne, Cihansûz hadisesinden sonra en büyük tahribata 1221’de mâruz kalmış ve eski canlılığını kaybetmiştir.» | BEYANLI YAKLAŞIKLIK: ABİ MERKEZ Gazne (zincir devralındı); t=1260-01-01 mogol künye t.",
   "ic_not_ham_gun":"1221-11-26 (kaynak ifadesine göre yıl düzeyi)", "gun": "1221-11-26 (gün kesin değil)",
   "kesinlik": "yil",
-  "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri.",
+  "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi «Gazne» md. (abi merkez) + Juvaini, History of the World-Conqueror (Boyle 1958) I, s. 132: Bamiyan'ın Cengiz Han'ca zaptı ve yıkımı «618/1221-22» yılında (Mu'u-Baligh 'Kötü Şehir').",
   "sinir_id": []
  },
  { "kimlik":"m-002314",
@@ -8223,7 +8230,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "ABİ MERKEZ: Semerkant — Üsrûşene Semerkant’ın doğusundadır, Mâverâünnehir’de aynı egemenler zincirinde yer alır: TDV İslâm Ansiklopedisi, «Semerkant» md., https://islamansiklopedisi.org.tr/semerkant (22.10.2026'da okundu): «Buhara’dan sonra Semerkant üzerine yürüyen Cengiz Han kuşatmanın dördüncü günü teslim olmak zorunda kalan şehri tahrip etti (Muharrem 617 / Mart 1220).» | BEYANLI YAKLAŞIKLIK (Üsrûşene adı geçmez); f: Mart 1220 ay hassasiyeti, ayın 1’i. t=1227-01-01: Çağatay künye f.",
   "ic_not_ham_gun":"1220-03-01 (kaynak ifadesine göre ay düzeyi)", "gun": "1220-03-01 (gün kesin değil)",
   "kesinlik": "ay",
-  "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri.",
+  "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi «Semerkant» md. + Juvaini, History of the World-Conqueror (Boyle 1958) I, XVIII. bölüm dn. 22: Semerkant'ın düşüşü 617 AH, Cüzcani'ye göre 10 Muharrem 617 = 19 Mart 1220.",
   "sinir_id": []
  },
  { "kimlik":"m-003107",
@@ -8405,7 +8412,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "TDV İslâm Ansiklopedisi, «Hoten» md., https://islamansiklopedisi.org.tr/hoten (22.10.2026'da okundu): «1270 yıllarında Hoten Kubilay Han’a, Yârkend ise Çağatay Hükümdarı Kaydu Han’a bağlı idi.» | BEYANLI YAKLAŞIKLIK: “1270 yıllarında” on yıl düzeyinde; başlangıç ve bitiş günü yok (f=1270-01-01 onyıl başı). yuan-hanedani künyesi f=1260-01-01. Mevcut zincir cagatay 1281-01-01.",
   "ic_not_ham_gun":"1270-01-01 (kaynak ifadesine göre onyıl düzeyi)", "gun": "1270 (yalnız yıl biliniyor)",
   "kesinlik": "onyil",
-  "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri.",
+  "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi; yalnız Hotan kısmı): TDV İslâm Ansiklopedisi «Hoten» md. + Biran, Qaidu and the Rise of the Independent Mongol State in Central Asia (1997): Kubilay 1271'de Hotan'da nüfus sayımı, 1272'de Hotan ve Kaşgar'a sanatkâr gönderdi, 1274 başında Hotan ve Yarkend yakınında 13 menzil kurdu; Hotan Kubilay yönetimindeydi.",
   "sinir_id": []
  },
  { "kimlik":"m-003996",
@@ -8530,7 +8537,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "TDV İslâm Ansiklopedisi, «Uygurlar» md., https://islamansiklopedisi.org.tr/uygurlar (22.10.2026'da okundu): «Turfan Uygur Devleti 1209’da Cengiz Han’a bağlanıp 1368 yılına kadar Moğol idaresinde varlığını sürdürdü.» | TDV İslâm Ansiklopedisi, «Hoten» md., https://islamansiklopedisi.org.tr/hoten (22.10.2026'da okundu): «Ögedey Han zamanında (1227-1241) Türkistan, Mâverâünnehir, Otrar, Uygur ülkesi, Hoten, Kâşgar, Cend, Hârizm ve Fergana toprakları Vezir Mahmud Yalavaç ve oğlu Mesud Bey’in idaresine bırakılmıştı.» | BEYANLI YAKLAŞIKLIK: Karaşar adı geçmez; Uygur ülkesi dahilindeki Karaşar Moğol idaresine Koço ile birlikte girdi varsayıldı (Küçlüğ’ün 1211-1218 hâkimiyeti Kâşgar-Hoten ağırlıklıydı; Karaşar’a uzandığı okunmadı). ‖ TDV İslâm Ansiklopedisi, «Uygurlar» md., https://islamansiklopedisi.org.tr/uygurlar (22.10.2026'da okundu): «Turfan Uygur Devleti 1209’da Cengiz Han’a bağlanıp 1368 yılına kadar Moğol idaresinde varlığını sürdürdü.» | BEYANLI YAKLAŞIKLIK: Kuça adı geçmez (Karaşar ile aynı gerekçe).",
   "ic_not_ham_gun":"1209-01-01 (kaynak ifadesine göre yıl düzeyi)", "gun": "1209 (yalnız yıl biliniyor)",
   "kesinlik": "yil",
-  "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri.",
+  "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi «Uygurlar» md. + Juvaini, History of the World-Conqueror (Boyle 1958) I, s. 44 dn. 4: İdikut Barçuk'un Karahıtay şahnesini öldürüp Cengiz'e bağlanması «hem Çin kaynaklarına hem Reşidüddin'e göre 1209'da» olmuştur.",
   "sinir_id": []
  },
  { "kimlik":"m-006236",
@@ -8839,7 +8846,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Takvim: Yuan shi j.4, Zhongtong 1, 3. ay 辛卯 → Jülyen 1260-05-05 | Yuan shi j.4 «Shizu 1» (zh.wikisource.org/wiki/元史/卷004; açıldı, okundu): «中統元年 春三月戊辰朔，車駕至開平…辛卯，帝即皇帝位»; Yuan shi j.58 «Dili 1» (zh.wikisource.org/wiki/元史/卷058; açıldı, okundu): «河間路… 唐瀛州。宋河間府。元至元二年，置河間路總管府。»; Ming shi j.40 «Dili 1» (zh.wikisource.org/wiki/明史/卷40; açıldı, okundu): «獻府南。元獻州。洪武初，省州治樂壽縣入焉。» (Yuan’da Xian zhou, Hejian lu)",
   "kesinlik": "gun",
   "sinir_id": [],
-  "ic_not": "Atlas künyesi mogol t = yuan f = 1260-01-01 (yıl); kaynaktaki taht günü 1260-05-05 Jülyen: künye düzeltme önerisi. Leshou için Moğol→Yuan geçişi kuşak devri (aynı Kubilay yönetimi).",
+  "ic_not": "Atlas künyesi mogol t = yuan f = 1260-01-01 (yıl); kaynaktaki taht günü 1260-05-05 Jülyen: künye düzeltme önerisi. Leshou için Moğol→Yuan geçişi kuşak devri (aynı Kubilay yönetimi). ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Yuan shi, juan 4 «Shizu 1» (中統元年三月辛卯, 1260-05-05 Jülyen) + Rashid al-Din, Boyle 1971, s. 251-252: Kubilay maymun yılında (658/1259-60) Kai-p'ing'de tahta çıkarıldı; dn. 38 yıl 1260, dn. 39 'Yuan shi'ye göre 5 Mayıs'.",
   "ic_not_takvim": "Yuan shi 中統元年三月辛卯 = Jülyen 1260-05-05 (gan-zhi çevrimi)"
  },
  { "kimlik":"m-008646",

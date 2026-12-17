@@ -53,7 +53,7 @@ window.EKOKUMA_PADISAH2 = [
   kesinlik:"tartismali",
   olay:["1421-08-15|Düzmece Mustafa"],
   kaynak:"TDV: mehmed-i (Halil İnalcık) · TDV: murad-ii (Halil İnalcık) · TDV: bayezid-i (Halil İnalcık)",
-  ic_not:"Kronolojide I. Mehmed'in vefat maddesi (25 Haziran 1421) yok; kart, hikâyenin sonucu olan 1421-08-15 'Düzmece Mustafa ayaklanması' maddesine bağlandı. TDV murad-ii Mustafa'nın Gelibolu'ya çıkarılışını Ramazan 824 / Eylül 1421 diye verir — kronoloji maddesinin 15 Ağustos'u ile ayrışıyor; ayrıca ölçülmeli. Vefat maddesi eklenirse kart oraya da bağlanmalı.",
+  ic_not:"Kronolojide I. Mehmed'in vefat maddesi (25 Haziran 1421) yok; kart, hikâyenin sonucu olan 1421-08-15 'Düzmece Mustafa ayaklanması' maddesine bağlandı. TDV murad-ii Mustafa'nın Gelibolu'ya çıkarılışını Ramazan 824 / Eylül 1421 diye verir — kronoloji maddesinin 15 Ağustos'u ile ayrışıyor; ayrıca ölçülmeli. Vefat maddesi eklenirse kart oraya da bağlanmalı. || 16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── I. BAYEZİD (YILDIRIM) ───────────────────────────────────────────────────
@@ -65,7 +65,7 @@ window.EKOKUMA_PADISAH2 = [
   kesinlik:"rivayet",
   olay:["1399-06-01|Bursa Ulu Camii"],
   kaynak:"TDV: emir-sultan (Hüseyin Algül, Nihat Azamat) · TDV: bayezid-i (Halil İnalcık)",
-  ic_not:"TDV bayezid-i Ulucami'nin inşasını 1400 diye tarihler; kronoloji maddesi 1399-06-01 'Bursa Ulu Camii tamamlandı'. İki tarih ayrı ölçülmeli (kitabe 802/1399-1400 olabilir; bu oturumda Ulucami maddesi açılamadı, 'ulucami' slug'ı genel madde çıktı). Kılıç kuşatma geleneğinin başlangıcı TDV'de iki görüşlü (Hammer: Yıldırım; Atâ Bey: II. Murad) — metinde Hammer'e atfedildi.",
+  ic_not:"TDV bayezid-i Ulucami'nin inşasını 1400 diye tarihler; kronoloji maddesi 1399-06-01 'Bursa Ulu Camii tamamlandı'. İki tarih ayrı ölçülmeli (kitabe 802/1399-1400 olabilir; bu oturumda Ulucami maddesi açılamadı, 'ulucami' slug'ı genel madde çıktı). Kılıç kuşatma geleneğinin başlangıcı TDV'de iki görüşlü (Hammer: Yıldırım; Atâ Bey: II. Murad) — metinde Hammer'e atfedildi. || 16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── III. MURAD ──────────────────────────────────────────────────────────────
@@ -77,7 +77,7 @@ window.EKOKUMA_PADISAH2 = [
   kesinlik:"kesin",
   olay:["1574-12-22|III. Murad'ın cülûsu","1595-01-17|III. Murad'ın vefatı"],
   kaynak:"TDV: murad-iii (Bekir Kütükoğlu)",
-  ic_not:"TDV 'rüyalarını muntazaman ona gönderip yorumlattığı bilinmektedir' der; mektupların akademik neşri (Özgen Felek, Kitâbü'l-menâmât) bu oturumda açılamadı, kaynak alanına yazılmadı — eklenecekse künyesi doğrulanmalı. Şeyh Şücâ için ayrı TDV maddesi aranan slug'larla bulunamadı (seyh-suca, suca, suca-efendi: 302). Hicrî 1000 kaygısı TDV'de 'görünmektedir' kalıbıyla, yani yorum olarak verilmiştir.",
+  ic_not:"TDV 'rüyalarını muntazaman ona gönderip yorumlattığı bilinmektedir' der; mektupların akademik neşri (Özgen Felek, Kitâbü'l-menâmât) bu oturumda açılamadı, kaynak alanına yazılmadı — eklenecekse künyesi doğrulanmalı. Şeyh Şücâ için ayrı TDV maddesi aranan slug'larla bulunamadı (seyh-suca, suca, suca-efendi: 302). Hicrî 1000 kaygısı TDV'de 'görünmektedir' kalıbıyla, yani yorum olarak verilmiştir. || 16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── III. MEHMED (1) ─────────────────────────────────────────────────────────
@@ -89,7 +89,7 @@ window.EKOKUMA_PADISAH2 = [
   kesinlik:"tartismali",
   olay:["1596-06-20|bizzat sefere çıktı","1596-10-26|Haçova"],
   kaynak:"TDV: mehmed-iii (Feridun Emecen)",
-  ic_not:"Kronoloji maddesinin başlığı 'yeniçeri baskısıyla bizzat sefere çıktı' — TDV hükmü (kendi isteği ağır basar) bu başlıkla gerilim hâlinde; kart bu gerilimi okura açıyor, madde başlığına dokunulmadı. 'Kanûnî'den sonra sefere bizzat çıkan ilk padişah' ifadesi TDV'de açıkça yazmadığı için metinden çıkarıldı (KUTU-G3 incelemesi).",
+  ic_not:"Kronoloji maddesinin başlığı 'yeniçeri baskısıyla bizzat sefere çıktı' — TDV hükmü (kendi isteği ağır basar) bu başlıkla gerilim hâlinde; kart bu gerilimi okura açıyor, madde başlığına dokunulmadı. 'Kanûnî'den sonra sefere bizzat çıkan ilk padişah' ifadesi TDV'de açıkça yazmadığı için metinden çıkarıldı (KUTU-G3 incelemesi). || 16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── III. MEHMED (2) ─────────────────────────────────────────────────────────
@@ -101,7 +101,7 @@ window.EKOKUMA_PADISAH2 = [
   kesinlik:"kesin",
   olay:["1603-12-20|III. Mehmed'in vefatı"],
   kaynak:"TDV: mehmed-iii (Feridun Emecen; org bilgisi maddenin Mayers'e atfıyla)",
-  ic_not:"TDV vefatı 16 Receb 1012 / 20 Aralık 1603 diye verir; kronoloji maddesi 1603-12-22. Metinde gün yazılmadı [KUTU-VERI-1015: Emre kararıyla (15 Ekim 2026) vefat maddesi ve bu bağ 1603-12-20'ye alındı; TDV ahmed-i'nin 22 Aralık'ı padisahlar.js ic_not_olum'da beyanlı.] ('yaklaşık iki ay sonra'), çelişki ayrıca ölçülmeli. İlginç: 27 Ekim + 56 gün = 22 Aralık; kronoloji günü kehanetle örtüşüyor, TDV günüyle değil — bu karta yazılmadı. Orgun geliş yılı (1599, Thomas Dallam) TDV'de yok; yazılmadı.",
+  ic_not:"TDV vefatı 16 Receb 1012 / 20 Aralık 1603 diye verir; kronoloji maddesi 1603-12-22. Metinde gün yazılmadı [KUTU-VERI-1015: Emre kararıyla (15 Ekim 2026) vefat maddesi ve bu bağ 1603-12-20'ye alındı; TDV ahmed-i'nin 22 Aralık'ı padisahlar.js ic_not_olum'da beyanlı.] ('yaklaşık iki ay sonra'), çelişki ayrıca ölçülmeli. İlginç: 27 Ekim + 56 gün = 22 Aralık; kronoloji günü kehanetle örtüşüyor, TDV günüyle değil — bu karta yazılmadı. Orgun geliş yılı (1599, Thomas Dallam) TDV'de yok; yazılmadı. || 16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── II. OSMAN (GENÇ OSMAN) ──────────────────────────────────────────────────
@@ -113,7 +113,7 @@ window.EKOKUMA_PADISAH2 = [
   kesinlik:"kesin",
   olay:["1621-10-09|Hotin Seferi","1622-05-20|Genç Osman'ın yeniçeriler"],
   kaynak:"TDV: osman-ii (Feridun Emecen)",
-  ic_not:"Şehzade Ömer'in ölümü TDV'de yalnız ay olarak (Şubat 1622) var; gün yazılmadı. 'Dört hür kadın' niyeti Venedik raporlarına dayanır, metinde öyle damgalandı. Başlıktaki 'iki yüz yıllık teamül' ifadesi TDV'de yok; Esad Efendi'nin 'önceki padişahlar daima câriyelerle izdivaç etti' sözünün okura uyarlanmış hâli — Emre isterse 'saray teamülünü bozdu' diye kısaltılabilir (kisa alanında da aynı).",
+  ic_not:"Şehzade Ömer'in ölümü TDV'de yalnız ay olarak (Şubat 1622) var; gün yazılmadı. 'Dört hür kadın' niyeti Venedik raporlarına dayanır, metinde öyle damgalandı. Başlıktaki 'iki yüz yıllık teamül' ifadesi TDV'de yok; Esad Efendi'nin 'önceki padişahlar daima câriyelerle izdivaç etti' sözünün okura uyarlanmış hâli — Emre isterse 'saray teamülünü bozdu' diye kısaltılabilir (kisa alanında da aynı). || 16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── II. SÜLEYMAN ────────────────────────────────────────────────────────────
@@ -125,7 +125,7 @@ window.EKOKUMA_PADISAH2 = [
   kesinlik:"kesin",
   olay:["1687-11-08|II. Süleyman'ın cülûsu","1691-06-23|II. Ahmed'in tahta çıkışı"],
   kaynak:"TDV: suleyman-ii (Abdülkadir Özcan)",
-  ic_not:"Kronolojide II. Süleyman'ın vefat maddesi (22 Haziran 1691) yok; kart ardılın cülus maddesine (1691-06-23) bağlandı. 'İki rekât namaz' rivayeti mevcut kartta (tartisma-suleyman-ii-ahmed-ii-kafes) olduğu için tekrar edilmedi. 'İmdâdiyye' metinde 'ek bir vergi' diye sadeleştirildi.",
+  ic_not:"Kronolojide II. Süleyman'ın vefat maddesi (22 Haziran 1691) yok; kart ardılın cülus maddesine (1691-06-23) bağlandı. 'İki rekât namaz' rivayeti mevcut kartta (tartisma-suleyman-ii-ahmed-ii-kafes) olduğu için tekrar edilmedi. 'İmdâdiyye' metinde 'ek bir vergi' diye sadeleştirildi. || 16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── II. AHMED ───────────────────────────────────────────────────────────────
@@ -137,7 +137,7 @@ window.EKOKUMA_PADISAH2 = [
   kesinlik:"kesin",
   olay:["1694-09-21|Sakız adasının kaybı","1695-02-06|II. Mustafa'nın cülusu","1695-02-22|Sakız'ın geri alınışı"],
   kaynak:"TDV: ahmed-ii (Mücteba İlgürel) · TDV: sakiz-adasi (Ali Fuat Örenç)",
-  ic_not:"TDV ahmed-ii Sakız işgalini '21 Eylül 1695' yazar — padişahın ölümünden (6 Şubat 1695) sonraya düştüğü için maddenin iç çelişkisi; TDV sakiz-adasi kuşatmayı 8 Eylül 1694, geri alınışı 22 Şubat 1695 verir; karta 1694 yazıldı, gün yazılmadı (kronoloji maddesi 21 Eylül 1694 düşüş günü). Defin: TDV suleyman-ii ve ahmed-ii ikisini de Kanûnî türbesine koyar; türbe içindeki konum TDV ahmed-ii'de yazmadığı için 'yanına' denmedi. Malikâne cümlesi TDV ahmed-ii'den; mevcut tartisma-malikane-avrupa-kiyaslama kartıyla örtüşmez, yalnız anılır.",
+  ic_not:"TDV ahmed-ii Sakız işgalini '21 Eylül 1695' yazar — padişahın ölümünden (6 Şubat 1695) sonraya düştüğü için maddenin iç çelişkisi; TDV sakiz-adasi kuşatmayı 8 Eylül 1694, geri alınışı 22 Şubat 1695 verir; karta 1694 yazıldı, gün yazılmadı (kronoloji maddesi 21 Eylül 1694 düşüş günü). Defin: TDV suleyman-ii ve ahmed-ii ikisini de Kanûnî türbesine koyar; türbe içindeki konum TDV ahmed-ii'de yazmadığı için 'yanına' denmedi. Malikâne cümlesi TDV ahmed-ii'den; mevcut tartisma-malikane-avrupa-kiyaslama kartıyla örtüşmez, yalnız anılır. || 16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── I. MAHMUD ───────────────────────────────────────────────────────────────
@@ -149,7 +149,7 @@ window.EKOKUMA_PADISAH2 = [
   kesinlik:"kesin",
   olay:["1730-10-02|I. Mahmud'un cülusu","1754-12-13|I. Mahmud'un ölümü"],
   kaynak:"TDV: mahmud-i--osmanli (Abdülkadir Özcan)",
-  ic_not:"'mahmud-i' slug'ı 302 (ölü); doğru madde mahmud-i--osmanli. Tamburîlik TDV'de 'muhtemelen', satranç 'nakledilir' kalıbıyla — metinde bu kayıtlar korundu. 'Yedi yaşında' hesabı: doğum 2 Ağustos 1696, Edirne Vak'ası 1703 (TDV); ay bilinmediği için 6-7 yaş arası — Emre isterse 'küçük yaşta' denebilir. Ölüm ve defin (Turhan Sultan türbesi) mevcut diri gömülme kartında anlatıldığı için tekrar edilmedi.",
+  ic_not:"'mahmud-i' slug'ı 302 (ölü); doğru madde mahmud-i--osmanli. Tamburîlik TDV'de 'muhtemelen', satranç 'nakledilir' kalıbıyla — metinde bu kayıtlar korundu. 'Yedi yaşında' hesabı: doğum 2 Ağustos 1696, Edirne Vak'ası 1703 (TDV); ay bilinmediği için 6-7 yaş arası — Emre isterse 'küçük yaşta' denebilir. Ölüm ve defin (Turhan Sultan türbesi) mevcut diri gömülme kartında anlatıldığı için tekrar edilmedi. || 16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── III. OSMAN ──────────────────────────────────────────────────────────────
@@ -161,7 +161,7 @@ window.EKOKUMA_PADISAH2 = [
   kesinlik:"rivayet",
   olay:["1754-12-13|III. Osman'ın cülûsu","1757-10-30|III. Osman'ın ölümü"],
   kaynak:"TDV: osman-iii (Fikret Sarıcaoğlu)",
-  ic_not:"TDV cümlesi birebir: 'gümüş çivili ayakkabılarla dolaştığına dair tekrarlanan rivayetlerin kaynağına rastlanmamıştır'. Rivayetin 'kadınlardan hoşlanmazdı' ve 'ayak sesini duyan çekilirdi' kısımları popüler anlatıdır; TDV'de geçmez, metinde rivayetin içeriği olarak verildi ve hemen ardından çürütüldü. TDV Şimşirlik dönemini 'elli üç yıl' diye anar (1703-1754 = 51; muhtemelen hicrî hesap) — metinde 'yarım asır' denildi. 'Dört ikbal' TDV'de 'en son sayısı dörde ulaşan ikballeri' diye geçer.",
+  ic_not:"TDV cümlesi birebir: 'gümüş çivili ayakkabılarla dolaştığına dair tekrarlanan rivayetlerin kaynağına rastlanmamıştır'. Rivayetin 'kadınlardan hoşlanmazdı' ve 'ayak sesini duyan çekilirdi' kısımları popüler anlatıdır; TDV'de geçmez, metinde rivayetin içeriği olarak verildi ve hemen ardından çürütüldü. TDV Şimşirlik dönemini 'elli üç yıl' diye anar (1703-1754 = 51; muhtemelen hicrî hesap) — metinde 'yarım asır' denildi. 'Dört ikbal' TDV'de 'en son sayısı dörde ulaşan ikballeri' diye geçer. || 16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── I. ABDÜLHAMİD ───────────────────────────────────────────────────────────
@@ -173,7 +173,7 @@ window.EKOKUMA_PADISAH2 = [
   kesinlik:"tartismali",
   olay:["1774-01-21|I. Abdülhamid'in cülûsu","1789-04-07|I. Abdülhamid Özi"],
   kaynak:"TDV: abdulhamid-i (M. Münir Aktepe) · TDV: halil-hamid-pasa (Kemal Beydilli)",
-  ic_not:"Kronolojide Halil Hamîd Paşa'nın azli (31 Mart 1785) ve katli (27 Nisan 1785) maddesi YOK — Değişmez 2 açısından sınır değişimi olmadığı için zorunlu değil, ama bu kart için en doğru bağ olurdu; madde eklenirse kart oraya da bağlanmalı. Şimdilik cülus ve vefat (ardıl Selim'in tahta çıktığı gün) maddelerine bağlandı. 'Kırk üç yıl' = 1730-1774, TDV abdulhamid-i'den hesap (5 yaşında hapis, 49 yaşında cülus). Başın teşhir yeri TDV'de 'Ortakapı' — metinde 'saray kapısında' denildi.",
+  ic_not:"Kronolojide Halil Hamîd Paşa'nın azli (31 Mart 1785) ve katli (27 Nisan 1785) maddesi YOK — Değişmez 2 açısından sınır değişimi olmadığı için zorunlu değil, ama bu kart için en doğru bağ olurdu; madde eklenirse kart oraya da bağlanmalı. Şimdilik cülus ve vefat (ardıl Selim'in tahta çıktığı gün) maddelerine bağlandı. 'Kırk üç yıl' = 1730-1774, TDV abdulhamid-i'den hesap (5 yaşında hapis, 49 yaşında cülus). Başın teşhir yeri TDV'de 'Ortakapı' — metinde 'saray kapısında' denildi. || 16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── ABDÜLMECİD ──────────────────────────────────────────────────────────────
@@ -185,7 +185,7 @@ window.EKOKUMA_PADISAH2 = [
   kesinlik:"kesin",
   olay:["1856-02-18|Islahat Fermanı","1861-06-25|Abdülmecid'in vefatı"],
   kaynak:"TDV: abdulmecid (Cevdet Küçük) · TDV: abdulaziz (Cevdet Küçük)",
-  ic_not:"Elçilerle doğrudan görüşme ve balolara katılma, tartisma-p75b-kirim-ittifak-kultur-borc kartında bir cümleyle geçiyor; bu kart padişahın şahsına odaklı, nişan/ziyaret iadesi/Canning/sadrazam sayısı orada yok. 'Yirmi yıllık saltanatında yirmi iki sadrazam değiştirdi' TDV cümlesi; değişiklik sayısı mı kişi sayısı mı olduğu TDV'de ayrılmıyor. Son cümle TDV abdulaziz'den.",
+  ic_not:"Elçilerle doğrudan görüşme ve balolara katılma, tartisma-p75b-kirim-ittifak-kultur-borc kartında bir cümleyle geçiyor; bu kart padişahın şahsına odaklı, nişan/ziyaret iadesi/Canning/sadrazam sayısı orada yok. 'Yirmi yıllık saltanatında yirmi iki sadrazam değiştirdi' TDV cümlesi; değişiklik sayısı mı kişi sayısı mı olduğu TDV'de ayrılmıyor. Son cümle TDV abdulaziz'den. || 16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── ABDÜLAZİZ ───────────────────────────────────────────────────────────────
@@ -197,7 +197,7 @@ window.EKOKUMA_PADISAH2 = [
   kesinlik:"kesin",
   olay:["1861-06-25|Sultan Abdülaziz'in cülûsu","1867-06-21|Abdülaziz'in Avrupa seyahati"],
   kaynak:"TDV: abdulaziz (Cevdet Küçük)",
-  ic_not:"İstekteki 'horoz merakı' TDV abdulaziz'de bulunamadı; yazılmadı. Güreş merakı TDV'de yalnız veliahtlık yılları için var ('güreşmek'); 'pehlivan himayesi' gibi ek anlatılar yazılmadı. Avrupa seyahatinin ayrıntısı ekokuma_p76b'de olduğu için yalnız bir cümleyle anıldı. Demiryolu km rakamları TDV'de 'toplam' ağ için verilir (Anadolu'daki pay ayrıca 329 km).",
+  ic_not:"İstekteki 'horoz merakı' TDV abdulaziz'de bulunamadı; yazılmadı. Güreş merakı TDV'de yalnız veliahtlık yılları için var ('güreşmek'); 'pehlivan himayesi' gibi ek anlatılar yazılmadı. Avrupa seyahatinin ayrıntısı ekokuma_p76b'de olduğu için yalnız bir cümleyle anıldı. Demiryolu km rakamları TDV'de 'toplam' ağ için verilir (Anadolu'daki pay ayrıca 329 km). || 16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── VI. MEHMED (VAHDEDDİN) (1) ──────────────────────────────────────────────

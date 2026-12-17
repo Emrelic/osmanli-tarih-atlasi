@@ -2136,13 +2136,13 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Gürcü ordusunu bozguna uğratıp Tiflis’e girdi (627/1229)",
   ic_not:"taraf künyesi başka oturumdan bekleniyor: 'harezmsahlar'" },
 
-{ kimlik:"m-006848", t:"1231-01-01",
+{ kimlik:"m-006848", t:"1236-01-01",
   tur:"isgal",
   b:"Moğollar Gürcistan'a girdi; Kraliçe Rusudan Tiflis'i terk etti",
-  gun:"1231 (TDV yıl verir)",
+  gun:"1236 (Kitagawa 1997, Jackson 2005, Ercan 2023, Rayfield 2012; TDV 1231 verir)",
   yer:"Tiflis", yer_id:"Tiflis",
   kisiler:"Kraliçe Rusudan, Papa IX. Gregorius",
-  d:"İlk kez 1220'de Gürcüleri bozguna uğratan Moğollar 1231'de ülkeye girdi. Papadan yardım alamayan Kraliçe Rusudan Tiflis'i bırakmak zorunda kaldı.",
+  d:"İlk kez 1220'de Gürcüleri bozguna uğratan Moğollar 1236'da ülkeye girdi. Papadan yardım alamayan Kraliçe Rusudan Tiflis'i bırakmak zorunda kaldı.",
   taraflar:["gurcistan","mogol-imparatorlugu"],
   etiket:["isgal","konu-askeri"],
   onem:4,
@@ -2395,7 +2395,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kapsam:"dis",
   kaynak:"TDV: selcuklular (SELÇUKLULAR); TDV: karamanogullari",
   alinti:"Aksaray yakınlarında Sultanhanı’nda meydana gelen savaşta mağlûp oldu (654/1256).",
-  ic_not:"Karaman kuruluşu (1256-01-01) karaman iskeletinde — tekrarlanmadı, anlatıda anıldı." },
+  ic_not:"Karaman kuruluşu (1256-01-01) karaman iskeletinde — tekrarlanmadı, anlatıda anıldı. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV Selçuklular + Ata, Elektronik Sosyal Bilimler Dergisi 15/57 (2016) s.574 (23 Ramazan 1256, Sultanhanı civarı, Baycu galip, Keykavus Antalyaya kaçtı)." },
 
 { kimlik:"m-007291", t:"1259-01-01",
   tur:"toprak-kayip",
@@ -2456,7 +2456,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kapsam:"dis",
   kaynak:"TDV: artuklular (ARTUKLULAR)",
   alinti:"Bu sırada Necmeddin Gazi de hastalığa yakalandı ve öldü, yerine oğlu Kara Arslan geçti (1260).",
-  ic_not:"Kuşatmanın başlangıcı: 'Hülâgû 1257’de ... görevlendirdi' — birlik Hülâgû'ya bağlı, ilhanli (f 1256) taraf." },
+  ic_not:"Kuşatmanın başlangıcı: 'Hülâgû 1257’de ... görevlendirdi' — birlik Hülâgû'ya bağlı, ilhanli (f 1256) taraf. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV: artuklular (ARTUKLULAR) + Gördeğir-Özbek, Tarih ve Gelecek Dergisi 4/3 (2018) s.108, 1260'ta Necmeddin Gazi'nin yerine Kara Arslan geçti ve Mardin Moğollara teslim edildi." },
 
 { kimlik:"m-007325", t:"1260-01-01",
   tur:"isgal",
@@ -2656,6 +2656,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   dunya:1,
   kapsam:"dis",
   kaynak:"TDV: karamanogullari (KARAMANOĞULLARI)",
+  "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV: karamanogullari (KARAMANOĞULLARI) + Bingöl, KMÜ Sosyal Bilimler Dergisi 1 (2025) s.9, Hatıroğlu isyanı 675/1276 ve Karamanoğulları'nın katılımı.",
   alinti:"Baskılara dayanamayan Beylerbeyi Hatiroğlu Moğollar’a karşı isyan edince Karamanoğulları da ona katıldılar (675/1276)." },
 
 { kimlik:"m-007590", t:"1277-01-01",
@@ -2672,7 +2673,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kapsam:"dis",
   kaynak:"TDV: selcuklular (SELÇUKLULAR)",
   alinti:"Elbistan ovasında meydana gelen savaşta Moğollar ağır bir yenilgiye uğradı (Zilkade 675 / Nisan 1277).",
-  ic_not:"Pervâne'nin öldürülüşü pervane künyesinin kuruluşunu tetikledi (pervane iskeleti 1277-01-01) — o madde tekrarlanmadı." },
+  ic_not:"Pervâne'nin öldürülüşü pervane künyesinin kuruluşunu tetikledi (pervane iskeleti 1277-01-01) — o madde tekrarlanmadı. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV: selcuklular (SELÇUKLULAR) + Güneş, Fırat Üniversitesi Sosyal Bilimler Dergisi 20/2 (2010) s.343-360, Baybars 1277'de Moğolları Elbistan'da yenip Kayseri'ye girdi." },
 
 { kimlik:"m-007591", odak_yer:["Ermenek"], t:"1277-01-01",
   tur:"savas",
@@ -2719,6 +2720,6 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kapsam:"dis",
   kaynak:"TDV: karamanogullari (KARAMANOĞULLARI); TDV: selcuklular",
   alinti:"Onları takip eden Mehmed Bey, iki kardeşi ve amcasının oğluyla birlikte Moğol öncü birlikleri tarafından öldürüldü (Cemâziyelâhir 676 / Kasım 1277).",
-  ic_not:"🔴 TDV İÇ ÇELİŞKİ: selcuklular 'Mehmed Bey 17 Muharrem 676’da (20 Haziran 1277)' der; karamanogullari Cemâziyelâhir 676 / Kasım 1277 ve Haziran 1277'yi İç İl'e ÇEKİLİŞ ayı olarak verir. Özel madde (karamanogullari) esas alındı, gün yazılmadı. Cimri'nin öldürülüşü (30 Mayıs 1279, selcuklular) madde açılmadı." }
+  ic_not:"🔴 TDV İÇ ÇELİŞKİ: selcuklular 'Mehmed Bey 17 Muharrem 676’da (20 Haziran 1277)' der; karamanogullari Cemâziyelâhir 676 / Kasım 1277 ve Haziran 1277'yi İç İl'e ÇEKİLİŞ ayı olarak verir. Özel madde (karamanogullari) esas alındı, gün yazılmadı. Cimri'nin öldürülüşü (30 Mayıs 1279, selcuklular) madde açılmadı. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV: karamanogullari (KARAMANOĞULLARI); TDV: selcuklular + Bingöl, KMÜ Sosyal Bilimler Dergisi 1 (2025) s.11, Mehmed Bey Moğol birliğince 676/1277'de öldürüldü, kardeşi Güneri Bey başa geçti." }
 
 ];

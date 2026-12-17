@@ -1,6 +1,7 @@
 /* ÇEVİRİ bs · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("bs","olay",{
+"OLAYLAR_ORTACAG_ORTADOGU:0815-08-11:0":{"b": ["Ibrahim b. Musa zauzeo Sanu (200/815): Jemen izašao iz ruku abasidskih namjesnika", "49e27fe7"], "d": ["Alidski pobunjenik Ibrahim b. Musa porazio je Memunove jedinice i zauzeo Sanu (200/815); dok ga Hamdeveyh b. Mahan nije porazio i proglasio nezavisnost (203/818), grad je izašao iz faktičke uprave Abasidskog hilafeta.", "dc150649"]},
 "OLAYLAR_ORTACAG_ORTADOGU:0820-06-17:0":{"b": ["Îsâ b. Yezîd el-Celûdî uklonio Hamdeveyha (205/820): Sana ponovo pod upravom abasidskih namjesnika", "167a2fb1"], "d": ["Hamdeveyh b. Mâhân, koji je proglasio nezavisnost, uklonjen je od Îsâa b. Yezîda el-Celûdîja (205/820); Sana i okolina bili su do 232 (847) pod upravom abasidskih namjesnika poslanih iz Bagdada. Ovim datumom završava praznina Sane na karti (815–820) i počinje razdoblje Abasidskog hilafeta.", "5d814d6b"]},
 "OLAYLAR_ORTACAG_ORTADOGU:0833-08-09:0":{"b": ["Memun umro blizu Bedenduna u pohodu na Bizant (18. redžeb 218); halifa postao njegov brat Mutasim.", "fa3c1a4c"], "d": ["Memun umro blizu Bedenduna u pohodu na Bizant (18. redžeb 218); halifa postao njegov brat Mutasim.", "fa3c1a4c"]},
 "OLAYLAR_ORTACAG_ORTADOGU:0836-01-01:0":{"b": ["Mutasim osnovao Samaru i tamo premjestio središte hilafeta.", "34873200"], "d": ["Mutasim osnovao Samaru i tamo premjestio središte hilafeta.", "34873200"]},
