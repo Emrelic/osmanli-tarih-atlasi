@@ -193,5 +193,15 @@ window.OLAYLAR_ALM1115B = [
   etiket:["antlasma","siyaset"],
   d:"Regensburg'daki prensler hükmüyle Avusturya dükalığa yükseltildi ve Heinrich Jasomirgott'a özel haklar tanındı; aynı düzenlemede Heinrich Bavyera'yı imparatora geri verdi, imparator da Bavyera'yı Aslan Heinrich'e lehen olarak verdi.",
   ic_not_d:"Belge günü 17.9.1156 (Deutsche Biographie 'vom 17.9.1156'); Bavyera'nın Aslan Heinrich'e verilişi aynı Regensburg düzenlemesi olarak arama özetinde okundu, ayrıca NDB sayfasında tek tek teyit edilmedi.",
-  kaynak:"Deutsche Biographie, 'Friedrich I. Barbarossa' (deutsche-biographie.de/sfz69823.html, okundu): Privilegium minus «vom 17.9.1156»; Avusturya'nın dükalığa yükseltilmesi «Fürstenspruch zu Regensburg» · hassasiyet: GÜN" }
+  kaynak:"Deutsche Biographie, 'Friedrich I. Barbarossa' (deutsche-biographie.de/sfz69823.html, okundu): Privilegium minus «vom 17.9.1156»; Avusturya'nın dükalığa yükseltilmesi «Fürstenspruch zu Regensburg» · hassasiyet: GÜN" },
+// ---------------- postit #220 · St. Gallen ----------------
+{ kimlik:"m-038136", t:"1454-01-01", kesinlik:"yil", k:"siyaset", onem:3, dunya:3, kapsam:"dis",
+  yer_id:"St. Gallen",
+  b:"St. Gallen şehri İsviçre Konfederasyonu ile koruma ittifakı kurdu",
+  gun:"1454",
+  yer:"St. Gallen",
+  etiket:["ittifak","siyaset"],
+  d:"St. Gallen şehri Zürich, Bern, Luzern, Schwyz ve Glarus ile koruma ittifakı yaptı ve Konfederasyon'un bağlaşık yerlerinden (zugewandter Ort) sayılmaya başladı. İmparatorlukla bağı hemen kopmadı.",
+  ic_not_d:"Yalnız yıl (HLS). Manastır 1451'de, şehir 1454'te bağlandı.",
+  kaynak:"Historisches Lexikon der Schweiz, 'St. Gallen (Gemeinde)' (hls-dhs-dss.ch/de/articles/001321, okundu 16.12.2026)" },
 ];

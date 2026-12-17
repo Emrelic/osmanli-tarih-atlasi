@@ -1364,6 +1364,10 @@ var _ETIKET_TARIHLI = {
   "meiji-japonya": 1, "ingiliz-malaya": 1, "irlanda-serbest-devlet": 1, "romanya-kralligi": 1
 };
 function etiketAdiTarihte(hid, fallback, t) {
+  // Postit #220 — `almanya` tek künyedir (962-1945) ve gövdenin adı motor çıktısında
+  // "Kutsal Roma / Almanya"dır. Kutsal Roma 6 Ağustos 1806'da ilga edildi: o günden
+  // sonra etikete yalnız "Almanya" yazılır.
+  if (hid === "almanya" && t >= gunIdx("1806-08-06")) return "Almanya";
   if (!_ETIKET_TARIHLI[hid]) return fallback;
   if (!_KUNYE_DNM) {
     _KUNYE_DNM = {};
@@ -2209,6 +2213,28 @@ function etiketleriYerlestir() {
     _ep = { b: _eb.getWest() - _ex, d: _eb.getEast() + _ex,
             g: _eb.getSouth() - _ey, k: _eb.getNorth() + _ey };
   } catch (eBnd) { _ep = null; }
+  // Postit #217 — devlet adı şehir adının üstüne biniyordu (Fiume). Ekrandaki
+  // şehir yazıları ENGEL sayılır: devlet adı önce boş yere (yerinde, altta, üstte)
+  // kaydırılır; hiçbiri boş değilse eski yerinde kalır (ad kaybolmaz).
+  var sehirKutulari = [];
+  try {
+    var _mk = harita.getContainer().getBoundingClientRect();
+    sehirler.forEach(function (sh) {
+      if (!sh.ekli) return;
+      var r = sh.ic.getBoundingClientRect();
+      if (!r.width || r.right < _mk.left || r.left > _mk.right ||
+          r.bottom < _mk.top || r.top > _mk.bottom) return;
+      sehirKutulari.push({ x0: r.left - _mk.left, x1: r.right - _mk.left,
+                           y0: r.top - _mk.top, y1: r.bottom - _mk.top });
+    });
+  } catch (eSk) { sehirKutulari = []; }
+  function _biner(k, liste) {
+    for (var n = 0; n < liste.length; n++) {
+      var o = liste[n];
+      if (k.x0 < o.x1 && k.x1 > o.x0 && k.y0 < o.y1 && k.y1 > o.y0) return true;
+    }
+    return false;
+  }
   for (var i = 0; i < etiketAdaylari.length; i++) {
     var e = etiketAdaylari[i];
     if (e.alan < esik) continue;
@@ -2234,13 +2260,16 @@ function etiketleriYerlestir() {
     var eyazi = e.tb ? e.ad + " · " + e.tb : e.ad;
     var g = eyazi.length * KARAKTER * punto + 8, y = punto * 1.36;
     var kutu = { x0: pt.x - g / 2, x1: pt.x + g / 2, y0: pt.y - y / 2, y1: pt.y + y / 2 };
-    var carpti = false;
-    for (var j = 0; j < yerlesen.length; j++) {
-      var o = yerlesen[j];
-      if (kutu.x0 < o.x1 && kutu.x1 > o.x0 && kutu.y0 < o.y1 && kutu.y1 > o.y0) { carpti = true; break; }
+    var kaydir = [0, y, -y, 2 * y, -2 * y], secilen = null, dyS = 0, yedek = null, dyY = 0;
+    for (var j = 0; j < kaydir.length; j++) {
+      var kk = { x0: kutu.x0, x1: kutu.x1, y0: kutu.y0 + kaydir[j], y1: kutu.y1 + kaydir[j] };
+      if (_biner(kk, yerlesen)) continue;
+      if (!_biner(kk, sehirKutulari)) { secilen = kk; dyS = kaydir[j]; break; }
+      if (!yedek && kaydir[j] === 0) { yedek = kk; dyY = 0; }
     }
-    if (carpti) continue;
-    yerlesen.push(kutu);
+    if (!secilen) { secilen = yedek; dyS = dyY; }
+    if (!secilen) continue;
+    yerlesen.push(secilen);
     var el = document.createElement("div");
     el.className = "devlet-etiket";
     el.style.fontSize = punto.toFixed(1) + "px";
@@ -2253,7 +2282,7 @@ function etiketleriYerlestir() {
     el.dataset.devletId = e.id;
     el.title = e.ad + " — haritaya yay";
     el.addEventListener("click", devletEtiketiTiklandi);
-    devletEtiketleri.push(new maplibregl.Marker({ element: el, anchor: "center" })
+    devletEtiketleri.push(new maplibregl.Marker({ element: el, anchor: "center", offset: [0, dyS] })
       .setLngLat(e.c).addTo(harita));
   }
 
