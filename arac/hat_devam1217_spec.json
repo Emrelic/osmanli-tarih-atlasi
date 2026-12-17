@@ -1,64 +1,203 @@
 [
- {"kok": "h17-tr-gurcistan", "cift": "GEO-TUR", "ref": [42.8, 41.2],
-  "sinif_not": "1921 Moskova/Kars hattı Sovyet döneminde sürdü; 1967-73 yeniden işaretlemesinin metre ölçeğindeki etkisi okunmadı. Başlangıç günü cumhuriyetin ilanı (hat daha eski).",
-  "donemler": [["turkiye-cumhuriyeti", "sovyet-rusya", "1923-10-29", "1981-01-01"]],
-  "kaynak": [
-   {"ad": "Kars Antlaşması metni (13.10.1921), Azerbaycan Adalet Bakanlığı", "url": "https://justice.gov.az/categories/1634", "yer": "arama özeti", "not": "Sınır Arpaçay ve Aras boyunca tarif edilir.", "okuma": "ozet"},
-   {"ad": "journals.ysu.am, 1973 yeniden işaretleme belgesi", "url": "https://journals.ysu.am/index.php/hist-cult/article/download/9111/8953/22779", "yer": "ilgili paragraflar", "not": "29.12.1973 belgesi sınırın dokunulmazlığını yeniden teyit eder.", "okuma": "ozet"}]},
- {"kok": "h17-tr-ermenistan", "cift": "ARM-TUR", "ref": [43.4, 40.3],
-  "sinif_not": "1921 Moskova/Kars hattı Sovyet döneminde sürdü; 1967-73 yeniden işaretlemesinin metre ölçeğindeki etkisi okunmadı. Başlangıç günü cumhuriyetin ilanı (hat daha eski).",
-  "donemler": [["turkiye-cumhuriyeti", "sovyet-rusya", "1923-10-29", "1981-01-01"]],
-  "kaynak": [
-   {"ad": "Kars Antlaşması metni (13.10.1921), Azerbaycan Adalet Bakanlığı", "url": "https://justice.gov.az/categories/1634", "yer": "arama özeti", "not": "Sınır Arpaçay ve Aras boyunca tarif edilir.", "okuma": "ozet"},
-   {"ad": "journals.ysu.am, 1973 yeniden işaretleme belgesi", "url": "https://journals.ysu.am/index.php/hist-cult/article/download/9111/8953/22779", "yer": "ilgili paragraflar", "not": "29.12.1973 belgesi sınırın dokunulmazlığını yeniden teyit eder.", "okuma": "ozet"}]},
- {"kok": "h17-tr-nahcivan", "cift": "AZE-TUR", "ref": [44.55, 39.7],
-  "sinif_not": "1921 Moskova/Kars hattı (Nahçıvan kesimi) Sovyet döneminde sürdü. Başlangıç günü cumhuriyetin ilanı (hat daha eski).",
-  "donemler": [["turkiye-cumhuriyeti", "sovyet-rusya", "1923-10-29", "1981-01-01"]],
-  "kaynak": [
-   {"ad": "Kars Antlaşması metni (13.10.1921), Azerbaycan Adalet Bakanlığı", "url": "https://justice.gov.az/categories/1634", "yer": "arama özeti", "not": "Sınır Arpaçay ve Aras boyunca tarif edilir.", "okuma": "ozet"},
-   {"ad": "journals.ysu.am, 1973 yeniden işaretleme belgesi", "url": "https://journals.ysu.am/index.php/hist-cult/article/download/9111/8953/22779", "yer": "ilgili paragraflar", "not": "29.12.1973 belgesi sınırın dokunulmazlığını yeniden teyit eder.", "okuma": "ozet"}]},
- {"kok": "h17-andorra-ispanya", "cift": "AND-ESP", "ref": [1.55, 42.53],
-  "sinif_not": "1856-1863 sınır tutanaklarıyla işaretlenen Lleida kesimi; BEYANLI: tutanak günleri yalnız tez özetinden, devletlerarası antlaşma bulunamadı.",
-  "donemler": [["andorra", "ispanya", "1863-08-22", null]],
-  "kaynak": [
-   {"ad": "J. Capdevila Subirana, doktora tezi, Universitat de Barcelona", "url": "https://diposit.ub.edu/dspace/bitstream/2445/42012/7/04.JCS_4de5.pdf", "yer": "ek C6-C13", "not": "Sınır tutanakları 24.12.1856, 07.11.1858, 22.08.1863.", "okuma": "ozet"}]},
- {"kok": "h17-fransa-monako", "cift": "FRA-MCO", "ref": [7.42, 43.737],
+ {
+  "kok": "h17-fransa-monako",
+  "cift": "FRA-MCO",
+  "ref": [
+   7.42,
+   43.737
+  ],
   "sinif_not": "1861 antlaşmasıyla Menton ve Roquebrune Fransa'ya geçti; sonraki kara sınırı değişikliği bulunamadı.",
-  "donemler": [["monako", "fransa-cumhuriyet", "1861-02-02", null]],
+  "donemler": [
+   [
+    "monako",
+    "fransa-cumhuriyet",
+    "1861-02-02",
+    null
+   ]
+  ],
   "kaynak": [
-   {"ad": "MJP, Université de Perpignan: 2.2.1861 Paris Antlaşması", "url": "https://mjp.univ-perp.fr/constit/mon1861.htm", "yer": "md. 1, 9", "not": "Sınır karma komisyonca çizilecek.", "okuma": "tam"}]},
- {"kok": "h17-macaristan-sirbistan", "cift": "HUN-SRB", "ref": [19.5, 46.4],
+   {
+    "ad": "MJP, Université de Perpignan: 2.2.1861 Paris Antlaşması",
+    "url": "https://mjp.univ-perp.fr/constit/mon1861.htm",
+    "yer": "md. 1, 9",
+    "not": "Sınır karma komisyonca çizilecek.",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "h17-macaristan-sirbistan",
+  "cift": "HUN-SRB",
+  "ref": [
+   19.5,
+   46.4
+  ],
   "sinif_not": "Paris Barışı md. 1/1: sınır 1.1.1938'deki (Trianon) gibi.",
-  "donemler": [["macaristan-halk", "yugoslavya-federal", "1947-09-15", "1981-01-01"]],
+  "donemler": [
+   [
+    "macaristan-halk",
+    "yugoslavya-federal",
+    "1947-09-15",
+    "1981-01-01"
+   ]
+  ],
   "kaynak": [
-   {"ad": "UNTS c. 41, Macaristan Barış Antlaşması", "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%2041/v41.pdf", "yer": "s. 170, md. 1", "not": "İmza 10.02.1947, yürürlük 15.09.1947.", "okuma": "tam"}]},
- {"kok": "h17-macaristan-hirvatistan", "cift": "HRV-HUN", "ref": [17.5, 46.3],
+   {
+    "ad": "UNTS c. 41, Macaristan Barış Antlaşması",
+    "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%2041/v41.pdf",
+    "yer": "s. 170, md. 1",
+    "not": "İmza 10.02.1947, yürürlük 15.09.1947.",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "h17-macaristan-hirvatistan",
+  "cift": "HRV-HUN",
+  "ref": [
+   17.5,
+   46.3
+  ],
   "sinif_not": "Paris Barışı md. 1/1: sınır 1.1.1938'deki (Trianon) gibi.",
-  "donemler": [["macaristan-halk", "yugoslavya-federal", "1947-09-15", "1981-01-01"]],
+  "donemler": [
+   [
+    "macaristan-halk",
+    "yugoslavya-federal",
+    "1947-09-15",
+    "1981-01-01"
+   ]
+  ],
   "kaynak": [
-   {"ad": "UNTS c. 41, Macaristan Barış Antlaşması", "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%2041/v41.pdf", "yer": "s. 170, md. 1", "not": "İmza 10.02.1947, yürürlük 15.09.1947.", "okuma": "tam"}]},
- {"kok": "h17-macaristan-cekoslovakya", "cift": "HUN-SVK", "ref": [19.9, 47.8],
+   {
+    "ad": "UNTS c. 41, Macaristan Barış Antlaşması",
+    "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%2041/v41.pdf",
+    "yer": "s. 170, md. 1",
+    "not": "İmza 10.02.1947, yürürlük 15.09.1947.",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "h17-macaristan-cekoslovakya",
+  "cift": "HUN-SVK",
+  "ref": [
+   19.9,
+   47.8
+  ],
   "sinif_not": "Paris Barışı md. 1/4: 1938 hattı ve üç köylük Bratislava köprübaşı.",
-  "donemler": [["macaristan-halk", "cekoslovakya", "1947-09-15", "1981-01-01"]],
+  "donemler": [
+   [
+    "macaristan-halk",
+    "cekoslovakya",
+    "1947-09-15",
+    "1981-01-01"
+   ]
+  ],
   "kaynak": [
-   {"ad": "UNTS c. 41, Macaristan Barış Antlaşması", "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%2041/v41.pdf", "yer": "md. 1/4 a-d", "not": "İmza 10.02.1947, yürürlük 15.09.1947.", "okuma": "tam"}]},
- {"kok": "h17-romanya-yugoslavya", "cift": "ROU-SRB", "ref": [21.9, 45.2],
+   {
+    "ad": "UNTS c. 41, Macaristan Barış Antlaşması",
+    "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%2041/v41.pdf",
+    "yer": "md. 1/4 a-d",
+    "not": "İmza 10.02.1947, yürürlük 15.09.1947.",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "h17-romanya-yugoslavya",
+  "cift": "ROU-SRB",
+  "ref": [
+   21.9,
+   45.2
+  ],
   "sinif_not": "24.11.1923 Belgrad protokolünün köy takası 10.4.1924'te uygulandı; 1947 barışı sınırı teyit etti. Sonraki küçük düzeltmeler okunmadı.",
   "donemler": [
-   ["romanya-kralligi", "yugoslavya", "1924-04-10", "1945-11-29"],
-   ["romanya-kralligi", "yugoslavya-federal", "1945-11-29", "1947-12-30"],
-   ["romanya-halk", "yugoslavya-federal", "1947-12-30", "1981-01-01"]],
+   [
+    "romanya-kralligi",
+    "yugoslavya",
+    "1924-04-10",
+    "1945-11-29"
+   ],
+   [
+    "romanya-kralligi",
+    "yugoslavya-federal",
+    "1945-11-29",
+    "1947-12-30"
+   ],
+   [
+    "romanya-halk",
+    "yugoslavya-federal",
+    "1947-12-30",
+    "1981-01-01"
+   ]
+  ],
   "kaynak": [
-   {"ad": "L. Giurgiu - T. Giurgiu, Granița româno-iugoslavă (Muzeul Marinei)", "url": "https://muzeulmarinei.ro/wp-content/uploads/2026/03/6-Giurgiu-Luminita-si-Giurgiu-Teodora-GRANITA-ROMANO-IUGOSLAVA-IN-DEZBATERILE-ADUNARII-DEPUTATILOR-1923-%E2%80%93-POZITIA-PARTIDULUI-NATIONAL-ROMAN.pdf", "yer": "protokol ve devir", "not": "Devir 10.04.1924.", "okuma": "ozet"},
-   {"ad": "Avalon Project, Romanya Barış Antlaşması (1947)", "url": "https://avalon.law.yale.edu/20th_century/usmu011.asp", "yer": "Part I md. 1-2", "not": "Sınırlar 1.1.1941'deki gibi.", "okuma": "tam"}]},
- {"kok": "h17-sscb-polonya-beyaz", "cift": "BLR-POL", "ref": [24.6, 52.6],
+   {
+    "ad": "L. Giurgiu - T. Giurgiu, Granița româno-iugoslavă (Muzeul Marinei)",
+    "url": "https://muzeulmarinei.ro/wp-content/uploads/2026/03/6-Giurgiu-Luminita-si-Giurgiu-Teodora-GRANITA-ROMANO-IUGOSLAVA-IN-DEZBATERILE-ADUNARII-DEPUTATILOR-1923-%E2%80%93-POZITIA-PARTIDULUI-NATIONAL-ROMAN.pdf",
+    "yer": "protokol ve devir",
+    "not": "Devir 10.04.1924.",
+    "okuma": "ozet"
+   },
+   {
+    "ad": "Avalon Project, Romanya Barış Antlaşması (1947)",
+    "url": "https://avalon.law.yale.edu/20th_century/usmu011.asp",
+    "yer": "Part I md. 1-2",
+    "not": "Sınırlar 1.1.1941'deki gibi.",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "h17-sscb-polonya-beyaz",
+  "cift": "BLR-POL",
+  "ref": [
+   24.6,
+   52.6
+  ],
   "sinif_not": "16.8.1945 sınır antlaşması hattı; arazide sınırlandırma komisyonunun ve sonraki küçük düzeltmelerin etkisi okunmadı.",
-  "donemler": [["sovyet-rusya", "polonya-halk", "1946-02-05", "1981-01-01"]],
+  "donemler": [
+   [
+    "sovyet-rusya",
+    "polonya-halk",
+    "1946-02-05",
+    "1981-01-01"
+   ]
+  ],
   "kaynak": [
-   {"ad": "UNTS c. 10, no. 61", "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%2010/v10.pdf", "yer": "s. 193-200", "not": "İmza 16.08.1945, yürürlük 05.02.1946.", "okuma": "tam"}]},
- {"kok": "h17-sscb-polonya-ukrayna", "cift": "POL-UKR", "ref": [24.8, 50.3],
+   {
+    "ad": "UNTS c. 10, no. 61",
+    "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%2010/v10.pdf",
+    "yer": "s. 193-200",
+    "not": "İmza 16.08.1945, yürürlük 05.02.1946.",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "h17-sscb-polonya-ukrayna",
+  "cift": "POL-UKR",
+  "ref": [
+   24.8,
+   50.3
+  ],
   "sinif_not": "1951 toprak takasından sonraki hat.",
-  "donemler": [["sovyet-rusya", "polonya-halk", "1951-06-05", "1981-01-01"]],
+  "donemler": [
+   [
+    "sovyet-rusya",
+    "polonya-halk",
+    "1951-06-05",
+    "1981-01-01"
+   ]
+  ],
   "kaynak": [
-   {"ad": "UNTS c. 432, no. 6222", "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20432/volume-432-I-6222-English.pdf", "yer": "md. 1-2", "not": "İmza 15.02.1951, yürürlük 05.06.1951.", "okuma": "tam"}]}
+   {
+    "ad": "UNTS c. 432, no. 6222",
+    "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20432/volume-432-I-6222-English.pdf",
+    "yer": "md. 1-2",
+    "not": "İmza 15.02.1951, yürürlük 05.06.1951.",
+    "okuma": "tam"
+   }
+  ]
+ }
 ]
