@@ -1,6 +1,7 @@
 /* ÇEVİRİ sq · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("sq","olay",{
+"OLAYLAR_T5_1000A:1134-01-01:0":{"b": ["Kayseri nën sundimin e Danishmendidëve — dëshmi e datuar në burim", "3b9b8604"], "d": ["Burimi e tregon qytetin e Kayserit në këtë datë nën administrimin e Danishmendidëve; zotërimi më i hershëm nuk është i datuar në burim (harta e tregon bosh periudhën para kësaj date).", "f0b31cab"]},
 "OLAYLAR_T5_1000A:1142-01-01:0":{"b": ["Kemahu nën sundimin e Mengücekidëve (Mengücekoğulları) — dëshmi e datuar në burim", "d86927c6"], "d": ["Burimi e tregon qytetin e Kemahut në këtë datë nën administrimin e Mengücekidëve (Mengücekoğulları); zotërimi më i hershëm nuk është i datuar në burim (harta e tregon bosh periudhën para kësaj date).", "b70a409d"]},
 "OLAYLAR_T5_1000A:1144-01-01:0":{"b": ["Sulltan Mesudi mori Elbistanin", "825e2c56"], "d": ["Mesudi I pushtoi Elbistanin dhe Xhejhanin, në duart e Ajnuddevles, dhe emëroi meli të birin, Këllëç Arslanin.", "d69cdacb"]},
 "OLAYLAR_T5_1000A:1148-01-01:0":{"b": ["Nakhçivani iu bashkua Ildenizidëve", "774400cc"], "d": ["Me shpërbërjen e Selxhukëve Nakhçivani iu bashkua Shtetit të Ildenizidëve dhe deri në 1174 qe qendra e tyre (viti i bashkimit nuk specifikohet; u mor fillimi i dinastisë).", "9f7c001c"]},

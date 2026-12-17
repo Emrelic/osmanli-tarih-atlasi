@@ -1,6 +1,8 @@
 /* ÇEVİRİ es · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("es","olay",{
+"OLAYLAR_GEZGINLER:1770-01-10:0":{"b": ["Altiplano abisinio (Axum – Gondar)", "bb63d3ed"], "d": ["Itinerario: Axum → Gondar. Todo el viaje se muestra en el mapa como una línea de viaje.", "9eabec22"]},
+"OLAYLAR_GEZGINLER:1770-04-29:0":{"b": ["Cook fondea en Botany Bay, en la costa oriental de Australia", "237a5236"], "d": ["Tras avistarse Point Hicks el 19 de abril de 1770, el Endeavour entró el 29 de abril en Botany Bay; Cook tomó posesión de la costa oriental en nombre de Inglaterra.", "d8ef97f4"]},
 "OLAYLAR_GEZGINLER:1770-06-11:0":{"b": ["El Endeavour encalla en el arrecife", "02352e33"], "d": ["En la Gran Barrera de Coral, el 11 de junio de 1770 el barco chocó y encalló en el arrecife; se arrojó la carga y se lo remolcó al río Endeavour para repararlo.", "8634f9c6"]},
 "OLAYLAR_GEZGINLER:1772-02-01:0":{"b": ["Whydah (Ouidah) – Allada – Abomey (camino real de Dahomey, Norris 1772)", "1a776cb4"], "d": ["Itinerario: Whydah (Ouidah) → Allada (Ardra) → Abomey. Todo el viaje se muestra en el mapa como una línea de viaje.", "e9c522dd"]},
 "OLAYLAR_GEZGINLER:1772-07-13:0":{"b": ["Cook parte en su segundo viaje con el Resolution y el Adventure", "6b724ba7"], "d": ["Cook partió de Plymouth para comprobar si existía el continente «Terra Australis»; había salido de Sheerness el 22 de junio y la partida se retrasó por modificaciones.", "1662b6b1"]},
@@ -952,8 +954,5 @@ Ceviri.ekle("es","olay",{
 "OLAYLAR_ORTACAG_IBERYA_MAGRIB:0722-01-01:0":{"b": ["Pelayo derrota a las unidades omeyas en Covadonga y funda el núcleo de Asturias (Crónica de Alfonso III, 722; fecha y hecho discutidos).", "be0917f6"], "d": ["Pelayo derrota a las unidades omeyas en Covadonga y funda el núcleo de Asturias (Crónica de Alfonso III, 722; fecha y hecho discutidos).", "be0917f6"]},
 "OLAYLAR_ORTACAG_IBERYA_MAGRIB:0737-01-01:0":{"b": ["Muere Pelayo.", "8e7ee5a1"], "d": ["Muere Pelayo.", "8e7ee5a1"]},
 "OLAYLAR_ORTACAG_IBERYA_MAGRIB:0739-01-01:0":{"b": ["Alfonso I (yerno de Pelayo) sube al trono (739-757).", "9df77d42"], "d": ["Alfonso I (yerno de Pelayo) sube al trono (739-757).", "9df77d42"]},
-"OLAYLAR_ORTACAG_IBERYA_MAGRIB:0757-05-25:0":{"b": ["Los jariyíes sufríes se apoderan de Kairuán", "e215c08e"], "d": ["Tras el colapso del gobierno omeya de Ifriqiya, Kairuán fue tomada en 140 (757) por Asim al-Warfayumi, de los jariyíes sufríes.", "a8302c5a"]},
-"OLAYLAR_ORTACAG_IBERYA_MAGRIB:0791-01-01:0":{"b": ["Alfonso II sube al trono (791/792-842).", "f0b5c786"], "d": ["Alfonso II sube al trono (791/792-842).", "f0b5c786"]},
-"OLAYLAR_ORTACAG_IBERYA_MAGRIB:0793-04-18:0":{"b": ["Tras Idris I, Idris II pasa a gobernar (177, 793).", "b10b3d2f"], "d": ["Tras Idris I, Idris II pasa a gobernar (177, 793).", "b10b3d2f"]},
-"OLAYLAR_ORTACAG_IBERYA_MAGRIB:0810-01-01:0":{"b": ["Ibrahim b. Aglab sofoca la rebelión de Imran b. Muyalid.", "7ec4ce44"], "d": ["Ibrahim b. Aglab sofoca la rebelión de Imran b. Muyalid.", "7ec4ce44"]}
+"OLAYLAR_ORTACAG_IBERYA_MAGRIB:0757-05-25:0":{"b": ["Los jariyíes sufríes se apoderan de Kairuán", "e215c08e"], "d": ["Tras el colapso del gobierno omeya de Ifriqiya, Kairuán fue tomada en 140 (757) por Asim al-Warfayumi, de los jariyíes sufríes.", "a8302c5a"]}
 });

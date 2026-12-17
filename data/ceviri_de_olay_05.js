@@ -1,6 +1,7 @@
 /* ÇEVİRİ de · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("de","olay",{
+"OLAYLAR_GEZGINLER:1497-07-08:0":{"b": ["Gama bricht mit vier Schiffen nach Indien auf", "3fe7208a"], "d": ["Auf Befehl König Manuels I. verließ Vasco da Gama mit der São Gabriel, der São Rafael, der Berrio und einem Versorgungsschiff Restelo. Ziel war es, auf dem von Dias eröffneten Weg in den Indischen Ozean zu gelangen.", "9a6945fb"]},
 "OLAYLAR_GEZGINLER:1497-11-22:0":{"b": ["Die Flotte umrundet das Kap der Guten Hoffnung", "fad89e4a"], "d": ["Nach der St.-Helena-Bucht umrundete die Flotte am 22. November 1497 das Kap der Guten Hoffnung und begann, entlang der Ostküste vorzustoßen.", "381ac034"]},
 "OLAYLAR_GEZGINLER:1498-05-20:0":{"b": ["Gama ankert vor Calicut in Indien", "a1d21365"], "d": ["Die Flotte, die am 24. April mit einem Lotsen Malindi verlassen hatte, erkannte nach 23 Tagen auf See am 20. Mai 1498 die Küste von Calicut. Der direkte Seeweg von Europa nach Indien war zum ersten Mal vollendet.", "7c5d70dd"]},
 "OLAYLAR_GEZGINLER:1498-05-30:0":{"b": ["Kolumbus bricht zur dritten Reise mit sechs Schiffen auf", "15cc9592"], "d": ["Kolumbus wählte diesmal eine nach Süden verschobene Route und brach mit sechs Schiffen von Sanlúcar auf; von Madeira und den Kanaren trennte er drei Schiffe nach Española ab.", "2be556ec"]},
