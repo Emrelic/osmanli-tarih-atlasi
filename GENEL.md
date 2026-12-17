@@ -149,3 +149,13 @@ Bu plan itme/yayın/silme onayı DEĞİLDİR; o onaylar her makinenin kendi ekra
 - LAB: iş yok.
 - Ertelendi: yeni ek okuma kartı, 82 kartın ikinci kaynağı, LAB teyit2 dalları.
 - Haftalık kullanım %22 ye gelince yeni parça başlatılmaz (bugünün tavanı %25).
+
+## 17.12 21:20 — PLAN DEĞİŞTİ (Emre) — öncelik SINIR HATTI
+- İtme = yalnız origin deki kendi dalı; main e yalnız KASA.
+- SINIR (son sürat, koşudan önce ne kadar girerse): EMRELIC + UMIT. Parça parça teslim: hazır parti hemen KASA ya.
+- Bekleyen hat dalları (git cherry ye göre main de görünmeyen; bir kısmı başka adla girmiş olabilir, ölç): emrelic-hat-ters-1216-1..4, emrelic-hat-yaz-1216-1, emrelic-sinir-1216-1, hat-eksik-1216, mac-hat-erken-{bati,osmanli,asya,amerika}-1216, mac-hat-1920-1216, mac-sinir-1815-1216, himaye-hat-1217 (Emre onayı).
+- KASA: hat dalları her şeyden önce.
+- HAVVA: sahipsiz post-it ler (20 not; birer birer, 1 not = 1 oturum), sonra 99 devletsiz madde.
+- EMRELIC: toprak-1217-2 itmesi onayla; veriye işleme HAVVA devletsiz işinden sonra.
+- KART TEYİDİ: teyit edilemeyen kartlar tek listede toplanır, tek makine bakar: UMIT (sınır teslim saatinden sonra).
+- 80 gün çelişkisi: sınır ve kart teyidinden sonra.
