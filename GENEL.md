@@ -174,3 +174,6 @@ Bu plan itme/yayın/silme onayı DEĞİLDİR; o onaylar her makinenin kendi ekra
 
 ## BORÇ (deftere işlenecek) 17.12 #228
 - Emre kararı bekliyor (post-it te soruldu): 1078 öncesi Anadolu Selçuklu toprağı a) tek renk Büyük Selçuklu (öneri) b) yalnız açıklama c) a + boş yerleşim araştırması. Veri yazılmadı. TDV ankara/nigde/suleyman-sah-i 17.12 de 403: okunmadı.
+
+## BORÇ (deftere işlenecek) 17.12 #227
+- TDV iznik + selcuklular 403, 1078 yeniden okunmadı (Ç-POSTIT-1216-1 açık). Selçuklu künye f:1075 ve Alaşehir/Niğde 1075 dilimleri 1078 kuruluşuyla uyumsuz, araştırılmadı. Emre kararı: İznik çevresindeki mükerrer maddeler a) kalsın b) birleşsin (öneri b).
