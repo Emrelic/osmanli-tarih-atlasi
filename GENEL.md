@@ -159,3 +159,7 @@ Bu plan itme/yayın/silme onayı DEĞİLDİR; o onaylar her makinenin kendi ekra
 - EMRELIC: toprak-1217-2 itmesi onayla; veriye işleme HAVVA devletsiz işinden sonra.
 - KART TEYİDİ: teyit edilemeyen kartlar tek listede toplanır, tek makine bakar: UMIT (sınır teslim saatinden sonra).
 - 80 gün çelişkisi: sınır ve kart teyidinden sonra.
+
+## 17.12 — KOŞU 00:30 (Emre, 22:00 yerine)
+- Sınır partileri KASA ya en geç 23:30. KASA 00:15 te main kodunu yazar; sonrası bu koşuya binmez.
+- HAVVA post-it/devletsiz işi bu saate bağlı değil.
