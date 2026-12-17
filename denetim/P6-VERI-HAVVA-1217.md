@@ -42,3 +42,9 @@ Bağlı güncelleme: yer_yama.js, yer_yama_italya.js, ekokuma_iran_f / devrim_b_
 - **Ç-K5S-1216-4**: AÇIK: ~810 yılı hiçbir kaynakta yok; Pravia ifadesi tek kaynaklı.
 - **Ç-K5S-1216-5**: AÇIK (koordinatör): 30 Mart 1806 kral ilanı kararnamesi, işgal değil (DBI: Napoli'ye giriş 15 Şubat). Ya başlık «Joseph Bonaparte Napoli kralı oldu» ya gün 1806-02-15 olmalı; DBI dışında ikinci tam metin okunamadı.
 - **D-EKOKUMA-1212-14-HAKEM**: AÇIK (KASA): yükleyici satırı yok.
+
+## Ek (17.12, koordinatör yetkisiyle)
+
+- Birleştirildi: m-002606→m-002626, m-002144→m-002152, m-002154→m-002160, Tewodros (habesistan_a)→m-015898. Silinen kayıtlar kronoloji_cok_* / habesistan_a dosyalarında; Değişmez 2 evreni (olaylar*, kronoloji_sinir*) değişmedi.
+- Napoli m-014518: başlık «Joseph Bonaparte Napoli kralı oldu» (gün 1806-03-30 aynı).
+- Açık: İskenderiye yerleşim kırılması 0642-01-01 ↔ madde 0642-09-02; data/devletler.js m-026832 aynı günde eski «işgal» ifadesini taşıyor (bakılmadı).
