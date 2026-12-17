@@ -97,3 +97,13 @@ Haftalık kullanım %5; bugünün tavanı %25. main: b614356fb (koşu inişi + P
 - UMIT: gün denetimi (16:30 civarı biter). HAVVA: harita 1856-78 adayları. EMRELIC: uyuşmaz madde betik gruplama. İkisi 21:00'de rapor.
 - 22:00 koşu değerlendirmesi (Emre kararı): P11c main'de mi, dolgu düzeltmesi girdi mi. #226 (a/b) ve #229 (a/b) Emre cevabı bekliyor.
 - MAC açık: roma, devletsiz-bagla, postit-216/221/235; arşiv Emre'de: eski koordinatörler + MAC KAYNAK OKUMA (RC bağlı). /devir tam becerisi 5 makineye kopyalandı.
+
+## 17.12 ~16:20 — DEVİR: MACAIR 17 ARALIK → yeni koordinatör (Emre: "yeni oturuma geç")
+- main = P11c d88f74b8a. KASA 17 ARALIK [bridge:session_014psqGnLFHpP5n4gBBK1t1o]: P12 (kasa-p12-1217) kuru kapıda; dışarıda havva-p6-veri, havva-hakem2 (çatışma; HAVVA yeniden tabanlıyor, son 19:00) ve emrelic-p4-1217-2 (EMRELIC ekranında itme onayı bekliyor).
+- KASA'da Emre onayı bekleyen: devir-tam-1217 (065f7bd16, öncelikli), postit-216 kuyruğu, harita-geri-d6-d7, CLAUDE.md commit'i.
+- İtilmemiş, Emre onayı bekleyen: claude/devletsiz-main-1217 (MAC, local_feeeb432; devletsiz 3663->96), emrelic-toprak-1217 @363e12a22.
+- Makineler: HAVVA (yeniden tabanlama, sonra harita 1856-78 adayları; 21:00 rapor) · UMIT (gün denetimi ~16:30 biter; token 401) · EMRELIC (boş; yeni görev ver) · LAB eczane.
+- Kurulacak: 19:00 (dal teslimi + kullanım) ve 22:00 (koşu değerlendirmesi, Emre kararı) uyarıcıları; eskileri durduruldu.
+- Emre cevabı bekleyen: #226 a/b, #229 a/b, 18 madde işi bitti (15 taşındı, 3 mükerrer).
+- MAC açık: roma (local_3e077ef9), devletsiz-bagla, postit-216/221/235, MACAIR 16 (çocukları var). Arşiv Emre'de (RC bağlı): MACAIR 11/14/14-B/15/15-B, MAC KAYNAK OKUMA.
+- Ayrıntı: /devir tam becerisi 5 makineye kopyalandı; uyandir 3 makinede görünür oturum açmadı.
