@@ -107,19 +107,19 @@ window.KRONOLOJI_SIRBISTAN = [
   onem:4, dunya:1, kapsam:"ic", etiket:["hukumdar","konu-hanedan"],
   yer_id:"",
   d:"Stefan Duşan'ın tahta çıkışıyla Sırp Krallığı'nın en geniş sınırlarına ulaşacağı ve imparatorluğa dönüşeceği dönem başladı; Bizans'ın Balkanlar'daki zayıflığından yararlanarak Makedonya, Epir ve Teselya'ya doğru genişledi.",
-  kaynak:"TDV `sirbistan` — genel hanedan anlatısı; tahta çıkış yılı devletler.js `sirbistan-nemanjic` künyesiyle doğrulandı." },
+  kaynak:"TDV `sirbistan` — genel hanedan anlatısı", ic_not_kaynak:"tahta çıkış yılı devletler.js `sirbistan-nemanjic` künyesiyle doğrulandı." },
 
 { kimlik:"m-008378", t:"1346-04-16", b:"Duşan imparatorluk tacı giydi (Üsküp meclisi)", tur:"hukumdar",
   onem:5, dunya:3, kapsam:"dis", etiket:["hukumdar","siyaset","konu-siyasi","konu-hanedan"],
   yer_id:"Üsküp",
   d:"Duşan kendini 'Sırpların ve Rumların çarı' ilan ederek Bizans'a rakip bir imparatorluk kurdu, başkentini Serez'e taşıdı. Taç giyme töreni 16 Nisan 1346 Paskalya günü Üsküp'te yapıldı.", ic_not_d:"TDV maddesi olayı '1345'te' verip gün belirtmiyor; taç giyme töreninin gününü (Paskalya, 16 Nisan 1346, Üsküp) standart akademik literatür kesinleştiriyor.",
-  kaynak:"TDV `sirbistan`: '1345'te kendisini Sırplar'ın ve Yunanlılar'ın çarı ve hükümdarı ilân etti.' Gün: akademik (J.V.A. Fine, The Late Medieval Balkans, 1994) — devletler.js künyesiyle de örtüşüyor." },
+  kaynak:"TDV `sirbistan`: '1345'te kendisini Sırplar'ın ve Yunanlılar'ın çarı ve hükümdarı ilân etti.' Gün: akademik (J.V.A. Fine, The Late Medieval Balkans, 1994)", ic_not_kaynak:"devletler.js künyesiyle de örtüşüyor." },
 
 { kimlik:"m-008523", t:"1355-12-20", b:"Duşan'ın ani ölümü, imparatorluğun parçalanması başladı", tur:"bolunme",
   onem:4, dunya:2, kapsam:"ic", etiket:["olum","bolunme","konu-siyasi","konu-kisiler"],
   yer_id:"",
   d:"Duşan'ın beklenmedik ölümüyle güçlü merkezî otorite çöktü; imparatorluk bölgesel beyliklere (Vukašin Mrnjavčević, Lazar Hrebeljanović ve diğerleri) parçalanmaya başladı. Bu parçalanma on altı yıl sonra Çirmen'de, otuz dört yıl sonra Kosova'da Osmanlı karşısındaki toplu direnç zaafının temelini oluşturdu.",
-  kaynak:"TDV `sirbistan`: devletin '...Duşan'ın ölümüyle parçalandı' (devletler.js `sirbistan-nemanjic` özeti); gün akademik literatürle doğrulandı." },
+  kaynak:"TDV `sirbistan`: devletin '...Duşan'ın ölümüyle parçalandı'; gün akademik literatürle doğrulandı.", ic_not_kaynak:"(devletler.js `sirbistan-nemanjic` özeti)" },
 
 { kimlik:"m-008688", t:"1371-09-26", b:"Çirmen (Meriç) Savaşı — ağır yenilgi", tur:"savas",
   onem:4, dunya:3, kapsam:"dis", etiket:["savas","konu-askeri"],
@@ -195,7 +195,7 @@ window.KRONOLOJI_SIRBISTAN = [
   onem:3, dunya:3, kapsam:"dis", etiket:["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"],
   yer_id:"Belgrad",
   d:"1717-1739 arası yirmi iki yıl Habsburg idaresinde kalan Belgrad ve kuzey Sırbistan, Osmanlı-Avusturya savaşını bitiren Belgrad Antlaşması'yla yeniden Osmanlı'ya geçti.", ic_not_d:"dunya puanı kronoloji_habsburg.js'teki aynı olayla eşleştirildi; kronoloji_kirim.js aynı olaya dunya:2 veriyor — iki dosya arasındaki bu çelişki bildirildi (M-1021), burada habsburg değeri alındı.",
-  kaynak:"TDV `avusturya` (kronoloji_habsburg.js'te alıntılanan): 'Avusturya Pasarofça'da kazandığı yerleri…ve Belgrad'ı geri vermiştir.'", kunye:["sirbistan-eyaleti"] },
+  kaynak:"TDV `avusturya`: 'Avusturya Pasarofça'da kazandığı yerleri…ve Belgrad'ı geri vermiştir.'", ic_not_kaynak:"(kronoloji_habsburg.js'te alıntılanan)", kunye:["sirbistan-eyaleti"] },
 
 { kimlik:"m-013777", odak_yer:["Peç (Pejë)"], taraflar:["sirbistan-eyaleti"], t:"1766-01-01", b:"Peç Patrikliği kalıcı olarak kaldırıldı", tur:"din",
   onem:3, dunya:1, kapsam:"ic", etiket:["din","konu-din"],
@@ -239,7 +239,7 @@ window.KRONOLOJI_SIRBISTAN = [
   onem:3, dunya:3, kapsam:"dis", etiket:["antlasma","konu-diplomasi"],
   yer_id:"Edirne",
   d:"1828-1829 Osmanlı-Rus Savaşı'nı bitiren Edirne Antlaşması, Sırbistan'a yeni haklar tanıyan bir fermanın çıkarılmasını öngördü; bu ferman bir yıl sonra (1830) yayımlanacaktır.", ic_not_d:"dunya puanı kronoloji_rusya.js'teki aynı olayla eşleştirildi.",
-  kaynak:"TDV `sirbistan`: Osmanlı Devleti 'bir fermanla Sırplar'a yeni haklar tanıdı' — kronoloji_rusya.js (1829-09-14, dunya:3)." },
+  kaynak:"TDV `sirbistan`: Osmanlı Devleti 'bir fermanla Sırplar'a yeni haklar tanıdı'", ic_not_kaynak:"kronoloji_rusya.js (1829-09-14, dunya:3)." },
 
 { kimlik:"m-015098", t:"1830-10-17", b:"Özerklik fermanı (Hatt-ı Şerif) yayımlandı", tur:"antlasma",
   onem:5, dunya:3, kapsam:"dis", etiket:["antlasma","kurulus","konu-siyasi","konu-diplomasi"],
@@ -263,7 +263,7 @@ window.KRONOLOJI_SIRBISTAN = [
   onem:4, dunya:3, kapsam:"dis", etiket:["antlasma","konu-diplomasi"],
   yer_id:"",
   d:"1877-78 Osmanlı-Rus Savaşı'nı bitiren Ayastefanos Antlaşması'yla Osmanlı Devleti, Romanya, Karadağ ve Sırbistan'ın bağımsızlıklarını ilk kez kabul etti; Sırbistan'a Niş şehri de verildi.", ic_not_d:"Antlaşma, Avrupa devletlerinin (özellikle İngiltere'nin) itirazıyla dört ay sonra Berlin'de yeniden ele alınacaktır. dunya puanı kronoloji_rusya.js'teki aynı olayla eşleştirildi.",
-  kaynak:"TDV `ayastefanos-antlasmasi`: 'Osmanlı Devleti Romanya, Karadağ ve Sırbistan'ın bağımsızlıklarını kabul edecekti' — kronoloji_rusya.js (1878-03-03, dunya:3)." },
+  kaynak:"TDV `ayastefanos-antlasmasi`: 'Osmanlı Devleti Romanya, Karadağ ve Sırbistan'ın bağımsızlıklarını kabul edecekti'", ic_not_kaynak:"kronoloji_rusya.js (1878-03-03, dunya:3)." },
 
 { kimlik:"m-016169", t:"1878-07-13", b:"Berlin Antlaşması — bağımsızlık kesinleşti, Niş ve Pirot katıldı", tur:"antlasma",
   onem:5, dunya:4, kapsam:"dis", etiket:["antlasma","kurulus","konu-siyasi","konu-diplomasi"],

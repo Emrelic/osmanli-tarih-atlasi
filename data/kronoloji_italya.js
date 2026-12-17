@@ -109,7 +109,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-007977", devlet:"papalik", t:"1309-03-09", b:"Avignon Papalığı'nın başlaması", tur:"kurulus", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["papalik","kriz","konu-siyasi"],
   d:"V. Clement, papalık dairesini Roma'dan Fransa'nın güneyindeki Avignon'a taşıdı; papalar burada yaklaşık yetmiş yıl (\"Babil sürgünü\" olarak anılan dönem) Fransız krallarının etkisi altında yaşadı. Roma'nın dinî ve siyasî ağırlığı bu süre boyunca ciddi biçimde zayıfladı.",
-  kaynak:"Encyclopaedia Britannica, 'Clement V' (WebSearch ile alıntılandı): \"He arrived there on March 9, 1309\"", yer_id:"Avignon" },
+  kaynak:"Encyclopaedia Britannica, 'Clement V': \"He arrived there on March 9, 1309\"", ic_not_kaynak:"(WebSearch ile alıntılandı)", yer_id:"Avignon" },
 
 { kimlik:"m-008409", devlet:"papalik", t:"1348-01-01", b:"Kara Ölüm Avignon'u vurur", tur:"salgin", onem:3, dunya:3, kapsam:"ic", yer_id:"",
   etiket:["papalik","kriz","konu-siyasi","afet","afet-salgin"],
@@ -124,17 +124,17 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-008740", devlet:"papalik", t:"1378-04-08", b:"VI. Urban'ın seçilmesi — Batı Skizması'nın fitili", tur:"kriz", onem:5, dunya:4, kapsam:"dis", yer_id:"Roma",
   etiket:["papalik","kriz","konu-siyasi"],
   d:"Roma halkının baskısı altında toplanan konklav, İtalyan Bartolomeo Prignano'yu VI. Urban adıyla papa seçti. Fransız kardinaller seçimin baskı altında yapıldığını ileri sürüp beş ay sonra Cenevreli Robert'i rakip papa (VII. Clement) ilan edecek, Katolik dünyası kırk yıl sürecek bir bölünmeye girecekti.",
-  kaynak:"Encyclopaedia Britannica ('Western Schism', WebSearch ile alıntılandı) 8 Nisan diyor; Treccani, Dizionario Biografico degli Italiani 'URBANO VI, papa' (gövdesi WebFetch ile okundu) ilk oylamayı 7 Nisan'a koyuyor: \"Nel primo scrutinio (7 aprile) il Collegio cardinalizio... elesse con tredici voti Prignano\" — 8 Nisan (yaygın kabul edilen ilan/tören günü) esas alındı, gün farkı AÇIKÇA not edildi" },
+  kaynak:"Encyclopaedia Britannica ('Western Schism', WebSearch ile alıntılandı) 8 Nisan diyor; Treccani, Dizionario Biografico degli Italiani 'URBANO VI, papa' ilk oylamayı 7 Nisan'a koyuyor: \"Nel primo scrutinio (7 aprile) il Collegio cardinalizio... elesse con tredici voti Prignano\" — 8 Nisan (yaygın kabul edilen ilan/tören günü) esas alındı, gün farkı AÇIKÇA not edildi", ic_not_kaynak:"(gövdesi WebFetch ile okundu)" },
 
 { kimlik:"m-008744", devlet:"papalik", t:"1378-09-20", b:"Rakip papa VII. Clement'in seçilmesi — skizma resmileşir", tur:"bolunme", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["papalik","kriz","konu-siyasi"],
   d:"Fondi'de toplanan on üç kardinal, VI. Urban'ın seçimini geçersiz ilan edip Cenevreli Robert'i VII. Clement adıyla papa seçti; Clement kısa süre sonra Avignon'a yerleşti. Katolik Avrupa artık iki papaya bölünmüştü — İngiltere ve Kutsal Roma-Cermen İmparatorluğu Roma'yı, Fransa ve müttefikleri Avignon'u tanıyordu.",
-  kaynak:"Treccani, Dizionario Biografico degli Italiani, 'CLEMENTE VII, antipapa' (gövdesi WebFetch ile okundu): \"il 20 sett. 1378, nella cappella del castello dei Caetani, elessero all'unanimità papa Roberto di Ginevra\"", yer_kon:[41.356,13.427] },
+  kaynak:"Treccani, Dizionario Biografico degli Italiani, 'CLEMENTE VII, antipapa': \"il 20 sett. 1378, nella cappella del castello dei Caetani, elessero all'unanimità papa Roberto di Ginevra\"", ic_not_kaynak:"(gövdesi WebFetch ile okundu)", yer_kon:[41.356,13.427] },
 
 { kimlik:"m-009324", devlet:"papalik", t:"1417-11-11", b:"Martin V'in seçilmesi — Batı Skizması'nın sona ermesi", tur:"kurulus", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["papalik","diplomasi","konu-siyasi","konu-diplomasi"],
   d:"Konstanz Konsili, üç rakip papa iddiasını da geçersiz kılıp Oddone Colonna'yı Martin V adıyla tek papa seçti. Otuz dokuz yıllık bölünme sona erdi; Martin V birkaç yıl içinde papalık dairesini kesin olarak Roma'ya taşıyacaktı.",
-  kaynak:"Treccani, Enciclopedia dei Papi, 'Martino V' (gövdesi WebFetch ile okundu): \"Dopo la proclamazione della sede vacante, il 30 maggio 1417, Oddone fu eletto papa l'11 novembre 1417, all'ora decima\"", yer_id:"Konstanz" },
+  kaynak:"Treccani, Enciclopedia dei Papi, 'Martino V': \"Dopo la proclamazione della sede vacante, il 30 maggio 1417, Oddone fu eletto papa l'11 novembre 1417, all'ora decima\"", ic_not_kaynak:"(gövdesi WebFetch ile okundu)", yer_id:"Konstanz" },
 
 { kimlik:"m-009641", devlet:"papalik", t:"1447-03-06", b:"V. Nicholas'ın seçilmesi — Rönesans papalığının başlangıcı", tur:"kultur", onem:4, dunya:3, kapsam:"ic", yer_id:"Roma",
   etiket:["papalik","kultur","bilim","konu-bilim","konu-kultur"],
@@ -169,17 +169,17 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-010839", devlet:"papalik", t:"1527-05-06", b:"Roma'nın Yağmalanması", tur:"kriz", onem:5, dunya:4, kapsam:"dis", yer_id:"Roma",
   etiket:["papalik","askeri","kriz","konu-askeri","konu-siyasi"],
   d:"İmparator V. Karl'ın maaşı ödenmemiş İspanyol-Alman paralı askerleri Roma'ya girip şehri günlerce yağmaladı, binlerce kişiyi öldürdü; Papa VII. Clement Castel Sant'Angelo'ya sığınmak zorunda kaldı. Olay, Rönesans Roma'sının ihtişamının fiilen sona erdiği tarih olarak anılır ve papalığın İtalyan Savaşları'ndaki bağımsız siyasetinin sonunu getirdi.",
-  kaynak:"Treccani, Dizionario di Storia, 'Sacco di Roma' (gövdesi WebFetch ile okundu): \"L'attacco alla città, che mise a rischio la vita del pontefice, il quale si salvò rifugiandosi in Castel Sant'Angelo, iniziò il 6 maggio 1527\"" },
+  kaynak:"Treccani, Dizionario di Storia, 'Sacco di Roma': \"L'attacco alla città, che mise a rischio la vita del pontefice, il quale si salvò rifugiandosi in Castel Sant'Angelo, iniziò il 6 maggio 1527\"", ic_not_kaynak:"(gövdesi WebFetch ile okundu)" },
 
 { kimlik:"m-011124", devlet:"papalik", t:"1545-12-13", b:"Trent Konsili'nin açılması", tur:"din", onem:5, dunya:5, kapsam:"dis", yer_id:"",
   etiket:["papalik","din","reform","konu-din","konu-islahat"],
   d:"Katolik kilisesi, Reform karşısındaki doktriner ve kurumsal cevabını on sekiz yıl sürecek bu konsille şekillendirmeye başladı — Kutsal Kitap'ın yorum tekeli, ayin biçimi, ruhban eğitimi ve endülüjans uygulamaları burada yeniden tanımlandı. Konsil, Katolik Avrupa'nın sonraki üç yüzyıllık dinî çerçevesini kurdu.",
-  kaynak:"Encyclopaedia Britannica, 'Council of Trent' (WebSearch ile alıntılandı): \"opened on December 13, 1545, and closed on December 4, 1563, after twenty-five formal sessions\"; Treccani 'dicembre 1545' ay/yılını doğrudan fetch ile doğruladı", yer_id:"Trento" },
+  kaynak:"Encyclopaedia Britannica, 'Council of Trent': \"opened on December 13, 1545, and closed on December 4, 1563, after twenty-five formal sessions\"; Treccani 'dicembre 1545' ay/yılını doğrudan fetch ile doğruladı", ic_not_kaynak:"(WebSearch ile alıntılandı)", yer_id:"Trento" },
 
 { kimlik:"m-011415", devlet:"papalik", t:"1563-12-04", b:"Trent Konsili'nin kapanması", tur:"din", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["papalik","din","reform","konu-din","konu-islahat"],
   d:"Konsilin son oturumu Papa IV. Pius döneminde tamamlandı; kararları sonraki papalarca resmî kilise doktrini olarak onaylandı ve Karşı-Reform'un temel metni hâline geldi.",
-  kaynak:"Treccani, 'Concilio di Trento' (gövdesi WebFetch ile okundu): kapanışın \"4 dicembre 1563\" tarihinde \"proclamata\" edildiği belirtiliyor", yer_id:"Trento" },
+  kaynak:"Treccani, 'Concilio di Trento': kapanışın \"4 dicembre 1563\" tarihinde \"proclamata\" edildiği belirtiliyor", ic_not_kaynak:"(gövdesi WebFetch ile okundu)", yer_id:"Trento" },
 
 { kimlik:"m-011954", devlet:"papalik", t:"1600-02-17", b:"Giordano Bruno'nun yakılması", tur:"din", onem:3, dunya:3, kapsam:"ic", yer_id:"Roma",
   etiket:["papalik","din","bilim","konu-bilim","konu-din"],
@@ -189,7 +189,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-012320", devlet:"papalik", t:"1633-06-22", b:"Galileo Galilei'nin Roma Engizisyonu'nca mahkûm edilmesi", tur:"bilim", onem:4, dunya:4, kapsam:"ic", yer_id:"Roma",
   etiket:["papalik","bilim","din","konu-bilim","konu-din"],
   d:"Galileo, Güneş merkezli evren modelini savunduğu için \"şiddetle sapkınlıktan şüpheli\" bulundu, görüşlerinden vazgeçmeye ve ev hapsinde yaşamaya mahkûm edildi. Dava, kilisenin bilimsel otoriteyle ilişkisinin en çok anılan kırılma noktası oldu ve üç yüz elli yıl sonra (1992) Vatikan resmen özür diledi.",
-  kaynak:"Treccani, 'Galileo Galilei' (gövdesi WebFetch ile okundu): \"La mattina del 22 giugno 1633 fu condotto in una sala del convento di Santa Maria sopra Minerva a Roma e fu fatto inginocchiare durante la lettura della sentenza che lo condannava all'incarcerazione\"" },
+  kaynak:"Treccani, 'Galileo Galilei': \"La mattina del 22 giugno 1633 fu condotto in una sala del convento di Santa Maria sopra Minerva a Roma e fu fatto inginocchiare durante la lettura della sentenza che lo condannava all'incarcerazione\"", ic_not_kaynak:"(gövdesi WebFetch ile okundu)" },
 
 { kimlik:"m-014333", devlet:"papalik", t:"1798-02-15", b:"Roma Cumhuriyeti'nin ilanı — Papa VI. Pius'un sürgünü", tur:"isgal", onem:5, dunya:3, kapsam:"dis", yer_id:"Roma",
   etiket:["papalik","kriz","isgal","konu-askeri","konu-siyasi","konu-demografi"],
@@ -229,7 +229,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-015961", devletler:["papalik","italya"], t:"1870-09-20", b:"Roma'nın işgali — Papalık Devleti'nin dünyevî iktidarının sonu", tur:"son", onem:5, dunya:5, kapsam:"dis", yer_id:"Roma",
   etiket:["papalik","isgal","milliyetcilik","konu-askeri","konu-siyasi"],
   d:"Fransa'nın Sedan'da yenilip Roma garnizonunu çekmesinden bir ay sonra İtalyan Krallığı orduları Porta Pia'dan gedik açıp şehre girdi; Papa IX. Pius direnmeyip kendini \"Vatikan mahpusu\" ilan etti. On bir yüzyıllık Papalık Devleti'nin dünyevî hükümranlığı sona erdi ve İtalyan birleşmesi fiilen tamamlandı — Roma sorunu ancak 1929 Laterano Antlaşmaları'yla çözülecekti.",
-  kaynak:"Treccani, Dizionario di Storia, 'Questione romana' (gövdesi WebFetch ile okundu): \"Il 20 sett. 1870 le truppe italiane entrarono a Roma\"; tarih data/devletler.js `papalik` (t:) ve `italya` embedded kronolojisiyle birebir uyumlu" },
+  kaynak:"Treccani, Dizionario di Storia, 'Questione romana': \"Il 20 sett. 1870 le truppe italiane entrarono a Roma\"", ic_not_kaynak:"(gövdesi WebFetch ile okundu) | tarih data/devletler.js `papalik` (t:) ve `italya` embedded kronolojisiyle birebir uyumlu" },
 
 { kimlik:"m-015985", devlet:"italya", t:"1871-05-13", b:"Garanti Kanunu — Papa'nın statüsünün tek taraflı düzenlenmesi", tur:"kanun", onem:3, dunya:2, kapsam:"ic", yer_id:"Roma",
   etiket:["papalik","idari","konu-idari","konu-hukuk"],
@@ -243,7 +243,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-007675", devlet:"napoli", t:"1282-03-30", b:"Sicilya Akşamı — eski Sicilya Krallığı'nın ikiye bölünmesi", tur:"isyan", onem:5, dunya:5, kapsam:"dis", yer_id:"Palermo",
   etiket:["napoli","isyan","toprak-kayip","konu-askeri","konu-isyan"],
   d:"Palermo'da akşam ayini çanları çalarken patlak veren halk ayaklanması, adadaki Fransız Anjou garnizonunu birkaç hafta içinde katletti; Sicilyalılar tacı Aragon Kralı III. Peter'e teklif etti. İsyan, eski Sicilya Krallığı'nı kalıcı biçimde ikiye böldü: ada Aragon hanedanına geçti, Napoli merkezli anakara Anjou hanedanında kaldı — Akdeniz güç dengesini Aragon lehine değiştiren epokal bir kırılmadır.",
-  kaynak:"Encyclopaedia Britannica, 'Sicilian Vespers' (WebSearch ile alıntılandı): \"a riot that took place in a church outside Palermo at the hour of vespers on Easter Monday, March 30, 1282 ... The people of Palermo followed suit and massacred 2,000 French inhabitants of the city the night of March 30-31\"; tarih data/devletler.js `napoli` embedded kronolojisiyle birebir uyumlu" },
+  kaynak:"Encyclopaedia Britannica, 'Sicilian Vespers': \"a riot that took place in a church outside Palermo at the hour of vespers on Easter Monday, March 30, 1282 ... The people of Palermo followed suit and massacred 2,000 French inhabitants of the city the night of March 30-31\"", ic_not_kaynak:"(WebSearch ile alıntılandı) | tarih data/devletler.js `napoli` embedded kronolojisiyle birebir uyumlu" },
 
 { kimlik:"m-007678", devlet:"napoli", t:"1282-08-30", b:"III. Peter'ın Sicilya'ya çıkıp taç giymesi", tur:"hukumdar", onem:4, dunya:3, kapsam:"dis", yer_id:"Palermo",
   etiket:["napoli","hanedan","konu-hanedan"],
@@ -278,7 +278,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-010267", devlet:"napoli", t:"1495-02-22", b:"Charles VIII'in Napoli'ye girmesi — İtalyan Savaşları'nın açılışı", tur:"isgal", onem:5, dunya:5, kapsam:"dis", yer_id:"Napoli",
   etiket:["napoli","isgal","askeri","konu-askeri"],
   d:"Fransa Kralı VIII. Charles, Napoli tahtı üzerindeki Anjou iddiasını öne sürerek İtalya'yı boydan boya geçip Napoli'ye girdi ve kendini kral ilan etti. Girişi kısa sürdü — bir İtalyan Ligi bir yıl içinde onu geri çekilmeye zorladı — ama olay, altmış beş yıl sürecek İtalyan Savaşları'nı başlattı ve İtalya'yı Fransız-İspanyol-Habsburg rekabetinin savaş alanına çevirdi.",
-  kaynak:"Encyclopaedia Britannica, 'Charles VIII' (WebSearch ile alıntılandı): \"Charles entered Naples in triumph on Feb. 22, 1495, and was crowned there on May 12\"" },
+  kaynak:"Encyclopaedia Britannica, 'Charles VIII': \"Charles entered Naples in triumph on Feb. 22, 1495, and was crowned there on May 12\"", ic_not_kaynak:"(WebSearch ile alıntılandı)" },
 
 { kimlik:"m-010271", devlet:"napoli", t:"1495-07-06", b:"Fornovo Savaşı — İtalyan Ligi'nin Fransızları geri püskürtmesi", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["napoli","askeri","konu-askeri"],
@@ -330,10 +330,10 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"Kardinal Fabrizio Ruffo'nun topladığı köylü milisi (Sanfedisti — \"kutsal iman ordusu\"), Parthenopean Cumhuriyeti'ni bastırıp Bourbon hanedanının dönüşünü sağladı; cumhuriyetçilere yönelik kanlı bir infaz dalgası izledi.",
   kaynak:"Treccani, DBI, Fabrizio Ruffo, https://www.treccani.it/enciclopedia/fabrizio-ruffo_(Dizionario-Biografico)/ — okunan: 13 giugno 1799 Napoli'ye saldırı" },
 
-{ kimlik:"m-014518", devlet:"napoli", t:"1806-03-30", b:"Napolyon'un Napoli'yi işgal etmesi", tur:"isgal", onem:4, dunya:3, kapsam:"dis", yer_id:"Napoli",
+{ kimlik:"m-014518", devlet:"napoli", t:"1806-03-30", b:"Joseph Bonaparte Napoli kralı oldu", tur:"hukumdar", onem:4, dunya:3, kapsam:"dis", yer_id:"Napoli",
   etiket:["napoli","isgal","hanedan","konu-askeri","konu-hanedan"],
-  d:"Napolyon'un ordusu krallığı işgal edince Bourbon hanedanı Sicilya'ya sürüldü; Napolyon önce ağabeyi Joseph Bonaparte'ı, sonra kız kardeşinin kocası Joachim Murat'ı Napoli tahtına oturttu. Krallık böylece bir Fransız vasal devletine dönüştü.",
-  kaynak:"data/devletler.js `napoli` embedded kronoloji: \"Napolyon'un ordusu krallığı işgal etti, Bourbon hanedanını Sicilya'ya sürüp ağabeyi Joseph Bonaparte'ı (sonra Joachim Murat'ı) tahta oturttu\"", ic_not:"17.12 EMRELIC K5-KALAN [celiski]: 30 Mart 1806 işgal günü değil: DBI'ye göre ordu Ocak 1806'da sınırı geçti, Joseph 15 Şubat'ta Napoli'ye girdi; Tulard tacı 31 Mart 1806'ya koyuyor. Enciclopedia Italiana (1933) 30 Mart'tan itibaren yönettiğini yazıyor; yani 30 Mart krallık tarihi. [k2: J. Tulard, Dictionnaire Napoléon, 1999, II, s. 85-86, https://www.napoleon.org/en/history-of-the-two-empires/biographies/bonaparte-joseph/]" },
+  d:"1806 başında Napolyon'un ordusu krallığı işgal edince Bourbon hanedanı Sicilya'ya sürüldü; Napolyon önce ağabeyi Joseph Bonaparte'ı, sonra kız kardeşinin kocası Joachim Murat'ı Napoli tahtına oturttu. Krallık böylece bir Fransız vasal devletine dönüştü.",
+  kaynak:"data/devletler.js `napoli` embedded kronoloji: \"Napolyon'un ordusu krallığı işgal etti, Bourbon hanedanını Sicilya'ya sürüp ağabeyi Joseph Bonaparte'ı (sonra Joachim Murat'ı) tahta oturttu\"", ic_not:"17.12 EMRELIC K5-KALAN [celiski]: 30 Mart 1806 işgal günü değil: DBI'ye göre ordu Ocak 1806'da sınırı geçti, Joseph 15 Şubat'ta Napoli'ye girdi; Tulard tacı 31 Mart 1806'ya koyuyor. Enciclopedia Italiana (1933) 30 Mart'tan itibaren yönettiğini yazıyor; yani 30 Mart krallık tarihi. [k2: J. Tulard, Dictionnaire Napoléon, 1999, II, s. 85-86, https://www.napoleon.org/en/history-of-the-two-empires/biographies/bonaparte-joseph/] | 17.12 P6: başlık «Napolyon'un Napoli'yi işgal etmesi» → «Joseph Bonaparte Napoli kralı oldu» (gün aynı). 30 Mart krallık tarihidir: Enciclopedia Italiana (1933) ve Tulard (31 Mart); işgal Ocak-15 Şubat 1806 (DBI, Scirocco)" },
 
 { kimlik:"m-014772", devlet:"napoli", t:"1815-05-20", b:"Joachim Murat'ın yenilgisi — Napolyoncu Napoli'nin sonu", tur:"son", onem:4, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["napoli","askeri","konu-askeri","konu-siyasi"],
@@ -358,12 +358,12 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-015694", devlet:"napoli", t:"1860-05-11", b:"Garibaldi'nin Bin'i Marsala'ya çıkar", tur:"isgal", onem:5, dunya:4, ic_not_dunya:"KRON-DUNYA-BOLGE-1109: 5→4 — İtalyan birliği için çağ açan madde 1861-03-17 (5); sefer adımları 4", kapsam:"dis", yer_id:"",
   etiket:["napoli","milliyetcilik","askeri","konu-askeri","konu-siyasi"],
   d:"Giuseppe Garibaldi, Cenova'dan yola çıkan yaklaşık bin gönüllü kızıl gömlekliyle Sicilya'nın batı kıyısındaki Marsala'ya çıkarma yaptı; bu küçük sefer, İki Sicilya Krallığı'nı birkaç ay içinde çökertip İtalyan birleşmesini geri döndürülemez hâle getirecekti — Risorgimento'nun en simgesel askeri harekâtıdır.", ic_not_d:"Marsala yerleşim veri tabanında kayıtlı değil.",
-  kaynak:"Treccani, Dizionario di Storia, 'Spedizione dei Mille' (gövdesi WebFetch ile okundu): \"sbarcarono a Marsala l'11 maggio 1860\"", yer_kon:[37.799,12.436] },
+  kaynak:"Treccani, Dizionario di Storia, 'Spedizione dei Mille': \"sbarcarono a Marsala l'11 maggio 1860\"", ic_not_kaynak:"(gövdesi WebFetch ile okundu)", yer_kon:[37.799,12.436] },
 
 { kimlik:"m-015695", devlet:"napoli", t:"1860-05-15", b:"Calatafimi Savaşı — Bin'in ilk zaferi", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["napoli","askeri","milliyetcilik","konu-askeri","konu-siyasi"],
   d:"Sayıca çok üstün Bourbon kuvvetlerine karşı Garibaldi'nin gönüllüleri Calatafimi'de ilk zaferini kazandı; \"Burada ya İtalya'yı yaratırız ya ölürüz\" sözü bu savaşa atfedilir ve sefer boyunca moral kaynağı oldu.",
-  kaynak:"Treccani, Dizionario di Storia, 'Spedizione dei Mille' (gövdesi WebFetch ile okundu): \"Il giorno dopo le truppe borboniche erano battute in un durissimo scontro a Calatafimi\" (14 Mayıs Salemi diktatörlük ilanının ertesi günü, yani 15 Mayıs)", yer_kon:[37.914,12.861] },
+  kaynak:"Treccani, Dizionario di Storia, 'Spedizione dei Mille': \"Il giorno dopo le truppe borboniche erano battute in un durissimo scontro a Calatafimi\" (14 Mayıs Salemi diktatörlük ilanının ertesi günü, yani 15 Mayıs)", ic_not_kaynak:"(gövdesi WebFetch ile okundu)", yer_kon:[37.914,12.861] },
 
 { kimlik:"m-015696", devlet:"napoli", t:"1860-05-27", b:"Palermo ayaklanması ve Garibaldi'nin şehre girmesi", tur:"isgal", onem:4, dunya:4, kapsam:"dis", yer_id:"Palermo",
   etiket:["napoli","askeri","milliyetcilik","konu-askeri","konu-siyasi","konu-isyan"],
@@ -438,7 +438,7 @@ window.KRONOLOJI_COK_ITALYA = [
   ic_not_gun:"HAKEM (LAB 15.12.2026, Ç-LAB-1215-5 kapandı): 29 Mayıs fetih günüdür, Galata'nın bağlanma günü değil. TDV GALATA (İ. Ortaylı, c.13 s.303-307) ahidnâme '857 Cemâziyelevveli sonlarında (1453 Haziran başları)'; Cemâziyelevvel 857 = 12 Mayıs–10 Haziran 1453 (tablo) ∩ Haziran → 1453-06-01; İnalcık, Ottoman Galata 1453-1553 (2010) özeti 'ahd-name of June 1, 1453'. Karar 1453-06-01; t taşıma (çeviri anahtarı + kırılma ±30 gün) yazıcı işi, borç.",
   etiket:["ceneviz","toprak-kayip","kriz","konu-askeri","konu-siyasi"],
   d:"II. Mehmed'in İstanbul'u fethiyle, Haliç karşısındaki Ceneviz kolonisi Galata (Pera) tarafsızlığını koruyamayıp teslim oldu; Osmanlı yönetimi kolonizasyon ayrıcalıklarının çoğunu tanısa da, cumhuriyetin Boğaz'daki bağımsız siyasî varlığı fiilen sona erdi. Bu, Cenova'nın Doğu Akdeniz koloni ağının çözülüşünün ilk büyük halkasıdır.",
-  kaynak:"TDV İslâm Ansiklopedisi, 'Galata' (Fatih ahidnâmesi, 857 Cemâziyelevvel sonu = 1453 Haziran başı); `dunya` hizalaması 5 korundu", ic_not_t:"UMIT 15.12.2026 (koordinatör görevi, A1): t 1453-05-29 → 1453-06-01. Eski gün İstanbul'un fetih gününün (29 Mayıs) devralınmasıydı; Galata teslimi ayrı olay: TDV 'Galata' maddesi Fatih ahidnâmesini 857 Cemâziyelevvel sonu (Haziran başı) verir. 1 Haziran = 'Haziran başı' için ayın ilk günü (tam gün TDV'de yok, hicrî sonu 7-8 Haziran'a düşebilir; yaklaşıklık beyanlı). Ikinci bağımsız akademik kaynak okunmadı. Ikiz kayıtlar DOKUNULMADI: m-009731 (kronoloji_italya_sehir.js, anahtarların teslimi 1453-05-29, TDV 'Ceneviz' 29 Mayıs okuması) ve m-024586 (devletler.js galata-pera künye, 1453-05-29): bu ikisi teslim günü, m-009727 ise ahidnâme/bağlanma. Künye t (devletler.js galata-pera 1453-05-29) ve ceviri_*: KRONOLOJI_ITALYA:1453-05-29 anahtarı yok (grep 0), çeviri dizini değişikliği gerekmiyor; kapı ölçer.", yer_id:"İstanbul" },
+  kaynak:"TDV İslâm Ansiklopedisi, 'Galata' (Fatih ahidnâmesi, 857 Cemâziyelevvel sonu = 1453 Haziran başı)", ic_not_kaynak:"`dunya` hizalaması 5 korundu", ic_not_t:"UMIT 15.12.2026 (koordinatör görevi, A1): t 1453-05-29 → 1453-06-01. Eski gün İstanbul'un fetih gününün (29 Mayıs) devralınmasıydı; Galata teslimi ayrı olay: TDV 'Galata' maddesi Fatih ahidnâmesini 857 Cemâziyelevvel sonu (Haziran başı) verir. 1 Haziran = 'Haziran başı' için ayın ilk günü (tam gün TDV'de yok, hicrî sonu 7-8 Haziran'a düşebilir; yaklaşıklık beyanlı). Ikinci bağımsız akademik kaynak okunmadı. Ikiz kayıtlar DOKUNULMADI: m-009731 (kronoloji_italya_sehir.js, anahtarların teslimi 1453-05-29, TDV 'Ceneviz' 29 Mayıs okuması) ve m-024586 (devletler.js galata-pera künye, 1453-05-29): bu ikisi teslim günü, m-009727 ise ahidnâme/bağlanma. Künye t (devletler.js galata-pera 1453-05-29) ve ceviri_*: KRONOLOJI_ITALYA:1453-05-29 anahtarı yok (grep 0), çeviri dizini değişikliği gerekmiyor; kapı ölçer.", yer_id:"İstanbul" },
 
 { kimlik:"m-009757", devlet:"cenova", t:"1455-01-01", b:"Sakız Adası'nın Maona şirketi idaresine geçmesi", tur:"idari", onem:3, dunya:2, kapsam:"ic", yer_id:"",
   etiket:["ceneviz","ekonomi","konu-idari","konu-ekonomi"],
@@ -463,7 +463,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-011456", devlet:"cenova", t:"1566-04-14", b:"Sakız Adası'nın Osmanlı'ya ilhakı — son Ege kolonisinin kaybı", tur:"toprak-kayip", onem:5, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["ceneviz","toprak-kayip","konu-askeri"],
   d:"Kaptan-ı Derya Piyale Paşa'nın donanması Sakız'ı işgal edip Giustiniani ailesinin iki asırlık Maona idaresine son verdi; Cenova'nın Doğu Akdeniz'deki son kolonisi de böylece kayboldu ve cumhuriyet artık yalnızca Ligurya kıyısı ve Korsika'ya sıkışmış bir güç hâline geldi.",
-  kaynak:"TDV İslâm Ansiklopedisi, 'Sakız Adası' (gövdesi WebFetch ile okundu, slug `sakiz-adasi` canlı): \"Kaptanıderyâ Piyâle Paşa tarafından çatışma olmaksızın zaptedildi. Cenevizliler İstanbul'a gönderildi (24 Ramazan 973 / 14 Nisan 1566) ... Bu fetihle Sakız'da 220 yıl süren Maona hâkimiyeti son buldu\"; data/devletler.js `cenova` embedded kronolojisiyle birebir uyumlu", yer_id:"Sakız" },
+  kaynak:"TDV İslâm Ansiklopedisi, 'Sakız Adası': \"Kaptanıderyâ Piyâle Paşa tarafından çatışma olmaksızın zaptedildi. Cenevizliler İstanbul'a gönderildi (24 Ramazan 973 / 14 Nisan 1566) ... Bu fetihle Sakız'da 220 yıl süren Maona hâkimiyeti son buldu\"", ic_not_kaynak:"(gövdesi WebFetch ile okundu, slug `sakiz-adasi` canlı) | data/devletler.js `cenova` embedded kronolojisiyle birebir uyumlu", yer_id:"Sakız" },
 
 { kimlik:"m-012848", devlet:"cenova", t:"1684-05-17", b:"Fransız donanmasının Cenova'yı bombalaması", tur:"kriz", onem:3, dunya:2, kapsam:"dis", yer_id:"Cenova",
   etiket:["ceneviz","askeri","kriz","konu-askeri","konu-siyasi"],
@@ -488,7 +488,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-014780", devlet:"sardinya-piyemonte", t:"1815-06-09", b:"Viyana Kongresi — Cenova'nın Sardinya-Piyemonte'ye katılması", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis", yer_id:"Cenova",
   etiket:["ceneviz","diplomasi","konu-askeri","konu-diplomasi"],
   d:"Viyana Kongresi Nihaî Senedi, kısa ömürlü bağımsız cumhuriyet ilanını (1814) tanımayıp Cenova'yı doğrudan Savoya hanedanının Sardinya-Piyemonte Krallığı'na kattı; şehir bir asrı aşkın süre bu krallığın en önemli liman kenti olarak kalacaktı.",
-  kaynak:"Encyclopaedia Britannica, 'Italy — The restoration period' (WebSearch ile alıntılandı): \"His kingdom was later restored, with the addition of Genoa, by the Final Act of the Congress of Vienna (June 9, 1815) ... the Vienna settlement dismantled the three aristocratic republics of Venice, Genoa, and Lucca; it strengthened Piedmont\"" },
+  kaynak:"Encyclopaedia Britannica, 'Italy — The restoration period': \"His kingdom was later restored, with the addition of Genoa, by the Final Act of the Congress of Vienna (June 9, 1815) ... the Vienna settlement dismantled the three aristocratic republics of Venice, Genoa, and Lucca; it strengthened Piedmont\"", ic_not_kaynak:"(WebSearch ile alıntılandı)" },
 
 // ══════════════════════════════════════════════════════════════════
 // IV. MİLANO DÜKALIĞI (Milano) — Visconti-Sforza
@@ -547,7 +547,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-010585", devlet:"milano-dukaligi", t:"1515-09-13", b:"Marignano Savaşı — Fransa'nın Milano'yu geri alması", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["milano","askeri","toprak-kayip","konu-askeri"],
   d:"Yeni Fransa Kralı I. François, iki gün süren kanlı bir savaşta İsviçreli paralı askerleri yenip Milano Kalesi'ni ele geçirdi; dükalık yeniden Fransız kontrolüne girdi. Savaş, dönemin en ağır kayıplı çarpışmalarından biri olarak \"devlerin savaşı\" diye anıldı.",
-  kaynak:"Encyclopaedia Britannica, 'Battle of Marignano' (WebSearch ile alıntılandı): \"The Battle of Marignano (Sept. 13-14, 1515) was a French victory over a Swiss army in the first Italian campaign of Francis I of France ... the battle resulted in the French recovery of Milan\"", yer_kon:[45.359,9.323] },
+  kaynak:"Encyclopaedia Britannica, 'Battle of Marignano': \"The Battle of Marignano (Sept. 13-14, 1515) was a French victory over a Swiss army in the first Italian campaign of Francis I of France ... the battle resulted in the French recovery of Milan\"", ic_not_kaynak:"(WebSearch ile alıntılandı)", yer_kon:[45.359,9.323] },
 
 { kimlik:"m-010742", devlet:"milano-dukaligi", t:"1521-11-19", b:"İmparator-Papa ittifakının Fransızları Milano'dan çıkarması", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"Milano",
   etiket:["milano","askeri","konu-askeri"],
@@ -557,7 +557,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-010797", devlet:"milano-dukaligi", t:"1525-02-24", b:"Pavia Savaşı — Fransa Kralı'nın esir düşmesi", tur:"savas", onem:5, dunya:5, kapsam:"dis", yer_id:"",
   etiket:["milano","askeri","toprak-kayip","konu-askeri"],
   d:"İmparator V. Karl'ın kuvvetleri, Milano'yu geri almaya çalışan I. François'in ordusunu Pavia'da imha etti; kralın kendisi esir düştü. Savaş, Habsburg üstünlüğünün İtalya'da kesin biçimde tesis edildiği dönüm noktasıdır ve Avrupa güç dengesini bir nesil boyunca V. Karl lehine değiştirdi.",
-  kaynak:"Encyclopaedia Britannica, 'Battle of Pavia' (WebSearch ile alıntılandı): \"The Battle of Pavia on February 24, 1525, resulted in the annihilation of the French army and the capture of King Francis I by Habsburg forces\"", yer_kon:[45.185,9.156] },
+  kaynak:"Encyclopaedia Britannica, 'Battle of Pavia': \"The Battle of Pavia on February 24, 1525, resulted in the annihilation of the French army and the capture of King Francis I by Habsburg forces\"", ic_not_kaynak:"(WebSearch ile alıntılandı)", yer_kon:[45.185,9.156] },
 
 { kimlik:"m-010970", devlet:"milano-dukaligi", t:"1535-11-01", b:"Son Sforza dükünün ölümü — Milano'nun İspanyol tacına katılması", tur:"bolunme", onem:5, dunya:4, kapsam:"dis", yer_id:"Milano",
   etiket:["milano","hanedan","toprak-kayip","konu-askeri","konu-siyasi","konu-kisiler","konu-hanedan"],
@@ -567,7 +567,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-011362", devlet:"milano-dukaligi", t:"1559-04-03", b:"Cateau-Cambrésis Antlaşması — İspanyol Milano'sunun teyidi", tur:"antlasma", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["milano","antlasma","diplomasi","konu-diplomasi"],
   d:"Fransa'yı İtalyan Savaşları'ndan kesin olarak çekilmeye zorlayan antlaşma, İspanya'nın Milano ve Napoli üzerindeki hâkimiyetini uluslararası hukukta tescil etti; altmış beş yıl süren savaşlar dönemi böylece kapandı ve İtalya'da bir buçuk asır sürecek İspanyol üstünlüğü dönemi başladı.",
-  kaynak:"Encyclopaedia Britannica, 'Peace of Cateau-Cambrésis' (WebSearch ile alıntılandı): \"The Peace of Cateau-Cambrésis (April 3, 1559) was an agreement marking the end of the 65-year (1494-1559) struggle between France and Spain for the control of Italy, leaving Habsburg Spain the dominant power there for the next 150 years ... Henry also restored Corsica to Genoa and renounced his hereditary claim to Milan\"", yer_kon:[50.101,3.545] },
+  kaynak:"Encyclopaedia Britannica, 'Peace of Cateau-Cambrésis': \"The Peace of Cateau-Cambrésis (April 3, 1559) was an agreement marking the end of the 65-year (1494-1559) struggle between France and Spain for the control of Italy, leaving Habsburg Spain the dominant power there for the next 150 years ... Henry also restored Corsica to Genoa and renounced his hereditary claim to Milan\"", ic_not_kaynak:"(WebSearch ile alıntılandı)", yer_kon:[50.101,3.545] },
 
 { kimlik:"m-012270", devlet:"milano-dukaligi", t:"1630-01-01", b:"Milano vebası", tur:"salgin", onem:3, dunya:2, kapsam:"ic", yer_id:"Milano",
   etiket:["milano","kriz","konu-siyasi","afet","afet-salgin"],
@@ -597,7 +597,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-014768", devlet:"milano-dukaligi", t:"1815-04-07", b:"Lombardiya-Venedik Krallığı'nın Avusturya'ya bağlanması", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis", yer_id:"Milano",
   etiket:["milano","diplomasi","toprak-kayip","konu-askeri","konu-diplomasi"],
   d:"Viyana Kongresi, Milano ve Venedik'i birleştirip Avusturya İmparatorluğu'na bağlı özerk bir Lombardiya-Venedik Krallığı olarak yeniden düzenledi; bu düzenleme, otuz beş yıl sonra İtalyan milliyetçi hareketinin en büyük hedef tahtası hâline gelecekti.",
-  kaynak:"Encyclopaedia Britannica, 'Italy — The restoration period' (WebSearch ile alıntılandı): \"Austria was compensated with Lombardy and Venice ... according to the Final Act of the congress, Francis I of Austria also became king of Lombardy-Venetia. On April 7, 1815, Francis I proclaimed the formation of the kingdom of Lombardy-Venetia\"; toprak devri Nihaî Senet'le (9 Haziran 1815) tescillendi, krallık ilanı 7 Nisan 1815'tir" },
+  kaynak:"Encyclopaedia Britannica, 'Italy — The restoration period': \"Austria was compensated with Lombardy and Venice ... according to the Final Act of the congress, Francis I of Austria also became king of Lombardy-Venetia. On April 7, 1815, Francis I proclaimed the formation of the kingdom of Lombardy-Venetia\"; toprak devri Nihaî Senet'le (9 Haziran 1815) tescillendi, krallık ilanı 7 Nisan 1815'tir", ic_not_kaynak:"(WebSearch ile alıntılandı)" },
 
 { kimlik:"m-015441", devlet:"milano-dukaligi", t:"1848-03-18", b:"Milano'nun Beş Günü — Avusturya garnizonuna karşı ayaklanma", tur:"isyan", onem:4, dunya:3, kapsam:"ic", yer_id:"Milano",
   etiket:["milano","isyan","milliyetcilik","konu-siyasi","konu-isyan"],
@@ -656,7 +656,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-009527", devlet:"floransa", t:"1436-03-25", b:"Floransa Katedrali kubbesinin açılışı", tur:"mimari", onem:4, dunya:4, kapsam:"ic", yer_id:"Floransa",
   etiket:["floransa","mimari","kultur","imar","konu-kultur","konu-imar"],
   d:"Filippo Brunelleschi'nin, Roma'dan beri hiçbir mimarın çözemediği kadar geniş bir açıklığı iskelesiz kubbeyle örtme problemini yeni bir çifte-kabuk tekniğiyle çözmesiyle inşa edilen kubbe, Papa IV. Eugenius tarafından resmen açılıp katedral kutsandı. Yapı, mühendislik tarihinde bir dönüm noktası ve Floransa Rönesansı'nın en görünür simgesi oldu.",
-  kaynak:"Opera di Santa Maria del Fiore (Floransa Katedrali'nin resmî kurumu, WebFetch ile okundu): \"Il 25 marzo 1436 veniva consacrata Santa Maria del Fiore\" (Papa IV. Eugenius tarafından); Encyclopaedia Britannica 'The Duomo' (WebSearch): \"The completed structure was consecrated in 1436\" — Treccani'de bu tarihi doğrudan veren sayfa bulunamadı, doğrulama kurumsal kaynak+Britannica ile yapıldı" },
+  kaynak:"Opera di Santa Maria del Fiore (Floransa Katedrali'nin resmî kurumu, WebFetch ile okundu): \"Il 25 marzo 1436 veniva consacrata Santa Maria del Fiore\" (Papa IV. Eugenius tarafından); Encyclopaedia Britannica 'The Duomo': \"The completed structure was consecrated in 1436\" — Treccani'de bu tarihi doğrudan veren sayfa bulunamadı, doğrulama kurumsal kaynak+Britannica ile yapıldı", ic_not_kaynak:"(WebSearch)" },
 
 { kimlik:"m-009560", devlet:"floransa", t:"1439-07-06", b:"Floransa Konsili — Doğu-Batı kilise birliği bildirisi", tur:"din", onem:4, dunya:4, kapsam:"dis", yer_id:"Floransa",
   etiket:["floransa","din","diplomasi","konu-diplomasi","konu-din"],
@@ -797,10 +797,10 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"Meşru (evlilik-içi) bir varis bırakmadan ölen dük Alfonso II'nin ardından Papa VIII. Clement, feodal hukuku gerekçe göstererek Ferrara'yı doğrudan Papalık Devleti'ne kattı; Este hanedanı payitahtını kuzeydeki Modena'ya taşımak zorunda kaldı.",
   kaynak:"data/devletler.js `ferrara` embedded kronoloji: \"Ferrara, meşru varis yokluğuyla Papalık Devleti'ne ilhak edildi, hanedan Modena'ya çekildi\"", yer_id:"Ferrara", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-64) BULUNDU, tek kaynak, çift teyit YOK: (yıl); 1598; \"La devoluzione del ducato alla Chiesa (1598)\"; T ferrara/ [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
 
-{ kimlik:"m-015653", devlet:"ferrara", t:"1859-01-01", b:"Modena'nın Sardinya-Piyemonte'ye katılması", tur:"birlesme", onem:5, dunya:3, kapsam:"ic", yer_id:"",
+{ kimlik:"m-015653", devlet:"ferrara", t:"1860-03-18", b:"Modena'nın Sardinya-Piyemonte'ye katılması", tur:"birlesme", onem:5, dunya:3, kapsam:"ic", yer_id:"",
   etiket:["ferrara","este","milliyetcilik","son","konu-siyasi"],
   d:"II. Bağımsızlık Savaşı'nın yarattığı devrimci dalgada Modena'daki Este dükü tahtından indirildi ve bölge halkoylamasıyla Sardinya-Piyemonte'ye katıldı; altı asırlık Este hanedanlığı böylece son buldu.",
-  kaynak:"data/devletler.js `ferrara` (t:\"1859-01-01\"): \"İtalyan birleşme hareketiyle Modena da Sardinya-Piyemonte'ye katıldı\"", yer_id:"Modena", ic_not:"16.12 MAC OKUYUCU K5 [celiski]: Mac okuyucu (K5, E-65) FARKLI GÜN/YIL, tek kaynak, çift teyit YOK: (yıl); Sardinya'ya katılım plebisitle Mart 1860 (1859: dük ayrıldı, Farini diktatörlüğü); \"per il plebiscito del marzo 1860\"; EI Modena, T modena_(Enciclopedia-Italiana)/ [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir] ÖNERİ (uygulanmadı, karar KASA/Emre): atlas günü DEĞİŞTİRİLMEDİ (tek kaynak farkı → CELISKI-DEFTERI); ikinci bağımsız kaynak gelirse düzelt" },
+  kaynak:"Dizionario Biografico degli Italiani, «Farini, Luigi Carlo», https://www.treccani.it/enciclopedia/luigi-carlo-farini_(Dizionario-Biografico)/: plebisit 11-12 Mart 1860, sonuç 18 Mart'ta krala sunuldu · Treccani, Modena (yerleşim zinciri, 1860-03-18)", yer_id:"Modena", ic_not:"17.12 P6: eski 1859-01-01 → 1860-03-18 (eski Ferrara künye ucundan devralınmıştı; plebisit Mart 1860; Modena yerleşim kırılması zaten 1860-03-18). || 16.12 MAC OKUYUCU K5 [celiski]: Mac okuyucu (K5, E-65) FARKLI GÜN/YIL, tek kaynak, çift teyit YOK: (yıl); Sardinya'ya katılım plebisitle Mart 1860 (1859: dük ayrıldı, Farini diktatörlüğü); \"per il plebiscito del marzo 1860\"; EI Modena, T modena_(Enciclopedia-Italiana)/ [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir] ÖNERİ (uygulanmadı, karar KASA/Emre): atlas günü DEĞİŞTİRİLMEDİ (tek kaynak farkı → CELISKI-DEFTERI); ikinci bağımsız kaynak gelirse düzelt" },
 
 // ══════════════════════════════════════════════════════════════════
 // VII. SAVOYA → SARDİNYA-PİYEMONTE KRALLIĞI → İTALYA KRALLIĞI (Torino → Roma)
@@ -899,7 +899,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-015733", devletler:["sardinya-piyemonte","italya"], t:"1861-03-17", b:"İtalya Krallığı'nın ilanı", tur:"kurulus", onem:5, dunya:5, kapsam:"ic", yer_id:"Torino",
   etiket:["italya-birlik","milliyetcilik","kurulus","konu-siyasi"],
   d:"Torino'da toplanan yeni parlamento, II. Vittorio Emanuele'yi birleşik İtalya Krallığı'nın kralı ilan etti — unvanını \"II. Vittorio Emanuele\" olarak koruyarak (Sardinya kralı sayısını sürdürerek) Piyemonte'nin öncü rolünü simgeledi. On üç asır sonra İtalyan yarımadası (Venedik ve Roma hariç) ilk kez tek bir devlet çatısı altında birleşti.",
-  kaynak:"Treccani, 'Vittorio Emanuele II re d'Italia' (L'Unificazione, gövdesi WebFetch ile okundu): \"il 17 marzo 1861, venne proclamato dal primo Parlamento italiano re d'Italia\"; tarih data/devletler.js `italya` (f:) ile birebir uyumlu" },
+  kaynak:"Treccani, 'Vittorio Emanuele II re d'Italia' (L'Unificazione, gövdesi WebFetch ile okundu): \"il 17 marzo 1861, venne proclamato dal primo Parlamento italiano re d'Italia\"", ic_not_kaynak:"tarih data/devletler.js `italya` (f:) ile birebir uyumlu" },
 
 { kimlik:"m-015741", devlet:"italya", t:"1861-06-06", b:"Cavour'un ölümü", tur:"olum", onem:4, dunya:2, kapsam:"ic", yer_id:"Torino",
   etiket:["italya-birlik","siyaset","konu-siyasi","konu-kisiler"],
@@ -969,7 +969,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-016852", devlet:"italya", t:"1912-10-18", b:"Uşi (Ouchy/Lozan) Antlaşması", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["italya-birlik","antlasma","kolonyalizm","konu-siyasi","konu-diplomasi"],
   d:"Osmanlı Devleti, Balkan Savaşı'nın patlak vermesiyle iki cepheli savaşı sürdüremeyeceğini görüp İsviçre'nin Uşi şehrinde imzalanan antlaşmayla Trablusgarp ve Bingazi'yi İtalya'ya bıraktı; Kuzey Afrika'daki son Osmanlı toprağı böylece kaybedildi.",
-  kaynak:"TDV `trablusgarp` (gövdesi okundu): \"1912'de İsviçre'nin Uşi (Ouchy/Lozan) şehrinde yapılan antlaşma ile Osmanlı Devleti, Afrika'daki bu son vilâyetini İtalya'ya terkettiğini kabul etti\" — WebFetch ile doğrulandı; tarih data/devletler.js `italya` ve `oniki-ada-italyan` embedded kronolojisiyle birebir uyumlu", yer_id:"Lozan" },
+  kaynak:"TDV `trablusgarp` (gövdesi okundu): \"1912'de İsviçre'nin Uşi (Ouchy/Lozan) şehrinde yapılan antlaşma ile Osmanlı Devleti, Afrika'daki bu son vilâyetini İtalya'ya terkettiğini kabul etti\" — WebFetch ile doğrulandı", ic_not_kaynak:"tarih data/devletler.js `italya` ve `oniki-ada-italyan` embedded kronolojisiyle birebir uyumlu", yer_id:"Lozan" },
 
 { kimlik:"m-016963", devlet:"italya", t:"1914-08-03", b:"Tarafsızlık ilanı", tur:"diplomasi", onem:4, dunya:3, kapsam:"dis", yer_id:"Roma",
   etiket:["italya-birlik","diplomasi","konu-diplomasi"],
@@ -979,12 +979,12 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-017055", devlet:"italya", t:"1915-04-26", b:"Londra Gizli Antlaşması", tur:"antlasma", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["italya-birlik","antlasma","diplomasi","konu-diplomasi"],
   d:"İtalya, İtilaf Devletleri ile gizlice imzaladığı antlaşmada Trentino, Güney Tirol, Trieste, İstria ve Dalmaçya'nın büyük kısmını vaat edilmesi karşılığında bir ay içinde İtilaf saflarında savaşa girmeyi kabul etti; bu vaatlerin savaş sonunda ancak kısmen tutulması, faşizmin yükselişini besleyecek \"sakatlanmış zafer\" söyleminin temelini atacaktı.",
-  kaynak:"Treccani, Dizionario Biografico, 'Sonnino, Sidney Costantino, barone' (gövdesi WebFetch ile okundu): \"portò l'Italia in guerra a fianco dell'Intesa con la firma del Patto di Londra (26 apr. 1915)\"", yer_id:"Londra" },
+  kaynak:"Treccani, Dizionario Biografico, 'Sonnino, Sidney Costantino, barone': \"portò l'Italia in guerra a fianco dell'Intesa con la firma del Patto di Londra (26 apr. 1915)\"", ic_not_kaynak:"(gövdesi WebFetch ile okundu)", yer_id:"Londra" },
 
 { kimlik:"m-017062", devlet:"italya", t:"1915-05-23", b:"Avusturya-Macaristan'a savaş ilanı", tur:"savas", onem:5, dunya:5, kapsam:"dis", yer_id:"Roma",
   etiket:["italya-birlik","askeri","ittifak","konu-askeri","konu-diplomasi"],
   d:"İtalya, Londra Antlaşması'ndaki taahhüdünü yerine getirip eski müttefiki Avusturya-Macaristan'a savaş ilan etti; Almanya'ya karşı savaş ilanı ise ancak 1916'da gelecekti. İtalya böylece I. Dünya Savaşı'na fiilen girdi ve Alp cephesinde üç yıl sürecek yıpratıcı bir mevzi savaşı başladı.",
-  kaynak:"Treccani, Dizionario Biografico, 'Avarna, Giuseppe, duca di Gualtieri' (gövdesi WebFetch ile okundu): \"il 23, secondo le istruzioni del governo, consegnava a Burian la dichiarazione di guerra dell'Italia\" (Viyana büyükelçisi Avarna'nın Avusturya Dışişleri Bakanı'na savaş ilanını teslim ettiği gün); tarih data/devletler.js `italya` embedded kronolojisiyle birebir uyumlu" },
+  kaynak:"Treccani, Dizionario Biografico, 'Avarna, Giuseppe, duca di Gualtieri': \"il 23, secondo le istruzioni del governo, consegnava a Burian la dichiarazione di guerra dell'Italia\" (Viyana büyükelçisi Avarna'nın Avusturya Dışişleri Bakanı'na savaş ilanını teslim ettiği gün)", ic_not_kaynak:"(gövdesi WebFetch ile okundu) | tarih data/devletler.js `italya` embedded kronolojisiyle birebir uyumlu" },
 
 { kimlik:"m-017234", devlet:"italya", t:"1917-10-24", b:"Caporetto Bozgunu", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["italya-birlik","askeri","konu-askeri"],
@@ -1014,7 +1014,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-017717", devlet:"italya", t:"1922-10-28", b:"Roma Yürüyüşü — Mussolini'nin iktidara gelişi", tur:"darbe", onem:5, dunya:5, kapsam:"ic", yer_id:"Roma",
   etiket:["italya-birlik","kriz","siyaset","darbe-askeri","konu-siyasi","konu-darbe"],
   d:"Binlerce Kara Gömlekli faşist milis, Benito Mussolini önderliğinde Roma'ya doğru yürüyüşe geçti; Kral III. Vittorio Emanuele, sıkıyönetim ilan edip orduyla müdahale etmek yerine iki gün sonra Mussolini'yi hükümeti kurmaya davet etti. Tek bir silah patlamadan gerçekleşen bu iktidar devri, İtalya'da yirmi bir yıl sürecek faşist rejimin başlangıcı ve 20. yüzyıl Avrupa siyasetinin en dönüştürücü olaylarından biri oldu.",
-  kaynak:"Treccani, Dizionario di Storia, 'Marcia su Roma' (gövdesi WebFetch ile okundu): \"Manifestazione di carattere eversivo, organizzata dal Partito nazionale fascista il 28 ottobre 1922\"; Mussolini fiilen 30 Ekim'de Roma'ya ulaştı, Yürüyüş'ün kendisi ve kralın hükümet kurma daveti 28-29 Ekim'dedir" },
+  kaynak:"Treccani, Dizionario di Storia, 'Marcia su Roma': \"Manifestazione di carattere eversivo, organizzata dal Partito nazionale fascista il 28 ottobre 1922\"; Mussolini fiilen 30 Ekim'de Roma'ya ulaştı, Yürüyüş'ün kendisi ve kralın hükümet kurma daveti 28-29 Ekim'dedir", ic_not_kaynak:"(gövdesi WebFetch ile okundu)" },
 
 // ══════════════════════════════════════════════════════════════════
 // VIII. RÖNESANS, BİLİM VE SANAT — kova dengesini düzeltmek için eklenen kesit

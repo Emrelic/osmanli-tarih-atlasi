@@ -126,7 +126,7 @@ window.KRONOLOJI_ALTINORDA = [
   etiket:["askeri","siyaset","idari","konu-askeri","konu-siyasi","konu-idari","konu-isyan"],
   yer_id:"Tver",
   d:"Tver'de Altın Orda'ya karşı çıkan büyük isyan, Moskova'nın da katıldığı bir Moğol misillemesiyle bastırıldı ve Özbek Han büyük knezlik yarlığını İvan Danilovich'e (İvan Kalita) verdi.", ic_not_d:"🔴 Bu maddenin ağırlığı Altın Orda için değil, SONUCU içindir: han, Rus knezlikleri arasında Moskova'yı seçerek kendi eliyle ilerideki rakibini büyüttü. Moskova'nın Rus topraklarının siyasî merkezi hâline gelişi bu yarlıkla başlar (bkz. [[moskova]], [[rusya]]).",
-  kaynak:"TDV, madde: ozbek-han (1327 Tver isyanı, İvan Danilovich); data/devletler.js moskova künyesi" },
+  kaynak:"TDV, madde: ozbek-han (1327 Tver isyanı, İvan Danilovich)", ic_not_kaynak:"data/devletler.js moskova künyesi" },
 
 { kimlik:"m-008208", t:"1333-01-01", b:"İbn Battûta Saray'ı ve Kefe'yi gördü — hanlığın zirvesindeki şehir hayatının tanıklığı", tur:"kultur", onem:3, dunya:2, kapsam:"ic",
   etiket:["kultur","sosyal","ekonomi","konu-kisiler","konu-ekonomi","konu-kultur","konu-imar","konu-sosyal"],
@@ -174,7 +174,7 @@ window.KRONOLOJI_ALTINORDA = [
   etiket:["askeri","toprak-kayip","konu-askeri"],
   yer_id:"",
   d:"Batı Deşt-i Kıpçak'ın hâkimi Mamay Mirza, Don'a dökülen Nepryadva boyundaki Kulikovo sahasında Moskova Knezi Dmitri'ye yenildi. Askerî sonucu kalıcı olmadı — iki yıl sonra Toktamış Moskova'yı yakıp haracı yeniden dayattı — ama Rus tarihyazımı bu günü Tatar boyunduruğuna direnişin sembolik başlangıcı sayar.", ic_not_d:"🔴 Altın Orda açısından asıl önemi şudur: yenilen han değil bir BEYDİ, ve yenilgisi Toktamış'a kapıyı açtı. yer_id boş: muharebe sahasının atlasta yerleşim kaydı yok (aynı olay `kronoloji_rusya.js`te de yer_id'siz).",
-  kaynak:"TDV, madde: toktamis-han — '8 Eylül 1380 tarihinde Kulikovskaya savaşında Ruslar'a yenilerek Kırım'a dönen ... Mamay Mirza'; dunya:2 kronoloji_rusya.js:83'ten OKUNDU" },
+  kaynak:"TDV, madde: toktamis-han — '8 Eylül 1380 tarihinde Kulikovskaya savaşında Ruslar'a yenilerek Kırım'a dönen ... Mamay Mirza'", ic_not_kaynak:"dunya:2 kronoloji_rusya.js:83'ten OKUNDU" },
 
 { kimlik:"m-008765", odak_yer:["Donets bozkırı"], t:"1380-01-01", b:"Toktamış, Kalka boyunda Mamay'ı yendi — yirmi yıllık kargaşa sona erdi, devlet yeniden birleşti", tur:"savas", onem:5, dunya:3, kapsam:"ic",
   etiket:["askeri","siyaset","ic-savas","konu-askeri","konu-siyasi","konu-isyan"],
@@ -186,7 +186,7 @@ window.KRONOLOJI_ALTINORDA = [
   etiket:["askeri","yagma","toprak-kazanc","konu-askeri"],
   yer_id:"Moskova",
   d:"Toktamış Han 23-26 Ağustos 1382'de Moskova'yı kuşattı, şehri hile ile ele geçirip yaktı ve büyük ganimetle döndü. Kulikovo'nun kazanımları böylece iki yıl içinde silindi: Rus knezlikleri yeniden haraca bağlandı. Altın Orda tarihinde bu, hanlığın Rusya üzerindeki hâkimiyetini son kez askerî güçle tesis ettiği andır.",
-  kaynak:"TDV, madde: toktamis-han — '23-26 Ağustos 1382'; dunya:2 kronoloji_rusya.js:88'den OKUNDU" },
+  kaynak:"TDV, madde: toktamis-han — '23-26 Ağustos 1382'", ic_not_kaynak:"dunya:2 kronoloji_rusya.js:88'den OKUNDU" },
 
 { kimlik:"m-008812", t:"1383-01-01", b:"Kefe surların dışına taştı, yeni bir dış sur çevrildi — koloninin büyümesi", tur:"ekonomi", onem:2, dunya:1, kapsam:"ic",
   etiket:["ekonomi","mimari","sehircilik","imar","konu-ekonomi","konu-imar"],
@@ -282,7 +282,7 @@ window.KRONOLOJI_ALTINORDA = [
   etiket:["siyaset","bolunme","toprak-kayip","konu-askeri","konu-siyasi"],
   yer_id:"Eski Kırım (Solhat)",
   d:"Hacı Giray, Altın Orda'dan bağımsızlığını ilân ederek Kırım Hanlığı'nı kurdu. Ayrılan parçaların en uzun ömürlüsü budur: Kırım 1783'e kadar yaşayacak, 1475'ten sonra Osmanlı himayesine girerek Altın Orda mirasının Akdeniz dünyasına bağlanan kolu olacaktır.", ic_not_d:"📌 Bu dosya Kırım'ı buradan sonra yalnız Altın Orda'ya/Büyük Orda'ya DOKUNDUĞU yerde anar; hanlığın kendi kronolojisi `data/kronoloji_kirim.js`tedir (bkz. [[kirim]]).",
-  kaynak:"TDV, madde: kirim; data/devletler.js kirim künyesi; dunya:3 kronoloji_kirim.js:63'ten OKUNDU" },
+  kaynak:"TDV, madde: kirim", ic_not_kaynak:"data/devletler.js kirim künyesi | dunya:3 kronoloji_kirim.js:63'ten OKUNDU" },
 
 { kimlik:"m-009871", t:"1465-01-01", b:"Ahmed Han tahta çıktı — Büyük Orda'yı son kez toparlama girişimi", tur:"hukumdar", onem:4, dunya:2, kapsam:"ic",
   etiket:["siyaset","hukumdar","konu-siyasi","konu-hanedan"],
@@ -300,7 +300,7 @@ window.KRONOLOJI_ALTINORDA = [
   etiket:["askeri","ekonomi","toprak-kayip","konu-askeri","konu-ekonomi"],
   yer_id:"Kefe",
   d:"Gedik Ahmed Paşa komutasındaki yüz parçalık Osmanlı donanması Haziran 1475'te Kefe'yi ve Ceneviz kıyı kolonilerini fethetti. İki yüz yıldır Kıpçak bozkırını Akdeniz'e bağlayan İtalyan ticaret ağı böylece sona erdi ve Karadeniz bir Osmanlı içdenizine dönüştü. Altın Orda'nın ardılları için sonuç kesindir: kuzey bozkırının dünya ticaretine açılan kapısı artık İstanbul'un elindedir.",
-  kaynak:"TDV, madde: kefe — Haziran 1475: Gedik Ahmed Paşa 100 gemilik donanmayla fetheder; dunya:4 kronoloji_kirim.js:93'ten OKUNDU" },
+  kaynak:"TDV, madde: kefe — Haziran 1475: Gedik Ahmed Paşa 100 gemilik donanmayla fetheder", ic_not_kaynak:"dunya:4 kronoloji_kirim.js:93'ten OKUNDU" },
 
 { kimlik:"m-010017", t:"1476-01-01", b:"Büyük Orda hanı Seyyid Ahmed Kırım'ı istilâ etti — ayrılan parçayı geri alma girişimi", tur:"savas", onem:3, dunya:2, kapsam:"dis",
   etiket:["askeri","siyaset","konu-askeri","konu-siyasi"],

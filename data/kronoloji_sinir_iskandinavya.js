@@ -33,7 +33,7 @@ window.KRONOLOJI_SINIR_ISKANDINAVYA = [
   etiket:["sinir","antlasma","toprak-kayip","konu-siyasi","isvec","rusya"],
   d:"1741'de Villmanstrand'da yenilen İsveç, Åbo Antlaşması'yla Kymi nehrinin doğusundaki toprakları (Lappeenranta dahil) Rusya'ya bıraktı. Nystad (1721) Lappeenranta'yı İsveç'te bırakmıştı; kasaba 1743'ten Rusya'ya aittir.",
   ic_not_d:"Önceki zincir Lappeenranta'yı 1721-08-30'da (Nystad'ın Jülyen günü) Rusya'ya veriyordu; Nystad yalnız Viipuri ve Käkisalmi çevresini devretti. Düzeltildi.",
-  kaynak:"Store norske leksikon, «Lappeenranta» https://snl.no/Lappeenranta — «Byen tilhørte Russland i årene 1743–1811»; Åbo Antlaşması günü: data/kronoloji_isvec.js (1743-08-18)." },
+  kaynak:"Store norske leksikon, «Lappeenranta» https://snl.no/Lappeenranta — «Byen tilhørte Russland i årene 1743–1811»", ic_not_kaynak:"Åbo Antlaşması günü: data/kronoloji_isvec.js (1743-08-18)." },
 { kimlik:"m-014656", odak_yer:["Viipuri (Vyborg)","Lappeenranta"], t:"1811-12-23", devlet:"finlandiya-buyuk-dukaligi", devletler:["finlandiya-buyuk-dukaligi","rusya"],
   b:"Eski Finlandiya (Viipuri ili) Finlandiya Büyük Dükalığı'na bağlandı", tur:"birlesme", onem:3, dunya:1, kapsam:"dis", yer_id:"Viipuri (Vyborg)",
   etiket:["sinir","birlesme","konu-siyasi","finlandiya-buyuk-dukaligi","rusya"],

@@ -37,7 +37,7 @@ window.EKOKUMA_D1_OSM_B1 = [
 
 { id:"tartisma-irakeyn-1534-bagdat-mi-tebriz-mi", tur:"tartisma",
   baslik:"Irakeyn Seferi: İbrahim Paşa önce Bağdat'a mı gidecekti, neden Tebriz'e döndü?",
-  olay:["1534-12-04|Bağdat'ın fethi — Irakeyn Seferi"],
+  olay:["1534-11-28|Bağdat'ın fethi — Irakeyn Seferi"],
   kisa:"Halep'te kışlayan serdar İbrahim Paşa'nın ilk planı Bağdat'tı; arşivdeki raporlar Bağdat'ın sağlam ve zahireli olduğunu gösterir, kroniklere göre serdar Diyarbekir'de fikir değiştirip Tebriz'e yürüdü.",
   metin:"Gökbilgin'in yayımladığı tarihsiz bir raporunda Süleyman Paşa serdara, Bağdat hâkimi Tekeli Mehmed Han'ın 3-4 yıllık zahire topladığını, kalenin çok sağlam olduğunu, aman ile alınamazsa cebehaneye 3-4 bin kazma ve kürek gerektiğini yazar; acele etmeden Musul'da beklemeyi önerir. Şahın nerede olduğu ise kesin bilinmiyordu: Horasan'da Özbeklerle uğraştığı söylenir, haber teyit edilemezdi. İbrahim Paşa 7 Nisan 1534'te Halep'ten Diyarbekir'e çıktı. Kronikler (Tabakāt ü'l-Memâlik'ten itibaren) onun Bağdat yerine Tebriz'e Diyarbekir'de İskender Çelebi ve Ulama Paşa'nın tesiriyle yöneldiğini söyler; serdarın Haziran 1534 arzı ise Bitlis'in ele geçtiğini ve 'doğu diyarını' almaya azmettiğini bildirir.",
   kesinlik:"tartismali",
@@ -47,7 +47,7 @@ window.EKOKUMA_D1_OSM_B1 = [
 
 { id:"tartisma-irakeyn-1534-sah-gerek-padisahi-cagirma", tur:"tartisma",
   baslik:"“Şaha şah gerek”: İbrahim Paşa padişahı neden, ne zaman sefere çağırdı?",
-  olay:["1534-12-04|Bağdat'ın fethi — Irakeyn Seferi"],
+  olay:["1534-11-28|Bağdat'ın fethi — Irakeyn Seferi"],
   kisa:"Kroniklere göre ordudaki endişe ve “şaha şah gerek” söylentisi serdarı padişahı çağırmaya zorladı; serdarın kendi arzı ise padişahın hareket tarihini daha Halep'ten çıkarken belirlediğini gösterir.",
   metin:"Gökbilgin'e göre kaynaklar, Azerbaycan'a yönelince bazı kaleler alındıktan sonra askerin arasında endişe doğduğunu ve “şaha şah gerek” denmeye başlandığını, bu yüzden İbrahim Paşa'nın padişahı çağırdığını anlatır. Oysa serdarın 7 Nisan 1534 arzı, padişahın Zilkâde başında (14 Mayıs 1534) Anadolu'ya yönelmesini uygun gördüğünü ve hareket gününü o tarihte tespit ettiğini gösterir; Gökbilgin bunu kroniklerin anlatısına ihtiyat gerektiren belge sayar. Temmuz sonunda serdar padişahın kışı Diyarbekir'de geçirmesini önerdi; Şah Tahmasb'ın Meyâne'ye geldiğini öğrenince (Rebîülevvel 941, Eylül 1534) fikrini değiştirip padişahı acele çağırdı. Ağustos 1534 başı tarihli fermanda Kanunî ona geniş yetki vermişti.",
   kesinlik:"tartismali",
@@ -57,7 +57,7 @@ window.EKOKUMA_D1_OSM_B1 = [
 
 { id:"tartisma-irakeyn-1534-sefer-gerekcesi-mektup-van", tur:"tartisma",
   baslik:"“Sefer din gayretidir”: İbrahim Paşa'nın Safevi emirine mektubu ve Van'daki katliam",
-  olay:["1534-12-04|Bağdat'ın fethi — Irakeyn Seferi"],
+  olay:["1534-11-28|Bağdat'ın fethi — Irakeyn Seferi"],
   kisa:"Serdar, Safevi sultanı Menteşe'ye yazdığı mektupta seferin gerçek nedenini “gayret-i dîn”e bağladı ve barış teklifini Van'daki bir olaya yükleyerek reddetti.",
   metin:"Gökbilgin'in yayımladığı eksik bir mektupta İbrahim Paşa, Safevi devletinin önde gelen emiri Menteşe Sultan'a şöyle cevap verir: Menteşe seferin halka eziyet getirdiğini ve şahla sulh yapılmasını öne sürmüştür; serdar ise seferin asıl sebebinin yalnızca dinî gayret ve ilk halifelerin hâkimiyeti olduğunu yazar, Tebriz olayının ardından bu defa Van olayının sorumluluğunun da şaha yüklenmesi gerektiğini ekler. Mektuba göre Kanunî Bağdat'tayken Şah Tahmasb Van kalesine gelmiş, yeminle muhafızları dışarı çıkarmış ve onları kılıçtan geçirtmişti. Mektup Bağdat dönüşü veya 1535 baharında yazılmış olmalıdır; son kısmı kopuktur.",
   kesinlik:"iddia",

@@ -61,7 +61,7 @@ window.EKOKUMA_D1_OSM_B3 = [
 // ── BAĞDAT 1534 (3) ────────────────────────────────────────────────────────
 { id:"savas-hikayesi-irakeyn-1534-tebrizden-bagdada-kar-ve-top", tur:"savas-hikayesi",
   baslik:"Tebriz'den Bağdat'a: kaçan şah, kar ve toprağa gömülen toplar",
-  olay:["1534-12-04|Bağdat'ın fethi — Irakeyn Seferi"],
+  olay:["1534-11-28|Bağdat'ın fethi — Irakeyn Seferi"],
   kisa:"Şah Tahmasb temas vermeden çekilirken Osmanlı ordusu kar ve soğukla yıprandı; Kılıç'a göre 10 Kasım 1534'te yüz kadar büyük top gömüldü ve ordu doğrudan Bağdat'a yöneldi.",
   metin:"Kılıç'a göre Şah Tahmasb, geçmişten ders alıp yiyecek, içecek ve yakacak bırakmadan çekilerek ve temas vermeyerek Osmanlı ordusunu yıpratma taktiğini sefer boyunca sürdürdü. Sultaniye'de kar ve soğuk başlamış, Ebher yakınında çıkan telaşta askerler baskın var sanıp birbirine girmişti. Ekim'in son haftasında padişah şahı kovalamaktan vazgeçip kışı Bağdat'ta geçirmeye, yazın şahla yeniden savaşmaya karar verdi. Kılıç, 10 Kasım 1534'te yüz kadar büyük topun kundaklarının yakılıp toprağa gömüldüğünü; 19 Kasım'da Şimran'da (Dokuz Ölüm Nehri) 'belki binlerce' insan ve hayvanın boğulduğunu yazar.",
   kesinlik:"tartismali",
@@ -71,7 +71,7 @@ window.EKOKUMA_D1_OSM_B3 = [
 
 { id:"sebep-sonuc-bagdat-1534-kansiz-teslim", tur:"sebep-sonuc",
   baslik:"Bağdat'ın düşüşü: vali şehri boşalttı, anahtarlar 29 Kasım'da padişaha verildi",
-  olay:["1534-12-04|Bağdat'ın fethi — Irakeyn Seferi"],
+  olay:["1534-11-28|Bağdat'ın fethi — Irakeyn Seferi"],
   kisa:"Kılıç'a göre Bağdat Beylerbeyi Tekelü Mehmed Han 16 Kasım 1534'te teslime hazır olduklarını bildirip şehri direnmeden boşalttı; İbrahim Paşa 28 Kasım'da girdi, anahtarlar 29'unda, padişah 30'unda ulaştı.",
   metin:"Kılıç'a göre Kanunî 16 Kasım 1534'te Kasr-ı Şîrîn'i geçip Hanikin konağına geldiğinde, Bağdat Beylerbeyi Tekelü Mehmed Han'ın adamı Hoca Hüseyin gelip şehrin teslime hazır olduğunu bildirdi. Vali, şahtan aldığı emirle hiç direnmeden ailesi ve eşyasıyla gemilerle çıkıp Basra ve Dizful yoluyla Şiraz'a gitti. Yağma ve tahribi önlemek için 22 Kasım'da öncü kuvvetle gönderilen İbrahim Paşa 28 Kasım'da şehre kansız ve valisiz girdi; kale burçlarına Osmanlı bayrakları çekildi. Emîr-i âlem Câfer Bey anahtarları 29 Kasım'da padişaha verdi. Kanunî 30 Kasım'da büyük törenle şehre girdi, 7 Aralık'ta ordugâhtan şehre taşınıp kışlamaya başladı.",
   kesinlik:"kesin",
@@ -81,7 +81,7 @@ window.EKOKUMA_D1_OSM_B3 = [
 
 { id:"sebep-sonuc-bagdat-1534-ebu-hanife-turbesi-ilk-is", tur:"sebep-sonuc",
   baslik:"Bağdat'a girmeden Ebû Hanîfe'nin kabrine: Kanunî'nin ilk adımları",
-  olay:["1534-12-04|Bağdat'ın fethi — Irakeyn Seferi"],
+  olay:["1534-11-28|Bağdat'ın fethi — Irakeyn Seferi"],
   kisa:"Kılıç'a göre Kanunî Bağdat'a girmeden önce İmâm-ı Âzam'ın kabrini ziyaret edip türbe yaptırdı, sonra Mûsâ Kâzım ve Abdülkadir Geylânî türbelerini onarttı; yazar bunu Sünnî ve Şiî halkı memnun eden bir adım sayar.",
   metin:"Kılıç'a göre padişah Bağdat'a girmeden önce, orduyu şehre sokmadan, askerin tümüyle İmâm-ı Âzam Ebû Hanîfe'nin mezarını ziyaret edip dua etti; kabri buldurup çini ile süslü bir türbe ve cami yapılmasını emretti. Sonra İmam Mûsâ Kâzım ve Abdülkadir Geylânî türbelerini ziyaret edip kubbe ve onarımlarını yaptırdı; sonraki aylarda Kûfe, Kerbelâ ve Necef'teki Ehl-i Beyt makamlarını da ziyaret edip onarttı. Kılıç bu adımların hem Sünnî hem Şiî halkı memnun ettiğini, şehrin yağma ve talanını önlediğini yazar; bu değerlendirme yazarın yorumudur.",
   kesinlik:"kesin",

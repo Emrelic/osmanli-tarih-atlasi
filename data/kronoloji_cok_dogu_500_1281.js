@@ -534,7 +534,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "sui"
   ],
   "d": "Son Chen hükümdarı Chen Shubao, Sui ordusunun Jiankang'ı almasından sonra esir edilerek Chang'an'a götürüldü. Güney Çin böylece üç buçuk yüzyıl sonra ilk kez kuzeyle birleşti.",
-  "kaynak": "Yao Silian, Chen shu (636), juan 6 «Houzhu ji» (禎明三年): «三年春正月乙丑朔 … 及夜，為隋軍所執 … 三月己巳，入于長安» — https://zh.wikisource.org/wiki/陳書/卷6 | Not: «三月己巳» ibaresi DEVLET_LISTESI kaydından (denetim/dogu/DEVLET_LISTESI_dogu.json) taşındı; satır ayrıca doğrulanmadı",
+  "kaynak": "Yao Silian, Chen shu (636), juan 6 «Houzhu ji» (禎明三年): «三年春正月乙丑朔 … 及夜，為隋軍所執 … 三月己巳，入于長安» — https://zh.wikisource.org/wiki/陳書/卷6 | Not: «三月己巳» ibaresi DEVLET_LISTESI kaydından taşındı; satır ayrıca doğrulanmadı", "ic_not_kaynak":"(denetim/dogu/DEVLET_LISTESI_dogu.json)",
   "gun": "禎明三年三月 (己巳; gün çevrilmedi)",
   "kesinlik": "ay",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. Ay hassasiyeti: Çin 3. ayının başı."
@@ -907,7 +907,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "tibet-imparatorlugu"
   ],
   "d": "Yarlung hanedanının soyundan gelen Songtsen Gampo (Çin kaynaklarında Qizong Nongzan) 629'da hükümdar oldu; Çin kaynakları onu \"yürekli ve yetenekli\" diye anar ve \"Batı bölgesi devletlerinin ona boyun eğdiğini\" yazar. Devlet onun döneminde Tibet imparatorluğuna dönüştü.",
-  "kaynak": "Britannica, «Srong-brtsan-sgam-po»: «was a Tibetan king (crowned 629) who extended his dominion to include Nepal and parts of India and China» — atıf; açılmadı (mevcut data/kronoloji_cok_ms1_1000_asya.js kaydındaki alıntı) | Ouyang Xiu - Song Qi, Xin Tang shu (1060), juan 216 shang «Tubo shang»: «其後有君長曰瘕悉董摩，董摩生佗土度，佗土生揭利失若，揭利生勃弄若，勃弄生詎素若，詎素生論贊索，論贊生棄宗弄贊 … 西域諸國共臣之» — https://zh.wikisource.org/wiki/新唐書/卷216上",
+  "kaynak": "Britannica, «Srong-brtsan-sgam-po»: «was a Tibetan king (crowned 629) who extended his dominion to include Nepal and parts of India and China» — atıf; açılmadı | Ouyang Xiu - Song Qi, Xin Tang shu (1060), juan 216 shang «Tubo shang»: «其後有君長曰瘕悉董摩，董摩生佗土度，佗土生揭利失若，揭利生勃弄若，勃弄生詎素若，詎素生論贊索，論贊生棄宗弄贊 … 西域諸國共臣之» — https://zh.wikisource.org/wiki/新唐書/卷216上", "ic_not_kaynak":"(mevcut data/kronoloji_cok_ms1_1000_asya.js kaydındaki alıntı)",
   "ic_not_ham_gun":"629 (yıl; gün kaynaktan alınmadı)", "gun": "629 (yalnız yıl biliniyor)",
   "kesinlik": "yil",
   "ic_not": "Britannica tarihi (629) mevcut MS1 kaydından devralındı; Xin Tang shu soy kütüğünü verir ama taç giyme yılı yazmaz. TDV «Tibet»: «VII. yüzyılda Srong Btsan Sgam Po adında yetenekli bir kral … başşehir Lhasa kuruldu» (yıl vermez). Çelişki: iskelet 627 / tubo künyesi 618."
@@ -12676,7 +12676,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Aralığın başı yazıldı."
  },
  { "kimlik":"m-006370", "odak_yer":["Gaur"], 
-  "t": "1203-01-01",
+  "t": "1204-01-01",
   "b": "Muhammed Bahtiyâr Halacî Bengal'i fethetti (Gaur/Lakhnautî)",
   "tur": "toprak-kazanc",
   "onem": 4,
@@ -12692,9 +12692,9 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   ],
   "d": "Bengal'in Müslümanlarca fethi, Gurlu komutanı Türk Muhammed Bahtiyâr Halacî tarafından gerçekleştirildi; Sena hanedanı Bengal'deki üstünlüğünü yitirdi.",
   "kaynak": "Azmi Özcan, «Bengal», TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/bengal (22.10.2026'da okundu), «Bengal»: \"Bengal’in müslümanlar tarafından fethi, 1203-1204 yıllarında Türk kumandanı Muhammed Bahtiyâr Halacî tarafından gerçekleştirilmiştir\"",
-  "gun": "1203-1204 (TDV)",
+  "gun": "1204 (yalnız yıl; TDV 1203-1204)",
   "kesinlik": "yil",
-  "ic_not": "TDV aralık verir (1203-1204); aralığın başı yazıldı."
+  "ic_not": "TDV aralık verir (1203-1204); aralığın başı yazıldı. | HAKEM 17.12 (HAVVA): gün 1203-01-01 -> 1204-01-01. Kaynak: Eaton, The Rise of Islam and the Bengal Frontier (1993) giriş ve böl.1; Fuad, İSTEM 20/40 (2022) s.473-482 (yalnız yıl)."
  },
  { kimlik:"m-006443", odak_yer:["Gauhâtî (Guwahati)"],
   "t": "1205-01-01",
@@ -15150,7 +15150,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-500-1281"
   ],
-  "t": "0692-11-14",
+  "t": "0692-12-08",
   "b": "Wang Xiaojie Tibet'i yenip Kuça, Hotan, Kâşgar, Suyab'ı geri aldı",
   "tur": "savas",
   "taraflar": [
@@ -15160,9 +15160,9 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "yer": "Kuça",
   "d": "Wuwei ordusu komutanı Wang Xiaojie Tibetlileri bozup dört garnizonu geri aldı; Anxi Koruyuculuğu yeniden Kuça'ya kuruldu ve 30 bin Han askeri yerleştirildi.",
   "kaynak": "Jiu Tang shu juan 6 «Zetian ji» (Wikisource 舊唐書/卷6) (長壽元年): «冬十月，武威軍總管王孝傑大破吐蕃，復龜茲、于闐、疏勒、碎葉鎮。» · Xin Tang shu (Ouyang Xiu vd., 1060) juan 221 shang «Xiyu» (Wikisource 新唐書/卷221上): «長壽元年，武威道總管王孝傑破吐蕃，復四鎮地，置安西都護府於龜茲，以兵三萬鎮守。»",
-  "gun": "長壽元年冬十月 (ayın günü kaynakta yok)",
-  "kesinlik": "ay",
-  "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 長壽元年冬十月 ayı başı → Jülyen 0692-11-14; astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, gün-sayacı gz() ile), ±1-2 gün; Jülyen kalır (1582 öncesi)."
+  "gun": "長壽元年十月丙戌 = 8 Aralık 692 (Xin Tangshu 4; Zizhi tongjian 205)",
+  "kesinlik": "gun",
+  "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 長壽元年冬十月 ayı başı → Jülyen 0692-11-14; astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, gün-sayacı gz() ile), ±1-2 gün; Jülyen kalır (1582 öncesi).", "ic_not":"HAKEM 17.12 (HAVVA): gün 0692-11-14 -> 0692-12-08. Kaynak: Xin Tangshu 4 (十月丙戌); Zizhi tongjian 205 (冬十月丙戌)."
  },
  { "kimlik":"m-002077", "odak_yer":["Hotan"], 
   "onem": 2,
@@ -18127,7 +18127,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "ata-pueblo"
   ],
   "d": "NPS'ye göre Chaco halkının kültürel çiçeklenmesi 800'lerin ortasında başladı; 800'lerin orta ve son bölümünde Pueblo Bonito, Una Vida ve Peñasco Blanco büyük evleri inşa edildi.",
-  "kaynak": "NPS, Chaco Culture NHP, History & Culture, https://www.nps.gov/chcu/learn/historyculture/index.htm (WebFetch ile okundu) | «During the middle and late 800s, the great houses of Pueblo Bonito, Una Vida, and Peñasco Blanco were constructed» · «The cultural flowering of the Chacoan people began in the mid 800s and lasted more than 300 years.»",
+  "kaynak": "NPS, Chaco Culture NHP, History & Culture, https://www.nps.gov/chcu/learn/historyculture/index.htm | «During the middle and late 800s, the great houses of Pueblo Bonito, Una Vida, and Peñasco Blanco were constructed» · «The cultural flowering of the Chacoan people began in the mid 800s and lasted more than 300 years.»", "ic_not_kaynak":"(WebFetch ile okundu)",
   "gun": "800'lerin orta ve son bölümü",
   "kesinlik": "yuzyil",
   "yer": "Pueblo Bonito",

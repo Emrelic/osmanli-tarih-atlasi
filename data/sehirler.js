@@ -202,7 +202,7 @@ window.SEHIRLER = [
   yapilar:"55 metrelik silindir gövdeli minaresiyle Câmiu'n-Nûrî (Uluç Cami), Câmiu'l-Ümevî.",
   kaynak:"musul--irak" },
 { ad:"Bağdat",     tur:"sehir", lat:33.340, lon:44.361,
-  k:[{f:"1534-12-04",t:"1624-01-01",d:2,y:"antlasma"},{f:"1638-12-25",t:"1917-03-11",d:2,y:"kusatma"}],
+  k:[{f:"1534-11-28",t:"1624-01-01",d:2,y:"antlasma"},{f:"1638-12-25",t:"1917-03-11",d:2,y:"kusatma"}],
   koken:"Adının kökeni tartışmalıdır; yaygın görüşe göre Farsça 'Tanrı'nın ihsanı/armağanı' anlamına gelir, bazı araştırmacılara göre Ârâmîce 'koyun ağılı' anlamındadır. Halife Mansûr şehre 'Medînetüsselâm' (barış şehri) adını verdi; 'Medînetü'l-hulefâ' da kullanılan adlardandı.",
   onem:"Ticaret yollarının kesiştiği, verimli topraklara sahip bir konum; III-IV. (İslâmî) yüzyıllarda İslâm dünyasının en önemli ilim ve kültür merkeziydi — Beytülhikme'de tercüme faaliyetleri yürütüldü, Kindî ve Fârâbî gibi düşünürler burada yetişti.",
   tarihce:"Abbâsî Halifesi Mansûr tarafından 762'de kuruldu; 1534'te Kanûnî Sultan Süleyman tarafından fethedildi, 1624'te Safevî Şah Abbas tarafından işgal edildi, 1638'de Osmanlı tarafından geri alındı.",

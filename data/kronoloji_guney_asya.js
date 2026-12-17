@@ -331,7 +331,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { kimlik:"m-007916", taraflar:["racput"], t:"1303-08-26", ic_not_t:"[yalnız yıl teyitli; gün teyitsiz] P. Jackson, NCHI 3 (CUP 2010) s.~111: 703/1303 — yıl teyitli; gün sınıra bağlı (yerleşim kırılması) olduğu için korunur (KASA SALI kuyruğu, KASA 4 Kasım 2026)", b:"Çitor Kalesi Alâeddin Halacî'nin eline geçti", tur:"savas", onem:5, dunya:2, kapsam:"dis",
   etiket:["askeri","kusatma","toprak-kayip","konu-askeri"], yer_id:"Çitor (Chittorgarh)",
   d:"[Racput — Guhila/Mevâr] Racputana'nın en güçlü kalesi, aylarca süren kuşatmanın sonunda düştü ve sultan kaleyi oğlu Hızır Han'a verdi. Çitor'un ilk düşüşü, Mevâr'ın siyasî merkezini kaybettiği ve yeniden kuruluşunu dağlarda arayacağı uzun bir dönemi başlattı.",
-  kaynak:"bulunamadı — TDV'de Çitor maddesi yok (`citor` 302). Dayanak: Peter Jackson, a.g.e.; Cambridge History of India, III" },
+  kaynak:"bulunamadı — TDV'de Çitor maddesi yok. Dayanak: Peter Jackson, a.g.e.; Cambridge History of India, III", ic_not_kaynak:"(`citor` 302)" },
 
 { kimlik:"m-007994", odak_yer:["Çitor"], taraflar:["racput"], t:"1311-01-01", b:"Calor'un düşmesiyle Racputana'nın batı direnişi kırıldı", tur:"savas", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","toprak-kayip","konu-askeri"], yer_id:"",
@@ -456,7 +456,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { kimlik:"m-014822", taraflar:["racput"], t:"1818-01-06", b:"Mevâr İngilizler'le tâbilik antlaşması imzaladı", tur:"antlasma", onem:5, dunya:3, kapsam:"dis",
   etiket:["antlasma","tabiiyet","somurge","konu-siyasi","konu-diplomasi"], yer_id:"Udeypûr (Udaipur)",
   d:"[Racput — Mevâr] Maratha ve Pindârî yağmalarından bunalan Mevâr, dış siyasetini Doğu Hindistan Şirketi'ne devretti ve koruma karşılığında vergi ödemeyi kabul etti. Aynı yıl içinde Mârvâr, Bîkâner, Caypûr ve Caysalmer de benzer antlaşmalar imzaladı; Racputana bir bütün olarak İngiliz himayesine girdi.",
-  kaynak:"C. U. Aitchison, Treaties… c.III (Rajputana), Udaipur No. I (EMRELİC okuması) (https://archive.org/download/india.history.resource.84884/84884_djvu.txt) — ««Done at Delhi, this 13th day of January»» (KASA SALI kuyruğu L2-89; KASA PAZAR 4 Kasım 2026) · önceki: bulunamadı — TDV'de Racput maddesi yok. Dayanak: Cambridge History of India, V; C. U. Aitchison, Treaties, Engagements and Sanads (Racputana cildi)" },
+  kaynak:"C. U. Aitchison, Treaties… c.III (Rajputana), Udaipur No. I (https://archive.org/download/india.history.resource.84884/84884_djvu.txt) — ««Done at Delhi, this 13th day of January»» (KASA SALI kuyruğu L2-89; KASA PAZAR 4 Kasım 2026) · önceki: bulunamadı — TDV'de Racput maddesi yok. Dayanak: Cambridge History of India, V; C. U. Aitchison, Treaties, Engagements and Sanads (Racputana cildi)", ic_not_kaynak:"(EMRELİC okuması)" },
 
 { kimlik:"m-015626", taraflar:["racput"], t:"1857-06-01", b:"Racput devletleri Hindistan ayaklanmasında İngiliz idaresine bağlı kaldı", tur:"siyaset", onem:4, dunya:3, kapsam:"dis",
   etiket:["siyaset","isyan","konu-siyasi","konu-isyan"], yer_id:"Ecmîr (Ajmer)",
@@ -576,7 +576,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { kimlik:"m-014478", taraflar:["travankur","ingiliz-hindistani"], t:"1805-01-01", b:"Travankur İngilizler'le tâbilik antlaşması imzaladı", tur:"antlasma", onem:5, dunya:3, kapsam:"dis",
   etiket:["antlasma","tabiiyet","somurge","konu-siyasi","konu-diplomasi"], yer_id:"Trivandrum (Thiruvananthapuram)",
   d:"[Travankur] Yardımcı kuvvet (subsidiary alliance) düzenine bağlanan krallık, ağır bir yıllık ödeme karşılığında iç işlerinde serbest kaldı. Bağımsız dış siyaset sona erdi; Travankur, İngiliz Hindistanı'nın en büyük prensliklerinden biri olarak XX. yüzyıla girdi.",
-  kaynak:"C. U. Aitchison, Treaties, Engagements and Sanads c.X (Madras), içindekiler (EMRELİC okuması) (https://archive.org/download/in.ernet.dli.2015.206811/2015.206811.A-Collection_djvu.txt) — ««dated 12th January 1805»» (KASA SALI kuyruğu L2-84; KASA PAZAR 4 Kasım 2026) · önceki: bulunamadı — dayanak: C. U. Aitchison, Treaties, Engagements and Sanads; Cambridge History of India, V" },
+  kaynak:"C. U. Aitchison, Treaties, Engagements and Sanads c.X (Madras), içindekiler (https://archive.org/download/in.ernet.dli.2015.206811/2015.206811.A-Collection_djvu.txt) — ««dated 12th January 1805»» (KASA SALI kuyruğu L2-84; KASA PAZAR 4 Kasım 2026) · önceki: bulunamadı — dayanak: C. U. Aitchison, Treaties, Engagements and Sanads; Cambridge History of India, V", ic_not_kaynak:"(EMRELİC okuması)" },
 
 { kimlik:"m-014585", taraflar:["travankur"], t:"1809-01-11", b:"Velu Thampi Dalavâ Kundara Bildirisi'ni okuyarak İngilizler'e karşı ayaklandı", tur:"isyan", onem:5, dunya:2, kapsam:"dis",
   etiket:["isyan","direnis","konu-isyan"], yer_id:"Kolam (Quilon)",
@@ -631,7 +631,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { kimlik:"m-013150", taraflar:["manipur"], t:"1709-01-01", b:"Pamheiba (Garîb Nevâz) tahta çıktı", tur:"hukumdar", onem:5, dunya:2, kapsam:"ic",
   etiket:["hukumdar","reform","konu-hanedan","konu-islahat"], yer_id:"İmphâl (Manipûr)",
   d:"[Manipûr — Ningthouca] Kırk yıla yakın süren saltanatı Manipûr'un en güçlü dönemidir: ordu yeniden düzenlendi, Burma'ya arka arkaya seferler yapıldı ve devletin adı bu dönemde 'Manipûr' olarak yerleşti.",
-  kaynak:"Gangmumei Kamei, History of Manipur: Pre-colonial Period (archive.org, tam metin okundu): Garibaniwaza (Pamheiba) babasi Charairongba'nin olumunden 40 gun sonra Agustos 1709'da tahta cikti (Garibaniwaza bolumu, s. 239-240 civari). Yil teyitli; gun atlasta 01-01 (ay Agustos)" },
+  kaynak:"Gangmumei Kamei, History of Manipur: Pre-colonial Period (archive.org, tam metin okundu): Garibaniwaza (Pamheiba) babasi Charairongba'nin olumunden 40 gun sonra Agustos 1709'da tahta cikti (Garibaniwaza bolumu, s. 239-240 civari). Yil teyitli", ic_not_kaynak:"gun atlasta 01-01 (ay Agustos)" },
 
 { kimlik:"m-013264", taraflar:["manipur"], t:"1717-01-01", b:"Garîb Nevâz Vaişnava Hinduizmini devlet dini yaptı", tur:"din", onem:5, dunya:2, kapsam:"ic",
   etiket:["din","reform","kultur","konu-din","konu-kultur","konu-islahat"], yer_id:"İmphâl (Manipûr)",

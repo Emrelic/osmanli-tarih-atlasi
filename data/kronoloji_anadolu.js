@@ -907,11 +907,11 @@ window.KRONOLOJI_ANADOLU = [
   d:"Vezir Muînüddin Süleyman Pervâne, Tokat'ta Gökmedrese adıyla da bilinen darüşşifasını 1275 yılında yaptırdı.",
   kaynak:"bimaristan" },
 
-{ kimlik:"m-007599", taraflar:["selcuklu"], t:"1277-04-01", b:"Elbistan Savaşı: Baybars'ın Moğolları yenmesi", tur:"savas",
+{ kimlik:"m-007599", taraflar:["selcuklu"], t:"1277-04-15", b:"Elbistan Savaşı: Baybars'ın Moğolları yenmesi", tur:"savas",
   onem:4, dunya:4, kapsam:"dis", etiket:["Memlükler", "Baybars", "Moğollar", "konu-askeri"],
   yer_id:"Elbistan",
   d:"Muînüddin Pervâne'nin çağrısı üzerine Anadolu'ya gelen Memlük Sultanı Baybars, Elbistan ovasında Moğol ordusunu ağır bir yenilgiye uğrattı (Zilkade 675 / Nisan 1277) ve Kayseri'de büyük sevgi gösterileriyle karşılandı; ancak Pervâne'nin kararsız tutumu yüzünden Anadolu'yu Moğol tahakkümünden kurtarma girişimi sonuçsuz kaldı.",
-  kaynak:"selcuklular" },
+  kaynak:"selcuklular", ic_not:"HAKEM 17.12 (HAVVA): gün 1277-04-01 -> 1277-04-15. Kaynak: Fırat Üniv. SBD (DergiPark 715900): 10 Zilkade 675 / 15 Nisan 1277; Keleş, TDA 123/242 (2019) s.63-72." },
 
 { kimlik:"m-007603", taraflar:["selcuklu"], t:"1277-05-14", b:"Cimri hadisesi: Karamanoğlu'nun Konya'yı ele geçirmesi", tur:"isyan",
   onem:4, dunya:1, kapsam:"ic", etiket:["Karamanoğulları", "Cimri", "Alâeddin Siyavuş", "konu-isyan"],

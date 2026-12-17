@@ -99,7 +99,7 @@ window.KORIDOR_H2B_DUGUM = [
 
 // ───── ④ VENEDİK KOLU · Rumeli sol kol → Via Egnatia → Draç ─────
 // 🔴 koridor.js rumeli/sol#8 ile AYNI düğüm — ORADA lat:null. Veride VAR (40,7500/23,0667) ama koridor.js BENİM DEĞİL, doldurmadım; koordinatöre bildirdim (tahta M-0261)
-{id:"lanzaka",ad:"Lanzaka",y:"Lanzaka (Lagkadas)",boyar:false,tip:"baglanti-ucu",lat:null,lon:null,kol:["halka2b/venedik"],kaynak:"koridor.js rumeli/sol#8 ile AYNI düğüm — ORADA lat:null. Veride VAR (40,7500/23,0667) ama koridor.js BENİM DEĞİL, doldurmadım; koordinatöre bildirdim (tahta M-0261)"},
+{id:"lanzaka",ad:"Lanzaka",y:"Lanzaka (Lagkadas)",boyar:false,tip:"baglanti-ucu",lat:null,lon:null,kol:["halka2b/venedik"],kaynak:"koridor.js rumeli/sol#8 ile AYNI düğüm — ORADA lat:null. Veride VAR (40,7500/23,0667) ama koridor.js BENİM DEĞİL, doldurmadım", ic_not_kaynak:"koordinatöre bildirdim (tahta M-0261)"},
 {id:"h2b-selanik",ad:"Selanik",y:"Selanik",boyar:true,tip:"yerlesim",lat:40.64,lon:22.944,kol:["halka2b/venedik#1"],kaynak:"bulunamadı"},
 {id:"h2b-manastir",ad:"Manastır",y:"Manastır",boyar:true,tip:"yerlesim",lat:41.031,lon:21.335,kol:["halka2b/venedik#2"],kaynak:"bulunamadı"},
 {id:"h2b-ohri",ad:"Ohri",y:"Ohri",boyar:true,tip:"yerlesim",lat:41.1194,lon:20.8028,kol:["halka2b/venedik#3"],kaynak:"bulunamadı"},
@@ -125,7 +125,7 @@ window.KORIDOR_H2B_DUGUM = [
 
 // ───── ⑥ BALKAN KOLU · Belgrad → Bosna → Adriyatik (Dubrovnik) ─────
 // 🔴 koridor.js rumeli/orta#8 ile AYNI düğüm — boyar:false. ⚠️ koridor_halka2.js de onu bağlantı ucu olarak kullanıyor; ÜÇ dosya aynı düğüme değiyor ve üçünde de boyar YALNIZ koridor.js'te true
-{id:"belgrad",ad:"Belgrad",y:"Belgrad",boyar:false,tip:"baglanti-ucu",lat:44.818,lon:20.457,kol:["halka2b/balkan"],kaynak:"koridor.js rumeli/orta#8 ile AYNI düğüm — boyar:false. ⚠️ koridor_halka2.js de onu bağlantı ucu olarak kullanıyor; ÜÇ dosya aynı düğüme değiyor ve üçünde de boyar YALNIZ koridor.js'te true"},
+{id:"belgrad",ad:"Belgrad",y:"Belgrad",boyar:false,tip:"baglanti-ucu",lat:44.818,lon:20.457,kol:["halka2b/balkan"],kaynak:"koridor.js rumeli/orta#8 ile AYNI düğüm — boyar:false. ⚠️ koridor_halka2.js de onu bağlantı ucu olarak kullanıyor", ic_not_kaynak:"ÜÇ dosya aynı düğüme değiyor ve üçünde de boyar YALNIZ koridor.js'te true"},
 {id:"h2b-bogurdelen",ad:"Böğürdelen",y:"Böğürdelen (Šabac)",boyar:true,tip:"yerlesim",lat:44.75,lon:19.694,kol:["halka2b/balkan#1"],kaynak:"bulunamadı"},
 {id:"h2b-izvornik",ad:"İzvornik",y:"İzvornik (Zvornik)",boyar:true,tip:"yerlesim",lat:44.386,lon:19.103,kol:["halka2b/balkan#2"],kaynak:"bulunamadı"},
 {id:"h2b-tuzla",ad:"Tuzla",y:"Tuzla (Bosna)",boyar:true,tip:"yerlesim",lat:44.538,lon:18.676,kol:["halka2b/balkan#3"],kaynak:"bulunamadı"},
