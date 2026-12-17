@@ -1,0 +1,524 @@
+[
+ {
+  "gun": "1751-10-02",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1751-10-02",
+  "olay": "Strömstad sınır antlaşması",
+  "ad": "SNL, grensetraktaten av 1751",
+  "url": "https://snl.no/grensetraktaten_av_1751",
+  "okuma": "tam"
+ },
+ {
+  "gun": "1809-09-17",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1809-09-17",
+  "olay": "Fredrikshamn barışı: Finlandiya Rusya'ya geçti",
+  "ad": "lex.dk, Freden i Fredrikshamn",
+  "url": "https://lex.dk/Freden_i_Fredrikshamn",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1814-01-14",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1814-01-14",
+  "olay": "Kiel barışı: Norveç İsveç'e bırakıldı",
+  "ad": "SNL, Kielfreden",
+  "url": "https://snl.no/Kielfreden",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1828-02-22",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1828-02-22",
+  "olay": "Türkmençay antlaşması (encyclopedia.com 21 Şubat yazar)",
+  "ad": "lex.dk, Turkmentjaifreden",
+  "url": "https://lex.dk/Turkmentjaifreden",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1873-01-31",
+  "durum": "bulunamadi",
+  "kaynak_gunu": "1873",
+  "olay": "Gorçakov-Granville Ceyhun hattı mutabakatı; gün okunamadı",
+  "ad": "Iranica, Boundaries iii",
+  "url": "https://www.iranicaonline.org/articles/boundaries-iii/",
+  "okuma": "tam"
+ },
+ {
+  "gun": "1881-01-01",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1881",
+  "olay": "Tahran antlaşması, Hazar doğusu sınırı (yıl)",
+  "ad": "Iranica, Boundaries ii",
+  "url": "https://www.iranicaonline.org/articles/boundaries-ii/",
+  "okuma": "tam"
+ },
+ {
+  "gun": "1888-01-26",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1888-01-26",
+  "olay": "Rus-Afgan kuzeybatı sınır protokolü",
+  "ad": "Iranica, Boundaries iii",
+  "url": "https://www.iranicaonline.org/articles/boundaries-iii/",
+  "okuma": "tam"
+ },
+ {
+  "gun": "1905-06-07",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1905-06-07",
+  "olay": "Storting İsveç birliğini feshetti",
+  "ad": "SNL, Unionsoppløsningen i 1905",
+  "url": "https://snl.no/Unionsoppl%C3%B8sningen_i_1905",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1906-01-01",
+  "durum": "farkli",
+  "kaynak_gunu": "1906-10-01",
+  "olay": "Akabe krizi sonrası Osmanlı-Mısır idari sınır uzlaşması",
+  "ad": "Encyclopedia.com, Taba",
+  "url": "https://www.encyclopedia.com/history/asia-and-africa/middle-eastern-history/taba",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1907-03-23",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1907-03-23",
+  "olay": "Fransa-Siyam Bangkok antlaşması",
+  "ad": "MJP Perpignan, antlaşma metni 1907",
+  "url": "https://mjp.univ-perp.fr/constit/th1907.htm",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1908-01-01",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1908",
+  "olay": "İtalyan Eritresi-Habeşistan doğu kesim antlaşması (yıl)",
+  "ad": "PCA, Eritrea-Ethiopia Boundary Commission",
+  "url": "https://pca-cpa.org/en/cases/99/",
+  "okuma": "tam"
+ },
+ {
+  "gun": "1909-03-10",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1909-03-10",
+  "olay": "İngiliz-Siyam antlaşması: dört sultanlık İngiltere'ye",
+  "ad": "FRUS 1909, belge 498",
+  "url": "https://history.state.gov/historicaldocuments/frus1909/d498",
+  "okuma": "tam"
+ },
+ {
+  "gun": "1910-05-19",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1910-05-19",
+  "olay": "Tunus-Trablus sınır sözleşmesi",
+  "ad": "ICJ Tunus/Libya kararı 1982 (Jus Mundi)",
+  "url": "https://jusmundi.com/en/document/decision/en-continental-shelf-tunisia-libyan-arab-jamahiriya-judgment-wednesday-24th-february-1982",
+  "okuma": "tam"
+ },
+ {
+  "gun": "1911-10-05",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1911-10-05",
+  "olay": "İtalyanların Trablus'u ilk işgali (encyclopedia.com: 4 Ekim)",
+  "ad": "Treccani, Sciara Sciat",
+  "url": "https://www.treccani.it/enciclopedia/sciara-sciat_(Enciclopedia-Italiana)/",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1914-12-18",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1914-12-18",
+  "olay": "Mısır'da İngiliz himayesi ilanı",
+  "ad": "MJP Perpignan, Égypte 1914",
+  "url": "https://mjp.univ-perp.fr/constit/eg1914.htm",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1917-03-15",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1917-03-15",
+  "olay": "II. Nikola'nın tahttan çekilmesi",
+  "ad": "Encyclopedia.com, Nicholas II",
+  "url": "https://www.encyclopedia.com/international/encyclopedias-almanacs-transcripts-and-maps/nicholas-ii-1868-1918",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1917-11-07",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1917-11-07",
+  "olay": "Bolşevik iktidarı (Ekim Devrimi)",
+  "ad": "Encyclopedia.com, Russian Revolution",
+  "url": "https://www.encyclopedia.com/history/modern-europe/russian-soviet-and-cis-history/russian-revolution",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1917-12-06",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1917-12-06",
+  "olay": "Finlandiya bağımsızlık ilanı",
+  "ad": "US Office of the Historian, Finland",
+  "url": "https://history.state.gov/countries/finland",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1918-05-28",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1918-05-28",
+  "olay": "Azerbaycan Cumhuriyeti'nin kuruluşu (Ermenistan da aynı gün)",
+  "ad": "lex.dk, Aserbajdsjan",
+  "url": "https://lex.dk/Aserbajdsjan",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1920-04-27",
+  "durum": "farkli",
+  "kaynak_gunu": "1920-04-28",
+  "olay": "Kızıl Ordu istilası, Azerbaycan Sovyet cumhuriyeti",
+  "ad": "SNL, Aserbajdsjans flagg og våpen",
+  "url": "https://snl.no/Aserbajdsjans_flagg_og_v%C3%A5pen",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1920-06-15",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1920-06-15",
+  "olay": "Kuzey Schleswig'in Danimarka'ya devri",
+  "ad": "lex.dk, Genforeningen 1920",
+  "url": "https://lex.dk/Genforeningen_1920",
+  "okuma": "tam"
+ },
+ {
+  "gun": "1920-07-01",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1920-07-01",
+  "olay": "Filistin'de İngiliz sivil idaresi başladı",
+  "ad": "Encyclopedia.com, High Commissioners (Palestine)",
+  "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/high-commissioners-palestine",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1920-10-08",
+  "durum": "bulunamadi",
+  "kaynak_gunu": "1920",
+  "olay": "Buhara Halk Cumhuriyeti ilanı; gün okunamadı",
+  "ad": "SNL, Bukhara (historisk område)",
+  "url": "https://snl.no/Bukhara_-_historisk_omr%C3%A5de",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1920-12-02",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1920-12-02",
+  "olay": "Ermenistan'ı Sovyet cumhuriyeti ilan eden anlaşma",
+  "ad": "Ermeni-Rus anlaşması metni (aniarc.am)",
+  "url": "https://www.aniarc.am/2017/12/02/armenian-russian-agreement/",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1922-03-15",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1922-03-15",
+  "olay": "Fuad bağımsız Mısır Krallığı'nı ilan etti",
+  "ad": "Treccani, Fuad I",
+  "url": "https://www.treccani.it/enciclopedia/fu-ad-i-primo-re-d-egitto_(Enciclopedia-Italiana)/",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1924-10-27",
+  "durum": "bulunamadi",
+  "kaynak_gunu": "1924",
+  "olay": "Orta Asya ulusal sınırlandırması; gün okunamadı",
+  "ad": "SNL, Usbekistans historie",
+  "url": "https://snl.no/Usbekistans_historie",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1925-10-31",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1925-10-31",
+  "olay": "Meclis Kaçar hanedanını düşürdü",
+  "ad": "Encyclopedia.com, Qajar Dynasty",
+  "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/qajar-dynasty",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1927-01-01",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1927",
+  "olay": "İngiliz-Fransız Togo sınır belgeleri (yalnız yıl)",
+  "ad": "IBRU Durham, Ghana-Togo boundary",
+  "url": "https://dur.ac.uk/research/institutes-and-centres/ibru-borders-research/news-and-events/boundary-news/ghana--togo-resolve-land-boundary-dispute/",
+  "okuma": "tam"
+ },
+ {
+  "gun": "1929-06-07",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1929-06-07",
+  "olay": "Lateran onay teatisi: Vatikan Devleti doğdu",
+  "ad": "Treccani, Patti lateranensi",
+  "url": "https://www.treccani.it/enciclopedia/patti-lateranensi_(Dizionario-di-Storia)/",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1936-01-01",
+  "durum": "farkli",
+  "kaynak_gunu": "1936-05-09",
+  "olay": "İtalya Etiyopya'yı ilhak etti",
+  "ad": "FRUS 1936 III, Annexation of Ethiopia",
+  "url": "https://history.state.gov/historicaldocuments/frus1936v03/ch6subch3",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1940-01-01",
+  "durum": "farkli",
+  "kaynak_gunu": "1941-05-09",
+  "olay": "Tokyo sözleşmesi: toprak Tayland'a; 1940'ta sınır çatışmaları",
+  "ad": "FRUS 1945 VI, belge 946",
+  "url": "https://history.state.gov/historicaldocuments/frus1945v06/d946",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1943-01-23",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1943-01-23",
+  "olay": "İngilizler Trablus'a girdi",
+  "ad": "Encyclopedia.com, Battle of El Alamein",
+  "url": "https://www.encyclopedia.com/history/modern-europe/wars-and-battles/battle-el-alamein",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1945-06-05",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1945-06-05",
+  "olay": "Berlin Deklarasyonu",
+  "ad": "FRUS Berlin Conference I, belge 327",
+  "url": "https://history.state.gov/historicaldocuments/frus1945Berlinv01/d327",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1946-06-18",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1946-06-18",
+  "olay": "Yargıtay cumhuriyet sonucunu kesinleştirdi",
+  "ad": "Treccani, Il dopo-voto",
+  "url": "https://www.treccani.it/magazine/lingua_italiana/articoli/scritto_e_parlato/collegamenti/dopovoto02.html",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1946-11-17",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1946-11-17",
+  "olay": "Washington sözleşmesi: Siyam toprakları geri verdi",
+  "ad": "MJP Perpignan, 1907 antlaşması notu",
+  "url": "https://mjp.univ-perp.fr/constit/th1907.htm",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1948-05-14",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1948-05-14",
+  "olay": "İsrail'in kuruluşu, mandanın sonu",
+  "ad": "US Office of the Historian, Israel",
+  "url": "https://history.state.gov/countries/israel",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1949-01-01",
+  "durum": "farkli",
+  "kaynak_gunu": "1949-02-24",
+  "olay": "Mısır-İsrail Rodos mütarekesi",
+  "ad": "Avalon Project, Armistice Agreement",
+  "url": "https://avalon.law.yale.edu/20th_century/arm01.asp",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1949-05-23",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1949-05-23",
+  "olay": "Federal Almanya'nın kuruluşu",
+  "ad": "lex.dk, Tyskland",
+  "url": "https://lex.dk/Tyskland",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1951-12-24",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1951-12-24",
+  "olay": "Libya'nın bağımsızlığı",
+  "ad": "TDV İslâm Ansiklopedisi, Libya",
+  "url": "https://islamansiklopedisi.org.tr/libya",
+  "okuma": "tam"
+ },
+ {
+  "gun": "1953-06-18",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1953-06-18",
+  "olay": "Mısır'da cumhuriyet ilanı",
+  "ad": "Encyclopedia.com, Egypt",
+  "url": "https://www.encyclopedia.com/places/africa/egyptian-political-geography/egypt",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1953-11-09",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1953-11-09",
+  "olay": "Kamboçya'nın bağımsızlığı",
+  "ad": "TDV İslâm Ansiklopedisi, Kamboçya",
+  "url": "https://islamansiklopedisi.org.tr/kambocya",
+  "okuma": "tam"
+ },
+ {
+  "gun": "1956-03-20",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1956-03-20",
+  "olay": "Tunus'un bağımsızlığı",
+  "ad": "TDV İslâm Ansiklopedisi, Tunus",
+  "url": "https://islamansiklopedisi.org.tr/tunus",
+  "okuma": "tam"
+ },
+ {
+  "gun": "1957-03-06",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1957-03-06",
+  "olay": "Gana'nın bağımsızlığı",
+  "ad": "TDV İslâm Ansiklopedisi, Gana",
+  "url": "https://islamansiklopedisi.org.tr/gana",
+  "okuma": "tam"
+ },
+ {
+  "gun": "1957-07-25",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1957-07-25",
+  "olay": "Tunus'ta cumhuriyet ilanı",
+  "ad": "Encyclopedia.com, Tunisia",
+  "url": "https://www.encyclopedia.com/places/africa/tunisia-political-geography/tunisia",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1957-08-31",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1957-08-31",
+  "olay": "Malaya'nın bağımsızlığı",
+  "ad": "TDV İslâm Ansiklopedisi, Malezya",
+  "url": "https://islamansiklopedisi.org.tr/malezya",
+  "okuma": "tam"
+ },
+ {
+  "gun": "1958-02-22",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1958-02-22",
+  "olay": "Birleşik Arap Cumhuriyeti kuruldu",
+  "ad": "US Office of the Historian, Egypt",
+  "url": "https://history.state.gov/countries/egypt",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1960-04-27",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1960-04-27",
+  "olay": "Togo'nun bağımsızlığı",
+  "ad": "TDV İslâm Ansiklopedisi, Togo",
+  "url": "https://islamansiklopedisi.org.tr/togo",
+  "okuma": "tam"
+ },
+ {
+  "gun": "1961-10-01",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1961-10-01",
+  "olay": "Kamerun Federal Cumhuriyeti (Güney Kamerun katılımı)",
+  "ad": "TDV İslâm Ansiklopedisi, Kamerun",
+  "url": "https://islamansiklopedisi.org.tr/kamerun",
+  "okuma": "tam"
+ },
+ {
+  "gun": "1969-09-01",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1969-09-01",
+  "olay": "Libya'da askerî darbe",
+  "ad": "TDV İslâm Ansiklopedisi, Libya",
+  "url": "https://islamansiklopedisi.org.tr/libya",
+  "okuma": "tam"
+ },
+ {
+  "gun": "1972-01-01",
+  "durum": "farkli",
+  "kaynak_gunu": "1972-06",
+  "olay": "Fas-Cezayir sınır anlaşması (Rabat zirvesi)",
+  "ad": "MIT CASCON, Algeria-Morocco",
+  "url": "https://web.mit.edu/cascon-project/cases/case_alm.html",
+  "okuma": "tam"
+ },
+ {
+  "gun": "1982-01-01",
+  "durum": "farkli",
+  "kaynak_gunu": "1982-04-25",
+  "olay": "İsrail'in Sina'dan çekilmesi tamamlandı",
+  "ad": "Encyclopedia.com, Egypt",
+  "url": "https://www.encyclopedia.com/places/africa/egyptian-political-geography/egypt",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1990-10-03",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1990-10-03",
+  "olay": "Almanya'nın birleşmesi",
+  "ad": "lex.dk, Tyskland",
+  "url": "https://lex.dk/Tyskland",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1991-05-24",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1991-05-24",
+  "olay": "Asmara'nın EPLF eline geçmesi",
+  "ad": "Encyclopedia.com, Eritrea",
+  "url": "https://www.encyclopedia.com/places/africa/eritrea-political-geography/eritrea",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1991-08-31",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1991-08-31",
+  "olay": "Özbekistan bağımsızlık ilanı (lex.dk: 1 Eylül)",
+  "ad": "SNL, Usbekistans historie",
+  "url": "https://snl.no/Usbekistans_historie",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1991-09-23",
+  "durum": "farkli",
+  "kaynak_gunu": "1991-09-21",
+  "olay": "Ermenistan bağımsızlık günü (referandum)",
+  "ad": "lex.dk, Armenien",
+  "url": "https://lex.dk/Armenien",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1991-10-18",
+  "durum": "farkli",
+  "kaynak_gunu": "1991-08-30",
+  "olay": "Azerbaycan bağımsızlık ilanı; ekimde meclis teyidi",
+  "ad": "lex.dk, Aserbajdsjan",
+  "url": "https://lex.dk/Aserbajdsjan",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1991-10-27",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1991-10-27",
+  "olay": "Türkmenistan bağımsızlık ilanı",
+  "ad": "lex.dk, Turkmenistan",
+  "url": "https://lex.dk/Turkmenistan",
+  "okuma": "ozet"
+ },
+ {
+  "gun": "1995-08-22",
+  "durum": "bulunamadi",
+  "kaynak_gunu": "",
+  "olay": "Etiyopya Federal Cumhuriyeti'nin kuruluşu; gün okunamadı",
+  "ad": "",
+  "url": "",
+  "okuma": ""
+ }
+]

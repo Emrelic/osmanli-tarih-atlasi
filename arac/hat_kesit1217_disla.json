@@ -1,0 +1,171 @@
+{
+ "k17-afgan-buhara-1-1991-08-31": [
+  "d2000-af-uz (2000.js)"
+ ],
+ "k17-afgan-rus-1-1888-01-26": [
+  "g2-af-sscb-DEGISTI-amuderya-rusya (asya.js)",
+  "g2-af-sscb-bati-rusya (asya.js)",
+  "g2-af-sscb-pamir-rusya (asya.js)",
+  "g3-af-rusya-DEGISTI-amuderya-1873 (asya.js)"
+ ],
+ "k17-afgan-rus-1-1917-11-07": [
+  "d1923-af-sscb-DEGISTI-amuderya (asya.js)",
+  "d1923-af-sscb-bati (asya.js)",
+  "d1923-af-sscb-pamir (asya.js)",
+  "d2000-s9-sscb-af-1981 (2000.js)"
+ ],
+ "k17-afgan-rus-1-1991-10-27": [
+  "d2000-tm-af (2000.js)"
+ ],
+ "k17-almanya-danimarka-1-1920-06-15": [
+  "d1923-dk-de (avrupa_bati.js)"
+ ],
+ "k17-almanya-danimarka-1-1949-05-23": [
+  "d2000-s9-frg-dk-1981-1 (2000.js)",
+  "d2000-s9-frg-dk-1981-2 (2000.js)",
+  "d2000-s9-frg-dk-1981-3 (2000.js)"
+ ],
+ "k17-almanya-danimarka-1-1990-10-03": [
+  "d2000-de-dk-1 (2000.js)",
+  "d2000-de-dk-2 (2000.js)",
+  "d2000-de-dk-3 (2000.js)"
+ ],
+ "k17-finlandiya-isvec-1-1917-12-06": [
+  "d1923-fi-se (avrupa_bati.js)",
+  "d1950-finlandiya-isvec (1950.js)"
+ ],
+ "k17-misir-filistin-1-1920-07-01": [
+  "d1920-filistin-misir-manda (ortadogu.js)"
+ ],
+ "k17-misir-filistin-1-1922-03-15": [
+  "d1923-filistin-misir (ortadogu.js)"
+ ],
+ "k17-misir-filistin-1-1949-02-24": [
+  "d1950-misir-kralli-israil-devle-k1 (1950.js)",
+  "d1950-misir-kralli-israil-devle-k2 (1950.js)",
+  "d1950-misir-kralli-israil-devle-k3 (1950.js)",
+  "d1950-misir-kralli-israil-devle-k4 (1950.js)"
+ ],
+ "k17-misir-filistin-1-1982-04-25": [
+  "d2000-il-eg (2000.js)"
+ ],
+ "k17-norvec-isvec-1-1751-10-02": [
+  "dg6-dk-se-finnmark (avrupa_bati.js)",
+  "dg6-dk-se-stromstad (avrupa_bati.js)"
+ ],
+ "k17-norvec-isvec-1-1905-06-07": [
+  "d1923-no-se (avrupa_bati.js)"
+ ],
+ "k17-rusya-iran-ermeni-1-1828-02-22": [
+  "g3-rus-ir-DEGISTI-aras-talis-1893 (komsu.js)",
+  "g3-rus-ir-DEGISTI-hazar-serahs-1893 (komsu.js)",
+  "g4-rus-ir-DEGISTI-aras-talis (komsu.js)",
+  "g4-rus-ir-DEGISTI-atrek (komsu.js)"
+ ],
+ "k17-rusya-iran-ermeni-1-1917-03-15": [
+  "g2-rus-ir-DEGISTI-aras-talis (komsu.js)",
+  "g2-rus-ir-DEGISTI-hazar-serahs (komsu.js)"
+ ],
+ "k17-rusya-iran-ermeni-1-1920-12-02": [
+  "d1923-sscb-ir-DEGISTI-aras-talis (komsu.js)",
+  "d1923-sscb-ir-DEGISTI-hazar-serahs (komsu.js)",
+  "g1-sscb-ir-DEGISTI-hazar-serahs (komsu.js)"
+ ],
+ "k17-rusya-iran-ermeni-1-1925-10-31": [
+  "d2000-s9-sscb-ir-1981-1 (2000.js)",
+  "d2000-s9-sscb-ir-1981-2 (2000.js)"
+ ],
+ "k17-rusya-iran-ermeni-1-1991-09-21": [
+  "d2000-am-ir (2000.js)"
+ ],
+ "k17-rusya-iran-mugan-2-1828-02-22": [
+  "g3-rus-ir-DEGISTI-aras-talis-1893 (komsu.js)",
+  "g3-rus-ir-DEGISTI-hazar-serahs-1893 (komsu.js)",
+  "g4-rus-ir-DEGISTI-aras-talis (komsu.js)",
+  "g4-rus-ir-DEGISTI-atrek (komsu.js)"
+ ],
+ "k17-rusya-iran-mugan-2-1917-03-15": [
+  "g2-rus-ir-DEGISTI-aras-talis (komsu.js)",
+  "g2-rus-ir-DEGISTI-hazar-serahs (komsu.js)"
+ ],
+ "k17-rusya-iran-mugan-2-1920-04-28": [
+  "d1923-sscb-ir-DEGISTI-aras-talis (komsu.js)",
+  "d1923-sscb-ir-DEGISTI-hazar-serahs (komsu.js)",
+  "g1-sscb-ir-DEGISTI-hazar-serahs (komsu.js)"
+ ],
+ "k17-rusya-iran-mugan-2-1925-10-31": [
+  "d2000-s9-sscb-ir-1981-1 (2000.js)",
+  "d2000-s9-sscb-ir-1981-2 (2000.js)"
+ ],
+ "k17-rusya-iran-mugan-2-1991-08-30": [
+  "d2000-az-ir-1 (2000.js)",
+  "d2000-az-ir-2 (2000.js)"
+ ],
+ "k17-rusya-iran-nahcivan-1-1828-02-22": [
+  "g3-rus-ir-DEGISTI-aras-talis-1893 (komsu.js)",
+  "g3-rus-ir-DEGISTI-hazar-serahs-1893 (komsu.js)",
+  "g4-rus-ir-DEGISTI-aras-talis (komsu.js)",
+  "g4-rus-ir-DEGISTI-atrek (komsu.js)"
+ ],
+ "k17-rusya-iran-nahcivan-1-1917-03-15": [
+  "g2-rus-ir-DEGISTI-aras-talis (komsu.js)",
+  "g2-rus-ir-DEGISTI-hazar-serahs (komsu.js)"
+ ],
+ "k17-rusya-iran-nahcivan-1-1920-04-28": [
+  "d1923-sscb-ir-DEGISTI-aras-talis (komsu.js)",
+  "d1923-sscb-ir-DEGISTI-hazar-serahs (komsu.js)",
+  "g1-sscb-ir-DEGISTI-hazar-serahs (komsu.js)"
+ ],
+ "k17-rusya-iran-nahcivan-1-1925-10-31": [
+  "d2000-s9-sscb-ir-1981-1 (2000.js)",
+  "d2000-s9-sscb-ir-1981-2 (2000.js)"
+ ],
+ "k17-rusya-iran-nahcivan-1-1991-08-30": [
+  "d2000-az-ir-1 (2000.js)",
+  "d2000-az-ir-2 (2000.js)"
+ ],
+ "k17-rusya-iran-turkmen-1-1881-01-01": [
+  "g3-rus-ir-DEGISTI-aras-talis-1893 (komsu.js)",
+  "g3-rus-ir-DEGISTI-hazar-serahs-1893 (komsu.js)",
+  "g4-rus-ir-DEGISTI-aras-talis (komsu.js)",
+  "g4-rus-ir-DEGISTI-atrek (komsu.js)"
+ ],
+ "k17-rusya-iran-turkmen-1-1917-03-15": [
+  "g2-rus-ir-DEGISTI-aras-talis (komsu.js)",
+  "g2-rus-ir-DEGISTI-hazar-serahs (komsu.js)"
+ ],
+ "k17-rusya-iran-turkmen-1-1917-11-07": [
+  "d1923-sscb-ir-DEGISTI-aras-talis (komsu.js)",
+  "d1923-sscb-ir-DEGISTI-hazar-serahs (komsu.js)",
+  "g1-sscb-ir-DEGISTI-aras-talis (komsu.js)",
+  "g1-sscb-ir-DEGISTI-hazar-serahs (komsu.js)"
+ ],
+ "k17-rusya-iran-turkmen-1-1925-10-31": [
+  "d2000-s9-sscb-ir-1981-1 (2000.js)",
+  "d2000-s9-sscb-ir-1981-2 (2000.js)"
+ ],
+ "k17-rusya-iran-turkmen-1-1991-10-27": [
+  "d2000-tm-ir (2000.js)"
+ ],
+ "k17-siyam-kambocya-1-1907-03-23": [
+  "d1923-si-fc-DEGISTI-mekong-1 (asya.js)",
+  "d1923-si-fc-DEGISTI-mekong-2 (asya.js)",
+  "d1923-si-fc-kambocya (asya.js)",
+  "d1923-si-fc-kara-1 (asya.js)"
+ ],
+ "k17-siyam-kambocya-1-1946-11-17": [
+  "d1950-siyam-chakri-fransiz-cinh-k1 (1950.js)",
+  "d1950-siyam-chakri-fransiz-cinh-k10 (1950.js)",
+  "d1950-siyam-chakri-fransiz-cinh-k11 (1950.js)",
+  "d1950-siyam-chakri-fransiz-cinh-k12 (1950.js)"
+ ],
+ "k17-siyam-malaya-1-1909-03-10": [
+  "d1923-si-ma (asya.js)"
+ ],
+ "k17-tunus-trablus-1-1943-01-23": [
+  "d1950-tunus-beylig-libya-ingili-k1 (1950.js)",
+  "d1950-tunus-beylig-libya-ingili-k2 (1950.js)",
+  "d1950-tunus-beylig-libya-ingili-k3 (1950.js)",
+  "d1950-tunus-beylig-libya-ingili-k4 (1950.js)"
+ ]
+}
