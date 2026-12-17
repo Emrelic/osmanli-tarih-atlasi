@@ -123,7 +123,8 @@ window.EKOKUMA_LALE = [
   kisa:"Elçi Paris'te operayı gördü ve hayretler içinde kaldı; oğlu da bir bale izledi.",
   metin:"TDV'ye göre Mehmed Efendi'yi hayretler içinde bırakan opera, librettosu Quinault'nun, bestesi Lully'nin olan lirik trajedi 'Thésée' idi; bu temsili sarayda kralla birlikte izledi. İkinci kez gittiği opera, sözleri La Motte'un, bestesi Destouches'un olan 'Omphale' oldu. Oğlu Said Efendi de 'Les Fêtes Vénitiennes' balesini izledi.\n\nElçi ayrıca Paris'in kale ve istihkâmlarını da gezdi.",
   kesinlik:"kesin",
-  kaynak:"TDV: yirmisekiz-celebi-mehmed-efendi" },
+  kaynak:"TDV: yirmisekiz-celebi-mehmed-efendi",
+  ic_not:"ÇİFT TEYİT (UMIT 17.12.2026, yıl düzeyi): TDV yirmisekiz-celebi-mehmed-efendi + Jean Buvat, Journal de la Régence (1715-1723), nşr. E. Campardon, Paris 1865, c.2, s.229 (27 Mart 1721 Thésée temsili) ve s.245 (elçi oğluyla bale izledi), archive.org/details/journaldelarge02buva. Omphale ve Les Fêtes Vénitiennes adları teyitsiz." },
 
 { id:"yirmisekiz-merak-versailles", tur:"magazin",
   baslik:"Versailles karşısında bir teselli: 'Dünya müminin zindanı, kâfirin cennetidir'",
