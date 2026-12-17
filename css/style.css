@@ -2555,7 +2555,7 @@ span.ob-madde-gorsel-kaynak { color: #6b5a33; border-bottom: none; font-style: i
 .ek-ak-baslik::before { content: "▸"; color: #8a6d2f; flex: none; }
 .ek-ak-baslik[aria-expanded="true"]::before { content: "▾"; }
 .ek-ak-etiket { flex: none; font-weight: 600; }
-.ek-ak-ipucu { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #6b5a33; }
+.ek-ak-ipucu { flex: 1; min-width: 0; white-space: normal; overflow-wrap: anywhere; color: #6b5a33; }
 /* 🆕 EKOKUMA-SIMGE-0070 (20 Eylül 2026) — 0070/H-0001, Emre: satır başında
    yalnız SİMGE dursun, yazı alanı maddenin BAŞLIĞINA kalsın; simgenin üstüne
    gelince kategori adı ("teknik bilimsel ek okuma") görünsün. Kategori adı
@@ -4389,3 +4389,14 @@ body.gn-oge-kipi * { cursor: crosshair !important; }
 #bolge-kr-sec { flex: 1 1 200px; }
 #dsp-secilenler[hidden] { display: none; }
 .ek-rozet.bolge-rozet { display: inline-block; max-width: 11em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; vertical-align: bottom; }
+
+/* ARDIL-1217 — son maddeden ileri gidilince "ardıl devlete geçilsin mi?" penceresi (js/app.js). */
+#ardil-pencere { margin: auto; max-width: min(92vw, 420px); padding: 18px 20px; border: 2px solid #8a6d2f; border-radius: 10px;
+  background: #fbf5e6; color: #2e2414; box-shadow: 0 12px 40px rgba(0, 0, 0, .45); text-align: center; }
+#ardil-pencere::backdrop { background: rgba(0, 0, 0, .45); }
+#ardil-pencere h3 { margin: 0 0 8px; font-size: 1.05rem; }
+#ardil-pencere p { margin: 6px 0; }
+.ardil-dugmeler { display: flex; flex-direction: column; gap: 8px; margin-top: 12px; }
+.ardil-dugmeler button { padding: 9px 12px; border: 1px solid #8a6d2f; border-radius: 6px; cursor: pointer; font: inherit; color: inherit; }
+.ardil-evet { background: #ffe9a8; font-weight: 600; }
+.ardil-hayir { background: transparent; }
