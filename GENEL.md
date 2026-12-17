@@ -127,3 +127,12 @@ Haftalık kullanım %5; bugünün tavanı %25. main: b614356fb (koşu inişi + P
 - Üstlenildi: #212, #213 (turları bitti; #213 dalında 2 commit itilmemiş, postit-213-b), #216 (lisans kararı Emre de; MACAIR 16 bu yüzden açık).
 - 22:00 koşu değerlendirmesi uyarıcısı bu oturumda. Koşuyu kendiliğinden başlatma.
 - Remote Control bu oturumda KAPALI (Emre açacak): öteki makinelere haber gitmedi; yeni makine uyandırılmadı.
+
+## 17.12 20:16 — EMİR: BÜTÜN MAKİNELER (KASA, HAVVA, UMIT, EMRELIC, LAB) — genel koordinatör MACAIR 17 ARALIK-C [d63c11]
+Emre 17.12 akşamı her bilgisayarda bugünün tarihli yeni koordinatör oturumu istedi. Sırayla:
+1. Ad "<AD> 17 ARALIK-YENİ · koordinatör · açılış 17.12", üst düzey ol, Remote Control AÇ (soru çıkarsa Emre onaylar).
+2. Bu makinedeki önceki koordinatörün işini devral: oturumunu listele, devir.py oku <AD> ile son raporunu oku.
+3. İşi biteni emekli et; bitmeyeni üstlen. Her oturum emekli / üstlenildi / arşivlenemedi diye kapanır. Süren kapı/koşu/ajan sahibi, işi bitene dek kapatılmaz.
+4. Commit siz ve itilmemiş işi ölç (devir.py olc --ad <AD>); yarım işleri küçükten büyüğe toparla. Silme, force push, main e push yok (main yalnız KASA kapısı); itme onayını Emre den kendi ekranında iste.
+5. Raporu devir.py yaz <AD> ile yaz (Yapılan · Yapılmakta · Yapılacak · Emre den beklenen · Ölçülemeyen) ve genel koordinatöre tek satır mesaj at. Boşta yoklama yapma.
+Haftalık tavan %25 (17.12 20:15 ölçümü %14). LAB ve eczane makinelerinde eczane işi önce; LAB da yalnız devir + rapor, yeni ağır iş yok.
