@@ -142,7 +142,7 @@ window.KRONOLOJI_GURCISTAN = [
   etiket:["siyaset","kurulus","konu-siyasi"],
   yer_id:"Kutaisi",
   d:"Gürcistan Krallığı'nın bölünmesiyle Kutaisi merkezli batı Gürcü krallığı İmereti ayrı bir siyasi varlık olarak doğdu; Kartli-Kaheti'nin aksine 1810'a kadar bağımsızlığını (giderek zayıflayan biçimde) sürdürecekti.",
-  kaynak:"devletler.js imereti künyesi (bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik kaynak)" },
+  kaynak:"devletler.js imereti künyesi (bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik kaynak)", ic_not:"17.12 EMRELIC K5-KALAN [teyit]: İlk kaynak üç krallığa bölünmenin 1490-91'de kesinleştiğini, Iranica 15. yüzyıl sonunda Kartli, Kaheti, İmereti'ye bölündüğünü yazıyor; atlas yılı uyumlu. İlk maddenin yayın adı sayfadan doğrulanmadı. [k2: Encyclopaedia Iranica, 'Georgia ii. History of Iranian-Georgian Relations', https://www.iranicaonline.org/articles/georgia-ii-history/]" },
 
 { kimlik:"m-011281", odak_yer:["Amasya","Kutaisi","Tiflis"], t:"1555-05-29", b:"Amasya Antlaşması — Gürcistan'ın Osmanlı-Safevî nüfuz bölgelerine bölünmesi", tur:"antlasma", onem:5, dunya:3, kapsam:"dis",
   etiket:["antlasma","diplomasi","toprak","konu-askeri","konu-diplomasi"],
