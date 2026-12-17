@@ -107,3 +107,8 @@ Haftalık kullanım %5; bugünün tavanı %25. main: b614356fb (koşu inişi + P
 - Emre cevabı bekleyen: #226 a/b, #229 a/b, 18 madde işi bitti (15 taşındı, 3 mükerrer).
 - MAC açık: roma (local_3e077ef9), devletsiz-bagla, postit-216/221/235, MACAIR 16 (çocukları var). Arşiv Emre'de (RC bağlı): MACAIR 11/14/14-B/15/15-B, MAC KAYNAK OKUMA.
 - Ayrıntı: /devir tam becerisi 5 makineye kopyalandı; uyandir 3 makinede görünür oturum açmadı.
+
+## 17.12 16:13 — DEVİR: genel koordinatör artık MACAIR 17 ARALIK-B [0fb4d0]
+- Devralındı (haftalık %13 / tavan %25). Uyarıcılar 19:00 ve 22:00 bu oturumda.
+- Devraldım mesajı: MACAIR 17 ARALIK [416f38], roma, #235. Arşiv henüz yok (altında süren iş ölçülüyor).
+- ULAŞILAMADI: KASA, HAVVA, UMIT, EMRELIC (bu oturumda Remote Control kapalı; Emre açınca bildirilecek).
