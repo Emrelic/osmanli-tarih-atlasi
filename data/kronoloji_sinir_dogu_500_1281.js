@@ -3145,7 +3145,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kesinlik": "yil"
  },
  { "kimlik":"m-006364",
-  "t": "1203-01-01",
+  "t": "1204-01-01",
   "devlet": "gurlu",
   "taraflar": [
    "gurlu",
@@ -3168,7 +3168,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kesinlik": "yil",
   "sinir_id": [],
   "gun": "1203-1204",
-  "ic_not": "TDV aralık verir; aralığın başı yazıldı."
+  "ic_not": "TDV aralık verir; aralığın başı yazıldı. | HAKEM 17.12 (HAVVA): gün 1203-01-01 -> 1204-01-01. Kaynak: Eaton, The Rise of Islam and the Bengal Frontier (1993) giriş ve böl.1; Fuad, İSTEM 20/40 (2022) s.473-482 (yalnız yıl)."
  },
  { "kimlik":"m-006654",
   "onem": 2,

@@ -12676,7 +12676,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Aralığın başı yazıldı."
  },
  { "kimlik":"m-006370", "odak_yer":["Gaur"], 
-  "t": "1203-01-01",
+  "t": "1204-01-01",
   "b": "Muhammed Bahtiyâr Halacî Bengal'i fethetti (Gaur/Lakhnautî)",
   "tur": "toprak-kazanc",
   "onem": 4,
@@ -12692,9 +12692,9 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   ],
   "d": "Bengal'in Müslümanlarca fethi, Gurlu komutanı Türk Muhammed Bahtiyâr Halacî tarafından gerçekleştirildi; Sena hanedanı Bengal'deki üstünlüğünü yitirdi.",
   "kaynak": "Azmi Özcan, «Bengal», TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/bengal (22.10.2026'da okundu), «Bengal»: \"Bengal’in müslümanlar tarafından fethi, 1203-1204 yıllarında Türk kumandanı Muhammed Bahtiyâr Halacî tarafından gerçekleştirilmiştir\"",
-  "gun": "1203-1204 (TDV)",
+  "gun": "1204 (yalnız yıl; TDV 1203-1204)",
   "kesinlik": "yil",
-  "ic_not": "TDV aralık verir (1203-1204); aralığın başı yazıldı."
+  "ic_not": "TDV aralık verir (1203-1204); aralığın başı yazıldı. | HAKEM 17.12 (HAVVA): gün 1203-01-01 -> 1204-01-01. Kaynak: Eaton, The Rise of Islam and the Bengal Frontier (1993) giriş ve böl.1; Fuad, İSTEM 20/40 (2022) s.473-482 (yalnız yıl)."
  },
  { kimlik:"m-006443", odak_yer:["Gauhâtî (Guwahati)"],
   "t": "1205-01-01",
