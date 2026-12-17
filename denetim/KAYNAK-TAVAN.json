@@ -56,7 +56,7 @@
   "kayit_kaynaksiz": 2301
  },
  "hicbiri": 43,
- "donem_ici": 2167,
+ "donem_ici": 2179,
  "hicbiri_defter": [
   "yerlesimler.js|Kopenhag",
   "yerlesimler.js|Londra",
@@ -2246,6 +2246,18 @@
   "yerlesimler_kalite4.js|Mahabad (Sâvücbulak)",
   "yerlesimler_kalite4.js|Serdeşt (Sardasht)",
   "yerlesimler_kalite4.js|Şerur (Sharur)",
+  "yerlesimler_kamerika.js|Fort Connah",
+  "yerlesimler_kamerika.js|Fort Okanogan",
+  "yerlesimler_kamerika.js|Fort Steele (Galbraith's Ferry)",
+  "yerlesimler_kamerika.js|Golden (British Columbia)",
+  "yerlesimler_kamerika.js|Kalispell",
+  "yerlesimler_kamerika.js|Lemhi (Agaidika Şoşoni)",
+  "yerlesimler_kamerika.js|Missoula",
+  "yerlesimler_kamerika.js|Nelson (British Columbia)",
+  "yerlesimler_kamerika.js|Okanagan Mission (Kelowna)",
+  "yerlesimler_kamerika.js|Virginia City (Montana)",
+  "yerlesimler_kamerika.js|Wallowa (Nez Perce)",
+  "yerlesimler_kamerika.js|Warren (Idaho)",
   "yerlesimler_kdmacar.js|Debrecen",
   "yerlesimler_kirim.js|Aluşta",
   "yerlesimler_kirim.js|Balaklava (Cembalo)",
@@ -2306,5 +2318,6 @@
     2167
    ]
   }
- ]
+ ],
+ "_P11_1217": "KASA 17 Aralik 2026: postit-235 ile 12 yeni yerlesim (kaynak donem duzeyinde var, kayit duzeyinde yok) donem_ici defterine eklendi; kayit-kaynaksiz tavani 2210 -> 2222. Borc: kayit duzeyine kaynak yazilacak."
 }

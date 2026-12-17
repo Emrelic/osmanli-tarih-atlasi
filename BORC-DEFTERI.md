@@ -1491,3 +1491,5 @@ Bulut oturumunda WebFetch/curl islamansiklopedisi.org.tr, archive.org, dergipark
 - **D-UMIT-GUN-HARITA-1217 (parti 7)** (UMIT, 17.12.2026): DOGRU 20, TEYITSIZ-DENENDI 4. Sonuç: denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv.
 - **D-UMIT-GUN-HARITA-1217 (parti 8)** (UMIT, 17.12.2026): CELISKI 2, DOGRU 19, TEYITSIZ-DENENDI 3. Sonuç: denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv.
 - **D-UMIT-GUN-HARITA-1217 (parti 9)** (UMIT, 17.12.2026): CELISKI 3, DOGRU 17, TEYITSIZ-DENENDI 4. Sonuç: denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv.
+
+- **B-KASA-1217-1** (17.12, KASA): `yerlesimler_kamerika.js`deki 12 postit-235 yerlesiminde kayit duzeyinde `kaynak:` yok (kaynak tavani 2210->2222). `postit-229` P11'den cikarildi (Degismez 1b: Siverek 1098-1281, Cemisgezek 1234-1281 sahipsiz); EMRELIC'e dondu.
