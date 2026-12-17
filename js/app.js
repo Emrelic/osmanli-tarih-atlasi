@@ -1463,6 +1463,7 @@ function devletGuncelle(t) {
 // `setData` sarmalandığı için kenar da yenilenir.
 var KENAR_KAYNAK = ["devlet", "osmanli", "imparatorluk"];
 var KENAR_KIYMIK_KM = 1;     // A ile B kenarı birebir örtüşmez: ortalama eni bundan dar delik çizilmez
+var KENAR_SERIT_KM = 0.3;    // bundan ince VE uzun ayrı parça kıl şerittir (#237)
 var KENAR_DILIM_MS = 40;     // birleşim ana iş parçacığında dilim dilim hesaplanır
 var kenarA = {};             // kaynak adı → A kaynağına yazılan son veri
 var kenarB = {};             // dolgu kimliği (devlet id | "OSMANLI") → { imza, renk, parca: [geometri] }
@@ -1473,9 +1474,10 @@ var KENAR_HATA = 0;          // tam birleştirilemeyen gövde sayısı (konsolda
 function kenarBagla(ad) {
   var k = harita.getSource(ad), asil = k.setData;
   k.setData = function (veri) {
+    veri = _kenarKiymiksizVeri(veri);
     kenarA[ad] = veri;
     kenarIste();
-    return asil.apply(this, arguments);
+    return asil.call(this, veri);
   };
 }
 function kenarIste() {
@@ -1617,6 +1619,48 @@ function _kenarGeo(anahtar, aMP, b) {
   var geo = { type: "MultiPolygon", coordinates: _kenarYuvarla(mp, 100000) };
   kenarOnbellek[anahtar] = { imza: imza, geo: geo };
   return geo;
+}
+// post-it #237: komşu petekler birleşirken arada birkaç metrelik kıl delikler
+// kalıyor ve ülke İÇİNDE kısa çizgi parçaları diye görünüyor (1923-07-24'te
+// 1667 deliğin 996'sı 1 km'den ince, 88 devlette). Kaynağa GİRERKEN elenir:
+// hem çizgi katmanları hem dolgunun kenar yumuşatması onları görmesin.
+function _kenarKiymiksizVeri(veri) {
+  if (!veri) return veri;
+  if (veri.type === "FeatureCollection") {
+    var fs = veri.features.map(_kenarKiymiksiz);
+    return fs.some(function (f, i) { return f !== veri.features[i]; })
+      ? { type: "FeatureCollection", features: fs } : veri;
+  }
+  return veri.type === "Feature" ? _kenarKiymiksiz(veri) : veri;
+}
+// Ayrı parça (dış halka) için koşul daha dardır: hem 300 m'den ince hem uzun
+// (çevre > 30 × en; daire ≈ 6). Yuvarlak adacık boyalı kalır. Gövdenin tek
+// parçası hiç atılmaz.
+function _kenarKilSerit(r) {
+  var en = _kenarEnKm(r);
+  if (en >= KENAR_SERIT_KM) return false;
+  var co = Math.cos(r[0][1] * Math.PI / 180), cevre = 0;
+  for (var i = 1; i < r.length; i++) {
+    var dx = (r[i][0] - r[i - 1][0]) * co, dy = r[i][1] - r[i - 1][1];
+    cevre += Math.sqrt(dx * dx + dy * dy);
+  }
+  return cevre * 111.32 > 30 * en;
+}
+function _kenarKiymiksiz(f) {
+  var g = f.geometry;
+  if (!g || (g.type !== "Polygon" && g.type !== "MultiPolygon")) return f;
+  var polis = g.type === "Polygon" ? [g.coordinates] : g.coordinates, atilan = 0;
+  var mp = polis.filter(function (p) {
+    var at = polis.length > 1 && p.length && _kenarKilSerit(p[0]);
+    if (at) atilan++;
+    return !at;
+  }).map(function (p) {
+    var q = p.filter(function (r, i) { return i === 0 || _kenarEnKm(r) >= KENAR_KIYMIK_KM; });
+    atilan += p.length - q.length;
+    return q;
+  });
+  return atilan ? { type: "Feature", properties: f.properties,
+                    geometry: { type: "MultiPolygon", coordinates: mp } } : f;
 }
 // Bir A kaynağının kenar verisi. Süre dolarsa null (çağıran sonra sürdürür —
 // bitenler önbellekte).

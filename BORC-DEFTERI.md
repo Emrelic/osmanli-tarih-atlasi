@@ -327,6 +327,7 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 
 | No | Tarih | İş | Ayrıntı |
 |---|---|---|---|
+| E-HAVVA-1218-237 | 18.12 | **Petek birlesiminde kil delik ve kil serit** (post-it #237) | gece kararı: site tarafinda elendi (js/app.js, dal postit-237): 1 km'den ince delik; 300 m'den ince ve uzun ayri parca. Kok motor ciktisinda duruyor (1923-07-24: 1667 deligin 996'si <1 km); motor dosyasina dokunulmadi. Yalniz 1923-07-24'te, canli sitede kod enjekte edilerek sinandi; denetle_yayin kosmadi. |
 | E1 | 19.11 | push_kapisi tam log | Ret nedeni (✗ satırı) sonradan okunsun diye kapı çıktısını dosyaya yazsın (C23) |
 | E2 | 19.11 | denetle_yayin bayat eşiği tasarımı | Eşik "yerlesimler.js son commit − donemler_on.js son commit" ölçüyor; başka dosya değişimi yaşlandırmıyor; veri değişikliği koşusuz girmeyince çıkmaz yaratıyor (hafıza: yayin-bayat-cikmazi). Kalıcı çözüm Emre kararı. |
 | E3 | 19.11 | OLAY_TARAF okuyuşu | `maddeSahipleri()` `devletler:` / `taraflar:` / `devlet:` sırasıyla okur; `olay_taraf` yalnız OLAYLAR* `kapsam:"dis"` için (js/app.js ~8791, ~17858); dump betikleri `devletler` alanını da almalı |
