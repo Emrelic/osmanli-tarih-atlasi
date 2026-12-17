@@ -293,6 +293,8 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 - **B-GECE-1218-234** (HAVVA post-it #234): dal `postit-234` @d09ab87a2 KASA kuyruğunda, denetle/damga koşmadı. Soluk ince izler ölçülmedi; düzeltme başka tarih/bölgede denenmedi.
 - **B-GECE-1218-248** (HAVVA post-it #248): Aricia -0504'te başlıyor, harita -0500 diliminde değişiyor; incelenmedi. Koşu sonrası -0534..-0500 ölçülecek. Dal `postit-248` @f98476850.
 
+- **B-GECE-1218-225** (HAVVA post-it #225, cevaplandı): Denizli ve Muğla'nın MS 1 sahipliği yazılı değil (kaynak araştırılmadı); basamak düzeltmesi (d5509cf97) gerçek ızgarada doğrulanmadı, koşu 1218 sonrası bakılacak.
+
 ## D. HATA VEREN · YAPILAMAYAN · ŞÜPHELİ/TEYİTSİZ
 
 | No | Tarih | Oturum | Ne | Ayrıntı | Durum |
