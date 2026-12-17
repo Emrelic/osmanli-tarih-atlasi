@@ -2659,10 +2659,10 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV: karamanogullari (KARAMANOĞULLARI) + Bingöl, KMÜ Sosyal Bilimler Dergisi 1 (2025) s.9, Hatıroğlu isyanı 675/1276 ve Karamanoğulları'nın katılımı.",
   alinti:"Baskılara dayanamayan Beylerbeyi Hatiroğlu Moğollar’a karşı isyan edince Karamanoğulları da ona katıldılar (675/1276)." },
 
-{ kimlik:"m-007590", t:"1277-01-01",
+{ kimlik:"m-007590", t:"1277-04-15",
   tur:"savas",
   b:"Baybars Elbistan'da Moğolları ağır yenilgiye uğratıp Kayseri'ye girdi",
-  gun:"Nisan 1277 (Zilkade 675; gün bilinmiyor)",
+  gun:"15 Nisan 1277 (10 Zilkade 675)",
   yer:"Elbistan", yer_id:"Elbistan",
   kisiler:"Baybars, Muînüddin Pervâne, Abaka Han",
   d:"Moğolların isteklerine dayanamayan Pervâne'nin çağrısıyla gelen Memlük Sultanı Baybars Elbistan ovasında Moğolları yendi ve Kayseri'de sevgiyle karşılandı. Pervâne'nin kararsızlığı yüzünden girişim sonuçsuz kaldı; ardından gelen Abaka Han büyük bir katliam yaptı, Pervâne'yi öldürttü ve Selçuklu devleti Tebriz'den gönderilen memurlarla yönetilmeye başladı.",
@@ -2673,7 +2673,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   kapsam:"dis",
   kaynak:"TDV: selcuklular (SELÇUKLULAR)",
   alinti:"Elbistan ovasında meydana gelen savaşta Moğollar ağır bir yenilgiye uğradı (Zilkade 675 / Nisan 1277).",
-  ic_not:"Pervâne'nin öldürülüşü pervane künyesinin kuruluşunu tetikledi (pervane iskeleti 1277-01-01) — o madde tekrarlanmadı. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV: selcuklular (SELÇUKLULAR) + Güneş, Fırat Üniversitesi Sosyal Bilimler Dergisi 20/2 (2010) s.343-360, Baybars 1277'de Moğolları Elbistan'da yenip Kayseri'ye girdi." },
+  ic_not:"Pervâne'nin öldürülüşü pervane künyesinin kuruluşunu tetikledi (pervane iskeleti 1277-01-01) — o madde tekrarlanmadı. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV: selcuklular (SELÇUKLULAR) + Güneş, Fırat Üniversitesi Sosyal Bilimler Dergisi 20/2 (2010) s.343-360, Baybars 1277'de Moğolları Elbistan'da yenip Kayseri'ye girdi. | HAKEM 17.12 (HAVVA): gün 1277-01-01 -> 1277-04-15. Kaynak: Fırat Üniv. SBD (DergiPark 715900): 10 Zilkade 675 / 15 Nisan 1277; Keleş, TDA 123/242 (2019) s.63-72." },
 
 { kimlik:"m-007591", odak_yer:["Ermenek"], t:"1277-01-01",
   tur:"savas",

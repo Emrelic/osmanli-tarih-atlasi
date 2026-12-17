@@ -108,6 +108,7 @@ Ceviri.ekle("ku","arayuz",{
 "# Aralık # (Rusya barışı: # Ramazan #; fiilî teslim günü kaynakta yok)":["# Kanûn # (aştiya Rûsyayê: # Remezan #; roja teslîma de facto di çavkaniyê de tune ye)", "98d5120b"],
 "# Aralık # (Treccani 'Vandali')":["# Kanûn # (Treccani 'Vandali')", "584eb210"],
 "# Aralık # (vefat; cülus günü kaynakta ayrıca yok)":["# Kanûn # (wefat; roja cilûsê di çavkaniyê de cuda tune ye)", "825cf380"],
+"# Aralık # (İzladi Geçidi; TDV # Kasım verir) — sefer Ekim #-Ocak #":["# Berfanbar # (Derbenda Zlatitsa/Izladi; TDV # Mijdarê dide) — sefer: Cotmeh #–Rêbendan #", "95d36ebf"],
 "# Aralık # - # Ocak #":["# Kanûn # - # Çile #", "8c78623a"],
 "# Aralık (Minye) · # Aralık (Asyut) · # Aralık # (Girga)":["# Kanûn (Minya) · # Kanûn (Asyût) · # Kanûn # (Girga)", "8c59c682"],
 "# Ağustos #":["# Tebax #", "4865b46b"],

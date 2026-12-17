@@ -1,6 +1,9 @@
 /* ÇEVİRİ ku · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("ku","olay",{
+"OLAYLAR_T5_1000A:1055-12-18:0":{"b": ["Tuxrul Beg ket Bexdayê", "38af55c2"], "d": ["Tuxrul Beg, ku li ser vexwendina xelîfe Qaîm-Bîemrullah hat Bexdayê, serdestiya Buweyhiyan bi dawî kir.", "f7f905d1"]},
+"OLAYLAR_T5_1000A:1056-01-01:0":{"b": ["Mûsil ket destê Selçûqiyan", "20b8da93"], "d": ["Mûsil li gel Iraqê derbasî Selçûqiyan bû; tevî dagirkirina kurt a Besasîrî, çar salan di destê Selçûqiyan de ma.", "a55cff1d"]},
+"OLAYLAR_T5_1000A:1061-01-01:0":{"b": ["Mûsil dîsa di destê Ukeylîyan de", "8b7c0603"], "d": ["Mûsil di 1061ê de dîsa ket bin serdestiya Ukeylî; piştî zeftkirina Selçûqî ya 1084an jî Melîkşah bajar vegerand mîrê Ukeylî.", "71824a2b"]},
 "OLAYLAR_T5_1000A:1064-01-01:0":{"b": ["Alparslan şahîtiya Nexçîwanê bi dawî kir", "5620360e"], "d": ["Alparslan, ku Rewadî têk bir, şahîtiya Nexçîwanê ya ku Dulefiyan ava kiribû ji holê rakir.", "f9fd7d73"]},
 "OLAYLAR_T5_1000A:1071-01-01:0":{"b": ["Mîr Saltuk Erzîrom fetih kir", "f52c09dd"], "d": ["Piştî Melazgirê Alparslan derdora Erzîromê wek îqta da Mîr Saltuk; Saltuk di heman salê de bajar girt û Begtiya Saltuklu hat avakirin (li gorî Yinanç 1080).", "505fcc25"]},
 "OLAYLAR_T5_1000A:1071-01-01:1":{"b": ["Danişmend Xazî Sêwas fetih kir", "348d7ad3"], "d": ["Danişmend Xazî, ku Sêwasa ku piştî Melazgirê wek îqta jê re hatibû dayîn girt, li vir navika xanedanê ava kir (dîroka fethê nîqaşbar e; rîwayeta 1080 jî heye).", "b9b5dd65"]},

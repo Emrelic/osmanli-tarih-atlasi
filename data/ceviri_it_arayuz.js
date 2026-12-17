@@ -109,6 +109,7 @@ Ceviri.ekle("it","arayuz",{
 "# Aralık # (Rusya barışı: # Ramazan #; fiilî teslim günü kaynakta yok)":["# dicembre # (pace con la Russia: # Ramadan #; giorno effettivo della consegna assente nella fonte)", "98d5120b"],
 "# Aralık # (Treccani 'Vandali')":["# dicembre # (Treccani 'Vandali')", "584eb210"],
 "# Aralık # (vefat; cülus günü kaynakta ayrıca yok)":["# dicembre # (morte; il giorno dell'ascesa al trono non è indicato a parte nella fonte)", "825cf380"],
+"# Aralık # (İzladi Geçidi; TDV # Kasım verir) — sefer Ekim #-Ocak #":["# dicembre # (passo di Zlatitsa/Izladi; TDV indica il # novembre) — campagna ottobre #–gennaio #", "95d36ebf"],
 "# Aralık # - # Ocak #":["# dicembre # - # gennaio #", "8c78623a"],
 "# Aralık (Minye) · # Aralık (Asyut) · # Aralık # (Girga)":["# dicembre (Minya) · # dicembre (Asyut) · # dicembre # (Girga)", "8c59c682"],
 "# Ağustos #":["# agosto #", "4865b46b"],

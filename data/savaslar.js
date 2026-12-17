@@ -187,7 +187,7 @@ window.SAVASLAR = [
 { t:"1396-09-25", tur:"meydan", ad:"Niğbolu",                   taraf_metin:"Haçlı ordusu",      sonuc:"zafer",   seri:"hacli",   lat:43.70, lon:24.90, taraf:["osmanli","macaristan","fransa","eflak"], galip:"osmanli" },
 { t:"1402-07-28", tur:"meydan", ad:"Ankara",                    taraf_metin:"Timur",             sonuc:"yenilgi", seri:"",        lat:40.10, lon:32.95, taraf:["osmanli","timurlu"], galip:"timurlu" },
 { t:"1416-05-29", tur:"deniz", ad:"Gelibolu (deniz)",          taraf_metin:"Venedik",           sonuc:"yenilgi", seri:"venedik", lat:40.35, lon:26.60, taraf:["osmanli","venedik"], galip:"venedik" },
-{ t:"1443-11-24", tur:"meydan", ad:"İzladi",                    taraf_metin:"Macar-Haçlı ordusu",sonuc:"yenilgi", seri:"hacli",   lat:42.75, lon:23.90, taraf:["osmanli","macaristan"], galip:"macaristan" },
+{ t:"1443-12-12", tur:"meydan", ad:"İzladi",                    taraf_metin:"Macar-Haçlı ordusu",sonuc:"yenilgi", seri:"hacli",   lat:42.75, lon:23.90, taraf:["osmanli","macaristan"], galip:"macaristan" },
 { t:"1444-11-10", tur:"meydan", ad:"Varna",                     taraf_metin:"Haçlı ordusu",      sonuc:"zafer",   seri:"hacli",   lat:43.22, lon:27.90, taraf:["osmanli","macaristan"], galip:"osmanli" },
 { t:"1448-10-17", tur:"meydan", ad:"II. Kosova",                taraf_metin:"Macar-Haçlı ordusu",sonuc:"zafer",   seri:"hacli",   lat:42.63, lon:21.12, taraf:["osmanli","macaristan"], galip:"osmanli" },
 { t:"1473-08-11", tur:"meydan", ad:"Otlukbeli",                 taraf_metin:"Akkoyunlu",         sonuc:"zafer",   seri:"",        lat:39.97, lon:40.00, taraf:["osmanli","akkoyunlu"], galip:"osmanli" },
@@ -662,10 +662,10 @@ window.SEFERLER = [
 // coğrafi konumundan alındı (Zlatitsa, 42,71K/24,14D).
 // Kronoloji tarafında zaten madde var (dokunulmadı, başka oturumun işi):
 // olaylar*.js "Uzun Sefer'in başlaması" (1443-01-01, Belgrad) ve "İzladi
-// bozgunu — Uzun Sefer" (1443-11-01, Niş) — bu SEFERLER kaydı onları
+// bozgunu — Uzun Sefer" (1443-12-12, Niş) — bu SEFERLER kaydı onları
 // haritada bir güzergâh/ok olarak tamamlıyor, çelişmiyor.
 { ad:"Uzun Sefer (1443) — Niş-Sofya-İzladi seferi", tur:"sefer", sonuc:"belirsiz", taraf:"dusman", renk:"#1f5fa8",
-  f:"1443-10-01", t:"1443-11-24",
+  f:"1443-10-01", t:"1443-12-12",
   yol:[[20.46,44.82],[21.90,43.32],[23.32,42.70],[24.14,42.71]] },
 { ad:"Varna Haçlı seferi (1444)", tur:"sefer", sonuc:"zafer", taraf:"dusman", renk:"#1f5fa8",
   f:"1444-09-20", t:"1444-11-10",

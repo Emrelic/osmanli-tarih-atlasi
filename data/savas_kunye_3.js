@@ -308,10 +308,10 @@ window.SAVAS_KUNYE_3 = [
   ],
   kaynak:"TDV: murad-ii (DİA 31, 2020, s. 164-172) · TDV: belgrad (DİA 5, 1992, s. 407-409)" },
 
-{ id:"kunye-izladi-derbendi-1443", savas_ad:"İzladi", savas_t:"1443-11-01", tur:"meydan",
-  baslik:"İzladi Derbendi Savaşı (24 Kasım 1443)",
-  tarih_metin:"1 Şâban 847 / 24 Kasım 1443 (murad-ii) · 1443 (izladi)",
-  celiski:"TDV murad-ii: 1 Şâban 847 / 24 Kasım 1443; atlas kronolojisi: 1443-11-01. Ayrıca sonuçta çelişki: murad-ii II. Murad'ın Haçlıları geçitte durdurduğunu, varna-muharebesi 'zorlukla başardığını' yazar; izladi ise II. Murad'ın kuvvetlerinin bozguna uğrayıp çekildiğini, Haçlıların derbendi aşıp Filibe ovasına indiğini, sonra kış yüzünden döndüğünü yazar.",
+{ id:"kunye-izladi-derbendi-1443", savas_ad:"İzladi", savas_t:"1443-12-12", tur:"meydan",
+  baslik:"İzladi Derbendi Savaşı (12 Aralık 1443)",
+  tarih_metin:"12 Aralık 1443 (Cîmpeanu 2024; Babinger) · TDV murad-ii: 1 Şâban 847 / 24 Kasım 1443",
+  celiski:"TDV murad-ii: 1 Şâban 847 / 24 Kasım 1443; atlas günü 12 Aralık 1443 (Cîmpeanu 2024; Babinger). Ayrıca sonuçta çelişki: murad-ii II. Murad'ın Haçlıları geçitte durdurduğunu, varna-muharebesi 'zorlukla başardığını' yazar; izladi ise II. Murad'ın kuvvetlerinin bozguna uğrayıp çekildiğini, Haçlıların derbendi aşıp Filibe ovasına indiğini, sonra kış yüzünden döndüğünü yazar.",
   taraflar:[
     { ad:"Osmanlı ordusu", devlet_id:"osmanli", komutan:"II. Murad · Kasım Paşa · Turahan Bey", mevcut_toplam:"bilinmiyor", piyade:"bilinmiyor", suvari:"bilinmiyor", top:"bilinmiyor", tufek:"bilinmiyor", gemi:"yok", notlar:"murad-ii: uç beyleri İzladi savaşında Kasım Paşa'ya gerektiği gibi yardım etmedikleri için Turahan Bey yakalanıp Tokat'a hapsedildi." },
     { ad:"Haçlı ordusu (Macar Kralı Vladislav, Hunyadi; Sırp despotu müttefik)", devlet_id:"macaristan", komutan:"Kral Vladislav (I. Ulászló) · János Hunyadi (Yanko) · Sırp Despotu Curac Brankoviç", mevcut_toplam:"bilinmiyor", piyade:"bilinmiyor", suvari:"bilinmiyor", top:"bilinmiyor", tufek:"bilinmiyor", gemi:"yok", notlar:"Ekim 1443'te Tuna'yı aşıp Niş ve Sofya'yı aldılar ('Uzun Sefer'). Sırp despotunun katılımı murad-ii ve varna-muharebesi'nde." }
