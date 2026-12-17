@@ -6030,7 +6030,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Jiu Tangshu 5 + Salman, Belleten 54/211 (1990): 670 de Tibet baskını, Dört Garnizon terk."
  },
  { "kimlik":"m-002373",
-  "t": "0692-11-14",
+  "t": "0692-12-08",
   "devlet": "tang",
   "taraflar": [
    "tang",
@@ -6050,9 +6050,9 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   ],
   "d": "Kuça (Kuqa) yerleşiminin sahibi Tibet İmparatorluğu iken Tang Hanedanı oldu. Gerekçe ve kaynak aşağıdadır. ‖ Hotan yerleşiminin sahibi Tibet İmparatorluğu iken Tang Hanedanı oldu. Gerekçe ve kaynak aşağıdadır. ‖ Kâşgar Tang Hanedanı egemenliğine geçti: Wang Xiaojie Tibet'i yendi, Kâşgar Dört Garnizon ile Tang'a döndü.",
   "kaynak": "舊唐書 juan 198 (zh.wikisource.org/wiki/舊唐書/卷198): «則天臨朝，長壽元年，武威軍總管王孝傑、阿史那忠節大破吐蕃，克復龜茲、於闐等四鎮，自此復於龜茲置安西都護府» | 舊唐書 juan 196下 (zh.wikisource.org/wiki/舊唐書/卷196下): «自是安西阻絕，莫知存否。» | f: Jiu Tang 6 «冬十月» 長壽元年 (692-11-14; bozkir3 hesabı); t=791-01-01 yıl (貞元七年): Anxi ile bağ koptu, Kuça’nın Tibet’e fiilî düşüş yılı okunmadı (BEYAN). ‖ 舊唐書 juan 198 (zh.wikisource.org/wiki/舊唐書/卷198): «則天臨朝，長壽元年，武威軍總管王孝傑、阿史那忠節大破吐蕃，克復龜茲、於闐等四鎮» | 舊唐書 juan 6 (zh.wikisource.org/wiki/舊唐書/卷6): «冬十月，武威軍總管王孝傑大破吐蕃，復龜茲、于闐、疏勒、碎葉鎮。» | 舊唐書 juan 196下 (zh.wikisource.org/wiki/舊唐書/卷196下): «自是安西阻絕，莫知存否。» | BEYAN: t=0791-01-01 yıl (貞元七年 ≈ 791; yıl numarası sayfa bağlamından, ay/gün yok): Beiting 790’da düştü, Anxi (Dört Garnizon) ile bağ 791’de koptu; Hotan’ın fiilî düşüş yılı okunmadı. TDV Hoten 744’ten itibaren Hoten’i Uygur Kağanlığı sınırlarında sayar → bu yüzden ÇELİŞKİ: aşağıdaki dilim TDV’yi (esas) izler; 744-791 arası Çin kaynağında Tang garnizonu görünür. ‖ Jiu Tang shu juan 6 «Zetian ji» (Wikisource 舊唐書/卷6) (長壽元年): «冬十月，武威軍總管王孝傑大破吐蕃，復龜茲、于闐、疏勒、碎葉鎮。» · Xin Tang shu (Ouyang Xiu vd., 1060) juan 221 shang «Xiyu» (Wikisource 新唐書/卷221上): «開元十六年，始遣大理正喬夢松攝鴻臚少卿，冊其君安定為疏勒王。天寶十二載，首領裴國良來朝，授折沖都尉» | BEYAN: bitiş 0766-01-01 karluk künyesinin f'sidir (hayalet devlet önlemi). ÇELİŞKİ: TDV Kâşgar «Karluklar 750’de şehri tekrar ele geçirdiler» der (TDV Karluklar md. devleti 766'da kurulmuş sayar); Çin metni Pei Guoliang'ın 753'te Tang unvanı aldığını yazar — üç kaynak çelişkili, çözüm RAPOR.md künye düzeltme önerisi (karluk f 0750). TDV 715 Kuteybe akını (TDV Kâşgar) kalıcı hâkimiyet sayılmadı. Çin ay-güneş takvimi → Jülyen: 長壽元年冬十月 ayı başı → 0692-11-14; astronomik ay/zhongqi hesabı, ±1-2 gün; Jülyen kalır (1582 öncesi).", "ic_not_kaynak":"(denetim/dogu/cin2/_cal.py işlevleri, gün-sayacı gz() ile)",
-  "ic_not_ham_gun":"0692-11-14 (kaynak ifadesine göre ay düzeyi)", "gun": "0692-11-14 (gün kesin değil)",
-  "kesinlik": "ay",
-  "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Jiu Tangshu 6 ve 198 + Salman, Belleten 54/211 (1990) ss. 921-934: 692 de Wang Xiaojie nin zaferi ve Dört Garnizon un yeniden tesisi.",
+  "ic_not_ham_gun":"0692-11-14 (kaynak ifadesine göre ay düzeyi)", "gun": "0692-12-08",
+  "kesinlik": "gun",
+  "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Jiu Tangshu 6 ve 198 + Salman, Belleten 54/211 (1990) ss. 921-934: 692 de Wang Xiaojie nin zaferi ve Dört Garnizon un yeniden tesisi. | HAKEM 17.12 (HAVVA): gün 0692-11-14 -> 0692-12-08. Kaynak: Xin Tangshu 4 (十月丙戌); Zizhi tongjian 205 (冬十月丙戌).",
   "sinir_id": []
  },
  { "kimlik":"m-002629",

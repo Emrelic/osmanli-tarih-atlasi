@@ -770,7 +770,7 @@ window.DEVLETLER = [
     { kimlik:"m-023662", t:"1301-01-14", tur:"bolunme", b:"III. András'ın ölümüyle Árpád hanedanı sona erdi, seçimli krallık dönemi başladı" },
     { kimlik:"m-024172", t:"1387-03-31", tur:"hukumdar", b:"Luxemburglu Zsigmond (Sigismund) tahta çıktı" },
     { kimlik:"m-024250", t:"1396-09-25", tur:"savas", b:"Niğbolu Haçlı Seferi'ne öncülük etti" },
-    { kimlik:"m-024522", odak_yer:["Niş"], t:"1443-11-01", tur:"savas", b:"Osmanlı kuvvetlerinin Hunyadi karşısında bozguna uğradığı İzladi Derbendi muharebesi", ic_not:"Düzeltme 9 Aralık 2026: 'Hunyadi'nin Osmanlı'ya yenilgisi'→Osmanlı kuvvetleri İzladi Derbendi'nde bozguna uğradı, haçlılar geçti; dayanak: islamansiklopedisi.org.tr/izladi; islamansiklopedisi.org.tr/macaristan (1443-1444 kışı). Ay (Kasım) doğrulanmadı; tarih değiştirilmedi. LAB denetimi: DOĞRU (kısmen)" },
+    { kimlik:"m-024522", odak_yer:["Niş"], t:"1443-12-12", tur:"savas", b:"Osmanlı kuvvetlerinin Hunyadi karşısında bozguna uğradığı İzladi Derbendi muharebesi", ic_not:"Düzeltme 9 Aralık 2026: 'Hunyadi'nin Osmanlı'ya yenilgisi'→Osmanlı kuvvetleri İzladi Derbendi'nde bozguna uğradı, haçlılar geçti; dayanak: islamansiklopedisi.org.tr/izladi; islamansiklopedisi.org.tr/macaristan (1443-1444 kışı). Ay (Kasım) doğrulanmadı; tarih değiştirilmedi. LAB denetimi: DOĞRU (kısmen) | HAKEM 17.12 (HAVVA): İzladi geçidi çarpışması -> 1443-12-12. Kaynak: Cîmpeanu, JBBSS 7/12 (2024); Babinger (Harp Tarihi Dergisi 7, 2023 çevirisi). TDV murad-ii 24 Kasım verir." },
     { kimlik:"m-024604", t:"1456-07-22", tur:"savas", b:"Belgrad'ı savunarak II. Mehmed'i geri püskürttü" },
     { kimlik:"m-024614", t:"1458-01-24", tur:"hukumdar", b:"Hunyadi Mátyás (Corvinus) tahta çıktı, altın çağ başladı" },
     { kimlik:"m-024814", t:"1490-04-06", tur:"hukumdar", b:"Mátyás'ın ölümüyle Jagiellon hanedanı tahta geçti, merkezi otorite zayıfladı" },
@@ -1429,7 +1429,7 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-024937", odak_yer:["Fas"], t:"1511-01-01", tur:"kurulus", b:"Muhammed, elli kadar kabile reisinden Sûs bölgesinin cihad emîri olarak biat aldı (916)" },
     { kimlik:"m-025210", odak_yer:["Fas"], t:"1549-01-01", tur:"toprak-kazanc", b:"Fas şehrine girip Vattâsî hâkimiyetine son verdi (956)" },
-    { kimlik:"m-025415", odak_yer:["Fas"], t:"1591-04-13", tur:"toprak-kazanc", b:"Ahmed el-Mansûr'un ordusu Tondibi zaferiyle Songhay İmparatorluğu'nu yıktı" },
+    { kimlik:"m-025415", odak_yer:["Fas"], t:"1591-03-13", tur:"toprak-kazanc", b:"Ahmed el-Mansûr'un ordusu Tondibi zaferiyle Songhay İmparatorluğu'nu yıktı", ic_not:"HAKEM 17.12 (HAVVA): gün 1591-04-13 -> 1591-03-13. Kaynak: Hunwick, Timbuktu and the Songhay Empire (2003) s.189-192 (17 Cemaziyelevvel 999); Kaba, JAH 22/4 (1981) s.457. Tarih es-Sudan (Houdas) 12 Nisan okuması seçilmedi." },
     { kimlik:"m-025772", odak_yer:["Fas"], t:"1659-01-01", tur:"son", b:"İç çekişmeler sonucu son Sâdî sultanı öldürüldü, hanedan sona erdi (1069)" }
   ]
 },
@@ -1440,7 +1440,7 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-025215", odak_yer:["Fas"], t:"1549-01-31", tur:"kurulus", b:"Sâdî hanedanı, Vattâsîleri yenerek Fas ve Marakeş'i aldı", kaynak:"TDV: vattasiler: '(2 Muharrem 956 / 31 Ocak 1549)' — künye f: 1549-01-01 YIL kodlu kaldı" },
     { kimlik:"m-025369", odak_yer:["Fas"], t:"1578-08-04", tur:"savas", b:"Üç Kral Savaşı'nda Osmanlı destekli aday tahta çıktı, bağımsızlık korundu" },
-    { kimlik:"m-025416", odak_yer:["Timbuktu"], t:"1591-04-13", tur:"toprak-kazanc", b:"Tondibi zaferiyle Songhay İmparatorluğu'nu yıkıp Timbuktu'yu ele geçirdi" },
+    { kimlik:"m-025416", odak_yer:["Timbuktu"], t:"1591-03-13", tur:"toprak-kazanc", b:"Tondibi zaferiyle Songhay İmparatorluğu'nu yıkıp Timbuktu'yu ele geçirdi", ic_not:"HAKEM 17.12 (HAVVA): gün 1591-04-13 -> 1591-03-13. Kaynak: Hunwick, Timbuktu and the Songhay Empire (2003) s.189-192 (17 Cemaziyelevvel 999); Kaba, JAH 22/4 (1981) s.457. Tarih es-Sudan (Houdas) 12 Nisan okuması seçilmedi." },
     { kimlik:"m-025793", odak_yer:["Reşîd"], t:"1664-08-02", tur:"hukumdar", kaynak:"TDV: mevlay-resid: '(9 Muharrem 1075 / 2 Ağustos 1664)'", b:"Mevlây Reşîd başa geçti; Alevî (Filalî) hanedanı fiilen iktidara geldi (şehirlerin tam ele geçirilişi onun döneminde, sonraki 20 yıl içinde tamamlandı)" },
     { kimlik:"m-025842", odak_yer:["Fas"], t:"1672-04-13", tur:"hukumdar", b:"Mevlây İsmâil tahta çıktı, merkezi otoriteyi güçlendirdi (1727'ye dek)", kaynak:"TDV: mevlay-ismail: '15 Zilhicce 1082 (13 Nisan 1672) tarihinde tamamlanan merasimde' (biat)" },
     { kimlik:"m-027466", odak_yer:["Fas"], t:"1844-08-14", tur:"savas", b:"Isly Savaşı'nda Fransa'ya yenildi" },
@@ -6187,14 +6187,14 @@ window.DEVLETLER = [
   ]
 },
 { id:"songhay-imparatorlugu", ad:"Songhay İmparatorluğu", tur:"imparatorluk", bolge:"bati-afrika",
-  f:"1464-01-01", t:"1591-04-13", baskent:"Gao",
+  f:"1464-01-01", t:"1591-03-13", baskent:"Gao",
   ozet:"Sünnî Ali'nin Mali'nin mirasını devralıp genişlettiği, Askiya Muhammed döneminde Timbuktu'yu bir İslâm ilim merkezine dönüştüren Batı Afrika imparatorluğu; Fas Sâdî ordusunun ateşli silahlarla kazandığı Tondibi zaferiyle yıkıldı. TDV'de ayrıntılı madde yok; standart akademik kaynağa göre yazıldı.",
   kaynak:"EBSCO Research Starters, Songhai Empire, https://ebsco.com/research-starters/history/songhai-empire",
-  ic_not:"KUNYE-AFRIKA-1110: Atlas f=1464, t=1591-04-13. EBSCO: Sonni Ali yaklaşık 1464'te tahta çıktı, imparatorluk c. 1464-1591; Tondibi Muharebesi Mart 1591'de (13 Nisan değil). Arama özetlerinde bazı kaynaklar Tondibi'yi 13 Mart 1591 veriyor; atlas t=04-13 ile çelişir, ay ve gün ayrıca TDV/Hunwick (Timbuktu and the Songhay Empire) ile teyit edilmeli.",
+  ic_not:"KUNYE-AFRIKA-1110: Atlas f=1464, t=1591-04-13. EBSCO: Sonni Ali yaklaşık 1464'te tahta çıktı, imparatorluk c. 1464-1591; Tondibi Muharebesi Mart 1591'de (13 Nisan değil). Arama özetlerinde bazı kaynaklar Tondibi'yi 13 Mart 1591 veriyor; atlas t=04-13 ile çelişir, ay ve gün ayrıca TDV/Hunwick (Timbuktu and the Songhay Empire) ile teyit edilmeli. | HAKEM 17.12 (HAVVA): gün 1591-04-13 -> 1591-03-13. Kaynak: Hunwick, Timbuktu and the Songhay Empire (2003) s.189-192 (17 Cemaziyelevvel 999); Kaba, JAH 22/4 (1981) s.457. Tarih es-Sudan (Houdas) 12 Nisan okuması seçilmedi. Künye ucu muharebe gününe alındı (12 Nisan yönetimin sonu okuması ayrıca mümkün; koordinatöre bildirildi).",
   kronoloji:[
     { kimlik:"m-024646", odak_yer:["Gao"], t:"1464-01-01", tur:"kurulus", b:"Sünnî Ali, Songhay'ı büyük bir imparatorluğa dönüştürmeye başladı" },
     { kimlik:"m-024822", odak_yer:["Timbuktu"], t:"1493-01-01", tur:"hukumdar", b:"Askiya Muhammed tahta çıkıp Timbuktu'yu ilim merkezi yaptı" },
-    { kimlik:"m-025417", odak_yer:["Gao"], t:"1591-04-13", tur:"son", b:"Tondibi Savaşı'nda Fas (Sâdî) ordusuna yenilip yıkıldı", ic_not_b:"eski b: Tondibi Savaşı'nda Fas (Sâdî) ordusuna yenilip yıkıldı (bkz. [[fas]])" }
+    { kimlik:"m-025417", odak_yer:["Gao"], t:"1591-03-13", tur:"son", b:"Tondibi Savaşı'nda Fas (Sâdî) ordusuna yenilip yıkıldı", ic_not_b:"eski b: Tondibi Savaşı'nda Fas (Sâdî) ordusuna yenilip yıkıldı (bkz. [[fas]])", ic_not:"HAKEM 17.12 (HAVVA): gün 1591-04-13 -> 1591-03-13. Kaynak: Hunwick, Timbuktu and the Songhay Empire (2003) s.189-192 (17 Cemaziyelevvel 999); Kaba, JAH 22/4 (1981) s.457. Tarih es-Sudan (Houdas) 12 Nisan okuması seçilmedi." }
   ,
     { kimlik:"m-024675", odak_yer:["Timbuktu"], t:"1468-01-01", tur:"toprak-kazanc", b:"Sünnî Ali, Tuareglerin elindeki Timbuktu'yu alarak imparatorluğa kattı", kaynak:"bulunamadı (TDV) — standart akademik kaynak, çevrimiçi ikincil kaynaklarla (Britannica 'Sonni Ali') doğrulandı." },
     { kimlik:"m-024709", odak_yer:["Cenne"], t:"1473-01-01", tur:"toprak-kazanc", b:"Sünnî Ali, yedi yıl süren kuşatmanın ardından Cenne'yi (Jenne) açlığa mahkûm ederek teslim aldı", kaynak:"bulunamadı (TDV) — standart akademik kaynak, çevrimiçi ikincil kaynaklarla doğrulandı." }

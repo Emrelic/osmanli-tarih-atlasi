@@ -1617,7 +1617,7 @@ window.OLAY_TARAF = {
  "1221-03-01|Celâleddin Nîşâbur'dan Gazne'ye çekildi": ["mogol-imparatorlugu"],
  "1221-03-25|Robert de Courtenay İstanbul’da taç giydi": ["latin-imparatorlugu"],
  "1221-04-10|Moğollar Nîşâbur'u aldı": ["mogol-imparatorlugu","harizmsah"],
- "1221-11-26|Celâleddin Moğollar karşısında Hindistan'a (İndus ötesine) sığınmak zorunda kaldı": ["harizmsah","mogol-imparatorlugu"],
+ "1221-11-24|Celâleddin Moğollar karşısında Hindistan'a (İndus ötesine) sığınmak zorunda kaldı": ["harizmsah","mogol-imparatorlugu"],
  "1222-01-01|Altın Boğa (Aranybulla): II. Endre soylulara kralın yasa dışı eylemine direnme hakkını tanıdı": ["macaristan"],
  "1222-01-01|Angrok (Ken Arok) Kadiri kralını devirdi; Tumapel merkezli Singhasari, Kadiri'nin yerini aldı (1222) ve eski Janggala topraklarını birleştirdi": ["singhasari","kediri"],
  "1222-01-01|I. Alâeddin Keykubad Kalonoros'u (Alâiye) aldı": ["selcuklu"],
