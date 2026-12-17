@@ -713,7 +713,7 @@ window.KRONOLOJI_INGILTERE = [
   yer_id:"",
   ic_not_ham3_gun:"26 Ocak 1699 = 24 Receb 1110 (TDV `karlofca`; Gregoryen — İngiliz takviminde 16 Ocak 1698/99)", gun:"26 Ocak 1699 = 24 Receb 1110 (TDV; Gregoryen — İngiliz takviminde 16 Ocak 1698/99)",
   d:"İngiltere ve Hollanda elçileri, Osmanlı Devleti ile Kutsal İttifak (Avusturya, Lehistan, Venedik, Rusya) arasındaki barış görüşmelerinde ara buluculuk yaptı; İngiliz elçi Lord Paget bu süreçte etkin rol oynadı. Osmanlı-Habsburg ilişkilerinde dönüm noktası olan bu antlaşma, İngiltere'nin Osmanlı diplomasisindeki artan ağırlığını da gösterdi.",
-  kaynak:"ingiltere (TDV) — dunya değeri kronoloji_habsburg.js ve kronoloji_venedik.js ile BİREBİR eşleştirildi", yer_kon:[45.2058,19.9339] },
+  kaynak:"ingiltere (TDV)", ic_not_kaynak:"dunya değeri kronoloji_habsburg.js ve kronoloji_venedik.js ile BİREBİR eşleştirildi", yer_kon:[45.2058,19.9339] },
 
 // ═════════════ K) BİRLİK YASASI VE ERKEN HANOVER DÖNEMİ (1701-1763) ═════════════
 
@@ -1092,7 +1092,7 @@ window.KRONOLOJI_INGILTERE = [
   yer_id:"İstanbul",
   gun:"4 Ekim 1853 — Osmanlı'nın Rusya'ya savaş ilânı; Britanya'nın savaşa girişi 28 Mart 1854 (İngiltere kronolojisi)",
   d:"Rusya'nın Osmanlı topraklarındaki Ortodoks Hıristiyanlar üzerinde koruyuculuk iddiasıyla başlattığı kriz, Britanya ve Fransa'nın 28 Mart 1854'te Osmanlı yanında savaşa girmesiyle büyük bir Avrupa savaşına dönüştü. Britanya için savaş, Rusya'nın Akdeniz ve Hindistan yolu üzerindeki genişlemesini durdurma stratejisinin parçasıydı.",
-  kaynak:"ingiltere (TDV) — dunya değeri kronoloji_rusya.js ile BİREBİR eşleştirildi" },
+  kaynak:"ingiltere (TDV)", ic_not_kaynak:"dunya değeri kronoloji_rusya.js ile BİREBİR eşleştirildi" },
 
 { kimlik:"m-015575", t:"1854-09-20", b:"Alma Savaşı", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["askeri","savas","birlesik-krallik","konu-askeri"],
@@ -1121,7 +1121,7 @@ window.KRONOLOJI_INGILTERE = [
   onem:5, dunya:4, kapsam:"dis", etiket:["antlasma","birlesik-krallik","konu-diplomasi"],
   yer_id:"Paris",
   d:"Antlaşma, Karadeniz'i tarafsızlaştırıp Rusya'nın burada savaş donanması bulundurmasını yasakladı ve Osmanlı Devleti'nin toprak bütünlüğünü Avrupa güçlerinin ortak güvencesine bağladı. Britanya için antlaşma, Rusya'nın güneye yayılma stratejisini bir kuşak boyunca durdurma hedefinin diplomatik tescili oldu.",
-  kaynak:"ingiltere (TDV) — dunya değeri kronoloji_rusya.js ile BİREBİR eşleştirildi" },
+  kaynak:"ingiltere (TDV)", ic_not_kaynak:"dunya değeri kronoloji_rusya.js ile BİREBİR eşleştirildi" },
 
 { kimlik:"m-015625", t:"1857-05-10", b:"Hint Ayaklanması başladı", tur:"isyan",
   onem:5, dunya:4, kapsam:"dis", etiket:["isyan","askeri","birlesik-krallik","konu-askeri","konu-isyan"],
@@ -1208,7 +1208,7 @@ window.KRONOLOJI_INGILTERE = [
   onem:4, dunya:4, kapsam:"dis", etiket:["antlasma","diplomasi","birlesik-krallik","konu-diplomasi"],
   yer_id:"Berlin",
   d:"Disraeli'nin öncülük ettiği Berlin Kongresi, Ayastefanos Antlaşması'nın Rusya'ya tanıdığı aşırı kazanımları geriye çekerek Osmanlı topraklarının büyük bölümünü Osmanlı'da bıraktı; Disraeli bunu 'onurlu bir barış' olarak Britanya'ya sundu. Antlaşma, Balkanlar'ın sınırlarını yeniden çizerek 20. yüzyıl başına kadar sürecek bölgesel gerginliklerin de zeminini oluşturdu.",
-  kaynak:"ingiltere (TDV) — dunya değeri kronoloji_rusya.js ve kronoloji_habsburg.js ile BİREBİR eşleştirildi" },
+  kaynak:"ingiltere (TDV)", ic_not_kaynak:"dunya değeri kronoloji_rusya.js ve kronoloji_habsburg.js ile BİREBİR eşleştirildi" },
 
 { kimlik:"m-016255", t:"1882-09-13", b:"Tell el-Kebir Savaşı — Britanya Mısır'ı işgal etti", tur:"isgal",
   onem:5, dunya:3, kapsam:"dis", etiket:["askeri","toprak-kazanc","birlesik-krallik","konu-askeri"],

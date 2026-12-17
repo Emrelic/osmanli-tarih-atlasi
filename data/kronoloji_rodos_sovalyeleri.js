@@ -179,7 +179,7 @@ window.KRONOLOJI_RODOS_SOVALYELERI = [
 { kimlik:"m-010085", t:"1480-05-23", b:"Fâtih'in Rodos kuşatmasının başlaması", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"Rodos",
   etiket:["askeri","kusatma","konu-askeri"],
   d:"Mesih Paşa kumandasındaki Osmanlı donanması Rodos önüne geldi ve şehir kuşatıldı; kaynaklara göre filo yüz altmış parçaydı. Kuşatma üç ay sürdü ve surlarda büyük gedikler açıldı. Şövalyeler için bu, kuruluşlarından beri karşılaştıkları en ağır sınavdı.",
-  kaynak:"TDV 'rodos' md.: \"Osmanlılar 885 (1480) ilkbaharında Rodos'a yönelik ilk ciddi seferi icra ettiler\" · Vatin (1994) · devletler.js dizin kaydıyla uyumlu" },
+  kaynak:"TDV 'rodos' md.: \"Osmanlılar 885 (1480) ilkbaharında Rodos'a yönelik ilk ciddi seferi icra ettiler\" · Vatin (1994)", ic_not_kaynak:"devletler.js dizin kaydıyla uyumlu" },
 
 { kimlik:"m-010087", t:"1480-07-28", b:"Saint Nicholas burcuna yapılan büyük hücumun kırılması", tur:"savas", onem:5, dunya:2, kapsam:"dis", yer_id:"Rodos",
   etiket:["askeri","kusatma","konu-askeri"],
@@ -248,7 +248,7 @@ window.KRONOLOJI_RODOS_SOVALYELERI = [
 { kimlik:"m-010759", t:"1522-12-21", b:"Rodos'un teslim şartlarının kabulü — 212 yıllık devletin sonu", tur:"toprak-kayip", onem:5, dunya:4, kapsam:"dis", yer_id:"Rodos",
   etiket:["toprak-kayip","antlasma","son","konu-askeri","konu-siyasi","konu-diplomasi"],
   d:"Altı aylık kuşatmanın sonunda L'Isle-Adam teslim şartlarını kabul etti; şövalyelere silâh ve bayraklarıyla adadan çıkma, halka din serbestliği ve beş yıl vergi muafiyeti tanındı. Kanûnî'nin bu cömert şartları, tarikatı yok etmek yerine uzaklaştırmayı tercih ettiğini gösterir ve sonradan çok tartışılmıştır. Rodos'taki şövalye devleti böylece sona erdi.",
-  kaynak:"TDV `rodos`: \"Zorlu ve kanlı çarpışmalar neticesinde 1 Safer 929’da (20 Aralık 1522) diğer adalarla birlikte Rodos’u fethetti.\" · Vatin (1994) (doğrulanmadı) · BEYAN — ÇELİŞKİ: kullanılan gün 1522-12-21 (Vatin: teslim şartlarının imzası) · kullanılmayan kaynaklı gün 1522-12-20 (TDV: fetih) · künyedeki 1522-12-25 hiçbir kaynakta yok · neden: iki kaynak iki gün veriyor, tek seçilmez (§4 ⑥) · 🟢 `dunya:4` referansı BEN kuruyorum" },
+  kaynak:"TDV `rodos`: \"Zorlu ve kanlı çarpışmalar neticesinde 1 Safer 929’da (20 Aralık 1522) diğer adalarla birlikte Rodos’u fethetti.\" · Vatin (1994) (doğrulanmadı) · BEYAN — ÇELİŞKİ: kullanılan gün 1522-12-21 (Vatin: teslim şartlarının imzası) · kullanılmayan kaynaklı gün 1522-12-20 (TDV: fetih) · neden: iki kaynak iki gün veriyor, tek seçilmez (§4 ⑥)", ic_not_kaynak:"künyedeki 1522-12-25 hiçbir kaynakta yok | 🟢 `dunya:4` referansı BEN kuruyorum" },
 
 { kimlik:"m-010765", t:"1523-01-01", b:"Şövalyelerin Rodos'tan ayrılması — tarikatın topraksız kalması", tur:"son", onem:5, dunya:2, kapsam:"dis", yer_id:"Rodos",
   etiket:["toprak-kayip","sosyal","konu-askeri","konu-siyasi","konu-din","konu-sosyal"],
@@ -263,7 +263,7 @@ window.KRONOLOJI_RODOS_SOVALYELERI = [
 { kimlik:"m-010885", t:"1530-03-24", b:"Malta ve Trablusgarp'ın Şarlken tarafından tarikata verilmesi", tur:"kurulus", onem:5, dunya:3, kapsam:"dis", yer_id:"Malta",
   etiket:["toprak-kazanc","diplomasi","konu-askeri","konu-siyasi","konu-diplomasi","konu-din"],
   d:"İmparator V. Karl (Şarlken), Malta adalarını ve Trablusgarp'ı yıllık bir şahin sembolik kirası karşılığında tarikata bağışladı. Şövalyeler yedi yıl sonra yeniden toprak sahibi bir devlet oldular, ama bu kez Sicilya Krallığı'na feodal bağla bağlıydılar. Trablusgarp yükümlülüğü, tarikatı istemediği bir Kuzey Afrika savunmasına mecbur etti.",
-  kaynak:"TDV 'malta' md.: Kanûnî Sultan Süleyman transferred the Knights of Saint Jean from Rhodes, and Spain's King Carlos V settled them in Malta in 1530 · Mallia-Milanes (ed.), Hospitaller Malta 1530-1798 · 🟢 `dunya:3` referansı BEN kuruyorum" },
+  kaynak:"TDV 'malta' md.: Kanûnî Sultan Süleyman transferred the Knights of Saint Jean from Rhodes, and Spain's King Carlos V settled them in Malta in 1530 · Mallia-Milanes (ed.), Hospitaller Malta 1530-1798", ic_not_kaynak:"🟢 `dunya:3` referansı BEN kuruyorum" },
 
 { kimlik:"m-010890", t:"1531-01-01", b:"Modon baskını — Malta'dan ilk büyük deniz harekâtı", tur:"savas", onem:3, dunya:1, kapsam:"dis", yer_id:"Modon",
   etiket:["askeri","konu-askeri"],
@@ -433,7 +433,7 @@ window.KRONOLOJI_RODOS_SOVALYELERI = [
 { kimlik:"m-014341", t:"1798-06-12", b:"Napolyon'un Malta'yı alması — egemen devletin sonu", tur:"son", onem:5, dunya:3, kapsam:"dis", yer_id:"Malta",
   etiket:["toprak-kayip","son","isgal","konu-askeri","konu-siyasi"],
   d:"Mısır seferine giden Napolyon, Malta'ya uğrayıp adayı neredeyse çatışmasız ele geçirdi; Büyük Üstat Ferdinand von Hompesch teslim belgesini imzaladı. Tarikat içindeki Fransız şövalyelerin kendi ordusuna karşı savaşmayı reddetmesi teslimi kolaylaştırdı. Böylece 1310'da Rodos'ta kurulan egemen şövalye devleti 488 yıl sonra sona erdi; tarikat bir dinî düzen olarak varlığını sürdürdü.",
-  kaynak:"TDV 'malta' md.: \"1798'de Napolyon, Osmanlılar'ın çıkarma yaptığı yerden gelerek adayı ele geçirdi\" · Mallia-Milanes (ed.), Hospitaller Malta 1530-1798 · 🟢 `dunya:3` referansı BEN kuruyorum" },
+  kaynak:"TDV 'malta' md.: \"1798'de Napolyon, Osmanlılar'ın çıkarma yaptığı yerden gelerek adayı ele geçirdi\" · Mallia-Milanes (ed.), Hospitaller Malta 1530-1798", ic_not_kaynak:"🟢 `dunya:3` referansı BEN kuruyorum" },
 
 // ── EK PARTİ: kurumsal · iktisadî · bilimsel · kültürel kalemler ──
 // 🔴 NİÇİN: ilk 73 maddeyi yazdıktan SONRA konu dağılımını ÖLÇTÜM

@@ -160,7 +160,7 @@ window.KRONOLOJI_GURCISTAN = [
   etiket:["askeri","fetih","konu-askeri"],
   yer_id:"Tiflis",
   d:"Çıldır zaferinden on beş gün sonra Lala Mustafa Paşa'nın kuvvetleri Tiflis'e girdi; şehir 1603'e kadar sürecek yirmi beş yıllık bir Osmanlı idaresine girdi. Bu, Ferhad Paşa Antlaşması'na (1590) giden on iki yıllık savaşın açılış hamlesidir.",
-  kaynak:"TDV `tiflis`: \"Lala Mustafa Paşa kumandasındaki Osmanlı ordusu 24 Ağustos’ta Tiflis’e ulaştı ve boşaltılmış kaleyi ele geçirdi.\" (1578) · TDV `gurcistan`: \"24 Ağustos’ta Tiflis şehrini savaşsız ele geçirdiler\" (künyedeki mükerrer maddeden taşındı; birebirliği sınandı; önceki tırnaklı özetleme TDV gövdesinde birebir YOKTU, kaldırıldı) · daha önce künyede 1578-01-01 yazılıydı, kaynaksızdı; D2'de TDV günü yazılmıştı; mükerrer olarak kaldırıldı" },
+  kaynak:"TDV `tiflis`: \"Lala Mustafa Paşa kumandasındaki Osmanlı ordusu 24 Ağustos’ta Tiflis’e ulaştı ve boşaltılmış kaleyi ele geçirdi.\" (1578) · TDV `gurcistan`: \"24 Ağustos’ta Tiflis şehrini savaşsız ele geçirdiler\" (künyedeki mükerrer maddeden taşındı; birebirliği sınandı; önceki tırnaklı özetleme TDV gövdesinde birebir YOKTU, kaldırıldı); D2'de TDV günü yazılmıştı; mükerrer olarak kaldırıldı", ic_not_kaynak:"daha önce künyede 1578-01-01 yazılıydı, kaynaksızdı" },
 
 { kimlik:"m-011657", t:"1578-08-29", b:"Tiflis'te iki kilisenin camiye çevrilmesi", tur:"din", onem:2, dunya:1, kapsam:"ic",
   etiket:["din","imar","konu-din","konu-imar"],
@@ -184,7 +184,7 @@ window.KRONOLOJI_GURCISTAN = [
   etiket:["askeri","kayip","konu-askeri"],
   yer_id:"Tiflis",
   d:"Şah Abbas'ın 1590 kayıplarını geri alma seferi kapsamında Safevî kuvvetleri Tiflis'i yeniden ele geçirdi; şehir bir sonraki Osmanlı fethine (1723) kadar Safevî idaresinde kalacaktı.",
-  kaynak:"tiflis (TDV) — bkz. data/kronoloji_iran.js 1603-09-26 kaydı (aynı savaş dizisi, dunya:3)" },
+  kaynak:"tiflis (TDV)", ic_not_kaynak:"bkz. data/kronoloji_iran.js 1603-09-26 kaydı (aynı savaş dizisi, dunya:3)" },
 
 { kimlik:"m-012223", t:"1624-01-01", b:"Giorgi Saakadze isyanının bastırılması", tur:"isyan", onem:3, dunya:1, kapsam:"ic",
   etiket:["isyan","konu-isyan"],
@@ -271,7 +271,7 @@ window.KRONOLOJI_GURCISTAN = [
   etiket:["askeri","savas","konu-askeri"],
   yer_id:"Tiflis",
   d:"Rusya himayesine güvenerek İran'a bağlılığını yenilemeyi reddeden II. Herakli'ye karşı İran Şahı Ağa Muhammed Han Gürcistan'a sefer düzenledi ve özellikle Tiflis şehrini tamamen tahrip etti. Bu felaket, Gürcü kamuoyunda Rusya'nın koruma vaadinin yetersizliğini gösterdi ve altı yıl sonraki tam ilhaka giden yolu açtı.",
-  kaynak:"gurcistan (TDV, madde: gurcistan — '1795'te İran Şahı Âgā Muhammed Gürcistan'a sefer düzenleyip burayı ve özellikle Tiflis şehrini tamamen tahrip etti') — bkz. data/kronoloji_iran.js 1795-01-01 kaydı, aynı dunya puanı (2)" },
+  kaynak:"gurcistan (TDV, madde: gurcistan — '1795'te İran Şahı Âgā Muhammed Gürcistan'a sefer düzenleyip burayı ve özellikle Tiflis şehrini tamamen tahrip etti')", ic_not_kaynak:"bkz. data/kronoloji_iran.js 1795-01-01 kaydı, aynı dunya puanı (2)" },
 
 { kimlik:"m-014331", t:"1798-01-11", b:"II. Herakli'nin ölümü", tur:"hukumdar", onem:4, dunya:1, kapsam:"ic",
   etiket:["hukumdar","konu-kisiler","konu-hanedan"],
@@ -309,14 +309,14 @@ window.KRONOLOJI_GURCISTAN = [
   etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
   yer_id:"Ahıska",
   d:"1578 Çıldır zaferinden beri Osmanlı idaresinde olan ve Çıldır Eyaleti'nin merkezliğini yapan Ahıska, 1828-1829 savaşının sonunda imzalanan Edirne Antlaşması'yla Ahılkelek'le birlikte Rusya'ya terkedildi; eyalet beş kazaya küçülüp sonunda Erzurum'a bağlı bir sancak hâline geldi. Şehrin elden çıkışı Osmanlı Gürcüleri arasında derin bir üzüntü yarattı ve pek çok ağıda konu oldu.",
-  kaynak:"ahiska (TDV) + cildir-eyaleti (TDV — 'Ahıska ve Ahılkelek Rusya'ya terkedildi... eyalet beş kazaya düştü') — bkz. data/olaylar_ek7.js" },
+  kaynak:"ahiska (TDV) + cildir-eyaleti (TDV — 'Ahıska ve Ahılkelek Rusya'ya terkedildi... eyalet beş kazaya düştü')", ic_not_kaynak:"bkz. data/olaylar_ek7.js" },
 
 // === G) BAĞIMSIZLIK VE SOVYET İŞGALİ (1918-1921) ==============================
 { kimlik:"m-017315", t:"1918-05-26", b:"Gürcistan Demokratik Cumhuriyeti'nin bağımsızlığını ilan etmesi", tur:"kurulus", onem:5, dunya:3, kapsam:"ic",
   etiket:["siyaset","kurulus","konu-siyasi"],
   yer_id:"Tiflis",
   d:"Rusya İmparatorluğu'nun dağılmasıyla Transkafkasya Sejmi'nden ayrılan Gürcistan, 26 Mayıs 1918'de bağımsızlığını ilan etti; 117 yıllık doğrudan Rus idaresinin ardından ilk bağımsız Gürcü devletidir.",
-  kaynak:"gurcistan (TDV, madde: gurcistan) — bkz. devletler.js gurcistan-demokratik-cumhuriyeti künyesi" },
+  kaynak:"gurcistan (TDV, madde: gurcistan)", ic_not_kaynak:"bkz. devletler.js gurcistan-demokratik-cumhuriyeti künyesi" },
 
 { kimlik:"m-017625", t:"1921-02-25", b:"Sovyet Rusya ordularının Tiflis'i işgali", tur:"isgal", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","isgal","konu-askeri"],

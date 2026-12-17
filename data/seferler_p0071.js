@@ -33,7 +33,7 @@ window.SEFERLER_P0071 = [
   tur:"deniz", sonuc:"belirsiz", taraf:"dusman", devlet:"ingiltere",
   f:"1807-02-19", t:"1807-02-20",
   tarih_hassasiyet:"f: GÜN (Boğaz'dan geçiş — TDV) · t: GÜN (İstanbul önlerine geliş; kronoloji maddesi 1807-02-20). Donanmanın Ege'den yola çıkış günü ve 3 Mart'taki geri çekilişi OKUNAN KAYNAKTA YOK — ok yalnız Boğaz'dan İstanbul önüne kadar çizildi, çekiliş kolu ÇİZİLMEDİ.",
-  kaynak:"canakkale-bogazi (TDV): \"Nitekim 1807 yılının 19 Şubatında bir İngiliz donanmasının Çanakkale Boğazı'ndan fazla bir zorlukla karşılaşmadan geçmesi\" · kronoloji maddesi (data/olaylar_ek5.js, 1807-02-20): \"İngiliz donanmasının İstanbul önlerine gelmesi (Duckworth harekâtı)\"",
+  kaynak:"canakkale-bogazi (TDV): \"Nitekim 1807 yılının 19 Şubatında bir İngiliz donanmasının Çanakkale Boğazı'ndan fazla bir zorlukla karşılaşmadan geçmesi\" · kronoloji maddesi: \"İngiliz donanmasının İstanbul önlerine gelmesi (Duckworth harekâtı)\"", ic_not_kaynak:"(data/olaylar_ek5.js, 1807-02-20)",
   kesinlik:"İSTASYON yalnız iki uç: Çanakkale Boğazı ve İstanbul önü. Aradaki üç nokta YALNIZ DENİZ GEOMETRİSİDİR (Boğaz ekseni ve Marmara); kaynakta uğrak yeri adı geçmiyor. Rota Marmara'nın ortasından geçirildi ki ok karaya girmesin.",
   // 🔴 `rota` — SEFER-OK-0075/H-0033: Boğaz'ın dar kesiminde (~1,3 km) `yol`ün ara
   // noktaları karaya değiyordu; ne_10m_land'e karşı 0.01°'lik ızgarayla yeniden

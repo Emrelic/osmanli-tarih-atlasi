@@ -178,7 +178,7 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-009316", t:"1416-05-29", b:"Gelibolu deniz savaşı — Osmanlı donanmasının imhası", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Gelibolu",
   etiket:["askeri","konu-askeri"],
   d:"Pietro Loredan komutasındaki Venedik donanması Gelibolu önünde Osmanlı donanmasını dağıttı. İki devletin ilk büyük deniz çatışmasıdır ve Venedik'in bir asır sürecek denizdeki üstünlüğünü tescil etti.",
-  kaynak:"depo `data/savaslar.js` (1416-05-29) · TDV `venedik`: ilk çatışma dönemi 1415-1419, Osmanlı donanmasının imhasıyla" },
+  kaynak:"TDV `venedik`: ilk çatışma dönemi 1415-1419, Osmanlı donanmasının imhasıyla", ic_not_kaynak:"depo `data/savaslar.js` (1416-05-29)" },
 
 { kimlik:"m-009364", t:"1420-10-01", b:"Friuli'nin fethi — Aquileia patrikliğinin sonu", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Udine",
   etiket:["toprak-kazanc","askeri","konu-askeri","konu-din"],
@@ -223,7 +223,7 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-009849", odak_yer:["Modon","Koron","Anabolu (Nauplion)"], t:"1463-01-01", b:"Birinci Osmanlı-Venedik Savaşı'nın başlaması", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["askeri","konu-askeri"],
   d:"On altı yıl sürecek savaş, Mora'daki Venedik kalelerinin Osmanlı baskısı altına girmesiyle başladı. Cumhuriyet ilk kez bütün gücüyle Osmanlı'ya karşı savaşa girdi ve sonunda ağır bir fatura ödedi.",
-  kaynak:"TDV `venedik` (gövdesi okundu): \"Osmanlı-Venedik savaşı esnasında (1463-1479) Venedikliler, Karaman ve Akkoyunlu idarecileriyle ittifak yaptı.\" · depo `savaslar.js` (savas_basi 1463-01-01) · Dikkat: gün DOĞRULANMADI", kapsam_genis:true },
+  kaynak:"TDV `venedik` (gövdesi okundu): \"Osmanlı-Venedik savaşı esnasında (1463-1479) Venedikliler, Karaman ve Akkoyunlu idarecileriyle ittifak yaptı.\" · Dikkat: gün DOĞRULANMADI", ic_not_kaynak:"depo `savaslar.js` (savas_basi 1463-01-01)", kapsam_genis:true },
 
 { kimlik:"m-009948", t:"1470-07-12", b:"Eğriboz'un (Negroponte) kaybı", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis", yer_id:"Eğriboz",
   etiket:["askeri","toprak-kayip","konu-askeri"],
@@ -272,7 +272,7 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-010318", t:"1499-08-12", b:"Sapienza (Zonchio) deniz bozgunu", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Modon",
   etiket:["askeri","konu-askeri"],
   d:"Venedik donanması Mora açıklarında Osmanlı donanmasına yenildi; cumhuriyetin açık denizde bir Osmanlı filosuna kaybettiği ilk büyük muharebedir. Denizdeki dokunulmazlık efsanesi burada sona erdi.",
-  kaynak:"depo `data/savaslar.js` (1499-08-12) · TDV `venedik`: 1499-1502 savaş dönemi" },
+  kaynak:"TDV `venedik`: 1499-1502 savaş dönemi", ic_not_kaynak:"depo `data/savaslar.js` (1499-08-12)" },
 
 { kimlik:"m-010355", t:"1500-08-10", b:"Modon ve Koron'un kaybı — \"cumhuriyetin iki gözü\"", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis", yer_id:"Modon",
   etiket:["askeri","toprak-kayip","konu-askeri"],
@@ -329,12 +329,12 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-011002", t:"1537-08-25", b:"Korfu kuşatması ve üçüncü savaşın başlaması", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Korfu",
   etiket:["askeri","kusatma","konu-askeri"],
   d:"Osmanlı donanması Korfu'yu kuşattı; kuşatma kaldırıldı ama savaş Ege'deki Venedik adalarına yayıldı. Korfu cumhuriyetin Adriyatik kapısıydı ve elde tutulması hayatî sayılıyordu.",
-  kaynak:"depo `data/savaslar.js` (1537-08-25) · TDV `venedik`: 1537-1540 çatışma dönemi · TDV `korfu` slug CANLI" },
+  kaynak:"TDV `venedik`: 1537-1540 çatışma dönemi · TDV `korfu` slug CANLI", ic_not_kaynak:"depo `data/savaslar.js` (1537-08-25)" },
 
 { kimlik:"m-011026", t:"1538-09-28", b:"Preveze deniz savaşı", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Preveze",
   etiket:["askeri","ittifak","konu-askeri","konu-diplomasi"],
   d:"Andrea Doria komutasındaki Haçlı donanması Preveze'de Barbaros Hayreddin Paşa karşısında bozguna uğradı. Yenilgi, Akdeniz'in doğu yarısında üstünlüğün Osmanlı'ya geçtiği an olarak okunur ve Venedik'i iki yıl içinde tek başına barışa zorladı.",
-  kaynak:"depo `data/savaslar.js` (1538-09-28) · Dikkat: TDV `preveze` slug'ı ÖLÜ (302) — ölçüldü, CLAUDE.md §4'te de kayıtlı" },
+  kaynak:"Dikkat: TDV `preveze` slug'ı ÖLÜ (302)", ic_not_kaynak:"depo `data/savaslar.js` (1538-09-28) | ölçüldü, CLAUDE.md §4'te de kayıtlı" },
 
 { kimlik:"m-011055", t:"1540-10-02", b:"Üçüncü savaşın sonu — Ege mevzilerinin bırakılması", tur:"antlasma", onem:4, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
@@ -344,7 +344,7 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-011519", t:"1570-09-09", b:"Lefkoşa'nın düşüşü", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis", yer_id:"Lefkoşa",
   etiket:["askeri","kusatma","toprak-kayip","konu-askeri"],
   d:"Kıbrıs'ın fethi Lefkoşa'nın alınmasıyla başladı; şehir yağmalandı ve savunma çöktü. Ada, Girit'ten sonra Venedik'in en büyük denizaşırı varlığıydı.",
-  kaynak:"TDV `kibris` (gövdesi okundu): \"8 Rebîülâhir 978'de (9 Eylül 1570) Lefkoşe'nin fethiyle başlamış\" · depo `savaslar.js` (1570-07-25 kuşatma başı)" },
+  kaynak:"TDV `kibris` (gövdesi okundu): \"8 Rebîülâhir 978'de (9 Eylül 1570) Lefkoşe'nin fethiyle başlamış\"", ic_not_kaynak:"depo `savaslar.js` (1570-07-25 kuşatma başı)" },
 
 { kimlik:"m-011534", t:"1571-05-20", b:"Kutsal Birlik'in kurulması", tur:"ittifak", onem:4, dunya:3, kapsam:"dis", yer_id:"Roma",
   etiket:["ittifak","diplomasi","din","konu-diplomasi","konu-din"],
@@ -360,7 +360,7 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-011542", t:"1571-10-07", b:"İnebahtı (Lepanto) deniz zaferi", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"İnebahtı",
   etiket:["askeri","ittifak","konu-askeri","konu-diplomasi"],
   d:"Kutsal Birlik donanması İnebahtı'da Osmanlı donanmasını imha etti; Venedik kadırgaları filonun en büyük tek unsuruydu. Zafer Avrupa'da çağ açan bir olay gibi kutlandı, ama Kıbrıs geri alınamadı ve Osmanlı donanması bir yıl içinde yeniden kuruldu — Venedik tarihyazımı bu tezadı özellikle işler.",
-  kaynak:"depo `data/savaslar.js` (1571-10-07) · TDV `inebahti` slug CANLI (gövdesi OKUNMADI)" },
+  kaynak:"TDV `inebahti` slug CANLI (gövdesi OKUNMADI)", ic_not_kaynak:"depo `data/savaslar.js` (1571-10-07)" },
 
 { kimlik:"m-011570", t:"1573-03-07", b:"Osmanlı-Venedik Antlaşması — Kıbrıs'ın terki", tur:"antlasma", onem:5, dunya:3, kapsam:"dis", yer_id:"İstanbul",
   etiket:["antlasma","toprak-kayip","ekonomi","konu-askeri","konu-diplomasi","konu-ekonomi"],
@@ -425,7 +425,7 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-012467", t:"1645-08-22", b:"Hanya'nın fethi — elli dört günlük kuşatmanın sonu", ic_not_ham_gun:"22 Ağustos 1645 — Hanya Kalesi'nin fethi (Menekşe 2021) · Dikkat: aynı makalede 19 Ağustos 1645 Venedik'in TESLİM TEKLİFİ günüdür (Adıyeke 2002 aktarımı) ve makalenin İngilizce özeti fethi yanlışlıkla \"August 19, 1645\" diye veriyor — makale kendi içinde uyumsuz, BEYAN", gun:"22 Ağustos 1645", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"Hanya",
   etiket:["askeri","kusatma","konu-askeri"],
   d:"Osmanlı ordusu elli dört gün süren bir kuşatmadan sonra Hanya Kalesi'ni aldı; Yusuf Paşa \"Hanya Fâtihi\" unvanını kazandı.",
-  kaynak:"TDV `girit` (gövdesi okundu): \"elli dört gün süren bir kuşatmadan sonra Hanya Kalesi'ni aldı\" (1055/1645) · TDV `venedik`: 1645-1669 dönemi · Dikkat: GÜN DOĞRULANMADI · Dikkat: TDV `hanya` slug'ı ÖLÜ (302, ölçüldü) · daha önce künyede 1645-01-01 yazılıydı, kaynaksız (yıl hassasiyeti); mükerrer olarak kaldırıldı · gün: Metin Menekşe, \"17. Yüzyılda Osmanlı Devleti’nde Makbul iken Maktul Olan Bir Devlet Adamı: Kaptan-ı Derya Silahdâr Yusuf Paşa (1604-1646)\", Stratejik ve Sosyal Araştırmalar Dergisi 5/3 (2021), DOI 10.30692/sisad.987261: \"22 Ağustos 1645 tarihinde Hanya Kalesi’ni fethederek “Hanya Fâtihi” unvanını almıştır.\" — cümle kalenin fethini tarihliyor · madde 1006'da BÖLÜNDÜ: \"savaşın başlaması\" kısmı 1645-06-23 maddesine geçti" },
+  kaynak:"TDV `girit` (gövdesi okundu): \"elli dört gün süren bir kuşatmadan sonra Hanya Kalesi'ni aldı\" (1055/1645) · TDV `venedik`: 1645-1669 dönemi · Dikkat: GÜN DOĞRULANMADI · Dikkat: TDV `hanya` slug'ı ÖLÜ (302, ölçüldü); mükerrer olarak kaldırıldı · gün: Metin Menekşe, \"17. Yüzyılda Osmanlı Devleti’nde Makbul iken Maktul Olan Bir Devlet Adamı: Kaptan-ı Derya Silahdâr Yusuf Paşa (1604-1646)\", Stratejik ve Sosyal Araştırmalar Dergisi 5/3 (2021), DOI 10.30692/sisad.987261: \"22 Ağustos 1645 tarihinde Hanya Kalesi’ni fethederek “Hanya Fâtihi” unvanını almıştır.\" — cümle kalenin fethini tarihliyor · madde 1006'da BÖLÜNDÜ: \"savaşın başlaması\" kısmı 1645-06-23 maddesine geçti", ic_not_kaynak:"daha önce künyede 1645-01-01 yazılıydı, kaynaksız (yıl hassasiyeti)" },
 
 { kimlik:"m-012473", t:"1646-03-01", b:"Patrisyenliğin satışa çıkarılması — savaşın anayasal bedeli", tur:"reform", onem:5, dunya:1, kapsam:"ic", yer_id:"Venedik",
   etiket:["anayasa","ekonomi","konu-ekonomi","konu-islahat","konu-hukuk"],
@@ -435,7 +435,7 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-012502", t:"1648-05-01", b:"Kandiye kuşatmasının başlaması", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Kandiye (Girit)",
   etiket:["askeri","kusatma","konu-askeri"],
   d:"Girit'in başkenti Kandiye kuşatıldı; kuşatma aralıklarla yirmi bir yıl sürecek ve Avrupa tarihinin en uzun kuşatması olarak anılacaktı. Şehri savunmak için bütün Katolik Avrupa'dan gönüllü geldi.",
-  kaynak:"depo `data/savaslar.js` (1648-05-01) · TDV `kandiye` slug CANLI",
+  kaynak:"TDV `kandiye` slug CANLI", ic_not_kaynak:"depo `data/savaslar.js` (1648-05-01)",
   ic_not:"GÜN OKUNMADI (venedik-HK2, MACAIR 9 Aralık): t 1648-05-01 atlas günüdür; TDV «Kandiye» ve «Girit» maddelerinde kuşatma başlangıç günü YOK (Kandiye: «yaklaşık yirmi üç yıl süren abluka ve kuşatma»); kuşatma başlangıcı ~1645/46 anlatılır, 1648 kaynakta okunmadı. t değişmedi." },
 
 { kimlik:"m-012580", t:"1656-06-26", b:"Çanakkale deniz zaferi — Boğaz'ın ablukası", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Çanakkale",
@@ -477,7 +477,7 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-012978", t:"1692-01-01", b:"Granbosa Kalesi'nin kaybı", tur:"toprak-kayip", onem:2, dunya:1, kapsam:"dis", yer_id:"",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"Girit'in kuzeybatısındaki Granbosa Kalesi Osmanlılar tarafından alındı ve adada kalan üç Venedik mevziinden biri düştü.",
-  kaynak:"TDV `girit` (gövdesi okundu): \"Granbosa Kalesi ise 1692 yılında ele geçirilmişti\" · depo `savaslar.js` (1692-01-01) · Dikkat: gün DOĞRULANMADI", yer_kon:[35.6119,23.5814] },
+  kaynak:"TDV `girit` (gövdesi okundu): \"Granbosa Kalesi ise 1692 yılında ele geçirilmişti\" · Dikkat: gün DOĞRULANMADI", ic_not_kaynak:"depo `savaslar.js` (1692-01-01)", yer_kon:[35.6119,23.5814] },
 
 { kimlik:"m-012998", t:"1694-09-21", b:"Sakız'ın alınması", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"dis", yer_id:"Sakız",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
@@ -493,7 +493,7 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-013052", t:"1699-01-26", b:"Karlofça Antlaşması — Mora'nın Venedik'e bırakılması", tur:"toprak-kazanc", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"],
   d:"Antlaşmayla Mora yarımadası Venedik'te kaldı; cumhuriyet iki yüz yıl sonra ilk kez Osmanlı'dan toprak kazanarak bir savaştan çıktı. Bu kazanç Venedik'te büyük gurur kaynağı oldu ama yalnız on altı yıl sürdü.",
-  kaynak:"depo `data/savaslar.js` (1699-01-26) · TDV `karlofca` slug CANLI · `dunya:4` — Habsburg kronolojisiyle birebir aynı", yer_kon:[45.2019,19.9339] },
+  kaynak:"TDV `karlofca` slug CANLI · `dunya:4` — Habsburg kronolojisiyle birebir aynı", ic_not_kaynak:"depo `data/savaslar.js` (1699-01-26)", yer_kon:[45.2019,19.9339] },
 
 // ══════════════════════════════════════════════════════════════════
 // VII. SON SAVAŞ VE CUMHURİYETİN SONU (1700-1797)
@@ -502,7 +502,7 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-013232", t:"1714-12-08", b:"Son Osmanlı-Venedik Savaşı'nın başlaması", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["askeri","konu-askeri"],
   d:"Osmanlı Devleti Mora'yı geri almak için savaş ilan etti. Venedik bu savaşa yalnız girdi; Karlofça'nın kazancını koruyacak ne donanması ne müttefiki vardı.",
-  kaynak:"depo `data/savaslar.js` (savas_basi 1714-12-08) · TDV `venedik`: 1714-1718 son çatışma dönemi", yer_id:"İstanbul" },
+  kaynak:"TDV `venedik`: 1714-1718 son çatışma dönemi", ic_not_kaynak:"depo `data/savaslar.js` (savas_basi 1714-12-08)", yer_id:"İstanbul" },
 
 { kimlik:"m-013245", t:"1715-09-07", b:"Mora'nın kaybı — Damad Ali Paşa harekâtı", gun:"26 Haziran – 7 Eylül 1715 (ordunun Mora'ya girişinden son kalenin teslimine)", ic_not_gun:"İKİ ADAY (Sarıkaya & Göger 2018): 1715-06-26 = ordunun Mora'ya GİRİŞİ (fetihnâme: \"mâh-ı Cumâdelâhıra'nın yigirmi üçüncü günü … Mora Cezîresi içine dühûl eyleyüp\", dipnot \"23 Cumâdelâhır 1127 = 26 Haziran 1715\") · 1715-09-07 = son kalenin teslimi (\"Benefşe de 7 Eylül’de teslim oldu\"). SEÇİLEN 09-07, çünkü makale yeniden hâkimiyeti bu teslimden SONRAKİ cümleye bağlıyor: \"Böylece Mora’daki Osmanlı hâkimiyeti yeniden tesis edildi\" — maddenin olayı (geri alınış/kayıp) girişi değil TAMAMLANMAYI anlatır. 06-26 bu maddenin değil, seferin BAŞLANGICININ günüdür · eski t 1715-07-01 kaynaksızdı", tur:"toprak-kayip", onem:5, dunya:2, kapsam:"dis", yer_id:"Anabolu (Nauplion)",
   etiket:["askeri","toprak-kayip","konu-askeri"],
@@ -512,7 +512,7 @@ window.KRONOLOJI_VENEDIK = [
 { kimlik:"m-013257", t:"1716-08-20", b:"Korfu savunması — son zafer", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Korfu",
   etiket:["askeri","kusatma","konu-askeri"],
   d:"Osmanlı kuşatması Korfu önünde kırıldı ve ada elde kaldı. Cumhuriyetin Osmanlı'ya karşı kazandığı son askerî başarıdır; Adriyatik kapısı 1797'ye kadar Venedik'te kaldı.",
-  kaynak:"depo `data/savaslar.js` (1716-08-20) · TDV `korfu` slug CANLI" },
+  kaynak:"TDV `korfu` slug CANLI", ic_not_kaynak:"depo `data/savaslar.js` (1716-08-20)" },
 
 { kimlik:"m-013280", t:"1718-07-21", b:"Pasarofça Antlaşması — Mora'nın 1715'te Osmanlı'ya geçişi fiilen korundu (Mora antlaşma metninde anılmaz)", tur:"antlasma", onem:5, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],

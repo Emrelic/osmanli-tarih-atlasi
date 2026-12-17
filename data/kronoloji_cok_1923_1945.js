@@ -4871,7 +4871,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   yer:"San José",
   yer_kon:[9.93, -84.08],
   d:"Kosta Rika Dışişleri Bakanı Alberto Echandi Montero ile Panama temsilcisi Ezequiel Fernández Jaén'in imzaladığı sınır antlaşması, iki ülke arasında kesin sınırı çizerek uzun süreli toprak anlaşmazlığına son verdi. Haritada Kosta Rika-Panama hattı bu tarihten itibaren kesin sınırdır.",
-  kaynak:"Archivo Nacional de Costa Rica, 'Un momento con la historia — Mayo' https://www.archivonacional.go.cr/index.php/component/content/article/117-un-momento-con-la-historia/317-mayo-2023?Itemid=437 : \"El 01 de mayo de 1941 se firma el Tratado de Límites Echandi Montero-Fernández Jaén\" … \"que establece la frontera definitiva entre Costa Rica y Panamá y pone fin a una prolongada disputa\" (WebFetch çıktısı; özet olarak da okunabilir)",
+  kaynak:"Archivo Nacional de Costa Rica, 'Un momento con la historia — Mayo' https://www.archivonacional.go.cr/index.php/component/content/article/117-un-momento-con-la-historia/317-mayo-2023?Itemid=437 : \"El 01 de mayo de 1941 se firma el Tratado de Límites Echandi Montero-Fernández Jaén\" … \"que establece la frontera definitiva entre Costa Rica y Panamá y pone fin a una prolongada disputa\"", ic_not_kaynak:"(WebFetch çıktısı; özet olarak da okunabilir)",
   ic_not_d:"İmza yeri (San José) ve imzacıların sıfatları yalnız Vikipedi/arama özetinde; Archivo Nacional sayfası yer vermiyor. Sınır hattının adları (Sixaola, Burica) kaynakta yok — genel bilgi; haritaya işlenecekse hat ayrıca kaynaklanmalı. Tür: iki taraf için de 'toprak' kesinleşmesi — 'toprak-kazanc' etiketi yaklaşık." },
 
 { kimlik:"m-018175", t:"1941-05-09",
