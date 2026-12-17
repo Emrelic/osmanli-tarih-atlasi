@@ -1,11 +1,11 @@
-# UMIT raporu — 17.12 — UMIT 16 ARALIK
+# UMIT raporu — 17.12 son — UMIT 16 ARALIK (emekli)
 ## Yapılan (dal + commit)
-P9 gün denetimi tamam: yıl başı olmayan 590 kırılma günü, DOĞRU 434, ÇELİŞKİ 73, TEYİTSİZ-DENENDİ 83 (umit-gun-1217-r1; r12'yi kapsar). Sonuç: denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv.
+P9 gün denetimi: 622 kırılma günü, DOĞRU 442, ÇELİŞKİ 80, TEYİTSİZ-DENENDİ 95, DENENMEDİ 5 (umit-gun-1217-r1 @1e1adfa86; r12'yi kapsar). Sonuç: denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv.
 ## Yarım (neden, nerede)
-Post-it #235 alınamadı: ~/.atlas_gh_token GitHub 401. Not sahipsiz.
+5 yıl başı günü DENENMEDİ (aynı TSV). Worktree .claude/worktrees/umit-teyit-1216 duruyor (izlenmeyen goeben.pdf, mond.pdf, sarik.pdf var; silinmedi).
 ## Yapılacak
-32 yıl başı günü DENENMEDİ; 73 çelişki hakem bekliyor; 82 kart ikinci kaynak borcu.
+80 çelişki hakem bekliyor; DOĞRU'ların çoğu tek kaynak; 82 kart ikinci kaynak borcu.
 ## Emre'den beklenen
-Yeni GitHub anahtarı ya da #235 başka makineye. umit19_*.tsv + atlas-push-* ve IlacTarif kalıntısı silinsin mi (varsayılan: dokunulmuyor).
+umit19_*.tsv + atlas-push-* ve IlacTarif kalıntısı silinsin mi (varsayılan: dokunulmuyor). Oturumun arşivlenmesi.
 ## Ölçülemeyen
-Haftalık token kullanımı; tam denetle; dalın main'e alınıp alınmadığı. DOĞRU'ların çoğu tek kaynak; ham sayfalar denetlenmedi.
+Haftalık token kullanımı; tam denetle; dalın main'e alınıp alınmadığı.
