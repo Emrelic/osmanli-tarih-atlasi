@@ -71,3 +71,12 @@ Haftalık kullanım %5; bugünün tavanı %25. main: b614356fb (koşu inişi + P
 - Borç analizi: origin/borc-mac-1217 denetim/BORC-ANALIZ-1217.md. Yapılacak: P2 bayat 111 satır (KASA kuyruğu inince), P8 post-it (18 not sahipsiz).
 - Emre'den bekleyen: GitHub token iptali (A-HAVVA-1204c) · #216 SVN/HRV lisansı · mac-hakem-1216 yayını · himaye kalın hattı daraltma (Hive/Rusya) · UMIT silme onayı · Cambridge/Brill/MUSE/OUP girişleri · worktree/dal silme izni · tek kaynaklı kart ve savaş kartı üretimi kararı.
 - Emre kuralları (17.12): biten iş KASA'ya, kalan borca; koordinatör iş yaptıran oturum (işe uygun modelle yeni oturum); UMIT/HAVVA mesaide kastırmadan.
+
+## 17.12 ~12:50 — DEVİR: MACAIR 17 ARALIK [416f38] (MACAIR 16'dan devraldı; haftalık %5, tavan %25)
+- Raporlar bana. Eski koordinatör teyit verdi; 22:00 koşu değerlendirmesi bekleyicisi bu oturumda (Emre kararı: 22:00'de bakılıp koşu başlatılabilir; binmesi gereken: hat partisi + toplu-bosluk dolgu düzeltmesi).
+- KASA: P8+P9 main'de; P10 kasa-p10-1217 kapıda (8a 1274→1745, sonuç ölçülmedi); P11 = p7-icnot, postit 221/toplu-1923/toplu-bosluk, emrelic-p4/p5; sonra mac-kaynak.
+- HAVVA: P6 veri/hakemlik (havva-p6-veri-1217), sonra EMRELIC hızlı yol %20 sınaması (liste henüz gelmedi). UMIT: 144 günlük 6 parti; ~430 gün borçta. EMRELIC: 17.12 10:24 raporu, içtimaya cevap bekleniyor. LAB: emekli (EczAsist), cevap gelmedi.
+- MAC açık: himaye-gorunum (himaye-hat-1217 itilmedi), postit-216 (lisans), postit-221, toplu-bosluk, toplu-1923; eski koordinatör 16 altında oldukları için o arşivlenmedi.
+- Arşivlenemedi (Remote Control bağlı; Emre kenar çubuğundan): MACAIR 11, 14, 14-B, 15, 15-B, MAC KAYNAK OKUMA 16.
+- MAC yerel yarım: kunye-zinciri-1216 (1 commit itilmedi) · devlet-kart-mac1/mac2 (4'er commit'siz dosya) · kosu-inis-1206 (534 commit'siz) · iki koşu 'agac' klasörü. Hiçbiri silinmedi.
+- Borç defterine bu devirde satır yazılmadı (bu worktree main'in gerisinde); açık maddeler burada.
