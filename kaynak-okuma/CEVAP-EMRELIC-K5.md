@@ -1,0 +1,87 @@
+# CEVAP — EMRELIC K5 (E-13 .. E-94, 82 istek) · MAC, 16 Aralık 2026
+
+Biçim: id · durum · kaynaktaki gün · kısa alıntı · künye+URL. "OKUNMADI" = sayfada o bilgi görülmedi (arama özeti okuma sayılmadı; "aday" diye yazılan özetler teyit DEĞİLDİR).
+T = https://www.treccani.it/enciclopedia/ · DBI = Dizionario Biografico degli Italiani · EI = Enciclopedia Italiana.
+
+- E-13 (m-012045) · BULUNDU · 17 Nisan 1606 · "nel concistoro del 17 apr. 1606" · DBI Orazio Mattei, T orazio-mattei_(Dizionario-Biografico)/
+- E-14 (m-012137) · BULUNDU (yıl) · 1615 (19 Aralık 1615 Venedik taarruzu) · "Il 19 dicembre 1615 i Veneziani piombarono" · EI Uscocchi, T uscocchi_(Enciclopedia-Italiana)/
+- E-15 (m-012167) · KISMEN · 12-18 Mayıs 1618 arası olaylar; tek gün olarak 18 görülmedi · "tra il 12 e il 18 maggio 1618" · Storia di Venezia, T le-paure-della-societa-veneziana-le-calamita-le-sconfitte-i-nemici-esterni-ed-interni_(Storia-di-Venezia)/
+- E-16 (m-012269) · BULUNDU (yıl) · 1630-31 · "peste del 1630-31" · EI Venezia, T venezia_(Enciclopedia-Italiana)/
+- E-17 (m-013293) · KISMEN · tarafsızlık siyaseti 1718 Pasarofça sonrasına bağlanıyor; 1720 yılı görülmedi · EI Venezia (aynı adres)
+- E-18 (m-013664) · FARKLI GÜN (yıl) · Querini'nin tutuklanması 12/13 Ağustos 1761; inquisitorlerle açık çatışma 1758 sonrası; 1755'te bir "vaka" görülmedi · "nella notte tra il 12 e il 13 agosto 1761" · DBI Angelo Querini, T angelo-querini_(Dizionario-Biografico)/
+- E-19 (m-014040) · KISMEN (yıl doğru) · 6 Mart 1784 komutan atandı, 5 Ekim Susa'ya saldırdı; 1 Mayıs görülmedi · "Il 6 marzo 1784 fu nominato capitano straordinario" · DBI Angelo Emo, T angelo-emo_res-b26e58d3-87ec-11dc-8e9d-0016357eee51_(Dizionario-Biografico)/
+- E-20 (m-014310) · BULUNDU · 20 Nisan 1797 (akşam) · "Verso le ore 23.30 (2) del 20 aprile" (Laugier'nin gemisi Lido önünde) · "Domenico Pizzamano" makalesi, Nuovo Archivio Veneto n.s. 23 (1912; tarama OCR), https://archive.org/details/nuovoarchiviovenetons23
+- E-21 (m-010170) · BULUNDU (yıl) · 1488 · "demanda la protection de D. João II en 1488" · Éphaistos, https://journals.openedition.org/ephaistos/777 (not: EI Safi, Portekiz yerleşmesini 1508 diye verir)
+- E-22 (m-010989) · FARKLI GÜN (yıl) · 1536 (III. Christian'ın håndfestning'i) · "håndfestning av 1536" · Store norske leksikon, https://snl.no/Norgesparagrafen
+- E-23 (m-010597) · BULUNDU · 23 Ocak 1516 (Ferdinand'ın ölümü) · "Madrigalejo (Cáceres), 23.I.1516" · RAH Historia Hispánica, https://historia-hispanica.rah.es/biografias/16453-fernando-ii-de-aragon-y-v-de-castilla
+- E-24 (m-011706) · BULUNDU · 26 Temmuz 1581 · "op 26 juli 1581 ondertekend" · Canon van Nederland, https://www.canonvannederland.nl/nl/kalender/07/1581-07-26
+- E-25 (m-012111) · KISMEN (yıl) · 1611 · EI Polonia, T polonia_(Enciclopedia-Italiana)/ (aday: 3/13 Haziran 1611, BRE arama özeti; okunmadı)
+- E-26 (m-012174) · BULUNDU · 1 (11) Aralık 1618 · "1 (11) декабря 1618" · Başkanlık Kütüphanesi (Rusya), https://www.prlib.ru/history/619800
+- E-27 (m-012558) · BULUNDU · 8 (18) Ocak 1654 · "8 (18) января 1654 г." · https://www.prlib.ru/history/618958
+- E-28 (m-012564) · KISMEN (yıl) · 1654 · "Solo nel 1654 l'esercito moscovita riprese Smolensk" · EI Smolensk, T smolensk_(Enciclopedia-Italiana)/
+- E-29 (m-013103) · BULUNDU · 16 (27) Mayıs 1703 · "il 16 (27) maggio 1703" · EI Leningrado, T leningrado_(Enciclopedia-Italiana)/
+- E-30 (m-014614) · BULUNDU · 20 Şubat 1810 (Jülyen; Gregoryen 4 Mart = atlas günü) tahttan indirme bildirisi İmereti kiliselerinde okundu · "İmparator Aleksandr adına yayınlanan bildiri, 20 Şubat 1810'da İmereti kiliselerinde okundu" · Ö. Yılmaz & F. Saraç, Mavi Atlas 9/2 (2021), 108-132 (DOI 10.18795/gumusmaviatlas.990128), pdf s.6, https://dergipark.org.tr/tr/download/article-file/1953619 · (Jülyen beyanı metinde aranıp görülmedi; çevirme çıkarımdır)
+- E-31 (m-009715) · KISMEN (yıl) · 1452 · "si arrese al generale inglese Talbot, nel 1452" · EI Bordeaux, T bordeaux_(Enciclopedia-Italiana)/
+- E-32 (m-009741) · FARKLI GÜN · kuşatma 1 Ağustos - 9 Ekim 1453; 19 Ekim (Fransız girişi?) görülmedi · "(1° agosto-9 ottobre 1453)" · EI Bordeaux (aynı adres)
+- E-33 (m-013146) · OKUNMADI · raco.cat 403 (aday: 29 Eylül 1708 teslim belgesi, yalnız arama özeti)
+- E-34 (m-015859) · KISMEN (yıl) · 1866 · "1866'da Hucend ve Cizak'ı aldılar" · TDV, https://islamansiklopedisi.org.tr/cizak · UYARI: arama özetine göre 18 Ekim Jülyen (Gregoryen 30 Ekim); okunmadı, kontrol edilmeli
+- E-35 (m-016246) · KISMEN · Mart 1882 (10'u görülmedi) · "nel marzo del 1882" · DBI Raffaele Rubattino, T raffaele-rubattino_(Dizionario-Biografico)/
+- E-36 (m-018199) · BULUNDU · 17 Ağustos 1941 · "hõivas Narva 17. VIII 1941" · Eesti Entsüklopeedia, http://entsyklopeedia.ee/artikkel/narva3
+- E-37 (m-016458) · BULUNDU (müze kaydı; hakemli metin değil) · 18 Şubat 1893 I. George Tupou'nun ölümü · "18 February 1893" · Museum of New Zealand Te Papa, kişi kaydı, https://collections.tepapa.govt.nz/agent/56383 (ADB/Te Ara okunmadı)
+- E-38 (m-008442) · BULUNDU (gün) · 16 Temmuz 1349 · "le 16 juillet 1349, s'accomplit au couvent des Jacobins" · R. Delachenal, Histoire de Charles V, t. I, https://archive.org/details/histoiredecharl01dela · UYARI: tören LYON'da; madde "Grenoble" diyor
+- E-39 (m-018381) · KISMEN · Ekim 1944 başı (6'sı görülmedi) · "In early October 1944 ... government of general Nedić" · N. Stambolija, Istorija 20. veka 2022/2, https://istorija20veka.rs/wp-content/uploads/2022/07/2022_2_3_sta_323-344.pdf s.339 dolayı (pdf s.17)
+- E-40 (m-014563) · BULUNDU · 10 Aralık 1807 (hanedanın Floransa'dan ayrılışı) · "il 10 dicembre 1807 abbandonavano Firenze" · EI Etruria, T regno-d-etruria_(Enciclopedia-Italiana)/
+- E-41 (m-014745) · FARKLI GÜN · 15 Temmuz 1814 (şehre giriş) · "il nuovo duca entrava finalmente in città il 15 luglio" · DBI Francesco IV, T francesco-iv-d-austria-este-duca-di-modena-e-reggio_(Dizionario-Biografico)/
+- E-42 (m-003110) · BULUNDU (yıl) · 868 (Kont Vímara Peres, III. Alfonso devri) · "El año 868 el conde Vímara Pérez" · Antigüedad y Cristianismo XXVIII, https://revistas.um.es/ayc/article/download/380271/264531/1274861 pdf s.13
+- E-43 (m-003252) · BULUNDU (yıl) · 893 · "El año 893 el propio monarca Alfonso III" · aynı makale, pdf s.13
+- E-44 (m-002871) · KISMEN · başkentin Oviedo'ya taşınma yılı RAH biyografisinin açılan metninde görülmedi (808 yalnız Cruz de los Ángeles bağışı) · RAH Historia Hispánica, https://historia-hispanica.rah.es/biografias/1313-alfonso-ii (810 teyitsiz)
+- E-45 (m-006759) · OKUNMADI · TDV yemen/zemar/resuliler'de 1226 yenilgisi görülmedi
+- E-46 (m-007741) · OKUNMADI
+- E-47 (m-010617) · BULUNDU · 28 Ağustos 1516 · "Osmanlı hâkimiyeti altına giren şehir (28 Ağustos 1516)" · TDV Halep, https://islamansiklopedisi.org.tr/halep
+- E-48 (m-017702) · BULUNDU · 26 Ağustos 1922 · "26 Ağustos 1922 sabahı ... emir verdi" · Atatürk Ansiklopedisi, https://ataturkansiklopedisi.gov.tr/detay/4929/Büyük-Taarruz
+- E-49 (Moundville) · BULUNDU · y. 1120; üç yüzyılı aşkın iskân · "founded around 1120" · Encyclopedia of Alabama, https://encyclopediaofalabama.org/article/moundville-archaeological-park/
+- E-50 (m-014518) · KISMEN (yıl) · 1806; 30 Mart görülmedi, Giuseppe Bonaparte'nin Napoli'ye girişi 16 Şubat 1806 · "l'ingresso di Giuseppe Bonaparte (16 febbraio 1806)" · EI Napoli, T napoli_(Enciclopedia-Italiana)/
+- E-51 (m-010852) · FARKLI GÜN · Doria 9 Eylül 1528'de Cenova önüne geldi (EI Genova: 13'ünde şehri aldı); 12 Eylül ve reform günü görülmedi · "il 9 settembre 1528" · EI Andrea Doria, T andrea-doria_(Enciclopedia-Italiana)/ ; T genova_(Enciclopedia-Italiana)/
+- E-52 (m-008996) · BULUNDU · 11 Mayıs 1395 · "L'11 maggio 1395 ... l'atteso riconoscimento fu concesso" · DBI Gian Galeazzo Visconti, T gian-galeazzo-visconti-duca-di-milano_(Dizionario-Biografico)/
+- E-53 (m-009681) · FARKLI GÜN · 25 Mart görülmedi: 11 Mart 1450 meclis onayı; 22 Mart şehre giriş, dükalık simgeleri ve sadakat yemini; 24 Mart yerleşmek üzere dönüş · "Solo il giorno 22 di quel mese ... ricevette i simboli del potere" · DBI Francesco I Sforza, T francesco-i-sforza-duca-di-milano_(Dizionario-Biografico)/
+- E-54 (m-010970) · BULUNDU · 1/2 Kasım 1535 gecesi ölüm · "nella notte tra il 1° e il 2 nov. 1535" · DBI Francesco II Sforza, T francesco-ii-sforza-duca-di-milano_(Dizionario-Biografico)/
+- E-55 (m-013216) · BULUNDU (yıl) · 1714 (Rastatt, 7 Mart 1714) · "Fu conclusa il 7 marzo 1714" · EI Rastatt, T rastatt_(Enciclopedia-Italiana)/
+- E-56 (m-015678) · BULUNDU · 10 Kasım 1859 · "Le 10 novembre fut signée à Zurich la paix" · HLS Autriche, https://hls-dhs-dss.ch/fr/articles/046995/
+- E-57 (m-007788) · BULUNDU (yıl) · 1293 · "La severa politica antimagnatizia degli anni 1293-95" · DBI Giano della Bella, T giano-della-bella_(Dizionario-Biografico)/
+- E-58 (m-011509) · BULUNDU · 27 Ağustos 1569 · "la bolla con cui il 27 agosto 1569 Pio V" · DBI Pio V, T pio-v-papa-santo_(Dizionario-Biografico)/
+- E-59 (m-015688) · KISMEN · plebisit 11-12 Mart 1860 (EI Toscana: 15 Mart); 22 Mart kararnamesi görülmedi · EI Plebiscito, T plebiscito_(Enciclopedia-Italiana)/
+- E-60 (m-007355) · BULUNDU · 4 Eylül 1260 · "Il 4 settembre 1260 a Montaperti" · DBI Provenzano Salvani, T provenzano-salvani_(Dizionario-Biografico)/
+- E-61 (m-011277) · BULUNDU · 17 Nisan 1555 · "si arrese a C. I il 17 apr. 1555" · DBI Cosimo I, T cosimo-i-de-medici-duca-di-firenze-granduca-di-toscana_(Dizionario-Biografico)/
+- E-62 (m-006983) · BULUNDU (yıl) · Haziran 1240 · "nel giugno del 1240 ... il plurisecolare dominio estense" · DBI Salinguerra Torelli, T salinguerra-torelli_(Dizionario-Biografico)/
+- E-63 (m-009955) · BULUNDU (yıl) · 14 Nisan 1471 (yatırım töreni) · "a Roma il 14 apr. 1471" · DBI Borso d'Este, T borso-d-este-duca-di-modena-reggio-e-ferrara_(Dizionario-Biografico)/
+- E-64 (m-011906) · BULUNDU (yıl) · 1598 · "La devoluzione del ducato alla Chiesa (1598)" · T ferrara/
+- E-65 (m-015653) · FARKLI GÜN (yıl) · Sardinya'ya katılım plebisitle Mart 1860 (1859: dük ayrıldı, Farini diktatörlüğü) · "per il plebiscito del marzo 1860" · EI Modena, T modena_(Enciclopedia-Italiana)/
+- E-66 (m-009312) · KISMEN (yıl) · 1416; 19 Şubat görülmedi · "Due anni dopo (1416) ... Sigismondo concesse" · DBI Amedeo VIII, T amedeo-viii-duca-di-savoia_(Dizionario-Biografico)/
+- E-67 (m-013304) · KISMEN (yıl) · 1720 teslim (18 Mart 1720 Dörtlü İttifak'a katılım); 2 Ağustos görülmedi · DBI ve EI Vittorio Amedeo II, T vittorio-amedeo-ii-di-savoia_(Dizionario-Biografico)/
+- E-68 (m-015443) · BULUNDU · 23 Mart 1848 (savaş kararı) · "il 23 marzo ... decideva l'entrata in guerra" · DBI Carlo Alberto, T carlo-alberto-re-di-sardegna_(Dizionario-Biografico)/
+- E-69 (m-015674) · BULUNDU · 11 Temmuz 1859 (ön barış; ateşkes 8-11 Temmuz) · "I preliminari di pace furono conclusi l'11 luglio" · T armistizio-di-villafranca_(Dizionario-di-Storia)/
+- E-70 (m-016453) · BULUNDU · 1893 (Temmuz sonu inşaat başladı) · "at the end of July, the military engineer Captain A. Serebrennikov began construction of the Pamirsky Post" · University of Central Asia, Cultural Heritage and Humanities Unit Research Paper 2 (2019), pdf s.43, https://ucentralasia.org/media/vkdpeen4/chhu-rp2.pdf
+- E-71 (m-009546) · FARKLI GÜN (yıl) · 1437 (H. 841) · "841/1437 embassy and letter sent ... to al-Ašraf Barsbāy" · Mamlūk mahkemesine Habeş elçilikleri makalesi, https://hal-amu.archives-ouvertes.fr/hal-02116473v1 pdf s.8, 10
+- E-72 (m-009584) · FARKLI GÜN (yıl) · Çakmak'a mektup/elçilik 1443 (H. 847) ve 1453; 1441 protestosu okunan kaynakta görülmedi · "in 1443 and 1453 to al-Ẓāhir Jaqmaq" · aynı makale, pdf s.10
+- E-73 (m-007958) · BULUNDU · 13 Ekim 1307 · "Arrestati con un tranello, il 13 ottobre 1307" · EI Templari, T templari_(Enciclopedia-Italiana)/
+- E-74 (m-014525) · BULUNDU · 6 Ağustos 1806 · "rinunciò (6 agosto 1806) alla corona" · T sacro-romano-impero_(Dizionario-di-Storia)/
+- E-75 (m-010202) · KISMEN · 1490 bir kuruluş günü/yılı olarak görülmedi; Bagrat 1463 Chikori sonrası Kartli-İmereti'de krallık sürer, ardından oğlu Aleksandr İmereti'nin başına; "yüzyılın sonlarında" birleşik krallık fiilen biter · Onur Güven, "Gürcü Kaynaklarına Göre XV. Yüzyılda Türk-Gürcü İlişkileri...", Karadeniz Araştırmaları Enstitüsü Dergisi 12/25 (2026), 141-160 (DOI 10.31765/karen.1741172), pdf s.7
+- E-76 (m-014615) · BULUNDU · E-30 ile aynı (20 Şubat 1810 Jülyen bildirisi; Gregoryen 4 Mart). Kral 28 Mart 1810'da Tiflis'e gitti · Yılmaz & Saraç 2021, s.6
+- E-77 (m-017630) · KISMEN · 16 Mart 1921 Moskova Antlaşması'nın günü; şehrin düşüş günü görülmedi (madde "düşüş" diyor) · "16 Mart 1921'de ... Moskova Antlaşması" · TDV Batum, https://islamansiklopedisi.org.tr/batum
+- E-78 (m-012897) · BULUNDU · 12 Ağustos 1687 · "1687. augusztus 12-én" · Hadtörténelmi Közlemények 2014/1, https://epa.oszk.hu/00000/00018/00030/pdf/EPA00018_hadtortenelmi_2014_1_103-132.pdf
+- E-79 (m-013533) · KISMEN · 21 Temmuz 1739 gecesi Grocka'ya yürüyüş (muharebe ertesi gün; "22" açıkça görülmedi) · Tóth F., Hadtörténelmi Közlemények 2011/1, https://epa.oszk.hu/00000/00018/00052/pdf/EPA00018_hadtortenelmi_2011_1_157-170.pdf
+- E-80 (m-012200) · KISMEN (yıl) · 1621; 9 Nisan görülmedi · "Allo scadere della tregua nel 1621" · EI Olanda, T olanda_(Enciclopedia-Italiana)/
+- E-81 (m-012233) · BULUNDU · 5 Haziran 1625 · "costrinse la città ... a capitolare, il 5 giugno 1625" · DBI Ambrogio Spinola, T ambrogio-spinola_(Dizionario-Biografico)/
+- E-82 (m-012397) · KISMEN · Ekim 1639; 21'i okunan sayfada görülmedi · "quella del 1639 (ottobre)" · EI Downs, T downs_(Enciclopedia-Italiana)/
+- E-83 (m-012496) · BULUNDU · 30 Ocak 1648 · "il 30 gennaio 1648 fu firmata a Münster" · EI Olanda (E-80 adresi)
+- E-84 (m-012403) · BULUNDU · 7 Haziran 1640 · "El dia 7 de juny, a les 8 del matí" · Enciclopèdia Catalana, https://www.enciclopedia.cat/historia.-politica-societat-i-cultura-dels-paisos-catalans/el-corpus-de-sang
+- E-85 (m-014016) · BULUNDU · 29 Nisan 1783 (ilk bilimsel gezi; atlas yalnız yıl) · "El 29 de abril de 1783 se dio inicio a la excursión científica" · ICANH, "El Contexto Histórico de la Real Expedición Botánica del Nuevo Reino de Granada", pdf s.4, https://www.icanh.gov.co/wp-content/uploads/2025/05/El-Contexto-Historico-de-la-Real-Expedicion-Botanica-del-Nuevo-Reino-de-Granada.pdf (Real Cédula 1 Kasım 1783 yalnız arama özetinde)
+- E-86 (m-014454) · BULUNDU · 30 Kasım 1803 · "El 30 de noviembre de 1803 la expedición de la vacuna" · BNE blog, https://www.bne.es/es/blog/blog-bne/la-expedicion-de-la-vacuna-de-balmis-en-la-prensa-de-la-epoca
+- E-87 (m-014618) · BULUNDU · 25 Mayıs 1810 · "la rivoluzione del 25 maggio 1810 ... faceva di Buenos Aires il centro del movimento" · EI Buenos Aires, T buenos-aires_(Enciclopedia-Italiana)/
+- E-88 (m-014715) · OKUNMADI · Prado bot doğrulaması (geçilmedi)
+- E-89 (m-014895) · BULUNDU · 27 Eylül 1821 · "l'entrata trionfale ... il 27 settembre 1821" · EI Messico, T messico_(Enciclopedia-Italiana)/
+- E-90 (m-014947) · BULUNDU · 9 Aralık 1824 · "si venne a battaglia (9 dicembre 1824)" · EI Ayacucho, T ayacucho_(Enciclopedia-Italiana)/
+- E-91 (m-012979) · BULUNDU · 1692, Sevilla (Segundo volumen) · "En el Segundo volumen, publicado en Sevilla (1692), se encuentra la silva conocida como Primero sueño." · Enciclopedia de la Literatura en México (FLM), https://www.elem.mx/autor/datos/1161 (Cervantes Virtual 403, bırakıldı)
+- E-92 (m-014107) · BULUNDU · 30 Temmuz 1789 · "lasciò Cadice il 30 luglio 1789" · DBI Alessandro Malaspina, T alessandro-malaspina_(Dizionario-Biografico)/
+- E-93 (m-016713) · BULUNDU · 10 Aralık 1906 (ödül töreni konuşması) · "on December 10, 1906" · https://www.nobelprize.org/prizes/medicine/1906/ceremony-speech/
+- E-94 (m-008678) · BULUNDU (yıl) · 773 H (1371-72); gün yok · "773 (1371-72) yılında İbnü’ş-Şâtır Emeviyye Camii’nin kuzeye bakan minaresine büyük bir güneş saati yapmıştı" · TDV ibnus-satir
