@@ -546,6 +546,13 @@ function _dUsttekiEzer(liste) {
 // Açık soru (D-KUNYE/1.MURAT'a): gerçek bir hukukî/fiilî SAPMASI olduğunda
 // (aynı segment, iki sınıf) bunu ayırt edecek bir alan (örn. `parca_grubu`
 // ya da `sapma_of:"<id>"`) şemaya eklenmeli mi?
+// #223: t = atlasın son günü (31 Aralık 2000) sınırın bitişi değil pencere sonudur;
+// o gün de hat geçerlidir (yoksa son günde hat çizilmez, renk hatta oturmaz).
+var _D_ATLAS_SONU = "2000-12-31";
+function _dHatBitti(k, gun) {
+  return k.t != null && k.t !== _D_ATLAS_SONU && gun >= gunIdx(k.t);
+}
+
 function _dAktifKayitlar(gun) {
   var izinliSiniflar = (_dGorunum === "fiili")
     ? { D: 1, F: 1, E: 1, C: 1 }
@@ -557,7 +564,7 @@ function _dAktifKayitlar(gun) {
     if (!izinliSiniflar[sinif]) return;
     var f = gunIdx(k.f);
     if (gun < f) return;
-    if (k.t != null && gun >= gunIdx(k.t)) return;   // D061/D195: açık uç BİTİŞE kadar
+    if (_dHatBitti(k, gun)) return;   // D061/D195: açık uç BİTİŞE kadar
     sonuc.push({ kayit: k, sinif: sinif });
   });
   return _dUsttekiEzer(sonuc);
@@ -718,7 +725,7 @@ function _dYaslaAdaylari(gun) {
       var s = _dEtkinSinif(k);
       if (!izin[s]) return;
       if (gun < gunIdx(k.f)) return;
-      if (k.t != null && gun >= gunIdx(k.t)) return;
+      if (_dHatBitti(k, gun)) return;
       var anahtar = JSON.stringify(k.hat);
       var eski = grup[anahtar];
       if (!eski || ONC[s] > ONC[eski.sinif]) grup[anahtar] = { kayit: k, sinif: s };
@@ -761,7 +768,7 @@ function _dHukukiDEkle(liste, gun) {
       if (!k || !Array.isArray(k.hat) || k.hat.length < 2 || k.f == null) return;
       if (_dEtkinSinif(k) !== "D") return;
       if (gun < gunIdx(k.f)) return;
-      if (k.t != null && gun >= gunIdx(k.t)) return;
+      if (_dHatBitti(k, gun)) return;
       var c = _dTarafCiftAnahtari(k);
       if (!c || dolu[c]) return;              // o çiftin E/F hattı var ⇒ D yaslanmaz
       var h = JSON.stringify(k.hat);
