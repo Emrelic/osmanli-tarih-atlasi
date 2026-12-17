@@ -2555,7 +2555,7 @@ span.ob-madde-gorsel-kaynak { color: #6b5a33; border-bottom: none; font-style: i
 .ek-ak-baslik::before { content: "▸"; color: #8a6d2f; flex: none; }
 .ek-ak-baslik[aria-expanded="true"]::before { content: "▾"; }
 .ek-ak-etiket { flex: none; font-weight: 600; }
-.ek-ak-ipucu { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #6b5a33; }
+.ek-ak-ipucu { flex: 1; min-width: 0; white-space: normal; overflow-wrap: anywhere; color: #6b5a33; }
 /* 🆕 EKOKUMA-SIMGE-0070 (20 Eylül 2026) — 0070/H-0001, Emre: satır başında
    yalnız SİMGE dursun, yazı alanı maddenin BAŞLIĞINA kalsın; simgenin üstüne
    gelince kategori adı ("teknik bilimsel ek okuma") görünsün. Kategori adı

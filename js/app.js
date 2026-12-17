@@ -12251,6 +12251,7 @@ function kapsamSeridiGuncelle(t) {
 }
 
 function guncelle() {
+  if (window.halefOdakDenetle) window.halefOdakDenetle(suanki);
   // ZAMAN DİLİMLİ PARÇA (P1 ②) — o yılın gövde parçalarını iste (js/geo_coz.js).
   // İnmiş parça yeniden istenmez; aynı yılda çağrı bedavadır. Eksik halka
   // `parcaCoz`ta ATLANIR; parça gelince kanca (__govdeYenile/__donemYenile) çizer.
@@ -14927,7 +14928,7 @@ function ekAkordeonKur(kutu, satirlar) {
     // inince bu 29 satır BOŞ görünürdü. ⇒ başlık yoksa kategori adı yazıya düşer.
     var yazi = document.createElement("span");
     yazi.className = bas.ipucu ? "ek-ak-ipucu" : "ek-ak-etiket";
-    yazi.textContent = bas.ipucu || bol.ad;
+    yazi.textContent = bas.tam || bas.ipucu || bol.ad;   // başlık kesilmez, satıra sarar (Emre, 17.12)
     btn.appendChild(yazi);
     btn.title = turAdi + (bas.tam ? " — " + bas.tam : "");
     var gov = document.createElement("div");
@@ -19312,7 +19313,36 @@ function kronoTemsilEdiliyor(k, derin) {
   // satirTikla(id)        → ODAK yap (◉)
   // satirTikla(id, true)  → EK ekle/çıkar (☐)
   // satirTikla("__sifirla__") → yalnız Osmanlı
+  // HALEF ODAĞI (Emre, 17 Aralık 2026): 29 Ekim 1923'ten sonra kronoloji odağı Osmanlı'da
+  // kalmaz, halefi Türkiye Cumhuriyeti'ne geçer; geri dönülünce Osmanlı'ya iner. Yalnız sınır
+  // GEÇİLDİĞİNDE çalışır: kullanıcı sonradan elle seçtiği odakta kalır. `guncelle()` çağırır.
+  var HALEF_ID = "turkiye-cumhuriyeti", halefYaninda = false, halefOtomatik = false;
+  window.halefOdakDenetle = function (t) {
+    var sonra = t > gunIdx("1923-10-29");
+    if (sonra === halefYaninda) return;
+    halefYaninda = sonra;
+    if (BOLGE) return;
+    if (sonra) {
+      var halef = ODAK ? null : bul(HALEF_ID);
+      if (!halef) return;
+      var j = EK_SECILI.indexOf(HALEF_ID);
+      if (j >= 0) EK_SECILI.splice(j, 1);
+      delete HARITA_ACIK[HALEF_ID];
+      ODAK = halef;
+    } else {
+      if (!halefOtomatik || !ODAK || ODAK.id !== HALEF_ID) return;
+      ODAK = null;
+    }
+    halefOtomatik = sonra;
+    if (obPanel) obPanel.classList.add("gizli");
+    _ucusSahibi = null;
+    panelDoldur();
+    render();
+    vurguGuncelle();
+  };
+
   function satirTikla(id, ekMi) {
+    halefOtomatik = false;
     var eskiOdakId = ODAK ? ODAK.id : null;       // KUSUR ③ — odak GERÇEKTEN değişti mi?
     var odakId = odakSahibiId();
     if (BOLGE) {                              // devlet seçmek bölge kipinden çıkarır
