@@ -7,7 +7,7 @@
 window.KRONOLOJI_RUSYA_KIEV = [
 
 // === A) KURULUŞ VE ERKEN KİEV (862-972) ====================================
-{ kimlik:"m-038247", t:"862-01-01", b:"Rurik Novgorod/Ladoga'da iktidara geçti (Varyag çağrısı)", tur:"kurulus", onem:5, dunya:3, kapsam:"ic",
+{ "taraflar": ["kiev-rusu"], "ic_not_gece": "gece kararı (18.12.2026, devletsiz): taraf eklendi: kiev-rusu (madde metnindeki taraf, künye penceresi içinde).", kimlik:"m-038247", t:"862-01-01", b:"Rurik Novgorod/Ladoga'da iktidara geçti (Varyag çağrısı)", tur:"kurulus", onem:5, dunya:3, kapsam:"ic",
   etiket:["kurulus","hanedan","konu-siyasi"], yer_id:"Novgorod",
   d:"Birincil Vakayiname'ye göre kuzeydeki Slav ve Fin kabileleri Varyag (İskandinav) önderi Rurik'i çağırdı; Rurik Ladoga/Novgorod çevresinde hüküm sürmeye başladı. Rurikoviç hanedanının ve Rus devlet geleneğinin başlangıcı sayılır; olayın tarihselliği ve ayrıntıları tartışmalıdır.",
   kaynak:"Cross & Sherbowitz-Wetzor (çev.), The Russian Primary Chronicle, Cambridge MA 1953 (862 yılı kaydı); Franklin & Shepard, The Emergence of Rus 750-1200, Longman 1996 | OKUNDU: Povest' vremennykh let (ru.wikisource.org, 'Povest vremennykh let (Nestor)/1997 (DO)') 6370 yili basligi altinda Varyag surgunu/cagrisi",

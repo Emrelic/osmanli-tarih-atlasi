@@ -297,6 +297,8 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 - **B-GECE-1218-250** (HAVVA post-it #250): Mısır–Libya boyası sınıra dayanmıyor (2000), araştırılmamıştı; Opus alt ajanla yürütmesi istendi, sonucu ölçülmedi. #249 ile ortak kök olabilir (ölçülmedi). Koşu 1218 sonrası haritada bak.
 - **B-GECE-1218-234** (HAVVA post-it #234): dal `postit-234` @d09ab87a2 KASA kuyruğunda, denetle/damga koşmadı. Soluk ince izler ölçülmedi; düzeltme başka tarih/bölgede denenmedi.
 - **B-GECE-1218-248** (HAVVA post-it #248): Aricia -0504'te başlıyor, harita -0500 diliminde değişiyor; incelenmedi. Koşu sonrası -0534..-0500 ölçülecek. Dal `postit-248` @f98476850.
+| B-DEVLETSIZ-1218-C1 | 18.12 | HAVVA devletsiz gece oturumu | **44 madde hâlâ devletsiz** (99'dan; B-DEVLETSIZ-1217-C1'in devamı). Satır satır gerekçe: `denetim/DEVLETSIZ-KALAN-1218.tsv`. Çoğu yeni künye ister (arkaik Yunan polisleri, devlet öncesi kültürler). Arkeoloji dışı kronoloji_* maddeleri 🏺 sekmesine etiketlenemiyor | künye oturumu | Açık |
+| B-DEVLETSIZ-1218-C2 | 18.12 | HAVVA devletsiz gece oturumu | **gece kararı:** 27 künye ucu genişletildi (devletler.js `ic_not_gece_f/t`: eski → yeni + gerekçe); Sui maddesi 01.01 → 23.11.581, Gyges MÖ 685 → 680, Utu-hegal MÖ 2111 → 2119; 9 arkeoloji maddesi 🏺 sekmesine etiketlendi (zincir dosyası üretici betikle yeniden üretilirse etiket kaybolur). Gerekçelerin çoğu maddenin kendi kaynağına dayanır; kaynaklar bu gece yeniden okunmadı (yalnız Suishu c.1 okundu; TDV 403 verdi). Koordinatör/Emre gözden geçirsin | gözden geçirme | Açık — gece kararı |
 
 ## D. HATA VEREN · YAPILAMAYAN · ŞÜPHELİ/TEYİTSİZ
 

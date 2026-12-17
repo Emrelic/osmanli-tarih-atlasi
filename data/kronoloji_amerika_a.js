@@ -92,7 +92,7 @@ window.KRONOLOJI_AMERIKA_A = [
   kaynak:"1911 Encyclopaedia Britannica, 'Bolivar, Simón': \"The battle of Carabobo may be considered as having put an end to the war in Venezuela. On the 29th of June 1821 Bolivar entered Caracas, and by the close of the year the Spaniards were driven from every part of the province except Puerto Cabello.\"",
   ic_not:"Tek kaynak (EB1911), gün cümlede okundu. Carabobo gününü (24 Haziran 1821) atlas zaten taşır; bu madde onun gün-hassas devamıdır." },
 
-{ kimlik:"m-038998", t:"1822-09-20", b:"San Martín Peru'daki Koruyucu yetkilerinden çekildi, ilk Peru Kongresi egemen güç oldu", tur:"hukumdar", onem:4, dunya:2, kapsam:"ic",
+{ "taraflar": ["peru-cumhuriyeti"], "ic_not_gece": "gece kararı (18.12.2026, devletsiz): taraf eklendi: peru-cumhuriyeti (madde metnindeki taraf, künye penceresi içinde).", kimlik:"m-038998", t:"1822-09-20", b:"San Martín Peru'daki Koruyucu yetkilerinden çekildi, ilk Peru Kongresi egemen güç oldu", tur:"hukumdar", onem:4, dunya:2, kapsam:"ic",
   etiket:["bagimsizlik","san-martin","peru"],
   yer_id:"Lima (Ciudad de los Reyes)",
   d:"28 Temmuz 1821'de Peru'nun bağımsızlığını ilan eden San Martín, rakip yurtseverlerin kıskançlığı ve kuzeyden gelen Bolívar'ın rekabeti yüzünden 20 Eylül 1822'de Koruyuculuk makamından çekilip ülkeyi terk etti; aynı gün ilk Peru Kongresi egemen güç oldu. Bolívar'ın Peru'ya girişinin zemini böylece hazırlandı.",
@@ -106,7 +106,7 @@ window.KRONOLOJI_AMERIKA_A = [
   kaynak:"1911 Encyclopaedia Britannica, 'O'Higgins, Bernardo': \"...on the 28th of January 1823 O'Higgins was finally patriotic enough to resign his post of director-general...\" · 1911 Encyclopaedia Britannica, 'Chile': \"forced to abdicate in 1823\" (yıl).",
   ic_not:"Gün EB1911 'O'Higgins' maddesinde okundu; 'Chile' maddesi yalnız yıl verir ve çelişmez. Atlasın devletler.js künyesi aynı olayı yalnız '1823-01-01' (yıl düzeyi) tutar: bu madde onun gün-hassas karşılığıdır, künye gününü değiştirmez." },
 
-{ kimlik:"m-039002", t:"1823-02-28", b:"José de la Riva Agüero Peru'nun ilk cumhurbaşkanı seçildi", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
+{ "taraflar": ["peru-cumhuriyeti"], "ic_not_gece": "gece kararı (18.12.2026, devletsiz): taraf eklendi: peru-cumhuriyeti (madde metnindeki taraf, künye penceresi içinde).", kimlik:"m-039002", t:"1823-02-28", b:"José de la Riva Agüero Peru'nun ilk cumhurbaşkanı seçildi", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
   etiket:["bagimsizlik","peru","cumhuriyet"],
   yer_id:"Lima (Ciudad de los Reyes)",
   d:"San Martín'in çekilişinden sonra üç kişilik bir komite kısa süre yönetti; Peru Kongresi 28 Şubat 1823'te José de la Riva Agüero'yu ülkenin ilk cumhurbaşkanı seçti. Güçlü bir yönetici olmasına karşın başarısız oldu; Kolombiyalıların desteği Bolívar'ın Peru'ya çağrılmasıyla sonuçlandı ve Riva Agüero görevden alındı.",

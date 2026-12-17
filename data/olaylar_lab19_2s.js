@@ -92,7 +92,7 @@ window.OLAYLAR_LAB19_2S_P1 = [
   kesinlik:"yil",
   hassasiyet:"yil" },
 
-{ kimlik:"m-001925", t:"0613-05-07",
+{ "taraflar": ["coba"], "ic_not_gece": "gece kararı (18.12.2026, devletsiz): taraf eklendi: coba (madde metnindeki taraf, künye penceresi içinde).", kimlik:"m-001925", t:"0613-05-07",
   k:"hukumdar",
   etiket:["konu-siyasi","dogu-500-1281"],
   onem:2,

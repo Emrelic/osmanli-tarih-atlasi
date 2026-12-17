@@ -893,7 +893,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Luoyang"
   ]
  },
- { kimlik:"m-000756", onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { "etiket": ["arkeoloji"], "ic_not_gece": "gece kararı (18.12.2026, devletsiz): devleti olmayan arkeoloji maddesi; 🏺 Arkeoloji sekmesine etiketlendi.", kimlik:"m-000756", onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0279-01-01",
   "k": "diger",
   "b": "Pasargad: sahipsiz aralık dönemi sona erer",
@@ -949,7 +949,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Çengdu (Chengdu)"
   ]
  },
- { kimlik:"m-000709", onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { "etiket": ["arkeoloji"], "ic_not_gece": "gece kararı (18.12.2026, devletsiz): devleti olmayan arkeoloji maddesi; 🏺 Arkeoloji sekmesine etiketlendi.", kimlik:"m-000709", onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0320-01-01",
   "k": "diger",
   "b": "Patna (Azîmâbâd): sahipsiz aralık dönemi başlar",
@@ -1155,7 +1155,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Babil"
   ]
  },
- { kimlik:"m-000472", onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { "etiket": ["arkeoloji"], "ic_not_gece": "gece kararı (18.12.2026, devletsiz): devleti olmayan arkeoloji maddesi; 🏺 Arkeoloji sekmesine etiketlendi.", kimlik:"m-000472", onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0699-01-01",
   "k": "diger",
   "b": "Hemedan: sahipsiz aralık dönemi başlar",
@@ -1279,7 +1279,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "kesinlik": "yil",
   "yer_id": "Şam"
  },
- { kimlik:"m-000363", onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { "etiket": ["arkeoloji"], "ic_not_gece": "gece kararı (18.12.2026, devletsiz): devleti olmayan arkeoloji maddesi; 🏺 Arkeoloji sekmesine etiketlendi.", kimlik:"m-000363", onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-1149-01-01",
   "k": "diger",
   "b": "Nippur: sahipsiz aralık dönemi sona erer",
@@ -1323,7 +1323,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Yinxu (Anyang)"
   ]
  },
- { kimlik:"m-000340", onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { "etiket": ["arkeoloji"], "ic_not_gece": "gece kararı (18.12.2026, devletsiz): devleti olmayan arkeoloji maddesi; 🏺 Arkeoloji sekmesine etiketlendi.", kimlik:"m-000340", onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-1253-01-01",
   "k": "diger",
   "b": "Anyang / Yinxu (殷墟), Yinxu (Anyang): sahipsiz aralık dönemi başlar",
@@ -1475,7 +1475,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Ebla"
   ]
  },
- { kimlik:"m-000160", onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { "etiket": ["arkeoloji"], "ic_not_gece": "gece kararı (18.12.2026, devletsiz): devleti olmayan arkeoloji maddesi; 🏺 Arkeoloji sekmesine etiketlendi.", kimlik:"m-000160", onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-2323-01-01",
   "k": "diger",
   "b": "Eridu, Umma, Uruk, Ur: sahipsiz aralık dönemi başlar",
@@ -1646,7 +1646,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Xi'an (Chang'an)"
   ]
  },
- { kimlik:"m-001449", onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { "etiket": ["arkeoloji"], "ic_not_gece": "gece kararı (18.12.2026, devletsiz): devleti olmayan arkeoloji maddesi; 🏺 Arkeoloji sekmesine etiketlendi.", kimlik:"m-001449", onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0423-01-01",
   "k": "diger",
   "b": "Dunhuang: sahipsiz aralık dönemi sona erer",

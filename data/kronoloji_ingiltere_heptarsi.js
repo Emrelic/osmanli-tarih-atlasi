@@ -41,7 +41,7 @@ window.KRONOLOJI_INGILTERE_HEPTARSI = [
   kaynak:"Anglo-Saxon Chronicle 495 ve 519 (Ingram, https://avalon.law.yale.edu/medieval/ang05.asp ve ang06.asp): \"This year Cerdic and Cynric undertook the government of the West-Saxons\"",
   ic_not:"Yalnız yıl teyitli; geleneksel kronoloji (Cerdic'in tarihselliği ve tarihleri akademik tartışmalıdır). Yer (Winchester) sonraki Wessex merkezini temsil eder, 519'da tanıklı değildir." },
 
-{ kimlik:"m-038196", t:"0547-01-01", b:"Ida Northumbria'nın Bernicia hanedanını başlattı", tur:"kurulus", onem:3, dunya:1, kapsam:"ic",
+{ "taraflar": ["northumbria"], "ic_not_gece": "gece kararı (18.12.2026, devletsiz): taraf eklendi: northumbria (madde metnindeki taraf, künye penceresi içinde).", kimlik:"m-038196", t:"0547-01-01", b:"Ida Northumbria'nın Bernicia hanedanını başlattı", tur:"kurulus", onem:3, dunya:1, kapsam:"ic",
   etiket:["siyaset","konu-siyasi"], yer_id:"",
   d:"Chronicle, Ida'nın hükümdarlığına 547'de başladığını ve Northumbralıların kraliyet soyunun ondan türediğini kaydeder. Bernicia, sonradan Deira ile birleşerek Northumbria krallığını oluşturur.",
   kaynak:"Anglo-Saxon Chronicle 547 (Ingram, https://avalon.law.yale.edu/medieval/ang06.asp): \"This year Ida began his reign; from whom first arose the royal kindred of the Northumbrians.\"",
