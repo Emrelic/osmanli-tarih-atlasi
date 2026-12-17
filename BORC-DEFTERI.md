@@ -89,6 +89,10 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 | A-HAVVA-238-1218 | 18.12 | HAVVA post-it #238 | **1923 Çekoslovakya'nın doğu sınırı yanlış: yerleşim noktası eksik** | Ölçüm (yayındaki geometri, 24.07.1923): Skole, Turka, Delatyn, Verhovina (Polonya) Çekoslovakya boyalı; Yasinya (Çekoslovakya) Polonya boyalı. Öneri: sırtın iki yanına birlikte nokta (Skole, Turka, Delatyn, Verhovina; Volovets, Hust, Yasinya). Yalnız Polonya tarafını eklemek Rahiv'i Polonya'ya çevirebilir (mesafe hesabı, motorla sınanmadı). Okunan (IEU) ilk kayıtlar: Skole 1397, Turka 1431, Delatyn 1400, Verhovina 1424, Yasinya 1583; koordinat, Volovets/Hust ve Karpat ötesi zinciri araştırılmadı. Gece kararı: veri değiştirilmedi. | AÇIK |
 | A-POSTIT253-1218 | 18.12 | post-it #253 (gece) | **Ölü (bit:) ve hiç sahibi yazılmamış noktanın peteği boyasız kalıyor** | Lübnan 2000: atlas Lübnan alanının yaklaşık 3.000 km²'si (%30) boyasız; delikte bit:1281 Lübnan ve Gubla noktaları var (s:[], bos veri-yok). Koddaki kural (uret_petek.py, kuşatılmışlık/devir) ölü peteği yalnız kuşatılmışsa devrediyor. Atlasta 2000'de bit'li+sahipsiz 694 nokta (350 veri-yok); hepsinin delik olduğu ÖLÇÜLMEDİ; MOTOR_KUSATMA_BILESEN bayrağının 1216 koşusunda açık olup olmadığı ÖLÇÜLMEDİ. gece kararı: motor dosyasına dokunulmadı, veri hilesi yapılmadı. Öneri: a) motor: bit günü geçen noktanın peteği her durumda komşulara paylaştırılsın (kasitli_bosluk hariç), tam inşa ister. | AÇIK |
 
+- **B-GECE-1218-246** (HAVVA post-it #246): MÖ 100 km dolgu sınırı için Emre kararı (post-it'te a/b). Yapılmadı (motor işi, `arac/dolgu.py`): sürtünmeli paylaşım, eksklav yol koridoru, geniş girinti dolgusu.
+- **B-GECE-1218-218** (HAVVA post-it #218): motor devlet sınırını bilmiyor, noktasız boşluk komşu peteğe geçiyor (1923 G. Almanya). Karar: a) üretim öncesi tarama (oturumun önerisi) / b) motora sınır kuralı. Gece motora dokunulmadı.
+- **B-GECE-1218-244** (HAVVA post-it #244): 2000 ABD–Meksika sınırında ~0,05° şerit gövdeler; üreten adım bulunmadı, D yaslaması temizliyor mu doğrulanmadı. Karar: a) ayrı Opus motor işi (öneri) / b) beklet.
+
 ## B. KAYNAK / ERİŞİM ENGELİ (bulunamadı · okunamadı · paywall · şifre · hata)
 
 | No | Tarih | Oturum | Kaynak/konu | Sebep | Etkilenen kayıtlar | Durum |
@@ -288,6 +292,11 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 | B-HAVVA-242 | 18.12 | HAVVA post-it #242 | **ABD-Kanada boyasız bölgeler, gece kararı:** 4 yerleşim eklendi (dal postit-242). Açık: Glasgow ve Kenmare kaynağı hakemli değil; Oxbow maddesi açılamadı (arama özeti); kuruluş öncesi günlerde ve sınır boyunun öteki yerlerinde boşluk taranmadı; denetle koşmadı | KASA kapısı; ikinci kaynak | açık |
 
 - **D-223-SERIT-1218** (HAVVA, post-it #223, 18.12.2026, gece kararı: koda yalnız son gün düzeltmesi): ABD–Meksika sınırı güneyinde ham devlet gövdesi (üretilmiş veri, 32,2° K örneği) ABD/Meksika şeritleri hâlinde. Şeritler, hatta oturtma hesabı bitene kadar ekranda kalıyor; denenen sekmede ~11 dk sonra da bitmemişti (bitmiş hâli ÖLÇÜLMEDİ). Açık: şeridin motordaki nedeni (bakılmadı) ve gövdelerin önceden hesaplanması (#35, motor, Emre kararı).
+
+- **B-GECE-1218-239** (HAVVA post-it #239): Basel–Mulhouse 24.07.1923 sınır bozukluğu araştırılmadı; oturum `/model opus` bekliyordu. Başka Opus bekleyen pencereler olabilir (sayılmadı).
+- **B-GECE-1218-250** (HAVVA post-it #250): Mısır–Libya boyası sınıra dayanmıyor (2000), araştırılmamıştı; Opus alt ajanla yürütmesi istendi, sonucu ölçülmedi. #249 ile ortak kök olabilir (ölçülmedi). Koşu 1218 sonrası haritada bak.
+- **B-GECE-1218-234** (HAVVA post-it #234): dal `postit-234` @d09ab87a2 KASA kuyruğunda, denetle/damga koşmadı. Soluk ince izler ölçülmedi; düzeltme başka tarih/bölgede denenmedi.
+- **B-GECE-1218-248** (HAVVA post-it #248): Aricia -0504'te başlıyor, harita -0500 diliminde değişiyor; incelenmedi. Koşu sonrası -0534..-0500 ölçülecek. Dal `postit-248` @f98476850.
 
 ## D. HATA VEREN · YAPILAMAYAN · ŞÜPHELİ/TEYİTSİZ
 
