@@ -1446,3 +1446,4 @@ Bulut oturumunda WebFetch/curl islamansiklopedisi.org.tr, archive.org, dergipark
 - **D-UMIT-GUN-HARITA-1217 (parti 2)** (UMIT, 17.12.2026): 24 gün daha: DOGRU 23, CELISKI 1. Toplam 48 gün: DOGRU 43, CELISKI 5. Kalan ~575 kırılma günü DENENMEDİ; devam için genel koordinatör kararı beklenir (parti başı ~150-180k alt ajan jetonu). Atlas kararı isteyen: Almanya ilan 23.05 / yürürlük 24.05.1949; Lozan imza 1923 / yürürlük 1924; 25.02.1941 kuzey/orta Somali ilerleyişi doğrulanmadı.
 - **D-UMIT-GUN-HARITA-1217 (parti 3)** (UMIT, 17.12.2026): CELISKI 1, DOGRU 22, TEYITSIZ-DENENDI 1. Sonuç: denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv.
 - **D-UMIT-GUN-HARITA-1217 (parti 4)** (UMIT, 17.12.2026): CELISKI 2, DOGRU 21, TEYITSIZ-DENENDI 1. Sonuç: denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv.
+- **D-UMIT-GUN-HARITA-1217 (parti 5)** (UMIT, 17.12.2026): CELISKI 2, DOGRU 22. Sonuç: denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv.
