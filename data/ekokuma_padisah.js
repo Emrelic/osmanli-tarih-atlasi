@@ -91,7 +91,7 @@ window.EKOKUMA_PADISAH = [
 // Sınıflandırma AYNEN korundu: RİVAYET / FAİL BELİRSİZ / ŞÜPHELİ / TARTIŞMALI
 // hiçbiri "kesin olgu" diye sunulmadı.
 
-{ id:"supheli-olum-osman-dundar-1299", baslik:"Osman Bey ve amcası Dündar — beyliğin ilk katli", tur:"tartisma",
+{ id:"supheli-olum-osman-dundar-1299", ic_not:"K6 kısmî teyit (çift teyit DEĞİL): Turgut, Vakanüvis 4 (Özel Sayı, 2019) madde 5 — Osman'ın amcası Dündar'ı alnından okla öldürdüğü (Uzunçarşılı/İnalcık'a atıfla, yan cümle); Alderson, Structure of the Ottoman Dynasty (Oxford 1956) giriş — cinayet geleneksel, ayrıntı az, tarih 1298 şüpheli. FARK: yıl 1298 (Alderson) ~ 1299 (kart); yöntem ok (Turgut) / aşiret meclisinde vurma (Alderson).", baslik:"Osman Bey ve amcası Dündar — beyliğin ilk katli", tur:"tartisma",
   kisa:"Beyliğin ilk kardeş/amca katli — Osmanlı hanedanının kendi iç şiddet geleneği, devlet kurulmadan önce başlamış.",
   metin:"Osman Bey ile amcası Dündar Bey arasında beyliğin siyaseti üzerine çıkan bir anlaşmazlıkta Osman Bey'in amcasını okla vurup öldürdüğü Neşrî'nin tarih anlatısında geçer (yaklaşık 1299 dolayı, tarih kesin değil). TDV İslâm Ansiklopedisi'nin 'Şehzade' maddesi, hanedan içi katl uygulamasının başlangıcını doğrudan bu olaya dayandırır: 'Daha kuruluş yıllarında Osman Bey'in amcası Dündar'ı öldürmesiyle başlayan...' bir gelenek olarak anar.\n\nBu kayıt bir rivayettir — kaynağı Neşrî'nin (15. yüzyıl) kronik anlatısıdır, çağdaş bir belge değildir. Yine de TDV'nin kendisi bu olayı hanedanın sonraki kardeş katli kanununun (Fâtih'in resmîleştirdiği) sembolik başlangıcı sayması bakımından önemlidir.",
   kesinlik:"rivayet",

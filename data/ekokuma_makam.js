@@ -90,7 +90,8 @@ window.EKOKUMA_MAKAM = [
     +"Divanın yetkileri giderek sadrazamın ikindi divanına kaydı. 18. yüzyılda divan büyük ölçüde törensel hâle geldi; II. Mahmud'un reformları işlevini bitirdi, ancak devletin sonuna kadar yasal ve siyasî işlevi olmayan törensel bir kurum olarak korundu.",
   kesinlik:"kesin",
   olay:["1451-06-01|Divan-ı Hümayun"],
-  kaynak:"TDV: divan-i-humayun · sadrazam · kazasker · defterdar · nisanci · reisulkuttab" },
+  kaynak:"TDV: divan-i-humayun · sadrazam · kazasker · defterdar · nisanci · reisulkuttab",
+  ic_not:"çift teyit: Kurt, Diyanet İlmi Dergi 35/1 (1999) s.117-132 + Doğan, Amme İdaresi Dergisi 56/4 (2023) s.55-81 — okunan: Divan üyeleri/toplantı bölümleri. Uyuşan: II. Murad'da kurumsallaşma, Fatih sadrazam başkanlığı, kafes arkası padişah, üyeler (sadrazam, kubbealtı vezirleri, kazaskerler, nişancı, defterdarlar), reîsülküttâb asli üye değil, ikindi divanına kayma. FARK: Rumeli beylerbeyi asli üye (kartta yok); şeyhülislâm katılma hakkı (Kurt); haftada iki güne iniş 17. yy sonu (Kurt)." },
 
 // ── 4 · Şeyhülislâmlık ──────────────────────────────────────────────────────
 { id:"makam-seyhulislamlik-evrimi", baslik:"Şeyhülislâmlık — bursa müftüsünden devletin ikinci direğine", tur:"teknik-bilimsel",
@@ -125,7 +126,8 @@ window.EKOKUMA_MAKAM = [
     +"Yetki kaybı 18. yüzyılda yerel güçlerin işe karışmasıyla başladı; 1826'da Yeniçeri Ocağı'nın kaldırılması kadının asayiş işlevini sarstı; vakıf gelirlerinin devlet bütçesine alınması medreselere ağır zarar verdi (TDV ilmiye maddesi Evkâf-ı Hümâyun Nezâreti'ni 1826'ya, kadı maddesi kadının vakıf denetiminin kalkışını 1836'da Evkaf Nezareti'nin kurulmasına bağlar; iki madde tarihte ayrışır). Fransız mevzuatından uyarlanan karma nizamî mahkemeler şer'î mahkemeleri nikâh, miras, talak ve alacak davalarıyla sınırladı; şer'î mahkemeler 9 Nisan 1924 (4 Ramazan 1342) tarihli kanunla kaldırıldı. 1914 tarihli Kadılara Müteallik Kanun kadı olmak için Medresetü'l-kudât mezuniyetini şart koşmuştu.",
   kesinlik:"kesin",
   olay:["1470-06-01|Sahn-ı Semân","1331-03-03|medrese","1826-06-15|Yeniçeri"],
-  kaynak:"TDV: kazasker (Mehmet İpşirli) · kadi · ilmiye (Mehmet İpşirli) · seyhulislam" },
+  kaynak:"TDV: kazasker (Mehmet İpşirli) · kadi · ilmiye (Mehmet İpşirli) · seyhulislam",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Kılıç, Turkish Academic Research Review 8/1 (2023) s.71-109 + Kurt, Diyanet İlmi Dergi 35/1 (1999) kazasker bölümü; Doğan, Amme İdaresi 56/4 (2023). Uyuşan: ilk kazasker Çandarlı Kara Halil (I. Murad dönemi, 1360-62; Kılıç: Orhan veya I. Murad), 500 akçe (Fatih Kanunnâmesi), mahreç-bilâd-Haremeyn-İstanbul-kazaskerlik basamağı, 1924 şer'iyye mahkemelerinin kalkışı. FARK/teyitsiz: kazasker olmak için müderrislik yolu (Kılıç); 1914, 9 Nisan 1924 günü, 1826/1836 okunmadı." },
 
 // ── 6 · Beylerbeyi ve eyalet ────────────────────────────────────────────────
 { id:"makam-beylerbeyi-eyalet-sistemi", baslik:"Beylerbeyi ve eyalet — taşranın en büyük birimi nasıl işledi?", tur:"teknik-bilimsel",
@@ -143,7 +145,7 @@ window.EKOKUMA_MAKAM = [
   kesinlik:"kesin",
   olay:["1362-09-01|Rumeli Beylerbeyliği","1393-01-01|Anadolu Beylerbeyliği","1864-11-08|Vilâyet"],
   kaynak:"TDV: beylerbeyi (Mehmet İpşirli) · eyalet",
-  ic_not:"K6 MAC teyit turu 16.12 (H-182): İlhan Gök, Mavi Atlas 9/1 (2021) 178-197, pdf s.2  | Sonuc: 32 eyalet TDV ile çift teyit; 1520 sancak sayıları ve 1640 vezirler okunmadı." },
+  ic_not:"K6 MAC teyit turu 16.12 (H-182): İlhan Gök, Mavi Atlas 9/1 (2021) 178-197, pdf s.2  | Sonuc: 32 eyalet TDV ile çift teyit; 1520 sancak sayıları ve 1640 vezirler okunmadı. | K6 kısmî teyit (çift teyit DEĞİL): Aydın-Günalan, Osmanlı Araştırmaları 38 (2011) s.27-33 + Gök, Mavi Atlas 9/1 (2021) 2. bölüm — tam metin okundu. Uyuşan: ilk beylerbeyi I. Murad döneminde Rumeli (Lala Şahin), sonra Anadolu; kökü Anadolu Selçukluları; 17. yy ortalama görev ~1 yıl. FARK/teyitsiz: Timurtaş 1393 Anadolu beylerbeyi (AG: Yıldırım'ın sancakbeyi, Ankara); 1520 sancak sayıları, 1591, Ayn Ali 1609 (23/9), 1640, 1864 okunmadı." },
 
 // ── 7 · Kapudan paşa ────────────────────────────────────────────────────────
 { id:"makam-kapudan-pasa-donanma-komutani", baslik:"Kapudan paşa — Gelibolu sancakbeyinden Bahriye Nâzırı'na", tur:"teknik-bilimsel",
@@ -163,7 +165,7 @@ window.EKOKUMA_MAKAM = [
   kesinlik:"kesin",
   olay:["1534-04-06|Barbaros"],
   kaynak:"TDV: kapudan-pasa (İdris Bostan; “kaptan-ı derya” slug'ı yalnız yönlendirme) · beylerbeyi · vezir",
-  ic_not:"kısmî teyit (çift teyit DEĞİL): Düzcü (DergiPark 73985, okundu): Bahriye Nezareti 12 Mart 1867. FARK: kart/TDV 17 Mart; Pamir 11 Mart takrir, 8 Nisan; vezirlik tarihleri okunmadı." },
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Düzcü (DergiPark 73985, okundu): Bahriye Nezareti 12 Mart 1867. FARK: kart/TDV 17 Mart; Pamir 11 Mart takrir, 8 Nisan; vezirlik tarihleri okunmadı. | K6 kısmî teyit (çift teyit DEĞİL): Bilgin, Çanakkale Araştırmaları Türk Yıllığı 14 (2013) s.17-31 + Pamir, AÜHF Dergisi (2004) — tam metin okundu. Uyuşan: Gelibolu sancakbeyleri Barbaros'a dek donanma komutanı, Saruca Paşa ilk önemli isim (Yıldırım), Barbaros 1534 Cezayir beylerbeyi + kapudan, merkez Rodos sonra Gelibolu, 6 sancak. FARK: kaldırılış günü — Pamir: 11 Mart 1867 takrir, 8 Nisan 1867 son; kart 17 Mart 1867. 1390 ve vezirlik yılları teyitsiz." },
 
 // ── 8 · Reîsülküttâb → Hariciye ─────────────────────────────────────────────
 { id:"makam-reisulkuttab-hariciye-nezareti", baslik:"Reîsülküttâb — Divan kâtiplerinin başı nasıl dışişleri bakanı oldu?", tur:"teknik-bilimsel",
@@ -215,7 +217,7 @@ window.EKOKUMA_MAKAM = [
   kesinlik:"kesin",
   olay:["1877-03-19|Meb'ûsan","1868-03-05|Şûrâ-yı Devlet","1838-03-24|Meclis-i Vâlâ"],
   kaynak:"TDV: meclis-i-vukela · sadrazam",
-  ic_not:"kısmî teyit (çift teyit DEĞİL): 1876 Kânûn-ı Esâsî metni, AYM (URL okundu): md.35 vekillerin değiştirilmesi/Meclisin feshi «münhasırran yedi iktidarı hazreti padişahidedir». FARK: kartın «Meb'ûsan hükûmeti düşürebilirdi» ifadesi metne uymaz; Çınar-Yıldız (hükûmet Padişah'a karşı sorumlu) metinle uyumlu. 1909/1912 değişiklikleri okunmadı." },
+  ic_not:"kısmî teyit (çift teyit DEĞİL): 1876 Kânûn-ı Esâsî metni, AYM (URL okundu): md.35 vekillerin değiştirilmesi/Meclisin feshi «münhasırran yedi iktidarı hazreti padişahidedir». FARK: kartın «Meb'ûsan hükûmeti düşürebilirdi» ifadesi metne uymaz; Çınar-Yıldız (hükûmet Padişah'a karşı sorumlu) metinle uyumlu. 1909/1912 değişiklikleri okunmadı. | K6 kısmî teyit (çift teyit DEĞİL): Çınar-Yıldız, TBMM Kültür-Sanat-Yayın Kurulu monografisi (Osmanlı'dan Günümüze Demokrasi Tecrübesi ve Parlamento) — Kânûn-ı Esâsî ve vükelâ bölümleri; ikinci bağımsız tam metin Meclis-i Vükelâ kuruluşu için bulunamadı. FARK: Çınar'a göre Kânûn-ı Esâsî'de hükûmet Meclis'e değil Padişah'a karşı sorumluydu; 2/3 şikâyette Divân-ı Âlî; Padişah hükûmeti değiştirebilirdi (kart: Meb'ûsan'a sorumlu, düşürebilirdi)." },
 
 // ── 11 · Dönüşüm tablosu ────────────────────────────────────────────────────
 { id:"makam-klasik-makamlarin-nezarete-donusumu", baslik:"Klasik makamların akıbeti — kim hangi nezârete dönüştü?", tur:"teknik-bilimsel",
@@ -243,6 +245,6 @@ window.EKOKUMA_MAKAM = [
   olay:["1838-02-28|Defterdarlığın","1836-06-01|Hariciye Nezareti","1826-06-15|Vak'a-i Hayriyye"],
   "ic_not": "Kısmî teyit: Hariciye ve Dahiliye Nezaretleri II. Mahmud'un fermanıyla 1836'da kuruldu (Ezici-Türker; TDV 11 Mart 1836 ile uyumlu); Maliye Nezareti 1838'de kuruldu, kısa sürede iki defterdarlığa bölündü, 1840'ta yeniden kuruldu (bu, kart satırındaki 'kalıcı birleşme 1841' ile 1 yıl fark: bkz. teknik-divandan-nezaretlere-maliye-nezareti çelişkisi); Harbiye Nezareti kuruluşu 1879 (kart 1879 denemesi ile uyumlu). OKUNMADI/teyitsiz: Bahriye Nezareti 17 Mart 1867, vilâyet 1864, Seraskerlik/Harbiye 22 Temmuz 1908, sadrazamlığın 4 Kasım 1922'de sonu, Şer'iyye 1924, nişancılık 1836 notu: bu satırların bağımsız akademik kaynağı bu turda okunmadı. [k2: Erhan Ezici - Tansu Türker (PDF başlığına göre), 'Foreign Ministry and Its Peculiar Position in General Administration of Ottoman Empire in the Era of Reforms (1836-1871)', Ankara Hacı Bayram Veli Üniv. İİBF Dergisi 25/1 (2023), s.95-120 (DergiPark article-file/2830389)]",
   kaynak:"TDV: nisanci · reisulkuttab · hariciye-nezareti · defterdar · kapudan-pasa · serasker · beylerbeyi · eyalet · kazasker · kadi · seyhulislam · sadrazam · meclis-i-vukela",
-  ic_not:"kısmî teyit (çift teyit DEĞİL): L. Düzcü, Akademik Bakış, DergiPark 73985 (PDF s.2, okundu): Sadaret takriri üzerine 12 Mart 1867'de Bahriye Nezareti kuruldu. FARK: kart/TDV 17 Mart; Pamir 11 Mart takrir ve 8 Nisan; farklı aşamalar olabilir, BOA irade okunmadı." },
+  ic_not:"kısmî teyit (çift teyit DEĞİL): L. Düzcü, Akademik Bakış, DergiPark 73985 (PDF s.2, okundu): Sadaret takriri üzerine 12 Mart 1867'de Bahriye Nezareti kuruldu. FARK: kart/TDV 17 Mart; Pamir 11 Mart takrir ve 8 Nisan; farklı aşamalar olabilir, BOA irade okunmadı. | K6 kısmî teyit (çift teyit DEĞİL): Kurt, Diyanet İlmi Dergi 35/1 (1999); Pamir, AÜHF Dergisi (2004); Doğan, Amme İdaresi 56/4 (2023); Çınar-Yıldız (TBMM) — ilgili bölümler. Uyuşan: reîsülküttâb 1836 Hariciye, kaptan paşalık yerine Bahriye Nezareti 1867, 1864 vilâyet düzeni (Tuna nizamnâmesi 7 Kasım), 1924 şer'iyye mahkemeleri kalkışı, kabine sistemi II. Mahmud'dan. FARK: 1867 günü (Pamir 11 Mart takrir/8 Nisan); 1908 Harbiye, 1922, nişancı 1836 okunmadı." },
 
 ];
