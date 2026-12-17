@@ -1,11 +1,11 @@
-# EMRELIC raporu — 17.12 21:36 — EMRELIC 17 ARALIK-YENİ
+# EMRELIC raporu — 17.12 22:26 — EMRELIC 17 ARALIK-YENİ (son rapor)
 ## Yapılan (origin'de)
-emrelic-toprak-1217-2 @6eb8c8388 (KASA sırada) · worktree-emrelic-hat-eksik-1217 @404f2812b: parti 1 (13 hat; KASA 9'unu aldı) + parti 2 (d_sinirlar_devam1217b.js, 10 hat). Bekleyen eski dallar (hat-yaz-1216-1, sinir-1216-1) KASA'ya bildirildi.
+emrelic-toprak-1217-2 @6eb8c8388 (KASA sırada) · worktree-emrelic-hat-eksik-1217 @404f2812b (13 + 10 hat; UMIT 1217 ile çakışma 0)
 ## Yapılmakta / yarım
-Yok. Süren alt ajan yok. denetle koşulmadı, hatlar tarayıcıda görülmedi.
+Yok. Ölçüm (*1216/*1217 yerel dalları): tek itilmemiş commit emrelic-hat-ters-1216-3 @6a94a2bd1 (denetim notu, 3 satır ek; Maucatar/Strandja). Emre onayı bekliyor; yalnız bu diskte.
 ## Yapılacak
-Post-it #218 #219 #220 #236-#239, sonra #222-#224 #240 (başlamadı) · borç B-EMRELIC-1217-4/7-14
+Toprak etiketini veriye işleme (sonraya) · borç B-EMRELIC-1217-4/7-14 · parti 3 yok (kalan tek satırlar özel geometri ister; tek tek sınanmadı) · post-it HAVVA'da
 ## Emre'den beklenen
-post-it için yeni oturum (/postit 218) · #229 a/b · Cambridge/Brill girişi
+6a94a2bd1 itme onayı · #229 a/b · Cambridge/Brill girişi
 ## Ölçülemeyen
-Haftalık kullanım; öteki makinelerin mesajları okuduğu.
+Haftalık kullanım; öteki makinelerin mesajları okuduğu; 1216/1217 dışı eski dallar/worktree'ler.
