@@ -469,8 +469,8 @@
     },
     {
      "yol": "data/yerlesimler_nokta2.js",
-     "sha": "73ef13c9cefdc97a",
-     "bayt": 57730
+     "sha": "1c19210befd7a0ad",
+     "bayt": 58524
     },
     {
      "yol": "data/yerlesimler_halef_1946.js",
@@ -498,7 +498,7 @@
      "bayt": 20875
     }
    ],
-   "bayt": 3747437
+   "bayt": 3747779
   },
   {
    "paket": "data/paket_10.js",
@@ -869,8 +869,8 @@
     },
     {
      "yol": "data/yerlesimler_h2_kuzeyafrika.js",
-     "sha": "fc48699e8481856b",
-     "bayt": 162727
+     "sha": "7e04af2c8935e793",
+     "bayt": 162976
     },
     {
      "yol": "data/yerlesimler_gdasya.js",
@@ -928,7 +928,7 @@
      "bayt": 419828
     }
    ],
-   "bayt": 499592
+   "bayt": 499646
   },
   {
    "paket": "data/paket_15.js",
