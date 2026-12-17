@@ -125,7 +125,7 @@ window.OLAYLAR_AMERIKA0920 = [
   ic_not_d:"TEMSİLÎ YIL: kuruluş günü kaynaklarda tek bir güne bağlanmaz. Aynı güne düşen Cumberland House (İngiliz Kuzey Amerikası) kırılmasıyla İLGİSİ YOKTUR — yalnız yıl yuvarlaması ikisini aynı tarihe düşürmüştür." },
 
 // ── 1821 · Orta Amerika ──────────────────────────────────────────────
-{ kimlik:"m-014894", bolge:1, t:"1821-09-15", k:"siyaset", onem:3, dunya:3, kapsam:"dis", yer_id:"Antigua Guatemala (Santiago de los Caballeros)",
+{ taraflar: ["guatemala-kaptanligi", "guatemala"], kimlik:"m-014894", bolge:1, t:"1821-09-15", k:"siyaset", onem:3, dunya:3, kapsam:"dis", yer_id:"Antigua Guatemala (Santiago de los Caballeros)",
   b:"Orta Amerika Bağımsızlık Bildirisi — Guatemala Genel Kaptanlığı İspanya'dan ayrıldı",
   gun:"15 Eylül 1821", yer:"Antigua Guatemala (Santiago de los Caballeros), Nojpetén (Tayasal / Flores), Guatemala Genel Kaptanlığı",
   kisiler:"Gabino Gaínza, Orta Amerika eşrafı",

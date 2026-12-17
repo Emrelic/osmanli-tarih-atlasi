@@ -19,7 +19,7 @@
 window.OLAYLAR_P0051 = [
 
 // ── Hacıbey 1480 ─────────────────────────────────────────────────────
-{ kimlik:"m-010083", onem:2, dunya:1, bolge_onem:2, puan_s:"v2", t:"1480-01-01", k:"fetih", kapsam:"ic", etiket:["toprak-kazanc","konu-askeri"],
+{ taraflar: ["osmanli"], kimlik:"m-010083", onem:2, dunya:1, bolge_onem:2, puan_s:"v2", t:"1480-01-01", k:"fetih", kapsam:"ic", etiket:["toprak-kazanc","konu-askeri"],
   b:"Hacıbey (Kaçibey) kalesinin Litvanya'nın elinden çıkması",
   gun:"1480", kesinlik:"yil",
   yer:"Hacıbey (Odessa), Karadeniz'in kuzeybatı kıyısı",

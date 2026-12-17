@@ -270,13 +270,13 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"IV. İvan, 150.000 asker, 150 top ve İngiliz mühendisi Butler'in kumandasındaki istihkâm kıtasıyla Kazan üzerine yürüdü ve ordu 20 Ağustos 1552'de şehrin önüne vardı. Kuşatma 23 Ağustos'ta başladı. Lağım ve topçu tekniğinin bozkır hanlıklarına karşı ilk kez bu ölçekte kullanılması, sonraki bütün Rus doğu genişlemesinin şablonunu kurdu.",
   kaynak:"kazan-hanligi (TDV — '20 Ağustos 1552'de Kazan'a ulaşarak 23 Ağustos'ta şehri kuşattı')", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit: TDV + Kurat: 20 Ağustos 1552 varış günü ve 150 bin asker/150 top rakamı aynı. Konvansiyon: 1552 < 1582-10-15, kaynak günü (Jülyen olası) yazılır, çevrilmedi. [k2: A. N. Kurat, 'Kazan Hanlığı (1437-1556)', DTCF Dergisi s.~237 ('Rus ordusu ... 20 Ağustos (1552) günü Kazan yakınına vardılar'; ordu 150 bin kişi, 150 top) https://dergipark.org.tr/tr/download/article-file/2152582]" },
 
-{ kimlik:"m-011233", t:"1552-10-15", b:"Kazan'ın düşüşü — Orta İdil'de dokuz asırlık Türk hâkimiyeti bitti", tur:"son", onem:5, dunya:4, kapsam:"dis",
+{ taraflar: ["rusya"], kimlik:"m-011233", t:"1552-10-15", b:"Kazan'ın düşüşü — Orta İdil'de dokuz asırlık Türk hâkimiyeti bitti", tur:"son", onem:5, dunya:4, kapsam:"dis",
   etiket:["askeri","isgal","son","toprak-kayip","konu-askeri","konu-siyasi"],
   yer_id:"Kazan",
   d:"İki ay kadar süren kanlı çarpışmaların ardından 15 Ekim 1552'de Kazan düştü ve Orta İdil sahasında milâttan sonra VI. yüzyıldan beri süren Türk hâkimiyeti sona erdi. Şehrin sanat, hat ve yapı eserleri yağma edildi; büyük çoğunluğunun izi bile kalmadı.", ic_not_d:"⚠️ kronoloji_rusya.js aynı olayı 1552-10-02 diye tarihliyor; TDV 15 Ekim diyor, fark takvim/kaynak ayrılığıdır ve koordinatöre bildirilmiştir.",
   kaynak:"kazan-hanligi (TDV — '15 Ekim 1552'de Kazan düştü')", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: GÜN ÇELİŞKİSİ: TDV 15 Ekim 1552, Kurat (akademik, TDV yazarlarından biri) 2 Ekim 1552 verir (Kurat 30 Eylül'de ilk mayın patlamasını, 2 Ekim'de ana saldırıyı yazar; 20 Ağustos varış gününde TDV ile uyumlu). Rus gelenek literatürü de 2 Ekim (Jülyen) der (arama özetleri, okunmadı). 'Hakemli karar' kuralı: TDV'ye karşı en az İKİ bağımsız akademik kaynak aranır; yalnız Kurat okundu, ikincisi (Kappeler, Cambridge History of Russia) okunamadı. Takvim: 1552 öncesi kaynak günü yazılır; 2 Ekim Jülyen olabilir (Gregoryen 12 Ekim) ama konvansiyon çevirmeyi yasaklıyor. [k2: A. N. Kurat, 'Kazan Hanlığı (1437-1556)', DTCF Dergisi s.~238-239 ('2 Ekim günü sabah erkenden, barutla dolu otuz fıçıya ateş verilince ... Ruslar kitle halinde şehre saldırdı'; 'Kazan Türkleri için 1552 yılı 2 Ekim'den itibaren mahkûmiyet devri başladı') https://dergipark.org.tr/tr/download/article-file/2152582] ÖNERİ (uygulanmadı, karar KASA/Emre): t: 1552-10-15 -> 1552-10-02 ADAY (Kurat); ikinci bağımsız teyit (Kappeler, Die Russen veya Cambridge History of Russia c.1) bulunursa uygula; bulunmazsa TDV günü kalır, çelişki ic_not'ta beyan. Komşu m-011234 (1552-10-16 direniş sürdü) bağlı." },
 
-{ kimlik:"m-011234", t:"1552-10-16", b:"Kazan direnişi şehrin düşüşünden sonra da sürdü", tur:"isyan", onem:3, dunya:2, kapsam:"ic",
+{ taraflar: ["rusya"], kimlik:"m-011234", t:"1552-10-16", b:"Kazan direnişi şehrin düşüşünden sonra da sürdü", tur:"isyan", onem:3, dunya:2, kapsam:"ic",
   etiket:["askeri","isyan","sosyal","konu-askeri","konu-isyan","konu-sosyal"],
   yer_id:"Kazan",
   d:"Kaynak açıkça kaydeder: Kazan 1552'de işgal edildiği hâlde ülkenin fiiliyatta ele geçirilmesi ve kitle hâlindeki millî hareketin bastırılması XVI. yüzyılın sonuna kadar sürmüştür. Yani bir başşehrin düşüşü ile bir ülkenin fethi arasında kırk yılı aşan bir fark vardır.",
@@ -310,25 +310,25 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"Kazan'ı yıkma emeline 1552'de ulaşan Rus Çarı IV. İvan, daha önce kendisine sığınmış olan Şeyh Haydar Han'ın oğlu Derviş Han'ı Astarhan hükümdarı yaptı. Kukla han yoluyla ilhak, Kazan'da denenip başarısız olan yöntemin burada tekrarıdır; iki yıl sonra hanlık doğrudan işgal edilecektir.",
   kaynak:"astarhan-hanligi (TDV) — yıl YAKLAŞIK, kaynak sırayı verip günü vermiyor" },
 
-{ kimlik:"m-011308", t:"1556-06-02", b:"Astarhan hanedanı Buhara'ya sığındı — Canoğulları hânedanı doğdu", tur:"hanedan", onem:5, dunya:3, kapsam:"dis",
+{ taraflar: ["buhara"], kimlik:"m-011308", t:"1556-06-02", b:"Astarhan hanedanı Buhara'ya sığındı — Canoğulları hânedanı doğdu", tur:"hanedan", onem:5, dunya:3, kapsam:"dis",
   etiket:["hanedan","siyaset","goc","konu-siyasi","konu-kisiler","konu-hanedan","konu-demografi"],
   yer_id:"Buhara",
   d:"Rus işgalinden sonra Astarhan hanları sülâlesi Buhara'ya sığındı ve orada varlığını sürdürdü. Bu sülâle, 1599'da Şeybânîlerin yerini alarak Buhara'da Canoğulları (Astrahanlılar/Astarhanîler) adıyla iktidara gelecektir. Yani Astarhan Hanlığı siyaseten yıkılmış, hânedan olarak Mâverâünnehir'de devam etmiştir.",
   kaynak:"astarhan-hanligi (TDV — 'sığındıkları Buhara'da varlıklarını sürdürmüşlerdir, bk. BUHARA, CANOĞULLARI'); hanedanın 1599'da iktidara gelişi kronoloji_ozbek.js'te ZATEN var, tekrarlanmadı" },
 
-{ kimlik:"m-011319", t:"1557-01-01", b:"Hac yolu kapandı — Orta Asya müslümanları İstanbul'a elçi gönderdi", tur:"din", onem:4, dunya:3, kapsam:"dis",
+{ taraflar: ["osmanli", "rusya"], kimlik:"m-011319", t:"1557-01-01", b:"Hac yolu kapandı — Orta Asya müslümanları İstanbul'a elçi gönderdi", tur:"din", onem:4, dunya:3, kapsam:"dis",
   etiket:["din","diplomasi","ticaret","konu-diplomasi","konu-ekonomi","konu-din"],
   yer_id:"Astrahan",
   d:"Rusların Astarhan'a kadar inmesi, Orta Asya müslümanlarının Hazar'ın kuzeyinden İstanbul ile münasebetlerini kesti ve hac için Mekke'ye gitmelerini tamamen imkânsız hâle getirdi. Müslüman halk İstanbul'a mektup ve elçiler göndererek acil yardım istedi. Bu şikâyetler, Osmanlı Devleti'ni Don-Volga kanalı projesine ve 1569 Astarhan seferine sevk eden doğrudan sebeptir.",
   kaynak:"astarhan-hanligi (TDV) — yıl YAKLAŞIK, kaynak işgal sonrası diyor, gün vermiyor" },
 
-{ kimlik:"m-011504", t:"1569-04-01", b:"Don-Volga kanalı projesi arazide çöktü", tur:"kesif", onem:3, dunya:3, kapsam:"dis",
+{ taraflar: ["osmanli", "rusya"], kimlik:"m-011504", t:"1569-04-01", b:"Don-Volga kanalı projesi arazide çöktü", tur:"kesif", onem:3, dunya:3, kapsam:"dis",
   etiket:["teknoloji","askeri","diplomasi","konu-askeri","konu-diplomasi","konu-bilim","konu-ulastirma","konu-kesif"],
   yer_id:"Tsaritsyn",
   d:"Kefe Beyi Kasım Bey kumandasındaki Türk kuvvetleri ve teknisyenleri 1569 ilkbaharında Don-Volga yöresine giderek kanal kazısına başladı; arazi tahmin edilenden çok daha engebeli çıktı. Kırım hanının merkezden gelen emre rağmen hiçbir yardımda bulunmaması işi büsbütün çıkmaza soktu ve Kasım Bey Kırım'a döndü. Osmanlı hükümeti bölgenin kanal için elverişsiz olduğu kanaatine vardı; proje daha uygun bir yer ve zamana ertelendi.", ic_not_d:"⚠️ Seferin kendisi kronoloji_rusya.js ve kronoloji_ozbek.js'te var; bu madde MÜHENDİSLİK tarafıdır.",
   kaynak:"astarhan-hanligi (TDV)" },
 
-{ kimlik:"m-011640", t:"1578-01-01", b:"III. Murad'ın Rus çarı nezdindeki teşebbüsleri sonuç vermedi", tur:"diplomasi", onem:2, dunya:2, kapsam:"dis",
+{ taraflar: ["osmanli", "rusya"], kimlik:"m-011640", t:"1578-01-01", b:"III. Murad'ın Rus çarı nezdindeki teşebbüsleri sonuç vermedi", tur:"diplomasi", onem:2, dunya:2, kapsam:"dis",
   etiket:["diplomasi","siyaset","konu-siyasi","konu-diplomasi"],
   yer_id:"Astrahan",
   d:"Kanal projesinin ertelenmesinden sonra III. Murad zamanında Rus çarı nezdinde yapılan diplomatik teşebbüsler de olumlu sonuç vermedi. Böylece Astarhan meselesi Osmanlı için askerî bir hedef olmaktan çıkıp kalıcı bir kayba dönüştü ve Hazar'ın kuzey kapısı bir daha açılmadı.",
@@ -338,7 +338,7 @@ window.KRONOLOJI_ORTA_ASYA = [
 // TDV nogaylar. Merkez: Nogay beyinin kışlık ikametgâhı Saraycık —
 // ⚠️ Saraycık'ın yerleşim kaydı YOK, o maddeler yer_id:"" bırakıldı.
 
-{ kimlik:"m-009361", t:"1420-06-01", b:"Edige'nin ölümü — oğulları Mangıt beyliğini kurdu", tur:"kurulus", onem:5, dunya:2, kapsam:"ic",
+{ taraflar: ["altinorda"], kimlik:"m-009361", t:"1420-06-01", b:"Edige'nin ölümü — oğulları Mangıt beyliğini kurdu", tur:"kurulus", onem:5, dunya:2, kapsam:"ic",
   etiket:["hanedan","kurulus","siyaset","konu-siyasi","konu-kisiler","konu-hanedan"],
   yer_id:"", odak_kimlik:["altinorda"],
   d:"Cuci ulusunda söz sahibi beylerden Edige'nin 823 (1420) yılında ölümünden sonra oğulları Deştikıpçak'taki siyasî faaliyetlerde yer aldılar ve bazı hanların yanında emirlik yürüttüler. Nogay beylerinin atası sayılan Edige, Mangıt boyundandı; Nogay ordasının yönetim kadrosunu bu boy teşkil eder, halk tabakasının esas unsuru ise Kıpçak Türkleridir.", ic_not_d:"⚠️ Olayın Altın Orda tarafı kronoloji_altinorda.js'te ZATEN var; bu madde Nogay ordasının KURULUŞ tarafıdır.",
@@ -356,7 +356,7 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"Osmanlı taraftarı Yûsuf Mirza ile Moskova taraftarı kardeşi İsmâil Mirza arasındaki mücadele Yûsuf'un öldürülmesiyle sonuçlandı ve yüzyılın ortasında orda bölünmeye uğradı. Bir bozkır konfederasyonunun iç kavgası, iki büyük devletin dış siyaseti hâline gelmişti; bölünme bir daha onarılamadı.",
   kaynak:"nogaylar (TDV) — yıl YAKLAŞIK, kaynak 'yüzyılın ortasında' diyor" },
 
-{ kimlik:"m-011320", t:"1557-01-01", b:"Küçük Nogay ordası kuruldu — Kadı Mirza İdil'i geçti", tur:"kurulus", onem:4, dunya:2, kapsam:"ic",
+{ taraflar: ["nogay"], kimlik:"m-011320", t:"1557-01-01", b:"Küçük Nogay ordası kuruldu — Kadı Mirza İdil'i geçti", tur:"kurulus", onem:4, dunya:2, kapsam:"ic",
   etiket:["siyaset","kurulus","goc","konu-siyasi","konu-demografi"],
   yer_id:"Kuban Nogay bozkırı",
   d:"Nogay uruklarının bir bölümü İsmâil Mirza'nın yanından ayrılarak Kadı (Kazi) Mirza'nın idaresinde 964-965 (1557-1558) yıllarında İdil nehrini geçti. Kırım hanından himaye gören bu grup, Kabarda bölgesiyle Azak denizi arasındaki topraklara yerleştirildi ve burada oluşturulan ordaya Küçük Nogay adı verildi. Böylece tek bir orda yerine iki ayrı Nogay siyasî gövdesi doğdu.",
@@ -386,7 +386,7 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"Büyük Nogay ordasının beyi Urus Mirza (1578-1590) Rus baskısına karşı direndiyse de Rus yönetiminin etkisi onun zamanında da sürdü. Bu dönemde Büyük Nogay ordasından bazı gruplar zaman zaman Rus topraklarına ganimet amaçlı akınlar düzenlediler.",
   kaynak:"nogaylar (TDV)" },
 
-{ kimlik:"m-011758", t:"1586-01-01", b:"Moskova, Nogayları kuşatmak için Samara ve Ufa'yı kurdu", tur:"idari", onem:4, dunya:2, kapsam:"dis",
+{ taraflar: ["rusya", "nogay"], kimlik:"m-011758", t:"1586-01-01", b:"Moskova, Nogayları kuşatmak için Samara ve Ufa'yı kurdu", tur:"idari", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","idari","toprak-kayip","konu-askeri","konu-idari"],
   yer_id:"Samara",
   d:"İdil dolaylarında güvenliği sağlamak ve Büyük Nogayları etkisiz hâle getirmek için Moskova Çarlığı 1586'da Sâmerrâ (Samara) ve Ufa şehirlerini kurdu. Şehir kurmak, bozkır konfederasyonlarına karşı Rusya'nın bulduğu asıl silâhtı: her yeni kale bir otlak yolunu kesiyordu.",
@@ -428,25 +428,25 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"XVIII. yüzyıl başlarında Nogaylar daha da parçalandı: bir kısmı Kırım yarımadasında yaşarken Yedisan, Camboyluk, Bucak ve Kuban Nogayları Kırım Hanlığı'nın hâkimiyeti altındaydı. Osmanlı ile Rusya arasındaki Nogay meselesi bundan sonra Kırım meselesine bağlı olarak yürüdü.",
   kaynak:"nogaylar (TDV) — yıl YAKLAŞIK, kaynak 'XVIII. yüzyıl başlarında' diyor" },
 
-{ kimlik:"m-014024", t:"1783-07-01", b:"Suvarov kıyımı — Nogay direnişi ezildi", tur:"son", onem:5, dunya:3, kapsam:"dis",
+{ taraflar: ["rusya"], kimlik:"m-014024", t:"1783-07-01", b:"Suvarov kıyımı — Nogay direnişi ezildi", tur:"son", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","isyan","sosyal","konu-askeri","konu-siyasi","konu-isyan","konu-sosyal"],
   yer_id:"Kuban Nogay bozkırı",
   d:"Kırım'ın Rusya denetimine sokulmasından sonra Nogaylar kendilerine yapılan muameleye tepki gösterdiler; 1783'te General Suvarov ve Leontyev kumandasındaki kuvvetler onları ağır bir yenilgiye ve kıyıma uğrattı. Nogay ordası siyasî bir varlık olarak bu tarihte sona erer; bundan sonrası göç tarihidir.",
   kaynak:"nogaylar (TDV) — ay YAKLAŞIK, kaynak yalnız yıl veriyor" },
 
-{ kimlik:"m-015504", t:"1850-01-01", b:"Kuban ve Stavropol Nogaylarının Osmanlı topraklarına göçü başladı", tur:"sosyal", onem:4, dunya:2, kapsam:"dis",
+{ taraflar: ["rusya", "osmanli"], kimlik:"m-015504", t:"1850-01-01", b:"Kuban ve Stavropol Nogaylarının Osmanlı topraklarına göçü başladı", tur:"sosyal", onem:4, dunya:2, kapsam:"dis",
   etiket:["sosyal","goc","konu-sosyal","konu-demografi"],
   yer_id:"Stavropol–Kuma bozkırı",
   d:"XIX. yüzyılda Nogayların hayatını belirleyen en önemli olay göçtür ve Rus Çarlığı bunu özellikle teşvik etmiştir; sebepleri arasında Nogayların denetiminin güçlüğü ve verimli Nogay arazilerine el konulması sayılır. 1850'li yılların sonunda önce Kuban ve Stavropol Nogayları, ardından Tavrida (Kırım) Nogayları göç etmeye başladı.",
   kaynak:"nogaylar (TDV) — yıl YAKLAŞIK, kaynak '1850'li yılların sonu' diyor" },
 
-{ kimlik:"m-015828", t:"1865-01-01", b:"Kitlesel göç sona erdi — Nogaylar Anadolu'ya iskân edildi", tur:"sosyal", onem:4, dunya:2, kapsam:"dis",
+{ taraflar: ["osmanli", "rusya"], kimlik:"m-015828", t:"1865-01-01", b:"Kitlesel göç sona erdi — Nogaylar Anadolu'ya iskân edildi", tur:"sosyal", onem:4, dunya:2, kapsam:"dis",
   etiket:["sosyal","goc","konu-sosyal","konu-demografi"],
   yer_id:"", odak_yer:["Ankara", "Konya", "Kırşehir", "Sivas", "Adana"],
   d:"1865'e kadar kitleler hâlinde, sonra küçük kafilelerle devam eden göçle Nogaylar Anadolu'da Çukurova, Ankara, Konya, Kırşehir ve Sivas gibi bölgelere iskân edildiler. Bir bozkır konfederasyonunun nüfusunun büyük kısmı böylece Osmanlı toprağına taşındı; bugün Türkiye'deki Nogay yerleşimleri bu göçün ürünüdür.",
   kaynak:"nogaylar (TDV)" },
 
-{ kimlik:"m-017692", t:"1922-04-01", b:"Nogay kurultayı Açikulak'ta toplandı — Dağıstan'da kalma kararı", tur:"siyaset", onem:3, dunya:1, kapsam:"ic",
+{ taraflar: ["sovyet-rusya"], kimlik:"m-017692", t:"1922-04-01", b:"Nogay kurultayı Açikulak'ta toplandı — Dağıstan'da kalma kararı", tur:"siyaset", onem:3, dunya:1, kapsam:"ic",
   etiket:["siyaset","sosyal","konu-siyasi","konu-sosyal"],
   yer_id:"", odak_yer:["Stavropol–Kuma bozkırı", "Terek deltası (Kızlar)"],
   d:"Nogayların birinci kurultayı 1922'de Açikulak'ta yapıldı; aynı yılın Nisan ayındaki bir başka toplantıda yetkililer hangi bölgede kalmak istediklerini sordu ve Nogay temsilcileri Dağıstan topraklarında kalmayı tercih etti. Toplantıda kısmî özerklik vaadinde bulunuldu, ancak bu söz yerine getirilmedi.",
@@ -455,7 +455,7 @@ window.KRONOLOJI_ORTA_ASYA = [
 // === D) SİBİR HANLIĞI (1430-1598) ==========================================
 // TDV sibir-hanligi + kucum-han. Tümen Hanlığı adıyla da bilinir.
 
-{ kimlik:"m-009356", t:"1420-01-02", b:"Şeybânî Hacı Muhammed Tura'da hanlığı kurdu", tur:"kurulus", onem:5, dunya:2, kapsam:"ic",
+{ taraflar: ["altinorda"], kimlik:"m-009356", t:"1420-01-02", b:"Şeybânî Hacı Muhammed Tura'da hanlığı kurdu", tur:"kurulus", onem:5, dunya:2, kapsam:"ic",
   etiket:["kurulus","hanedan","siyaset","konu-siyasi","konu-hanedan"],
   yer_id:"Tümen (Çimgi-Tura)",
   d:"Toktamış'ın ölümünden (1405) sonra Altın Orda'nın doğu kısmına Cengiz Han'ın torunu Şeybân'ın soyundan gelenler hâkim oldu. Hanlığın kurucusu olarak Şeybânî Hacı Muhammed (1420-1430) ve oğlu Mahmutek (1430-?) kabul edilir. Merkezi Çimgi-Tura (bugünkü Tümen) olan bu yapı, 1420'lerin sonlarından itibaren Şeybânî Devleti içinde yarı bağımsız bir konum kazandı.",
@@ -491,7 +491,7 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"1552'de Kazan'ın düşüşünün ardından Ediger (Yâdigâr) Han, bir yandan yaklaşan Rus tehlikesini azaltmak, bir yandan da Şeybânîlerin baskısına karşı koyabilmek için Moskova'ya elçi gönderip Rus çarının hâkimiyetine girmek istediğini bildirdi. IV. İvan teklifi kabul etti ve bölge halkını vergiye bağladı. Çarın yarlığına göre vergiye tâbi nüfus 40.000 kişiydi; hanların askerî birlikleri ise ancak 1000-2000 kişi kadardı.",
   kaynak:"sibir-hanligi (TDV) — ay YAKLAŞIK, kaynak 'daha 1552'de' diyor" },
 
-{ kimlik:"m-011408", t:"1563-01-01", b:"Küçüm Han İsker'i ele geçirdi — Şeybânî hânedanı geri döndü", tur:"hukumdar", onem:5, dunya:2, kapsam:"ic",
+{ taraflar: ["sibir-hanligi"], kimlik:"m-011408", t:"1563-01-01", b:"Küçüm Han İsker'i ele geçirdi — Şeybânî hânedanı geri döndü", tur:"hukumdar", onem:5, dunya:2, kapsam:"ic",
   etiket:["hanedan","hukumdar","askeri","konu-askeri","konu-hanedan"],
   yer_id:"Tobolsk (İsker)",
   d:"Ediger Han'ın Moskova'ya tâbiiyet teklifi üzerine 1563'te Şeybânî Küçüm Han, halkın desteğiyle İrtiş üzerindeki İsker şehrinin ve Batı Sibir Hanlığı'nın idaresini ele geçirdi. Tayboğa soyundan gelen hanlara karşı kazandığı bu başarıyla Cengizli hânedanı tahta döndü. Küçüm, İrtiş ve Tobol Tatarlarıyla Baraba çölündeki Tatarları da hâkimiyeti altına aldı.",
@@ -569,13 +569,13 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"İrtiş'in yukarısında, Küçüm'e daha yakın bir noktada Tara şehrini kuran Ruslar, 17 Mart 1595'te Baraba çölüne asker göndererek hana tâbi o bölgedeki toprakları da işgal ettiler. Hanlığın hareket sahası artık İrtiş'in yukarı kollarıyla sınırlıydı.",
   kaynak:"kucum-han (TDV)" },
 
-{ kimlik:"m-011924", t:"1598-08-20", b:"Küçüm Han'ın son Savaşı — Sibir Hanlığı sona erdi", tur:"son", onem:5, dunya:3, kapsam:"dis",
+{ taraflar: ["sibir-hanligi", "rusya"], kimlik:"m-011924", t:"1598-08-20", b:"Küçüm Han'ın son Savaşı — Sibir Hanlığı sona erdi", tur:"son", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","savas","son","konu-askeri","konu-siyasi"],
   yer_id:"Baraba bozkırı",
   d:"4 Ağustos 1598'de Tara'dan başlayan harekâtla Küçüm, bugünkü Novosibirsk yakınlarında kuşatıldı; 20 Ağustos'taki son savaşta yenildi ve oğlu Gali ile birkaç taraftarı yanında kaçmayı başardı. Ölenler arasında oğlu Kanay ile iki torunu vardı, esirlerin bir kısmı kurşuna dizildi, kalanları asıldı. Hanın ailesi Moskova'ya gönderildi ve Sibir Hanlığı siyasî bir varlık olarak bitti.",
   kaynak:"kucum-han (TDV)", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit (yalnız YIL ve OLAY): TDV + Karakulak 2019 + Forsyth 1992 1598'de Küçüm'ün son yenilgisini ve Voyeykov seferini aynı yıla koyuyor. 20 Ağustos günü okunan akademik kaynaklarda YOK; Rus kaynakları tarihi Jülyen verir (20 Ağustos 1598 Jülyen = 30 Ağustos 1598 Gregoryen), TDV'nin 20 Ağustos'unun hangi takvimde olduğu belirtilmemiş. 'Sibir Hanlığı siyasî varlık olarak bitti' yorumu tartışmalı: Forsyth 'political entity beyond repair' diyor; 1598 sonrası Küçüm torunlarının direnişi 1670'lere uzanır. [k2: Karakulak 2019 s.~291 (1598'de Andrey Voyeykov komutasında Ruslar Küçüm'ü saf dışı bıraktı; oğlu Kanay öldü) https://dergipark.org.tr/tr/download/article-file/891110; Forsyth 1992 s.34 ('final defeat on the ageing Kuchum in the Baraba steppe in 1598'); Dergipark 4415635 (2025) 1582-1598 işgal süreci] ÖNERİ (uygulanmadı, karar KASA/Emre): Gün için Gregoryen karşılığı doğrulanana dek t korunur ama ic_not'a 'gün Jülyen olabilir, +10 gün' uyarısı eklenmeli. 1598-08-20 Jülyen ise 1598-08-30 olmalı (Skrynnikov/Voyeykov raporu okunmadan değiştirme)." },
 
-{ kimlik:"m-011970", t:"1601-01-01", b:"Küçüm Han Nogayların yanında öldürüldü", tur:"olum", onem:3, dunya:1, kapsam:"ic",
+{ taraflar: ["nogay"], kimlik:"m-011970", t:"1601-01-01", b:"Küçüm Han Nogayların yanında öldürüldü", tur:"olum", onem:3, dunya:1, kapsam:"ic",
   etiket:["hanedan","olum","konu-kisiler","konu-hanedan"],
   yer_id:"", odak_kimlik:["nogay"],
   d:"1598 çarpışmasından sonra kaynaklarda Küçüm Han'la ilgili bilgi yer almaz; sınırlı bilgiler onun Nogayların yanına gittiğini ve kısa zaman sonra Nogaylar tarafından öldürüldüğünü söyler. Ebülgazi Bahadır Han, kırk yıl padişahlık yapıp Rus istilâsının ardından Mangıt halkının yanına kaçtığını ve orada öldüğünü yazar. Ölüm tarihi kesin değildir.", ic_not_d:"kaynak yıl vermez",
@@ -587,7 +587,7 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"998 (1590) yılında eserini kaleme alan defterdar Seyfi Çelebi, Küçüm Han'dan bahsederken onun Kazak taifesinden Tura vilâyetinin padişahı olduğunu, Cengiz Han neslinden geldiğini, müslüman olup Hanefî mezhebine mensup bulunduğunu belirtir. Bu kayıt, Sibirya'daki mücadeleden Osmanlı sarayının da haberdar olduğunu gösteren tek çağdaş Osmanlı belgesidir.",
   kaynak:"kucum-han (TDV — Seyfi Çelebi, L'ouvrage de Seyfī Çelebī, s. 89)" },
 
-{ kimlik:"m-012016", t:"1604-01-01", b:"Sibirya'nın zaptı tamamlandı — çarın unvanına yeni bir ibare eklendi", tur:"idari", onem:4, dunya:3, kapsam:"dis",
+{ taraflar: ["rusya"], kimlik:"m-012016", t:"1604-01-01", b:"Sibirya'nın zaptı tamamlandı — çarın unvanına yeni bir ibare eklendi", tur:"idari", onem:4, dunya:3, kapsam:"dis",
   etiket:["idari","siyaset","toprak-kazanc","konu-askeri","konu-siyasi","konu-idari"],
   yer_id:"Mangazeya",
   d:"Sibirya'nın tamamen zaptı 1593-1604 yıllarında tamamlandı; bundan sonra Rus çarının unvanına bütün Sibirya topraklarının hükümdarı ibaresi eklendi. Bir unvan değişikliği, Moskova'nın bir Avrupa knezliğinden bir Asya imparatorluğuna dönüşmesinin resmî kaydıdır.",
@@ -865,73 +865,73 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"Orenburg ve Sibirya'daki ordularıyla iki koldan saldıran Ruslara 1845 sonbaharına kadar dayanamayan Kenasarı kuvvetleri Karatav bölgesini boşaltarak önce Kök-Köl'e, bir yıl sonra Alatav istikametine çekildi. Kenasarı mücadeleyi bütün çabalarına rağmen üç cüze yayamamış, küçük ve büyük cüz gerekli desteği vermemişti.",
   kaynak:"kazakistan (TDV) — gün YAKLAŞIK, kaynak '1845 sonbaharına kadar' diyor" },
 
-{ kimlik:"m-015416", t:"1847-01-01", b:"Kenasarı Kırgızlar tarafından öldürüldü — Kazak Hanlığı bitti", tur:"son", onem:5, dunya:3, kapsam:"dis",
+{ taraflar: ["kazak-hanligi"], kimlik:"m-015416", t:"1847-01-01", b:"Kenasarı Kırgızlar tarafından öldürüldü — Kazak Hanlığı bitti", tur:"son", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","son","siyaset","konu-askeri","konu-siyasi","konu-kisiler"],
   yer_id:"",
   d:"Alatav'a çekilen Kenasarı'nın birliklerine, Rusların kışkırtmasıyla Kırgızlar saldırdı. Böyle bir baskını beklemeyen Kenasarı, Kırgız topraklarını terkedip Çu ırmağının yukarı mecrasındaki Mey-Tuble vahasına çekildi; ikinci bir baskın sonucu adamlarıyla birlikte esir alındı ve öldürüldü. Kazak Hanlığı'nın siyasî varlığı bu tarihte sona erer.", ic_not_d:"⚠️ Mey-Tuble ve Alatav için yerleşim kaydı yok.",
   kaynak:"kazakistan (TDV) — gün YAKLAŞIK, kaynak yılı 1847 olarak veriyor (bibliyografyada 1843-1847)", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Çift teyit (yıl): UNESCO V 'the uprising of Khan Kenesari Kasymov and his intrepid lieutenant Naurazbey began in 1824 and lasted until 1847, when both ... were captured and tortured to death by Kyrgyz chiefs'. Ölüm yılı 1847 TDV ile aynı. Not: bibliyografik 1843-1847 aralığı UNESCO'da yok. [k2: Adle, C.; Habib, I. (ed.), History of Civilizations of Central Asia, cilt V: Development in contrast: from the sixteenth to the mid-nineteenth century, UNESCO, Paris 2003 (ISBN 978-92-3-103876-1); tam metin okundu: https://archive.org/details/history-of-civilizations-of-central-asia-v.-5-kashmir-treasure]" },
 
-{ kimlik:"m-015431", t:"1848-01-01", b:"Sultan Sâdık 20.000 aile ile Hokand Hanlığı'na katıldı", tur:"siyaset", onem:3, dunya:1, kapsam:"dis",
+{ taraflar: ["hokand"], kimlik:"m-015431", t:"1848-01-01", b:"Sultan Sâdık 20.000 aile ile Hokand Hanlığı'na katıldı", tur:"siyaset", onem:3, dunya:1, kapsam:"dis",
   etiket:["siyaset","goc","askeri","konu-askeri","konu-siyasi","konu-demografi"],
   yer_id:"Türkistan (Yesi)",
   d:"Kenasarı'nın ölümüyle millî mücadele ruhu zayıfladı. Kardeşi Sultan Sâdık, kendisine bağlı 20.000 aile ile Türkistan ve Karatav bölgelerine yerleşip Hokand Hanlığı'nın hâkimiyetine girdi ve Hokand ordusunda pansad unvanıyla hanlığın kuzey sınırını Ruslara karşı savundu. Kazak direnişi böylece başka bir devletin ordusuna taşındı.",
   kaynak:"kazakistan (TDV) — yıl YAKLAŞIK" },
 
-{ kimlik:"m-015571", t:"1854-06-22", b:"I. Nikola fermanı — bütün Kazak toprakları Rusya'ya bağlandı", tur:"son", onem:5, dunya:3, kapsam:"dis",
+{ taraflar: ["rusya"], kimlik:"m-015571", t:"1854-06-22", b:"I. Nikola fermanı — bütün Kazak toprakları Rusya'ya bağlandı", tur:"son", onem:5, dunya:3, kapsam:"dis",
   etiket:["idari","kanun","toprak-kayip","konu-askeri","konu-siyasi","konu-idari","konu-hukuk"],
   yer_id:"Orenburg",
   d:"Rus Çarı I. Nikola, 22 Haziran 1854'te bir ferman çıkararak bütün Kazak topraklarının Rusya hâkimiyeti altına geçtiğini ve Kazakların Rus kanunlarına tâbi olduğunu ilân etti. Buna karşılık bazı boy beyleri Rus hâkimiyetini reddederek mücadeleyi sürdürdü; bozkırın hukukî ilhakı ile fiilî teslimi arasındaki fark yıllarca sürdü.",
   kaynak:"kazakistan (TDV)" },
 
-{ kimlik:"m-016034", t:"1873-06-01", b:"Sultan Sâdık Kâşgar'dan Hîve'ye geçip Ruslara karşı savundu", tur:"savas", onem:2, dunya:1, kapsam:"dis",
+{ taraflar: ["hive", "rusya"], kimlik:"m-016034", t:"1873-06-01", b:"Sultan Sâdık Kâşgar'dan Hîve'ye geçip Ruslara karşı savundu", tur:"savas", onem:2, dunya:1, kapsam:"dis",
   etiket:["askeri","siyaset","konu-askeri","konu-siyasi"],
   yer_id:"Hîve",
   d:"1860'tan sonra Rusların Hokand Hanlığı'na saldırıp Hokand kuvvetlerini yenmesi üzerine Sultan Sâdık Kâşgar'a gidip Yâkub Bey'in yardımcısı oldu; 1873'te Hîve'ye geçerek Ruslara karşı bu hanlığın müdafaasında bulundu. Tek bir Kazak sultanının izlediği yol, Rus ilerleyişine karşı Türkistan'ın üç ayrı cephesinin nasıl birbirine bağlandığını gösterir.",
   kaynak:"kazakistan (TDV) — ay YAKLAŞIK" },
 
-{ kimlik:"m-015900", t:"1868-01-01", b:"1867-1868 nizamnameleri — toprak devlet malı ilân edildi", tur:"reform", onem:4, dunya:2, kapsam:"dis",
+{ taraflar: ["rusya"], kimlik:"m-015900", t:"1868-01-01", b:"1867-1868 nizamnameleri — toprak devlet malı ilân edildi", tur:"reform", onem:4, dunya:2, kapsam:"dis",
   etiket:["reform","kanun","ekonomi","sosyal","konu-ekonomi","konu-islahat","konu-sosyal","konu-hukuk"],
   yer_id:"Türkistan (Yesi)",
   d:"Rus idaresinin en radikal değişim alanı toprak ve mülkiyet oldu: bütün topraklar devlet malı ilân edilerek otlakların kullanım ve paylaşımı hükümet yöneticilerinin eline bırakıldı, Kazaklar göçebeliği ve hayvancılığı bırakıp yerleşik hayata ve ziraata zorlandı. Bu, geleneksel Kazak toplumunun ekonomik ve sosyal yapısını bozdu; alınan toprakların bir kısmına Rus göçmenler iskân edildi.",
   kaynak:"kazaklar (TDV)" },
 
-{ kimlik:"m-015944", t:"1870-01-01", b:"Orenburg'da dinî okullar açıldı — İslâm Kazaklar arasında yaygınlaştı", tur:"din", onem:3, dunya:1, kapsam:"ic",
+{ taraflar: ["rusya"], kimlik:"m-015944", t:"1870-01-01", b:"Orenburg'da dinî okullar açıldı — İslâm Kazaklar arasında yaygınlaştı", tur:"din", onem:3, dunya:1, kapsam:"ic",
   etiket:["din","kultur","sosyal","konu-din","konu-kultur","konu-egitim","konu-sosyal"],
   yer_id:"Orenburg",
   d:"XIX. yüzyılın ikinci yarısından itibaren İslâm, Kazaklar arasında önemli bir sosyal ve moral dinamik hâline geldi; Orenburg gibi merkezlerde dinî okullar açıldı ve dinî eğitim yaygınlaştı. Rusların İslâmiyet'i hâkimiyetlerine engel sayıp karşı koymalarına rağmen pek çok Kazak topluluğu sosyal ve hukukî düzenlemelerini İslâmî esaslara dayandırmaya başladı.",
   kaynak:"kazaklar (TDV) — yıl YAKLAŞIK, kaynak 'XIX. yüzyılın ikinci yarısından itibaren' diyor" },
 
-{ kimlik:"m-016430", t:"1891-01-01", b:"1891 nizamnamesi — Rus idaresinin son çerçevesi", tur:"reform", onem:3, dunya:1, kapsam:"dis",
+{ taraflar: ["rusya"], kimlik:"m-016430", t:"1891-01-01", b:"1891 nizamnamesi — Rus idaresinin son çerçevesi", tur:"reform", onem:3, dunya:1, kapsam:"dis",
   etiket:["reform","kanun","idari","konu-idari","konu-islahat","konu-hukuk"],
   yer_id:"Orenburg",
   d:"1891 düzenlemesi, 1917'ye kadar sürecek Rus yönetiminin son hukukî çerçevesini kurdu. Aynı dönemde geleneksel Kazak aristokrasisinin yerini iki kollu yeni bir aydın grubu aldı: Orenburg, Omsk ve Semipalatinsk'teki devlet okullarından yetişen seküler kadrolar ve Cedîdciliği benimseyen muhafazakârlar. Her ikisinin ortak noktası Rus politikalarına karşı olmaktı.",
   kaynak:"kazaklar (TDV)" },
 
-{ kimlik:"m-016694", t:"1905-11-01", b:"1905 Rus devrimi Kazak siyasî hayatını açtı", tur:"siyaset", onem:3, dunya:2, kapsam:"dis",
+{ taraflar: ["rusya"], kimlik:"m-016694", t:"1905-11-01", b:"1905 Rus devrimi Kazak siyasî hayatını açtı", tur:"siyaset", onem:3, dunya:2, kapsam:"dis",
   etiket:["siyaset","sosyal","kultur","konu-siyasi","konu-kisiler","konu-kultur","konu-sosyal"],
   yer_id:"Orenburg",
   d:"1905 Rus devrimi Kazak siyasî hayatına yeni açılımlar getirdi: din adamlarının desteğini alan aydınlar siyasî ve kültürel alanda daha hür hareket etme imtiyazı aldı, siyasî partiler kuruldu, gazete ve dergi neşriyatındaki bazı kısıtlamalar kaldırıldı. Kazaklar İslâm'ın Ortodoksluk ile aynı hukukî çerçevede tanınmasını, topraklarının iadesini ve Kazak topraklarında yalnız Kazakların tam vatandaşlık hakkına sahip olmasını talep etmeye başladı.",
   kaynak:"kazaklar (TDV) — ay YAKLAŞIK" },
 
-{ kimlik:"m-017142", t:"1916-07-01", b:"1916 ayaklanması — seferberlik fermanı bozkırı ateşe verdi", tur:"isyan", onem:4, dunya:3, kapsam:"dis",
+{ taraflar: ["rusya"], kimlik:"m-017142", t:"1916-07-01", b:"1916 ayaklanması — seferberlik fermanı bozkırı ateşe verdi", tur:"isyan", onem:4, dunya:3, kapsam:"dis",
   etiket:["isyan","askeri","sosyal","konu-askeri","konu-isyan","konu-sosyal"],
   yer_id:"Kazak bozkırı (Turgay)",
   d:"I. Dünya Savaşı sırasında Rusların on sekiz-kırk üç yaş arası erkekleri askere almak istemesi üzerine 1916'da büyük bir ayaklanma çıktı; arka planda uzun süreli toprak politikası rahatsızlığı, ağır vergiler ve savaş döneminde el konulan Kazak kaynakları vardı. Rus ordusu otoritesini büyük kayıplarla yeniden sağladı, fakat Kazak-Rus ilişkileri bir daha bu gerginlikten kurtulamadı.",
   kaynak:"kazaklar + kazakistan (TDV) — ay YAKLAŞIK" },
 
-{ kimlik:"m-017202", t:"1917-04-01", b:"Orenburg'da ilk Umumi Kazak Kurultayı toplandı", tur:"siyaset", onem:4, dunya:2, kapsam:"ic",
+{ taraflar: ["rusya-gecici-hukumet"], kimlik:"m-017202", t:"1917-04-01", b:"Orenburg'da ilk Umumi Kazak Kurultayı toplandı", tur:"siyaset", onem:4, dunya:2, kapsam:"ic",
   etiket:["siyaset","idari","kultur","konu-siyasi","konu-idari","konu-kultur"],
   yer_id:"Orenburg",
   d:"Nisan 1917'de Orenburg'da toplanan ilk umumi Kazak kurultayı resmen siyasî otonomi, idarede ve okullarda Kazak Türkçesinin resmî dil olması taleplerini gündeme getirdi. Birkaç ay sonraki ikinci ve üçüncü kurultaylarda ordu kurma, anayasa hazırlama ve seçim yapma kararı alındı; Alaş Partisi ve ardından Alaş Orda hükümeti bu kararlardan doğdu.",
   kaynak:"kazaklar + kazakistan (TDV)" },
 
-{ kimlik:"m-017256", t:"1917-12-13", b:"Alaş Orda — Kazakistan muhtariyetini ilân etti", tur:"kurulus", onem:5, dunya:3, kapsam:"ic",
+{ taraflar: ["alas-ozerkligi"], kimlik:"m-017256", t:"1917-12-13", b:"Alaş Orda — Kazakistan muhtariyetini ilân etti", tur:"kurulus", onem:5, dunya:3, kapsam:"ic",
   etiket:["siyaset","kurulus","idari","konu-siyasi","konu-idari"],
   yer_id:"Orenburg",
   d:"Rusya'da iç savaş sürerken Aralık 1917'de Kazakistan muhtariyetini ilân etti; kurulan hükümetin adı Alaş Orda oldu. Bu, Kenasarı'nın 1847'deki ölümünden bu yana Kazakların kendi adına kurduğu ilk siyasî otoritedir ve iki yıl yaşayacaktır.",
   kaynak:"kazakistan (TDV) — gün YAKLAŞIK, kaynak 'Aralık 1917' diyor" },
 
-{ kimlik:"m-017431", t:"1919-01-01", b:"Kızılordu Kazakistan'ı işgal etti — Alaş Orda dağıtıldı", tur:"son", onem:4, dunya:2, kapsam:"dis",
+{ taraflar: ["sovyet-rusya", "alas-ozerkligi"], kimlik:"m-017431", t:"1919-01-01", b:"Kızılordu Kazakistan'ı işgal etti — Alaş Orda dağıtıldı", tur:"son", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","isgal","siyaset","konu-askeri","konu-siyasi"],
   yer_id:"Orenburg",
   d:"İç savaşın sona ermesinden sonra 1919'da Kızılordu birlikleri Kazakistan'ı işgal ederek özerk Kazakistan'ın yerine 20 Ağustos 1920'de Kazak Özerk Sovyet Sosyalist Cumhuriyeti'ni kurdu. 1924'te yeni Sovyet cumhuriyetlerinin teşkili sırasında ilâve edilen topraklarla Kazakistan'ın bugünkü sınırları belirlendi.",
@@ -942,19 +942,19 @@ window.KRONOLOJI_ORTA_ASYA = [
 // Bu maddeler ayrı bir kimliğe bağlanmadan, geçtikleri coğrafyanın olayı
 // olarak yazıldı. Ayrı künye açılması koordinatörün kararıdır.
 
-{ kimlik:"m-006480", t:"1207-01-01", b:"Kırgızlar Cengiz Han'a itaat eden ilk Türk kavmi oldu", tur:"siyaset", onem:4, dunya:2, kapsam:"dis",
+{ taraflar: ["mogol-imparatorlugu", "yenisey-kirgiz"], kimlik:"m-006480", t:"1207-01-01", b:"Kırgızlar Cengiz Han'a itaat eden ilk Türk kavmi oldu", tur:"siyaset", onem:4, dunya:2, kapsam:"dis",
   etiket:["siyaset","askeri","konu-askeri","konu-siyasi"],
   yer_id:"",
   d:"Cengiz Han, Merkit ve Naymanlarla olan savaşları sırasında Kırgızları da itaat altına aldı (1207). Kaynak, Kırgızların Cengiz Han'a itaat eden ilk Türk kavmi olduğunu kaydeder. 1217'de direnmeye kalkıştılarsa da ertesi yıl Cengiz'in oğlu Cuci tarafından yenilgiye uğratılıp tekrar imparatorluğa bağlandılar.",
   kaynak:"kirgizlar (TDV, madde: kirgizlar — içerik okundu, 2026-08-22)", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Çift teyit (yıl): UNESCO V (Kırgızlar bölümü) 'In 1207 the Kyrgyz beks ... in southern Siberia were obliged to submit to Chinggis Khan'. 'Cengiz Han'a itaat eden ilk Türk kavmi olması' iddiası kaynakta yok: 'okunmadı' (sıralama çıkarım). Konvansiyon: Gizli Tarih/Cuveynî kaynaklı 1207 (alternatif 1208 tartışması beyan edilmeli; okunmadı). [k2: Adle, C.; Habib, I. (ed.), History of Civilizations of Central Asia, cilt V: Development in contrast: from the sixteenth to the mid-nineteenth century, UNESCO, Paris 2003 (ISBN 978-92-3-103876-1); tam metin okundu: https://archive.org/details/history-of-civilizations-of-central-asia-v.-5-kashmir-treasure] ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi «Kırgızlar» md. + Isakov, Yenisey Kırgızları ile Cengiz Oğullarının Siyasi Münasebetleri (XIII. Yüzyıl), DOI 10.7816/sad-01-03-03, s.3-4 (Barthold'dan: 1207'de Cengiz'e bağlanan ilk Türk kavmi; Cuci'nin 1207 Yenisey seferi)." },
 
-{ kimlik:"m-006633", t:"1218-01-01", b:"Cuci Kırgız direnişini bastırdı", tur:"savas", onem:2, dunya:1, kapsam:"dis",
+{ taraflar: ["mogol-imparatorlugu"], kimlik:"m-006633", t:"1218-01-01", b:"Cuci Kırgız direnişini bastırdı", tur:"savas", onem:2, dunya:1, kapsam:"dis",
   etiket:["askeri","savas","konu-askeri"],
   yer_id:"",
   d:"1217'de Moğollara karşı direnmeye kalkışan Kırgızlar, ertesi yıl Cengiz Han'ın oğlu Cuci tarafından yenilgiye uğratılıp tekrar imparatorluğa bağlandılar. Bu tarihten sonra Kırgızlar uzun süre Kalmuk ve Kazak hâkimiyeti altında, göçebe hayat tarzı içinde tecrit edilmiş biçimde yaşadı.",
   kaynak:"kirgizlar (TDV)", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Çift teyit (yıl): UNESCO V 'When they rose against him in 1218 their rebellion was put down by troops headed by Jöchi, the eldest son of Chinggis Khan'. Gün yok, 1218-01-01 yıl-hassasiyeti. [k2: Adle, C.; Habib, I. (ed.), History of Civilizations of Central Asia, cilt V: Development in contrast: from the sixteenth to the mid-nineteenth century, UNESCO, Paris 2003 (ISBN 978-92-3-103876-1); tam metin okundu: https://archive.org/details/history-of-civilizations-of-central-asia-v.-5-kashmir-treasure]" },
 
-{ kimlik:"m-011683", t:"1580-01-01", b:"Seyfi Çelebi Kırgızları Osmanlı okuruna tanıttı", tur:"kultur", onem:2, dunya:1, kapsam:"dis",
+{ taraflar: ["osmanli"], kimlik:"m-011683", t:"1580-01-01", b:"Seyfi Çelebi Kırgızları Osmanlı okuruna tanıttı", tur:"kultur", onem:2, dunya:1, kapsam:"dis",
   etiket:["kultur","edebiyat","sosyal","konu-kultur","konu-sosyal"],
   yer_id:"Kaşgar",
   d:"XVI. yüzyılın ikinci yarısına ait bir Osmanlı eserinde Kırgızların Kâşgar yakınında bulundukları, bağımsız olmadıkları, beylerine Kaşka dedikleri, sarp dağlarda yaşadıkları ve düşmanlarını asla kendi topraklarına sokmadıkları belirtilir. Bu kayıt, Kırgızlar hakkında Osmanlı dünyasına ulaşmış en erken doğrudan bilgidir.",
@@ -966,25 +966,25 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"Kırgızlar, müslüman Türk toplulukları arasında İslâmiyet'i en geç kabul edenlerdendir; İslâm'a geçişleri XVI-XVII. yüzyıllarda tamamlanmıştır. Bu geç kabul, bölgedeki öteki Türk hanlıklarıyla siyasî ilişkilerinin de geç kurulmasının sebeplerinden biridir.",
   kaynak:"kirgizlar (TDV) — tarih TEMSİLÎ, kaynak yüzyıl aralığı veriyor" },
 
-{ kimlik:"m-015755", t:"1862-01-01", b:"Kırgız kumandanı Sâdık Bey Kâşgar'a girdi", tur:"savas", onem:3, dunya:1, kapsam:"dis",
+{ taraflar: ["qing-hanedani", "hokand"], kimlik:"m-015755", t:"1862-01-01", b:"Kırgız kumandanı Sâdık Bey Kâşgar'a girdi", tur:"savas", onem:3, dunya:1, kapsam:"dis",
   etiket:["askeri","siyaset","konu-askeri","konu-siyasi"],
   yer_id:"Kaşgar",
   d:"1862'de Kırgız kumandanı Sâdık Bey Kâşgar'a girdi; iki yıl sonra 1864'te Ruslara tâbi oldu. Bu iki tarih, Kırgızların Tarım havzasındaki hanlık mücadelesine karıştığı ve ardından Rus idaresine geçtiği kısa pencereyi işaretler.",
   kaynak:"kirgizlar (TDV)" },
 
-{ kimlik:"m-015801", t:"1864-01-01", b:"Kırgızlar Rus hâkimiyetine girdi", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis",
+{ taraflar: ["rusya"], kimlik:"m-015801", t:"1864-01-01", b:"Kırgızlar Rus hâkimiyetine girdi", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis",
   etiket:["siyaset","toprak-kayip","konu-askeri","konu-siyasi"],
   yer_id:"", odak_yer:["Narın (Naryn)", "Issık Göl havzası", "Oş"],
   d:"Kâşgar'a giren Sâdık Bey 1864'te Ruslara tâbi oldu ve Kırgızların yaşadığı topraklar Rus idaresine geçti. Bu topraklar 1917'ye kadar Türkistan Genel Valiliği'nin Semireçen, Siriderya, Fergana ve Semerkant bölgelerine dahil edildi.",
   kaynak:"kirgizlar (TDV)" },
 
-{ kimlik:"m-016790", t:"1911-01-01", b:"İlk Kırgızca kitaplar basıldı", tur:"kultur", onem:3, dunya:1, kapsam:"ic",
+{ taraflar: ["rusya"], kimlik:"m-016790", t:"1911-01-01", b:"İlk Kırgızca kitaplar basıldı", tur:"kultur", onem:3, dunya:1, kapsam:"ic",
   etiket:["kultur","edebiyat","bilim","konu-bilim","konu-kultur"],
   yer_id:"Kazan",
   d:"Göçebe hayat süren Kırgızlar arasında maarif geç yayıldı. Kırgızca ilk kitaplar 1911'de basıldı: M. Şamırkanov'un Kazan'da çıkan Kıssa Zilzalisı (Zelzele hikâyesi) ve K. Sarsekeev'in Ufa'da çıkan Alippe (Elifbâ). Bir yıl sonra I. Arabaev'in Orenburg'da basılan Cazuu Örnöktörü'nden başka eser yok gibidir.",
   kaynak:"kirgizlar (TDV)" },
 
-{ kimlik:"m-017138", t:"1916-06-25", b:"II. Nikola'nın fermanı Kırgız ayaklanmasını başlattı", tur:"isyan", onem:4, dunya:2, kapsam:"dis",
+{ taraflar: ["rusya"], kimlik:"m-017138", t:"1916-06-25", b:"II. Nikola'nın fermanı Kırgız ayaklanmasını başlattı", tur:"isyan", onem:4, dunya:2, kapsam:"dis",
   etiket:["isyan","askeri","sosyal","konu-askeri","konu-isyan","konu-sosyal"],
   yer_id:"", odak_yer:["Issık Göl havzası", "Balasagun (Ak-Beşim)"],
   d:"25 Haziran 1916'da Çar II. Nikola'nın fermanıyla on dokuz-kırk üç yaş arası bütün Kırgız erkekleri cephe gerisinde çalıştırılmak üzere göreve çağrıldı; Kırgızlar ayaklandı ve isyan kısa sürede bütün Türkistan'a yayıldı. Çarlık idaresi olağan üstü hâl ilân edip yüzlerce kişiyi katletti, Kırgızları Çu ve Isık Göl vadilerinden dağlara sürüp 4 milyon hektar toprağa el koydu; halk açlığa mahkûm edildi ve binlerce insan öldü.",
@@ -1032,7 +1032,7 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"1606'da Çağatay hânedanına mensup Emîr İsmâil Kâşgar'a hâkim oldu. Onun zamanında halk üzerinde büyük nüfuzu bulunan Âfâk Hoca yükselecek ve hanlığın siyasî iradesi hânedandan tarikat şeyhlerine geçecekti.",
   kaynak:"kasgar (TDV)" },
 
-{ kimlik:"m-012779", t:"1678-01-01", b:"Âfâk Hoca Kalmuk desteğiyle emîr oldu — hocalar dönemi başladı", tur:"din", onem:5, dunya:3, kapsam:"dis",
+{ taraflar: ["yarkent-hanligi", "cungar"], kimlik:"m-012779", t:"1678-01-01", b:"Âfâk Hoca Kalmuk desteğiyle emîr oldu — hocalar dönemi başladı", tur:"din", onem:5, dunya:3, kapsam:"dis",
   etiket:["din","siyaset","isgal","konu-askeri","konu-siyasi","konu-din"],
   yer_id:"Kaşgar",
   d:"Halk üzerinde büyük nüfuzu bulunan Âfâk (Appak, Abak) Hoca, Kalmukların yardımıyla 1678'de Kâşgar'ın emîri oldu. Böylece başlayan Hocalar dönemi XIX. yüzyıla kadar devam etti. Dinî bir liderliğin yabancı bir göçebe gücün süngüsüyle siyasî iktidara dönüşmesi, Tarım havzasının iki yüz yıllık kaderini belirledi.",
@@ -1044,13 +1044,13 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"Cungar Hanlığı adıyla tanınan Doğu Kalmuklarının önemli hükümdarlarından Galdan Han, Halhaları da egemenliği altına alarak 1682'de Kâşgar'ı ve arkasından bütün Moğolistan'ı fethetti. Tarım havzasının hanlıkları böylece Cungar tâbiiyetine girdi.",
   kaynak:"kalmuklar (TDV, madde: kalmuklar — içerik okundu, 2026-08-22)", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: ÇELİŞKİ: UNESCO V (Tarım havzası bölümü) 'Galdan invaded the Chaghatayid khanate and took Ismā'īl Khan prisoner in 1680'; dipnot 39: 'The date for Galdan's expedition is variously given, ranging from 1678 to 1683. The year 1680 seems to have been accepted by most authorities, though Zlatkin suggests 1679.' 1682 yalnız Yarkent'te isyan ve Abdurreşid'in İli'ye kaçışı için verilmiş. Atlas 1682-01-01 'Kaşgar'ı ve bütün Moğolistan'ı fethetti'. Yıl çelişkili, kaynak aralığı beyan ediyor. [k2: Adle, C.; Habib, I. (ed.), History of Civilizations of Central Asia, cilt V: Development in contrast: from the sixteenth to the mid-nineteenth century, UNESCO, Paris 2003 (ISBN 978-92-3-103876-1); tam metin okundu: https://archive.org/details/history-of-civilizations-of-central-asia-v.-5-kashmir-treasure] ÖNERİ (uygulanmadı, karar KASA/Emre): t: 1682 -> 1680 (UNESCO V; çoğunluk görüşü) — uygulamadan önce Zlatkin 1964 / Barthold ile hakem; ic_not'ta 1678-1683 aralığı beyan edilmeli." },
 
-{ kimlik:"m-013120", t:"1705-01-01", b:"Yarkent Hanlığı fiilen sona erdi", tur:"son", onem:5, dunya:2, kapsam:"dis",
+{ taraflar: ["yarkent-hanligi", "cungar"], kimlik:"m-013120", t:"1705-01-01", b:"Yarkent Hanlığı fiilen sona erdi", tur:"son", onem:5, dunya:2, kapsam:"dis",
   etiket:["siyaset","son","toprak-kayip","konu-askeri","konu-siyasi"],
   yer_id:"Yarkent (Şaçe)",
   d:"Cungar hâkimiyetinin pekişmesiyle Yarkent (Sa'îdiyye) Hanlığı fiilen sona erdi. Tarım havzasında Çağatay soyundan gelen hânedanın 191 yıllık idaresi böylece bitti; bölgeyi bundan sonra Hocalar Cungar denetiminde yönetecekti.",
   kaynak:"devletler.js yarkent-hanligi künyesi — TDV müstakil madde vermiyor, dayanak standart akademik kaynak", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: ÇELİŞKİ: UNESCO V 'the dynasty, with its 14 successive khans, continued to rule until its extinction in 1696'; 'The khanate lingered on ... until 1696'; 1696'da Muhammed Mü'min han atandı ve Yarkent beyleri Kırgızlarla birlikte onu esir aldı, Cungar birlikleri güneye yürüdü. Atlas 1705 'fiilen sona erdi'. Kaynak tutarlı olarak 1696 veriyor; 1705 teyit bulmadı. Künye atlas kaydıdır, dayanak sayılmaz (CLAUDE.md 'Atlas referans değildir'). [k2: Adle, C.; Habib, I. (ed.), History of Civilizations of Central Asia, cilt V: Development in contrast: from the sixteenth to the mid-nineteenth century, UNESCO, Paris 2003 (ISBN 978-92-3-103876-1); tam metin okundu: https://archive.org/details/history-of-civilizations-of-central-asia-v.-5-kashmir-treasure] ÖNERİ (uygulanmadı, karar KASA/Emre): t: 1705 -> 1696 (UNESCO V); künye yarkent-hanligi uç yılı ayrıca (devlet öldüyse dönemi KISALT sınıfı) gözden geçirilmeli; Değişmez 2 bağı olabilir." },
 
-{ kimlik:"m-013709", t:"1759-06-01", b:"Çin Tarım havzasını işgal etti, merkezi Yârkend olan yönetim kuruldu", tur:"isgal", onem:4, dunya:3, kapsam:"dis",
+{ taraflar: ["qing-hanedani"], kimlik:"m-013709", t:"1759-06-01", b:"Çin Tarım havzasını işgal etti, merkezi Yârkend olan yönetim kuruldu", tur:"isgal", onem:4, dunya:3, kapsam:"dis",
   etiket:["isgal","idari","toprak-kayip","konu-askeri","konu-idari","konu-sanayi"],
   yer_id:"Yarkent (Şaçe)",
   d:"1759'da Çin Tarım havzasının tamamını işgal etti ve merkezi Yârkend olan mahallî bir yönetim kurdu; aynı yıl sürgüne gönderilen Hocalar, bir asır sürecek direnişin liderleri olacaklardı.", ic_not_d:"⚠️ Fethin Çin tarafı kronoloji_cin.js'te 1759-01-01 tarihiyle ZATEN var; bu madde kurulan İDARÎ YAPIdır.",
@@ -1068,7 +1068,7 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"Çarpışmalarda öldürülen Gasıp Sıddık Beg'in yerine han ilân edilen Hoca Büzürg Han Töre, Yâkub Beg'i kumandanlığa getirip geniş yetkiler verdi. Büzürg Han'ın yetersizliğinden faydalanıp askerî ve mülkî kadrolara hâkim olan Yâkub Beg, 1866'da Yenihisar'ı, Kâşgar Yenişehiri'ni, Yârkend ve Hoten'i ele geçirdi.",
   kaynak:"yakub-beg (TDV)" },
 
-{ kimlik:"m-015866", t:"1867-01-01", b:"Yâkub Beg kendini atalık Gazi ba-devlet ilân etti", tur:"kurulus", onem:5, dunya:3, kapsam:"ic",
+{ taraflar: ["yakub-beg"], kimlik:"m-015866", t:"1867-01-01", b:"Yâkub Beg kendini atalık Gazi ba-devlet ilân etti", tur:"kurulus", onem:5, dunya:3, kapsam:"ic",
   etiket:["siyaset","kurulus","hukumdar","konu-siyasi","konu-hanedan"],
   yer_id:"Kaşgar",
   d:"Aksu, Kuça ve Karaşehir'i de alarak hâkimiyet alanını genişleten Yâkub Beg, Büzürg Han Töre'nin iktidarına son verip kendisini Atalık Gazi Ba-Devlet (mesut hükümdar) unvanıyla Kâşgar Hanlığı'nın yeni hâkimi ilân etti. Çağdaşlarına göre Orta Asya'da ilk defa yarı modern bir devlet kurulmuştu.",
@@ -1086,7 +1086,7 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"1871'de Ruslar Kulca'yı (İli) işgal etti; Yâkub Beg bu bölge dışında bütün Doğu Türkistan'ı egemenliği altına aldı. Kulca meselesi bundan sonra on yıl boyunca Rusya ile Çin arasında bir sınır anlaşmazlığı olarak sürecektir.",
   kaynak:"yakub-beg (TDV) — ay YAKLAŞIK" },
 
-{ kimlik:"m-016006", t:"1872-01-01", b:"Kâşgar elçilik heyeti İstanbul'a geldi — Abdülaziz'e biat", tur:"diplomasi", onem:4, dunya:3, kapsam:"dis",
+{ taraflar: ["yakub-beg", "osmanli"], kimlik:"m-016006", t:"1872-01-01", b:"Kâşgar elçilik heyeti İstanbul'a geldi — Abdülaziz'e biat", tur:"diplomasi", onem:4, dunya:3, kapsam:"dis",
   etiket:["diplomasi","din","siyaset","konu-siyasi","konu-diplomasi","konu-din"],
   yer_id:"Kaşgar",
   d:"Yâkub Beg, 1872'de Sultan Abdülaziz'e yeğeni Seyyid Yâkub Han Kâşgarî başkanlığında bir elçilik heyeti göndererek yardım ve himaye istedi; kendisine biat ettiğini bildirip Kâşgar Hanlığı'nın Osmanlı toprağı gibi kabul edilmesini, askerî malzeme ve uzman subay talep etti. Padişahın emriyle bir askerî heyet ve malzeme Hindistan üzerinden Doğu Türkistan'a gönderildi; yapılan törenle Yâkub Beg'e Emîr unvanı verildi.",
@@ -1122,7 +1122,7 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"Çin'in Mançu hükümetinin 1877 baharında General Zuo Zongtang ve General Liu Cintang kumandasında yolladığı ordu Kumul ve Urumçi'yi işgal edip Kâşgar'a doğru ilerledi; Aksu etrafındaki Davançıng Geçidi civarında şiddetli çarpışmalar oldu. Sayıca üstün düşman karşısında geri çekilmek zorunda kalan Yâkub Beg antlaşma teklifi gönderdi. Çinliler 16 Mayıs 1877'de Turfan'ı da ele geçirdiler.",
   kaynak:"yakub-beg (TDV)" },
 
-{ kimlik:"m-016124", t:"1877-05-29", b:"Yâkub Beg vefat etti — cevabı öğrenemeden", tur:"olum", onem:5, dunya:3, kapsam:"ic",
+{ taraflar: ["yakub-beg"], kimlik:"m-016124", t:"1877-05-29", b:"Yâkub Beg vefat etti — cevabı öğrenemeden", tur:"olum", onem:5, dunya:3, kapsam:"ic",
   etiket:["olum","siyaset","hanedan","konu-siyasi","konu-kisiler","konu-hanedan"],
   yer_id:"Kaşgar",
   d:"Yâkub Beg, antlaşma teklifinin kabul edilip edilmediğini öğrenemeden 29 Mayıs 1877'de vefat etti; bazı kaynaklarda bir suikasta kurban gittiği, Hoten Valisi Niyaz Beg ile yardımcısı Aşur Beg'in yaverine para vererek zehirlettiği kaydedilir. Ölümü üzerine oğulları arasında taht kavgaları ve beylerin kendilerini hükümdar ilân etmeleriyle başlayan iç savaş, Kâşgar Hanlığı'nın çöküşüne zemin hazırladı.",
@@ -1134,7 +1134,7 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"Kısa süren iç çatışmanın ardından duruma hâkim olan oğlu Beg Kulı Beg ertesi yıl Hokand'a kaçtı; Çin orduları 16 Aralık 1877'de Kâşgar'ı işgal etti. Esir alınan Türk subayları İngilizlere teslim edildi ve Yâkub Beg'in Kâşgar merkezli devleti sona erdi.", ic_not_d:"⚠️ Doğu Türkistan'ın tamamının fethi (16 Mart 1878) kronoloji_cin.js'te ZATEN var.",
   kaynak:"yakub-beg (TDV)" },
 
-{ kimlik:"m-016314", t:"1884-11-18", b:"Çin Doğu Türkistan (Sinkiang) vilâyetini kurdu", tur:"idari", onem:5, dunya:2, kapsam:"dis",
+{ taraflar: ["qing-hanedani"], kimlik:"m-016314", t:"1884-11-18", b:"Çin Doğu Türkistan (Sinkiang) vilâyetini kurdu", tur:"idari", onem:5, dunya:2, kapsam:"dis",
   etiket:["idari","siyaset","konu-siyasi","konu-idari"],
   yer_id:"Ürümçi (Dihua)",
   d:"1884'te Çin yönetimi bölgede Doğu Türkistan (Sinkiang) vilâyetini kurdu; ancak vilâyet üzerindeki kontrolü tam değildi. Tarım havzası böylece hanlık statüsünden bir Çin eyaletine dönüştürüldü ve bu idarî çerçeve bugüne kadar sürdü.",
@@ -1150,37 +1150,37 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"Yuan hânedanının 1368'de yıkılıp Moğolların Çin'den çıkarılmasından sonra Moğolistan'a dönenler Oyratlar (Batı Moğolları) ve Halhalar (Doğu Moğolları) olmak üzere ikiye ayrılmıştı. Oyrat Hanlığı'nın kurucusu Togan (Togon) Han 1416'da bütün Oyratları bir devlet otoritesi altında topladı. Cengiz Han döneminde ordunun sol kanadını teşkil ettikleri için Moğolca sol el anlamındaki cengi gar denilen bu topluluğun adı sonradan Cungar'a dönüşmüştür.",
   kaynak:"kalmuklar (TDV)" },
 
-{ kimlik:"m-009327", t:"1418-01-01", b:"Togan Han Çağatay Hanı Muhammed Veys'i üç defa yendi", tur:"savas", onem:3, dunya:2, kapsam:"dis",
+{ taraflar: ["mogulistan"], kimlik:"m-009327", t:"1418-01-01", b:"Togan Han Çağatay Hanı Muhammed Veys'i üç defa yendi", tur:"savas", onem:3, dunya:2, kapsam:"dis",
   etiket:["askeri","savas","toprak-kazanc","konu-askeri"],
   yer_id:"Gulca (Yining)",
   d:"Oyratları birleştiren Togan Han önce müslüman Çağatay Hanlığı'na saldırdı ve Muhammed Veys Han'ı üç defa üst üste mağlûp ederek topraklarının büyük bir kısmını ele geçirdi. Oyrat-müslüman mücadelesi bu seferlerle başlar ve üç yüz kırk yıl sürer.",
   kaynak:"kalmuklar (TDV) — yıl YAKLAŞIK, kaynak Togan Han dönemini verip gün vermiyor" },
 
-{ kimlik:"m-009507", t:"1434-01-01", b:"Togan Han, Halha lideri Arugtay'ı öldürdü", tur:"savas", onem:2, dunya:1, kapsam:"dis",
+{ taraflar: ["kuzey-yuan"], kimlik:"m-009507", t:"1434-01-01", b:"Togan Han, Halha lideri Arugtay'ı öldürdü", tur:"savas", onem:2, dunya:1, kapsam:"dis",
   etiket:["askeri","savas","konu-askeri","konu-kisiler"],
   yer_id:"Karakurum",
   d:"Togan Han 1434'te devamlı savaştıkları Halhaların lideri Arugtay'ı öldürdüyse de bu halka baş eğdiremedi. Batı ve Doğu Moğolları arasındaki bu bölünme, iki asır boyunca bozkırın en belirleyici siyasî hattı olacaktı.",
   kaynak:"kalmuklar (TDV)" },
 
-{ kimlik:"m-009558", t:"1439-01-01", b:"Esen Tayşi bütün Moğolları birleştirdi — Oyrat Hanlığı zirvede", tur:"hukumdar", onem:5, dunya:3, kapsam:"ic",
+{ taraflar: ["kuzey-yuan"], kimlik:"m-009558", t:"1439-01-01", b:"Esen Tayşi bütün Moğolları birleştirdi — Oyrat Hanlığı zirvede", tur:"hukumdar", onem:5, dunya:3, kapsam:"ic",
   etiket:["hukumdar","askeri","siyaset","konu-askeri","konu-siyasi","konu-hanedan"],
   yer_id:"Cungarya havzası",
   d:"Togan Han'ın yerine 1439'da geçen oğlu Esen Tayşi, babasının başaramadığını başardı ve bütün Moğolları yönetimi altında birleştirerek Oyrat Hanlığı'nı Çin İmparatorluğu karşısındaki en büyük güç hâline getirdi. Devletin sınırları Sinkiang ve Çin Seddi'nden Balkaş gölüne kadar uzandı.",
   kaynak:"kalmuklar (TDV)" },
 
-{ kimlik:"m-009640", t:"1447-01-01", b:"Esen Tayşi Özbek Hanı Ebülhayr'ı vergiye bağladı, İli Kazaklarını sürdü", tur:"savas", onem:4, dunya:2, kapsam:"dis",
+{ taraflar: ["ebulhayr-ozbek-ulusu"], kimlik:"m-009640", t:"1447-01-01", b:"Esen Tayşi Özbek Hanı Ebülhayr'ı vergiye bağladı, İli Kazaklarını sürdü", tur:"savas", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","toprak-kazanc","goc","konu-askeri","konu-ekonomi","konu-demografi"],
   yer_id:"Almatı (Vernıy)",
   d:"1447'de Türkistan'a dönen Esen Tayşi, Özbek Hanı Ebülhayr Han'ı vergiye bağladı; arkasından İli Kazaklarını yurtlarından atıp akınlarını Batı Sibirya'nın Tobol ve İşim bölgelerine kadar uzattı. Bu baskı, Ebülhayr'a tâbi olmayan boyların kuzeye çekilerek Kazak adını almasının arka planındaki askerî sebeptir.",
   kaynak:"kalmuklar (TDV)" },
 
-{ kimlik:"m-012017", t:"1604-01-01", b:"Torgut beyi Horluk Hârizm'i istilâ etti — batıya göç başladı", tur:"savas", onem:4, dunya:3, kapsam:"dis",
+{ taraflar: ["hive"], kimlik:"m-012017", t:"1604-01-01", b:"Torgut beyi Horluk Hârizm'i istilâ etti — batıya göç başladı", tur:"savas", onem:4, dunya:3, kapsam:"dis",
   etiket:["askeri","goc","isgal","konu-askeri","konu-demografi"],
   yer_id:"Köhne Ürgenç (Gürgenç)",
   d:"Esen Tayşi'den sonra Oyrat-Halha savaşları yeniden başlamış ve Moğol birliği dağılmıştı. 1604'te Horluk adlı bir Torgut beyi önce Hârizm'i istilâ etti; ardından 1618'den 1632'ye kadar süren göç dalgaları hâlinde kendi ulusunu batıya, İdil boylarına taşıdı. Bu, Moğol kökenli bir halkın Avrupa'ya en yakın noktaya yerleşmesiyle sonuçlanan son büyük bozkır göçüdür.",
   kaynak:"kalmuklar (TDV)" },
 
-{ kimlik:"m-012308", t:"1632-01-01", b:"İdil Kalmukları Hanlığı kuruldu", tur:"kurulus", onem:5, dunya:3, kapsam:"ic",
+{ taraflar: ["kalmuk-hanligi"], kimlik:"m-012308", t:"1632-01-01", b:"İdil Kalmukları Hanlığı kuruldu", tur:"kurulus", onem:5, dunya:3, kapsam:"ic",
   etiket:["kurulus","goc","siyaset","konu-siyasi","konu-demografi"],
   yer_id:"Kalmuk bozkırı",
   d:"On dört yıl süren göç dalgalarının sonunda Horluk, İdil (Volga) boylarında İdil Kalmukları Hanlığı'nı kurdu (1632). Yaklaşık aynı yıllarda doğuda, Cungarya'da Hara Hula adlı başka bir bey eski Oyrat Hanlığı'nı yeniden canlandırdı. Böylece tek bir halk, biri Hazar'ın kuzeyinde biri Tanrı dağlarının kuzeyinde iki ayrı devlete bölündü.",
@@ -1192,7 +1192,7 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"İdil Kalmukları batıya göçerken doğuda Hara Hula, Cungarya'da eski Oyrat Hanlığı'nı yeniden kurdu; bu devlet Cungar Hanlığı adıyla tanınacaktır. Bir buçuk asır boyunca Orta Asya'nın en güçlü askerî gücü olacak ve Kazak, Kırgız, Yarkent ve Halha topraklarını sırayla hâkimiyeti altına alacaktır.",
   kaynak:"kalmuklar (TDV) + devletler.js cungar künyesi (1634-1758)", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: ÇELİŞKİ: UNESCO V 'Khara Khula (?–1634) ... the first chief of the Dzungars' ve 'a powerful Dzungar khanate arose in 1635 ... founded by Erdeni Ba'atur Khongtaiji, the son of Khara Khula, who had died in 1634'; ayrıca 'the Dzungar empire (1635–1759)'. Atlas 'Hara Hula 1634'te Oyrat Hanlığı'nı yeniden canlandırdı' diyor. Kaynağa göre Hara Hula 1634'te öldü, hanlığı oğlu Erdeni Batur 1635'te kurdu. Künye 1634-1758 ile UNESCO'nun 1635-1759 çerçevesi arası bir yıllık kayma var; yıl-hassasiyeti 01-02 kayıtlıdır. [k2: Adle, C.; Habib, I. (ed.), History of Civilizations of Central Asia, cilt V: Development in contrast: from the sixteenth to the mid-nineteenth century, UNESCO, Paris 2003 (ISBN 978-92-3-103876-1); tam metin okundu: https://archive.org/details/history-of-civilizations-of-central-asia-v.-5-kashmir-treasure] ÖNERİ (uygulanmadı, karar KASA/Emre): b ve kişi: 'Hara Hula' -> 'Erdeni Batur Hongtayci'; t: 1634 -> 1635 (UNESCO V). Künye uç yılları (1634/1758) için ayrı hakem gerekir; öneri, uygulama değil." },
 
-{ kimlik:"m-013028", t:"1697-01-01", b:"Sevang Rabdan tahta çıktı — Taşkent dahil bütün Orta Asya", tur:"hukumdar", onem:4, dunya:3, kapsam:"ic",
+{ taraflar: ["cungar"], kimlik:"m-013028", t:"1697-01-01", b:"Sevang Rabdan tahta çıktı — Taşkent dahil bütün Orta Asya", tur:"hukumdar", onem:4, dunya:3, kapsam:"ic",
   etiket:["hukumdar","toprak-kazanc","askeri","konu-askeri","konu-hanedan"],
   yer_id:"Cungarya havzası",
   d:"Galdan Han'ın ardından gelen Sevang Rabdan (1697-1727) ve Galdan Sereng (1727-1745), Taşkent dahil bütün Orta Asya'yı ele geçirerek devleti en geniş sınırlarına ulaştırdılar. Cungar Hanlığı bu dönemde Kazak cüzlerini, Tarım havzasını ve Halha Moğollarını aynı anda denetleyen tek güçtü.",
@@ -1210,31 +1210,31 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"Sevang Rabdan'ın ardından Galdan Sereng (1727-1745) hanlığı devraldı ve devletin en geniş sınırlarını korudu. Onun ölümünden sonra çıkan dâhilî kargaşalık, Çin'in on üç yıl içinde Cungar egemenliğine son vermesinin fırsatı olacaktır.",
   kaynak:"kalmuklar (TDV)", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Çift teyit (yıl): UNESCO V 'the Dzungar ruler Galdan Cering (Galdan Tseren) (1727–45)'. Yıl 1727 aynı, gün yok. [k2: Adle, C.; Habib, I. (ed.), History of Civilizations of Central Asia, cilt V: Development in contrast: from the sixteenth to the mid-nineteenth century, UNESCO, Paris 2003 (ISBN 978-92-3-103876-1); tam metin okundu: https://archive.org/details/history-of-civilizations-of-central-asia-v.-5-kashmir-treasure]" },
 
-{ kimlik:"m-013700", t:"1758-01-01", b:"Cungar halkının imhası — 500.000'den fazla kişi kılıçtan geçirildi", tur:"son", onem:5, dunya:4, kapsam:"dis",
+{ taraflar: ["qing-hanedani", "cungar"], kimlik:"m-013700", t:"1758-01-01", b:"Cungar halkının imhası — 500.000'den fazla kişi kılıçtan geçirildi", tur:"son", onem:5, dunya:4, kapsam:"dis",
   etiket:["askeri","son","sosyal","konu-askeri","konu-siyasi","konu-sosyal"],
   yer_id:"Cungarya havzası",
   d:"Galdan Sereng'in ardından ortaya çıkan iç kargaşalıktan faydalanan Çin İmparatoru Çienlong birkaç yıl içinde Cungar egemenliğine son verdi ve asker-sivil 500.000'den fazla kişiyi kılıçtan geçirerek Cungar halkını ortadan kaldırdı (1758). Bu, bir devletin yıkılması değil bir halkın imhasıdır ve Orta Asya'nın demografik haritasını kalıcı olarak değiştirmiştir.", ic_not_d:"⚠️ Seferlerin Çin tarafı kronoloji_cin.js'te 1755-01-01 tarihiyle ZATEN var.",
   kaynak:"kalmuklar (TDV)", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Çift teyit (yıl): UNESCO V 'the war begun in 1756 by the Qing against the Dzungar empire (1635–1759) ended in a crushing victory ... with a complete destruction of the Dzungar khanate in 1758. The Qing conquest was carried out with much bloodshed'. 500.000 rakamı UNESCO'da yok: 'okunmadı'. Yıl 1758 uyumlu (UNESCO başka yerde '1759' çerçeve yılını da veriyor). [k2: Adle, C.; Habib, I. (ed.), History of Civilizations of Central Asia, cilt V: Development in contrast: from the sixteenth to the mid-nineteenth century, UNESCO, Paris 2003 (ISBN 978-92-3-103876-1); tam metin okundu: https://archive.org/details/history-of-civilizations-of-central-asia-v.-5-kashmir-treasure]" },
 
-{ kimlik:"m-013823", t:"1770-01-01", b:"Ubaşi göçü — 300.000 Kalmuk yola çıktı, 70.000'i vardı", tur:"sosyal", onem:5, dunya:3, kapsam:"dis",
+{ taraflar: ["kalmuk-hanligi", "rusya"], kimlik:"m-013823", t:"1770-01-01", b:"Ubaşi göçü — 300.000 Kalmuk yola çıktı, 70.000'i vardı", tur:"sosyal", onem:5, dunya:3, kapsam:"dis",
   etiket:["sosyal","goc","askeri","konu-askeri","konu-sosyal","konu-demografi"],
   yer_id:"Kalmuk bozkırı",
   d:"İdil Kalmuklarının 300.000 kadarı, 1770'te siyasî bir oyuna getirilen son hanları Ubaşi'nin önderliğinde eski yurtları Cungarya'ya geri gönderildi. Hareket felâkete dönüştü: yola çıkan Kalmuklar müslüman Kazaklar tarafından Balkaş gölü çevresindeki çöllere sürülerek çetin tabiat şartlarında imha edildi; sadece 70.000 kadarı Cungarya'ya ulaşabildi ve artık buranın hâkimi olan Çinlilerden mülteci muamelesi gördü.",
   kaynak:"kalmuklar (TDV)", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: ÇELİŞKİ (gün-yıl): UNESCO V (Torgut bölümü) 'On 5 January 1771, 33,360 households, totalling more than 168,080 people ... set off on the long return journey under the leadership of Ubashi ... arrived at the Ili in July of the same year, having completed the journey in seven months. ... only 15,793 ...'; başka bölüm: 'some 170,000 Torgut ... Around 100,000 of them were lost'. Atlas 1770-01-01 ve '300.000 Kalmuk yola çıktı, 70.000'i vardı'. Yıl 1770 ≠ 1771, rakamlar da farklı. UYARI: 5 Ocak 1771 Gregoryen olarak verilmiş görünüyor; Rus belgeleri Aralık 1770 (Jülyen) diyebilir — bu bağlantı okunmadı. [k2: Adle, C.; Habib, I. (ed.), History of Civilizations of Central Asia, cilt V: Development in contrast: from the sixteenth to the mid-nineteenth century, UNESCO, Paris 2003 (ISBN 978-92-3-103876-1); tam metin okundu: https://archive.org/details/history-of-civilizations-of-central-asia-v.-5-kashmir-treasure] ÖNERİ (uygulanmadı, karar KASA/Emre): t: 1770-01-01 -> 1771-01-05; b: sayılar (168.080 kişi, 15.793 varan) UNESCO V'e göre; neden: iki ayrı UNESCO V bölümü 1771 diyor. Öneri, hakemli ikinci kaynakla teyit sonrası uygula." },
 
-{ kimlik:"m-013882", t:"1774-01-01", b:"Geride kalan Kalmuklar Pugaçev ayaklanmasına katıldı", tur:"isyan", onem:3, dunya:1, kapsam:"dis",
+{ taraflar: ["rusya"], kimlik:"m-013882", t:"1774-01-01", b:"Geride kalan Kalmuklar Pugaçev ayaklanmasına katıldı", tur:"isyan", onem:3, dunya:1, kapsam:"dis",
   etiket:["isyan","askeri","sosyal","konu-askeri","konu-isyan","konu-sosyal"],
   yer_id:"Kalmuk bozkırı",
   d:"Ubaşi'nin göçünden sonra geride kalan Kalmuklar Pugaçev ayaklanmasına (1773-1774) katıldılar. Ayaklanmanın bastırılmasının ardından sayıları 50.000 civarına düşen Kalmukların yerleşim merkezlerine 10 kilometreden fazla yaklaşmaları yasaklandı.",
   kaynak:"kalmuklar (TDV)" },
 
-{ kimlik:"m-016412", t:"1890-01-01", b:"Sart Kalmuklar İslâm'a girip Isık Göl civarına yerleşti", tur:"din", onem:2, dunya:1, kapsam:"ic",
+{ taraflar: ["rusya"], kimlik:"m-016412", t:"1890-01-01", b:"Sart Kalmuklar İslâm'a girip Isık Göl civarına yerleşti", tur:"din", onem:2, dunya:1, kapsam:"ic",
   etiket:["din","goc","sosyal","konu-din","konu-sosyal","konu-demografi"],
   yer_id:"", odak_yer:["Issık Göl havzası"],
   d:"XIX. yüzyılın sonlarında Kalmukların Sünnî Müslümanlığı benimseyen küçük bir kısmı Orta Asya'ya göç etti ve Isık Göl civarına yerleşerek Sart (sert) Kalmuk adıyla tanındı. Bir Budist halkın küçük bir kolunun İslâmlaşması, üç asırlık Kalmuk-Türk mücadelesinin en beklenmedik sonucudur.", ic_not_d:"⚠️ Isık Göl için yerleşim kaydı yok.",
   kaynak:"kalmuklar (TDV) — yıl YAKLAŞIK, kaynak 'XIX. yüzyılın sonlarında' diyor" },
 
-{ kimlik:"m-017599", t:"1920-11-04", b:"Astarhan yöresinde özerk Kalmuk bölgesi kuruldu", tur:"idari", onem:3, dunya:1, kapsam:"ic",
+{ taraflar: ["sovyet-rusya"], kimlik:"m-017599", t:"1920-11-04", b:"Astarhan yöresinde özerk Kalmuk bölgesi kuruldu", tur:"idari", onem:3, dunya:1, kapsam:"ic",
   etiket:["idari","siyaset","konu-siyasi","konu-idari"],
   yer_id:"Astrahan",
   d:"Aşağı İdil bozkırlarında göçebe hayat süren İdil Kalmukları, 4 Kasım 1920'de Astarhan yöresinde Rusya'ya tâbi özerk bir Kalmuk bölgesi (oblast) kurulması için izin aldılar. Üç yüz yıl önce Cungarya'dan gelen göçün varış noktası, böylece bir idarî birim olarak tescillendi.",
@@ -1246,7 +1246,7 @@ window.KRONOLOJI_ORTA_ASYA = [
 // ⚠️ Külliyatta "Türkmen" geçen 38 maddenin çoğu AKKOYUNLU/KARAKOYUNLU
 // Türkmenleridir; Hazar ötesi Türkmenleri için ölçülen kapsama ~4 maddeydi.
 
-{ kimlik:"m-008027", t:"1314-01-01", b:"Ersarı Bay, Şeyh Şeref'e Muînü'l-mürîd'i yazdırdı", tur:"kultur", onem:3, dunya:1, kapsam:"ic",
+{ taraflar: ["altinorda"], kimlik:"m-008027", t:"1314-01-01", b:"Ersarı Bay, Şeyh Şeref'e Muînü'l-mürîd'i yazdırdı", tur:"kultur", onem:3, dunya:1, kapsam:"ic",
   etiket:["kultur","din","edebiyat","konu-din","konu-kultur"],
   yer_id:"Köhne Ürgenç (Gürgenç)",
   d:"Hazar'ın doğu kıyısında ve Balhan dağları yöresinde bulunan Ersarı oymağına adını veren Ersarı Bay, XIV. yüzyılda yaşamış ve Ürgençli Şeyh Şeref'e 713 (1314) yılında dinî meselelere dair Türkçe Muînü'l-mürîd adlı bir eser yazdırmıştır. Bu, Türkmen boylarının kendi Türkçeleriyle dinî metin ürettiklerini gösteren en erken tarihli kayıttır.",
@@ -1258,13 +1258,13 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"XVI. yüzyılın başlarında Mangışlak yarımadasındaki Türkmenlerin pek çoğu Salur boyuna mensuptu ve İçki (iç) Salur ile Taşkı (dış) Salur adlarıyla iki kola ayrılmıştı. İçki Salurlar yarımadanın kıyı kesiminde, Taşkı Salurlar Hârizm'den gelen ana yol üzerindeydi; Taşkı Salur, Teke, Sarık ve Yomut oymakları tarafından temsil ediliyordu. Bugünkü Türkmen boy haritasının çekirdeği bu ayrımdır.",
   kaynak:"turkmenler (TDV) — yıl YAKLAŞIK, kaynak 'XVI. yüzyılın başlarında' diyor" },
 
-{ kimlik:"m-011371", t:"1560-01-03", b:"Nogay akınları Teke ve Yomutları Küren dağına göçürdü", tur:"sosyal", onem:3, dunya:1, kapsam:"dis",
+{ taraflar: ["nogay"], kimlik:"m-011371", t:"1560-01-03", b:"Nogay akınları Teke ve Yomutları Küren dağına göçürdü", tur:"sosyal", onem:3, dunya:1, kapsam:"dis",
   etiket:["sosyal","goc","askeri","konu-askeri","konu-sosyal","konu-demografi"],
   yer_id:"Kızılarvat",
   d:"XVI. yüzyılın ikinci yarısının ortalarında Emba suyu kıyılarında oturan ve kendilerine Nogay da denilen Mangıtların akınlarına dayanamayan Teke ve Yomutlar, Küçük Balhan ile Kızılarvat ortasındaki Küren dağı çevresine göç etti. Türkmen boylarının Mangışlak'tan güneye kayışı bu akınlarla başlar.",
   kaynak:"turkmenler (TDV) — yıl YAKLAŞIK, kaynak 'XVI. yüzyılın ikinci yarısının ortalarında' diyor" },
 
-{ kimlik:"m-011598", t:"1575-01-01", b:"Ceyhun yatak değiştirdi — bütün Türkmenlerin ekonomisi darbe yedi", tur:"ekonomi", onem:4, dunya:2, kapsam:"ic",
+{ taraflar: ["hive"], kimlik:"m-011598", t:"1575-01-01", b:"Ceyhun yatak değiştirdi — bütün Türkmenlerin ekonomisi darbe yedi", tur:"ekonomi", onem:4, dunya:2, kapsam:"ic",
   etiket:["ekonomi","sosyal","cografya","konu-darbe","konu-ekonomi","konu-sosyal","konu-kesif"],
   yer_id:"Köhne Ürgenç (Gürgenç)",
   d:"1575-1578 yılları arasında Ceyhun (Amuderya) yeniden yatak değiştirerek Hazar yerine Aral gölüne dökülmeye başladı. Irmak boyunda oturan Adaklı Hızır Eli, Ali Eli ve Teveciler bundan doğrudan etkilendi ve kaynağın ifadesiyle bütün Türkmenlerin ekonomik hayatı darbe yedi. Bir nehrin yatağını değiştirmesi, bir savaş kadar belirleyici bir tarihî olaydır.",
@@ -1324,7 +1324,7 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"Türkmen boyları, Hîve ile Buhara ile İran arasındaki boşlukta hareket serbestliği bulmuşlardı; 1873'te Rusların Hîve Hanlığı'nı egemenlikleri altına alması bu dengeyi bozdu. Bundan sonra Türkmenlerin karşısında bölgesel hanlıklar değil doğrudan bir imparatorluk ordusu vardı.",
   kaynak:"turkmenler (TDV) — gün YAKLAŞIK; Hîve'nin düşüşü Rus/Özbek dosyalarının konusudur" },
 
-{ kimlik:"m-016195",yer_id:"Göktepe (Gökdepe / Geok Tepe)",  t:"1879-09-01", b:"Birinci Göktepe — Türkmenler Rus ordusunu ağır yenilgiye uğrattı", tur:"savas", onem:5, dunya:3, kapsam:"dis",
+{ taraflar: ["rusya", "turkmen"], kimlik:"m-016195",yer_id:"Göktepe (Gökdepe / Geok Tepe)",  t:"1879-09-01", b:"Birinci Göktepe — Türkmenler Rus ordusunu ağır yenilgiye uğrattı", tur:"savas", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","savas","konu-askeri"],
   yer_id:"",
   d:"Türkmenlerin çarın hâkimiyetini kabul etme teklifini şiddetle reddetmesi üzerine 1879'da harekete geçen Ruslar, Göktepe'de ağır bir yenilgiye uğradı (Eylül 1879). Bu, XIX. yüzyılda bir Rus ordusunun Orta Asya'da aldığı en ağır yenilgidir.", ic_not_d:"⚠️ Göktepe için proje yerleşim kümesinde nokta YOK; yer_id boş bırakıldı, uydurulmadı.",
@@ -1350,37 +1350,37 @@ window.KRONOLOJI_ORTA_ASYA = [
 // ⚠️ Yine de dağılım hedefin çok altında kalıyor; bu bir EKSİKLİK olarak
 // raporlanmıştır, kapatılmış gibi gösterilmemiştir.
 
-{ kimlik:"m-007146", t:"1250-01-01", b:"Kâşgar'da Mesûdiye Medresesi yaptırıldı", tur:"bilim", onem:3, dunya:1, kapsam:"ic",
+{ taraflar: ["cagatay"], kimlik:"m-007146", t:"1250-01-01", b:"Kâşgar'da Mesûdiye Medresesi yaptırıldı", tur:"bilim", onem:3, dunya:1, kapsam:"ic",
   etiket:["bilim","kultur","mimari","imar","konu-bilim","konu-kultur","konu-imar","konu-egitim"],
   yer_id:"Kaşgar",
   d:"Cengiz Han ülkesini oğulları arasında taksim edince Kâşgar Çağatay Han'ın payına düşmüş, ancak idaresi Buhara Emîri Mahmud Yalavaç'a ve ardından oğlu Mesud Yalavaç'a bırakılmıştı. Şehirdeki Mesûdiye Medresesi Mesud Yalavaç tarafından yaptırılmıştır. Moğol idaresi altında Tarım havzasında kurulan bu medrese, bölgenin İslâmî ilim geleneğinin sürdüğünün delilidir.", ic_not_d:"⚠️ Tarih YAKLAŞIKTIR: kaynak yıl vermiyor, Mesud Yalavaç'ın valilik dönemine tarihlenmiştir.",
   kaynak:"kasgar (TDV, madde: kasgar — içerik okundu, 2026-08-22); YIL YAKLAŞIK, kaynak gün/yıl vermiyor" },
 
-{ kimlik:"m-013441", t:"1733-01-01", b:"Mahtumkulu doğdu — Türkmen edebî dilinin kurucusu", tur:"kultur", onem:5, dunya:2, kapsam:"ic",
+{ taraflar: ["turkmen"], kimlik:"m-013441", t:"1733-01-01", b:"Mahtumkulu doğdu — Türkmen edebî dilinin kurucusu", tur:"kultur", onem:5, dunya:2, kapsam:"ic",
   etiket:["kultur","edebiyat","din","konu-kisiler","konu-din","konu-kultur"],
   yer_id:"Esterâbâd (Gürgân)",
   d:"Göklen uruğunun Gerkez kabilesinden Mahtumkulu, genellikle kabul edildiğine göre 1146'da (1733) Etrek ile Gürgen nehirleri arasındaki Hacıgovşan'da doğdu. Babası Dövletmemet Azadi de şairdi. Buhara'daki Kükeltaş ve Hîve'deki Şirgazi medreselerinde okudu, Şirgazi'de talebe halifesi oldu ve orada Türkmenler için bir bölüm açıldı. Kendisinden öncekiler gibi klasik Türk edebiyat diliyle değil canlı Türkmen şivesiyle yazarak Türkmen edebî dilinin doğuşunu sağladı.",
   kaynak:"mahtumkulu (TDV, madde: mahtumkulu — içerik okundu, 2026-08-22); doğum yılı kaynağın kendi ifadesiyle 'genellikle kabul edildiğine göre'" },
 
-{ kimlik:"m-014020", t:"1783-01-02", b:"Mahtumkulu'nun ölümü — beş yüz şiir, tek bir halkın sesi", tur:"olum", onem:4, dunya:1, kapsam:"ic",
+{ taraflar: ["turkmen"], kimlik:"m-014020", t:"1783-01-02", b:"Mahtumkulu'nun ölümü — beş yüz şiir, tek bir halkın sesi", tur:"olum", onem:4, dunya:1, kapsam:"ic",
   etiket:["kultur","edebiyat","olum","konu-kisiler","konu-kultur"],
   yer_id:"Esterâbâd (Gürgân)",
   d:"Şairin 1197'den (1783) sonraki bir tarihte öldüğü sanılmaktadır; tesbit edilen şiirlerinin sayısı 500'ü bulur. Türkmen kabileleri arasında kanlı çarpışmaların yaşandığı, İran Şahlığı ve Hîve Hanlığı'nın Türkmenlerle mücadeleye giriştiği bir dönemde yerinden edilen, esir pazarlarında satılan halkına yanmış ve Türkmen birliğini sağlamayı en büyük ideal saymıştır. XVIII. yüzyıl Türkmen sosyal hayatının analizi onun şiirlerinden yapılabilmektedir.", ic_not_d:"⚠️ Ölüm tarihi kesin değildir, kaynak '1783'ten sonra' diyor.",
   kaynak:"mahtumkulu (TDV) — TARİH YAKLAŞIK, kaynak kesin yıl vermiyor" },
 
-{ kimlik:"m-015348", t:"1842-01-01", b:"Mahtumkulu'nun şiirlerinin yayımlanması başladı", tur:"kultur", onem:3, dunya:1, kapsam:"ic",
+{ taraflar: ["turkmen"], kimlik:"m-015348", t:"1842-01-01", b:"Mahtumkulu'nun şiirlerinin yayımlanması başladı", tur:"kultur", onem:3, dunya:1, kapsam:"ic",
   etiket:["kultur","edebiyat","bilim","konu-bilim","konu-kultur"],
   yer_id:"Aşkabad",
   d:"Mahtumkulu'nun şiirlerinin yayımlanması işi 1842'de başladı ve XX. yüzyılın başlarından itibaren hakkındaki araştırmalarla birlikte sürdü; Taşkent (1907), Astırhan (1911), Bakü ve Aşkābâd baskıları bunu izledi. Divanının 100'den fazla nüshası bulunmaktadır. Sözlü bir boy edebiyatının matbu bir millî edebiyata dönüşmesi bu yayınlarla başlar.",
   kaynak:"mahtumkulu (TDV)" },
 
-{ kimlik:"m-015603", t:"1856-01-01", b:"Çokan Velihanoğlu Manas destanı'nın bir varyantını derledi", tur:"kultur", onem:4, dunya:2, kapsam:"ic",
+{ taraflar: ["rusya"], kimlik:"m-015603", t:"1856-01-01", b:"Çokan Velihanoğlu Manas destanı'nın bir varyantını derledi", tur:"kultur", onem:4, dunya:2, kapsam:"ic",
   etiket:["kultur","edebiyat","bilim","konu-bilim","konu-kultur"],
   yer_id:"", odak_yer:["Issık Göl havzası", "Narın (Naryn)"],
   d:"Dünyanın en hacimli destanı olan Manas'ı bilim dünyasına ilk duyuran, Cengiz Han soyundan gelen Kazak bilgini Çokan Velihanoğlu'dur; 1856'da Kırgızistan'da yaptığı gezi sırasında destanın bir varyantını derledi. Destanın 840 civarında Yenisey Kırgızlarının Uygur ve Çinlilerle savaşları sırasında oluşmaya başladığı, XVI-XVII. yüzyıllarda Kırgız-Kalmuk savaşlarıyla zenginleştiği kabul edilir.", ic_not_d:"⚠️ Derlemenin yapıldığı yer için birebir yerleşim kaydı yok.",
   kaynak:"manas-destani (TDV, madde: manas-destani — içerik okundu, 2026-08-22)" },
 
-{ kimlik:"m-016318", t:"1885-01-01", b:"Radloff Manas derlemelerini Petersburg'da yayımladı", tur:"bilim", onem:3, dunya:1, kapsam:"dis",
+{ taraflar: ["rusya"], kimlik:"m-016318", t:"1885-01-01", b:"Radloff Manas derlemelerini Petersburg'da yayımladı", tur:"bilim", onem:3, dunya:1, kapsam:"dis",
   etiket:["bilim","kultur","edebiyat","konu-bilim","konu-kultur"],
   yer_id:"St. Petersburg",
   d:"W. Radloff, 1862, 1864 ve 1869 yıllarındaki Kırgızistan gezilerinde Manas'tan parçalar derleyip yazıya geçirdi ve bunları Proben der Volkslitteratur der türkischen Stämme adlı eserinin V. cildinde (St. Petersburg 1885) Kırgızca, Rusça ve Almanca olarak yayımladı. Velihanoğlu'nun 1861'de Rus Coğrafya Derneği dergisinde çıkardığı Kökütey Han'ın Aşı bölümüyle birlikte bu yayın, Kırgız sözlü geleneğinin dünya bilimine girişidir.",

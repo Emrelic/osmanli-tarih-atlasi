@@ -108,7 +108,7 @@ window.KRONOLOJI_VENEDIK_GIRIT_1645_1669 = [
   kaynak:"AÇILDI/OKUNDU: Güner Doğan, «Girit Muharebesi Sonrası Osmanlı-Venedik Sınırı (1671)», ÇKÜ Sosyal Bilimler Enstitüsü Dergisi 10/Özel (Aralık 2019), s. 1-18 (DergiPark) — «1670 tarihli bu ahidnâmede… dört ay mürurundan sonra tarafeynden mu'temedun-aleyh birer âdem ta'yin olunup…» (Kaçan 1995: 123 aktarımı)",
   ic_not:"YALNIZ YIL teyitli: gün kaynakta yok; `YYYY-01-01` + kesinlik:'yil'. Hangi gün imzalandığı/verildiği okunmadı (BOA Düvel-i Ecnebiye Defterleri, Venedik Ahidnâme Defteri 16/4'te tam metin — neşri açılmadı). Tek kaynak. `yer_id` sınır bölgesi Dalmaçya'dır (Spalato)." },
 
-{ t:"1670-07-01", devlet:"osmanli", devletler:["osmanli"], b:"Fâzıl Ahmed Paşa Girit'ten ayrılıp Edirne'ye döndü", tur:"siyaset", onem:2, dunya:1, kapsam:"ic", yer_id:"Edirne",
+{ taraflar: ["venedik"], t:"1670-07-01", devlet:"osmanli", devletler:["osmanli"], b:"Fâzıl Ahmed Paşa Girit'ten ayrılıp Edirne'ye döndü", tur:"siyaset", onem:2, dunya:1, kapsam:"ic", yer_id:"Edirne",
   etiket:["siyaset","konu-askeri"],
   d:"Girit'i Osmanlı idaresine bağladıktan sonra Köprülüzâde Fâzıl Ahmed Paşa 12 Safer 1081'de (1 Temmuz 1670) Edirne'ye döndü.",
   kaynak:"AÇILDI/OKUNDU: TDV «Köprülüzâde Fâzıl Ahmed Paşa» — «12 Safer 1081'de (1 Temmuz 1670) Edirne'ye döndü»",

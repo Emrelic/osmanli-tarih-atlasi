@@ -1810,10 +1810,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "konu-siyasi"
   ],
   "yer": "Pekin (Hanbalık)",
-  "taraflar": [
-   "yan-liu-shouguang",
-   "sonraki-liang-5hanedan"
-  ],
+  "taraflar": ["yan-liu-shouguang", "sonraki-liang-5hanedan", "tang"],
   "d": "Liang’ın kuruluş yılında Liu Shouguang Liang ordusunu püskürtüp \"Lulong valisi\" unvanını kendi aldı, babası Liu Rengong’u Daan Dağı’nda hapsetti; ağabeyi Liu Shouwen’i ertesi yıl yenip yakaladı. Youzhou Yan’ın çekirdeği oldu.",
   "kaynak": "Xin Wudai shi, juan 39 «Liu Shouguang» (zh.wikisource.org/wiki/新五代史/卷39; okundu): «梁開平元年，遣李思安攻仁恭，仁恭在大安，守光自外將兵以入，擊走思安，乃自稱盧龍節度使，遣李小喜、元行欽以兵攻大安山，執仁恭而幽之。»",
   "gun": "Kaiping 1 (907)",
@@ -3567,9 +3564,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "konu-siyasi"
   ],
   "yer": "Yinchuan (Ningxia)",
-  "taraflar": [
-   "bati-xia"
-  ],
+  "taraflar": ["bati-xia", "xiazhou-dangxiang"],
   "d": "Dangxiang liderini Li Deming, Huaiyuan Garnizonu'nu surlarla çevirip Xingzhou adıyla oturduğu şehir yaptı; bu kent sonradan Xingqing adıyla Batı Xia başkenti oldu.",
   "kaynak": "Tuotuo vd., Song shi, juan 485 «Waiguo 1: Xia guo shang» (zh.wikisource.org/wiki/宋史/卷485, okundu): 「乾興元年……明年，攻慶州柔遠砦，……德明城懷遠鎮為興州以居。」",
   "gun": "Tiansheng 1. yıl (1023; «ertesi yıl» göreli); gün yok",
@@ -3865,10 +3860,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "konu-siyasi"
   ],
   "yer": "Liupan (Kubilay'ın konak yeri; Jingzhao bölgesi)",
-  "taraflar": [
-   "sakya",
-   "yuan-hanedani"
-  ],
+  "taraflar": ["sakya", "yuan-hanedani", "mogol-imparatorlugu"],
   "d": "Sakya Pandita'nın yeğeni 15 yaşındaki Phagpa Kubilay'ın konağında onunla görüştü; Kubilay ondan çok memnun kalıp günlük görüşme ilişkisi kurdu. Bu bağ, 1264'te Sakya'nın Tibet'in Moğol vekili olmasına zemin hazırladı.",
   "kaynak": "Song Lian vd., Yuan shi, juan 202 «Shi Lao zhuan» (zh.wikisource.org/wiki/元史/卷202, okundu): 「帝師八思巴者，土番薩斯迦人，族款氏也。……歲癸丑，年十有五，謁世祖于潛邸，與語大悅，日見親禮。中統元年，世祖即位，尊為國師，授以玉印。」",
   "gun": "癸丑 yılı (1253); gün yok",
@@ -5383,9 +5375,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "dogu-500-1281"
   ],
   "yer": "Kamakura",
-  "taraflar": [
-   "kamakura"
-  ],
+  "taraflar": ["kamakura", "heian-japonya"],
   "d": "Yoritomo Kamakura'ya girip burada onarılan konutuna yerleşti; bölge bakufunun fiilî merkezi oldu.",
   "kaynak": "Azuma Kagami j.1 — ja.wikisource.org/wiki/吾妻鏡/第一 (okundu): «治承四年「庚子」十月小十五日甲午。武衛始入御鎌倉御亭。此間為景義奉行所令修理也。»",
   "gun": "Jishō 4. yıl 10. ay (küçük) 15. gün (甲午)",
@@ -5405,9 +5395,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "dogu-500-1281"
   ],
   "yer": "Kamakura",
-  "taraflar": [
-   "kamakura"
-  ],
+  "taraflar": ["kamakura", "heian-japonya"],
   "d": "Kamakura'nın hukuk danışmanı Hirotomo, Yoshitsune ve Yukiie'nin isyanı üzerine Doğu Yolu dışındaki bölgeler için her eyalet makamı ve malikâneye shugo ve jitō atanmasını önerdi; Yoritomo kabul etti.",
   "kaynak": "Azuma Kagami j.5 — zh.wikisource.org/wiki/吾妻鏡/卷005 (okundu): «文治元年(1185)十一月大十二日辛夘。…因幡前司廣元申云。…毎國衙庄園。被補守護地頭者。強不可有所怖。早可令申請給云々。二品殊甘心。以此儀治定。»",
   "gun": "Bunji 1. yıl 11. ay (büyük) 12. gün (辛卯)",
@@ -6690,10 +6678,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "dogu-500-1281"
   ],
   "yer": "Prome (Pyay)",
-  "taraflar": [
-   "pyu-sehir-devletleri",
-   "sri-ksetra"
-  ],
+  "taraflar": ["pyu-sehir-devletleri", "sri-ksetra", "pagan"],
   "d": "Prome'nin nüfus kaybı Pagan'a yaradı; kronikler 849'da kral Pyinbya'nın Pagan'ı surla çevirmesini anlatır, Hall bu yılın Pyu başkentinin boşalmasıyla bağlantılı olabileceğini söyler.",
   "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm VII-3: «The depopulation of Prome profited Pagan (Arimaddana-pura)... In 849, Pagan entered definitively into history, if not in epigraphy at least in the annals, with the construction of its city walls by the king Pyinbya.» | Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni okundu), Bölüm 6: «If the date is correct, the depopulation of the Pyu capital in the north may have caused a movement of refugees downstream which led to the formation of a new centre at Pagan.»",
   "gun": "849 (kronik yılı); gün yok",
@@ -12376,9 +12361,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "konu-siyasi"
   ],
   "yer": "Pattikera (Mainamati)",
-  "taraflar": [
-   "pattikera"
-  ],
+  "taraflar": ["pattikera", "pagan"],
   "d": "Burma kroniklerinde Anoratha (1044-1077) devrinde Burma krallığının batıdan Patikkara ile sınırlı olduğu yazar; aynı kaynaklar Pattikera ile Burma hükümdarları arasında yakın temas gösteren romantik öyküler anlatır ama Pattikera krallarının adını vermez.",
   "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: hcip-5-struggle-for-empire-ed.-r.-c.-majumdar_202512, tam metin okundu), «Bengal after the Palas: The Royal Family of Pattikera»: \"under Anoratha (A D. 1044-1077), was bounded on the west by Patikkara\"",
   "gun": "Anoratha dönemi 1044-1077 (Majumdar V)",
@@ -12707,10 +12690,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "konu-siyasi"
   ],
   "yer": "Gauhâtî (Guwahati)",
-  "taraflar": [
-   "kamarupa",
-   "delhi-sultanligi"
-  ],
+  "taraflar": ["kamarupa", "delhi-sultanligi", "gurlu"],
   "d": "Lakhnawati sultanları Kamarupa'ya sırasıyla 1205 (Bakhtiyar Halacî, Tibet seferinden dönerken köprünün yıkılmasıyla bozguna uğradı), 1227 (Iwaz, sonuçsuz akın) ve 1257'de (Yuzbak) sefer yaptı. Kamarupa Vallabhadeva'dan (1185'te tahtta) sonra 'çok belirsizdir'.",
   "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. VI: The Delhi Sultanate, Bharatiya Vidya Bhavan, Bombay 1960 (archive.org: delhisultanate00bhar, tam metin okundu), «D. Minor States: I. Assam — General Political Condition»: \"invaded Kamarupa respectively in A.D. 1205, 1227, and 1257\"",
   "gun": "A.D. 1205 (Majumdar VI; V da 1205 verir)",
@@ -13721,9 +13701,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "yer_id": "Xi'an (Chang'an)",
   "b": "Western Wei Changle Prensesi’ni Tumen’e gelin verdi",
   "tur": "ittifak",
-  "taraflar": [
-   "gokturk-1"
-  ],
+  "taraflar": ["gokturk-1", "bati-wei"],
   "yer": "Chang’an",
   "d": "Tumen’in Rouran’dan reddedilen evlilik isteği üzerine Western Wei imparatoru Changle Prensesi’ni Tumen’e verdi; Göktürk–Western Wei ittifakı mühürlendi, bir yıl sonra Rouran yıkıldı.",
   "kaynak": "Zhou shu (Linghu Defen vd., 636) juan 50 «Tujue» (Wikisource 周書/卷50): «十七年六月，以魏長樂公主妻之» — https://zh.wikisource.org/wiki/周書/卷50",
@@ -14725,10 +14703,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "konu-askeri"
   ],
   "yer": "Kâşgar",
-  "taraflar": [
-   "kuclug-karahitay",
-   "dogu-karahanli"
-  ],
+  "taraflar": ["kuclug-karahitay", "dogu-karahanli", "karahitay"],
   "d": "Küçlüğ Han, Gürhan'ı esir alınca Doğu Karahanlı Ebü'l-Feth III. Muhammed'i Kâşgar tahtına oturtmak üzere yolladı; fakat şehrin ileri gelenleri ve beyler isyan edip hânedanın son temsilcisini yolda öldürdü (607/1210-11). Küçlüğ Kâşgar'ı alıp isyancıları öldürttü; Doğu Karahanlılar sona erdi.",
   "kaynak": "TDV İslâm Ansiklopedisi, Abdülkerim Özaydın, \"Karahanlılar\" md., 2001, https://islamansiklopedisi.org.tr/karahanlilar («Fakat şehrin ileri gelenleri ve beyler isyan edip Karahanlılar’ın bu son temsilcisini daha Kâşgar’a varmadan yolda öldürdüler (607/1210-11). Bunun üzerine Güçlüg Han Kâşgar’ı da ele geçirip isyancıları öldürttü. Doğu Karahanlılar da bu şekilde sona ermiş oldu.»)",
   "gun": "607/1210-11",
@@ -18613,9 +18588,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "konu-siyasi"
   ],
   "yer": "Garðar",
-  "taraflar": [
-   "norse-gronland"
-  ],
+  "taraflar": ["norse-gronland", "izlanda-serbest-devleti", "norvec-kralligi"],
   "d": "Güneybatı Grönland, Kızıl Erik'in adam öldürmekten İzlanda'dan sürülmesinin (c. 982) ardından batıya göçmesiyle yaklaşık 985'te Norselilerce iskân edildi. Grönland'daki Norselilerin ilk kayıtları hem Íslendingabók'ta hem Kızıl Erik Destanı'nda geçer.",
   "kaynak": "Borreggine M. ve ark., «Sea-level rise in Southwest Greenland as a contributor to Viking abandonment», PNAS 120, e2209615120 (2023), doi:10.1073/pnas.2209615120 (Europe PMC PMC10151458 tam metin okundu): \"Southwestern Greenland was settled by Norse immigrants in ~985 CE when Erik the Red was exiled from Iceland for manslaughter (c. 982 CE) and relocated West.\" | Borreggine M. ve ark., «Sea-level rise in Southwest Greenland as a contributor to Viking abandonment», PNAS 120, e2209615120 (2023), doi:10.1073/pnas.2209615120 (Europe PMC PMC10151458 tam metin okundu): \"The first records of the Norse in Greenland come from both the Book of Icelanders ( 3 ) and the Saga of Erik the Red ( 4 ).\"",
   "gun": "c. 982 (yaklaşık yıl)",
@@ -18910,9 +18883,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "konu-siyasi"
   ],
   "yer": "Tututepec (Yucu Dzaa)",
-  "taraflar": [
-   "tututepec"
-  ],
+  "taraflar": ["tututepec", "tilantongo-mixtek"],
   "d": "Mixtek kodekslerine göre Tilantongo'da 1063'te doğan Lord 8 Deer 'Jaguar Pençesi' 18 yaşındayken krallık kurma amacıyla kıyıya doğru yola çıktı; kutsal nesnelerle vardığında Tututepec'te kuruluş ritüelleri yapıldı, kodeksler onu onlarca kasabayı fetheden ve haraç alan biçimde gösterir.",
   "kaynak": "Arthur A. Joyce, «Mixtec Empire», Univ. of Colorado Boulder, 2016 (colorado.edu/rioverdearchaeology/.../joyce_2016a.pdf; pdftotext ile okundu): \"The codices suggest that the movement of Mixtecs into the lower Verde was related to the activities of Lord 8 Deer “Jaguar Claw,” who was born in 1063 CE in the highland town of Tilantongo\" | Arthur A. Joyce, «Mixtec Empire», Univ. of Colorado Boulder, 2016 (colorado.edu/rioverdearchaeology/.../joyce_2016a.pdf; pdftotext ile okundu): \"When he was 18, Lord 8 Deer left Tilantongo and set out for the Pacific coast with the specific goal of founding a kingdom.\"",
   "gun": "doğum 1063 + 18 yaş = 1081 (hesap; kaynak yıl vermiyor)",

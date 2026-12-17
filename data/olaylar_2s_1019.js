@@ -66,7 +66,7 @@ window.OLAYLAR_2S1019 = [
   d:"Memlük sultanı I. Baybars Yafa'daki Haçlı hâkimiyetine son verdi, şehri tahrip ettirdi; iç kalenin ahşap ve mermerini Kahire'deki camisinin inşasına gönderdi.",
   kaynak:"TDV `yafa` — AYNEN: \"Nihayet 20 Cemâziyelâhir 666’da (8 Mart 1268) Memlük Sultanı I. Baybars, Yafa’daki Haçlı hâkimiyetine son verdi\" · hassasiyet: GÜN ‖ [birleştirilen kayıttan] TDV yafa https://islamansiklopedisi.org.tr/yafa : 'Nihayet 20 Cemâziyelâhir 666'da (8 Mart 1268) Memlük Sultanı I. [Baybars] ...' ; TDV haclilar (1268'de Yafa ve Beaufort'un ele geçirilmesi)", ic_not_d: "[Mükerrer birleştirme 19 Kasım 2026 — silinen kayıt «Baybars Yafa'yı aldı» (olaylar_ortacag_ortadogu.js); d: Memlük Sultanı Baybars 20 Cemâziyelâhir 666'da (8 Mart 1268) Yafa'yı aldı; ardından Beaufort Kalesi ve Antakya düştü. · ic_not_d: TDV yafa cümlesi 'Memlük Sultanı I.' diye kesilir; fail adı Baybars TDV haclilar bağlamından (1268 Yafa) alınmıştır.]" },
 
-{ kimlik:"m-007467", bolge:1, t:"1268-05-18",
+{ taraflar: ["memluk", "antakya-prinkipsligi"], kimlik:"m-007467", bolge:1, t:"1268-05-18",
   k:"fetih",
   onem:3,
   dunya:2,
@@ -108,7 +108,7 @@ window.OLAYLAR_2S1019 = [
   d:"Bizans iç savaşından yararlanan Sırp kralı Stefan Duşan Serez'i ele geçirdi ve şehri Sırp İmparatorluğu'nun başşehri yaptı.",
   kaynak:"TDV `serez` — AYNEN: \"1345’te Sırp Kralı Stefan Duşan tarafından ele geçirildiğinde Sırp İmparatorluğu’nun başşehri yapıldı\" · hassasiyet: YIL [yalnız yıl teyitli; gün teyitsiz]" },
 
-{ kimlik:"m-008904", t:"1389-07-01",
+{ taraflar: ["osmanli"], kimlik:"m-008904", t:"1389-07-01",
   k:"fetih",
   onem:1,
   dunya:1,
@@ -151,7 +151,7 @@ window.OLAYLAR_2S1019 = [
   d:"Napolili Ladislas'ın Dalmaçya üzerindeki haklarını 1409'da Venedik'e satmasından sonra direnen Şibenik, 1412'de yeniden Venedik idaresine girdi. Şehir 1797'de Cumhuriyet yıkılana kadar Venedik'in Dalmaçya mülkü olarak kaldı.",
   kaynak:"Hrvatska enciklopedija (LZMK) 'Šibenik' — AYNEN: \"a 1412. ponovno je došao pod vlast Mletačke Republike\" · hassasiyet: YIL · İKİNCİ KAYNAK (14.11.2026, tam metin okundu): Treccani «Sebenico» — \"Dal 1412 al 1797 S. tornò a Venezia\"; 1357-1412 Macar. Gün (30 Ekim 1412) hâlâ teyitsiz" },
 
-{ kimlik:"m-009323", t:"1417-02-18",
+{ taraflar: ["osmanli"], kimlik:"m-009323", t:"1417-02-18",
   k:"fetih",
   onem:2,
   dunya:1,
@@ -181,7 +181,7 @@ window.OLAYLAR_2S1019 = [
   d:"1500-1503 Moskova-Litvanya savaşında Rus ordusu Bryansk'ı aldı ve şehir Moskova devletine katıldı; 1503 ateşkesi bu kazancı tanıdı.",
   kaynak:"Visuotinė lietuvių enciklopedija 'Brianskas' — AYNEN: \"1500 užimtas Rusijos kariuomenės ir prijungtas prie Maskvos valstybės.\" · hassasiyet: YIL" },
 
-{ kimlik:"m-010616", t:"1516-08-24",
+{ taraflar: ["osmanli"], kimlik:"m-010616", t:"1516-08-24",
   k:"fetih",
   onem:2,
   dunya:1,
@@ -196,7 +196,7 @@ window.OLAYLAR_2S1019 = [
   d:"Koçhisar'da Kara Han'ı yenen Bıyıklı Mehmed Paşa Mardin'i kuşatırken çevredeki kaleleri Safevîlerden aldı: Musul, Ruha, Birecik ve Sincar ele geçirildi, İmâdiye ve öteki Kürt hâkimleri Osmanlı tâbiiyetini kabul etti. Mardin kalesi ise Paşa'nın Mercidâbık'tan dönüşünden sonra teslim alınacaktı.",
   kaynak:"TDV `biyikli-mehmed-pasa` — AYNEN: \"Bu arada Mardin muhasarası sürerken civardaki kalelerden Musul, Ruha, Birecik, Harput, Çermik, Ergani, Palu ve Sincar ele geçirildi.\" · \"Ayrıca İmadiye, Suran, Çapakçur, Palu, Atak, Sason hâkimleri de Osmanlı tâbiiyetini kabul ettiler.\" · hassasiyet: aralık, t üst sınır" },
 
-{ kimlik:"m-010773", bolge:1, t:"1523-06-06",
+{ taraflar: ["isvec"], kimlik:"m-010773", bolge:1, t:"1523-06-06",
   k:"siyaset",
   onem:2,
   dunya:2,
@@ -281,7 +281,7 @@ window.OLAYLAR_2S1019 = [
   d:"Hürmüz'ün 1622'de düşmesinden sonra da Cülfâr'da tutunan Portekizliler, Umman Ya'rubî imamı Nâsır b. Mürşid'in 1633'teki zaptıyla bölgeden çıkarıldı.",
   kaynak:"TDV `resulhayme` — AYNEN: \"Nâsır b. Mürşid'in 1633'te Culfâr'ı zaptetmesiyle\" · hassasiyet: YIL" },
 
-{ kimlik:"m-012882", t:"1686-09-30",
+{ taraflar: ["osmanli"], kimlik:"m-012882", t:"1686-09-30",
   k:"kayip",
   onem:1,
   dunya:1,
@@ -295,7 +295,7 @@ window.OLAYLAR_2S1019 = [
   d:"Mora Savaşı sırasında Venedik kuvvetleri 1686'da Dalmaçya iç kesimindeki Sin (Sinj) kalesini Osmanlılardan aldı; kale 1715 Osmanlı kuşatmasına da dayandı ve Venedik'te kaldı.",
   kaynak:"Hrvatska enciklopedija 'Sinj' — AYNEN: \"God. 1524–1686. nalazio se pod osmanskom vlašću, potom su ga preoteli Mlečani\" · hassasiyet: YIL" },
 
-{ kimlik:"m-012899", t:"1687-09-06",
+{ taraflar: ["osmanli"], kimlik:"m-012899", t:"1687-09-06",
   k:"kayip",
   onem:1,
   dunya:1,
@@ -309,7 +309,7 @@ window.OLAYLAR_2S1019 = [
   d:"Harşan bozgunundan çekilen Sarı Süleyman Paşa'nın ordusu 1 Eylül 1687'de Varadin'den geçti ve kaleyi Câfer Paşa'ya bıraktı; kısa süre sonra Varadin ile Bačka'daki Baç müttefik Habsburg kuvvetlerinin eline geçti. Karlofça'da Sava sınır kabul edilince Varadin Avusturya tarafında kaldı.",
   kaynak:"TDV `varadin` — AYNEN: \"Ardından burası müttefik güçlerin kontrolüne girdi.\" · hassasiyet: AY" },
 
-{ kimlik:"m-012903", t:"1687-09-26",
+{ taraflar: ["osmanli"], kimlik:"m-012903", t:"1687-09-26",
   k:"kayip",
   onem:1,
   dunya:1,
@@ -323,7 +323,7 @@ window.OLAYLAR_2S1019 = [
   d:"Harşan bozgunundan sonra Drava üzerindeki Ösek köprü kalesi 26 Eylül 1687'de Habsburg kuvvetlerine geçti. Slavonya'daki Osmanlı askerî varlığı ve Türk nüfusu 1686-1688 arasında tedricen çekildi; bölge Habsburg idaresine girdi.",
   kaynak:"Hrvatska enciklopedija 'Osijek' — AYNEN: \"Nakon oslobođenja od osmanske vlasti 26. IX. 1687.\" · hassasiyet: GÜN" },
 
-{ kimlik:"m-012904", t:"1687-09-30",
+{ taraflar: ["osmanli"], kimlik:"m-012904", t:"1687-09-30",
   k:"kayip",
   onem:1,
   dunya:1,
@@ -394,7 +394,7 @@ window.OLAYLAR_2S1019 = [
   d:"Kuzey Nijerya'yı 1900'de sömürge ilân eden İngiltere'nin valisi Lugard emirlikleri birer birer aldıktan sonra Sokoto ordusunu ağır bir yenilgiye uğrattı ve 15 Mart 1903'te başşehri işgal etti. Kaçan halife Tâhir'in Temmuz'da Burmi'de öldürülmesiyle halifeliğin siyasî hâkimiyeti sona erdi.",
   kaynak:"TDV `sokoto` — AYNEN: \"İngilizler Sokoto ordusunu ağır bir yenilgiye uğratarak şehri işgal ettiler (15 Mart 1903)\" · hassasiyet: GÜN" },
 
-{ kimlik:"m-017066", t:"1915-06-10",
+{ taraflar: ["osmanli"], kimlik:"m-017066", t:"1915-06-10",
   k:"kayip",
   onem:3,
   dunya:1,
@@ -408,7 +408,7 @@ window.OLAYLAR_2S1019 = [
   d:"Kızıldeniz'de Yemen kıyısındaki Kemeran Adası I. Dünya Savaşı sırasında 1915'te İngilizlerce işgal edildi ve Aden'den yönetilmeye başlandı.",
   kaynak:"Britannica 'Kamaran' — AYNEN: \"The British occupied the island in 1915, governing it from Aden.\" · hassasiyet: YIL" },
 
-{ kimlik:"m-017336", t:"1918-09-21",
+{ taraflar: ["osmanli"], kimlik:"m-017336", t:"1918-09-21",
   k:"kayip",
   onem:2,
   dunya:1,
@@ -422,7 +422,7 @@ window.OLAYLAR_2S1019 = [
   d:"Eylül 1918'de Allenby'nin Filistin cephesindeki büyük taarruzu Osmanlı 7. ve 8. ordularını dağıttı; Nablus İngilizlerin eline geçti ve şehirde dört asırlık Osmanlı hâkimiyeti sona erdi. Şehir 1920'ye kadar İngiliz askerî idaresinde kaldı.",
   kaynak:"TDV `nablus` — AYNEN: \"1918’de Filistin bölgesinin İngilizler’in eline geçmesiyle Nablus’ta Osmanlı hâkimiyeti sona erdi\" · hassasiyet: YIL" },
 
-{ kimlik:"m-017374", t:"1918-11-08",
+{ taraflar: ["osmanli"], kimlik:"m-017374", t:"1918-11-08",
   k:"kayip",
   onem:1,
   dunya:1,
@@ -436,7 +436,7 @@ window.OLAYLAR_2S1019 = [
   d:"Mondros Mütarekesi imzalandığında Musul Türk kuvvetlerinin elindeydi. İngilizler mütarekenin 7. maddesine dayanarak 8 (veya 10) Kasım 1918'de şehre girdi ve 15 Kasım'da Türk birlikleri vilâyetten çekilmek zorunda kaldı. Musul meselesi Lozan'da da çözülemedi ve 1926 Ankara Antlaşması'na kaldı.",
   kaynak:"TDV `musul--irak` — AYNEN: \"İngilizler … 8 (veya 10) Kasım 1918’de Musul’a girdi. 15 Kasım’da buradaki Türk kuvvetleri geri çekilmek zorunda kaldı\" · hassasiyet: GÜN" },
 
-{ kimlik:"m-016174", t:"1878-09-18",
+{ taraflar: ["osmanli"], kimlik:"m-016174", t:"1878-09-18",
   k:"kayip",
   onem:2,
   dunya:1,
@@ -456,7 +456,7 @@ window.OLAYLAR_2S1019 = [
 // ABİ MERKEZ bağıyla (CLAUDE.md boşluk merdiveni ⑤) açıkça anar. Çeviri borcu: 4 madde.
 // ---------------------------------------------------------------------
 
-{ kimlik:"m-009564", bolge:1, t:"1439-08-27",
+{ taraflar: ["osmanli"], kimlik:"m-009564", bolge:1, t:"1439-08-27",
   k:"fetih",
   onem:1,
   dunya:1,
@@ -471,7 +471,7 @@ window.OLAYLAR_2S1019 = [
   ic_not_d:"Hisarcık TDV'de bu olayda anılmıyor; bağ ABİ MERKEZ: Semendire (BEYANLI YAKLAŞIKLIK, atlas zinciri yerlesimler_zincir64.js). Takova (abi merkezi Rudnik, zincir kaynağı okunmadı) bu maddeye alınmadı.",
   kaynak:"TDV `semendire` — AYNEN: \"Topların kullanıldığı üç aylık bir kuşatmanın ardından şehir Osmanlılar tarafından alındı.\" (16 Rebîülevvel 843 / 27 Ağustos 1439) · TDV `murad-ii` — AYNEN: \"Semendire’yi zaptetti (16 Rebîülevvel 843 / 27 Ağustos 1439).\" · iki TDV maddesi aynı günü verir · ABİ MERKEZ: Semendire — Hisarcık için bağı gösteren kaynak yok, atlas kaydı · hassasiyet: GÜN (Semendire); Hisarcık BEYANLI YAKLAŞIKLIK" },
 
-{ kimlik:"m-009802", bolge:1, t:"1458-08-06",
+{ taraflar: ["osmanli"], kimlik:"m-009802", bolge:1, t:"1458-08-06",
   k:"fetih",
   onem:1,
   dunya:1,
@@ -486,7 +486,7 @@ window.OLAYLAR_2S1019 = [
   ic_not_d:"Sikyon TDV `gordus`ta anılmıyor; bağ ABİ MERKEZ: Gördüs (Korint) (BEYANLI YAKLAŞIKLIK, atlas zinciri yerlesimler_zincir64.js).",
   kaynak:"TDV `gordus` — AYNEN: \"barış yoluyla şehri aldı (6 Ağustos 1458)\" · \"üç aylık bir kuşatmadan sonra\" · ABİ MERKEZ: Gördüs (Korint) — Sikyon için bağı gösteren kaynak yok, atlas kaydı · hassasiyet: GÜN (Gördüs); Sikyon BEYANLI YAKLAŞIKLIK" },
 
-{ kimlik:"m-009813", bolge:1, t:"1459-06-20",
+{ taraflar: ["osmanli"], kimlik:"m-009813", bolge:1, t:"1459-06-20",
   k:"fetih",
   onem:1,
   dunya:1,
@@ -501,7 +501,7 @@ window.OLAYLAR_2S1019 = [
   ic_not_d:"Hisarcık TDV'de bu olayda anılmıyor (TDV `semendire` Hisarcık'ı yalnız XVI. yüzyıl yol güzergâhında anar); bağ ABİ MERKEZ: Semendire (BEYANLI YAKLAŞIKLIK, atlas zinciri). Takova (abi merkezi Rudnik, zincir kaynağı okunmadı) bu maddeye alınmadı.",
   kaynak:"TDV `semendire` — AYNEN: \"20 Haziran 1459’da Lazar Brankoviç’in dul eşi Helena kaleyi Osmanlılar’a teslim etti.\" · ABİ MERKEZ: Semendire — Hisarcık için bağı gösteren kaynak yok, atlas kaydı · hassasiyet: GÜN (Semendire); Hisarcık BEYANLI YAKLAŞIKLIK" },
 
-{ kimlik:"m-010010", bolge:1, t:"1475-06-06",
+{ taraflar: ["osmanli"], kimlik:"m-010010", bolge:1, t:"1475-06-06",
   k:"fetih",
   onem:1,
   dunya:1,
@@ -515,7 +515,7 @@ window.OLAYLAR_2S1019 = [
   ic_not_ham_d:"Dört günlük kuşatmadan sonra Kefe Ahmed Paşa'ya teslim oldu, Mengli Giray Osmanlı sultanının tâbiliğini kabul etti. Kırım hanlarını metbû tanıyan Çerkez kabilelerinin yurdu olan Soçi, Tuapse ve Maykop çevresi atlasta bu tarihten itibaren Kırım Hanlığı'na gevşek himaye olarak bağlı gösterilir.", d:"Dört günlük kuşatmadan sonra Kefe Ahmed Paşa'ya teslim oldu, Mengli Giray Osmanlı sultanının tâbiliğini kabul etti. Kırım hanlarını metbû tanıyan Çerkez kabilelerinin yurdu olan Soçi, Tuapse ve Maykop çevresi haritada bu tarihten itibaren Kırım Hanlığı'na gevşek himaye olarak bağlı gösterilir.",
   ic_not_d:"TDV Soçi, Tuapse, Maykop adlarını anmıyor; TDV `kirim` Çerkez kabilelerini yalnız 'Kabartay' bağlamında ve tarihsiz anar. Himaye pencerelerinin başı (1475-06-06) Emre kararı D (13 Eyl 2026) atlas modelidir — BEYANLI YAKLAŞIKLIK.",
   kaynak:"TDV `mehmed-ii` — AYNEN: \"Dört günlük muhasaradan sonra Kefe şehri Ahmed Paşa’ya teslim oldu (1 Safer 880 / 6 Haziran 1475).\" · TDV `kirim` — AYNEN: \"Ahmed Paşa ile bir anlaşma yaparak Osmanlı sultanının tâbiliğini kabul etti.\" · \"Daha güneyde Kabartay’da Çerkez kabileleri de Kırım hanlarını metbû tanırlardı.\" (tarihsiz) · hassasiyet: GÜN (Kefe); Çerkezya kıyısı BEYANLI YAKLAŞIKLIK" },
-{ kimlik:"m-008356", bolge:1, t:"1344-03-26",
+{ taraflar: ["kastilya", "merini"], kimlik:"m-008356", bolge:1, t:"1344-03-26",
   k:"fetih",
   onem:2,
   dunya:2,

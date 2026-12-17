@@ -80,12 +80,12 @@ window.KRONOLOJI_BALKAN = [
 // ZETA PRENSLİĞİ (1356-1514)
 // ═══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-008528", t:"1356-01-01", b:"Balšić ailesi Sırp Krallığı'nın dağılmasında bağımsızlaştı", tur:"kurulus",
+{ taraflar: ["zeta", "sirbistan-nemanjic"], kimlik:"m-008528", t:"1356-01-01", b:"Balšić ailesi Sırp Krallığı'nın dağılmasında bağımsızlaştı", tur:"kurulus",
   onem:5, dunya:1, kapsam:"ic", etiket:["kurulus","siyaset","konu-siyasi"], yer_id:"", kapsam_genis:true,
   d:"Sırp Krallığı'nın 1355'te Stefan Duşan'ın ölümüyle çözülmeye başlamasından yararlanan Balšić ailesi, Zeta bölgesinde bağımsız bir hâkimiyet kurdu. TDV'nin karadag maddesi bu süreci XI. yüzyıldan (Zeta adının doğuşu, 1077 krallık, 1189 Sırp hâkimiyeti ve 'Crna Gora' adının ilk kullanımı) başlatıyor ama Balšić hanedanının kendisi hakkında ayrıntı vermiyor; hanedanın kuruluşu standart akademik kaynağa dayanıyor.",
   kaynak:"TDV `karadag`: '1189 yılında Sırbistan hâkimiyetini sağlamlaştırdı... Sırbistan XIII. yüzyılın ikinci yarısında çözülmeye başladığında Zeta büyük oranda bağımsızlığını elde etti.' Balšić hanedanının kuruluş tarihi: J.V.A. Fine, The Late Medieval Balkans, University of Michigan Press, 1994." },
 
-{ kimlik:"m-008835", t:"1385-01-01", b:"Osmanlı ile ilk çarpışma", tur:"savas",
+{ taraflar: ["zeta", "osmanli"], kimlik:"m-008835", t:"1385-01-01", b:"Osmanlı ile ilk çarpışma", tur:"savas",
   onem:3, dunya:1, kapsam:"dis", etiket:["savas","konu-askeri"], yer_id:"", kapsam_genis:true,
   d:"Osmanlı akıncı kuvvetleriyle Zeta arasındaki ilk çatışma bu yılda yaşandı; TDV bunu tek cümleyle geçiyor ama Osmanlı'nın Balkanlar'daki genişlemesinin Zeta'ya ilk kez fiilen değdiği an olarak önemlidir.",
   kaynak:"TDV `karadag`: 'Osmanlılar'la ilk çarpışma 1385'te gerçekleşti.'" },
@@ -110,7 +110,7 @@ window.KRONOLOJI_BALKAN = [
   d:"İstanbul Antlaşması'yla (1479) uzun kuşatmanın ardından Venedik, İşkodra'yı Osmanlı'ya bıraktı. Zeta'nın en büyük komşu şehri artık doğrudan Osmanlı elindeydi; bu, Osmanlı'nın Zeta'yı kıskaca alan son adımlarından biriydi ve on beş yıl sonraki fethin zeminini hazırladı.",
   kaynak:"Yerel veri (data/yerlesimler.js, İşkodra kaydı: s:[{f:1281-01-01,t:1479-01-25,d:venedik}]) + standart akademik kaynak (Fine, 1994) — TDV `karadag` bu olayı doğrudan anmıyor." },
 
-{ kimlik:"m-010118", t:"1482-01-01", b:"İvan Crnojević merkezi Cetine'ye taşıdı", tur:"baskent",
+{ taraflar: ["crnojevic-zetasi", "zeta"], kimlik:"m-010118", t:"1482-01-01", b:"İvan Crnojević merkezi Cetine'ye taşıdı", tur:"baskent",
   onem:4, dunya:1, kapsam:"ic", etiket:["idari","konu-idari"], yer_id:"Cetinje",
   d:"Osmanlı baskısı karşısında savunması daha kolay bir konum arayan İvan Crnojević, sarayını Obod'dan Lovćen Dağı eteğindeki Cetinje ovasına taşıdı.",
   kaynak:"Yerel veri (data/yerlesimler.js, Cetinje kaydı: kur:'1482-01-01') + standart akademik kaynak — TDV `karadag` tarih vermiyor." },
@@ -150,7 +150,7 @@ window.KRONOLOJI_BALKAN = [
   d:"Crnojevići'nin direnişi kırıldıktan sonra Zeta, ayrı bir sancak olarak değil, İşkodra Sancağı'nın bir parçası olarak Osmanlı idaresine katıldı.",
   kaynak:"TDV `karadag`: 'Fakat bu durum direnme güçlerini kaybetmeleriyle sona erdi. Burası İşkodra sancağının bir parçası haline getirildi...'" },
 
-{ kimlik:"m-010555", t:"1514-01-01", b:"İskender Bey yönetiminde Karadağ ayrı bir sancak olarak kuruldu — Zeta'nın sonu", tur:"son",
+{ taraflar: ["osmanli"], kimlik:"m-010555", t:"1514-01-01", b:"İskender Bey yönetiminde Karadağ ayrı bir sancak olarak kuruldu — Zeta'nın sonu", tur:"son",
   onem:5, dunya:2, kapsam:"dis", etiket:["kurulus","idari","konu-siyasi","konu-idari"], yer_id:"", kapsam_genis:true,
   d:"Crnojevići soyundan gelen ve daha önce İstanbul'da İslam'a girip İskender adını almış olan Stanko Crnojević, Zeta'dan daha küçük bir alanı kapsayan Karadağ Sancağı'nın ilk sancakbeyi oldu. Böylece hem Zeta'nın siyasi varlığı hem Crnojević hanedanının bağımsız hükümdarlığı sona erdi.",
   kaynak:"TDV `karadag`: '1514'te Crnojevići'nin soyundan gelen ve Osmanlı eğitimi almış olan İskender Bey'in idaresinde Zeta'dan daha küçük olan Karadağ kesimi ayrı bir sancak şeklinde teşkil edildi.'" },
@@ -250,7 +250,7 @@ window.KRONOLOJI_BALKAN = [
   d:"Petar II'nin 1846'da Cetinje'de yazdığı dramatik şiiri, 1847 Şubat'ında Viyana'da basıldı. Karadağlıların Osmanlı'ya karşı direnişini konu alan eser, Güney Slav edebiyatının en etkili yapıtlarından biri sayılır ve Karadağ millî kimliğinin edebî temel taşı hâline geldi.",
   kaynak:"Branimir Anzulović, Heavenly Serbia (NYU Press 1999) https://archive.org/details/heavenlyserbiafr00anzu: 'Gorski vijenac ... first published in 1847'; Leopold Auburger, Hrvatski jezik i serbokroatizam (2009): 'najprije objavljen 1847. god. u Beču'; Miklošičev zbornik (1992): Njegoš Ekim 1846-Şubat 1847 Viyana — okunan: 1847 (yıl) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
-{ kimlik:"m-015528", t:"1852-01-01", b:"II. Danilo dinî unvanı bırakıp laik kalıtsal prensliğe dönüştü", tur:"bolunme",
+{ taraflar: ["karadag"], kimlik:"m-015528", t:"1852-01-01", b:"II. Danilo dinî unvanı bırakıp laik kalıtsal prensliğe dönüştü", tur:"bolunme",
   onem:5, dunya:3, kapsam:"dis", etiket:["siyaset","kurulus","konu-siyasi"], yer_id:"Cetinje",
   d:"Vladika II. Danilo, evlenmek isteyerek ruhban sınıfından ayrıldı ve piskopos-prensliği laik, kalıtsal bir prensliğe dönüştürdü; Osmanlı ile tâbilik bağlarını resmen kesti.",
   kaynak:"TDV `karadag`: 'II. Danilo'nun (1852-1860) Osmanlı hükümetiyle tâbilik bağlarını kesmesi, Osmanlılar'a karşı baş gösteren hareketlenmeler üzerine Ömer Paşa kumandasındaki bir ordu Karadağ'a girdi.'" },
@@ -270,7 +270,7 @@ window.KRONOLOJI_BALKAN = [
   d:"Kırım Harbi'ni bitiren Paris Kongresi'ne başvuran Karadağlılar istiklallerinin tanınmasını istedi; kongre karar almadı — bağımsızlık ancak 1878'de gelecekti.",
   kaynak:"TDV `karadag`: 'Kırım Harbi sonrasında toplanan Paris Kongresi'ne başvuran Karadağlılar... istiklâllerinin tasdikini... istedilerse de bu hususta herhangi bir karar alınmadı.'" },
 
-{ kimlik:"m-015643", t:"1858-05-13", b:"Grahova Savaşı — Osmanlı kuvvetleri yenildi", tur:"savas",
+{ taraflar: ["karadag", "osmanli"], kimlik:"m-015643", t:"1858-05-13", b:"Grahova Savaşı — Osmanlı kuvvetleri yenildi", tur:"savas",
   onem:4, dunya:2, kapsam:"dis", etiket:["savas","konu-askeri"], yer_id:"", kapsam_genis:true,
   d:"Karadağ Prensi Danilo'nun kardeşi Voyvoda Mirko Petrović-Njegoš komutasındaki kuvvetler, Hüseyin Paşa'nın ordusunu Grahova'da ağır yenilgiye uğrattı. Gün kaynaklar arasında tartışmalı (28 Nisan-1 Mayıs ya da 11-13 Mayıs); mevcut gömülü veri korundu.",
   kaynak:"TDV `karadag`: 'Hüseyin Paşa kuvvetleri Grahova'da Karadağlılar'a mağlûp oldu.' Komutan adı: standart akademik kaynak, GÜN KESİN DEĞİL." },
@@ -306,7 +306,7 @@ window.KRONOLOJI_BALKAN = [
   d:"93 Harbi'ni bitiren Ayastefanos Antlaşması'yla Osmanlı, Karadağ'ın bağımsızlığını ilk kez kabul etti; antlaşma dört ay sonra Berlin'de yeniden ele alınacaktı.",
   kaynak:"TDV `ayastefanos-antlasmasi` genel metni + kronoloji_sirbistan.js (1878-03-03, dunya:3) ile eşleştirildi." },
 
-{ kimlik:"m-016167", t:"1878-07-13", b:"Berlin Kongresi — bağımsızlık kesinleşti, topraklar genişledi", tur:"toprak-kazanc",
+{ taraflar: ["karadag"], kimlik:"m-016167", t:"1878-07-13", b:"Berlin Kongresi — bağımsızlık kesinleşti, topraklar genişledi", tur:"toprak-kazanc",
   onem:5, dunya:4, kapsam:"dis", etiket:["antlasma","kurulus","konu-askeri","konu-siyasi","konu-diplomasi"], yer_id:"Berlin",
   d:"Berlin Antlaşması, Karadağ'ın bağımsızlığını uluslararası düzeyde kesin tescil etti; genişletilmiş sınırlardaki Müslüman halk buraları büyük ölçüde terk etti.",
   kaynak:"TDV `karadag`: '1878 Berlin Kongresi'nde Karadağ istiklâlini kazandı.' dunya: kronoloji_sirbistan.js ile eşleştirildi (dunya:4)." },
@@ -321,7 +321,7 @@ window.KRONOLOJI_BALKAN = [
   d:"1905 Rus Devrimi'nin dalgasıyla halkın baskısı sonucu Prens Nikola 222 maddelik ilk yazılı anayasayı ilan etti; Karadağ meşruti monarşiye dönüştü, Cetinje'de ilk parlamento açıldı.",
   kaynak:"bulunamadı — TDV `karadag` anayasadan bahsetmiyor; dayanak: standart akademik kaynak (worldstatesmen.org anayasa metni, Karadağ Meclisi resmî tarihçesi)." },
 
-{ kimlik:"m-016776", t:"1910-08-28", b:"I. Nikola kral ilan edildi — prenslik krallığa dönüştü", tur:"hukumdar",
+{ taraflar: ["karadag"], kimlik:"m-016776", t:"1910-08-28", b:"I. Nikola kral ilan edildi — prenslik krallığa dönüştü", tur:"hukumdar",
   onem:4, dunya:2, kapsam:"ic", etiket:["hukumdar","konu-hanedan"], yer_id:"Cetinje",
   d:"Hükümdarlığının 50. yılında Nikola I kendini kral ilan etti; Karadağ Prensliği Karadağ Krallığı'na dönüştü.",
   kaynak:"Darko Dukovski, Povijest srednje i jugoistočne Europe II: 'Godine 1910. Crna Gora je proglašena ustavnom monarhijom s kraljem Nikolom I.'; Istočni Jadran. Povijesni atlas (2017): 'proglasila se kraljevinom 1910'; Srkulj Pregled opće i hrvatske povijesti (1912): '1910. prozove se kraljem' — okunan: 1910 (yıl) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
@@ -341,7 +341,7 @@ window.KRONOLOJI_BALKAN = [
   d:"Balkan devletlerinin ortak notasına cevap alınamaması üzerine, en küçük ama en hazır müttefik Karadağ, 8 Ekim 1912'de savaş ilan ederek I. Balkan Savaşı'nı fiilen başlattı.",
   kaynak:"TDV `balkan-savasi`: '(8 Ekim 1912 - 29 Eylül 1913)' + yerel veri (data/devletler.js `karadag`, data/olaylar_ek10.js). dunya: kronoloji_sirbistan.js ile hizalandı." },
 
-{ kimlik:"m-017410", t:"1918-11-26", b:"Podgorica Meclisi Sırbistan'la birleşmeyi oyladı — Karadağ Krallığı sona erdi", tur:"son",
+{ taraflar: ["karadag", "shs-devleti"], kimlik:"m-017410", t:"1918-11-26", b:"Podgorica Meclisi Sırbistan'la birleşmeyi oyladı — Karadağ Krallığı sona erdi", tur:"son",
   onem:5, dunya:3, kapsam:"dis", etiket:["son","siyaset","konu-siyasi"], yer_id:"Podgorica",
   d:"Avusturya-Macaristan işgaline uğrayan ve kralı sürgüne giden Karadağ'da, Podgorica'da toplanan olağanüstü meclis Kral Nikola'yı tahttan indirip Sırbistan Krallığı ile koşulsuz birleşmeyi oyladı.",
   kaynak:"Yerel veri (data/devletler.js `karadag`, t:'1918-11-26') + kronoloji_sirbistan.js (1918-12-01, dunya:3) ile hizalandı." },
@@ -351,7 +351,7 @@ window.KRONOLOJI_BALKAN = [
 // künye: bulgar-carligi
 // ═══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-006107", t:"1185-01-01", b:"Asen kardeşler Bizans'a isyan etti — İkinci Bulgar İmparatorluğu kuruldu", tur:"kurulus",
+{ taraflar: ["bulgar-carligi", "bizans"], kimlik:"m-006107", t:"1185-01-01", b:"Asen kardeşler Bizans'a isyan etti — İkinci Bulgar İmparatorluğu kuruldu", tur:"kurulus",
   onem:5, dunya:3, kapsam:"dis", etiket:["kurulus","siyaset","askeri","konu-askeri","konu-siyasi","konu-isyan"],
   yer_id:"Tırnova",
   d:"Bolyar Petar ve Asen kardeşler Tırnova çevresinde ayaklanarak Bizans idaresine son verdi ve Kuzey Bulgaristan'ı ele geçirdi. 1186'da Bizans imparatoru barışa zorlandı, 1187'de de yeni Bulgar devletini resmen tanıdı.", ic_not_d:"Bu tarih devletler.js'teki `bulgar-carligi` künyesinin f: tarihidir.",
@@ -363,7 +363,7 @@ window.KRONOLOJI_BALKAN = [
   d:"Kaloyan (1197-1207) Kıpçak müttefikleriyle birlikte İstanbul'u 1204'te ele geçiren IV. Haçlı Seferi'nin Latin İmparatorluğu ordusunu Edirne yakınlarında ağır bir bozguna uğrattı; İmparator I. Baldwin esir düştü ve Tırnova'da hapiste öldü. Zafer, henüz yeni kurulmuş Latin İmparatorluğu'nun Balkanlar'daki genişlemesini durdurdu ve Bulgar Çarlığı'nı bölgenin en güçlü devleti hâline getirdi.",
   kaynak:"TDV `bulgaristan` genel anlatısı Kaloyan'ın 'eski toprakları geri aldığını' belirtiyor, ayrıntı vermiyor; tam tarih ve olay akademik kaynaktan: J.V.A. Fine, The Late Medieval Balkans, University of Michigan Press, 1994." },
 
-{ kimlik:"m-006837",yer_id:"Klokotnitsa",  t:"1230-03-09", b:"Klokotnitsa Zaferi — II. İvan Asen döneminde en geniş sınırlara ulaşıldı", tur:"toprak-kazanc",
+{ taraflar: ["bulgar-carligi"], kimlik:"m-006837",yer_id:"Klokotnitsa",  t:"1230-03-09", b:"Klokotnitsa Zaferi — II. İvan Asen döneminde en geniş sınırlara ulaşıldı", tur:"toprak-kazanc",
   onem:5, dunya:3, kapsam:"dis", etiket:["askeri","toprak-kazanc","konu-askeri"],
   yer_id:"", kapsam_genis:true,
   d:"II. İvan Asen (1218-1241), Epir Despotu Theodoros Angelos'un ordusunu Klokotnitsa'da yenilgiye uğratarak Makedonya ve Trakya'nın büyük bölümünü ele geçirdi; Bulgar Çarlığı Adriyatik'ten Karadeniz'e, Tuna'dan Ege'ye uzanan en geniş sınırlarına ulaştı.", ic_not_d:"Bu tarih devletler.js `bulgar-carligi` künyesinde zaten kayıtlı.",
@@ -388,7 +388,7 @@ window.KRONOLOJI_BALKAN = [
   d:"Osmanlı akıncı kuvvetleri, İvan Aleksandır'ın ölümünden sonra parçalanmış Bulgar topraklarının komşusu olan Sırp beyliklerini Meriç kıyısında ağır bir yenilgiye uğrattı; bu bozgun Bulgar knezliklerinin de Osmanlı'ya haraca bağlanmasının önünü açtı.", ic_not_d:"dunya puanı kronoloji_sirbistan.js'teki aynı olayla eşleştirildi (TDV `sirbistan` üzerinden).",
   kaynak:"TDV İslâm Ansiklopedisi, «sirbistan» (islamansiklopedisi.org.tr/sirbistan) [yalnız yıl teyitli; gün teyitsiz]" },
 
-{ kimlik:"m-008681", t:"1371-01-01", b:"İvan Aleksandır'ın ölümü — devlet Tırnova ve Vidin çarlıklarına bölündü", tur:"bolunme",
+{ taraflar: ["bulgar-carligi", "vidin-carligi"], kimlik:"m-008681", t:"1371-01-01", b:"İvan Aleksandır'ın ölümü — devlet Tırnova ve Vidin çarlıklarına bölündü", tur:"bolunme",
   onem:5, dunya:2, kapsam:"ic", etiket:["siyaset","bolunme","konu-siyasi","konu-kisiler"],
   yer_id:"Tırnova",
   d:"İvan Aleksandır'ın (1331-1371) ölümüyle çarlık, oğulları arasında Tırnova (İvan Şişman) ve Vidin (İvan Sratsimir) çarlıkları olarak ikiye bölündü; bu bölünme Osmanlı ilerleyişine karşı ortak bir cephe kurulmasını imkânsızlaştırdı ve fethi hızlandırdı.", ic_not_d:"Tarih devletler.js `bulgar-carligi` künyesiyle birebir eşleşiyor.",
@@ -406,7 +406,7 @@ window.KRONOLOJI_BALKAN = [
   d:"1388-1389 kışında yürütülen Osmanlı seferi sırasında Şumnu, halkının kale anahtarlarını teslim etmesiyle çatışmasız ele geçirildi; kumandan Çandarlı Ali Paşa'ydı.", ic_not_d:"Tarih yerlesimler.js'teki Şumnu kaydıyla (s: bulgaristan biter 1388-01-01) örtüşüyor.",
   kaynak:"TDV `sumnu`: 790-791 (1388-1389) kışında şehrin kale anahtarlarının halk tarafından teslim edildiği, Çandarlı Ali Paşa'nın kaleyi savaşsız aldığı belirtiliyor." },
 
-{ kimlik:"m-008963", t:"1393-06-17", b:"Tırnova'nın düşüşü — Bulgar Krallığı'na son verildi", tur:"toprak-kayip",
+{ taraflar: ["bulgar-carligi", "osmanli"], kimlik:"m-008963", t:"1393-06-17", b:"Tırnova'nın düşüşü — Bulgar Krallığı'na son verildi", tur:"toprak-kayip",
   ic_not_t:"eski gün 1393-07-17 TDV'de yok; TDV «Tırnova (Bulgaristan)» ve «Bayezid I» (ham metin 14 Ekim 2026 okundu) 17 Haziran 1393 der — 14 Ekim 2026 Emre kararı (TEYIT-KARAR-1014), yerleşim uçlarıyla birlikte kaydırıldı.",
   onem:5, dunya:4, kapsam:"dis", etiket:["askeri","toprak-kayip","konu-askeri"],
   yer_id:"Tırnova",
@@ -419,13 +419,13 @@ window.KRONOLOJI_BALKAN = [
   d:"Yıldırım Bayezid, Eflak seferindeki Rovine baskınının ardından Niğbolu kalesini de ele geçirdi; bazı anonim Bulgar kroniklerine göre fetih 3 Haziran 1395'te gerçekleşti. Bir yıl sonra bu kale, Haçlı ordusunun bozguna uğratıldığı meydan savaşına sahne olacaktır.",
   kaynak:"TDV `nigbolu`: 'Bazı anonim Bulgar kronikleri bu fethin 3 Haziran 1395'te gerçekleştiğini belirtir.'" },
 
-{ kimlik:"m-009013", t:"1396-09-25", b:"Niğbolu — Avrupa'nın son büyük haçlı seferi bozguna uğradı", tur:"savas",
+{ taraflar: ["osmanli", "macaristan"], kimlik:"m-009013", t:"1396-09-25", b:"Niğbolu — Avrupa'nın son büyük haçlı seferi bozguna uğradı", tur:"savas",
   onem:5, dunya:4, kapsam:"dis", etiket:["askeri","konu-askeri"],
   yer_id:"Niğbolu",
   d:"Macar Kralı Sigismund önderliğindeki uluslararası Haçlı ordusu, Yıldırım Bayezid komutasındaki Osmanlı kuvvetlerine Niğbolu önlerinde ağır bir yenilgiye uğradı; bu zafer Osmanlı'nın Bulgar topraklarındaki hâkimiyetini kalıcılaştırdı.", ic_not_d:"Bu maddedeki dunya değeri kronoloji_bizans.js ile eşleştirildi (dunya:4); kronoloji_macaristan.js AYNI olaya dunya:3 veriyor — iki dosya arasında ÇELİŞKİ var, koordinatöre bildirilir.",
   kaynak:"TDV `nigbolu`: '21 Zilhicce 798 / 25 Eylül 1396' tarihinde Sigismund'un Haçlı ordusunun bozguna uğratıldığı belirtiliyor." },
 
-{ kimlik:"m-009017", t:"1396-10-01", b:"Vidin'in düşüşü — Bulgar Çarlığı sona erdi", tur:"son",
+{ taraflar: ["vidin-carligi", "osmanli"], kimlik:"m-009017", t:"1396-10-01", b:"Vidin'in düşüşü — Bulgar Çarlığı sona erdi", tur:"son",
   onem:5, dunya:3, kapsam:"dis", etiket:["askeri","son","konu-askeri","konu-siyasi"],
   yer_id:"Vidin",
   d:"Niğbolu zaferinin ardından Yıldırım Bayezid, İvan Sratsimir'i Bursa'ya götürüp Vidin Prensliği'ni doğrudan imparatorluğa kattı; Bulgar Çarlığı'nın son parçası da böylece ortadan kalktı. Bu tarihten 1878'e (Berlin Antlaşması) kadar 482 yıl boyunca ayrı bir Bulgar devleti yoktur.", ic_not_d:"Tarih yerlesimler.js ve devletler.js kayıtlarıyla birebir eşleşiyor.",
@@ -437,55 +437,55 @@ window.KRONOLOJI_BALKAN = [
 // Bulgar halkının önemli olayları d: metninde bu açıklamayla yazıldı.
 // ═══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-009619", t:"1444-11-10", b:"Varna Savaşı — Haçlı ordusu Bulgaristan topraklarında bozguna uğradı", tur:"savas",
+{ taraflar: ["osmanli", "macaristan"], kimlik:"m-009619", t:"1444-11-10", b:"Varna Savaşı — Haçlı ordusu Bulgaristan topraklarında bozguna uğradı", tur:"savas",
   onem:2, dunya:4, kapsam:"dis", etiket:["askeri","konu-askeri"],
   yer_id:"Varna",
   d:"II. Murad, Macar-Leh Kralı Ulászló/Władysław önderliğindeki Haçlı ordusunu Varna önlerinde imha etti; kral savaş meydanında öldürüldü. Bu tarihte Bulgaristan'ın kendi devleti yoktur — savaş, Osmanlı'nın Balkanlar'daki Bulgar topraklarını içeren hâkimiyetinin kalıcılığını garanti etti. TDV maddesi bunu doğrudan 'Osmanlıların Bulgaristan'daki geleceğini garanti altına aldı' diye özetliyor.",
   kaynak:"TDV `varna`: Osmanlı zaferinin 'Osmanlıların Bulgaristan'daki geleceğini garanti altına aldığı' belirtiliyor." },
 
-{ kimlik:"m-012920", t:"1688-09-01", b:"Chiprovtsi (Kiprovça) İsyanı — Katolik Bulgarların ayaklanması", gun:"Eylül 1688", tur:"isyan",
+{ taraflar: ["osmanli"], kimlik:"m-012920", t:"1688-09-01", b:"Chiprovtsi (Kiprovça) İsyanı — Katolik Bulgarların ayaklanması", gun:"Eylül 1688", tur:"isyan",
   onem:3, dunya:2, kapsam:"ic", etiket:["sosyal","isyan","din","konu-isyan","konu-din","konu-sosyal"],
   yer_id:"", kapsam_genis:true,
   d:"Kuzeybatı Bulgaristan'daki Katolik maden işçisi topluluğu Chiprovtsi merkezli olarak, Habsburg'un Belgrad'ı ele geçirmesinin (1688) yarattığı umutla Osmanlı'ya karşı ayaklandı; isyan hızla bastırıldı, kasaba yakıldı ve halkının önemli bölümü Eflak ve Habsburg topraklarına göç etti. Bu dönemde ayrı bir Bulgar devleti yoktur; isyan Bulgar halkının Osmanlı idaresine karşı direncinin nadir örneklerinden biridir.", ic_not_d:"Gün kesin değil, ay YYYY-09-01 olarak işaretlendi.",
   kaynak:"Bozhidar Dimitrov, The Bulgarians in 1688: The Chiprovtsi Uprising and Its Repercussions (Sofia Press 1988), archive.org/details/BulgariansIn1688ChiprovtsiUprisingAndItsRepercussionsInTheBalkans (tam metin okundu) — okunan: 1688 (yıl) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
-{ kimlik:"m-013731", t:"1762-01-01", b:"Paisiy Hilendarski 'Slav-Bulgar Tarihi'ni yazdı — millî uyanışın başlangıcı", tur:"siyaset",
+{ taraflar: ["osmanli"], kimlik:"m-013731", t:"1762-01-01", b:"Paisiy Hilendarski 'Slav-Bulgar Tarihi'ni yazdı — millî uyanışın başlangıcı", tur:"siyaset",
   onem:4, dunya:2, kapsam:"ic", etiket:["kultur","sosyal","konu-siyasi","konu-kultur","konu-sosyal"],
   yer_id:"", kapsam_genis:true,
   d:"Athos'taki Hilandar Manastırı keşişi Paisiy, 'İstoriya Slavyanobolgarskaya' adlı eserinde Bulgar halkına kendi tarihini ve dilini hatırlatarak Yunan kültürel asimilasyonuna karşı millî bilinci uyandırdı; bu eser modern Bulgar Millî Uyanışı'nın (Bılgarsko vızrazhdane) sembolik başlangıcı sayılır.", ic_not_d:"Gün belirtilmiyor, YYYY-01-01.",
   kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/bulgaria_(Enciclopedia-Italiana)/) — okunan: 1762 (yıl; Paisij 'Istorija slavenobălgarskaja') [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
-{ kimlik:"m-015210",yer_id:"Gabrovo",  t:"1835-01-02", b:"Aprilov Mektebi (Gabrovo) açıldı — ilk modern Bulgar okulu", tur:"siyaset",
+{ taraflar: ["osmanli"], kimlik:"m-015210",yer_id:"Gabrovo",  t:"1835-01-02", b:"Aprilov Mektebi (Gabrovo) açıldı — ilk modern Bulgar okulu", tur:"siyaset",
   onem:3, dunya:1, kapsam:"ic", etiket:["bilim","sosyal","islahat","konu-siyasi","konu-bilim","konu-egitim","konu-islahat","konu-sosyal"],
   yer_id:"", kapsam_genis:true,
   d:"Tüccar Vasil Aprilov'un girişimiyle Gabrovo'da açılan bu okul, Bulgar dilinde ve Batı tarzı müfredatla eğitim veren ilk modern Bulgar okuludur; Millî Uyanış döneminin eğitim seferberliğinin başlangıç noktası kabul edilir ve model kısa sürede diğer Bulgar kasabalarına yayıldı.",
   kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/bulgaria_(Enciclopedia-Italiana)/) — okunan: 1835 (yıl; Aprilov Gabrovo'da ilk Bulgar okulu) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
-{ kimlik:"m-015691", t:"1860-04-03", b:"Bulgar-Rum kilise ayrılığı fiilen başladı", tur:"din",
+{ taraflar: ["osmanli"], kimlik:"m-015691", t:"1860-04-03", b:"Bulgar-Rum kilise ayrılığı fiilen başladı", tur:"din",
   onem:4, dunya:2, kapsam:"ic", etiket:["din","sosyal","konu-din","konu-sosyal"],
   yer_id:"İstanbul",
   d:"Paskalya günü İstanbul'daki Bulgar kilisesinde papaz İlarion Makariopolski, âyin sırasında Rum Patriği'nin adını anmayı reddederek Bulgar cemaatinin Fener Rum Patrikhânesi'nden fiilen ayrılışını başlattı; bu hareket on yıl sonra Eksarhlık fermanıyla resmîleşecektir.",
   kaynak:"Mercia MacDermott, A History of Bulgaria 1393-1885 (1962), archive.org/details/historyofbulgari0000merc (içindekiler okundu: 'Easter Day, 1860'); Church and the Eastern Empire (1888): 'In 1860 an agitation commenced on the part of the Bulgarian church' — okunan: 1860 (Paskalya günü, gün yazılmadı) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
-{ kimlik:"m-015815", t:"1864-10-01", b:"Midhat Paşa Tuna Vilâyeti valisi oldu — reform dönemi başladı", tur:"siyaset",
+{ taraflar: ["osmanli"], kimlik:"m-015815", t:"1864-10-01", b:"Midhat Paşa Tuna Vilâyeti valisi oldu — reform dönemi başladı", tur:"siyaset",
   onem:4, dunya:2, kapsam:"dis", etiket:["idari","ekonomi","islahat","konu-siyasi","konu-idari","konu-ekonomi","konu-islahat"],
   yer_id:"Rusçuk",
   d:"Silistre, Vidin ve Niş eyaletlerinin birleştirilmesiyle bugünkü Bulgaristan'ın büyük bölümünü kapsayan Tuna Vilâyeti kuruldu; merkezi Rusçuk olan bu vilâyette vali Midhat Paşa yol yapımı, tarım kredisi sandıkları (sonradan Ziraat Bankası) ve Osmanlı'nın ilk vilâyet gazetesi 'Tuna'yı (Mart 1865, Türkçe-Bulgarca) hayata geçirdi. Bu vilâyet modeli, Bulgaristan Prensliği'nin 1878'de devraldığı idari altyapının temelini oluşturdu.",
   kaynak:"TDV `midhat-pasa`: Ekim 1864'te Tuna vilâyetine ... vali tayin edildi ... Mart 1865'te Türkçe ve Bulgarca Tuna gazetesi yayımlanmaya başladı." },
 
-{ kimlik:"m-015947", t:"1870-03-11", b:"Bulgar Eksarhlığı kuruldu — Bulgar kilisesi bağımsızlığını kazandı", tur:"din",
+{ taraflar: ["osmanli"], kimlik:"m-015947", t:"1870-03-11", b:"Bulgar Eksarhlığı kuruldu — Bulgar kilisesi bağımsızlığını kazandı", tur:"din",
   onem:5, dunya:3, kapsam:"dis", etiket:["din","sosyal","siyaset","konu-siyasi","konu-din","konu-sosyal"],
   yer_id:"İstanbul",
   d:"Sultan II. Abdülaziz'in fermanıyla Fener Rum Patrikhânesi'nden bağımsız bir Bulgar Ortodoks Eksarhlığı kuruldu; bu kurumsal ayrılık, sonraki sekiz yıl içinde siyasi bağımsızlık talebinin kültürel-dinî zeminini hazırladı ve Balkan milliyetçiliğinde bir dönüm noktası oldu. Osmanlı yönetimi Rusya'yı dengelemek amacıyla bu adımı destekledi.",
   kaynak:"TDV `bulgaristan`: 'Ancak Gülhane Hatt-ı Hümâyunu’ndan da faydalanarak önce bir Bulgar papaz evi, 11 Mart 1870 tarihinde de müstakil Bulgar kilisesi kuruldu.'" },
 
-{ kimlik:"m-016028", t:"1873-02-18", b:"Vasil Levski Sofya'da idam edildi", tur:"isyan",
+{ taraflar: ["osmanli"], kimlik:"m-016028", t:"1873-02-18", b:"Vasil Levski Sofya'da idam edildi", tur:"isyan",
   onem:4, dunya:2, kapsam:"ic", etiket:["sosyal","siyaset","konu-siyasi","konu-kisiler","konu-isyan","konu-sosyal"],
   yer_id:"Sofya",
   d:"Bulgar İç Devrimci Örgütü'nün kurucusu ve millî kahraman Vasil Levski, örgüt ağı Osmanlı yetkililerince çökertildikten sonra yakalanıp Sofya'da idam edildi; ölümü, üç yıl sonra patlak verecek Nisan İsyanı'nın manevi mirası oldu ve modern Bulgaristan'da en çok anılan millî figür hâline geldi.",
   kaynak:"'Relics of the Bulgarian National Epic' (archive.org/details/RelicsOfTheBulgarianNationalEpic): 'February 6/18, 1873 ... hanged in Sofia'; 'Bulgaria: 13 Centuries of Existence' (Sofia Press): 'February 6 (19) 1873'; 'Bulgaria's Past' (archive.org/details/BulgariasPastShortHistory): 'On the 19th February, 1873, Levski was hanged' — okunan: 1873-02-18 (6/18) veya 19 [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
-{ kimlik:"m-016090", t:"1876-05-02", b:"Nisan İsyanı — Batak katliamı ve Avrupa kamuoyunun tepkisi", tur:"isyan",
+{ taraflar: ["osmanli"], kimlik:"m-016090", t:"1876-05-02", b:"Nisan İsyanı — Batak katliamı ve Avrupa kamuoyunun tepkisi", tur:"isyan",
   onem:5, dunya:4, kapsam:"ic", etiket:["sosyal","siyaset","konu-siyasi","konu-isyan","konu-sosyal"],
   yer_id:"", kapsam_genis:true,
   d:"Bulgar İç Devrimci Örgütü'nün örgütlediği ayaklanma özellikle Filibe vilâyeti kırsalında patlak verdi; Türk köyleri yakıldı, isyan yaklaşık 18.000 kişilik bir kuvvetle bastırılırken Batak kasabasında sivillerin katledilmesi Avrupa basınında büyük yankı uyandırdı ('Bulgarian Horrors'). Bu tepki, bir yıl sonra Rusya'nın savaş ilanının uluslararası zeminini hazırladı. Gün Julian takvimine göre 20 Nisan'dır, Gregoryen'e çevrildi.",
@@ -498,19 +498,19 @@ window.KRONOLOJI_BALKAN = [
   d:"Nisan İsyanı'nın bastırılışının yarattığı Avrupa tepkisi ve İstanbul Konferansı'nın (Aralık 1876) sonuçsuz kalması üzerine Rusya Osmanlı Devleti'ne savaş açtı; savaş Tuna'yı geçen Rus ordularının Bulgar gönüllüleriyle birlikte ilerlemesiyle doğrudan Bulgar topraklarında yürütüldü ve bu topraklarda '500.000 ile 600.000 Türk'ün öldürüldüğü veya göçe zorlandığı' bir dönemin başlangıcı oldu.",
   kaynak:"TDV `bulgaristan`: '1877-1878 Osmanlı-Rus Savaşı ... 500.000 ile 600.000 Türk'ün öldürüldüğü veya göçe zorlandığı bilinmektedir.' Savaş ilanı gün: akademik (Crampton, 2005)." },
 
-{ kimlik:"m-016131", t:"1877-08-21", b:"Şıpka Geçidi Savunması — Bulgar gönüllüleri ve Rus ordusu geçidi tuttu", tur:"savas",
+{ taraflar: ["rusya", "osmanli"], kimlik:"m-016131", t:"1877-08-21", b:"Şıpka Geçidi Savunması — Bulgar gönüllüleri ve Rus ordusu geçidi tuttu", tur:"savas",
   onem:4, dunya:3, kapsam:"dis", etiket:["askeri","konu-askeri"],
   yer_id:"", kapsam_genis:true,
   d:"Süleyman Paşa komutasındaki Osmanlı kuvvetleri Balkan sıradağlarının stratejik Şıpka Geçidi'ni geri almak için beş gün süren yoğun saldırılar düzenledi; geçidi savunan Rus birlikleri ve Bulgar gönüllü milisleri direnişi sürdürdü ve geçit elde tutuldu. 'Şıpka Destanı' modern Bulgar millî hafızasında Osmanlı'dan kurtuluşun simge sahnelerinden biridir.",
   kaynak:"TDV İslâm Ansiklopedisi 'Doksanüç Harbi' (islamansiklopedisi.org.tr/doksanuc-harbi) — okunan: 21 Ağustos 1877 (Osmanlı taarruzu Şıpka'yı geri almak için başladı) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
-{ kimlik:"m-016136", t:"1877-12-10", b:"Plevne'nin düşüşü — Gazi Osman Paşa teslim oldu", tur:"toprak-kayip",
+{ taraflar: ["osmanli", "rusya"], kimlik:"m-016136", t:"1877-12-10", b:"Plevne'nin düşüşü — Gazi Osman Paşa teslim oldu", tur:"toprak-kayip",
   onem:5, dunya:4, kapsam:"dis", etiket:["askeri","konu-askeri"],
   yer_id:"Plevne",
   d:"Osman Paşa'nın beş ay boyunca üç büyük Rus taarruzunu (20-21 Temmuz, 30 Temmuz, 11-12 Eylül 1877) püskürttüğü Plevne savunması, kuşatma altında erzağın tükenmesiyle sona erdi ve Osman Paşa teslim oldu; savunma, savaşın en uzun ve en çok kayıp verilen cephesiydi ve Rus ilerleyişini beş ay geciktirdi.", ic_not_d:"Tarih yerlesimler.js'teki Plevne kaydıyla (d: bulgaristan başlar 1877-12-10) birebir eşleşiyor.",
   kaynak:"TDV `plevne`: 'Temmuz ve Aralık 1877 ayları arasında cereyan eden meşhur kuşatma' — TDV tam gün vermiyor, teslim tarihi akademik kaynaktan (Crampton, 2005) ve yerlesimler.js kaydından doğrulandı." },
 
-{ kimlik:"m-016142", t:"1878-01-04", b:"Sofya Rus kuvvetlerince işgal edildi", tur:"toprak-kayip",
+{ taraflar: ["rusya", "osmanli"], kimlik:"m-016142", t:"1878-01-04", b:"Sofya Rus kuvvetlerince işgal edildi", tur:"toprak-kayip",
   onem:3, dunya:2, kapsam:"dis", etiket:["askeri","konu-askeri"],
   yer_id:"Sofya",
   d:"Rus ordusu Sofya'yı işgal etti; bu tarih beş yüz yılı aşkın Osmanlı idaresinin şehirde sona erişini işaretler ve bir yıl sonra (1879) Sofya'nın yeni kurulan Bulgaristan Prensliği'nin başkenti seçilmesinin önünü açtı.", ic_not_d:"Tarih yerlesimler.js'teki Sofya kaydıyla (d: bulgaristan biter 1878-01-04) birebir eşleşiyor.",
@@ -521,13 +521,13 @@ window.KRONOLOJI_BALKAN = [
 // künye: bulgaristan-prensligi
 // ═══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-016151", t:"1878-03-03", b:"Ayastefanos Antlaşması — 'Büyük Bulgaristan' kısa ömürlü ilan edildi", tur:"antlasma",
+{ taraflar: ["osmanli", "rusya"], kimlik:"m-016151", t:"1878-03-03", b:"Ayastefanos Antlaşması — 'Büyük Bulgaristan' kısa ömürlü ilan edildi", tur:"antlasma",
   onem:4, dunya:3, kapsam:"dis", etiket:["antlasma","siyaset","konu-siyasi","konu-diplomasi"],
   yer_id:"İstanbul",
   d:"93 Harbi'ni bitiren Ayastefanos Antlaşması, Tuna'dan Ege'ye, Arnavutluk'tan Karadeniz'e uzanan çok geniş, Osmanlı'ya bağlı özerk bir Bulgaristan Prensliği öngördü; bu 'Büyük Bulgaristan' Panslavizm'in zirve noktasıydı ve Avrupa güçlerinin (özellikle İngiltere'nin) sert tepkisiyle dört ay sonra Berlin'de küçültülecekti.", ic_not_d:"dunya puanı kronoloji_rusya.js'teki aynı olayla eşleştirildi.",
   kaynak:"TDV `ayastefanos-antlasmasi`: 'Bulgaristan, Osmanlı Devleti'ne bağlı özerk bir prenslik haline getirilecek ... Sınırları Tuna'dan Ege denizine, Arnavutluk'tan Karadeniz'e kadar uzanacaktı.' — kronoloji_rusya.js (1878-03-03, dunya:3)." },
 
-{ kimlik:"m-016168",yer_id:"Berlin",  t:"1878-07-13", b:"Berlin Antlaşması — Bulgaristan Prensliği resmen kuruldu", tur:"kurulus",
+{ taraflar: ["bulgaristan-prensligi", "osmanli"], kimlik:"m-016168",yer_id:"Berlin",  t:"1878-07-13", b:"Berlin Antlaşması — Bulgaristan Prensliği resmen kuruldu", tur:"kurulus",
   onem:5, dunya:4, kapsam:"dis", etiket:["antlasma","kurulus","siyaset","konu-siyasi","konu-diplomasi"],
   yer_id:"", kapsam_genis:true,
   d:"Ayastefanos'un Avrupa güçlerince revize edilmesiyle imzalanan Berlin Antlaşması, Bulgaristan'ı üçe böldü: Osmanlı'ya tâbi ama iç işlerinde serbest, Sofya-Tırnova-Varna-Şumnu-Rusçuk-Silistre'yi içeren küçültülmüş bir Prenslik; ayrı idareli Doğu Rumeli vilâyeti; ve doğrudan Osmanlı'da kalan Makedonya. dunya puanı dört ayrı kronoloji dosyasıyla (rusya, almanya, habsburg, ingiltere) eşleştirildi — dördü de 4'te birleşiyor.",
@@ -545,7 +545,7 @@ window.KRONOLOJI_BALKAN = [
   d:"Tırnova'daki Kurucu Millet Meclisi, Rus Çarı II. Aleksandr'ın yeğeni Alman asıllı Prens Aleksandr von Battenberg'i Bulgaristan'ın ilk prensi seçti; seçim, Berlin Antlaşması'nın öngördüğü Avrupa devletlerinin onayı ve Osmanlı'nın tasdiki sürecinden geçti.", ic_not_d:"TDV `bulgaristan` genel anlatısı 'Prens Ferdinand'ın yönetiminde' derken aslında ilk prensin Battenberg olduğunu atlıyor — bu madde o boşluğu dolduruyor.",
   kaynak:"bulunamadı — TDV özet metninde ilk prens (Battenberg) adı geçmiyor, doğrudan Ferdinand'a atlıyor; dayanak: akademik (Crampton, A Concise History of Bulgaria, 2005)." },
 
-{ kimlik:"m-016335", t:"1885-09-18", b:"Doğu Rumeli ilhak edildi — Bulgaristan birleşti", tur:"toprak-kazanc",
+{ taraflar: ["bulgaristan-prensligi", "sarki-rumeli"], kimlik:"m-016335", t:"1885-09-18", b:"Doğu Rumeli ilhak edildi — Bulgaristan birleşti", tur:"toprak-kazanc",
   onem:5, dunya:3, kapsam:"dis", etiket:["siyaset","toprak-kazanc","konu-askeri","konu-siyasi"],
   yer_id:"Filibe",
   d:"Filibe'de bir darbeyle Doğu Rumeli valisi görevden alındı ve vilâyetin Bulgaristan Prensliği'yle birleşmesi ilan edildi; Osmanlı'nın askerî müdahale tehdidi Avrupa güçlerinin baskısıyla gerçekleşmedi ve fiilî birleşme kabul edildi.", ic_not_d:"Tarih yerlesimler.js'teki Filibe kaydıyla (s: bulgaristan başlar 1885-09-18) birebir eşleşiyor.",
@@ -580,7 +580,7 @@ window.KRONOLOJI_BALKAN = [
 // künye: bulgaristan-kralligi
 // ═══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-016743", t:"1908-10-05", b:"Bağımsızlık ilan edildi — Ferdinand 'Çar' unvanını aldı", tur:"kurulus",
+{ taraflar: ["bulgaristan-kralligi"], kimlik:"m-016743", t:"1908-10-05", b:"Bağımsızlık ilan edildi — Ferdinand 'Çar' unvanını aldı", tur:"kurulus",
   onem:5, dunya:4, kapsam:"dis", etiket:["siyaset","kurulus","konu-siyasi"],
   yer_id:"Tırnova",
   d:"Ferdinand, Tırnova'daki Kırk Şehitler Kilisesi'nde Bulgaristan'ın Osmanlı'ya olan otuz yıllık tâbiiyetine son verip tam bağımsızlığını ve kendi 'çar' unvanını ilan etti; bu, tâbiiyetten çıkıştı, bir ilhaktan kurtuluş değildi — Prenslik zaten 1878'den beri özerkti.", ic_not_d:"Tarih devletler.js'teki her iki künyenin (prensligi t: / kralligi f:) ortak sınır tarihidir.",
@@ -592,7 +592,7 @@ window.KRONOLOJI_BALKAN = [
   d:"Sofya'da gizlice imzalanan Sırp-Bulgar antlaşması, Osmanlı'ya karşı ortak hareket ve Makedonya'nın paylaşımını öngören bir ittifakın temelini attı; kısa süre içinde Yunanistan ve Karadağ'ın katılımıyla Balkan İttifakı tamamlandı. Bu diplomatik hazırlık, yedi ay sonra I. Balkan Savaşı'nın patlamasına zemin hazırladı.",
   kaynak:"J. A. R. Marriott, A History of Europe from 1815 to 1939 (1931/1948), archive.org/details/in.ernet.dli.2015.260308 ve bwb_KV-423-211 (FTS parçası): 'Serbo-Bulgarian Alliance (March 13, 1912)'; Marriott, Europe and Beyond: 'Serbo-Bulgarian Alliance, 13th March, 1912' — okunan: 1912-03-13" },
 
-{ kimlik:"m-016845", t:"1912-10-08", b:"Birinci Balkan Savaşı'na giriş", tur:"savas",
+{ taraflar: ["bulgaristan-kralligi", "osmanli"], kimlik:"m-016845", t:"1912-10-08", b:"Birinci Balkan Savaşı'na giriş", tur:"savas",
   onem:5, dunya:4, kapsam:"dis", etiket:["askeri","konu-askeri"],
   yer_id:"", kapsam_genis:true,
   d:"Balkan İttifakı'nın (Bulgaristan, Sırbistan, Yunanistan, Karadağ) bir parçası olarak Bulgaristan Osmanlı Devleti'ne savaş ilan etti; Bulgar ordusu savaşın en büyük ve en etkili gücüydü, Trakya cephesinde hızla ilerledi.", ic_not_d:"dunya puanı kronoloji_sirbistan.js'teki aynı olayla eşleştirildi (aynı gün, ortak giriş).",
@@ -610,13 +610,13 @@ window.KRONOLOJI_BALKAN = [
   d:"Beş ay süren kuşatmanın ardından Bulgar ve Sırp kuvvetleri Edirne'yi Osmanlı'dan aldı; şehrin düşüşü I. Balkan Savaşı'nda Osmanlı direncinin fiilen kırıldığı anlardan biriydi ve iki ay sonra imzalanacak Londra Antlaşması'nın zeminini hazırladı.", ic_not_d:"Tarih yerlesimler.js'teki Edirne kaydıyla (s: bulgaristan başlar 1913-03-26) birebir eşleşiyor.",
   kaynak:"yerlesimler.js Edirne kaydı (1913-03-26) + akademik (Crampton, A Concise History of Bulgaria, 2005)." },
 
-{ kimlik:"m-016911", odak_yer:["Enez","Vize","Hanya"], t:"1913-05-30", b:"Londra Antlaşması — I. Balkan Savaşı sona erdi", tur:"antlasma",
+{ taraflar: ["bulgaristan-kralligi", "osmanli"], kimlik:"m-016911", odak_yer:["Enez","Vize","Hanya"], t:"1913-05-30", b:"Londra Antlaşması — I. Balkan Savaşı sona erdi", tur:"antlasma",
   onem:4, dunya:3, kapsam:"dis", etiket:["antlasma","konu-diplomasi"],
   yer_id:"", kapsam_genis:true,
   d:"Antlaşmayla Osmanlı Devleti, Midye-Enez hattının batısındaki neredeyse tüm Avrupa topraklarını kaybetti; Bulgaristan, Batı Trakya'daki (Kırcaali, Nevrekop gibi) ilçeleri de ilhak ederek yüzölçümünü 111.000 km²'ye çıkardı. Ancak müttefikler arasında paylaşım anlaşmazlığı hemen ardından İkinci Balkan Savaşı'na yol açacaktı.",
   kaynak:"TDV `bulgaristan`: '30 Mayıs 1913 tarihinde imzalanan Londra Antlaşması Bulgaristan’la müttefiklerinin lehine, Osmanlı Devleti’nin aleyhine hükümler ihtiva ediyordu.'" },
 
-{ kimlik:"m-016915", t:"1913-06-29", b:"İkinci Balkan Savaşı başladı — Bulgaristan eski müttefiklerine saldırdı", tur:"savas",
+{ taraflar: ["bulgaristan-kralligi", "sirbistan-kralligi", "yunanistan"], kimlik:"m-016915", t:"1913-06-29", b:"İkinci Balkan Savaşı başladı — Bulgaristan eski müttefiklerine saldırdı", tur:"savas",
   onem:5, dunya:4, kapsam:"dis", etiket:["askeri","konu-askeri"],
   yer_id:"", kapsam_genis:true,
   d:"Paylaşım anlaşmazlığı yüzünden Bulgar ordusu gece Sırp ve Yunan mevzilerine ani bir saldırı başlattı; ancak Sırbistan, Yunanistan, Karadağ, Romanya ve son anda Osmanlı Devleti'nin de katılmasıyla Bulgaristan beş cepheden birden kuşatıldı ve ağır bir yenilgiye uğradı.", ic_not_d:"Tarih devletler.js `bulgaristan-kralligi` künyesiyle birebir eşleşiyor; dunya değeri çapraz doğrulanamadı, kendi takdiriyle atandı.",
@@ -628,31 +628,31 @@ window.KRONOLOJI_BALKAN = [
   d:"Bulgaristan'ın diğer cephelerde ağır yenilgiler alması üzerine Enver Bey komutasındaki Osmanlı kuvvetleri, İkinci Balkan Savaşı'nın kargaşasından yararlanarak Edirne'yi neredeyse hiç direnişle karşılaşmadan geri aldı; bu, Balkan Savaşları'nda Osmanlı'nın kazandığı tek önemli toprak parçasıydı.", ic_not_d:"Tarih yerlesimler.js'teki Edirne kaydıyla (s: bulgaristan biter 1913-07-21) birebir eşleşiyor.",
   kaynak:"yerlesimler.js Edirne kaydı (1913-07-21) + akademik (Crampton, A Concise History of Bulgaria, 2005)." },
 
-{ kimlik:"m-016924",yer_id:"Bükreş",  t:"1913-08-10", b:"Bükreş Antlaşması — İkinci Balkan Savaşı sona erdi, Güney Dobruca kaybedildi", tur:"antlasma",
+{ taraflar: ["bulgaristan-kralligi", "romanya-kralligi", "osmanli"], kimlik:"m-016924",yer_id:"Bükreş",  t:"1913-08-10", b:"Bükreş Antlaşması — İkinci Balkan Savaşı sona erdi, Güney Dobruca kaybedildi", tur:"antlasma",
   onem:5, dunya:3, kapsam:"dis", etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
   yer_id:"", kapsam_genis:true,
   d:"Bulgaristan, İkinci Balkan Savaşı'ndaki yenilgisinin bedelini ağır ödedi: Makedonya'nın büyük bölümünü Sırbistan ve Yunanistan'a, Güney Dobruca'yı Romanya'ya kaybetti.", ic_not_d:"Bu 'millî felaket' (natsionalna katastrofa), Bulgar siyasetinde iki yıl sonra Bulgaristan'ı I. Dünya Savaşı'nda Merkezi Devletler'in yanına itecek revanşist duyguların kaynağı oldu. dunya puanı kronoloji_sirbistan.js'teki aynı olayla eşleştirildi.",
   kaynak:"TDV `bulgaristan`: '10 Ağustos 1913: Bükreş Barış Antlaşması imzalandı; Güney Dobruca Romanya'ya bırakıldı.' — kronoloji_sirbistan.js (1913-08-10, dunya:3)." },
 
-{ kimlik:"m-017093", t:"1915-10-14", b:"Bulgaristan I. Dünya Savaşı'na Merkezi Devletler yanında girdi", tur:"savas",
+{ taraflar: ["bulgaristan-kralligi"], kimlik:"m-017093", t:"1915-10-14", b:"Bulgaristan I. Dünya Savaşı'na Merkezi Devletler yanında girdi", tur:"savas",
   onem:5, dunya:4, kapsam:"dis", etiket:["askeri","siyaset","konu-askeri","konu-siyasi"],
   yer_id:"", kapsam_genis:true,
   d:"1913'teki toprak kayıplarının rövanşını almak isteyen Bulgaristan, Sırbistan'a savaş ilan ederek Almanya-Avusturya-Macaristan-Osmanlı ittifakına katıldı; Bulgar ordusu kısa sürede Sırbistan'ı işgal ederek 1913'te kaybettiği Makedonya topraklarını geri aldı. Bu ittifak dört yıl sonra Bulgaristan'ın yenilgi tarafında savaşı bitirmesiyle sonuçlanacaktı.",
   kaynak:"bulunamadı — TDV `bulgaristan` maddesi savaşa giriş tarihini ayrıntılı vermiyor; dayanak: akademik (Crampton, A Concise History of Bulgaria, 2005)." },
 
-{ kimlik:"m-017340", t:"1918-09-29", b:"Selanik Mütarekesi — Bulgaristan savaştan çekildi", tur:"antlasma",
+{ taraflar: ["bulgaristan-kralligi"], kimlik:"m-017340", t:"1918-09-29", b:"Selanik Mütarekesi — Bulgaristan savaştan çekildi", tur:"antlasma",
   onem:5, dunya:4, kapsam:"dis", etiket:["antlasma","askeri","konu-askeri","konu-diplomasi"],
   yer_id:"Selanik",
   d:"İtilaf kuvvetlerinin Vardar cephesindeki büyük taarruzu karşısında Bulgar cephesi çöktü; hükümet Selanik'te İtilaf Devletleri'yle bir ateşkes imzalayarak I. Dünya Savaşı'ndan çekilen ilk Merkezi Devlet oldu. Bu yenilgi, birkaç gün içinde Çar Ferdinand'ın tahttan çekilmesini tetikledi.",
   kaynak:"TDV `bulgaristan`: 'Çar Ferdinand mütareke istemek ve oğlu Boris lehine tahttan çekilmek zorunda kaldı (29 Eylül 1918).'" },
 
-{ kimlik:"m-017345", t:"1918-10-03", b:"Ferdinand tahttan çekildi — III. Boris çar oldu", tur:"hukumdar",
+{ taraflar: ["bulgaristan-kralligi"], kimlik:"m-017345", t:"1918-10-03", b:"Ferdinand tahttan çekildi — III. Boris çar oldu", tur:"hukumdar",
   onem:4, dunya:2, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-hanedan"],
   yer_id:"Sofya",
   d:"Selanik Mütarekesi'nin doğurduğu iç kriz ve halk ayaklanması tehdidi karşısında Ferdinand, oğlu Boris lehine tahttan çekilip sürgüne gitti; III. Boris, ağır barış koşullarını devralan yeni çar oldu.", ic_not_d:"TDV `bulgaristan` maddesi bu olayı mütareke ile aynı cümlede, 29 Eylül tarihiyle veriyor; akademik kaynaklar çekilmeyi birkaç gün sonrasına (3 Ekim) tarihlendiriyor.",
   kaynak:"TDV `bulgaristan` (mütarekeyle birlikte anıyor) + akademik (Crampton, A Concise History of Bulgaria, 2005 — tahttan çekilmenin 3 Ekim 1918 olduğu)." },
 
-{ kimlik:"m-017506",yer_id:"Neuilly-sur-Seine",  t:"1919-11-27", b:"Neuilly Antlaşması — Batı Trakya ve Ege kıyısı kaybedildi", tur:"antlasma",
+{ taraflar: ["bulgaristan-kralligi", "yunanistan"], kimlik:"m-017506",yer_id:"Neuilly-sur-Seine",  t:"1919-11-27", b:"Neuilly Antlaşması — Batı Trakya ve Ege kıyısı kaybedildi", tur:"antlasma",
   onem:5, dunya:4, kapsam:"dis", etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
   yer_id:"", kapsam_genis:true,
   d:"I. Dünya Savaşı'nı Bulgaristan için resmen sona erdiren Neuilly Antlaşması, ülkeyi Batı Trakya'nın tamamından mahrum bırakarak Ege Denizi'ne kıyı erişimini kesti; ayrıca ağır savaş tazminatı ve askerî kısıtlamalar getirildi.",
@@ -670,7 +670,7 @@ window.KRONOLOJI_BALKAN = [
 // (Osmanlı sancak dönemi, 1878 Avusturya işgali) başka künyelerin konusu.
 // ═══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-008731", t:"1377-01-01", b:"Tvrtko I'in taç giymesi — Bosna Krallığı'nın ilanı", tur:"kurulus",
+{ taraflar: ["bosna-kralligi"], kimlik:"m-008731", t:"1377-01-01", b:"Tvrtko I'in taç giymesi — Bosna Krallığı'nın ilanı", tur:"kurulus",
   onem:5, dunya:2, kapsam:"ic", etiket:["hukumdar","kurulus","konu-siyasi","konu-hanedan"], yer_id:"Visoko",
   d:"Uzun süredir Ban unvanıyla hüküm süren I. Tvrtko, Sırp Krallığı'nın Kosova sonrası zayıflamasından yararlanarak kendini Mile Manastırı'nda (bugünkü Visoko yakınında) 'Sırplar ve Bosna Kralı' ilan etti. TDV bu dönemi Bosna'nın 'ayrı bir krallık' statüsüne kavuştuğu an olarak kaydeder; taç giyme günü kaynaklarda kesin değildir, yıl (1377) sabittir.",
   kaynak:"TDV `bosna-hersek`: '...I. Tvrtko... ayrı bir krallık...' · gün akademik kaynaklarda tartışmalı (Ekim 1377 civarı öne sürülüyor ama kesin gün birincil doğrulanamadı) — bu yüzden proje kuralına göre YYYY-01-01 kullanıldı." },
@@ -695,7 +695,7 @@ window.KRONOLOJI_BALKAN = [
   d:"1385-1390 arası süren mücadelenin ardından Split, Trogir, Šibenik gibi Dalmaçya kıyı şehirleri ile Brač, Hvar, Korčula adaları Tvrtko I'in hâkimiyetine girdi; kral unvanını 'Sırplar, Bosna, Dalmaçya, Hırvatistan ve Kıyı Ülkesi Kralı'na genişletti. Bu, Kotromanić hanedanının eriştiği en geniş sınırdır — 1391'de kralın ölümüyle bu genişleme kalıcı olamadı.",
   kaynak:"standart akademik kaynak (Fine, The Late Medieval Balkans) — TDV `bosna-hersek` bu genişlemeyi doğrudan doğrulamıyor; gün/ay düzeyi ikincil kaynaklardan, 'yaz 1390' için 06-01 kullanıldı." },
 
-{ kimlik:"m-008929", t:"1391-01-01", b:"Tvrtko I'in ölümü — taht kavgalarının başlaması", tur:"bolunme",
+{ taraflar: ["bosna-kralligi"], kimlik:"m-008929", t:"1391-01-01", b:"Tvrtko I'in ölümü — taht kavgalarının başlaması", tur:"bolunme",
   onem:5, dunya:2, kapsam:"ic", etiket:["hukumdar","idari","konu-siyasi","konu-idari","konu-kisiler","konu-hanedan"], yer_id:"", kapsam_genis:true,
   d:"Krallığın en güçlü hükümdarı I. Tvrtko'nun ölümüyle merkezî otorite hızla zayıfladı; taht bir dizi kısa ömürlü kral arasında el değiştirdi ve büyük derebeyler (başta Hrvoje Vukčić Hrvatinić) fiilî iktidarı ele geçirdi. Krallığın 1390'da ulaştığı Dalmaçya kıyısı birkaç yıl içinde elden çıktı.",
   kaynak:"veri (mevcut data/devletler.js kaydı, t:'1391-01-01') · standart akademik kaynak (Fine, The Late Medieval Balkans)." },
@@ -720,7 +720,7 @@ window.KRONOLOJI_BALKAN = [
   d:"Kral Ostoja'yı tahttan indirip yerine genç Tvrtko II'yi geçiren büyük dük Hrvoje Vukčić Hrvatinić, bu dönemde krallık içindeki en güçlü aktör hâline geldi — merkezî krallığın soylu sınıfının (vlastelin) elinde neredeyse bir kukla olduğu bir yapıyı somutlaştırdı.",
   kaynak:"bulunamadı — TDV'de yok; standart akademik kaynak (Fine, The Late Medieval Balkans) — DÜŞÜK-ORTA güven." },
 
-{ kimlik:"m-009282", t:"1414-01-01", b:"Osmanlı'ya ilk haraç kabulü", tur:"antlasma",
+{ taraflar: ["bosna-kralligi", "osmanli"], kimlik:"m-009282", t:"1414-01-01", b:"Osmanlı'ya ilk haraç kabulü", tur:"antlasma",
   onem:4, dunya:2, kapsam:"dis", etiket:["diplomasi","askeri","konu-askeri","konu-diplomasi"], yer_id:"", kapsam_genis:true,
   d:"Artan Osmanlı akınları karşısında Bosna kralları ilk kez düzenli haraç ödemeyi kabul etti — krallığın bağımsızlığını hukuken kaybetmeden fiilî tâbiiyete girdiği ilk adım. Tâbiiyet ile 1463'teki nihai ilhak birbirinden ayrı olaylardır; bu tarihte toprak el değiştirmedi.",
   kaynak:"veri (mevcut data/devletler.js kaydı, t:'1414-01-01') · TDV `bosna-hersek` genel anlatısıyla uyumlu." },
@@ -765,12 +765,12 @@ window.KRONOLOJI_BALKAN = [
   d:"Papa II. Pius, Osmanlı'ya karşı Batı desteği istiyorsa heretik saydığı Bosna Kilisesi'ni ('krstjani') ortadan kaldırmasını şart koşunca, Kral Tomaš mensuplarını vaftiz olmaya ya da krallığı terk etmeye zorladı; kaynaklara göre binlerce kişi ihtida etti. TDV, heretik Bosna Kilisesi mensuplarının sonraki fetihte toplu hâlde Osmanlı safına geçtiğine dair bir kayıt bulunmadığını özellikle belirtir.",
   kaynak:"TDV `bosna-hersek`: '...heretik diye nitelendirdiği yeni Bogomil mezhebi mensuplarının ortadan kaldırılmasını istedi...' ve '...heretik Bosna kilisesi mensuplarının toplu halde fetihlere katıldığını gösterir kayıtlara da rastlanmaz.' · standart akademik kaynak (Paweł Cholewicki, akademik makale, 1459 Purge)." },
 
-{ kimlik:"m-009835", t:"1461-11-01", b:"Stjepan Tomašević'in tahta çıkışı — haracı reddedip Papalık'tan yardım istemesi", tur:"hukumdar",
+{ taraflar: ["bosna-kralligi", "papalik", "osmanli"], kimlik:"m-009835", t:"1461-11-01", b:"Stjepan Tomašević'in tahta çıkışı — haracı reddedip Papalık'tan yardım istemesi", tur:"hukumdar",
   onem:5, dunya:3, kapsam:"dis", etiket:["hukumdar","diplomasi","konu-diplomasi","konu-hanedan"], yer_id:"", kapsam_genis:true,
   d:"Son Bosna kralı Stjepan Tomašević, babası Tomaš'ın ölümüyle tahta çıktı ve selefinin ikircikli dengesini terk ederek doğrudan Batı'ya (Papalık, Macaristan, Venedik) yaslanmayı seçti — Osmanlı'ya haraç ödemeyi reddetti.",
   kaynak:"veri (mevcut data/devletler.js kaydı, t:'1461-11-01') · TDV `bosna-hersek`: '...Tomašević (1461-1463), Batı desteğine güvenerek Osmanlılar'a haraç ödemeyi reddedince...'" },
 
-{ kimlik:"m-009855", t:"1463-06-01", b:"Bosna Krallığı'nın yıkılışı — Bobovac, Ključ ve Kral Tomašević'in idamı", tur:"son", ic_not_ham_gun:"1463 (Mayıs sonu–Haziran başı; yalnız yıl teyitli, gün teyitsiz — ÇELİŞKİ-1113 B1)", gun:"1463 (yalnız yıl biliniyor)",
+{ taraflar: ["bosna-kralligi", "osmanli"], kimlik:"m-009855", t:"1463-06-01", b:"Bosna Krallığı'nın yıkılışı — Bobovac, Ključ ve Kral Tomašević'in idamı", tur:"son", ic_not_ham_gun:"1463 (Mayıs sonu–Haziran başı; yalnız yıl teyitli, gün teyitsiz — ÇELİŞKİ-1113 B1)", gun:"1463 (yalnız yıl biliniyor)",
   onem:5, dunya:3, kapsam:"dis", etiket:["askeri","toprak-kayip","hukumdar","konu-askeri","konu-siyasi","konu-kisiler","konu-hanedan"], yer_id:"Yayça (Jajce)",
   d:"Fâtih Sultan Mehmed idaresindeki ordu, haracı reddeden Bosna'ya karşı hızlı bir sefer düzenledi; eski kraliyet kalesi Bobovac kısa bir kuşatmadan sonra düştü, kaçan Kral Tomašević Ključ'ta yakalanıp Yayça'da (Jajce) Fâtih'in huzuruna getirildi ve idam edildi. Krallığın yıkılışı ile Bosna'nın tamamının fethi aynı şey değildir: ova zaten on beş yıldır fiilen Osmanlı ucundaydı, buna karşılık kuzeyde Yayça'yı Aralık 1463'te Macar kralı geri aldı ve bölge 1528'e kadar Macar elinde kaldı.",
   kaynak:"veri (mevcut data/devletler.js kaydı, t:'1463-05-01'; data/olaylar_ek.js t:'1463-06-01' ile tutarlı) · TDV `bosna-hersek`: ...Fâtih Sultan Mehmed'in ordusunun Bosna'nın fethini tamamladı... · TDV `mehmed-ii`: 'Macar kralı Bosna'nın pâyitahtı Yayça'yı (Jajce) zaptetti (4 Rebîülâhir 868 / 16 Aralık 1463).' Bobovac/Ključ günleri (19-22 Mayıs 1463) yalnızca ikincil kaynaklarda bulundu, akademik birincil doğrulama yapılamadı." },
@@ -780,7 +780,7 @@ window.KRONOLOJI_BALKAN = [
 // künye: yunanistan
 // ═══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-014875", t:"1821-02-22", b:"İpsilantis'in Eflak-Boğdan'a girişi", tur:"isyan",
+{ taraflar: ["eflak", "bogdan", "osmanli"], kimlik:"m-014875", t:"1821-02-22", b:"İpsilantis'in Eflak-Boğdan'a girişi", tur:"isyan",
   onem:3, dunya:2, kapsam:"dis", etiket:["isyan","ideoloji","konu-isyan"], yer_id:"",
   d:"Filiki Eterya'nın lideri Aleksandros İpsilantis, küçük bir kuvvetle Prut nehrini geçerek Osmanlı'ya tâbi Eflak-Boğdan'a girdi ve Rusya'nın desteğini ima eden bir bildiri yayımladı. Mora'daki asıl patlamadan bir ay önce isyanın ilk cephesi burada açıldı; Rus desteği gelmeyince hareket kısa sürede bastırıldı.",
   kaynak:"TDV `yunanistan` (M. Hacısalihoğlu): 'Nihayet 1821'de Fenerli beyler tarafından yönetilen Eflak-Boğdan'da ve ardından Mora'da Yunan isyanı başladı.' Gün TDV'de yok; dayanak: standart akademik kaynak (Britannica, 'War of Greek Independence')." },
@@ -975,7 +975,7 @@ window.KRONOLOJI_BALKAN = [
   d:"Gudi darbesinin ardından ülkeye davet edilen Giritli politikacı Eleftherios Venizelos, seçimleri kazanarak başbakanlığa geldi. Usta diplomasisi ve reformcu politikaları sayesinde Venizelos, modern Yunan tarihinin en etkili lideri hâline gelecek ve ülkeyi Balkan Savaşları'nın en kazançlı devleti kılacaktı.",
   kaynak:"TDV `yunanistan`: 'Askerî yönetimin sona ermesini sağlayarak 1910'da başbakan seçilen Venizelos modern Yunanistan tarihinde önemli roller oynayacak...' Tam gün TDV'de yok; dayanak: standart akademik kaynak." },
 
-{ kimlik:"m-016846", t:"1912-10-08", b:"Balkan Savaşları'na giriş", tur:"savas",
+{ taraflar: ["osmanli", "sirbistan-kralligi", "bulgaristan-kralligi"], kimlik:"m-016846", t:"1912-10-08", b:"Balkan Savaşları'na giriş", tur:"savas",
   onem:5, dunya:4, kapsam:"dis", etiket:["askeri","savas","ittifak","konu-askeri","konu-diplomasi"], yer_id:"", kapsam_genis:true,
   d:"Yunanistan, Balkan İttifakı'nın (Sırbistan, Bulgaristan, Karadağ ile birlikte) bir parçası olarak Osmanlı Devleti'ne savaş ilan etti. Venizelos'un usta siyaseti sayesinde Yunanistan, savaşlardan en kârlı çıkan devlet oldu ve toprak-nüfus bakımından yaklaşık iki katına büyüdü.",
   kaynak:"TDV İslâm Ansiklopedisi, «balkan-savasi» (islamansiklopedisi.org.tr/balkan-savasi)" },
@@ -1000,7 +1000,7 @@ window.KRONOLOJI_BALKAN = [
   d:"Birinci Balkan Savaşı'nı resmen sona erdiren antlaşmayla Osmanlı Devleti, Midye-Enez hattının batısındaki bütün Avrupa topraklarını ve Girit üzerindeki haklarını Balkan devletlerine bıraktı.",
   kaynak:"TDV `yunanistan`: '30 Mayıs 1913 Londra ve 10 Ağustos 1913 Bükreş antlaşmaları ile Yunanistan'ın kazanımları tanındı.'" },
 
-{ kimlik:"m-016925", t:"1913-08-10", b:"Bükreş Antlaşması", tur:"antlasma",
+{ taraflar: ["osmanli", "bulgaristan-kralligi", "romanya-kralligi"], kimlik:"m-016925", t:"1913-08-10", b:"Bükreş Antlaşması", tur:"antlasma",
   onem:4, dunya:3, kapsam:"dis", etiket:["antlasma","konu-diplomasi"], yer_id:"", kapsam_genis:true,
   d:"İkinci Balkan Savaşı'nı sona erdiren antlaşmayla Yunanistan'ın Yanya, Selanik, Serez ve Kavala dahil Güney Epir ve Makedonya'nın büyük bölümündeki kazanımları kesinleşti. Yunanistan toprak ve nüfus bakımından iki katına yakın büyüdü.",
   kaynak:"TDV `yunanistan`: '30 Mayıs 1913 Londra ve 10 Ağustos 1913 Bükreş antlaşmaları ile Yunanistan'ın kazanımları tanındı. Yunanistan toprak ve nüfus bakımından iki katına yakın büyüdü.'" },
@@ -1015,7 +1015,7 @@ window.KRONOLOJI_BALKAN = [
   d:"İtilâf devletlerinin Bulgarlara karşı cephe açmak amacıyla şehre yığınak yaptığı sırada çıkan yangın, Selanik'in tarihî çekirdeğinin büyük bölümünü kül etti. Şehir yeniden planlanırken hem müslüman hem yahudi mahalleleri daraltıldı; yangın, Selanik'in çok kültürlü Osmanlı-dönemi dokusunun büyük ölçüde silinmesinde dönüm noktası oldu.",
   kaynak:"TDV `yunanistan`: '1917'de İtilâf devletlerinin Bulgarlar'a karşı cephe açmak amacıyla şehre girişinde büyük bir yangın başladı ve şehrin tarihî kısmının büyük bölümü harap oldu.' Tam gün TDV'de yok; dayanak: standart akademik kaynak (Mark Mazower, Salonica, City of Ghosts)." },
 
-{ kimlik:"m-017463", t:"1919-05-15", b:"İzmir'in işgali", tur:"savas",
+{ taraflar: ["osmanli", "yunanistan"], kimlik:"m-017463", t:"1919-05-15", b:"İzmir'in işgali", tur:"savas",
   onem:5, dunya:4, kapsam:"dis", etiket:["askeri","savas","konu-askeri"], yer_id:"İzmir",
   d:"İtilâf devletlerinin onayıyla Yunan ordusu İzmir'e çıkarma yaptı; Hasan Tahsin'in attığı ilk kurşunla başlayan direniş, Türk Millî Mücadelesi'nin fitilini ateşledi. Yunanistan için bu işgal, 'Megali İdea' siyasetinin en ileri noktasıydı.",
   kaynak:"data/olaylar_ek.js:86 ile birebir aynı olay, 1919-05-15 tarihiyle zaten doğrulanmış." },

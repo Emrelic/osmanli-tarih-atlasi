@@ -306,7 +306,7 @@ window.OLAYLAR_EK20 = [
 //                     topraklarında serbestçe ticaret hakkı tanınmasına
 //                     dair bir anlaşma yapıldı."
 //    ⇒ Emre'nin 40.000 duka rakamı TDV'de BİREBİR doğrulandı.
-{ kimlik:"m-010189", t:"1489-03-04",
+{ taraflar: ["osmanli"], kimlik:"m-010189", t:"1489-03-04",
   b:"Cem Sultan Roma'ya getirildi — rehin diplomasisi ve yıllık 40.000 duka",
   tur:"siyasi",
   onem:3, dunya:3, kapsam:"ic",

@@ -21,7 +21,7 @@ window.KRONOLOJI_OZBEK = [
 
 // ══════════════ BUHARA — ŞEYBÂNÎ DÖNEMİ (1500-1599) ══════════════
 
-{ kimlik:"m-010332", t:"1500-01-01",
+{ taraflar: ["buhara", "timurlu"], kimlik:"m-010332", t:"1500-01-01",
   b:"Şeybânî Han Buhara'yı ele geçirdi, Şeybânî devletinin kuruluşu",
   tur:"kurulus", onem:5, dunya:2, kapsam:"dis",
   etiket:["askeri","toprak-kazanc","kurulus","buhara","konu-askeri","konu-siyasi"],
@@ -175,7 +175,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Hanedanın en güçlü hükümdarının ölümü, ardından oğlu Abdülmümin Han'ın kısa saltanatının ardından öldürülmesiyle şiddetli bir taht kavgasına dönüştü; bir yıl içinde hanedan çökecekti.",
   kaynak:"TDV, madde: abdullah-han" },
 
-{ kimlik:"m-011933", t:"1599-01-01",
+{ taraflar: ["buhara"], kimlik:"m-011933", t:"1599-01-01",
   b:"Şeybânî hanedanının sonu — Canoğulları (Astrahanlılar) iktidara geldi",
   tur:"bolunme", onem:5, dunya:1, kapsam:"ic",
   etiket:["siyaset","hukumdar","buhara","konu-siyasi","konu-hanedan"],
@@ -225,7 +225,7 @@ window.KRONOLOJI_OZBEK = [
   d:"İran'da kısa sürede muazzam bir güç kuran Afşar hükümdarı Nâdir Şah, aynı yıl içinde hem Buhara Canoğulları hanlığını hem de Hîve Hanlığı'nı (İlbars Han II'yi tahttan indirip idam ettirerek) fiilen vassal hâline getirdi; iki hanlık da nominal bağımsızlığını korusa da bir süre İran'a haraç ödedi. Bu, 1707'de kendi Safevî'sini yıkan Afşar gücünün Mâverâünnehir'e kadar uzandığı andı.",
   kaynak:"standart akademik kaynak (Cambridge History of Central Asia — Canoğulları/Astarkhanid maddesi, 'Nadir Shah's 1740 conquest reduced the dynasty to nominal rulers')" },
 
-{ kimlik:"m-014045", t:"1785-01-01",
+{ taraflar: ["buhara"], kimlik:"m-014045", t:"1785-01-01",
   b:"Canoğulları hanedanının sonu — Mangıt emirliğinin kuruluşu",
   tur:"bolunme", onem:5, dunya:1, kapsam:"ic",
   etiket:["siyaset","hukumdar","son","kurulus","buhara","konu-siyasi","konu-hanedan"],
@@ -316,7 +316,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Buhara'nın elli altı âlimi, Çarlık Rusya'sının artan baskısından kurtulmak için Osmanlı devletine özel bir mektupla başvurup yardım istedi; bu, 19. yüzyıl boyunca süregelen Buhara-İstanbul dinî-siyasi dayanışmasının son büyük örneklerinden biriydi (bkz. 1779 elçilik maddesi).",
   kaynak:"standart akademik kaynak ('Diplomatical Relations between the Emirate of Bukhara and Turkey' başlıklı akademik makalenin özeti üzerinden doğrulandı; makalenin tam metni okunmadı, yalnız özeti)" },
 
-{ kimlik:"m-017588", t:"1920-09-02",
+{ taraflar: ["sovyet-rusya", "buhara"], kimlik:"m-017588", t:"1920-09-02",
   b:"Kızıl Ordu Buhara şehrine girdi, son emir tahttan uzaklaştırıldı",
   tur:"son", onem:5, dunya:2, kapsam:"dis",
   etiket:["askeri","son","buhara","konu-askeri","konu-siyasi"],
@@ -326,7 +326,7 @@ window.KRONOLOJI_OZBEK = [
 
 // ══════════════ HÎVE (HARZEM) HANLIĞI (1512-1920) ══════════════
 
-{ kimlik:"m-010522", t:"1512-01-01",
+{ taraflar: ["hive"], kimlik:"m-010522", t:"1512-01-01",
   b:"Yadigâroğulları Harzem'i (Hîve) fethetti — hanlığın kuruluşu",
   tur:"kurulus", onem:5, dunya:1, kapsam:"ic",
   etiket:["askeri","kurulus","hive","konu-askeri","konu-siyasi"],
@@ -462,7 +462,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Kongirat hanedanının son hanı Seyyid Abdullah Han, Sovyet baskısı altında tahttan çekildi; hanlığın üç asırlık siyasi varlığı fiilen sona erdi.",
   kaynak:"TDV İslâm Ansiklopedisi, «Hîve Hanlığı» (islamansiklopedisi.org.tr/hive-hanligi; gövde okundu 15 Kasım 2026): Kongirat Hanı Seyyid Abdullah'ın 2 Şubat 1920'de tahttan çekildiği", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: Çelişki: Bosworth NID (Hîve): 'Nisan 1920'de son han Seyyid Abdullah tahttan indirildi ve Hîve Halk Cumhuriyeti ilan edildi'; atlas 2 Şubat 1920'de tahttan çekilme yazar (1920-04-26 ayrı madde). TDV kaynak gösteriliyor; TDV metni okunmadı. Bağımsız ikinci kaynak yok. [k2: C. E. Bosworth, The New Islamic Dynasties, Edinburgh 1996, no. 153-157 (Şeybânîler, Canoğulları, Mangıtlar, Kunduratlar-Hîve, Mingler-Hokand) — https://archive.org/details/bosworth-1996-dynastic-tables-03] ÖNERİ (uygulanmadı, karar KASA/Emre): Kontrol: iki kaynak (TDV ve akademik) ile 2 Şubat/Nisan hakemli kararı; şimdilik Bosworth Nisan der." },
 
-{ kimlik:"m-017550", t:"1920-04-26",
+{ taraflar: ["harezm-halk-cumhuriyeti"], kimlik:"m-017550", t:"1920-04-26",
   b:"Harezm Halk Cumhuriyeti ilan edildi",
   tur:"son", onem:5, dunya:2, kapsam:"dis",
   etiket:["siyaset","son","hive","konu-siyasi"],
@@ -472,7 +472,7 @@ window.KRONOLOJI_OZBEK = [
 
 // ══════════════ HOKAND HANLIĞI (1710-1876) ══════════════
 
-{ kimlik:"m-013168", t:"1710-01-01",
+{ taraflar: ["hokand"], kimlik:"m-013168", t:"1710-01-01",
   b:"Şahruh Bey Hokand'ı kurdu",
   tur:"kurulus", onem:5, dunya:1, kapsam:"ic",
   etiket:["siyaset","kurulus","hokand","konu-siyasi"],
@@ -498,7 +498,7 @@ window.KRONOLOJI_OZBEK = [
   kaynak:"E. Schuyler, Turkistan: Notes of a Journey in Russian Turkistan, Khokand, Bukhara and Kuldja, I (New York 1877), Appendix I «History of Khokand», s. 337-345 (archive.org turkistannotesof01schu; okundu 15 Kasım 2026), s. 338: Erdeni (Erdene) Bey; Çin kaynaklarına göre diğer Fergana beyleri onun emrindeydi, 1759'da Çin imparatoruna bağlılık bildirdi, 1762'de Oş'a saldırdı, 1770'te öldü",
   ic_not_kaynak:"UMIT-1115 ortaasya: Schuyler Erdeni dönemini 1759-1770 olarak veriyor; atlasın 1758'i yaklaşık (Taşkent'in Çin'e bağlanışı 1758 notu)." },
 
-{ kimlik:"m-014566", t:"1808-01-01",
+{ taraflar: ["hokand"], kimlik:"m-014566", t:"1808-01-01",
   b:"Âlim Han, Taşkent'i fethetti",
   tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","toprak-kazanc","hokand","konu-askeri"],
@@ -574,7 +574,7 @@ window.KRONOLOJI_OZBEK = [
   ic_not_t:"UMIT-1115 ortaasya 2. tur: gün 1865-06-29 TEYİT (okundu): E. Schuyler, Turkistan I (1877; archive.org turkistannotesof01schu): Taşkent hücumu 27 Haziran 1865 (Gregoryen) sabah 3'te, 28'inde sokak çatışması, «on the following morning» (29 Haziran) şehir koşulsuz teslim oldu. Jülyen karşılığı 17 Haziran; hücum 15 Haziran Jülyen (Rusça arama özeti, okunmadı). Yerleşim penceresi (yerlesimler_ek15.js Taşkent) önceden Jülyen 1865-06-17'ydi, 1865-06-29'a çevrildi.",
   kaynak:"E. Schuyler, Turkistan: Notes of a Journey in Russian Turkistan, Khokand, Bukhara and Kuldja, I (New York 1877), Taşkent'in ele geçirilişi bölümü (hücum 27 Haziran, teslim 29 Haziran 1865) · kronoloji_rusya.js ile çapraz (atlas-içi, dayanak değil)", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Çift teyit: Schuyler c.1 s.113-114: Çernyayev saldırısı 27 Haziran sabahı Kamelan kapısına, surların aşılması ardından teslim ('ertesi gün'); Bosworth NID: 'Taşkent 1282/1865'te alındı' (AH 1282 ≈ 1865-05-27..1866-05-15). Gün: Schuyler teslimi 27-29 Haziran arasında verir; atlas 29 Haziran (teslim) uyumlu. Schuyler tarih takvimini belirtmez. [k2: Eugene Schuyler, Turkistan: Notes of a Journey in Russian Turkistan, Khokand, Bukhara and Kuldja, London 1876, c.1 (s.113-114; Appendix I 'History of Khokand' s.339-347) ve c.2 — https://archive.org/details/turkistannoteso01schu ; https://archive.org/details/turkistannotesa02schugoog ; C. E. Bosworth, The New Islamic Dynasties, Edinburgh 1996, no. 153-157 (Şeybânîler, Canoğulları, Mangıtlar, Kunduratlar-Hîve, Mingler-Hokand) — https://archive.org/details/bosworth-1996-dynastic-tables-03]" },
 
-{ kimlik:"m-015896", t:"1868-01-01",
+{ taraflar: ["hokand", "rusya"], kimlik:"m-015896", t:"1868-01-01",
   b:"Hudayâr Han, Rusya ile antlaşma imzaladı",
   tur:"antlasma", onem:3, dunya:2, kapsam:"dis",
   etiket:["siyaset","antlasma","toprak-kayip","hokand","konu-askeri","konu-siyasi","konu-diplomasi"],
@@ -590,7 +590,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Hudayâr Han'ın ağır vergileri ve Rus baskısına boyun eğmesi, geniş bir halk ayaklanmasını tetikledi; isyan üç yıl sürecek bir çöküş sürecini başlattı ve sonunda Rusya'nın doğrudan müdahalesine (1876 ilhakı) zemin hazırladı.",
   kaynak:"standart akademik kaynak (Cambridge History of Central Asia)", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Çift teyit (yıl): Schuyler c.2: 'Hokand'da 1873'te isyan çıktı, 1874'te yenilendi, 1875'te Rus işgaliyle sonuçlanan savaşa dönüştü'; Bosworth NID: 1292/1875 iç isyanın Rus ordusunu getirmesi (AH 1292 ≈ 1875-02-07..1876-01-27). Atlas 1873 başlangıç yılı Schuyler'le uyumlu. [k2: Eugene Schuyler, Turkistan: Notes of a Journey in Russian Turkistan, Khokand, Bukhara and Kuldja, London 1876, c.1 (s.113-114; Appendix I 'History of Khokand' s.339-347) ve c.2 — https://archive.org/details/turkistannoteso01schu ; https://archive.org/details/turkistannotesa02schugoog ; C. E. Bosworth, The New Islamic Dynasties, Edinburgh 1996, no. 153-157 (Şeybânîler, Canoğulları, Mangıtlar, Kunduratlar-Hîve, Mingler-Hokand) — https://archive.org/details/bosworth-1996-dynastic-tables-03]" },
 
-{ kimlik:"m-016088", t:"1876-02-19",
+{ taraflar: ["rusya", "hokand"], kimlik:"m-016088", t:"1876-02-19",
   b:"Hokand Hanlığı ilhak edildi",
   tur:"son", onem:5, dunya:2, kapsam:"dis",
   etiket:["askeri","son","toprak-kayip","hokand","konu-askeri","konu-siyasi"],
@@ -608,7 +608,7 @@ window.KRONOLOJI_OZBEK = [
   d:"Sadrazam Sokullu Mehmed Paşa'nın planladığı Don-Volga kanal seferi, Astrahan'ı kuşattı; kuşatma Eylül 1569'da terk edildi. Seferin gerekçelerinden biri, Orta Asyalı Müslümanların hac yolunu ve Osmanlı-Mâverâünnehir ticaret/diplomasi hattını Rus ilerleyişine karşı güvence altına almaktı — Şeybânî/Canoğulları Buhara'sıyla 16. yüzyıl boyunca süren mektuplaşmaların jeopolitik arka planı budur.", ic_not_d:"`dunya` değeri kronoloji_rusya.js'teki aynı olayla BİREBİR aynıdır.",
   kaynak:"kronoloji_rusya.js ile çapraz doğrulandı (aynı olay, Osmanlı-Rusya perspektifiyle orada da kayıtlı)", kunye:[] },
 
-{ kimlik:"m-013958", t:"1779-01-01",
+{ taraflar: ["buhara", "osmanli"], kimlik:"m-013958", t:"1779-01-01",
   b:"Buhara'dan Osmanlı'ya ilk büyük elçilik",
   tur:"diplomasi", onem:3, dunya:2, kapsam:"dis",
   etiket:["siyaset","diplomasi","osmanli-temasi","buhara","konu-siyasi","konu-diplomasi"],

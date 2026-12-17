@@ -108,7 +108,7 @@ window.OLAYLAR_ARKEOLOJI_MEZOPOTAMYA = [
   "ic_not_d": "YAZILI KAYIT (kronoloji okulu/kaynak bkz. kaynak alanı); kaynak tek yıl verir. Kaynak sınıfı: akademik-ikincil (birincil kazı yayını okunmadı). Kaynaktan okunan: «(Urnamma year 1, MC 2110)». Orta Kronoloji. MC: Urnamma 2110-2093, Şulgi 2092-2045, Amarsuena 2044-2036, Şusuen 2035-2027, Ibbi-Suen 2026-2003. MC II (rMC8): hepsi 8 yıl aşağı (Urnamma 2102-2085 ... Ibbi-Suen 2018-1995). Yazarlar Urnamma yıl1'den Babil I sonuna kadar göreli kronolojiyi ±1 yıl sağlam bulur (s.5). Egberts 2023 Tablo 1'de Ur III = '2100–2000 BC' (yuvarlak). Atlas dosyasında Ur için bit: MÖ 317 (-0316) (Brinkman) ayrı bir olgudur (yerleşimin yerel belge sonu).",
   "yer_id": "Ur (Tell al-Muqayyar)"
  },
- { kimlik:"m-000193", onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, "odak_yer":["Sippar (Tell Abu Habbah)"],
+ { "taraflar": ["gutium"], kimlik:"m-000193", onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, "odak_yer":["Sippar (Tell Abu Habbah)"],
   "t": "-2141-01-01",
   "k": "kayip",
   "b": "Akad İmparatorluğu (Sargon): Akad İmparatorluğu: son kral Şudurul'un saltanatı sona erer",
