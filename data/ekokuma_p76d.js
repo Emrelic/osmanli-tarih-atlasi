@@ -277,7 +277,7 @@ window.EKOKUMA_P76D = [
   kesinlik:"kesin",
   olay:["1882-07-11|İskenderiye"],
   "ic_not": "çift teyit: k1 TDV + k2 CMH XII: 11-12 Temmuz bombardıman ve 13 Eylül Tel el-Kebir uyumlu; Sultan'ın Arabi'yi âsi ilan etmeye hazır olduğu ve askerî sözleşmenin 13 Eylül'e dek imzasız kaldığı CMH'de var. Okunmadı: 15 Temmuz çıkarma günü, 6 Eylül âsi ilanı günü (CMH gün vermez), Derviş Paşa görevi. [k2: The Cambridge Modern History, c.XII (Cambridge 1910), s.436-438 (archive.org cambridgemodernh12actouoft): 11 Temmuz 1882 İskenderiye bombardımanı, 12 Temmuz bataryalar susturuldu; Sultan'ın Arabi'yi âsi ilanına istekli olması; 13 Eylül Tel el-Kebir]",
-  kaynak:"TDV: urabi-pasa (Hilal Görgün) · lozan-antlasmasi (Şerafettin Turan)" },
+  kaynak:"TDV: urabi-pasa (Hilal Görgün) · lozan-antlasmasi (Şerafettin Turan)", teyit: "TDV urabi-pasa tam metin okundu (Chrome, 16.12): KISMI - Derviş Pasa heyeti, 6 Eylul 1882 asi ilani, 13 Eylul Tellulkebir (asi ilani bir hafta once) uyusur. DUZELTME 16.12: ing-imp-urabi-kimdir turunda ayni maddede 11-12 Temmuz bombardimani ve 15 Temmuz giris gunleri BULUNDU (ilk aramam fazla katiydi): bu cumle de UYUSUR, karttaki KISMI hukmu kalkar. lozan-antlasmasi (17. madde) okunmadi. Kart metni degistirilmedi." },
 
 // ── H-0062 · İngiltere dost muydu düşman mıydı ────────────────────────────
 { id:"tartisma-ingiltere-dost-mu-dusman-mi-1856-1882", baslik:"İngiltere dost mu, düşman mı? (1856-1882)", tur:"tartisma",

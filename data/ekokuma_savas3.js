@@ -564,7 +564,7 @@ window.EKOKUMA_SAVAS3 = [
 
 // ── 27 · 1485-1491 Osmanlı-Memlük savaşı ────────────────────────────────
 { id:"savas-osmanli-memluk-1485", tur:"savas-hikayesi",
-  teyit:"DUZELTME 16.12 (kismi sonrasi): kisa metinden kaynakla desteklenmeyen 'iki sadrazam adayi esir dustu' ifadesi 'serdar Hersekzade Ahmed Pasa esir dustu' olarak daraltildi (TDV bayezid-ii + hersekzade-ahmed-pasa yalniz Hersekzade esirligini dogruluyor; ikinci esir bulunamadi). Yeni bilgi eklenmedi.",
+  teyit:"DUZELTME 16.12 (kismi sonrasi): kisa metinden kaynakla desteklenmeyen 'iki sadrazam adayi esir dustu' ifadesi 'serdar Hersekzade Ahmed Pasa esir dustu' olarak daraltildi (TDV bayezid-ii + hersekzade-ahmed-pasa yalniz Hersekzade esirligini dogruluyor; ikinci esir bulunamadi). Yeni bilgi eklenmedi.TDV bayezid-ii + hersekzade-ahmed-pasa tam metin okundu (Chrome, 16.12): KISMI — 1485 baslangic, alti yil, kesin zafer yok, 1491 baris, Cukurova/Dulkadir ustunluk yarisi, Hersekzade 1486 serdar-yaralanip esir-bir yil Kahire, 1488 Adana Memluklere geri gecti: uyusur. Fark: 'iki sadrazam adayi esir dustu' ifadesinin ikinci kisisi bu iki maddede dogrulanmadi (yalniz Hersekzade esir).",
   baslik:"Osmanlı-Memlük Savaşı (1485-1491)",
   kisa:"Çukurova ve Dulkadır toprağı üzerindeki nüfuz yarışı altı yıllık bir savaşa döndü; serdar Hersekzâde Ahmed Paşa esir düştü, kimse kesin zafer kazanamadı.",
   tarih_metin:"1485 (başlangıç) · 1486 (Hersekzâde'nin esareti) · 1488 (Ayas ve Adana) · 896 / 1491 (barış)",
@@ -862,7 +862,7 @@ window.EKOKUMA_SAVAS3 = [
   tartisma:"İsfahan katliamındaki 200.000 rakamı TDV Muzafferîler maddesinin verdiği sayıdır ve çağdaş kronik rivayetlerine dayanır; aynı madde İsfahan olaylarına yıl vermez, burada üç yıllık seferin içinde anlatıldı. Atlas maddesi olayı tek bir güne (Kasım 1387) bağlar; TDV seferi 1386-1388 diye verir.",
   kesinlik:"rivayet",
   olay:["1387-11-01|İran"],
-  kaynak:"TDV: timur (İran'ın parçalanmışlığı, üç yıllık sefer, Toktamış, beş yıllık sefer) · TDV: muzafferiler (İsfahan'ın teslimi ve katliam, Muzafferîlerin sonu) · TDV: ahmed-celayir (Tebriz'in yağması, Bağdat'a taşınma)",
+  kaynak:"TDV: timur (İran'ın parçalanmışlığı, üç yıllık sefer, Toktamış, beş yıllık sefer) · TDV: muzafferiler (İsfahan'ın teslimi ve katliam, Muzafferîlerin sonu) · TDV: ahmed-celayir (Tebriz'in yağması, Bağdat'a taşınma)", teyit: "TDV timur + muzafferiler + ahmed-celayir tam metin okundu (Chrome, 16.12): UYUSUR - 1386-1388 uc yillik sefer, Isfahan'da Timur'un memurlarinin oldurulmesi uzerine yaklasik 200.000 kisinin kilictan gecirilmesi, Tebriz'e gelis. Okunmadi: Tebriz yagmasi ayrintisi ve Bagdat'a tasinma.",
   gorsel:null, gorsel_kaynak:"aranmadı",
   ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV timur ve muzafferiler + Soylar ve Yıldırım, Avrasya Uluslararası Araştırmalar Dergisi 12/41 (2024) s. 281-296: Timur 1386-1388 yıllarını kapsayan ve dönemin kaynaklarında İran'a yapılan üç yıllık sefer olarak anılan harekâtı yaptı (Yezdî, Mar'aşî atıflı)." },
 
@@ -942,7 +942,7 @@ window.EKOKUMA_SAVAS3 = [
   tartisma:"Okunan TDV maddesi iki yılın yalnız sonucunu verir; savaş mı, el değiştirme mi olduğu ve günler belirsizdir.",
   kesinlik:"kesin",
   olay:["1414-01-01|Antep","1418-01-01|Darende"],
-  kaynak:"TDV: dulkadirogullari (Antep valiliği, Osmanlı dostluğu, 1414 ve 1418, Karaman seferi, Kayseri)",
+  kaynak:"TDV: dulkadirogullari (Antep valiliği, Osmanlı dostluğu, 1414 ve 1418, Karaman seferi, Kayseri)", teyit: "TDV dulkadirogullari tam metin okundu (Chrome, 16.12): UYUSUR - Sultan Seyh 1414'te Antep ve Darende'yi Dulkadirlilar'dan geri aldi; Mehmed Bey 1418'de Darende'yi tekrar alip Besni'yi ekledi. Okunmadi: kizini Celebi Mehmed'e verme ayrintisi.",
   gorsel:null, gorsel_kaynak:"aranmadı",
   ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV dulkadirogullari + Ayegül Kılıç, Avrasya Uluslararası Araştırmalar Dergisi 9/27 (2021) s. 438-460: Sultan Şeyh 1414'te Antep ve Darende'yi Dulkadirli'den aldı; Mehmed Bey Darende'yi geri alsa da 1417'de Darende, Besni ve Harput Dulkadirlilerden alındı." },
 
@@ -982,7 +982,7 @@ window.EKOKUMA_SAVAS3 = [
   tartisma:"Kuvvet rakamları TDV Şeybânî Han maddesinde verilir. Şeybânî Han'ın ölüm yeri ayrışır: Şeybânî Han maddesi yaralı sığındığı bir çiftlikte öldüğünü, Şah İsmâil maddesi savaş meydanında öldürüldüğünü yazar.",
   kesinlik:"kesin",
   olay:["1510-12-02|Merv"],
-  kaynak:"TDV: seybani-han (Merv kuşatması, mektuplar, kuvvetler, ölüm, kafatası ve deri) · TDV: sah-ismail (1512 Ubeydullah Han) · TDV: safeviler (Horasan'ın durumu, Merv ve Herat)",
+  kaynak:"TDV: seybani-han (Merv kuşatması, mektuplar, kuvvetler, ölüm, kafatası ve deri) · TDV: sah-ismail (1512 Ubeydullah Han) · TDV: safeviler (Horasan'ın durumu, Merv ve Herat)", teyit: "TDV seybani-han tam metin okundu (Chrome, 16.12): UYUSUR - Merv Kalesi'ne cekilme, Sah Ismail'in kusatmasi, Seybani Han'in basinin kesilmesi, kafatasinin Memluk sultani Kansu Gavri'ye, doldurulmus derisinin II. Bayezid'e gonderilmesi. Okunmadi: meydan okuma mektubu ve Murgab ayrintisi, sah-ismail ve safeviler maddeleri.",
   gorsel:null, gorsel_kaynak:"aranmadı",
   ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV seybani-han + Abdulkadir Macit, Eskişehir Osmangazi Üniversitesi İlahiyat Fakültesi Dergisi 11/2 (2024) s. 666-688 ve Remziye Çelik, Türk Dünyası Araştırmaları 130/257 (2022) s. 287-308: Merv Savaşı 1510 (H. 916), Şeybânî Han savaşta öldürüldü." },
 
