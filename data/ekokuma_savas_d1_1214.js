@@ -688,7 +688,7 @@ window.EKOKUMA_SAVAS_D1_1214 = [
  "yayin_adayi": false,
  "baslik": "1876 Sırp-Osmanlı Savaşı: Prens Milan Rus gönüllüleriyle neye girişti?",
  "olay": [
-  "1876-06-30|Sırbistan'ın müttefiki olarak",
+  "1876-07-02|Sırbistan'ın müttefiki olarak",
   "1876-06-30|Sırbistan Osmanlı Devleti'ne"
  ],
  "kisa": "1875 Hersek isyanından sonra Sırbistan ve Karadağ 1876 yazında Osmanlı'ya savaş açtı; Rus gönüllüler Sırp ordusunu destekledi, Kasım 1876 mütarekesine gelindi.",
