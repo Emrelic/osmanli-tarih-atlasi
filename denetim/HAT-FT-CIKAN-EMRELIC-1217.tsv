@@ -1,0 +1,56 @@
+islem	dosya	id	ayrinti
+cikarildi	d_sinirlar_erken_avrupa.js	av-no-se-1815	f=1815-12-31 doğrulanamadı: dosya dikişi yer tutucusu (1815-12-31); o gün sınır olayı yok, komşu kayıtla birleştirilmeli
+cikarildi	d_sinirlar_erken_avrupa.js	av-and-fr-1792	t=1923-10-29 doğrulanamadı: atlas ufku/yer tutucu (1923-10-29), sınır olayı değil; hat sürüyor
+cikarildi	d_sinirlar_erken_avrupa.js	av-and-es-1600	f=1600-01-01 doğrulanamadı: 1600 yer tutucu; Treccani yalnız 1278 ortak egemenliği verir, ispanya tarafı için başlangıç günü seçilmedi; t=1923-10-29 doğrulanamadı: atlas ufku/yer tutucu (1923-10-29), sınır olayı değil; hat sürüyor
+cikarildi	d_sinirlar_erken_avrupa.js	av-li-ch-1815	f=1815-12-31 doğrulanamadı: dosya dikişi yer tutucusu (1815-12-31); o gün sınır olayı yok, komşu kayıtla birleştirilmeli; t=1923-10-29 doğrulanamadı: atlas ufku/yer tutucu (1923-10-29), sınır olayı değil; hat sürüyor
+cikarildi	d_sinirlar_erken_avrupa.js	av-li-at-1918	t=1923-10-29 doğrulanamadı: atlas ufku/yer tutucu (1923-10-29), sınır olayı değil; hat sürüyor
+cikarildi	d_sinirlar_erken_avrupa.js	av-sm-1815	t=1860-03-22 doğrulanamadı: Treccani Romagna yalnız Mart 1860 plebisiti; 22.3 (Toskana kararnamesi günü olabilir, Emilia için 18.3) okunmadı
+cikarildi	d_sinirlar_erken_avrupa.js	av-sm-1860	f=1860-03-22 doğrulanamadı: Treccani Romagna yalnız Mart 1860 plebisiti; 22.3 (Toskana kararnamesi günü olabilir, Emilia için 18.3) okunmadı
+cikarildi	d_sinirlar_erken_avrupa.js	av-sm-1861	t=1923-10-29 doğrulanamadı: atlas ufku/yer tutucu (1923-10-29), sınır olayı değil; hat sürüyor
+cikarildi	d_sinirlar_erken_avrupa.js	av-pr-lt-1600	f=1600-01-01 doğrulanamadı: 1600 yer tutucu; hat 1422 Melno kesimine dayanır, prusya-dukaligi için başlangıç kaynakta okunmadı; t=1701-01-18 doğrulanamadı: yıl doğru (Treccani: Königsberg taç giyme 1701); gün okunmadı
+cikarildi	d_sinirlar_erken_avrupa.js	av-pr-lt-1701	f=1701-01-18 doğrulanamadı: yıl doğru (Treccani: Königsberg taç giyme 1701); gün okunmadı
+cikarildi	d_sinirlar_erken_avrupa.js	av-pr-lt-1871	t=1915-08-05 doğrulanamadı: 5 Ağu Rusların Varşova çekilişi (arama özeti); bu hat için Kaunas 19 Ağu 1915 (draugas.org, popüler). İşgal hukukî sınır değişimi değil
+cikarildi	d_sinirlar_erken_avrupa.js	av-parma-lom-po-1815	t=1859-06-11 doğrulanamadı: yıl doğru (Treccani Parma: 1859 diktatörlük); 11 Haziran günü okunmadı
+cikarildi	d_sinirlar_erken_avrupa.js	av-srb-bih-drina-1878	t=1882-03-06 doğrulanamadı: yıl doğru (Wesleyan hükümdar listesi 1882); 6 Mart günü yalnız arama özeti
+cikarildi	d_sinirlar_erken_avrupa.js	av-srb-bih-drina-1882	f=1882-03-06 doğrulanamadı: yıl doğru (Wesleyan hükümdar listesi 1882); 6 Mart günü yalnız arama özeti
+cikarildi	d_sinirlar_erken_avrupa.js	av-srb-bg-timok-1878	t=1882-03-06 doğrulanamadı: yıl doğru (Wesleyan hükümdar listesi 1882); 6 Mart günü yalnız arama özeti
+cikarildi	d_sinirlar_erken_avrupa.js	av-srb-bg-timok-1882	f=1882-03-06 doğrulanamadı: yıl doğru (Wesleyan hükümdar listesi 1882); 6 Mart günü yalnız arama özeti; t=1908-10-05 doğrulanamadı: yıl/ay doğru (IBS 130: Ekim 1908); 5 Ekim Bulgar ilanı günü okunan metinde yok
+cikarildi	d_sinirlar_erken_avrupa.js	av-srb-bg-timok-1908	f=1908-10-05 doğrulanamadı: yıl/ay doğru (IBS 130: Ekim 1908); 5 Ekim Bulgar ilanı günü okunan metinde yok
+cikarildi	d_sinirlar_erken_avrupa.js	av-eflak-os-tuna-1829	t=1859-02-05 doğrulanamadı: yıl doğru (IBS 53: 1859 ortak prens); 24 Ocak (Jülyen) günü yalnız gazeteci yazısı (rri.ro), akademik gün okunmadı
+cikarildi	d_sinirlar_erken_avrupa.js	av-eflak-os-tuna-1859	f=1859-02-05 doğrulanamadı: yıl doğru (IBS 53: 1859 ortak prens); 24 Ocak (Jülyen) günü yalnız gazeteci yazısı (rri.ro), akademik gün okunmadı
+cikarildi	d_sinirlar_erken_avrupa.js	av-eflak-dobruca-1829	t=1859-02-05 doğrulanamadı: yıl doğru (IBS 53: 1859 ortak prens); 24 Ocak (Jülyen) günü yalnız gazeteci yazısı (rri.ro), akademik gün okunmadı
+cikarildi	d_sinirlar_erken_avrupa.js	av-eflak-dobruca-1859	f=1859-02-05 doğrulanamadı: yıl doğru (IBS 53: 1859 ortak prens); 24 Ocak (Jülyen) günü yalnız gazeteci yazısı (rri.ro), akademik gün okunmadı
+cikarildi	d_sinirlar_erken_avrupa.js	av-dinyester-1600	f=1600-01-01 doğrulanamadı: 1600 yer tutucu; EoU: Dinyester üç yüzyıl Lehistan-Türkiye sınırı (yıl vermez)
+cikarildi	d_sinirlar_erken_avrupa.js	av-dinyester-hotin-1711	t=1793-01-23 doğrulanamadı: denenen sayfalarda gün okunmadı (yalnız arama özeti: İkinci Taksim 23.1.1793)
+cikarildi	d_sinirlar_erken_avrupa.js	av-dinyester-hotin-1793	f=1793-01-23 doğrulanamadı: denenen sayfalarda gün okunmadı (yalnız arama özeti: İkinci Taksim 23.1.1793)
+cikarildi	d_sinirlar_erken_avrupa.js	av-dinyester-orta-1711	t=1793-01-23 doğrulanamadı: denenen sayfalarda gün okunmadı (yalnız arama özeti: İkinci Taksim 23.1.1793)
+cikarildi	d_sinirlar_erken_avrupa.js	av-dinyester-orta-1793	f=1793-01-23 doğrulanamadı: denenen sayfalarda gün okunmadı (yalnız arama özeti: İkinci Taksim 23.1.1793)
+cikarildi	d_sinirlar_erken_bati.js	d1668-es-pt-guney	t=1815-12-31 doğrulanamadı: dosya dikişi yer tutucusu (1815-12-31); o gün sınır olayı yok, komşu kayıtla birleştirilmeli
+cikarildi	d_sinirlar_erken_bati.js	d1668-es-pt-kuzey	t=1815-12-31 doğrulanamadı: dosya dikişi yer tutucusu (1815-12-31); o gün sınır olayı yok, komşu kayıtla birleştirilmeli
+cikarildi	d_sinirlar_erken_bati.js	d1659-fr-es-bati-1792	t=1815-12-31 doğrulanamadı: dosya dikişi yer tutucusu (1815-12-31); o gün sınır olayı yok, komşu kayıtla birleştirilmeli
+cikarildi	d_sinirlar_erken_bati.js	d1659-fr-es-dogu-1792	t=1815-12-31 doğrulanamadı: dosya dikişi yer tutucusu (1815-12-31); o gün sınır olayı yok, komşu kayıtla birleştirilmeli
+cikarildi	d_sinirlar_erken_bati.js	d1659-fr-es-llivia-1792	t=1815-12-31 doğrulanamadı: dosya dikişi yer tutucusu (1815-12-31); o gün sınır olayı yok, komşu kayıtla birleştirilmeli
+cikarildi	d_sinirlar_erken_bati.js	d1713-fr-sav-ubaye-a	t=1720-08-02 doğrulanamadı: yıl doğru; Treccani (Sardegna, Diz. di Storia) adayı fiilen 2 Eylül 1720 teslim aldı der; 2.8 günü bulunamadı
+cikarildi	d_sinirlar_erken_bati.js	d1713-fr-sav-ubaye-b	f=1720-08-02 doğrulanamadı: yıl doğru; Treccani (Sardegna, Diz. di Storia) adayı fiilen 2 Eylül 1720 teslim aldı der; 2.8 günü bulunamadı
+cikarildi	d_sinirlar_erken_bati.js	d1751-no-se-1814	t=1815-12-31 doğrulanamadı: dosya dikişi yer tutucusu (1815-12-31); o gün sınır olayı yok, komşu kayıtla birleştirilmeli
+cikarildi	d_sinirlar_erken_bati.js	d1719-li-ch	t=1815-12-31 doğrulanamadı: dosya dikişi yer tutucusu (1815-12-31); o gün sınır olayı yok, komşu kayıtla birleştirilmeli
+cikarildi	d_sinirlar_erken_bati.js	d1815-lu-de	t=1815-12-31 doğrulanamadı: dosya dikişi yer tutucusu (1815-12-31); o gün sınır olayı yok, komşu kayıtla birleştirilmeli
+cikarildi	d_sinirlar_erken_amerika.js	e1795-us-es-31-dogu	t=1813-04-15 doğrulanamadı: çelişki: popüler kaynak (alabamapioneers) 15 Nisan, başka özetler 13 Nisan; Encyclopedia of Alabama yalnız 1813 (yıl doğru)
+cikarildi	d_sinirlar_erken_osmanli.js	d1739-hm-os-sava	t=1815-12-31 doğrulanamadı: dosya dikişi yer tutucusu (1815-12-31); o gün sınır olayı yok, komşu kayıtla birleştirilmeli
+cikarildi	d_sinirlar_erken_osmanli.js	d1739-ah-os-tuna	t=1815-12-31 doğrulanamadı: dosya dikişi yer tutucusu (1815-12-31); o gün sınır olayı yok, komşu kayıtla birleştirilmeli
+cikarildi	d_sinirlar_erken_osmanli.js	d1784-ru-os-kuban	f=1784-01-08 doğrulanamadı: denendi: TDV 403, bigenc 401, prlib boş; yalnız arama özeti (28.12.1783/8.1.1784 İstanbul senedi)
+cikarildi	d_sinirlar_erken_osmanli.js	d1629-kurland-isvec-daugava	f=1629-09-26 doğrulanamadı: yıl doğru (Altmark 1629, encyclopedia.com baltic-nations); 26.9 günü yalnız popüler/Vikipedi kaynakta
+cikarildi	d_sinirlar_erken_osmanli.js	d1721-kurland-ru-daugava	t=1795-03-28 doğrulanamadı: yalnız eski seyahat kitabı (runeberg genvoyages: 28 Mart 1795 dük feragati); akademik teyit yok
+cikarildi	d_sinirlar_erken_asya.js	de-ingiliz-maratha-chambal-1805	t=1818-06-03 doğrulanamadı: yıl 1818 (Marshman bl.28 Maratha düzeni); 3 Haziran günü okunan kaynakta yok
+duzeltildi	d_sinirlar_erken_avrupa.js	av-and-fr-1600	f: 1600-01-01 -> 1607-01-01
+duzeltildi	d_sinirlar_erken_avrupa.js	av-fr-baden-1815	f: 1815-12-31 -> 1815-11-20
+duzeltildi	d_sinirlar_erken_avrupa.js	av-fr-bavyera-1815	f: 1815-12-31 -> 1815-11-20
+duzeltildi	d_sinirlar_erken_avrupa.js	av-fr-prusya-1815	f: 1815-12-31 -> 1815-11-20
+duzeltildi	d_sinirlar_erken_avrupa.js	av-pr-lt-1815	f: 1815-12-31 -> 1815-06-09
+duzeltildi	d_sinirlar_erken_avrupa.js	av-pap-lom-po-1815	f: 1815-12-31 -> 1815-06-09
+duzeltildi	d_sinirlar_erken_avrupa.js	av-srb-bih-drina-1908	f: 1908-10-06 -> 1908-10-05
+duzeltildi	d_sinirlar_erken_avrupa.js	av-dalmacya-1815	f: 1815-12-31 -> 1815-06-09
+duzeltildi	d_sinirlar_erken_avrupa.js	av-dubrovnik-1815	f: 1815-12-31 -> 1815-06-09
+duzeltildi	d_sinirlar_erken_amerika.js	e1783-us-bna-stcroix	t: 1842-01-01 -> 1842-08-09
+duzeltildi	d_sinirlar_erken_amerika.js	e1783-us-bna-45-goller	t: 1842-01-01 -> 1842-08-09
+duzeltildi	d_sinirlar_erken_amerika.js	e1783-us-bna-superior-lotw	t: 1842-01-01 -> 1842-08-09
