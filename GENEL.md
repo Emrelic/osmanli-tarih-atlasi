@@ -1,4 +1,5 @@
 
+===== GENEL.md (son yazım 16.12 23:15) =====
 # GENEL — 15.12.2026 DEVİR NOTU — genel koordinatör "MACAIR 15 ARALIK-B" [3dd3cb]
 
 Önceki: MACAIR 15 ARALIK [802c08] (DEVIR-1215b.md, origin/claude/wonderful-payne-85b221 @0a334e382). Bu not 14.12 notunun yerine geçer.
@@ -61,3 +62,12 @@ Yedek: origin/yedek-mac-1216/devlet-onem, /mac-14-aralik. Arşivlendi: a70d73c9,
 ## 16.12 23:05 eki — post-it
 - 27 açık not (MACAIR 15-B ölçümü): sahipsiz 16 (#216-#231), sırası Claude'da 9 (#132,175,186,187,193,194,206,208,212).
 - Dağıtıcı atanmadı; öneri: 00:00 sonrası temiz HAVVA oturumu, 1 not=1 oturum, en çok 1-2 eşzamanlı. Bu gece yeni oturum yok (haftalık pay bitiyor).
+
+## 17.12 ~13:00 — DEVİR NOTU (MACAIR 16 ARALIK [903728], bağlam %81)
+Haftalık kullanım %5; bugünün tavanı %25. main: b614356fb (koşu inişi + P8 + P9). KASA P10 (hat dalları) kuruyor.
+- Makineler: UMIT P9 gün denetimi (6 parti sonra rapor) · HAVVA P7 iç not + P6 hakemlik (hafif) · EMRELIC P4 giriş okuma + P5 hat uçları (tam yük; RAM kapatma onayı kendi ekranında) · LAB emekli (EczAsist) · KASA yalnız kapı.
+- 22:00: koşu değerlendirmesi (bu oturumda zamanlayıcı bs8brqoyx; yeni koordinatör kendisi kursun). Binmesi gerekenler: hat partisi, dolgu düzeltmesi (postit-toplu-bosluk-1216). postit-216 lisans kararı gelmeden yayınlanmaz.
+- Açık Mac oturumları: postit-216/221/toplu-bosluk/toplu-1923, himaye-gorunum (dal himaye-hat-1217 itilmedi, onay o ekranda), mac-kaynak-okuma (arşivlenecek). Eski MACAIR koordinatörleri arşivlenecek.
+- Borç analizi: origin/borc-mac-1217 denetim/BORC-ANALIZ-1217.md. Yapılacak: P2 bayat 111 satır (KASA kuyruğu inince), P8 post-it (18 not sahipsiz).
+- Emre'den bekleyen: GitHub token iptali (A-HAVVA-1204c) · #216 SVN/HRV lisansı · mac-hakem-1216 yayını · himaye kalın hattı daraltma (Hive/Rusya) · UMIT silme onayı · Cambridge/Brill/MUSE/OUP girişleri · worktree/dal silme izni · tek kaynaklı kart ve savaş kartı üretimi kararı.
+- Emre kuralları (17.12): biten iş KASA'ya, kalan borca; koordinatör iş yaptıran oturum (işe uygun modelle yeni oturum); UMIT/HAVVA mesaide kastırmadan.
