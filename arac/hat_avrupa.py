@@ -319,6 +319,22 @@ bekle("Timok 1878 öncesi", "sirbistan-prensligi~osmanli", "1833-01-01", "1878-0
 bekle("Eflak Tuna 1829 öncesi", "eflak~osmanli", "1600-01-01", "1829-09-14", "açık sınır tarifi okunmadı; Turnu/Yergöğü/İbrail reayaları ayrıca kesilmeli")
 
 
+def suz(kayitlar):
+    """17.12 f/t dogrulamasi (denetim/HAT-FT-CIKAN-EMRELIC-1217.tsv): cikan kayit geri gelmez,
+    kalanin uclari ve tarih_dayanak'i suzgecten alinir. Suzgecte olmayan yeni kayit yazilmaz."""
+    with open(os.path.join(KOK, "arac", "hat_avrupa_suzgec.json"), encoding="utf-8") as fh:
+        sz = json.load(fh)
+    yeni = []
+    for k in kayitlar:
+        if k["id"] in sz["cikan"]:
+            continue
+        if k["id"] not in sz["kalan"]:
+            raise SystemExit("suzgecte yok (tarihleri dogrulanmadi): " + k["id"])
+        k.update(sz["kalan"][k["id"]])
+        yeni.append(k)
+    return yeni
+
+
 if __name__ == "__main__":
     ids = [k["id"] for k in KAYITLAR]
     assert len(ids) == len(set(ids)), [i for i in ids if ids.count(i) > 1]
@@ -330,6 +346,7 @@ if __name__ == "__main__":
         "// Kaynağı okunamayanlar: denetim/HAT-AVRUPA-KAYNAKSIZ-1216.tsv (bağlı değil).",
         "window.D_SINIRLAR_ERKEN_AVRUPA = [",
     ]
+    KAYITLAR[:] = suz(KAYITLAR)
     govde = ",\n".join(json.dumps(k, ensure_ascii=False, separators=(",", ":")) for k in KAYITLAR)
     with open(os.path.join(KOK, "data", "d_sinirlar_erken_avrupa.js"), "w", encoding="utf-8", newline="\n") as fh:
         fh.write("\n".join(bas) + "\n" + govde + "\n];\n")

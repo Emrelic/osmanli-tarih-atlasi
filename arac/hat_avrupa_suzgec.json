@@ -1,0 +1,358 @@
+{
+ "cikan": [
+  "av-and-es-1600",
+  "av-and-fr-1792",
+  "av-dinyester-1600",
+  "av-li-at-1918",
+  "av-li-ch-1815",
+  "av-no-se-1815",
+  "av-pr-lt-1600",
+  "av-pr-lt-1871",
+  "av-sm-1815",
+  "av-sm-1860",
+  "av-sm-1861"
+ ],
+ "kalan": {
+  "av-ru-no-1826": {
+   "f": "1826-05-14",
+   "t": "1905-06-07",
+   "tarih_dayanak": {
+    "f": {
+     "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs024.pdf",
+     "not": "St. Petersburg Sözleşmesi 14 Mayıs 1826 (okunan metin günü)"
+    },
+    "t": {
+     "url": "https://snl.no/unionsoppl%C3%B8sningen_i_1905",
+     "not": "Storting birliği 7 Haziran 1905te feshetti (sayfa 404 koduyla ama metin okundu; İsveç 26 Ekim sayar)"
+    }
+   }
+  },
+  "av-fi-no-1826": {
+   "f": "1826-05-14",
+   "t": "1905-06-07",
+   "tarih_dayanak": {
+    "f": {
+     "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs024.pdf",
+     "not": "St. Petersburg Sözleşmesi 14 Mayıs 1826 (okunan metin günü)"
+    },
+    "t": {
+     "url": "https://snl.no/unionsoppl%C3%B8sningen_i_1905",
+     "not": "Storting birliği 7 Haziran 1905te feshetti (sayfa 404 koduyla ama metin okundu; İsveç 26 Ekim sayar)"
+    }
+   }
+  },
+  "av-and-fr-1600": {
+   "f": "1607-01-01",
+   "t": "1792-09-22",
+   "tarih_dayanak": {
+    "f": {
+     "url": "https://www.treccani.it/enciclopedia/andorra/",
+     "not": "1600 yer tutucu; Foix hakları 1607de Fransız tacına geçti (yalnız yıl); ortak egemenlik 1278"
+    },
+    "t": {
+     "url": "https://www.conseil-constitutionnel.fr/les-constitutions-dans-l-histoire/constitution-du-24-juin-1793",
+     "not": "krallığı kaldıran 21-22 Eylül 1792 kararı"
+    }
+   }
+  },
+  "av-li-at-1719": {
+   "f": "1719-01-23",
+   "t": "1918-11-12",
+   "tarih_dayanak": {
+    "f": {
+     "url": "https://e-archiv.li/files/AT_HAL_U_1719_01_23_Diplom_Erhebung.pdf",
+     "not": "Liechtenstein prensliği diploması, Viyana 23 Ocak 1719"
+    },
+    "t": {
+     "url": "https://archontology.org/nations/austria/01_polity.php",
+     "not": "Cumhuriyet ilanı 12 Kasım 1918"
+    }
+   }
+  },
+  "av-fr-baden-1815": {
+   "f": "1815-11-20",
+   "t": "1871-01-18",
+   "tarih_dayanak": {
+    "f": {
+     "url": "https://mjp.univ-perp.fr/traites/1815paris.htm",
+     "not": "yer tutucu yerine Paris barışı 20 Kasım 1815 (Ren talvegi)"
+    },
+    "t": {
+     "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/prussia",
+     "not": "Alman İmparatorluğu Versay ilanı 18 Ocak 1871"
+    }
+   }
+  },
+  "av-fr-bavyera-1815": {
+   "f": "1815-11-20",
+   "t": "1871-01-18",
+   "tarih_dayanak": {
+    "f": {
+     "url": "https://mjp.univ-perp.fr/traites/1815paris.htm",
+     "not": "yer tutucu yerine Paris barışı 20 Kasım 1815 (Ren talvegi)"
+    },
+    "t": {
+     "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/prussia",
+     "not": "Alman İmparatorluğu Versay ilanı 18 Ocak 1871"
+    }
+   }
+  },
+  "av-fr-prusya-1815": {
+   "f": "1815-11-20",
+   "t": "1871-01-18",
+   "tarih_dayanak": {
+    "f": {
+     "url": "https://mjp.univ-perp.fr/traites/1815paris.htm",
+     "not": "yer tutucu yerine Paris barışı 20 Kasım 1815 (Ren talvegi)"
+    },
+    "t": {
+     "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/prussia",
+     "not": "Alman İmparatorluğu Versay ilanı 18 Ocak 1871"
+    }
+   }
+  },
+  "av-pr-lt-1815": {
+   "f": "1815-06-09",
+   "t": "1871-01-18",
+   "tarih_dayanak": {
+    "f": {
+     "url": "https://mjp.univ-perp.fr/traites/1815vienne2.htm",
+     "not": "yer tutucu yerine Viyana Nihai Senedi 9 Haziran 1815: Kongre düzeni (Prusya-Rusya hattına özgü madde okunmadı)"
+    },
+    "t": {
+     "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/prussia",
+     "not": "Alman İmparatorluğu Versay ilanı 18 Ocak 1871"
+    }
+   }
+  },
+  "av-pr-lt-1920": {
+   "f": "1920-01-10",
+   "t": "1923-02-16",
+   "tarih_dayanak": {
+    "f": {
+     "url": "https://history.state.gov/historicaldocuments/frus1919Parisv13/ch1",
+     "not": "Versay 10 Ocak 1920de yürürlüğe girdi"
+    },
+    "t": {
+     "url": "https://www.dhm.de/lemo/kapitel/weimarer-republik/aussenpolitik/memel",
+     "not": "Müttefikler Memel üzerinde Litvanya egemenliğini 16 Şubat 1923te tanıdı"
+    }
+   }
+  },
+  "av-pap-lom-po-1815": {
+   "f": "1815-06-09",
+   "t": "1859-11-10",
+   "tarih_dayanak": {
+    "f": {
+     "url": "https://mjp.univ-perp.fr/traites/1815vienne2.htm",
+     "not": "yer tutucu yerine Viyana Nihai Senedi 9 Haziran 1815: md.95 Po talvegi"
+    },
+    "t": {
+     "url": "https://it.wikisource.org/wiki/Pace_di_Zurigo_-_10_novembre_1859",
+     "not": "birincil metin: Zürih barışı 10 Kasım 1859"
+    }
+   }
+  },
+  "av-mincio-1859": {
+   "f": "1859-11-10",
+   "t": "1861-03-17",
+   "tarih_dayanak": {
+    "f": {
+     "url": "https://it.wikisource.org/wiki/Pace_di_Zurigo_-_10_novembre_1859",
+     "not": "birincil metin: Zürih barışı 10 Kasım 1859"
+    },
+    "t": {
+     "url": "https://archontology.org/nations/italy/01_polity.php",
+     "not": "İtalya Krallığı yasası 17 Mart 1861"
+    }
+   }
+  },
+  "av-mincio-1861": {
+   "f": "1861-03-17",
+   "t": "1866-10-03",
+   "tarih_dayanak": {
+    "f": {
+     "url": "https://archontology.org/nations/italy/01_polity.php",
+     "not": "İtalya Krallığı yasası 17 Mart 1861"
+    },
+    "t": {
+     "url": "https://it.wikisource.org/wiki/Pace_di_Vienna_-_3_ottobre_1866",
+     "not": "birincil metin: Viyana 3 Ekim 1866"
+    }
+   }
+  },
+  "av-srb-bih-drina-1908": {
+   "f": "1908-10-05",
+   "t": "1918-11-12",
+   "tarih_dayanak": {
+    "f": {
+     "url": "https://history.state.gov/historicaldocuments/frus1908/d30",
+     "not": "ilhak fermanları Budapeşte 5 Ekim 1908 tarihli (7 Ekimde yayımlandı)"
+    },
+    "t": {
+     "url": "https://archontology.org/nations/austria/01_polity.php",
+     "not": "Cumhuriyet ilanı 12 Kasım 1918"
+    }
+   }
+  },
+  "av-dalmacya-1721": {
+   "f": "1721-01-01",
+   "t": "1797-05-12",
+   "tarih_dayanak": {
+    "f": {
+     "url": "https://hrcak.srce.hr/file/175761",
+     "not": "yalnız yıl: Linea Mocenigo 1721 araziye işlendi"
+    },
+    "t": {
+     "url": "https://www.archontology.org/nations/italy/republic_of_venice/01_polity.php",
+     "not": "Büyük Konsey kararı 12 Mayıs 1797"
+    }
+   }
+  },
+  "av-dalmacya-1815": {
+   "f": "1815-06-09",
+   "t": "1878-07-13",
+   "tarih_dayanak": {
+    "f": {
+     "url": "https://mjp.univ-perp.fr/traites/1815vienne2.htm",
+     "not": "yer tutucu yerine Viyana Nihai Senedi 9 Haziran 1815: Dalmaçya Avusturyaya"
+    },
+    "t": {
+     "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs130.pdf",
+     "not": "Berlin Antlaşması 13 Temmuz 1878"
+    }
+   }
+  },
+  "av-dubrovnik-1699": {
+   "f": "1699-01-26",
+   "t": "1808-01-31",
+   "tarih_dayanak": {
+    "f": {
+     "url": "https://hrcak.srce.hr/file/106876",
+     "not": "Karlofça barışı 26 Ocak 1699 tarihinde sonuçlandı"
+    },
+    "t": {
+     "url": "https://hrcak.srce.hr/file/347756",
+     "not": "Fransızlar Dubrovnik Cumhuriyetini 31 Ocak 1808de kaldırdı"
+    }
+   }
+  },
+  "av-dubrovnik-1815": {
+   "f": "1815-06-09",
+   "t": "1878-07-13",
+   "tarih_dayanak": {
+    "f": {
+     "url": "https://mjp.univ-perp.fr/traites/1815vienne2.htm",
+     "not": "yer tutucu yerine Viyana Nihai Senedi 9 Haziran 1815: eski Raguza toprağı Avusturyaya"
+    },
+    "t": {
+     "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs130.pdf",
+     "not": "Berlin Antlaşması 13 Temmuz 1878"
+    }
+   }
+  },
+  "av-hirvat-bosna-1791": {
+   "f": "1791-08-04",
+   "t": "1878-07-13",
+   "tarih_dayanak": {
+    "f": {
+     "url": "https://hrcak.srce.hr/file/106876",
+     "not": "Ziştovi barışı 4 Ağustos 1791"
+    },
+    "t": {
+     "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs130.pdf",
+     "not": "Berlin Antlaşması 13 Temmuz 1878"
+    }
+   }
+  },
+  "av-dinyester-1699": {
+   "f": "1699-01-26",
+   "t": "1711-01-01",
+   "tarih_dayanak": {
+    "f": {
+     "url": "https://hrcak.srce.hr/file/106876",
+     "not": "Karlofça barışı 26 Ocak 1699 tarihinde sonuçlandı"
+    },
+    "t": {
+     "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CH%5CKhotyn.htm",
+     "not": "yalnız yıl: 1711 Hotin Türklere geri verildi"
+    }
+   }
+  },
+  "av-pr-lt-1701": {
+   "f": "1701-01-18",
+   "t": "1795-10-24",
+   "tarih_dayanak": "f=1701-01-18: Deutsches Historisches Museum, Preussen 1701, https://www.dhm.de/archiv/ausstellungen/preussen1701/anlass1.htm : III. Friedrich'in Königsberg'de taç giydiği gün"
+  },
+  "av-parma-lom-po-1815": {
+   "f": "1815-12-31",
+   "t": "1859-06-09",
+   "tarih_dayanak": "t=1859-06-09: Enciclopedia Italiana (Treccani), Parma e Piacenza, Ducato di, https://www.treccani.it/enciclopedia/parma-e-piacenza-ducato-di_(Enciclopedia-Italiana)/ : naibe Luisa Maria'nın düklükten kesin ayrılışı"
+  },
+  "av-srb-bih-drina-1878": {
+   "f": "1878-07-13",
+   "t": "1882-03-06",
+   "tarih_dayanak": "t=1882-03-06: Digithèque MJP (Univ. Perpignan), https://mjp.univ-perp.fr/constit/rs1882.htm : krallık yasasının tarihi (22 Şubat/6 Mart 1882)"
+  },
+  "av-srb-bih-drina-1882": {
+   "f": "1882-03-06",
+   "t": "1908-10-06",
+   "tarih_dayanak": "f=1882-03-06: Digithèque MJP (Univ. Perpignan), https://mjp.univ-perp.fr/constit/rs1882.htm : krallık yasasının tarihi (22 Şubat/6 Mart 1882)"
+  },
+  "av-srb-bg-timok-1878": {
+   "f": "1878-07-13",
+   "t": "1882-03-06",
+   "tarih_dayanak": "t=1882-03-06: Digithèque MJP (Univ. Perpignan), https://mjp.univ-perp.fr/constit/rs1882.htm : krallık yasasının tarihi (22 Şubat/6 Mart 1882)"
+  },
+  "av-srb-bg-timok-1882": {
+   "f": "1882-03-06",
+   "t": "1908-10-05",
+   "tarih_dayanak": "f=1882-03-06: Digithèque MJP (Univ. Perpignan), https://mjp.univ-perp.fr/constit/rs1882.htm : krallık yasasının tarihi (22 Şubat/6 Mart 1882) | t=1908-10-05: Digithèque MJP, https://mjp.univ-perp.fr/constit/bg.htm : bağımsızlık ilanı (22 Eylül/5 Ekim 1908)"
+  },
+  "av-srb-bg-timok-1908": {
+   "f": "1908-10-05",
+   "t": "1918-12-01",
+   "tarih_dayanak": "f=1908-10-05: Digithèque MJP, https://mjp.univ-perp.fr/constit/bg.htm : bağımsızlık ilanı (22 Eylül/5 Ekim 1908)"
+  },
+  "av-eflak-os-tuna-1829": {
+   "f": "1829-09-14",
+   "t": "1859-02-05",
+   "tarih_dayanak": "t=1859-02-05: Enciclopedia Italiana (Treccani), Cuza, https://www.treccani.it/enciclopedia/alexandru-ioan-cuza_(Enciclopedia-Italiana)/ : Cuza'nın Eflak prensi seçilmesi (24 Ocak J./5 Şubat)"
+  },
+  "av-eflak-os-tuna-1859": {
+   "f": "1859-02-05",
+   "t": "1878-07-13",
+   "tarih_dayanak": "f=1859-02-05: Enciclopedia Italiana (Treccani), Cuza, https://www.treccani.it/enciclopedia/alexandru-ioan-cuza_(Enciclopedia-Italiana)/ : Cuza'nın Eflak prensi seçilmesi (24 Ocak J./5 Şubat)"
+  },
+  "av-eflak-dobruca-1829": {
+   "f": "1829-09-14",
+   "t": "1859-02-05",
+   "tarih_dayanak": "t=1859-02-05: Enciclopedia Italiana (Treccani), Cuza, https://www.treccani.it/enciclopedia/alexandru-ioan-cuza_(Enciclopedia-Italiana)/ : Cuza'nın Eflak prensi seçilmesi (24 Ocak J./5 Şubat)"
+  },
+  "av-eflak-dobruca-1859": {
+   "f": "1859-02-05",
+   "t": "1878-07-13",
+   "tarih_dayanak": "f=1859-02-05: Enciclopedia Italiana (Treccani), Cuza, https://www.treccani.it/enciclopedia/alexandru-ioan-cuza_(Enciclopedia-Italiana)/ : Cuza'nın Eflak prensi seçilmesi (24 Ocak J./5 Şubat)"
+  },
+  "av-dinyester-hotin-1711": {
+   "f": "1711-01-01",
+   "t": "1793-01-23",
+   "tarih_dayanak": "t=1793-01-23: encyclopedia.com (Gale), Prussia maddesi, https://www.encyclopedia.com/places/germany-scandinavia-and-central-europe/german-political-geography/prussia : İkinci Taksim Rus-Prusya anlaşmasının günü"
+  },
+  "av-dinyester-hotin-1793": {
+   "f": "1793-01-23",
+   "t": "1812-05-28",
+   "tarih_dayanak": "f=1793-01-23: encyclopedia.com (Gale), Prussia maddesi, https://www.encyclopedia.com/places/germany-scandinavia-and-central-europe/german-political-geography/prussia : İkinci Taksim Rus-Prusya anlaşmasının günü"
+  },
+  "av-dinyester-orta-1711": {
+   "f": "1711-01-01",
+   "t": "1793-01-23",
+   "tarih_dayanak": "t=1793-01-23: encyclopedia.com (Gale), Prussia maddesi, https://www.encyclopedia.com/places/germany-scandinavia-and-central-europe/german-political-geography/prussia : İkinci Taksim Rus-Prusya anlaşmasının günü"
+  },
+  "av-dinyester-orta-1793": {
+   "f": "1793-01-23",
+   "t": "1812-05-28",
+   "tarih_dayanak": "f=1793-01-23: encyclopedia.com (Gale), Prussia maddesi, https://www.encyclopedia.com/places/germany-scandinavia-and-central-europe/german-political-geography/prussia : İkinci Taksim Rus-Prusya anlaşmasının günü"
+  }
+ }
+}
