@@ -23286,6 +23286,13 @@ window.SEHIR_TARIHCE_OSM = [
    },
    {
     "f": "1075-01-01",
+    "t": "1078-01-01",
+    "d": "buyuk-selcuklu",
+    "kesinlik": "yil",
+    "kaynak": "POSTIT-228 (Emre, 17 Aralık 2026): 1078 öncesi Anadolu fethi Büyük Selçuklu gösterilir; Anadolu Selçuklu Devleti 1078'de (m-004846, TDV iznik) ana devletten ayrılır. BEYANLI YAKLAŞIKLIK."
+   },
+   {
+    "f": "1078-01-01",
     "t": "1214-01-01",
     "d": "selcuklu",
     "kesinlik": {
