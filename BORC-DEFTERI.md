@@ -1520,3 +1520,17 @@ Bulut oturumunda WebFetch/curl islamansiklopedisi.org.tr, archive.org, dergipark
 - **D-UMIT-TEYIT3-DUR-1217** (UMIT, 17.12.2026, genel koordinatör talimatı): ikinci kaynak araması DURDURULDU (son parti verimi 4/24). Kalan 82 kart: denetim/CIFT-YOK-UMIT-1216.tsv.
 - **D-UMIT-DUZELT-1217** (UMIT, 17.12.2026): düzeltme adaylarından uygulanan 4: Wilhelm sözünün yeri, Akçura sonuç cümlesi, Kuyucu Selânikî atfı, tütün gün beyanı. UYGULANMAYAN (hakem ya da kaynak gerek): Merv 1510 günü, Dömeke Tırhala 12 Mayıs/24 Nisan, Savra komutan/yer, Zheng He gemi ölçüleri, Âlî Paşa doğum yılı, Brâncoveanu 4 Nisan, Arsenal 1709 (olay günü kronolojiye bağlı; bulunan kaynak hakemsiz), Freud kapak yılı ve XV. Louis yaşı (akademik kaynak kaydı yok), Kossuth, Khongjom, Habeş 1555/1557.
 | B-EMRELIC-1217-5 | 17.12 | EMRELIC 16 ARALIK | **B-EMRELIC-1217-2 ② kapandı:** Emre bu ekranda onayladı; Edge ve WhatsApp kapatıldı, EMRELİC'in 4 Chrome sekmesi kapatıldı, sonra sekme grubu kayboldu (kalan sekmelerin durumu ölçülemedi). ① Cambridge/Brill girişi hâlâ açık. | Boş RAM 3,7 → 4,5 GB. | Emre (yalnız ①) | Açık (①) |
+- **D-UMIT-GUN-HARITA-1217 (parti 10)** (UMIT, 17.12.2026): CELISKI 5, DOGRU 15, TEYITSIZ-DENENDI 4. Sonuç: denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv.
+- **D-UMIT-GUN-HARITA-1217 (parti 11)** (UMIT, 17.12.2026): CELISKI 4, DOGRU 18, TEYITSIZ-DENENDI 2. Sonuç: denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv.
+- **D-UMIT-GUN-HARITA-1217 (parti 12)** (UMIT, 17.12.2026): CELISKI 4, DOGRU 14, TEYITSIZ-DENENDI 6. Sonuç: denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv.
+- **D-UMIT-GUN-HARITA-1217 (parti 13)** (UMIT, 17.12.2026): CELISKI 2, DOGRU 18, TEYITSIZ-DENENDI 4. Sonuç: denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv.
+- **D-UMIT-GUN-HARITA-1217 (parti 14)** (UMIT, 17.12.2026): CELISKI 1, DOGRU 15, TEYITSIZ-DENENDI 8. Sonuç: denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv.
+- **D-UMIT-GUN-HARITA-1217 (parti 15)** (UMIT, 17.12.2026): CELISKI 3, DOGRU 13, TEYITSIZ-DENENDI 8. Sonuç: denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv.
+- **D-UMIT-GUN-HARITA-1217 (parti 16)** (UMIT, 17.12.2026): CELISKI 1, DOGRU 18, TEYITSIZ-DENENDI 5. Sonuç: denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv.
+- **D-UMIT-GUN-HARITA-1217 (parti 17)** (UMIT, 17.12.2026): CELISKI 10, DOGRU 10, TEYITSIZ-DENENDI 4. Sonuç: denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv.
+- **D-UMIT-GUN-HARITA-1217 (parti 18)** (UMIT, 17.12.2026): CELISKI 3, DOGRU 17, TEYITSIZ-DENENDI 4. Sonuç: denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv.
+- **D-UMIT-GUN-HARITA-1217 (parti 19)** (UMIT, 17.12.2026): CELISKI 5, DOGRU 13, TEYITSIZ-DENENDI 6. Sonuç: denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv.
+- **D-UMIT-GUN-HARITA-1217 (parti 20)** (UMIT, 17.12.2026): CELISKI 7, DOGRU 10, TEYITSIZ-DENENDI 7. Sonuç: denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv.
+- **D-UMIT-GUN-HARITA-1217 (parti 21)** (UMIT, 17.12.2026): CELISKI 3, DOGRU 18, TEYITSIZ-DENENDI 3. Sonuç: denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv.
+- **D-UMIT-GUN-HARITA-1217 (parti 22)** (UMIT, 17.12.2026): CELISKI 4, DOGRU 20. Sonuç: denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv.
+- **D-UMIT-GUN-HARITA-1217 (parti 23)** (UMIT, 17.12.2026): CELISKI 2, DOGRU 22. Sonuç: denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv.
