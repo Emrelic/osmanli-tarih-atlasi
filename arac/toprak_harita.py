@@ -16,9 +16,9 @@ from toprak_isaret import KOK, kararlar, maddeler
 
 
 def kirilmalar(y):
-    """(gün no) listesi: s/d/v dönem uçları."""
+    """(gün no) listesi: s/d/v/isg dönem uçları."""
     g = []
-    for kat in ("s", "d", "v"):
+    for kat in ("s", "d", "v", "isg"):
         for p in y.get(kat) or []:
             for u in ("f", "t"):
                 if p.get(u):
@@ -27,7 +27,7 @@ def kirilmalar(y):
 
 
 def sahip(y, gun):
-    for kat in ("d", "v", "s"):
+    for kat in ("isg", "d", "v", "s"):
         for p in y.get(kat) or []:
             if p.get("f") and p.get("t") and denetle.gun_no(p["f"]) <= gun < denetle.gun_no(p["t"]):
                 return p.get("d") or ("osmanli" if kat == "d" else "osmanli-vassal")
