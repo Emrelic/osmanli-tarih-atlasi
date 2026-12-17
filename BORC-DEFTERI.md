@@ -1493,3 +1493,4 @@ Bulut oturumunda WebFetch/curl islamansiklopedisi.org.tr, archive.org, dergipark
 - **D-UMIT-GUN-HARITA-1217 (parti 9)** (UMIT, 17.12.2026): CELISKI 3, DOGRU 17, TEYITSIZ-DENENDI 4. Sonuç: denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv.
 
 - **B-KASA-1217-1** (17.12, KASA): `yerlesimler_kamerika.js`deki 12 postit-235 yerlesiminde kayit duzeyinde `kaynak:` yok (kaynak tavani 2210->2222). `postit-229` P11'den cikarildi (Degismez 1b: Siverek 1098-1281, Cemisgezek 1234-1281 sahipsiz); EMRELIC'e dondu.
+- **D-POSTIT-213** (17.12, MAC): 49 noktaya MS 1 donemi 395'e kadar yazildi (dal postit-213-b). ACIK: (1) 395 sonrasi - ilk Turk donemi arasi Bizans zinciri yazilmadi; (2) OKUNMADI: Strabon 10.5 (Halki, Simi, Nisiros), 14.3 (Finike/Limyra), Elmali icin sahip tanigi yok; (3) denetle/paketle kosturulmadi; (4) dali itme onayi Emre'den bekliyor.
