@@ -136,7 +136,7 @@ window.EKOKUMA_EDEBIYAT = [
   }
 
   ,{ id:"kinalizade-ahlak-i-alai", tur:"edebiyat",
-    ic_not:"kısmî teyit (çift teyit DEĞİL): TDV Kınalızâde Ali Efendi / Ahlâk-ı Alâî (kartın kendi kaynağı, tam metin açılmadı) + Demirkol, Eskiyeni 33 (2016) s.51-78 ve Alandağlı, Yalova Sosyal Bilimler Dergisi 13/2 (2023) s.192-207 tam metin: Şam kadılığı (Temmuz 1563), üç ana bölüm, Semiz Ali Paşaya nisbet, doğum 1510 Isparta, ölüm 1572; FARK: Demirkol yazımın bir yıl önce başlayıp 25 Safer 973 = 21 Eylül 1565te bitirildiğini, Unana göre Semiz Ali Paşa 28 Haziran 1565te öldüğü için takdimin mümkün olmayabileceğini yazar; kart 1564 ve takdim der.",
+    ic_not:"kısmî teyit (çift teyit DEĞİL): TDV Kınalızâde Ali Efendi / Ahlâk-ı Alâî (kartın kendi kaynağı, tam metin açılmadı) + Demirkol, Eskiyeni 33 (2016) s.51-78 ve Alandağlı, Yalova Sosyal Bilimler Dergisi 13/2 (2023) s.192-207 tam metin: Şam kadılığı (Temmuz 1563), üç ana bölüm, Semiz Ali Paşaya nisbet, doğum 1510 Isparta, ölüm 1572; FARK: Demirkol yazımın bir yıl önce başlayıp 25 Safer 973 = 21 Eylül 1565te bitirildiğini, Unana göre Semiz Ali Paşa 28 Haziran 1565te öldüğü için takdimin mümkün olmayabileceğini yazar; kart 1564 ve takdim der. | K6 kısmî teyit (çift teyit DEĞİL): DergiPark 471934 (s.4): Kınalızâde, Tûsî ve Devvânî'yi tercümeyle yetinmeyip özgün görüş kattığını söyler (cevaba göre). FARK: kartın «çeviri/derleme değil» sözü fazla kesin olabilir; «yetmişten fazla nüsha» bulunamadı.",
     baslik:"Kınalızâde Ali Çelebi ve Ahlâk-ı Alâî",
     eser:{ ad:"Ahlâk-ı Alâî", tur:"ahlâk kitabı (Türkçe)" },
     sanatci:{ ad:"Kınalızâde Ali Efendi (Ali Çelebi)",
