@@ -1277,7 +1277,6 @@ gun	durum	yer	haritadaki_sahip	anahtar	baslik
 1440-01-01	uyusmuyor	Tiflis	gurcistan	m-009570	Cihan Şah Tiflis'i fethetti
 1441-01-01	uyusmuyor	Bahçesaray	(bos)	m-009575	Kırım Hanlığı'nın kuruluşu — Hacı Giray'ın Altınorda'dan bağımsızlaşması
 1442-06-02	uyusmuyor	Napoli	napoli	m-009595	Alfonso V'in Napoli'yi fethedip iki tacı birleştirmesi
-1443-01-01	uyusmuyor	Şehirköy (Pirot)	osmanli	m-009599	Haçlı ordusu Şehirköy'ü zaptetti — 'Uzun Sefer'in Nişava kolu
 1444-06-12	uyusmuyor	Edirne	osmanli	m-009608	Edirne-Segedin Antlaşması
 1445-08-01	uyusmuyor	Kasimov	moskova	m-009626	Kāsım Hanlığı'nın kurulmasına Moskova rıza gösterdi
 1446-01-01	uyusmuyor	Balyabadra (Patras)	mora-despotlugu	m-032564	II. Murad Balyabadra kasabasını aldı, iç kale direndi
@@ -1469,12 +1468,10 @@ gun	durum	yer	haritadaki_sahip	anahtar	baslik
 1538-01-01	uyusmuyor	Hîve	hive	m-011010	Buhara Özbek hanı Ubeydullah Hârizm'i (Hîve Hanlığı'nı) istila etti
 1538-01-01	uyusmuyor	İbrail	osmanli-vassal	m-011008	İbrail Eflak'tan alınıp doğrudan Osmanlı idaresine bağlandı
 1538-01-01	uyusmuyor	Zadar (Zara)	venedik	m-011009	Venedikliler Dalmaçya'da Ostrovica, Obrovac ve Scardona'yı aldı, Osmanlı da Nadin'i ele geçirdi
-1538-01-01	uyusmuyor	Herseknovi (Herceg Novi)	osmanli	m-011013	Herseknovi (Castelnuovo) Andrea Doria tarafından zaptedildi
 1538-02-24	uyusmuyor	Varad (Oradea)	osmanli-vassal	m-011014	Nagyvárad (Varad) Anlaşması — Macaristan'ın ikili paylaşımı
 1538-02-24	uyusmuyor	Varad (Oradea)	osmanli-vassal	m-011015	Nagyvárad Antlaşması — Zápolya-Ferdinand paylaşımı
 1538-04-06	uyusmuyor	Gaur (Lakhnautî)	__BOSLUK__	m-011016	Şîr Şah Sûrî, Bengal Sultanlığı'nı fethetti
 1538-08-04	uyusmuyor	Diu	portekiz-hindistani-goa	m-011021	Hadım Süleyman Paşa'nın Aden-Diu seferi
-1539-08-10	uyusmuyor	Herseknovi (Herceg Novi)	osmanli	m-011044	Herseknovi'nin (Castelnuovo) Barbaros Hayreddin Paşa tarafından geri alınması
 1540-10-02	uyusmuyor	Nakşa	osmanli-vassal	m-011056	Osmanlı-Venedik antlaşmasıyla hükümranlığın resmen devri
 1540-10-02	uyusmuyor	İstanbul	osmanli	m-011055	Üçüncü savaşın sonu — Ege mevzilerinin bırakılması
 1540-11-01	uyusmuyor	Mora (Tripoliçe)	osmanli	m-011058	Anabolu'nun (Nauplion) antlaşmayla devralınması
@@ -1686,8 +1683,6 @@ gun	durum	yer	haritadaki_sahip	anahtar	baslik
 1672-10-18	uyusmuyor	Kamaniçe	osmanli	m-012746	Bucaş Antlaşması — Lehistan Doroşenko Ukrayna'sından vazgeçti
 1673-01-01	uyusmuyor	Tancûr (Thanjavur)	nayak-devletleri	m-012752	Madurai nâyakı Çokkanâtha Tancavur'u alıp Tancavur nâyaklığına son verdi
 1674-07-04	uyusmuyor	Pondişeri	fransa	m-012760	Fransızlar Pondişeri'yi kurdu
-1676-09-19	uyusmuyor	Çehrin (Çigirin)	kazak-hetmanligi	m-012771	Doroşenko Samoyloviç'e teslim oldu — Çehrin Moskova'ya geçti
-1676-09-19	uyusmuyor	Çehrin (Çigirin)	kazak-hetmanligi	m-012770	Doroşenko Çehrin'i Samoyloviç'e teslim etti
 1678-01-01	uyusmuyor	Kaşgar	yarkent-hanligi	m-012779	Âfâk Hoca Kalmuk desteğiyle emîr oldu — hocalar dönemi başladı
 1679-06-29	uyusmuyor	Saint-Germain-en-Laye	fransa	kronoloji_isvec_a.js#1679-06-29#3067d1c0a7	Saint-Germain Antlaşması — Brandenburg fethettiği İsveç Pomeranya'sını geri verdi
 1679-09-02	uyusmuyor	Fontainebleau	fransa	kronoloji_isvec_a.js#1679-09-02#5ea44381bd	Fontainebleau Barışı — Danimarka fethettiği İsveç topraklarını iade etmeye zorlandı
@@ -1725,7 +1720,6 @@ gun	durum	yer	haritadaki_sahip	anahtar	baslik
 1699-01-26	uyusmuyor	Kamaniçe	osmanli	m-013055	Karlofça Antlaşması: Kamaniçe, Bar (Podolya) ve Sağ Yaka Ukrayna Lehistan'a döndü
 1700-01-01	uyusmuyor	Berâve	somali	m-013068	Ecuran Sultanlığı'nın dağılması ve Geledi ile yerel sultanlıkların doğuşu
 1700-07-14	uyusmuyor	Azak	rusya	m-013074	İstanbul Antlaşması — Azak'ın Rusya'ya bırakılması
-1702-10-06	uyusmuyor	Roermond	ispanya	m-013094	Müttefik ordusu Roermond'u aldı
 1704-01-01	uyusmuyor	Bolşeretsk	(bos)	m-013111	Bolşeretsk ostrogu kuruldu — Kamçatka'nın batı kıyısında
 1706-05-23	uyusmuyor	Leuven	ispanya	m-013124	Ramillies Muharebesi — Marlborough Güney Hollanda'yı aldı
 1706-07-02	uyusmuyor	Madrid	ispanya	kronoloji_portekiz_c.js#1706-07-02#9c63f47a59	Galway ve Minas Markisi'nin Portekiz-İngiliz ordusu Madrid'e girdi
@@ -1755,7 +1749,6 @@ gun	durum	yer	haritadaki_sahip	anahtar	baslik
 1715-09-07	uyusmuyor	Anabolu (Nauplion)	osmanli	m-013245	Mora'nın kaybı — Damad Ali Paşa harekâtı
 1715-11-11	uyusmuyor	Edirne	osmanli	kronoloji_venedik_mora_1684_1718.js#1715-11-11#6f81dd20e4	Sadrazam Damad Ali Paşa Mora seferini bitirip Edirne'ye döndü
 1715-11-15	uyusmuyor	Anvers (Antwerpen)	avusturya-hollandasi	m-013246	Bariyer Antlaşması — Hollanda güney Alçak Ülkeler'de kale garnizonları kazandı
-1717-11-30	uyusmuyor	Lhasa	tibet-ganden-phodrang	m-013271	Cungarlar Lhasa'yı bastı — Lajang Han öldürüldü, Tibet Cungar işgaline girdi
 1718-07-21	uyusmuyor	Belgrad	macaristan-habsburg	m-013284	Pasarofça Antlaşması: Belgrad, Banat ve Küçük Eflak Avusturya'ya; Venedik Dalmaçya'da kazanır
 1718-07-21	uyusmuyor	Belgrad	macaristan-habsburg	m-013283	Pasarofça Antlaşması — Belgrad ve Kuzey Sırbistan Avusturya'ya bırakıldı
 1718-07-21	uyusmuyor	Semendire	macaristan-habsburg	m-013278	Pasarofça Antlaşması — Mora kazanıldı, Belgrad ve Banat kaybedildi
@@ -1786,22 +1779,14 @@ gun	durum	yer	haritadaki_sahip	anahtar	baslik
 1735-05-08	uyusmuyor	Derbend	safevi	m-013465	Derbend'in İran'a teslimi — on üç yıllık Rus işgalinin sonu
 1735-06-19	uyusmuyor	Revan	osmanli	m-013467	Baghavard (Arpaçay) bozgunu — Kafkasya'nın Nâdir Han'a kaybı
 1736-03-08	yerlesimi-yok	Alamut		m-013483	Alamut: safevî devleti (iran) hâkimiyeti sona erdi (devralan kaynakta belirsiz)
-1736-06-01	uyusmuyor	Or Kapı (Ferahkirman)	osmanli-vassal	m-013486	Or Kapı'nın Münnich'e teslimi — Rus ordusu Kırım'a girdi
 1736-06-19	uyusmuyor	Kılburun (Kinburn)	osmanli	m-013487	Kılburun Kalesi'nin Leontiev'e teslimi
 1736-06-27	uyusmuyor	Bahçesaray	osmanli-vassal	m-013489	Feldmareşal Münnich komutasındaki Rus ordusu Kırım'ı istila etti, Han Sarayı'nı ve Bahçesaray'ı yaktı
-1736-07-13	uyusmuyor	Azak	osmanli	m-013490	Azak'ın Ruslara düşüşü
 1736-09-01	uyusmuyor	İstanbul	osmanli	m-013492	İstanbul Antlaşması — Güney Kafkasya'nın İran'a terki
-1737-07-11	uyusmuyor	Özi	osmanli	m-013502	Özi (Ochakov) Kalesi'nin Ruslara düşüşü
-1737-07-25	uyusmuyor	Karasubazar	osmanli-vassal	m-013505	Lacy'nin öncüsü Karasubazar'ı aldı ve yaktı
-1737-07-27	uyusmuyor	Niş	osmanli	m-013506	Niş'in Avusturya'ya düşüşü — Seckendorf'un Sırbistan harekâtı
-1737-10-16	uyusmuyor	Niş	osmanli	m-013509	Niş'in Avusturya'dan geri alınışı
 1739-01-01	uyusmuyor	Lahor	babur-imparatorlugu	kronoloji_cok_iran_c.js#1739-01-01#f2d9ab92a5	Nâdir Şah Lahor'a girdi (Hindistan seferi)
 1739-03-13	uyusmuyor	Delhi	babur-imparatorlugu	m-013528	Nadir Şah Delhi'yi işgal edip yağmaladı
 1739-03-13	uyusmuyor	Delhi	babur-imparatorlugu	m-013527	Nadir Şah'ın Hindistan seferi — Delhi'nin yağmalanması
 1739-05-25	uyusmuyor	Kayrevan	osmanli-vassal	m-013529	Kayrevan düştü, Hüseyin Paşa öldürüldü
 1739-08-20	uyusmuyor	Bacatá (Bogotá)	yeni-granada-valiligi	m-013534	Yeni Granada Valiliği kalıcı olarak yeniden kuruldu
-1739-08-28	uyusmuyor	Hotin	osmanli	m-013535	Stavuçani yenilgisi ve Hotin'in Ruslara teslimi (1736-1739 Osmanlı-Rus Savaşı)
-1739-12-12	uyusmuyor	Özi	osmanli	m-013544	Özi Rus işgalinden döndü: 1739 barışıyla kale yıkıldıktan sonra teslim edildi
 1739-12-12	uyusmuyor	Azak	rusya	m-013545	Rusya ile barışın ahidnamesi: Kabartay tarafsız, Azak yıkılacak
 1740-01-01	uyusmuyor	Tatta (Thatta)	sind	m-013554	Nâdir Şah Sind'i hâkimiyeti altına aldı
 1740-01-01	uyusmuyor	Buhara	buhara	m-013553	Nâdir Şah'ın istilası — Buhara ve Hîve nominal vassal oldu
@@ -1816,11 +1801,9 @@ gun	durum	yer	haritadaki_sahip	anahtar	baslik
 1746-09-06	uyusmuyor	Cenova	cenova	m-013605	Avusturya ordusunun Cenova'yı işgali
 1747-01-01	uyusmuyor	Revan	afsar	m-013608	Revan Hanlığı müstakil hâle geldi
 1747-01-01	uyusmuyor	Hîve	afsar	m-013609	Nâdir Şah'ın ölümüyle Gāib Han Hîve'nin istiklâlini ilan etti
-1747-05-16	uyusmuyor	Terneuzen	hollanda	m-013610	Fransızlar Hulst'u ve Axel adasını (Terneuzen) işgal etti
 1747-09-16	uyusmuyor	Anvers (Antwerpen)	avusturya-hollandasi	kronoloji_cok_fransa_b.js#1747-09-16#8ae8b7c328	Fransız birlikleri Bergen-op-Zoom'u aldı
 1748-01-01	uyusmuyor	Parma	parma	m-013617	Mariya Terezya Parma ve Piacenza'yı İspanya infantı Don Felipe'ye bıraktı
 1748-10-01	uyusmuyor	Aachen	almanya	m-013620	Aachen Barışı — Maria Theresia'nın tanınması, Silezya'nın kaybı
-1749-01-28	uyusmuyor	Terneuzen	hollanda	m-013624	Fransızlar Zeeuws-Vlaanderen'i boşalttı
 1750-01-03	uyusmuyor	Trivandrum (Thiruvananthapuram)	travankur	m-013636	Trippadidânam: kral ülkeyi Padmanâbha tapınağına bağışladı
 1751-01-01	uyusmuyor	Revan	revan-hanligi	m-013641	Gürcü ordusu Revan Hanı Mîr Mehdî'yi yendi — Revan hanları Gürcülere bağımlı oldu
 1751-01-01	uyusmuyor	Murşidâbâd	bengal-nevabligi	m-013642	Alîverdi Han, Maratha akınlarını Orissa'yı bırakıp haraç ödeyerek durdurdu
@@ -1851,17 +1834,9 @@ gun	durum	yer	haritadaki_sahip	anahtar	baslik
 1769-01-01	uyusmuyor	Hotin	osmanli	m-013805	Hotin Ruslara düştü — Memleketeyn Rus işgaline girdi
 1769-01-01	uyusmuyor	Katmandu	nepal	m-013809	Patan ve Bhaktapur da alındı; vadi tek yönetimde birleşti
 1769-01-01	uyusmuyor	Hotin	osmanli	m-013810	Rus ordusunun Dinyester'i geçerek Boğdan'a girmesi (1768-1774 Osmanlı-Rus Savaşı)
-1769-09-20	uyusmuyor	Hotin	osmanli	m-013817	Hotin Kalesi'nin Ruslara kaybı
-1770-08-12	uyusmuyor	Yedisan bozkırı	osmanli-vassal	m-013831	Yedisan ve Bucak Nogaylarının Rus himayesine geçmesi
-1770-09-01	uyusmuyor	Kili	osmanli	m-013833	Kili Kalesi'nin Repnin'e teslimi
-1770-09-27	uyusmuyor	Bender	osmanli	m-013835	Bender'in Ruslara kaybı
-1770-10-09	uyusmuyor	Akkirman	osmanli	m-013836	Dinyester ağzında Akkirman Kalesi düştü
 1771-01-01	uyusmuyor	Or Kapı (Ferahkirman)	osmanli-vassal	m-013838	Prens Dolgorukov idaresindeki Rus kuvvetleri Kırım yarımadasını istila etti
 1771-06-01	uyusmuyor	Şam	osmanli	m-013843	Şam'ın Ali Bey/Ebu'z-Zeheb kuvvetlerince ele geçirilmesi
 1771-06-11	uyusmuyor	Şam	osmanli	m-013844	Ebu'z-Zeheb'in ihaneti — Şam'dan Mısır'a ani dönüşü
-1771-06-26	uyusmuyor	Or Kapı (Ferahkirman)	osmanli-vassal	m-013845	Orkapı hattının Ruslara geçmesi
-1771-06-29	uyusmuyor	Kerç	osmanli	m-013846	Arabat Kalesi'nin düşmesi; Kerç, Yenikale ve Taman'ın Rus eline geçmesi
-1771-07-01	uyusmuyor	Bahçesaray	osmanli-vassal	m-013847	Kırım yarımadasının Rus işgali
 1772-01-01	uyusmuyor	Lvov	lehistan	m-013849	Lehistan'ın birinci paylaşımı — Galiçya'nın ilhakı
 1772-01-01	uyusmuyor	Haliç	lehistan	m-013851	Haliç: Lehistan-Litvanya Birliği → Habsburg Avusturya
 1772-08-05	uyusmuyor	Varşova	lehistan	m-013859	Lehistan'ın Birinci Paylaşımı: Prusya, Rusya ve Avusturya Lehistan-Litvanya'dan toprak alır
@@ -1874,47 +1849,21 @@ gun	durum	yer	haritadaki_sahip	anahtar	baslik
 1775-05-07	uyusmuyor	İstanbul	osmanli	m-013908	Bukovina'nın (Kuzey Boğdan) Avusturya'ya terki
 1776-07-04	uyusmuyor	Çernovitz (Çernivtsi)	avusturya	m-013926	Bukovina sınır senedi imzalandı
 1776-08-01	uyusmuyor	Buenos Aires	ispanya	m-013928	Río de la Plata Valiliği kuruldu — Buenos Aires merkezli yeni İspanyol valiliği
-1776-09-15	uyusmuyor	New Amsterdam (New York)	abd	m-013929	İngilizler Manhattan'a çıktı — New York İngiliz işgaline girdi
-1776-12-03	uyusmuyor	Or Kapı (Ferahkirman)	kirim	m-013930	General Prozorovski Or Kapı'yı ele geçirdi, Şâhin Giray'ın konumu güçlendi
-1776-12-03	uyusmuyor	Or Kapı (Ferahkirman)	kirim	m-013931	Prozorovski Or Kapı'yı işgal etti — Rus kuvvetleri ilhaka kadar Orkapı'da kaldı
-1777-09-26	uyusmuyor	Philadelphia	abd	m-013937	İngiliz ordusu Filadelfiya'ya girdi — Kıta Kongresi'nin kenti işgal edildi
 1778-01-01	uyusmuyor	Vientiane	vientiane-krallik	m-013942	Taksin Vientiane'i aldı — Siyam Laos krallıklarına üstün geldi
-1778-06-18	uyusmuyor	Philadelphia	abd	m-013949	İngilizler Filadelfiya'yı boşalttı ve New York'a çekildi
 1778-12-17	uyusmuyor	Vincennes (Poste Vincennes)	ingiltere	m-013953	Henry Hamilton Vincennes'i geri aldı
-1778-12-29	uyusmuyor	Savannah	abd	m-013954	İngilizler Savannah'ı aldı — Güney seferi başladı
 1779-05-13	uyusmuyor	Münih	bavyera	m-013969	Teschen Barışı: Innviertel Avusturya'ya geçti
-1780-05-12	uyusmuyor	Charleston (Charles Town)	abd	m-013977	Charleston İngilizlere teslim oldu — Lincoln ordusuyla birlikte esir düştü
-1781-01-28	uyusmuyor	Wilmington (Kuzey Karolayna)	abd	m-013985	İngilizler Wilmington'ı (Kuzey Karolina) işgal etti
-1781-11-18	uyusmuyor	Wilmington (Kuzey Karolayna)	abd	m-013994	İngilizler Wilmington'ı tahliye etti
 1782-02-05	uyusmuyor	Menorka (Mahon)	ingiltere	m-014001	Menorca'nın İngilizlerden geri alınması
 1782-05-14	uyusmuyor	Kerç	rusya	m-014007	Şâhin Giray Ruslara sığındı, Kırım'daki kontrolünü kaybetti
-1782-07-11	uyusmuyor	Savannah	abd	m-014010	İngilizler Savannah'ı tahliye etti
-1782-12-14	uyusmuyor	Charleston (Charles Town)	abd	m-014014	İngilizler Charleston'ı tahliye etti
 1783-01-01	uyusmuyor	Haydarâbâd (Sind)	sind	m-014017	Talpur sülâlesinden Mîr Feth Ali Han Sind'e hâkim oldu
 1783-08-04	uyusmuyor	Tiflis	gurcistan	m-014025	Georgievsk Antlaşması — Kartli-Kaheti Rusya himayesine girdi
 1783-08-04	uyusmuyor	Tiflis	gurcistan	m-014026	Georgievsk Antlaşması — Kartli-Kaheti Rusya himayesine girdi
 1783-09-03	uyusmuyor	Paris	fransa	m-014029	Paris Antlaşması — Amerikan bağımsızlığının tanınması
 1783-09-03	uyusmuyor	Paris	fransa	m-014028	Paris Antlaşması — Amerikan bağımsızlığı tanındı
-1783-11-25	uyusmuyor	New Amsterdam (New York)	abd	m-014032	İngilizler New York'u tahliye etti — ABD'deki son İngiliz garnizonu çekildi
 1784-01-01	uyusmuyor	Üç Aziz Körfezi (Trekh Svyatiteley)	(bos)	m-014035	Şelihov, Kodiak'ta Üç Aziz Körfezi yerleşimini kurdu — Alaska'da ilk kalıcı Rus yerleşimi
 1784-01-08	uyusmuyor	İstanbul	osmanli	m-014039	İstanbul'da imzalanan antlaşmayla Osmanlı, Kırım'ın Rusya'ya ilhakını resmen tanıdı
 1785-01-01	uyusmuyor	Buhara	buhara	m-014045	Canoğulları hanedanının sonu — Mangıt emirliğinin kuruluşu
-1788-01-01	uyusmuyor	Drežnik (Drežnik Grad)	osmanli	m-014069	Drežnik'in Avusturya'ca zaptı — Dubica Savaşı'nın batı cephesi
-1788-04-24	uyusmuyor	Böğürdelen (Šabac)	osmanli	m-014077	Böğürdelen'in ikinci Avusturya işgali — Sava cephesinin açılması
-1788-08-26	uyusmuyor	Bosna Dubiçası (Bosanska Dubica)	osmanli	m-014082	Dubica'nın Avusturya'ya düşüşü
-1788-09-01	uyusmuyor	Hotin	osmanli	m-014083	Hotin'in Avusturya-Rus kuvvetlerince zaptı
-1788-10-03	uyusmuyor	Bosna Novi'si (Bosanski Novi)	osmanli	m-014085	Laudon Una üzerindeki Novi kalesini aldı
-1788-12-17	uyusmuyor	Özi	osmanli	m-014088	Özi'nin düşüşü
 1789-01-01	uyusmuyor	Akkirman	osmanli	m-014093	Akkirman'ın Ruslar tarafından ele geçirilmesi
-1789-10-13	uyusmuyor	Belgrad	osmanli	m-014113	Belgrad ve Semendire'nin Avusturya'nın eline geçmesi
-1789-11-01	uyusmuyor	Bükreş	osmanli-vassal	m-014115	Avusturya ordusunun (Coburg) Bükreş'i işgali
-1789-11-14	uyusmuyor	Bender	osmanli	m-014116	Bender Kalesi'nin Potemkin'e teslimi
-1790-01-01	uyusmuyor	Cetin (Cetingrad)	osmanli	m-014123	Cetin Kalesi'nin Avusturya'ca zaptı
 1790-01-11	uyusmuyor	Brüksel	avusturya-hollandasi	m-014125	Belçika Birleşik Eyaletleri kuruldu
-1790-10-24	uyusmuyor	Kili	osmanli	m-014141	Kili Kalesi'nin Ruslara teslimi
-1790-12-22	uyusmuyor	İsmail	osmanli	m-014142	İsmail Kalesi'nin düşüşü ve katliamı
-1791-07-26	uyusmuyor	Anapa	osmanli	m-014158	Anapa'nın Ruslar tarafından işgali (üçüncü kuşatma)
-1791-08-04	uyusmuyor	Bükreş	osmanli-vassal	m-014161	Ziştovi — Avusturya Bükreş'ten ve Eflak'tan çekildi
 1792-01-09	uyusmuyor	Yaş	osmanli-vassal	m-014178	Yaş Antlaşması — Rusya Dinyester'de Boğdan'ın komşusu oldu
 1792-01-09	uyusmuyor	Yaş	osmanli-vassal	m-014177	Yaş Antlaşması — Kırım'ın ilhakı tanındı, sınır Dinyester'e taştı
 1792-02-12	uyusmuyor	Oran	ispanya	m-014183	Vehrân'ın (Oran) İspanyollarca boşaltılması ve Cezayir'e devri
@@ -1925,7 +1874,6 @@ gun	durum	yer	haritadaki_sahip	anahtar	baslik
 1793-01-23	uyusmuyor	Varşova	lehistan	m-014214	Polonya'nın İkinci Paylaşımı
 1793-07-22	uyusmuyor	Grodno	lehistan	kronoloji_polonya.js#1793-07-22#7122a0b398	Grodno Sejmi Rusya'ya toprak devri antlaşmasını imzaladı — İkinci Bölüşme'nin yasallaştırılması
 1793-09-26	uyusmuyor	Grodno	lehistan	kronoloji_polonya.js#1793-09-26#4d1fad0e16	Grodno Sejmi Prusya'ya devri onayladı — Gdańsk Prusya'ya geçti
-1794-10-23	uyusmuyor	Terneuzen	hollanda	m-014243	Fransız Cumhuriyeti ordusu Terneuzen ve Hulst'u işgal etti
 1794-11-04	uyusmuyor	Varşova	lehistan	m-014244	Praga katliamı — Varşova'nın düşüşü
 1794-11-19	uyusmuyor	Londra	ingiltere	kronoloji_ingiltere_birlesik2.js#1794-11-19#70e2a8201e	Jay Antlaşması — Britanya Kuzeybatı karakollarını boşaltmayı kabul etti
 1794-12-23	uyusmuyor	Kirman	kacar	kronoloji_cok_iran_c.js#1794-12-23#9189f1afc7	Lutf Ali Han Ağa Muhammed'e yenildi ve öldürüldü
@@ -1941,32 +1889,18 @@ gun	durum	yer	haritadaki_sahip	anahtar	baslik
 1796-01-01	uyusmuyor	Parma	parma	m-014276	Devrim Fransası Parma dukalığını işgal etti
 1796-01-01	uyusmuyor	Tahran	kacar	m-014280	Ağa Muhammed Han taç giydi — Kaçar Devleti kuruldu
 1796-01-01	uyusmuyor	Tahran	kacar	m-014274	Kaçar hânedanının İran'a hâkim oluşu
-1796-05-21	uyusmuyor	Derbend	kuba-hanligi	m-014285	Zubov seferi: Rus kuvvetleri Derbend'i işgal etti
 1796-06-19	uyusmuyor	Modena	modena	m-014287	Napolyon'un Modena'yı işgali ve Cispadan Cumhuriyeti
-1796-06-26	uyusmuyor	Bakü	baku-hanligi	m-014289	Zubov seferi: Rus kuvvetleri Bakü ve Kuba'ya girdi
-1796-10-18	uyusmuyor	Şamahı	sirvan-hanligi	m-014294	Zubov Yeni Şemâhî'ye ulaştı — Şirvan Rus işgaline girdi
-1796-12-24	uyusmuyor	Gence	gence-hanligi	m-014298	Rimski-Korsakov Gence'yi işgal etti
 1797-01-01	uyusmuyor	Vecde (Oujda)	fas	m-014302	Mevlây Süleyman Türklerin eline geçen Vecde'yi geri aldı
 1797-01-01	uyusmuyor	Nahçıvan	nahcivan-hanligi	m-014300	Nahçıvan Hanlığı İran'a (Kaçar) bağlandı
 1797-01-26	uyusmuyor	Varşova	prusya	m-014305	Üçüncü paylaşmanın kesin düzenlemesi
-1797-02-16	uyusmuyor	Derbend	kuba-hanligi	m-014307	Rus kuvvetleri Zakafkasya'dan çekildi — 1796 işgali sona erdi
 1798-04-12	yerlesimi-yok	Sion		m-014337	Valais Helvetik Cumhuriyeti'ne katıldı — piskoposluk yönetimi sona erdi
-1798-07-01	uyusmuyor	İskenderiye	osmanli	m-014344	Napolyon'un Mısır'ı işgali — Avrupa'nın Osmanlı çekirdek toprağına ilk doğrudan saldırısı
-1798-07-01	uyusmuyor	İskenderiye	osmanli	m-014342	Napolyon'un Mısır'ı işgali
-1798-07-21	uyusmuyor	Kahire	osmanli	m-014346	Piramitler Muharebesi ve Kahire'nin Fransızlarca alınması
 1799-01-01	uyusmuyor	Lahor	sih-konfederasyonu	m-014360	Rançit Singh Lahor'u ele geçirdi
-1799-02-18	uyusmuyor	El-Arîş	osmanli	m-014371	Napolyon Arîş'i işgal etti — Suriye seferinin başlangıcı
 1799-03-25	uyusmuyor	Floransa	toskana	m-014374	Fransız işgali — Etruria Krallığı'nın kurulması
 1799-05-04	yerlesimi-yok	Seringapatam		kronoloji_ingiltere_birlesik2.js#1799-05-04#f48d211a62	Seringapatam fırtınayla alındı — Tipu Sultan öldü
 1799-11-09	uyusmuyor	Paris	fransa-cumhuriyet	m-014385	18 Brumaire Darbesi — Napolyon'un iktidara gelişi
-1799-12-28	uyusmuyor	El-Arîş	osmanli	m-014386	Arîş'in Fransızlardan geri alınması
 1799-12-31	uyusmuyor	Amsterdam	batav-cumhuriyeti	m-014387	VOC'nin tasfiyesi
-1800-01-24	uyusmuyor	El-Arîş	osmanli	kronoloji_cok_fransa_b.js#1800-01-24#f5a1cc7a78	El-Arish Antlaşması — Fransızların Mısır'dan çekilmesi kararlaştırıldı
 1801-01-01	uyusmuyor	Leknev (Lucknow)	avad	m-014397	Avad, Şirket'le antlaşmayla topraklarının yaklaşık yarısını bıraktı
 1801-01-01	uyusmuyor	Londra	ingiltere	m-014395	İrlanda Birlik Yasası — Büyük Britanya ve İrlanda Birleşik Krallığı kuruldu
-1801-05-14	uyusmuyor	Dimyat	osmanli	m-014409	Dimyat'ın Fransızlardan alınması — Lesbe kalesinin boşaltılması
-1801-06-27	uyusmuyor	Kahire	osmanli	m-014411	Kahire'nin Fransızlardan teslim alınması — Belliard'ın kapitülasyonu
-1801-08-31	uyusmuyor	İskenderiye	osmanli	m-014413	İskenderiye'nin Fransızlardan teslim alınması — Menou'nun kapitülasyonu
 1801-10-09	uyusmuyor	Kahire	osmanli	m-014418	Mısır'ın Fransızlardan tahliyesi
 1801-10-09	uyusmuyor	İskenderiye	osmanli	m-014417	Mısır'ın Fransızlardan tahliyesi
 1802-01-01	uyusmuyor	Parma	parma	m-014420	Dük Ferdinando'nun ölümüyle Parma ve Piacenza Fransa'ya katıldı
@@ -1997,12 +1931,8 @@ gun	durum	yer	haritadaki_sahip	anahtar	baslik
 1806-08-06	uyusmuyor	Viyana	avusturya	m-014525	Kutsal Roma-Germen İmparatorluğu'nun sona ermesi
 1806-08-06	uyusmuyor	Viyana	avusturya	m-014524	Kutsal Roma İmparatorluğu'nun sonu
 1806-08-06	uyusmuyor	Viyana	avusturya	m-014526	II. Franz Kutsal Roma tacını bıraktı — İmparatorluk sona erdi
-1806-11-23	uyusmuyor	Hotin	osmanli	m-014531	Rus ordusunun savaş ilan edilmeden Dinyester'i geçip Memleketeyn'i işgale başlaması (1806-1812 Osmanlı-Rus Savaşı)
 1806-11-28	uyusmuyor	Varşova	prusya	m-014532	Fransız ordusu Varşova'ya girdi — Prusya idaresi çöktü
 1806-11-28	uyusmuyor	Varşova	prusya	m-014533	Fransız ordusu Varşova'ya girer: Prusya yönetimi sona erer
-1806-11-30	uyusmuyor	Akkirman	osmanli	m-014534	Rus ordusu Dinyester'i geçti — Memleketeyn altı yıllık işgale girdi
-1806-11-30	uyusmuyor	Akkirman	osmanli	m-014535	Akkirman'ın Ruslar tarafından ele geçirilmesi (1806)
-1806-12-25	uyusmuyor	Bükreş	osmanli-vassal	m-014537	Miloradoviç'in Bükreş'e girmesi — Eflak'ın Rus işgali
 1807-10-27	uyusmuyor	Madrid	ispanya	kronoloji_ispanya_b.js#1807-10-27#e4f856cd2e	Fontainebleau Antlaşması: Fransa ve İspanya Portekiz'in paylaşımında anlaştı
 1808-01-01	uyusmuyor	Taşkent	buhara	m-014566	Âlim Han, Taşkent'i fethetti
 1808-02-21	uyusmuyor	Helsinki	isvec	m-014569	Rusya, Finlandiya'yı istila etti (Fin Savaşı başladı)
@@ -2011,25 +1941,15 @@ gun	durum	yer	haritadaki_sahip	anahtar	baslik
 1809-01-01	uyusmuyor	Porto	portekiz	kronoloji_portekiz_b.js#1809-01-01#88e179075c	Soult Portekiz'i ikinci kez işgal etti (Mart 1809) — Chaves ve Porto'ya yürüdü
 1809-03-29	uyusmuyor	Helsinki	isvec	m-014587	Porvoo Diyeti — zümreler I. Aleksandr'a bağlılık yemini etti, Finlandiya'nın yasaları ve özerkliği güvenceye alındı
 1809-05-17	uyusmuyor	Viyana	avusturya	m-014588	Papalık topraklarının Fransa'ya ilhakı
-1809-09-26	uyusmuyor	İsmail	osmanli	m-014599	İsmail Kalesi'nin General Zass'a teslimi
 1809-10-14	uyusmuyor	Viyana	avusturya	m-014600	Schönbrunn Barışı: Batı Galiçya Varşova Dukalığı'na, Tarnopol Rusya'ya
-1809-12-02	uyusmuyor	İbrail	osmanli	m-014607	İbrâil'in düşüşü — Tuna hattında ilk büyük gedik
 1810-01-01	uyusmuyor	Antananarivo	merina	m-014609	I. Radama Merina tahtına çıktı; adanın üçte ikisine hâkim oldu
 1810-01-01	uyusmuyor	Ğadâmis	osmanli-vassal	m-014608	Gadâmis bölgesi Trablusgarp eyaletine bağlandı
 1810-02-17	uyusmuyor	Sohum	osmanli	m-014612	Rusya Abhazya'nın kendisine bağlandığını ilan etti
-1810-06-10	uyusmuyor	Silistre	osmanli	m-014620	Silistre'nin Ruslara teslimi
-1810-09-26	uyusmuyor	Rusçuk	osmanli	m-014630	Rusçuk'un teslimi — Tuna'nın güney kıyısı da elden çıkıyor
-1810-10-01	uyusmuyor	Niğbolu	osmanli	m-014631	Niğbolu ve Kule'nin (Turnu) direnmeden Ruslara teslimi
 1811-01-01	uyusmuyor	Bahâvelpûr	bahavelpur	m-014636	II. Sâdık Muhammed Han Bahâvelpûr nevvâbı oldu, güney toprakları için İngiliz himayesi istedi
-1811-04-01	uyusmuyor	Niğbolu	osmanli	m-014641	Niğbolu'nun geri alınışı — altı aylık Rus işgali sona erdi
-1811-05-01	uyusmuyor	Silistre	osmanli	m-014643	Silistre'nin tahliyesi — Tuna'nın orta kalesi surları yıkılarak bırakıldı
 1811-07-05	uyusmuyor	Caracas (Santiago de León de Caracas)	ispanyol-peru	m-014647	Venezuela bağımsızlık bildirisi — Güney Amerika'nın ilk cumhuriyeti
 1812-01-01	uyusmuyor	Rın kumulları (Volga-Yayık arası)	rusya	m-014662	Bökey Han hanlığını ilân etti — orta cüz iki hanlı kaldı
-1812-05-28	uyusmuyor	Bükreş	osmanli-vassal	m-014666	Bükreş Antlaşması ile Besarabya alındı
-1812-08-21	uyusmuyor	Lenkeran	talis-hanligi	m-014673	İran ordusu Lenkeran'ı aldı
 1813-01-01	uyusmuyor	Murzuk (Fizan)	osmanli-vassal	m-014682	Mehmed el-Muknî'nin seferiyle Fizan Trablusgarp'a yeniden bağlandı
 1813-01-01	uyusmuyor	Belgrad	osmanli	m-014686	Ayaklanmanın bastırılması, Belgrad'ın geri alınışı
-1813-01-01	uyusmuyor	Lenkeran	talis-hanligi	m-014687	Ruslar Lenkeran'ı aldı: Talış Hanlığı'nın merkezi Rus eline geçti
 1813-03-03	uyusmuyor	Stokholm	isvec	kronoloji_isvec_a.js#1813-03-03#150119f9c6	Stockholm Antlaşması — İngiltere İsveç-Norveç birliğine razı oldu
 1813-08-06	uyusmuyor	Caracas (Santiago de León de Caracas)	ispanyol-peru	kronoloji_amerika_b.js#1813-08-06#403374b449	Bolívar Caracas'a girdi: Hayranlık Uyandıran Sefer sona erdi
 1813-10-05	uyusmuyor	Belgrad	osmanli	m-014700	Belgrad'ın geri alınışı ve Birinci Sırp İsyanı'nın bastırılması
@@ -2084,22 +2004,12 @@ gun	durum	yer	haritadaki_sahip	anahtar	baslik
 1826-01-23	uyusmuyor	Lima (Ciudad de los Reyes)	peru-cumhuriyeti	m-014977	Callao'nun teslimi — Peru'da İspanyolların son kalesi düştü
 1826-10-07	uyusmuyor	Akkirman	rusya	m-014996	Akkirman Antlaşması — Sırbistan ve prensliklere tavizler
 1827-07-06	uyusmuyor	Londra	ingiltere	m-015009	Londra Antlaşması: üç devlet Yunan özerkliğini dayattı
-1827-07-08	uyusmuyor	Nahçıvan	nahcivan-hanligi	m-015011	Paskeviç Nahçıvan'a girdi — Nahçıvan Rus işgaline girdi
-1827-10-01	uyusmuyor	Tebriz	kacar	m-015012	Rus kuvvetleri Tebriz'e girdi; Hoy da Rus saldırısına uğradı
-1827-10-13	uyusmuyor	Revan	revan-hanligi	m-015014	Paskeviç Revan Kalesi'ni aldı
-1827-10-13	uyusmuyor	Revan	revan-hanligi	m-015013	Paskeviç Revan Kalesi'ni aldı
 1828-01-01	uyusmuyor	Vientiane	vientiane-krallik	m-015022	Siyam Vientiane'i yıktı — Anouvong isyanı bastırıldı, Laos krallıkları Siyam'a bağlandı
 1828-01-01	uyusmuyor	Merka	somali	m-015025	Umman Sultanlığı'nın ikiye bölünmesi ve güney Somali limanlarının Zengibar'a tâbi olması
-1828-02-01	uyusmuyor	Erdebil	kacar	m-015026	Ruslar Erdebil'i işgal etti
 1828-04-02	uyusmuyor	Revan	rusya	m-015030	Revan ve Nahçıvan hanlıkları kaldırıldı — Ermeni vilayeti kuruldu
-1828-05-07	uyusmuyor	Yaş	osmanli-vassal	m-015034	Rus ordusu Prut'u geçti — Memleketeyn yeniden işgal edildi
-1828-05-07	uyusmuyor	Yaş	osmanli-vassal	m-015035	Rus 6. Piyade Kolordusunun Prut'u geçip Memleketeyn'e girmesi (1828-1829 Osmanlı-Rus Savaşı)
-1828-06-23	uyusmuyor	İbrail	osmanli	m-015036	İbrâil'in ikinci düşüşü — Çar Nikola kalenin önünde
-1828-06-24	uyusmuyor	Anapa	osmanli	m-015037	Anapa'nın Osman Paşa tarafından Ruslara teslimi
 1828-08-06	uyusmuyor	Mora (Tripoliçe)	osmanli-vassal	m-015041	İskenderiye Sözleşmesi: Mısır Mora'dan çekilme kararı
 1829-04-24	uyusmuyor	İstanbul	osmanli	m-015053	Yunanistan bağımsızlığının Bâbıâli'ye kabul ettirilmesi
 1829-06-18	uyusmuyor	Perth	(bos)	m-015057	Swan River Kolonisi (Batı Avustralya) Kaptan Stirling tarafından ilan edildi
-1829-06-30	uyusmuyor	Silistre	osmanli	m-015058	Silistre'nin Dibiç'e teslimi — 1836'ya kadar sürecek Rus işgali
 1829-09-14	uyusmuyor	Edirne	osmanli	m-015061	Edirne Antlaşması — Osmanlı-Rus savaşı sonu
 1829-09-14	uyusmuyor	Edirne	osmanli	m-015059	Edirne Antlaşması
 1829-09-22	uyusmuyor	Guayaquil (Santiago de Guayaquil)	gran-kolombiya	m-015067	Guayaquil (Girón) Antlaşması — Peru–Gran Kolombiya sınırı Tumbes–Marañón hattı olarak belirlendi
@@ -2115,11 +2025,9 @@ gun	durum	yer	haritadaki_sahip	anahtar	baslik
 1833-01-01	uyusmuyor	Tilimsan	__BOSLUK__	m-015160	Emîr Abdülkādir Tilimsân'ı aldı
 1833-05-06	uyusmuyor	Kütahya	osmanli	m-015171	Kütahya Uzlaşması — Suriye ve Adana Mehmed Ali'ye bırakıldı
 1833-05-06	uyusmuyor	Şam	osmanli	m-015170	Kütahya Uzlaşması (sözlü) — Suriye ve Adana Kavalalı'ya
-1834-01-01	uyusmuyor	Bükreş	osmanli-vassal	m-015184	Rus ordusunun Eflak ve Boğdan'dan çekilmesi — altı yıllık işgalin sonu
 1834-07-22	uyusmuyor	Cezayir	fransa-cumhuriyet	m-015198	Fransa Kuzey Afrika Genel Valiliği'ni kurdu
 1835-01-01	uyusmuyor	Muaskar	abdulkadir	m-015205	Fransızlar Abdülkādir'in merkezi Muasker'e girdi
 1835-01-01	uyusmuyor	Trablus	osmanli-vassal	m-015209	Osmanlı doğrudan idareyi yeniden tesis etti
-1836-01-01	uyusmuyor	Silistre	osmanli	m-015221	Rusların Silistre'yi boşaltması
 1837-01-01	uyusmuyor	Mombasa	umman-zengibar	m-015230	Mombasa, Mazrui hanedanından alındı
 1837-05-30	uyusmuyor	Tilimsan	__BOSLUK__	m-015236	Tâfnâ Antlaşması: Fransa Abdülkādir'in batı ve güneydeki hâkimiyetini tanıdı
 1838-01-02	uyusmuyor	Kazak bozkırı (Turgay)	kazak-hanligi	m-015255	Kenasarı Irgız ve Turgay bölgelerini Ruslardan geri aldı
@@ -2181,7 +2089,6 @@ gun	durum	yer	haritadaki_sahip	anahtar	baslik
 1859-05-01	uyusmuyor	Feyzâbâd (Bedahşan)	afganistan	m-015662	Dost Muhammed Han Kunduz ve Bedahşan'ı Afgan idaresine kattı
 1859-11-10	uyusmuyor	Zürih	isvicre	m-015678	Zürih Antlaşması — Lombardiya'nın Sardinya-Piyemonte'ye bırakılması
 1860-01-28	uyusmuyor	Río Tinto (Black River, Moskito kıyısı)	honduras-cumhuriyeti	m-015684	Managua Antlaşması — Britanya Mosquito Sahili'ni Nikaragua egemenliğine bıraktı
-1860-02-05	uyusmuyor	Tıtvân (Tetuan)	fas	m-015685	İspanya Tıtvân'ı işgal etti
 1860-03-24	uyusmuyor	Torino	sardinya-piyemonte	m-015689	Torino Antlaşması — Nice ve Savoy'un Fransa'ya devri
 1860-05-27	uyusmuyor	Palermo	napoli	m-015696	Palermo ayaklanması ve Garibaldi'nin şehre girmesi
 1860-07-02	uyusmuyor	Vladivostok	qing-hanedani	m-015701	Vladivostok askerî karakolu kuruldu — Mançur nakliyesi Altın Boynuz Körfezi'ne asker çıkardı (Pekin Ek Antlaşması'ndan 4,5 ay önce)
@@ -2226,8 +2133,6 @@ gun	durum	yer	haritadaki_sahip	anahtar	baslik
 1868-07-05	uyusmuyor	Buhara	buhara	m-015913	Buhara Emirliği himayeye alındı
 1870-01-01	uyusmuyor	Bonny	nijer-deltasi	m-015943	Jaja Bonny'den ayrılıp bağımsız Opobo devletini ilân etti
 1870-09-04	uyusmuyor	Paris	fransa-cumhuriyet	m-015959	III. Cumhuriyet'in ilanı
-1870-09-28	uyusmuyor	Strazburg	fransa-cumhuriyet	m-015962	Strazburg'un teslimi: Alman birlikleri şehri işgal etti
-1870-10-29	uyusmuyor	Metz	fransa-cumhuriyet	m-015963	Metz'in teslimi: Bazaine ordusu silah bıraktı, Alman birlikleri kaleyi aldı
 1871-01-01	uyusmuyor	Gulca (Yining)	qing-hanedani	m-015967	İli Krizi — Rusya bölgeyi işgal etti
 1871-01-01	uyusmuyor	Almalık (Almalığ)	qing-hanedani	m-015969	Rusya İli (Kulca) bölgesini işgal etti
 1871-01-18	uyusmuyor	Paris	fransa-cumhuriyet	m-015972	Alman İmparatorluğu'nun Versailles'de ilanı
@@ -2249,35 +2154,26 @@ gun	durum	yer	haritadaki_sahip	anahtar	baslik
 1877-05-16	uyusmuyor	Turfan	qing-hanedani	m-016121	Çin ordusu Turfan'ı ele geçirdi
 1877-05-29	uyusmuyor	Kaşgar	yakub-beg	m-016123	Yâkub Bey Korla'da öldü — Kaşgar Emirliği dağıldı
 1877-08-12	uyusmuyor	Sohum	rusya	m-016130	Osmanlı kuvvetleri Sohum'u boşalttı
-1877-08-23	uyusmuyor	Lofça (Loveč)	osmanli	m-016132	Lofça Rus ordusunca işgal edildi
 1877-09-01	uyusmuyor	Podgorica	osmanli	m-016133	Nikšić, Podgorica ve Bar alındı, Ülgün ele geçirildi
-1877-11-18	uyusmuyor	Kars	osmanli	m-016134	Kars'ın düşüşü — Doğu cephesinin çözülmesi ve Aziziye tabyaları
 1878-01-01	uyusmuyor	Ankober	habesistan	kronoloji_habesistan_a.js#1878-01-01#473fb2c1f1	Menelik, IV. Yohannes'e boyun eğdi; Şoa bağımsızlığını yitirdi
-1878-01-04	uyusmuyor	Sofya	osmanli	m-016142	Sofya Rus kuvvetlerince işgal edildi
-1878-01-04	uyusmuyor	Sofya	osmanli	m-016141	Sofya'nın Rus kuvvetlerince işgali
 1878-01-31	uyusmuyor	Edirne	osmanli	m-016144	Edirne Mütarekesi: 93 Harbi'nde silahların susması
 1878-03-03	uyusmuyor	İstanbul	osmanli	m-016151	Ayastefanos Antlaşması — 'Büyük Bulgaristan' kısa ömürlü ilan edildi
-1878-03-03	uyusmuyor	Kars	osmanli	m-016149	Ayastefanos Antlaşması: Kars, Ardahan, Batum ve Doğubayazıt Rusya'ya bırakılır
+1878-03-03	uyusmuyor	Kars	rusya	m-016149	Ayastefanos Antlaşması: Kars, Ardahan, Batum ve Doğubayazıt Rusya'ya bırakılır
 1878-03-03	uyusmuyor	İstanbul	osmanli	m-016148	Ayastefanos (San Stefano) Antlaşması — Kars, Ardahan, Batum ve Doğubayazıt Rusya'ya bırakıldı
-1878-03-03	uyusmuyor	Kars	osmanli	m-016147	Ayastefanos Antlaşması: Büyük Bulgaristan tasarısı
+1878-03-03	uyusmuyor	Kars	rusya	m-016147	Ayastefanos Antlaşması: Büyük Bulgaristan tasarısı
 1878-03-16	uyusmuyor	Kaşgar	qing-hanedani	m-016153	Zuo Zongtang Doğu Türkistan'ı yeniden fethetti
 1878-07-13	uyusmuyor	Berlin	almanya	m-016163	Berlin Kongresi'nde 'dürüst simsar' rolü
 1878-07-13	uyusmuyor	Berlin	almanya	m-016167	Berlin Kongresi — bağımsızlık kesinleşti, topraklar genişledi
 1878-07-13	uyusmuyor	Berlin	almanya	m-016160	Berlin Kongresi — Bosna-Hersek'in işgal ve idare yetkisi
 1878-07-13	uyusmuyor	Berlin	almanya	m-016162	Berlin Antlaşması
 1878-07-13	uyusmuyor	Berlin	almanya	m-016161	Berlin Antlaşması — San Stefano kazanımları geriletildi
-1878-07-13	uyusmuyor	Saraybosna	osmanli	m-016164	Berlin Antlaşması: Bosna-Hersek A-M işgaline, Sırbistan ve Karadağ bağımsız
 1878-07-13	uyusmuyor	Berlin	almanya	m-016169	Berlin Antlaşması — bağımsızlık kesinleşti, Niş ve Pirot katıldı
 1878-07-13	uyusmuyor	Berlin	almanya	m-016158	Berlin Antlaşması
-1878-07-29	uyusmuyor	Saraybosna	osmanli	m-016170	Bosna-Hersek ve Yenipazar'ın Avusturya-Macaristan tarafından işgali
-1878-08-19	uyusmuyor	Saraybosna	osmanli	m-016173	Saraybosna Avusturya-Macaristan ordusuna düştü
-1878-09-18	uyusmuyor	Bihaç (Bihać)	osmanli	m-016174	Avusturya-Macaristan ordusu direnişi kırarak Bihaç'ı aldı
 1878-11-26	uyusmuyor	Köstence	romanya	kronoloji_romanya_a.js#1878-11-26#793d9b39e3	Rumen birlikleri Dobruca'yı işgal etti
 1878-12-17	uyusmuyor	Silistre	osmanli-vassal	m-016178	Avrupa Komisyonu Romanya–Bulgaristan Dobruca sınırını çizdi
 1879-09-30	uyusmuyor	Zeyla	osmanli-vassal	m-016196	II. Abdülhamid'in Zeyla'-Re'sülhâfun sahiline Osmanlı bayrağı dikilmesi emri
 1880-01-01	uyusmuyor	Silistre	osmanli-vassal	m-016202	Silistre yakınında (Arap Tabya) Romanya–Bulgaristan sınırı Bulgaristan lehine düzeltildi
 1880-02-20	uyusmuyor	Bükreş	romanya	kronoloji_romanya_a.js#1880-02-20#b7e5735a27	İngiltere, Fransa ve Almanya Rumen bağımsızlığını resmen tanıdı
-1880-06-07	uyusmuyor	Tacna	peru-cumhuriyeti	m-016207	Arica (Morro) Savaşı — Şili Arica'yı aldı, Tacna–Arica fiilen Şili işgaline girdi
 1881-01-01	uyusmuyor	Timbo	futa-callon	m-016215	Futa Calon imamı Fransızlarla himaye antlaşması imzaladı — Bayol misyonu demiryolu imtiyazı aldı
 1881-01-01	uyusmuyor	Tunus	osmanli-vassal	m-016213	Fransa 30.000 kişilik kuvvetle Tunus'u istilâya başladı
 1881-01-13	uyusmuyor	Lima (Ciudad de los Reyes)	peru-cumhuriyeti	kronoloji_amerika_a.js#1881-01-13#e170dda8e8	Chorrillos Muharebesi (13 Ocak) ve Miraflores (15 Ocak): Lima Şili'nin eline düştü
@@ -2285,15 +2181,13 @@ gun	durum	yer	haritadaki_sahip	anahtar	baslik
 1882-01-01	uyusmuyor	Gardâye	fransa-cumhuriyet	m-016239	Mîzâb vahalarının (Gardâye) ilhakı
 1882-07-05	uyusmuyor	Aseb	italya	kronoloji_habesistan_a.js#1882-07-05#c3e0e4dd91	İtalya Aseb'i (Assab) kraliyet fermanıyla koloni ilan etti
 1882-07-11	uyusmuyor	İskenderiye	osmanli-vassal	m-016251	İskenderiye'nin bombardımanı ve İngiliz çıkarması
-1882-09-13	uyusmuyor	Kahire	osmanli-vassal	m-016255	Tell el-Kebir Savaşı — Britanya Mısır'ı işgal etti
-1882-09-13	uyusmuyor	Kahire	osmanli-vassal	m-016253	Mısır'ın İngiliz işgali
 1883-01-01	uyusmuyor	El-Fâşir	osmanli-vassal	m-016263	Dârfûr, Mısır valisince Mehdî kuvvetlerine teslim edildi
 1883-01-01	uyusmuyor	Berbera	somali	m-016264	Mısır birliklerinin Mehdî isyanı sebebiyle Somali'den çekilmesi
 1883-01-19	uyusmuyor	Kordofan (Ubeyyid)	mehdi	m-016266	Ubeyd (el-Obeid) Mehdî'ye teslim oldu, idare merkezi yapıldı
 1883-01-19	uyusmuyor	Kordofan (Ubeyyid)	mehdi	m-016265	Ubeyyid'in düşüşü — Kordofan'ın Mehdî kuvvetlerine geçişi
 1883-06-08	uyusmuyor	Tunus	tunus-beyligi-fransiz	m-016268	Mersâ (La Marsa) Sözleşmesi — Tunus himayesinin tamamlanması
 1883-08-25	uyusmuyor	Huế (Phú Xuân)	nguyen-hanedani	m-016270	Harmand Antlaşması — Fransa Annam ve Tonkin üzerinde protektorayı dayattı
-1883-10-20	uyusmuyor	Tacna	peru-cumhuriyeti	m-016272	Ancón Antlaşması — Tacna ve Arica on yıllığına Şili'ye bırakıldı
+1883-10-20	uyusmuyor	Tacna	sili-cumhuriyeti	m-016272	Ancón Antlaşması — Tacna ve Arica on yıllığına Şili'ye bırakıldı
 1884-01-01	uyusmuyor	Berber	osmanli-vassal	m-016286	Berber ensar eline geçti; Hartum'un Mısır yolu kesildi
 1884-01-01	uyusmuyor	Berlin	almanya	m-016281	Berlin Konferansı başladı — Afrika'nın paylaşılması
 1884-01-01	uyusmuyor	Şırnak	(bos)	m-016288	Siirt sancağı Diyarbekir'den Bitlis vilâyetine nakledildi — Eruh kazası ve Şırnak köyü de Bitlis'e bağlandı
@@ -2302,7 +2196,6 @@ gun	durum	yer	haritadaki_sahip	anahtar	baslik
 1884-09-12	uyusmuyor	Kerene	habesistan	kronoloji_habesistan_a.js#1884-09-12#1ff70bbeeb	Habeşistan Bogos'u (Kerene) işgal etti
 1885-01-01	uyusmuyor	Zeyla	ingiltere	m-016317	Habeş sahilinin Yemen vilâyeti tarafından idaresine karar verilmesi
 1885-05-20	uyusmuyor	Harar	adal	m-016328	Mısır kuvvetlerinin Harar'dan çekilmesi ve Emîr Abdullah'ın tayini
-1885-11-28	uyusmuyor	Mandalay	konbaung	m-016342	Üçüncü Birman Savaşı: Mandalay İngiliz kuvvetlerinin eline geçti, Yukarı Burma işgal edildi
 1886-01-01	uyusmuyor	Dahlak	italya	m-016347	Dehlek adalarının İtalya tarafından işgali
 1887-01-02	uyusmuyor	Berbera	ingiltere	m-016355	Berberâ merkezli İngiliz Somalisi himaye idaresinin kurulması
 1887-10-17	uyusmuyor	Hanoi (Thăng Long)	fransiz-cinhindi	m-016365	Hindiçini Birliği kuruldu — Kamboçya Fransız Hindiçini'ne katıldı
@@ -2332,8 +2225,8 @@ gun	durum	yer	haritadaki_sahip	anahtar	baslik
 1898-09-02	uyusmuyor	Ümmü Dermân	mehdi	m-016561	Ümmüdurman Muharebesi — Mehdî devletinin yıkılışı
 1898-09-02	uyusmuyor	Hartum	mehdi	m-016560	Ümmüdurman Muharebesi — Mehdî devletinin yıkılışı
 1898-12-10	uyusmuyor	Manila	abd	m-016568	1898 Paris Antlaşması — Küba, Porto Riko ve Filipinler kaybedildi
-1899-01-19	uyusmuyor	Kahire	osmanli-vassal	m-016576	Kondominyum Antlaşması — Sudan'ın İngiliz-Mısır ortak idaresi
-1899-01-19	uyusmuyor	Kahire	osmanli-vassal	m-016575	Anglo-Mısır Kondominyum Antlaşması — İngiliz Sudanı kuruldu
+1899-01-19	uyusmuyor	Kahire	ingiltere	m-016576	Kondominyum Antlaşması — Sudan'ın İngiliz-Mısır ortak idaresi
+1899-01-19	uyusmuyor	Kahire	ingiltere	m-016575	Anglo-Mısır Kondominyum Antlaşması — İngiliz Sudanı kuruldu
 1899-02-12	uyusmuyor	House of Taga (Tinian, Marianalar)	ispanya	m-016577	Ispanya, Tinian'in da icinde oldugu Kuzey Mariana Adalarini Alman-Ispanyol Antlasmasi ile Almanya'ya sapti.
 1899-11-14	yerlesimi-yok	Yendi		m-016584	Anglo-Alman Antlaşması: Altın Sahili–Togo tarafsız bölgesi paylaşıldı — doğu yarısı (Yendi ve Dagbon'un doğusu) Almanya'ya kaldı
 1899-12-02	uyusmuyor	Apia	samoa-kralligi	m-016587	Üçlü Sözleşme Samoa'yı böldü: Almanya Upolu–Savaii'yi, ABD Tutuila ve doğu adaları aldı; Britanya Samoa iddialarından vazgeçti
@@ -2363,102 +2256,36 @@ gun	durum	yer	haritadaki_sahip	anahtar	baslik
 1911-01-01	uyusmuyor	el-Arâiş (Larache)	fas	m-016784	İspanya Arâiş ve el-Kasr'a asker çıkardı
 1911-01-02	uyusmuyor	Mogadişu	italya	m-016791	İtalya'nın Somali'yi sömürge ilân etmesi ve Makdişu'yu başşehir yapması
 1911-07-19	uyusmuyor	Rabat	fas	m-016799	Fransız kuvvetleri Rabat ve Selâ'yı işgal etti
-1911-07-19	uyusmuyor	Selâ	fas	m-016798	Fransız kuvvetleri Rabat ve Selâ'yı işgal etti
-1911-10-05	uyusmuyor	Trablus	osmanli	m-016805	Trablus'un işgali
 1911-10-08	uyusmuyor	Tobruk	osmanli	m-016806	Tobruk'a İtalyan çıkarması — Trablusgarp'ta ilk işgal
-1911-10-09	uyusmuyor	Trablus	osmanli	m-016808	Trablus şehri İtalyan işgaline düştü
-1911-10-09	uyusmuyor	Trablus	osmanli	m-016807	Trablus şehrinin İtalyanlara teslim olması
-1911-10-16	uyusmuyor	Derne	osmanli	m-016812	Derne İtalyan işgaline girdi
-1911-10-16	uyusmuyor	Derne	osmanli	m-016811	Derne'nin İtalyan çıkarmasıyla elden çıkışı
-1911-10-21	uyusmuyor	Bingazi	osmanli	m-016814	Bingazi İtalyan işgaline girdi
-1911-10-21	uyusmuyor	Bingazi	osmanli	m-016813	Bingazi'ye İtalyan çıkarması — Berka sancağının merkezinin kaybı
 1911-11-05	uyusmuyor	Roma	italya	m-016817	İtalya'nın tek taraflı ilhak kararnâmesi
 1911-12-29	uyusmuyor	Nanking (Nanjing)	qing-hanedani	m-016820	Sun Yat-sen geçici cumhurbaşkanı seçildi
 1912-01-06	uyusmuyor	Santa Fe	abd	m-016823	Yeni Meksika 47. eyalet olarak Birliğe katıldı
-1912-05-04	uyusmuyor	Rodos	osmanli	m-016833	Rodos ve Oniki Ada'nın işgali
-1912-05-04	uyusmuyor	Rodos	osmanli	m-016832	Rodos'un İtalyan işgali
-1912-05-12	uyusmuyor	Karpatos	osmanli	m-016834	Onikiada'nın İtalyan işgali
-1912-05-20	uyusmuyor	İstanköy	osmanli	m-016835	İstanköy'ün işgali
-1912-07-17	uyusmuyor	Nikarya (İkarya)	osmanli	m-016836	Nikarya'nın bağımsızlık ilanı
 1912-09-07	uyusmuyor	Merakeş	fas-fransiz-himayesi	m-016841	Fransızlar Merakeş'e girdi
 1912-10-10	uyusmuyor	Atina	yunanistan	m-016848	Yunan hükümeti Girit ile meclislerin birleşmesini kabul etti
 1912-10-18	uyusmuyor	Lozan	isvicre	m-016852	Uşi (Ouchy/Lozan) Antlaşması
-1912-10-20	uyusmuyor	Kırcaali	osmanli	m-016854	Rodoplar'da Kırcaali Müfrezesi bozuldu, Kırcaali düştü
-1912-10-21	uyusmuyor	Limni	osmanli	m-016856	Yunan donanması Limni'yi işgal etti
-1912-10-21	uyusmuyor	Limni	osmanli	m-016855	Limni'nin Yunanistan'ca işgali
-1912-10-22	uyusmuyor	Priştine	osmanli	m-016857	Priştine'nin Sırp ordusunun eline geçmesi
-1912-10-23	uyusmuyor	Üsküp	osmanli	m-016860	Sırbistan Krallığı ordusu Üsküp'ü işgal eder
-1912-10-23	uyusmuyor	Yenipazar (Novi Pazar)	osmanli	m-016859	Yenipazar sancağının merkezine Prens Aleksandar girdi
-1912-10-24	uyusmuyor	Kırklareli	osmanli	m-016861	Kırkkilise muharebesinin ardından Kırklareli elden çıktı
-1912-10-26	uyusmuyor	Üsküp	osmanli	m-016864	Kosova vilâyetinin merkezi Üsküp direnişsiz bırakıldı
-1912-10-28	uyusmuyor	Köprülü (Veles)	osmanli	m-016865	Vardar boyunda Köprülü (Veles) kaybedildi
-1912-10-29	uyusmuyor	İştip (Štip)	osmanli	m-016866	Bregalnitsa havzası: General Stefanoviç İştip'e girdi
-1912-10-29	uyusmuyor	Karaferye (Veria)	osmanli	m-016867	Sarantaporo geçidinden sonra Karaferye Yunan hâkimiyetine geçti
-1912-10-30	uyusmuyor	Taşoz	osmanli	m-016869	Yunan donanması Taşoz'u işgal etti
-1912-10-30	uyusmuyor	Taşoz	osmanli	m-016868	Taşoz'un Yunanistan'ca işgali
-1912-10-31	uyusmuyor	Vodina (Edessa)	osmanli	m-016870	Selanik-Manastır demiryolu üzerindeki Vodina kaybedildi
 1912-11-01	uyusmuyor	Lhasa	tibet-ganden-phodrang	m-016872	Dış Moğolistan ve Tibet fiilî bağımsızlıklarını ilan etti
-1912-11-01	uyusmuyor	Semadirek	osmanli	m-016873	Semadirek Yunan işgaline girdi
-1912-11-01	uyusmuyor	Semadirek	osmanli	m-016871	Semadirek'in Yunanistan'ca işgali
-1912-11-02	uyusmuyor	Yenice-i Vardar	osmanli	m-016874	Yenice Muharebesi — Yenice-i Vardar'ın Yunanlılara geçmesi
-1912-11-03	uyusmuyor	Prizren	osmanli	m-016875	Prizren Kosova'nın güneybatısında teslim oldu
-1912-11-05	uyusmuyor	Ustrumca (Strumica)	osmanli	m-016876	Albay Mitov Ustrumca'da sıkıyönetim ilân etti
-1912-11-08	uyusmuyor	Selanik	osmanli	m-016878	Selanik'in alınması
-1912-11-08	uyusmuyor	Selanik	osmanli	m-016877	Hasan Tahsin Paşa Selanik'i Yunanlılara bıraktı
-1912-11-18	uyusmuyor	Manastır	osmanli	m-016880	Manastır'ın Sırp kuvvetlerince işgali
-1912-11-21	uyusmuyor	Gümülcine	osmanli	m-016882	Batı Trakya'nın merkezi Gümülcine Bulgarlara açıldı
-1912-11-21	uyusmuyor	Midilli	osmanli	m-016881	Midilli'nin Yunanistan'ca işgali
-1912-11-25	uyusmuyor	Sakız	osmanli	m-016883	Sakız'a Yunan çıkarması
 1912-11-27	uyusmuyor	Fas (Fez)	fas-fransiz-himayesi	m-016884	Fas Protektorası'nın kurulması
-1912-11-28	uyusmuyor	Debre (Dibra)	osmanli	m-016885	İlbasan'a varan Sırplar aynı gün Debre'ye girdi
-1912-11-29	uyusmuyor	Ohri	osmanli	m-016887	Ohri ve Debre'de Osmanlı hâkimiyetinin sona ermesi
 1913-01-01	uyusmuyor	Tıtvân (Tetuan)	fas-fransiz-himayesi	m-016889	İspanya Tıtvân ve çevresini işgal etti
-1913-03-06	uyusmuyor	Yanya	osmanli	m-016896	Yanya'nın alınması
-1913-03-06	uyusmuyor	Yanya	osmanli	m-016894	Yanya'nın düşüşü — Epir'in ve Parga'nın kaybı
-1913-03-26	uyusmuyor	Edirne	osmanli	m-016901	Edirne'nin düşüşü — Bulgar-Sırp ortak kuşatması sonuçlandı
-1913-03-26	uyusmuyor	Edirne	osmanli	m-016900	Edirne Bulgaristan ordusunca işgal edilir
-1913-03-26	uyusmuyor	Edirne	osmanli	m-016899	Edirne'nin Bulgarlara düşüşü
 1913-04-20	uyusmuyor	Merc	italya	m-016902	Merc İtalyanlarca işgal edildi
 1913-05-30	uyusmuyor	İstanbul	osmanli	m-016908	Londra Antlaşması — Enez-Midye hattının batısı Balkan müttefiklerine bırakıldı
 1913-05-30	uyusmuyor	Londra	ingiltere	m-016907	Londra Antlaşması — Rumeli'nin kaybı
-1913-07-21	uyusmuyor	Edirne	osmanli	m-016919	Edirne Osmanlı tarafından geri alındı
-1913-07-21	uyusmuyor	Edirne	osmanli	m-016918	Edirne'nin geri alınışı
-1913-08-10	uyusmuyor	Selanik	osmanli	m-016922	Bükreş Antlaşması: Yunanistan–Sırbistan sınırı doğdu
-1913-08-10	uyusmuyor	Selanik	osmanli	m-016923	Bükreş Antlaşması: Yunanistan–Bulgaristan sınırı Belasica'dan Rodoplar'a çizildi
+1913-08-10	uyusmuyor	Selanik	yunanistan	m-016922	Bükreş Antlaşması: Yunanistan–Sırbistan sınırı doğdu
+1913-08-10	uyusmuyor	Selanik	yunanistan	m-016923	Bükreş Antlaşması: Yunanistan–Bulgaristan sınırı Belasica'dan Rodoplar'a çizildi
 1913-09-29	uyusmuyor	Edirne	osmanli	m-016929	İstanbul Antlaşması: Bulgaristan ile barış ve Edirne'nin tescili
 1913-11-12	uyusmuyor	Yenipazar (Novi Pazar)	sirbistan-kralligi	m-016934	Sırbistan–Karadağ sınır anlaşması: Yenipazar sancağı bölündü
 1913-11-14	uyusmuyor	Atina	yunanistan	m-016936	Atina Antlaşması — Yunanistan'la barış; Selanik ve Yanya'nın devri, Girit'ten feragatin teyidi
 1913-11-17	uyusmuyor	Kasr-ı Şîrîn	kacar	m-016939	İstanbul Protokolü — Türk-İran sınırının tahdidi
-1913-12-17	uyusmuyor	Görice (Korçë)	arnavutluk-bagimsiz	m-016941	Floransa Protokolü: Güney Arnavutluk (Korçë, Ergiri, Ayasaranda) Arnavutluk'a bırakıldı
+1913-12-17	uyusmuyor	Görice (Korçë)	yunanistan	m-016941	Floransa Protokolü: Güney Arnavutluk (Korçë, Ergiri, Ayasaranda) Arnavutluk'a bırakıldı
 1914-01-01	uyusmuyor	Murzuk (Fizan)	italya	m-016942	İtalyanlar Fizan'a girdi — kısa süre sonra geri çekildiler
-1914-03-31	uyusmuyor	Görice (Korçë)	arnavutluk-bagimsiz	m-016944	Yunan ordusu Korçë'den çekildi (Mart 1914)
-1914-03-31	uyusmuyor	Görice (Korçë)	arnavutluk-bagimsiz	m-016943	Yunan kuvvetleri Korçë'den çekildi
-1914-08-04	uyusmuyor	Liège	belcika	m-016967	Almanya Belçika'yı işgale başladı, İngiltere Almanya'ya savaş ilan etti
-1914-08-07	uyusmuyor	Lomé	alman-togo	m-016969	Lomé ve çevresi İngiliz (Gold Coast Regiment) kuvvetlerine teslim oldu — Alman Togosu'nun başkenti işgal altına girdi
-1914-08-07	uyusmuyor	Liège	belcika	m-016971	Liège Alman işgaline girdi (son fort 16 Ağustos)
-1914-08-12	uyusmuyor	Kielce	kongre-polonyasi	m-016972	Piłsudski'nin strzelcy birlikleri Kielce'ye girdi
-1914-08-13	uyusmuyor	Kielce	kongre-polonyasi	m-016973	Ruslar Kielce'yi geri aldı
-1914-08-19	uyusmuyor	Kielce	kongre-polonyasi	m-016976	Polonya birlikleri Kielce'ye yeniden girdi
-1914-08-20	uyusmuyor	Brüksel	belcika	m-016977	Alman ordusu Brüksel'e girdi, Belçika ordusu Anvers'e çekildi
-1914-08-20	uyusmuyor	Brüksel	belcika	m-016978	Brüksel Alman işgaline girdi
-1914-08-26	uyusmuyor	Lomé	alman-togo	m-016983	Alman Togosu'nun vekil valisi kolonisini kayıtsız şartsız teslim etti — ülke İngiliz-Fransız ortak askerî yönetimine geçti
-1914-09-11	uyusmuyor	Kielce	kongre-polonyasi	m-016993	Kazaklar Kielce'ye girdi — Rus idaresi döndü
-1914-09-30	uyusmuyor	Kielce	kongre-polonyasi	m-016997	Alman ordusu Kielce'yi aldı
-1914-10-10	uyusmuyor	Anvers (Antwerpen)	belcika	m-017000	Anvers teslim oldu ve Alman işgaline girdi
-1914-10-11	uyusmuyor	Gent	belcika	m-017001	Gent Alman işgaline girdi
 1914-11-01	uyusmuyor	Tahran	kacar	m-017007	I. Dünya Savaşı'nda tarafsızlık ilan edildi (fiilen işgal edildi)
-1914-11-02	uyusmuyor	Kielce	kongre-polonyasi	m-017011	Merkezî Devletler Kielce'den çekildi; Rus valisi 9 Kasım'da döndü
 1914-11-05	uyusmuyor	Lefkoşa	ingiltere	m-017013	Britanya Kıbrıs'ı ilhak etti, Osmanlı'ya savaş ilan etti
 1914-12-14	uyusmuyor	Belgrad	sirbistan-kralligi	m-017028	Sırplar Belgrad'ı geri aldı
-1914-12-24	uyusmuyor	Avlonya	arnavutluk-bagimsiz	m-017035	İtalya Avlonya'yı işgal etti
 1915-01-01	uyusmuyor	Vindhuk (Windhoek)	alman-guneybati-afrikasi	m-017037	Botha komutasındaki Güney Afrika kuvvetleri Windhoek'i aldı (Mayıs 1915)
 1916-01-01	uyusmuyor	Zeyla	ingiltere	m-017099	Osmanlı'nın Zeyla'daki hâkimiyetinin fiilen sona ermesi
-1916-01-13	uyusmuyor	Cetinje	karadag	m-017102	Avusturya-Macaristan kuvvetleri Cetinje'ye girdi
 1916-03-02	uyusmuyor	Cânet (Djanet)	fransa-cumhuriyet	m-017113	Senûsîler Fransız işgalindeki Canet'i geri aldı
-1916-03-24	uyusmuyor	Sellûm	misir-sultanligi	m-017118	İngilizler Sellûm'u geri aldı — Senûsî gücü kırıldı
+1916-03-24	uyusmuyor	Sellûm	ingiltere	m-017118	İngilizler Sellûm'u geri aldı — Senûsî gücü kırıldı
 1916-05-05	uyusmuyor	Santo Domingo	dominik-cumhuriyeti	m-017126	ABD Deniz Piyadeleri Santo Domingo'ya çıktı — Dominik işgali başladı
 1916-05-16	uyusmuyor	Londra	ingiltere	m-017127	Sykes-Picot Antlaşması'nın imzalanması
-1916-09-11	uyusmuyor	Kavala	yunanistan	m-017160	Kavala'daki Yunan kolordusu Bulgar ordusuna teslim oldu
 1916-10-22	uyusmuyor	Görice (Korçë)	arnavutluk-bagimsiz	m-017167	Fransız Doğu Ordusu Korçë'ye girdi; Yunan işgali sona erdi
 1916-11-03	uyusmuyor	Doha (Katar)	katar	m-017168	İngiliz-Katar Antlaşması — Katar İngiliz himayesine girdi
 1916-12-01	uyusmuyor	Agadez	fransiz-bati-afrika	m-017174	Senûsî ve Tevârik kuvvetleri Agadez'i Fransız işgalinden kurtardı
@@ -2480,43 +2307,20 @@ gun	durum	yer	haritadaki_sahip	anahtar	baslik
 1918-06-04	uyusmuyor	Batum	osmanli	m-017321	Batum Antlaşması — Osmanlı Devleti ile Kafkasya cumhuriyetleri arasında barış
 1918-07-10	uyusmuyor	Moskova	sovyet-rusya	kronoloji_rusya_sscb.js#1918-07-10#aa8d303c2a	Rusya SFSC ilk anayasasını kabul etti
 1918-09-02	uyusmuyor	Tebriz	kacar	m-017333	Osmanlı kuvvetleri Tebriz'e girdi ve İngiliz birliklerini püskürttü
-1918-09-29	uyusmuyor	Üsküp	sirbistan-kralligi	m-017339	Üsküp'ün düşüşü — Bulgar direnişi çöktü
 1918-10-12	uyusmuyor	Niş	sirbistan-kralligi	m-017348	Sırp ordusu Niş'i aldı
-1918-10-30	uyusmuyor	Limni	osmanli	m-017361	Mondros Mütarekesi: İngiltere ve Fransa'ya işgal hakkı; Yemen ve Asir'de Osmanlı idaresi sona erer
-1918-10-30	uyusmuyor	Limni	osmanli	m-017358	Mondros Mütarekesi imzalandı — Osmanlı savaştan çekildi
+1918-10-30	uyusmuyor	Limni	yunanistan	m-017361	Mondros Mütarekesi: İngiltere ve Fransa'ya işgal hakkı; Yemen ve Asir'de Osmanlı idaresi sona erer
+1918-10-30	uyusmuyor	Limni	yunanistan	m-017358	Mondros Mütarekesi imzalandı — Osmanlı savaştan çekildi
 1918-11-01	uyusmuyor	Hotin	romanya-kralligi	m-017367	Romanya Hotin'i işgal etti (Hotin ayaklanmasının öncesi)
 1918-11-03	uyusmuyor	Padova	italya	m-017371	Villa Giusti Mütarekesi — Avusturya-Macaristan silâh bıraktı, Trento ve Trieste İtalya'ya geçti
-1918-11-05	uyusmuyor	Pula (Pola)	avusturya	m-017372	Pula İtalyan işgaline geçti — Avusturya-Macaristan donanma üssünün sonu
 1918-11-09	uyusmuyor	Berlin	almanya	m-017375	II. Wilhelm'in tahttan çekilmesi ve Cumhuriyet ilanı
 1918-11-13	uyusmuyor	İstanbul	osmanli	m-017388	İtilâf donanmasının İstanbul önlerine gelişi ve şehrin fiilî işgali
-1918-11-22	uyusmuyor	Brüksel	belcika	m-017406	Brüksel Alman işgalinden kurtuldu — Belçika ordusu ve Kral Albert şehre girdi
-1918-11-23	uyusmuyor	Liège	belcika	m-017407	Son Alman birlikleri Belçika’dan çekildi: Liège, Anvers, Gent işgalden çıktı
-1918-12-19	uyusmuyor	Knin	avusturya	m-017423	İtalyan ordusu Knin'i işgal etti
-1918-12-29	uyusmuyor	Kassa (Košice)	macaristan-naiplik	m-017428	Çekoslovak birlikleri Košice'yi (Kassa) aldı
 1919-01-01	uyusmuyor	Misrata	italya	m-017430	Mısrâte'de kısa ömürlü Trablus Cumhuriyeti
 1919-01-01	uyusmuyor	Orenburg	sovyet-rusya	m-017431	Kızılordu Kazakistan'ı işgal etti — Alaş Orda dağıtıldı
-1919-01-23	uyusmuyor	Eskişehir	osmanli	m-017438	Eskişehir'in İngilizlerce işgali
-1919-02-22	uyusmuyor	Maraş	osmanli	m-017442	Maraş'ın İngilizler tarafından işgali
 1919-03-21	uyusmuyor	Peşte	macaristan-naiplik	m-017443	Béla Kun hükûmeti Macar Sovyet Cumhuriyeti'ni ilân etti
 1919-04-13	uyusmuyor	Ahıska	sovyet-rusya	m-017448	Gürcistan Ahıska'yı işgal etti
-1919-04-20	uyusmuyor	Varad (Oradea)	macaristan-naiplik	m-017451	Romen ordusu Szatmár'a (19 Nisan) ve Oradea'ya (Varad, 20 Nisan) girdi
-1919-04-28	uyusmuyor	Antalya	osmanli	m-017454	Antalya ve çevresinin işgali
-1919-04-29	uyusmuyor	Antalya	osmanli	m-017455	Antalya'nın İtalyan işgali
-1919-05-11	uyusmuyor	Bodrum	osmanli	m-017461	İtalyanların Güneybatı Anadolu kıyılarına çıkışı — Marmaris, Bodrum, Kuşadası
-1919-05-15	uyusmuyor	İzmir	osmanli	m-017463	İzmir'in işgali
-1919-05-15	uyusmuyor	İzmir	osmanli	m-017462	İzmir'in işgali
-1919-05-26	uyusmuyor	Manisa	osmanli	m-017465	Yunan kuvvetlerinin Manisa ve Aydın'a girişi
 1919-06-28	uyusmuyor	Metz	fransa-cumhuriyet	m-017470	Versay Antlaşması'nın imzalanması
-1919-06-28	uyusmuyor	Burdur	osmanli	m-017473	Burdur'un İtalyan işgali — Isparta'ya yönelen bölüğün geri çekilişi
-1919-06-30	uyusmuyor	Aydın	osmanli	m-017475	Aydın'ın kısa süreli kurtarılışı ve 4 Temmuz'da yeniden işgali
-1919-07-22	uyusmuyor	Lugos (Lugoj)	macaristan-naiplik	m-017481	Romen birlikleri Lugoj'a (Lugos) ulaştı — Banat'ın doğusunda Romen idaresi
-1919-07-23	uyusmuyor	Muğla	osmanli	m-017483	Muğla'nın İtalyan işgali
 1919-07-25	uyusmuyor	Bratislava	macaristan-naiplik	m-017484	Çekoslovak ordusu Slovakya'da Paris hattına ulaştı
-1919-08-03	uyusmuyor	Temeşvar	macaristan-naiplik	m-017486	Romen ordusu Timișoara'ya (Temeşvar) girdi — şehirde Romen idaresi kuruldu
 1919-08-04	uyusmuyor	Peşte	macaristan-naiplik	m-017487	Romanya ordusu Budapeşte'ye girdi — Kun'un kaçışının üç gün sonrası
-1919-08-12	uyusmuyor	Murska Sobota	macaristan-naiplik	m-017491	SHS ordusu Prekmurje'ye girdi — Mura ötesi Yugoslavya'ya katıldı
-1919-08-12	uyusmuyor	Murska Sobota	macaristan-naiplik	m-017492	SHS ordusu Prekmurje'ye girdi — Murska Sobota ve Lendava Macar idaresinden çıktı
-1919-10-15	uyusmuyor	Gümülcine	bulgaristan-kralligi	m-017500	Garbî Trakya'da Fransız askerî idaresinin başlaması
 1919-11-01	yerlesimi-yok	Misis		m-017502	Misis: Osmanlı Devleti hâkimiyeti sona erdi (Fransız Kilikya işgali)
 1919-11-01	yerlesimi-yok	Misis		m-017503	Misis: Osmanlı hâkimiyeti sona erdi — «XIX. yüzyılda Misis, Adana vilâyetine bağlı 2000 nüfuslu bir nahiye merkeziydi»
 1919-11-16	uyusmuyor	Peşte	macaristan-naiplik	m-017504	Horthy'nin Millî Ordusu Budapeşte'ye girdi — Romanya çekildikten sonra karşı-devrim iktidarı aldı
@@ -2529,80 +2333,44 @@ gun	durum	yer	haritadaki_sahip	anahtar	baslik
 1920-01-19	uyusmuyor	Revan	ermenistan-demokratik-cumhuriyeti	m-017528	İngiltere, Fransa ve İtalya Ermenistan Cumhuriyeti'ni resmen tanıdı
 1920-02-02	uyusmuyor	Tallinn (Reval)	estonya	m-017531	Tartu Antlaşması: Sovyet Rusya Estonya'nın bağımsızlığını tanır
 1920-02-02	uyusmuyor	Tallinn (Reval)	estonya	m-017533	Tartu Antlaşması: Sovyet Rusya Estonya'nın bağımsızlığını tanıdı, Petseri Estonya'da kaldı
-1920-02-11	uyusmuyor	Maraş	osmanli	m-017534	Maraş'ın kurtuluşu — Fransızlar şehri boşalttı
 1920-03-16	uyusmuyor	İstanbul	osmanli	m-017535	İstanbul'un resmî işgali
-1920-03-20	uyusmuyor	Eskişehir	osmanli	m-017536	İngilizlerin Eskişehir'i boşaltması
 1920-03-30	uyusmuyor	Tartu (Dorpat)	estonya	m-017537	Tartu Barışı yürürlüğe girdi: Estonya–Sovyet Rusya sınırı
 1920-03-31	uyusmuyor	Debrecen	macaristan-naiplik	m-017538	Rumen ordusu Tisza ötesini boşalttı; fiilî hat Paris hattına çekildi
 1920-04-23	uyusmuyor	Revan	ermenistan-demokratik-cumhuriyeti	m-017545	ABD Ermenistan Cumhuriyeti'ni tanıdı
 1920-06-05	uyusmuyor	Reşt	kacar	m-017558	Gîlân Sovyet Cumhuriyeti ilan edildi (Cengelî hareketi)
-1920-06-22	uyusmuyor	Balıkesir	tbmm-turkiye	m-017560	Yunan yaz taarruzu — Akhisar, Soma, Balıkesir ve Alaşehir'in işgali
 1920-07-01	yerlesimi-yok	Remle		m-017562	Remle: İngiltere / Büyük Britanya → İngiliz Filistin Mandası
-1920-07-08	uyusmuyor	Bursa	tbmm-turkiye	m-017567	Bursa'nın Yunan işgali
-1920-07-20	uyusmuyor	Edirne	tbmm-turkiye	m-017571	Yunan ordusunun Doğu Trakya'yı işgali — Edirne ve Kırklareli
 1920-07-28	uyusmuyor	Nahçıvan	sovyet-rusya	m-017576	Kızılordu'nun Nahçıvan'a girişi
 1920-08-01	yerlesimi-yok	Misis		m-017577	Misis: türkiye büyük millet meclisi hükûmeti hâkimiyeti başladı (öncesi kaynakta belirsiz)
-1920-08-03	uyusmuyor	Avlonya	arnavutluk-bagimsiz	m-017578	Tiran Antlaşması — İtalya Avlonya'dan çekildi, bağımsızlığı tanıdı
 1920-08-10	uyusmuyor	Paris	fransa-cumhuriyet	m-017579	Sevr Antlaşması — imparatorluğun paylaşım metni
 1920-08-11	uyusmuyor	Riga	letonya	m-017583	Riga Barışı: Letonya–Sovyet Rusya sınırı
-1920-08-29	uyusmuyor	Uşak	tbmm-turkiye	m-017584	Uşak'ın Yunan işgali
 1920-08-30	uyusmuyor	Ungvár (Uzhhorod)	cekoslovakya	m-017585	Rumen ordusu Karpat Ötesi Rutenya'yı tamamen boşalttı
 1920-09-08	uyusmuyor	Fiume (Rijeka)	carnaro-naiplik	m-017589	D'Annunzio, işgal ettiği Fiume'de (Rijeka) Carnaro İtalyan Naipliği'ni ilan etti.
 1920-10-25	uyusmuyor	Ecdâbiye	italya	m-017595	er-Recîme Antlaşması — İdrîs Ecdâbiye merkezli muhtar emirliğin emîri oldu
-1920-10-25	uyusmuyor	İnegöl	tbmm-turkiye	m-017597	İnegöl ve Yenişehir'in Yunan işgali
 1920-12-23	uyusmuyor	Londra	ingiltere	m-017613	İrlanda Hükümeti Yasası — adanın bölünmesi
 1920-12-31	uyusmuyor	Petsamo (Peçenga)	finlandiya	m-017614	Tartu Barışı (Finlandiya) yürürlüğe girdi: Petsamo Finlandiya'ya
-1921-01-01	uyusmuyor	Burdur	tbmm-turkiye	m-017618	Burdur'un İtalyan işgalinin sona ermesi
-1921-02-09	uyusmuyor	Antep	tbmm-turkiye	m-017621	Antep savunmasının sonu — şehir on ay direndikten sonra Fransızlara bırakıldı
+1921-02-09	uyusmuyor	Antep	fransa-cumhuriyet	m-017621	Antep savunmasının sonu — şehir on ay direndikten sonra Fransızlara bırakıldı
 1921-03-16	uyusmuyor	Moskova	sovyet-rusya	kronoloji_rusya_sscb.js#1921-03-16#980b47671e	Ankara hükûmeti ile Sovyet Rusya arasında Moskova Antlaşması imzalandı
 1921-03-16	uyusmuyor	Kars	tbmm-turkiye	m-017631	Moskova Antlaşması — TBMM ile Sovyet Rusya doğu sınırını belirledi
 1921-03-18	uyusmuyor	Riga	letonya	m-017632	Riga Antlaşması — Polonya-Sovyet Savaşı sona erdi
 1921-03-18	uyusmuyor	Riga	letonya	kronoloji_polonya.js#1921-03-18#2d1d3eec81	Riga Barışı — Polonya, Sovyet Rusya ve Sovyet Ukrayna savaşı sona erdirdi, doğu sınırı çizildi
 1921-03-18	uyusmuyor	Riga	letonya	kronoloji_rusya_sscb.js#1921-03-18#a7b8332dae	Riga Antlaşması Polonya-Sovyet Savaşı'nı bitirdi
-1921-03-23	uyusmuyor	Karahisâr-ı Sâhib (Afyon)	tbmm-turkiye	m-017634	Yunan ordusunun ikinci taarruzu — Bilecik, Afyon ve Adapazarı'nın işgali
-1921-04-04	uyusmuyor	Knin	yugoslavya	m-017637	İtalyan ordusu Knin'den çekildi
-1921-04-07	uyusmuyor	Karahisâr-ı Sâhib (Afyon)	tbmm-turkiye	m-017638	Afyon'un geri alınışı — Aslıhanlar muharebeleri
 1921-04-30	uyusmuyor	Minsk	sovyet-rusya	m-017639	Riga Antlaşması yürürlüğe girdi: Polonya–Sovyet sınırı
-1921-06-01	uyusmuyor	Antalya	tbmm-turkiye	m-017642	İtalyanlar Antalya'yı boşaltmaya başladı
 1921-06-03	uyusmuyor	Batum	sovyet-rusya	m-017643	Acara özerkliği kuruldu — merkez Batum
-1921-06-12	uyusmuyor	Şibenik (Sebenico)	yugoslavya	m-017644	İtalya Şibenik'i SHS Krallığı'na teslim etti
 1921-06-28	uyusmuyor	İzmit	tbmm-turkiye	m-017645	İzmit'in kurtuluşu — Adapazarı'nın ardından
-1921-07-05	uyusmuyor	Muğla	tbmm-turkiye	m-017646	Muğla'nın İtalyan işgalinden kurtuluşu
-1921-07-20	uyusmuyor	Eskişehir	tbmm-turkiye	m-017647	Eskişehir'in boşaltılması — Yunan ordusu Eskişehir, Kütahya ve Bilecik'e girdi
 1921-07-26	uyusmuyor	Bratislava	cekoslovakya	m-017650	Trianon Antlaşması yürürlüğe girdi: Macaristan–Çekoslovakya sınırı
 1921-07-26	uyusmuyor	Varad (Oradea)	romanya-kralligi	m-017652	Trianon Antlaşması: Macaristan–Romanya sınırı
 1921-07-26	uyusmuyor	Segedin (Szeged)	macaristan-naiplik	m-017653	Trianon Antlaşması: Macaristan–SHS sınırı
-1921-08-20	uyusmuyor	Zigetvar	macaristan-naiplik	m-017655	Sırp birlikleri Szigetvár'dan çekildi — Macar jandarması şehri devraldı
-1921-08-22	uyusmuyor	Peçuy	macaristan-naiplik	m-017656	Pécs'in (Peçuy) Sırp işgali sona erdi — Macar Millî Ordusu şehre girdi
 1921-10-13	uyusmuyor	Kars	tbmm-turkiye	kronoloji_rusya_sscb.js#1921-10-13#7f0aefd667	Kars Antlaşması Türk-Sovyet sınırını kesinleştirdi
-1921-10-13	uyusmuyor	Eisenstadt (Kismarton)	avusturya-cumhuriyet	m-017662	Venedik Protokolü — Macaristan Burgenland'ı Avusturya'ya devretmeyi, Sopron'da plebisiti kabul etti
+1921-10-13	uyusmuyor	Eisenstadt (Kismarton)	macaristan-naiplik	m-017662	Venedik Protokolü — Macaristan Burgenland'ı Avusturya'ya devretmeyi, Sopron'da plebisiti kabul etti
 1921-10-20	uyusmuyor	Ankara	tbmm-turkiye	m-017664	Ankara Antlaşması — Fransa'nın Anadolu'daki savaşı sona erdirmesi
-1921-10-20	uyusmuyor	Adana	tbmm-turkiye	m-017663	Ankara İtilâfnâmesi: Fransa ile barış ve güney cephesinin kapanması
+1921-10-20	uyusmuyor	Adana	fransa-cumhuriyet	m-017663	Ankara İtilâfnâmesi: Fransa ile barış ve güney cephesinin kapanması
 1921-11-09	uyusmuyor	Debre (Dibra)	yugoslavya	m-017667	Büyükelçiler Konferansı Arnavutluk sınırlarını onayladı
-1921-11-13	uyusmuyor	Eisenstadt (Kismarton)	avusturya-cumhuriyet	m-017668	Avusturya ordusu Burgenland'a girdi — bölge Avusturya Cumhuriyeti'ne katıldı
-1921-11-13	uyusmuyor	Eisenstadt (Kismarton)	avusturya-cumhuriyet	m-017669	Avusturya Bundesheer'i Burgenland'a girdi — Trianon'un Avusturya'ya bıraktığı toprak fiilen devralındı
 1921-12-06	uyusmuyor	Londra	ingiltere	m-017670	İngiliz-İrlanda Antlaşması imzalandı
-1921-12-23	uyusmuyor	Kilis	tbmm-turkiye	m-017672	Kilis'in kurtuluşu — Fransızların tahliyesi
-1921-12-25	uyusmuyor	Antep	tbmm-turkiye	m-017673	Antep'in kurtuluşu — Fransızların şehri boşaltması
-1921-12-27	uyusmuyor	Tarsus	tbmm-turkiye	m-017674	Tarsus'un kurtuluşu — Fransızların şehri boşaltması
 1922-01-01	uyusmuyor	Sopron	macaristan-naiplik	m-017676	Sopron plebisit bölgesi Macaristan'a devredildi
 1922-01-03	uyusmuyor	Mersin	tbmm-turkiye	m-017682	Mersin'in kurtuluşu — millî kuvvetlerin şehre girişi
-1922-01-05	uyusmuyor	Adana	tbmm-turkiye	m-017683	Adana'nın kurtuluşu — Fransızların şehri terketmesi
-1922-04-29	uyusmuyor	Marmaris	tbmm-turkiye	m-017693	İtalyan birliklerinin Marmaris ve Kuşadası'ndan çekilişi
-1922-08-27	uyusmuyor	Karahisâr-ı Sâhib (Afyon)	tbmm-turkiye	m-017704	Afyon'un kurtuluşu
-1922-08-30	uyusmuyor	Kütahya	tbmm-turkiye	m-017705	Başkumandanlık Meydan Muharebesi — Kütahya'nın kurtuluşu
-1922-09-01	uyusmuyor	Uşak	tbmm-turkiye	m-017706	Uşak'ın kurtuluşu
-1922-09-02	uyusmuyor	Eskişehir	tbmm-turkiye	m-017707	Eskişehir'in kurtuluşu
-1922-09-06	uyusmuyor	Bilecik	tbmm-turkiye	m-017708	Bilecik'in kurtuluşu
-1922-09-07	uyusmuyor	Aydın	tbmm-turkiye	m-017709	Aydın'ın kurtuluşu
-1922-09-09	uyusmuyor	İzmir	tbmm-turkiye	m-017711	İzmir'in Türk ordusunca geri alınması — 'Küçükasya Felâketi'
-1922-09-09	uyusmuyor	İzmir	tbmm-turkiye	m-017710	Büyük Taarruz ve İzmir'in kurtuluşu
-1922-09-11	uyusmuyor	Bursa	tbmm-turkiye	m-017712	Bursa'nın geri alınışı
-1922-10-11	uyusmuyor	Edirne	tbmm-turkiye	m-017714	Mudanya Mütarekesi: İstanbul ve Boğazlar'ın savaşsız devri
 1922-10-14	uyusmuyor	Mudanya	tbmm-turkiye	m-017715	Mudanya ateşkes hattı Meriç'te yürürlüğe girdi — Yunan kuvvetleri Doğu Trakya'dan çekiliyor
 1922-10-25	uyusmuyor	Vladivostok	sovyet-rusya	kronoloji_rusya_sscb.js#1922-10-25#f2ff8e8028	Uzak Doğu Cumhuriyeti Halk Devrim Ordusu Vladivostok'u aldı, Rus İç Savaşı fiilen sona erdi
 1922-11-01	uyusmuyor	Ankara	tbmm-turkiye	m-017718	Saltanatın kaldırılması
-1922-11-10	uyusmuyor	Kırklareli	tbmm-turkiye	m-017719	Doğu Trakya'nın teslim alınması — Kırklareli ve Tekirdağ
 1922-12-30	uyusmuyor	Moskova	sovyet-rusya	m-017725	SSCB kuruldu — I. Sovyetler Kongresi Birlik Antlaşması'nı onayladı
 1923-01-01	uyusmuyor	Tanca	fas-fransiz-himayesi	m-017727	Tanca ülkelerarası bölge statüsüne geçti
 1923-03-15	uyusmuyor	Vilnius	polonya	m-017738	Büyükelçiler Konferansı Vilnius'u Polonya'ya bıraktı; Litvanya tanımadı
@@ -2652,13 +2420,6 @@ gun	durum	yer	haritadaki_sahip	anahtar	baslik
 1940-03-12	uyusmuyor	Moskova	sovyet-rusya	m-018089	Moskova Barışı: Finlandiya Karelya ve Viipuri'yi Sovyetlere bıraktı
 1940-03-12	uyusmuyor	Moskova	sovyet-rusya	kronoloji_rusya_sscb.js#1940-03-12#90c6162b19	Moskova Barışı Kış Savaşı'nı bitirdi, Finlandiya Karelya'yı kaybetti
 1940-04-09	uyusmuyor	Oslo	norvec	m-018090	Almanya Norveç'e saldırdı — Oslo ve başlıca limanlar ilk gün alındı
-1940-05-10	uyusmuyor	Rotterdam	hollanda	kronoloji_hollanda_b.js#1940-05-10#ed416299ad	Almanya Hollanda'ya saldırdı: İkinci Dünya Savaşı Hollanda'da başladı
-1940-05-10	uyusmuyor	Maastricht	hollanda	m-018093	Alman saldırısı: Maastricht ve Lüksemburg şehri işgal edildi (Maastricht, Lüksemburg)
-1940-05-14	uyusmuyor	Rotterdam	hollanda	m-018097	Rotterdam bombalandı ve Alman işgaline girdi (Rotterdam)
-1940-05-15	uyusmuyor	Amsterdam	hollanda	m-018099	Hollanda ordusunun teslimi: Alman işgali kentlere yayıldı (Amsterdam, Utrecht, Leiden, Delft, Nijmegen, Arnhem, Groningen, Leeuwarden, Enschede)
-1940-05-17	uyusmuyor	Middelburg	hollanda	m-018101	Alman birlikleri Brüksel’e girdi (ve Zeeland direnişinin sonu: Middelburg) (Middelburg, Brüksel)
-1940-05-18	uyusmuyor	Anvers (Antwerpen)	belcika	m-018102	Alman birlikleri Anvers’e girdi (Anvers)
-1940-05-28	uyusmuyor	Gent	belcika	m-018104	Belçika ordusunun teslimi: Alman işgali bütün Belçika’ya yerleşti (Gent, Brugge, Ypres, Namur, Mons, Tournai, Liège, Huy, Hasselt, Sint-Truiden, Arlon, Leuven)
 1940-06-14	uyusmuyor	Paris	fransa-cumhuriyet	m-018107	Alman ordusu Paris'e girdi
 1940-06-14	uyusmuyor	Tanca	fas-fransiz-himayesi	m-018108	İspanya Tanca Uluslararası Bölgesi'ni askerî olarak işgal etti
 1940-06-15	uyusmuyor	Kaunas	litvanya	m-018109	Sovyet ültimatomunun ardından Kızıl Ordu Litvanya'yı işgal etti
@@ -2670,10 +2431,6 @@ gun	durum	yer	haritadaki_sahip	anahtar	baslik
 1940-11-03	uyusmuyor	Tanca	fas-fransiz-himayesi	m-018139	İspanya Tanca'nın uluslararası yönetim organlarını kaldırdı
 1941-01-01	uyusmuyor	Üsküp	yugoslavya	m-018144	Bulgaristan Batı Trakya ve Yugoslav Makedonyası'nı işgal etti
 1941-01-01	uyusmuyor	Berbera	ingiltere	m-018145	İngilizler Aden'den çıkarmayla İngiliz Somalisi'ni geri aldı
-1941-04-06	uyusmuyor	Selanik	yunanistan	m-018163	Almanya Bulgaristan üzerinden Yunanistan'ı işgale başladı
-1941-04-09	uyusmuyor	Selanik	yunanistan	m-018165	Alman birlikleri Selanik'e girdi
-1941-04-20	uyusmuyor	Gümülcine	yunanistan	m-018170	Bulgar ordusu Doğu Makedonya ve Batı Trakya'ya girdi
-1941-04-27	uyusmuyor	Atina	yunanistan	m-018171	Alman birlikleri Atina'ya girdi
 1941-05-18	uyusmuyor	Split (Spalato)	yugoslavya	m-018176	Roma Antlaşmaları: Dalmaçya kıyısının büyük kısmı İtalya'ya bırakıldı
 1941-07-22	uyusmuyor	İsmail	sovyet-rusya	m-018194	Romanya Güney Besarabya'yı geri aldı — Reni, İsmail, Kili
 1941-08-25	uyusmuyor	Tahran	iran	m-018202	İngiliz ve Sovyet birlikleri İran'ı işgal etti
@@ -2681,49 +2438,28 @@ gun	durum	yer	haritadaki_sahip	anahtar	baslik
 1942-01-11	uyusmuyor	Batavia (Cakarta)	hollanda-dogu-hint	kronoloji_hollanda_b.js#1942-01-11#591fc625d1	Japonya Hollanda Doğu Hint Adaları'na saldırdı
 1942-01-29	uyusmuyor	Rio de Janeiro	brezilya-cumhuriyeti	m-018238	Rio Protokolü: Ekvador tartışmalı Amazon topraklarının büyük kısmını Peru'ya bıraktı
 1942-06-19	uyusmuyor	Zagreb	hirvatistan-bagimsiz	m-018254	Zagreb anlaşması: İtalyan birlikleri III. Bölge'den çekildi
-1942-08-30	uyusmuyor	Lüksemburg	luksemburg	m-018260	Almanya Lüksemburg'u zorla Reich'a kattı
+1942-08-30	uyusmuyor	Lüksemburg	almanya	m-018260	Almanya Lüksemburg'u zorla Reich'a kattı
 1942-11-08	uyusmuyor	Cezayir	fransa-cumhuriyet	m-018263	Müttefiklerin Kuzey Afrika çıkarması; Vichy ABD ile ilişkilerini kesti
 1943-01-01	uyusmuyor	Kahire	misir-kralligi	m-018265	Kahire Konferansı: Mançurya, Tayvan ve Peskadorlar'ın Çin'e iadesi kararlaştırıldı
 1943-03-17	uyusmuyor	Cayenne	fransiz-guyanasi	m-018274	Fransız Guyanası Vichy'den koptu, Giraud'nun Kuzey Afrika yönetimine katıldı
 1943-08-20	uyusmuyor	Bangkok (Tonburi)	siyam-chakri	m-018285	Japonya dört Malay eyaletini ve iki Şan eyaletini Tayland'a devretti
-1943-09-08	uyusmuyor	Atina	yunanistan	m-018290	İtalya teslim oldu; İtalyan işgal bölgelerini Almanya devraldı
+1943-09-08	uyusmuyor	Atina	almanya	m-018290	İtalya teslim oldu; İtalyan işgal bölgelerini Almanya devraldı
 1943-10-14	uyusmuyor	Adigrat	habesistan	kronoloji_habesistan_a.js#1943-10-14#ff3bd58e58	Mekele'nin düşmesiyle Weyane isyanı çöktü
 1943-10-15	uyusmuyor	Manila	meiji-japonya	m-018295	Japon himayesinde 'Filipin Cumhuriyeti' ilan edildi, Laurel cumhurbaşkanı oldu
 1944-03-19	uyusmuyor	Peşte	macaristan-naiplik	m-018314	Almanya Macaristan'ı işgal etti (Margarethe Harekâtı)
 1944-06-04	uyusmuyor	Roma	italya	m-018322	Müttefik kuvvetler Roma'yı aldı
 1944-08-31	uyusmuyor	Bükreş	romanya-kralligi	m-018353	Kızılordu Bükreş'e girdi
-1944-09-02	uyusmuyor	Mons	belcika	m-018354	Alman işgalinin sonu: Mons, Tournai kurtarıldı
-1944-09-03	uyusmuyor	Brüksel	belcika	m-018356	Brüksel kurtarıldı
-1944-09-03	uyusmuyor	Brüksel	belcika	m-018355	Alman işgalinin sonu: Brüksel kurtarıldı
-1944-09-04	uyusmuyor	Anvers (Antwerpen)	belcika	m-018357	Alman işgalinin sonu: Anvers, Leuven kurtarıldı
 1944-09-05	uyusmuyor	Sofya	bulgaristan-kralligi	m-018359	Sovyetler Birliği Bulgaristan'a savaş ilân etti
-1944-09-06	uyusmuyor	Gent	belcika	m-018360	Alman işgalinin sonu: Gent, Namur kurtarıldı
-1944-09-07	uyusmuyor	Ypres	belcika	m-018361	Alman işgalinin sonu: Ypres, Huy, Hasselt kurtarıldı
-1944-09-08	uyusmuyor	Liège	belcika	m-018362	Alman işgalinin sonu: Liège, Sint-Truiden kurtarıldı
-1944-09-10	uyusmuyor	Lüksemburg	luksemburg	m-018366	Lüksemburg Amerikan ordusunca kurtarıldı
-1944-09-10	uyusmuyor	Lüksemburg	luksemburg	m-018365	Alman işgalinin sonu: Lüksemburg, Arlon kurtarıldı
 1944-09-12	uyusmuyor	Moskova	sovyet-rusya	m-018370	Moskova mütarekesi: Besarabya-K. Bukovina SSCB'ye, Viyana Hakemliği geçersiz
-1944-09-12	uyusmuyor	Brüj (Brugge)	belcika	m-018368	Alman işgalinin sonu: Brugge kurtarıldı
-1944-09-14	uyusmuyor	Maastricht	hollanda	m-018371	Alman işgalinin sonu: Maastricht kurtarıldı
 1944-09-19	uyusmuyor	Moskova	sovyet-rusya	m-018376	Moskova Mütarekesi: Petsamo Sovyetlere geçti, Porkkala kiralandı
-1944-09-20	uyusmuyor	Brüksel	belcika	m-018378	Belçika kurtarıldı; Prens Charles naip olarak yemin etti
-1944-09-20	uyusmuyor	Nijmegen	hollanda	m-018377	Alman işgalinin sonu: Nijmegen kurtarıldı
-1944-10-12	uyusmuyor	Atina	yunanistan	m-018385	Atina Alman işgalinden kurtuldu
-1944-10-25	uyusmuyor	Gümülcine	yunanistan	m-018392	Bulgar işgal kuvvetlerinin Yunan topraklarından çekilişi tamamlandı
 1944-10-28	uyusmuyor	Moskova	sovyet-rusya	m-018394	Moskova mütarekesi: Bulgaristan Yunan ve Yugoslav topraklarından çekildi
-1944-11-06	uyusmuyor	Middelburg	hollanda	m-018396	Alman işgalinin sonu: Middelburg kurtarıldı
 1945-01-01	uyusmuyor	Priştine	yugoslavya	m-018405	Geçici hükümet Kosova'nın Yugoslavya'ya iadesini kabul etti
 1945-01-20	uyusmuyor	Moskova	sovyet-rusya	m-018409	Moskova mütarekesi: Macaristan 1937 sınırlarına döndü
 1945-03-11	uyusmuyor	Huế (Phú Xuân)	fransiz-cinhindi	m-018431	Bảo Đại Japon baskısıyla Vietnam'ın bağımsızlığını ilan etti
 1945-03-13	uyusmuyor	Phnom Penh	fransiz-cinhindi	m-018432	Kral Sihanouk Kamboçya'nın (Kampuchea) bağımsızlığını ilan etti
 1945-03-13	uyusmuyor	Phnom Penh	fransiz-cinhindi	m-018433	Sihanouk Japon baskısıyla Kamboçya'nın bağımsızlığını ilan etti
-1945-04-01	uyusmuyor	Enschede	hollanda	m-018439	Alman işgalinin sonu: Enschede kurtarıldı
 1945-04-04	uyusmuyor	Peşte	macaristan-naiplik	m-018443	Sovyet ordusu Macaristan'ı Alman denetiminden çıkardı — son Alman birlikleri ülkeden atıldı
-1945-04-14	uyusmuyor	Arnhem	hollanda	m-018446	Alman işgalinin sonu: Arnhem kurtarıldı
-1945-04-15	uyusmuyor	Leeuwarden	hollanda	m-018448	Alman işgalinin sonu: Leeuwarden kurtarıldı
-1945-04-16	uyusmuyor	Groningen	hollanda	m-018449	Alman işgalinin sonu: Groningen kurtarıldı
 1945-05-04	uyusmuyor	Kopenhag	danimarka	m-018459	Hollanda, Kuzeybatı Almanya ve Danimarka'daki Alman kuvvetleri teslim oldu
-1945-05-05	uyusmuyor	Rotterdam	hollanda	m-018460	Alman işgalinin sonu: Rotterdam, Amsterdam, Utrecht, Leiden, Delft kurtarıldı
 1945-05-08	uyusmuyor	Oslo	norvec	m-018464	Norveç'teki Alman kuvvetleri Müttefiklere teslim oldu
 1945-05-08	uyusmuyor	Rodos	oniki-ada-italyan	m-018465	Oniki Ada'da İngiliz askerî idaresi kuruldu
 1945-05-08	uyusmuyor	Oslo	norvec	m-018466	Norveç'teki Alman kuvvetleri teslim oldu; kral 7 Haziran'da döndü
