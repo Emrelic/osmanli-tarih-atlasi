@@ -59,7 +59,7 @@ window.OLAYLAR_EK12 = [
 //   kırılma üretmez). 1560-01-01 ve 1560-03-12'nin ±30 gün penceresinde
 //   kırılma YOK (ARAC-KITA14-PENCERE-0913.py ile ölçüldü) — taşıma hiçbir
 //   kırılmayı açmıyor, yanlışlıkla da kapatmıyor.
-{ kimlik:"m-011372", onem:3, dunya:1, bolge_onem:3, puan_s:"v2", tur:"savas", kapsam:"ic", t:"1560-03-12", k:"savas", etiket:["savas","konu-askeri"],
+{ taraflar: ["osmanli"], kimlik:"m-011372", onem:3, dunya:1, bolge_onem:3, puan_s:"v2", tur:"savas", kapsam:"ic", t:"1560-03-12", k:"savas", etiket:["savas","konu-askeri"],
   b:"Haçlı donanması Cerbe'yi işgal etti — Turgut Paşa'nın üssü elden çıktı",
   gun:"12 Mart 1560 (14 Cemâziyelâhir 967)", yer:"Cerbe (Djerba), Trablusgarp", yer_id:"Cerbe (Djerba)",
   kisiler:"Turgut Paşa, Piyâle Paşa",
@@ -74,7 +74,7 @@ window.OLAYLAR_EK12 = [
 // iki ayrı gün — atlas ikisini tek güne (14 Mayıs) bindirmişti.
 // ⇒ Bu madde bağlandıktan sonra Cerbe kaydının `d:` başlangıcı
 //   1560-05-14'ten 1560-07-30'a çekilebilir; kırılma bu maddeye basar.
-{ kimlik:"m-011376", onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1560-07-30", k:"fetih", etiket:["toprak-kazanc","konu-askeri"],
+{ taraflar: ["osmanli"], kimlik:"m-011376", onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1560-07-30", k:"fetih", etiket:["toprak-kazanc","konu-askeri"],
   b:"Cerbe kalesinin düşüşü — adanın Osmanlı idaresine geçişi",
   gun:"30 Temmuz 1560", yer:"Cerbe (Djerba)", yer_id:"Cerbe (Djerba)",
   kisiler:"Piyâle Paşa, Turgut Paşa",
@@ -94,14 +94,14 @@ window.OLAYLAR_EK12 = [
   d:"Mohaç'tan sonra Macar tahtında iki kral çıkmıştı: soyluların bir kısmı János Szapolyai'yi, bir kısmı Habsburg Ferdinand'ı seçmişti. Ferdinand 1527'de Budin'i ele geçirip Szapolyai'yi başşehirden çıkardı; Szapolyai Sultan Süleyman'dan yardım istedi. Bu, 1529 Viyana seferinin ilk hedefinin Budin olmasının sebebidir.",
   kaynak:"TDV suleyman-i AYNEN: '23 Eylül 1527'de Ferdinand, Szapolyai'yi Budin'den çıkarınca içerideki ağır krize rağmen Kanûnî Sultan Süleyman ve İbrâhim Paşa bütün dikkatlerini buraya yöneltti.' · TDV budin AYNEN: '1527 Ağustosunda Buda'yı ele geçiren Ferdinand'a karşı János Szapolyai Sultan Süleyman'dan yardım istedi.'" },
 
-{ kimlik:"m-010988", onem:3, dunya:1, bolge_onem:3, puan_s:"v2", tur:"vassal", kapsam:"ic", t:"1537-01-01", k:"vassal", etiket:["toprak-kazanc","siyaset","konu-askeri","konu-siyasi"],
+{ taraflar: ["osmanli"], kimlik:"m-010988", onem:3, dunya:1, bolge_onem:3, puan_s:"v2", tur:"vassal", kapsam:"ic", t:"1537-01-01", k:"vassal", etiket:["toprak-kazanc","siyaset","konu-askeri","konu-siyasi"],
   b:"Barbaros'un Ege adaları seferi — Nakşa Dükalığı Osmanlı kontrolüne girdi",
   gun:"944-945 (1537-1538)", ic_not_gun:"Kaynak yalnız hicrî yıl aralığı veriyor; tarih alanı YIL düzeyindedir (§4), ay-gün yok.",
   yer:"Nakşa (Naxos), Paros, Değirmenlik (Milos), Kimolos, Sire (Syros), Nio (İos), Santorini ve çevre adalar", yer_id:"Nakşa", kisiler:"Barbaros Hayreddin Paşa",
   d:"1207'den beri Venedik vesâyetinde Latin dükleri tarafından yönetilen Nakşa Dükalığı, Barbaros Hayreddin Paşa'nın adalar seferiyle Osmanlı kontrolü altına girdi. Adanın statüsüne dokunulmadı; dükalık Osmanlı'ya tâbi olarak sürdü ve 1540 Osmanlı-Venedik antlaşmasıyla hâkimiyet hakkı resmen Osmanlılar'a devredildi.",
   kaynak:"TDV naksa AYNEN: 'Nakşa ve civarındaki adalar, 944-945 (1537-1538) yıllarında Barbaros Hayreddin Paşa'nın adalar seferiyle Osmanlı kontrolü altına girdi.' · '1540'taki Osmanlı-Venedik antlaşmasıyla hâkimiyet hakkı resmen Osmanlılar'a devredildi.' · 'Ancak adanın statüsüne dokunulmadı ve düklük Yasef Nasi'ye verildi (974/1566).'" },
 
-{ kimlik:"m-016928", onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"1913-08-31", k:"siyaset", kapsam:"ic", etiket:["siyaset","konu-siyasi"],
+{ taraflar: ["osmanli"], kimlik:"m-016928", onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"1913-08-31", k:"siyaset", kapsam:"ic", etiket:["siyaset","konu-siyasi"],
   b:"Gümülcine merkezli Garbî Trakya Hükûmet-i Muvakkatesi ilân edildi",
   gun:"31 Ağustos 1913", yer:"Gümülcine, Batı Trakya", yer_id:"Gümülcine", kisiler:"Müderris Sâlih Efendi",
   d:"Bükreş Antlaşması (10 Ağustos 1913) Batı Trakya'yı Bulgaristan'a bırakınca bölgenin Türk halkı Gümülcine merkezli geçici bir hükümet ilân etti; Dedeağaç'ın alınmasından sonra hükümet bağımsızlığını 'Garbî Trakya Hükûmet-i Müstakillesi' adıyla duyurdu. Büyük devletlerin müdahalesiyle Osmanlı hükümeti onu desteklemedi; 29 Eylül 1913 İstanbul Antlaşması Batı Trakya'yı Bulgarlar'a bıraktı ve hükümet 25 Ekim 1913'e kadar ancak elli yedi gün yaşadı.",

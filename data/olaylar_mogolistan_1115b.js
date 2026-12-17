@@ -13,7 +13,7 @@ window.OLAYLAR_MOGOLISTAN1115B = [
   kapsam:"dis",
   yer_id:"Urga (Ulan Batur)",
   odak_yer:["Urga (Ulan Batur)","Öndörhaan (Hentiy)","Kerulen (Çoybalsan)","Halhın Gol (Buir Nur)","Bulgan","Mörön (Hövsgöl)","Gobi-Altay (Yösönbulag)","Bayanhongor"],
-  taraflar:["kuzey-yuan","qing-halha-aymaklari"],
+  taraflar:["kuzey-yuan", "qing-halha-aymaklari", "qing-hanedani"],
   b:"Qing Halha yedi hoşununu 49 Moğol bayrağıyla aynı düzene aldı: Halha han, vang, beyle ve zasaklarla Qing idaresine bağlandı",
   gun:"30 Mayıs 1691 (Kangxi 30, 5. ay 戊子)",
   yer:"Dolon Nor; Halha aymakları (Dış Moğolistan)",

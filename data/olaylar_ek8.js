@@ -34,7 +34,7 @@
 //   tui-tonga-imparatorlugu: HAZIRLIK'ın kendi kararıyla zaten BOŞ
 //   (sözlü-gelenek dönemi, gün/yıl çözünürlüğü akademik kaynakta yok).
 window.OLAYLAR_EK8 = [
- { "kimlik":"m-009814",
+ { "taraflar": ["osmanli"], "kimlik":"m-009814",
   "t": "1460-01-01",
   "b": "İzvornik (Zvornik) kalesinin fethi",
   "tur": "fetih",
@@ -66,7 +66,7 @@ window.OLAYLAR_EK8 = [
   "d": "Gücerat Sultanlığı adına bölgeyi yöneten Melik Ayaz'ın Memlük destekli donanması, bu kıyılarda ikmal üssü kurmaya çalışan Portekiz genel valisi Francisco de Almeida'nın filosu karşısında Diu açıklarında ağır bir yenilgiye uğradı. Bu yenilgi Portekiz'e Hint Okyanusu'nda kalıcı deniz üstünlüğü kazandırdı ve Memlük-Gücerat deniz gücünü kırdı; Osmanlı'nın 1517 sonrası devraldığı Kızıldeniz-Hint Okyanusu mücadelesinin (Cidde savunması, 1538 Diu kuşatması) arka planını oluşturan güç dengesizliğinin başlangıcı sayılır.",
   "kaynak": "diu"
  },
- { "kimlik":"m-010802",
+ { "taraflar": ["osmanli"], "kimlik":"m-010802",
   "t": "1526-01-01",
   "b": "Kalender Şah isyanı",
   "tur": "isyan",
@@ -83,7 +83,7 @@ window.OLAYLAR_EK8 = [
   "d": "Anadolu'daki malî sıkıntılar, yeni idarî düzenlemelerden duyulan hoşnutsuzluk ve Safevî propagandasının etkisiyle Çiçekli, Akça Koyunlu, Masadlı ve Bozoklu gibi büyük Türkmen aşiretleriyle daha önceki Baba Zünnûn isyanından kalan gruplar Kalender Şah'ın çevresinde toplanıp yaklaşık otuz bin kişilik bir güce ulaştı. İsyancılar önce Rum Beylerbeyi'ni yenilgiye uğrattı; Sadrazam Makbul İbrâhim Paşa'nın asker toplayıp haklarını vaad etmesiyle Kalender'in desteği eridi ve isyan Elbistan civarında bastırıldı, Kalender Şah ile Veli Dündar Haziran 1527'de öldürüldü.",
   "kaynak": "kalender-sah"
  },
- { kimlik:"m-011265", onem:3, dunya:1, bolge_onem:3, puan_s:"v2","kapsam": "ic", 
+ { "taraflar": ["osmanli"], kimlik:"m-011265", onem:3, dunya:1, bolge_onem:3, puan_s:"v2","kapsam": "ic", 
   "t": "1554-08-22",
   "k": "fetih",
   "etiket": [
@@ -102,7 +102,7 @@ window.OLAYLAR_EK8 = [
    "🎉"
   ]
  },
- { kimlik:"m-011617", onem:3, dunya:1, bolge_onem:3, puan_s:"v2", tur:"vassal","kapsam": "ic", 
+ { "taraflar": ["osmanli"], kimlik:"m-011617", onem:3, dunya:1, bolge_onem:3, puan_s:"v2", tur:"vassal","kapsam": "ic", 
   "t": "1577-01-01",
   "k": "vassal",
   "etiket": [
@@ -126,7 +126,7 @@ window.OLAYLAR_EK8 = [
   ],
   "yer_id": "Murzuk (Fizan)"
  },
- { kimlik:"m-011754", onem:3, dunya:1, bolge_onem:3, puan_s:"v2","kapsam": "ic", 
+ { "taraflar": ["osmanli"], kimlik:"m-011754", onem:3, dunya:1, bolge_onem:3, puan_s:"v2","kapsam": "ic", 
   "t": "1586-01-01",
   "k": "fetih",
   "etiket": [
@@ -145,7 +145,7 @@ window.OLAYLAR_EK8 = [
    "😔"
   ]
  },
- { "kimlik":"m-012000",
+ { "taraflar": ["osmanli"], "kimlik":"m-012000",
   "t": "1603-03-01", "kesinlik": "ay",
   "b": "Deli Hasan Paşa isyanı ve Bosna beylerbeyiliğiyle yatıştırılması", "gun": "Şevval 1011 (Mart 1603)",
   "ic_not_t": "önceki kayıt 1603-01-01 (yıl kodu; 1603'ün üç maddesi aynı güne yığılıyordu — 0081/H-0050). TDV mehmed-iii 'Şevval 1011 / Mart 1603' AY verir, gün vermez ⇒ 1603-03-01 + kesinlik:ay. ⚠️ Şevval 1011 ≈ 14 Mart–12 Nisan 1603; ay kodu hicrî ayın ~13 gün önünde (BALKAN-MACAR-0081 §H-0050) · UYGULA-OLAYLAR-0930",
@@ -164,7 +164,7 @@ window.OLAYLAR_EK8 = [
   "d": "Celâlî lideri Karayazıcı Abdülhalim'in 1602'de ölümünün ardından hareketin başına geçen kardeşi Deli Hasan, süregelen Avusturya savaşlarının Celâlî gruplarına tanıdığı hareket serbestîsinden yararlanarak Kütahya'yı istilâ edip Afyonkarahisar üzerine yürüdü. Devletin aynı anda Avusturya ve İran cepheleriyle uğraştığı bu dönemde mesele 'tatlılıkla' çözüldü: Deli Hasan'a paşalık rütbesi ve Bosna beylerbeyiliği verilerek isyan hareketi 1603'te resmen sona erdirildi.", "ic_not_d": "TDV yalnız yıl veriyor, ay/gün belirtmiyor. · EK2 §4: yukarıdaki 'TDV yalnız yıl veriyor' notu YANLIŞTI — TDV mehmed-iii 'Şevval 1011 / Mart 1603' veriyor (ay düzeyi). t:1603-01-01 kaba güvenli düzeyde kaldı (§4: ay metne yazılır)",
   "kaynak": "celali-isyanlari"
  },
- { kimlik:"m-012367", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "ic", 
+ { "taraflar": ["osmanli"], kimlik:"m-012367", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "ic", 
   "t": "1637-06-18",
   "k": "kayip",
   "etiket": [
@@ -183,7 +183,7 @@ window.OLAYLAR_EK8 = [
    "😔"
   ]
  },
- { kimlik:"m-012595", onem:3, dunya:1, bolge_onem:3, puan_s:"v2","kapsam": "ic", 
+ { "taraflar": ["osmanli"], kimlik:"m-012595", onem:3, dunya:1, bolge_onem:3, puan_s:"v2","kapsam": "ic", 
   "t": "1657-11-15",
   "k": "fetih",
   "etiket": [
@@ -201,7 +201,7 @@ window.OLAYLAR_EK8 = [
   "duygu": [
    "🎉"
   ], "ic_not_d": "[Mükerrer birleştirme 19 Kasım 2026 — silinen kayıt «Limni'nin Venedik'ten geri alınışı» (olaylar_ek5.js); d: Temmuz 1656'da Venedik'in aldığı Limni, Kasım 1657'de Osmanlı'ya geri döndü. · ic_not: Gün TDV limni'de yok (yalnız Kasım 1657); 15. gün atlas kaydından, kaynaksız. Düzeltme: gün kaynağı bulunursa hem dönem hem madde güncellenmeli.]" },
- { "kimlik":"m-012922",
+ { "taraflar": ["osmanli"], "kimlik":"m-012922",
   "t": "1688-09-11",
   "b": "Knin'in Venedik'e kaybı — 166 yıllık Dalmaçya sınır kalesi düştü",
   "tur": "kayip",
@@ -219,7 +219,7 @@ window.OLAYLAR_EK8 = [
   "d": "1683 Viyana bozgunundan sonra çok cepheli açılan savaşta Venedik kuvvetleri Dalmaçya içlerine ilerledi. Dalmaçya generali Girolamo Cornaro'nun kuşattığı Knin, on iki günlük bir muhasaradan sonra beylerbeyi Mehmed Paşa tarafından teslim edildi. Knin, 1522'de Gazi Hüsrev Bey'in fethettiği ve 166 yıl Osmanlı elinde kalan Dalmaçya sınır hattının kilit kalesiydi; kaybı bölgeyi büyük ölçüde Venedik'e açtı.", "ic_not_d": "TDV dönemin genel kayıp listesinde 'Bosna'daki Knin ve civarındaki kaleler ise Venedikliler'in eline geçmişti' diye anar ama gün vermez.",
   "kaynak": "suleyman-ii (TDV, genel bağlam — gün vermiyor) + Ive Mažuran, Hrvati i Osmansko Carstvo, Zagreb 1998, s.262-263 (kesin tarih; TDV bu taneciği kapsamıyor)"
  },
- { kimlik:"m-013967", onem:3, dunya:1, bolge_onem:3, puan_s:"v2","kapsam": "ic", 
+ { "taraflar": ["osmanli"], kimlik:"m-013967", onem:3, dunya:1, bolge_onem:3, puan_s:"v2","kapsam": "ic", 
   "t": "1779-04-01",
   "k": "fetih",
   "etiket": [
@@ -237,7 +237,7 @@ window.OLAYLAR_EK8 = [
   ],
   "yer_id": "Basra"
  },
- { kimlik:"m-015079", onem:5, dunya:3, bolge_onem:4, puan_s:"v2", tur:"antlasma","kapsam": "ic", 
+ { "taraflar": ["osmanli"], kimlik:"m-015079", onem:5, dunya:3, bolge_onem:4, puan_s:"v2", tur:"antlasma","kapsam": "ic", 
   "t": "1830-02-03",
   "k": "antlasma",
   "etiket": [
@@ -258,7 +258,7 @@ window.OLAYLAR_EK8 = [
    "🤝"
   ]
  },
- { "kimlik":"m-015203","bolge": 3, 
+ { "taraflar": ["sammar"], "kimlik":"m-015203","bolge": 3, 
   "t": "1835-01-01",
   "b": "Abdullah b. Reşîd Hâil emirliğini ele geçirdi — Şammar (Reşîdî) hânedanının kuruluşu",
   "tur": "kurulus",
@@ -275,7 +275,7 @@ window.OLAYLAR_EK8 = [
   "d": "1818'de Mehmed Ali Paşa kuvvetlerinin Dir'iyye'yi düşürmesiyle Cebelişemmer bölgesi Suûdî hâkimiyetinden çıktı ve emirlik İbn Ali ailesinin elinde kaldı. Osmanlı hâkimiyetinin yeniden tesisini destekleyen Abdullah b. Reşîd, kardeşi Ubeyd ile birlikte İbn Ali ailesine karşı giriştiği mücadeleyi 1835'te kazanarak Hâil emirliğini ele geçirdi ve Reşîdî hânedanının hâkimiyetini kurdu.", "ic_not_d": "TDV kaynağı yalnız yılı veriyor, gün belirtmiyor.  VERİ NOTU: data/yerlesimler.js'teki Hâil kaydı bu değişimi 1836-01-01 olarak taşıyor (1 yıl fark) — Değişmez 2 senkronu için yerleşim tarihinin 1835-01-01'e çekilmesi gerekir; bu düzeltme Yerleşim/Entegrasyon oturumuna aittir, benim yetkim dışında.",
   "kaynak": "residiler"
  },
- { kimlik:"m-017579", onem:5, dunya:4, bolge_onem:5, puan_s:"v2", tur:"antlasma","kapsam": "ic", 
+ { "taraflar": ["osmanli"], kimlik:"m-017579", onem:5, dunya:4, bolge_onem:5, puan_s:"v2", tur:"antlasma","kapsam": "ic", 
   "t": "1920-08-10",
   "k": "antlasma",
   "etiket": [
@@ -329,11 +329,11 @@ window.OLAYLAR_EK8 = [
 
 { kimlik:"m-017658", onem:3, dunya:1, bolge_onem:2, puan_s:"v2", bolge:1, t:"1921-09-05", tur:"siyaset", etiket:["idari","konu-siyasi","konu-idari"], kapsam:"dis", b:"Hârizm Sovyet Sosyalist Cumhuriyeti'ne dönüşüm", yer_kon:[41.3783,60.3639], gun:"5 Eylül 1921", yer:"Hive", kisiler:"-", d:"Ülke, adını ve statüsünü değiştirerek Hârizm Sovyet Sosyalist Cumhuriyeti oldu; idari-yasal yapı Sovyet sistemine göre yeniden düzenlendi.", kaynak:"harizm (TDV — CANLI, madde gövdesinde birebir tarih)" },
 
-{ kimlik:"m-017587", onem:5, dunya:2, bolge_onem:4, puan_s:"v2", bolge:1, t:"1920-09-02", tur:"kayip", etiket:["askeri","toprak-kayip","hanedan-degisimi","konu-askeri","konu-siyasi"], kapsam:"dis", b:"Kızıl Ordu Buhara şehrine girdi — son emir Âlim Han tahttan uzaklaştırıldı", yer_kon:[39.7681,64.421], gun:"2 Eylül 1920", yer:"Buhara", yer_id:"Buhara", kisiler:"Emir Seyyid Âlim Han", d:"Kızıl Ordu 2 Eylül 1920'de Buhara şehrine girdi ve son Mangıt emiri Âlim Han tahttan uzaklaştırıldı. Emir ülkenin doğusuna, Düşenbe'ye çekildi ve yarım yıl oradan Sovyetlerle mücadeleyi yönetti; Kızıl Ordu Düşenbe'yi 21 Şubat 1921'de aldı, emir daha doğuya ve oradan Afganistan'a geçti. Hanlık resmen 6 Ekim 1920'de ilga edildi (bkz. Buhara Halk Sovyet Cumhuriyeti).", kaynak:"Iranica, JADIDISM (K. Hitchins) — AYNEN: «Decisive for the Young Bukharan movement was the overthrow of the emir of Bukhara by the Red Army, which entered the city on 2 September 1920.» (GÜN) · TDV, buhara — AYNEN: «1920 yılı Ağustos sonunda son emîr Âlim Han Kızılordu’nun şehri işgali sonunda tahtından uzaklaştırıldı ve 6 Ekim 1920’de Buhara Hanlığı ilga edildi.» (AY) · Iranica, DUSHANBE — AYNEN: «The last amir of Bukhara, Sayyed ʿĀlem Khan, fled to Dushanbe at the end of August 1920 to escape advancing Red Army forces from Tashkent.» · «The Red Army took Dushanbe on 21 February 1921; the amir fled farther east and eventually reached Afghanistan.» · Dikkat: TDV «Ağustos sonu» emirin düşüşünü, Iranica «2 September» şehre girişi tarihliyor; birkaç günlük fark ÇELİŞKİ İLAN EDİLMEDİ (§4). Mükerrer: kronoloji_ozbek.js 1920-09-02 (kuyruk, kaynağı buhara-hanligi — o gövdede 1920 YOK)" },
+{ taraflar: ["sovyet-rusya", "buhara"], kimlik:"m-017587", onem:5, dunya:2, bolge_onem:4, puan_s:"v2", bolge:1, t:"1920-09-02", tur:"kayip", etiket:["askeri","toprak-kayip","hanedan-degisimi","konu-askeri","konu-siyasi"], kapsam:"dis", b:"Kızıl Ordu Buhara şehrine girdi — son emir Âlim Han tahttan uzaklaştırıldı", yer_kon:[39.7681,64.421], gun:"2 Eylül 1920", yer:"Buhara", yer_id:"Buhara", kisiler:"Emir Seyyid Âlim Han", d:"Kızıl Ordu 2 Eylül 1920'de Buhara şehrine girdi ve son Mangıt emiri Âlim Han tahttan uzaklaştırıldı. Emir ülkenin doğusuna, Düşenbe'ye çekildi ve yarım yıl oradan Sovyetlerle mücadeleyi yönetti; Kızıl Ordu Düşenbe'yi 21 Şubat 1921'de aldı, emir daha doğuya ve oradan Afganistan'a geçti. Hanlık resmen 6 Ekim 1920'de ilga edildi (bkz. Buhara Halk Sovyet Cumhuriyeti).", kaynak:"Iranica, JADIDISM (K. Hitchins) — AYNEN: «Decisive for the Young Bukharan movement was the overthrow of the emir of Bukhara by the Red Army, which entered the city on 2 September 1920.» (GÜN) · TDV, buhara — AYNEN: «1920 yılı Ağustos sonunda son emîr Âlim Han Kızılordu’nun şehri işgali sonunda tahtından uzaklaştırıldı ve 6 Ekim 1920’de Buhara Hanlığı ilga edildi.» (AY) · Iranica, DUSHANBE — AYNEN: «The last amir of Bukhara, Sayyed ʿĀlem Khan, fled to Dushanbe at the end of August 1920 to escape advancing Red Army forces from Tashkent.» · «The Red Army took Dushanbe on 21 February 1921; the amir fled farther east and eventually reached Afghanistan.» · Dikkat: TDV «Ağustos sonu» emirin düşüşünü, Iranica «2 September» şehre girişi tarihliyor; birkaç günlük fark ÇELİŞKİ İLAN EDİLMEDİ (§4). Mükerrer: kronoloji_ozbek.js 1920-09-02 (kuyruk, kaynağı buhara-hanligi — o gövdede 1920 YOK)" },
 
-{ kimlik:"m-017591", onem:4, dunya:1, bolge_onem:3, puan_s:"v2", bolge:1, t:"1920-10-08", tur:"kurulus", etiket:["idari","hanedan-degisimi","konu-siyasi","konu-idari","konu-hanedan"], kapsam:"dis", b:"Buhara Halk Sovyet Cumhuriyeti ilan edildi", yer_kon:[39.7681,64.421], gun:"8 Ekim 1920", yer:"Buhara", kisiler:"Feyzullah Hocayev", d:"Kızıl Ordu'nun 28-31 Ağustos 1920'de Buhara Emirliği'ni yıkıp Emir Alim Han'ı Doğu Buhara'ya kaçırmasının ardından, Feyzullah Hocayev başkanlığında Buhara Halk Sovyet Cumhuriyeti ilân edildi.", kaynak:"TDV, ozbekistan — AYNEN: «1920'de Buhara Halk Sovyet Cumhuriyeti ile Hîve'de Hârizm Halk Cumhuriyeti teşkil edildi» (YIL) · TDV, buhara — AYNEN: «1920 yılı Ağustos sonunda son emîr Âlim Han Kızılordu'nun şehri işgali sonunda tahtından uzaklaştırıldı ve 6 Ekim 1920'de Buhara Hanlığı ilga edildi». Dikkat: 8 Ekim GÜNÜ TDV'de ve akademik kaynakta BULUNAMADI (TDV hanlığın ilgasına 6 Ekim diyor); soviethistory.msu.edu ifadesi okunmadı; Wikipedia dayanak olarak KALDIRILDI (KAYNAK-DOGRULA 19 Eyl 2026)" },
+{ taraflar: ["buhara-halk-cumhuriyeti"], kimlik:"m-017591", onem:4, dunya:1, bolge_onem:3, puan_s:"v2", bolge:1, t:"1920-10-08", tur:"kurulus", etiket:["idari","hanedan-degisimi","konu-siyasi","konu-idari","konu-hanedan"], kapsam:"dis", b:"Buhara Halk Sovyet Cumhuriyeti ilan edildi", yer_kon:[39.7681,64.421], gun:"8 Ekim 1920", yer:"Buhara", kisiler:"Feyzullah Hocayev", d:"Kızıl Ordu'nun 28-31 Ağustos 1920'de Buhara Emirliği'ni yıkıp Emir Alim Han'ı Doğu Buhara'ya kaçırmasının ardından, Feyzullah Hocayev başkanlığında Buhara Halk Sovyet Cumhuriyeti ilân edildi.", kaynak:"TDV, ozbekistan — AYNEN: «1920'de Buhara Halk Sovyet Cumhuriyeti ile Hîve'de Hârizm Halk Cumhuriyeti teşkil edildi» (YIL) · TDV, buhara — AYNEN: «1920 yılı Ağustos sonunda son emîr Âlim Han Kızılordu'nun şehri işgali sonunda tahtından uzaklaştırıldı ve 6 Ekim 1920'de Buhara Hanlığı ilga edildi». Dikkat: 8 Ekim GÜNÜ TDV'de ve akademik kaynakta BULUNAMADI (TDV hanlığın ilgasına 6 Ekim diyor); soviethistory.msu.edu ifadesi okunmadı; Wikipedia dayanak olarak KALDIRILDI (KAYNAK-DOGRULA 19 Eyl 2026)" },
 
-{ kimlik:"m-017660", onem:2, dunya:1, bolge_onem:1, puan_s:"v2", bolge:1, t:"1921-09-23", tur:"siyaset", etiket:["anayasa","reform","konu-siyasi","konu-islahat","konu-hukuk"], kapsam:"dis", b:"Buhara Halk Sovyet Cumhuriyeti yeni anayasası kabul edildi", yer_kon:[39.7681,64.421], gun:"23 Eylül 1921", yer:"Buhara", kisiler:"-", d:"İkinci Tüm-Buhara Kurultayı yeni anayasayı kabul etti. Anayasa 20 yaşını dolduran kadın ve erkek yurttaşlara oy hakkı tanıdı; büyük toprak sahipleri ve kapitalistler, emir ailesinin akrabaları, emirliğin eski yüksek görevlileri, hükümlüler ve akıl hastaları bunun dışında tutuldu. Özel mülkiyet de tanındı.", kaynak:"Birincil belge neşri: Bukhara Halk Sovyet Cumhuriyeti Anayasası, II. Tüm-Buhara Kurultayı'nca 23 Eylül 1921'de onaylandı: S'ezdy sovetov Soiuza SSR, soiuznykh i avtonomnykh SSR. Sbornik dokumentov, c.2 (Moskova 1960), MSU 'Seventeen Moments' aktarımı (okuma 24.11.2026) · D.V. Kuznetsov (der.), Sovetskie konstitutsii. Hrestomatiya, ç.1 (Blagoveşçensk: BGPU, 2015), PDF (okuma 26.11.2026) · G.P. Makarova, Sovetskaya istoriçeskaya entsiklopediya, 'Bukharskaya NSR' (yalnız ay: Eylül 1921)", ic_not:"HAKEM KARARI (26.11.2026): gün 23 Eylül 1921 (iki belge neşri; aynı belgenin tarihi, bağımsız anlatı tanığı yok). 25 Eylül yalnız Wikipedia'da. TDV'de anayasa günü bulunamadı. Khalid, Making Uzbekistan okunmadı (OAPEN 403). Önceki t: 1921-09-01 ay başıydı." },
+{ taraflar: ["buhara-halk-cumhuriyeti"], kimlik:"m-017660", onem:2, dunya:1, bolge_onem:1, puan_s:"v2", bolge:1, t:"1921-09-23", tur:"siyaset", etiket:["anayasa","reform","konu-siyasi","konu-islahat","konu-hukuk"], kapsam:"dis", b:"Buhara Halk Sovyet Cumhuriyeti yeni anayasası kabul edildi", yer_kon:[39.7681,64.421], gun:"23 Eylül 1921", yer:"Buhara", kisiler:"-", d:"İkinci Tüm-Buhara Kurultayı yeni anayasayı kabul etti. Anayasa 20 yaşını dolduran kadın ve erkek yurttaşlara oy hakkı tanıdı; büyük toprak sahipleri ve kapitalistler, emir ailesinin akrabaları, emirliğin eski yüksek görevlileri, hükümlüler ve akıl hastaları bunun dışında tutuldu. Özel mülkiyet de tanındı.", kaynak:"Birincil belge neşri: Bukhara Halk Sovyet Cumhuriyeti Anayasası, II. Tüm-Buhara Kurultayı'nca 23 Eylül 1921'de onaylandı: S'ezdy sovetov Soiuza SSR, soiuznykh i avtonomnykh SSR. Sbornik dokumentov, c.2 (Moskova 1960), MSU 'Seventeen Moments' aktarımı (okuma 24.11.2026) · D.V. Kuznetsov (der.), Sovetskie konstitutsii. Hrestomatiya, ç.1 (Blagoveşçensk: BGPU, 2015), PDF (okuma 26.11.2026) · G.P. Makarova, Sovetskaya istoriçeskaya entsiklopediya, 'Bukharskaya NSR' (yalnız ay: Eylül 1921)", ic_not:"HAKEM KARARI (26.11.2026): gün 23 Eylül 1921 (iki belge neşri; aynı belgenin tarihi, bağımsız anlatı tanığı yok). 25 Eylül yalnız Wikipedia'da. TDV'de anayasa günü bulunamadı. Khalid, Making Uzbekistan okunmadı (OAPEN 403). Önceki t: 1921-09-01 ay başıydı." },
 
 { kimlik:"m-017766", onem:5, dunya:2, bolge_onem:4, puan_s:"v2", bolge:1, t:"1924-01-01", tur:"kayip", etiket:["idari","toprak-kayip","hanedan-degisimi","konu-askeri","konu-idari","konu-hanedan"], kapsam:"dis", b:"Hârizm SSC ve Buhara Halk Sovyet Cumhuriyeti'nin millî sınırlandırmayla sona ermesi — Özbekistan/Türkmenistan SSC'lerinin kuruluşu", odak_yer:["Hîve","Buhara","Taşkent"], kapsam_genis:true, gun:"1924 (kaynaklar farklı günler verir)", ic_not_gun:"gün KAYNAKLAR ARASINDA ÇELİŞİYOR — künyenin kendi f:/t: günü DEVRALINDI, bkz. not", yer:"Hive, Buhara, Taşkent", kisiler:"Feyzullah Hocayev", ic_not_ham_d:"Sovyet 'millî sınırlandırma' (natsionalno-territorialnoe razmezhevanie) kararıyla Hârizm Sovyet Sosyalist Cumhuriyeti ile Buhara Halk Sovyet Cumhuriyeti ilga edildi; toprakları yeni kurulan Özbekistan ve Türkmenistan Sovyet Sosyalist Cumhuriyetleri arasında paylaştırıldı (Hîve'nin doğusu Özbekistan'a, batısı Türkmenistan'a). TDV'nin `harizm` maddesi: '1924’te Hîve Hanlığı’nın doğu kesimleri Özbekistan Sovyet Sosyalist Cumhuriyeti’ne, batı tarafı da Türkmenistan Sovyet Sosyalist Cumhuriyeti’ne bırakıldı.' — yalnız yıl veriyor.", d:"Sovyet 'millî sınırlandırma' (natsionalno-territorialnoe razmezhevanie) kararıyla Hârizm Sovyet Sosyalist Cumhuriyeti ile Buhara Halk Sovyet Cumhuriyeti ilga edildi; toprakları yeni kurulan Özbekistan ve Türkmenistan Sovyet Sosyalist Cumhuriyetleri arasında paylaştırıldı (Hîve'nin doğusu Özbekistan'a, batısı Türkmenistan'a). TDV'nin Hârizm maddesi: '1924’te Hîve Hanlığı’nın doğu kesimleri Özbekistan Sovyet Sosyalist Cumhuriyeti’ne, batı tarafı da Türkmenistan Sovyet Sosyalist Cumhuriyeti’ne bırakıldı.' (madde yalnız yılı veriyor).", ic_not_d:"⚠️ KAYNAK ÇELİŞKİSİ BİLDİRİLİYOR, ÇÖZÜLMEDİ: akademik kaynaklar sürecin BİRDEN FAZLA kararla ilerlediğini gösteriyor — Türkistan MİK'in 16 Eylül 1924 kararı, Buhara/Hârizm kurultaylarının Eylül-Ekim 1924 toplantıları, SSCB Merkezî Yürütme Kurulu'nun 14 Ekim 1924 kararı, ve cumhuriyetlerin fiilen SSCB'ye 27 Ekim 1924'te birer birlik cumhuriyeti olarak katılıp aynı anda ilga edilmesi — tek bir 'kesin gün' YOK, süreç ~6 haftaya yayılıyor. §4'ün kuralı gereği (künyenin f:/t: günü bir KAYNAK DEĞİLDİR ama BURADA TERSİ: benim kaynağım künyeden DAHA hassas görünüyor ama KENDİ İÇİNDE tutarsız) daha hassas ama çelişik bir gün UYDURMAK yerine künyenin kendi t: günü (1924-01-01, TDV'nin yalnız yıl vermesinin YYYY-01-01 karşılığı) DEVRALINDI — 5 Eylül 2026 `KRONOLOJİ BOŞ KÜNYE` emsaliyle aynı karar: 'kaba tarih yazılmaz, künyenin günü devralınır, künyenin gününün de kaynaksız olduğu bildirilir.'", kaynak:"harizm (TDV — CANLI, yalnız yıl) + soviethistory.msu.edu (Michigan State, süreç kararları ama TEK gün vermiyor) — künye penceresinin 1924-01-01'e çekilmesi üzerine ek olarak yazıldı" }
 

@@ -131,7 +131,7 @@ window.KRONOLOJI_CIN = [
   d:"Sarı Nehir taşkınları, ağır angarya ve enflasyonun (kâğıt para çöküşü) biriktirdiği hoşnutsuzluk, Beyaz Lotus tarikatının mesihçi söylemiyle birleşip Kızıl Sarıklılar isyanını doğurdu. Zhu Yuanzhang bu isyancı hareketlerden biri içinde yükselecekti.",
   kaynak:"The Cambridge History of China, cilt 6 (Cambridge UP) — TDV bu taneciği kapsamıyor", yer_kon:[32.897,115.814] },
 
-{ kimlik:"m-008467", t:"1351-01-01", b:"Sarı Nehir'in Jia Lu'ya yönlendirilmesi", tur:"idari",
+{ taraflar: ["yuan-hanedani"], kimlik:"m-008467", t:"1351-01-01", b:"Sarı Nehir'in Jia Lu'ya yönlendirilmesi", tur:"idari",
   onem:2, dunya:1, kapsam:"ic", etiket:["idari","muhendislik","konu-idari","konu-bilim","afet","afet-sel"],
   yer_id:"Kaifeng",
   d:"Başbakan Toqto'a, taşkınları önlemek için Sarı Nehir'i eski yatağına (Jia Lu) döndürecek dev bir angarya projesi başlattı. Yüz binlerce köylünün zorla çalıştırılması, biriken hoşnutsuzluğu isyana çeviren kıvılcımlardan biri oldu.",
@@ -399,7 +399,7 @@ window.KRONOLOJI_CIN = [
   d:"Cizvit bilgin Adam Schall von Bell, Batı astronomi yöntemleriyle Çin takvimini düzeltme komisyonuna katıldı. Çalışma, Qing döneminde Shixian takvimi olarak resmîleşecek reformun temelini attı.",
   kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ kimlik:"m-012357", t:"1636-05-15", b:"Hong Taiji hanedan adını \"Qing\" ilan etti", tur:"kurulus",
+{ taraflar: ["qing-hanedani"], kimlik:"m-012357", t:"1636-05-15", b:"Hong Taiji hanedan adını \"Qing\" ilan etti", tur:"kurulus",
   onem:5, dunya:2, kapsam:"ic", etiket:["kurulus","hukumdar","konu-siyasi","konu-hanedan"],
   yer_id:"Mukden (Şenyang)",
   d:"Nurhaci'nin oğlu Hong Taiji, Moğol ve Han Çinli tebaayı da kapsayan genişlemiş devletine \"Qing\" (\"Berrak\") adını verdi. İlan, Mançu devletinin bölgesel bir hanlıktan Çin'i hedefleyen bir imparatorluğa dönüştüğünü gösteriyordu.",
@@ -411,13 +411,13 @@ window.KRONOLOJI_CIN = [
   d:"Ming valisi, kuşatmacı Li Zicheng kuvvetlerini boğmak için Sarı Nehir seddini bilerek patlattı; taşkın hem şehri hem kuşatmacıları vurup on binlerce sivilin ölümüne yol açtı. Felaket, çöküş sürecindeki Ming devletinin çaresizliğini simgeliyordu.",
   kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ kimlik:"m-012451", t:"1644-04-25", b:"Li Zicheng Pekin'i aldı, son Ming imparatoru intihar etti", tur:"son",
+{ taraflar: ["dashun", "ming-hanedani"], kimlik:"m-012451", t:"1644-04-25", b:"Li Zicheng Pekin'i aldı, son Ming imparatoru intihar etti", tur:"son",
   onem:5, dunya:3, kapsam:"ic", etiket:["askeri","son","konu-askeri","konu-siyasi"],
   yer_id:"Pekin (Hanbalık)",
   d:"Köylü isyancısı Li Zicheng'in orduları Pekin'e girdi; son Ming imparatoru Chongzhen, sarayın arkasındaki tepede kendini astı. Ming'in üç asırlık hâkimiyeti, hem iç isyan hem malî çöküşün birleşimiyle böyle sona erdi.",
   kaynak:"cin--ulke" },
 
-{ kimlik:"m-012453", t:"1644-06-06", b:"Qing orduları Pekin'i aldı, Dorgon nâip oldu", tur:"toprak-kazanc",
+{ taraflar: ["qing-hanedani", "dashun"], kimlik:"m-012453", t:"1644-06-06", b:"Qing orduları Pekin'i aldı, Dorgon nâip oldu", tur:"toprak-kazanc",
   onem:5, dunya:3, kapsam:"ic", etiket:["askeri","toprak-kazanc","konu-askeri"],
   yer_id:"Pekin (Hanbalık)",
   d:"Ming generali Wu Sangui'nin Şanhaiguan geçidini açmasıyla Qing orduları Pekin'e girip Li Zicheng'i kovdu. Nâip Dorgon, küçük yaştaki Shunzhi İmparatoru adına fiilî yönetimi ele aldı ve Çin'in tamamına yayılacak fetih başladı.",
@@ -442,7 +442,7 @@ window.KRONOLOJI_CIN = [
   d:"Yedi yaşındaki Xuanye, naiplerin vesayeti altında Kangxi unvanıyla tahta çıktı. Altmış bir yıl sürecek saltanatı, Qing'in konsolidasyonunun ve toprak genişlemesinin altın çağı olacaktı.",
   kaynak:"cin--ulke" },
 
-{ kimlik:"m-012639", t:"1662-01-01", b:"Yongli yakalanıp idam edildi — Güney Ming direnişi bitti", tur:"son",
+{ taraflar: ["qing-hanedani", "guney-ming"], kimlik:"m-012639", t:"1662-01-01", b:"Yongli yakalanıp idam edildi — Güney Ming direnişi bitti", tur:"son",
   onem:4, dunya:2, kapsam:"ic", etiket:["askeri","son","konu-askeri","konu-siyasi","konu-kisiler"],
   yer_id:"Kunming",
   d:"Ming'in son sarayının imparatoru Yongli, sığındığı Birmanya'dan Wu Sangui'nin kuvvetlerince teslim alınıp Kunming'de idam edildi. Ming hanedan direnişi böylece anakarada kesin olarak sona erdi.",
@@ -532,7 +532,7 @@ window.KRONOLOJI_CIN = [
   d:"Nerçinsk'in tamamlayıcısı olan Kyakhta Antlaşması, Moğolistan hattındaki sınırı netleştirip Qing-Rus kervan ticaretini düzenli bir sisteme bağladı. Kyakhta, sonraki yüzyıl boyunca Rus-Çin ticaretinin ana kapısı oldu.",
   kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor", yer_kon:[50.35,106.45] },
 
-{ kimlik:"m-013407", t:"1729-01-01", b:"Askerî Danışma Kurulu (Grand Council) kuruldu", tur:"idari",
+{ taraflar: ["qing-hanedani"], kimlik:"m-013407", t:"1729-01-01", b:"Askerî Danışma Kurulu (Grand Council) kuruldu", tur:"idari",
   onem:4, dunya:1, kapsam:"ic", etiket:["idari","konu-idari"],
   yer_id:"Pekin (Hanbalık)",
   d:"Yongzheng, Cungarlarla savaş idaresini hızlandırmak için küçük ve güvenilir bir danışmanlar kurulu (Junji Chu) kurdu. Kurul kısa sürede resmî bürokrasinin üstünde fiilî en yüksek karar organına dönüşüp Qing'in sonuna dek öyle kaldı.",
@@ -691,7 +691,7 @@ window.KRONOLOJI_CIN = [
   d:"Britanya ve Fransa orduları, tutsak alınan elçilik heyetine misilleme olarak Qing imparatorlarının yüz elli yıllık yazlık sarayı Yuanmingyuan'ı sistematik biçimde yağmalayıp ateşe verdi. Yıkım, hem Qing prestijine hem paha biçilmez bir sanat mirasına verilen kalıcı bir darbe oldu.",
   kaynak:"The Cambridge History of China, cilt 10 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ kimlik:"m-015716", t:"1860-10-24", b:"Pekin Sözleşmesi — Kowloon devredildi, afyon meşrulaştı", tur:"antlasma",
+{ taraflar: ["qing-hanedani"], kimlik:"m-015716", t:"1860-10-24", b:"Pekin Sözleşmesi — Kowloon devredildi, afyon meşrulaştı", tur:"antlasma",
   onem:4, dunya:3, kapsam:"dis", etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
   yer_id:"Pekin (Hanbalık)",
   d:"İkinci Afyon Savaşı'nı bitiren Pekin Sözleşmesi, Kowloon yarımadasını Britanya'ya bırakıp afyon ticaretini yasallaştırdı ve daha fazla limanı yabancı ticarete açtı. Antlaşma, \"eşit olmayan antlaşmalar\" zincirinin en ağır halkalarından biriydi.",
@@ -742,7 +742,7 @@ window.KRONOLOJI_CIN = [
   d:"Zeng Guofan'ın Hunan ordusu on bir yıllık kuşatmanın ardından Tianjing'i (Nanjing) geri aldı; şehir düşerken sistematik bir katliam yaşandı. On dört yıl süren isyan, tahminen yirmi milyonu aşkın can kaybıyla insanlık tarihinin en kanlı iç savaşlarından biri olarak kapandı.",
   kaynak:"The Cambridge History of China, cilt 10 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ kimlik:"m-015822", t:"1865-01-01", b:"Jiangnan Tersanesi ve Cephanesi kuruldu", tur:"bilim",
+{ taraflar: ["qing-hanedani"], kimlik:"m-015822", t:"1865-01-01", b:"Jiangnan Tersanesi ve Cephanesi kuruldu", tur:"bilim",
   onem:3, dunya:1, kapsam:"ic", etiket:["teknoloji","muhendislik","imar","islahat","konu-bilim","konu-imar","konu-islahat"],
   yer_id:"Şanghay",
   d:"Li Hongzhang'ın öncülüğünde Şanghay'da kurulan Jiangnan Tersanesi, Batı tipi buharlı gemi ve silah üretimini Çin topraklarında başlattı. Tesis, Kendini Güçlendirme Hareketi'nin en büyük sınaî yatırımlarından biriydi.",
@@ -884,7 +884,7 @@ window.KRONOLOJI_CIN = [
   d:"Qing hükümetinin yerel yatırımcıların elindeki demiryolu hatlarını yabancı kredili merkezî bir projeye devretme kararı, Sichuan'da geniş bir protesto dalgası (Baolu Yundong) başlattı. Protesto, beş ay sonra Wuchang'daki askerî isyanın dolaylı fitili olacaktı.",
   kaynak:"The Cambridge History of China, cilt 11 (Cambridge UP) — TDV bu taneciği kapsamıyor", yer_id:"Çengdu (Chengdu)" },
 
-{ kimlik:"m-016809", t:"1911-10-10", b:"Wuchang Ayaklanması — Xinhai Devrimi başladı", tur:"isyan",
+{ taraflar: ["qing-hanedani", "cin-cumhuriyeti"], kimlik:"m-016809", t:"1911-10-10", b:"Wuchang Ayaklanması — Xinhai Devrimi başladı", tur:"isyan",
   onem:5, dunya:5, ic_not_dunya:"KRON-BOLGE-1110 (Emre, 10 Kasım 2026, öneri listesi onayı): 4→5 — Xinhai Devrimi — iki bin yıllık Çin imparatorluk düzeninin sonu", kapsam:"ic", etiket:["isyan","kurulus","konu-siyasi","konu-isyan"],
   yer_id:"Wuchang (Wuhan)",
   d:"Devrimci subayların Wuchang garnizonundaki plansız bir bomba kazasının ardından harekete geçmesi, hızla bütün eyaletlere yayılan bir isyan zincirine dönüştü. Wuchang Ayaklanması, iki bin yıllık imparatorluk sistemini üç ay içinde çökertecek Xinhai Devrimi'nin fitilini ateşledi.",
@@ -908,7 +908,7 @@ window.KRONOLOJI_CIN = [
   d:"Qing ordusunun en güçlü komutanı Yuan Shikai, feragati sağlamasının karşılığında Sun Yat-sen'den cumhurbaşkanlığını devraldı. Yuan'ın giderek otoriterleşen yönetimi, cumhuriyetin ilk yıllarını istikrarsızlaştıracaktı.",
   kaynak:"The Cambridge History of China, cilt 11 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ kimlik:"m-016872", t:"1912-11-01", b:"Dış Moğolistan ve Tibet fiilî bağımsızlıklarını ilan etti", tur:"toprak-kayip",
+{ taraflar: ["mogolistan", "tibet-ganden-phodrang", "cin-cumhuriyeti"], kimlik:"m-016872", t:"1912-11-01", b:"Dış Moğolistan ve Tibet fiilî bağımsızlıklarını ilan etti", tur:"toprak-kayip",
   onem:3, dunya:2, kapsam:"dis", etiket:["toprak-kayip","konu-askeri"],
   yer_id:"Lhasa",
   d:"Qing'in çöküşünden yararlanan Dış Moğolistan ve Tibet, merkezî otoritenin zayıflığından yararlanarak kendi bağımsızlıklarını ilan etti. Genç cumhuriyet, iki bölge üzerindeki egemenlik iddiasını sürdürse de fiilî denetimi yeniden kuramadı.",
@@ -926,7 +926,7 @@ window.KRONOLOJI_CIN = [
   d:"Yuan Shikai, monarşiyi \"Hongxian\" devri adıyla yeniden kurma girişiminde bulundu; karar hem eski cumhuriyetçilerden hem kendi generallerinden şiddetli tepki gördü. Yaygın isyan tehdidi karşısında Yuan, ilanından seksen üç gün sonra girişimden vazgeçmek zorunda kaldı.",
   kaynak:"The Cambridge History of China, cilt 11 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ kimlik:"m-017134", t:"1916-06-06", b:"Yuan Shikai öldü — savaş ağaları dönemi başladı", tur:"son",
+{ taraflar: ["cin-cumhuriyeti"], kimlik:"m-017134", t:"1916-06-06", b:"Yuan Shikai öldü — savaş ağaları dönemi başladı", tur:"son",
   onem:5, dunya:3, kapsam:"ic", etiket:["siyaset","son","konu-siyasi","konu-kisiler"],
   yer_id:"Pekin (Hanbalık)",
   d:"İtibarını yitirmiş biçimde ölen Yuan Shikai'nin ardından merkezî otorite fiilen çöktü; ülke bölgesel askerî valilerin (savaş ağaları) denetimindeki parçalı bir düzene girdi. Bu dönem, cumhuriyetin adı var kendisi yok bir merkezî hükümetle 1920'lerin sonuna dek sürecekti.",

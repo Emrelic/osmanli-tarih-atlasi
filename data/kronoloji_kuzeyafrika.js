@@ -49,7 +49,7 @@ window.KRONOLOJI_KUZEYAFRIKA = [
 // I. MERÎNÎLER (1196-1549)
 // ══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-006267", t:"1196-01-01", b:"Abdülhak b. Mahyû, Zenâte Merînî boyunun beyliğini kurdu", tur:"kurulus", onem:5, dunya:1, kapsam:"ic", yer_id:"",
+{ taraflar: ["merini"], kimlik:"m-006267", t:"1196-01-01", b:"Abdülhak b. Mahyû, Zenâte Merînî boyunun beyliğini kurdu", tur:"kurulus", onem:5, dunya:1, kapsam:"ic", yer_id:"",
   etiket:["hanedan","konu-siyasi","konu-hanedan"],
   d:"Abdülhak, henüz Muvahhid hizmetindeyken Zenâte Berberî boyu Merînîlerin beyliğini kurdu; hanedanın kuruluşu olarak kabul edilir. Bağımsızlaşma bir asrı bulacak bir sürece yayıldı.",
   kaynak:"TDV `meriniler`: 592/1196'da Abdülhak tahta geçti, hanedanın kurucusu olarak kabul edildi" },
@@ -74,7 +74,7 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   d:"Ebû Yûsuf Ya'kūb Merakeş'i ele geçirerek bir asırdır Kuzey Afrika ve Endülüs'e hükmeden Muvahhidler Devleti'ni tarihe gömdü; Merînîler artık bölgenin tek hâkimiydi.",
   kaynak:"TDV `meriniler`: 668/1270'te Merakeş ele geçirilerek Muvahhidler Devleti sona erdirildi" },
 
-{ kimlik:"m-007551", t:"1274-01-01", b:"Tanca ve Sebte zaptedildi", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"dis", yer_id:"Tanca",
+{ taraflar: ["merini"], kimlik:"m-007551", t:"1274-01-01", b:"Tanca ve Sebte zaptedildi", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"dis", yer_id:"Tanca",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Merînîler, Cebelitârık Boğazı'na hâkim iki liman şehri Tanca ve Sebte'yi ele geçirerek Endülüs'e geçiş kapısını denetim altına aldı.",
   kaynak:"TDV `meriniler`: 672/1273-74'te Tanca ve Sebte zaptedildi" },
@@ -134,7 +134,7 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   d:"Hafsî sultanının Fas üzerine yürümesiyle Merînîler fiilî bağımsızlığını kaybetti; hanedan artık bir Hafsî nüfuz alanına dönüştü. On yıllar süren taht kavgaları ve vezir saltanatları döneminin (Vattâsîler) zemini burada atıldı.",
   kaynak:"TDV `meriniler`: 812/1409'da Hafsî sultanının Fas üzerine yürüyüşü; Merînîler istiklâlini kaybetti" },
 
-{ kimlik:"m-009297", t:"1415-01-01", b:"Portekiz Sebte'yi işgal etti", tur:"toprak-kayip", onem:4, dunya:4, kapsam:"dis", yer_id:"Sebte (Ceuta)",
+{ taraflar: ["portekiz", "merini"], kimlik:"m-009297", t:"1415-01-01", b:"Portekiz Sebte'yi işgal etti", tur:"toprak-kayip", onem:4, dunya:4, kapsam:"dis", yer_id:"Sebte (Ceuta)",
   etiket:["toprak-kayip","konu-askeri"],
   d:"Portekiz Kralı I. Jean, Sebte'yi işgal ederek Fas kıyısındaki ilk Avrupa kolonizasyon hamlesini başlattı — Portekiz'in Fas sahillerini adım adım ele geçireceği bir asrın ilk halkası ve Avrupa'nın deniz aşırı yayılma çağının erken işaretlerinden biri.",
   kaynak:"TDV `meriniler`: \"818 (1415) yılında Sebte altın, köle ve baharat yolu ticaretini eline geçirmeyi hedefleyen Portekiz Kralı I. Jean tarafından işgal edildi.\"" },
@@ -168,7 +168,7 @@ window.KRONOLOJI_KUZEYAFRIKA = [
 // II. SÂDÎLER (1511-1659) — bkz. devletler.js id:"sadi"
 // ══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-010510", t:"1511-01-01", b:"Muhammed b. Abdurrahman es-Sa'dî Sûs'ta cihad emîri ilân edildi", tur:"kurulus", onem:5, dunya:1, kapsam:"ic", yer_id:"",
+{ taraflar: ["sadi"], kimlik:"m-010510", t:"1511-01-01", b:"Muhammed b. Abdurrahman es-Sa'dî Sûs'ta cihad emîri ilân edildi", tur:"kurulus", onem:5, dunya:1, kapsam:"ic", yer_id:"",
   etiket:["hanedan","konu-siyasi","konu-hanedan"],
   d:"Muhammed b. Abdurrahman es-Sa'dî, Sûs bölgesinde elli kadar kabile reisinden biat alarak cihad emîri oldu — İber yarımadası ve Portekiz'in kıyı işgallerine karşı direniş söylemiyle yükselen Sâdî hanedanının başlangıcı.",
   kaynak:"TDV `sadiler`: 916/1511'de Muhammed b. Abdurrahman es-Sa'dî, Sûs bölgesinde cihad emîri olarak atandı", kapsam_genis:true },
@@ -198,7 +198,7 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   d:"Sâdîler Agadir'i ele geçirdi ve Safî kalesini kuşattı; baskı altındaki Portekiz, Safî ve Azemmûr limanlarını tahliye etti — Fas kıyısındaki bir asırlık Portekiz varlığının geri çekilişi başladı.",
   kaynak:"TDV `sadiler`: \"1541'de Agādîr'in ele geçirilmesi\" · \"1541'de Safî Kalesi kuşatılması; Portekizlilerin Safî ve Azemmûr'u terketmesi\"" },
 
-{ kimlik:"m-011166", t:"1549-01-01", b:"Fas şehrine girilip Vattâsî hâkimiyetine son verildi", tur:"toprak-kazanc", onem:5, dunya:3, kapsam:"dis", yer_id:"Fas (Fez)",
+{ taraflar: ["sadi", "merini"], kimlik:"m-011166", t:"1549-01-01", b:"Fas şehrine girilip Vattâsî hâkimiyetine son verildi", tur:"toprak-kazanc", onem:5, dunya:3, kapsam:"dis", yer_id:"Fas (Fez)",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Muhammed eş-Şeyh, Fas şehrine girerek Vattâsî hâkimiyetine son verdi; Sâdîler artık bütün Fas'ın tek hâkimiydi. bkz. [[fas]] (ülke şemsiye kimliği bu tarihte başlıyor).",
   kaynak:"TDV `sadiler`: 956/1549'da Fas şehrine giriş; Vattâsî hâkimiyetine son verilmesi" },
@@ -233,7 +233,7 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   d:"Ahmed el-Mansûr, İstanbul'a gönderdiği vergiyi kesti; ardından yumuşatıcı bir elçilik heyeti gönderdi. Sâdîlerin Osmanlı'ya karşı fiilî bağımsızlığının bir göstergesi.",
   kaynak:"TDV `sadiler`: 1588'de Ahmed el-Mansûr'un Osmanlıya vergi göndermemesi; ardından elçilik heyeti gönderilmesi" },
 
-{ kimlik:"m-011816", t:"1591-03-13", b:"Tondibi zaferiyle Songhay İmparatorluğu yıkıldı, Sudan fethedildi", tur:"toprak-kazanc", onem:5, dunya:4, kapsam:"dis", yer_id:"Timbuktu",
+{ taraflar: ["songhay-imparatorlugu", "sadi"], kimlik:"m-011816", t:"1591-03-13", b:"Tondibi zaferiyle Songhay İmparatorluğu yıkıldı, Sudan fethedildi", tur:"toprak-kazanc", onem:5, dunya:4, kapsam:"dis", yer_id:"Timbuktu",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Ahmed el-Mansûr'un ateşli silahlarla donanmış ordusu Tondibi'de Batı Afrika'nın en büyük gücü Songhay İmparatorluğu'nu yıktı ve Timbuktu dahil Sudan bölgesini fethetti; trans-Sahra altın ve köle ticaretinin denetimi el değiştirdi, Songhay'ın çöküşü bölgenin siyasi haritasını yeniden çizdi.",
   kaynak:"TDV `sadiler`: 999/1591'de Tondibi savaşıyla Songay Sultanlığının yıkılması; Sudan'ın fethi", ic_not:"HAKEM 17.12 (HAVVA): gün 1591-04-13 -> 1591-03-13. Kaynak: Hunwick, Timbuktu and the Songhay Empire (2003) s.189-192 (17 Cemaziyelevvel 999); Kaba, JAH 22/4 (1981) s.457. Tarih es-Sudan (Houdas) 12 Nisan okuması seçilmedi." },
@@ -258,7 +258,7 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   d:"On yıla yakın süren taht kavgalarının ardından ülke kuzeyde Fas, güneyde Merakeş merkezli iki ayrı emirliğe bölündü; bu bölünme hanedanın 1659'daki sonuna kadar sürdü.",
   kaynak:"TDV `sadiler`: Ülkenin Merakeş (güney) ve Fas (kuzey) emirlikleri olarak bölünmesi (1019/1610 dolayları)", odak_kimlik:["sadi"], kapsam_genis:true },
 
-{ kimlik:"m-012611", t:"1659-01-01", b:"Ahmed el-Abbas öldürülerek Sâdî hanedanı sona erdi", tur:"son", onem:5, dunya:3, kapsam:"ic", yer_id:"Merakeş",
+{ taraflar: ["sadi"], kimlik:"m-012611", t:"1659-01-01", b:"Ahmed el-Abbas öldürülerek Sâdî hanedanı sona erdi", tur:"son", onem:5, dunya:3, kapsam:"ic", yer_id:"Merakeş",
   etiket:["hanedan","konu-siyasi","konu-kisiler","konu-hanedan"],
   d:"Son Sâdî hükümdarı Ahmed el-Abbas, Şebbâne liderleri tarafından öldürüldü; bir buçuk asırlık hanedan sona erdi. İktidar, Sûs'tan yükselen yeni bir şerif ailesine, Alevîlere (Filalîlere) geçecekti — bkz. [[fas]].",
   kaynak:"TDV `sadiler`: 1069/1659'da Ahmed el-Abbas'ın Şebbâne liderleri tarafından öldürülmesi; Sâdîler hânedanının sona ermesi" },
@@ -282,12 +282,12 @@ window.KRONOLOJI_KUZEYAFRIKA = [
 // III. HAFSÎLER (TUNUS, 1229-1574)
 // ══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-006815", t:"1229-01-01", b:"Ebû Zekeriyyâ Tunus'u fethetti, Hafsî hanedanı kuruldu", tur:"kurulus", onem:5, dunya:2, kapsam:"ic", yer_id:"Tunus",
+{ taraflar: ["hafsi"], kimlik:"m-006815", t:"1229-01-01", b:"Ebû Zekeriyyâ Tunus'u fethetti, Hafsî hanedanı kuruldu", tur:"kurulus", onem:5, dunya:2, kapsam:"ic", yer_id:"Tunus",
   etiket:["hanedan","toprak-kazanc","konu-askeri","konu-siyasi","konu-hanedan"],
   d:"Kābis valisi Ebû Zekeriyyâ, Muvahhidler'den bağımsızlaşarak Tunus üzerine yürüdü ve şehre girip bütün İfrîkıye'ye hâkim oldu; Hafsî hanedanının kuruluşu.",
   kaynak:"TDV `tunus`: Ebû Zekeriyyâ el-Hafsî'nin Tunus'u fethi ve Hafsî hânedanının kurulması" },
 
-{ kimlik:"m-007129", t:"1249-01-01", b:"Şemmâiyye Medresesi inşa edildi", tur:"bilim", onem:2, dunya:1, kapsam:"ic", yer_id:"Tunus",
+{ taraflar: ["hafsi"], kimlik:"m-007129", t:"1249-01-01", b:"Şemmâiyye Medresesi inşa edildi", tur:"bilim", onem:2, dunya:1, kapsam:"ic", yer_id:"Tunus",
   etiket:["bilim","mimari","imar","konu-bilim","konu-imar","konu-egitim"],
   d:"Hafsîler, Tunus'ta sonraki medrese mimarisine örnek teşkil edecek Şemmâiyye Medresesi'ni inşa ettirdi.",
   kaynak:"TDV `tunus`: Şemmâiyye Medresesinin inşası (1249)" },
@@ -341,7 +341,7 @@ window.KRONOLOJI_KUZEYAFRIKA = [
 // IV. ZEYYÂNÎLER (TİLİMSAN/ABDÜLVÂDÎLER, 1236-1554)
 // ══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-006904", t:"1235-01-01", b:"Yağmurasen b. Zeyyân Tilimsan'da hanedanını kurdu", tur:"kurulus", onem:5, dunya:1, kapsam:"ic", yer_id:"Tilimsan",
+{ taraflar: ["zeyyani"], kimlik:"m-006904", t:"1235-01-01", b:"Yağmurasen b. Zeyyân Tilimsan'da hanedanını kurdu", tur:"kurulus", onem:5, dunya:1, kapsam:"ic", yer_id:"Tilimsan",
   etiket:["hanedan","konu-siyasi","konu-hanedan"],
   d:"Yağmurasen b. Zeyyân, Abdülvâdî Berberîlerinin reisliğinde Tilimsan merkezli hanedanını kurdu; Merînî ve Hafsî hanedanları arasına sıkışmış üçüncü büyük Mağrib devleti doğdu.",
   kaynak:"TDV `tilimsan`: Zeyyânîler'in kuruluşu (Yağmurasen b. Zeyyân, 632/1235)" },
@@ -361,7 +361,7 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   d:"I. Ebû Taşfin'in hükümdarlığı (1318-1337) döneminde beş saray inşa edildi; Zeyyânî mimarisinin altın çağı.",
   kaynak:"TDV `tilimsan`: \"I. Ebû Tâşfîn Dönemi — beş saray ve mimari gelişme\" (1318-1337)" },
 
-{ kimlik:"m-008265", t:"1337-01-01", b:"Merînîler Tilimsan'ı ele geçirdi", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis", yer_id:"Tilimsan",
+{ taraflar: ["merini", "zeyyani"], kimlik:"m-008265", t:"1337-01-01", b:"Merînîler Tilimsan'ı ele geçirdi", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis", yer_id:"Tilimsan",
   etiket:["toprak-kayip","konu-askeri"],
   d:"Merînî hükümdarı Ebü'l-Hasan Ali, Tilimsan'ı ele geçirerek Abdülvâdî hâkimiyetine on yıl sürecek bir ara verdi. bkz. [[merini]] — aynı olay, dunya değeri o dosyayla tutarlı.",
   kaynak:"TDV `tilimsan`: Merînî fethi (1337) · bkz. TDV `meriniler`" },
@@ -411,16 +411,12 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   d:"İspanyol kuvvetleri Tilimsan'ı yirmi gün boyunca yağmaladı ve halka büyük işkenceler uyguladı — hanedanın son on yılının en yıkıcı olayı.",
   kaynak:"TDV `tilimsan`: \"Yirmi gün boyunca şehri yağmalayan İspanyollar halka büyük işkenceler uyguladılar\" (1543)" },
 
-{ kimlik:"m-011255", t:"1554-01-01", b:"Sâlih Reis Tilimsan'ı kesin olarak fethetti, hanedan sona erdi", tur:"son", onem:5, dunya:3, kapsam:"dis", yer_id:"Tilimsan",
-  etiket:["askeri","hanedan","konu-askeri","konu-siyasi","konu-hanedan"],
-  d:"Osmanlı beylerbeyi Sâlih Reis, Tilimsan'ı kesin biçimde ele geçirerek üç asırlık Zeyyânî hanedanına son verdi; şehir Cezayir Ocaklığı'na bağlandı.",
-  kaynak:"TDV `tilimsan`: Sâlih Reis kumandasında kesin biçimde ele geçirildi (1553)" },
 
 // ══════════════════════════════════════════════════════════════════
 // V. TRABLUSGARP OCAĞI (KARAMANLI HANEDANI, 1551-1911)
 // ══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-011201", t:"1551-08-15", b:"Sinan Paşa'nın donanması Trablus'u fethetti", tur:"kurulus", onem:5, dunya:3, kapsam:"dis", yer_id:"Trablus",
+{ taraflar: ["osmanli", "rodos-sovalyeleri"], kimlik:"m-011201", t:"1551-08-15", b:"Sinan Paşa'nın donanması Trablus'u fethetti", tur:"kurulus", onem:5, dunya:3, kapsam:"dis", yer_id:"Trablus",
   etiket:["askeri","toprak-kazanc","konu-askeri","konu-siyasi"],
   d:"Kaptan-ı derya Sinan Paşa kumandasındaki Osmanlı donanması, Malta Şövalyeleri'nin elindeki Trablus'u ele geçirdi; sefere katılan Turgut Reis, fetih sonrası bölgenin ilk yerel gücü oldu. Kuzey Afrika'daki üçüncü ve en doğudaki Osmanlı ocağının kuruluşu.",
   kaynak:"TDV `trablusgarp`: \"Kaptanıderyâ Sinan Paşa kumandasındaki Osmanlı donanması şehri ele geçirdi (12 Şâban 958/15 Ağustos 1551)\" · devletler.js'teki mevcut kayıt Turgut Reis'i öne çıkarıyordu, TDV'nin asıl kumandanı (Sinan Paşa) ile birlikte verildi" },
@@ -455,27 +451,23 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   d:"İtalya, Trablusgarp ve Bingazi'yi ilhak amacıyla Osmanlı Devleti'ne savaş ilan etti; Trablusgarp Savaşı başladı.",
   kaynak:"TDV `trablusgarp-savasi`: savaş ilânı (29 Eylül 1911)" },
 
-{ kimlik:"m-016808", t:"1911-10-09", b:"Trablus şehri İtalyan işgaline düştü", tur:"toprak-kayip", onem:5, dunya:3, kapsam:"dis", yer_id:"Trablus",
+{ taraflar: ["italya", "osmanli"], kimlik:"m-016808", t:"1911-10-09", b:"Trablus şehri İtalyan işgaline düştü", tur:"toprak-kayip", onem:5, dunya:3, kapsam:"dis", yer_id:"Trablus",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"İtalyan ablukasının ardından Trablus şehri teslim oldu; kısa sürede Tobruk (8 Ekim), Derne (16 Ekim) ve Bingazi (21 Ekim) de işgal edildi.",
   kaynak:"TDV `trablusgarp-savasi`: 9 Ekim 1911 Trablusgarp şehrinin teslimi · \"8 Ekim 1911 Tobruk işgali\" · \"16 Ekim 1911 Derne işgali\" · \"21 Ekim 1911 Bingazi işgali\"" },
 
-{ kimlik:"m-016812", t:"1911-10-16", b:"Derne İtalyan işgaline girdi", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis", yer_id:"Derne",
+{ taraflar: ["italya", "osmanli"], kimlik:"m-016812", t:"1911-10-16", b:"Derne İtalyan işgaline girdi", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis", yer_id:"Derne",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"İtalyan kuvvetleri Derne'yi işgal etti; şehir kısa süre sonra Enver Bey'in örgütlediği yerel direnişin cephe hatlarından biri olacaktı.",
   kaynak:"TDV `trablusgarp-savasi`: Derne işgali (16 Ekim 1911)" },
 
-{ kimlik:"m-016814", t:"1911-10-21", b:"Bingazi İtalyan işgaline girdi", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis", yer_id:"Bingazi",
+{ taraflar: ["italya", "osmanli"], kimlik:"m-016814", t:"1911-10-21", b:"Bingazi İtalyan işgaline girdi", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis", yer_id:"Bingazi",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"İtalyan kuvvetleri Bingazi'yi işgal ederek Trablusgarp vilayetinin ikinci büyük limanını da ele geçirdi.",
   kaynak:"TDV `trablusgarp-savasi`: Bingazi işgali (21 Ekim 1911)" },
 
-{ kimlik:"m-016819", t:"1911-12-01", b:"Enver Bey direniş karargâhını üstlendi", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"",
-  etiket:["askeri","konu-askeri"],
-  d:"Gönüllü subay olarak Kuzey Afrika'ya geçen Enver Bey (sonraki Enver Paşa), yerel Arap ve Berberî direnişçilerle birlikte Bingazi-Derne hattında karargâh kurup düzenli bir direniş örgütledi.",
-  kaynak:"TDV `trablusgarp-savasi`: 1 Aralık 1911 Enver Bey'in karargâhı üstlenmesi", kapsam_genis:true },
 
-{ kimlik:"m-016853", t:"1912-10-18", b:"Uşi Antlaşması — Osmanlı hâkimiyeti resmen sona erdi", tur:"son", onem:5, dunya:3, kapsam:"dis", yer_id:"Trablus",
+{ taraflar: ["osmanli", "italya"], kimlik:"m-016853", t:"1912-10-18", b:"Uşi Antlaşması — Osmanlı hâkimiyeti resmen sona erdi", tur:"son", onem:5, dunya:3, kapsam:"dis", yer_id:"Trablus",
   etiket:["diplomasi","toprak-kayip","konu-askeri","konu-siyasi","konu-diplomasi"],
   d:"Uşi (Ouchy) Antlaşması ile Osmanlı Devleti Trablusgarp ve Bingazi üzerindeki egemenlik hakkından fiilen çekildi; 361 yıllık Osmanlı hâkimiyeti (Sinan Paşa'nın 1551 fethinden bu yana) sona erdi. Antlaşma aynı zamanda Balkan Savaşı arifesinde Osmanlı'nın Avrupa'daki konumunu da zayıflattı.",
   kaynak:"TDV `trablusgarp-savasi`: 18 Ekim 1912 Uşi Barış Antlaşması" },

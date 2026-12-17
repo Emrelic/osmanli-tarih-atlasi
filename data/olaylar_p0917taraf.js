@@ -41,13 +41,13 @@ window.OLAYLAR_P0917TARAF = [
   kaynak:"IBS No. 49 Bulgaria-Turkey (1965) s.10-12 — 'signed at Sofia, August 24 (September 6), 1915'", duygu:["🤝"] },
 
 
-{ kimlik:"m-016449", onem:2, dunya:1, bolge_onem:2, puan_s:"v2", tur:"antlasma", kapsam:"ic", t:"1892-01-01", kesinlik:"yil", k:"antlasma", etiket:["antlasma","diplomasi","konu-diplomasi"],
+{ taraflar: ["osmanli"], kimlik:"m-016449", onem:2, dunya:1, bolge_onem:2, puan_s:"v2", tur:"antlasma", kapsam:"ic", t:"1892-01-01", kesinlik:"yil", k:"antlasma", etiket:["antlasma","diplomasi","konu-diplomasi"],
   b:"İkinci Fransız-Osmanlı düzenlemesi — Tunus-Trablusgarp sınırı Gadames'e kadar uzatıldı",
   gun:"1892 (gün kaynakta yok)", yer:"Tunus-Trablusgarp sınırı", yer_id:"Ğadâmis", ic_not_yer:"yer_id = Ğadâmis: IBS 121 (1972) s.2 1892 hattını 'inland as far as Ghudamis' diye tarif eder — iç uç ADIYLA kaynakta. 1892 düzenlemesinin metni/koordinatları BULUNAMADI (IBS yalnız yıl ve uç verir; Martens NRG 3e sér. VII yalnız 1910'u basar) ⇒ 1886-1910 arası için D hattı YAZILMADI; haritadaki D hattı d1910-libya-tunus-osmanli (19 Mayıs 1910). KUTU-VERI-1015 B 0076/H-0087", kisiler:"",
   d:"İkinci bir Fransız-Osmanlı düzenlemesi, Tunus ile Trablusgarp vilayeti arasındaki sınırı öncekinden daha ayrıntılı biçimde ve iç kesimde Gadames'e kadar belirledi. Bugünkü sınırı çizen asıl belge on sekiz yıl sonra imzalanacak Trablus Sözleşmesi'dir.",
   kaynak:"IBS 121 (1972) s.2 ('A second agreement in 1892 delimited the boundary with greater accuracy ... as far as Ghudamis')", duygu:["🤝"] },
 
-{ kimlik:"m-016711", onem:3, dunya:1, bolge_onem:3, puan_s:"v2", tur:"antlasma", kapsam:"ic", odak_yer:["Refah","Mısır","Taba"], t:"1906-10-01", kesinlik:"gun", k:"antlasma", etiket:["antlasma","diplomasi","konu-diplomasi"],
+{ taraflar: ["osmanli"], kimlik:"m-016711", onem:3, dunya:1, bolge_onem:3, puan_s:"v2", tur:"antlasma", kapsam:"ic", odak_yer:["Refah","Mısır","Taba"], t:"1906-10-01", kesinlik:"gun", k:"antlasma", etiket:["antlasma","diplomasi","konu-diplomasi"],
   b:"Refah Anlaşması — Osmanlı ile Mısır Hidivliği arasındaki Refah-Taba hattı tarif edildi",
   gun:"1 Ekim 1906", yer:"Refah, Sina", yer_id:"", kisiler:"",
   d:"1906 Akabe-Taba bunalımının ardından Osmanlı ve Hidiv komiserleri Refah'ta bir idarî ayırma hattı üzerinde anlaştı; hat Akabe Körfezi'ndeki Ras Taba'dan Refah'taki iki sütunun ortasına uzanıyordu. Karma heyet aynı yılın sonu ile ertesi yıl şubatı arasında hat boyunca doksan bir kâgir sütun dikti. Bu hat bugünkü Mısır-İsrail ve Mısır-Gazze sınırıdır.",

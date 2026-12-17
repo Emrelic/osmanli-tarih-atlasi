@@ -73,7 +73,7 @@ window.KRONOLOJI_COK_INCE_GUNEY_ASYA = [
     d:"Bâbürlü komutanı Cay Singh'in kuşatması karşısında Şivâcî, Purandar'da yaptığı antlaşmayla yirmi üç kalesini Bâbürlülere bıraktı ve Bîcâpûr'a karşı Bâbürlülerle birlikte savaşmayı üstlendi; ertesi yıl Agra'da gözaltına alınıp kaçtı.",
     kaynak:"Stewart Gordon, The Marathas 1600–1818 (The New Cambridge History of India II.4, Cambridge UP, 1993)",
     ic_not_kaynak:"eser bu oturumda açılmadı; olay ve gün standart literatürde ihtilafsız",
-    taraflar:["maratha"], etiket:["konu-siyasi"] },
+    taraflar:["maratha", "babur-imparatorlugu"], etiket:["konu-siyasi"] },
   { kimlik:"m-013200", onem:4, dunya:1, bolge_onem:3, puan_s:"v2", t:"1713-01-01", k:"siyasi",tur:"siyasi", b:"Bâlâjî Vişvanâth peşva oldu, Maratha devletinde peşvalık dönemi başladı",
     gun:"(kaynak yıl verir)", yer:"Satara", yer_id:"Pûne (Poona)", odak_yer:["Pûne (Poona)","Satâra"],
     kisiler:"Bâlâjî Vişvanâth · Şâhû",

@@ -300,7 +300,7 @@ window.KRONOLOJI_COK_LEHISTAN = [
   d:"Krakov Akademisi'nde okumuş Mikołaj Kopernik'in güneş merkezli evren modeli ölüm yılında yayımlandı. Polonya kültürel anlatısında ülkenin dünya bilimine yaptığı en büyük katkı olarak anılır.",
   kaynak:"Gran Enciclopèdia Catalana, «Nicolau Copèrnic» https://www.enciclopedia.cat/gran-enciclopedia-catalana/nicolau-copernic — «no fou fins el 1543 que aparegué la primera edició del De revolutionibus» ; el-kitabi", yer_kon:[49.4521,11.0767],
   devlet:"polonya-erken", tasindi:"kronoloji_lehistan.js → KRONO-KUZEY-0929 (künye penceresi dışı; M-5416)" },
-{ kimlik:"m-014557", t:"1807-07-07", b:"Varşova Düklüğü kuruldu (Tilsit)", tur:"kurulus",
+{ taraflar: ["prusya"], kimlik:"m-014557", t:"1807-07-07", b:"Varşova Düklüğü kuruldu (Tilsit)", tur:"kurulus",
   onem:4, dunya:4, kapsam:"dis", etiket:["siyaset","konu-siyasi"],
   yer_id:"Varşova",
   d:"Napolyon, Prusya'nın aldığı topraklarda Polonyalı bir devlet kurdu. Küçük ve bağımlı olmasına rağmen, on iki yıl sonra yeniden bir Polonya devleti ortaya çıkmıştı.",

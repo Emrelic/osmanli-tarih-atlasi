@@ -123,7 +123,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Sirakuza"
   ]
  },
- { kimlik:"m-000721", onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { "taraflar": ["iskender-imparatorlugu", "selevkos"], kimlik:"m-000721", onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0310-01-01",
   "k": "diger",
   "ic_not_ham2_b":"Babil, Uruk: Buyuk Iskender Imparatorlugu (Argead nominal) → Selevkos Imparatorlugu", "b": "Babil, Uruk: Büyük İskender İmparatorluğu (Argead nominal) → Selevkos İmparatorluğu",
@@ -138,7 +138,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Uruk (Warka)"
   ]
  },
- { kimlik:"m-000719", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { "taraflar": ["selevkos"], kimlik:"m-000719", onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0311-01-01",
   "k": "diger",
   "b": "Ekbatana, Hemedan: Seleukos Nikator hâkimiyeti başlar (Medya)",
@@ -152,7 +152,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Hemedan"
   ]
  },
- { kimlik:"m-000723", onem:3, dunya:3, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { "taraflar": ["iskender-imparatorlugu"], kimlik:"m-000723", onem:3, dunya:3, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0309-01-01",
   "k": "diger",
   "ic_not_ham2_b":"Pasargad, Susa: Buyuk Iskender Imparatorlugu (Argead nominal) → sahipsiz aralık; IV. Aleksandros öldürüldü", "b": "Pasargad, Susa: Büyük İskender İmparatorluğu (Argead nominal) → sahipsiz aralık; IV. Aleksandros öldürüldü",
@@ -167,7 +167,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Susa"
   ]
  },
- { kimlik:"m-000694", onem:3, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", bolge:1, odak_yer:["Ur (Tell al-Muqayyar)","Hemedan"],
+ { "taraflar": ["iskender-imparatorlugu", "ahamenis"], kimlik:"m-000694", onem:3, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", bolge:1, odak_yer:["Ur (Tell al-Muqayyar)","Hemedan"],
   "t": "-0329-01-01",
   "k": "diger",
   "ic_not_ham2_b":"Ekbatana, Hemedan: Ahamenis (Pers) Imparatorlugu → Buyuk Iskender Imparatorlugu (ANTIK-ISKENDER-1113-B)", "b": "Ekbatana, Hemedan: Ahameniş (Pers) İmparatorluğu → Büyük İskender İmparatorluğu",
@@ -179,7 +179,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "kesinlik": "yil",
   "yer_id": "Ur (Tell al-Muqayyar)"
  },
- { kimlik:"m-000691", onem:4, dunya:4, bolge_onem:5, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { "taraflar": ["iskender-imparatorlugu", "ahamenis"], kimlik:"m-000691", onem:4, dunya:4, bolge_onem:5, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0330-10-22",
   "k": "diger",
   "b": "Babil, Uruk: Ahameniş (Pers) İmparatorluğu → Büyük İskender İmparatorluğu",
@@ -1308,7 +1308,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Ugarit"
   ]
  },
- { kimlik:"m-000355", onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { "taraflar": ["shang"], kimlik:"m-000355", onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-1196-01-01",
   "k": "diger",
   "b": "Anyang / Yinxu (殷墟), Yinxu (Anyang): sahipsiz aralık dönemi sona erer",
@@ -1449,7 +1449,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Mari"
   ]
  },
- { kimlik:"m-000165", onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { "taraflar": ["akad"], kimlik:"m-000165", onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-2299-01-01",
   "k": "diger",
   "b": "Eridu, Ur: sahipsiz aralık dönemi sona erer",

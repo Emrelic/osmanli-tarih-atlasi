@@ -117,7 +117,7 @@ window.OLAYLAR_OK109 = [
     kaynak: "macaristan"
   },
 
-  { kimlik:"m-017371", onem:4, dunya:3, bolge_onem:4, puan_s:"v2", tur:"antlasma", bolge:3,
+  { taraflar: ["italya", "habsburg"], kimlik:"m-017371", onem:4, dunya:3, bolge_onem:4, puan_s:"v2", tur:"antlasma", bolge:3,
     t: "1918-11-03", k: "antlasma", etiket: ["antlasma", "toprak-kaybi", "konu-askeri", "konu-diplomasi"],
     kapsam:"dis", b: "Villa Giusti Mütarekesi — Avusturya-Macaristan silâh bıraktı, Trento ve Trieste İtalya'ya geçti", yer_id:"Padova", kapsam_genis:true,
     gun: "3 Kasım 1918",
@@ -127,7 +127,7 @@ window.OLAYLAR_OK109 = [
     kaynak: "birinci-dunya-savasi · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): Terms of the Armistice with Austria-Hungary, signed November 3, 1918, md. 3 — FRUS, Paris Peace Conference 1919, vol. II, doc. 110 (history.state.gov/historicaldocuments/frus1919Parisv02/d110)"
   },
 
-  { kimlik:"m-017417", dunya:2, bolge_onem:5, puan_s:"v2", tur:"kurulus", bolge:3,
+  { taraflar: ["shs-devleti", "romanya-kralligi"], kimlik:"m-017417", dunya:2, bolge_onem:5, puan_s:"v2", tur:"kurulus", bolge:3,
     t: "1918-12-01", k: "kurulus", etiket: ["siyaset", "toprak-kazanc", "konu-askeri", "konu-siyasi"],
     kapsam:"dis", onem:4, b: "Sırp-Hırvat-Sloven Krallığı ile Büyük Romanya'nın kuruluşu — aynı gün, iki devlet", odak_yer:["Belgrad","Zagreb","Saraybosna","Suçava (Suceava)","Çernovitz (Çernivtsi)"], kapsam_genis:true,
     gun: "1 Aralık 1918",
@@ -137,7 +137,7 @@ window.OLAYLAR_OK109 = [
     kaynak: "yugoslavya · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): TDV İslâm Ansiklopedisi, 'Yugoslavya', https://islamansiklopedisi.org.tr/yugoslavya"
   },
 
-  { kimlik:"m-017497", onem:4, dunya:3, bolge_onem:4, puan_s:"v2", tur:"antlasma", bolge:4, ic_not_bolge:"KRON-BOLGE-1110 (Emre, 10 Kasım 2026, öneri listesi onayı): 2→4 — Osmanlı'nın 1914-1918 müttefiki Avusturya-Macaristan'ın tasfiyesi; Sevr'in kardeş antlaşması",
+  { taraflar: ["avusturya-cumhuriyet"], kimlik:"m-017497", onem:4, dunya:3, bolge_onem:4, puan_s:"v2", tur:"antlasma", bolge:4, ic_not_bolge:"KRON-BOLGE-1110 (Emre, 10 Kasım 2026, öneri listesi onayı): 2→4 — Osmanlı'nın 1914-1918 müttefiki Avusturya-Macaristan'ın tasfiyesi; Sevr'in kardeş antlaşması",
     t: "1919-09-10", k: "antlasma", etiket: ["antlasma","konu-diplomasi","konu-hukuk"],
     kapsam:"dis", b: "Saint-Germain Antlaşması — Avusturya'nın küçülüşü hukuka geçti", kapsam_genis:true,
     gun: "10 Eylül 1919",
@@ -147,7 +147,7 @@ window.OLAYLAR_OK109 = [
     kaynak: "avusturya · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): Traité de Saint-Germain-en-Laye (10.9.1919), Partie III — Digithèque MJP, Université de Perpignan, https://mjp.univ-perp.fr/traites/1919saintgermain2.htm"
   },
 
-  { kimlik:"m-017556", onem:5, dunya:3, bolge_onem:5, puan_s:"v2", tur:"antlasma", bolge:4, ic_not_bolge:"KRON-BOLGE-1110 (Emre, 10 Kasım 2026, öneri listesi onayı): 2→4 — Osmanlı'nın 1914-1918 müttefiki Macaristan'ın tasfiyesi; Sevr'den iki ay önceki kardeş antlaşma", odak_yer:["Peşte"],
+  { taraflar: ["macaristan-naiplik"], kimlik:"m-017556", onem:5, dunya:3, bolge_onem:5, puan_s:"v2", tur:"antlasma", bolge:4, ic_not_bolge:"KRON-BOLGE-1110 (Emre, 10 Kasım 2026, öneri listesi onayı): 2→4 — Osmanlı'nın 1914-1918 müttefiki Macaristan'ın tasfiyesi; Sevr'den iki ay önceki kardeş antlaşma", odak_yer:["Peşte"],
     t: "1920-06-04", k: "antlasma", etiket: ["antlasma", "toprak-kaybi", "konu-askeri", "konu-diplomasi"],
     kapsam:"dis", b: "Trianon Antlaşması — Macaristan toprağının üçte ikisini kaybetti", kapsam_genis:true,
     gun: "4 Haziran 1920",
@@ -218,7 +218,7 @@ window.OLAYLAR_OK109 = [
     kaynak: "Versailles Antlaşması md. 51 (Yale Law School, Avalon Project, avalon.law.yale.edu/imt/partiii.asp): 'The territories which were ceded to Germany … are restored to French sovereignty as from the date of the Armistice of November 11, 1918.' · birinci-dunya-savasi — antlaşmanın günü ve tarafları TDV'nin bu maddesinden doğrudan alındı: \"28 Haziran'da Almanya ile Versailles, 10 Eylül'de Avusturya ile Saint-Germain, 27 Kasım'da Bulgaristan ile Neuilly, 4 Haziran 1920'de Macaristan ile Trianon\". Dikkat: TANECİKLİK BOŞLUĞU: TDV Alsas-Loren'in devrini bu ayrıntıda anlatmıyor; `versay-antlasmasi` · `versailles` · `alsas` sluglarının üçü de 302 (ÖLÜ). Dört şehrin el değiştirmesi atlasın KENDİ verisinden okunmuştur (1919-06-28'de almanya → fransa-cumhuriyet, 4 kayıt), tarih dışı bir iddia eklenmemiştir."
   },
 
-  { kimlik:"m-017507", dunya:2, bolge_onem:4, puan_s:"v2", tur:"antlasma", bolge:4, ic_not_bolge:"KRON-DUNYA-BOLGE-1109: 3→4 — Batı Trakya Osmanlı'nın 1913 sonrası komşu toprağı; Misak-ı Millî'nin Batı Trakya maddesi bu devre bağlanır.",
+  { taraflar: ["bulgaristan-kralligi"], kimlik:"m-017507", dunya:2, bolge_onem:4, puan_s:"v2", tur:"antlasma", bolge:4, ic_not_bolge:"KRON-DUNYA-BOLGE-1109: 3→4 — Batı Trakya Osmanlı'nın 1913 sonrası komşu toprağı; Misak-ı Millî'nin Batı Trakya maddesi bu devre bağlanır.",
     t: "1919-11-27", k: "antlasma", etiket: ["antlasma", "konu-askeri", "konu-diplomasi"],
     ic_not_etiket: "toprak-kaybi KALDIRILDI (GEMINI-DOGRULA 0919): maddenin kendi metni haritadaki devrin Mayıs 1920'de olduğunu söylüyor (Dedeağaç 14, Gümülcine 27 Mayıs) — toprak kaybı o günlerin maddelerinde.",
     kapsam:"dis", onem:4, b: "Neuilly Antlaşması — Bulgaristan Batı Trakya'yı ve Ege kıyısını kaybetti", odak_yer:["Gümülcine","İskeçe","Dedeağaç (Alexandroupoli)","Sofya"], kapsam_genis:true,
@@ -351,7 +351,7 @@ window.OLAYLAR_OK109 = [
     kaynak: "Ziua de Vest (gazete, 02.08.2024; 'Ziua Timișoarei', Timișoara belediye meclisi kararı HCL 217/1999) — 'La 14 noiembrie 1918, în Timişoara au intrat unităţile militare sârbe, iar, la începutul lunii decembrie 1918, ele au fost urmate de cele franceze' · 'la 3 august, prin intrarea în oraş a primelor unităţi ale armatei operative române, conduse de colonelul Virgil Economu' — nitelik notu: gazete; gün belediye kararıyla resmî anma günü"
   },
 
-  { kimlik:"m-017492", dunya:1, bolge_onem:2, puan_s:"v2", tur:"isgal", bolge:2,
+  { taraflar: ["yugoslavya", "macaristan-naiplik"], kimlik:"m-017492", dunya:1, bolge_onem:2, puan_s:"v2", tur:"isgal", bolge:2,
     t: "1919-08-12", k: "isgal", etiket: ["isgal", "konu-askeri"],
     kapsam:"dis", onem:2, b: "SHS ordusu Prekmurje'ye girdi — Murska Sobota ve Lendava Macar idaresinden çıktı", yer_id:"Murska Sobota",
     gun: "12 Ağustos 1919",
