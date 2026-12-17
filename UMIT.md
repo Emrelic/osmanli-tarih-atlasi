@@ -1,11 +1,11 @@
 # UMIT raporu — 17.12 — UMIT 16 ARALIK
 ## Yapılan (dal + commit)
-P9 gün denetimi parti 1-2: 48 kırılma günü, DOĞRU 43, ÇELİŞKİ 5 (umit-gun-1217-r1 @e59087d64; r12'yi kapsar, main'e KASA alır).
+P9 gün denetimi parti 1-8: 192 kırılma günü, DOĞRU 168, ÇELİŞKİ 15, TEYİTSİZ-DENENDİ 9 (umit-gun-1217-r1 @4f17f44cc; r12'yi kapsar).
 ## Yarım (neden, nerede)
-P9 parti 3-8 (144 gün) sürüyor: parti 3 alt ajanda; her parti aynı dala commit+push.
+Post-it #235 alınamadı: ~/.atlas_gh_token GitHub 401. Not sahipsiz, veri yazılmadı.
 ## Yapılacak
-Parti 3-8; sonrası kalan ~430 gün DENENMEDİ (borçta). İkinci kaynak araması durdu (82 kart borçta).
+Kalan ~431 kırılma günü DENENMEDİ; yeni görev beklenir. 82 kart ikinci kaynak borcu.
 ## Emre'den beklenen
-umit19_*.tsv + atlas-push-* worktree'leri ve IlacTarif kalıntı klasörü silinsin mi (D-UMIT-EMRE-SORU-1217; varsayılan: dokunulmuyor).
+Yeni GitHub anahtarı ya da #235 başka makineye. umit19_*.tsv + atlas-push-* ve IlacTarif kalıntısı silinsin mi (varsayılan: dokunulmuyor).
 ## Ölçülemeyen
-Haftalık token kullanımı; tam denetle koşulmadı; umit-gun-1217-r1'in main'e alınıp alınmadığı.
+Haftalık token kullanımı; tam denetle; dalın main'e alınıp alınmadığı. Alıntılar alt ajanın sayfa okuma aracından, ham sayfa denetlenmedi.
