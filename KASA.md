@@ -1,6 +1,6 @@
-# KASA raporu — 17.12 İÇTİMA
-① main 1010a0f3b (16.12 23:21): P1–P7 + KOŞU 1216 inişi girdi. Süren kapı/kuru koşu yok. Tavan açıldı: 8a 1159→1163 (main'de; +4 kaynağı kesin ölçülmedi), 1163→1274 (P8'de, henüz main'de değil; yeni hatlar).
-② Sıra: P8 `kasa-p8-1216` 99296e420 (main+120 commit, temiz) → mac-hat amerika2, asya2, avrupa (kaynaksız günler ayıklanacak), afrika → postit-221, -toplu-1923, -toplu-bosluk → lab-teyit2-3r, emrelic sınır/hat-yaz → mac-kaynak. postit-216, mac-hat-erken-*, mac-teyit2-*, mac-hakem, mac-kart-cift, hat-eksik, umit-kart2 henüz sıralanmadı.
-③ Takılan: P8 kapısı bellek yetersizliğinden denetle aşamasında öldürüldü (kilit temizlendi). Çatışan: lab-teyit2-1216-3, emrelic-duzelt-1216-2-r4 (MAC hakemi de bekliyor), emrelic-teyit2-1216-3r.
-④ Emre'den: P8 kapısını yeniden başlatma onayı. Ayrıca bekleyen: harita-geri-d6-d7-1216r (CLAUDE.md satırı + 11 MB arşiv), CLAUDE.md commit'i, ALTERNET 9 MB silme.
-⑤ Ölçülemeyen: P8'in son hâlinde denetle + denetle_yayin bitmedi; ② listesindeki dalların içeriği main'le karşılaştırılmadı.
+# KASA raporu — 17.12 İÇTİMA 2
+Yapılan: P8 99296e420 ve P9 b614356fb main'de (ikisinde denetle + denetle_yayin 0). Koşu 1216 inişi önceden girmişti.
+Yapılmakta: P10 `kasa-p10-1217` kapıda (hat-ft, hat-elle, amerika2, asya2, afrika, havva kartnot-1217b, emrelic teyit2-4, umit-gun-r1). Tavan 8a 1274→1745 (giren 513, kapanan 42; afrika_modern 419).
+Yapılacak: P11 = havva-p7-icnot-1217, postit-221, -toplu-1923, -toplu-bosluk, emrelic-p4-1217-1, emrelic-p5-1217-1; sonra mac-kaynak.
+Emre'den beklenen: postit-216 (geoBoundaries SVN/HRV lisansı) · harita-geri-d6-d7-1216r (CLAUDE.md + 11 MB) · CLAUDE.md commit'i · ALTERNET 9 MB silme.
+Ölçülemeyen: P10'un denetle/denetle_yayin sonucu henüz yok; kapı bellek azlığından iki kez öldürüldü, sebebi ölçülmedi.
