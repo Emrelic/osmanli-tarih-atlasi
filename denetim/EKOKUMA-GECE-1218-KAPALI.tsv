@@ -94,9 +94,6 @@ tartisma-malta-1565-turgut-reis-olumu-anlatilari	data/ekokuma_d1_osm_b1_1212.js
 tartisma-malta-1565-neden-1560-degil-1565	data/ekokuma_d1_osm_b1_1212.js	UMIT | data/ekokuma_d1_osm_b1_1212.js | TEK-KAYNAK | TEK-KAYNAK
 tartisma-malta-1565-gerilemenin-baslangici-mi-kroniklerde-yok-mu	data/ekokuma_d1_osm_b1_1212.js	UMIT | data/ekokuma_d1_osm_b1_1212.js | CELISKI | CELISKI
 tartisma-2viyana-1683-vasvar-uzatilmadi-tokoli-fransa	data/ekokuma_d1_osm_b1_1212.js	
-tartisma-alman-ittifak-yetki-belgesi-tarihi-1914	data/ekokuma_d1_osm_b2_1212.js	
-tartisma-alman-ittifak-imza-yeri-1914	data/ekokuma_d1_osm_b2_1212.js	
-tartisma-alman-ittifak-madde2-bilmeden-mi-1914	data/ekokuma_d1_osm_b2_1212.js	
 kimdir-mehmet-serif-bey-tbmm-acilis-1920	data/ekokuma_d1_osm_b2_1212.js	
 nesne-ilk-tbmm-binasi-ittihat-terakki-kulubu-1920	data/ekokuma_d1_osm_b2_1212.js	
 tartisma-izmir-yangini-sorumlulari-1922	data/ekokuma_d1_osm_b2_1212.js	
@@ -108,20 +105,10 @@ savas-hikayesi-irakeyn-1534-tebrizden-bagdada-kar-ve-top	data/ekokuma_d1_osm_b3_
 sebep-sonuc-bagdat-1534-ebu-hanife-turbesi-ilk-is	data/ekokuma_d1_osm_b3_1212.js	
 tartisma-halife-secimi-1922-istanbulda-mi-ankarada-mi	data/ekokuma_d1_osm_b3_1212.js	
 tartisma-safevi-1501-osmanli-kronikleri-ve-yoneticiler	data/ekokuma_d1_osm_b3_1212.js	
-tartisma-gelibolu-1354-abluka-mi-deprem-mi	data/ekokuma_d1_osm_b3_1212.js	
-sebep-sonuc-gelibolu-1354-konstantiniyyede-sok	data/ekokuma_d1_osm_b3_1212.js	
 tartisma-tomanbay-idami-golge-oyunu-rivayeti	data/ekokuma_d1_osm_b3_1212.js	
-tartisma-goeben-ilk-karar-cavid-gunlugu-1914	data/ekokuma_d1_osm_b4_1212.js	
 magazin-padisah-baskini-bayram-sabahi-1914	data/ekokuma_d1_osm_b4_1212.js	
-tartisma-resmi-savas-ilani-metni-sivastopol-1914	data/ekokuma_d1_osm_b4_1212.js	
-sebep-sonuc-sevr-sura-i-saltanat-kabine-krizi-1920	data/ekokuma_d1_osm_b4_1212.js	
 tartisma-sevr-ekim-1920-onay-notasi-tadil-sorusu	data/ekokuma_d1_osm_b4_1212.js	
-tartisma-selanik-teslim-gunu-8-9-kasim-1912	data/ekokuma_d1_osm_b4_1212.js	
-tartisma-selanik-bulgar-yunan-yarisi-1912	data/ekokuma_d1_osm_b4_1212.js	
-tartisma-selanik-protokol-uygulanmadi-1912	data/ekokuma_d1_osm_b4_1212.js	
-tartisma-selanik-teslim-olan-asker-sayisi-1912	data/ekokuma_d1_osm_b4_1212.js	
 sebep-sonuc-istanbul-isgali-mutarekede-yok-despere-milne-1918	data/ekokuma_d1_osm_b4_1212.js	
-tartisma-istanbul-isgali-13-kasim-sayilar-aksam-1918	data/ekokuma_d1_osm_b4_1212.js	
 sebep-sonuc-rus-ittifaki-sonrasi-yenileme-talepleri-1805	data/ekokuma_d1_osm_b4_1212.js	
 sebep-sonuc-kahire-dustu-savas-ilan-edilmedi-pazvandoglu-1798	data/ekokuma_d1_osm_b4_1212.js	
 magazin-esir-serdarin-konagi-murad-bey-gize-1799	data/ekokuma_d1_osm_b4_1212.js	
@@ -133,7 +120,6 @@ sebep-sonuc-diriye-ittifaki-istanbul-ilk-haber-1761	data/ekokuma_d1_osm_b4_1212.
 tartisma-diriye-osmanli-belge-dili-harici-rafizi-seyhulislam-sessizligi	data/ekokuma_d1_osm_b4_1212.js	
 tartisma-diriye-galib-1793-tahriri-hareket-1143-merkez-bekledi	data/ekokuma_d1_osm_b4_1212.js	
 sebep-sonuc-erzurum-kongresi-butce-sofra-takimi-1919	data/ekokuma_d1_osm_b5_1214.js	
-tartisma-erzurum-kongresi-trabzon-delegeleri-mustafa-kemal-delegeligi-1919	data/ekokuma_d1_osm_b5_1214.js	
 savas-hikayesi-lefkosa-1570-yedi-burc-yedi-kol-fethin-gunu	data/ekokuma_d1_osm_b5_1214.js	
 tartisma-lefkosa-fetihnamesi-mektubu-kimin-kaleminden-1570	data/ekokuma_d1_osm_b5_1214.js	
 tartisma-tebriz-1585-muhafiz-sayisi-3500-mu-12000-mi	data/ekokuma_d1_osm_c1_1214.js	LAB | CELISKI | kaynaklar ayrışıyor (hakem MAC) | de
@@ -142,15 +128,11 @@ kimdir-uc-cafer-pasa-tebriz-muhafizi-hadim-cafer-1583-1591	data/ekokuma_d1_osm_c
 sebep-sonuc-tebriz-1585-ilk-gunler-teslim-yagma-yasagi-hutbe	data/ekokuma_d1_osm_c1_1214.js	
 savas-hikayesi-belgrad-1688-elci-yolda-zulfikar-pasa-zemun	data/ekokuma_d1_osm_c1_1214.js	
 tartisma-zulfikar-pasa-elciligi-pottendorf-komorn-elci-mi-tutsak-mi	data/ekokuma_d1_osm_c1_1214.js	
-tartisma-rus-donanmasi-bogaz-1833-zorunluluk-mu-hesap-mi	data/ekokuma_d1_osm_c2_1214.js	
-nesne-moskof-tasi-beykoz-selvi-burnu-1833	data/ekokuma_d1_osm_c2_1214.js	
 sebep-sonuc-midhat-pasa-azli-113-madde-fikrasi-1877	data/ekokuma_d1_osm_c2_1214.js	
 tartisma-hareket-ordusu-istanbul-kayip-tahminleri-1909	data/ekokuma_d1_osm_c2_1214.js	
 savas-hikayesi-taksim-kislasi-beyaz-bayrak-24-nisan-1909	data/ekokuma_d1_osm_c2_1214.js	
 sebep-sonuc-yildiz-garnizonu-teslim-25-nisan-1909	data/ekokuma_d1_osm_c2_1214.js	
 tartisma-bagdat-tahliyesi-harp-meclisi-10-mart-1917	data/ekokuma_d1_osm_c2_1214.js	
-tartisma-sivas-kongresi-delege-sayisi-1919	data/ekokuma_d1_osm_c2_1214.js	
-tartisma-sivas-kongresi-manda-onerisi-8-eylul-1919	data/ekokuma_d1_osm_c2_1214.js	
 tartisma-osman-gazi-olum-yili	data/ekokuma_tartisma_1215f.js	LAB | TEK | ikinci bağımsız akademik kaynak yok | en
 japonya-tartisma-bushido-icat	data/ekokuma_dev_japonya_01.js	LAB | OKUNMADI | kaynak açılamadı/okunamadı | ?
 japonya-tartisma-zen-samuray	data/ekokuma_dev_japonya_01.js	LAB | OKUNMADI | kaynak açılamadı/okunamadı | ?
