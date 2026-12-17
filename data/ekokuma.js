@@ -64,7 +64,7 @@ window.EKOKUMA = [
   olay:["1352-03-01","1361-01-01|Pençik","1362-03","1362-06-01|Yeniçeri Ocağı","1826-06-15|Hayriyye"],
   kaynak:"TDV: yeniceri" },
 
-{ id:"tabi-devlet-vassallik", tur:"sebep-sonuc",
+{ id:"tabi-devlet-vassallik", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, yalnız yıl: 1439, 1444): Hrvatska enciklopedija ve Treccani, TDV ile aynı yıl-sonuç çerçevesini verir (Sırbistan 1439 ilhak, 1444 Segedin'de geri; Eflak aynı dönemde ilhak edilmeyip ikili denge siyaseti izledi). KAPSAM SINIRI: kartın günleri (1439-08-27, 1444-06-12) ve 'neden iki zıt çözüm' yorumu bu turda teyit edilmedi; kart yorumlu 'kesinlik tartışmalı'dır.", tur:"sebep-sonuc",
   kisa:"Sırbistan ilhak edildi, Eflak edilmedi — aynı devlet beş yıl arayla niçin iki zıt çözüm seçti?",
   sebep:{ b:"Sırbistan'ın 1439'da doğrudan ilhak edilip sancak hâline getirilmesinin, Tuna'nın ötesindeki uzak toprakları savunma ve idare masrafı bakımından tutulamaz kılması", t:"1439-08-27" },
   sonuc:{ b:"Edirne-Segedin Antlaşması'nda Eflak'ın haraç veren, kendi voyvodasınca yönetilen tâbi (vasal) bir statüde tanınması — sonraki üç asrın Eflak-Boğdan-Erdel-Kırım modeli", t:"1444-06-12" },
@@ -135,7 +135,7 @@ window.EKOKUMA = [
   kesinlik:"kesin",
   kaynak:"TDV: pasarofca-antlasmasi", ic_not_kaynak:"eski kaynak: TDV: pasarofca-antlasmasi (gövde okundu)" },
 
-{ id:"antlasma-kucuk-kaynarca-1774", baslik:"Küçük Kaynarca (1774) — Kırım, kaleler ve tazminat", tur:"antlasma", olay:["1774-07-21","1774-07-26|Küçük Kaynarca"],
+{ id:"antlasma-kucuk-kaynarca-1774", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: 1774-07-21 imza): TDV Küçük Kaynarca (Beydilli, DİA 26) + Cambridge Modern History IX (1906), Kutchuk Kainardji (July 21, 1774). Kapsam: yalnız imza günü; 26 Temmuz teati, madde numaraları ve 15.000 kese ikinci kaynakta yok. Creasy (1854) 17 Temmuz'da tutanak şartlarının kabulünü verir, imza günü olarak sayılmadı; TDV'nin iç 16/17/21/26 Temmuz tartışması ayrıca sürüyor.", baslik:"Küçük Kaynarca (1774) — Kırım, kaleler ve tazminat", tur:"antlasma", olay:["1774-07-21","1774-07-26|Küçük Kaynarca"],
   metin:"Görüşmelerin düğümlendiği üç konu vardı: Kırım'a serbestiyet verilmesi (şeriata aykırı görülüyordu), askerî bakımdan hayatî sayılan kalelerin terki ve tazminat. Varılan hükümler: Kırım'a istiklâl tanındı. Kerç, Yenikale ve Kılburun Rusya'nın elinde kaldı; Özü Rusya'ya bırakılırken karşısındaki Bender Osmanlı'ya teslim edildi. Rusya'nın savaş sırasında ele geçirdiği Memleketeyn (Eflak-Boğdan), Besarabya, Akkirman, Kili, İsmâil ve Bender kaleleri dâhil bütün yerler iade edilecekti; Akdeniz'de ele geçirdiği yerler de iade edilmekteydi (md. 7). Beyoğlu'nda ana yol üzerinde Rus itikadınca bir Ortodoks kilisesi inşasına izin verilecek ve Rusya bu kilisenin himayesini üstlenecekti. Rus hacıları kutsal yerleri serbestçe ziyaret edebilecekti. Rus ticaret gemileri Karadeniz ve Akdeniz'de serbestçe dolaşacak, diğer devletlere verilmiş imtiyazlardan istifade edecek ve gerekli yerlerde konsolosluk açabileceklerdi — Karlofça'da reddedilen talep. Osmanlı Devleti üç taksit hâlinde 15.000 kese (4,5 milyon ruble) tazminat ödeyecekti (ek münferit madde).",
   kesinlik:"kesin",
   kaynak:"TDV: kucuk-kaynarca-antlasmasi", ic_not_kaynak:"eski kaynak: TDV: kucuk-kaynarca-antlasmasi (gövde okundu)" },

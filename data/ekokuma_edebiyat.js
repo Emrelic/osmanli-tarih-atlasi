@@ -43,7 +43,7 @@ window.EKOKUMA_EDEBIYAT = [
     gorsel:null, gorsel_kaynak:"bulunamadı — dönemsel portre yok, görsel taraması yapılmadı",
     kesinlik:"kesin", olay:["1566-09-07","1566-09-08"],
     kaynak:"TDV İslâm Ansiklopedisi, \"Bâkî\" (Mehmed Çavuşoğlu, 1991) — https://islamansiklopedisi.org.tr/baki--sair",
-  ic_not:"kısmî teyit (çift teyit DEĞİL): TDV Bâkî (Çavuşoğlu) okunamadı (403); karşılaştırma Aktaş, Bâkî Hakkında Bir Bibliyografya Denemesi, Littera Turca 4/4 (2018) ve Toraman, Osmanlı Araştırmaları LII (2018) s. 1-40, tam metin. Uyuşan: doğum 1526-27 İstanbul, asıl ad Mahmud Abdülbâkî, baba Fâtih Camii müezzini Mehmed, fakir aile, saraçlık sonra medrese; ölüm 1008/1600; Bâkî Kanûnî mersiyesinin yazarı. FARK: Toraman'a göre mersiyenin son (8.) bendi Sokollu Mehmed Paşa'yı över, II. Selim'e zemin hazırlama iddiası kartta teyitsiz; ölüm haberi günü ve olay günleri 7-8 Eylül ikinci kaynakta yok." },
+  ic_not:"kısmî teyit (çift teyit DEĞİL): TDV Bâkî (Çavuşoğlu) okunamadı (403); karşılaştırma Aktaş, Bâkî Hakkında Bir Bibliyografya Denemesi, Littera Turca 4/4 (2018) ve Toraman, Osmanlı Araştırmaları LII (2018) s. 1-40, tam metin. Uyuşan: doğum 1526-27 İstanbul, asıl ad Mahmud Abdülbâkî, baba Fâtih Camii müezzini Mehmed, fakir aile, saraçlık sonra medrese; ölüm 1008/1600; Bâkî Kanûnî mersiyesinin yazarı. FARK: Toraman'a göre mersiyenin son (8.) bendi Sokollu Mehmed Paşa'yı över, II. Selim'e zemin hazırlama iddiası kartta teyitsiz; ölüm haberi günü ve olay günleri 7-8 Eylül ikinci kaynakta yok. | K6 kısmî teyit (çift teyit DEĞİL): TDV Bâkî (okundu): Son kısmı yeni padişaha intisap vesilesi olan mersiye; kart kaynağı kayıtlı biçimde belirsiz, TDV ikincil kaynak olarak bağımsız sayılmadı" },
 
   { id:"baki-selim-culusiyesi", tur:"edebiyat",
     baslik:"Bâkî'nin II. Selim'e cülûsiye sunması",
@@ -56,7 +56,7 @@ window.EKOKUMA_EDEBIYAT = [
     gorsel:null, gorsel_kaynak:"bulunamadı — bkz. \"baki-kanuni-mersiyesi\" kaydı",
     kesinlik:"kesin", olay:["1566-09-24","1566-09-30"],
     kaynak:"TDV İslâm Ansiklopedisi, \"Bâkî\" (Mehmed Çavuşoğlu, 1991) — https://islamansiklopedisi.org.tr/baki--sair",
-  ic_not:"kısmî teyit (çift teyit DEĞİL): TDV Bâkî (okunamadı, 403); Toraman, Osmanlı Araştırmaları LII (2018) s. 1-40 + Aktaş, Littera Turca 4/4 (2018), tam metin. Uyuşan: Bâkî II. Selim'e cülûsiye sundu ve beklediği iltifatı görmedi (Toraman, Şentürk'e dayanır); Bâkî ölümü 1008/1600; doğum/baba/saraçlık-medrese. FARK: cülûs günü 15 Rebîülevvel 974 / 30 Eylül 1566, Murad Paşa müderrisliğinden azil ve 1569'da mâzullük sonu ikinci kaynakta bulunamadı (okunmadı)." },
+  ic_not:"kısmî teyit (çift teyit DEĞİL): TDV Bâkî (okunamadı, 403); Toraman, Osmanlı Araştırmaları LII (2018) s. 1-40 + Aktaş, Littera Turca 4/4 (2018), tam metin. Uyuşan: Bâkî II. Selim'e cülûsiye sundu ve beklediği iltifatı görmedi (Toraman, Şentürk'e dayanır); Bâkî ölümü 1008/1600; doğum/baba/saraçlık-medrese. FARK: cülûs günü 15 Rebîülevvel 974 / 30 Eylül 1566, Murad Paşa müderrisliğinden azil ve 1569'da mâzullük sonu ikinci kaynakta bulunamadı (okunmadı). | K6 kısmî teyit (çift teyit DEĞİL): TDV Bâkî: cülûsiye, Murad Paşa müderrisliğinden azil, Temmuz 1569 Mahmud Paşa müderrisliği; FARK/teyitsiz: kartın kendi kaynağı olduğundan bağımsız ikinci tanık sayılmadı, bağımsız akademik tam metin okunmadı" },
 
   { id:"fuzuli-bagdat-kasidesi", tur:"edebiyat",
     baslik:"Fuzûlî'nin Bağdat'ın fethi sonrası Kanûnî'ye kasidesi",
@@ -69,7 +69,7 @@ window.EKOKUMA_EDEBIYAT = [
     gorsel:null, gorsel_kaynak:"bulunamadı — dönemsel portre yok, görsel taraması yapılmadı",
     kesinlik:"kesin", olay:["1534-12-04"],
     kaynak:"TDV İslâm Ansiklopedisi, \"Fuzûlî\" (Abdülkadir Karahan, 1996) — https://islamansiklopedisi.org.tr/fuzuli",
-  ic_not:"kısmî teyit (çift teyit DEĞİL): TDV Fuzûlî (Karahan) kartın kendi kaynağı (bu oturumda tam metni açılmadı) + Şahin, Çanakkale Araştırmaları Türk Yıllığı 24 (2018) s.389-405 ve Güler, Littera 3/4 (2017) s.93-100 tam metin: «Geldi burc-ı evliyâya pâdişâh-ı nâmdâr» mısraı ebcedle hicrî 941/1534; Bağdat Osmanlıya geçince Fuzûlî Kanûnî ve paşalara kaside sunmaya başladı; FARK: Şahin Kanûnî için toplam beş medhiye sayar (Divanda 3 kaside + 1 terkîb-bend + Leylâ girişindeki bölüm), kartın «fetihten sonra beş kaside» ifadesiyle tam örtüşmez." },
+  ic_not:"kısmî teyit (çift teyit DEĞİL): TDV Fuzûlî (Karahan) kartın kendi kaynağı (bu oturumda tam metni açılmadı) + Şahin, Çanakkale Araştırmaları Türk Yıllığı 24 (2018) s.389-405 ve Güler, Littera 3/4 (2017) s.93-100 tam metin: «Geldi burc-ı evliyâya pâdişâh-ı nâmdâr» mısraı ebcedle hicrî 941/1534; Bağdat Osmanlıya geçince Fuzûlî Kanûnî ve paşalara kaside sunmaya başladı; FARK: Şahin Kanûnî için toplam beş medhiye sayar (Divanda 3 kaside + 1 terkîb-bend + Leylâ girişindeki bölüm), kartın «fetihten sonra beş kaside» ifadesiyle tam örtüşmez. | K6 kısmî teyit (çift teyit DEĞİL): TDV Fuzûlî (A. Karahan): «beş kaside takdim etmiş» (cevaba göre; kart kaynağı da TDV, bağımsız değil, bu oturumda doğrulanmadı). FARK: Şahin 2018 «Divanda 3 kaside» sayımı sürer." },
 
   { id:"fuzuli-leyla-vu-mecnun", tur:"edebiyat",
     baslik:"Fuzûlî'nin Leylâ vü Mecnûn mesnevisini tamamlaması",
@@ -81,7 +81,8 @@ window.EKOKUMA_EDEBIYAT = [
     alinti:{ metin:"Çölde buluşan Leylâ'nın Mecnûn'a sözü: \"Ger ben ben isem nesin sen ey yâr / V'er sen sen isen neyim men-i zâr\" — TDV'nin Leylâ vü Mecnûn maddesinin aktardığı beyit", kaynak:"TDV: leyla-vu-mecnun" },
     gorsel:null, gorsel_kaynak:"bulunamadı — dönemsel portre yok, görsel taraması yapılmadı",
     kesinlik:"kesin", olay:["1535-01-01|Leylâ"],  // PAKET-A2 13 Eyl: 1535-01-01'de Tigre ve Çitor maddeleri de vardı
-    kaynak:"TDV İslâm Ansiklopedisi, \"Fuzûlî\" (Abdülkadir Karahan, 1996) — https://islamansiklopedisi.org.tr/fuzuli" },
+    kaynak:"TDV İslâm Ansiklopedisi, \"Fuzûlî\" (Abdülkadir Karahan, 1996) — https://islamansiklopedisi.org.tr/fuzuli",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Eren, M. (2022), Korkut Ata Türkiyat Araştırmaları Dergisi 9, s. 554-567 (DergiPark tam metin, giriş bölümü): eser 1535te bitirilip Bağdat Beylerbeyi Veys Paşaya sunuldu (3098 beyit). Yıl uyuşuyor; «İstanbullu şairlerin isteği» ayrıntısını Eren vermiyor (okunan bölümde yok). Dergipark 2121932 (Çukurova SBE Dergisi 30/3, 2021, Derdiyok, Kânûnî methiyesi) bu ayrıntıyı vermedi." },
 
   { id:"nedim-lale-devri", tur:"edebiyat",
     baslik:"Nedîm'in Lâle Devri şiirinin öncüsü olarak öne çıkması",
@@ -94,7 +95,7 @@ window.EKOKUMA_EDEBIYAT = [
     gorsel:null, gorsel_kaynak:"bulunamadı — dönemsel portre yok, görsel taraması yapılmadı",
     kesinlik:"kesin", olay:["1718-01-01|Nedîm","1718-05-09"],
     kaynak:"TDV İslâm Ansiklopedisi, \"Nedîm\" (Muhsin Macit) — https://islamansiklopedisi.org.tr/nedim--divan-sairi",
-  ic_not:"kısmî teyit (çift teyit DEĞİL): TDV Nedîm (Macit) kartın kendi kaynağı (tam metin açılmadı) + Memiş, Gazi Üniv. (Oldu Hep şerhi) ve Altın, Bitig 2021/2 s.67-91 tam metin: Nedîm 1718-1730 Lâle Devri şairi, yerlilik ve sade söyleyiş; ancak her iki makale Macit 2006ya dayandığından bağımsız sayılmaz; FARK yok." },
+  ic_not:"kısmî teyit (çift teyit DEĞİL): TDV Nedîm (Macit) kartın kendi kaynağı (tam metin açılmadı) + Memiş, Gazi Üniv. (Oldu Hep şerhi) ve Altın, Bitig 2021/2 s.67-91 tam metin: Nedîm 1718-1730 Lâle Devri şairi, yerlilik ve sade söyleyiş; ancak her iki makale Macit 2006ya dayandığından bağımsız sayılmaz; FARK yok. | K6 kısmî teyit (çift teyit DEĞİL): H. Ezilmez, Nedîm'in Şiirinde Mahallîleşme (2019, DergiPark 1518350): «Nedîm ile zirveye taşınır» (cevaba göre, doğrulanmadı). FARK: Damad İbrahim Paşa çevresi ve 1718 başlangıcı sınanmadı. | K6 kısmî teyit (çift teyit DEĞİL): Eren, M. (2022), Korkut Ata Türkiyat Araştırmaları Dergisi 9, s. 554-567 (DergiPark tam metin, giriş bölümü): eser 1535te bitirilip Bağdat Beylerbeyi Veys Paşaya sunuldu (3098 beyit). Yıl uyuşuyor; «İstanbullu şairlerin isteği» ayrıntısını Eren vermiyor (okunan bölümde yok). Dergipark 2121932 (Çukurova SBE Dergisi 30/3, 2021, Derdiyok, Kânûnî methiyesi) bu ayrıntıyı vermedi." },
 
   { id:"nedim-olumu", tur:"edebiyat",
     baslik:"Nedîm'in Patrona Halil isyanı sırasında ölümü",
@@ -120,7 +121,7 @@ window.EKOKUMA_EDEBIYAT = [
     gorsel:null, gorsel_kaynak:"bulunamadı — dönemsel portre yok, görsel taraması yapılmadı",
     kesinlik:"kesin", olay:["1635-01-01|Nef'î"],
     kaynak:"TDV İslâm Ansiklopedisi, \"Nef'î\" (Metin Akkuş, 2006) — https://islamansiklopedisi.org.tr/nefi",
-  ic_not:"kısmî teyit (çift teyit DEĞİL): TDV Nef'î (Akkuş) + Yiğit, HİKMET 4/9 (2018) s.233 — idam 1635, boğdurulma, Bayram Paşa'ya hiciv padişaha ulaştı anlatısı uyuşur; FARK: Yiğit sebepte ihtilaf bildirir (Naîmâ: Bayram Paşa hicviyesi; ayrıca padişah dörtlüğü; Akkuş hiciv sebebine ihtimal vermez), ceset denize atıldı ya da saray zindanında kaldı; odunluk, Sihâm-ı Kazâ sebebi ve sadrazamlık ikinci kaynakta yok" },
+  ic_not:"kısmî teyit (çift teyit DEĞİL): TDV Nef'î (Akkuş) + Yiğit, HİKMET 4/9 (2018) s.233 — idam 1635, boğdurulma, Bayram Paşa'ya hiciv padişaha ulaştı anlatısı uyuşur; FARK: Yiğit sebepte ihtilaf bildirir (Naîmâ: Bayram Paşa hicviyesi; ayrıca padişah dörtlüğü; Akkuş hiciv sebebine ihtimal vermez), ceset denize atıldı ya da saray zindanında kaldı; odunluk, Sihâm-ı Kazâ sebebi ve sadrazamlık ikinci kaynakta yok | K6 kısmî teyit (çift teyit DEĞİL): TDV Nef'î (Akkuş): Bayram Paşa eliyle teslim, boğdurulup denize atıldı, Şaban 1044 (cevaba göre; kart kaynağı da TDV Nef'î, bağımsız değil). DergiPark 76703 okunmadı." },
 
 { id:"edebiyat-idam-edilen-sair-alim", tur:"edebiyat",
     baslik:"Kalemi ya da inancı yüzünden ölenler: Osmanlı'da idam edilen şair, âlim ve sûfîler",

@@ -30,6 +30,7 @@ window.EKOKUMA_PADISAH = [
   metin:"I. Mustafa, I. Ahmed'in ölümüyle 22 Kasım 1617'de tahta çıktığında, kardeşinin sağ bıraktığı tek şehzade olarak yıllarca sıkı gözetim altında sarayda kapalı ('kafes') yaşamış biriydi; sıradaki veliaht yeğeni II. Osman yerine tercih edilmesi, dönemin çevrelerince veraset usulünde bir kırılma sayıldı. TDV İslâm Ansiklopedisi bu uzun hapsin 'aklî dengesinin bütünüyle bozulmasına yol açtığını' yazar ve hal' gerekçesi olarak kaynaklarda 'hiffet' (hafiflik/dengesizlik) ile tahta çıktığının, tedavinin fayda etmediğinin, 'cünun' hâlinin arttığının belirtildiğini aktarır.\n\nTDV'nin rivayet diye kaydettiği somut örnekler: yerli yersiz deniz seyrine çıkıp yanındaki altınları balıklara yem diye attığı; Batılı kaynaklara dayanarak saray koridorlarında koşup kapıları çaldığı ve II. Osman'ın adını haykırarak saltanat yükünden kurtarılmak istediği. Doksan altı gün süren bu ilk saltanatında devlet işlerini yürütemedi; 26 Şubat 1618'de tahttan indirilip yerine II. Osman geçirildi.\n\nGenç Osman'ın 1622'de katledilmesinin ardından hânedanda başka yetişkin erkek üye kalmadığından I. Mustafa aynı gün ikinci kez tahta çıkarıldı; TDV bu dönemde 'doğrudan hiçbir tasarrufu olmadığını, sadrazam tayinlerinde dahi bir etkisinin bulunmadığını' belirtir — fiilî yönetim annesi ve devlet ricalinin elindeydi. On dört ay sonra, 10 Eylül 1623'te IV. Murad'ın cülusuyla ikinci ve son kez tahttan indirildi; ölümüne (1639) kadar geçen on beş yıl kapalı bir odada yaşadı, bu yıllara dair kaynaklarda hiçbir bilgi yoktur.\n\nTDV'nin kendisi bu anlatıların tümünü 'rivayet edilir / denilir / kaydedilir' kalıplarıyla aktarır — yani kesin bir tıbbi teşhis değil, kaynaklara dayanan bir rivayet olarak sunuyor. Modern tarih yazımında da bu okuma tartışmalıdır: Baki Tezcan (The Second Ottoman Empire, Cambridge University Press, 2010, s.109-112) Mustafa'nın tahta çıktığında cephanelik ziyaretleri yaptığını ve bizzat sefere kumanda etmek istediğini öne sürerek geleneksel 'akıl hastası' anlatısına itiraz eder — ancak bu atıf ikinci elden (dipnot üzerinden) izlendi, kitabın kendisinden doğrudan doğrulanmadı.",
   kesinlik:"tartismali",
   olay:["1617-11-22","1639-01-20"],
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Gülay Porgali, Bâbüssaâde ile Dârüssaâde Arasında Malatyalı İsmail Ağa, INTURE 3/2 (2024), 165-174, tam metin okundu — I. Mustafa'nın ilk cülusunda padişahın garip hallerinin aşikâr olduğu ve Pierce'a atıfla aklî dengesinin yerinde olmadığı yazılır; ikinci cülus Mayıs 1622. FARK: altınları balıklara atma, koridor koşusu, 22.11.1617/26.02.1618/10.09.1623 günleri bu kaynakta yok; Tezcan okunmadı.",
   kaynak:"TDV: mustafa-i (Feridun Emecen) · akademik: Baki Tezcan, The Second Ottoman Empire (2010) — ikinci elden atıf, doğrulanmadı",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
@@ -40,7 +41,7 @@ window.EKOKUMA_PADISAH = [
   kesinlik:"tartismali",
   olay:["1617-11-22","1639-01-20"],
   kaynak:"TDV: mustafa-i (Feridun Emecen) · [TDV: kimek]",
-  ic_not:"Kilitleme rivayetinin çürütülmesi YENİ bir araştırma değil — atlasın kendi kronoloji kaydında (data/olaylar_ek17.js, önceki bir oturum H-0003 etiketiyle) zaten yapılmıştı. Bu kart o doğrulamayı ek okuma biçiminde görünür kılıyor VE kızlarağasının gerçek/somut rolünü ekliyor (yeni TDV taraması, EKO-PADISAH).",
+  ic_not:"Kilitleme rivayetinin çürütülmesi YENİ bir araştırma değil — atlasın kendi kronoloji kaydında (data/olaylar_ek17.js, önceki bir oturum H-0003 etiketiyle) zaten yapılmıştı. Bu kart o doğrulamayı ek okuma biçiminde görünür kılıyor VE kızlarağasının gerçek/somut rolünü ekliyor (yeni TDV taraması, EKO-PADISAH). | K6 çelişki kaydı (çift teyit DEĞİL): Gülay Porgali, INTURE 3/2 (2024), 165-174, tam metin: I. Mustafa'nın ilk cülusunda Dârüssaâde Ağası Hacı Mustafa Ağa'dır ve padişahın garip hallerini aşikâr etmiştir; 1622 ikinci cülusunda ise Süleyman Ağa 19 Mayıs 1622'de katledilmiş, yerine İsmail Ağa gelmiştir. FARK: kart 20 Mayıs 1622'de yine Mustafa Ağa'yı anar; 1617 telkin ile hallerini aşikâr etme farklı vurgudur.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── H-0058 · Osmanlı'nın "deli" sayılan üç padişahı ─────────────────────────
@@ -60,7 +61,7 @@ window.EKOKUMA_PADISAH = [
   olay:["1574-12-22","1595-01-17"],
   zincir:["kimdir-nurbanu-sultan","kimdir-safiye-sultan","sebep-sonuc-1595-on-dokuz-sehzade"],
   kaynak:"TDV: murad-iii · TDV: safiye-sultan · TDV: nurbanu-sultan",
-  ic_not:"🔴 MÜKERRER İŞ ÖNLENDİ (D097): H-0004'ün istediği içerik (Nurbânû'nun cariye sunması, 'yüz çocuk' rivayetinin mübalağa olduğu) data/ekokuma_kadin.js ve data/ekokuma_hanedan.js'te ZATEN VAR, ikisi de bu oturumun bağımsız TDV taramasıyla BİREBİR AYNI sonuca ulaşmıştı (49 çocuk, 'mübalağalı rivayet' ifadesi). Tekrar yazmak yerine kısa özet+zincir tercih edildi.",
+  ic_not:"🔴 MÜKERRER İŞ ÖNLENDİ (D097): H-0004'ün istediği içerik (Nurbânû'nun cariye sunması, 'yüz çocuk' rivayetinin mübalağa olduğu) data/ekokuma_kadin.js ve data/ekokuma_hanedan.js'te ZATEN VAR, ikisi de bu oturumun bağımsız TDV taramasıyla BİREBİR AYNI sonuca ulaşmıştı (49 çocuk, 'mübalağalı rivayet' ifadesi). Tekrar yazmak yerine kısa özet+zincir tercih edildi. | K6 kısmî teyit (çift teyit DEĞİL): Demirci, SKAD 5(9) 2019, 147-167 (tam metin) III. Murad'ın ölümü üzerine 1595'te tahta çıkan III. Mehmed'in on dokuz kardeşini öldürttüğünü, aynı gece ve cülus sırasında, kroniklerde tutarlı olduğunu doğrular. Ölüm günü verilmiyor. Nurbânû'nun cariye sunması, 49 çocuk, Safiye ilişkisi bu kaynakta yok: okunmadı.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── H-0005 · Şehzade Mahmud'un 1603 katli — TARİH BULGUSU ──────────────────
@@ -79,6 +80,7 @@ window.EKOKUMA_PADISAH = [
   metin:"IV. Mehmed, babası Sultan İbrahim'in 1648'de tahttan indirilip öldürülmesinin ardından, henüz yedi yaşındayken tahta çıktı. Halk arasında ve bazı popüler tarih anlatılarında, küçük padişahın cülus (tahta çıkış) töreninde korkup ağladığı sıkça anlatılır.\n\nTDV İslâm Ansiklopedisi'nin 'IV. Mehmed' maddesi cülus prosedürünü anlatır (kısa kesilen biat töreninin ardından büyükannesi Kösem Sultan'la bostancıbaşıya teslim edildiği), ama ağlama ya da korku rivayetine hiç değinmez. TDV'nin genel 'Cülûs' maddesi de IV. Mehmed'in 1648'deki cülusunu özel olarak anıyor, ama yalnızca yayımladığı fermanın içeriği bağlamında ('Allah’ın yardımıyla ve kabiliyeti sayesinde sultan olduğunu' ifadesiyle) — burada da ağlama anlatısı yok.\n\nBu rivayetin izine yalnızca popüler/gazete siteleri düzeyinde rastlandı (hurriyet.com.tr, yeniakit.com.tr ve benzeri) — bu tür siteler kaynak olarak kabul edilemez. Olası birincil kaynak Nişancı Abdi Paşa'nın rûznâmesi/Abdi Tarihi olabilir, ama bu akademik bir neşir üzerinden doğrulanmadı.\n\n⇒ Bu kart rivayeti bir olgu olarak sunmuyor: yedi yaşında bir çocuğun devlet başkanlığı gibi ağır bir törenden geçmesi akla yatkın bir sahne olsa da, atlasın kaynak kuralı gereği doğrulanmamış bir anlatı 'gerçekleşti' diye yazılamaz. Bu yüzden burada yalnız halk anlatısı olarak anılır.",
   kesinlik:"rivayet",
   olay:["1648-08-18"],
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Marc D. Baer, Honored by the Glory of Islam (Oxford UP 2008), 1. bölüm tam metin okundu — yedi yaşındaki Mehmed, Kösem'in direnişi sonrası Bâbüssaâde önünde tahta oturtuldu; yeminler alındı, çocuk korkmasın diye yeniçeri kalabalığı yeminden alıkondu; ağlama anlatısı yok. FARK: Baer korkutulmama önlemini anar ama çocuğun ağladığını yazmaz; olumsuz bulgu, çift teyit sayılmaz.",
   kaynak:"TDV: mehmed-iv · TDV: culus — ikisi de bu rivayeti İÇERMİYOR; popüler siteler (kullanılamaz) dışında kaynak bulunamadı",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
@@ -103,7 +105,7 @@ window.EKOKUMA_PADISAH = [
   kesinlik:"sirevrensel_belirsiz",
   olay:[],
   kaynak:"TDV: mehmed-i",
-  ic_not:"`kesinlik` alanı için standart değer yok; en yakını FAİL BELİRSİZ — koordinatöre bu alanın standardizasyonu için not düşüldü.",
+  ic_not:"`kesinlik` alanı için standart değer yok; en yakını FAİL BELİRSİZ — koordinatöre bu alanın standardizasyonu için not düşüldü. | K6 kısmî teyit (çift teyit DEĞİL): Alderson, Structure of the Ottoman Dynasty (Oxford 1956), fratricide bölümü + Tablo notu 22 — Süleyman Çelebi oğlu Orhan'ın kör edildiği doğrulanıyor (olgu uyuşuyor); FARK: aynı kitap failini bir yerde Emir Musa, dipnotta I. Mehmed olarak veriyor (Geyve Hisar, 1429'da Bursa'da vebadan ölüm); kitap anahtar kelimeyle tarandı.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 { id:"supheli-olum-cem-oguz-han", baslik:"Cem Sultan'ın oğlu Oğuz Han'ın ölümü", tur:"tartisma",
@@ -129,6 +131,7 @@ window.EKOKUMA_PADISAH = [
   metin:"Oğlu I. Selim tarafından tahttan çekilmeye zorlanan II. Bayezid, doğduğu şehir Dimetoka'ya gitmek üzere İstanbul'dan ayrıldı; günde ancak 5-6 km yol alabilen tahtırevanla ilerlerken Çorlu yakınındaki Abalar köyünde fenalaştı ve 10 Haziran 1512'de (25 Rebîülevvel 918) vefat etti.\n\nTDV'nin 'Bayezid II' maddesi ölüm sebebini çok şüpheli bulur; bazı yerli ve yabancı kaynaklara göre zehirlenmiş olabileceği ihtimali üzerinde durur. TDV'nin 'Selim I' maddesi ise oğlunun babasını zehirlettiği yönündeki söylentinin başka kaynaklarla doğrulanamadığını açıkça yazar. İki madde birbirini tamamlıyor: biri şüpheyi kaydediyor, öteki şüphenin kanıtlanmadığını.",
   kesinlik:"supheli",
   olay:["1512-06-10"],
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Tansel, Belleten (Yeni vesikalar karşısında II. Bayezid; OCR metin, ilgili sayfalar okundu) — Abalar köyü, 10 Haziran 1512 Perşembe / 25 Rebîülevvel 918; zehir iddiası yalnız dipnotta (Zinkeisen'e atıfla, Selim'in Yahudi doktoru), doğrulanmaz. FARK: Söylemez, SBE Dergisi 33 (2012) vefatı 26 Mayıs, Söğütlü verir (Celâlzâde: 2 Haziran).",
   kaynak:"TDV: bayezid-ii · TDV: selim-i",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
@@ -187,6 +190,7 @@ window.EKOKUMA_PADISAH = [
   metin:"Sultan İbrahim, savurganlık ve yönetim bunalımı gerekçesiyle 8 Ağustos 1648'de ocak-ulema ittifakınca tahttan indirildi. On gün sonra, 18 Ağustos 1648'de, Kâtib Çelebi'nin anlatımına göre şeyhülislam, sadrazam ve yeniçeri ağasının huzurunda cellat eliyle boğdurularak öldürüldü — alınan fetvaya dayanarak. Yerine yedi yaşındaki oğlu IV. Mehmed geçti; iktidar fiilen büyük valide Kösem Sultan'ın eline geçti.\n\nHANEDAN dışı ellerle (ocak-ulema ittifakı) işlenmiş kesin bir olgudur. Not: TDV'nin 'Kösem Sultan' maddesi, Karaçelebizâde'ye dayanarak bu infazda Kösem Sultan'ın da parmağı olduğunun belirtildiğini yazar — bu ek iddia rivayet düzeyinde kalır.",
   kesinlik:"kesin",
   olay:["1648-08-18"],
+  ic_not:"çift teyit: TDV (ibrahim--padisah) + Gökpınar, ETÜSBED 10 (2020), s. 17-19, böl. 1.9 (Kâtib Çelebi, Naîmâ, Karaçelebizâde'ye dayanır; ilgili bölüm tam okundu) — hal sonrası 10 gün, 28 Receb 1058 / 18 Ağustos 1648; şeyhülislam, sadrazam ve yeniçeri ağası odaya girer, cellat Kara Ali boğar; fetva metni Fezleke'den. FARK: Kösem'in infazdaki payı Gökpınar'da yok (ağalarla İbrahim'in kalması için görüşür); kartın rivayet notu bu kaynakla teyitsiz.",
   kaynak:"TDV: ibrahim--padisah · TDV: kosem-sultan",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
@@ -207,7 +211,7 @@ window.EKOKUMA_PADISAH = [
   olay:["1640-02-09"],
   zincir:["ibrahim-culus-iki-kez-bakti-1640"],
   kaynak:"TDV: ibrahim--padisah · TDV: murad-iv · Bekir Gökpınar, ETÜ Sosyal Bilimler Enstitüsü Dergisi 10 (2020)",
-  ic_not:"🔴 MÜKERRER İŞ ÖNLENDİ (D097): bu konu data/ekokuma_ibrahim.js'te zaten var, kart tekrar yazılmadı — bu kart yalnız bağımsız doğrulamayı özetleyip zincirle bağlıyor.",
+  ic_not:"🔴 MÜKERRER İŞ ÖNLENDİ (D097): bu konu data/ekokuma_ibrahim.js'te zaten var, kart tekrar yazılmadı — bu kart yalnız bağımsız doğrulamayı özetleyip zincirle bağlıyor. | K6 kısmî teyit (çift teyit DEĞİL): Birol Gündoğdu, Vakanüvis 2025 (tam metin DergiPark; anahtar kelime taraması + ilgili bölüm) — IV. Murad kardeşleri arasından yalnız İbrahim'i sağ bıraktı, İbrahim Murad'ın ölümünden (Şubat 1640) sonra tahta çıktı, Kösem onu kıl payı kurtardı. FARK: cesede bakma/tuzak sanma/Naîmâ'nın iki kez bakması ve gıdıklama anlatısı Gündoğdu'da yok; bu ayrıntılar için bağımsız teyit bulunamadı.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── H-0057 · I. İbrahim döneminin skandal figürleri ─────────────────────────
@@ -218,7 +222,7 @@ window.EKOKUMA_PADISAH = [
   olay:["1648-08-18"],
   zincir:["ibrahim-cinci-hoca-nefes-ve-dam-1642","hezarpare-ahmed-pasa-bin-parca-1648","varvar-ali-pasa-perihan-hanim-1648"],
   kaynak:"TDV: huseyin-efendi-cinci-hoca · TDV: hezarpare-ahmed-pasa · TDV: varvar-ali-pasa · Volkan Çeribaş, OTAM 51 (2022)",
-  ic_not:"🔴 MÜKERRER İŞ ÖNLENDİ (D097): bu üç figür data/ekokuma_ibrahim.js'te (başka bir oturumca, akademik kaynaklarla) zaten ayrıntılı işlenmişti — bu kart onları TEKRAR ANLATMAK yerine kısa bir ÖZET+ZİNCİR kartına indirgendi. Samur vergisi/samur vakası da kapsam DIŞI tutuldu — H-0071 olarak EKO-RIVAYET'e ayrı verilmiş.",
+  ic_not:"🔴 MÜKERRER İŞ ÖNLENDİ (D097): bu üç figür data/ekokuma_ibrahim.js'te (başka bir oturumca, akademik kaynaklarla) zaten ayrıntılı işlenmişti — bu kart onları TEKRAR ANLATMAK yerine kısa bir ÖZET+ZİNCİR kartına indirgendi. Samur vergisi/samur vakası da kapsam DIŞI tutuldu — H-0071 olarak EKO-RIVAYET'e ayrı verilmiş. | K6 kısmî teyit (çift teyit DEĞİL): Ahmet Önal, Varvar Ali Paşa ve İsyanı, Türk Kültürü İncelemeleri Dergisi (2018), tam metin okundu — Varvar Ali, İpşir Mustafa Paşa'nın Sivas'taki nikâhlı eşi Perihan'ı Sultan İbrahim'e göndermeyi reddetti, isyan etti, Mayıs 1648te Çerkes'te İpşir tarafından öldürüldü (başı 25 Mayıs 1648de İstanbul'da); Cinci Hüseyin Efendi hedef listesinde anılır. FARK: Cinci Hoca'nın servet/kazaskerlik ayrıntısı ve Hezarpâre'nin cesedinin parçalanması Önal'da yok; yalnız Varvar kısmı teyitli.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── H-0017a · Genç Osman'ın reform imajı — gerçek mi, sonradan mı büyütüldü ─
@@ -236,6 +240,7 @@ window.EKOKUMA_PADISAH = [
   metin:"II. Osman, tahtını sağlama almak için kardeşi Şehzade Mehmed'i 12 Ocak 1621'de (18 Safer 1030) öldürttü — bu, TDV'nin hem 'Osman II' hem 'Mustafa I' maddesinde teyit edilen bir olgudur, rivayet değildir. Karar, Lehistan (Hotin) seferine çıkma kararı alınır alınmaz verildi: arkasında tahta göz koyabilecek bir kardeş bırakmak istemedi.\n\nDikkat çekici bir ayrıntı: Kızlarağası Süleyman Ağa'nın teşvikiyle alınan bu karara Şeyhülislâm Hocazâde Esad Efendi fetva vermeyi reddetti; infaz fetvasını sonunda Rumeli Kazaskeri Taşköprizâde Kemâleddin Mehmed Efendi verdi. Buna karşılık Osman, aynı dönemde akıl sağlığı sorgulanan amcası I. Mustafa'ya dokunmadı — TDV bunun muhtemelen amcasının zaten tahta bir tehdit oluşturmadığı (akli durumu sebebiyle) düşünüldüğü için olduğunu belirtir.\n\n⇒ Yani 'amcasına karşı tavrı' ile 'kardeşini öldürtmesi' iki ayrı olaydır ve TDV ikisini de birbirine karıştırmaz: amcasını tahttan indirmek Osman'ın değil devlet ricalinin kararıydı (1618); kardeşini öldürtmek ise doğrudan Osman'ın kendi emriydi (1621).",
   kesinlik:"kesin",
   olay:["1622-05-20"],
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Kılıç, Sultan II. Osman'ın Siyasî Hayatı (Gazi Ü. yüksek lisans, 2011), s. 21 ve Leh Seferi bölümü (anahtar kelime taraması + ilgili sayfalar; Musîbetnâme, Solakzâde, Hammer'e dayanır) — Esad Efendi fetvayı vermedi, Kızlarağası telkiniyle Taşköprülüzâde Kemâleddin'den fetva alındı, Hotin seferi öncesi boğduruldu, 15 yaşında. FARK: tez 15 Safer 1030 (Ocak 1621) yazar, kart/TDV 18 Safer / 12 Ocak; tezde miladî gün okunamadı.",
   kaynak:"TDV: osman-ii · TDV: mustafa-i",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
@@ -265,7 +270,7 @@ window.EKOKUMA_PADISAH = [
   kesinlik:"kesin",
   olay:[],
   kaynak:"TDV: mehmed-ii · TDV: bayezid-ii · TDV: suleyman-i · TDV: selim-ii · TDV: ahmed-iii · TDV: mahmud-ii--osmanli",
-  ic_not:"mahmud-ii sluğu 302 ÖLÜ; doğrusu mahmud-ii--osmanli (CLAUDE.md §4 'ordu--sehir' deseninin aynısı).",
+  ic_not:"mahmud-ii sluğu 302 ÖLÜ; doğrusu mahmud-ii--osmanli (CLAUDE.md §4 'ordu--sehir' deseninin aynısı). | K6 kısmî teyit (çift teyit DEĞİL): Kitap tanıtımı SUTAD 38 (2015) 353-359 (7 sayfa, tam metin) Kanûnî için Muhibbî ve Muhib mahlasları ile en hacimli divan/en çok şiir yazan hükümdar iddiasını doğrular; Akademik Dil ve Edebiyat Dergisi 2022 (Muhibbî Divanı) Muhibbî mahlasını doğrular. FARK: SUTAD Türkçe divanda dört bin kadar şiir der (kart TDV: yaklaşık 3000); Meftûnî mahlası okunmadı. Fatih Avnî, II. Bayezid ve II. Mahmud Adlî, III. Ahmed hattatlığı bağımsız okunmadı.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ============================================================================
@@ -280,7 +285,7 @@ window.EKOKUMA_PADISAH = [
   kesinlik:"tartismali",
   olay:["1687-11-08","1691-06-23"],
   kaynak:"TDV: suleyman-ii · TDV: ahmed-ii",
-  ic_not:"II. Ahmed'in kafes süresi TDV'de bulunamadı — yazılan '41-43 yıl' rakamı AÇIKÇA bir çıkarım olarak damgalandı, olgu gibi sunulmadı (CLAUDE.md §4).",
+  ic_not:"II. Ahmed'in kafes süresi TDV'de bulunamadı — yazılan '41-43 yıl' rakamı AÇIKÇA bir çıkarım olarak damgalandı, olgu gibi sunulmadı (CLAUDE.md §4). | K6 kısmî teyit (çift teyit DEĞİL): Katgı, Vakanüvis 5/2 (2020) 759-814, tam metin — II. Süleyman cülusu 8 Kasım 1687 ve «kırk yıllık yaşamının büyük bölümü ölüm korkusuyla» ifadesi kartla uyumlu. Doğum/ölüm günleri, iki rekât rivayeti, II. Ahmed tarihleri ve kafes süresi bu kaynakta yok, teyitsiz; TDV okunmadı.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── H-0019a · IV. Mehmed'in avcılığı — TDV'nin KENDİSİ nedensellik kuruyor ──
@@ -293,7 +298,7 @@ window.EKOKUMA_PADISAH = [
   zincir:["tartisma-mehmed-iv-hal-olaylari"],
   olay:["1648-08-08","1687-08-01","1687-11-08"],
   kaynak:"TDV: mehmed-iv (Abdülkadir Özcan) · TDV: turhan-sultan (Filiz Karaca) · TDV: koprulu-mehmed-pasa · TDV: kopruluzade-fazil-ahmed-pasa",
-  ic_not:"Metodolojik uyarı: WebFetch'in küçük modeli bu sorunun cevabını önce 'HAYIR, TDV'de açık bağlantı yok' diye özetlemişti — ham HTML elle okununca bunun YANLIŞ olduğu, TDV'nin nedenselliği açıkça kurduğu görüldü. CLAUDE.md §4'ün 'küçük model özetine güvenme' kuralının somut doğrulaması.",
+  ic_not:"Metodolojik uyarı: WebFetch'in küçük modeli bu sorunun cevabını önce 'HAYIR, TDV'de açık bağlantı yok' diye özetlemişti — ham HTML elle okununca bunun YANLIŞ olduğu, TDV'nin nedenselliği açıkça kurduğu görüldü. CLAUDE.md §4'ün 'küçük model özetine güvenme' kuralının somut doğrulaması. | K6 kısmî teyit (çift teyit DEĞİL): Çakır, IV. Mehmed'in Ailesi ve Hanedan Politikası (İÜ doktora, 2024), böl. 4.5 s. 202-205 ve giriş (tez anahtar kelimeyle tarandı, ilgili bölümler okundu) — avcılık eğitimi küçük yaşta başladı, 1657'de Edirne'ye yerleşince tutkuya döndü; Mehmed Halîfe, Gılmânî, Evliyâ, Anonim Tevârih'te ava düşkünlük kaydı. FARK: tez avcı padişah anlatısını abartılı bulur, av tutkusunu tahttan inişin başlıca sebebi olarak hükme bağlamaz.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── H-0019b · IV. Mehmed'in hal'i (1687) — olay örgüsü ──────────────────────
@@ -303,6 +308,7 @@ window.EKOKUMA_PADISAH = [
   kesinlik:"kesin",
   zincir:["sebep-sonuc-mehmed-iv-avcilik"],
   olay:["1687-08-01","1687-11-08"],
+  ic_not:"kısmî teyit (çift teyit DEĞİL): İsmail Katgı, Osmanlı Devleti'nde Tipik Bir Askeri Ayaklanma Örneği: Viyana'dan Dönüş ve 1687 İsyanı, Vakanüvis 5/2 (2020), tam metin okundu — Süleyman Paşa'nın katli (14 Ekim 1687) ve başının orduya gönderilmesi, Siyavuş Paşa, şeyhülislâm Ankaravî, Silivri/Ayasofya, II. Süleyman 8 Kasım 1687 uyuşur; FARK: Ayasofya'da sükûtla onay, av edevatını dağıtıp tövbe ve 7 Kasım Silivri kararı Katgı'da bulunmadı.",
   kaynak:"TDV: mehmed-iv (Abdülkadir Özcan) · TDV: merzifonlu-kara-mustafa-pasa",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
@@ -319,7 +325,7 @@ window.EKOKUMA_PADISAH = [
   zincir:["antlasma-vasvar-1664","sebep-sonuc-vasvar-1664"],
   olay:["1664-08-09","1699-01-26"],
   kaynak:"TDV: vasvar-antlasmasi · TDV: karlofca · TDV: pasarofca-antlasmasi · TDV: zistovi-antlasmasi · TDV: kucuk-kaynarca-antlasmasi",
-  ic_not:"1698 Edirne protokolü için TDV'de müstakil madde YOK, bilgi Karlofça maddesinin gövdesinden alındı. 'Uti possidetis' için de TDV'de madde yok — uluslararası hukuk karşılığı akademik/genel kaynaktan (Oxford Bibliographies, hukuk ansiklopedileri) verildi, bu bir 'TDV kapsamıyor, tanecik boşluğu' vakasıdır (CLAUDE.md §4).",
+  ic_not:"1698 Edirne protokolü için TDV'de müstakil madde YOK, bilgi Karlofça maddesinin gövdesinden alındı. 'Uti possidetis' için de TDV'de madde yok — uluslararası hukuk karşılığı akademik/genel kaynaktan (Oxford Bibliographies, hukuk ansiklopedileri) verildi, bu bir 'TDV kapsamıyor, tanecik boşluğu' vakasıdır (CLAUDE.md §4). | K6 kısmî teyit (çift teyit DEĞİL): Öğe, Elektronik Sosyal Bilimler Dergisi 21(84) 2022, s.1800-1810 (ve Öğe, BAUNSOBED 25(47) 2022) — Pasarofça'da Avusturya'nın talep ettiği ala-halihi ilkesi kabul edildi, Mora Osmanlı'da kaldı (tam metin okundu); Kolçak (Osmanlı Araştırmaları 2025) Vasvar'ın 10 Ağustos 1664'te imzalandığını yazar. FARK: Vasvar günü 9/10 Ağustos; Karlofça, Edirne protokolü, Ziştovi, Küçük Kaynarca bağımsız teyit bulunamadı.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── H-0003 · Mâlikâne sistemi — Fransa ve İngiltere ile karşılaştırma ───────
@@ -330,7 +336,7 @@ window.EKOKUMA_PADISAH = [
   zincir:["iltizam-malikane-esham-zinciri"],
   olay:["1695-01-01|malikâne"],
   kaynak:"TDV: malikane · Noel D. Johnson & Mark Koyama, \"Tax farming and the origins of state capacity in England and France\", Explorations in Economic History 51 (2014)",
-  ic_not:"Bu kart data/ekokuma_ekonomi.js ve data/ekokuma_kurum.js'teki mevcut mâlikâne kartlarının MEKANİZMA anlatımını TEKRARLAMAZ, yalnız onların açıkça 'bulunamadı' dediği uluslararası karşılaştırmayı ekler (DALGA-0054 talimatı: 'varsa GENİŞLET, mükerrer yazma').",
+  ic_not:"Bu kart data/ekokuma_ekonomi.js ve data/ekokuma_kurum.js'teki mevcut mâlikâne kartlarının MEKANİZMA anlatımını TEKRARLAMAZ, yalnız onların açıkça 'bulunamadı' dediği uluslararası karşılaştırmayı ekler (DALGA-0054 talimatı: 'varsa GENİŞLET, mükerrer yazma'). | K6 kısmî teyit (çift teyit DEĞİL): Ariel Salzmann, Tocqueville in the Ottoman Empire (Brill 2004), anahtar kelime/bölüm taraması — 1695 fermanı ile ömür boyu mukataa (malikâne), muaccele peşinatı, sonradan esham ve Colbert'in 1681 vergi çiftliklerini tek kurumda birleştirmesi uyuşuyor. FARK: Salzmann Ferme Générale'in kaldırılışını 110 yıl sonra (yaklaşık 1791) der, kart 1790; kırk fermier, yüzde 45 pay, 1794 idam ve İngiltere kısmı Salzmann'da teyit edilmedi.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── H-0008 · II. Mustafa'nın bizzat sefere çıkma kararı ─────────────────────
@@ -340,7 +346,7 @@ window.EKOKUMA_PADISAH = [
   kesinlik:"tartismali",
   olay:["1695-02-11","1697-09-11"],
   kaynak:"TDV: mustafa-ii · TDV: amcazade-huseyin-pasa · TDV: karlofca · TDV: zenta",
-  ic_not:"🔴 ÇAPRAZ BULGU (koordinatöre bildirilir): olaylar_ek7.js'in 1695-02-06 kaydı 'bizzat sefere çıkan son sultan' cümlesini TDV'ye atfediyor; bu oturumun bağımsız TDV okuması bu cümleyi bulamadı. İki olası açıklama: (a) TDV maddesinin farklı bir bölümü görülmüş olabilir, (b) önceki kayıt yaygın bir dış bilgiyi TDV'ye yanlış atfetmiş olabilir. Düzeltme yetkisi bu oturumda değil (CLAUDE.md §7, olaylar_ek7.js benim dosyam değil).",
+  ic_not:"🔴 ÇAPRAZ BULGU (koordinatöre bildirilir): olaylar_ek7.js'in 1695-02-06 kaydı 'bizzat sefere çıkan son sultan' cümlesini TDV'ye atfediyor; bu oturumun bağımsız TDV okuması bu cümleyi bulamadı. İki olası açıklama: (a) TDV maddesinin farklı bir bölümü görülmüş olabilir, (b) önceki kayıt yaygın bir dış bilgiyi TDV'ye yanlış atfetmiş olabilir. Düzeltme yetkisi bu oturumda değil (CLAUDE.md §7, olaylar_ek7.js benim dosyam değil). | K6 kısmî teyit (çift teyit DEĞİL): Gamze Beşenk, Sır Kâtibi Mustafa Nedim Ağa ve Zafernâme-i Gâzî Sultan Mustafa Han, Türk Kültürü İncelemeleri 47 (2022), 765-812, tam metin: hatt-ı hümâyun metni Defterdar Sarı Mehmed Paşa, Zübde-i Vekayiât (TTK 1995) s.522'den alıntılanır; zevk ü rahatı haram kılma ve bizzat sefer kararı, cülus 6 Şubat 1695 uyuşur. FARK: devlet ricâlinin masraf itirazı, Lugoş 22.09.1695, Ulaş, Zenta, Amcazâde bu kaynakta yok; Beşenk bu kısımda TDV'ye atıflı.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ============================================================================
@@ -355,7 +361,7 @@ window.EKOKUMA_PADISAH = [
   zincir:["tartisma-osmanli-darbeleri-tipoloji"],
   olay:["1703-07-17","1703-08-22"],
   kaynak:"TDV: edirne-vakasi · TDV: feyzullah-efendi-seyyid · TDV: mustafa-ii",
-  ic_not:"'feyzullah-efendi' sluğu 302 ÖLÜ, doğrusu feyzullah-efendi-seyyid (CLAUDE.md §4 ölü slug tuzağı). Kesin tarihler agent'ın ham HTML okumasından: azil 27 Temmuz, hal' 22 Ağustos, ölüm 3 Eylül 1703 — üç ayrı gün, karta öyle yazıldı.",
+  ic_not:"'feyzullah-efendi' sluğu 302 ÖLÜ, doğrusu feyzullah-efendi-seyyid (CLAUDE.md §4 ölü slug tuzağı). Kesin tarihler agent'ın ham HTML okumasından: azil 27 Temmuz, hal' 22 Ağustos, ölüm 3 Eylül 1703 — üç ayrı gün, karta öyle yazıldı. | K6 kısmî teyit (çift teyit DEĞİL): Tahir Sevinç, Feyzullah Efendi ve Edirne Vakası (Erzurumlu Şeyhülislam Seyyid Feyzullah Efendi Sempozyumu bildirileri, 2015), tam metin okundu — 3 Eylül 1703 idam ve Tunca'ya atılma, Gürcistan'a gidecek ~200 cebecinin ödenmeyen on kıstlık ücreti, Fethullah için nişan-ı âlişan fermanı (emsalsiz) uyuşuyor. FARK: 17 Temmuz ve 22 Ağustos günleri Sevinç'te yok; 25 Mayıs 1695 Sevinç'e göre ikinci şeyhülislamlık tarihi (tahta çıkış Ocak 1695 civarı), ilk atanma 11 Şubat 1688.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── Osmanlı darbelerine genel bakış — dokuz vaka, bir tipoloji denemesi ─────
@@ -366,7 +372,7 @@ window.EKOKUMA_PADISAH = [
   zincir:["tartisma-edirne-vakasi-1703-feyzullah"],
   olay:["1622-05-20","1648-08-18","1687-11-08","1703-08-22","1730-09-25","1876-08-31"],
   kaynak:"TDV: osman-ii · TDV: ibrahim--padisah · TDV: mehmed-iv · TDV: edirne-vakasi · TDV: ahmed-iii · TDV: selim-iii · TDV: alemdar-mustafa-pasa · TDV: abdulaziz · TDV: murad-v · TDV: otuzbir-mart-vakasi · Aykut Elmas, \"Osmanlı'da Darbenin Dili Üzerine\", Genel Türk Tarihi Araştırmaları Dergisi 5/9 (2023)",
-  ic_not:"Patrona Halil ve Kabakçı Mustafa'nın TDV'de müstakil maddesi YOK (hepsi 302), bilgi sırasıyla ahmed-iii ve selim-iii/alemdar-mustafa-pasa maddelerinden derlendi. '31-mart-vakasi' sluğu 302 ölü, doğrusu otuzbir-mart-vakasi.",
+  ic_not:"Patrona Halil ve Kabakçı Mustafa'nın TDV'de müstakil maddesi YOK (hepsi 302), bilgi sırasıyla ahmed-iii ve selim-iii/alemdar-mustafa-pasa maddelerinden derlendi. '31-mart-vakasi' sluğu 302 ölü, doğrusu otuzbir-mart-vakasi. | K6 kısmî teyit (çift teyit DEĞİL): yalnız iki vaka okundu — Katgı, Vakanüvis 5/2 (2020): 1687 askerî ayaklanma, ulema/şeyhülislâm onayı, hal' 8 Kasım 1687; Porgali, INTURE 3/2 (2024): II. Osman 20 Mayıs 1622 katli, Dârüssaâde Ağası Süleyman Ağa 19 Mayıs. FARK: Elmas 2023 makalesi ve 1648, 1703, 1730, 1807-1808, 1876, 1909 vakaları ile tipoloji okunmadı.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ============================================================================
@@ -381,7 +387,7 @@ window.EKOKUMA_PADISAH = [
   zincir:["sebep-sonuc-prut-1711"],
   olay:["1711-07-21|Azak ve Taygan"],
   kaynak:"TDV: prut-antlasmasi · TDV: baltaci-mehmed-pasa · Voltaire, Histoire de l'Empire de Russie sous Pierre le Grand (1759-63) · Erhan Afyoncu, \"Baltacı efsanesi meğer masalmış\", Hürriyet Tarih (25 Aralık 2002, akademisyen imzalı popüler yazı — ara-bölge kaynak, tek başına dayanak yapılmadı)",
-  ic_not:"Bu kart atlasın kendi 'sebep-sonuc-prut-1711' kartını (data/ekokuma_rivayet.js) TEKRARLAMAZ — o kart seferin sebep-sonuç zincirini anlatır, bu kart yalnız RİVAYETİN kendisinin doğruluğunu sınar (DALGA-0056 talimatı: 'varsa GENİŞLET, mükerrer yazma').",
+  ic_not:"Bu kart atlasın kendi 'sebep-sonuc-prut-1711' kartını (data/ekokuma_rivayet.js) TEKRARLAMAZ — o kart seferin sebep-sonuç zincirini anlatır, bu kart yalnız RİVAYETİN kendisinin doğruluğunu sınar (DALGA-0056 talimatı: 'varsa GENİŞLET, mükerrer yazma'). | K6 kısmî teyit (çift teyit DEĞİL): Dilek S. Cenez Ülker, Karadeniz İncelemeleri Dergisi 19/38 (2025), tam metin ilgili bölüm okundu — Prut antlaşması 21 Temmuz 1711, Baltacı'nın 20 Kasım 1711de azli, azlin hizip ve Petro'nun şartları uygulamaması bağlamı kartla uyuşuyor; Katerina'lı aşk anlatısı metinde yok. FARK: Ülker Raşid'e dayanarak Petro'nun rüşvetle esir alınmadığına dair şayia dolaştığını yazar (Katerina anılmadan); antlaşma ayrıntıları Beydilli (TDV) atıflı, bağımsız değil.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 ];

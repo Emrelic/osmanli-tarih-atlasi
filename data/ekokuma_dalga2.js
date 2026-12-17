@@ -130,7 +130,7 @@ window.EKOKUMA_DALGA2 = [
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── 8 · 1473-08-11 Otlukbeli Savaşı ────────────────────────────────────────
-{ id:"savas-otlukbeli-1473", tur:"savas-hikayesi",
+{ id:"savas-otlukbeli-1473", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: 11 Ağustos 1473): TDV Otlukbeli Savaşı (Afyoncu) + Narin, Tarih Kritik 2022 (Payda monografisinin tanıtımı). Kapsam: yalnız savaş günü; ikinci kaynak kitap tanıtımıdır (Payda'nın kendi kitabı okunmadı), İlhan Erdem OTAM 2005 yalnız yıl (1473) veriyor.", tur:"savas-hikayesi",
   baslik:"Otlukbeli Savaşı (11 Ağustos 1473)",
   kisa:"Bir hafta önce ağır bir bozgun yaşayan ordu sekiz saatte kazandı; Uzun Hasan ise kendisine çok benzeyen bir beyi geride bırakıp kaçtı.",
   tarih_metin:"16 Rebîülevvel 878 · 11 Ağustos 1473 (Çarşamba)",
@@ -161,7 +161,7 @@ window.EKOKUMA_DALGA2 = [
   kaynak:"TDV: kirim (taht kavgası, Eminek, tâbiiyet belgesi) · kefe (Yücel Öztürk; 100 gemi, Eminek görüşmeleri, Kefe sancağı)" },
 
 // ── 10 · 1519-09-01 Cezayir'in Osmanlı'ya bağlanması ───────────────────────
-{ id:"cezayir-oruc-reis-olumu-1519", tur:"sebep-sonuc",
+{ id:"cezayir-oruc-reis-olumu-1519", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: yıl düzeyi 1518 / 1519): Merriman 1944 + Otman 2018 (Bilkent tezi). Kapsam: yıl düzeyi; kartın 'Ekim 1519 arîza' günü, 2000 kişilik birlik ve eylül-başı olay tarihi ikinci kaynakta yok (teyitsiz).", tur:"sebep-sonuc",
   kisa:"Ağabeyini bir ağılda kaybeden korsan, Cezayir'i ayakta tutabilmek için şehri İstanbul'a bağladı — ve padişahtan yeni bir ad aldı.",
   sebep:{ b:"Oruç Reis'in 1518 yazında Tilimsân'ı savunduktan sonra bir İspanyol müfrezesince sıkıştırılıp öldürülmesi; kardeşi Hızır'ın İspanya karşısında yalnız kalması", t:"1518-01-01" },
   sonuc:{ b:"Cezayir halkının Ekim 1519 tarihli arîzasıyla şehrin Yavuz Sultan Selim'e bağlanması ve hutbenin padişah adına okunması", t:"1519-09-01" },
@@ -173,7 +173,7 @@ window.EKOKUMA_DALGA2 = [
   kaynak:"TDV: barbaros-hayreddin-pasa (Şerafettin Turan; arîza, hatt-ı şerif, Barbarossa adı) · oruc-reis (İdris Bostan; Tilimsân ve ölümü) · cezayir (2000 kişilik birlik, yeniçerilik imtiyazı)" },
 
 // ── 11 · 1520-09-30 Kanunî Sultan Süleyman tahta çıktı ─────────────────────
-{ id:"kimdir-kanuni-tahta-cikis", tur:"kimdir",
+{ id:"kimdir-kanuni-tahta-cikis", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: 30 Eylül 1520 = 17 Şevval 926, Kanuni'nin varışı): TDV \"Süleyman I\" (Emecen) + Merriman, Suleiman the Magnificent (1944), s.31. Kapsam sınırı: TDV varış yeri Üsküdar, Merriman İstanbul der; biat günü (1 Ekim) yalnız Merriman'da.", tur:"kimdir",
   ad:"I. Süleyman (Kanûnî) — tahta çıkışı",
   kisa:"Rakipsiz tahta çıkan şehzade: babası taht için amcalarını ortadan kaldırmıştı, o ise ilk iş olarak babasının sürgünlerini evlerine gönderdi.",
   metin:"6 Kasım 1494'te, babası Şehzade Selim'in sancak beyi olduğu Trabzon'da doğdu; annesi Hafsa Sultan'dır. Çocukluğu Trabzon sarayında geçti; Evliya Çelebi'ye göre burada sütkardeşi Yahyâ ile birlikte bir Rum ustadan kuyumculuk öğrendi. II. Bayezid'in tereddütleri yüzünden sancağa geç çıktı ve 1509'da Kefe'ye gönderildi; babasının taht mücadelesini oradan izleyip destekledi. Selim tahta geçip taht iddiasındaki kardeşlerini bertaraf edince Süleyman tek vâris olarak 1513'te Manisa'ya gönderildi ve yaklaşık yedi yıl orada kaldı. Babasının 21-22 Eylül 1520'deki ölüm haberi Vezîriâzam Pîrî Mehmed Paşa'nın habercisiyle geldi; kara yoluyla 30 Eylül'de Üsküdar'a ulaşıp saraya geçti ve tahta oturdu, ertesi gün babasının naaşını Edirnekapı'da karşıladı. İlk işleri yeni saltanatın üslubunu ilan eden işaretler gibi okundu: Selim'in Tebriz ve Kahire'den sürdüğü 600-800 kadar sanatkâr ve ileri gelenin memleketlerine dönmesine izin verdi, İran'la ipek ticaretine konan yasağı kaldırıp malına el konan tüccarın zararını ödedi, halka eziyet eden yönetici ve askerleri cezalandırdı, İstanbul'a getirilmiş son Abbâsî halifesinin Mısır'a dönmesine razı oldu. Saltanatının ikinci ayı dolmadan Şam beylerbeyi Canbirdi Gazâlî ayaklandı; isyan Ocak 1521'de bastırıldı ve yeni padişahı büyük bir sefere, yani Belgrad'a yöneltti. 1520'de onu gören Venedik elçisi uzun boylu, ince ama dayanıklı, sakalı ve bıyığı zor seçilen, cana yakın bir genç olarak tarif etti.",

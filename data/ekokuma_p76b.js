@@ -95,7 +95,8 @@ window.EKOKUMA_P76B = [
     +"Lübnan'ın ayrı bir siyasî varlık olarak var olmasının kökü, bir milletin ayrı olduğu iddiası değil, bir iç savaşın ardından kurulan ve altmış yıl kesintisiz işleyen AYRI BİR İDARÎ ÇERÇEVEdir. O çerçeve, sınırları, nüfus sayımına dayalı mezhep kotası ve kendi meclisiyle, daha sonraki Lübnan devletinin hazır kalıbı oldu. Bugün hâlâ tartışılan mezhep kotası sisteminin atası budur.",
   kesinlik:"kesin",
   olay:["1861-06-09","1860-05-30"],
-  kaynak:"TDV: abdulaziz (Cevdet Küçük) · islahat-fermani (Ufuk Gülsoy) · sark-meselesi (Kemal Beydilli). Dikkat: Mutasarrıflığın iç işleyişi (kota, meclis) TDV'nin bu maddelerinde ayrıntısız; nizamnâmenin madde metni okunamadı — o ayrıntı `bulunamadı` sayılmalı" },
+  kaynak:"TDV: abdulaziz (Cevdet Küçük) · islahat-fermani (Ufuk Gülsoy) · sark-meselesi (Kemal Beydilli). Dikkat: Mutasarrıflığın iç işleyişi (kota, meclis) TDV'nin bu maddelerinde ayrıntısız; nizamnâmenin madde metni okunamadı — o ayrıntı `bulunamadı` sayılmalı",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Akarlı, The Long Peace (UC Press 1993) giriş ve bölüm 1 hedefli okundu + Topaloğlu, Boğaziçi YL tezi 2014 (anahtar kelime taraması): Réglement 9 Haziran 1861 protokolüyle onaylandı, Hıristiyan mutasarrıf doğrudan Bâbıâlî'ye bağlı, ayrı jandarma, vergi muafiyeti; FARK: 9 Haziran protokol günüdür, ferman 17 Temmuz 1861; mutasarrıfın Lübnanlı olmaması ve meclis kotası okunmadı." },
 
 { id:"bunv-bulgaristan-1878", baslik:"Bulgaristan neden var? Önce kilise, sonra devlet", tur:"bu-ulke-neden-var",
   kisa:"Bulgaristan'ın kuruluşu iki adımlıdır ve ilk adım kiliseydi: ayrı bir kilise ayrı bir millet tanımı üretti, devlet sekiz yıl sonra geldi.",
@@ -111,7 +112,8 @@ window.EKOKUMA_P76B = [
     +"Bulgaristan, Yunanistan gibi uzun bir bağımsızlık savaşından değil, ÜÇ AYRI DIŞ KARARDAN doğdu: bir padişah fermanıyla tanınan kilise, bir büyük devletler kongresinde çizilen sınır ve bir yerel oldubittiyle yapılan birleşme. Bu yüzden Bulgar millî anlatısında 1878 bir \"kurtuluş\", Berlin ise bir \"haksızlık\" olarak anılır — ikinci duyguyu anlamadan sonraki kırk yılın Balkan siyaseti anlaşılmaz.",
   kesinlik:"kesin",
   olay:["1878-07-13","1885-09-18","1870-03-11"],
-  kaynak:"TDV: bulgaristan (Mehmet İpşirli, Nazif Kuyucuklu, Yusuf Halaçoğlu, Semavi Eyice) · berlin-antlasmasi (Ali İhsan Gencer) · ayastefanos-antlasmasi (Ali İhsan Gencer) · abdulaziz (Cevdet Küçük) · doksanuc-harbi (Mahir Aydın)" },
+  kaynak:"TDV: bulgaristan (Mehmet İpşirli, Nazif Kuyucuklu, Yusuf Halaçoğlu, Semavi Eyice) · berlin-antlasmasi (Ali İhsan Gencer) · ayastefanos-antlasmasi (Ali İhsan Gencer) · abdulaziz (Cevdet Küçük) · doksanuc-harbi (Mahir Aydın)",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Güllü, GAUN JSS 17/1 (2018), s.350-361 okundu (Eksarhlık Fermanı 11 Mart 1870, on bir madde, 10. madde sınır, Rum Patrikhanesi'nden ayrılma) + Özkan, GAAD 38 (2022) Berlin makalesi yalnız ilgili kısımlar; Ayastefanos Berlin'de küçültüldü uyuşuyor; 13 Temmuz 1878 bölünmesi ve 1885 birleşme ikinci kaynakta tam okunmadı; ferman günü başka kaynaklarda 6/8 Mart verilebilir (okunmadı)." },
 
 { id:"bunv-sirbistan-karadag-1878", baslik:"Sırbistan ve Karadağ neden iki ayrı devlet?", tur:"bu-ulke-neden-var",
   kisa:"Sırbistan ile Karadağ'ı ayıran şey dil ya da din değil coğrafyadır: biri ovada Osmanlı'nın altında özerkleşti, öteki dağda hiç tam boyun eğmedi — ve ikisi aynı gün bağımsız oldu.",
@@ -127,7 +129,8 @@ window.EKOKUMA_P76B = [
     +"İki ayrı devlet olmalarının sebebi iki ayrı millet olmaları değil, imparatorluk içinde iki ayrı şekilde var olmalarıdır: biri pazarlıkla kurumsallaşmış bir özerklik, öteki hiçbir zaman tam bastırılamamış bir dağ bölgesi. Aynı antlaşma ikisini birden tanıyınca iki ayrı hânedan, iki ayrı başşehir ve iki ayrı devlet geleneği kalıcılaştı — 20. yüzyılda birleşip 21. yüzyılda yeniden ayrılmalarının zemini de budur.",
   kesinlik:"kesin",
   olay:["1878-07-13"],
-  kaynak:"TDV: berlin-antlasmasi (Ali İhsan Gencer) · abdulaziz (Cevdet Küçük) · doksanuc-harbi (Mahir Aydın) · sark-meselesi (Kemal Beydilli). Dikkat: Karadağ'ın iç yönetimi (vladika düzeni) okunan TDV maddelerinde ayrıntılı değil" },
+  kaynak:"TDV: berlin-antlasmasi (Ali İhsan Gencer) · abdulaziz (Cevdet Küçük) · doksanuc-harbi (Mahir Aydın) · sark-meselesi (Kemal Beydilli). Dikkat: Karadağ'ın iç yönetimi (vladika düzeni) okunan TDV maddelerinde ayrıntılı değil",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Urhan, Avrasya Etüdleri 50 (2016), s.235-258 (Karadağ: 1862 savaşı, İşkodra Antlaşması 31 Ağustos 1862, Berlin'de bağımsızlık, Boyana serbest gemicilik) + Durdu, Selçuk SBE Dergisi 39 (2018), s.160-167 (1867 kalelerin devri, Belgrad töreni 18 Nisan 1867); iki makale kartın farklı yarılarını doğruluyor; Niş-Pirot ve Sırbistan'ın Berlin'de tanınması okunmadı." },
 
 // ══════════════════════════════════════════════════════════════════════════
 // H-0011 · Osmanlı'da bankacılık — klasik dönemdeki işlev ve ilk bankalar
@@ -149,7 +152,8 @@ window.EKOKUMA_P76B = [
     +"Osmanlı'da bankacılığa geçiş sıfırdan bir kurum icadı değil, var olan sarraf ağının şirketleşmesidir. Bankalar taşrada şube açıp kredi işlerini üstlenince taşra sarrafları ve tefecileri bankalara düşmanca bir tavır takındı — çünkü işlerini kaybediyorlardı.",
   kesinlik:"kesin",
   olay:["1863-06-01"],
-  kaynak:"TDV: sarraflik (Ali Akyıldız, Nebi Bozkurt) · galata (Semavi Eyice, İlber Ortaylı) · kaime (Ali Akyıldız) · esham (Mehmet Genç)" },
+  kaynak:"TDV: sarraflik (Ali Akyıldız, Nebi Bozkurt) · galata (Semavi Eyice, İlber Ortaylı) · kaime (Ali Akyıldız) · esham (Mehmet Genç)",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Bölükbaşı, Türk Kültürü İncelemeleri Dergisi 30 (2014) s.19-96 (özet ve sonuç bölümleri okundu; tam metin değil) + Belleten 88/313 (2024) sarraf kredileri ve vakıflar makalesi (HTML tam metin) + Birdal 2010 (ilgili bölüm) — sarrafların bankacılık işlevi, iltizamda kefalet ve kredi, Galata bankerleri, sarrafların gayrimüslim ve Ermeni ağırlığı, bankalar gelene kadar rol uyuşuyor. FARK: yüzde 85 Ermeni oranı ve mukataa sarrafı tayininin zorunluluğu (darphane nazırı onayı) teyitsiz; Manav 2018 sarraflık bilgisini TDV'den aldığı için bağımsız sayılmadı." },
 
 { id:"banka-ilk-osmanli-bankalari", baslik:"İlk Osmanlı bankaları — kâime krizinden Osmanlı Bankası'na", tur:"teknik-bilimsel",
   kisa:"İlk Osmanlı bankası bir tasarruf kurumu değil, kâğıt paranın değerini tutmak için kurulmuş bir kurtarma aracıydı — ve kurtaramadı.",
@@ -170,7 +174,8 @@ window.EKOKUMA_P76B = [
   kesinlik:"kesin",
   olay:["1863-06-01","1881-12-20"],
   "ic_not": "ÇELİŞKİ: kart 'Dersaadet Bankası'nın 1849'daki kuruluşu' diyor; iki bağımsız akademik kaynak (Autheman 1996; Apak-Tay, DergiPark) bu bankanın (Bank-ı Dersaadet / Banque de Constantinople, Alléon ve Baltazzi) 1847'de kurulduğunu, sermayesiz olup 1852'de çöktüğünü yazar; Clay 'Banque de Constantinople'u Alléon-Baltazzi'nin kâime kurunu tutan bankası olarak anar (yıl ch.1 alıntısında yok). 1849'u destekleyen akademik kaynak bu turda bulunamadı (TDV 'sarraflık/kaime' maddelerinde yıl okunmadı). 1863 Osmanlı Bankası ve 1856 öncülü için Autheman uyumlu (1863'te Pereire temelinde kurulduğu; 1 Haziran 1863 gün ve 13 Aralık 1861 panik günü bağımsız teyitsiz). Hakemli karar: 1847 (iki bağımsız akademik kaynak) 1849'a karşı. ÖNERİ: Kart: 'Bankacılığın kurumsal başlangıcı olarak Dersaadet Bankası'nın 1849'daki kuruluşu' -> '1847' (iki kaynak: Autheman 1996; Apak-Tay DergiPark); 1849'un TDV'de yazıp yazmadığı ölçülüp 'TDV 1849 / Autheman+Apak 1847' diye CELISKI-DEFTERI'ne yazılsın. [k2: P. Autheman, Tanzimat'tan Cumhuriyet'e Osmanlı Bankası (Çankaya Üniv. bölüm 1 PDF; Banque Impériale Ottomane, 1996) s.17: 'Bu bankerler... 1847'de örtaklıkları Banque de Constantinople [Dersaadet Bankası] adını aldı'; Sudi Apak - Arzu Tay, 'Osmanlı Devleti'nin 19. Yüzyıldaki Finansal Sisteminde Osmanlı Bankası'nın Yeri ve Faaliyetleri', DergiPark article-file/319956: 'iki banker... 1847 yılında Bank-ı Dersaadet adı altında ilk bankayı kurmuşlardır... 1852'de'; Clay, Gold for the Sultan (2000) ch.1]",
-  kaynak:"TDV: kaime (Ali Akyıldız) · sarraflik (Ali Akyıldız, Nebi Bozkurt) · duyun-i-umumiyye (Cevdet Küçük, Tevfik Ertüzün) · esham (Mehmet Genç). Dikkat: TDV'de müstakil \"Osmanlı Bankası\" maddesi `bulunamadı` (aranan sluglar ölü çıktı)" },
+  kaynak:"TDV: kaime (Ali Akyıldız) · sarraflik (Ali Akyıldız, Nebi Bozkurt) · duyun-i-umumiyye (Cevdet Küçük, Tevfik Ertüzün) · esham (Mehmet Genç). Dikkat: TDV'de müstakil \"Osmanlı Bankası\" maddesi `bulunamadı` (aranan sluglar ölü çıktı)",
+  ic_not:"ÇELİŞKİ (çift teyit DEĞİL): kart Dersaadet Bankası 1849 der. Manav, Osmanlı Medeniyeti Araştırmaları Dergisi 4/7 (2018) s.89-105 (BOA belgeli; 3 Mart 1849 banka kararı, 1849 kuruluş, Alléon-Baltazzi, 250.000 lira sermaye) 1849'u destekler; Apak-Tay 2012 ve Autheman 1996 (önceki not) 1847 verir (Manav'a göre 1847 dördüncü kambiyo sözleşmesi yılıdır). Birdal (2010, I.B. Tauris) kâime 1840, 1861 rekor kâime, 1863 BIO imtiyazı, banknot tekeli ve yüzde 1 komisyon ile uyuşur. 1861 panik günü, 1877-78 ve 1881 ayrıntıları teyitsiz." },
 
 // ══════════════════════════════════════════════════════════════════════════
 // H-0015 · Abdülaziz'in 1867 Avrupa seyahati — güzergâh, İngiltere, yankılar
@@ -209,7 +214,8 @@ window.EKOKUMA_P76B = [
     +"Bu ayrıntılar bir gezi programından ibaret değildir. Bir Osmanlı padişahının İngiliz donanmasının gücünü bizzat, denizin üstünde izlemesi ve İngiltere'nin en eski şövalyelik nişanını alması, Kırım Savaşı'ndan beri sürdürülen İngiliz-Osmanlı yakınlığının en görünür anıydı. On bir yıl sonra aynı İngiltere Kıbrıs'ın idaresini alacaktı.",
   kesinlik:"kesin",
   olay:["1867-07-01|Abdülaziz","1867-06-21"],
-  kaynak:"Emel Demir Görür, “Reception, Accommodation, and Farewell of the Sultan Abdülaziz in Britain”, Tarih Dergisi / Turkish Journal of History 83 (2024/2), s. 111-144, DOI 10.26650/iutd.1446043 (dönemin İngiliz gazetelerine — Illustrated London News, Essex Standard, Punch, Christian Times, Levant Herald — dayanarak) · TDV: abdulaziz (Cevdet Küçük)" },
+  kaynak:"Emel Demir Görür, “Reception, Accommodation, and Farewell of the Sultan Abdülaziz in Britain”, Tarih Dergisi / Turkish Journal of History 83 (2024/2), s. 111-144, DOI 10.26650/iutd.1446043 (dönemin İngiliz gazetelerine — Illustrated London News, Essex Standard, Punch, Christian Times, Levant Herald — dayanarak) · TDV: abdulaziz (Cevdet Küçük)",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Yurtbilir, Eklektik 2/1 (2024) s. 144-149 (tam metin) ve Prévost, RFCB (2024, WebFetch özeti) ile Dover 12 Temmuz, Windsor 13 Temmuz, Woolwich/Crystal Palace 16 Temmuz, Spithead 17 Temmuz, Dizbağı 17 Temmuz uyuşuyor. FARK: ziyaret 23 Temmuz sabahı bitti (Yurtbilir, Prévost 12-23, Görür de 23 Temmuz): kart 12-21 ve «dokuz gün» diyor; Guildhall şöleni 18 Temmuz; Ercivan 2024 Dover'ı 11 Temmuz veriyor." },
 
 { id:"seyahat-abdulaziz-1867-avrupa-basini", baslik:"Avrupa basınının gözünden Abdülaziz (1867)", tur:"dis-yankilar",
   kisa:"İngiliz basını padişahı beklediğinden farklı buldu — ve bu şaşkınlığın kendisi, Avrupa'nın Türk imgesinin ne kadar çarpık olduğunu gösterir.",
@@ -227,7 +233,8 @@ window.EKOKUMA_P76B = [
     +"Bu kart bir gazete derlemesidir, bir hüküm değil. Dönemin basınının ne söylediğini gösterir; söylediğinin doğru olup olmadığını değil.",
   kesinlik:"kesin",
   olay:["1867-06-21","1867-07-01|Abdülaziz"],
-  kaynak:"Emel Demir Görür, “Reception, Accommodation, and Farewell of the Sultan Abdülaziz in Britain”, Tarih Dergisi 83 (2024/2), s. 111-144 (Punch, Christian Times, Illustrated London News, Essex Standard, Huddersfield Chronicle, Glasgow Daily Herald, Pall Mall Gazette künyeleriyle)" },
+  kaynak:"Emel Demir Görür, “Reception, Accommodation, and Farewell of the Sultan Abdülaziz in Britain”, Tarih Dergisi 83 (2024/2), s. 111-144 (Punch, Christian Times, Illustrated London News, Essex Standard, Huddersfield Chronicle, Glasgow Daily Herald, Pall Mall Gazette künyeleriyle)",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Yurtbilir, Eklektik Sosyal Bilimler Dergisi 2/1 (2024) s. 129-160 (tam metin) İngiliz basınında Sultan'ın oryantalist imgesini doğruluyor (Times: «tipik bir Türk»; Observer askerî kıyafet haberi); Prévost, RFCB (2024) harem kaygısını anıyor. Kartın özgül iddiaları (alkolsüzlük, harem yok, Christian Times alıntıları, müzisyenlik) yalnız Görür 2024'te; bağımsız ikinci kaynakta bulunmadı." },
 
 { id:"seyahat-abdulaziz-1867-onemi", baslik:"Abdülaziz'in seyahati — başarı mı, pahalı bir gösteri mi?", tur:"tartisma",
   kisa:"Seyahat bir başarı mıydı yoksa pahalı bir gösteri mi? İki değerlendirme de aynı yılın içinden çıkarılabilir — ve ikisi de eksiktir.",
@@ -244,7 +251,8 @@ window.EKOKUMA_P76B = [
   kesinlik:"tartismali",
   olay:["1867-06-21"],
   "ic_not": "Kısmî teyit: 1867 Avrupa gezisi (İngiltere ve Fransa), 'ilk Osmanlı hükümdarı' (CMH XI; kart 'tek padişah' diyor: 'ilk' teyitli, 'tek' (sonraki yıllar) ayrı, Abdülaziz'den sonra da gezi yapan padişah olmadığı CMH kapsamı dışı). Sırp kalelerinin boşaltılması: CMH XI '1866'da Rus diplomasisi Belgrad ve Sırp kalelerini boşalttırdı' der (kart/TDV 1867 içinde sayar; fiilî tahliye Nisan 1867, anlaşma 1866: küçük fark, kart metni 'aynı yıl kabul edildi' dediği için not düşüldü). Hirsch demiryolu imtiyazı, 1875 borç yarılaması, mali değerlendirme (Tekdemir) bağımsız okunmadı. Kartın 'dürüst hüküm' kısmı yorumdur, teyit konusu değil. Olay tarihi 1867-06-21 (hareket günü) bağımsız teyitsiz (CMH yıl verir). [k2: The Cambridge Modern History, vol. XI (The Growth of Nationalities), Cambridge UP 1909 (archive.org cambridgemodernh11actouoft), Osmanlı İmparatorluğu bölümü (s.~636-639): 'In 1867, the Sultan, accompanied by ... Abd-ul-Hamid, and ... Fuad Pasha, travelled to England and France — the first Ottoman sovereign who had ever undertaken such a journey'; Sırp kaleleri]",
-  kaynak:"TDV: abdulaziz (Cevdet Küçük) · duyun-i-umumiyye (Cevdet Küçük, Tevfik Ertüzün) · Aziz Tekdemir, Trakya Üniversitesi Edebiyat Fakültesi Dergisi 3/6 (2013), s. 1-19" },
+  kaynak:"TDV: abdulaziz (Cevdet Küçük) · duyun-i-umumiyye (Cevdet Küçük, Tevfik Ertüzün) · Aziz Tekdemir, Trakya Üniversitesi Edebiyat Fakültesi Dergisi 3/6 (2013), s. 1-19",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Yurtbilir, Eklektik 2/1 (2024) s. 153-155 sonuç bölümü (tam metin): gezi görüşülen hükümdar sayısıyla başarılı, ama Osmanlı «Avrupa'ya gırtlağına kadar borçlanmış» devlet olarak gitti, Avrupalı güçlerin gösterileri ticari/silah çıkarına dönüktü; bu, kartın olumlu/olumsuz okuma dengesini destekliyor. Kartın sayıları (2000 km Hirsch hattı, 1875 borç yarılaması, 1870-71 sonuçları) ikinci kaynakta okunmadı; Ercivan 2024 TDV'ye atıflı olduğundan sayılmadı." },
 
 // ══════════════════════════════════════════════════════════════════════════
 // H-0020 · Midhat Paşa ve Cevdet Paşa — şahsiyet kartları
@@ -283,7 +291,8 @@ window.EKOKUMA_P76B = [
     +"Şahsiyetini gösteren ince bir ayrıntı vardır: hâtıratının bir bölümü, dönemin padişahının isteği doğrultusunda ve onun mizacına uygun bir dille kaleme alınmıştır; yer yer dedikodulara bile yer vermesiyle öteki eserinden ayrılır. Yani tarihçi, kimin için yazdığını bilerek yazmıştır — bu, onu okurken hesaba katılması gereken bir şeydir.",
   kesinlik:"kesin",
   olay:["1869-04-01","1869-06-01"],
-  kaynak:"TDV: cevdet-pasa (Yusuf Halaçoğlu, Mehmet Âkif Aydın; Tarih-i Cevdet ve Tezâkir-Ma'rûzât bölümleriyle)" },
+  kaynak:"TDV: cevdet-pasa (Yusuf Halaçoğlu, Mehmet Âkif Aydın; Tarih-i Cevdet ve Tezâkir-Ma'rûzât bölümleriyle)",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Demir-Unat, Belleten 61/230 (1997), Takvimü'l-Edvâr makalesi (tam metin): 1839 başında İstanbul'a geliş, Dârülmuallimîn müdürlüğü, Encümen-i Dâniş üyeliği, Türkçe'nin ilim dili olabileceğini risâleyle gösterme ✓; Kıylık, İslam Hukuku Araştırmaları Dergisi 35 (2020) s. 495-496: Code Civil'in tercümesine karşı çıkış, Mecelle'de başrol ✓ (ama bu bölüm TDV Cevdet Paşa maddesine atıflı/paralel, bağımsız sayılmadı). Okunmadı/teyitsiz: ilk idâdî, kavmiyet, ders kitapları." },
 
 // ══════════════════════════════════════════════════════════════════════════
 // H-0027 · Abdülaziz neye direndi, ne yapmadığı için hal'edildi
@@ -346,7 +355,8 @@ window.EKOKUMA_P76B = [
     +"Osmanlı temsilcileri programı bağımsız bir devlet için kabul edilemez buldular; hatta bazı maddeleri görüşmeye bile yetkili olmadıklarını belirttiler. İtirazın teknik dayanağı anayasaydı: sunulan maddelerin pek çoğu yeni ilân edilen Kānûn-ı Esâsî'ye aykırıydı.",
   kesinlik:"kesin",
   olay:["1876-12-23"],
-  kaynak:"TDV: istanbul-konferansi (Mithat Aydın; madde \"Tersane Konferansı\" adıyla da aranır) · kanun-i-esasi (Mehmet Âkif Aydın) · doksanuc-harbi (Mahir Aydın)" },
+  kaynak:"TDV: istanbul-konferansi (Mithat Aydın; madde \"Tersane Konferansı\" adıyla da aranır) · kanun-i-esasi (Mehmet Âkif Aydın) · doksanuc-harbi (Mahir Aydın)",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Hacıoğlu, Troyacademy 5/2 (2020) s. 187-217 ve Kurat, Belleten 26/103 (1962) s. 585-590 (tam metin): Bulgaristan iki vilayet, valiler Bâbıâli tarafından garantör devletlerin onayıyla (5 yıl), Salisbury-İgnatyev ortaklığı, hazırlık görüşmeleri Rus sefaretinde, Safvet Paşa'nın Kânûn-ı Esâsî beyanı, Bosna-Hersek tek vilayet ✓. FARK: Kurat açılışı 24 Aralık veriyor (Hacıoğlu ve kart 23 Aralık). 5000 Belçikalı, Küçük İzvornik, 29 Ekim Morava ve 4 Kasım iddiaları bu iki kaynakta bulunamadı." },
 
 { id:"tersane-konferansi-sonuc", baslik:"Tersane Konferansı'nın sonu — meclis savaşı seçti", tur:"sebep-sonuc",
   kisa:"180 kişilik bir meclis, teklifleri kabul edip onursuz kalmaktansa savaşı seçti — ve daha ağır şartlarla karşılaşma ihtimalini bile bile seçti.",
@@ -363,7 +373,8 @@ window.EKOKUMA_P76B = [
   kesinlik:"kesin",
   olay:["1876-12-23","1877-04-24"],
   "ic_not": "Kısmî teyit: konferans 23 Aralık 1876'da açıldı ve aynı gün Midhat Paşa Kânûn-ı Esâsî'yi ilân ettirdi (CMH XII); Rusya 24 Nisan 1877'de savaş ilan etti, Rus ordusu aynı gün sınırı geçti (CMH XII) = atlas olayları 1876-12-23 ve 1877-04-24. OKUNMADI: 18 Ocak 1877'deki 180 kişilik Meclis-i Umûmî, 15 Ocak son teklifi, 20 Ocak son oturum (CMH XII bunları vermiyor; Harris/Hertslet ve TDV dışı akademik kaynak bulunamadı); Ayastefanos/Berlin sonuçları ve 'İngiliz temsilci çatlağı' da bağımsız teyitsiz. [k2: The Cambridge Modern History, vol. XII (The Latest Age), Cambridge UP 1910 (archive.org cambridgemodernh12actouoft), Londra/İstanbul Konferansı ve Rus savaş ilanı bölümü (Doğu Sorunu bölümü; 23 Aralık 1876 açılış, 24 Nisan 1877 savaş ilanı)]",
-  kaynak:"TDV: istanbul-konferansi (Mithat Aydın) · doksanuc-harbi (Mahir Aydın) · berlin-antlasmasi (Ali İhsan Gencer) · ayastefanos-antlasmasi (Ali İhsan Gencer)" },
+  kaynak:"TDV: istanbul-konferansi (Mithat Aydın) · doksanuc-harbi (Mahir Aydın) · berlin-antlasmasi (Ali İhsan Gencer) · ayastefanos-antlasmasi (Ali İhsan Gencer)",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Hacıoğlu, Troyacademy 5(2) 2020, 187-217 (tam metin, BOA HR.SYS dayanaklı) sekizinci oturum 15 Ocak 1877 hafifletilmiş son öneri + 18 Ocak'a kadar cevap şartı, son oturum 20 Ocak, red, sefirlerin maslahatgüzar bırakıp ayrılması ile uyuşur; Meclis-i Umumî'nin 18 Ocak günü ve 180 kişi Hacıoğlu'nda YOK (yalnız «olağanüstü Şûra»). FARK: Ali Haydar Midhat 1903 (Midhat'ın oğlu, tarafgir) 237 kişi verir. Rus savaş ilanı, sonraki antlaşmalar, İngiliz çatlağı okunmadı." },
 
 // ══════════════════════════════════════════════════════════════════════════
 // H-0032 · II. Abdülhamid — şahsiyet · istibdat tartışması · toprak kaybı ·
@@ -443,7 +454,8 @@ window.EKOKUMA_P76B = [
     +"Bu liste, aynı dönemin sansür ve hafiye listesiyle yan yana durur. İkisi birbirini çürütmez: rejim, yetişmiş kadro üreten okulları bizzat açtı ve o okullardan yetişen kadro, otuz yıl sonra rejimi sona erdiren hareketin omurgasını oluşturdu. Dönemin en tutarlı özeti budur — kendi muhalefetini kendi kurduğu kurumlarda yetiştirdi.",
   kesinlik:"kesin",
   olay:["1876-08-31","1888-10-04"],
-  kaynak:"TDV: abdulhamid-ii (Cevdet Küçük) · duyun-i-umumiyye (Cevdet Küçük, Tevfik Ertüzün)" },
+  kaynak:"TDV: abdulhamid-ii (Cevdet Küçük) · duyun-i-umumiyye (Cevdet Küçük, Tevfik Ertüzün)",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Zürcher, Turkey: A Modern History, bölüm 7 (tam okundu) + Özcanlı-Varol, TÜBAD 7/2 (2022) (eğitim bölümü tam okundu) — 1881 Muharrem kararnâmesi ile Düyûn-ı Umûmiyye, Hicaz demiryolu 1901-08, telgrafın taşra yayılması, Anadolu hattı Ankara 1892, Hukuk (1880), Sanâyi-i Nefîse (1882), Dârülfünun-ı Şâhâne uyuşuyor. FARK: Zürcher idareyi gelirin yaklaşık üçte biri yönetir der (kart yüzde otuz borca ayrıldı); 1888 uzatma girişimi, Hicaz-Basra telgraf hattı ve Yıldız Çini Fabrikası teyitsiz." },
 
 // ══════════════════════════════════════════════════════════════════════════
 // H-0033 · İlk Meclis-i Meb'ûsan — seçim, yapı, yetki, âkıbet
@@ -465,7 +477,8 @@ window.EKOKUMA_P76B = [
     +"Meclis-i Umûmî 19 Mart 1877'de Dolmabahçe Sarayı'nın Muayede Salonu'nda, padişahın, devlet erkânının, ulemânın, ruhanî liderlerin ve yabancı misyon şeflerinin katıldığı bir merasimle açıldı; açılış nutkunu padişah adına Mâbeyn başkâtibi okudu. Ülkenin uzak yörelerinden gelen bazı mebuslar törene yetişemedi. Mebuslar ertesi gün yemin ederek göreve başladı.",
   kesinlik:"kesin",
   olay:["1877-03-19","1876-12-23"],
-  kaynak:"TDV: meclis-i-mebusan (Ali Akyıldız) · kanun-i-esasi (Mehmet Âkif Aydın) · mesrutiyet (Şükrü Hanioğlu)" },
+  kaynak:"TDV: meclis-i-mebusan (Ali Akyıldız) · kanun-i-esasi (Mehmet Âkif Aydın) · mesrutiyet (Şükrü Hanioğlu)",
+  ic_not:"çift teyit: Toprak, Sosyoloji Dergisi 26 (2013), s.171-192 + Kılıç, OTAM 30 (2011) — Talimât-ı Muvakkate, İstanbul beyannâmesi ve açılış bölümleri hedefli okundu: 130 mebus (80 Müslüman/50 gayrimüslim), 25 yaş, emlâk şartı, idare meclisi üyeleri seçmen, kura, 19 Mart 1877 Muayede Salonu, Ayasofya yanı Darülfünun uyuşuyor; FARK: talimat günü Toprak gövdede 4 Kasım 1876, ekte ve Kılıç'ta 29 Ekim irâde (6 Kasım ilân); İstanbul'da vekillerin evrakı Şûrâ-yı Devlet'e gider (kartta şehremaneti)." },
 
 { id:"ilk-meclis-mebusan-yetki-ve-akibet", baslik:"İlk Meclis-i Meb'ûsan'ın yetkisi ve kapatılması", tur:"sebep-sonuc",
   kisa:"Meclis kanun yapardı ama kanun teklif edemezdi; hükümet ona değil padişaha karşı sorumluydu — ve bir yıl sonra süresiz tatile gönderildi.",
@@ -483,7 +496,8 @@ window.EKOKUMA_P76B = [
     +"On bir ay çalışmış, iki devre görmüş ve otuz yıl kapalı kalmış bu meclis, kısa ömrüne rağmen bir şeyi kanıtladı: Osmanlı toplumu seçim yapabiliyor, farklı din ve dilden mebuslar aynı salonda bütçe tartışabiliyordu. 1908'de meclis yeniden açıldığında kullanılan seçim esasları da bu dönemden devralınan iki metne dayandı.",
   kesinlik:"kesin",
   olay:["1877-03-19","1878-02-13"],
-  kaynak:"TDV: meclis-i-mebusan (Ali Akyıldız) · kanun-i-esasi (Mehmet Âkif Aydın) · mesrutiyet (Şükrü Hanioğlu) · abdulhamid-ii (Cevdet Küçük)" },
+  kaynak:"TDV: meclis-i-mebusan (Ali Akyıldız) · kanun-i-esasi (Mehmet Âkif Aydın) · mesrutiyet (Şükrü Hanioğlu) · abdulhamid-ii (Cevdet Küçük)",
+  ic_not:"çift teyit: Kızıltan, Gazi Eğitim Fak. Dergisi 26/1 (2006), s.251-272 + Türkiyat Araştırmaları Dergisi, Birinci Meşrutiyet Parlamentosunda Parlamenter Denetim (DergiPark 258089) — ilgili bölümler hedefli okundu: ikinci devre 13 Aralık 1877, 96 mebus (56 Müslüman/40 gayrimüslim), padişahın Kanun-ı Esasî yetkisiyle süresiz tatili, kanun teklifinin hükümete ait olması, nazırın Divan-ı Âli'ye sevki padişah onayına bağlı; FARK: tatil Kızıltan'da 13 Şubat 1878, Aydın (OTAM 45, 2015) 14 Şubat (29. oturum). İç tüzük 13 Mayıs ve oylama ayrıntıları okunmadı." },
 
 // ══════════════════════════════════════════════════════════════════════════
 // H-0034 · 93 Harbi kümesi — Plevne · Gazi Osman Paşa · Gazi Ahmed Muhtar
@@ -610,7 +624,8 @@ window.EKOKUMA_P76B = [
     +"Tabirin gücü, bir devletin çöküşünü kaçınılmaz ve tabii bir süreç gibi göstermesindedir. Hasta bir insan için yapılacak şey bellidir: beklemek ve mirası düzenlemek. Böyle bir çerçevede müdahale etmek saldırganlık değil, tedbir sayılır. Bu yüzden ifade, bir gözlem olmaktan çok bir SİYASET ARACIDIR — ve tam olarak paylaşımın hızlandırılması amacına hizmet etmiştir.",
   kesinlik:"tartismali",
   olay:["1856-03-30|Paris Antlaşması"],
-  kaynak:"TDV: sark-meselesi (Kemal Beydilli) · Tekin Önal, “İşgalden İhtilale Millî Mücadele Hareketinin Diplomatik Boyutu”, Türkiyat Mecmuası 29 (2019), s. 89-125, DOI 10.26650/iuturkiyat.652128. Dikkat: Görüşmenin tarafları ve tam cümlesi TDV'de `bulunamadı`; ay bilgisi (Ocak 1853) akademik makaleden alınmış, gün verilmemiştir — gün UYDURULMADI" },
+  kaynak:"TDV: sark-meselesi (Kemal Beydilli) · Tekin Önal, “İşgalden İhtilale Millî Mücadele Hareketinin Diplomatik Boyutu”, Türkiyat Mecmuası 29 (2019), s. 89-125, DOI 10.26650/iuturkiyat.652128. Dikkat: Görüşmenin tarafları ve tam cümlesi TDV'de `bulunamadı`; ay bilgisi (Ocak 1853) akademik makaleden alınmış, gün verilmemiştir — gün UYDURULMADI",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Seymour'un Russell'a 21 Şubat 1853 tarihli yazısı (Correspondence respecting the Rights and Privileges of the Latin and Greek Churches, 1854, s.886-887, birincil neşir) sick man ifadesini Çar Nikola'ya atfeder + JTRI 2023 (DOI 10.5152/JTRI.2023.23194) Nikolay'a atfı ve Tuna'daki hasta adam benzetmesini anar; Ocak 1853 görüşme dökümü ve Verona 1822 okunmadı." },
 
 // ══════════════════════════════════════════════════════════════════════════
 // H-0077 (Mehdî yarısı) ve H-0079 · Sudan'da Mehdî hareketi ve Mehdî devleti
@@ -635,7 +650,8 @@ window.EKOKUMA_P76B = [
     +"Sudan hukuken Osmanlı'ya bağlı Mısır'ın idaresindeydi. Dolayısıyla bu isyan, halife unvanını taşıyan bir padişahın tâbi topraklarında, dinî meşruiyet iddiasıyla ayaklanan bir hareketti — yani yalnız bir sınır kaybı değil, bir MEŞRUİYET SORUNUYDU. İsyanın yan etkileri geniş alana yayıldı: Mısır birlikleri 1883'te isyan sebebiyle Somali kıyılarından çekildi ve Kızıldeniz'in Afrika yakasındaki Osmanlı-Mısır düzeni dağıldı.",
   kesinlik:"kesin",
   olay:["1883-01-19","1885-01-26"],
-  kaynak:"TDV: sudan (Ahmet Kavas, Meral Avcı) · mehdilik (Mustafa Öz) · mehdi (Yusuf Şevki Yavuz, Ekrem Sarıkçıoğlu)" },
+  kaynak:"TDV: sudan (Ahmet Kavas, Meral Avcı) · mehdilik (Mustafa Öz) · mehdi (Yusuf Şevki Yavuz, Ekrem Sarıkçıoğlu)",
+  ic_not:"kısmî teyit (çift teyit DEĞİL): Barlak, ODÜ Sosyal Bilimler Araştırmaları Dergisi (2022), Sultan II. Abdülhamid ve Sudan Mehdisi (tam metin): 1881 başlangıç, Mehmed Rauf Paşa'ya mektup, Eba'da Ağustos 1881 yenilgi, Fâşûdâ valisi, zaferlerin “seçilmiş kişi” iddiasını güçlendirmesi ✓. FARK: Hartum 26 Ocak 1885'te düştü, Mehdî şehre 30 Ocak'ta girip cuma namazı kıldırdı (kartta 26 Ocak); Hicks Kasım 1883'te yenildi (kartta 19 Ocak 1883 sıralaması karışık)." },
 
 { id:"mehdi-devleti-1885-1899", baslik:"Sudan Mehdî Devleti (1885-1899)", tur:"sebep-sonuc",
   kisa:"Kurucusunun ölümünden sonra da on dört yıl ayakta kaldı: Mehdî devleti, İngiliz-Mısır ordularının büyük harekâtına rağmen 1899'a kadar dayandı.",

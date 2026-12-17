@@ -239,9 +239,18 @@ var _D_AILELER = [
   // BİTİR-1923-0078 (24 Eylül 2026) — sınır kolunun dört yeni ailesi
   "D_SINIRLAR_ARABISTAN", "D_SINIRLAR_GDASYA", "D_SINIRLAR_ICASYA", "D_SINIRLAR_UZAKDOGU"
 ];
+// 16.12.2026 — tarihli kesit dosyaları (D_SINIRLAR_1890 … _2000) index.html'de
+// yüklüydü ama elle yazılan listede olmadıkları için HİÇ çizilmiyordu. Liste artık
+// window'daki D_SINIRLAR* dizileriyle tamamlanır (eski aileler önce).
+function _dAileAdlari(temel) {
+  var ek = Object.keys(window).filter(function (ad) {
+    return /^D_SINIRLAR(_|$)/.test(ad) && temel.indexOf(ad) < 0 && Array.isArray(window[ad]);
+  }).sort();
+  return temel.concat(ek);
+}
 function _dKayitlariTopla() {
   var out = [];
-  _D_AILELER.forEach(function (ad) {
+  _dAileAdlari(_D_AILELER).forEach(function (ad) {
     var dizi = window[ad];
     if (Array.isArray(dizi)) out = out.concat(dizi);
   });
@@ -477,6 +486,49 @@ var _D_YASLA_EN_KISA_KM = 10;
 // Tek yan taşmasında iki gövdenin de kendi şeridindeki en az alanı (km²).
 var _D_YASLA_EN_AZ_KM2 = 50;
 
+// ---- ÜST TİP ALT TİPİ EZER (Emre, 16.12.2026) --------------------------------
+// A < B < C < D/E/F: üst tip olan yerde alttaki geçersizdir. C (kaba) hattın,
+// aynı taraf çiftinin o gün geçerli D/E/F hattına D_EZME_KM'den yakın noktaları
+// atılır; uzakta kalan parçalar (sınırın başka kesimi) C olarak kalır.
+var D_EZME_KM = 40;
+function _dNoktaHatKm(p, hat) {
+  var kx = 111.32 * Math.cos(p[1] * Math.PI / 180), ky = 110.57, en = Infinity;
+  for (var i = 1; i < hat.length; i++) {
+    var ax = (hat[i - 1][0] - p[0]) * kx, ay = (hat[i - 1][1] - p[1]) * ky;
+    var dx = (hat[i][0] - p[0]) * kx - ax, dy = (hat[i][1] - p[1]) * ky - ay;
+    var u = dx || dy ? Math.max(0, Math.min(1, -(ax * dx + ay * dy) / (dx * dx + dy * dy))) : 0;
+    var m = Math.hypot(ax + u * dx, ay + u * dy);
+    if (m < en) en = m;
+  }
+  return en;
+}
+function _dUsttekiEzer(liste) {
+  var ust = {};
+  liste.forEach(function (a) {
+    var c = _dTarafCiftAnahtari(a.kayit);
+    if (c && a.sinif !== "C") (ust[c] = ust[c] || []).push(a.kayit.hat);
+  });
+  var out = [];
+  liste.forEach(function (a) {
+    var ustler = a.sinif === "C" && ust[_dTarafCiftAnahtari(a.kayit)];
+    if (!ustler) { out.push(a); return; }
+    var parcalar = [], parca = [], atilan = 0;
+    a.kayit.hat.forEach(function (p) {
+      if (ustler.some(function (h) { return _dNoktaHatKm(p, h) <= D_EZME_KM; })) {
+        atilan++;
+        if (parca.length > 1) parcalar.push(parca);
+        parca = [];
+      } else parca.push(p);
+    });
+    if (parca.length > 1) parcalar.push(parca);
+    if (!atilan) { out.push(a); return; }
+    parcalar.forEach(function (h) {
+      out.push({ kayit: Object.assign({}, a.kayit, { hat: h }), sinif: a.sinif });
+    });
+  });
+  return out;
+}
+
 // ---- AKTİF KAYITLAR (pencere) ------------------------------------------------
 // 🔴 ÖNCELİK (F>E>C / D>F>E>C) BURADA VERİ BASTIRMASI OLARAK UYGULANMIYOR —
 // denendi, GERÇEK VERİYLE ÇÜRÜDÜ (tarayıcıda sınandı, D-KATMAN-0916.md §10):
@@ -508,7 +560,7 @@ function _dAktifKayitlar(gun) {
     if (k.t != null && gun >= gunIdx(k.t)) return;   // D061/D195: açık uç BİTİŞE kadar
     sonuc.push({ kayit: k, sinif: sinif });
   });
-  return sonuc;
+  return _dUsttekiEzer(sonuc);
 }
 
 // ---- POPUP METNİ ------------------------------------------------------------
@@ -658,7 +710,7 @@ function _dYaslaAdaylari(gun) {
   // kazanır; ötekinin yaması yapılmaz (iki yama aynı şeridi zıt boyardı).
   // Taraf-çifti eşleşmesiyle BASTIRMA yapılmaz (bkz. _dAktifKayitlar notu).
   var grup = {};
-  _D_YASLA_AILELER.forEach(function (ad) {
+  _dAileAdlari(_D_YASLA_AILELER).forEach(function (ad) {
     var dizi = window[ad];
     if (!Array.isArray(dizi)) return;
     dizi.forEach(function (k) {
@@ -682,6 +734,7 @@ function _dYaslaAdaylari(gun) {
   // D yaslanmaz: hukukî görünümde hukukî hat kazanır, iki hat aynı şeridi zıt
   // boyamaz. Kalıcı çare motor tarafıdır (#35, gövdeleri önceden hesapla — TUZ).
   if (_dGorunum !== "fiili") liste = _dHukukiDEkle(liste, gun);
+  liste = _dUsttekiEzer(liste);
   // C sona: gövde birleştirmesinde (_dYaslaAdim §2) önce gelen hat parçayı alır,
   // aynı yerde kesin hat varsa kaba hat ona yol verir.
   return liste.filter(function (a) { return a.sinif !== "C"; })
@@ -701,7 +754,7 @@ function _dHukukiDEkle(liste, gun) {
     hatlar[JSON.stringify(a.kayit.hat)] = 1;
   });
   var ek = [];
-  _D_YASLA_AILELER.forEach(function (ad) {
+  _dAileAdlari(_D_YASLA_AILELER).forEach(function (ad) {
     var dizi = window[ad];
     if (!Array.isArray(dizi)) return;
     dizi.forEach(function (k) {

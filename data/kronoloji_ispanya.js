@@ -602,7 +602,7 @@ window.KRONOLOJI_ISPANYA = [
 { kimlik:"m-014016", odak_yer:["Bacatá (Bogotá)"], t:"1783-01-01", b:"Yeni Granada Kraliyet Botanik Seferi'nin başlaması", tur:"bilim", onem:2, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["bilim","konu-bilim"],
   d:"Botanikçi José Celestino Mutis öncülüğünde, bugünkü Kolombiya topraklarında geniş çaplı bir bitki örnekleme ve sınıflandırma seferi başlatıldı; sefer otuz yılı aşkın sürdü ve Aydınlanma çağı İspanyol biliminin en büyük doğa tarihi projelerinden biri oldu.",
-  kaynak:"standart akademik kaynak (genel bilim tarihi)", kapsam_genis:true },
+  kaynak:"standart akademik kaynak (genel bilim tarihi)", kapsam_genis:true, ic_not:"16.12 EMRELIC K5-KALAN [teyit]: İki kaynak yıl olarak 1783'ü teyit eder (gün yok; atlas 1783-01-01 yıl hassasiyeti). Arama özetlerinde 23/29 Nis, 1 Kas, 21 Kas 1783 gibi çelişen günler var; 'başlama' tanımı belirsiz, yıl düzeyinde tutarlı. [k2: encyclopedia.com (Mutis girişi, okundu): sefer 1783 sonlarında başladı]" },
 
 { kimlik:"m-014030", t:"1783-09-03", b:"Paris/Versailles Antlaşması — Amerikan Bağımsızlık Savaşı sona erdi", tur:"antlasma", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"],

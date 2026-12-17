@@ -470,7 +470,7 @@ window.KRONOLOJI_COK_RUSYA = [
   devlet:"rusya", etiket:["kurulus", "sinir-hatti", "konu-askeri"],
   yer_id:"Pamirski Post (Murgab)", gun:"1893 (kaynak yıl verir); bugünkü Murgab'a taşınma 1903",
   d:"Afganistan ve İngiliz Hindistanı ile süren 'Büyük Oyun' sırasında Rus kuvvetleri Doğu Pamir'de Pamir Postu adlı sürekli karakolu kurdu.",
-  kaynak:"\"Первый российский форпост на «Крыше мира»\", CyberLeninka akademik makale (cyberleninka.ru) — sayfa açılamadı (401/403), arama özetinden okundu [özet]" },
+  kaynak:"\"Первый российский форпост на «Крыше мира»\", CyberLeninka akademik makale (cyberleninka.ru) — sayfa açılamadı (401/403), arama özetinden okundu [özet]", ic_not:"16.12 EMRELIC K5-KALAN [celiski]: Okunan kaynak Pamirsky Post'u 12 Haz 1891 (Ionov, Alichur) ve Zaitsev'in yeni postunu 22 Tem 1893 olarak verir; Murgab'a taşınma 1903 (yalnız arama özeti). Atlas 1893 (yıl) ile kısmen uyumlu ama kuruluş 1891 de olabilir; ikinci bağımsız akademik kaynak okunamadı." },
 { kimlik:"m-017270", t:"1918-02-16", b:"Litvanya Konseyi (Taryba) bağımsızlık ilan etti", tur:"kurulus", onem:4, dunya:2, kapsam:"dis",
   devletler:["litvanya"], etiket:["kurulus", "bagimsizlik", "konu-siyasi"],
   yer_id:"Vilnius", ic_not_ham_gun:"16 Şubat 1918 (Gregoryen)", gun:"16 Şubat 1918",
