@@ -1363,6 +1363,32 @@ function himayeHatGuncelle(veri) {
   kaynak.setData({ type: "FeatureCollection", features: fs });
 }
 
+// ── PAYLAŞIM HATLARI (Emre, 17 Aralık 2026) ─────────────────────────────
+// Sömürgeci hattı yerel devletin içinden geçer, onu BOYAMADAN böler: iç renk
+// yerel devletin kalır. Her yan kendi gücünün rengiyle kalın çizilir
+// (data/paylasim_hatlari.js; sag/sol hattın gidiş yönüne göre).
+var _paylasimImza = null;
+function paylasimHatGuncelle(t) {
+  var kaynak = harita.getSource("paylasim-hat");
+  if (!kaynak) return;
+  var acik = (window.PAYLASIM_HATLARI || []).filter(function (k) {
+    return gunIdx(k.f) <= t && t < gunIdx(k.t);
+  });
+  var imza = acik.map(function (k) { return k.id; }).join(",");
+  if (imza === _paylasimImza) return;
+  _paylasimImza = imza;
+  var fs = [];
+  acik.forEach(function (k) {
+    [["sag", 1], ["sol", -1]].forEach(function (y) {
+      var ix = _cDevletIx()[k[y[0]]];
+      var r = _DEVLET_RENK[k[y[0]]] || (ix && ix.harita && _DEVLET_RENK[ix.harita]) || "#333333";
+      fs.push({ type: "Feature", properties: { id: k.id, renk: koyuTon(r, 0.15), yan: y[1] },
+                geometry: { type: "LineString", coordinates: k.hat } });
+    });
+  });
+  kaynak.setData({ type: "FeatureCollection", features: fs });
+}
+
 // 🔴 POSTIT #112 — iki devletin gövdesi AYNI toprağı örtmesin. Motor çıktısında
 // (donuk) Rusya gövdesi Don Kazak / Zaporojye gövdelerinin üstüne biniyordu
 // (1676-09-19: ≈1,5 ve ≈1,1 derece²); yarı saydam iki dolgu üst üste binince
@@ -1509,6 +1535,7 @@ function devletGuncelle(t) {
   imza += "|dn:" + (typeof aktifDonem === "undefined" ? "?" : aktifDonem);
   imza += "|r:" + rotusImza(t);           // P84-ROTUS — rötuş kümesi değişince yeniden çiz
   _himayeGun = t;
+  paylasimHatGuncelle(t);
   if (imza === devletImza) return;
   devletImza = imza;
   // Kaynağa yazılan SON hâl (tâbi tonu + çakışma giderme + rötuş): d_katman yaslaması bunu taban alır.
@@ -3136,6 +3163,14 @@ harita.on("load", function () {
     layout: { "line-cap": "round", "line-join": "round" },
     paint: { "line-color": ["get", "renk"], "line-opacity": 1,
       "line-width": ["interpolate", ["linear"], ["zoom"], 3, 3, 6, 5, 9, 7] } });
+
+  harita.addSource("paylasim-hat", agirKaynak());
+  harita.addLayer({ id: "paylasim-hat", type: "line", source: "paylasim-hat",
+    layout: { "line-join": "round" },
+    paint: { "line-color": ["get", "renk"],
+      "line-width": ["interpolate", ["linear"], ["zoom"], 3, 2, 6, 4, 9, 6],
+      "line-offset": ["interpolate", ["linear"], ["zoom"],
+        3, ["*", ["get", "yan"], 1], 6, ["*", ["get", "yan"], 2], 9, ["*", ["get", "yan"], 3]] } });
 
   harita.addSource("imparatorluk", agirKaynak());
   harita.addSource("imparatorluk-kenar", agirKaynak());
