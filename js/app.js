@@ -1580,6 +1580,29 @@ function _kenarBirlestir(parcalar) {
   }
   return u.concat(artan);
 }
+// Birleşim, ortak kenarın köşeleri tam örtüşmeyince halkada gidip aynı yoldan dönen
+// metrelik İĞNE bırakır; renkli alanın ortasında düz çizgi görünür (post-it #234:
+// 190 km). Delik süzgeci dış halkayı görmez. İğne ucu: iki kol aynı yöne bakar ve
+// kısa kolun ucu uzun koldan ~50 m'den yakındır; uç atıldıkça kalan da sınanır.
+var KENAR_IGNE_DERECE = 0.0005;
+function _kenarIgnesiz(r) {
+  var p = r.slice(0, -1), degisti = true;
+  while (degisti && p.length >= 3) {
+    degisti = false;
+    for (var i = 0; i < p.length && p.length >= 3; i++) {
+      var a = p[(i + p.length - 1) % p.length], o = p[i], c = p[(i + 1) % p.length];
+      var ux = a[0] - o[0], uy = a[1] - o[1], vx = c[0] - o[0], vy = c[1] - o[1];
+      var boy = Math.sqrt(Math.max(ux * ux + uy * uy, vx * vx + vy * vy));
+      if ((!ux && !uy) || (ux * vx + uy * vy > 0 && Math.abs(ux * vy - uy * vx) / boy < KENAR_IGNE_DERECE)) {
+        p.splice(i, 1);
+        i--;
+        degisti = true;
+      }
+    }
+  }
+  p.push(p[0]);
+  return p;
+}
 function _kenarGeo(anahtar, aMP, b) {
   var imza = _kenarImza(aMP) + "|" + b.imza;
   var o = kenarOnbellek[anahtar];
@@ -1587,8 +1610,9 @@ function _kenarGeo(anahtar, aMP, b) {
   var parcalar = [aMP].concat(b.parca.map(_kenarMP)).filter(function (m) { return m.length; });
   var mp = parcalar.length ? _kenarBirlestir(parcalar) : [];
   mp = mp.map(function (p) {
-    return p.filter(function (r, i) { return i === 0 || _kenarEnKm(r) >= KENAR_KIYMIK_KM; });
-  });
+    return p.filter(function (r, i) { return i === 0 || _kenarEnKm(r) >= KENAR_KIYMIK_KM; })
+            .map(_kenarIgnesiz).filter(_kenarHalkaTam);
+  }).filter(function (p) { return p.length; });
   // 1/16384 kesirleri 14 hane basar; işçiye giden veri şişmesin diye 5 haneye iner.
   var geo = { type: "MultiPolygon", coordinates: _kenarYuvarla(mp, 100000) };
   kenarOnbellek[anahtar] = { imza: imza, geo: geo };
