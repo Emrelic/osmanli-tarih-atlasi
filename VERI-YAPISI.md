@@ -708,6 +708,28 @@ tarafı — nöbetçi yazılırken aynı kovaya girer.
 
 ---
 
+## Ardıllık — `data/devlet_ardil.js` (`window.DEVLET_ARDIL`) *(17 Aralık 2026, Emre)*
+
+Bir devletin son kronoloji maddesinden ileri gidilirken "ardılına geçilsin mi?" sorusunu besler
+(`js/app.js` `ARDIL_SOR`). Motor okumaz, haritayı etkilemez.
+
+```js
+{ onceki:"roma-kralligi", ardil:["roma-cumhuriyeti"], kaynak:"Livius 2.1 (gelenek)" }
+```
+
+| alan | ne |
+|---|---|
+| `onceki` | `devletler.js` `id` (tek istisna: `"osmanli"`) |
+| `ardil` | ardıl `id` dizisi; birden çoksa pencerede her biri ayrı düğme. Kronolojisi olmayan id gösterilmez |
+| `kaynak` | ardıllığı gösteren kaynak (kaynak kuralı aynen) |
+
+Yalnız **devamlılık** yazılır (aynı yapının adı/rejimi/hanedanı değişir, hukukî ardıllık ya da
+bölünme). **Fetih ardıllık değildir** (Bizans → Osmanlı yazılmaz). Kaynağı bulunamayan ya da
+tartışmalı çift yazılmaz; listede bekler. Ek devlet ya da bölge seçiliyken soru sorulmaz; Osmanlı
+için sınır listenin ucu değil 29 Ekim 1923'tür.
+
+---
+
 ## `arac/uret_petek.py` içindeki `BOYALAR` — devlet renkleri
 
 ```python

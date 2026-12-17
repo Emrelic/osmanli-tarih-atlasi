@@ -15277,6 +15277,7 @@ function oynatDurdur() {
     var bitti = false;
     var akisBitti = function () { if (zamanlayici) oynatDurdur(); else { bitti = true; oynatSimge(false); } };
     var adimla = function () {
+      if (window.ARDIL_SOR && window.ARDIL_SOR()) { akisBitti(); return; }   // ARDIL-1217
       if (odakGezintiAktif()) {                  // odak devletin kronolojisi (H-79:16)
         if (ODAK_GEZINTI.adim(1) === "son") akisBitti();
         return;
@@ -18207,6 +18208,7 @@ document.getElementById("btn-ileri").addEventListener("click", function (e) {
   agirAdim(e, ileriAdim);
 });
 function ileriAdim() {
+  if (window.ARDIL_SOR && window.ARDIL_SOR()) return;          // ARDIL-1217
   if (odakGezintiAktif()) { ODAK_GEZINTI.adim(1); return; }    // H-79:15
   if (osmanliAkisiBos()) { if (kureselAdim(1) !== true) tarihAyarla(BITIS); return; }   // ZAMAN-ATLAMA-1021
   olayIndexTazele();
@@ -20111,6 +20113,87 @@ function kronoTemsilEdiliyor(k, derin) {
   // yoldan kurulur (satırTikla: panel, kart, vurgu, liste birlikte); ikinci bir
   // odak mekanizması yok. "osmanli" = ana kronoloji.
   window.ODAK_AYARLA = function (id) { satirTikla(id); };
+  // ARDIL-1217 (Emre, 17 Aralık 2026): bir devletin son maddesinden ileri gidilirken ardılının
+  // kronolojisine geçmek sorulur. Bağlar data/devlet_ardil.js'te (VERI-YAPISI.md "Ardıllık").
+  // true = pencere açıldı, adım atılmaz. Ek devlet / bölge seçiliyken sorulmaz (liste tek devletin değil).
+  function ardilAdaylari(id) {
+    var k = (window.DEVLET_ARDIL || []).filter(function (a) { return a.onceki === id; })[0];
+    return k ? k.ardil.map(bul).filter(function (d) { return d && d.kronoloji && d.kronoloji.length; }) : [];
+  }
+  function ardilSinirGi() {                     // o devletin maddeleri bitti mi? → bitiş günü, değilse null
+    if (BOLGE || EK_SECILI.length) return null;
+    var l = gezListesi(), son = gunIdx("1923-10-29"), simdiki, sonraki, i;
+    if (l) {
+      if (!l.length) return null;
+      gezTazele(l);
+      if (gezI < 0) return null;
+      simdiki = l[gezI]; sonraki = l[gezI + 1];
+      if (ODAK) return sonraki ? null : simdiki.gi;
+    } else {                                    // Osmanlı ana listesi
+      if (osmanliAkisiBos()) return null;
+      olayIndexTazele();
+      if (suankiOlayI < 0) return null;
+      simdiki = olaylar[suankiOlayI];
+      for (i = suankiOlayI + 1; i < olaylar.length && suzulduMu(i); i++) {}
+      sonraki = olaylar[i];
+    }
+    // Osmanlı listesi devletin bitişinden (29.10.1923) sonra da madde taşır (ör. 1926, dış olaylar):
+    // sınır listenin ucu değil, devletin sonudur.
+    return simdiki.gi <= son && (!sonraki || sonraki.gi > son) ? son : null;
+  }
+  function ardilaGec(d, sinirGi) {
+    satirTikla(d.id);
+    var l = gezListesi() || [];
+    // Ardılın ilk maddesi; künyesi öncülden önce başlıyorsa (Qing 1616) devri gören ilk madde.
+    var hedef = l.filter(function (o) { return o.gi >= sinirGi - 366; })[0] || l[0];
+    if (hedef) gezGit(hedef);
+  }
+  var ardilPen = null;
+  function ardilPencere(onceki, adaylari, sinirGi) {
+    if (!ardilPen) {
+      ardilPen = document.createElement("dialog");
+      ardilPen.id = "ardil-pencere";
+      ardilPen.setAttribute("aria-labelledby", "ardil-baslik");
+      document.body.appendChild(ardilPen);
+    }
+    ardilPen.innerHTML = "";
+    function ekle(ana, tur, sinif, metin) {
+      var el = document.createElement(tur);
+      if (sinif) el.className = sinif;
+      if (metin) el.appendChild(document.createTextNode(metin));
+      ana.appendChild(el);
+      return el;
+    }
+    ekle(ardilPen, "h3", "", "Kronolojinin sonuna geldiniz").id = "ardil-baslik";
+    // Ad ayrı düğümde: cümle ek almaz, çeviri sözlüğü sabit parçaları tek tek çevirir.
+    ekle(ekle(ardilPen, "p", ""), "b", "", onceki.ad);
+    ekle(ardilPen, "p", "", adaylari.length > 1
+      ? "Hangi ardılın kronolojisine geçilsin?" : "Ardılının kronolojisine geçilsin mi?");
+    var alt = ekle(ardilPen, "div", "ardil-dugmeler");
+    adaylari.forEach(function (d) {
+      var b = ekle(alt, "button", "ardil-evet");
+      b.type = "button";
+      ekle(b, "span", "", "Geç:");
+      b.appendChild(document.createTextNode(" "));
+      ekle(b, "span", "", d.ad);
+      b.addEventListener("click", function () { ardilPen.close(); ardilaGec(d, sinirGi); });
+    });
+    var h = ekle(alt, "button", "ardil-hayir", "Hayır, burada kal");
+    h.type = "button";
+    h.addEventListener("click", function () { ardilPen.close(); });
+    ardilPen.showModal();
+  }
+  window.ARDIL_SOR = function () {
+    if (ardilPen && ardilPen.open) return true;
+    var onceki = ODAK || OSMANLI_SYNTH;
+    var adaylari = ardilAdaylari(onceki.id);
+    if (!adaylari.length) return false;
+    var sinirGi = ardilSinirGi();
+    if (sinirGi === null) return false;
+    ardilPencere(onceki, adaylari, sinirGi);
+    return true;
+  };
+
   // GEZINME-TARIH-SEHIR-1201 (js/gezinme.js): seçili kronolojiyi okur — odak devlet ("osmanli" = ana) + ek devletler.
   window.ODAK_DURUM = function () { return { odak: odakSahibiId(), ek: EK_SECILI.slice() }; };
   // Haritadaki devlet adı menüsü: EK ekle/çıkar — seçicideki ☐ ile aynı yol. Bölge kipinde
