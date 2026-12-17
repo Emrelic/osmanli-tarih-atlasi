@@ -1,12 +1,11 @@
-# EMRELIC raporu — 17.12 21:05 — EMRELIC 17 ARALIK-YENİ
+# EMRELIC raporu — 17.12 21:36 — EMRELIC 17 ARALIK-YENİ
 ## Yapılan (origin'de)
-Devir alındı (GENEL 21:01 + EMRELIC 13:31). İtilmiş, main'de olmayan: emrelic-p4-1217-2 @221352149 · emrelic-toprak-1217 @363e12a22 · emrelic-hat-1217-2 @ac7d9c935 · p4-1217-1 · p5-1217-1 · hat-elle · hat-ft (hangisinin main'e girdiği ölçülmedi).
+emrelic-toprak-1217-2 @6eb8c8388 (KASA sırada) · worktree-emrelic-hat-eksik-1217 @404f2812b: parti 1 (13 hat; KASA 9'unu aldı) + parti 2 (d_sinirlar_devam1217b.js, 10 hat). Bekleyen eski dallar (hat-yaz-1216-1, sinir-1216-1) KASA'ya bildirildi.
 ## Yapılmakta / yarım
-emrelic-toprak-1217-2 @6eb8c8388: 10 commit origin'e itildi (Emre onayı 17.12), KASA'ya mesaj gitti (okunduğu teyitsiz). denetle koşulmadı.
-Süren atlas süreci 0; stash 1 (incelenmedi). C:\atlas ana kopyası origin/main'in 4152 commit gerisinde, 2205 commit'siz dosya; eski worktree'lerde commit'siz dosyalar (incelenmedi, hiçbiri silinmedi).
+Yok. Süren alt ajan yok. denetle koşulmadı, hatlar tarayıcıda görülmedi.
 ## Yapılacak
-B-EMRELIC-1217-4/7/8/9/10/11/12/13 · post-it #229 cevabı
+Post-it #218 #219 #220 #236-#239, sonra #222-#224 #240 (başlamadı) · borç B-EMRELIC-1217-4/7-14
 ## Emre'den beklenen
-#229 a/b · Cambridge/Brill girişi · bu oturumda ad ve Remote Control (araç yok)
+post-it için yeni oturum (/postit 218) · #229 a/b · Cambridge/Brill girişi
 ## Ölçülemeyen
-Haftalık kullanım; oturum listesi/arşiv (araçlar bu oturumda yok); tam denetle koşulmadı.
+Haftalık kullanım; öteki makinelerin mesajları okuduğu.
