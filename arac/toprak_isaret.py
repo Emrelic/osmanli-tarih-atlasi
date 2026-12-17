@@ -24,9 +24,13 @@ def maddeler():
         sys.stderr.write(r.stderr.decode("utf-8", "replace"))
         sys.exit(2)
     liste = [json.loads(s) for s in r.stdout.decode("utf-8").split("\n") if s.strip()]
+    k = kararlar()
     for m in liste:
-        m["anahtar"] = m["kimlik"] or "%s#%s#%s" % (
-            m["dosya"], m["t"], hashlib.sha1(m["b"].encode("utf-8")).hexdigest()[:10])
+        eski = "%s#%s#%s" % (m["dosya"], m["t"], hashlib.sha1(m["b"].encode("utf-8")).hexdigest()[:10])
+        m["anahtar"] = m["kimlik"] or eski
+        # kimlik karardan sonra eklendiyse karar eski anahtarda durur
+        if m["anahtar"] not in k and eski in k:
+            m["anahtar"] = eski
     return liste
 
 

@@ -1,7 +1,7 @@
 // ARKEOLOJİ KATMANI — İtalya, Yunan dünyası, Orta/Batı Avrupa, Britanya (3. dalga) (d3-italya-avrupa) · ARKEOLOJI-KATMANI-SARTNAME-1018 · üretici denetim/arkeoloji_uret_1020.py · 20 Ekim 2026
 // Girdi: denetim/arastirma/d3-italya-avrupa.json. Her tarih kaynaktan; orta nokta/alt sınır/tek değer beyanı ic_not_d'de. Üretilmiştir: elle düzenleme, JSON'u düzelt.
 window.OLAYLAR_ARKEOLOJI_D3_ITALYA_AVRUPA = [
- { kimlik:"m-000586", onem:5, dunya:4, bolge_onem:5, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000586","toprak":true,  onem:5, dunya:4, bolge_onem:5, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0507-01-01",
   "k": "gelisme",
   "b": "Roma: Krallık -> Cumhuriyet (ilk konsüller) - YAZILI GELENEK: Roma: Krallık sona erer, Cumhuriyet (gelenek)",
@@ -16,7 +16,7 @@ window.OLAYLAR_ARKEOLOJI_D3_ITALYA_AVRUPA = [
    "Roma"
   ]
  },
- { kimlik:"m-000485", onem:2, dunya:2, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, "odak_yer":["Regensburg"],
+ { kimlik:"m-000485","toprak":false,  onem:2, dunya:2, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, "odak_yer":["Regensburg"],
   "t": "-0669-01-01",
   "k": "gelisme",
   "b": "Hallstatt C -> D geçişi (Dietfurt Bayes modeli; geleneksel 616): Hallstatt C → D geçişi (14C modeli)",
@@ -68,7 +68,7 @@ window.OLAYLAR_ARKEOLOJI_D3_ITALYA_AVRUPA = [
   "kaynak_turu": "arkeoloji",
   "ic_not_d": "TEK DEĞER MÖ 760 (kaynak aralık vermiyor) → orta nokta uygulanmaz. Kaynaktan okunan: «This fieldwork has brought to light a more or less uninterrupted habitation history of about 1460 years (from about 760 BC to about AD 700)». Docter vd. 2008 (Beyond the Homeland, Peeters, ss.379-422) 14C: hayvan kemiği örnekleri 9.-8. yy cal BCE aralığı veriyor ve 'geleneksel kuruluş tarihiyle güvenilir bağ kurulamıyor' diyor - bu özet YALNIZ arama sonucundan görüldü, kitap bölümü okunamadı -> kutuphane_gerekli. Utica tohum 14C'si (Maraoui Telmini vd.) okunmadı."
  },
- { kimlik:"m-000407", onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, "odak_yer":["Roma"],
+ { kimlik:"m-000407","toprak":false,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, "odak_yer":["Roma"],
   "t": "-0836-01-01",
   "k": "gelisme",
   "b": "Latium Vetus: Latial II -> III geçişi (geleneksel ~770 vs 14C yüksek kronoloji 850-825): Latium: Latial II → III geçişi (yüksek kronoloji)",
@@ -89,7 +89,7 @@ window.OLAYLAR_ARKEOLOJI_D3_ITALYA_AVRUPA = [
   },
   "ic_not_d": "ARALIK→ORTA NOKTA: MÖ 850–825 (kaynağın verdiği uçlar); orta nokta MÖ 837 = astronomik -0836. Harita bu tek günü gösterir, aralık kullanıcıya «~» ile açılır. Güven düzeyi: 95.4 (Fidene kulübesi için yazarların 'en geç 820' sonucu). Kaynaktan okunan: «we propose to raise the absolute chronology for the transition from Latial period II to Latial period III by about 50 to 75 years, to the third quarter of the 9th century BC». ÇELİŞKİ (iki okul): geleneksel ~770 BC (Epilogue: 'Traditionally the transition from Latial period II to Latial period III is dated to around 770 BC') vs 14C 850-825. Makale ayrıca Yunan Geometrik (Thukydides çapalı) tarihlerinin değişmeden kalabileceğini, değişenin koloni bağlamı olduğunu söyler; Sindos (Gimatzidis & Weninger 2020) ile aynı yönde. OCR'li PDF'den okundu (Roma Latial II-III tablo sayısı doğrulandı: 'Castiglione' 3 aralık)."
  },
- { kimlik:"m-000386", onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, "odak_yer":["Selanik","Atina"],
+ { kimlik:"m-000386","toprak":false,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, "odak_yer":["Selanik","Atina"],
   "t": "-0929-01-01",
   "k": "gelisme",
   "b": "Yunan Geometrik dönemi (14C ile yükseltilmiş mutlak tarihler): Orta Geometrik II başlar (Sindos 14C: geleneksel 800'e karşı 930)",

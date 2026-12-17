@@ -2,7 +2,7 @@
 // DOĞU 500-1281 anlatı kronolojisi (künyelere taraflar: ile eklenir)
 // Kaynak: denetim/dogu/<küme>/ (DOĞU 500-1281 işçileri) · 2026-10-22
 window.KRONOLOJI_COK_DOGU_500_1281 = [
- { "kimlik":"m-001643", "odak_yer":["Datong"], 
+ { "kimlik":"m-001643","toprak":false,  "odak_yer":["Datong"], 
   "t": "0523-03-31",
   "b": "Altı Garnizon isyanı: Wuyuan'da Poluohan Bailing ayaklandı",
   "tur": "isyan",
@@ -22,7 +22,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "ay",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. Ay hassasiyeti: Çin 3. ayının başı (ortalama yeni ay hesabı). Yıl: satır 4. yıl başlığı (正光四年) altında; Anagui'nin 523 akını ile aynı yıl."
  },
- { "kimlik":"m-001655", "odak_yer":["Datong"], 
+ { "kimlik":"m-001655","toprak":true,  "odak_yer":["Datong"], 
   "t": "0526-10-06",
   "b": "Ge Rong \"Qi\" devletini ilan etti (Hebei'de isyancı devlet)",
   "tur": "isyan",
@@ -42,7 +42,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. Yıl başlığı (孝昌二年=526) satır bağlamından çıkarıldı, satırın kendisinde yıl yazmıyor."
  },
- { "kimlik":"m-001660", "odak_yer":["Datong"], 
+ { "kimlik":"m-001660","toprak":false,  "odak_yer":["Datong"], 
   "t": "0528-05-17",
   "b": "Heyin katliamı: Erzhu Rong imparatoriçe dul ve ~2000 saray mensubunu öldürttü",
   "tur": "isyan",
@@ -62,7 +62,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. Metin katliam gününü ayrıca vermez; 庚子 olay sırası içindeki gündür (戊戌 tahta çıkış, 庚子 巡河-katliam, 辛丑 saraya giriş)."
  },
- { "kimlik":"m-001666", "odak_yer":["Datong"], 
+ { "kimlik":"m-001666","toprak":false,  "odak_yer":["Datong"], 
   "t": "0530-11-01",
   "b": "Xiaozhuang, Erzhu Rong'u ve Yuan Tianmu'yu saray içinde öldürdü",
   "tur": "isyan",
@@ -82,7 +82,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. Yıl (永安三年=530) satır bağlamı; satır yıl yazmıyor."
  },
- { "kimlik":"m-001682", "odak_yer":["Luoyang"], 
+ { "kimlik":"m-001682","toprak":true,  "odak_yer":["Luoyang"], 
   "t": "0534-08-21",
   "b": "Xiaowu Luoyang'dan kaçıp Chang'an'a yöneldi; Gao Huan Luoyang'a girdi",
   "tur": "bolunme",
@@ -104,7 +104,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 丁未 → 534-08-21, 己酉 → 534-08-23."
  },
- { "kimlik":"m-001695", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-001695","toprak":false,  "odak_yer":["Xi'an"], 
   "t": "0535-02-03",
   "b": "Xiaowu, Yuwen Tai tarafından öldürüldü (Batı Wei'nin zemini)",
   "tur": "hukumdar",
@@ -125,7 +125,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. Artık (閏) 12. ay: ortalama yeni ay + zhongqi modelinde artık ay farklı yerde çıktığı için (534 için model artığı başka aya koyuyor) ganzhi 癸巳 en yakın 60 günlük döngü adayıyla seçildi; 535-02-03 (癸巳). Wen Di'nin tahta çıkış günü kaynakta yok."
  },
- { "kimlik":"m-001683", "odak_yer":["Luoyang"], 
+ { "kimlik":"m-001683","toprak":false,  "odak_yer":["Luoyang"], 
   "t": "0534-12-02",
   "b": "Doğu Wei sarayı Ye'ye vardı; Ye başkent oldu, Luoyang'dan göç ettirilen halk Ye çevresine yerleştirildi",
   "tur": "kurulus",
@@ -145,7 +145,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 丙子 → 534-11-18 (10. ay), 庚寅 → 534-12-02 (11. ay). Wei shu satırı ay adını \"一月\" yazıyor (十一月'in \"十\" harfi düşmüş); bağlam 11. ay."
  },
- { "kimlik":"m-001717", "odak_yer":["Luoyang"], 
+ { "kimlik":"m-001717","toprak":false,  "odak_yer":["Luoyang"], 
   "t": "0543-01-01",
   "b": "Mangshan Savaşı: Gao Huan, Yuwen Tai ve Batı Wei ordusunu Luoyang yakınında yendi",
   "tur": "savas",
@@ -166,7 +166,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Gün çevrilemedi: ganzhi dizisi (庚子, 丙午, 戊申) ay modelinde 3. aya oturmuyor (Wei shu metni aynı yılda 二月壬申, 三月庚子 yazıyor; ortalama takvim modeli 40 günü aşan sapma veriyor) — yıl hassasiyeti (YYYY-01-01)."
  },
- { "kimlik":"m-001692", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-001692","toprak":true,  "odak_yer":["Xi'an"], 
   "t": "0535-01-01",
   "b": "Yuwen Tai, Yuan Baoju'yu (Wen Di) Chang'an'da tahta çıkarıp Batı Wei'yi kurdu",
   "tur": "kurulus",
@@ -187,7 +187,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Künye f=0535-01-01 ile uyumlu; gün okunmadı."
  },
- { "kimlik":"m-001722", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-001722","toprak":true,  "odak_yer":["Xi'an"], 
   "t": "0545-01-01",
   "b": "Batı Wei Wuxing'de Dong Yizhou'yu kurdu; Yang Pixie vali yapıldı (Qiuchi/Wuxing Yang özerkliğinin sonu)",
   "tur": "birlesme",
@@ -208,7 +208,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "大統十一年 = 545."
  },
- { "kimlik":"m-001823", "odak_yer":["Nanking (Nanjing)"], 
+ { "kimlik":"m-001823","toprak":true,  "odak_yer":["Nanking (Nanjing)"], 
   "t": "0573-11-10",
   "b": "Chen'li Wu Mingche Kuzey Qi'den Shouyang'ı aldı (Huainan kaybı)",
   "tur": "savas",
@@ -229,7 +229,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "ay",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. Ay hassasiyeti: Çin 10. ayının başı; Chen cephesinden gün okunmadı."
  },
- { "kimlik":"m-001825", "odak_yer":["Luoyang"], 
+ { "kimlik":"m-001825","toprak":false,  "odak_yer":["Luoyang"], 
   "t": "0575-08-21",
   "b": "Zhou ordusu Luoyang önüne indi, Mang Dağı'nda ordugah kurdu; Qi karşı sefere çıkınca çekildi",
   "tur": "savas",
@@ -250,7 +250,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "ay",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. Ay hassasiyeti."
  },
- { "kimlik":"m-001828", "odak_yer":["Pingyang"], 
+ { "kimlik":"m-001828","toprak":true,  "odak_yer":["Pingyang"], 
   "t": "0576-12-03",
   "b": "Zhou Wu Di Jinzhou'yu (Pingyang) aldı",
   "tur": "savas",
@@ -271,7 +271,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 壬申 → 576-12-03. 庚午/壬申/甲戌 dizisi aynı ay içinde; Çin ayı numarası modelde 10 (metin 十月 diyor)."
  },
- { "kimlik":"m-001831", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-001831","toprak":false,  "odak_yer":["Xi'an"], 
   "t": "0577-01-10",
   "b": "Jinzhou önünde Zhou, Qi ordusunu yendi; Gao Wei Jinyang'a kaçtı",
   "tur": "savas",
@@ -292,7 +292,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 庚戌 → 577-01-10 (12. ay). İki kaynağın gün ve ay örtüşmesi: Bei Qi shu 十二月庚戌, Zhou shu 十二月戊申…庚戌."
  },
- { "kimlik":"m-001820", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-001820","toprak":false,  "odak_yer":["Xi'an"], 
   "t": "0572-03-29",
   "b": "Wu Di baş vezir Yuwen Hu'yu ortadan kaldırdı ve fiilen kendi eline aldı",
   "tur": "hukumdar",
@@ -312,7 +312,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "ay",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. Ay hassasiyeti; Zhou kaynağıyla çift teyit yapılmadı."
  },
- { "kimlik":"m-001827", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-001827","toprak":false,  "odak_yer":["Xi'an"], 
   "t": "0576-09-10",
   "b": "Zhou veliahdı Yuwen Yun Tuyuhun seferine çıkıp Fusi şehrine ulaştı",
   "tur": "savas",
@@ -333,7 +333,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 戊申 → 576-09-10; 戊申 sefer sonu kaydıdır, hareket günü 二月辛酉 emri."
  },
- { "kimlik":"m-001835", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-001835","toprak":false,  "odak_yer":["Xi'an"], 
   "t": "0578-06-21",
   "b": "Kuzey Zhou Wu Di öldü; Xuan Di tahta çıktı",
   "tur": "hukumdar",
@@ -353,7 +353,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 丁酉 → 578-06-21."
  },
- { "kimlik":"m-001842", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-001842","toprak":false,  "odak_yer":["Xi'an"], 
   "t": "0580-06-22",
   "b": "Xuan Di öldü; Yang Jian naip olup Zhou yönetimini ele aldı",
   "tur": "hukumdar",
@@ -374,7 +374,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 己酉 → 580-06-22."
  },
- { "kimlik":"m-001843", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-001843","toprak":false,  "odak_yer":["Xi'an"], 
   "t": "0580-07-07",
   "b": "Yuchi Jiong Ye'de Yang Jian'a karşı isyan etti",
   "tur": "isyan",
@@ -395,7 +395,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 甲子 → 580-07-07."
  },
- { "kimlik":"m-001844", "odak_yer":["Anyang"], 
+ { "kimlik":"m-001844","toprak":true,  "odak_yer":["Anyang"], 
   "t": "0580-09-11",
   "b": "Wei Xiaokuan Ye'de Yuchi Jiong'u yendi; Ye şehri yıkıldı, Xiangzhou Anyang'a taşındı",
   "tur": "savas",
@@ -416,7 +416,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 庚午 → 580-09-11."
  },
- { "kimlik":"m-001857", "odak_yer":["Luoyang"], 
+ { "kimlik":"m-001857","toprak":false,  "odak_yer":["Luoyang"], 
   "t": "0583-01-05",
   "b": "Sui Wen Di yeni başkentin adını \"Daxing Şehri\" koydu",
   "tur": "kurulus",
@@ -436,7 +436,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 丙子 → 583-01-05 (Jülyen); Çin 12. ayı Jülyen yıl sonuna taşıyor."
  },
- { "kimlik":"m-001858", "odak_yer":["Luoyang"], 
+ { "kimlik":"m-001858","toprak":false,  "odak_yer":["Luoyang"], 
   "t": "0583-04-15",
   "b": "Sui sarayı Daxing'e taşındı",
   "tur": "kurulus",
@@ -456,7 +456,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 丙辰 → 583-04-15."
  },
- { "kimlik":"m-001949", "odak_yer":["Taiyuan"], 
+ { "kimlik":"m-001949","toprak":false,  "odak_yer":["Taiyuan"], 
   "t": "0617-06-23",
   "b": "Li Yuan Taiyuan'da Sui'ye karşı ayaklandı",
   "tur": "isyan",
@@ -477,7 +477,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 甲子 → 617-06-23 (çift teyit: Jiu Tang shu ve Sui shu aynı ganzhi gününü verir)."
  },
- { "kimlik":"m-001953", "odak_yer":["Luoyang"], 
+ { "kimlik":"m-001953","toprak":true,  "odak_yer":["Luoyang"], 
   "t": "0617-12-12",
   "b": "Li Yuan Daxing'i (Chang'an) ele geçirdi; Sui küçük hükümdarı Yang You tahta çıkarıldı",
   "tur": "savas",
@@ -498,7 +498,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 丙辰 → 617-12-12; 辛巳 (10. ay) 617-11-07 ile tutarlı. Bu, yerleşim zincirinde devir günü SAYILMADI: şehir resmî olarak Sui adına (Yang You) kaldı, devir 618-06-18."
  },
- { "kimlik":"m-001960", "odak_yer":["Yangzhou"], 
+ { "kimlik":"m-001960","toprak":false,  "odak_yer":["Yangzhou"], 
   "t": "0618-04-11",
   "b": "Yangdi Jiangdu'da Yuwen Huaji tarafından öldürüldü",
   "tur": "hukumdar",
@@ -518,7 +518,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 丙辰 → 618-04-11 (Jülyen)."
  },
- { "kimlik":"m-001869", "odak_yer":["Luoyang"], 
+ { "kimlik":"m-001869","toprak":true,  "odak_yer":["Luoyang"], 
   "t": "0589-03-21",
   "b": "Chen Hou Zhu Chang'an'a götürüldü; Chen devleti tarihe karıştı",
   "tur": "son",
@@ -539,7 +539,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "ay",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. Ay hassasiyeti: Çin 3. ayının başı."
  },
- { "kimlik":"m-001604", "odak_yer":["Nanking (Nanjing)"], 
+ { "kimlik":"m-001604","toprak":false,  "odak_yer":["Nanking (Nanjing)"], 
   "t": "0501-04-14",
   "b": "Xiao Baorong (He Di) Jiangling'de Güney Qi imparatoru ilan edildi",
   "tur": "hukumdar",
@@ -560,7 +560,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 乙巳 → 501-04-14."
  },
- { "kimlik":"m-001605", "odak_yer":["Nanking (Nanjing)"], 
+ { "kimlik":"m-001605","toprak":true,  "odak_yer":["Nanking (Nanjing)"], 
   "t": "0501-12-31",
   "b": "Jiankang düştü; Xiao Baojuan kendi komutanları tarafından öldürülüp başı Xiao Yan'a gönderildi",
   "tur": "savas",
@@ -581,7 +581,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 丙寅 → 501-12-31 (Jülyen); çift teyit (Nan Qi shu ve Liang shu)."
  },
- { "kimlik":"m-001608", "odak_yer":["Nanking (Nanjing)"], 
+ { "kimlik":"m-001608","toprak":true,  "odak_yer":["Nanking (Nanjing)"], 
   "t": "0502-04-20",
   "b": "Güney Qi son imparatoru He Di tahtı Xiao Yan'a devretti",
   "tur": "son",
@@ -602,7 +602,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 丙辰 → 502-04-20, 辛酉 → 502-04-25, 丙寅 → 502-04-30, 丁卯 → 502-05-01. Qi sonu = Liang tahta çıkışı 502-04-30 (künye f/t uçları ile örtüşür)."
  },
- { "kimlik":"m-001758", "odak_yer":["Nanking (Nanjing)"], 
+ { "kimlik":"m-001758","toprak":true,  "odak_yer":["Nanking (Nanjing)"], 
   "t": "0555-01-07",
   "b": "Batı Wei ordusu Jiangling'i aldı, Liang Yuan Di Xiao Yi teslim olup öldürüldü",
   "tur": "savas",
@@ -624,7 +624,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 辛亥 → 555-01-07 (Jülyen). Mevcut atlas maddesi \"Jiangling 554 (yıl)\" ile aynı olay; yıl çelişkisi Çin 11. ayının Jülyen yıl sonuna düşmesinden. Seçim: 554-12 yerine 555-01-07 hesap sonucu. Çift teyit: Zhou shu ve Liang shu aynı ganzhi gününü verir."
  },
- { "kimlik":"m-001788", "odak_yer":["Jingzhou (Jiangling)"], 
+ { "kimlik":"m-001788","toprak":false,  "odak_yer":["Jingzhou (Jiangling)"], 
   "t": "0562-02-19",
   "b": "Xiao Cha öldü; oğlu Xiao Gui Hou Liang tahtına çıktı",
   "tur": "hukumdar",
@@ -644,7 +644,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "ay",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. Ay hassasiyeti."
  },
- { "kimlik":"m-001862", "odak_yer":["Jingzhou (Jiangling)"], 
+ { "kimlik":"m-001862","toprak":false,  "odak_yer":["Jingzhou (Jiangling)"], 
   "t": "0585-06-02",
   "b": "Xiao Gui öldü; oğlu Xiao Cong Hou Liang tahtına çıktı",
   "tur": "hukumdar",
@@ -664,7 +664,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "ay",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. «五年五月» ibaresinde \"5. yıl\" Sui Kaihuang 5 (585) varsayıldı; metin yıl çerçevesini açıkça yazmıyor."
  },
- { "kimlik":"m-001866", "odak_yer":["Luoyang"], 
+ { "kimlik":"m-001866","toprak":true,  "odak_yer":["Luoyang"], 
   "t": "0587-10-26",
   "b": "Sui, Hou Liang'i ilga etti; Xiao Cong Chang'an'a götürüldü",
   "tur": "son",
@@ -685,7 +685,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 辛卯 → 587-10-26 (DEVLET_LISTESI hesabı ile aynı)."
  },
- { "kimlik":"m-001747", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-001747","toprak":true,  "odak_yer":["Xi'an"], 
   "t": "0553-01-01",
   "b": "Yuwen Tai Guzang'a yürüdü; Tuyuhun Kualü haraç sundu",
   "tur": "savas",
@@ -705,7 +705,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "魏廢帝二年 = 553 (ay/gün yok)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-001759", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-001759","toprak":false,  "odak_yer":["Xi'an"], 
   "t": "0556-01-01",
   "b": "Shi Ning ile Türk Muhan Kağan Tuyuhun'u bastı, Kualü'nün ailesi esir alındı",
   "tur": "savas",
@@ -726,7 +726,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Yıl çelişkisi: Zhou shu juan 50 恭帝二年 (555) der; Zhou shu juan 50 校勘記 ve Zizhi Tongjian (卷166) 太平元年 = 556 verir (Zhou shu «突厥傳» da 三年). Seçim: 556 (iki kaynak ve yayıncı notu). 555 de savunulabilir."
  },
- { "kimlik":"m-001775", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-001775","toprak":true,  "odak_yer":["Xi'an"], 
   "t": "0559-01-01",
   "b": "Kualü Liangzhou'ya saldırdı, vali öldü; Zhou Taoyang ve Honghe'yi alıp Taozhou kurdu",
   "tur": "savas",
@@ -747,7 +747,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "武成 yıl adı Ağustos 559 - 560 arası; \"初\" belirsizliği nedeniyle 559 yılı seçildi."
  },
- { "kimlik":"m-001795", "odak_yer":["Fuzhou"], 
+ { "kimlik":"m-001795","toprak":true,  "odak_yer":["Fuzhou"], 
   "t": "0566-01-01",
   "b": "Tuyuhun'un Longhe prensi Mochang teslim oldu; toprakları Fuzhou yapıldı",
   "tur": "birlesme",
@@ -767,7 +767,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "天和初 = 566 (ay/gün yok)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-001834", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-001834","toprak":true,  "odak_yer":["Xi'an"], 
   "t": "0578-01-28",
   "b": "Tuyuhun'un Zhao Kralı Tuolou-tun Zhou'ya teslim oldu",
   "tur": "birlesme",
@@ -788,7 +788,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 癸酉 → 578-01-28."
  },
- { "kimlik":"m-001612", "odak_yer":["Datong"], 
+ { "kimlik":"m-001612","toprak":false,  "odak_yer":["Datong"], 
   "t": "0503-12-14",
   "b": "Wei, Wuxing Yang Shaoxian'ı \"Wuxing Kralı\" olarak onayladı",
   "tur": "ittifak",
@@ -809,7 +809,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 己未 → 503-12-14. Yıl başlığı (景明四年=503) satır sırasından çıkarıldı."
  },
- { "kimlik":"m-001614", "odak_yer":["Datong"], 
+ { "kimlik":"m-001614","toprak":true,  "odak_yer":["Datong"], 
   "t": "0506-02-14",
   "b": "Wei, Wuxing'i kuşatıp aldı; Yang Jiqi ve kardeşleri teslim oldu",
   "tur": "savas",
@@ -830,7 +830,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 壬申 → 506-02-14, 己卯 → 506-02-21. Yıl başlığı (正始三年=506) satır sırasından çıkarıldı."
  },
- { "kimlik":"m-001723", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-001723","toprak":true,  "odak_yer":["Xi'an"], 
   "t": "0545-01-01",
   "b": "Batı Wei Wuxing'e Dong Yizhou kurup Yang Pixie'yi vali yaptı",
   "tur": "birlesme",
@@ -850,7 +850,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "大統十一年 = 545",
   "kesinlik": "yil"
  },
- { "kimlik":"m-001748", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-001748","toprak":false,  "odak_yer":["Xi'an"], 
   "t": "0553-01-01",
   "b": "Yang Pixie Batı Wei'ye karşı isyan etti; Yuwen Gui bölgeye atandı",
   "tur": "isyan",
@@ -870,7 +870,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "魏廢帝二年 = 553",
   "kesinlik": "yil"
  },
- { "kimlik":"m-001760", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-001760","toprak":false,  "odak_yer":["Xi'an"], 
   "t": "0556-01-01",
   "b": "Wuxing Di aşiretleri yeniden isyan etti, Lizhou kuşatıldı; Douluning bastırdı",
   "tur": "isyan",
@@ -891,7 +891,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "«末» → 556 seçildi (Gong Di 554-556)."
  },
- { "kimlik":"m-002051", "odak_yer":["Yarlung"], 
+ { "kimlik":"m-002051","toprak":true,  "odak_yer":["Yarlung"], 
   "t": "0629-01-01",
   "b": "Songtsen Gampo tahta çıktı: Yarlung krallığı Tibet İmparatorluğu'na dönüşmeye başladı",
   "tur": "hukumdar",
@@ -912,7 +912,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Britannica tarihi (629) mevcut MS1 kaydından devralındı; Xin Tang shu soy kütüğünü verir ama taç giyme yılı yazmaz. TDV «Tibet»: «VII. yüzyılda Srong Btsan Sgam Po adında yetenekli bir kral … başşehir Lhasa kuruldu» (yıl vermez). Çelişki: iskelet 627 / tubo künyesi 618."
  },
- { "kimlik":"m-002092", "odak_yer":["Tibet"], 
+ { "kimlik":"m-002092","toprak":false,  "odak_yer":["Tibet"], 
   "t": "0634-01-01",
   "b": "Tibet ilk elçisini Tang sarayına gönderdi",
   "tur": "antlasma",
@@ -932,7 +932,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "貞觀八年 = 634 (ay/gün yok)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002147", "odak_yer":["Tibet"], 
+ { "kimlik":"m-002147","toprak":false,  "odak_yer":["Tibet"], 
   "t": "0641-01-01",
   "b": "Prenses Wencheng Tibet'e gelin gönderildi; Songtsen Gampo Baihai'de karşıladı",
   "tur": "antlasma",
@@ -952,7 +952,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "貞觀十五年 = 641 (ay/gün yok)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002198", "odak_yer":["Hindistan","Tibet"], 
+ { "kimlik":"m-002198","toprak":false,  "odak_yer":["Hindistan","Tibet"], 
   "t": "0648-01-01",
   "b": "Tibet, Hindistan'da saldırıya uğrayan Tang elçisi Wang Xuance'ye asker verdi",
   "tur": "savas",
@@ -972,7 +972,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "貞觀二十二年 = 648 (ay/gün yok)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002412", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-002412","toprak":false,  "odak_yer":["Xi'an"], 
   "t": "0705-02-23",
   "b": "Zhongzong Tongtian Sarayı'nda tahta çıktı (Zhang Jianzhi darbesi sonrası)",
   "tur": "hukumdar",
@@ -993,7 +993,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 丙午 → 705-02-23. Yıl: Zhongzong ji, 神龍元年 (705). 乙巳/丙午 zinciri 正月 içinde."
  },
- { "kimlik":"m-001939", "odak_yer":["Lanzhou"], 
+ { "kimlik":"m-001939","toprak":true,  "odak_yer":["Lanzhou"], 
   "t": "0617-01-01",
   "b": "Xue Ju Jincheng'de Sui'ye isyan edip \"Batı Qin Hegemonu\" oldu",
   "tur": "kurulus",
@@ -1013,7 +1013,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Yıl: «十三年秋七月，舉僭號於蘭州» ibaresinden geriye (isyan o yıl içinde, 617). Başlangıç ayı kaynakta yok."
  },
- { "kimlik":"m-001951", "odak_yer":["Lanzhou"], 
+ { "kimlik":"m-001951","toprak":true,  "odak_yer":["Lanzhou"], 
   "t": "0617-08-07",
   "b": "Xue Ju Lanzhou'da imparator ilan etti",
   "tur": "hukumdar",
@@ -1033,7 +1033,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "ay",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. Ay hassasiyeti: Çin 7. ayının başı."
  },
- { "kimlik":"m-001965", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-001965","toprak":false,  "odak_yer":["Xi'an"], 
   "t": "0618-09-04",
   "b": "Xue Ju öldü; oğlu Renguo tahta çıktı",
   "tur": "hukumdar",
@@ -1054,7 +1054,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 壬午 → 618-09-04."
  },
- { "kimlik":"m-001968", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-001968","toprak":true,  "odak_yer":["Xi'an"], 
   "t": "0618-11-22",
   "b": "Li Shimin Qianshuiyuan'da Xue Renguo'yu yendi; Zhezhi teslim oldu, Xue Qin sona erdi",
   "tur": "son",
@@ -1075,7 +1075,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "ay",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. Ay hassasiyeti; gün kaynakta yok (ganzhi satırdan okunmadı)."
  },
- { "kimlik":"m-001940", "odak_yer":["Wagang (Hua ilçesi)"], 
+ { "kimlik":"m-001940","toprak":true,  "odak_yer":["Wagang (Hua ilçesi)"], 
   "t": "0617-01-01",
   "b": "Li Mi Xingluo ambarını (Gong ilçesi) ele geçirdi, Wagang ordusu büyüdü",
   "tur": "isyan",
@@ -1095,7 +1095,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "«春» = 1.-3. ay arası; yıl hassasiyeti."
  },
- { "kimlik":"m-001946", "odak_yer":["Wagang (Hua ilçesi)"], 
+ { "kimlik":"m-001946","toprak":true,  "odak_yer":["Wagang (Hua ilçesi)"], 
   "t": "0617-03-12",
   "b": "Li Mi Gong ilçesi güneyinde Wei Dükü olarak tahta çıkıp \"Yuanian\" yıl adını kullandı",
   "tur": "kurulus",
@@ -1115,7 +1115,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "ay",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. Ay hassasiyeti: Çin 2. ayının başı."
  },
- { "kimlik":"m-001966", "odak_yer":["Luoyang"], 
+ { "kimlik":"m-001966","toprak":true,  "odak_yer":["Luoyang"], 
   "t": "0618-09-24",
   "b": "Wang Shichong, Yanshi'de Li Mi'yi yendi; Luokou ve Yanshi Wang'ın eline geçti",
   "tur": "savas",
@@ -1136,7 +1136,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "ay",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. Ay hassasiyeti. Wei (Li Mi) devleti fiilen burada bitti; künyedeki t (0618-01-01) yıl tahminidir, öneri t = bu ay."
  },
- { "kimlik":"m-001945", "odak_yer":["Leshou"], 
+ { "kimlik":"m-001945","toprak":true,  "odak_yer":["Leshou"], 
   "t": "0617-02-10",
   "b": "Dou Jiande Leshou yakınında sunak kurup \"Changle Kralı\" oldu",
   "tur": "kurulus",
@@ -1156,7 +1156,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "ay",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. Ay hassasiyeti: Çin 1. ayının başı."
  },
- { "kimlik":"m-001958", "odak_yer":["Leshou"], 
+ { "kimlik":"m-001958","toprak":false,  "odak_yer":["Leshou"], 
   "t": "0618-01-01",
   "b": "Dou Jiande devletin adını \"Xia\" yaptı ve yıl adını \"Wufeng\" ilan etti",
   "tur": "hukumdar",
@@ -1176,7 +1176,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Kış gündönümü 618-12-17±1 civarı; çevrilmedi. Jiu Tang shu juan 1 başka yıl verir («三年春正月 … 建德僭稱夏王»): çelişki. Seçim: juan 54 (Dou Jiande biyografisi)."
  },
- { "kimlik":"m-001989", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-001989","toprak":true,  "odak_yer":["Xi'an"], 
   "t": "0621-05-28",
   "b": "Hulao Savaşı: Li Shimin Dou Jiande'yi yakaladı; Hebei Tang'a geçti",
   "tur": "savas",
@@ -1198,7 +1198,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 己未 → 621-05-28. Ay çelişkisi iç içe: juan 1 ve juan 2 五月 der, juan 54 三月 yazıyor; ganzhi ve sıra (丙寅 sonra Luoyang teslimi) 五月 ile uyumlu."
  },
- { "kimlik":"m-001941", "odak_yer":["Xiazhou"], 
+ { "kimlik":"m-001941","toprak":true,  "odak_yer":["Xiazhou"], 
   "t": "0617-01-01",
   "b": "Liang Shidu Shuofang'da isyan edip \"Liang\" imparatorluğunu ilan etti, Türklere bağlandı",
   "tur": "kurulus",
@@ -1218,7 +1218,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Yıl: «大業末» (~617); Xue Ju, Li Mi ile aynı dalga olarak 617 seçildi; kesin yıl kaynakta yok."
  },
- { "kimlik":"m-002017", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-002017","toprak":false,  "odak_yer":["Xi'an"], 
   "t": "0626-01-01",
   "b": "Liang Shidu, Tang ile mücadelede Türk Kağan Xieli'nin akınlarına yaslandı",
   "tur": "savas",
@@ -1239,7 +1239,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Weiqiao akını 626 (Taizong'un tahta çıkışı); metin tarih vermez, yıl çıkarımı."
  },
- { "kimlik":"m-002044", "odak_yer":["Xiazhou"], 
+ { "kimlik":"m-002044","toprak":true,  "odak_yer":["Xiazhou"], 
   "t": "0628-05-28",
   "b": "Liang Shidu amcaoğlu Luoren tarafından öldürüldü; Shuofang Tang'a geçti, Xiazhou kuruldu",
   "tur": "son",
@@ -1260,7 +1260,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "ay",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 丙申 → 628-05-28; olay satırı 丙申'den sonra ve 5. aydan önce; 628-05-28 alt sınır olarak kullanıldı (hassasiyet ay)."
  },
- { "kimlik":"m-001976", "odak_yer":["Luoyang"], 
+ { "kimlik":"m-001976","toprak":true,  "odak_yer":["Luoyang"], 
   "t": "0619-05-25",
   "b": "Wang Shichong Yue Wang Tong'u tahttan indirip Zheng devletini ilan etti",
   "tur": "kurulus",
@@ -1281,7 +1281,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 乙巳 → 619-05-25 (artık 4. ay modeli; 619-03-26 adayı bir ay önce, 60 gün farkla; metin 夏 = yaz, 5. ay sonu seçildi). Çift teyit (juan 1 ve 54)."
  },
- { "kimlik":"m-001991", "odak_yer":["Luoyang"], 
+ { "kimlik":"m-001991","toprak":true,  "odak_yer":["Luoyang"], 
   "t": "0621-06-04",
   "b": "Wang Shichong Luoyang'ı teslim etti; Zheng sona erdi",
   "tur": "son",
@@ -1302,7 +1302,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 丙寅 → 621-06-04."
  },
- { "kimlik":"m-001942", "odak_yer":["Jingzhou (Jiangling)"], 
+ { "kimlik":"m-001942","toprak":true,  "odak_yer":["Jingzhou (Jiangling)"], 
   "t": "0617-01-01",
   "b": "Xiao Xian Luochuan'da \"Liang Dükü\" ilan etti, Baling'e yürüdü",
   "tur": "kurulus",
@@ -1321,7 +1321,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "大業十三年 = 617 (ay/gün yok)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-001959", "odak_yer":["Jingzhou (Jiangling)"], 
+ { "kimlik":"m-001959","toprak":true,  "odak_yer":["Jingzhou (Jiangling)"], 
   "t": "0618-01-01",
   "b": "Xiao Xian başkentini Jiangling'e taşıyıp imparatorluk ilan etti",
   "tur": "hukumdar",
@@ -1340,7 +1340,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "義寧二年/武德元年 = 618 (ay/gün yok)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-001994", "odak_yer":["Jingzhou"], 
+ { "kimlik":"m-001994","toprak":true,  "odak_yer":["Jingzhou"], 
   "t": "0621-11-10",
   "b": "Li Xiaogong Jingzhou'yu (Jiangling) alıp Xiao Xian'ı esir etti",
   "tur": "savas",
@@ -1361,7 +1361,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 乙巳 → 621-11-10."
  },
- { "kimlik":"m-001964", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-001964","toprak":true,  "odak_yer":["Xi'an"], 
   "t": "0618-06-18",
   "b": "Li Yuan Taiji Salonu'nda imparator ilan edildi: Tang kuruldu",
   "tur": "kurulus",
@@ -1382,7 +1382,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 甲子 → 618-06-18; Wei Zheng vd. ve Ouyang Xiu kaynaklı DEVLET_LISTESI kaydıyla uyumlu. Mevcut tang künye iskeleti \"0618-01-01\" yıl-hassasiyetli; öneri 0618-06-18."
  },
- { "kimlik":"m-002653", "odak_yer":["Dongjingcheng (Sanggyeong / Shangjing Longquanfu)"], 
+ { "kimlik":"m-002653","toprak":false,  "odak_yer":["Dongjingcheng (Sanggyeong / Shangjing Longquanfu)"], 
   "t": "0755-01-01",
   "b": "Balhae kralı Dae Hŭmmu başkenti Shangjing’e (Longquanfu) taşıdı",
   "tur": "baskent",
@@ -1402,7 +1402,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Yıl yaklaşık: «天寶末» Tianbao’nun sonu (755–756); kaynak yıl vermiyor, YYYY-01-01 kuralı. Dae Hŭmmu = Çince Da Qinmao. İlk başkent Dongmozu (Dongmo Dağı) bu kümede yerleşim olarak yazılamadı (koordinat çift tanıksız)."
  },
- { "kimlik":"m-002657", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-002657","toprak":false,  "odak_yer":["Xi'an"], 
   "t": "0755-12-08",
   "b": "An Lushan Fanyang’da Tang’a karşı ayaklandı",
   "tur": "isyan",
@@ -1423,7 +1423,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "ay",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: Tianbao 14 11. ay ilk günü = 755-12-08 (Gregoryen 755-12-12); isyan 11. ayın 9’unda başladı (kaynak: tarihçilik geleneği, bu sayfada yok)."
  },
- { "kimlik":"m-002705", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-002705","toprak":true,  "odak_yer":["Xi'an"], 
   "t": "0759-02-02",
   "b": "Shi Siming Weizhou’da \"Büyük Yan Kralı\" (Da Sheng Yan Wang) oldu",
   "tur": "siyaset",
@@ -1444,7 +1444,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: Qianyuan 2 1. ay 1. gün = 759-02-02 (Gregoryen 759-02-06); Tang takvimi hesabı ±1 gün."
  },
- { "kimlik":"m-002706", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-002706","toprak":true,  "odak_yer":["Xi'an"], 
   "t": "0759-05-01",
   "b": "Shi Siming imparatorluk ilan etti; Fanyang \"Yanjing\" (Yan Başkenti) oldu",
   "tur": "siyaset",
@@ -1466,7 +1466,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Künye (ms1) t=0763-01-01; aynı kaynak «朝義寶應元年滅» (762) der: künye t 762 (Luoyang kaybı 762-11-20) ya da 763 başı (Shi Chaoyi’nin ölümü) arasında seçilmeli — öneri: t=0763-01-01 (Li Huaixian’ın Shi Chaoyi’yi öldürmesi, Jiu Tang shu 11; ay/gün okunmadı).",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: Qianyuan 2 4. ay ilk günü = 759-05-01 (Gregoryen 759-05-05)."
  },
- { "kimlik":"m-002719", "odak_yer":["Dongjingcheng (Sanggyeong / Shangjing Longquanfu)"], 
+ { "kimlik":"m-002719","toprak":true,  "odak_yer":["Dongjingcheng (Sanggyeong / Shangjing Longquanfu)"], 
   "t": "0762-01-01",
   "b": "Tang Balhae’yi krallık olarak tanıdı; Dae Hŭmmu \"Balhae Kralı\" ve Jiaoyou Taiwei oldu",
   "tur": "siyaset",
@@ -1487,7 +1487,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Baoying 1 = 762 (yıl kaynakta var; ay/gün yok)."
  },
- { "kimlik":"m-003264", "odak_yer":["Changsha"], 
+ { "kimlik":"m-003264","toprak":true,  "odak_yer":["Changsha"], 
   "t": "0894-01-01",
   "b": "Liu Jianfeng Tanzhou’yu (Changsha) alıp Hunan’a girdi",
   "tur": "isgal",
@@ -1507,7 +1507,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Qianning 1 = 894; ay yok. Kaynak notunda «僖宗授建峯» (Xizong) yazılı; Xin Tang/ZZTJ’ye göre «昭宗» olmalıdır (derleme notu)."
  },
- { "kimlik":"m-003269", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-003269","toprak":true,  "odak_yer":["Xi'an"], 
   "t": "0895-01-01",
   "b": "Qian Liu Zhenhai–Zhendong valisi olarak iki Zhejiang’ı topladı",
   "tur": "siyaset",
@@ -1528,7 +1528,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Künye f=0907-01-01 (Wuyue Kralı unvanı yılı); fiilî egemenlik 895’ten. Öneri: künye ic_not’a bu 895 beyanı."
  },
- { "kimlik":"m-003270", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-003270","toprak":false,  "odak_yer":["Xi'an"], 
   "t": "0895-01-01",
   "b": "Tang Li Keyong’u \"Jin Wang\" (Jin Prensi) yaptı",
   "tur": "siyaset",
@@ -1549,7 +1549,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Künye (ms1) f=0902-01-01 gösterir; bu kaynak 895’i verir. Ay/gün kaynakta yok; yıl 895. Künye (ms1) f=0902-01-01 diyor: künye f 0895-01-01 olmalı (öneri). Li Keyong Hedong valisi olarak 883’ten beri Taiyuan’dadır; Tang resmî egemen kaldı — BEYANLI YAKLAŞIKLIK."
  },
- { "kimlik":"m-003278", "odak_yer":["Changsha"], 
+ { "kimlik":"m-003278","toprak":true,  "odak_yer":["Changsha"], 
   "t": "0896-01-01",
   "b": "Ma Yin Tanzhou’yu devraldı (Hunan valisi)",
   "tur": "hukumdar",
@@ -1569,7 +1569,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Qianning 3 = 896; ay yok."
  },
- { "kimlik":"m-003284", "odak_yer":["Dali"], 
+ { "kimlik":"m-003284","toprak":false,  "odak_yer":["Dali"], 
   "t": "0897-01-01",
   "b": "Nanzhao kralı Longshun suikastla öldürüldü; Meng Shunhua tahta çıktı",
   "tur": "hukumdar",
@@ -1589,7 +1589,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Ay/gün kaynakta yok. Kaynak ansiklopedik (Bryson 2015 vb. kaynakça gösterir); birincil Çin kaynağı (Xin Tang shu 222) yalnız Shunhua’nın \"Zhongxing\" dönem adını verir."
  },
- { "kimlik":"m-003285", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-003285","toprak":false,  "odak_yer":["Xi'an"], 
   "t": "0897-01-01",
   "b": "Tang Ma Yin’i Wu’an Jun valisi yaptı",
   "tur": "siyaset",
@@ -1610,7 +1610,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Qianning 4 = 897; ay yok."
  },
- { "kimlik":"m-003286", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-003286","toprak":true,  "odak_yer":["Xi'an"], 
   "t": "0897-01-01",
   "b": "Wang Jian Zizhou’yu alıp Doğu ve Batı Sichuan’ı birleştirdi",
   "tur": "savas",
@@ -1631,7 +1631,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Qianning 4 = 897; 10. ay gün adı yok (YYYY-01-01 kuralı)."
  },
- { "kimlik":"m-003287", "odak_yer":["Fuzhou"], 
+ { "kimlik":"m-003287","toprak":false,  "odak_yer":["Fuzhou"], 
   "t": "0897-01-01",
   "b": "Wang Shenzhi Fuzhou’da Weiwu Jun valisi oldu",
   "tur": "hukumdar",
@@ -1652,7 +1652,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Qianning 4 = 897; ay yok. Aynı kaynak sonda Fuzhou’nun fiilî Wang egemenliğini «景福元年» (892) diye de sayar (ayrı sayım)."
  },
- { "kimlik":"m-003291", "odak_yer":["Dali"], 
+ { "kimlik":"m-003291","toprak":false,  "odak_yer":["Dali"], 
   "t": "0898-01-01",
   "b": "Nanzhao Shunhua \"Zhongxing\" dönemini başlattı, Tang’a barış elçisi gönderdi",
   "tur": "siyaset",
@@ -1673,7 +1673,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Yıl 898: dönem adı yılı (Theobald tablosu); Xin Tang shu yıl vermez."
  },
- { "kimlik":"m-003292", "odak_yer":["Hangzhou"], 
+ { "kimlik":"m-003292","toprak":false,  "odak_yer":["Hangzhou"], 
   "t": "0898-01-01",
   "b": "Qian Liu Zhenhai karargâhını Hangzhou’ya taşıdı",
   "tur": "baskent",
@@ -1694,7 +1694,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Guanghua 1 = 898; ay yok."
  },
- { "kimlik":"m-003312", "odak_yer":["Fengxiang (Baoji)"], 
+ { "kimlik":"m-003312","toprak":true,  "odak_yer":["Fengxiang (Baoji)"], 
   "t": "0901-01-01",
   "b": "Wang Jian Hanzhong’u (Shannan Xidao) aldı",
   "tur": "savas",
@@ -1715,7 +1715,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Tianfu 1 = 901; ay yok."
  },
- { "kimlik":"m-003324", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-003324","toprak":true,  "odak_yer":["Xi'an"], 
   "t": "0902-01-01",
   "b": "Tang Yang Xingmi’ye \"Wu Kralı\" unvanı verdi",
   "tur": "siyaset",
@@ -1736,7 +1736,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Tianfu 2 = 902 (aynı sayfada «天復二年» ile bağlı); ay/gün kaynakta yok."
  },
- { "kimlik":"m-003325", "odak_yer":["Dali"], 
+ { "kimlik":"m-003325","toprak":true,  "odak_yer":["Dali"], 
   "t": "0902-01-01",
   "b": "Zheng Maisi Meng hanedanını devirdi: Büyük Changhe (Da Changhe) kuruldu",
   "tur": "kurulus",
@@ -1757,7 +1757,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Aynı kaynak tablo 2’de Zheng Maisi saltanatını 903–909 verir (902 darbe, 903 saltanat başı). Ayrıntılı birincil kaynak bulunamadı (Xin Tang shu 222, ZZTJ 263–265, Song shi 488, Xin Wudai 74 tarandı: Zheng Maisi geçmiyor)."
  },
- { "kimlik":"m-003336", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-003336","toprak":false,  "odak_yer":["Xi'an"], 
   "t": "0903-08-25",
   "b": "Tang Wang Jian’a \"Shu Kralı\" unvanı verdi",
   "tur": "siyaset",
@@ -1778,7 +1778,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "ay",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: Tianfu 3 8. ay ilk günü = 903-08-25 (Gregoryen 903-08-30)."
  },
- { "kimlik":"m-003345", "odak_yer":["Kanton"], 
+ { "kimlik":"m-003345","toprak":false,  "odak_yer":["Kanton"], 
   "t": "0905-01-01",
   "b": "Liu Yin Guangzhou (Qinghai Jun) valisi oldu",
   "tur": "hukumdar",
@@ -1799,7 +1799,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Künye f=0917-01-01 (Jiu Wudai shi sayımı); Xin Wudai 905’ten sayar — künye ic_not’a eklenmeli (öneri)."
  },
- { "kimlik":"m-003363", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-003363","toprak":true,  "odak_yer":["Kaifeng"], 
   "t": "0907-01-01",
   "b": "Liu Shouguang babasını hapsedip Lulong (Youzhou) valiliğini ele geçirdi",
   "tur": "isyan",
@@ -1817,7 +1817,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Kaiping 1 = 907; ay yok."
  },
- { "kimlik":"m-003369", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-003369","toprak":true,  "odak_yer":["Kaifeng"], 
   "t": "0907-06-01",
   "b": "Gao Jixing Jingnan valisi atandı: Jiangling yalnız tek kent",
   "tur": "siyaset",
@@ -1838,7 +1838,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "\"自梁開平元年鎮荊南，至皇朝乾德元年國除，凡五十七年\" (aynı kaynak). Nominal Liang egemenliği BEYANLI YAKLAŞIKLIK; 907-06-01 devir günü."
  },
- { "kimlik":"m-003370", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-003370","toprak":false,  "odak_yer":["Kaifeng"], 
   "t": "0907-06-01",
   "b": "Li Maozhen Liang kurulunca imparatorluk ilan etmedi, \"Qi Kralı\" kaldı",
   "tur": "siyaset",
@@ -1859,7 +1859,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Qi’nin kuruluş yılı (künye f=0901-01-01): «封岐王» günü/yılı Xin Wudai 40’ta okunmadı; Fengxiang yerleşimi bu kümede yazılamadı (aşağıda rapor)."
  },
- { "kimlik":"m-003371", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-003371","toprak":true,  "odak_yer":["Kaifeng"], 
   "t": "0907-06-01",
   "b": "Liang Ma Yin’e Chu Kralı unvanı verdi",
   "tur": "siyaset",
@@ -1880,7 +1880,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Unvanın günü kaynakta yok; 907-06-01 devir günü. Künye f=0927-01-01 (Tianqing 2, Mingzong: «天成二年…封殷楚國王») Chu’nun 907 egemenliğini kapsamaz: künye f 0907-06-01 olmalı (öneri; Changsha 907–927 yoksa sahipsiz kalır)."
  },
- { "kimlik":"m-003372", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-003372","toprak":true,  "odak_yer":["Kaifeng"], 
   "t": "0907-06-01",
   "b": "Liang Qian Liu’ya Wuyue Kralı unvanı verdi",
   "tur": "siyaset",
@@ -1901,7 +1901,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Unvanın günü kaynakta yok; Liang’ın kuruluş günü (907-06-01) devir günü olarak alındı. Kaynak aynı sayfada «自唐乾寧二年為鎮海、鎮東軍節度使兼有兩浙，至皇朝太平興國三年國除，凡八十四年» der: Qian Liu’nun fiilî egemenliği 895’ten."
  },
- { "kimlik":"m-003373", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-003373","toprak":true,  "odak_yer":["Kaifeng"], 
   "t": "0907-06-01",
   "b": "Liang Wang Shenzhi’ye Min Kralı unvanı verdi",
   "tur": "siyaset",
@@ -1922,7 +1922,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Unvanın günü kaynakta yok; 907-06-01 devir günü olarak alındı. Künye f=0909-01-01 ise 0907-06-01 olmalı (öneri; Min kaynağı «唐亡» diyor)."
  },
- { "kimlik":"m-003374", "odak_yer":["Luoyang","Kaifeng"], 
+ { "kimlik":"m-003374","toprak":true,  "odak_yer":["Luoyang","Kaifeng"], 
   "t": "0907-06-01",
   "b": "Zhu Wen imparator ilan etti; Kaifeng Doğu Başkent, Luoyang Batı Başkent",
   "tur": "kurulus",
@@ -1943,7 +1943,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 4. ay 甲子 = 907-06-01 (Gregoryen 907-06-06); 4. ayın öteki gün adları (壬戌, 戊辰) ile aynı ayda tutarlı."
  },
- { "kimlik":"m-003377", "odak_yer":["Çengdu"], 
+ { "kimlik":"m-003377","toprak":true,  "odak_yer":["Çengdu"], 
   "t": "0907-11-03",
   "b": "Wang Jian Chengdu’da imparator ilan etti: Önceki Shu",
   "tur": "kurulus",
@@ -1964,7 +1964,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Künye f=0907-01-01: gerçek imparatorluk ilanı 907-11-03; ama Shu Tang’ın düşüşünden (907-06-01) beri bağımsızdı. Kaynak notu: Jiu Wudai shi «龍紀元年入成都, 天祐五年建號» der — Ouyang «繆» (yanlış) diyerek reddeder.",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 907 9. ay 己亥 = 907-11-03 (Gregoryen 907-11-08)."
  },
- { "kimlik":"m-003381", "odak_yer":["Taiyuan"], 
+ { "kimlik":"m-003381","toprak":false,  "odak_yer":["Taiyuan"], 
   "t": "0908-02-05",
   "b": "Li Cunxu Taiyuan’da \"Jin Kralı\" oldu (Li Keyong’un ölümü)",
   "tur": "hukumdar",
@@ -1985,7 +1985,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "ay",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: Tianyou 5 1. ay ilk günü = 908-02-05 (Gregoryen 908-02-10)."
  },
- { "kimlik":"m-003384", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-003384","toprak":false,  "odak_yer":["Kaifeng"], 
   "t": "0909-01-01",
   "b": "Liang Liu Yin’e \"Nanping Kralı\" unvanı verdi",
   "tur": "siyaset",
@@ -2006,7 +2006,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Kaiping 3 = 909; ay yok."
  },
- { "kimlik":"m-003385", "odak_yer":["Dali Eski Kenti"], 
+ { "kimlik":"m-003385","toprak":false,  "odak_yer":["Dali Eski Kenti"], 
   "t": "0909-01-01",
   "b": "Zheng Renmin tahta çıktı (\"Taishang Di\", Shiyuan dönemi)",
   "tur": "hukumdar",
@@ -2026,7 +2026,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Yıl 909 tablo (reign başı); kaynak ansiklopedik, birincil kaynak bulunamadı."
  },
- { "kimlik":"m-003392", "odak_yer":["Xiazhou"], 
+ { "kimlik":"m-003392","toprak":false,  "odak_yer":["Xiazhou"], 
   "t": "0909-04-23",
   "b": "Dingnan Jun: Li Yichang öldürüldü, Li Renfu Xiazhou valisi oldu",
   "tur": "hukumdar",
@@ -2047,7 +2047,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "ay",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: Kaiping 3 4. ay ilk günü = 909-04-23 (Gregoryen 909-04-28)."
  },
- { "kimlik":"m-003398", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-003398","toprak":false,  "odak_yer":["Kaifeng"], 
   "t": "0910-01-01",
   "b": "Zhao Prensi Wang Rong Liang’a karşı Jin’den yardım istedi",
   "tur": "ittifak",
@@ -2069,7 +2069,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Tianyou 7 = 910; ay yok (kış)."
  },
- { "kimlik":"m-003405", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-003405","toprak":false,  "odak_yer":["Kaifeng"], 
   "t": "0911-01-01",
   "b": "Liu Yin \"Nanhai Wang\" (Güney Deniz Kralı) oldu ve öldü; kardeşi Liu Yan geçti",
   "tur": "hukumdar",
@@ -2090,7 +2090,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Qianhua 1 = 911; ay yok."
  },
- { "kimlik":"m-003411", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-003411","toprak":false,  "odak_yer":["Kaifeng"], 
   "t": "0911-02-02",
   "b": "Baixiang Savaşı: Jin ve Zhao Liang ordusunu yendi",
   "tur": "savas",
@@ -2112,7 +2112,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "ay",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: Tianyou 8 1. ay ilk günü = 911-02-02 (Gregoryen 911-02-07)."
  },
- { "kimlik":"m-003413", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-003413","toprak":true,  "odak_yer":["Kaifeng"], 
   "t": "0911-09-08",
   "b": "Liu Shouguang imparator ilan etti: Büyük Yan (Da Yan), Yingtian dönemi",
   "tur": "kurulus",
@@ -2134,7 +2134,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 911 8. ay 甲子 = 911-09-08 (Gregoryen 911-09-13); iki kaynak ay (8. ay) konusunda uyumlu, gün adı yalnız ZZTJ’de."
  },
- { "kimlik":"m-003428", "odak_yer":["Taiyuan"], 
+ { "kimlik":"m-003428","toprak":true,  "odak_yer":["Taiyuan"], 
   "t": "0913-11-01",
   "b": "Jin ordusu Youzhou’yu aldı; Liu Shouguang kaçarken yakalandı, Yan sona erdi",
   "tur": "son",
@@ -2156,7 +2156,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Tianyou 10 (913) 10. ay: ay ilk günü (Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 913-11-01); kaynak kent düşüş gününü vermiyor. Künye t=0913-01-01 yanlış görünür: 0913-11-01 (ay) olmalı (öneri).",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: Tianyou 10 10. ay ilk günü = 913-11-01 (Gregoryen 913-11-06)."
  },
- { "kimlik":"m-003442", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-003442","toprak":true,  "odak_yer":["Kaifeng"], 
   "t": "0915-01-01",
   "b": "Weibo (Weizhou–Bozhou) Liang’dan Jin’e geçti; Li Cunxu Weizhou’ya girdi",
   "tur": "siyaset",
@@ -2177,7 +2177,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Tianyou 12 = 915; ay yok (aynı yılın 6. ayında Li Cunxu Weibo valiliğini üstlendi)."
  },
- { "kimlik":"m-003449", "odak_yer":["Kanton (Guangzhou)"], 
+ { "kimlik":"m-003449","toprak":true,  "odak_yer":["Kanton (Guangzhou)"], 
   "t": "0917-01-01",
   "b": "Liu Yan imparator ilan etti: Büyük Yue, sonra Han (Güney Han)",
   "tur": "kurulus",
@@ -2197,7 +2197,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Zhenming 3 = 917; ay/gün kaynakta yok."
  },
- { "kimlik":"m-003451", "odak_yer":["Datong"], 
+ { "kimlik":"m-003451","toprak":false,  "odak_yer":["Datong"], 
   "t": "0918-04-03",
   "b": "Abaoji Huangdu’yu (Linhuang, Üst Başkent) inşa ettirdi",
   "tur": "baskent",
@@ -2218,7 +2218,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Yıl: kaynak parçası \"Shence 3\" bölümüne ait (başlıkta); Linhuang yerleşimi bu kümede yazılamadı (Jin–Moğol dönemi zinciri gerekir).",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: Shence 3 2. ay 癸亥 = 918-04-03 (Gregoryen 918-04-08)."
  },
- { "kimlik":"m-003462", "odak_yer":["Yangzhou"], 
+ { "kimlik":"m-003462","toprak":true,  "odak_yer":["Yangzhou"], 
   "t": "0919-05-03",
   "b": "Yang Longyan Wu Kralı oldu; Wu devleti resmî kuruldu (Wuyi 1)",
   "tur": "kurulus",
@@ -2238,7 +2238,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "ay",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: Wuyi 1 4. ay ilk günü = 919-05-03 (Gregoryen 919-05-08)."
  },
- { "kimlik":"m-003476", "odak_yer":["Taiyuan"], 
+ { "kimlik":"m-003476","toprak":true,  "odak_yer":["Taiyuan"], 
   "t": "0921-02-11",
   "b": "Zhang Wenli Zhao Prensi Wang Rong’u öldürüp Zhenzhou’yu ele geçirdi",
   "tur": "isyan",
@@ -2260,7 +2260,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Tianyou 18 (921) 1. ay: ay ilk günü seçildi (Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 921-02-11); tam gün kaynakta yok. Künye t=0921-01-01 ise 0921-02-11’e (ya da öldürme günü bulunursa) düzeltilmeli.",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: Tianyou 18 1. ay ilk günü = 921-02-11 (Gregoryen 921-02-16)."
  },
- { "kimlik":"m-003488", "odak_yer":["Taiyuan"], 
+ { "kimlik":"m-003488","toprak":true,  "odak_yer":["Taiyuan"], 
   "t": "0922-10-23",
   "b": "Jin Zhenzhou’yu (Zhang Wenli rejimini) ele geçirdi",
   "tur": "savas",
@@ -2282,7 +2282,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Zhengding zincirinde 921-02-11’den itibaren Jin nominal egemen yazıldı; fiilî Jin kontrolü bu tarihte (BEYANLI YAKLAŞIKLIK).",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: Tianyou 19 10. ay ilk günü = 922-10-23 (Gregoryen 922-10-28)."
  },
- { "kimlik":"m-003494", "odak_yer":["Luoyang"], 
+ { "kimlik":"m-003494","toprak":true,  "odak_yer":["Luoyang"], 
   "t": "0923-05-13",
   "b": "Li Cunxu imparator ilan etti: Sonraki Tang kuruldu",
   "tur": "kurulus",
@@ -2303,7 +2303,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 4. ay 己巳 = 923-05-13 (Gregoryen 923-05-18)."
  },
- { "kimlik":"m-003496", "odak_yer":["Luoyang"], 
+ { "kimlik":"m-003496","toprak":true,  "odak_yer":["Luoyang"], 
   "t": "0923-11-18",
   "b": "Son Liang imparatoru Zhu Zhen öldü; Sonraki Liang sona erdi",
   "tur": "son",
@@ -2325,7 +2325,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Künye t=0923-01-01 (devletler.js) / 0923-10-01 (DEVLET_LISTESI): gerçek son 0923-11-18 (ya da şehrin düşüşü 11-19); künye t düzeltilmeli (öneri).",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 10. ay 己卯 = 923-11-19, 戊寅 = 923-11-18 (Gregoryen 923-11-24). Luoyang’a imparator girişi (11. ay 甲子) 924-01-03; Luoyang devri düşüşün ilk günü sayıldı (BEYANLI YAKLAŞIKLIK)."
  },
- { "kimlik":"m-003505", "odak_yer":["Luoyang"], 
+ { "kimlik":"m-003505","toprak":true,  "odak_yer":["Luoyang"], 
   "t": "0924-01-01",
   "b": "Li Maozhen Sonraki Tang’a bağlandı, Qin Kralı oldu",
   "tur": "siyaset",
@@ -2346,7 +2346,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Tongguang 2 = 924; ay/gün yok. Künye t=0924-01-01 ile uyumlu (yıl sonu olabilir)."
  },
- { "kimlik":"m-003506", "odak_yer":["Luoyang"], 
+ { "kimlik":"m-003506","toprak":true,  "odak_yer":["Luoyang"], 
   "t": "0924-01-01",
   "b": "Li Maozhen öldü; Qi devleti sona erdi",
   "tur": "son",
@@ -2367,7 +2367,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Tongguang 2 = 924; ay/gün yok."
  },
- { "kimlik":"m-003508", "odak_yer":["Luoyang"], 
+ { "kimlik":"m-003508","toprak":false,  "odak_yer":["Luoyang"], 
   "t": "0924-01-03",
   "b": "Zhuangzong Luoyang’a girdi; Tang başkenti Luoyang oldu",
   "tur": "baskent",
@@ -2387,7 +2387,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: Tongguang 1 11. ay 甲子 = 924-01-03 (Gregoryen 924-01-08). Ayın 庚午朔 12. ay çapası: 924-01-09 hesapla ±2 gün sapma (Tang takvimi)."
  },
- { "kimlik":"m-003517", "odak_yer":["Luoyang"], 
+ { "kimlik":"m-003517","toprak":false,  "odak_yer":["Luoyang"], 
   "t": "0925-01-01",
   "b": "Sonraki Tang Gao Jixing’e \"Nanping Kralı\" unvanı verdi",
   "tur": "siyaset",
@@ -2408,7 +2408,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Tongguang 3 = 925; ay yok. Künye f=0924-01-01 (girdi) bu unvandan önce başlar."
  },
- { "kimlik":"m-003521", "odak_yer":["Luoyang"], 
+ { "kimlik":"m-003521","toprak":true,  "odak_yer":["Luoyang"], 
   "t": "0925-12-08",
   "b": "Sonraki Tang Sichuan’ı fethetti; Wang Yan Chengdu’da teslim oldu, Önceki Shu sona erdi",
   "tur": "son",
@@ -2430,7 +2430,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): Tongguang 3 (925) 11. ay 己酉 = 925-12-08 (Gregoryen 925-12-13). Künye t=0925-01-01 ise 0925-12-08 olmalı.",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): Tongguang 3 (925) 11. ay 己酉 = 925-12-08 (Gregoryen 925-12-13). Künye t=0925-01-01 ise 0925-12-08 olmalı."
  },
- { "kimlik":"m-003522", "odak_yer":["Luoyang"], 
+ { "kimlik":"m-003522","toprak":true,  "odak_yer":["Luoyang"], 
   "t": "0925-12-08",
   "b": "Tang Sichuan’ı fethetti: Wei Prensi Li Jiji ve Guo Chongtao Chengdu’ya girdi",
   "tur": "savas",
@@ -2451,7 +2451,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): Tongguang 3 (925) 11. ay 己酉 = 925-12-08 (Gregoryen 925-12-13). Künye t=0925-01-01 ise 0925-12-08 olmalı."
  },
- { "kimlik":"m-003525", "odak_yer":["Dali Eski Kenti"], 
+ { "kimlik":"m-003525","toprak":false,  "odak_yer":["Dali Eski Kenti"], 
   "t": "0926-01-01",
   "b": "Zheng Longtan (Gonghui Di) tahta çıktı; Tianying dönemi (927)",
   "tur": "hukumdar",
@@ -2471,7 +2471,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Yıl 926 tablo (reign başı); birincil kaynak bulunamadı."
  },
- { "kimlik":"m-003527", "odak_yer":["Datong"], 
+ { "kimlik":"m-003527","toprak":true,  "odak_yer":["Datong"], 
   "t": "0926-02-17",
   "b": "Liao ordusu Balhae’nin Fuyu kalesini aldı",
   "tur": "savas",
@@ -2492,7 +2492,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: Tianxian 1 1. ay 庚申 = 926-02-17 (Gregoryen 926-02-22); Liao 4. ay 丁亥朔 = 926-05-15 çapasıyla ay doğrulandı."
  },
- { "kimlik":"m-003528", "odak_yer":["Datong"], 
+ { "kimlik":"m-003528","toprak":false,  "odak_yer":["Datong"], 
   "t": "0926-02-26",
   "b": "Hulhan kuşatması: Balhae kralı Da Yinzhuan teslim istedi",
   "tur": "savas",
@@ -2513,7 +2513,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: Tianxian 1 1. ay 己巳 = 926-02-26 (Gregoryen 926-03-03). Astronomik tabloda 1. ay \"artık ay\" görünür; Liao shi’nin 丁亥朔 çapası kullanıldı."
  },
- { "kimlik":"m-003532", "odak_yer":["Datong"], 
+ { "kimlik":"m-003532","toprak":true,  "odak_yer":["Datong"], 
   "t": "0926-04-04",
   "b": "Liao Balhae’yi Dongdan adıyla vasal krallığa çevirdi",
   "tur": "kurulus",
@@ -2535,7 +2535,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 丙午 = 926-04-04 (Gregoryen 926-04-09); DEVLET_LISTESI de 4 Nisan 926 verir (bağımsız çevrim). Balhae’nin 辛未 teslimi ile 丙午 arası 35 gün Liao askerî işgalidir (BEYANLI: liao-hanedani)."
  },
- { "kimlik":"m-003534", "odak_yer":["Luoyang"], 
+ { "kimlik":"m-003534","toprak":false,  "odak_yer":["Luoyang"], 
   "t": "0926-05-15",
   "b": "Wang Yan ve ailesi Luoyang yolunda Qinchuan’da öldürüldü",
   "tur": "hukumdar",
@@ -2556,7 +2556,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "ay",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: Tongguang 4 4. ay ilk günü 丁亥朔 = 926-05-15 (Gregoryen 926-05-20); Xin Wudai 5 de «夏四月丁亥朔，皇帝崩»."
  },
- { "kimlik":"m-003535", "odak_yer":["Luoyang"], 
+ { "kimlik":"m-003535","toprak":false,  "odak_yer":["Luoyang"], 
   "t": "0926-05-15",
   "b": "Zhuangzong Guo Congqian’ın isyanında öldü; Mingzong tahta çıktı",
   "tur": "hukumdar",
@@ -2576,7 +2576,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: Tongguang 4 4. ay 丁亥朔 = 926-05-15 (Gregoryen 926-05-20)."
  },
- { "kimlik":"m-003541", "odak_yer":["Changsha"], 
+ { "kimlik":"m-003541","toprak":false,  "odak_yer":["Changsha"], 
   "t": "0927-01-01",
   "b": "Sonraki Tang Ma Yin’e \"Chu Guowang\" unvanı verdi; Tanzhou Changsha Fu oldu",
   "tur": "siyaset",
@@ -2597,7 +2597,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Tiancheng 2 = 927; ay yok. Künye f=0927 bu \"Guowang\" unvanını esas alır; Chu’nun egemenliği 907’den (Liang’ın Chu Kralı unvanı) olduğundan künye f düzeltilmelidir."
  },
- { "kimlik":"m-003545", "odak_yer":["Yangzhou"], 
+ { "kimlik":"m-003545","toprak":true,  "odak_yer":["Yangzhou"], 
   "t": "0927-11-29",
   "b": "Yang Pu imparator ilan edildi: Qianzhen dönemi",
   "tur": "hukumdar",
@@ -2617,7 +2617,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: Shunyi 7 11. ay 庚戌 = 927-11-29 (Gregoryen 927-12-04)."
  },
- { "kimlik":"m-003550", "odak_yer":["Liaoyang"], 
+ { "kimlik":"m-003550","toprak":true,  "odak_yer":["Liaoyang"], 
   "t": "0928-01-01",
   "b": "Dongdan halkı Dongping’e (Liaoyang) taşındı; Hulhan (Tianfu) terk edildi",
   "tur": "siyaset",
@@ -2638,7 +2638,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Metin Tianxian 3 bölümünde (ay yok); DEVLET_LISTESI dongdan künyesi t=0929-01-01 (928 sonu). 928-01-01 (yil) yazıldı ama yerleşim zincirinde bitiş 929-01-01 (kesişim beyanı)."
  },
- { "kimlik":"m-003551", "odak_yer":["Dali Eski Kenti"], 
+ { "kimlik":"m-003551","toprak":true,  "odak_yer":["Dali Eski Kenti"], 
   "t": "0928-01-01",
   "b": "Zheng ailesi yıkıldı: Zhao Shanzheng Da Tianxing’i kurdu",
   "tur": "bolunme",
@@ -2659,7 +2659,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "ÇELİŞKİ: aynı kaynak tabloda Da Changhe için 903–927, Da Tianxing için 928–929; başka derlemeler (Vikipedi aynası) 927/928 farkını ve Yang Ganzhen’in rolünü farklı verir. Seçim: künye t=0928-01-01 (girdi) korundu."
  },
- { "kimlik":"m-003595", "odak_yer":["Fuzhou"], 
+ { "kimlik":"m-003595","toprak":true,  "odak_yer":["Fuzhou"], 
   "t": "0933-01-01",
   "b": "Wang Lin (Wang Yanjun) imparator ilan etti: Büyük Min (Longqi dönemi)",
   "tur": "kurulus",
@@ -2679,7 +2679,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Yıl 933: Longqi 1 dönem tablosundan (kaynak sayfa yıl vermiyor; ZZTJ 278 okunmadı). Ay/gün yok."
  },
- { "kimlik":"m-003603", "odak_yer":["Xiazhou"], 
+ { "kimlik":"m-003603","toprak":false,  "odak_yer":["Xiazhou"], 
   "t": "0934-04-16",
   "b": "Li Renfu öldü; Tang oğlu Li Yichao’yu başka yere atamaya kalktı, Yichao Xiazhou’yu savunup görevi korudu",
   "tur": "savas",
@@ -2701,7 +2701,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Metin Xiazhou’yu \"Helian Bobo’nun ördürdüğü toprakla yapılmış surlu kent\" (Tongwan Şehri) diye tanımlar: Xiazhou = Tongwancheng kimliği için kaynak.",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: Changxing 4 3. ay ilk günü = 934-04-16 (Gregoryen 934-04-21)."
  },
- { "kimlik":"m-003618", "odak_yer":["Taiyuan"], 
+ { "kimlik":"m-003618","toprak":false,  "odak_yer":["Taiyuan"], 
   "t": "0936-05-23",
   "b": "Taiyuan valisi Shi Jingtang Sonraki Tang’a isyan etti",
   "tur": "isyan",
@@ -2722,7 +2722,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "ay",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: Qingtai 3 5. ay ilk günü = 936-05-23 (Gregoryen 936-05-28)."
  },
- { "kimlik":"m-003627", "odak_yer":["Datong"], 
+ { "kimlik":"m-003627","toprak":true,  "odak_yer":["Datong"], 
   "t": "0936-11-28",
   "b": "Shi Jingtang Kitan’a On Altı Vilayet’i bıraktı (Yanyun)",
   "tur": "antlasma",
@@ -2743,7 +2743,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 11. ay 丁酉 = 936-11-28. Bildiri (936-11-28) devri başlatır; harita-belge teslimi Liao shi 4’e göre 938-11 (bkz. kronoloji). Devir günü Xin Wudai’yi izledi (BEYANLI: fiilî teslim 936–938 arası)."
  },
- { "kimlik":"m-003636", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-003636","toprak":true,  "odak_yer":["Kaifeng"], 
   "t": "0937-01-11",
   "b": "Son Tang imparatoru kendini yaktı; Sonraki Tang sona erdi",
   "tur": "son",
@@ -2765,7 +2765,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Künye t=0937-01-11 ile uyumlu (devletler.js t=0936-01-01 yanlış).",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): Qingtai 3 artık 11. ay 辛巳 = 937-01-11 (Gregoryen 937-01-16). Astronomik tablo artık ayı bir ay kaydırır: hesap 17 Aralık 936’da başlayan ayı (artık 11. ay) esas aldı; CIN_RAPOR2 (bağımsız ganzhi çevrimi) de 937-01-11 verir."
  },
- { "kimlik":"m-003639", "odak_yer":["Nanking (Nanjing)"], 
+ { "kimlik":"m-003639","toprak":true,  "odak_yer":["Nanking (Nanjing)"], 
   "t": "0937-11-06",
   "b": "Yang Pu tahtı Xu Zhigao’ya devretti; Qi (sonra Güney Tang) kuruldu",
   "tur": "son",
@@ -2787,7 +2787,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Tianzuo 3 (937) 10. ay: ay ilk günü seçildi (Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 937-11-06); künye t=0937-10-01 ile 36 gün fark → künye t=0937-11-06 olmalı (öneri).",
   "ic_not_takvim": "Tianzuo 3 (937) 10. ay: ay ilk günü seçildi (Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 937-11-06); künye t=0937-10-01 ile 36 gün fark → künye t=0937-11-06 olmalı (öneri)."
  },
- { "kimlik":"m-003644", "odak_yer":["Datong"], 
+ { "kimlik":"m-003644","toprak":false,  "odak_yer":["Datong"], 
   "t": "0938-11-25",
   "b": "Jin On Altı Vilayet’in harita-belgelerini sundu; Youzhou \"Nanjing\" oldu",
   "tur": "antlasma",
@@ -2809,7 +2809,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Devir bildirisi 936-11-28 (Xin Wudai 8); resmî teslim/şehir adlandırma bu tarihte (Liao shi 4). Zincirde 936-11-28 esas alındı.",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: Huitong 1 11. ay 甲辰朔 = 938-11-25 (Gregoryen 938-11-30); 丙寅 (改元) = 938-12-17."
  },
- { "kimlik":"m-003698", "odak_yer":["Nanking (Nanjing)"], 
+ { "kimlik":"m-003698","toprak":true,  "odak_yer":["Nanking (Nanjing)"], 
   "t": "0946-01-01",
   "ic_not_ham_b":"Güney Tang Min’i yıktı (Xin Wudai 946, künye 945)", "b": "Güney Tang Min’i yıktı (Xin Wudai 946 verir)",
   "tur": "son",
@@ -2830,7 +2830,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "ÇELİŞKİ: Xin Wudai 946 (Kaiyun 3 = Baoda 4), Jiangnan lu 945 (Baoda 3); Xin Wudai ikincisini \"yanlış\" der, yani 946. Künye t=0945-01-01. Seçim: künye (945) korundu; Fuzhou’nun fiilî Güney Tang’a geçişi Jianzhou’nun düşüşünden sonradır."
  },
- { "kimlik":"m-003758", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-003758","toprak":false,  "odak_yer":["Kaifeng"], 
   "t": "0955-01-01",
   "b": "Sonraki Zhou Cao Yuanzhong’a Guiyi Jun valiliği ve unvanlar verdi",
   "tur": "siyaset",
@@ -2851,7 +2851,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Xiande 2 = 955; ay/gün yok. Aynı kaynak Zhang hanedanının sonunu ve Cao Yijin’in başa geçişini «朱梁時» (907–923) diye yaylı verir (devir yılı belirsiz, atlas künyesi 914)."
  },
- { "kimlik":"m-003892", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-003892","toprak":true,  "odak_yer":["Kaifeng"], 
   "t": "0971-02-28",
   "b": "Song Güney Han’ı yıktı; Liu Chang teslim oldu",
   "tur": "son",
@@ -2873,7 +2873,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Kaibao 4 (971) 2. ay: ay ilk günü seçildi (Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 971-02-28); kentin düşüş günü kaynakta yok. DEVLET_LISTESI künye t=0971-02-01 → 0971-02-28 (ay ilk günü, takvim çevrimi) olmalı.",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: Kaibao 4 2. ay ilk günü = 971-02-28 (Gregoryen 971-03-06)."
  },
- { "kimlik":"m-003932", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-003932","toprak":false,  "odak_yer":["Kaifeng"], 
   "t": "0977-01-01",
   "b": "Song, Ganzhou ve Shazhou Uygur kağanına elçi gönderdi",
   "tur": "siyaset",
@@ -2894,7 +2894,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Taiping Xingguo 2 = 977; ay/gün kaynakta yok (kış; bu yılın 12. ayı olabilir)."
  },
- { "kimlik":"m-003961", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-003961","toprak":false,  "odak_yer":["Kaifeng"], 
   "t": "0980-01-01",
   "b": "Ganzhou ve Shazhou Uygur kağanı Yeluo Hemi Liye Song’a elçi gönderdi",
   "tur": "siyaset",
@@ -2915,7 +2915,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Taiping Xingguo 5 = 980; ay/gün yok."
  },
- { "kimlik":"m-003990", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-003990","toprak":true,  "odak_yer":["Kaifeng"], 
   "t": "0985-02-22",
   "b": "Li Jiqian Yinzhou’yu aldı: Dangxiang ayaklanması",
   "tur": "isyan",
@@ -2936,7 +2936,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "ay",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: Yongxi 2 2. ay ilk günü = 985-02-22 (Gregoryen 985-02-27)."
  },
- { "kimlik":"m-004131", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-004131","toprak":false,  "odak_yer":["Kaifeng"], 
   "t": "1001-01-01",
   "b": "Ganzhou Uygur kağanı Lusheng Song’a Li Jiqian’a karşı ittifak önerdi",
   "tur": "ittifak",
@@ -2958,7 +2958,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Xianping 4 = 1001; ay/gün yok. «小郡數百» abartılı olabilir (kağanın kendi beyanı)."
  },
- { "kimlik":"m-004311", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-004311","toprak":false,  "odak_yer":["Kaifeng"], 
   "t": "1023-06-21",
   "b": "Song Ganzhou Uygur kağanı Yeluoge Tongshun’a \"Guizhong Baoshun Kağan Wang\" unvanı verdi",
   "tur": "siyaset",
@@ -2979,7 +2979,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "ay",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: Tiansheng 1 6. ay ilk günü = 1023-06-21 (Gregoryen 1023-06-27)."
  },
- { "kimlik":"m-005296", "odak_yer":["Pekin"], 
+ { "kimlik":"m-005296","toprak":true,  "odak_yer":["Pekin"], 
   "t": "1116-01-01",
   "b": "Gao Yongchang Liao’nun Doğu Başkenti Liaoyang’da ayaklandı",
   "tur": "isyan",
@@ -3000,7 +3000,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Ay/gün yok (artık ay: Jin takvimi); YYYY-01-01 kuralı. Sonuç 5. ay (bkz. sınır maddesi 1116-06-12)."
  },
- { "kimlik":"m-000712", "odak_yer":["Çongqing"], 
+ { "kimlik":"m-000712","toprak":true,  "odak_yer":["Çongqing"], 
   "t": "-0315-01-01",
   "b": "Qin, Shu'yu yıkıp Ba'yı da ilhak etti",
   "tur": "son",
@@ -3020,7 +3020,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "MÖ 316 → astronomik -0315. Ba'nın yıkılışı bu sayfalarda Hu Sanxing'in Huayang guo zhi notundan gelir (kitap açılmadı)."
  },
- { "kimlik":"m-000466", "odak_yer":["Çongqing"], 
+ { "kimlik":"m-000466","toprak":false,  "odak_yer":["Çongqing"], 
   "t": "-0702-01-01",
   "b": "Ba (巴子) Chu'ya elçi gönderip Deng ile dostluk istedi",
   "tur": "ittifak",
@@ -3040,7 +3040,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Astronomik yıl: MÖ 703 → -0702. Kuruluş tarihi bulunamadı."
  },
- { "kimlik":"m-003552", "odak_yer":["Dali"], 
+ { "kimlik":"m-003552","toprak":true,  "odak_yer":["Dali"], 
   "t": "0928-01-01",
   "b": "Zhao Shanzheng Dali'de Da Tianxing devletini ilan etti",
   "tur": "kurulus",
@@ -3060,7 +3060,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Yıl: 滇載記/讀史方輿紀要/萬曆雲南通志üçü Tiancheng 3 (928) der; 萬曆雲南通志 ayrıca Tiancheng 1 (926)'da Zheng Long'un öldürülüp Zhao'nun dikildiğini söyler (devlet adı 3. yılda). Kaynaklar Ming-Qing derlemesidir."
  },
- { "kimlik":"m-003560", "odak_yer":["Dali"], 
+ { "kimlik":"m-003560","toprak":true,  "odak_yer":["Dali"], 
   "t": "0929-01-01",
   "b": "Yang Ganzhen Zhao Shanzheng'i devirdi; Da Tianxing sona erdi",
   "tur": "son",
@@ -3080,7 +3080,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "Sonraki Tang Mingzong Tiancheng 4. yıl (929); gün yok",
   "kesinlik": "yil"
  },
- { kimlik:"m-003561", odak_yer:["Dali"],
+ { kimlik:"m-003561","toprak":true,  odak_yer:["Dali"],
   "t": "0929-01-01",
   "b": "Yang Ganzhen Da Yining devletini kurdu",
   "tur": "kurulus",
@@ -3100,7 +3100,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Aynı olayı 讀史方輿紀要「明年稱大義寧」 da 929 verir."
  },
- { "kimlik":"m-003602", "odak_yer":["Luoyang"], 
+ { "kimlik":"m-003602","toprak":true,  "odak_yer":["Luoyang"], 
   "t": "0934-03-16",
   "b": "Meng Zhixiang Chengdu'da imparator ilan etti: Sonraki Shu",
   "tur": "kurulus",
@@ -3122,7 +3122,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Künye iskeleti 934-01-01 (yıl) diyor; Zizhi tongjian 278 günü 己巳 verir: 十二月癸卯朔 (933-12-20) + 閏正月 hizasıyla 934-03-16. 閏月 ay hizası kaynakta açık yazılmadığı için hesap: BEYAN — alternatif 己巳 934-01-15 (閏月 öncesi) bu ay aralığına düşmez.",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 己巳 → Jülyen 0934-03-16 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0934-03-21; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003615", "odak_yer":["Tonghai"], 
+ { "kimlik":"m-003615","toprak":false,  "odak_yer":["Tonghai"], 
   "t": "0936-01-01",
   "b": "Tonghai valisi Duan Siping Yang Ganzhen'e karşı harekete geçti",
   "tur": "isyan",
@@ -3143,7 +3143,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "滇略「天福元年通海節度使段思平討楊干貞，干貞走死」; 南詔野史「後晉髙祖丙申天福元年，干貞索捕思平」. Yang'ın ölümü ile devletin sonu arasındaki süre kaynaklarda belirsizdir."
  },
- { "kimlik":"m-003628", "odak_yer":["Datong"], 
+ { "kimlik":"m-003628","toprak":true,  "odak_yer":["Datong"], 
   "t": "0936-11-28",
   "b": "Shi Jingtang Kitan'a on altı vilayeti bıraktı",
   "tur": "antlasma",
@@ -3165,7 +3165,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "丁酉 = 936-11-28 JDN hesabı (Gregoryen 936-12-03). Youzhou/Yunzhou için atlas yerleşim kaydı olmadığı için tur toprak değil «antlasma».",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 丁酉 → Jülyen 0936-11-28 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0936-12-03; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003633", "odak_yer":["Dali"], 
+ { "kimlik":"m-003633","toprak":true,  "odak_yer":["Dali"], 
   "t": "0937-01-01",
   "b": "Duan Siping Dali Krallığı'nı kurdu; Da Yining sona erdi",
   "tur": "son",
@@ -3186,7 +3186,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Dali künyesinin kuruluş maddesi (937-01-01) ile aynı olay; burada Da Yining'in sonu."
  },
- { "kimlik":"m-003637", "odak_yer":["Luoyang"], 
+ { "kimlik":"m-003637","toprak":true,  "odak_yer":["Luoyang"], 
   "t": "0937-01-11",
   "b": "Sonraki Tang'ın son imparatoru Luoyang'da kendini yaktı; Shi Jingtang yönetimi devraldı",
   "tur": "son",
@@ -3208,7 +3208,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Atlas künyesi sonraki-tang t=0936-01-01 ve CIN_RAPOR2 sonraki-tang t=937-01-11 hesaplar: düzeltme ÖNERİLİR (sonraki-tang-5hanedan künyesi bu kümenin değil).",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 辛巳 → Jülyen 0937-01-11 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0937-01-16; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003643", "odak_yer":["Luoyang","Kaifeng"], 
+ { "kimlik":"m-003643","toprak":false,  "odak_yer":["Luoyang","Kaifeng"], 
   "t": "0938-11-01",
   "b": "Sonraki Jin başkenti Kaifeng'e taşıdı: Kaifeng «Doğu Başkent», Luoyang «Batı Başkent»",
   "tur": "siyaset",
@@ -3229,7 +3229,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "tur:\"siyaset\" mevcut dosyalarda kullanılıyor (şartname sözlüğünde yok).",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 庚辰 → Jülyen 0938-11-01 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0938-11-06; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003710", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-003710","toprak":true,  "odak_yer":["Kaifeng"], 
   "t": "0947-01-10",
   "b": "Kitanlar Sonraki Jin'i yıktı: Zhang Yanze Kaifeng'e girdi",
   "tur": "isgal",
@@ -3251,7 +3251,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "İKİ GÜN VAR (beyan): Xin Wudai 9 «壬申…契丹滅晉» = 947-01-10 (ay başı 丁巳朔 = 946-12-26 ile örtüşür); Zizhi tongjian 286 Liao imparatorunun şehre girişini 開運四年 正月丁亥朔 = 947-01-25 verir. Sahiplik değişim günü olarak Xin Wudai'nin «Jin'in yok oluşu» günü seçildi.",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 壬申 → Jülyen 0947-01-10 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0947-01-15; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003714", "odak_yer":["Taiyuan"], 
+ { "kimlik":"m-003714","toprak":true,  "odak_yer":["Taiyuan"], 
   "t": "0947-03-10",
   "b": "Liu Zhiyuan Taiyuan'da imparator ilan etti: Sonraki Han",
   "tur": "kurulus",
@@ -3272,7 +3272,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Künye iskeletindeki «0947-01-01 kurulus» günsüzdür; 辛未 = 947-03-10 (girdi f ile aynı).",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 辛未 → Jülyen 0947-03-10 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0947-03-15; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003717", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-003717","toprak":false,  "odak_yer":["Kaifeng"], 
   "t": "0947-07-05",
   "b": "Liu Zhiyuan ülke adını «Han» yaptı; Kaifeng yeniden «Doğu Başkent»",
   "tur": "siyaset",
@@ -3293,7 +3293,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Kaifeng'e giriş günü 甲子 = 947-07-01 sinir dosyasında.",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 戊辰 → Jülyen 0947-07-05 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0947-07-10; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003744", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-003744","toprak":true,  "odak_yer":["Kaifeng"], 
   "t": "0951-02-13",
   "b": "Guo Wei Kaifeng'de imparator ilan etti: Sonraki Zhou",
   "tur": "kurulus",
@@ -3315,7 +3315,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Künye iskeleti «gün kaynakta kesin değil» diyor; 丁卯 = 951-02-13 JDN hesabıyla bulundu (girdi f ile aynı).",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 丁卯 → Jülyen 0951-02-13 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0951-02-18; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003779", "odak_yer":["Datong"], 
+ { "kimlik":"m-003779","toprak":true,  "odak_yer":["Datong"], 
   "t": "0959-04-08",
   "b": "Zhou Shizong Kitan'ın elindeki Hebei sınır geçitlerini aldı (Waqiao, Yijin, Ningzhou, Yingzhou)",
   "tur": "savas",
@@ -3337,7 +3337,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Günler: 壬辰 = 959-03-28, 辛丑 = 04-06, 癸卯 = 04-08, 五月乙巳朔 = 04-10 (ay hizası: 五月朔 乙巳). Atlas yerleşim kaydı olmadığı için tur toprak-kazanc değil «savas»; madde tarihi Waqiao günü.",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 癸卯 → Jülyen 0959-04-08 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0959-04-13; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003783", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-003783","toprak":true,  "odak_yer":["Kaifeng"], 
   "t": "0960-02-03",
   "b": "Sonraki Zhou çocuk imparatoru tahttan çekildi; Song kuruldu",
   "tur": "son",
@@ -3359,7 +3359,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Künye t=960-02-04 (Song kuruluş günü); çocuk imparatorun tahttan çekilmesi 甲辰 = 960-02-03 (ertesi 乙巳). ±1 gün çelişkisi değil: iki ayrı olay.",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 甲辰 → Jülyen 0960-02-03 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0960-02-08; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003836", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-003836","toprak":true,  "odak_yer":["Kaifeng"], 
   "t": "0965-02-06",
   "b": "Song ordusu Jiange Geçidi'ni aldı; Shu'nun savunması çöktü",
   "tur": "savas",
@@ -3381,7 +3381,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "癸酉朔 = 965-02-05 ve 乙酉 = 965-02-17 JDN hesabı.",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 甲戌 → Jülyen 0965-02-06 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0965-02-11; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003838", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-003838","toprak":true,  "odak_yer":["Kaifeng"], 
   "t": "0965-02-17",
   "b": "Meng Chang Song'a teslim oldu; Sonraki Shu sona erdi",
   "tur": "son",
@@ -3403,7 +3403,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Künye t=0965-01-01 (yıl); gün kaynaklarla 乙酉 = 965-02-17.",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 乙酉 → Jülyen 0965-02-17 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0965-02-22; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003882", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-003882","toprak":false,  "odak_yer":["Kaifeng"], 
   "t": "0970-01-01",
   "b": "Dingan kralı Lie Wanhua Çürçetler aracılığıyla Song'a bağlılık mektubu gönderdi",
   "tur": "ittifak",
@@ -3424,7 +3424,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Song shi 491 kuruluş yılı vermez; ms1 künyesindeki f=0938 bu sayfada doğrulanmadı — 970 ilk tarihli tanıktır."
  },
- { "kimlik":"m-003922", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-003922","toprak":true,  "odak_yer":["Kaifeng"], 
   "t": "0976-01-01",
   "b": "Song ordusu Jinling'i aldı; Güney Tang sona erdi",
   "tur": "son",
@@ -3446,7 +3446,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Künye t=0975-01-01 bir yıl erken: 開寶八年十一月乙未 = 976-01-01 (Jülyen). 十月己亥朔 = 975-11-06 ile ay hizası sınandı.",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 乙未 → Jülyen 0976-01-01 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0976-01-06; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003942", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-003942","toprak":true,  "odak_yer":["Kaifeng"], 
   "t": "0978-06-09",
   "b": "Wuyue kralı Qian Chu Zhejiang vilayetlerini Song'a bıraktı",
   "tur": "birlesme",
@@ -3468,7 +3468,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Güney Song'un 1127'de Hangzhou'yu başkent yapması ayrı bir olay.",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 乙酉 → Jülyen 0978-06-09 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0978-06-14; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003954", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-003954","toprak":true,  "odak_yer":["Kaifeng"], 
   "t": "0979-06-03",
   "b": "Liu Jiyuan Song'a teslim oldu; Kuzey Han sona erdi",
   "tur": "son",
@@ -3490,7 +3490,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Künye t=0979-01-01 yıl düzeyinde; gün 甲申 = 979-06-03.",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 甲申 → Jülyen 0979-06-03 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0979-06-08; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003955", "odak_yer":["Taiyuan"], 
+ { "kimlik":"m-003955","toprak":true,  "odak_yer":["Taiyuan"], 
   "t": "0979-06-15",
   "b": "Song, Taiyuan şehrini yaktı ve halkı Yuci'deki yeni Bingzhou'ya taşıdı",
   "tur": "isgal",
@@ -3512,7 +3512,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Surların yıkımı: Song shi 4, Taiping Xingguo 5. yıl (980): 「夏四月癸未，……壅汾河晉祠水灌太原，隳其故城。」 Taiyuan yerleşiminin ESKİ noktası yıkıldı; atlas noktası (37.870, 112.548) bugünkü Taiyuan'dır ve Song Yangqu/Pingjin kurulumuna (982) yakındır — sahiplik zinciri Song'a geçişle kesintisiz yazıldı.",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 丙申 → Jülyen 0979-06-15 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0979-06-20; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003968", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-003968","toprak":false,  "odak_yer":["Kaifeng"], 
   "t": "0981-01-01",
   "b": "Dingan kralı Wu Xuanming Song'dan Kitan'a karşı destek istedi",
   "tur": "ittifak",
@@ -3533,7 +3533,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Metinde yıl «太平興國中…六年»; 太平興國 6 = 981."
  },
- { "kimlik":"m-004014", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-004014","toprak":false,  "odak_yer":["Kaifeng"], 
   "t": "0989-01-01",
   "b": "Dingan prensi Çürçet elçisiyle Song'a at ve ok gönderdi",
   "tur": "ittifak",
@@ -3553,7 +3553,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "Duangong 2. yıl (989); gün yok",
   "kesinlik": "yil"
  },
- { kimlik:"m-004305", odak_yer:["Yinchuan (Ningxia)"],
+ { kimlik:"m-004305","toprak":false,  odak_yer:["Yinchuan (Ningxia)"],
   "t": "1023-01-01",
   "b": "Li Deming Huaiyuan Garnizonu'nu Xingzhou yapıp merkezini oraya taşıdı",
   "tur": "siyaset",
@@ -3571,7 +3571,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Xia devleti 1038'de başlar (künye f). Xingqing'in 1023-1038 sahibi Li Deming'in «Xia Prensi» yönetimidir; künye f genişletme önerisi RAPOR'da."
  },
- { "kimlik":"m-004821", "odak_yer":["Dali"], 
+ { "kimlik":"m-004821","toprak":false,  "odak_yer":["Dali"], 
   "t": "1076-01-01",
   "b": "Dali, Song'a ilk haraç heyetini gönderdi",
   "tur": "ittifak",
@@ -3592,7 +3592,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Mevcut künye iskeleti 982 haraç ilişkisini anar; Song shi 488 en erken tarihli Song kaydı olarak 1076'yı verir — iki kayıt çelişmez, ikisi de yıl düzeyindedir."
  },
- { "kimlik":"m-005106", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-005106","toprak":true,  "odak_yer":["Kaifeng"], 
   "t": "1099-10-06",
   "b": "Song ordusu Qingtang'ı aldı; Longza teslim oldu (kısa süreli işgal)",
   "tur": "isgal",
@@ -3614,7 +3614,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Mevcut künye iskeleti 1099 işgal, 1102 ilhak ve t=1104-01-01 verir; Song shi 18/19/492'ye göre kalıcı Song hâkimiyeti 1104'tedir (aşağıdaki iki madde).",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 己未 → Jülyen 1099-10-06 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 1099-10-12; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-005191", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-005191","toprak":true,  "odak_yer":["Kaifeng"], 
   "t": "1104-05-08",
   "b": "Song Qingtang'ı yeniden aldı; Tsongkha sona erdi",
   "tur": "son",
@@ -3636,7 +3636,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Künye iskeleti t=1104-01-01 yıl düzeyinde, 1102 ilhak maddesi Song shi ile örtüşmez (kaynakta 1102 yok; 崇寧元年 yalnız bir ölüm kaydı). Gün 乙卯 = 1104-05-08 (ay hizası: 五月甲申 = 1104-06-06 ile sınandı).",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 乙卯 → Jülyen 1104-05-08 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 1104-05-15; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-005193", "odak_yer":["Xining"], 
+ { "kimlik":"m-005193","toprak":false,  "odak_yer":["Xining"], 
   "t": "1104-06-06",
   "b": "Shanzhou (Qingtang) «Xining» adını aldı",
   "tur": "siyaset",
@@ -3656,7 +3656,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 甲申 → Jülyen 1104-06-06 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 1104-06-13; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-005304", "odak_yer":["Dali"], 
+ { "kimlik":"m-005304","toprak":false,  "odak_yer":["Dali"], 
   "t": "1117-01-01",
   "b": "Song, Duan Heyu'yu «Dali Kralı ve Yunnan askeri valisi» olarak tanıdı",
   "tur": "antlasma",
@@ -3677,7 +3677,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Çin ay-güneş takvimi: 2. ayın Jülyen karşılığı ay başı bilinmediği için YYYY-01-01 + beyan (yıl hassasiyeti)."
  },
- { "kimlik":"m-005417", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-005417","toprak":true,  "odak_yer":["Kaifeng"], 
   "t": "1127-04-20",
   "b": "Jin, Zhang Bangchang'ı Kaifeng'de «Da Chu» imparatoru ilan etti",
   "tur": "kurulus",
@@ -3699,7 +3699,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "MS1 künyesindeki f=1127-03-01 «ay» düzeyinde ve lunar 3. ayı Jülyen mart sanıyor; ganzhi→Jülyen hesabında 3. ay başı (辛卯朔) 1127-04-14, 丁酉 = 1127-04-20. Ay hizası, Gaozong'un 庚寅 = 1127-06-12 günüyle sınandı.",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 丁酉 → Jülyen 1127-04-20 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 1127-04-27; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-005420", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-005420","toprak":true,  "odak_yer":["Kaifeng"], 
   "t": "1127-05-16",
   "b": "Zhang Bangchang, Yuanyou İmparatoriçesi'ni Song İmparatoriçe Anası ilan ederek Chu imparatorluğunu bıraktı",
   "tur": "son",
@@ -3721,7 +3721,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Song shi 475 Li Gang metni «異姓建邦四十餘日» der (ay-hesabı); gün hesabıyla 04-20→05-16 = 26 gün — iki ifade çelişir; seçilen son günü Gaozong ben ji'deki 癸亥 (邦昌尊元祐皇后為宋太后) tarihine dayanır, 06-12 (Gaozong tahta çıkışı) bitiş olarak ALINMADI.",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 癸亥 → Jülyen 1127-05-16 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 1127-05-23; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-005421", "odak_yer":["Kang"], 
+ { "kimlik":"m-005421","toprak":true,  "odak_yer":["Kang"], 
   "t": "1127-06-12",
   "b": "Kang Wang Zhao Gou Nanjing'de (Yingtianfu) tahta çıktı: Güney Song",
   "tur": "hukumdar",
@@ -3742,7 +3742,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Yer alanı, madde Kaifeng'deki kriz sürecinin parçası olduğu için Kaifeng; olay yeri Yingtianfu (Song Nanjing, bugünkü Shangqiu).",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 庚寅 → Jülyen 1127-06-12 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 1127-06-19; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-005468", "odak_yer":["Pekin"], 
+ { "kimlik":"m-005468","toprak":true,  "odak_yer":["Pekin"], 
   "t": "1130-09-01",
   "b": "Jin, Liu Yu'yu «Da Qi» imparatoru olarak atadı; başkent Daming",
   "tur": "kurulus",
@@ -3764,7 +3764,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Ay hizası Song shi 26'daki ay başlarından kuruldu (建炎四年 正月甲辰朔=1130-02-10; 六月辛未朔, 八月辛未朔 ⇒ 七月朔 辛丑 = 1130-08-06; 丁卯 = 7. ayın 27. günü). MS1 künyesi yalnız f=1130-01-01 verir.",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 丁卯 → Jülyen 1130-09-01 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 1130-09-08; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-005471", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-005471","toprak":false,  "odak_yer":["Kaifeng"], 
   "t": "1130-10-12",
   "b": "Liu Yu Daming'de Qi tahtına oturdu",
   "tur": "hukumdar",
@@ -3785,7 +3785,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "九月朔=辛丑 (1130-10-05) varsayımı 8. ayın 辛未朔 + 30 gün; 戊申 = 9. ayın 8. günü = 1130-10-12.",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 戊申 → Jülyen 1130-10-12 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 1130-10-19; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-005490", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-005490","toprak":false,  "odak_yer":["Kaifeng"], 
   "t": "1132-04-22",
   "b": "Liu Yu başkenti Daming'den Kaifeng'e taşıdı",
   "tur": "baskent",
@@ -3806,7 +3806,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "tur:\"baskent\" mevcut kronoloji dosyalarında kullanılıyor (şartname sözlüğünde yok) — yeni tür önerisi olarak raporlandı.",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 丙寅 → Jülyen 1132-04-22 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 1132-04-29; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-005552", "odak_yer":["Pekin"], 
+ { "kimlik":"m-005552","toprak":true,  "odak_yer":["Pekin"], 
   "t": "1138-01-02",
   "b": "Jin, Qi devletini kaldırdı; Liu Yu «Shu Prensi» oldu",
   "tur": "son",
@@ -3828,7 +3828,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Song shi 28 (本紀) 丁未 = 1138-01-02; Song shi 475 (傳) 丙午 = 1138-01-01 — bir gün çelişki, 本紀 tercih edildi. Jin shi 77 yılı «天會十五年» (1137) verir; ay-güneş 11. ayı Jülyen 1138 başına denk gelir. MS1 künyesi t=1137-01-01 yıl düzeyinde ve bu nedenle bir yıl erken kalıyor. 11. ay hizası: 十月朔 庚寅 = 1137-10-17 (Song shi 28), 閏10 ay arası.",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 丁未 → Jülyen 1138-01-02 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 1138-01-09; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-006877", "odak_yer":["Karakurum"], 
+ { "kimlik":"m-006877","toprak":false,  "odak_yer":["Karakurum"], 
   "t": "1233-01-01",
   "b": "Moğollar Güyük ve Alçıday komutasında Doğu Xia'ya sefer açtı",
   "tur": "savas",
@@ -3849,7 +3849,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Künye t=1233-01-01 ile örtüşür; ay-güneş ayı Jülyen ay başı kaynakta olmadığı için yıl hassasiyeti."
  },
- { "kimlik":"m-007190",
+ { "kimlik":"m-007190","toprak":false, 
   "t": "1253-01-01",
   "b": "Phagpa, 15 yaşında Kubilay ile görüştü",
   "tur": "ittifak",
@@ -3867,7 +3867,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Yuan shi 202'de Phagpa 15 yaşında («年十有五»); mekân «潛邸» (Kubilay'ın gizli konağı) genel olarak verilir, kaynakta il adı yok."
  },
- { "kimlik":"m-007208", "odak_yer":["Dali"], 
+ { "kimlik":"m-007208","toprak":true,  "odak_yer":["Dali"], 
   "t": "1254-01-02",
   "b": "Moğollar Dali şehrini aldı; Duan hanedanı Moğol hâkimiyetine girdi",
   "tur": "son",
@@ -3889,7 +3889,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Yuan shi 4'teki ay başları Song takvimiyle (寶祐元年 十月丙午朔, 十一月丙子朔) sınandı: 九月壬寅 = 十月朔−4, 十二月丙辰 = 十二月朔 (乙巳)+11 → 1254-01-02. Mevcut künye t=1253-01-01 (yıl) 1254-01-02'ye düzeltilmeli. Yuan shi'nin Mogol takvimi ile Song takvimi arasında ±1 gün fark olabilir.",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 丙辰 → Jülyen 1254-01-02 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 1254-01-09; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-007330", "odak_yer":["Pekin"], 
+ { "kimlik":"m-007330","toprak":false,  "odak_yer":["Pekin"], 
   "t": "1260-01-01",
   "b": "Kubilay Phagpa'ya «Devlet Hocası» unvanı ve mühür verdi",
   "tur": "hukumdar",
@@ -3910,7 +3910,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Künye iskeleti Dishi (İmparatorluk Hocası) için 1270 verir; bu madde daha erken Guoshi unvanıdır."
  },
- { "kimlik":"m-001661", "odak_yer":["Asuka"], 
+ { "kimlik":"m-001661","toprak":true,  "odak_yer":["Asuka"], 
   "t": "0528-12-07",
   "b": "Yamato ordusu Chikushi hükümdarı Iwai'yi Mii'de yenip öldürdü",
   "tur": "savas",
@@ -3931,7 +3931,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Mevcut 0527-01-01 «Iwai isyanı» maddesi (yıl hassasiyeti) isyanın başlangıcıdır; bu madde sonuç gününü ekler. Nihon Shoki Yamato sarayının sonradan derlenmiş (720) resmî kroniğidir; Iwai olayının Nihon Shoki dışında çağdaş yazılı kaynağı yoktur.",
   "ic_not_takvim": "Kaynaktaki sexagenary gün işareti (甲子) ile ay başı (ortalama yeniay hesabı: 528-11-27, ±1) kesiştirilerek Jülyen 528-12-07 bulundu (gün indeksi=(JDN+49)%60, 2000-01-01=戊午 ile sınandı; aynı ayın başka günleriyle iç tutarlılık denetlendi)."
  },
- { "kimlik":"m-001699", "odak_yer":["Hakata"], 
+ { "kimlik":"m-001699","toprak":false,  "odak_yer":["Hakata"], 
   "t": "0536-06-05",
   "b": "Senka: Chikushi'de Nanotsu (Hakata) limanına devlet ambarı yapılması emri",
   "tur": "siyaset",
@@ -3952,7 +3952,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Nanotsu = Hakata limanı özdeşleştirmesi tarihçilikte yaygındır ama bu oturumda ayrı akademik kaynakla açılmadı (atıf). Senka yılı «太歳丙辰» ibaresiyle 536 olarak kaynağın kendisinden doğrulandı.",
   "ic_not_takvim": "Kaynaktaki sexagenary gün işareti (辛丑 (ay başı)) ile ay başı (ortalama yeniay hesabı: 536-06-05, ±1) kesiştirilerek Jülyen 536-06-05 bulundu (gün indeksi=(JDN+49)%60, 2000-01-01=戊午 ile sınandı; aynı ayın başka günleriyle iç tutarlılık denetlendi)."
  },
- { "kimlik":"m-001899", "odak_yer":["Asuka"], 
+ { "kimlik":"m-001899","toprak":false,  "odak_yer":["Asuka"], 
   "t": "0604-05-06",
   "b": "Prens Shōtoku on yedi maddelik Anayasa'yı yazdı",
   "tur": "siyaset",
@@ -3973,7 +3973,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Mevcut 0604-01-01 maddesinin gün hassasiyetli doğrulaması. Anayasa metninin Shōtoku'ya ait olup olmadığı modern tarihçilikte tartışmalıdır (Nihon Shoki derlemesi 720); kaynak yalnız Nihon Shoki'nin anlatısıdır.",
   "ic_not_takvim": "Kaynaktaki sexagenary gün işareti (戊辰) ile ay başı (ortalama yeniay hesabı: 604-05-04, ±1) kesiştirilerek Jülyen 604-05-06 bulundu (gün indeksi=(JDN+49)%60, 2000-01-01=戊午 ile sınandı; aynı ayın başka günleriyle iç tutarlılık denetlendi)."
  },
- { "kimlik":"m-002181", "odak_yer":["Asuka"], 
+ { "kimlik":"m-002181","toprak":false,  "odak_yer":["Asuka"], 
   "t": "0645-07-10",
   "b": "Nakano Ōe ve Nakatomi Kamatari Soga no Iruka'yı saray huzurunda öldürdü",
   "tur": "siyaset",
@@ -3994,7 +3994,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Mevcut 0645-01-01 «darbe» maddesinin gün hassasiyetli doğrulaması. Emishi'nin ölümü ertesi gün (645-07-11).",
   "ic_not_takvim": "Kaynaktaki sexagenary gün işareti (丁酉 (ay başı)+11 gün = 戊申) ile ay başı (ortalama yeniay hesabı: 645-06-30; gün işaretine göre 06-29, ±1) kesiştirilerek Jülyen 645-07-10 bulundu (gün indeksi=(JDN+49)%60, 2000-01-01=戊午 ile sınandı; aynı ayın başka günleriyle iç tutarlılık denetlendi)."
  },
- { "kimlik":"m-002188", "odak_yer":["Asuka"], 
+ { "kimlik":"m-002188","toprak":false,  "odak_yer":["Asuka"], 
   "t": "0646-01-01",
   "b": "Kōtoku sarayı Naniwa Nagara Toyosaki'ye taşıdı",
   "tur": "baskent",
@@ -4015,7 +4015,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Jülyen karşılığı 646-01-01 tesadüfen yıl başına düşer; kaynakta gün işareti ve ay başı (乙未朔) birlikte verildiği için «gün» hassasiyetidir.",
   "ic_not_takvim": "Kaynaktaki sexagenary gün işareti (癸卯 = 乙未朔 + 8 gün) ile ay başı (ortalama yeniay hesabı: 645-12-24, ±1) kesiştirilerek Jülyen 646-01-01 bulundu (gün indeksi=(JDN+49)%60, 2000-01-01=戊午 ile sınandı; aynı ayın başka günleriyle iç tutarlılık denetlendi)."
  },
- { "kimlik":"m-002191", "odak_yer":["Asuka"], 
+ { "kimlik":"m-002191","toprak":false,  "odak_yer":["Asuka"], 
   "t": "0646-01-22",
   "b": "Taika'nın 2. yılında Reform Fermanı (Kaishin no mikotonori) ilan edildi",
   "tur": "siyaset",
@@ -4036,7 +4036,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Fermanın metni Nihon Shoki'de sonradan düzenlenmiş olabilir (Taihō-sonrası idari terimler); gün işareti kaynaktadır.",
   "ic_not_takvim": "Kaynaktaki sexagenary gün işareti (甲子 (ay başı)) ile ay başı (ortalama yeniay hesabı: 646-01-22, ±1) kesiştirilerek Jülyen 646-01-22 bulundu (gün indeksi=(JDN+49)%60, 2000-01-01=戊午 ile sınandı; aynı ayın başka günleriyle iç tutarlılık denetlendi)."
  },
- { "kimlik":"m-002441", "odak_yer":["Nara"], 
+ { "kimlik":"m-002441","toprak":false,  "odak_yer":["Nara"], 
   "t": "0710-04-13",
   "b": "İmparatoriçe Genmei sarayı Heijō-kyō'ya (Nara) taşıdı",
   "tur": "baskent",
@@ -4057,7 +4057,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Mevcut 0710-01-01 ve 0710-01-01 «baskent» maddelerinin gün düzeltmesi: 710-04-13. Ayın kaç olduğunu kaynak ayrıca yazmaz; Jülyen gün işaretten bulundu (3. ayın 辛酉 günü).",
   "ic_not_takvim": "Kaynaktaki sexagenary gün işareti (辛酉 (3. ay içi; ≈ 10. gün)) ile ay başı (ortalama yeniay hesabı: 710-04-04, ±1) kesiştirilerek Jülyen 710-04-13 bulundu (gün indeksi=(JDN+49)%60, 2000-01-01=戊午 ile sınandı; aynı ayın başka günleriyle iç tutarlılık denetlendi)."
  },
- { "kimlik":"m-002571", "odak_yer":["Nara"], 
+ { "kimlik":"m-002571","toprak":false,  "odak_yer":["Nara"], 
   "t": "0743-11-06",
   "b": "Shōmu Büyük Buda (Rushana) heykeli yapım fermanını yayımladı",
   "tur": "siyaset",
@@ -4078,7 +4078,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Mevcut 0752-01-01 «göz açma töreni» maddesinden ayrı olay (yapım fermanı). Ferman Shigaraki sarayında yayımlandı; heykel sonradan Nara'ya taşındı.",
   "ic_not_takvim": "Kaynaktaki sexagenary gün işareti (辛巳 = 10. ay 15. gün) ile ay başı (ortalama yeniay hesabı: 743-10-23, ±1) kesiştirilerek Jülyen 743-11-06 bulundu (gün indeksi=(JDN+49)%60, 2000-01-01=戊午 ile sınandı; aynı ayın başka günleriyle iç tutarlılık denetlendi)."
  },
- { "kimlik":"m-002736", "odak_yer":["Nara"], 
+ { "kimlik":"m-002736","toprak":false,  "odak_yer":["Nara"], 
   "t": "0764-10-10",
   "b": "Fujiwara no Nakamaro (Emi no Oshikatsu) isyanı ortaya çıktı",
   "tur": "isyan",
@@ -4098,7 +4098,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not_takvim": "Kaynaktaki sexagenary gün işareti (乙巳 = 9. ay 11. gün) ile ay başı (ortalama yeniay hesabı: 764-09-30, ±1) kesiştirilerek Jülyen 764-10-10 bulundu (gün indeksi=(JDN+49)%60, 2000-01-01=戊午 ile sınandı; aynı ayın başka günleriyle iç tutarlılık denetlendi)."
  },
- { "kimlik":"m-002737", "odak_yer":["Nara"], 
+ { "kimlik":"m-002737","toprak":false,  "odak_yer":["Nara"], 
   "t": "0764-10-17",
   "b": "Oshikatsu Ōmi'de öldürüldü, isyan bastırıldı",
   "tur": "isyan",
@@ -4118,7 +4118,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not_takvim": "Kaynaktaki sexagenary gün işareti (壬子 = 9. ay 18. gün) ile ay başı (ortalama yeniay hesabı: 764-09-30, ±1) kesiştirilerek Jülyen 764-10-17 bulundu (gün indeksi=(JDN+49)%60, 2000-01-01=戊午 ile sınandı; aynı ayın başka günleriyle iç tutarlılık denetlendi)."
  },
- { "kimlik":"m-002784", "odak_yer":["Nara"], 
+ { "kimlik":"m-002784","toprak":false,  "odak_yer":["Nara"], 
   "t": "0784-12-27",
   "b": "Kammu sarayı Nara'dan Nagaoka-kyō'ya taşıdı",
   "tur": "baskent",
@@ -4139,7 +4139,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "KOJA_RAPOR2 madde 4: Nagaoka (784-794) ayrı polity/dönem mi sorusu Emre kararıdır; bu madde yalnız taşınma gününü verir. Nagaoka-kyō atlasta yerleşim kaydı olmadığından sinir maddesi yazılmadı.",
   "ic_not_takvim": "Kaynaktaki sexagenary gün işareti (戊申 = 戊戌朔 + 10) ile ay başı (ortalama yeniay hesabı: 784-12-17, ±1) kesiştirilerek Jülyen 784-12-27 bulundu (gün indeksi=(JDN+49)%60, 2000-01-01=戊午 ile sınandı; aynı ayın başka günleriyle iç tutarlılık denetlendi)."
  },
- { "kimlik":"m-002808", "odak_yer":["Kyoto"], 
+ { "kimlik":"m-002808","toprak":false,  "odak_yer":["Kyoto"], 
   "t": "0794-11-18",
   "b": "Kammu sarayı Heian-kyō'ya (Kyoto) taşıdı; Heian dönemi başladı",
   "tur": "baskent",
@@ -4160,7 +4160,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Mevcut 0794-01-01 maddesinin gün düzeltmesi. Aynı kaynakta 794-12-04 (11. ay 丁丑) «Heian-kyō» adı verildi.",
   "ic_not_takvim": "Kaynaktaki sexagenary gün işareti (辛酉 (10. ay içi; ≈ 21-22. gün)) ile ay başı (ortalama yeniay hesabı: 794-10-29, ±1) kesiştirilerek Jülyen 794-11-18 bulundu (gün indeksi=(JDN+49)%60, 2000-01-01=戊午 ile sınandı; aynı ayın başka günleriyle iç tutarlılık denetlendi)."
  },
- { "kimlik":"m-002809", "odak_yer":["Kyoto"], 
+ { "kimlik":"m-002809","toprak":false,  "odak_yer":["Kyoto"], 
   "t": "0794-12-04",
   "b": "Yamashiro eyaletinin adı değişti, yeni başkent «Heian-kyō» adını aldı",
   "tur": "siyaset",
@@ -4180,7 +4180,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not_takvim": "Kaynaktaki sexagenary gün işareti (丁丑 (11. ay içi; 11. ay 辛未 = 794-11-28)) ile ay başı (ortalama yeniay hesabı: 794-11-27, ±1) kesiştirilerek Jülyen 794-12-04 bulundu (gün indeksi=(JDN+49)%60, 2000-01-01=戊午 ile sınandı; aynı ayın başka günleriyle iç tutarlılık denetlendi)."
  },
- { "kimlik":"m-003104", "odak_yer":["Kyoto"], 
+ { "kimlik":"m-003104","toprak":false,  "odak_yer":["Kyoto"], 
   "t": "0866-04-28",
   "b": "Ōtenmon Olayı: Heian sarayının Ōtenmon kapısı yandı",
   "tur": "siyaset",
@@ -4201,7 +4201,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Mevcut kayıtlarda bu olay yoktur (858-872 Fujiwara maddesi yıl hassasiyetli). Suçluluk soruşturması Sandai jitsuroku j.13'te (8. ay) kayıtlıdır.",
   "ic_not_takvim": "Kaynaktaki sexagenary gün işareti (乙卯 = 閏3. ay 10. gün (丙午朔=866-04-19)) ile ay başı (ortalama yeniay hesabı: 866-04-19, ±1) kesiştirilerek Jülyen 866-04-28 bulundu (gün indeksi=(JDN+49)%60, 2000-01-01=戊午 ile sınandı; aynı ayın başka günleriyle iç tutarlılık denetlendi)."
  },
- { "kimlik":"m-003105", "odak_yer":["Kyoto"], 
+ { "kimlik":"m-003105","toprak":false,  "odak_yer":["Kyoto"], 
   "t": "0866-10-01",
   "b": "Fujiwara no Yoshifusa fiilen naipliğe (sesshō) getirildi",
   "tur": "hukumdar",
@@ -4222,7 +4222,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Mevcut 0858-01-01 maddesi Yoshifusa hâkimiyetini yıl hassasiyetiyle verir; bu madde naipliğin resmî atanma gününü ekler. «Sesshō» terimi kaynakta geçmez; ifade 攝行天下之政'dir.",
   "ic_not_takvim": "Kaynaktaki sexagenary gün işareti (辛卯 = 癸酉朔 + 18) ile ay başı (ortalama yeniay hesabı: 866-09-13, ±1) kesiştirilerek Jülyen 866-10-01 bulundu (gün indeksi=(JDN+49)%60, 2000-01-01=戊午 ile sınandı; aynı ayın başka günleriyle iç tutarlılık denetlendi)."
  },
- { "kimlik":"m-006036", "odak_yer":["Kamakura"], 
+ { "kimlik":"m-006036","toprak":false,  "odak_yer":["Kamakura"], 
   "t": "1180-11-04",
   "b": "Minamoto no Yoritomo Kamakura'ya girdi",
   "tur": "isyan",
@@ -4243,7 +4243,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "KOJA_RAPOR2 madde 3: Kamakura (şogunluk) f için 1180-11-04 «fiilî», 1185-12-22 «kurumsal» başlangıç öneridir; Emre kararı bekler. Yerleşim zinciri bu madde için de Heian ile açılır (BEYAN: Yoritomo'nun Kantō yönetimi hukuken saray yetkisine dayanıyordu; kamakura künyesi 1185'ten önce yoktur).",
   "ic_not_takvim": "Kaynaktaki sexagenary gün işareti (甲午 = 10. ay 15. gün (ay başı 1180-10-21)) ile ay başı (ortalama yeniay hesabı: 1180-10-21, ±1) kesiştirilerek Jülyen 1180-11-04 bulundu (gün indeksi=(JDN+49)%60, 2000-01-01=戊午 ile sınandı; aynı ayın başka günleriyle iç tutarlılık denetlendi)."
  },
- { "kimlik":"m-006128", "odak_yer":["Kamakura"], 
+ { "kimlik":"m-006128","toprak":false,  "odak_yer":["Kamakura"], 
   "t": "1185-12-22",
   "b": "Yoritomo'ya ülke çapında shugo ve jitō atama yetkisi tanındı",
   "tur": "siyaset",
@@ -4265,7 +4265,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "KOJA_REF.json: heian-japonya t = kamakura f = 1185-12-22 önerisinin kaynak maddesi. Saray bu günden sonra da 1868'e kadar sürer (RAPOR2 madde 2): atlasta Kyoto/Nara/Osaka/Hakata'nın 1185-12-22'den sonraki sahibi «kamakura» yazılması BEYANLI YAKLAŞIKLIKTIR.",
   "ic_not_takvim": "Kaynaktaki sexagenary gün işareti (戊申 = 11. ay 29. gün (ay başı 1185-11-24)) ile ay başı (ortalama yeniay hesabı: 1185-11-24, ±1) kesiştirilerek Jülyen 1185-12-22 bulundu (gün indeksi=(JDN+49)%60, 2000-01-01=戊午 ile sınandı; aynı ayın başka günleriyle iç tutarlılık denetlendi)."
  },
- { "kimlik":"m-003651", "odak_yer":["Kyoto"], 
+ { "kimlik":"m-003651","toprak":true,  "odak_yer":["Kyoto"], 
   "t": "0940-01-01",
   "b": "Masakado Shimotsuke ve Kōzuke valiliklerini ele geçirdi, kendi valilerini atadı",
   "tur": "siyaset",
@@ -4287,7 +4287,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Tengyō 2/12 Jülyen Ocak 940'a düşer (12. ay başı ≈ 940-01-12; 11. gün ≈ 01-22, 15. gün ≈ 01-26, ±1). Gün işareti verilmediğinden ay hassasiyeti: 0940-01-01. Fusō ryakki ham Shōmonki alıntısıdır; Shōmonki'nin kendi metni açılmadı. Aynı satırların başındaki «十二月廿一日» Hitachi çatışması satırı 11. ay yerine yanlış yazılmış görünür; kullanılmadı.",
   "ic_not_takvim": "Mevcut ay-güneş ay numaraları, ayrıntı ay başı ortalama yeniay hesabıyla (940-01-12, 02-11, 03-12) sınandı; 2. ay 8. gün 甲辰 = 940-03-19 çapasıyla tutarlı (aynı kaynak)."
  },
- { "kimlik":"m-003652", "odak_yer":["Kyoto"], 
+ { "kimlik":"m-003652","toprak":false,  "odak_yer":["Kyoto"], 
   "t": "0940-03-19",
   "b": "Sarayın Fujiwara no Tadafumi'yi doğu seferi başkomutanı atayıp kılıç verdi",
   "tur": "siyaset",
@@ -4308,7 +4308,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not_takvim": "Kaynaktaki sexagenary gün işareti (甲辰 = 2. ay 8. gün (2. ay başı 940-03-12; 3/9 乙亥 ile tutarlı)) ile ay başı (ortalama yeniay hesabı: 940-03-12, ±1) kesiştirilerek Jülyen 940-03-19 bulundu (gün indeksi=(JDN+49)%60, 2000-01-01=戊午 ile sınandı; aynı ayın başka günleriyle iç tutarlılık denetlendi)."
  },
- { "kimlik":"m-003654", "odak_yer":["Kyoto"], 
+ { "kimlik":"m-003654","toprak":false,  "odak_yer":["Kyoto"], 
   "t": "0940-03-25",
   "b": "Masakado Taira no Sadamori ve Fujiwara no Hidesato tarafından öldürüldü",
   "tur": "son",
@@ -4330,7 +4330,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Gün, aynı kaynakta 2/8 甲辰 çapasından 6 gün sayılarak bulundu (aynı ay içi sayım); 14. gün için ayrı gün işareti yoktur. Ms1 künyesinin t=0940-03-01 (ay hassasiyeti) bu günle düzeltilebilir.",
   "ic_not_takvim": "Kaynaktaki sexagenary gün işareti (2. ay 14. gün = 甲辰 (2/8) + 6 gün) ile ay başı (ortalama yeniay hesabı: 940-03-12, ±1) kesiştirilerek Jülyen 940-03-25 bulundu (gün indeksi=(JDN+49)%60, 2000-01-01=戊午 ile sınandı; aynı ayın başka günleriyle iç tutarlılık denetlendi)."
  },
- { "kimlik":"m-004555", "odak_yer":["Hiraizumi (Ōshū Fujiwara başkenti)"], 
+ { "kimlik":"m-004555","toprak":false,  "odak_yer":["Hiraizumi (Ōshū Fujiwara başkenti)"], 
   "t": "1051-01-01",
   "b": "Minamoto no Yoriyoshi Mutsu valisi oldu; Abe klanıyla Zenkunen savaşı dönemi başladı",
   "tur": "kurulus",
@@ -4350,7 +4350,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Kaynak aynı sayfada başlangıç için ikinci bir görüş verir (1056/Tenki 4); 1051 «klasik» okuma. Mutsu waki ve Azuma-öncesi birincil belgeler açılmadı. Sözlük/ansiklopedi (Heibonsha, Yamakawa, Britannica Japonya) kaynaklıdır; birincil kronik atıfsız."
  },
- { "kimlik":"m-004608", "odak_yer":["Hiraizumi (Ōshū Fujiwara başkenti)"], 
+ { "kimlik":"m-004608","toprak":false,  "odak_yer":["Hiraizumi (Ōshū Fujiwara başkenti)"], 
   "t": "1057-01-01",
   "b": "Abe no Yoritoki Torinoumi Kalesi'nde savaşta öldü",
   "tur": "savas",
@@ -4370,7 +4370,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Kaynak ay (7. ay) verir; ay-güneş ay numarası Jülyen'e çevrilemediği (gün yok) için YYYY-01-01 + yıl. Sadatō'nun halefliği bu sayfada yazılı değildir; yalnız sonraki kuşak olarak Sadatō'nun Kuriyagawa'da öldüğü kaynakta vardır (aşağı madde)."
  },
- { "kimlik":"m-004658", "odak_yer":["Hiraizumi (Ōshū Fujiwara başkenti)"], 
+ { "kimlik":"m-004658","toprak":true,  "odak_yer":["Hiraizumi (Ōshū Fujiwara başkenti)"], 
   "t": "1062-01-01",
   "b": "Minamoto no Yoriyoshi Kuriyagawa Kalesi'nde Abe Sadatō'yu yendi; Abe yönetimi sona erdi",
   "tur": "son",
@@ -4390,7 +4390,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "ÇELİŞKİ: Sekai Daihyakka 9. ayın 7'si, öteki sözlükler (Nipponica/Kokushi Daijiten türevi ansiklopedi sayfaları, WebSearch özeti) 9/17 yazar; ay-güneş ay numarası Jülyen'e çevrilmediği için gün değil YIL hassasiyeti kullanıldı. Mutsu waki açılmadı."
  },
- { "kimlik":"m-001753", "odak_yer":["Pungnaptoseong (Wiryeseong/Hanseong, Seul)"], 
+ { "kimlik":"m-001753","toprak":false,  "odak_yer":["Pungnaptoseong (Wiryeseong/Hanseong, Seul)"], 
   "t": "0554-01-01",
   "b": "Silla Gwansanseong'da Baekje'yi yendi; Kral Seong öldürüldü",
   "tur": "savas",
@@ -4412,7 +4412,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Gün yok (7. ay): yıl. Samguk sagi iki yerde (Silla ve Baekje bon-gi) aynı olayı verir. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Samguk sagi (zh.wikisource) + Korea Akademisi encykorea Gwansanseong jeontu (No Jung-guk) ve Jinheung-wang (Jeon Deok-jae) maddeleri, 554 (encykorea Samguk sagi geleneğine dayanır, tam bağımsız değildir)."
  },
- { "kimlik":"m-001766", "odak_yer":["Çungcu"], 
+ { "kimlik":"m-001766","toprak":false,  "odak_yer":["Çungcu"], 
   "t": "0557-01-01",
   "b": "Silla Gukwon-seong'u (Chungju) küçük başkent yaptı, Sinju'yu kaldırıp Bukhansan eyaletini kurdu",
   "tur": "siyaset",
@@ -4433,7 +4433,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Gün yok: yıl. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Samguk sagi 卷04 (zh.wikisource) + Korea Akademisi encykorea Jungwongyeong (Han Jun-su), 557, Samguk sagi geleneğine bağlı (encykorea okundu)."
  },
- { "kimlik":"m-001785", "odak_yer":["Goryeong"], 
+ { "kimlik":"m-001785","toprak":true,  "odak_yer":["Goryeong"], 
   "t": "0562-01-01",
   "b": "Silla Gaya isyanını bastırdı; Daegaya düştü",
   "tur": "savas",
@@ -4455,7 +4455,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "ÇELİŞKİ: Samguk sagi 9. ay, Nihon Shoki 1. ay (aynı yıl 562); gün/ay seçilmedi. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Samguk sagi (zh.wikisource) + Korea Akademisi encykorea Jinheung-wang (Jeon Deok-jae), 562 (okundu; Samguk sagi geleneğine bağlı)."
  },
- { "kimlik":"m-002543", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-002543","toprak":true,  "odak_yer":["Xi'an"], 
   "t": "0735-01-01",
   "b": "Tang, Silla'nın Paegang güneyi üzerindeki hâkimiyetini resmen tanıdı",
   "tur": "antlasma",
@@ -4477,7 +4477,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Gün yok: yıl. 'Paegang' kimliği tartışmalıdır (Taedong/Yesong); kaynak 浿江以南 der, nehir adı verilmez. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Samguk sagi 卷08 (zh.wikisource) + Korea Akademisi encykorea Gim Chung-sin (Kim Hye-wan), 735 (okundu; Samguk sagi geleneğine bağlı)."
  },
- { "kimlik":"m-003617", "odak_yer":["Kaesong"], 
+ { "kimlik":"m-003617","toprak":true,  "odak_yer":["Kaesong"], 
   "t": "0936-01-08",
   "b": "Silla Kralı Gyeongsun Goryeo'ya teslim oldu; Silla sona erdi",
   "tur": "son",
@@ -4500,7 +4500,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Künye t = 0936-01-08 (KOJA_REF). Samguk sagi Silla'yı MÖ 57-MS 935 tek devlet olarak verir; Gyeongsun'un 935-11'deki Kaesong yolculuğu Goryeosa'da 11. ay 甲午/癸卯 günleridir. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Goryeosa 卷二 (zh.wikisource) + Korea Akademisi encykorea Gyeongsun-wang, teslim kararı 935 (Ay takvimi 12. ay = Gregoryen Ocak 936 olabilir) (okundu).",
   "ic_not_takvim": "Jülyen: 935 (Taejo 18) 12. ay 壬申 = 936-01-08; Jülyen; sexagenary gün işareti + ortalama yeniay hesabı (±1 gün), KOJA_RAPOR2.md ile aynı sonuç"
  },
- { "kimlik":"m-001526", "odak_yer":["Jolbon"], 
+ { "kimlik":"m-001526","toprak":true,  "odak_yer":["Jolbon"], 
   "t": "0475-01-01",
   "b": "Goguryeo Kralı Jangsu Baekje başkenti Hanseong'u aldı; Kral Gaeru öldürüldü",
   "tur": "savas",
@@ -4522,7 +4522,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Pencere öncesi (475) ama pencere başının sahibini kanıtlar. Gün yok (9. ay): yıl. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Samguk sagi 卷18 (zh.wikisource) + Korea Akademisi encykorea Ungjin cheondo (Yang Gi-seok), 475 Eylül, 30.000 asker, 8.000 esir (okundu; Samguk sagi geleneğine bağlı)."
  },
- { "kimlik":"m-001863", "odak_yer":["Jolbon"], 
+ { "kimlik":"m-001863","toprak":false,  "odak_yer":["Jolbon"], 
   "t": "0586-01-01",
   "b": "Goguryeo başkenti Jangan-seong'a taşıdı",
   "tur": "baskent",
@@ -4543,7 +4543,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "BEYANLI YAKLAŞIKLIK: Jangan-seong'un Pyongyang'la özdeşliği bu kaynakta açık değil (Pyongyang 427'de başkent: Jangsu 15 «移都平壤»); Pyongyang bölgesi içinde yeni şehir kabul edildi. Gün yok: yıl. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Kim Busik, Samguk sagi 卷19 + Sieun Yang, Korea Journal 65(1), 2025, s. 151-176 (Pyeongwon 28. yılı = 586, başkent Pyongyang içindeki Jangan Kalesine taşındı; inşaat Yangwon 8 = 552)."
  },
- { "kimlik":"m-002283", "odak_yer":["Pyongyang"], 
+ { "kimlik":"m-002283","toprak":true,  "odak_yer":["Pyongyang"], 
   "t": "0668-10-22",
   "b": "Pyongyang düştü, Kral Bojang esir edildi; Goguryeo sona erdi",
   "tur": "son",
@@ -4567,7 +4567,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Jiu Tangshu 5 Zongzhang 1 9. ay 癸巳 ve Zizhi tongjian 201 aynı gün; Samguk sagi Silla kayıtlarında 9/21 (KOJA_RAPOR2). ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Jiu Tangshu 卷5 + Sieun Yang, Korea Journal 65(1), 2025, s. 151-176 (Bojang 27. yılı = 668, Goguryeo düştü). Gün (22 Ekim) ikinci kaynakta yok. Metin zh.wikisource transkripsiyonundan okundu.",
   "ic_not_takvim": "Jülyen: 總章元年 9. ay 癸巳 = 668-10-22; Jülyen; sexagenary gün işareti + ortalama yeniay hesabı (±1 gün), KOJA_RAPOR2.md ile aynı sonuç"
  },
- { "kimlik":"m-001527", "odak_yer":["Jolbon"], 
+ { "kimlik":"m-001527","toprak":false,  "odak_yer":["Jolbon"], 
   "t": "0475-01-01",
   "b": "Baekje başkenti Hanseong'dan Ungjin'e (Gongju) taşıdı",
   "tur": "baskent",
@@ -4589,7 +4589,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Pencere öncesi (475) ama pencere başının sahibini kanıtlar. Gün yok: yıl. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Kim Busik, Samguk sagi 卷26 + Jonathan W. Best, JNAH 4(1) (Jangsu 475te Hanseongu alıp Kral Garoyu öldürdü; ardından Baekje başkenti Ungjine (Gongju) taşındı; Best sonraki kayıtları 476dan başlatır)."
  },
- { "kimlik":"m-001706", "odak_yer":["Pungnaptoseong (Wiryeseong/Hanseong, Seul)"], 
+ { "kimlik":"m-001706","toprak":false,  "odak_yer":["Pungnaptoseong (Wiryeseong/Hanseong, Seul)"], 
   "t": "0538-01-01",
   "b": "Baekje başkenti Sabi'ye (Buyeo) taşıdı, adını Nambuyeo yaptı",
   "tur": "baskent",
@@ -4610,7 +4610,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Samguk sagi Seong 16 (538). Gün yok: yıl."
  },
- { "kimlik":"m-002253", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-002253","toprak":true,  "odak_yer":["Xi'an"], 
   "t": "0660-08-29",
   "b": "Sabi ve Ungjin düştü, Kral Uija teslim oldu; Baekje sona erdi",
   "tur": "son",
@@ -4634,7 +4634,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "KORE-JAPONYA 29 Ekim 2026: gün 0660-08-01 (ay başı) → 0660-08-29: Samguk sagi 武烈王 7/7/18 Uija'nın teslimi [O] (Silla 元嘉曆, ±1 gün); Jiu Tangshu 顯慶5/8/庚辰 = 660-09-21 Tang sarayına haber günüdür [O] (çelişki beyanı). Samguk sagi Taejong 7 (660) 7. ay 13-18 (ay-güneş; 7. ay başı ≈ 660-08-11): Uija 13'ünde Ungjin'e kaçtı, 18'inde teslim oldu; Jiu Tangshu 4 haberi 八月庚辰 (= 660-09-21) tarihler. Künye t = 0660-08-01 (ay). ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Kim Busik, Samguk sagi 卷05 + Jonathan W. Best, JNAH 4(1) (660ta Tang-Silla ortak saldırısı; Sabi düştü, Kral Uija Çine esir götürüldü). Gün (08-29) ikinci kaynakta yok.",
   "ic_not_takvim": "Ay hassasiyeti: 660 Ağustos (7/18 ≈ 660-08-28 ±1; gün seçilmedi)"
  },
- { "kimlik":"m-002256", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-002256","toprak":false,  "odak_yer":["Xi'an"], 
   "t": "0661-01-01",
   "b": "Boksin ve Dochim Baekje restorasyonunu başlattı; Prens Buyeo Pung Yamato'dan getirilip kral yapıldı",
   "tur": "isyan",
@@ -4656,7 +4656,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Samguk sagi aynı olayı Munmu 3'ün (663) altında toplu anlatır; Jiu Tangshu yılı 661 verir. Gün yok: yıl."
  },
- { "kimlik":"m-002271", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-002271","toprak":false,  "odak_yer":["Xi'an"], 
   "t": "0664-01-01",
   "b": "Baekje artıkları Sabi dağ kalesinde ayaklandı; Ungjin valisi bastırdı",
   "tur": "isyan",
@@ -4678,7 +4678,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Gün yok: yıl. Restorasyon hareketi 663'te sona erdi (künye t 0663-01-01 hatalı olabilir: bkz. RAPOR)."
  },
- { "kimlik":"m-002302", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-002302","toprak":true,  "odak_yer":["Xi'an"], 
   "t": "0674-01-01",
   "b": "Silla Goguryeo isyancılarını (Anseung) kabul etti ve Baekje'nin eski topraklarını işgal etti; Tang savaş açtı",
   "tur": "siyaset",
@@ -4701,7 +4701,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Gün yok: yıl. Bodeok'un kuruluşu (670-08-21) ms1 künyesinde."
  },
- { "kimlik":"m-002342", "odak_yer":["Kyongcu"], 
+ { "kimlik":"m-002342","toprak":false,  "odak_yer":["Kyongcu"], 
   "t": "0684-01-01",
   "b": "Anseung'un yeğeni Daemun Geumma-jeo'da isyan etti; Silla bölgeyi Geumma-gun yaptı",
   "tur": "isyan",
@@ -4723,7 +4723,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Künye t = 0683-10-01 (ay, ms1). Bu kayıt 684'ü gösterir: künye t'si yaklaşık bir yıl erken olabilir (RAPOR). Gün yok: yıl."
  },
- { "kimlik":"m-003533", "odak_yer":["Datong"], 
+ { "kimlik":"m-003533","toprak":true,  "odak_yer":["Datong"], 
   "t": "0926-04-04",
   "b": "Balhae'nin yerine Dongdan Krallığı kuruldu; Hulhan-seong Tianfu oldu",
   "tur": "kurulus",
@@ -4747,7 +4747,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Liao shi 2 Tianxian 1 (926): 1. ay 辛未 (926-02-28) Dae Inseon teslim oldu; 2. ay 丙午 (926-04-04) ülke Dongdan, Hulhan-seong Tianfu oldu. Künye t = 0926-04-03 / Dongdan f = 0926-04-04 (KOJA_RAPOR2). KOJA_RAPOR2 ve KOJA_REF 'teslim günü mü, ad değişikliği mi' kararını Emre'ye bırakır.",
   "ic_not_takvim": "Jülyen: 天顯元年 2. ay 丙午 = 926-04-04 (925-12'den sonra artık ay: Liao shi 2 «閏月壬辰»; 1. ay başı ≈ 926-02-15); Jülyen; sexagenary gün işareti + ortalama yeniay hesabı (±1 gün), KOJA_RAPOR2.md ile aynı sonuç"
  },
- { "kimlik":"m-003574", "odak_yer":["Datong"], 
+ { "kimlik":"m-003574","toprak":false,  "odak_yer":["Datong"], 
   "t": "0930-01-01",
   "b": "Dongdan'ın hükümdarı Yelü Bei Tang'a (Sonraki Tang) kaçtı",
   "tur": "siyaset",
@@ -4769,7 +4769,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Gün çevrilmedi (artık ay belirsiz): yıl hassasiyeti."
  },
- { "kimlik":"m-004377", "odak_yer":["Kaesong"], 
+ { "kimlik":"m-004377","toprak":false,  "odak_yer":["Kaesong"], 
   "t": "1030-01-12",
   "b": "Heungyo Goryeo'dan yardım istedi; Goryeo reddetti, Liao ile yolu kesti",
   "tur": "siyaset",
@@ -4792,7 +4792,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Goryeosa Hyeonjong 20 yılı 12. ay; gün çevirisi artık ay varsayımına bağlı (aşağıya bak).",
   "ic_not_takvim": "Jülyen: 顯宗二十年 12. ay 庚寅 = 1030-01-12 (1029'da 8. aydan önce artık ay varsayımıyla; Liao shi 8. ay 己丑 = 1029-09-13 ve Goryeosa 9. ay 戊午 = 1029-10-12 ile tutarlı); Jülyen; sexagenary gün işareti + ortalama yeniay hesabı (±1 gün), KOJA_RAPOR2.md ile aynı sonuç"
  },
- { "kimlik":"m-004364", "odak_yer":["Kaesong"], 
+ { "kimlik":"m-004364","toprak":false,  "odak_yer":["Kaesong"], 
   "t": "1029-10-12",
   "b": "Heungyo elçisi Goryeo'ya yeni devletin kurulduğunu bildirip yardım istedi",
   "tur": "siyaset",
@@ -4815,7 +4815,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Liao shi yılı 年號 'tianqing' (天慶), Goryeosa 'tianxing' (天興) yazar: çelişki ic_not'ta.",
   "ic_not_takvim": "Jülyen: 顯宗二十年 9. ay 戊午 = 1029-10-12 (9. ay başı ≈ 1029-10-10; 8. ay 己丑 = 1029-09-13 Liao kaydıyla tutarlı); Jülyen; sexagenary gün işareti + ortalama yeniay hesabı (±1 gün), KOJA_RAPOR2.md ile aynı sonuç"
  },
- { "kimlik":"m-003346", "odak_yer":["Cheorwon"], 
+ { "kimlik":"m-003346","toprak":false,  "odak_yer":["Cheorwon"], 
   "t": "0905-01-01",
   "b": "Gung Ye başkenti Cheorwon'a (Pungcheonwon) taşıdı",
   "tur": "baskent",
@@ -4836,7 +4836,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Gün yok: yıl. Cheorwon yerleşimi koordinat tanığı yetersizliğinden yazılamadı (RAPOR)."
  },
- { "kimlik":"m-003347", "odak_yer":["Pyongyang"], 
+ { "kimlik":"m-003347","toprak":true,  "odak_yer":["Pyongyang"], 
   "t": "0905-01-01",
   "b": "Pyongyang kale komutanı Geom Yong Gung Ye'ye teslim oldu; Paeseo on üç kalesi kuruldu",
   "tur": "siyaset",
@@ -4857,7 +4857,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Gün yok: yıl. Pyongyang'ın kırpılan dönemiyle (676-918) çelişmez: kale komutanı var, şehir kaynakta 'otlarla kaplı' (901)."
  },
- { "kimlik":"m-003454", "odak_yer":["Kaesong"], 
+ { "kimlik":"m-003454","toprak":true,  "odak_yer":["Kaesong"], 
   "t": "0918-07-24",
   "b": "Wang Geon'un generalleri Gung Ye'yi devirdi; Taebong sona erdi",
   "tur": "son",
@@ -4880,7 +4880,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Goryeosa j.1: 6. ay 乙卯 gecesi (918-07-24) Gung Ye kaçtı, 丙辰 (918-07-25) Wang Geon tahta çıktı.",
   "ic_not_takvim": "Jülyen: 乙卯 = 918-07-24 (丙辰 = 918-07-25); Jülyen; sexagenary gün işareti + ortalama yeniay hesabı (±1 gün), KOJA_RAPOR2.md ile aynı sonuç"
  },
- { "kimlik":"m-003458", "odak_yer":["Kaesong"], 
+ { "kimlik":"m-003458","toprak":false,  "odak_yer":["Kaesong"], 
   "t": "0919-01-01",
   "b": "Wang Geon başkenti Songak'a (Kaesong) kurdu",
   "tur": "baskent",
@@ -4901,7 +4901,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Gün yok: yıl."
  },
- { "kimlik":"m-003459", "odak_yer":["Pyongyang"], 
+ { "kimlik":"m-003459","toprak":false,  "odak_yer":["Pyongyang"], 
   "t": "0919-01-01",
   "b": "Wang Geon Pyongyang'ı yeniden iskân etti ve surlarını yaptırdı",
   "tur": "siyaset",
@@ -4922,7 +4922,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Gün yok: yıl."
  },
- { "kimlik":"m-003620", "odak_yer":["Kaesong"], 
+ { "kimlik":"m-003620","toprak":true,  "odak_yer":["Kaesong"], 
   "t": "0936-09-26",
   "b": "Iljecheon Savaşı: Goryeo Sonraki Baekje'yi yendi, Kore'yi birleştirdi",
   "tur": "birlesme",
@@ -4945,7 +4945,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Künye t = 0936-09-01 (ay hassasiyeti; KOJA_REF). Goryeosa Taejo 19 9. ay 甲午 = 936-09-26 (Iljecheon). Dilim sınırı künye t'si olan ay başına konuldu (en çok 25 gün erken).",
   "ic_not_takvim": "Jülyen: 936 (Taejo 19) 9. ay 甲午 = 936-09-26; Jülyen; sexagenary gün işareti + ortalama yeniay hesabı (±1 gün), KOJA_RAPOR2.md ile aynı sonuç"
  },
- { "kimlik":"m-003313", "odak_yer":["Kyongcu"], 
+ { "kimlik":"m-003313","toprak":false,  "odak_yer":["Kyongcu"], 
   "t": "0901-01-01",
   "b": "Gyeon Hwon Daeya-seong'u kuşattı, alamadı",
   "tur": "savas",
@@ -4967,7 +4967,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Gün yok: yıl."
  },
- { "kimlik":"m-003608", "odak_yer":["Concu"], 
+ { "kimlik":"m-003608","toprak":false,  "odak_yer":["Concu"], 
   "t": "0935-01-01",
   "b": "Gyeon Hwon'un oğlu Sin-geom babasını Geumsansa'ya hapsetti, kardeşi Geum-gang'ı öldürdü",
   "tur": "siyaset",
@@ -4988,7 +4988,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Gün yok: yıl (3. ay ay-güneş)."
  },
- { "kimlik":"m-001560","odak_yer":["Goryeong (Daegaya)","Nanking (Nanjing)"],
+ { "kimlik":"m-001560","toprak":false, "odak_yer":["Goryeong (Daegaya)","Nanking (Nanjing)"],
   "t": "0479-01-01",
   "b": "Gaya (Garak) Kralı Hajji Güney Qi sarayına elçi gönderdi; 'Gaya Kralı' unvanı aldı",
   "tur": "siyaset",
@@ -5009,7 +5009,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Pencere öncesi (479) ama konfederasyonun Daegaya ağırlıklı varlığını kanıtlar. Hajji (荷知) = Daegaya kralı özdeşliği bu kaynakta açık değil (Nan Qi shu yalnız 加羅國 der). Gün yok: yıl."
  },
- { "kimlik":"m-001639", "odak_yer":["Kyongcu"], 
+ { "kimlik":"m-001639","toprak":false,  "odak_yer":["Kyongcu"], 
   "t": "0522-01-01",
   "b": "Gaya Kralı Silla'dan evlilik talep etti; Silla prensesi Gaya'ya gönderildi",
   "tur": "ittifak",
@@ -5031,7 +5031,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Gün yok: yıl."
  },
- { "kimlik":"m-001645", "odak_yer":["Kyongcu"], 
+ { "kimlik":"m-001645","toprak":false,  "odak_yer":["Kyongcu"], 
   "t": "0524-01-01",
   "b": "Silla Kralı Beopheung güney sınırında Gaya kralıyla buluştu",
   "tur": "siyaset",
@@ -5053,7 +5053,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Gün yok: yıl."
  },
- { "kimlik":"m-001737", "odak_yer":["Kyongcu"], 
+ { "kimlik":"m-001737","toprak":false,  "odak_yer":["Kyongcu"], 
   "t": "0551-01-01",
   "b": "Gaya müzisyeni Ureuk Silla'ya sığındı (Gaya karışıklığı)",
   "tur": "siyaset",
@@ -5075,7 +5075,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Ureuk'un geliş yılı kaynakta ayrı yazılmaz; kayıt 12. yıl (551) altında geriye bakışla verilir: yıl hassasiyeti BEYANLI."
  },
- { "kimlik":"m-002720", "odak_yer":["Dongjingcheng (Sanggyeong / Shangjing Longquanfu)"], 
+ { "kimlik":"m-002720","toprak":true,  "odak_yer":["Dongjingcheng (Sanggyeong / Shangjing Longquanfu)"], 
   "t": "0762-01-01",
   "b": "Tang Balhae'yi 'krallık' olarak tanıdı; Dae Hum-mu 'Balhae Kralı' ve Genel Vali unvanı aldı",
   "tur": "siyaset",
@@ -5097,7 +5097,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Gün yok: yıl. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Xin Tangshu 卷219 + Jiu Tangshu 卷199下 (Bohai Mohe bölümü: 欽茂 ... 寶應元年，進封國王). Metin zh.wikisource transkripsiyonundan okundu; basili neşirle karşılaştırılmadı."
  },
- { "kimlik":"m-002957", "odak_yer":["Dongjingcheng (Sanggyeong / Shangjing Longquanfu)"], 
+ { "kimlik":"m-002957","toprak":false,  "odak_yer":["Dongjingcheng (Sanggyeong / Shangjing Longquanfu)"], 
   "t": "0830-01-01",
   "b": "Balhae Kralı Dae Inseon öldü; torunu Dae Ijin tahta çıktı (Balhae'nin 'Doğu'nun Gelişmiş Ülkesi' dönemi)",
   "tur": "hukumdar",
@@ -5118,7 +5118,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Gün yok: yıl. Dae Inseon'un saltanat başlangıcı Xin Tangshu'da yıl olarak verilmez (元和 806-820 aralığında): yazılmadı."
  },
- { "kimlik":"m-002268", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-002268","toprak":true,  "odak_yer":["Xi'an"], 
   "t": "0663-01-01",
   "b": "Baekgang (Hakusukinoe) Savaşı: Tang-Silla donanması Yamato-Baekje filosunu yaktı; Churyu-seong düştü",
   "tur": "savas",
@@ -5141,7 +5141,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "ÇELİŞKİ (tarih): Zizhi tongjian j.201 olayı «九月，戊午» altında verir; Nihon Shoki 8. ay 27-28 (戊申) verir (mevcut 0663-10-04 maddesi, yamato). Ay-güneş takvim farkı (Tang/Silla ve Yamato takvimleri) nedeniyle gün seçilmedi: yıl hassasiyeti. Künye t 0663-01-01 ile çelişir: olay 663 yılının sonbaharındadır, yani künye t'si yıl başı olamaz (RAPOR)."
  },
- { "kimlik":"m-005517", "odak_yer":["Kaesong"], 
+ { "kimlik":"m-005517","toprak":false,  "odak_yer":["Kaesong"], 
   "t": "1135-01-22",
   "b": "Goryeo, Kim Bu-sik'i başkomutan atayıp Seogyeong isyanının üzerine gönderdi",
   "tur": "savas",
@@ -5163,7 +5163,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 辛亥 -> Jülyen 1135-01-22 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1135-01-29"
  },
- { "kimlik":"m-005518", "odak_yer":["Kaesong"], 
+ { "kimlik":"m-005518","toprak":false,  "odak_yer":["Kaesong"], 
   "t": "1135-02-05",
   "b": "Seogyeong halkı Myocheong ve Yu Cham'ı öldürüp teslim olmak istedi",
   "tur": "isyan",
@@ -5186,7 +5186,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Cümle 乙丑 (1135-02-05) ve 辛未 (1135-02-11) girişleri arasında yer alır ve kendi günü yoktur; tarih ilk sınır olan 02-05'e konmuştur (kesinlik ay). Bu olaydan sonra 辛未'de Jo Gwang'ın yeniden isyanı yazılıdır: Daewi/Seogyeong isyan rejimi kesintisiz sürmüş sayılmıştır.",
   "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 乙丑 -> Jülyen 1135-02-05 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1135-02-12"
  },
- { "kimlik":"m-005519", "odak_yer":["Kaesong"], 
+ { "kimlik":"m-005519","toprak":false,  "odak_yer":["Kaesong"], 
   "t": "1135-02-11",
   "b": "Jo Gwang Seogyeong'de yeniden isyan etti",
   "tur": "isyan",
@@ -5208,7 +5208,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 辛未 -> Jülyen 1135-02-11 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1135-02-18"
  },
- { "kimlik":"m-005528", "odak_yer":["Kaesong"], 
+ { "kimlik":"m-005528","toprak":true,  "odak_yer":["Kaesong"], 
   "t": "1136-05-05",
   "b": "Kim Bu-sik Seogyeong'i aldıktan sonra Kaesong'a zaferle döndü",
   "tur": "savas",
@@ -5230,7 +5230,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 庚子 -> Jülyen 1136-05-05 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1136-05-12",
   "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Goryeosa 卷十六 + Goryeosa jeoryo 卷十 (仁宗14 夏四月 金富軾凱還; gün yazılmamış). Metin zh.wikisource transkripsiyonundan okundu; basili neşirle karşılaştırılmadı."
  },
- { "kimlik":"m-005529", "odak_yer":["Kaesong"], 
+ { "kimlik":"m-005529","toprak":false,  "odak_yer":["Kaesong"], 
   "t": "1136-06-13",
   "b": "Goryeo Seogyeong'in yatıştırılması üzerine genel af ilan etti",
   "tur": "siyaset",
@@ -5252,7 +5252,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Ay başlığı «五月甲戌», giriş günü 己卯; ay içi sıra günü hesaplanmadı, tarih ganzhi ile Jülyen'e çevrildi (yaklaşık aralık 29 gün içinde tek eşleşme). ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Goryeosa 卷十六 + Goryeosa jeoryo 卷十 (仁宗14 五月 以西京平，下詔赦; gün yazılmamış). Metin zh.wikisource transkripsiyonundan okundu; basili neşirle karşılaştırılmadı.",
   "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 己卯 -> Jülyen 1136-06-13 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1136-06-20"
  },
- { "kimlik":"m-006088", "odak_yer":["Yashima (Takamatsu)"], 
+ { "kimlik":"m-006088","toprak":false,  "odak_yer":["Yashima (Takamatsu)"], 
   "t": "1184-03-17",
   "b": "Taira güçleri Ichi-no-Tani'de surlar kurup toplandı",
   "tur": "siyaset",
@@ -5273,7 +5273,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 癸亥 -> Jülyen 1184-03-17 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1184-03-24"
  },
- { "kimlik":"m-006089", "odak_yer":["Yashima (Takamatsu)"], 
+ { "kimlik":"m-006089","toprak":true,  "odak_yer":["Yashima (Takamatsu)"], 
   "t": "1184-03-20",
   "b": "Ichi-no-Tani Savaşı: Minamoto kuvvetleri Taira kalesini aldı",
   "tur": "savas",
@@ -5296,7 +5296,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Taraf kimliği «kamakura»: Azuma Kagami'de Minamoto cephesi Yoritomo adına savaşır; Kamakura künye f (1185-12-22) kurumsal tarihtir, fiilî iktidar 1180'den (KOJA_REF.json).",
   "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 丙寅 -> Jülyen 1184-03-20 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1184-03-27"
  },
- { "kimlik":"m-006038", "odak_yer":["Hiraizumi"], 
+ { "kimlik":"m-006038","toprak":false,  "odak_yer":["Hiraizumi"], 
   "t": "1180-11-10",
   "b": "Minamoto no Yoshitsune Hidehira'nın himayesinden ayrılıp Yoritomo'ya katıldı",
   "tur": "siyaset",
@@ -5319,7 +5319,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Giriş gün işareti bu okumada ayrıca doğrulanmadı: aynı kitapta 10. ay (küçük) 15. gün = 甲午 (= 1180-11-04), 21. gün = +6 gün = 庚子 = 1180-11-10 (Jülyen). Yoshitsune'nin Yoritomo ile buluşma günü olarak 10/21 giriş metninden okundu (kayıt aynı gün Mishima bağış belgesini içerir); tek kaynak, çift teyit yok.",
   "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 庚子 -> Jülyen 1180-11-10 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1180-11-17"
  },
- { "kimlik":"m-006045", "odak_yer":["Hiraizumi"], 
+ { "kimlik":"m-006045","toprak":false,  "odak_yer":["Hiraizumi"], 
   "t": "1181-09-23",
   "b": "Taira sarayı Fujiwara no Hidehira'ya Yoritomo'yu yok etme görevi verdi",
   "tur": "siyaset",
@@ -5341,7 +5341,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 丁巳 -> Jülyen 1181-09-23 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1181-09-30"
  },
- { "kimlik":"m-006046", "odak_yer":["Hiraizumi"], 
+ { "kimlik":"m-006046","toprak":false,  "odak_yer":["Hiraizumi"], 
   "t": "1181-09-25",
   "b": "Hidehira Mutsu-no-kami (Mutsu valisi) ünvanını aldı",
   "tur": "siyaset",
@@ -5363,7 +5363,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Hyakurenshō ay-gün verir, ganzhi vermez. Yıl başlığı Yōwa 1; ay, Azuma Kagami j.2'deki 8. ay (13. gün 丁巳 = 1181-09-23) ile aynı kabul edilerek 15. gün = 1181-09-25 hesaplandı (2 gün sapma payı; AK 13., Hyakurenshō 14-15. günler arasında 1-2 günlük kaynak farkı vardır). Çift teyit değil."
  },
- { kimlik:"m-006037", odak_yer:["Kamakura"],
+ { kimlik:"m-006037","toprak":false,  odak_yer:["Kamakura"],
   "t": "1180-11-04",
   "b": "Minamoto no Yoritomo Kamakura'daki konutuna girdi",
   "tur": "baskent",
@@ -5383,7 +5383,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "KOJA_REF.json: Kamakura'nın fiilî başlangıcı 1180-11-04, kurumsal başlangıcı 1185-12-22. Künye f=1185-12-22; bu madde fiilî erken tarihi kaydeder.",
   "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 甲午 -> Jülyen 1180-11-04 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1180-11-11"
  },
- { "kimlik":"m-006120", "odak_yer":["Kamakura"], 
+ { "kimlik":"m-006120","toprak":false,  "odak_yer":["Kamakura"], 
   "t": "1185-12-05",
   "b": "Ōe no Hirotomo Yoritomo'ya her eyalete shugo ve jitō atamayı önerdi",
   "tur": "siyaset",
@@ -5402,7 +5402,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 辛卯 -> Jülyen 1185-12-05 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1185-12-12"
  },
- { "kimlik":"m-006122", "odak_yer":["Kyoto"], 
+ { "kimlik":"m-006122","toprak":false,  "odak_yer":["Kyoto"], 
   "t": "1185-12-21",
   "b": "Hōjō Tokimasa Kyoto'da ülke çapında shugo-jitō atanması için dilekçe verdi",
   "tur": "siyaset",
@@ -5424,7 +5424,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 丁未 -> Jülyen 1185-12-21 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1185-12-28"
  },
- { "kimlik":"m-006129", "odak_yer":["Kamakura"], 
+ { "kimlik":"m-006129","toprak":false,  "odak_yer":["Kamakura"], 
   "t": "1185-12-22",
   "b": "Saray, Kamakura'nın ülke çapında shugo ve jitō atama talebini kabul etti",
   "tur": "siyaset",
@@ -5447,7 +5447,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Saray (Heian) egemenliği Kyoto'da sürer; Kamakura-Heian çift iktidar yapısı beyan edilmiştir. Bu madde sinir_dogu_koja2 dosyasındaki 4 yerleşim kırılmasının (Kamakura, Kyoto, Nara, Hakata) ortak dayanağıdır.",
   "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 戊申 -> Jülyen 1185-12-22 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1185-12-29"
  },
- { "kimlik":"m-001598", "odak_yer":["Ceccu"], 
+ { "kimlik":"m-001598","toprak":false,  "odak_yer":["Ceccu"], 
   "t": "0498-01-01",
   "b": "Baekje Kralı Dongseong Tamna'ya sefer çıkardı; Tamna özür dileyip haracı sürdürdü",
   "tur": "savas",
@@ -5468,7 +5468,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Metin yalnız hükümdar yılı verir (Dongseong 20 = 498); gün çevrilemez."
  },
- { "kimlik":"m-002265", "odak_yer":["Kyongcu"], 
+ { "kimlik":"m-002265","toprak":true,  "odak_yer":["Kyongcu"], 
   "t": "0662-01-01",
   "b": "Tamna hükümdarı Silla'ya bağlanıp haraçlı devlete indi",
   "tur": "siyaset",
@@ -5490,7 +5490,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "ÇELİŞKİ: Goryeosa j.57 aynı olayı «新羅文武王元年» (661) verir: «百濟旣滅，新羅文武王元年，耽羅國主佐平徒冬音律，來降.» Samguk sagi j.6 ise olayı Munmu-wang 2. yıl bölümünde (662) anlatır. İki kaynak da yıl düzeyindedir; Silla'nın kendi kroniği olan Samguk sagi tercih edildi (662). TDV bu oturumda bakılmadı (Kore tarihi dışı ilk başvuru kaynağı)."
  },
- { "kimlik":"m-003642", "odak_yer":["Kaesong"], 
+ { "kimlik":"m-003642","toprak":false,  "odak_yer":["Kaesong"], 
   "t": "0938-01-01",
   "b": "Tamna veliahdı Malno Goryeo sarayına geldi; Goryeo ona «Seongju» ve «Wangja» unvanlarını verdi",
   "tur": "siyaset",
@@ -5512,7 +5512,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "12. ay Jülyen'de 938 sonu/939 başına düşebilir; ay-gün çevrilemedi, yıl düzeyinde (938-01-01, kesinlik yil)."
  },
- { "kimlik":"m-007497", "odak_yer":["Jindo"], 
+ { "kimlik":"m-007497","toprak":false,  "odak_yer":["Jindo"], 
   "t": "1270-09-05",
   "b": "Samseongbyeolcho isyancıları Jindo'ya yerleşip bölgeyi yağmalamaya başladı",
   "tur": "isgal",
@@ -5534,7 +5534,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 丙戌 -> Jülyen 1270-09-05 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1270-09-12"
  },
- { "kimlik":"m-007515", "odak_yer":["Jindo"], 
+ { "kimlik":"m-007515","toprak":true,  "odak_yer":["Jindo"], 
   "t": "1271-06-23",
   "b": "Kim Bang-gyeong ve Moğol orduları Jindo'yu aldı; sahte kral Seunghwa-hu On öldürüldü",
   "tur": "savas",
@@ -5557,7 +5557,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 丁丑 -> Jülyen 1271-06-23 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1271-06-30",
   "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Goryeosa 卷二十七 + Yuanshi 卷208 ve 卷154 (至元八年 [1271] 五月, 忻都/欣都 ve 洪茶丘 Jindo'yu aldı, 承化侯 öldürüldü, 金通精 耽羅'ya kaçtı). Metin zh.wikisource transkripsiyonundan okundu; basili neşirle karşılaştırılmadı."
  },
- { "kimlik":"m-007500", "odak_yer":["Kaesong"], 
+ { "kimlik":"m-007500","toprak":true,  "odak_yer":["Kaesong"], 
   "t": "1270-11-17",
   "b": "Samseongbyeolcho Jeju'yu (Tamna) ele geçirdi",
   "tur": "isgal",
@@ -5580,7 +5580,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Giriş «十一月己亥»: 己亥 günü ay içinde 11. ayın ilk günlerine düşer (ay başı yaklaşık 1270-11-14); ganzhi ile 1270-11-17. Kaynak «賊» der, Kim Tong-jeong adını Jiri-ji verir; iki kayıt birleştirilmiştir (1270 yılı Jiri-ji'de «元宗十一年»).",
   "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 己亥 -> Jülyen 1270-11-17 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1270-11-24"
  },
- { "kimlik":"m-007535", "odak_yer":["Kaesong"], 
+ { "kimlik":"m-007535","toprak":true,  "odak_yer":["Kaesong"], 
   "t": "1273-05-16",
   "b": "Kim Bang-gyeong, Hindu ve Hong Da-gu Jeju'da Samseongbyeolcho'yu bozguna uğrattı",
   "tur": "savas",
@@ -5603,7 +5603,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 庚戌 -> Jülyen 1273-05-16 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1273-05-23",
   "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Goryeosa 卷二十七 + Yuanshi 卷208 ve 卷154 (至元十年 [1273] 四月 耽羅 alındı, 金通精 yakalanıp öldürüldü). Metin zh.wikisource transkripsiyonundan okundu; basili neşirle karşılaştırılmadı."
  },
- { "kimlik":"m-007541", "odak_yer":["Pekin"], 
+ { "kimlik":"m-007541","toprak":true,  "odak_yer":["Pekin"], 
   "t": "1273-07-21",
   "b": "Yuan, Jeju'ya darugachi (Mongol valisi) atadı",
   "tur": "siyaset",
@@ -5626,7 +5626,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "«元置達魯花赤于耽羅» cümlesi 閏月丙辰 ve 己未 girişleri arasındaki kayıtta günsüz geçer; tarih ilk sınır olan 丙辰 (1273-07-21) günüdür, gerçek gün 己未 (3 gün sonrası) ile arasında olabilir (kesinlik ay). Jiri-ji'ye göre Chungnyeol 20'de (1294) Tamna Goryeo'ya iade edilmiştir; mevcut atlas zinciri (yuan 1281-1356) bununla çelişir: ÖNERİ bkz. RAPOR.md. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Goryeosa 卷二十七 + Yuanshi 卷208 (至元十年 六月 耽羅 國招討司 kuruldu, 1700 garnizon; 達魯花赤 unvanı sonradan 軍民都達魯花赤總管府 adıyla). Metin zh.wikisource transkripsiyonundan okundu; basili neşirle karşılaştırılmadı.",
   "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 丙辰 -> Jülyen 1273-07-21 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1273-07-28"
  },
- { "kimlik":"m-006953", "odak_yer":["Urasoe Gusuku"], 
+ { "kimlik":"m-006953","toprak":false,  "odak_yer":["Urasoe Gusuku"], 
   "t": "1238-01-01",
   "b": "Shunbajunki Ryukyu tahtına çıktı",
   "tur": "hukumdar",
@@ -5647,7 +5647,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Tek kaynak 1650'de yazılmış resmî Ryukyu kroniğidir; çağdaş doğrulama yok. Chūzan Seikan hükümdar sürelerini ve yılları sonradan hesaplamıştır."
  },
- { "kimlik":"m-007127", "odak_yer":["Urasoe Gusuku"], 
+ { "kimlik":"m-007127","toprak":false,  "odak_yer":["Urasoe Gusuku"], 
   "t": "1249-01-01",
   "b": "Gihon (Giben) Ryukyu tahtına çıktı",
   "tur": "hukumdar",
@@ -5668,7 +5668,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Tek kaynak Chūzan Seikan (1650)."
  },
- { "kimlik":"m-007331", "odak_yer":["Urasoe Gusuku"], 
+ { "kimlik":"m-007331","toprak":false,  "odak_yer":["Urasoe Gusuku"], 
   "t": "1260-01-01",
   "b": "Eiso Ryukyu tahtına çıktı (Chūzan hanedanı)",
   "tur": "hukumdar",
@@ -5689,7 +5689,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Tek kaynak Chūzan Seikan (1650); Eiso'nun tarihselliği akademik literatürde (Smits 1999; Kerr 1958) kabul görür ancak bu oturumda açılmadı."
  },
- { "kimlik":"m-007874", "odak_yer":["Urasoe Gusuku"], 
+ { "kimlik":"m-007874","toprak":false,  "odak_yer":["Urasoe Gusuku"], 
   "t": "1300-01-01",
   "b": "Taisei Ryukyu tahtına çıktı",
   "tur": "hukumdar",
@@ -5710,7 +5710,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Kroniğin yılları Çin yıl adlarıyla verilir; Jülyen yıla karşılık yıl düzeyinde. Tek kaynak."
  },
- { "kimlik":"m-007976", "odak_yer":["Urasoe Gusuku"], 
+ { "kimlik":"m-007976","toprak":false,  "odak_yer":["Urasoe Gusuku"], 
   "t": "1309-01-01",
   "b": "Eiji Ryukyu tahtına çıktı",
   "tur": "hukumdar",
@@ -5731,7 +5731,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Tek kaynak. Taisei'nin ölümü «至大元年戊申十二月八日» = 1308 sonu ya da 1309 başı (ay-güneş 12. ay); tahta çıkış yılı kroniğe göre 1309."
  },
- { "kimlik":"m-001423", "odak_yer":["Tenggarong"], 
+ { "kimlik":"m-001423","toprak":false,  "odak_yer":["Tenggarong"], 
   "t": "0400-01-01",
   "b": "Mulavarman'ın Kutai (Muara Kaman) yupa yazıtları (≈400)",
   "tur": "kurulus",
@@ -5751,7 +5751,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "'around 400'",
   "kesinlik": "onyil"
  },
- { "kimlik":"m-001495", "odak_yer":["Songkhla"], 
+ { "kimlik":"m-001495","toprak":false,  "odak_yer":["Songkhla"], 
   "t": "0450-01-01",
   "b": "Buddhagupta yazıtı: Kızıl Toprak (Raktamrittika) gemi kaptanı (5. yy ortası)",
   "tur": "kurulus",
@@ -5770,7 +5770,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "5. yy ortası (yazı biçiminden)",
   "kesinlik": "onyil"
  },
- { "kimlik":"m-001496", "odak_yer":["Ciaruteun yazıtı (Bogor çevresi)"], 
+ { "kimlik":"m-001496","toprak":false,  "odak_yer":["Ciaruteun yazıtı (Bogor çevresi)"], 
   "t": "0450-01-01",
   "b": "Purnavarman'ın Batı Cava yazıtları (5. yy ortası)",
   "tur": "kurulus",
@@ -5789,7 +5789,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "5. yy ortası",
   "kesinlik": "onyil"
  },
- { "kimlik":"m-001571", "odak_yer":["Angkor Borei"], 
+ { "kimlik":"m-001571","toprak":false,  "odak_yer":["Angkor Borei"], 
   "t": "0484-01-01",
   "b": "Funan kralı Jayavarman, Nagasena'yı Çin'e gönderip Lin-yi'ye karşı yardım istedi",
   "tur": "siyaset",
@@ -5811,7 +5811,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Pencere öncesi (484); Funan künyesinin yaşadığı son yarım yüzyılı çerçevelemek için yazıldı."
  },
- { "kimlik":"m-001581", "odak_yer":["Indrapura"], 
+ { "kimlik":"m-001581","toprak":false,  "odak_yer":["Indrapura"], 
   "t": "0492-01-01",
   "b": "Chu Nong Champa'da gaspçı Fan Tang-ken-ch'un'u devirdi (492)",
   "tur": "hukumdar",
@@ -5831,7 +5831,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Pencere öncesi (492); Lin-yi'nin 500'e giren hanedan karışıklığını çerçeveler."
  },
- { "kimlik":"m-001611", "odak_yer":["Nanking (Nanjing)"], 
+ { "kimlik":"m-001611","toprak":false,  "odak_yer":["Nanking (Nanjing)"], 
   "t": "0503-01-01",
   "b": "Çin imparatoru Jayavarman'a 'Güneyi Barıştıran General, Funan Kralı' unvanı verdi",
   "tur": "siyaset",
@@ -5852,7 +5852,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "503 elçiliği (yıl); gün yok",
   "kesinlik": "yil"
  },
- { "kimlik":"m-001629", "odak_yer":["Nanking (Nanjing)"], 
+ { "kimlik":"m-001629","toprak":false,  "odak_yer":["Nanking (Nanjing)"], 
   "t": "0515-01-01",
   "b": "Langkasuka kralı Bhagadatta Çin'e ilk elçiyi gönderdi (515)",
   "tur": "siyaset",
@@ -5873,7 +5873,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "515 (yıl); gün yok",
   "kesinlik": "yil"
  },
- { "kimlik":"m-001634", "odak_yer":["Nanking (Nanjing)"], 
+ { "kimlik":"m-001634","toprak":false,  "odak_yer":["Nanking (Nanjing)"], 
   "t": "0519-01-01",
   "b": "Kan-t'o-li'nin son tarihli Çin elçiliği: Vijayavarman (519)",
   "tur": "siyaset",
@@ -5893,7 +5893,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "502 ve 519 (yıl); gün yok",
   "kesinlik": "yil"
  },
- { "kimlik":"m-001663", "odak_yer":["Nanking (Nanjing)"], 
+ { "kimlik":"m-001663","toprak":false,  "odak_yer":["Nanking (Nanjing)"], 
   "t": "0530-01-01",
   "b": "Rudravarman I Champa'da yeni hanedanı kurdu; Çin'den 530'da tanındı",
   "tur": "hukumdar",
@@ -5913,7 +5913,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "530 investitür (yıl); gün yok",
   "kesinlik": "yil"
  },
- { "kimlik":"m-001707", "odak_yer":["Nanking (Nanjing)"], 
+ { "kimlik":"m-001707","toprak":true,  "odak_yer":["Nanking (Nanjing)"], 
   "t": "0539-01-01",
   "b": "Funan'ın Çin'e son elçiliği (Rudravarman)",
   "tur": "siyaset",
@@ -5935,7 +5935,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Funan'ın 539'dan sonraki 7. yy ilk yarısına ait Çin kayıtları için bkz. 0627 maddesi (Takeo)."
  },
- { "kimlik":"m-001713", "odak_yer":["Nanking (Nanjing)"], 
+ { "kimlik":"m-001713","toprak":false,  "odak_yer":["Nanking (Nanjing)"], 
   "t": "0541-01-01",
   "b": "Lý Bí (Li Ben) Jiaozhou'da Liang valisine karşı ayaklandı (541)",
   "tur": "isyan",
@@ -5958,7 +5958,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Annotation (Hu Sanxing) metin içi notları çıkarılarak alıntılandı. Haritada Hanoi 541'de değil 544'te el değiştiriyor (Li Ben'in imparatorluk ilanı; Van Xuan künyesi f=0544): bkz. yama."
  },
- { "kimlik":"m-001714", "odak_yer":["Nanking (Nanjing)"], 
+ { "kimlik":"m-001714","toprak":false,  "odak_yer":["Nanking (Nanjing)"], 
   "t": "0542-01-01",
   "b": "Liang'ın ilk seferi Hepu'da veba/sıtmayla çöktü (542)",
   "tur": "savas",
@@ -5980,7 +5980,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Annotation'lar çıkarılarak alıntılandı."
  },
- { "kimlik":"m-001718", "odak_yer":["Indrapura"], 
+ { "kimlik":"m-001718","toprak":false,  "odak_yer":["Indrapura"], 
   "t": "0543-01-01",
   "b": "Champa'nın Lý Bí ordusuna karşı kuzey akını Jiude'de yenildi (543)",
   "tur": "savas",
@@ -6001,7 +6001,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Ay biliniyor (夏四月) ama gün yok: 'gün yoksa YYYY-01-01' kuralıyla yıl hassasiyeti. Fan Xiu ≈ Coedès'in Phạm Tu'su (ad çevirisi farkı); iki kaynak aynı olayı tarihler (çift teyit)."
  },
- { "kimlik":"m-001727", "odak_yer":["Nanking (Nanjing)"], 
+ { "kimlik":"m-001727","toprak":false,  "odak_yer":["Nanking (Nanjing)"], 
   "t": "0548-01-01",
   "b": "Lý Nam Đế (Li Ben) Qu Lao mağarasında öldü/öldürüldü (548)",
   "tur": "son",
@@ -6023,7 +6023,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "ÇELİŞKİ: Zizhi tongjian ölümü 'başı kesildi' (斬) diye verir; Toàn thư hastalık/suya düşmeyle ölüm der. Zizhi tongjian kaydı 161. juan, 548 yılı içinde sıralıdır (ay belirtilmemiş); Toàn thư 3. ay Tân-Hợi gününü verir (çevrilmedi). ZZ Kaozhi notu: Chen shu 'Taiqing 1' (547) 'Li Ben'in yenildiği yıl' der. Gün çevrilmedi → yıl hassasiyeti."
  },
- { "kimlik":"m-001767", "odak_yer":["Hanoi (Thăng Long)"], 
+ { "kimlik":"m-001767","toprak":true,  "odak_yer":["Hanoi (Thăng Long)"], 
   "t": "0557-01-01",
   "b": "Lý Phật Tử Triệu'ya saldırdı; savaşlar sonunda sınır Quân Thần'de (Từ Liêm) çizildi (557)",
   "tur": "savas",
@@ -6044,7 +6044,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "555 ve 557 (yıl); gün yok",
   "kesinlik": "yil"
  },
- { "kimlik":"m-001881", "odak_yer":["Ishanapura"], 
+ { "kimlik":"m-001881","toprak":false,  "odak_yer":["Ishanapura"], 
   "t": "0598-01-01",
   "b": "Bhavavarman I'in 598'de kral olarak son kaydı (Chenla'nın Funan'a baskısı)",
   "tur": "hukumdar",
@@ -6066,7 +6066,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Mongkolborei Battambang ilindedir; Bhavapura (Bhavavarman'ın başkenti) Kompong Thom'un 30 km KB'sında Ampil Rolum yöresi (Coedès)."
  },
- { "kimlik":"m-001885", "odak_yer":["Nakhon Pathom"], 
+ { "kimlik":"m-001885","toprak":false,  "odak_yer":["Nakhon Pathom"], 
   "t": "0600-01-01",
   "b": "Phra Pathom'da (Nakhon Pathom) arkaik Mon dilli en eski yazıt (≈600)",
   "tur": "kurulus",
@@ -6087,7 +6087,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "'c. 600' → 0600-01-01 (kesinlik onyil)."
  },
- { "kimlik":"m-001900", "odak_yer":["Luoyang"], 
+ { "kimlik":"m-001900","toprak":true,  "odak_yer":["Luoyang"], 
   "t": "0605-01-01",
   "b": "Sui generali Liu Fang Linyi başkentini aldı; Kral Fan Zhi denize kaçtı (605)",
   "tur": "isgal",
@@ -6108,7 +6108,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Ay biliniyor, gün yok. Geçici işgaldir (çekilme); sahiplik değişimi sayılmadı."
  },
- { "kimlik":"m-001907", "odak_yer":["Luoyang"], 
+ { "kimlik":"m-001907","toprak":false,  "odak_yer":["Luoyang"], 
   "t": "0607-01-01",
   "b": "Chitu (Kızıl Toprak) ile ilk Çin teması (607)",
   "tur": "siyaset",
@@ -6129,7 +6129,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "607 = Çin kaynaklarında ilk anış; Chitu'nun kendisi en az bir buçuk yüzyıl daha eskidir (bkz. 0450 maddesi)."
  },
- { "kimlik":"m-001936", "odak_yer":["Luoyang"], 
+ { "kimlik":"m-001936","toprak":false,  "odak_yer":["Luoyang"], 
   "t": "0616-01-01",
   "b": "Isanavarman'ın Çin'e ilk elçiliği (616-17)",
   "tur": "siyaset",
@@ -6150,7 +6150,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "616-617 (yıl); gün yok",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002052", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-002052","toprak":false,  "odak_yer":["Xi'an"], 
   "t": "0629-01-01",
   "b": "Sambhuvarman öldü, oğlu Kandarpadharma Champa kralı oldu (629)",
   "tur": "hukumdar",
@@ -6170,7 +6170,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "629 (yıl); gün yok",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002101", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-002101","toprak":false,  "odak_yer":["Xi'an"], 
   "t": "0635-01-01",
   "b": "Pan Pan'ın Çin'e son kayıtlı elçiliği (635)",
   "tur": "siyaset",
@@ -6190,7 +6190,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "635 (yıl); gün yok",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002130", "odak_yer":["Takeo"], 
+ { "kimlik":"m-002130","toprak":false,  "odak_yer":["Takeo"], 
   "t": "0639-01-01",
   "b": "Bhavavarman II'nin Takeo yazıtı (639)",
   "tur": "hukumdar",
@@ -6210,7 +6210,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "639 (yıl); gün yok",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002178", "odak_yer":["Indrapura"], 
+ { "kimlik":"m-002178","toprak":false,  "odak_yer":["Indrapura"], 
   "t": "0645-01-01",
   "b": "Prabhasadharma bir bakanı tarafından öldürüldü (645)",
   "tur": "hukumdar",
@@ -6229,7 +6229,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "645 (yıl); gün yok",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002225", "odak_yer":["Ishanapura"], 
+ { "kimlik":"m-002225","toprak":false,  "odak_yer":["Ishanapura"], 
   "t": "0653-01-01",
   "b": "Vikrantavarman I Champa tahtına çıktı (653)",
   "tur": "hukumdar",
@@ -6249,7 +6249,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "653 (yıl); gün yok",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002272", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-002272","toprak":false,  "odak_yer":["Xi'an"], 
   "t": "0664-01-01",
   "b": "Çinli keşiş Hui-ning Ho-ling'e geldi (664-65); Jnanabhadra yönetiminde Theravada metinleri çevirdi",
   "tur": "siyaset",
@@ -6269,7 +6269,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "664-65 (yıl); gün yok",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002286", "odak_yer":["Ciaruteun yazıtı (Bogor çevresi)"], 
+ { "kimlik":"m-002286","toprak":false,  "odak_yer":["Ciaruteun yazıtı (Bogor çevresi)"], 
   "t": "0669-01-01",
   "b": "Taruma'nın Çin'e son elçiliği (666-669); Srivijaya 686'da Cava'ya sefer çıkardı",
   "tur": "siyaset",
@@ -6290,7 +6290,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Aralığın SON yılı (669) alındı: son tanığa 'künye t' ile aynı değer; ilk yılı 666'dır."
  },
- { "kimlik":"m-002297", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-002297","toprak":false,  "odak_yer":["Xi'an"], 
   "t": "0671-01-01",
   "b": "I-ching Malayu'da iki ay kaldı (671); Malayu sonradan Shih-li-fo-shih olacak",
   "tur": "siyaset",
@@ -6311,7 +6311,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "671 (yıl); gün yok",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002360", "odak_yer":["Sri Ksetra (Hmawza, Pyay)"], 
+ { "kimlik":"m-002360","toprak":false,  "odak_yer":["Sri Ksetra (Hmawza, Pyay)"], 
   "t": "0688-01-01",
   "b": "Pyu kralı Suryavikrama öldü (688); Sri Ksetra Vikrama hanedanı",
   "tur": "hukumdar",
@@ -6331,7 +6331,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Hall: dates provisional; U Aung Thaw'un Saka çağı (MS 78) okuması farklı yıllar verir — çift tarih çelişkisi."
  },
- { "kimlik":"m-002361", "odak_yer":["Palembang"], 
+ { "kimlik":"m-002361","toprak":true,  "odak_yer":["Palembang"], 
   "t": "0689-01-01",
   "b": "Malayu Srivijaya tarafından yutuldu (689-692 aralığı)",
   "tur": "birlesme",
@@ -6353,7 +6353,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Coedès iki ayrı tanık verir: 683-86 yazıtlarında Jambi havzasının (Malayu) fethi ve I-ching'in 689-692 ifadesi; Malayu'nun fethedildiği yıl kesin değil → 689 'en geç' sınır."
  },
- { "kimlik":"m-002421", "odak_yer":["Kamboçya"], 
+ { "kimlik":"m-002421","toprak":true,  "odak_yer":["Kamboçya"], 
   "t": "0706-01-01",
   "b": "Kamboçya Kara Chenla ve Su Chenla olarak ikiye bölündü (706 sonrası)",
   "tur": "bolunme",
@@ -6373,7 +6373,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Kesin yıl yok; 'shortly after 706' → 706 alt sınır (kesinlik yil)."
  },
- { "kimlik":"m-002465", "odak_yer":["Angkor"], 
+ { "kimlik":"m-002465","toprak":false,  "odak_yer":["Angkor"], 
   "t": "0713-01-01",
   "b": "Kraliçe Jayadevi'nin Angkor yazıtı (713)",
   "tur": "hukumdar",
@@ -6393,7 +6393,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "713 (yıl); gün yok",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002483", "odak_yer":["Ishanapura"], 
+ { "kimlik":"m-002483","toprak":true,  "odak_yer":["Ishanapura"], 
   "t": "0716-01-01",
   "b": "Pushkaraksha Sambhupura'da (Sambor) kral oldu, 716 yazıtı",
   "tur": "hukumdar",
@@ -6413,7 +6413,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "716 (yıl); gün yok",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002490", "odak_yer":["Vietnam"], 
+ { "kimlik":"m-002490","toprak":false,  "odak_yer":["Vietnam"], 
   "t": "0717-01-01",
   "b": "Kara Chenla'nın Çin'e elçiliği (717) ve Vietnam'daki isyana yardımı (722)",
   "tur": "siyaset",
@@ -6433,7 +6433,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "717 ve 722 (yıl); gün yok",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002533", "odak_yer":["Mataram"], 
+ { "kimlik":"m-002533","toprak":false,  "odak_yer":["Mataram"], 
   "t": "0732-01-01",
   "b": "Sanjaya'nın Changal yazıtı (732): Orta Cava'da Kunjarakunja ülkesinde linga dikildi",
   "tur": "hukumdar",
@@ -6454,7 +6454,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Ho-ling/Walaing ile Sanjaya hattının ilişkisi Coedès'te belirtilmiyor; bu madde Ho-ling'in Orta Cava'daki çağdaş siyasî ortamını gösterir."
  },
- { "kimlik":"m-002568", "odak_yer":["Mataram"], 
+ { "kimlik":"m-002568","toprak":false,  "odak_yer":["Mataram"], 
   "t": "0742-01-01",
   "b": "Ho-ling başkenti She-p'o'dan P'o-lu-chia-ssu'ya taşındı (742-755 arası)",
   "tur": "siyaset",
@@ -6474,7 +6474,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "742-755 aralığı; ilk yıl alındı",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002645", "odak_yer":["Dali"], 
+ { "kimlik":"m-002645","toprak":false,  "odak_yer":["Dali"], 
   "t": "0753-01-01",
   "b": "Kara Chenla Çin'e elçi gönderdi (753); 754'te Çin ordusuyla Doğu Nanzhao'ya karşı",
   "tur": "ittifak",
@@ -6495,7 +6495,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "753-754 (yıl); gün yok",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002686", "odak_yer":["Dali"], 
+ { "kimlik":"m-002686","toprak":true,  "odak_yer":["Dali"], 
   "t": "0757-01-01",
   "b": "Nanzhao kralı Ko-lo-feng Yukarı Irrawaddy vadisini fethetti (757-763)",
   "tur": "isgal",
@@ -6517,7 +6517,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Hall: Kolofeng (748-79) üst Irrawaddy'yi denetlemek için kale yaptırdı, Pyu'yu 'may have subdued'."
  },
- { "kimlik":"m-002694", "odak_yer":["Indrapura"], 
+ { "kimlik":"m-002694","toprak":false,  "odak_yer":["Indrapura"], 
   "t": "0758-01-01",
   "b": "Çinliler Lin-yi adını bırakıp Huan-wang diyor; Champa'nın ağırlık merkezi güneye (Panduranga/Kauthara) kayıyor",
   "tur": "siyaset",
@@ -6537,7 +6537,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "758 (yıl); gün yok",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002752", "odak_yer":["Mataram"], 
+ { "kimlik":"m-002752","toprak":false,  "odak_yer":["Mataram"], 
   "t": "0774-01-01",
   "b": "Yabancı gemiciler Nha-trang'daki Po Nagar tapınağını yaktı (774); Cham kralı Satyavarman denizde yendi",
   "tur": "savas",
@@ -6559,7 +6559,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "'medang' kimliği 8. yy Orta Cava'yı (Sanjaya/Sailendra) temsil eder; Coedès saldırganı yalnız 'Java/K'un-lun' olarak anar — saldırganın Sailendra olduğu varsayımı atlasa aittir."
  },
- { "kimlik":"m-002803", "odak_yer":["Kamboçya"], 
+ { "kimlik":"m-002803","toprak":false,  "odak_yer":["Kamboçya"], 
   "t": "0791-01-01",
   "b": "Siem Reap ilindeki 791 yazıtı: Kamboçya'da Mahayana Budizminin en eski tanığı",
   "tur": "siyaset",
@@ -6579,7 +6579,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "791 (yıl); gün yok",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002837", "odak_yer":["Dali"], 
+ { "kimlik":"m-002837","toprak":false,  "odak_yer":["Dali"], 
   "t": "0801-01-01",
   "b": "Pyu kralı Tang sarayına resmî elçilik gönderdi (801-2); Nanzhao 800'de Pyu müzisyenleri hediye etti",
   "tur": "siyaset",
@@ -6600,7 +6600,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "800 ve 801-2 (yıl); gün yok",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002843", "odak_yer":["Angkor"], 
+ { "kimlik":"m-002843","toprak":true,  "odak_yer":["Angkor"], 
   "t": "0802-01-01",
   "b": "Jayavarman II'nin efektif hükümdarlığı başladı; Kamboçya Java'ya bağımlılıktan kurtuluyor",
   "tur": "hukumdar",
@@ -6622,7 +6622,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Mevcut Angkor-Kmer künyesi f=0802-01-01 ile uyumlu. Chenla künyesi t=0802; Coedès'e göre Chenla ile Angkor arasında net bir son gün yok — Jayavarman II ülkeyi aşamalı fethetti."
  },
- { "kimlik":"m-002852", "odak_yer":["Dali"], 
+ { "kimlik":"m-002852","toprak":true,  "odak_yer":["Dali"], 
   "t": "0805-01-01",
   "b": "Pyu bağlısı Mi-ch'en'in Çin elçiliği (805); 835'te Nanzhao Mi-ch'en'i yok etti",
   "tur": "siyaset",
@@ -6644,7 +6644,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Hall/Coedès çift teyit."
  },
- { "kimlik":"m-002968", "odak_yer":["Dali"], 
+ { "kimlik":"m-002968","toprak":false,  "odak_yer":["Dali"], 
   "t": "0832-01-01",
   "b": "Nanzhao Halin'i yağmalayıp 3000 Pyu esiri Yunnan'a götürdü (832)",
   "tur": "isgal",
@@ -6666,7 +6666,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Hall/Coedès çift teyit (yıl)."
  },
- { kimlik:"m-003042", odak_yer:["Prome (Pyay)"],
+ { kimlik:"m-003042","toprak":false,  odak_yer:["Prome (Pyay)"],
   "t": "0849-01-01",
   "b": "Pagan'ın Pyinbya tarafından surla çevrilmesi (849): Pyu merkezinin boşalması Pagan'a yaradı",
   "tur": "siyaset",
@@ -6685,7 +6685,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Pagan künyesi (devletler.js) f=0849; bu madde yalnız Pyu çözülüşünün sonrasını bağlar."
  },
- { "kimlik":"m-003156", "odak_yer":["Indrapura"], 
+ { "kimlik":"m-003156","toprak":false,  "odak_yer":["Indrapura"], 
   "t": "0875-01-01",
   "b": "İndravarman II Indrapura hanedanını kurdu (875)",
   "tur": "hukumdar",
@@ -6705,7 +6705,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "875 (yıl); gün yok",
   "kesinlik": "yil"
  },
- { "kimlik":"m-003730", "odak_yer":["Angkor"], 
+ { "kimlik":"m-003730","toprak":false,  "odak_yer":["Angkor"], 
   "t": "0950-01-01",
   "b": "Khmer akını Nha-trang'da püskürtüldü (≈950); Rajendravarman ordusu yenildi",
   "tur": "savas",
@@ -6727,7 +6727,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "'around 950': tahmini yıl."
  },
- { "kimlik":"m-003972", "odak_yer":["Indrapura"], 
+ { "kimlik":"m-003972","toprak":true,  "odak_yer":["Indrapura"], 
   "t": "0982-01-01",
   "b": "Le Hoan Champa başkenti Indrapura'yı yıktı (982)",
   "tur": "savas",
@@ -6749,7 +6749,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Başkent yıkımı geçici akındır; Cham kralı güneye kaçtı, Vietnamlı Lưu Kế Tông kuzeyi ele geçirdi (983-989) — sahiplik değişimi bu kümede yazılmadı."
  },
- { "kimlik":"m-004114", "odak_yer":["Vijaya"], 
+ { "kimlik":"m-004114","toprak":false,  "odak_yer":["Vijaya"], 
   "t": "1000-01-01",
   "b": "Champa başkenti Indrapura bırakılıp Vijaya'ya (Binh-dinh) taşındı (1000)",
   "tur": "siyaset",
@@ -6771,7 +6771,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Linyi-Champa (t=0999-12-31) ve Campa (f=1000-01-01) aynı polity'dir; künye ayrımı Vijaya'ya taşınmaya denk düşürülmüş. Yerleşim zincirleri bu günde 'linyi-champa'→'campa' olarak kırılır."
  },
- { "kimlik":"m-004254", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-004254","toprak":false,  "odak_yer":["Kaifeng"], 
   "t": "1017-01-01",
   "b": "Kadaram'dan Çin'e elçilik (1017), kral 'Haji Sumatrabhumi'",
   "tur": "siyaset",
@@ -6793,7 +6793,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Majumdar Kadaram=Kedah özdeşliğini kabul eden Coedès/Blagden çizgisini izler; bazı Çin elçiliklerinin Kadaram'dan mı Srivijaya'dan mı geldiği belirsizdir."
  },
- { "kimlik":"m-004297", "odak_yer":["Lopburi"], 
+ { "kimlik":"m-004297","toprak":false,  "odak_yer":["Lopburi"], 
   "t": "1022-01-01",
   "b": "Lopburi yazıtı: Suryavarman I döneminde Lavo'da Khmer varlığı (1022-25)",
   "tur": "siyaset",
@@ -6815,7 +6815,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Khmer yönetiminin başladığı kesin gün kaynakta yok; yazıt 'en geç' tanığıdır (BEYANLI YAKLAŞIKLIK: yerleşim zinciri 1022'de lavo → angkor-kmer kırılır)."
  },
- { "kimlik":"m-004323", "odak_yer":["Kançipuram (Kanchipuram)"], 
+ { "kimlik":"m-004323","toprak":true,  "odak_yer":["Kançipuram (Kanchipuram)"], 
   "t": "1025-01-01",
   "b": "Rajendra Chola Kadaram'ı aldı: kral Sangramavijayottungavarman esir (MS 1024-5)",
   "tur": "isgal",
@@ -6837,7 +6837,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Majumdar: 'none of the records ... gives any specific date for any of his conquests'. Akın süreklilik kesmedi: Kadaram ayrı devlet kaldı (aşağıdaki 1068-70 ve 1089 maddeleri)."
  },
- { "kimlik":"m-004734", "odak_yer":["Kançipuram (Kanchipuram)"], 
+ { "kimlik":"m-004734","toprak":true,  "odak_yer":["Kançipuram (Kanchipuram)"], 
   "t": "1069-01-01",
   "b": "Virarajendra Chola Kadaram'ı yeniden fethedip kralı eski yerine koydu (≈1069-70'ten önce)",
   "tur": "isgal",
@@ -6859,7 +6859,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Kesin yıl yok ('some time before 1069-70'): 1069 'en geç' sınırı."
  },
- { "kimlik":"m-004972", "odak_yer":["Kançipuram (Kanchipuram)"], 
+ { "kimlik":"m-004972","toprak":false,  "odak_yer":["Kançipuram (Kanchipuram)"], 
   "t": "1089-01-01",
   "b": "Kadaram'dan Chola kralına elçilik (MS 1089-90)",
   "tur": "siyaset",
@@ -6880,7 +6880,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1089-90 (yıl); gün yok",
   "kesinlik": "yil"
  },
- { "kimlik":"m-005124", "odak_yer":["Angkor"], 
+ { "kimlik":"m-005124","toprak":true,  "odak_yer":["Angkor"], 
   "t": "1100-01-01",
   "ic_not_ham_b":"Dvaravati'nin sonu: 11. yy'da Khmer genişlemesi, Mon bölgesi Khmer altında (künye t=1100)", "b": "Dvaravati'nin sonu: 11. yy'da Khmer genişlemesi, Mon bölgesi Khmer altında",
   "tur": "son",
@@ -6902,7 +6902,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yuzyil",
   "ic_not": "Dvaravati'nin 1100'de bittiği kaynakta açıkça yazılmaz; mevcut künye t değeri (devletler.js) ile uyum için yazıldı, BEYAN: kaynaklı son gün yok."
  },
- { "kimlik":"m-007730", "odak_yer":["Jambi"], 
+ { "kimlik":"m-007730","toprak":false,  "odak_yer":["Jambi"], 
   "t": "1286-01-01",
   "b": "Dharmasraya'da Amoghapasa heykeli dikildi (1286): Malayu kralı Tribhuvanaraja Maulivarmadeva",
   "tur": "siyaset",
@@ -6923,7 +6923,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Pencere sonrası (1286); Malayu'nun 1281 civarındaki durumunu (Çin'in 1281'de Malayu'ya Müslüman elçi göndermesi) çerçeveler."
  },
- { "kimlik":"m-008392", "odak_yer":["Trowulan"], 
+ { "kimlik":"m-008392","toprak":false,  "odak_yer":["Trowulan"], 
   "t": "1347-01-01",
   "b": "Adityavarman Malayupura'da Amoghapasa heykelinin arkasına yazıt kazıttı (1347)",
   "tur": "hukumdar",
@@ -6944,7 +6944,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Pencere sonrası (1347); künye t=1347 bu son tanığa dayanır."
  },
- { "kimlik":"m-008615", "odak_yer":["Trowulan"], 
+ { "kimlik":"m-008615","toprak":false,  "odak_yer":["Trowulan"], 
   "t": "1365-01-01",
   "b": "Nagarakritagama Langkasuka'yı Majapahit bağlıları arasında sayar (1365)",
   "tur": "siyaset",
@@ -6966,7 +6966,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Pencere sonrası (1365): künyenin son tanığı olduğu için yazıldı; 'bağlı' sayılması Cava vassallığının efektifliğini kanıtlamaz."
  },
- { "kimlik":"m-003168", "odak_yer":["Angkor"], 
+ { "kimlik":"m-003168","toprak":false,  "odak_yer":["Angkor"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -6987,7 +6987,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Karışık dönem; sınır tanımı 886 Ubon yazıtına dayanır."
  },
- { "kimlik":"m-003474", "odak_yer":["Angkor"], 
+ { "kimlik":"m-003474","toprak":false,  "odak_yer":["Angkor"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7008,7 +7008,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Sonraki metin IV. Jayavarman'ın cülusunu 928 verir (Coedès)."
  },
- { "kimlik":"m-003860", "odak_yer":["Angkor"], 
+ { "kimlik":"m-003860","toprak":false,  "odak_yer":["Angkor"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7028,7 +7028,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "968 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-004132", "odak_yer":["Angkor"], 
+ { "kimlik":"m-004132","toprak":false,  "odak_yer":["Angkor"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7049,7 +7049,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Suryavarman kendi cülusunu sonradan 1002 gösterdi (Coedès IX-1); 1010 mevcut madde (atlas) ile örtüşür."
  },
- { "kimlik":"m-004547", "odak_yer":["Angkor"], 
+ { "kimlik":"m-004547","toprak":false,  "odak_yer":["Angkor"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7069,7 +7069,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1050 (yıl başı)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-004556", "odak_yer":["Angkor"], 
+ { "kimlik":"m-004556","toprak":false,  "odak_yer":["Angkor"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7089,7 +7089,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1051 ve 1065 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-004697", "odak_yer":["Angkor"], 
+ { "kimlik":"m-004697","toprak":false,  "odak_yer":["Angkor"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7109,7 +7109,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1066 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-004798", "odak_yer":["Angkor"], 
+ { "kimlik":"m-004798","toprak":true,  "odak_yer":["Angkor"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7131,7 +7131,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Yıl aralığı: Coedès \"between 1074 and 1080\" (Harivarman IV 1074'te kral oldu); 1074-01-01 aralığın başı. Kalıcı işgal değil, akın."
  },
- { "kimlik":"m-004863", "odak_yer":["Angkor"], 
+ { "kimlik":"m-004863","toprak":false,  "odak_yer":["Angkor"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7151,7 +7151,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1080 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-005217", "odak_yer":["Angkor"], 
+ { "kimlik":"m-005217","toprak":false,  "odak_yer":["Angkor"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7171,7 +7171,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1107 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-005430", "odak_yer":["Angkor"], 
+ { "kimlik":"m-005430","toprak":false,  "odak_yer":["Angkor"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7192,7 +7192,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1128 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-005688", "odak_yer":["Angkor"], 
+ { "kimlik":"m-005688","toprak":false,  "odak_yer":["Angkor"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7213,7 +7213,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1150 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-005858", "odak_yer":["Angkor"], 
+ { "kimlik":"m-005858","toprak":false,  "odak_yer":["Angkor"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7233,7 +7233,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1165 dolayı",
   "kesinlik": "yil"
  },
- { "kimlik":"m-006052", "odak_yer":["Battambang"], 
+ { "kimlik":"m-006052","toprak":false,  "odak_yer":["Battambang"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7254,7 +7254,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Yazıt isyanın tam yılını vermez; 1182 prensin gelişi."
  },
- { "kimlik":"m-006477", "odak_yer":["Angkor"], 
+ { "kimlik":"m-006477","toprak":false,  "odak_yer":["Angkor"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7275,7 +7275,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1207 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-006603", "odak_yer":["Angkor"], 
+ { "kimlik":"m-006603","toprak":false,  "odak_yer":["Angkor"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7296,7 +7296,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1216 ve 1218 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-006739", "odak_yer":["Angkor"], 
+ { "kimlik":"m-006739","toprak":false,  "odak_yer":["Angkor"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7317,7 +7317,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Liste kısmen 1178 Ling-wai Tai-ta'dan alınmadır (Coedès XI-4); Pagan iddiası nominal."
  },
- { "kimlik":"m-006954", "odak_yer":["Sukhothai"], 
+ { "kimlik":"m-006954","toprak":true,  "odak_yer":["Sukhothai"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7339,7 +7339,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "ÇELİŞKİ: Coedès 'around 1220' (Indraditya'nın taç giyişi, Bölüm XII-5) verir; Hall 1238. Mevcut sukhothai künyesi f=1238 (Hall ile uyumlu). İki tarih de beyan."
  },
- { "kimlik":"m-007039", "odak_yer":["Angkor"], 
+ { "kimlik":"m-007039","toprak":false,  "odak_yer":["Angkor"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7359,7 +7359,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1243 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-004287", "odak_yer":["Vijaya"], 
+ { "kimlik":"m-004287","toprak":false,  "odak_yer":["Vijaya"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7380,7 +7380,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1021 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-004548", "odak_yer":["Vijaya"], 
+ { "kimlik":"m-004548","toprak":false,  "odak_yer":["Vijaya"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7400,7 +7400,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1050 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-004799", "odak_yer":["Vijaya"], 
+ { "kimlik":"m-004799","toprak":false,  "odak_yer":["Vijaya"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7420,7 +7420,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1074 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-004822", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-004822","toprak":false,  "odak_yer":["Kaifeng"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7442,7 +7442,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1076 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-004934", "odak_yer":["Vijaya"], 
+ { "kimlik":"m-004934","toprak":false,  "odak_yer":["Vijaya"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7462,7 +7462,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1086 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-005168", "odak_yer":["Vijaya"], 
+ { "kimlik":"m-005168","toprak":true,  "odak_yer":["Vijaya"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7483,7 +7483,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1103 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-005560", "odak_yer":["Vijaya"], 
+ { "kimlik":"m-005560","toprak":false,  "odak_yer":["Vijaya"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7503,7 +7503,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1139 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-005639", "odak_yer":["Vijaya"], 
+ { "kimlik":"m-005639","toprak":false,  "odak_yer":["Vijaya"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7523,7 +7523,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1147 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-005661", "odak_yer":["Angkor"], 
+ { "kimlik":"m-005661","toprak":false,  "odak_yer":["Angkor"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7544,7 +7544,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1148 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-005703", "odak_yer":["Vijaya"], 
+ { "kimlik":"m-005703","toprak":true,  "odak_yer":["Vijaya"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7565,7 +7565,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Panduranga adı Coedès metninde OCR bozuk; \"1160 after five years of battle\" cümlesi yalnız bölümün bu bağlamındadır."
  },
- { "kimlik":"m-005871", "odak_yer":["Vijaya"], 
+ { "kimlik":"m-005871","toprak":false,  "odak_yer":["Vijaya"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7585,7 +7585,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1167 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-006214", "odak_yer":["Angkor"], 
+ { "kimlik":"m-006214","toprak":true,  "odak_yer":["Angkor"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7606,7 +7606,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1192 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-006755", "odak_yer":["Vijaya"], 
+ { "kimlik":"m-006755","toprak":false,  "odak_yer":["Vijaya"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7626,7 +7626,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1226 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-007180", "odak_yer":["Vijaya"], 
+ { "kimlik":"m-007180","toprak":false,  "odak_yer":["Vijaya"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7647,7 +7647,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1252 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-007253", "odak_yer":["Vijaya"], 
+ { "kimlik":"m-007253","toprak":false,  "odak_yer":["Vijaya"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7668,7 +7668,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Coedès krala \"Jaya Indravarman (VI)\" der; XII-3'te yeğen Harideva Jaya Simhavarman adıyla geçer."
  },
- { "kimlik":"m-007433", "odak_yer":["Vijaya"], 
+ { "kimlik":"m-007433","toprak":false,  "odak_yer":["Vijaya"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7688,7 +7688,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1266 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-007648", "odak_yer":["Pekin"], 
+ { "kimlik":"m-007648","toprak":false,  "odak_yer":["Pekin"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7709,7 +7709,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1281 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002745", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-002745","toprak":false,  "odak_yer":["Xi'an"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7731,7 +7731,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Akıncıların Sailendra devletine bağı Coedès'te çıkarımdır (\"marked ... by incursions of the Sailendras\")."
  },
- { "kimlik":"m-002753", "odak_yer":["Nha Trang"], 
+ { "kimlik":"m-002753","toprak":false,  "odak_yer":["Nha Trang"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7752,7 +7752,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "774 ve 787 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002778", "odak_yer":["Borobudur (Kedu ovası)"], 
+ { "kimlik":"m-002778","toprak":false,  "odak_yer":["Borobudur (Kedu ovası)"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7772,7 +7772,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "782 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002931", "odak_yer":["Borobudur (Kedu ovası)"], 
+ { "kimlik":"m-002931","toprak":false,  "odak_yer":["Borobudur (Kedu ovası)"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7792,7 +7792,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "824 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-003090", "odak_yer":["Mataram"], 
+ { "kimlik":"m-003090","toprak":false,  "odak_yer":["Mataram"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7813,7 +7813,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "863 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-003424", "odak_yer":["Mataram"], 
+ { "kimlik":"m-003424","toprak":false,  "odak_yer":["Mataram"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7833,7 +7833,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "913 dolayı",
   "kesinlik": "yil"
  },
- { "kimlik":"m-004015", "odak_yer":["Bali"], 
+ { "kimlik":"m-004015","toprak":false,  "odak_yer":["Bali"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7854,7 +7854,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "989 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-006006", "odak_yer":["Bali"], 
+ { "kimlik":"m-006006","toprak":false,  "odak_yer":["Bali"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7874,7 +7874,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1178 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-004905", "odak_yer":["Pegu"], 
+ { "kimlik":"m-004905","toprak":true,  "odak_yer":["Pegu"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7896,7 +7896,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Pagan-Pegu ilişkisinin kronik anlatımı kısmen efsanevidir (Coedès)."
  },
- { "kimlik":"m-007649", "odak_yer":["Pagan"], 
+ { "kimlik":"m-007649","toprak":true,  "odak_yer":["Pagan"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7918,7 +7918,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Efsanevi anlatımın tarihi; yalnız yıl."
  },
- { "kimlik":"m-006832", "odak_yer":["Palembang"], 
+ { "kimlik":"m-006832","toprak":false,  "odak_yer":["Palembang"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7939,7 +7939,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1230 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-007097", "odak_yer":["Nakhon Si Thammarat"], 
+ { "kimlik":"m-007097","toprak":false,  "odak_yer":["Nakhon Si Thammarat"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7959,7 +7959,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1247 ve ~1270 (yıl)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-007783","odak_yer":["Samudra Pasai"],
+ { "kimlik":"m-007783","toprak":false, "odak_yer":["Samudra Pasai"],
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -7980,7 +7980,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Pencere (1281) dışı; kronik/TDV'deki 840 kuruluş tarihi kaynakta teyit edilmedi (ms1 künyesi)."
  },
- { "kimlik":"m-002940", "odak_yer":["Thaton","Pegu"], 
+ { "kimlik":"m-002940","toprak":true,  "odak_yer":["Thaton","Pegu"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8002,7 +8002,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Kronik tarihi; Coedès 'preferable' der (başka kronikler daha erken/geç tarih verir). Kuruluş yılı kesin değil."
  },
- { "kimlik":"m-004595", "odak_yer":["Thaton","Pagan"], 
+ { "kimlik":"m-004595","toprak":false,  "odak_yer":["Thaton","Pagan"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8024,7 +8024,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Hall (6): Shin Arahan'ın asıl etkisinin Kyanzittha döneminde olduğu savı; Coedès geleneksel anlatıyı aktarır. Çelişki beyanı: sefer nedeni."
  },
- { "kimlik":"m-004609", "odak_yer":["Thaton","Pagan"], 
+ { "kimlik":"m-004609","toprak":true,  "odak_yer":["Thaton","Pagan"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8046,7 +8046,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Coedès 142. dipnot: Pegu kroniklerde anılmaz, Thaton'dan kaçanlar Pegu'ya sığındı → Pegu'nun aynı anda düştüğü kesin değil."
  },
- { "kimlik":"m-002853", "odak_yer":["Pegu (Bago)"], 
+ { "kimlik":"m-002853","toprak":false,  "odak_yer":["Pegu (Bago)"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8067,7 +8067,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Yer yalnız bölge düzeyinde (Pegu adayı); 'yer' alanı yaklaşık."
  },
- { "kimlik":"m-002979", "odak_yer":["Dali"], 
+ { "kimlik":"m-002979","toprak":true,  "odak_yer":["Dali"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8089,7 +8089,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Çelişki: Coedès 'saldırı', Hall 'yıkım'. Yeni Tang Tarihi özgün metni açılmadı."
  },
- { "kimlik":"m-004139", "odak_yer":["Butuan"], 
+ { "kimlik":"m-004139","toprak":false,  "odak_yer":["Butuan"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8112,7 +8112,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Gün tek kaynakta (Scott); Song Shih özgün metni açılmadı.",
   "ic_not_takvim": "Çin takvimi tarihi Batı karşılığıyla Scott verir; Jülyen/Gregoryen belirtilmemiş, çeviri tarafımızdan yapılmadı."
  },
- { "kimlik":"m-004156", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-004156","toprak":false,  "odak_yer":["Kaifeng"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8135,7 +8135,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Sung Hui Yao Kao yalnız ay verir; gün Scott'ta.",
   "ic_not_takvim": "Batı karşılığı Scott'a aittir; çeviri tarafımızdan yapılmadı."
  },
- { "kimlik":"m-004158", "odak_yer":["Butuan"], 
+ { "kimlik":"m-004158","toprak":false,  "odak_yer":["Butuan"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8158,7 +8158,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Sung Hui Yao Kao: 'Ekim ya da Kasım' (yasak önerisi); gün yok → yıl hassasiyeti.",
   "ic_not_takvim": "Aylar Scott'un Batı karşılığıdır."
  },
- { "kimlik":"m-004175", "odak_yer":["Butuan"], 
+ { "kimlik":"m-004175","toprak":false,  "odak_yer":["Butuan"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8182,7 +8182,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Ay Sung Hui Yao Kao'dan (Temmuz/Ağustos); gün yok.",
   "ic_not_takvim": "Aylar Scott'un Batı karşılığıdır."
  },
- { "kimlik":"m-004201", "odak_yer":["Bata"], 
+ { "kimlik":"m-004201","toprak":false,  "odak_yer":["Bata"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8205,7 +8205,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Adı Scott 'Indianized name or title' sayar; hükümdar ya da unvan belirsiz.",
   "ic_not_takvim": "Aylar Scott'un Batı karşılığıdır."
  },
- { "kimlik":"m-010722", "odak_yer":["Cebu"], 
+ { "kimlik":"m-010722","toprak":false,  "odak_yer":["Cebu"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8226,7 +8226,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Cebu'ya varış günü bu oturumda okunan kaynaklarda yok."
  },
- { "kimlik":"m-011438", "odak_yer":["Legazpi","Cebu"], 
+ { "kimlik":"m-011438","toprak":true,  "odak_yer":["Legazpi","Cebu"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8248,7 +8248,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "UMIT-1115 maritim: gün Legazpi'nin kendi seyir raporundan (Blair & Robertson, The Philippine Islands 1493-1803, cilt 2, Project Gutenberg #13280: «we reached the port of Çibu on Friday, April 27, 1565») ve aynı ciltteki Legazpi seferi anlatısından («did not reach their destination until the twenty-seventh and thirtieth of April»); iki ayrı belge, tam metin okundu. Hall yalnız 'Nisan' der, TDV filipinler yalnız 1565. Cebu kasabasının ele geçirilişi 28 Nisan (aynı cilt, özet)."
  },
- { "kimlik":"m-003900", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-003900","toprak":false,  "odak_yer":["Kaifeng"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8271,7 +8271,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Ma-i'nin Mindoro olması Scott'un yorumudur (Sung Shih ch.139; dipnot 4). Yer Mindoro için atlasta yerleşim noktası yok; toprak maddesi değil.",
   "ic_not_takvim": "Çin dönem yılı → 972 Scott'un çevirisidir."
  },
- { "kimlik":"m-003973", "odak_yer":["Kanton"], 
+ { "kimlik":"m-003973","toprak":false,  "odak_yer":["Kanton"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8293,7 +8293,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Scott: Ma-i = Mindoro (yorum)."
  },
- { "kimlik":"m-005908", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-005908","toprak":false,  "odak_yer":["Kaifeng"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8315,7 +8315,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Akıncıların kimliği Scott'un çıkarımıdır ('more likely Filipino Visayans'); Vali Wang Ta-yu ve Chao Ju-kua Pescadores/Taiwan der. Toprak değişimi yok."
  },
- { "kimlik":"m-004244", "odak_yer":["Mataram"], 
+ { "kimlik":"m-004244","toprak":true,  "odak_yer":["Mataram"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8337,7 +8337,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Srivijaya'nın rolü kesin değil (Coedès: yalnız kışkırtmış/desteklemiş olabilir). Medang künyesi t=1016 ile uyumlu."
  },
- { "kimlik":"m-004278", "odak_yer":["Surabaya","Pasuruan"], 
+ { "kimlik":"m-004278","toprak":false,  "odak_yer":["Surabaya","Pasuruan"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8358,7 +8358,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Gün yok."
  },
- { "kimlik":"m-004347", "odak_yer":["Surabaya"], 
+ { "kimlik":"m-004347","toprak":false,  "odak_yer":["Surabaya"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8379,7 +8379,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Coedès 'Airlanga' yazımını kullanır."
  },
- { "kimlik":"m-004415", "odak_yer":["Vijaya"], 
+ { "kimlik":"m-004415","toprak":false,  "odak_yer":["Vijaya"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8400,7 +8400,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Madde yıl düzeyindedir."
  },
- { "kimlik":"m-004482", "odak_yer":["Surabaya"], 
+ { "kimlik":"m-004482","toprak":true,  "odak_yer":["Surabaya"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8423,7 +8423,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "ÇELİŞKİ: bölme tarihi Coedès'te yok ('ölümünden önce', ölüm 1049, Belahan kronogramı saka 971); Hall ölümden 'yaklaşık dört yıl önce' (≈1045) der; Majumdar 1042'yi dolaylı çıkarır. 1042 alındı (atlas künyeleri de 1042), kesin değil."
  },
- { "kimlik":"m-004539", "odak_yer":["Tidore"], 
+ { "kimlik":"m-004539","toprak":false,  "odak_yer":["Tidore"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8445,7 +8445,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Gün yok."
  },
- { "kimlik":"m-004637", "odak_yer":["Surabaya"], 
+ { "kimlik":"m-004637","toprak":false,  "odak_yer":["Surabaya"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8466,7 +8466,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Tarih hasarlı; Majumdar 'makul biçimde' 982 okur. 1053 bakır levha aynı yazarca 'çok bozuk kopya, özgünlüğü şüpheli' sayılır → yazılmadı."
  },
- { "kimlik":"m-005237", "odak_yer":["Tidore"], 
+ { "kimlik":"m-005237","toprak":false,  "odak_yer":["Tidore"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8487,7 +8487,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Majumdar 'probably' der; Kadiri atfı kesin değil."
  },
- { "kimlik":"m-006704", "odak_yer":["Bojonegoro"], 
+ { "kimlik":"m-006704","toprak":true,  "odak_yer":["Bojonegoro"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8509,7 +8509,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Coedès savaşı 1221, düşüşü 1222 verir (bölüm başlığı da 1222). 1222-01-01 alındı (atlas künye f/t = 1222)."
  },
- { "kimlik":"m-006771", "odak_yer":["Bojonegoro"], 
+ { "kimlik":"m-006771","toprak":false,  "odak_yer":["Bojonegoro"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8530,7 +8530,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Pararaton/Nagarakritagama'ya dayanan Cava kronik geleneği."
  },
- { "kimlik":"m-007109", "odak_yer":["Bojonegoro"], 
+ { "kimlik":"m-007109","toprak":false,  "odak_yer":["Bojonegoro"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8551,7 +8551,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Gün yok."
  },
- { "kimlik":"m-007204", "odak_yer":["Bojonegoro"], 
+ { "kimlik":"m-007204","toprak":false,  "odak_yer":["Bojonegoro"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8572,7 +8572,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Coedès 'by 1254' der: en geç 1254."
  },
- { "kimlik":"m-006740", "odak_yer":["Bojonegoro"], 
+ { "kimlik":"m-006740","toprak":false,  "odak_yer":["Bojonegoro"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8594,7 +8594,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Eser tarihi 1225; liste tarihleri karışık (Coedès). Wu-nu-ku = Moluccas = Ternate adayı (Majumdar işareti); Tidore ayrıca anılmaz."
  },
- { "kimlik":"m-005510", "odak_yer":["Tidore"], 
+ { "kimlik":"m-005510","toprak":false,  "odak_yer":["Tidore"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8615,7 +8615,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Atlas Kediri künyesinde 1135 maddesi zaten var (tekrar etmemek için bu madde hükümdar sırasını Coedès'e bağlar); Majumdar 1135/1136 belgeleri."
  },
- { "kimlik":"m-006955", "odak_yer":["Sukhothai"], 
+ { "kimlik":"m-006955","toprak":true,  "odak_yer":["Sukhothai"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8637,7 +8637,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "ÇELİŞKİ: Coedès olayı kesin tarihlemez; Indraditya'nın taç giymesini Rama Khamhaeng'in saltanatından geriye giderek 'around 1220' hesaplar (XII-5); Hall 1238. Hall alındı (sukhothai künyesi f=1238 ile tutarlı), Coedès ic_not'ta."
  },
- { "kimlik":"m-007688", "odak_yer":["Sukhothai"], 
+ { "kimlik":"m-007688","toprak":false,  "odak_yer":["Sukhothai"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8658,7 +8658,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "ÇELİŞKİ: atlasta mevcut madde '1275 Ramkhamhaeng Sukhothai tahtına çıktı' var; Coedès tahta çıkış yılını bilmez, Hall 1283 verir, stel yalnız 1283 yazısını ve 1285/1292'yi tarihler. 1275'in kaynağı bulunamadı → mevcut maddenin düzeltilmesi/kaynaklanması önerilir."
  },
- { "kimlik":"m-007738", "odak_yer":["Phayao"], 
+ { "kimlik":"m-007738","toprak":false,  "odak_yer":["Phayao"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8702,7 +8702,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Yazıtın kendisi pencere sonrası (1292); fetih yılları kaynakta ayrıca verilmez. Suphan Buri/Suphannaphum yerleşim zinciri için bu madde gün/yıl bağlamaz."
  },
- { "kimlik":"m-007384", "odak_yer":["Chiang Mai"], 
+ { "kimlik":"m-007384","toprak":true,  "odak_yer":["Chiang Mai"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8723,7 +8723,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Coedès 1261 (babanın yerine geçiş) + 'ertesi yıl' → 1262. Lan Na künyesi f=1262 ile aynı yıl."
  },
- { "kimlik":"m-005054", "odak_yer":["Phayao"], 
+ { "kimlik":"m-005054","toprak":true,  "odak_yer":["Phayao"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8744,7 +8744,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "'As early as': alt sınır/ilk tanık, kuruluş yılı kesin değil. Hall konumu Raheng kuzeyi ve nehir birleşimi diye verir; Coedès Phayao'yu Ing nehri yukarısında anar — konum tarifi tutarsız."
  },
- { "kimlik":"m-007008", "odak_yer":["Kaifeng"], 
+ { "kimlik":"m-007008","toprak":false,  "odak_yer":["Kaifeng"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8766,7 +8766,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Taylor 'a year later' der (1240 sonu + bir yıl); gün yok. Toprak değişimi yok (haydut inlerini temizleme seferi)."
  },
- { "kimlik":"m-007254", "odak_yer":["Karakurum"], 
+ { "kimlik":"m-007254","toprak":true,  "odak_yer":["Karakurum"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8789,7 +8789,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Taylor 'the last month of the year' der; Vietnam takvim yılının son ayı Batı takvimine göre Ocak 1258'e düşebilir (çevrilmedi); yıl hassasiyeti, YYYY-01-01. ic_not_takvim: yıl sonu aylar belirsiz. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Taylor, A History of the Vietnamese (2013) + Yuanshi 卷209 (憲宗7 [1257] Kasım-Aralık: 兀良合台 Annam'a girdi, 日煚 adaya kaçtı). Metin zh.wikisource transkripsiyonundan okundu; basili neşirle karşılaştırılmadı.",
   "ic_not_takvim": "Annam yılı sonu → Batı karşılığı (Ocak 1258 olasılığı) tablo ile çevrilmedi; yıl hassasiyeti."
  },
- { "kimlik":"m-007612", "odak_yer":["Hanoi"], 
+ { "kimlik":"m-007612","toprak":false,  "odak_yer":["Hanoi"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8811,7 +8811,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Taylor sayfa numarası yaklaşık (s. 129-131 aralığı). ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Taylor, A History of the Vietnamese (2013) + Yuanshi 卷209 (至元15 [1278] Ağustos, 禮部尚書柴椿 Annam'a elçi). Metin zh.wikisource transkripsiyonundan okundu; basili neşirle karşılaştırılmadı."
  },
- { "kimlik":"m-006833", "odak_yer":["Chiang Hung"], 
+ { "kimlik":"m-006833","toprak":false,  "odak_yer":["Chiang Hung"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8832,7 +8832,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Yıl kaynakta yok; 1223/1229 olaylarının çevresi → on yıllık hassasiyet (1230-01-01 yalnız işaret). Sipsong Panna künyesindeki f=1180 (Phanya Coeng) bu oturumda doğrulanamadı: Hall/Coedès Chiang Rung şefinin varlığını 13. yy ilk yarısı için gösterir, 1180 yok."
  },
- { "kimlik":"m-007785", "odak_yer":["Samudra Pasai"], 
+ { "kimlik":"m-007785","toprak":false,  "odak_yer":["Samudra Pasai"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8854,7 +8854,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Pasai künyesi (atlas) f=1281; Majumdar kuruluşu 1292-97 aralığına koyar, TDV kuruluşu 1280'ler der → çelişki beyanı: künye f için gözden geçirilmeli."
  },
- { "kimlik":"m-008076", "odak_yer":["Samudra Pasai"], 
+ { "kimlik":"m-008076","toprak":false,  "odak_yer":["Samudra Pasai"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8875,7 +8875,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Çelişki: atlas künyesindeki 1297 maddesi (Melik es-Salih mezar taşı) başka kaynaklıdır; Coedès 'en eski' derken 1320'yi anar → 1297 taşıyla tutarsızlık, TDV kaynağı esastır."
  },
- { "kimlik":"m-006941", "odak_yer":["Mrauk U"], 
+ { "kimlik":"m-006941","toprak":false,  "odak_yer":["Mrauk U"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8896,7 +8896,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Kronik tarihi, yazıtla doğrulanmadı; Hall yalnız listeyi aktarır. Launggyet künyesi (ms1) f=1237 ile uyumlu."
  },
- { "kimlik":"m-007739", "odak_yer":["Pagan"], 
+ { "kimlik":"m-007739","toprak":true,  "odak_yer":["Pagan"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8918,7 +8918,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Hall bağımsızlığın yılını vermez; Pagan'ın düşüşü (1287) ile birlikte anlatılır. 1287 üst sınır olarak alındı."
  },
- { "kimlik":"m-001428",
+ { "kimlik":"m-001428","toprak":false, 
   "t": "0401-01-01",
   "yer_id": "Kaveripattinam",
   "b": "Kalabhra kralı Acyutavikranta Çola ülkesini Kaveripattinam'dan yönetiyor",
@@ -8939,7 +8939,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yuzyil",
   "ic_not": "Yüzyıl hassasiyeti: 0401-01-01 yalnız '5. yüzyıl' demektir; gerçek yıl bilinmiyor."
  },
- { "kimlik":"m-001596", "odak_yer":["Banavasi"], 
+ { "kimlik":"m-001596","toprak":false,  "odak_yer":["Banavasi"], 
   "t": "0497-01-01",
   "b": "Ravivarman rakip kolu yenip Banavasi tahtını aldı",
   "tur": "hukumdar",
@@ -8959,7 +8959,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Tarih 'c.' verilmiş saltanat başıdır; onyil hassasiyeti."
  },
- { "kimlik":"m-001607", "odak_yer":["Valabhi"], 
+ { "kimlik":"m-001607","toprak":false,  "odak_yer":["Valabhi"], 
   "t": "0502-01-01",
   "b": "Dronasimha'nın Valabhi'den verilmiş en eski Maitraka hibesi",
   "tur": "hukumdar",
@@ -8978,7 +8978,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "A.D. 502 (hibe tarihi, Majumdar III)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-001613", "odak_yer":["Katmandu"], 
+ { "kimlik":"m-001613","toprak":false,  "odak_yer":["Katmandu"], 
   "t": "0506-01-01",
   "b": "Vasantadeva Licchavi tahtında (Samvat 428)",
   "tur": "hukumdar",
@@ -8998,7 +8998,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Çağ seçimi Majumdar'ın Saka çağı yorumuna dayanır (alternatifler: Vikrama, Gupta, 110'da başlayan özel Licchavi çağı)."
  },
- { "kimlik":"m-001626", "odak_yer":["Patna (Azîmâbâd)"], 
+ { "kimlik":"m-001626","toprak":false,  "odak_yer":["Patna (Azîmâbâd)"], 
   "t": "0512-01-01",
   "b": "Toramana'nın Hunları Eran'a kadar ilerledi",
   "tur": "isgal",
@@ -9019,7 +9019,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Toramana'nın 'kuruluş' tarihi 500 yuzyil hassasiyetli; 512 Önsöz'deki en eski tarihli ifade."
  },
- { "kimlik":"m-001630", "odak_yer":["Siyâlkot"], 
+ { "kimlik":"m-001630","toprak":false,  "odak_yer":["Siyâlkot"], 
   "t": "0515-01-01",
   "b": "Mihirakula babası Toramana'nın yerine geçti; başkent Sakala",
   "tur": "hukumdar",
@@ -9039,7 +9039,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Hiuen Tsang Mihirakula'yı 'yüzyıllar önce' yerleştirdiği için güvenilirliği sorgulanır; Majumdar yine de Sakala bilgisini aktarır."
  },
- { "kimlik":"m-001636", "odak_yer":["Siyâlkot"], 
+ { "kimlik":"m-001636","toprak":false,  "odak_yer":["Siyâlkot"], 
   "t": "0520-01-01",
   "b": "Çin elçisi Sung-yun Gandhara'daki Hun kralını ziyaret etti",
   "tur": "siyaset",
@@ -9059,7 +9059,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Elçinin gördüğü kralın Mihirakula ile özdeşliği 'olası' diye verilir."
  },
- { "kimlik":"m-001651", "odak_yer":["Valabhi"], 
+ { "kimlik":"m-001651","toprak":false,  "odak_yer":["Valabhi"], 
   "t": "0525-01-01",
   "b": "Dhruvasena I'in hibeleri başlıyor (GE 206-226)",
   "tur": "hukumdar",
@@ -9078,7 +9078,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "GE 206-226 = A.D. 525-545 (Majumdar III)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-001664", "odak_yer":["Gvalyar"], 
+ { "kimlik":"m-001664","toprak":false,  "odak_yer":["Gvalyar"], 
   "t": "0530-01-01",
   "b": "Mihirakula'nın 15. yıl yazıtı: egemenlik Gwalior'a kadar",
   "tur": "isgal",
@@ -9098,7 +9098,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Gwalior'da atlas yerleşimi var (Gvalyar) ama bu küme onun zincirini yazmadı (tek tanık, tarihsiz sınır)."
  },
- { "kimlik":"m-001693", "odak_yer":["Denduluru"], 
+ { "kimlik":"m-001693","toprak":false,  "odak_yer":["Denduluru"], 
   "t": "0535-01-01",
   "b": "I. Madhavavarman Janasraya dönemi başlıyor (c.535-585)",
   "tur": "hukumdar",
@@ -9118,7 +9118,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Madhavavarman'ın kimliği (tek mi iki kral mı) tartışmalı; Majumdar tek kral sayar."
  },
- { "kimlik":"m-001703", "odak_yer":["Banavasi"], 
+ { "kimlik":"m-001703","toprak":true,  "odak_yer":["Banavasi"], 
   "t": "0537-01-01",
   "b": "Harivarman döneminde Pulakesin I Badami'de bağımsız hanedan kurdu",
   "tur": "bolunme",
@@ -9138,7 +9138,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Olayın yılı kaynakta yoktur; saltanat başı yazıldı."
  },
- { "kimlik":"m-001711", "odak_yer":["Banavasi"], 
+ { "kimlik":"m-001711","toprak":false,  "odak_yer":["Banavasi"], 
   "t": "0540-01-01",
   "b": "Küçük kol Krishnavarman II Banavasi'nin büyük kolunu devirdi",
   "tur": "birlesme",
@@ -9158,7 +9158,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Majumdar'ın iki kronolojisi (büyük kol c.547'de biter; küçük kol 540'ta devirir) çakışır; yıl yaklaşıktır."
  },
- { "kimlik":"m-001749", "odak_yer":["Denduluru"], 
+ { "kimlik":"m-001749","toprak":false,  "odak_yer":["Denduluru"], 
   "t": "0553-01-01",
   "b": "Maukhari İşanavarman Andhra'yı (Vişnukundina) yendiğini ilan etti",
   "tur": "savas",
@@ -9179,7 +9179,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Kaynağın kendisi 'olasılıkla Vişnukundinalar' der (İşanavarman bilinen tarihi 554)."
  },
- { "kimlik":"m-001754", "odak_yer":["Kannauc"], 
+ { "kimlik":"m-001754","toprak":false,  "odak_yer":["Kannauc"], 
   "t": "0554-01-01",
   "b": "İşanavarman'ın bilinen tarihi: Maukhari yükselişi",
   "tur": "hukumdar",
@@ -9199,7 +9199,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Bu tarih 'genellikle' 554 sayılır; Maukhari künyesi f=0550 onyil ile uyumlu."
  },
- { "kimlik":"m-001761", "odak_yer":["Valabhi"], 
+ { "kimlik":"m-001761","toprak":true,  "odak_yer":["Valabhi"], 
   "t": "0556-01-01",
   "b": "Guhasena artık hiçbir egemen tanımıyor: fiilî bağımsızlık",
   "tur": "siyaset",
@@ -9219,7 +9219,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Başlangıç iki okumaya dayanır (237/240); 556 alındı."
  },
- { "kimlik":"m-001762", "odak_yer":["Anuradhapura"], 
+ { "kimlik":"m-001762","toprak":false,  "odak_yer":["Anuradhapura"], 
   "t": "0556-01-01",
   "b": "Rohana'lı Mahanaga Anuradhapura tahtını ele geçirdi",
   "tur": "isyan",
@@ -9239,7 +9239,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Sri Lanka krallık sıralamaları Mahavamsa/Culavamsa'ya dayanır; Majumdar sıralamayı Geiger'den alır. Yıl hassasiyeti."
  },
- { "kimlik":"m-001792", "odak_yer":["Banavasi"], 
+ { "kimlik":"m-001792","toprak":true,  "odak_yer":["Banavasi"], 
   "t": "0565-01-01",
   "b": "Ajavarman Chalukya I. Kirtivarman'a bağlandı",
   "tur": "siyaset",
@@ -9259,7 +9259,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Bağlanma yılı kaynakta açıkça verilmez, Ajavarman saltanat başı yazıldı."
  },
- { "kimlik":"m-001793", "odak_yer":["Serahs"], 
+ { "kimlik":"m-001793","toprak":false,  "odak_yer":["Serahs"], 
   "t": "0565-01-01",
   "b": "Türk-Pers birliği Oksus'taki Hun merkezini ezdi",
   "tur": "savas",
@@ -9280,7 +9280,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Taraf 'Türkler' atlas kimliğine bağlanamadı; yalnız Sâsânî yazıldı. || 16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: ÇELİŞKİ: k1 (Majumdar, Hist. and Culture of the Indian People III, 1954) 563-567 verir, madde 565; UNESCO c. III (1996) 557-561, TDV «turk»/«tohâristan» 557, Iranica 558-561 (kayıttan). Bağımsız üç modern/akademik kaynak 557-561 aralığında birleşir; Majumdar (1954) en eskisidir. Hakemli karar: 557-561. Bu madde ms1_1000_ortadogu'daki m-001765 (0557, Eftalit devleti yıkıldı) ile aynı olayın mükerrer kaydı olabilir. k1 = kayıttaki mevcut kaynak alıntısı; bu denetimde k1 sayfası yeniden açılmadı (alıntı kayıttan alındı), k2 doğrudan okundu. [k2: Harmatta, J. (ed.), History of Civilizations of Central Asia, Vol. III: The Crossroads of Civilizations, A.D. 250 to 750, UNESCO, Paris 1996 (ISBN 978-92-3-103211-0); tam metin: https://archive.org/details/history-of-civilizations-of-central-asia-v.-3-kashmir-treasure (djvu.txt okundu; sayfa no OCR metninden güvenle çıkarılamadı, bölüm adıyla anılır) — Ch. 14 Part One: Eftalit İmparatorluğu 557-561 arasında ezildi (UNESCO); k1 Majumdar 1954: \"some time between A.D. 563 and 567\"] ÖNERİ (uygulanmadı, karar KASA/Emre): t: 0565-01-01 → yıl 557-561 aralığına çekilmeli (tek yıl seçilirse 0557, m-001765 ile aynı); neden: UNESCO III 557-561, TDV 557; Majumdar 563-567 eski ve yalnız bu madde dayanıyor. Mükerrerlik m-001765 ile değerlendirilmeli (silme önerilmiyor, birleştirme/beyan kararı Emre'nin)."
  },
- { "kimlik":"m-001826", "odak_yer":["Kannauc"], 
+ { "kimlik":"m-001826","toprak":false,  "odak_yer":["Kannauc"], 
   "t": "0576-01-01",
   "b": "Sarvavarman tahta çıktı; Maukhari üstünlüğü sürdü (576-580)",
   "tur": "hukumdar",
@@ -9300,7 +9300,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Sikke tarihlerinin rakamları belirsizdir, geçici kronoloji (Majumdar)."
  },
- { "kimlik":"m-001841", "odak_yer":["Kannauc"], 
+ { "kimlik":"m-001841","toprak":false,  "odak_yer":["Kannauc"], 
   "t": "0580-01-01",
   "b": "Avantivarman Maukhari tahtında (c.580-600)",
   "tur": "hukumdar",
@@ -9320,7 +9320,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Bana'nın övgüsü bir evlilik ittifakı bağlamındadır; Majumdar mübalağa payı olduğunu belirtir."
  },
- { "kimlik":"m-001856","odak_yer":["Kalinganagara"],
+ { "kimlik":"m-001856","toprak":false, "odak_yer":["Kalinganagara"],
   "t": "0583-01-01",
   "b": "II. Indravarman 'tüm Kalinga'nın efendisi' unvanıyla tahtta (Ganga yılı 87-91)",
   "tur": "hukumdar",
@@ -9340,7 +9340,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Ganga çağı başlangıcı 496-498 arası değişir; yıl hassasiyeti."
  },
- { "kimlik":"m-001871", "odak_yer":["Kançipuram"], 
+ { "kimlik":"m-001871","toprak":true,  "odak_yer":["Kançipuram"], 
   "t": "0590-01-01",
   "b": "Kadungon (Pandya) ve Simhavishnu (Pallava) Kalabhra egemenliğini kırdı",
   "tur": "son",
@@ -9362,7 +9362,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Atlas devletler.js 'pandya-1' f=0601; Majumdar Kadungon'u ≈590-620 verir (künye düzeltme önerisi: pandya-1 f ≈ 0590)."
  },
- { "kimlik":"m-001872", "odak_yer":["Gauhâtî"], 
+ { "kimlik":"m-001872","toprak":false,  "odak_yer":["Gauhâtî"], 
   "t": "0590-01-01",
   "b": "Mahasena-gupta Brahmaputra kıyısında Kamarupa kralını yendi",
   "tur": "savas",
@@ -9383,7 +9383,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Yıl kaynakta verilmez; onyil hassasiyeti."
  },
- { "kimlik":"m-001879", "odak_yer":["Patna (Azîmâbâd)"], 
+ { "kimlik":"m-001879","toprak":true,  "odak_yer":["Patna (Azîmâbâd)"], 
   "t": "0595-01-01",
   "b": "Mahasena-gupta Malava'yı kaybetti: Kalaçuri Sankaragana Ujjayini'de",
   "tur": "isgal",
@@ -9403,7 +9403,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Uccayn atlas yerleşimi var; zinciri başka kümenin işi, sınır tarihi gün düzeyinde bilinmez (isgal yazıldı)."
  },
- { "kimlik":"m-001905", "odak_yer":["Valabhi"], 
+ { "kimlik":"m-001905","toprak":false,  "odak_yer":["Valabhi"], 
   "t": "0606-01-01",
   "b": "I. Siladitya (Dharmaditya) tahtta: 606-612",
   "tur": "hukumdar",
@@ -9422,7 +9422,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "A.D. 606-612 (Majumdar III)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-001908", "odak_yer":["Anuradhapura"], 
+ { "kimlik":"m-001908","toprak":true,  "odak_yer":["Anuradhapura"], 
   "t": "0608-01-01",
   "b": "Silamegha-varna başkenti ve kuzeyi ele geçirdi",
   "tur": "isyan",
@@ -9442,7 +9442,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Sıralama ve tarih Geiger'e dayanır; yıl hassasiyeti."
  },
- { "kimlik":"m-001913", "odak_yer":["Katmandu"], 
+ { "kimlik":"m-001913","toprak":false,  "odak_yer":["Katmandu"], 
   "t": "0610-01-01",
   "b": "Mahasamanta Amsuvarman fiilî yönetici oldu; çifte yönetim başladı",
   "tur": "siyaset",
@@ -9462,7 +9462,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Çağ yorumu tartışmalı: Levi 595 başlangıçlı Tibet kökenli çağ, Basak Harşa çağı (638-651) öne sürer; Majumdar Saka çağını tercih eder."
  },
- { "kimlik":"m-001914", "odak_yer":["Banavasi"], 
+ { "kimlik":"m-001914","toprak":false,  "odak_yer":["Banavasi"], 
   "t": "0610-01-01",
   "b": "Pulakesin II Banavasi'yi kuşattı; Bhogivarman öldü",
   "tur": "son",
@@ -9482,7 +9482,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Chalukya devleti atlas kimliği bu kümede yok."
  },
- { "kimlik":"m-001974", "odak_yer":["Karnasuvarna (Rajbadidanga)"], 
+ { "kimlik":"m-001974","toprak":false,  "odak_yer":["Karnasuvarna (Rajbadidanga)"], 
   "t": "0619-01-01",
   "b": "Sailodbhava Madhavaraja II Sasanka'nın üstünlüğünü tanıyor (Ganjam bakır levha, 619)",
   "tur": "siyaset",
@@ -9503,7 +9503,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Levha Gupta çağı 300 ile tarihli."
  },
- { "kimlik":"m-001979", "odak_yer":["Denduluru"], 
+ { "kimlik":"m-001979","toprak":false,  "odak_yer":["Denduluru"], 
   "t": "0620-01-01",
   "b": "III. Vikramendravarman Lendulura (Denduluru) vâsakasından hibe verdi",
   "tur": "hukumdar",
@@ -9523,7 +9523,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Denduluru yerleşiminin s: zinciri bu saltanat başından (620, onyil) başlatıldı; hibe tarihi ≈630."
  },
- { "kimlik":"m-002073", "odak_yer":["Denduluru"], 
+ { "kimlik":"m-002073","toprak":true,  "odak_yer":["Denduluru"], 
   "t": "0631-01-01",
   "b": "Pulakesin II Pishtapura'yı aldı; Vişnukundina krallığı çöktü",
   "tur": "isgal",
@@ -9543,7 +9543,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Chalukya devleti atlas kimliği bu kümede yok; Denduluru zinciri 631'de biter."
  },
- { "kimlik":"m-002115", "odak_yer":["Karnasuvarna (Rajbadidanga)"], 
+ { "kimlik":"m-002115","toprak":false,  "odak_yer":["Karnasuvarna (Rajbadidanga)"], 
   "t": "0637-01-01",
   "b": "Sasanka Magadha'da öldü (Hiuen Tsang 637-8'den kısa süre önce)",
   "tur": "hukumdar",
@@ -9563,7 +9563,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Ölüm yılı bilinmiyor (619-637 arası); künye t=0637 üst sınırdır."
  },
- { "kimlik":"m-002135", "odak_yer":["Kannauc"], 
+ { "kimlik":"m-002135","toprak":false,  "odak_yer":["Kannauc"], 
   "t": "0640-01-01",
   "b": "II. Dhruvasena Malwa'nın bir kısmını elinde tutuyor (640-641 hibesi)",
   "tur": "siyaset",
@@ -9584,7 +9584,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Majumdar Harşa'nın Valabhi'yi fethedip vasal yaptığı görüşünü reddeder."
  },
- { "kimlik":"m-002165", "odak_yer":["Deybül"], 
+ { "kimlik":"m-002165","toprak":false,  "odak_yer":["Deybül"], 
   "t": "0643-01-01",
   "b": "Araplar'ın Debal'e ilk deniz akını (643 civarı)",
   "tur": "savas",
@@ -9604,7 +9604,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "TDV: Hz. Ömer zamanında denizden ilk sefer sonuçsuz kaldı (15/636) — iki kaynak yıl bakımından ayrışır (TDV 636, Majumdar 643); Debal yerleşim kaydı yok."
  },
- { "kimlik":"m-002166", "odak_yer":["Kannauc"], 
+ { "kimlik":"m-002166","toprak":true,  "odak_yer":["Kannauc"], 
   "t": "0643-01-01",
   "b": "Harşa Utkala ve Kongoda'yı fethetti (643'e kadar)",
   "tur": "isgal",
@@ -9625,7 +9625,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Majumdar: 'by A.D. 643' — fetih yılı belli değil, 643 üst sınır."
  },
- { "kimlik":"m-002167", "odak_yer":["Lhasa"], 
+ { "kimlik":"m-002167","toprak":false,  "odak_yer":["Lhasa"], 
   "t": "0643-01-01",
   "b": "Narendradeva Tibet desteğiyle Nepal tahtında",
   "tur": "hukumdar",
@@ -9646,7 +9646,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "İkinci alıntı Amsuvarman için (Tibet vasallığının başlangıcı); Narendradeva'nın vasallığı aynı bölümde ve 'Nepal after Amsuvarman' bölümünde (Levi'ye dayanarak) anlatılır."
  },
- { "kimlik":"m-002189", "odak_yer":["Ahar"], 
+ { "kimlik":"m-002189","toprak":false,  "odak_yer":["Ahar"], 
   "t": "0646-01-01",
   "b": "Sila (Siladitya) ve Aparajita'nın tarihli yazıtları (VS 703 ve 718)",
   "tur": "hukumdar",
@@ -9666,7 +9666,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Vikrama yılı kaydı yıl hassasiyetinde."
  },
- { "kimlik":"m-002195", "odak_yer":["Kannauc"], 
+ { "kimlik":"m-002195","toprak":false,  "odak_yer":["Kannauc"], 
   "t": "0647-01-01",
   "b": "Harşa'nın ölümünden sonra Geç Guptalar Magadha'yı tuttu",
   "tur": "hukumdar",
@@ -9687,7 +9687,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Kesin yıl yok; Harşa künyesi t=0647 kullanıldı."
  },
- { "kimlik":"m-002199", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-002199","toprak":false,  "odak_yer":["Xi'an"], 
   "t": "0648-01-01",
   "b": "Narendradeva Çin elçisi Wang Hiuen-tse'ye 7.000 atlı verdi",
   "tur": "ittifak",
@@ -9708,7 +9708,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Yardımın yılı kaynakta 'kısa süre sonra' diye verilir; 648 yazıldı."
  },
- { "kimlik":"m-002212", "odak_yer":["Mainamati (Cumilla)"], 
+ { "kimlik":"m-002212","toprak":false,  "odak_yer":["Mainamati (Cumilla)"], 
   "t": "0650-01-01",
   "b": "Khadga hanedanı Doğu Bengal'de hüküm sürüyor (7. yüzyılın ikinci yarısı)",
   "tur": "hukumdar",
@@ -9728,7 +9728,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yuzyil",
   "ic_not": "Kesin yıl yok; künye f=0625/t=0705 Majumdar'da doğrulanmadı (yalnız '7. yüzyılın ikinci yarısı'). Karmanta başkent bilgisi Majumdar'da yok."
  },
- { "kimlik":"m-002269", "odak_yer":["Aror (Alor, Rohri yakını)"], 
+ { "kimlik":"m-002269","toprak":false,  "odak_yer":["Aror (Alor, Rohri yakını)"], 
   "t": "0663-01-01",
   "b": "Kikan (Bolan) halkı Arap ordusunu püskürttü",
   "tur": "savas",
@@ -9748,7 +9748,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Çaç-nâme Kikan'ı Sind'in merkezî bölümü sayar."
  },
- { "kimlik":"m-002273", "odak_yer":["Kâbil"], 
+ { "kimlik":"m-002273","toprak":true,  "odak_yer":["Kâbil"], 
   "t": "0664-04-04",
   "b": "Araplar Kâbil'e ulaştı ve Türk Şâhî hükümdarını haraca bağladı (44/664)",
   "tur": "savas",
@@ -9770,7 +9770,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "ic_not_takvim: hicrî 44 (aritmetik sivil takvim, ±2 gün) 664-04-04…665-03-23 aralığındadır, miladî 664 ile kesişimin ilk günü alındı. Künye f=0665: TDV'ye göre Türk Şâhî hükümdarı 664'te zaten Kâbil'dedir → künye f ≤ 0664 olmalı (düzeltme önerisi).",
   "ic_not_takvim": "hicrî 44 = 664-04-04…665-03-23 (aritmetik, ±2 gün); kesişimin ilk günü 0664-04-04"
  },
- { "kimlik":"m-002281", "odak_yer":["Kançipuram"], 
+ { "kimlik":"m-002281","toprak":true,  "odak_yer":["Kançipuram"], 
   "t": "0668-01-01",
   "b": "Manavarman Pallava ordusuyla Anuradhapura tahtını aldı",
   "tur": "isgal",
@@ -9791,7 +9791,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Geiger Manavarman'ın tahta çıkışını 676 verir; Majumdar Pallava Narasimha-varman I'in 674'ten önce öldüğünü gerekçe göstererek 676'yı reddeder ve 668'i kabul eder (çelişki beyanı)."
  },
- { "kimlik":"m-002299", "odak_yer":["Patna (Azîmâbâd)"], 
+ { "kimlik":"m-002299","toprak":false,  "odak_yer":["Patna (Azîmâbâd)"], 
   "t": "0672-01-01",
   "b": "Adityasena'nın Shahpur yazıtı (672)",
   "tur": "hukumdar",
@@ -9811,7 +9811,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Yazıtın tarih okuması belirsiz; Majumdar 'üçüncü çeyrek yedinci yüzyıl' der."
  },
- { "kimlik":"m-002313","odak_yer":["Kalinganagara"],
+ { "kimlik":"m-002313","toprak":false, "odak_yer":["Kalinganagara"],
   "t": "0679-01-01",
   "b": "Devendravarman tüm Kalinga'nın üstünlüğünü ilan etti (Ganga yılı 183-195)",
   "tur": "hukumdar",
@@ -9831,7 +9831,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Önceki kral IV. Indravarman'la (son tarih 650) ilişki belirsiz."
  },
- { "kimlik":"m-002332", "odak_yer":["Kâbil"], 
+ { "kimlik":"m-002332","toprak":false,  "odak_yer":["Kâbil"], 
   "t": "0683-01-01",
   "b": "Kâbil isyan etti; Junzah savaşında Arap ordusu bozguna uğradı",
   "tur": "savas",
@@ -9852,7 +9852,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Majumdar Kâbil hükümdarını 'Türk Şâhî' olarak adlandırmaz; Türk Şâhî ile özdeşlik TDV Kâbil maddesinden (7. yy'da Türkşâhîler dönemi) çıkarılır (BEYANLI YAKLAŞIKLIK)."
  },
- { "kimlik":"m-002387", "odak_yer":["Kâbil"], 
+ { "kimlik":"m-002387","toprak":false,  "odak_yer":["Kâbil"], 
   "t": "0697-03-30",
   "b": "Haccâc'ın gönderdiği İbn Ebû Bekre başarısız oldu (78/697); Kâbil ve Zabul kralları Arapları bozdu",
   "tur": "savas",
@@ -9874,7 +9874,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "ic_not_takvim: hicrî 78 aritmetik sivil takvimle 697-03-30…698-03-19 (±2 gün); miladî 697 ile kesişimin ilk günü alındı. Majumdar sefer yılını Haccâc'ın valiliğinin (695) hemen sonrası verir.",
   "ic_not_takvim": "hicrî 78 = 697-03-30…698-03-19 (aritmetik, ±2 gün); kesişimin ilk günü 0697-03-30"
  },
- { "kimlik":"m-002397", "odak_yer":["Haydarâbâd"], 
+ { "kimlik":"m-002397","toprak":true,  "odak_yer":["Haydarâbâd"], 
   "t": "0700-01-01",
   "b": "Dahar tüm Sind'in tek hükümdarı oldu (c.700)",
   "tur": "hukumdar",
@@ -9894,7 +9894,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Kaynak Çaç-nâme (13. yy); Majumdar ayrıntıların hep güvenilir olmadığını söyler."
  },
- { "kimlik":"m-002425", "odak_yer":["Kûfe"], 
+ { "kimlik":"m-002425","toprak":false,  "odak_yer":["Kûfe"], 
   "t": "0708-01-01",
   "b": "Haccâc'la savaş yeniden başladı: Debal korsanları ve Ubeydullah'ın yenilgisi",
   "tur": "savas",
@@ -9915,7 +9915,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Majumdar bu olayın düşmanlığın kökeni olduğu görüşünü reddeder."
  },
- { "kimlik":"m-002458", "odak_yer":["Kûfe"], 
+ { "kimlik":"m-002458","toprak":true,  "odak_yer":["Kûfe"], 
   "t": "0712-01-01",
   "b": "Muhammed b. Kâsım Debil'i aldı",
   "tur": "savas",
@@ -9937,7 +9937,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "ic_not_takvim: hicrî 93 yılı (aritmetik sivil takvim, ±2 gün) 711-10-19 ile 712-10-06 arasıdır; TDV'nin miladî 712'siyle kesişimin ilk günü 712-01-01 alındı. Debal'in yeri belirsiz (Thatta ya da Bhambor — Majumdar III).",
   "ic_not_takvim": "hicrî 93 = 711-10-19…712-10-06 (aritmetik, ±2 gün); kesişimin ilk günü 0712-01-01"
  },
- { "kimlik":"m-002461", "odak_yer":["Kûfe"], 
+ { "kimlik":"m-002461","toprak":true,  "odak_yer":["Kûfe"], 
   "t": "0712-06-20",
   "b": "Rawar (Raor) savaşı: Dahar öldürüldü (10 Ramazan 93)",
   "tur": "savas",
@@ -9958,7 +9958,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "TDV Dahir'in öldüğü savaşı tarihler; Majumdar'a göre Alor (Aror) bu savaştan sonra Brahmanabad'ın altı aylık kuşatmasının ardından teslim oldu (713'e sarkar). TDV esastır; Aror sınır maddesi bu güne bağlandı (çelişki beyanı)."
  },
- { "kimlik":"m-002469", "odak_yer":["Kâbil"], 
+ { "kimlik":"m-002469","toprak":false,  "odak_yer":["Kâbil"], 
   "t": "0714-01-01",
   "b": "Haccâc'ın ölümüyle Türkşâhîler haraç vermeyi bıraktı (95/714)",
   "tur": "siyaset",
@@ -9979,7 +9979,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "ic_not_takvim: hicrî 95 (aritmetik, ±2 gün) 713-09-26…714-09-15; miladî 714 ile kesişimin ilk günü 0714-01-01.",
   "ic_not_takvim": "hicrî 95 = 713-09-26…714-09-15 (aritmetik, ±2 gün); kesişimin ilk günü 0714-01-01"
  },
- { "kimlik":"m-002504", "odak_yer":["Kûfe"], 
+ { "kimlik":"m-002504","toprak":true,  "odak_yer":["Kûfe"], 
   "t": "0724-01-01",
   "b": "Jaisimha'nın isyanı bastırıldı: Sind'in Hindu hanedanı sona erdi",
   "tur": "son",
@@ -10000,7 +10000,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Kesin yıl yok; halifelik başı yazıldı."
  },
- { "kimlik":"m-002524", "odak_yer":["Patna (Azîmâbâd)"], 
+ { "kimlik":"m-002524","toprak":false,  "odak_yer":["Patna (Azîmâbâd)"], 
   "t": "0730-01-01",
   "b": "Yasovarman Gauda ve Magadha'ya sefer yaptı; Geç Gupta sonu belirsiz",
   "tur": "isgal",
@@ -10020,7 +10020,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Yasovarman atlas kimliği yok; Geç Gupta sonu kaynakta belirsiz olduğu için künye t=0750 yuzyil hassasiyetli yaklaşık kalır."
  },
- { "kimlik":"m-002550", "odak_yer":["Katmandu"], 
+ { "kimlik":"m-002550","toprak":false,  "odak_yer":["Katmandu"], 
   "t": "0737-01-01",
   "b": "Jayadeva'nın bilinen tek tarihi (Samvat 159)",
   "tur": "hukumdar",
@@ -10040,7 +10040,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Majumdar IV 'Jayadeva II' adını kullanır; aynı kişi olduğu varsayıldı."
  },
- { "kimlik":"m-002555", "odak_yer":["Çitor"], 
+ { "kimlik":"m-002555","toprak":true,  "odak_yer":["Çitor"], 
   "t": "0738-01-01",
   "b": "Bappa Rawal Çitor'u Mori kralından aldı (geleneksel)",
   "tur": "isgal",
@@ -10060,7 +10060,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "ÇELİŞKİ BEYANI: Tod 728, Ojha 734, Majumdar kuşkulu; tarih 738 onyil hassasiyetiyle yazıldı. Çitor'un Guhila başkenti olduğu 10. yüzyıldan önce belgelenmemiştir (Majumdar IV)."
  },
- { "kimlik":"m-002610", "odak_yer":["Chamba"], 
+ { "kimlik":"m-002610","toprak":false,  "odak_yer":["Chamba"], 
   "t": "0750-01-01",
   "b": "Chamba'da Mushana hanedanından Ajitavarman (8. yüzyıl ortası)",
   "tur": "hukumdar",
@@ -10080,7 +10080,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Brahmapura yerleşimi çift tanık bulunamadığı için yazılmadı (tek tanık: OSM)."
  },
- { "kimlik":"m-002646", "odak_yer":["Ahar"], 
+ { "kimlik":"m-002646","toprak":false,  "odak_yer":["Ahar"], 
   "t": "0753-01-01",
   "b": "Bappa tahtı bıraktı (yaklaşık)",
   "tur": "hukumdar",
@@ -10120,7 +10120,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Yıkımın nedeni (Arap akını vs.) kaynakta çözülmemiştir; girdi t=0766 ile uyumlu."
  },
- { "kimlik":"m-002812", "odak_yer":["Kâbil"], 
+ { "kimlik":"m-002812","toprak":true,  "odak_yer":["Kâbil"], 
   "t": "0795-03-27",
   "b": "Abbâsî komutanı İbrâhim b. Cibrâîl Kâbil'e girdi; Türkşâhî hükümdarı Müslüman olup haraç verdi (179/795)",
   "tur": "savas",
@@ -10142,7 +10142,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "ic_not_takvim: hicrî 179 (aritmetik, ±2 gün) 795-03-27…796-03-15; kesişimin ilk günü alındı. Haraç ödeyen ve Müslüman olan hükümdar hâlâ Kâbil'de oturur; yerleşim sahibi turk-sahi olarak kaldı (haracgüzar).",
   "ic_not_takvim": "hicrî 179 = 795-03-27…796-03-15 (aritmetik, ±2 gün); kesişimin ilk günü 0795-03-27"
  },
- { "kimlik":"m-003116", "odak_yer":["Kâbil","Gazne"], 
+ { "kimlik":"m-003116","toprak":true,  "odak_yer":["Kâbil","Gazne"], 
   "t": "0869-01-01",
   "b": "Ya‘kūb b. Leys Gazne'yi aldı ve Kâbil'e kadar ilerledi (255/869)",
   "tur": "isgal",
@@ -10164,7 +10164,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "ÇELİŞKİ BEYANI: TDV 255/869, Majumdar IV 870 (Ya‘kūb'un Kâbil'i alması) — TDV esastır. ic_not_takvim: hicrî 255 (aritmetik, ±2 gün) 868-12-20…869-12-08; miladî 869 ile kesişimin ilk günü 0869-01-01. 'Kâbil'e kadar ilerledi' tam fethi mi göstermez; Kâbil yerleşimi yamasında hindu-sahiler son dilimi 0869'a kadar yazıldı.",
   "ic_not_takvim": "hicrî 255 = 868-12-20…869-12-08 (aritmetik, ±2 gün); kesişimin ilk günü 0869-01-01"
  },
- { "kimlik":"m-003250","odak_yer":["Kalinganagara"],
+ { "kimlik":"m-003250","toprak":false, "odak_yer":["Kalinganagara"],
   "t": "0893-01-01",
   "b": "IV. Devendravarman'ın Chidivalasa hibesi (Ganga yılı 397) — Ganga krallığı parçalanmaya gidiyor",
   "tur": "hukumdar",
@@ -10184,7 +10184,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Prensliklerin tarihi kaynakta verilmez; 10. yüzyıl."
  },
- { "kimlik":"m-003673", "odak_yer":["Ahar"], 
+ { "kimlik":"m-003673","toprak":false,  "odak_yer":["Ahar"], 
   "t": "0943-01-01",
   "b": "Bhartripatta II'nin Ahar yazıtı: Aghata (Ahar) Medapata başkenti",
   "tur": "baskent",
@@ -10204,7 +10204,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Ahar (24.5899, 73.7066) ile Udeypûr (24.585, 73.712) arası ≈0,7 km: mükerrer taraması gereği yama konusu (Udeypûr 'kur:1559' ile çelişir) — RAPOR."
  },
- { "kimlik":"m-003731", "odak_yer":["Chamba"], 
+ { "kimlik":"m-003731","toprak":false,  "odak_yer":["Chamba"], 
   "t": "0950-01-01",
   "b": "Sajjanavarman Chanpaka'yı (Chamba) kurup başkenti taşıdı; Sahilla-varman dönemi 10. yüzyıl ortasında bitti",
   "tur": "baskent",
@@ -10224,7 +10224,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Chanpaka'nın kuruluş yılı kaynakta yok: Chamba yerleşimi s: zinciri Sahilla-varman sonrası onyil işareti 950'den başlatıldı (BEYANLI YAKLAŞIKLIK)."
  },
- { "kimlik":"m-003740", "odak_yer":["Kannauc"], 
+ { "kimlik":"m-003740","toprak":false,  "odak_yer":["Kannauc"], 
   "t": "0951-01-01",
   "b": "Allata, Pratihara Devapala'yı savaşta öldürdü",
   "tur": "savas",
@@ -10245,7 +10245,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Devapala'nın kimliği Majumdar tarafından 'olabilir' diye verilir."
  },
- { "kimlik":"m-003933", "odak_yer":["Ahar"], 
+ { "kimlik":"m-003933","toprak":false,  "odak_yer":["Ahar"], 
   "t": "0977-01-01",
   "b": "Atpur yazıtı: Guhila soy kütüğünün ilk tam listesi",
   "tur": "hukumdar",
@@ -10264,7 +10264,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "A.D. 977 (VS 1034; Majumdar IV)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-004255", "odak_yer":["Anuradhapura"], 
+ { "kimlik":"m-004255","toprak":true,  "odak_yer":["Anuradhapura"], 
   "t": "1017-01-01",
   "b": "Çolalar Anuradhapura krallığının son kralını yakalayıp adayı ele geçirdi",
   "tur": "isgal",
@@ -10284,7 +10284,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Çola kayıtlarının 1017 tarihi için bkz. Majumdar IV, Ceylon bölümü."
  },
- { "kimlik":"m-004447","odak_yer":["Kalinganagara"],
+ { "kimlik":"m-004447","toprak":false, "odak_yer":["Kalinganagara"],
   "t": "1038-04-09",
   "b": "Vajrahasta Anantavarman taç giydi: 'Büyük Gangalar'ın ilk kesin tarihi",
   "tur": "hukumdar",
@@ -10303,7 +10303,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "9 Nisan 1038 (Majumdar IV; Jülyen)",
   "kesinlik": "gun"
  },
- { "kimlik":"m-004844","odak_yer":["Kalinganagara"],
+ { "kimlik":"m-004844","toprak":false, "odak_yer":["Kalinganagara"],
   "t": "1078-01-01",
   "b": "Anantavarman Chodaganga Ganga tahtına anointed oldu",
   "tur": "hukumdar",
@@ -10322,7 +10322,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "A.D. 1078 (Majumdar V)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-004955", "odak_yer":["Chamba"], 
+ { "kimlik":"m-004955","toprak":false,  "odak_yer":["Chamba"], 
   "t": "1087-01-01",
   "b": "Chamba kralı Asata Keşmir kralı Kalasa'nın sarayında toplanan sekiz tepe kralından biri",
   "tur": "siyaset",
@@ -10342,7 +10342,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Toplantı yeri Kalasa'nın başkenti Srinagara. Chamba hanedanı 1087'den 1281'e süreklilik gösteriyor mu, bu oturumda kaynaklanmadı."
  },
- { "kimlik":"m-005318","odak_yer":["Kalinganagara","Kattak (Cuttack)","Puri"],
+ { "kimlik":"m-005318","toprak":true, "odak_yer":["Kalinganagara","Kattak (Cuttack)","Puri"],
   "t": "1118-01-01",
   "b": "Anantavarman tüm Orissa'yı Ganga krallığına kattı",
   "tur": "isgal",
@@ -10362,7 +10362,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Kesin yıl kaynakta yok; 1118 üst sınırdır. 'Kattak (Cuttack)', 'Puri' atlas yerleşimleri için bu kümede zincir yazılmadı."
  },
- { "kimlik":"m-006442","odak_yer":["Kattak (Cuttack)","Gaur (Lakhnautî)"],
+ { "kimlik":"m-006442","toprak":false, "odak_yer":["Kattak (Cuttack)","Gaur (Lakhnautî)"],
   "t": "1205-01-01",
   "b": "Muhammed Bahtiyar Cacnagar (Orissa) üzerine ordu gönderdi",
   "tur": "savas",
@@ -10383,7 +10383,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Taraf olarak 'delhi-sultanligi' alındı (Bahtiyar Hilcî Delhi valisiydi; 'bengal-sultanligi' kimliği 1281 sonrasına ait olabilir)."
  },
- { "kimlik":"m-007061", "odak_yer":["Delhi"], 
+ { "kimlik":"m-007061","toprak":false,  "odak_yer":["Delhi"], 
   "t": "1244-04-01",
   "b": "I. Narasimha Katasingh'te Tuğrıl Tuğan Han'ın ordusunu bozguna uğrattı",
   "tur": "savas",
@@ -10404,7 +10404,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "ay",
   "ic_not": "Gün kaynakta verilmez; ay hassasiyeti: 1244-04-01."
  },
- { "kimlik":"m-007071", "odak_yer":["Delhi"], 
+ { "kimlik":"m-007071","toprak":true,  "odak_yer":["Delhi"], 
   "t": "1245-03-01",
   "b": "Orissa ordusu Lakhnawati'yi kuşattı",
   "tur": "savas",
@@ -10425,7 +10425,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "ay",
   "ic_not": "Gün kaynakta verilmez; ay hassasiyeti: 1245-03-01. 'Gaur (Lakhnautî)' atlas yerleşimi var ama bu küme zincirini yazmadı."
  },
- { "kimlik":"m-002548", "odak_yer":["Delhi"], 
+ { "kimlik":"m-002548","toprak":true,  "odak_yer":["Delhi"], 
   "t": "0736-01-01",
   "b": "Tomara (Tuar) hanedanı geleneğe göre Delhi'yi kurdu",
   "tur": "kurulus",
@@ -10445,7 +10445,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yuzyil",
   "ic_not": "GELENEK TARİHİ: Majumdar yalnız \"tradition\" der; en eski belge Pratihara I. Mahendrapala dönemi Pehowa yazıtıdır (9. yy sonu). f yüzyıl hassasiyetli."
  },
- { "kimlik":"m-002558", "odak_yer":["Kûfe"], 
+ { "kimlik":"m-002558","toprak":true,  "odak_yer":["Kûfe"], 
   "t": "0739-01-01",
   "b": "Arap Sind valileri Saindhava ülkesini işgal etti (en geç 739)",
   "tur": "savas",
@@ -10466,7 +10466,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Üst sınır: olay 739 yılında ya da daha önce. Saldıran tarafın \"emevi\" kimliği Sind valilerinin Emevî bağlılığından çıkarımdır (Majumdar yalnız \"Arabs of Sindh\" der)."
  },
- { "kimlik":"m-002666", "odak_yer":["Bhutambilika"], "t": "0756-01-01",
+ { "kimlik":"m-002666","toprak":false,  "odak_yer":["Bhutambilika"], "t": "0756-01-01",
   "b": "Hişam'ın donanması Barda kıyısına saldırdı, Saindhavalar püskürttü",
   "tur": "savas",
   "onem": 2,
@@ -10485,7 +10485,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Majumdar \"yaklaşık 756\" der; çıkarım (zafer iddiası yok) Majumdar'ındır."
  },
- { "kimlik":"m-002708", "odak_yer":["Mansûre"], 
+ { "kimlik":"m-002708","toprak":false,  "odak_yer":["Mansûre"], 
   "t": "0759-05-04",
   "b": "Abbâsî valisi Ömer b. Hafs Mansûre isyanını on bir aylık kuşatmadan sonra barışla bitirdi",
   "tur": "isyan",
@@ -10506,7 +10506,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "TDV günü vermez; hicrî-milâdî çevirisi:",
   "ic_not_takvim": "Hicrî 142 yılı (0759-05-04 … 0760-04-21 Jülyen, aritmetik sivil takvim, ±2 gün) ∩ milâdî 759: kesişimin ilk günü 0759-05-04 alındı; kaynak günü vermiyor."
  },
- { "kimlik":"m-002763", "odak_yer":["Bhutambilika"], "t": "0776-01-01",
+ { "kimlik":"m-002763","toprak":false,  "odak_yer":["Bhutambilika"], "t": "0776-01-01",
   "b": "İkinci Arap deniz seferi Barda kıyısında geri çekildi",
   "tur": "savas",
   "onem": 2,
@@ -10524,7 +10524,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "\"about A.D. 776\"",
   "kesinlik": "onyil"
  },
- { "kimlik":"m-002797", "odak_yer":["Baijnath"], "t": "0790-01-01",
+ { "kimlik":"m-002797","toprak":true,  "odak_yer":["Baijnath"], "t": "0790-01-01",
   "b": "Nimbara ve soyu Karttikeyapura (Baijnath) merkezli krallığı kurdu (790-832 dolayı)",
   "tur": "kurulus",
   "onem": 2,
@@ -10543,7 +10543,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Yıllar Lalitasuradeva'nın 21./22. saltanat yıllarının (853/854) astronomik hesabından geriye ekstrapolasyondur (Majumdar)."
  },
- { "kimlik":"m-002811", "odak_yer":["Jajpur"], 
+ { "kimlik":"m-002811","toprak":false,  "odak_yer":["Jajpur"], 
   "t": "0795-01-01",
   "b": "Orissa (Wu-ch'a) kralı Çin imparatoru Te-tsong'a elyazması gönderdi (795)",
   "tur": "siyaset",
@@ -10563,7 +10563,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Hanedan sınırları: Majumdar tüm soyu yaklaşık iki yüzyıla sığdırır ama başlangıç/bitiş yıllarını vermez; girdi f=0750, t=0950 doğrulanamadı. Başkent Guhadeva-pataka (Guhesvara-pataka) konumu bu oturumda bulunamadı."
  },
- { "kimlik":"m-002838", "odak_yer":["Kannauc"], 
+ { "kimlik":"m-002838","toprak":true,  "odak_yer":["Kannauc"], 
   "t": "0801-01-01",
   "b": "Pratihara II. Nagabhata Saurashtra'ya seferle Saindhavaları yendi (9. yy ilk çeyreği)",
   "tur": "savas",
@@ -10584,7 +10584,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yuzyil",
   "ic_not": "0801-01-01 yalnız \"9. yüzyılın ilk çeyreği\" demektir (801-825); gerçek yıl bilinmiyor."
  },
- { "kimlik":"m-002839", "odak_yer":["Wadhwan"], 
+ { "kimlik":"m-002839","toprak":false,  "odak_yer":["Wadhwan"], 
   "t": "0801-01-01",
   "b": "Vardhamana (Wadhwan) Chapa kolunun bilinen ilk kralı Vikramarka",
   "tur": "kurulus",
@@ -10604,7 +10604,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yuzyil",
   "ic_not": "0801-01-01 \"9. yy ilk çeyreği\" (801-825) demektir."
  },
- { "kimlik":"m-002969", "odak_yer":["Bhutambilika"], "t": "0832-01-01",
+ { "kimlik":"m-002969","toprak":false,  "odak_yer":["Bhutambilika"], "t": "0832-01-01",
   "b": "Jaika I yeğeni II. Agguka adına naip olarak ferman çıkardı",
   "tur": "hukumdar",
   "onem": 2,
@@ -10622,7 +10622,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "832 (naip belgesi)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-003052", "odak_yer":["Manyakheta"], "t": "0850-01-01",
+ { "kimlik":"m-003052","toprak":true,  "odak_yer":["Manyakheta"], "t": "0850-01-01",
   "b": "Kuzey Konkan (Thana) Silaharaları Rashtrakutaların vasalı olarak kuruldu (9. yy ortası)",
   "tur": "kurulus",
   "onem": 2,
@@ -10642,7 +10642,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yuzyil",
   "ic_not": "ÇELİŞKİ: girdi/MS1 künye f=0765; Majumdar \"about the middle of the ninth century\". Kuzey/Güney Konkan kolları ayrı aileler olduğundan künye f'nin hangi kola ait olduğu doğrulanamadı."
  },
- { "kimlik":"m-003060", "odak_yer":["Baijnath"], "t": "0853-01-01",
+ { "kimlik":"m-003060","toprak":false,  "odak_yer":["Baijnath"], "t": "0853-01-01",
   "b": "Lalitasuradeva'nın Pandukeshwar bakır levhaları (21. ve 22. saltanat yılı = 853, 854)",
   "tur": "hukumdar",
   "onem": 2,
@@ -10661,7 +10661,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Yıl astronomik çıkarımdır (Majumdar: \"appear to suggest\")."
  },
- { "kimlik":"m-003079", "sonra":["m-003081"], "sira_dayanak":"mantıksal (kaynaksız) — maddenin kendi metni: «Halife Mütevekkil'in öldürülmesinin (247/861) ardından»", "odak_yer":["Mansûre"], 
+ { "kimlik":"m-003079","toprak":true,  "sonra":["m-003081"], "sira_dayanak":"mantıksal (kaynaksız) — maddenin kendi metni: «Halife Mütevekkil'in öldürülmesinin (247/861) ardından»", "odak_yer":["Mansûre"], 
   "t": "0861-03-17",
   "b": "Abbâsî valisi Ömer b. Abdülazîz el-Hebbârî Mansûre'de bağımsızlığını ilan etti",
   "tur": "bolunme",
@@ -10683,7 +10683,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "TDV olay yılını 861 verir; gün yok. Hicrî çevirisi:",
   "ic_not_takvim": "Hicrî 247 yılı (0861-03-17 … 0862-03-06 Jülyen, aritmetik sivil takvim, ±2 gün) ∩ milâdî 861: kesişimin ilk günü 0861-03-17 alındı; kaynak günü vermiyor."
  },
- { "kimlik":"m-003149", "odak_yer":["Bhutambilika"], "t": "0874-01-01",
+ { "kimlik":"m-003149","toprak":false,  "odak_yer":["Bhutambilika"], "t": "0874-01-01",
   "b": "II. Ranaka'nın bilinen tarihi 874",
   "tur": "hukumdar",
   "onem": 1,
@@ -10701,7 +10701,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "874",
   "kesinlik": "yil"
  },
- { "kimlik":"m-003182", "odak_yer":["Katmandu"], 
+ { "kimlik":"m-003182","toprak":false,  "odak_yer":["Katmandu"], 
   "t": "0879-10-20",
   "b": "Newar takviminin başlangıcı (20 Ekim 879)",
   "tur": "siyaset",
@@ -10721,7 +10721,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "ÇELİŞKİ: dönemin kralı Raghavadeva (Prinsep/Cunningham) mı, yoksa takvim Saka yılının 800'süz sayımı mı (Lévi); bu kayıt yalnız takvimin başlangıç GÜNÜNÜ verir, hanedan kuruluşu olarak yorumlama BEYANLIDIR. Jülyen (1582 öncesi)."
  },
- { "kimlik":"m-003298", "odak_yer":["Wadhwan"], 
+ { "kimlik":"m-003298","toprak":true,  "odak_yer":["Wadhwan"], 
   "t": "0899-01-01",
   "b": "Chalukya II. Avanivarman Chapa kralı Dharanivaraha'yı yendi (899 dolayı)",
   "tur": "savas",
@@ -10742,7 +10742,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Olay yılı belirtilmez; 899 Avanivarman'ın \"ruling in\" tarihidir. taraflar'da \"caulukya\" kimliği Gujarat Chaulukyaları içindir; saldıran Junagadh Chalukyası (başka hanedan) için atlasta kimlik yok — yaklaşık eşleme, yalnız ilk taraf kazanan olduğundan tutuldu."
  },
- { "kimlik":"m-003331", "odak_yer":["Mansura (Brahmanabad)"], 
+ { "kimlik":"m-003331","toprak":true,  "odak_yer":["Mansura (Brahmanabad)"], 
   "t": "0903-01-01",
   "b": "Saffârîlerin çöküşünden sonra Sind'de Mansûre ve Multan iki bağımsız devlet oldu",
   "tur": "bolunme",
@@ -10763,7 +10763,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "ÇELİŞKİ: TDV Sind Hebbârîleri 861'den itibaren sayar ve Saffârî dönemini \"verilme\" olarak anar; Majumdar 872-903'te Sind'i Saffârî topraklarına dahil sayar. TDV esas: Mansûre zincirinde Habbârî 861'den 1010'a kesintisiz yazıldı."
  },
- { "kimlik":"m-003332", "odak_yer":["Multan"], 
+ { "kimlik":"m-003332","toprak":true,  "odak_yer":["Multan"], 
   "t": "0903-01-01",
   "b": "Multan Saffârîlerden ayrılıp bağımsız emirlik oldu",
   "tur": "bolunme",
@@ -10783,7 +10783,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Saffârî sonu 903 (Majumdar VI); ilk tanıkta kuruluş günü yok."
  },
- { "kimlik":"m-003436", "odak_yer":["Wadhwan"], 
+ { "kimlik":"m-003436","toprak":false,  "odak_yer":["Wadhwan"], 
   "t": "0914-01-01",
   "b": "Dharanivaraha 914'te Pratihara Mahipala'nın vasalı; Chalukya Avanivarman'a boyun eğdi",
   "tur": "siyaset",
@@ -10802,7 +10802,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "914",
   "kesinlik": "yil"
  },
- { "kimlik":"m-003443", "odak_yer":["Bhutambilika"], "t": "0915-01-01",
+ { "kimlik":"m-003443","toprak":false,  "odak_yer":["Bhutambilika"], "t": "0915-01-01",
   "b": "Saindhavaların bilinen son kralı II. Jaika (bilinen tarihler 904, 915)",
   "tur": "son",
   "onem": 3,
@@ -10821,7 +10821,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Bitiş yılı \"son bilinen tarih\"tir (üst/alt sınır belirsiz); Abhira Graharipu'nun devri 10. yy ikinci yarısı (Majumdar)."
  },
- { "kimlik":"m-003518", "odak_yer":["Multan"], 
+ { "kimlik":"m-003518","toprak":false,  "odak_yer":["Multan"], 
   "t": "0925-03-29",
   "b": "Mes'ûdî Multan'ın valisi Ebû Leheb Mürebbih b. Esed'i anar (313/925 dolayı)",
   "tur": "siyaset",
@@ -10842,7 +10842,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Olay tarihi \"civarı\"; hicrî çeviri izi:",
   "ic_not_takvim": "Hicrî 313 yılı (0925-03-29 … 0926-03-18 Jülyen, aritmetik sivil takvim, ±2 gün) ∩ milâdî 925: kesişimin ilk günü 0925-03-29 alındı; kaynak günü vermiyor."
  },
- { "kimlik":"m-003666", "odak_yer":["Patan"], 
+ { "kimlik":"m-003666","toprak":true,  "odak_yer":["Patan"], 
   "t": "0942-01-01",
   "b": "Gujarat Chaulukyası Mularaja Chapa egemenliğine son verdi; Addanaka-desa Chaulukyalara geçti",
   "tur": "toprak-kayip",
@@ -10864,7 +10864,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Çelişki/Beyan: 941-42 Anahilapataka kolunun sonu için verilir; Vardhamana kolunun düşüş yılı ayrıca belirtilmez, aynı olay olarak alınmıştır (BEYANLI YAKLAŞIKLIK). Hikâyenin ayrıntıları efsanevi sayılır, Mularaja'nın Chapaları bitirmesi kesin."
  },
- { "kimlik":"m-003741", "odak_yer":["Ecmîr"], 
+ { "kimlik":"m-003741","toprak":false,  "odak_yer":["Ecmîr"], 
   "t": "0951-01-01",
   "b": "Chahamana Simharaja Tomara önderi Salavana'yı yendi (10. yy 3. çeyrek)",
   "tur": "savas",
@@ -10885,7 +10885,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yuzyil",
   "ic_not": "0951-01-01 yalnız \"10. yüzyılın 3. çeyreği\" (951-975) demektir."
  },
- { "kimlik":"m-003934", "odak_yer":["Kannauc"], 
+ { "kimlik":"m-003934","toprak":true,  "odak_yer":["Kannauc"], 
   "t": "0977-01-01",
   "b": "Vajradaman Gopadri (Gwalior) üzerindeki üstünlüğünü Pratihara Vijayapala'yı yenerek kurdu (en geç 977)",
   "tur": "kurulus",
@@ -10906,7 +10906,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Üst sınır: kuruluş 977'de ya da daha önce."
  },
- { "kimlik":"m-003993", "odak_yer":["Multan"], 
+ { "kimlik":"m-003993","toprak":false,  "odak_yer":["Multan"], 
   "t": "0985-05-24",
   "b": "Makdisî Multan'da İsmâilî hâkimiyeti ve Fâtımî hutbesi gördü (375/985)",
   "tur": "siyaset",
@@ -10927,7 +10927,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Hicrî çeviri izi:",
   "ic_not_takvim": "Hicrî 375 yılı (0985-05-24 … 0986-05-12 Jülyen, aritmetik sivil takvim, ±2 gün) ∩ milâdî 985: kesişimin ilk günü 0985-05-24 alındı; kaynak günü vermiyor."
  },
- { "kimlik":"m-004069", "odak_yer":["Kalyani"], 
+ { "kimlik":"m-004069","toprak":false,  "odak_yer":["Kalyani"], 
   "t": "0997-01-01",
   "b": "Chalukya VI. Satyasraya Silahara Aparajita'yı sıkıştırıp Amsunagara'yı yaktı",
   "tur": "savas",
@@ -10948,7 +10948,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Sefer yılı kaynakta yok; 0997-01-01 saltanatın başlangıcıdır (onyıl hassasiyeti)."
  },
- { "kimlik":"m-004091", "odak_yer":["Katmandu"], 
+ { "kimlik":"m-004091","toprak":false,  "odak_yer":["Katmandu"], 
   "t": "0999-01-01",
   "b": "Narendradeva'nın 999 tarihli elyazması kolofonu",
   "tur": "hukumdar",
@@ -10967,7 +10967,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "999",
   "kesinlik": "yil"
  },
- { "kimlik":"m-004115", "odak_yer":["Baijnath"], "t": "1000-01-01",
+ { "kimlik":"m-004115","toprak":true,  "odak_yer":["Baijnath"], "t": "1000-01-01",
   "b": "Nimbara ailesinin sonuncusu Salonaditya'nın kurduğu yeni hanedan tarafından devrildi (10. yy)",
   "tur": "son",
   "onem": 2,
@@ -10986,7 +10986,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yuzyil",
   "ic_not": "ÇELİŞKİ/BEYAN: girdi künye t=1200 (Katyuri); Majumdar IV bu soyun sonunu 10. yüzyıla koyar, sonrası Salonaditya hanedanı (Katyuri kimliği değil). 1000-01-01 yüzyıl sonu üst sınırıdır."
  },
- { "kimlik":"m-004116", "odak_yer":["Sonepur (Subarnapur)"], 
+ { "kimlik":"m-004116","toprak":false,  "odak_yer":["Sonepur (Subarnapur)"], 
   "t": "1000-01-01",
   "b": "Bhimaratha Mahabhavagupta II Kosala-Utkala Somavamsi tahtında (c.1000-1015)",
   "tur": "hukumdar",
@@ -11005,7 +11005,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "c. 1000-1015",
   "kesinlik": "onyil"
  },
- { "kimlik":"m-004133", "odak_yer":["Tripuri"], 
+ { "kimlik":"m-004133","toprak":true,  "odak_yer":["Tripuri"], 
   "t": "1001-01-01",
   "b": "Kalingaraja Dakshina-Kosala'yı fethedip Tummana'da Kalachuri vasal krallığını kurdu (11. yy başı)",
   "tur": "kurulus",
@@ -11026,7 +11026,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yuzyil",
   "ic_not": "1001-01-01 yalnız \"11. yy ilk yılları\" demektir."
  },
- { "kimlik":"m-004150", "odak_yer":["Srinagar"], 
+ { "kimlik":"m-004150","toprak":false,  "odak_yer":["Srinagar"], 
   "t": "1003-01-01",
   "b": "Didda öldü, Lohara'lı Samgramaraja Keşmir tahtına çıktı (Lohara hanedanı)",
   "tur": "kurulus",
@@ -11046,7 +11046,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Gün yok; Majumdar yalnız \"A.D. 1003\"."
  },
- { "kimlik":"m-004170", "odak_yer":["Multan"], 
+ { "kimlik":"m-004170","toprak":true,  "odak_yer":["Multan"], 
   "t": "1006-01-01",
   "b": "Gazneli Mahmud Multan'ı yedi günlük kuşatmayla aldı; Karmatî Ebü'l-Fütûh Serendib'e kaçtı (396/1006)",
   "tur": "toprak-kayip",
@@ -11069,7 +11069,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "ÇELİŞKİ: Majumdar VI Mahmud'un Multan üzerindeki otoritesini 1010'a koyar; TDV 396/1006 ilk zapt, 398/1008 ve 400/1010 yeniden zapt: TDV esas, s: kırılması 1006-01-01. MS1 künye t=1010 (son yeniden zapt) bu nedenle Multan zincirinde 1006'ya çekildi.",
   "ic_not_takvim": "Hicrî 396 yılı (1005-10-08 … 1006-09-26 Jülyen, aritmetik sivil takvim, ±2 gün) ∩ milâdî 1006: kesişimin ilk günü 1006-01-01 alındı; kaynak günü vermiyor."
  },
- { "kimlik":"m-004195", "odak_yer":["Gazne"], 
+ { "kimlik":"m-004195","toprak":true,  "odak_yer":["Gazne"], 
   "t": "1010-01-01",
   "b": "Gazneli Mahmud Sind'i tamamen ele geçirdi; Habbârî Emirliği bitti",
   "tur": "toprak-kayip",
@@ -11091,7 +11091,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "ÇELİŞKİ (iki kaynak): TDV Sind 1010 (esas); Majumdar V Mansûre hükümdarı Khafif'in Mahmud tarafından 1025-26'da yenildiğini yazar. Habbârî t=1010 TDV'ye göre alındı, 1026 alternatifi burada beyan edilir."
  },
- { "kimlik":"m-004202", "odak_yer":["Delhi"], 
+ { "kimlik":"m-004202","toprak":false,  "odak_yer":["Delhi"], 
   "t": "1011-01-01",
   "b": "Mahmud Taneşvar'a yürürken Delhi Racası Hindu şeflerini savunmaya çağırdı",
   "tur": "savas",
@@ -11112,7 +11112,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Majumdar V dipnot: Utbî 1013-14, İbnü'l-Esîr 1014, çağdaş Gardîzî 1011 verir; Majumdar 1011'i benimser. \"Delhi Racası\"nın Tomara olduğu Majumdar'ın çıkarımıdır (aynı yüzyıl Delhi'de bağımsız Tomaralar)."
  },
- { "kimlik":"m-004288", "odak_yer":["Gazne"], 
+ { "kimlik":"m-004288","toprak":false,  "odak_yer":["Gazne"], 
   "t": "1021-01-01",
   "b": "Gazneli Mahmud Gwalior kalesine saldırdı; Kachchhapaghata Kirttiraja fil armağan edip barış yaptı",
   "tur": "savas",
@@ -11133,7 +11133,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Majumdar V 1021, Majumdar bölüm anlatısı 1021-22 yazar; gün yok. Kaynak: Majumdar V, Ch. I (Ghaznavid Invasion)."
  },
- { "kimlik":"m-004306", "odak_yer":["Kançipuram (Kanchipuram)"], 
+ { "kimlik":"m-004306","toprak":true,  "odak_yer":["Kançipuram (Kanchipuram)"], 
   "t": "1023-01-01",
   "b": "Çolalar Yayatinagara savaşında Somavamsi kralı Indraratha'yı tutsak aldı, Odra ve Kosala'yı ele geçirdi",
   "tur": "savas",
@@ -11154,7 +11154,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Üst sınır (1023'ten kısa süre önce); özdeşleştirme Majumdar'ın tahminidir (\"not improbable\")."
  },
- { "kimlik":"m-004324", "odak_yer":["Sonepur (Subarnapur)"], 
+ { "kimlik":"m-004324","toprak":false,  "odak_yer":["Sonepur (Subarnapur)"], 
   "t": "1025-01-01",
   "b": "Chandihara (Yayati Mahasivagupta III) ministerlerce tahta çıkarıldı, Kosala ve Utkala'yı kurtardı (c.1025-55)",
   "tur": "hukumdar",
@@ -11173,7 +11173,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "c. 1025-1055",
   "kesinlik": "onyil"
  },
- { "kimlik":"m-004348", "odak_yer":["Srinagar"], 
+ { "kimlik":"m-004348","toprak":false,  "odak_yer":["Srinagar"], 
   "t": "1028-01-01",
   "b": "Samgramaraja'nın ardından Hariraja 21 gün, sonra Ananta tahtta",
   "tur": "hukumdar",
@@ -11192,7 +11192,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1028",
   "kesinlik": "yil"
  },
- { "kimlik":"m-004369", "odak_yer":["Gazne"], 
+ { "kimlik":"m-004369","toprak":false,  "odak_yer":["Gazne"], 
   "t": "1030-01-01",
   "b": "Sumralar Gazneli Mes'ud devrinde isyan edip kendi kabilelerinden birini tahta çıkardı",
   "tur": "isyan",
@@ -11213,7 +11213,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Tam yıl yok: 1030-01-01 Mahmud'un ölüm yılıdır (alt sınır). Majumdar Sumraların daha önce Saffârî sonrası karışıklıkta güç kazanmış olabileceğini de söyler (500-550 yıllık rivayet)."
  },
- { "kimlik":"m-004513", "odak_yer":["Katmandu"], 
+ { "kimlik":"m-004513","toprak":false,  "odak_yer":["Katmandu"], 
   "t": "1046-01-01",
   "b": "Nayakot Thakurileri Bhaskaradeva'yı kral seçti",
   "tur": "hukumdar",
@@ -11233,7 +11233,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Seçim yılı bilinmez; 1046 \"ruling in\" tarihidir."
  },
- { "kimlik":"m-004591", "odak_yer":["Sonepur (Subarnapur)"], 
+ { "kimlik":"m-004591","toprak":false,  "odak_yer":["Sonepur (Subarnapur)"], 
   "t": "1055-01-01",
   "b": "Uddyotakesari Mahabhavagupta IV tahtta (c.1055-1080)",
   "tur": "hukumdar",
@@ -11253,7 +11253,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Yayati-nagara/Suvarnapura merkez konumu bu oturumda iki bağımsız koordinat tanığıyla doğrulanamadı: yerleşim yazılmadı."
  },
- { "kimlik":"m-004670", "odak_yer":["Srinagar"], 
+ { "kimlik":"m-004670","toprak":false,  "odak_yer":["Srinagar"], 
   "t": "1063-01-01",
   "b": "Ananta oğlu Kalasa lehine tahttan çekildi",
   "tur": "hukumdar",
@@ -11272,7 +11272,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1063",
   "kesinlik": "yil"
  },
- { "kimlik":"m-004742", "odak_yer":["Kançipuram (Kanchipuram)"], 
+ { "kimlik":"m-004742","toprak":true,  "odak_yer":["Kançipuram (Kanchipuram)"], 
   "t": "1070-01-01",
   "b": "I. Vijayabahu Seylan'ı Çola boyunduruğundan kurtardı; Polonnaruva (Vijayarajapura) başkent",
   "tur": "kurulus",
@@ -11294,7 +11294,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Majumdar \"about A.D. 1070\"; gün yok. Çola üssü olarak Polonnaruva: Majumdar IV, Ceylon."
  },
- { "kimlik":"m-004757", "odak_yer":["Kalyani"], 
+ { "kimlik":"m-004757","toprak":false,  "odak_yer":["Kalyani"], 
   "t": "1071-01-01",
   "b": "Goa Kadambası I. Jayakesin Batı Chalukya VI. Vikramaditya'ya bağlılığını sürdürdü (en az 1071)",
   "tur": "siyaset",
@@ -11315,7 +11315,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "f/t künyesi (0960/1310) kaynakta yok; en erken tarih bilgisi Chalukya II. Jayasimha devrine (1015-1043) dayanan Shashthadeva anılışıdır."
  },
- { kimlik:"m-004851", odak_yer:["Ratanpur"],
+ { kimlik:"m-004851","toprak":false,  odak_yer:["Ratanpur"],
   "t": "1079-01-01",
   "b": "Prithvideva (1079) döneminde Ratanpur ailenin ikinci başkenti oldu",
   "tur": "siyaset",
@@ -11334,7 +11334,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1079 (bilinen tarih)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-004878", "odak_yer":["Patan"], 
+ { "kimlik":"m-004878","toprak":true,  "odak_yer":["Patan"], 
   "t": "1081-01-01",
   "b": "Patan Thakurisi Vamadeva Nayakot Thakurilerini devirdi (11. yy sonu)",
   "tur": "hukumdar",
@@ -11354,7 +11354,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Devrilme yılı bilinmez (\"11. yy son çeyreği\"); 1081 Vamadeva'nın bilinen tarihidir."
  },
- { "kimlik":"m-004973", "odak_yer":["Srinagar"], 
+ { "kimlik":"m-004973","toprak":false,  "odak_yer":["Srinagar"], 
   "t": "1089-01-01",
   "b": "Kalasa'nın ölümü: Utkarsha Lohara'dan getirilip tahta oturtuldu",
   "tur": "hukumdar",
@@ -11373,7 +11373,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1089",
   "kesinlik": "yil"
  },
- { "kimlik":"m-005014", "odak_yer":["Tatta"], 
+ { "kimlik":"m-005014","toprak":true,  "odak_yer":["Tatta"], 
   "t": "1092-02-12",
   "b": "Sumra hükümdarı Duda Nasrpur'a dek genişleyip öldü (485/1092)",
   "tur": "hukumdar",
@@ -11394,7 +11394,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Hicrî 485 yılı ∩ 1092:",
   "ic_not_takvim": "Hicrî 485 yılı (1092-02-12 … 1093-01-31 Jülyen, aritmetik sivil takvim, ±2 gün) ∩ milâdî 1092: kesişimin ilk günü 1092-02-12 alındı; kaynak günü vermiyor."
  },
- { "kimlik":"m-005022", "odak_yer":["Gvalyar"], 
+ { "kimlik":"m-005022","toprak":false,  "odak_yer":["Gvalyar"], 
   "t": "1093-01-01",
   "b": "Mahipala Gwalior'da hüküm sürüyor (1093); oğlu Ratnapala 1104'ten önce",
   "tur": "hukumdar",
@@ -11413,7 +11413,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1093 (bilinen tarih)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-005068","odak_yer":["Simraungarh"],
+ { "kimlik":"m-005068","toprak":true, "odak_yer":["Simraungarh"],
   "t": "1097-01-01",
   "b": "Nanyadeva Tirabhukti'de (Mithila) Karnata hanedanını kurdu, başkent Simraungarh",
   "tur": "kurulus",
@@ -11432,7 +11432,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "\"some time about A.D. 1097\"",
   "kesinlik": "yil"
  },
- { "kimlik":"m-005090", "odak_yer":["Kalyani"], 
+ { "kimlik":"m-005090","toprak":false,  "odak_yer":["Kalyani"], 
   "t": "1098-01-01",
   "b": "Guvaladeva II 1098'de Goa'da hükümdar; ardılı Vijayaditya Chalukyalara isyan etti, Sinda Acha Gove'yi yaktı",
   "tur": "siyaset",
@@ -11453,7 +11453,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Gove'nin yakılma yılı belirtilmez (VI. Vikramaditya 1076-1126)."
  },
- { "kimlik":"m-005143", "odak_yer":["Srinagar"], 
+ { "kimlik":"m-005143","toprak":false,  "odak_yer":["Srinagar"], 
   "t": "1101-01-01",
   "b": "Kral Harsha Uchchala ve Sussala'nın isyanında öldü; ikinci Lohara hanedanı başladı",
   "tur": "hukumdar",
@@ -11472,7 +11472,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1101",
   "kesinlik": "yil"
  },
- { "kimlik":"m-005248", "odak_yer":["Polonnaruwa"], 
+ { "kimlik":"m-005248","toprak":false,  "odak_yer":["Polonnaruwa"], 
   "t": "1110-01-01",
   "b": "Vijayabahu I öldü (c.1110); Jayabahu Polonnaruva'da tahta çıkarıldı, Kuzey-Güney Lanka çatışması başladı",
   "tur": "hukumdar",
@@ -11491,7 +11491,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "c. 1110",
   "kesinlik": "onyil"
  },
- { "kimlik":"m-005258", "odak_yer":["Srinagar"], 
+ { "kimlik":"m-005258","toprak":false,  "odak_yer":["Srinagar"], 
   "t": "1111-01-01",
   "b": "Uchchala öldürüldü; kısa süre Radda, sonra Salhana tahta çıkarıldı",
   "tur": "hukumdar",
@@ -11510,7 +11510,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1111",
   "kesinlik": "yil"
  },
- { "kimlik":"m-005268", "odak_yer":["Srinagar"], 
+ { "kimlik":"m-005268","toprak":true,  "odak_yer":["Srinagar"], 
   "t": "1112-01-01",
   "b": "Sussala Keşmir başkentini alıp Salhana'yı tutsak etti",
   "tur": "hukumdar",
@@ -11529,7 +11529,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1112",
   "kesinlik": "yil"
  },
- { "kimlik":"m-005286", "odak_yer":["Tripuri"], 
+ { "kimlik":"m-005286","toprak":true,  "odak_yer":["Tripuri"], 
   "t": "1114-01-01",
   "b": "I. Jajalladeva Tripuri Kalachurilerinden bağımsız oldu (1114 tarihli yazıt)",
   "tur": "bolunme",
@@ -11569,7 +11569,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1118-1123",
   "kesinlik": "yil"
  },
- { "kimlik":"m-005392", "odak_yer":["Kalyani"], 
+ { "kimlik":"m-005392","toprak":false,  "odak_yer":["Kalyani"], 
   "t": "1125-01-01",
   "b": "II. Jayakesin (bilinen saltanat yılları 1125, 1147) Vikramaditya'nın kızıyla evlendi",
   "tur": "hukumdar",
@@ -11589,7 +11589,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1125, 1147",
   "kesinlik": "yil"
  },
- { "kimlik":"m-005431", "odak_yer":["Srinagar"], 
+ { "kimlik":"m-005431","toprak":false,  "odak_yer":["Srinagar"], 
   "t": "1128-01-01",
   "b": "Sussala suikastla öldü; oğlu Jayasimha Keşmir'i yönetti",
   "tur": "hukumdar",
@@ -11608,7 +11608,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1128",
   "kesinlik": "yil"
  },
- { "kimlik":"m-005722", "odak_yer":["Delhi"], 
+ { "kimlik":"m-005722","toprak":true,  "odak_yer":["Delhi"], 
   "t": "1153-01-01",
   "b": "Chahamana IV. Vigraharaja Delhi'yi Tomaralardan aldı",
   "tur": "toprak-kayip",
@@ -11630,7 +11630,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "BEYANLI YAKLAŞIKLIK: Majumdar fetih yılını vermez, yalnız hükümdarın bilinen tarihleri 1153-1163. 1153-01-01 saltanatın alt sınırıdır. Majumdar IV \"III. Vigraharaja\" der, Majumdar V \"IV. Vigraharaja (Visaladeva)\": hükümdar numarası çelişkisi."
  },
- { "kimlik":"m-005753", "odak_yer":["Kalyani"], 
+ { "kimlik":"m-005753","toprak":true,  "odak_yer":["Kalyani"], 
   "t": "1156-01-01",
   "b": "Bijjala Batı Chalukya tahtını ele geçirdi (Kalyani Kalachurileri)",
   "tur": "kurulus",
@@ -11651,7 +11651,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Majumdar metninde \"A D. 1156\" yazımı."
  },
- { "kimlik":"m-005768", "odak_yer":["Lahor"], 
+ { "kimlik":"m-005768","toprak":true,  "odak_yer":["Lahor"], 
   "t": "1157-01-01",
   "b": "Hüsrev Şah Gazne'yi Oğuzlara kaptırıp Lahor'a çekildi",
   "tur": "siyaset",
@@ -11672,7 +11672,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "f=1157-01-01 alt sınırdır (\"shortly after\"). Lahor, Gazneli ailesinin merkezi olarak 11. yy sonundan beri fiilen öne çıkmıştı (Majumdar V)."
  },
- { "kimlik":"m-005800", "odak_yer":["Lahor"], 
+ { "kimlik":"m-005800","toprak":false,  "odak_yer":["Lahor"], 
   "t": "1160-01-01",
   "b": "Hüsrev Melik Lahor'da tahta çıktı (son Gazneli)",
   "tur": "hukumdar",
@@ -11691,7 +11691,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1160",
   "kesinlik": "yil"
  },
- { "kimlik":"m-005801", "odak_yer":["Kalyani"], 
+ { "kimlik":"m-005801","toprak":true,  "odak_yer":["Kalyani"], 
   "t": "1160-01-01",
   "b": "Bijjala Kalyana'yı işgal etti (en geç 1160)",
   "tur": "toprak-kayip",
@@ -11713,7 +11713,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "BEYANLI YAKLAŞIKLIK: işgal yılı verilmez, \"1160'tan önce\"; 1160-01-01 üst sınır olarak alındı."
  },
- { "kimlik":"m-005814", "odak_yer":["Ratanpur"], 
+ { "kimlik":"m-005814","toprak":false,  "odak_yer":["Ratanpur"], 
   "t": "1161-01-01",
   "b": "II. Jajalla (1161-1167); ardılları III. Ratnadeva ve Pratapamalla",
   "tur": "hukumdar",
@@ -11732,7 +11732,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1161-1167",
   "kesinlik": "yil"
  },
- { "kimlik":"m-005880", "odak_yer":["Kalyani"], 
+ { "kimlik":"m-005880","toprak":false,  "odak_yer":["Kalyani"], 
   "t": "1168-01-01",
   "b": "Bijjala tahtı oğlu II. Somesvara'ya bıraktı (1168)",
   "tur": "hukumdar",
@@ -11772,7 +11772,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Girdi künye t=1320 \"Lohara\" adı altında Suhadeva'ya dek uzanır; Majumdar V Lohara hanedanını Vantideva'da (1172) bitirir, sonrası \"elected\" Vuppadeva soyu (aynı Keşmir devleti). Künye t=1172 yazıldı; 1172-1320 `kesmir` kimliğine bırakıldı."
  },
- { "kimlik":"m-005995", "odak_yer":["Kalyani"], 
+ { "kimlik":"m-005995","toprak":false,  "odak_yer":["Kalyani"], 
   "t": "1177-01-01",
   "b": "II. Somesvara'nın bilinen son yılı; kardeşi II. Sankama tahtta",
   "tur": "hukumdar",
@@ -11791,7 +11791,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1177",
   "kesinlik": "yil"
  },
- { "kimlik":"m-006007", "odak_yer":["Patan"], 
+ { "kimlik":"m-006007","toprak":false,  "odak_yer":["Patan"], 
   "t": "1178-01-01",
   "b": "Chaulukya II. Bhimadeva Sumra Pithu'ya (Pithadeva) karşı ordu gönderdi",
   "tur": "savas",
@@ -11812,7 +11812,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Sefer yılı bilinmez; 1178-01-01 Bhimadeva'nın tahta çıkışıdır (alt sınır). Pithu ≡ Pithadeva özdeşliği Bühler'indir (Majumdar aktarır)."
  },
- { "kimlik":"m-006042", "odak_yer":["Lahor"], 
+ { "kimlik":"m-006042","toprak":true,  "odak_yer":["Lahor"], 
   "t": "1181-01-01",
   "b": "Gurlu Muizzeddin Lahor kapısına dayandı; Hüsrev Melik antlaşma yapıp oğlunu rehin verdi",
   "tur": "antlasma",
@@ -11832,7 +11832,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1181",
   "kesinlik": "yil"
  },
- { "kimlik":"m-006043", "odak_yer":["Kalyani"], 
+ { "kimlik":"m-006043","toprak":true,  "odak_yer":["Kalyani"], 
   "t": "1181-01-01",
   "b": "Chalukya IV. Somesvara Kalyana tahtını Kalachurilerden geri aldı (1181-82)",
   "tur": "toprak-kazanc",
@@ -11854,7 +11854,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Gün yok; Kalachuri künye t=1181 ile uyumlu. Majumdar Kalachuri sonunu 1181-82'ye koyar."
  },
- { "kimlik":"m-006137", "odak_yer":["Lahor"], 
+ { "kimlik":"m-006137","toprak":true,  "odak_yer":["Lahor"], 
   "t": "1186-01-01",
   "b": "Gurlu Muizzeddin Lahor'u aldı, Hüsrev Melik'i tutsak etti; Gazneli hanedanı bitti",
   "tur": "toprak-kayip",
@@ -11876,7 +11876,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Majumdar gün vermez (Pencap Gazneli kolunun sonu 1186)."
  },
- { "kimlik":"m-006174", "odak_yer":["Devagiri"], 
+ { "kimlik":"m-006174","toprak":true,  "odak_yer":["Devagiri"], 
   "t": "1189-01-01",
   "b": "Yadava Bhillama Kalyana'yı IV. Somesvara'dan aldı (en geç 1189)",
   "tur": "toprak-kayip",
@@ -11898,7 +11898,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Üst sınır: 1189'da ya da öncesinde (1189 Majumdar'ın Bellary/Shimoga için son bilinen Chalukya tarihidir)."
  },
- { "kimlik":"m-006215", "odak_yer":["Delhi"], 
+ { "kimlik":"m-006215","toprak":true,  "odak_yer":["Delhi"], 
   "t": "1192-01-01",
   "b": "II. Tarain: Prithviraja yenildi, Delhi Gurlu hâkimiyetine girdi",
   "tur": "savas",
@@ -11920,7 +11920,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Gün bu kaynakta yok (TDV/başka kaynak taranmadı); Delhi'de Gurlu hâkimiyeti 1193 fethiyle pekişir."
  },
- { "kimlik":"m-006264", "odak_yer":["Multan"], 
+ { "kimlik":"m-006264","toprak":true,  "odak_yer":["Multan"], 
   "t": "1196-01-01",
   "b": "Müslümanlar bir yıl süren saldırılardan sonra Gwalior'u aldı (1196)",
   "tur": "toprak-kayip",
@@ -11942,7 +11942,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Fetih yılı: Majumdar V 1196 (kuşatma 1195'te başlar). Gün kaynakta yok."
  },
- { "kimlik":"m-006286", "odak_yer":["Goa"], 
+ { "kimlik":"m-006286","toprak":true,  "odak_yer":["Goa"], 
   "t": "1198-01-01",
   "b": "III. Jayakesin Chalukya IV. Somesvara'ya sığınma ve üstünlük tanıdı (en az 1198)",
   "tur": "siyaset",
@@ -11983,7 +11983,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "BEYANLI YAKLAŞIKLIK: hanedan değişim günü bilinmez; 1201 Arimalla'nın bilinen ilk tarihidir. Girdi künye t=1200; `nepal` kimliğine devir 1201-01-01."
  },
- { "kimlik":"m-006521", "odak_yer":["Delhi"], 
+ { "kimlik":"m-006521","toprak":true,  "odak_yer":["Delhi"], 
   "t": "1210-01-01",
   "b": "Aram Şah devrinde Pratihara (Parihar) reisi Vigraha Müslümanları yenip Gwalior'u aldı (1210-11)",
   "tur": "toprak-kayip",
@@ -12005,7 +12005,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Pratihara (Parihar) Gwalior kolu için atlasta devlet kimliği yok: 1210-1281 dilimleri yazılmadı (yama devam_gerekli)."
  },
- { "kimlik":"m-006522", "odak_yer":["Polonnaruwa"], 
+ { "kimlik":"m-006522","toprak":true,  "odak_yer":["Polonnaruwa"], 
   "t": "1210-01-01",
   "b": "Lokesvara Güney Hindistan'dan gelip Polonnaruva'da dokuz ay hüküm sürdü (c.1210-11)",
   "tur": "isgal",
@@ -12024,7 +12024,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "c. 1210-11",
   "kesinlik": "onyil"
  },
- { "kimlik":"m-006541", "odak_yer":["Polonnaruwa"], 
+ { "kimlik":"m-006541","toprak":true,  "odak_yer":["Polonnaruwa"], 
   "t": "1211-01-01",
   "b": "Parakrama Pandya Pandya ordusuyla Lilavati'yi indirip üç yıl hüküm sürdü (c.1211-14)",
   "tur": "isgal",
@@ -12043,7 +12043,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "c. 1211-14",
   "kesinlik": "onyil"
  },
- { "kimlik":"m-006572", "odak_yer":["Polonnaruwa"], 
+ { "kimlik":"m-006572","toprak":true,  "odak_yer":["Polonnaruwa"], 
   "t": "1214-01-01",
   "b": "Kalinga'dan gelen Magha Parakrama Pandya'yı devirdi, Polonnaruva'da hüküm sürdü (c.1214-35)",
   "tur": "isgal",
@@ -12063,7 +12063,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Girdi künye t=1214 (Magha'nın gelişi); Majumdar Polonnaruva çağını Magha ile (1235) bitirir. Künye t=1235-01-01 yazıldı."
  },
- { "kimlik":"m-006631", "odak_yer":["Ratanpur"], 
+ { "kimlik":"m-006631","toprak":false,  "odak_yer":["Ratanpur"], 
   "t": "1218-01-01",
   "b": "Pratapamalla en az 1218'e dek hüküm sürdü; ardılı kaynaklarda bilinmiyor",
   "tur": "hukumdar",
@@ -12083,7 +12083,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Majumdar 1218'den sonrası için tanık vermez: Ratanpur zincirinin 1218-1281 aralığı BEYANLI SÜREKLİLİK varsayımıdır (ardıl kayıt yok)."
  },
- { "kimlik":"m-006718", "odak_yer":["Katmandu"], 
+ { "kimlik":"m-006718","toprak":false,  "odak_yer":["Katmandu"], 
   "t": "1223-01-01",
   "b": "Abhayamalla (1223-1252) döneminde depremler ve kıtlık; oğulları Bhaktapura'yı kurdu",
   "tur": "hukumdar",
@@ -12102,7 +12102,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1223-1252",
   "kesinlik": "yil"
  },
- { "kimlik":"m-006920", "odak_yer":["Dambadeniya"], 
+ { "kimlik":"m-006920","toprak":true,  "odak_yer":["Dambadeniya"], 
   "t": "1236-01-01",
   "b": "II. Parakramabahu Polonnaruva'yı geçici olarak işgal etti (c.1236-71); IV. Vijayabahu oradan hüküm sürdü (c.1271-73)",
   "tur": "hukumdar",
@@ -12122,7 +12122,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "BEYANLI YAKLAŞIKLIK: 1235-1281 arası Polonnaruva zincirinde `seylan-sinhala` genel Sinhala kimliği kullanıldı; şehrin fiilî sahibi kimi zaman Tamil/Magha yönetimiydi (Majumdar: hiçbir kral adaya tam hâkim değil)."
  },
- { "kimlik":"m-007507", "odak_yer":["Devagiri"], 
+ { "kimlik":"m-007507","toprak":true,  "odak_yer":["Devagiri"], 
   "t": "1271-01-01",
   "b": "Yadava Mahadeva Kuzey Konkan'ı ilhak etti, Silahara Somesvara deniz savaşında öldü",
   "tur": "toprak-kayip",
@@ -12144,7 +12144,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "BEYANLI YAKLAŞIKLIK: Majumdar fetih yılını vermez; Mahadeva 1261'de tahta çıktı, saltanat sonu c.1271 (kaynakta okunmadı). MS1 künye t=1265 bu oturumda doğrulanamadı; 1271-01-01 üst sınır olarak alındı."
  },
- { "kimlik":"m-008026","odak_yer":["Simraungarh","Katmandu"],
+ { "kimlik":"m-008026","toprak":true, "odak_yer":["Simraungarh","Katmandu"],
   "t": "1314-01-01",
   "b": "Chandesvara Nepal fethini kutlayıp Tulapurusha bağışı yaptı (1314); geleneksel tarih 1324",
   "tur": "savas",
@@ -12164,7 +12164,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "ÇELİŞKİ: iki tarih (1314 Chandesvara'nın kendi beyanı, 1324 gelenek); Majumdar ikisini de verir."
  },
- { "kimlik":"m-008111", "odak_yer":["Delhi"], 
+ { "kimlik":"m-008111","toprak":true,  "odak_yer":["Delhi"], 
   "t": "1324-01-01",
   "b": "Gıyaseddin Tuğluk Tirhut'a girdi; Harisimha Simraon'u terk edip Bhatgaon'a çekildi",
   "tur": "savas",
@@ -12185,7 +12185,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Pencere dışı (1281 sonrası) ama Karnata künyesi t=1324'ü destekler."
  },
- { "kimlik":"m-008469", "odak_yer":["Haydarâbâd"], 
+ { "kimlik":"m-008469","toprak":true,  "odak_yer":["Haydarâbâd"], 
   "t": "1351-01-01",
   "b": "Sind Hindu Semmî (Samma) kabilesince zaptedildi; Sumra egemenliği bitti",
   "tur": "son",
@@ -12205,7 +12205,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Gün yok; Majumdar yalnız \"14. yy ortası\"."
  },
- { "kimlik":"m-001886", "odak_yer":["Alor"], 
+ { "kimlik":"m-001886","toprak":false,  "odak_yer":["Alor"], 
   "t": "0600-01-01",
   "b": "Sahiras Nimruz kralıyla savaşta öldü; oğlu II. Sahasi Rai tahta çıktı",
   "tur": "hukumdar",
@@ -12225,7 +12225,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yuzyil",
   "ic_not": "Yıl yok; Majumdar 'probably' der."
  },
- { "kimlik":"m-001887", "odak_yer":["Alor"], 
+ { "kimlik":"m-001887","toprak":false,  "odak_yer":["Alor"], 
   "t": "0600-01-01",
   "b": "Sind (Sindhu) 7. yüzyıl başından itibaren geniş ve güçlü bir krallıktı; başkent Alor",
   "tur": "siyaset",
@@ -12245,7 +12245,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yuzyil",
   "ic_not": "Yıl yok (YÜZYIL hassasiyeti); 0600 temsilî yıl. Çaç-nâme'nin ayrıntıları Majumdar'a göre her zaman güvenilir değildir."
  },
- { "kimlik":"m-002136", "odak_yer":["Aror (Alor, Rohri yakını)"], 
+ { "kimlik":"m-002136","toprak":true,  "odak_yer":["Aror (Alor, Rohri yakını)"], 
   "t": "0640-01-01",
   "b": "Brahman Çaç II. Sahasi Rai'nin tahtını ele geçirdi (Rai hanedanının sonu)",
   "tur": "son",
@@ -12266,7 +12266,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "ÇELİŞKİ (üç tarih): Çaç-nâme 602 ('palpably wrong'), Arap kroniği 622, Majumdar'ın değerlendirmesi 640 sonrası (Hiuen Tsang'ın 'Sudra kral' tanığı; oğlunun 708'de tahtta olması da 640 sonrasına uyar). 640 alındı (ONYIL hassasiyetli)."
  },
- { "kimlik":"m-004027", "odak_yer":["Lahor"], 
+ { "kimlik":"m-004027","toprak":true,  "odak_yer":["Lahor"], 
   "t": "0991-01-01",
   "b": "Lahor Mültan emirliğinden Hindu Şâhîlere geçti (991'den sonra)",
   "tur": "toprak-kazanc",
@@ -12287,7 +12287,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "BEYANLI YAKLAŞIKLIK: TDV '991’den sonra' der; kesin yıl yok (alt sınır)."
  },
- { "kimlik":"m-004222", "odak_yer":["Kançipuram (Kanchipuram)"], 
+ { "kimlik":"m-004222","toprak":true,  "odak_yer":["Kançipuram (Kanchipuram)"], 
   "t": "1014-01-01",
   "b": "I. Rajaraja Çola Maldiv adalarını fethetti",
   "tur": "isgal",
@@ -12308,7 +12308,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "BEYANLI: fetih yılı kaynakta yok; 1014 Rajaraja'nın son yılıdır (üst sınır). Fetih kalıcılığı belirsiz (TDV Budist krallığı 1153'e kadar sürdürür)."
  },
- { "kimlik":"m-004232",
+ { "kimlik":"m-004232","toprak":false, 
   "t": "1015-01-01",
   "yer_id": "Pattikera",
   "b": "Pattikera şehri 1015 tarihli Nepal elyazmasında anılır",
@@ -12329,7 +12329,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Pattikera'nın en erken TARİHLİ tanığıdır (kuruluş değil, ilk tanık)."
  },
- { kimlik:"m-004331", odak_yer:["Vikramapura"],
+ { kimlik:"m-004331","toprak":true,  odak_yer:["Vikramapura"],
   "t": "1026-01-01",
   "b": "Varmanlar Doğu Bengal'de iktidara geldi",
   "tur": "kurulus",
@@ -12349,7 +12349,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yuzyil",
   "ic_not": "Tam yıl yok; çeyreğin ilk yılı (1026) alındı."
  },
- { "kimlik":"m-004502",
+ { "kimlik":"m-004502","toprak":false, 
   "t": "1044-01-01",
   "yer_id": "Pattikera",
   "b": "Burma kroniklerine göre Anoratha'nın krallığının batı sınırı Patikkara idi",
@@ -12368,7 +12368,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Aralığın başı yazıldı; Pattikera'nın o dönemde bağımsız bir krallık olarak varlığının tanığıdır."
  },
- { "kimlik":"m-005393", "odak_yer":["Vikramapura (Bikrampur)"], 
+ { "kimlik":"m-005393","toprak":false,  "odak_yer":["Vikramapura (Bikrampur)"], 
   "t": "1125-01-01",
   "b": "Harivarman öldü; kardeşi Samalavarman tahta çıktı",
   "tur": "hukumdar",
@@ -12388,7 +12388,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Yıl yok; çeyrek sonu için 1125 temsilî yıl (ONYIL hassasiyeti)."
  },
- { "kimlik":"m-005689", "odak_yer":["Nadia"], 
+ { "kimlik":"m-005689","toprak":true,  "odak_yer":["Nadia"], 
   "t": "1150-01-01",
   "b": "Sena Vijayasena Doğu Bengal'i fethetti; Varman Bhojavarman devrildi",
   "tur": "toprak-kayip",
@@ -12409,7 +12409,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Majumdar 'Bhojavarman ya da halefi' der; yıl yok, 1150 temsilî yıl."
  },
- { "kimlik":"m-005727", "odak_yer":["Malé"], 
+ { "kimlik":"m-005727","toprak":false,  "odak_yer":["Malé"], 
   "t": "1153-07-07",
   "b": "Maldiv Budist kralı Şeyh Yûsuf Şemseddin et-Tebrîzî eliyle müslüman oldu",
   "tur": "siyaset",
@@ -12431,7 +12431,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "ÇELİŞKİ (iki kaynak): Kâdî Hasan Tâceddin (18. yy) 548/1153 ve Tebrizli Yûsuf Şemseddin; İbn Battûta Mağribli Ebü'l-Berekât ve kral adı Ahmed — TDV ikincisini bugün genel kabul olarak anar ama günü yalnız birincisinden verir.",
   "ic_not_takvim": "TDV 12 Rebîülâhir 548 = 7 Temmuz 1153 verir; aritmetik sivil takvimle (Jülyen) 12 Rebîülâhir 548 = 1153-07-07 çıkar — uyumlu."
  },
- { "kimlik":"m-005786", "odak_yer":["Kannauc"], 
+ { "kimlik":"m-005786","toprak":true,  "odak_yer":["Kannauc"], 
   "t": "1158-01-01",
   "b": "Pratapadhavala'nın Shahabad yazıtları (1158): Japila Mahanayakası Gahadavala Vijayachandra'nın vasalı",
   "tur": "siyaset",
@@ -12452,7 +12452,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "En erken tarihli yazıt 1158; hanedanın kuruluşu ve Sadhava/Ranadhavala'nın yılları kaynakta yok. Japila'nın yeri Majumdar'da yalnız 'Shahabad Bölgesi' olarak verilir; Rohtasgarh özdeşleştirmesi bu oturumda kaynaklanamadı."
  },
- { "kimlik":"m-005979", "odak_yer":["Multan"], 
+ { "kimlik":"m-005979","toprak":true,  "odak_yer":["Multan"], 
   "t": "1175-07-22",
   "b": "Muizzüddin Muhammed Mültan ve Yukarı Sind'deki Karmatî Krallığı'nı aldı",
   "tur": "toprak-kazanc",
@@ -12474,7 +12474,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "TDV yalnız hicrî yıl ve milâdî yıl çifti verir; gün yok.",
   "ic_not_takvim": "Hicrî 571 yılı (1175-07-22 … 1176-07-09 Jülyen, aritmetik sivil takvim, ±2 gün) ∩ kaynağın milâdî yılı: kesişimin ilk günü alındı; kaynak günü vermiyor."
  },
- { "kimlik":"m-006012", "odak_yer":["Multan"], 
+ { "kimlik":"m-006012","toprak":false,  "odak_yer":["Multan"], 
   "t": "1178-06-19",
   "b": "Muizzüddin Gucerât seferinde yenildi (Kasahrada)",
   "tur": "savas",
@@ -12496,7 +12496,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "TDV hicrî 574 (1178-79); Majumdar V Nadol'un yağması ve Kasahrada yenilgisini 1178'e koyar — uyumlu. Gün yok; hicrî ∩ milâdî 1178 kesişiminin ilk günü alındı.",
   "ic_not_takvim": "Hicrî 574 yılı (1178-06-19 … 1179-06-08 Jülyen, aritmetik sivil takvim, ±2 gün) ∩ kaynağın milâdî yılı: kesişimin ilk günü alındı; kaynak günü vermiyor."
  },
- { "kimlik":"m-006053", "odak_yer":["Deybül"], 
+ { "kimlik":"m-006053","toprak":true,  "odak_yer":["Deybül"], 
   "t": "1182-01-01",
   "b": "Muizzüddin Aşağı Sind'i (Deybül dahil) Karmatîler'den temizledi",
   "tur": "toprak-kazanc",
@@ -12515,7 +12515,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1182 (TDV)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-006138", "odak_yer":["Lahor"], 
+ { "kimlik":"m-006138","toprak":true,  "odak_yer":["Lahor"], 
   "t": "1186-01-01",
   "b": "Gurlular Lahor'u aldı; son Gazneli hükümdar Hüsrev Melik teslim oldu",
   "tur": "toprak-kazanc",
@@ -12536,7 +12536,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "TDV Lahor maddesi de 582/1186'yı verir; gün yok (YYYY-01-01)."
  },
- { "kimlik":"m-006205", "odak_yer":["Multan"], 
+ { "kimlik":"m-006205","toprak":false,  "odak_yer":["Multan"], 
   "t": "1191-01-01",
   "b": "Birinci Tarain: Muizzüddin Çavhan Prithivi Raj'a yenildi",
   "tur": "savas",
@@ -12556,7 +12556,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1191 (TDV)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-006216", "odak_yer":["Ecmîr"], 
+ { "kimlik":"m-006216","toprak":false,  "odak_yer":["Ecmîr"], 
   "t": "1192-01-01",
   "b": "Tarain'den sonra Ranthambhor kolu direnişi sürdürdü",
   "tur": "kurulus",
@@ -12577,7 +12577,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Govindaraja'nın iktidara geliş yılı kaynakta yok; 1192 direniş çağının başlangıç yılıdır (onyıl hassasiyeti)."
  },
- { "kimlik":"m-006217", "odak_yer":["Ecmîr"], 
+ { "kimlik":"m-006217","toprak":true,  "odak_yer":["Ecmîr"], 
   "t": "1192-01-01",
   "b": "İkinci Tarain: Prithivi Raj yenilip öldürüldü; Ecmîr Gurlular'a geçti",
   "tur": "toprak-kazanc",
@@ -12619,7 +12619,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Majumdar V tarihi 1193 verir; gün yok."
  },
- { "kimlik":"m-006272", "odak_yer":["Rohtasgarh"], 
+ { "kimlik":"m-006272","toprak":false,  "odak_yer":["Rohtasgarh"], 
   "t": "1197-01-01",
   "b": "Indradhavala 1197'de 'büyük kral' olarak anılır",
   "tur": "hukumdar",
@@ -12638,7 +12638,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "A.D. 1197 (Majumdar V)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-006345", "odak_yer":["Mainamati (Cumilla)"], 
+ { "kimlik":"m-006345","toprak":false,  "odak_yer":["Mainamati (Cumilla)"], 
   "t": "1202-01-01",
   "b": "Harikaladeva Ranavankamalla Pattikera tahtına çıktı",
   "tur": "hukumdar",
@@ -12658,7 +12658,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Aralığın başı yazıldı."
  },
- { "kimlik":"m-006370", "odak_yer":["Gaur"], 
+ { "kimlik":"m-006370","toprak":true,  "odak_yer":["Gaur"], 
   "t": "1204-01-01",
   "b": "Muhammed Bahtiyâr Halacî Bengal'i fethetti (Gaur/Lakhnautî)",
   "tur": "toprak-kazanc",
@@ -12679,7 +12679,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "TDV aralık verir (1203-1204); aralığın başı yazıldı. | HAKEM 17.12 (HAVVA): gün 1203-01-01 -> 1204-01-01. Kaynak: Eaton, The Rise of Islam and the Bengal Frontier (1993) giriş ve böl.1; Fuad, İSTEM 20/40 (2022) s.473-482 (yalnız yıl)."
  },
- { kimlik:"m-006443", odak_yer:["Gauhâtî (Guwahati)"],
+ { kimlik:"m-006443","toprak":false,  odak_yer:["Gauhâtî (Guwahati)"],
   "t": "1205-01-01",
   "b": "Bakhtiyar Halacî, Hisam-ud-din Iwaz (1227) ve Yuzbak (1257) Kamarupa'ya sefer düzenledi: ilk sefer felaketle bitti",
   "tur": "savas",
@@ -12697,7 +12697,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Üç sefer tek cümlede; 1205 ilk seferin yılıdır. Majumdar V Yuzbak'ın seferini OCR'da '1207' yazar (VI: 1257)."
  },
- { "kimlik":"m-006466", "odak_yer":["Delhi"], 
+ { "kimlik":"m-006466","toprak":true,  "odak_yer":["Delhi"], 
   "t": "1206-01-01",
   "b": "Muizzüddin Muhammed Demyek'te öldürüldü; Gurlu Hindistan toprakları Aybeg'e kaldı",
   "tur": "son",
@@ -12719,7 +12719,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Gün yok.",
   "ic_not_takvim": "Hicrî 602 yılı (1205-08-18 … 1206-08-07 Jülyen, aritmetik sivil takvim, ±2 gün) ∩ kaynağın milâdî yılı: kesişimin ilk günü alındı; kaynak günü vermiyor. 1206-01-01 hicrî 602 ile milâdî 1206 kesişiminin ilk günüdür."
  },
- { "kimlik":"m-006587",
+ { "kimlik":"m-006587","toprak":false, 
   "t": "1215-01-01",
   "b": "Ahomlar Sukapha önderliğinde Maulung'dan yola çıktı",
   "tur": "siyaset",
@@ -12739,7 +12739,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Atlasın `ahom` künyesi f=1281 ve ic_not'taki 'geleneksel 1228' bu oturumda Majumdar V-VI ile doğrulanamadı; Majumdar kuruluşu 1215 (yola çıkış) / 1253 (Charaideo) verir → künye düzeltme önerisi: f=1253 (yerleşim) ya da 1215 (hareket)."
  },
- { "kimlik":"m-006588", "odak_yer":["Sadiya"], 
+ { "kimlik":"m-006588","toprak":true,  "odak_yer":["Sadiya"], 
   "t": "1215-01-01",
   "b": "Chutiyalar Sadiya'da hüküm sürerken Ahomlar vilayete girdi",
   "tur": "siyaset",
@@ -12760,7 +12760,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Chutiya'nın Sadiya'daki en erken tanığı 'beginning of the 13th century' (yıl yok); 1215 Ahomların Maulung'dan yola çıkış yılıdır (alt sınır işareti). Chutiya künye f=1187 (Birpal) kaynakta yok."
  },
- { "kimlik":"m-006661", "odak_yer":["Dambadeniya"], 
+ { "kimlik":"m-006661","toprak":false,  "odak_yer":["Dambadeniya"], 
   "t": "1220-01-01",
   "b": "III. Vijayabâhu başkenti Dambadeniya'ya kurdu",
   "tur": "baskent",
@@ -12780,7 +12780,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Codrington saltanatı 'c. a.d. 1220-1224' verir; 1220 alt sınır. Majumdar V de Magha sonrası krallarının Dambadeniya gibi yerlerden hüküm sürdüğünü söyler."
  },
- { "kimlik":"m-006719", "odak_yer":["Rohtasgarh"], 
+ { "kimlik":"m-006719","toprak":false,  "odak_yer":["Rohtasgarh"], 
   "t": "1223-01-01",
   "b": "Shahabad'da 1223'te Pratapa adlı kral hüküm sürüyordu (hanedanın son izi)",
   "tur": "son",
@@ -12800,7 +12800,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Majumdar 'might have been' der; hanedanın sona erişi bu tarihten sonra bilinmiyor (t alt sınırdır)."
  },
- { "kimlik":"m-006756", "odak_yer":["Delhi"], 
+ { "kimlik":"m-006756","toprak":true,  "odak_yer":["Delhi"], 
   "t": "1226-01-01",
   "b": "Iltutmish Ranthambhor'u fethetti",
   "tur": "toprak-kayip",
@@ -12821,7 +12821,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Gün yok (YYYY-01-01). Majumdar aynı sayfada Hammira-Mahakavya ile Müslüman kaynakların uzlaştırılmasının güç olduğunu söyler."
  },
- { "kimlik":"m-006850", "odak_yer":["Devagiri"], 
+ { "kimlik":"m-006850","toprak":false,  "odak_yer":["Devagiri"], 
   "t": "1231-01-01",
   "b": "Lavanaprasada Yadava Singhana ile antlaşma yaptı; ardından Viradhavala fiilî hükümdar oldu",
   "tur": "antlasma",
@@ -12843,7 +12843,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "'Before 1231' üst sınırdır; 1231-01-01 alındı."
  },
- { "kimlik":"m-006884", "odak_yer":["Mainamati (Cumilla)"], 
+ { "kimlik":"m-006884","toprak":true,  "odak_yer":["Mainamati (Cumilla)"], 
   "t": "1234-01-01",
   "b": "Deva hanedanından Damodara Pattikera'daki Harikaladeva soyuna son verdi",
   "tur": "toprak-kayip",
@@ -12864,7 +12864,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "BEYANLI YAKLAŞIKLIK: Majumdar 'seems to have' der; devir günü yok. 1234 Damodara'nın ilk tarihli yazıtı (üst sınır): Pattikera'nın Deva'ya geçişi 1219 (Harikaladeva'nın son tarihi) ile 1234 arasında olmalı."
  },
- { "kimlik":"m-006921", "odak_yer":["Dambadeniya"], 
+ { "kimlik":"m-006921","toprak":false,  "odak_yer":["Dambadeniya"], 
   "t": "1236-01-01",
   "b": "II. Parâkramabâhu tahta çıktı; Diş Emâneti başkent Dambadeniya'ya getirildi",
   "tur": "hukumdar",
@@ -12884,7 +12884,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Codrington Pujâvaliya'ya göre saltanatın 1234'ten başladığını, taç giymenin 1236'da olduğunu söyler; 1236 alındı."
  },
- { "kimlik":"m-006922", "odak_yer":["Delhi"], 
+ { "kimlik":"m-006922","toprak":false,  "odak_yer":["Delhi"], 
   "t": "1236-01-01",
   "b": "Iltutmish'in ölümü sonrası Hindular Ranthambhor'u kuşattı; Müslüman ordu kaleyi yıkıp Delhi'ye döndü",
   "tur": "toprak-kazanc",
@@ -12905,7 +12905,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "BEYANLI YAKLAŞIKLIK: kale el değiştirme günü kaynakta yok; Majumdar Müslüman kaynakla Hammira-Mahakavya'yı uzlaştırmanın güç olduğunu ve Jalal-ud-din hikâyesinin kuşkulu olduğunu söyler. 1236-01-01 Iltutmish'in ölüm yılıdır (üst-alt sınır)."
  },
- { "kimlik":"m-007040", "odak_yer":["Patan"], 
+ { "kimlik":"m-007040","toprak":false,  "odak_yer":["Patan"], 
   "t": "1243-01-01",
   "b": "Visaladeva Anahilapataka'da kral oldu (Cain geleneği)",
   "tur": "hukumdar",
@@ -12926,7 +12926,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "BEYANLI: Majumdar Sundha yazıtı (1261) ve Cain edebiyatı arasındaki çelişkiyi 'authenticity cannot be verified' olarak bırakır; 1243 Cain geleneğidir."
  },
- { "kimlik":"m-007057", "odak_yer":["Polonnaruwa"], 
+ { "kimlik":"m-007057","toprak":true,  "odak_yer":["Polonnaruwa"], 
   "t": "1244-01-01",
   "b": "II. Parâkramabâhu Polonnaruwa'yı Tamillerden geri aldı (1244'e kadar)",
   "tur": "savas",
@@ -12946,7 +12946,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "'by 1244' üst sınırdır; Polonnaruwa'nın kesin el değiştirme günü kaynakta yok."
  },
- { "kimlik":"m-007058", "odak_yer":["Dambadeniya"], 
+ { "kimlik":"m-007058","toprak":false,  "odak_yer":["Dambadeniya"], 
   "t": "1244-01-01",
   "b": "Javalı Candrabhânu Seylan'a ilk saldırısını yaptı",
   "tur": "isgal",
@@ -12966,7 +12966,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Codrington '1244/5' verir; ilk yıl alındı."
  },
- { "kimlik":"m-007110", "odak_yer":["Delhi"], 
+ { "kimlik":"m-007110","toprak":false,  "odak_yer":["Delhi"], 
   "t": "1248-01-01",
   "b": "Balban'ın Ranthambhor seferleri (1248 ve 1253) ganimetle sonuçlandı",
   "tur": "savas",
@@ -12987,7 +12987,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "İlk sefer yılı 1248 alındı."
  },
- { "kimlik":"m-007144","odak_yer":["Dhâr"],
+ { "kimlik":"m-007144","toprak":false, "odak_yer":["Dhâr"],
   "t": "1250-01-01",
   "b": "Vaghela Visaladeva Dhara'yı yağmaladı",
   "tur": "savas",
@@ -13008,7 +13008,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Yıl Balban'ın 1250 istilâsıyla eşzamanlıdır ('about the same time')."
  },
- { "kimlik":"m-007191",
+ { "kimlik":"m-007191","toprak":false, 
   "t": "1253-01-01",
   "yer_id": "Charaideo",
   "b": "Ahomlar Charaideo'ya yerleşti",
@@ -13029,7 +13029,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Gün yok. Charaideo için yalnız bir bağımsız koordinat tanığı bulundu (Wikidata Q5073874) → yerleşim kaydı yazılmadı."
  },
- { "kimlik":"m-007205", "odak_yer":["Madurai"], 
+ { "kimlik":"m-007205","toprak":true,  "odak_yer":["Madurai"], 
   "t": "1254-01-01",
   "b": "Büyük Pandya istilâsı: Seylan krallarından biri öldürüldü, öteki haraca bağlandı",
   "tur": "isgal",
@@ -13072,7 +13072,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Gün yok. Majumdar kralın adını bilmediğini söyler; Kamata'nın eski Kamarupa'nın devamı mı yeni hanedan mı olduğu belirsizdir."
  },
- { "kimlik":"m-007298", "odak_yer":["Delhi"], 
+ { "kimlik":"m-007298","toprak":false,  "odak_yer":["Delhi"], 
   "t": "1259-01-01",
   "b": "Cayatrasimha Nâsırüddin'in ordusunca yenildi (Minhaj)",
   "tur": "savas",
@@ -13093,7 +13093,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Özdeşleştirme 'probably' ile verilir."
  },
- { "kimlik":"m-007332", "odak_yer":["Nadia"], 
+ { "kimlik":"m-007332","toprak":true,  "odak_yer":["Nadia"], 
   "t": "1260-01-01",
   "b": "Danujamadhava Dasarathadeva Vanga'yı Sena'dan aldı (13. yüzyıl ortasından kısa süre sonra)",
   "tur": "toprak-kazanc",
@@ -13114,7 +13114,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "BEYANLI YAKLAŞIKLIK: kesin yıl yok; 1260 Minhaj'ın Sena için verdiği en geç yıldır (yaklaşıklık işareti)."
  },
- { "kimlik":"m-007365", "odak_yer":["Patan"], 
+ { "kimlik":"m-007365","toprak":false,  "odak_yer":["Patan"], 
   "t": "1261-01-01",
   "b": "Visala tahtı yeğeni Arjuna'ya bıraktı",
   "tur": "hukumdar",
@@ -13134,7 +13134,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Aralığın başı yazıldı."
  },
- { "kimlik":"m-007463", "odak_yer":["Dambadeniya"], 
+ { "kimlik":"m-007463","toprak":false,  "odak_yer":["Dambadeniya"], 
   "t": "1268-01-01",
   "b": "Candrabhânu Yapahu önünde yenildi",
   "tur": "savas",
@@ -13154,7 +13154,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Yıl kaynakta yok; Codrington olayı IV. Vijayabâhu saltanatına koyar (c. 1267/8-1270): 1268 yaklaşık işaretidir."
  },
- { "kimlik":"m-007474", "odak_yer":["Dambadeniya"], 
+ { "kimlik":"m-007474","toprak":false,  "odak_yer":["Dambadeniya"], 
   "t": "1269-01-01",
   "b": "II. Parâkramabâhu Dambadeniya'da öldü",
   "tur": "hukumdar",
@@ -13174,7 +13174,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Codrington iki olasılığı verir; ilk yıl alındı."
  },
- { "kimlik":"m-007508", "odak_yer":["Dambadeniya"], 
+ { "kimlik":"m-007508","toprak":false,  "odak_yer":["Dambadeniya"], 
   "t": "1271-01-01",
   "b": "I. Bhuvanaikabâhu 1271 başında taç giydi; birkaç yıl Dambadeniya'da kalıp Yapahuva'ya geçti",
   "tur": "hukumdar",
@@ -13194,7 +13194,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Yapahuva'ya geçiş yılı kaynakta yok ('a few years' sonra)."
  },
- { "kimlik":"m-007548", "odak_yer":["Patan"], 
+ { "kimlik":"m-007548","toprak":false,  "odak_yer":["Patan"], 
   "t": "1274-01-01",
   "b": "Sarangadeva Vaghela tahtına çıktı",
   "tur": "hukumdar",
@@ -13213,7 +13213,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "A.D. 1274 (Majumdar V)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-007650", "odak_yer":["Sibsâgar (Rangpûr)"], 
+ { "kimlik":"m-007650","toprak":false,  "odak_yer":["Sibsâgar (Rangpûr)"], 
   "t": "1281-01-01",
   "b": "Suteupha öldü; Subinpha Ahom tahtına çıktı",
   "tur": "hukumdar",
@@ -13232,7 +13232,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "A.D. 1281 (Majumdar V)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-007689", "odak_yer":["Delhi"], 
+ { "kimlik":"m-007689","toprak":false,  "odak_yer":["Delhi"], 
   "t": "1283-01-01",
   "b": "Balban Sonargaon'da Deva Danujamadhava ile Tuğrul'un su yolu kaçışını kesmek için anlaştı",
   "tur": "ittifak",
@@ -13253,7 +13253,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "ÇELİŞKİ/BEYAN: Majumdar V'in iki bölümü Balban'ın Sonargaon'daki buluşmasını farklı anlatır (Bengal bölümü: 1283; Memlûk bölümü Tuğrul'un öldürülmesini ve Balban'ın üç yıl sonra dönüşünü anlatır, yıl vermez); 1283 Bengal bölümünün yılıdır. Atlas 1281'den Sonârgâon'u 'delhi-sultanligi' sayar, Majumdar o tarihte Deva'yı 'yerel hükümdar' olarak anar."
  },
- { "kimlik":"m-007690", "odak_yer":["Kahire"], 
+ { "kimlik":"m-007690","toprak":false,  "odak_yer":["Kahire"], 
   "t": "1283-01-01",
   "b": "Bhuvanaikabâhu Yapahu'dan Mısır sultanına ittifak elçisi gönderdi",
   "tur": "ittifak",
@@ -13274,7 +13274,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Gün yok."
  },
- { "kimlik":"m-007691","odak_yer":["Ranthambore"],
+ { "kimlik":"m-007691","toprak":false, "odak_yer":["Ranthambore"],
   "t": "1283-01-01",
   "b": "Hammira Ranthambhor tahtına çıktı",
   "tur": "hukumdar",
@@ -13293,7 +13293,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "A D. 1283 (Majumdar V)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-007701", "odak_yer":["Madurai"], 
+ { "kimlik":"m-007701","toprak":true,  "odak_yer":["Madurai"], 
   "t": "1284-01-01",
   "b": "Pandya generali Ârya Cakravarti Yapahu'yu alıp Diş Emâneti'ni götürdü",
   "tur": "isgal",
@@ -13314,7 +13314,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "BEYANLI: kesin yıl yok; Mahâvamsa olayı ölümden sonraya, Daladâ Sirita saltanatın sonuna koyar (Codrington); 1284 yaklaşık işaretidir."
  },
- { "kimlik":"m-007756","odak_yer":["Gauhâtî (Guwahati)","Gaur (Lakhnautî)"],
+ { "kimlik":"m-007756","toprak":true, "odak_yer":["Gauhâtî (Guwahati)","Gaur (Lakhnautî)"],
   "t": "1290-01-01",
   "b": "Kamata Racası Durlabh Narayan: krallık Karatoya'dan Barnadi'ye uzanıyordu (13. yy sonu)",
   "tur": "hukumdar",
@@ -13334,7 +13334,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yuzyil",
   "ic_not": "Yıl yok (YÜZYIL hassasiyeti); 1290 temsilî yıldır. Kamatapur'un başkent oluş tarihi kaynakta verilmez."
  },
- { "kimlik":"m-007772", "odak_yer":["Delhi"], 
+ { "kimlik":"m-007772","toprak":true,  "odak_yer":["Delhi"], 
   "t": "1291-06-03",
   "b": "Celâleddin Fîrûz Halacî Ranthambhor'u kuşatmadan Delhi'ye döndü",
   "tur": "savas",
@@ -13376,7 +13376,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Antlaşma günü yok; 1293 Sukhangpha'nın cülus yılıdır (üst sınır). Prensesin adı V'te Rajani, VI'da Bhajani yazılır."
  },
- { "kimlik":"m-007791", "odak_yer":["Sibsâgar (Rangpûr)"], 
+ { "kimlik":"m-007791","toprak":false,  "odak_yer":["Sibsâgar (Rangpûr)"], 
   "t": "1293-01-01",
   "b": "Sukhangpha Ahom tahtına çıktı",
   "tur": "hukumdar",
@@ -13395,7 +13395,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "A.D. 1293 (Majumdar V)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-007823", "odak_yer":["Patan"], 
+ { "kimlik":"m-007823","toprak":false,  "odak_yer":["Patan"], 
   "t": "1296-01-01",
   "b": "Karna Vaghela tahtına çıktı (son Vaghela kralı)",
   "tur": "hukumdar",
@@ -13414,7 +13414,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "AD. 1296 (Majumdar V)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-007856", "odak_yer":["Delhi"], 
+ { "kimlik":"m-007856","toprak":true,  "odak_yer":["Delhi"], 
   "t": "1299-01-01",
   "b": "Alâeddin Halacî'nin generalleri Anahilvâra'yı aldı; Karna kaçtı",
   "tur": "toprak-kayip",
@@ -13435,7 +13435,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "ÇELİŞKİ: Majumdar V 1299; Majumdar VI seferi '1298'in ikinci yarısı' (OCR \"12 98\") diye anlatır. V'in yılı alındı; iki ayrı cildin (V ve VI) farkı."
  },
- { "kimlik":"m-007892", "odak_yer":["Delhi"], 
+ { "kimlik":"m-007892","toprak":true,  "odak_yer":["Delhi"], 
   "t": "1301-07-11",
   "b": "Alâeddin Halacî Ranthambhor'u aldı; Hammiradeva ölünce hanedan sona erdi",
   "tur": "toprak-kayip",
@@ -13456,7 +13456,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Majumdar VI Ranthambhor kuşatmasının başka bir yerde (Mithila bölümü) 1300 olarak anıldığını, Barani'nin ise 699 H (1299-1300) verdiğini aktarır; teslim günü VI'nın ana anlatısından alındı."
  },
- { "kimlik":"m-008198", "odak_yer":["Sibsâgar (Rangpûr)"], 
+ { "kimlik":"m-008198","toprak":false,  "odak_yer":["Sibsâgar (Rangpûr)"], 
   "t": "1332-01-01",
   "b": "Sukhangpha'nın ölümünden sonra üç oğlunun saltanatında Chutiyalarla uzun düşmanlık",
   "tur": "savas",
@@ -13477,7 +13477,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Aralığın başı yazıldı (Sukhangpha'nın ölüm yılı)."
  },
- { "kimlik":"m-008351", "odak_yer":["Yafna"], 
+ { "kimlik":"m-008351","toprak":false,  "odak_yer":["Yafna"], 
   "t": "1344-01-01",
   "b": "İbn Battûta Seylan'ın kuzeyini (Puttalam dahil) Yafna kralının elinde buldu",
   "tur": "siyaset",
@@ -13498,7 +13498,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Pencere dışı (1281 sonrası) ama Yafna krallığının en erken kaynaklı tanıklarındandır; Yafna künyesindeki 1215 kuruluşu bu oturumda doğrulanamadı (Majumdar V yalnız 'the Tamils founded the kingdom of Jaffna' der)."
  },
- { "kimlik":"m-010292", "odak_yer":["Pandua"], 
+ { "kimlik":"m-010292","toprak":true,  "odak_yer":["Pandua"], 
   "t": "1498-01-01",
   "b": "Bengal Sultanı Hüseyin Şah Kamata Krallığı'nı ortadan kaldırdı (1498-1502)",
   "tur": "toprak-kayip",
@@ -13519,7 +13519,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Aralığın başı yazıldı; Majumdar Bengal bölümünde seferi 'presumably 1499-1502' ve Malda yazıtının 1502'de fethi ilân ettiğini söyler. Kamata künyesi t=1581 (okunmadı) ile çelişir: öneri t=1498-1502."
  },
- { "kimlik":"m-010762", "odak_yer":["Sibsâgar (Rangpûr)"], 
+ { "kimlik":"m-010762","toprak":true,  "odak_yer":["Sibsâgar (Rangpûr)"], 
   "t": "1523-01-01",
   "b": "Ahom-Chutiya savaşı (1513-1523) Chutiya ülkesinin ilhakıyla bitti",
   "tur": "toprak-kayip",
@@ -13540,7 +13540,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Savaşın bitiş yılı (1523) alındı; Majumdar kronoloji tablosunda 'End of the Ahom-Chutiya war' 1523'tür. Chutiya künyesi t=1501 ('16. yy başı' yüzyıl hassasiyetli) ile çelişir: öneri t=1523."
  },
- { "kimlik":"m-010832", "odak_yer":["Sibsâgar (Rangpûr)"], 
+ { "kimlik":"m-010832","toprak":false,  "odak_yer":["Sibsâgar (Rangpûr)"], 
   "t": "1527-01-01",
   "b": "Chutiyalar 1527 ve 1529'da bağımsızlık için ayaklandı; bastırıldı",
   "tur": "isyan",
@@ -13561,7 +13561,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "İlk ayaklanmanın yılı alındı."
  },
- { "kimlik":"m-011337", "odak_yer":["Lizbon"], 
+ { "kimlik":"m-011337","toprak":true,  "odak_yer":["Lizbon"], 
   "t": "1558-01-01",
   "b": "Portekiz Maldivleri işgal etti (965-981 / 1558-1573)",
   "tur": "isgal",
@@ -13583,7 +13583,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Gün yok; hicrî 965 (1557-10-24 … 1558-10-13 Jülyen, aritmetik sivil takvim, ±2 gün) ∩ milâdî 1558: kesişimin ilk günü 1558-01-01 alındı.",
   "ic_not_takvim": "Hicrî 965 yılı (1557-10-24 … 1558-10-13 Jülyen, aritmetik sivil takvim, ±2 gün) ∩ milâdî 1558: kesişimin ilk günü 1558-01-01."
  },
- { "kimlik":"m-011572", "odak_yer":["Lizbon"], 
+ { "kimlik":"m-011572","toprak":true,  "odak_yer":["Lizbon"], 
   "t": "1573-05-03",
   "b": "Portekizliler Maldivlerden çıkarıldı; Muhammed Takurufânu sultan ilân edildi",
   "tur": "toprak-kazanc",
@@ -13605,7 +13605,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Gün yok; hicrî 981 yılının ilk günü 1573-05-03 (milâdî 1573 ile kesişimin ilk günü), aritmetik sivil takvim ±2 gün.",
   "ic_not_takvim": "Hicrî 981 yılı (1573-05-03 … 1574-04-22 Jülyen, aritmetik sivil takvim, ±2 gün) ∩ milâdî 1573: kesişimin ilk günü 1573-05-03."
  },
- { "kimlik":"m-016352", "odak_yer":["Londra"], 
+ { "kimlik":"m-016352","toprak":true,  "odak_yer":["Londra"], 
   "t": "1887-01-01",
   "b": "Maldivler İngiltere'nin himayesini resmen kabul etti",
   "tur": "antlasma",
@@ -13626,7 +13626,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Pencere dışı (1281 sonrası) ama Malé zincirinin 2000'e uzanışı için kaynaklı bir kırılma olarak yazıldı; zincirde ayrı dilim açılmadı (himaye altında sultanlık sürdü)."
  },
- { "kimlik":"m-001637", "odak_yer":["Karakurum"], 
+ { "kimlik":"m-001637","toprak":false,  "odak_yer":["Karakurum"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -13648,7 +13648,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Wei shu 103 Beishi’den tamamlanmış (kaynak notu); Zhengguang 1 = 520 (bölümde «正光初»). Ay başı verilmiştir.",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 正光元年九月 ayı başı → Jülyen 0520-09-27 (Gregoryen 0520-09-29); astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, 640-12-19 甲子朔 = kış gündönümü ve cin1 534-11-08 丙寅 örnekleriyle sınandı), ±1 gün; Jülyen kalır (1582 öncesi)."
  },
- { "kimlik":"m-001652", "odak_yer":["Karakurum"], 
+ { "kimlik":"m-001652","toprak":false,  "odak_yer":["Karakurum"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -13690,7 +13690,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Datong 12 = 546 (Western Wei yıl adı); Zhou shu’nun yıl başlığı yıl hassasiyetidir."
  },
- { "kimlik":"m-001738",
+ { "kimlik":"m-001738","toprak":false, 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -13732,7 +13732,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "MS1 kronolojisindeki 0552-01-01 (yıl) maddesiyle aynı olay: bu madde ay hassasiyetine iner. Rouran künyesi (main) t=0552-01-01; bu olay 0552-02-10’dan sonradır ve Rouran’ın bir kolu Deng Shuzi’yle sürmüştür (Zhou shu) → t önerisi ≥ 0552-02-10 (RAPOR). Zhou shu bu olayın günü vermez.",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 魏廢帝元年(552)正月 ayı başı → Jülyen 0552-02-10 (Gregoryen 0552-02-12); astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, 640-12-19 甲子朔 = kış gündönümü ve cin1 534-11-08 丙寅 örnekleriyle sınandı), ±1 gün; Jülyen kalır (1582 öncesi)."
  },
- { "kimlik":"m-001750", "odak_yer":["Karakurum"], 
+ { "kimlik":"m-001750","toprak":false,  "odak_yer":["Karakurum"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -13774,7 +13774,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "TDV «558’den sonra»; 558 alt sınır. Belh yaması TDV Belh’i esas alarak Belh’i Sâsânî merzübânlığında bıraktı; Tohâristan geneli Göktürk idaresindeydi (TDV Belh ↔ Tohâristan farkı)."
  },
- { "kimlik":"m-001776",
+ { "kimlik":"m-001776","toprak":true, 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -13794,7 +13794,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "559",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002029", "odak_yer":["Suyab"], 
+ { "kimlik":"m-002029","toprak":false,  "odak_yer":["Suyab"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -13814,7 +13814,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "TDV «dolaylarında»; yıl hassasiyeti. || 16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: ÇELİŞKİ (zayıf): TDV «karluklar» (k1) \"627 yılı dolaylarında\" isyan der; UNESCO c. III Karlukların önderlik ettiği isyanı T'ung yabghu'nun düşüşüne (saltanatı 619-630) bağlar ama yıl vermez: 627-630. TDV \"dolaylarında\" ibaresi 627'nin kesin olmadığını zaten beyan eder; UNESCO ile çelişme yok, teyit de yok. Konvansiyon: Çin kaynaklı Türk tarihleri Çin yıllarından kaynağın Batı yılına çevrilmiş hâliyle alınır, gün verilmez (yalnız yıl); Çin/Orta Asya ay-güneş takvimi gün düzeyinde çevrilmedi. k1 = kayıttaki mevcut kaynak alıntısı; bu denetimde k1 sayfası yeniden açılmadı (alıntı kayıttan alındı), k2 doğrudan okundu. [k2: Harmatta, J. (ed.), History of Civilizations of Central Asia, Vol. III: The Crossroads of Civilizations, A.D. 250 to 750, UNESCO, Paris 1996 (ISBN 978-92-3-103211-0); tam metin: https://archive.org/details/history-of-civilizations-of-central-asia-v.-3-kashmir-treasure (djvu.txt okundu; sayfa no OCR metninden güvenle çıkarılamadı, bölüm adıyla anılır) — Ch. 14 Part One: Batı Türk yabgusu T'ung yabghu (619-630): \"he fell victim to a revolt led by the Karluks\"; Ho-lu 657] ÖNERİ (uygulanmadı, karar KASA/Emre): Değişiklik önerilmiyor; yıl hassasiyeti \"627-630\" olarak ic_not'ta beyanlı kalsın."
  },
- { "kimlik":"m-002075", "odak_yer":["Gaochang"], 
+ { "kimlik":"m-002075","toprak":true,  "odak_yer":["Gaochang"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -13836,7 +13836,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "MS1 kronolojisindeki 0630-01-01 (yıl) maddesiyle aynı olay; gün: 貞觀四年 (630) 12. ayın 甲寅’i Jülyen 0631-01-31’e düşer (Çin 12. ayı miladi 631 Ocak-Şubat).",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 貞觀四年十二月甲寅 → Jülyen 0631-01-31 (Gregoryen 0631-02-03); astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, 640-12-19 甲子朔 = kış gündönümü ve cin1 534-11-08 丙寅 örnekleriyle sınandı), ±1 gün; Jülyen kalır (1582 öncesi)."
  },
- { "kimlik":"m-002097", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-002097","toprak":false,  "odak_yer":["Xi'an"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -13857,7 +13857,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 貞觀八年十二月辛丑 → Jülyen 0634-12-28 (Gregoryen 0634-12-31); astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, 640-12-19 甲子朔 = kış gündönümü ve cin1 534-11-08 丙寅 örnekleriyle sınandı), ±1 gün; Jülyen kalır (1582 öncesi)."
  },
- { "kimlik":"m-002105", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-002105","toprak":true,  "odak_yer":["Xi'an"], 
   "onem": 4,
   "dunya": 2,
   "kapsam": "dis",
@@ -13879,7 +13879,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Jiu Tang 3 «獲其王慕容伏允» der; Fuyun’un ölüm biçimi (kaçarken ölüm/intihar) Jiu Tang 198’de farklı anlatılır (ilgili paragraf bu oturumda yalnız Shun’un tahta çıkışı kısmıyla okundu). Tuyuhun’un toprağı bu tarihte Tang’a katılmadı (Shun’a iade).",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 貞觀九年五月壬子 (4. aydan sonra 閏月 vardır; 5. ay) → Jülyen 0635-07-07 (Gregoryen 0635-07-10); astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, 640-12-19 甲子朔 = kış gündönümü ve cin1 534-11-08 丙寅 örnekleriyle sınandı), ±1 gün; Jülyen kalır (1582 öncesi)."
  },
- { "kimlik":"m-002110", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-002110","toprak":true,  "odak_yer":["Xi'an"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -13900,7 +13900,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 貞觀九年十二月甲戌 → Jülyen 0636-01-25 (Gregoryen 0636-01-28); astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, 640-12-19 甲子朔 = kış gündönümü ve cin1 534-11-08 丙寅 örnekleriyle sınandı), ±1 gün; Jülyen kalır (1582 öncesi)."
  },
- { "kimlik":"m-002139", "odak_yer":["Gaochang"], 
+ { "kimlik":"m-002139","toprak":false,  "odak_yer":["Gaochang"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -13921,7 +13921,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 貞觀十三年十二月丁丑 → Jülyen 0640-01-07 (Gregoryen 0640-01-10); astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, 640-12-19 甲子朔 = kış gündönümü ve cin1 534-11-08 丙寅 örnekleriyle sınandı), ±1 gün; Jülyen kalır (1582 öncesi)."
  },
- { "kimlik":"m-002140", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-002140","toprak":false,  "odak_yer":["Xi'an"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -13943,7 +13943,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Jiu Tang 3 gelişi 貞觀十三年 12. ay (Jülyen 0640-01-19), Jiu Tang 198 evliliği «十四年» (640) yazar; iki ifade aynı sürece (639 sonu/640) oturur, ikisi de beyan edildi. Aynı sayfadaki Hou Junji atanışı (丁丑 = Jülyen 0640-01-07).",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 貞觀十三年十二月己丑 → Jülyen 0640-01-19 (Gregoryen 0640-01-22); astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, 640-12-19 甲子朔 = kış gündönümü ve cin1 534-11-08 丙寅 örnekleriyle sınandı), ±1 gün; Jülyen kalır (1582 öncesi)."
  },
- { "kimlik":"m-002148", "odak_yer":["Suyab"], 
+ { "kimlik":"m-002148","toprak":false,  "odak_yer":["Suyab"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -13964,7 +13964,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "TDV «641 yılı sonu»; yıl hassasiyeti, 0641-01-01 yıl başı işaretidir (olay yılın sonunda)."
  },
- { "kimlik":"m-002150", "odak_yer":["Gaochang"], 
+ { "kimlik":"m-002150","toprak":true,  "odak_yer":["Gaochang"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -13985,7 +13985,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 貞觀十四年十二月丁酉 → Jülyen 0641-01-21 (Gregoryen 0641-01-24); astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, 640-12-19 甲子朔 = kış gündönümü ve cin1 534-11-08 丙寅 örnekleriyle sınandı), ±1 gün; Jülyen kalır (1582 öncesi)."
  },
- { "kimlik":"m-002156", "odak_yer":["Phanagoria"], 
+ { "kimlik":"m-002156","toprak":false,  "odak_yer":["Phanagoria"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -14005,7 +14005,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "TDV «584-642» (ölüm yılı 642). Büyük Bulgaristan’ın yıkılış yılı TDV’de yok; MS1 kronolojisi 0665-01-01 verir (atlas, atıf)."
  },
- { "kimlik":"m-002158", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-002158","toprak":false,  "odak_yer":["Xi'an"], 
   "onem": 3,
   "dunya": 2,
   "kapsam": "dis",
@@ -14027,7 +14027,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Takvim: 貞觀十四年11. ay 甲子朔 = kış gündönümü = Jülyen 0640-12-19 sınaması üzerinden 貞觀十五年12. ay 戊子朔 = Jülyen 0642-01-07 (cal2.py yıl bulucusu bu yıl için hata verdi; 60 günlük ganzhi sayacıyla doğrulandı); 甲辰 = 戊子朔 + 16 gün.",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 貞觀十五年十二月甲辰 → Jülyen 0642-01-23 (Gregoryen 0642-01-26); ganzhi sayacıyla; astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, 640-12-19 甲子朔 = kış gündönümü ve cin1 534-11-08 丙寅 örnekleriyle sınandı), ±1 gün; Jülyen kalır (1582 öncesi)."
  },
- { "kimlik":"m-002179", "odak_yer":["Ulan Batur (Tola/Tuul vadisi)"], 
+ { "kimlik":"m-002179","toprak":false,  "odak_yer":["Ulan Batur (Tola/Tuul vadisi)"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -14047,7 +14047,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Metin «十九年…其冬…俄而夷男卒»: yaz sonu/kış 645; yıl hassasiyeti."
  },
- { "kimlik":"m-002192", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-002192","toprak":false,  "odak_yer":["Xi'an"], 
   "onem": 3,
   "dunya": 2,
   "kapsam": "dis",
@@ -14069,7 +14069,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Jiu Tang 3 ay verir (gün yok); ay başı hesaplandı. Jiu Tang 199 xia ayrıca Ashina Sheer ve Li Daozong’un Xueyantuo kalıntısını Gobi’de bozduğunu anlatır (tarihsiz).",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 貞觀二十年六月 ayı başı → Jülyen 0646-07-18 (Gregoryen 0646-07-21); astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, 640-12-19 甲子朔 = kış gündönümü ve cin1 534-11-08 丙寅 örnekleriyle sınandı), ±1 gün; Jülyen kalır (1582 öncesi)."
  },
- { "kimlik":"m-002226", "odak_yer":["Medine"], 
+ { "kimlik":"m-002226","toprak":false,  "odak_yer":["Medine"], 
   "onem": 3,
   "dunya": 2,
   "kapsam": "dis",
@@ -14090,7 +14090,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "TDV «32 (652-53)»: Takvim: hicrî 32 (kaynağın mîlâdî yılı 652) ∩ 652 kesişiminin ilk günü = Jülyen 0652-08-12 (aritmetik hicrî tablo, ±1-2 gün); hicrî yıl başı (1 Muharrem 32) = Jülyen 0652-08-12. 0653-01-01 yıl işareti (TDV iki miladi yıl verir)."
  },
- { "kimlik":"m-002230", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-002230","toprak":false,  "odak_yer":["Xi'an"], 
   "onem": 3,
   "dunya": 2,
   "kapsam": "dis",
@@ -14111,7 +14111,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "TDV Karluklar 656 / TDV Tohâristan 657-658 / TDV Semerkant 659 (devletin yıkılışı): üç TDV maddesi birbirinden farklı yıl verir; yıllar ayrı maddelerde ayrı ayrı beyan edildi. bati-gokturk künyesi (main) t=0630 TDV’nin bu üç maddesiyle çelişir (RAPOR). || 16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: ÇELİŞKİ: TDV «karluklar» (k1) 656 (Tang üç koldan taarruz), TDV «tohâristan» 657-658, UNESCO c. III Ho-lu'nun 657'de yakalandığını (659'da öldüğünü) verir; 656 saldırı yılı olabilir, 657 yenilgi/esir. Kayıttaki ic_not'ta Jiu Tang 658 belirtilmiş. Madde olayı 656 (saldırı) olarak anıyor; yenilgi 657 UNESCO'ya göre. Konvansiyon: Çin kaynaklı Türk tarihleri Çin yıllarından kaynağın Batı yılına çevrilmiş hâliyle alınır, gün verilmez (yalnız yıl); Çin/Orta Asya ay-güneş takvimi gün düzeyinde çevrilmedi. k1 = kayıttaki mevcut kaynak alıntısı; bu denetimde k1 sayfası yeniden açılmadı (alıntı kayıttan alındı), k2 doğrudan okundu. [k2: Harmatta, J. (ed.), History of Civilizations of Central Asia, Vol. III: The Crossroads of Civilizations, A.D. 250 to 750, UNESCO, Paris 1996 (ISBN 978-92-3-103211-0); tam metin: https://archive.org/details/history-of-civilizations-of-central-asia-v.-3-kashmir-treasure (djvu.txt okundu; sayfa no OCR metninden güvenle çıkarılamadı, bölüm adıyla anılır) — Ch. 14 Part One: \"Ho-lu, the last de facto ruler of the Western Türks, was captured by the Chinese in 657 and died two years later\"] ÖNERİ (uygulanmadı, karar KASA/Emre): Alan: t: 0656-01-01 saldırı yılı olarak kalabilir; ancak \"yenildi\" ifadesi için 0657 (UNESCO III) ayrı madde/beyan önerilir."
  },
- { "kimlik":"m-002257", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-002257","toprak":true,  "odak_yer":["Xi'an"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -14152,7 +14152,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Esperih’in devleti buyuk-bulgaristan kimliğine bağlanmamıştır (ardıl: Tuna Bulgarları, başka küme); taraflara yalnız köken devlet yazıldı."
  },
- { "kimlik":"m-002404", "odak_yer":["Semerkant"], 
+ { "kimlik":"m-002404","toprak":false,  "odak_yer":["Semerkant"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -14173,7 +14173,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Semerkant yaması 701’i ayrı dilim yapmadı (TDV yalnız «Semerkant ve çevresi» der; hâkimiyetin süresi/yeri belirsiz); bu madde yerleşim zincirine bağlı değildir, bu yüzden tur=toprak-kazanc yerine ayrı tutuldu (aşağıda `tur` düzeltmesi). || 16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: ÇELİŞKİ: k1 TDV «semerkant» \"Kapağan gönderdiği ordularla Semerkant ve çevresini kendine bağladı (701)... Ancak bu uzun sürmedi\"; Barthold ve UNESCO c. III Semerkant'ın Doğu Türklerce işgalini 712'ye, çekilmelerini 713-714'e koyar. 701 başka bir kaynakta yok. Aynı olay m-002402 (ortadogu) ile mükerrer görünüyor. Konvansiyon: Çin kaynaklı Türk tarihleri Çin yıllarından kaynağın Batı yılına çevrilmiş hâliyle alınır, gün verilmez (yalnız yıl); Çin/Orta Asya ay-güneş takvimi gün düzeyinde çevrilmedi. k1 = kayıttaki mevcut kaynak alıntısı; bu denetimde k1 sayfası yeniden açılmadı (alıntı kayıttan alındı), k2 doğrudan okundu. [k2: V. V. Barthold, Turkestan Down to the Mongol Invasion, 3. baskı (C. E. Bosworth ek bölümüyle), E. J. W. Gibb Memorial N.S. V, Luzac, London 1968, Ch. II «Central Asia down to the twelfth century» ve «Chronological Summary of Events» (s. 520-526); tam metin: https://archive.org/details/barthold-1968-turkestan-down-to-the-mongol-invasion (djvu.txt okundu) — Chronological Summary: \"711 Eastern Turks conquer the western part of Central Asia\", \"712 Occupation of Samarqand by the Eastern Turks\", \"713 Retreat of the Eastern Turks from Soghdiana\"; Harmatta, J. (ed.), History of Civilizations of Central Asia, Vol. III: The Crossroads of Civilizations, A.D. 250 to 750, UNESCO, Paris 1996 (ISBN 978-92-3-103211-0) Ch. 14 Part Two (Tonyuquq, 713-714)] ÖNERİ (uygulanmadı, karar KASA/Emre): t: 0701-01-01 → 0712-01-01 (Semerkant işgali, Barthold); mükerrerlik m-002402 ile birlikte karara bağlansın."
  },
- { "kimlik":"m-002431", "odak_yer":["Belh"], 
+ { "kimlik":"m-002431","toprak":true,  "odak_yer":["Belh"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -14194,7 +14194,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "ÇELİŞKİ: TDV Tohâristan «91/710», TDV Belh «709». İki TDV maddesi yılı ayrı verir (TDV esastır, çelişki beyan edilir); hicrî 91 ∩ 710 kesişimi 710-01-01’de başlar, 709 seçeneği 709 içinde kalır. 0710-01-01 seçildi. ic_not_takvim: hicrî 91 (kaynağın mîlâdî yılı 710) ∩ 710 kesişiminin ilk günü = Jülyen 0710-01-01 (aritmetik hicrî tablo, ±1-2 gün); hicrî yıl başı (1 Muharrem 91) = Jülyen 0709-11-09."
  },
- { "kimlik":"m-002459", "odak_yer":["Kûfe"], 
+ { "kimlik":"m-002459","toprak":true,  "odak_yer":["Kûfe"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -14216,7 +14216,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not_takvim": "hicrî 93 (kaynağın mîlâdî yılı 712) ∩ 712 kesişiminin ilk günü = Jülyen 0712-01-01 (aritmetik hicrî tablo, ±1-2 gün); hicrî yıl başı (1 Muharrem 93) = Jülyen 0711-10-19.",
   "ic_not": "Kât/Kâs yerleşim kaydı yok (tek tanık; RAPOR); madde toprak-kazanc değildir."
  },
- { "kimlik":"m-002470", "odak_yer":["Derbend"], 
+ { "kimlik":"m-002470","toprak":true,  "odak_yer":["Derbend"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -14237,7 +14237,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Derbend atlas yerleşimi bu maddede yazılmaz (Derbend zinciri başka kümenin işi); madde toprak-kazanc değildir."
  },
- { "kimlik":"m-002495", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-002495","toprak":false,  "odak_yer":["Xi'an"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -14257,7 +14257,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "718",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002513", "odak_yer":["Semerkant"], 
+ { "kimlik":"m-002513","toprak":false,  "odak_yer":["Semerkant"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -14279,7 +14279,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "TDV kuşatmayı «110/728» ve Cüneyd’in kurtarışını «iki yıl sonra» (~730) verir; Takvim: hicrî 110 (kaynağın mîlâdî yılı 728) ∩ 728 kesişiminin ilk günü = Jülyen 0728-04-16 (aritmetik hicrî tablo, ±1-2 gün); hicrî yıl başı (1 Muharrem 110) = Jülyen 0728-04-16."
  },
- { "kimlik":"m-002520", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-002520","toprak":false,  "odak_yer":["Xi'an"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -14299,7 +14299,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "729",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002525", "odak_yer":["Kûfe"], 
+ { "kimlik":"m-002525","toprak":true,  "odak_yer":["Kûfe"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -14340,7 +14340,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "732",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002569", "odak_yer":["Karakurum"], 
+ { "kimlik":"m-002569","toprak":true,  "odak_yer":["Karakurum"], 
   "onem": 4,
   "dunya": 2,
   "kapsam": "dis",
@@ -14362,7 +14362,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "TDV «742-743»: ilk yıl alındı. MS1 basmil künyesi f=0742 (aynı kaynak)."
  },
- { "kimlik":"m-002598", "odak_yer":["Tibet"], 
+ { "kimlik":"m-002598","toprak":false,  "odak_yer":["Tibet"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -14383,7 +14383,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "749",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002636", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-002636","toprak":false,  "odak_yer":["Xi'an"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -14403,7 +14403,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "751",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002704", "odak_yer":["Ordu-Balık"], 
+ { "kimlik":"m-002704","toprak":false,  "odak_yer":["Ordu-Balık"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -14422,7 +14422,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "759",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002734", "odak_yer":["Tiflis"], 
+ { "kimlik":"m-002734","toprak":true,  "odak_yer":["Tiflis"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -14443,7 +14443,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Tiflis atlas zincirine bağlı sınır maddesi yazılmadı (Tiflis zincirini 764 öncesi/sonrası başka kümeler tutar; toprak-kazanç statüsü sahipliğin kalıcılığı gösterilmeden verilmedi). Tiflis’in 629 Hazar kuşatması TDV’de var (okundu), pencere dışı."
  },
- { "kimlik":"m-002972", "odak_yer":["Karabiga"], 
+ { "kimlik":"m-002972","toprak":false,  "odak_yer":["Karabiga"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -14463,7 +14463,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "833",
   "kesinlik": "yil"
  },
- { "kimlik":"m-003007","odak_yer":["Ordu-Balık (Ordu-Baliq)","Beşbalık","Balasagun (Ak-Beşim)"],
+ { "kimlik":"m-003007","toprak":true, "odak_yer":["Ordu-Balık (Ordu-Baliq)","Beşbalık","Balasagun (Ak-Beşim)"],
   "onem": 5,
   "dunya": 3,
   "kapsam": "dis",
@@ -14485,7 +14485,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Jiu Tang 195 «開成» yılları arasında olduğunu (gün ve ay vermez) gösterir; TDV 840. Kırgız komutanının adı Jiu Tang’da «句錄末賀» (Julumohe) — metin PUA karakterli aktarım (Wikisource), yıl 840 TDV’den. Jiu Tang 195’te «Kırgız» yerine «黠戛斯» yazılır."
  },
- { "kimlik":"m-003678", "odak_yer":["Buhara"], 
+ { "kimlik":"m-003678","toprak":false,  "odak_yer":["Buhara"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -14526,7 +14526,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1195 (ay-gün yok)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-006273", "odak_yer":["Burkhan Khaldun (Hentey, vekil)"], 
+ { "kimlik":"m-006273","toprak":false,  "odak_yer":["Burkhan Khaldun (Hentey, vekil)"], 
   "t": "1197-01-01",
   "b": "Timuçin Merkitleri yendi, Merkit beyi Tokta-Beki öldürüldü",
   "tur": "savas",
@@ -14545,7 +14545,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1197 (ay-gün yok)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-006298", "odak_yer":["Kobdo (Hovd)"], 
+ { "kimlik":"m-006298","toprak":false,  "odak_yer":["Kobdo (Hovd)"], 
   "t": "1199-01-01",
   "b": "Timuçin ile Ong Han Kişil-Baş'ta Nayman Hakanı Buyruk Han'ı yendi",
   "tur": "savas",
@@ -14567,7 +14567,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1199 (ay-gün yok)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-006312", "odak_yer":["Burkhan Khaldun (Hentey, vekil)"], 
+ { "kimlik":"m-006312","toprak":true,  "odak_yer":["Burkhan Khaldun (Hentey, vekil)"], 
   "t": "1200-01-01",
   "b": "Timuçin ve Ong Han Tayiçiutlarla anlaşan kabileleri tâbi kıldı",
   "tur": "savas",
@@ -14587,7 +14587,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1200 (ay-gün yok)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-006332", "odak_yer":["Burkhan Khaldun (Hentey, vekil)"], 
+ { "kimlik":"m-006332","toprak":false,  "odak_yer":["Burkhan Khaldun (Hentey, vekil)"], 
   "t": "1201-01-01",
   "b": "Timuçin Camoha-Seçen'in kurduğu kabile ittifakını yendi",
   "tur": "savas",
@@ -14606,7 +14606,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1201 (ay-gün yok)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-006346", "odak_yer":["Burkhan Khaldun (Hentey, vekil)"], 
+ { "kimlik":"m-006346","toprak":false,  "odak_yer":["Burkhan Khaldun (Hentey, vekil)"], 
   "t": "1202-01-01",
   "b": "Timuçin Tatar ilini ağır yenilgiye uğrattı",
   "tur": "savas",
@@ -14625,7 +14625,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1202 (ay-gün yok)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-006371", "odak_yer":["Burkhan Khaldun (Hentey, vekil)"], 
+ { "kimlik":"m-006371","toprak":false,  "odak_yer":["Burkhan Khaldun (Hentey, vekil)"], 
   "t": "1203-01-01",
   "b": "Timuçin Kerâyit ülkesini yağmaladı; Ong Han ve Senggün kaçtı",
   "tur": "savas",
@@ -14668,7 +14668,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi, Mustafa Kafalı, Cengiz Han md. (1993) + Anıl Yasin Oğuz (çev.), Naymanlar Türk mü Yoksa Moğol mu?, ETÜSBED 12, Nisan 2021 (https://dergipark.org.tr/tr/download/article-file/1553782): 1204 Nayman-Moğol savaşı."
  },
- { "kimlik":"m-006489", "odak_yer":["Balasagun"], 
+ { "kimlik":"m-006489","toprak":false,  "odak_yer":["Balasagun"], 
   "t": "1208-01-01",
   "b": "Nayman Küçlüğ Karahıtay Gürhanı'na sığındı",
   "tur": "siyaset",
@@ -14690,7 +14690,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "ÇELİŞKİ: TDV Cengiz Han md. Küçlüğ'ün Gür Han'ı «öldürdüğünü», TDV Karahıtaylar md. «kayınpederi Ch’e-lu-ku’yu esir ederek bu devlete son verdiğini (1211)» yazar; ikisi de TDV, olayın biçimi için Karahıtaylar md. esas alınır (kuclug-karahitay künyesi 1211)."
  },
- { "kimlik":"m-006529",
+ { "kimlik":"m-006529","toprak":true, 
   "t": "1210-06-25",
   "yer_id": "Kaşgar",
   "b": "Doğu Karahanlı son hükümdarı III. Muhammed Kâşgar yolunda öldürüldü; Küçlüğ Kâşgar'ı aldı, Doğu Karahanlılar sona erdi",
@@ -14711,7 +14711,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "TDV hicrî 607 yılını «1210-11» diye verir; hicrî 607 ∩ (1210-1211) = tüm hicrî yıl, ilk günü alındı (yıl hassasiyeti). Atlas künyesi dogu-karahanli t=1210-01-01 ve Kâşgar zincirinde __BOSLUK__ 1211-1218 (kuclug-karahitay künyesi hazır) — düzeltme önerisi RAPOR.md.",
   "ic_not_takvim": "Hicrî tarih tabloyla (aritmetik hicrî takvim, Jülyen) çevrildi; ±1 gün belirsizdir. Kaynak yalnız hicrî yıl/ay ve milâdî yıl/ay verdiği için hicrî aralık ∩ kaynağın milâdî ayı kesişiminin ilk günü alındı."
  },
- { "kimlik":"m-006313", "odak_yer":["Nîşâbur","Serahs","Merv"], 
+ { "kimlik":"m-006313","toprak":true,  "odak_yer":["Nîşâbur","Serahs","Merv"], 
   "t": "1200-01-01",
   "b": "Gurlular Tekiş'in ölümü üzerine Hârizmşahlara savaş açıp Nîşâbur, ertesi yıl Merv ve Serahs'ı aldı",
   "tur": "savas",
@@ -14732,7 +14732,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "ÇELİŞKİ/ATLAS: TDV Hârizmşahlar md. Alâeddin Muhammed'in Nîşâbur, Merv ve Serahs'ı 1204'te zaptettiğini yazar (kronolojide 1204 maddesi var); TDV Gurlular md. Gurlu işgalini 1200-1201 verir. Atlas Nîşâbur zinciri harizmsah 1202-01-01'de başlar (bu işçinin dışındaki bir kümenin kaydı) — Nîşâbur/Merv/Serahs 1200/01-1204 gurlu önerisi RAPOR.md'de; zincire dokunulmadı çünkü iki TDV maddesi arası şehir-düzeyi gün yok."
  },
- { "kimlik":"m-006617", "odak_yer":["Karakurum"], 
+ { "kimlik":"m-006617","toprak":false,  "odak_yer":["Karakurum"], 
   "t": "1217-01-01",
   "b": "Yenisey Kırgızları Moğollara karşı direnmeye kalkıştı",
   "tur": "isyan",
@@ -14752,7 +14752,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1217 (ay-gün yok)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-006632", "odak_yer":["Karakurum"], 
+ { "kimlik":"m-006632","toprak":true,  "odak_yer":["Karakurum"], 
   "t": "1218-01-01",
   "b": "Cuci Kırgızları yenip yeniden imparatorluğa bağladı",
   "tur": "savas",
@@ -14773,7 +14773,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Cengiz Han md. bu seferi 1217 anlatısı içinde, Kırgızlar md. 1218 olarak verir (iki TDV yılı bir yıl ayrışıyor): Kırgızlar md. esas alındı."
  },
- { "kimlik":"m-003230", "odak_yer":["Astrahan"], 
+ { "kimlik":"m-003230","toprak":false,  "odak_yer":["Astrahan"], 
   "t": "0889-05-06",
   "b": "Hazarlar ve Oğuzlar Peçenekleri İdil'in batısına sürdü",
   "tur": "savas",
@@ -14795,7 +14795,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Hicrî 276 ∩ 889: tüm hicrî yılın ilk günü alındı (yıl hassasiyeti). TDV Peçenekler md. başka yerde «898»de Oğuz-Hazar hücumuyla İdil-Yayık yurdunun terk edildiğini söyler (md. içi 889/898 farkı beyan edilir).",
   "ic_not_takvim": "Hicrî tarih tabloyla (aritmetik hicrî takvim, Jülyen) çevrildi; ±1 gün belirsizdir. Kaynak yalnız hicrî yıl/ay ve milâdî yıl/ay verdiği için hicrî aralık ∩ kaynağın milâdî ayı kesişiminin ilk günü alındı."
  },
- { "kimlik":"m-003274", "odak_yer":["Preslav"], 
+ { "kimlik":"m-003274","toprak":true,  "odak_yer":["Preslav"], 
   "t": "0895-03-02",
   "b": "Peçenekler Simeon'un müttefiki olarak Macarları Pannonia'ya sürdü, Don-Tuna bozkırına hâkim oldu",
   "tur": "savas",
@@ -14817,7 +14817,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not_takvim": "Hicrî tarih tabloyla (aritmetik hicrî takvim, Jülyen) çevrildi; ±1 gün belirsizdir. Kaynak yalnız hicrî yıl/ay ve milâdî yıl/ay verdiği için hicrî aralık ∩ kaynağın milâdî ayı kesişiminin ilk günü alındı."
  },
- { "kimlik":"m-003901", "odak_yer":["Karabiga"], 
+ { "kimlik":"m-003901","toprak":false,  "odak_yer":["Karabiga"], 
   "t": "0972-01-01",
   "b": "Peçenek başbuğu Küre Bizans müttefiki olarak Svyatoslav'ı yenip öldürdü",
   "tur": "savas",
@@ -14838,7 +14838,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "972 (ay-gün yok)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-004416", "odak_yer":["Karabiga"], 
+ { "kimlik":"m-004416","toprak":false,  "odak_yer":["Karabiga"], 
   "t": "1035-01-01",
   "b": "Peçenekler ilk kez Tuna'yı geçip Bizans topraklarını yağmaladı",
   "tur": "savas",
@@ -14858,7 +14858,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1035 (ay-gün yok)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-004530", "odak_yer":["Karabiga"], 
+ { "kimlik":"m-004530","toprak":false,  "odak_yer":["Karabiga"], 
   "t": "1048-01-01",
   "b": "Peçenek akını Bulgaristan'ı yakıp yıktı, Balkanlar yağmalandı",
   "tur": "savas",
@@ -14878,7 +14878,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1048 (ay-gün yok)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-004540", "odak_yer":["Edirne"], 
+ { "kimlik":"m-004540","toprak":false,  "odak_yer":["Edirne"], 
   "t": "1049-01-01",
   "b": "Turak komutasındaki Peçenekler Bizans ordusunu yenip Edirne'ye ulaştı",
   "tur": "savas",
@@ -14898,7 +14898,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1049 (ay-gün yok)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-004685", "odak_yer":["Hortitsa Adası (Dinyeper akıntıları)"], 
+ { "kimlik":"m-004685","toprak":false,  "odak_yer":["Hortitsa Adası (Dinyeper akıntıları)"], 
   "t": "1064-01-01",
   "b": "Peçenekler Tuna'yı geçen Uzları dağıttı",
   "tur": "savas",
@@ -14917,7 +14917,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1064-1065",
   "kesinlik": "yil"
  },
- { "kimlik":"m-004956", "odak_yer":["Silistre"], 
+ { "kimlik":"m-004956","toprak":false,  "odak_yer":["Silistre"], 
   "t": "1087-01-01",
   "b": "Peçenekler Macarlarla birleşip Bizans topraklarına girdi, Silistre yakınında Bizans'ı yendi",
   "tur": "savas",
@@ -14938,7 +14938,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1087 (ertesi yıl; ay-gün yok)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-006274", "odak_yer":["Karabiga"], 
+ { "kimlik":"m-006274","toprak":false,  "odak_yer":["Karabiga"], 
   "t": "1197-01-01",
   "b": "Peçeneklerin Bizans topraklarına son akını",
   "tur": "savas",
@@ -14958,7 +14958,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1197 (ay-gün yok)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002064", "odak_yer":["Kuça"], 
+ { "kimlik":"m-002064","toprak":false,  "odak_yer":["Kuça"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -14980,7 +14980,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "貞觀四年 (gün kaynakta yok)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002201", "odak_yer":["Kuça"], 
+ { "kimlik":"m-002201","toprak":false,  "odak_yer":["Kuça"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -15003,7 +15003,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Jiu Tang 3 yol adını «琯山道», Jiu Tang 198 «昆山道» verir (yazım farkı).",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 貞觀二十一年十二月戊寅 → Jülyen 0648-01-26 (12. ay başı 0648-01-01 癸丑); astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, gün-sayacı gz() ile), ±1-2 gün; Jülyen kalır (1582 öncesi)."
  },
- { "kimlik":"m-002207", "odak_yer":["Kuça"], 
+ { "kimlik":"m-002207","toprak":true,  "odak_yer":["Kuça"], 
   "onem": 4,
   "dunya": 1,
   "kapsam": "dis",
@@ -15027,7 +15027,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Ayın başı alındı (gün bilinmiyor). Jiu Tang 198 kralı «訶黎布失畢», Xin Tang 221 shang «訶黎布失畢»; Xin Tang fethi şöyle anlatır: «社爾立王弟葉護王其國». Kaynaklar fetih ayını (閏十二月) birbirine uydurur.",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 貞觀二十二年閏十二月丁丑朔 → Jülyen 0649-01-19; astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, gün-sayacı gz() ile), ±1-2 gün; Jülyen kalır (1582 öncesi)."
  },
- { "kimlik":"m-002210", "odak_yer":["Kuça"], 
+ { "kimlik":"m-002210","toprak":false,  "odak_yer":["Kuça"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -15049,7 +15049,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 貞觀二十二年閏十二月丁丑朔 = 0649-01-19 + 辛亥 (34. gün) → Jülyen 0649-02-22; gz sayacı); astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, gün-sayacı gz() ile), ±1-2 gün; Jülyen kalır (1582 öncesi)."
  },
- { "kimlik":"m-002213", "odak_yer":["Kuça"], 
+ { "kimlik":"m-002213","toprak":true,  "odak_yer":["Kuça"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -15071,7 +15071,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Xin Tang shu 221 shang başka bir anlatı verir (Gaozong'un Helibushibi'yi «復封» ettiği, sonra Nali'nin olayları ve Yang Zhou'nun Kuça valiliği kurması); yıl hassasiyeti."
  },
- { "kimlik":"m-002242", "odak_yer":["Kuça"], 
+ { "kimlik":"m-002242","toprak":false,  "odak_yer":["Kuça"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -15093,7 +15093,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Çelişki: Jiu Tang shu 198 Taizong'un Kuça'yı aldıktan hemen sonra Anxi'yi buraya taşıdığını, Gaozong'un sonra Dört Garnizon'u bıraktığını (「棄龜茲等四鎮」) söyler; Jiu Tang 4 yeniden kuruluşu 顯慶三年 (658) altında anar. Yıl hassasiyeti, ay/gün verilmedi."
  },
- { "kimlik":"m-002294", "odak_yer":["Kuça"], 
+ { "kimlik":"m-002294","toprak":true,  "odak_yer":["Kuça"], 
   "onem": 4,
   "dunya": 1,
   "kapsam": "dis",
@@ -15117,7 +15117,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "ÇELİŞKİ: Xin Tang shu 221 shang «儀鳳時 (676-679), 吐蕃攻焉耆以西，四鎮皆沒» der; Jiu Tang 5 ise 675-676'da Kuça kralı Bai Suji'nin (庚午) ve Hotan'ın (上元二年) Tang'a bağlı elçi gönderdiğini yazar. Tibet'in Dört Garnizon'u 670'te mi 676-679'da mı aldığı iki Çin kaynağı arasında çelişkilidir; Jiu Tang 5 (gün-ay verdiği) esas alındı. Hotan'ın Tibet'le «合眾» ifadesi Jiu Tang 5'te geçer, 675'te Tang yanında Tibet'le savaşan olarak anılır — kaynaklar çelişkili, `ic_not`ta beyan. ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): Jiu Tang shu juan 5 + Xin Tang shu (Ouyang Xiu vd., 1060) juan 3, zh.wikisource.org/wiki/新唐書/卷003 (咸亨元年 四月癸卯: 吐蕃陷龜茲撥換城，廢安西四鎮; 癸卯 = 670-04-25 Jülyen; metin zh.wikisource transkripsiyonundan okundu).",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 咸亨元年夏四月 ayı başı → Jülyen 0670-04-25; astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, gün-sayacı gz() ile), ±1-2 gün; Jülyen kalır (1582 öncesi)."
  },
- { "kimlik":"m-002374", "odak_yer":["Hotan","Kuça"], 
+ { "kimlik":"m-002374","toprak":true,  "odak_yer":["Hotan","Kuça"], 
   "onem": 4,
   "dunya": 1,
   "kapsam": "dis",
@@ -15139,7 +15139,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 長壽元年冬十月 ayı başı → Jülyen 0692-11-14; astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, gün-sayacı gz() ile), ±1-2 gün; Jülyen kalır (1582 öncesi).", "ic_not":"HAKEM 17.12 (HAVVA): gün 0692-11-14 -> 0692-12-08. Kaynak: Xin Tangshu 4 (十月丙戌); Zizhi tongjian 205 (冬十月丙戌)."
  },
- { "kimlik":"m-002077", "odak_yer":["Hotan"], 
+ { "kimlik":"m-002077","toprak":false,  "odak_yer":["Hotan"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -15160,7 +15160,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "貞觀六年",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002131", "odak_yer":["Hotan"], 
+ { "kimlik":"m-002131","toprak":false,  "odak_yer":["Hotan"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -15181,7 +15181,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "貞觀十三年",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002208", "odak_yer":["Hotan"], 
+ { "kimlik":"m-002208","toprak":false,  "odak_yer":["Hotan"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -15204,7 +15204,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Jiu Tang 198 komutanın adını «薛萬備», Jiu Tang 3 «薛萬徹» verir (aynı kişi/yazım farkı). Ay başı alındı.",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 貞觀二十二年閏十二月丁丑朔 → 0649-01-19; astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, gün-sayacı gz() ile), ±1-2 gün; Jülyen kalır (1582 öncesi)."
  },
- { "kimlik":"m-002306", "odak_yer":["Hotan"], 
+ { "kimlik":"m-002306","toprak":true,  "odak_yer":["Hotan"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -15228,7 +15228,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 上元二年正月丙寅 → Jülyen 0675-02-21 (1. ay başı 0675-01-31 乙巳 + 丙寅 = 21. gün); astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, gün-sayacı gz() ile), ±1-2 gün; Jülyen kalır (1582 öncesi).",
   "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): Jiu Tang shu juan 5 + Sima Guang, Zizhi tongjian juan 202, zh.wikisource.org/wiki/資治通鑑/卷202 (上元二年 正月丙寅: 以于闐國為毘沙都督府，尉遲伏闍雄為都督; 丙寅 = 675-02-21 Jülyen; metin zh.wikisource transkripsiyonundan okundu)."
  },
- { "kimlik":"m-002356", "odak_yer":["Hotan"], 
+ { "kimlik":"m-002356","toprak":false,  "odak_yer":["Hotan"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -15249,7 +15249,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "垂拱三年",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002370", "odak_yer":["Hotan"], 
+ { "kimlik":"m-002370","toprak":false,  "odak_yer":["Hotan"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -15270,7 +15270,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "天授三年",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002514", "odak_yer":["Hotan"], 
+ { "kimlik":"m-002514","toprak":false,  "odak_yer":["Hotan"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -15291,7 +15291,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "開元十六年",
   "kesinlik": "yil"
  },
- { "kimlik":"m-005460", "odak_yer":["Balasagun"], 
+ { "kimlik":"m-005460","toprak":true,  "odak_yer":["Balasagun"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -15314,7 +15314,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "1128'deki ilk girişte Doğu Karahanlı Arslan Han Ahmed Karahıtay'ı yendi (TDV Karahıtaylar). Hotan bu pencerede Karahanlı hakimiyetindeydi (1006 üst sınır)."
  },
- { "kimlik":"m-001472", "odak_yer":["Datong"], 
+ { "kimlik":"m-001472","toprak":false,  "odak_yer":["Datong"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -15336,7 +15336,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Wei shu 102 «太延中» (435-440) der; Wei shu 4 shang aynı elçiliği 太延五年'de listeler (439); yıl esas alındı."
  },
- { "kimlik":"m-002102", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-002102","toprak":false,  "odak_yer":["Xi'an"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -15357,7 +15357,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "貞觀九年",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002209", "odak_yer":["Hotan","Kuça"], 
+ { "kimlik":"m-002209","toprak":true,  "odak_yer":["Hotan","Kuça"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -15382,7 +15382,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Jiu Tang 198 Dört Garnizon kuruluş gününü ayrıca vermez; Kuça fethi ayı (貞觀二十二年閏十二月) alınmıştır. Jiu Tang 4 (顯慶三年) ve Xin Tang 221 shang Anxi'nin Kuça'ya taşınmasını başka yerde anar (bkz. Kuça 658).",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 貞觀二十二年閏十二月丁丑朔 → 0649-01-19; astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, gün-sayacı gz() ile), ±1-2 gün; Jülyen kalır (1582 öncesi)."
  },
- { "kimlik":"m-002305", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-002305","toprak":true,  "odak_yer":["Xi'an"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -15406,7 +15406,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "«入朝請降» ifadesi: krallar saraya gelip tâbiiyet/teslimiyet istedi; Tibet hâkimiyeti (670) altındayken Tang'a döndüklerine mi, Tang'a ilk biat mı olduğu metinden kesin okunmaz. Kâşgar'ın 670-692 Tibet hâkimiyeti yamada bu çelişkiyle beyanlı. ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): Jiu Tang shu juan 5 + Sima Guang, Zizhi tongjian juan 202, zh.wikisource.org/wiki/資治通鑑/卷202 (咸亨四年 十二月丙午: 弓月、疏勒二王來降/入朝; 丙午 = 674-02-06 Jülyen; metin zh.wikisource transkripsiyonundan okundu).",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 咸亨四年十二月丙午 → Jülyen 0674-02-06 (12. ay başı 0674-01-13); astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, gün-sayacı gz() ile), ±1-2 gün; Jülyen kalır (1582 öncesi)."
  },
- { "kimlik":"m-002477", "odak_yer":["Kûfe"], 
+ { "kimlik":"m-002477","toprak":false,  "odak_yer":["Kûfe"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -15429,7 +15429,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "ÇELİŞKİ: Çin kaynakları (Jiu Tang 198, Xin Tang 221 shang) Shule'nin 715-728 arasında Tang vasalı olduğunu (開元十六年 Pei Anding atandı) yazar; TDV'nin Kuteybe'nin Kâşgar'a ilerlemesi anlatısı Taberî atıflıdır, kalıcı hakimiyet yoktur. TDV'nin «629’dan beri Çinliler» ifadesi de Jiu Tang 198'in 635 ilk elçisi ve 649 Dört Garnizon bilgisiyle uyuşmaz. Harita zinciri (yama) Çin metnine göre Tang yazar."
  },
- { "kimlik":"m-002515", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-002515","toprak":false,  "odak_yer":["Xi'an"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -15450,7 +15450,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "開元十六年",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002611", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-002611","toprak":true,  "odak_yer":["Xi'an"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -15473,7 +15473,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "TDV Karluklar md. Karluk devletinin 766'da kurulduğunu söyler (atlas künyesi `karluk` f=0766); Çin kaynakları (Xin Tang 221 shang) 天寶十二載 (753) hâlâ Pei Guoliang'ın Tang unvanı aldığını yazar. Üç kaynak çelişkili: atlas yamasında (yama_bozkir3.js) Kâşgar 0692-11-14 → 0766-01-01 `tang`, 0766 sonrası `karluk` yazıldı; TDV Kâşgar'ın 750'si beyandır, `karluk` f künye düzeltme önerisi (0750) RAPOR.md'de."
  },
- { "kimlik":"m-001471", "odak_yer":["Datong"], 
+ { "kimlik":"m-001471","toprak":false,  "odak_yer":["Datong"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -15496,7 +15496,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Wei shu 102 '洛那國' (破洛那) başkentini «貴山城» (Guishan = Kâsân kabulü) verir; Wei shu 102 elçiliğin yılını yanlış «太和三年» yazar, yayıncı notu bunu «太延» olarak düzeltir (Wei shu 4 shang 太延三年 doğru). Kuzey Wei takvimi (景初/玄始 yerine) astronomik hesapla ±1-2 gün.",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 太延三年十一月甲申 → Jülyen 0437-12-25; astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, gün-sayacı gz() ile), ±1-2 gün; Jülyen kalır (1582 öncesi)."
  },
- { "kimlik":"m-002205", "odak_yer":["Fergana"], 
+ { "kimlik":"m-002205","toprak":false,  "odak_yer":["Fergana"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -15517,7 +15517,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "649",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002243", "odak_yer":["Fergana"], 
+ { "kimlik":"m-002243","toprak":true,  "odak_yer":["Fergana"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -15539,7 +15539,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Başka bir kaynakla (Jiu Tang 4, 顯慶三年 = 658: «賀魯走石國») Batı Göktürk'ün çöküş yılı 658 teyit; bozkir1 raporu bati-gokturk t=0659 önerir (Fergana dilimi 658 başlar, fark 1 yıl). || 16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: ÇELİŞKİ: TDV «fergana» 658 (k1) + kayıttaki Jiu Tang 658 ile UNESCO c. III: Ho-lu'nun 657'de yakalanması, ardından batı Türk topraklarının Çin eyaletleri olması; 658/659 geçiş yılları. Fergana özelinde UNESCO yıl vermez. 1 yıl farkı (657/658/659) kaynaklar arasında kalıcı; künye bati-gokturk t önerisi 659 (kayıttan). Konvansiyon: Çin kaynaklı Türk tarihleri Çin yıllarından kaynağın Batı yılına çevrilmiş hâliyle alınır, gün verilmez (yalnız yıl); Çin/Orta Asya ay-güneş takvimi gün düzeyinde çevrilmedi. k1 = kayıttaki mevcut kaynak alıntısı; bu denetimde k1 sayfası yeniden açılmadı (alıntı kayıttan alındı), k2 doğrudan okundu. [k2: Harmatta, J. (ed.), History of Civilizations of Central Asia, Vol. III: The Crossroads of Civilizations, A.D. 250 to 750, UNESCO, Paris 1996 (ISBN 978-92-3-103211-0); tam metin: https://archive.org/details/history-of-civilizations-of-central-asia-v.-3-kashmir-treasure (djvu.txt okundu; sayfa no OCR metninden güvenle çıkarılamadı, bölüm adıyla anılır) — Ch. 14 Part One: Ho-lu 657'de yakalandı, 659'da öldü; Ch. 15: \"After 659 the T'ang faced... the Tibetans\"] ÖNERİ (uygulanmadı, karar KASA/Emre): Değişiklik önerilmiyor; ic_not'a \"UNESCO III: Ho-lu esir 657, ölüm 659\" eklensin."
  },
- { "kimlik":"m-002463", "odak_yer":["Kûfe"], 
+ { "kimlik":"m-002463","toprak":false,  "odak_yer":["Kûfe"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -15561,7 +15561,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not_takvim": "Hicrî 94 başı (tablo) 0712-10-07; TDV mîlâdî yılı 712-13 verir, kesişimin ilk günü; ±2 gün."
  },
- { "kimlik":"m-002478", "odak_yer":["Kûfe"], 
+ { "kimlik":"m-002478","toprak":true,  "odak_yer":["Kûfe"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -15581,7 +15581,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "96 (715)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002901", "odak_yer":["Buhara"], 
+ { "kimlik":"m-002901","toprak":true,  "odak_yer":["Buhara"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -15603,7 +15603,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "TDV 819-820 verir; kesişim/ilk gün 0819-01-01."
  },
- { "kimlik":"m-004095", "odak_yer":["Buhara"], 
+ { "kimlik":"m-004095","toprak":true,  "odak_yer":["Buhara"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -15625,7 +15625,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "ay",
   "ic_not": "TDV Karahanlılar md.: Buhara 389 (999) alındı; ay (Ekim) TDV Fergana'dan; gün yok, ayın ilk günü alındı. || 16.12 YENİ-DÜNYALAR DENETİMİ [duzeltme]: çift teyit + gün düzeltmesi: TDV «fergana» \"Ekim 999\" (k1) + Barthold (k2) 23 Ekim 999 Pazartesi (Jülyen). Kayıttaki 0999-10-01 \"ayın ilk günü\" yer tutucudur ve kuralen senkronu bozar (\"ay verilmiş ama gün alınmamış\"); gün artık biliniyor. Fergana'nın Karahanlı eline geçişi Barthold'ta ayrıca tarihlenmedi. Konvansiyon: hicrî yıl, kaynağın mîlâdî yılıyla kesiştirildi; 1582 öncesi gün Jülyen yazılır (Barthold günleri Jülyen hâliyle verir: 23 Ekim 999 Jülyen Pazartesi, hicrî tablo ile tutarlı). k1 = kayıttaki mevcut kaynak alıntısı; bu denetimde k1 sayfası yeniden açılmadı (alıntı kayıttan alındı), k2 doğrudan okundu. [k2: V. V. Barthold, Turkestan Down to the Mongol Invasion, 3. baskı (C. E. Bosworth ek bölümüyle), E. J. W. Gibb Memorial N.S. V, Luzac, London 1968, Ch. II «Central Asia down to the twelfth century» ve «Chronological Summary of Events» (s. 520-526); tam metin: https://archive.org/details/barthold-1968-turkestan-down-to-the-mongol-invasion (djvu.txt okundu) — Ch. II: \"On Monday, October 23, 999, the ilak occupied Bukhara... Abd-al-Malik and all the other members of the dynasty were dispatched to Uzgand, whither the ilak himself returned\"] ÖNERİ (uygulanmadı, karar KASA/Emre): t: 0999-10-01 → 0999-10-23 (Barthold Ch. II); gun alanı güncellensin."
  },
- { "kimlik":"m-005573", "odak_yer":["Semerkant"], 
+ { "kimlik":"m-005573","toprak":true,  "odak_yer":["Semerkant"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -15647,7 +15647,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "TDV Karahıtaylar: Katvan savaşı 5 Safer 536 / 9 Eylül 1141; Fergana'nın geçişi yıl hassasiyetiyle TDV Fergana'dan."
  },
- { "kimlik":"m-006551", "odak_yer":["Semerkant"], 
+ { "kimlik":"m-006551","toprak":true,  "odak_yer":["Semerkant"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -15669,7 +15669,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "TDV Endican/Fergana Hârizmşah hâkimiyetini 1210'a (İlâmış sahrası) dayandırır; Küçlüğ 1211 tarihli Karahıtay darbesi için bkz. TDV Karahıtaylar. Üç tarih (1210/1211/1212) arasında kalan boşluk yamada Hârizmşah 1210'dan başlatılarak beyan edildi."
  },
- { "kimlik":"m-002466", "odak_yer":["Taşkent"], 
+ { "kimlik":"m-002466","toprak":true,  "odak_yer":["Taşkent"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -15691,7 +15691,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Hicrî 94 (712-10-07/713-09-26) ∩ 713 → ilk gün 0713-01-01. Akın/yağma; kalıcı Emevî hâkimiyeti TDV'de yok, yerli hükümdar sürer."
  },
- { "kimlik":"m-002641", "odak_yer":["Kûfe"], 
+ { "kimlik":"m-002641","toprak":false,  "odak_yer":["Kûfe"], 
   "onem": 4,
   "dunya": 3,
   "kapsam": "dis",
@@ -15715,7 +15715,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "ay",
   "ic_not": "ÇELİŞKİ: Jiu Tang shu 104 (Gao Xianzhi) Şâş seferini 天寶九載 (750) olarak anar; TDV hicrî 133/751. Hicrî 133 Zilhicce başı (tablo) 0751-06-30; Temmuz 751 ile kesişim ilk günü alındı. Jiu Tang shu 104 (Gao Xianzhi) Talas savaşını anmaz, Gao Xianzhi'yi 天寶十四載 (755) Aralığında An Lushan isyanı karşısında Shaanzhou'da komutan olarak gösterir — yani TDV'nin «Kau Sein-çi savaşta öldü» ifadesi Çin birincil metniyle uyuşmaz (Gao Xianzhi Talas'tan sonra da yaşar); olay TDV'ye göre yazıldı, bu ayrıntı çelişki olarak burada beyan edildi."
  },
- { "kimlik":"m-002764", "odak_yer":["Taşkent"], 
+ { "kimlik":"m-002764","toprak":false,  "odak_yer":["Taşkent"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -15736,7 +15736,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "159 (776)",
   "kesinlik": "yil"
  },
- { kimlik:"m-002858", odak_yer:["Taşkent"],
+ { kimlik:"m-002858","toprak":true,  odak_yer:["Taşkent"],
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -15758,7 +15758,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Karluk'un Abbâsî'ye dönüş yılı TDV Taşkent'te verilmez. TDV Karluklar IX. yüzyıl için «Taşkent, Fergana ve Kâşgar’ı ilhak ederek» der (tarihsiz)."
  },
- { "kimlik":"m-002906", "odak_yer":["Taşkent"], 
+ { "kimlik":"m-002906","toprak":true,  "odak_yer":["Taşkent"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -15781,7 +15781,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not_takvim": "Hicrî 204 başı (tablo) 0819-06-28; TDV mîlâdî yılı 819 → kesişimin ilk günü; ±2 gün."
  },
- { "kimlik":"m-004021", "odak_yer":["Taşkent"], 
+ { "kimlik":"m-004021","toprak":true,  "odak_yer":["Taşkent"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -15803,7 +15803,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yuzyil",
   "ic_not": "BEYANLI YAKLAŞIKLIK: TDV Taşkent yalnız «X. yüzyılın sonlarında» der; Ali Arslan Han'ın ölümü 388 Muharrem sonu (Ocak 998) TDV Karahanlılar, İsfîcâb 990, Siriderya Katvan'a dek 996 anlaşması. 990 (Hârun Buğra'nın İsfîcâb'ı alması) çıpa olarak seçildi; gerçek yıl 990-998 aralığındadır. Yıl TDV'de bulunamadı."
  },
- { "kimlik":"m-004630", "odak_yer":["Balasagun"], 
+ { "kimlik":"m-004630","toprak":true,  "odak_yer":["Balasagun"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -15826,7 +15826,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Hicrî 451 başı tabloyla 1059-02-17; yıl hassasiyeti. «Doğu Karahanlıların hâkimiyetindeki Şâş» ifadesi Şâş'ın 1041-1059 arası Doğu'da olduğu anlamına gelir, TDV bu aralığı ayrıca belirtmez (çıkarım, beyanlı).",
   "ic_not_takvim": "Hicrî 451 başı (tablo) 1059-02-17 (1059-02); TDV mîlâdî 1059 → kesişim ilk günü 1059-02 içinde, yıl hassasiyetiyle 1059-01-01 yazıldı."
  },
- { "kimlik":"m-005574", "odak_yer":["Nîşâbur"], 
+ { "kimlik":"m-005574","toprak":true,  "odak_yer":["Nîşâbur"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -15849,7 +15849,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Katvan 9 Eylül 1141 savaş günüdür; Şâş'ın Karahıtay'a geçiş günü TDV Taşkent'te verilmez (yıl hassasiyeti, TDV Endican/Fergana Mâverâünnehir genel cümlesi). BEYANLI YAKLAŞIKLIK: Şâş'a özel Karahıtay tanığı bulunamadı."
  },
- { "kimlik":"m-006523", "odak_yer":["Balasagun"], 
+ { "kimlik":"m-006523","toprak":true,  "odak_yer":["Balasagun"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -15871,7 +15871,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "BEYANLI YAKLAŞIKLIK: TDV Taşkent yalnız «XIII. yüzyılın başlarında» der; 1210 TDV Hârizmşahlar/Endican'ın İlâmış zaferi yılıdır (Şâş'ın geçişi için komşudan alındı). Karahıtay künyesi t=1211 ile uyumlu."
  },
- { "kimlik":"m-002030", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-002030","toprak":false,  "odak_yer":["Xi'an"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -15893,7 +15893,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Çin kaynağı TDV'de adlandırılmaz (Jiu/Xin Tang 'Anguo' bölümü bu oturumda okunmadı)."
  },
- { "kimlik":"m-002303", "odak_yer":["Buhara"], 
+ { "kimlik":"m-002303","toprak":true,  "odak_yer":["Buhara"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -15915,7 +15915,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Hicrî 54 = 673-12-16 → 674-12-04; 674 ile kesişim ilk günü 0674-01-01 (yıl hassasiyeti)."
  },
- { "kimlik":"m-002432", "odak_yer":["Buhara"], 
+ { "kimlik":"m-002432","toprak":true,  "odak_yer":["Buhara"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -15959,7 +15959,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Nerşahî Bîdûn Hatun'un oğlu Tuğşâde adına 15 yıl naibelik yaptığını söyler; Taberî'nin 91 (710) tayini ile çelişir (TDV iki rivayeti birlikte verir)."
  },
- { "kimlik":"m-002517", "odak_yer":["Buhara"], 
+ { "kimlik":"m-002517","toprak":true,  "odak_yer":["Buhara"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -15981,7 +15981,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Hicrî 110 başı (tablo) 0728-04-16; TDV mîlâdî 728-29 verir, kesişimin ilk günü."
  },
- { "kimlik":"m-002562", "odak_yer":["Semerkant","Buhara"], 
+ { "kimlik":"m-002562","toprak":false,  "odak_yer":["Semerkant","Buhara"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -16003,7 +16003,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "ay",
   "ic_not_takvim": "Hicrî 121 Ramazan başı (tablo) 0739-08-11; TDV Ağustos 739 → ayın içinde, ±2 gün; gün TDV'de yok."
  },
- { "kimlik":"m-002783", "odak_yer":["Buhara"], 
+ { "kimlik":"m-002783","toprak":false,  "odak_yer":["Buhara"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -16025,7 +16025,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "TDV iki tarih verir (166/782 Fazl b. Süleyman; 168/784 Nerşahî sur başlangıcı); 168 H başı (tablo) 0784-07-24."
  },
- { "kimlik":"m-003150", "odak_yer":["Buhara"], 
+ { "kimlik":"m-003150","toprak":true,  "odak_yer":["Buhara"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -16048,7 +16048,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Hicrî 260 (873-10-27 → 874-10-16) ∩ 874 → ilk gün 0874-01-01. Ya'kūb b. Leys'in Tâhirî sonrası kısa Buhara hutbesi TDV'de tarihsiz."
  },
- { "kimlik":"m-004096", "odak_yer":["Buhara"], 
+ { "kimlik":"m-004096","toprak":true,  "odak_yer":["Buhara"], 
   "onem": 4,
   "dunya": 1,
   "kapsam": "dis",
@@ -16070,7 +16070,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "ay",
   "ic_not": "Ay (Ekim) TDV Fergana'dan; TDV Karahanlılar yalnız 389/999 verir; gün yok. || 16.12 YENİ-DÜNYALAR DENETİMİ [duzeltme]: çift teyit + gün düzeltmesi: TDV «karahanlilar» 389/999 + «fergana» Ekim 999 (k1) + Barthold (k2) 23 Ekim 999 Pazartesi (Jülyen; hicrî Zilkade 389 içinde). Kayıttaki 0999-10-01 ay başı yer tutucudur; gün artık kaynaklı. Konvansiyon: hicrî yıl, kaynağın mîlâdî yılıyla kesiştirildi; 1582 öncesi gün Jülyen yazılır (Barthold günleri Jülyen hâliyle verir: 23 Ekim 999 Jülyen Pazartesi, hicrî tablo ile tutarlı). k1 = kayıttaki mevcut kaynak alıntısı; bu denetimde k1 sayfası yeniden açılmadı (alıntı kayıttan alındı), k2 doğrudan okundu. [k2: V. V. Barthold, Turkestan Down to the Mongol Invasion, 3. baskı (C. E. Bosworth ek bölümüyle), E. J. W. Gibb Memorial N.S. V, Luzac, London 1968, Ch. II «Central Asia down to the twelfth century» ve «Chronological Summary of Events» (s. 520-526); tam metin: https://archive.org/details/barthold-1968-turkestan-down-to-the-mongol-invasion (djvu.txt okundu) — Ch. II: \"On Monday, October 23, 999, the ilak occupied Bukhara without opposition and seized the Samanid treasury.\"] ÖNERİ (uygulanmadı, karar KASA/Emre): t: 0999-10-01 → 0999-10-23 (Barthold Ch. II); m-004095 ile aynı olay (iki kayıt: Fergana/Samanî bakış açısı)."
  },
- { "kimlik":"m-001779", "odak_yer":["Karakurum"], 
+ { "kimlik":"m-001779","toprak":true,  "odak_yer":["Karakurum"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -16092,7 +16092,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "gokturk-1 künyesi t=0582 (bati/dogu-gokturk ayrımı); 560 gokturk-1 ömrü içinde."
  },
- { "kimlik":"m-002190", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-002190","toprak":true,  "odak_yer":["Xi'an"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -16114,7 +16114,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "ÇELİŞKİ: Xin Tang shu 217 xia Kırgız elçisinin ve Jiankun Valiliği'nin kuruluşunu 貞觀二十二年 (648) verir («聞鐵勒等已入臣，即遣使者獻方物 … 帝以其地為堅昆府»); Jiu Tang 195 (646) listesinde Jiankun'u verir. İki Çin kaynağı arasında 646/648 farkı; Jiu Tang 195 esas alındı."
  },
- { "kimlik":"m-002200", "odak_yer":["Xi'an"], 
+ { "kimlik":"m-002200","toprak":true,  "odak_yer":["Xi'an"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -16136,7 +16136,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Xue yantuo (Sir-Tarduş) vasalı Kırgızlar bu olaydan sonra Tang'a bağlandı; xueyantuo künyesi bu kümede yok (bozkir1 yazdı, main'de değil) → taraflar'da gösterilmedi."
  },
- { "kimlik":"m-002695", "odak_yer":["Ordu-Balık"], 
+ { "kimlik":"m-002695","toprak":true,  "odak_yer":["Ordu-Balık"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -16157,7 +16157,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "758",
   "kesinlik": "yil"
  },
- { "kimlik":"m-007009", "odak_yer":["Almalık"], 
+ { "kimlik":"m-007009","toprak":false,  "odak_yer":["Almalık"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -16178,7 +16178,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Çağatay'ın ölüm yılı TDV Çağatay Hanlığı md.'sinde verilmez; TDV Altın Orda md. «Çağatay Han ve Ögedey Kağan’ın 1241 yılında birbiri ardınca ölmeleri» der."
  },
- { "kimlik":"m-007077", "odak_yer":["Almalık"], 
+ { "kimlik":"m-007077","toprak":false,  "odak_yer":["Almalık"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -16198,7 +16198,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1246",
   "kesinlik": "yil"
  },
- { "kimlik":"m-007333", "odak_yer":["Donets bozkırı"], 
+ { "kimlik":"m-007333","toprak":true,  "odak_yer":["Donets bozkırı"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -16220,7 +16220,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "TDV fetih yıllarını ayrı vermez; Algu'nun hanlık yılları 1260-1266 (hükümdarlık başlangıcı yıl). `yer` tek yerleşim değil bölgedir (Çu ve Yedisu havzası), bu yüzden tur `toprak-kazanc` yazılmadı (Değişmez 2 sınır maddesi gerektirmesin); tek şehirle bağlanabilecek s: kırılması bu kümede yok."
  },
- { "kimlik":"m-007434", "odak_yer":["Almalık"], 
+ { "kimlik":"m-007434","toprak":false,  "odak_yer":["Almalık"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -16240,7 +16240,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1266",
   "kesinlik": "yil"
  },
- { "kimlik":"m-007509", "odak_yer":["Almalık"], 
+ { "kimlik":"m-007509","toprak":true,  "odak_yer":["Almalık"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -16262,7 +16262,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Çağatay kaynakta `ogedey-ulusu` künyesi (f=1267) ile örtüşür: Çağatay hanlığı bu dönemde Kaydu hegemonyasındadır; Almalık yaması dilimi 1227-1281 `cagatay` yazıldı, Kaydu hakimiyeti (İli havzası) için bkz. RAPOR.md."
  },
- { "kimlik":"m-007010", "odak_yer":["Karakurum"], 
+ { "kimlik":"m-007010","toprak":false,  "odak_yer":["Karakurum"], 
   "onem": 4,
   "dunya": 1,
   "kapsam": "dis",
@@ -16284,7 +16284,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "ÇELİŞKİ (yıl): TDV Altın Orda 1241 verir; atlas künyesi altinorda f=1242 (künye düzeltme önerisi f=1241, RAPOR.md). TDV Saray md.: Saray'ın adını ilk kez 1254'te Rubrucklu William anar."
  },
- { "kimlik":"m-007238", "odak_yer":["Donets bozkırı"], 
+ { "kimlik":"m-007238","toprak":true,  "odak_yer":["Donets bozkırı"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -16306,7 +16306,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Berke'nin tahta çıkışı kronoloji_cok_once1281_iran.js'te zaten var (1256-01-01); buradaki madde Galiçya itaatini ekler. TDV Batu'nun doğrudan ardılını «oğulları Sertak ve Ulakçı» olarak verir."
  },
- { "kimlik":"m-007631", "odak_yer":["Donets bozkırı"], 
+ { "kimlik":"m-007631","toprak":false,  "odak_yer":["Donets bozkırı"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
@@ -16326,7 +16326,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1280",
   "kesinlik": "yil"
  },
- { "kimlik":"m-006275", "odak_yer":["Verhneudinsk"], 
+ { "kimlik":"m-006275","toprak":false,  "odak_yer":["Verhneudinsk"], 
   "t": "1197-01-01",
   "b": "Timuçin Merkitler üzerine yürüyüp beyleri Tokta-Beki’yi öldürttü",
   "tur": "savas",
@@ -16347,7 +16347,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "taraflar: 1206 öncesi Timuçin’in Moğol birliği için atlasta ayrı kimlik yok; ardıl «mogol-imparatorlugu» kimliği kullanıldı (1206 künye başlangıcıdır, madde ondan önce). TDV Tokta-Beki’nin ölümünü 1197’ye koyar; öteki kaynaklarda (Moğolların Gizli Tarihi) Tokta’nın 1208’de öldüğü anlatılır — çelişki ayrıca beyan: TDV esas alındı, Gizli Tarih okunmadı (atıf; açılmadı)."
  },
- { "kimlik":"m-006395", "odak_yer":["Verhneudinsk"], 
+ { "kimlik":"m-006395","toprak":false,  "odak_yer":["Verhneudinsk"], 
   "t": "1204-01-01",
   "b": "Naiman Tayang Han ile Merkit Kutuku’nun ittifakı Timuçin’ce yurtlarında basılıp dağıtıldı",
   "tur": "savas",
@@ -16390,7 +16390,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "TDV «1208 yılının kış mevsiminde» der; kış Aralık 1208–Şubat 1209’a düşebildiğinden gün tek gün olarak 1209-01-01 seçildi (yıl hassasiyeti). taraflar: 1206 öncesi Timuçin’in Moğol birliği için atlasta ayrı kimlik yok; ardıl «mogol-imparatorlugu» kimliği kullanıldı (1206 künye başlangıcıdır, madde ondan önce)."
  },
- { "kimlik":"m-006618", "odak_yer":["Karakurum"], 
+ { "kimlik":"m-006618","toprak":false,  "odak_yer":["Karakurum"], 
   "t": "1217-01-01",
   "b": "Cengiz Han Subutay ve Toğaçar’ı Merkit kalıntılarına gönderdi",
   "tur": "savas",
@@ -16411,7 +16411,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Madde künye ömrü (t=1209) dışındadır: 1208 sonrası Merkit kalıntısı; siyasî birlik olarak tarihlenmedi."
  },
- { "kimlik":"m-006299", "odak_yer":["Urga (Ulan Batur)"], 
+ { "kimlik":"m-006299","toprak":false,  "odak_yer":["Urga (Ulan Batur)"], 
   "t": "1199-01-01",
   "b": "Timuçin ile Ong Han Kişil-Baş’ta Nayman hakanı Buyruk Han’ı bozguna uğrattı",
   "tur": "savas",
@@ -16433,7 +16433,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "taraflar: 1206 öncesi Timuçin’in Moğol birliği için atlasta ayrı kimlik yok; ardıl «mogol-imparatorlugu» kimliği kullanıldı (1206 künye başlangıcıdır, madde ondan önce)."
  },
- { "kimlik":"m-006347", "odak_yer":["Urga (Ulan Batur)"], 
+ { "kimlik":"m-006347","toprak":false,  "odak_yer":["Urga (Ulan Batur)"], 
   "t": "1202-01-01",
   "b": "Naymanlar toparlanınca Timuçin ve Ong Han yeniden üzerlerine yürüdü",
   "tur": "savas",
@@ -16455,7 +16455,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "taraflar: 1206 öncesi Timuçin’in Moğol birliği için atlasta ayrı kimlik yok; ardıl «mogol-imparatorlugu» kimliği kullanıldı (1206 künye başlangıcıdır, madde ondan önce)."
  },
- { "kimlik":"m-006396", "odak_yer":["Verhneudinsk"], 
+ { "kimlik":"m-006396","toprak":false,  "odak_yer":["Verhneudinsk"], 
   "t": "1204-01-01",
   "b": "Tayang Han’ın Nayman müttefik gücü Timuçin’ce yurdunda dağıtıldı",
   "tur": "savas",
@@ -16477,7 +16477,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "taraflar: 1206 öncesi Timuçin’in Moğol birliği için atlasta ayrı kimlik yok; ardıl «mogol-imparatorlugu» kimliği kullanıldı (1206 künye başlangıcıdır, madde ondan önce). TDV 1206 maddesinde Tayang Han’ı hâlâ anar (aynı md.: «1206 yılında, Nayman Tayang Han, Ong Han ve Kutuku-Beki başta olmak üzere bütün bozkır hükümdarlarını hâkimiyeti altında toplamıştı») — Tayang’ın 1204’te mi 1206’ya kadar mı ayakta kaldığı TDV’de iç çelişkidir; künye t=1204 (savaş yılı) seçildi. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi 'Cengiz Han' md. (Kafalı) + Ruth W. Dunnell, The Cambridge History of the Mongol Empire (CUP 2023) bölüm 1, önizleme PDF s.54: 'By the end of 1204, the Naiman-led resistance had been shattered'; Tayang Han adı ve gün bu pasajda yok."
  },
- { "kimlik":"m-006490", "odak_yer":["Karakurum"], 
+ { "kimlik":"m-006490","toprak":false,  "odak_yer":["Karakurum"], 
   "t": "1208-01-01",
   "b": "Nayman Güçlüg Merkitler’le ittifak yaptı, yenilince Karahıtay’a sığındı",
   "tur": "siyaset",
@@ -16499,7 +16499,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Naiman künyesi (t=1204) bitmiştir; Güçlüg’ün 1211 sonrası Karahıtay’daki rejimi ayrı polity (kuclug-karahitay, bozkir2 önerisi). taraflar: 1206 öncesi Timuçin’in Moğol birliği için atlasta ayrı kimlik yok; ardıl «mogol-imparatorlugu» kimliği kullanıldı (1206 künye başlangıcıdır, madde ondan önce). ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi 'Cengiz Han' md. (Kafalı) + Ruth W. Dunnell, The Cambridge History of the Mongol Empire (CUP 2023) bölüm 1, önizleme PDF s.55: Güchülük 1204'te Altay'ın batısına kaçtı; 1206-1209 Mongol harekâtları kalıntıları 1208'e kadar Orta Asya'ya sürdü, Güchülük Karahıtay sarayına girdi; yıl 1208 tam olarak bu sürgün sonu için uyuşuyor."
  },
- { "kimlik":"m-006542", "odak_yer":["Balasagun"], 
+ { "kimlik":"m-006542","toprak":true,  "odak_yer":["Balasagun"], 
   "t": "1211-01-01",
   "b": "Nayman Küçlüg Karahıtay Gürhan’ını esir alıp devlete son verdi",
   "tur": "siyaset",
@@ -16520,7 +16520,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Karahıtay künyesi t=1211 ile uyumlu (atlas künyesi referans sayılmadı; TDV esas). Madde Naiman künye ömrü (t=1204) dışındaki Nayman kalıntısı hakkındadır."
  },
- { "kimlik":"m-002484", "odak_yer":["Karakurum"], 
+ { "kimlik":"m-002484","toprak":false,  "odak_yer":["Karakurum"], 
   "t": "0716-01-01",
   "b": "Bilge Kağan Agu’da Oğuzlar ve Tokuz Tatarlar’ı yendi",
   "tur": "savas",
@@ -16541,7 +16541,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Yaz mevsimi; gün/ay verilmediğinden yıl hassasiyeti. Tatar künyesi f=0716 bu maddedir (ilk TARİHLİ tanık); aynı md. Orhon yazıtlarında Bumın’ın cenazesine heyet gönderen «Otuz Tatar»ı da anar fakat tarihlemez."
  },
- { "kimlik":"m-002588", "odak_yer":["Ordu-Balık"], 
+ { "kimlik":"m-002588","toprak":false,  "odak_yer":["Ordu-Balık"], 
   "t": "0747-01-01",
   "b": "Oğuzlar ve Tokuz Tatarlar Uygur kağanına isyan etti, yenildi",
   "tur": "isyan",
@@ -16562,7 +16562,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "TDV iki ucu verir (747-759); 747 = aralığın başı (ilk gün), asıl isyan yılı bilinmiyor."
  },
- { "kimlik":"m-006348",
+ { "kimlik":"m-006348","toprak":false, 
   "t": "1202-01-01",
   "b": "Cengiz Han Tatarları Dalan Nemürges’te ağır yenilgiye uğrattı",
   "tur": "savas",
@@ -16583,7 +16583,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "taraflar: 1206 öncesi Timuçin’in Moğol birliği için atlasta ayrı kimlik yok; ardıl «mogol-imparatorlugu» kimliği kullanıldı (1206 künye başlangıcıdır, madde ondan önce). Künye t=1202 bu yenilgiye bağlandı; Tatarlar’ın tamamen ortadan kalktığı TDV’de söylenmez."
  },
- { "kimlik":"m-006397", "odak_yer":["Olon Süme"], 
+ { "kimlik":"m-006397","toprak":false,  "odak_yer":["Olon Süme"], 
   "t": "1204-01-01",
   "b": "Öngüt hükümdarı Alakuş Tigin Timuçin’e Nayman-Merkit ittifakını haber verdi",
   "tur": "ittifak",
@@ -16625,7 +16625,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "TDV «muhtemelen» der ve aralık verir; 775 aralığın ilk günü. Oğuz Yabgu Devleti’nin kuruluş günü kaynakta YOK; f=0775 kuruluş değil, yabgu elinin Seyhun’da yerleşmesidir. Önceki ağırlık merkezi: bk. 766 Karluk-Batı Göktürk olayı (TDV)."
  },
- { "kimlik":"m-002913", "odak_yer":["Yenikent"], "t": "0820-01-01",
+ { "kimlik":"m-002913","toprak":false,  "odak_yer":["Yenikent"], "t": "0820-01-01",
   "b": "Dokuz Oğuzlar Üsrûşene’ye akın yaptı (Taberî)",
   "tur": "savas",
   "onem": 1,
@@ -16665,7 +16665,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Hicrî 375 = 985-86; yıl iki mîlâdî yıla yayılır, ilk yıl alındı."
  },
- { "kimlik":"m-004144", "odak_yer":["Buhara"], 
+ { "kimlik":"m-004144","toprak":false,  "odak_yer":["Buhara"], 
   "t": "1002-01-01",
   "b": "Son Sâmânî emîri İsmâil b. Nûh Oğuz yabgusuyla ittifak etti, yabgu Müslüman oldu",
   "tur": "ittifak",
@@ -16706,7 +16706,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "t bir ÜST SINIRDIR (en geç), gerçek yıkılış günü bilinmiyor. Mangışlak’taki ayrı Oğuz Yabgu kolu (Atsız’ın 1128’den önce yıkması, TDV) bu künyenin dışındadır."
  },
- { "kimlik":"m-002316", "odak_yer":["Kûfe"], 
+ { "kimlik":"m-002316","toprak":false,  "odak_yer":["Kûfe"], 
   "t": "0680-01-01",
   "b": "Araplar Üsrûşene’ye ilk seferlerini yaptı; bölge Türk soylu Afşin ailesinin elindeydi",
   "tur": "siyaset",
@@ -16727,7 +16727,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Afşin ailesinin başlangıcı kaynakta TARİHLENMEMİŞ; f=0680 yalnız ilk TARİHLİ Arap teması (Selm b. Ziyâd 680-81), kuruluş değildir. Hicrî 61 = 680-81, ilk yıl alındı."
  },
- { "kimlik":"m-002559", "odak_yer":["Kûfe"], 
+ { "kimlik":"m-002559","toprak":true,  "odak_yer":["Kûfe"], 
   "t": "0739-01-01",
   "b": "Nasr b. Seyyâr Üsrûşene’yi kısmen itaat altına aldı; Afşin ailesi bağlılık yemini etti",
   "tur": "siyaset",
@@ -16748,7 +16748,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "«Kısmen itaat»: yerleşim sahipliği bu maddeyle değişmiş sayılmadı; Cizzah yamasında 0680-0893 arası Afşin yönetimi tek dilim olarak yazıldı (beyan). Hicrî 121 = 738-39."
  },
- { "kimlik":"m-002902", "odak_yer":["Kûfe"], 
+ { "kimlik":"m-002902","toprak":false,  "odak_yer":["Kûfe"], 
   "t": "0819-01-01",
   "b": "Abbâsîler Üsrûşene’ye vali olarak Yahyâ b. Esed’i gönderdi",
   "tur": "isgal",
@@ -16769,7 +16769,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Hicrî 204 = 819-20; gün yok."
  },
- { "kimlik":"m-002923", "odak_yer":["Kûfe"], 
+ { "kimlik":"m-002923","toprak":true,  "odak_yer":["Kûfe"], 
   "t": "0822-01-01",
   "b": "Üsrûşene tamamen İslâm hâkimiyetine girdi; Afşinler Abbâsîler’e bağlı yönetmeyi sürdürdü",
   "tur": "siyaset",
@@ -16790,7 +16790,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Hicrî 207 = 822-23. Cizzah yamasında 0680-0893 tek dilim Afşin (vasal) olarak yazıldı."
  },
- { "kimlik":"m-003251", "odak_yer":["Buhara"], 
+ { "kimlik":"m-003251","toprak":true,  "odak_yer":["Buhara"], 
   "t": "0893-01-01",
   "b": "Üsrûşene Sâmânî topraklarına katıldı; Afşin emirliği sona erdi",
   "tur": "son",
@@ -16811,7 +16811,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Hicrî 280 = 893-94; ay/gün yok."
  },
- { "kimlik":"m-001568", "odak_yer":["Karabiga"], 
+ { "kimlik":"m-001568","toprak":false,  "odak_yer":["Karabiga"], 
   "t": "0482-01-01",
   "b": "Kutrigurlar Utigurlar’a yenildi; 2000 aile Bizans’a sığındı",
   "tur": "savas",
@@ -16832,7 +16832,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Künye f=0482 ilk TARİHLİ tanıktır (kuruluş değil; TDV Hunlar’ın 453’te dağılmasından sonra birliklerin kurulduğunu söyler, gün/yıl yok). Pencere 500-1281: Utigur ömrünün 500-559 kısmı pencerededir."
  },
- { "kimlik":"m-001728", "odak_yer":["Karabiga"], 
+ { "kimlik":"m-001728","toprak":false,  "odak_yer":["Karabiga"], 
   "t": "0548-01-01",
   "b": "Abasg elçileri Utigur Hunları’ndan korktukları için Justinianus’a gizlice başvurdu",
   "tur": "siyaset",
@@ -16853,7 +16853,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Yıl çevirmenin dipnotundan (Dewing: «548 A.D.»); Procopius metni yıl yazmaz."
  },
- { "kimlik":"m-001733", "odak_yer":["Karabiga"], 
+ { "kimlik":"m-001733","toprak":false,  "odak_yer":["Karabiga"], 
   "t": "0550-01-01",
   "b": "Utigur kralı Sandil Justinianus’un kışkırtmasıyla kuzenleri Kutrigurlar’a saldırdı",
   "tur": "savas",
@@ -16874,7 +16874,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Procopius yıl yazmaz; aynı kitaptaki bağlam 548-553; onyıl hassasiyeti, 0550-01-01 yaklaşıktır (beyan)."
  },
- { "kimlik":"m-001777", "odak_yer":["Tanais (Don ağzı)"], 
+ { "kimlik":"m-001777","toprak":true,  "odak_yer":["Tanais (Don ağzı)"], 
   "t": "0559-01-01",
   "b": "Bulgarlar (Utigurlar dahil) Avarlar’ın idaresine girdi",
   "tur": "son",
@@ -16895,7 +16895,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "TDV «Bulgarlar» der, Utigur adını anmaz; Utigur künye t=0559 bu genel ifadeden alındı (beyanlı çıkarım)."
  },
- { "kimlik":"m-001665", "odak_yer":["Serahs"], 
+ { "kimlik":"m-001665","toprak":false,  "odak_yer":["Serahs"], 
   "t": "0530-01-01",
   "b": "Sabir Hunları’ndan 3000 savaşçı Pers ordusuyla Roma Ermenistan’ına yürüdü",
   "tur": "savas",
@@ -16916,7 +16916,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Procopius yıl yazmaz; olay Dara savaşı sonrası Pers-Roma savaşında (I.xii-xv, 530 yılı sıralaması) yer alır — onyıl hassasiyeti; 0530-01-01 yaklaşıktır. Sabir künyesi f=0530 bu maddedir (ilk TARİHLİ tanık; kuruluş değil)."
  },
- { "kimlik":"m-001734", "odak_yer":["Karabiga"], 
+ { "kimlik":"m-001734","toprak":false,  "odak_yer":["Karabiga"], 
   "t": "0550-01-01",
   "b": "Sabeiri Hunları Lazlar ve Alanlar’la birlikte Bizans tarafında ittifak yaptı",
   "tur": "ittifak",
@@ -16937,7 +16937,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Yıl metinde yok; Petra kuşatması bağlamı (2. Pers savaşı, Laz cephesi) 540’ların sonu-550 — onyıl hassasiyeti."
  },
- { "kimlik":"m-001755", "odak_yer":["Kafkasya"], 
+ { "kimlik":"m-001755","toprak":false,  "odak_yer":["Kafkasya"], 
   "t": "0555-01-01",
   "b": "Pseudo-Zacharias Kafkas ötesinde çadırlarda yaşayan on üç halk arasında Sabirleri sayar",
   "tur": "siyaset",
@@ -16957,7 +16957,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Tarih bölümün YAZIM yılıdır (editör girişi: «12. 7 in 555»), olay yılı değil. Sabir künyesi t=0555 son TARİHLİ tanıktır; Sabirler’in sonraki kaderi (Hazar/Avar içinde erime) kaynaklanamadı."
  },
- { "kimlik":"m-001756", "odak_yer":["Phanagoria"], 
+ { "kimlik":"m-001756","toprak":false,  "odak_yer":["Phanagoria"], 
   "t": "0555-01-01",
   "b": "Pseudo-Zacharias Hun ülkesinde çadırlarda yaşayan halklar arasında Unnogur’u (Onogur) anar",
   "tur": "siyaset",
@@ -16977,7 +16977,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Tarih bölümün yazım yılıdır, olay yılı değil. Onogur künyesi f=0555 bu ilk tarihli tanıktır; kuruluş değil. Girdideki t=0679/Phanagoria doğrulanamadı."
  },
- { "kimlik":"m-002103", "odak_yer":["Phanagoria"], 
+ { "kimlik":"m-002103","toprak":true,  "odak_yer":["Phanagoria"], 
   "t": "0635-01-01",
   "b": "Büyük Bulgar (Magna Bulgaria) devleti kuruldu; Onogur birliği ona bağlandı",
   "tur": "kurulus",
@@ -16998,7 +16998,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Onogur→Büyük Bulgaristan özdeşliği BEYANLI ÇIKARIMDIR (TDV açıkça söylemez); Onogur künyesi t=0635 buna bağlıdır. Atlasta `buyuk-bulgaristan` 0635-0680 var; Onogur MÜKERRER olabilir — birleştirme önerisi RAPOR’da."
  },
- { "kimlik":"m-002078", "odak_yer":["Gaochang"], 
+ { "kimlik":"m-002078","toprak":false,  "odak_yer":["Gaochang"], 
   "t": "0632-01-01",
   "b": "Yanqi kralı Tuqizhi Tang’a elçi gönderdi, yol açılmasını istedi; Gaochang Yanqi’yi yağmaladı",
   "tur": "savas",
@@ -17022,7 +17022,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Zhenguan 1 = 627 ⇒ Zhenguan 6 = 632 (yıl hassasiyeti; ay/gün yok). Yanqi Çin kaynaklarında Gaochang ve Batı Göktürkler’e komşu, Batı Göktürk’e bağlı küçük krallıktır (JT198: «常役屬於西突厥»).",
   "ic_not_takvim": "貞觀 yıl adı → Jülyen: 627+5 = 632; ay/gün çevrilmedi."
  },
- { "kimlik":"m-002126", "odak_yer":["Gaochang"], 
+ { "kimlik":"m-002126","toprak":true,  "odak_yer":["Gaochang"], 
   "t": "0638-01-01",
   "b": "Chuyue, Chumi ve Gaochang Yanqi’nin beş kalesini alıp 1500 kişiyi esir etti",
   "tur": "savas",
@@ -17045,7 +17045,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Zhenguan 12 = 638. Aynı kaynağın Gaochang bölümü (JT198 «Gaochang») bu olayı «Batı Göktürk Yibi Shad’la Yanqi’nin üç kentini yıktı» diye anlatır — kent sayısı (üç/beş) farklı; Yanqi bölümü esas alındı.",
   "ic_not_takvim": "貞觀 yıl adı → Jülyen: 627+11 = 638."
  },
- { "kimlik":"m-002137", "sonra":["m-002141"], "sira_dayanak":"mantıksal (kaynaksız) — maddenin kendi metni: «Hou Junji Gaochang’ı ele geçirince Yanqi kralı elçi gönderip»", "odak_yer":["Gaochang"], 
+ { "kimlik":"m-002137","toprak":true,  "sonra":["m-002141"], "sira_dayanak":"mantıksal (kaynaksız) — maddenin kendi metni: «Hou Junji Gaochang’ı ele geçirince Yanqi kralı elçi gönderip»", "odak_yer":["Gaochang"], 
   "t": "0640-01-01",
   "b": "Yanqi kralı Hou Junji’nin Gaochang seferine katıldı, Tang’a bağlandı",
   "tur": "ittifak",
@@ -17069,7 +17069,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Zhenguan 14 = 640. Gaochang’ın düşüş günü 0640-09-19 (bozkir1 yerleşim zinciri) ile uyumlu.",
   "ic_not_takvim": "貞觀 yıl adı → Jülyen: 627+13 = 640."
  },
- { "kimlik":"m-002384", "odak_yer":["Kûfe"], 
+ { "kimlik":"m-002384","toprak":false,  "odak_yer":["Kûfe"], 
   "t": "0696-04-10",
   "b": "Kâhine Hassân b. Nu‘mân’ı yendi",
   "tur": "savas",
@@ -17092,7 +17092,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Yıl kaynağında hicrî+miladî; gün yok.",
   "ic_not_takvim": "Hicrî 77 yılı (Jülyen 0696-04-10 … 0697-03-29; sivil tablo hesabı, ±1-2 gün) ∩ kaynağın miladî yılı 696 → kesişimin ilk günü 0696-04-10; gün KAYNAKTA YOK, alt sınırdır"
  },
- { "kimlik":"m-002388", "odak_yer":["Kartaca"], 
+ { "kimlik":"m-002388","toprak":true,  "odak_yer":["Kartaca"], 
   "t": "0697-03-30",
   "b": "Bizanslılar Kartaca’yı yeniden ele geçirdi",
   "tur": "savas",
@@ -17115,7 +17115,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "TDV berberiler yalnız «Şehir tekrar Bizans’ın eline geçti» der, yıl vermez; ifrikiye 78/697 verir. Kartaca zincirine yazılmadı (kısa kesinti, 697-698).",
   "ic_not_takvim": "Hicrî 78 yılı (Jülyen 0697-03-30 … 0698-03-19; sivil tablo hesabı, ±1-2 gün) ∩ kaynağın miladî yılı 697 → kesişimin ilk günü 0697-03-30; gün KAYNAKTA YOK, alt sınırdır"
  },
- { "kimlik":"m-002698", "odak_yer":["Kayrevan"], 
+ { "kimlik":"m-002698","toprak":true,  "odak_yer":["Kayrevan"], 
   "t": "0758-05-14",
   "b": "Ebü’l-Hattâb el-Meâfirî Kayrevan’ı ele geçirdi",
   "tur": "isgal",
@@ -17138,7 +17138,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Kayrevan atlas zincirinde 0745-0761 BEYANLI BOŞLUK: öneri → 0758 ibadi-imamlik-trablus, 0761-08 abbasi (yama Kayrevan için YAZILMADI: yerleşim mevcut, bu dilimler çakışır).",
   "ic_not_takvim": "Hicrî 141 yılı (Jülyen 0758-05-14 … 0759-05-03; sivil tablo hesabı, ±1-2 gün) ∩ kaynağın miladî yılı 758 → kesişimin ilk günü 0758-05-14; gün KAYNAKTA YOK, alt sınırdır"
  },
- { "kimlik":"m-002714", "odak_yer":["Kayrevan"], 
+ { "kimlik":"m-002714","toprak":true,  "odak_yer":["Kayrevan"], 
   "t": "0761-08-01",
   "b": "Muhammed b. Eş‘as Kayrevan’ı zaptetti; Ebü’l-Hattâb öldürüldü",
   "tur": "savas",
@@ -17160,7 +17160,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "ay",
   "ic_not": "Ay hassasiyeti; gün yok."
  },
- { "kimlik":"m-003732", "odak_yer":["Kumbî Sâlih"], 
+ { "kimlik":"m-003732","toprak":false,  "odak_yer":["Kumbî Sâlih"], 
   "t": "0950-01-01",
   "b": "Gāne’nin en parlak dönemi (950-1050)",
   "tur": "siyaset",
@@ -17180,7 +17180,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Aralık verilmiş; aralığın başı onyıl hassasiyetiyle yazıldı."
  },
- { "kimlik":"m-004823", "odak_yer":["Merakeş"], 
+ { "kimlik":"m-004823","toprak":true,  "odak_yer":["Merakeş"], 
   "t": "1076-01-01",
   "b": "Gāne’nin düşüşü üzerine Susu hâkimleri bağımsızlıklarını ilân etti",
   "tur": "bolunme",
@@ -17201,7 +17201,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "TDV gane/mali düşüş yılını 1076 (469/1076-77) verir."
  },
- { "kimlik":"m-006990", "odak_yer":["Niani"], 
+ { "kimlik":"m-006990","toprak":true,  "odak_yer":["Niani"], 
   "t": "1240-01-01",
   "b": "Mali İmparatorluğu Gāne topraklarının tamamını ele geçirdi",
   "tur": "siyaset",
@@ -17223,7 +17223,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Kumbî Sâlih yerleşiminin zincirinde 1240 bir kuyruk başlangıcıdır (kuyruk_gerekli); bu madde zincir kırılması değil, kuyruk işçisi için işarettir."
  },
- { "kimlik":"m-003419", "odak_yer":["Awdaghust"], 
+ { "kimlik":"m-003419","toprak":false,  "odak_yer":["Awdaghust"], 
   "t": "0912-08-18",
   "b": "Evdeguşt merkezli Sanhâce devleti karışık bir döneme girdi (300-420/912-1029)",
   "tur": "siyaset",
@@ -17245,7 +17245,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Aralığın başı alındı.",
   "ic_not_takvim": "Hicrî 300 yılı (Jülyen 0912-08-18 … 0913-08-06; sivil tablo hesabı, ±1-2 gün) ∩ kaynağın miladî yılı 912 → kesişimin ilk günü 0912-08-18; gün KAYNAKTA YOK, alt sınırdır"
  },
- { "kimlik":"m-004488", "odak_yer":["Awdaghust"], 
+ { "kimlik":"m-004488","toprak":true,  "odak_yer":["Awdaghust"], 
   "t": "1042-08-21",
   "b": "Abdullah b. Yâsîn Senegal’deki ribâtta Sanhâce kabilelerini itaat altına aldı (Murâbıt hareketinin başı)",
   "tur": "siyaset",
@@ -17267,7 +17267,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Kaynak iki miladî yıl verir (1042-43); hicrî 434 ∩ 1042 ilk günü alındı.",
   "ic_not_takvim": "Hicrî 434 yılı (Jülyen 1042-08-21 … 1043-08-09; sivil tablo hesabı, ±1-2 gün) ∩ kaynağın miladî yılı 1042 → kesişimin ilk günü 1042-08-21; gün KAYNAKTA YOK, alt sınırdır"
  },
- { "kimlik":"m-003073", "odak_yer":["Nekor (Temsaman yöresi)"], 
+ { "kimlik":"m-003073","toprak":false,  "odak_yer":["Nekor (Temsaman yöresi)"], 
   "t": "0859-01-01",
   "b": "Normanlar (Vikingler) Nekor’a çıkıp şehri yağmaladı",
   "tur": "isgal",
@@ -17288,7 +17288,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "ZAYIF KAYNAK: yalnız ikincil özet üzerinden atıf; yıl çevirisi (858/859) çelişkili — 859 işaret değeri. TDV berberiler Nekor’u yalnız «Rif’te Nakūr Emirliği» diye anar. Nekor yerleşimi çift tanık bulunamadığı için YAZILMADI."
  },
- { "kimlik":"m-002740", "odak_yer":["Kûfe"], 
+ { "kimlik":"m-002740","toprak":false,  "odak_yer":["Kûfe"], 
   "t": "0765-02-27",
   "b": "Yıfrenî Ebû Kurre kendisini imam ilân etti",
   "tur": "isyan",
@@ -17311,7 +17311,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Kaynak hicrî+miladî; gün yok.",
   "ic_not_takvim": "Hicrî 148 yılı (Jülyen 0765-02-27 … 0766-02-15; sivil tablo hesabı, ±1-2 gün) ∩ kaynağın miladî yılı 765 → kesişimin ilk günü 0765-02-27; gün KAYNAKTA YOK, alt sınırdır"
  },
- { "kimlik":"m-002749", "odak_yer":["Trablus"], 
+ { "kimlik":"m-002749","toprak":false,  "odak_yer":["Trablus"], 
   "t": "0772-01-01",
   "b": "Berberîler Trablus yakınında Yezîd b. Hâtim’e yenildi (155/772)",
   "tur": "savas",
@@ -17334,7 +17334,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Gün yok.",
   "ic_not_takvim": "Hicrî 155 yılı (Jülyen 0771-12-13 … 0772-12-01; sivil tablo hesabı, ±1-2 gün) ∩ kaynağın miladî yılı 772 → kesişimin ilk günü 0772-01-01; gün KAYNAKTA YOK, alt sınırdır"
  },
- { "kimlik":"m-003726", "odak_yer":["Tilimsan"], 
+ { "kimlik":"m-003726","toprak":true,  "odak_yer":["Tilimsan"], 
   "t": "0949-07-01",
   "b": "Yıfrenî Ya‘lâ b. Muhammed İfkân şehrini kurup emirliğini ilân etti",
   "tur": "kurulus",
@@ -17356,7 +17356,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Kaynak iki miladî yıl verir; hicrî 338 ∩ 949 ilk günü.",
   "ic_not_takvim": "Hicrî 338 yılı (Jülyen 0949-07-01 … 0950-06-19; sivil tablo hesabı, ±1-2 gün) ∩ kaynağın miladî yılı 949 → kesişimin ilk günü 0949-07-01; gün KAYNAKTA YOK, alt sınırdır"
  },
- { "kimlik":"m-003755", "odak_yer":["Kahire"], 
+ { "kimlik":"m-003755","toprak":true,  "odak_yer":["Kahire"], 
   "t": "0954-05-07",
   "b": "Ya‘lâ b. Muhammed Vehrân’ı ele geçirdi ve Fâtımîler’e karşı ayaklandı",
   "tur": "siyaset",
@@ -17379,7 +17379,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Vehrân bu kümenin yerleşimi değildir (zincir yazılmadı); bu yüzden madde tipi toprak-kazanc değil `siyaset` seçildi (Değişmez 2 yer eşleşmesi aranmasın). TDV iki miladî yıl (954-55) verir; hicrî 343 ∩ 954 ilk günü alındı.",
   "ic_not_takvim": "Hicrî 343 yılı (Jülyen 0954-05-07 … 0955-04-26; sivil tablo hesabı, ±1-2 gün) ∩ kaynağın miladî yılı 954 → kesişimin ilk günü 0954-05-07; gün KAYNAKTA YOK, alt sınırdır"
  },
- { "kimlik":"m-004030", "odak_yer":["Kurtuba"], 
+ { "kimlik":"m-004030","toprak":true,  "odak_yer":["Kurtuba"], 
   "t": "0991-03-20",
   "b": "Yıfrenî Yeddû Endülüs Emevîleri’ne itaati bırakıp Fas’ı ele geçirdi",
   "tur": "isyan",
@@ -17402,7 +17402,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Fas (Fez) atlas yerleşiminin 1070 öncesi zinciri bu kümede yazılmadı; madde tipi isyan (Değişmez 2 evreni dışı).",
   "ic_not_takvim": "Hicrî 381 yılı (Jülyen 0991-03-20 … 0992-03-08; sivil tablo hesabı, ±1-2 gün) ∩ kaynağın miladî yılı 991 → kesişimin ilk günü 0991-03-20; gün KAYNAKTA YOK, alt sınırdır"
  },
- { "kimlik":"m-004698", "odak_yer":["Merakeş"], 
+ { "kimlik":"m-004698","toprak":true,  "odak_yer":["Merakeş"], 
   "t": "1066-01-01",
   "b": "Murâbıtlar Şâle Benî İfren Emirliği’ni ortadan kaldırdı",
   "tur": "son",
@@ -17425,7 +17425,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Şâle emirliğinin kuruluşu (Hammâme, 991 sonrası) TDV’de yıllandırılmaz → sala-emirligi-benifren için künye YAZILMADI (f bulunamadı).",
   "ic_not_takvim": "Hicrî 458 yılı (Jülyen 1065-12-03 … 1066-11-21; sivil tablo hesabı, ±1-2 gün) ∩ kaynağın miladî yılı 1066 → kesişimin ilk günü 1066-01-01; gün KAYNAKTA YOK, alt sınırdır"
  },
- { "kimlik":"m-004676", "odak_yer":["Kayrevan"], 
+ { "kimlik":"m-004676","toprak":false,  "odak_yer":["Kayrevan"], 
   "t": "1063-01-04",
   "b": "Hammû b. Mellîl Mehdiye önünde Temîm’e yenildi",
   "tur": "savas",
@@ -17448,7 +17448,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Gün yok.",
   "ic_not_takvim": "Hicrî 455 yılı (Jülyen 1063-01-04 … 1063-12-24; sivil tablo hesabı, ±1-2 gün) ∩ kaynağın miladî yılı 1063 → kesişimin ilk günü 1063-01-04; gün KAYNAKTA YOK, alt sınırdır"
  },
- { "kimlik":"m-004884", "odak_yer":["Sfaks"], 
+ { "kimlik":"m-004884","toprak":false,  "odak_yer":["Sfaks"], 
   "t": "1081-06-11",
   "b": "Temîm’in Sfaks’ı almak için gönderdiği ilk ordu başarısız oldu (474/1081)",
   "tur": "savas",
@@ -17471,7 +17471,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Kaynak 474/1081 ve 488/1095 iki seferi birlikte verir; ikincisi aşağıda ayrı madde.",
   "ic_not_takvim": "Hicrî 474 yılı (Jülyen 1081-06-11 … 1082-05-31; sivil tablo hesabı, ±1-2 gün) ∩ kaynağın miladî yılı 1081 → kesişimin ilk günü 1081-06-11; gün KAYNAKTA YOK, alt sınırdır"
  },
- { "kimlik":"m-005044", "odak_yer":["Sfaks"], 
+ { "kimlik":"m-005044","toprak":false,  "odak_yer":["Sfaks"], 
   "t": "1095-01-11",
   "b": "Temîm’in Sfaks’a ikinci ordusu da başarısız oldu (488/1095)",
   "tur": "savas",
@@ -17494,7 +17494,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Gün yok.",
   "ic_not_takvim": "Hicrî 488 yılı (Jülyen 1095-01-11 … 1095-12-30; sivil tablo hesabı, ±1-2 gün) ∩ kaynağın miladî yılı 1095 → kesişimin ilk günü 1095-01-11; gün KAYNAKTA YOK, alt sınırdır"
  },
- { "kimlik":"m-005108", "odak_yer":["Sfaks"], 
+ { "kimlik":"m-005108","toprak":false,  "odak_yer":["Sfaks"], 
   "t": "1099-11-17",
   "b": "Sfaks’tan kaçan Hammû Kâbis emirine sığındı",
   "tur": "siyaset",
@@ -17517,7 +17517,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Kâbis emirliğinin başlangıç ve bitiş yılları TDV’de yok (MS1 künyesi 1062-1148, ikincil).",
   "ic_not_takvim": "Hicrî 493 yılı (Jülyen 1099-11-17 … 1100-11-05; sivil tablo hesabı, ±1-2 gün) ∩ kaynağın miladî yılı 1099 → kesişimin ilk günü 1099-11-17; gün KAYNAKTA YOK, alt sınırdır"
  },
- { "kimlik":"m-006029", "odak_yer":["Kafsa"], 
+ { "kimlik":"m-006029","toprak":false,  "odak_yer":["Kafsa"], 
   "t": "1180-05-28",
   "b": "Benî Rend’den Ali b. Abdülazîz’in Kafsa isyanı Muvahhid kuşatmasıyla bastırıldı (576/1180)",
   "tur": "isyan",
@@ -17540,7 +17540,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Kafsa zincirinde Muvahhid kesintisiz yazıldı (kısa isyan modele alınmadı, BEYANLI).",
   "ic_not_takvim": "Hicrî 576 yılı (Jülyen 1180-05-28 … 1181-05-16; sivil tablo hesabı, ±1-2 gün) ∩ kaynağın miladî yılı 1180 → kesişimin ilk günü 1180-05-28; gün KAYNAKTA YOK, alt sınırdır"
  },
- { "kimlik":"m-006157", "odak_yer":["Kafsa"], 
+ { "kimlik":"m-006157","toprak":true,  "odak_yer":["Kafsa"], 
   "t": "1187-03-13",
   "b": "Karakuş ve Boz-aba Umre’de Muvahhidler’i yenip Kafsa’yı aldı (583/1187); Muvahhid üç ay sonra geri aldı",
   "tur": "savas",
@@ -17563,7 +17563,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "TDV içi: «üç ay sonra … (Eylül 1187)» iç tutarlılığı: TDV’nin Eylül 1187 ve «583 Receb ortaları» ifadesi Gregoryen/Jülyen ve tablo farkı taşır; Kafsa zincirine Gāniye kesintisi yazılmadı.",
   "ic_not_takvim": "Hicrî 583 yılı (Jülyen 1187-03-13 … 1188-03-01; sivil tablo hesabı, ±1-2 gün) ∩ kaynağın miladî yılı 1187 → kesişimin ilk günü 1187-03-13; gün KAYNAKTA YOK, alt sınırdır"
  },
- { "kimlik":"m-004601", "odak_yer":["Merakeş"], 
+ { "kimlik":"m-004601","toprak":false,  "odak_yer":["Merakeş"], 
   "t": "1056-03-21",
   "b": "Tekrûr kralı Labbi Murâbıt komutanına asker gönderdi",
   "tur": "ittifak",
@@ -17585,7 +17585,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Gün yok.",
   "ic_not_takvim": "Hicrî 448 yılı (Jülyen 1056-03-21 … 1057-03-09; sivil tablo hesabı, ±1-2 gün) ∩ kaynağın miladî yılı 1056 → kesişimin ilk günü 1056-03-21; gün KAYNAKTA YOK, alt sınırdır"
  },
- { "kimlik":"m-003232", "odak_yer":["Gao"], 
+ { "kimlik":"m-003232","toprak":true,  "odak_yer":["Gao"], 
   "t": "0890-01-01",
   "b": "Gao Songaylar’ın eline geçti",
   "tur": "siyaset",
@@ -17606,7 +17606,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "«yılına doğru» yaklaşıklığı; Gao zincirine yazılmadı (aynı TDV maddesi 1009-10’da Zâ hânedanının merkezi Gao’ya taşıdığını söyler; iki cümle arasındaki ilişki TDV’de açıklanmaz)."
  },
- { "kimlik":"m-008112",
+ { "kimlik":"m-008112","toprak":true, 
   "t": "1324-01-01",
   "b": "Songay Sultanı Asibay Mali Sultanı Mense Mûsâ’ya biat etti; Gao Mali’ye bağlandı",
   "tur": "toprak-kayip",
@@ -17649,7 +17649,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Zağava (Zegāve) için künye YAZILMADI: TDV kuruluş yılı vermez (yalnız son hükümdar 1071-75); girdi f=0800 «taslak» doğrulanamadı; Zağava/Benî Dûkû kanem-bornu künyesinin (f=0800) öncesi/içi sayıldı. TDV: Kânim’in başkentinin Manan’daki yeri çözülmedi."
  },
- { "kimlik":"m-001628", "odak_yer":["Yaxchilán"], 
+ { "kimlik":"m-001628","toprak":false,  "odak_yer":["Yaxchilán"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "ic",
@@ -17670,7 +17670,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "9.4.0.0.0 GMT 584283 ile 14 Ekim 514 (Jülyen) çıkar; M&G günü yazmaz, yıl hassasiyeti. | 16.12 MAYA KONVANSİYONU: GMT 584283 (Thompson), Jülyen; Martin-Skidmore 584285 ile fark 2 gün; t yıl hassasiyeti (0514-01-01), tarih değişmedi; Uzun Sayım 9.4.0.0.0 584283 Jülyen 14 Ekim 514 (584285 ile 16 Ekim) — yıl iki konvansiyonda da 514."
  },
- { "kimlik":"m-001654", "odak_yer":["Yaxchilán"], 
+ { "kimlik":"m-001654","toprak":false,  "odak_yer":["Yaxchilán"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "ic",
@@ -17691,7 +17691,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not_takvim": "ic_not_takvim: M&G'nin verdiği gün olduğu gibi yazıldı (Uzun Sayım → Jülyen, GMT korelasyonu 584285 ile uyumlu: 9.4.11.8.16 = 11 Şubat 526, 8.19.10.11.0 = 8 Eylül 426 elle hesapla sınandı; 584283 ile 2 gün önce); Gregoryen'e çevrilmedi."
  },
- { "kimlik":"m-001704", "odak_yer":["Dzibanché"], 
+ { "kimlik":"m-001704","toprak":false,  "odak_yer":["Dzibanché"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "ic",
@@ -17713,7 +17713,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Bu, Kaanul'un (Yılan krallığı) M&G'de okunan en eski tarihli dış kaydıdır (Dzibanché 'Captive stairway' tarihleri belirsiz, 5. yy'a inebilir). || 16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit (yıl 537, Kaan/Yılan hanedanı kralı Tuun K'ab Hix'in Yaxchilán'da anılması): M&G 2008 + Martin 2024. Uyarı: Martin 2024 olayı 'anılma/mention' olarak verir; 'K'inich Tatbu Skull II tutsak ediyor' ifadesi M&G'ye dayanır, Martin 2024'te bu ayrıntı okunmadı. Konvansiyon: yıl hassasiyeti, Maya gün dönüşümü gerekmez. [k2: Martin S. 2024, \"In search of the serpent kings: From Dzibanche to Calakmul\", Ancient Mesoamerica 35:822-838, doi:10.1017/S095653612200030X (açık metin okundu): \"Tuun K'ab Hix is mentioned on monuments at Yaxchilan in A.D. 537\" ve Naranjo 546] | 16.12 MAYA KONVANSİYONU: GMT 584283 (Thompson), Jülyen; Martin-Skidmore 584285 ile fark 2 gün; t yıl hassasiyeti (0537-01-01), tarih değişmedi; kaynak gün ve Uzun Sayım vermez, çevrilecek gün yok."
  },
- { "kimlik":"m-002325", "odak_yer":["Yaxchilán"], 
+ { "kimlik":"m-002325","toprak":false,  "odak_yer":["Yaxchilán"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "ic",
@@ -17734,7 +17734,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Kenar yazısı 'October 681'; 9.12.9.8.1 ≈ 18 Ekim 681 (GMT 584283 ile hesapla) ancak M&G günü yazmadığı için yıl hassasiyeti."
  },
- { "kimlik":"m-002510", "odak_yer":["Piedras Negras","Yaxchilán"], 
+ { "kimlik":"m-002510","toprak":false,  "odak_yer":["Piedras Negras","Yaxchilán"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "ic",
@@ -17756,7 +17756,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Vikipedi 'Piedras Negras (Maya site)' aynı olayı '727' (Sharer & Traxler 2006) verir; M&G 726 → M&G esas. || 16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: M&G 726 ↔ Sharer & Traxler 2006 (The Ancient Maya, 6. bsk., Stanford UP) 727. Üçüncü bağımsız akademik kaynak bulunamadı/okunmadı. Mevcut karar M&G esas; hakemli karar kuralı iki bağımsız akademik kaynağı gerektirir: şimdilik teyit çıkmadı, M&G kalır. [k2: Sharer & Traxler 2006 (atlas ic_not'ta anılıyor, açılmadı) 727 verir] | 16.12 MAYA KONVANSİYONU: GMT 584283 (Thompson), Jülyen; Martin-Skidmore 584285 ile fark 2 gün; t yıl hassasiyeti (0726-01-01), tarih değişmedi; kaynak gün ve Uzun Sayım vermez, çevrilecek gün yok."
  },
- { "kimlik":"m-001622", "odak_yer":["Teotihuacan"], 
+ { "kimlik":"m-001622","toprak":false,  "odak_yer":["Teotihuacan"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "ic",
@@ -17778,7 +17778,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Kenar yazısında Turtle Tooth '30 June 514?' (başka olay); törenin kendi günü okunmadı."
  },
- { "kimlik":"m-001896", "odak_yer":["Piedras Negras"], 
+ { "kimlik":"m-001896","toprak":false,  "odak_yer":["Piedras Negras"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "ic",
@@ -17800,7 +17800,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not_takvim": "ic_not_takvim: M&G'nin verdiği gün olduğu gibi yazıldı (Uzun Sayım → Jülyen, GMT korelasyonu 584285 ile uyumlu: 9.4.11.8.16 = 11 Şubat 526, 8.19.10.11.0 = 8 Eylül 426 elle hesapla sınandı; 584283 ile 2 gün önce); Gregoryen'e çevrilmedi. 9.8.10.6.16 → GMT 584283 ile 12 Kasım 603; M&G (584285) ile 14 Kasım — tutarlı. | 16.12: bu satırdaki 'olduğu gibi/aynen' kararı geçersiz — t GMT 584283 Jülyen'e hizalandı, bkz. ic_not.",
   "ic_not": "Kenar çizelgenin uzun sayımı OCR'da '8.8.10.6.16' çıktı (9.8.10.6.16 olmalı; hesapla sınandı). || 16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: 9.8.10.6.16 → GMT 584283 ile 12 Kasım 603 Jülyen; 584285 ile 14 Kasım 603 Jülyen. Atlas 14 Kasım M&G'nin günüdür = Thompson 584285 Jülyen; GMT 584283 beyanı bu maddeyle uyumsuzdur. Tek kaynak. [k2: ikinci bağımsız akademik kaynak okunmadı (arama Vikipedi türevi verdi)] ÖNERİ (uygulanmadı, karar KASA/Emre): ic_not beyan: '14 Kasım 603 = 584285 Jülyen (GMT 584283 ile 12 Kasım)'; gün değişmez | 16.12 MAYA KONVANSİYONU: GMT 584283 (Thompson), Jülyen; Martin-Skidmore 584285 ile fark 2 gün; eski t 0603-11-14 → yeni t 0603-11-12; Uzun Sayım 9.8.10.6.16 (10 Kib 9 Mak, hesapla) — M&G'nin '14 Kasım 603'ü 584285 Jülyen karşılığıdır (hesapla birebir); 584283 Jülyen 12 Kasım 603 (Gregoryen 15 Kasım)."
  },
- { "kimlik":"m-002357", "odak_yer":["Dzibanché"], 
+ { "kimlik":"m-002357","toprak":false,  "odak_yer":["Dzibanché"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "ic",
@@ -17822,7 +17822,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "OCR iki satır atlıyor ('K'inich Yo'nal' / 'Ahk, followed …'); anlam bütündür."
  },
- { "kimlik":"m-002521", "odak_yer":["Piedras Negras"], 
+ { "kimlik":"m-002521","toprak":false,  "odak_yer":["Piedras Negras"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "ic",
@@ -17843,7 +17843,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Hükümdar 4'ün 729 öncesi/sonrası saltanat uçları (Vikipedi: Itzam K'an Ahk II 729–757) M&G'de okunmadı."
  },
- { "kimlik":"m-002861", "odak_yer":["Piedras Negras","Yaxchilán"], 
+ { "kimlik":"m-002861","toprak":false,  "odak_yer":["Piedras Negras","Yaxchilán"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "ic",
@@ -17865,7 +17865,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Yaxchilán 0808 'son' maddesiyle aynı olay (taraflar iki yönden)."
  },
- { "kimlik":"m-002505", "odak_yer":["Quiriguá","Copán"], 
+ { "kimlik":"m-002505","toprak":false,  "odak_yer":["Quiriguá","Copán"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "ic",
@@ -17887,7 +17887,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "OCR'da 'under the supervision of Waxaklajuun Ub'aah K'awiil' cümlesi iki satırda bozuk; 'the current ruler of Copan' birebir okundu, ardıl cümle (aynı bölüm)."
  },
- { "kimlik":"m-002556", "odak_yer":["Quiriguá","Copán"], 
+ { "kimlik":"m-002556","toprak":false,  "odak_yer":["Quiriguá","Copán"], 
   "onem": 4,
   "dunya": 1,
   "kapsam": "ic",
@@ -17909,7 +17909,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Atlasın mevcut Copán kaydı 0738-05-03 (idam günü, Vikipedi/Looper); Vikipedi 'Quiriguá' yakalanma günü 27 Nisan 738 (Looper 2003 s.78; açılmadı). M&G yalnız 'April 738' — yıl hassasiyeti. Quiriguá yerleşiminin sahibi bu olayda DEĞİŞMEZ (zaten kendi kralı vardı; Copán'a tâbi müşteri, bkz. künye ic_not) — haritada toprak devri yok. || 16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: Yakalanma 'Nisan 738' (M&G). Atlasın Copán 0738-05-03 kaydı 9.15.6.14.6 idam gününe karşılık: 584285 ile 3 Mayıs 738 GREGORYEN (Jülyen 29 Nisan); GMT 584283 ile 1 Mayıs Gregoryen / 27 Nisan Jülyen. Atlasın 1582 öncesi 'Jülyen günü yaz' kuralıyla uyumsuz: Gregoryen yazılmış. Vikipedi'nin 27 Nisan'ı (yakalanma) ise 584283 Jülyen değeridir. Bu yüzden iki kayıt arası fark konvansiyondur, gerçek çelişki değil. [k2: ikinci akademik kaynak okunmadı; arama yalnız Vikipedi/Brewminate türevleri verdi (Looper 2003 açılmadı)] ÖNERİ (uygulanmadı, karar KASA/Emre): Copán 0738-05-03 kaydı: gün Jülyen karşılığıyla değişmeli mi? eski: 0738-05-03 (Gregoryen, 584285) → yeni: 0738-04-29 (Jülyen, 584285) ya da 0738-04-27 (GMT 584283 Jülyen); karar KASA/Emre'de, bu madde yıl hassasiyetinde kalır | 16.12 MAYA KONVANSİYONU: GMT 584283 (Thompson), Jülyen; Martin-Skidmore 584285 ile fark 2 gün; t yıl hassasiyeti (0738-01-01), tarih değişmedi; M&G yalnız 'April 738'. Yukarıda anılan Copán kaydı (devletler.js m-020741, idam 9.15.6.14.6) 0738-05-03 (584285 Gregoryen) → 0738-04-27 (584283 Jülyen) hizalandı; yakalanma için anılan 27 Nisan ayrı gündür (Looper 2003, okunmadı)."
  },
- { "kimlik":"m-002786", "odak_yer":["Quiriguá"], 
+ { "kimlik":"m-002786","toprak":false,  "odak_yer":["Quiriguá"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "ic",
@@ -17931,7 +17931,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not_takvim": "ic_not_takvim: M&G'nin verdiği gün olduğu gibi yazıldı (Uzun Sayım → Jülyen, GMT korelasyonu 584285 ile uyumlu: 9.4.11.8.16 = 11 Şubat 526, 8.19.10.11.0 = 8 Eylül 426 elle hesapla sınandı; 584283 ile 2 gün önce); Gregoryen'e çevrilmedi.",
   "ic_not": "OCR 'came tà an end an 27 July 785' bozuk; '27 July 785' birebir okundu."
  },
- { "kimlik":"m-001918", "odak_yer":["Palenque"], 
+ { "kimlik":"m-001918","toprak":false,  "odak_yer":["Palenque"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "ic",
@@ -17953,7 +17953,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "OCR'da kenar çizelgesi metne girmiş; '599' ve '611 (pp. 159-61)' ayrı parçalar halinde birebir okundu. Atlas Palenque'nin 0599-04-21 maddesi var (Vikipedi, ikincil); 611 saldırısı atlasta yok. || 16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit (yıl 611): M&G 2008 + Martin 2024. 'Nisan 611' ayı M&G'dendir; Martin 2024'te ay okunmadı. Dikkat: Martin 2024'e göre Scroll Serpent döneminde Kaanul başkenti Dzibanché'dir (Calakmul değil); madde 'Kaanul kralı' diyor, doğrudur ama 'Calakmul kralı' diye okunmamalı. Yıl 01-01 hassasiyeti uygun. [k2: Martin 2024, Ancient Mesoamerica 35:822-838: Scroll Serpent (579, 593, 611); \"ch'ahkaj attack against its capital of lakamha' in 611\" (Palenque, Temple of Inscriptions East Panel; Martin 1997, 2000)] | 16.12 MAYA KONVANSİYONU: GMT 584283 (Thompson), Jülyen; Martin-Skidmore 584285 ile fark 2 gün; t yıl hassasiyeti (0611-01-01), tarih değişmedi; kaynak yalnız 'Nisan 611' verir, Uzun Sayım okunmadı, çevrilecek gün yok."
  },
- { "kimlik":"m-002108", "odak_yer":["Calakmul"], 
+ { "kimlik":"m-002108","toprak":false,  "odak_yer":["Calakmul"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "ic",
@@ -17974,7 +17974,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "BEYANLI YAKLAŞIKLIK: 'Calakmul'a taşınma' M&G'de açık bir cümle değildir (M&G: Calakmul 435-514 anıtlarında Yarasa amblemli başka bir hanedan, 'Calakmul did not host the ruling dynasty at this time'); 636 yılı Yuknoom Ch'een II'nin tahta çıkışıdır (M&G) ve Vikipedi/Velásquez-Balanzario 2024 yeniden konumlandırmayı 636'ya koyar. Calakmul yerleşiminin sahip devri bu gün-yıl ile sınırlanmıştır. || 16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit: M&G 2008 + Martin 2024 (yıl 635-636). Madde 'yaklaşık bilgi' beyanlı; 636 tahta çıkış yılıdır, yer değişimi için 635 kaj (La Corona) da anılır. Ardıl: Martin 2024 'serpent kings Calakmul'da ~115 yıl' der. Konvansiyon: yıl hassasiyeti. Öneri uygulanmaz, mevcut beyan yeterli; isteğe bağlı ic_not'a '635 La Corona Element 33 kaj' eklenebilir. [k2: Martin 2024, Ancient Mesoamerica 35:822-838: başkent 7. yy'da Dzibanché'den Calakmul'a geçer; La Corona Element 33 kaanul \"kaj (re)settling\" A.D. 635; Yuknoom Ch'een II 636 tahta çıkışı, 58 gün önce Caracol merdiveninde kayıtlı savaş] ÖNERİ (uygulanmadı, karar KASA/Emre): ic_not eki (isteğe bağlı): \"La Corona El. 33: kaanul kaj 635 (Martin 2024)\" | 16.12 MAYA KONVANSİYONU: GMT 584283 (Thompson), Jülyen; Martin-Skidmore 584285 ile fark 2 gün; t yıl hassasiyeti (0636-01-01), tarih değişmedi; kaynak gün ve Uzun Sayım vermez, çevrilecek gün yok."
  },
- { "kimlik":"m-002354", "odak_yer":["Dzibanché"], 
+ { "kimlik":"m-002354","toprak":false,  "odak_yer":["Dzibanché"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "ic",
@@ -17996,7 +17996,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "OCR'da 'El Perú' devamı okunamayacak biçimde bozuk; cümlenin 'recorded by both El Perú and Dos Pilas' kısmı birebir okunmadı (yukarıdaki alıntı kesildi). || 16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit (yıl 686, ±1): M&G 2008 + Martin 2024 (Ch'een II ölümü 685 ya da 686; Yich'aak K'ahk' resmi tahta çıkışı M&G 686). Yıl hassasiyeti, belirsizlik 685/686 ic_not'ta beyan edilmeli. [k2: Martin 2024: \"Yuknoom Ch'een II's 50-year reign came to an end ... in either 685 or 686\"; ardıl Yich'aak K'ahk' (Chiiknahb'da tahta çıkış)] ÖNERİ (uygulanmadı, karar KASA/Emre): ic_not eki: \"ölüm 685 ya da 686 (Martin 2024)\" | 16.12 MAYA KONVANSİYONU: GMT 584283 (Thompson), Jülyen; Martin-Skidmore 584285 ile fark 2 gün; t yıl hassasiyeti (0686-01-01), tarih değişmedi; kaynak gün ve Uzun Sayım vermez, çevrilecek gün yok."
  },
- { "kimlik":"m-001257", "odak_yer":["Tikal"], 
+ { "kimlik":"m-001257","toprak":false,  "odak_yer":["Tikal"], 
   "onem": 3,
   "dunya": 1,
   "kapsam": "ic",
@@ -18062,7 +18062,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak_turu": "arkeoloji",
   "ic_not": "TEK DEGER ('ca. A.D. 800'): aralik yazilmadi; kalibre aralik Moseley Tablo 1'de, acilmadi."
  },
- { "kimlik":"m-004117", "odak_yer":["Tiwanaku"], 
+ { "kimlik":"m-004117","toprak":false,  "odak_yer":["Tiwanaku"], 
   "t": "1000-01-01",
   "b": "Wari ve Tiwanaku gerilemeye girer (≈1000)",
   "tur": "siyaset",
@@ -18086,7 +18086,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak_turu": "arkeoloji",
   "ic_not": "Nash & Williams (2017) Cerro Baul'u ~1050'de terk edilmis verir (arama ozeti; makale acilmadi, kullanilmadi). Kaynaklar 1000 / 1050 arasinda; Moseley 2005 esas alindi."
  },
- { "kimlik":"m-003053", "odak_yer":["Bonito"], 
+ { "kimlik":"m-003053","toprak":false,  "odak_yer":["Bonito"], 
   "t": "0850-01-01",
   "b": "Pueblo Bonito, Una Vida ve Peñasco Blanco büyük evleri inşa edilir (800'lerin ortası-sonu)",
   "tur": "siyaset",
@@ -18109,7 +18109,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak_turu": "arkeoloji",
   "ic_not": "NPS sayfasi yil vermez, 'middle and late 800s' der; agıac halkasi yontemi sayfada belirtilmemis. Aralik sayisal verilmedi; t=0850 evrenin ortasi degil, mevcut kunye f'si ile ayni gun (yuzyil hassasiyeti)."
  },
- { "kimlik":"m-002214",
+ { "kimlik":"m-002214","toprak":false, 
   "t": "0650-01-01",
   "yer_id": "Teyuna",
   "b": "Ciudad Perdida (Teyuna): bilinen en eski konut alanları (≈650)",
@@ -18133,7 +18133,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak_turu": "arkeoloji",
   "ic_not": "TEK DEGER ('alrededor del 650'): aralik yazilmadi. Atlas kunyesi f=0800 (kaynak: Seshat/NatGeo, aday); ICANH Giraldo 2010 -> f<=0650 (kunye genisletme onerisi). 'Neguanje' donemi (200-1000/1100) ve 'Tairona donemi (1000-1600)' ICANH sinirlamasi ayri."
  },
- { "kimlik":"m-006314","odak_yer":["Teyuna"],
+ { "kimlik":"m-006314","toprak":false, "odak_yer":["Teyuna"],
   "t": "1200-01-01",
   "b": "Ciudad Perdida'nın bugün görünen taş teras ve duvarları inşa edilmeye başlar (1200-1600)",
   "tur": "siyaset",
@@ -18162,7 +18162,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   },
   "ic_not": "donem-toplami: sure bildirdigi icin ORTA NOKTA ALINMADI, t = en eski uc (1200)."
  },
- { kimlik:"m-002215", odak_yer:["Xochicalco"],
+ { kimlik:"m-002215","toprak":false,  odak_yer:["Xochicalco"],
   "t": "0650-01-01",
   "b": "Xochicalco'nun tahkimli siyasi-dinî-ticari merkez evresi (650-900)",
   "tur": "siyaset",
@@ -18191,7 +18191,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   },
   "ic_not": "donem-toplami: ORTA NOKTA ALINMADI, t = en eski uc. Atlas kunyesi f=0700 (Hirth 1984/1995, Epiklasik 700-900; kunye kaynagi, acilmadi) <-> UNESCO 650: CELISKI beyan; UNESCO 'donem' der, sehrin kendi kurulusu degil. || 16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit (650 alt uç): UNESCO + Nagao (yazar adı/yılı tam okunmadı; Estudios Indiana 13). Dönem toplamı beyanı doğru; INAH 650/700-900/1000 verir, künyedeki 700 ile 650 arası fark kaynakların alt uç farkıdır (Hirth 700-950 dönemleme). Orta nokta alınmamış, t=en eski uç beyanlı. [k2: Nagao, \"Xochicalco ...\" Estudios Indiana 13 / Ibero-Amerikanisches Institut Berlin (https://publications.iai.spk-berlin.de/servlets/MCRFileNodeServlet/iai_derivate_00000024/EI-13_Nagao.pdf): \"Epiclassic (AD 650-900) city of Xochicalco\"; ayrıca INAH Arqueología Mexicana makalesi: yerleşim ~400 yıl (650/700-900/1000) (revistas.inah.gob.mx, açıldı özetten)]"
  },
- { "kimlik":"m-002829", "odak_yer":["El Tajín"], 
+ { "kimlik":"m-002829","toprak":false,  "odak_yer":["El Tajín"], 
   "t": "0800-01-01",
   "b": "El Tajín'in tek evreli iskânı başlar (800-1200)",
   "tur": "kurulus",
@@ -18243,7 +18243,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak_turu": "arkeoloji",
   "ic_not": "UNESCO'nun gerekcesi tartisilir: Aztek (Mexica) hakimiyeti 15. yy'dadir; ms1 kunyesi t=1100 (Diehl). 'After 1200' alt sinir; t=1200 yuzyil hassasiyeti. Kunye t (1100) ile CELISKI - rapora yazildi."
  },
- { kimlik:"m-001603", odak_yer:["Chichén Itzá"],
+ { kimlik:"m-001603","toprak":false,  odak_yer:["Chichén Itzá"],
   "t": "0501-01-01",
   "b": "Chichén Viejo: Maya üslubunda yapıların inşası (6.-10. yüzyıl)",
   "tur": "siyaset",
@@ -18272,7 +18272,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   },
   "ic_not": "donem-toplami: ORTA NOKTA ALINMADI, t = en eski uc. UNESCO ayrica yerlesimin kurulusunu yerel kaynaklara gore 415-35 ya da 455 verir (anlatisal, tarihlenmemis gelenek) - kullanilmadi."
  },
- { "kimlik":"m-003847", "odak_yer":["Chichén Itzá"], 
+ { "kimlik":"m-003847","toprak":true,  "odak_yer":["Chichén Itzá"], 
   "t": "0967-01-01",
   "b": "Toltek kralı Ce Acatl Topiltzin Quetzalcoatl (Kukulkan) Chichén Itzá'yı alır (967-987 arası; 'en yaygın anlatı')",
   "tur": "isgal",
@@ -18323,7 +18323,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   },
   "ic_not": "donem-toplami: ORTA NOKTA ALINMADI, t = en eski uc. CELISKI: ms1 kunyesi f=0800 (Martin & Grube, atif; acilmadi); UNESCO ES 700; EN 8.-10. yy; Chilam Balam gelenegi 10. yy sonu. Kunye f=0800 ile 0700 arasinda yuzyil farki - atlas kunyesi icin duzeltme ONERISI (f<=0700) degil, beyan."
  },
- { "kimlik":"m-002544", "odak_yer":["Ceibal"], 
+ { "kimlik":"m-002544","toprak":true,  "odak_yer":["Ceibal"], 
   "t": "0735-01-01",
   "b": "Dos Pilas-Aguateca hanedanı Ceibal'i yener (735)",
   "tur": "isgal",
@@ -18344,7 +18344,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "yer": "Dos Pilas",
   "ic_not": "Makale radyokarbon aralik vermez; Klasik donem tarihleri yazitlardan (Inomata). Ceibal atlasta yerlesim degil: toprak degisimi maddesi YAZILMADI."
  },
- { kimlik:"m-002869", odak_yer:["Dos Pilas"],
+ { kimlik:"m-002869","toprak":false,  odak_yer:["Dos Pilas"],
   "t": "0810-01-01",
   "b": "Güneybatı Maya ovalarında siyasi çözülme dalgası: Aguateca terk edilir (≈810)",
   "tur": "siyaset",
@@ -18365,7 +18365,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "yer": "Dos Pilas",
   "ic_not": "Aguateca'nin tam terk yili makalede 'around 810' dalga olarak verilir; Dos Pilas'in 761 yenilgisi ms1 kunyesinde son maddesi olarak HAZIR (yeniden yazilmadi)."
  },
- { "kimlik":"m-001924", "odak_yer":["Cobá"],
+ { "kimlik":"m-001924","toprak":false,  "odak_yer":["Cobá"],
   "t": "0613-05-07",
   "b": "Cobá Stela 6: Initial Series 9.9.0.0.0 (Ruler A)",
   "tur": "hukumdar",
@@ -18387,7 +18387,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "D2S-ACIK-1114: olay niteliği kaynakta yalnız yazıt tarihi (monument date); hükümdar adı okunmadı. Cobá'nın 613 öncesi siyasi durumu bu işte okunmadı. || 16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: Gronemeyer'in 'May 12, 613' günü 584285 + Gregoryen takvimdir (9.9.0.0.0: GMT 584283 ile 7 Mayıs 613 Jülyen / 10 Mayıs Gregoryen; 584285 ile 9 Mayıs Jülyen / 12 Mayıs Gregoryen). Atlas 0613-05-12 Gregoryen 584285 gününü Jülyen kuralı yerine yazmış. Wayeb Notes hakemli dergi değildir (Wayeb derneği yayını). [k2: ikinci bağımsız kaynak okunmadı] ÖNERİ (uygulanmadı, karar KASA/Emre): ic_not beyan: '12 Mayıs 613 Gregoryen, 584285; GMT 584283 Jülyen 7 Mayıs'; gün değişikliği kararı KASA/Emre'de (aynı durum m-002227, m-002330, m-002699, m-002774) | 16.12 MAYA KONVANSİYONU: GMT 584283 (Thompson), Jülyen; Martin-Skidmore 584285 ile fark 2 gün; eski t 0613-05-12 → yeni t 0613-05-07; Uzun Sayım 9.9.0.0.0 — Gronemeyer'in 'May 12, 613'ü 584285 GREGORYEN karşılığıdır (hesapla birebir; 584285 Jülyen 9 Mayıs); 584283 Jülyen 7 Mayıs 613. Takvim turu hesapla 3 Ajaw 3 Sotz' (kaynak '2 Sotz'' — Haab katsayısı 1 eksik yazım; Uzun Sayım dönem sonu, gün belirsizliği yaratmaz). d'deki ikinci tarih 9.9.10.0.0: kaynak '21 Mart 623' (584285 Gregoryen) → 584283 Jülyen 16 Mart 623 (d düzeltildi). Bağlı devletler.js coba künyesi f 0613-05-12 ve Cobá yerleşimi zinciri değişmedi (fark 5 gün, ±30 içinde; borç).",
   "ic_not_takvim": "Maya Uzun Sayim tarihi: kaynak Bati takvimi karsiligini ('May 12, 613' vb.) verir, hangi takvim (Julyen/Gregoryen) oldugunu belirtmez; kaynagin gunu aynen alindi, cevirisi yapilmadi. | 16.12: bu satırdaki 'olduğu gibi/aynen' kararı geçersiz — t GMT 584283 Jülyen'e hizalandı, bkz. ic_not."
  },
- { "kimlik":"m-002227", "odak_yer":["Cobá"],
+ { "kimlik":"m-002227","toprak":false,  "odak_yer":["Cobá"],
   "t": "0653-01-26",
   "b": "Cobá Stela 1: Ruler B (9.11.0.5.9)",
   "tur": "hukumdar",
@@ -18409,7 +18409,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Hukumdar adi/yukselis eylemi kaynakta okunmadi; yalniz Initial Series tarihi. || 16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: 9.11.0.5.9: kaynak '31 Ocak 653' (584285 Gregoryen); GMT 584283 Jülyen 26 Ocak 653; 584285 Jülyen 28 Ocak. Atlas Gregoryen yazmış; Jülyen kuralıyla çelişir. [k2: okunmadı] ÖNERİ (uygulanmadı, karar KASA/Emre): m-001924 ile aynı beyan | 16.12 MAYA KONVANSİYONU: GMT 584283 (Thompson), Jülyen; Martin-Skidmore 584285 ile fark 2 gün; eski t 0653-01-31 → yeni t 0653-01-26; Uzun Sayım 9.11.0.5.9 4 Muluk 17 K'ayab (takvim turu hesapla tutarlı) — Gronemeyer'in 'January 31, 653'ü 584285 Gregoryen karşılığıdır (hesapla birebir); 584283 Jülyen 26 Ocak 653.",
   "ic_not_takvim": "Maya Uzun Sayim tarihi: kaynak Bati takvimi karsiligini ('May 12, 613' vb.) verir, hangi takvim (Julyen/Gregoryen) oldugunu belirtmez; kaynagin gunu aynen alindi, cevirisi yapilmadi. | 16.12: bu satırdaki 'olduğu gibi/aynen' kararı geçersiz — t GMT 584283 Jülyen'e hizalandı, bkz. ic_not."
  },
- { "kimlik":"m-002330", "odak_yer":["Cobá"], 
+ { "kimlik":"m-002330","toprak":false,  "odak_yer":["Cobá"], 
   "t": "0682-08-25",
   "b": "Cobá Stela 1: 9.12.10.5.12 tarihli olay (Ruler B)",
   "tur": "siyaset",
@@ -18431,7 +18431,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Olayin niteligi kaynakta belirsiz ('might then describe an important event'); yalniz tarih alindi. || 16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: 9.12.10.5.12: kaynak '30 Ağustos 682' (584285 Gregoryen); GMT 584283 Jülyen 25 Ağustos 682. [k2: okunmadı] ÖNERİ (uygulanmadı, karar KASA/Emre): m-001924 ile aynı beyan | 16.12 MAYA KONVANSİYONU: GMT 584283 (Thompson), Jülyen; Martin-Skidmore 584285 ile fark 2 gün; eski t 0682-08-30 → yeni t 0682-08-25; Uzun Sayım 9.12.10.5.12 4 Eb 10 Yax (takvim turu hesapla tutarlı) — Gronemeyer'in 'August 30, 682'si 584285 Gregoryen karşılığıdır (hesapla birebir); 584283 Jülyen 25 Ağustos 682.",
   "ic_not_takvim": "Maya Uzun Sayim tarihi: kaynak Bati takvimi karsiligini ('May 12, 613' vb.) verir, hangi takvim (Julyen/Gregoryen) oldugunu belirtmez; kaynagin gunu aynen alindi, cevirisi yapilmadi. | 16.12: bu satırdaki 'olduğu gibi/aynen' kararı geçersiz — t GMT 584283 Jülyen'e hizalandı, bkz. ic_not."
  },
- { "kimlik":"m-002699", "odak_yer":["Cobá"], 
+ { "kimlik":"m-002699","toprak":false,  "odak_yer":["Cobá"], 
   "t": "0758-05-14",
   "b": "Cobá Stela 16: 9.16.7.2.8 (Ruler C olası doğum/taht)",
   "tur": "siyaset",
@@ -18453,7 +18453,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "GRONEMEYER'IN KENDI OKUMASI (Thompson'un 3 secenegi arasindan); okuma tartismali olabilir; olay niteligi belirsiz. || 16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: 9.16.7.2.8: kaynak '20 Mayıs 758' (584285 Gregoryen); GMT 584283 Jülyen 14 Mayıs 758. Gronemeyer'in kendi okuması (Thompson'ın 3 seçeneğinden); tartışmalı. [k2: okunmadı] ÖNERİ (uygulanmadı, karar KASA/Emre): m-001924 ile aynı beyan | 16.12 MAYA KONVANSİYONU: GMT 584283 (Thompson), Jülyen; Martin-Skidmore 584285 ile fark 2 gün; eski t 0758-05-20 → yeni t 0758-05-14; Uzun Sayım 9.16.7.2.8 9 Lamat 6 Xul (takvim turu hesapla tutarlı) — Gronemeyer'in 'May 20, 758'i 584285 Gregoryen karşılığıdır (hesapla birebir); 584283 Jülyen 14 Mayıs 758. Aynı güne düşen öteki madde (hicrî 141 alt sınırı, ayrı olay) mükerrer değildir.",
   "ic_not_takvim": "Maya Uzun Sayim tarihi: kaynak Bati takvimi karsiligini ('May 12, 613' vb.) verir, hangi takvim (Julyen/Gregoryen) oldugunu belirtmez; kaynagin gunu aynen alindi, cevirisi yapilmadi. | 16.12: bu satırdaki 'olduğu gibi/aynen' kararı geçersiz — t GMT 584283 Jülyen'e hizalandı, bkz. ic_not."
  },
- { "kimlik":"m-002774",
+ { "kimlik":"m-002774","toprak":false, 
   "odak_yer": [
    "Cobá"
   ],
@@ -18478,7 +18478,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "D2S-ACIK-1114: olay niteliği kaynakta yalnız yazıt tarihi (monument date: k'atun sonu); Kaynak 780'in Cobá krallığının sonu olduğunu söylemez; atlas künye ucu bu yazıt tarihine bağlanmıştır. Cobá'nın 780 sonrası siyasi durumu okunmadı. || 16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: 9.17.10.0.0: kaynak '2 Aralık 780' (584285 Gregoryen); GMT 584283 Jülyen 26 Kasım 780. K'atun sonu; olay niteliği yazıt tarihidir. [k2: okunmadı] ÖNERİ (uygulanmadı, karar KASA/Emre): m-001924 ile aynı beyan | 16.12 MAYA KONVANSİYONU: GMT 584283 (Thompson), Jülyen; Martin-Skidmore 584285 ile fark 2 gün; eski t 0780-12-02 → yeni t 0780-11-26; Uzun Sayım 9.17.10.0.0 12 Ajaw 8 Pax (takvim turu hesapla tutarlı) — Gronemeyer'in 'December 2, 780'i 584285 Gregoryen karşılığıdır (hesapla birebir); 584283 Jülyen 26 Kasım 780. Bağlı devletler.js coba künyesi t 0780-12-02 ve Cobá yerleşimi zinciri değişmedi (fark 6 gün, ±30 içinde; borç).",
   "ic_not_takvim": "Maya Uzun Sayim tarihi: kaynak Bati takvimi karsiligini ('December 2, 780') verir, hangi takvim (Julyen/Gregoryen) oldugunu belirtmez; kaynagin gunu aynen alindi, cevirisi yapilmadi. | 16.12: bu satırdaki 'olduğu gibi/aynen' kararı geçersiz — t GMT 584283 Jülyen'e hizalandı, bkz. ic_not."
  },
- { "kimlik":"m-003733", "odak_yer":["Tula (Tollan)"], 
+ { "kimlik":"m-003733","toprak":true,  "odak_yer":["Tula (Tollan)"], 
   "t": "0950-01-01",
   "b": "Toltekler orta Meksika'ya hâkim olur (950–1150/1200)",
   "tur": "siyaset",
@@ -18518,7 +18518,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yuzyil",
   "ic_not": "Yüzyıl hassasiyeti: 1101-01-01 yalnız '12. yüzyıl' demektir. Nedenler efsane anlatılarına dayanır, arkeolojik olarak doğrulanmamıştır (kaynak kendisi söylüyor). Künyedeki 1150 sonu ile çelişmez (aynı yüzyıl). || 16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit: Diehl (12. yy terk) + Healan vd. 2021 (Tollan sonu ~1150). Kıtlık/iç savaş nedeni yalnızca efsane anlatısıdır; Healan vd. 'yakılma, terk, yeniden iskân' sırasının tek olay olmadığını belirtir. Yüzyıl hassasiyeti 1101-01-01 doğru, ama arkeolojik tarih ~1150 daha dar: ic_not'a '~1150 (Healan vd. 2021)' eklenebilir. [k2: Healan, Cobean & Bowsher 2021, Ancient Mesoamerica 32:165-186: \"estimated end date of a.d. 1150 for the Tollan phase\" (Cobean 1978; dendrokronoloji: 1149-1167 uzun kuraklık; arkeomanyetik yakılma 1140-1190); Tula Grande ve Tollan kenti Aztek II gelmeden önce terk edilmiş ve harabe] ÖNERİ (uygulanmadı, karar KASA/Emre): ic_not eki: Tollan sonu ~1150"
  },
- { "kimlik":"m-004549", "odak_yer":["Chichén Itzá","Mayapán"], 
+ { "kimlik":"m-004549","toprak":true,  "odak_yer":["Chichén Itzá","Mayapán"], 
   "t": "1050-01-01",
   "b": "Chichén Itzá devleti çöker, Mayapán bölgesel başkent olarak yükselir (1000–1100 cal. CE)",
   "tur": "siyaset",
@@ -18577,7 +18577,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not_d": "ARALIK→EN ESKİ UÇ: 1100–1450 aralığı sürenin kendisidir (yerlesim-suresi); orta nokta ALINMADI, t = en eski uç (1100-01-01). Güven düzeyi kaynakta verilmedi.",
   "ic_not": "Aynı makale özet/giriş bölümünde 'Mayapan (1200–1450 calendar year [cal.] CE)' yazar; 1100 'en az' alt sınırdır. Süre aralığı olduğu için orta nokta alınmadı. || 16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: KAYNAKLAR AYRIŞIYOR: Kennett 2022 'en az 1100-1450' ve özet kısmında '1200-1450'; Milbrath & Peraza Lope 2003 geleneksel 1263, ama 11. yy'a inen erken kuruluş; Peraza Lope vd. 2006 (radyokarbon) 12. yy kuruluş/olası 11. yy. Yani 1100 alt sınırı tek akademik teyit zincirinde (radyokarbon) desteklenir, geleneksel 1263 ile çelişir. Süre aralığı olduğu için t=alt sınır beyanı doğru. [k2: Milbrath & Peraza Lope 2003, \"Revisiting Mayapan: Mexico's last Maya capital\", Ancient Mesoamerica 14(1):1-46, doi:10.1017/S0956536103132178: geleneksel kuruluş 1263 (Katun 13 Ahau sonu); en erken kuruluş olayı (Katun 8 Ahau) 11. yy'a gidebilir; Peraza Lope vd. 2006, \"The chronology of Mayapan\", Ancient Mesoamerica 17 (özet: 12. yy, belki 11. yy)] ÖNERİ (uygulanmadı, karar KASA/Emre): ic_not: 'geleneksel 1263 (Milbrath & Peraza Lope 2003), radyokarbon 1100-1200 (Peraza Lope vd. 2006; Kennett vd. 2022) — çelişki beyanı' ekle; tarih değişmez"
  },
- { "kimlik":"m-003974",
+ { "kimlik":"m-003974","toprak":false, 
   "t": "0982-01-01",
   "b": "Kızıl Erik, adam öldürmekten İzlanda'dan sürüldü (c. 982)",
   "tur": "siyaset",
@@ -18595,7 +18595,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "'c. 982' yaklaşık yıldır; atlas künyesi kuruluşu 985 alır (aynı kaynak '~985' der). Gün kaynakta yok."
  },
- { "kimlik":"m-004289","odak_yer":["Cartwright (Sandwich Körfezi, Labrador)","St. John's (Newfoundland)"],
+ { "kimlik":"m-004289","toprak":false, "odak_yer":["Cartwright (Sandwich Körfezi, Labrador)","St. John's (Newfoundland)"],
   "t": "1021-01-01",
   "b": "Norselilerin Yeni Fundland'da (L'Anse aux Meadows) bulunduğu kesinleşti: 1021",
   "tur": "siyaset",
@@ -18618,7 +18618,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not_d": "TEK DEĞER: kaynak yıl-doğruluğunda tek kesim yılı verir (MS 1021; χ² en iyi uyum, 1016-1026 arama aralığı içinde). aralik yazılmadı.",
   "ic_not": "Makale Newfoundland'daki Norse faaliyetini dater; bu faaliyetin Grönland yerleşimcilerinden çıktığı (Grönlendinga saga geleneği) bu makalede ayrıca kanıtlanmaz — taraf olarak norse-gronland yazıldı, çıkarımdır."
  },
- { "kimlik":"m-007256","odak_yer":["Mataram (Lombok)"],
+ { "kimlik":"m-007256","toprak":false, "odak_yer":["Mataram (Lombok)"],
   "t": "1257-01-01",
   "b": "Samalas Yanardağı patlaması (1257–1258) Kuzey Atlantik'i soğutur",
   "tur": "siyaset",
@@ -18638,7 +18638,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Etiket iklimdir; doğrudan siyasî olay değildir. 1257 aralığın ilk yılı alındı. Kaynağın bu cümlesi Miller 2012 ve Lavigne 2013'e dayanır (onlar açılmadı)."
  },
- { "kimlik":"m-006316", "odak_yer":["Chan Chan"], 
+ { "kimlik":"m-006316","toprak":true,  "odak_yer":["Chan Chan"], 
   "t": "1200-01-01",
   "b": "Chimú İmparatorluğu (1200–1470 CE): Moche ve Sicán'ın ardılı, başkent Chan Chan",
   "tur": "kurulus",
@@ -18667,7 +18667,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not_d": "ARALIK→EN ESKİ UÇ: 1200–1470 polity süresidir (yerlesim-suresi); orta nokta ALINMADI, t = 1200-01-01. Güven düzeyi verilmedi (tarih kaynağın alıntıladığı 53,54,115 numaralı eserlere dayanır, açılmadı).",
   "ic_not": "ÇELİŞKİ: main künyesi f=1000 (Store norske leksikon 'ca. 1000–1470'); bu kaynak 1200. İkisi de yuvarlak. Künye düzeltmesi önerisi RAPOR'da. Sicán ardıllığı: atlasta sican künyesi t=1375."
  },
- { "kimlik":"m-005145", "odak_yer":["Etowah"], 
+ { "kimlik":"m-005145","toprak":false,  "odak_yer":["Etowah"], 
   "t": "1101-01-01",
   "b": "Etowah'ta höyüklü kasaba 12. yüzyılda iskân edilmişti",
   "tur": "kurulus",
@@ -18687,7 +18687,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yuzyil",
   "ic_not": "'by the twelfth century' üst sınırdır (en geç); kaynak daha erken tarihi (en az iki yüzyıl önce = ~10. yy) de anar. Künye f=1100 yüzyıl hassasiyetinde en temkinli değerdir; erken tarihler için çelişki beyanı. Kaynak bir bölgesel ansiklopedidir (yardımcı); birincil kazı yayını: Adam King, Etowah: The Political History of a Chiefdom Capital (2003) — atıf; açılmadı."
  },
- { "kimlik":"m-005350", "odak_yer":["Moundville"], 
+ { "kimlik":"m-005350","toprak":false,  "odak_yer":["Moundville"], 
   "t": "1120-01-01",
   "b": "Moundville yaklaşık 1120'de kuruldu; üç yüzyıldan uzun iskân",
   "tur": "kurulus",
@@ -18707,7 +18707,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Atlas künyesi t=1450 ('merkez boşaldı'); bu kaynak 'terk 16. yüzyıl başına kadar' der (alt/üst sınır farkı, çelişki değil: 1450 höyük faaliyetinin sonu, tam terk daha geç olabilir). Kaynak halk yayını (Alabama Public Television); birincil: Steponaitis, Ceramics, Chronology and Community Patterns (1983) — atıf; açılmadı."
  },
- { "kimlik":"m-004550", "odak_yer":["Cahokia"], 
+ { "kimlik":"m-004550","toprak":false,  "odak_yer":["Cahokia"], 
   "t": "1050-01-01",
   "b": "Cahokia kentsel dönemi 1050–1200 CE",
   "tur": "kurulus",
@@ -18736,7 +18736,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not_d": "ARALIK→EN ESKİ UÇ: 1050–1200 CE 'urban period' sürenin kendisidir (donem-toplami); orta nokta ALINMADI, t = 1050-01-01. Güven düzeyi yok.",
   "ic_not": "Atlasta mevcut 1050 maddesiyle aynı yıl, ama bu madde yeni bağımsız kaynaklıdır (çift teyit değildir: Kessler [1,2] numaralı atıflara dayanır)."
  },
- { "kimlik":"m-005126", "odak_yer":["Cahokia"], 
+ { "kimlik":"m-005126","toprak":false,  "odak_yer":["Cahokia"], 
   "t": "1100-01-01",
   "b": "Cahokia, Mississippi orta kıtasının önde gelen siyasî-idari merkezi (≈1100); 1200'den önce gerilemeye başlar",
   "tur": "siyaset",
@@ -18756,7 +18756,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "'around 1100' yaklaşık; 'before 1200' üst sınır. Atlasta 1200 'gerileme' maddesi var; bu kaynak başlangıcı daha erkene çeker (1200'den önce)."
  },
- { kimlik:"m-006317", odak_yer:["Natchez (Grand Village)"],
+ { kimlik:"m-006317","toprak":false,  odak_yer:["Natchez (Grand Village)"],
   "t": "1200-01-01",
   "b": "Natchez Grand Village yerinde 1200 ya da daha erken insanlar yaşıyordu",
   "tur": "kurulus",
@@ -18776,7 +18776,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yuzyil",
   "ic_not": "'by AD 1200 or earlier' üst sınırdır; polity ('Natchez şefliği') için değil yerleşim yeri için geçerlidir. Atlas künyesi f=1250 kaynaksızdır (bu kaynakta 1250 yok). Natchez şefliğinin başkenti olarak Grand Village yalnız ~1680'den ('Beginning around AD 1680, the site was the principal town and capital of the Natchez chiefdom')."
  },
- { "kimlik":"m-008455", "odak_yer":["Natchez"], 
+ { "kimlik":"m-008455","toprak":false,  "odak_yer":["Natchez"], 
   "t": "1350-01-01",
   "b": "Natchez Grand Village höyükleri Plaquemine döneminde ≈1350'de yapılmaya başlar",
   "tur": "siyaset",
@@ -18796,7 +18796,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Pencere (1281) sonrasıdır; 1200 maddesinin tamamlayıcısı olarak yazıldı."
  },
- { "kimlik":"m-005127", "odak_yer":["Tiwanaku"], 
+ { "kimlik":"m-005127","toprak":false,  "odak_yer":["Tiwanaku"], 
   "t": "1100-01-01",
   "b": "Tiwanaku'nun tarım temeli MS 1100'de başlayan uzun kuraklıkla çözülür",
   "tur": "siyaset",
@@ -18820,7 +18820,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not_d": "TEK DEĞER: kaynak 'AD 1100 onset' der; aralık verilmedi. aralik yazılmadı, kesinlik onyil.",
   "ic_not": "Kaynak bu olayı Tiwanaku için anlatır; aymara-senyorlukler ms1 künyesi (f=1100) bu çöküşün ardılı olarak seçilmiştir. Señorío'ların tek tek kuruluş yılı elimdeki metinde yok (bölüm 9 açılamadı)."
  },
- { kimlik:"m-004118", odak_yer:["Cusco (Qosqo)"],
+ { kimlik:"m-004118","toprak":false,  odak_yer:["Cusco (Qosqo)"],
   "t": "1000-01-01",
   "b": "Inka siyasî gelişimi MS 1000'den kısa süre sonra yavaş bir süreç olarak başlar",
   "tur": "siyaset",
@@ -18843,7 +18843,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not_d": "TEK DEĞER: kaynak 'shortly after AD 1000' der; aralık yok. aralik yazılmadı.",
   "ic_not": "'shortly after AD 1000' alt sınır olarak 1000-01-01 yazıldı (daha erken görünmemek için tam 1000 değil 'sonrası'; yüzyıl hassasiyeti). ms1 künyesi kuzco-krallik f=1200 (Killke Cuzco'nun 'young señorío' olması, bölüm 9, bu oturumda açılamadı)."
  },
- { "kimlik":"m-008604", "odak_yer":["Cusco"], 
+ { "kimlik":"m-008604","toprak":false,  "odak_yer":["Cusco"], 
   "t": "1363-01-01",
   "b": "Inka imparatorluk üslubu sanat ve mimari ≈1350–75'te biçimlenir",
   "tur": "siyaset",
@@ -18956,7 +18956,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yuzyil",
   "ic_not": "ÇELİŞKİ: ms1 künyesi f=1100 (Nigra ve ark. 2014, 'Late Intermediate Period ca. AD 1100-1470'); bu kaynak 13. yüzyıl. La Centinela zinciri 13. yüzyıldan (1201) başlatıldı."
  },
- { kimlik:"m-002612", odak_yer:["Bacatá (Bogotá)"],
+ { kimlik:"m-002612","toprak":false,  odak_yer:["Bacatá (Bogotá)"],
   "t": "0750-01-01",
   "b": "Muisca dönemi (kültürel evre) Bogotá Altiplano'sunda başlar (≈1200 yıl önce)",
   "tur": "siyaset",
@@ -18979,7 +18979,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not_d": "TEK DEĞER: kaynak 'Around 1200 yr B.P.' der; aralık yok. BP→CE çevirisi 1950 esasıyla 750; yüzyıl hassasiyeti.",
   "ic_not": "BP→CE: 1950 − 1200 = 750 (cal BP esası; makale 'around' der). KÜLTÜREL EVRE ≠ konfederasyon: atlas künyesi f=1281 (girdi 1200) siyasî birimi tarif eder; arkeolojik 'Muisca dönemi' çok daha erkendir (BEYANLI YAKLAŞIKLIK; künye f önerisi RAPOR'da)."
  },
- { "kimlik":"m-006318","odak_yer":["Santo Domingo","San Juan"],
+ { "kimlik":"m-006318","toprak":false, "odak_yer":["Santo Domingo","San Juan"],
   "t": "1200-01-01",
   "b": "Chican Ostionoid (Capá/Esperanza) çanak üslubu başlar: 'Taíno' dönemi çekirdeği (≈1200–1500)",
   "tur": "siyaset",

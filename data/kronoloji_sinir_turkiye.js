@@ -14,19 +14,19 @@
 
 window.KRONOLOJI_SINIR_TURKIYE = [
 
-{ kimlik:"m-016740", t:"1908-10-05", devlet:"bulgaristan-kralligi", taraflar:["osmanli","bulgaristan-kralligi"], hat:"d1908-bg-bagimsiz-eski",
+{ kimlik:"m-016740","toprak":true,  t:"1908-10-05", devlet:"bulgaristan-kralligi", taraflar:["osmanli","bulgaristan-kralligi"], hat:"d1908-bg-bagimsiz-eski",
   b:"Bulgaristan bağımsızlığını ilan etti — Osmanlı-Bulgar hattı fiilen devletler arası sınır oldu", tur:"bolunme", onem:3, dunya:3, kapsam:"dis", yer_id:"Sofya",
   etiket:["bagimsizlik","sinir","konu-siyasi"],
   d:"Tâbi Bulgaristan Prensliği bağımsızlığını ilan etti; Prens Ferdinand çar unvanını aldı. Berlin Antlaşması'ndan kalan Osmanlı-Bulgar sınırı yerinde kaldı, ama hat artık iki bağımsız devlet arasında fiilî bir sınırdı. Osmanlı bağımsızlığı henüz tanımamıştı.",
   kaynak:"TDV bulgaristan (Nazif Kuyucuklu): 'Bulgaristan 5 Ekim 1908 tarihinde bağımsızlığını ilân ettikten sonra'" },
 
-{ kimlik:"m-016757", t:"1909-04-19", devlet:"osmanli", taraflar:["osmanli","bulgaristan-kralligi"], hat:"d1909-osm-bg-eski",
+{ kimlik:"m-016757","toprak":false,  t:"1909-04-19", devlet:"osmanli", taraflar:["osmanli","bulgaristan-kralligi"], hat:"d1909-osm-bg-eski",
   b:"İstanbul'da Türk-Bulgar Protokolü — Osmanlı Bulgaristan'ın bağımsızlığını tanıdı", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"Sofya",
   etiket:["antlasma","sinir","konu-siyasi"],
   d:"Rusya'nın aracılığıyla İstanbul'da imzalanan protokolle Osmanlı Devleti Bulgaristan'ın bağımsızlığını tanıdı. Böylece Istranca'daki eski Osmanlı-Bulgar sınırı hukuken iki devlet arasındaki hat oldu; bu kesim bugün de Türkiye-Bulgaristan sınırının parçasıdır.",
   kaynak:"Ş. Doğan, 'Rus Kaynakları Işığında Bulgaristan'ın Bağımsızlık İlanı', Balkan Araştırma Enstitüsü Dergisi 9/2 (2020) s.322 · IBS No. 49 s.9" },
 
-{ kimlik:"m-016908", t:"1913-05-30", devlet:"osmanli", taraflar:["osmanli","bulgaristan-kralligi"], hat:"d1913-londra-enez-midye",
+{ kimlik:"m-016908","toprak":true,  t:"1913-05-30", devlet:"osmanli", taraflar:["osmanli","bulgaristan-kralligi"], hat:"d1913-londra-enez-midye",
   b:"Londra Antlaşması — Enez-Midye hattının batısı Balkan müttefiklerine bırakıldı", tur:"antlasma", onem:5, dunya:3, kapsam:"dis", yer_id:"İstanbul",
   etiket:["antlasma","sinir","toprak-kaybi","konu-siyasi"],
   d:"I. Balkan Savaşı'nı bitiren Londra Antlaşması, Osmanlı'nın Enez-Midye çizgisinin batısındaki bütün Rumeli topraklarını müttefiklere bırakmasını öngördü; Edirne de bu çizginin batısında kalıyordu. Çizgi yalnız iki ucuyla tarif edilmişti. II. Balkan Savaşı'nda Edirne geri alındı ve sınır 29 Eylül 1913 İstanbul Antlaşması'yla yeniden çizildi.",
@@ -50,13 +50,13 @@ window.KRONOLOJI_SINIR_TURKIYE = [
   d:"Bulgaristan'ın savaşa Osmanlı yanında girmesi öncesinde imzalanan sözleşme, 1913 İstanbul Antlaşması'nın Osmanlı-Bulgar sınırını düzeltti. Hattın Doğu Trakya kesimi 1921'de Neuilly komisyonunca işaretlendi ve Lozan'da teyit edildi. Düzeltmenin Meriç ucundaki tam etkisi bu kayıtta ölçülmedi.",
   kaynak:"IBS No. 49 Bulgaria–Turkey (1965) s.10-12 — 'signed at Sofia, August 24 (September 6), 1915'" },
 
-{ kimlik:"m-017510", t:"1920-01-01", devlet:"yunanistan", taraflar:["yunanistan","bulgaristan-kralligi"], hat:"d1920-yunan-isgal-bg",
+{ kimlik:"m-017510","toprak":true,  t:"1920-01-01", devlet:"yunanistan", taraflar:["yunanistan","bulgaristan-kralligi"], hat:"d1920-yunan-isgal-bg",
   b:"Doğu Trakya'nın Yunan işgali — Bulgar sınırında fiilî taraf değişti", tur:"isgal", onem:3, dunya:2, kapsam:"dis", yer_id:"Edirne",
   etiket:["isgal","sinir","konu-siyasi","konu-askeri"],
   d:"Temmuz 1920'de (gün bilinmiyor; tarih alanı yıl hassasiyetindedir) Yunan ordusu Edirne dahil Doğu Trakya'yı işgal etti. Hukukî Osmanlı-Bulgar hattı değişmedi, ama hattın Türk yakasında fiilen Yunan idaresi kuruldu. Sevr Antlaşması hiç yürürlüğe girmediği için bu durum hukukî değil fiilîdir. İşgal Mudanya Mütarekesi'yle sona erdi.",
   kaynak:"TDV edirne (M. Tayyib Gökbilgin): 'Temmuz 1920'de Yunan işgaline uğradı' — gün vermiyor" },
 
-{ kimlik:"m-017629", t:"1921-03-16", devlet:"tbmm-turkiye", taraflar:["tbmm-turkiye","sovyet-rusya"], hat:"d1923-tr-sscb-gurcistan",
+{ kimlik:"m-017629","toprak":true,  t:"1921-03-16", devlet:"tbmm-turkiye", taraflar:["tbmm-turkiye","sovyet-rusya"], hat:"d1923-tr-sscb-gurcistan",
   b:"Moskova Antlaşması — Türk-Sovyet sınırının tahdidi", tur:"antlasma", onem:5, dunya:3, kapsam:"dis", yer_id:"Batum",
   etiket:["antlasma","sinir","konu-siyasi"],
   d:"TBMM Hükûmeti ile Sovyet Rusya arasında imzalanan antlaşma Kars ve Ardahan'ı Türkiye'de, Batum'u Gürcistan'da bıraktı. Arpaçay ve Aras boyunca uzanan doğu sınırı bugünkü yerinde belirlendi; Nahçıvan'la temas da bu hatla doğdu. Hat 1925-26'da karma komisyonca işaretlendi.",
@@ -74,7 +74,7 @@ window.KRONOLOJI_SINIR_TURKIYE = [
   d:"Fransa ile imzalanan itilafnamenin 8. maddesi sınırı Payas'ın hemen güneyinden Meydan-ı Ekbez'e, oradan Kilis'i Türkiye'de bırakarak Çobanbey istasyonuna çizdi. Hat Nusaybin'e kadar Bağdat demiryolunu, sonra Nusaybin-Cizre eski yolunu izliyordu; İskenderun Sancağı Suriye'de kaldı. Ayrıntılı tahdit 1926-1930 protokolleriyle yapıldı. Bu olayla Qaţţīnah (Çobanbey–Nusaybin demiryolunun güneyi) Fransız Suriye mandasına bırakıldı.",
   kaynak:"M. Budak, 'Ankara İtilafnâmesi Sürecinde Suriye Sınırı Üzerindeki Tartışmalar', Atatürk Araştırma Merkezi Dergisi XIII/38 (1997) s.405-406 · IBS No. 163 Syria–Turkey (1978) s.3-4 · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): International Boundary Study No. 163, Syria–Turkey (1978) (library.law.fsu.edu/.../ibs163.pdf) — açıldı, okundu" },
 
-{ kimlik:"m-017715", t:"1922-10-14", devlet:"tbmm-turkiye", taraflar:["tbmm-turkiye","yunanistan"], hat:"d1922-mudanya-meric",
+{ kimlik:"m-017715","toprak":true,  t:"1922-10-14", devlet:"tbmm-turkiye", taraflar:["tbmm-turkiye","yunanistan"], hat:"d1922-mudanya-meric",
   b:"Mudanya ateşkes hattı Meriç'te yürürlüğe girdi — Yunan kuvvetleri Doğu Trakya'dan çekiliyor", tur:"antlasma", onem:4, dunya:2, kapsam:"dis", yer_id:"Mudanya",
   etiket:["antlasma","sinir","isgal","konu-siyasi","konu-askeri"],
   d:"11 Ekim'de imzalanan Mudanya Mütarekesi'ne Yunanistan 14 Ekim'de katıldı. Yunan kuvvetleri denizden Bulgar sınırına kadar Meriç'in öbür yakasına çekilecek, Doğu Trakya on beş günde boşaltılacaktı. Karaağaç dahil Meriç'in sağ kıyısı barışa kadar müttefik işgalinde kaldı. Böylece Türk-Yunan fiilî sınırı Meriç oldu.",
