@@ -476,7 +476,7 @@ window.KRONOLOJI_CIN = [
   onem:5, dunya:3, kapsam:"dis", etiket:["antlasma","diplomasi","konu-diplomasi"],
   yer_id:"",
   d:"Qing ve Rus İmparatorluğu, Cizvit tercümanların arabuluculuğuyla Amur havzasındaki sınırı belirleyen Nerçinsk Antlaşması'nı imzaladı. Antlaşma, Çin'in Avrupa devletiyle eşit hukuk temelinde imzaladığı ilk modern andlaşmaydı.",
-  kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor — WebSearch ile tarih doğrulandı", yer_id:"Nerçinsk" },
+  kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor", ic_not_kaynak:"WebSearch ile tarih doğrulandı", yer_id:"Nerçinsk" },
 
 { kimlik:"m-012955", taraflar:["qing-hanedani"], t:"1690-09-03", b:"Ulan Butung Muharebesi — Galdan'a karşı ilk büyük zafer", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["askeri","konu-askeri"],
@@ -596,7 +596,7 @@ window.KRONOLOJI_CIN = [
   onem:4, dunya:3, kapsam:"dis", etiket:["diplomasi","ticaret","konu-diplomasi","konu-ekonomi"],
   yer_id:"",
   d:"İngiliz elçi Lord Macartney, Jehol'daki (Chengde) yazlık sarayda Qianlong'un huzuruna çıkıp serbest ticaret ve daimî elçilik talep etti. Qianlong, İngiltere'ye \"her şeyimiz zaten var, sizin ürünlerinize ihtiyacımız yok\" cevabıyla talebi reddetti — ret, yarım asır sonra Afyon Savaşı'na uzanan gerilimin ilk büyük diplomatik kırılma noktası oldu.",
-  kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — WebSearch ile tarih doğrulandı (Chengde/Jehol)", yer_id:"Cehol (Chengde)" },
+  kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP)", ic_not_kaynak:"WebSearch ile tarih doğrulandı (Chengde/Jehol)", yer_id:"Cehol (Chengde)" },
 
 { kimlik:"m-014278", taraflar:["qing-hanedani"], t:"1796-02-09", b:"Qianlong tahttan çekildi, Jiaqing'e devretti", tur:"hukumdar",
   onem:3, dunya:1, kapsam:"ic", etiket:["hukumdar","konu-hanedan"],
@@ -647,7 +647,7 @@ window.KRONOLOJI_CIN = [
   onem:5, dunya:4, kapsam:"dis", etiket:["ticaret","siyaset","konu-askeri","konu-siyasi","konu-ekonomi"],
   yer_id:"Kanton (Guangzhou)",
   d:"Özel komiser Lin Zexu, İngiliz tüccarlardan zorla teslim aldığı yaklaşık 1.400 tonluk afyon stokunu Humen'de deniz suyu ve kireçle üç haftada imha etti. Olay, Britanya'nın savaş gerekçesi hâline gelip Birinci Afyon Savaşı'nı ateşledi.",
-  kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — WebSearch ile tarih doğrulandı (1839-06-03 başlangıç)" },
+  kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP)", ic_not_kaynak:"WebSearch ile tarih doğrulandı (1839-06-03 başlangıç)" },
 
 { kimlik:"m-015311", taraflar:["qing-hanedani"], t:"1840-06-01", b:"Birinci Afyon Savaşı başladı", tur:"savas",
   onem:5, dunya:4, kapsam:"dis", etiket:["askeri","toprak-kayip","konu-askeri"],
@@ -659,7 +659,7 @@ window.KRONOLOJI_CIN = [
   onem:5, dunya:5, kapsam:"dis", etiket:["antlasma","toprak-kayip","ticaret","konu-askeri","konu-diplomasi","konu-ekonomi"],
   yer_id:"Nanking (Nanjing)",
   d:"HMS Cornwallis güvertesinde imzalanan antlaşmayla Qing, Hong Kong adasını Britanya'ya bıraktı, beş limanı (Kanton, Amoy, Fuzhou, Ningbo, Şanghay) serbest ticarete açtı ve ağır bir savaş tazminatı ödemeyi kabul etti. Antlaşma, Çin tarihinde \"eşit olmayan antlaşmalar\" (bu johrun) döneminin ilkiydi ve Kanton tekel sistemini kalıcı olarak sona erdirdi.",
-  kaynak:"The Cambridge History of China, cilt 10 (Cambridge UP) — WebSearch ile tarih doğrulandı (1842-08-29)" },
+  kaynak:"The Cambridge History of China, cilt 10 (Cambridge UP)", ic_not_kaynak:"WebSearch ile tarih doğrulandı (1842-08-29)" },
 
 { kimlik:"m-015496", taraflar:["qing-hanedani"], t:"1850-01-01", b:"Xianfeng İmparatoru tahta çıktı", tur:"hukumdar",
   onem:3, dunya:1, kapsam:"ic", etiket:["hukumdar","konu-hanedan"],
@@ -800,7 +800,7 @@ window.KRONOLOJI_CIN = [
   onem:5, dunya:5, kapsam:"dis", etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
   yer_id:"",
   d:"Li Hongzhang'ın imzaladığı antlaşmayla Qing, Kore'nin bağımsızlığını tanıdı, Tayvan ve Liaodong yarımadasını Japonya'ya bıraktı ve ağır bir tazminat ödemeyi kabul etti. Yenilgi, Çin'in kendi bölgesinde bile artık büyük bir güç sayılmadığını Avrupa devletlerine gösterip yeni bir imtiyaz yarışını (scramble for concessions) tetikledi.",
-  kaynak:"The Cambridge History of China, cilt 11 (Cambridge UP) — WebSearch ile tarih doğrulandı (1895-04-17)", yer_kon:[33.949,130.921] },
+  kaynak:"The Cambridge History of China, cilt 11 (Cambridge UP)", ic_not_kaynak:"WebSearch ile tarih doğrulandı (1895-04-17)", yer_kon:[33.949,130.921] },
 
 { kimlik:"m-016555", taraflar:["qing-hanedani"], t:"1898-06-11", b:"Yüz Gün Reformu başladı", tur:"reform",
   onem:5, dunya:2, kapsam:"ic", etiket:["reform","siyaset","konu-siyasi","konu-islahat"],
@@ -858,7 +858,7 @@ window.KRONOLOJI_CIN = [
   onem:5, dunya:4, kapsam:"dis", etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
   yer_id:"Pekin (Hanbalık)",
   d:"Qing, Sekiz Ülke İttifakı'na ve on bir devlete karşı imzaladığı protokolle dev bir tazminat (450 milyon gümüş tael, otuz dokuz yılda ödenecek), Pekin'de yabancı garnizon hakkı ve Boksör destekçisi yetkililerin cezalandırılmasını kabul etti. Antlaşma, Qing devletinin malî ve askerî egemenliğini fiilen büyük güçlerin denetimine bıraktı.",
-  kaynak:"The Cambridge History of China, cilt 11 (Cambridge UP) — WebSearch ile tarih doğrulandı (1901-09-07)" },
+  kaynak:"The Cambridge History of China, cilt 11 (Cambridge UP)", ic_not_kaynak:"WebSearch ile tarih doğrulandı (1901-09-07)" },
 
 { kimlik:"m-016614", odak_yer:["Xi'an (Chang'an)"], taraflar:["qing-hanedani"], t:"1901-01-29", b:"Yeni Politikalar (Xinzheng) reformları ilan edildi", tur:"reform",
   onem:4, dunya:2, kapsam:"ic", etiket:["reform","idari","askeri","konu-askeri","konu-idari","konu-islahat"],

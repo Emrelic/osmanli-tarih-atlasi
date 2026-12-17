@@ -126,13 +126,13 @@ window.KRONOLOJI_ARABISTAN = [
   onem:5, dunya:3, kapsam:"dis", etiket:["savas","toprak-kayip","osmanli","konu-askeri"],
   yer_id:"Aden",
   d:"Hadım Süleyman Paşa, Hindistan seferi yolunda Aden limanına girdi; Portekiz'e meyilli Tâhirî hâkimi Âmir b. Dâvûd idam edildi ve şehre muhafız bırakıldı. Bu olay Zeydî imamet için doğrudan bir kayıp değildi (Aden zaten rakip Tâhirî hanedanının elindeydi) ama imametin bundan sonraki 97 yıl boyunca uğraşacağı yeni gücün — Osmanlı'nın — Yemen'e ilk ayak basışıydı.", ic_not_d:"Tarih `data/yerlesimler.js`teki Aden kaydıyla (1538-08-03) birebir eşleşiyor.",
-  kaynak:"TDV `yemen`: Muharrem 934 (Ekim 1527): Aden Osmanlılar tarafından alındı [ilk teşebbüs] ve '1538: Hadım Süleyman Paşa Aden'i alarak Tâhirîler hânedanına son verdi.' Gün: data/olaylar_ek5.js kaydı (3 Ağustos 1538) — devletler.js ve yerlesimler.js ile uyumlu." },
+  kaynak:"TDV `yemen`: Muharrem 934 (Ekim 1527): Aden Osmanlılar tarafından alındı [ilk teşebbüs] ve '1538: Hadım Süleyman Paşa Aden'i alarak Tâhirîler hânedanına son verdi.' Gün: data/olaylar_ek5.js kaydı (3 Ağustos 1538)", ic_not_kaynak:"devletler.js ve yerlesimler.js ile uyumlu." },
 
 { kimlik:"m-011134", taraflar:["yemen-zeydi"], t:"1547-01-01", b:"Osmanlı San'a'yı ele geçirdi — imamet başkentini kaybetti", tur:"toprak-kayip",
   onem:5, dunya:2, kapsam:"dis", etiket:["toprak-kayip","savas","konu-askeri"],
   yer_id:"Sana",
   d:"Aden'in alınmasından dokuz yıl sonra Osmanlı kuvvetleri iç yaylaya ilerleyip San'a'yı da ele geçirdi; Yemen beylerbeyiliği artık ülkenin can damarını tutuyordu. Zeydî imamlar bu tarihten itibaren dağlık kuzeye çekilip direnişi oradan sürdürdü.", ic_not_d:"Tarih yerlesimler.js'teki San'a kaydıyla (1547-01-01) birebir örtüşüyor.",
-  kaynak:"TDV `yemen`: 1547: San'a ele geçirildi. — data/yerlesimler.js Sana kaydıyla çapraz doğrulandı." },
+  kaynak:"TDV `yemen`: 1547: San'a ele geçirildi.", ic_not_kaynak:"data/yerlesimler.js Sana kaydıyla çapraz doğrulandı." },
 
 { kimlik:"m-011470", odak_yer:["Sana","Zebîd","Aden"], taraflar:["yemen-zeydi"], t:"1567-01-01", b:"Mutahhar isyanı — Yemen ikiye bölündü", tur:"isyan",
   onem:4, dunya:2, kapsam:"ic", etiket:["isyan","savas","konu-askeri","konu-isyan"],
@@ -168,7 +168,7 @@ window.KRONOLOJI_ARABISTAN = [
   onem:3, dunya:1, kapsam:"ic", etiket:["toprak-kazanc","konu-askeri"],
   yer_id:"Taiz",
   d:"Haydar Paşa'nın San'a'yı tutamayıp geri çekilmesiyle eş zamanlı olarak Taiz de imamet kuvvetlerinin eline geçti; Osmanlı idaresi artık yalnızca kıyı şeridine ve birkaç iç kaleye sıkışmıştı.", ic_not_d:"Tarih yerlesimler.js'teki Taiz kaydıyla (1629-01-01) birebir örtüşüyor.",
-  kaynak:"TDV `yemen`: 'Haydar Paşa 1038’de (1629) bir anlaşma ile San‘a’yı İmam Müeyyed’e bırakmak zorunda kaldı.' — data/yerlesimler.js Taiz kaydıyla çapraz doğrulandı." },
+  kaynak:"TDV `yemen`: 'Haydar Paşa 1038’de (1629) bir anlaşma ile San‘a’yı İmam Müeyyed’e bırakmak zorunda kaldı.'", ic_not_kaynak:"data/yerlesimler.js Taiz kaydıyla çapraz doğrulandı." },
 
 { kimlik:"m-012287", odak_yer:["Sana","Zebîd"], taraflar:["yemen-zeydi"], t:"1630-08-01", b:"Kansu Paşa ile İmam Müeyyed arasında geçici anlaşma", tur:"antlasma",
   onem:2, dunya:1, kapsam:"ic", etiket:["antlasma","konu-diplomasi"],
@@ -180,7 +180,7 @@ window.KRONOLOJI_ARABISTAN = [
   onem:5, dunya:3, kapsam:"dis", etiket:["bagimsizlik","savas","konu-askeri","konu-siyasi"],
   yer_id:"",
   d:"Mustafa Bey'in Muhâ (Moha) limanından ayrılışıyla, doksan yedi yıl süren birinci Osmanlı hâkimiyeti fiilen sona erdi; San'a ve Zebîd'deki son birlikler de aynı yıl Yemen'i tahliye etti. Kızıldeniz'in doğu kıyısı, 1849'daki ikinci Osmanlı dönüşüne kadar 214 yıl boyunca Zeydî imametin bağımsız denetiminde kaldı.", ic_not_d:"Tarih yerlesimler.js'teki Moha kaydıyla (1635-10-22) GÜN GÜNÜNE örtüşüyor — Osmanlı'nın kendi kaynağının (TDV) Hicri tarihi (10 Cemâziyelevvel 1045) atlasın kendi verisiyle birebir çakışıyor.",
-  kaynak:"TDV `yemen`: 'Mustafa Bey, 10 Cemâziyelevvel 1045’te (22 Ekim 1635) kendisiyle birlikte kalan askerlerle bütün top, tüfek ve cephaneleri alarak bir Hint kalyonuyla Süveyş’e gitmek üzere Muhâ’dan ayrıldı; Hasan b. Kāsım da Zebîd ve Muhâ’ya kendi adamlarını tayin etti.' — data/yerlesimler.js Moha kaydıyla (1635-10-22) birebir doğrulandı; ayrıca bkz. data/olaylar_ek6.js aynı olayı Osmanlı tarafından anlatıyor.", yer_id:"Moha" },
+  kaynak:"TDV `yemen`: 'Mustafa Bey, 10 Cemâziyelevvel 1045’te (22 Ekim 1635) kendisiyle birlikte kalan askerlerle bütün top, tüfek ve cephaneleri alarak bir Hint kalyonuyla Süveyş’e gitmek üzere Muhâ’dan ayrıldı; Hasan b. Kāsım da Zebîd ve Muhâ’ya kendi adamlarını tayin etti.' — data/yerlesimler.js Moha kaydıyla (1635-10-22) birebir doğrulandı", ic_not_kaynak:"ayrıca bkz. data/olaylar_ek6.js aynı olayı Osmanlı tarafından anlatıyor.", yer_id:"Moha" },
 
 { kimlik:"m-012447", taraflar:["yemen-zeydi"], t:"1644-01-01", b:"Mütevekkil İsmâil b. Kāsım tahta çıktı — Kāsımî imametin altın çağı", tur:"hukumdar",
   onem:3, dunya:1, kapsam:"ic", etiket:["hukumdar","konu-hanedan"],
@@ -238,13 +238,13 @@ window.KRONOLOJI_ARABISTAN = [
   onem:4, dunya:2, kapsam:"ic", etiket:["savas","toprak-kazanc","konu-askeri"],
   yer_id:"Sana",
   d:"Ahmed Feyzi Paşa'nın San'a'ya girmesinden yalnızca birkaç ay önce, İmam Yahyâ kuvvetleri şehri kısa süreliğine ele geçirdi.", ic_not_d:"Tarih yerlesimler.js'teki San'a kaydında (1905-04-01 → 1905-09-01 arası 'yemen') GÜN GÜNÜNE bir mikro-pencere olarak görünüyor — haritanın en ince taneli doğrulamalarından biri.",
-  kaynak:"TDV `yemen` (dolaylı, 1905 olayları) — data/yerlesimler.js Sana kaydındaki 1905-04-01/1905-09-01 penceresiyle birebir doğrulandı." },
+  kaynak:"TDV `yemen` (dolaylı, 1905 olayları)", ic_not_kaynak:"data/yerlesimler.js Sana kaydındaki 1905-04-01/1905-09-01 penceresiyle birebir doğrulandı." },
 
 { kimlik:"m-016687", taraflar:["yemen-zeydi"], t:"1905-09-01", b:"Ahmed Feyzi Paşa San'a'yı geri aldı", tur:"toprak-kayip",
   onem:3, dunya:1, kapsam:"dis", etiket:["savas","toprak-kayip","konu-askeri"],
   yer_id:"Sana",
   d:"Osmanlı kuvvetleri beş ay içinde San'a'yı geri aldı; ama İmam Yahyâ'nın direnç kapasitesi kanıtlanmıştı ve altı yıl sonra Osmanlı, imametle doğrudan bir özerklik antlaşması imzalamak zorunda kalacaktı.",
-  kaynak:"TDV `yemen`: 1905: Ahmed Feyzi Paşa San'a'ya girdi. — data/yerlesimler.js Sana kaydıyla (1905-09-01) çapraz doğrulandı." },
+  kaynak:"TDV `yemen`: 1905: Ahmed Feyzi Paşa San'a'ya girdi.", ic_not_kaynak:"data/yerlesimler.js Sana kaydıyla (1905-09-01) çapraz doğrulandı." },
 
 { kimlik:"m-016810", taraflar:["yemen-zeydi"], t:"1911-10-09", b:"Da'an Antlaşması — imamete geniş özerklik tanındı", tur:"antlasma",
   onem:5, dunya:3, kapsam:"dis", etiket:["antlasma","siyaset","konu-siyasi","konu-diplomasi"],
@@ -294,7 +294,7 @@ window.KRONOLOJI_ARABISTAN = [
   onem:5, dunya:3, kapsam:"dis", etiket:["toprak-kazanc","savas","konu-askeri"],
   yer_id:"Maskat",
   d:"Sultân b. Seyf komutasındaki Ya'rubî kuvvetleri, Portekiz'in 143 yıldır elinde tuttuğu Maskat'ı geri aldı — Uman'ın kendi başkentini Avrupa sömürgeciliğinden kurtardığı dönüm noktası ve bölgedeki Portekiz varlığının fiilen sonu.", ic_not_d:"Tarih data/yerlesimler.js Maskat kaydıyla (1650-01-26) birebir örtüşüyor.",
-  kaynak:"TDV `uman`: '1650, 26 Ocak: Maskat, Portekiz'den alındı.' — data/yerlesimler.js Maskat kaydıyla çapraz doğrulandı." },
+  kaynak:"TDV `uman`: '1650, 26 Ocak: Maskat, Portekiz'den alındı.'", ic_not_kaynak:"data/yerlesimler.js Maskat kaydıyla çapraz doğrulandı." },
 
 { kimlik:"m-012799", taraflar:["umman"], t:"1680-01-01", b:"I. Sultân b. Seyf'in ölümü, Bel'arab yönetimi devraldı", tur:"hukumdar",
   onem:2, dunya:1, kapsam:"ic", etiket:["hukumdar","konu-kisiler","konu-hanedan"],

@@ -316,7 +316,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   b:"İsviçre–Almanya sınır antlaşması — Untersee ve Konstanz kesimi", ic_not_b:"KUTU-H4-1015 (DÜZELTİLMEDİ, beyan): başlıktaki 'Untersee ve' kaynağa uymuyor; 1879 anlaşması (fedlex SR 0.132.136.51) ve onayladığı 1878 İsviçre–Baden düzenlemesi (SR 0.132.136.5) yalnız Konstanz çevresini düzenler, Untersee'yi anmaz.", tur:"antlasma", onem:2, dunya:1, kapsam:"dis", yer_id:"",
   etiket:["sinir","antlasma","konu-siyasi","isvicre","almanya"],
   d:"İsviçre ile Alman İmparatorluğu, Baden ile daha önce 1854 ve 1878'de yapılan düzenlemeleri izleyerek Untersee ve Konstanz çevresindeki sınırı antlaşmayla belirledi. Bodensee'nin büyük gölü (Obersee) üzerinde ise hiçbir antlaşma sınır çizmedi; bu durum bugün de sürüyor. Antlaşmanın öncesiyle hat farkı ölçülmedi.",
-  kaynak:"fedlex SR 0.132.136.3 (1964 antlaşmasının önceki antlaşmalara atfı) · Kramsch 2015 (Obersee) — tarih listesi envanter denetim/D3-AVRUPA-BATI-0916.md §1.11'de" },
+  kaynak:"fedlex SR 0.132.136.3 (1964 antlaşmasının önceki antlaşmalara atfı) · Kramsch 2015 (Obersee)", ic_not_kaynak:"tarih listesi envanter denetim/D3-AVRUPA-BATI-0916.md §1.11'de" },
 
 { kimlik:"m-016461", odak_yer:["Macaristan"], t:"1893-07-21", devlet:"isvicre", devletler:["isvicre","habsburg"], sinir_id:"d1893-hab-ch",
   b:"Ren düzenlemesi antlaşması yürürlüğe girdi — Avusturya-Macaristan–İsviçre sınırı Eski Ren'in ortası", tur:"antlasma", onem:2, dunya:1, kapsam:"dis", yer_id:"",
@@ -450,7 +450,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   b:"Chur ve çevresi Üç Lig (Graubünden) ittifakının toprağı olarak gösterilmeye başlandı", tur:"kurulus", onem:1, dunya:1, kapsam:"dis", yer_id:"Chur (Coira)",
   etiket:["konu-siyasi","graubunden","almanya"],
   d:"Chur prens-piskoposluğu Kutsal Roma İmparatorluğu'nun bir parçasıydı (Treccani «Coira»: piskopos 1170-1805 imparatorluk prensi). Tanrı Evi Ligi 1367'de kuruldu; 1471'de iki ligin ittifakıyla Üç Lig yapısı belirdi. Haritada Chur bu yıldan itibaren Üç Lig renginde gösterilir; öncesi Kutsal Roma rengindedir. Kaynaklar yalnız yılı veriyor.",
-  kaynak:"HLS «Drei Bünde» (devletler.js graubunden künyesi) · Enciclopedia Italiana (Treccani) «Coira»" },
+  kaynak:"HLS «Drei Bünde» · Enciclopedia Italiana (Treccani) «Coira»", ic_not_kaynak:"(devletler.js graubunden künyesi)" },
 
 { kimlik:"m-008452", t:"1350-01-01", kesinlik:"yil", devlet:"visconti", devletler:["visconti","almanya"], sinir_id:"",
   b:"Bormio Chur piskoposluğundan Visconti'ye geçti", tur:"toprak-kazanc", onem:1, dunya:1, kapsam:"dis", yer_id:"Bormio",
@@ -528,7 +528,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   b:"Parma ve Piacenza Dükalığı kuruldu — Pier Luigi Farnese", tur:"kurulus", onem:3, dunya:2, kapsam:"dis", yer_id:"Piacenza",
   etiket:["konu-siyasi","parma","papalik"],
   d:"Papa III. Paulus, Papalık toprağı olan Parma ve Piacenza'yı birleştirip oğlu Pier Luigi Farnese'ye dükalık olarak verdi. Piacenza'nın tarihi bundan sonra Parma devletininkiyle birleşti; 1547'de Pier Luigi'nin öldürülmesinin ardından gelen imparatorluk işgali haritada gösterilmiyor.",
-  kaynak:"Treccani «Piacenza» · künye parma (1545-08-16)" },
+  kaynak:"Treccani «Piacenza»", ic_not_kaynak:"künye parma (1545-08-16)" },
 
 { kimlik:"m-013703", t:"1759-01-01", kesinlik:"yil", devlet:"habsburg", devletler:["habsburg","almanya"], sinir_id:"",
   b:"Maria Theresia Bamberg'in Karintiya'daki topraklarını satın aldı — Villach ve Tarvis Avusturya'ya", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Villach",
@@ -552,7 +552,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   b:"Ren Eyaleti ve Vestfalya Prusya'ya, Valtellina Avusturya'ya, Lucca Bourbon-Parma'ya geçti", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"Köln",
   etiket:["sinir","antlasma","konu-siyasi","prusya","avusturya","lucca-dukaligi"],
   d:"Viyana Kongresi'nin 9 Haziran 1815 Nihai Senedi Ren'in iki yakasındaki toprakları (Köln, Aachen, Trier, Koblenz, Düsseldorf) ve Vestfalya'yı (Münster, Dortmund) Prusya'ya verdi; Prusya Ren topraklarını fiilen 5 Nisan 1815'te devralmış, Vestfalya zilyetlik patentini 21 Haziran'da yayımlamıştı. Erfurt da Prusya'ya döndü. Aynı senetle Valtellina, Chiavenna ve Bormio Avusturya'nın Lombardiya-Venedik Krallığı'na, Lucca ise dükalık olarak Bourbon-Parma hanedanına bırakıldı. Bu senetle Ferrara, Bolonya ve Ravenna legasyonları Papalık'a döndü.",
-  kaynak:"Viyana Kongresi Nihai Senedi (9 Haziran 1815) · dilibri RLB (Ren, 5 Nisan 1815) · Preußische Gesetzsammlung 1815 No. 303 (his-data.de) · HLS «Veltlin» · künye lucca-dukaligi · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): Acte final du Congrès de Vienne, 9 juin 1815, md. 103 — Digithèque MJP (mjp.univ-perp.fr/traites/1815vienne2.htm)" },
+  kaynak:"Viyana Kongresi Nihai Senedi (9 Haziran 1815) · dilibri RLB (Ren, 5 Nisan 1815) · Preußische Gesetzsammlung 1815 No. 303 (his-data.de) · HLS «Veltlin» · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): Acte final du Congrès de Vienne, 9 juin 1815, md. 103 — Digithèque MJP (mjp.univ-perp.fr/traites/1815vienne2.htm)", ic_not_kaynak:"künye lucca-dukaligi" },
 
 { kimlik:"m-008152", t:"1328-01-01", kesinlik:"yil", devlet:"lucca-cumhuriyeti", devletler:["lucca-cumhuriyeti"], sinir_id:"",
   b:"Castruccio Castracani öldü — Lucca yabancı senyörlerin eline geçti", tur:"toprak-kayip", onem:2, dunya:1, kapsam:"dis", yer_id:"Lucca",

@@ -159,7 +159,7 @@ window.KRONOLOJI_PORTEKIZ = [
 { kimlik:"m-010299", t:"1498-05-20", b:"Vasco da Gama, Kalikut'a ulaştı — Hindistan'a deniz yolu açıldı", tur:"bilim", onem:5, dunya:5, kapsam:"dis", yer_id:"Kalikut (Kozhikode)",
   etiket:["bilim","ekonomi","toprak-kazanc","konu-askeri","konu-bilim","konu-ekonomi"],
   d:"Vasco da Gama komutasındaki dört gemilik filo, Ümit Burnu'nu dolaşıp Doğu Afrika kıyısından pilot alarak Hindistan'ın Kalikut limanına ulaştı. Avrupa ile Hindistan arasında Osmanlı ve Memlük denetimindeki Kızıldeniz-Akdeniz güzergâhına ihtiyaç duymayan bir deniz yolu açıldı; bu, sonraki bir asrın dünya ticaret dengesini yeniden kuracak bir dönüm noktasıdır.",
-  kaynak:"TDV `portekiz`: \"1498: Vasco da Gama deniz yoluyla Hindistan'a (Kaliküt) ulaştı\" · `data/kronoloji_memluk.js:308` ile `dunya` birebir hizalı" },
+  kaynak:"TDV `portekiz`: \"1498: Vasco da Gama deniz yoluyla Hindistan'a (Kaliküt) ulaştı\"", ic_not_kaynak:"`data/kronoloji_memluk.js:308` ile `dunya` birebir hizalı" },
 
 { kimlik:"m-010330", t:"1500-01-01", b:"Casa da Índia kuruldu — baharat tekelinin idare merkezi", tur:"reform", onem:4, dunya:2, kapsam:"ic", yer_id:"Lizbon", kapsam_genis:true,
   etiket:["ekonomi","reform","konu-ekonomi","konu-islahat"],
@@ -235,7 +235,7 @@ window.KRONOLOJI_PORTEKIZ = [
 { kimlik:"m-010633", t:"1517-01-01", b:"Seylan'a ulaşıldı — tarçın adası", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"", odak_yer:"Kolombo",
   etiket:["ticaret","toprak-kazanc","konu-askeri","konu-ekonomi"],
   d:"Portekiz gemileri Seylan adasına ulaşıp Kotte Krallığı ile ticaret ayrıcalıkları içeren bir anlaşma yaptı; tarçın tekelini denetlemek için kısa süre sonra Colombo'da bir kale inşa edildi. Ada, Portekiz'in Hint Okyanusu ağının en doğu ucundaki kalıcı üssü oldu.",
-  kaynak:"TDV `portekiz`: \"Goa (1510), Malay/Malezya (1511), Hürmüz, Diû (1515) ve Seylan (1517) gibi önemli ticaret merkezleri ve dolayısıyla büyük gelir getiren baharat ticareti ele geçirildi.\" — Dikkat: yerleşim kaydı yok, `yer_id` boş bırakıldı" },
+  kaynak:"TDV `portekiz`: \"Goa (1510), Malay/Malezya (1511), Hürmüz, Diû (1515) ve Seylan (1517) gibi önemli ticaret merkezleri ve dolayısıyla büyük gelir getiren baharat ticareti ele geçirildi.\"", ic_not_kaynak:"Dikkat: yerleşim kaydı yok, `yer_id` boş bırakıldı" },
 
 { kimlik:"m-010743", t:"1521-12-13", gun:"13 Aralık 1521 I. Manuel'in ölümü; III. João'nun aklamasyonu 19 Aralık", b:"I. Manuel öldü, III. João tahta çıktı", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic", yer_id:"Lizbon",
   etiket:["hanedan","konu-kisiler","konu-hanedan"],
@@ -274,7 +274,7 @@ window.KRONOLOJI_PORTEKIZ = [
 { kimlik:"m-011021", t:"1538-08-04", b:"Hadım Süleyman Paşa'nın Aden-Diu seferi", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Diu",
   etiket:["askeri","toprak-kayip","kusatma","konu-askeri"],
   d:"Osmanlı Hindistan seferi kapsamında Hadım Süleyman Paşa, Yemen'de Aden'i alıp oradan Hint Okyanusu'na açıldı; Gücerat Sultanlığı'nın çağrısıyla Diu'daki Portekiz kalesini kuşattı. Kuşatma başarısızlıkla sonuçlanıp Osmanlı donanması geri çekildiyse de sefer, Portekiz'e Hint Okyanusu'nun artık tartışmasız bir tekel olmadığını gösterdi.",
-  kaynak:"TDV `portekiz`: \"1538’de Hadım Süleyman Paşa, Kızıldeniz’de hazırlanan donanmayla Hindistan üzerine giderken Aden ele geçirildi ve Portekizliler’in elindeki Diû kuşatıldı.\" — mevcut `data/devletler.js` kaydıyla tarih birebir korundu" },
+  kaynak:"TDV `portekiz`: \"1538’de Hadım Süleyman Paşa, Kızıldeniz’de hazırlanan donanmayla Hindistan üzerine giderken Aden ele geçirildi ve Portekizliler’in elindeki Diû kuşatıldı.\"", ic_not_kaynak:"mevcut `data/devletler.js` kaydıyla tarih birebir korundu" },
 
 { kimlik:"m-011060", t:"1541-01-01", b:"Portekiz'in Kızıldeniz saldırısı Osmanlı tarafından püskürtüldü", tur:"savas", onem:2, dunya:2, kapsam:"dis", yer_id:"Süveyş",
   etiket:["askeri","konu-askeri"],

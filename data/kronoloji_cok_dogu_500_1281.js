@@ -534,7 +534,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "sui"
   ],
   "d": "Son Chen hükümdarı Chen Shubao, Sui ordusunun Jiankang'ı almasından sonra esir edilerek Chang'an'a götürüldü. Güney Çin böylece üç buçuk yüzyıl sonra ilk kez kuzeyle birleşti.",
-  "kaynak": "Yao Silian, Chen shu (636), juan 6 «Houzhu ji» (禎明三年): «三年春正月乙丑朔 … 及夜，為隋軍所執 … 三月己巳，入于長安» — https://zh.wikisource.org/wiki/陳書/卷6 | Not: «三月己巳» ibaresi DEVLET_LISTESI kaydından (denetim/dogu/DEVLET_LISTESI_dogu.json) taşındı; satır ayrıca doğrulanmadı",
+  "kaynak": "Yao Silian, Chen shu (636), juan 6 «Houzhu ji» (禎明三年): «三年春正月乙丑朔 … 及夜，為隋軍所執 … 三月己巳，入于長安» — https://zh.wikisource.org/wiki/陳書/卷6 | Not: «三月己巳» ibaresi DEVLET_LISTESI kaydından taşındı; satır ayrıca doğrulanmadı", "ic_not_kaynak":"(denetim/dogu/DEVLET_LISTESI_dogu.json)",
   "gun": "禎明三年三月 (己巳; gün çevrilmedi)",
   "kesinlik": "ay",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. Ay hassasiyeti: Çin 3. ayının başı."
@@ -907,7 +907,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "tibet-imparatorlugu"
   ],
   "d": "Yarlung hanedanının soyundan gelen Songtsen Gampo (Çin kaynaklarında Qizong Nongzan) 629'da hükümdar oldu; Çin kaynakları onu \"yürekli ve yetenekli\" diye anar ve \"Batı bölgesi devletlerinin ona boyun eğdiğini\" yazar. Devlet onun döneminde Tibet imparatorluğuna dönüştü.",
-  "kaynak": "Britannica, «Srong-brtsan-sgam-po»: «was a Tibetan king (crowned 629) who extended his dominion to include Nepal and parts of India and China» — atıf; açılmadı (mevcut data/kronoloji_cok_ms1_1000_asya.js kaydındaki alıntı) | Ouyang Xiu - Song Qi, Xin Tang shu (1060), juan 216 shang «Tubo shang»: «其後有君長曰瘕悉董摩，董摩生佗土度，佗土生揭利失若，揭利生勃弄若，勃弄生詎素若，詎素生論贊索，論贊生棄宗弄贊 … 西域諸國共臣之» — https://zh.wikisource.org/wiki/新唐書/卷216上",
+  "kaynak": "Britannica, «Srong-brtsan-sgam-po»: «was a Tibetan king (crowned 629) who extended his dominion to include Nepal and parts of India and China» — atıf; açılmadı | Ouyang Xiu - Song Qi, Xin Tang shu (1060), juan 216 shang «Tubo shang»: «其後有君長曰瘕悉董摩，董摩生佗土度，佗土生揭利失若，揭利生勃弄若，勃弄生詎素若，詎素生論贊索，論贊生棄宗弄贊 … 西域諸國共臣之» — https://zh.wikisource.org/wiki/新唐書/卷216上", "ic_not_kaynak":"(mevcut data/kronoloji_cok_ms1_1000_asya.js kaydındaki alıntı)",
   "ic_not_ham_gun":"629 (yıl; gün kaynaktan alınmadı)", "gun": "629 (yalnız yıl biliniyor)",
   "kesinlik": "yil",
   "ic_not": "Britannica tarihi (629) mevcut MS1 kaydından devralındı; Xin Tang shu soy kütüğünü verir ama taç giyme yılı yazmaz. TDV «Tibet»: «VII. yüzyılda Srong Btsan Sgam Po adında yetenekli bir kral … başşehir Lhasa kuruldu» (yıl vermez). Çelişki: iskelet 627 / tubo künyesi 618."
@@ -18127,7 +18127,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "ata-pueblo"
   ],
   "d": "NPS'ye göre Chaco halkının kültürel çiçeklenmesi 800'lerin ortasında başladı; 800'lerin orta ve son bölümünde Pueblo Bonito, Una Vida ve Peñasco Blanco büyük evleri inşa edildi.",
-  "kaynak": "NPS, Chaco Culture NHP, History & Culture, https://www.nps.gov/chcu/learn/historyculture/index.htm (WebFetch ile okundu) | «During the middle and late 800s, the great houses of Pueblo Bonito, Una Vida, and Peñasco Blanco were constructed» · «The cultural flowering of the Chacoan people began in the mid 800s and lasted more than 300 years.»",
+  "kaynak": "NPS, Chaco Culture NHP, History & Culture, https://www.nps.gov/chcu/learn/historyculture/index.htm | «During the middle and late 800s, the great houses of Pueblo Bonito, Una Vida, and Peñasco Blanco were constructed» · «The cultural flowering of the Chacoan people began in the mid 800s and lasted more than 300 years.»", "ic_not_kaynak":"(WebFetch ile okundu)",
   "gun": "800'lerin orta ve son bölümü",
   "kesinlik": "yuzyil",
   "yer": "Pueblo Bonito",

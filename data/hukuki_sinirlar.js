@@ -184,7 +184,7 @@ window.HUKUKI_SINIRLAR = [
   nokta_atamalari: [
     { ad: "Muhammere", lat: 30.4392, lon: 48.1664, taraf: "kacar", kaynak: "data/yerlesimler.js — MEVCUT nokta" },
     { ad: "Abadan (ada)", lat: null, lon: null, taraf: "kacar",
-      kaynak: "TDV/envanter: 'Muhammere limanı ve karşısındaki Abadan adası dâhil' Kaçarlar'a — koordinat bu turda da ARANMADI, çizilmez" },
+      kaynak: "TDV/envanter: 'Muhammere limanı ve karşısındaki Abadan adası dâhil' Kaçarlar'a", ic_not_kaynak:"koordinat bu turda da ARANMADI, çizilmez" },
     { ad: "Basra", lat: 30.508, lon: 47.783, taraf: "osmanli", kaynak: "data/yerlesimler.js — MEVCUT nokta" }
   ],
 
@@ -245,9 +245,9 @@ window.HUKUKI_SINIRLAR = [
     tur: "nokta-kumesi",
     nokta_atamalari: [
       { ad: "Suçava (Suceava)", lat: 47.633, lon: 26.250, taraf: "osmanli",
-        kaynak: "TDV karlofca: Suçeva ... Osmanlılar geri aldı; koordinat data/yerlesimler.js:444'ten (KITA 30 bu turda tamamladı, uydurulmadı)" },
+        kaynak: "TDV karlofca: Suçeva ... Osmanlılar geri aldı", ic_not_kaynak:"(KITA 30 bu turda tamamladı, uydurulmadı) | koordinat data/yerlesimler.js:444'ten" },
       { ad: "Bar (Podolya)", lat: 49.078, lon: 28.260, taraf: "lehistan",
-        kaynak: "TDV karlofca: \"Podolya boşaltıldı\"; koordinat data/yerlesimler.js:1341'den (KITA 30 bu turda tamamladı)" },
+        kaynak: "TDV karlofca: \"Podolya boşaltıldı\"", ic_not_kaynak:"(KITA 30 bu turda tamamladı) | koordinat data/yerlesimler.js:1341'den" },
       { ad: "Kamaniçe", lat: null, lon: null, taraf: "belirsiz",
         kaynak: "TDV karlofca: \"Kamaniçe Kalesi yıkıldı\" — atlasta var mı bu turda da TARANMADI, çizilmez" },
       { ad: "Roman", lat: null, lon: null, taraf: "osmanli",
@@ -281,9 +281,9 @@ window.HUKUKI_SINIRLAR = [
     tur: "nokta-kumesi",
     nokta_atamalari: [
       { ad: "Ayamavra (Lefkada)", lat: 38.716, lon: 20.643, taraf: "venedik",
-        kaynak: "TDV karlofca; koordinat data/yerlesimler.js:1357'den (KITA 30 bu turda tamamladı)" },
+        kaynak: "TDV karlofca", ic_not_kaynak:"(KITA 30 bu turda tamamladı) | koordinat data/yerlesimler.js:1357'den" },
       { ad: "Trebinye", lat: 42.711, lon: 18.344, taraf: "venedik",
-        kaynak: "TDV karlofca; koordinat data/yerlesimler_seyrek.js:263'ten (KITA 30 bu turda tamamladı)" },
+        kaynak: "TDV karlofca", ic_not_kaynak:"(KITA 30 bu turda tamamladı) | koordinat data/yerlesimler_seyrek.js:263'ten" },
       { ad: "Kataro (Kotor)", lat: null, lon: null, taraf: "venedik",
         kaynak: "TDV karlofca — atlasta var mı bu turda da TARANMADI, çizilmez" },
       { ad: "Korent kıyısı", lat: null, lon: null, taraf: "venedik",
@@ -379,7 +379,7 @@ window.HUKUKI_SINIRLAR = [
       { lon: 19.3716, lat: 44.9139 },
       { lon: 19.3975, lat: 44.9235 },
       { lon: 19.3706, lat: 44.9411, ad: "Bosut'un Sava'ya döküldüğü yer (Bosut köyü, Sırbistan)",
-        kaynak: "Wikipedia 'Bosut' (nehir maddesi), 44°56′28″N 19°22′14″E — KITA 30 bu turda doğruladı", dogrulanmadi: false }
+        kaynak: "Wikipedia 'Bosut' (nehir maddesi), 44°56′28″N 19°22′14″E", ic_not_kaynak:"KITA 30 bu turda doğruladı", dogrulanmadi: false }
     ]
   },
   gereken_cografya: [
@@ -434,9 +434,9 @@ window.HUKUKI_SINIRLAR = [
     tur: "nokta-kumesi",
     nokta_atamalari: [
       { ad: "Kostayniça (Kostajnica)", lat: 45.183, lon: 16.683, taraf: "habsburg",
-        kaynak: "Karlofça birincil metni: \"Castanoviz...remain in the Power of the Emperor of the Romans\" — data/yerlesimler_ek29.js'te GERÇEK nokta" },
+        kaynak: "Karlofça birincil metni: \"Castanoviz...remain in the Power of the Emperor of the Romans\"", ic_not_kaynak:"data/yerlesimler_ek29.js'te GERÇEK nokta" },
       { ad: "Bosna Novi'si (Bosanski Novi)", lat: 45.048, lon: 16.377, taraf: "osmanli",
-        kaynak: "Karlofça birincil metni: \"...Novi...shall be drawn out...left entirely free\" — data/yerlesimler_ek29.js'te GERÇEK nokta (d: OSMANLI)",
+        kaynak: "Karlofça birincil metni: \"...Novi...shall be drawn out...left entirely free\"", ic_not_kaynak:"data/yerlesimler_ek29.js'te GERÇEK nokta (d: OSMANLI)",
         taraf_notu: "DÜZELTME 14 Ekim 2026 (KARARLAR-1014 m.48, 0072/H-0003): eski taraf 'habsburg' kendi alıntısıyla çelişiyordu — metin Novi'deki imparatorluk garnizonunun ÇEKİLDİĞİNİ söyler, yer Osmanlı'da kalır" }
     ]
   },

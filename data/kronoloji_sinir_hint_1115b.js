@@ -60,7 +60,7 @@ window.KRONOLOJI_SINIR_HINT_1115B = [
   yer_id:"Koç Bihar (Cooch Behar)", yer:"Koç Bihar (Cooch Behar)", gun:"1949",
   d:"Şirket'in 1773'ten beri tâbisi olan Koch Bihar prensliği 1949'da Hindistan Birliği'ne katıldı.",
   ic_not_gun:"[yalnız yıl teyitli; gün teyitsiz] koch-bihar künyesi t=1949-01-01: gün (12 Eylül / 28 Ağustos 1949 anlaşma) hakemli kaynakla doğrulanamadı (V. P. Menon 1956 okunamadı).",
-  kaynak:"koch-bihar künyesi (devletler.js) t=1949 · IGI X (1908) «Cooch Behar State» s.382 (tâbilik: antlaşma 5 Nisan 1773)", sinif:"D" },
+  kaynak:"koch-bihar künyesi t=1949 · IGI X (1908) «Cooch Behar State» s.382 (tâbilik: antlaşma 5 Nisan 1773)", ic_not_kaynak:"(devletler.js)", sinif:"D" },
 
 { kimlik:"m-007620", t:"1279-01-01", devlet:"tripura-manikya", taraflar:["tripura-manikya"],
   b:"Raca Ratnapha'ya Gaur kralınca «Manikhya» unvanı verildi: Hill Tippera (Tripura) krallığının ilk kaynaklı tanığı (Agartala bölgesi).",

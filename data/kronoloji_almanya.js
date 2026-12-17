@@ -169,7 +169,7 @@ window.KRONOLOJI_ALMANYA = [
 { kimlik:"m-010729", odak_yer:["Worms","Wartburg"], t:"1521-04-18", devlet:"almanya", b:"Luther'in Worms Diyeti'nde tezlerini geri almayı reddetmesi", tur:"din", onem:5, dunya:4, kapsam:"ic", yer_id:"", kapsam_genis:true,
   etiket:["din","siyaset","kutsal-roma","konu-siyasi","konu-din"],
   d:"İmparator V. Karl'ın huzuruna çıkarılan Luther, öğretilerini geri çekmeyi reddetti; İmparator bir ay sonra (25 Mayıs) çıkardığı Worms Fermanı ile onu aforozlu ve fermana muhalif ilan etti. Ferman uygulanamadı — Saksonya Elektörü Bilge Friedrich, Luther'i Wartburg Kalesi'nde saklayarak korudu.",
-  kaynak:"Whaley, Germany and the Holy Roman Empire I — Worms Diyeti 17-18 Nisan 1521, Worms Fermanı 25 Mayıs 1521. Worms yerleşim kaydı yok, yer_id boş · UMIT-1115 ALMANYA hakemli karar (t 1521-04-17 → 1521-04-18): 17 Nisan'da Luther yalnız yazılarını tanıdı ve düşünme süresi istedi; reddetme ertesi gün. ADB «Luther, Martin» (de.wikisource.org/wiki/ADB:Luther,_Martin, okundu): «Tags darauf erklärte er in einer längeren Rede, daß er weder diejenigen seiner Bücher widerrufen könne…» (17. günü sonrası); MKL1888 «Luther» (de.wikisource.org/wiki/MKL1888:Luther, okundu): «zweimaliges Erscheinen vor dem Reichstag, 17. und 18. April, endigend mit mutiger Ablehnung des geforderten Widerrufs» (ret ikinci görünüşte). Reichstagsakten tam metni okunamadı." },
+  kaynak:"Whaley, Germany and the Holy Roman Empire I — Worms Diyeti 17-18 Nisan 1521, Worms Fermanı 25 Mayıs 1521. Worms yerleşim kaydı yok, yer_id boş; reddetme ertesi gün. ADB «Luther, Martin» (de.wikisource.org/wiki/ADB:Luther,_Martin, okundu): «Tags darauf erklärte er in einer längeren Rede, daß er weder diejenigen seiner Bücher widerrufen könne…» (17. günü sonrası); MKL1888 «Luther» (de.wikisource.org/wiki/MKL1888:Luther, okundu): «zweimaliges Erscheinen vor dem Reichstag, 17. und 18. April, endigend mit mutiger Ablehnung des geforderten Widerrufs» (ret ikinci görünüşte). Reichstagsakten tam metni okunamadı.", ic_not_kaynak:"UMIT-1115 ALMANYA hakemli karar (t 1521-04-17 → 1521-04-18): 17 Nisan'da Luther yalnız yazılarını tanıdı ve düşünme süresi istedi" },
 
 { kimlik:"m-010756", odak_yer:["Wartburg","Wittenberg"], t:"1522-09-21", devlet:"saksonya", b:"Luther'in Yeni Ahit'i Almancaya çevirmesi", tur:"kultur", onem:4, dunya:2, kapsam:"ic", yer_id:"", kapsam_genis:true,
   etiket:["kultur","din","saksonya","konu-din","konu-kultur"],
@@ -563,7 +563,7 @@ window.KRONOLOJI_ALMANYA = [
 { kimlik:"m-016163", t:"1878-07-13", devlet:"almanya", b:"Berlin Kongresi'nde 'dürüst simsar' rolü", tur:"diplomasi", onem:3, dunya:4, kapsam:"dis", yer_id:"Berlin",
   etiket:["diplomasi","alman-imparatorlugu","konu-diplomasi"],
   d:"Bismarck'ın ev sahipliğinde toplanan Berlin Kongresi, San Stefano Antlaşması'nı revize ederek Osmanlı Balkanları'nın haritasını yeniden çizdi. Bismarck kendini \"dürüst simsar\" (ehrlicher Makler) olarak sundu; kongrenin Almanya'ya doğrudan toprak kazancı yoktu, ama Berlin'i Avrupa diplomasisinin merkezine taşıdı.",
-  kaynak:"TDV `berlin-antlasmasi`: 13 Temmuz 1878 tarihli antlaşma; dunya değeri kronoloji_habsburg.js'teki aynı tarihli maddeyle (dunya:4) HİZALANDI, kusur önlendi" },
+  kaynak:"TDV `berlin-antlasmasi`: 13 Temmuz 1878 tarihli antlaşma", ic_not_kaynak:"dunya değeri kronoloji_habsburg.js'teki aynı tarihli maddeyle (dunya:4) HİZALANDI, kusur önlendi" },
 
 { kimlik:"m-016176", odak_yer:["Berlin"], t:"1878-10-19", devlet:"almanya", b:"Sosyalistlere Karşı Yasa (Sozialistengesetz)", tur:"kanun", onem:4, dunya:2, kapsam:"ic", yer_id:"", kapsam_genis:true,
   etiket:["siyaset","kanun","alman-imparatorlugu","konu-siyasi","konu-hukuk"],
@@ -598,7 +598,7 @@ window.KRONOLOJI_ALMANYA = [
 { kimlik:"m-016383", t:"1889-01-01", devlet:"almanya", b:"II. Wilhelm'in İstanbul ziyareti", tur:"diplomasi", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["diplomasi","siyaset","alman-imparatorlugu","konu-siyasi","konu-diplomasi"],
   d:"Tahta çıkışından altı ay sonra II. Sultan Abdülhamid'i ziyaret eden II. Wilhelm, bir Avrupa hükümdarının Osmanlı başkentine yaptığı ilk resmî ziyaretlerden birini gerçekleştirdi. Ziyaret, sonraki otuz yılın Alman-Osmanlı yakınlaşmasının açılış sahnesiydi.",
-  kaynak:"TDV `almanya`: 1889 II. Wilhelm'in İstanbul ziyareti gerçekleşti — okundu, gün belirtilmedi; devletler.js `almanya` künyesindeki 1889-01-01 tarihiyle HİZALANDI", yer_id:"İstanbul" },
+  kaynak:"TDV `almanya`: 1889 II. Wilhelm'in İstanbul ziyareti gerçekleşti — okundu, gün belirtilmedi", ic_not_kaynak:"devletler.js `almanya` künyesindeki 1889-01-01 tarihiyle HİZALANDI", yer_id:"İstanbul" },
 
 { kimlik:"m-016402", odak_yer:["Berlin"], t:"1889-06-22", devlet:"almanya", b:"Yaşlılık ve Malullük Sigortası Yasası", tur:"reform", onem:4, dunya:3, kapsam:"ic", yer_id:"", kapsam_genis:true,
   etiket:["sosyal","kanun","alman-imparatorlugu","konu-islahat","konu-sosyal","konu-hukuk"],
@@ -657,7 +657,7 @@ window.KRONOLOJI_ALMANYA = [
 { kimlik:"m-016958", t:"1914-08-02", devlet:"almanya", b:"Osmanlı-Alman gizli ittifak antlaşması", tur:"ittifak", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["ittifak","diplomasi","alman-imparatorlugu","konu-diplomasi"],
   d:"Sırbistan'a savaş ilanından beş gün sonra, Osmanlı Devleti ile Almanya arasında savunma amaçlı gizli bir ittifak antlaşması imzalandı. Antlaşma, Osmanlı'nın üç ay sonra Almanya'nın yanında savaşa girmesinin hukukî temelini oluşturdu.",
-  kaynak:"TDV `almanya`: \"2 Ağustos 1914’te iki devlet arasında imzalanan gizli bir antlaşma ile Osmanlı Devleti savaşa girdi.\" — okundu; devletler.js `almanya` künyesindeki 1914-08-02 tarihiyle BİREBİR örtüşüyor", yer_id:"İstanbul" },
+  kaynak:"TDV `almanya`: \"2 Ağustos 1914’te iki devlet arasında imzalanan gizli bir antlaşma ile Osmanlı Devleti savaşa girdi.\" — okundu", ic_not_kaynak:"devletler.js `almanya` künyesindeki 1914-08-02 tarihiyle BİREBİR örtüşüyor", yer_id:"İstanbul" },
 
 { kimlik:"m-016966", odak_yer:["Liège","Brüksel","Aachen"], t:"1914-08-04", devlet:"almanya", b:"Almanya'nın Belçika'yı işgali ve İngiltere'nin savaş ilanı", tur:"savas", onem:5, dunya:5, kapsam:"dis", yer_id:"",
   etiket:["askeri","siyaset","alman-imparatorlugu","konu-askeri","konu-siyasi"],

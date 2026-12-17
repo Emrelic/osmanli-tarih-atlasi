@@ -86,7 +86,7 @@ window.KRONOLOJI_HOLLANDA = [
 { kimlik:"m-011779", t:"1588-08-08", b:"İspanyol Armadası'nın bozgunu", tur:"savas", onem:4, dunya:5, ic_not_dunya:"KRON-BOLGE-1110 (Emre, 10 Kasım 2026, öneri listesi onayı): 4→5 — Armada — Atlantik deniz gücünün İspanya'dan İngiltere/Hollanda'ya kayışı", kapsam:"dis", etiket:["askeri","konu-askeri"], yer_id:"", odak_yer:["Calais","Dover"],
   gun:"8 Ağustos 1588 Gregoryen (Gravelines; İngiliz takviminde 29 Temmuz)",
   d:"Manş'ta dağıtılan Armada, İspanya'nın Hollanda isyanını denizden boğma planını sona erdirdi. Cumhuriyet için bu, hayatta kalma ile yok olma arasındaki eşiktir.",
-  kaynak:"depo `data/kronoloji_ispanya.js:375` (İSPANYA KRONOLOJİ oturumu) — `dunya:4` oradan devralındı, mükerrer değil Hollanda tarafı" },
+  kaynak:"depo `data/kronoloji_ispanya.js:375` — `dunya:4` oradan devralındı, mükerrer değil Hollanda tarafı", ic_not_kaynak:"(İSPANYA KRONOLOJİ oturumu)" },
 
 { kimlik:"m-011991", t:"1602-03-20", b:"VOC'nin kurulması — dünyanın ilk anonim şirketi", tur:"ekonomi", onem:5, dunya:5, kapsam:"dis", etiket:["ekonomi","teknoloji","konu-bilim","konu-ekonomi"], yer_id:"Amsterdam",
   gun:"20 Mart 1602 Gregoryen",
@@ -110,7 +110,7 @@ window.KRONOLOJI_HOLLANDA = [
 { kimlik:"m-012083", t:"1609-04-09", b:"On İki Yıllık Ateşkes — fiilî bağımsızlığın tanınması", tur:"antlasma", onem:5, dunya:3, kapsam:"dis", etiket:["antlasma","diplomasi","konu-diplomasi"], yer_id:"Anvers (Antwerpen)",
   gun:"9 Nisan 1609 Gregoryen",
   d:"İspanya, isyancılarla ateşkes imzalayarak Birleşik Provinsler'i fiilen muhatap kabul etti. Bu on iki yıl, cumhuriyetin ticaretini, donanmasını ve kurumlarını savaşsız kurduğu dönemdir — Altın Çağ'ın kuluçkası.",
-  kaynak:"TDV `hollanda` (gövdesi okundu): \"İspanya'nın Hollandalı isyancılarla mütareke imzalamasından (1609) sonra Osmanlılar Felemenk Cumhuriyeti ile ittifak yapmanın gerekliliğini anladılar\" · `dunya:3` ateşkesin SONU ile aynı (`ispanya.js:414`) · Dikkat: GÜN DOĞRULANMADI" },
+  kaynak:"TDV `hollanda` (gövdesi okundu): \"İspanya'nın Hollandalı isyancılarla mütareke imzalamasından (1609) sonra Osmanlılar Felemenk Cumhuriyeti ile ittifak yapmanın gerekliliğini anladılar\" · Dikkat: GÜN DOĞRULANMADI", ic_not_kaynak:"(`ispanya.js:414`) | `dunya:3` ateşkesin SONU ile aynı" },
 
 { kimlik:"m-012079", t:"1609-01-01", b:"Grotius'un Mare Liberum'u — denizlerin serbestliği", tur:"kultur", onem:4, dunya:4, ic_not_dunya:"KRON-DUNYA-BOLGE-1109: 5→4 — fikrî eser — 4", kapsam:"ic", etiket:["bilim","kultur","ekonomi","konu-bilim","konu-ekonomi","konu-kultur"], yer_id:"", odak_yer:["Rotterdam","Amsterdam"],
   gun:"1609 (Leiden, Elzevier)", ic_not_gun:"1609 (Leiden, Elzevier; kaynak ay/gün vermez — önceki 1 Kasım kaynaksızdı)",
@@ -188,7 +188,7 @@ window.KRONOLOJI_HOLLANDA = [
 { kimlik:"m-012513", t:"1648-10-24", b:"Vestfalya Barışı — Avrupa düzeninde cumhuriyetin yeri", tur:"antlasma", onem:4, dunya:5, kapsam:"dis", etiket:["antlasma","diplomasi","konu-diplomasi"], yer_id:"Münster",
   gun:"24 Ekim 1648 Gregoryen",
   d:"Genel barışla Birleşik Provinsler, İmparatorluk'tan ayrılmış egemen bir devlet olarak Avrupa sistemine girdi. Bir tüccar cumhuriyeti, kral hanedanlarının kurduğu düzende eşit taraf sayıldı.",
-  kaynak:"depo `data/kronoloji_habsburg.js` (aynı çalışma) — `dunya:5`, daha önce ilan edilen değerle birebir", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Okundu: 'Done, pass'd and concluded at Munster in Westphalia, the 24th Day of October, 1648.' Atlas günü (1648-10-24) ile uyumlu. Tek okunmuş kaynak; çift teyit yok." },
+  kaynak:"depo `data/kronoloji_habsburg.js` (aynı çalışma)", ic_not_kaynak:"`dunya:5`, daha önce ilan edilen değerle birebir", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Okundu: 'Done, pass'd and concluded at Munster in Westphalia, the 24th Day of October, 1648.' Atlas günü (1648-10-24) ile uyumlu. Tek okunmuş kaynak; çift teyit yok." },
 
 { kimlik:"m-012546", t:"1652-04-06", b:"Kap kolonisinin kurulması", tur:"kurulus", onem:4, dunya:3, kapsam:"dis", etiket:["toprak-kazanc","ekonomi","konu-askeri","konu-siyasi","konu-ekonomi"], yer_id:"Kap (Cape Town)",
   gun:"6 Nisan 1652 Gregoryen",
