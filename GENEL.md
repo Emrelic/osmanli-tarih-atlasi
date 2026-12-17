@@ -80,3 +80,10 @@ Haftalık kullanım %5; bugünün tavanı %25. main: b614356fb (koşu inişi + P
 - Arşivlenemedi (Remote Control bağlı; Emre kenar çubuğundan): MACAIR 11, 14, 14-B, 15, 15-B, MAC KAYNAK OKUMA 16.
 - MAC yerel yarım: kunye-zinciri-1216 (1 commit itilmedi) · devlet-kart-mac1/mac2 (4'er commit'siz dosya) · kosu-inis-1206 (534 commit'siz) · iki koşu 'agac' klasörü. Hiçbiri silinmedi.
 - Borç defterine bu devirde satır yazılmadı (bu worktree main'in gerisinde); açık maddeler burada.
+
+## 17.12 öğleden sonra — Emre: HAVVA ve EMRELIC emekli edilmez, günlük tavana (%25; ölçüm %6) kadar çalışılır
+- Hedef: 22:00 koşusuna malzeme. Dal teslimi 19:00 (KASA'ya), KASA 21:30'da main durumunu yazar.
+- EMRELIC: 13 elle sınır hattı (B-EMRELIC-1217-3), sonra HAT-EKSIK listesi.
+- HAVVA: HAKEM-DEGISTIR listesi, post-it #226/#229/#235, D-IRAN-1213 / D-MISIR-1214 (mesaide hafif).
+- UMIT: 6 parti sürüyor. KASA: P10/P11, sonra yeni dallar.
+- Ek okuma taraması bu dalgaya alınmadı (verim 4/32, ~600 bin token; koşuya değmiyor).
