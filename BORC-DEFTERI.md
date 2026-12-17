@@ -1564,3 +1564,9 @@ Bulut oturumunda WebFetch/curl islamansiklopedisi.org.tr, archive.org, dergipark
 - **D-KASA-BOSLUK1945-1217** (KASA, 17.12.2026): data/d_sinirlar_bosluk_1945.js (1 hat, Habeşistan-İngiliz Somalisi) main'e alınmadı: index.html'e bağlı değil (denetle_yayin yetim dosya), ince ölçüt verisiyle sınanmadı. Dosya origin/mac-hat-1920-1216 dalında; TSV main'de.
 - **D-KASA-HARITA-1217** (KASA, 17.12.2026): (a) postit-213-b @206e1aca9 main'e alınmadı: Roma dönemleri 395 sonrası zincirsiz (denetle 1b 47 boşluk, 5). (b) postit-230: Çölemerik (Hakkâri) için kur:1349 öncesine eklenen ukayli/buyuk-selcuklu dönemleri alınmadı; önce kur: kaynakla geri çekilmeli.
 - **D-KASA-HARITA-1217 (c)** (KASA): postit-230'un Birecik dönem değişikliği alınmadı (1087-1096 arası sahipsiz boşluk bırakıyordu); post-it #230 oturumu tamamlamalı.
+
+## Post-it #265 (Ceyhun havzası boyasız, 2000) — 18 Aralık 2026 (yazma makinesi oturumu)
+
+- **gece kararı: B-265-1:** bit:1281 ile ömrü biten 7 sahipsiz nokta (Bactria, Tirmiz, Soğd, Yahudiyye/Maymana, Bagram, Kunduz, Tohâristân) sahiplik iddiası taşımayan `__BOSLUK__` dönemiyle (1281→2000) "devredilir" yapıldı; peteklerini komşular alır. Haritada MAC koşusundan sonra görünür. denetle KOŞMADI (KASA kapısı).
+- **B-265-2 (motor, Emre kararı):** aynı sınıfta dünya genelinde 694 nokta var (bit ≤ 2000, sahipsiz; kaçı delik açıyor ÖLÇÜLMEDİ). Kalıcı çare: `uret_petek.py` devir_kumesi'nde bit ≤ gün ise sahiplik aranmadan devret (ya da koşuda MOTOR_MO_SINIR=9999-12-31 etkin olduğunu doğrula; 16.12 koşusunun bayrakları ÖLÇÜLMEDİ). Motor dosyasına dokunulmadı.
+- **B-265-3 (veri, denenmedi):** yaşayan şehirler Meymene, Kunduz, Bagram'ın kendi 1281-2000 zinciri ve kuzey Afganistan'ın eksik noktaları (Mezâr-ı Şerîf, Şibirgan, Andhoy) kaynakla yazılmalı. O zamana dek bu yerlerin toprağı en yakın komşulara paylaşılır (Meymene peteğinin bir kısmı Türkmenistan'a geçebilir; ölçülmedi). Kaynak araştırması YAPILMADI.
