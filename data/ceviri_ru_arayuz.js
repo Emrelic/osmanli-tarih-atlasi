@@ -1404,6 +1404,7 @@ Ceviri.ekle("ru","arayuz",{
 "MÖ # civarı (II. Amenhotep'in #. yılı)":["около # до н. э. (#-й год Аменхотепа II)", "e2974e12"],
 "MÖ # civarı (II. Psamtik'in #. yılı)":["около # до н. э. (#-й год Псамметиха II)", "76691b6e"],
 "MÖ # civarı (II. Ramses'in #. yılı)":["около # до н. э. (#-й год Рамсеса II)", "31ce1e9a"],
+"MÖ # civarı (Livius; Herodotos geleneği daha erken)":["ок. # г. до н. э. (Ливий; традиция Геродота более ранняя)", "4bcd01c0"],
 "MÖ # civarı (Merenre / II. Pepi)":["около # до н. э. (Меренра / Пепи II)", "68fedb02"],
 "MÖ # civarı (Merneptah'ın #. yılı)":["около # до н. э. (#-й год Мернептаха)", "f6664a75"],
 "MÖ # civarı (MÖ #. yy sonu)":["около # до н. э. (конец #-го века до н. э.)", "c4d0fc27"],

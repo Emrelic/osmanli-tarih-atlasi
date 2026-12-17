@@ -1379,6 +1379,7 @@ Ceviri.ekle("fa","arayuz",{
 "MÖ # civarı (II. Amenhotep'in #. yılı)":["حدود # پیش از میلاد (سال # آمنحوتپ دوم)", "e2974e12"],
 "MÖ # civarı (II. Psamtik'in #. yılı)":["حدود # پیش از میلاد (سال # پسماتیک دوم)", "76691b6e"],
 "MÖ # civarı (II. Ramses'in #. yılı)":["حدود # پیش از میلاد (سال # رامسس دوم)", "31ce1e9a"],
+"MÖ # civarı (Livius; Herodotos geleneği daha erken)":["حدود # پ.م (لیویوس؛ روایت هرودوت کهن‌تر است)", "4bcd01c0"],
 "MÖ # civarı (Merenre / II. Pepi)":["حدود # پیش از میلاد (مرنره / پپی دوم)", "68fedb02"],
 "MÖ # civarı (Merneptah'ın #. yılı)":["حدود # پیش از میلاد (سال # مرنپتاح)", "f6664a75"],
 "MÖ # civarı (MÖ #. yy sonu)":["حدود # پیش از میلاد (پایان سدهٔ # پیش از میلاد)", "c4d0fc27"],

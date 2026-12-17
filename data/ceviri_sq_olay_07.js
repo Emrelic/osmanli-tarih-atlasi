@@ -1,6 +1,9 @@
 /* ÇEVİRİ sq · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("sq","olay",{
+"OLAYLAR_T5_1000A:1054-01-01:0":{"b": ["Maraga hyri nën sundimin selxhuk", "c011cac9"], "d": ["Maraga, në duart e Revvadidëve, hyri nën sundimin selxhuk me fushatën e Tugrul Beut në Azerbajxhan.", "2ff74d2d"]},
+"OLAYLAR_T5_1000A:1055-12-18:0":{"b": ["Tugrul Beu hyri në Bagdad", "38af55c2"], "d": ["Tugrul Beu, që erdhi në Bagdad me ftesën e kalifit Kaim-Bi-emrillah, i dha fund sundimit buvejhid.", "f7f905d1"]},
+"OLAYLAR_T5_1000A:1056-01-01:0":{"b": ["Mosuli kaloi në duart e selxhukëve", "20b8da93"], "d": ["Mosuli, bashkë me Irakun, u kaloi selxhukëve; megjithë pushtimin e shkurtër nga Besasiri, mbeti katër vjet në duart selxhuke.", "a55cff1d"]},
 "OLAYLAR_T5_1000A:1061-01-01:0":{"b": ["Mosuli sërish te ukajlidët", "8b7c0603"], "d": ["Mosuli hyri sërish nën sundimin ukajlid në 1061; edhe pas pushtimit selxhuk të 1084, Melikshahu ia ktheu qytetin emirit ukajlid.", "71824a2b"]},
 "OLAYLAR_T5_1000A:1064-01-01:0":{"b": ["Alparslani i dha fund shahllëkut të Nahçivanit", "5620360e"], "d": ["Alparslani, që mundi Revvadidët, e zhduku shahllëkun e Nahçivanit të themeluar nga dulefidët.", "f9fd7d73"]},
 "OLAYLAR_T5_1000A:1071-01-01:0":{"b": ["Emir Saltuku pushtoi Erzurumin", "f52c09dd"], "d": ["Pas Malazgirtit, Alparslani ia dha si ikta Emir Saltukut rrethinat e Erzurumit; Saltuku po atë vit mori qytetin dhe u themelua Bejliku Saltukid (sipas Yinanç-it në 1080).", "505fcc25"]},

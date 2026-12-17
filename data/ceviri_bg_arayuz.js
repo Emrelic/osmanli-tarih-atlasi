@@ -1370,6 +1370,7 @@ Ceviri.ekle("bg","arayuz",{
 "MÖ # civarı (II. Amenhotep'in #. yılı)":["около # пр. Хр. (#-а година на Аменхотеп II)", "e2974e12"],
 "MÖ # civarı (II. Psamtik'in #. yılı)":["около # пр. Хр. (#-а година на Псамтик II)", "76691b6e"],
 "MÖ # civarı (II. Ramses'in #. yılı)":["около # пр. Хр. (#-а година на Рамзес II)", "31ce1e9a"],
+"MÖ # civarı (Livius; Herodotos geleneği daha erken)":["ок. # г. пр.н.е. (Ливий; Херодотовата традиция е по-ранна)", "4bcd01c0"],
 "MÖ # civarı (Merenre / II. Pepi)":["около # пр. Хр. (Меренра / Пепи II)", "68fedb02"],
 "MÖ # civarı (Merneptah'ın #. yılı)":["около # пр. Хр. (#-а година на Мернептах)", "f6664a75"],
 "MÖ # civarı (MÖ #. yy sonu)":["около # пр. Хр. (края на # в. пр. Хр.)", "c4d0fc27"],

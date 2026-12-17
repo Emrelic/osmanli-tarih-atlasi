@@ -1,6 +1,7 @@
 /* ÇEVİRİ es · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("es","olay",{
+"OLAYLAR_GEZGINLER:1642-08-14:0":{"b": ["Tasman parte de Batavia en busca del Continente Austral", "153390ef"], "d": ["Por encargo del gobernador general de la VOC Van Diemen, Tasman salió de Batavia con los barcos Heemskerck y Zeehaen para buscar el continente desconocido del sur.", "2bd6e638"]},
 "OLAYLAR_GEZGINLER:1642-11-24:0":{"b": ["Tasman avista Van Diemen's Land (Tasmania)", "24083eff"], "d": ["El 24 de noviembre de 1642 se avistó la costa occidental; el 1 de diciembre se ancló en la bahía de Frederik Hendrik. Este es el primer avistamiento europeo de Tasmania.", "13b9921a"]},
 "OLAYLAR_GEZGINLER:1642-12-13:0":{"b": ["Tasman avista Nueva Zelanda (Staten Landt)", "461123bc"], "d": ["El 13 de diciembre de 1642 se avistó una costa elevada; el 18 de diciembre, en Moordenaar's Bay, estalló un enfrentamiento con los maoríes (murieron cuatro holandeses). Tasman llamó a la región «Staten Landt».", "3bba4b04"]},
 "OLAYLAR_GEZGINLER:1643-01-21:0":{"b": ["Tasman se aprovisiona en la isla Ámsterdam, en Tonga", "0007d495"], "d": ["Tasman, que desde el norte de Nueva Zelanda se hizo a la mar hacia el Pacífico, llegó el 21 de enero de 1643 a Tongatapu (Ámsterdam) y tomó provisiones.", "65f7fe2f"]},

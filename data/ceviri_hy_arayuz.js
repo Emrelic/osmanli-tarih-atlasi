@@ -1351,6 +1351,7 @@ Ceviri.ekle("hy","arayuz",{
 "MÖ # civarı (II. Amenhotep'in #. yılı)":["մ.թ.ա. #-ի մոտ (Ամենհոտեպ II-ի #-րդ տարին)", "e2974e12"],
 "MÖ # civarı (II. Psamtik'in #. yılı)":["մ.թ.ա. #-ի մոտ (Պսամետիքոս II-ի #-րդ տարին)", "76691b6e"],
 "MÖ # civarı (II. Ramses'in #. yılı)":["մ.թ.ա. #-ի մոտ (Ռամսես II-ի #-րդ տարին)", "31ce1e9a"],
+"MÖ # civarı (Livius; Herodotos geleneği daha erken)":["մ.թ.ա. մոտ # թ. (Լիվիոս. Հերոդոտոսի ավանդույթն ավելի վաղ է)", "4bcd01c0"],
 "MÖ # civarı (Merenre / II. Pepi)":["մ.թ.ա. #-ի մոտ (Մերենրա / Պեպի II)", "68fedb02"],
 "MÖ # civarı (Merneptah'ın #. yılı)":["մ.թ.ա. #-ի մոտ (Մերնեպտահի #-րդ տարին)", "f6664a75"],
 "MÖ # civarı (MÖ #. yy sonu)":["մ.թ.ա. #-ի մոտ (մ.թ.ա. #-րդ դարի վերջ)", "c4d0fc27"],

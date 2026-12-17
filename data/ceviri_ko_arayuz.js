@@ -1348,6 +1348,7 @@ Ceviri.ekle("ko","arayuz",{
 "MÖ # civarı (II. Amenhotep'in #. yılı)":["기원전 #년경 (아멘호테프 2세 #년)", "e2974e12"],
 "MÖ # civarı (II. Psamtik'in #. yılı)":["기원전 #년경 (프삼티크 2세 #년)", "76691b6e"],
 "MÖ # civarı (II. Ramses'in #. yılı)":["기원전 #년경 (람세스 2세 #년)", "31ce1e9a"],
+"MÖ # civarı (Livius; Herodotos geleneği daha erken)":["기원전 #년경(리비우스. 헤로도토스 전승은 더 이르다)", "4bcd01c0"],
 "MÖ # civarı (Merenre / II. Pepi)":["기원전 #년경 (메렌레 / 페피 2세)", "68fedb02"],
 "MÖ # civarı (Merneptah'ın #. yılı)":["기원전 #년경 (메르넵타 #년)", "f6664a75"],
 "MÖ # civarı (MÖ #. yy sonu)":["기원전 #년경 (기원전 #세기 말)", "c4d0fc27"],

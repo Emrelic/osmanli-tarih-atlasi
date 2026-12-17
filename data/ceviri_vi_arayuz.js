@@ -1351,6 +1351,7 @@ Ceviri.ekle("vi","arayuz",{
 "MÖ # civarı (II. Amenhotep'in #. yılı)":["khoảng # TCN (năm trị vì thứ # của Amenhotep II)", "e2974e12"],
 "MÖ # civarı (II. Psamtik'in #. yılı)":["khoảng # TCN (năm trị vì thứ # của Psamtik II)", "76691b6e"],
 "MÖ # civarı (II. Ramses'in #. yılı)":["khoảng # TCN (năm trị vì thứ # của Ramesses II)", "31ce1e9a"],
+"MÖ # civarı (Livius; Herodotos geleneği daha erken)":["khoảng năm # TCN (Livius; truyền thống Herodotos sớm hơn)", "4bcd01c0"],
 "MÖ # civarı (Merenre / II. Pepi)":["khoảng # TCN (Merenre / Pepi II)", "68fedb02"],
 "MÖ # civarı (Merneptah'ın #. yılı)":["khoảng # TCN (năm trị vì thứ # của Merneptah)", "f6664a75"],
 "MÖ # civarı (MÖ #. yy sonu)":["khoảng # TCN (cuối thế kỷ # TCN)", "c4d0fc27"],

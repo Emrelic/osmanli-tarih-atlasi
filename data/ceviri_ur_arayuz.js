@@ -1377,6 +1377,7 @@ Ceviri.ekle("ur","arayuz",{
 "MÖ # civarı (II. Amenhotep'in #. yılı)":["ق م # کے آس پاس (II. Amenhotep کا #. سال)", "e2974e12"],
 "MÖ # civarı (II. Psamtik'in #. yılı)":["ق م # کے آس پاس (II. Psamtik کا #. سال)", "76691b6e"],
 "MÖ # civarı (II. Ramses'in #. yılı)":["ق م # کے آس پاس (II. Ramses کا #. سال)", "31ce1e9a"],
+"MÖ # civarı (Livius; Herodotos geleneği daha erken)":["تقریباً # ق م (لیوی؛ ہیروڈوٹس کی روایت اس سے پہلے کی ہے)", "4bcd01c0"],
 "MÖ # civarı (Merenre / II. Pepi)":["ق م # کے آس پاس (Merenre / II. Pepi)", "68fedb02"],
 "MÖ # civarı (Merneptah'ın #. yılı)":["ق م # کے آس پاس (Merneptah کا #. سال)", "f6664a75"],
 "MÖ # civarı (MÖ #. yy sonu)":["ق م # کے آس پاس (ق م #. صدی کا اختتام)", "c4d0fc27"],

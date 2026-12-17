@@ -1379,6 +1379,7 @@ Ceviri.ekle("zh","arayuz",{
 "MÖ # civarı (II. Amenhotep'in #. yılı)":["公元前#年前后（阿蒙霍特普二世第#年）", "e2974e12"],
 "MÖ # civarı (II. Psamtik'in #. yılı)":["公元前#年前后（普萨美提克二世第#年）", "76691b6e"],
 "MÖ # civarı (II. Ramses'in #. yılı)":["公元前#年前后（拉美西斯二世第#年）", "31ce1e9a"],
+"MÖ # civarı (Livius; Herodotos geleneği daha erken)":["约公元前#年（李维；希罗多德的传统说法更早）", "4bcd01c0"],
 "MÖ # civarı (Merenre / II. Pepi)":["公元前#年前后（美尔恩拉/佩皮二世）", "68fedb02"],
 "MÖ # civarı (Merneptah'ın #. yılı)":["公元前#年前后（麦伦普塔第#年）", "f6664a75"],
 "MÖ # civarı (MÖ #. yy sonu)":["公元前#年前后（公元前#世纪末）", "c4d0fc27"],

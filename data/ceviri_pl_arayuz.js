@@ -1377,6 +1377,7 @@ Ceviri.ekle("pl","arayuz",{
 "MÖ # civarı (II. Amenhotep'in #. yılı)":["ok. # p.n.e. (#. rok Amenhotepa II)", "e2974e12"],
 "MÖ # civarı (II. Psamtik'in #. yılı)":["ok. # p.n.e. (#. rok Psametyka II)", "76691b6e"],
 "MÖ # civarı (II. Ramses'in #. yılı)":["ok. # p.n.e. (#. rok Ramzesa II)", "31ce1e9a"],
+"MÖ # civarı (Livius; Herodotos geleneği daha erken)":["ok. # p.n.e. (Liwiusz; tradycja Herodota jest wcześniejsza)", "4bcd01c0"],
 "MÖ # civarı (Merenre / II. Pepi)":["ok. # p.n.e. (Merenre / Pepi II)", "68fedb02"],
 "MÖ # civarı (Merneptah'ın #. yılı)":["ok. # p.n.e. (#. rok Merenptaha)", "f6664a75"],
 "MÖ # civarı (MÖ #. yy sonu)":["ok. # p.n.e. (koniec # wieku p.n.e.)", "c4d0fc27"],

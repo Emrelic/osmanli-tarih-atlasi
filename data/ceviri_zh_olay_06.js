@@ -1,6 +1,7 @@
 /* ÇEVİRİ zh · olay — arac/ceviri.py ile YAZILDI, elle düzenleme: py arac/ceviri.py uygula.
    Kayıt: id → [metin, kaynak_ozet] (olayda alan başına). Tasarım: denetim/CEVIRI-1103/TASARIM.md */
 Ceviri.ekle("zh","olay",{
+"OLAYLAR_ORTACAG_ORTADOGU:1291-07-14:0":{"b": ["马木鲁克夺取提尔；十字军沿海国家（耶路撒冷王国）终结", "f52aa213"], "d": ["马木鲁克夺取提尔；十字军沿海国家（耶路撒冷王国）终结", "f52aa213"]},
 "OLAYLAR_ORTACAG_ORTADOGU:1310-10-03:0":{"b": ["历史学家艾布·菲达被马木鲁克苏丹任命为哈马总督（回历710年主马达·敖外鲁月8日）。", "8dbf5f8f"], "d": ["历史学家艾布·菲达被马木鲁克苏丹任命为哈马总督（回历710年主马达·敖外鲁月8日）。", "8dbf5f8f"]},
 "OLAYLAR_ORTACAG_ORTADOGU:1312-08-30:0":{"b": ["艾布·菲达以“马利克·萨利赫”称号成为哈马君主（回历712年拉比尔·阿西尔月25日）。", "e03a1512"], "d": ["艾布·菲达以“马利克·萨利赫”称号成为哈马君主（回历712年拉比尔·阿西尔月25日）。", "e03a1512"]},
 "OLAYLAR_ORTACAG_ORTADOGU:1320-02-28:0":{"b": ["艾布·菲达取得苏丹称号（回历720年穆哈兰月17日）。", "8ae22f37"], "d": ["艾布·菲达取得苏丹称号（回历720年穆哈兰月17日）。", "8ae22f37"]},
