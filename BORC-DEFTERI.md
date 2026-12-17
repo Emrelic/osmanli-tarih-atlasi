@@ -1494,3 +1494,4 @@ Bulut oturumunda WebFetch/curl islamansiklopedisi.org.tr, archive.org, dergipark
 
 - **B-KASA-1217-1** (17.12, KASA): `yerlesimler_kamerika.js`deki 12 postit-235 yerlesiminde kayit duzeyinde `kaynak:` yok (kaynak tavani 2210->2222). `postit-229` P11'den cikarildi (Degismez 1b: Siverek 1098-1281, Cemisgezek 1234-1281 sahipsiz); EMRELIC'e dondu.
 - **D-POSTIT-213** (17.12, MAC): 49 noktaya MS 1 donemi 395'e kadar yazildi (dal postit-213-b). ACIK: (1) 395 sonrasi - ilk Turk donemi arasi Bizans zinciri yazilmadi; (2) OKUNMADI: Strabon 10.5 (Halki, Simi, Nisiros), 14.3 (Finike/Limyra), Elmali icin sahip tanigi yok; (3) denetle/paketle kosturulmadi; (4) dali itme onayi Emre'den bekliyor.
+- **D-POSTIT-213 (ek, 17.12)**: 395 sonrasi Bizans (1071'e kadar) + beyanli bosluk yazildi. Yenisehir (Bursa), Bilecik, Balikesir, Sivrihisar, Burdur'dan antik donemler cikarildi (kur: MS 1'den sonra; kur gunleri teyit EDILMEDI). 395-1071 sehre ozgu tanik OKUNMADI.
