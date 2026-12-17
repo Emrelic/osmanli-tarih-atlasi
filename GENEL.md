@@ -136,3 +136,6 @@ Emre 17.12 akşamı her bilgisayarda bugünün tarihli yeni koordinatör oturumu
 4. Commit siz ve itilmemiş işi ölç (devir.py olc --ad <AD>); yarım işleri küçükten büyüğe toparla. Silme, force push, main e push yok (main yalnız KASA kapısı); itme onayını Emre den kendi ekranında iste.
 5. Raporu devir.py yaz <AD> ile yaz (Yapılan · Yapılmakta · Yapılacak · Emre den beklenen · Ölçülemeyen) ve genel koordinatöre tek satır mesaj at. Boşta yoklama yapma.
 Haftalık tavan %25 (17.12 20:15 ölçümü %14). LAB ve eczane makinelerinde eczane işi önce; LAB da yalnız devir + rapor, yeni ağır iş yok.
+
+## 17.12 ~21:05 — KASA ya dal bildirimi (#216)
+- origin/postit-216 @9d8f3d51d (taban origin/emrelic-hat-ft-1217-1). #216 oturumunun bildirdiği: lisans için Emre "atıfla kalsın" dedi; denetle koşmadı; 1860 öncesi yeniden ölçülmedi. Bu aktarma onay yerine geçmez; yayın kapısı kendi kurallarıyla işler.
