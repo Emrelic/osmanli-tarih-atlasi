@@ -1448,3 +1448,5 @@ Bulut oturumunda WebFetch/curl islamansiklopedisi.org.tr, archive.org, dergipark
 - **D-UMIT-GUN-HARITA-1217 (parti 4)** (UMIT, 17.12.2026): CELISKI 2, DOGRU 21, TEYITSIZ-DENENDI 1. Sonuç: denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv.
 - **D-UMIT-GUN-HARITA-1217 (parti 5)** (UMIT, 17.12.2026): CELISKI 2, DOGRU 22. Sonuç: denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv.
 - **D-UMIT-GUN-HARITA-1217 (parti 6)** (UMIT, 17.12.2026): CELISKI 3, DOGRU 21. Sonuç: denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv.
+- **B-UMIT-235-TOKEN-1217** (UMIT, 17.12.2026): post-it #235 alınamadı; UMIT’teki ~/.atlas_gh_token GitHub 401 veriyor. Emre’den: yeni anahtar koymak ya da notu başka makineye vermek. Not sahipsiz; veri yazılmadı. Ön bakış (issue metni): 2000 yılında ABD kuzeybatısı–Alberta/BC arasında 55 örnek noktadan 26’sı boyasız, alanda yalnız 4 yerleşim; neden ölçülmedi.
+- **D-UMIT-GUN-HARITA-1217 (parti 7)** (UMIT, 17.12.2026): DOGRU 20, TEYITSIZ-DENENDI 4. Sonuç: denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv.
