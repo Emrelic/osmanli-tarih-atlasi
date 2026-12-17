@@ -63,6 +63,14 @@
   "okuma": "tam"
  },
  {
+  "gun": "1902-05-15",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1902-05-15",
+  "ad": "Treaties of Adis Ababa 1902",
+  "url": "https://ardhi.unl.edu/item/ardhi.treaty.00004.html",
+  "okuma": "tam"
+ },
+ {
   "gun": "1905-06-07",
   "durum": "dogrulandi",
   "kaynak_gunu": "1905-06-07",
@@ -216,6 +224,22 @@
   "okuma": "ozet"
  },
  {
+  "gun": "1921-07-26",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1921-07-26",
+  "ad": "MPEPIL Trianon",
+  "url": "https://opil.ouplaw.com/display/10.1093/law:epil/9780199231690/law-9780199231690-e420",
+  "okuma": "tam"
+ },
+ {
+  "gun": "1921-12-05",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1921-12-05",
+  "ad": "habsburger.net Burgenland",
+  "url": "https://ww1.habsburger.net/en/chapters/burgenland-gained",
+  "okuma": "tam"
+ },
+ {
   "gun": "1922-03-15",
   "durum": "dogrulandi",
   "kaynak_gunu": "1922-03-15",
@@ -270,6 +294,14 @@
   "okuma": "ozet"
  },
  {
+  "gun": "1938-03-13",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1938-03-13",
+  "ad": "Britannica Anschluss",
+  "url": "https://www.britannica.com/event/Anschluss",
+  "okuma": "tam"
+ },
+ {
   "gun": "1940-01-01",
   "durum": "farkli",
   "kaynak_gunu": "1941-05-09",
@@ -277,6 +309,14 @@
   "ad": "FRUS 1945 VI, belge 946",
   "url": "https://history.state.gov/historicaldocuments/frus1945v06/d946",
   "okuma": "ozet"
+ },
+ {
+  "gun": "1941-04-06",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1941-04-06",
+  "ad": "USHMM Invasion of Yugoslavia",
+  "url": "https://encyclopedia.ushmm.org/content/en/article/axis-invasion-of-yugoslavia",
+  "okuma": "tam"
  },
  {
   "gun": "1943-01-23",
@@ -342,6 +382,14 @@
   "okuma": "ozet"
  },
  {
+  "gun": "1950-07-06",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1950-07-06",
+  "ad": "bpb Chronik",
+  "url": "https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131356/6-juli-1950/",
+  "okuma": "tam"
+ },
+ {
   "gun": "1951-12-24",
   "durum": "dogrulandi",
   "kaynak_gunu": "1951-12-24",
@@ -366,6 +414,14 @@
   "olay": "Kamboçya'nın bağımsızlığı",
   "ad": "TDV İslâm Ansiklopedisi, Kamboçya",
   "url": "https://islamansiklopedisi.org.tr/kambocya",
+  "okuma": "tam"
+ },
+ {
+  "gun": "1956-01-01",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1956-01-01",
+  "ad": "history.state.gov Sudan",
+  "url": "https://history.state.gov/countries/sudan",
   "okuma": "tam"
  },
  {
@@ -450,6 +506,14 @@
   "okuma": "tam"
  },
  {
+  "gun": "1974-09-12",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1974-09-12",
+  "ad": "Country Study Ethiopia",
+  "url": "https://countrystudies.us/ethiopia/28.htm",
+  "okuma": "tam"
+ },
+ {
   "gun": "1982-01-01",
   "durum": "farkli",
   "kaynak_gunu": "1982-04-25",
@@ -457,6 +521,14 @@
   "ad": "Encyclopedia.com, Egypt",
   "url": "https://www.encyclopedia.com/places/africa/egyptian-political-geography/egypt",
   "okuma": "ozet"
+ },
+ {
+  "gun": "1989-12-31",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1989-12-31",
+  "ad": "archontology Poland",
+  "url": "https://www.archontology.org/nations/poland/01_polity4.php",
+  "okuma": "tam"
  },
  {
   "gun": "1990-10-03",
@@ -513,6 +585,14 @@
   "okuma": "ozet"
  },
  {
+  "gun": "1992-10-01",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1992-10-01",
+  "ad": "Oman Royal Decree 75/92",
+  "url": "https://decree.om/1992/rd19920075/",
+  "okuma": "tam"
+ },
+ {
   "gun": "1995-08-22",
   "durum": "bulunamadi",
   "kaynak_gunu": "",
@@ -520,5 +600,21 @@
   "ad": "",
   "url": "",
   "okuma": ""
+ },
+ {
+  "gun": "2000-06-12",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "2000-06-12",
+  "ad": "PA-X Treaty of Jeddah",
+  "url": "https://www.peaceagreements.org/agreements/408/",
+  "okuma": "tam"
+ },
+ {
+  "gun": "2015-08-01",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "2015-08-01",
+  "ad": "Migration Policy Institute",
+  "url": "https://www.migrationpolicy.org/article/india-and-bangladesh-swap-territory-citizens-landmark-enclave-exchange",
+  "okuma": "tam"
  }
 ]
