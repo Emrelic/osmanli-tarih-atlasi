@@ -180,3 +180,6 @@ Bu plan itme/yayın/silme onayı DEĞİLDİR; o onaylar her makinenin kendi ekra
 
 ## BORÇ (deftere işlenecek) 17.12 #230
 - TDV HAVVA dan betikle 403 (22 madde: ukayliler, numeyriler, mervaniler, mirdasiler, menbic, rakka, sincar, nusaybin vb.) = okunmadı. 1075 Cezire/kuzey Suriye/Irak dolgusu yapılmadı, Emre a/b kararı bekliyor (issue #230).
+
+## BORÇ (deftere işlenecek) 17.12 #231
+- 1075 Horasan-Kirman: şehir düzeyi sahip tanığı 0/31 (23 dönem beyanlı çıkarım); Zâve, Bîrcend, Bocnûrd, Göktepe, Aşkabad, Erdekân varlığı bulunamadı; Bempûr/Hâş zayıf; Selçuklu sonrası-1281 araştırılmadı; TDV 403, Iranica 403, Cambridge Iran c.5 401 okunmadı. Dal postit-231 KASA ya.
