@@ -1503,3 +1503,8 @@ Bulut oturumunda WebFetch/curl islamansiklopedisi.org.tr, archive.org, dergipark
 - **D-UMIT-GUN-HARITA-1217 (parti 9)** (UMIT, 17.12.2026): CELISKI 3, DOGRU 17, TEYITSIZ-DENENDI 4. Sonuç: denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv.
 
 - **B-KASA-1217-1** (17.12, KASA): `yerlesimler_kamerika.js`deki 12 postit-235 yerlesiminde kayit duzeyinde `kaynak:` yok (kaynak tavani 2210->2222). `postit-229` P11'den cikarildi (Degismez 1b: Siverek 1098-1281, Cemisgezek 1234-1281 sahipsiz); EMRELIC'e dondu.
+| B-POSTIT-1216-1 | 16.12 | postit-toplu-bosluk | **1075/1078 Anadolu-Cezire-İran ve MS 1 Batı Anadolu: yerleşimlerin çoğunda o tarih için s: dönemi yok (post-it #213 #228 #229 #230 #231)** | kutu başına 40-64 nokta dönemsiz; veri yazılmadı | kaynaklı toplu dolgu; #213 A/B yöntem sorusu Emre'de | AÇIK |
+| B-POSTIT-1216-2 | 16.12 | postit-toplu-bosluk | **Niğde 1075-01-01'den Anadolu Selçuklu; İznik/kuruluş 1078** | değiştirilmedi, Niğde günü kaynaktan okunmadı | TDV Niğde okuması | AÇIK |
+| B-POSTIT-1216-3 | 16.12 | postit-toplu-bosluk | **B dolgu ile petek arasında kıl payı aralık, boydan boya ince çizgi (#233 #234)** | ekranda görüldü, kodda sebep saptanmadı | arac/dolgu.py ölçümü | AÇIK |
+| B-POSTIT-1216-4 | 16.12 | postit-toplu-bosluk | **arac/dolgu.py basamak düzleme (dal postit-toplu-bosluk-1216)** | yalnız sentetik ızgarada sınandı | KASA birleştirme + koşu logunda Ⓑ hata/çakışma kontrolü | AÇIK |
+| B-POSTIT-1216-5 | 16.12 | postit-toplu-bosluk | **Post-it sahiplenme (not.py al) toplu kipte yapılmadı: otomatik mod engelledi** | 13 not oturum: etiketi almadı | başka oturum yeniden alabilir; Emre karar verir | AÇIK |

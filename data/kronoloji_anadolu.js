@@ -444,7 +444,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"Büyük Selçuklu Sultanı Alparslan, Bizans İmparatoru IV. Romanos Diogenes'i Malazgirt'te ağır bir yenilgiye uğrattı; bu zafer Türkmen boylarının önündeki son büyük engeli kaldırarak Anadolu'nun kapılarını açtı. Anadolu Selçuklu Devleti'ni kuracak olan I. Süleyman Şah da bu fetih dalgasının içinde yer aldı.", ic_not_d:"(TDV `selcuklular` maddesinin taşıdığı baştaki bağlam; devletin kendisi 1075'te kurulacaktır.)",
   kaynak:"selcuklular", yer_kon:[39.1467,42.5397] },
 
-{ kimlik:"m-004806", taraflar:["selcuklu"], t:"1075-01-01", b:"I. Süleyman Şah tarafından kuruldu, İznik başkent oldu", tur:"kurulus",
+{ kimlik:"m-004806", taraflar:["selcuklu"], t:"1078-01-01", ic_not:"Çelişki: TDV «İznik» ana metni 1078, aynı madde Azîmî'den 1075 (467) fethini de aktarır. Yerleşim dilimi ve m-004846 ile aynı yıl (1078) alındı; CELISKI-DEFTERI Ç-POSTIT-1216-1 (post-it #227).", b:"I. Süleyman Şah tarafından kuruldu, İznik başkent oldu", tur:"kurulus",
   onem:5, dunya:2, kapsam:"ic", etiket:["kurulus", "İznik", "Süleyman Şah", "konu-siyasi"],
   yer_id:"İznik",
   d:"Malazgirt sonrası Anadolu'ya yayılan Türkmen beyleri arasından I. Süleyman Şah, İznik'i merkez edinerek Anadolu Selçuklu Devleti'ni kurdu. Devlet, kısa sürede Batı Anadolu'da Bizans'a karşı en güçlü Türk siyasi teşekkülü hâline geldi.",
