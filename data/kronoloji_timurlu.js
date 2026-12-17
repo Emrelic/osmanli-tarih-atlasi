@@ -164,10 +164,10 @@ window.KRONOLOJI_TIMURLU = [
   d:"On bir yıl önce Timurlu topraklarını yeniden birleştiren Ebû Said Mirza, Azerbaycan'a doğru giriştiği bir seferde Akkoyunlu hükümdarı Uzun Hasan'ın ordusuna yenilip esir düştü ve öldürüldü. Yenilgi, Timurlu topraklarının batı ucunu (İran, Azerbaycan) kalıcı olarak Akkoyunlu'ya bıraktı; imparatorluk artık yalnız Horasan ve Mâverâünnehir'e sıkışmıştı.", ic_not_d:"(kronoloji_iran.js:398, 1458, dunya:1) -- ic-capa referansi, cumle icinden cikarildi.",
   kaynak:"TDV `timurlular` ve `iran` maddelerinde Ebû Said'in 1469'da Uzun Hasan'a yenilip öldürüldüğü teyitli; gün DOĞRULANMADI" },
 
-{ kimlik:"m-009933", t:"1469-06-01", b:"Hüseyin Baykara, Herat'ta tahta çıktı — son altın çağ başladı", tur:"hukumdar", onem:5, dunya:2, kapsam:"ic", yer_id:"Herat",
+{ kimlik:"m-009933", t:"1469-03-22", b:"Hüseyin Baykara, Herat'ta tahta çıktı — son altın çağ başladı", tur:"hukumdar", onem:5, dunya:2, kapsam:"ic", yer_id:"Herat",
   etiket:["hanedan","kultur","konu-hanedan","konu-kultur"],
   d:"Timur'un soyundan gelen Hüseyin Baykara, otuz yedi yıl sürecek saltanatıyla Herat'ı Timurlu'nun son ve belki en parlak kültür merkezine dönüştürdü; sarayında devlet adamı-şair Ali Şîr Nevâî, minyatür ustası Behzâd ve sûfî şair Molla Câmî bir araya geldi. Toprak olarak küçülen imparatorluk, bu dönemde sanat ve edebiyatta zirveye ulaştı.",
-  kaynak:"TDV `timurlular`; Ali Şîr Nevâî'nin Hüseyin Baykara'nın hizmetine 1469'da girdiği TDV `ali-sir-nevai` maddesinde teyitli" },
+  kaynak:"TDV `timurlular`; Ali Şîr Nevâî'nin Hüseyin Baykara'nın hizmetine 1469'da girdiği TDV `ali-sir-nevai` maddesinde teyitli", ic_not:"HAKEM 17.12 (HAVVA): gün 1469-06-01 -> 1469-03-22. Kaynak: TDV Hüseyin Baykara (8 Ramazan 873, hutbe); Oruç, Vakanüvis 1/2 (2016) s.3; Roemer, CHI VI (1986)." },
 
 { kimlik:"m-010158", t:"1486-01-01", b:"Behzâd, Herat nakkaşhanesinin başına geçti", tur:"kultur", onem:4, dunya:2, kapsam:"ic", yer_id:"Herat",
   etiket:["kultur","bilim","konu-bilim","konu-kultur"],

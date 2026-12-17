@@ -54,7 +54,7 @@ window.EKOKUMA_MAKAM = [
     +"■ NEZARETLER ÇAĞI ve SON\n"
     +"1843'ten itibaren sadrazamın has, pîşkeş ve câize gelirleri kaldırılıp maaş bağlandı; TDV 1838'de “başvekil” adının kısa süreli kullanıldığını da kaydeder. Kānûn-ı Esâsî'ye göre Meclis-i Vükelâ sadrazamın başkanlığında toplanacaktı; II. Meşrutiyet'te kabine Meclis-i Meb'ûsan'a karşı sorumlu oldu. Son sadrazam Ahmed Tevfik Paşa'nın 4 Kasım 1922'de istifasıyla makam fiilen sona erdi; yerini Ankara hükûmetinin başvekili aldı.",
   kesinlik:"kesin",
-  olay:["1523-06-27|İbrahim Paşa","1656-09-15|Köprülü","1453-06-01|Çandarlı Halil"],
+  olay:["1523-06-27|İbrahim Paşa","1656-09-14|Köprülü","1453-06-01|Çandarlı Halil"],
   kaynak:"TDV: sadrazam (Mehmet İpşirli) · vezir · serasker (seraskerlik/Kanûnî dönemi İbrâhim Paşa) · bab-i-ali (kısa tanım) · meclis-i-vukela · divan-i-humayun",
   ic_not:"kısmî teyit (çift teyit DEĞİL): Kaplan, Osmanlı Devletinde Vezir-i Azamlık Kurumu (Anadolu Ü. yüksek lisans tezi, 1998; tam metin, anahtar kelimeyle taranıp ilgili bölümler okundu) — ilk vezirler Alaaddin/Ahmed b. Mahmud/Hacı Paşa(1348)/Sinaneddin Yusuf, Kara Halil Hayreddin 1385-87 vezirlik+ordu komutanlığı, 1453 sonrası Zağanos, caize 1843'te kaldırıldı uyuşur; FARK: TDV'nin 71 sadrazam/9 Türk sayımı tezde doğrulanamadı; Köprülü/1703/4 Kasım 1922 okunmadı." },
 
@@ -72,7 +72,7 @@ window.EKOKUMA_MAKAM = [
     +"■ KARLOFÇA'DAN SONRA\n"
     +"Viyana bozgunundan (1683) Karlofça'ya (1699) kadar süren savaşlarda Celâlî çevrelerinden de yararlanıldı: Bozoklu Mustafa Paşa 1693-1694'te sadrazamdı. Reîsülküttâb Râmi Mehmed Efendi'nin 1703'te sadrazam olması, TDV'ye göre vezirlerin niteliğinin ve kökeninin değiştiği sürecin işaretidir.",
   kesinlik:"kesin",
-  olay:["1453-06-01|Çandarlı Halil","1656-09-15|Köprülü"],
+  olay:["1453-06-01|Çandarlı Halil","1656-09-14|Köprülü"],
   kaynak:"TDV: vezir (metin 1703'te kesiliyor; kubbealtı vezirlerinin rütbe/tuğ ayrıntısı bu maddede yok, yazılmadı) · sadrazam",
   ic_not:"kısmî teyit (çift teyit DEĞİL): Kaplan, Osmanlı Devletinde Vezir-i Azamlık Kurumu (Anadolu Ü. yüksek lisans tezi, 1998; anahtar kelimeyle taranıp bölümler okundu) — ilk vezir ulemâdan Alaaddin Paşa (Orhan'ın kardeşi değil), Ahmed b. Mahmud, Hacı Paşa 1348, Sinaneddin Yusuf, ilk vezirlerin ulemâ kökenli olması uyuşur; FARK: Kaplan Hacı Paşa'yı Haziran 1348'e bağlar (kart Temmuz temliknâmesi); 1443-1453 Şehâbeddin, 1481 Nişancı Mehmed, Bozoklu 1693 okunmadı." },
 

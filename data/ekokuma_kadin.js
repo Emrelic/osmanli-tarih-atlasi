@@ -94,7 +94,7 @@ window.EKOKUMA_KADIN = [
   kisa:"Rakibi Kösem'i saf dışı bırakıp devleti Köprülü Mehmed Paşa'ya emanet ederek yaklaşık yarım asır sürecek bir dönemi açan vâlide sultan.",
   metin:"IV. Mehmed'in annesiydi. Oğlunun 1648'de yedi yaşında tahta çıkmasıyla vâlide sultan oldu, ama ilk üç yıl kayınvalidesi Kösem Sultan'ın gölgesinde kaldı. 1651'de kendisine bağlı bir grup ağanın Kösem'i öldürmesiyle tek başına iktidara geldi. 1656'da, danışmanı Kasım Ağa'nın önerisi üzerine, dört şart öne süren yaşlı bir taşra paşası olan Köprülü Mehmed Paşa'yı sadrazamlığa getirerek devletin idaresini ona bıraktı; bu atama yaklaşık yarım asır sürecek Köprülüler dönemini başlattı. Annesi Safiye Sultan'ın yarım bıraktığı Yeni Cami'yi 1665'te tamamlattı. 5 Temmuz 1683'te Edirne'de öldü, İstanbul'daki Yeni Cami Külliyesi'nde gömülüdür.",
   kesinlik:"kesin",
-  olay:["1648-08-08","1648-08-18","1651-09-02","1656-09-15","1665-10-30"],
+  olay:["1648-08-08","1648-08-18","1651-09-02","1656-09-14","1665-10-30"],
   kaynak:"TDV: turhan-sultan" , "ic_not": "16.12 TEYİT2 [tek]: Kösem'in 1651'de Turhan'ın emriyle boğulması ve Turhan'ın Yeni Cami'yi tamamlatma kararı uyumlu. Köprülü Mehmed Paşa'nın 1656'da sadrazam yapılması, 1648 cülûs ve 1683 ölüm sayfada yok; teyitsiz. [k1: Encyclopedia.com, 'Reign of Women (1520-1683)', https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/reign-women-1520-1683]"},
 
 { id:"kimdir-mihrimah-sultan", tur:"kimdir",
