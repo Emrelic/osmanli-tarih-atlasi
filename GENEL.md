@@ -90,3 +90,10 @@ Haftalık kullanım %5; bugünün tavanı %25. main: b614356fb (koşu inişi + P
 
 ## 17.12 ~13:15 — borç (UMIT)
 - BORÇ: UMIT ~/.atlas_gh_token (14.10) GitHub 401 veriyor; #235 alınamadı, veri yazılmadı. Yeni anahtar Emre'de; o zamana dek #235 MAC'te (kart açık).
+
+## 17.12 16:10 — DEVAM NOTU (MACAIR 17 ARALIK [416f38], bağlam %83; haftalık %13/tavan %25)
+- Yeni koordinatör buradan devralır. main = P10 (ad239121b). KASA 17 ARALIK: kasa-p11c-1217 (25 commit) Emre'nin KASA ekranındaki itme onayında; sonra devir-tam-1217 (öncelikli), mac-denetle-ram-1217 (P11c bellekten kesilirse önce), P12 (hakem2 + öteki dallar), postit-216.
+- İtme onayı bekleyen yerel dallar: claude/devletsiz-main-1217 (MAC, devletsiz-bagla oturumu; 3663->96), emrelic-toprak-1217, roma oturumu defteri itildi.
+- UMIT: gün denetimi (16:30 civarı biter). HAVVA: harita 1856-78 adayları. EMRELIC: uyuşmaz madde betik gruplama. İkisi 21:00'de rapor.
+- 22:00 koşu değerlendirmesi (Emre kararı): P11c main'de mi, dolgu düzeltmesi girdi mi. #226 (a/b) ve #229 (a/b) Emre cevabı bekliyor.
+- MAC açık: roma, devletsiz-bagla, postit-216/221/235; arşiv Emre'de: eski koordinatörler + MAC KAYNAK OKUMA (RC bağlı). /devir tam becerisi 5 makineye kopyalandı.
