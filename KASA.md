@@ -1,11 +1,15 @@
-# KASA raporu — 17.12 21:05 — KASA 17 ARALIK (20:16 emriyle yeni koordinatör)
+# KASA raporu — 18.12 00:10 — KASA 17 ARALIK
 ## Yapılan (dal + commit)
-Devralındı: önceki koordinatör [a05275] 19:50 raporu. KASA'da itilmemiş iş yok (24c2fcac3 zaten main'de), süren atlas süreci yoktu. main = 736871f8.
-## Yapılmakta / yarım
-Kapıda (21:05): emrelic-p4-1217-2 + mac-kaynak-1216-1 demeti (worktree kasa-demet-1217y). BORC-DEFTERI'nde iki taraf korundu; yayin_adayi değişmiyor. Sahip: bu oturum; bitiş: kapı çıkış 0.
-## Yapılacak
-28 odak borcu · devletsiz-v2 görsel kontrolü · emrelic-p4-1217-1 (çatışmalı; -2 ile örtüşmesi ölçülmedi) · çatışmalı dallar (havva-hakem2/3, p6, kartnot, emrelic-toprak, devletsiz-main) sahiplerinin yeniden tabanlamasını bekliyor ya da ayrı ele alınacak.
+main = 67906647 (23:12; denetle 0, denetle_yayin 0). Koşu bunu alsın.
+Demet 1 (60f50569): emrelic-p4-1217-2, mac-kaynak-1216-1.
+Demet 2: emrelic-hat-yaz-1 (1914), devam1217 (9) + 1217b (10), emrelic-sinir-1, hat-ters-1/2/4, mac-sinir-1815, mac-hat-1920 (yalnız TSV), postit-226b.
+Tavan açıldı: 8a 1899 -> 1987 (+88, 18 yeni hat ilk kez evrende; motor gövdesi eski).
+## Yarım
+Harita demeti (227, 228, 230, 231, 240, 243) worktree kasa-demet-1217y'de commit'li, İTİLMEDİ. denetle 0; denetle_yayin yalnız çeviri tavanı (olay 1 eksik + 1 bayat, her dil). Bitiş koşulu: 2 maddenin çevirisi + kapı 0. Sahip: bu oturum.
+## Yapılacak (koşu sonrası)
+postit-213-b (395 sonrası zincir eksik) · postit-247b · emrelic-toprak-1217-2 (çatışmalı) · ek-kart-odak + devlet-ardil-gecis · havva-teyit-1217-gece · umit-hat-1217 (tam okuma bekliyor).
+Eksik parçalar borçta: D-KASA-HARITA-1217 (Çölemerik, Birecik) harita demetiyle girecek.
 ## Emre'den beklenen
-postit-216 lisansı · himaye-hat-1217 · mac-hakem-1216 · harita-geri-d6-d7-1216r (CLAUDE.md + 11 MB) · ana checkout'ta commit'siz 2 dosya (oturumlar/defter.json, metallica-dinlenme-tablosu.md) ve eski worktree'ler (7 ölçüm + 4) duruyor, silinmedi.
+postit-216 · himaye-hat · mac-hakem · hat-eksik (CLAUDE.md + 11 MB) · umit-kural (CLAUDE.md) · umit "özet okuma" hatları.
 ## Ölçülemeyen
-Haftalık kullanım (get_usage bu oturumda yok; son ölçüm 20:15 %14, tavan %25). Oturum adlandırma / üst düzey / arşiv araçları yok; Remote Control süreç satırında açık görünüyor, uygulamadan teyit edilemedi. MACAIR 17 ARALIK-C'ye mesaj ulaşmadı.
+Haftalık kullanım. Yeni hatlar ve arayüz tarayıcıda görülmedi.
