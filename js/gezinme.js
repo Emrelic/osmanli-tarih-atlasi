@@ -214,6 +214,7 @@
     "#gz-pen{background:var(--panel,#f7f1e3);color:var(--metin,#2b2313);border:2px solid var(--altin,#b8860b);border-radius:10px;max-width:460px;width:100%;max-height:92vh;overflow:auto;box-shadow:0 12px 40px rgba(0,0,0,.45);padding:16px 18px;font-size:14px;line-height:1.4}" +
     "#gz-pen h2{margin:0 0 10px;font-size:16px}" +
     "#gz-pen .gz-sat{display:flex;gap:8px;margin:2px 0}#gz-pen .gz-et{flex:0 0 150px;opacity:.7}#gz-pen .gz-de{font-weight:600}" +
+    "#gz-pen .gz-not{margin:10px 0 0}" +
     "#gz-pen .gz-soru{margin:12px 0 8px;font-weight:600}" +
     "#gz-pen button.gz-sec{display:block;width:100%;text-align:left;margin:6px 0;padding:9px 11px;border:1px solid var(--altin,#b8860b);border-radius:7px;background:#fff8e6;color:inherit;font:inherit;cursor:pointer}" +
     "#gz-pen button.gz-sec:hover:not([disabled]),#gz-pen button.gz-sec:focus-visible{background:#f3e2b0;outline:2px solid var(--altin,#b8860b)}" +
@@ -256,7 +257,12 @@
     _onceki = document.activeElement;
     var o = yaz("div"); o.id = "gz-ortu";
     var p = yaz("div"); p.id = "gz-pen"; p.setAttribute("role", "dialog"); p.setAttribute("aria-modal", "true");
-    var h = yaz("h2", null, baslik); h.id = "gz-baslik"; p.setAttribute("aria-labelledby", "gz-baslik");
+    // Başlık dize ya da parça dizisi: devlet adı ayrı düğümde kalır, sabit parçalar çevrilebilir.
+    var h = yaz("h2"); h.id = "gz-baslik"; p.setAttribute("aria-labelledby", "gz-baslik");
+    [].concat(baslik).forEach(function (x, i) {
+      if (i) h.appendChild(document.createTextNode(" "));
+      h.appendChild(yaz("span", null, x));
+    });
     p.appendChild(h);
     govde.forEach(function (n) { p.appendChild(n); });
     o.appendChild(p);
@@ -272,11 +278,11 @@
     var a = aralik(odakId), once = yon === "once";
     var hedefS = once ? a.fs : a.ts, hedefGi = hedefS ? gunDene(hedefS) : (once ? a.f : a.t);
     var govde = [
-      satir("Seçili kronoloji", ad(odakId)),
       satir("Seçtiğiniz tarih", zamanTarihYazi(gi)),
       satir(once ? "Kronolojinin başlangıcı" : "Kronolojinin sonu", zamanTarihYazi(hedefGi))
     ];
     if (m && m.s) govde.push(satir("Haritadaki şehir", m.s.ad));
+    govde.push(yaz("div", "gz-not", "O tarihe geçerseniz bu devlet kronoloji odağından çıkarılacak."));
     govde.push(yaz("div", "gz-soru", "Ne yapalım?"));
     govde.push(secenek("Hiçbir şey yapma", "Tarih, harita ve kronoloji olduğu gibi kalır.", function () {}));
     govde.push(secenek(once ? "Kronolojinin başına git" : "Kronolojinin sonuna git",
@@ -290,9 +296,10 @@
         durumYaz("✓ " + zamanTarihYazi(hedefGi), false);
       }));
     govde.push(secenek("Yazdığım tarihteki ilk maddeye git",
-      "Devlet sahipliğine bakılmaz: bütün devlet kronolojilerinden o tarihteki ilk madde seçilir ve kronoloji de o maddenin devletine geçer.",
+      "Bu devlet odaktan çıkar; bütün devlet kronolojilerinden o tarihteki ilk maddenin devleti odağa alınır.",
       function () { dunyaIlkMadde(gi, metin); }));
-    ac(once ? "Seçili kronoloji bu tarihte henüz başlamamış." : "Seçili kronoloji bu tarihte çoktan bitmiş.", govde);
+    ac(["Seçtiğiniz tarihte, kronoloji odağındaki", ad(odakId),
+      once ? "devleti henüz kurulmamış durumda." : "devleti çoktan son bulmuş durumda."], govde);
   }
   // C: dünya kronolojilerinden tarihteki (ya da sonraki) ilk madde; kronoloji o devlete geçer.
   function dunyaIlkMadde(gi, metin) {

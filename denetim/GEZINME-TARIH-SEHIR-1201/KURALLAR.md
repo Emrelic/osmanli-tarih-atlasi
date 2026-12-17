@@ -42,7 +42,7 @@ Kararlar: tâbi devletteki şehir Osmanlı seçiliyken **Osmanlı sayılır (sor
 
 ## 4. Pencere metinleri
 
-**P1 — seçili kronoloji o tarihte yok.** Başlık: *Seçili kronoloji bu tarihte henüz başlamamış.* (bitmişse *…çoktan bitmiş.*). Satırlar: Seçili kronoloji · Seçtiğiniz tarih · Kronolojinin başlangıcı · (varsa) Haritadaki şehir. *Ne yapalım?*
+**P1 — seçili kronoloji o tarihte yok.** Başlık: *Seçtiğiniz tarihte, kronoloji odağındaki [devlet] devleti henüz kurulmamış durumda.* (bitmişse *…çoktan son bulmuş durumda.*); altında odaktan çıkarılacağı uyarısı (17 Aralık 2026). Satırlar: Seçili kronoloji · Seçtiğiniz tarih · Kronolojinin başlangıcı · (varsa) Haritadaki şehir. *Ne yapalım?*
 - **A — Hiçbir şey yapma:** hiçbir şey değişmez.
 - **B — Kronolojinin başına git:** tarih kronolojinin sınırına (Osmanlı: 1281-01-01) taşınır; harita şu anki odağında (şehir yazıldıysa o şehirde) kalır.
 - **C — Yazdığım tarihteki ilk maddeye git:** devlet sahipliğine bakılmaz; bütün devlet kronolojilerinden o tarihte (yoksa sonra) ilk madde seçilir ve kronoloji o maddenin devletine geçer (Osmanlı kronolojisinden çıkar).
