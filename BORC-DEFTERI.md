@@ -1357,3 +1357,20 @@ Bulut oturumunda WebFetch/curl islamansiklopedisi.org.tr, archive.org, dergipark
 - **D-UMIT-TEYIT3-1216** (UMIT, 16.12.2026): 211 TEK-KAYNAK karttan 67 cift/yil-cift ic_not aldi; kalan ~144 kart denetim/CIFT-YOK-UMIT-1216.tsv (kart·dosya·durum·eksik·dil·denenen; "DENENMEDI" ile "bulunamadi/okunmadi" ayri). Engel: TDV/Iranica/Brill/JSTOR(taranmis PDF)/Cambridge/MUSE 403-paywall, DergiPark 429, archive.org odunc (Rossabi, CHC, Beckwith). Rusca/Farsca/Cince ulusal kaynak arama pratikte az sonuc verdi. 14 yeni celiski CELISKI-DEFTERI.md sonunda (UMIT teyit3). KART DUZELTME ADAYLARI (KASA/yazar): Wilhelm Sam (Kudus degil); Merv 1510 1 Ramazan Cuma <-> 2 Aralik; Arsenal 1709-01-18 Arsenal ziyareti degil (Michiel 27 Subat); Domeke Tirhala 12 Mayis <-> Koksal 24 Nisan; Savra komutan/yer (Gibbons) <-> TDV; Zheng He filo olculeri (Longjiang havuzu 421x41 m; Ming Shi 62 gemi/27.800 kisi) ; Akcura sonuc cumlesi; Ali Pasa dogum 1814/1815; tutun 1633-10-01 teyitsiz (ferman 2 Eylul). Brancoveanu 4 Nisan azil gunu kaynaksiz.
 
 - **D-UMIT-TEYIT3-SON-1216** (UMIT, 16.12.2026 23:20): son dalga sonucu: 27 kartlik iki parcadan ~7 kart ic_not aldi; DENEN-EDILEMEYEN: Freud kapak yili 1900 / gercek yayin 4 Kasim 1899 (karta beyan gerek, akademik kaynak yok); Kossuth Meclis-i Mahsus 16 <-> 21 Agustos 1849 (Saydam Belleten 61/231, dn.45; bagimsiz degil); Khongjom 23 <-> 25 Nisan (akademik teyit yok); Habes Eyaleti 1555/1557. Kaynak engelleri: hungaricana 403, ih-revista.edu.al 526, TDV 403, acikbilim/aku DNS.
+
+## Himaye hattı ve Sevr nüfuz bölgeleri — 17.12.2026 (dal himaye-hat-1217, MAC yan oturum)
+
+| No | Tarih | Konu | Ayrıntı | Durum |
+|---|---|---|---|---|
+| A-HIMAYE-1217-1 | 17.12 | **Emre onayı: iki görünüm** | (a) süzeren için kapsayıcı kalın dış hat (Tunus); (b) yerel devleti bölen renkli hat (Kazembe, Ruanda). Görüntüler denetim/HIMAYE-HAT-1217/. Onaydan önce yaygınlaştırma yok. | AÇIK |
+| A-HIMAYE-1217-2 | 17.12 | **Dalın itilmesi** | himaye-hat-1217 yalnız yerelde; itme onayı Emre'den o oturumda istendi (CLAUDE.md ④). | AÇIK |
+| C-HIMAYE-1217-1 | 17.12 | Sınanmadı | denetle, denetle_yayin, paketle topla koşturulmadı; paylasim_hatlari.js paket dışı ayrı script. Telefon görünümü ve lejant açıklaması yok. | AÇIK |
+| C-HIMAYE-1217-2 | 17.12 | Yaygınlaştırma | Kuveyt, Katar, Şan künyelerine tur:"himaye"; EMRELIC'in 11 Kongo hattı (geometri depoda yok). | ONAYA BAĞLI |
+| B-HIMAYE-1217-1 | 17.12 | Okunmayan kaynak | Hertslet II No.145/149/163 bu oturumda okunmadı (EMRELIC okudu). Luapula geometrisi Natural Earth vekili. | AÇIK |
+| B-HIMAYE-1217-2 | 17.12 | TDV «Sevr Antlaşması» okunmadı | islamansiklopedisi.org.tr/sevr-antlasmasi 403 / Cloudflare engeli (WebFetch ve yerleşik tarayıcı). Helmreich, Montgomery 1972, YÖK tezleri denenmedi; BAILII 403. | AÇIK |
+
+**Sevr bulgusu (10.8.1920, İtalyan ve Fransız bölgeleri):** ilhak ya da toprak devri değil; toprak Türkiye'de kalıyor,
+üç devletin kendi aralarında tanıdığı «special interests» (yardım ve imtiyazda öncelik). Kaynak: Tripartite Agreement, AJIL 15 Suppl.
+(1921) s.153-159, md.1-11 (https://archive.org/details/jstor-2212979; md.11: onaya ve Sevr ile birlikte yürürlüğe girmeye bağlı,
+gerçekleşmedi). Ek: FRUS Paris 1919 c.13 editör notu; Y. Güçlü, Belleten 65/244 (2001) 1079-1114; M. Çelebi, Belleten 62/233 (1998).
+Güneydoğuda Suriye'ye bırakılan şerit (Sevr md.27) ayrı konu. Okuma alt ajanla yapıldı.
