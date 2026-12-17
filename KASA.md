@@ -1,13 +1,14 @@
-# KASA raporu — 17.12 17:25 — KASA koordinatörü [a05275]
+# KASA raporu — 17.12 19:50 — KASA koordinatörü [a05275] — KOŞU İÇİN MAIN DURUMU
 ## Yapılan (dal + commit)
-main = 86da029d (denetle 0, denetle_yayin 0). Önce P11c (d88f74b8a), sonra demet: P12 (denetle-ram, toplu-bosluk, toplu-1923, p7-icnot, umit-gun, postit-221/229-r2, havva-kimlik/kimlik2/borc, roma), devir-tam, havva-p12ustu (P6+P7+hakem + 29 dil çeviri).
-Kapıda düzeltilen 3 ihlal (tavan yükseltilmedi): Cenne beyanlı boşluk günü 1591-03-13; ölü BILINEN_AYRI (Fuzûlî) silindi; Biberach/Ravensburg/St. Gallen kayıt kaynağı.
+main = 736871f8 (denetle 0, denetle_yayin 0, geri okundu). 22:00 koşusu bunu alsın.
+Bugün: P11c; P12 (14 dal) + devir-tam + havva-p12ustu; havva-cenne + claude/devletsiz-v2 + havva-cev4; havva-harita3 + postit-212-b.
+Tavan açıldı (denetim/ODAK-TAVAN.json): +25 odaksız, +1 sekme sessiz, +2 sekme okunmayan. Sebep: devletsiz-v2 maddeleri ilk kez künye sekmesine bağladı; odak yazılmamış.
+denetle KASA: tepe RAM 0,65 GB, ~1020 s; denetle_yayin ~515 s.
 ## Yarım
-denetle tepe belleği ölçümü (KASA) arka planda.
+yok.
 ## Yapılacak
-havva-harita3 @bf59158da · claude/devletsiz-main-1217 @4e0b2107b (221 dosya, tarayıcıda sınanmadı) · emrelic-p4 (ekokuma çatışması) · mac-kaynak-1216-1.
-yer_yama_1923_1945.js'de Cenne/Gao hâlâ 1591-04-13 (HAVVA'ya).
+28 odak borcu · devletsiz-v2 görsel kontrolü (yapılmadı) · emrelic-p4 (ekokuma çatışması) · mac-kaynak-1216-1.
 ## Emre'den beklenen
 postit-216 lisansı · himaye-hat-1217 · mac-hakem-1216 · harita-geri-d6-d7-1216r (CLAUDE.md + 11 MB).
 ## Ölçülemeyen
-Haftalık kullanım (get_usage yok). Kapı süreleri KASA: denetle 1019s, denetle_yayin 509s, coz-c 54s.
+Haftalık kullanım (get_usage yok). Yayındaki sayfaya tarayıcıda bakılmadı.
