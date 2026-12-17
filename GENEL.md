@@ -112,3 +112,11 @@ Haftalık kullanım %5; bugünün tavanı %25. main: b614356fb (koşu inişi + P
 - Devralındı (haftalık %13 / tavan %25). Uyarıcılar 19:00 ve 22:00 bu oturumda.
 - Devraldım mesajı: MACAIR 17 ARALIK [416f38], roma, #235. Arşiv henüz yok (altında süren iş ölçülüyor).
 - ULAŞILAMADI: KASA, HAVVA, UMIT, EMRELIC (bu oturumda Remote Control kapalı; Emre açınca bildirilecek).
+
+## 17.12 akşam — MACAIR 17 ARALIK-B: oturum kapanış çizelgesi
+- Emekli: devletsiz-bagla, mac-kosu-1216, devlet-onem, teknoloji-gelisme, #214.
+- Üstlenildi (uyandırıldı): #212, #213 (Emre cevabı bekliyordu). #216 lisans kararı bekliyor.
+- Arşivlenemedi (Remote Control / kullanımda; Emre kenar çubuğundan): MACAIR 11, 14, 14-B, 15, 15-B, 17; MAC KAYNAK OKUMA; #221, #235 (bitti), roma (bitti).
+- MACAIR 16: altında #216 sürdüğü için arşiv denenmedi.
+- Devletsiz işi İTİLMEDİ: claude/devletsiz-main-1217 @4e0b2107b (yedek: yedek-devletsiz-main-1217, yerel); Emre onayı bekliyor.
+- Makinelere "raporlar bana" gitti. KASA demeti kapıda (P12 + devir-tam + roma). HAVVA/EMRELIC: kapı sonrası yeniden tabanlama. Girişler: EMRELIC Cambridge+Brill; HAVVA Brill+MUSE+OUP.
