@@ -1,0 +1,26 @@
+[
+ {
+  "kok": "k18-italya-san-marino", "cift": "ITA-SMR", "ref": [12.7, 43.95],
+  "donemler": [["italya", "san-marino", "1861-03-17", "1946-06-18"], ["italya-cumhuriyeti", "san-marino", "1946-06-18", null]],
+  "sinif_not": "Sınır 1460-63 katılmalarından beri aynı (Treccani son toprak kazanımı olarak bunları verir); 1936 sonrası için ayrıca kaynak okunmadı.",
+  "kaynak": [{"ad": "Treccani, Enciclopedia Italiana, San Marino", "url": "https://www.treccani.it/enciclopedia/san-marino_(Enciclopedia-Italiana)/", "yer": "tarih bölümü", "not": "1463 katılmaları son kazanım; 1862 sözleşmesi sınır değiştirmez.", "okuma": "ilgili bölüm"}]
+ },
+ {
+  "kok": "k18-yugoslavya-yunanistan", "cift": "GRC-MKD", "ref": [21.5, 41.6],
+  "donemler": [["yugoslavya-federal", "yunanistan", "1945-11-29", "1973-06-01"], ["yugoslavya-federal", "yunanistan-cumhuriyeti", "1973-06-01", "1981-01-01"]],
+  "sinif_not": "1913 tahdidi ve 1927 Gevgeli-Vardar düzeltmesiyle kesinleşen hat; 1968'de etkin ihtilaf yok (1968-81 kaynağın kapsamı dışında).",
+  "kaynak": [{"ad": "US Department of State, International Boundary Study No. 79 (30.04.1968)", "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs079.pdf", "yer": "s. 8-9, 12-13, 18-19", "not": "Tahdit Haziran 1912, işaretleme 1913; son kesim 1927.", "okuma": "tam"}]
+ },
+ {
+  "kok": "k18-kongo-zambiya", "cift": "COD-ZMB", "ref": [25.0, -9.5],
+  "donemler": [["kongo-kinsasa", "zambiya", "1964-10-24", null]],
+  "sinif_not": "12.05.1894 İngiliz-Kongo anlaşmasının hattı. Mweru-Tanganika kesimi işaretlenmedi ve 1980'den itibaren tartışmalıdır; o kesimde fiilî hat bugünkü çizgiden ayrılabilir.",
+  "kaynak": [{"ad": "J. W. Donaldson, Marking Territory: demarcation of the DRC-Zambia boundary from 1894 to the present day, Durham doktora tezi, 2010", "url": "https://etheses.durham.ac.uk/id/eprint/328/1/Donaldson_-_Marking_Territory_2010.pdf", "yer": "s. 103-104, 188-192", "not": "1894 anlaşması; 1933'e dek su bölümü kesimi işaretlendi; 1980-89 Kaputa ihtilafı.", "okuma": "ilgili bölüm"}]
+ },
+ {
+  "kok": "k18-isvicre-liechtenstein", "cift": "CHE-LIE", "ref": [9.35, 47.1],
+  "donemler": [["isvicre", "liechtenstein", "1847-08-31", "1949-08-15"]],
+  "sinif_not": "Ren kesimi 31.08.1847 antlaşmasıyla düzenlendi; 1949'da Ellhorn'da yaklaşık 45 ha eşit toprak takası yapıldı (bu ölçekte görünmez).",
+  "kaynak": [{"ad": "Historisches Lexikon des Fürstentums Liechtenstein, Grenzen ve Ellhorn maddeleri", "url": "https://historisches-lexikon.li/Grenzen", "yer": "Grenzen; https://historisches-lexikon.li/Ellhorn", "not": "1847 Ren antlaşması; 1949 Ellhorn takası.", "okuma": "ilgili bölüm"}]
+ }
+]
