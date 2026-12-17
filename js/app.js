@@ -19991,7 +19991,11 @@ function kronoTemsilEdiliyor(k, derin) {
       });
     });
     out.sort(function (a, b) { return a.gi - b.gi; });
-    return out;
+    // Post-it #227: kart maddesi `ayni:` ile genel akıştaki eşini gösterir; eşi de
+    // listedeyse olay BİR KEZ çizilir (tek devlet görünümünde kart maddesi kalır).
+    var varOlan = {};
+    out.forEach(function (o) { if (o.m.kimlik) varOlan[o.m.kimlik] = true; });
+    return out.filter(function (o) { return !(o.m.ayni && varOlan[o.m.ayni]); });
   }
 
   var birlesikListe = [], birlesikDom = [];

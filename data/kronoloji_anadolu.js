@@ -444,7 +444,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"Büyük Selçuklu Sultanı Alparslan, Bizans İmparatoru IV. Romanos Diogenes'i Malazgirt'te ağır bir yenilgiye uğrattı; bu zafer Türkmen boylarının önündeki son büyük engeli kaldırarak Anadolu'nun kapılarını açtı. Anadolu Selçuklu Devleti'ni kuracak olan I. Süleyman Şah da bu fetih dalgasının içinde yer aldı.", ic_not_d:"(TDV `selcuklular` maddesinin taşıdığı baştaki bağlam; devletin kendisi 1075'te kurulacaktır.)",
   kaynak:"selcuklular", yer_kon:[39.1467,42.5397] },
 
-{ kimlik:"m-004806", taraflar:["selcuklu"], t:"1078-01-01", ic_not:"Çelişki: TDV «İznik» ana metni 1078, aynı madde Azîmî'den 1075 (467) fethini de aktarır. Yerleşim dilimi ve m-004846 ile aynı yıl (1078) alındı; CELISKI-DEFTERI Ç-POSTIT-1216-1 (post-it #227).", b:"I. Süleyman Şah tarafından kuruldu, İznik başkent oldu", tur:"kurulus",
+{ kimlik:"m-004806", ayni:"m-004846", taraflar:["selcuklu"], t:"1078-01-01", ic_not:"Çelişki: TDV «İznik» ana metni 1078, aynı madde Azîmî'den 1075 (467) fethini de aktarır. Yerleşim dilimi ve m-004846 ile aynı yıl (1078) alındı; CELISKI-DEFTERI Ç-POSTIT-1216-1 (post-it #227).", b:"I. Süleyman Şah tarafından kuruldu, İznik başkent oldu", tur:"kurulus",
   onem:5, dunya:2, kapsam:"ic", etiket:["kurulus", "İznik", "Süleyman Şah", "konu-siyasi"],
   yer_id:"İznik",
   d:"Malazgirt sonrası Anadolu'ya yayılan Türkmen beyleri arasından I. Süleyman Şah, İznik'i merkez edinerek Anadolu Selçuklu Devleti'ni kurdu. Devlet, kısa sürede Batı Anadolu'da Bizans'a karşı en güçlü Türk siyasi teşekkülü hâline geldi.",
@@ -486,7 +486,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"Halep'i kuşatan I. Süleyman Şah'ın ordusu, Suriye Selçuklu Hükümdarı Tutuş'un kuvvetleriyle Aynüseylem'de karşılaştı; Emîr Çubuk'un saf değiştirmesi ve Artuk Bey'in manevralarıyla bozguna uğradı (18 Safer 479 / 4 Haziran 1086). Süleyman Şah bir rivayete göre savaşta öldü, diğerine göre intihar etti; Halep Mezarlığı'na defnedildi.",
   kaynak:"selcuklular" },
 
-{ kimlik:"m-005010", sonra:["m-005015"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «Melikşah'ın ölümü üzerine serbest bırakılan Kılıcarslan»", taraflar:["selcuklu"], t:"1093-01-01", ic_not:"Post-it #227: 1092-01-01 Melikşah'ın ölümünden (19.11.1092) önceye düşüyordu; metin '1092 sonu - 1093 başı' diyor, m-005024 ile aynı yıl alındı.", b:"I. Kılıcarslan'ın İznik'e dönüp tahta çıkışı", tur:"hukumdar",
+{ kimlik:"m-005010", ayni:"m-005024", sonra:["m-005015"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «Melikşah'ın ölümü üzerine serbest bırakılan Kılıcarslan»", taraflar:["selcuklu"], t:"1093-01-01", ic_not:"Post-it #227: 1092-01-01 Melikşah'ın ölümünden (19.11.1092) önceye düşüyordu; metin '1092 sonu - 1093 başı' diyor, m-005024 ile aynı yıl alındı.", b:"I. Kılıcarslan'ın İznik'e dönüp tahta çıkışı", tur:"hukumdar",
   onem:3, dunya:2, kapsam:"ic", etiket:["Kılıcarslan", "tahta çıkış", "konu-hanedan"],
   yer_id:"İznik",
   d:"Melikşah'ın ölümü üzerine serbest bırakılan Kılıcarslan, Yâvegiyye Türkmenleri'nden kalabalık bir topluluğu yanına alarak İznik'e döndü ve 1092 sonu - 1093 başında şehri Ebü'l-Kāsım'ın kardeşi Ebü'l-Gāzî'den teslim aldı.",
@@ -498,14 +498,14 @@ window.KRONOLOJI_ANADOLU = [
   d:"I. Kılıcarslan, keşiş Pierre l'Ermite idaresindeki köylü ve maceracılardan oluşan Halk Haçlı Seferi ordusunu 1 Zilkade 489 / 21 Ekim 1096'da hemen hemen tamamen imha etti.",
   kaynak:"selcuklular" },
 
-{ kimlik:"m-005076", taraflar:["selcuklu"], t:"1097-06-19", b:"I. Haçlı Seferi: İznik Bizans'a teslim edildi, başkent Konya'ya taşındı", tur:"toprak-kayip",
+{ kimlik:"m-005076", ayni:"m-005075", taraflar:["selcuklu"], t:"1097-06-19", b:"I. Haçlı Seferi: İznik Bizans'a teslim edildi, başkent Konya'ya taşındı", tur:"toprak-kayip",
   onem:5, dunya:4, kapsam:"dis", etiket:["İznik", "I. Haçlı Seferi", "başkent", "konu-askeri", "konu-idari"],
   yer_id:"İznik",
   d:"I. Haçlı Seferi ordusunun kuşattığı İznik'te yardım ümidi kalmayan Selçuklu garnizonu, Bizans kumandanı Manuel Butumites'le anlaşarak şehri 19 Haziran 1097'de Bizans'a teslim etti; şehir Haçlılara değil Bizans'a geçti. Başkentini kaybeden I. Kılıcarslan, devletin merkezini Orta Anadolu'da Konya'ya taşımak zorunda kaldı — bu, Selçuklu tarihinin en kalıcı stratejik dönüşümlerinden biridir.",
   kaynak:"selcuklular",
   ic_not_kaynak:"IZNIK-1097-1010: başlık 'I. Haçlı Seferi İznik'i aldı' idi — TDV'ye göre şehir Haçlılara DEĞİL Bizans'a teslim edildi (D206). TDV `iznik` gövdesi GET 200 (10 Ekim 2026), birebir: \"… gören Türkler, Bizans Kumandanı Manuel Butumites’le anlaşarak şehri ona teslim ettiler (19 Haziran 1097).\" · TDV `haclilar`: \"Yardım alma ümidi kalmayan İznik garnizonu da şehri Bizans imparatoruna teslim etmeyi tercih etti (19 Haziran 1097). İznik’i ele geçirip yağmalayamayan Haçlılar bir hafta sonra …\" · TDV `selcuklular` (kaynak alanı) yalnız ay verir: \"… İznik kaybedildi (Haziran 1097) …\"; gün iznik/haclilar'dan. · TDV `konya`: \"Selçuklular’ın İznik’i 19 Haziran 1097’de Bizans’a teslim etmesi üzerine Selçuklu hükümdar ailesi tarafından Konya başşehir olarak seçildi.\"" },
 
-{ kimlik:"m-005079", taraflar:["selcuklu"], t:"1097-07-01", b:"Eskişehir yenilgisi ve Konya'nın başkent oluşu", tur:"idari",
+{ kimlik:"m-005079", taraflar:["selcuklu"], t:"1097-07-01", b:"Eskişehir (Dorylaion) yenilgisi", tur:"idari",
   onem:4, dunya:4, kapsam:"dis", etiket:["Konya", "başkent", "I. Haçlı Seferi", "konu-idari"],
   yer_id:"Eskişehir",
   d:"İznik'in kaybından sonra I. Kılıcarslan'ın ordusu Eskişehir yakınında Haçlı ordusuna yenildi (Temmuz 1097). Selçuklular Marmara ve Batı Anadolu'yu Bizans'a bırakıp Orta Anadolu'ya çekilmek zorunda kaldı; Kılıcarslan Konya'yı devletin yeni merkezi yaptı.",
