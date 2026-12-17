@@ -65,7 +65,7 @@ window.EKOKUMA_P76D = [
     +"Toprak kimin sorusu, vergi kimden ve asker nereden sorularının da cevabıdır. Tasarruf hakkının kayıt altına alınması, imparatorluğun son yarım asrında hem tapu düzeninin hem taşra maliyesinin temelini kurmuştur.",
   kesinlik:"kesin",
   olay:["1858-06-06|Arazi"],
-  kaynak:"TDV: arazi-kanunnamesi (Mehmet Âkif Aydın)" , "ic_not": "16.12 TEYİT2 [tek]: Ikinci kaynakta 1858 ve bes sinif (mulk, miri, vakif, metruk, mevat) uyumlu; 6 Haziran gunu ve mirasci sayilari (3->8, 9->3) bu sayfada yok: yalniz yil ve sinif teyitli. [k1: Land Code of 1858, encyclopedia.com (https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/land-code-1858)]"},
+  kaynak:"TDV: arazi-kanunnamesi (Mehmet Âkif Aydın)" , "ic_not": "16.12 TEYİT2 [tek]: Ikinci kaynakta 1858 ve bes sinif (mulk, miri, vakif, metruk, mevat) uyumlu; 6 Haziran gunu ve mirasci sayilari (3->8, 9->3) bu sayfada yok: yalniz yil ve sinif teyitli. [k1: Land Code of 1858, encyclopedia.com (https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/land-code-1858)] || 17.12 P6 [tek]: 1858 Arazi Kanunu ve mîrî, mülk, vakıf, metrûk ayrımlarının varlığı görüldü; makale beşli tasnifi topluca saymaz. 6 Haziran günü, mirasçı sayıları (3'ten 8'e, 9'dan 3'e) ve Cevdet Paşa komisyonu teyitsiz. [k1: Philippe Gelez, 'Adaptation of the 1858 Ottoman Land Code in Bosnia and Herzegovina', Journal of Islamic Law 5, 2024, https://journalofislamiclaw.com/current/article/view/283]"},
 
 // ── H-0010 · Dârülfünun (① kuruluş denemeleri) ─────────────────────────────
 { id:"teknik-darulfunun-dort-deneme", baslik:"Dârülfünun — dört kez kurulan üniversite", tur:"teknik-bilimsel",
@@ -99,7 +99,7 @@ window.EKOKUMA_P76D = [
     +"Dârülfünun'un dört kuruluş denemesi ve tarihleri kaynakta açıkça yazılıdır. Buna karşılık 1453'ü kuruluş yılı sayan resmî gerekçenin kendisi taranan ansiklopedi maddelerinde bulunamadı; iddianın dayandığı belge burada tartılmamıştır. Okurun elinde kesin olan şudur: ilk dârülfünun dersi 1863'tedir, kalıcı kuruluş 1900'dür.",
   kesinlik:"tartismali",
   olay:["1863-01-13|Dârülfünun"],
-  kaynak:"TDV: darulfunun (Ekmeleddin İhsanoğlu) — 1453 iddiasının gerekçesi taranan maddede bulunamadı" , "ic_not": "16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor."},
+  kaynak:"TDV: darulfunun (Ekmeleddin İhsanoğlu) — 1453 iddiasının gerekçesi taranan maddede bulunamadı" , "ic_not": "16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor. || 17.12 P6 [tek]: 1846 onerisi, 1900 kalici acilis ve 1453 medrese soyu iddiasi dogrulandi (ayni yayinin iki maddesi, tek kaynak sayildi). 13 Ocak 1863 ilk ders teyitsiz. [k1: I. Metin Kunt, E. Hooglund, 'Istanbul University' ve Z. Karabell, 'Darulfunun', Encyclopedia of the Modern Middle East and North Africa, https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/istanbul-university ; https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/darulfu]"},
 
 // ── H-0013 · Vilâyet Nizamnâmesi ──────────────────────────────────────────
 { id:"teknik-eyaletten-vilayete-1864", baslik:"Eyaletten vilâyete — 1864 Vilâyet Nizamnâmesi", tur:"teknik-bilimsel",

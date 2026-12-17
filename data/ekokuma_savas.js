@@ -99,7 +99,7 @@ window.EKOKUMA_SAVAS = [
   kesinlik:"kesin",
   olay:["1560-03-12","1560-05-14","1560-07-30"],
   kaynak:"TDV: cerbe (DİA 7, 1993, s. 391-392) · TDV: piyale-pasa (DİA 34, 2007, s. 296-297)",
-  gorsel:null, gorsel_kaynak:"aranmadı" , "ic_not": "16.12 TEYİT2 [okunmadi]: Arama (Treccani Gerba/Dragut) ham özet verdi, sayfa açılmadı."},
+  gorsel:null, gorsel_kaynak:"aranmadı" , "ic_not": "16.12 TEYİT2 [okunmadi]: Arama (Treccani Gerba/Dragut) ham özet verdi, sayfa açılmadı. || 17.12 P6 [tek]: 1560'ta muttefik donanmasinin Cerbe'de Osmanli donanmasina yenilmesi dogrulandi. 11-14 Mayis, 30 Temmuz ve kayip sayilari teyitsiz. [k1: Camillo Manfroni, 'Dragut', Enciclopedia Italiana, 1932, https://www.treccani.it/enciclopedia/dragut_(Enciclopedia-Italiana)/]"},
 
 { id:"savas-mohac-1526", ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: 29 Ağustos 1526): TDV mohac-muharebesi + Ö. Kumrular, \"Orta Avrupa'nın Kaderini Değiştiren Savaş: Mohaç Öncesi, Sonrası ve Kastilya'da Yankısı\", Belleten. Ordu mevcudu ve kayıp rakamları okunmadı.", tur:"savas-hikayesi",
   baslik:"Mohaç Meydan Muharebesi (29 Ağustos 1526)",

@@ -89,7 +89,7 @@ window.EKOKUMA_PADISAH2 = [
   kesinlik:"tartismali",
   olay:["1596-06-20|bizzat sefere çıktı","1596-10-26|Haçova"],
   kaynak:"TDV: mehmed-iii (Feridun Emecen)",
-  ic_not:"Kronoloji maddesinin başlığı 'yeniçeri baskısıyla bizzat sefere çıktı' — TDV hükmü (kendi isteği ağır basar) bu başlıkla gerilim hâlinde; kart bu gerilimi okura açıyor, madde başlığına dokunulmadı. 'Kanûnî'den sonra sefere bizzat çıkan ilk padişah' ifadesi TDV'de açıkça yazmadığı için metinden çıkarıldı (KUTU-G3 incelemesi). || 16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor.",
+  ic_not:"Kronoloji maddesinin başlığı 'yeniçeri baskısıyla bizzat sefere çıktı' — TDV hükmü (kendi isteği ağır basar) bu başlıkla gerilim hâlinde; kart bu gerilimi okura açıyor, madde başlığına dokunulmadı. 'Kanûnî'den sonra sefere bizzat çıkan ilk padişah' ifadesi TDV'de açıkça yazmadığı için metinden çıkarıldı (KUTU-G3 incelemesi). || 16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor. || 17.12 P6 [tek]: III. Mehmed doneminde Egri'nin alinmasi ve 1596 Hacova zaferi dogrulandi. Cuma protestosu, vaiz sahnesi ve seferin saiki teyitsiz. [k1: Encyclopedia.com, 'Empire, Ottoman', https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/empire-ottoman]",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── III. MEHMED (2) ─────────────────────────────────────────────────────────
@@ -185,7 +185,7 @@ window.EKOKUMA_PADISAH2 = [
   kesinlik:"kesin",
   olay:["1856-02-18|Islahat Fermanı","1861-06-25|Abdülmecid'in vefatı"],
   kaynak:"TDV: abdulmecid (Cevdet Küçük) · TDV: abdulaziz (Cevdet Küçük)",
-  ic_not:"Elçilerle doğrudan görüşme ve balolara katılma, tartisma-p75b-kirim-ittifak-kultur-borc kartında bir cümleyle geçiyor; bu kart padişahın şahsına odaklı, nişan/ziyaret iadesi/Canning/sadrazam sayısı orada yok. 'Yirmi yıllık saltanatında yirmi iki sadrazam değiştirdi' TDV cümlesi; değişiklik sayısı mı kişi sayısı mı olduğu TDV'de ayrılmıyor. Son cümle TDV abdulaziz'den. || 16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor.",
+  ic_not:"Elçilerle doğrudan görüşme ve balolara katılma, tartisma-p75b-kirim-ittifak-kultur-borc kartında bir cümleyle geçiyor; bu kart padişahın şahsına odaklı, nişan/ziyaret iadesi/Canning/sadrazam sayısı orada yok. 'Yirmi yıllık saltanatında yirmi iki sadrazam değiştirdi' TDV cümlesi; değişiklik sayısı mı kişi sayısı mı olduğu TDV'de ayrılmıyor. Son cümle TDV abdulaziz'den. || 16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor. || 17.12 P6 [tek]: Yalniz Fransizca bilmesi, Bati tarzi egilimi ve 25 Haziran 1861 olumu dogrulandi. Balo, Legion d'honneur ve 'ilk padisah' iddialari teyitsiz (arama ozetinde Eldem sunumu nisani 28 Aralik 1855 gosteriyor; okunmadi, kontrol edilmeli). [k1: Ettore Rossi, 'Abd ul-Megid I', Enciclopedia Italiana, 1929, https://www.treccani.it/enciclopedia/abd-ul-megid-i_(Enciclopedia-Italiana)/]",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── ABDÜLAZİZ ───────────────────────────────────────────────────────────────
