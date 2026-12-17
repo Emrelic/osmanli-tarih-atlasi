@@ -1296,11 +1296,9 @@ function tabiGovdeRengi(id, t, asil) {
 
 // ── HİMAYE DIŞ HATTI (Emre, 17 Aralık 2026) ─────────────────────────────
 // Künyesinde tabi:[{…, ust, tur:"himaye"}] olan yerel devlet kendi renginde
-// boyanır; süzerenin toprağı ile birleşiminin DIŞ kenarı süzerenin rengiyle
-// kalın çizilir. Yalnız TARAYICI çizimi: motor, d_sinirlar, A-F sınıfları ve
+// boyanır; YALNIZ himaye toprağının DIŞ kenarı süzerenin rengiyle kalın
+// çizilir (Emre, 17.12: "Daralt" — süzeren gövdesi çerçeveye katılmaz). Yalnız TARAYICI çizimi: motor, d_sinirlar, A-F sınıfları ve
 // duvarlar bundan habersizdir. Geometri devlet-kenar verisinden (A ∪ dolgu) gelir.
-// Birleşimin yalnız himaye toprağına DEĞEN parçaları çizilir: Tunus himayesi
-// Fransa anakarasını çerçevelemesin.
 var _himayeImza = "", _himayeListe = null, _himayeGun = null;
 function _himayeler(t) {
   if (!_himayeListe) {
@@ -1313,21 +1311,6 @@ function _himayeler(t) {
     });
   }
   return _himayeListe.filter(function (h) { return h.fi <= t && t < h.ti; });
-}
-function _noktaHalkada(p, r) {
-  var ic = false;
-  for (var i = 0, j = r.length - 1; i < r.length; j = i++)
-    if ((r[i][1] > p[1]) !== (r[j][1] > p[1]) &&
-        p[0] < (r[j][0] - r[i][0]) * (p[1] - r[i][1]) / (r[j][1] - r[i][1]) + r[i][0]) ic = !ic;
-  return ic;
-}
-// Poligon, yerel gövdenin köşelerinden birini içeriyor mu (seyrek örnek).
-function _himayeDegiyor(poli, yerel) {
-  return yerel.some(function (mp) {
-    return mp.some(function (y) {
-      return y[0].some(function (n, i) { return i % 7 === 0 && _noktaHalkada(n, poli[0]); });
-    });
-  });
 }
 function himayeHatGuncelle(veri) {
   var kaynak = harita.getSource("himaye-hat");
@@ -1343,20 +1326,16 @@ function himayeHatGuncelle(veri) {
     if (govde[kim] && govde[kim].length) (gruplar[h.ust] = gruplar[h.ust] || []).push(kim);
   });
   var imza = Object.keys(gruplar).map(function (u) {
-    return u + ":" + [u].concat(gruplar[u]).map(function (id) {
+    return u + ":" + gruplar[u].map(function (id) {
       return id + "/" + _kenarImza(govde[id] || []); }).join(",");
   }).join(";");
   if (imza === _himayeImza) return;
   _himayeImza = imza;
   var fs = Object.keys(gruplar).map(function (ust) {
     var yerel = gruplar[ust].map(function (id) { return govde[id]; });
+    // YALNIZ dış halka: iç boşluklar (enklav, boyasız bozkır) kalın hatla çevrilmez.
+    var birlesim = _kenarBirlestir(yerel).map(function (p) { return [p[0]]; });
     var ix = _cDevletIx()[ust];
-    var ana = govde[ust] ? ust : ix && ix.harita;
-    var parcalar = yerel.concat(govde[ana] && govde[ana].length ? [govde[ana]] : []);
-    var birlesim = _kenarBirlestir(parcalar)
-      .filter(function (poli) { return _himayeDegiyor(poli, yerel); })
-      // YALNIZ dış halka: iç boşluklar (enklav, boyasız bozkır) kalın hatla çevrilmez.
-      .map(function (p) { return [p[0]]; });
     var r = _DEVLET_RENK[ust] || (ix && ix.harita && _DEVLET_RENK[ix.harita]) || "#333333";
     return { type: "Feature", properties: { id: ust, renk: koyuTon(r, 0.35) },
              geometry: { type: "MultiPolygon", coordinates: birlesim } };
