@@ -168,3 +168,6 @@ Bu plan itme/yayın/silme onayı DEĞİLDİR; o onaylar her makinenin kendi ekra
 - HAVVA (hemen): 1075-1078 grubu #227 #228 #230 #231 #232 #233 #234 + eski çağ #241 #225.
 - EMRELIC (sınır teslimi 23:30 dan sonra): 1923 grubu #218 #219 #220 #236 #237 #238 #239 + 2000 grubu #222 #223 #224 #240.
 - UMIT post-it almaz (GitHub anahtarı 401). Her makinede aynı anda 1 post-it oturumu; yazma kipinde, dalı KASA ya.
+
+## 17.12 ~21:45 — Emre kuralı: 1 olay = 1 oturum; işi biten oturum arşivlenir
+- Post-it dahil her makinede. Not GitHub da açık kalır; cevap gelirse yeni oturum devralır. UMIT GitHub anahtarı: Emre kendi eliyle yeniler.
