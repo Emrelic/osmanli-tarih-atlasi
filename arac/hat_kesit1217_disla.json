@@ -31,14 +31,20 @@
   "d2000-de-dk-3 (2000.js)"
  ],
  "k17-avusturya-macaristan-1921-1-1921-12-05": [
+  "d1922-at-hu-sopron (avrupa_orta.js)",
   "d1923-at-hu-1 (avrupa_orta.js)",
   "d1923-at-hu-2 (avrupa_orta.js)",
-  "d1923-at-hu-3 (avrupa_orta.js)",
-  "d1923-at-hu-4 (avrupa_orta.js)"
+  "d1923-at-hu-3 (avrupa_orta.js)"
  ],
  "k17-finlandiya-isvec-1-1917-12-06": [
   "d1923-fi-se (avrupa_bati.js)",
   "d1950-finlandiya-isvec (1950.js)"
+ ],
+ "k17-irak-turkiye-1926-1-1926-06-05": [
+  "d1950-turkiye-cumh-irak-krallig (1950.js)"
+ ],
+ "k17-irak-turkiye-1926-1-1958-07-14": [
+  "d2000-iq-tr (2000.js)"
  ],
  "k17-macar-hirvat-trianon-1-1921-07-26": [
   "d1923-hu-yu-hirvatistan (avrupa_orta.js)",
@@ -106,6 +112,12 @@
   "d2000-de-pl-1 (2000.js)",
   "d2000-de-pl-2 (2000.js)",
   "d2000-de-pl-3 (2000.js)"
+ ],
+ "k17-romanya-bulgaristan-1940-1-1947-12-30": [
+  "d1950-bulgaristan--romanya-halk-k1 (1950.js)",
+  "d1950-bulgaristan--romanya-halk-k2 (1950.js)",
+  "d1950-bulgaristan--romanya-halk-k3 (1950.js)",
+  "d1950-bulgaristan--romanya-halk-k4 (1950.js)"
  ],
  "k17-rusya-iran-ermeni-1-1828-02-22": [
   "g3-rus-ir-DEGISTI-aras-talis-1893 (komsu.js)",

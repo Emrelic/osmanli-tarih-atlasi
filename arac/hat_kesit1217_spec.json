@@ -1449,5 +1449,128 @@
     "okuma": "tam"
    }
   ]
+ },
+ {
+  "kok": "k17-irak-turkiye-1926",
+  "cift": "IRQ-TUR",
+  "parca_no": 1,
+  "a_nokta": null,
+  "b_nokta": null,
+  "ref": [
+   42.68,
+   37.14
+  ],
+  "donemler": [
+   [
+    "irak-kralligi",
+    "turkiye-cumhuriyeti",
+    "1926-06-05",
+    "1958-07-14"
+   ],
+   [
+    "irak-cumhuriyeti",
+    "turkiye-cumhuriyeti",
+    "1958-07-14",
+    null
+   ]
+  ],
+  "sinif_not": "5 Haziran 1926 Ankara Antlaşması bugünkü Türkiye-Irak sınırını çizdi (TDV).",
+  "kaynak": [
+   {
+    "ad": "Uğur Sipahioğlu / Ahmet Gündüz, TDV İA 'Musul'",
+    "url": "https://islamansiklopedisi.org.tr/musul--irak",
+    "yer": "Osmanlılar Dönemi ve Musul Meselesi",
+    "not": "5 Haziran 1926 antlaşmasıyla bugünkü Türkiye-Irak sınırı çizildi.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "TDV İA 'Irak'",
+    "url": "https://islamansiklopedisi.org.tr/irak--ulke",
+    "yer": "Tarih",
+    "not": "14 Temmuz 1958'de subaylar iktidarı ele geçirdi.",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "k17-romanya-bulgaristan-1940",
+  "cift": "BGR-ROU",
+  "parca_no": 1,
+  "a_nokta": null,
+  "b_nokta": null,
+  "ref": [
+   28.57,
+   43.755
+  ],
+  "donemler": [
+   [
+    "romanya-kralligi",
+    "bulgaristan-kralligi",
+    "1940-09-07",
+    "1946-09-15"
+   ],
+   [
+    "romanya-kralligi",
+    "bulgaristan-halk",
+    "1946-09-15",
+    "1947-12-30"
+   ],
+   [
+    "romanya-halk",
+    "bulgaristan-halk",
+    "1947-12-30",
+    "1989-12-22"
+   ],
+   [
+    "romanya-cumhuriyeti",
+    "bulgaristan-halk",
+    "1989-12-22",
+    "1990-11-15"
+   ],
+   [
+    "romanya-cumhuriyeti",
+    "bulgaristan-cumhuriyeti",
+    "1990-11-15",
+    null
+   ]
+  ],
+  "sinif_not": "Craiova (7 Eylül 1940) ile Güney Dobruca Bulgaristan'a geçti ve 1947 barışıyla öyle kaldı; 1878-1913 hattı 'bugünkü sınır' diyen kaynak bulunmadığı için yazılmadı; Tuna kesimi için ayrı ifade yok.",
+  "kaynak": [
+   {
+    "ad": "Treccani, 'Dobrugia'",
+    "url": "https://www.treccani.it/enciclopedia/dobrugia/",
+    "yer": "madde metni",
+    "not": "7 Eylül 1940 Craiova ile Güney Dobruca Bulgaristan'a geçti; 1947 antlaşmasıyla Bulgaristan'da kaldı.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "Treccani (Enciclopedia Italiana), 'Bulgaria'",
+    "url": "https://www.treccani.it/enciclopedia/bulgaria_res-5c638ab1-87e5-11dc-8e9d-0016357eee51_(Enciclopedia-Italiana)/",
+    "yer": "tarih eki",
+    "not": "Cumhuriyet 15 Eylül 1946'da ilan edildi.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "Treccani, 'Romania'",
+    "url": "https://www.treccani.it/enciclopedia/romania/",
+    "yer": "Il regime comunista",
+    "not": "30 Aralık 1947'de Kral Mihai tahttan çekilmeye zorlandı.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "Encyclopaedia Universalis, Roumanie 16-28 décembre 1989",
+    "url": "https://www.universalis.fr/evenement/16-28-decembre-1989-renversement-de-la-dictature-de-nicolae-ceausescu/",
+    "yer": "olay metni",
+    "not": "22 Aralık'ta Ceauşescu yönetiminin yerini Ulusal Kurtuluş Cephesi Konseyi aldı.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "BNR (Bulgar radyosu; akademik değil, yalnız ad değişikliği günü)",
+    "url": "https://old-news.bnr.bg/en/post/101373468/30-years-since-proclamation-of-republic-of-bulgaria",
+    "yer": "15.11.2020 haberi",
+    "not": "Otuz yıl önce bu gün halk cumhuriyetinin adı Bulgaristan Cumhuriyeti oldu.",
+    "okuma": "tam"
+   }
+  ]
  }
 ]

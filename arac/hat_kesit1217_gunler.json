@@ -267,6 +267,14 @@
   "okuma": "ozet"
  },
  {
+  "gun": "1926-06-05",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1926-06-05",
+  "ad": "TDV İA Musul",
+  "url": "https://islamansiklopedisi.org.tr/musul--irak",
+  "okuma": "tam"
+ },
+ {
   "gun": "1927-01-01",
   "durum": "dogrulandi",
   "kaynak_gunu": "1927",
@@ -311,6 +319,14 @@
   "okuma": "ozet"
  },
  {
+  "gun": "1940-09-07",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1940-09-07",
+  "ad": "Treccani Dobrugia",
+  "url": "https://www.treccani.it/enciclopedia/dobrugia/",
+  "okuma": "tam"
+ },
+ {
   "gun": "1941-04-06",
   "durum": "dogrulandi",
   "kaynak_gunu": "1941-04-06",
@@ -346,6 +362,14 @@
   "okuma": "ozet"
  },
  {
+  "gun": "1946-09-15",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1946-09-15",
+  "ad": "Treccani Bulgaria",
+  "url": "https://www.treccani.it/enciclopedia/bulgaria_res-5c638ab1-87e5-11dc-8e9d-0016357eee51_(Enciclopedia-Italiana)/",
+  "okuma": "tam"
+ },
+ {
   "gun": "1946-11-17",
   "durum": "dogrulandi",
   "kaynak_gunu": "1946-11-17",
@@ -353,6 +377,14 @@
   "ad": "MJP Perpignan, 1907 antlaşması notu",
   "url": "https://mjp.univ-perp.fr/constit/th1907.htm",
   "okuma": "ozet"
+ },
+ {
+  "gun": "1947-12-30",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1947-12-30",
+  "ad": "Treccani Romania",
+  "url": "https://www.treccani.it/enciclopedia/romania/",
+  "okuma": "tam"
  },
  {
   "gun": "1948-05-14",
@@ -470,6 +502,14 @@
   "okuma": "ozet"
  },
  {
+  "gun": "1958-07-14",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1958-07-14",
+  "ad": "TDV İA Irak",
+  "url": "https://islamansiklopedisi.org.tr/irak--ulke",
+  "okuma": "tam"
+ },
+ {
   "gun": "1960-04-27",
   "durum": "dogrulandi",
   "kaynak_gunu": "1960-04-27",
@@ -523,6 +563,14 @@
   "okuma": "ozet"
  },
  {
+  "gun": "1989-12-22",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1989-12-22",
+  "ad": "Universalis",
+  "url": "https://www.universalis.fr/evenement/16-28-decembre-1989-renversement-de-la-dictature-de-nicolae-ceausescu/",
+  "okuma": "tam"
+ },
+ {
   "gun": "1989-12-31",
   "durum": "dogrulandi",
   "kaynak_gunu": "1989-12-31",
@@ -538,6 +586,14 @@
   "ad": "lex.dk, Tyskland",
   "url": "https://lex.dk/Tyskland",
   "okuma": "ozet"
+ },
+ {
+  "gun": "1990-11-15",
+  "durum": "dogrulandi",
+  "kaynak_gunu": "1990-11-15",
+  "ad": "BNR",
+  "url": "https://old-news.bnr.bg/en/post/101373468/30-years-since-proclamation-of-republic-of-bulgaria",
+  "okuma": "tam"
  },
  {
   "gun": "1991-05-24",
