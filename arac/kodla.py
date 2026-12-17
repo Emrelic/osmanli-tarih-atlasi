@@ -200,6 +200,80 @@ def _havuz_kodla(havuz_metni):
     return govde, len(halkalar), sum(len(h) for h in halkalar)
 
 
+def _degerler_np(b):
+    """Akıştaki BÜTÜN varint'ler → int32 dizi (`_oku`nun zikzak çözümü, toplu). Kapsam dışı
+    (int32'ye sığmayan ya da 5 bayttan uzun) değerde None: çağıran yavaş yola düşer."""
+    import numpy as np
+    a = np.frombuffer(b, dtype=np.uint8)
+    if len(a) and a[-1] & 0x80:
+        raise ValueError("akış yarım varint ile bitiyor")
+    cik, i, boy = [], 0, 1 << 19
+    while i < len(a):
+        j = min(i + boy, len(a))
+        while a[j - 1] & 0x80:                 # dilim varint ortasında kesilmesin
+            j += 1
+        d = a[i:j]
+        son = np.flatnonzero(d < 0x80)
+        bas = np.empty_like(son)
+        bas[0] = 0
+        bas[1:] = son[:-1] + 1
+        uz = son - bas
+        if uz.max() > 4:
+            return None
+        z = (d[bas] & 0x7F).astype(np.int64)
+        for k in range(1, int(uz.max()) + 1):
+            m = uz >= k
+            z[m] |= (d[bas[m] + k] & 0x7F).astype(np.int64) << (7 * k)
+        v = np.where(z & 1, -((z + 1) >> 1), z >> 1)
+        if v.max() >= 2 ** 31 or v.min() < -2 ** 31:
+            return None
+        cik.append(v.astype(np.int32))
+        i = j
+    top = np.empty(sum(len(c) for c in cik), dtype=np.int32)
+    k = 0
+    cik.reverse()
+    while cik:
+        c = cik.pop()
+        top[k:k + len(c)] = c
+        k += len(c)
+    return top
+
+
+def _coz_havuz_akis(b):
+    """`_coz_havuz(b)` ile AYNI halkalar, BİRER BİRER (17 Aralık 2026): bütün noktaları
+    Python listesi olarak bir arada tutmaz (devletler_harita'da tepe 4,2 GB → ölçüm:
+    denetim/DENETLE-RAM-1217.md). numpy yoksa ya da akış kapsam dışıysa eski yol."""
+    try:
+        import numpy as np
+        v = _degerler_np(b)
+    except ImportError:
+        v = None
+    if v is None:
+        yield from _coz_havuz(b)
+        return
+    n, i, yer = int(v[0]), 1, []
+    for _ in range(n):
+        m = int(v[i])
+        yer.append((i + 1, m))
+        i += 1 + 2 * m
+    k = int(v[i])
+    if i + 1 + k != len(v):
+        raise ValueError("akış sonunda %d değer arttı — biçim uyuşmuyor" % (len(v) - i - 1 - k))
+    # negatif sıfır kuyruğu: düz sıra numarası → halka
+    eksi, sira, h, kum = {}, 0, 0, 0
+    for d in v[i + 1:].tolist():
+        sira += d
+        while sira >= kum + 2 * yer[h][1]:
+            kum += 2 * yer[h][1]
+            h += 1
+        eksi.setdefault(h, []).append(sira - kum)
+    for h, (bas, m) in enumerate(yer):
+        xy = np.cumsum(v[bas:bas + 2 * m].reshape(m, 2), axis=0, dtype=np.int64) / OLCEK
+        for s in eksi.get(h, ()):
+            xy[s // 2, s % 2] = -0.0
+        yield xy.tolist()
+
+
 def _havuz_metin_parcalari(b):
     """`_havuz_metinle(b)` ile BİREBİR aynı metni parça parça verir (birleşimi = o metin).
     Kapı yalnız sha256 ister; 100 MB'lık metni tek dizgide kurmak gerekmez
@@ -210,15 +284,15 @@ def _havuz_metin_parcalari(b):
         for _ in range(n):
             v, k = _oku(b, k)
             sayilar.append(v)
-        halkalar = _coz_havuz(b[k:])
+        halkalar = _coz_havuz_akis(b[k:])
         yield "["
-        j = 0
         for x, n in enumerate(sayilar):
-            yield ("," if x else "") + _metinle(halkalar[j:j + n])
-            j += n
+            yield ("," if x else "") + _metinle([next(halkalar) for _ in range(n)])
+        if next(halkalar, None) is not None:
+            raise ValueError("yuva sayıları havuzdan az")
         yield "]"
         return
-    halkalar = _coz_havuz(b)
+    halkalar = _coz_havuz_akis(b)
     yield "["
     for x, nk in enumerate(halkalar):
         yield ("," if x else "") + "[" + ",".join(
@@ -1495,12 +1569,14 @@ def _yaz_c(dizin, onek, havuz_b, sonek, ozgun_sha=""):
 
 def _oku_c(dizin):
     import base64
-    with open(os.path.join(dizin, DP_JS), encoding="utf-8") as f:
-        satirlar = f.read().split("\n")
+    def satirlar(yol):
+        with open(yol, encoding="utf-8") as f:
+            for s in f:
+                yield s.rstrip("\n")
     onek = b64 = None
     sha = ""
     n_dilim = 1
-    for s in satirlar:
+    for s in satirlar(os.path.join(dizin, DP_JS)):
         if s.startswith(ONEK_ADI + "="):
             onek = base64.b64decode(s[len(ONEK_ADI) + 2:-2]).decode("utf-8")
         elif s.startswith(B64_ADI + "="):
@@ -1519,12 +1595,19 @@ def _oku_c(dizin):
     dilimler = [b64]
     for k in range(2, n_dilim + 1):
         ad = "%s_%d=" % (B64_ADI, k)
-        with open(os.path.join(dizin, _ek_ad(k)), encoding="utf-8") as f:
-            sat = [x for x in f.read().split("\n") if x.startswith(ad)]
+        sat = [x for x in satirlar(os.path.join(dizin, _ek_ad(k))) if x.startswith(ad)]
         if len(sat) != 1:
             raise ValueError("%s içinde %s bulunamadı" % (_ek_ad(k), ad[:-1]))
         dilimler.append(sat[0][len(ad) + 1:-2])
-    havuz = base64.b64decode("".join(dilimler))
+    del b64
+    if all(len(d) % 4 == 0 for d in dilimler):      # bağımsız çözülebilir ⇒ birleşik metin kurma
+        havuz = bytearray()
+        dilimler.reverse()
+        while dilimler:
+            havuz += base64.b64decode(dilimler.pop())
+        havuz = bytes(havuz)
+    else:
+        havuz = base64.b64decode("".join(dilimler))
     with open(os.path.join(dizin, UST_JS), encoding="utf-8", newline="") as f:
         sonek = f.read()
     return onek, havuz, sonek, sha

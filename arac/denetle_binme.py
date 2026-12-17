@@ -39,6 +39,7 @@ if ((getattr(sys.stdout, "encoding", None) or "").lower() not in ("utf-8", "utf8
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import denetle_bosluk as B  # noqa: E402
+import govde_oku  # noqa: E402
 from shapely.geometry import Polygon  # noqa: E402
 import shapely  # noqa: E402
 from shapely.ops import unary_union as _uu  # noqa: E402
@@ -71,8 +72,9 @@ def _veri_dizini():
 
 
 def _oku(dosya, adlar):
-    metin = open(os.path.join(B.DATA, dosya), encoding="utf-8").read()
-    return [B._dizi(metin, a) for a in adlar]
+    # 17 Aralık 2026: az bellekli ortak okuyucu — denetle Değişmez 8'in açtığı kopya paylaşılır.
+    H = govde_oku.oku(os.path.join(B.DATA, dosya))
+    return [H[a] for a in adlar]
 
 
 def _poligon(halka_havuz, parca_halka, i, onek):
@@ -164,6 +166,17 @@ def kirilma_gunleri(D):
     return sorted(g)
 
 
+def _unut(govdeler):
+    """Bu kesitte kullanılmayan geometriyi bırak: günler sırayla taranır, aynı gövde ancak
+    ardışık günlerde yinelenir. Yeniden gerekirse aynı girdiden yeniden kurulur (sonuç aynı)."""
+    canli = {(k, a) for k, (a, _) in govdeler.items()}
+    for k in [k for k in _GOVDE if k not in canli]:
+        del _GOVDE[k]
+    parca = {("O", i[1]) if isinstance(i, tuple) else ("Y", i) for _, a in canli for i in a}
+    for k in [k for k in _PARCA if k not in parca]:
+        del _PARCA[k]
+
+
 def kesit_olc(gun, D, PARCA):
     """[(a, b, km²)] — km² ≥ ASGARI_KM2 olan devlet çiftleri, büyükten küçüğe."""
     govdeler = yabanci_devlet_govdeleri(gun)
@@ -183,6 +196,7 @@ def kesit_olc(gun, D, PARCA):
             km = _CIFT[ck]
             if km >= ASGARI_KM2:
                 sonuc.append((a, b, round(km)))
+    _unut(govdeler)
     return sorted(sonuc, key=lambda t: -t[2])
 
 
@@ -212,19 +226,43 @@ def ornek_olc(D, PARCA):
             "ornek_kesit": len(gunler), "ornek_adim": ORNEK_ADIM}
 
 
-def kapi():
-    """denetle.py için: (çıkış 0/1/2, tek satır özet). Üretilmiş veri/tavan yoksa 2."""
+def _olcum_izi():
+    import inspect
+    return [inspect.getsource(x) for x in (
+        ornek_gunleri, ornek_olc, kesit_olc, _unut, osmanli_govde, yabanci_devlet_govdeleri,
+        _govde, _poligon, _km2, B._km2, unary_union)] + [ASGARI_KM2, ORNEK_ADIM]
+
+
+def kapi(onbellek=None):
+    """denetle.py için: (çıkış 0/1/2, tek satır özet). Üretilmiş veri/tavan yoksa 2.
+
+    Girdisi YALNIZ motor çıktısıdır (yerleşim/kronoloji verisi girmez) ⇒ `onbellek`
+    (`denetle --yerel`) verilirse harita değişmedikçe saklanan ölçüm kullanılır; tavan kıyası
+    her seferinde yapılır."""
     B.DATA = _veri_dizini()
+    ka = onbellek.anahtar("3b", _olcum_izi()) if onbellek is not None else None
+    sakli = bool(ka) and onbellek.var(ka)
     for f in ("donemler.js", "devletler_harita.js"):
-        if not os.path.exists(os.path.join(B.DATA, f)):
+        if not sakli and not os.path.exists(os.path.join(B.DATA, f)):
             return 2, "%s altında %s yok (coz-c gerekir)" % (B.DATA, f)
     if not os.path.exists(TAVAN_YOL):
         return 2, "tavan dosyası yok (%s)" % TAVAN_YOL
     tavan = json.load(open(TAVAN_YOL, encoding="utf-8"))
     if "ornek_gun_km2" not in tavan:
         return 2, "tavan dosyasında örnek tavanı yok (--ornek --tavan-yaz)"
-    havuz, ph, D = _oku("donemler.js", ["PARCALAR", "PARCA_HALKA", "DONEMLER"])
-    o = ornek_olc(D, (havuz, ph))
+    if sakli:
+        o = onbellek.al(ka)
+    else:
+        if ka:
+            import denetle
+            denetle._d8_govde_kimlik()      # saklanacak ölçüm sitenin gövdesinden olmalı
+        havuz, ph, D = _oku("donemler.js", ["PARCALAR", "PARCA_HALKA", "DONEMLER"])
+        o = ornek_olc(D, (havuz, ph))
+        for d in (_VERI, _PARCA, _GOVDE, _CIFT):     # süreç sürecek: geometriyi bırak
+            d.clear()
+        del havuz, ph, D
+        if ka:
+            onbellek.koy(ka, o)
     ozet = "%d/%d örnek günde binme · %d km² (tavan %d gün · %d km²)" % (
         o["ornek_binen_gun"], o["ornek_kesit"], o["ornek_gun_km2"],
         tavan["ornek_binen_gun"], tavan["ornek_gun_km2"])

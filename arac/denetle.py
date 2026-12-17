@@ -17,6 +17,7 @@ Kullanım:
 Değişmez 2: açık > 0; Değişmez 3: çelişki > beklenen üst sınır).
 """
 import argparse
+import bisect
 import glob
 import io
 import json
@@ -24,6 +25,7 @@ import math
 import os
 import re
 import sys
+from collections import OrderedDict
 from datetime import date, timedelta
 
 # ⚠️ KORUMALI. İki TextIOWrapper aynı buffer'ı sararsa ilki çöp toplandığında
@@ -5463,16 +5465,62 @@ def _d8_govde_kimlik():
                 % (kaynak, h.hexdigest()[:12], m.group(1)[:12]))
 
 
+def _d8_bolgeler():
+    """(bölgeler, zaman pencereleri | None, damga eki) — sitenin çizdiği bölge çizgileri."""
+    B = _d8_js(os.path.join(DATA, "bolgeler.js"))
+    # 🔴 ZAMAN PENCERELİ BÖLGE (Emre, 17 Ekim 2026): site bölge çizgisini
+    #   `bolge_pencere.js`ten çizer (arac/uret_bolge_pencere.py, iniş adımı).
+    #   8b SİTENİN ÇİZDİĞİNİ ölçer ⇒ dosya varsa pencere geometrisi, yoksa
+    #   eski zamansız `g` (eski ağaçlar). Hangisinin ölçüldüğü damgaya yazılır.
+    _bp = os.path.join(DATA, "bolge_pencere.js")
+    if not os.path.isfile(_bp):
+        return B["BOLGELER"], None, " · bölge ZAMANSIZ (bolge_pencere.js yok)"
+    P = _d8_js(_bp)["BOLGE_PENCERE"]
+    return B["BOLGELER"], {b["ad"]: [(pad(f), pad(t), P["g"][gi]) for f, t, gi in b["p"]]
+                           for b in P["b"]}, " · bölge PENCERELİ"
+
+
 class _D8Govde:
     """Motor gövdesi: gün → o gün boyalı parçalar (lon/lat shapely)."""
 
-    def __init__(self):
+    GEO_NOKTA = 4_000_000      # önbellekte tutulan shapely nokta sayısı (~64 MB + ek yük)
+
+    def __init__(self, secim=None):
+        """`secim`: [(gün, kutu), ...] verilirse YEREL okuma — yalnız o günlerde boyalı ve o
+        kutulara değen parçaların noktaları yüklenir; `kesit` başka soruya HATA verir."""
         from shapely.geometry import Polygon
+        import govde_oku
         self._Polygon = Polygon
         _d8_govde_kimlik()          # 🔴 ölçmeden ÖNCE: doğru gövde mi?
-        H = _d8_js(os.path.join(DATA, "devletler_harita.js"))
-        D = _d8_js(os.path.join(DATA, "donemler.js"))
-        B = _d8_js(os.path.join(DATA, "bolgeler.js"))
+        self._secim = None if secim is None else {(g, tuple(k)) for g, k in secim}
+        self._istenen = {}
+
+        def donemler_H(H):
+            return [(d["id"], dn.get("f") or "0000", dn.get("t") or "9999", dn.get("g") or [])
+                    for d in H["DEVLET_HARITA"] for dn in d.get("dnm") or []]
+
+        def donemler_D(D):
+            return [(k, d.get("f") or "0000", d.get("t") or "9999", d.get(a) or [])
+                    for d in D["DONEMLER"] for a, k in (("o", "OSMANLI"), ("v", "OSM-TABI"))]
+
+        def secici(ki, halka_adi, donemler):
+            if secim is None:
+                return None
+            gunler = sorted({gn(g) for g, _ in self._secim})
+
+            def parcalar(cik):
+                s = self._istenen[ki] = set()
+                for _, f, t, ps in donemler(cik):
+                    i = bisect.bisect_left(gunler, gn(f))
+                    if i < len(gunler) and gunler[i] < gn(t):
+                        s.update(p for p in ps if isinstance(p, int))
+                return s
+            return govde_oku.bolge_secici(halka_adi, parcalar, [k for _, k in self._secim])
+
+        H = govde_oku.oku(os.path.join(DATA, "devletler_harita.js"),
+                          secici(0, "DEVLET_PARCA_HALKA", donemler_H))
+        D = govde_oku.oku(os.path.join(DATA, "donemler.js"),
+                          secici(1, "PARCA_HALKA", donemler_D))
         # Damga: gövde dosyasının yazıldığı an + motorun parmak izi (URETIM_IZI
         # zaman taşımıyor — yalnız girdi/motor sha256'ları).
         import time as _t
@@ -5481,69 +5529,78 @@ class _D8Govde:
             _t.strftime("%Y-%m-%d %H:%M", _t.localtime(
                 os.path.getmtime(os.path.join(DATA, "devletler_harita.js")))),
             (iz.get("uret_petek.py") or "?")[:8])
-        self.bolgeler = B["BOLGELER"]
-        # 🔴 ZAMAN PENCERELİ BÖLGE (Emre, 17 Ekim 2026): site bölge çizgisini
-        #   `bolge_pencere.js`ten çizer (arac/uret_bolge_pencere.py, iniş adımı).
-        #   8b SİTENİN ÇİZDİĞİNİ ölçer ⇒ dosya varsa pencere geometrisi, yoksa
-        #   eski zamansız `g` (eski ağaçlar). Hangisinin ölçüldüğü damgaya yazılır.
-        _bp = os.path.join(DATA, "bolge_pencere.js")
-        self.bolge_pencere = None
-        if os.path.isfile(_bp):
-            P = _d8_js(_bp)["BOLGE_PENCERE"]
-            self.bolge_pencere = {b["ad"]: [(pad(f), pad(t), P["g"][gi]) for f, t, gi in b["p"]]
-                                  for b in P["b"]}
-            self.damga += " · bölge PENCERELİ"
-        else:
-            self.damga += " · bölge ZAMANSIZ (bolge_pencere.js yok)"
+        self.bolgeler, self.bolge_pencere, _ek = _d8_bolgeler()
+        self.damga += _ek
         # (kaynak_havuz, kaynak_halka, dönem listesi[(id, f, t, g)])
         self.kay = [
-            (H["DEVLET_PARCALAR"], H["DEVLET_PARCA_HALKA"],
-             [(d["id"], dn.get("f") or "0000", dn.get("t") or "9999", dn.get("g") or [])
-              for d in H["DEVLET_HARITA"] for dn in d.get("dnm") or []]),
-            (D["PARCALAR"], D["PARCA_HALKA"],
-             [(k, d.get("f") or "0000", d.get("t") or "9999", d.get(a) or [])
-              for d in D["DONEMLER"] for a, k in (("o", "OSMANLI"), ("v", "OSM-TABI"))]),
+            (H["DEVLET_PARCALAR"], H["DEVLET_PARCA_HALKA"], donemler_H(H)),
+            (D["PARCALAR"], D["PARCA_HALKA"], donemler_D(D)),
         ]
-        self._onb = {}
-        self._kutu = {}
+        self._onb = {}              # parça → dış halkanın kutusu (küçük; hep kalır)
+        self._geom = OrderedDict()  # parça → shapely; en eski kullanılan atılır (GEO_NOKTA)
+        self._geom_n = 0
 
-    def _parca(self, ki, p):
-        """Parça → (kutu, shapely). Sayı = halka indeksi; liste = ham halka."""
-        anahtar = (ki, p if isinstance(p, int) else id(p))
-        if anahtar in self._onb:
-            return self._onb[anahtar]
+    def _halkalar(self, ki, p):
+        """Parça → geçerli halkaları (yoksa None). Sayı = halka indeksi; liste = ham halka."""
         havuz, halka = self.kay[ki][0], self.kay[ki][1]
         if isinstance(p, int):
             if p >= len(halka):
-                self._onb[anahtar] = None
                 return None
             rings = [havuz[h] for h in halka[p] if h < len(havuz)]
         else:
             rings = [p]
-        rings = [r for r in rings if len(r) >= 4]
-        if not rings:
-            self._onb[anahtar] = None
-            return None
-        xs = [q[0] for q in rings[0]]
-        ys = [q[1] for q in rings[0]]
-        kutu = (min(xs), min(ys), max(xs), max(ys))
-        self._onb[anahtar] = (kutu, None, rings)
-        return self._onb[anahtar]
+        return [r for r in rings if len(r) >= 4] or None
+
+    def _parca(self, ki, p):
+        """Parçanın dış halkasının kutusu; parça boşsa (ya da yerel bölgenin dışındaysa) None."""
+        anahtar = (ki, p if isinstance(p, int) else id(p))
+        if anahtar in self._onb:
+            return self._onb[anahtar]
+        istenen = getattr(self, "_istenen", {}).get(ki)
+        if istenen is not None and isinstance(p, int) and p < len(self.kay[ki][1]):
+            if p not in istenen:
+                raise LookupError("parça %d yerel okumada istenmedi" % p)
+            r = self.kay[ki][1][p]
+            if r and r[0] < len(self.kay[ki][0]) and not self.kay[ki][0].yuklu[r[0]]:
+                self._onb[anahtar] = None       # dış halkası hiçbir kutuya değmiyor
+                return None
+        rings = self._halkalar(ki, p)
+        kutu = None
+        if rings:
+            xs = [q[0] for q in rings[0]] if isinstance(rings[0], list) else rings[0][:, 0]
+            ys = [q[1] for q in rings[0]] if isinstance(rings[0], list) else rings[0][:, 1]
+            kutu = (float(min(xs)), float(min(ys)), float(max(xs)), float(max(ys))) \
+                if isinstance(xs, list) else \
+                (float(xs.min()), float(ys.min()), float(xs.max()), float(ys.max()))
+        self._onb[anahtar] = kutu
+        return kutu
 
     def _geo(self, ki, p):
-        r = self._parca(ki, p)
-        if r is None:
+        anahtar = (ki, p if isinstance(p, int) else id(p))
+        e = self._geom.get(anahtar) if hasattr(self, "_geom") else None
+        if e is not None:
+            self._geom.move_to_end(anahtar)
+            return e[0]
+        rings = self._halkalar(ki, p)
+        if rings is None:
             return None
-        kutu, g, rings = r
-        if g is None:
-            g = self._Polygon(rings[0], rings[1:])
-            if not g.is_valid:
-                g = g.buffer(0)
-            self._onb[(ki, p if isinstance(p, int) else id(p))] = (kutu, g, rings)
+        g = self._Polygon(rings[0], rings[1:])
+        if not g.is_valid:
+            g = g.buffer(0)
+        if hasattr(self, "_geom"):
+            n = sum(len(r) for r in rings)
+            self._geom[anahtar] = (g, n)
+            self._geom_n += n
+            while self._geom_n > self.GEO_NOKTA and len(self._geom) > 1:
+                _, (_, m) = self._geom.popitem(last=False)
+                self._geom_n -= m
         return g
 
     def kesit(self, gun, kutu, bitis_dahil=False):
         """gun'de boyalı ve kutu ile kesişen parçalar → [(id, shapely)]."""
+        if getattr(self, "_secim", None) is not None and (
+                bitis_dahil or (gun, tuple(kutu)) not in self._secim):
+            raise LookupError("yerel okumada istenmeyen kesit: %s %s" % (gun, kutu))
         x0, y0, x1, y1 = kutu
         cik = []
         for ki, (_, _, donem) in enumerate(self.kay):
@@ -5551,10 +5608,9 @@ class _D8Govde:
                 if not (gn(f) <= gn(gun) and (gn(gun) <= gn(t) if bitis_dahil else gn(gun) < gn(t))):
                     continue
                 for p in parcalar:
-                    r = self._parca(ki, p)
-                    if r is None:
+                    k = self._parca(ki, p)
+                    if k is None:
                         continue
-                    k = r[0]
                     if k[2] < x0 or k[0] > x1 or k[3] < y0 or k[1] > y1:
                         continue
                     g = self._geo(ki, p)
@@ -5600,21 +5656,195 @@ def _d8_sahip(y, gun):
 D8_SINIF = ("D", "E", "F")   # C = belge kaba, YOK = çizilmez ⇒ AYRI kovada (bilgi)
 
 
-def degismez8(Y, sadece=None, hatlar=None, gv=None):
-    """Döner: dict(a=[taşma 8a], a_kaba=[C/YOK hatlarında taşma — bilgi],
+def _d8_hat_hazirla(r):
+    """D hattı → (parçalar, izdüşüm, kutu). Kutu = hattın 25 km şeridinin baktığı bölge."""
+    hat = r["hat"]
+    parcalar = [p for p in (hat if isinstance(hat[0][0], list) else [hat]) if len(p) >= 2]
+    if not parcalar:
+        return None
+    xs = [q[0] for p in parcalar for q in p]
+    ys = [q[1] for p in parcalar for q in p]
+    lon0, lat0 = (min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2
+    pay = D8_SERIT / 111.32 / max(0.2, math.cos(math.radians(lat0))) + 0.05
+    return parcalar, _d8_izdusum(lon0, lat0), (
+        min(xs) - pay, min(ys) - D8_SERIT / 111.32 - 0.05,
+        max(xs) + pay, max(ys) + D8_SERIT / 111.32 + 0.05)
+
+
+def _d8_yakalar(r):
+    sol = r["sol_taraf"]
+    sag = [t for t in r["taraflar"] if t != sol]
+    return sol, (sag[0] if sag else r["taraflar"][1])
+
+
+def _d8_hat_geometri(r, gv, esit, tabi_mi):
+    """Bir hattın GEOMETRİ ölçümü: taşan parçalar ve içlerindeki 2 km ızgara örnekleri.
+
+    YERLEŞİM VERİSİ GİRMEZ (17 Aralık 2026): sonuç yalnız hat kaydına, motor çıktısına ve iki
+    yakanın kimlik eşlemesine bağlıdır; örneğin hangi yerleşime ait olduğu ayrı adımda
+    (`degismez8`) güncel veriyle sorulur. `--yerel` bu yüzden yaklaşıklık değildir: yerleşim
+    düzeltmesi geometri sonucunu değiştiremez.
+    Döner: {"olculen": n, "kor": [gün], "tasma": [(gün, yan, [lon], [lat], [km])]}"""
+    import numpy as np
+    import shapely
+    from shapely.geometry import LineString, MultiLineString
+    from shapely.affinity import affine_transform
+    unary_union = _saglam_birlesim
+
+    parcalar, M, kutu = _d8_hat_hazirla(r)
+    sol, sag = _d8_yakalar(r)
+    R = {"olculen": 0, "kor": [], "tasma": []}
+    cizgi = affine_transform(
+        MultiLineString(parcalar) if len(parcalar) > 1 else LineString(parcalar[0]), M)
+    SOL = unary_union([affine_transform(LineString(p), M).buffer(D8_SERIT, single_sided=True)
+                       for p in parcalar])
+    SAG = unary_union([affine_transform(LineString(p), M).buffer(-D8_SERIT, single_sided=True)
+                       for p in parcalar])
+    ortak = SOL.intersection(SAG)            # menderes: yaka belirsiz ⇒ atılır
+    SOL, SAG = SOL.difference(ortak), SAG.difference(ortak)
+    # 🔴 HATTIN BEYANLI BELİRSİZLİĞİ OKUNUR (15 Ekim 2026, Emre onayı): hat "±k km kesin"
+    #   diyorsa (`kesinlik_km`), hattan k km içindeki taşma hattın kendi payıdır, gövdenin
+    #   kusuru değil ⇒ eşik D8_DERIN + k. `null`/yok ⇒ k = 0 (eski davranış, gevşemez).
+    try:
+        _kes = max(0.0, float(r.get("kesinlik_km") or 0))
+    except (TypeError, ValueError):
+        _kes = 0.0
+    derin = cizgi.buffer(D8_DERIN + _kes)
+    degme = cizgi.buffer(D8_DEGME)
+    for gun in _d8_gunler(r.get("f"), r.get("t"))[1]:
+        govde = {"sol": [], "sag": []}
+        for gid, g in gv.kesit(gun, kutu):
+            if gid == "__BOSLUK__":
+                continue
+            if gid == "OSM-TABI" and not esit(gid, sol) and not esit(gid, sag):
+                ts, tg = tabi_mi(sol, gun), tabi_mi(sag, gun)
+                if ts != tg:                 # tam bir yaka tâbi ⇒ OSM-TABI o yakanındır
+                    govde["sol" if ts else "sag"].append(g)
+                continue
+            if esit(gid, sol):
+                govde["sol"].append(g)
+            elif esit(gid, sag):
+                govde["sag"].append(g)
+        if not govde["sol"] or not govde["sag"]:
+            R["kor"].append(gun)
+            continue
+        R["olculen"] += 1
+        for yan, serit, karsi_yan in (("sol", SOL, "sag"), ("sag", SAG, "sol")):
+            kes = serit.intersection(affine_transform(unary_union(govde[karsi_yan]), M))
+            if kes.is_empty:
+                continue
+            for pc in getattr(kes, "geoms", [kes]):
+                if pc.geom_type != "Polygon" or not pc.intersects(degme):
+                    continue      # eksklav / deniz aşırı: hatta değmiyor
+                d = pc.difference(derin)
+                if d.area < D8_ALAN_8A:
+                    continue
+                # Gövde BİRLEŞİKTİR: tek parça birkaç peteği taşır (Malko
+                # Tırnova + Mustafapaşa + Umur Fakih tek parça çıktı) ⇒ 2 km
+                # ızgara, her örnek o gün karşı tarafa ait EN YAKIN yerleşime.
+                x0, y0, x1, y1 = d.bounds
+                gx, gy = np.meshgrid(np.arange(x0 + 1.0, x1, 2.0), np.arange(y0 + 1.0, y1, 2.0))
+                gx, gy = gx.ravel(), gy.ravel()
+                ic = shapely.contains_xy(d, gx, gy)
+                gx, gy = gx[ic], gy[ic]
+                if not len(gx):
+                    continue
+                km = shapely.distance(cizgi, shapely.points(np.c_[gx, gy]))
+                R["tasma"].append((gun, yan, ((gx - M[4]) / M[0]).tolist(),
+                                   ((gy - M[5]) / M[3]).tolist(), km.tolist()))
+    return R
+
+
+def _d8_poligon(g_koord):
+    from shapely.geometry import Polygon
+    poligonlar = []
+    for pg in g_koord or []:
+        try:
+            g = Polygon(pg[0], pg[1:])
+            poligonlar.append(g if g.is_valid else g.buffer(0))
+        except Exception:
+            pass
+    return _saglam_birlesim(poligonlar) if poligonlar else None
+
+
+def _d8_bolge_gunleri(B, pencereler):
+    """8b'nin bir bölge için bakacağı [(gün, çizilen bölge geometrisi)]."""
+    _dusen, _olcul = _d8_gunler(B.get("f"), B.get("t"))
+    for gun in sorted(_dusen + _olcul):
+        if pencereler is None:
+            BG = _d8_poligon(B.get("g"))
+        else:
+            # Site o gün hangi pencereyi çiziyorsa onu ölç; pencere yoksa
+            # o gün çizgi YOK ⇒ taşma da yok.
+            aktif = [g for f, t, g in pencereler if gn(f) <= gn(gun) < gn(t)]
+            if not aktif:
+                continue
+            BG = _d8_poligon(aktif[0])
+        if BG is not None:
+            yield gun, BG
+
+
+def _d8_bolge_olc(B, pencereler, gv):
+    """8b, TEK bölge: [(gün, kime, km², oran)] taşmaları. Yerleşim verisi girmez."""
+    from shapely.affinity import affine_transform
+    unary_union = _saglam_birlesim
+    cik = []
+    BG_zamansiz = _d8_poligon(B.get("g"))
+    if BG_zamansiz is None:
+        return cik
+    M = _d8_izdusum(B["lon"], B["lat"])
+    # Oran paydası ZAMANSIZ bölge alanıdır (pencere küçüldükçe oran şişmesin).
+    alan = affine_transform(BG_zamansiz, M).area
+    for gun, BG in _d8_bolge_gunleri(B, pencereler):
+        parca = gv.kesit(gun, BG.bounds)
+        osm = [g for gid, g in parca if gid in ("OSMANLI", "OSM-TABI")]
+        yab = {}
+        for gid, g in parca:
+            if gid not in ("OSMANLI", "OSM-TABI", "__BOSLUK__"):
+                yab.setdefault(gid, []).append(g)
+        if not yab:
+            continue
+        O_ = unary_union(osm) if osm else None
+        for gid, gs in yab.items():
+            k = BG.intersection(unary_union(gs))
+            if O_ is not None:
+                k = k.difference(O_)
+            if k.is_empty:
+                continue
+            km2 = affine_transform(k, M).area
+            if km2 >= D8_ALAN_8B and km2 >= D8_ORAN_8B * alan:
+                cik.append((gun, gid, round(km2), round(100 * km2 / alan, 1)))
+    return cik
+
+
+def _d8_kod_izi():
+    """Yerel önbelleğin kod anahtarı: ölçümü yapan işlevler + eşikler + kütüphaneler."""
+    import inspect
+    import govde_oku
+    import numpy
+    import shapely
+    kod = [inspect.getsource(x) for x in (
+        _d8_gun_once, _d8_gunler, _D8Govde, _saglam_birlesim, _d8_izdusum, _d8_hat_hazirla,
+        _d8_yakalar, _d8_hat_geometri, _d8_poligon, _d8_bolge_gunleri, _d8_bolge_olc, pad, gn,
+        govde_oku, _gun)]
+    return [kod, D8_SERIT, D8_DERIN, D8_ALAN_8A, D8_ALAN_8B, D8_ORAN_8B, D8_DEGME,
+            numpy.__version__, shapely.__version__, shapely.geos_version_string]
+
+
+def degismez8(Y, sadece=None, hatlar=None, gv=None, onbellek=None):
+    """`onbellek` (yerel_onbellek.Onbellek, `--yerel`): girdisi değişmemiş hat/bölgenin geometri
+    sonucu saklanandan okunur; kalanlar için haritanın YALNIZ o bölge ve günleri yüklenir.
+    Döner: dict(a=[taşma 8a], a_kaba=[C/YOK hatlarında taşma — bilgi],
     b=[taşma 8b], olculen, olculemeyen, hat_sayisi, iki_tarafsiz, damga, sure)
     `sadece`: yalnız bu D kimlikleri (sınav) · `hatlar`: dışarıdan D kaydı
     listesi (sınavın yapay hatları) · `gv`: önceden yüklenmiş gövde."""
     import time
     import numpy as np
     import shapely
-    from shapely.geometry import LineString, MultiLineString, Point
-    from shapely.affinity import affine_transform
-    unary_union = _saglam_birlesim
     from shapely import STRtree
 
     t0 = time.time()
-    if gv is None:
+    if gv is None and onbellek is None:
         gv = _D8Govde()
     kok = os.path.dirname(DATA)
     harita = _d8_node([os.path.join(kok, "data", "devletler.js")],
@@ -5680,15 +5910,15 @@ def degismez8(Y, sadece=None, hatlar=None, gv=None):
     kor_sinif = {}                  # hat → sınıf (yalnız ölçülemeyen hatlar için; körlük raporu okur)
     atlanan = []                    # (hat, sebep) — döngüde HİÇ SAYILMADAN `continue`lenen hatlar
     dusen_gun = []                  # (hat, gün) — `g >= f` süzgecinde sessizce düşen günler
+
+    # ── hangi hat SORULABİLİR ──
+    olculecek = []
     for r in hatlar:
         hat = r["hat"]
         parcalar = hat if isinstance(hat[0][0], list) else [hat]
-        parcalar = [p for p in parcalar if len(p) >= 2]
-        if not parcalar:
+        if not [p for p in parcalar if len(p) >= 2]:
             atlanan.append((r["id"], "hat parçası yok: her parça <2 nokta ya da boş"))
             continue
-        sinif = r.get("sinif") or r.get("kategori") or "?"
-        hedef = a_tasma if sinif in D8_SINIF else a_kaba
         # 🔴 BOŞ `sol_taraf` YAZI-TURA DEĞİL, ÖLÇÜLEMEDİ (LAB-D8-UYE-1005, 5 Ekim 2026).
         # Eski satır: `sol = r.get("sol_taraf") or r["taraflar"][0]` — `sol_taraf` boşsa
         # listenin İLK tarafını sol VARSAYIYORDU. Bu bir ölçüm değil bir kura; ve yanlış
@@ -5705,172 +5935,112 @@ def degismez8(Y, sadece=None, hatlar=None, gv=None):
             atlanan.append((r["id"], "sol_taraf BOŞ: hangi yaka hangi devlet ÖLÇÜLEMEDİ "
                                      "(taraflar[0] varsayımı kaldırıldı)"))
             continue
-        sol = r["sol_taraf"]
-        sag = [t for t in r["taraflar"] if t != sol]
-        sag = sag[0] if sag else r["taraflar"][1]
-        xs = [q[0] for p in parcalar for q in p]
-        ys = [q[1] for p in parcalar for q in p]
-        lon0, lat0 = (min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2
-        M = _d8_izdusum(lon0, lat0)
-        ia = [1 / M[0], 0, 0, 1 / M[3], -M[4] / M[0], -M[5] / M[3]]
-        pay = D8_SERIT / 111.32 / max(0.2, math.cos(math.radians(lat0))) + 0.05
-        kutu = (min(xs) - pay, min(ys) - D8_SERIT / 111.32 - 0.05,
-                max(xs) + pay, max(ys) + D8_SERIT / 111.32 + 0.05)
-        cizgi = affine_transform(
-            MultiLineString(parcalar) if len(parcalar) > 1 else LineString(parcalar[0]), M)
-        SOL = unary_union([affine_transform(LineString(p), M).buffer(D8_SERIT, single_sided=True)
-                           for p in parcalar])
-        SAG = unary_union([affine_transform(LineString(p), M).buffer(-D8_SERIT, single_sided=True)
-                           for p in parcalar])
-        ortak = SOL.intersection(SAG)            # menderes: yaka belirsiz ⇒ atılır
-        SOL, SAG = SOL.difference(ortak), SAG.difference(ortak)
-        # 🔴 HATTIN BEYANLI BELİRSİZLİĞİ OKUNUR (15 Ekim 2026, Emre onayı): hat "±k km kesin"
-        #   diyorsa (`kesinlik_km`), hattan k km içindeki taşma hattın kendi payıdır, gövdenin
-        #   kusuru değil ⇒ eşik D8_DERIN + k. `null`/yok ⇒ k = 0 (eski davranış, gevşemez).
-        try:
-            _kes = max(0.0, float(r.get("kesinlik_km") or 0))
-        except (TypeError, ValueError):
-            _kes = 0.0
-        derin = cizgi.buffer(D8_DERIN + _kes)
-        degme = cizgi.buffer(D8_DEGME)
-        _dusen, _olcul = _d8_gunler(r.get("f"), r.get("t"))
-        for g_ in _dusen:
-            dusen_gun.append((r["id"], g_))     # eskiden SESSİZCE düşerdi (davranış aynı, artık kayıtlı)
-        for gun in _olcul:
-            govde = {"sol": [], "sag": []}
-            for gid, g in gv.kesit(gun, kutu):
-                if gid == "__BOSLUK__":
-                    continue
-                if gid == "OSM-TABI" and not esit(gid, sol) and not esit(gid, sag):
-                    ts, tg = tabi_mi(sol, gun), tabi_mi(sag, gun)
-                    if ts != tg:                 # tam bir yaka tâbi ⇒ OSM-TABI o yakanındır
-                        govde["sol" if ts else "sag"].append(g)
-                    continue
-                if esit(gid, sol):
-                    govde["sol"].append(g)
-                elif esit(gid, sag):
-                    govde["sag"].append(g)
-            if not govde["sol"] or not govde["sag"]:
-                olculemeyen.append((r["id"], gun))
-                kor_sinif[r["id"]] = sinif
-                continue
-            olculen += 1
-            olc_hat.add(r["id"])
-            for yan, serit, karsi_ad, karsi_yan in (("sol", SOL, sag, "sag"),
-                                                     ("sag", SAG, sol, "sol")):
-                kes = serit.intersection(affine_transform(unary_union(govde[karsi_yan]), M))
-                if kes.is_empty:
-                    continue
-                for pc in getattr(kes, "geoms", [kes]):
-                    if pc.geom_type != "Polygon" or not pc.intersects(degme):
-                        continue      # eksklav / deniz aşırı: hatta değmiyor
-                    d = pc.difference(derin)
-                    if d.area < D8_ALAN_8A:
-                        continue
-                    # Gövde BİRLEŞİKTİR: tek parça birkaç peteği taşır (Malko
-                    # Tırnova + Mustafapaşa + Umur Fakih tek parça çıktı) ⇒ 2 km
-                    # ızgara, her örnek o gün karşı tarafa ait EN YAKIN yerleşime.
-                    x0, y0, x1, y1 = d.bounds
-                    gx, gy = np.meshgrid(np.arange(x0 + 1.0, x1, 2.0), np.arange(y0 + 1.0, y1, 2.0))
-                    gx, gy = gx.ravel(), gy.ravel()
-                    ic = shapely.contains_xy(d, gx, gy)
-                    gx, gy = gx[ic], gy[ic]
-                    if not len(gx):
-                        continue
-                    km = shapely.distance(cizgi, shapely.points(np.c_[gx, gy]))
-                    ll = shapely.points(np.c_[(gx - M[4]) / M[0], (gy - M[5]) / M[3]])
-                    A = agac(karsi_ad, gun)
-                    if A is None:
-                        adlar = np.array(["?"] * len(gx), dtype=object)
-                    else:
-                        adlar = np.array(A[1], dtype=object)[A[0].query_nearest(ll, all_matches=False)[1]]
-                    # 🔴 BİRİM = TAŞMA PARÇASI, YER DEĞİL (15 Ekim 2026, Emre onayı, KOŞU 25).
-                    #   Eskiden her (parça × en yakın yer) ayrı birimdi ⇒ aynı taşmanın yakınına
-                    #   yeni nokta eklemek (KUTU-H5: Cortina, Locarno, Enschede…) geometri hiç
-                    #   değişmeden sayıyı artırıyordu (1500 → 1508). Sayı artık yalnız motor
-                    #   çıktısına bağlı; yerler `yerler`de durur, `yer` = en büyük paylı ad
-                    #   (defter anahtarı ve okunurluk için).
-                    paylar = []
-                    for kim in set(adlar):
-                        m = adlar == kim
-                        km2 = 4.0 * int(m.sum())
-                        if km2 >= D8_ALAN_8A:
-                            paylar.append((km2, kim, float(km[m].max())))
-                    if not paylar:
-                        continue
-                    paylar.sort(key=lambda p: (-p[0], str(p[1])))
-                    # Aynı (hat, gün, yan) içinde iki AYRI parçanın en büyük paylı adı aynı
-                    # olabilir (KOŞU 25'te 99 kez). Anahtar `yer` ile kurulursa ikisi TEK
-                    # birime çöker ve sayı yine nokta yoğunluğuna bağlanır ⇒ 2. parça `Ad#2`.
-                    _k = (r["id"], gun, yan, paylar[0][1])
-                    a_sira[_k] = a_sira.get(_k, 0) + 1
-                    hedef.append(dict(hat=r["id"], sinif=sinif, gun=gun, yan=yan,
-                                      kimden=karsi_ad, yer=paylar[0][1],
-                                      yer_anahtar=paylar[0][1] if a_sira[_k] == 1
-                                      else "%s#%d" % (paylar[0][1], a_sira[_k]),
-                                      yerler=[p[1] for p in paylar],
-                                      km=round(max(p[2] for p in paylar), 1),
-                                      km2=round(sum(p[0] for p in paylar))))
+        olculecek.append(r)
+
+    # ── 1. GEOMETRİ (harita) — yerelde yalnız girdisi değişenler ──
+    bolgeler, bolge_pencere = (gv.bolgeler, gv.bolge_pencere) if gv is not None else _d8_bolgeler()[:2]
+
+    def pencere(B):
+        return None if bolge_pencere is None else bolge_pencere.get(B["ad"], [])
+
+    hat_geo, bolge_b, damga_ek = {}, {}, ""
+    if onbellek is not None:
+        esler = {}                          # çizim kimliği → o kimlikle boyanan künyeler
+        for a, h in harita.items():
+            esler.setdefault(h, []).append(a)
+        esler = {h: sorted(v) for h, v in esler.items()}
+
+        def kimlik_izi(taraf):
+            a = anahtar(taraf)
+            return [taraf, a, harita.get(a), esler.get(a), tabi_pen.get(taraf)]
+
+        ha = [onbellek.anahtar("d8-hat", r, [kimlik_izi(x) for x in _d8_yakalar(r)])
+              for r in olculecek]
+        ba = [onbellek.anahtar("d8-bolge", B, pencere(B)) for B in bolgeler]
+        hat_geo = {i: onbellek.al(k) for i, k in enumerate(ha) if onbellek.var(k)}
+        bolge_b = {i: onbellek.al(k) for i, k in enumerate(ba) if onbellek.var(k)}
+        eksik_h = [i for i in range(len(ha)) if i not in hat_geo]
+        eksik_b = [i for i in range(len(ba)) if i not in bolge_b]
+        if eksik_h or eksik_b:
+            secim = [(gun, _d8_hat_hazirla(olculecek[i])[2]) for i in eksik_h
+                     for gun in _d8_gunler(olculecek[i].get("f"), olculecek[i].get("t"))[1]]
+            secim += [(gun, BG.bounds) for i in eksik_b
+                      for gun, BG in _d8_bolge_gunleri(bolgeler[i], pencere(bolgeler[i]))]
+            # Çoğu eksikse (ilk koşu, yeni harita) süzmek kazandırmaz: tam okuma 3b ile paylaşılır.
+            gv = _D8Govde(secim if len(eksik_h) < 200 else None)
+        damga_ek = " · YEREL: %d/%d hat, %d/%d bölge yeniden ölçüldü" % (
+            len(eksik_h), len(ha), len(eksik_b), len(ba))
+    for i, r in enumerate(olculecek):
+        if i not in hat_geo:
+            hat_geo[i] = _d8_hat_geometri(r, gv, esit, tabi_mi)
+            if onbellek is not None:
+                onbellek.koy(ha[i], hat_geo[i])
     t_a = time.time() - t0
+    for i, B in enumerate(bolgeler):
+        if i not in bolge_b:
+            bolge_b[i] = _d8_bolge_olc(B, pencere(B), gv)
+            if onbellek is not None:
+                onbellek.koy(ba[i], bolge_b[i])
+    damga = gv.damga if gv is not None else onbellek.damga
+    gv = None
 
-    # ---- 8b BÖLGE × GÖVDE ----
-    b_tasma = []
-
-    def _mp(g_koord):
-        poligonlar = []
-        for pg in g_koord or []:
-            try:
-                g = gv._Polygon(pg[0], pg[1:])
-                poligonlar.append(g if g.is_valid else g.buffer(0))
-            except Exception:
-                pass
-        return unary_union(poligonlar) if poligonlar else None
-
-    for B in gv.bolgeler:
-        BG_zamansiz = _mp(B.get("g"))
-        if BG_zamansiz is None:
-            continue
-        M = _d8_izdusum(B["lon"], B["lat"])
-        # Oran paydası ZAMANSIZ bölge alanıdır (pencere küçüldükçe oran şişmesin).
-        alan = affine_transform(BG_zamansiz, M).area
-        pencereler = None if gv.bolge_pencere is None else gv.bolge_pencere.get(B["ad"], [])
-        _dusen, _olcul = _d8_gunler(B.get("f"), B.get("t"))
-        for gun in sorted(_dusen + _olcul):
-            if pencereler is None:
-                BG = BG_zamansiz
+    # ── 2. AD — her örnek, o gün karşı tarafa ait EN YAKIN yerleşime (güncel veri) ──
+    for i, r in enumerate(olculecek):
+        G = hat_geo[i]
+        sinif = r.get("sinif") or r.get("kategori") or "?"
+        hedef = a_tasma if sinif in D8_SINIF else a_kaba
+        sol, sag = _d8_yakalar(r)
+        for g_ in _d8_gunler(r.get("f"), r.get("t"))[0]:
+            dusen_gun.append((r["id"], g_))     # eskiden SESSİZCE düşerdi (davranış aynı, artık kayıtlı)
+        for gun in G["kor"]:
+            olculemeyen.append((r["id"], gun))
+            kor_sinif[r["id"]] = sinif
+        if G["olculen"]:
+            olculen += G["olculen"]
+            olc_hat.add(r["id"])
+        for gun, yan, lon, lat, km in G["tasma"]:
+            karsi_ad = sag if yan == "sol" else sol
+            km = np.array(km)
+            A = agac(karsi_ad, gun)
+            if A is None:
+                adlar = np.array(["?"] * len(km), dtype=object)
             else:
-                # Site o gün hangi pencereyi çiziyorsa onu ölç; pencere yoksa
-                # o gün çizgi YOK ⇒ taşma da yok.
-                aktif = [g for f, t, g in pencereler if gn(f) <= gn(gun) < gn(t)]
-                if not aktif:
-                    continue
-                BG = _mp(aktif[0])
-                if BG is None:
-                    continue
-            parca = gv.kesit(gun, BG.bounds)
-            osm = [g for gid, g in parca if gid in ("OSMANLI", "OSM-TABI")]
-            yab = {}
-            for gid, g in parca:
-                if gid not in ("OSMANLI", "OSM-TABI", "__BOSLUK__"):
-                    yab.setdefault(gid, []).append(g)
-            if not yab:
+                ll = shapely.points(np.c_[lon, lat])
+                adlar = np.array(A[1], dtype=object)[A[0].query_nearest(ll, all_matches=False)[1]]
+            # 🔴 BİRİM = TAŞMA PARÇASI, YER DEĞİL (15 Ekim 2026, Emre onayı, KOŞU 25).
+            #   Eskiden her (parça × en yakın yer) ayrı birimdi ⇒ aynı taşmanın yakınına
+            #   yeni nokta eklemek (KUTU-H5: Cortina, Locarno, Enschede…) geometri hiç
+            #   değişmeden sayıyı artırıyordu (1500 → 1508). Sayı artık yalnız motor
+            #   çıktısına bağlı; yerler `yerler`de durur, `yer` = en büyük paylı ad
+            #   (defter anahtarı ve okunurluk için).
+            paylar = []
+            for kim in set(adlar):
+                m = adlar == kim
+                km2 = 4.0 * int(m.sum())
+                if km2 >= D8_ALAN_8A:
+                    paylar.append((km2, kim, float(km[m].max())))
+            if not paylar:
                 continue
-            O_ = unary_union(osm) if osm else None
-            for gid, gs in yab.items():
-                k = BG.intersection(unary_union(gs))
-                if O_ is not None:
-                    k = k.difference(O_)
-                if k.is_empty:
-                    continue
-                km2 = affine_transform(k, M).area
-                if km2 >= D8_ALAN_8B and km2 >= D8_ORAN_8B * alan:
-                    b_tasma.append(dict(bolge=B["ad"], k=B.get("k"), gun=gun, kime=gid,
-                                        km2=round(km2), oran=round(100 * km2 / alan, 1)))
+            paylar.sort(key=lambda p: (-p[0], str(p[1])))
+            # Aynı (hat, gün, yan) içinde iki AYRI parçanın en büyük paylı adı aynı
+            # olabilir (KOŞU 25'te 99 kez). Anahtar `yer` ile kurulursa ikisi TEK
+            # birime çöker ve sayı yine nokta yoğunluğuna bağlanır ⇒ 2. parça `Ad#2`.
+            _k = (r["id"], gun, yan, paylar[0][1])
+            a_sira[_k] = a_sira.get(_k, 0) + 1
+            hedef.append(dict(hat=r["id"], sinif=sinif, gun=gun, yan=yan,
+                              kimden=karsi_ad, yer=paylar[0][1],
+                              yer_anahtar=paylar[0][1] if a_sira[_k] == 1
+                              else "%s#%d" % (paylar[0][1], a_sira[_k]),
+                              yerler=[p[1] for p in paylar],
+                              km=round(max(p[2] for p in paylar), 1),
+                              km2=round(sum(p[0] for p in paylar))))
+    b_tasma = [dict(bolge=B["ad"], k=B.get("k"), gun=gun, kime=gid, km2=km2, oran=oran)
+               for i, B in enumerate(bolgeler) for gun, gid, km2, oran in bolge_b[i]]
     return dict(a=a_tasma, a_kaba=a_kaba, b=b_tasma, olculen=olculen,
                 olculemeyen=olculemeyen, olculen_hatlar=sorted(olc_hat), kor_sinif=kor_sinif,
                 atlanan=atlanan, dusen_gun=dusen_gun, hat_idleri=sorted({r["id"] for r in hatlar}),
                 hat_sayisi=len(hatlar), iki_tarafsiz=iki_tarafsiz,
-                damga=gv.damga, sure=(round(t_a), round(time.time() - t0 - t_a)))
+                damga=damga + damga_ek, sure=(round(t_a), round(time.time() - t0 - t_a)))
 
 
 def _d8_a_anahtar(x):
@@ -6068,10 +6238,11 @@ def olculemedi(ad, sebep):
     OLCULEMEDI_KOVA.append((ad, str(sebep)[:160]))
 
 
-def degismez8_rapor(Y, ayrinti=False, defter_yaz=False, kor_defter_yaz=False, kor_defter=None):
+def degismez8_rapor(Y, ayrinti=False, defter_yaz=False, kor_defter_yaz=False, kor_defter=None,
+                    onbellek=None):
     """main() için: basar, ihlal varsa True döner."""
     try:
-        R = degismez8(Y)
+        R = degismez8(Y, onbellek=onbellek)
     except ImportError as e:
         print(f"Değişmez 8  !  ÖLÇÜLEMEDİ — {e} (shapely/numpy yok). "
               "Ölçülemeyen soru TEMİZ DEĞİLDİR.")
@@ -6880,6 +7051,19 @@ def negatif_yil_kapisi_calistir(Y, O):
         olculemedi("negatif yıl kapısı", "%d kalem: %s" % (len(satir), " | ".join(satir[:3])))
 
 
+def _binme_olc(onbellek):
+    """Değişmez 3b ölçümü: (çıkış, özet) ya da istisna (basan yer hükmünü verir)."""
+    try:
+        import denetle_binme
+        return denetle_binme.kapi(onbellek)
+    except Exception as e:
+        return e
+    finally:
+        g = sys.modules.get("govde_oku")
+        if g:
+            g.bosalt()
+
+
 def main():
     ap = argparse.ArgumentParser(description="Üç değişmezi tek komutta denetler.")
     ap.add_argument("--ayrinti", action="store_true", help="her ihlali tek tek listele")
@@ -6893,8 +7077,18 @@ def main():
                     help="körlük defteri yolu (varsayılan denetim/DEGISMEZ-0086-kor-defter.json; sınav için)")
     ap.add_argument("--kaynak-tavan-indir", action="store_true",
                     help="kaynaksızlık tavanını YALNIZ İNDİRİR (yükseltmez, takası affetmez) ve çıkar")
+    ap.add_argument("--yerel", action="store_true",
+                    help="harita ölçümlerinde (D8, 3b) yalnız girdisi değişeni yeniden ölç; "
+                         "harita gerekiyorsa yalnız o bölge ve günleri yükle (arac/yerel_onbellek.py)")
     args = ap.parse_args()
 
+    yerel = None
+    if args.yerel:
+        try:
+            import yerel_onbellek
+            yerel = yerel_onbellek.Onbellek(DATA, _d8_kod_izi())
+        except Exception as e:      # önbellek kurulamadı ⇒ TAM ölçüm (kestirme değil)
+            print(f"--yerel kurulamadı ({type(e).__name__}: {e}) — TAM kip koşuyor")
     print("Veri okunuyor...")
     Y = yerlesimleri_yukle()
     if args.kaynak_tavan_indir:
@@ -7744,12 +7938,17 @@ def main():
 
     # Değişmez 8 — şehir bölgesi ülke sınırını aşamaz (motor ÇIKTISINI ölçer)
     if degismez8_rapor(Y, ayrinti=args.ayrinti, defter_yaz=args.d8_defter_yaz,
-                       kor_defter_yaz=args.d8_kor_defter_yaz, kor_defter=args.d8_kor_defter):
+                       kor_defter_yaz=args.d8_kor_defter_yaz, kor_defter=args.d8_kor_defter,
+                       onbellek=yerel):
         ihlal = True
 
     # Değişmez R — harita rötuşu (P84-ROTUS): her kayıt hâlâ geçerli mi
     if degismez_r_rapor(Y, ayrinti=args.ayrinti):
         ihlal = True
+
+    # 3b haritayı Değişmez 8'le paylaşır: BURADA ölçülür, aşağıda (eski yerinde) basılır;
+    # sonra harita bırakılır ki konum ve 7e onun üstüne binmesin (17 Aralık 2026, bellek).
+    binme = _binme_olc(yerel)
 
     _kdsonuc = konum_denetimi(Y)
     kd, kd_pencere = (None, []) if _kdsonuc is None else _kdsonuc
@@ -7843,8 +8042,9 @@ def main():
     # girince motor hiçbirini kırpmıyor. Bugünkü ÖRNEK ölçüm TAVAN (denetim/BINME-TAVAN.json,
     # 61 kırılma günü, ~5 dk); yalnız GERİLEME bloke eder. Tam tarama: --tam (~30 dk).
     try:
-        import denetle_binme
-        _kb, _ozb = denetle_binme.kapi()
+        if isinstance(binme, Exception):
+            raise binme
+        _kb, _ozb = binme
         if _kb == 1:
             ihlal = True
         if _kb == 2:
@@ -7855,6 +8055,9 @@ def main():
         olculemedi("Değişmez 3b binme", "%s (shapely gerekir)" % e)
     except Exception as e:
         olculemedi("Değişmez 3b binme", "%s: %s" % (type(e).__name__, e))
+
+    if yerel is not None:
+        yerel.yaz()
 
     print()
     if ZK.get("ozet"):
