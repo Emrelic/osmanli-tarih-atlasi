@@ -171,3 +171,6 @@ Bu plan itme/yayın/silme onayı DEĞİLDİR; o onaylar her makinenin kendi ekra
 
 ## 17.12 ~21:45 — Emre kuralı: 1 olay = 1 oturum; işi biten oturum arşivlenir
 - Post-it dahil her makinede. Not GitHub da açık kalır; cevap gelirse yeni oturum devralır. UMIT GitHub anahtarı: Emre kendi eliyle yeniler.
+
+## BORÇ (deftere işlenecek) 17.12 #228
+- Emre kararı bekliyor (post-it te soruldu): 1078 öncesi Anadolu Selçuklu toprağı a) tek renk Büyük Selçuklu (öneri) b) yalnız açıklama c) a + boş yerleşim araştırması. Veri yazılmadı. TDV ankara/nigde/suleyman-sah-i 17.12 de 403: okunmadı.
