@@ -1544,3 +1544,7 @@ Bulut oturumunda WebFetch/curl islamansiklopedisi.org.tr, archive.org, dergipark
 - **D-UMIT-GUN-HARITA-1217 (parti 21)** (UMIT, 17.12.2026): CELISKI 3, DOGRU 18, TEYITSIZ-DENENDI 3. Sonuç: denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv.
 - **D-UMIT-GUN-HARITA-1217 (parti 22)** (UMIT, 17.12.2026): CELISKI 4, DOGRU 20. Sonuç: denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv.
 - **D-UMIT-GUN-HARITA-1217 (parti 23)** (UMIT, 17.12.2026): CELISKI 2, DOGRU 22. Sonuç: denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv.
+- **D-UMIT-GUN-HARITA-1217 (parti 24)** (UMIT, 17.12.2026): CELISKI 2, DOGRU 17, TEYITSIZ-DENENDI 5. Sonuç: denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv.
+- **D-UMIT-GUN-HARITA-1217 (parti 25)** (UMIT, 17.12.2026): DOGRU 11, TEYITSIZ-DENENDI 3. Sonuç: denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv.
+- **D-UMIT-GUN-HARITA-1217 SON** (UMIT, 17.12.2026): yıl başı olmayan, daha önce denetlenmemiş kırılma günlerinin tamamına bakıldı: 590 gün, DOGRU 434, CELISKI 73, TEYITSIZ-DENENDI 83. Açık: 32 yıl başı günü (01-01) DENENMEDİ; DOGRU satırlarının çoğu tek kaynak (çift teyit sayılmaz); alıntılar alt ajanın okuma aracı aktarımı; 73 çelişki hakem bekliyor. Not: alt ajanlar birkaç kez brife aykırı davrandı (aynı siteye paralel istek; 403 veren sitenin ya da alt alanının başka sayfası).
+- **D-UMIT-GUN-HARITA-1217 (parti 26)** (UMIT, 17.12.2026): CELISKI 7, DOGRU 8, TEYITSIZ-DENENDI 12, TEYITSIZ-DENENMEDI 5. Sonuç: denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv.
