@@ -132,23 +132,23 @@ window.ANTLASMA_HARITALARI = [
     // Avusturya'da kaldı" hükmünden, atlastaki yerleşim koordinatlarıyla zarf olarak çizilir.
     { taraf: "habsburg", etiket: "Avusturya'da kalan (Temeşvar hariç Erdel dahil Macaristan)", zarf: true, noktalar: [
         { ad: "Aquincum-Óbuda-Pest", lat: 47.498, lon: 19.040,
-          kaynak: "TDV karlofca: Temeşvar dışında Erdel dahil bütün Macaristan Avusturya'da kaldı — Budin Macaristan'ın merkezi olarak TEMSİLÎ nokta (metin şehir saymaz); koordinat data/yerlesimler.js" },
+          kaynak: "TDV karlofca: Temeşvar dışında Erdel dahil bütün Macaristan Avusturya'da kaldı — Budin Macaristan'ın merkezi olarak TEMSİLÎ nokta (metin şehir saymaz)",  },
         { ad: "Eğri", lat: 47.902, lon: 20.377,
-          kaynak: "TDV karlofca (aynı hüküm) — kuzey Macaristan'ın TEMSİLÎ noktası; koordinat data/yerlesimler.js" },
+          kaynak: "TDV karlofca (aynı hüküm) — kuzey Macaristan'ın TEMSİLÎ noktası",  },
         { ad: "Varad (Oradea)", lat: 47.053, lon: 21.941,
-          kaynak: "TDV karlofca (aynı hüküm) — Tisa doğusu Macaristan'ın TEMSİLÎ noktası; koordinat data/yerlesimler.js" },
+          kaynak: "TDV karlofca (aynı hüküm) — Tisa doğusu Macaristan'ın TEMSİLÎ noktası",  },
         { ad: "Erdel (Kaloşvar)", lat: 46.770, lon: 23.591,
-          kaynak: "TDV karlofca: \"Erdel dahil\" — Erdel'in TEMSİLÎ noktası; koordinat data/yerlesimler.js" },
+          kaynak: "TDV karlofca: \"Erdel dahil\" — Erdel'in TEMSİLÎ noktası",  },
         { ad: "Erdel Belgradı (Gyulafehérvár)", lat: 46.0678, lon: 23.5800,
-          kaynak: "TDV karlofca: \"Erdel dahil\" — Erdel prensliğinin merkezi, TEMSİLÎ nokta; koordinat data/yerlesimler_ek29.js" },
+          kaynak: "TDV karlofca: \"Erdel dahil\" — Erdel prensliğinin merkezi, TEMSİLÎ nokta",  },
         { ad: "Segedin (Szeged)", lat: 46.253, lon: 20.148,
-          kaynak: "TDV karlofca (aynı hüküm) — Tisa kıyısındaki güney Macaristan noktası, TEMSİLÎ; Temeşvar (Osmanlı'da kalan) bunun doğusunda kalır; koordinat data/yerlesimler.js" }
+          kaynak: "TDV karlofca (aynı hüküm) — Tisa kıyısındaki güney Macaristan noktası, TEMSİLÎ; Temeşvar (Osmanlı'da kalan) bunun doğusunda kalır",  }
     ] },
     { taraf: "habsburg", etiket: "Avusturya'ya bırakılan",
       sinir_id: ["karlofca-bosna-sava-1699", "karlofca-bosna-kaleler-1699"] },
     { taraf: "osmanli", etiket: "Osmanlı'da kalan (Temeşvar/Banat)", noktalar: [
         { ad: "Temeşvar", lat: 45.760, lon: 21.230,
-          kaynak: "TDV karlofca: Temeşvar (Tımışvar) Osmanlı'da kaldı; koordinat data/yerlesimler.js" }
+          kaynak: "TDV karlofca: Temeşvar (Tımışvar) Osmanlı'da kaldı",  }
     ] },
     { taraf: "lehistan", etiket: "Lehistan'a bırakılan",
       sinir_id: ["karlofca-lehistan-1699"] },
@@ -328,7 +328,7 @@ window.ANTLASMA_HARITALARI = [
           "ad": "Niş",
           "lat": 43.321,
           "lon": 21.896,
-          "kaynak": "TDV `nis` (yerlesimler_serhat.js:128 alıntısı): \"…Edirne-Segedin Antlaşması'ndan sonra Niş Sırplar'a iade edildi… 860'ta da (1456) Çuraç Brankoviç'in ölümünün ardından katî olarak Osmanlı hâkimiyetine girdi.\""
+          "kaynak": "TDV `nis`: \"…Edirne-Segedin Antlaşması'ndan sonra Niş Sırplar'a iade edildi… 860'ta da (1456) Çuraç Brankoviç'in ölümünün ardından katî olarak Osmanlı hâkimiyetine girdi.\"", 
         },
         {
           "ad": "Semendire (TEMSİLÎ nokta)",
@@ -1110,13 +1110,13 @@ window.ANTLASMA_HARITALARI = [
           "ad": "Filibe",
           "lat": 42.144,
           "lon": 24.75,
-          "kaynak": "data/olaylar.js:174 `statu_vasal` listesi (kaynak: berlin-antlasmasi): özerk Bulgaristan Prensliği/Şarkî Rumeli kuruldu; TDV: \"Şarkî Rumeli eyaleti\" (üç bölgeden ikincisi)"
+          "kaynak": "TDV: \"Şarkî Rumeli eyaleti\" (üç bölgeden ikincisi)", 
         },
         {
           "ad": "Tatarpazarcığı",
           "lat": 42.192,
           "lon": 24.333,
-          "kaynak": "data/olaylar.js:174 `statu_vasal` listesi (kaynak: berlin-antlasmasi): özerk Bulgaristan Prensliği/Şarkî Rumeli kuruldu; TDV: Şarkî Rumeli eyaleti"
+          "kaynak": "TDV: Şarkî Rumeli eyaleti", 
         }
       ]
     },
@@ -1369,7 +1369,7 @@ window.ANTLASMA_HARITALARI = [
     ] },
     { taraf: "sirbistan-kralligi", etiket: "Sırbistan'a (Kuzey ve Orta Makedonya)", noktalar: [
         { ad: "Üsküp", lat: 41.997, lon: 21.428, kaynak: "TDV balkan-savasi: Kuzey ve Orta Makedonya Sırbistan'a — Üsküp TEMSİLÎ nokta" },
-        { ad: "Manastır", lat: 41.031, lon: 21.335, kaynak: "TDV balkan-savasi: Kuzey ve Orta Makedonya Sırbistan'a; Manastır'ın Sırp işgali kronolojide 18 Kasım 1912 (data/olaylar_2s_0920.js)" }
+        { ad: "Manastır", lat: 41.031, lon: 21.335, kaynak: "TDV balkan-savasi: Kuzey ve Orta Makedonya Sırbistan'a; Manastır'ın Sırp işgali kronolojide 18 Kasım 1912",  }
     ] }
   ],
   not: "Arnavutluk'un sınırları ve Ege adalarının akıbeti antlaşmada büyük devletlere bırakıldı — noktalanmadı (İşkodra Karadağ işgalindeydi ama Arnavutluk'a kaldı). Müttefikler arası paylaşım Londra'da değil sonraki Bükreş (10 Ağustos 1913) ile kesinleşti; renkler TDV'nin Londra özetindeki paya göredir."
@@ -1423,7 +1423,7 @@ window.ANTLASMA_HARITALARI = [
         { ad: "Bozcaada", lat: 39.833, lon: 26.045, kaynak: "TDV lozan-antlasmasi (aynı hüküm, adıyla)" }
     ] },
     { taraf: "tbmm-turkiye", etiket: "Türkiye'de kalan Doğu Trakya (Meriç sınırı)", noktalar: [
-        { ad: "Edirne", lat: 41.677, lon: 26.556, kaynak: "TDV lozan-antlasmasi: Türk-Yunan sınırı Karaağaç Türkiye'de kalacak şekilde Meriç'in talveki — Edirne TEMSİLÎ nokta (Karaağaç atlasta yerleşim değil)" }
+        { ad: "Edirne", lat: 41.677, lon: 26.556, kaynak: "TDV lozan-antlasmasi: Türk-Yunan sınırı Karaağaç Türkiye'de kalacak şekilde Meriç'in talveki — Edirne TEMSİLÎ nokta",  }
     ] },
     { taraf: "yunanistan", etiket: "Yunanistan'a bırakılan Ege adaları", noktalar: [
         { ad: "Midilli", lat: 39.106, lon: 26.554, kaynak: "TDV lozan-antlasmasi: adı sayılan öteki Ege adaları Yunanistan'a; Midilli, Sakız, Sisam ve Nikarya'da üs ve istihkâm kurulamayacak" },
@@ -1830,7 +1830,7 @@ window.ANTLASMA_HARITALARI = [
   tarih: "1806-01-01",
   bolgeler: [
     { taraf: "italya-napolyon", etiket: "Napolyon'un İtalya Krallığı'na (Kvarner adaları)", noktalar: [
-        { ad: "Krk (Veglia)", lat: 45.075, lon: 14.615, kaynak: "madde (olaylar_ilirya_0072.js, LZMK krk-otok): Pojun barışıyla 1806'da Napolyon'un İtalya Krallığı'na girdi · kart antlasma10-pojun-1805" }
+        { ad: "Krk (Veglia)", lat: 45.075, lon: 14.615, kaynak: "madde: Pojun barışıyla 1806'da Napolyon'un İtalya Krallığı'na girdi · kart antlasma10-pojun-1805",  }
     ] }
   ],
   not: "Madde yıl hassasiyetindedir (1806)."
@@ -1869,7 +1869,7 @@ window.ANTLASMA_HARITALARI = [
   bolgeler: [
     { taraf: "habsburg", etiket: "Avusturya'ya (Venedik ve ana topraklar, İstria, Dalmaçya)", noktalar: [
         { ad: "Venedik", lat: 45.4409, lon: 12.3188, kaynak: "kart ihtilal-venedik-paylasimi (Treccani 'Manìn, Ludovico' ve 'Venezia'): Campo Formio'yla Venedik Avusturya'ya bırakıldı; ana topraklar, İstria ve Dalmaçya da" },
-        { ad: "Split (Spalato)", lat: 43.511, lon: 16.439, kaynak: "Campo Formio maddesi (olaylar_ek16.js): Dalmaçya kıyısı (Split, Zadar, Şibenik, Kotor dahil) Avusturya'ya — ve aynı kart" },
+        { ad: "Split (Spalato)", lat: 43.511, lon: 16.439, kaynak: "Campo Formio maddesi: Dalmaçya kıyısı (Split, Zadar, Şibenik, Kotor dahil) Avusturya'ya — ve aynı kart",  },
         { ad: "Zadar (Zara)", lat: 44.124, lon: 15.232, kaynak: "aynı madde ve kart, adıyla" }
     ] },
     { taraf: "fransa-cumhuriyet", etiket: "Fransa'ya (İyon Adaları)", noktalar: [
