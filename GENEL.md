@@ -1,5 +1,4 @@
 
-===== GENEL.md (son yazım 16.12 23:15) =====
 # GENEL — 15.12.2026 DEVİR NOTU — genel koordinatör "MACAIR 15 ARALIK-B" [3dd3cb]
 
 Önceki: MACAIR 15 ARALIK [802c08] (DEVIR-1215b.md, origin/claude/wonderful-payne-85b221 @0a334e382). Bu not 14.12 notunun yerine geçer.
@@ -190,3 +189,14 @@ Bu plan itme/yayın/silme onayı DEĞİLDİR; o onaylar her makinenin kendi ekra
 - Post-it: HAVVA dağıtıcısı sürekli; en çok 9; zor not Opus. EMRELIC post-it almaz.
 - Emre kararı bekleyen: #228 a/b/c, #227 a/b, #230 a/b, himaye-hat, mac-hakem, hat-eksik, #216 lisans (KASA ekranında).
 - MAC açık: #213, #221, MACAIR 16 (#221 üstünde), EK okuma kartı oturumu (dalı KASA ya iletildi).
+
+## 18.12 00:30 — GECE VARDİYASI (genel koordinatör "MACAIR 18 ARALIK · genel koordinatör · açılış 18.12")
+Emre yatarken: "yarım işleri sabaha kadar yürüt, soru sorma, kararı sen ver". Bu not itme/yayın/silme ONAYI DEĞİLDİR; her makine kendi ekranındaki izin kurallarına uyar. İzin penceresi çıkan adım atlanır, deftere yazılır, sıradaki işe geçilir.
+- İçerik kararı gereken yerde (#227 #228 #230 #213 vb.) oturum kaynak kuralına göre en doğru seçeneği kendi seçer, ic_not ve BORC-DEFTERI.md'ye "gece kararı: ..." yazar.
+- Koşu 18.12: sahibi MACAIR 17 ARALIK-C (iniş zinciri de onda). Koşu sürerken main'e motor dosyası (uret_petek, renkler, girdi, motor_onbellek) girmez.
+- KASA: ① kapıdaki harita demeti ② postit-247b, devlet-ardil-gecis ③ sınır hat dalları ④ postit-216 ve öteki bekleyen post-it dalları. Her dal denetle 0 ile. Biten dalı bildir.
+- HAVVA: ① biten post-it pencerelerini (~26) emekli et ② sahipsiz post-it'ler, birer birer ③ 99 devletsiz madde (node arac/devletsiz_olc.js çıkış 0). Cuma 09:00'da eczane önce.
+- EMRELIC: ① kalan sınır hat partileri ② 1923 ve 2000 post-it grubu (#218-#220, #222-#224, #236-#240'tan açık kalanlar) ③ devletsiz işi main'e girdiyse toprak etiketi.
+- UMIT: ① 80 tarih çelişkisinin hakemliği (denetim/GUN-DENETIMI-1900-2000-HARITA-1217.tsv) ② teyit edilemeyen kartlar. Post-it almaz. Cuma 09:00'da eczane önce.
+- LAB: hafif iş: lab-teyit2-1216-2/3 dallarından main'de olmayanı ölç, kendi dalında toparla, KASA'ya bildir. Eczane işi önce.
+- Her makine: biten oturum arşivlenir; yeni ağır iş Sonnet alt ajanla, aynı anda en çok 2; haftalık tavan Cuma %46 (00:15'te %17). Rapor ≤8 satır, yalnız sonuç/engel.
