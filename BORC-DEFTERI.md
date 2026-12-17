@@ -91,6 +91,7 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 | A-MAC-1208a | 08.12 | MACBOOK AIR 29 KASIM / motor oturumu | **A∪dolgu sınır çizgisi ve desen sınırlaması** | Emre kararı bekliyor. (A-MAC-1207a'nın koşu izni kısmı verildi: V3 koşusu 7.12; silme kararı hâlâ açık.) | AÇIK — Emre |
 | A-MAC-1206a | 06.12 | MACBOOK AIR 29 KASIM (Emre sorusu) | **Yeni Mac koşusunun haritası: 'beyanla indir' mi, 'tasarımı düzelt + koşu yenile' mi** | Koşu 6.12 04:42'de çıkış 0 bitti ama kök neden bayrak seti (MOTOR_MO_SINIR=9999-12-31 + 5 gün erişim + MOTOR_TARIH_BASI_MERKEZ=1) yeni eksikler üretiyor; ayrıntı denetim/INIS-NEDEN-1206.md, motor oturumu local_94e25da6. İniş yapılmadı. | AÇIK — Emre |
 | A-KASA-1209a | 09.12 | KASA 9 ARALIK (MACAIR 9 / UMIT iletisi) | **Hanse m-025820 kaldırma** | m-025820, m-012716 ile mükerrer; kaldırma Emre onayı bekliyor (almanya-A12-1209 LAB denetimi). Silme yapılmadı. | Emre | AÇIK — Emre |
+| A-ROMA-1217-1 | 17.12 | MACAIR 17 ARALIK (Roma parçaları) | **Roma parçaları bulguları veriye işlensin mi** | Yanya/Arta/Argos/Teselya/Mistra haritası, 64 bağlanmayan Bizans maddesi, serbest metin `taraflar`, eksik hükümdar maddeleri, Allia ve Sabis yılı. Cevap gelene kadar veri değiştirilmedi. | Açık |
 
 ## B. KAYNAK / ERİŞİM ENGELİ (bulunamadı · okunamadı · paywall · şifre · hata)
 
@@ -183,6 +184,7 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 | B-ROMA-1217-1 | 17.12 | MACAIR 17 ARALIK (Roma parçaları oturumu) | **TDV mankup ve kefe maddeleri okunamadı (403)** | curl ve gömülü tarayıcıda Cloudflare engeli. Kefe/Theodoro ayrımı yalnız atlas verisi ve web arama özetiyle görüldü; akademik kaynak okunmadı. | erişim | Açık |
 | B-ROMA-1217-2 | 17.12 | MACAIR 17 ARALIK (Roma parçaları oturumu) | **Roma Cumhuriyeti teyidinde okunmayanlar** | Cambridge Ancient History, Broughton MRR, Caesar BG 2, Appianos (Naulochus). Sabis 57 yalnız Livius.org; Licinius-Sextius yılı (367) okunan Liv. 6.42 metninde yok. | kaynak | Açık |
 | B-ROMA-1217-3 | 17.12 | MACAIR 17 ARALIK (Roma parçaları) | **De Imperatoribus Romanis açılamadı (sertifika süresi dolmuş)** | İmparatorluk cülus günleri Livius.org ve Suetonius/Dio neşirlerinden; veri yazmadan önce hakemli ikinci kaynak gerekir. | kaynak | Açık |
+| B-ROMA-1217-4 | 17.12 | MACAIR 17 ARALIK (Roma parçaları) | **Yunanistan sahiplik zincirinde okunamayanlar** | TDV yanya/tirhala/tesalya, Magdalino tezi (ORA), Terezakis (Symmeikta 30): 403. Teselya kuzeyi 1318-1348, Argos 1212-1311 okunmadı. Osswald (Géocarrefour 90/2) yalnız araç özetiyle okundu: veri yazmadan önce doğrudan okunmalı. | kaynak | Açık |
 
 ## C. YARIM KALAN · ERTELENEN · SIRASI GELMEYEN İŞ
 
