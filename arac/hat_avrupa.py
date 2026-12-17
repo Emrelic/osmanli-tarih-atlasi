@@ -259,15 +259,15 @@ seri("av-pr-lt", pr, [23.3, 54.7], ["safr", "vers"], "E",
 # 3) ITALYA
 po1 = nehir(("Po",), [9.75, 45.09], [10.45, 44.96], 20)
 seri("av-parma-lom-po", po1, [10.1, 44.7], ["viy"], "E", "Po talvegi, Piacenza - Enza ağzı yakını.",
-     [("parma", "lombardiya-venedik", "1815-12-31", "1859-06-11")], NE_NEHIR)
+     [("parma", "avusturya", "1815-12-31", "1859-06-11")], NE_NEHIR)
 po2 = nehir(("Po",), [11.45, 44.92], [12.03, 44.96], 25)
 seri("av-pap-lom-po", po2, [11.8, 44.6], ["viy"], "E", "Po talvegi, Ferrara kesimi; Goro kolu çizilmedi.",
-     [("papalik", "lombardiya-venedik", "1815-12-31", "1859-11-10")], NE_NEHIR)
+     [("papalik", "avusturya", "1815-12-31", "1859-11-10")], NE_NEHIR)
 mincio = nehir(("Mincio",), [10.69, 45.408], [10.73, 45.157], 20)
 for a, f, t in (("sardinya-piyemonte", "1859-11-10", "1861-03-17"), ("italya", "1861-03-17", "1866-10-03")):
     seri("av-mincio", mincio, [10.4, 45.3], ["zur"], "C",
          "Mincio, Peschiera savunma bölgesi - Grazie; Grazie-Scarzarolo düz kesimi yazılmadı.",
-         [(a, "lombardiya-venedik", f, t)], NE_NEHIR)
+         [(a, "avusturya", f, t)], NE_NEHIR)
 
 # 4) BALKAN
 drina = kes(modern("BIH-SRB"), [19.02, 44.866], [19.45, 43.75], 30)

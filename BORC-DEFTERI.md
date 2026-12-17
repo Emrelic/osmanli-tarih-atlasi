@@ -804,3 +804,10 @@ Bulut oturumunda WebFetch/curl islamansiklopedisi.org.tr, archive.org, dergipark
 | B-HAVVA-1216-K6-T2F-22 | 16.12 | HAVVA 16 ARALIK | **K6 ibrahim-hasekiler-pasmaklik-eyaletler (KISMI)** | Okunamayan/eksik: TDV (ibrahim--padisah, kosem-sultan, salih-pasa, varvar-ali-pasa, haseki) okunmadı; «paşmaklık» için akademik ikinci kaynak bulunamadı. | Chrome (TDV/JSTOR/OUP) ile ikinci tur ya da koordinatör kararı |
 | B-HAVVA-1216-K6-T2F-23 | 16.12 | HAVVA 16 ARALIK | **K6 ibrahim-kosem-anne-ogul-cekismesi (KISMI)** | Okunamayan/eksik: TDV kosem-sultan ve ibrahim--padisah okunmadı; Rodos tasarısı ve Şekerpâre sürgünü için akademik kaynak bulunamadı. | Chrome (TDV/JSTOR/OUP) ile ikinci tur ya da koordinatör kararı |
 | B-HAVVA-1216-K6-T2F-24 | 16.12 | HAVVA 16 ARALIK | **K6 ibrahim-ot-arabasi-salih-pasa-1647 (CIFT_TEYIT)** | Okunamayan/eksik: TDV salih-pasa, ibrahim--padisah, hezarpare-ahmed-pasa okunmadı. | Chrome (TDV/JSTOR/OUP) ile ikinci tur ya da koordinatör kararı |
+
+## Post-it #216 — İtalya sınır hatları (17 Aralık 2026)
+
+- **AÇIK KARAR (Emre):** İtalya–Yugoslavya vekil çizgilerinin bir kısmı geoBoundaries SVN (ODbL) ve HRV (CC BY-SA) idarî sınırlarından türedi; bu lisanslar paylaş-aynı şartlı. Varsayılan: atıf `geometri_kaynagi` alanında, çizgiler dalda duruyor; istenmezse başka geometriyle değiştirilecek.
+- **OKUNMADI:** Rapallo antlaşmasının tam metni (Laval Ü. özeti okundu) · Treccani Rapallo maddesi · Lateran antlaşması eki plan.
+- **ZAYIF KAYNAK:** eski Napoli, Romagna Toskana ve Benevento comune listeleri it.wikipedia yardımıyla; Garfagnana, Lucca, Cremona, Trentino comune atamaları tek tek doğrulanmadı. İsviçre 1797-1815 kayıtlarının HLS dayanağı dönemi anlatmıyor.
+- **YAPILMADI:** Piyemonte/Savoya–Ceneviz, Friuli–Gorizia, Cremasco/Asola, Lunigiana/Massa, Presidi/Castro/Piombino, 1796-1814 cumhuriyetlerinin çoğu, Zara anklavı, Fiume kıyısı, 1918-20 ateşkes hattı. Küçük devletler ve enklavlarda (Lucca, Pontecorvo) boya çizgiye tam oturmuyor.
