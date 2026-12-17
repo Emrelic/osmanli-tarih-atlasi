@@ -983,17 +983,17 @@ window.EKOKUMA_SAVAS_D2_1214 = [
 {
  "id": "sv-alcantara-1580",
  "tur": "savas-hikayesi",
- "yayin_adayi": false,
+ "yayin_adayi": true,
  "baslik": "Alcántara 1580: Alba Dükü Lizbon yolundaki köprüyü nasıl aldı?",
  "olay": [
   "1580-08-25|Alcántara",
   "1580-08-25|Alcântara"
  ],
- "kisa": "25 Ağustos 1580'de Lizbon yakınında Alcántara'da Alba Dükü'nün İspanyol ordusu Dom António'nun Portekiz kuvvetini bozdu; ertesi gün Lizbon alındı.",
+ "kisa": "25 Ağustos 1580'de Lizbon yakınında Alcántara'da Alba Dükü'nün İspanyol ordusu Dom António'nun Portekiz kuvvetini bozdu; EBSCO'ya göre Lizbon ertesi gün alındı.",
  "metin": "■ NE ZAMAN / NEREDE — 25 Ağustos 1580, Alcântara (Lizbon eteği, köprü); çarpışma.\n\n■ TARAFLAR — İspanya (II. Felipe) ↔ Portekiz tahtının talipi Dom António (Crato Başpriörü).\n\n■ KOMUTANLAR — Alba Dükü Fernando Álvarez de Toledo ↔ Dom António.\n\n■ KUVVET VE KAYIP — António 'küçük bir kuvvet' ~8.000 asker. İspanyol istila ordusu kaynaklara göre ~20.000 ya da yaklaşık 40.000 (çelişir). Kayıp sayısı kaynakta yok.\n\n■ SEBEP — Kardinal-Kral Henrique'nin 1580'de çocuksuz ölümü üzerine tahta II. Felipe'nin el koyması.\n\n■ SEYİR — António Alcántara köprüsünü tutmaya çalıştı ve başaramadı; Alba çatışmanın ardından Portekizlileri manevrayla aştı.\n\n■ SONUÇ — Alba Lizbon'u 26 Ağustos'ta aldı; direniş 'zayıf' kaldı; kaynaklardan biri bütün ülkenin dört ayda işgal edildiğini yazar.\n\n■ HARİTADA — Portekiz İspanya (Habsburg) hâkimiyetine girdi; sınır iç birleşme.",
  "kesinlik": "tartismali",
- "kaynak": "okundu: EBSCO Research Starters, 'Spanish-Portuguese Wars' (Bowen, 2019) https://www.ebsco.com/research-starters/history/spanish-portuguese-wars/ ; okundu: EBSCO 'Spain Annexes Portugal' https://www.ebsco.com/research-starters/history/spain-annexes-portugal/ (Alcántara'dan söz etmez, kampanya sayısı için).",
- "ic_not": "CELISKI: İspanyol ordu büyüklüğü ~20.000 (EBSCO 'Spain Annexes Portugal') ↔ ~40.000 (EBSCO 'Spanish-Portuguese Wars'). Mevcut kartlarda (ekokuma_ispanya.js) EB1911'e dayanan eski çelişki var: Alcântara 1581 mi 25 Ağustos 1580 mi; okunan EBSCO (Bowen 2019) 25 Ağustos 1580'i ve ertesi gün Lizbon'u verir, böylece gün bu okumayla desteklenir ama tek kaynak: HAKEM İÇİN ikinci bağımsız akademik kaynak gerekli. Alcántara köprü çarpışması; komutan dışında ayrıntı bulunamadı. ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): EBSCO Research Starters (Bowen 2019) + Temporalidades 17/1 (2025) s.3-4: Alcântara'da 25 Ağustos 1580 günü Alba komutasındaki Kastilya ordusu ile Dom António arasında savaş oldu, António yenilip kaçtı.",
+ "kaynak": "okundu: EBSCO Research Starters, 'Spanish-Portuguese Wars' (Bowen, 2019) https://www.ebsco.com/research-starters/history/spanish-portuguese-wars/ ; okundu: EBSCO 'Spain Annexes Portugal' https://www.ebsco.com/research-starters/history/spain-annexes-portugal/ (Alcántara'dan söz etmez, kampanya sayısı için). Filipe Duret Athaide, Temporalidades (UFMG) 8/3 (2016), https://periodicos.ufmg.br/index.php/temporalidades/article/download/5734/pdf_1 (25 Ağustos 1580 yenilgisi).",
+ "ic_not": "CELISKI: İspanyol ordu büyüklüğü ~20.000 (EBSCO 'Spain Annexes Portugal') ↔ ~40.000 (EBSCO 'Spanish-Portuguese Wars'). Mevcut kartlarda (ekokuma_ispanya.js) EB1911'e dayanan eski çelişki var: Alcântara 1581 mi 25 Ağustos 1580 mi; okunan EBSCO (Bowen 2019) 25 Ağustos 1580'i ve ertesi gün Lizbon'u verir, böylece gün bu okumayla desteklenir ama tek kaynak: HAKEM İÇİN ikinci bağımsız akademik kaynak gerekli. Alcántara köprü çarpışması; komutan dışında ayrıntı bulunamadı. ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): EBSCO Research Starters (Bowen 2019) + Temporalidades 17/1 (2025) s.3-4: Alcântara'da 25 Ağustos 1580 günü Alba komutasındaki Kastilya ordusu ile Dom António arasında savaş oldu, António yenilip kaçtı. || 18.12 MAC bağımsız tam metin sınaması (EBSCO iki madde, Athaide): 25 Ağustos 1580 yenilgisi iki bağımsız kaynakta; Lizbon'un 26'sında alınışı EBSCO'ya atfedildi; açıldı.",
  "zincir": []
 },
 {
