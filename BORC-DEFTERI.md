@@ -1564,3 +1564,9 @@ Bulut oturumunda WebFetch/curl islamansiklopedisi.org.tr, archive.org, dergipark
 - **D-KASA-BOSLUK1945-1217** (KASA, 17.12.2026): data/d_sinirlar_bosluk_1945.js (1 hat, Habeşistan-İngiliz Somalisi) main'e alınmadı: index.html'e bağlı değil (denetle_yayin yetim dosya), ince ölçüt verisiyle sınanmadı. Dosya origin/mac-hat-1920-1216 dalında; TSV main'de.
 - **D-KASA-HARITA-1217** (KASA, 17.12.2026): (a) postit-213-b @206e1aca9 main'e alınmadı: Roma dönemleri 395 sonrası zincirsiz (denetle 1b 47 boşluk, 5). (b) postit-230: Çölemerik (Hakkâri) için kur:1349 öncesine eklenen ukayli/buyuk-selcuklu dönemleri alınmadı; önce kur: kaynakla geri çekilmeli.
 - **D-KASA-HARITA-1217 (c)** (KASA): postit-230'un Birecik dönem değişikliği alınmadı (1087-1096 arası sahipsiz boşluk bırakıyordu); post-it #230 oturumu tamamlamalı.
+
+## postit-257 — Zakatala / Avaristan (18 Aralık 2026, gece vardiyası)
+
+- **C-POSTIT257-1** (18.12): Avar Hanlığı ve Car-Balaken cemaatlerinin künyesi/boyası yok (renkler.py = motor dosyası, dokunulmadı). gece kararı: Hunzah ve Tlyarata 1281-1813 `__BOSLUK__`, Zakatala 1616-1801 Kaheti (beyanlı). Künye + BOYALAR eklenince dönemler bölünecek; İmamlık (`kafkas-imamligi` boyası var) 1837-1859 için madde ve dönem yazılacak.
+- **C-POSTIT257-2** (18.12): Zakatala Rus başlangıcı atlasta 1801-09-24 (komşu Kaheti günü); kaynakta harekât Mart 1803 (9/29 Mart, en.wikipedia Jar-Balakan, ipucu), ilhak 1830 (Halilova s.90-92). gece kararı: yeni kronoloji maddesi yazılmadı (denetle koşamayan kip); 1803 maddesi + kırılma sonraya.
+- **B-POSTIT257-3** (18.12): TDV dagistan, seyh-samil, seki, avarlar maddeleri 403 — okunmadı. Hunzah tarihleri yalnız en.wikipedia (ipucu); akademik teyit gerekir. Dört noktanın denetle/paketle ölçümü KASA kapısında.
