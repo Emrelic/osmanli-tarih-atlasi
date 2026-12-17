@@ -145,8 +145,8 @@ window.YER_YAMA_OK107 = [
 //   koyması gerekiyor — yoksa Timbuktu yine "beyansız delik" sayılır.
 { ad:"Timbuktu",
   s:[{f:"1281-01-01",t:"1430-01-01",d:"mali-imparatorlugu"},
-     {f:"1468-01-01",t:"1591-04-13",d:"songhay-imparatorlugu"},
-     {f:"1591-04-13",t:"1700-01-01",d:"fas"}],
+     {f:"1468-01-01",t:"1591-03-13",d:"songhay-imparatorlugu"},
+     {f:"1591-03-13",t:"1700-01-01",d:"fas"}],
   kaynak:"tinbuktu",
   bos:"veri-yok",
   neden:"kunye-yok — IKI ARALIK bilerek bos. (1) 1430-1468: TDV tinbuktu maddesi sehrin Tevarikler'in (Tuareg) elinde oldugunu ACIKCA soyluyor, yani kaynak KONUSUYOR; ama Tuareg icin devletler.js'te kunye YOK — Valata (Oualata) kaydindaki durumun AYNISI. (2) 1700 sonrasi: TDV 1750'de 'arma'lari, 1760'ta yine Tevarikler'i sayiyor; ikisinin de kunyesi yok. Fransiz isgal tarihi bu maddede GECMIYOR, uydurulmadi.",
