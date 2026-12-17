@@ -416,3 +416,10 @@ Bulut oturumunda WebFetch/curl islamansiklopedisi.org.tr, archive.org, dergipark
 
 - **BORÇ (LAB, 16.12 23:22):** ~40 kart "denenmedi (süre)" (bulunamadı DEĞİL); ödünç kilitli kitaplar: Barthold, Runciman, Rice, Manz, Shaw, Boxer, Crosby, Hevia, Hovannisian, Kazemzadeh; 403: Britannica, NZHistory, Te Ara. Tam liste `denetim/CIFT-YOK-LAB-1216.tsv` (dal lab-teyit2-1216-7, 147 kart); Ç-LAB-1216-58..60 yazılmadı.
 - **Açık (MAC, 16.12 gece):** KASA kuyruğundaki hat dalları (mac-hat-bagla/amerika2/asya2/afrika/avrupa-1216) tarayıcıda görülmedi; avrupa'nın bazı f/t günleri teyitsiz. Sahipsiz post-it: #217-#220, #222-#234.
+
+## 17.12 — Emre cevabı bekleyenler (MAC genel koordinatör)
+- Koşu ne zaman başlasın? Öneri: KASA kuyruğu main e girince bu akşam; son süre 1216: 18 sa, 1210: 14 sa.
+- UMIT: umit19_*.tsv, atlas-push-* worktree, AppData/Local/IlacTarif silme onayı (silinmedi).
+- mac-hakem-1216 KASA ya verilip yayınlansın mı?
+- Girişler: EMRELIC Cambridge+Brill; HAVVA Brill+MUSE+OUP.
+- Post-it #235 (2000 Kanada-ABD boşluğu) sahipsiz.
