@@ -1521,11 +1521,55 @@ function _kenarYuvarla(mp, k) {
 // fırlatır. Koordinat İKİNİN KUVVETİNE yuvarlanınca (1/16384° ≈ 7 m) geçiyor;
 // onluk yuvarlama yetmiyor (1683 Osmanlı gövdesinde ölçüldü). Hiçbiri olmazsa
 // parçalar tek tek eklenir (eklenemeyenin kendi kenarı ayrıca çizilir).
+// POSTIT-233: komşu iki parça aynı doğruyu FARKLI köşelerle taşırsa (T-kavşağı)
+// yuvarlama sonrası aralarında ~7 m'lik kılcal çatlak kalıyor ve sınır çizgisi onu
+// gövdenin içine doğru uzun düz bir hat olarak çiziyordu. Başka parçanın kenar
+// üstüne düşen köşesi birleştirmeden ÖNCE o kenara eklenir.
+function _kenarDugumle(parcalar) {
+  if (parcalar.length < 2) return parcalar;
+  var E = 2 / 10000, koseler = [];
+  parcalar.forEach(function (m, no) {
+    m.forEach(function (p) {
+      p.forEach(function (r) { r.forEach(function (c) { koseler.push([c[0], c[1], no]); }); });
+    });
+  });
+  koseler.sort(function (a, b) { return a[0] - b[0]; });
+  function ilk(x) {
+    var a = 0, z = koseler.length;
+    while (a < z) { var o = (a + z) >> 1; if (koseler[o][0] < x) a = o + 1; else z = o; }
+    return a;
+  }
+  return parcalar.map(function (m, no) {
+    return m.map(function (p) {
+      return p.map(function (r) {
+        var cikti = [];
+        for (var j = 0; j < r.length - 1; j++) {
+          var a = r[j], b = r[j + 1], dx = b[0] - a[0], dy = b[1] - a[1], L2 = dx * dx + dy * dy;
+          cikti.push(a);
+          if (L2 < 0.0004) continue;              // 0,02°'den kısa kenarda çatlak görünmez
+          var x1 = Math.max(a[0], b[0]) + E, y0 = Math.min(a[1], b[1]) - E,
+              y1 = Math.max(a[1], b[1]) + E, L = Math.sqrt(L2), ek = [];
+          for (var k = ilk(Math.min(a[0], b[0]) - E); k < koseler.length && koseler[k][0] <= x1; k++) {
+            var v = koseler[k];
+            if (v[2] === no || v[1] < y0 || v[1] > y1) continue;
+            var t = ((v[0] - a[0]) * dx + (v[1] - a[1]) * dy) / L2;
+            if (t <= 0 || t >= 1 || Math.abs((v[0] - a[0]) * dy - (v[1] - a[1]) * dx) / L > E) continue;
+            ek.push([t, v]);
+          }
+          ek.sort(function (u, w) { return u[0] - w[0]; });
+          ek.forEach(function (q) { cikti.push([q[1][0], q[1][1]]); });
+        }
+        cikti.push(r[r.length - 1]);
+        return cikti;
+      });
+    });
+  });
+}
 function _kenarBirlestir(parcalar) {
   var pc = window.polygonClipping, kat = [16384, 1024, 256], u, artan = [];
   for (var i = 0; i < kat.length; i++) {
     try {
-      return pc.union.apply(pc, parcalar.map(function (m) { return _kenarYuvarla(m, kat[i]); }));
+      return pc.union.apply(pc, _kenarDugumle(parcalar.map(function (m) { return _kenarYuvarla(m, kat[i]); })));
     } catch (e) { /* sıradaki deneme */ }
   }
   KENAR_HATA++;
