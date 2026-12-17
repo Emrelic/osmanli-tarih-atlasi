@@ -1374,3 +1374,13 @@ Bulut oturumunda WebFetch/curl islamansiklopedisi.org.tr, archive.org, dergipark
 (1921) s.153-159, md.1-11 (https://archive.org/details/jstor-2212979; md.11: onaya ve Sevr ile birlikte yürürlüğe girmeye bağlı,
 gerçekleşmedi). Ek: FRUS Paris 1919 c.13 editör notu; Y. Güçlü, Belleten 65/244 (2001) 1079-1114; M. Çelebi, Belleten 62/233 (1998).
 Güneydoğuda Suriye'ye bırakılan şerit (Sevr md.27) ayrı konu. Okuma alt ajanla yapıldı.
+
+### Himaye yaygınlaştırma — 17.12 (görünüm onayı koordinatör aktarımıyla)
+
+| No | Tarih | Konu | Ayrıntı | Durum |
+|---|---|---|---|---|
+| B-HIMAYE-1217-3 | 17.12 | Himaye günü kaynaksız, eklenmedi | Kronoloji maddesinde kaynak yok: Nguyen (Huế 1884-06-06), Kamboç (1863-08-11), Brunei (1888-09-17), Buhara (1868), Zengibar (1890-11-04), Tonga (1900-05-18), Buganda (1894-06-18). | AÇIK |
+| B-HIMAYE-1217-4 | 17.12 | Kaynak zayıf / eksik, eklenmedi | Sikkim 1861 (kaynak sınav sitesi), Maldivler 1887 (bitiş günü künyede yok, gün teyitsiz), Şan 1888 (tabi kaydı var, yalnız «standart akademik»), Hint prenslikleri, Tsvana, Becuanaland/Basutoland vb. taranmadı. | AÇIK |
+| C-HIMAYE-1217-3 | 17.12 | Yaygınlaştırmada sınananlar | tur:"himaye": Tunus, Fas (Fr., İsp.), Mısır Sultanlığı, Kuveyt, Katar, Lahic, Mahra, Kuaytî, Hive. 1900 ve 1920 görünümü ve 375 px telefon bakıldı. Katar/Kuveyt günleri künyedeki eski tabi kaydından; bu oturumda kaynak okunmadı. | AÇIK |
+| C-HIMAYE-1217-4 | 17.12 | Büyük süzeren | Hive için kalın hat bütün Rus gövdesini çevreliyor (kapsayıcı kural). Fazla bulunursa hat yalnız himaye çevresine daraltılabilir. | AÇIK |
+| C-HIMAYE-1217-5 | 17.12 | Dal çakışması | origin/postit-216 aynı js/app.js, index.html, BORC-DEFTERI.md'ye; emrelic-hat-ft/elle ve mac-hat-* index.html ve defterlere dokunuyor. Üretilmiş damga çatışmasını kapı çözer; app.js birleşimi kapıda bakılmalı. | KAPIYA NOT |

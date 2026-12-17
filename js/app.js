@@ -1308,7 +1308,7 @@ function _himayeler(t) {
     (window.DEVLETLER || []).forEach(function (d) {
       (d && d.tabi || []).forEach(function (x) {
         if (x.tur === "himaye" && x.ust)
-          _himayeListe.push({ id: d.id, ust: x.ust, fi: gunIdx(x.f), ti: gunIdx(x.t) });
+          _himayeListe.push({ id: d.id, harita: d.harita, ust: x.ust, fi: gunIdx(x.f), ti: gunIdx(x.t) });
       });
     });
   }
@@ -1339,7 +1339,8 @@ function himayeHatGuncelle(veri) {
   });
   var gruplar = {};
   _himayeler(_himayeGun).forEach(function (h) {
-    if (govde[h.id] && govde[h.id].length) (gruplar[h.ust] = gruplar[h.ust] || []).push(h.id);
+    var kim = govde[h.id] ? h.id : h.harita;
+    if (govde[kim] && govde[kim].length) (gruplar[h.ust] = gruplar[h.ust] || []).push(kim);
   });
   var imza = Object.keys(gruplar).map(function (u) {
     return u + ":" + [u].concat(gruplar[u]).map(function (id) {
@@ -1349,13 +1350,13 @@ function himayeHatGuncelle(veri) {
   _himayeImza = imza;
   var fs = Object.keys(gruplar).map(function (ust) {
     var yerel = gruplar[ust].map(function (id) { return govde[id]; });
-    var parcalar = yerel.concat(govde[ust] && govde[ust].length ? [govde[ust]] : []);
+    var ix = _cDevletIx()[ust];
+    var ana = govde[ust] ? ust : ix && ix.harita;
+    var parcalar = yerel.concat(govde[ana] && govde[ana].length ? [govde[ana]] : []);
     var birlesim = _kenarBirlestir(parcalar)
       .filter(function (poli) { return _himayeDegiyor(poli, yerel); })
-      .map(function (p) {
-        return p.filter(function (r, i) { return i === 0 || _kenarEnKm(r) >= 20; });
-      });
-    var ix = _cDevletIx()[ust];
+      // YALNIZ dış halka: iç boşluklar (enklav, boyasız bozkır) kalın hatla çevrilmez.
+      .map(function (p) { return [p[0]]; });
     var r = _DEVLET_RENK[ust] || (ix && ix.harita && _DEVLET_RENK[ix.harita]) || "#333333";
     return { type: "Feature", properties: { id: ust, renk: koyuTon(r, 0.35) },
              geometry: { type: "MultiPolygon", coordinates: birlesim } };
@@ -4058,6 +4059,9 @@ harita.on("load", function () {
     // ile AYNI oran (eskiden tersti). 4 Ekim 2026 (0076/H-0123): %66,7 / %33,3 = 2:1.
     '<span><i style="background:linear-gradient(-45deg,#555 0 66.7%,#8e0b22 66.7% 100%);background-size:9px 9px"></i> İşgal altında (nominal sahibi değişmemiş)</span>' +
     '<span><i style="background:none;border-top:3px solid #6d0d1c;height:0;align-self:center"></i> İmparatorluk sınırı (ikisini birlikte)</span>' +
+    // HİMAYE ve PAYLAŞIM HATTI (Emre, 17 Aralık 2026) — himaye-hat / paylasim-hat.
+    '<span><i style="background:#c096f0;border:3px solid #001b51;box-sizing:border-box"></i> Himaye: iç renk yerel devletin, kalın dış hat koruyan devletin rengi</span>' +
+    '<span><i style="background:linear-gradient(#27408b 0 50%,#b5651d 50% 100%);height:8px;align-self:center"></i> Sömürge paylaşım hattı (yerel devleti böler; her yan bir gücün rengi)</span>' +
     // 🔴 SÖNEN KENAR — ÖLÇÜLMÜŞ BİR ŞİKÂYETİ KAPATIYOR.
     // Kullanıcı 1326 ve 1331'de "iki ayrı kırmızı" gördü ve kusur sandı; ayrıca
     // "soluk kırmızı oka benzeyen yapılar" ve "Karadeniz köşesinde yuvarlak
