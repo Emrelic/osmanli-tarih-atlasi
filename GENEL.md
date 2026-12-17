@@ -183,3 +183,10 @@ Bu plan itme/yayın/silme onayı DEĞİLDİR; o onaylar her makinenin kendi ekra
 
 ## BORÇ (deftere işlenecek) 17.12 #231
 - 1075 Horasan-Kirman: şehir düzeyi sahip tanığı 0/31 (23 dönem beyanlı çıkarım); Zâve, Bîrcend, Bocnûrd, Göktepe, Aşkabad, Erdekân varlığı bulunamadı; Bempûr/Hâş zayıf; Selçuklu sonrası-1281 araştırılmadı; TDV 403, Iranica 403, Cambridge Iran c.5 401 okunmadı. Dal postit-231 KASA ya.
+
+## DEVAM NOTU 17.12 22:25 — MACAIR 17 ARALIK-C (bağlam %78; haftalık %16/tavan %25)
+- KOŞU 00:30, Emre onayladı (sormadan başlat). Klasör ~/atlas-kosu-1218.noindex (betikler + önbellek hazır). agac YOK: 00:30 da origin/main den ayrık worktree olarak ~/atlas-kosu-1218.noindex/agac aç, sonra: caffeinate -dims zsh ~/atlas-kosu-1218.noindex/kosu_bas.sh (nohup ile). renkler.py değişti: tam inşa. Bitince iniş zinciri (KOSU-YAYIN.md).
+- Uyarıcı 00:05 bu oturumda. KASA son main 00:15.
+- Post-it: HAVVA dağıtıcısı sürekli; en çok 9; zor not Opus. EMRELIC post-it almaz.
+- Emre kararı bekleyen: #228 a/b/c, #227 a/b, #230 a/b, himaye-hat, mac-hakem, hat-eksik, #216 lisans (KASA ekranında).
+- MAC açık: #213, #221, MACAIR 16 (#221 üstünde), EK okuma kartı oturumu (dalı KASA ya iletildi).
