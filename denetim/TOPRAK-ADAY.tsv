@@ -1,0 +1,549 @@
+sinif	alt	madde_gunu	yer	harita_gunu	fark_gun	onceki	sonraki	anahtar	baslik
+gun-kaymasi	uzak	-2110-01-01	Uruk (Warka)	-2111-01-01	-365	gutium	__BOSLUK__	m-000200	Uruk kralı Utu-hegal, Gutium kralı Tirigan'ı yenerek Gutium hâkimiyetine son verdi
+gun-kaymasi	uzak	-0732-01-01	Sirakuza	-0733-01-01	-365	(bos)	sirakuza	m-000440	Sirakuza Korintli Archias tarafından kuruldu
+gun-kaymasi	uzak	-0598-01-01	Marsilya	-0599-01-01	-365	(bos)	massalia	m-000525	Fokaialılar Massalia'yı (Marsilya) kurdu
+gun-kaymasi	uzak	-0280-01-01	Bergama	-0281-01-01	-365	__BOSLUK__	bergama	m-000755	Philetairos Korupedion'dan sonra Seleukos'a geçti; Bergama fiilen bağımsız hanedanlık kurdu
+gun-kaymasi	uzak	-0166-01-01	Selanik	-0167-01-01	-365	makedonya-krallik	roma-cumhuriyeti	m-000888	Makedonya Roma tarafından dört özerk bölgeye (merides) ayrıldı
+gun-kaymasi	uzak	-0140-04-13	Babil	-0140-01-01	-103	selevkos	part	kronoloji_iran_a2.js#-0140-04-13#a8856beda0	I. Mithridates (Mithradates) Babilonia'yı işgal etmeye başladı
+gun-kaymasi	uzak	-0073-01-01	İzmit	-0074-01-01	-365	bitinya	roma-cumhuriyeti	m-000944	IV. Nikomedes krallığını Roma'ya vasiyet etti
+gun-kaymasi	uzak	0273-01-01	Tedmür (Palmyra)	0272-01-01	-366	palmira	roma-imp	m-001245	Palmira'nın ikinci isyanı bastırıldı; şehir Aurelianus'un emriyle tahrip edildi, Tedmür Krallığı sona erdi
+gun-kaymasi	uzak	0316-12-11	Changsha	0317-04-06	+116	bati-jin	dogu-jin	m-001287	Batı Jin'in sonu: Changsha Jin devletinin güney kolunda kaldı (zincir burada dilim dışına çıkar)
+gun-kaymasi	uzak	0316-12-11	Fuzhou	0317-04-06	+116	bati-jin	dogu-jin	m-001288	Batı Jin'in sonu: Fuzhou Jin devletinin güney kolunda kaldı (zincir burada dilim dışına çıkar)
+gun-kaymasi	uzak	0316-12-11	Nanking (Nanjing)	0317-04-06	+116	bati-jin	dogu-jin	m-001289	Batı Jin'in sonu: Nanking Jin devletinin güney kolunda kaldı (zincir burada dilim dışına çıkar)
+gun-kaymasi	uzak	0434-01-01	Macaristan	0433-01-01	-365	(bos)	hun-avrupa	m-001465	Attila ve Bleda Hun kralı oldu: Macar ovası ve Transilvanya Attila'nın özel krallığı
+gun-kaymasi	uzak	0533-09-15	Kartaca (Carthage)	0534-01-01	+108	vandal	bizans	m-032354	Belisarios Kartaca'ya girdi
+gun-kaymasi	uzak	0618-06-18	Xi'an (Chang'an)	0617-12-12	-188	sui	tang	m-001962	Li Yuan Taiji Salonu'nda tahta çıktı: Chang'an Tang'ın başkenti
+gun-kaymasi	uzak	0642-09-02	İskenderiye	0642-01-01	-244	bizans	hulefa-yi-rasidin	m-002160	İskenderiye müslümanlara teslim oldu; Mısır'ın fethi tamamlandı
+gun-kaymasi	uzak	0711-10-19	Semerkant	0711-01-01	-291	__BOSLUK__	emevi	m-002452	Kuteybe b. Müslim Semerkant’ı kesin biçimde fethetti (93/711)
+gun-kaymasi	uzak	0761-08-07	Kayrevan	0761-01-01	-218	__BOSLUK__	abbasi	m-002716	Abbâsî komutanı Muhammed b. Eş'as Kayrevan'ı zaptetti
+gun-kaymasi	uzak	0831-02-18	Palermo	0831-09-12	+206	__BOSLUK__	aglebi	m-002961	Palermo Ağlebî Müslümanlarına teslim oldu
+gun-kaymasi	uzak	0907-11-03	Çengdu (Chengdu)	0907-06-01	-155	__BOSLUK__	onceki-shu	m-003378	Wang Jian Chengdu'da imparator oldu: Büyük Shu (Önceki Shu)
+gun-kaymasi	uzak	0938-01-01	Hanoi (Thăng Long)	0937-01-01	-365	duong-dinh-nghe	__BOSLUK__	m-003641	Hanoi (Thăng Long): Ngô Quyền Kiều Công Tiễn'i ve Güney Han donanmasını yendi, kral ilan etti (938-939)
+gun-kaymasi	uzak	0953-01-01	Maraş	0952-05-29	-217	bizans	hamdani-halep	m-003750	Seyfüddevle Bizans'tan Maraş'ı geri aldı
+gun-kaymasi	uzak	0960-11-13	Fas (Fez)	0960-03-03	-255	__BOSLUK__	fatimi	m-003788	Fâtımî komutanı Cevher es-Sıkıllî Fas'ı ele geçirdi (20 Ramazan 349).
+gun-kaymasi	uzak	0965-01-07	Tarsus	0965-08-16	+221	__BOSLUK__	bizans	m-003834	Nikephoros Phokas Misis ve Tarsus'u aldı: Çukurova Bizans'a geçti
+gun-kaymasi	uzak	1001-01-01	Trablus	1000-01-01	-365	ziriler	__BOSLUK__	m-004135	Fülfûl b. Saîd Trablusgarp'ı alıp Benî Hazrûn hânedanını kurdu (391, 1001).
+gun-kaymasi	uzak	1031-01-01	Urfa	1030-01-01	-365	numeyri	bizans	m-004387	Bizans Urfa'ya yerleşti, Mervânî kuşatması sonuçsuz kaldı
+gun-kaymasi	uzak	1041-08-31	Semerkant	1041-01-01	-242	karahanli	bati-karahanli	m-004475	Karahanlılar Doğu ve Batı olarak ikiye ayrıldı: Aynüddevle Muhammed ile Böri Tegin İbrâhim Mâverâünnehir'de bağımsız devlet kurdu
+gun-kaymasi	uzak	1048-06-16	Kirman	1048-01-01	-167	(bos)	kirman-selcuklu	m-004533	Kavurd Bey Kirman'ın merkezi Berdesîr'i alarak Kirman'daki Büveyhî hâkimiyetine son verdi
+gun-kaymasi	uzak	1054-04-12	Tebriz	1054-01-01	-101	revvadi	buyuk-selcuklu	m-004585	Tuğrul Bey’e itaat eden Tebriz, Azerbaycan’da Revvâdî yönetimini bıraktı
+gun-kaymasi	uzak	1064-08-16	Ani	1064-01-01	-228	bizans	seddadiler-ani	kronoloji_iran_b2.js#1064-08-16#cd2341dfc5	Selçuklular Ani'yi Bizans'tan aldı
+gun-kaymasi	uzak	1080-06-18	Halep	1080-10-01	+105	mirdasi	__BOSLUK__	m-004869	Ukaylî Müslim b. Kureyş Halep'e girdi; Mirdâsî hâkimiyeti sona erdi (iç kale Ekim 1080)
+gun-kaymasi	uzak	1082-06-01	Adana	1083-01-01	+214	bizans	__BOSLUK__	m-004894	Çukurova seferi: Tarsus, Adana, Misis'in fethi
+gun-kaymasi	uzak	1085-04-29	Bitlis	1085-01-01	-118	mervani	dilmacogullari	m-004921	Sultan Melikşah Bitlis ve yöresini Dilmaçoğlu Mehmed Bey'e iktâ etti; Dilmaçoğulları Beyliği başladı
+gun-kaymasi	uzak	1086-01-01	Sirakuza	1085-01-01	-365	__BOSLUK__	sicilya-kralligi	m-004936	Siraküza (Syracuse) Normanlara düştü
+gun-kaymasi	uzak	1090-03-06	Granada	1090-09-08	+186	granada-ziriler	murabitlar	m-004990	Murâbıtlar Gırnata'yı zaptetti
+gun-kaymasi	uzak	1122-01-01	Pekin (Hanbalık)	1123-01-04	+368	liao-hanedani	jin-hanedani	m-005362	Jin, Liao'nun orta ve güney başkentlerini aldı
+gun-kaymasi	uzak	1122-01-01	Tiflis	1121-01-01	-365	tiflis-emirligi	gurcistan	m-005363	Tiflis'in alınıp başkent yapılması
+gun-kaymasi	uzak	1124-06-13	Eski Malatya (Battalgazi)	1124-12-10	+180	selcuklu	danismendli	m-005387	Emîr Gazi uzun kuşatmanın ardından Malatya'yı teslim aldı
+gun-kaymasi	uzak	1126-03-04	Kaifeng	1127-01-09	+311	song	jin-hanedani	m-005400	Jin ordusu Kaifeng önünden çekildi: ilk kuşatma sona erdi
+gun-kaymasi	uzak	1127-04-20	Kaifeng	1127-01-09	-101	song	jin-hanedani	m-005418	Jin, Kaifeng'de Zhang Bangchang'ı 'Chu' imparatoru yaptı
+gun-kaymasi	uzak	1138-01-01	Sa'de	1137-09-19	-104	__BOSLUK__	yemen-zeydi	m-005546	Mütevekkil-Alellah Ahmed b. Süleyman imâmetini ilân etti; Zeydî devleti yeniden canlandı
+gun-kaymasi	uzak	1152-04-08	Bağdat	1152-01-01	-98	irak-selcuklu	abbasi	m-005715	Sultan Mesud öldü; Halife Muktefî Irak'ta tek başına hâkim oldu, Hille, Kûfe ve Vâsıt'ı aldı
+gun-kaymasi	uzak	1170-08-23	Waterford	1171-01-01	+131	waterford-norse	ingiltere	m-005901	Strongbow Waterford yakınına çıkar; iki gün sonra Waterford'u alır
+gun-kaymasi	uzak	1174-05-15	Şam	1174-01-01	-134	zengi-halep	eyyubi	m-005959	Nûreddin Mahmud Dımaşk'ta öldü; Halep'te oğlu el-Melikü's-Sâlih İsmâil tahta çıkarıldı, Zengî mirası bölünmeye başladı.
+gun-kaymasi	uzak	1174-10-12	Şam	1174-01-01	-284	zengi-halep	eyyubi	m-005963	Selâhaddin Suriye'ye yürüdü; Dımaşk, Humus ve Hama'yı aldı
+gun-kaymasi	uzak	1175-07-22	Multan	1175-01-01	-202	gazneli	gurlu	m-005978	Gurlu Muizzüddin Muhammed Mültan’da kesin hâkimiyet kurdu
+gun-kaymasi	uzak	1175-07-22	Herat	1175-01-01	-202	__BOSLUK__	gurlu	m-005981	Herat Gurlular'ın eline geçti
+gun-kaymasi	uzak	1203-07-17	İstanbul	1204-04-13	+271	bizans	latin-imparatorlugu	m-006376	IV. Haçlı Seferi ordusu İstanbul'a girip II. İsaakios'u ve oğlunu tahta çıkardı
+gun-kaymasi	uzak	1203-07-17	İstanbul	1204-04-13	+271	bizans	latin-imparatorlugu	m-006377	Haçlılar İstanbul’a girdi; II. Isaakios ve IV. Aleksios tahta oturtuldu
+gun-kaymasi	uzak	1205-01-01	Eğriboz	1204-01-01	-366	bizans	euboea-negroponte	m-006437	Eğriboz üç Veronalı baron (üçlü beylik) arasında bölüştürüldü
+gun-kaymasi	uzak	1205-01-01	Rouen	1204-06-24	-191	normandiya	fransa	kronoloji_ingiltere_orta.js#1205-01-01#9d17336e7c	John Normandiya ve Anjou'yu Fransa'ya kaybetti
+gun-kaymasi	uzak	1207-01-01	Denizli	1206-01-01	-365	bizans	selcuklu	m-006482	I. Keyhusrev Denizli yöresini ele geçirdi
+gun-kaymasi	uzak	1207-07-28	Buhara	1207-01-01	-208	karahitay	harizmsah	m-006485	Buhara Karahıtaylardan Hârizmşah Muhammed b. Tekiş’in idaresine girdi
+gun-kaymasi	uzak	1210-06-25	Kaşgar	1211-01-01	+190	karahitay	__BOSLUK__	m-006529	Doğu Karahanlı son hükümdarı III. Muhammed Kâşgar yolunda öldürüldü; Küçlüğ Kâşgar'ı aldı, Doğu Karahanlılar sona erdi
+gun-kaymasi	uzak	1210-06-25	Kaşgar	1211-01-01	+190	karahitay	__BOSLUK__	m-006530	Nayman Küçlüğ Han Kâşgar'ı ele geçirdi; Doğu Karahanlılar sona erdi
+gun-kaymasi	uzak	1219-06-15	Tallinn (Reval)	1219-01-01	-165	(bos)	danimarka	m-006649	Lyndanise (Tallinn) Savaşı: II. Valdemar Kuzey Estonya'yı fethetti
+gun-kaymasi	uzak	1228-01-01	Tallinn (Reval)	1227-01-01	-365	danimarka	livonya-tarikati	m-006795	Kılıç Kardeşler Tallinn'i aldı (Danimarka'dan)
+gun-kaymasi	uzak	1228-11-30	Multan	1228-01-01	-334	kabace	delhi-sultanligi	m-006798	İltutmış Mültan’ı Delhi Sultanlığı’nın eyalet merkezi yaptı — Kabâce dönemi sona erdi
+gun-kaymasi	uzak	1229-11-20	Tunus	1229-01-01	-323	hafsi	hafsi	m-006823	Hafsî Ebû Zekeriyyâ Muvahhidler'den bağımsızlığını ilân etti
+gun-kaymasi	uzak	1232-01-01	Tiflis	1231-01-01	-365	harizmsah	gurcistan	m-006867	Selçuklu orduları Gürcistan'da bazı kaleleri aldı; Kraliçe Rusudan barış teklif edip kızı Tamara'yı II. Keyhusrev'e nikâhlamayı kabul etti
+gun-kaymasi	uzak	1243-01-01	Vladimir	1242-01-01	-365	vladimir-suzdal	altinorda	kronoloji_rusya_knez.js#1243-01-01#ecace4a7fb	II. Yaroslav, Batu'dan Vladimir yarlığını aldı — Rus knezlikleri Altın Orda'ya tabi
+gun-kaymasi	uzak	1248-04-26	Sevilla	1248-01-01	-116	muvahhidler	kastilya	m-007116	III. Fernando İşbîliye'yi on sekiz aylık kuşatmadan sonra aldı
+gun-kaymasi	uzak	1251-02-03	Kahire	1250-04-30	-279	eyyubi	memluk	m-007174	en-Nâsır Yûsuf, Abbâse Muharebesi'nde Memlük ordusunu yendi ve Kahire'de adına hutbe okundu; 1253'te halifenin elçisiyle barış yapıldı.
+gun-kaymasi	uzak	1268-01-01	Ahıska	1267-01-01	-365	__BOSLUK__	ilhanli	m-007465	Ahıska, Ardahan ve Artvin kesimlerini yöneten atabegler (Samtshe/Meshet Atabegliği) bölgenin yönetimini ele aldı
+gun-kaymasi	uzak	1269-09-09	Merakeş	1269-01-01	-251	muvahhidler	merini	m-007477	Merînî Sultanı Ebû Yûsuf Merakeş'e girdi; Muvahhid devleti sona erdi
+gun-kaymasi	uzak	1270-01-01	Merakeş	1269-01-01	-365	muvahhidler	merini	m-007490	Merakeş alınarak Muvahhidler Devleti sona erdirildi
+gun-kaymasi	uzak	1273-07-18	Tanca	1273-01-01	-198	__BOSLUK__	merini	m-007539	Merînîler Tanca'yı aldı
+gun-kaymasi	uzak	1274-01-01	Tanca	1273-01-01	-365	__BOSLUK__	merini	m-007551	Tanca ve Sebte zaptedildi
+gun-kaymasi	uzak	1289-04-26	Trablusşam	1289-01-01	-115	trablus-kontlugu	memluk	m-007754	Kalavun Trablusşam'ı fethetti; Trablus Kontluğu sona erdi
+gun-kaymasi	uzak	1293-04-26	Trowulan (Majapahit)	1293-11-10	+198	(bos)	majapahit	m-007795	Jayakatwang Kadiri'si sona erdi, Majapahit İmparatorluğu devraldı (Raden Vijaya, Moğol seferi)
+gun-kaymasi	uzak	1319-01-01	İzdin (Lamia)	1318-01-01	-365	__BOSLUK__	katalan	m-008071	Neopatras Dukalığı'nın ilhakı
+gun-kaymasi	uzak	1323-07-04	Sasari (Sassari)	1324-01-01	+181	cenova	aragon	m-008105	Sassari Aragon tacına bağlılık sundu
+gun-kaymasi	uzak	1340-04-07	Lvov	1340-01-01	-97	galicya-volhinya	litvanya-buyuk-dukalik	kronoloji_rusya_knez.js#1340-04-07#20c77c8e84	Galiçya-Volhinya Knezi Bolesław-Yuri II öldü; Lehistan Galiçya'ya yöneldi
+gun-kaymasi	uzak	1358-05-27	Dubrovnik	1358-02-18	-98	venedik	macaristan	m-008559	Višegrad Ayrıcalığı — Dubrovnik Macar kralı I. Lajos'a bağlandı
+gun-kaymasi	uzak	1360-01-01	Tilimsan	1359-01-01	-365	merini	zeyyani	m-008576	Merînî harekâtı başarısız kaldı, Abdülvâdîler kalıcı bağımsızlığını kazandı
+gun-kaymasi	uzak	1369-01-09	Taiyuan	1368-09-14	-117	yuan-hanedani	ming-hanedani	m-008655	Xu Da Taiyuan'ı aldı; Kuokuo Temür Gansu'ya kaçtı, Shanxi Ming denetimine girdi
+gun-kaymasi	uzak	1373-01-01	İstanbul	1372-01-01	-366	bizans	osmanli-vassal	m-008698	Bizans Osmanlı'ya tâbi oldu — haraç ve asker yükümlülüğü
+gun-kaymasi	uzak	1379-01-01	Erzincan	1378-01-01	-365	eretna	mutahharten	m-008748	Ahmed Bey, Eretna kuvvetlerini Erzincan'da yendi
+gun-kaymasi	uzak	1390-06-01	Tire	1390-01-01	-151	aydin	osmanli	m-008919	Tire'nin İsa Bey'e bırakılan idari merkez olması
+gun-kaymasi	uzak	1398-01-01	Konya	1397-07-01	-184	karaman	osmanli	m-009029	Alâeddin Bey idam edildi; beyliğin çoğu Osmanlı'ya katıldı
+gun-kaymasi	uzak	1402-12-20	Bursa	1402-07-28	-145	osmanli	isa-celebi	m-009123	Îsâ Çelebi Bursa'yı ele geçirdi — Anadolu payı doğdu
+gun-kaymasi	uzak	1403-01-01	Gelibolu	1402-07-28	-157	osmanli	suleyman-celebi	m-009124	Gelibolu Antlaşması — Selanik geri alındı, haraç kalktı
+gun-kaymasi	uzak	1403-06-01	Gelibolu	1402-07-28	-308	osmanli	suleyman-celebi	m-009141	Süleyman Çelebi – Bizans antlaşması: Selanik'in iadesi
+gun-kaymasi	uzak	1405-01-01	Yenişehir (Bursa)	1404-03-01	-306	mehmed-celebi	suleyman-celebi	m-009162	Yenişehir Ovası savaşı — Çelebi Mehmed Amasya'ya çekildi
+gun-kaymasi	uzak	1411-04-25	Bağdat	1411-01-01	-114	celayirli	karakoyunlu	m-009253	Pîr Budak sultan ilân edildi, Bağdat fethedildi
+gun-kaymasi	uzak	1414-06-01	Beyşehir	1415-03-01	+273	karaman	osmanli	m-009285	Beyşehir, Seydişehir ve Akşehir Çelebi Mehmed'e bırakıldı
+gun-kaymasi	uzak	1415-08-21	Sebte (Ceuta)	1415-01-01	-232	merini	portekiz	m-009303	Ceuta'nın fethi — sömürge çağının açılışı
+gun-kaymasi	uzak	1416-01-01	Manisa	1415-01-01	-365	__BOSLUK__	osmanli	m-009306	Torlak Kemal'in idamı — Saruhan kesin olarak Osmanlı'nın
+gun-kaymasi	uzak	1420-01-01	Funchal (Madeira)	1419-07-02	-183	__BOSLUK__	portekiz	kronoloji_portekiz_a.js#1420-01-01#34aa48ce7a	Madeira adası keşfedildi — Portekiz iskânı başladı
+gun-kaymasi	uzak	1420-10-01	Udine	1420-06-07	-116	almanya	venedik	m-009364	Friuli'nin fethi — Aquileia patrikliğinin sonu
+gun-kaymasi	uzak	1451-04-19	Delhi	1451-01-01	-108	delhi-seyyid	delhi-ludi	m-009693	Behlûl Lûdî Delhi'de Lûdî hanedanını kurdu
+gun-kaymasi	uzak	1455-09-01	Yaş	1456-06-01	+274	bogdan	osmanli-vassal	m-009762	Petru Aron Osmanlılara yıllık haraç vermeyi kabul etti
+gun-kaymasi	uzak	1469-12-19	Hille	1469-01-01	-352	karakoyunlu	akkoyunlu	m-009936	Son Hille valisi idam edildi — Irak'ta Akkoyunlu düzeni kuruldu
+gun-kaymasi	uzak	1470-01-01	Bağdat	1469-01-01	-365	karakoyunlu	akkoyunlu	m-009940	Bağdat ele geçirildi
+gun-kaymasi	uzak	1476-01-01	Eski Kırım (Solhat)	1475-06-06	-209	kirim	osmanli-vassal	m-010017	Büyük Orda hanı Seyyid Ahmed Kırım'ı istilâ etti — ayrılan parçayı geri alma girişimi
+gun-kaymasi	uzak	1503-06-01	Taşkent	1503-01-01	-151	mogulistan	buhara	m-010400	Şeybânî Muhammed Han Aksı'da Moğul Mahmud Han'ı yendi — Fergana ve Taşkent Özbek eline geçti
+gun-kaymasi	uzak	1503-06-01	Hemedan	1503-01-01	-151	akkoyunlu	safevi	m-010401	Hemedan Muharebesi — Akkoyunlu'nun tasfiyesi tamamlandı
+gun-kaymasi	uzak	1505-07-24	Kilwa Kisiwani (Kilve)	1505-01-01	-204	kilva-sultanligi	portekiz	m-010424	Francisco d'Almeida'nın Kilve'yi işgali ve yağmalaması
+gun-kaymasi	uzak	1507-05-24	Herat	1507-01-01	-143	timurlu	buhara	m-010457	Şeybânî Han, Herat'ı aldı — Timurlu Devleti sona erdi
+gun-kaymasi	uzak	1508-05-01	Bağdat	1508-01-01	-121	akkoyunlu	safevi	m-010466	Bağdat savaşsız Safevî hâkimiyetine girdi
+gun-kaymasi	uzak	1508-05-02	Bağdat	1508-01-01	-122	akkoyunlu	safevi	m-010467	Murad Bağdat'tan kaçtı — Irak da elden çıktı
+gun-kaymasi	uzak	1516-12-04	Brüksel	1516-01-23	-316	habsburg-hollandasi	ispanya	kronoloji_habsburg_a.js#1516-12-04#2f0e795162	Brüksel Antlaşması — Milano Fransa kralında kaldı
+gun-kaymasi	uzak	1527-11-03	İstolni Belgrad	1527-01-01	-306	macaristan	macaristan-habsburg	m-010844	I. Ferdinand İstolni Belgrad'da Macar kralı olarak taç giydi
+gun-kaymasi	uzak	1537-11-01	Nakşa	1537-01-01	-304	naksa-dukaligi	osmanli-vassal	m-011004	Barbaros Hayreddin Paşa'nın Kiklad seferi — dukalığın haraca bağlanması
+gun-kaymasi	uzak	1538-04-06	Gaur (Lakhnautî)	1538-01-01	-95	bengal-sultanligi	__BOSLUK__	m-011016	Şîr Şah Sûrî, Bengal Sultanlığı'nı fethetti
+gun-kaymasi	uzak	1566-11-01	Nakşa	1566-04-15	-200	osmanli-vassal	osmanli	kronoloji_venedik_cambrai_1573.js#1566-11-01#340eef9f10	Naksa dükü Giacomo IV adadan ayrıldı — düklük Yasef Nasi'ye geçti
+gun-kaymasi	uzak	1573-08-20	Ahmedâbâd	1572-11-18	-275	gucerat-sultanligi	babur-imparatorlugu	m-011575	Ekber Şah Gucerât'ı fethetti
+gun-kaymasi	uzak	1573-08-20	Ahmedâbâd	1572-11-18	-275	gucerat-sultanligi	babur-imparatorlugu	m-011576	Gucerât Sultanlığı, Ekber Şah tarafından ilhak edildi
+gun-kaymasi	uzak	1576-04-03	Gaur (Lakhnautî)	1576-07-12	+100	bengal-sultanligi	babur-imparatorlugu	m-011608	Ekber Şah Bengal Sultanlığı'na son verdi
+gun-kaymasi	uzak	1576-07-12	Nadia (Navadvipa/Nabadwip)	1576-01-01	-193	bengal-sultanligi	babur-imparatorlugu	m-011612	Rajmahal Savasi: Babur Imparatorlugu (Akbar) Karrani Bengal Sultanligi'ni yendi; Nadia ve Paharpur bolgesi Mugal yonetimine gecti
+gun-kaymasi	uzak	1590-01-01	Luristan	1589-01-01	-365	safevi	osmanli-vassal	m-011797	İstanbul Antlaşması'yla Luristan Osmanlı idaresine bağlandı
+gun-kaymasi	uzak	1594-01-01	Mombasa	1593-01-01	-365	svahili-sehirleri	portekiz	m-011856	Mombasa adasının Portekiz ile sultan arasında ikiye bölünmesi
+gun-kaymasi	uzak	1603-10-21	Tiflis	1603-01-01	-293	osmanli	kartli-kralligi	m-012007	Tiflis'in Şah Abbas tarafından geri alınması
+gun-kaymasi	uzak	1606-07-01	Gence	1606-01-01	-181	osmanli	safevi	m-012049	Gence ve Karabağ'ın geri alınması
+gun-kaymasi	uzak	1607-07-18	Foix	1607-01-01	-198	foix-kontlugu	fransa	m-012063	IV. Henri'nin fermanıyla Foix Kontluğu ve Tarascon-sur-Ariège dahil kişisel mülkleri Fransa tacına bağlandı
+gun-kaymasi	uzak	1635-07-11	Hohhot (Kuku-hoto)	1636-01-01	+174	kuzey-yuan	qing-hanedani	m-012343	Çahar Hanlığı'nın son hanı Ejei, annesiyle Qing'e teslim oldu; Ligdan'ın hanlığı sona erdi
+gun-kaymasi	uzak	1650-01-01	Çehrin (Çigirin)	1649-08-18	-136	lehistan	kazak-hetmanligi	m-012526	Hmelnitski Osmanlı himayesine girdi
+gun-kaymasi	uzak	1674-07-04	Pondişeri	1674-01-01	-184	(bos)	fransa	m-012760	Fransızlar Pondişeri'yi kurdu
+gun-kaymasi	uzak	1687-08-12	Mohaç	1686-10-01	-315	osmanli	macaristan-habsburg	m-012896	İkinci Mohaç (Harşan) bozgunu — Erdel'in ve Mohaç'ın kaybı
+gun-kaymasi	uzak	1693-05-27	Yanova (Ineu)	1693-01-01	-146	osmanli	macaristan-habsburg	m-012991	Yanova'nın kaybı — Erdel yolunun kapanması
+gun-kaymasi	uzak	1699-01-26	Kamaniçe	1699-09-22	+239	osmanli	lehistan	m-013059	Karlofça Antlaşması: Kamaniçe ve Podolya Lehistan-Litvanya'ya, Mora Venedik'e, Macaristan Avusturya'ya
+gun-kaymasi	uzak	1699-01-26	Kamaniçe	1699-09-22	+239	osmanli	lehistan	m-013055	Karlofça Antlaşması: Kamaniçe, Bar (Podolya) ve Sağ Yaka Ukrayna Lehistan'a döndü
+gun-kaymasi	uzak	1709-06-29	Biysk	1709-01-01	-179	cungar	rusya	m-013154	Bi ve Katun'un birleştiği yerde ilk Bikatun ostrogu (sonraki Biysk) inşa edildi
+gun-kaymasi	uzak	1710-01-01	Biysk	1709-01-01	-365	cungar	rusya	m-013169	Zungar müfrezesi zaysan Duhar komutasında ilk Bikatun ostrogunu yaktı
+gun-kaymasi	uzak	1713-04-11	Basseterre	1713-07-13	+93	(bos)	ingiltere	m-013208	Utrecht Antlaşması: Saint Kitts'in tamamı İngiltere'ye geçer
+gun-kaymasi	uzak	1718-07-21	Belgrad	1717-08-18	-337	osmanli	macaristan-habsburg	m-013284	Pasarofça Antlaşması: Belgrad, Banat ve Küçük Eflak Avusturya'ya; Venedik Dalmaçya'da kazanır
+gun-kaymasi	uzak	1718-07-21	Belgrad	1717-08-18	-337	osmanli	macaristan-habsburg	m-013283	Pasarofça Antlaşması — Belgrad ve Kuzey Sırbistan Avusturya'ya bırakıldı
+gun-kaymasi	uzak	1718-07-21	Semendire	1717-08-18	-337	osmanli	macaristan-habsburg	m-013278	Pasarofça Antlaşması — Mora kazanıldı, Belgrad ve Banat kaybedildi
+gun-kaymasi	uzak	1723-08-01	Şamahı	1722-11-01	-273	safevi	osmanli-vassal	m-013353	1723 İran Seferi: Şirvan ve Gürcistan'a giriş
+gun-kaymasi	uzak	1724-01-01	Tiflis	1723-06-23	-192	kartli-kralligi	osmanli	m-013362	Kartli Çarı Vahtang'ın oğlu İbrahim'in Osmanlı tarafından Kartli'ye tayini
+gun-kaymasi	uzak	1734-11-09	Bakü	1735-03-21	+132	rusya	safevi	m-013457	Rus çekilme buyruğu — Bakü, Nizovaya ve Kura'dan Derbend'e kadar bütün mevziler boşaltılacak
+gun-kaymasi	uzak	1735-06-19	Revan	1735-10-03	+106	osmanli	safevi	m-013467	Baghavard (Arpaçay) bozgunu — Kafkasya'nın Nâdir Han'a kaybı
+gun-kaymasi	uzak	1740-10-17	Petropavlovsk-Kamçatskiy	1740-01-01	-290	(bos)	rusya	m-013559	Petropavlovsk (Avaça Körfezi) kuruldu — Bering'in Sv. Pyotr ve Sv. Pavel paket botları kışlayıp ostrog kurdu
+gun-kaymasi	uzak	1759-06-01	Yarkent (Şaçe)	1759-01-01	-151	cungar	qing-hanedani	m-013709	Çin Tarım havzasını işgal etti, merkezi Yârkend olan yönetim kuruldu
+gun-kaymasi	uzak	1762-11-03	New Orleans	1763-11-03	+365	fransa	ispanya	m-013740	Fontainebleau Antlaşması — Luizyana İspanya'ya bırakıldı
+gun-kaymasi	uzak	1782-05-14	Kerç	1783-04-19	+340	rusya	rusya	m-014007	Şâhin Giray Ruslara sığındı, Kırım'daki kontrolünü kaybetti
+gun-kaymasi	uzak	1792-02-12	Oran	1792-09-12	+213	ispanya	osmanli	m-014183	Vehrân'ın (Oran) İspanyollarca boşaltılması ve Cezayir'e devri
+gun-kaymasi	uzak	1794-11-04	Varşova	1795-10-24	+354	lehistan	prusya	m-014244	Praga katliamı — Varşova'nın düşüşü
+gun-kaymasi	uzak	1794-12-23	Kirman	1794-01-01	-356	zend	kacar	kronoloji_cok_iran_c.js#1794-12-23#9189f1afc7	Lutf Ali Han Ağa Muhammed'e yenildi ve öldürüldü
+gun-kaymasi	uzak	1796-06-19	Modena	1796-12-27	+191	modena	fransa-cumhuriyet	m-014287	Napolyon'un Modena'yı işgali ve Cispadan Cumhuriyeti
+gun-kaymasi	uzak	1801-10-09	Kahire	1801-06-27	-104	fransa-cumhuriyet	osmanli	m-014418	Mısır'ın Fransızlardan tahliyesi
+gun-kaymasi	uzak	1806-11-28	Varşova	1807-07-09	+223	prusya	varsova-dukaligi	m-014532	Fransız ordusu Varşova'ya girdi — Prusya idaresi çöktü
+gun-kaymasi	uzak	1806-11-28	Varşova	1807-07-09	+223	prusya	varsova-dukaligi	m-014533	Fransız ordusu Varşova'ya girer: Prusya yönetimi sona erer
+gun-kaymasi	uzak	1809-03-29	Helsinki	1809-09-17	+172	isvec	finlandiya-buyuk-dukaligi	m-014587	Porvoo Diyeti — zümreler I. Aleksandr'a bağlılık yemini etti, Finlandiya'nın yasaları ve özerkliği güvenceye alındı
+gun-kaymasi	uzak	1810-02-17	Sohum	1810-07-11	+144	osmanli	rusya	m-014612	Rusya Abhazya'nın kendisine bağlandığını ilan etti
+gun-kaymasi	uzak	1815-01-01	Parma	1814-04-11	-265	fransa-cumhuriyet	parma	m-014759	Viyana Kongresi Parma, Piacenza ve Guastalla'yı Marie Louise'e verdi
+gun-kaymasi	uzak	1815-04-07	Milano	1814-04-16	-356	italya-napolyon	avusturya	m-014768	Lombardiya-Venedik Krallığı'nın Avusturya'ya bağlanması
+gun-kaymasi	uzak	1816-01-01	Türkistan (Yesi)	1815-01-01	-365	kazak-hanligi	hokand	m-014793	Hokand Hanı Ömer Türkistan şehrini Buhara'dan aldı — Hokand Sirderya boyuna yerleşti
+gun-kaymasi	uzak	1817-02-12	Santiago (Şili)	1818-02-12	+365	ispanyol-peru	sili-cumhuriyeti	m-014811	Chacabuco Savaşı — And Ordusu Şili'yi kurtardı
+gun-kaymasi	uzak	1822-07-21	Tenochtitlan (Mexico City)	1821-09-27	-297	yeni-ispanya	meksika	kronoloji_amerika_a.js#1822-07-21#ac8e338c3a	Iturbide Meksiko'da İmparator I. Agustín olarak taç giydi
+gun-kaymasi	uzak	1829-09-22	Guayaquil (Santiago de Guayaquil)	1830-05-13	+233	gran-kolombiya	ekvador-cumhuriyeti	m-015067	Guayaquil (Girón) Antlaşması — Peru–Gran Kolombiya sınırı Tumbes–Marañón hattı olarak belirlendi
+gun-kaymasi	uzak	1831-04-11	Salsipuedes (Charrúa)	1831-01-01	-100	charrua	uruguay-cumhuriyeti	m-015115	Uruguay ordusu Salsipuedes'te Charrúa'ları bozguna uğratarak Charrúa topraklarını Uruguay Cumhuriyeti denetimine bıraktı
+gun-kaymasi	uzak	1831-07-21	Brüksel	1830-10-04	-290	hollanda	belcika	m-015117	I. Leopold Brüksel'de Belçikalıların Kralı olarak yemin etti
+gun-kaymasi	uzak	1833-05-06	Şam	1832-06-16	-324	osmanli	osmanli	m-015170	Kütahya Uzlaşması (sözlü) — Suriye ve Adana Kavalalı'ya
+gun-kaymasi	uzak	1856-10-23	Dali	1856-01-01	-296	qing-hanedani	pingnan	m-015621	Du Wenxiu Dali'de başkomutan ilan edildi — Pingnan (Panthay) Devleti doğdu
+gun-kaymasi	uzak	1859-04-27	Floransa	1860-03-22	+330	toskana	sardinya-piyemonte	m-015660	Büyük Dük II. Leopold'un devrilmesi
+gun-kaymasi	uzak	1859-05-01	Feyzâbâd (Bedahşan)	1859-01-01	-120	__BOSLUK__	afganistan	m-015662	Dost Muhammed Han Kunduz ve Bedahşan'ı Afgan idaresine kattı
+gun-kaymasi	uzak	1860-03-24	Torino	1861-03-17	+358	sardinya-piyemonte	italya	m-015689	Torino Antlaşması — Nice ve Savoy'un Fransa'ya devri
+gun-kaymasi	uzak	1860-05-27	Palermo	1861-02-13	+262	napoli	italya	m-015696	Palermo ayaklanması ve Garibaldi'nin şehre girmesi
+gun-kaymasi	uzak	1860-07-02	Vladivostok	1860-11-14	+135	qing-hanedani	rusya	m-015701	Vladivostok askerî karakolu kuruldu — Mançur nakliyesi Altın Boynuz Körfezi'ne asker çıkardı (Pekin Ek Antlaşması'ndan 4,5 ay önce)
+gun-kaymasi	uzak	1860-09-03	Benevento	1861-03-17	+195	papalik	italya	m-015706	Papalığa bağlı Benevento enklavı Garibaldi'nin temsilcisiyle geçici hükümete geçti (sonradan Piyemonte/İtalya'ya katıldı)
+gun-kaymasi	uzak	1860-09-07	Napoli	1861-02-13	+159	napoli	italya	m-015707	Garibaldi'nin Napoli'ye girmesi
+gun-kaymasi	uzak	1860-10-21	Napoli	1861-02-13	+115	napoli	italya	m-015712	Halkoylaması — İki Sicilya'nın İtalya Krallığı'na katılımı
+gun-kaymasi	uzak	1860-11-04	Torino	1861-03-17	+133	sardinya-piyemonte	italya	m-015718	Orta İtalya plebisitlerinin sonuçlanması
+gun-kaymasi	uzak	1864-04-18	Sønderborg	1864-10-30	+195	schleswig-holstein	almanya	kronoloji_danimarka_a.js#1864-04-18#6e70893afb	Düppel Siperleri alındı: Prusya Danimarka mevzilerini saldırıyla düşürdü
+gun-kaymasi	uzak	1864-06-29	Sønderborg	1864-10-30	+123	schleswig-holstein	almanya	kronoloji_danimarka_a.js#1864-06-29#190d1fec65	Alsen Adası Prusya çıkarmasıyla işgal edildi
+gun-kaymasi	uzak	1865-01-01	Kaşgar	1864-06-04	-211	qing-hanedani	yakub-beg	m-015823	Yâkub Bey Hokand'dan Kaşgar'a girdi — Doğu Türkistan'da yeni iktidarın başlangıcı
+gun-kaymasi	uzak	1867-01-01	Kyoto	1868-01-03	+367	edo-bakufu	meiji-japonya	m-015862	Tokugawa Yoshinobu yönetimi imparatora geri verdi (Taisei Hōkan)
+gun-kaymasi	uzak	1868-07-03	Fort Washakie (Wind River)	1869-01-01	+182	(bos)	abd	m-015912	Fort Bridger Antlaşması — Wind River Rezervasyonu kuruldu
+gun-kaymasi	uzak	1875-09-10	Hokand	1876-02-19	+162	hokand	rusya	kronoloji_ortaasya_a.js#1875-09-10#65a49a48d5	Kaufmann'ın ordusu Hokand şehrinin kapılarını ve surlarını savaşsız işgal etti
+gun-kaymasi	uzak	1877-05-16	Turfan	1876-08-18	-271	yakub-beg	qing-hanedani	m-016121	Çin ordusu Turfan'ı ele geçirdi
+gun-kaymasi	uzak	1877-05-29	Kaşgar	1877-12-17	+202	yakub-beg	qing-hanedani	m-016123	Yâkub Bey Korla'da öldü — Kaşgar Emirliği dağıldı
+gun-kaymasi	uzak	1877-09-01	Podgorica	1878-07-13	+315	osmanli	karadag	m-016133	Nikšić, Podgorica ve Bar alındı, Ülgün ele geçirildi
+gun-kaymasi	uzak	1878-03-03	Kars	1877-11-18	-105	osmanli	rusya	m-016149	Ayastefanos Antlaşması: Kars, Ardahan, Batum ve Doğubayazıt Rusya'ya bırakılır
+gun-kaymasi	uzak	1878-03-03	Kars	1877-11-18	-105	osmanli	rusya	m-016147	Ayastefanos Antlaşması: Büyük Bulgaristan tasarısı
+gun-kaymasi	uzak	1878-11-26	Köstence	1878-07-13	-136	osmanli	romanya	kronoloji_romanya_a.js#1878-11-26#793d9b39e3	Rumen birlikleri Dobruca'yı işgal etti
+gun-kaymasi	uzak	1878-12-17	Silistre	1878-07-13	-157	osmanli	osmanli-vassal	m-016178	Avrupa Komisyonu Romanya–Bulgaristan Dobruca sınırını çizdi
+gun-kaymasi	uzak	1882-07-05	Aseb	1882-03-10	-117	adal	italya	kronoloji_habesistan_a.js#1882-07-05#c3e0e4dd91	İtalya Aseb'i (Assab) kraliyet fermanıyla koloni ilan etti
+gun-kaymasi	uzak	1883-01-19	Kordofan (Ubeyyid)	1882-09-07	-134	osmanli-vassal	mehdi	m-016266	Ubeyd (el-Obeid) Mehdî'ye teslim oldu, idare merkezi yapıldı
+gun-kaymasi	uzak	1883-01-19	Kordofan (Ubeyyid)	1882-09-07	-134	osmanli-vassal	mehdi	m-016265	Ubeyyid'in düşüşü — Kordofan'ın Mehdî kuvvetlerine geçişi
+gun-kaymasi	uzak	1883-08-25	Huế (Phú Xuân)	1884-06-06	+286	nguyen-hanedani	fransiz-cinhindi	m-016270	Harmand Antlaşması — Fransa Annam ve Tonkin üzerinde protektorayı dayattı
+gun-kaymasi	uzak	1884-09-12	Kerene	1884-06-03	-101	osmanli-vassal	habesistan	kronoloji_habesistan_a.js#1884-09-12#1ff70bbeeb	Habeşistan Bogos'u (Kerene) işgal etti
+gun-kaymasi	uzak	1885-01-01	Zeyla	1884-01-01	-366	osmanli-vassal	ingiltere	m-016317	Habeş sahilinin Yemen vilâyeti tarafından idaresine karar verilmesi
+gun-kaymasi	uzak	1886-01-01	Dahlak	1885-02-05	-330	osmanli-vassal	italya	m-016347	Dehlek adalarının İtalya tarafından işgali
+gun-kaymasi	uzak	1897-12-18	Kandiye (Girit)	1898-12-22	+369	osmanli	osmanli-vassal	m-016546	Girit'in özerkliğinin ilanı
+gun-kaymasi	uzak	1898-06-12	Malolos	1899-01-23	+225	(bos)	filipin-malolos-cumhuriyeti	m-016556	Aguinaldo Kawit'te Filipinler'in bağımsızlığını ilan etti
+gun-kaymasi	uzak	1898-09-02	Hartum	1899-01-19	+139	mehdi	ingiliz-sudani	kronoloji_ingiltere_birlesik2.js#1898-09-02#c83e970891	Omdurman Savaşı — Kitchener Mehdî devletini yendi
+gun-kaymasi	uzak	1898-09-02	Ümmü Dermân	1899-01-19	+139	mehdi	ingiliz-sudani	m-016561	Ümmüdurman Muharebesi — Mehdî devletinin yıkılışı
+gun-kaymasi	uzak	1898-09-02	Hartum	1899-01-19	+139	mehdi	ingiliz-sudani	m-016560	Ümmüdurman Muharebesi — Mehdî devletinin yıkılışı
+gun-kaymasi	uzak	1898-12-10	Manila	1898-08-13	-119	ispanyol-filipinler	abd	m-016568	1898 Paris Antlaşması — Küba, Porto Riko ve Filipinler kaybedildi
+gun-kaymasi	uzak	1909-04-19	Sofya	1908-10-05	-196	osmanli-vassal	bulgaristan-kralligi	m-016758	İstanbul'da Türk-Bulgar Protokolü — Osmanlı Bulgaristan'ın bağımsızlığını tanıdı
+gun-kaymasi	uzak	1911-07-19	Rabat	1912-03-30	+255	fas	fas-fransiz-himayesi	m-016799	Fransız kuvvetleri Rabat ve Selâ'yı işgal etti
+gun-kaymasi	uzak	1912-09-07	Merakeş	1912-03-30	-161	fas	fas-fransiz-himayesi	m-016841	Fransızlar Merakeş'e girdi
+gun-kaymasi	uzak	1912-11-01	Lhasa	1912-02-12	-263	qing-hanedani	tibet-ganden-phodrang	m-016872	Dış Moğolistan ve Tibet fiilî bağımsızlıklarını ilan etti
+gun-kaymasi	uzak	1912-11-27	Fas (Fez)	1912-03-30	-242	fas	fas-fransiz-himayesi	m-016884	Fas Protektorası'nın kurulması
+gun-kaymasi	uzak	1913-01-01	Tıtvân (Tetuan)	1912-03-30	-277	fas	fas-fransiz-himayesi	m-016889	İspanya Tıtvân ve çevresini işgal etti
+gun-kaymasi	uzak	1913-04-20	Merc	1912-10-18	-184	osmanli	italya	m-016902	Merc İtalyanlarca işgal edildi
+gun-kaymasi	uzak	1913-08-10	Selanik	1913-11-14	+96	yunanistan	yunanistan	m-016922	Bükreş Antlaşması: Yunanistan–Sırbistan sınırı doğdu
+gun-kaymasi	uzak	1913-08-10	Selanik	1913-11-14	+96	yunanistan	yunanistan	m-016923	Bükreş Antlaşması: Yunanistan–Bulgaristan sınırı Belasica'dan Rodoplar'a çizildi
+gun-kaymasi	uzak	1913-11-12	Yenipazar (Novi Pazar)	1913-05-30	-166	sirbistan-kralligi	sirbistan-kralligi	m-016934	Sırbistan–Karadağ sınır anlaşması: Yenipazar sancağı bölündü
+gun-kaymasi	uzak	1913-12-17	Görice (Korçë)	1914-03-31	+104	yunanistan	arnavutluk-bagimsiz	m-016941	Floransa Protokolü: Güney Arnavutluk (Korçë, Ergiri, Ayasaranda) Arnavutluk'a bırakıldı
+gun-kaymasi	uzak	1918-02-09	Brest-Litovsk	1917-11-07	-94	rusya-gecici-hukumet	sovyet-rusya	m-017267	«Ekmek Barışı» — Ukrayna ile Merkezî Devletler arasında Brest-Litovsk Antlaşması
+gun-kaymasi	uzak	1918-02-09	Brest-Litovsk	1917-11-07	-94	rusya-gecici-hukumet	sovyet-rusya	m-017268	Brest-Litovsk 'Ekmek Barışı' — Merkezî Devletler ve Osmanlı Ukrayna'yı tanıdı
+gun-kaymasi	uzak	1918-02-09	Viyana	1918-11-12	+276	avusturya	avusturya-cumhuriyet	kronoloji_habsburg_b.js#1918-02-09#6a34bded3a	Czernin Ukrayna Halk Cumhuriyeti ile ayrı barış imzaladı (Ekmek Barışı)
+gun-kaymasi	uzak	1918-03-03	Brest-Litovsk	1917-11-07	-116	rusya-gecici-hukumet	sovyet-rusya	m-017284	Brest-Litovsk Antlaşması — Rusya savaştan çekildi
+gun-kaymasi	uzak	1918-03-29	Brest-Litovsk	1917-11-07	-142	rusya-gecici-hukumet	sovyet-rusya	m-017292	Brest-Litovsk Barışı yürürlüğe girdi: Rusya batı topraklarından vazgeçti
+gun-kaymasi	uzak	1918-07-10	Moskova	1917-11-07	-245	rusya-gecici-hukumet	sovyet-rusya	kronoloji_rusya_sscb.js#1918-07-10#aa8d303c2a	Rusya SFSC ilk anayasasını kabul etti
+gun-kaymasi	uzak	1918-11-01	Hotin	1918-04-09	-206	moldova-demokratik-cum	romanya-kralligi	m-017367	Romanya Hotin'i işgal etti (Hotin ayaklanmasının öncesi)
+gun-kaymasi	uzak	1919-03-21	Peşte	1918-11-16	-125	macaristan-habsburg	macaristan-naiplik	m-017443	Béla Kun hükûmeti Macar Sovyet Cumhuriyeti'ni ilân etti
+gun-kaymasi	uzak	1919-06-28	Metz	1918-11-19	-221	almanya	fransa-cumhuriyet	m-017470	Versay Antlaşması'nın imzalanması
+gun-kaymasi	uzak	1919-07-25	Bratislava	1918-11-16	-251	macaristan-habsburg	macaristan-naiplik	m-017484	Çekoslovak ordusu Slovakya'da Paris hattına ulaştı
+gun-kaymasi	uzak	1919-08-04	Peşte	1918-11-16	-261	macaristan-habsburg	macaristan-naiplik	m-017487	Romanya ordusu Budapeşte'ye girdi — Kun'un kaçışının üç gün sonrası
+gun-kaymasi	uzak	1919-11-16	Peşte	1918-11-16	-365	macaristan-habsburg	macaristan-naiplik	m-017504	Horthy'nin Millî Ordusu Budapeşte'ye girdi — Romanya çekildikten sonra karşı-devrim iktidarı aldı
+gun-kaymasi	uzak	1920-01-19	Revan	1920-12-02	+318	ermenistan-demokratik-cumhuriyeti	sovyet-rusya	m-017528	İngiltere, Fransa ve İtalya Ermenistan Cumhuriyeti'ni resmen tanıdı
+gun-kaymasi	uzak	1920-04-23	Revan	1920-12-02	+223	ermenistan-demokratik-cumhuriyeti	sovyet-rusya	m-017545	ABD Ermenistan Cumhuriyeti'ni tanıdı
+gun-kaymasi	uzak	1920-08-30	Ungvár (Uzhhorod)	1919-09-10	-355	macaristan-naiplik	cekoslovakya	m-017585	Rumen ordusu Karpat Ötesi Rutenya'yı tamamen boşalttı
+gun-kaymasi	uzak	1920-09-08	Fiume (Rijeka)	1920-12-31	+114	carnaro-naiplik	fiume-serbest-devleti	m-017589	D'Annunzio, işgal ettiği Fiume'de (Rijeka) Carnaro İtalyan Naipliği'ni ilan etti.
+gun-kaymasi	uzak	1921-02-09	Antep	1920-04-23	-292	fransa-cumhuriyet	fransa-cumhuriyet	m-017621	Antep savunmasının sonu — şehir on ay direndikten sonra Fransızlara bırakıldı
+gun-kaymasi	uzak	1921-03-16	Kars	1920-10-30	-137	ermenistan-demokratik-cumhuriyeti	tbmm-turkiye	m-017631	Moskova Antlaşması — TBMM ile Sovyet Rusya doğu sınırını belirledi
+gun-kaymasi	uzak	1921-10-13	Kars	1920-10-30	-348	ermenistan-demokratik-cumhuriyeti	tbmm-turkiye	kronoloji_rusya_sscb.js#1921-10-13#7f0aefd667	Kars Antlaşması Türk-Sovyet sınırını kesinleştirdi
+gun-kaymasi	uzak	1922-11-01	Ankara	1923-10-29	+362	tbmm-turkiye	turkiye-cumhuriyeti	m-017718	Saltanatın kaldırılması
+gun-kaymasi	uzak	1923-03-15	Vilnius	1922-03-24	-356	orta-litvanya	polonya	m-017738	Büyükelçiler Konferansı Vilnius'u Polonya'ya bıraktı; Litvanya tanımadı
+gun-kaymasi	uzak	1924-01-11	Rodos	1923-07-24	-171	italya	oniki-ada-italyan	m-017768	İtalya Lozan'ı onayladı, Oniki Ada'yı 'İtalyan Ege Adaları' olarak topraklarına kattı
+gun-kaymasi	uzak	1935-10-03	Adigrat	1936-06-01	+242	habesistan	italyan-dogu-afrikasi	m-017946	İtalya savaş ilânı olmadan Habeşistan'ı istilâya başladı
+gun-kaymasi	uzak	1945-04-04	Peşte	1946-02-01	+303	macaristan-naiplik	macaristan-halk	m-018443	Sovyet ordusu Macaristan'ı Alman denetiminden çıkardı — son Alman birlikleri ülkeden atıldı
+gun-kaymasi	uzak	1946-02-02	Kunashiri (Furukamappu / Yuzhno-Kurilsk)	1945-09-02	-153	meiji-japonya	sovyet-rusya	m-018505	SSCB Yüksek Sovyeti Divanı kararnamesiyle Kuril adaları ve Güney Sahalin RSFSR'ye katıldı
+gun-kaymasi	yakin	0640-10-11	Gaochang	0640-08-30	-42	gaochang	(bos)	m-002143	Xizhou'da An-Xi Genel Valiliği kuruldu
+gun-kaymasi	yakin	0709-01-01	Buhara	0708-11-20	-42	buhara-hudat	emevi	m-002430	Kuteybe Buhara'ya Arap garnizonu yerleştirdi; Buhara Emevî egemenliğine girdi
+gun-kaymasi	yakin	0749-11-28	Kûfe	0749-09-02	-87	emevi	abbasi	m-002600	Kûfe'de Ebü'l-Abbas es-Seffâh'a biat edildi: Abbâsî hilâfeti kuruldu
+gun-kaymasi	yakin	0749-11-28	Kûfe	0749-09-02	-87	emevi	abbasi	m-002602	Kûfe'de Ebü'l-Abbas'a biat edildi; Abbâsî hilâfeti kuruldu
+gun-kaymasi	yakin	0827-04-02	Mazara del Vallo	0827-01-01	-91	__BOSLUK__	aglebi	m-002951	Ağlebî-Euphemios donanması Mâzere'yi (Mazara del Vallo) fethetti: Sicilya fethi başladı
+gun-kaymasi	yakin	0909-03-18	Kayrevan	0909-01-01	-76	aglebi	fatimi	m-003391	Son Ağlebî emîri III. Ziyâdetullah Fâtımîler önünden Mısır'a kaçtı; Ağlebî devleti sona erdi
+gun-kaymasi	yakin	0947-02-24	Kaifeng	0947-01-10	-45	sonraki-jin-5hanedan	liao-hanedani	m-003711	Khitan Taizong Kaifeng'de taht töreni yaptı; ferman 'Büyük Liao' adıyla çıkarıldı
+gun-kaymasi	yakin	0952-01-01	Changsha	0951-11-17	-45	chu-ma	guney-tang	m-003748	Changsha: sahip Güney Tang → Sonraki Zhou
+gun-kaymasi	yakin	0995-02-05	Köhne Ürgenç (Gürgenç)	0995-01-01	-35	afrigoglu-harezm	__BOSLUK__	m-004056	Me'mûn b. Muhammed Afrigîlerin son hükümdarını bertaraf edip Hârizmşah unvanını aldı; Me'mûnîler kuruldu
+gun-kaymasi	yakin	1023-03-26	Hemedan	1023-01-01	-84	buveyhi	kakuyi	m-004308	Kâkûyî Alâüddevle Muhammed Hemedan'a yürüyüp Büveyhî Semâüddevle'nin hâkimiyetine son verdi
+gun-kaymasi	yakin	1023-03-26	Sevilla	1023-01-01	-84	endulus-emevi	sevilla-abbadiler	m-004310	Kadı İbn Abbâd İşbîliye'yi hükümet merkezi ilân etti (Abbâdîler)
+gun-kaymasi	yakin	1057-03-10	Kayrevan	1057-01-01	-68	ziriler	__BOSLUK__	m-004614	Zîrî emîri Muiz Kayrevan'dan ayrılıp Mehdiye'ye gitti; Kayrevan Hilâlîler'in eline düştü
+gun-kaymasi	yakin	1146-06-12	Fas (Fez)	1146-04-28	-45	murabitlar	muvahhidler	m-005630	Fas şehri Murâbıtlar'dan Muvahhidler'in hâkimiyetine geçti
+gun-kaymasi	yakin	1157-02-13	Artvin	1157-01-01	-43	buyuk-selcuklu	__BOSLUK__	m-005775	Artvin, Tûs, Zerenc (Sîstan): büyük selçuklu devleti hâkimiyeti sona erdi (devralan kaynakta belirsiz)
+gun-kaymasi	yakin	1186-03-24	Lahor	1186-01-01	-82	gazneli	gurlu	m-006144	Gurlular hileyle Lahor'da Hüsrev Melik'i esir alarak Gazneli Devleti'ne son verdi
+gun-kaymasi	yakin	1204-05-16	İstanbul	1204-04-13	-33	bizans	latin-imparatorlugu	m-006427	Flandre Kontu Baudouin taç giydi: Latin İmparatorluğu kuruldu
+gun-kaymasi	yakin	1222-02-15	Kirman	1222-01-01	-45	harizmsah	kutlughanli	m-006711	Barak Hâcib Kirman’a hâkim oldu — Kutluğhanlılar kuruldu
+gun-kaymasi	yakin	1229-11-20	Tiflis	1230-01-01	+42	gurcistan	harizmsah	m-006824	Celâleddin Hârizmşah Betak gölü yakınında Gürcü-Ermeni-Kıpçak ittifakını yenip Tiflis'e girdi
+gun-kaymasi	yakin	1240-06-01	Diyarbakır	1240-07-23	+52	eyyubi	selcuklu	m-006998	Âmid (Diyarbakır)'in Selçuklu topraklarına katılması
+gun-kaymasi	yakin	1273-05-16	Ceccu (Jeju)	1273-07-13	+58	goryeo	yuan-hanedani	m-007534	Jeju Samseongbyeolcho'dan geri alındı
+gun-kaymasi	yakin	1291-07-01	Sayda	1291-05-18	-44	kudus-kralligi	memluk	m-007774	Sayda Memlüklere geçti (Templier şövalyeleri çekildi)
+gun-kaymasi	yakin	1368-05-13	Tongguan	1368-04-01	-42	yuan-hanedani	ming-hanedani	m-008644	Feng Sheng Tongguan'ı aldı; Yuan komutanları Li Sitai ve Zhang Sidao kaçtı
+gun-kaymasi	yakin	1468-04-01	Konya	1468-01-01	-91	karaman	osmanli	m-009916	Osmanlılar Gevele ve Konya'yı aldı, Pîr Ahmed dağlara çekildi
+gun-kaymasi	yakin	1469-04-01	Hemedan	1469-01-01	-90	karakoyunlu	akkoyunlu	m-009929	Hasan Ali öldürüldü — Karakoyunlu hanedanı sona erdi
+gun-kaymasi	yakin	1469-04-01	Hemedan	1469-01-01	-90	karakoyunlu	akkoyunlu	m-009930	Hasan Ali öldürüldü — Karakoyunlu hanedanı sona erdi
+gun-kaymasi	yakin	1491-11-25	Granada	1492-01-02	+38	granada	ispanya	m-010212	Gırnata'nın teslim antlaşması imzalandı
+gun-kaymasi	yakin	1502-06-01	Astrahan	1502-03-01	-92	altinorda	astarhan	m-010383	Saray'ın yıkılışından sonra Astarhan Kırım nüfuzuna girdi
+gun-kaymasi	yakin	1517-04-13	Kahire	1517-01-24	-79	memluk	osmanli	m-010657	Tomanbay'ın idamı — Memlük Sultanlığı'nın sonu
+gun-kaymasi	yakin	1517-04-13	Kahire	1517-01-24	-79	memluk	osmanli	m-010656	Tomanbay'ın Bâbüzüveyle'de idamı ve Memlük Devleti'nin sonu
+gun-kaymasi	yakin	1526-09-01	Aquincum-Óbuda-Pest	1526-11-10	+70	macaristan	osmanli-vassal	m-010817	Mohaç sonrası Budin'in teslimi — Macar tahtına iki kral
+gun-kaymasi	yakin	1526-11-10	İstolni Belgrad	1527-01-01	+52	macaristan	macaristan-habsburg	m-010821	János Szapolyai Macar kralı seçildi — Osmanlı, krallığını tâbi olması kaydıyla tanıdı
+gun-kaymasi	yakin	1534-08-16	Tunus	1534-09-22	+37	hafsi	osmanli	m-010941	Barbaros Hayreddin Paşa Tunus'u fethetti
+gun-kaymasi	yakin	1536-10-01	Trondheim	1537-01-01	+92	norvec-kralligi	danimarka	m-010986	III. Christian'ın håndfestning'i (Norgesparagrafı) — Norveç artık ayrı bir krallık olmayacak, Danimarka'nın parçası sayıldı
+gun-kaymasi	yakin	1551-06-19	Erdel Belgradı (Gyulafehérvár)	1551-07-26	+37	erdel	macaristan-habsburg	m-011196	Kraliçe İzabella tahttan feragat etti — Erdel Habsburg idaresine geçti
+gun-kaymasi	yakin	1649-04-01	Eski Kandehar (Şehr-i Köhne)	1649-02-22	-38	babur-imparatorlugu	safevi	m-012520	Kandehar'ın Bâbürlülerden kesin olarak geri alınması
+gun-kaymasi	yakin	1672-10-18	Kamaniçe	1672-08-27	-52	lehistan	osmanli	m-012746	Bucaş Antlaşması — Lehistan Doroşenko Ukrayna'sından vazgeçti
+gun-kaymasi	yakin	1681-10-01	Kunming	1681-12-07	+67	san-fan	qing-hanedani	m-012813	Qing orduları Kunming'e girdi — Üç Vasal İsyanı'nın son kalesi düştü
+gun-kaymasi	yakin	1683-08-01	Tainan	1683-10-05	+65	tungning	qing-hanedani	m-012826	Qing, Tayvan'ı fethetti — Zheng hanedanı teslim oldu
+gun-kaymasi	yakin	1686-06-17	Peşte	1686-09-02	+77	osmanli	macaristan-habsburg	m-012874	Peşte'ye Habsburg süvarisi girdi — Budin kuşatmasının ön hazırlığı
+gun-kaymasi	yakin	1715-09-07	Anabolu (Nauplion)	1715-07-20	-49	venedik	osmanli	m-013245	Mora'nın kaybı — Damad Ali Paşa harekâtı
+gun-kaymasi	yakin	1735-05-01	Bakü	1735-03-21	-41	rusya	safevi	m-013464	Bakü'nün İran'a teslimi
+gun-kaymasi	yakin	1735-05-08	Derbend	1735-03-21	-48	rusya	safevi	m-013465	Derbend'in İran'a teslimi — on üç yıllık Rus işgalinin sonu
+gun-kaymasi	yakin	1739-12-12	Azak	1739-09-18	-85	rusya	rusya	m-013545	Rusya ile barışın ahidnamesi: Kabartay tarafsız, Azak yıkılacak
+gun-kaymasi	yakin	1778-12-17	Vincennes (Poste Vincennes)	1779-02-25	+70	ingiltere	abd	m-013953	Henry Hamilton Vincennes'i geri aldı
+gun-kaymasi	yakin	1792-08-10	Paris	1792-09-22	+43	fransa	fransa-cumhuriyet	m-014195	Tuileries Sarayı Baskını — monarşinin fiilen devrilmesi
+gun-kaymasi	yakin	1801-10-09	İskenderiye	1801-08-31	-39	fransa-cumhuriyet	osmanli	m-014417	Mısır'ın Fransızlardan tahliyesi
+gun-kaymasi	yakin	1814-01-14	Oslo	1814-02-19	+36	danimarka	norvec-1814	m-014717	Kiel Antlaşması — Danimarka'nın Norveç'i İsveç'e bırakışı
+gun-kaymasi	yakin	1814-05-17	Oslo	1814-02-19	-87	danimarka	norvec-1814	m-014734	Eidsvoll'da Norveç anayasası kabul edildi: Norveç bağımsız krallık oldu
+gun-kaymasi	yakin	1820-11-01	Dongola	1821-01-04	+64	funj	osmanli-vassal	m-014862	Dongola'nın alınması
+gun-kaymasi	yakin	1820-11-01	Dongola	1821-01-04	+64	funj	osmanli-vassal	m-014861	Dongola şiddetsiz Mısır ordusuna geçti (Memlükler Haziran 1820'de terk etmişti)
+gun-kaymasi	yakin	1822-12-01	Rio de Janeiro	1822-09-07	-85	portekiz-brezilyasi	brezilya-imparatorlugu	m-014922	I. Pedro Brezilya İmparatoru olarak taç giydi
+gun-kaymasi	yakin	1828-04-02	Revan	1828-02-22	-40	rusya	rusya	m-015030	Revan ve Nahçıvan hanlıkları kaldırıldı — Ermeni vilayeti kuruldu
+gun-kaymasi	yakin	1828-08-06	Mora (Tripoliçe)	1828-10-05	+60	osmanli-vassal	yunanistan	m-015041	İskenderiye Sözleşmesi: Mısır Mora'dan çekilme kararı
+gun-kaymasi	yakin	1829-06-18	Perth	1829-08-12	+55	(bos)	bati-avustralya	m-015057	Swan River Kolonisi (Batı Avustralya) Kaptan Stirling tarafından ilan edildi
+gun-kaymasi	yakin	1830-08-09	Cezayir	1830-07-05	-35	osmanli-vassal	fransa-cumhuriyet	m-015089	Dayı Hüseyin'in sürgünü — Cezayir ocağının fiilen sonu
+gun-kaymasi	yakin	1833-05-06	Kütahya	1833-06-30	+55	osmanli	osmanli	m-015171	Kütahya Uzlaşması — Suriye ve Adana Mehmed Ali'ye bırakıldı
+gun-kaymasi	yakin	1840-11-27	Şam	1841-02-25	+90	osmanli	osmanli	m-015326	İskenderiye Konvansiyonu
+gun-kaymasi	yakin	1843-03-24	Haydarâbâd (Sind)	1843-02-17	-35	sind	ingiliz-hindistani	m-015362	Dubba Muharebesi Sind'in fethini tamamladı
+gun-kaymasi	yakin	1871-06-01	Gulca (Yining)	1871-07-04	+33	qing-hanedani	rusya	m-015988	Ruslar Kulca'yı işgal etti — Yâkub Beg dışında kalan tek bölge
+gun-kaymasi	yakin	1878-03-16	Kaşgar	1877-12-17	-89	yakub-beg	qing-hanedani	m-016153	Zuo Zongtang Doğu Türkistan'ı yeniden fethetti
+gun-kaymasi	yakin	1881-07-15	Sfaks	1881-05-12	-64	osmanli-vassal	tunus-beyligi-fransiz	m-016229	Fransız donanması direnen Sefâkus'u bombalayıp ele geçirdi
+gun-kaymasi	yakin	1882-07-11	İskenderiye	1882-09-13	+64	osmanli-vassal	ingiltere	m-016251	İskenderiye'nin bombardımanı ve İngiliz çıkarması
+gun-kaymasi	yakin	1890-03-17	Limbang	1890-01-01	-75	brunei-sultanligi	sarawak-brooke	m-016416	Rajah Charles Brooke Limbang'ı Sarawak'a kattı
+gun-kaymasi	yakin	1899-12-02	Apia	1900-03-01	+89	samoa-kralligi	almanya	m-016587	Üçlü Sözleşme Samoa'yı böldü: Almanya Upolu–Savaii'yi, ABD Tutuila ve doğu adaları aldı; Britanya Samoa iddialarından vazgeçti
+gun-kaymasi	yakin	1905-08-13	Oslo	1905-06-07	-67	norvec-isvec-birligi	norvec	kronoloji_isvec_a.js#1905-08-13#cde65bc9c7	Norveç halk oylaması — İsveç ile birliğin çözülmesi onaylandı
+gun-kaymasi	yakin	1911-12-29	Nanking (Nanjing)	1912-02-12	+45	qing-hanedani	cin-cumhuriyeti	m-016820	Sun Yat-sen geçici cumhurbaşkanı seçildi
+gun-kaymasi	yakin	1913-09-29	Edirne	1913-07-21	-70	bulgaristan-kralligi	osmanli	m-016929	İstanbul Antlaşması: Bulgaristan ile barış ve Edirne'nin tescili
+gun-kaymasi	yakin	1917-12-13	Orenburg	1917-11-07	-36	rusya-gecici-hukumet	sovyet-rusya	m-017256	Alaş Orda — Kazakistan muhtariyetini ilân etti
+gun-kaymasi	yakin	1918-03-03	Kars	1918-04-25	+53	transkafkasya	osmanli	m-017283	Brest-Litovsk Antlaşması: Kars, Ardahan ve Batum'un geri alınması
+gun-kaymasi	yakin	1918-04-22	Tiflis	1918-05-26	+34	transkafkasya	gurcistan-demokratik-cumhuriyeti	m-017304	Transkafkasya Federal Cumhuriyeti bağımsızlığını ilan etti — merkez Tiflis
+gun-kaymasi	yakin	1918-06-04	Batum	1918-04-14	-51	sovyet-rusya	osmanli	m-017321	Batum Antlaşması — Osmanlı Devleti ile Kafkasya cumhuriyetleri arasında barış
+gun-kaymasi	yakin	1918-10-12	Niş	1918-12-01	+50	sirbistan-kralligi	yugoslavya	m-017348	Sırp ordusu Niş'i aldı
+gun-kaymasi	yakin	1920-03-16	İstanbul	1920-04-23	+38	osmanli	tbmm-turkiye	m-017535	İstanbul'un resmî işgali
+gun-kaymasi	yakin	1920-12-31	Petsamo (Peçenga)	1920-10-14	-78	sovyet-rusya	finlandiya	m-017614	Tartu Barışı (Finlandiya) yürürlüğe girdi: Petsamo Finlandiya'ya
+gun-kaymasi	yakin	1921-06-03	Batum	1921-03-16	-79	gurcistan-demokratik-cumhuriyeti	sovyet-rusya	m-017643	Acara özerkliği kuruldu — merkez Batum
+gun-kaymasi	yakin	1921-10-13	Eisenstadt (Kismarton)	1921-11-13	+31	macaristan-naiplik	avusturya-cumhuriyet	m-017662	Venedik Protokolü — Macaristan Burgenland'ı Avusturya'ya devretmeyi, Sopron'da plebisiti kabul etti
+gun-kaymasi	yakin	1921-10-20	Adana	1922-01-05	+77	fransa-cumhuriyet	tbmm-turkiye	m-017663	Ankara İtilâfnâmesi: Fransa ile barış ve güney cephesinin kapanması
+gun-kaymasi	yakin	1922-01-03	Mersin	1921-10-20	-75	fransa-cumhuriyet	tbmm-turkiye	m-017682	Mersin'in kurtuluşu — millî kuvvetlerin şehre girişi
+gun-kaymasi	yakin	1924-10-27	Taşkent	1924-09-16	-41	turkistan-ossc	sovyet-rusya	m-017780	Orta Asya'da millî sınır ayrımı tamamlandı; Özbek ve Türkmen SSC'leri kuruldu
+gun-kaymasi	yakin	1938-07-05	Antakya	1938-09-02	+59	suriye-lubnan-mandasi	hatay-devleti	m-018014	Türk askerî birlikleri garantör sıfatıyla Hatay'a girdi
+gun-kaymasi	yakin	1939-01-01	Ungvár (Uzhhorod)	1938-11-02	-60	cekoslovakya	macaristan-naiplik	m-018033	Macaristan Karpat-Ukrayna'yı (Karpat-Rusya) ilhak etti
+gun-kaymasi	yakin	1940-06-15	Kaunas	1940-08-03	+49	litvanya	sovyet-rusya	m-018109	Sovyet ültimatomunun ardından Kızıl Ordu Litvanya'yı işgal etti
+gun-kaymasi	yakin	1940-06-15	Kaunas	1940-08-03	+49	litvanya	sovyet-rusya	kronoloji_rusya_sscb.js#1940-06-15#6f9658e40e	Sovyet ordusu Litvanya'yı işgal etti (Baltık işgalleri başladı)
+gun-kaymasi	yakin	1940-06-17	Tallinn (Reval)	1940-08-06	+50	estonya	sovyet-rusya	m-018111	Sovyet ültimatomu sonrası Kızıl Ordu Estonya'yı işgal etti
+gun-kaymasi	yakin	1940-06-17	Riga	1940-08-05	+49	letonya	sovyet-rusya	m-018112	Kızıl Ordu Letonya'yı işgal etti
+gun-kaymasi	yakin	1942-01-11	Batavia (Cakarta)	1942-03-09	+57	hollanda-dogu-hint	meiji-japonya	kronoloji_hollanda_b.js#1942-01-11#591fc625d1	Japonya Hollanda Doğu Hint Adaları'na saldırdı
+gun-kaymasi	yakin	1945-07-09	Viyana	1945-04-27	-73	almanya	avusturya-ikinci-cumhuriyet	m-018476	Viyana'nın dört bölgeye ayrılması anlaşması — Batılı müttefikler 1 Eylül'de sektörlerine yerleşti
+gun-kaymasi	yakin	1945-08-02	Berlin	1945-06-05	-58	almanya	almanya-muttefik-isgali	kronoloji_polonya.js#1945-08-02#b502baaf2e	Potsdam Konferansı sona erdi — Oder-Neisse hattına kadar Alman toprakları Polonya'ya verildi
+gun-kaymasi	yakin	1948-03-12	Orchha (Orcha)	1948-01-01	-71	bundela-orcha	hindistan-cumhuriyeti	m-018555	Orchha (Bundela) Devleti, Bundelkhand/Baghelkhand devletleriyle birlikte Vindhya Pradesh Birliği'ne katıldı ve Hindistan Birliği'ne bağlandı
+gun-kaymasi	yakin	1962-08-15	Jayapura (Hollandia)	1962-10-01	+47	hollanda	untea	kronoloji_hollanda_b.js#1962-08-15#387ee4027e	New York Anlaşması: Hollanda Batı Yeni Gine'yi UNTEA aracılığıyla Endonezya'ya devretmeyi kabul etti
+gun-kaymasi	yakin	1976-04-14	La Agüera (La Güera)	1976-02-26	-48	ispanyol-sahra	tiris-el-garbiyye	m-018759	Fas ile Moritanya Rabat'ta sınır sözleşmesi imzalayıp Batı Sahra'yı bölüştü; La Agüera dahil güney Moritanya'nın Tiris el-Garbiyye'sine kaldı.
+gun-kaymasi	yil-ici	-1190-01-01	Ugarit	-1189-01-01	+365	ugarit	(bos)	m-000356	Ugarit krallığı (Gibala/Tell Tweini) — Deniz Kavimleri yıkımı: Ugarit/Tell Tweini yıkılır (Deniz Kavimleri çağı)
+gun-kaymasi	yil-ici	-0546-01-01	Sart	-0545-01-01	+365	lidya	ahamenis	kronoloji_iran_a1.js#-0546-01-01#34702c7ada	Sardes düştü, Kroisos esir alındı: Lidya Krallığı sona erdi
+gun-kaymasi	yil-ici	-0538-01-01	Babil	-0538-10-12	+284	yeni-babil	ahamenis	kronoloji_iran_a1.js#-0538-01-01#6e5e2266d5	Kyros Silindiri: Babil'in alınışı Marduk'un seçimi olarak ilan edildi
+gun-kaymasi	yil-ici	-0407-01-01	Rodos	-0406-01-01	+365	(bos)	rodos-polis	m-000626	Rodos kenti kuruldu: Lindos, Ialysos ve Kameiros birleşti
+gun-kaymasi	yil-ici	-0311-01-01	Babil	-0310-01-01	+365	iskender-imparatorlugu	selevkos	m-000718	Seleukos I Babil’i alıp Selevkos Çağı’nın temelini attı (MÖ 312 yazı)
+gun-kaymasi	yil-ici	-0255-01-01	Luoyang	-0254-01-01	+365	dogu-zhou	qin-devleti	m-000783	Zhou Kralı Nan öldü: Zhou hanedanı hükümdarsız kaldı
+gun-kaymasi	yil-ici	0507-01-01	Bordo	0508-01-01	+365	vizigot	frank	m-001615	Aquitania (Aquitania II): Vouillé sonrası Frank hâkimiyeti
+gun-kaymasi	yil-ici	0507-01-01	Poitiers	0508-01-01	+365	vizigot	frank	m-001619	Clovis Vouillé'de (Poitiers yakını) Vizigot kralı II. Alaric'i öldürür; Pireneler'e kadar Vizigot toprağı Franklara geçer
+gun-kaymasi	yil-ici	0762-01-01	Luoyang	0762-11-20	+323	an-lushan-yan	tang	m-002721	Bögü Kağan Tang ile birlikte Luoyang'ı isyancılardan geri aldı; Maniheizm kabul edildi
+gun-kaymasi	yil-ici	0765-01-01	Tilimsan	0765-02-27	+57	__BOSLUK__	ifraniler-tilimsan	m-002738	Yıfrenîler (Benî Yıfren - Tilimsan/Sala) kuruldu
+gun-kaymasi	yil-ici	0774-01-01	Pavia	0774-06-01	+151	langobard	karolenj-italya	m-002754	Pavia teslim olur; Desiderius tutsak edilir; Charlemagne 'Langobardların kralı' unvanını alır (Langobard Krallığı sona erer)
+gun-kaymasi	yil-ici	0871-01-01	Bari	0871-02-03	+33	bari-emirligi	bizans	m-003131	Dubrovnik gemileri Bizans ve Hırvat donanmalarıyla Bari'yi Araplar'dan kurtardı
+gun-kaymasi	yil-ici	0871-01-01	Bari	0871-02-03	+33	bari-emirligi	bizans	m-003130	II. Louis'in koalisyonu Bari'yi Araplar'dan aldı
+gun-kaymasi	yil-ici	0873-01-01	Nîşâbur	0873-08-01	+212	__BOSLUK__	__BOSLUK__	m-003138	Ya‘kūb b. Leys Nîşâbur'u alarak Tâhirîler'in Horasan'daki hâkimiyetine son verdi
+gun-kaymasi	yil-ici	0897-01-01	Sa'de	0897-02-08	+38	(bos)	yemen-zeydi	m-003282	Hâdî-İlelhak Yahyâ b. Hüseyin Sa‘de'ye gelip Zeydî imâmetini kurdu
+gun-kaymasi	yil-ici	0905-01-01	Hanoi (Thăng Long)	0906-01-01	+365	tang	khuc-tu-tri	m-003348	Khuc Thua Du Dai La'yı alıp Tang tarafından jiedushi atandı
+gun-kaymasi	yil-ici	0907-01-01	Hangzhou	0907-06-01	+151	tang	wuyue	m-003366	Sonraki Liang Qian Liu'yu 'Wuyue Kralı' yaptı
+gun-kaymasi	yil-ici	0951-01-01	Changsha	0951-11-17	+320	chu-ma	guney-tang	m-003736	Changsha: Güney Tang Chu’yu yıktı; Changsha Güney Tang’ın eline geçti
+gun-kaymasi	yil-ici	0965-01-01	Tarsus	0965-08-16	+227	__BOSLUK__	bizans	m-003829	Bizans Tarsus’u geri aldı; Adana ve Misis Tarsus zincirini izledi
+gun-kaymasi	yil-ici	0965-01-01	Tarsus	0965-08-16	+227	__BOSLUK__	bizans	m-003833	Nikephoros Phokas Misis ve Tarsus'u işgal etti (354/965).
+gun-kaymasi	yil-ici	0972-01-01	Kayrevan	0972-10-02	+275	fatimi	ziriler	m-003903	Fâtımî halifesi Muiz Bulukkîn'i Mağrib valisi yapıp Kayrevan'a yerleştirdi; Zîrîler dönemi başladı
+gun-kaymasi	yil-ici	0999-01-01	León	1000-01-01	+365	__BOSLUK__	leon-kralligi	m-004090	V. Alfonso León kralı oldu; Almanzor'un baskısı altındaki krallık devredildi
+gun-kaymasi	yil-ici	0999-01-01	Sa'de	1000-01-01	+365	yemen-zeydi	yemen-zeydi	m-004086	Kāsım b. Ali el-İyânî Sa‘de'de imam ilan oldu; Zeydî hâkimiyeti San‘a ve Zemâr'a uzandı
+gun-kaymasi	yil-ici	0999-01-01	Buhara	0999-10-14	+286	samani	karahanli	m-004087	Karahanlılar Buhara'yı işgal etti; Sâmânî hânedan mensupları Özkent'e götürüldü
+gun-kaymasi	yil-ici	0999-01-01	Buhara	0999-10-14	+286	samani	karahanli	m-004088	İlig Han Nasr Buhara'yı direnişsiz aldı; Sâmânî devleti fiilen sona erdi
+gun-kaymasi	yil-ici	1038-01-01	Kirmanşah	1038-10-03	+275	__BOSLUK__	annazi	m-004440	Ebü'ş-Şevk Karmîsîn, Hulencân ve Erenbe'yi işgal etti
+gun-kaymasi	yil-ici	1048-01-01	Sana	1048-06-16	+167	__BOSLUK__	suleyhi	m-004528	Suleyhîler San‘a'yı ele geçirip başkent yaptı
+gun-kaymasi	yil-ici	1062-01-01	Şiraz	1062-07-01	+181	__BOSLUK__	buyuk-selcuklu	m-004656	Şîraz Kavurd Bey'e teslim edildi
+gun-kaymasi	yil-ici	1072-01-01	Mazara del Vallo	1073-01-01	+366	__BOSLUK__	sicilya-kralligi	m-004780	Mazara Normanların eline geçti (1072)
+gun-kaymasi	yil-ici	1076-01-01	Salerno	1076-12-13	+347	salerno-prensligi	apulya-dukaligi	m-004829	Salerno, Robert Guiscard'a düştü; Lombard Salerno Prensliği sona erdi
+gun-kaymasi	yil-ici	1076-01-01	Lahsa	1076-08-05	+217	karmati	__BOSLUK__	m-004827	Lahsâ Uyûnîler'e düştü, Bahreyn Karmatî devleti sona erdi
+gun-kaymasi	yil-ici	1077-01-01	Tanca	1077-07-25	+205	__BOSLUK__	murabitlar	m-004837	Yûsuf b. Tâşfîn, Mağrib-i Aksâ'nın sahil şehri Tanca'yı ele geçirdi
+gun-kaymasi	yil-ici	1084-01-01	Sebte (Ceuta)	1084-05-10	+130	__BOSLUK__	murabitlar	m-004904	Murâbıtlar Sebte'yi (Ceuta) ele geçirdi
+gun-kaymasi	yil-ici	1090-01-01	Malta	1090-03-06	+64	sicilya-emirligi	sicilya-kralligi	m-004982	Malta adası Norman Kontluğu'na bağlandı
+gun-kaymasi	yil-ici	1091-01-01	Sevilla	1091-02-23	+53	sevilla-abbadiler	murabitlar	m-004998	Murâbıtlar İşbîliye'yi aldı, Abbâdî hanedanı sona erdi
+gun-kaymasi	yil-ici	1091-01-01	Sevilla	1091-02-23	+53	sevilla-abbadiler	murabitlar	m-004995	Sevilla Murâbıtlar’ın eline geçti, Abbâdî emirliği sona erdi (1091)
+gun-kaymasi	yil-ici	1094-01-01	Valensiya	1094-06-15	+165	endulus-tavaif	cid-valensiya	m-005029	El Cid (Rodrigo Díaz) Belensiye’yi aldı, Âmirî emirliği sona erdi (1094)
+gun-kaymasi	yil-ici	1096-01-01	Musul	1096-11-01	+305	ukayli	buyuk-selcuklu	m-005055	Kürboğa Musul'u zaptetti
+gun-kaymasi	yil-ici	1097-01-01	Kütahya	1097-07-01	+181	selcuklu	bizans	m-005062	Kütahya: Anadolu (Türkiye) Selçuklu Devleti → Bizans (Doğu Roma) İmparatorluğu
+gun-kaymasi	yil-ici	1097-01-01	Ayasuluk (Selçuk)	1097-06-19	+169	__BOSLUK__	bizans	m-005063	Ayasuluk (Selçuk): bizans (doğu roma) imparatorluğu hâkimiyeti başladı (öncesi kaynakta belirsiz)
+gun-kaymasi	yil-ici	1097-01-01	Konya	1097-06-19	+169	__BOSLUK__	selcuklu	m-005069	İznik'in kaybedilmesi üzerine Kılıcarslan Konya'yı devletin merkezi yaptı
+gun-kaymasi	yil-ici	1102-01-01	Valensiya	1102-05-05	+124	cid-valensiya	murabitlar	m-005159	Murâbıtlar Belensiye'yi zaptetti
+gun-kaymasi	yil-ici	1104-01-01	Şam	1104-06-06	+157	suriye-selcuklu	boriler	m-005180	Dukak'ın ölümü üzerine Rıdvan Dımaşk'ı alıp kendi adına hutba okuttu ve sikke bastırdı (Haziran 1104).
+gun-kaymasi	yil-ici	1128-01-01	Salerno	1128-08-22	+234	apulya-dukaligi	sicilya-kralligi	m-005424	Papa II. Honorius, Benevento'da Roger'i Apulia Dükü olarak atadı; Apulia dukalığı (Salerno, Melfi dahil) Sicilya Kontu Roger'in eline geçti
+gun-kaymasi	yil-ici	1146-01-01	Trablus	1146-06-18	+168	__BOSLUK__	sicilya-kralligi	m-005624	Sicilya Krallığı Trablusgarp'ı alır
+gun-kaymasi	yil-ici	1146-01-01	Trablus	1146-06-18	+168	__BOSLUK__	sicilya-kralligi	m-005628	Kıtlık yüzünden halk Benî Hazrun'u kovar; II. Roger Trablus'u alır (bazı kaynaklar 1146 veya 1147).
+gun-kaymasi	yil-ici	1148-01-01	Tortosa	1148-12-31	+365	__BOSLUK__	barselona-kontlugu	m-005659	Barselona kontu Turtûşe'yi (Tortosa) aldı
+gun-kaymasi	yil-ici	1148-01-01	Tortosa	1148-12-31	+365	__BOSLUK__	barselona-kontlugu	m-005664	Katalonya Kontluğu Turtûşe'yi (Tortosa) ele geçirdi
+gun-kaymasi	yil-ici	1149-01-01	Maraş	1149-05-11	+130	antakya-prinkipsligi	selcuklu	m-005676	Maraş'ın Haçlılardan (Josselin) alınması
+gun-kaymasi	yil-ici	1157-01-01	León	1157-08-21	+232	kastilya	leon-kralligi	m-005766	VII. Alfonso'nun vasiyetiyle León ile Kastilya yeniden ayrıldı
+gun-kaymasi	yil-ici	1174-01-01	Sivas	1175-01-01	+365	danismendli	selcuklu	m-005950	Sivas, Niksar, Tokat'ın Danişmendlilerden alınması
+gun-kaymasi	yil-ici	1174-01-01	Ani	1175-01-01	+365	seddadiler-ani	__BOSLUK__	m-005956	Gürcüler Ani'yi üçüncü kez alıp ülkelerine kattı
+gun-kaymasi	yil-ici	1180-01-01	Kütahya	1180-05-28	+148	bizans	selcuklu	m-006018	Kütahya: Bizans (Doğu Roma) İmparatorluğu → Anadolu (Türkiye) Selçuklu Devleti
+gun-kaymasi	yil-ici	1183-01-01	Diyarbakır	1183-04-29	+118	inalogullari	artuklu	m-006063	Âmid, Selâhaddin tarafından fethedilip Hasankeyf koluna verildi
+gun-kaymasi	yil-ici	1185-01-01	Kamakura	1185-12-22	+355	heian-japonya	kamakura	m-006098	Kamakura: Japonya — Heian dönemi İmparatorluk Sarayı → Kamakura Şogunluğu (Japonya)
+gun-kaymasi	yil-ici	1185-01-01	Kamakura	1185-12-22	+355	heian-japonya	kamakura	m-006112	Genpei Savaşı'nın 1185'te Minamoto zaferiyle bitmesi: Kamakura'daki askerî hükûmet (bakufu) ülke çapında iktidara dönüştü
+gun-kaymasi	yil-ici	1185-01-01	Sincar	1185-04-04	+93	eyyubi	__BOSLUK__	m-006108	Meyyâfârikîn Eyyûbî kolu kuruldu (Cebel ve Sincar dahil)
+gun-kaymasi	yil-ici	1189-01-01	Hiraizumi (Ōshū Fujiwara başkenti)	1189-10-03	+275	oshu-fujiwara	kamakura	m-006178	Yoritomo Ōshū Fujiwara'yı yok edip Mutsu-Dewa'yı fethetti; Hiraizumi Kamakura egemenliğine girdi (1189)
+gun-kaymasi	yil-ici	1192-01-01	Graz	1192-05-08	+128	stiriya-dukaligi	avusturya-dukaligi	m-006212	Steiermark Babenberg Avusturya'sına katıldı
+gun-kaymasi	yil-ici	1204-01-01	Dubrovnik	1205-01-01	+366	bizans	venedik	m-006387	Bizans'ın paylaşılmasıyla Dubrovnik üzerinde Venedik hâkimiyeti güçlendi
+gun-kaymasi	yil-ici	1204-01-01	Rouen	1204-06-24	+175	normandiya	fransa	m-006390	Philippe Auguste Normandiya'yı fetheder ve Fransa'ya ilhak eder
+gun-kaymasi	yil-ici	1204-01-01	Selanik	1205-01-01	+366	bizans	selanik-kralligi	m-006385	Bonifacio'ya hakem kararıyla Selânik Krallığı verildi
+gun-kaymasi	yil-ici	1204-01-01	Gelibolu	1204-04-13	+103	bizans	latin-imparatorlugu	m-006409	Gelibolu Latinler’in idaresine girdi
+gun-kaymasi	yil-ici	1204-01-01	Yanya	1204-04-13	+103	bizans	epir-despotlugu	m-006410	Mikael Angelos Epiros Despotluğu’nu kurdu; Yanya merkez oldu
+gun-kaymasi	yil-ici	1204-01-01	İstanbul	1204-04-13	+103	bizans	latin-imparatorlugu	m-006413	Romanya'nın Bölüşümü (Partitio Romaniae): Latinler Bizans topraklarını paylaştı
+gun-kaymasi	yil-ici	1207-01-01	Antalya	1207-03-05	+63	bizans	selcuklu	m-006478	Antalya'nın fethi
+gun-kaymasi	yil-ici	1207-01-01	Antalya	1207-03-05	+63	bizans	selcuklu	m-006475	I. Keyhusrev Denizli ve Antalya yörelerini fethetti
+gun-kaymasi	yil-ici	1210-01-01	Balasagun (Ak-Beşim)	1211-01-01	+365	karahitay	kuclug-karahitay	m-006526	Yenilen Karahıtay ordusu başşehir Balasagun'a dönünce halk kapıları kapattı; şehir kuşatılıp üç gün yağmalandı
+gun-kaymasi	yil-ici	1214-01-01	Sinop	1214-11-02	+305	trabzon-rum	selcuklu	m-006565	I. Keykâvus Sinop'u fethetti
+gun-kaymasi	yil-ici	1215-01-01	Pekin (Hanbalık)	1215-05-31	+150	jin-hanedani	mogol-imparatorlugu	m-006586	Zhongdu (Pekin) Moğollara düştü
+gun-kaymasi	yil-ici	1225-01-01	Tebriz	1225-07-25	+205	ildenizli	harizmsah	m-006738	Celâleddin Tebriz'i alıp Azerbaycan'ı ilhak etti
+gun-kaymasi	yil-ici	1229-01-01	Tiflis	1230-01-01	+365	gurcistan	harizmsah	m-006807	Celâleddin Hârizmşah Gürcü-Ermeni-Kıpçak müttefiklerini yenip yeniden Tiflis'e girdi
+gun-kaymasi	yil-ici	1233-01-01	Kaifeng	1234-01-01	+365	jin-hanedani	mogol-imparatorlugu	m-006875	Kaifeng Moğollara düştü — Jin imparatoru Caizhou'ya kaçtı
+gun-kaymasi	yil-ici	1234-01-01	Harput (Elazığ)	1234-08-01	+212	artuklu	selcuklu	m-006886	Harput kolu Anadolu Selçuklular'ın eline geçti
+gun-kaymasi	yil-ici	1240-01-01	Diyarbakır	1240-07-23	+204	eyyubi	selcuklu	m-006985	Âmid Anadolu Selçuklu topraklarına katıldı
+gun-kaymasi	yil-ici	1240-01-01	Kiev	1240-12-06	+340	kiev-rusu	__BOSLUK__	m-006987	Kiev Moğollarca zaptedilip tahrip edildi
+gun-kaymasi	yil-ici	1243-01-01	Amasya	1243-07-01	+181	selcuklu	mogol-imparatorlugu	m-007042	Kösedağ'ın ardından Anadolu'yu işgal eden Moğollar Amasya'yı zaptedip Moğol valileriyle yönetti
+gun-kaymasi	yil-ici	1253-01-01	Dali	1254-01-02	+366	dali-kralligi	mogol-imparatorlugu	m-007189	Kubilay'ın Yunnan seferi — Dali Krallığı Moğollara teslim oldu
+gun-kaymasi	yil-ici	1273-01-01	Xiangyang	1273-03-14	+72	song	yuan-hanedani	m-007529	Xiangyang beş yıllık kuşatmadan sonra Moğollara teslim oldu
+gun-kaymasi	yil-ici	1276-01-01	Hangzhou	1276-02-04	+34	song	yuan-hanedani	m-007577	Güney Song başkenti Lin'an Yuan'a teslim oldu
+gun-kaymasi	yil-ici	1280-01-01	Tırnova	1281-01-01	+366	bulgar-carligi	bulgar-carligi	m-007628	Asen hanedanının Bulgar tahtındaki egemenliği sona erdi
+gun-kaymasi	yil-ici	1283-01-01	Debre (Dibra)	1284-01-01	+365	bizans	sirbistan-nemanjic	m-007687	Sırp Kralı Milutin Debre, Kırçova ve Porečie bölgelerini ele geçirdi
+gun-kaymasi	yil-ici	1291-01-01	Beyrut	1291-05-18	+137	kudus-kralligi	memluk	m-007766	Memlükler Beyrut'u fethetti
+gun-kaymasi	yil-ici	1303-01-01	Çitor (Chittorgarh)	1303-08-26	+237	racput	delhi-sultanligi	m-007908	Alaeddin Hilci Çitor'u aldı - Guhila Mevar'ın başkenti düştü
+gun-kaymasi	yil-ici	1307-01-01	Birgi	1308-01-01	+365	bizans	aydin	m-007954	Birgi'nin fethi
+gun-kaymasi	yil-ici	1328-01-01	Konya	1328-11-05	+309	ilhanli	karaman	m-008155	Karamanlılar Konya, Gevele Kalesi ve Beyşehir'i yeniden aldı
+gun-kaymasi	yil-ici	1334-01-01	Madurai	1335-01-01	+365	delhi-sultanligi	madurai-sultanligi	m-008225	Mâbâr (Madurai) Sultanlığı Delhi'den bağımsızlığını ilan etti
+gun-kaymasi	yil-ici	1335-01-01	Herat	1335-12-01	+334	ilhanli	kert	m-008239	Muizzüddin Hüseyin, Delhi Sultanı Muhammed b. Tuğluk'a bağlılık bildirdi
+gun-kaymasi	yil-ici	1345-01-01	Serez	1345-09-25	+267	bizans	sirbistan	m-008367	Stefan Duşan Serez'i Bizans'tan aldı
+gun-kaymasi	yil-ici	1351-01-01	Ayutthaya	1351-03-04	+62	(bos)	ayutthaya	m-008466	Ayutthaya Krallığı kuruldu, Sukhothai'nin bölgesel üstünlüğü sarsıldı
+gun-kaymasi	yil-ici	1352-01-01	Çimpe	1352-03-01	+60	bizans	osmanli	m-008481	Çimpe Kalesi — Türkler Rumeli'de ilk kaleyi aldı
+gun-kaymasi	yil-ici	1358-01-01	Dubrovnik	1358-02-18	+48	venedik	macaristan	m-008550	Dubrovnik üzerindeki Venedik hâkimiyeti sona erdi
+gun-kaymasi	yil-ici	1366-01-01	Gelibolu	1366-08-01	+212	osmanli	bizans	m-008621	Savoy'lu Amadeo Gelibolu'yu geri aldı — tek Batı yardımı
+gun-kaymasi	yil-ici	1381-01-01	Herat	1381-04-01	+90	kert	timurlu	m-008780	Timur Herat'ı işgal etti — Kert hânedanı vasal oldu
+gun-kaymasi	yil-ici	1385-01-01	Esterâbâd (Gürgân)	1386-01-01	+365	serbedariler	timurlu	m-008832	Seyyid Kemâleddin Esterâbâd'da Timur'a itaat etti
+gun-kaymasi	yil-ici	1395-01-01	Niğbolu	1395-06-03	+153	bulgar-carligi	osmanli	m-008985	Niğbolu'nun fethi
+gun-kaymasi	yil-ici	1397-01-01	Konya	1397-07-01	+181	karaman	osmanli	m-009021	Akçay'da yenilgi; Konya kuşatılıp alındı
+gun-kaymasi	yil-ici	1398-01-01	Sivas	1398-07-15	+195	burhaneddin	osmanli	m-009027	Karayülük Osman Bey, Kadı Burhâneddin'i esir alıp öldürdü
+gun-kaymasi	yil-ici	1405-01-01	Padova	1405-11-17	+320	carrara	venedik	m-009163	Padova, Verona ve Vicenza'nın alınması — Terraferma siyaseti
+gun-kaymasi	yil-ici	1412-01-01	Şibenik (Sebenico)	1412-10-30	+303	macaristan	venedik	m-009262	Şibenik yeniden Venedik Cumhuriyeti'nin idaresine girdi
+gun-kaymasi	yil-ici	1423-01-01	Selanik	1423-09-14	+256	bizans	venedik	m-009393	Selânik'in Bizans'tan devralınması
+gun-kaymasi	yil-ici	1437-01-01	Kazan	1438-01-01	+365	altinorda	kazan	m-009531	Kazan Hanlığı ayrıldı — Uluğ Muhammed Saray'dan kopup İdil boyunda kendi hanlığını kurdu
+gun-kaymasi	yil-ici	1449-01-01	Yergöğü (Giurgiu)	1450-01-01	+365	eflak	osmanli	m-009658	Yergöğü yeniden ve kalıcı olarak Osmanlı denetimine girdi
+gun-kaymasi	yil-ici	1461-01-01	Trabzon	1461-08-15	+226	trabzon-rum	osmanli	m-009826	Fâtih Trabzon'u fethetti — Uzun Hasan engel olamadı, Despina ile evlendi
+gun-kaymasi	yil-ici	1462-01-01	Cebelitarık (Gibraltar)	1462-08-20	+231	granada	kastilya	m-009838	Cebelitârık Kastilya'ya düştü, Kuzey Afrika bağlantısı koptu
+gun-kaymasi	yil-ici	1471-01-01	Tanca	1471-08-28	+239	merini	portekiz	kronoloji_portekiz_a.js#1471-01-01#9a6f2ba4b9	V. Afonso Arzila ve Tanca'yı aldı
+gun-kaymasi	yil-ici	1471-01-01	Vijaya (Quy Nhơn)	1471-03-02	+60	campa	le-hanedani	m-009960	Lê Thánh Tông Champa'ya ölümcül darbeyi vurdu; Vijaya Đại Việt'e katıldı
+gun-kaymasi	yil-ici	1472-01-01	Kirkwall (Orkney)	1472-02-20	+50	orkney-kontlugu	iskocya	m-009971	Orkney ve Shetland adaları İskoç tacına ilhak edildi
+gun-kaymasi	yil-ici	1475-01-01	Tuapse	1475-06-06	+156	cerkez	osmanli-vassal	m-010003	Çerkez kıyısının Osmanlı hâkimiyetini tanıması
+gun-kaymasi	yil-ici	1484-01-01	Akkirman	1484-08-04	+216	osmanli-vassal	osmanli	m-010140	Mengli Giray, II. Bayezid'in Akkirman seferine katıldı
+gun-kaymasi	yil-ici	1500-01-01	Koron	1500-08-09	+220	venedik	osmanli	kronoloji_venedik_1463_1503.js#1500-01-01#a675f4e56b	Koron Osmanlı donanmasına teslim oldu — Modon'un ardından ikinci Venedik üssü
+gun-kaymasi	yil-ici	1500-01-01	Bryansk	1500-08-01	+212	litvanya-buyuk-dukalik	moskova	m-010340	Moskova Bryansk'ı Litvanya Büyük Dükalığı'ndan aldı
+gun-kaymasi	yil-ici	1501-01-01	Tebriz	1501-07-01	+181	akkoyunlu	safevi	m-010361	Şah İsmâil Tebriz'e girdi — Safevî Devleti kuruldu
+gun-kaymasi	yil-ici	1503-01-01	Çernigov	1503-04-02	+91	litvanya-buyuk-dukalik	moskova	kronoloji_rusya_knez.js#1503-01-01#96b254c302	Litvanya-Moskova ateşkesi — Moskova Çernigov, Seversk ve Bryansk'ı aldı
+gun-kaymasi	yil-ici	1510-01-01	Goa	1510-11-25	+328	bicapur	portekiz-hindistani-goa	m-010493	Portekizliler Goa'yı Âdilşâhîlerden kesin olarak aldı
+gun-kaymasi	yil-ici	1514-01-01	Smolensk	1514-08-01	+212	litvanya-buyuk-dukalik	moskova	m-010548	Moskova Smolensk'i aldı
+gun-kaymasi	yil-ici	1516-01-01	Harran	1516-08-24	+236	__BOSLUK__	osmanli	m-010593	Harran: Osmanlı Devleti hâkimiyetine girdi — «1516 yılında Osmanlılar Mercidâbık Muharebesi’nden sonra bölgeyi Memlükler’den aldılar»
+gun-kaymasi	yil-ici	1517-01-01	Zebîd	1517-07-06	+186	memluk	osmanli-vassal	m-010636	Yemen'de Memlük idaresi sona erdi — Zebîd'e Osmanlı desteğiyle Emîr İskender hâkim oldu
+gun-kaymasi	yil-ici	1519-01-01	Konstantin	1519-09-01	+243	hafsi	osmanli	m-010679	Kostantîne Hasan Ağa tarafından zaptedildi
+gun-kaymasi	yil-ici	1534-01-01	Annaba	1534-09-22	+264	hafsi	osmanli	m-010930	Bûne (Annâbe) Tunus'la birlikte Barbaros'un eline geçti
+gun-kaymasi	yil-ici	1535-01-01	Çitor (Chittorgarh)	1535-03-08	+66	racput	gucerat-sultanligi	m-010956	Gucerât Sultanı Bahadır Şah Çitor'u aldı; kalede ikinci cevher yaşandı
+gun-kaymasi	yil-ici	1535-01-01	Diu	1535-10-25	+297	gucerat-sultanligi	portekiz-hindistani-goa	kronoloji_portekiz_a.js#1535-01-01#a65d45d2b4	Bahadır Şah, Portekiz'e Diu'da kale yapma izni verdi
+gun-kaymasi	yil-ici	1538-01-01	Seyûn (Sayvan)	1538-11-27	+330	kesiri-sultanligi	osmanli-vassal	m-011007	Hadramut Osmanlı sancağı oldu — iç idare Kesîrî reislerinde kaldı
+gun-kaymasi	yil-ici	1538-01-01	İbrail	1538-09-01	+243	osmanli-vassal	osmanli	m-011008	İbrail Eflak'tan alınıp doğrudan Osmanlı idaresine bağlandı
+gun-kaymasi	yil-ici	1541-01-01	Agadir	1541-03-12	+70	portekiz	sadi	m-011066	Agadir ele geçirildi, Safî ve Azemmûr Portekiz'ce boşaltıldı
+gun-kaymasi	yil-ici	1549-01-01	Salvador (Bahia)	1549-03-29	+87	(bos)	portekiz-brezilyasi	m-011163	Tomé de Sousa, Salvador'ı kurdu — Brezilya Genel Valiliği
+gun-kaymasi	yil-ici	1551-01-01	Bingazi	1551-08-15	+226	(bos)	osmanli	m-011194	1551 Trablusgarp seferinde Berka bölgesi Osmanlı hâkimiyetine girdi
+gun-kaymasi	yil-ici	1552-01-01	Kazan	1552-10-02	+275	kazan	rusya	m-011207	Rus Çarı IV. İvan Kazan Hanlığı'nı işgal etti
+gun-kaymasi	yil-ici	1557-01-01	Masavva	1557-04-02	+91	dahlak-sultanligi	osmanli	m-011312	Habeş Eyaleti'nin kuruluşu — Kızıldeniz kıyısının Osmanlı idaresine girişi
+gun-kaymasi	yil-ici	1558-01-01	Tartu (Dorpat)	1558-07-01	+181	livonya-tarikati	rusya	m-011342	Rusya Livonya'yı istilâ etti, Dorpat düştü
+gun-kaymasi	yil-ici	1566-01-01	Nakşa	1566-04-15	+104	osmanli-vassal	osmanli	m-011452	Yasef Nasi'ye verilmesi — Crispo hanedanının azli
+gun-kaymasi	yil-ici	1568-01-01	Çitor (Chittorgarh)	1568-02-23	+53	racput	babur-imparatorlugu	m-011484	Ekber Çitor'u kuşatıp aldı - Mevar Udaipur'a taşındı
+gun-kaymasi	yil-ici	1571-01-01	Manila	1571-06-24	+174	filipin-racaliklari	ispanyol-filipinler	m-011525	Manila galyon ticareti başladı — Amerika gümüşü Çin'e aktı
+gun-kaymasi	yil-ici	1573-01-01	Kyoto	1573-08-15	+226	muromachi	azuchi-momoyama	m-011563	Oda Nobunaga son Ashikaga şogunu Yoshiaki'yi Kyoto'dan sürdü, Muromachi devri kapandı
+gun-kaymasi	yil-ici	1573-01-01	Kyoto	1573-08-15	+226	muromachi	azuchi-momoyama	m-011564	Nobunaga, Makishima'da Ashikaga Yoshiaki'yi surgun ederek Muromachi bakufusunu fiilen sona erdirdi (Azuchi-Momoyama donemi baslangici)
+gun-kaymasi	yil-ici	1586-01-01	Srinagar (Keşmir)	1586-10-01	+273	kesmir	babur-imparatorlugu	m-011755	Ekber Şah Keşmir'i ilhak etti
+gun-kaymasi	yil-ici	1589-01-01	Tsaritsyn	1589-07-02	+182	(bos)	rusya	m-011786	Tsaritsyn kalesi kuruldu
+gun-kaymasi	yil-ici	1590-01-01	Saratov	1590-07-12	+192	(bos)	rusya	m-011799	Saratov kalesi kuruldu — İdil hattı tamamlandı
+gun-kaymasi	yil-ici	1591-01-01	Tatta (Thatta)	1592-01-01	+365	sind	babur-imparatorlugu	m-011813	Aşağı Sind (Tatta) Bâbürlü topraklarına katıldı
+gun-kaymasi	yil-ici	1606-01-01	Ternate	1606-04-01	+90	ternate-sultanligi	ispanya	m-012041	İspanya Ternate'yi işgal etti, Sultan Said'i Manila'ya sürdü
+gun-kaymasi	yil-ici	1615-01-01	Osaka	1615-06-04	+154	azuchi-momoyama	edo-bakufu	m-012139	Osaka Kalesi düştü — Toyotomi hanedanı sona erdi, Tokugawa'nın karşısında rakip kalmadı
+gun-kaymasi	yil-ici	1643-01-01	Srednekolımsk	1644-01-01	+365	(bos)	rusya	m-012433	Srednekolımsk kışlağı kuruldu — Kolıma'ya ilk Rus yerleşimi
+gun-kaymasi	yil-ici	1649-01-01	Eski Kandehar (Şehr-i Köhne)	1649-02-22	+52	babur-imparatorlugu	safevi	m-012515	Kandehar'ın Babürlülerden geri alınması
+gun-kaymasi	yil-ici	1654-01-01	Balagansk	1654-05-01	+120	(bos)	rusya	m-012555	Balagansk ostrogu kuruldu — Angara üzerinde
+gun-kaymasi	yil-ici	1661-01-01	Kolam (Quilon)	1661-12-08	+341	portekiz	hollanda	m-012633	Hollandalılar Kolam'ı Portekizliler'den aldı
+gun-kaymasi	yil-ici	1667-01-01	Kiev	1667-02-09	+39	kazak-hetmanligi	rusya	m-012691	Andrusovo — Hetmanlık Dinyeper boyunca Lehistan ile Moskova arasında bölündü
+gun-kaymasi	yil-ici	1704-01-01	Bolşeretsk	1704-08-06	+218	(bos)	rusya	m-013111	Bolşeretsk ostrogu kuruldu — Kamçatka'nın batı kıyısında
+gun-kaymasi	yil-ici	1707-01-01	Codhpûr (Jodhpur)	1707-03-03	+61	babur-imparatorlugu	racput	m-013131	Acît Singh Codhpûr'u geri aldı
+gun-kaymasi	yil-ici	1709-01-01	Eski Kandehar (Şehr-i Köhne)	1709-04-21	+110	safevi	galzay	m-013148	Mir Veys Han'ın Kandehar'da isyanı — Afgan bağımsızlığı
+gun-kaymasi	yil-ici	1711-01-01	Trablus	1711-07-29	+209	osmanli	osmanli-vassal	m-013182	Ahmed Karamanlı özerk hanedanlığını kurdu
+gun-kaymasi	yil-ici	1714-01-01	Milano	1714-03-07	+65	ispanya	avusturya	m-013216	Milano'nun resmen Avusturya Habsburglarına geçmesi
+gun-kaymasi	yil-ici	1724-01-01	Haydarâbâd (Dekken)	1724-10-11	+284	babur-imparatorlugu	haydarabad-nizam	m-013359	Nizamülmülk Haydarâbâd Nizamlığı'nı fiilen bağımsız kurdu
+gun-kaymasi	yil-ici	1732-01-01	Reşt	1732-09-02	+245	rusya	safevi	m-013433	Reşt Antlaşması: Rusya Hazar kıyısındaki toprakların bir kısmını İran'a iade etti
+gun-kaymasi	yil-ici	1747-01-01	Revan	1747-06-20	+170	afsar	revan-hanligi	m-013608	Revan Hanlığı müstakil hâle geldi
+gun-kaymasi	yil-ici	1747-01-01	Hîve	1747-06-20	+170	afsar	hive	m-013609	Nâdir Şah'ın ölümüyle Gāib Han Hîve'nin istiklâlini ilan etti
+gun-kaymasi	yil-ici	1764-01-01	Baturin	1764-11-21	+325	kazak-hetmanligi	rusya	m-013759	Hatmanlık kaldırıldı — yerine Küçük Rusya Kolejyumu
+gun-kaymasi	yil-ici	1769-01-01	Hotin	1769-09-20	+262	osmanli	rusya	m-013805	Hotin Ruslara düştü — Memleketeyn Rus işgaline girdi
+gun-kaymasi	yil-ici	1769-01-01	Hotin	1769-09-20	+262	osmanli	rusya	m-013810	Rus ordusunun Dinyester'i geçerek Boğdan'a girmesi (1768-1774 Osmanlı-Rus Savaşı)
+gun-kaymasi	yil-ici	1771-01-01	Or Kapı (Ferahkirman)	1771-06-26	+176	osmanli-vassal	rusya	m-013838	Prens Dolgorukov idaresindeki Rus kuvvetleri Kırım yarımadasını istila etti
+gun-kaymasi	yil-ici	1772-01-01	Lvov	1772-08-05	+217	lehistan	avusturya	m-013849	Lehistan'ın birinci paylaşımı — Galiçya'nın ilhakı
+gun-kaymasi	yil-ici	1772-01-01	Haliç	1772-08-05	+217	lehistan	avusturya	m-013851	Haliç: Lehistan-Litvanya Birliği → Habsburg Avusturya
+gun-kaymasi	yil-ici	1784-01-01	Üç Aziz Körfezi (Trekh Svyatiteley)	1784-08-14	+226	(bos)	rusya	m-014035	Şelihov, Kodiak'ta Üç Aziz Körfezi yerleşimini kurdu — Alaska'da ilk kalıcı Rus yerleşimi
+gun-kaymasi	yil-ici	1795-01-01	Lahsa	1795-04-01	+90	benihalid	suud-birinci	m-014249	Abdülazîz b. Suûd, Lahsa'yı alıp emirliği ilk kez tasfiye etti
+gun-kaymasi	yil-ici	1802-01-01	Parma	1802-10-09	+281	parma	fransa-cumhuriyet	m-014420	Dük Ferdinando'nun ölümüyle Parma ve Piacenza Fransa'ya katıldı
+gun-kaymasi	yil-ici	1808-01-01	Taşkent	1809-01-01	+366	buhara	hokand	m-014566	Âlim Han, Taşkent'i fethetti
+gun-kaymasi	yil-ici	1818-01-01	Lahsa	1818-09-09	+251	suud-birinci	benihalid	m-014819	İbrâhim Paşa'nın Vehhâbî seferinin ardından emirlik geçici olarak yeniden kuruldu
+gun-kaymasi	yil-ici	1828-01-01	Vientiane	1828-11-01	+305	vientiane-krallik	siyam-chakri	m-015022	Siyam Vientiane'i yıktı — Anouvong isyanı bastırıldı, Laos krallıkları Siyam'a bağlandı
+gun-kaymasi	yil-ici	1830-01-01	Girit (Resmo)	1830-11-01	+304	osmanli	osmanli	m-015074	Girit'in idaresinin Mehmed Ali'ye bırakılması
+gun-kaymasi	yil-ici	1835-01-01	Trablus	1835-05-26	+145	osmanli-vassal	osmanli	m-015209	Osmanlı doğrudan idareyi yeniden tesis etti
+gun-kaymasi	yil-ici	1841-01-01	Muaskar	1841-05-30	+149	abdulkadir	fransa-cumhuriyet	m-015329	Muaskar'ın (Mascara) Fransız işgali — Abdülkādir'in başkentinin kaybı
+gun-kaymasi	yil-ici	1846-01-01	Krakov	1846-11-11	+314	krakow-serbest-sehri	avusturya	m-015398	Krakov'da ayaklanma çıktı; şehir Avusturya birliklerince işgal edildi
+gun-kaymasi	yil-ici	1859-01-01	Modena	1859-06-11	+161	modena	__BOSLUK__	m-015653	Modena'nın Sardinya-Piyemonte'ye katılması
+gun-kaymasi	yil-ici	1864-01-01	Çimkent	1864-10-04	+277	hokand	rusya	m-015797	Rus ilerleyişi — Evliyaata ve Çimkent'in kaybı
+gun-kaymasi	yil-ici	1871-01-01	Gulca (Yining)	1871-07-04	+184	qing-hanedani	rusya	m-015967	İli Krizi — Rusya bölgeyi işgal etti
+gun-kaymasi	yil-ici	1871-01-01	Almalık (Almalığ)	1871-07-04	+184	qing-hanedani	rusya	m-015969	Rusya İli (Kulca) bölgesini işgal etti
+gun-kaymasi	yil-ici	1881-01-01	Tunus	1881-05-12	+131	osmanli-vassal	tunus-beyligi-fransiz	m-016213	Fransa 30.000 kişilik kuvvetle Tunus'u istilâya başladı
+gun-kaymasi	yil-ici	1884-01-01	Berber	1884-05-01	+121	osmanli-vassal	mehdi	m-016286	Berber ensar eline geçti; Hartum'un Mısır yolu kesildi
+gun-kaymasi	yil-ici	1915-01-01	Vindhuk (Windhoek)	1915-07-09	+189	alman-guneybati-afrikasi	ingiltere	m-017037	Botha komutasındaki Güney Afrika kuvvetleri Windhoek'i aldı (Mayıs 1915)
+gun-kaymasi	yil-ici	1917-01-01	Kût el-Amâre	1917-03-11	+69	osmanli	ingiltere	m-017178	İngiliz kuvvetleri Kûtülamâre'yi geri aldı (Şubat 1917)
+gun-kaymasi	yil-ici	1920-01-01	Batum	1920-07-07	+188	ingiltere	gurcistan-demokratik-cumhuriyeti	m-017515	İngilizler Batum'u boşalttı, şehre Gürcistan el koydu (Temmuz 1920)
+gun-kaymasi	yil-ici	1920-01-01	Edirne	1920-04-23	+113	osmanli	tbmm-turkiye	m-017510	Doğu Trakya'nın Yunan işgali — Bulgar sınırında fiilî taraf değişti
+gun-kaymasi	yil-ici	1945-01-01	Priştine	1945-11-29	+332	yugoslavya	yugoslavya-federal	m-018405	Geçici hükümet Kosova'nın Yugoslavya'ya iadesini kabul etti
+gun-kaymasi	yil-ici	1955-01-01	Bahâvelpûr	1955-10-14	+286	bahavelpur	pakistan	m-018613	Bahâvelpûr Pencap eyaletine katıldı, nevvâblık sona erdi
+yer-eslemesi	cok	1374-01-01	Köstendil -> Drama,Nevrokop (Gotse Delçev),Petriç	1374-01-01	+0	osmanli-vassal	osmanli	m-008704	Struma ve Mesta vadileri: Köstendil, Petriç, Nevrokop ve Drama'nın katılışı
+yer-eslemesi	cok	1415-03-01	Konya -> Akşehir,Beyşehir,Seydişehir	1415-03-01	+0	karaman	osmanli	m-009300	Konya kuşatması ve Karamanoğulları ile antlaşma — Hamîd-ili, Said-ili, Beyşehir, Seydişehir ve Akşehir geri alındı
+yer-eslemesi	cok	1656-07-13	Çanakkale -> Bozcaada,Limni	1656-07-13	+0	osmanli	venedik	m-012582	Çanakkale bozgunu ve Bozcaada ile Limni'nin kaybı
+yer-eslemesi	cok	1857-09-21	Delhi -> Asîrgarh,Burhânpûr	1857-09-21	+0	babur-imparatorlugu	__BOSLUK__	m-015632	Delhi'nin İngilizlerce geri alınması: Bahadır Şah II teslim oldu, Bâbürlü hükümdarlığı fiilen sona erdi (Bâbürlü toprağı: Asîrgarh, Burhânpûr)
+yer-eslemesi	cok	1913-11-14	Atina -> Selanik,Yanya	1913-11-14	+0	yunanistan	yunanistan	m-016936	Atina Antlaşması — Yunanistan'la barış; Selanik ve Yanya'nın devri, Girit'ten feragatin teyidi
+yer-eslemesi	cok	1918-11-03	Padova -> Trento,Trieste	1918-11-03	+0	avusturya	italya	m-017371	Villa Giusti Mütarekesi — Avusturya-Macaristan silâh bıraktı, Trento ve Trieste İtalya'ya geçti
+yer-eslemesi	tek	-1649-01-01	Uksur (Luksor) -> Avaris (Tell el-Dab'a)	-1649-01-01	+0	(bos)	hiksos-15	m-000269	Mısır ikiye bölündü: Hiksoslar (XV. Hanedan) Avaris'ten Aşağı ve Orta Mısır'ı, Teb'deki XVII. Hanedan Yukarı Mısır'ı yönetti
+yer-eslemesi	tek	-1068-01-01	Uksur (Luksor) -> Tanis (Cane) (Şān al Ḩajar al Qiblīyah)	-1068-01-01	+0	(bos)	misir-21-hanedan	m-000374	Yeni Krallık sona erdi: Ramses XI'in son yıllarında Delta'da Smendes (Tanis), Teb'de Amon başrahibi fiilen bağımsız
+yer-eslemesi	tek	-0608-01-01	Gazze -> Megiddo	-0608-01-01	+0	yeni-asur	(bos)	m-000515	II. Neko Suriye-Filistin'e girdi; Megiddo'da Yosiya'yı yendi ve Fırat'a doğru ilerledi
+yer-eslemesi	tek	-0026-01-16	Hums (Lebde) -> Roma	-0026-01-16	+0	roma-cumhuriyeti	roma-imp	m-001016	Tripolitania: Augustus Principatus’u kurdu, şehirler Roma İmparatorluğu’na (Prinkipat) bağlandı
+yer-eslemesi	tek	0395-01-17	Hums (Lebde) -> Roma	0395-01-17	+0	roma-imp	bati-roma	m-001393	Tripolitania Theodosius’un ölümüyle Batı Roma (Honorius) payına düştü
+yer-eslemesi	tek	0476-09-04	Narbonne -> Roma	0476-09-04	+0	bati-roma	odoakar	m-001538	Gallia Narbonensis: Batı Roma sona erdi (476), şehirler haritada boş (476 sonrası)
+yer-eslemesi	tek	1000-01-01	Estergon -> Macaristan	1000-01-01	+0	macar-prensligi	macaristan	m-004121	I. István taç giyerek Macaristan Hristiyan Krallığı'nı kurdu (1000-1001)
+yer-eslemesi	tek	1030-01-01	Napoli -> Aversa	1030-01-01	+0	(bos)	aversa-kontlugu	m-004371	Napoli Dükü IV. Sergius Aversa'yı Norman Rainulf'a verdi; Güney İtalya'da ilk Norman kontluğu doğdu
+yer-eslemesi	tek	1081-01-01	İznik -> İzmit	1081-01-01	+0	bizans	selcuklu	m-004881	Süleyman Şah ile Aleksios Komnenos barış yaptı: İzmit–İstanbul arasındaki Drakon çayı sınır oldu
+yer-eslemesi	tek	1102-05-22	Tirmiz -> Termez	1102-05-22	+0	__BOSLUK__	buyuk-selcuklu	m-005164	Karahanlı Hârun Tegin Sencer'e esir düşüp idam edildi; Tirmiz (Termez) Büyük Selçuklu elinde kaldı
+yer-eslemesi	tek	1200-05-13	Mekke -> Yenbu	1200-05-13	+0	__BOSLUK__	mekke-serifligi	m-006325	Katâde b. İdrîs Mekke'yi ele geçirdi: Hevâşim emirliği sona erdi, Yenbu' Mekke Şerifliği'ne bağlandı
+yer-eslemesi	tek	1204-01-01	Nîşâbur -> Merv (Mari)	1204-01-01	+0	gurlu	harizmsah	kronoloji_iran_b2.js#1204-01-01#048e5eac64	Hârizmşah Alâeddin Muhammed Nîşâbur, Merv ve Serahs'ı zaptetti
+yer-eslemesi	tek	1204-01-01	Nîşâbur -> Merv (Mari)	1204-01-01	+0	gurlu	harizmsah	m-006406	Alâeddin Muhammed Gurlular'dan Nîşâbur, Merv ve Serahs'ı aldı
+yer-eslemesi	tek	1212-01-01	Argos -> Anabolu (Nauplion)	1212-01-01	+0	(bos)	atina-dukaligi	m-032453	Argos kalesi alındı; Argos ve Anabolu Othon de la Roche'a tımar verildi
+yer-eslemesi	tek	1248-04-26	Fas (Fez) -> Selâ	1248-04-26	+0	muvahhidler	merini	m-007117	Merînîler Fas, Selâ ve Tâze'yi aldı
+yer-eslemesi	tek	1256-01-01	Ermenek -> Karaman	1256-01-01	+0	selcuklu	karaman	m-007239	Karaman Bey, Ermenek-Mut yöresinde beyliğin temelini attı
+yer-eslemesi	tek	1302-08-01	İznik -> Marmaracık	1302-08-01	+0	bizans	osmanli	m-007902	İznik'in ilk kuşatması ve Marmaracık'ın fethi
+yer-eslemesi	tek	1369-01-01	Granada -> Cezîretülhadrâ (Algeciras)	1369-01-01	+0	kastilya	granada	m-008653	Cezîretülhadrâ, Merînî donanması desteğiyle Kastilya'dan geri alındı
+yer-eslemesi	tek	1373-01-01	Tatarpazarcığı -> İhtiman	1373-01-01	+0	bulgar-carligi	osmanli	m-008697	Filibe'nin batısı: Tatarpazarcığı ve İhtiman'ın katılışı
+yer-eslemesi	tek	1390-01-01	Nakşa -> Mikonos	1390-01-01	+0	naksa-dukaligi	venedik	m-008915	Ghisi hanedanının sönmesi: Tinos, Mikonos ve Delos vasiyetle Venedik'e geçti
+yer-eslemesi	tek	1428-01-01	Brescia -> Bergamo	1428-01-01	+0	milano-dukaligi	venedik	m-009438	Brescia ve Bergamo'nun alınması — Terraferma'nın en geniş hâli
+yer-eslemesi	tek	1538-08-04	Diu -> Aden	1538-08-03	-1	tahiri	osmanli	m-011021	Hadım Süleyman Paşa'nın Aden-Diu seferi
+yer-eslemesi	tek	1540-11-01	Mora (Tripoliçe) -> Anabolu (Nauplion)	1540-11-01	+0	venedik	osmanli	m-011058	Anabolu'nun (Nauplion) antlaşmayla devralınması
+yer-eslemesi	tek	1606-01-01	Tiflis -> Gence	1606-01-01	+0	osmanli	safevi	m-012038	Tiflis ve Gence'nin kaybı
+yer-eslemesi	tek	1630-02-16	Olinda -> Recife	1630-02-16	+0	portekiz-brezilyasi	hollanda-brezilyasi	m-012282	Hollandalılar Olinda ve Recife'yi aldı — Hollanda Brezilyası başladı
+yer-eslemesi	tek	1650-01-01	Mombasa -> Maskat	1650-01-01	+0	portekiz	umman	m-012527	Ya'rubî hânedanının Maskat'ı Portekizlilerden alması ve Svahili kıyısının umut kapısı
+yer-eslemesi	tek	1654-01-26	Olinda -> Recife	1654-01-26	+0	hollanda-brezilyasi	portekiz-brezilyasi	m-012562	Recife teslim oldu — Hollanda Brezilyası sona erdi
+yer-eslemesi	tek	1711-07-21	Yaş -> Azak	1711-07-21	+0	rusya	osmanli	m-013195	Prut'ta Osmanlı'ya yenildi, Azak geri verildi
+yer-eslemesi	tek	1740-01-01	Buhara -> Hîve	1740-01-01	+0	hive	afsar	m-013553	Nâdir Şah'ın istilası — Buhara ve Hîve nominal vassal oldu
+yer-eslemesi	tek	1742-06-11	Berlin -> Breslau (Wrocław)	1742-06-11	+0	avusturya	prusya	m-013576	Breslau ön barışı: Silezya Prusya'ya bırakıldı
+yer-eslemesi	tek	1763-01-01	Kabartay (Nalçik) -> Mozdok (Terek boyu)	1763-01-01	+0	(bos)	rusya	m-013744	Rusya'nın Kabartay'da Mozdok Kalesi'ni yapması
+yer-eslemesi	tek	1816-04-14	Münih -> Salzburg	1816-04-14	+0	almanya	avusturya	m-014800	Münih Antlaşması: Salzburg Avusturya'ya döndü
+yer-eslemesi	tek	1826-01-23	Lima (Ciudad de los Reyes) -> Callao	1826-01-23	+0	ispanya	peru-cumhuriyeti	m-014977	Callao'nun teslimi — Peru'da İspanyolların son kalesi düştü
+yer-eslemesi	tek	1849-01-01	Zeyla -> Hudeyde	1849-01-01	+0	yemen-zeydi	osmanli	m-015466	Kıbrıslı Tevfik Paşa seferi ve Zeyla'ın Hudeyde sancağına bağlanması
+yer-eslemesi	tek	1866-10-03	Viyana -> Venedik	1866-10-03	+0	avusturya	italya	m-015856	Viyana Barışı — Venedik'in kaybı
+yer-eslemesi	tek	1920-02-02	Tallinn (Reval) -> Petseri (Peçori)	1920-02-02	+0	sovyet-rusya	estonya	m-017533	Tartu Antlaşması: Sovyet Rusya Estonya'nın bağımsızlığını tanıdı, Petseri Estonya'da kaldı
+yer-eslemesi	tek	1921-06-28	İzmit -> Adapazarı	1921-06-21	-7	yunanistan	tbmm-turkiye	m-017645	İzmit'in kurtuluşu — Adapazarı'nın ardından
+yer-eslemesi	tek	1929-02-11	Roma -> Vatikan	1929-02-11	+0	(bos)	vatikan	m-017836	Laterano Antlaşmaları: İtalya Vatikan Şehri Devleti'nin egemenliğini tanıdı
+yer-eslemesi	tek	1934-05-24	Rio de Janeiro -> Leticia	1934-06-19	+26	__BOSLUK__	kolombiya-cumhuriyeti	m-017924	Rio Protokolü: Peru, Leticia'da Kolombiya egemenliğini tanıdı
+yer-eslemesi	tek	1939-10-10	Moskova -> Vilnius	1939-10-28	+18	sovyet-rusya	litvanya	m-018078	Sovyet-Litvanya paktı: Vilnius Litvanya'ya bırakıldı, Sovyet üsleri kabul edildi
+yer-eslemesi	tek	1940-03-12	Moskova -> Viipuri (Vyborg)	1940-03-12	+0	finlandiya	sovyet-rusya	m-018089	Moskova Barışı: Finlandiya Karelya ve Viipuri'yi Sovyetlere bıraktı
+yer-eslemesi	tek	1941-07-22	İsmail -> Kili	1941-07-01	-21	sovyet-rusya	romanya-kralligi	m-018194	Romanya Güney Besarabya'yı geri aldı — Reni, İsmail, Kili
+yer-eslemesi	tek	1944-09-19	Moskova -> Petsamo (Peçenga)	1944-09-19	+0	finlandiya	sovyet-rusya	m-018376	Moskova Mütarekesi: Petsamo Sovyetlere geçti, Porkkala kiralandı
