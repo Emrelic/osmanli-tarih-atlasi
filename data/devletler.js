@@ -9966,7 +9966,7 @@ window.DEVLETLER = [
   ] },
 { id:"tunus-beyligi-fransiz", ad:"Tunus Beyliği (Fransız Himayesi Dönemi)", tur:"beylik", bolge:"kuzey-afrika",
   f:"1881-05-12", t:"1956-03-20",
-  tabi:[{f:"1881-05-12", t:"1956-03-20", ust:"fransa-cumhuriyet"}],
+  tabi:[{f:"1881-05-12", t:"1956-03-20", ust:"fransa-cumhuriyet", tur:"himaye"}],
   ozet:"Bardo Antlaşması'yla kurulan Fransız himayesi altında, Hüseynî hanedanının beylik unvanını sürdürdüğü dönem; Emîn Bey'in (19. ve son bey) 20 Mart 1956'da bağımsızlığı görmesiyle sona erdi. 🔴 t: ATLASIN PENCERE SONU (1923-10-29) DEĞİL, GERÇEK bitiş tarihi yazıldı (D195, Emre kararı) — künye bu bakımdan PAKET-T'nin 27 kaydıyla AYNI ilkeyi kendi yaratılışında uyguluyor. ⚠️ HARİTA ETKİSİ AYRI BİR İŞ GEREKTİRİYOR: yerlesimler.js'teki Tunus/Kayrevan/Sfaks noktaları bu dönemi hâlâ v:[{statu:vassal}] (Osmanlı tâbi) olarak taşıyor + isg: (geçici işgal) katmanı biniyor; künye yazılması TEK BAŞINA haritayı değiştirmez — v: kaydının s:[{d:tunus-beyligi-fransiz}] olarak değiştirilmesi ve isg:'nin kaldırılması ayrı, bağımlı bir yerleşim-verisi işidir (HAZIRLIK-TUNUS-0911.json).",
   kaynak:"TDV `tunus` (canlı) — \"Emîn Bey ... on dokuzuncu bey sıfatıyla ... 20 Mart 1956'da Tunus bağımsızlığına kavuşurken ... bir geleneği sürdürdü.\" Ardıllık: tunus-ocagi (t:1881-05-12) ile birebir ardıl, boşluk/çakışma yok.",
   kronoloji:[

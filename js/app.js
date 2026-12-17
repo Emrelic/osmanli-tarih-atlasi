@@ -1261,6 +1261,8 @@ function tabiYazisi(id, t) {
   for (var i = 0; i < l.length; i++) {
     if (gunIdx(l[i].f) <= t && t < gunIdx(l[i].t)) {
       if (l[i].yazi) return l[i].yazi;
+      if (l[i].tur === "himaye")
+        return devletAdi(l[i].ust).replace(/\s*\(.*\)\s*$/, "") + " himayesinde";
       return tabiUstEki(devletAdi(l[i].ust).replace(/\s*\(.*\)\s*$/, "")) + " tâbi";
     }
   }
@@ -1281,12 +1283,84 @@ function tabiGovdeRengi(id, t, asil) {
   var l = _TABI_IX[id];
   for (var i = 0; i < l.length; i++) {
     if (gunIdx(l[i].f) <= t && t < gunIdx(l[i].t)) {
+      // HİMAYE (Emre, 17 Aralık 2026): iç renk yerel devletin KENDİ rengi kalır;
+      // süzeren "himaye-hat" dış çizgisiyle gösterilir (aşağıda).
+      if (l[i].tur === "himaye") return asil;
       var ust = l[i].ust, r = _DEVLET_RENK[ust];
       if (!r) { var d = _cDevletIx()[ust]; r = d && d.harita && _DEVLET_RENK[d.harita]; }
       return r ? acikTon(r) : asil;
     }
   }
   return asil;
+}
+
+// ── HİMAYE DIŞ HATTI (Emre, 17 Aralık 2026) ─────────────────────────────
+// Künyesinde tabi:[{…, ust, tur:"himaye"}] olan yerel devlet kendi renginde
+// boyanır; süzerenin toprağı ile birleşiminin DIŞ kenarı süzerenin rengiyle
+// kalın çizilir. Yalnız TARAYICI çizimi: motor, d_sinirlar, A-F sınıfları ve
+// duvarlar bundan habersizdir. Geometri devlet-kenar verisinden (A ∪ dolgu) gelir.
+// Birleşimin yalnız himaye toprağına DEĞEN parçaları çizilir: Tunus himayesi
+// Fransa anakarasını çerçevelemesin.
+var _himayeImza = "", _himayeListe = null, _himayeGun = null;
+function _himayeler(t) {
+  if (!_himayeListe) {
+    _himayeListe = [];
+    (window.DEVLETLER || []).forEach(function (d) {
+      (d && d.tabi || []).forEach(function (x) {
+        if (x.tur === "himaye" && x.ust)
+          _himayeListe.push({ id: d.id, ust: x.ust, fi: gunIdx(x.f), ti: gunIdx(x.t) });
+      });
+    });
+  }
+  return _himayeListe.filter(function (h) { return h.fi <= t && t < h.ti; });
+}
+function _noktaHalkada(p, r) {
+  var ic = false;
+  for (var i = 0, j = r.length - 1; i < r.length; j = i++)
+    if ((r[i][1] > p[1]) !== (r[j][1] > p[1]) &&
+        p[0] < (r[j][0] - r[i][0]) * (p[1] - r[i][1]) / (r[j][1] - r[i][1]) + r[i][0]) ic = !ic;
+  return ic;
+}
+// Poligon, yerel gövdenin köşelerinden birini içeriyor mu (seyrek örnek).
+function _himayeDegiyor(poli, yerel) {
+  return yerel.some(function (mp) {
+    return mp.some(function (y) {
+      return y[0].some(function (n, i) { return i % 7 === 0 && _noktaHalkada(n, poli[0]); });
+    });
+  });
+}
+function himayeHatGuncelle(veri) {
+  var kaynak = harita.getSource("himaye-hat");
+  if (!kaynak || !window.polygonClipping || _himayeGun === null) return;
+  var govde = {};
+  veri.features.forEach(function (f) {
+    var id = f.properties && f.properties.id;
+    if (id) govde[id] = (govde[id] || []).concat(_kenarMP(f.geometry));
+  });
+  var gruplar = {};
+  _himayeler(_himayeGun).forEach(function (h) {
+    if (govde[h.id] && govde[h.id].length) (gruplar[h.ust] = gruplar[h.ust] || []).push(h.id);
+  });
+  var imza = Object.keys(gruplar).map(function (u) {
+    return u + ":" + [u].concat(gruplar[u]).map(function (id) {
+      return id + "/" + _kenarImza(govde[id] || []); }).join(",");
+  }).join(";");
+  if (imza === _himayeImza) return;
+  _himayeImza = imza;
+  var fs = Object.keys(gruplar).map(function (ust) {
+    var yerel = gruplar[ust].map(function (id) { return govde[id]; });
+    var parcalar = yerel.concat(govde[ust] && govde[ust].length ? [govde[ust]] : []);
+    var birlesim = _kenarBirlestir(parcalar)
+      .filter(function (poli) { return _himayeDegiyor(poli, yerel); })
+      .map(function (p) {
+        return p.filter(function (r, i) { return i === 0 || _kenarEnKm(r) >= 20; });
+      });
+    var ix = _cDevletIx()[ust];
+    var r = _DEVLET_RENK[ust] || (ix && ix.harita && _DEVLET_RENK[ix.harita]) || "#333333";
+    return { type: "Feature", properties: { id: ust, renk: koyuTon(r, 0.35) },
+             geometry: { type: "MultiPolygon", coordinates: birlesim } };
+  });
+  kaynak.setData({ type: "FeatureCollection", features: fs });
 }
 
 // 🔴 POSTIT #112 — iki devletin gövdesi AYNI toprağı örtmesin. Motor çıktısında
@@ -1434,6 +1508,7 @@ function devletGuncelle(t) {
   // hâl (henüz kurulmadı / Fetret) aynı imzayı üretirdi.
   imza += "|dn:" + (typeof aktifDonem === "undefined" ? "?" : aktifDonem);
   imza += "|r:" + rotusImza(t);           // P84-ROTUS — rötuş kümesi değişince yeniden çiz
+  _himayeGun = t;
   if (imza === devletImza) return;
   devletImza = imza;
   // Kaynağa yazılan SON hâl (tâbi tonu + çakışma giderme + rötuş): d_katman yaslaması bunu taban alır.
@@ -1594,6 +1669,7 @@ function kenarHesapla() {
              _kenarImza(_kenarMP(f.geometry));
     }).join(";");
     if (kaynak._kenarImza !== imza) { kaynak._kenarImza = imza; kaynak.setData(v); }
+    if (ad === "devlet") himayeHatGuncelle(v);
   }
 }
 // Dolgu kutusu açılıp kapanınca kenar da değişir (`setLayoutProperty` → styledata).
@@ -3055,6 +3131,12 @@ harita.on("load", function () {
   // örtünce dışarıda kalan kısım bir dış çerçeve gibi görünür; iç sınırlar
   // dolgunun altında kaldığı için silinir. Union'ın görsel karşılığı budur ve
   // 442 dönem için ek geometri üretmeye gerek kalmaz.
+  harita.addSource("himaye-hat", agirKaynak());
+  harita.addLayer({ id: "himaye-hat", type: "line", source: "himaye-hat",
+    layout: { "line-cap": "round", "line-join": "round" },
+    paint: { "line-color": ["get", "renk"], "line-opacity": 1,
+      "line-width": ["interpolate", ["linear"], ["zoom"], 3, 3, 6, 5, 9, 7] } });
+
   harita.addSource("imparatorluk", agirKaynak());
   harita.addSource("imparatorluk-kenar", agirKaynak());
   kenarBagla("imparatorluk");
