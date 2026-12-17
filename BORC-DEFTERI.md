@@ -87,6 +87,10 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 | A-PI226-1217 | 17.12 | HAVVA post-it #226 | **MÖ İtalya'nın Roma Krallığı'na boyanması (dolgu deniz kuralı)** | Emre 17.12: b. Sebep ölçüldü: MÖ 753'te Roma gövdesi 12.088 km², dolgu 131.360 km² (dolgu.py deniz kuralı: iki deniz arası 403 km'den dar kara). Düzeltme: dal postit-226, MÖ kesitlerinde yarıçap 50 km, eşik 10 km²; sınamada Roma dolgusu 192 km², MS kesiti aynı. Emre 17.12 22:22: deniz kuralı HER TARİHTE 100 km (dal postit-226b a91a820c2; ham talep MS 100 -%49, 800 -%65, 1700 -%35, Osmanlı hariç; kapanış önbelleği geçersiz, ilk koşuda dolgu baştan). Emre 17.12 22:30: 100 km AYARLANABİLİR, görünüm yayında beğenilmezse 50 ya da 200 km denenecek (MOTOR_DOLGU_DENIZ_YARICAP_KM = şerit genişliğinin yarısı: 25 / 50 / 100; MÖ ayrıca MOTOR_DOLGU_MO_YARICAP_KM=50 ile sınırlı). AÇIK: koşu + yayın, sonra görünüm Emre ile bakılacak; Osmanlı dahil ve paylaşım sonrası etki ölçülmedi; sahipsiz kalan İtalya için yerleşim/sahiplik verisi ayrı iş. | AÇIK — KASA/koşu |
 | A-ROMA-1217-1 | 17.12 | MACAIR 17 ARALIK (Roma parçaları) | **Roma parçaları bulguları veriye işlensin mi** | Yanya/Arta/Argos/Teselya/Mistra haritası, 64 bağlanmayan Bizans maddesi, serbest metin `taraflar`, eksik hükümdar maddeleri, Allia ve Sabis yılı. Cevap gelene kadar veri değiştirilmedi. | Açık |
 
+- **B-GECE-1218-246** (HAVVA post-it #246): MÖ 100 km dolgu sınırı için Emre kararı (post-it'te a/b). Yapılmadı (motor işi, `arac/dolgu.py`): sürtünmeli paylaşım, eksklav yol koridoru, geniş girinti dolgusu.
+- **B-GECE-1218-218** (HAVVA post-it #218): motor devlet sınırını bilmiyor, noktasız boşluk komşu peteğe geçiyor (1923 G. Almanya). Karar: a) üretim öncesi tarama (oturumun önerisi) / b) motora sınır kuralı. Gece motora dokunulmadı.
+- **B-GECE-1218-244** (HAVVA post-it #244): 2000 ABD–Meksika sınırında ~0,05° şerit gövdeler; üreten adım bulunmadı, D yaslaması temizliyor mu doğrulanmadı. Karar: a) ayrı Opus motor işi (öneri) / b) beklet.
+
 ## B. KAYNAK / ERİŞİM ENGELİ (bulunamadı · okunamadı · paywall · şifre · hata)
 
 | No | Tarih | Oturum | Kaynak/konu | Sebep | Etkilenen kayıtlar | Durum |
@@ -283,6 +287,11 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 | C-KASA-1209b | 09.12 | KASA 9 ARALIK (MACAIR 9 iletisi) | **EMRELIC tarih çelişkileri hakem bekliyor** | Bagration 22/23 Haz · Montfort 20/30 Oca · III. Henry ölümü 10/16 Kas · Evesham 3/4 Ağu · Cade 16/21 Tem · Mstislav Kiev 1132 · Tver 12/15 Eyl vb. Tam liste ve kaynaklar: koordinasyon dalı EMRELIC.md. (Kural 3b gereği ayrıntı CELISKI-DEFTERI.md'ye de taşınmalı.) | hakemli karar (ikinci bağımsız kaynak) | AÇIK |
 | B-DEVLETSIZ-1217-C1 | 17.12 | devletsiz-bağla oturumu | **99 madde devletsiz kaldı** (güncel main üstünde 3.535'ten) | künye penceresi dışında 36 · künye yok/belirsiz 50 · sahipsiz aralık maddesi 7 · yalnız-osmanli (ana listede eşi var) 3. main'de sonradan gelen eşlenmemiş 3. Satır satır: `denetim/DEVLETSIZ-KALAN-1217.tsv`; yeniden ölçüm `node arac/devletsiz_olc.js`. Künye yok/pencere için künye açma ya da künye gününü kaynakla düzeltme gerekir (körlemesine bağlanmadı) | künye oturumu | Açık |
 | B-DEVLETSIZ-1217-C2 | 17.12 | devletsiz-bağla oturumu | **1.706 maddenin devlet eşlemesi alt ajan (Sonnet) yargısı; kaynaktan teyit edilmedi** | Betikle yalnız kimlik + künye penceresi doğrulandı. Gezgin güzergâhlarında geçilen toprağın o günkü devleti yazıldı. Sonraki `toprak:true/false` oturumu yanlış eşleme görürse düzeltir. İran Çobanlıları künyesi yok; ilgili maddeler ilhanli/incu/altinorda'ya bağlandı | sonraki oturum | Açık |
+
+- **B-GECE-1218-239** (HAVVA post-it #239): Basel–Mulhouse 24.07.1923 sınır bozukluğu araştırılmadı; oturum `/model opus` bekliyordu. Başka Opus bekleyen pencereler olabilir (sayılmadı).
+- **B-GECE-1218-250** (HAVVA post-it #250): Mısır–Libya boyası sınıra dayanmıyor (2000), araştırılmamıştı; Opus alt ajanla yürütmesi istendi, sonucu ölçülmedi. #249 ile ortak kök olabilir (ölçülmedi). Koşu 1218 sonrası haritada bak.
+- **B-GECE-1218-234** (HAVVA post-it #234): dal `postit-234` @d09ab87a2 KASA kuyruğunda, denetle/damga koşmadı. Soluk ince izler ölçülmedi; düzeltme başka tarih/bölgede denenmedi.
+- **B-GECE-1218-248** (HAVVA post-it #248): Aricia -0504'te başlıyor, harita -0500 diliminde değişiyor; incelenmedi. Koşu sonrası -0534..-0500 ölçülecek. Dal `postit-248` @f98476850.
 
 ## D. HATA VEREN · YAPILAMAYAN · ŞÜPHELİ/TEYİTSİZ
 
