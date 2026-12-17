@@ -423,3 +423,5 @@ Bulut oturumunda WebFetch/curl islamansiklopedisi.org.tr, archive.org, dergipark
 - mac-hakem-1216 KASA ya verilip yayınlansın mı?
 - Girişler: EMRELIC Cambridge+Brill; HAVVA Brill+MUSE+OUP.
 - Post-it #235 (2000 Kanada-ABD boşluğu) sahipsiz.
+- KARAR (Emre 17.12): kosu 22:00 de yeniden degerlendirilip baslatilacak (gece kosabilir).
+- #216: Yugoslavya siniri parcalarinin ayni-lisans (geoBoundaries) kosullu verisi sitede kalsin mi? (Emre cevabi bekliyor; not oturumu onerisi: kalsin)
