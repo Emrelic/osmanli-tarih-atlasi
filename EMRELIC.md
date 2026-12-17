@@ -1,11 +1,11 @@
-# EMRELIC raporu — 17.12 22:26 — EMRELIC 17 ARALIK-YENİ (son rapor)
+# EMRELIC raporu — 18.12 gece — EMRELIC gece vardiyası
 ## Yapılan (origin'de)
-emrelic-toprak-1217-2 @6eb8c8388 (KASA sırada) · worktree-emrelic-hat-eksik-1217 @404f2812b (13 + 10 hat; UMIT 1217 ile çakışma 0)
+emrelic-hat-1218 @2de77caee (6 hat) · postit-268 @06dfdfb8e (Fas-Cezayir; nota cevap yazıldı) · emrelic-toprak-1218 @db4db7400 (20148 toprak etiketi, 450 boş; denetle 0)
 ## Yapılmakta / yarım
-Yok. Ölçüm (*1216/*1217 yerel dalları): itilmemiş commit kalmadı. emrelic-hat-ters-1216-3 @6a94a2bd1 (denetim notu; Maucatar/Strandja) Emre onayıyla origin'e emrelic-hat-ters-1216-3b olarak itildi.
+#269-#279 alınmadı, sahipsiz. 11'inde hat kaydı var; canlıda renklerin hatta yaslanması dakikalar sürüyor (#276'da 6+ dk'da bitmedi, sekme dondu). Yalnız #276 görüldü. Sahip: açılacak uygulama oturumu; bitiş: yaslama makul sürede bitiyor ve notlar tek tek bakıldı.
 ## Yapılacak
-Toprak etiketini veriye işleme (sonraya) · borç B-EMRELIC-1217-4/7-14 · parti 3 yok (kalan tek satırlar özel geometri ister; tek tek sınanmadı) · post-it HAVVA'da
+js/d_katman.js yaslama hızı · borç B-EMRELIC-1218-1 (Kamboçya-Vietnam, Etiyopya-Sudan, Fildişi-Gine)
 ## Emre'den beklenen
 #229 a/b · Cambridge/Brill girişi
 ## Ölçülemeyen
-Haftalık kullanım; öteki makinelerin mesajları okuduğu; 1216/1217 dışı eski dallar/worktree'ler.
+Haftalık kullanım; hat dalları için denetle ve tarayıcı bakışı; mesajların okunduğu.
