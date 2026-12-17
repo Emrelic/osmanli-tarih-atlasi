@@ -590,7 +590,7 @@ window.EKOKUMA_SAVAS1700 = [
  "olay": [
   "1821-01-01|İran"
  ],
- "kaynak": "TDV: iran (Osmanlı-İran münasebetleri bölümü) · Aziz Tekdemir, “XIX. Yüzyılın İlk Çeyreğinde Osmanlı-İran İhtilafları ve 1821-1823 Savaşı”, Karadeniz Uluslararası Bilimsel Dergi 4 (2009) (yalnız özeti okundu) · Eralp Yaşar Azap, “I. Erzurum Antlaşması Metninde Yapılan Tahrifat ve Antlaşmanın Uygulanmasında Yarattığı Sorunlar”, Tarih Dergisi 77 (2022/2), s. 213-257, DOI 10.26650/iutd.1086380 (https://dergipark.org.tr/tr/download/article-file/2303983)",
+ "kaynak": "TDV: iran (Osmanlı-İran münasebetleri bölümü) · Aziz Tekdemir, “XIX. Yüzyılın İlk Çeyreğinde Osmanlı-İran İhtilafları ve 1821-1823 Savaşı”, Karadeniz Uluslararası Bilimsel Dergi 4 (2009) (yalnız özeti okundu) · Eralp Yaşar Azap, “I. Erzurum Antlaşması Metninde Yapılan Tahrifat ve Antlaşmanın Uygulanmasında Yarattığı Sorunlar”, Tarih Dergisi 77 (2022/2), s. 213-257, DOI 10.26650/iutd.1086380 (https://dergipark.org.tr/tr/download/article-file/2303983)", "teyit": "TDV iran tam metin okundu (Chrome, 16.12): UYUSUR - Abbas Mirza Kars ve Bayazit'i aldi, Erzurum kusatildi, Erzurum Antlasmasi isgal edilen yerlerin geri verilmesi. Okunmadi: Yunan isyani baglami; kartin Dergipark makaleleri.",
  "gorsel": null,
  "gorsel_kaynak": "aranmadı",
  "ic_not": "TDV iran 200, 100k-200k karakter aralığında pasaj okundu (bölüm yazarı WebFetch özetinde görünmedi). TDV abbas-mirza 200 (savaş yok). TDV erzurum-antlasmalari = arama sayfası (ölü slug). Azap PDF 200 (pypdf), s. 217 giriş + dipnot 5-6 okundu. Tekdemir 2009 (Karadeniz dergisi) PDF metin vermedi (taranmış). TARIH-CELISKI: madde t=1821-01-01; TDV 1821 sonbaharı, Azap Eylül 1820 — 1 Ocak 1821 iki kaynağa da uymuyor. | K6 kısmî teyit (çift teyit DEĞİL): Uluerler, Fırat Üniv. Sosyal Bilimler Dergisi 22/2 (2012) s.314-315 — İran Eylül 1821de savaşı açtı, Abbas Mirza komutada, 1822 baharında İran üstünlüğü, İran ordusunda kolera ile geri çekilme, Erzurum Antlaşması 28 Temmuz 1823. FARK: Azap Eylül 1820 diyor; Uluerler TDV gibi 1821; Bayezid/Kars/Rauf Paşa/Bağdat cephesi metinde yok."
@@ -1077,7 +1077,7 @@ window.EKOKUMA_SAVAS1700 = [
 
 {
  "id": "savas-meyselun-1920",
- "teyit": "DUZELTME 16.12 (kismi sonrasi): ultimatom (14 Temmuz), Faysal kabulu (20 Temmuz) ve telgrafin 21 Temmuz ulasmasi cumleleri TDV hasimiler/faysal-i maddelerinde bulunmadi; kaynagi olan Aslan (DergiPark 3396011) makalesine baglandi ('Aslan a gore'). Yeni bilgi eklenmedi.",
+ "teyit": "DUZELTME 16.12 (kismi sonrasi): ultimatom (14 Temmuz), Faysal kabulu (20 Temmuz) ve telgrafin 21 Temmuz ulasmasi cumleleri TDV hasimiler/faysal-i maddelerinde bulunmadi; kaynagi olan Aslan (DergiPark 3396011) makalesine baglandi ('Aslan a gore'). Yeni bilgi eklenmedi.TDV hasimiler--hasan + suriye + faysal-i + sati-el-husri tam metin okundu (Chrome, 16.12): KISMI - 24 Temmuz 1920 Meyselun savasi, Fransizlarin Suriyelileri yenmesi ve ardindan Sam'in isgali TDV'de dogrulandi; 'Faysal ultimatomu kabul etmisti ama telgraf gec ulasti' ve 'birkac saat suren direnis' cumleleri bu TDV maddelerinde bulunamadi (kart bunlari Aslan makalesine (Dergipark) dayandiriyor; o makale okunmadi). Kart metni DEGISTIRILMEDI; Aslan makalesi okunana kadar bu iki cumle teyitsiz.",
  "tur": "savas-hikayesi",
  "baslik": "Han Meyselûn Muharebesi (24 Temmuz 1920)",
  "kisa": "Aslan’a göre Faysal ültimatomu kabul etmişti ama telgraf geç ulaştı; Şam yolundaki bir han önünde birkaç saat süren direniş, Arap krallığının sonu oldu.",

@@ -236,7 +236,7 @@ window.EKOKUMA_TARTISMA = [
   kesinlik:"tartismali",
   zincir:[],
   olay:["1921-02-21|Rıza Han","1923-10-28|Ahmed Şah"],
-  kaynak:"TDV: riza-sah-pehlevi · TDV: kacarlar · Hossein Hassanpashaei, 'İran-Fars Milli Kimliğinin Oluşumu ve Türk Sorunu: 1800-1940', Bölgesel Araştırmalar Dergisi 6/1 (2022), s. 209-252 · Ali Asgar Begdili, Sepide Afşâr Rızaî, Mehdî Golcân, Alîrızâ Alîsufî, 'Rızâ Şah ve İran'da Milli Tarih Yazımı Projesi' (çev. Zühre Nur Celep), Genel Türk Tarihi Araştırmaları Dergisi 4/8 (2022), s. 1009-1026",
+  kaynak:"TDV: riza-sah-pehlevi · TDV: kacarlar · Hossein Hassanpashaei, 'İran-Fars Milli Kimliğinin Oluşumu ve Türk Sorunu: 1800-1940', Bölgesel Araştırmalar Dergisi 6/1 (2022), s. 209-252 · Ali Asgar Begdili, Sepide Afşâr Rızaî, Mehdî Golcân, Alîrızâ Alîsufî, 'Rızâ Şah ve İran'da Milli Tarih Yazımı Projesi' (çev. Zühre Nur Celep), Genel Türk Tarihi Araştırmaları Dergisi 4/8 (2022), s. 1009-1026", teyit: "UYUSUR (TDV kismi) - TDV riza-sah-pehlevi (Alasht, 1891 Kazak, 1921, ~2.500, savas bakani, 1923, 12 Aralik 1925, cumhuriyet) ve kacarlar (1796, 1925, Turkmen, Aga Muhammed, imtiyaz, Fransiz/Avusturya heyetleri, daimi ordu bolumu) okundu (Chrome, 16.12). 'Duzenli ordu kuramadi' cumlesinin birebir karsiligi aranmadi. Hassanpashaei ve Begdili makaleleri okunmadi.",
   ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, Rıza Han'ın 21 Şubat 1921 darbesi ve 12 Aralık 1925 şah ilanı): TDV riza-sah-pehlevi + kacarlar + Karabalık, Tarih ve Gelecek 11/3 (2025) ss. 467-489 + Karadeniz, Uluslararası Sosyal Araştırmalar Dergisi 6/27 (2013). Karadeniz 22 Şubat 1921 tarihli İngiliz elçi raporuna dayanır; Farslaştırma/İranşovenizm yorumları ve 28 Ekim 1923 Ahmed Şah olayı teyit edilmedi." }
 
 ];
