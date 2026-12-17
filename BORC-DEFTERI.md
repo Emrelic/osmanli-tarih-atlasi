@@ -182,6 +182,7 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 | B-MAC-1216-HATAVR-1 | 16.12 | MAC (alt ajan) | **Avrupa/Balkan sınır hatları: kaynağı okunamayan 9 hat yazılmadı** | Liste: `denetim/HAT-AVRUPA-KAYNAKSIZ-1216.tsv` (dal `mac-hat-avrupa-1216`). TDV ve vle.lt WebFetch 403; ehne zaman aşımı; uc3m 403; tesisenred DNS. Bağlanan kayıtların bir kısmı ansiklopedi/antlaşma metnine dayanır, hattın bugünkü sınırla örtüşmesi ölçülmedi. | okunabilir akademik kaynak | Açık |
 | B-ROMA-1217-1 | 17.12 | MACAIR 17 ARALIK (Roma parçaları oturumu) | **TDV mankup ve kefe maddeleri okunamadı (403)** | curl ve gömülü tarayıcıda Cloudflare engeli. Kefe/Theodoro ayrımı yalnız atlas verisi ve web arama özetiyle görüldü; akademik kaynak okunmadı. | erişim | Açık |
 | B-ROMA-1217-2 | 17.12 | MACAIR 17 ARALIK (Roma parçaları oturumu) | **Roma Cumhuriyeti teyidinde okunmayanlar** | Cambridge Ancient History, Broughton MRR, Caesar BG 2, Appianos (Naulochus). Sabis 57 yalnız Livius.org; Licinius-Sextius yılı (367) okunan Liv. 6.42 metninde yok. | kaynak | Açık |
+| B-ROMA-1217-3 | 17.12 | MACAIR 17 ARALIK (Roma parçaları) | **De Imperatoribus Romanis açılamadı (sertifika süresi dolmuş)** | İmparatorluk cülus günleri Livius.org ve Suetonius/Dio neşirlerinden; veri yazmadan önce hakemli ikinci kaynak gerekir. | kaynak | Açık |
 
 ## C. YARIM KALAN · ERTELENEN · SIRASI GELMEYEN İŞ
 
