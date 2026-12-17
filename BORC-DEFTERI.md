@@ -1364,8 +1364,8 @@ Bulut oturumunda WebFetch/curl islamansiklopedisi.org.tr, archive.org, dergipark
 |---|---|---|---|---|
 | A-HIMAYE-1217-1 | 17.12 | **Emre onayı: iki görünüm** | (a) süzeren için kapsayıcı kalın dış hat (Tunus); (b) yerel devleti bölen renkli hat (Kazembe, Ruanda). Görüntüler denetim/HIMAYE-HAT-1217/. Onaydan önce yaygınlaştırma yok. | ONAYLANDI 17.12 (koordinatör ekranında Emre: «tamam görünüm bu şekilde olsun», aktarım; itme onayı değil) |
 | A-HIMAYE-1217-2 | 17.12 | **Dalın itilmesi** | himaye-hat-1217 yalnız yerelde; itme onayı Emre'den o oturumda istendi (CLAUDE.md ④). | AÇIK |
-| C-HIMAYE-1217-1 | 17.12 | Sınanmadı | denetle, denetle_yayin, paketle topla koşturulmadı; paylasim_hatlari.js paket dışı ayrı script. Telefon görünümü ve lejant açıklaması yok. | AÇIK |
-| C-HIMAYE-1217-2 | 17.12 | Yaygınlaştırma | Kuveyt, Katar, Şan künyelerine tur:"himaye"; EMRELIC'in 11 Kongo hattı (geometri depoda yok). | ONAYA BAĞLI |
+| C-HIMAYE-1217-1 | 17.12 | Sınanmadı | denetle, denetle_yayin, paketle topla koşturulmadı; paylasim_hatlari.js paket dışı ayrı script. (Lejant ve telefon görünümü sonradan yapıldı.) | AÇIK |
+| C-HIMAYE-1217-2 | 17.12 | Yaygınlaştırma | Kuveyt, Katar yapıldı (C-HIMAYE-1217-3); Şan B-HIMAYE-1217-4'te. EMRELIC'in kalan Kongo hatları eklenmedi (geometri depoda yok). | AÇIK |
 | B-HIMAYE-1217-1 | 17.12 | Okunmayan kaynak | Hertslet II No.145/149/163 bu oturumda okunmadı (EMRELIC okudu). Luapula geometrisi Natural Earth vekili. | AÇIK |
 | B-HIMAYE-1217-2 | 17.12 | TDV «Sevr Antlaşması» okunmadı | islamansiklopedisi.org.tr/sevr-antlasmasi 403 / Cloudflare engeli (WebFetch ve yerleşik tarayıcı). Helmreich, Montgomery 1972, YÖK tezleri denenmedi; BAILII 403. | AÇIK |
 
