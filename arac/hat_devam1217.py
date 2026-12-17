@@ -5,10 +5,13 @@ Geometri hat_kesit1217 ile ayni (veri-kaynak/d_bugunku_sinirlar.geojson, Natural
 koordinat cizilmez. Girdi: arac/hat_devam1217_spec.json
   [{kok, cift, sinif_not, ref: [boylam, enlem] (donemin ILK tarafinda kalan nokta),
     donemler: [[a, b, f, t|null]], kaynak: [{ad, url, yer, not, okuma}]}]
-Kosum: py arac/hat_devam1217.py
+Kosum: py arac/hat_devam1217.py [ek]   (ek="b": ikinci parti, ayri spec ve data dosyasi)
 """
 import json
 import os
+import sys
+
+EK = sys.argv[1] if len(sys.argv) > 1 else ""
 
 from hat_kesit1217 import KOK, _oku, km, kunyeler, modern, yan
 
@@ -17,7 +20,7 @@ def main():
     sinir = _oku("veri-kaynak", "d_bugunku_sinirlar.geojson")["features"]
     ids = kunyeler()
     kayit = []
-    for s in _oku("arac", "hat_devam1217_spec.json"):
+    for s in _oku("arac", "hat_devam1217%s_spec.json" % EK):
         h = [[round(p[0], 4), round(p[1], 4)] for p in modern(sinir, s["cift"], s.get("parca_no") or 1)]
         dayanak = [{k: x.get(k, "") for k in ("ad", "url", "yer", "not")} for x in s["kaynak"]]
         for a, b, f, t in s["donemler"]:
@@ -36,10 +39,10 @@ def main():
             })
     assert len({k["id"] for k in kayit}) == len(kayit)
     govde = ",\n".join(json.dumps(k, ensure_ascii=False, separators=(",", ":")) for k in kayit)
-    with open(os.path.join(KOK, "data", "d_sinirlar_devam1217.js"), "w", encoding="utf-8", newline="\n") as fh:
-        fh.write("// data/d_sinirlar_devam1217.js - HAT-EKSIK devam hatlari (17.12.2026)\n"
-                 "// Üretici: arac/hat_devam1217.py - ELLE DÜZENLEME, yeniden üret.\n"
-                 "window.D_SINIRLAR_DEVAM1217 = [\n" + govde + "\n];\n")
+    with open(os.path.join(KOK, "data", "d_sinirlar_devam1217%s.js" % EK), "w", encoding="utf-8", newline="\n") as fh:
+        fh.write("// data/d_sinirlar_devam1217%s.js - HAT-EKSIK devam hatlari (17.12.2026)\n" % EK
+                 + "// Üretici: arac/hat_devam1217.py - ELLE DÜZENLEME, yeniden üret.\n"
+                 + "window.D_SINIRLAR_DEVAM1217%s = [\n" % EK.upper() + govde + "\n];\n")
     print(len(kayit), "kayit")
 
 

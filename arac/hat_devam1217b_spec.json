@@ -1,0 +1,293 @@
+[
+ {
+  "kok": "h17-tr-gurcistan",
+  "cift": "GEO-TUR",
+  "parca_no": 1,
+  "ref": [
+   42.8,
+   41.2
+  ],
+  "sinif_not": "Kars md. 4 hattı Sovyet döneminde sürdü; 1973 yeniden sınırlandırmasının metre ölçeğindeki etkisi ölçülmedi. Başlangıç günü cumhuriyetin ilanı (hat daha eski).",
+  "donemler": [
+   [
+    "turkiye-cumhuriyeti",
+    "sovyet-rusya",
+    "1923-10-29",
+    "1981-01-01"
+   ]
+  ],
+  "kaynak": [
+   {
+    "ad": "MJP (Univ. de Perpignan), Kars Antlaşması 13.10.1921",
+    "url": "https://mjp.univ-perp.fr/traites/1921kars.htm",
+    "yer": "md. 4",
+    "not": "Sarp, eski Ardahan-Kars sancak sınırları, Arpaçay ve Aras talveği.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "journals.ysu.am, 1973 yeniden sınırlandırma belgeleri (Ermenice makale)",
+    "url": "https://journals.ysu.am/index.php/hist-cult/article/download/9111/8953/22779",
+    "yer": "s. 109 ve sonuç",
+    "not": "29.12.1973 belgeleri Kars sınırının dokunulmazlığını yeniden onayladı.",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "h17-tr-ermenistan",
+  "cift": "ARM-TUR",
+  "parca_no": 1,
+  "ref": [
+   43.4,
+   40.3
+  ],
+  "sinif_not": "Kars md. 4 hattı Sovyet döneminde sürdü; 1973 yeniden sınırlandırmasının metre ölçeğindeki etkisi ölçülmedi. Başlangıç günü cumhuriyetin ilanı (hat daha eski).",
+  "donemler": [
+   [
+    "turkiye-cumhuriyeti",
+    "sovyet-rusya",
+    "1923-10-29",
+    "1981-01-01"
+   ]
+  ],
+  "kaynak": [
+   {
+    "ad": "MJP (Univ. de Perpignan), Kars Antlaşması 13.10.1921",
+    "url": "https://mjp.univ-perp.fr/traites/1921kars.htm",
+    "yer": "md. 4",
+    "not": "Sarp, eski Ardahan-Kars sancak sınırları, Arpaçay ve Aras talveği.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "journals.ysu.am, 1973 yeniden sınırlandırma belgeleri (Ermenice makale)",
+    "url": "https://journals.ysu.am/index.php/hist-cult/article/download/9111/8953/22779",
+    "yer": "s. 109 ve sonuç",
+    "not": "29.12.1973 belgeleri Kars sınırının dokunulmazlığını yeniden onayladı.",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "h17-tr-nahcivan",
+  "cift": "AZE-TUR",
+  "parca_no": 1,
+  "ref": [
+   44.55,
+   39.7
+  ],
+  "sinif_not": "Kars md. 4 hattı Sovyet döneminde sürdü; 1973 yeniden sınırlandırmasının metre ölçeğindeki etkisi ölçülmedi. Başlangıç günü cumhuriyetin ilanı (hat daha eski).",
+  "donemler": [
+   [
+    "turkiye-cumhuriyeti",
+    "sovyet-rusya",
+    "1923-10-29",
+    "1981-01-01"
+   ]
+  ],
+  "kaynak": [
+   {
+    "ad": "MJP (Univ. de Perpignan), Kars Antlaşması 13.10.1921",
+    "url": "https://mjp.univ-perp.fr/traites/1921kars.htm",
+    "yer": "md. 4",
+    "not": "Sarp, eski Ardahan-Kars sancak sınırları, Arpaçay ve Aras talveği.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "journals.ysu.am, 1973 yeniden sınırlandırma belgeleri (Ermenice makale)",
+    "url": "https://journals.ysu.am/index.php/hist-cult/article/download/9111/8953/22779",
+    "yer": "s. 109 ve sonuç",
+    "not": "29.12.1973 belgeleri Kars sınırının dokunulmazlığını yeniden onayladı.",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "h17-cekoslovakya-polonya-cek",
+  "cift": "CZE-POL",
+  "parca_no": 1,
+  "ref": [
+   16.9,
+   49.9
+  ],
+  "sinif_not": "1958 kesin sınır antlaşması hattı.",
+  "donemler": [
+   [
+    "cekoslovakya",
+    "polonya-halk",
+    "1959-02-14",
+    "1981-01-01"
+   ]
+  ],
+  "kaynak": [
+   {
+    "ad": "Zbierka zákonov 1959, č. 23 (Slov-Lex)",
+    "url": "https://static.slov-lex.sk/pdf/SK/ZZ/1959/23/ZZ_1959_23_19590707.pdf",
+    "yer": "s. 1, md. 4",
+    "not": "13.6.1958 antlaşması 14.2.1959'da yürürlükte.",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "h17-cekoslovakya-polonya-slovak",
+  "cift": "POL-SVK",
+  "parca_no": 1,
+  "ref": [
+   20.1,
+   49.1
+  ],
+  "sinif_not": "1958 kesin sınır antlaşması hattı.",
+  "donemler": [
+   [
+    "cekoslovakya",
+    "polonya-halk",
+    "1959-02-14",
+    "1981-01-01"
+   ]
+  ],
+  "kaynak": [
+   {
+    "ad": "Zbierka zákonov 1959, č. 23 (Slov-Lex)",
+    "url": "https://static.slov-lex.sk/pdf/SK/ZZ/1959/23/ZZ_1959_23_19590707.pdf",
+    "yer": "s. 1, md. 4",
+    "not": "13.6.1958 antlaşması 14.2.1959'da yürürlükte.",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "h17-dogu-almanya-polonya-1",
+  "cift": "DEU-POL",
+  "parca_no": 1,
+  "ref": [
+   13.8,
+   53.9
+  ],
+  "sinif_not": "Görlitz antlaşması (Oder-Neisse) hattı.",
+  "donemler": [
+   [
+    "almanya-demokratik-cumhuriyeti",
+    "polonya-halk",
+    "1950-11-28",
+    "1981-01-01"
+   ]
+  ],
+  "kaynak": [
+   {
+    "ad": "UNTS c. 319, no. 4631 (Görlitz)",
+    "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20319/v319.pdf",
+    "yer": "s. 93, dipnot 1",
+    "not": "6.7.1950 antlaşması 28.11.1950'de yürürlükte.",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "h17-dogu-almanya-polonya-2",
+  "cift": "DEU-POL",
+  "parca_no": 2,
+  "ref": [
+   14.2,
+   52.3
+  ],
+  "sinif_not": "Görlitz antlaşması (Oder-Neisse) hattı.",
+  "donemler": [
+   [
+    "almanya-demokratik-cumhuriyeti",
+    "polonya-halk",
+    "1950-11-28",
+    "1981-01-01"
+   ]
+  ],
+  "kaynak": [
+   {
+    "ad": "UNTS c. 319, no. 4631 (Görlitz)",
+    "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20319/v319.pdf",
+    "yer": "s. 93, dipnot 1",
+    "not": "6.7.1950 antlaşması 28.11.1950'de yürürlükte.",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "h17-belcika-bati-almanya",
+  "cift": "BEL-DEU",
+  "parca_no": 1,
+  "ref": [
+   6.0,
+   50.5
+  ],
+  "sinif_not": "1956 sınır düzeltme antlaşması sonrası hat; 1982 dere düzeltmesi okunmadı.",
+  "donemler": [
+   [
+    "belcika",
+    "almanya-federal-cumhuriyeti-bati",
+    "1958-08-28",
+    "1981-01-01"
+   ]
+  ],
+  "kaynak": [
+   {
+    "ad": "UNTS c. 314, no. 4549",
+    "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20314/v314.pdf",
+    "yer": "dipnot, s. 234",
+    "not": "24.9.1956 antlaşması 28.8.1958'de yürürlükte.",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "h17-hollanda-bati-almanya",
+  "cift": "DEU-NLD",
+  "parca_no": 1,
+  "ref": [
+   5.9,
+   52.0
+  ],
+  "sinif_not": "1960 Genel Antlaşma ve sınır antlaşması hattı.",
+  "donemler": [
+   [
+    "hollanda",
+    "almanya-federal-cumhuriyeti-bati",
+    "1963-08-01",
+    "1981-01-01"
+   ]
+  ],
+  "kaynak": [
+   {
+    "ad": "UNTS c. 508, Genel Antlaşma 8.4.1960",
+    "url": "https://treaties.un.org/doc/publication/unts/volume%20508/v508.pdf",
+    "yer": "ilk sayfa dipnotu",
+    "not": "1.8.1963'te yürürlükte.",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "h17-avusturya-bati-almanya",
+  "cift": "AUT-DEU",
+  "parca_no": 1,
+  "ref": [
+   13.3,
+   47.5
+  ],
+  "sinif_not": "Devlet Antlaşması md. 5: 1.1.1938 sınırları; 1972 antlaşmasının küçük su sınırı sabitlemeleri ölçülmedi.",
+  "donemler": [
+   [
+    "avusturya-ikinci-cumhuriyet",
+    "almanya-federal-cumhuriyeti-bati",
+    "1955-07-27",
+    "1981-01-01"
+   ]
+  ],
+  "kaynak": [
+   {
+    "ad": "UNTS c. 217, Avusturya Devlet Antlaşması",
+    "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20217/v217.pdf",
+    "yer": "md. 5",
+    "not": "27.7.1955'te yürürlükte.",
+    "okuma": "tam"
+   }
+  ]
+ }
+]
