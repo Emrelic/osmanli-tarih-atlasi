@@ -1059,6 +1059,20 @@ function _dKutu(mp) {
   return k;
 }
 function _dKutuDeger(a, b) { return a[0] <= b[2] && b[0] <= a[2] && a[1] <= b[3] && b[1] <= a[3]; }
+// MultiPolygon'un kutusu kt'ye değen poligonları (D-KATMAN-HIZ-1218). Kutusu değmeyen
+// poligonun hiçbir kenarı kt içindeki şekle değemez ⇒ kesişim/fark sonucu aynıdır.
+// Poligon kutuları gövde nesnesiyle birlikte yaşar (WeakMap; gövde düşünce düşer).
+var _dPoliKutu = typeof WeakMap === "function" ? new WeakMap() : null;
+function _dKutudakiler(mp, kt) {
+  if (!mp || !mp.length || !(kt[0] <= kt[2])) return mp || [];
+  var out = [];
+  for (var i = 0; i < mp.length; i++) {
+    var p = mp[i], k = _dPoliKutu && _dPoliKutu.get(p);
+    if (!k) { k = _dKutu([p]); if (_dPoliKutu) _dPoliKutu.set(p, k); }
+    if (_dKutuDeger(k, kt)) out.push(p);
+  }
+  return out.length === mp.length ? mp : out;
+}
 function _dSeritlerKume(kayitlar) { return _dSur(_dSeritlerKumeAdim(kayitlar)); }
 function* _dSeritlerKumeAdim(kayitlar) {
   var anahtar = kayitlar.map(function (k) { return k.id; }).sort().join(",");
@@ -1078,8 +1092,11 @@ function* _dSeritlerKumeAdim(kayitlar) {
         // birleşimi kullanılıyordu: Avrupa aileleri eklenince (85 aday)
         // 1923-09-01 yaslaması 275 sn sürdü (ölçüldü, 24 Eylül 2026).
         var kt = _dKutu(s.kapsam);
+        // Kutusu değen kapsamın da yalnız kutuya değen poligonları (D-KATMAN-HIZ-1218):
+        // ötekiler şeritle kesişmez, birleşimi boşuna büyütürdü.
         var engel = kapsanan.filter(function (c) { return _dKutuDeger(c.kt, kt); })
-                            .map(function (c) { return c.g; });
+                            .map(function (c) { return _dKutudakiler(c.g, kt); })
+                            .filter(function (g) { return g.length; });
         var E = engel.length > 1 ? _dPc("union", engel) : engel[0];
         yield;
         var yS = E ? _dPc("difference", [s.sol, E]) : s.sol;
@@ -1263,7 +1280,19 @@ function _dYaslaHazirla(gun) {
   // Şeritler o gün yaslanacak BÜTÜN hatlar birlikte kurulur; kümenin kendisi
   // de yama anahtarına girer (aynı hat, farklı komşu kümesinde farklı şerit).
   var kumeAnahtar = isler.map(function (x) { return x.kayit.id; }).sort().join(",");
-  isler.forEach(function (x) { x.anahtar += "|" + kumeAnahtar; });
+  // D-KATMAN-HIZ-1218: küme, şerit kutuları birbirine (zincirle) değen hatların
+  // BİLEŞENLERİNE bölünür. Bir hattın şeridine yalnız kutusu değen hatların dar
+  // şeritleri engel olur (_dSeritlerKumeAdim) ⇒ bileşen içi hesap, bütün dünya
+  // kümesiyle BİREBİR aynı sonucu verir; ama bir kıtada bir hat değişince öteki
+  // bileşenlerin kümesi ve yamaları önbellekten gelir (2000: 454 hat tek kümeydi,
+  // her gün değişiminde hepsi yeniden kesiliyordu). C hattının yaması güne bağlı
+  // tanıklık okuduğu için onun yama anahtarı eskisi gibi bütün kümeyle kalır.
+  var bilesen = _dBilesenler(isler);
+  isler.forEach(function (x, i) {
+    var b = bilesen[i];
+    x.kume = b.kayitlar; x.kumeAnahtar = b.anahtar;
+    x.anahtar += "|" + (x.sinif === "C" ? kumeAnahtar : b.anahtar);
+  });
   // app.js kaynağı yeniden yazdıysa (devletImza / aktifDonem değişti) bizim
   // düzeltmemiz silinmiştir — imzaya onlar da girer.
   var imza = isler.map(function (x) { return x.anahtar; }).join("+") +
@@ -1278,12 +1307,49 @@ function _dYaslaHazirla(gun) {
   if (hazir) { _dYaslaUygula(gun, hazir, atlanan.concat(hazir.yamaAtlanan)); return null; }
   return _dYaslaAdim(gun, isler, atlanan, imza, sonucAnahtari);
 }
+// Hattın bütün şeritlerini (her genişlik, her köşe kayması) içine alan kutu:
+// hat köşelerinin kutusu ± _D_YASLA_KM (boylamda hattın en kuzey enleminde).
+function _dSeritDisKutu(h) {
+  var k = [Infinity, Infinity, -Infinity, -Infinity], enlem = 0;
+  for (var i = 0; i < h.length; i++) {
+    var c = h[i];
+    if (c[0] < k[0]) k[0] = c[0]; if (c[1] < k[1]) k[1] = c[1];
+    if (c[0] > k[2]) k[2] = c[0]; if (c[1] > k[3]) k[3] = c[1];
+    if (Math.abs(c[1]) > enlem) enlem = Math.abs(c[1]);
+  }
+  var w = _D_YASLA_KM * 1.01 + 1, cos = Math.cos(enlem * Math.PI / 180);
+  var dx = cos > 1e-3 ? w / (111.32 * cos) : Infinity, dy = w / 110.57;
+  return [k[0] - dx, k[1] - dy, k[2] + dx, k[3] + dy];
+}
+// isler → her biri için {kayitlar (isler sırasıyla), anahtar} bileşeni. Kutusu değen
+// ve aynı kimliği taşıyan (üst tipin böldüğü parçalar) hatlar aynı bileşendedir.
+function _dBilesenler(isler) {
+  var n = isler.length, ata = [], kt = [];
+  for (var i = 0; i < n; i++) { ata.push(i); kt.push(_dSeritDisKutu(isler[i].kayit.hat)); }
+  function bul(i) { while (ata[i] !== i) { ata[i] = ata[ata[i]]; i = ata[i]; } return i; }
+  function bagla(i, j) { var a = bul(i), b = bul(j); if (a !== b) ata[Math.max(a, b)] = Math.min(a, b); }
+  var idIlk = {};
+  for (var i2 = 0; i2 < n; i2++) {
+    var id = isler[i2].kayit.id;
+    if (idIlk[id] !== undefined) bagla(idIlk[id], i2); else idIlk[id] = i2;
+    for (var j = 0; j < i2; j++) if (_dKutuDeger(kt[i2], kt[j])) bagla(i2, j);
+  }
+  var gruplar = {};
+  for (var i3 = 0; i3 < n; i3++) { var r = bul(i3); (gruplar[r] = gruplar[r] || []).push(i3); }
+  var sonuc = new Array(n);
+  Object.keys(gruplar).forEach(function (r) {
+    var b = { kayitlar: gruplar[r].map(function (i) { return isler[i].kayit; }) };
+    b.anahtar = b.kayitlar.map(function (k) { return k.id; }).sort().join(",");
+    gruplar[r].forEach(function (i) { sonuc[i] = b; });
+  });
+  return sonuc;
+}
 // Hesabın kendisi (üreteç). Gövdesi 24 Eylül öncesindeki `_dYaslaGuncelle`nin
 // hesap kısmıyla BİREBİR aynıdır; fark: forEach → for (yield edebilmek için) ve
 // her ağır adımdan sonra `yield`.
 function* _dYaslaAdim(gun, isler, atlanan, imza, sonucAnahtari) {
   // 1) kayıt başına ham yamalar (gövde+hat+küme değişmedikçe önbellekten)
-  var yamalar = [], govde = {}, yaslanan = {}, kume = null, yamaAtlanan = [];
+  var yamalar = [], govde = {}, yaslanan = {}, kumeler = {}, yamaAtlanan = [];
   for (var xi = 0; xi < isler.length; xi++) {
     var x = isler[xi];
     govde[x.gs.hk] = x.gs; govde[x.gr.hk] = x.gr;
@@ -1291,23 +1357,28 @@ function* _dYaslaAdim(gun, isler, atlanan, imza, sonucAnahtari) {
     if (!ys) {
       ys = [];
       try {
-        if (!kume) kume = yield* _dSeritlerKumeAdim(isler.map(function (y) { return y.kayit; }));
+        var kume = kumeler[x.kumeAnahtar];
+        if (!kume) kume = kumeler[x.kumeAnahtar] = yield* _dSeritlerKumeAdim(x.kume);
         var s = kume[x.kayit.id];
         if (x.sinif === "C") {
           var isgal = yield* _dKabaIsgalAdim(x.kayit, x.solId, x.sagId, gun);
           if (isgal.length) throw { atla: "kaba hat, fiilî işgal (" + isgal.length + " yerleşim hata payının ötesinde: " +
                                           isgal.slice(0, 5).join(", ") + ")" };
         }
+        // Gövdenin şerit kutusuna değmeyen poligonları (adalar, uzak parçalar)
+        // kesişime girmez: sonucu değiştirmezler, yalnız taramayı uzatırlar.
+        var ktSol = _dKutu(s.sol), ktSag = _dKutu(s.sag);
+        var grSol = _dKutudakiler(x.gr.poli, ktSol), gsSag = _dKutudakiler(x.gs.poli, ktSag);
         // sağ tarafın sol şeride taşan gövdesi → sol tarafa geçer
-        var a = _dPc("intersection", [s.sol, x.gr.poli]);
+        var a = _dPc("intersection", [s.sol, grSol]);
         // sol tarafın sağ şeride taşan gövdesi → sağ tarafa geçer
-        var b = _dPc("intersection", [s.sag, x.gs.poli]);
+        var b = _dPc("intersection", [s.sag, gsSag]);
         yield;
         // YÖN DOĞRULAMASI: `sol_taraf` beyanı ters ya da hat yanlış yöne
         // çizilmişse yaslama gövdeleri TAKAS ederdi. Her iki tarafın gövdesi
         // kendi yanında, öbür yandakinden BÜYÜK olmalı; değilse dokunulmaz.
-        var solDogru = _dAlanKm2(_dPc("intersection", [s.sol, x.gs.poli])), solYanlis = _dAlanKm2(b);
-        var sagDogru = _dAlanKm2(_dPc("intersection", [s.sag, x.gr.poli])), sagYanlis = _dAlanKm2(a);
+        var solDogru = _dAlanKm2(_dPc("intersection", [s.sol, _dKutudakiler(x.gs.poli, ktSol)])), solYanlis = _dAlanKm2(b);
+        var sagDogru = _dAlanKm2(_dPc("intersection", [s.sag, _dKutudakiler(x.gr.poli, ktSag)])), sagYanlis = _dAlanKm2(a);
         // Tek yan taşması ters beyan DEĞİLDİR (Emre, 24 Eylül — AT–HU/FR–CH
         // 1923): Burgenland'de Avusturya noktası yok ⇒ Macar gövdesi hattın öbür
         // yanında kendi yanındakinden BÜYÜK; eski kural tam da düzeltilmesi
