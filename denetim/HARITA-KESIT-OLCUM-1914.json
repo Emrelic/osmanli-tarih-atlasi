@@ -1,0 +1,4300 @@
+{
+ "gun": "1914-06-15",
+ "esik_km": 2.0,
+ "esleme": [
+  {
+   "kod": 2,
+   "ad": "United States of America",
+   "atlas": "abd",
+   "nokta": 174,
+   "dagilim": [
+    [
+     "abd",
+     172
+    ],
+    [
+     "kanada",
+     2
+    ]
+   ]
+  },
+  {
+   "kod": 3,
+   "ad": "Alaska",
+   "atlas": "abd",
+   "nokta": 38,
+   "dagilim": [
+    [
+     "abd",
+     38
+    ]
+   ]
+  },
+  {
+   "kod": 4,
+   "ad": "Hawaii",
+   "atlas": "abd",
+   "nokta": 3,
+   "dagilim": [
+    [
+     "abd",
+     3
+    ]
+   ]
+  },
+  {
+   "kod": 6,
+   "ad": "Puerto Rico",
+   "atlas": null,
+   "nokta": 2,
+   "dagilim": [
+    [
+     "puerto-riko",
+     2
+    ]
+   ]
+  },
+  {
+   "kod": 20,
+   "ad": "Canada",
+   "atlas": "kanada",
+   "nokta": 147,
+   "dagilim": [
+    [
+     "kanada",
+     147
+    ]
+   ]
+  },
+  {
+   "kod": 21,
+   "ad": "Newfoundland",
+   "atlas": "newfoundland-dominyonu",
+   "nokta": 10,
+   "dagilim": [
+    [
+     "newfoundland-dominyonu",
+     9
+    ],
+    [
+     "kanada",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 31,
+   "ad": "Bahamas",
+   "atlas": null,
+   "nokta": 1,
+   "dagilim": [
+    [
+     "bahama-ingiliz",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 40,
+   "ad": "Cuba",
+   "atlas": "kuba-cumhuriyeti",
+   "nokta": 10,
+   "dagilim": [
+    [
+     "kuba-cumhuriyeti",
+     10
+    ]
+   ]
+  },
+  {
+   "kod": 41,
+   "ad": "Haiti",
+   "atlas": "haiti",
+   "nokta": 4,
+   "dagilim": [
+    [
+     "haiti",
+     4
+    ]
+   ]
+  },
+  {
+   "kod": 42,
+   "ad": "Dominican Republic",
+   "atlas": "dominik-cumhuriyeti",
+   "nokta": 3,
+   "dagilim": [
+    [
+     "dominik-cumhuriyeti",
+     3
+    ]
+   ]
+  },
+  {
+   "kod": 51,
+   "ad": "Jamaica",
+   "atlas": null,
+   "nokta": 2,
+   "dagilim": [
+    [
+     "ingiltere",
+     2
+    ]
+   ]
+  },
+  {
+   "kod": 52,
+   "ad": "Trinidad and Tobago",
+   "atlas": "ingiltere",
+   "nokta": 3,
+   "dagilim": [
+    [
+     "ingiltere",
+     3
+    ]
+   ]
+  },
+  {
+   "kod": 53,
+   "ad": "Barbados",
+   "atlas": null,
+   "nokta": 1,
+   "dagilim": [
+    [
+     "ingiltere",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 65,
+   "ad": "Guadeloupe",
+   "atlas": null,
+   "nokta": 2,
+   "dagilim": [
+    [
+     "guadeloupe",
+     2
+    ]
+   ]
+  },
+  {
+   "kod": 66,
+   "ad": "Martinique",
+   "atlas": null,
+   "nokta": 2,
+   "dagilim": [
+    [
+     "martinik",
+     2
+    ]
+   ]
+  },
+  {
+   "kod": 70,
+   "ad": "Mexico",
+   "atlas": "meksika",
+   "nokta": 73,
+   "dagilim": [
+    [
+     "meksika",
+     72
+    ],
+    [
+     "abd",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 80,
+   "ad": "Belize",
+   "atlas": null,
+   "nokta": 1,
+   "dagilim": [
+    [
+     "ingiltere",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 90,
+   "ad": "Guatemala",
+   "atlas": "guatemala",
+   "nokta": 5,
+   "dagilim": [
+    [
+     "guatemala",
+     5
+    ]
+   ]
+  },
+  {
+   "kod": 91,
+   "ad": "Honduras",
+   "atlas": "honduras-cumhuriyeti",
+   "nokta": 4,
+   "dagilim": [
+    [
+     "honduras-cumhuriyeti",
+     4
+    ]
+   ]
+  },
+  {
+   "kod": 92,
+   "ad": "El Salvador",
+   "atlas": "el-salvador-cumhuriyeti",
+   "nokta": 4,
+   "dagilim": [
+    [
+     "el-salvador-cumhuriyeti",
+     4
+    ]
+   ]
+  },
+  {
+   "kod": 93,
+   "ad": "Nicaragua",
+   "atlas": null,
+   "nokta": 2,
+   "dagilim": [
+    [
+     "nikaragua-cumhuriyeti",
+     2
+    ]
+   ]
+  },
+  {
+   "kod": 94,
+   "ad": "Costa Rica",
+   "atlas": "kosta-rika-cumhuriyeti",
+   "nokta": 4,
+   "dagilim": [
+    [
+     "kosta-rika-cumhuriyeti",
+     4
+    ]
+   ]
+  },
+  {
+   "kod": 95,
+   "ad": "Panama",
+   "atlas": "panama-cumhuriyeti",
+   "nokta": 6,
+   "dagilim": [
+    [
+     "panama-cumhuriyeti",
+     4
+    ],
+    [
+     "panama-kanali-bolgesi",
+     2
+    ]
+   ]
+  },
+  {
+   "kod": 100,
+   "ad": "Colombia",
+   "atlas": "kolombiya-cumhuriyeti",
+   "nokta": 20,
+   "dagilim": [
+    [
+     "kolombiya-cumhuriyeti",
+     20
+    ]
+   ]
+  },
+  {
+   "kod": 101,
+   "ad": "Venezuela",
+   "atlas": "venezuela-cumhuriyeti",
+   "nokta": 18,
+   "dagilim": [
+    [
+     "venezuela-cumhuriyeti",
+     18
+    ]
+   ]
+  },
+  {
+   "kod": 110,
+   "ad": "Guyana",
+   "atlas": "ingiliz-guyanasi",
+   "nokta": 4,
+   "dagilim": [
+    [
+     "ingiliz-guyanasi",
+     3
+    ],
+    [
+     "macushi-wapishana-halklari",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 115,
+   "ad": "Surinam",
+   "atlas": "oyana-trio-halklari",
+   "nokta": 3,
+   "dagilim": [
+    [
+     "oyana-trio-halklari",
+     2
+    ],
+    [
+     "hollanda-guyanasi",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 120,
+   "ad": "French Guyana",
+   "atlas": null,
+   "nokta": 1,
+   "dagilim": [
+    [
+     "fransiz-guyanasi",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 130,
+   "ad": "Ecuador",
+   "atlas": "ekvador-cumhuriyeti",
+   "nokta": 10,
+   "dagilim": [
+    [
+     "ekvador-cumhuriyeti",
+     9
+    ],
+    [
+     "peru-cumhuriyeti",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 135,
+   "ad": "Peru",
+   "atlas": "peru-cumhuriyeti",
+   "nokta": 39,
+   "dagilim": [
+    [
+     "peru-cumhuriyeti",
+     38
+    ],
+    [
+     "sili-cumhuriyeti",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 140,
+   "ad": "Brazil",
+   "atlas": "brezilya-cumhuriyeti",
+   "nokta": 142,
+   "dagilim": [
+    [
+     "brezilya-cumhuriyeti",
+     127
+    ],
+    [
+     "mato-grosso-rondonia-halklari",
+     3
+    ],
+    [
+     "purus-madeira-halklari",
+     2
+    ]
+   ]
+  },
+  {
+   "kod": 145,
+   "ad": "Bolivia",
+   "atlas": "bolivya-cumhuriyeti",
+   "nokta": 25,
+   "dagilim": [
+    [
+     "bolivya-cumhuriyeti",
+     25
+    ]
+   ]
+  },
+  {
+   "kod": 150,
+   "ad": "Paraguay",
+   "atlas": "paraguay-cumhuriyeti",
+   "nokta": 6,
+   "dagilim": [
+    [
+     "paraguay-cumhuriyeti",
+     6
+    ]
+   ]
+  },
+  {
+   "kod": 155,
+   "ad": "Chile",
+   "atlas": "sili-cumhuriyeti",
+   "nokta": 29,
+   "dagilim": [
+    [
+     "sili-cumhuriyeti",
+     29
+    ]
+   ]
+  },
+  {
+   "kod": 160,
+   "ad": "Argentina",
+   "atlas": "arjantin-cumhuriyeti",
+   "nokta": 56,
+   "dagilim": [
+    [
+     "arjantin-cumhuriyeti",
+     56
+    ]
+   ]
+  },
+  {
+   "kod": 165,
+   "ad": "Uruguay",
+   "atlas": "uruguay-cumhuriyeti",
+   "nokta": 6,
+   "dagilim": [
+    [
+     "uruguay-cumhuriyeti",
+     6
+    ]
+   ]
+  },
+  {
+   "kod": 200,
+   "ad": "United Kingdom",
+   "atlas": "ingiltere",
+   "nokta": 63,
+   "dagilim": [
+    [
+     "ingiltere",
+     63
+    ]
+   ]
+  },
+  {
+   "kod": 210,
+   "ad": "Netherlands",
+   "atlas": "hollanda",
+   "nokta": 22,
+   "dagilim": [
+    [
+     "hollanda",
+     22
+    ]
+   ]
+  },
+  {
+   "kod": 211,
+   "ad": "Belgium",
+   "atlas": "belcika",
+   "nokta": 24,
+   "dagilim": [
+    [
+     "belcika",
+     21
+    ],
+    [
+     "almanya",
+     3
+    ]
+   ]
+  },
+  {
+   "kod": 212,
+   "ad": "Luxembourg",
+   "atlas": "luksemburg",
+   "nokta": 3,
+   "dagilim": [
+    [
+     "luksemburg",
+     3
+    ]
+   ]
+  },
+  {
+   "kod": 220,
+   "ad": "France",
+   "atlas": "fransa-cumhuriyet",
+   "nokta": 75,
+   "dagilim": [
+    [
+     "fransa-cumhuriyet",
+     75
+    ]
+   ]
+  },
+  {
+   "kod": 225,
+   "ad": "Switzerland",
+   "atlas": "isvicre",
+   "nokta": 14,
+   "dagilim": [
+    [
+     "isvicre",
+     13
+    ],
+    [
+     "almanya",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 230,
+   "ad": "Spain",
+   "atlas": "ispanya",
+   "nokta": 55,
+   "dagilim": [
+    [
+     "ispanya",
+     55
+    ]
+   ]
+  },
+  {
+   "kod": 235,
+   "ad": "Portugal",
+   "atlas": "portekiz",
+   "nokta": 12,
+   "dagilim": [
+    [
+     "portekiz",
+     12
+    ]
+   ]
+  },
+  {
+   "kod": 255,
+   "ad": "Germany (Prussia)",
+   "atlas": "almanya",
+   "nokta": 60,
+   "dagilim": [
+    [
+     "almanya",
+     48
+    ],
+    [
+     "baden",
+     4
+    ],
+    [
+     "saksonya",
+     3
+    ]
+   ]
+  },
+  {
+   "kod": 300,
+   "ad": "Austria-Hungary",
+   "atlas": null,
+   "nokta": 171,
+   "dagilim": [
+    [
+     "avusturya",
+     87
+    ],
+    [
+     "macaristan-habsburg",
+     83
+    ],
+    [
+     "osmanli",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 325,
+   "ad": "Italy/Sardinia",
+   "atlas": "italya",
+   "nokta": 58,
+   "dagilim": [
+    [
+     "italya",
+     58
+    ]
+   ]
+  },
+  {
+   "kod": 338,
+   "ad": "Malta",
+   "atlas": null,
+   "nokta": 2,
+   "dagilim": [
+    [
+     "ingiltere",
+     2
+    ]
+   ]
+  },
+  {
+   "kod": 339,
+   "ad": "Albania",
+   "atlas": "arnavutluk-bagimsiz",
+   "nokta": 17,
+   "dagilim": [
+    [
+     "arnavutluk-bagimsiz",
+     17
+    ]
+   ]
+  },
+  {
+   "kod": 340,
+   "ad": "Serbia",
+   "atlas": "sirbistan-kralligi",
+   "nokta": 36,
+   "dagilim": [
+    [
+     "sirbistan-kralligi",
+     34
+    ],
+    [
+     "bulgaristan-kralligi",
+     1
+    ],
+    [
+     "macaristan-habsburg",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 341,
+   "ad": "Montenegro",
+   "atlas": "karadag",
+   "nokta": 5,
+   "dagilim": [
+    [
+     "karadag",
+     4
+    ],
+    [
+     "avusturya",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 350,
+   "ad": "Greece",
+   "atlas": "yunanistan",
+   "nokta": 82,
+   "dagilim": [
+    [
+     "yunanistan",
+     72
+    ],
+    [
+     "osmanli",
+     10
+    ]
+   ]
+  },
+  {
+   "kod": 355,
+   "ad": "Bulgaria",
+   "atlas": "bulgaristan-kralligi",
+   "nokta": 61,
+   "dagilim": [
+    [
+     "bulgaristan-kralligi",
+     59
+    ],
+    [
+     "osmanli",
+     2
+    ]
+   ]
+  },
+  {
+   "kod": 360,
+   "ad": "Rumania",
+   "atlas": "romanya-kralligi",
+   "nokta": 56,
+   "dagilim": [
+    [
+     "romanya-kralligi",
+     56
+    ]
+   ]
+  },
+  {
+   "kod": 365,
+   "ad": "Russia (Soviet Union)",
+   "atlas": "rusya",
+   "nokta": 528,
+   "dagilim": [
+    [
+     "rusya",
+     498
+    ],
+    [
+     "finlandiya-buyuk-dukaligi",
+     20
+    ],
+    [
+     "kongre-polonyasi",
+     8
+    ]
+   ]
+  },
+  {
+   "kod": 380,
+   "ad": "Sweden",
+   "atlas": "isvec",
+   "nokta": 30,
+   "dagilim": [
+    [
+     "isvec",
+     29
+    ],
+    [
+     "finlandiya-buyuk-dukaligi",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 385,
+   "ad": "Norway",
+   "atlas": "norvec",
+   "nokta": 17,
+   "dagilim": [
+    [
+     "norvec",
+     17
+    ]
+   ]
+  },
+  {
+   "kod": 390,
+   "ad": "Denmark",
+   "atlas": "danimarka",
+   "nokta": 9,
+   "dagilim": [
+    [
+     "danimarka",
+     9
+    ]
+   ]
+  },
+  {
+   "kod": 395,
+   "ad": "Iceland",
+   "atlas": "izlanda-norvec-danimarka",
+   "nokta": 3,
+   "dagilim": [
+    [
+     "izlanda-norvec-danimarka",
+     3
+    ]
+   ]
+  },
+  {
+   "kod": 402,
+   "ad": "Cape Verde",
+   "atlas": null,
+   "nokta": 1,
+   "dagilim": [
+    [
+     "portekiz",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 404,
+   "ad": "Guinea-Bissau",
+   "atlas": null,
+   "nokta": 2,
+   "dagilim": [
+    [
+     "portekiz-gine",
+     2
+    ]
+   ]
+  },
+  {
+   "kod": 411,
+   "ad": "Equatorial Guinea",
+   "atlas": null,
+   "nokta": 1,
+   "dagilim": [
+    [
+     "ispanya",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 420,
+   "ad": "Gambia",
+   "atlas": null,
+   "nokta": 1,
+   "dagilim": [
+    [
+     "ingiltere",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 432,
+   "ad": "Mali",
+   "atlas": "fransa-cumhuriyet",
+   "nokta": 22,
+   "dagilim": [
+    [
+     "fransa-cumhuriyet",
+     22
+    ]
+   ]
+  },
+  {
+   "kod": 433,
+   "ad": "Senegal",
+   "atlas": "fransa-cumhuriyet",
+   "nokta": 11,
+   "dagilim": [
+    [
+     "fransa-cumhuriyet",
+     11
+    ]
+   ]
+  },
+  {
+   "kod": 434,
+   "ad": "Benin",
+   "atlas": null,
+   "nokta": 2,
+   "dagilim": [
+    [
+     "fransa-cumhuriyet",
+     2
+    ]
+   ]
+  },
+  {
+   "kod": 435,
+   "ad": "Mauritania",
+   "atlas": "fransa-cumhuriyet",
+   "nokta": 8,
+   "dagilim": [
+    [
+     "fransa-cumhuriyet",
+     8
+    ]
+   ]
+  },
+  {
+   "kod": 436,
+   "ad": "Niger",
+   "atlas": "fransa-cumhuriyet",
+   "nokta": 15,
+   "dagilim": [
+    [
+     "fransa-cumhuriyet",
+     14
+    ],
+    [
+     "fransiz-bati-afrika",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 437,
+   "ad": "Cote D'Ivoire",
+   "atlas": "fransa-cumhuriyet",
+   "nokta": 9,
+   "dagilim": [
+    [
+     "fransa-cumhuriyet",
+     9
+    ]
+   ]
+  },
+  {
+   "kod": 438,
+   "ad": "Guinea",
+   "atlas": "fransa-cumhuriyet",
+   "nokta": 7,
+   "dagilim": [
+    [
+     "fransa-cumhuriyet",
+     7
+    ]
+   ]
+  },
+  {
+   "kod": 450,
+   "ad": "Liberia",
+   "atlas": "liberya",
+   "nokta": 5,
+   "dagilim": [
+    [
+     "liberya",
+     5
+    ]
+   ]
+  },
+  {
+   "kod": 451,
+   "ad": "Sierra Leone",
+   "atlas": null,
+   "nokta": 2,
+   "dagilim": [
+    [
+     "ingiltere",
+     2
+    ]
+   ]
+  },
+  {
+   "kod": 452,
+   "ad": "Ghana",
+   "atlas": "ingiltere",
+   "nokta": 8,
+   "dagilim": [
+    [
+     "ingiltere",
+     7
+    ],
+    [
+     "ingiliz-altin-kiyisi",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 460,
+   "ad": "German Togoland",
+   "atlas": "alman-togo",
+   "nokta": 9,
+   "dagilim": [
+    [
+     "alman-togo",
+     9
+    ]
+   ]
+  },
+  {
+   "kod": 470,
+   "ad": "Kamerun",
+   "atlas": "alman-kamerun",
+   "nokta": 17,
+   "dagilim": [
+    [
+     "alman-kamerun",
+     13
+    ],
+    [
+     "fransa-cumhuriyet",
+     3
+    ],
+    [
+     "bamum",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 475,
+   "ad": "Nigeria",
+   "atlas": "ingiltere",
+   "nokta": 22,
+   "dagilim": [
+    [
+     "ingiltere",
+     20
+    ],
+    [
+     "ingiliz-nijerya",
+     2
+    ]
+   ]
+  },
+  {
+   "kod": 481,
+   "ad": "Gabon",
+   "atlas": "fransa-cumhuriyet",
+   "nokta": 7,
+   "dagilim": [
+    [
+     "fransa-cumhuriyet",
+     7
+    ]
+   ]
+  },
+  {
+   "kod": 482,
+   "ad": "Central African Republic",
+   "atlas": "fransa-cumhuriyet",
+   "nokta": 13,
+   "dagilim": [
+    [
+     "fransa-cumhuriyet",
+     13
+    ]
+   ]
+  },
+  {
+   "kod": 483,
+   "ad": "Chad",
+   "atlas": "fransa-cumhuriyet",
+   "nokta": 17,
+   "dagilim": [
+    [
+     "fransa-cumhuriyet",
+     17
+    ]
+   ]
+  },
+  {
+   "kod": 484,
+   "ad": "Congo",
+   "atlas": "fransa-cumhuriyet",
+   "nokta": 8,
+   "dagilim": [
+    [
+     "fransa-cumhuriyet",
+     7
+    ],
+    [
+     "fransiz-ekvator-afrikasi",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 490,
+   "ad": "Congo, Democratic Republic of (Zaire)",
+   "atlas": "belcika-kongo",
+   "nokta": 43,
+   "dagilim": [
+    [
+     "belcika-kongo",
+     43
+    ]
+   ]
+  },
+  {
+   "kod": 500,
+   "ad": "Uganda",
+   "atlas": "ingiltere",
+   "nokta": 10,
+   "dagilim": [
+    [
+     "ingiltere",
+     9
+    ],
+    [
+     "ingiliz-uganda-himayesi",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 501,
+   "ad": "Kenya",
+   "atlas": null,
+   "nokta": 18,
+   "dagilim": [
+    [
+     "ingiltere",
+     10
+    ],
+    [
+     "umman-zengibar",
+     4
+    ],
+    [
+     "italya",
+     3
+    ]
+   ]
+  },
+  {
+   "kod": 510,
+   "ad": "Tanzania (Tanganyika)",
+   "atlas": "alman-dogu-afrikasi",
+   "nokta": 33,
+   "dagilim": [
+    [
+     "alman-dogu-afrikasi",
+     30
+    ],
+    [
+     "burundi",
+     1
+    ],
+    [
+     "belcika-kongo",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 511,
+   "ad": "Zanzibar",
+   "atlas": null,
+   "nokta": 1,
+   "dagilim": [
+    [
+     "umman-zengibar",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 521,
+   "ad": "British Somaliland (Somaliland Republic)",
+   "atlas": "ingiltere",
+   "nokta": 14,
+   "dagilim": [
+    [
+     "ingiltere",
+     14
+    ]
+   ]
+  },
+  {
+   "kod": 522,
+   "ad": "Djibouti",
+   "atlas": "fransa-cumhuriyet",
+   "nokta": 4,
+   "dagilim": [
+    [
+     "fransa-cumhuriyet",
+     4
+    ]
+   ]
+  },
+  {
+   "kod": 530,
+   "ad": "Ethiopia",
+   "atlas": "habesistan",
+   "nokta": 65,
+   "dagilim": [
+    [
+     "habesistan",
+     64
+    ],
+    [
+     "cimma-sultanligi",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 531,
+   "ad": "Eritrea",
+   "atlas": "italya",
+   "nokta": 13,
+   "dagilim": [
+    [
+     "italya",
+     13
+    ]
+   ]
+  },
+  {
+   "kod": 540,
+   "ad": "Angola",
+   "atlas": "portekiz-angola",
+   "nokta": 28,
+   "dagilim": [
+    [
+     "portekiz-angola",
+     27
+    ],
+    [
+     "ovambo",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 541,
+   "ad": "Mozambique",
+   "atlas": "portekiz-mozambik",
+   "nokta": 17,
+   "dagilim": [
+    [
+     "portekiz-mozambik",
+     17
+    ]
+   ]
+  },
+  {
+   "kod": 551,
+   "ad": "Zambia",
+   "atlas": "ingiltere",
+   "nokta": 16,
+   "dagilim": [
+    [
+     "ingiltere",
+     14
+    ],
+    [
+     "ingiliz-kuzey-rodezya",
+     2
+    ]
+   ]
+  },
+  {
+   "kod": 552,
+   "ad": "Zimbabwe (Rhodesia)",
+   "atlas": "ingiliz-guney-rodezya",
+   "nokta": 10,
+   "dagilim": [
+    [
+     "ingiliz-guney-rodezya",
+     10
+    ]
+   ]
+  },
+  {
+   "kod": 553,
+   "ad": "Malawi",
+   "atlas": "ingiltere",
+   "nokta": 7,
+   "dagilim": [
+    [
+     "ingiltere",
+     7
+    ]
+   ]
+  },
+  {
+   "kod": 560,
+   "ad": "South Africa",
+   "atlas": "guney-afrika-birligi",
+   "nokta": 36,
+   "dagilim": [
+    [
+     "guney-afrika-birligi",
+     36
+    ]
+   ]
+  },
+  {
+   "kod": 565,
+   "ad": "Namibia",
+   "atlas": "alman-guneybati-afrikasi",
+   "nokta": 19,
+   "dagilim": [
+    [
+     "alman-guneybati-afrikasi",
+     16
+    ],
+    [
+     "guney-afrika-birligi",
+     1
+    ],
+    [
+     "ovambo",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 570,
+   "ad": "Lesotho",
+   "atlas": null,
+   "nokta": 2,
+   "dagilim": [
+    [
+     "ingiltere",
+     2
+    ]
+   ]
+  },
+  {
+   "kod": 571,
+   "ad": "Botswana",
+   "atlas": "ingiltere",
+   "nokta": 12,
+   "dagilim": [
+    [
+     "ingiltere",
+     12
+    ]
+   ]
+  },
+  {
+   "kod": 572,
+   "ad": "Swaziland (Eswatini)",
+   "atlas": "ingiliz-svaziland",
+   "nokta": 3,
+   "dagilim": [
+    [
+     "ingiliz-svaziland",
+     2
+    ],
+    [
+     "ingiltere",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 580,
+   "ad": "Madagascar (Malagasy)",
+   "atlas": "fransa-cumhuriyet",
+   "nokta": 22,
+   "dagilim": [
+    [
+     "fransa-cumhuriyet",
+     19
+    ],
+    [
+     "fransiz-komorlari",
+     3
+    ]
+   ]
+  },
+  {
+   "kod": 585,
+   "ad": "Reunion",
+   "atlas": null,
+   "nokta": 2,
+   "dagilim": [
+    [
+     "fransa-cumhuriyet",
+     2
+    ]
+   ]
+  },
+  {
+   "kod": 590,
+   "ad": "Mauritius",
+   "atlas": "ingiliz-mauritius",
+   "nokta": 3,
+   "dagilim": [
+    [
+     "ingiliz-mauritius",
+     3
+    ]
+   ]
+  },
+  {
+   "kod": 600,
+   "ad": "Morocco",
+   "atlas": "fas-fransiz-himayesi",
+   "nokta": 26,
+   "dagilim": [
+    [
+     "fas-fransiz-himayesi",
+     26
+    ]
+   ]
+  },
+  {
+   "kod": 602,
+   "ad": "Spanish Morocco",
+   "atlas": "fas-fransiz-himayesi",
+   "nokta": 8,
+   "dagilim": [
+    [
+     "fas-fransiz-himayesi",
+     5
+    ],
+    [
+     "fas",
+     1
+    ],
+    [
+     "fas-ispanyol-himayesi",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 610,
+   "ad": "Spanish West Africa",
+   "atlas": null,
+   "nokta": 1,
+   "dagilim": [
+    [
+     "ispanya",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 615,
+   "ad": "Algeria",
+   "atlas": "fransa-cumhuriyet",
+   "nokta": 52,
+   "dagilim": [
+    [
+     "fransa-cumhuriyet",
+     52
+    ]
+   ]
+  },
+  {
+   "kod": 616,
+   "ad": "Tunisia",
+   "atlas": "tunus-beyligi-fransiz",
+   "nokta": 31,
+   "dagilim": [
+    [
+     "tunus-beyligi-fransiz",
+     31
+    ]
+   ]
+  },
+  {
+   "kod": 620,
+   "ad": "Libya",
+   "atlas": "italya",
+   "nokta": 38,
+   "dagilim": [
+    [
+     "italya",
+     38
+    ]
+   ]
+  },
+  {
+   "kod": 625,
+   "ad": "Sudan",
+   "atlas": "ingiliz-sudani",
+   "nokta": 99,
+   "dagilim": [
+    [
+     "ingiliz-sudani",
+     84
+    ],
+    [
+     "darfur",
+     15
+    ]
+   ]
+  },
+  {
+   "kod": 630,
+   "ad": "Iran (Persia)",
+   "atlas": "kacar",
+   "nokta": 102,
+   "dagilim": [
+    [
+     "kacar",
+     102
+    ]
+   ]
+  },
+  {
+   "kod": 640,
+   "ad": "Turkey (Ottoman Empire)",
+   "atlas": "osmanli",
+   "nokta": 378,
+   "dagilim": [
+    [
+     "osmanli",
+     368
+    ],
+    [
+     "ingiltere",
+     7
+    ],
+    [
+     "suud-ucuncu",
+     3
+    ]
+   ]
+  },
+  {
+   "kod": 651,
+   "ad": "Egypt",
+   "atlas": null,
+   "nokta": 2,
+   "dagilim": [
+    [
+     "italya",
+     1
+    ],
+    [
+     "ingiltere",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 696,
+   "ad": "United Arab Emirates",
+   "atlas": null,
+   "nokta": 6,
+   "dagilim": [
+    [
+     "ingiltere",
+     3
+    ],
+    [
+     "trucial-states",
+     3
+    ]
+   ]
+  },
+  {
+   "kod": 698,
+   "ad": "Oman",
+   "atlas": "umman",
+   "nokta": 19,
+   "dagilim": [
+    [
+     "umman",
+     17
+    ],
+    [
+     "umman-ic-imamlik",
+     2
+    ]
+   ]
+  },
+  {
+   "kod": 700,
+   "ad": "Afghanistan",
+   "atlas": "afganistan",
+   "nokta": 10,
+   "dagilim": [
+    [
+     "afganistan",
+     10
+    ]
+   ]
+  },
+  {
+   "kod": 710,
+   "ad": "China",
+   "atlas": "cin-cumhuriyeti",
+   "nokta": 139,
+   "dagilim": [
+    [
+     "cin-cumhuriyeti",
+     119
+    ],
+    [
+     "mogolistan",
+     15
+    ],
+    [
+     "makao-portekiz",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 711,
+   "ad": "Tibet",
+   "atlas": "tibet-ganden-phodrang",
+   "nokta": 6,
+   "dagilim": [
+    [
+     "tibet-ganden-phodrang",
+     5
+    ],
+    [
+     "cin-cumhuriyeti",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 713,
+   "ad": "Taiwan",
+   "atlas": "japon-tayvani",
+   "nokta": 8,
+   "dagilim": [
+    [
+     "japon-tayvani",
+     8
+    ]
+   ]
+  },
+  {
+   "kod": 730,
+   "ad": "Korea",
+   "atlas": "japon-kore",
+   "nokta": 23,
+   "dagilim": [
+    [
+     "japon-kore",
+     23
+    ]
+   ]
+  },
+  {
+   "kod": 740,
+   "ad": "Japan",
+   "atlas": "meiji-japonya",
+   "nokta": 37,
+   "dagilim": [
+    [
+     "meiji-japonya",
+     37
+    ]
+   ]
+  },
+  {
+   "kod": 750,
+   "ad": "India",
+   "atlas": "ingiliz-hindistani",
+   "nokta": 189,
+   "dagilim": [
+    [
+     "ingiliz-hindistani",
+     131
+    ],
+    [
+     "haydarabad-nizam",
+     9
+    ],
+    [
+     "racput",
+     8
+    ]
+   ]
+  },
+  {
+   "kod": 760,
+   "ad": "Bhutan",
+   "atlas": null,
+   "nokta": 2,
+   "dagilim": [
+    [
+     "bhutan",
+     2
+    ]
+   ]
+  },
+  {
+   "kod": 780,
+   "ad": "Sri Lanka (Ceylon)",
+   "atlas": null,
+   "nokta": 6,
+   "dagilim": [
+    [
+     "ingiliz-seylan",
+     3
+    ],
+    [
+     "ingiltere",
+     3
+    ]
+   ]
+  },
+  {
+   "kod": 781,
+   "ad": "Maldives",
+   "atlas": null,
+   "nokta": 0,
+   "dagilim": []
+  },
+  {
+   "kod": 790,
+   "ad": "Nepal",
+   "atlas": null,
+   "nokta": 1,
+   "dagilim": [
+    [
+     "nepal",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 800,
+   "ad": "Thailand",
+   "atlas": "siyam-chakri",
+   "nokta": 25,
+   "dagilim": [
+    [
+     "siyam-chakri",
+     25
+    ]
+   ]
+  },
+  {
+   "kod": 811,
+   "ad": "Cambodia (Kampuchea)",
+   "atlas": "fransiz-cinhindi",
+   "nokta": 15,
+   "dagilim": [
+    [
+     "fransiz-cinhindi",
+     15
+    ]
+   ]
+  },
+  {
+   "kod": 812,
+   "ad": "Laos",
+   "atlas": "fransiz-cinhindi",
+   "nokta": 7,
+   "dagilim": [
+    [
+     "fransiz-cinhindi",
+     7
+    ]
+   ]
+  },
+  {
+   "kod": 815,
+   "ad": "Vietnam (Annam/Cochin China/Tonkin)",
+   "atlas": "fransiz-cinhindi",
+   "nokta": 24,
+   "dagilim": [
+    [
+     "fransiz-cinhindi",
+     24
+    ]
+   ]
+  },
+  {
+   "kod": 821,
+   "ad": "Federated Malay States",
+   "atlas": "fed-malay-devletleri",
+   "nokta": 5,
+   "dagilim": [
+    [
+     "fed-malay-devletleri",
+     5
+    ]
+   ]
+  },
+  {
+   "kod": 822,
+   "ad": "Unfederated Malay States",
+   "atlas": "ingiliz-malaya",
+   "nokta": 5,
+   "dagilim": [
+    [
+     "ingiliz-malaya",
+     3
+    ],
+    [
+     "cohor-sultanligi",
+     2
+    ]
+   ]
+  },
+  {
+   "kod": 823,
+   "ad": "Sabah (North Borneo)",
+   "atlas": "kuzey-borneo",
+   "nokta": 4,
+   "dagilim": [
+    [
+     "kuzey-borneo",
+     3
+    ],
+    [
+     "ingiltere",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 824,
+   "ad": "Sarawak",
+   "atlas": "sarawak-brooke",
+   "nokta": 8,
+   "dagilim": [
+    [
+     "sarawak-brooke",
+     8
+    ]
+   ]
+  },
+  {
+   "kod": 827,
+   "ad": "Straits Settlements",
+   "atlas": null,
+   "nokta": 2,
+   "dagilim": [
+    [
+     "ingiliz-malaya",
+     2
+    ]
+   ]
+  },
+  {
+   "kod": 835,
+   "ad": "Brunei",
+   "atlas": null,
+   "nokta": 1,
+   "dagilim": [
+    [
+     "brunei-sultanligi",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 840,
+   "ad": "Philippines",
+   "atlas": "amerikan-filipinleri",
+   "nokta": 14,
+   "dagilim": [
+    [
+     "amerikan-filipinleri",
+     13
+    ],
+    [
+     "sulu-sultanligi",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 850,
+   "ad": "Indonesia",
+   "atlas": "hollanda-dogu-hint",
+   "nokta": 70,
+   "dagilim": [
+    [
+     "hollanda-dogu-hint",
+     67
+    ],
+    [
+     "portekiz",
+     1
+    ],
+    [
+     "yogyakarta",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 860,
+   "ad": "East Timor",
+   "atlas": "portekiz-timor",
+   "nokta": 8,
+   "dagilim": [
+    [
+     "portekiz-timor",
+     7
+    ],
+    [
+     "hollanda-dogu-hint",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 900,
+   "ad": "Australia",
+   "atlas": "avustralya",
+   "nokta": 125,
+   "dagilim": [
+    [
+     "avustralya",
+     88
+    ],
+    [
+     "bati-col-aborijin",
+     20
+    ],
+    [
+     "orta-avustralya-aborijin",
+     5
+    ]
+   ]
+  },
+  {
+   "kod": 911,
+   "ad": "Papua",
+   "atlas": null,
+   "nokta": 2,
+   "dagilim": [
+    [
+     "avustralya",
+     2
+    ]
+   ]
+  },
+  {
+   "kod": 912,
+   "ad": "New Guinea (German New Guinea) (Kaiser Wilhelmsland)",
+   "atlas": "almanya",
+   "nokta": 4,
+   "dagilim": [
+    [
+     "almanya",
+     4
+    ]
+   ]
+  },
+  {
+   "kod": 920,
+   "ad": "New Zealand",
+   "atlas": "yeni-zelanda",
+   "nokta": 21,
+   "dagilim": [
+    [
+     "yeni-zelanda",
+     20
+    ],
+    [
+     "maori-kingitanga",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 930,
+   "ad": "New Caledonia and Dependencies",
+   "atlas": null,
+   "nokta": 1,
+   "dagilim": [
+    [
+     "fransa-cumhuriyet",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 940,
+   "ad": "Solomon Islands",
+   "atlas": null,
+   "nokta": 0,
+   "dagilim": []
+  },
+  {
+   "kod": 950,
+   "ad": "Fiji",
+   "atlas": null,
+   "nokta": 2,
+   "dagilim": [
+    [
+     "fiji-kolonisi",
+     2
+    ]
+   ]
+  },
+  {
+   "kod": 960,
+   "ad": "French Polynesia",
+   "atlas": null,
+   "nokta": 1,
+   "dagilim": [
+    [
+     "fransa-cumhuriyet",
+     1
+    ]
+   ]
+  },
+  {
+   "kod": 5200,
+   "ad": "Italian Somaliland",
+   "atlas": null,
+   "nokta": 25,
+   "dagilim": [
+    [
+     "italya",
+     13
+    ],
+    [
+     "somali",
+     12
+    ]
+   ]
+  },
+  {
+   "kod": 7020,
+   "ad": "Bokhara",
+   "atlas": "buhara",
+   "nokta": 10,
+   "dagilim": [
+    [
+     "buhara",
+     7
+    ],
+    [
+     "rusya",
+     3
+    ]
+   ]
+  },
+  {
+   "kod": 7030,
+   "ad": "Khiva",
+   "atlas": "hive",
+   "nokta": 5,
+   "dagilim": [
+    [
+     "hive",
+     5
+    ]
+   ]
+  },
+  {
+   "kod": 7351,
+   "ad": "Southern Sakhalin Island",
+   "atlas": "meiji-japonya",
+   "nokta": 8,
+   "dagilim": [
+    [
+     "meiji-japonya",
+     8
+    ]
+   ]
+  }
+ ],
+ "ciftler": [
+  {
+   "cs": [
+    "United States of America",
+    "Canada"
+   ],
+   "cs_km": 6561,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "United States of America",
+    "Mexico"
+   ],
+   "cs_km": 2522,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Alaska",
+    "Canada"
+   ],
+   "cs_km": 1851,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Canada",
+    "Newfoundland"
+   ],
+   "cs_km": 3573,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Haiti",
+    "Dominican Republic"
+   ],
+   "cs_km": 256,
+   "atlas": [
+    "haiti",
+    "dominik-cumhuriyeti"
+   ],
+   "f": "1886-01-01",
+   "t": "2000-12-31",
+   "sonuc": "mevcut hat var: d1923-ht-do"
+  },
+  {
+   "cs": [
+    "Mexico",
+    "Belize"
+   ],
+   "cs_km": 153,
+   "sonuc": "atlas eslesmesi yok/ayni (meksika, None)"
+  },
+  {
+   "cs": [
+    "Mexico",
+    "Guatemala"
+   ],
+   "cs_km": 824,
+   "atlas": [
+    "meksika",
+    "guatemala"
+   ],
+   "f": "1886-01-01",
+   "t": "2000-12-31",
+   "sonuc": "mevcut hat var: d1923-mx-gt"
+  },
+  {
+   "cs": [
+    "Belize",
+    "Guatemala"
+   ],
+   "cs_km": 270,
+   "sonuc": "atlas eslesmesi yok/ayni (None, guatemala)"
+  },
+  {
+   "cs": [
+    "Guatemala",
+    "Honduras"
+   ],
+   "cs_km": 220,
+   "atlas": [
+    "guatemala",
+    "honduras-cumhuriyeti"
+   ],
+   "f": "1886-01-01",
+   "t": "2000-12-31",
+   "sonuc": "mevcut hat var: d1923-gt-hn"
+  },
+  {
+   "cs": [
+    "Guatemala",
+    "El Salvador"
+   ],
+   "cs_km": 148,
+   "atlas": [
+    "guatemala",
+    "el-salvador-cumhuriyeti"
+   ],
+   "f": "1886-01-01",
+   "t": "2000-12-31",
+   "sonuc": "mevcut hat var: d1923-gt-sv"
+  },
+  {
+   "cs": [
+    "Honduras",
+    "El Salvador"
+   ],
+   "cs_km": 295,
+   "atlas": [
+    "honduras-cumhuriyeti",
+    "el-salvador-cumhuriyeti"
+   ],
+   "f": "1886-01-01",
+   "t": "2000-12-31",
+   "sonuc": "mevcut hat var: d1923-hn-sv"
+  },
+  {
+   "cs": [
+    "Honduras",
+    "Nicaragua"
+   ],
+   "cs_km": 644,
+   "sonuc": "atlas eslesmesi yok/ayni (honduras-cumhuriyeti, None)"
+  },
+  {
+   "cs": [
+    "Nicaragua",
+    "Costa Rica"
+   ],
+   "cs_km": 265,
+   "sonuc": "atlas eslesmesi yok/ayni (None, kosta-rika-cumhuriyeti)"
+  },
+  {
+   "cs": [
+    "Costa Rica",
+    "Panama"
+   ],
+   "cs_km": 281,
+   "atlas": [
+    "kosta-rika-cumhuriyeti",
+    "panama-cumhuriyeti"
+   ],
+   "f": "1903-11-03",
+   "t": "2000-12-31",
+   "sonuc": "mevcut hat var: d1923-cr-pa"
+  },
+  {
+   "cs": [
+    "Panama",
+    "Colombia"
+   ],
+   "cs_km": 280,
+   "atlas": [
+    "panama-cumhuriyeti",
+    "kolombiya-cumhuriyeti"
+   ],
+   "f": "1903-11-03",
+   "t": "2000-12-31",
+   "sonuc": "mevcut hat var: d1923-pa-co"
+  },
+  {
+   "cs": [
+    "Colombia",
+    "Venezuela"
+   ],
+   "cs_km": 2081,
+   "atlas": [
+    "kolombiya-cumhuriyeti",
+    "venezuela-cumhuriyeti"
+   ],
+   "f": "1886-01-01",
+   "t": "2000-12-31",
+   "sonuc": "mevcut hat var: d1923-co-ve"
+  },
+  {
+   "cs": [
+    "Colombia",
+    "Ecuador"
+   ],
+   "cs_km": 829,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Colombia",
+    "Peru"
+   ],
+   "cs_km": 502,
+   "atlas": [
+    "kolombiya-cumhuriyeti",
+    "peru-cumhuriyeti"
+   ],
+   "f": "1886-01-01",
+   "t": "1922-03-24",
+   "sonuc": "mevcut hat var: d1923-co-pe"
+  },
+  {
+   "cs": [
+    "Colombia",
+    "Brazil"
+   ],
+   "cs_km": 1071,
+   "atlas": [
+    "kolombiya-cumhuriyeti",
+    "brezilya-cumhuriyeti"
+   ],
+   "f": "1889-11-15",
+   "t": "1922-03-24",
+   "sonuc": "mevcut hat var: d1923-co-br-kuzey-1,d1923-co-br-kuzey-2,d1923-co-br-kuzey-DEGISTI-taraira"
+  },
+  {
+   "cs": [
+    "Venezuela",
+    "Guyana"
+   ],
+   "cs_km": 609,
+   "atlas": [
+    "venezuela-cumhuriyeti",
+    "ingiliz-guyanasi"
+   ],
+   "f": "1886-01-01",
+   "t": "1966-05-26",
+   "sonuc": "mevcut hat var: d1923-gy-ve"
+  },
+  {
+   "cs": [
+    "Venezuela",
+    "Brazil"
+   ],
+   "cs_km": 1552,
+   "atlas": [
+    "venezuela-cumhuriyeti",
+    "brezilya-cumhuriyeti"
+   ],
+   "f": "1889-11-15",
+   "t": "2000-12-31",
+   "sonuc": "mevcut hat var: d1923-ve-br"
+  },
+  {
+   "cs": [
+    "Guyana",
+    "Surinam"
+   ],
+   "cs_km": 617,
+   "atlas": [
+    "ingiliz-guyanasi",
+    "oyana-trio-halklari"
+   ],
+   "f": "1886-01-01",
+   "t": "1966-05-26",
+   "sonuc": "mevcut hat var: d1950-ingiliz-guya-oyana-trio-h-k1,d1950-ingiliz-guya-oyana-trio-h-k2,d1950-ingiliz-guya-oyana-trio-h-k3"
+  },
+  {
+   "cs": [
+    "Guyana",
+    "Brazil"
+   ],
+   "cs_km": 1026,
+   "atlas": [
+    "ingiliz-guyanasi",
+    "brezilya-cumhuriyeti"
+   ],
+   "f": "1889-11-15",
+   "t": "1966-05-26",
+   "sonuc": "mevcut hat var: d1923-br-gy"
+  },
+  {
+   "cs": [
+    "Surinam",
+    "French Guyana"
+   ],
+   "cs_km": 486,
+   "sonuc": "atlas eslesmesi yok/ayni (oyana-trio-halklari, None)"
+  },
+  {
+   "cs": [
+    "Surinam",
+    "Brazil"
+   ],
+   "cs_km": 325,
+   "atlas": [
+    "oyana-trio-halklari",
+    "brezilya-cumhuriyeti"
+   ],
+   "f": "1889-11-15",
+   "t": "2000-12-31",
+   "sonuc": "mevcut hat var: d1950-oyana-trio-h-brezilya-cum"
+  },
+  {
+   "cs": [
+    "French Guyana",
+    "Brazil"
+   ],
+   "cs_km": 498,
+   "sonuc": "atlas eslesmesi yok/ayni (None, brezilya-cumhuriyeti)"
+  },
+  {
+   "cs": [
+    "Ecuador",
+    "Peru"
+   ],
+   "cs_km": 1098,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Peru",
+    "Brazil"
+   ],
+   "cs_km": 2054,
+   "atlas": [
+    "peru-cumhuriyeti",
+    "brezilya-cumhuriyeti"
+   ],
+   "f": "1909-07-09",
+   "t": "1922-03-24",
+   "sonuc": "mevcut hat var: d1923-br-pe-tabatinga-apaporis,d1923-br-pe"
+  },
+  {
+   "cs": [
+    "Peru",
+    "Bolivia"
+   ],
+   "cs_km": 968,
+   "atlas": [
+    "peru-cumhuriyeti",
+    "bolivya-cumhuriyeti"
+   ],
+   "f": "1909-07-09",
+   "t": "2000-12-31",
+   "sonuc": "mevcut hat var: d1923-bo-pe"
+  },
+  {
+   "cs": [
+    "Peru",
+    "Chile"
+   ],
+   "cs_km": 169,
+   "atlas": [
+    "peru-cumhuriyeti",
+    "sili-cumhuriyeti"
+   ],
+   "f": "1909-07-09",
+   "t": "2000-12-31",
+   "sonuc": "mevcut hat var: d1923-cl-pe-tacna-arica"
+  },
+  {
+   "cs": [
+    "Brazil",
+    "Bolivia"
+   ],
+   "cs_km": 2633,
+   "atlas": [
+    "brezilya-cumhuriyeti",
+    "bolivya-cumhuriyeti"
+   ],
+   "f": "1903-11-17",
+   "t": "1938-07-21",
+   "sonuc": "mevcut hat var: d1923-bo-br"
+  },
+  {
+   "cs": [
+    "Brazil",
+    "Paraguay"
+   ],
+   "cs_km": 936,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Brazil",
+    "Argentina"
+   ],
+   "cs_km": 839,
+   "atlas": [
+    "brezilya-cumhuriyeti",
+    "arjantin-cumhuriyeti"
+   ],
+   "f": "1889-11-15",
+   "t": "2000-12-31",
+   "sonuc": "mevcut hat var: d1923-ar-br,d1923-ar-br-DEGISTI-brasilera"
+  },
+  {
+   "cs": [
+    "Brazil",
+    "Uruguay"
+   ],
+   "cs_km": 765,
+   "atlas": [
+    "brezilya-cumhuriyeti",
+    "uruguay-cumhuriyeti"
+   ],
+   "f": "1889-11-15",
+   "t": "2000-12-31",
+   "sonuc": "mevcut hat var: d1923-br-uy-1,d1923-br-uy-2,d1923-br-uy-invernada"
+  },
+  {
+   "cs": [
+    "Bolivia",
+    "Paraguay"
+   ],
+   "cs_km": 480,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Bolivia",
+    "Chile"
+   ],
+   "cs_km": 838,
+   "atlas": [
+    "bolivya-cumhuriyeti",
+    "sili-cumhuriyeti"
+   ],
+   "f": "1909-07-09",
+   "t": "2000-12-31",
+   "sonuc": "mevcut hat var: d1923-bo-cl-tacna,d1923-bo-cl-1,d1923-bo-cl-2"
+  },
+  {
+   "cs": [
+    "Bolivia",
+    "Argentina"
+   ],
+   "cs_km": 735,
+   "atlas": [
+    "bolivya-cumhuriyeti",
+    "arjantin-cumhuriyeti"
+   ],
+   "f": "1886-01-01",
+   "t": "1938-07-21",
+   "sonuc": "mevcut hat var: d1923-ar-bo"
+  },
+  {
+   "cs": [
+    "Paraguay",
+    "Argentina"
+   ],
+   "cs_km": 1484,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Chile",
+    "Argentina"
+   ],
+   "cs_km": 4800,
+   "atlas": [
+    "sili-cumhuriyeti",
+    "arjantin-cumhuriyeti"
+   ],
+   "f": "1902-11-20",
+   "t": "2000-12-31",
+   "sonuc": "mevcut hat var: d1923-ar-cl-1,d1923-ar-cl-2,d1923-ar-cl-3"
+  },
+  {
+   "cs": [
+    "Argentina",
+    "Uruguay"
+   ],
+   "cs_km": 299,
+   "atlas": [
+    "arjantin-cumhuriyeti",
+    "uruguay-cumhuriyeti"
+   ],
+   "f": "1886-01-01",
+   "t": "2000-12-31",
+   "sonuc": "mevcut hat var: d1923-ar-uy"
+  },
+  {
+   "cs": [
+    "Netherlands",
+    "Belgium"
+   ],
+   "cs_km": 379,
+   "atlas": [
+    "hollanda",
+    "belcika"
+   ],
+   "f": "1886-01-01",
+   "t": "2000-12-31",
+   "sonuc": "mevcut hat var: d1923-be-nl-1,d1923-be-nl-2"
+  },
+  {
+   "cs": [
+    "Netherlands",
+    "Germany (Prussia)"
+   ],
+   "cs_km": 434,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Belgium",
+    "Luxembourg"
+   ],
+   "cs_km": 96,
+   "atlas": [
+    "belcika",
+    "luksemburg"
+   ],
+   "f": "1890-11-23",
+   "t": "2000-12-31",
+   "sonuc": "mevcut hat var: d1923-be-lu"
+  },
+  {
+   "cs": [
+    "Belgium",
+    "France"
+   ],
+   "cs_km": 435,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Belgium",
+    "Germany (Prussia)"
+   ],
+   "cs_km": 102,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Luxembourg",
+    "Germany (Prussia)"
+   ],
+   "cs_km": 153,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "France",
+    "Switzerland"
+   ],
+   "cs_km": 373,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "France",
+    "Spain"
+   ],
+   "cs_km": 551,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "France",
+    "Germany (Prussia)"
+   ],
+   "cs_km": 324,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "France",
+    "Italy/Sardinia"
+   ],
+   "cs_km": 378,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Switzerland",
+    "Germany (Prussia)"
+   ],
+   "cs_km": 333,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Switzerland",
+    "Austria-Hungary"
+   ],
+   "cs_km": 182,
+   "sonuc": "atlas eslesmesi yok/ayni (isvicre, None)"
+  },
+  {
+   "cs": [
+    "Switzerland",
+    "Italy/Sardinia"
+   ],
+   "cs_km": 536,
+   "atlas": [
+    "isvicre",
+    "italya"
+   ],
+   "f": "1886-01-01",
+   "t": "1919-09-10",
+   "sonuc": "mevcut hat var: d1923-it-ch"
+  },
+  {
+   "cs": [
+    "Spain",
+    "Portugal"
+   ],
+   "cs_km": 1011,
+   "atlas": [
+    "ispanya",
+    "portekiz"
+   ],
+   "f": "1886-01-01",
+   "t": "2000-12-31",
+   "sonuc": "mevcut hat var: d1923-es-pt-kuzey,d1923-es-pt-olivenza,d1923-es-pt-guney"
+  },
+  {
+   "cs": [
+    "Germany (Prussia)",
+    "Austria-Hungary"
+   ],
+   "cs_km": 1820,
+   "sonuc": "atlas eslesmesi yok/ayni (almanya, None)"
+  },
+  {
+   "cs": [
+    "Germany (Prussia)",
+    "Russia (Soviet Union)"
+   ],
+   "cs_km": 1114,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Germany (Prussia)",
+    "Denmark"
+   ],
+   "cs_km": 115,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Austria-Hungary",
+    "Italy/Sardinia"
+   ],
+   "cs_km": 598,
+   "sonuc": "atlas eslesmesi yok/ayni (None, italya)"
+  },
+  {
+   "cs": [
+    "Austria-Hungary",
+    "Serbia"
+   ],
+   "cs_km": 588,
+   "sonuc": "atlas eslesmesi yok/ayni (None, sirbistan-kralligi)"
+  },
+  {
+   "cs": [
+    "Austria-Hungary",
+    "Montenegro"
+   ],
+   "cs_km": 210,
+   "sonuc": "atlas eslesmesi yok/ayni (None, karadag)"
+  },
+  {
+   "cs": [
+    "Austria-Hungary",
+    "Rumania"
+   ],
+   "cs_km": 934,
+   "sonuc": "atlas eslesmesi yok/ayni (None, romanya-kralligi)"
+  },
+  {
+   "cs": [
+    "Austria-Hungary",
+    "Russia (Soviet Union)"
+   ],
+   "cs_km": 935,
+   "sonuc": "atlas eslesmesi yok/ayni (None, rusya)"
+  },
+  {
+   "cs": [
+    "Albania",
+    "Serbia"
+   ],
+   "cs_km": 194,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Albania",
+    "Montenegro"
+   ],
+   "cs_km": 203,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Albania",
+    "Greece"
+   ],
+   "cs_km": 206,
+   "atlas": [
+    "arnavutluk-bagimsiz",
+    "yunanistan"
+   ],
+   "f": "1913-08-10",
+   "t": "1921-11-09",
+   "kirpildi": [
+    "d1938-arnavutluk-b-yunanistan",
+    "d1923-gr-al"
+   ],
+   "p95_km": 3.1,
+   "kapsama": 0.875,
+   "ne": [
+    "Albania",
+    "Greece"
+   ],
+   "sonuc": "ESIK ASILDI (BORC)"
+  },
+  {
+   "cs": [
+    "Serbia",
+    "Montenegro"
+   ],
+   "cs_km": 239,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Serbia",
+    "Greece"
+   ],
+   "cs_km": 221,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Serbia",
+    "Bulgaria"
+   ],
+   "cs_km": 409,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Serbia",
+    "Rumania"
+   ],
+   "cs_km": 105,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Greece",
+    "Bulgaria"
+   ],
+   "cs_km": 260,
+   "atlas": [
+    "yunanistan",
+    "bulgaristan-kralligi"
+   ],
+   "f": "1913-08-10",
+   "t": "1919-11-27",
+   "sonuc": "mevcut hat var: d1923-gr-bg-bati"
+  },
+  {
+   "cs": [
+    "Bulgaria",
+    "Rumania"
+   ],
+   "cs_km": 614,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Bulgaria",
+    "Turkey (Ottoman Empire)"
+   ],
+   "cs_km": 345,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Rumania",
+    "Russia (Soviet Union)"
+   ],
+   "cs_km": 548,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Russia (Soviet Union)",
+    "Sweden"
+   ],
+   "cs_km": 577,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Russia (Soviet Union)",
+    "Norway"
+   ],
+   "cs_km": 1233,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Russia (Soviet Union)",
+    "Iran (Persia)"
+   ],
+   "cs_km": 1641,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Russia (Soviet Union)",
+    "Turkey (Ottoman Empire)"
+   ],
+   "cs_km": 454,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Russia (Soviet Union)",
+    "Afghanistan"
+   ],
+   "cs_km": 905,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Russia (Soviet Union)",
+    "China"
+   ],
+   "cs_km": 9646,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Russia (Soviet Union)",
+    "Korea"
+   ],
+   "cs_km": 22,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Russia (Soviet Union)",
+    "India"
+   ],
+   "cs_km": 36,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Russia (Soviet Union)",
+    "Bokhara"
+   ],
+   "cs_km": 1555,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Russia (Soviet Union)",
+    "Khiva"
+   ],
+   "cs_km": 1995,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Russia (Soviet Union)",
+    "Southern Sakhalin Island"
+   ],
+   "cs_km": 189,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Sweden",
+    "Norway"
+   ],
+   "cs_km": 1841,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Guinea-Bissau",
+    "Senegal"
+   ],
+   "cs_km": 312,
+   "sonuc": "atlas eslesmesi yok/ayni (None, fransa-cumhuriyet)"
+  },
+  {
+   "cs": [
+    "Guinea-Bissau",
+    "Guinea"
+   ],
+   "cs_km": 351,
+   "sonuc": "atlas eslesmesi yok/ayni (None, fransa-cumhuriyet)"
+  },
+  {
+   "cs": [
+    "Equatorial Guinea",
+    "Kamerun"
+   ],
+   "cs_km": 475,
+   "sonuc": "atlas eslesmesi yok/ayni (None, alman-kamerun)"
+  },
+  {
+   "cs": [
+    "Gambia",
+    "Senegal"
+   ],
+   "cs_km": 701,
+   "sonuc": "atlas eslesmesi yok/ayni (None, fransa-cumhuriyet)"
+  },
+  {
+   "cs": [
+    "Mali",
+    "Senegal"
+   ],
+   "cs_km": 366,
+   "sonuc": "atlas eslesmesi yok/ayni (fransa-cumhuriyet, fransa-cumhuriyet)"
+  },
+  {
+   "cs": [
+    "Mali",
+    "Benin"
+   ],
+   "cs_km": 224,
+   "sonuc": "atlas eslesmesi yok/ayni (fransa-cumhuriyet, None)"
+  },
+  {
+   "cs": [
+    "Mali",
+    "Mauritania"
+   ],
+   "cs_km": 1633,
+   "sonuc": "atlas eslesmesi yok/ayni (fransa-cumhuriyet, fransa-cumhuriyet)"
+  },
+  {
+   "cs": [
+    "Mali",
+    "Niger"
+   ],
+   "cs_km": 1441,
+   "sonuc": "atlas eslesmesi yok/ayni (fransa-cumhuriyet, fransa-cumhuriyet)"
+  },
+  {
+   "cs": [
+    "Mali",
+    "Cote D'Ivoire"
+   ],
+   "cs_km": 850,
+   "sonuc": "atlas eslesmesi yok/ayni (fransa-cumhuriyet, fransa-cumhuriyet)"
+  },
+  {
+   "cs": [
+    "Mali",
+    "Guinea"
+   ],
+   "cs_km": 821,
+   "sonuc": "atlas eslesmesi yok/ayni (fransa-cumhuriyet, fransa-cumhuriyet)"
+  },
+  {
+   "cs": [
+    "Mali",
+    "Ghana"
+   ],
+   "cs_km": 488,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Mali",
+    "German Togoland"
+   ],
+   "cs_km": 119,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Mali",
+    "Algeria"
+   ],
+   "cs_km": 1472,
+   "sonuc": "atlas eslesmesi yok/ayni (fransa-cumhuriyet, fransa-cumhuriyet)"
+  },
+  {
+   "cs": [
+    "Senegal",
+    "Mauritania"
+   ],
+   "cs_km": 627,
+   "sonuc": "atlas eslesmesi yok/ayni (fransa-cumhuriyet, fransa-cumhuriyet)"
+  },
+  {
+   "cs": [
+    "Senegal",
+    "Guinea"
+   ],
+   "cs_km": 278,
+   "sonuc": "atlas eslesmesi yok/ayni (fransa-cumhuriyet, fransa-cumhuriyet)"
+  },
+  {
+   "cs": [
+    "Benin",
+    "Niger"
+   ],
+   "cs_km": 218,
+   "sonuc": "atlas eslesmesi yok/ayni (None, fransa-cumhuriyet)"
+  },
+  {
+   "cs": [
+    "Benin",
+    "German Togoland"
+   ],
+   "cs_km": 673,
+   "sonuc": "atlas eslesmesi yok/ayni (None, alman-togo)"
+  },
+  {
+   "cs": [
+    "Benin",
+    "Nigeria"
+   ],
+   "cs_km": 772,
+   "sonuc": "atlas eslesmesi yok/ayni (None, ingiltere)"
+  },
+  {
+   "cs": [
+    "Mauritania",
+    "Spanish West Africa"
+   ],
+   "cs_km": 1539,
+   "sonuc": "atlas eslesmesi yok/ayni (fransa-cumhuriyet, None)"
+  },
+  {
+   "cs": [
+    "Mauritania",
+    "Algeria"
+   ],
+   "cs_km": 232,
+   "sonuc": "atlas eslesmesi yok/ayni (fransa-cumhuriyet, fransa-cumhuriyet)"
+  },
+  {
+   "cs": [
+    "Niger",
+    "Nigeria"
+   ],
+   "cs_km": 1365,
+   "atlas": [
+    "fransa-cumhuriyet",
+    "ingiltere"
+   ],
+   "f": "1914-01-01",
+   "t": "1960-08-03",
+   "sonuc": "mevcut hat var: d1923-fransiz-ingiliz-somalisi"
+  },
+  {
+   "cs": [
+    "Niger",
+    "Chad"
+   ],
+   "cs_km": 1235,
+   "sonuc": "atlas eslesmesi yok/ayni (fransa-cumhuriyet, fransa-cumhuriyet)"
+  },
+  {
+   "cs": [
+    "Niger",
+    "Algeria"
+   ],
+   "cs_km": 1135,
+   "sonuc": "atlas eslesmesi yok/ayni (fransa-cumhuriyet, fransa-cumhuriyet)"
+  },
+  {
+   "cs": [
+    "Niger",
+    "Libya"
+   ],
+   "cs_km": 136,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Cote D'Ivoire",
+    "Guinea"
+   ],
+   "cs_km": 536,
+   "sonuc": "atlas eslesmesi yok/ayni (fransa-cumhuriyet, fransa-cumhuriyet)"
+  },
+  {
+   "cs": [
+    "Cote D'Ivoire",
+    "Liberia"
+   ],
+   "cs_km": 518,
+   "atlas": [
+    "fransa-cumhuriyet",
+    "liberya"
+   ],
+   "f": "1898-01-01",
+   "t": "1960-08-07",
+   "sonuc": "mevcut hat var: d1950-fransa-cumhu-liberya,d1950-fransa-cumhu-liberya-k1,d1950-fransa-cumhu-liberya-k2"
+  },
+  {
+   "cs": [
+    "Cote D'Ivoire",
+    "Ghana"
+   ],
+   "cs_km": 644,
+   "atlas": [
+    "fransa-cumhuriyet",
+    "ingiltere"
+   ],
+   "f": "1899-01-01",
+   "t": "1932-09-05",
+   "sonuc": "mevcut hat var: d1923-fransiz-ingiliz-somalisi"
+  },
+  {
+   "cs": [
+    "Guinea",
+    "Liberia"
+   ],
+   "cs_km": 393,
+   "atlas": [
+    "fransa-cumhuriyet",
+    "liberya"
+   ],
+   "f": "1898-09-29",
+   "t": "1958-10-02",
+   "sonuc": "mevcut hat var: d1950-fransa-cumhu-liberya,d1950-fransa-cumhu-liberya-k1,d1950-fransa-cumhu-liberya-k2"
+  },
+  {
+   "cs": [
+    "Guinea",
+    "Sierra Leone"
+   ],
+   "cs_km": 599,
+   "sonuc": "atlas eslesmesi yok/ayni (fransa-cumhuriyet, None)"
+  },
+  {
+   "cs": [
+    "Liberia",
+    "Sierra Leone"
+   ],
+   "cs_km": 256,
+   "sonuc": "atlas eslesmesi yok/ayni (liberya, None)"
+  },
+  {
+   "cs": [
+    "Ghana",
+    "German Togoland"
+   ],
+   "cs_km": 836,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Kamerun",
+    "Nigeria"
+   ],
+   "cs_km": 1326,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Kamerun",
+    "Gabon"
+   ],
+   "cs_km": 439,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Kamerun",
+    "Central African Republic"
+   ],
+   "cs_km": 624,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Kamerun",
+    "Chad"
+   ],
+   "cs_km": 814,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Kamerun",
+    "Congo"
+   ],
+   "cs_km": 1359,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Kamerun",
+    "Congo, Democratic Republic of (Zaire)"
+   ],
+   "cs_km": 77,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Nigeria",
+    "Chad"
+   ],
+   "cs_km": 94,
+   "atlas": [
+    "ingiltere",
+    "fransa-cumhuriyet"
+   ],
+   "f": "1914-01-01",
+   "t": "1960-08-11",
+   "sonuc": "mevcut hat var: d1923-fransiz-ingiliz-somalisi"
+  },
+  {
+   "cs": [
+    "Gabon",
+    "Congo"
+   ],
+   "cs_km": 1425,
+   "sonuc": "atlas eslesmesi yok/ayni (fransa-cumhuriyet, fransa-cumhuriyet)"
+  },
+  {
+   "cs": [
+    "Central African Republic",
+    "Chad"
+   ],
+   "cs_km": 903,
+   "sonuc": "atlas eslesmesi yok/ayni (fransa-cumhuriyet, fransa-cumhuriyet)"
+  },
+  {
+   "cs": [
+    "Central African Republic",
+    "Congo, Democratic Republic of (Zaire)"
+   ],
+   "cs_km": 1243,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Central African Republic",
+    "Sudan"
+   ],
+   "cs_km": 1078,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Chad",
+    "Libya"
+   ],
+   "cs_km": 115,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Chad",
+    "Sudan"
+   ],
+   "cs_km": 1889,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Chad",
+    "Egypt"
+   ],
+   "cs_km": 348,
+   "sonuc": "atlas eslesmesi yok/ayni (fransa-cumhuriyet, None)"
+  },
+  {
+   "cs": [
+    "Congo",
+    "Congo, Democratic Republic of (Zaire)"
+   ],
+   "cs_km": 1556,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Congo",
+    "Angola"
+   ],
+   "cs_km": 175,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Congo, Democratic Republic of (Zaire)",
+    "Uganda"
+   ],
+   "cs_km": 762,
+   "atlas": [
+    "belcika-kongo",
+    "ingiltere"
+   ],
+   "f": "1910-06-16",
+   "t": "1915-02-03",
+   "kirpildi": [
+    "d1923-uganda-belcika-kongo"
+   ],
+   "p95_km": 2.59,
+   "kapsama": 0.872,
+   "ne": [
+    "Democratic Republic of the Congo",
+    "Uganda"
+   ],
+   "sonuc": "ESIK ASILDI (BORC)"
+  },
+  {
+   "cs": [
+    "Congo, Democratic Republic of (Zaire)",
+    "Tanzania (Tanganyika)"
+   ],
+   "cs_km": 969,
+   "atlas": [
+    "belcika-kongo",
+    "alman-dogu-afrikasi"
+   ],
+   "f": "1908-11-15",
+   "t": "1919-06-28",
+   "p95_km": 2.3,
+   "kapsama": 0.418,
+   "ne": [
+    "Democratic Republic of the Congo",
+    "United Republic of Tanzania"
+   ],
+   "sonuc": "ESIK ASILDI (BORC)"
+  },
+  {
+   "cs": [
+    "Congo, Democratic Republic of (Zaire)",
+    "Angola"
+   ],
+   "cs_km": 2197,
+   "atlas": [
+    "belcika-kongo",
+    "portekiz-angola"
+   ],
+   "f": "1908-11-15",
+   "t": "1960-06-30",
+   "sonuc": "mevcut hat var: d1923-angola-belcika-kongo"
+  },
+  {
+   "cs": [
+    "Congo, Democratic Republic of (Zaire)",
+    "Zambia"
+   ],
+   "cs_km": 1959,
+   "atlas": [
+    "belcika-kongo",
+    "ingiltere"
+   ],
+   "f": "1911-08-18",
+   "t": "1915-02-03",
+   "kirpildi": [
+    "d1923-uganda-belcika-kongo"
+   ],
+   "p95_km": 2.98,
+   "kapsama": 0.885,
+   "ne": [
+    "Democratic Republic of the Congo",
+    "Zambia"
+   ],
+   "sonuc": "ESIK ASILDI (BORC)"
+  },
+  {
+   "cs": [
+    "Congo, Democratic Republic of (Zaire)",
+    "Sudan"
+   ],
+   "cs_km": 557,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Uganda",
+    "Kenya"
+   ],
+   "cs_km": 842,
+   "sonuc": "atlas eslesmesi yok/ayni (ingiltere, None)"
+  },
+  {
+   "cs": [
+    "Uganda",
+    "Tanzania (Tanganyika)"
+   ],
+   "cs_km": 468,
+   "atlas": [
+    "ingiltere",
+    "alman-dogu-afrikasi"
+   ],
+   "f": "1902-05-15",
+   "t": "1919-06-28",
+   "sonuc": "mevcut hat var: d1900-alman-dogu-a-ingiltere-1,d1900-alman-dogu-a-ingiltere-2,d1900-alman-dogu-a-ingiltere-3"
+  },
+  {
+   "cs": [
+    "Uganda",
+    "Ethiopia"
+   ],
+   "cs_km": 24,
+   "atlas": [
+    "ingiltere",
+    "habesistan"
+   ],
+   "f": "1907-12-06",
+   "t": "1926-09-27",
+   "sonuc": "mevcut hat var: d1923-habesistan-ingiliz-somalisi"
+  },
+  {
+   "cs": [
+    "Uganda",
+    "Sudan"
+   ],
+   "cs_km": 636,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Kenya",
+    "Tanzania (Tanganyika)"
+   ],
+   "cs_km": 733,
+   "sonuc": "atlas eslesmesi yok/ayni (None, alman-dogu-afrikasi)"
+  },
+  {
+   "cs": [
+    "Kenya",
+    "Ethiopia"
+   ],
+   "cs_km": 741,
+   "sonuc": "atlas eslesmesi yok/ayni (None, habesistan)"
+  },
+  {
+   "cs": [
+    "Kenya",
+    "Italian Somaliland"
+   ],
+   "cs_km": 678,
+   "sonuc": "atlas eslesmesi yok/ayni (None, None)"
+  },
+  {
+   "cs": [
+    "Tanzania (Tanganyika)",
+    "Mozambique"
+   ],
+   "cs_km": 663,
+   "atlas": [
+    "alman-dogu-afrikasi",
+    "portekiz-mozambik"
+   ],
+   "f": "1891-06-11",
+   "t": "1919-06-28",
+   "sonuc": "mevcut hat var: d1900-alman-dogu-a-portekiz-moz-2,d1900-alman-dogu-a-portekiz-moz-3,d1900-alman-dogu-a-portekiz-moz-4"
+  },
+  {
+   "cs": [
+    "Tanzania (Tanganyika)",
+    "Zambia"
+   ],
+   "cs_km": 307,
+   "atlas": [
+    "alman-dogu-afrikasi",
+    "ingiltere"
+   ],
+   "f": "1911-08-18",
+   "t": "1919-06-28",
+   "sonuc": "mevcut hat var: d1900-alman-dogu-a-ingiltere-1,d1900-alman-dogu-a-ingiltere-2,d1900-alman-dogu-a-ingiltere-3"
+  },
+  {
+   "cs": [
+    "Tanzania (Tanganyika)",
+    "Malawi"
+   ],
+   "cs_km": 452,
+   "atlas": [
+    "alman-dogu-afrikasi",
+    "ingiltere"
+   ],
+   "f": "1895-01-01",
+   "t": "1919-06-28",
+   "sonuc": "mevcut hat var: d1900-alman-dogu-a-ingiltere-1,d1900-alman-dogu-a-ingiltere-2,d1900-alman-dogu-a-ingiltere-3"
+  },
+  {
+   "cs": [
+    "British Somaliland (Somaliland Republic)",
+    "Djibouti"
+   ],
+   "cs_km": 71,
+   "atlas": [
+    "ingiltere",
+    "fransa-cumhuriyet"
+   ],
+   "f": "1886-01-01",
+   "t": "1960-06-26",
+   "sonuc": "mevcut hat var: d1923-fransiz-ingiliz-somalisi"
+  },
+  {
+   "cs": [
+    "British Somaliland (Somaliland Republic)",
+    "Ethiopia"
+   ],
+   "cs_km": 727,
+   "atlas": [
+    "ingiltere",
+    "habesistan"
+   ],
+   "f": "1897-05-14",
+   "t": "1936-06-01",
+   "sonuc": "mevcut hat var: d1923-habesistan-ingiliz-somalisi"
+  },
+  {
+   "cs": [
+    "British Somaliland (Somaliland Republic)",
+    "Italian Somaliland"
+   ],
+   "cs_km": 448,
+   "sonuc": "atlas eslesmesi yok/ayni (ingiltere, None)"
+  },
+  {
+   "cs": [
+    "Djibouti",
+    "Ethiopia"
+   ],
+   "cs_km": 331,
+   "atlas": [
+    "fransa-cumhuriyet",
+    "habesistan"
+   ],
+   "f": "1897-05-14",
+   "t": "1936-06-01",
+   "sonuc": "mevcut hat var: d1923-habesistan-fransiz-somalisi"
+  },
+  {
+   "cs": [
+    "Djibouti",
+    "Eritrea"
+   ],
+   "cs_km": 109,
+   "atlas": [
+    "fransa-cumhuriyet",
+    "italya"
+   ],
+   "f": "1889-01-01",
+   "t": "1936-06-01",
+   "sonuc": "mevcut hat var: d1923-eritre-fransiz-somalisi,d1923-fr-it-1,d1923-fr-it-2"
+  },
+  {
+   "cs": [
+    "Ethiopia",
+    "Eritrea"
+   ],
+   "cs_km": 878,
+   "atlas": [
+    "habesistan",
+    "italya"
+   ],
+   "f": "1897-05-14",
+   "t": "1936-06-01",
+   "sonuc": "mevcut hat var: d1923-eritre-habesistan"
+  },
+  {
+   "cs": [
+    "Ethiopia",
+    "Sudan"
+   ],
+   "cs_km": 1639,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Ethiopia",
+    "Italian Somaliland"
+   ],
+   "cs_km": 815,
+   "sonuc": "atlas eslesmesi yok/ayni (habesistan, None)"
+  },
+  {
+   "cs": [
+    "Eritrea",
+    "Sudan"
+   ],
+   "cs_km": 600,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Angola",
+    "Zambia"
+   ],
+   "cs_km": 1107,
+   "atlas": [
+    "portekiz-angola",
+    "ingiltere"
+   ],
+   "f": "1911-08-18",
+   "t": "1953-08-01",
+   "sonuc": "mevcut hat var: d1950-portekiz-ang-ingiltere-k1,d1950-portekiz-ang-ingiltere-k2,d1950-portekiz-ang-ingiltere-k3"
+  },
+  {
+   "cs": [
+    "Angola",
+    "Namibia"
+   ],
+   "cs_km": 1233,
+   "atlas": [
+    "portekiz-angola",
+    "alman-guneybati-afrikasi"
+   ],
+   "f": "1905-05-30",
+   "t": "1915-07-09",
+   "p95_km": 1.58,
+   "kapsama": 0.978,
+   "ne": [
+    "Angola",
+    "Namibia"
+   ],
+   "sonuc": "YAZILDI"
+  },
+  {
+   "cs": [
+    "Mozambique",
+    "Zambia"
+   ],
+   "cs_km": 406,
+   "atlas": [
+    "portekiz-mozambik",
+    "ingiltere"
+   ],
+   "f": "1911-08-18",
+   "t": "1953-08-01",
+   "sonuc": "mevcut hat var: d1891-guneyrodezya-mozambik-bsac,d1923-mozambik-svaziland"
+  },
+  {
+   "cs": [
+    "Mozambique",
+    "Zimbabwe (Rhodesia)"
+   ],
+   "cs_km": 1169,
+   "atlas": [
+    "portekiz-mozambik",
+    "ingiliz-guney-rodezya"
+   ],
+   "f": "1900-01-29",
+   "t": "1953-08-01",
+   "sonuc": "mevcut hat var: d1922-portekiz-moz-ingiliz-gune-1,d1922-portekiz-moz-ingiliz-gune-2"
+  },
+  {
+   "cs": [
+    "Mozambique",
+    "Malawi"
+   ],
+   "cs_km": 1427,
+   "atlas": [
+    "portekiz-mozambik",
+    "ingiltere"
+   ],
+   "f": "1895-01-01",
+   "t": "1953-08-01",
+   "sonuc": "mevcut hat var: d1891-guneyrodezya-mozambik-bsac,d1923-mozambik-svaziland"
+  },
+  {
+   "cs": [
+    "Mozambique",
+    "South Africa"
+   ],
+   "cs_km": 514,
+   "atlas": [
+    "portekiz-mozambik",
+    "guney-afrika-birligi"
+   ],
+   "f": "1910-05-31",
+   "t": "1961-05-31",
+   "sonuc": "mevcut hat var: d1923-mozambik-guney-afrika"
+  },
+  {
+   "cs": [
+    "Mozambique",
+    "Swaziland (Eswatini)"
+   ],
+   "cs_km": 112,
+   "atlas": [
+    "portekiz-mozambik",
+    "ingiliz-svaziland"
+   ],
+   "f": "1903-01-01",
+   "t": "1968-09-06",
+   "sonuc": "mevcut hat var: d1950-portekiz-moz-ingiliz-svaz-k1,d1950-portekiz-moz-ingiliz-svaz-k2,d1950-portekiz-moz-ingiliz-svaz-k3"
+  },
+  {
+   "cs": [
+    "Zambia",
+    "Zimbabwe (Rhodesia)"
+   ],
+   "cs_km": 689,
+   "atlas": [
+    "ingiltere",
+    "ingiliz-guney-rodezya"
+   ],
+   "f": "1911-08-18",
+   "t": "1953-08-01",
+   "sonuc": "mevcut hat var: d1950-ingiltere-ingiliz-gune,d1950-ingiliz-gune-ingiltere"
+  },
+  {
+   "cs": [
+    "Zambia",
+    "Malawi"
+   ],
+   "cs_km": 764,
+   "sonuc": "atlas eslesmesi yok/ayni (ingiltere, ingiltere)"
+  },
+  {
+   "cs": [
+    "Zambia",
+    "Namibia"
+   ],
+   "cs_km": 197,
+   "atlas": [
+    "ingiltere",
+    "alman-guneybati-afrikasi"
+   ],
+   "f": "1911-08-18",
+   "t": "1915-07-09",
+   "sonuc": "mevcut hat var: d1905-alman-guneyb-ingiltere"
+  },
+  {
+   "cs": [
+    "Zimbabwe (Rhodesia)",
+    "South Africa"
+   ],
+   "cs_km": 205,
+   "atlas": [
+    "ingiliz-guney-rodezya",
+    "guney-afrika-birligi"
+   ],
+   "f": "1910-05-31",
+   "t": "1953-08-01",
+   "sonuc": "mevcut hat var: d1923-guneyrodezya-guney-afrika"
+  },
+  {
+   "cs": [
+    "Zimbabwe (Rhodesia)",
+    "Botswana"
+   ],
+   "cs_km": 772,
+   "atlas": [
+    "ingiliz-guney-rodezya",
+    "ingiltere"
+   ],
+   "f": "1893-11-04",
+   "t": "1953-08-01",
+   "sonuc": "mevcut hat var: d1950-ingiltere-ingiliz-gune,d1950-ingiliz-gune-ingiltere"
+  },
+  {
+   "cs": [
+    "South Africa",
+    "Namibia"
+   ],
+   "cs_km": 925,
+   "atlas": [
+    "guney-afrika-birligi",
+    "alman-guneybati-afrikasi"
+   ],
+   "f": "1910-05-31",
+   "t": "1915-07-09",
+   "sonuc": "mevcut hat var: d1910-guney-afrika-alman-guneyb"
+  },
+  {
+   "cs": [
+    "South Africa",
+    "Lesotho"
+   ],
+   "cs_km": 732,
+   "sonuc": "atlas eslesmesi yok/ayni (guney-afrika-birligi, None)"
+  },
+  {
+   "cs": [
+    "South Africa",
+    "Botswana"
+   ],
+   "cs_km": 1529,
+   "atlas": [
+    "guney-afrika-birligi",
+    "ingiltere"
+   ],
+   "f": "1910-05-31",
+   "t": "1961-05-31",
+   "sonuc": "mevcut hat var: d1950-guney-afrika-ingiltere"
+  },
+  {
+   "cs": [
+    "South Africa",
+    "Swaziland (Eswatini)"
+   ],
+   "cs_km": 433,
+   "atlas": [
+    "guney-afrika-birligi",
+    "ingiliz-svaziland"
+   ],
+   "f": "1910-05-31",
+   "t": "1961-05-31",
+   "sonuc": "mevcut hat var: d1950-guney-afrika-ingiliz-svaz"
+  },
+  {
+   "cs": [
+    "Namibia",
+    "Botswana"
+   ],
+   "cs_km": 1371,
+   "atlas": [
+    "alman-guneybati-afrikasi",
+    "ingiltere"
+   ],
+   "f": "1904-01-12",
+   "t": "1915-07-09",
+   "sonuc": "mevcut hat var: d1905-alman-guneyb-ingiltere"
+  },
+  {
+   "cs": [
+    "Morocco",
+    "Spanish Morocco"
+   ],
+   "cs_km": 737,
+   "sonuc": "atlas eslesmesi yok/ayni (fas-fransiz-himayesi, fas-fransiz-himayesi)"
+  },
+  {
+   "cs": [
+    "Morocco",
+    "Algeria"
+   ],
+   "cs_km": 1412,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Spanish Morocco",
+    "Spanish West Africa"
+   ],
+   "cs_km": 439,
+   "sonuc": "atlas eslesmesi yok/ayni (fas-fransiz-himayesi, None)"
+  },
+  {
+   "cs": [
+    "Spanish Morocco",
+    "Algeria"
+   ],
+   "cs_km": 105,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Spanish West Africa",
+    "Algeria"
+   ],
+   "cs_km": 47,
+   "sonuc": "atlas eslesmesi yok/ayni (None, fransa-cumhuriyet)"
+  },
+  {
+   "cs": [
+    "Algeria",
+    "Tunisia"
+   ],
+   "cs_km": 887,
+   "atlas": [
+    "fransa-cumhuriyet",
+    "tunus-beyligi-fransiz"
+   ],
+   "f": "1886-01-01",
+   "t": "1956-03-20",
+   "sonuc": "mevcut hat var: d1950-fransa-cumhu-tunus-beylig-k1,d1950-fransa-cumhu-tunus-beylig-k2,d1950-fransa-cumhu-tunus-beylig-k3"
+  },
+  {
+   "cs": [
+    "Algeria",
+    "Libya"
+   ],
+   "cs_km": 1527,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Tunisia",
+    "Libya"
+   ],
+   "cs_km": 444,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Libya",
+    "Egypt"
+   ],
+   "cs_km": 1707,
+   "sonuc": "atlas eslesmesi yok/ayni (italya, None)"
+  },
+  {
+   "cs": [
+    "Sudan",
+    "Egypt"
+   ],
+   "cs_km": 1773,
+   "sonuc": "atlas eslesmesi yok/ayni (ingiliz-sudani, None)"
+  },
+  {
+   "cs": [
+    "Iran (Persia)",
+    "Turkey (Ottoman Empire)"
+   ],
+   "cs_km": 1601,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Iran (Persia)",
+    "Afghanistan"
+   ],
+   "cs_km": 841,
+   "atlas": [
+    "kacar",
+    "afganistan"
+   ],
+   "f": "1886-01-01",
+   "t": "1925-10-31",
+   "sonuc": "mevcut hat var: d1923-ir-af-kuzey,d1923-ir-af-guney,d1923-ir-af-FIILI-orta"
+  },
+  {
+   "cs": [
+    "Iran (Persia)",
+    "India"
+   ],
+   "cs_km": 804,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Turkey (Ottoman Empire)",
+    "Egypt"
+   ],
+   "cs_km": 221,
+   "sonuc": "atlas eslesmesi yok/ayni (osmanli, None)"
+  },
+  {
+   "cs": [
+    "United Arab Emirates",
+    "Oman"
+   ],
+   "cs_km": 513,
+   "sonuc": "atlas eslesmesi yok/ayni (None, umman)"
+  },
+  {
+   "cs": [
+    "Afghanistan",
+    "India"
+   ],
+   "cs_km": 2288,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Afghanistan",
+    "Bokhara"
+   ],
+   "cs_km": 1050,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "China",
+    "Tibet"
+   ],
+   "cs_km": 4481,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "China",
+    "Korea"
+   ],
+   "cs_km": 884,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "China",
+    "India"
+   ],
+   "cs_km": 2085,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "China",
+    "Laos"
+   ],
+   "cs_km": 336,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "China",
+    "Vietnam (Annam/Cochin China/Tonkin)"
+   ],
+   "cs_km": 965,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Tibet",
+    "India"
+   ],
+   "cs_km": 1966,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Tibet",
+    "Bhutan"
+   ],
+   "cs_km": 545,
+   "sonuc": "atlas eslesmesi yok/ayni (tibet-ganden-phodrang, None)"
+  },
+  {
+   "cs": [
+    "Tibet",
+    "Nepal"
+   ],
+   "cs_km": 1038,
+   "sonuc": "atlas eslesmesi yok/ayni (tibet-ganden-phodrang, None)"
+  },
+  {
+   "cs": [
+    "India",
+    "Bhutan"
+   ],
+   "cs_km": 402,
+   "sonuc": "atlas eslesmesi yok/ayni (ingiliz-hindistani, None)"
+  },
+  {
+   "cs": [
+    "India",
+    "Nepal"
+   ],
+   "cs_km": 1389,
+   "sonuc": "atlas eslesmesi yok/ayni (ingiliz-hindistani, None)"
+  },
+  {
+   "cs": [
+    "India",
+    "Thailand"
+   ],
+   "cs_km": 1788,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "India",
+    "Laos"
+   ],
+   "cs_km": 230,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Thailand",
+    "Cambodia (Kampuchea)"
+   ],
+   "cs_km": 663,
+   "atlas": [
+    "siyam-chakri",
+    "fransiz-cinhindi"
+   ],
+   "f": "1907-03-23",
+   "t": "1953-11-09",
+   "sonuc": "mevcut hat var: d1923-si-fc-DEGISTI-mekong-1,d1923-si-fc-DEGISTI-mekong-2,d1923-si-fc-kara-1"
+  },
+  {
+   "cs": [
+    "Thailand",
+    "Laos"
+   ],
+   "cs_km": 1546,
+   "atlas": [
+    "siyam-chakri",
+    "fransiz-cinhindi"
+   ],
+   "f": "1904-02-18",
+   "t": "1953-10-22",
+   "sonuc": "mevcut hat var: d1923-si-fc-DEGISTI-mekong-1,d1923-si-fc-DEGISTI-mekong-2,d1923-si-fc-kara-1"
+  },
+  {
+   "cs": [
+    "Thailand",
+    "Federated Malay States"
+   ],
+   "cs_km": 108,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Thailand",
+    "Unfederated Malay States"
+   ],
+   "cs_km": 333,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Cambodia (Kampuchea)",
+    "Laos"
+   ],
+   "cs_km": 394,
+   "sonuc": "atlas eslesmesi yok/ayni (fransiz-cinhindi, fransiz-cinhindi)"
+  },
+  {
+   "cs": [
+    "Cambodia (Kampuchea)",
+    "Vietnam (Annam/Cochin China/Tonkin)"
+   ],
+   "cs_km": 952,
+   "sonuc": "atlas eslesmesi yok/ayni (fransiz-cinhindi, fransiz-cinhindi)"
+  },
+  {
+   "cs": [
+    "Laos",
+    "Vietnam (Annam/Cochin China/Tonkin)"
+   ],
+   "cs_km": 1611,
+   "sonuc": "atlas eslesmesi yok/ayni (fransiz-cinhindi, fransiz-cinhindi)"
+  },
+  {
+   "cs": [
+    "Federated Malay States",
+    "Unfederated Malay States"
+   ],
+   "cs_km": 954,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Federated Malay States",
+    "Straits Settlements"
+   ],
+   "cs_km": 93,
+   "sonuc": "atlas eslesmesi yok/ayni (fed-malay-devletleri, None)"
+  },
+  {
+   "cs": [
+    "Unfederated Malay States",
+    "Straits Settlements"
+   ],
+   "cs_km": 140,
+   "sonuc": "atlas eslesmesi yok/ayni (ingiliz-malaya, None)"
+  },
+  {
+   "cs": [
+    "Sabah (North Borneo)",
+    "Sarawak"
+   ],
+   "cs_km": 114,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Sabah (North Borneo)",
+    "Indonesia"
+   ],
+   "cs_km": 240,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Sarawak",
+    "Brunei"
+   ],
+   "cs_km": 394,
+   "sonuc": "atlas eslesmesi yok/ayni (sarawak-brooke, None)"
+  },
+  {
+   "cs": [
+    "Sarawak",
+    "Indonesia"
+   ],
+   "cs_km": 1134,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Indonesia",
+    "East Timor"
+   ],
+   "cs_km": 186,
+   "atlas": [
+    "hollanda-dogu-hint",
+    "portekiz-timor"
+   ],
+   "f": "1886-01-01",
+   "t": "1942-02-24",
+   "p95_km": 5.47,
+   "kapsama": 0.63,
+   "ne": [
+    "Indonesia",
+    "East Timor"
+   ],
+   "sonuc": "ESIK ASILDI (BORC)"
+  },
+  {
+   "cs": [
+    "Indonesia",
+    "Papua"
+   ],
+   "cs_km": 522,
+   "sonuc": "atlas eslesmesi yok/ayni (hollanda-dogu-hint, None)"
+  },
+  {
+   "cs": [
+    "Indonesia",
+    "New Guinea (German New Guinea) (Kaiser Wilhelmsland)"
+   ],
+   "cs_km": 328,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  },
+  {
+   "cs": [
+    "Papua",
+    "New Guinea (German New Guinea) (Kaiser Wilhelmsland)"
+   ],
+   "cs_km": 784,
+   "sonuc": "atlas eslesmesi yok/ayni (None, almanya)"
+  },
+  {
+   "cs": [
+    "Bokhara",
+    "Khiva"
+   ],
+   "cs_km": 528,
+   "sonuc": "NE ulkesi kesitteki CShapes ulkesini temsil etmiyor"
+  }
+ ]
+}
