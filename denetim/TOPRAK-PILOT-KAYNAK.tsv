@@ -1,0 +1,18 @@
+no	hüküm	baslangic	bitis	kaynak_url	dayanak	not
+1	okunmadi					Bender (isg 1789-11-14..1792-01-09) ve Kili (isg 1790-10-24..1792-01-09) atlasta ZATEN VAR; yalnız Akkirman'da 1789 isg yok. Akkirman 1789 için akademik kaynak okunamadı (TDV 403; akkermanfortress doğrulama sayfası).
+2	okunmadi					Atlasta 1739-1830 kesintisiz Osmanlı. Açılan akademik metin (Meriage, Slavic Review) yalnız ilk sayfa, Belgrad yok; TDV 403. Arama sonuçları dayanak sayılmadı.
+3	eksik-dogrulandi	1853-07-01	1857-03-01	https://mek.oszk.hu/03400/03407/html/385.html	The Austrian occupation of the Danubian principalities lasted until the end of March 1857.	History of Transylvania. Aynı sayfa: Rus birlikleri Temmuz 1853. Gün yok (ay hassasiyeti; bitiş Mart 1857 sonu). Rus->Avusturya devir ayı (1854) bu sayfadan doğrulanmadı. Sayfa Yaş'ı ayrıca anmıyor, Prenslikleri anıyor.
+4	atlas-dogru	1456		https://www.fhw.gr/chronos/projects/fragokratia/en/webpages/ath_flo_gen.html	In 1456, though, the Turks ... seized Athens	Şehir 1456. Sayfada 1458 yalnız Akropolis'in camiye çevrilmesi; 1458-06-04 teslim günü doğrulanmadı (Setton cildi metni açılmadı).
+5	okunmadi					Iorga (fr.wikisource, Histoire des Roumains /09) yalnız "Braila fut incendiée" (1595 Tuna seferi); 1595-1601 Mihai hâkimiyetini kanıtlamıyor. TDV 403.
+6	eksik-dogrulandi	1600	1600	https://fr.wikisource.org/wiki/Histoire_des_Roumains_et_de_leur_civilisation/09	le chancelier Zamoyski avait repris la Moldavie	Iorga; aynı bölüm Voyvoda'nın adamlarının Yaş'a girdiğini yazar. Mayıs/Eylül ayları okunan pasajda yok. Sayfa WebFetch ile okundu; sonradan düz istek 403 verdi.
+7	okunmadi		1435	https://belleten.gov.tr/tam-metin/2634/tur	İbrahim Bey, Hamidili’nden aldığı yerleri iade etti.	KISMİ: Şafakcı, Belleten 84/299 (2020): 839 (1435-36) barışında Hamidili geri. Isparta/Eğirdir adı ve 1433 alışı geçmiyor; aynı makale sonraki bir barışta Hamidili'nin İbrahim'e bırakıldığını da yazar.
+8	okunmadi					1471 Konya geri alışı için okunan akademik metin yok (Belleten 2634 bu dönemi anlatmıyor).
+9	celiski	1624		https://dergipark.org.tr/en/pub/jiees/issue/58859/777836	surrounded Kefe, one of the Ottoman strongholds in Crimea	Makale özeti: kardeşler 1624'te Kefe'yi KUŞATTI; zapt demiyor, 1610'lar yok. Tam metin (PDF) okunmadı. Özet WebFetch aktarımı.
+10	okunmadi					Iranica 403; TDV 403. 1743 Kerkük için okunan akademik metin yok.
+11	eksik-dogrulandi			https://repository.najah.edu/items/08833c2c-8dde-4ec8-8709-d3d518a8b298	this campaign lasting for sixteen days exactly	Ebü'z-Zeheb'in Şam kuşatması/seferi (varış-ayrılış 16 gün). Okunan özette gün/ay/1771 yılı yok; başlık aralığı 1727-1773. Şehrin fiilen tutulduğu süre ayrıca teyit edilmeli.
+12	okunmadi					Cambridge IJMES dipnotu yalnız "Abd el-Gelil Sultan du Fezzan, assassiné en 1842" (Subtil 1844) künyesini verir; 1831 ve Murzuk doğrulanmadı, metin ücretli.
+13	okunmadi					TDV 403; Iranica 403. Arama özetleri sayılmadı.
+14	okunmadi					1633 Revan kaybı için okunan akademik metin yok.
+15	okunmadi					Atlas 1552 / madde 1554: okunan akademik metin yok (İSAM yalnız PDF).
+16	okunmadi		1745	https://countrystudies.us/libya/16.htm	and extended his authority into Cyrenaica.	Library of Congress ülke incelemesi: Ahmed (1711-45) Berka'ya yayıldı; yıl vermiyor. Atlas 1711-07 da madde 1715 de doğrulanmadı.
+17	okunmadi					1363 / 1372 Filibe: TDV 403; okunan akademik metin yok.

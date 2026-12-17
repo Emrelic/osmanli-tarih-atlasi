@@ -5,7 +5,7 @@
 // ③ iki bağımsız akademik kaynak OKUNMUŞ (KISMİ / tek bağımsız / aynı yazar / yalnız-özet BAĞLANMAZ).
 // Künyeye eşlenmeyen ad → js/app.js çok taraflı ekleyici `taraflar[]` ile künyeye ekler (pencere sınavı dahil).
 window.KRONOLOJI_YENI_DUNYA_1216 = [
- { "kimlik":"m-038135",
+ { "kimlik":"m-038135","toprak":true, 
   "t": "1470-01-01",
   "b": "İnka, Chachapoya ülkesini (kuzeydoğu Peru) boyunduruk altına aldı (≈1460-1470)",
   "tur": "toprak-kazanc",

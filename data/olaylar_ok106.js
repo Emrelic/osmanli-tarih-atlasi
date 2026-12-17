@@ -59,7 +59,7 @@
 
 window.OLAYLAR_OK106 = [
 
-  { taraflar: ["osmanli"], kimlik:"m-015418", onem:4, dunya:1, bolge_onem:3, puan_s:"v2", tur:"antlasma", kapsam:"ic", t:"1847-05-31", k:"antlasma", etiket:["antlasma","diplomasi","toprak-kayip","konu-askeri","konu-diplomasi"], antlasma_id:"erzurum-1847",
+  { taraflar: ["osmanli"], kimlik:"m-015418","toprak":true,  onem:4, dunya:1, bolge_onem:3, puan_s:"v2", tur:"antlasma", kapsam:"ic", t:"1847-05-31", k:"antlasma", etiket:["antlasma","diplomasi","toprak-kayip","konu-askeri","konu-diplomasi"], antlasma_id:"erzurum-1847",
     b:"II. Erzurum Antlaşması — Şattülarap sınırı ve Hûzistan kıyısının bırakılması",
     gun:"Mayıs 1847", yer:"Erzurum", yer_id:"Abâdân",
     d:"Yüzyılı aşkın süredir çözülemeyen Osmanlı-İran sınır anlaşmazlığı, İngiliz ve Rus arabuluculuğunda yürütülen uzun görüşmelerin ardından Erzurum'da imzalanan ikinci antlaşmayla düzenlendi. Şattülarap suyolunun tamamı Osmanlı'da kaldı; buna karşılık nehrin doğu yakasındaki yerleşimler -Muhammere limanı ve karşısındaki Abadan adası dâhil- Kaçarlar'a bırakıldı. Böylece Basra'nın 1546'daki ilhakından beri Osmanlı idaresinde sayılan Hûzistan kıyı şeridi üç yüz yıl sonra elden çıktı. Antlaşmanın çizdiği hattı yerinde tesbit etmek üzere kurulan sınır komisyonunun üyesi Mehmed Hurşid Paşa, 1848-1852 arasında bölgeyi dolaşarak Seyâhatnâme-i Hudûd'u kaleme aldı.",
@@ -79,7 +79,7 @@ window.OLAYLAR_OK106 = [
   //    `yer_id:"Yenikale"`ye çevrilebilir — koordinatörün kararı.
   // 🔁 KUTU-H6-1015 (0082/H-0070): t hicrî yıl kuralıyla 1703-01-01 → 1703-05-17 (1 Muharrem 1115;
   //    1115 ∩ 1703'ün ilk günü) — yerleşimin kur:/d: ucu ile birlikte. Nokta artık bağlı ⇒ yer_id Yenikale.
-  { taraflar: ["osmanli"], kimlik:"m-013102", onem:2, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"ic", t:"1703-05-17", k:"mimari", etiket:["mimari","denizcilik","konu-askeri","konu-imar"],
+  { taraflar: ["osmanli"], kimlik:"m-013102","toprak":true,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"ic", t:"1703-05-17", k:"mimari", etiket:["mimari","denizcilik","konu-askeri","konu-imar"],
     b:"Yenikale'nin inşası — Kerç Boğazı'nın kilitlenmesi",
     gun:"1115 (1703)", yer:"Yenikale, Kerç Boğazı", yer_id:"Yenikale", ic_not_gun:"Hicrî 1115 = 17 Mayıs 1703 – 5 Mayıs 1704 (tablo, Gregoryen); TDV mîlâdî 1703 der ⇒ kesişimin ilk günü 1703-05-17 (CLAUDE.md hicrî yıl kuralı). Gün kaynakta yok. KUTU-H6-1015.",
     d:"Azak'ın 1700'de Rusya'ya bırakılmasının ardından Karadeniz'in Azak Denizi'ne açılan tek kapısı stratejik bir sınır hattına dönüştü. Osmanlı Devleti, Kerç şehrinin on kilometre kuzeydoğusunda Akıntı Burnu mevkiinde yeni bir istihkâm yaptırarak boğaz geçişini top menziline aldı; kaleye kelimenin kendisi olan Yenikale adı verildi. Kale yetmiş yıl boyunca Kırım'ın doğu kilidi olarak kaldı ve 1774 Küçük Kaynarca Antlaşması'nın on dokuzuncu maddesiyle Kerç ile birlikte Rusya'ya terkedildi.",
@@ -109,7 +109,7 @@ window.OLAYLAR_OK106 = [
   //    bozucudur, :1097), bağlandığında kendiliğinden doğru noktaya oturur.
   // ═══════════════════════════════════════════════════════════════════
 
-  { kimlik:"m-011529", dunya:1, bolge_onem:2, puan_s:"v2", bolge:2, t:"1571-01-01", k:"idari", etiket:["siyaset","konu-siyasi","konu-idari"],
+  { kimlik:"m-011529","toprak":true,  dunya:1, bolge_onem:2, puan_s:"v2", bolge:2, t:"1571-01-01", k:"idari", etiket:["siyaset","konu-siyasi","konu-idari"],
     kapsam:"dis", onem:3, b:"Lehistan'ın Dinyeper hattını ileri sürmesi — Kremençuk'un kurulması",
     gun:"1571", yer:"Kremençuk, Dinyeper", yer_id:"Kremençuk",
     d:"Lehistan-Litvanya, Kırım akınlarının geçit yeri olan orta Dinyeper kavşağında yeni bir uç kasabası kurdu; yirmi beş yıl sonra buraya bir de kale eklendi. Böylece Lehistan'ın denetim çizgisi Zaporojye bozkırının kuzey kıyısına kadar indi ve nehrin bu geçidi ilk kez bir devletin sürekli garnizonuna bağlandı. Kasaba, sonraki yüzyılda Kazak alay merkezi olarak Hetmanlık düzenine geçecekti.",
@@ -130,14 +130,14 @@ window.OLAYLAR_OK106 = [
     kaynak:"TDV kapsamı dışı. Encyclopedia of Ukraine (CIUS / Univ. of Toronto Press; ed. V. Kubijovyč), c. 1 (1984), 'Chuhuiv' (encyclopediaofukraine.com/pages/C/H/Chuhuiv.htm): 'Chuhuiv was founded in 1638 as a frontier settlement by Yakiv Ostrianyn and his Cossacks' (okuma 24.11.2026). Tek akademik kaynak; Wikipedia kuruluş tarihinin tartışmalı olduğunu (1540-1627 iddiaları, 1627 sınır yerleşimi) yazıyor, akademik teyidi yok; ESU Chuhuiv maddesi bulunamadı, okunmadı. [yalnız yıl teyitli; gün teyitsiz]",
     duygu:["🏛"] },
 
-  { kimlik:"m-012543", dunya:1, bolge_onem:2, puan_s:"v2", bolge:2, t:"1652-01-01", k:"idari", etiket:["siyaset","konu-siyasi","konu-idari"],
+  { kimlik:"m-012543","toprak":true,  dunya:1, bolge_onem:2, puan_s:"v2", bolge:2, t:"1652-01-01", k:"idari", etiket:["siyaset","konu-siyasi","konu-idari"],
     kapsam:"dis", onem:3, b:"Slobodskaya Ukrayna'nın kuruluşu — Sumı ve bozkır yerleşim kuşağı",
     gun:"1652", yer:"Sumı, Slobodskaya Ukrayna", yer_id:"Sumı",
     d:"Sağ yaka Ukrayna'daki Bila Tserkva alayından gelen köylü ve Kazaklar, Albay Herasym Kondratiev önderliğinde Psel boyunda yeni bir kasaba kurdular; dört yıl sonra Moskova voyvodası kaleyi tahkim etti. Bu göç dalgası, Moskova'nın güney sınırındaki boş bozkırı yerleşime açan Slobodskaya Ukrayna düzeninin başlangıcıdır: gelenlere vergi muafiyeti verilip karşılığında sınır nöbeti beklendi. Sumı, 1658'den 1765'e kadar kendi adını taşıyan alayın merkezi oldu.",
     kaynak:"TDV kapsamı dışı. Encyclopedia of Ukraine (CIUS / Univ. of Toronto Press; ed. V. Kubijovyč), 'Sumy' (encyclopediaofukraine.com/pages/S/U/Sumy.htm; 2011 güncellemeli): 'founded in 1652 by peasants and Cossacks from Bila Tserkva regiment', Kondratiev önderliğinde; 'fortified by the Muscovite voivode K. Arsenev (1656-8)'; Sumy alayı merkezi 1658-1765 (okuma 24.11.2026). Tek akademik kaynak; literatürde 1652/1653/1658 ve 1655 gibi farklı kuruluş yılları geçtiği arama özetlerinde görüldü (core.ac.uk makalesi erişilemedi, okunmadı). [yalnız yıl teyitli; gün teyitsiz]",
     duygu:["🏛"] },
 
-  { kimlik:"m-013662", onem:2, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"dis", bolge:3, t:"1754-01-01", k:"idari", etiket:["siyaset","konu-siyasi","konu-idari"],
+  { kimlik:"m-013662","toprak":true,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"dis", bolge:3, t:"1754-01-01", k:"idari", etiket:["siyaset","konu-siyasi","konu-idari"],
     b:"Aziz Yelizaveta Kalesi — Rusya'nın güney sınırının Osmanlı-Kırım akın hattına dayanması",
     gun:"1754", yer:"Yelisavetgrad, Yeni Sırbistan", yer_id:"Yelisavetgrad (Aziz Yelizaveta Kalesi)",
     d:"Rusya, Zaporojye Kazaklarının toprağı üzerinde Aziz Yelizaveta adını taşıyan yeni bir kale inşa etti. Kalenin açık gerekçesi, Yeni Sırbistan'a yerleştirilen Balkan göçmenlerini Osmanlı ve Kırım akınlarından korumaktı; yani Rus sınır hattı ilk kez bozkırın ortasına, akın yollarının üstüne kadar indi. Bu ileri karakol, yirmi yıl sonra Küçük Kaynarca ile başlayacak olan kuzey Karadeniz genişlemesinin çıkış noktası oldu.",

@@ -26,7 +26,7 @@
 window.KRONOLOJI_COK_INCE_KUZEY_AMERIKA = [
 
 // ── İNUİT (23.586 yerleşim-yıl · künye içi 4: 1281 · 1721 · 1867 · 1880) ──
-{ kimlik:"m-011603", onem:3, dunya:2, bolge_onem:2, puan_s:"v2", t:"1576-01-01", k:"temas", tur:"diplomasi", b:"Frobisher'in seferi Baffin kıyısında İnuit ile karşılaştı — ilk kayıtlı İngiliz-İnuit teması",
+{ kimlik:"m-011603","toprak":false,  onem:3, dunya:2, bolge_onem:2, puan_s:"v2", t:"1576-01-01", k:"temas", tur:"diplomasi", b:"Frobisher'in seferi Baffin kıyısında İnuit ile karşılaştı — ilk kayıtlı İngiliz-İnuit teması",
   gun:"Ağustos 1576 sonu (kaynak gün vermez)",
   ic_not_t:"DCB: kıyı 28 Temmuz 1576'da görüldü; İnuit ile ticaret 'late August'. Gün yok → yıl.",
   yer:"Frobisher Körfezi (Baffin Adası)", yer_kon:[63.75,-68.5], kisiler:"Martin Frobisher",
@@ -34,7 +34,7 @@ window.KRONOLOJI_COK_INCE_KUZEY_AMERIKA = [
   kaynak:"Dictionary of Canadian Biography, 'FROBISHER, Sir MARTIN' (vol. 1): \"In late August, natives came to the ship to trade meat and furs\"; beş adamın kaybı; yakalanan İnuk'un Londra'da ölümü",
   taraflar:["inuit","ingiltere"], etiket:["konu-kesif","konu-diplomasi"], ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: Yıl 1576 tutarlı. Gün: DCB 'late August' der; ikincil özetler ilk temas için 19 Ağustos verir. Birincil (Hall günlüğü) okunmadığı için gün seçilmedi; kayıt 'yıl' hassasiyetinde kalmalı. Uyarı: 'ilk kayıtlı İngiliz-İnuit teması' iddiası doğru ama 'Avrupalı-İnuit ilk temas' değil (Norse temasları önce). [k2: EBSCO Research Starters, 'Martin Frobisher's Voyages' https://www.ebsco.com/research-starters/history/martin-frobishers-voyages (arama özeti): ilk İnuit teması ~19 Ağustos 1576, beş denizcinin kaybı 21 Ağustos; Hall'un günlüğü Stefansson (ed.), Three Voyages of Martin Frobisher — OKUNMADI] ÖNERİ (uygulanmadı, karar KASA/Emre): t değişmez (1576-01-01). gun alanı: 'Ağustos sonu' → '19-21 Ağustos 1576 (ikincil; birincil okunmadı)'." },
 
-{ kimlik:"m-013840", onem:2, dunya:1, bolge_onem:1, puan_s:"v2", t:"1771-01-01", k:"din",tur:"din", b:"Moravya misyonerleri Labrador'da Nain'i kurdu",
+{ kimlik:"m-013840","toprak":false,  onem:2, dunya:1, bolge_onem:1, puan_s:"v2", t:"1771-01-01", k:"din",tur:"din", b:"Moravya misyonerleri Labrador'da Nain'i kurdu",
   gun:"1771 (kaynak yıl verir)",
   ic_not_t:"The Canadian Encyclopedia 'Nain' yalnız yılı verir.",
   yer:"Nain (Labrador)", yer_id:"Nain (Labrador)", yer_kon:[56.54,-61.69],
@@ -42,7 +42,7 @@ window.KRONOLOJI_COK_INCE_KUZEY_AMERIKA = [
   kaynak:"The Canadian Encyclopedia (Historica Canada), 'Nain': \"chosen by the MORAVIANS in 1771 as their first mission\"",
   taraflar:["inuit"], etiket:["konu-din","konu-ekonomi"], ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Çift teyit (yıl): Canadian Encyclopedia + DCB Haven / Hiller; Nain 1771, Okak 1776, Hopedale 1782. Gün yok → 1771-01-01 doğru hassasiyet. DCB ve Hiller metinleri arama özeti düzeyinde okundu. [k2: Dictionary of Canadian Biography, 'HAVEN, JENS' vol. 4, https://www.biographi.ca/en/bio/haven_jens_4E.html (arama özeti); Hiller (MUN), https://research.library.mun.ca/6833/1/J_K_Hiller.pdf (arama özeti); Canadian Encyclopedia 'Moravian Missions in Labrador']" },
 
-{ kimlik:"m-013848", onem:2, dunya:1, bolge_onem:1, puan_s:"v2", t:"1771-07-17", k:"catisma", tur:"askeri", b:"Bloody Falls katliamı — Hearne'ün Dene kılavuzları Coppermine ağzında İnuit'e saldırdı",
+{ kimlik:"m-013848","toprak":false,  onem:2, dunya:1, bolge_onem:1, puan_s:"v2", t:"1771-07-17", k:"catisma", tur:"askeri", b:"Bloody Falls katliamı — Hearne'ün Dene kılavuzları Coppermine ağzında İnuit'e saldırdı",
   gun:"17 Temmuz 1771 (DCB)",
   yer:"Bloody Falls (Coppermine Irmağı)", yer_kon:[67.745,-115.37], kisiler:"Samuel Hearne, Matonabbee",
   d:"Hudson's Bay Company adına Coppermine Irmağı'na ulaşan Samuel Hearne'e Matonabbee önderliğinde Chipewyan (Dene) kılavuzlar eşlik ediyordu. Irmağın denize yakın bir çağlayanında kamp kurmuş bir İnuit topluluğu, Dene savaşçılarının baskınında katledildi. Hearne olaya seyirci kaldığını yazar. Olay, Dene ile İnuit arasındaki eski düşmanlığın belgelenmiş en ağır örneğidir.",
@@ -50,14 +50,14 @@ window.KRONOLOJI_COK_INCE_KUZEY_AMERIKA = [
   taraflar:["inuit","dene"], etiket:["konu-askeri","konu-kesif"] },
 
 // ── DENE (8.040) · KRİ (2.383) ──
-{ kimlik:"m-015952", onem:4, dunya:2, bolge_onem:3, puan_s:"v2", odak_yer:["York Factory","Fort Garry (Kızıl Irmak Kolonisi)","Norway House","Fort Edmonton"], t:"1870-07-15", k:"idari",tur:"idari", b:"Rupert's Land ve Kuzeybatı Toprakları Kanada'ya devredildi",
+{ kimlik:"m-015952","toprak":true,  onem:4, dunya:2, bolge_onem:3, puan_s:"v2", odak_yer:["York Factory","Fort Garry (Kızıl Irmak Kolonisi)","Norway House","Fort Edmonton"], t:"1870-07-15", k:"idari",tur:"idari", b:"Rupert's Land ve Kuzeybatı Toprakları Kanada'ya devredildi",
   gun:"15 Temmuz 1870 (The Canadian Encyclopedia)",
   yer:"Rupert's Land", odak_kimlik:["kri","dene"],
   d:"Hudson's Bay Company, 19 Kasım 1869'da imzaladığı devir senediyle bölgedeki haklarını İngiliz tacına bıraktı; taç da toprakları Kanada'ya verdi. Kızıl Irmak direnişi yüzünden gecikmeli olarak 15 Temmuz 1870'te yürürlüğe giren devirle Kri ve Dene yurtlarının büyük kısmı, halklara danışılmadan Kanada'nın idaresine geçti. Sonraki Numaralı Antlaşmalar (1871-1921) bu devrin sonucudur.",
   kaynak:"The Canadian Encyclopedia (Historica Canada), 'Rupert's Land': \"deed of transfer … on 19 November 1869\"; devir \"15 July 1870\"; bedel \"£300,000\"",
   taraflar:["kri","dene"], etiket:["konu-idari","konu-toprak"] },
 
-{ kimlik:"m-016054", onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"1874-09-15", k:"antlasma",tur:"antlasma", b:"4 Numaralı Antlaşma (Qu'Appelle) — Ova Krileri ve Saulteaux toprak devretti",
+{ kimlik:"m-016054","toprak":true,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"1874-09-15", k:"antlasma",tur:"antlasma", b:"4 Numaralı Antlaşma (Qu'Appelle) — Ova Krileri ve Saulteaux toprak devretti",
   gun:"15 Eylül 1874 (The Canadian Encyclopedia; görüşmeler 8 Eylül'de başladı — Encyclopedia of Saskatchewan)",
   yer:"Fort Qu'Appelle", yer_id:"Fort Qu'Appelle", yer_kon:[50.77,-103.79], kisiler:"Alexander Morris",
   d:"Kanada hükümeti adına Vali Alexander Morris başkanlığındaki komisyon, Fort Qu'Appelle'de Kri, Saulteaux ve Assiniboine önderleriyle görüştü. Günlerce süren gerginlikten sonra on üç şef antlaşmaya imza koydu ve bugünkü güney Saskatchewan'ın büyük kısmı ile komşu toprakları kapsayan yaklaşık 195.000 km² Kanada'ya bırakıldı. Karşılığında rezerv toprağı, yıllık ödeme, okul ve tarım aletleri vaat edildi.",
@@ -66,7 +66,7 @@ window.KRONOLOJI_COK_INCE_KUZEY_AMERIKA = [
   taraflar:["kri"], etiket:["konu-diplomasi","konu-toprak"], ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Çift teyit: Canadian Encyclopedia + CIRNAC antlaşma metni/UVic Morris neşri = 15 Eylül 1874; görüşmeler gecikmeyle 11 Eylül'e uzandı (başlangıç 8 Eylül kaynağa göre değişir), Fort Ellice katılımı 21 Eylül. Uyarı: kayıttaki 8 Eylül başlangıcı ile CIRNAC/UVic özetindeki 11 Eylül farklı; imza günü etkilenmiyor. [k2: Crown-Indigenous Relations and Northern Affairs Canada, 'Treaty Texts: Treaty No. 4', https://www.rcaanc-cirnac.gc.ca/eng/1100100028689 (15 Eylül 1874); Morris, The Treaties of Canada with the Indians (1880), UVic Confederation projesi https://hcmc.uvic.ca/confederation/en/treaty_04.html]" },
 
 // ── ŞOŞONİ (2.350 · künye içi 3: 1281 · 1863-07-02 · 1868) ──
-{ kimlik:"m-014492", onem:3, dunya:2, bolge_onem:2, puan_s:"v2", t:"1805-08-13", k:"temas", tur:"diplomasi", b:"Lewis ve Clark seferi Şoşoni ile karşılaştı — Sacagawea kardeşi Cameahwait'i buldu",
+{ kimlik:"m-014492","toprak":false,  onem:3, dunya:2, bolge_onem:2, puan_s:"v2", t:"1805-08-13", k:"temas", tur:"diplomasi", b:"Lewis ve Clark seferi Şoşoni ile karşılaştı — Sacagawea kardeşi Cameahwait'i buldu",
   gun:"13 Ağustos 1805 ilk temas · 17 Ağustos Camp Fortunate'te buluşma (seferin günlükleri)",
   yer:"Lemhi Geçidi / Beaverhead", yer_kon:[45.0,-113.3], kisiler:"Meriwether Lewis, Cameahwait, Sacagawea",
   d:"Kıta Bölünme Hattı'nı geçmek için ata ihtiyaç duyan sefer, Lewis'in 13 Ağustos'ta Lemhi Şoşonileriyle kurduğu temasla bunu sağladı. 17 Ağustos'ta Camp Fortunate'te seferin tercümanı Sacagawea, Şoşoni şefi Cameahwait'in kız kardeşi olduğunu anladı. Şoşoniler seferi atlar ve Bitterroot dağlarını aşacak bir kılavuzla donattı.",
@@ -74,7 +74,7 @@ window.KRONOLOJI_COK_INCE_KUZEY_AMERIKA = [
   ic_not_d:"Günlük sayfaları arama özeti üzerinden okundu, tam metin açılmadı.",
   taraflar:["sosoni"], etiket:["konu-kesif","konu-diplomasi"] },
 
-{ kimlik:"m-015780", onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"1863-01-29", k:"catisma", tur:"askeri", b:"Bear River katliamı — Connor'un birlikleri Şoşoni kampını yok etti",
+{ kimlik:"m-015780","toprak":false,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"1863-01-29", k:"catisma", tur:"askeri", b:"Bear River katliamı — Connor'un birlikleri Şoşoni kampını yok etti",
   gun:"29 Ocak 1863 (NPS)",
   yer:"Bear River (Preston yakını, Idaho)", yer_kon:[42.10,-111.91], kisiler:"Albay Patrick E. Connor, Bear Hunter",
   d:"1862-63 kışında göçmen yollarına yapılan baskınlara karşılık olarak Albay Patrick Connor komutasındaki Kaliforniya gönüllüleri, Fort Douglas'tan karda yola çıktı ve Şef Bear Hunter'ın Bear River kıyısındaki kışlık kampına şafakta saldırdı. Kuzeybatı Şoşonilerinden kadın ve çocuklar dahil yaklaşık 250 kişi öldürüldü. Batıdaki yerli halklara karşı en kanlı tek günlük saldırılardan biridir; ardından gelen Fort Bridger Antlaşması'nın (Temmuz 1863) zeminini hazırladı.",
@@ -82,7 +82,7 @@ window.KRONOLOJI_COK_INCE_KUZEY_AMERIKA = [
   taraflar:["sosoni"], etiket:["konu-askeri"] },
 
 // ── CREEK (1.286 · künye içi 4: 1813 · 1814 · 1814 · 1832) ──
-{ kimlik:"m-014122", onem:3, dunya:1, bolge_onem:2, puan_s:"v2", odak_yer:["New Amsterdam (New York)"], t:"1790-08-07", k:"antlasma",tur:"antlasma", b:"New York Antlaşması — McGillivray Creek'in ulusal önderi olarak ABD ile antlaştı",
+{ kimlik:"m-014122","toprak":false,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", odak_yer:["New Amsterdam (New York)"], t:"1790-08-07", k:"antlasma",tur:"antlasma", b:"New York Antlaşması — McGillivray Creek'in ulusal önderi olarak ABD ile antlaştı",
   gun:"7 Ağustos 1790 (Avalon; NARA)",
   ic_not_t:"New Georgia Encyclopedia gün vermez.",
   yer:"New York", kisiler:"Alexander McGillivray", odak_kimlik:"creek-konfederasyonu",
@@ -90,7 +90,7 @@ window.KRONOLOJI_COK_INCE_KUZEY_AMERIKA = [
   kaynak:"New Georgia Encyclopedia (Georgia Humanities / Univ. of Georgia Press), 'Creek Indians': \"The first treaty, the Treaty of New York, solidified Alexander McGillivray's position as a national leader of the Muscogee\"",
   taraflar:["creek-konfederasyonu"], etiket:["konu-diplomasi","konu-toprak"], ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [duzeltme]: Çift teyit (birincil neşir): Avalon antlaşma metni + NARA kataloğu = 7 Ağustos 1790. Onay belgesi 13 Ağustos 1790. Konvansiyon: antlaşma imza günü. [k2: Avalon Project (Yale Law School), 'Treaty with the Creeks 1790', https://avalon.law.yale.edu/18th_century/cre1790.asp: 'in the city of New York… seventh day of August'; U.S. National Archives, Ratified Indian Treaty 17: Creeks - New York, August 7, 1790 (arama özeti)] ÖNERİ (uygulanmadı, karar KASA/Emre): t: 1790-01-01 → 1790-08-07, gun: '1790 (kaynak yıl verir)' → '7 Ağustos 1790 (Avalon; NARA)', neden: birincil metin gün veriyor. 16.12 TARİH DÜZELTİLDİ: 1790-01-01 → 1790-08-07; çift teyit: k1 Avalon Project (Yale Law School), 'Treaty with the Creeks 1790' antlaşma metni neşri ('in the city of New York… seventh day of August') + k2 U.S. National Archives, Ratified Indian Treaty 17: Creeks - New York, August 7, 1790 (birincil belge kataloğu). Konvansiyon: imza günü (onay 13 Ağustos 1790). Değişmez 2: bu dosya Değişmez 2 evreninde değil; 1790-08 civarında d:/v: kırılması yok (16.12 hafif ölçüm)." },
 
-{ kimlik:"m-014950", onem:3, dunya:1, bolge_onem:2, puan_s:"v2", odak_yer:["Ocmulgee","Coweta (Creek/Mvskoke Konfederasyonu — Aşağı Kasabalar merkezi)"], t:"1825-02-12", k:"antlasma",tur:"antlasma", b:"Indian Springs Antlaşması — McIntosh Georgia'daki bütün Creek topraklarını devretti, meclis onu idama mahkûm etti",
+{ kimlik:"m-014950","toprak":true,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", odak_yer:["Ocmulgee","Coweta (Creek/Mvskoke Konfederasyonu — Aşağı Kasabalar merkezi)"], t:"1825-02-12", k:"antlasma",tur:"antlasma", b:"Indian Springs Antlaşması — McIntosh Georgia'daki bütün Creek topraklarını devretti, meclis onu idama mahkûm etti",
   gun:"12 Şubat 1825",
   ic_not_t:"New Georgia Encyclopedia gün vermez; McIntosh'un ölüm günü de yazmaz.",
   yer:"Indian Springs (Georgia)", kisiler:"William McIntosh", odak_kimlik:"creek-konfederasyonu",
@@ -99,7 +99,7 @@ window.KRONOLOJI_COK_INCE_KUZEY_AMERIKA = [
   taraflar:["creek-konfederasyonu"], etiket:["konu-toprak","konu-siyasi"], ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [duzeltme]: Çift teyit: Georgia Encyclopedia (McIntosh maddesi) + Encyclopedia of Alabama, Kappler 7 Stat. 237 ile; imza günü 12 Şubat 1825 (ek madde 14 Şubat). Birinci kaynak aynı ansiklopedinin başka maddesinde günü vermiş. Konvansiyon: antlaşma imza günü. [k2: New Georgia Encyclopedia, 'William McIntosh' (tarihî işaret: 'here on February 12, 1825'), https://www.georgiaencyclopedia.org/articles/history-archaeology/william-mcintosh-ca-1778-1825/; Encyclopedia of Alabama, 'Treaty of Indian Springs (1825)': 12 Şubat 1825, Senato onayı 7 Mart 1825; Kappler/7 Stat. 237 (govinfo)] ÖNERİ (uygulanmadı, karar KASA/Emre): t: 1825-01-01 → 1825-02-12, gun: '1825 (kaynak yıl verir)' → '12 Şubat 1825', neden: iki kaynak gün veriyor. 16.12 TARİH DÜZELTİLDİ: 1825-01-01 → 1825-02-12; çift teyit: k1 New Georgia Encyclopedia, 'William McIntosh' ('February 12, 1825') + k2 Encyclopedia of Alabama, 'Treaty of Indian Springs (1825)' (12 Şubat 1825; Senato onayı 7 Mart 1825), Kappler, Indian Affairs: Laws and Treaties, 7 Stat. 237 ile. Konvansiyon: imza günü (ek madde 14 Şubat). Değişmez 2: bu dosya Değişmez 2 evreninde değil; d:/v: kırılması 1825-02-24 Modon ±30 içinde kalıyor ama bu madde onu kapatmıyordu ve kapatmıyor (16.12 hafif ölçüm, açık 0 → 0)." },
 
 // ── HAYDA (1.155 · künye içi 3: 1281 · 1858 · 1862) ──
-{ kimlik:"m-013879", onem:3, dunya:2, bolge_onem:2, puan_s:"v2", t:"1774-01-01", k:"temas", tur:"diplomasi", b:"Juan Pérez'in seferi Haida Gwaii açıklarında Hayda ile karşılaştı — ilk Avrupa teması",
+{ kimlik:"m-013879","toprak":false,  onem:3, dunya:2, bolge_onem:2, puan_s:"v2", t:"1774-01-01", k:"temas", tur:"diplomasi", b:"Juan Pérez'in seferi Haida Gwaii açıklarında Hayda ile karşılaştı — ilk Avrupa teması",
   gun:"Temmuz 1774 (DCB: kara 15 Temmuz'da görüldü, Hayda ile karşılaşma ertesi gün)",
   ic_not_t:"Karşılaşmanın günü DCB'de göreli ('the next day') verilir; kesin gün yazılmadı.",
   yer:"Haida Gwaii (Queen Charlotte Adaları) kuzeyi", yer_kon:[54.2,-133.0], kisiler:"Juan Josef Pérez Hernández",
@@ -108,7 +108,7 @@ window.KRONOLOJI_COK_INCE_KUZEY_AMERIKA = [
   taraflar:["hayda"], etiket:["konu-kesif","konu-ekonomi"], ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: Yıl 1774 ve Haida Gwaii kuzeyi teyitli. Gün ÇELİŞKİSİ: kayıttaki gun alanı 15-16 Temmuz der; ikincil özetler 18/19 Temmuz verir. Birincil (Pérez/Crespí günlükleri, Beals) okunmadı, gün seçilmedi. Ayrıca 'ilk Avrupa teması' iddiası: Hayda ile belgelenmiş ilk temas olarak doğru, ancak 'Avrupa-yerli ilk temas' değildir (Kuzeybatı kıyısında sınırlı). [k2: Beals (çev.), Juan Pérez on the Northwest Coast: Six Documents of His Expedition in 1774, Oregon Historical Society 1989 (var olduğu doğrulandı, metin okunmadı); bcgenesis.uvic.ca ve basın özetleri: 18 Temmuz'da ulaştı / 19 Temmuz öğleden sonra Hayda kanoları] ÖNERİ (uygulanmadı, karar KASA/Emre): gun alanı: 'Temmuz 1774 (DCB 15-16; ikincil 18-19)' olarak çelişki beyanı; t 1774-01-01 → 1774-07-01'e ÇEKİLMEMELİ (ay tek kaynakta). Beals 1989 okunana kadar yıl hassasiyeti kalsın." },
 
 // ── LAKOTA (610 · künye içi 4: 1281 · 1868 · 1876 · 1890) ──
-{ kimlik:"m-015519", onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"1851-09-17", k:"antlasma",tur:"antlasma", b:"Horse Creek (Birinci Fort Laramie) Antlaşması — Oglala ve Brulé Lakota imzaladı",
+{ kimlik:"m-015519","toprak":false,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"1851-09-17", k:"antlasma",tur:"antlasma", b:"Horse Creek (Birinci Fort Laramie) Antlaşması — Oglala ve Brulé Lakota imzaladı",
   gun:"17 Eylül 1851 (NPS)",
   yer:"Horse Creek (North Platte kıyısı)", yer_kon:[41.93,-103.98],
   d:"Göçmen yollarından güvenli geçişi sağlamak ve kabileler arası çatışmaları azaltmak için toplanan, Ova halklarının tarihteki en kalabalık buluşmasında 10.000'i aşkın kişi bulundu. Oglala ve Brulé Lakota altı şefle temsil edildi. Antlaşma kabilelere yıllık ödeme vaat ediyor, topraklarının sınırlarını çiziyordu. Ancak ABD Senatosu'nca hiçbir zaman onaylanmadı ve maddeleri hemen çiğnenmeye başladı.",

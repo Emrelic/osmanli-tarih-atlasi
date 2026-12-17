@@ -11,7 +11,7 @@
 // ---------------------------------------------------------------------------
 window.OLAYLAR_KAMERIKA = [
 
-  { "taraflar": ["ingiltere", "kanada"], kimlik:"m-016210", onem:3, bolge_onem:2, puan_s:"v2","bolge": 1, 
+  { "taraflar": ["ingiltere", "kanada"], kimlik:"m-016210","toprak":true,  onem:3, bolge_onem:2, puan_s:"v2","bolge": 1, 
     "t": "1880-09-01",
     "k": "idari",
     "etiket": [
@@ -36,7 +36,7 @@ window.OLAYLAR_KAMERIKA = [
     "d": "Britanya Kraliyet Meclisi'nin kararıyla, Kuzey Amerika'nın kuzeyindeki bütün adalar ve hakları Kanada Dominyonu'na devredildi. Karar, 1870'te Rupert's Land'in devrini tamamlayan son adımdı ve Kanada'nın bugünkü kuzey sınırlarını kâğıt üzerinde kurdu. Devir, o topraklarda yaşayan İnuit topluluklarına danışılmadan yapıldı ve fiilî idare on yıllarca kurulmadı.", "ic_not_d": "Bu gün, atlasta otuz üç İnuit yerleşiminin bağlı olduğu kimliğin değiştiği gündür. TDV bu coğrafyayı kapsamamaktadır; Historical Atlas of Canada (University of Toronto Press) esas alındı."
   },
 
-  { kimlik:"m-015912", onem:3, bolge_onem:2, puan_s:"v2", tur:"antlasma","bolge": 1, 
+  { kimlik:"m-015912","toprak":true,  onem:3, bolge_onem:2, puan_s:"v2", tur:"antlasma","bolge": 1, 
     "t": "1868-07-03",
     "k": "antlasma",
     "etiket": [
@@ -59,7 +59,7 @@ window.OLAYLAR_KAMERIKA = [
     "d": "Doğu Şoşonileri ile Bannockların ABD ile imzaladığı antlaşma, Washakie önderliğindeki Şoşonilere Wind River havzasında bir rezervasyon tanıdı. Şoşoniler, ovalarda ABD'ye karşı savaşan öteki halkların aksine ittifak yolunu seçmiş ve yurtlarının bir bölümünü bu sayede elde tutmuştu. Antlaşma, Büyük Havza'nın kuzey kesimindeki Şoşoni topraklarının hukukî statüsünü belirledi.", "ic_not_d": "TDV bu coğrafyayı kapsamamaktadır; Handbook of North American Indians c.11 (Smithsonian) esas alındı.", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Çift teyit: WyoHistory + birincil metin (15 Stat. 673/674; başlangıç sayfası kaynakta 673-674 olarak değişiyor). Gün 1868-07-03. Uyarı: 1863 Fort Bridger antlaşmasıyla karıştırılmamalı. Konvansiyon: antlaşma imza günü. [k2: Kappler, Indian Affairs: Laws and Treaties, 15 Stat. 673-674 (govinfo.gov/link/statute/15/674): 'made the third Day of July, 1868, at Fort Bridger', onay 26 Şubat 1869; Wyoming State Parks/Fort Bridger anma kayıtları (arama özeti)]"
   },
 
-  { kimlik:"m-010961", onem:5, bolge_onem:4, puan_s:"v2","bolge": 1, 
+  { kimlik:"m-010961","toprak":true,  onem:5, bolge_onem:4, puan_s:"v2","bolge": 1, 
     "t": "1535-04-17",
     "k": "siyaset",
     "etiket": [
@@ -82,7 +82,7 @@ window.OLAYLAR_KAMERIKA = [
     "d": "İspanya kralı V. Karl, fethedilen Meksika topraklarını doğrudan kraliyet idaresine bağlayarak Yeni İspanya Genel Valiliği'ni kurdu ve ilk genel valiliğe Antonio de Mendoza'yı atadı. Bu düzenleme, fâtihlerin şahsî tasarrufuna dayanan düzeni sona erdirdi. Merkezi Meksika'da olan genel valiliğin sınırları Meksika, Yucatan yarımadası ve Guatemala bölgelerini kapsıyordu."
   },
 
-  { kimlik:"m-013740", onem:4, bolge_onem:4, puan_s:"v2", tur:"antlasma","bolge": 1, 
+  { kimlik:"m-013740","toprak":true,  onem:4, bolge_onem:4, puan_s:"v2", tur:"antlasma","bolge": 1, 
     "t": "1762-11-03",
     "k": "antlasma",
     "etiket": [
@@ -105,7 +105,7 @@ window.OLAYLAR_KAMERIKA = [
     "d": "Yedi Yıl Savaşı'nın sonuna doğru Fransa, Mississippi'nin batısındaki Luizyana'yı ve New Orleans'ı gizli bir antlaşmayla İspanya'ya bıraktı. Böylece Fransa'nın Kuzey Amerika'daki varlığı fiilen sona erdi: ertesi yıl Paris Antlaşması ırmağın doğusunu Britanya'ya verecekti.", "ic_not_d": "Atlasta bu ayrım önemlidir — Luizyana İspanya'ya, İllinois ülkesi Britanya'ya gitti ve iki bölge o günden sonra farklı kimlikler taşır. TDV bu coğrafyayı kapsamamaktadır."
   },
 
-  { kimlik:"m-015520", onem:3, bolge_onem:2, puan_s:"v2", tur:"antlasma","bolge": 1, 
+  { kimlik:"m-015520","toprak":true,  onem:3, bolge_onem:2, puan_s:"v2", tur:"antlasma","bolge": 1, 
     "t": "1851-09-17",
     "k": "antlasma",
     "etiket": [
@@ -127,7 +127,7 @@ window.OLAYLAR_KAMERIKA = [
     "d": "ABD ile Kuzey Ovalar halkları arasında imzalanan antlaşma, Lakota, Karga, Mandan, Hidatsa, Arikara, Şayen, Arapaho ve Assiniboine topraklarının sınırlarını ilk kez yazılı olarak tanımladı ve göçmen yollarının güvenliğini karşılığında bağladı. Sınırlar kısa sürede aşıldı.", "ic_not_d": "ama atlasta bu gün Missouri kıyısındaki köy halklarının kimliğinin tanımlandığı gündür. TDV bu coğrafyayı kapsamamaktadır; Handbook of North American Indians c.13 (Smithsonian) esas alındı."
   },
 
-  { kimlik:"m-015048", onem:2, bolge_onem:1, puan_s:"v2", tur:"kurulus","bolge": 1, 
+  { kimlik:"m-015048","toprak":true,  onem:2, bolge_onem:1, puan_s:"v2", tur:"kurulus","bolge": 1, 
     "t": "1829-01-01",
     "k": "kurulus",
     "etiket": [
@@ -151,7 +151,7 @@ window.OLAYLAR_KAMERIKA = [
     "d": "Hudson's Bay Company, Liard Irmağı üzerinde Fort Halkett'i kurarak Mackenzie havzasından Kayalıklar'ın batısına uzanan kürk hattını uzattı. Karakol, Kaska Dene topraklarında şirketin en batıdaki ileri mevkilerinden biriydi.", "ic_not_d": "Kaynak kuruluş yılını verir, gününü vermez; §4 gereği YYYY-01-01 yazılmıştır. Historical Atlas of Canada esas alındı.", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Tek akademik-nitelikli kaynak yeniden okundu (arama özeti): 1829 kuruluş, 1832 taşınma. Bağımsız ikinci kaynak (HBCA) okunamadı, çift teyit YOK. Yıl hassasiyeti yerinde; kuruluşun yeri ile taşınmış yer (1832) farklı: koordinat 1832 sonrası konumu gösteriyorsa yanlış olabilir (kontrol edilmedi). [k2: Encyclopedia of BC aynı madde (knowbc.com): 1829'da Liard üzerinde kuruldu, 1832'de Smith Nehri ağzına taşındı; HBCA post haritası (gov.mb.ca/chc/archives/hbca/post_maps/british_columbia.html) açılamadı]"
   },
 
-  { kimlik:"m-015049", onem:1, bolge_onem:1, puan_s:"v2", tur:"kurulus","bolge": 1, 
+  { kimlik:"m-015049","toprak":true,  onem:1, bolge_onem:1, puan_s:"v2", tur:"kurulus","bolge": 1, 
     "t": "1829-01-01",
     "k": "kurulus",
     "etiket": [
@@ -198,7 +198,7 @@ window.OLAYLAR_KAMERIKA = [
     "d": "Missouri'nin güneybatısında, Osage topraklarının doğu ucundaki Ozark yaylasında Springfield kuruldu. Yerleşim, Osage'ın 1825'te bölgeyi bırakmasından sonra açılan araziye yönelen göçün merkezi oldu ve güneybatı Missouri'nin ana kasabası hâline geldi.", "ic_not_d": "Kaynak kuruluş yılını verir, gününü vermez; §4 gereği YYYY-01-01 yazılmıştır. Handbook of North American Indians c.13 (Smithsonian) esas alındı.", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: Yalnız yerel/kamusal kaynaklar bulundu; hakemli akademik ikinci kaynak YOK. 1829-1830 ikili, aile kayıtları 1825 ziyareti iddia eder. Uyarı: kayıttaki 'Osage 1825'te bölgeyi bıraktı' gerekçesi ile yerel kaynaktaki 'Kickapoo rezervasyonu 1831'e kadar' çelişiyor; d metni doğrulanamadı. [k2: history museum on the square (historymuseumonthesquare.org), 'The Founding of Springfield, Missouri: John Polk Campbell' ve Greene County Historical Society (arama özetleri; akademik değil): 1829 seçim, 1830 yerleşme, aile kayıtları 1825 ziyareti; Kickapoo rezervasyonu 1831'e kadar] ÖNERİ (uygulanmadı, karar KASA/Emre): d: Osage/1825 gerekçesi doğrulanana kadar belirsizlik notu; 'seçim yaklaşık 1829, yerleşme 1830' ic_not'a yazılsın."
   },
 
-  { kimlik:"m-014438", onem:2, bolge_onem:1, puan_s:"v2", tur:"kurulus","bolge": 1, 
+  { kimlik:"m-014438","toprak":true,  onem:2, bolge_onem:1, puan_s:"v2", tur:"kurulus","bolge": 1, 
     "t": "1803-01-01", "kaynak": "The Canadian Encyclopedia, 'Fort William' (https://www.thecanadianencyclopedia.ca/en/article/fort-william) — «In 1803 the North West Company (NWC) constructed a new fort at its Lake Superior headquarters, replacing Grand Portage» (KASA SALI kuyruğu 58; KASA PAZAR 4 Kasım 2026)",
     "k": "kurulus",
     "etiket": [
@@ -220,7 +220,7 @@ window.OLAYLAR_KAMERIKA = [
     "d": "Kuzeybatı Şirketi, Grand Portage'ın ABD toprağında kalması üzerine iç merkezini Superior Gölü'nün kuzeyine taşıdı ve Fort William'ı kurdu. Karakol, Montreal'den gelen kanolarla iç bölgeden gelen kürklerin buluştuğu yıllık toplantı yeriydi ve şirketin kıta ölçeğindeki ağının kalbi oldu.", "ic_not_d": "Kaynak yıl verir, gün vermez; §4 gereği YYYY-01-01.", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [duzeltme]: Yıl 1803 iki kaynakta (Canadian Encyclopedia + Lakehead/NPS) tutarlı: karar Temmuz 1802, inşa/yerleşim 1803. Uyarı: tesis 1807'ye kadar 'Fort Kaministiquia' adını taşıdı, 'Fort William' adı 1807'de William McGillivray'dan; kayıt başlığı anakronik. Akademik ikincil kaynak okunmadı (müze/ansiklopedi düzeyi). [k2: U.S. National Park Service, Grand Portage tarih bölümü https://www.nps.gov/parkhistory/online_books/grpo/history/chap6.htm: ortaklar Temmuz 1802'de taşınma kararı aldı; Lakehead University, Fort William tanıtımı (1803 kuruluş)] ÖNERİ (uygulanmadı, karar KASA/Emre): b: 'Fort William kuruldu' → 'Fort Kaministiquia (sonradan Fort William) kuruldu', neden: ad 1807'de verildi."
   },
 
-  { kimlik:"m-014439", onem:2, bolge_onem:1, puan_s:"v2", tur:"kurulus","bolge": 1, 
+  { kimlik:"m-014439","toprak":true,  onem:2, bolge_onem:1, puan_s:"v2", tur:"kurulus","bolge": 1, 
     "t": "1803-01-01",
     "k": "kurulus",
     "etiket": [
@@ -244,7 +244,7 @@ window.OLAYLAR_KAMERIKA = [
     "d": "ABD ordusu, Michigan Gölü ile Mississippi havzasını birleştiren Chicago geçidinde Fort Dearborn'u kurdu. Geçit 1670'lerden beri biliniyor ve kullanılıyordu; kale, Kuzeybatı Toprakları'nda ABD denetiminin batıya uzanışını işaretledi.", "ic_not_d": "Kaynak yıl verir, gün vermez; §4 gereği YYYY-01-01.", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Yıl teyit: Encyclopedia of Chicago (akademik editörlü) + müze: başlangıç 1803, tamamlanma 1804 yazı (yalnız ikincil özet). Bir kaynak (Gutenberg metni) Whistler'ın 1804'te geldiğini yazar: çelişki, ancak daha zayıf kaynak. Gün yok. [k2: Encyclopedia of Chicago (Chicago History Museum / Newberry), 'Fort Dearborn' https://www.encyclopedia.chicagohistory.org/pages/477.html: Whistler 1803'te inşa için geldi (arama özeti); tamamlanma yaz 1804] ÖNERİ (uygulanmadı, karar KASA/Emre): d'ye 'inşa 1803'te başladı, 1804'te tamamlandı' notu eklenebilir."
   },
 
-  { "taraflar": ["ingiliz-kuzey-amerika"], kimlik:"m-014440", onem:1, bolge_onem:1, puan_s:"v2", tur:"kurulus","bolge": 1, 
+  { "taraflar": ["ingiliz-kuzey-amerika"], kimlik:"m-014440","toprak":true,  onem:1, bolge_onem:1, puan_s:"v2", tur:"kurulus","bolge": 1, 
     "t": "1803-01-01",
     "k": "kurulus",
     "etiket": [

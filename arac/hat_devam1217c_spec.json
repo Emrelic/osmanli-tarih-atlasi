@@ -1,6 +1,12 @@
 [
  {
-  "kok": "k18-italya-san-marino", "cift": "ITA-SMR", "ref": [12.7, 43.95],
+  "kok": "k18-cezayir-fas", "cift": "DZA-MAR", "ref": [-2.0, 34.0],
+  "donemler": [["fas-krallik", "cezayir", "1972-06-01", null]],
+  "sinif_not": "Haziran 1972 Rabat sözleşmesi hattı. AY hassasiyeti: imza günü okunan kaynakta yok (1972-06-01 beyanlı).",
+  "kaynak": [{"ad": "MIT CASCON, Algeria-Morocco 1962-72", "url": "https://web.mit.edu/cascon-project/cases/case_alm.html", "yer": "Settled 6/1972", "not": "Sınır anlaşması Haziran 1972 Rabat OAU zirvesinde tamamlandı.", "okuma": "tam"}]
+ },
+ {
+  "kok": "k18-italya-san-marino","cift": "ITA-SMR", "ref": [12.7, 43.95],
   "donemler": [["italya", "san-marino", "1861-03-17", "1946-06-18"], ["italya-cumhuriyeti", "san-marino", "1946-06-18", null]],
   "sinif_not": "Sınır 1460-63 katılmalarından beri aynı (Treccani son toprak kazanımı olarak bunları verir); 1936 sonrası için ayrıca kaynak okunmadı.",
   "kaynak": [{"ad": "Treccani, Enciclopedia Italiana, San Marino", "url": "https://www.treccani.it/enciclopedia/san-marino_(Enciclopedia-Italiana)/", "yer": "tarih bölümü", "not": "1463 katılmaları son kazanım; 1862 sözleşmesi sınır değiştirmez.", "okuma": "ilgili bölüm"}]
