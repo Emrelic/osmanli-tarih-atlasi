@@ -1406,7 +1406,8 @@ BEYAN_EDILEN_BOSLUK = {
     # (1818-1862) ve `tekrur` (1862-1893) dönemlerini yazmıştı, boşluk
     # 193 yıldan 118 yıla inmişti. ⇒ Beyan listesinin kendisi de bayatlar
     # ve bunu SÖYLEYEN bir dal olmadan bayatlığı görünmez.
-    ("Cenne (Djenné)", "1591-04-13", "1596-01-01"),
+    # 17.12: Tondibi günü HAKEM (HAVVA) ile 04-13 → 03-13 (Hunwick 2003; Kaba, JAH 22/4).
+    ("Cenne (Djenné)", "1591-03-13", "1596-01-01"),
     # Poti (Faş Kalesi) 1640-1724 — POSTIT-104 (Emre, a seçeneği): TDV fas--gurcistan
     # kalenin 1640'ta İmereti/Guria/Megrelya birlikleriyle yıkıldığını söyler, yıkanların
     # orayı aldığını söylemez; inşa kararı 1723-12-23, yeniden inşa Mart 1724. Aralıkta
@@ -4180,8 +4181,8 @@ BILINEN_AYRI = {
     # 📌 Ve bu, kümenin baştaki uyarısının TERS YÜZÜ: oradaki tehlike
     # "denetimi düzeltmek değil KAPATMAK"tı; burada muafiyet bir kusuru
     # örtmüyor, düzeltilmiş bir kusurun YAN ÜRÜNÜNÜ tanıyor.
-    ("Bağdat'ın fethi — Irakeyn Seferi",
-     "Fuzûlî'nin Bağdat'ın fethi sonrası Kanuni'ye kaside sunması"),
+    # 🗑 SİLİNDİ 17.12 — ÖLÜ İSTİSNA: fetih maddesi 1534-11-28'e taşındı, kaside 1534-12-04'te;
+    #    Irakeyn Seferi fethi ↔ Fuzûlî kasidesi artık aynı güne düşmüyor, çift ötmüyor.
     # ⭐ "OLAY ile PORTRE" SINIFI — 28 Ağustos 2026, ve TEK ÇİFT.
     # 1617-11-22'de iki madde var ve ikisi AYRI CİNSTEN:
     #   "I. Ahmed'in ölümü ve I. Mustafa'nın cülûsu — ekberiyet…"  ← OLAY
