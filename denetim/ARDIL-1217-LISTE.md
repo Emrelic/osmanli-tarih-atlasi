@@ -1,0 +1,114 @@
+# Ardil kronoloji baglari (17.12)
+
+Veri ve kaynaklar: data/devlet_ardil.js. Baglanmayanlar: BORC-DEFTERI.md A-ARDIL-1217.
+
+- Roma Krallığı → Roma Cumhuriyeti
+- Roma Cumhuriyeti → Roma İmparatorluğu (Prinkipat-Dominat, birleşik)
+- Roma İmparatorluğu (Prinkipat-Dominat, birleşik) → Batı Roma İmparatorluğu / Bizans (Doğu Roma) İmparatorluğu
+- Moskova Büyük Knezliği → Rusya Çarlığı / İmparatorluğu
+- Rusya Çarlığı / İmparatorluğu → Rusya Geçici Hükûmeti
+- Rusya Geçici Hükûmeti → Sovyet Rusya / SSCB
+- Habsburg Avusturya → Avusturya Cumhuriyeti (I. Cumhuriyet)
+- Safevî Devleti (İran) → Afşar Devleti (Nadir Şah)
+- Afşar Devleti (Nadir Şah) → Zend Hanedanı (İran)
+- Zend Hanedanı (İran) → Kaçar Hanedanı (İran)
+- Kaçar Hanedanı (İran) → İran (Pehlevi Hanedanı → İran İslam Cumhuriyeti)
+- Savoya Kontluğu / Dükalığı → Sardinya-Piyemonte Krallığı (Savoya)
+- Sardinya-Piyemonte Krallığı (Savoya) → İtalya Krallığı
+- Floransa Cumhuriyeti → Floransa / Toskana Büyük Dükalığı
+- Sırbistan Prensliği → Sırbistan Krallığı
+- Sırbistan Krallığı → Sırp-Hırvat-Sloven Krallığı (SHS)
+- Bulgaristan Prensliği → Bulgaristan Krallığı (Çarlık)
+- Romanya → Romanya Krallığı
+- Romanya Krallığı → Romanya Halk Cumhuriyeti → Sosyalist Cumhuriyeti (1965)
+- Romanya Halk Cumhuriyeti → Sosyalist Cumhuriyeti (1965) → Romanya
+- Delhi Sultanlığı — Memlûk (Muizzî/Köle) Hanedanı → Delhi Sultanlığı — Halacî Hanedanı
+- Delhi Sultanlığı — Halacî Hanedanı → Delhi Sultanlığı — Tuğluk Hanedanı
+- Delhi Sultanlığı — Tuğluk Hanedanı → Delhi Sultanlığı — Seyyid Hanedanı
+- Delhi Sultanlığı — Seyyid Hanedanı → Delhi Sultanlığı — Lûdî Hanedanı
+- Delhi Sultanlığı — Lûdî Hanedanı → Bâbürlü (Timurlu-Hint) İmparatorluğu
+- Batı Zhou → Doğu Zhou (Bahar-Güz ve Savaşan Devletler dönemi hanedanı)
+- Qin Devleti → Qin Hanedanı (birleşik İmparatorluk)
+- Batı Han Hanedanı → Xin Hanedanı (Wang Mang)
+- Doğu Han Hanedanı → Cao Wei
+- Cao Wei → Batı Jin Hanedanı
+- Doğu Jin Hanedanı → Liu Song
+- Liu Song → Güney Qi
+- Güney Qi → Liang (Güney Hanedanı)
+- Liang (Güney Hanedanı) → Chen Hanedanı
+- Sui Hanedanı → Tang Hanedanı
+- Sonraki Liang (Beş Hanedan) → Sonraki Tang (Shatuo, Beş Hanedan)
+- Sonraki Tang (Shatuo, Beş Hanedan) → Sonraki Jin (Shatuo, Beş Hanedan)
+- Sonraki Jin (Shatuo, Beş Hanedan) → Sonraki Han (Shatuo, Beş Hanedan)
+- Sonraki Han (Shatuo, Beş Hanedan) → Sonraki Zhou (Beş Hanedan)
+- Yuan Hanedanı (Moğol Çin) → Ming Hanedanı / Kuzey Yuan (Moğol Hanlığı)
+- Ming Hanedanı → Qing Hanedanı (Mançu)
+- Qing Hanedanı (Mançu) → Çin Cumhuriyeti
+- Japonya - Nara Dönemi İmparatorluk Sarayı → Japonya — Heian Dönemi İmparatorluk Sarayı
+- Japonya — Heian Dönemi İmparatorluk Sarayı → Kamakura Şogunluğu (Japonya)
+- Kamakura Şogunluğu (Japonya) → Kenmu Restorasyonu (Japonya)
+- Kenmu Restorasyonu (Japonya) → Muromachi (Ashikaga) Şogunluğu
+- Edo (Tokugawa) Şogunluğu → Meiji ve Sonrası Japonya İmparatorluğu
+- Goryeo Hanedanı (Kore) → Joseon Hanedanı (Kore)
+- Joseon Hanedanı (Kore) → Japon Kore'si (Chōsen Genel Valiliği)
+- Gojoseon (Eski Joseon) → Wiman Joseon
+- Mısır Erken Hanedan Dönemi (1.-2. Hanedan) → Mısır Eski Krallık (3.-6. Hanedan)
+- Elam — Şimaşki Hanedanı → Elam — Sukkalmah (Eparti) Hanedanı
+- Elam — Sukkalmah (Eparti) Hanedanı → Orta Elam Krallığı (Kidinuid, Igehalkid, Sutrukid)
+- Orta Elam Krallığı (Kidinuid, Igehalkid, Sutrukid) → Yeni Elam Krallığı
+- Orta Asur İmparatorluğu → Yeni Asur İmparatorluğu
+- Mari Şehir Krallığı (Mari II, Erken Hanedan-Akad) → Mari Şakkanakku Hanedanı
+- Mari Şakkanakku Hanedanı → Mari Lim Hanedanı (Yahdun-Lim–Zimri-Lim)
+- Birinci Göktürk Kağanlığı → Doğu Göktürk Kağanlığı (I) / Batı Göktürk Kağanlığı
+- Doğu Göktürk Kağanlığı (II, İkinci Göktürk) → Uygur Kağanlığı (Ötüken)
+- Lüksemburg Kontluğu → Lüksemburg Dükalığı
+- Bohemya Dükalığı (Přemyslid) → Bohemya Krallığı
+- Mecklenburg Dükalığı (1348-1815) → Mecklenburg-Schwerin (Büyük Dükalık) / Mecklenburg-Strelitz (Büyük Dükalık)
+- Frank Krallığı/İmparatorluğu (Merovenj-Karolenj) → Batı Francia / Orta Francia (Francia Media, I. Lothar) / Doğu Francia (Alman Krallığı, Sakson öncesi dahil)
+- Batı Francia → Fransa Krallığı
+- Fransa Krallığı → Fransa (1792 Sonrası — Cumhuriyet/İmparatorluk/Restorasyon)
+- Sicilya Krallığı (Norman Sicilya Kontluğu dahil) → Napoli Krallığı / İki Sicilya / Sicilya Krallığı (Aragon/Trinacria)
+- Töton Şövalyeleri Devleti (Prusya) → Prusya Dükalığı
+- Brandenburg Elektörlüğü (Hohenzollern) → Prusya Krallığı
+- Kıbrıs Krallığı (Lüzinyan) → Kıbrıs - Venedik İdaresi
+- Makdişu Erken Dönem Birliği (Mukri/Kahtânî öncesi sultanlık) → Makdişu (Mogadişu) Sultanlığı (Ebû Bekir b. Fahreddin Hanedanı)
+- Hollanda Seylanı (VOC) → İngiliz Seylanı
+- Portekiz Malakası → Hollanda Malakası
+- Kıbrıs'ın İngiliz İdaresi → Kıbrıs (İngiliz ilhakı 1914 → Taç Kolonisi 1925)
+- Malta Fransız İşgali → Malta (İngiliz himayesi 1800 → Taç Kolonisi 1813)
+- Macaristan Halk Cumhuriyeti (Károlyi) → Macar Sovyet Cumhuriyeti
+- Hawaii Krallığı → Hawaii Geçici Hükümeti ve Cumhuriyeti
+- Maldiv Budist Krallıkları (İslâm öncesi) → Maldiv Sultanlığı (İngiliz himayesi 1887-1965)
+- Transkafkasya (Komiserlik → Seym → Demokratik Federatif Cumhuriyet) → Gürcistan Demokratik Cumhuriyeti / Ermenistan Demokratik Cumhuriyeti / Azerbaycan Demokratik Cumhuriyeti
+- Polonya Naiplik Krallığı (Regency Kingdom, Alman-Avusturya himayesi) → Polonya Cumhuriyeti (II. Cumhuriyet)
+- Varşova Büyük Dukalığı → Kongre Polonyası (Kraliyet Polonyası)
+- Emevî Hilâfeti (Benî Ümeyye) → Abbâsî Hilâfeti
+- Eyyûbî Sultanlığı → Memlûk Sultanlığı (Mısır-Suriye)
+- Mısır Kavalalı Hanedanı → Mısır Sultanlığı (İngiliz Himayesi)
+- Mısır Sultanlığı (İngiliz Himayesi) → Mısır Krallığı (I. Fuad)
+- Lübnan Emirliği (Ma'noğulları · Şihaboğulları) → Cebel-i Lübnan Çifte Kaymakamlığı (Hristiyan ve Dürzî Kaymakamlıkları)
+- Cebel-i Lübnan Çifte Kaymakamlığı (Hristiyan ve Dürzî Kaymakamlıkları) → Cebel-i Lübnan Mutasarrıflığı
+- Kongo Serbest Devleti → Belçika Kongosu
+- Tunus Ocağı (Hüseynî Hanedanı) → Tunus Beyliği (Fransız Himayesi Dönemi)
+- Eretna Beyliği → Kadı Burhâneddin Devleti (Sivas)
+- Etiyopya Geçici Askerî İdare Konseyi (Derg) / Halk Demokratik Cumhuriyeti (1987) → Etiyopya Geçiş Hükümeti (TGE)
+- Yunanistan Krallığı → Yunanistan (Cunta cumhuriyeti 1973-06-01 → III. Cumhuriyet 1974-12-08)
+- Avusturya Cumhuriyeti (I. Cumhuriyet) → Avusturya Cumhuriyeti (II. Cumhuriyet)
+- Polonya (PKWN → Polonya Halk Cumhuriyeti, 1952) → Polonya Cumhuriyeti (III. Cumhuriyet)
+- Meiji ve Sonrası Japonya İmparatorluğu → Japonya Devleti (1947 Anayasası)
+- Brezilya İmparatorluğu → Brezilya Birleşik Devletleri Cumhuriyeti
+- Irak Krallığı (Faysal I, İngiliz Mandası) → Irak Cumhuriyeti (14 Temmuz 1958'den)
+- Şarkî Ürdün Emirliği (Abdullah bin Hüseyin) → Ürdün Haşimî Krallığı (Şarkî Ürdün Haşimî Krallığı → 1950 Ürdün)
+- Norveç Krallığı (İsveç ile Birlik) → Norveç Krallığı (bağımsız)
+- Norveç Krallığı (Eidsvoll) → Norveç Krallığı (İsveç ile Birlik)
+- Çekoslovakya Cumhuriyeti → Çek Cumhuriyeti
+- Almanya Federal Cumhuriyeti (Batı Almanya) → Almanya Federal Cumhuriyeti (birleşik)
+- Osmanlı → Türkiye Cumhuriyeti
+- Sovyet Rusya / SSCB → Rusya Federasyonu
+- Sırp-Hırvat-Sloven Krallığı (SHS) → Yugoslavya (FHC 1945-11-29 → SFRY 1963-04-07)
+- Yugoslavya (FHC 1945-11-29 → SFRY 1963-04-07) → Yugoslavya Federal Cumhuriyeti (Sırbistan ve Karadağ)
+- Almanya (Kutsal Roma 962-1806) → Almanya — Müttefik İşgal İdaresi
+- Almanya — Müttefik İşgal İdaresi → Almanya Federal Cumhuriyeti (Batı Almanya) / Almanya Demokratik Cumhuriyeti (Doğu Almanya)
+- Almanya Demokratik Cumhuriyeti (Doğu Almanya) → Almanya Federal Cumhuriyeti (birleşik)
+- Etiyopya Geçiş Hükümeti (TGE) → Etiyopya Federal Demokratik Cumhuriyeti
+- Habeşistan İmparatorluğu → Etiyopya Geçici Askerî İdare Konseyi (Derg) / Halk Demokratik Cumhuriyeti (1987)
