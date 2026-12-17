@@ -109,6 +109,7 @@ Ceviri.ekle("zh","arayuz",{
 "# Aralık # (Rusya barışı: # Ramazan #; fiilî teslim günü kaynakta yok)":["12月#日，#年（俄国和约：伊历莱麦丹月#日，#年；实际移交日期史料无载）", "98d5120b"],
 "# Aralık # (Treccani 'Vandali')":["12月#日，#年（特雷卡尼“汪达尔人”）", "584eb210"],
 "# Aralık # (vefat; cülus günü kaynakta ayrıca yok)":["12月#日，#年（逝世；即位日期史料另无载）", "825cf380"],
+"# Aralık # (İzladi Geçidi; TDV # Kasım verir) — sefer Ekim #-Ocak #":["12月#日，#年（伊兹拉迪山口；TDV作11月#日）——战役：#年10月至#年1月", "95d36ebf"],
 "# Aralık # - # Ocak #":["12月#日，#年—1月#日，#年", "8c78623a"],
 "# Aralık (Minye) · # Aralık (Asyut) · # Aralık # (Girga)":["12月#日（明亚）· 12月#日（阿西尤特）· 12月#日，#年（吉尔加）", "8c59c682"],
 "# Ağustos #":["#2年8月#1日", "4865b46b"],

@@ -110,6 +110,7 @@ Ceviri.ekle("en","arayuz",{
 "# Aralık # (Rusya barışı: # Ramazan #; fiilî teslim günü kaynakta yok)":["# December # (Russian peace: # Ramadan #; the actual day of surrender is not in the source)", "98d5120b"],
 "# Aralık # (Treccani 'Vandali')":["# December # (Treccani 'Vandali')", "584eb210"],
 "# Aralık # (vefat; cülus günü kaynakta ayrıca yok)":["# December # (death; the accession day is not separately in the source)", "825cf380"],
+"# Aralık # (İzladi Geçidi; TDV # Kasım verir) — sefer Ekim #-Ocak #":["# December # (Zlatitsa/Izladi Pass; TDV gives # November) — campaign October #–January #", "95d36ebf"],
 "# Aralık # - # Ocak #":["# December # - # January #", "8c78623a"],
 "# Aralık (Minye) · # Aralık (Asyut) · # Aralık # (Girga)":["# December (Minya) · # December (Asyut) · # December # (Girga)", "8c59c682"],
 "# Aralık MÖ #":["# December # BC", "89c17c0f"],
