@@ -60,7 +60,7 @@ window.OLAYLAR_EK13 = [
 // ---------------------------------------------------------------------------
 // A-1 — Uluç Ali Paşa'nın Tunus'u alışı   🔴 1569-1573 penceresini AÇAN madde
 // ---------------------------------------------------------------------------
-{ kimlik:"m-011497", onem:4, dunya:2, bolge_onem:4, puan_s:"v2", kapsam:"ic", t:"1569-01-01", k:"fetih", etiket:["toprak-kazanc","konu-askeri"],
+{ taraflar: ["osmanli"], kimlik:"m-011497", onem:4, dunya:2, bolge_onem:4, puan_s:"v2", kapsam:"ic", t:"1569-01-01", k:"fetih", etiket:["toprak-kazanc","konu-askeri"],
   b:"Uluç Ali Paşa'nın Tunus'u alışı — Hafsî-İspanyol düzeninin sonu",
   gun:"1569", ic_not_gun:"(TDV `tunus`: \\\"1569'daki ikinci müdahale\\\" · TDV `kilic-ali-pasa`: sefere çıkış Şevval 977 / Mart 1570 · batı literatürü: Ekim 1569'da hareket — gün hiçbirinde YOK)",
   yer:"Tunus, Beja — İfrîkıye", yer_id:"Tunus",
@@ -72,7 +72,7 @@ window.OLAYLAR_EK13 = [
 // A-2 — Don Juan de Austria'nın Tunus'u geri alışı
 // ---------------------------------------------------------------------------
 // TDV `tunus` GÜN VERİYOR: "10 Ekim 1573". Yer tutucu gerekmedi.
-{ kimlik:"m-011577", onem:3, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1573-10-10", k:"kayip", etiket:["toprak-kayip","konu-askeri"],
+{ taraflar: ["osmanli"], kimlik:"m-011577", onem:3, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1573-10-10", k:"kayip", etiket:["toprak-kayip","konu-askeri"],
   b:"Don Juan de Austria'nın Tunus'u geri alışı — İnebahtı'nın karadaki tek karşılığı",
   gun:"10 Ekim 1573",
   yer:"Tunus, Halkulvâdî", yer_id:"Tunus",
@@ -273,7 +273,7 @@ window.OLAYLAR_EK13 = [
 //   açar ve o dönem HARD Değişmez 2 kırılması üretir (yabancı `2s` kuyruğu
 //   değil). Batı okumasında hiçbir kırılma doğmaz, yalnız bu madde yazılır.
 // 🔴 SEÇİM YAPILMADI — brifingim gereği ("hangisini seçtiğini SÖYLEME").
-{ kimlik:"m-011354", onem:3, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1559-01-01", k:"sefer", etiket:["savas","konu-askeri"],
+{ taraflar: ["osmanli"], kimlik:"m-011354", onem:3, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1559-01-01", k:"sefer", etiket:["savas","konu-askeri"],
   b:"Osmanlı'nın Bahreyn seferi — körfezde Portekiz'e karşı son büyük hamle",
   gun:"1559 (gün ve ay hiçbir kaynakta yok)",
   yer:"Bahreyn (Evâl adaları)",
@@ -305,7 +305,7 @@ window.OLAYLAR_EK13 = [
 // ---------------------------------------------------------------------------
 // A-17 — Âl-i Mezkûr dönemi
 // ---------------------------------------------------------------------------
-{ kimlik:"m-013658", onem:2, dunya:1, bolge_onem:2, puan_s:"v2", bolge:1, t:"1753-01-01", k:"siyaset", etiket:["siyaset","konu-siyasi"],
+{ taraflar: ["zend"], kimlik:"m-013658", onem:2, dunya:1, bolge_onem:2, puan_s:"v2", bolge:1, t:"1753-01-01", k:"siyaset", etiket:["siyaset","konu-siyasi"],
   kapsam:"dis", b:"Bahreyn'in Bûşehr'deki Âl-i Mezkûr idaresine geçmesi",
   gun:"1753 (gün ve ay kaynakta yok)",
   yer:"Bahreyn (Evâl adaları), Bûşehr",
@@ -395,7 +395,7 @@ window.OLAYLAR_EK13 = [
 //   dediği şeyin ta kendisi. Denetim temiz, gösterim yanlış.
 //   ⇒ A-20 bu boşluğu kapatır.
 
-{ kimlik:"m-010661", onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", odak_yer:["Mardin","Diyarbakır"], t:"1517-05-01", k:"fetih", etiket:["toprak-kazanc","konu-askeri"],
+{ taraflar: ["osmanli"], kimlik:"m-010661", onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", odak_yer:["Mardin","Diyarbakır"], t:"1517-05-01", k:"fetih", etiket:["toprak-kazanc","konu-askeri"],
   b:"Mardin kalesinin teslimi — Diyarbekir'in güneyinde Safevî direncinin sonu",
   gun:"Mayıs 1517", ic_not_gun:"(TDV `mardin`: şehrin zaptı \\\"1516 sonlarında VEYA Mayıs 1517\\\"; TDV `biyikli-mehmed-pasa`: şehir alındı, \\\"kalesi ancak dokuz ay sonra teslim alındı\\\". Gün hiçbirinde YOK)",
   yer:"Mardin, Diyarbekir", yer_id:"Mardin", kisiler:"Bıyıklı Mehmed Paşa, Kara Han (Safevî valisi)",
@@ -417,7 +417,7 @@ window.OLAYLAR_EK13 = [
 // ⚠️ GÜN YOK: literatür Mart 1362'de birleşiyor, bir kısmı Nisan 1362 diyor.
 //    `padisahlar.js` `to:"1362-03"` taşıyor ⇒ `t:` onunla hizalandı.
 
-{ kimlik:"m-008595", onem:4, dunya:2, bolge_onem:3, puan_s:"v2", tur:"taht", kapsam:"ic", t:"1362-03-01", k:"taht", etiket:["siyaset","konu-siyasi","konu-kisiler","konu-hanedan"],
+{ taraflar: ["osmanli"], kimlik:"m-008595", onem:4, dunya:2, bolge_onem:3, puan_s:"v2", tur:"taht", kapsam:"ic", t:"1362-03-01", k:"taht", etiket:["siyaset","konu-siyasi","konu-kisiler","konu-hanedan"],
   b:"Orhan Gazi'nin vefatı — beylikten devlete geçen kırk yılın sonu",
   gun:"Mart 1362", ic_not_gun:"(gün bilinmiyor; kaynakların bir kısmı Nisan 1362 der. `padisahlar.js` 1362-03 taşıyor)",
   yer:"Bursa", yer_id:"Bursa", kisiler:"Orhan Gazi, I. Murad, Süleyman Paşa",

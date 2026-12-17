@@ -11,7 +11,7 @@
 // ---------------------------------------------------------------------------
 window.OLAYLAR_KAMERIKA = [
 
-  { kimlik:"m-016210", onem:3, bolge_onem:2, puan_s:"v2","bolge": 1, 
+  { "taraflar": ["ingiltere", "kanada"], kimlik:"m-016210", onem:3, bolge_onem:2, puan_s:"v2","bolge": 1, 
     "t": "1880-09-01",
     "k": "idari",
     "etiket": [
@@ -244,7 +244,7 @@ window.OLAYLAR_KAMERIKA = [
     "d": "ABD ordusu, Michigan Gölü ile Mississippi havzasını birleştiren Chicago geçidinde Fort Dearborn'u kurdu. Geçit 1670'lerden beri biliniyor ve kullanılıyordu; kale, Kuzeybatı Toprakları'nda ABD denetiminin batıya uzanışını işaretledi.", "ic_not_d": "Kaynak yıl verir, gün vermez; §4 gereği YYYY-01-01.", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Yıl teyit: Encyclopedia of Chicago (akademik editörlü) + müze: başlangıç 1803, tamamlanma 1804 yazı (yalnız ikincil özet). Bir kaynak (Gutenberg metni) Whistler'ın 1804'te geldiğini yazar: çelişki, ancak daha zayıf kaynak. Gün yok. [k2: Encyclopedia of Chicago (Chicago History Museum / Newberry), 'Fort Dearborn' https://www.encyclopedia.chicagohistory.org/pages/477.html: Whistler 1803'te inşa için geldi (arama özeti); tamamlanma yaz 1804] ÖNERİ (uygulanmadı, karar KASA/Emre): d'ye 'inşa 1803'te başladı, 1804'te tamamlandı' notu eklenebilir."
   },
 
-  { kimlik:"m-014440", onem:1, bolge_onem:1, puan_s:"v2", tur:"kurulus","bolge": 1, 
+  { "taraflar": ["ingiliz-kuzey-amerika"], kimlik:"m-014440", onem:1, bolge_onem:1, puan_s:"v2", tur:"kurulus","bolge": 1, 
     "t": "1803-01-01",
     "k": "kurulus",
     "etiket": [

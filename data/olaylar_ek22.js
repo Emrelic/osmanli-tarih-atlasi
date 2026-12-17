@@ -40,7 +40,7 @@ window.OLAYLAR_EK22 = [
     kaynak: "zendler",
     duygu: ["😔", "⚔️"]
   },
-  { "kimlik":"m-017741",
+  { "taraflar": ["osmanli"], "kimlik":"m-017741",
     "bolge": 3,
     "t": "1923-07-24",
     "b": "Lozan–Sevr farkları: dayatılan barıştan eşit barışa",

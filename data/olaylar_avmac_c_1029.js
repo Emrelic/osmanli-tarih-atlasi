@@ -104,7 +104,7 @@ window.OLAYLAR_AVMAC_C_1029 = [
   ic_not:"TDV avusturya 'Ülkenin Alman işgaline girdiği tarih 12 Mart'tır'; metin plebisit çağrısını '13 Mart 1938’de' diye yazar — oysa çağrı 9 Mart'ta yapılmıştı, 13 Mart ilhak yasasının günüdür (AVALON/USHMM, avusturya-cumhuriyet künyesinde). Bu madde 12 Mart'ı alır.",
   kaynak:"TDV avusturya (12 Mart 1938 işgal) · AVALON Yale imt/judaus (13 Mart 1938 yasa)" },
 
-{ kimlik:"m-018314", bolge:2, t:"1944-03-19",
+{ taraflar: ["almanya", "macaristan-naiplik"], kimlik:"m-018314", bolge:2, t:"1944-03-19",
   b:"Almanya Macaristan'ı işgal etti (Margarethe Harekâtı)",
   tur:"isgal", onem:4, dunya:2, kapsam:"dis",
   etiket:["isgal","konu-askeri"],
@@ -120,7 +120,7 @@ window.OLAYLAR_AVMAC_C_1029 = [
   d:"Macaristan'a giren Sovyet ordusu 4 Nisan 1945'te Alman etkisini sona erdirdi. Macaristan 1946'ya kadar Müttefik (Sovyet) Kontrol Komisyonu denetiminde kaldı; cumhuriyet 1 Şubat 1946'da ilân edildi.",
   kaynak:"TDV macaristan ('Macaristan’a giren Rus ordusu 4 Nisan 1945’te Alman etkisini sona erdirdi')" },
 
-{ kimlik:"m-018445", bolge:1, t:"1945-04-13",
+{ taraflar: ["sovyet-rusya", "almanya"], kimlik:"m-018445", bolge:1, t:"1945-04-13",
   b:"Kızıl Ordu Viyana'yı ele geçirdi — Viyana Savaşı sona erdi",
   tur:"isgal", onem:3, dunya:2, kapsam:"dis",
   etiket:["isgal","konu-askeri"],
@@ -171,7 +171,7 @@ window.OLAYLAR_AVMAC_C_1029 = [
   ic_not_ham_d:"Avusturya, İsveç ve Finlandiya'yla birlikte 1 Ocak 1995'te AB üyesi oldu. Devlet ve sınır değişmedi; avusturya-ikinci-cumhuriyet zinciri sürer.", d:"Avusturya, İsveç ve Finlandiya'yla birlikte 1 Ocak 1995'te AB üyesi oldu. Devlet ve sınır değişmedi; Avusturya Cumhuriyeti (II. Cumhuriyet) zinciri sürer.",
   kaynak:"https://european-union.europa.eu/principles-countries-history/country-profiles/austria_en (AB üyelik tarihi)" },
 
-{ kimlik:"m-018881", bolge:1, t:"2004-05-01",
+{ taraflar: ["macaristan-cumhuriyeti"], kimlik:"m-018881", bolge:1, t:"2004-05-01",
   b:"Macaristan Avrupa Birliği'ne katıldı",
   tur:"siyaset", onem:3, dunya:2, kapsam:"dis",
   etiket:["siyaset","konu-diplomasi"],

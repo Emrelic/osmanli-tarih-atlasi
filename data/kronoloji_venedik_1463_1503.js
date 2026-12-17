@@ -32,7 +32,7 @@ window.KRONOLOJI_VENEDIK_1463_1503 = [
   kaynak:"AÇILDI/OKUNDU: TDV İslâm Ansiklopedisi «Mehmed II» (islamansiklopedisi.org.tr/mehmed-ii) — «İşkodra’yı abluka altında bulundurarak kendisi çekildi (10 Cemâziyelâhir 883 / 8 Eylül 1478)»",
   ic_not:"Tek kaynak (TDV Mehmed II); hicrî-miladî karşılığı TDV'nin verdiği gibi alındı. Kruya'nın teslimi (1478-06-16) atlasta mevcut. Jülyen (1582 öncesi, kaynak günü)." },
 
-{ kimlik:"m-038638", t:"1479-01-01", kesinlik:"yil", devlet:"osmanli", devletler:["osmanli"], b:"Gedik Ahmed Paşa Kefalonya, Zanta ve Ayamavra'yı zaptetti", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"dis", yer_id:"Ayamavra",
+{ taraflar: ["venedik"], kimlik:"m-038638", t:"1479-01-01", kesinlik:"yil", devlet:"osmanli", devletler:["osmanli"], b:"Gedik Ahmed Paşa Kefalonya, Zanta ve Ayamavra'yı zaptetti", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"dis", yer_id:"Ayamavra",
   etiket:["toprak-kazanc","savas","konu-askeri"],
   d:"Gedik Ahmed Paşa 1479'da Ege'de Kefalonya, Zanta ve Ayamavra'yı ele geçirdi; adaların hâkimi III. Leonardo Tocco bölgeyi terk edip Napoli'ye döndü. (Kefalonya 1500'de Venedik'e geçecek, Ayamavra 1502'de kısa süre Venedik'e girecektir.)",
   kaynak:"AÇILDI/OKUNDU: TDV İslâm Ansiklopedisi «Gedik Ahmed Paşa» (islamansiklopedisi.org.tr/gedik-ahmed-pasa) — «1479’da Ege’de Kefalonya, Zanta ve Ayamavra’yı zaptetti»; «prensi III. Leonardo Tocco … bölgeyi terkedip Napoli’ye döndüler» · AÇILDI/OKUNDU: TDV «Ayamavra» — «Osmanlı hâkimiyeti döneminde (1479-1684)»",

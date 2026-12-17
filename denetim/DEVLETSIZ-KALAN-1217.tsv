@@ -1,0 +1,100 @@
+sinif	t	baslik	dosya	sebep
+sahipsiz-aralik-maddesi	-0279-01-01	Pasargad: sahipsiz aralık dönemi sona erer	data/olaylar_arkeoloji_zincir.js	sahipsiz aralik maddesi (Pasargad, MO 279); devlet belirsiz
+sahipsiz-aralik-maddesi	-0320-01-01	Patna (Azîmâbâd): sahipsiz aralık dönemi başlar	data/olaylar_arkeoloji_zincir.js	sahipsiz aralik maddesi (Patna)
+sahipsiz-aralik-maddesi	-0699-01-01	Hemedan: sahipsiz aralık dönemi başlar	data/olaylar_arkeoloji_zincir.js	sahipsiz aralik maddesi (Hemedan)
+sahipsiz-aralik-maddesi	-1149-01-01	Nippur: sahipsiz aralık dönemi sona erer	data/olaylar_arkeoloji_zincir.js	sahipsiz aralik maddesi (Nippur)
+sahipsiz-aralik-maddesi	-1253-01-01	Anyang / Yinxu (殷墟), Yinxu (Anyang): sahipsiz aralık dönemi başlar	data/olaylar_arkeoloji_zincir.js	sahipsiz aralik maddesi (Anyang)
+sahipsiz-aralik-maddesi	-2323-01-01	Eridu, Umma, Uruk, Ur: sahipsiz aralık dönemi başlar	data/olaylar_arkeoloji_zincir.js	sahipsiz aralik maddesi (Sumer sehirleri)
+sahipsiz-aralik-maddesi	0423-01-01	Dunhuang: sahipsiz aralık dönemi sona erer	data/olaylar_arkeoloji_zincir.js	sahipsiz aralik maddesi (Dunhuang 423)
+kunye-penceresi-disinda	-0699-01-01	Med Devleti (Hegmatana merkezli): Med devleti: Deioces dönemi başlar (Herodotos geleneği)	data/olaylar_arkeoloji_d2-iran-orta-asya.js	Med devleti kunyesi MO 677 de basliyor (madde MO 699)
+kunye-yok-ya-da-belirsiz	-2069-01-01	Xia hanedanı (yazılı gelenek / Dönemlendirme Projesi kronolojisi — arkeolojik tarih DEĞİL): Xia hanedanı başlar (yazılı gelenek, Dönemlendirme Projesi)	data/olaylar_arkeoloji_d2-cin-dogu-asya.js	Xia hanedani icin kunye yok
+kunye-yok-ya-da-belirsiz	0862-01-01	Varegler Rurik önderliğinde Novgorod'a çağrıldı: Rurik hanedanının başlangıcı	data/olaylar_ortacag_italya_dogu_avrupa.js	862 Rurik/Novgorod icin kunye yok (novgorod 1136, kiev-rusu 882)
+kunye-yok-ya-da-belirsiz	1098-01-01	Bohemund Antakya kuşatmasında yardım eden Cenovalılara geniş ticaret ayrıcalıkları verdi	data/olaylar_ortacag_italya_dogu_avrupa.js	Antakya Prinkepsligi 1098-06-03, Cenova 1099 basliyor (madde 1098-01-01)
+kunye-penceresi-disinda	0682-04-23	Kedukan Bukit yazıtı: Sriwijaya kralı 23 Nisan 682'de sudan-karadan siddhayatra seferine çıktı; bir ay sonra zaferle Sriwijaya'ya döndü	data/olaylar_ortacag_dogu_guneydogu_asya.js	Srivijaya kunyesi 683 te basliyor (madde 682)
+kunye-penceresi-disinda	-0684-01-01	Gyges Kandaules'i devirip Mermnad Hanedanı'nı kurdu	data/olaylar_antik_yakin_dogu.js	Lidya kunyesi MO 679 da basliyor (madde MO 684)
+kunye-penceresi-disinda	-1179-01-01	Hattuşa yandı, terk edildi; Hitit İmparatorluğu çöktü	data/olaylar_antik_yakin_dogu.js	Hitit kunyesi MO 1199 da bitiyor (madde MO 1179)
+kunye-yok-ya-da-belirsiz	-1749-01-01	Kuşşara kralı Anitta Kaneş'i başkent yaptı ve Hattuşa'yı yıktı	data/olaylar_antik_yakin_dogu.js	Kussara erken Anadolu kralligi icin kunye yok
+kunye-yok-ya-da-belirsiz	-2110-01-01	Uruk kralı Utu-hegal, Gutium kralı Tirigan'ı yenerek Gutium hâkimiyetine son verdi	data/olaylar_antik_yakin_dogu.js	Utu-hegal Uruk kralligi icin MO 2110 da kunye yok
+kunye-penceresi-disinda	-0301-01-01	I. Mithridates Ktistes Pontus hanedanını kurdu	data/olaylar_antik_akdeniz.js	Pontus kunyesi MO 280 de basliyor (madde MO 301)
+kunye-penceresi-disinda	-0308-01-01	Lysimakhos Lysimakheia'yı kurdu: Trakya Khersonesos'unda başkent	data/olaylar_antik_akdeniz.js	Lizimakhos kunyesi MO 305 te basliyor (madde MO 308)
+kunye-penceresi-disinda	-0407-01-01	Rodos kenti kuruldu: Lindos, Ialysos ve Kameiros birleşti	data/olaylar_antik_akdeniz.js	Rodos polis kunyesi MO 406 da basliyor (madde MO 407)
+kunye-yok-ya-da-belirsiz	1097-01-01	Haçlılar Elbistan'ı ele geçirip yönetimini bir şövalyeye verdi	data/olaylar_ortacag_bekleyen_acik.js	Hacli seferi ordusu icin o tarihte kunye yok
+kunye-penceresi-disinda	0613-05-07	Cobá Stela 6: Initial Series 9.9.0.0.0 (Ruler A)	data/kronoloji_cok_dogu_500_1281.js	Coba kunyesi 613-05-12 de basliyor (madde 613-05-07)
+kunye-yok-ya-da-belirsiz	1446-01-01	Dir'iye ilk kez Mâni' b. Rebîa'ya verildi: Dir'iye yerleşiminin başlangıcı	data/olaylar_lab19_bos_1119.js	Diriye 1446 icin kunye yok
+kunye-yok-ya-da-belirsiz	1726-01-01	Muhammed b. Suûd Dir'iye'de bağımsız emir olarak hüküm sürmeye başladı	data/olaylar_lab19_bos_1119.js	Diriye emirligi (1744 oncesi) icin kunye yok
+kunye-yok-ya-da-belirsiz	1688-01-01	Riyad Benî Hanîfe'den Ebû Zer'a ailesinin yönetiminde	data/olaylar_lab19_bos_1119.js	Riyad 1688 yonetimi icin kunye yok
+kunye-yok-ya-da-belirsiz	1470-01-01	Bingazi yeniden bir yerleşim merkezi olarak ortaya çıktı (tahmin)	data/olaylar_lab19_bos_1119.js	Bingazi 1470 sahibi belirsiz
+kunye-penceresi-disinda	0850-01-01	Moche kültürünün sonu (yaklaşık MS 850): Huacas de Moche merkezli Moche devleti dağıldı	data/olaylar_lab19_moche_1120.js	Moche kunyesi 849 sonunda bitiyor (madde 850-01-01)
+kunye-yok-ya-da-belirsiz	-0544-01-01	Fokaialılar Elea (Velia) kurdu	data/olaylar_dunya_avrupa_mo.js	Fokaia kolonisi Elea icin kunye yok
+kunye-yok-ya-da-belirsiz	-0545-01-01	Pallene Savaşı: Peisistratos Atina'da kalıcı tiranlığı kurdu	data/olaylar_dunya_avrupa_mo.js	MO 545 Atina tiranligi icin kunye yok
+kunye-yok-ya-da-belirsiz	-0549-01-01	Miltiades (Yaşlı) Trakya Khersonesos'unda hakimiyet kurdu	data/olaylar_dunya_avrupa_mo.js	Trakya Khersonesos Miltiades yonetimi icin kunye yok
+kunye-yok-ya-da-belirsiz	-0593-01-01	Solon'un arkhonluğu ve seisakhtheia reformları	data/olaylar_dunya_avrupa_mo.js	Arkaik Atina icin kunye yok
+kunye-yok-ya-da-belirsiz	-0594-01-01	Birinci Kutsal Savaş: Kirrha yıkıldı, Delphi Amfiktyonia denetimine girdi	data/olaylar_dunya_avrupa_mo.js	Delphi Amfiktyonia icin kunye yok
+kunye-yok-ya-da-belirsiz	-0631-01-01	Kylon'un Atina darbe girişimi	data/olaylar_dunya_avrupa_mo.js	Arkaik Atina icin kunye yok
+kunye-yok-ya-da-belirsiz	-0646-01-01	Olbia/Berezan, Miletos tarafından kuruldu	data/olaylar_dunya_avrupa_mo.js	Miletos/Olbia icin kunye yok
+kunye-yok-ya-da-belirsiz	-0672-01-01	Lokroi Epizephyrioi (Güney İtalya) kuruldu	data/olaylar_dunya_avrupa_mo.js	Lokroi icin kunye yok
+kunye-yok-ya-da-belirsiz	-0687-01-01	Gela kuruldu	data/olaylar_dunya_avrupa_mo.js	Gela icin kunye yok
+kunye-yok-ya-da-belirsiz	-0699-01-01	Lelantine Savaşı: Khalkis ve Eretria arasında uzun savaş	data/olaylar_dunya_avrupa_mo.js	Khalkis ve Eretria icin kunye yok
+kunye-yok-ya-da-belirsiz	-0731-01-01	Rhegion kuruldu	data/olaylar_dunya_avrupa_mo.js	Rhegion icin kunye yok
+kunye-yok-ya-da-belirsiz	-0733-01-01	Naksos (Sicilya) kuruldu: Sicilya'nın ilk Yunan kolonisi	data/olaylar_dunya_avrupa_mo.js	Sicilya Naksosu icin kunye yok
+kunye-yok-ya-da-belirsiz	0403-01-01	Faxian Karakurum'u aşıp Kuzey Hindistan'a, Udyâna'ya giriyor	data/olaylar_gezginler.js	Udyana (403) icin kunye yok
+kunye-penceresi-disinda	1396-01-01	Prens Parameşvara Malaka nehri ağzında Malaka şehrini kurdu	data/kronoloji_sinir_asya.js	Malaka Sultanligi kunyesi 1400 de basliyor (madde 1396)
+kunye-penceresi-disinda	0600-01-01	Kadungon Kalabhra kesintisini bitirip Pandya hanedanını canlandırdı: Madurai Pandya merkezi oldu	data/kronoloji_sinir_asya_zincir_1024.js	Pandya kunyesi 601 de basliyor (madde 600)
+kunye-penceresi-disinda	0938-01-01	Hanoi (Thăng Long): Ngô Quyền Kiều Công Tiễn'i ve Güney Han donanmasını yendi, kral ilan etti (938-939)	data/kronoloji_sinir_dogu_500_1281.js	Ngo hanedani kunyesi 939 da basliyor (madde 938)
+kunye-penceresi-disinda	0699-01-01	Taraz: Talas Kara Türgiş merkezlerinden biri oldu	data/kronoloji_sinir_dogu_500_1281.js	Turgis kunyesi 717 de basliyor (madde 699)
+kunye-yok-ya-da-belirsiz	0690-01-01	Batı Göktürklerin yerine Sarı Türgiş devleti kuruldu	data/kronoloji_cok_ms1_1000_ortadogu.js	690 Sari Turgis icin kunye yok (turges 717 den)
+kunye-penceresi-disinda	0581-01-01	Sui, 581 Ceza Kanunu’nu ilan etti	data/kronoloji_cok_ms1_1000_asya.js	Sui kunyesi 581-03-04 te basliyor (madde 581-01-01)
+kunye-yok-ya-da-belirsiz	0665-01-01	Karluklar bağımsızlaşır; şefleri «yabgu» unvanını alır	data/kronoloji_cok_ms1_1000_asya.js	665 Karluk icin kunye yok (karluk 766 dan)
+kunye-penceresi-disinda	0843-01-01	Langdarma (Glang-dar-ma) Budizm'in bastırılmasını emretti	data/kronoloji_cok_ms1_1000_asya.js	Tibet Imparatorlugu kunyesi 842 de bitiyor (madde 843)
+kunye-yok-ya-da-belirsiz	0889-01-01	Tibet birbirinden ayrı beyliklerin yığınına dönüştü	data/kronoloji_cok_ms1_1000_asya.js	889: Tibet parcalanmis beylikler; kunye yok
+kunye-yok-ya-da-belirsiz	0879-01-01	Rurik öldü; hanedan Kiev Rus'unun kurucusu sayılır	data/kronoloji_cok_ms1_1000_dunya.js	879 Rurik icin kunye yok (kiev-rusu 882, novgorod 1136)
+kunye-penceresi-disinda	0851-01-01	Nominoë Vendôme'da öldü; oğlu Erispoë yerine geçti (851-857)	data/kronoloji_cok_ms1_1000_batiavrupa.js	Bretanya kunyesi 939 da basliyor (madde 851)
+kunye-penceresi-disinda	0857-01-01	Salomon Bretanya'da iktidara geldi (857-874)	data/kronoloji_cok_ms1_1000_batiavrupa.js	Bretanya kunyesi 939 da basliyor (madde 857)
+kunye-penceresi-disinda	0865-01-01	Harald Hårfagre Norveç kralı olarak iktidara geldi (c. 865)	data/kronoloji_cok_ms1_1000_batiavrupa.js	Norvec kralligi kunyesi 872 de basliyor (madde 865)
+kunye-yok-ya-da-belirsiz	0874-01-01	Ingólfr Arnarson İzlanda'da ilk kalıcı yerleşimi kurdu (Reykjavík)	data/kronoloji_cok_ms1_1000_batiavrupa.js	Izlanda ilk yerlesim 874; kunye yok (Izlanda devleti 930'dan)
+kunye-penceresi-disinda	0874-06-25	Salomon'un trajik ölümü; Bretanya'da karışıklık ve Norman istilası	data/kronoloji_cok_ms1_1000_batiavrupa.js	Bretanya kunyesi 939 da basliyor (madde 874)
+kunye-yok-ya-da-belirsiz	0888-01-01	Rodolphe (Welf) Agaune'da Burgonya kralı seçildi (Transjurane Burgonya)	data/kronoloji_cok_ms1_1000_batiavrupa.js	888 Transjuran Burgonya icin kunye yok
+kunye-yok-ya-da-belirsiz	0912-01-01	II. Rodolphe Burgonya kralı oldu (912-937), 924-926 İtalya kralı	data/kronoloji_cok_ms1_1000_batiavrupa.js	912 Burgonya kralligi icin kunye yok
+kunye-penceresi-disinda	0932-01-01	Hugues d'Arles Provence haklarını II. Rodolphe'a bıraktı: iki Burgonya birleşti	data/kronoloji_cok_ms1_1000_batiavrupa.js	Arles kralligi kunyesi 933 te basliyor (madde 932)
+kunye-penceresi-disinda	0937-01-01	Alain II Barbe-Torte Normanları Nantes'ta yendi; Bretanya Dükalığı yeniden doğdu (937-952)	data/kronoloji_cok_ms1_1000_batiavrupa.js	Bretanya kunyesi 939 da basliyor (madde 937)
+kunye-penceresi-disinda	0755-08-14	Abdurrahman b. Muâviye Münekkeb'e (Almuñécar) çıktı	data/kronoloji_cok_ms1_1000_iber_balkan.js	Endulus Emevi kunyesi 756 da basliyor (madde 755)
+kunye-penceresi-disinda	0757-05-25	Ebü'l-Kâsım b. Semkû Sicilmâse şehrinin temelini attı	data/kronoloji_cok_ms1_1000_iber_balkan.js	Midrari kunyesi 772 de basliyor (madde 757)
+kunye-penceresi-disinda	0798-01-01	Iñigo Arista bağımsız hükümdar olarak öne çıktı	data/kronoloji_cok_ms1_1000_iber_balkan.js	Navarra kunyesi 824 te basliyor (madde 798)
+kunye-yok-ya-da-belirsiz	0929-02-14	Muhammed b. Hazer Zâb bölgesinin tamamına hâkim oldu	data/kronoloji_cok_ms1_1000_iber_balkan.js	929 Muhammed b. Hazer (Magrave) icin kunye yok
+kunye-penceresi-disinda	0978-01-01	Bâd Erciş'i ele geçirdi	data/kronoloji_cok_ms1_1000_iber_balkan.js	Mervani kunyesi 983 te basliyor (madde 978)
+kunye-yok-ya-da-belirsiz	1111-01-01	Mexica ve öteki Nahua halkların, Aztlan denen (muhtemelen efsanevî) diyardan ayrılarak yürüyüşe başladığı geleneksel tarih	data/kronoloji_cok_once1281_amerika2.js	1111 Aztlan goc gelenegi; kunye yok
+kunye-yok-ya-da-belirsiz	1100-01-01	Pitrén kültürünün yerini kuzeyde El Vergel kültürü almaya başladı (Mapuche'nin arkeolojik ataları)	data/kronoloji_cok_once1281_amerika2.js	Mapuche arkeolojik kulturu; 1100 icin kunye yok
+kunye-yok-ya-da-belirsiz	1000-01-01	Pisgah evresi başladı: Güney Appalachian Mississippi geleneği, sonraki Qualla evresinin ve Çerokilerin muhtemel atası (1000–1450)	data/kronoloji_cok_once1281_amerika2.js	Pisgah evresi arkeolojik kultur; kunye yok
+kunye-penceresi-disinda	0401-01-01	Kalabhra kralı Acyutavikranta Çola ülkesini Kaveripattinam'dan yönetiyor	data/kronoloji_cok_dogu_500_1281.js	Kalabhra kunyesi 500 de basliyor (madde 401)
+kunye-penceresi-disinda	1079-01-01	Prithvideva (1079) döneminde Ratanpur ailenin ikinci başkenti oldu	data/kronoloji_cok_dogu_500_1281.js	Ratanpur Kalacuri kunyesi 1114 te basliyor (madde 1079)
+kunye-yok-ya-da-belirsiz	1015-01-01	Pattikera şehri 1015 tarihli Nepal elyazmasında anılır	data/kronoloji_cok_dogu_500_1281.js	1015 Pattikera; kunye 1202den basliyor
+kunye-penceresi-disinda	1215-01-01	Ahomlar Sukapha önderliğinde Maulung'dan yola çıktı	data/kronoloji_cok_dogu_500_1281.js	1215 Ahom gocu; Ahom kunyesi 1228den basliyor
+kunye-penceresi-disinda	0559-01-01	Bulgarlar Avar idaresine girdi	data/kronoloji_cok_dogu_500_1281.js	Avar kunyesi 567 de basliyor (madde 559)
+kunye-penceresi-disinda	0650-01-01	Ciudad Perdida (Teyuna): bilinen en eski konut alanları (≈650)	data/kronoloji_cok_dogu_500_1281.js	Tairona kunyesi 800 de basliyor (madde 650)
+kunye-penceresi-disinda	0650-01-01	Xochicalco'nun tahkimli siyasi-dinî-ticari merkez evresi (650-900)	data/kronoloji_cok_dogu_500_1281.js	Xochicalco kunyesi 700 de basliyor (madde 650)
+kunye-penceresi-disinda	1200-01-01	El Tajín terk edilir ve kısmen tahrip olur (1200 sonrası; UNESCO)	data/kronoloji_cok_dogu_500_1281.js	El Tajin kunyesi 1100 de bitiyor (madde 1200)
+kunye-penceresi-disinda	0501-01-01	Chichén Viejo: Maya üslubunda yapıların inşası (6.-10. yüzyıl)	data/kronoloji_cok_dogu_500_1281.js	Chichen Itza kunyesi 800 de basliyor (madde 501)
+kunye-penceresi-disinda	0700-01-01	Uxmal kurulur (≈700; UNESCO İspanyolca özeti) — kaynaklar çelişir	data/kronoloji_cok_dogu_500_1281.js	Uxmal kunyesi 800 de basliyor (madde 700)
+kunye-yok-ya-da-belirsiz	0810-01-01	Güneybatı Maya ovalarında siyasi çözülme dalgası: Aguateca terk edilir (≈810)	data/kronoloji_cok_dogu_500_1281.js	Guneybati Maya ovalari; uygun kunye yok (Aguateca / Dos Pilas 761de biter)
+kunye-penceresi-disinda	0613-05-07	Cobá Stela 6: Initial Series 9.9.0.0.0 (Ruler A)	data/olaylar_lab19_2s.js	Coba kunyesi 613-05-12 de basliyor (madde 613-05-07)
+kunye-penceresi-disinda	1200-01-01	Natchez Grand Village yerinde 1200 ya da daha erken insanlar yaşıyordu	data/kronoloji_cok_dogu_500_1281.js	Natchez kunyesi 1250 de basliyor (madde 1200)
+kunye-yok-ya-da-belirsiz	1000-01-01	Inka siyasî gelişimi MS 1000'den kısa süre sonra yavaş bir süreç olarak başlar	data/kronoloji_cok_dogu_500_1281.js	1000 civari Inka olusumu; kunye 1200den basliyor
+kunye-yok-ya-da-belirsiz	0750-01-01	Muisca dönemi (kültürel evre) Bogotá Altiplano'sunda başlar (≈1200 yıl önce)	data/kronoloji_cok_dogu_500_1281.js	Muisca kulturel evresi 750; kunye 1281den basliyor
+ana-listede-esi-var	1547-01-01	Osmanlı, Lahsa'yı Basra beylerbeyiliğine bağladı	data/kronoloji_arabistan.js	yalnız osmanli, ama madde ana listede (OLAYLAR) değil
+ana-listede-esi-var	1553-01-01	Lahsa beylerbeyiliğe yükseltildi	data/kronoloji_arabistan.js	yalnız osmanli, ama madde ana listede (OLAYLAR) değil
+ana-listede-esi-var	1870-03-11	Bulgar Eksarhlığı kuruldu — Bulgar kilisesi bağımsızlığını kazandı	data/kronoloji_balkan.js	yalnız osmanli, ama madde ana listede (OLAYLAR) değil
+kunye-yok-ya-da-belirsiz	1650-01-01	Kırgızların İslâmlaşması tamamlandı	data/kronoloji_orta_asya.js	genel din tarihi olayı; Kırgızlar için o tarihte devlet künyesi yok
+kunye-yok-ya-da-belirsiz	1416-01-02	Togan Han bütün Oyratları tek devlet otoritesi altında topladı	data/kronoloji_orta_asya.js	Oyrat birliği için künye yok
+kunye-yok-ya-da-belirsiz	1500-01-02	Mangışlak Salurları İçki ve Taşkı diye ikiye ayrıldı	data/kronoloji_orta_asya.js	Mangışlak Salurları için 1500'de künye yok (turkmen 1600'de başlıyor)
+kunye-yok-ya-da-belirsiz	-0799-01-01	Gordion'da Erken Frig Yıkım Tabakası: yanık tabakasının radyokarbonla MÖ ~800'e çekilmesi	data/kronoloji_cok_antik_frigya.js	Frig künyesi MÖ 739'da başlıyor
+kunye-yok-ya-da-belirsiz	1227-01-01	Son Latin Selânik kralı Demetrios'un İtalya'da ölmesi	data/kronoloji_cok_roma_r5_epir.js	Selanik Krallığı künyesi 1224'te bitiyor
+kunye-yok-ya-da-belirsiz	1465-01-01	Sürgündeki Despot Thomas Palaiologos İtalya'da öldü	data/kronoloji_cok_roma_r5_mora.js	Mora Despotluğu künyesi 1460'ta bitiyor (sürgündeki despot)
+kunye-yok-ya-da-belirsiz	1822-09-20	San Martín Peru'daki Koruyucu yetkilerinden çekildi, ilk Peru Kongresi egemen güç oldu	data/kronoloji_amerika_a.js	bağımsız Peru hükümeti (Himaye dönemi) için 1824 öncesi künye yok
+kunye-yok-ya-da-belirsiz	1823-02-28	José de la Riva Agüero Peru'nun ilk cumhurbaşkanı seçildi	data/kronoloji_amerika_a.js	bağımsız Peru hükümeti için 1824 öncesi künye yok
+kunye-yok-ya-da-belirsiz	0449-01-01	Hengist ve Horsa Britanya'ya çıktı (geleneksel tarih)	data/kronoloji_ingiltere_heptarsi.js	449'da Britanya için uygun künye yok (Kent 455'te başlıyor)
+kunye-yok-ya-da-belirsiz	0547-01-01	Ida Northumbria'nın Bernicia hanedanını başlattı	data/kronoloji_ingiltere_heptarsi.js	Bernicia için künye yok (Northumbria 604'te başlıyor)
+kunye-yok-ya-da-belirsiz	0755-08-14	Abdurrahman b. Muâviye Endülüs'e çıktı (Münekkeb/Almuñécar)	data/kronoloji_ispanya_a.js	755'te Endülüs Emevî künyesi henüz başlamadı (756)
+kunye-yok-ya-da-belirsiz	862-01-01	Rurik Novgorod/Ladoga'da iktidara geçti (Varyag çağrısı)	data/kronoloji_rusya_kiev.js	882 öncesi Novgorod/Rurik için künye yok
+	1266-01-01		data/olaylar_ortacag_anadolu_kafkasya.js	main'de sonradan geldi; eşlenmedi
+	1454-01-01		data/olaylar_alm_1115b.js	main'de sonradan geldi; eşlenmedi
+	1860-03-18		data/kronoloji_italya.js	main'de sonradan geldi; eşlenmedi

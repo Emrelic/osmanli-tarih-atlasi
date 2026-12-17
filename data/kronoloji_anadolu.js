@@ -124,7 +124,7 @@ window.KRONOLOJI_ANADOLU = [
 
 // ───────────────────────── KARAMANOĞULLARI (1256-1487) — kaynak: karamanogullari (TDV, tam gövde okundu)
 
-{ kimlik:"m-007239", t:"1256-01-01", b:"Karaman Bey, Ermenek-Mut yöresinde beyliğin temelini attı", tur:"kurulus",
+{ taraflar: ["karaman"], kimlik:"m-007239", t:"1256-01-01", b:"Karaman Bey, Ermenek-Mut yöresinde beyliğin temelini attı", tur:"kurulus",
   onem:5, dunya:1, kapsam:"ic", etiket:["kurulus","askeri","konu-askeri","konu-siyasi"],
   yer_id:"Ermenek",
   d:"Anadolu Selçuklu Devleti'nin Moğol baskısıyla otoritesinin çöktüğü bir dönemde, Karaman Bey Toros dağlarının kuzey eteklerinde Ermenek-Mut yöresinde bağımsız bir güç olarak ortaya çıktı. Kardeşi Nûre Sûfî ile birlikte hareket etti; TDV bu doğuşu Selçuklu otoritesinin bölgede çözülmesine bağlıyor.",
@@ -142,7 +142,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"Karaman Bey'in oğlu Mehmed Bey, Ermenek subaşılığına atanarak beyliğin başına geçti ve Akdeniz kıyısına doğru genişleme siyaseti izlemeye başladı.",
   kaynak:"karamanogullari" },
 
-{ kimlik:"m-007602", t:"1277-05-14", b:"Mehmed Bey Konya'yı ele geçirip Türkçeyi resmî dil ilan etti", ic_not_gun:"ÇELİŞKİ-1113 BEYLİKLER: TDV «Karamanoğulları» Mehmed Bey'in Konya'yı alışını «9 Zilhicce 675 / 14 Mayıs 1277» verir (hicrî ve milâdî gün birlikte); atlasın eski 13 Mayıs günü kaynaksızdı (13 Mayıs günü başka maddelerde Karaman'dan «gün komşudan» devralınmıştı). ≥2 bağımsız akademik kaynak TDV'ye karşı çıkmadı (İnalcık, Emecen, Uzunçarşılı OKUNMADI) → TDV günü.", tur:"toprak-kazanc",
+{ taraflar: ["karaman", "selcuklu"], kimlik:"m-007602", t:"1277-05-14", b:"Mehmed Bey Konya'yı ele geçirip Türkçeyi resmî dil ilan etti", ic_not_gun:"ÇELİŞKİ-1113 BEYLİKLER: TDV «Karamanoğulları» Mehmed Bey'in Konya'yı alışını «9 Zilhicce 675 / 14 Mayıs 1277» verir (hicrî ve milâdî gün birlikte); atlasın eski 13 Mayıs günü kaynaksızdı (13 Mayıs günü başka maddelerde Karaman'dan «gün komşudan» devralınmıştı). ≥2 bağımsız akademik kaynak TDV'ye karşı çıkmadı (İnalcık, Emecen, Uzunçarşılı OKUNMADI) → TDV günü.", tur:"toprak-kazanc",
   onem:5, dunya:2, kapsam:"dis", etiket:["toprak-kazanc","idari","kultur","konu-askeri","konu-idari","konu-kultur"],
   yer_id:"Konya",
   d:"Mehmed Bey, Selçuklu tahtına Cimri lakaplı Alâeddin Siyavuş'u oturtarak Konya'yı ele geçirdi ve kendisi vezir oldu. Bu sırada divanda, medresede ve resmî dairelerde Türkçe dışında dil kullanılmasını yasakladığı rivayet edilir — Anadolu'da Türkçenin resmî dil ilanı olarak anılan en erken örneklerdendir. Hâkimiyet kısa sürdü.",
@@ -238,7 +238,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"Süleyman Bey'in kendi akrabaları tarafından suikaste kurban gitmesinin ardından Alâeddin Bey iktidarı ele geçirdi; Alâeddin Bey'in 37 yıl sürecek uzun hükümdarlığı böyle başladı.",
   kaynak:"karamanogullari", odak_kimlik:["karaman"], kapsam_genis:true },
 
-{ kimlik:"m-008626", t:"1366-01-01", b:"Alâeddin Bey, Konya'yı kalıcı olarak ele geçirip başkent yaptı", tur:"toprak-kazanc",
+{ taraflar: ["karaman"], kimlik:"m-008626", t:"1366-01-01", b:"Alâeddin Bey, Konya'yı kalıcı olarak ele geçirip başkent yaptı", tur:"toprak-kazanc",
   onem:5, dunya:2, kapsam:"dis", etiket:["toprak-kazanc","idari","konu-askeri","konu-idari"],
   yer_id:"Konya",
   d:"Alâeddin Bey, önceki dönemlerde el değiştirmeyi sürdüren Konya'yı 1366-67'de kalıcı olarak ele geçirdi ve şehri beyliğin başkenti yaptı; Karamanoğulları'nın Selçuklu mirasının en meşru vârisi olma iddiası bu şehirle somutlaştı.",
@@ -274,7 +274,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"793 (1391) yılında Yıldırım Bayezid ile yapılan barış antlaşmasıyla Karamanoğulları'nın batı sınırındaki bazı topraklar Osmanlı'ya bırakıldı.",
   kaynak:"karamanogullari", odak_kimlik:["karaman"], kapsam_genis:true },
 
-{ kimlik:"m-009021", t:"1397-01-01", b:"Akçay'da yenilgi; Konya kuşatılıp alındı", tur:"toprak-kayip",
+{ taraflar: ["karaman", "osmanli"], kimlik:"m-009021", t:"1397-01-01", b:"Akçay'da yenilgi; Konya kuşatılıp alındı", tur:"toprak-kayip",
   onem:5, dunya:3, kapsam:"dis", etiket:["savas","toprak-kayip","konu-askeri"],
   yer_id:"Konya",
   d:"800 (1397) yılında Akçay mevkiinde Yıldırım Bayezid karşısında yenilen Alâeddin Bey'in ardından Konya kuşatılıp ele geçirildi; beyliğin ilk büyük Osmanlı ilhakının başlangıcı oldu.",
@@ -286,7 +286,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"Yıldırım Bayezid, esir aldığı Alâeddin Bey'i idam ettirdi ve beyliğin topraklarının büyük bölümünü doğrudan ilhak etti; yalnızca İç İl bölgesi Şeyh Hasan yönetiminde bağımsızlığını bir süre daha korudu.",
   kaynak:"karamanogullari" },
 
-{ kimlik:"m-009107", sonra:["m-009096"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «Ankara Savaşı sonrası Timur, Alâeddin'in oğullarına toprakları geri verdi»", t:"1402-07-28", b:"Ankara Savaşı sonrası Timur, Alâeddin'in oğullarına toprakları geri verdi", tur:"kurulus",
+{ taraflar: ["timurlu", "karaman"], kimlik:"m-009107", sonra:["m-009096"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «Ankara Savaşı sonrası Timur, Alâeddin'in oğullarına toprakları geri verdi»", t:"1402-07-28", b:"Ankara Savaşı sonrası Timur, Alâeddin'in oğullarına toprakları geri verdi", tur:"kurulus",
   onem:4, dunya:1, kapsam:"ic", etiket:["kurulus","ittifak","konu-siyasi","konu-diplomasi"],
   yer_id:"",
   d:"Timur, Ankara Savaşı'nda Yıldırım Bayezid'i yenip esir aldıktan sonra, ölçülü bir siyasetle Alâeddin Bey'in oğulları Mehmed ve Ali Bey'e babalarının topraklarını iade etti; beylik böylece yeniden kuruldu.", ic_not_d:"⚠️ Ankara Savaşı'nın kendisi bu dosyada ayrı bir madde olarak TEKRARLANMADI — bkz. `kronoloji_timurlu.js`; bu madde yalnız Karamanoğulları'nın kendi restorasyonunu anlatır.",
@@ -400,7 +400,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"Kasım Bey'in ölümünün ardından Karamanlı ileri gelenleri İç İl bölgesinde Turgutoğlu Mahmud'u bey olarak seçti; beyliğin son kalıntısı bu şekilde bir süre daha sürdü.",
   kaynak:"karamanogullari", kapsam_genis:true },
 
-{ kimlik:"m-010163", t:"1487-01-01", b:"Mahmud Bey Halep'e kaçtı; Karamanoğulları tarihe karıştı", tur:"son",
+{ taraflar: ["memluk"], kimlik:"m-010163", t:"1487-01-01", b:"Mahmud Bey Halep'e kaçtı; Karamanoğulları tarihe karıştı", tur:"son",
   onem:5, dunya:2, kapsam:"dis", etiket:["son","toprak-kayip","konu-askeri","konu-siyasi"],
   yer_id:"",
   d:"892 (1487) yılında Mahmud Bey'in Memlük yanlısı tutumu üzerine gelen Osmanlı askerî harekâtı karşısında Halep'e kaçmasıyla Karamanoğulları'nın son kalıntısı da ortadan kalktı; iki asrı aşkın süren beylik tarihe karıştı.",
@@ -480,7 +480,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"Antakya halkının şehri teslim edeceği haberi üzerine I. Süleyman Şah oğulları Kılıcarslan ve Dâvud ile birlikte Antakya'ya gitti ve şehri 12 Aralık 1084'te (477) kolayca ele geçirdi.",
   kaynak:"selcuklular" },
 
-{ kimlik:"m-004941", t:"1086-06-04", b:"Süleyman Şah'ın Ayn Seylem'de ölümü", tur:"son",
+{ taraflar: ["selcuklu", "suriye-selcuklu"], kimlik:"m-004941", t:"1086-06-04", b:"Süleyman Şah'ın Ayn Seylem'de ölümü", tur:"son",
   onem:4, dunya:2, kapsam:"dis", etiket:["Süleyman Şah", "Tutuş", "ölüm", "konu-siyasi", "konu-kisiler"],
   yer_id:"Halep",
   d:"Halep'i kuşatan I. Süleyman Şah'ın ordusu, Suriye Selçuklu Hükümdarı Tutuş'un kuvvetleriyle Aynüseylem'de karşılaştı; Emîr Çubuk'un saf değiştirmesi ve Artuk Bey'in manevralarıyla bozguna uğradı (18 Safer 479 / 4 Haziran 1086). Süleyman Şah bir rivayete göre savaşta öldü, diğerine göre intihar etti; Halep Mezarlığı'na defnedildi.",
@@ -757,7 +757,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"I. Alâeddin Keykubad, biri Konya-Aksaray, diğeri Kayseri-Sivas yolu üzerinde olmak üzere Sultan Hanı adını taşıyan iki muhteşem kervansaray yaptırdı; bu yapılar ticaret yollarının güvenliğini sağlama politikasının simgesi oldu.",
   kaynak:"keykubad-i" },
 
-{ kimlik:"m-006834", t:"1230-01-01", b:"Yassıçemen Savaşı", tur:"savas",
+{ taraflar: ["selcuklu", "harizmsah"], kimlik:"m-006834", t:"1230-01-01", b:"Yassıçemen Savaşı", tur:"savas",
   onem:4, dunya:4, kapsam:"dis", etiket:["Celâleddin Harizmşah", "Eyyûbîler", "ittifak", "konu-askeri", "konu-diplomasi"],
   yer_id:"Erzincan",
   d:"I. Alâeddin Keykubad, Eyyûbî müttefikleriyle birlikte Erzincan yakınındaki Yassıçemen'de Celâleddin Harizmşah'ın ordusunu 627 (1230) yılında ağır bir yenilgiye uğrattı; bu zaferle Selçuklu sınırları doğuda Erzurum ötesine ve Van gölü havzasına ulaştı.",
@@ -955,7 +955,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"Halktan zorla para toplayan III. Alâeddin Keykubad tahttan uzaklaştırılıp II. Mesud 702 (1302) yılında ikinci defa tahta çıkarıldı; bu dönemi de başarısız geçen II. Mesud 708'de (1308) öldü.",
   kaynak:"selcuklular" },
 
-{ kimlik:"m-007964", t:"1308-01-01", b:"Son Selçuklu sultanının ölümüyle devlet fiilen sona erdi", tur:"son",
+{ taraflar: ["selcuklu", "ilhanli"], kimlik:"m-007964", t:"1308-01-01", b:"Son Selçuklu sultanının ölümüyle devlet fiilen sona erdi", tur:"son",
   onem:5, dunya:3, kapsam:"ic", etiket:["son", "II. Mesud", "konu-siyasi", "konu-kisiler"],
   yer_id:"Konya",
   d:"İkinci kez tahta çıkan II. Mesud'un 708 (1308) yılında ölümüyle Anadolu Selçuklu Devleti'nin sultanlar zinciri sona erdi; devlet fiilen dağılmış, toprakları çoktan beri Moğol valilerinin ve Anadolu beyliklerinin eline geçmişti. Selçuklu'nun bıraktığı siyasi miras üzerine kurulan beylikler arasından Osmanlı, birliği yeniden sağlayacaktı.",
@@ -964,13 +964,13 @@ window.KRONOLOJI_ANADOLU = [
 
 // ═══════════════════ ARTUKOĞULLARI (1102-1409) ═══════════════════
 
-{ kimlik:"m-004671", t:"1063-01-01", b:"Artuk Bey Sultan Alparslan'ın hizmetine girdi", tur:"kurulus",
+{ taraflar: ["buyuk-selcuklu"], kimlik:"m-004671", t:"1063-01-01", b:"Artuk Bey Sultan Alparslan'ın hizmetine girdi", tur:"kurulus",
   onem:3, dunya:1, kapsam:"dis", etiket:["Artuk Bey", "Alparslan", "ön tarih", "konu-siyasi"],
   yer_id:"", kapsam_genis:true,
   d:"Döğer boyundan bir beyin oğlu olan Artuk Bey 1063'te Büyük Selçuklu Sultanı Alparslan'ın hizmetine girdi. Malazgirt zaferinin ardından Anadolu'ya geçti, sonra Suriye Selçuklu meliki Tutuş'un hizmetinde Kudüs bölgesine yerleşti. Oğulları Sökmen ve İlgazi'nin kuracağı Hasankeyf ve Mardin kolları onun adını taşıyacaktı.",
   kaynak:"artuklular" },
 
-{ kimlik:"m-005157", t:"1102-01-01", b:"Sökmen Bey Hasankeyf'i ele geçirip Artuklu kolunu kurdu", tur:"kurulus",
+{ taraflar: ["artuklu"], kimlik:"m-005157", t:"1102-01-01", b:"Sökmen Bey Hasankeyf'i ele geçirip Artuklu kolunu kurdu", tur:"kurulus",
   onem:5, dunya:3, kapsam:"ic", etiket:["kurulus", "Hasankeyf", "Sökmen", "konu-siyasi"],
   yer_id:"",
   d:"Musul Emîri Kürboğa'nın ölümünden sonra Hasankeyf naibi Türkmen Mûsâ, Artuk Bey'in oğlu Sökmen'den yardım istedi. Sökmen rakibi Çökürmüş'ü yenip Hasankeyf'i ele geçirdi ve burada Artuklular'ın Hasankeyf (Hısnıkeyfâ) kolunu kurdu. Bu kol 1232'ye kadar bölgede hüküm sürecekti.",
@@ -1132,7 +1132,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"Nâsırüddin Mahmud'un ölümü üzerine Hasankeyf-Âmid Artuklu tahtına oğlu Melik Mesud geçti. Onun saltanatı, kolun 1232'deki Eyyûbî ilhakıyla sona erecek son dönemdi.",
   kaynak:"hasankeyf", yer_id:"Diyarbakır" },
 
-{ kimlik:"m-006865", t:"1232-01-01", b:"El-Melikü'l-Kâmil Hasankeyf'i ilhak etti, Hasankeyf kolu sona erdi", tur:"son",
+{ taraflar: ["eyyubi", "artuklu"], kimlik:"m-006865", t:"1232-01-01", b:"El-Melikü'l-Kâmil Hasankeyf'i ilhak etti, Hasankeyf kolu sona erdi", tur:"son",
   onem:5, dunya:2, kapsam:"dis", etiket:["son", "Hasankeyf", "Eyyubi", "Kamil", "konu-siyasi"],
   yer_id:"",
   d:"Eyyûbî hükümdarı el-Melikü'l-Kâmil önce Âmid'i, ardından 629 (1232) yılında Hasankeyf'i işgal ederek Artukluların Hasankeyf koluna son verdi. Şehir ve çevresi, el-Melikü'l-Kâmil'in oğlu es-Sâlih Eyyûb'un idaresine bırakıldı; böylece beyliğin en eski kolu 130 yıllık hâkimiyetinin ardından tarih sahnesinden çekildi.",
@@ -1228,7 +1228,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"Mecdüddin Îsâ, yükselen Akkoyunlu beyi Kara Osman'a karşı giriştiği muharebede 809'da (1406) öldürüldü. Yerine geçen Şehâbeddin Ahmed, beyliğin son üç yılına başkanlık edecekti.",
   kaynak:"artuklular" },
 
-{ kimlik:"m-009217", t:"1409-01-01", b:"Mardin Karakoyunlu Kara Yûsuf'a teslim edildi, Artuklu Beyliği sona erdi", tur:"son",
+{ taraflar: ["artuklu", "karakoyunlu"], kimlik:"m-009217", t:"1409-01-01", b:"Mardin Karakoyunlu Kara Yûsuf'a teslim edildi, Artuklu Beyliği sona erdi", tur:"son",
   onem:5, dunya:2, kapsam:"dis", etiket:["son", "Mardin", "Karakoyunlu", "Kara Yusuf", "konu-siyasi"],
   yer_id:"Mardin",
   d:"Son Mardin Artuklu hükümdarı Şehâbeddin Ahmed, artan Karakoyunlu baskısı karşısında direnemeyip Mardin'i Kara Yûsuf'a teslim etti. Böylece 1102'de Sökmen Bey'in Hasankeyf'i almasıyla başlayan Artuklu hâkimiyeti, üç yüzyıllık serüveninin ardından tarihe karıştı.",
@@ -1243,7 +1243,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"Zeyneddin Karaca Bey, Elbistan çevresinde toplanan Türkmen aşiretlerinin desteğiyle Dulkadır Beyliği'ni kurdu. Beylik, kuruluşundan itibaren Osmanlı ile Memlûk Sultanlığı arasındaki tampon konumunu iki asra yakın sürdürecekti.",
   kaynak:"dulkadirogullari" },
 
-{ kimlik:"m-008277", t:"1338-01-01", b:"Elbistan beyliğin başkenti oldu", tur:"idari",
+{ taraflar: ["dulkadir"], kimlik:"m-008277", t:"1338-01-01", b:"Elbistan beyliğin başkenti oldu", tur:"idari",
   onem:3, dunya:2, kapsam:"ic", etiket:["başkent", "Elbistan", "idari merkez", "konu-idari"],
   yer_id:"Elbistan",
   d:"Yeni kurulan Dulkadır Beyliği'nin idarî merkezi Elbistan oldu. Zeyneddin Karaca Bey'in çevresinde toplanan Türkmen aşiretleri bölgeye yerleşerek şehri beyliğin siyasi merkezi hâline getirdi.",
@@ -1419,7 +1419,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"Yavuz Sultan Selim'in Safevîler üzerine düzenlediği Çaldıran seferi sırasında Alâüddevle Bozkurt Bey, istenen desteği göndermeyi reddetti. Bu tutum, Osmanlı-Dulkadır ilişkilerini bozarak bir yıl sonraki Turnadağ Savaşı'nın zeminini hazırladı.",
   kaynak:"dulkadirogullari" },
 
-{ kimlik:"m-010582", t:"1515-06-13", ic_not_gun:"ÇELİŞKİ-1113 BEYLİKLER: TDV «Dulkadiroğulları» 13 Haziran 1515 (Ördekli, Göksun-Andırın) verir; olaylar_ek5 ve künye tabi zaten 13 Haziran; atlasın künye/kronoloji günü 12 Haziran'dı → TDV günü. Turnadağ adı TDV'de geçmez.", b:"Turnadağ Savaşı'nda Alâüddevle Yavuz'a yenilip öldürüldü", tur:"savas",
+{ taraflar: ["dulkadir", "osmanli"], kimlik:"m-010582", t:"1515-06-13", ic_not_gun:"ÇELİŞKİ-1113 BEYLİKLER: TDV «Dulkadiroğulları» 13 Haziran 1515 (Ördekli, Göksun-Andırın) verir; olaylar_ek5 ve künye tabi zaten 13 Haziran; atlasın künye/kronoloji günü 12 Haziran'dı → TDV günü. Turnadağ adı TDV'de geçmez.", b:"Turnadağ Savaşı'nda Alâüddevle Yavuz'a yenilip öldürüldü", tur:"savas",
   onem:5, dunya:3, kapsam:"dis", etiket:["Turnadağ", "Yavuz", "Alâüddevle", "yenilgi", "konu-askeri", "konu-kisiler"],
   yer_id:"",
   d:"Çaldıran seferine destek vermeyi reddeden Alâüddevle Bozkurt Bey'e karşı Yavuz Sultan Selim'in gönderdiği ordu, Turnadağ'da Dulkadır kuvvetlerini ağır bir yenilgiye uğrattı; Alâüddevle savaş meydanında öldürüldü. Bu yenilgi, beyliğin bağımsızlığının fiilen sona erdiği dönüm noktasıdır — bir gün sonra yerine geçen Şehsuvaroğlu Ali Bey Osmanlı tâbiiyetini kabul edecekti.",
@@ -1455,7 +1455,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"Şehsuvaroğlu Ali Bey, Şam beylerbeyi Canbirdi Gazâlî'nin Osmanlı'ya karşı başlattığı ayaklanmanın bastırılmasında Osmanlı kuvvetlerine destek verdi: sefere katılması için kendisine emir gönderilmişti ve isyancı ordu 27 Ocak 1521'de Mastaba'da bozguna uğradı. Bu, beyliğin son yıllarında Osmanlı'ya sadakatinin bir başka göstergesiydi.",
   kaynak:"TDV `canbirdi-gazali`: '27 Ocak 1521'de yapılan savaşta Canbirdi'nin ordusu bozguna uğradı.' · 'Dulkadırlı Şehsuvaroğlu Ali Bey ve Ramazanoğlu Pîrî Bey'e sefere katılmaları için emirler gönderildi.' · önceki dayanak: dulkadirogullari · (yazım TDV'ye uyduruldu: Canberdi → Canbirdi; `canberdi-gazali` slugu 302 ÖLÜ)" },
 
-{ kimlik:"m-010747", t:"1522-01-01", b:"Maraş merkezli Osmanlı eyaleti kuruldu", tur:"idari",
+{ taraflar: ["osmanli", "dulkadir"], kimlik:"m-010747", t:"1522-01-01", b:"Maraş merkezli Osmanlı eyaleti kuruldu", tur:"idari",
   onem:5, dunya:2, kapsam:"dis", etiket:["ilhak", "eyalet", "Maraş", "konu-siyasi", "konu-idari"],
   yer_id:"Maraş",
   d:"Şehsuvaroğlu Ali Bey'in öldürülmesinin ardından Dulkadır ülkesi doğrudan Osmanlı topraklarına katıldı ve Maraş merkez olmak üzere bir beylerbeyilik/eyalet hâline getirildi. Böylece iki yüzyıla yakın süredir Osmanlı-Memlük arasında tampon bölge olan beylik, idarî olarak da Osmanlı sistemine dâhil oldu.",
@@ -1464,13 +1464,13 @@ window.KRONOLOJI_ANADOLU = [
 
 // ═══════════════════ AYDINOĞULLARI (1308-1425) ═══════════════════
 
-{ kimlik:"m-007954", t:"1307-01-01", b:"Birgi'nin fethi", tur:"toprak-kazanc",
+{ taraflar: ["bizans", "germiyan"], kimlik:"m-007954", t:"1307-01-01", b:"Birgi'nin fethi", tur:"toprak-kazanc",
   onem:4, dunya:1, kapsam:"ic", etiket:["Birgi", "fetih", "başkent", "konu-askeri", "konu-idari"],
   yer_id:"Birgi",
   d:"Aydınoğlu Mehmed Bey, Aydın bölgesindeki hâkimiyetini pekiştirirken Birgi'yi ele geçirdi. Şehir kısa süre sonra kurduğu beyliğin merkezi hâline geldi.",
   kaynak:"birgi" },
 
-{ kimlik:"m-007965", t:"1308-01-01", b:"Aydınoğulları Beyliği'nin kuruluşu", tur:"kurulus",
+{ taraflar: ["aydin"], kimlik:"m-007965", t:"1308-01-01", b:"Aydınoğulları Beyliği'nin kuruluşu", tur:"kurulus",
   onem:5, dunya:1, kapsam:"ic", etiket:["kuruluş", "Mehmed Bey", "beylik", "konu-siyasi"],
   yer_id:"Birgi",
   d:"Mübârizüddin Gazi Mehmed Bey, Birgi merkez olmak üzere Aydınoğulları Beyliği'ni kurdu. Beylik kısa sürede Batı Anadolu'nun Ege kıyısındaki en güçlü Türkmen beyliklerinden biri hâline geldi.",
@@ -1488,7 +1488,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"Aydınoğulları donanması Ege'deki deniz gücünü göstererek Sakız adasına akın düzenledi. Bu, beyliğin erken dönem deniz seferlerinden biridir.",
   kaynak:"aydinogullari" },
 
-{ kimlik:"m-008171", t:"1329-01-01", b:"İzmir Liman Kalesi'nin (Aşağı Kale) fethi", tur:"toprak-kazanc",
+{ taraflar: ["aydin", "bizans"], kimlik:"m-008171", t:"1329-01-01", b:"İzmir Liman Kalesi'nin (Aşağı Kale) fethi", tur:"toprak-kazanc",
   onem:5, dunya:2, kapsam:"dis", etiket:["İzmir", "liman", "Martino Zaccaria", "Ceneviz", "konu-askeri", "konu-ulastirma"],
   yer_id:"İzmir",
   d:"Mehmed Bey, İzmir'in liman kesimini (Aşağı Kale) Ceneviz beyi Martino Zaccaria'dan aldı; şehrin yukarı kalesi (Kadifekale) hâlâ Bizans elinde kaldı. İzmir kısa sürede beyliğin donanma üssü ve fiilî başkenti hâline geldi.",
@@ -1524,7 +1524,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"Umur Bey, Kantakuzenos'a destek amacıyla 380 gemi ve yaklaşık 20.000 askerden oluşan büyük bir donanmayla Trakya'ya çıktı. Bu, Aydınoğulları donanmasının kaydedilen en büyük deniz aşırı seferlerinden biriydi.",
   kaynak:"umur-bey", odak_kimlik:["aydin"], kapsam_genis:true },
 
-{ kimlik:"m-008359", t:"1344-10-28", b:"İzmir Liman Kalesi'nin Haçlılar tarafından alınması", tur:"toprak-kayip",
+{ taraflar: ["aydin", "rodos-sovalyeleri"], kimlik:"m-008359", t:"1344-10-28", b:"İzmir Liman Kalesi'nin Haçlılar tarafından alınması", tur:"toprak-kayip",
   onem:5, dunya:3, kapsam:"dis", etiket:["İzmir", "liman", "Haçlı seferi", "kayıp", "konu-askeri", "konu-ulastirma"],
   yer_id:"İzmir",
   d:"Papalık öncülüğünde kurulan Latin Haçlı donanması (Aziz Birliği donanması), yaklaşık iki buçuk yıllık kuşatma baskısının ardından İzmir'in liman kesimini (Aşağı Kale) ele geçirdi. Umur Bey buna karşı ölene kadar sürecek bir baskı ve kuşatma politikası izledi.",
@@ -1584,7 +1584,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"Aydınoğulları'na bağlı yardımcı birlikler, I. Kosova Savaşı'nda Osmanlı ordusu safında yer aldı. Bu katılım, beyliğin Yıldırım Bayezid dönemine doğru giderek artan Osmanlı bağımlılığının bir işaretiydi.",
   kaynak:"aydinogullari", yer_kon:[42.63,21.12] },
 
-{ kimlik:"m-008912", t:"1390-01-01", b:"İsa Bey'in Yıldırım Bayezid'e tabi olması, ilk ilhak", tur:"vassal",
+{ taraflar: ["aydin", "osmanli"], kimlik:"m-008912", t:"1390-01-01", b:"İsa Bey'in Yıldırım Bayezid'e tabi olması, ilk ilhak", tur:"vassal",
   onem:5, dunya:2, kapsam:"ic", etiket:["Bayezid", "tabiiyet", "ilhak", "İsa Bey", "konu-siyasi"],
   yer_id:"", kapsam_genis:true,
   d:"Yıldırım Bayezid'in Batı Anadolu beyliklerine yönelik seferi sonrasında İsa Bey Osmanlı tabiiyetini kabul etti; beylik toprakları fiilen Osmanlı idaresine geçti. İsa Bey'e yalnız Tire çevresinin idaresi bırakıldı.",
@@ -1596,7 +1596,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"Bayezid'e tabi olduktan sonra İsa Bey'e beyliğin eski topraklarından yalnızca Tire ve çevresinin yönetimi bırakıldı. Bu düzenleme, beyliğin siyasi varlığını sınırlı biçimde 1390 sonrasına taşıyan idari çerçeveyi oluşturdu.",
   kaynak:"aydinogullari" },
 
-{ kimlik:"m-009108", sonra:["m-009096"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «Ankara Savaşı sonrası Timur'un toprakları iadesi, yeniden kuruluş»", t:"1402-07-28", b:"Ankara Savaşı sonrası Timur'un toprakları iadesi, yeniden kuruluş", tur:"kurulus",
+{ taraflar: ["aydin", "timurlu"], kimlik:"m-009108", sonra:["m-009096"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «Ankara Savaşı sonrası Timur'un toprakları iadesi, yeniden kuruluş»", t:"1402-07-28", b:"Ankara Savaşı sonrası Timur'un toprakları iadesi, yeniden kuruluş", tur:"kurulus",
   onem:5, dunya:1, kapsam:"ic", etiket:["Timur", "Ankara Savaşı", "yeniden kuruluş", "konu-siyasi"],
   yer_id:"", kapsam_genis:true,
   d:"Timur'un Ankara Savaşı'nda Yıldırım Bayezid'i yenilgiye uğratmasının ardından, Anadolu beylikleri arasında Aydınoğulları toprakları da eski hânedan mensuplarına iade edildi. Bu, beyliğin kısa süreli ikinci varlık döneminin başlangıcıdır.",
@@ -1647,7 +1647,7 @@ window.KRONOLOJI_ANADOLU = [
 
 // ═══════════════════ KİLİKYA ERMENİ KRALLIĞI (1199-1375) ═══════════════════
 
-{ kimlik:"m-006304", t:"1199-01-06", b:"Levon (I/II), Tarsus'ta taç giyip ilk kral oldu", tur:"kurulus",
+{ taraflar: ["kilikya-ermeni"], kimlik:"m-006304", t:"1199-01-06", b:"Levon (I/II), Tarsus'ta taç giyip ilk kral oldu", tur:"kurulus",
   onem:5, dunya:2, kapsam:"ic", etiket:["kurulus", "taç", "Levon", "konu-siyasi", "konu-hanedan"],
   yer_id:"Tarsus",
   d:"Levon, Tarsus Katedrali'nde Kutsal Roma İmparatoru VI. Heinrich'in gönderdiği tacı giyerek Kilikya Ermeni Krallığı'nın ilk kralı oldu; papalık temsilcisi tarafından da kutsandı. Böylece bölgedeki Ermeni beyliği resmen bir krallığa dönüştü (Bournoutian 2006, s.32).",
@@ -1683,7 +1683,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"Anadolu'ya ilerleyen Moğol ordusu kumandanı Baycu Noyan ile Hetum I arasında ön bir anlaşma yapıldı; bu, krallığın Memlükler yerine Moğollarla ittifak stratejisinin ilk adımıydı.",
   kaynak:"Stewart, The Armenian Kingdom and the Mamluks (2001); ikincil özetten derlendi" },
 
-{ kimlik:"m-007098", t:"1247-01-01", b:"Kral Hetum I, Karakurum'a elçi gönderip Moğollarla ilk temas kurdu", tur:"ittifak",
+{ taraflar: ["kilikya-ermeni", "mogol-imparatorlugu"], kimlik:"m-007098", t:"1247-01-01", b:"Kral Hetum I, Karakurum'a elçi gönderip Moğollarla ilk temas kurdu", tur:"ittifak",
   onem:3, dunya:2, kapsam:"dis", etiket:["Moğol", "ittifak", "Sempat", "konu-diplomasi"],
   yer_id:"",
   d:"Kral Hetum I, kardeşi Sparapet Sempat'ı Karakurum'a gönderip Möngke Han'ın kardeşiyle Memlüklere karşı bir ittifak zemini aradı — krallığın sonraki on yıllarına damgasını vuracak Moğol ittifakı siyasetinin ilk adımıydı. Hetum'un 1254'teki bizzat ziyareti bu temasın devamıdır (Bournoutian 2006, s.45).",
@@ -1707,7 +1707,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"Kilikya Ermeni minyatür okulunun en büyük ustası Toros Roslin, patrikhane atölyesinin bulunduğu Hromkla'da imzasını taşıyan ilk İncil nüshasını tamamladı (1256); Bizans ve Haçlı sanatını sentezleyen üslubuyla 1267-68'e dek yedi eser üretti.",
   kaynak:"Der Nersessian, Miniature Painting in the Armenian Kingdom of Cilicia (Dumbarton Oaks, 1993); ikincil özetten derlendi, doğrudan tarama yapılamadı" },
 
-{ kimlik:"m-007335", t:"1260-01-01", b:"Ayn Câlût sonrası Memlük akınları başladı", tur:"toprak-kayip",
+{ taraflar: ["memluk", "kilikya-ermeni"], kimlik:"m-007335", t:"1260-01-01", b:"Ayn Câlût sonrası Memlük akınları başladı", tur:"toprak-kayip",
   onem:3, dunya:2, kapsam:"dis", etiket:["Memlük", "Ayn Calut", "akin", "konu-askeri"],
   yer_id:"",
   d:"İlhanlı Moğolları'nın Ayn Câlût'ta Memlüklere yenilip Suriye'den çekilmesinin ardından, artık Moğol koruması zayıflayan Kilikya Ermeni Krallığı Memlük akınlarının doğrudan hedefi hâline geldi; bu baskı 1266'daki Mari Bozgunu'nda doruğa çıkacaktı.",
@@ -1827,13 +1827,13 @@ window.KRONOLOJI_ANADOLU = [
   d:"Memlûk Sultanlığı'nın son büyük seferi karşısında başkent Sis düştü ve son kral VI. Levon esir alındı; Kilikya Ermeni Krallığı 176 yıllık varlığının ardından tarihe karıştı. Kralın Kahire'deki esareti ve sonraki Avrupa'ya sürgünü bu çöküşün doğrudan sonucudur. Aynı tarihte elden çıkan diğer yerleşim: Kadirli.",
   kaynak:"Bournoutian, A Concise History of the Armenian People (2006)", ic_not_d:"LAB19-2S-P2: Sis (Kozan) için TDV misis (yerleşim kaydındaki alıntı): «Memlükler 1375'te başşehir Sîs'i ele geçirip Kilikya Ermeni Krallığı'na son verdiler». Kadirli adıyla anılmaz; ABİ MERKEZ Sis (26 km), BEYANLI YAKLAŞIKLIK. 04-14 günü Sis kaydından devralınmıştır, bu oturumda gün teyit edilmedi.", yer_kon:[37.4522,35.8283] },
 
-{ kimlik:"m-008720", t:"1375-06-01", b:"Kilikya Ermenilerinin Kıbrıs'a göçü", tur:"sosyal",
+{ taraflar: ["kibris-krallik"], kimlik:"m-008720", t:"1375-06-01", b:"Kilikya Ermenilerinin Kıbrıs'a göçü", tur:"sosyal",
   onem:3, dunya:1, kapsam:"dis", etiket:["göç", "Kıbrıs", "diaspora", "konu-sosyal", "konu-demografi"],
   yer_id:"", kapsam_genis:true,
   d:"Sis'in düşüşünün ardından soylular, din adamları ve halktan pek çok Ermeni, akraba Lusignan hanedanının yönettiği Kıbrıs Krallığı'na sığındı; ada üzerinde kalıcı bir Ermeni cemaati oluştu ve krallığın kültürel mirası (el yazmaları, zanaatlar) oraya taşındı.",
   kaynak:"Bournoutian (2006); genel Kıbrıs-Ermeni tarihi literatürü — kesin rakamlar doğrulanamadı, ikincil özetten derlendi" },
 
-{ kimlik:"m-008806",yer_id:"Kahire",  t:"1382-10-01", b:"VI. Levon Kahire esaretinden fidyeyle kurtuldu", tur:"sosyal",
+{ taraflar: ["memluk"], kimlik:"m-008806",yer_id:"Kahire",  t:"1382-10-01", b:"VI. Levon Kahire esaretinden fidyeyle kurtuldu", tur:"sosyal",
   onem:3, dunya:2, kapsam:"dis", etiket:["esaret", "fidye", "Kastilya", "konu-kisiler", "konu-sosyal"],
   yer_id:"", kapsam_genis:true,
   d:"Krallığın son kralı VI. Levon, Sis'in düşüşünden sonra ailesiyle Kahire'de yedi yıl esir tutuldu; Kastilya Kralı I. Juan'ın ödediği fidyeyle 1382'de serbest bırakıldı ve Fransa'ya sığınarak ömrünün geri kalanını Avrupa saraylarında Haçlı seferi çağrısı yaparak geçirdi; 1393'te Paris'te öldü, Saint-Denis yakınındaki Célestins kilisesine gömüldü.",

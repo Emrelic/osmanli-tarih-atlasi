@@ -41,7 +41,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Atlas 1281'de açıldığında Cenova, Ligurya kıyısına sıkışmış küçük bir cumhuriyet olarak görünür; oysa gerçek gövdesi karada değil denizdedir. Nymphaeum Antlaşması'ndan (1261) beri Karadeniz'in kapısı elindedir, Ege'de ve Suriye kıyısında koloni ağı işletmektedir. Şehri, birbirini boğazlayan Doria, Spinola, Grimaldi ve Fieschi aileleri yönetir; anayasa değil aile dengesi hüküm sürer.",
   kaynak:"Steven A. Epstein, Genoa and the Genoese, 958-1528 (University of North Carolina Press, 1996)" },
 
-{ kimlik:"m-007711", t:"1284-08-06",
+{ taraflar: ["piza", "cenova"], kimlik:"m-007711", t:"1284-08-06",
   b:"Meloria Deniz Savaşı — Tirreni'de tek rakibin tasfiyesi",
   tur:"savas", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","denizcilik","rekabet","konu-askeri"],
@@ -137,7 +137,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Simone Vignoso'nun kendi parasıyla donattığı donanma 15-21 Haziran'da Sakız'ı ele geçirdi. Cenova hükümeti masrafı ödeyemediği için adanın tasarruf hakkını, alacaklı armatörlerin kurduğu Maona şirketine bıraktı; ada bundan böyle bir devlet değil bir anonim ortaklık tarafından yönetilecekti. Sakız sakızı tekeli üzerine kurulu bu idare 1566'ya kadar sürdü ve Avrupa'da sömürge şirketinin en erken örneğidir.",
   kaynak:"TDV 'sakiz-adasi'" },
 
-{ kimlik:"m-008395", t:"1347-01-01",
+{ taraflar: ["cenova"], kimlik:"m-008395", t:"1347-01-01",
   b:"Kefe'den taşınan Kara Ölüm'ün Cenova limanına girmesi",
   tur:"salgin", onem:5, dunya:4, ic_not_dunya:"KRON-DUNYA-BOLGE-1109: 5→4 — Kara Ölüm 1346 Altın Orda maddesinde 5; aynı salgının tekrarları 4", kapsam:"dis",
   etiket:["salgin","ticaret","demografi","konu-ekonomi","konu-demografi","afet","afet-salgin"],
@@ -227,7 +227,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Pietro Doria'nın donanması Venedik lagününün güney kapısı Chioggia'yı aldı; Ceneviz kuvvetleri tarihte ilk ve son kez Venedik'in kendi sularındaydı. Venedik barış istedi, Cenova reddetti ve 'önce San Marco'nun atlarını gemleyeceğim' cevabını verdi. Bu kibir, savaşın ve Cenova'nın Akdeniz üstünlüğünün sonunu getirdi.",
   kaynak:"Epstein, Genoa and the Genoese; TDV 'venedik'" },
 
-{ kimlik:"m-008769", t:"1380-06-24",
+{ taraflar: ["venedik", "cenova"], kimlik:"m-008769", t:"1380-06-24",
   b:"Chioggia'da Ceneviz ordusunun teslim olması — üstünlüğün kırıldığı gün",
   tur:"savas", onem:5, dunya:2, kapsam:"dis",
   etiket:["askeri","denizcilik","kriz","konu-askeri","konu-siyasi"],
@@ -235,7 +235,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Vettor Pisani ve Carlo Zeno'nun donanmaları Chioggia'yı kuşatıp Ceneviz kuvvetlerini kıstırdı; aylarca aç kalan yaklaşık dört bin kişi teslim oldu. Cenova bir savaşı kazanmanın eşiğinde bütün seferî ordusunu kaybetti. Bu tarihten sonra Cenova, Venedik'e karşı bir daha stratejik saldırı düzenleyemedi.",
   kaynak:"Epstein, Genoa and the Genoese; TDV 'venedik'" },
 
-{ kimlik:"m-008789", t:"1381-08-08",
+{ taraflar: ["venedik", "cenova"], kimlik:"m-008789", t:"1381-08-08",
   b:"Torino Barışı — Bozcaada meselesinin kapanması",
   tur:"antlasma", onem:4, dunya:2, kapsam:"dis",
   etiket:["diplomasi","rekabet","konu-diplomasi"],
@@ -511,7 +511,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"V. Karl'ın İspanyol-Alman kuvvetleri Fransız yanlısı yönetimi devirmek için şehre girdi ve günlerce yağmaladı; zenginliğiyle ünlü Cenova'nın kiliseleri ve sarayları soyuldu. Yağma, beş yıl sonraki Roma yağmasının provası sayılır. Cenovalı bankerler bu tarihten sonra İspanya'ya karşı çıkmanın bedelini öğrendiler.",
   kaynak:"Epstein, Genoa and the Genoese; Thomas Allison Kirk, Genoa and the Sea (Johns Hopkins UP, 2005)" },
 
-{ kimlik:"m-010853", t:"1528-09-12",
+{ taraflar: ["cenova"], kimlik:"m-010853", t:"1528-09-12",
   b:"Andrea Doria'nın anayasası — oligarşik cumhuriyetin doğuşu",
   tur:"anayasa", onem:5, dunya:2, kapsam:"ic",
   etiket:["anayasa","kurulus","idari","konu-siyasi","konu-idari","konu-islahat","konu-hukuk"],
@@ -609,7 +609,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
 
 /* ═══════════════════ V. CENEVİZ YÜZYILI VE DURGUNLUK (1560-1700) ════════════ */
 
-{ kimlik:"m-011457", t:"1566-04-14",
+{ taraflar: ["sakiz-maona", "osmanli"], kimlik:"m-011457", t:"1566-04-14",
   b:"Sakız Adası'nın Osmanlı'ya ilhakı — son koloninin kaybı",
   tur:"toprak-kayip", onem:5, dunya:3, kapsam:"dis",
   etiket:["osmanli","koloni","toprak-kayip","konu-askeri","konu-siyasi"],
@@ -755,7 +755,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Avusturya Veraset Savaşı'nda Fransa-İspanya safında yer alan Cenova, savaşı kaybedince Avusturya ordusu tarafından işgal edildi ve ağır bir savaş tazminatına bağlandı. Şehir silahsızlandırıldı, top ve cephane teslim edildi. Cumhuriyetin bağımsızlığı üç ay boyunca fiilen yoktu.",
   kaynak:"Kirk, Genoa and the Sea; Graziani, Histoire de Gênes" },
 
-{ kimlik:"m-013607", t:"1746-12-05",
+{ taraflar: ["cenova"], kimlik:"m-013607", t:"1746-12-05",
   b:"Balilla İsyanı — bir çocuğun attığı taşla başlayan ayaklanma",
   tur:"isyan", onem:5, dunya:1, kapsam:"ic",
   etiket:["isyan","sosyal","konu-isyan","konu-sosyal"],
@@ -779,7 +779,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Pasquale Paoli, Korsika'da genel oy ve kuvvetler ayrılığı ilkelerine dayanan bir anayasa yürürlüğe koydu; Rousseau ve Aydınlanma çevreleri bunu örnek olarak andı. Cenova ada üzerindeki hâkimiyetini fiilen tamamen kaybetti. Cumhuriyet, kendi sömürgesinde kendisinden daha modern bir anayasanın doğuşunu seyretti.",
   kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Graziani, Histoire de Gênes" },
 
-{ kimlik:"m-013796", t:"1768-05-15",
+{ taraflar: ["cenova", "fransa"], kimlik:"m-013796", t:"1768-05-15",
   b:"Korsika'nın Fransa'ya devredilmesi — son toprağın satılması",
   tur:"toprak-kayip", onem:5, dunya:3, kapsam:"dis",
   etiket:["koloni","diplomasi","toprak-kayip","konu-askeri","konu-siyasi","konu-diplomasi"],
@@ -795,7 +795,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Keman tekniğini kökten değiştirecek olan Paganini, cumhuriyetin son on beş yılında Cenova'da doğdu. Şehir bugün onun 'Il Cannone' adlı Guarneri kemanını belediye mülkü olarak saklar. Siyasî olarak sönen cumhuriyet, kültürel olarak son büyük ismini yetiştirdi.",
   kaynak:"Niccolo Paganini: celebre violinista genovese (Italyanca biyografi, archive.org tam metin, ~1903) https://archive.org/details/niccolopaganini00brungoog - kitapta Vico Fosse del Colle 38 Cenova'daki dogum evi kitabesi: 'il giorno XXVII di ottobre dell'anno MDCCLXXXII nacque Niccolo Paganini' - 27 Ekim 1782 teyit (yazar adi okunmadi; kitabe alintisi)" },
 
-{ kimlik:"m-014316", t:"1797-06-14",
+{ taraflar: ["cenova"], kimlik:"m-014316", t:"1797-06-14",
   b:"Cumhuriyetin ilgası — Ligurya Cumhuriyeti'nin kurulması",
   tur:"son", onem:5, dunya:3, kapsam:"ic",
   etiket:["son","isgal","anayasa","konu-askeri","konu-siyasi","konu-islahat","konu-hukuk"],
@@ -803,7 +803,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Napolyon'un baskısıyla 1576 anayasası kaldırıldı, doge ve Altın Kitap soyluluğu ilga edildi; yerine Fransız modeline göre Ligurya Cumhuriyeti kuruldu. Yedi yüz doksan iki yıllık Cenova Cumhuriyeti böylece sona erdi. Venedik'ten yalnız bir buçuk ay sonra, İtalya'nın iki büyük deniz cumhuriyeti aynı yaz aynı elden yıkıldı.",
   kaynak:"TDV 'italya'; Graziani, Histoire de Gênes" },
 
-{ kimlik:"m-014486", t:"1805-06-04",
+{ taraflar: ["ligurya-cumhuriyeti", "fransa-cumhuriyet"], kimlik:"m-014486", t:"1805-06-04",
   b:"Ligurya'nın Fransa'ya ilhakı — devlet olarak varlığın bitişi",
   tur:"son", onem:4, dunya:2, kapsam:"ic",
   etiket:["isgal","son","konu-askeri","konu-siyasi"],
@@ -811,7 +811,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Napolyon, sekiz yıllık Ligurya Cumhuriyeti'ni de kaldırıp toprakları doğrudan Fransa İmparatorluğu'na kattı; Cenova bir Fransız departmanının merkezi oldu. Şehrin kendi adına hiçbir siyasî organı kalmadı. Bin yıllık kesintisiz devlet geleneği burada kapanır.",
   kaynak:"Graziani, Histoire de Gênes" },
 
-{ kimlik:"m-014785", t:"1815-06-09",
+{ taraflar: ["sardinya-piyemonte"], kimlik:"m-014785", t:"1815-06-09",
   b:"Viyana Kongresi — Cenova'nın Sardinya-Piyemonte'ye verilmesi",
   tur:"toprak-kayip", onem:5, dunya:2, kapsam:"dis",
   etiket:["diplomasi","son","konu-askeri","konu-siyasi","konu-diplomasi"],
@@ -1342,7 +1342,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Dükün önce desteklediği sonra ihanet ettiği liberal komplo bastırıldı; elebaşı Ciro Menotti tutuklanıp asıldı. Avusturya birlikleri düzeni yeniden kurdu. Menotti, İtalyan birleşme hareketinin ilk şehitlerinden sayıldı ve Garibaldi oğluna onun adını verdi.",
   kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Mack Smith, The Making of Italy" },
 
-{ kimlik:"m-015669", t:"1859-06-11",
+{ taraflar: ["modena"], kimlik:"m-015669", t:"1859-06-11",
   b:"Son dükün kaçışı — Este devletinin sonu",
   tur:"son", onem:5, dunya:2, kapsam:"ic",
   etiket:["son","birlesme","konu-siyasi"],
@@ -1543,7 +1543,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Floransa Dükü Cosimo I'in İspanyol destekli ordusu şehri kuşattı; kadınlar surlarda çalıştı, kuşatma boyunca nüfusun büyük kısmı açlıktan ya da hastalıktan öldü. Savunmayı Fransız hizmetindeki Piero Strozzi yönetti. Kuşatma, Rönesans İtalyası'nın son bağımsız cumhuriyetinin son direnişidir.",
   kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Hook, Siena: A City and Its History" },
 
-{ kimlik:"m-011278", t:"1555-04-17",
+{ taraflar: ["siena", "ispanya"], kimlik:"m-011278", t:"1555-04-17",
   b:"Siena'nın teslim olması — bir cumhuriyetin sonu",
   tur:"son", onem:5, dunya:3, kapsam:"dis",
   etiket:["son","kusatma","toprak-kayip","konu-askeri","konu-siyasi"],
@@ -1551,7 +1551,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Açlık dayanılmaz hâle gelince şehir teslim oldu; kuşatma öncesi kırk bine yakın olan nüfus sekiz bine düşmüştü. Direnmek isteyen yaklaşık yedi yüz aile Montalcino'ya çekilip 'Montalcino'daki Siena Cumhuriyeti'ni kurdu ve dört yıl daha dayandı. İtalya'da ortaçağ komün cumhuriyetleri çağı burada kapanır.",
   kaynak:"Treccani, Enciclopedia Italiana «Siena» + DBI «Cosimo I de' Medici» (https://www.treccani.it/enciclopedia/siena) — «teslim 17 Nisan 1555 (iki Treccani eseri aynı gün)» (KASA SALI kuyruğu L2-35; KASA PAZAR 4 Kasım 2026) · önceki: bulunamadı — TDV kapsamıyor; dayanak: Hook, Siena: A City and Its History" },
 
-{ kimlik:"m-011365", t:"1559-07-01", ic_not_t:"[yalnız ay teyitli: Enc. It. 'luglio 1559'; DBI Cateau-Cambrésis (nisan 1559) ile çelişki] Treccani, Enciclopedia Italiana 'Siena': 'fino al luglio 1559' — AY hassasiyeti (1559-07-01); eski gün 08-03 desteksiz (KASA SALI kuyruğu, teyit kampanyası kuralı, KASA 4 Kasım 2026)",
+{ taraflar: ["toskana"], kimlik:"m-011365", t:"1559-07-01", ic_not_t:"[yalnız ay teyitli: Enc. It. 'luglio 1559'; DBI Cateau-Cambrésis (nisan 1559) ile çelişki] Treccani, Enciclopedia Italiana 'Siena': 'fino al luglio 1559' — AY hassasiyeti (1559-07-01); eski gün 08-03 desteksiz (KASA SALI kuyruğu, teyit kampanyası kuralı, KASA 4 Kasım 2026)",
   b:"Montalcino'daki son cumhuriyetin sona ermesi ve Siena'nın Floransa'ya devri",
   tur:"son", onem:5, dunya:2, kapsam:"dis",
   etiket:["son","birlesme","diplomasi","konu-siyasi","konu-diplomasi"],

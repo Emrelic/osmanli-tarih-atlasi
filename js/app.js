@@ -9014,7 +9014,7 @@ function kunyeBul(id) {
 function maddeSahipleri(o) {
   var ids = o.taraflar || o.devletler || (o.devlet ? [o.devlet] : null);
   if (!ids && window.OLAY_TARAF) ids = window.OLAY_TARAF[o.t + "|" + (o.b_tr || o.b)];
-  return (ids || []).map(kunyeBul).filter(Boolean);
+  return [].concat(ids || []).map(kunyeBul).filter(Boolean);
 }
 function dunyaEtiketli(o) {
   var p = Math.max(typeof o.dunya === "number" ? o.dunya : 0, o._dunyaDevir || 0);
@@ -16199,7 +16199,8 @@ function maddeBolgesi(d, m, gi) {
     var ids = (y && window.SUZGEC && SUZGEC.sahipAnahtari) ? _ozSahipKimlik(SUZGEC.sahipAnahtari(y, gs)) : [];
     if (ids.length) { adaylar.push({ k: yerAdlar[i][0] + " sahibi (" + yerAdlar[i][1] + ")", ids: ids }); break; }
   }
-  var tr = [].concat(m.taraflar || [], m.devletler || [], m.devlet ? [m.devlet] : []);
+  var tr = [].concat(m.taraflar || [], m.devletler || [], m.devlet ? [m.devlet] : [])
+    .filter(function (id) { return id !== "osmanli"; });
   if (tr.length) adaylar.push({ k: "taraflar", ids: tr });
   var sec = null;
   for (var a = 0; a < adaylar.length; a++) if (adaylar[a].ids.length) { sec = adaylar[a]; break; }
@@ -18774,6 +18775,7 @@ function kronoTemsilEdiliyor(k, derin) {
       if (!ids.length && yonlenen[anahtar]) tarafsiz[anahtar] = (tarafsiz[anahtar] || 0) + 1;
       var mg = kronoGun(m.t), indi = false;
       ids.forEach(function (id) {
+        if (id === "osmanli") return;
         var d = ix[id];
         if (!d) { eslenmeyen[id] = (eslenmeyen[id] || 0) + 1; return; }
         // Okunamayan künye ucu (açık uç, kısmi tarih) pencereyi kapatmaz: `mg > null` tuzağı.
@@ -18797,10 +18799,12 @@ function kronoTemsilEdiliyor(k, derin) {
   // (data/olay_taraf.js): { "<t>|<b>": ["künye-id", …] } — madde dosyalarına dokunulmaz.
   // Aynı pencere sınavı ve aynı mükerrer kuralı (t+b) uygulanır; aşağıdaki sayaçlar BASILIR.
   var olayTaraf = window.OLAY_TARAF || {}, olayEklenen = 0, olayEslesen = 0;
-  if (window.OLAY_TARAF && typeof olaylar !== "undefined") olaylar.forEach(function (m) {
-    if (m.kapsam !== "dis") return;
-    var ids = olayTaraf[m.t + "|" + (m.b_tr || m.b)];
-    if (!ids) return;
+  // 17 Aralık 2026 (Emre: "devletsiz kronoloji maddesi kalmasın"): maddenin kendi `taraflar[]`ı da
+  // okunur (iç/dış ayrımı yok); "osmanli" ana listenin kendisidir, künyeye ayrıca eklenmez.
+  if (typeof olaylar !== "undefined") olaylar.forEach(function (m) {
+    var ids = [].concat(m.taraflar || [], olayTaraf[m.t + "|" + (m.b_tr || m.b)] || [])
+      .filter(function (x, i, l) { return x !== "osmanli" && l.indexOf(x) === i; });
+    if (!ids.length) return;
     olayEslesen++;
     var mg = kronoGun(m.t);
     ids.forEach(function (id) {
@@ -18819,7 +18823,7 @@ function kronoTemsilEdiliyor(k, derin) {
     });
   });
   if (window.OLAY_TARAF)
-    console.log("Atlas: OLAY_TARAF — " + olayEslesen + " dış madde eşlendi, " + olayEklenen +
+    console.log("Atlas: ana liste taraf eşlemesi — " + olayEslesen + " madde eşlendi, " + olayEklenen +
                 " madde × künye çifti künye kronolojisine indi");
   Object.keys(dokunulan).forEach(function (id) {
     ix[id].kronoloji.sort(function (a, b) { return String(a.t) < String(b.t) ? -1 : String(a.t) > String(b.t) ? 1 : 0; });

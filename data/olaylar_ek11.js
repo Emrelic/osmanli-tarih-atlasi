@@ -63,14 +63,14 @@ window.OLAYLAR_EK11 = [
 // ayaklanması" ve içinde Aydınoğulları HİÇ geçmiyor. İki madde o boşluğu
 // kapatır.
 
-{ kimlik:"m-009381", onem:2, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"ic", t:"1422-01-01", k:"kayip", etiket:["toprak-kayip","siyaset","konu-askeri","konu-siyasi"],
+{ taraflar: ["osmanli"], kimlik:"m-009381", onem:2, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"ic", t:"1422-01-01", k:"kayip", etiket:["toprak-kayip","siyaset","konu-askeri","konu-siyasi"],
   b:"Cüneyd Bey Aydın-ili'nin başına döndü — Aydınoğulları yeniden müstakil",
   gun:"1422 (ay ve gün kaynakta yok)", yer:"İzmir, Ayasuluk, Tire, Birgi — Aydın-ili", yer_id:"İzmir",
   kisiler:"Aydınoğlu Cüneyd Bey, II. Murad, Mustafa Çelebi (Düzmece Mustafa)",
   d:"Çelebi Mehmed 1414-15'te İzmir'i alıp Cüneyd Bey'i Niğbolu sancak beyliğine göndererek Aydın-ili'ni Osmanlı idaresine bağlamıştı. Cüneyd, Çelebi Mehmed'in ölümünden sonra Bizans'ın taht iddiacısı olarak öne sürdüğü Mustafa Çelebi'nin yanında yeniden sahneye çıktı ve ona vezirlik dahi yaptı. II. Murad, eski beyliğini geri vereceği vaadiyle onu bu ittifaktan ayırdı; Cüneyd de İzmir'e dönüp Ayasuluk'u ele geçirdi ve Aydınoğlu Mustafa Bey'i öldürerek beyliğin başına geçti. Böylece Aydın-ili, Düzmece Mustafa buhranının içinden Osmanlı idaresinden çıkmış olarak doğdu.", ic_not_d:"Yılın ayı ve günü kaynakta bulunmadığı için tarih yıl hassasiyetinde yazılmıştır.",
   kaynak:"aydinogullari", duygu:["😔"] },
 
-{ kimlik:"m-009423", onem:3, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"ic", t:"1426-01-01", k:"fetih", etiket:["siyaset","konu-askeri","konu-siyasi","konu-kisiler"],
+{ taraflar: ["osmanli"], kimlik:"m-009423", onem:3, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"ic", t:"1426-01-01", k:"fetih", etiket:["siyaset","konu-askeri","konu-siyasi","konu-kisiler"],
   ic_not_etiket:"toprak-kazanc KALDIRILDI (GEMINI-DOGRULA 0919): Aydın-ili'nin el değiştirmesi olaylar_ek.js '1425-06-01 Batı Anadolu beyliklerinin yeniden ilhakı' maddesinin kırılmasında; bu madde olayın SONU (TDV aydinogullari 829/1425-26, cuneyd-bey 1426).",
   b:"Cüneyd Bey ve ailesinin idamı — Aydınoğulları Beyliği'nin sonu",
   gun:"1426", ic_not_gun:"(829 h.; TDV iki maddede 1425-26 ve 1426 diyor, gün yok)",
@@ -183,7 +183,7 @@ window.OLAYLAR_EK11 = [
   kisiler:"IV. João (Braganza Dükü), Kont-Dük Olivares",
   d:"Katalonya isyanının İspanya'yı meşgul ettiği günlerde Lizbon'da bir grup soylu saraya baskın yaparak İspanyol idaresini devirdi ve Braganza Dükü'nü IV. João adıyla kral ilan etti. Altmış yıllık İberya Birliği böylece sona erdi; ancak Sebte İspanya'da kalmayı seçti ve bu 1668 Lizbon Antlaşması'yla tanındı. Portekiz'in Habsburg savaşlarına eklemlendiği bu pencere Asya'daki kayıplarının da çerçevesidir: Hürmüz 1622'de, Malaka 1641'de, Kolombo 1656'da elden çıktı; Tanca ile Bombay ise bağımsızlığın bedeli olarak İngiltere'ye verildi. Kaynak: Britannica, History of Portugal — Restoration.", duygu:["🏛"], kaynak:"encyclopedia.com 'Portugal, Restoration of 1640' — «The revolt of December 1640 resulted in the acclamation of João IV»", ic_not_d:"DUNYA-1102 hücre 5 (KASA, 2 Kasım 2026): teyit tek kaynak (ay); gün okunmadı. Ay Aralık 1640 teyitli; 1 Aralık günü sayfada yok (yalnız arama özetinde). Gün beyanlı kalmalı; João IV'in aklanması 15 Aralık (arama özeti)." },
 
-{ kimlik:"m-011041", onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1539-02-24", k:"fetih", etiket:["toprak-kazanc","konu-askeri"],
+{ taraflar: ["osmanli"], kimlik:"m-011041", onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1539-02-24", k:"fetih", etiket:["toprak-kazanc","konu-askeri"],
   b:"Zebîd'in Osmanlı hâkimiyetine kesin girişi",
   gun:"24 Şubat 1539 (5 Şevval 945)", kesinlik:"gun",
   yer:"Zebîd — Yemen", yer_id:"Zebîd", kisiler:"Hadım Süleyman Paşa",

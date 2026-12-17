@@ -95,19 +95,19 @@ window.OLAYLAR_EK9 = [
 // yoktu ve `funj` yazmak açık bir hata olurdu (Darfur hiçbir zaman Func'a bağlı
 // değildi). Bu iki madde, El-Fâşir'in `v:` sınırlarını kapatır.
 
-{ kimlik:"m-016056", onem:4, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1874-11-02", k:"fetih", etiket:["toprak-kazanc","savas","konu-askeri"],
+{ taraflar: ["osmanli"], kimlik:"m-016056", onem:4, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1874-11-02", k:"fetih", etiket:["toprak-kazanc","savas","konu-askeri"],
   b:"Darfur Sultanlığı'nın Mısır'a ilhakı — Zübeyr Paşa El-Fâşir'e girdi",
   gun:"2 Kasım 1874", yer:"El-Fâşir, Menevâşî, Darfur", kisiler:"Zübeyr Rahmet Paşa, Sultan İbrâhim Muhammed el-Hüseyin",
   d:"Fildişi ve köle ticaretiyle güçlenen Zübeyr Rahmet Paşa, Remington tüfekleriyle donattığı kuvvetlerle 25 Ekim 1874'te Menevâşî'de Fur ordusunu dağıttı; Sultan İbrâhim muharebede öldü. Zübeyr 2 Kasımda El-Fâşir'e çarpışmadan girdi ve 1603'ten beri süren Keyra hânedanının hükümdarlığı fiilen sona erdi. Darfur böylece Kavalalı Mısır'ının Sudan eyaletlerine katıldı; ama Keyra ailesinin dağlardaki direnişi 1891'e kadar sürdü.",
   kaynak:"darfur", duygu:["🎉"], yer_id:"El-Fâşir" },
 
-{ kimlik:"m-016277", onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1883-12-23", k:"kayip", etiket:["toprak-kayip","isyan","konu-askeri","konu-isyan"],
+{ taraflar: ["osmanli"], kimlik:"m-016277", onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1883-12-23", k:"kayip", etiket:["toprak-kayip","isyan","konu-askeri","konu-isyan"],
   b:"Darfur'un Mehdî kuvvetlerine geçişi — Slatin Paşa'nın teslimi",
   gun:"23 Aralık 1883", yer:"Darfur, Dara, El-Fâşir", kisiler:"Rudolf Slatin Paşa, Şeyh Madibbo b. Ali, Muhammed Ahmed el-Mehdî",
   d:"Darfur genel valisi Slatin Paşa, 1882'den beri Rizeykāt kabilesinin Mehdîci ayaklanmasıyla uğraşıyordu; askerlerinin yenilgileri onun hıristiyan oluşuna yüklediğini düşünerek 1883'te açıkça müslüman oldu ve Abdülkādir adını aldı. Hicks Paşa'nın ordusunun kasım 1883'te Kordofan'da yok edilmesinden sonra direnişin anlamı kalmadı ve 23 Aralık 1883'te Emîr Madibbo'ya teslim oldu. Darfur'daki küçük Mısır karakolları da kısa sürede aynı yolu izledi; on yıllık Türk-Mısır idaresi bitti. Bu olayla Cebel Merre (Dârfûr) Mehdî devleti idaresine geçti.",
   kaynak:"darfur · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): https://islamansiklopedisi.org.tr/muhammed-ahmed-el-mehdi (TDV İslâm Ansiklopedisi, 'MUHAMMED AHMED el-MEHDÎ')", duygu:["😔"], yer_id:"Darfur" },
 
-{ kimlik:"m-016290", onem:3, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"ic", t:"1884-01-15", k:"kayip", etiket:["toprak-kayip","isyan","konu-askeri","konu-isyan"],
+{ taraflar: ["osmanli"], kimlik:"m-016290", onem:3, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"ic", t:"1884-01-15", k:"kayip", etiket:["toprak-kayip","isyan","konu-askeri","konu-isyan"],
   b:"Fâşir garnizonunun Mehdîcilere teslimi",
   gun:"15 Ocak 1884", yer:"El-Fâşir", kisiler:"Rudolf Slatin Paşa, Emîr Zogal",
   d:"Slatin'in 23 Aralık 1883'teki teslimiyetinden sonra da Fâşir kalesindeki Mısır garnizonu direndi. Yedi günlük kuşatmada kuyuları kaybeden garnizon 15 Ocak 1884'te teslim oldu; silahlar bırakılıp kale Mehdîcilere geçti.",
@@ -120,7 +120,7 @@ window.OLAYLAR_EK9 = [
 // çünkü 1741 devralması için madde yoktu. Gerçekte ada 1544'ten beri Cenevizli
 // Lomellini ailesinin elindeydi ve hiç Osmanlı idaresine girmemişti.
 
-{ kimlik:"m-013567", onem:3, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"ic", t:"1741-06-20", k:"fetih", etiket:["toprak-kazanc","savas","konu-askeri"],
+{ taraflar: ["osmanli"], kimlik:"m-013567", onem:3, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"ic", t:"1741-06-20", k:"fetih", etiket:["toprak-kazanc","savas","konu-askeri"],
   b:"Tabarka'nın Cenevizlilerden alınması — Lomellini mercan imtiyazının sonu",
   gun:"20 Haziran 1741", yer:"Tabarka adası, Tunus", kisiler:"Ali Paşa (Hüseynî), Lomellini ailesi",
   d:"Cenevizli Lomellini ailesinin elindeki Tabarka adası, mercan avcılığı yapılan bir hıristiyan yerleşmesiydi. Hüseynî hânedanından Ali Paşa, ailenin adayı elden çıkarma girişimini haber alınca kuvvet gönderdi ve 20 Haziran 1741'de adayı ele geçirdi; yüzlerce kişi esir alındı. Tabarka bu tarihten sonra Tunus ocaklığının idaresine girdi.",
@@ -136,7 +136,7 @@ window.OLAYLAR_EK9 = [
   d:"Hidiv İsmâil'in Kızıldeniz'in batı kıyısında kurduğu 'Doğu Sudan ve Kızıldeniz Sahili' vilâyetinin valisi Werner Munzinger Paşa, 1872'de Bilen halkının yaşadığı Bogos bölgesini ve merkezi Kerene'yi Mısır'a bağladı. Bu, Mısır'ın Habeş yaylasının kenarına yaptığı en kalıcı ilerleyişti ve Habeşistan ile on iki yıl süren bir sınır anlaşmazlığı başlattı.", ic_not_d:"Günü doğrulanamadığı için yıl hassasiyetinde yazılmıştır.",
   kaynak:"hidiv", duygu:["🎉"], yer_id:"Kerene" },
 
-{ kimlik:"m-016299", dunya:1, bolge_onem:3, puan_s:"v2", tur:"antlasma", t:"1884-06-03", k:"antlasma", etiket:["antlasma","toprak-kayip","diplomasi","konu-askeri","konu-diplomasi"],
+{ taraflar: ["osmanli"], kimlik:"m-016299", dunya:1, bolge_onem:3, puan_s:"v2", tur:"antlasma", t:"1884-06-03", k:"antlasma", etiket:["antlasma","toprak-kayip","diplomasi","konu-askeri","konu-diplomasi"],
   kapsam:"ic", onem:3, b:"Hewett (Adua) Antlaşması — Bogos'un Habeşistan'a bırakılması",
   gun:"3 Haziran 1884", yer:"Adua, Habeşistan", kisiler:"Amiral William Hewett, Yohannes IV, Hidiv Tevfik",
   d:"Mehdî ayaklanması Sudan'daki Mısır garnizonlarını kuşatınca İngiltere, Habeşistan'ın yardımını almak için 3 Haziran 1884'te Adua'da Yohannes IV ile antlaşma imzaladı. Antlaşmanın ikinci maddesi Bogos'u Habeşistan'a geri veriyor, karşılığında Habeşistan kuşatılmış garnizonların Masavva üzerinden tahliyesine yol açıyordu. Kerene böylece on iki yıllık Mısır idaresinden çıktı; beş yıl sonra bölge İtalyan Eritresi'ne katılacaktı.",
@@ -159,7 +159,7 @@ window.OLAYLAR_EK9 = [
 // (Londra Antlaşması maddesiyle aynı güne düşsün diye). Bu madde o seçimi
 // gereksiz kılar; yerleşim kaydı 1840-01-01'e çekildi.
 
-{ kimlik:"m-015296", onem:3, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"ic", t:"1840-01-01", k:"fetih", etiket:["toprak-kazanc","konu-askeri"],
+{ taraflar: ["osmanli"], kimlik:"m-015296", onem:3, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"ic", t:"1840-01-01", k:"fetih", etiket:["toprak-kazanc","konu-askeri"],
   b:"Taka seferi ve Kesela merkezinin kuruluşu",
   gun:"1840", yer:"Kesela, Taka, Atbara-Gaş havzası", kisiler:"Ahmed Paşa Ebû Vidân, Kavalalı Mehmed Ali Paşa",
   d:"Sudan hükümdarı Ahmed Paşa Ebû Vidân'ın 1840'taki Taka seferi sırasında askerî-idarî bir merkez kuruldu; Kesela şehri bu merkezin çevresinde büyüdü. Sefer bölgedeki Hadendova'yı tam itaate alamadı.", ic_not_d:"Günü doğrulanamadığı için yıl hassasiyetinde yazılmıştır.",
@@ -196,7 +196,7 @@ window.OLAYLAR_EK9 = [
 // G) KONSTANTİN — md.18'in gerçek sebebi
 // ---------------------------------------------------------------------------
 
-{ kimlik:"m-015241", onem:4, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1837-10-13", k:"kayip", etiket:["toprak-kayip","savas","konu-askeri"],
+{ taraflar: ["osmanli"], kimlik:"m-015241", onem:4, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1837-10-13", k:"kayip", etiket:["toprak-kayip","savas","konu-askeri"],
   b:"Konstantin'in düşüşü — doğu Cezayir beyliğinin sonu",
   gun:"13 Ekim 1837", yer:"Konstantin (Kostantîne), doğu Cezayir", kisiler:"Ahmed Bey, Mareşal Valée, General Damrémont",
   d:"Cezayir'in 1830'da düşmesinden sonra doğu beylerbeyliği dağılmadı: son bey Ahmed, Konstantin'de kendi idaresini sürdürdü ve Osmanlı adına hareket ettiğini ilân etti. Fransızların 1836'daki ilk seferi bozgunla bitti; ikinci sefer 6 Ekim 1837'de şehri kuşattı, kumandan Damrémont 12 Ekimde top ateşiyle öldü ve 13 Ekimde surlar aşılarak şehir sokak sokak alındı. Ahmed Bey dağlara çekildi ve ancak 1848'de teslim oldu. Bu tarih, Cezayir'in doğusunda üç yüz yıllık Osmanlı-Türk idaresinin fiilî bitişidir.", ic_not_d:"Denetim bu kırılmayı iki gün sonraki Cebel-i Dürûz ayaklanması maddesiyle eşleştiriyordu — bu madde o eşleşmeyi düzeltir.",
@@ -242,7 +242,7 @@ window.OLAYLAR_EK9 = [
 // "1882-09 Mısır'ın İngiliz işgali" maddesi duruyor; ama AY hassasiyetinde ve
 // CLAUDE.md §8 gün istiyor. Düzeltmesi merkez oturumda (bkz. OTURUM-14-DUZELTMELER.md).
 
-{ kimlik:"m-016251", onem:4, dunya:2, bolge_onem:4, puan_s:"v2", kapsam:"ic", t:"1882-07-11", k:"kayip", etiket:["toprak-kayip","savas","konu-askeri"],
+{ taraflar: ["osmanli"], kimlik:"m-016251", onem:4, dunya:2, bolge_onem:4, puan_s:"v2", kapsam:"ic", t:"1882-07-11", k:"kayip", etiket:["toprak-kayip","savas","konu-askeri"],
   b:"İskenderiye'nin bombardımanı ve İngiliz çıkarması",
   gun:"11-12 Temmuz 1882 (bombardıman) · 15 Temmuz (işgal)", yer:"İskenderiye", yer_id:"İskenderiye", kisiler:"Ahmed Urâbî Paşa, Amiral Seymour, Hidiv Tevfik",
   d:"Urâbî Paşa'nın önderliğindeki subay hareketi hidivi denetim altına alınca İngiltere Süveyş yolunun güvenliğini bahane ederek müdahale etti. Amiral Seymour'un filosu 11-12 Temmuz 1882'de İskenderiye'nin sahil tabyalarını bombaladı; şehirde çıkan yangın ve yağmadan sonra 15 Temmuzda İngiliz birlikleri karaya çıktı. Osmanlı Devleti hukuken hükümran olduğu bir vilâyetinde bu harekâta engel olamadı ve müdahaleye katılma çağrısını da cevapsız bıraktı. Böylece otuz iki yıl sürecek işgalin ilk adımı atılmış oldu.",
@@ -261,31 +261,31 @@ window.OLAYLAR_EK9 = [
 // işgali BİR YIL ÖNCE, Ekim 1911'de tamamlandı. Aradaki on iki ay `isg:` örtüsü
 // ister — düzeltme listesi merkez oturumda.
 
-{ kimlik:"m-016806", onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1911-10-08", k:"kayip", etiket:["savas","konu-askeri"],
+{ taraflar: ["osmanli"], kimlik:"m-016806", onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1911-10-08", k:"kayip", etiket:["savas","konu-askeri"],
   b:"Tobruk'a İtalyan çıkarması — Trablusgarp'ta ilk işgal",
   gun:"8 Ekim 1911", yer:"Tobruk, Berka (Cyrenaica)", kisiler:"—",
   d:"İtalya 29 Eylül 1911'de savaş ilân etti ve donanması 25-26 Eylülde kıyıyı abluka altına aldı. İlk kara harekâtı 8 Ekimde Tobruk'a yapıldı: küçük Osmanlı garnizonu iç bölgeye çekildi ve liman çarpışmasız işgal edildi. Tobruk, Mısır sınırına en yakın Osmanlı limanıydı; düşmesi Berka'nın doğu kanadını açtı ve İtalyan kuvvetlerinin kıyı boyunca batıya yürümesini kolaylaştırdı.",
   kaynak:"trablusgarp-savasi", duygu:["😔"], yer_id:"Tobruk" },
 
-{ kimlik:"m-016807", onem:4, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1911-10-09", k:"kayip", etiket:["savas","konu-askeri"],
+{ taraflar: ["osmanli"], kimlik:"m-016807", onem:4, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1911-10-09", k:"kayip", etiket:["savas","konu-askeri"],
   b:"Trablus şehrinin İtalyanlara teslim olması",
   gun:"9 Ekim 1911", yer:"Trablus (Tripoli)", kisiler:"Neşet Bey, Amiral Faravelli",
   d:"Trablus üç gün bombardımandan sonra 9 Ekim 1911'de teslim oldu. Osmanlı kuvvetleri şehri savunmak yerine Aziziye ve Garyan'a çekilerek iç bölgede direnişi örgütlemeyi seçtiler; Enver ve Mustafa Kemal beylerin katıldığı bu direniş, İtalyanları savaşın sonuna kadar kıyı şeridine hapsetti. Yani şehir düştüğü hâlde vilâyetin içi Osmanlı denetiminde kaldı.", ic_not_d:"atlasta bu, taban rengi Osmanlı, üstü İtalyan taraması olarak gösterilmelidir.",
   kaynak:"trablusgarp-savasi", duygu:["😔"], yer_id:"Trablus" },
 
-{ kimlik:"m-016811", onem:3, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"ic", t:"1911-10-16", k:"kayip", etiket:["savas","konu-askeri"],
+{ taraflar: ["osmanli"], kimlik:"m-016811", onem:3, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"ic", t:"1911-10-16", k:"kayip", etiket:["savas","konu-askeri"],
   b:"Derne'nin İtalyan çıkarmasıyla elden çıkışı",
   gun:"16 Ekim 1911", yer:"Derne, Berka", kisiler:"—",
   d:"Tobruk'tan sonra sıra Berka'nın ikinci limanı Derne'ye geldi; şehir 16 Ekim 1911'de işgal edildi. Derne çevresindeki yayla, Senûsiyye tarikatının en yoğun olduğu bölgeydi ve Şeyh Ahmed Şerîf'in cihad çağrısıyla toplanan mücahitler İtalyanları liman çevresinde kuşatılmış hâlde tuttu. İşgal şehirle sınırlı kaldı, ardalanına hiç yayılamadı.",
   kaynak:"trablusgarp-savasi", duygu:["😔"], yer_id:"Derne" },
 
-{ kimlik:"m-016813", onem:3, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"ic", t:"1911-10-21", k:"kayip", etiket:["savas","konu-askeri","konu-idari"],
+{ taraflar: ["osmanli"], kimlik:"m-016813", onem:3, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"ic", t:"1911-10-21", k:"kayip", etiket:["savas","konu-askeri","konu-idari"],
   b:"Bingazi'ye İtalyan çıkarması — Berka sancağının merkezinin kaybı",
   gun:"21 Ekim 1911", yer:"Bingazi", yer_id:"Bingazi", kisiler:"—",
   d:"Berka'nın merkezi Bingazi 21 Ekim 1911'de, kıyıdaki dördüncü ve en önemli çıkarmayla işgal edildi. Böylece İtalya, savaş ilânından üç hafta sonra Trablusgarp vilâyetinin bütün büyük limanlarını (Trablus, Tobruk, Derne, Bingazi) elinde tutuyordu; ama hiçbirinin ardalanına giremedi. Savaşın kalan bir yılı, kıyıdaki bu dört noktadan içeri doğru sonuçsuz hamlelerle geçti.",
   kaynak:"trablusgarp-savasi", duygu:["😔"] },
 
-{ kimlik:"m-016817", onem:3, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1911-11-05", k:"kayip", etiket:["diplomasi","konu-askeri","konu-diplomasi"],
+{ taraflar: ["osmanli"], kimlik:"m-016817", onem:3, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1911-11-05", k:"kayip", etiket:["diplomasi","konu-askeri","konu-diplomasi"],
   b:"İtalya'nın tek taraflı ilhak kararnâmesi",
   gun:"5 Kasım 1911", yer:"Roma · Trablusgarp ve Berka", kisiler:"—",
   d:"İtalya, savaş sürerken 5 Kasım 1911'de bir kararnâme çıkararak Trablusgarp ve Berka'yı ilhak ettiğini ilân etti. Osmanlı Devleti bunu tanımadı ve savaş bir yıl daha sürdü; ilhak ancak 18 Ekim 1912 Uşi Antlaşması'yla hukukî geçerlilik kazandı. Kararnâme bu yüzden haritada Osmanlı rengini değiştirmez — hukukî sahiplik 1912'ye kadar Osmanlı'dadır, İtalyan denetimi taralı işgal olarak gösterilir.", ic_not_d:"eski: Kararnâme bu yüzden haritada TABAN RENGİNİ değiştirmez — de jure sahiplik 1912'ye kadar Osmanlı'dadır, İtalyan denetimi işgal örtüsüdür.",
@@ -298,13 +298,13 @@ window.OLAYLAR_EK9 = [
 // Mehdî devleti tek hamlede doğup tek hamlede yıkılıyor gibi görünüyor.
 // Aşağıdaki dört madde arasını doldurur.
 
-{ kimlik:"m-016274", onem:4, dunya:2, bolge_onem:3, puan_s:"v2", tur:"savas", kapsam:"ic", t:"1883-11-05", k:"kayip", etiket:["toprak-kayip","savas","isyan","konu-askeri","konu-isyan"],
+{ taraflar: ["osmanli"], kimlik:"m-016274", onem:4, dunya:2, bolge_onem:3, puan_s:"v2", tur:"savas", kapsam:"ic", t:"1883-11-05", k:"kayip", etiket:["toprak-kayip","savas","isyan","konu-askeri","konu-isyan"],
   b:"Şeykan bozgunu — Hicks Paşa ordusunun yok edilişi",
   gun:"5 Kasım 1883", yer:"Şeykan, Kordofan", kisiler:"William Hicks Paşa, Muhammed Ahmed el-Mehdî",
   d:"Kahire'den gönderilen ve yaklaşık on bin kişilik Mısır kuvvetine kumanda eden emekli İngiliz subayı Hicks Paşa, Kordofan çölünde susuz ve kılavuzsuz ilerlerken 5 Kasım 1883'te Şeykan'da Mehdî kuvvetlerince kuşatıldı ve ordu neredeyse tamamen imha edildi. Bu bozgun Sudan'daki Mısır idaresinin belkemiğini kırdı: bir ay içinde Darfur ve Bahrülgazâl teslim oldu, Kordofan'ın tamamı Mehdî'ye geçti. Hartum'un düşüşüne giden yol buradan başlar.",
   kaynak:"muhammed-ahmed-el-mehdi", duygu:["😔"], yer_id:"Kordofan (Ubeyyid)" },
 
-{ kimlik:"m-016527", onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1896-09-23", k:"fetih", etiket:["toprak-kazanc","savas","konu-askeri"],
+{ taraflar: ["osmanli"], kimlik:"m-016527", onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1896-09-23", k:"fetih", etiket:["toprak-kazanc","savas","konu-askeri"],
   b:"Dongola'nın geri alınışı — Nil boyu seferinin başlaması",
   gun:"23 Eylül 1896", yer:"Dongola, Kerma, Nil'in üçüncü çağlayanı", kisiler:"Herbert Kitchener, Abdullah b. Muhammed et-Teâyişî",
   d:"İtalyanların Adua'da yenilmesinden sonra İngiltere, Mısır ordusunu Kitchener kumandasında Nil boyunca güneye yürüttü. Demiryolu çölde ilerledikçe ikmal sorunu çözüldü ve Dongola vilâyeti 23 Eylül 1896'da geri alındı. On bir yıllık Mehdî idaresi burada sona erdi; sefer iki yıl daha sürerek Ümmüdurman'a ulaşacaktı.", ic_not_d:"Atlasta Dongola'nın Mehdî döneminin bu tarihte bitmesi gerekir — bugün Hartum'la aynı güne (1899) bağlı görünüyor.",
@@ -321,7 +321,7 @@ window.OLAYLAR_EK9 = [
 // K) KIZILDENİZ — md.44, Zeyla'nın yanlış maddeye bağlanması
 // ---------------------------------------------------------------------------
 
-{ kimlik:"m-016279", onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1884-01-01", k:"kayip", etiket:["toprak-kayip","diplomasi","konu-askeri","konu-diplomasi"],
+{ taraflar: ["osmanli"], kimlik:"m-016279", onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1884-01-01", k:"kayip", etiket:["toprak-kayip","diplomasi","konu-askeri","konu-diplomasi"],
   b:"Zeyla ve Somali sahilinin İngiliz idaresine geçişi",
   gun:"1884", yer:"Zeyla, Berbera, Bulhar, Somali sahili", kisiler:"Hidiv Tevfik, Aden siyasî mukimi",
   d:"Mehdî ayaklanması Mısır'ın Sudan ve Kızıldeniz garnizonlarını çökertince Kahire, Habeş kıyısındaki uzak karakollarını boşaltmak zorunda kaldı. Aden'deki İngiliz idaresi 1884'te Zeyla ve Berbera'ya asker çıkardı; ertesi yıl Somali kabile reisleriyle himaye antlaşmaları imzalanarak İngiliz Somalilandı kuruldu. 1559'dan beri Habeş eyaletine bağlı olan Zeyla böylece elden çıktı.", ic_not_d:"Denetim bu kırılmayı aynı güne düşen 'Reji İdaresi' maddesiyle eşleştiriyordu; bu madde o eşleşmeyi düzeltir. Günü doğrulanamadığı için yıl hassasiyetinde yazılmıştır.",
@@ -337,7 +337,7 @@ window.OLAYLAR_EK9 = [
 // ayrı bir madde de var (1881-12-20). Birleşik maddenin düzeltilmesi merkez
 // oturumda; bu madde işgalin tamamlanışını ekler.
 
-{ kimlik:"m-016268", onem:4, dunya:1, bolge_onem:3, puan_s:"v2", tur:"antlasma", kapsam:"ic", t:"1883-06-08", k:"kayip", etiket:["antlasma","diplomasi","konu-askeri","konu-diplomasi"],
+{ taraflar: ["osmanli"], kimlik:"m-016268", onem:4, dunya:1, bolge_onem:3, puan_s:"v2", tur:"antlasma", kapsam:"ic", t:"1883-06-08", k:"kayip", etiket:["antlasma","diplomasi","konu-askeri","konu-diplomasi"],
   b:"Mersâ (La Marsa) Sözleşmesi — Tunus himayesinin tamamlanması",
   gun:"8 Haziran 1883", yer:"Mersâ (La Marsa), Tunus", kisiler:"Ali Bey, Paul Cambon",
   d:"12 Mayıs 1881 tarihli Bardo (Kasrüssaîd) Antlaşması Tunus'un dış işlerini Fransa'ya bırakmış ama iç idareyi beye bırakmıştı; iki yıl sonra 8 Haziran 1883'te imzalanan Mersâ Sözleşmesi malî ve idarî reformları da Fransız denetimine verdi ve himayeyi tamamladı. Osmanlı Devleti Tunus üzerindeki hükümranlık iddiasını sürdürdü ve işgali hiçbir zaman tanımadı, ama fiilî bir karşı adım atamadı. Böylece 1574'ten beri Osmanlı ocaklığı olan Tunus resmen Fransız himayesine girdi.",
@@ -378,13 +378,13 @@ window.OLAYLAR_EK9 = [
 // Yalnız Akkâ kuşatmasının günü TDV'de kesin: 18 Mart 1799 (`akka`).
 // Piramitler'in günü standart kayıttan alındı ve maddede işaretlendi.
 
-{ kimlik:"m-014346", onem:5, dunya:3, bolge_onem:5, puan_s:"v2", tur:"savas", kapsam:"ic", t:"1798-07-21", k:"kayip", etiket:["toprak-kayip","savas","konu-askeri"],
+{ taraflar: ["osmanli"], kimlik:"m-014346", onem:5, dunya:3, bolge_onem:5, puan_s:"v2", tur:"savas", kapsam:"ic", t:"1798-07-21", k:"kayip", etiket:["toprak-kayip","savas","konu-askeri"],
   b:"Piramitler Muharebesi ve Kahire'nin Fransızlarca alınması",
   gun:"21 Temmuz 1798 (gün standart kayıttan)", yer:"Îmbâbe, Giza, Kahire", kisiler:"Napolyon Bonapart, Murad Bey, İbrâhim Bey",
   d:"Napolyon İskenderiye'den Nil boyunca güneye yürüdü ve 21 Temmuz 1798'de Giza karşısındaki Îmbâbe'de Murad Bey'in Kölemen süvarisini karşıladı. Kare düzenindeki Fransız piyadesi süvari hücumlarını kırdı; Kölemen ordusu dağıldı ve Kahire iki gün sonra direnişsiz teslim oldu. Murad Bey Yukarı Mısır'a, İbrâhim Bey Suriye'ye çekildi. Fransızlar Kahire'de bir dîvân kurup idareyi ulemâ eliyle yürütmeye çalıştılar; 1798 Ekiminde ve 1800 Martında iki büyük Kahire ayaklanması çıktı.",
   kaynak:"kahire", duygu:["😔"], yer_id:"Kahire" },
 
-{ kimlik:"m-014373", onem:4, dunya:3, bolge_onem:4, puan_s:"v2", kapsam:"ic", t:"1799-03-18", k:"kayip", etiket:["savas","konu-askeri"],
+{ taraflar: ["osmanli"], kimlik:"m-014373", onem:4, dunya:3, bolge_onem:4, puan_s:"v2", kapsam:"ic", t:"1799-03-18", k:"kayip", etiket:["savas","konu-askeri"],
   b:"Napolyon'un Akkâ kuşatması — Suriye seferinin durdurulması",
   gun:"18 Mart 1799", yer:"Akkâ (Acre), Filistin sahili", kisiler:"Napolyon Bonapart, Cezzâr Ahmed Paşa, Sidney Smith",
   d:"Osmanlı'nın Mısır'ı geri almak için hazırladığı kuvvetleri dağıtmak isteyen Napolyon 1799 başında Suriye'ye yürüdü; Arîş'i 18 Şubatta, Yafa'yı martta aldı ve 18 Mart 1799'da Akkâ'yı kuşattı. Cezzâr Ahmed Paşa'nın savunması ve İngiliz amirali Sidney Smith'in denizden desteği kuşatmayı iki ay boyunca kırdı; kuşatma topları denizde ele geçirildiği için surlar aşılamadı. Napolyon mayısta çekildi ve bu yenilgi Fransız işgalinin en uç noktası oldu.", ic_not_d:"Bu tarih atlasta toprak değiştirmez — işgalin sınırını gösterdiği için yazılmıştır.",

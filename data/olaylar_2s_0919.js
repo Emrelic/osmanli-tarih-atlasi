@@ -42,7 +42,7 @@ window.OLAYLAR_2S_0919 = [
   kaynak:"TDV `abdulvadiler` (`zeyyaniler` buraya yönlenir) — AYNEN: \"Abdülvâdîler II. Osman (1348-1352) ve kardeşi Ebû Sâbit vasıtasıyla Merînîler'in hâkimiyetinden kurtuldular (1348); ancak bu bağımsızlık çok kısa sürdü.\" · hassasiyet: YIL" },
 
 // ── 1351 ─────────────────────────────────────────────────────────────
-{ kimlik:"m-008474", bolge:3, t:"1351-01-01", b:"Bayram Hoca bağımsızlığını kazandı — Karakoyunlu Beyliği'nin doğuşu", tur:"kurulus", onem:3, dunya:3, kapsam:"dis", yer_id:"Erciş",
+{ taraflar: ["karakoyunlu"], kimlik:"m-008474", bolge:3, t:"1351-01-01", b:"Bayram Hoca bağımsızlığını kazandı — Karakoyunlu Beyliği'nin doğuşu", tur:"kurulus", onem:3, dunya:3, kapsam:"dis", yer_id:"Erciş",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"],
   d:"Karakoyunluların ilk beyi sayılan Bayram Hoca, Sutaylar hükümdarı Akçasakal Hüseyin Bey'i öldürerek bağımsızlığını kazandı. Musul'u aldı ve idaresini kardeşi Birdi Hoca'ya verdi.",
   kaynak:"TDV `karakoyunlular` — AYNEN: \"Karakoyunlular'ın ilk beyi sayılan Bayram Hoca Sutaylar Hükümdarı Akçasakal Hüseyin Bey'i 1351'de öldürerek bağımsızlığını kazandı ve Musul'u alarak buranın idaresini kardeşi Birdi Hoca'ya verdi.\" · hassasiyet: YIL · NOT: kaynak Van-Erciş çevresinin bu yıl TOPLUCA el değiştirdiğini söylemez; geçiş 'bağımsızlık' anlamında" },
@@ -113,7 +113,7 @@ window.OLAYLAR_2S_0919 = [
   kaynak:"Bâbürnâme (Beveridge çevirisi, c. I, archive.org baburnamainengli01babuuoft), 906 H. bölümü s.131-134: «Babur takes Samarkand by surprise» · «It was then late in autumn» · «we did take it in exactly 14 days»",
   ic_not:"Gün olay günü DEĞİL, temsilîdir: kaynak yalnız sonbaharın sonunu verir (906 H. = 28 Temmuz 1500 - 17 Temmuz 1501), 1 Kasım 1500 yazıldı. Tek tanık olayın faili Bâbür'ün kendisidir; ikinci bağımsız kaynak okunmadı. TDV bu makinede 403 verdiği için okunmadı." },
 
-{ kimlik:"m-010362", bolge:3, taraflar:["buhara"], t:"1501-07-17",
+{ kimlik:"m-010362", bolge:3, taraflar:["buhara", "timurlu"], t:"1501-07-17",
   b:"Semerkant'ın fethi — Bâbür Mirza'nın kovulması",
   tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","toprak-kazanc","buhara","konu-askeri"],
@@ -283,7 +283,7 @@ window.OLAYLAR_2S_0919 = [
   kaynak:"J. H. Marsh, 'Toronto Feature: Fort Rouillé', The Canadian Encyclopedia (Historica Canada), https://www.thecanadianencyclopedia.ca/en/article/toronto-feature-fort-rouille — AYNEN: \"In 1750, they built a second post on the Humber, and in 1751 a fort, this time on the present grounds of Exhibition Place.\" · hassasiyet: YIL" },
 
 // ── 1751 ─────────────────────────────────────────────────────────────
-{ kimlik:"m-013634", bolge:1, t:"1750-01-01", kesinlik:"yil", b:"Kaçar Muhammed Hasan Han bağımsızlığını ilân etti; Mâzenderan ve Gîlân'ı aldı", tur:"siyaset", onem:2, dunya:1, kapsam:"dis", yer_id:"Sârî",
+{ taraflar: ["kacar-esterabad"], kimlik:"m-013634", bolge:1, t:"1750-01-01", kesinlik:"yil", b:"Kaçar Muhammed Hasan Han bağımsızlığını ilân etti; Mâzenderan ve Gîlân'ı aldı", tur:"siyaset", onem:2, dunya:1, kapsam:"dis", yer_id:"Sârî",
     etiket:["siyaset","toprak-kazanc","konu-siyasi"],
     d:"Afşar Süleyman Şah'ın tahttan indirilmesi üzerine Esterâbâd'daki Kaçar reisi Muhammed Hasan Han bağımsızlığını ilân etti; Esterâbâd ve Cürcân'dan başka Mâzenderan ve Gîlân'ı da idaresine aldı.",
     kaynak:"TDV `kacarlar` — «Süleyman Şah’ın tahttan indirilmesi üzerine (1750) Muhammed Hasan Han bağımsızlığını ilân etti» · hassasiyet: YIL · post-it #173" },
@@ -293,7 +293,7 @@ window.OLAYLAR_2S_0919 = [
   kaynak:"TDV `belh` — AYNEN: \"1751'de Afgan Şahı Ahmed Dürrânî Belh'i kendi egemenlik alanı içine aldı.\" · hassasiyet: YIL" },
 
 // ── 1752 ─────────────────────────────────────────────────────────────
-{ kimlik:"m-013644", bolge:1, t:"1751-01-01", kesinlik:"ay", b:"Kerim Han Zend İsfahan'a hâkim oldu — İran'da Afşar hâkimiyeti yerini Zend idaresine bıraktı", tur:"siyaset", onem:3, dunya:2, kapsam:"dis", yer_id:"Isfahan",
+{ taraflar: ["zend", "afsar"], kimlik:"m-013644", bolge:1, t:"1751-01-01", kesinlik:"ay", b:"Kerim Han Zend İsfahan'a hâkim oldu — İran'da Afşar hâkimiyeti yerini Zend idaresine bıraktı", tur:"siyaset", onem:3, dunya:2, kapsam:"dis", yer_id:"Isfahan",
     etiket:["siyaset","toprak-kazanc","konu-siyasi"],
     d:"Nâdir Şah'ın ölümünden (1747) sonra İsfahan ve Irâk-ı Acem Afşar şahları Âdil Şah (6 Temmuz 1747) ve İbrâhim Şah (8 Aralık 1748) adına yönetildi. Kerim Han Zend 1751 Ocak'ında İsfahan'a dönerek duruma hâkim oldu. Horasan, Şâhruh idaresinde Afşarlar'da kaldı.",
     kaynak:"TDV `kerim-han-zend` — «1751 yılının Ocak ayında İsfahan’a dönerek duruma hâkim oldu» · TDV `avsarlilar` (Âdil Şah 6 Temmuz 1747, İbrâhim Şah 8 Aralık 1748) · hassasiyet: AY (gün teyitsiz) · post-it #173",
@@ -310,7 +310,7 @@ window.OLAYLAR_2S_0919 = [
   kaynak:"Encyclopaedia Iranica, 'ARĀK', https://www.iranicaonline.org/articles/arak — AYNEN: \"The present town was founded in 1223/1808 by the general Yūsof Khan Gorǰī, who named it Solṭānābād\" · hassasiyet: YIL" },
 
 // ── 1818 ─────────────────────────────────────────────────────────────
-{ kimlik:"m-013708", bolge:1, t:"1759-02-13", b:"Kaçar Muhammed Hasan Han Kerim Han Zend'in ordusuna yenildi ve öldürüldü; Esterâbâd, Mâzenderan ve Gîlân Zend idaresine geçti", tur:"savas", onem:2, dunya:1, kapsam:"dis", yer_id:"Esterâbâd (Gürgân)",
+{ taraflar: ["zend", "kacar-esterabad"], kimlik:"m-013708", bolge:1, t:"1759-02-13", b:"Kaçar Muhammed Hasan Han Kerim Han Zend'in ordusuna yenildi ve öldürüldü; Esterâbâd, Mâzenderan ve Gîlân Zend idaresine geçti", tur:"savas", onem:2, dunya:1, kapsam:"dis", yer_id:"Esterâbâd (Gürgân)",
     etiket:["savas","toprak-kazanc","konu-askeri"],
     d:"Kerim Han'ın ordusu Kaçarlar'ı ağır bir yenilgiye uğrattı; Muhammed Hasan Han kaçarken öldürüldü, oğlu Ağa Muhammed Şîraz'a götürüldü. Kaçar beyliğinin Hazar kıyısındaki toprakları Zend idaresine girdi.",
     kaynak:"TDV `kacarlar` — «Yapılan savaşta Muhammed Hasan Han yenildi ve kaçarken öldürüldü (15 Cemâziyelâhir 1172 / 13 Şubat 1759)» · post-it #173",
@@ -400,7 +400,7 @@ window.OLAYLAR_2S_0919 = [
   kaynak:"Nakuru County Government, 'History', https://www.nakuru.go.ke/history/ — AYNEN: \"1904 Growth as a Railway Town Nakuru was officially established as a town due to its strategic location along the railway\" · hassasiyet: YIL" },
 
 // ── 1911 ─────────────────────────────────────────────────────────────
-{ kimlik:"m-016789", t:"1911-01-01", b:"Fransızlar Canet'i (Djanet) işgal etti", tur:"fetih", onem:2, dunya:2, kapsam:"ic", yer_id:"Cânet (Djanet)",
+{ taraflar: ["osmanli"], kimlik:"m-016789", t:"1911-01-01", b:"Fransızlar Canet'i (Djanet) işgal etti", tur:"fetih", onem:2, dunya:2, kapsam:"ic", yer_id:"Cânet (Djanet)",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Gat'a bağlı Osmanlı nahiyesi Canet 1911'de Fransızlarca işgal edildi. Nahiye müdürü Şeyh Amud bu tarihe kadar Osmanlı Devleti'nden maaş almıştı.",
   kaynak:"TDV `tevarik` — AYNEN: \"Şeyh Amud 1911 yılında Fransızlar’ın burayı işgal etmesine kadar Osmanlı Devleti’nden maaş aldı.\" · hassasiyet: YIL · UYARI: aynı madde \"3 Mayıs 1911’de Canet, Osmanlı nahiyesi olarak kayıtlıydı\" der — işgal Mayıs'tan SONRA; veride önceki sahip `tuareg-accer`, TDV'ye göre Osmanlı" },
@@ -442,7 +442,7 @@ window.OLAYLAR_2S_0919 = [
   kaynak:"TDV `ayasofya-camii--enez` — AYNEN: \"Bizans devrinde önemli bir liman şehri olan Enez 1355’te Cenova idaresine geçmiş ve Gattelusi ailesi tarafından idare edilmişti.\" · hassasiyet: YIL · (`enez` slug'ı 302/ölü)" },
 
 // ── Erzincan-Bayburt 1378 ────────────────────────────────────────────
-{ kimlik:"m-008739", bolge:2, t:"1378-01-01", b:"Pîr Hüseyin Bey'in ölümüyle Erzincan ve Bayburt Mutahharten'e geçti", tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis", yer_id:"Erzincan",
+{ taraflar: ["mutahharten", "eretna"], kimlik:"m-008739", bolge:2, t:"1378-01-01", b:"Pîr Hüseyin Bey'in ölümüyle Erzincan ve Bayburt Mutahharten'e geçti", tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis", yer_id:"Erzincan",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"],
   d:"Erzincan emîri Pîr Hüseyin Bey'in ölümü üzerine Erzincan ve Bayburt, Eretna emîrlerinden Mutahharten'in eline geçti; Mutahharten Erzincan emîri oldu.",
   kaynak:"TDV `akkoyunlular` — AYNEN: \"Onun da ölümü üzerine (1378), Erzincan ve Bayburt Eretna emîrlerinden Mutahharten’in eline geçti.\" · TDV `erzincan`: \"Pîr Hüseyin Bey’in vefatıyla (1378) Eretna emîrlerinden Mutahharten’in Erzincan emîri olması\" · hassasiyet: YIL" },
@@ -528,7 +528,7 @@ window.OLAYLAR_2S_0919 = [
 
 // KARAR-UYG-1015 — Soyo (Kongo ağzının güney yakası) Portekiz 1885-02-14
 { kimlik:"m-016324", bolge:1, t:"1885-02-14", b:"Kongo Hür Devleti ile Portekiz sınır sözleşmesi — Kongo ağzının güney yakası Portekiz'e", tur:"antlasma", onem:2, dunya:2, kapsam:"dis", yer_id:"Soyo",
-  etiket:["antlasma","diplomasi","konu-diplomasi"], taraflar:["portekiz-angola","kongo-serbest-devleti"],
+  etiket:["antlasma","diplomasi","konu-diplomasi"], taraflar:["portekiz-angola", "kongo-serbest-devleti", "portekiz"],
   d:"Berlin Konferansı sürerken imzalanan sözleşmeyle Kongo Hür Devleti ile Portekiz arasındaki sınır, Kongo (Zaire) ırmağının ağzından Uango-Uango çayına kadar ırmağın kendisi olarak çizildi; Soyo'nun bulunduğu güney yaka Portekiz'de, Kabinda ise ırmağın kuzeyinde Portekiz'e kaldı.",
   kaynak:"Hertslet, The Map of Africa by Treaty, 2. bs. c.1 No.58 (14 Şubat 1885) s.232 — AYNEN: \"The course of the Congo (Zaire) from its mouth to its junction with the little River Uango-Uango\" · hassasiyet: GÜN" },
 

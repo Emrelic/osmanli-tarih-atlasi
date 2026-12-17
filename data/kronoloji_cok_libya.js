@@ -388,7 +388,7 @@ window.KRONOLOJI_COK_LIBYA = [
   ic_not_d:"Mondros'un kendisi Osmanlı merkez maddesidir; bu madde yalnız Libya cephesindeki sonucunu anlatır. Mükerrerlik kararı koordinatörün. · ODAK: bütün Libya cephesi — odak bölge temsilidir (TDV olay yerini şehir adıyla vermez)" },
 
 { kimlik:"m-017430", t:"1919-01-01", b:"Mısrâte'de kısa ömürlü Trablus Cumhuriyeti", tur:"kurulus", onem:3, dunya:1, kapsam:"ic",
-  etiket:["kurulus","konu-siyasi"], yer_id:"Misrata", taraflar:["trablus-cumhuriyeti"],
+  etiket:["kurulus","konu-siyasi"], yer_id:"Misrata", taraflar:["trablus-cumhuriyeti", "italyan-libya"],
   d:"Mondros'tan sonra Libya'da kalan bazı Osmanlı subaylarının da katkısıyla Mısrâte'de Trablus Cumhuriyeti ilân edildi ve kısa süre yaşadı. Türkiye ile bağlantı imkânı kalmamıştı; Sevr ile Osmanlı Devleti'nin bu topraklarla ilgilenme hakkı da kaldırıldı.",
   kaynak:"TDV `libya`: \"1919’da Mısrâte’de kısa süre yaşayan Trablus Cumhuriyeti’ne katkıda bulunanları oldu\"",
   gun:"1919 (TDV gün vermez)",
