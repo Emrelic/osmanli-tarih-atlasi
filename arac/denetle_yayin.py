@@ -288,6 +288,41 @@ KAPI_ALANI_ZORUNLU = False
 SINAMA_KODU = "SINAMA"
 
 
+# ── AZ BELLEKLİ OKUMA (17 Aralık 2026, denetim/DENETLE-RAM-1217.md) ──────────
+# Ham harita çıktısı tek satırda 480 MB'tır; `read()` + Türkçe karakter = 1-2 GB dizgi, ve
+# bu kapı onu üç ayrı soruda baştan sona okuyordu (tepe 4,2 GB). Aşağıdaki iki okuyucu
+# dosyanın TAMAMINI okur (UTF-8 bozukluğu yine istisnadır) ama yalnız sorulan kısmı tutar.
+def _satir_baslari(yol, boy=1 << 16):
+    """Dosya metni; her satırın yalnız ilk `boy` karakteri (satır yapısı korunur)."""
+    cik, uz = [], 0
+    with open(yol, encoding="utf-8") as f:
+        for d in iter(lambda: f.read(1 << 20), ""):
+            for i, s in enumerate(d.split("\n")):
+                if i:
+                    cik.append("\n")
+                    uz = 0
+                if uz < boy:
+                    cik.append(s[:boy - uz])
+                uz += len(s)
+    return "".join(cik)
+
+
+def _iz_metinleri(yol):
+    """Dosyadaki bütün `window.URETIM_IZI = {...};` gövdeleri (JSON metni), sırayla."""
+    AD, cik, tampon = "window.URETIM_IZI", [], ""
+    tam = re.compile(r'window\.URETIM_IZI\s*=\s*(\{.*?\})\s*;', re.S)
+    with open(yol, encoding="utf-8") as f:
+        for d in iter(lambda: f.read(1 << 20), ""):
+            tampon += d
+            son = 0
+            for m in tam.finditer(tampon):
+                cik.append(m.group(1))
+                son = m.end()
+            k = tampon.find(AD, son)          # başlamış ama bitmemiş iz ⇒ oradan tut
+            tampon = tampon[k if k >= 0 else max(son, len(tampon) - len(AD)):]
+    return cik
+
+
 def kapi_damgasi():
     """{"sinama": [...], "kapisiz": [...], "kosu": [...], "okunamadi": [...]} —
     `data/*.js` içindeki HER `URETIM_IZI`den motor ürünü olanların `kapi.kod`u.
@@ -305,15 +340,13 @@ def kapi_damgasi():
     for tam in sorted(glob.glob(os.path.join(KOK, "data", "*.js"))):
         yol = os.path.relpath(tam, KOK).replace(os.sep, "/")
         try:
-            metin = open(tam, encoding="utf-8").read()
+            izler = _iz_metinleri(tam)
         except (OSError, UnicodeDecodeError):
             out["okunamadi"].append(yol)
             continue
-        if "window.URETIM_IZI" not in metin:
-            continue
-        for m in re.finditer(r'window\.URETIM_IZI\s*=\s*(\{.*?\})\s*;', metin, re.S):
+        for iz_metni in izler:
             try:
-                iz = json.loads(m.group(1))
+                iz = json.loads(iz_metni)
             except ValueError:
                 out["okunamadi"].append(yol)
                 continue
@@ -368,13 +401,12 @@ def iz_kapsami():
         if not os.path.exists(tam):
             yok.append(yol)
             continue
-        metin = open(tam, encoding="utf-8").read()
-        m = re.search(r'window\.URETIM_IZI\s*=\s*(\{.*?\})\s*;', metin, re.S)
-        if not m:
+        izler = _iz_metinleri(tam)
+        if not izler:
             izsiz.append((yol, uretici))
             continue
         try:
-            iz = json.loads(m.group(1))
+            iz = json.loads(izler[0])
             kayitli = iz.get("girdi") or {}
         except ValueError:
             izsiz.append((yol, uretici + " — iz VAR ama AYRIŞTIRILAMADI"))
@@ -813,7 +845,7 @@ def cizilmiyor_mu():
     for yol in sorted(_g.glob(os.path.join(KOK, "data", "*.js"))):
         dosya = "data/" + os.path.basename(yol)
         try:
-            metin = open(yol, encoding="utf-8").read()
+            metin = _satir_baslari(yol)
         except Exception:
             continue
         yukleniyor_dosya = os.path.basename(yol) in html
