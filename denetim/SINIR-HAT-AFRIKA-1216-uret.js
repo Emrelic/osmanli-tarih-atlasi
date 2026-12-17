@@ -98,6 +98,18 @@ function dus(f, t, araliklar) {
 }
 
 const TANIM = fs.readdirSync(__dirname).filter(f => /^SINIR-HAT-AFRIKA-1216-tanim\d+\.js$/.test(f)).sort();
+// SIRA DENETIMI (post-it #250): sol_taraf ne[] sirasindan okunur; donem'deki devlet sirasi ne[0],ne[1] ile
+// ayni olmali. Bir devlet butun tanimlarda ayni NE koduna dusmuyorsa bir tanim ters yazilmistir -> DUR.
+const KOD = {};
+const BIRLIK = ['fransiz-bati-afrika', 'fransiz-ekvator-afrikasi'];   // birden cok ulkeyi kapsar, sinanmaz
+for (const tf of TANIM) for (const h of require(path.join(__dirname, tf))) if (h.ibs)
+  for (const d of h.donem) [0, 1].forEach(i => {
+    if (BIRLIK.includes(d[i])) return;
+    const k = h.ne[i].split('+'), once = KOD[d[i]];
+    const ortak = once ? once.filter(c => k.includes(c)) : k;
+    if (!ortak.length) throw new Error('TARAF SIRASI TERS: ' + h.ad + ' / ' + d[i] + ' beklenen ' + once + ', tanimda ' + k);
+    KOD[d[i]] = ortak;
+  });
 const kayitlar = [], idler = new Set(), rapor = [], okunmadi = [];
 for (const tf of TANIM) for (const h of require(path.join(__dirname, tf))) {
   if (!h.ibs) { okunmadi.push([h.ad, h.ne.join('/'), h.donem.map(d => d[0] + '-' + d[1]).join(' '), 'kaynak bu turda okunmadi (IBS calismasi bulunamadi)'].join('\t')); continue; }
