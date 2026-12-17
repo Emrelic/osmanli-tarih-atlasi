@@ -129,6 +129,10 @@ DENIZ_ESIK_KM2 = float(os.environ.get("MOTOR_DOLGU_DENIZ_ESIK_KM2", "100000"))
 DENIZ_KURALI = os.environ.get("MOTOR_DOLGU_DENIZ", "1") != "0"
 # Koridor kuralı (c): derinlik <= ağız genişliği; varsayılan AÇIK.
 KORIDOR_KURALI = os.environ.get("MOTOR_DOLGU_KORIDOR", "1") != "0"
+# Deniz kuralının (e) KENDİ yarıçapı — her tarihte (post-it #226, Emre 17 Aralık 2026: "a"). `YARICAP_KM`
+# (201 km) ile iki deniz arasındaki 403 km'den dar kara, yarımadaya değen devlete yazılıyordu; 50 km ile yalnız
+# 100 km'den dar şerit kapanır. Gövdeler arası kapanış `YARICAP_KM`de kalır.
+DENIZ_YARICAP_KM = float(os.environ.get("MOTOR_DOLGU_DENIZ_YARICAP_KM", "50"))
 # Bundan küçük parça yazılmaz — ekranda görünmez, dosyayı şişirir.
 ESIK_KM2 = float(os.environ.get("MOTOR_DOLGU_ESIK_KM2", "200"))
 # Kapanış hesabı ÖNCESİ gövdeyi kabalaştırma toleransı (derece). ~0,05° ≈ 5 km:
@@ -273,7 +277,7 @@ KURAL_SURUM = "dolgu-kural-5"      # 1130 (DOLGU-PAYLASIM-1130): hücre başına
 #                                    değişmedi (aynı dolgu), anahtarın KAPSAMI ve parça SIRASI değişti.
 _KURAL = {"yaricap_km": YARICAP_KM, "esik_km2": ESIK_KM2,
           "ufuk_gun": UFUK_GUN, "deniz": DENIZ_KURALI,
-          "deniz_esik_km2": DENIZ_ESIK_KM2, "koridor": KORIDOR_KURALI,
+          "deniz_esik_km2": DENIZ_ESIK_KM2, "deniz_yaricap_km": DENIZ_YARICAP_KM, "koridor": KORIDOR_KURALI,
           "kaba_tol": KABA_TOL, "sade_tol": SADE_TOL, "temas": TEMAS,
           "paylasim_adim_km": PAYLASIM_ADIM_KM,
           "paylasim_nokta_tavan": PAYLASIM_NOKTA_TAVAN,
@@ -514,7 +518,7 @@ def _talep(g, kara_hazir, kara, r_km):
         # (gövde ∪ yakın deniz) üzerinde alınır (bkz. _deniz_kapanisi).
         try:
             kap = _temiz(unary_union([kap, _deniz_kapanisi(
-                g, kaba, kara_hazir, r)]))
+                g, kaba, kara_hazir, min(r, _derece(DENIZ_YARICAP_KM, g.centroid.y)))]))
         except Exception:
             _yut("kapanis:deniz_kapanisi (eklenmedi)")
     if kap.is_empty:
@@ -543,7 +547,7 @@ def _talep(g, kara_hazir, kara, r_km):
 # dosyanın başında, `_ONB_TUZ` ile birlikte kurulur.
 _TALEP_TUZ = json.dumps({
     "surum": "talep-1", "kaynak": _TALEP_KAYNAK,
-    "kural": {"deniz": DENIZ_KURALI, "deniz_esik_km2": DENIZ_ESIK_KM2,
+    "kural": {"deniz": DENIZ_KURALI, "deniz_esik_km2": DENIZ_ESIK_KM2, "deniz_yaricap_km": DENIZ_YARICAP_KM,
               "kaba_tol": KABA_TOL, "temas": TEMAS},
 }, sort_keys=True, ensure_ascii=False)
 _ONB_TALEP = _mob.Onbellek(_ONB_YOL, _TALEP_TUZ, acik=_ONB_ACIK)
