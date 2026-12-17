@@ -411,10 +411,6 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   d:"İspanyol kuvvetleri Tilimsan'ı yirmi gün boyunca yağmaladı ve halka büyük işkenceler uyguladı — hanedanın son on yılının en yıkıcı olayı.",
   kaynak:"TDV `tilimsan`: \"Yirmi gün boyunca şehri yağmalayan İspanyollar halka büyük işkenceler uyguladılar\" (1543)" },
 
-{ taraflar: ["osmanli"], kimlik:"m-011255", t:"1554-01-01", b:"Sâlih Reis Tilimsan'ı kesin olarak fethetti, hanedan sona erdi", tur:"son", onem:5, dunya:3, kapsam:"dis", yer_id:"Tilimsan",
-  etiket:["askeri","hanedan","konu-askeri","konu-siyasi","konu-hanedan"],
-  d:"Osmanlı beylerbeyi Sâlih Reis, Tilimsan'ı kesin biçimde ele geçirerek üç asırlık Zeyyânî hanedanına son verdi; şehir Cezayir Ocaklığı'na bağlandı.",
-  kaynak:"TDV `tilimsan`: Sâlih Reis kumandasında kesin biçimde ele geçirildi (1553)" },
 
 // ══════════════════════════════════════════════════════════════════
 // V. TRABLUSGARP OCAĞI (KARAMANLI HANEDANI, 1551-1911)
@@ -470,10 +466,6 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   d:"İtalyan kuvvetleri Bingazi'yi işgal ederek Trablusgarp vilayetinin ikinci büyük limanını da ele geçirdi.",
   kaynak:"TDV `trablusgarp-savasi`: Bingazi işgali (21 Ekim 1911)" },
 
-{ taraflar: ["osmanli"], kimlik:"m-016819", t:"1911-12-01", b:"Enver Bey direniş karargâhını üstlendi", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"",
-  etiket:["askeri","konu-askeri"],
-  d:"Gönüllü subay olarak Kuzey Afrika'ya geçen Enver Bey (sonraki Enver Paşa), yerel Arap ve Berberî direnişçilerle birlikte Bingazi-Derne hattında karargâh kurup düzenli bir direniş örgütledi.",
-  kaynak:"TDV `trablusgarp-savasi`: 1 Aralık 1911 Enver Bey'in karargâhı üstlenmesi", kapsam_genis:true },
 
 { taraflar: ["osmanli", "italya"], kimlik:"m-016853", t:"1912-10-18", b:"Uşi Antlaşması — Osmanlı hâkimiyeti resmen sona erdi", tur:"son", onem:5, dunya:3, kapsam:"dis", yer_id:"Trablus",
   etiket:["diplomasi","toprak-kayip","konu-askeri","konu-siyasi","konu-diplomasi"],

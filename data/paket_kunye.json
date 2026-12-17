@@ -369,8 +369,8 @@
     },
     {
      "yol": "data/kronoloji_sinir_once1281_geriye.js",
-     "sha": "973c80e1ce0a8655",
-     "bayt": 482113
+     "sha": "4b6eff59b9a233ed",
+     "bayt": 480161
     },
     {
      "yol": "data/kronoloji_sinir_once1281_zincir_bati.js",
@@ -498,7 +498,7 @@
      "bayt": 20856
     }
    ],
-   "bayt": 3768494
+   "bayt": 3766608
   },
   {
    "paket": "data/paket_10.js",
@@ -577,8 +577,8 @@
     },
     {
      "yol": "data/kronoloji_balkan.js",
-     "sha": "1a072f440966df7d",
-     "bayt": 153996
+     "sha": "ae022f63052719b6",
+     "bayt": 146361
     },
     {
      "yol": "data/kronoloji_dogu_afrika.js",
@@ -612,8 +612,8 @@
     },
     {
      "yol": "data/kronoloji_kuzeyafrika.js",
-     "sha": "a6b26151206d2bc0",
-     "bayt": 53203
+     "sha": "f74b4bfc0655790c",
+     "bayt": 52152
     },
     {
      "yol": "data/olaylar_2s_0918.js",
@@ -672,8 +672,8 @@
     },
     {
      "yol": "data/kronoloji_orta_asya.js",
-     "sha": "f5024a487d8f6f67",
-     "bayt": 198739
+     "sha": "8a6ad153c099ad36",
+     "bayt": 197991
     },
     {
      "yol": "data/kronoloji_rodos_sovalyeleri.js",
@@ -701,7 +701,7 @@
      "bayt": 173288
     }
    ],
-   "bayt": 2004954
+   "bayt": 1995620
   },
   {
    "paket": "data/paket_13.js",

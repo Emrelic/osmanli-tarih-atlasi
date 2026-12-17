@@ -150,10 +150,6 @@ window.KRONOLOJI_BALKAN = [
   d:"Crnojevići'nin direnişi kırıldıktan sonra Zeta, ayrı bir sancak olarak değil, İşkodra Sancağı'nın bir parçası olarak Osmanlı idaresine katıldı.",
   kaynak:"TDV `karadag`: 'Fakat bu durum direnme güçlerini kaybetmeleriyle sona erdi. Burası İşkodra sancağının bir parçası haline getirildi...'" },
 
-{ taraflar: ["osmanli"], kimlik:"m-010555", t:"1514-01-01", b:"İskender Bey yönetiminde Karadağ ayrı bir sancak olarak kuruldu — Zeta'nın sonu", tur:"son",
-  onem:5, dunya:2, kapsam:"dis", etiket:["kurulus","idari","konu-siyasi","konu-idari"], yer_id:"", kapsam_genis:true,
-  d:"Crnojevići soyundan gelen ve daha önce İstanbul'da İslam'a girip İskender adını almış olan Stanko Crnojević, Zeta'dan daha küçük bir alanı kapsayan Karadağ Sancağı'nın ilk sancakbeyi oldu. Böylece hem Zeta'nın siyasi varlığı hem Crnojević hanedanının bağımsız hükümdarlığı sona erdi.",
-  kaynak:"TDV `karadag`: '1514'te Crnojevići'nin soyundan gelen ve Osmanlı eğitimi almış olan İskender Bey'in idaresinde Zeta'dan daha küçük olan Karadağ kesimi ayrı bir sancak şeklinde teşkil edildi.'" },
 
 // ═══════════════════════════════════════════════════════════════════
 // KARADAĞ / MONTENEGRO (1516-1918) — kronoloji 1528'den başlıyor,
@@ -443,35 +439,10 @@ window.KRONOLOJI_BALKAN = [
   d:"II. Murad, Macar-Leh Kralı Ulászló/Władysław önderliğindeki Haçlı ordusunu Varna önlerinde imha etti; kral savaş meydanında öldürüldü. Bu tarihte Bulgaristan'ın kendi devleti yoktur — savaş, Osmanlı'nın Balkanlar'daki Bulgar topraklarını içeren hâkimiyetinin kalıcılığını garanti etti. TDV maddesi bunu doğrudan 'Osmanlıların Bulgaristan'daki geleceğini garanti altına aldı' diye özetliyor.",
   kaynak:"TDV `varna`: Osmanlı zaferinin 'Osmanlıların Bulgaristan'daki geleceğini garanti altına aldığı' belirtiliyor." },
 
-{ taraflar: ["osmanli"], kimlik:"m-012920", t:"1688-09-01", b:"Chiprovtsi (Kiprovça) İsyanı — Katolik Bulgarların ayaklanması", gun:"Eylül 1688", tur:"isyan",
-  onem:3, dunya:2, kapsam:"ic", etiket:["sosyal","isyan","din","konu-isyan","konu-din","konu-sosyal"],
-  yer_id:"", kapsam_genis:true,
-  d:"Kuzeybatı Bulgaristan'daki Katolik maden işçisi topluluğu Chiprovtsi merkezli olarak, Habsburg'un Belgrad'ı ele geçirmesinin (1688) yarattığı umutla Osmanlı'ya karşı ayaklandı; isyan hızla bastırıldı, kasaba yakıldı ve halkının önemli bölümü Eflak ve Habsburg topraklarına göç etti. Bu dönemde ayrı bir Bulgar devleti yoktur; isyan Bulgar halkının Osmanlı idaresine karşı direncinin nadir örneklerinden biridir.", ic_not_d:"Gün kesin değil, ay YYYY-09-01 olarak işaretlendi.",
-  kaynak:"Bozhidar Dimitrov, The Bulgarians in 1688: The Chiprovtsi Uprising and Its Repercussions (Sofia Press 1988), archive.org/details/BulgariansIn1688ChiprovtsiUprisingAndItsRepercussionsInTheBalkans (tam metin okundu) — okunan: 1688 (yıl) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
-{ taraflar: ["osmanli"], kimlik:"m-013731", t:"1762-01-01", b:"Paisiy Hilendarski 'Slav-Bulgar Tarihi'ni yazdı — millî uyanışın başlangıcı", tur:"siyaset",
-  onem:4, dunya:2, kapsam:"ic", etiket:["kultur","sosyal","konu-siyasi","konu-kultur","konu-sosyal"],
-  yer_id:"", kapsam_genis:true,
-  d:"Athos'taki Hilandar Manastırı keşişi Paisiy, 'İstoriya Slavyanobolgarskaya' adlı eserinde Bulgar halkına kendi tarihini ve dilini hatırlatarak Yunan kültürel asimilasyonuna karşı millî bilinci uyandırdı; bu eser modern Bulgar Millî Uyanışı'nın (Bılgarsko vızrazhdane) sembolik başlangıcı sayılır.", ic_not_d:"Gün belirtilmiyor, YYYY-01-01.",
-  kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/bulgaria_(Enciclopedia-Italiana)/) — okunan: 1762 (yıl; Paisij 'Istorija slavenobălgarskaja') [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
-{ taraflar: ["osmanli"], kimlik:"m-015210",yer_id:"Gabrovo",  t:"1835-01-02", b:"Aprilov Mektebi (Gabrovo) açıldı — ilk modern Bulgar okulu", tur:"siyaset",
-  onem:3, dunya:1, kapsam:"ic", etiket:["bilim","sosyal","islahat","konu-siyasi","konu-bilim","konu-egitim","konu-islahat","konu-sosyal"],
-  yer_id:"", kapsam_genis:true,
-  d:"Tüccar Vasil Aprilov'un girişimiyle Gabrovo'da açılan bu okul, Bulgar dilinde ve Batı tarzı müfredatla eğitim veren ilk modern Bulgar okuludur; Millî Uyanış döneminin eğitim seferberliğinin başlangıç noktası kabul edilir ve model kısa sürede diğer Bulgar kasabalarına yayıldı.",
-  kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/bulgaria_(Enciclopedia-Italiana)/) — okunan: 1835 (yıl; Aprilov Gabrovo'da ilk Bulgar okulu) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
-{ taraflar: ["osmanli"], kimlik:"m-015691", t:"1860-04-03", b:"Bulgar-Rum kilise ayrılığı fiilen başladı", tur:"din",
-  onem:4, dunya:2, kapsam:"ic", etiket:["din","sosyal","konu-din","konu-sosyal"],
-  yer_id:"İstanbul",
-  d:"Paskalya günü İstanbul'daki Bulgar kilisesinde papaz İlarion Makariopolski, âyin sırasında Rum Patriği'nin adını anmayı reddederek Bulgar cemaatinin Fener Rum Patrikhânesi'nden fiilen ayrılışını başlattı; bu hareket on yıl sonra Eksarhlık fermanıyla resmîleşecektir.",
-  kaynak:"Mercia MacDermott, A History of Bulgaria 1393-1885 (1962), archive.org/details/historyofbulgari0000merc (içindekiler okundu: 'Easter Day, 1860'); Church and the Eastern Empire (1888): 'In 1860 an agitation commenced on the part of the Bulgarian church' — okunan: 1860 (Paskalya günü, gün yazılmadı) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
-{ taraflar: ["osmanli"], kimlik:"m-015815", t:"1864-10-01", b:"Midhat Paşa Tuna Vilâyeti valisi oldu — reform dönemi başladı", tur:"siyaset",
-  onem:4, dunya:2, kapsam:"dis", etiket:["idari","ekonomi","islahat","konu-siyasi","konu-idari","konu-ekonomi","konu-islahat"],
-  yer_id:"Rusçuk",
-  d:"Silistre, Vidin ve Niş eyaletlerinin birleştirilmesiyle bugünkü Bulgaristan'ın büyük bölümünü kapsayan Tuna Vilâyeti kuruldu; merkezi Rusçuk olan bu vilâyette vali Midhat Paşa yol yapımı, tarım kredisi sandıkları (sonradan Ziraat Bankası) ve Osmanlı'nın ilk vilâyet gazetesi 'Tuna'yı (Mart 1865, Türkçe-Bulgarca) hayata geçirdi. Bu vilâyet modeli, Bulgaristan Prensliği'nin 1878'de devraldığı idari altyapının temelini oluşturdu.",
-  kaynak:"TDV `midhat-pasa`: Ekim 1864'te Tuna vilâyetine ... vali tayin edildi ... Mart 1865'te Türkçe ve Bulgarca Tuna gazetesi yayımlanmaya başladı." },
 
 { taraflar: ["osmanli"], kimlik:"m-015947", t:"1870-03-11", b:"Bulgar Eksarhlığı kuruldu — Bulgar kilisesi bağımsızlığını kazandı", tur:"din",
   onem:5, dunya:3, kapsam:"dis", etiket:["din","sosyal","siyaset","konu-siyasi","konu-din","konu-sosyal"],
@@ -479,17 +450,7 @@ window.KRONOLOJI_BALKAN = [
   d:"Sultan II. Abdülaziz'in fermanıyla Fener Rum Patrikhânesi'nden bağımsız bir Bulgar Ortodoks Eksarhlığı kuruldu; bu kurumsal ayrılık, sonraki sekiz yıl içinde siyasi bağımsızlık talebinin kültürel-dinî zeminini hazırladı ve Balkan milliyetçiliğinde bir dönüm noktası oldu. Osmanlı yönetimi Rusya'yı dengelemek amacıyla bu adımı destekledi.",
   kaynak:"TDV `bulgaristan`: 'Ancak Gülhane Hatt-ı Hümâyunu’ndan da faydalanarak önce bir Bulgar papaz evi, 11 Mart 1870 tarihinde de müstakil Bulgar kilisesi kuruldu.'" },
 
-{ taraflar: ["osmanli"], kimlik:"m-016028", t:"1873-02-18", b:"Vasil Levski Sofya'da idam edildi", tur:"isyan",
-  onem:4, dunya:2, kapsam:"ic", etiket:["sosyal","siyaset","konu-siyasi","konu-kisiler","konu-isyan","konu-sosyal"],
-  yer_id:"Sofya",
-  d:"Bulgar İç Devrimci Örgütü'nün kurucusu ve millî kahraman Vasil Levski, örgüt ağı Osmanlı yetkililerince çökertildikten sonra yakalanıp Sofya'da idam edildi; ölümü, üç yıl sonra patlak verecek Nisan İsyanı'nın manevi mirası oldu ve modern Bulgaristan'da en çok anılan millî figür hâline geldi.",
-  kaynak:"'Relics of the Bulgarian National Epic' (archive.org/details/RelicsOfTheBulgarianNationalEpic): 'February 6/18, 1873 ... hanged in Sofia'; 'Bulgaria: 13 Centuries of Existence' (Sofia Press): 'February 6 (19) 1873'; 'Bulgaria's Past' (archive.org/details/BulgariasPastShortHistory): 'On the 19th February, 1873, Levski was hanged' — okunan: 1873-02-18 (6/18) veya 19 [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
-{ taraflar: ["osmanli"], kimlik:"m-016090", t:"1876-05-02", b:"Nisan İsyanı — Batak katliamı ve Avrupa kamuoyunun tepkisi", tur:"isyan",
-  onem:5, dunya:4, kapsam:"ic", etiket:["sosyal","siyaset","konu-siyasi","konu-isyan","konu-sosyal"],
-  yer_id:"", kapsam_genis:true,
-  d:"Bulgar İç Devrimci Örgütü'nün örgütlediği ayaklanma özellikle Filibe vilâyeti kırsalında patlak verdi; Türk köyleri yakıldı, isyan yaklaşık 18.000 kişilik bir kuvvetle bastırılırken Batak kasabasında sivillerin katledilmesi Avrupa basınında büyük yankı uyandırdı ('Bulgarian Horrors'). Bu tepki, bir yıl sonra Rusya'nın savaş ilanının uluslararası zeminini hazırladı. Gün Julian takvimine göre 20 Nisan'dır, Gregoryen'e çevrildi.",
-  kaynak:"TDV `bulgaristan`: 'Nisan 1876'da büyük bir isyanın çıkmasına sebep oldu ... 18.000 kişilik bir askerî kuvvet gönderilerek isyan bastırıldı.' Gün: akademik (Crampton, 2005)." },
 
 { kimlik:"m-016119", taraflar:["rusya"], t:"1877-04-24", b:"93 Harbi başladı — Rusya Osmanlı'ya savaş ilan etti", tur:"savas",
   onem:5, dunya:5, kapsam:"dis", etiket:["askeri","siyaset","konu-askeri","konu-siyasi"],

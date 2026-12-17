@@ -85,24 +85,9 @@ kunye-yok-ya-da-belirsiz	1726-01-01	Muhammed b. Suûd Dir'iye'de bağımsız emi
 kunye-yok-ya-da-belirsiz	1097-01-01	Haçlılar Elbistan'ı ele geçirip yönetimini bir şövalyeye verdi	data/olaylar_ortacag_bekleyen_acik.js	Hacli seferi ordusu icin o tarihte kunye yok
 kunye-yok-ya-da-belirsiz	0862-01-01	Varegler Rurik önderliğinde Novgorod'a çağrıldı: Rurik hanedanının başlangıcı	data/olaylar_ortacag_italya_dogu_avrupa.js	862 Rurik/Novgorod icin kunye yok (novgorod 1136, kiev-rusu 882)
 kunye-yok-ya-da-belirsiz	1098-01-01	Bohemund Antakya kuşatmasında yardım eden Cenovalılara geniş ticaret ayrıcalıkları verdi	data/olaylar_ortacag_italya_dogu_avrupa.js	Antakya Prinkepsligi 1098-06-03, Cenova 1099 basliyor (madde 1098-01-01)
-osmanli-ama-ana-listede-degil	1547-01-01	Osmanlı, Lahsa'yı Basra beylerbeyiliğine bağladı	data/kronoloji_arabistan.js	yalnız osmanli, ama madde ana listede (OLAYLAR) değil
-osmanli-ama-ana-listede-degil	1553-01-01	Lahsa beylerbeyiliğe yükseltildi	data/kronoloji_arabistan.js	yalnız osmanli, ama madde ana listede (OLAYLAR) değil
-osmanli-ama-ana-listede-degil	1514-01-01	İskender Bey yönetiminde Karadağ ayrı bir sancak olarak kuruldu — Zeta'nın sonu	data/kronoloji_balkan.js	yalnız osmanli, ama madde ana listede (OLAYLAR) değil
-osmanli-ama-ana-listede-degil	1688-09-01	Chiprovtsi (Kiprovça) İsyanı — Katolik Bulgarların ayaklanması	data/kronoloji_balkan.js	yalnız osmanli, ama madde ana listede (OLAYLAR) değil
-osmanli-ama-ana-listede-degil	1762-01-01	Paisiy Hilendarski 'Slav-Bulgar Tarihi'ni yazdı — millî uyanışın başlangıcı	data/kronoloji_balkan.js	yalnız osmanli, ama madde ana listede (OLAYLAR) değil
-osmanli-ama-ana-listede-degil	1835-01-02	Aprilov Mektebi (Gabrovo) açıldı — ilk modern Bulgar okulu	data/kronoloji_balkan.js	yalnız osmanli, ama madde ana listede (OLAYLAR) değil
-osmanli-ama-ana-listede-degil	1860-04-03	Bulgar-Rum kilise ayrılığı fiilen başladı	data/kronoloji_balkan.js	yalnız osmanli, ama madde ana listede (OLAYLAR) değil
-osmanli-ama-ana-listede-degil	1864-10-01	Midhat Paşa Tuna Vilâyeti valisi oldu — reform dönemi başladı	data/kronoloji_balkan.js	yalnız osmanli, ama madde ana listede (OLAYLAR) değil
-osmanli-ama-ana-listede-degil	1870-03-11	Bulgar Eksarhlığı kuruldu — Bulgar kilisesi bağımsızlığını kazandı	data/kronoloji_balkan.js	yalnız osmanli, ama madde ana listede (OLAYLAR) değil
-osmanli-ama-ana-listede-degil	1873-02-18	Vasil Levski Sofya'da idam edildi	data/kronoloji_balkan.js	yalnız osmanli, ama madde ana listede (OLAYLAR) değil
-osmanli-ama-ana-listede-degil	1876-05-02	Nisan İsyanı — Batak katliamı ve Avrupa kamuoyunun tepkisi	data/kronoloji_balkan.js	yalnız osmanli, ama madde ana listede (OLAYLAR) değil
-osmanli-ama-ana-listede-degil	1554-01-01	Sâlih Reis Tilimsan'ı kesin olarak fethetti, hanedan sona erdi	data/kronoloji_kuzeyafrika.js	yalnız osmanli, ama madde ana listede (OLAYLAR) değil
-osmanli-ama-ana-listede-degil	1911-12-01	Enver Bey direniş karargâhını üstlendi	data/kronoloji_kuzeyafrika.js	yalnız osmanli, ama madde ana listede (OLAYLAR) değil
-osmanli-ama-ana-listede-degil	1580-01-01	Seyfi Çelebi Kırgızları Osmanlı okuruna tanıttı	data/kronoloji_orta_asya.js	yalnız osmanli, ama madde ana listede (OLAYLAR) değil
-osmanli-ama-ana-listede-degil	1481-01-01	Sart: Osmanlı Devleti hâkimiyetine girdi — «Alaşehir kazası Fâtih devrinde idarî bakımdan İnegöl (bugünkü Sarıgöl) ve Sart…»	data/kronoloji_sinir_once1281_geriye.js	yalnız osmanli, ama madde ana listede (OLAYLAR) değil
-osmanli-ama-ana-listede-degil	1850-01-01	Şeyzer: Osmanlı hâkimiyeti sona erdi — «Yavuz Sultan Selim’in Suriye’yi fethi üzerine Osmanlı topraklarına katılan bölgenin idarî…»	data/kronoloji_sinir_once1281_geriye.js	yalnız osmanli, ama madde ana listede (OLAYLAR) değil
-osmanli-ama-ana-listede-degil	1394-02-01	Salona (Amfissa) Osmanlı eline geçti	data/kronoloji_sinir_postit187.js	yalnız osmanli, ama madde ana listede (OLAYLAR) değil
-osmanli-ama-ana-listede-degil	1414-06-20	Bodonitsa kalesi Osmanlı eline geçti	data/kronoloji_sinir_postit187.js	yalnız osmanli, ama madde ana listede (OLAYLAR) değil
+ana-listede-esi-var	1547-01-01	Osmanlı, Lahsa'yı Basra beylerbeyiliğine bağladı	data/kronoloji_arabistan.js	yalnız osmanli, ama madde ana listede (OLAYLAR) değil
+ana-listede-esi-var	1553-01-01	Lahsa beylerbeyiliğe yükseltildi	data/kronoloji_arabistan.js	yalnız osmanli, ama madde ana listede (OLAYLAR) değil
+ana-listede-esi-var	1870-03-11	Bulgar Eksarhlığı kuruldu — Bulgar kilisesi bağımsızlığını kazandı	data/kronoloji_balkan.js	yalnız osmanli, ama madde ana listede (OLAYLAR) değil
 sahipsiz-aralik-maddesi	-0279-01-01	Pasargad: sahipsiz aralık dönemi sona erer	data/olaylar_arkeoloji_zincir.js	sahipsiz aralik maddesi (Pasargad, MO 279); devlet belirsiz
 sahipsiz-aralik-maddesi	-0320-01-01	Patna (Azîmâbâd): sahipsiz aralık dönemi başlar	data/olaylar_arkeoloji_zincir.js	sahipsiz aralik maddesi (Patna)
 sahipsiz-aralik-maddesi	-0699-01-01	Hemedan: sahipsiz aralık dönemi başlar	data/olaylar_arkeoloji_zincir.js	sahipsiz aralik maddesi (Hemedan)

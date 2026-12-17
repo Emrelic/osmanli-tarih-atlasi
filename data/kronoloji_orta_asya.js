@@ -954,11 +954,6 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"1217'de Moğollara karşı direnmeye kalkışan Kırgızlar, ertesi yıl Cengiz Han'ın oğlu Cuci tarafından yenilgiye uğratılıp tekrar imparatorluğa bağlandılar. Bu tarihten sonra Kırgızlar uzun süre Kalmuk ve Kazak hâkimiyeti altında, göçebe hayat tarzı içinde tecrit edilmiş biçimde yaşadı.",
   kaynak:"kirgizlar (TDV)", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Çift teyit (yıl): UNESCO V 'When they rose against him in 1218 their rebellion was put down by troops headed by Jöchi, the eldest son of Chinggis Khan'. Gün yok, 1218-01-01 yıl-hassasiyeti. [k2: Adle, C.; Habib, I. (ed.), History of Civilizations of Central Asia, cilt V: Development in contrast: from the sixteenth to the mid-nineteenth century, UNESCO, Paris 2003 (ISBN 978-92-3-103876-1); tam metin okundu: https://archive.org/details/history-of-civilizations-of-central-asia-v.-5-kashmir-treasure]" },
 
-{ taraflar: ["osmanli"], kimlik:"m-011683", t:"1580-01-01", b:"Seyfi Çelebi Kırgızları Osmanlı okuruna tanıttı", tur:"kultur", onem:2, dunya:1, kapsam:"dis",
-  etiket:["kultur","edebiyat","sosyal","konu-kultur","konu-sosyal"],
-  yer_id:"Kaşgar",
-  d:"XVI. yüzyılın ikinci yarısına ait bir Osmanlı eserinde Kırgızların Kâşgar yakınında bulundukları, bağımsız olmadıkları, beylerine Kaşka dedikleri, sarp dağlarda yaşadıkları ve düşmanlarını asla kendi topraklarına sokmadıkları belirtilir. Bu kayıt, Kırgızlar hakkında Osmanlı dünyasına ulaşmış en erken doğrudan bilgidir.",
-  kaynak:"kirgizlar (TDV — Seyfi Çelebi, s. 86-87); tarih YAKLAŞIK, kaynak 'XVI. yüzyılın ikinci yarısı' diyor" },
 
 { kimlik:"m-012531", t:"1650-01-01", b:"Kırgızların İslâmlaşması tamamlandı", tur:"din", onem:3, dunya:1, kapsam:"ic",
   etiket:["din","sosyal","kultur","konu-din","konu-kultur","konu-sosyal"],
