@@ -789,7 +789,7 @@ window.DEVLETLER = [
     { kimlik:"m-023662", t:"1301-01-14", tur:"bolunme", b:"III. András'ın ölümüyle Árpád hanedanı sona erdi, seçimli krallık dönemi başladı" },
     { kimlik:"m-024172", t:"1387-03-31", tur:"hukumdar", b:"Luxemburglu Zsigmond (Sigismund) tahta çıktı" },
     { kimlik:"m-024250", t:"1396-09-25", tur:"savas", b:"Niğbolu Haçlı Seferi'ne öncülük etti" },
-    { kimlik:"m-024522", odak_yer:["Niş"], t:"1443-11-01", tur:"savas", b:"Osmanlı kuvvetlerinin Hunyadi karşısında bozguna uğradığı İzladi Derbendi muharebesi",  },
+    { kimlik:"m-024522", odak_yer:["Niş"], t:"1443-12-12", tur:"savas", b:"Osmanlı kuvvetlerinin Hunyadi karşısında bozguna uğradığı İzladi Derbendi muharebesi",  },
     { kimlik:"m-024604", t:"1456-07-22", tur:"savas", b:"Belgrad'ı savunarak II. Mehmed'i geri püskürttü" },
     { kimlik:"m-024614", t:"1458-01-24", tur:"hukumdar", b:"Hunyadi Mátyás (Corvinus) tahta çıktı, altın çağ başladı" },
     { kimlik:"m-024814", t:"1490-04-06", tur:"hukumdar", b:"Mátyás'ın ölümüyle Jagiellon hanedanı tahta geçti, merkezi otorite zayıfladı" },
@@ -1364,7 +1364,7 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-022936", odak_yer:["Sis"], t:"1199-01-06", tur:"kurulus", b:"Levon (I/II), Tarsus Katedrali'nde Kutsal Roma İmparatoru VI. Heinrich'in gönderdiği tacı giyip Kilikya Ermeni Krallığı'nın ilk kralı oldu; papalık temsilcisi tarafından kutsandı (Bournoutian 2006, s.32)" },
     { kimlik:"m-023252", odak_yer:["Karakurum"], t:"1247-01-01", tur:"ittifak", b:"Kral Hetum I, kardeşi Sempad'ı Karakurum'a gönderip Möngke Han'ın kardeşiyle Memlüklere karşı ittifak kurdu — Moğol İmparatorluğu ile resmî ittifakın başlangıcı (Bournoutian 2006, s.45)" },
-    { kimlik:"m-023317", odak_yer:["Sis"], t:"1260-01-01", tur:"toprak-kayip", b:"İlhanlı Moğolları Memlüklere yenilip Persia'ya çekilince, Memlükler Kilikya'ya saldırıp ülkeyi tahrip etti — Memlük saldırılarının fiilî başlangıcı (Bournoutian 2006, s.45)" },
+    { kimlik:"m-023317", odak_yer:["Sis"], t:"1266-01-01", tur:"toprak-kayip", b:"İlhanlı Moğolları Memlüklere yenilip Persia'ya çekilince, Memlükler Kilikya'ya saldırıp ülkeyi tahrip etti — Memlük saldırılarının fiilî başlangıcı (Bournoutian 2006, s.45)",  },
     { kimlik:"m-023381", odak_yer:["Sis"], t:"1269-01-01", tur:"vassal", b:"Hetum I tahttan çekilip yerini oğlu II. Levon'a bıraktı; II. Levon büyük yıllık haraç ödemek zorunda kalıp krallık fiilen Memlük vassalı oldu (Bournoutian 2006, s.45)" },
     { kimlik:"m-024090", odak_yer:["Sis"], t:"1375-04-14", tur:"son", b:"Memlûk fethiyle krallık sona erdi" }
   ]
@@ -1448,7 +1448,7 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-024937", odak_yer:["Fas"], t:"1511-01-01", tur:"kurulus", b:"Muhammed, elli kadar kabile reisinden Sûs bölgesinin cihad emîri olarak biat aldı (916)" },
     { kimlik:"m-025210", odak_yer:["Fas"], t:"1549-01-01", tur:"toprak-kazanc", b:"Fas şehrine girip Vattâsî hâkimiyetine son verdi (956)" },
-    { kimlik:"m-025415", odak_yer:["Fas"], t:"1591-04-13", tur:"toprak-kazanc", b:"Ahmed el-Mansûr'un ordusu Tondibi zaferiyle Songhay İmparatorluğu'nu yıktı" },
+    { kimlik:"m-025415", odak_yer:["Fas"], t:"1591-03-13", tur:"toprak-kazanc", b:"Ahmed el-Mansûr'un ordusu Tondibi zaferiyle Songhay İmparatorluğu'nu yıktı",  },
     { kimlik:"m-025772", odak_yer:["Fas"], t:"1659-01-01", tur:"son", b:"İç çekişmeler sonucu son Sâdî sultanı öldürüldü, hanedan sona erdi (1069)" }
   ]
 },
@@ -1459,7 +1459,7 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-025215", odak_yer:["Fas"], t:"1549-01-31", tur:"kurulus", b:"Sâdî hanedanı, Vattâsîleri yenerek Fas ve Marakeş'i aldı", kaynak:"TDV: vattasiler: '(2 Muharrem 956 / 31 Ocak 1549)' — künye f: 1549-01-01 YIL kodlu kaldı" },
     { kimlik:"m-025369", odak_yer:["Fas"], t:"1578-08-04", tur:"savas", b:"Üç Kral Savaşı'nda Osmanlı destekli aday tahta çıktı, bağımsızlık korundu" },
-    { kimlik:"m-025416", odak_yer:["Timbuktu"], t:"1591-04-13", tur:"toprak-kazanc", b:"Tondibi zaferiyle Songhay İmparatorluğu'nu yıkıp Timbuktu'yu ele geçirdi" },
+    { kimlik:"m-025416", odak_yer:["Timbuktu"], t:"1591-03-13", tur:"toprak-kazanc", b:"Tondibi zaferiyle Songhay İmparatorluğu'nu yıkıp Timbuktu'yu ele geçirdi",  },
     { kimlik:"m-025793", odak_yer:["Reşîd"], t:"1664-08-02", tur:"hukumdar", kaynak:"TDV: mevlay-resid: '(9 Muharrem 1075 / 2 Ağustos 1664)'", b:"Mevlây Reşîd başa geçti; Alevî (Filalî) hanedanı fiilen iktidara geldi (şehirlerin tam ele geçirilişi onun döneminde, sonraki 20 yıl içinde tamamlandı)" },
     { kimlik:"m-025842", odak_yer:["Fas"], t:"1672-04-13", tur:"hukumdar", b:"Mevlây İsmâil tahta çıktı, merkezi otoriteyi güçlendirdi (1727'ye dek)", kaynak:"TDV: mevlay-ismail: '15 Zilhicce 1082 (13 Nisan 1672) tarihinde tamamlanan merasimde' (biat)" },
     { kimlik:"m-027466", odak_yer:["Fas"], t:"1844-08-14", tur:"savas", b:"Isly Savaşı'nda Fransa'ya yenildi" },
@@ -2201,7 +2201,7 @@ window.DEVLETLER = [
     { kimlik:"m-024262", odak_yer:["Delhi"], t:"1398-12-17", tur:"savas", b:"Delhi Sultanlığı'nı yenip şehri yağmaladı" },
     { kimlik:"m-024305", t:"1402-07-28", tur:"savas", b:"Ankara Savaşı'nda Yıldırım Bayezid'i yendi ve esir aldı", kaynak:"TDV İslâm Ansiklopedisi, Timur maddesi, https://islamansiklopedisi.org.tr/timur («27 Zilhicce 804 (28 Temmuz 1402) Cuma» genelde kabul görmüştür)" },
     { kimlik:"m-024333", odak_yer:["Semerkant"], t:"1405-02-18", tur:"hukumdar", b:"Timur öldü, imparatorluk oğulları arasında paylaşıldı", kaynak:"TDV İslâm Ansiklopedisi, Timur maddesi, https://islamansiklopedisi.org.tr/timur («17 Şâban 807'de (18 Şubat 1405) öldü»)" },
-    { kimlik:"m-024692", odak_yer:["Herat"], t:"1470-01-01", tur:"hukumdar", b:"Hüseyin Baykara, Herat'ta tahta çıktı" },
+    { kimlik:"m-024692", odak_yer:["Herat"], t:"1469-03-22", tur:"hukumdar", b:"Hüseyin Baykara, Herat'ta tahta çıktı",  },
     { kimlik:"m-024913", t:"1507-05-24", tur:"son", b:"Özbek Şeybânî Han Herat'ı aldı; Timurlu hâkimiyeti Orta Asya'da sona erdi (Hindistan'da Bâbür hanedanı olarak sürdü)" }
   ]
 },
@@ -6206,14 +6206,14 @@ window.DEVLETLER = [
   ]
 },
 { id:"songhay-imparatorlugu", ad:"Songhay İmparatorluğu", tur:"imparatorluk", bolge:"bati-afrika",
-  f:"1464-01-01", t:"1591-04-13", baskent:"Gao",
+  f:"1464-01-01", t:"1591-03-13", baskent:"Gao",
   ozet:"Sünnî Ali'nin Mali'nin mirasını devralıp genişlettiği, Askiya Muhammed döneminde Timbuktu'yu bir İslâm ilim merkezine dönüştüren Batı Afrika imparatorluğu; Fas Sâdî ordusunun ateşli silahlarla kazandığı Tondibi zaferiyle yıkıldı. TDV'de ayrıntılı madde yok; standart akademik kaynağa göre yazıldı.",
   kaynak:"EBSCO Research Starters, Songhai Empire, https://ebsco.com/research-starters/history/songhai-empire",
   
   kronoloji:[
     { kimlik:"m-024646", odak_yer:["Gao"], t:"1464-01-01", tur:"kurulus", b:"Sünnî Ali, Songhay'ı büyük bir imparatorluğa dönüştürmeye başladı" },
     { kimlik:"m-024822", odak_yer:["Timbuktu"], t:"1493-01-01", tur:"hukumdar", b:"Askiya Muhammed tahta çıkıp Timbuktu'yu ilim merkezi yaptı" },
-    { kimlik:"m-025417", odak_yer:["Gao"], t:"1591-04-13", tur:"son", b:"Tondibi Savaşı'nda Fas (Sâdî) ordusuna yenilip yıkıldı",  }
+    { kimlik:"m-025417", odak_yer:["Gao"], t:"1591-03-13", tur:"son", b:"Tondibi Savaşı'nda Fas (Sâdî) ordusuna yenilip yıkıldı",   }
   ,
     { kimlik:"m-024675", odak_yer:["Timbuktu"], t:"1468-01-01", tur:"toprak-kazanc", b:"Sünnî Ali, Tuareglerin elindeki Timbuktu'yu alarak imparatorluğa kattı", kaynak:"bulunamadı (TDV) — standart akademik kaynak, çevrimiçi ikincil kaynaklarla (Britannica 'Sonni Ali') doğrulandı." },
     { kimlik:"m-024709", odak_yer:["Cenne"], t:"1473-01-01", tur:"toprak-kazanc", b:"Sünnî Ali, yedi yıl süren kuşatmanın ardından Cenne'yi (Jenne) açlığa mahkûm ederek teslim aldı", kaynak:"bulunamadı (TDV) — standart akademik kaynak, çevrimiçi ikincil kaynaklarla doğrulandı." }
@@ -12740,7 +12740,7 @@ window.DEVLETLER = [
     { kimlik:"m-022251", odak_yer:["Nadia"], t:"1095-01-01", tur:"kurulus", b:"Vijayasena tahta çıktı ve Pâla topraklarının yıkıntısı üzerinde bütün Bengal'i kapsayan Sena imparatorluğunu kurdu", kaynak:"Britannica «Sena dynasty»" },
     { kimlik:"m-022665", odak_yer:["Nadia","Gaur"], t:"1159-01-01", tur:"hukumdar", b:"Ballalasena tahta çıktı (1159-1179); Gaur'u Pâlalardan alıp Nadia'yı da başkent yaptı.", kaynak:"en.wikipedia.org/wiki/Sena_dynasty atif dokumu (R.C. Majumdar, History of Ancient Bengal, 1971; S.N. Sen 1999); Britannica 'Sena dynasty' (britannica.com/topic/Sena-dynasty, arama alintisi)" },
     { kimlik:"m-022788", odak_yer:["Nadia"], t:"1179-01-01", tur:"hukumdar", b:"Lakşmanasena tahta çıktı (1179; Banglapedia c. 1178); Orissa'ya, muhtemelen Varanasi'ye kadar uzandı, Gaudeşvara unvanını aldı.", kaynak:"en.wikipedia.org/wiki/Sena_dynasty atif dokumu (R.C. Majumdar, History of Ancient Bengal, 1971; S.N. Sen 1999); Britannica 'Sena dynasty' (britannica.com/topic/Sena-dynasty, arama alintisi) ; en.banglapedia.org/index.php/Laksmanasena" },
-    { kimlik:"m-022962", odak_yer:["Nadia"], t:"1202-01-01", tur:"son", b:"Muhammed Bahtiyar Halacî Lakşmanasena'yı Nadia'dan çıkardı; Bengal'de siyasî güç Müslümanlara geçti", kaynak:"Britannica «Sena dynasty»" }
+    { kimlik:"m-022962", odak_yer:["Nadia"], t:"1204-01-01", tur:"son", b:"Muhammed Bahtiyar Halacî Lakşmanasena'yı Nadia'dan çıkardı; Bengal'de siyasî güç Müslümanlara geçti", kaynak:"Britannica «Sena dynasty»",  }
   ]
 ,
   
@@ -17127,7 +17127,7 @@ window.DEVLETLER = [
     { kimlik:"m-021912", odak_yer:["Melfi"], t:"1042-01-01", tur:"vassal", b:"Melfi'de Normanlar Guaimario'nun hâkimiyeti altında William'ı Apulia kontu ilan eder; Gisulfo babasıyla ortak hükümdar olur.", kaynak:"Britannica, Humphrey de Hauteville https://www.britannica.com/biography/Humphrey-de-Hauteville ; Treccani, Gisulfo II principe di Salerno https://www.treccani.it/enciclopedia/gisulfo-ii-principe-di-salerno/" },
     { kimlik:"m-021959", odak_yer:["Salerno"], t:"1052-06-03", tur:"hukumdar", b:"Guaimario bir suikastte öldürülür (tarih 'muhtemelen 3 Haziran'); Gisulfo II birkaç gün içinde Norman desteğiyle tahtı geri alır.", kaynak:"Treccani, Guaimario (Dizionario Biografico) https://www.treccani.it/enciclopedia/guaimario_(Dizionario-Biografico)/ ; Gisulfo II https://www.treccani.it/enciclopedia/gisulfo-ii-principe-di-salerno/" },
     { kimlik:"m-022003", odak_yer:["Salerno"], t:"1059-01-01", tur:"toprak-kayip", b:"Papa II. Nikolaus Roberto il Guiscardo'ya Apulia ve Calabria dükü unvanını verir; Guiscardo prensliğin topraklarını Gisulfo'dan koparmaya başlar.", kaynak:"Treccani, Salerno https://www.treccani.it/enciclopedia/salerno/ ; Britannica, Gisulph II https://www.britannica.com/biography/Gisulph-II" },
-    { kimlik:"m-022128", odak_yer:["Salerno"], t:"1076-01-01", tur:"son", b:"Robert Guiscard Salerno sehrini alir, Lombard prensi Gisulf II'yi cikarir (Aralik 1076).", kaynak:"Britannica 'Salerno', 'Robert Guiscard'" }
+    { kimlik:"m-022128", odak_yer:["Salerno"], t:"1076-12-13", tur:"son", b:"Robert Guiscard Salerno sehrini alir, Lombard prensi Gisulf II'yi cikarir (Aralik 1076).", kaynak:"Britannica 'Salerno', 'Robert Guiscard'",  }
   ] },
 { id:"benevento-papalik", ad:"Benevento Prensliği", tur:"prenslik", bolge:"italya", f:"1000-01-01", t:"1053-01-01", baskent:"Benevento", ozet:"Lombard prensliği; 1053'te Papa IX. Leo'ya devredildi, ardından Papalık eksklavı (mevcut 'papalik' kimliğiyle ilişkilendir). (f pencere; Vikipedi 1081'e dek papalık egemenliği der)", kaynak:"Catholic Encyclopedia 'Archdiocese of Benevento' (1047 Norman, 1053 Papalık)", kronoloji:[
     { kimlik:"m-021949", odak_yer:["Benevento"], t:"1051-01-01", tur:"vassal", b:"Papa IX. Leo Temmuz 1051'de Benevento'yu fiilen devralır; kuşatılan Beneventolular papalık otoritesine girer (gün kaynakta yok).", kaynak:"Catholic Encyclopedia, Pope Leo IX https://www.newadvent.org/cathen/09160c.htm" },
