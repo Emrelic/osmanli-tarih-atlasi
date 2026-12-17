@@ -1,7 +1,11 @@
-# LAB raporu — 17.12.2026 00:05 — LAB 16 ARALIK (emekli)
+# LAB raporu — 17.12.2026 21:00 — LAB 17 ARALIK (açılış; planda görev yok)
 ## Yapılan (dal + commit)
-K6/teyit-eksik/yeni dünya: ~100 ek okuma kartına çift teyit ic_not → lab-teyit2-1216-1..14 (-3 çakışıyor); çelişki satırları Ç-LAB-1216-61..115 → lab-teyit2-1216-defter; CIFT-YOK (147 kart) → lab-teyit2-1216-7; Güneydoğu Asya 4 ic_not → yeni-dunya-lab-1216-1; B5 notu → borc-lab-1216-1. Hepsi origin'de, main'e itilmedi, denetle koşmadı (RAM düşük).
+Yeni iş yapılmadı. Ölçüm: worktree yarım iş yok (6 worktree), stash 0, süren atlas süreci 0. Yerel dal lab-1004 temiz; origin/main'in 5908 commit gerisinde (main 736871f83).
 ## Yarım
--3r: P8 main'e girince lab-teyit2-1216-3'ü rebase edip -3r it (KASA yazacak). B3 (Hovannisian/Kazemzadeh ödünç, hassas), B6, B8, B1/B2/B7 (kaynak-okuma/ISTEK-LAB.tsv yazılmadı), Ç-LAB-1216-58..60 (SEA) yazılmadı.
-## Yapılacak / Emre'den beklenen
-WebSearch oturum başına 200/200, yenilenmedi (CLAUDE_CODE_MAX_WEB_SEARCHES_PER_SESSION Emre'nin kararı). Chrome/DergiPark/Treccani yolu verimsiz; TEK 55 + OKUNMADI 64 + CELISKI 28 (hakem MAC). "denenmedi (süre)" kartlar bulunamadı değil.
+lab-teyit2-1216-1..14 / -defter / yeni-dunya-lab-1216-1 / borc-lab-1216-1 origin'de, main'e girmedi (devir 17.12 00:03 raporundaki durum). -3r (lab-teyit2-1216-3 rebase) KASA'da bekliyor; B3, B6, B8, B1/B2/B7, Ç-LAB-1216-58..60 yazılmadı.
+## Yapılacak
+GENEL.md'de LAB için görev yok (emekli, EczAsist). Görev bekliyor; yoksa emekli.
+## Emre'den beklenen
+LAB yeniden işe alınacak mı? (WebSearch 200/200 limiti de Emre kararı.)
+## Ölçülemeyen
+Bu oturumda oturum araçları (list_sessions, set_session_title, set_remote_control, detach_session, get_usage) yüklü değil: ad, üst düzey, Remote Control ve kullanım ölçülmedi.
