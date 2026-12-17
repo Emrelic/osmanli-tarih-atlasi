@@ -98,7 +98,7 @@ window.EKOKUMA_KURUM = [
   kesinlik:"kesin",
   olay:["1640-01-01|narh defteri"],
   kaynak:"TDV: narh",
-  ic_not:"kismi teyit (cift teyit DEGIL): Bayrakci, Narh sistemi ve Ankarada bir narh kaydi ornegi (GTTAD 6/11, 2024, s. 166 vd.) kadinin narh vermesi, esnaf loncasi yoneticilerine birakilan kalemler (1640 defteri), muhtesibin denetimi, 1851 Es'ar Nezareti, 1854 Es'ar Meclisi, 1856 dan sicillerde narh kaydi yok, sebze-meyve ve ekmek disinda serbest; Kavak, Belgelerle Osmanli narh uygulamalari 1745-1813 (Fiscaoeconomia 2026): kadi, naib, muhtesib, kethuda rolleri. FARK: kurum adi Fiyat Dairesi/Narh Meclisi degil Es'ar Nezareti/Meclisi; iki defter sayisi dogrulanmadi." },
+  ic_not:"kismi teyit (cift teyit DEGIL): Bayrakci, Narh sistemi ve Ankarada bir narh kaydi ornegi (GTTAD 6/11, 2024, s. 166 vd.) kadinin narh vermesi, esnaf loncasi yoneticilerine birakilan kalemler (1640 defteri), muhtesibin denetimi, 1851 Es'ar Nezareti, 1854 Es'ar Meclisi, 1856 dan sicillerde narh kaydi yok, sebze-meyve ve ekmek disinda serbest; Kavak, Belgelerle Osmanli narh uygulamalari 1745-1813 (Fiscaoeconomia 2026): kadi, naib, muhtesib, kethuda rolleri. FARK: kurum adi Fiyat Dairesi/Narh Meclisi degil Es'ar Nezareti/Meclisi; iki defter sayisi dogrulanmadi. | K6 kısmî teyit (çift teyit DEĞİL): İstanbul Tarihi, temel gıda narh fiyatları (1524-1836) tablosunun kaynakçası M. Kütükoğlu, «1624 Sikke Tashihinin Ardından Hazırlanan Narh Defterleri», Tarih Dergisi 34 (1984) ile 1600 defteri makalesini ve Sahillioğlu 1525 narhını anar. FARK: kartın «yalnız iki narh defteri (1600, 1640) ulaştı» cümlesi bununla çelişir." },
 
 // ── H-0052 · Tahrir defterleri ───────────────────────────────────────────────
 { id:"teknik-tahrir-defterleri", baslik:"Tahrir defterleri — imparatorluk kendini nasıl sayardı?", tur:"teknik-bilimsel",
@@ -279,7 +279,7 @@ window.EKOKUMA_KURUM = [
   kesinlik:"kesin",
   olay:["1516-01-01|Cezayir'in Osmanlı'ya bağlanması"],
   kaynak:"TDV: cezayir",
-  ic_not:"kismi teyit (cift teyit DEGIL): Grammont, Histoire d'Alger sous la domination turque (Paris 1887; Fransizca asil metin archive.org taramasi) Beylerbeyi 1510-1587, Pasalar 1587-1659, Deyler 1659-1830 donemlestirmesi ve Aghalarin 12 yil surmesi; Plantet, Correspondance des deys d'Alger I (Paris 1889) giris s. XX-XXII: 1659 Agha divani, 1671 secimle Dey, Pasa onursal. Kart 1659-1671 aga, 1671 dey ile uyusur. FARK: kartin 1518 baslangici, 1729-31 ve 1630 lardaki 20000 asker bu okumalarda dogrulanmadi." },
+  ic_not:"kismi teyit (cift teyit DEGIL): Grammont, Histoire d'Alger sous la domination turque (Paris 1887; Fransizca asil metin archive.org taramasi) Beylerbeyi 1510-1587, Pasalar 1587-1659, Deyler 1659-1830 donemlestirmesi ve Aghalarin 12 yil surmesi; Plantet, Correspondance des deys d'Alger I (Paris 1889) giris s. XX-XXII: 1659 Agha divani, 1671 secimle Dey, Pasa onursal. Kart 1659-1671 aga, 1671 dey ile uyusur. FARK: kartin 1518 baslangici, 1729-31 ve 1630 lardaki 20000 asker bu okumalarda dogrulanmadi. | K6 kısmî teyit (çift teyit DEĞİL): 1729-1731 zorlaması ve 1630 larda yaklaşık 20.000 asker iddiası yeni aramada da ikinci akademik tam metinde bulunamadı; dönemleme için önceki Grammont ve Plantet okuması geçerli." },
 
 // ── H-0094 · Osmanlı-Fas ilişkileri ─────────────────────────────────────────
 { id:"teknik-osmanli-fas-iliskileri", baslik:"Osmanlı-Fas ilişkileri", tur:"teknik-bilimsel",
