@@ -120,3 +120,10 @@ Haftalık kullanım %5; bugünün tavanı %25. main: b614356fb (koşu inişi + P
 - MACAIR 16: altında #216 sürdüğü için arşiv denenmedi.
 - Devletsiz işi İTİLMEDİ: claude/devletsiz-main-1217 @4e0b2107b (yedek: yedek-devletsiz-main-1217, yerel); Emre onayı bekliyor.
 - Makinelere "raporlar bana" gitti. KASA demeti kapıda (P12 + devir-tam + roma). HAVVA/EMRELIC: kapı sonrası yeniden tabanlama. Girişler: EMRELIC Cambridge+Brill; HAVVA Brill+MUSE+OUP.
+
+## 17.12 ~20:20 — DEVİR: genel koordinatör MACAIR 17 ARALIK-C [d63c11]
+- main 736871f8 (KASA 19:49: denetle 0, denetle_yayin 0). Haftalık %14 / tavan %25.
+- Emekli: roma. Arşivlenemedi (uygulama: süren iş / RC istemcisi; Emre kenar çubuğundan): MACAIR 11, 14, 14-B, 15, 15-B, 17, 17-B; MAC KAYNAK OKUMA 16; #221; #235.
+- Üstlenildi: #212, #213 (turları bitti; #213 dalında 2 commit itilmemiş, postit-213-b), #216 (lisans kararı Emre de; MACAIR 16 bu yüzden açık).
+- 22:00 koşu değerlendirmesi uyarıcısı bu oturumda. Koşuyu kendiliğinden başlatma.
+- Remote Control bu oturumda KAPALI (Emre açacak): öteki makinelere haber gitmedi; yeni makine uyandırılmadı.
