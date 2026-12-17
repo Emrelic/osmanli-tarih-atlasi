@@ -426,3 +426,4 @@ Bulut oturumunda WebFetch/curl islamansiklopedisi.org.tr, archive.org, dergipark
 - KARAR (Emre 17.12): kosu 22:00 de yeniden degerlendirilip baslatilacak (gece kosabilir).
 - #216: Yugoslavya siniri parcalarinin ayni-lisans (geoBoundaries) kosullu verisi sitede kalsin mi? (Emre cevabi bekliyor; not oturumu onerisi: kalsin)
 - Sinir hatti (EMRELIC 17.12): somurge hatti yerel devlet topraginin icinden gecsin mi? (Emre karari; hat dali emrelic-hat-elle-1217-1, 13 hat borcta)
+- KARAR (Emre 17.12): somurge hatti / himaye: dista kalin kapsayici cizgi, icte yerel devlet rengi. Gorunum ve Sevr nufuz bolgesi arastirmasi ayri oturumda (himaye-gorunum).
