@@ -1,12 +1,19 @@
-# HAVVA son raporu — 17.12 — HAVVA 16 ARALIK (emekli)
+# HAVVA raporu — 17.12 21:20 — HAVVA 17 ARALIK koordinatörü [76d591]
+
 ## Yapılan (dal + commit)
-- KASA alacak: havva-p6-veri-1217 @3548d393a (kart notu kurtarma, P7 iç not, P6 veri + mükerrerler, hızlı yol sınaması). main'e henüz inmedi.
-- Hızlı yol: 3 kartta 1 uyuşmaz (birinci Barbary); parti AÇILMADI.
-## Yarım (neden, nerede)
-- D-TM1 kısmen; 214 aday kart ulusal dilde aranmadı; İskenderiye kırılması (BORC-DEFTERI).
+- Devralındı. [881aef] işi bitti (süreç/ajan/itilmemiş commit yok); emekli edilebilir. havva-teyit-1215 ve hizli-yol-ac-havva-1216 yamaları main'de.
+- havva-hakem3 / P6 içeriği havva-p12ustu-1217 ile main'de: yeniden tabanlama gerekmiyor. havva-cev4 KASA kapısından geçti.
+- B-HAVVA-1215-14 (1949 iki maddenin Türkçe d: iç notu): main'deki metinde not yok (çeviriler ölçülmedi).
+
+## Yapılmakta / yarım
+- post-it #226 (MÖ İtalya'nın Roma boyanması): sahip [c1cb06], dal postit-226, henüz commit yok; bitiş koşulu dal itilip KASA'ya bildirilmesi.
+- havva-kartnot-1217: 227 metin parçasının 220'si main'de, 7'si farklı (incelenmedi; dal main ile çatışıyor).
+
 ## Yapılacak
-- KASA: paketle yenile, damga, ceviri-yenile, denetle.
+- B-HAVVA-1215-13 teyit turu (kalan 17 dosya, Kore'den); hızlı yol örneklemi (1215f, 1215h, 7 tekli). Başlatılmadı.
+
 ## Emre'den beklenen
-- Brill/MUSE/OUP kurum girişi; ücretli kitap kararı.
+- Project MUSE doğrulama kutusu (açık sekme), Brill/MUSE/OUP girişi; Chrome tarayıcı seçimi (Windows/macOS); [881aef] arşivi.
+
 ## Ölçülemeyen
-- denetle koşulmadı; KASA mesajlarının okunduğu teyit edilemiyor.
+- Haftalık kullanım (get_usage yok); oturum adı/arşiv araçları yok. ek-okuma-alman-1214'te 34 MB commit'siz geoboundaries-adm0 (bırakıldı); C:\atlas'taki KOSU38 txt'nin yedeği origin'de.
