@@ -1,0 +1,1576 @@
+[
+ {
+  "kok": "k17-norvec-isvec",
+  "cift": "NOR-SWE",
+  "parca_no": 1,
+  "a_nokta": null,
+  "b_nokta": null,
+  "ref": [
+   12.0,
+   60.19
+  ],
+  "donemler": [
+   [
+    "danimarka",
+    "isvec",
+    "1751-10-02",
+    "1814-01-14"
+   ],
+   [
+    "norvec",
+    "isvec",
+    "1905-06-07",
+    null
+   ]
+  ],
+  "sinif_not": "Güney kesim 1661, kalan bütün hat 1751 Strömstad antlaşması; SNL 1751 antlaşmasının yürürlükte olduğunu yazar (1814-1905 birlik döneminde atlasta Norveç kimliği yok).",
+  "kaynak": [
+   {
+    "ad": "Store norske leksikon, grensetraktaten av 1751",
+    "url": "https://snl.no/grensetraktaten_av_1751",
+    "yer": "giriş",
+    "not": "1751 antlaşması Norveç-İsveç sınırını saptadı (2.10.1751); güney ucu 1661'de belirlenmişti.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "Store norske leksikon, riksgrensen",
+    "url": "https://snl.no/riksgrensen",
+    "yer": "arama özeti",
+    "not": "1751 sınır antlaşması hâlâ geçerli.",
+    "okuma": "ozet"
+   }
+  ]
+ },
+ {
+  "kok": "k17-finlandiya-isvec",
+  "cift": "FIN-SWE",
+  "parca_no": 1,
+  "a_nokta": null,
+  "b_nokta": null,
+  "ref": [
+   25.73,
+   66.5
+  ],
+  "donemler": [
+   [
+    "finlandiya-buyuk-dukaligi",
+    "isvec",
+    "1809-09-17",
+    "1917-12-06"
+   ],
+   [
+    "finlandiya",
+    "isvec",
+    "1917-12-06",
+    null
+   ]
+  ],
+  "sinif_not": "1809 Fredrikshamn: Tornio-Muonio ırmak hattı bugünkü sınır; sonraki ırmak yatağı düzeltmeleri küçük.",
+  "kaynak": [
+   {
+    "ad": "Store norske leksikon, Torneelva",
+    "url": "https://snl.no/Torneelva",
+    "yer": "metin",
+    "not": "Tornio ırmağı 1809'dan beri İsveç-Finlandiya sınır ırmağı.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "Treaty of Fredrikshamn (arama özeti)",
+    "url": "https://yle.fi/a/3-5884189",
+    "yer": "haber; akademisyen görüşü",
+    "not": "17.9.1809 sınırı Tornio ırmağından çizildi.",
+    "okuma": "ozet"
+   }
+  ]
+ },
+ {
+  "kok": "k17-almanya-danimarka",
+  "cift": "DEU-DNK",
+  "parca_no": 1,
+  "a_nokta": null,
+  "b_nokta": null,
+  "ref": [
+   9.44,
+   54.77
+  ],
+  "donemler": [
+   [
+    "almanya",
+    "danimarka",
+    "1920-06-15",
+    "1945-06-05"
+   ],
+   [
+    "almanya-muttefik-isgali",
+    "danimarka",
+    "1945-06-05",
+    "1949-05-23"
+   ],
+   [
+    "almanya-federal-cumhuriyeti-bati",
+    "danimarka",
+    "1949-05-23",
+    "1990-10-03"
+   ],
+   [
+    "almanya-birlesik",
+    "danimarka",
+    "1990-10-03",
+    null
+   ]
+  ],
+  "sinif_not": "1920 plebisitiyle çizilen sınır bugünkü sınırdır.",
+  "kaynak": [
+   {
+    "ad": "lex.dk, Genforeningen 1920",
+    "url": "https://lex.dk/Genforeningen_1920",
+    "yer": "giriş",
+    "not": "1920'de Schleswig bugün de geçerli sınırla bölündü; Danimarka egemenliği 15.6.1920'de devraldı.",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "k17-rusya-iran-nahcivan",
+  "cift": "AZE-IRN",
+  "parca_no": 1,
+  "a_nokta": null,
+  "b_nokta": null,
+  "ref": [
+   45.41,
+   39.22
+  ],
+  "donemler": [
+   [
+    "rusya",
+    "kacar",
+    "1828-02-22",
+    "1917-03-15"
+   ],
+   [
+    "rusya-gecici-hukumet",
+    "kacar",
+    "1917-03-15",
+    "1917-11-07"
+   ],
+   [
+    "azerbaycan-demokratik-cumhuriyeti",
+    "kacar",
+    "1918-05-28",
+    "1920-04-27"
+   ],
+   [
+    "sovyet-rusya",
+    "kacar",
+    "1920-04-27",
+    "1925-10-31"
+   ],
+   [
+    "sovyet-rusya",
+    "iran",
+    "1925-10-31",
+    "1991-10-18"
+   ],
+   [
+    "azerbaycan-cumhuriyeti",
+    "iran",
+    "1991-10-18",
+    null
+   ]
+  ],
+  "sinif_not": "1828 Aras-Talış hattı (10.2.1828 Jülyen = 22.2.1828); 1893 ve 1954-57 düzeltmeleri küçük.",
+  "kaynak": [
+   {
+    "ad": "X. de Planhol, Encyclopaedia Iranica, 'Boundaries ii. With Russia'",
+    "url": "https://www.iranicaonline.org/articles/boundaries-ii/",
+    "yer": "West of the Caspian",
+    "not": "1828 Türkmençay sınırı büyük bölümde Aras ve Talış sırtlarını izler; 1957 protokolü kara kesimini tanımladı.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "CIA, U.S.S.R.-Iran Boundary",
+    "url": "https://www.cia.gov/readingroom/node/264963",
+    "yer": "giriş",
+    "not": "Hazar batısındaki sınır 1828'de tanımlandı, 1893'te değiştirildi.",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "k17-rusya-iran-mugan",
+  "cift": "AZE-IRN",
+  "parca_no": 2,
+  "a_nokta": null,
+  "b_nokta": null,
+  "ref": [
+   48.0,
+   39.75
+  ],
+  "donemler": [
+   [
+    "rusya",
+    "kacar",
+    "1828-02-22",
+    "1917-03-15"
+   ],
+   [
+    "rusya-gecici-hukumet",
+    "kacar",
+    "1917-03-15",
+    "1917-11-07"
+   ],
+   [
+    "azerbaycan-demokratik-cumhuriyeti",
+    "kacar",
+    "1918-05-28",
+    "1920-04-27"
+   ],
+   [
+    "sovyet-rusya",
+    "kacar",
+    "1920-04-27",
+    "1925-10-31"
+   ],
+   [
+    "sovyet-rusya",
+    "iran",
+    "1925-10-31",
+    "1991-10-18"
+   ],
+   [
+    "azerbaycan-cumhuriyeti",
+    "iran",
+    "1991-10-18",
+    null
+   ]
+  ],
+  "sinif_not": "1828 Aras-Talış hattı (10.2.1828 Jülyen = 22.2.1828); 1893 ve 1954-57 düzeltmeleri küçük.",
+  "kaynak": [
+   {
+    "ad": "X. de Planhol, Encyclopaedia Iranica, 'Boundaries ii. With Russia'",
+    "url": "https://www.iranicaonline.org/articles/boundaries-ii/",
+    "yer": "West of the Caspian",
+    "not": "1828 Türkmençay sınırı büyük bölümde Aras ve Talış sırtlarını izler; 1957 protokolü kara kesimini tanımladı.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "CIA, U.S.S.R.-Iran Boundary",
+    "url": "https://www.cia.gov/readingroom/node/264963",
+    "yer": "giriş",
+    "not": "Hazar batısındaki sınır 1828'de tanımlandı, 1893'te değiştirildi.",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "k17-rusya-iran-ermeni",
+  "cift": "ARM-IRN",
+  "parca_no": 1,
+  "a_nokta": null,
+  "b_nokta": null,
+  "ref": [
+   46.25,
+   39.02
+  ],
+  "donemler": [
+   [
+    "rusya",
+    "kacar",
+    "1828-02-22",
+    "1917-03-15"
+   ],
+   [
+    "rusya-gecici-hukumet",
+    "kacar",
+    "1917-03-15",
+    "1917-11-07"
+   ],
+   [
+    "ermenistan-demokratik-cumhuriyeti",
+    "kacar",
+    "1918-05-28",
+    "1920-12-02"
+   ],
+   [
+    "sovyet-rusya",
+    "kacar",
+    "1920-12-02",
+    "1925-10-31"
+   ],
+   [
+    "sovyet-rusya",
+    "iran",
+    "1925-10-31",
+    "1991-09-23"
+   ],
+   [
+    "ermenistan-cumhuriyeti",
+    "iran",
+    "1991-09-23",
+    null
+   ]
+  ],
+  "sinif_not": "1828 Aras-Talış hattı (10.2.1828 Jülyen = 22.2.1828); 1893 ve 1954-57 düzeltmeleri küçük.",
+  "kaynak": [
+   {
+    "ad": "X. de Planhol, Encyclopaedia Iranica, 'Boundaries ii. With Russia'",
+    "url": "https://www.iranicaonline.org/articles/boundaries-ii/",
+    "yer": "West of the Caspian",
+    "not": "1828 Türkmençay sınırı büyük bölümde Aras ve Talış sırtlarını izler; 1957 protokolü kara kesimini tanımladı.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "CIA, U.S.S.R.-Iran Boundary",
+    "url": "https://www.cia.gov/readingroom/node/264963",
+    "yer": "giriş",
+    "not": "Hazar batısındaki sınır 1828'de tanımlandı, 1893'te değiştirildi.",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "k17-rusya-iran-turkmen",
+  "cift": "IRN-TKM",
+  "parca_no": 1,
+  "a_nokta": [
+   53.92,
+   37.34
+  ],
+  "b_nokta": [
+   59.35,
+   37.55
+  ],
+  "ref": [
+   56.29,
+   38.43
+  ],
+  "donemler": [
+   [
+    "rusya",
+    "kacar",
+    "1881-01-01",
+    "1917-03-15"
+   ],
+   [
+    "rusya-gecici-hukumet",
+    "kacar",
+    "1917-03-15",
+    "1917-11-07"
+   ],
+   [
+    "sovyet-rusya",
+    "kacar",
+    "1917-11-07",
+    "1925-10-31"
+   ],
+   [
+    "sovyet-rusya",
+    "iran",
+    "1925-10-31",
+    "1991-10-27"
+   ],
+   [
+    "turkmenistan",
+    "iran",
+    "1991-10-27",
+    null
+   ]
+  ],
+  "sinif_not": "Yalnız Hazar-Lütfabad kesimi: 1881 Tahran antlaşması; gün okunmadı (yalnız yıl), 1893 ve 1954 düzeltmeleri var.",
+  "kaynak": [
+   {
+    "ad": "X. de Planhol, Encyclopaedia Iranica, 'Boundaries ii. With Russia'",
+    "url": "https://www.iranicaonline.org/articles/boundaries-ii/",
+    "yer": "East of the Caspian",
+    "not": "1881 Tahran antlaşması hattı Atrek boyunca Çat'a, oradan dağ eteğiyle Lütfabad'a tanımladı.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "CIA, U.S.S.R.-Iran Boundary",
+    "url": "https://www.cia.gov/readingroom/node/264963",
+    "yer": "giriş/B",
+    "not": "Hazar doğusundaki sınır 1881 ve 1893'te tanımlandı.",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "k17-italya-vatikan",
+  "cift": "ITA-VAT",
+  "parca_no": 1,
+  "a_nokta": null,
+  "b_nokta": null,
+  "ref": [
+   12.48,
+   41.9
+  ],
+  "donemler": [
+   [
+    "italya",
+    "vatikan",
+    "1929-06-07",
+    "1946-06-18"
+   ],
+   [
+    "italya-cumhuriyeti",
+    "vatikan",
+    "1946-06-18",
+    null
+   ]
+  ],
+  "sinif_not": "Lateran Antlaşması Ek I planındaki toprak; antlaşma yürürlükte, onay teatisi 7.6.1929.",
+  "kaynak": [
+   {
+    "ad": "Treccani, Patti lateranensi (Diritto on line)",
+    "url": "https://www.treccani.it/enciclopedia/patti-lateranensi_(Diritto-on-line)/",
+    "yer": "giriş",
+    "not": "11.2.1929 antlaşmasının Ek I'i Vatikan Devleti toprağının planıdır.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "Treccani, Patti lateranensi (arama özeti)",
+    "url": "https://www.treccani.it/enciclopedia/patti-lateranensi_(Dizionario-di-Storia)/",
+    "yer": "arama özeti",
+    "not": "Devlet 7.6.1929 onay teatisiyle hukuken doğdu.",
+    "okuma": "ozet"
+   }
+  ]
+ },
+ {
+  "kok": "k17-siyam-malaya",
+  "cift": "MYS-THA",
+  "parca_no": 1,
+  "a_nokta": null,
+  "b_nokta": null,
+  "ref": [
+   101.0,
+   6.6
+  ],
+  "donemler": [
+   [
+    "siyam-chakri",
+    "ingiliz-malaya",
+    "1909-03-10",
+    "1957-08-31"
+   ],
+   [
+    "siyam-chakri",
+    "malezya",
+    "1957-08-31",
+    null
+   ]
+  ],
+  "sinif_not": "1909 antlaşması hattı bugünkü Tayland-Malezya sınırı.",
+  "kaynak": [
+   {
+    "ad": "FRUS 1909, Anglo-Siamese Treaty",
+    "url": "https://history.state.gov/historicaldocuments/frus1909/d498",
+    "yer": "md. 1 ve Sınır Protokolü",
+    "okuma": "tam",
+    "not": "10 Mart 1909: Kelantan, Trengganu, Kedah, Perlis İngiltere'ye; sınır protokolle tanımlı."
+   },
+   {
+    "ad": "Lüekhajonchai, Thammasat Journal of History 5/1 (2018), özet",
+    "url": "https://so05.tci-thaijo.org/index.php/thammasat_history/article/view/136574",
+    "yer": "özet",
+    "okuma": "tam",
+    "not": "1909 sınırı Tayland güney illeri+Satun ile Malezya'nın Kelantan, Trengganu, Kedah eyaletlerini ayırdı."
+   },
+   {
+    "ad": "Alias & Ahamat, Journal of Al-Tamaddun 18/2 (2023), özet",
+    "url": "https://ejournal.um.edu.my/index.php/JAT/article/view/38944",
+    "yer": "özet",
+    "okuma": "tam",
+    "not": "Kelantan-Patani sınırı 1909 antlaşmasıyla belirlendi (Golok nehri)."
+   },
+   {
+    "ad": "TDV İslâm Ansiklopedisi, malezya",
+    "url": "https://islamansiklopedisi.org.tr/malezya",
+    "yer": "madde metni (tarih geçen cümle)",
+    "okuma": "tam",
+    "not": "31 Ağustos 1957 bağımsızlık."
+   }
+  ]
+ },
+ {
+  "kok": "k17-siyam-kambocya",
+  "cift": "KHM-THA",
+  "parca_no": 1,
+  "a_nokta": null,
+  "b_nokta": null,
+  "ref": [
+   103.2,
+   13.5
+  ],
+  "donemler": [
+   [
+    "fransiz-cinhindi",
+    "siyam-chakri",
+    "1907-03-23",
+    "1940-01-01"
+   ],
+   [
+    "fransiz-cinhindi",
+    "siyam-chakri",
+    "1946-11-17",
+    "1953-11-09"
+   ],
+   [
+    "kamboc-kralligi",
+    "siyam-chakri",
+    "1953-11-09",
+    null
+   ]
+  ],
+  "sinif_not": "1907 hattı; 1940-1946 Tayland ilhakı arası boş (1940 yıl hassasiyeti). Dangrek kesimi ihtilaflı.",
+  "kaynak": [
+   {
+    "ad": "Digithèque MJP (Univ. Perpignan), Traité France-Siam 23.03.1907",
+    "url": "https://mjp.univ-perp.fr/constit/th1907.htm",
+    "yer": "giriş notu",
+    "okuma": "tam",
+    "not": "Siam-Kamboçya/Laos sınırı 1904-1907 belgeleriyle belirlendi; 1940 ilhakları 17.11.1946 sözleşmesiyle geri verildi."
+   },
+   {
+    "ad": "ICJ, Preah Vihear özeti (15.06.1962)",
+    "url": "https://icj-cij.org/node/103890",
+    "yer": "özet",
+    "okuma": "tam",
+    "not": "1904-1908 sınır düzenlemeleri; 1925 ve 1937 antlaşmaları mevcut sınırları teyit etti."
+   },
+   {
+    "ad": "TDV İslâm Ansiklopedisi, kambocya",
+    "url": "https://islamansiklopedisi.org.tr/kambocya",
+    "yer": "madde metni (tarih geçen cümle)",
+    "okuma": "tam",
+    "not": "9 Kasım 1953 bağımsızlık."
+   }
+  ]
+ },
+ {
+  "kok": "k17-tunus-trablus",
+  "cift": "LBY-TUN",
+  "parca_no": 1,
+  "a_nokta": null,
+  "b_nokta": null,
+  "ref": [
+   11.8,
+   32.6
+  ],
+  "donemler": [
+   [
+    "osmanli",
+    "tunus-beyligi-fransiz",
+    "1910-05-19",
+    "1911-10-05"
+   ],
+   [
+    "italyan-libya",
+    "tunus-beyligi-fransiz",
+    "1911-10-05",
+    "1943-01-23"
+   ],
+   [
+    "libya-ingiliz-askeri-idaresi",
+    "tunus-beyligi-fransiz",
+    "1943-01-23",
+    "1951-12-24"
+   ],
+   [
+    "libya-krallik",
+    "tunus-beyligi-fransiz",
+    "1951-12-24",
+    "1956-03-20"
+   ],
+   [
+    "libya-krallik",
+    "tunus-krallik",
+    "1956-03-20",
+    "1957-07-25"
+   ],
+   [
+    "libya-krallik",
+    "tunus",
+    "1957-07-25",
+    "1969-09-01"
+   ],
+   [
+    "libya-cumhuriyet-cemahiriye",
+    "tunus",
+    "1969-09-01",
+    null
+   ]
+  ],
+  "sinif_not": "1910 sözleşmesi hattı bugünkü sınır; 1911, 1943 ve 1957 geçiş günleri devletler.js künyesinden.",
+  "kaynak": [
+   {
+    "ad": "ICJ, Continental Shelf (Tunisia/Libya) hükmü 24.02.1982 (Jus Mundi metni)",
+    "url": "https://jusmundi.com/en/document/decision/en-continental-shelf-tunisia-libyan-arab-jamahiriya-judgment-wednesday-24th-february-1982",
+    "yer": "par. 83-84",
+    "okuma": "tam",
+    "not": "19 Mayıs 1910 sınırı Tunus-Trablus, sonra bağımsız Tunus ile Libya sınırı oldu."
+   },
+   {
+    "ad": "TDV İslâm Ansiklopedisi, libya",
+    "url": "https://islamansiklopedisi.org.tr/libya",
+    "yer": "madde metni (tarih geçen cümle)",
+    "okuma": "tam",
+    "not": "24 Aralık 1951 bağımsızlık; 1 Eylül 1969 darbe."
+   },
+   {
+    "ad": "TDV İslâm Ansiklopedisi, tunus",
+    "url": "https://islamansiklopedisi.org.tr/tunus",
+    "yer": "madde metni (tarih geçen cümle)",
+    "okuma": "tam",
+    "not": "20 Mart 1956 bağımsızlık."
+   }
+  ]
+ },
+ {
+  "kok": "k17-misir-filistin",
+  "cift": "EGY-ISR",
+  "parca_no": 1,
+  "a_nokta": null,
+  "b_nokta": null,
+  "ref": [
+   34.3,
+   30.3
+  ],
+  "donemler": [
+   [
+    "misir-kavalali",
+    "osmanli",
+    "1906-01-01",
+    "1914-12-18"
+   ],
+   [
+    "misir-sultanligi",
+    "filistin-mandasi",
+    "1920-07-01",
+    "1922-03-15"
+   ],
+   [
+    "misir-kralligi",
+    "filistin-mandasi",
+    "1922-03-15",
+    "1948-05-14"
+   ],
+   [
+    "misir-kralligi",
+    "israil-devleti",
+    "1949-01-01",
+    "1953-06-18"
+   ],
+   [
+    "misir-cumhuriyeti",
+    "israil-devleti",
+    "1953-06-18",
+    "1958-02-22"
+   ],
+   [
+    "misir-arap-cumhuriyeti",
+    "israil-devleti",
+    "1982-01-01",
+    null
+   ]
+  ],
+  "sinif_not": "1906 hattı (yıl hassasiyeti); 1967-1982 işgal ve 1958-1971 BAC dönemi yazılmadı; taraf geçişleri künyeden, 1949/1982 yıl (IBRU özeti).",
+  "kaynak": [
+   {
+    "ad": "Kliot, IBRU Boundary & Territory Briefing 1/8 (1995), özet sayfası",
+    "url": "https://dur.ac.uk/research/institutes-and-centres/ibru-borders-research/maps-and-publications/publications/publications-catalogue/the-evolution-of-the-egypt-israel-boundary-from-colonial-foundations-to-peaceful-borders.php",
+    "yer": "özet",
+    "okuma": "tam",
+    "not": "Bugünkü sınır 1906 ile başlayan süreçte oluştu; 1979 antlaşması resmen tanıdı."
+   },
+   {
+    "ad": "Mısır-İsrail Barış Antlaşması 26.03.1979 (Avalon)",
+    "url": "https://avalon.law.yale.edu/20th_century/isregypt.asp",
+    "yer": "md. II",
+    "okuma": "tam",
+    "not": "Kalıcı sınır, Mısır ile eski Filistin Mandası arasındaki tanınmış uluslararası sınırdır."
+   }
+  ]
+ },
+ {
+  "kok": "k17-eritre-habes",
+  "cift": "ERI-ETH",
+  "parca_no": 1,
+  "a_nokta": null,
+  "b_nokta": null,
+  "ref": [
+   38.9,
+   15.0
+  ],
+  "donemler": [
+   [
+    "italyan-eritre",
+    "habesistan",
+    "1908-01-01",
+    "1936-01-01"
+   ],
+   [
+    "eritre",
+    "etiyopya-gecis-hukumeti",
+    "1991-05-24",
+    "1995-08-22"
+   ],
+   [
+    "eritre",
+    "etiyopya-federal",
+    "1995-08-22",
+    null
+   ]
+  ],
+  "sinif_not": "1900/1902/1908 antlaşmaları (tam hat 1908); 1936 ve sonraki geçişler künyeden. 2002 EEBC hattı yer yer sömürge hattından farklı yorumlanmış olabilir.",
+  "kaynak": [
+   {
+    "ad": "PCA, Eritrea-Ethiopia Boundary Commission dava sayfası",
+    "url": "https://pca-cpa.org/en/cases/99/",
+    "yer": "dava özeti",
+    "okuma": "tam",
+    "not": "1900, 1902, 1908 antlaşmaları orta, batı, doğu kesimleri; sınır 13.04.2002 kararıyla bunlara göre belirlendi."
+   }
+  ]
+ },
+ {
+  "kok": "k17-cezayir-fas",
+  "cift": "DZA-MAR",
+  "parca_no": 1,
+  "a_nokta": null,
+  "b_nokta": null,
+  "ref": [
+   -2.0,
+   34.0
+  ],
+  "donemler": [
+   [
+    "fas",
+    "cezayir",
+    "1972-01-01",
+    null
+   ]
+  ],
+  "sinif_not": "1972 Rabat sözleşmesi hattı (yıl hassasiyeti; 1989 yürürlük).",
+  "kaynak": [
+   {
+    "ad": "MIT CASCON, Algeria-Morocco 1962-72",
+    "url": "https://web.mit.edu/cascon-project/cases/case_alm.html",
+    "yer": "Settled 6/1972",
+    "okuma": "tam",
+    "not": "Sınır anlaşması Haziran 1972 Rabat OAU zirvesinde tamamlandı."
+   },
+   {
+    "ad": "UN Digital Library, sözleşme haritası kaydı",
+    "url": "https://digitallibrary.un.org/record/630945",
+    "yer": "Notes",
+    "okuma": "tam",
+    "not": "Cezayir-Fas sınır hattı sözleşmesi, UNTS I-38587, yürürlük 14.05.1989."
+   }
+  ]
+ },
+ {
+  "kok": "k17-kamerun-nijerya",
+  "cift": "CMR-NGA",
+  "parca_no": 1,
+  "a_nokta": null,
+  "b_nokta": null,
+  "ref": [
+   13.65,
+   10.5
+  ],
+  "donemler": [
+   [
+    "kamerun",
+    "nijerya",
+    "1961-10-01",
+    null
+   ]
+  ],
+  "sinif_not": "ICJ 2002 kara sınırını 1913/1931/1946 belgeleriyle belirledi; bugünkü sınır.",
+  "kaynak": [
+   {
+    "ad": "ICJ, Cameroon v. Nigeria özeti (10.10.2002)",
+    "url": "https://icj-cij.org/node/103905",
+    "yer": "hüküm I-III",
+    "okuma": "tam",
+    "not": "Çad gölünden Bakassi'ye sınır Thomson-Marchand 1929-30, 1946 Order in Council ve 1913 antlaşmalarıyla belirlidir."
+   },
+   {
+    "ad": "TDV İslâm Ansiklopedisi, kamerun",
+    "url": "https://islamansiklopedisi.org.tr/kamerun",
+    "yer": "madde metni (tarih geçen cümle)",
+    "okuma": "tam",
+    "not": "1 Ekim 1961 Federal Cumhuriyet."
+   }
+  ]
+ },
+ {
+  "kok": "k17-afgan-buhara",
+  "cift": "AFG-UZB",
+  "parca_no": 1,
+  "a_nokta": null,
+  "b_nokta": null,
+  "ref": [
+   67.1,
+   37.0
+  ],
+  "donemler": [
+   [
+    "afganistan",
+    "buhara",
+    "1873-01-31",
+    "1920-10-08"
+   ],
+   [
+    "afganistan",
+    "buhara-halk-cumhuriyeti",
+    "1920-10-08",
+    "1924-10-27"
+   ],
+   [
+    "afganistan",
+    "sovyet-rusya",
+    "1924-10-27",
+    "1991-08-31"
+   ],
+   [
+    "afganistan",
+    "ozbekistan",
+    "1991-08-31",
+    null
+   ]
+  ],
+  "sinif_not": "Amuderya hattı 1873 (1946 talveg); taraf geçiş günleri devletler.js künyesinden, ayrıca kaynaklanmadı.",
+  "kaynak": [
+   {
+    "ad": "D. Balland, Encyclopaedia Iranica, Boundaries iii",
+    "url": "https://www.iranicaonline.org/articles/boundaries-iii/",
+    "yer": "Russo-Afghan boundary",
+    "okuma": "tam",
+    "not": "Amuderya 1873, kuzeybatı 26.01.1888 protokolü; bugünkü sınır, 1946 ve 1981'de teyit."
+   }
+  ]
+ },
+ {
+  "kok": "k17-afgan-rus",
+  "cift": "AFG-TKM",
+  "parca_no": 1,
+  "a_nokta": null,
+  "b_nokta": null,
+  "ref": [
+   64.0,
+   35.6
+  ],
+  "donemler": [
+   [
+    "afganistan",
+    "rusya",
+    "1888-01-26",
+    "1917-03-15"
+   ],
+   [
+    "afganistan",
+    "sovyet-rusya",
+    "1917-11-07",
+    "1991-10-27"
+   ],
+   [
+    "afganistan",
+    "turkmenistan",
+    "1991-10-27",
+    null
+   ]
+  ],
+  "sinif_not": "1885-1888 sınır komisyonu hattı; taraf geçiş günleri künyeden.",
+  "kaynak": [
+   {
+    "ad": "D. Balland, Encyclopaedia Iranica, Boundaries iii",
+    "url": "https://www.iranicaonline.org/articles/boundaries-iii/",
+    "yer": "Russo-Afghan boundary",
+    "okuma": "tam",
+    "not": "Amuderya 1873, kuzeybatı 26.01.1888 protokolü; bugünkü sınır, 1946 ve 1981'de teyit."
+   }
+  ]
+ },
+ {
+  "kok": "k17-togo-altinsahili",
+  "cift": "GHA-TGO",
+  "parca_no": 1,
+  "a_nokta": null,
+  "b_nokta": null,
+  "ref": [
+   1.0,
+   8.0
+  ],
+  "donemler": [
+   [
+    "fransiz-togo",
+    "ingiliz-togoland",
+    "1927-01-01",
+    "1957-03-06"
+   ],
+   [
+    "fransiz-togo",
+    "gana",
+    "1957-03-06",
+    "1960-04-27"
+   ],
+   [
+    "togo",
+    "gana",
+    "1960-04-27",
+    null
+   ]
+  ],
+  "sinif_not": "Manda hattı (yıl hassasiyeti); güney kıyı ucunda batı taraf Altın Sahili kolonisi.",
+  "kaynak": [
+   {
+    "ad": "IBRU Durham, Ghana & Togo Resolve Land Boundary Dispute (2021)",
+    "url": "https://dur.ac.uk/research/institutes-and-centres/ibru-borders-research/news-and-events/boundary-news/ghana--togo-resolve-land-boundary-dispute/",
+    "yer": "haber",
+    "okuma": "tam",
+    "not": "1920'lerin (1927 haritası) hukuki belgeleri bugünkü Gana-Togo sınırı; Kolpelig kesimi teyit edildi."
+   },
+   {
+    "ad": "TDV İslâm Ansiklopedisi, gana",
+    "url": "https://islamansiklopedisi.org.tr/gana",
+    "yer": "madde metni (tarih geçen cümle)",
+    "okuma": "tam",
+    "not": "6 Mart 1957 Gana."
+   },
+   {
+    "ad": "TDV İslâm Ansiklopedisi, togo",
+    "url": "https://islamansiklopedisi.org.tr/togo",
+    "yer": "madde metni (tarih geçen cümle)",
+    "okuma": "tam",
+    "not": "27 Nisan 1960 bağımsızlık."
+   }
+  ]
+ },
+ {
+  "kok": "k17-suudi-yemen-cidde",
+  "cift": "SAU-YEM",
+  "parca_no": 1,
+  "a_nokta": null,
+  "b_nokta": null,
+  "ref": [
+   44.22,
+   17.55
+  ],
+  "donemler": [
+   [
+    "suudi-arabistan",
+    "yemen-cumhuriyeti",
+    "2000-06-12",
+    null
+   ]
+  ],
+  "sinif_not": "Cidde Antlaşması kara ve deniz sınırını bütünüyle belirler.",
+  "kaynak": [
+   {
+    "ad": "PA-X Peace Agreements Database (Univ. of Edinburgh), Treaty of Jeddah",
+    "url": "https://www.peaceagreements.org/agreements/408/",
+    "yer": "Description",
+    "not": "12 June 2000 treaty comprehensively demarcates the land and maritime borders.",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "k17-umman-yemen-1992",
+  "cift": "OMN-YEM",
+  "parca_no": 1,
+  "a_nokta": null,
+  "b_nokta": null,
+  "ref": [
+   53.25,
+   16.73
+  ],
+  "donemler": [
+   [
+    "umman",
+    "yemen-cumhuriyeti",
+    "1992-10-01",
+    null
+   ]
+  ],
+  "sinif_not": "1 Ekim 1992 Sana Uluslararası Sınır Anlaşması (yürürlükteki sınır).",
+  "kaynak": [
+   {
+    "ad": "Sultanate of Oman, Royal Decree 75/92 (metin neşri, decree.om)",
+    "url": "https://decree.om/1992/rd19920075/",
+    "yer": "madde I",
+    "not": "Ratifies International Border Agreement with Yemen signed in Sanaa 1 October 1992.",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "k17-habes-sudan-1902",
+  "cift": "ETH-SDN",
+  "parca_no": 1,
+  "a_nokta": null,
+  "b_nokta": null,
+  "ref": [
+   36.45,
+   12.75
+  ],
+  "donemler": [
+   [
+    "habesistan",
+    "ingiliz-sudani",
+    "1902-05-15",
+    "1956-01-01"
+   ],
+   [
+    "habesistan",
+    "sudan-cumhuriyeti",
+    "1956-01-01",
+    "1974-09-12"
+   ]
+  ],
+  "sinif_not": "1902 Addis Ababa sınırı; akademik teyit 1967'ye kadar, dönem 1974'te taraf değişiminde kesildi.",
+  "kaynak": [
+   {
+    "ad": "E. Ullendorff, The Anglo-Ethiopian Treaty of 1902, BSOAS 30/3 (1967)",
+    "url": "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/angloethiopian-treaty-of-19021/63CC51A1C7C7617506AA82C16846DE2E",
+    "yer": "s. 641 (extract)",
+    "not": "Sudan-Ethiopia frontier has remained substantially unchanged to the present day (1967).",
+    "okuma": "tam"
+   },
+   {
+    "ad": "Treaties of Adis Ababa, 1902 (antlaşma metni neşri, Univ. of Nebraska)",
+    "url": "https://ardhi.unl.edu/item/ardhi.treaty.00004.html",
+    "yer": "madde I",
+    "not": "Signed May 15, 1902; frontier to Blue Nile, Baro, Pibor, Akobo.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "US Office of the Historian, Sudan",
+    "url": "https://history.state.gov/countries/sudan",
+    "yer": "Recognition",
+    "not": "Sudanese independence recognized January 1, 1956.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "Library of Congress Country Study, Ethiopia (countrystudies.us)",
+    "url": "https://countrystudies.us/ethiopia/28.htm",
+    "yer": "Establishment of the Derg",
+    "not": "Derg formally deposed Haile Selassie on September 12 (1974).",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "k17-habes-gsudan-1902",
+  "cift": "ETH-SSD",
+  "parca_no": 1,
+  "a_nokta": null,
+  "b_nokta": null,
+  "ref": [
+   34.59,
+   8.25
+  ],
+  "donemler": [
+   [
+    "habesistan",
+    "ingiliz-sudani",
+    "1902-05-15",
+    "1956-01-01"
+   ],
+   [
+    "habesistan",
+    "sudan-cumhuriyeti",
+    "1956-01-01",
+    "1974-09-12"
+   ]
+  ],
+  "sinif_not": "1902 antlaşması Baro-Pibor-Akobo kesimini de kapsar; bugünkü Güney Sudan sınırı.",
+  "kaynak": [
+   {
+    "ad": "E. Ullendorff, The Anglo-Ethiopian Treaty of 1902, BSOAS 30/3 (1967)",
+    "url": "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/angloethiopian-treaty-of-19021/63CC51A1C7C7617506AA82C16846DE2E",
+    "yer": "s. 641 (extract)",
+    "not": "Sudan-Ethiopia frontier has remained substantially unchanged to the present day (1967).",
+    "okuma": "tam"
+   },
+   {
+    "ad": "Treaties of Adis Ababa, 1902 (antlaşma metni neşri, Univ. of Nebraska)",
+    "url": "https://ardhi.unl.edu/item/ardhi.treaty.00004.html",
+    "yer": "madde I",
+    "not": "Signed May 15, 1902; frontier to Blue Nile, Baro, Pibor, Akobo.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "US Office of the Historian, Sudan",
+    "url": "https://history.state.gov/countries/sudan",
+    "yer": "Recognition",
+    "not": "Sudanese independence recognized January 1, 1956.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "Library of Congress Country Study, Ethiopia (countrystudies.us)",
+    "url": "https://countrystudies.us/ethiopia/28.htm",
+    "yer": "Establishment of the Derg",
+    "not": "Derg formally deposed Haile Selassie on September 12 (1974).",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "k17-avusturya-macaristan-1921",
+  "cift": "AUT-HUN",
+  "parca_no": 1,
+  "a_nokta": null,
+  "b_nokta": null,
+  "ref": [
+   16.52,
+   47.85
+  ],
+  "donemler": [
+   [
+    "avusturya-cumhuriyet",
+    "macaristan-naiplik",
+    "1921-12-05",
+    "1938-03-13"
+   ]
+  ],
+  "sinif_not": "Trianon hattı, Sopron halk oylamasıyla düzeltilmiş ve 1922-24'te işaretlenmiş biçimiyle.",
+  "kaynak": [
+   {
+    "ad": "Rubicon (tarih dergisi), Final Demarcation of the Trianon Borders",
+    "url": "https://rubicon.hu/en/cikkek/from-the-treaty-of-trianon-to-the-boundary-stones",
+    "yer": "giriş",
+    "not": "Demarcated 1922-1924; winding boundaries still visible today took final form then.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "M. Scharf, Burgenland Is Gained (ww1.habsburger.net)",
+    "url": "https://ww1.habsburger.net/en/chapters/burgenland-gained",
+    "yer": "son paragraflar",
+    "not": "Burgenland incorporated 5 December 1921; Sopron remained Hungarian after plebiscite.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "Britannica, Anschluss",
+    "url": "https://www.britannica.com/event/Anschluss",
+    "yer": "giriş",
+    "not": "Hitler annexed Austria outright on March 13 (1938).",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "k17-macar-sirp-trianon",
+  "cift": "HUN-SRB",
+  "parca_no": 1,
+  "a_nokta": null,
+  "b_nokta": null,
+  "ref": [
+   20.15,
+   46.27
+  ],
+  "donemler": [
+   [
+    "macaristan-naiplik",
+    "yugoslavya",
+    "1921-07-26",
+    "1941-04-06"
+   ]
+  ],
+  "sinif_not": "Trianon sınırı; arazide kesin işaretleme 1922-1924.",
+  "kaynak": [
+   {
+    "ad": "Rubicon (tarih dergisi), Final Demarcation of the Trianon Borders",
+    "url": "https://rubicon.hu/en/cikkek/from-the-treaty-of-trianon-to-the-boundary-stones",
+    "yer": "giriş",
+    "not": "Demarcated 1922-1924; winding boundaries still visible today took final form then.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "Oxford Public International Law (MPEPIL), Trianon Peace Treaty",
+    "url": "https://opil.ouplaw.com/display/10.1093/law:epil/9780199231690/law-9780199231690-e420",
+    "yer": "par. 16",
+    "not": "Treaty came into force on 26 July 1921.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "USHMM Holocaust Encyclopedia, Axis Invasion of Yugoslavia",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/axis-invasion-of-yugoslavia",
+    "yer": "giriş",
+    "not": "Axis powers invaded Yugoslavia on April 6, 1941.",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "k17-macar-hirvat-trianon",
+  "cift": "HRV-HUN",
+  "parca_no": 1,
+  "a_nokta": null,
+  "b_nokta": null,
+  "ref": [
+   18.23,
+   46.07
+  ],
+  "donemler": [
+   [
+    "macaristan-naiplik",
+    "yugoslavya",
+    "1921-07-26",
+    "1941-04-06"
+   ]
+  ],
+  "sinif_not": "Trianon sınırı (Hırvatistan kesimi); arazide kesin işaretleme 1922-1924.",
+  "kaynak": [
+   {
+    "ad": "Rubicon (tarih dergisi), Final Demarcation of the Trianon Borders",
+    "url": "https://rubicon.hu/en/cikkek/from-the-treaty-of-trianon-to-the-boundary-stones",
+    "yer": "giriş",
+    "not": "Demarcated 1922-1924; winding boundaries still visible today took final form then.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "Oxford Public International Law (MPEPIL), Trianon Peace Treaty",
+    "url": "https://opil.ouplaw.com/display/10.1093/law:epil/9780199231690/law-9780199231690-e420",
+    "yer": "par. 16",
+    "not": "Treaty came into force on 26 July 1921.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "USHMM Holocaust Encyclopedia, Axis Invasion of Yugoslavia",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/axis-invasion-of-yugoslavia",
+    "yer": "giriş",
+    "not": "Axis powers invaded Yugoslavia on April 6, 1941.",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "k17-macar-sloven-trianon",
+  "cift": "HUN-SVN",
+  "parca_no": 1,
+  "a_nokta": null,
+  "b_nokta": null,
+  "ref": [
+   16.54,
+   46.63
+  ],
+  "donemler": [
+   [
+    "macaristan-naiplik",
+    "yugoslavya",
+    "1921-07-26",
+    "1941-04-06"
+   ]
+  ],
+  "sinif_not": "Trianon sınırı (Prekmurje kesimi); arazide kesin işaretleme 1922-1924.",
+  "kaynak": [
+   {
+    "ad": "Rubicon (tarih dergisi), Final Demarcation of the Trianon Borders",
+    "url": "https://rubicon.hu/en/cikkek/from-the-treaty-of-trianon-to-the-boundary-stones",
+    "yer": "giriş",
+    "not": "Demarcated 1922-1924; winding boundaries still visible today took final form then.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "Oxford Public International Law (MPEPIL), Trianon Peace Treaty",
+    "url": "https://opil.ouplaw.com/display/10.1093/law:epil/9780199231690/law-9780199231690-e420",
+    "yer": "par. 16",
+    "not": "Treaty came into force on 26 July 1921.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "USHMM Holocaust Encyclopedia, Axis Invasion of Yugoslavia",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/axis-invasion-of-yugoslavia",
+    "yer": "giriş",
+    "not": "Axis powers invaded Yugoslavia on April 6, 1941.",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "k17-oder-neisse-1",
+  "cift": "DEU-POL",
+  "parca_no": 1,
+  "a_nokta": null,
+  "b_nokta": null,
+  "ref": [
+   14.15,
+   53.93
+  ],
+  "donemler": [
+   [
+    "almanya-demokratik-cumhuriyeti",
+    "polonya-halk",
+    "1950-07-06",
+    "1989-12-31"
+   ],
+   [
+    "almanya-demokratik-cumhuriyeti",
+    "polonya-iii-cumhuriyet",
+    "1989-12-31",
+    "1990-10-03"
+   ],
+   [
+    "almanya-birlesik",
+    "polonya-iii-cumhuriyet",
+    "1990-10-03",
+    null
+   ]
+  ],
+  "sinif_not": "Görlitz 1950 hattı bugünkü sınırdır (1990 teyidi).",
+  "kaynak": [
+   {
+    "ad": "bpb.de Deutschland-Chronik, 6. Juli 1950",
+    "url": "https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131356/6-juli-1950/",
+    "yer": "madde",
+    "not": "Görlitz Antlaşması: Oder-Neiße hattı Almanya-Polonya devlet sınırı.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "bpb.de, Vor 30 Jahren: Deutsch-polnischer Grenzvertrag",
+    "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/215326/vor-30-jahren-deutsch-polnischer-grenzvertrag/",
+    "yer": "giriş",
+    "not": "14.11.1990 antlaşması mevcut Oder-Neiße sınırını kesin olarak teyit etti.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "archontology.org, Poland Polity Style 1989-",
+    "url": "https://www.archontology.org/nations/poland/01_polity4.php",
+    "yer": "31 Dec 1989",
+    "not": "State name changed to Republic of Poland on 31 Dec 1989.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "Britannica, German reunification",
+    "url": "https://www.britannica.com/topic/German-reunification",
+    "yer": "giriş",
+    "not": "Unification treaty went into effect on October 3, 1990.",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "k17-oder-neisse-2",
+  "cift": "DEU-POL",
+  "parca_no": 2,
+  "a_nokta": null,
+  "b_nokta": null,
+  "ref": [
+   14.5,
+   52.34
+  ],
+  "donemler": [
+   [
+    "almanya-demokratik-cumhuriyeti",
+    "polonya-halk",
+    "1950-07-06",
+    "1989-12-31"
+   ],
+   [
+    "almanya-demokratik-cumhuriyeti",
+    "polonya-iii-cumhuriyet",
+    "1989-12-31",
+    "1990-10-03"
+   ],
+   [
+    "almanya-birlesik",
+    "polonya-iii-cumhuriyet",
+    "1990-10-03",
+    null
+   ]
+  ],
+  "sinif_not": "Görlitz 1950 hattı bugünkü sınırdır (1990 teyidi).",
+  "kaynak": [
+   {
+    "ad": "bpb.de Deutschland-Chronik, 6. Juli 1950",
+    "url": "https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131356/6-juli-1950/",
+    "yer": "madde",
+    "not": "Görlitz Antlaşması: Oder-Neiße hattı Almanya-Polonya devlet sınırı.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "bpb.de, Vor 30 Jahren: Deutsch-polnischer Grenzvertrag",
+    "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/215326/vor-30-jahren-deutsch-polnischer-grenzvertrag/",
+    "yer": "giriş",
+    "not": "14.11.1990 antlaşması mevcut Oder-Neiße sınırını kesin olarak teyit etti.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "archontology.org, Poland Polity Style 1989-",
+    "url": "https://www.archontology.org/nations/poland/01_polity4.php",
+    "yer": "31 Dec 1989",
+    "not": "State name changed to Republic of Poland on 31 Dec 1989.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "Britannica, German reunification",
+    "url": "https://www.britannica.com/topic/German-reunification",
+    "yer": "giriş",
+    "not": "Unification treaty went into effect on October 3, 1990.",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "k17-banglades-hindistan-2015",
+  "cift": "BGD-IND",
+  "parca_no": 1,
+  "a_nokta": null,
+  "b_nokta": null,
+  "ref": [
+   88.64,
+   25.63
+  ],
+  "donemler": [
+   [
+    "banglades",
+    "hindistan-cumhuriyeti",
+    "2015-08-01",
+    null
+   ]
+  ],
+  "sinif_not": "2015 Kara Sınırı Anlaşması ve enklav takasıyla oluşan bugünkü hat.",
+  "kaynak": [
+   {
+    "ad": "Migration Policy Institute, India and Bangladesh Swap Territory",
+    "url": "https://www.migrationpolicy.org/article/india-and-bangladesh-swap-territory-citizens-landmark-enclave-exchange",
+    "yer": "giriş",
+    "not": "162 enclaves formally exchanged on August 1, 2015.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "Brookings, India and Bangladesh: Exchanging border enclaves",
+    "url": "https://www.brookings.edu/articles/sambandh-blog-india-and-bangladesh-exchanging-border-enclaves-re-connecting-with-new-citizens/",
+    "yer": "giriş",
+    "not": "2015 agreement: comprehensive settlement of the land boundary.",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "k17-irak-turkiye-1926",
+  "cift": "IRQ-TUR",
+  "parca_no": 1,
+  "a_nokta": null,
+  "b_nokta": null,
+  "ref": [
+   42.68,
+   37.14
+  ],
+  "donemler": [
+   [
+    "irak-kralligi",
+    "turkiye-cumhuriyeti",
+    "1926-06-05",
+    "1958-07-14"
+   ],
+   [
+    "irak-cumhuriyeti",
+    "turkiye-cumhuriyeti",
+    "1958-07-14",
+    null
+   ]
+  ],
+  "sinif_not": "5 Haziran 1926 Ankara Antlaşması bugünkü Türkiye-Irak sınırını çizdi (TDV).",
+  "kaynak": [
+   {
+    "ad": "Uğur Sipahioğlu / Ahmet Gündüz, TDV İA 'Musul'",
+    "url": "https://islamansiklopedisi.org.tr/musul--irak",
+    "yer": "Osmanlılar Dönemi ve Musul Meselesi",
+    "not": "5 Haziran 1926 antlaşmasıyla bugünkü Türkiye-Irak sınırı çizildi.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "TDV İA 'Irak'",
+    "url": "https://islamansiklopedisi.org.tr/irak--ulke",
+    "yer": "Tarih",
+    "not": "14 Temmuz 1958'de subaylar iktidarı ele geçirdi.",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "k17-romanya-bulgaristan-1940",
+  "cift": "BGR-ROU",
+  "parca_no": 1,
+  "a_nokta": null,
+  "b_nokta": null,
+  "ref": [
+   28.57,
+   43.755
+  ],
+  "donemler": [
+   [
+    "romanya-kralligi",
+    "bulgaristan-kralligi",
+    "1940-09-07",
+    "1946-09-15"
+   ],
+   [
+    "romanya-kralligi",
+    "bulgaristan-halk",
+    "1946-09-15",
+    "1947-12-30"
+   ],
+   [
+    "romanya-halk",
+    "bulgaristan-halk",
+    "1947-12-30",
+    "1989-12-22"
+   ],
+   [
+    "romanya-cumhuriyeti",
+    "bulgaristan-halk",
+    "1989-12-22",
+    "1990-11-15"
+   ],
+   [
+    "romanya-cumhuriyeti",
+    "bulgaristan-cumhuriyeti",
+    "1990-11-15",
+    null
+   ]
+  ],
+  "sinif_not": "Craiova (7 Eylül 1940) ile Güney Dobruca Bulgaristan'a geçti ve 1947 barışıyla öyle kaldı; 1878-1913 hattı 'bugünkü sınır' diyen kaynak bulunmadığı için yazılmadı; Tuna kesimi için ayrı ifade yok.",
+  "kaynak": [
+   {
+    "ad": "Treccani, 'Dobrugia'",
+    "url": "https://www.treccani.it/enciclopedia/dobrugia/",
+    "yer": "madde metni",
+    "not": "7 Eylül 1940 Craiova ile Güney Dobruca Bulgaristan'a geçti; 1947 antlaşmasıyla Bulgaristan'da kaldı.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "Treccani (Enciclopedia Italiana), 'Bulgaria'",
+    "url": "https://www.treccani.it/enciclopedia/bulgaria_res-5c638ab1-87e5-11dc-8e9d-0016357eee51_(Enciclopedia-Italiana)/",
+    "yer": "tarih eki",
+    "not": "Cumhuriyet 15 Eylül 1946'da ilan edildi.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "Treccani, 'Romania'",
+    "url": "https://www.treccani.it/enciclopedia/romania/",
+    "yer": "Il regime comunista",
+    "not": "30 Aralık 1947'de Kral Mihai tahttan çekilmeye zorlandı.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "Encyclopaedia Universalis, Roumanie 16-28 décembre 1989",
+    "url": "https://www.universalis.fr/evenement/16-28-decembre-1989-renversement-de-la-dictature-de-nicolae-ceausescu/",
+    "yer": "olay metni",
+    "not": "22 Aralık'ta Ceauşescu yönetiminin yerini Ulusal Kurtuluş Cephesi Konseyi aldı.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "BNR (Bulgar radyosu; akademik değil, yalnız ad değişikliği günü)",
+    "url": "https://old-news.bnr.bg/en/post/101373468/30-years-since-proclamation-of-republic-of-bulgaria",
+    "yer": "15.11.2020 haberi",
+    "not": "Otuz yıl önce bu gün halk cumhuriyetinin adı Bulgaristan Cumhuriyeti oldu.",
+    "okuma": "tam"
+   }
+  ]
+ }
+]
