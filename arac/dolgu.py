@@ -146,6 +146,14 @@ PAYLASIM_NOKTA_TAVAN = int(os.environ.get("MOTOR_DOLGU_NOKTA_TAVAN", "400"))
 # gerekçe: `difference` ile üretilen parça gövdeye DEĞMEZ, tampon şart.
 TEMAS = 0.02
 
+# MÖ DOLGU KISITI (post-it #226, Emre 17 Aralık 2026: "b"). KUSUR (ölçüldü, MÖ 753): deniz kuralı (e) iki
+# deniz arasında 2r'den (403 km) dar karayı, yarımadaya değen devlete yazıyor. Roma gövdesi 12.088 km² iken
+# dolgusu 131.360 km² (bütün İtalya). ÇARE: MÖ günlerinde kapanış yarıçapı küçülür (100 km'den dar boşluk
+# kapanır) ve ince yarıklar da yazılsın diye parça eşiği iner. MS günleri, kodu ve önbelleği aynen kalır
+# (`kesit_dolgu`ya dokunulmaz; yarıçap anahtarda olduğu için MÖ kayıtları ayrı yazılır). 0 = kısıt kapalı.
+MO_YARICAP_KM = float(os.environ.get("MOTOR_DOLGU_MO_YARICAP_KM", "50"))
+MO_ESIK_KM2 = float(os.environ.get("MOTOR_DOLGU_MO_ESIK_KM2", "10"))
+
 # ═══════════════════════════════════════════════════════════════════════════
 # MOTOR-YAMA-5GUN-B-1118 (Emre 18 Kasım 2026) — üç yeni girdi, hepsi çağıran
 # tarafın `kosudan(...)` ile verdiği KESİT BAĞLAMIDIR (modül sabiti değil):
@@ -1946,6 +1954,20 @@ def _cakisma_denetle(parcalar, govdeler=None):
     return n, km
 
 
+def kesit_dolgu_cagli(tarih, govdeler, kara=None, kara_hazir=None, r_km=None, **kw):
+    """`kesit_dolgu` + MÖ kısıtı (bkz. `MO_YARICAP_KM`). MS günlerinde birebir `kesit_dolgu`."""
+    global ESIK_KM2
+    if not (MO_YARICAP_KM > 0 and _gk(tarih) < _gk("0001-01-01")):
+        return kesit_dolgu(govdeler, kara, kara_hazir, r_km=r_km, **kw)
+    eski = ESIK_KM2
+    ESIK_KM2 = MO_ESIK_KM2
+    try:
+        return kesit_dolgu(govdeler, kara, kara_hazir,
+                           r_km=min(YARICAP_KM if r_km is None else r_km, MO_YARICAP_KM), **kw)
+    finally:
+        ESIK_KM2 = eski
+
+
 def kesit_dolgu(govdeler, kara=None, kara_hazir=None, r_km=None, izgara=None, duvar=None, engel=None):
     """Bir kesitteki (tek tarih) bütün A gövdelerinden dolgu parçaları üretir.
 
@@ -2425,8 +2447,8 @@ def _kesit_dongusu(araliklar, kara, cikti, tarihler, ufuk_gun, baglam_fn, ilerle
         _izg, _dv, _en = baglam_fn(n, a)
         _AKTIF["tarih"] = a
         try:
-            parcalar, _rapor = kesit_dolgu(
-                govdeler, kara, kara_hazir, r_km=_r_km, izgara=_izg, duvar=_dv, engel=_en)
+            parcalar, _rapor = kesit_dolgu_cagli(
+                a, govdeler, kara, kara_hazir, r_km=_r_km, izgara=_izg, duvar=_dv, engel=_en)
         except Exception as e:              # DOLGU-HATA-1203: bu günün dolgusu YOK; döngü sürer
             _hata("kesit", "%d gövde" % len(govdeler), e)
             parcalar, _rapor = [], {}
@@ -2770,7 +2792,7 @@ def anlik_isit(dizin, is_dizin, blok=20, kesit_sinir=0):
                             for _ai, (_gf, _gt) in enumerate(_ar_gun) if _gf <= _ag < _gt]
                 _AKTIF["tarih"] = a
                 try:
-                    kesit_dolgu(govdeler, kara, kara_hazir, r_km=_r_km, izgara=_izg, duvar=_dv, engel=_en)
+                    kesit_dolgu_cagli(a, govdeler, kara, kara_hazir, r_km=_r_km, izgara=_izg, duvar=_dv, engel=_en)
                 except Exception as e:      # DOLGU-HATA-1203: işçi düşmez; son geçiş bu kesidi yeniden dener
                     _hata("kesit (ısıtma)", "%d gövde" % len(govdeler), e)
             yapilan_blok += 1
@@ -3113,7 +3135,7 @@ def _ana():
         if _SINA_KAYDIR:
             govdeler = [((k, _temiz(g.buffer(0.001)), an) if k == _SINA_KAYDIR
                          else (k, g, an)) for k, g, an in govdeler]
-        parcalar, rapor = kesit_dolgu(govdeler, kara, kara_hazir)
+        parcalar, rapor = kesit_dolgu_cagli(a, govdeler, kara, kara_hazir)
         sure = time.time() - t2
         sure_top += sure
         engel_top += len(rapor["engellendi"])
