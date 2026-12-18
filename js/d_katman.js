@@ -1017,27 +1017,35 @@ function _dPc(islem, girdiler) {
 function* _dPcDayanikli(islem, govde, parcalar) {
   try { return _dPc(islem, [govde].concat(parcalar)); }
   catch (e) {
-    // Yalnız parçalara KUTUSU değen poligonlar işlenir (MultiPolygon'un poligonları
-    // ayrıktır; değmeyen poligon sonucu değiştirmez). Her parçadan sonra yield:
-    // tek dilimde birikmez, sayfa yanıt verir.
-    var kt = [Infinity, Infinity, -Infinity, -Infinity];
+    // Yedek yol YALNIZ Karpat kutusuna değen parçalar için (MAC ölçümü 18.12.2026:
+    // sınırsız yedek, main'de atlanan büyük gövdelere binlerce parçayı 85 ms/parça
+    // ekleyip 2000 yaslamasını 42 sn'den 23 dk üstüne çıkardı). Kutuya değen parça
+    // yoksa main'deki davranış: hata yukarı fırlar, çağıran gövdeyi atlar.
+    var kutuluParca = [];
     parcalar.forEach(function (mp) {
-      var k = _dKutu(mp);
-      if (k[0] < kt[0]) kt[0] = k[0]; if (k[1] < kt[1]) kt[1] = k[1];
-      if (k[2] > kt[2]) kt[2] = k[2]; if (k[3] > kt[3]) kt[3] = k[3];
+      mp.forEach(function (poli) {
+        if (_dKutuDeger(_dKutu([poli]), _D_UCUNCU_KUTU)) kutuluParca.push(poli);
+      });
     });
+    if (!kutuluParca.length) throw e;
+    var kt = _dKutu(kutuluParca);
+    // Yalnız parçalara KUTUSU değen poligonlar işlenir (MultiPolygon'un poligonları
+    // ayrıktır; değmeyen poligon sonucu değiştirmez).
     var yakin = _dKutudakiler(govde, kt), uzak = [];
     if (yakin !== govde) {
       var set = {};
       yakin.forEach(function (p) { set[_dPoliAnahtar(p)] = 1; });
       uzak = govde.filter(function (p) { return !set[_dPoliAnahtar(p)]; });
     }
-    var sonuc = yakin, atlanan = 0;
-    for (var i = 0; i < parcalar.length; i++) {
-      for (var j = 0; j < parcalar[i].length; j++) {
-        try { sonuc = _dPc(islem, [sonuc, [parcalar[i][j]]]); } catch (e2) { atlanan++; }
-        yield;
-      }
+    // Her parçadan sonra yield (tek dilimde birikmez); 4 sn sınırı yield'lerin
+    // arasını SAYMAZ, yalnız gerçek kesim süresini toplar.
+    var sonuc = yakin, atlanan = 0, harcanan = 0;
+    for (var i = 0; i < kutuluParca.length; i++) {
+      if (harcanan > 4000) { atlanan += kutuluParca.length - i; break; }
+      var t0 = performance.now();
+      try { sonuc = _dPc(islem, [sonuc, [kutuluParca[i]]]); } catch (e2) { atlanan++; }
+      harcanan += performance.now() - t0;
+      yield;
     }
     if (atlanan) console.warn("D YASLAMA: " + islem + " — " + atlanan + " parça atlandı");
     return uzak.length ? sonuc.concat(uzak) : sonuc;
