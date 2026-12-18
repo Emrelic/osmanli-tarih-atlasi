@@ -4146,6 +4146,11 @@ body:not(.gelistirici) .yalniz-gelistirici { display: none !important; }
 }
 #gn-arac button:hover { border-color: #39ff14; }
 #gn-arac button.etkin { background: #39ff14; color: #111; border-color: #39ff14; }
+#gn-arac button { flex: none; }
+#gn-rotus { display: flex; gap: 5px; white-space: nowrap; align-items: center; font-size: 12px; color: #e8ffe0; }
+#gn-rotus label { display: flex; gap: 3px; align-items: center; cursor: pointer; }
+#gn-rotus input { margin: 0; }
+#gn-rotus em { white-space: normal; font-style: normal; font-size: 11px; color: #39ff14; }
 #gn-sayi { margin-left: 3px; font-size: 11px; color: #39ff14; }
 #gn-arac button.etkin #gn-sayi { color: #111; }
 /* ⏳ bekleyen · ✉ okunmamış sayaçları: sıfırdan büyükse göze batar */

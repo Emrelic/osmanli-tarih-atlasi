@@ -645,10 +645,6 @@
       <div id="d-gorunum-grup"></div>
       <label><input type="checkbox" data-katman="harekat" checked> <span>Harekât okları</span><em id="kat-sayi-harekat"></em></label>
       <label><input type="checkbox" data-katman="yollar"> <span>Menzil yolları (1539–1839)</span><em id="kat-sayi-yollar"></em></label>
-      <!-- Rötuşlar: data/rotus.js 0 kayıt (22 Kasım 2026 ölçümü) — kullanıcıdan gizlendi, geliştirici kipinde durur. -->
-      <label class="yalniz-gelistirici"><input type="checkbox" data-katman="rotus" checked> <span>Rötuşlar</span><em id="kat-sayi-rotus"></em></label>
-      <div class="secici-satir yalniz-gelistirici"><button type="button" id="rotus-teklif-dugme"
-        title="Haritaya tıklayarak poligon çiz · çift tık / Enter bitirir · Esc iptal · Backspace son noktayı siler">✏️ Rötuş teklif et</button><em id="rotus-teklif-durum"></em></div>
       <div id="katman-not"></div>
     </div>
     <button id="btn-lejant" title="Harita işaretleri (lejant) — göster / gizle">🗺 Harita işaretleri</button>
@@ -3083,6 +3079,13 @@
 <script src="js/ceviri.js?v=r90432557"></script>
 <script src="data/bolge_etiket_tanim.js?v=r214542328"></script>
 <script src="js/bolge_kronoloji.js?v=r226340679"></script>
+<!-- RÖTUŞ (Emre, 18 Aralık 2026): katman menüsünden çıkarıldı; js/gelistirici.js bu kutuyu geliştirici
+     çubuğunun (#gn-arac) içine taşır. Geliştirici kipi dışında hiçbir yerde görünmez. -->
+<div id="gn-rotus" class="yalniz-gelistirici">
+  <button type="button" id="rotus-teklif-dugme"
+    title="Haritaya tıklayarak poligon çiz · çift tık / Enter bitirir · Esc iptal · Backspace son noktayı siler">✏️ Rötuş teklif et</button><em id="rotus-teklif-durum"></em>
+  <label><input type="checkbox" data-katman="rotus" checked> <span>Rötuşlar</span><em id="kat-sayi-rotus"></em></label>
+</div>
 <script src="js/app.js?v=r37419941"></script>
 <script src="data/devlet_ardil.js?v=r180698976"></script>  <!-- ARDIL-1217: devlet ardıllığı -->
 <script src="data/paylasim_hatlari.js?v=r95148049"></script>
