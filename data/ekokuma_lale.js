@@ -185,7 +185,7 @@ window.EKOKUMA_LALE = [
 
 // ── BİTİŞ VE TEPKİLER ──────────────────────────────────────────────────────
 { id:"lale-devri-tepkiler", tur:"tartisma",
-  teyit:"DUZELTME 16.12 (kismi sonrasi): TDV patrona-isyani + lale-devri maddelerinde bulunmayan 'bardagi tasiran son damla' alintisi ve sefer vergisi cumlesi metinden cikarildi; Tebriz/ordu cumlesi birakildi. Yeni bilgi eklenmedi.",
+  teyit:"DUZELTME 16.12 (kismi sonrasi): TDV patrona-isyani + lale-devri maddelerinde bulunmayan 'bardagi tasiran son damla' alintisi ve sefer vergisi cumlesi metinden cikarildi; Tebriz/ordu cumlesi birakildi. Yeni bilgi eklenmedi.TDV patrona-isyani + lale-devri tam metin okundu (Chrome, 16.12): KISMI - cirağan eglenceleri/helva sohbetleri, kalicilasan imdadiyye vergileri, Pasarofca'ya uzanan siyasi-ekonomik-sosyal gelisme uyusur. Karttaki 'bardagi tasiran son damla' alintisi ve Tebriz/sefer vergisi ayrintisi bu iki maddede bulunamadi (damad-ibrahim-pasa-nevsehirli okunmadi); alinti sadakati teyitsiz. Kart metni degistirilmedi.",
   baslik:"Lâle Devri'ne duyulan tepkiler: israf, yeni vergiler, akraba kayırma ve İran cephesi",
   olay:["1730-08-12|Nâdir","1730-09-25|Patrona"],
   kisa:"TDV'ye göre öfke eğlenceden birikti ama isyanı patlatan siyasetti: Tebriz'in kaybı ve bir türlü sefere çıkmayan ordu.",

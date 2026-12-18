@@ -97,7 +97,7 @@ window.EKOKUMA_MAGAZIN = [
   "not": "Kart iddiayı aktarır, doğrulamaz.",
   "kesinlik": "iddia",
   "kaynak": "TDV: mehmed-ii",
-  "ic_not": "(PAKET-EK-B) Eski `not`un ikinci cümlesi üretim notuydu: 'İddianın kimi suçladığına dair ayrıntılar TDV maddesinde yer almadığı için buraya yazılmadı.'"
+  "ic_not": "(PAKET-EK-B) Eski `not`un ikinci cümlesi üretim notuydu: 'İddianın kimi suçladığına dair ayrıntılar TDV maddesinde yer almadığı için buraya yazılmadı.' | kısmi teyit (MAC 16.12; Hünkârçayırı ordugâhı, nikris): TDV mehmed-ii + İ. H. Uzunçarşılı, 'Fatih Sultan Mehmed'in Ölümü', Belleten, s. 231-233, https://belleten.gov.tr/tam-metin-pdf/3279/tur (zehirlenme sorusu makalede bilerek ele alınmaz). ÇELİŞKİ: Uzunçarşılı ölüm gününü 4 Mayıs 1481 verir, kart 3 Mayıs."
 },
 
 {
@@ -118,7 +118,7 @@ window.EKOKUMA_MAGAZIN = [
   "not": "Kaynaklar vurguda ayrışır: biri zehirlenme ihtimalini açık bırakır, öteki bunun Selim'e yüklenmesini başka kaynaklarla desteklenmiş saymaz. Kart taraf tutmaz.",
   "kesinlik": "tartismali",
   "kaynak": "TDV: bayezid-ii · selim-i",
-  "ic_not": "(PAKET-EK-B) Eski `not`: 'İki TDV maddesi vurguda ayrışır…' — ayrışan maddeler TDV bayezid-ii ve selim-i."
+  "ic_not": "(PAKET-EK-B) Eski `not`: 'İki TDV maddesi vurguda ayrışır…' — ayrışan maddeler TDV bayezid-ii ve selim-i. | çift teyit (MAC 16.12; Çorlu'da rahatsızlanma, 10 Haziran 1512 Abalar köyünde ölüm, zehirlenme tartışması ve Batı kaynaklarındaki söylenti): TDV bayezid-ii ve selim-i + Ahmet Önal, 'II. Bâyezid'in Ölümü Meselesi' (2019), https://dergipark.org.tr/en/download/article-file/3173235."
 },
 
 {
@@ -136,7 +136,7 @@ window.EKOKUMA_MAGAZIN = [
   "metin": "I. Selim 1520 yazında İstanbul'dan Edirne'ye doğru yola çıktı; TDV bu yolculuğun bozulan sağlığı ve şehirdeki veba salgınıyla ilgili olmasını kuvvetle muhtemel sayar. Sırtında çıkan büyük bir ur yüzünden Çorlu'dan öteye gidemedi, iki ay süren tedavi sonuç vermedi ve 21-22 Eylül 1520 gecesi öldü. Ansiklopedi urun 'muhtemelen veba yumrusu' olduğunu yazar; yani teşhis bir ihtimaldir, kesin değildir. Yakın adamı Hasan Can'ın oğlu Hoca Sâdeddin'e anlattığına göre padişah, Hasan Can'ın okuduğu Yâsîn suresini tekrarlarken son nefesini verdi.",
   "not": "Son anlara dair anlatı tek bir tanığa, Hasan Can'a dayanır ve oğlunun eseri aracılığıyla bize ulaşır.",
   "kesinlik": "tartismali",
-  "kaynak": "TDV: selim-i"
+  "kaynak": "TDV: selim-i", "ic_not": "kısmi teyit (MAC 16.12; 1520'de İstanbul'dan Edirne yolunda sırtta çıban/şirpençe, Çorlu civarı, yaklaşık iki ay, 22 Eylül 1520): TDV selim-i + Tüzün, 'Arşiv Belgeleri Işığında Osmanlı Devleti'nde Çıban', KSÜ Sosyal Bilimler Dergisi (2025), https://dergipark.org.tr/tr/download/article-file/3582072. Veba yumrusu ihtimali ve Yâsîn ayrıntısı ikinci kaynakta yok."
 },
 
 {
@@ -173,7 +173,7 @@ window.EKOKUMA_MAGAZIN = [
   "not": "İdamın kendisi kesindir; tartışmalı olan Hürrem'in payıdır. Kaynaklar idam gününü 5 ya da 6 Ekim 1553 olarak verir.",
   "kesinlik": "tartismali",
   "kaynak": "TDV: hurrem-sultan · mustafa-celebi · suleyman-i",
-  "ic_not": "(PAKET-EK-B) Gün ayrışması: TDV suleyman-i 5 Ekim, TDV mustafa-celebi 6 Ekim 1553 Cuma. ekokuma_hanedan.js liste-hanedan-ici-katl-1 '6 Ekim 1553' kullanır; kronoloji maddesi 1553-10-05."
+  "ic_not": "(PAKET-EK-B) Gün ayrışması: TDV suleyman-i 5 Ekim, TDV mustafa-celebi 6 Ekim 1553 Cuma. ekokuma_hanedan.js liste-hanedan-ici-katl-1 '6 Ekim 1553' kullanır; kronoloji maddesi 1553-10-05. | kısmi teyit (MAC 16.12; Nahçıvan seferi yolunda Ereğli ordugâhında idam, yaygın Hürrem-Rüstem anlatısı ve ona yöneltilen yapısal eleştiri): TDV mustafa-celebi + Zahit Atçıl, 'Why Did Süleyman the Magnificent Execute His Son Şehzade Mustafa in 1553?', Osmanlı Araştırmaları 48 (2016), s. 67-103, https://dergipark.org.tr/tr/download/article-file/752469 (idam günü 6 Ekim 1553)."
 },
 
 {
@@ -191,7 +191,7 @@ window.EKOKUMA_MAGAZIN = [
   "metin": "Kanûnî 7 Eylül 1566'da Zigetvar kuşatması sürerken öldü, fakat ölümü büyük bir ustalıkla gizlendi. Sırrı bilen birkaç kişiden biri olan Feridun Bey'e göre iç organları alınıp amber ve miskle hazırlanan naaşı bir tabuta konarak geçici olarak tahtın altına gömüldü. Kırk iki gün sonra ceset gizlice bir arabaya yerleştirildi ve yol boyunca padişah hâlâ yaşıyormuş gibi davranıldı; ölüm ancak II. Selim Belgrad'a gelince resmen ilân edildi. Cenaze töreni üçüncü kez 23 Kasım'da İstanbul'da, Süleymaniye Camii'nde yapıldı ve padişah caminin yanındaki türbesine defnedildi.",
   "not": "Gizleme ayrıntıları olayın içinde bulunan Feridun Bey'in anlatısına dayanır.",
   "kesinlik": "kesin",
-  "kaynak": "TDV: suleyman-i"
+  "kaynak": "TDV: suleyman-i", "ic_not": "çift teyit (MAC 16.12; yalnız naaşın tahnit edilip misk-amberle tahtın altına geçici gömülmesi, 42 gün): TDV suleyman-i + A. U. Peker vd., 'Zigetvar Kanunî Sultan Süleyman Türbe-Palankası'nda Araştırma ve Arkeolojik Çalışmalar 2015-2017', Akdeniz Sanat c. 13 özel ek sayı, s. 92-95, https://dergipark.org.tr/en/download/article-file/821258 | ÇELİŞKİ: aynı makale (s. 95) Feridun Bey'in iç organlardan söz etmediğini yazar; kart iç organların alınmasını Feridun Bey'in anlatısına bağlıyor. Belgrad ilanı ve cenaze günü ikinci kaynakta okunmadı."
 },
 
 {
@@ -228,7 +228,7 @@ window.EKOKUMA_MAGAZIN = [
   "not": "Anlatılan cinayetler, fetih haberinin İstanbul'a ulaşmasıyla başlayan şenliklerin ilk gecesine aittir.",
   "kesinlik": "kesin",
   "kaynak": "TDV: murad-iv",
-  "ic_not": "(PAKET-EK-B) Eski `not` bağlama notuydu: kart fethin kronoloji maddesine (1635-08-08) bağlı; şehzadelerin katli 27 Ağustos 1635, kendi maddesi yok."
+  "ic_not": "(PAKET-EK-B) Eski `not` bağlama notuydu: kart fethin kronoloji maddesine (1635-08-08) bağlı; şehzadelerin katli 27 Ağustos 1635, kendi maddesi yok. | çift teyit (MAC 16.12; Şehzade Bayezid ve Süleyman'ın 26-27 Ağustos 1635'te öldürülmesi): TDV murad-iv + Bekir Gökpınar, ETÜSBED 10 (2020), s. 2, https://dergipark.org.tr/tr/download/article-file/1067687. Şenlik gecesi ve halkın tepkisi ikinci kaynakta okunmadı."
 },
 
 {
@@ -247,7 +247,7 @@ window.EKOKUMA_MAGAZIN = [
   "not": "Bilinç kaybı ayrıntısı tek bir tanığa dayanır. Ölüm günü kaynaklarda 8 ya da 9 Şubat 1640 olarak geçer.",
   "kesinlik": "kesin",
   "kaynak": "TDV: murad-iv · bagdat-kosku",
-  "ic_not": "(PAKET-EK-B) Eski `not`: TDV '15 Şevval 1049 (8 Şubat 1640) Perşembe' der, oysa 8 Şubat 1640 çarşambaya denk gelir. TDV ibrahim--padisah biat törenini 16 Şevval / 9 Şubat Perşembe verir; Gökpınar 2020 (Topçular Kâtibi) ölümü 9 Şubat verir. data/padisahlar.js murad4 olum '1640-02-08' — TUTARSIZLIK, padisahlar.js sahibine raporlandı (denetim/PAKET-EK-B-0914.md)."
+  "ic_not": "(PAKET-EK-B) Eski `not`: TDV '15 Şevval 1049 (8 Şubat 1640) Perşembe' der, oysa 8 Şubat 1640 çarşambaya denk gelir. TDV ibrahim--padisah biat törenini 16 Şevval / 9 Şubat Perşembe verir; Gökpınar 2020 (Topçular Kâtibi) ölümü 9 Şubat verir. data/padisahlar.js murad4 olum '1640-02-08' — TUTARSIZLIK, padisahlar.js sahibine raporlandı (denetim/PAKET-EK-B-0914.md). | kısmi teyit (MAC 16.12; hastalık, 9 Şubat 1640 ölüm, yerine İbrahim, Kasım'ın Bağdat seferinden önce 1638'de öldürülmesi): TDV murad-iv + Bekir Gökpınar, ETÜSBED 10 (2020), s. 2-3, https://dergipark.org.tr/tr/download/article-file/1067687. Aynı odada ölüm ayrıntısı ikinci kaynakta yok."
 },
 
 {
@@ -284,7 +284,7 @@ window.EKOKUMA_MAGAZIN = [
   "metin": "21 Temmuz 1905 cuma günü Yıldız Camii'ndeki cuma selamlığı töreninde Ermeni komitacılar II. Abdülhamid'e karşı bombalı bir suikast düzenledi. TDV'ye göre patlamada tören alanındaki yirmi altı kişi hayatını kaybetti, elli sekiz kişi yaralandı. Padişahı kurtaran şey, camiden çıkışta Şeyhülislâm Cemâleddin Efendi ile ayaküstü beklenenden biraz uzun konuşması oldu.",
   "not": "",
   "kesinlik": "kesin",
-  "kaynak": "TDV: yildiz-camii"
+  "kaynak": "TDV: yildiz-camii", "ic_not": "çift teyit (MAC 16.12; tarih 21 Temmuz 1905, 26 ölü, Şeyhülislâm Cemâleddin ile sohbet): TDV yildiz-camii + Vahdettin Engin, 'Sultan II. Abdülhamid'e Düzenlenen Ermeni Suikasti...', Belleten c. 59 sy. 225 (1995), s. 413-428, https://belleten.gov.tr/tam-metin/2343/tur | ÇELİŞKİ: Engin yaralı sayısını 56 verir (ilk zabıta raporu), kart 58."
 },
 
 {
@@ -323,7 +323,7 @@ window.EKOKUMA_MAGAZIN = [
   "not": "",
   "kesinlik": "kesin",
   "kaynak": "TDV: bayezid-i · ankara-savasi · timur",
-  "ic_not": "(PAKET-EK-B) Metin kişinin akıbetine odaklanacak biçimde yeniden sıralandı (olgular aynı, yeni bilgi eklenmedi). Eski `not`: \"Popüler 'demir kafes' rivayeti okunan üç TDV maddesinde (bayezid-i, ankara-savasi, timur) GEÇMİYOR; akademik dayanağı da bulunamadı, bu yüzden karta yazılmadı. Bağlı madde günü '8-9 Mart' diyor, TDV bayezid-i 8 Mart 1403 veriyor.\" Eski `kaynak`: 'TDV: bayezid-i (gövde okundu, HTTP 200) · ankara-savasi (gövde okundu, HTTP 200) · timur (gövde okundu, HTTP 200) · demir kafes rivayeti: bulunamadı'."
+  "ic_not": "(PAKET-EK-B) Metin kişinin akıbetine odaklanacak biçimde yeniden sıralandı (olgular aynı, yeni bilgi eklenmedi). Eski `not`: \"Popüler 'demir kafes' rivayeti okunan üç TDV maddesinde (bayezid-i, ankara-savasi, timur) GEÇMİYOR; akademik dayanağı da bulunamadı, bu yüzden karta yazılmadı. Bağlı madde günü '8-9 Mart' diyor, TDV bayezid-i 8 Mart 1403 veriyor.\" Eski `kaynak`: 'TDV: bayezid-i (gövde okundu, HTTP 200) · ankara-savasi (gövde okundu, HTTP 200) · timur (gövde okundu, HTTP 200) · demir kafes rivayeti: bulunamadı'. | kısmi teyit (MAC 16.12; esaret ve Akşehir'de ölüm): TDV bayezid-i + M. Fuad Köprülü, 'Yıldırım Bayezid'in İntiharı Mes'elesi', Belleten, https://belleten.gov.tr/tam-metin-pdf/720/tur (Köprülü intihar görüşünü savunur; kart ölüm sebebi söylemiyor). 8 Mart günü ikinci kaynakta okunmadı."
 },
 
 {
@@ -342,7 +342,7 @@ window.EKOKUMA_MAGAZIN = [
   "not": "Tebrik ve af isteği sahnesi yalnız adı verilmeyen bir yabancı gözlemcinin anlatısıdır. Bu katlin ağırlığını padişahın saltanatı boyunca üzerinden muhtemelen atamadığı da yazılır.",
   "kesinlik": "rivayet",
   "kaynak": "TDV: mehmed-iii",
-  "ic_not": "(PAKET-EK-B) Eski `not` son cümlesi: \"Aynı güne bağlı 'kardes-katli-karsilastirmali' merak kartı uygulamanın kurumsal yanını anlatır; bu kart yalnız cülus gecesinin sahnesini taşır.\" Eski `kaynak`: 'TDV: mehmed-iii (gövde okundu, HTTP 200)'."
+  "ic_not": "(PAKET-EK-B) Eski `not` son cümlesi: \"Aynı güne bağlı 'kardes-katli-karsilastirmali' merak kartı uygulamanın kurumsal yanını anlatır; bu kart yalnız cülus gecesinin sahnesini taşır.\" Eski `kaynak`: 'TDV: mehmed-iii (gövde okundu, HTTP 200)'. | kısmi teyit (MAC 16.12; 1595 cülusunda on dokuz şehzadenin öldürülmesi): TDV mehmed-iii + Tuğba Demirci, 'Osmanlı Tarih Kitaplarında III. Mehmed'in Cülusunda Öldürülen On Dokuz Şehzade Meselesi', SKAD c. 5 sy. 9 (2019), s. 147-167, https://dergipark.org.tr/tr/download/article-file/711424. Sahne ayrıntıları ikinci kaynakta okunmadı."
 },
 
 {
@@ -361,7 +361,7 @@ window.EKOKUMA_MAGAZIN = [
   "not": "Falaka ve fal ayrıntıları İngiliz elçisi Lello'nun raporuna dayanır. Bu olayın padişahın ömrünün sonunda iyice içine kapanmasına yol açtığı belirtilir.",
   "kesinlik": "rivayet",
   "kaynak": "TDV: mehmed-iii",
-  "ic_not": "(PAKET-EK-B) Eski `not`: 'Katlin kendi günü (7 Haziran 1603) için kronolojide madde bulunamadı; kart padişahın altı ay sonraki vefat maddesine bağlandı.' Eski `kaynak`: 'TDV: mehmed-iii (gövde okundu, HTTP 200) · 1603-06-07 kronoloji maddesi: bulunamadı'."
+  "ic_not": "(PAKET-EK-B) Eski `not`: 'Katlin kendi günü (7 Haziran 1603) için kronolojide madde bulunamadı; kart padişahın altı ay sonraki vefat maddesine bağlandı.' Eski `kaynak`: 'TDV: mehmed-iii (gövde okundu, HTTP 200) · 1603-06-07 kronoloji maddesi: bulunamadı'. | çift teyit (MAC 16.12; Lello'nun anlatısı, fal/vefk kâğıdı, 7 Haziran 1603 boğdurulma, annesi ve yaklaşık otuz adamın denize atılması): TDV mehmed-iii + İ. H. Uzunçarşılı, 'Üçüncü Mehmed'in Oğlu Şehzade Mahmud'un Ölümü', Belleten sy. 94 (1960), s. 263-268, https://dergipark.org.tr/tr/download/article-file/2999441. İki günlük falaka ayrıntısı ikinci kaynakta bulunamadı."
 },
 
 {
@@ -381,7 +381,7 @@ window.EKOKUMA_MAGAZIN = [
   "not": "Ani rahatsızlık ve fırtına ayrıntıları yalnız Venedik elçisi Contarini'nin raporuna dayanır. Bu padişahtan itibaren hanedanın en büyüğünün tahta geçmesi (ekberiyet) benimsendi ve öteki şehzadeler sarayda kafes arkasında tutulmaya başladı.",
   "kesinlik": "rivayet",
   "kaynak": "TDV: mustafa-i · ahmed-i",
-  "ic_not": "(PAKET-EK-B) Eski `not`: 'Osmanlı kaynaklarından bir karşılığı TDV'de bulunamadı.' Eski `kaynak` HTTP notları taşıyordu. TEKRAR: aynı Contarini rivayeti ekokuma_hanedan.js 'tartisma-ahmed1-kardes-katli-terki' GÖRÜŞ 1'de de geçer — tür farklı (magazin sahne / tartışma açıklama), bilinçli bırakıldı."
+  "ic_not": "(PAKET-EK-B) Eski `not`: 'Osmanlı kaynaklarından bir karşılığı TDV'de bulunamadı.' Eski `kaynak` HTTP notları taşıyordu. TEKRAR: aynı Contarini rivayeti ekokuma_hanedan.js 'tartisma-ahmed1-kardes-katli-terki' GÖRÜŞ 1'de de geçer — tür farklı (magazin sahne / tartışma açıklama), bilinçli bırakıldı. | çift teyit (MAC 16.12; Contarini 1612 raporu: iki kez öldürtme girişimi, ilkinde şiddetli karın ağrısı, ikincisinde fırtına): TDV mustafa-i + Günhan Börekçi, 'İnkırâzın Eşiğinde Bir Hanedan: III. Mehmed, I. Ahmed, I. Mustafa ve 17. Yüzyıl Osmanlı Siyasî Krizi', Dîvân c. 14 sy. 26 (2009/1), s. 45-96 (ilgili s. 61), https://dergipark.org.tr/tr/download/article-file/254564."
 },
 
 {
@@ -401,7 +401,7 @@ window.EKOKUMA_MAGAZIN = [
   "not": "Ağanın iki kararda da rol oynadığı, farklı tarihçilerin anlatıları yan yana konunca ortaya çıkar; ağanın niyetine dair yorumlar o tarihçilere aittir.",
   "kesinlik": "tartismali",
   "kaynak": "TDV: mustafa-i",
-  "ic_not": "(PAKET-EK-B · kutu parti-emrelic-0050 H-0003) Kaynak TDV mustafa-i gövdesi (26.705 kr sayfa, okundu): Peçuylu Târih II, 360-361 (cülus telkini); Hasanbeyzâde (hal' haberi); Peçuylu + Fezleke I, 385-390 (garip haller); Topçular Kâtibi I, 666-670 (kendi isteğiyle çekildi); 'odanın kapıları üstüne kapanarak hapsedildikten sonra'. 'Doksan altı gün' = 22 Kasım 1617 → 26 Şubat 1618 (sayıldı: 96). Halk arasında anlatılan 'kızlarağasının onu odaya kilitlemesi' hikâyesi TDV'de YOK ⇒ yazılmadı. data/olaylar_ek17.js 1639-01-20 maddesinin OKURA GÖRÜNEN `d:` metninde '⚠️ RİVAYET DOĞRULANAMADI' geliştirici damgası duruyor — kronoloji sahibine raporlandı. Emre kartı hal' maddesine istedi ⇒ 1618-02-26 (tek madde); cülus maddesi 1617-11-22 iki madde taşır ⇒ '|ekberiyet'. data/padisahlar.js mustafa1 `skandal` 'Kızlar Ağası'nın … desteklediği rivayet edilir' der; TDV bunu Peçuylu'nun beyanı olarak verir — raporda."
+  "ic_not": "(PAKET-EK-B · kutu parti-emrelic-0050 H-0003) Kaynak TDV mustafa-i gövdesi (26.705 kr sayfa, okundu): Peçuylu Târih II, 360-361 (cülus telkini); Hasanbeyzâde (hal' haberi); Peçuylu + Fezleke I, 385-390 (garip haller); Topçular Kâtibi I, 666-670 (kendi isteğiyle çekildi); 'odanın kapıları üstüne kapanarak hapsedildikten sonra'. 'Doksan altı gün' = 22 Kasım 1617 → 26 Şubat 1618 (sayıldı: 96). Halk arasında anlatılan 'kızlarağasının onu odaya kilitlemesi' hikâyesi TDV'de YOK ⇒ yazılmadı. data/olaylar_ek17.js 1639-01-20 maddesinin OKURA GÖRÜNEN `d:` metninde '⚠️ RİVAYET DOĞRULANAMADI' geliştirici damgası duruyor — kronoloji sahibine raporlandı. Emre kartı hal' maddesine istedi ⇒ 1618-02-26 (tek madde); cülus maddesi 1617-11-22 iki madde taşır ⇒ '|ekberiyet'. data/padisahlar.js mustafa1 `skandal` 'Kızlar Ağası'nın … desteklediği rivayet edilir' der; TDV bunu Peçuylu'nun beyanı olarak verir — raporda. | kısmi teyit (MAC 16.12; 96 günlük saltanat, 26 Şubat 1618 hal'i, kaymakam ve şeyhülislâmın onayı): TDV mustafa-i + Avni Erdemir, Divan Edebiyatı Araştırmaları Dergisi 21 (2018), s. 162, https://dergipark.org.tr/en/download/article-file/3169869. Kızlar Ağası'nın rolü bu metinde yok."
 },
 
 {
@@ -420,7 +420,7 @@ window.EKOKUMA_MAGAZIN = [
   "not": "Fetvanın yırtılması ve kulak-burun ayrıntısı kaynaklarda \"ileri sürülür\" ya da \"bazı tarihçilere göre\" kaydıyla geçer; katlin kendisi kesindir.",
   "kesinlik": "tartismali",
   "kaynak": "TDV: osman-ii",
-  "ic_not": "(PAKET-EK-B) Eski `not` son cümlesi: \"Aynı olayın ay hassasiyetli '1622-05' maddesi (olaylar.js) de var; kart günlü maddeye (olaylar_ek7) bağlandı.\""
+  "ic_not": "(PAKET-EK-B) Eski `not` son cümlesi: \"Aynı olayın ay hassasiyetli '1622-05' maddesi (olaylar.js) de var; kart günlü maddeye (olaylar_ek7) bağlandı.\" | kısmi teyit (MAC 16.12; hac ısrarı ve yeniçeri ocağını kaldıracağı dedikodusu, Yedikule'de boğdurulma, 20 Mayıs 1622): TDV osman-ii + Avni Erdemir, 'Sultan II. Osman (Fârisî) ve Dîvânçesi', Divan Edebiyatı Araştırmaları Dergisi 21 (2018), s. 163-165, https://dergipark.org.tr/en/download/article-file/3169869. Venedik rivayeti (cami fetvası, fetvanın yırtılması) bu metinde yok."
 },
 
 {
@@ -458,7 +458,7 @@ window.EKOKUMA_MAGAZIN = [
   "not": "Kâtib Çelebi idamın cellat Kara Ali eliyle yapıldığını yazar. Tahttan indirildiği günün anlatısı ayrı bir kartta, \"Deli\" lakabının tartışması ise 1644 tarihli maddede yer alır.",
   "kesinlik": "tartismali",
   "kaynak": "TDV: ibrahim--padisah",
-  "ic_not": "(PAKET-EK-B) Eski `not`: \"TDV, Fezleke'deki günün 18 Ağustos olması gerektiğini not eder. Bağlı madde hal ve katli birlikte taşır (8-18 Ağustos). TDV ayrıca XX. yüzyılda yaygınlaşan 'Deli' lakabını reddeder (ayrı madde: 1644-01-01).\" Eski `kaynak`: 'TDV: ibrahim--padisah (gövde okundu, HTTP 200) · ölü: ibrahim (302), ibrahim--osmanli-padisahi (302) · ibrahim-i (200 ama YANLIŞ MADDE: Ağlebî İbrâhim b. el-Ağleb)'. Hal' günü kartı: data/ekokuma_ibrahim.js 'ibrahim-hal-gunu-yumruk-ve-oda-1648'."
+  "ic_not": "(PAKET-EK-B) Eski `not`: \"TDV, Fezleke'deki günün 18 Ağustos olması gerektiğini not eder. Bağlı madde hal ve katli birlikte taşır (8-18 Ağustos). TDV ayrıca XX. yüzyılda yaygınlaşan 'Deli' lakabını reddeder (ayrı madde: 1644-01-01).\" Eski `kaynak`: 'TDV: ibrahim--padisah (gövde okundu, HTTP 200) · ölü: ibrahim (302), ibrahim--osmanli-padisahi (302) · ibrahim-i (200 ama YANLIŞ MADDE: Ağlebî İbrâhim b. el-Ağleb)'. Hal' günü kartı: data/ekokuma_ibrahim.js 'ibrahim-hal-gunu-yumruk-ve-oda-1648'. | çift teyit (MAC 16.12; kilide kurşun akıtılması (Karaçelebizâde), sipahilerin yeniden tahta çıkarma isteği, sadrazam-şeyhülislâm-nakîbüleşraf kararı, hal'den on gün sonra boğulma): TDV ibrahim--padisah + Bekir Gökpınar, 'Osmanlı Kronikleri Işığında Sultan İbrahim ve Dönemi (1640-1648)', ETÜSBED 10 (Nisan 2020), s. 1-22, https://dergipark.org.tr/tr/download/article-file/1067687. Kösem Sultan'a ilişkin ayrışma ikinci kaynakta okunmadı."
 },
 
 {
@@ -519,7 +519,7 @@ window.EKOKUMA_MAGAZIN = [
   "not": "Yıldız Mahkemesi kararı bir yargı hükmüdür, ama mesele günümüze kadar tartışılır; kart taraf tutmaz. Mahkûmlar cezalarını Tâif'te çekti.",
   "kesinlik": "tartismali",
   "kaynak": "TDV: abdulaziz",
-  "ic_not": "(PAKET-EK-B) Eski `not`tan taşındı: \"⚠️ Bağlı madde (olaylar_ek7, 1876-06-04) ölüm yerini 'Çırağan Sarayı' ve soruşturma sonucunu 'intihar' diye veriyor; TDV abdulaziz ölümün Fer'iye Sarayı'nda olduğunu ve 1881 soruşturmasının cinayet kanaatine vardığını yazıyor — madde koordinatörce sınanmalı.\" (hâlâ AÇIK — raporda)"
+  "ic_not": "(PAKET-EK-B) Eski `not`tan taşındı: \"⚠️ Bağlı madde (olaylar_ek7, 1876-06-04) ölüm yerini 'Çırağan Sarayı' ve soruşturma sonucunu 'intihar' diye veriyor; TDV abdulaziz ölümün Fer'iye Sarayı'nda olduğunu ve 1881 soruşturmasının cinayet kanaatine vardığını yazıyor — madde koordinatörce sınanmalı.\" (hâlâ AÇIK — raporda) | kısmi teyit (MAC 16.12; makasla bilek damarları, Hüseyin Avni Paşa'nın ayrıntılı muayeneye izin vermemesi, müphem hekim raporu, sonradan yargılama ve idam hükümleri): TDV abdulaziz + Elif Soylu, 'Sultan Abdülaziz'e Yapılan Darbe ve Şüpheli Ölümü', Telakki Sosyal Bilimler Dergisi c. 4 sy. 6 (2025), s. 11-14, https://dergipark.org.tr/tr/download/article-file/4144604. ÇELİŞKİ: Soylu ölüm gününü 5 Haziran verir, kart 4 Haziran."
 },
 
 {
