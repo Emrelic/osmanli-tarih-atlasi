@@ -1677,3 +1677,12 @@ Güneydoğuda Suriye'ye bırakılan şerit (Sevr md.27) ayrı konu. Okuma alt aj
 | C-HIMAYE-1217-3 | 17.12 | Yaygınlaştırmada sınananlar | tur:"himaye": Tunus, Fas (Fr., İsp.), Mısır Sultanlığı, Kuveyt, Katar, Lahic, Mahra, Kuaytî, Hive. 1900 ve 1920 görünümü ve 375 px telefon bakıldı. Katar/Kuveyt günleri künyedeki eski tabi kaydından; bu oturumda kaynak okunmadı. | AÇIK |
 | C-HIMAYE-1217-4 | 17.12 | Büyük süzeren | Hive için kalın hat bütün Rus gövdesini çevreliyor (kapsayıcı kural). Karar 17.12 (koordinatör aktarımı): «Daralt». Uygulandı: hat yalnız himaye toprağının çevresinde. | ÖDENDİ |
 | C-HIMAYE-1217-5 | 17.12 | Dal çakışması | origin/postit-216 aynı js/app.js, index.html, BORC-DEFTERI.md'ye; emrelic-hat-ft/elle ve mac-hat-* index.html ve defterlere dokunuyor. Üretilmiş damga çatışmasını kapı çözer; app.js birleşimi kapıda bakılmalı. | KAPIYA NOT |
+
+## Post-it #216 — İtalya sınır hatları (17 Aralık 2026)
+
+- **AÇIK KARAR (Emre):** İtalya–Yugoslavya vekil çizgilerinin bir kısmı geoBoundaries SVN (ODbL) ve HRV (CC BY-SA) idarî sınırlarından türedi; bu lisanslar paylaş-aynı şartlı. Varsayılan: atıf `geometri_kaynagi` alanında, çizgiler dalda duruyor; istenmezse başka geometriyle değiştirilecek.
+- **OKUNMADI:** Rapallo antlaşmasının tam metni (Laval Ü. özeti okundu) · Treccani Rapallo maddesi · Lateran antlaşması eki plan.
+- **ZAYIF KAYNAK:** eski Napoli, Romagna Toskana ve Benevento comune listeleri it.wikipedia yardımıyla; Garfagnana, Lucca, Cremona, Trentino comune atamaları tek tek doğrulanmadı. İsviçre 1797-1815 kayıtlarının HLS dayanağı dönemi anlatmıyor.
+- **YAPILMADI:** Piyemonte/Savoya–Ceneviz, Friuli–Gorizia, Cremasco/Asola, Lunigiana/Massa, Presidi/Castro/Piombino, 1796-1814 cumhuriyetlerinin çoğu, Zara anklavı, Fiume kıyısı, 1918-20 ateşkes hattı. Küçük devletler ve enklavlarda (Lucca, Pontecorvo) boya çizgiye tam oturmuyor.
+- **f/t DOĞRULAMA (17.12):** İtalya hatlarında ucu kaynaktan gün hassasiyetinde doğrulanamayan 82 kayıt çıkarıldı, 50 uç düzeltildi (liste `denetim/HAT-FT-CIKAN-ITALYA216-1217.tsv`). `arac/hat_italya_dis.py` / `_ic.py` ve `hat_avrupa.py` GÜNCELLENMEDİ: yeniden koşturulursa çıkanlar geri gelir.
+- **LİSANS KARARI (Emre, 17.12): "Atıfla kalsın"** — SVN/HRV (ODbL, CC BY-SA) geometrili 5 kayıt kalır; atıf `js/app.js` kaynak satırına eklendi (açılışta kapalı, haritayı örtmez). Yukarıdaki AÇIK KARAR kapandı. Doğrulanmadı: menüden açılan satırın OSM atıf ilkesine yetip yetmediği.

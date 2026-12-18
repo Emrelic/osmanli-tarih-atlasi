@@ -926,6 +926,27 @@ function _dSur(it) {
   return r.value;
 }
 function _dSeritTek(h, w) { return _dSur(_dSeritTekAdim(h, w)); }
+// Post-it #216 (16.12.2026) — bir ülkenin TAMAMINI çeviren kapalı halka (enklav).
+// Parça parça şerit kurmak halkada iç/dış yanı karıştırır, ülkenin halka dışındaki
+// petek taşması yer yer kalır (ölçüldü, San Marino 1923). Burada yan bellidir:
+// halkanın içi ülkenin, dışı komşunun. Liste ELLE ve dardır: dışarıda başka toprağı
+// olan bir devletin eksklav halkası (Llivia) buraya girerse ana toprağı komşuya geçer.
+var _D_KAPALI_ULKE = { "san-marino": 1 };
+function _dKapaliUlkeHalkasi(k) {
+  var h = k.hat, son = h[h.length - 1];
+  return h.length > 3 && h[0][0] === son[0] && h[0][1] === son[1] &&
+    (k.taraflar || []).some(function (t) { return _D_KAPALI_ULKE[t]; });
+}
+// İç = halka, dış = halkanın w km genişletilmiş kutusu eksi halka. Halka saat
+// yönünün tersineyse iç soldadır.
+function _dHalkaSeridi(h, w) {
+  var kt = _dKutu([[h]]), dy = w / 110.57, dx = w / (111.32 * Math.cos(kt[1] * Math.PI / 180));
+  var kutu = [[kt[0] - dx, kt[1] - dy], [kt[2] + dx, kt[1] - dy], [kt[2] + dx, kt[3] + dy],
+              [kt[0] - dx, kt[3] + dy], [kt[0] - dx, kt[1] - dy]];
+  var ic = [[h]], dis = [[kutu, h]], A = 0;
+  for (var i = 0; i + 1 < h.length; i++) A += h[i][0] * h[i + 1][1] - h[i + 1][0] * h[i][1];
+  return { sol: A > 0 ? ic : dis, sag: A > 0 ? dis : ic, kapsam: [[kutu]] };
+}
 function* _dSeritTekAdim(h, w) {
   var sol = [], sag = [], onceki = null;
   for (var i = 0; i + 1 < h.length; i++) {
@@ -1026,7 +1047,9 @@ var _dKumeOnbellek = {};
 function* _dSeritTekOnbellekliAdim(kayit, w) {
   var a = kayit.id + "@" + w;
   // Yarıda kesilen hesap önbelleğe YAZILMAZ (yalnız tamamlanan sonuç yazılır).
-  if (!_dSeritOnbellek[a]) _dSeritOnbellek[a] = yield* _dSeritTekAdim(_dSadelestir(kayit.hat, w * _D_SADE_ORAN), w);
+  if (!_dSeritOnbellek[a]) _dSeritOnbellek[a] = _dKapaliUlkeHalkasi(kayit)
+    ? _dHalkaSeridi(kayit.hat, w)
+    : yield* _dSeritTekAdim(_dSadelestir(kayit.hat, w * _D_SADE_ORAN), w);
   return _dSeritOnbellek[a];
 }
 function _dSeritTekOnbellekli(kayit, w) { return _dSur(_dSeritTekOnbellekliAdim(kayit, w)); }
@@ -1377,7 +1400,12 @@ function* _dYaslaAdim(gun, isler, atlanan, imza, sonucAnahtari) {
         var ktSol = _dKutu(s.sol), ktSag = _dKutu(s.sag);
         var grSol = _dKutudakiler(x.gr.poli, ktSol), gsSag = _dKutudakiler(x.gs.poli, ktSag);
         // sağ tarafın sol şeride taşan gövdesi → sol tarafa geçer
-        var a = _dPc("intersection", [s.sol, grSol]);
+        // Ülke halkası (#216): içerisi BÜTÜNÜYLE ülkenindir — motorun peteği
+        // halkayı hiç içermeyebilir (ölçüldü: San Marino gövdesi Monte Titano'nun
+        // güneyinde, halka içinde 0 km²), o yüzden içeri komşu gövdesine bakılmadan
+        // verilir ve yön denetimi aranmaz (yan, halkanın geometrisinden bellidir).
+        var halka = _dKapaliUlkeHalkasi(x.kayit);
+                var a = halka ? s.sol : _dPc("intersection", [s.sol, grSol]);
         // sol tarafın sağ şeride taşan gövdesi → sağ tarafa geçer
         var b = _dPc("intersection", [s.sag, gsSag]);
         yield;
@@ -1396,7 +1424,7 @@ function* _dYaslaAdim(gun, isler, atlanan, imza, sonucAnahtari) {
         var tekYanTasmasi = !(solYanlis > solDogru && sagYanlis > sagDogru) &&
           (solDogru >= 3 * solYanlis || sagDogru >= 3 * sagYanlis) &&
           solDogru >= (x.kayit.yasla_en_az_km2 || _D_YASLA_EN_AZ_KM2) && sagDogru >= (x.kayit.yasla_en_az_km2 || _D_YASLA_EN_AZ_KM2);  // mikro devlet: kayit kendi esigini verebilir (post-it #221)
-        if (!(solDogru > solYanlis && sagDogru > sagYanlis) && !tekYanTasmasi) {
+        if (!halka && !(solDogru > solYanlis && sagDogru > sagYanlis) && !tekYanTasmasi) {
           throw { atla: "yön doğrulanamadı (sol gövde doğru/yanlış yanda " + Math.round(solDogru) + "/" +
                         Math.round(solYanlis) + " km², sağ " + Math.round(sagDogru) + "/" + Math.round(sagYanlis) + ")" };
         }

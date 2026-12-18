@@ -1497,7 +1497,10 @@ function devletGuncelle(t) {
         for (var k = 0; k < mp.length; k++) {
           var dis = mp[k][0];
           if (!dis || dis.length < 4) continue;
-          et.push({ ad: etAd, id: s.id, c: etiketNoktasi(dis), alan: halkaAlan(dis),
+          // Post-it #216: San Marino'nun petegi Monte Titano'yu icermiyor; govde
+          // hatta yaslaninca (d_katman.js) yazi eski yerde, Italya'nin ustunde kaliyordu.
+          et.push({ ad: etAd, id: s.id, alan: halkaAlan(dis),
+                    c: s.id === "san-marino" ? [12.446, 43.86] : etiketNoktasi(dis),
                     tb: tabiYazisi(s.id, t) });
         }
         break;
@@ -2750,7 +2753,7 @@ var harita = new maplibregl.Map({
         //    beyan ediyor (HTML: CC BY-NC · ZIP: Open Publication License) ve
         //    aralarında seçim YAPILMADI — daha DAR olana uyuluyor, böylece
         //    hangisi geçerli olursa olsun ihlal doğmuyor.
-        attribution: "Altlık: Esri World Physical Map | Coğrafya verisi: Natural Earth (kamu malı) | Koridor ağı: OWTRAD (T. M. Ciolek, ANU) — CC BY-NC 2.5, kaynak harita: İnalcık 2000 | Tarihî sınırlar: bu projenin kendi verisi"
+        attribution: "Altlık: Esri World Physical Map | Coğrafya verisi: Natural Earth (kamu malı) | Koridor ağı: OWTRAD (T. M. Ciolek, ANU) — CC BY-NC 2.5, kaynak harita: İnalcık 2000 | Tarihî sınırlar: bu projenin kendi verisi | Bazı sınır çizgileri: geoBoundaries — ISTAT (CC BY 3.0); © OpenStreetMap katkıcıları (ODbL 1.0, CC BY-SA 2.0)"
       }
     },
     layers: [
