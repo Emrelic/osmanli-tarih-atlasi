@@ -217,9 +217,32 @@ def sinav_m4():
           "hatta değen parça her iki hâlde geçer")
 
 
+# ───────────────────────── #175 yaslama iki hücre ─────────────────────────
+def sinav_y175():
+    print("#175 MOTOR_YASLAMA_IKI_HUCRE — `dogal_hatta_yasla` izin kısıtı (sentetik Tuna)")
+    from shapely.geometry import box
+    from shapely.ops import nearest_points
+    ns = _geo_ns()
+    cek("uret_petek.py", {"dogal_hatta_yasla", "KORUMA_PAYI"}, ns)
+    from shapely.geometry import LineString, Point
+    from shapely.strtree import STRtree
+    tohum = [Point(5, 5)]
+    ns.update({"NEHIR_HAT": LineString([(-1, 0), (1, 0)]), "SIRT_HAT": None, "_SEED_AGACI": STRtree(tohum),
+               "noktalar": tohum, "YERLER": [{"ad": "uzak"}], "_YASLAMA_IPTAL": [], "_YASLAMA_KISIT": [],
+               "nearest_points": nearest_points})
+    cs = [(0.0, 0.27)]                         # Tuna'ya 0,27° (eşik 0,30°): eskiden nehre çekilir
+    f = ns["dogal_hatta_yasla"]
+    bekle(f(cs) == [(0.0, 0.0)], "izin yok (bayrak kapalı): köşe nehre çekilir (eski)")
+    bekle(f(cs, izin=box(-1, 0.1, 1, 1)) == [(0.0, 0.27)], "hedef iki hücrenin DIŞINDA: köşe yerinde")
+    bekle(len(ns["_YASLAMA_KISIT"]) == 1 and ns["_YASLAMA_KISIT"][0][2] == "nehir", "reddedilen sayıldı")
+    bekle(f(cs, izin=box(-1, -1, 1, 1)) == [(0.0, 0.0)], "hedef iki hücrenin İÇİNDE: yaslama sürer")
+
+
 if __name__ == "__main__":
     hangi = sys.argv[1] if len(sys.argv) > 1 else "hepsi"
     t0 = time.time()
+    if hangi in ("y175", "hepsi"):
+        sinav_y175()
     if hangi in ("m12", "hepsi"):
         sinav_m12()
     if hangi in ("m3", "hepsi"):

@@ -3289,11 +3289,22 @@ def sikla(cs, adim=0.22):
 KORUMA_PAYI = 0.06          # ~6.7 km; peteğin asgarî yarıçapı
 
 
-def dogal_hatta_yasla(cs, nehir_mes=0.30, sirt_mes=0.35, koruma=KORUMA_PAYI):
+# 🆕 MOTOR-YASLAMA-IKI-HUCRE-1110 (post-it #175, Uyvar–Estergon girintisi 1676; Emre onayı 11.11.2026,
+#   MOTOR-KOD-1218'de koda alındı): yaslama köşeyi 0,30° (~33 km) içindeki EN YAKIN nehre çeker ve kenarın
+#   YÖNÜNE bakmaz; Uyvar|Léva kenarı Tuna'ya DİK uzanır, köşeleri Tuna'ya çekilince Uyvar'ın ~187 km²'si
+#   Léva'ya geçer. ÇARE: köşe yalnız kenarın AYIRDIĞI iki ham hücrenin birleşimi içine yaslanabilir.
+# Bayrak: MOTOR_YASLAMA_IKI_HUCRE=1. Kapalıyken `izin` hep None ⇒ çıktı BİT BİT aynı.
+YASLAMA_IKI_HUCRE = os.environ.get("MOTOR_YASLAMA_IKI_HUCRE") == "1"
+_YASLAMA_KISIT = []                 # kısıt yüzünden reddedilen yaslamalar (x, y, tür)
+
+
+def dogal_hatta_yasla(cs, nehir_mes=0.30, sirt_mes=0.35, koruma=KORUMA_PAYI, izin=None):
     """Petek sınırını en yakın doğal engele çeker:
        1) yakında nehir varsa nehir yatağına (sınır nehri takip eder)
        2) yoksa dağ sırtına (sınır sırttan geçer)
        3) ikisi de yoksa Voronoi hattı kalır (iki şehrin tam ortası).
+    `izin`: verilirse hedef nokta bu geometrinin içinde olmalı (kenarın iki ham
+    hücresi — MOTOR_YASLAMA_IKI_HUCRE); değilse köşe yerinde kalır.
     NOT: MultiLineString üzerinde project/interpolate parçalar arasında kayar ve
     sınırı kıtanın öbür ucuna fırlatır; bu yüzden nearest_points kullanılır."""
     yeni = []
@@ -3313,6 +3324,10 @@ def dogal_hatta_yasla(cs, nehir_mes=0.30, sirt_mes=0.35, koruma=KORUMA_PAYI):
         d_q, d_p = noktalar[j].distance(q), noktalar[j].distance(p)
         if d_q < koruma and d_q < d_p:
             _YASLAMA_IPTAL.append(YERLER[j]["ad"])
+            yeni.append((x, y))
+        elif izin is not None and not izin.covers(q):
+            _YASLAMA_KISIT.append((round(x, 3), round(y, 3),
+                                   "nehir" if dn < nehir_mes and dn <= ds else "sırt"))
             yeni.append((x, y))
         else:
             yeni.append((q.x, q.y))
@@ -4042,15 +4057,31 @@ print(f"  {len(_kenarlar)} kenar")
 
 asama("Kenarlar doğal hatlara yaslanıp yumuşatılıyor")
 _puruzsuz = []
+_yk_agac = STRtree(PETEK) if YASLAMA_IKI_HUCRE else None
+
+
+def _iki_hucre(ln):
+    """Kenarın AYIRDIĞI ham hücrelerin birleşimi (orta noktası sınırında duranlar)."""
+    m = ln.interpolate(0.5, normalized=True)
+    ks = [int(k) for k in _yk_agac.query(m.buffer(1e-7))
+          if not PETEK[int(k)].is_empty and PETEK[int(k)].boundary.distance(m) < 1e-7]
+    return unary_union([PETEK[k] for k in ks]).buffer(1e-9) if ks else None
+
+
 for _kn_i, ln in enumerate(_kenarlar, 1):
     ilerleme(_kn_i, len(_kenarlar), 1000, "kenar")
     cs = list(ln.coords)
     if all(_kutuda(x, y) for x, y in cs):        # BOLGE çerçevesi düz kalır
         _puruzsuz.append(ln); continue
     bas, son = cs[0], cs[-1]
-    cs = dogal_hatta_yasla(sikla(cs))
+    cs = dogal_hatta_yasla(sikla(cs), izin=_iki_hucre(ln) if YASLAMA_IKI_HUCRE else None)
     cs[0], cs[-1] = bas, son                     # düğümler sabit: komşu kenarlar aynı noktada buluşur
     _puruzsuz.append(LineString(chaikin_acik(cs, 2)))
+if YASLAMA_IKI_HUCRE:
+    print(f"  🧷 YASLAMA İKİ HÜCRE (MOTOR_YASLAMA_IKI_HUCRE=1): {len(_YASLAMA_KISIT):,} köşe "
+          f"kenarın iki ham hücresi DIŞINA yaslanacaktı, yerinde bırakıldı "
+          f"(nehir {sum(1 for r in _YASLAMA_KISIT if r[2] == 'nehir'):,} · "
+          f"sırt {sum(1 for r in _YASLAMA_KISIT if r[2] == 'sırt'):,})")
 
 asama("Hücreler geri kuruluyor (polygonize)")
 # ⚠️ ULP kuralı: bütün yüzler TEK bir polygonize'dan çıkmalı ve hücreler

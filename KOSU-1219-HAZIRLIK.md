@@ -16,7 +16,7 @@ Emre kararları: K1 evet · K2 sürtünmeli · K3 girinti + eksklav yolu bu koş
 `O=$HOME/atlas-kosu-1219.noindex`, ağaç `$O/agac` = bu dalın worktree'si, ve `export` satırına EK:
 
 ```
-MOTOR_OLU_DEVIR=1 MOTOR_SAHIPSIZ_DEVIR=1 MOTOR_SK_UC_KARARSIZ=1 MOTOR_SK_KOPUK_KES=1 \
+MOTOR_YASLAMA_IKI_HUCRE=1 MOTOR_OLU_DEVIR=1 MOTOR_SAHIPSIZ_DEVIR=1 MOTOR_SK_UC_KARARSIZ=1 MOTOR_SK_KOPUK_KES=1 \
 MOTOR_DOLGU_DUVAR_A=1 MOTOR_DOLGU_MO_YARICAP_KM=0 MOTOR_DOLGU_MO_YALNIZ_ESIK=1 \
 MOTOR_DOLGU_ARA_PAYLASIM=1 MOTOR_DOLGU_GIRINTI=1 MOTOR_DOLGU_ENKLAV_YOL=1
 ```
@@ -36,6 +36,7 @@ MOTOR_DOLGU_ARA_PAYLASIM=1 MOTOR_DOLGU_GIRINTI=1 MOTOR_DOLGU_ENKLAV_YOL=1
 | M5b ara paylaşım | `MOTOR_DOLGU_ARA_PAYLASIM=1` | Ⓑ | birim `_dolgu_ek_sinav.py` (sentetik) | ✅ şerit ikiye bölünür, alan %100, çakışma 0, tavan ötesi boş |
 | M5c geniş girinti | `MOTOR_DOLGU_GIRINTI=1` | Ⓑ | birim (sentetik U cebi) | ✅ cep dolar; iki ağızlı / %60 dışı cep dolmaz |
 | M5d eksklav yolu | `MOTOR_DOLGU_ENKLAV_YOL=1` | Ⓑ | birim (sentetik eksklav) | ✅ koridor kurulur; arada devlet/duvar ya da >400 km ise yok |
+| #175 yaslama iki hücre (Emre onayı 11.11) | `MOTOR_YASLAMA_IKI_HUCRE=1` | A (kenar yaslama) | birim sentetik + #175 pencere ölçümü (11.11) | ✅ köşe iki ham hücre dışına yaslanmaz; pencerede Uyvar +287 km², ~1.990 km² yer değiştirdi (bilinen bedel) |
 | M6 şerit emme | — | — | — | kodlanmadı (kök ölçülmedi; tasarım: ölçüm koşudan önce) |
 | M7 kıymık süpürme | — | — | — | kodlanmadı (bu işin kapsamında değildi) |
 
