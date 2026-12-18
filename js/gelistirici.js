@@ -1483,6 +1483,7 @@
     sayac("⏳", "Cevabını / kararını bekleyen notlar (son sözü Claude söyledi)", "gn-bekleyen", "bekleyen");
     sayac("✉", "Okunmamış Claude mesajları", "gn-okunmamis", "okunmamis");
     sayac("🔓", "Sahipsiz notlar = açılması gereken yeni /postit oturumu sayısı", "gn-sahipsiz", "sahipsiz");
+    if ($("gn-rotus")) a.appendChild($("gn-rotus"));   // rötuş teklifi: düğmeyi app.js id ile bağlar, yalnız yeri değişir
     d("⟳", "Notları yeniden yükle", function () {
       notlariYukle().then(function (l) { bildir(l.length + " açık not"); }).catch(function (e) { bildir(e.message, true); });
     });

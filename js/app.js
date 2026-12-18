@@ -1091,7 +1091,7 @@ function rotusAnahtar(acik) {
   // Rozetin METNİ öteki kutulardaki gibi katman sayısıdır (genel döngü yazar);
   // kayıt sayısı İPUCUNDA — ikisi aynı alana yazılınca genel döngü eziyordu
   // (tarayıcıda ölçüldü: metin "1", ipucu "kayıt yok").
-  var kutu = document.querySelector('#katman-grup input[data-katman="rotus"]');
+  var kutu = document.querySelector('#gn-rotus input[data-katman="rotus"]');
   var lbl = kutu && kutu.parentNode;
   if (lbl) {
     var n = rotusListe().length;
@@ -1206,11 +1206,13 @@ function rotusCizimKur() {
   //    işaretçileri onları hiç görmez); tuşlar `window` yakalamasında ÖNCE gelir.
   //    Sürükleme (kaydırma) nokta EKLEMEZ: 4 px'ten fazla kayan tık sayılmaz.
   var kap = harita.getContainer(), _basma = null;
+  // Geliştirici çubuğu harita kabının İÇİNDE: oradaki tık nokta sayılmaz, düğmeye ulaşır.
+  function cubukta(e) { return !!(e.target.closest && e.target.closest("#gn-arac")); }
   kap.addEventListener("mousedown", function (e) {
     if (ROTUS_CIZIM.acik) _basma = [e.clientX, e.clientY];
   }, true);
   kap.addEventListener("click", function (e) {
-    if (!ROTUS_CIZIM.acik) return;
+    if (!ROTUS_CIZIM.acik || cubukta(e)) return;
     e.stopPropagation(); e.preventDefault();
     if (_basma && Math.abs(e.clientX - _basma[0]) + Math.abs(e.clientY - _basma[1]) > 4) return;
     var r = harita.getCanvas().getBoundingClientRect();
@@ -1222,7 +1224,7 @@ function rotusCizimKur() {
     rotusCizimCiz();
   }, true);
   kap.addEventListener("dblclick", function (e) {
-    if (!ROTUS_CIZIM.acik) return;
+    if (!ROTUS_CIZIM.acik || cubukta(e)) return;
     e.stopPropagation(); e.preventDefault();
     rotusCizimBitir(false);
   }, true);
@@ -22064,7 +22066,8 @@ function katmanSeciciKur() {
       return;
     }
 
-    menu.querySelectorAll("input[data-katman]").forEach(function (kutu) {
+    // Rötuş kutusu geliştirici çubuğunda (#gn-rotus), ötekiler menüde.
+    document.querySelectorAll("#katman-grup input[data-katman], #gn-rotus input[data-katman]").forEach(function (kutu) {
       var a = kutu.getAttribute("data-katman");
       var acik = kutu.checked;
 
@@ -22206,6 +22209,8 @@ function katmanSeciciKur() {
   })();
 
   menu.addEventListener("change", uygula);
+  var rotusKutu = document.getElementById("gn-rotus");
+  if (rotusKutu) rotusKutu.addEventListener("change", uygula);
   // Stil hazır olunca KENDİLİĞİNDEN tazele — kullanıcı ikinci kez
   // tıklamak zorunda kalmasın. `styledata` katman eklendikçe de gelir,
   // o yüzden sayılar canlı kalır.
