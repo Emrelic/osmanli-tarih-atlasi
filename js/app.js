@@ -5723,7 +5723,10 @@ function sehirGuncelle(t) {
   // bir zaman çubuğu adımında kabul edilemez. Tavan 20 denemeyi (~240 ms)
   // bağlar; z8 ve altındaki her sahne bu tavanın ALTINDA kaldığı için Emre'nin
   // vakası tam kapsanır, kalabalık uzak zoomda eskisi gibi ELEMEYLE çözülür.
-  var AYNALA_TAVAN = 20;
+  // #186 (18 Aralık 2026): z8'de Tuna boyu sahnesi 26 deneme istiyor, 20'de
+  // Zimnicea'ya sıra gelmiyordu. Ölçüm: z8'de 26 deneme ile toplam ~20 ms. Yakın
+  // zoomda tavan 60; uzakta (kalabalık) 20 kalır.
+  var AYNALA_TAVAN = harita.getZoom() >= 7 ? 60 : 20;
   var aynalaDeneme = 0;
   var tutulan = [];
   // ⚠️ ELEME ERTELENİR. `mk.remove()` bir DOM yazmasıdır; döngünün içinde
@@ -5738,6 +5741,15 @@ function sehirGuncelle(t) {
   function _carpisanIdx(r, liste) {
     for (var q = 0; q < liste.length; q++) if (_kesisir(r, liste[q].r)) return q;
     return -1;
+  }
+  // Post-it #186 (Zimnicea ↔ Ziştovi, karşılıklı kıyı): aynı boylamdaki çiftte biri
+  // aynalanınca adlar iki yana açılır, kutular yalnız NOKTA payında (~3 px) değer ve
+  // eski sınama bunu çakışma sayıp birini eliyordu. Yatay taşma nokta genişliğini
+  // (5 px + 3 px kenarlık) aşmıyor ve noktalar dikeyde ayrıksa çift sığmış sayılır.
+  function _ciftCakisir(a, b) {
+    if (!_kesisir(a, b)) return false;
+    var yatay = Math.min(a.right, b.right) - Math.max(a.left, b.left);
+    return yatay > 8 || Math.abs(a.top - b.top) < 8;
   }
   for (var ci = 0; ci < yerlesenSehir.length; ci++) {
     var r = kutular[ci];
@@ -5758,7 +5770,9 @@ function sehirGuncelle(t) {
         // `mm` henüz `tutulan`da değil, kimse onun kutusuna dayanmıyor.
         mm.ic.classList.add("sol");
         var r2 = mm.ic.getBoundingClientRect();
-        if (r2.width && _carpisanIdx(r2, tutulan) < 0) { r = r2; kurtuldu = true; }
+        var oteki = tutulan.slice();
+        oteki.splice(ck, 1);
+        if (r2.width && !_ciftCakisir(r2, o.r) && _carpisanIdx(r2, oteki) < 0) { r = r2; kurtuldu = true; }
         else mm.ic.classList.remove("sol");
       } else if (!o.aynali) {
         // Tutulan BATIDA — kural TUTULANI sola yaslar; yeri boşalınca yeni gelen
@@ -5780,7 +5794,7 @@ function sehirGuncelle(t) {
         var o2 = o.m.ic.getBoundingClientRect();
         var digerleri = tutulan.slice();
         digerleri.splice(ck, 1);
-        if (o2.width && _carpisanIdx(o2, digerleri) < 0 && !_kesisir(o2, r) &&
+        if (o2.width && _carpisanIdx(o2, digerleri) < 0 && !_ciftCakisir(o2, r) &&
             _carpisanIdx(r, digerleri) < 0) {
           o.r = o2; o.aynali = true; kurtuldu = true;
         } else {
