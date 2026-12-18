@@ -635,6 +635,26 @@ etiketi basması. İkisi de ayrı iş, ikisi de yazılmadı.
 
 ---
 
+### `taninma:` — TANINMAYAN FİİLÎ DEVLET *(Emre, 18 Aralık 2026 · post-it #260)*
+
+```js
+taninma:[{ durum:"taninmadi", hukuki:"moldova", f:"1991-08-27", kaynak:"AİHM Ilaşcu (2004) § 3" }]
+```
+| alan | ne |
+|---|---|
+| `durum` | `taninmadi` (hiçbir BM üyesi tanımıyor) \| `kismi` (tanıyanlar BM üyelerinin yarısından az) |
+| `hukuki` | toprağın hukuken ait olduğu devletin `id`i; ömrü dilimin tamamını örtmeli |
+| `f` / `t` | dilimin ilk günü (dahil) / bitişi (hariç). `t` yoksa künye de açık uçlu olmalı |
+| `kaynak` | zorunlu; okunmayan kaynak `ic_not`ta "okunmadı" diye yazılır |
+| `ic_not` | isteğe bağlı |
+
+- **Ölçüt FİİLÎ durumdur** (Emre, 18 Aralık 2026): toprağını fiilen yöneten ya da başka devletin himaye ettiği
+  parça kendi rengiyle boyanır. `taninma:` boyayı değiştirmez; BM üyesi olmayan ve üyelerin yarısından azının
+  tanıdığı böyle devletlere (1945 sonrası) yazılır. Toprağını fiilen yönetmeyen "gölge" devlete yazılmaz.
+- Dizi `tabi:` gibi zamanlıdır: durum ya da hukukî sahip değişince yeni dilim açılır, dilimler çakışmaz.
+- **Okuyan:** `js/app.js` `taninmaYazisi` (etikete "tanınmıyor" / "kısmen tanınıyor") ve `taninmayanKenarGuncelle` (kesikli sınır).
+  Motor okumaz, koşu gerektirmez. **Denetleyen:** `arac/denetle.py` Değişmez 4t.
+
 ### 🆕 `bk:` — ZAMANLI BAŞKENT *(karar: 1.MURAT, 2 Eylül 2026)*
 
 ```js

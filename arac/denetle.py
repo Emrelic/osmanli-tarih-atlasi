@@ -2712,6 +2712,68 @@ def _devletler_yukle():
 _DEVLETLER_HAM = None
 
 
+TANINMA_DURUM = ("taninmadi", "kismi")
+TANINMA_ALAN = {"durum", "hukuki", "f", "t", "kaynak", "ic_not"}
+TANINMA_TUR = ("taninmamis-devlet", "fiili-devlet")
+
+
+def degismez4t(ham):
+    """Künye `taninma:[…]` dilimleri (şema VERI-YAPISI.md, post-it #260).
+
+    Döner (hatalar, dilim sayısı, taninma'sız tanınmamış/fiilî künyeler).
+    Günler ISO metin olarak karşılaştırılır: alan 1945 sonrası içindir.
+    """
+    import datetime
+    omur = {d["id"]: (d.get("f"), d.get("t")) for d in ham if d.get("id")}
+    hata, n, eksik = [], 0, []
+
+    def gun_mu(x):
+        try:
+            return isinstance(x, str) and len(x) == 10 and bool(datetime.date.fromisoformat(x))
+        except ValueError:
+            return False
+
+    for d in ham:
+        kid = d.get("id")
+        if "taninma" not in d:
+            if d.get("tur") in TANINMA_TUR:
+                eksik.append(kid)
+            continue
+        dilim = d["taninma"]
+        if not isinstance(dilim, list) or not dilim or not all(isinstance(x, dict) for x in dilim):
+            hata.append((kid, "taninma dolu bir dilim dizisi değil"))
+            continue
+        kf, kt = omur.get(kid, (None, None))
+        onceki = None
+        for x in sorted(dilim, key=lambda v: str(v.get("f"))):
+            n += 1
+            f, t, h = x.get("f"), x.get("t"), x.get("hukuki")
+            ad = f"{f}→{t or 'açık'}"
+            if set(x) - TANINMA_ALAN:
+                hata.append((kid, f"{ad} bilinmeyen alan: {sorted(set(x) - TANINMA_ALAN)}"))
+            if x.get("durum") not in TANINMA_DURUM:
+                hata.append((kid, f"{ad} durum sözlük dışı: {x.get('durum')!r}"))
+            if not str(x.get("kaynak") or "").strip():
+                hata.append((kid, f"{ad} kaynak yok"))
+            if not gun_mu(f) or ("t" in x and not gun_mu(t)):
+                hata.append((kid, f"{ad} gün biçimi YYYY-AA-GG değil"))
+                continue
+            if t and f >= t:
+                hata.append((kid, f"{ad} ters ya da sıfır uzunlukta"))
+            if (kf and f < kf) or (kt and (not t or t > kt)):
+                hata.append((kid, f"{ad} künye ömrünü aşıyor ({kf}→{kt or 'açık'})"))
+            if h not in omur or h == kid:
+                hata.append((kid, f"{ad} hukuki geçersiz: {h!r}"))
+            else:
+                hf, ht = omur[h]
+                if (hf and f < hf) or (ht and (not t or t > ht)):
+                    hata.append((kid, f"{ad} hukukî sahip {h} o dilimde yaşamıyor ({hf}→{ht or 'açık'})"))
+            if onceki is not None and (onceki == "" or f < onceki):
+                hata.append((kid, f"{ad} önceki dilimle çakışıyor"))
+            onceki = t or ""
+    return hata, n, eksik
+
+
 def _devletler_harita():
     """`harita:` TAKMA ADI → [(f, t, id)] · bir takma ad ÇOK künyeye bakabilir.
 
@@ -7462,6 +7524,16 @@ def main():
         print("               ⚠️ 'ölçülemedi' TEMİZ DEĞİLDİR. Ayrı kova.")
         olculemedi("Değişmez 4", "node yok ya da devletler.js ayrıştırılamadı")
     else:
+        t_hata, t_n, t_eksik = degismez4t(_DEVLETLER_HAM or [])
+        if t_hata:
+            ihlal = True
+        print(f"\nDeğişmez 4t {'✗' if t_hata else '✓'}  {len(t_hata)} bozuk `taninma:` dilimi "
+              f"(dilim {t_n}) — şema · ömür · çakışma")
+        for kid, neden in t_hata:
+            print(f"    {kid:<28} {neden}")
+        if t_eksik:
+            print(f"               i taninma yazılmamış tanınmamış/fiilî künye: {len(t_eksik)} "
+                  f"(ihlal değil): {', '.join(t_eksik)}")
         n4 = len(hayalet)
         durum4 = "✓" if n4 <= BEKLENEN_HAYALET else "✗"
         if n4 > BEKLENEN_HAYALET:

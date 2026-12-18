@@ -1245,6 +1245,41 @@ var etiketAdaylari = [];        // {ad, c, alan} — dönem başına bir kez kur
 // Postit #178 — `yazi:` taşıyan dilim etikete o yazıyı koyar ("Moğol vesayeti");
 // `ust:` yoksa gövde rengi değişmez (tabiGovdeRengi asıl rengi döndürür).
 var _TABI_IX = null;
+// ── TANINMAYAN FİİLÎ DEVLET (Emre, 18 Aralık 2026, post-it #260) ──────────
+// Ölçüt tanınma değil FİİLÎ durumdur: toprağını kendisi yöneten (ya da başka bir
+// devletin himaye ettiği) parça her devlet gibi KENDİ rengiyle boyanır. Tanınmaması
+// yalnız iki yerde görünür: sınırı kesikli çizilir, etiketine yazılır.
+// Liste künyededir: `devletler.js` taninma:[…] (f dahil, t hariç; VERI-YAPISI.md, Değişmez 4t).
+var _taninmaIx = null;
+function taninmaYazisi(id, t) {                       // "" | "tanınmıyor" | "kısmen tanınıyor"
+  if (!_taninmaIx) {
+    _taninmaIx = {};
+    (window.DEVLETLER || []).forEach(function (d) {
+      if (d && d.taninma) _taninmaIx[d.id] = d.taninma.map(function (x) {
+        return { durum: x.durum, fi: gunIdx(x.f), ti: x.t ? gunIdx(x.t) : Infinity };
+      });
+    });
+  }
+  var l = _taninmaIx[id] || [];
+  for (var i = 0; i < l.length; i++)
+    if (l[i].fi <= t && t < l[i].ti) return l[i].durum === "kismi" ? "kısmen tanınıyor" : "tanınmıyor";
+  return "";
+}
+function taninmayanKenarGuncelle(fs, t) {
+  if (!harita.getLayer("taninmayan-cizgi")) return;
+  var idler = [], renk = ["match", ["get", "id"]];
+  fs.forEach(function (f) {
+    var p = f.properties;
+    if (idler.indexOf(p.id) >= 0 || !taninmaYazisi(p.id, t)) return;
+    idler.push(p.id);
+    renk.push(p.id, koyuTon(p.renk, 0.35));
+  });
+  renk.push("#333333");
+  var suz = ["in", ["get", "id"], ["literal", idler]];
+  harita.setFilter("taninmayan-zemin", suz);
+  harita.setFilter("taninmayan-cizgi", suz);
+  harita.setPaintProperty("taninmayan-cizgi", "line-color", idler.length ? renk : "#333333");
+}
 function tabiYazisi(id, t) {
   if (!_TABI_IX) {
     _TABI_IX = {};
@@ -1485,7 +1520,7 @@ function devletGuncelle(t) {
       var p = s.dnm[i];
       if (aktifAralik(p.fi, p.ti, t)) {
         var etAd = etiketAdiTarihte(s.id, s.ad, t);
-        imza += s.id + ":" + i + ";" + tabiYazisi(s.id, t) + ";" + etAd;
+        imza += s.id + ":" + i + ";" + tabiYazisi(s.id, t) + ";" + taninmaYazisi(s.id, t) + ";" + etAd;
         // 🔴 21 Ağustos — KUSUR ③ (odak vurgusu) için: `p.ft` zaten "renk"
         // taşıyordu ama devletin KİMLİĞİNİ taşımıyordu (dolgu boyamak için
         // gerekmiyordu). `devlet-odak-vurgu` katmanı bunu FİLTRELEMEK için
@@ -1508,7 +1543,7 @@ function devletGuncelle(t) {
           // hatta yaslaninca (d_katman.js) yazi eski yerde, Italya'nin ustunde kaliyordu.
           et.push({ ad: etAd, id: s.id, alan: halkaAlan(dis),
                     c: s.id === "san-marino" ? [12.446, 43.86] : etiketNoktasi(dis),
-                    tb: tabiYazisi(s.id, t) });
+                    tb: [tabiYazisi(s.id, t), taninmaYazisi(s.id, t)].filter(Boolean).join(" · ") });
         }
         break;
       }
@@ -1535,6 +1570,7 @@ function devletGuncelle(t) {
   // Kaynağa yazılan SON hâl (tâbi tonu + çakışma giderme + rötuş): d_katman yaslaması bunu taban alır.
   devletSonVeri = rotusUygula({ type: "FeatureCollection", features: cakismaGider(fs) }, t,
     function (f) { return f.properties && f.properties.id; }, "devlet");
+  taninmayanKenarGuncelle(fs, t);
   harita.getSource("devlet").setData(devletSonVeri);
   try { rotusKonturGuncelle(t); } catch (e) { /* kaynak henüz yok */ }
   // Büyük gövde önce yerleşsin: çakışmada küçük olan elenir
@@ -3271,6 +3307,14 @@ harita.on("load", function () {
   harita.addLayer({ id: "devlet-odak-vurgu", type: "line", source: "devlet-kenar",
     filter: ["==", ["get", "id"], "__yok__"],
     paint: { "line-color": "#8e0b22", "line-width": 3.5, "line-opacity": 0.95 } });
+  // Post-it #260 — tanınmayan fiilî devletin sınırı KESİKLİ (taninmayanKenarGuncelle).
+  // Açık zemin, altındaki düz çizgileri (kendisinin ve komşunun) örter; yoksa aralar dolu görünür.
+  harita.addLayer({ id: "taninmayan-zemin", type: "line", source: "devlet-kenar",
+    filter: ["==", ["get", "id"], "__yok__"],
+    paint: { "line-color": "#fdf6e9", "line-width": 3 } });
+  harita.addLayer({ id: "taninmayan-cizgi", type: "line", source: "devlet-kenar",
+    filter: ["==", ["get", "id"], "__yok__"],
+    paint: { "line-color": "#333333", "line-width": 2.4, "line-dasharray": [2.5, 2] } });
 
   // ⚠️ GENEL KURAL (kullanıcı, hatalar 10.docx madde 1):
   //   "Osmanlı devletinin sınırlarını kalın kırmızı bir çizgi ile belirleyelim,
