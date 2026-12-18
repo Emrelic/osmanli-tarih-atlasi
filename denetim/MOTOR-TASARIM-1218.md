@@ -137,19 +137,45 @@ Hepsi `arac/dolgu.py`; A'ya dokunmaz. Dolgu tuzu kendi kaynağından (`_TALEP_KA
   sürtünmesiz yaklaşık; beyanlı). Önerim (i) yalnız tavan için, paylaşım ızgarası aynı. Risk: çöl/dağ "deniz"
   kuralı (`_BTB`, "kum denizini bölüştürmeyiz") ile çakışmamalı ⇒ `bos:"col"` noktası ve çöl maskesi engel.
   Sıra 6.
-- **M5c — Geniş ağızlı girinti (kural 3).** Kök: `_koridor_kirp()` (~746) yalnız kapanışın ürettiği
-  (ağzı < 2r ≈ 403 km) girintiye uygulanıyor; daha geniş ağızlı derin girintiler hiç doğmuyor (kod yorumu
-  "HENÜZ YOK"). Öneri: ikinci kapanış (r₂ = 2r) yalnız `cins == "koridor"` çıkan parçalar için, `_koridor_kirp`
-  ile ağız genişliği kadarı bırakılarak. Risk: kapanış en pahalı adım (Koşu 40: 6.659 kapanış, 4 sn'yi aşanlar
-  3,9 sa); r₂ ile tampon maliyeti büyür. Maliyet tahmini +1–3 sa dolgu, ölçülmedi. **Bu koşuya önermiyorum**
-  (önce 3 kesitlik dar dilimde süre ölçümü). Sıra 9.
-- **M5d — Eksklav yol koridoru (kural 2).** Kök: kodda yok; `_cins` yalnız kapalı cebi `enklav-bag` sayar.
-  Öneri: aynı devletin iki kopuk kara parçası ≤ `B2_ENKLAV_KM` (400 km) ise, iki parçanın birbirine en yakın
-  iki şehri arasında `_YR` ızgarasında en düşük sürtünmeli yol (yalnız **sahipsiz kara** hücrelerinden;
-  başka devlet gövdesi, deniz, duvar ve engel yasak); yolun 3 günlük (24 sa) sürtünmeli şeridi `enklav-bag`
-  olarak boyanır. Yol yoksa (arada başka devlet) eksklav **kalır** (Kaliningrad, Nahçıvan, Alaska doğru kalır).
-  Risk: yeni algoritma, prototipsiz; hatalı yol yanlış toprak iddiasıdır. **Bu koşuya önermiyorum**: önce
-  scratchpad prototipi + 3 vaka (Emre'nin #246 kutuları). Sıra 10.
+- **M5c — Geniş ağızlı girinti (kural 3) — bayrak `MOTOR_DOLGU_GIRINTI=1`.** Kök: `_koridor_kirp()` (~746)
+  yalnız kapanışın ürettiği (ağzı < 2r ≈ 403 km) girintiye uygulanıyor; daha geniş ağızlı derin girinti hiç
+  doğmuyor (kod yorumu "HENÜZ YOK").
+  **Tasarım (kapanış yerine yerel dışbükey örtü — kapanışın r₂=2r ile tekrarı en pahalı adımı ikiye katlardı):**
+  ① Devletin her kara gövde bileşeni için pencere = bileşen kutusu + `UFUK_KM` (403 km); pencere içindeki
+  gövde parçalarının dışbükey örtüsü H. ② Cep adayı C = (H − bütün gövdeler − bu kesitin öteki dolgu
+  parçaları − `duvar[kim]`) ∩ kara. ③ C'nin her bileşeni c için: **ağız** = c sınırının H kenarı üstündeki kısmı
+  (`_agiz`'ın H'ye göre biçimi); **üç yan şartı**: c sınırının ≥ %60'ı bu devletin gövdesine değmeli ve ağız tek
+  parça olmalı ("tek yerden bağlantı"); başka devletin noktası, `engel` noktası ya da `kasitli_bosluk` noktası
+  c'nin içindeyse c atlanır. ④ Doldurulan = c − ağız·tampon(ağız uzunluğu) (bugünkü `_koridor_kirp` kuralının
+  aynısı: ağız genişliği kadar derinlik boş kalır), sonra **10 gün sürtünme süzgeci**: yalnız bu devletin bir
+  şehrine 80 sa içinde varılan hücreler (K2'nin 80 sa ızgarası; ızgara yoksa kuşuçuşu 403 km, logda beyan).
+  ⑤ Cins `koridor`, kapanıştan gelen parçalarla birleşir; kapanışın zaten ürettiği parça iki kez yazılmaz
+  (önce mevcut talep çıkarılır). Ağız üst sınırı: 2·`UFUK_KM` (806 km); daha genişi girinti sayılmaz.
+  **Risk:** dışbükey örtü kıtasal kıvrımlarda (Karadeniz kuzeyi, Hazar) dev cep üretir ⇒ %60 üç yan şartı ve
+  pencere bunu süzer; süzgecin kaçırdığı vaka koşu öncesi dar dilimde ölçülür (sınama ⑥). Yanlış toprak
+  iddiası riski: cep içinde noktası olmayan başka bir halk ⇒ M2 ile birlikte ancak nokta varsa korunur.
+  **Etki:** geniş girintili kara gövdeleri (Osmanlı Arabistan/Kuzey Afrika kıyıları, Rus/Moğol bozkır
+  kenarları, MÖ büyük imparatorluklar). **Maliyet:** devlet-kesit başına bir dışbükey örtü + fark; tahmin
+  +0,5–1 sa dolgu, ölçülmedi. **Sıra:** 9.
+- **M5d — Eksklav yol koridoru (kural 2) — bayrak `MOTOR_DOLGU_ENKLAV_YOL=1`.** Kök: kodda yok; `_cins`
+  yalnız kapalı cebi `enklav-bag` sayar (mevcut `MOTOR_DOLGU_KORIDOR` başka şeydir: girinti kırpması).
+  **Tasarım:** ① Girdi: dolgu bağlamına (`_dg_izgara`) yürüyüş **sürtünme dizisi** ve kara maskesi eklenir
+  (bugün yalnız `_YR_SAHIP` sahiplik ızgarası gidiyor); `ANLIK_SURUM` `dolgu-anlik-2` olur. ② Kesit başına,
+  bosluk/paylaşım/girinti dolgusundan SONRA, her devletin kara bileşenleri (gövde ∪ kendi dolgusu) sayılır; en
+  büyük bileşen ana kara, ötekiler aday eksklav. ③ Aday, ana karaya kuşuçuşu ≤ `B2_ENKLAV_KM` (400 km) ise:
+  pencere = iki bileşenin kutusu + 50 km; **geçilebilir hücre** = kara ∧ (sahipsiz ∨ bu devletin) ∧ başka
+  devletin gövdesi/dolgusu değil ∧ `duvar[kim]` değil ∧ `engel`/`kasitli_bosluk` noktasının petek hücresi değil.
+  ④ Yol: eksklavdaki şehirlerden ana karadaki şehirlere çok kaynaklı Dijkstra (`_yr_dijkstra` ile aynı
+  8/16 yön, aynı sürtünme ve nehir bedeli), tavan 80 sa (10 gün). Yol yoksa ya da tavanı aşıyorsa eksklav
+  **kalır** (Kaliningrad, Nahçıvan, Alaska, Kabinda arada başka devlet olduğu için doğal olarak korunur).
+  ⑤ Koridor = yol hücrelerinden 24 sa (3 gün) sürtünmeli erişim, yalnız geçilebilir ve **sahipsiz** hücreler;
+  rasterio `shapes` + `coverage_simplify` (petekle aynı yol) ile poligon; `GOVDE_KIRP` ve duvar kesimi uygulanır.
+  ⑥ Cins `enklav-bag`. Önbellek anahtarı: (kim, bileşen özetleri, geçilebilir maske özeti).
+  **Risk:** yanlış yol = yanlış toprak iddiası (sahipsiz ama başka halkın yaşadığı vadi). Azaltıcı: yalnız
+  sahipsiz hücre, 3 gün şerit, 400 km kapı; koridor sayısı ve km²'si logda devlet adıyla basılır.
+  Dijkstra pencereleri küçüktür (400 km / 5 km ≈ 80–160 hücre kenar), aday sayısı ölçülmedi.
+  **Etki:** kopuk parçalı devletler (adalar hariç: deniz geçilmez). **Maliyet:** tahmin +0,5–1,5 sa dolgu,
+  ölçülmedi. **Sıra:** 10.
 
 ### M6 — ABD–Meksika şerit gövdeler (#244)
 - **Kök: bulunamadı, ölçülmedi.** Gözlem (#244, 17.12): ~4 km enli, ~5 km aralıklı parçalar, gövde verisinin
@@ -175,35 +201,73 @@ Hepsi `arac/dolgu.py`; A'ya dokunmaz. Dolgu tuzu kendi kaynağından (`_TALEP_KA
   gövde×dolgu binmesi 0.
 - **Sıra:** 8.
 
-## 2. Tek koşu kapsamı (öneri)
+## 2. Tek koşu kapsamı (Emre kararlarıyla güncel, 18.12)
 
-**Bu koşuya:** M1 + M2 (bayrağı Emre K1'e göre) + M3 + M4 + M5a + M5b + M7; M6 yalnız ölçüm kök
-gösterirse. **Sonraki koşuya:** M5c (süre ölçümü önce), M5d (prototip önce).
+Emre kararları (18.12): **K1 evet** (sahibi bilinmeyen noktanın toprağı komşuya; kabile/devletsiz/insansız/çöl ve
+`kasitli_bosluk` hariç) · **K2 sürtünmeli** (80 sa ikinci ızgara) · **K3 girinti ve eksklav yol koridoru da
+bu koşuya** · **K4 yeni koşu, koşu 1218'in inişi ve yayını bittikten sonra**.
 
-- Dosyalar: `arac/uret_petek.py` (M1–M4, M6) · `arac/dolgu.py` (M3b, M5a, M5b, M7) · veri: #265 geri alma.
-  `renkler.py`, `girdi.py`, `motor_onbellek.py` değişmez. `uret_petek.py` değiştiği için **tam inşa**.
-- Hepsi bayraklı (kapalıyken bit bit eski); `KOSU-YAYIN.md` bayrak listesine eklenir; dolgu `KURAL_SURUM`
-  `dolgu-kural-6`.
-- Süre: A **~8 sa 45 dk** (koşu 1218: 8 sa 43 dk; M1/M2 epok paylaştırmasını artırır, tahmin +0,5–1 sa,
-  ölçülmedi) + dolgu **~2–3 sa** (koşu 1218 ısıtması ~2 sa; M5b/M7 ek iş, tahmin +0,5 sa; M5a MÖ kapanışlarını
-  yeniden ister). Toplam tahmin **11–13 sa**, MAC. M5b(i) seçilirse 80 sa bant ek süresi ölçülmedi.
-- Koşu öncesi (MAC'te koşu yokken, ≤2 GB, toplam ~1 sa): M1/M2 devir farkı betiği · M3 yaka birim sınavı ·
-  M4 simetri birim sınavı · M6 şerit ölçümü · 3 kesitlik dar dilim dolgu sınavı (M5a/M5b/M7).
-- Kabul (koşu sonrası): `denetle` 0 (Değişmez 1 ve 8 gerilemez, tavanlar iner) · log `Ⓑ dolgu DUVAR aşan 0`,
-  `ÇAKIŞMA 0`, `SESSİZ YUTMA 0` · T7: #218 #233 #236 #244 #246 #265 ve arşivlenen notların 81 nokta örneklemesi.
+**Bu koşuya:** M1 + M2 + M3 + M4 + M5a + M5b + M5c + M5d + M7; M6 koşu öncesi ölçüm kök gösterirse.
+Dosyalar: `arac/uret_petek.py` (M1–M4, M6, 80 sa ızgaranın dolguya verilmesi) · `arac/dolgu.py` (M3b, M5a–d,
+M7) · veri: #265'in 8 `__BOSLUK__` dönemi geri. `renkler.py`, `girdi.py`, `motor_onbellek.py` değişmez.
 
-Uygulama sırası (tek dal `motor-m-1218`, her madde ayrı commit): M1 → M2 → M3 → M4 → M6 (ölçüme göre) →
-M5a → M7 → M5b → birim sınavları → `KOSU-YAYIN.md` bayrakları.
+### Bayraklar — her biri tek başına kapatılabilir (kapalıyken o maddenin kodu bit bit eski davranır)
+
+| Madde | Bayrak | Aşama | Kapatınca |
+|---|---|---|---|
+| M1 ölü-sahipsiz devir | `MOTOR_OLU_DEVIR=1` | A | tam A gerekir |
+| M2 sahnede-sahipsiz devir | `MOTOR_SAHIPSIZ_DEVIR=1` | A | tam A |
+| M3a hat ucu kararsız | `MOTOR_SK_UC_KARARSIZ=1` | A | tam A |
+| M4 kopuk parça kes | `MOTOR_SK_KOPUK_KES=1` | A | tam A |
+| M6 şerit/kıymık emme | `MOTOR_SK_KIYMIK_EM=1` | A | tam A |
+| K2 80 sa ızgara | `MOTOR_UFUK_BANT=40,80` | A (yürüyüş) | tam A; M5b–d kuşuçuşu tavana düşer (logda beyan) |
+| M3b dolgu duvarı = A yakası | `MOTOR_DOLGU_DUVAR_A=1` | Ⓑ | yalnız dolgu |
+| M5a MÖ sınırı yalnız deniz | `MOTOR_DOLGU_MO_YARICAP_KM=0` (+ `MO_ESIK_KM2` korunur, küçük kod) | Ⓑ | yalnız dolgu |
+| M5b arada paylaşım | `MOTOR_DOLGU_ARA_PAYLASIM=1` | Ⓑ | yalnız dolgu |
+| M5c geniş girinti | `MOTOR_DOLGU_GIRINTI=1` | Ⓑ | yalnız dolgu |
+| M5d eksklav yolu | `MOTOR_DOLGU_ENKLAV_YOL=1` | Ⓑ | yalnız dolgu |
+| M7 kıymık süpürme | `MOTOR_DOLGU_KIYMIK=1` | Ⓑ | yalnız dolgu |
+
+A bayrakları motor tuzuna girer (birini değiştirmek A'yı baştan koşturur). Ⓑ bayrakları yalnız dolgu
+önbelleğinin anahtarına girer: A anlık görüntüsü (`_dolgu_anlik`) korunduğu sürece **yalnız dolgu yeniden
+koşar**. Dolgu sırası: kapanış → paylaşım (M5b) → girinti (M5c) → eksklav yolu (M5d) → kıymık (M7) → sadeleştirme
+→ gövde kırpma → duvar.
+
+### Sınama sırası (bir koşu içinde)
+1. **Koşu öncesi, MAC boşken (≤2 GB, ~2 sa):** birim sınavları (M3 yaka: `d1923-de-at` Friedrichshafen → DE/
+   kararsız · M4 simetri: kesilen = eklenen · M5d yapay iki parça: yol var/yok) → M1/M2 devir farkı betiği
+   (6 gün; yasaklı `bos` ve `kasitli_bosluk` 0) → M6 şerit ölçümü → **3 kesitlik dar dilim** dolgu (MÖ 509
+   İtalya, 1078 Anadolu, 1923 Alpler) bayraklar **birikimli** açılarak: M3b → M5a → M5b → M5c → M5d → M7; her
+   adımda süre, km², çakışma. Aşan bayrak koşuya kapalı girer ve borca yazılır.
+2. **Koşu içi log kabulü:** A: "② PAYLAŞTIRMA" sayaçları, `_SK_SAYAC` yetim_kes = yetim_ekle, kıymık emme sayısı.
+   Ⓑ: `DUVAR aşan 0` · `ÇAKIŞMA 0` · `SESSİZ YUTMA 0` · girinti/koridor km²'si devlet adıyla.
+3. **Koşu sonrası:** `denetle` 0 (Değişmez 1 ve 8 gerilemez, tavanlar iner) → T7 81 nokta örneklemesi (#218
+   #233 #236 #244 #246 #265 ve arşivli notlar). Ⓑ bayrağı kabulü bozarsa yalnız o kapatılıp dolgu yeniden
+   koşar (~2–4 sa); A bayrağı bozarsa yayın eski haritayla kalır, bayrak sonraki koşuya.
+
+### Süre ve risk (yeniden tahmin)
+- A: koşu 1218 ölçümü 8 sa 43 dk · M1/M2 epok paylaştırması +0,5–1 sa · 80 sa ızgara +1–2 sa (eski 40,56,80
+  koşularının logundan okunmalı; ölçülmedi) ⇒ **~10–12 sa**.
+- Ⓑ dolgu: koşu 1218 ~2 sa (ısıtma) · M5a MÖ kapanışları yeniden · M5b +0,5 · M5c +0,5–1 · M5d +0,5–1,5 ·
+  M7 +0,3 ⇒ **~4–5,5 sa**.
+- **Toplam ~14–17,5 sa** (tahmin) + koşu öncesi sınavlar ~2 sa + iniş/yayın. Bellek: dolgu 5 işçi ~10 GB
+  (koşu 1218); 80 sa ızgara A tepe belleğini artırır, ölçülmedi.
+- En büyük riskler: (1) M2 + M5b/M5c birlikte "bilinmeyen" toprağı komşu renge boyar — yanlış renk boşluktan
+  kötüdür; koşu sonrası MÖ İtalya ve Anadolu'da örnekleme şart. (2) M5c/M5d yeni algoritma: dar dilim
+  sınavı geçmezse kapalı girer. (3) A bayraklarından biri sorunluysa geri almak tam A ister ⇒ A maddeleri koşu
+  öncesi en sıkı sınanır. (4) Süre 17 saati aşabilir; koşu sürerken MAC'te yan iş ≤3 GB.
+
+## Normal koşudan farkı
+Ayrı bir "motor koşusu" türü yok: bu, her zamanki **tam harita üretimidir** (A petek + Ⓑ dolgu + iniş/yayın).
+"Tek koşu" yalnız şunu demek: bütün motor düzeltmeleri **bir** tam üretimde toplanır. Sebep: `uret_petek.py`
+değişince motor önbelleğinin tuzu değişir ve A baştan koşar (~9 sa); düzeltmeler ayrı ayrı girse her biri
+ayrı 9 saat yakardı. Tetikleme zinciri: `uret_petek.py`/A bayrağı → **tam A** → yeni anlık görüntü → **tam
+dolgu** → iniş. Yalnız `dolgu.py` ya da Ⓑ bayrağı değişirse **kısmi koşu** mümkündür: A'nın anlık
+görüntüsünden yalnız dolgu yeniden koşar (~2–5 sa). Veri değişikliği (#265 geri alma) yalnız ilgili epokları
+yeniden hesaplatır. Fark yalnız bayrak listesinin uzunluğu ve koşu öncesi sınavlardır; iniş (kodla, paketle,
+denetle, push kapısı) aynıdır.
 
 ## 3. Emre kararları
-
-- **K1 (M2):** Sahnede olup sahibi bilinmeyen (`veri-yok`/`bos`suz) noktanın toprağı komşu devlete geçsin mi?
-  18 Ağustos "veri-yok KATILMAZ" kuralını değiştirir. Önerim: **evet**; `kabile`, `devletsiz`, `insansiz`,
-  `col` ve `kasitli_bosluk` hariç.
-- **K2 (M5b):** 10 günlük sınır gerçek sürtünmeli mi olsun (80 saatlik ikinci ızgara, ek koşu süresi ölçülmedi)
-  yoksa 403 km kuşuçuşu yaklaşığı mı (ucuz, beyanlı)? Önerim: **sürtünmeli**; süre ölçümü koşu öncesi dar
-  dilimde yapılır, 2 saati aşarsa kuşuçuşu.
-- **K3 (M5c, M5d):** Geniş girinti ve eksklav yol koridoru bu koşuya girmesin, sonraki koşuya prototiple gelsin
-  — onay. Koridorda yol yalnız sahipsiz karadan geçer (başka devletten/denizden geçmez), şerit 3 gün.
-- **K4:** Koşunun başlatılması (KOSU-YAYIN: koşuyu yalnız Emre emreder) ve kod dalının hangi oturumda (Opus,
-  MAC; koşu 1218 inişinden sonra) yazılacağı.
+- Verildi (18.12): K1 evet · K2 sürtünmeli · K3 girinti ve koridor bu koşuya · K4 koşu 1218 inişi/yayını sonrası.
+- Kalan: koşu başlatma emri (KOSU-YAYIN: yalnız Emre) ve kod dalını yazacak oturum (Opus, MAC, koşu 1218
+  inişinden sonra). Teknik seçimler (yaka ucu kararsızlığı, %60 üç yan şartı, 400 km kapı) oturumun kararıdır.
