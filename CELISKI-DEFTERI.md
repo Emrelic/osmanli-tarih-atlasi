@@ -1187,3 +1187,21 @@ Not: DEĞİŞTİR kararları VERİYE UYGULANMADI: her birinde madde + ilgili yer
 | Ç-UMIT-GUN-1933-01-01 | 17.12 | UMIT 17 ARALIK | Özerk anayasa iptal edildi (yalnız yıl) / Nâdir Şah öldürüldü, oğlu Zâhir Şah tahta çıktı  | atlas 1933-01-01 / kaynak Managua: 1933-01-02: Gün bulundu: ABD deniz piyadelerinin çekilişi 2.1.1933. Tek kaynak. Cimma 1932/1933 (Gemeda; muse doğrulama duvarı, okunmadı). | HAKEM GEREKİR (atlas günü değişmedi) | açık |
 | Ç-UMIT-GUN-1958-01-01 | 17.12 | UMIT 17 ARALIK | Üye topraklar özerk cumhuriyet olunca federasyon dağıldı (yıl) / Ifni İspanyol eyaleti old | atlas 1958-01-01 / kaynak 1958-11-28: Gün bulundu: Kongo Cumhuriyeti 28.11.1958de ilan edildi. Federasyonun hukuki tasfiye günü ayrıca aranmadı. Tek kaynak. | HAKEM GEREKİR (atlas günü değişmedi) | açık |
 | Ç-UMIT-GUN-1961-01-01 | 17.12 | UMIT 17 ARALIK | Ocak 1961'de Ruanda'da Belçika yetkililerinin örtülü onayıyla yapılan darbe Tutsi monarşis | atlas 1961-01-01 / kaynak 1961-06-01: Gün bulundu: Kuzey Kamerun 1.6.1961de Nijeryaya katıldı (BM Kararı 1608). Çift teyit. | HAKEM GEREKİR (atlas günü değişmedi) | açık |
+
+## UMIT 19.12.2026 — teyit2 parti 4 (sebep-sonuç/antlaşma4): hakem bekleyen gün çelişkileri
+
+Hiçbir kartın günü kaynak çifti olmadan DEĞİŞTİRİLMEDİ; her biri kartın ic_not'unda "TEYİT2-3" notuyla beyanlı.
+
+| No | Tarih | Oturum | Konu | Kaynaklar | Çelişen iddialar | Hakemli araştırma durumu | Karar |
+|---|---|---|---|---|---|---|---|
+| Ç-UMIT-1219-ahmedpasa-1732 | 19.12 | UMIT 19 ARALIK (antlasma4-ahmed-pasa-1732) | Ahmed Paşa antlaşması günü | KMÜ EFAD 6/2 (2023) s.188 | kart 8 Ocak 1732 ↔ 10 Ocak 1732 | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-belgrad-1521 | 19.12 | UMIT 19 ARALIK (belgrad-1456-1521-yarim-kalan-hedef) | Belgrad'ın düşüşü | Deniz (2025) dn.1 | kart 29 Ağustos 1521 ↔ 30 Ağustos 1521 | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-tebriz-1603 | 19.12 | UMIT 19 ARALIK (sebep-sonuc-tebriz-1603) | Tebriz'in Safevîlerce alınışı | Küpeli, Cihannüma 1/1 (2015) s.98 ↔ Aydoğmuşoğlu | 21 Ekim 1603 ↔ 29 Ekim 1603 | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-hemedan-1730 | 19.12 | UMIT 19 ARALIK (antlasma4-hemedan-1727) | Hemedan'ın kaybı | Demlikoğlu (2014) s.285 (imza 4 Ekim 1727 uyumlu) | kart 2 Temmuz 1730 ↔ 7 Temmuz 1730; eyalet listesi farklı | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-misir-kudus-1516 | 19.12 | UMIT 19 ARALIK (mısır seferi kartı) | Selim I Kudüs ziyareti ve Kahire girişi | Mecitzade FSMVÜ tezi 2024 (Ridâniye 22 Ocak, Kahire 26 Ocak 1517) · TDV 30 · Tercanlı 28 · Yördem/Kadızâde 31 Aralık 1516 | kart Kudüs 29 Aralık, Kahire 24 Ocak | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-habesistan-1541 | 19.12 | UMIT 19 ARALIK (habeşistan kartı) | Gama çıkarması | Whiteway, Hakluyt 1902: Estêvão Massawa 10 Şubat 1541, Cristóvão iç bölge 9 Temmuz 1541 | kart olay 1541-04-10 hiçbir kaynakta yok | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-habsburg-1533 | 19.12 | UMIT 19 ARALIK (Habsburg 1533 kartı) | 1533 ilk antlaşma | Aktaş Kütükçü, DPÜSBD 74 (2022): 22 Haziran 1533, sözlü | kart sonuc.t 1533-01 (elçi kabulü) | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-dulkadir-1522 | 19.12 | UMIT 19 ARALIK (Dulkadir kartı, uyuşmaz) | Dulkadir Eyaleti kuruluşu | Solak, Türkiyat Araştırmaları Dergisi (DergiPark 165249): Ali Bey Haziran 1522'de öldü, Maraş 1523-1531 Karaman Eyaleti'ne bağlı, Dulkadir Eyaleti 1531 sonrası; Köker: Ördekli 13 Haziran 1515 | kart: 1522'de 'Maraş merkezli eyalet'; 'Artukova' üç makalede de yok | ARAŞTIRILMADI | HAKEM GEREKİR (Solak tek kaynak) |
+| Ç-UMIT-1219-bizans-1424 | 19.12 | UMIT 19 ARALIK (antlasma4-bizans-1424, ÇİFT) | Bizans 1424 hükümleri | Delilbaşı, Belleten 40/160 (1976) s.573-588 | kartta 'Silivri ve Terkos hariç' ↔ 'Misivri ve Terkos' | ÇİFT KAYNAK | kart metni düzeltilebilir |
+
+BORÇ — parti 4'te ikinci kaynağı OKUNAMAYAN 15 kart (tekrar denenmez): sened-i-ittifak-1808 (Özkul 2021 gün vermiyor) · portekiz-d-malaka-1511 · timar-sistemi-1432-1827 · antlasma4-nasuh-pasa-1612 · antlasma4-serav-1618 · rusya-petro-baltik-penceresi-1703-1721 (core.ac.uk 403) · ve parti 4-b'den 9 kart (OAPEN Anubis bot denetimi, 403/404/429; engel aşılmadı).
