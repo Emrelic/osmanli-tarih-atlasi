@@ -1585,6 +1585,7 @@ Ceviri.ekle("sw","arayuz",{
 "Tam ekrandan çıkmak için istediğiniz an":["Ili kutoka kwenye skrini nzima wakati wowote", "5c499dc6"],
 "Tamamı":["Yote", "20a2b978"],
 "Tanınmayan":["Haitambuliki", "cc67a1cf"],
+"Tanınmayan fiilî devlet (noktalar: hukukî sahibi)":["Nchi ya de facto isiyotambuliwa (nukta: mwenye mamlaka kisheria)", "79e34ec4"],
 "Tarayıcınıza yazılan rastgele bir numarayla yeniden geldiğinizi tanırız; giriş yaptıysanız kayıtlar hesabınıza bağlanır.":["Tunatambua kuwa umerudi kupitia nambari nasibu iliyoandikwa kwenye kivinjari chako; ikiwa umeingia, rekodi huunganishwa na akaunti yako.", "9c641069"],
 "Tarayıcıyı tam ekran yapar (Esc ile çıkılır).":["Hufanya kivinjari kiwe skrini nzima (hutoka kwa Esc).", "306ee39f"],
 "Tarih bu kronolojinin sınırına taşınır; harita yazdığınız şehirde kalır.":["Tarehe huhamishiwa kwenye mpaka wa kronolojia hii; ramani hubaki kwenye jiji ulilolandika.", "63ea229e"],

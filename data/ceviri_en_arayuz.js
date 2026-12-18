@@ -1682,6 +1682,7 @@ Ceviri.ekle("en","arayuz",{
 "Tam ekrandan çıkmak için istediğiniz an":["To exit full screen at any time, just press", "5c499dc6"],
 "Tamamı":["All", "20a2b978"],
 "Tanınmayan":["Unrecognized", "cc67a1cf"],
+"Tanınmayan fiilî devlet (noktalar: hukukî sahibi)":["Unrecognized de facto state (dots: de jure sovereign)", "79e34ec4"],
 "Tarayıcınıza yazılan rastgele bir numarayla yeniden geldiğinizi tanırız; giriş yaptıysanız kayıtlar hesabınıza bağlanır.":["We recognise that you have returned by a random number stored in your browser; if you are signed in, the records are linked to your account.", "9c641069"],
 "Tarayıcıyı tam ekran yapar (Esc ile çıkılır).":["Makes the browser full screen (exit with Esc).", "306ee39f"],
 "Tarih Atlası":["History Atlas", "2c03ecbd"],
