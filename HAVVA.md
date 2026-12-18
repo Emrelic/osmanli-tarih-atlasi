@@ -1,17 +1,18 @@
-# HAVVA raporu — 18.12.2026 öğleden sonra — HAVVA 18 ARALIK [06de08]
-## Yapılan (dal + commit; hiçbiri main'de değil)
-- worktree-havva-devletsiz45-1218 @4dd20afd1: devletsiz madde 45 → 26; denetle 0.
-- havva-teyit-1218-1 @cfb09de03: 6 kartın hakemliği, Tercümân-ı Ahvâl 21 Ekim 1860; odak 0, denetle koşmadı.
-- postit-186-1218 @ebc166425: Zimnicea–Ziştovi adları birlikte görünüyor (yalnız js/app.js); tarayıcıda sınandı, denetle koşmadı.
-- postit-132-187-1218 @7fda50b8c: Macar cephesi 1684-86 günleri, Nikarya 1281-1481; denetle 0, odak 0. 6 yeni madde çeviri ister.
-- Post-it cevapları: #132 #175 #186 #187 #193 #194 #206. #194 yanlışlıkla arşivlenmişti, geri açıldı (D-HAVVA-194-1218).
+# HAVVA raporu — 2026-12-19 — HAVVA 18 ARALIK
+## Yapılan (hepsi main'de, KASA kapısından geçti)
+- devletsiz45, teyit-1218-1, postit-186, postit-132-187, odak6, teyit-1218-2, Abhazya künyesi.
+- #260 (Emre'nin yazılı kararı, 18.12): fiilî devletler kendi renginde, kesikli sınır, etikette "tanınmıyor / kısmen tanınıyor". 17 devlet, 26 dilim. Dallar havva-fiili-devlet-1218 (afb5ea651), havva-taninma-dort-1218 (f784de304; main 60992b26).
+- Rötuş teklif düğmesi ve Rötuşlar kutusu geliştirici çubuğuna taşındı: havva-rotus-gelistirici-1218 (80f08a188).
+- Geçersiz, alınmayacak dallar: havva-taninma-1218, havva-taninmayan-1218 (V1 nokta deseni).
 ## Yapılmakta / yarım
-- havva-taninmayan-1218 @ea293ec35 (#260): denetle 0; Emre'nin görünüm kararı gelene kadar bekliyor.
-## Yapılacak
-- #217 Fiume: Emre 17.12'de D tipi sınır istedi, cevapsız; not oturum:5f15cb üzerinde, alınmadı.
-- Yayındaki kalan ÇELİŞKİ kartları (31); kalan 26 devletsiz madde (koşu 1218 yayınından sonra).
-- Borçlar: D-HAVVA-132-1218, D-HAVVA-187-1218, B-KAYNAK-1124 (#193).
+- Süren süreç yok, itilmemiş commit yok.
+## Yapılacak (tam koşu ister)
+- Abhazya: BOYALAR satırı, Sohum dönemi bölme, Gagra/Gudauta/Oçamçıra/Gal/Tkvarçeli noktaları, 1993-09-27 maddesi (D-HAVVA-ABHAZYA-1218a, b).
+- Nablus 1988-95 sahibi ve öteki Filistin özerk şehirleri (D-HAVVA-TANINMA-1218d).
+- Transdinyester gövdesinin Ukrayna'ya taşması (D-HAVVA-TANINMA-1218c).
+- Kalan 26 devletsiz madde, T7 toplu doğrulama, #265 boşluk dönemleri.
 ## Emre'den beklenen
-- #260 görünümü ve kapsamı; #224'teki a/b sorusu; bu makinedeki eski pencerelerin kapatılması (bu oturumda arşiv aracı yok).
+- #224 a/b seçimi; #194, #206 ve #260 arşivi; #247 ve eski koordinatör pencereleri; ek-okuma-alman-1214'teki commit'siz geoboundaries-adm0 klasörü.
 ## Ölçülemeyen
-- Haftalık token kullanımı (araç yok). 17-18 Aralık arşiv listesi ağ kesintisiyle tam bitmedi (54 okundu).
+- Tayvan ve Batı Sahra'yı tanıyan devletlerin yıllık sayısı; Filistin'i 1988-2000'de tanıyanların sayısı.
+- Yayındaki değişikliklerin telefon görünümü.
