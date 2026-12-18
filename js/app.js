@@ -1528,6 +1528,7 @@ function devletGuncelle(t) {
   // Kaynağa yazılan SON hâl (tâbi tonu + çakışma giderme + rötuş): d_katman yaslaması bunu taban alır.
   devletSonVeri = rotusUygula({ type: "FeatureCollection", features: cakismaGider(fs) }, t,
     function (f) { return f.properties && f.properties.id; }, "devlet");
+  taninmayanGuncelle(fs);                 // desen resmi veriden ÖNCE eklenmeli
   harita.getSource("devlet").setData(devletSonVeri);
   try { rotusKonturGuncelle(t); } catch (e) { /* kaynak henüz yok */ }
   // Büyük gövde önce yerleşsin: çakışmada küçük olan elenir
@@ -3264,6 +3265,14 @@ harita.on("load", function () {
   harita.addLayer({ id: "devlet-odak-vurgu", type: "line", source: "devlet-kenar",
     filter: ["==", ["get", "id"], "__yok__"],
     paint: { "line-color": "#8e0b22", "line-width": 3.5, "line-opacity": 0.95 } });
+  // Post-it #260 — TANINMAYAN FİİLÎ DEVLET: kendi rengi + hukukî sahibin renginde
+  // noktalar + kesikli kenar (bkz. taninmayanGuncelle). Aynı `devlet` kaynağı süzülür.
+  harita.addLayer({ id: "taninmayan-dolgu", type: "fill", source: "devlet",
+    filter: ["==", ["get", "id"], "__yok__"],
+    paint: { "fill-pattern": ["concat", "taninmayan-", ["get", "id"]], "fill-opacity": 1 } });
+  harita.addLayer({ id: "taninmayan-cizgi", type: "line", source: "devlet-kenar",
+    filter: ["==", ["get", "id"], "__yok__"],
+    paint: { "line-color": "#fdf6e9", "line-width": 2, "line-dasharray": [2.5, 2] } });
 
   // ⚠️ GENEL KURAL (kullanıcı, hatalar 10.docx madde 1):
   //   "Osmanlı devletinin sınırlarını kalın kırmızı bir çizgi ile belirleyelim,
@@ -6214,6 +6223,72 @@ function devirLejanti(fs) {
   lejantYerlestir();
 }
 
+// ---------- Tanınmayan fiilî devletler: puantiye (post-it #260, Emre 18 Aralık 2026) ----------
+// ÖLÇÜT (1945 sonrası), üçü birlikte: toprağını fiilen kendisi yönetiyor · BM üyesi
+// değil · BM üyelerinin yarısından azı tanıyor. Değer = hukuken ait olduğu devlet(ler);
+// rengi bulunan ilki kullanılır. İşgalden (çapraz tarama) bilerek ayrı bir biçimdir.
+// Ölçüte girip girmediği tartışmalı olanlar (Çin Cumhuriyeti 1971+, Filistin Devleti,
+// Sahra Arap D.C., Kıbrıs Türk Federe Devleti) EKLENMEDİ — BORC-DEFTERI B-HAVVA-260-1218.
+var TANINMAYAN_DEVLET = {
+  "kktc": ["kibris-cumhuriyeti"],
+  "daglik-karabag": ["azerbaycan-cumhuriyeti"],
+  "guney-osetya": ["gurcistan-cumhuriyeti"],
+  "transdinyester": ["moldova"],
+  "ickerya": ["rusya-federasyonu", "rusya"],
+  "somaliland-cumhuriyeti": ["somali-cumhuriyeti"],
+  "biafra": ["nijerya"],
+  "katanga": ["kongo-kinsasa"],
+  "rodezya-udi": ["ingiltere"],
+  "bosna-sirp-cumhuriyeti": ["bosna-hersek"],
+  "herzeg-bosna": ["bosna-hersek"]
+};
+
+function _taninmayanRenk(id) {
+  var d = _cDevletIx()[id];
+  return _DEVLET_RENK[id] || (d && d.harita && _DEVLET_RENK[d.harita]) || null;
+}
+function taninmayanGuncelle(fs) {
+  if (!harita.getLayer("taninmayan-dolgu")) return;
+  var satir = [];
+  fs.forEach(function (f) {
+    var id = f.properties.id, sahipler = TANINMAYAN_DEVLET[id];
+    if (!sahipler) return;
+    var sahip = sahipler.filter(function (x) { return _taninmayanRenk(x); })[0];
+    if (!sahip) return;                              // rengi yoksa düz boya kalır
+    var ad = "taninmayan-" + id, c = renkAyir(_taninmayanRenk(sahip));
+    if (!harita.hasImage(ad)) {
+      var K = 12, veri = new Uint8Array(K * K * 4);  // iki nokta, şaşırtmalı; zemin saydam
+      for (var y = 0; y < K; y++) for (var x = 0; x < K; x++) {
+        var d = Math.min(Math.hypot(x - 2.5, y - 2.5), Math.hypot(x - 8.5, y - 8.5));
+        if (d > 2.3) continue;
+        var i = (y * K + x) * 4;
+        veri[i] = c[0]; veri[i + 1] = c[1]; veri[i + 2] = c[2]; veri[i + 3] = 255;
+      }
+      harita.addImage(ad, { width: K, height: K, data: veri });
+    }
+    satir.push({ id: id, renk: f.properties.renk, sahip: sahip });
+  });
+  var suz = ["in", ["get", "id"], ["literal", satir.map(function (r) { return r.id; })]];
+  harita.setFilter("taninmayan-dolgu", suz);
+  harita.setFilter("taninmayan-cizgi", suz);
+  var el = document.getElementById("taninmayan-lejant");
+  if (!el) {
+    if (!satir.length) return;
+    el = document.createElement("div");
+    el.id = "taninmayan-lejant";
+    el.className = "devir-lejant";
+    document.getElementById("harita").appendChild(el);
+  }
+  var kisa = function (id) { return devletAdi(id).replace(/\s*\([^)]*\)\s*$/, ""); };   // lejant dar: parantezli açıklama düşer
+  el.style.display = satir.length ? "" : "none";
+  el.innerHTML = "<b>Tanınmayan fiilî devlet (noktalar: hukukî sahibi)</b>" + satir.map(function (r) {
+    return '<span><i style="background:radial-gradient(circle,' + _taninmayanRenk(r.sahip) + " 35%," +
+           r.renk + ' 40%);background-size:6px 6px"></i> ' +
+           kisa(r.id) + " · " + kisa(r.sahip) + "</span>";
+  }).join("");
+  lejantYerlestir();
+}
+
 // ---------- İşgal: taralı ve SÜREKLİ alanlar ----------
 // Veri henüz üretilmedi; katman boş diziyle sağlam çalışıyor. Üretici
 // arac/uret_devirler.py'ye eklenecek (dosya bende). Beklenen biçim:
@@ -6745,7 +6820,7 @@ function isyanMaddeKutusu(o, ozelEl) {
 // Bu yüzden hesap tek yere alındı; kutular yalnız "ben açığım/kapalıyım" der.
 // 📌 Aynı ders: iki yerde duran hesap bayatlar ve hangisinin bayat olduğu
 // bilinmez (OGRENILENLER §35'in yerleşim hâli).
-var LEJANT_YIGIN = ["devir-lejant", "isgal-lejant", "isyan-lejant", "sefer-lejant"];   // PAKET-ISYAN: isyan-lejant
+var LEJANT_YIGIN = ["devir-lejant", "isgal-lejant", "taninmayan-lejant", "isyan-lejant", "sefer-lejant"];   // PAKET-ISYAN: isyan-lejant
 function lejantYerlestir() {
   var alt = 34;
   for (var i = 0; i < LEJANT_YIGIN.length; i++) {

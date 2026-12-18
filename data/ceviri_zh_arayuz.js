@@ -1587,6 +1587,7 @@ Ceviri.ekle("zh","arayuz",{
 "Tam ekrandan çıkmak için istediğiniz an":["要退出全屏，您可随时", "5c499dc6"],
 "Tamamı":["全部", "20a2b978"],
 "Tanınmayan":["未识别", "cc67a1cf"],
+"Tanınmayan fiilî devlet (noktalar: hukukî sahibi)":["未获承认的事实国家（圆点：法理主权国）", "79e34ec4"],
 "Tarayıcınıza yazılan rastgele bir numarayla yeniden geldiğinizi tanırız; giriş yaptıysanız kayıtlar hesabınıza bağlanır.":["我们通过写入您浏览器的一个随机编号识别您再次访问；如果您已登录，这些记录会与您的账户关联。", "9c641069"],
 "Tarayıcıyı tam ekran yapar (Esc ile çıkılır).":["使浏览器全屏（按Esc退出）。", "306ee39f"],
 "Tarih bu kronolojinin sınırına taşınır; harita yazdığınız şehirde kalır.":["日期移至该年表的边界；地图停留在您输入的城市。", "63ea229e"],

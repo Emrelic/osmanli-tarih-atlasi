@@ -1585,6 +1585,7 @@ Ceviri.ekle("pl","arayuz",{
 "Tam ekrandan çıkmak için istediğiniz an":["Aby wyjść z pełnego ekranu, w dowolnej chwili", "5c499dc6"],
 "Tamamı":["Wszystko", "20a2b978"],
 "Tanınmayan":["Nierozpoznane", "cc67a1cf"],
+"Tanınmayan fiilî devlet (noktalar: hukukî sahibi)":["Nieuznawane państwo de facto (kropki: suweren de iure)", "79e34ec4"],
 "Tarayıcınıza yazılan rastgele bir numarayla yeniden geldiğinizi tanırız; giriş yaptıysanız kayıtlar hesabınıza bağlanır.":["Rozpoznajemy Państwa ponowną wizytę dzięki losowemu numerowi zapisanemu w przeglądarce; jeśli są Państwo zalogowani, zapisy są powiązane z Państwa kontem.", "9c641069"],
 "Tarayıcıyı tam ekran yapar (Esc ile çıkılır).":["Włącza pełny ekran przeglądarki (wyjście klawiszem Esc).", "306ee39f"],
 "Tarih bu kronolojinin sınırına taşınır; harita yazdığınız şehirde kalır.":["Data zostaje przesunięta na granicę tej kronologii; mapa pozostaje przy wpisanym mieście.", "63ea229e"],

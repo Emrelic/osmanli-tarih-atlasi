@@ -1585,6 +1585,7 @@ Ceviri.ekle("bn","arayuz",{
 "Tam ekrandan çıkmak için istediğiniz an":["পূর্ণ পর্দা থেকে বেরোতে যেকোনো সময়", "5c499dc6"],
 "Tamamı":["সব", "20a2b978"],
 "Tanınmayan":["অচিহ্নিত", "cc67a1cf"],
+"Tanınmayan fiilî devlet (noktalar: hukukî sahibi)":["অস্বীকৃত কার্যত রাষ্ট্র (বিন্দু: আইনত সার্বভৌম)", "79e34ec4"],
 "Tarayıcınıza yazılan rastgele bir numarayla yeniden geldiğinizi tanırız; giriş yaptıysanız kayıtlar hesabınıza bağlanır.":["আপনার ব্রাউজারে লিখিত একটি এলোমেলো নম্বর দিয়ে আপনি আবার এসেছেন তা আমরা চিনে নিই; আপনি লগ ইন করে থাকলে রেকর্ডগুলি আপনার অ্যাকাউন্টের সঙ্গে যুক্ত হয়।", "9c641069"],
 "Tarayıcıyı tam ekran yapar (Esc ile çıkılır).":["ব্রাউজারকে পূর্ণ পর্দা করে (Esc দিয়ে বেরোন)।", "306ee39f"],
 "Tarih bu kronolojinin sınırına taşınır; harita yazdığınız şehirde kalır.":["তারিখ এই কালপঞ্জির সীমায় সরে যায়; মানচিত্র আপনার লেখা শহরেই থাকে।", "63ea229e"],

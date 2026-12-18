@@ -1585,6 +1585,7 @@ Ceviri.ekle("nl","arayuz",{
 "Tam ekrandan çıkmak için istediğiniz an":["Om het volledig scherm te verlaten op elk moment", "5c499dc6"],
 "Tamamı":["Alles", "20a2b978"],
 "Tanınmayan":["Niet herkend", "cc67a1cf"],
+"Tanınmayan fiilî devlet (noktalar: hukukî sahibi)":["Niet-erkende de-factostaat (stippen: soeverein de jure)", "79e34ec4"],
 "Tarayıcınıza yazılan rastgele bir numarayla yeniden geldiğinizi tanırız; giriş yaptıysanız kayıtlar hesabınıza bağlanır.":["Aan de hand van een willekeurig nummer dat in uw browser wordt opgeslagen, herkennen wij dat u terugkomt; als u bent ingelogd, worden de registraties aan uw account gekoppeld.", "9c641069"],
 "Tarayıcıyı tam ekran yapar (Esc ile çıkılır).":["Zet de browser op volledig scherm (verlaten met Esc).", "306ee39f"],
 "Tarih bu kronolojinin sınırına taşınır; harita yazdığınız şehirde kalır.":["De datum verschuift naar de grens van deze kroniek; de kaart blijft bij de ingevoerde stad.", "63ea229e"],

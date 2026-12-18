@@ -1555,6 +1555,7 @@ Ceviri.ekle("bs","arayuz",{
 "Tam ekrandan çıkmak için istediğiniz an":["Za izlazak iz cijelog ekrana u bilo kojem trenutku", "5c499dc6"],
 "Tamamı":["Sve", "20a2b978"],
 "Tanınmayan":["Nepriznato", "cc67a1cf"],
+"Tanınmayan fiilî devlet (noktalar: hukukî sahibi)":["Nepriznata de facto država (tačke: suveren de jure)", "79e34ec4"],
 "Tarayıcınıza yazılan rastgele bir numarayla yeniden geldiğinizi tanırız; giriş yaptıysanız kayıtlar hesabınıza bağlanır.":["Nasumičnim brojem upisanim u vaš preglednik prepoznajemo da ste se vratili; ako ste prijavljeni, zapisi se povezuju s vašim računom.", "9c641069"],
 "Tarayıcıyı tam ekran yapar (Esc ile çıkılır).":["Prebacuje preglednik na cijeli ekran (izlaz tipkom Esc).", "306ee39f"],
 "Tarih bu kronolojinin sınırına taşınır; harita yazdığınız şehirde kalır.":["Datum se pomjera na granicu ove hronologije; karta ostaje na gradu koji ste upisali.", "63ea229e"],
