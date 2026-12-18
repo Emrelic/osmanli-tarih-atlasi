@@ -643,7 +643,7 @@ taninma:[{ durum:"taninmadi", hukuki:"moldova", f:"1991-08-27", kaynak:"AİHM Il
 | alan | ne |
 |---|---|
 | `durum` | `taninmadi` (hiçbir BM üyesi tanımıyor) \| `kismi` (tanıyanlar BM üyelerinin yarısından az) |
-| `hukuki` | toprağın hukuken ait olduğu devletin `id`i; ömrü dilimin tamamını örtmeli |
+| `hukuki` | toprağın hukuken ait olduğu devletin `id`i; ömrü dilimin tamamını örtmeli. Aidiyet tartışmalıysa yazılmaz ve `ic_not` "hukuki alanı bilerek boş: …" der |
 | `f` / `t` | dilimin ilk günü (dahil) / bitişi (hariç). `t` yoksa künye de açık uçlu olmalı |
 | `kaynak` | zorunlu; okunmayan kaynak `ic_not`ta "okunmadı" diye yazılır |
 | `ic_not` | isteğe bağlı |
