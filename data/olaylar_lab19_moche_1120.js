@@ -4,7 +4,7 @@
 // Ad alanı: YALNIZ window.OLAYLAR_LAB19_MOCHE_1120. index.html'e <script> satırı gerekir.
 // =====================================================================
 window.OLAYLAR_LAB19_MOCHE_1120 = [
-{ "taraflar": ["moche"], "ic_not_gece": "gece kararı (18.12.2026, devletsiz): taraf eklendi: moche (madde metnindeki taraf, künye penceresi içinde).", kimlik:"m-003055", t:"0850-01-01",
+{ "taraflar": ["moche"], "ic_not_gece": "gece kararı (18.12.2026, devletsiz): taraf eklendi: moche (madde metnindeki taraf, künye penceresi içinde).", kimlik:"m-003055","toprak":true,  t:"0850-01-01",
   kesinlik:"yil",
   k:"kayip",
   tur:"toprak-kayip",

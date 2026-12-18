@@ -23,7 +23,7 @@ window.OLAYLAR_LAB19_BOS_1119 = [
   ic_not_d:"LAB19-F2 (19 Kasım 2026): Kaynak hicrî 850'yi «1446-47» ile verir; hicrî 850 iki mîlâdî yıla yayılır, gün yok: yıl temsili 1446-01-01, gün teyitsiz. Tek TDV maddesi; ikinci bağımsız akademik kaynak aranmadı (çift teyit yok).",
   kaynak:"TDV İslâm Ansiklopedisi, «Dir‘iye» (https://islamansiklopedisi.org.tr/diriye; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «Kaynaklara göre Dir‘iye ilk defa 850 (1446-47) yılında, civardaki Asîbe ve Müleyyebid’in Hacer el-Yemâme b. Dir‘ tarafından akrabası Mâni‘ b. Rebîa’ya veril…» · dil: Türkçe · hassasiyet: YIL" },
 
-{ "taraflar": ["suud-birinci"], "ic_not_gece": "gece kararı (18.12.2026, devletsiz): taraf eklendi: suud-birinci (madde metnindeki taraf, künye penceresi içinde).", kimlik:"m-013389", t:"1726-01-01",
+{ "taraflar": ["suud-birinci"], "ic_not_gece": "gece kararı (18.12.2026, devletsiz): taraf eklendi: suud-birinci (madde metnindeki taraf, künye penceresi içinde).", kimlik:"m-013389","toprak":true,  t:"1726-01-01",
   kesinlik:"yil",
   k:"siyaset",
   tur:"siyaset",
