@@ -1279,3 +1279,14 @@ Not: DEĞİŞTİR kararları VERİYE UYGULANMADI: her birinde madde + ilgili yer
 | Ç-K6-T2P-6 | HAKEM | çelişki yok: atlasın -0208'i MÖ 209 — Treccani EI 'Cartagena' + Bosworth Smith, Carthage and the Carthaginians s.322-323 | uygulanacak: tartisma-kartaca-yeni-kartaca-scipio-209-bahar başlıktaki çelişki ifadesi kaldırılmalı |
 | Ç-K6-R18-1 | HAKEM | Manila galyonu 1593 tavanı: Manila'dan 250.000 peso mal, dönüşte 500.000 peso — Recopilación, 11 Ocak 1593 Ley VI (Blair-Robertson XVII) + UP School of Economics tartışma metni (Yuste López 2007) Tablo 1; 1.000.000 1735 tavanı | kart doğru; istenirse ayrıntı eklenir |
 | Ç-K6-T2P-4, -7 | TEYİTSİZ | Nikeforos II ölümü 1358 (Miller, Treccani EI) ↔ 1359 (Nicol); Ayn Câlût sonrası Mogol hareketi iki aşama olabilir, ikinci kaynak açılamadı | değişmedi |
+
+## HAVVA 18.12.2026 hakem sonuçları (açık erişimli tam metin; TDV ve Iranica bu makineden 403, okunmadı)
+
+| No | Sonuç | Karar ve kaynak | Uygulama |
+|---|---|---|---|
+| Ç-K6-T2J-8 | HAKEM | Tercümân-ı Ahvâl ilk sayı 21 Ekim 1860 Pazar: T. Yusuf (DergiPark 757436, s.119) + B. Ulusoy Nalcıoğlu, akademia 2/4 (2012) s.84-100; Rumî 9 Teşrinievvel + 12 gün. TDV'nin 22 Ekim'i 13 gün farkıyla çıkar. İki makale aynı birincil kaynağa (ilk sayı) dayanır | uygulandı: m-015714 ve kart teknik-gazetecilik-dogusu-ilk-osmanli-gazeteleri |
+| Ç-K6-AA-14 | HAKEM | Kurum adı Es'ar Nezâreti / Es'ar Meclisi: Bayrakçı, GTTAD 6/11 (2024) + B. Argunhan, KHM 2/1 (2022) s.149-180. Meclisin kuruluş yılı (1850 mi 1854 mü) çözülmedi; kartta Bayrakçı'nın yılları | uygulandı: kart teknik-narh-defterleri |
+| Ç-LAB-1216-4, Ç-K6-DN1-1217-7 | HAKEM | 'Yalnız iki narh defteri' yanlış: 1624, Balıkesir ve Tekirdağ defterleri var (E. Gökmen, CBÜ SBD 11/3, 2013; Kütükoğlu, Tarih Dergisi 34, 1984 başlığı) | uygulandı: aynı kart |
+| Ç-PAY6-1216-7, Ç-K6-T2J-6 | HAKEM | Kalıcı Maliye Nezâreti 1841 kalır: TDV defterdar + Mert, İnönü ÜHFD 11/1 (2020) + Çağ-Öztürk, EBYÜ-HFD 29/2 (2025); 1840 hazırlık/yeniden teşkilat aşaması. 28 Şubat 1838'in takvimi (Rumî mi Gregoryen mi) belirsiz kaldı | kart değişmez |
+| Ç-K6-T2I-10, Ç-K6-T2L-29 | TEYİTSİZ | 11 Mart 1867 takrir (5 Zilkade 1283) ve 8 Nisan 1867 kapudan paşalığın sonu (3 Zilhicce 1283) Pamir'de ayrı aşamalar; 12 Mart Düzcü. 17 Mart okunan hiçbir kaynakta yok ama TDV okunamadı | değişmedi |
+| Ç-K6-T2M-6 | TEYİTSİZ | Azak saldırısının günü için okunmuş kaynak yok. A. Başer, TİD 28/2 (2013) s.377-378 teslimi 20 Haziran 1736 verir (takvim yazılmamış). Güler 2008 Azak'ı değil 1737 Özi'yi konu alır, PDF görüntü: okunmadı | değişmedi |
