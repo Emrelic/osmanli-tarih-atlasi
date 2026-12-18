@@ -1,5 +1,5 @@
 {
- "odaksiz": 30,
+ "odaksiz": 36,
  "beyanli_yabanci": 1,
  "konumlu": 12002,
  "kutulu": 17340,
@@ -282,6 +282,30 @@
   {
    "k": "0932-01-01|Hugues d'Arles Provence haklarını II. Rodolphe'a bıraktı: iki Burgonya birleşti",
    "d": "kronoloji_cok_ms1_1000_batiavrupa.js"
+  },
+  {
+   "k": "0665-01-01|Karluklar bağımsızlaşır; şefleri «yabgu» unvanını alır",
+   "d": "kronoloji_cok_ms1_1000_asya.js"
+  },
+  {
+   "k": "0929-02-14|Muhammed b. Hazer Zâb bölgesinin tamamına hâkim oldu",
+   "d": "kronoloji_cok_ms1_1000_iber_balkan.js"
+  },
+  {
+   "k": "1000-01-01|Pisgah evresi başladı: Güney Appalachian Mississippi geleneği, sonraki Qualla evresinin ve Çerokilerin muhtemel atası (1000–1450)",
+   "d": "kronoloji_cok_once1281_amerika2.js"
+  },
+  {
+   "k": "1100-01-01|Pitrén kültürünün yerini kuzeyde El Vergel kültürü almaya başladı (Mapuche'nin arkeolojik ataları)",
+   "d": "kronoloji_cok_once1281_amerika2.js"
+  },
+  {
+   "k": "1111-01-01|Mexica ve öteki Nahua halkların, Aztlan denen (muhtemelen efsanevî) diyardan ayrılarak yürüyüşe başladığı geleneksel tarih",
+   "d": "kronoloji_cok_once1281_amerika2.js"
+  },
+  {
+   "k": "1215-01-01|Ahomlar Sukapha önderliğinde Maulung'dan yola çıktı",
+   "d": "kronoloji_cok_dogu_500_1281.js"
   }
  ],
  "yeni_kapsam_kimlik": [
