@@ -2762,7 +2762,10 @@ def degismez4t(ham):
                 hata.append((kid, f"{ad} ters ya da sıfır uzunlukta"))
             if (kf and f < kf) or (kt and (not t or t > kt)):
                 hata.append((kid, f"{ad} künye ömrünü aşıyor ({kf}→{kt or 'açık'})"))
-            if h not in omur or h == kid:
+            if "hukuki" not in x:              # tartışmalı aidiyet: boş olabilir, gerekçesi yazılır
+                if "hukuki alanı bilerek boş" not in str(x.get("ic_not") or ""):
+                    hata.append((kid, f"{ad} hukuki yok ve gerekçesi ic_not'ta yazılmamış"))
+            elif h not in omur or h == kid:
                 hata.append((kid, f"{ad} hukuki geçersiz: {h!r}"))
             else:
                 hf, ht = omur[h]
