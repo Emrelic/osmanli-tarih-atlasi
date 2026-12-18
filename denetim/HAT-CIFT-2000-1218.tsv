@@ -1,0 +1,347 @@
+kapsama_yuzde	sinir_km	hatli_km	kesin_DEF_km	ulke_a	ulke_b
+0	6	0	0	Katar	Bahreyn
+0	6	0	0	İspanya	Cebelitarık
+0	17	0	0	Saint Martin	Sint Maarten
+0	17	0	0	Çin Halk Cumhuriyeti	Makao
+0	24	0	0	Dhekelia Kantonu	Yeşil Hat
+0	27	0	0	Çin Halk Cumhuriyeti	Hong Kong
+0	41	0	0	Fas	İspanya
+0	44	0	0	Guantanamo Bay	Küba
+0	48	0	0	Kıbrıs Cumhuriyeti	Ağrotur
+0	63	0	0	Dhekelia Kantonu	Kuzey Kıbrıs Türk Cumhuriyeti
+0	66	0	0	Pakistan	Siachen Buzulu
+0	77	0	0	Arjantin	Campo de Hielo Sur
+0	81	0	0	Dhekelia Kantonu	Kıbrıs Cumhuriyeti
+0	87	0	0	Hindistan	Siachen Buzulu
+0	97	0	0	Şili	Campo de Hielo Sur
+0	101	0	0	Kıbrıs Cumhuriyeti	Kuzey Kıbrıs Türk Cumhuriyeti
+0	111	0	0	Çin Halk Cumhuriyeti	Siachen Buzulu
+0	115	0	0	Filistin	Ürdün
+0	165	0	0	Kuzey Kıbrıs Türk Cumhuriyeti	Yeşil Hat
+0	176	0	0	Kıbrıs Cumhuriyeti	Yeşil Hat
+0	225	0	0	Endonezya	Doğu Timor
+0	296	0	0	Kazakistan	Baykonur
+0	430	0	0	Malezya	Brunei
+0	625	0	0	Sudan	Eritre
+0	763	0	0	Etiyopya	Sudan
+0	992	0	0	Vietnam	Kamboçya
+0	1057	0	0	Çin Halk Cumhuriyeti	Vietnam
+0	1333	5	5	Fas	Batı Sahra
+0	1498	0	0	Endonezya	Malezya
+0	1545	6	0	Batı Sahra	Moritanya
+0	1713	5	0	Kongo Cumhuriyeti	Gabon
+0	1764	0	0	Vietnam	Laos
+0	1833	5	5	Ukrayna	Rusya
+0	1899	6	6	Güney Sudan	Sudan
+0	2424	9	9	Hindistan	Bangladeş
+0	2677	0	0	Hindistan	Pakistan
+0	4707	16	16	Çin Halk Cumhuriyeti	Moğolistan
+1	359	5	5	Çin Halk Cumhuriyeti	Pakistan
+1	436	6	6	Kamboçya	Laos
+1	436	6	6	Somali	Somaliland
+1	663	8	8	Romanya	Bulgaristan
+1	872	13	13	Tacikistan	Kırgızistan
+1	893	5	5	Etiyopya	Eritre
+1	908	5	5	Tunus	Cezayir
+1	912	5	5	Etiyopya	Güney Sudan
+1	1033	5	5	Çin Halk Cumhuriyeti	Kuzey Kore
+1	1210	17	17	Zimbabve	Mozambik
+1	1214	11	0	Mali	Burkina Faso
+1	1646	11	11	Laos	Tayland
+1	1709	14	14	Çin Halk Cumhuriyeti	Myanmar
+1	2240	12	12	Özbekistan	Kazakistan
+1	2253	29	29	Hindistan	Çin Halk Cumhuriyeti
+2	259	5	5	Sierra Leone	Liberya
+2	281	5	5	Kosova	Sırbistan
+2	312	5	0	Gabon	Ekvator Ginesi
+2	370	8	8	Çin Halk Cumhuriyeti	Laos
+2	393	8	8	İsrail	Filistin
+2	521	10	10	Tanzanya	Demokratik Kongo Cumhuriyeti
+2	578	14	9	Gine	Fildişi Sahili
+2	584	9	9	Umman	Birleşik Arap Emirlikleri
+2	641	11	11	Guyana	Venezuela
+2	821	15	15	Irak	Suudi Arabistan
+2	866	17	12	Gine	Mali
+2	1023	19	19	Norveç	Finlandiya
+2	1079	17	17	Özbekistan	Kırgızistan
+2	1115	18	18	Çin Halk Cumhuriyeti	Nepal
+3	165	5	0	Kamerun	Ekvator Ginesi
+3	202	5	5	Myanmar	Bangladeş
+3	273	9	9	Guatemala	Belize
+3	303	9	9	İsrail	Ürdün
+3	304	10	5	Güney Sudan	Kenya
+3	455	14	14	Fransa	Surinam
+3	524	17	17	Fransa	Brezilya
+4	114	5	5	Cibuti	Eritre
+4	150	5	5	Sırbistan	Karadağ
+4	422	17	17	Çin Halk Cumhuriyeti	Bhutan
+4	776	35	35	Azerbaycan	Ermenistan
+5	238	13	5	Benin	Nijer
+5	1235	63	63	Peru	Kolombiya
+6	221	13	13	Rusya	Letonya
+8	64	5	5	Kosova	Karadağ
+8	125	10	0	Sudan	Bir Tawil
+9	239	21	21	Sırbistan	Hırvatistan
+10	1002	96	96	Bolivya	Peru
+11	91	10	0	Mısır	Bir Tawil
+16	1459	227	227	Brezilya	Kolombiya
+20	25	5	5	Hırvatistan	Karadağ
+20	53	11	11	Fransa	Andorra
+20	57	11	11	İspanya	Andorra
+20	90	18	18	Çin Halk Cumhuriyeti	Afganistan
+20	127	25	25	Almanya	Belçika
+22	47	10	5	Batı Sahra	Cezayir
+23	35	8	8	Kuzey Kore	Rusya
+24	114	28	28	İsrail	Lübnan
+25	311	79	79	Arjantin	Uruguay
+30	102	31	31	İsrail	Suriye
+30	510	153	153	Ekvador	Kolombiya
+30	1318	401	401	Peru	Ekvador
+33	16	5	5	Filistin	Mısır
+41	4931	2032	2032	Şili	Arjantin
+43	2163	921	921	Kolombiya	Venezuela
+45	93	42	42	Nijerya	Çad
+49	1822	886	886	Peru	Brezilya
+52	714	374	374	Bolivya	Arjantin
+59	1642	966	966	Arjantin	Paraguay
+59	1903	1127	1127	Tayland	Myanmar
+60	220	133	133	Güney Kore	Kuzey Kore
+69	271	188	188	Haiti	Dominik Cumhuriyeti
+72	744	535	535	Bolivya	Paraguay
+76	317	240	240	Tanzanya	Zambiya
+83	69	57	57	Katar	Suudi Arabistan
+87	489	425	425	Fransa	İsviçre
+87	1142	998	998	Orta Afrika Cumhuriyeti	Çad
+90	796	714	714	Brezilya	Uruguay
+94	834	784	784	Orta Afrika Cumhuriyeti	Kamerun
+95	2672	2531	2531	Bolivya	Brezilya
+97	721	698	698	Senegal	Moritanya
+98	614	602	602	Fransa	İspanya
+98	1115	1094	1094	Brezilya	Paraguay
+99	115	114	114	Lüksemburg	Belçika
+99	423	419	419	Mali	Senegal
+99	695	688	688	Surinam	Guyana
+99	784	780	780	Botsvana	Zimbabve
+99	1832	1811	1811	Norveç	İsveç
+100	6	6	6	Brezilya	Brezilya Adası
+100	8	8	8	Arjantin	Brezilya Adası
+100	8	8	8	Uruguay	Brezilya Adası
+100	11	11	11	Azerbaycan	Türkiye
+100	14	14	14	Fransa	Monako
+100	29	29	29	İtalya	San Marino
+100	30	30	30	Avusturya	Lihtenştayn
+100	36	36	36	İsviçre	Lihtenştayn
+100	44	44	44	Ermenistan	İran
+100	64	64	64	Fransa	Lüksemburg
+100	73	73	73	Somaliland	Cibuti
+100	76	76	76	Macaristan	Slovenya
+100	81	81	81	Slovakya	Avusturya
+100	83	83	83	Ukrayna	Slovakya
+100	87	87	87	Almanya	Danimarka
+100	87	87	87	Kuzey Makedonya	Sırbistan
+100	99	99	99	Arnavutluk	Kosova
+100	101	101	101	Litvanya	Polonya
+100	105	105	105	Almanya	Lüksemburg
+100	106	106	106	Ukrayna	Macaristan
+100	115	115	115	Mozambik	Esvatini
+100	121	121	121	Burkina Faso	Togo
+100	140	140	140	Kuzey Makedonya	Kosova
+100	141	141	141	Kuzey Makedonya	Bulgaristan
+100	141	141	141	Ruanda	Uganda
+100	148	148	148	Özbekistan	Afganistan
+100	153	153	153	Avusturya	İsviçre
+100	155	155	155	Kuzey Makedonya	Arnavutluk
+100	155	155	155	Macaristan	Sırbistan
+100	159	159	159	Arnavutluk	Karadağ
+100	160	160	160	Meksika	Belize
+100	162	162	162	El Salvador	Guatemala
+100	166	166	166	Şili	Peru
+100	170	170	170	Beyaz Rusya	Letonya
+100	179	179	179	Gürcistan	Ermenistan
+100	179	179	179	Kongo Cumhuriyeti	Angola
+100	182	182	182	Irak	Ürdün
+100	187	187	187	Türkiye	Yunanistan
+100	206	206	206	İtalya	Slovenya
+100	207	207	207	İsrail	Mısır
+100	212	212	212	Karadağ	Bosna-Hersek
+100	213	213	213	Güney Afrika Cumhuriyeti	Zimbabve
+100	213	213	213	Irak	Kuveyt
+100	214	214	214	Türkiye	Bulgaristan
+100	216	216	216	Demokratik Kongo Cumhuriyeti	Ruanda
+100	216	216	216	Namibya	Zambiya
+100	223	223	223	Suudi Arabistan	Kuveyt
+100	224	224	224	Arnavutluk	Yunanistan
+100	227	227	227	Çek Cumhuriyeti	Slovakya
+100	230	230	230	Guatemala	Honduras
+100	232	232	232	Kuzey Makedonya	Yunanistan
+100	232	232	232	Tanzanya	Ruanda
+100	234	234	234	Litvanya	Rusya
+100	235	235	0	Kamerun	Gabon
+100	235	235	235	Laos	Myanmar
+100	244	244	244	Rusya	Norveç
+100	246	246	246	Demokratik Kongo Cumhuriyeti	Burundi
+100	255	255	255	Gürcistan	Türkiye
+100	265	265	265	Türkiye	Ermenistan
+100	267	267	267	Burundi	Ruanda
+100	279	279	279	Avusturya	Slovenya
+100	284	284	284	Macaristan	Hırvatistan
+100	285	285	11	Gine	Senegal
+100	287	287	287	Rusya	Azerbaycan
+100	288	288	288	Kosta Rika	Nikaragua
+100	288	288	288	Rusya	Estonya
+100	291	291	8	Benin	Burkina Faso
+100	291	291	291	Kolombiya	Panama
+100	292	292	292	Almanya	İsviçre
+100	295	295	295	Macaristan	Avusturya
+100	298	298	298	Sırbistan	Bosna-Hersek
+100	298	298	298	Sırbistan	Bulgaristan
+100	306	306	306	Türkiye	Irak
+100	307	307	307	Lübnan	Suriye
+100	309	309	309	Senegal	Gine-Bissau
+100	311	311	311	Rusya	Polonya
+100	314	314	314	Umman	Yemen
+100	318	318	318	Gürcistan	Azerbaycan
+100	321	321	321	Kosta Rika	Panama
+100	322	322	322	El Salvador	Honduras
+100	323	323	323	Beyaz Rusya	Polonya
+100	332	332	332	Estonya	Letonya
+100	337	337	337	Etiyopya	Cibuti
+100	339	339	0	Libya	Nijer
+100	342	342	342	Tanzanya	Uganda
+100	352	352	352	Suriye	Ürdün
+100	361	361	361	Gine	Gine-Bissau
+100	362	362	362	Surinam	Brezilya
+100	374	374	374	Almanya	Polonya
+100	375	375	375	Romanya	Macaristan
+100	378	378	378	Çek Cumhuriyeti	Avusturya
+100	383	383	383	Avusturya	İtalya
+100	387	387	387	Fransa	Almanya
+100	399	399	399	Libya	Sudan
+100	403	403	403	Kazakistan	Türkmenistan
+100	404	404	404	Orta Afrika Cumhuriyeti	Sudan
+100	406	406	406	Zambiya	Mozambik
+100	406	406	406	Çin Halk Cumhuriyeti	Tacikistan
+100	415	415	415	Belçika	Hollanda
+100	417	417	417	Fransa	İtalya
+100	418	418	418	Romanya	Moldova
+100	423	423	423	Tanzanya	Burundi
+100	424	424	424	Ukrayna	Polonya
+100	426	426	8	Güney Sudan	Uganda
+100	433	433	4	Kongo Cumhuriyeti	Orta Afrika Cumhuriyeti
+100	433	433	433	Güney Afrika Cumhuriyeti	Esvatini
+100	436	436	436	Yunanistan	Bulgaristan
+100	437	435	435	İrlanda	Birleşik Krallık
+100	440	440	440	Türkiye	İran
+100	447	447	447	Malezya	Tayland
+100	450	450	450	Birleşik Arap Emirlikleri	Suudi Arabistan
+100	452	452	452	Hırvatistan	Slovenya
+100	452	452	452	Libya	Tunus
+100	458	458	458	Slovakya	Polonya
+100	459	459	16	Kongo Cumhuriyeti	Kamerun
+100	460	460	7	Cezayir	Moritanya
+100	470	470	17	Malavi	Tanzanya
+100	481	481	10	Gine	Liberya
+100	482	482	482	Romanya	Sırbistan
+100	495	495	0	Fildişi Sahili	Mali
+100	495	495	495	Fransa	Belçika
+100	503	503	503	Almanya	Hollanda
+100	513	513	9	Fildişi Sahili	Burkina Faso
+100	518	518	518	Güney Afrika Cumhuriyeti	Mozambik
+100	537	537	537	Burkina Faso	Gana
+100	548	548	548	Beyaz Rusya	Litvanya
+100	562	562	562	Macaristan	Slovakya
+100	574	574	574	Litvanya	Letonya
+100	595	595	595	Ukrayna	Romanya
+100	599	599	599	Liberya	Fildişi Sahili
+100	600	600	600	Suriye	Irak
+100	602	602	602	İsveç	Finlandiya
+100	607	607	607	Hindistan	Bhutan
+100	609	609	16	Güney Sudan	Demokratik Kongo Cumhuriyeti
+100	612	612	612	Azerbaycan	İran
+100	613	613	0	Nijer	Burkina Faso
+100	615	615	615	İtalya	İsviçre
+100	631	631	631	Sierra Leone	Gine
+100	639	639	639	Çek Cumhuriyeti	Almanya
+100	656	656	656	Çek Cumhuriyeti	Polonya
+100	659	659	659	Umman	Suudi Arabistan
+100	662	662	662	Fildişi Sahili	Gana
+100	679	679	679	Benin	Togo
+100	682	682	682	Kamboçya	Tayland
+100	695	695	695	Senegal	Gambiya
+100	695	695	695	Tanzanya	Mozambik
+100	702	702	702	Zambiya	Zimbabve
+100	705	705	705	Almanya	Avusturya
+100	714	714	714	Güney Sudan	Orta Afrika Cumhuriyeti
+100	731	731	731	Etiyopya	Somaliland
+100	734	734	734	Suudi Arabistan	Ürdün
+100	739	739	739	Afganistan	Türkmenistan
+100	739	739	739	Kenya	Tanzanya
+100	749	749	749	Etiyopya	Kenya
+100	767	767	767	Nikaragua	Honduras
+100	768	768	768	Rusya	Gürcistan
+100	769	769	769	Somali	Kenya
+100	782	782	781	Demokratik Kongo Cumhuriyeti	Uganda
+100	784	784	784	Güney Afrika Cumhuriyeti	Lesotho
+100	795	795	795	Nijerya	Benin
+100	806	806	9	Kenya	Uganda
+100	809	809	809	Suriye	Türkiye
+100	826	826	826	İran	Pakistan
+100	838	838	9	Malavi	Zambiya
+100	844	844	844	Etiyopya	Somali
+100	851	851	851	Şili	Bolivya
+100	853	853	853	Endonezya	Papua Yeni Gine
+100	854	854	0	Mali	Nijer
+100	858	858	858	Hırvatistan	Bosna-Hersek
+100	866	866	866	İran	Afganistan
+100	877	877	877	Çin Halk Cumhuriyeti	Kırgızistan
+100	883	883	883	Guatemala	Meksika
+100	898	898	898	Togo	Gana
+100	924	924	924	Ukrayna	Moldova
+100	930	930	0	Cezayir	Nijer
+100	957	957	957	Namibya	Güney Afrika Cumhuriyeti
+100	976	976	5	Libya	Cezayir
+100	989	989	989	İran	Türkmenistan
+100	994	994	994	Arjantin	Brezilya
+100	1006	1006	1006	Ukrayna	Beyaz Rusya
+100	1018	1018	6	Libya	Çad
+100	1034	1034	1034	Beyaz Rusya	Rusya
+100	1046	1046	22	Çad	Kamerun
+100	1081	1081	1081	İspanya	Portekiz
+100	1094	1094	1094	Guyana	Brezilya
+100	1110	1110	1110	Kazakistan	Kırgızistan
+100	1118	1118	5	Sudan	Mısır
+100	1128	1128	15	Zambiya	Angola
+100	1134	1134	1134	Libya	Mısır
+100	1142	1142	1142	Özbekistan	Tacikistan
+100	1178	1178	1178	Suudi Arabistan	Yemen
+100	1189	1189	1189	Tacikistan	Afganistan
+100	1238	1238	5	Çad	Nijer
+100	1246	1246	1246	Namibya	Angola
+100	1252	1252	9	Mali	Cezayir
+100	1288	1288	1288	Hindistan	Myanmar
+100	1316	1316	1316	Irak	İran
+100	1357	1357	1357	Sudan	Çad
+100	1394	1394	1394	Namibya	Botsvana
+100	1405	1405	1405	Nijerya	Nijer
+100	1433	1433	9	Demokratik Kongo Cumhuriyeti	Orta Afrika Cumhuriyeti
+100	1476	1476	1476	Rusya	Finlandiya
+100	1485	1485	1485	Hindistan	Nepal
+100	1522	1522	1522	Malavi	Mozambik
+100	1541	1541	1541	Çin Halk Cumhuriyeti	Kazakistan
+100	1555	1555	1555	Fas	Cezayir
+100	1563	1563	10	Kongo Cumhuriyeti	Demokratik Kongo Cumhuriyeti
+100	1603	1603	1603	Brezilya	Venezuela
+100	1620	1620	1620	Güney Afrika Cumhuriyeti	Botsvana
+100	1649	1649	1649	Nijerya	Kamerun
+100	1653	1653	1653	Özbekistan	Türkmenistan
+100	2048	2048	2048	Demokratik Kongo Cumhuriyeti	Zambiya
+100	2204	2204	2204	Mali	Moritanya
+100	2266	2266	2266	Pakistan	Afganistan
+100	2289	2289	2289	Demokratik Kongo Cumhuriyeti	Angola
+100	2662	2662	2662	Amerika Birleşik Devletleri	Meksika
+100	3372	3372	3372	Moğolistan	Rusya
+100	3803	3803	3803	Çin Halk Cumhuriyeti	Rusya
+100	7393	7393	7393	Kazakistan	Rusya
+100	8521	8521	8521	Amerika Birleşik Devletleri	Kanada
+
+# 2000 içinde, son günden önce biten D/E hatlar (id	f	t	taraflar)

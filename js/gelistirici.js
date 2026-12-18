@@ -122,6 +122,13 @@
     if (!id) return "—";
     if (id === "OSMANLI") return "Osmanlı";
     if (id === "OSM-TABI") return "Osmanlı tâbiî";
+    // K6 (ortak akıl 18.12): ortak boya anahtarında o günkü künye (#266 #275: 2000'de "II. Cumhuriyet").
+    if (typeof haritaKunyesi === "function" && typeof suanki === "number") {
+      var e = typeof etiketAdiTarihte === "function" ? etiketAdiTarihte(id, null, suanki) : null;
+      if (e) return e;   // haritadaki etiketle aynı ad (Almanya 1806 sonrası, ardıl künyeler)
+      var k = haritaKunyesi(id, suanki);
+      if (k && k.ad) return k.ad;
+    }
     var d = (window.DEVLETLER || []);
     for (var i = 0; i < d.length; i++) if (d[i].id === id) return d[i].ad || id;
     return id;
