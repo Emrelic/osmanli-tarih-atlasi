@@ -3,6 +3,15 @@
 // künye penceresi [f,t] dışındaki çift inmez. Alt ajan sınıflandırması (Sonnet) + betikle id/pencere doğrulaması.
 // Eşlemesi olmayan maddeler: künyesi yok (aşağıdaki sayım) · arkeoloji künyesi · genel/konu maddesi.
 window.OLAY_TARAF = {
+ "-0534-01-01|Fokaialılar Elea (Velia) kurdu": ["velia-polis"],
+ "-0559-01-01|Miltiades (Yaşlı) Trakya Khersonesos'unda hakimiyet kurdu": ["khersonesos-tiranligi"],
+ "-0589-01-01|Birinci Kutsal Savaş: Kirrha yıkıldı, Delphi Amfiktyonia denetimine girdi": ["delphi-amfiktyonia"],
+ "-0646-01-01|Olbia/Berezan, Miletos tarafından kuruldu": ["olbia-polis"],
+ "-0672-01-01|Lokroi Epizephyrioi (Güney İtalya) kuruldu": ["lokroi-epizephyrioi"],
+ "-0687-01-01|Gela kuruldu": ["gela-polis"],
+ "-0699-01-01|Lelantine Savaşı: Khalkis ve Eretria arasında uzun savaş": ["khalkis-polis", "eretria-polis"],
+ "-0731-01-01|Rhegion kuruldu": ["rhegion-polis"],
+ "-0733-01-01|Naksos (Sicilya) kuruldu: Sicilya'nın ilk Yunan kolonisi": ["naksos-sicilya"],
  "-0014-01-01|Raetia ve Noricum Roma'ya katıldı: Tiberius ve Drusus Alp ötesini aldı": ["roma-imp"],
  "-0019-01-01|Augustus ile IV. Phraates arasındaki antlaşma: Crassus’un Roma sancakları iade edildi": ["roma-imp","part"],
  "-0020-01-01|Samos Barışı: Kush elçileri Augustus'tan barış aldı; Roma Kush'tan koyduğu haracı kaldırdı, sınır Aşağı Nubya'da (Hiera Sykaminos) çizildi": ["roma-imp","kush-krallik"],
