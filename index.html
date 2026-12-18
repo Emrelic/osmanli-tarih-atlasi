@@ -85,7 +85,7 @@
 #hakkinda-pencere button, #yapim-pencere button { margin-top: 4px; padding: 6px 16px; border-radius: 6px; border: 1px solid #f3e6c8; background: #5c1020; color: #f3e6c8; cursor: pointer; font: 14px "Segoe UI", sans-serif; }
 </style>
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.css" integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous">
-<script>window.SURUM="r19478";</script>
+<script>window.SURUM="r19490";</script>
 <script>/* ACILIS-HIZI-1214: perde, açılış maddesi uygulanana kadar tutulur (app.js ATLAS_HAZIR_ISARETLE, js/acilis.js). ?acilis=yok kapatır. */window.ACILIS_BEKLE = typeof location === "undefined" || !/[?&]acilis=yok(&|$)/i.test(location.search);</script>
 <link rel="stylesheet" href="css/style.css?v=r84702327">
 <link rel="stylesheet" href="css/auth.css?v=r69715004">  <!-- ÜYELİK penceresi (GIRIS-1124) — js/auth.js -->
@@ -117,6 +117,7 @@
   } catch (e) { /* betik-denetçisi ya da eski tarayıcı */ }
 })();
 </script>
+
 
 
 
@@ -378,7 +379,7 @@
 <link rel="preload" as="script" href="js/ceviri.js?v=r90432557">
 <link rel="preload" as="script" href="data/bolge_etiket_tanim.js?v=r214542328">
 <link rel="preload" as="script" href="js/bolge_kronoloji.js?v=r226340679">
-<link rel="preload" as="script" href="js/app.js?v=r244646750">
+<link rel="preload" as="script" href="js/app.js?v=r239264253">
 <link rel="preload" as="script" href="data/devlet_ardil.js?v=r180698976">
 <link rel="preload" as="script" href="data/paylasim_hatlari.js?v=r95148049">
 <link rel="preload" as="script" href="data/paket_28.js?v=r27296518">
@@ -488,7 +489,7 @@
 <link rel="preload" as="script" href="js/antlasma_oynatici.js?v=r178142414">
 <link rel="preload" as="script" href="js/anim_dili.js?v=r63557749">
 <link rel="preload" as="script" href="js/sefer_ok.js?v=r244751968">
-<link rel="preload" as="script" href="js/gelistirici.js?v=r160965787">
+<link rel="preload" as="script" href="js/gelistirici.js?v=r84265564">
 <link rel="preload" as="script" href="data/tur_siniflari.js?v=r197039638">
 <link rel="preload" as="script" href="js/album.js?v=r82959085">
 <link rel="preload" as="script" href="js/tanitim.js?v=r235323973">
@@ -3075,7 +3076,7 @@
 <script src="js/ceviri.js?v=r90432557"></script>
 <script src="data/bolge_etiket_tanim.js?v=r214542328"></script>
 <script src="js/bolge_kronoloji.js?v=r226340679"></script>
-<script src="js/app.js?v=r244646750"></script>
+<script src="js/app.js?v=r239264253"></script>
 <script src="data/devlet_ardil.js?v=r180698976"></script>  <!-- ARDIL-1217: devlet ardıllığı -->
 <script src="data/paylasim_hatlari.js?v=r95148049"></script>
 <!-- A-F ALTI KADEME · D/E/F KATMANI + ANTLAŞMA HARİTASI (GORUNUM-ABCD-0916, D-KATMAN).
@@ -3296,7 +3297,7 @@
 <script src="js/antlasma_oynatici.js?v=r178142414"></script>  <!-- ANTLAŞMA MİKRO OYNATICISI — obGoster'ı antlasma_harita.js'ten SONRA sarar -->
 <script src="js/anim_dili.js?v=r63557749"></script>
 <script src="js/sefer_ok.js?v=r244751968"></script>
-<script src="js/gelistirici.js?v=r160965787"></script>  <!-- GELİŞTİRİCİ NOTLARI — GitHub Issues `harita-notu`; Claude tarafı arac/not.py -->
+<script src="js/gelistirici.js?v=r84265564"></script>  <!-- GELİŞTİRİCİ NOTLARI — GitHub Issues `harita-notu`; Claude tarafı arac/not.py -->
 <script src="data/tur_siniflari.js?v=r197039638"></script>
   <!-- TUR SINIFLARI: tur -> ana tur (KRON-ALAN-1108) -->
 <script src="js/album.js?v=r82959085"></script>  <!-- ALBÜM düğmesi (DALGA-0059 H-0001) — obGoster sarmalar, app.js SONRASI -->
