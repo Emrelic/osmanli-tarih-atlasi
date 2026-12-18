@@ -4,7 +4,7 @@
 // Ad alanı: YALNIZ window.OLAYLAR_LAB19_BOS_1119. index.html'e <script> satırı gerekir.
 // =====================================================================
 window.OLAYLAR_LAB19_BOS_1119 = [
-{ kimlik:"m-009631","toprak":true,  t:"1446-01-01",
+{ kimlik:"m-009631", "kunye_disi":true,"toprak":true,  t:"1446-01-01",
   kesinlik:"yil",
   k:"kurulus",
   tur:"kurulus",
