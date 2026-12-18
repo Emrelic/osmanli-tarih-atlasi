@@ -56,6 +56,8 @@ A = {  # arşiv: (kök, ne oldu)
  238: ("nokta eksikliği", "Önerilen a kabul edildi: Karpat sırtının iki yanına kaynaklı noktalar T1 listesinden eklenecek."),
  261: ("nokta eksikliği", "Önerilen a kabul edildi: koridora üç yardımcı nokta + 23 Ocak 1932 Tahran Antlaşması maddesi T1 listesinden eklenecek."),
  222: ("modern sınır", "Kanada–ABD hattı veride ve çiziliyor. Renk boşlukları T1 taramasında ölçülecek; 2000 için kalan delik varsa yeni not gerekmeden ele alınır."),
+ 257: ("nokta eksikliği", "Zakatala, Lagodehi, Hunzah, Tlyarata main'de. " + T1 + " " + T6),
+ 267: ("yaslama", "Üçlü sınır düzeltmesi main'de ama yalnız Karpat kutusuna sabitlenmiş. Aynı kusur #269'da Belçika–Fransa–Lüksemburg üçlü noktasında da var; düzeltme bütün üçlü noktalara genelleştirilecek (D). Birleştirilmemiş `postit-267` ve `postit-267b` dalları Mac'teki hız işiyle çakıştığı için kapıdan geçirilmeyecek. " + D),
  208: ("sahipsiz bölge", "Senin seçtiğin a (çevresi tek devletle çevrili boşluk yaklaşık o devlet) motor işine (M) alındı. " + M),
 }
 B = {  # açık kalanlar
@@ -84,6 +86,10 @@ def yaz(no, metin, durum=None):
     return r.returncode == 0
 
 
+YALNIZ = {int(x) for x in sys.argv[1:] if x.isdigit()}
+if YALNIZ:
+    A = {k: v for k, v in A.items() if k in YALNIZ}
+    B = {k: v for k, v in B.items() if k in YALNIZ}
 tsv = ["no\tkok\tdurum"]
 for no, (kok, ne) in A.items():
     m = BAS + f"Bu notun kökü: **{kok}**.\n\n**Ne oldu:** {ne}\n\n{T7}\n\n{PLAN}\n\n---\n**ÖZET**\n- **Senden beklenen:** Yok.\n- **Bilgi:** Not arşive alındı; takibi T7'de."

@@ -122,6 +122,13 @@
     if (!id) return "—";
     if (id === "OSMANLI") return "Osmanlı";
     if (id === "OSM-TABI") return "Osmanlı tâbiî";
+    // K6 (ortak akıl 18.12): ortak boya anahtarında o günkü künye (#266 #275: 2000'de "II. Cumhuriyet").
+    if (typeof haritaKunyesi === "function" && typeof suanki === "number") {
+      var e = typeof etiketAdiTarihte === "function" ? etiketAdiTarihte(id, null, suanki) : null;
+      if (e) return e;   // haritadaki etiketle aynı ad (Almanya 1806 sonrası, ardıl künyeler)
+      var k = haritaKunyesi(id, suanki);
+      if (k && k.ad) return k.ad;
+    }
     var d = (window.DEVLETLER || []);
     for (var i = 0; i < d.length; i++) if (d[i].id === id) return d[i].ad || id;
     return id;
@@ -1548,7 +1555,7 @@
       var t = g.value.trim(); if (!t) return;
       tamam.disabled = true; tamam.textContent = "doğrulanıyor…";
       dogrula(t).then(function (kim) {
-        try { sessionStorage.setItem(LS_TOKEN, t); } catch (e) {}
+        try { localStorage.setItem(LS_TOKEN, t); } catch (e) {}
         f.style.display = "none";
         ac(kim);
       }).catch(function (e) {
@@ -1602,16 +1609,19 @@
     var t = null;
     // Güven paketi (9 Aralık 2026): token kalıcı depoda durmaz. Eski sürümden kalan
     // localStorage kaydı bir kez oturum belleğine alınır ve kalıcı kopya silinir.
+    // 18 Aralik 2026 (Emre): sessionStorage SEKME basinadir; post-it baglantilari (?gelistirici=1&not=N)
+    // her seferinde yeni sekmede acildigi icin token her acilista soruluyordu. Token localStorage'da
+    // tutulur (yalniz bu site kaynagina ozel, fine-grained, yalniz Issues izni); "⏻" dugmesi siler.
     try {
-      var eskiT = localStorage.getItem(LS_TOKEN);
-      if (eskiT) { sessionStorage.setItem(LS_TOKEN, eskiT); localStorage.removeItem(LS_TOKEN); }
-      t = sessionStorage.getItem(LS_TOKEN);
+      var sessT = sessionStorage.getItem(LS_TOKEN);
+      if (sessT) { localStorage.setItem(LS_TOKEN, sessT); sessionStorage.removeItem(LS_TOKEN); }
+      t = localStorage.getItem(LS_TOKEN);
     } catch (e) {}
     if (t) {
       dogrula(t).then(ac).catch(function (e) {
         console.warn("[geliştirici] kayıtlı token geçersiz:", e.message);
         // GitHub 401/403: jeton ölü, oturum belleğinde de tutulmaz (ağ hatasında silinmez).
-        if (/^GitHub (401|403)\b/.test(e.message || "")) { try { sessionStorage.removeItem(LS_TOKEN); } catch (x) {} }
+        if (/^GitHub (401|403)\b/.test(e.message || "")) { try { localStorage.removeItem(LS_TOKEN); sessionStorage.removeItem(LS_TOKEN); } catch (x) {} }
         if (/[?&]gelistirici=1/.test(location.search)) tokenSor();
       });
     } else if (/[?&]gelistirici=1/.test(location.search)) {

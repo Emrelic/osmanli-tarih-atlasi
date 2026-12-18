@@ -1,0 +1,175 @@
+[
+ {
+  "kok": "k18-ukrayna-rusya",
+  "cift": "RUS-UKR",
+  "parca_no": 1,
+  "ref": [
+   36.0,
+   50.2
+  ],
+  "donemler": [
+   [
+    "ukrayna",
+    "sovyet-rusya",
+    "1991-08-24",
+    "1991-12-26"
+   ],
+   [
+    "ukrayna",
+    "rusya-federasyonu",
+    "1991-12-26",
+    null
+   ]
+  ],
+  "sinif_not": "Kara sınırı = Ukrayna SSC-RSFSC idarî hattı; Kırım'ın 1954 devrinden (19.02.1954) beri değişmedi. 19.11.1990 RSFSC-UkrSSC antlaşması m.6 mevcut sınırları tanıdı; 08.12.1991 BDT anlaşması m.5 ve 31.05.1997 Dostluk Antlaşması m.2-3 sınırların dokunulmazlığını teyit etti. Sınır 1991-2000 arasında sınırlandırılmış (delimited) ama tahdit edilmemişti; resmî tahdit 28.01.2003 antlaşmasıdır (2000 sonrası, kapsam dışı). parca_no=1 yalnız kara hattıdır; bugünkü verideki 2. parça (146 km, Kırım-Ukrayna hattı) 2014 sonrasının ürünüdür, 1991-2000'de yoktu, bu yüzden dışarıda bırakıldı. Azak/Kerç deniz sınırı ve Tuzla (2003) çözümsüz: kıyıdaki küçük kesimde hat belirsiz. 24.08.1991-26.12.1991 arası RF kimliği yok, atlasın SSCB karşılığı 'sovyet-rusya' (RSFSC tarafı) kullanıldı; SSCB hukuken 26.12.1991'e kadar sürdü. 1991 öncesi için çift kimlik yok (SSCB tek id); 1918-1920 Hetmanlık/UHC-Sovyet Rusya hattı bugünkü hatla aynı değil, yazılmadı.",
+  "kaynak": [
+   {
+    "ad": "Marek Menkiszak, Borders in Flux: Ukraine as a Case Study of Russia's Approach to its Borders, Eurasia Border Review 6(1), 2015, s. 83-91",
+    "url": "https://src-h.slav.hokudai.ac.jp/publictn/eurasia_border_review/ebr_v6n1/V6_N1_05Menkiszak.pdf",
+    "yer": "s. 85-87 (s. 3-5 PDF)",
+    "not": "1954'ten beri sınır değişmedi; 19.11.1990 antlaşma m.6; 08.12.1991 BDT m.5; 31.05.1997 antlaşma m.2-3; delimitasyon 28.01.2003; Tuzla/deniz çözümsüz.",
+    "okuma": "ilgili bölüm"
+   }
+  ]
+ },
+ {
+  "kok": "k18-bulgaristan-romanya",
+  "cift": "BGR-ROU",
+  "ref": [
+   24.0,
+   43.6
+  ],
+  "donemler": [
+   [
+    "bulgaristan-prensligi",
+    "romanya",
+    "1878-12-17",
+    "1881-03-26"
+   ],
+   [
+    "bulgaristan-prensligi",
+    "romanya-kralligi",
+    "1881-03-26",
+    "1908-10-05"
+   ],
+   [
+    "bulgaristan-kralligi",
+    "romanya-kralligi",
+    "1908-10-05",
+    "1913-08-10"
+   ],
+   [
+    "bulgaristan-kralligi",
+    "romanya-kralligi",
+    "1940-09-07",
+    "1946-09-15"
+   ],
+   [
+    "bulgaristan-halk",
+    "romanya-kralligi",
+    "1946-09-15",
+    "1947-12-30"
+   ],
+   [
+    "bulgaristan-halk",
+    "romanya-halk",
+    "1947-12-30",
+    "1989-12-22"
+   ],
+   [
+    "bulgaristan-halk",
+    "romanya-cumhuriyeti",
+    "1989-12-22",
+    "1990-11-15"
+   ],
+   [
+    "bulgaristan-cumhuriyeti",
+    "romanya-cumhuriyeti",
+    "1990-11-15",
+    null
+   ]
+  ],
+  "sinif_not": "Hat: Tuna (thalweg, 294 mil) + Silistra'dan Mangalya güneyine Dobruca hattı (84 mil). Başlangıç 17.12.1878 = Avrupa Komisyonu'nun İstanbul'da imzaladığı sınır tespit senedi (Berlin Antlaşması m.46, 13.07.1878; onay mübadelesi 03.08.1878); 1880 Ağustos-Eylül nota mübadelesi Silistra yakınında hattı Bulgaristan lehine yerel olarak değiştirdi (ay hassasiyeti, gün yok; 1:10M ölçekte görünmez, ayrı dönem yazılmadı). Bitiş 10.08.1913 = Bükreş Barış Antlaşması imza günü (Güney Dobruca Romanya'ya geçti); onay mübadelesi 25.08.1913. 1913-08-10..1940-09-07 arası hat FARKLI (Güney Dobruca Romanya'da; 1918 Bükreş Antlaşması ve Neuilly 27.11.1919 de bu aralıkta) - dönem YAZILMADI. 1940-09-07 = Craiova Antlaşması imza günü; protokol hattı 1878/1902 çizgisine döndürür (IBS s.7, 9). Fiilî devir/ratifikasyon günü (13.09.1940) ve askerî devir tarihi bu kaynakta okunmadı. 10.02.1947 Paris antlaşmaları hattı doğruladı (1.1.1914 sınırları = Craiova hattı). IBS 1965'te hattı 1947 sonrası değişmemiş gösterir; 1965 sonrası için ayrıca kaynak okunmadı (2000'e dek ihtilaf bilinmiyor).",
+  "kaynak": [
+   {
+    "ad": "US Department of State, Office of the Geographer, International Boundary Study No. 53: Bulgaria-Romania (Rumania) Boundary, 30.06.1965",
+    "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs053.pdf",
+    "yer": "s. 2, 5-9 (PDF s. 3, 6-10)",
+    "not": "Berlin 13.07.1878; Act 17.12.1878; 1880 notaları; Bükreş 10.08.1913; Neuilly 27.11.1919; Craiova 07.09.1940 + protokol; Paris 10.02.1947; 'sınır esasen 1878 Berlin hattıdır, değiştirilmiş hâliyle'.",
+    "okuma": "tam"
+   }
+  ]
+ },
+ {
+  "kok": "k18-norvec-finlandiya",
+  "cift": "FIN-NOR",
+  "ref": [
+   25.3,
+   69.5
+  ],
+  "donemler": [
+   [
+    "norvec",
+    "finlandiya",
+    "1917-12-06",
+    null
+   ]
+  ],
+  "sinif_not": "Treriksröset (İsveç-Norveç-Finlandiya) - Muotkavaara/Krokfjell (Norveç-Finlandiya-SSCB üçlü noktası) hattı. 06.12.1917 Finlandiya bağımsızlığı (IBS 24: 01.03.1918 Rusya-Finlandiya antlaşması bunu tanıdı). 1920-1944 Petsamo'da ayrıca Norveç-Finlandiya sınırı vardı (Tartu 14.10.1920; Hristiyaniya Sözleşmesi 28.04.1924); Petsamo 1944-47'de SSCB'ye geçti ve o kesim Norveç-SSCB sınırı oldu. Bugünkü FIN-NOR hattı yalnız Treriksröset-Muotkavaara kesimidir; Petsamo kesimi bu kayda dâhil değil (ayrı 'sınır' sorunu). IBS 24 (1963) 1940 Moskova antlaşmasında Norveç sınırının değişmediğini söyler; Muotkavaara üçlü noktası 26.10.1945, 03.12.1947 anlaşmaları ve 07.02.1953 Helsinki protokolüyle sabitlendi. NOT: Bu kesimin 1917'den 2000'e değişmediği IBS 24 dolaylı kanıtla (Norveç-Rus sınırının 1896 çizgisi esas alındı) desteklenir; kesime özel ayrıntı (Strömstad 1751 temelli) FIG 2025 makalesinden yalnız anıldı.",
+  "kaynak": [
+   {
+    "ad": "US Department of State, Office of the Geographer, International Boundary Study No. 24: Norway-U.S.S.R. Boundary, 23.12.1963",
+    "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs024.pdf",
+    "yer": "s. 2-6",
+    "not": "Sınır 1826 Petersburg Sözleşmesi'nden beri esas olarak aynı; 'Finlandiya ve Norveç 1918-1944'; Muotkavaara üçlü nokta protokolleri; Petsamo 1944/47'de SSCB'ye.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "D. Norin, A. Østeraas, M. Lidberg, T. E. Bakke, M. Lilje, Extensive review of the national boundary between Sweden and Norway, FIG Article of the Month, Kasım 2025",
+    "url": "https://www.fig.net/resources/monthly_articles/2025/Norin_et.al_November_2025.asp",
+    "yer": "tarihçe bölümü",
+    "not": "1751 Strömstad antlaşması bugünkü Norveç-Finlandiya sınırının büyük kısmını da kapsar; 1809'da İsveç-Norveç-Finlandiya üçlü noktası doğdu.",
+    "okuma": "ilgili bölüm (özet)"
+   }
+  ]
+ },
+ {
+  "kok": "k18-letonya-rusya",
+  "cift": "LVA-RUS",
+  "ref": [
+   27.4,
+   57.15
+  ],
+  "donemler": [
+   [
+    "letonya-cumhuriyeti-yeniden",
+    "sovyet-rusya",
+    "1991-08-21",
+    "1991-12-26"
+   ],
+   [
+    "letonya-cumhuriyeti-yeniden",
+    "rusya-federasyonu",
+    "1991-12-26",
+    null
+   ]
+  ],
+  "sinif_not": "Hat = 1944-45 sonrası fiilî çizgi (Abrene kentinin ve 6 pagastın RSFSC Pskov oblastına devri: LSSC Yüksek Sovyet Başkanlığı talebi 22.08.1944, SSCB Yüksek Sovyet Başkanlığı kararnamesi 23.08.1944). Letonya bu devri tanımadı (22.01.1992 Yüksek Konsey kararı; 1920 Barış Antlaşması hattı hukuken Abrene'yi Letonya'da sayar) ama hat fiilen Rusya'da kaldı; 07.08.1997 parafe taslağı fiilî sınırı tanıdı; antlaşma 27.03.2007'de imzalandı (yürürlük 18.12.2007, 2000 sonrası). Yani 1991-2000 'fiilî hat' beyanı; hukukî hat Letonya'ca iddialıdır. Başlangıç 21.08.1991 = atlas künyesindeki Letonya'nın fiilî bağımsızlık günü. 21.08.1991-26.12.1991 arasında RF kimliği yok: SSCB 'sovyet-rusya' (RSFSC tarafı) kullanıldı. 1920-08-11..1944-08 arası Letonya-Sovyet Rusya/SSCB hattı Abrene yüzünden bugünkü hattan FARKLI, yazılmadı (Letonya 1940-08-05 sonrası da id yok).",
+  "kaynak": [
+   {
+    "ad": "Latvijas Republikas Satversmes tiesa, 2007. gada 29. novembra spriedums lietā Nr. 2007-10-0102 (Latvijas-Krievijas robežlīgums), Latvijas Vēstnesis Nr. 193, 30.11.2007",
+    "url": "https://likumi.lv/ta/id/167214",
+    "yer": "p. 3, 5.5, 8, 21.7",
+    "not": "Robežlīgums 27.03.2007; 1944 teritoriālās izmaiņas; Abrene apriņķis (Jaunlatgale 1924, Abrene 1938); 1992-1997 sarunas.",
+    "okuma": "ilgili bölüm (ilk 100000 karakter okundu)"
+   },
+   {
+    "ad": "Guntars Laganovskis, Kā Latvija ieguva un pazaudēja Abreni, LV portāls (Latvijas Vēstnesis), 30.04.2015",
+    "url": "https://lvportals.lv/norises/270802-ka-latvija-ieguva-un-pazaudeja-abreni-2015",
+    "yer": "tüm yazı",
+    "not": "22-23.08.1944 devir; 04.05.1990 Bağımsızlık Bildirgesi m.9; 22.01.1992 karar; 07.08.1997 parafe; 17.05.2007 TBMM onayı; yürürlük 18.12.2007. Akademik değil, resmî yayın portalında gazeteci yazısı: tarihler Satversmes tiesa metniyle çapraz teyide muhtaç.",
+    "okuma": "tam"
+   }
+  ]
+ }
+]

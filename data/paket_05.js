@@ -12472,7 +12472,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"mengucuklu", ad:"Mengücüklüler (Mengücekoğulları)", tur:"beylik", bolge:"anadolu",
-  f:"1118-01-01", t:"1228-01-01", baskent:"Kemah → Erzincan (Divriği ve Şebinkarahisar kolları)", boya_gerekli:true,
+  f:"1071-08-26", t:"1228-01-01", baskent:"Kemah → Erzincan (Divriği ve Şebinkarahisar kolları)", boya_gerekli:true,
   
   
   ozet:"Erzincan, Kemah, Divriği ve Şebinkarahisar yöresini yöneten Türk hânedanı; en parlak devri Fahreddin Behram Şah (1165-1225). Alâeddin Keykubad 1228 güzünde Erzincan-Kemah ve Karahisar'ı aldı; Divriği kolu Selçuklu'ya tâbi olarak en az 1252'ye kadar sürdü. KOLLAR TEK KÜNYEDE.",
