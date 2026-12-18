@@ -44,6 +44,11 @@ M5b–d gerçek veriyle hiç koşmadı: süresi ve Avrasya ölçeğinde pencere 
 ise atlanır ve `ek_log`a yazılır). Girinti derinliği ağız genişliğini aşmayan cep `_koridor_kirp` kuralı gereği boş kalır.
 Eksklav koridoru: yol + 1 hücre (~5 km), yalnız sahipsiz hücre (tasarımın 24 sa ≈ 121 km şeridi yerine; kanıtsız geniş iddia).
 
+## Veri denetimi (bu dal, MAC, 18.12 ~11:00; üretilmiş harita = main'in `coz-c`si, motor koşmadı)
+- `py arac/denetle.py` → **çıkış 0, SONUÇ: temiz** (288 sn, tepe 0,95 GB).
+- `py arac/renk_olc.py` → **çıkış 0** · 0 görünmez · 6 çakışma · 73 yakın-ama-değmeyen (sayaç tavanı 72'yi
+  aştı; çıkışı etkilemez; main ile karşılaştırılmadı ⇒ kaynağı ölçülmedi, `py arac/renk_fark.py` ile bakılmalı).
+
 ## Ölçülmedi (koşu 1218 sürerken ağır sınama yapılmadı: ek bellek ≤ 3 GB kuralı)
 - 3 kesitlik dar dilim (MÖ 509 İtalya · 1078 Anadolu · 1923 Alpler), bayraklar birikimli: kapalı = eski çıktı
   bit denkliği ve her bayrağın km²/süre etkisi. A tam Voronoi + Dijkstra kurduğu için dilim bile ~GB'lar ister.
