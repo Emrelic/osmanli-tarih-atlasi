@@ -1,16 +1,10 @@
 t	baslik	dosya	sebep
-1098-01-01	Bohemund Antakya kuşatmasında yardım eden Cenovalılara geniş ticaret ayrıcalıkları verdi	data/olaylar_ortacag_italya_dogu_avrupa.js	gün gerekiyor: imtiyaz Temmuz 1098 (ikincil arama özeti; asıl kaynak okunamadı), Antakya künyesi 03.06.1098, t yalnız yıl
--1749-01-01	Kuşşara kralı Anitta Kaneş'i başkent yaptı ve Hattuşa'yı yıktı	data/olaylar_antik_yakin_dogu.js	o tarihte uygun künye yok / sahip belirlenemedi
 1097-01-01	Haçlılar Elbistan'ı ele geçirip yönetimini bir şövalyeye verdi	data/olaylar_ortacag_bekleyen_acik.js	alan/kaybeden devlet belirlenemedi (TDV elbistan 403, okunmadı)
-1446-01-01	Dir'iye ilk kez Mâni' b. Rebîa'ya verildi: Dir'iye yerleşiminin başlangıcı	data/olaylar_lab19_bos_1119.js	o tarihte uygun künye yok / sahip belirlenemedi
 1688-01-01	Riyad Benî Hanîfe'den Ebû Zer'a ailesinin yönetiminde	data/olaylar_lab19_bos_1119.js	o tarihte uygun künye yok / sahip belirlenemedi
 1470-01-01	Bingazi yeniden bir yerleşim merkezi olarak ortaya çıktı (tahmin)	data/olaylar_lab19_bos_1119.js	o tarihte uygun künye yok / sahip belirlenemedi
 -0544-01-01	Fokaialılar Elea (Velia) kurdu	data/olaylar_dunya_avrupa_mo.js	arkaik Yunan polis/kolonisi; künye yok (yeni künye renkler.py BOYALAR ve çeviri ister)
--0545-01-01	Pallene Savaşı: Peisistratos Atina'da kalıcı tiranlığı kurdu	data/olaylar_dunya_avrupa_mo.js	arkaik Yunan polis/kolonisi; künye yok (yeni künye renkler.py BOYALAR ve çeviri ister)
 -0549-01-01	Miltiades (Yaşlı) Trakya Khersonesos'unda hakimiyet kurdu	data/olaylar_dunya_avrupa_mo.js	arkaik Yunan polis/kolonisi; künye yok (yeni künye renkler.py BOYALAR ve çeviri ister)
--0593-01-01	Solon'un arkhonluğu ve seisakhtheia reformları	data/olaylar_dunya_avrupa_mo.js	arkaik Yunan polis/kolonisi; künye yok (yeni künye renkler.py BOYALAR ve çeviri ister)
 -0594-01-01	Birinci Kutsal Savaş: Kirrha yıkıldı, Delphi Amfiktyonia denetimine girdi	data/olaylar_dunya_avrupa_mo.js	arkaik Yunan polis/kolonisi; künye yok (yeni künye renkler.py BOYALAR ve çeviri ister)
--0631-01-01	Kylon'un Atina darbe girişimi	data/olaylar_dunya_avrupa_mo.js	arkaik Yunan polis/kolonisi; künye yok (yeni künye renkler.py BOYALAR ve çeviri ister)
 -0646-01-01	Olbia/Berezan, Miletos tarafından kuruldu	data/olaylar_dunya_avrupa_mo.js	arkaik Yunan polis/kolonisi; künye yok (yeni künye renkler.py BOYALAR ve çeviri ister)
 -0672-01-01	Lokroi Epizephyrioi (Güney İtalya) kuruldu	data/olaylar_dunya_avrupa_mo.js	arkaik Yunan polis/kolonisi; künye yok (yeni künye renkler.py BOYALAR ve çeviri ister)
 -0687-01-01	Gela kuruldu	data/olaylar_dunya_avrupa_mo.js	arkaik Yunan polis/kolonisi; künye yok (yeni künye renkler.py BOYALAR ve çeviri ister)
@@ -19,9 +13,4 @@ t	baslik	dosya	sebep
 -0733-01-01	Naksos (Sicilya) kuruldu: Sicilya'nın ilk Yunan kolonisi	data/olaylar_dunya_avrupa_mo.js	arkaik Yunan polis/kolonisi; künye yok (yeni künye renkler.py BOYALAR ve çeviri ister)
 1547-01-01	Osmanlı, Lahsa'yı Basra beylerbeyiliğine bağladı	data/kronoloji_arabistan.js	yalnız osmanlı; ana listede eşi var (B-DEVLETSIZ-1217-A)
 1553-01-01	Lahsa beylerbeyiliğe yükseltildi	data/kronoloji_arabistan.js	yalnız osmanlı; ana listede eşi var (B-DEVLETSIZ-1217-A)
-1870-03-11	Bulgar Eksarhlığı kuruldu — Bulgar kilisesi bağımsızlığını kazandı	data/kronoloji_balkan.js	yalnız osmanlı; ana listede eşi var (B-DEVLETSIZ-1217-A)
 1650-01-01	Kırgızların İslâmlaşması tamamlandı	data/kronoloji_orta_asya.js	o tarihte uygun künye yok / sahip belirlenemedi
-1416-01-02	Togan Han bütün Oyratları tek devlet otoritesi altında topladı	data/kronoloji_orta_asya.js	o tarihte uygun künye yok / sahip belirlenemedi
-1500-01-02	Mangışlak Salurları İçki ve Taşkı diye ikiye ayrıldı	data/kronoloji_orta_asya.js	o tarihte uygun künye yok / sahip belirlenemedi
-0449-01-01	Hengist ve Horsa Britanya'ya çıktı (geleneksel tarih)	data/kronoloji_ingiltere_heptarsi.js	künye ucu bilinçli kararla konmuş ya da olay devletten önce; künye değiştirilmedi
-0755-08-14	Abdurrahman b. Muâviye Endülüs'e çıktı (Münekkeb/Almuñécar)	data/kronoloji_ispanya_a.js	künye ucu bilinçli kararla konmuş ya da olay devletten önce; künye değiştirilmedi

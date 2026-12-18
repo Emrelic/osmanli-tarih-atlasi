@@ -1139,7 +1139,7 @@ window.KRONOLOJI_ORTA_ASYA = [
 // 🔴 TDV'de `cungarlar` slug'ı ÖLÜ (302). Konu `kalmuklar` maddesindedir ve
 // Cungar Hanlığı orada "Doğu Kalmukları" başlığı altında anlatılır.
 
-{ kimlik:"m-009311","toprak":true,  t:"1416-01-02", b:"Togan Han bütün Oyratları tek devlet otoritesi altında topladı", tur:"kurulus", onem:5, dunya:3, kapsam:"ic",
+{ taraflar: ["kuzey-yuan"], kimlik:"m-009311","toprak":true,  t:"1416-01-02", b:"Togan Han bütün Oyratları tek devlet otoritesi altında topladı", tur:"kurulus", onem:5, dunya:3, kapsam:"ic",
   etiket:["kurulus","hanedan","askeri","konu-askeri","konu-siyasi","konu-hanedan"],
   yer_id:"Cungarya havzası",
   d:"Yuan hânedanının 1368'de yıkılıp Moğolların Çin'den çıkarılmasından sonra Moğolistan'a dönenler Oyratlar (Batı Moğolları) ve Halhalar (Doğu Moğolları) olmak üzere ikiye ayrılmıştı. Oyrat Hanlığı'nın kurucusu Togan (Togon) Han 1416'da bütün Oyratları bir devlet otoritesi altında topladı. Cengiz Han döneminde ordunun sol kanadını teşkil ettikleri için Moğolca sol el anlamındaki cengi gar denilen bu topluluğun adı sonradan Cungar'a dönüşmüştür.",
@@ -1247,7 +1247,7 @@ window.KRONOLOJI_ORTA_ASYA = [
   d:"Hazar'ın doğu kıyısında ve Balhan dağları yöresinde bulunan Ersarı oymağına adını veren Ersarı Bay, XIV. yüzyılda yaşamış ve Ürgençli Şeyh Şeref'e 713 (1314) yılında dinî meselelere dair Türkçe Muînü'l-mürîd adlı bir eser yazdırmıştır. Bu, Türkmen boylarının kendi Türkçeleriyle dinî metin ürettiklerini gösteren en erken tarihli kayıttır.",
   kaynak:"turkmenler (TDV, madde: turkmenler — içerik okundu, 2026-08-22)" },
 
-{ kimlik:"m-010342","toprak":false,  t:"1500-01-02", b:"Mangışlak Salurları İçki ve Taşkı diye ikiye ayrıldı", tur:"sosyal", onem:3, dunya:1, kapsam:"ic",
+{ taraflar: ["turkmen"], "kunye_disi":true, kimlik:"m-010342","toprak":false,  t:"1500-01-02", b:"Mangışlak Salurları İçki ve Taşkı diye ikiye ayrıldı", tur:"sosyal", onem:3, dunya:1, kapsam:"ic",
   etiket:["sosyal","siyaset","konu-siyasi","konu-sosyal"],
   yer_id:"Mangışlak",
   d:"XVI. yüzyılın başlarında Mangışlak yarımadasındaki Türkmenlerin pek çoğu Salur boyuna mensuptu ve İçki (iç) Salur ile Taşkı (dış) Salur adlarıyla iki kola ayrılmıştı. İçki Salurlar yarımadanın kıyı kesiminde, Taşkı Salurlar Hârizm'den gelen ana yol üzerindeydi; Taşkı Salur, Teke, Sarık ve Yomut oymakları tarafından temsil ediliyordu. Bugünkü Türkmen boy haritasının çekirdeği bu ayrımdır.",
