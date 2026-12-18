@@ -1557,3 +1557,9 @@ Bulut oturumunda WebFetch/curl islamansiklopedisi.org.tr, archive.org, dergipark
 - **D-212-FILIBE-1217** (MAC, post-it #212, 17.12.2026): Filibe MS 1–46 Odrys dönemi yazılmadı: `__BOSLUK__`→`odris` kırılması ±30 günde kronoloji maddesi ister (Değişmez 2); MS 1'i veren kaynak yok. Bekleyen: tarihli tanık (Tacitus 3.38 MS 21 kuşatması okunmuş) — denenecek.
 - **D-212-ENEZ-1217** (MAC, post-it #212, 17.12.2026): Enez MS 1–46 yazılmadı: Plinius NH 4.43 «Aenos liberum» (özgür şehir), Odrys boyasıyla çelişir; atlasta özgür şehir künyesi yok. Roma/krallık bağlılığı MS 1 için okunmadı.
 - **D-212-KIRKLARELI-1217** (MAC, post-it #212, 17.12.2026): Kırklareli kaydı 1281'de başlıyor, antik zincir hiç yok; MS 1'de delik kalır. MS 1 varlık tanığı bulunamadı/denenmedi. (Post-it'teki «0046'da başlıyor» cümlesi bu nokta için yanlıştı.)
+
+## UMIT 19.12.2026 — kart ikinci onay teyidi: kalan 683 kart (haftalık paya göre)
+
+| No | Tarih | Makine/oturum | Başlık | Ayrıntı | Bekleyen (kişi/koşul) | Durum |
+|---|---|---|---|---|---|---|
+| C-UMIT-1219-kart683 | 19.12 | UMIT 19 ARALIK | 851 kartlık ikinci onay teyidinden 168'i yapıldı (27 çift, 77 kısmi, 7 uyuşmaz, 57 okunamadı); kalan 683 kart BU HAFTA tam teyide sokulmuyor (MACAIR 18 ARALIK-B kararı; çift oranı %16, ~13-14 bin token/kart) | Gün/sınır etkili öncelik listesi: denetim/KART-TEYIT-KALAN-GUN-SINIR-1219.tsv (27 sebep-sonuç kartı); tamamı: denetim/KART-TEYIT-KALAN-TUMU-1219.tsv. Kısmi/okunmadı çıkan kartlar tekrar denenmez (okunamayan: Chrome ile TDV/Cambridge/OUP gerekir). | Haftalık token payı (genel koordinatör ölçer) · hakem listesi Emre'ye | açık |

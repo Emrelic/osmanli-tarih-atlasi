@@ -412,8 +412,9 @@ window.KRONOLOJI_INGILTERE = [
 
 { kimlik:"m-010973", t:"1536-01-01", b:"Manastırların kapatılması başladı", tur:"reform",
   onem:5, dunya:2, kapsam:"ic", etiket:["din","ekonomi","reform","ingiltere","konu-ekonomi","konu-din","konu-islahat"],
-  d:"Thomas Cromwell'in yürüttüğü politika ile küçük manastırlardan başlayıp 1541'e dek bütün manastır kurumları kapatıldı, malları kraliyet hazinesine ve yeni toprak sahibi sınıfına aktarıldı. Süreç, İngiltere'nin dinî coğrafyasını ve toprak mülkiyet yapısını kalıcı olarak değiştirdi.",
-  kaynak:"The Oxford Dictionary of Local and Family History (OUP), «dissolution of the monasteries» https://www.oxfordreference.com/display/10.1093/acref/9780198600800.001.0001/acref-9780198600800-e-449 — «In the five years between 1536 and 1540 all 650 monasteries ... were dissolved» ; el-kitabi", yer_id:"Londra" },
+  d:"Thomas Cromwell'in yürüttüğü politika ile küçük manastırlardan başlayıp 1540'a dek bütün manastır kurumları kapatıldı, malları kraliyet hazinesine ve yeni toprak sahibi sınıfına aktarıldı. Süreç, İngiltere'nin dinî coğrafyasını ve toprak mülkiyet yapısını kalıcı olarak değiştirdi.",
+  kaynak:"The Oxford Dictionary of Local and Family History (OUP), «dissolution of the monasteries» https://www.oxfordreference.com/display/10.1093/acref/9780198600800.001.0001/acref-9780198600800-e-449 — «In the five years between 1536 and 1540 all 650 monasteries ... were dissolved» ; el-kitabi", yer_id:"Londra",
+  ic_not:"19.12 DÜZELTME (çift kaynak): 'bütün manastır kurumları 1541'e dek' → '1540'a dek'. Kaynak 1: bu maddenin kendi kaynağı OUP Oxford Dictionary of Local and Family History 'dissolution of the monasteries' ('between 1536 and 1540 all ... were dissolved'). Kaynak 2: Victoria County History of Essex, Waltham Abbey (Waltham teslimi Mart 1540, 1541 geçmez; en son büyük manastır). Başlangıç t:1536-01-01 değişmedi (1536 yasasının günü okunan sayfalarda yok). Kart: ekokuma_ingiltere_merkez.js ingiltere-manastirlar." },
 
 { kimlik:"m-010974", t:"1536-01-01", b:"Galler Yasası — Galler İngiltere ile idarî olarak birleşti", tur:"birlesme",
   onem:5, dunya:1, kapsam:"dis", etiket:["idari","birlesme","galler","ingiltere","konu-siyasi","konu-idari"],
