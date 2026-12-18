@@ -1601,3 +1601,9 @@ Bulut oturumunda WebFetch/curl islamansiklopedisi.org.tr, archive.org, dergipark
 - **B-SINIR-1218-2** (MAC, 18.12.2026): el-Hüseyme (Alhucemas) kaydı adaları anlatıyor ama noktası anakaradaki şehirde ve 1673-2000 ispanya. Koordinat/kayıt ayrımı yapılmadı (petek etkisi ölçülmedi).
 - **B-SINIR-1218-3** (MAC, 18.12.2026): Tripuri Kalaçuri hanedanının bitiş yılı akademik kaynakta OKUNMADI (Britannica araca kapalı; yalnız Vikipedi: son kitabe 1212). Gece kararı: 1281'e (atlas ufku) dek Kalaçuri bırakıldı, sonrası Cabalpûr zinciri. Ngāruawāhia 1863-12-08 için kronoloji maddesi yazılmadı (çeviri borcu doğurur); Kīngitanga kronolojisinde yalnız 07-12 istila maddesi var.
 - **B-SINIR-1218-4** (MAC, 18.12.2026): 2000 post-it'leri #249-#279 haritada görülerek doğrulanmadı (yayındaki gövde koşu 1218 öncesi); koşu inince yeniden bakılacak. Envanterin D bölümündeki 490 CShapes egemenlik çelişkisi bu turda da araştırılmadı.
+
+## BORÇ — post-it #267 (HAVVA, 18.12.2026)
+
+- **D-HAVVA-267-1218** (üçlü sınırda boya lekesi): gece kararı: veri değil istemci kodu düzeltildi (`js/d_katman.js`: komşu üçüncü devletin taşan rengi de hattın yakasına geçer; toplu kesim düşerse parça parça). ÖLÇÜLEN: yalnız 2000-12-31, Slovakya-Polonya-Ukrayna-Macaristan-Romanya, 9 hat, yayındaki sayfaya konsoldan uygulanan aynı mantık. ÖLÇÜLMEDİ: öteki tarihler (ör. 1923), bütün dünya hatlarıyla tam yaslama süresi, commit edilen dosyanın kendisi tarayıcıda (Chrome yerel sunucuya erişemedi; yalnız `node --check`).
+- **D-HAVVA-267-1218b** (yaslama yavaş): 2000 yılında yayındaki yaslama (491 aday, 393 hat) HAVVA Chrome sekmesinde yaklaşık 8 dakikadan uzun sürdü (kaba ölçüm, sekme hızı bilinmiyor); bitene kadar ham petek görünür. Kalıcı çare gövdeleri önceden hesaplamak (motor/TUZ) — yapılmadı.
+- **D-HAVVA-267-1218c** (kalan izler): aynı görünümde birkaç ince kırmızı çizgi (Macaristan güneyi, Ukrayna içi çapraz bir dikiş) kaldı; sebebi ölçülmedi.
