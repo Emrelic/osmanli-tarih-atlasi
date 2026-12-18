@@ -123,7 +123,7 @@ window.EKOKUMA_SAVAS3 = [
   kesinlik:"kesin",
   olay:["1669-09-06|Girit'in fethi","1669-09-06|Kandiye","1645-08-22|Hanya"],
   kaynak:"TDV: girit (savaşın sebebi, Hanya, Fâzıl Ahmed Paşa kuşatması, teslim anlaşması, eyalet düzeni) · TDV: kandiye (tabyalar, teslim sonrası nüfus, imar)",
-  ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: teslim 6 Eylül 1669): TDV kandiye/girit + Treccani DBI \"Morosini, Francesco\" (Gullino). Atlas kronolojisindeki 27 Eylül 1669 günü iki kaynakta da yok, bkz. CELISKI-DEFTERI Ç-LAB-1216-18. 🔴 GÜN ÇELİŞKİSİ — madde sahibine raporlandı: olaylar.js 1669-09-27 'Girit'in fethi tamamlandı' (gun: 'Eylül 1669 (Kandiye'nin teslimi)'), oysa TDV girit + kandiye teslim anlaşmasını 9 Rebîülâhir 1080 / 6 Eylül 1669'a koyuyor; kuyrukta kronoloji_venedik ve kronoloji_rodos_sovalyeleri 1669-09-06 taşıyor. 27 Eylül'ün dayanağı okunan gövdelerde YOK (bulunamadı). Kart her iki güne de bağlandı; hüküm verilmedi. Garnizon komutanı (madde 'Francesco Morosini' diyor) okunan TDV gövdelerinde geçmiyor — karta yazılmadı.",
+  ic_not:"ÇİFT TEYİT (LAB 16.12.2026, gün: teslim 6 Eylül 1669): TDV kandiye/girit + Treccani DBI \"Morosini, Francesco\" (Gullino). Atlas kronolojisindeki 27 Eylül 1669 günü iki kaynakta da yok, bkz. CELISKI-DEFTERI Ç-LAB-1216-18. 🔴 GÜN ÇELİŞKİSİ — madde sahibine raporlandı: olaylar.js 1669-09-27 'Girit'in fethi tamamlandı' (gun: 'Eylül 1669 (Kandiye'nin teslimi)'), oysa TDV girit + kandiye teslim anlaşmasını 9 Rebîülâhir 1080 / 6 Eylül 1669'a koyuyor; kuyrukta kronoloji_venedik ve kronoloji_rodos_sovalyeleri 1669-09-06 taşıyor. 27 Eylül'ün dayanağı okunan gövdelerde YOK (bulunamadı). Kart her iki güne de bağlandı; hüküm verilmedi. Garnizon komutanı (madde 'Francesco Morosini' diyor) okunan TDV gövdelerinde geçmiyor — karta yazılmadı. HAKEM (MAC 16.12, Ç-LAB-1216-18): 6 Eylül 1669 teslim antlaşması (TDV, DBI Morosini), 27 Eylül kalenin fiilen teslimi (Mavi Atlas 5/2, 2017, 438-457, Karaçay Türkal 2012'ye atıfla); ikisi ayrı olaydır.",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
 // ── 6 · 1672-08-27 Kamaniçe ───────────────────────────────────────────────
@@ -623,7 +623,7 @@ window.EKOKUMA_SAVAS3 = [
   ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV selman-reis + Yasemin Barlak, Pamukkale Üniversitesi İlahiyat Fakültesi Dergisi 8/1 (2021) s. 336-359: Memlûk donanması 1516 başında Cidde ve Kamarân'a geldi, Zebid'e girdi, Aden'e ulaştı ve Aden alınamadı (s. 343-344)." },
 
 // ── 30 · 1532 Alman Seferi ve Güns ──────────────────────────────────────
-{ id:"savas-alman-seferi-guns-1532", tur:"savas-hikayesi",
+{ id:"savas-alman-seferi-guns-1532", ic_not:"HAKEM (MAC 16.12, Ç-LAB-1216-40): 5 Ağustos ordunun Güns önüne gelişi, 9 Ağustos kuşatma emri, 28 Ağustos teslim (M. A. Erdoğru, TİD XXIX/1, 2014, ruznâme). Olay gününü 9 Ağustos'a taşımak tek kaynağa dayandığından yapılmadı.", tur:"savas-hikayesi",
   baslik:"Alman Seferi ve Güns (Kőszeg) kuşatması (1532)",
   kisa:"Kanûnî bu kez Viyana'yı değil imparatorun kendisini aradı: Güns önünde V. Karl'ın gelmesini bekledi, gelen olmadı.",
   tarih_metin:"25 Nisan 1532 (İstanbul'dan çıkış) · Ağustos 1532 (Güns) · Eylül 1532 (Gratz'a yöneliş) · 22 Kasım 1532 (İstanbul'a dönüş şenlikleri)",
@@ -722,7 +722,7 @@ window.EKOKUMA_SAVAS3 = [
   ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): TDV Osman Paşa (Özdemiroğlu) + Erzincan Üniv. SBE Dergisi 18/2 (2025) (Meşaleler savaşında 8-11 Mayıs 1583'te Osman Paşa Safevileri ağır yenilgiye uğrattı)." },
 
 // ── 35 · 1594-1595 Cesur Mihai ve Eflak seferi ──────────────────────────
-{ id:"savas-eflak-mihai-1594-1595", tur:"savas-hikayesi",
+{ id:"savas-eflak-mihai-1594-1595", ic_not:"HAKEM (MAC 16.12, Ç-LAB-1216-34): Bükreş ayaklanması 13 Kasım 1594 Jülyen = 23 Kasım 1594 Gregoryen — Y. Heper & A. Tertecel, Crisia (2024) + GTTAD 5/10 (2023) 631-648. UYGULANACAK: atlas maddesi + kart olayı 1594-11-01→1594-11-23 birlikte (olay maddeye bağlı, tek başına değiştirilmedi).", tur:"savas-hikayesi",
   baslik:"Cesur Mihai'nin isyanı ve Koca Sinan Paşa'nın Eflak seferi (1594-1595)",
   kisa:"Eflak voyvodası vergiyi reddedip Tuna kalelerini yaktı; üstüne yürüyen sadrazam Kalugeran'da baskına uğradı ve sefer başarısızlıkla bitti.",
   tarih_metin:"1594 sonu (isyan) · Mart 1595 (İbrâil) · 1595 ilkbaharı (Silistre) · 23 Ağustos 1595 (Kalugeran) · Ekim 1595 (Yergöğü baskını)",
@@ -907,7 +907,7 @@ window.EKOKUMA_SAVAS3 = [
   ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi; ay düzeyi Aralık 1402): TDV Timur/İzmir/İsa Çelebi + Roman Kryvokhyzha, Politychni prychyny ta naslidky oblohy Smirny emirom Tymurom v 1402 rotsi, Aktualni pytannia humanitarnykh nauk 92/1 (2025), s. 64 (Timur İbn Arabşah'a göre 1402 Aralık'ında Smirna surları önüne geldi). Gün düzeyi YOK." },
 
 // ── 44 · 1406-1408 Aras ve Serdrûd ───────────────────────────────────────
-{ id:"savas-aras-serdrud-1406-1408", tur:"savas-hikayesi",
+{ id:"savas-aras-serdrud-1406-1408", ic_not:"HAKEM (MAC 16.12, Ç-LAB-1216-56): Serdrûd 21 Nisan 1408 (24 Zilkade 810) — M. Şahin, Iğdır Üniv. SBD 23 (2020) + Tarih Araştırmaları Dergisi 40/70 (2021) 129-147 (Kazvînî); 13 Nisan (16 Zilkade) tek dayanak. UYGULANACAK: m-009206, m-009207 ve yerleşim kırılmaları 1408-04-13→1408-04-21 birlikte.", tur:"savas-hikayesi",
   baslik:"Kara Yûsuf'un Aras ve Serdrûd zaferleri (1406, 1408)",
   kisa:"Timur ölünce Mısır zindanından çıkan Karakoyunlu beyi, Timur'un torununu iki savaşta yenip Azerbaycan'ı Türkmenlere kazandırdı.",
   tarih_metin:"2 Cemâziyelevvel 809 · 15 Ekim 1406 (Aras) · 16 Zilkade 810 · 13 Nisan 1408 (Serdrûd)",
@@ -927,7 +927,7 @@ window.EKOKUMA_SAVAS3 = [
   ic_not:"HAKEM KARARI (UMIT 16.12.2026, Opus hakem, CLAUDE.md Hakemli karar): KALIR - seçilen değer: 1408-04-13 (16 Zilkade 810, TDV). Teyit edenler: TDV Karakoyunlular: 16 Zilkade 810 = 13 Nisan 1408 (tablo hesabı Cuma, uyumlu); Roemer, CHI VI (1986, archive.org okundu): 810/1408 Serdrûd, gün vermez. Karşı/okunmayan: M. Şahin, Iğdır Üniv. SBD 23 (2020): 24 Zilkade 810 = 21 Nisan 1408 (İbn Arabşah ve Tâcü s-Selmânî ye atıfla) / İbn Arabşah neşri ve Tâcü s-Selmânî (TTK 1988) (okunmadı); TDV Kara Yûsuf maddesi (403); Sümer, Kara Koyunlular (okunmadı); dergipark 2861107 (429). Gerekçe: TDV ye karşı yalnız bir akademik kaynak (Şahin) 21 Nisan verir; atıf yaptığı birincil neşirler okunmadı, sayılmadı; Roemer gün vermez; ikinci bağımsız teyit yok, TDV günü kalır, ic_not ta 24 Zilkade varyantı beyan edilmeli" },
 
 // ── 45 · 1414-1418 Dulkadırlı-Memlük çekişmesi ──────────────────────────
-{ id:"savas-dulkadir-memluk-1414-1418", tur:"savas-hikayesi",
+{ id:"savas-dulkadir-memluk-1414-1418", ic_not:"HAKEM (MAC 16.12, Ç-LAB-1216-55): çelişki yok — 1417 Memlük seferi (Darende, Besni, Harput) ile 1418 Dulkadır karşı hamlesi farklı olaylardır (A. Kılıç, Avrasya 9/27, 2021; İbn Tağrîberdî çevirisi, TİD XXVII/2, 2012). 1418 geri alışı bu iki kaynakta teyit edilmedi.", tur:"savas-hikayesi",
   baslik:"Antep, Darende ve Besni: Dulkadırlılar ile Memlükler (1414-1418)",
   kisa:"Kızını Çelebi Mehmed'e veren Dulkadır beyi Kahire'yi kuşkulandırdı; Memlük sultanı verdiği şehirleri geri aldı, dört yıl sonra Dulkadırlılar fazlasıyla geri kazandı.",
   tarih_metin:"1414 (Memlük seferi) · 1418 (Dulkadırlıların karşı hamlesi) — günleri kaynakta yok",
@@ -967,7 +967,7 @@ window.EKOKUMA_SAVAS3 = [
   ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV Karakoyunlular + Baykal, Belleten (Uzun Hasan Cihanşah'ı 1467'de meydan muharebesiyle yok etti, devlet merkezi Tebriz'e geçti)." },
 
 // ── 47 · 1510 Merv ───────────────────────────────────────────────────────
-{ id:"savas-merv-1510", tur:"savas-hikayesi",
+{ id:"savas-merv-1510", ic_not:"HAKEM (MAC 16.12, Ç-LAB-1216-43): TDV seybani-han 29 Şâban 916 (≈1 Aralık 1510) ↔ Cambridge History of Iran bölümü 2 Aralık; tek karşı kaynak, hicrî çeviri ±1 gün; TEYİTSİZ, olay değişmedi.", tur:"savas-hikayesi",
   baslik:"Merv Savaşı: Şah İsmâil'e karşı Şeybânî Han (Aralık 1510)",
   kisa:"Kaleye kapanan Özbek hanı bir meydan okuma mektubuyla dışarı çıktı; Murgāb kıyısındaki yenilgiden sonra kafatası Kahire'ye, saman doldurulmuş derisi İstanbul'a gönderildi.",
   tarih_metin:"916 (1510) · Şeybânî Han'ın ölümü 29 Şâban 916 · 1 Aralık 1510",

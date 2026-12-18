@@ -183,7 +183,7 @@ window.EKOKUMA_DALGA2 = [
   kaynak:"TDV: suleyman-i (Feridun Emecen; doğum, Kefe ve Manisa sancakları, cülûs ve ilk icraat)" },
 
 // ── 12 · 1522-12-21 Rodos'un fethi ─────────────────────────────────────────
-{ id:"savas-rodos-1522", tur:"savas-hikayesi",
+{ id:"savas-rodos-1522", ic_not:"HAKEM (MAC 16.12, Ç-LAB-1216-42): teslim anlaşması 21 Aralık 1522 — Ş. Turan, Belleten (belleten.gov.tr tam metin 3215) + C. Doğan, SDÜ SBD 30 (2013); TDV 20 Aralık (1 Safer 929) verir. Olay 12-21 kalır.", tur:"savas-hikayesi",
   baslik:"Rodos Kuşatması (28 Temmuz – 20 Aralık 1522)",
   kisa:"Fâtih'in 1480'de alamadığı kale o günden beri Avrupa'nın en sağlam istihkâmına dönüşmüştü; Kanûnî beş ay sonra şövalyelerin adadan çıkıp gitmesine izin verdi.",
   tarih_metin:"Donanma 4 Haziran 1522'de denize açıldı · padişah 28 Temmuz'da adaya geçti · teslim 1 Safer 929 / 20 Aralık 1522",

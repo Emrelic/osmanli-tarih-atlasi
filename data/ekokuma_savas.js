@@ -370,6 +370,7 @@ window.EKOKUMA_SAVAS = [
 
 {
   "id": "savas-prut-1711",
+  "ic_not": "HAKEM (MAC 16.12, Ç-LAB-1216-13): ilk çatışma 18 Temmuz 1711, asıl muharebe/kuşatma 19-21 Temmuz; ayrı aşamalardır (M. Karakulak, TAD 35/59, 2016, 255-269, Kurat'a atıfla). Olay 07-19 kalır.",
   "tur": "savas-hikayesi",
   "baslik": "Prut Savaşı (19-21 Temmuz 1711)",
   "kisa": "Prut kıyısında Tatar süvarisi ile sadrazamın ordusu arasında sıkışan Çar I. Petro teslimin eşiğine geldi; ama ordusu silahlarıyla serbest bırakıldı ve bu karar o günden beri tartışılıyor.",
