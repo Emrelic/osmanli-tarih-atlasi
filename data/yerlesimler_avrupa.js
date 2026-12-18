@@ -767,4 +767,26 @@ window.YERLESIMLER_AVRUPA = [
      {f:"1991-12-26",t:"2000-12-31",d:"rusya-federasyonu",kaynak:"zincir Kabartay (Nalçik) kaydından devralındı"}],
   d:[], v:[],
   kaynak:"Koordinat: OpenStreetMap (Nominatim), Верхний Баксан" },
+// ── POSTIT-271 (18 Aralık 2026): Zuid-Beveland ve Bergen op Zoom noktasızdı; toprak Anvers peteğine emiliyordu.
+{ ad:"Goes", tur:"liman", lat:51.504, lon:3.891, g:1, k:0, d:[], kaynak:"koordinat: genel coğrafya · POSTIT-271: Zuid-Beveland (Zeeland)",
+  ic_not:"gece karari: zincir abi merkez Middelburg'dan devralindi; ikinci akademik teyit bekler (#271)", isg:[{f:"1940-05-17",t:"1944-10-29",d:"almanya",kaynak:"İşgal günü komşudan: Middelburg (Zeeland) · kurtuluş 29 Ekim 1944, Operation Vitality (historyofwar.org, europeremembers.com)"}],
+  s:[
+     {f:"1281-01-01",t:"1433-04-12",d:"hollanda-kontlugu",kaynak:"ABİ MERKEZ: Middelburg — aynı kontluk/eyalet (Zeeland); tarih Middelburg zincirinden devralındı. BEYANLI YAKLAŞIKLIK"},
+     {f:"1433-04-12",t:"1482-03-27",d:"burgonya",kaynak:"ABİ MERKEZ: Middelburg — aynı kontluk/eyalet (Zeeland); tarih Middelburg zincirinden devralındı. BEYANLI YAKLAŞIKLIK"},
+     {f:"1482-03-27",t:"1581-07-26",d:"habsburg-hollandasi",kaynak:"ABİ MERKEZ: Middelburg — aynı kontluk/eyalet (Zeeland); tarih Middelburg zincirinden devralındı. BEYANLI YAKLAŞIKLIK · Goes 1572-1577 İspanyol garnizonunda kaldı (Goes gemeentearchief yayınları; WebSearch özeti)"},
+     {f:"1581-07-26",t:"1795-01-19",d:"hollanda",kaynak:"ABİ MERKEZ: Middelburg — aynı kontluk/eyalet (Zeeland); tarih Middelburg zincirinden devralındı. BEYANLI YAKLAŞIKLIK"},
+     {f:"1795-01-19",t:"1810-07-09",d:"batav-cumhuriyeti",kaynak:"ABİ MERKEZ: Middelburg — aynı kontluk/eyalet (Zeeland); tarih Middelburg zincirinden devralındı. BEYANLI YAKLAŞIKLIK"},
+     {f:"1810-07-09",t:"1813-11-30",d:"fransa-cumhuriyet",kaynak:"ABİ MERKEZ: Middelburg — aynı kontluk/eyalet (Zeeland); tarih Middelburg zincirinden devralındı. BEYANLI YAKLAŞIKLIK"},
+     {f:"1813-11-30",t:"2000-12-31",d:"hollanda",kaynak:"ABİ MERKEZ: Middelburg — aynı kontluk/eyalet (Zeeland); tarih Middelburg zincirinden devralındı. BEYANLI YAKLAŞIKLIK"}] },
+{ ad:"Bergen op Zoom", tur:"liman", lat:51.495, lon:4.291, g:1, k:0, d:[], kaynak:"koordinat: genel coğrafya · POSTIT-271: Kuzey Brabant batısı",
+  ic_not:"gece karari: zincir abi merkez Breda'dan, 1581 sonrasi kesintisiz hollanda; 1747-1749 fransa isg; akademik teyit bekler (#271)", isg:[{f:"1747-09-16",t:"1749-01-28",d:"fransa",kaynak:"Kale 16 Eylül 1747'de Löwendal komutasındaki Fransızlarca alındı (en.wikipedia «Siege of Bergen op Zoom (1747)») · bitiş gün komşudan: Terneuzen"},{f:"1940-05-15",t:"1944-10-27",d:"almanya",kaynak:"İşgal günü komşudan: Breda · kurtuluş 27 Ekim 1944, Kanada 4. Zırhlı Tümeni (bergenopzoom.nu/en/history-of-the-town)"}],
+  s:[
+     {f:"1281-01-01",t:"1430-08-04",d:"brabant-dukaligi",kaynak:"ABİ MERKEZ: Breda — aynı düklük/eyalet (Brabant); tarih Breda zincirinden devralındı. BEYANLI YAKLAŞIKLIK"},
+     {f:"1430-08-04",t:"1482-03-27",d:"burgonya",kaynak:"ABİ MERKEZ: Breda — aynı düklük/eyalet (Brabant); tarih Breda zincirinden devralındı. BEYANLI YAKLAŞIKLIK"},
+     {f:"1482-03-27",t:"1516-01-23",d:"habsburg-hollandasi",kaynak:"ABİ MERKEZ: Breda — aynı düklük/eyalet (Brabant); tarih Breda zincirinden devralındı. BEYANLI YAKLAŞIKLIK"},
+     {f:"1516-01-23",t:"1581-07-26",d:"ispanya",kaynak:"ABİ MERKEZ: Breda — aynı düklük/eyalet (Brabant); tarih Breda zincirinden devralındı. BEYANLI YAKLAŞIKLIK · 1577'de Staat tarafına geçti (WebSearch özeti); kırılma Middelburg zincirinin 26 Temmuz 1581 gününde tutuldu"},
+     {f:"1581-07-26",t:"1795-01-19",d:"hollanda",kaynak:"Bergen op Zoom 1577'den itibaren Birleşik Eyaletler tarafında; Breda'nın İspanyol pencereleri (1590 öncesi, 1625-1637) burada YOK (en.wikipedia «Bergen op Zoom»; tek dayanak sayılmaz, akademik teyit bekler)"},
+     {f:"1795-01-19",t:"1810-07-09",d:"batav-cumhuriyeti",kaynak:"ABİ MERKEZ: Breda — aynı düklük/eyalet (Brabant); tarih Breda zincirinden devralındı. BEYANLI YAKLAŞIKLIK"},
+     {f:"1810-07-09",t:"1814-05-30",d:"fransa-cumhuriyet",kaynak:"ABİ MERKEZ: Breda — aynı düklük/eyalet (Brabant); tarih Breda zincirinden devralındı. BEYANLI YAKLAŞIKLIK · Fransız garnizonu 1814 baharına dek"},
+     {f:"1814-05-30",t:"2000-12-31",d:"hollanda",kaynak:"ABİ MERKEZ: Breda — aynı düklük/eyalet (Brabant); tarih Breda zincirinden devralındı. BEYANLI YAKLAŞIKLIK"}] },
 ];
