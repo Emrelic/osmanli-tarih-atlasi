@@ -258,9 +258,9 @@ window.YERLESIMLER_ODAK_YEDEK_1023 = [
   not:"ODAK-YEDEK (23 Ekim 2026): yalnız KAMERA ODAĞI için (kronoloji maddesi odak_yer). Künyeler: habbari. Güven: TEK TANIK. Mansûre harabeleri, Sind; ikinci bağımsız koordinat okunamadı.",
   kaynak:"Vikipedi (en) koordinat https://en.wikipedia.org/wiki/Mansura,_Sindh (25.88111, 68.77694). GeoNames Pakistan Mansura kayıtlarında Sind yok." },
 
-{ ad:"Ramallah", tur:"sehir", lat:31.9038, lon:35.2042, g:0, k:0, s:[], d:[], bos:"veri-yok", bit:"1281-01-01",
-  not:"ODAK-DUZELT (29 Ekim 2026): yalnız KAMERA ODAĞI için (devletler.js kronoloji maddesi odak_yer). Filistin Ulusal Yönetimi merkezi. Sahiplik zinciri YAZILMADI. Mükerrer tarama: ad + 3 km, atlas boyunca temiz.",
-  kaynak:"Vikipedi (en) 'Ramallah' koordinatı (31°54′N 35°12′E); ikinci koordinat tanığı okunmadı. Güven: TEK TANIK." },
+{ ad:"Ramallah", tur:"sehir", lat:31.903, lon:35.195, g:2, k:0, d:[], kur:"1967-06-05", s:[{"f": "1967-06-05", "t": "1995-12-27", "d": "israil-devleti"}, {"f": "1995-12-27", "t": "2000-12-31", "d": "filistin-devleti", "kaynak": "JTA, https://www.jta.org/archive/one-day-ahead-of-schedule-idf-withdraws-from-ramallah : İsrail ordusu 27 Aralık 1995'te Ramallah'tan çekildi"}],
+  not:"Yedek odak kaydı 19 Aralık 2026'da canlı kayda çevrildi. kur = kaydın atlastaki başlangıcıdır, şehrin kuruluşu DEĞİL; önceki dönem yazılmadı. Filistin Yönetimi merkezi.",
+  kaynak:"koordinat OSM Nominatim (ODbL), 2026-12-19" },
 { ad:"Lazkiye (Latakia)", tur:"liman", lat:35.5167, lon:35.7833, g:0, k:0, s:[], d:[], bos:"veri-yok", bit:"1281-01-01",
   not:"ODAK-DUZELT (29 Ekim 2026): yalnız KAMERA ODAĞI için (devletler.js kronoloji maddesi odak_yer). Lazkiye (Latakia), Suriye kıyısı; Fransız Mandası Alevi Devleti/Lazkiye Sancağı ve 2025 kıyı olayları. Sahiplik zinciri YAZILMADI. Mükerrer tarama: ad + 3 km, atlas boyunca temiz.",
   kaynak:"Vikipedi (en) 'Latakia' koordinatı (35°31′N 35°47′E). Güven: TEK TANIK." },

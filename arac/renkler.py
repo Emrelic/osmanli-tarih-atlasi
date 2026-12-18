@@ -4743,6 +4743,7 @@ BOYALAR = {
     "grenada-devrimci-hukumet": ("Grenada Halk Devrimci Hükûmeti (PRG → Devrimci Askerî Konsey)", "#2a60d8"),
     "guadeloupe": ("Guadeloupe (Fransız koloni → DOM 1946-03-19)", "#24c684"),
     "guatemala-kaptanligi": ("Guatemala Genel Kaptanlığı", "#24cca8"),
+    "abhazya-cumhuriyeti": ("Abhazya Cumhuriyeti (fiilî)", "#e0a62a"),
     "guney-osetya": ("Güney Osetya (fiilî)", "#249ca2"),
     "guney-sudan-ozerk-bolge": ("Güney Sudan Özerk Bölgesi (Addis Ababa Anlaşması)", "#aecc24"),
     "glyndwr-galler": ("Galler Prensliği (Owain Glyndŵr ayaklanması)", "#c68a24"),
