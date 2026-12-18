@@ -295,6 +295,8 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 
 - **B-GECE-1218-225** (HAVVA post-it #225, cevaplandı): Denizli ve Muğla'nın MS 1 sahipliği yazılı değil (kaynak araştırılmadı); basamak düzeltmesi (d5509cf97) gerçek ızgarada doğrulanmadı, koşu 1218 sonrası bakılacak.
 
+- **B-GECE-1218-269** (post-it #269): `js/d_katman.js` yaslaması hat çiftlerini ikişer ele alıyor; üçlü noktanın ötesine taşan üçüncü devlet rengi kesilmiyor (2000, Longwy). Düzeltilmedi.
+
 ## D. HATA VEREN · YAPILAMAYAN · ŞÜPHELİ/TEYİTSİZ
 
 | No | Tarih | Oturum | Ne | Ayrıntı | Durum |
