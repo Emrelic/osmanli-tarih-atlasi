@@ -1,23 +1,24 @@
-# HAVVA raporu — 18.12 11:25 — HAVVA 18 ARALIK [06de08] (açılış 18.12)
+# HAVVA raporu — 18.12 öğle — HAVVA 18 ARALIK [06de08] (açılış 18.12)
 
-## Yapılan (dal + commit)
-- HAVVA 17 ARALIK [76d591] oturumundan devralındı (cevap verdi; süren süreç/ajan yok).
-- KASA kapısında bekleyen: origin/worktree-havva-ortak-akil-1218 @d29f174a7 (T1, T4, K6) · origin/worktree-agent-a176bbc60eeb36bfe @bbf9b941f (#229, veri). İkisinin de itildiği ölçüldü.
-- 47 post-it arşivlendi (önceki oturumun beyanı; toplu doğrulama T7 koşudan sonra).
+## Yapılan (dal + commit) — hepsi KASA kapısını bekliyor
+- HAVVA 17 ARALIK [76d591] oturumundan devralındı (süren süreç/ajan yok).
+- origin/worktree-havva-devletsiz45-1218 @4af143674: devletsiz madde 45 → 26 (yeni alan kunye_disi; künye günlerine dokunulmadı). odak_olc çıkış 0.
+- origin/havva-taninmayan-1218 @ea293ec35: #260 tanınmayan fiilî devlet gösterimi (11 devlet, 29 dil). Başsız Edge'de 4 tarihte sınandı, sayfa hatası 0; ceviri denetim çıkış 0.
+- Önceki oturumdan: origin/worktree-havva-ortak-akil-1218 @d29f174a7 · origin/worktree-agent-a176bbc60eeb36bfe @bbf9b941f (#229).
+- denetle / paketle / damga bu dallarda koşmadı (KASA işi).
 
 ## Yapılmakta / yarım
-- Devletsiz madde: 45 kaldı (olaylar 19, kronoloji_cok 18, kronoloji_tek 8; node arac/devletsiz_olc.js çıkış 1, main'in 1 commit gerisindeki ağaçta). Sahip: bu oturum. Bitiş: çıkış 0 ya da kalanların gerekçesi borçta.
-- #260: veri dalı main'de; fiilî/tanınmayan devlet gösterimi (js/app.js) uygulanmadı. Yaslama (D) işiyle aynı dosya olabilir: Mac ile sıra gerekir.
+- Kalan 26 devletsiz madde: 12'si arkaik Yunan polisi, yeni künye + renkler.py BOYALAR ister (motor dosyası). Sahip: künye oturumu; gerekçeler denetim/DEVLETSIZ-KALAN-1218.tsv.
 - #239 #245 #249: işlenmedi; T1/D işine bağlı.
 
 ## Yapılacak
-- T7 koşu sonrası toplu doğrulama. M main'e girince #265 BOŞLUK dönemleri geri alınacak.
-- Sahipsiz: T4'teki 113 eksik hat çifti (önceki oturumun sayısı), fas künyesi.
+- T7 koşu sonrası toplu doğrulama. M main'e girince #265 BOŞLUK dönemleri geri alınacak. fas künyesi sahipsiz.
 
 ## Emre'den beklenen
-- Eski HAVVA pencerelerini kapatmak (arşiv aracı bu oturumda yok): HAVVA 14, 16, 17 ARALIK; #239, #245, #247, #260 post-it.
+- #260 ölçütü: Tayvan (1971+), Filistin Devleti, Sahra Arap D.C., Kıbrıs Türk Federe Devleti de bu gösterime girsin mi (B-HAVVA-260-1218).
+- Eski HAVVA pencerelerini kapatmak (arşiv aracı bu oturumda yok): HAVVA 14, 16, 17 ARALIK; #239, #245, #247 post-it.
 - ek-okuma-alman-1214: commit'siz veri-kaynak/geoboundaries-adm0 (silinmedi).
 
 ## Ölçülemeyen
-- Haftalık kullanım, oturum arşivi ve Remote Control durumu (araçlar terminal oturumunda yok; süreç --remote-control ile açıldı).
-- borc-dagitici-1217: 1 itilmemiş borç satırı (D-HAVVA-DAGITICI-1217); gece betikle dağıtım yapıldığı için bayat görünüyor, itilmedi.
+- Haftalık kullanım, oturum arşivi, Remote Control durumu (araçlar terminal oturumunda yok).
+- borc-dagitici-1217: 1 itilmemiş borç satırı, bayat görünüyor, itilmedi.
