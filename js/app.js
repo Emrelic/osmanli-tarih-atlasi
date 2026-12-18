@@ -19001,7 +19001,9 @@ function kronoTemsilEdiliyor(k, derin) {
         // Okunamayan künye ucu (açık uç, kısmi tarih) pencereyi kapatmaz: `mg > null` tuzağı.
         var kf = kronoGun(d.f), kt = kronoGun(d.t);
         if (mg === null) olculemedi++;
-        else if ((kf !== null && mg < kf) || (kt !== null && mg > kt)) {
+        // kunye_disi: devletin doğuşunu hazırlayan ya da çöküşünü anlatan madde; künye penceresi
+        // dışında olduğu BİLEREK beyan edilmiştir, devletin sekmesine iner (VERI-YAPISI.md).
+        else if (!m.kunye_disi && ((kf !== null && mg < kf) || (kt !== null && mg > kt))) {
           pencereDisi.push(anahtar + " " + m.t + " → " + id + " [" + d.f + ", " + d.t + "]");
           return;
         }

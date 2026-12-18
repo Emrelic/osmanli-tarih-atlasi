@@ -12719,7 +12719,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Gün yok.",
   "ic_not_takvim": "Hicrî 602 yılı (1205-08-18 … 1206-08-07 Jülyen, aritmetik sivil takvim, ±2 gün) ∩ kaynağın milâdî yılı: kesişimin ilk günü alındı; kaynak günü vermiyor. 1206-01-01 hicrî 602 ile milâdî 1206 kesişiminin ilk günüdür."
  },
- { "kimlik":"m-006587","toprak":false, 
+ { "kimlik":"m-006587", "kunye_disi":true,"toprak":false, 
   "t": "1215-01-01",
   "b": "Ahomlar Sukapha önderliğinde Maulung'dan yola çıktı",
   "tur": "siyaset",
@@ -18243,7 +18243,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak_turu": "arkeoloji",
   "ic_not": "UNESCO'nun gerekcesi tartisilir: Aztek (Mexica) hakimiyeti 15. yy'dadir; ms1 kunyesi t=1100 (Diehl). 'After 1200' alt sinir; t=1200 yuzyil hassasiyeti. Kunye t (1100) ile CELISKI - rapora yazildi."
  },
- { kimlik:"m-001603","toprak":false,  odak_yer:["Chichén Itzá"],
+ { kimlik:"m-001603", "kunye_disi":true,"toprak":false,  odak_yer:["Chichén Itzá"],
   "t": "0501-01-01",
   "b": "Chichén Viejo: Maya üslubunda yapıların inşası (6.-10. yüzyıl)",
   "tur": "siyaset",
@@ -18344,7 +18344,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "yer": "Dos Pilas",
   "ic_not": "Makale radyokarbon aralik vermez; Klasik donem tarihleri yazitlardan (Inomata). Ceibal atlasta yerlesim degil: toprak degisimi maddesi YAZILMADI."
  },
- { kimlik:"m-002869","toprak":false,  odak_yer:["Dos Pilas"],
+ { kimlik:"m-002869", "kunye_disi":true,"toprak":false,  odak_yer:["Dos Pilas"],
   "t": "0810-01-01",
   "b": "Güneybatı Maya ovalarında siyasi çözülme dalgası: Aguateca terk edilir (≈810)",
   "tur": "siyaset",
@@ -18756,7 +18756,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "'around 1100' yaklaşık; 'before 1200' üst sınır. Atlasta 1200 'gerileme' maddesi var; bu kaynak başlangıcı daha erkene çeker (1200'den önce)."
  },
- { kimlik:"m-006317","toprak":false,  odak_yer:["Natchez (Grand Village)"],
+ { kimlik:"m-006317", "kunye_disi":true,"toprak":false,  odak_yer:["Natchez (Grand Village)"],
   "t": "1200-01-01",
   "b": "Natchez Grand Village yerinde 1200 ya da daha erken insanlar yaşıyordu",
   "tur": "kurulus",
@@ -18820,7 +18820,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not_d": "TEK DEĞER: kaynak 'AD 1100 onset' der; aralık verilmedi. aralik yazılmadı, kesinlik onyil.",
   "ic_not": "Kaynak bu olayı Tiwanaku için anlatır; aymara-senyorlukler ms1 künyesi (f=1100) bu çöküşün ardılı olarak seçilmiştir. Señorío'ların tek tek kuruluş yılı elimdeki metinde yok (bölüm 9 açılamadı)."
  },
- { kimlik:"m-004118","toprak":false,  odak_yer:["Cusco (Qosqo)"],
+ { kimlik:"m-004118", "kunye_disi":true,"toprak":false,  odak_yer:["Cusco (Qosqo)"],
   "t": "1000-01-01",
   "b": "Inka siyasî gelişimi MS 1000'den kısa süre sonra yavaş bir süreç olarak başlar",
   "tur": "siyaset",
@@ -18956,7 +18956,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yuzyil",
   "ic_not": "ÇELİŞKİ: ms1 künyesi f=1100 (Nigra ve ark. 2014, 'Late Intermediate Period ca. AD 1100-1470'); bu kaynak 13. yüzyıl. La Centinela zinciri 13. yüzyıldan (1201) başlatıldı."
  },
- { kimlik:"m-002612","toprak":false,  odak_yer:["Bacatá (Bogotá)"],
+ { kimlik:"m-002612", "kunye_disi":true,"toprak":false,  odak_yer:["Bacatá (Bogotá)"],
   "t": "0750-01-01",
   "b": "Muisca dönemi (kültürel evre) Bogotá Altiplano'sunda başlar (≈1200 yıl önce)",
   "tur": "siyaset",

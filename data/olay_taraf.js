@@ -1211,7 +1211,7 @@ window.OLAY_TARAF = {
  "1097-01-01|Milano Komünü kuruldu (sürecin tamamlanması)": ["milano-dukaligi"],
  "1097-01-01|Tarsus Haçlılar tarafından alındı": ["selcuklu"],
  "1097-01-01|İznik'in kaybedilmesi üzerine Kılıcarslan Konya'yı devletin merkezi yaptı": ["selcuklu","bizans"],
- "1097-06-19|İznik Haçlılara teslim oldu; Selçuklu merkezi Konya'ya çekildi, Bizans batı Anadolu'yu geri almaya başladı": ["selcuklu","bizans"],
+ "1097-06-19|İznik Bizans'a teslim edildi; Selçuklu merkezi Konya'ya çekildi, Bizans batı Anadolu'yu geri almaya başladı": ["selcuklu","bizans"],
  "1097-07-01|Dorylaion yenilgisinden sonra Eskişehir Bizans'a döndü": ["bizans","selcuklu"],
  "1098-06-03|Haçlılar Antakya'yı aldı; Bohemund Antakya Prinkepsliği'ni kurdu": ["antakya-prinkipsligi","suriye-selcuklu"],
  "1099-01-01|Cenova'da Compagna Communis kuruldu: şehir komün yönetimine geçti": ["cenova"],
