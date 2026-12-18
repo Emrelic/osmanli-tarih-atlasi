@@ -45,6 +45,10 @@ def main():
             if f not in gunler or (t and t not in gunler):
                 atla("uc gunu kaynaksiz")
                 continue
+            if any(gunler[x].get("okuma") != "tam" or not gunler[x].get("yer") or not gunler[x].get("alinti")
+                   for x in (f, t) if x):
+                atla("uc gunu tam okuma + yer + alinti degil")
+                continue
             if t and not f < t:
                 atla("ters ya da sifir uzunluk")
                 continue
@@ -54,7 +58,7 @@ def main():
                 atla("mukerrer: " + ", ".join(cakisan[:4]))
                 continue
             dayanak = [{k: x.get(k, "") for k in ("ad", "url", "yer", "not")} for x in s["kaynak"]]
-            tarih = ["%s=%s: %s <%s> (%s okuma)" % (ad, v, g["ad"], g["url"], g.get("okuma", "?"))
+            tarih = ["%s=%s: %s <%s> %s \"%s\" (%s okuma)" % (ad, v, g["ad"], g["url"], g.get("yer", ""), g.get("alinti", ""), g.get("okuma", "?"))
                      for ad, v, g in (("f", f, gunler[f]), ("t", t, gunler.get(t))) if v]
             for no, ft in enumerate(parca, 1):
                 h = []

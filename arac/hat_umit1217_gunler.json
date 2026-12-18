@@ -1,23 +1,5 @@
 [
  {
-  "gun": "1960-04-27",
-  "durum": "dogrulandi",
-  "kaynak_gunu": "1960-04-27",
-  "olay": "Togo bağımsız",
-  "ad": "US Department of State, International Boundary Study No. 126 (FSU College of Law arşivi)",
-  "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs126.pdf",
-  "okuma": "ozet"
- },
- {
-  "gun": "1960-08-01",
-  "durum": "dogrulandi",
-  "kaynak_gunu": "1960-08-01",
-  "olay": "Dahomey bağımsız",
-  "ad": "US Department of State, International Boundary Study No. 124 (FSU College of Law arşivi)",
-  "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs124.pdf",
-  "okuma": "ozet"
- },
- {
   "gun": "1960-08-03",
   "durum": "dogrulandi",
   "kaynak_gunu": "1960-08-03",
@@ -27,15 +9,6 @@
   "okuma": "tam",
   "yer": "s.2, II",
   "alinti": "The Republic of Niger was granted independence from France on August 3, 1960."
- },
- {
-  "gun": "1960-08-05",
-  "durum": "dogrulandi",
-  "kaynak_gunu": "1960-08-05",
-  "olay": "Yukarı Volta bağımsız",
-  "ad": "US Department of State, International Boundary Study No. 97 (FSU College of Law arşivi)",
-  "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs097.pdf",
-  "okuma": "ozet"
  },
  {
   "gun": "1962-07-05",
@@ -104,33 +77,6 @@
   "alinti": "Am 24. Mai 1991 fiel die Provinzhauptstadt Asmara in die Hände der Rebellen."
  },
  {
-  "gun": "1945-11-29",
-  "durum": "dogrulandi",
-  "kaynak_gunu": "1945-11-29",
-  "olay": "Yugoslavya Federal Halk Cumhuriyeti ilanı",
-  "ad": "bpb.de",
-  "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/216101/vor-75-jahren-ausrufung-der-foederativen-volksrepublik-jugoslawien/",
-  "okuma": "ozet"
- },
- {
-  "gun": "1947-09-15",
-  "durum": "dogrulandi",
-  "kaynak_gunu": "1947-09-15",
-  "olay": "Paris barış antlaşmaları yürürlükte",
-  "ad": "Avalon (Romanya/Bulgaristan); FRUS 1947 v03 d359 (Finlandiya)",
-  "url": "https://avalon.law.yale.edu/20th_century/usmu012.asp",
-  "okuma": "ozet"
- },
- {
-  "gun": "1947-12-30",
-  "durum": "dogrulandi",
-  "kaynak_gunu": "1947-12-30",
-  "olay": "Romanya Halk Cumhuriyeti ilanı",
-  "ad": "bpb.de Rumänien",
-  "url": "https://www.bpb.de/themen/europa/suedosteuropa/322454/rumaenien/",
-  "okuma": "ozet"
- },
- {
   "gun": "1949-12-27",
   "durum": "dogrulandi",
   "kaynak_gunu": "1949-12-27",
@@ -153,42 +99,6 @@
   "alinti": "Treaty of Friendship Between France and Laos of Oct. 22, 1953"
  },
  {
-  "gun": "1954-10-26",
-  "durum": "dogrulandi",
-  "kaynak_gunu": "1954-10-26",
-  "olay": "Trieste A bölgesinde askerî idarenin sonu",
-  "ad": "BM S/3351",
-  "url": "https://digitallibrary.un.org/record/572214/files/S_3351-EN.pdf",
-  "okuma": "ozet"
- },
- {
-  "gun": "1955-07-27",
-  "durum": "dogrulandi",
-  "kaynak_gunu": "1955-07-27",
-  "olay": "Avusturya Devlet Antlaşması yürürlükte",
-  "ad": "FRUS 1955-57 v05 d76",
-  "url": "https://history.state.gov/historicaldocuments/frus1955-57v05/d76",
-  "okuma": "ozet"
- },
- {
-  "gun": "1959-02-14",
-  "durum": "dogrulandi",
-  "kaynak_gunu": "1959-02-14",
-  "olay": "1958 Polonya-Çekoslovakya antlaşması onay değişimi",
-  "ad": "Dziennik Ustaw 1959 poz. 160",
-  "url": "https://eli.gov.pl/eli/DU/1959/160/ogl/pol/pdf",
-  "okuma": "tam"
- },
- {
-  "gun": "1959-07-11",
-  "durum": "dogrulandi",
-  "kaynak_gunu": "1959-07-11",
-  "olay": "Alman-Lüksemburg Ausgleich antlaşması (imza)",
-  "ad": "GR-Atlas, Univ. Luxembourg",
-  "url": "https://orbilu.uni.lu/bitstream/10993/27719/1/GR-ATLAS_26.pdf",
-  "okuma": "tam"
- },
- {
   "gun": "1961-01-04",
   "durum": "dogrulandi",
   "kaynak_gunu": "1961-01-04",
@@ -209,15 +119,6 @@
   "okuma": "tam",
   "yer": "s.7, D Political",
   "alinti": "on September 16, 1963, ... joined with the independent Federation of Malaya to form Malaysia."
- },
- {
-  "gun": "1967-10-04",
-  "durum": "dogrulandi",
-  "kaynak_gunu": "1967-10-04",
-  "olay": "Konstanz-Neuhausen antlaşması yürürlükte",
-  "ad": "LexFind SR 0.132.136.3",
-  "url": "https://www.lexfind.ch/tolv/157343/de",
-  "okuma": "ozet"
  },
  {
   "gun": "1975-11-28",
@@ -248,87 +149,8 @@
   "olay": "Laos-Vietnam sınır antlaşması imzası",
   "ad": "ASEAS makale 2473",
   "url": "https://aseas.univie.ac.at/index.php/aseas/article/download/2473/2062/2451",
-  "okuma": "tam"
- },
- {
-  "gun": "1989-12-22",
-  "durum": "dogrulandi",
-  "kaynak_gunu": "1989-12-22",
-  "olay": "Çavuşesku rejiminin düşüşü",
-  "ad": "bpb.de Revolution in Rumänien",
-  "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/301988/vor-30-jahren-revolution-in-rumaenien/",
-  "okuma": "ozet"
- },
- {
-  "gun": "1989-12-31",
-  "durum": "dogrulandi",
-  "kaynak_gunu": "1989-12-31",
-  "olay": "Rzeczpospolita Polska adı yürürlükte",
-  "ad": "Dziennik Ustaw 1989 poz. 444",
-  "url": "https://eli.gov.pl/eli/DU/1989/444/ogl",
-  "okuma": "ozet"
- },
- {
-  "gun": "1990-10-03",
-  "durum": "dogrulandi",
-  "kaynak_gunu": "1990-10-03",
-  "olay": "Alman birleşmesi",
-  "ad": "bpb.de Deutschland-Chronik",
-  "url": "https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/132226/3-oktober-1990/",
-  "okuma": "ozet"
- },
- {
-  "gun": "1990-11-15",
-  "durum": "dogrulandi",
-  "kaynak_gunu": "1990-11-15",
-  "olay": "Bulgaristan adından Halk sözcüğünün çıkarılması",
-  "ad": "Universalis, événement Kasım 1990",
-  "url": "https://www.universalis.fr/evenement/3-29-novembre-1990-demission-du-premier-ministre-andrei-loukanov/",
-  "okuma": "ozet"
- },
- {
-  "gun": "1991-04-29",
-  "durum": "dogrulandi",
-  "kaynak_gunu": "1991-04-29",
-  "olay": "Arnavutluk geçici anayasası (Arnavutluk Cumhuriyeti)",
-  "ad": "ICL (Universität Bern), Albania",
-  "url": "https://servat.unibe.ch/icl/al00000_.html",
-  "okuma": "tam"
- },
- {
-  "gun": "1991-06-25",
-  "durum": "dogrulandi",
-  "kaynak_gunu": "1991-06-25",
-  "olay": "Slovenya bağımsızlık yasası",
-  "ad": "gov.si Path to Independence",
-  "url": "http://www.slovenija2001.gov.si/10years/path/",
-  "okuma": "ozet"
- },
- {
-  "gun": "1991-12-26",
-  "durum": "dogrulandi",
-  "kaynak_gunu": "1991-12-26",
-  "olay": "SSCBnin sona ermesi",
-  "ad": "Store norske leksikon, Sovjetunionen",
-  "url": "https://snl.no/Sovjetunionen",
-  "okuma": "ozet"
- },
- {
-  "gun": "1992-12-31",
-  "durum": "dogrulandi",
-  "kaynak_gunu": "1993-01-01",
-  "olay": "Çekoslovakyanın son günü (1.1.1993 bölünme)",
-  "ad": "Store norske leksikon, Tsjekkoslovakias historie",
-  "url": "https://snl.no/Tsjekkoslovakias_historie",
-  "okuma": "ozet"
- },
- {
-  "gun": "1993-01-01",
-  "durum": "dogrulandi",
-  "kaynak_gunu": "1993-01-01",
-  "olay": "Çekya ve Slovakya bağımsız",
-  "ad": "Store norske leksikon, Tsjekkoslovakias historie",
-  "url": "https://snl.no/Tsjekkoslovakias_historie",
-  "okuma": "ozet"
+  "okuma": "tam",
+  "yer": "PDF s.2, \"Settled territorial disputes\" (basılı sayfa numarası doğrulanmadı); imza günü, yürürlük günü verilmiyor",
+  "alinti": "On July 18, 1977, Laos and Vietnam signed a Treaty delimiting the land boundary"
  }
 ]
