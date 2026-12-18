@@ -1557,3 +1557,16 @@ Bulut oturumunda WebFetch/curl islamansiklopedisi.org.tr, archive.org, dergipark
 - **D-212-FILIBE-1217** (MAC, post-it #212, 17.12.2026): Filibe MS 1–46 Odrys dönemi yazılmadı: `__BOSLUK__`→`odris` kırılması ±30 günde kronoloji maddesi ister (Değişmez 2); MS 1'i veren kaynak yok. Bekleyen: tarihli tanık (Tacitus 3.38 MS 21 kuşatması okunmuş) — denenecek.
 - **D-212-ENEZ-1217** (MAC, post-it #212, 17.12.2026): Enez MS 1–46 yazılmadı: Plinius NH 4.43 «Aenos liberum» (özgür şehir), Odrys boyasıyla çelişir; atlasta özgür şehir künyesi yok. Roma/krallık bağlılığı MS 1 için okunmadı.
 - **D-212-KIRKLARELI-1217** (MAC, post-it #212, 17.12.2026): Kırklareli kaydı 1281'de başlıyor, antik zincir hiç yok; MS 1'de delik kalır. MS 1 varlık tanığı bulunamadı/denenmedi. (Post-it'teki «0046'da başlıyor» cümlesi bu nokta için yanlıştı.)
+
+## UMIT 18.12.2026 — teyit2 parti 1 (antlasma10): ikinci kaynağı OKUNAMAYAN kartlar
+
+Bunlar yeniden yeniden denenmez (MACAIR 18 ARALIK-B kararı); durum "okunamadı (denendi)", "denenmedi" değil.
+
+| No | Tarih | Makine/oturum | Başlık | Ayrıntı | Bekleyen (kişi/koşul) | Durum |
+|---|---|---|---|---|---|---|
+| B-UMIT-1218-1 | 18.12 | UMIT 18 ARALIK | antlasma10-melilla-sinir-1862-1894 ikinci kaynak okunamadı | parti1-a: bağımsız kaynak bulunamadı/okunamadı (Dialnet bağlantı hatası) | açık erişimli ikinci kaynak ya da farklı dilde kaynak | açık |
+| B-UMIT-1218-2 | 18.12 | UMIT 18 ARALIK | antlasma10-mukella-himaye-1888 | Qatar Digital Library 403 | QDL/BL erişimi (Chrome ile) | açık |
+| B-UMIT-1218-3 | 18.12 | UMIT 18 ARALIK | antlasma10-rus-iran-hazar-dogusu-1869 | Iranica 403 | Iranica Chrome ile okunur | açık |
+| B-UMIT-1218-4 | 18.12 | UMIT 18 ARALIK | antlasma10-toro-1900 | OAPEN bağlantı hatası, bağımsız kaynak bulunamadı | İspanyolca/Fransızca akademik kaynak | açık |
+| B-UMIT-1218-5 | 18.12 | UMIT 18 ARALIK | antlasma10-varese-1752 | bağımsız kaynak bulunamadı | İtalyanca akademik kaynak | açık |
+| B-UMIT-1218-6 | 18.12 | UMIT 18 ARALIK | antlasma10-torino-sinir-1861 | CNIG, UNITO, core.ac.uk PDF'leri 403; AISDUE yalnız içindekiler | İtalyanca tam metin (Chrome ile) | açık |
