@@ -1014,12 +1014,12 @@ function _dPc(islem, girdiler) {
 // Toplu işlem düşerse (çok sayıda kıl payı parça: "Unable to find segment",
 // ölçüldü post-it #267, Slovakya gövdesi) parça parça uygulanır. Gövde hiç
 // yazılamazsa veren taraf kesilmiş, alan taraf eski kalır = haritada DELİK.
-function _dPcDayanikli(islem, govde, parcalar) {
+function* _dPcDayanikli(islem, govde, parcalar) {
   try { return _dPc(islem, [govde].concat(parcalar)); }
   catch (e) {
     // Yalnız parçalara KUTUSU değen poligonlar işlenir (MultiPolygon'un poligonları
-    // ayrıktır; değmeyen poligon sonucu değiştirmez). Bütün gövdeyle parça parça
-    // gitmek Rusya/Çin gibi gövdelerde sayfayı dakikalarca dondurdu (ölçüldü #267).
+    // ayrıktır; değmeyen poligon sonucu değiştirmez). Her parçadan sonra yield:
+    // tek dilimde birikmez, sayfa yanıt verir.
     var kt = [Infinity, Infinity, -Infinity, -Infinity];
     parcalar.forEach(function (mp) {
       var k = _dKutu(mp);
@@ -1032,13 +1032,13 @@ function _dPcDayanikli(islem, govde, parcalar) {
       yakin.forEach(function (p) { set[_dPoliAnahtar(p)] = 1; });
       uzak = govde.filter(function (p) { return !set[_dPoliAnahtar(p)]; });
     }
-    var sonuc = yakin, atlanan = 0, t0 = Date.now();
-    parcalar.forEach(function (mp) {
-      mp.forEach(function (poli) {
-        if (Date.now() - t0 > 4000) { atlanan++; return; }   // süre sınırı: donmaktansa parça atla
-        try { sonuc = _dPc(islem, [sonuc, [poli]]); } catch (e2) { atlanan++; }
-      });
-    });
+    var sonuc = yakin, atlanan = 0;
+    for (var i = 0; i < parcalar.length; i++) {
+      for (var j = 0; j < parcalar[i].length; j++) {
+        try { sonuc = _dPc(islem, [sonuc, [parcalar[i][j]]]); } catch (e2) { atlanan++; }
+        yield;
+      }
+    }
     if (atlanan) console.warn("D YASLAMA: " + islem + " — " + atlanan + " parça atlandı");
     return uzak.length ? sonuc.concat(uzak) : sonuc;
   }
@@ -1290,6 +1290,16 @@ function _dYaslaSur(is) {
 // Ön hazırlık (ucuz, eşzamanlı): adaylar, gövdeler, imza, önbellek. Yapılacak
 // iş yoksa ya da sonuç önbellekten uygulandıysa null; varsa hesabın ÜRETECİNİ döner.
 // Kesin (C olmayan, tâbi olmayan) işler + aralarında hat olan gövde çiftleri.
+// Üçüncü taraf düzeltmesi (post-it #267) YALNIZ bu kutuda (Karpat havzası:
+// Slovakya–Polonya–Ukrayna–Macaristan–Romanya–Çekya). Dünya çapında denendiğinde
+// 70 gövdede alan değişti ve yaslama ~5 kat yavaşladı (MAC ölçümü, 18.12.2026);
+// başka bölgeler için ayrı ölçümle genişletilir.
+var _D_UCUNCU_KUTU = [17.5, 47.0, 26.5, 51.0];
+function _dUcuncuKutuPoli() {
+  var k = _D_UCUNCU_KUTU;
+  return [[[[k[0], k[1]], [k[2], k[1]], [k[2], k[3]], [k[0], k[3]], [k[0], k[1]]]]];
+}
+function _dUcuncuBolgesi(h) { return _dKutuDeger(_dSeritDisKutu(h), _D_UCUNCU_KUTU); }
 function _dKesinKomsu(isler) {
   var kesinler = isler.filter(function (z) { return z.sinif !== "C" && z.gs.hk !== "vassal" && z.gr.hk !== "vassal"; });
   var komsu = {}, govdeHk = {};
@@ -1349,7 +1359,7 @@ function _dYaslaHazirla(gun) {
   // o yakanın sahibiyle kendi kesin hattı olan devlet. Gövdesi yama anahtarına girer.
   var kk = _dKesinKomsu(isler), kesinler = kk.kesinler, komsu = kk.komsu, govdeHk = kk.govdeHk;
   kesinler.forEach(function (x) {
-    x.ucuncu = Object.keys(govdeHk).filter(function (h) {
+    x.ucuncu = !_dUcuncuBolgesi(x.kayit.hat) ? [] : Object.keys(govdeHk).filter(function (h) {
       return h !== x.gs.hk && h !== x.gr.hk && (komsu[x.gs.hk + "|" + h] || komsu[x.gr.hk + "|" + h]);
     }).sort().map(function (h) { return govdeHk[h]; });
     x.anahtar += "|" + x.ucuncu.map(function (g) { return g.anahtar; }).join(",");
@@ -1464,8 +1474,10 @@ function* _dYaslaAdim(gun, isler, atlanan, imza, sonucAnahtari) {
         // Üçüncü taraf (yukarıda `x.ucuncu`): şeritteki komşu rengi o yakanın
         // sahibine geçer — üçüncünün KENDİ hatlarının ona ayırdığı yer hariç.
         var yanlar = [[s.sol, x.gs.hk], [s.sag, x.gr.hk]];
-        for (var ni = 0; x.ucuncu && ni < yanlar.length; ni++) {
+        for (var ni = 0; x.ucuncu && x.ucuncu.length && ni < yanlar.length; ni++) {
           var serit = yanlar[ni][0], sahip = yanlar[ni][1];
+          if (!serit.length) continue;
+          try { serit = _dPc("intersection", [serit, _dUcuncuKutuPoli()]); } catch (e4) { continue; }
           if (!serit.length) continue;
           var kutu = _dKutu(serit);
           for (var ui = 0; ui < x.ucuncu.length; ui++) {
@@ -1520,8 +1532,8 @@ function* _dYaslaAdim(gun, isler, atlanan, imza, sonucAnahtari) {
     if (!alinan[hk] && !kazanilan[hk]) continue;
     try {
       var gv = govde[hk].poli;
-      if (alinan[hk]) { gv = _dPcDayanikli("difference", gv, [alinan[hk]]); yield; }
-      if (kazanilan[hk]) gv = _dPcDayanikli("union", gv, kazanilan[hk]);
+      if (alinan[hk]) { gv = yield* _dPcDayanikli("difference", gv, [alinan[hk]]); yield; }
+      if (kazanilan[hk]) gv = yield* _dPcDayanikli("union", gv, kazanilan[hk]);
       yeni[hk] = gv; n++;
     } catch (e) { console.warn("D YASLAMA: " + hk + " gövdesi birleştirilemedi:", e); }
     yield;
