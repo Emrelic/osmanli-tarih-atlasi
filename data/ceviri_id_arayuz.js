@@ -481,6 +481,7 @@ Ceviri.ekle("id","arayuz",{
 "#-# Eylül #":["#-# September #", "d0a74e1c"],
 "#-# Eylül # gecesi":["#-# September # malam", "7c289740"],
 "#-# Eylül – #-# Kasım #":["#-# September – #-# November #", "bb825c61"],
+"#-# Haziran #":["#-# Juni #", "15c0b3e0"],
 "#-# Haziran # (Jülyen #-# Haziran)":["#-# Juni # (Julian #-# Juni)", "a2226dba"],
 "#-# Haziran # (teslim # Haziran alındı)":["#-# Juni # (penyerahan diterima # Juni)", "0732db32"],
 "#-# Kasım #":["#-# November #", "169ebc66"],

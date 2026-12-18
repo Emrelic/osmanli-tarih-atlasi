@@ -473,6 +473,7 @@ Ceviri.ekle("bs","arayuz",{
 "#-# Ekim # (asıl savaş # Ekim)":["#-#. oktobar #. (glavna bitka #. oktobra)", "9d8fc46f"],
 "#-# Eylül #":["#-#. septembar #.", "d0a74e1c"],
 "#-# Eylül – #-# Kasım #":["#-#. septembar – #-#. novembar #.", "bb825c61"],
+"#-# Haziran #":["#-# juni #", "15c0b3e0"],
 "#-# Haziran # (Jülyen #-# Haziran)":["#-#. juni #. (julijanski #-#. juni)", "a2226dba"],
 "#-# Haziran # (teslim # Haziran alındı)":["#-#. juni #. (predaja primljena #. juna)", "0732db32"],
 "#-# Kasım #":["#-#. novembar #.", "169ebc66"],

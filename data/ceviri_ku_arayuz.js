@@ -473,6 +473,7 @@ Ceviri.ekle("ku","arayuz",{
 "#-# Ekim # (asıl savaş # Ekim)":["#-# Cotmeh # (şerê sereke # Cotmeh)", "9d8fc46f"],
 "#-# Eylül #":["#-# Îlon #", "d0a74e1c"],
 "#-# Eylül – #-# Kasım #":["#-# Îlon – #-# Mijdar #", "bb825c61"],
+"#-# Haziran #":["#-# Hezîran #", "15c0b3e0"],
 "#-# Haziran # (Jülyen #-# Haziran)":["#-# Hezîran # (Julî #-# Hezîran)", "a2226dba"],
 "#-# Haziran # (teslim # Haziran alındı)":["#-# Hezîran # (teslîm di # Hezîran de hat girtin)", "0732db32"],
 "#-# Kasım #":["#-# Mijdar #", "169ebc66"],

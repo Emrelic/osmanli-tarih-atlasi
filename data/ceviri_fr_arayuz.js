@@ -505,6 +505,7 @@ Ceviri.ekle("fr","arayuz",{
 "#-# Eylül #":["#-# septembre #", "d0a74e1c"],
 "#-# Eylül # gecesi":["nuit du #-# septembre #", "7c289740"],
 "#-# Eylül – #-# Kasım #":["#-# septembre – #-# novembre #", "bb825c61"],
+"#-# Haziran #":["#-# juin #", "15c0b3e0"],
 "#-# Haziran # (Jülyen #-# Haziran)":["#-# juin # (#-# juin julien)", "a2226dba"],
 "#-# Haziran # (teslim # Haziran alındı)":["#-# juin # (reddition reçue le # juin)", "0732db32"],
 "#-# Kasım #":["#-# novembre #", "169ebc66"],

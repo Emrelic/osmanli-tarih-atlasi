@@ -473,6 +473,7 @@ Ceviri.ekle("vi","arayuz",{
 "#-# Ekim # (asıl savaş # Ekim)":["#-# tháng 10 năm # (trận chính ngày # tháng 10)", "9d8fc46f"],
 "#-# Eylül #":["#-# tháng 9 năm #", "d0a74e1c"],
 "#-# Eylül – #-# Kasım #":["#-# tháng 9 – #-# tháng 11 năm #", "bb825c61"],
+"#-# Haziran #":["#-# tháng Sáu #", "15c0b3e0"],
 "#-# Haziran # (Jülyen #-# Haziran)":["#-# tháng 6 năm # (lịch Julius: #-# tháng 6)", "a2226dba"],
 "#-# Haziran # (teslim # Haziran alındı)":["#-# tháng 6 năm # (tiếp nhận đầu hàng ngày # tháng 6)", "0732db32"],
 "#-# Kasım #":["#-# tháng 11 năm #", "169ebc66"],
