@@ -12719,7 +12719,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Gün yok.",
   "ic_not_takvim": "Hicrî 602 yılı (1205-08-18 … 1206-08-07 Jülyen, aritmetik sivil takvim, ±2 gün) ∩ kaynağın milâdî yılı: kesişimin ilk günü alındı; kaynak günü vermiyor. 1206-01-01 hicrî 602 ile milâdî 1206 kesişiminin ilk günüdür."
  },
- { "kimlik":"m-006587", "kunye_disi":true,"toprak":false, 
+ { "kimlik":"m-006587", "kunye_disi":true, "odak_yer":["Charaideo"],"toprak":false, 
   "t": "1215-01-01",
   "b": "Ahomlar Sukapha önderliğinde Maulung'dan yola çıktı",
   "tur": "siyaset",
