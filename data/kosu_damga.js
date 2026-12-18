@@ -37,12 +37,14 @@ window.KOSU_DAMGA = {
   // KOŞU 1210 ELLE yazıldı (MacAir, 10 Aralık 2026). Değerler ~/atlas-kosu-1210.noindex/zaman.txt,
   // bayraklar.txt ve taban.txt dosyalarından birebir okundu. Sıra numarası VERİLMEDİ: Mac koşuları
   // (kosu-1203, kosu-1208, kosu-1210) numaralı diziye bağlanmadı; "1210" koşu kimliğinin gün kısmıdır.
-  no: "1216",                     // koşu kimliği kosu-1216-022738 — arayüzde "KOŞU 1216"
-  tarih: "2026-12-16",             // koşunun bittiği gün
+  // KOŞU 1218 ELLE yazıldı (MacAir, 18 Aralık 2026): ~/atlas-kosu-1218.noindex/{zaman,bayraklar,taban}.txt'ten;
+  // bayraklar 1216 ile aynı. İlk deneme 00:30 (kosu-1218-003000) eğim DEM'i bağı eksik diye 1 sn'de düştü, sayılmaz.
+  no: "1218",                     // koşu kimliği kosu-1218-003140 — arayüzde "KOŞU 1218"
+  tarih: "2026-12-18",             // koşunun bittiği gün
   makine: "MACAIR",                // koşuyu KOŞTURAN makine
-  commit: "6d88c560",              // koşu ağacı = origin/main 6d88c5603 (1215j)
-  temel: "6d88c560",               // koşunun girdi temeli = origin/main
-  sure: "18 sa 3 dk",              // motor 02:27→10:28 (çıkış 0) + Ⓑ dolgu 10:28→20:30 (çıkış 0, 5 işçi)
+  commit: "4a7d7c9f",              // koşu ağacı = origin/main 4a7d7c9f4 (18.12 00:30)
+  temel: "4a7d7c9f",               // koşunun girdi temeli = origin/main
+  sure: "15 sa 56 dk",             // motor 00:31→09:14 (çıkış 0) + Ⓑ dolgu 09:14→16:27 (çıkış 0, 5 işçi)
   bayraklar: {
     yuruyus: true,                 // MOTOR_YURUYUS=1
     yuruyus_saat: 40,              // MOTOR_YURUYUS_SAAT=40
