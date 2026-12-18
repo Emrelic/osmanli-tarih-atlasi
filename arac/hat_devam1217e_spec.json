@@ -1,0 +1,270 @@
+[
+ {
+  "kok": "k18-belcika-almanya",
+  "cift": "BEL-DEU",
+  "parca_no": 1,
+  "ref": [
+   6.1,
+   50.5
+  ],
+  "donemler": [
+   [
+    "belcika",
+    "almanya",
+    "1920-09-20",
+    "1940-05-18"
+   ],
+   [
+    "belcika",
+    "almanya-federal-cumhuriyeti-bati",
+    "1949-05-23",
+    "1990-10-03"
+   ],
+   [
+    "belcika",
+    "almanya-birlesik",
+    "1990-10-03",
+    null
+   ]
+  ],
+  "sinif_not": "Hat = Versailles Antlaşması m.31-35 (28.06.1919) ile Moresnet ve Eupen-Malmedy'nin Belçika'ya geçmesiyle doğan hat; kesin tahdit raporu Aachen 06.11.1922. Antlaşma 10.01.1920'de yürürlüğe girdi ve Moresnet o gün doğrudan Belçika'ya geçti; Eupen-Malmedy için Milletler Cemiyeti Konseyi 20.09.1920'de devri onayladı (ZOG; Foreign Affairs 1927 arama özetinde) - dönem bu günden başlatıldı, çünkü hat o gün kesinleşti (Brüll, 1914-1918-online erişim engeli yüzünden okunamadı). Birinci dönem sonu 18.05.1940 = Hitler'in Eupen-Malmedy'yi Reich'a katan kararnamesi (ZOG); IBS No. 7 aynı olayı '23 Mayıs 1940 kararname yayını' diye verir (iki gün beyanı; kısa olan seçildi, çünkü önce biten dönem güvenlidir). 1940-05-18 ile 1949-05-23 arası YAZILMADI: Eylül 1944'te ABD ordusu bölgeyi kurtardı (ZOG, yalnız ay), IBS 'savaşın bitişiyle Belçika egemenliğine döndü' der ve gün vermez; 1945-06-05 sonrası Müttefik işgal idaresi dönemi ve 29.03.1949 Paris bildirisi/09.09.1949 Arlon raporu ile Belçika yönetimine geçen 7 parça için gün kaynakta okunmadı. İkinci dönem başı 23.05.1949 = Federal Almanya'nın kuruluşu (künye günü); IBS 'savaş sonrası bütün değişiklikler Federal Cumhuriyet toprağıyla ilgili' der. 1949-1958 arasında Belçika yönetimine geçen yedi parça (toplam 20 km2) ve 24.09.1956 Brüksel antlaşması: düzeltmeler 10.09.1958'de yürürlüğe girdi; bugünkü hat bu günden beri bu hat. 1:10M ölçekte (115 km hat) 1,7 km2 (1935 Aachen takası) ve 20 km2 (1949-58 geçici parçalar) görünmez, bu yüzden ayrı dönem yazılmadı; ölçek yaklaşıklığı beyanıdır. IBS 1961'de biter; 1961 sonrası değişiklik için ayrı kaynak aranmadı (1990'daki birleşme hattı değiştirmedi; yalnız Almanya id'si değişir). 1816-1919 hattı (Prusya/Hollanda-Belçika, Viyana 1815) bugünkü hatla aynı değil (Eupen-Malmedy ve Moresnet yok), yazılmadı.",
+  "kaynak": [
+   {
+    "ad": "US Department of State, Bureau of Intelligence and Research, The Geographer, International Boundary Study No. 7: Belgium - Germany Boundary (30.06.1961)",
+    "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs007.pdf",
+    "yer": "s.2-7 (Background, Treaties D-H, Summary)",
+    "not": "Versailles m.31-35 yeni hat; 1922 tahdit raporu; 1935 takası; 23.05.1940 kararname ve savaş sonu iade; 1949 yedi parça; 24.09.1956 antlaşma; düzeltmeler 10.09.1958'de yürürlüğe girdi.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "ZOG - Zentrum für Ostbelgische Geschichte, 'The Governorate' (Baltia Valiliği dönemi)",
+    "url": "https://www.geschichte.be/en/epoche/governorate/",
+    "yer": "dönem sayfası",
+    "not": "Antlaşma 10.01.1920'de yürürlüğe girdi, Moresnet doğrudan Belçika'ya geçti; halk görüşü 26.01-23.07.1920; Milletler Cemiyeti 20.09.1920'de devri onayladı.",
+    "okuma": "tam (kurumsal sayfa, hakemli dergi değil)"
+   },
+   {
+    "ad": "ZOG - Zentrum für Ostbelgische Geschichte, 'Second World War'",
+    "url": "https://www.geschichte.be/en/epoche/ww2/",
+    "yer": "dönem sayfası",
+    "not": "18.05.1940 Führer kararnamesiyle Eupen, Malmedy, Sankt Vith ve on eski belediye Reich'a katıldı; Eylül 1944'te ABD ordusu kurtardı.",
+    "okuma": "tam (kurumsal sayfa)"
+   },
+   {
+    "ad": "Foreign Affairs, 'Eupen and Malmedy' (1927)",
+    "url": "https://www.foreignaffairs.com/articles/belgium/1927-01-01/eupen-and-malmedy",
+    "yer": "-",
+    "not": "Konseyin 20.09.1920'de iki bölgenin tam egemenliğini Belçika'ya verdiği özet olarak okundu.",
+    "okuma": "yalnız arama özeti"
+   },
+   {
+    "ad": "Christoph Brüll, 'Eupen-Malmedy', 1914-1918-online International Encyclopedia of the First World War (2014)",
+    "url": "https://encyclopedia.1914-1918-online.net/pdf/1914-1918-Online-eupen-malmedy-2014-10-08.pdf",
+    "yer": "-",
+    "not": "Erişim engeli (Anubis); aşılmadı.",
+    "okuma": "okunamadı"
+   }
+  ]
+ },
+ {
+  "kok": "k18-hirvatistan-sirbistan",
+  "cift": "HRV-SRB",
+  "parca_no": 1,
+  "ref": [
+   18.85,
+   45.35
+  ],
+  "donemler": [
+   [
+    "hirvatistan",
+    "yugoslavya-federal-cumhuriyeti",
+    "1998-01-15",
+    "2000-12-31"
+   ]
+  ],
+  "sinif_not": "Hat = Hırvatistan-Sırbistan eski cumhuriyetler arası (AVNOJ/Đilas Komisyonu 1945) sınırı; Tuna kesiminde nehir hattı. 11.01.1992 Badinter Komisyonu Görüşü No.3: eski cumhuriyet sınırları uluslararası korunan sınır olur (Gosar'dan). Ancak 1991-1998 arasında fiilî hat BUGÜNKÜYLE AYNI DEĞİLDİR: Doğu Slavonya, Baranya ve Batı Srijem Sırp denetimindeydi (Sırp Krajina; Erdut Temel Anlaşması 12.11.1995, BMGK 1037 ile 15.01.1996'da UNTAES kuruldu) - bu yüzden 1991-06-25..1998-01-15 YAZILMADI. Dönem başı 15.01.1998 = UNTAES'in görev süresinin bitişi ve bölgenin 'tam Hırvat denetimine dönüş' töreni (Borovo Naselje, Klemenčić-Schofield 2001 s.42; süre uzatması 15.01.1998'e, BMGK Karar 1145 arama özeti). Son 31.12.2000 = görev kapsam sınırı (Briefing 2001'e kadar durumu anlatır; Yugoslavya Federal Cumhuriyeti künyesi 04.02.2003'e dek sürer, 2000 sonrası hat için ayrı parti gerekir); bu bir sınır değişimi DEĞİLDİR. Tuna hattı tartışmalıdır: Hırvatistan 1945 komisyonunun geçici, kadastral sınırı (nehrin eski yatağı ve 'cepler') savunur, Yugoslavya/Sırbistan sınırı fiilî nehir yatağıyla özdeş sayar (Klemenčić-Schofield s.17-18); 1:10M Natural Earth hattı nehir yatağını izler, kadastral cepler ve adalar bu ölçekte yok - ölçek ve görüş farkı beyanı. 1945 delimitasyonunu izleyen kesin tahdit (demarcation) hiç yapılmadı (aynı kaynak). Sırbistan 2003-2006 (Sırbistan-Karadağ) ve 2006 sonrası Sırbistan Cumhuriyeti için devletler.js'te id yok; bu dönem yazılamadı.",
+  "kaynak": [
+   {
+    "ad": "Mladen Klemenčić ve Clive Schofield, War and Peace on the Danube: The Evolution of the Croatia-Serbia Boundary, IBRU Boundary & Territory Briefing 3(3), Durham Üniversitesi, 2001 (ISBN 1-897643-41-1)",
+    "url": "https://www.durham.ac.uk/media/durham-university/research-/research-centres/ibru-centre-for-borders-research/maps-and-databases/publications-database/Boundary--Territory-Briefings-(Vol.-3-no.-3).pdf",
+    "yer": "bölüm 3.3 (s.11-15), 4 (s.16-25), 5.4, 6.1-6.2 (s.37-43), Ek 3 (BMGK 1037, s.56)",
+    "not": "Sınır 1945'te Đilas Komisyonu ile çizildi, tahdit yapılmadı; Tuna kadastral tartışması; 15.01.1998 Doğu Slavonya'nın tam Hırvat denetimine dönüş töreni; UNTAES süresi 15.01.1998'e uzatılmıştı.",
+    "okuma": "ilgili bölümler"
+   },
+   {
+    "ad": "Anton Gosar, Border Puzzle: The Results of Disintegration and EU Integration Processes on the Territory of the Former Yugoslavia, Eurasia Border Review (Hokkaido Üniversitesi SRC)",
+    "url": "https://src-h.slav.hokudai.ac.jp/publictn/eurasia_border_review/ebr3/gosar.pdf",
+    "yer": "Badinter Görüşü No.3 bölümü",
+    "not": "Hırvatistan-Sırbistan sınırının 11.01.1992 Badinter Görüşü No.3 ile uluslararası korunan sınıra dönüştüğü; dipnotta Klemenčić-Schofield 2001'e atıf.",
+    "okuma": "ilgili bölüm (yıl/cilt bilgisi sayfa içinden okunmadı)"
+   },
+   {
+    "ad": "BM Güvenlik Konseyi Kararı 1145 (19.12.1997) - UNTAES'in 15.01.1998'de sona ermesi",
+    "url": "https://hrlibrary.umn.edu/resolutions/SC97/1145SC97.html",
+    "yer": "-",
+    "not": "UNTAES görev bitişi 15.01.1998; Doğu Slavonya'nın Hırvatistan'ın ayrılmaz parçası olduğu (BMGK 1037 metni Briefing Ek 3'te okundu).",
+    "okuma": "okunamadı (bağlantı zaman aşımı); tarih Briefing ve arama özetinden"
+   }
+  ]
+ },
+ {
+  "kok": "k18-israil-lubnan",
+  "cift": "ISR-LBN",
+  "parca_no": 1,
+  "ref": [
+   35.3,
+   33.2
+  ],
+  "donemler": [
+   [
+    "suriye-lubnan-mandasi",
+    "filistin-mandasi",
+    "1923-03-07",
+    "1943-11-22"
+   ],
+   [
+    "lubnan-cumhuriyeti",
+    "filistin-mandasi",
+    "1943-11-22",
+    "1948-05-14"
+   ],
+   [
+    "lubnan-cumhuriyeti",
+    "israil-devleti",
+    "1949-03-23",
+    "1978-03-14"
+   ],
+   [
+    "lubnan-cumhuriyeti",
+    "israil-devleti",
+    "2000-06-16",
+    null
+   ]
+  ],
+  "sinif_not": "Hat = 1920-1923 Lübnan-Filistin sınırı (Paris Sözleşmesi 23.12.1920; tahdit raporu Paris 07.03.1923, 38 sütun; Milletler Cemiyeti 1934'te onayladı). 23.03.1949 Naqoura Ateşkes Anlaşması m.V/1: 'Ateşkes hattı Lübnan-Filistin uluslararası sınırını izler'; IBS No.75 hattın 49 mil ve 1923 sınırıyla aynı olduğunu söyler. Dönem başı 07.03.1923 (hattı kesinleştiren tahdit anlaşması imza günü; 1920 sözleşmesi ve 1922 tahdit komisyonu hattı küçük sapmalarla aynı verir). 1943-11-22'de Mandate id'si yerine lubnan-cumhuriyeti künye gününde geçildi; fiilen manda 17.04.1946'ya dek sürdü (iki id çakışır; hat değişmez). 1948-05-14..1949-03-23 YAZILMADI: 1948 savaşında İsrail kuvvetleri Lübnan'ın güneyini işgal etti, fiilî hat farklı. 1978-03-14 = İsrail'in Litani Harekâtı (Encyclopedia of the Modern Middle East: 'Mart 1978'; 14 Mart günü EBSCO/ECF arama özetlerinde); Haziran 1978'de İsrail çekildi ama bölgeyi UNIFIL ile birlikte Saad Haddad milisine bıraktı, 'güvenlik kuşağı' 2000'e dek sürdü, bu yüzden 1978-03-14..2000-06-16 fiilî hat bugünkü hat DEĞİL, YAZILMADI. 2000-06-16 = BM Genel Sekreteri'nin S/2000/590 raporu İsrail'in Lübnan'dan tamamen çekildiğini doğruladı (Security Council Report özeti; fiilî çekilme 24.05.2000 yalnız ikincil kaynakta; BM sayfaları 403 verdi, okunamadı). BM 'Mavi Hat'ı 07.06.2000'de yayımladı; Mavi Hat 'çekilme hattı'dır, resmî sınır değildir ve 1923 hattından yer yer saptığı bilinir (bu kaynaklarda okunmadı) - 1:10M'de görünmez, ölçek beyanı. Şeba Çiftlikleri/Hermon güneyi 1967'den beri İsrail denetimindedir; NE hattının bu doğu ucunda hangi çizgiyi izlediği ölçülmedi. Dönem 4 t=null: hat bugün de sürüyor.",
+  "kaynak": [
+   {
+    "ad": "US Department of State, The Geographer, International Boundary Study No. 75: Israel - Lebanon Armistice Line (15.02.1967)",
+    "url": "https://library.law.fsu.edu/Digital-Collections/LimitsinSeas/pdf/ibs075.pdf",
+    "yer": "s.2 (Brief), s.6-10 (III-V)",
+    "not": "Hat Lübnan-Filistin eski uluslararası sınırıyla aynı; 23.12.1920 Paris Sözleşmesi, 07.03.1923 tahdit anlaşması, 23.03.1949 ateşkes (m.V/1).",
+    "okuma": "tam"
+   },
+   {
+    "ad": "Lebanese-Israeli General Armistice Agreement (Ras en Naqoura, 23.03.1949), UN Doc S/1296, 42 UNTS 287 - Avalon Project (Yale) neşri",
+    "url": "https://avalon.law.yale.edu/20th_century/arm02.asp",
+    "yer": "m.V/1 ve m.VIII/1",
+    "not": "'The Armistice Demarcation Line shall follow the international boundary between the Lebanon and Palestine'; antlaşma imzayla yürürlüğe girer.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "Elizabeth Thompson (Laurie Z. Eisenberg güncellemesi), 'Litani Operation (1978)', Encyclopedia of the Modern Middle East and North Africa, Gale",
+    "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/litani-operation-1978",
+    "yer": "madde metni",
+    "not": "Mart 1978'de 20.000 İsrail askeri Lübnan'a girdi; yaklaşık üç ay sonra bölge UNIFIL ve Saad Haddad milisine bırakıldı.",
+    "okuma": "tam (gün yok: 14.03.1978 başka özetlerden)"
+   },
+   {
+    "ad": "BM Genel Sekreteri raporu S/2000/590 (16.06.2000): İsrail kuvvetlerinin Lübnan'dan çekildiğinin doğrulanması",
+    "url": "https://www.securitycouncilreport.org/un-documents/document/UNIFIL-S2000590.php",
+    "yer": "belge özeti",
+    "not": "Rapor, İsrail'in Lübnan'dan tamamen çekildiği sonucuna varır (16.06.2000).",
+    "okuma": "yalnız özet sayfası; BM'nin kendi sayfası okunamadı (403)"
+   }
+  ]
+ },
+ {
+  "kok": "k18-israil-urdun-arava",
+  "cift": "ISR-JOR",
+  "parca_no": 1,
+  "ref": [
+   35.15,
+   30.7
+  ],
+  "donemler": [
+   [
+    "filistin-mandasi",
+    "urdun-hasimi-krallik",
+    "1946-05-25",
+    "1948-05-14"
+   ],
+   [
+    "israil-devleti",
+    "urdun-hasimi-krallik",
+    "1949-04-03",
+    null
+   ]
+  ],
+  "sinif_not": "Parça 1 = Ölü Deniz'den Akabe Körfezi'ne Arava hattı (230 km). Hat, İngiliz Mandası Filistin ile Şarkî Ürdün arasındaki 1922 idarî sınırdır (Bell-Kontorovich: Mandat m.25 ve Eylül 1922 muhtırası; 'Ölü Deniz'den güneye Kızıldeniz'e Akabe yakınına uzanan çizgi'). Dönem başı 1922-09-01 AY HASSASİYETİDİR: kaynak yalnız 'Eylül 1922' der, gün okunmadı (16 Eylül 1922 muhtırası bilinir ama bu kaynakta yok); ayın 1'i yer tutucudur. Urdun-emirligi künyesi 25.05.1946'da biter, Haşimî Krallığı aynı gün başlar. 14.05.1948 İsrail'in kuruluşu; 14.05.1948-03.04.1949 savaş dönemi YAZILMADI (fiilî hat farklı). 03.04.1949 Rodos Ürdün-İsrail Genel Ateşkes Anlaşması (m.V/d Arava kesimi 'Mart 1949'da BM gözlemcilerince ölçülen askerî konumlar'; imzayla yürürlükte; 'siyasi sınır değil, nihai çözümü etkilemez'). ABD Coğrafyacı Bülteni No.17 (01.08.1996): 1994 İsrail-Ürdün Barış Antlaşması (imza 26.10.1994, yürürlük 10.11.1994) sınırı 1949 ateşkes hattından 'doğuya ve batıya yer yer hafifçe saparak' yeniden belirler ve 'ateşkes hattı yerine geçer' - sapma 1:10M'de görünmez; hat 1967-1994 arasında da bu iki kesimde değişmedi (Bülten: '1967 ateşkes hattı' yalnız Batı Şeria-Ürdün arasındaki ayrı çizgidir, bu pareça değildir). 1949-1994 arası hat resmen 'ateşkes hattıdır, sınır değil' (Rodos m.VI/9); atlas fiilî hattı çizer. NE hattının bu iki kesimde 1949/1994 hattıyla aynı olduğu kaynak metinlerinden çıkarıldı (Bülten No.17: sınır Akabe-Ölü Deniz ve Yarmuk-Ürdün kesimleri); koordinat karşılaştırması yapılmadı. t=null.",
+  "kaynak": [
+   {
+    "ad": "Jordanian-Israeli General Armistice Agreement (Rodos, 03.04.1949) - Avalon Project (Yale) neşri",
+    "url": "https://avalon.law.yale.edu/20th_century/arm03.asp",
+    "yer": "m.V(d), m.VI(8-9), m.XII(1)",
+    "not": "Hat 'Mart 1949 BM gözlemcilerince ölçülen askerî konumlara' göre; siyasi/toprak sınırı önyargısı yok; imza anında yürürlük.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "US Department of State, Office of the Geographer and Global Issues, Guidance Bulletin No. 17: Israel/Jordan/West Bank/Gaza Strip (01.08.1996)",
+    "url": "https://data.geodata.state.gov/guidance/DoS_Bulletin_17-Israel-Jordan-Gaza-West-Bank-1996.pdf",
+    "yer": "madde 2-4 ve Background",
+    "not": "1994 antlaşma sınırı (Akabe Körfezi-Ölü Deniz; Ürdün-Yarmuk nehir ortası) 1949 ateşkes hattının yerine geçer; 26.10.1994 imza, 10.11.1994 yürürlük; 1949 hattından yerel sapma.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "Abraham Bell ve Eugene Kontorovich, Palestine, Uti Possidetis Juris, and the Borders of Israel, Arizona Law Review 58 (2016) 633-692",
+    "url": "https://arizonalawreview.org/pdf/58-3/58arizlrev633.pdf",
+    "yer": "s.671-672 (Mandat dönemi; Transjordan ayrılması)",
+    "not": "1922 Mandat m.25 ve Eylül 1922 muhtırası Transjordan'ı Filistin'den ayırdı; doğu sınırı Ürdün Nehri ve Ölü Deniz'den Kızıldeniz'e (Akabe yakını) çizgi.",
+    "okuma": "ilgili bölüm (hakemli hukuk dergisi)"
+   }
+  ]
+ },
+ {
+  "kok": "k18-israil-urdun-ordun",
+  "cift": "ISR-JOR",
+  "parca_no": 2,
+  "ref": [
+   35.5,
+   32.55
+  ],
+  "donemler": [
+   [
+    "filistin-mandasi",
+    "urdun-hasimi-krallik",
+    "1946-05-25",
+    "1948-05-14"
+   ],
+   [
+    "israil-devleti",
+    "urdun-hasimi-krallik",
+    "1949-04-03",
+    null
+   ]
+  ],
+  "sinif_not": "Parça 2 = Yarmuk üçlü sınırından (Suriye) Ürdün Nehri boyunca Beysan'ın güneyindeki Batı Şeria sınırına dek kuzey Ürdün vadisi (65 km). Bütün gerekçe ve beyanlar parça 1 (k18-israil-urdun-arava) ile aynıdır: dönem başı 1922-09-01 AY HASSASİYETİDİR (kaynak 'Eylül 1922' der); 14.05.1948-03.04.1949 YAZILMADI; 03.04.1949 Rodos ateşkesi, 26.10.1994 antlaşması (yürürlük 10.11.1994) ve ABD Bülteni No.17: Ürdün-Yarmuk kesiminde sınır 'nehrin ana akış ortası' olur ve Yarmuk-Ürdün birleşiminde 1949 hattından yerel sapma vardır (1:10M'de görünmez). Naharayim/Bakura gibi 1994'e dek İsrail denetimindeki yerel enklavlar ve nehir yatağı değişimleri ölçek beyanıdır. Parça 2'nin güney ucu Batı Şeria ('Yeşil Hat') ile birleşir; o kesim (ISR-PSE) bu kayıtta YOKTUR. t=null.",
+  "kaynak": [
+   {
+    "ad": "Jordanian-Israeli General Armistice Agreement (Rodos, 03.04.1949) - Avalon Project (Yale) neşri",
+    "url": "https://avalon.law.yale.edu/20th_century/arm03.asp",
+    "yer": "m.V, m.VI(8-9), m.XII(1)",
+    "not": "Hat siyasi sınır değildir, nihai çözümü etkilemez; imzayla yürürlüğe girer.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "US Department of State, Office of the Geographer and Global Issues, Guidance Bulletin No. 17: Israel/Jordan/West Bank/Gaza Strip (01.08.1996)",
+    "url": "https://data.geodata.state.gov/guidance/DoS_Bulletin_17-Israel-Jordan-Gaza-West-Bank-1996.pdf",
+    "yer": "madde 2(b) ve Background",
+    "not": "Ürdün-Yarmuk kesimi nehir ana akış ortasıdır; 1949 ateşkes hattının yerine geçer; Yarmuk-Ürdün birleşiminde yerel sapma.",
+    "okuma": "tam"
+   },
+   {
+    "ad": "Abraham Bell ve Eugene Kontorovich, Palestine, Uti Possidetis Juris, and the Borders of Israel, Arizona Law Review 58 (2016) 633-692",
+    "url": "https://arizonalawreview.org/pdf/58-3/58arizlrev633.pdf",
+    "yer": "s.671-672",
+    "not": "Mandat dönemi doğu sınırı Ürdün Nehri; Eylül 1922 muhtırası.",
+    "okuma": "ilgili bölüm"
+   }
+  ]
+ }
+]
