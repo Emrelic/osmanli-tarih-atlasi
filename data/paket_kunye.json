@@ -718,8 +718,8 @@
     },
     {
      "yol": "data/yerlesimler_avrupa.js",
-     "sha": "8511730546832a52",
-     "bayt": 1449297
+     "sha": "f8af493fe9740da0",
+     "bayt": 1449516
     },
     {
      "yol": "data/yerlesimler_asya.js",
@@ -772,7 +772,7 @@
      "bayt": 26238
     }
    ],
-   "bayt": 1516145
+   "bayt": 1516367
   },
   {
    "paket": "data/paket_14.js",
@@ -1319,8 +1319,8 @@
     },
     {
      "yol": "data/yerlesimler_a78_avrupa.js",
-     "sha": "480493046e962db7",
-     "bayt": 227685
+     "sha": "56f96eda3991efbc",
+     "bayt": 227299
     },
     {
      "yol": "data/yerlesimler_a78_okyanusya.js",
@@ -1483,7 +1483,7 @@
      "bayt": 10147
     }
    ],
-   "bayt": 765878
+   "bayt": 766077
   },
   {
    "paket": "data/paket_25.js",
