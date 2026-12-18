@@ -1705,5 +1705,11 @@ Güneydoğuda Suriye'ye bırakılan şerit (Sevr md.27) ayrı konu. Okuma alt aj
 
 - **D-HAVVA-ABHAZYA-1218a** (koşu sonrası BOYALAR): künye `abhazya-cumhuriyeti` yazıldı, haritada boyanmıyor. Koşu 1218 indikten sonra `arac/renkler.py` BOYALAR'a: `"abhazya-cumhuriyeti": ("Abhazya Cumhuriyeti (fiilî)", "#e0a62a"),` (renk dosyada kullanılmıyor; komşularla karışması renk_olc ile ölçülecek).
 - **D-HAVVA-ABHAZYA-1218b** (aynı committe yerleşimler): Sohum'un `gurcistan-cumhuriyeti` dönemi 1993-09-27'de kesilip `abhazya-cumhuriyeti`ye geçecek; atlasta Gagra, Gudauta, Oçamçıra, Gal ve Tkvarçeli noktaları yok, koordinat ve el değiştirme günü kaynakla yazılacak (Gagra 2-3 Ekim 1992: HRW 1995). Yukarı Kodori Gürcistan'da kalır (PRIF). Değişmez 2 için `data/kronoloji_sinir_halef_1923_2000.js`e 1993-09-27 maddesi gerekir. Sonra tam koşu.
-- **D-HAVVA-ABHAZYA-1218c** (görünüm): #260 kararı gelince `js/app.js` TANINMAYAN_DEVLET listesine `"abhazya-cumhuriyeti": ["gurcistan-cumhuriyeti"]` eklenecek (dal havva-taninmayan-1218). Karşılaştırma sayfasındaki satır ancak koşudan sonra gerçek haritadan çizilebilir.
+- **D-HAVVA-ABHAZYA-1218c** (görünüm): KAPANDI 18.12: #260 kararı V1; künyeye `taninma:` yazıldı (dal havva-taninma-1218), boya gelince kendiliğinden noktalı çizilir. Karşılaştırma sayfasındaki satır ancak koşudan sonra gerçek haritadan çizilebilir.
 - **D-HAVVA-ABHAZYA-1218d** (okunmadı): TDV (403), Tagliavini Raporu (404), Princeton PESD (403).
+
+## Künye `taninma:` alanı (HAVVA, 18.12.2026, dal havva-taninma-1218)
+
+- **B-HAVVA-TANINMA-1218a** (EMRE KARARI BEKLİYOR): tanınmamış/fiilî türde olup `taninma:` yazılmayan üç künye daha var: `sirp-krajina-cumhuriyeti`, `kosova-golge-cumhuriyeti`, `anjuan-devleti`. Varsayılan: yazılmadı, düz boya kalır. Öneri: Krajina ve Anjuan eklensin; Kosova gölge devleti toprağını fiilen yönetmediği için eklenmesin. Dört tartışmalı kayıt ayrıca B-HAVVA-260-1218'de.
+- **D-HAVVA-TANINMA-1218b** (okunmadı): BM GK 169, 216, 541 ve 787 metinleri açılamadı; Biafra'yı tanıyanlar ve Taliban'ın İçkerya'yı tanıması yalnız arama özetinden. İlgili dilimlerin `ic_not`unda yazılı.
+- **D-HAVVA-TANINMA-1218c** (sonraki parça): hukukî dış sınır (V3) "iddia katmanı" olarak; başlanmadı.

@@ -1527,6 +1527,7 @@ function devletGuncelle(t) {
   // olabilir; kapı onu `?` diye yazar, `undefined` diye DEĞİL, yoksa iki ayrı
   // hâl (henüz kurulmadı / Fetret) aynı imzayı üretirdi.
   imza += "|dn:" + (typeof aktifDonem === "undefined" ? "?" : aktifDonem);
+  imza += "|tn:" + JSON.stringify(_taninmaGunde(t));   // #260: hukukî sahip değişince yeniden çiz
   imza += "|r:" + rotusImza(t);           // P84-ROTUS — rötuş kümesi değişince yeniden çiz
   _himayeGun = t;
   paylasimHatGuncelle(t);
@@ -1535,7 +1536,7 @@ function devletGuncelle(t) {
   // Kaynağa yazılan SON hâl (tâbi tonu + çakışma giderme + rötuş): d_katman yaslaması bunu taban alır.
   devletSonVeri = rotusUygula({ type: "FeatureCollection", features: cakismaGider(fs) }, t,
     function (f) { return f.properties && f.properties.id; }, "devlet");
-  taninmayanGuncelle(fs);                 // desen resmi veriden ÖNCE eklenmeli
+  taninmayanGuncelle(fs, t);                 // desen resmi veriden ÖNCE eklenmeli
   harita.getSource("devlet").setData(devletSonVeri);
   try { rotusKonturGuncelle(t); } catch (e) { /* kaynak henüz yok */ }
   // Büyük gövde önce yerleşsin: çakışmada küçük olan elenir
@@ -6250,34 +6251,35 @@ function devirLejanti(fs) {
 // rengi bulunan ilki kullanılır. İşgalden (çapraz tarama) bilerek ayrı bir biçimdir.
 // Ölçüte girip girmediği tartışmalı olanlar (Çin Cumhuriyeti 1971+, Filistin Devleti,
 // Sahra Arap D.C., Kıbrıs Türk Federe Devleti) EKLENMEDİ — BORC-DEFTERI B-HAVVA-260-1218.
-var TANINMAYAN_DEVLET = {
-  "kktc": ["kibris-cumhuriyeti"],
-  "daglik-karabag": ["azerbaycan-cumhuriyeti"],
-  "guney-osetya": ["gurcistan-cumhuriyeti"],
-  "transdinyester": ["moldova"],
-  "ickerya": ["rusya-federasyonu", "rusya"],
-  "somaliland-cumhuriyeti": ["somali-cumhuriyeti"],
-  "biafra": ["nijerya"],
-  "katanga": ["kongo-kinsasa"],
-  "rodezya-udi": ["ingiltere"],
-  "bosna-sirp-cumhuriyeti": ["bosna-hersek"],
-  "herzeg-bosna": ["bosna-hersek"]
-};
+// Liste koddan değil künyeden gelir: `devletler.js` taninma:[{durum, hukuki, f, t, kaynak}]
+// (f dahil, t hariç; şema VERI-YAPISI.md, denetim Değişmez 4t).
+var _taninmaListe = null, _taninmaResim = {};
+function _taninmaGunde(gun) {                         // { kimlik: hukukî sahip } — o gün geçerli dilimler
+  if (!_taninmaListe) {
+    _taninmaListe = [];
+    (window.DEVLETLER || []).forEach(function (d) {
+      (d && d.taninma || []).forEach(function (x) {
+        _taninmaListe.push({ id: d.id, hukuki: x.hukuki, f: gunIdx(x.f), t: x.t ? gunIdx(x.t) : Infinity });
+      });
+    });
+  }
+  var r = {};
+  _taninmaListe.forEach(function (x) { if (x.f <= gun && gun < x.t) r[x.id] = x.hukuki; });
+  return r;
+}
 
 function _taninmayanRenk(id) {
   var d = _cDevletIx()[id];
   return _DEVLET_RENK[id] || (d && d.harita && _DEVLET_RENK[d.harita]) || null;
 }
-function taninmayanGuncelle(fs) {
+function taninmayanGuncelle(fs, gun) {
   if (!harita.getLayer("taninmayan-dolgu")) return;
-  var satir = [];
+  var satir = [], gunde = _taninmaGunde(gun);
   fs.forEach(function (f) {
-    var id = f.properties.id, sahipler = TANINMAYAN_DEVLET[id];
-    if (!sahipler) return;
-    var sahip = sahipler.filter(function (x) { return _taninmayanRenk(x); })[0];
-    if (!sahip) return;                              // rengi yoksa düz boya kalır
+    var id = f.properties.id, sahip = gunde[id];
+    if (!sahip || !_taninmayanRenk(sahip)) return;   // rengi yoksa düz boya kalır
     var ad = "taninmayan-" + id, c = renkAyir(_taninmayanRenk(sahip));
-    if (!harita.hasImage(ad)) {
+    if (_taninmaResim[ad] !== sahip || !harita.hasImage(ad)) {   // hukukî sahip tarihle değişebilir
       var K = 12, veri = new Uint8Array(K * K * 4);  // iki nokta, şaşırtmalı; zemin saydam
       for (var y = 0; y < K; y++) for (var x = 0; x < K; x++) {
         var d = Math.min(Math.hypot(x - 2.5, y - 2.5), Math.hypot(x - 8.5, y - 8.5));
@@ -6285,7 +6287,9 @@ function taninmayanGuncelle(fs) {
         var i = (y * K + x) * 4;
         veri[i] = c[0]; veri[i + 1] = c[1]; veri[i + 2] = c[2]; veri[i + 3] = 255;
       }
-      harita.addImage(ad, { width: K, height: K, data: veri });
+      if (harita.hasImage(ad)) harita.updateImage(ad, { width: K, height: K, data: veri });
+      else harita.addImage(ad, { width: K, height: K, data: veri });
+      _taninmaResim[ad] = sahip;
     }
     satir.push({ id: id, renk: f.properties.renk, sahip: sahip });
   });
