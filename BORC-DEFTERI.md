@@ -1601,3 +1601,10 @@ Bulut oturumunda WebFetch/curl islamansiklopedisi.org.tr, archive.org, dergipark
 - **B-SINIR-1218-2** (MAC, 18.12.2026): el-Hüseyme (Alhucemas) kaydı adaları anlatıyor ama noktası anakaradaki şehirde ve 1673-2000 ispanya. Koordinat/kayıt ayrımı yapılmadı (petek etkisi ölçülmedi).
 - **B-SINIR-1218-3** (MAC, 18.12.2026): Tripuri Kalaçuri hanedanının bitiş yılı akademik kaynakta OKUNMADI (Britannica araca kapalı; yalnız Vikipedi: son kitabe 1212). Gece kararı: 1281'e (atlas ufku) dek Kalaçuri bırakıldı, sonrası Cabalpûr zinciri. Ngāruawāhia 1863-12-08 için kronoloji maddesi yazılmadı (çeviri borcu doğurur); Kīngitanga kronolojisinde yalnız 07-12 istila maddesi var.
 - **B-SINIR-1218-4** (MAC, 18.12.2026): 2000 post-it'leri #249-#279 haritada görülerek doğrulanmadı (yayındaki gövde koşu 1218 öncesi); koşu inince yeniden bakılacak. Envanterin D bölümündeki 490 CShapes egemenlik çelişkisi bu turda da araştırılmadı.
+
+## BORÇ — post-it #269 (HAVVA, 18.12.2026)
+
+- **B-269-1** gece kararı: Longwy çevresinde Belçika renginin Fransa'ya taşması AÇIK. Sebep Fransız tarafında nokta olmaması; Longwy (kur 1679) eklendi, etkisi sonraki koşudan sonra ÖLÇÜLECEK (koşulmadı). 1679 öncesi taşma için ortaçağ Longwy zinciri (Bar / Lüksemburg / Lorraine) araştırılmadı.
+- **B-269-2** yaslama (js/d_katman.js) çifti ikişer ele alıyor: üçlü noktanın ötesine geçen üçüncü devlet rengi kesilmiyor. d_katman'a dokunulmadı (Mac'te inceleniyor); Mac'e iletilecek.
+- **B-269-3** aynı karede iki başka kusur, incelenmedi: Virton batısından kuzeybatıya uzanan ince koyu mavi üçgen; Trier güneyinde küçük gri/mavi üçgenler.
+- **B-269-4** denetle / renk_olc / paketle / damga koşmadı (yazma makinesi); KASA kapısında ölçülecek. harita_kesit_hat.py ya da ARAC-D3BATI yeniden koşulursa arac/hat_uclu_269.py de koşulmalı.
