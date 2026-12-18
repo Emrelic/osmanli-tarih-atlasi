@@ -1317,3 +1317,21 @@ Hiçbir kartın günü kaynak çifti olmadan DEĞİŞTİRİLMEDİ; her biri kart
 | Ç-UMIT-1219-karmati-971 | 19.12 | UMIT 19 ARALIK (fatimi-ek1-karmati-kahire-onunde) | Karmatî–Fâtımî savaş günü | Erbaş, DEÜİFD LIX (2024) s.134: 1 Rebîülevvel 361 = 22 Aralık 971 (bozgun 3 Rebîülevvel = 24 Aralık; makale '4 Aralık' yazıyor, yazım hatası görünüyor) · Cengiz, İhya s.866 | kart olay 0971-01-01 (yıl varsayılanı) | ÇİFT KAYNAK VAR (Erbaş+Cengiz) — kart günü KASA/hakem onayıyla 0971-12-22'ye çekilebilir | ÖNERİ |
 
 BORÇ — ikinci kaynağı OKUNAMAYAN 11 kart (parti 3; tekrar denenmez): hin14-mysore-cocuk-raca-1799 · venedik-antlasma-girit-iskan-1211 (Wisconsin/Setton zaman aşımı, Gasparis 403) · japonya-savas-baski-muhabirleri · savas-adranos-1323 (İSAM güvenlik doğrulaması; engel aşılmadı) · Kallergis · Cremona · Curzola (Treccani yanlış kişi) · Alesia · Crécy (Cambridge paywall) · Japonya kartpostalı (kaynaklar MIT/Dower ailesi, bağımsız değil) · Ayasofya (TDV 403).
+
+## UMIT 19.12.2026 — teyit2 parti 4 (sebep-sonuç/antlaşma4): hakem bekleyen gün çelişkileri
+
+Hiçbir kartın günü kaynak çifti olmadan DEĞİŞTİRİLMEDİ; her biri kartın ic_not'unda "TEYİT2-3" notuyla beyanlı.
+
+| No | Tarih | Oturum | Konu | Kaynaklar | Çelişen iddialar | Hakemli araştırma durumu | Karar |
+|---|---|---|---|---|---|---|---|
+| Ç-UMIT-1219-ahmedpasa-1732 | 19.12 | UMIT 19 ARALIK (antlasma4-ahmed-pasa-1732) | Ahmed Paşa antlaşması günü | KMÜ EFAD 6/2 (2023) s.188 | kart 8 Ocak 1732 ↔ 10 Ocak 1732 | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-belgrad-1521 | 19.12 | UMIT 19 ARALIK (belgrad-1456-1521-yarim-kalan-hedef) | Belgrad'ın düşüşü | Deniz (2025) dn.1 | kart 29 Ağustos 1521 ↔ 30 Ağustos 1521 | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-tebriz-1603 | 19.12 | UMIT 19 ARALIK (sebep-sonuc-tebriz-1603) | Tebriz'in Safevîlerce alınışı | Küpeli, Cihannüma 1/1 (2015) s.98 ↔ Aydoğmuşoğlu | 21 Ekim 1603 ↔ 29 Ekim 1603 | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-hemedan-1730 | 19.12 | UMIT 19 ARALIK (antlasma4-hemedan-1727) | Hemedan'ın kaybı | Demlikoğlu (2014) s.285 (imza 4 Ekim 1727 uyumlu) | kart 2 Temmuz 1730 ↔ 7 Temmuz 1730; eyalet listesi farklı | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-misir-kudus-1516 | 19.12 | UMIT 19 ARALIK (mısır seferi kartı) | Selim I Kudüs ziyareti ve Kahire girişi | Mecitzade FSMVÜ tezi 2024 (Ridâniye 22 Ocak, Kahire 26 Ocak 1517) · TDV 30 · Tercanlı 28 · Yördem/Kadızâde 31 Aralık 1516 | kart Kudüs 29 Aralık, Kahire 24 Ocak | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-habesistan-1541 | 19.12 | UMIT 19 ARALIK (habeşistan kartı) | Gama çıkarması | Whiteway, Hakluyt 1902: Estêvão Massawa 10 Şubat 1541, Cristóvão iç bölge 9 Temmuz 1541 | kart olay 1541-04-10 hiçbir kaynakta yok | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-habsburg-1533 | 19.12 | UMIT 19 ARALIK (Habsburg 1533 kartı) | 1533 ilk antlaşma | Aktaş Kütükçü, DPÜSBD 74 (2022): 22 Haziran 1533, sözlü | kart sonuc.t 1533-01 (elçi kabulü) | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-dulkadir-1522 | 19.12 | UMIT 19 ARALIK (Dulkadir kartı, uyuşmaz) | Dulkadir Eyaleti kuruluşu | Solak, Türkiyat Araştırmaları Dergisi (DergiPark 165249): Ali Bey Haziran 1522'de öldü, Maraş 1523-1531 Karaman Eyaleti'ne bağlı, Dulkadir Eyaleti 1531 sonrası; Köker: Ördekli 13 Haziran 1515 | kart: 1522'de 'Maraş merkezli eyalet'; 'Artukova' üç makalede de yok | ARAŞTIRILMADI | HAKEM GEREKİR (Solak tek kaynak) |
+| Ç-UMIT-1219-bizans-1424 | 19.12 | UMIT 19 ARALIK (antlasma4-bizans-1424, ÇİFT) | Bizans 1424 hükümleri | Delilbaşı, Belleten 40/160 (1976) s.573-588 | kartta 'Silivri ve Terkos hariç' ↔ 'Misivri ve Terkos' | ÇİFT KAYNAK | kart metni düzeltilebilir |
+
+BORÇ — parti 4'te ikinci kaynağı OKUNAMAYAN 15 kart (tekrar denenmez): sened-i-ittifak-1808 (Özkul 2021 gün vermiyor) · portekiz-d-malaka-1511 · timar-sistemi-1432-1827 · antlasma4-nasuh-pasa-1612 · antlasma4-serav-1618 · rusya-petro-baltik-penceresi-1703-1721 (core.ac.uk 403) · ve parti 4-b'den 9 kart (OAPEN Anubis bot denetimi, 403/404/429; engel aşılmadı).
