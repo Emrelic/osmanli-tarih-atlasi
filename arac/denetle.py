@@ -1401,6 +1401,9 @@ BEKLENEN_BOSLUK = 0
 #    göstermek zorundayız."* Boyanmamış Nijer kavsi bir kusur değil,
 #   BEYANDIR.
 BEYAN_EDILEN_BOSLUK = {
+    # 18.12 KASA (post-it #259 noktalari): aralikta sahibi gosteren okunmus kaynak yok; borc D-KASA-LORIKAPAN-1218.
+    ("Lori", "1101-01-01", "1281-01-01"),
+    ("Kapan", "1170-01-01", "1281-01-01"),
     # ⚠️ Bu satır İLK YAZILDIĞINDA `1700-01-01 → 1893-01-01`di ve nöbetçi
     # onu ANINDA "BAYAT BEYAN" diye bildirdi: nokta oturumu `massina`
     # (1818-1862) ve `tekrur` (1862-1893) dönemlerini yazmıştı, boşluk
