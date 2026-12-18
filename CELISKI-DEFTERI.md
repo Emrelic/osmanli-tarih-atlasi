@@ -1294,3 +1294,9 @@ Not: DEĞİŞTİR kararları VERİYE UYGULANMADI: her birinde madde + ilgili yer
 | Feshâne taşınması (kart teknik-osmanli-ilk-fabrikalar-atolyeler) | HAKEM | 1833: Kabadayı, IRSH 54 (2009) + Boyacıoğlu, İTÜ tezi (2013, BOA belgeli); TDV 1839. Kabadayı 18.12'de yalnız arama özetiyle, ikisinin tam okuması önceki turda | uygulandı: kart ve m-015172 |
 | Ç-K6-T2K-3 | HAKEM (16.12 kararı) | Metinde kalan '12-21 Temmuz' 12-23 yapıldı; Guildhall şöleni 18 Temmuz | uygulandı: kart seyahat-abdulaziz-1867-ingiltere; ezilen ikinci ic_not birleştirildi |
 | Ç-K6-T2L-15, Ç-K6-DN2-1217-1, Ç-K6-T2L-28 | KAPANDI | Aynı konular Ç-K6-T2A-1 (Misivri-Terkos) ve Ç-K6-T2I-9 (Kânûn-ı Esâsî md. 35) kararlarıyla çözülmüş; kartlar düzeltilmiş | değişiklik gerekmez |
+
+## UMIT 18.12.2026 teyit2 parti 1 (antlasma10) — açık çelişki
+
+| No | Tarih | Oturum | Konu | Kaynaklar | Çelişen iddialar | Hakemli araştırma durumu | Karar |
+|---|---|---|---|---|---|---|---|
+| Ç-UMIT-1218-habsburg-1562 | 18.12 | UMIT 18 ARALIK (kart antlasma10-habsburg-baris-1562) | 1562 Osmanlı–Habsburg ahidnamesi günü | (1) TDV (kartın k1'i; hicrî 969 Ramazan, Mayıs 1562 → kartta 1562-05-05, Ramazan ilk günü varsayımı) · (2) Dumlupınar Üniv. Sosyal Bilimler Dergisi 74 (2022) s. 193-210, DOI 10.51290/dpusbe.1130657 (Jorga 2017:60-62 ve Gökbilgin 1979:143-144 atfıyla: 1 Haziran 1562) · (3) J. D. Tracy, Austrian History Yearbook 52 (2021) s. 85-101 (sekiz yıllık barış; Habsburg nihai metni Petritsch Regesten no. 385 = 2 Ağustos 1562) | atlas 1562-05-05 (hicrî varsayım) ↔ DPÜ SBD 74: 1 Haziran 1562 ↔ Habsburg metni: 2 Ağustos 1562. 1 Haziran de 969 Ramazanı içinde (yaklaşık 5 Mayıs-3 Haziran), hicrî aralıkla uyumlu. | SÜRÜYOR — üçüncü bağımsız kaynak aranacak (Gökbilgin 1979 / Schaendlinger 1983 s. 67-70 / Jorga 2017 birincil okunmadı) | HAKEM GEREKİR; atlas günü DEĞİŞMEDİ (tek kaynak) |

@@ -1716,3 +1716,16 @@ Güneydoğuda Suriye'ye bırakılan şerit (Sevr md.27) ayrı konu. Okuma alt aj
 - **D-HAVVA-TANINMA-1218c** (koşu işi): `transdinyester` gövdesi 1995 karesinde Ukrayna tarafına taşıyor, Moldova-Ukrayna sınır çizgisi içinden geçiyor (tarayıcı ekran görüntüsünde görüldü; taşma alanı ve sebebi ölçülmedi). Yerleşim noktaları ve petek incelenecek, düzeltme tam koşu ister.
 - **D-HAVVA-TANINMA-1218d** (Filistin, koşu işi): `filistin-devleti` için `taninma:` yazılmadı; 1988-2000 arası tanıyan devlet sayısı okunamadı (Quigley PDF'i güvenlik sayfası döndürdü). Ayrıca Nablus 1988-11-15'ten beri `filistin-devleti`; fiilî durum ölçütünde (Emre, 18.12) İsrail ordusu çekilene kadar `israil-devleti` kalmalı. Çekilme 11-12 Aralık 1995 (yalnız arama özeti: BM DPR Aralık 1995 kronolojisi, Palestine Studies chronology 11 Aralık, JWeekly 15 Aralık 1995); gün kaynaktan okunup kırılma ve kronoloji maddesi birlikte taşınacak. Atlasta noktası ya da dönemi eksik öteki özerk şehirler (Ramallah, Eriha, Gazze) aynı turda.
 - **D-HAVVA-TANINMA-1218e** (okunmadı): Tayvan'ı tanıyan devletlerin yıllık sayısı (Rich, ICPSR 30802; Miyake, Kwansei, PDF metni çıkmadı); BM GK 367 refworld 403, BM kütüphanesindeki tarama okundu.
+
+## UMIT 18.12.2026 — teyit2 parti 1 (antlasma10): ikinci kaynağı OKUNAMAYAN kartlar
+
+Bunlar yeniden yeniden denenmez (MACAIR 18 ARALIK-B kararı); durum "okunamadı (denendi)", "denenmedi" değil.
+
+| No | Tarih | Makine/oturum | Başlık | Ayrıntı | Bekleyen (kişi/koşul) | Durum |
+|---|---|---|---|---|---|---|
+| B-UMIT-1218-1 | 18.12 | UMIT 18 ARALIK | antlasma10-melilla-sinir-1862-1894 ikinci kaynak okunamadı | parti1-a: bağımsız kaynak bulunamadı/okunamadı (Dialnet bağlantı hatası) | açık erişimli ikinci kaynak ya da farklı dilde kaynak | açık |
+| B-UMIT-1218-2 | 18.12 | UMIT 18 ARALIK | antlasma10-mukella-himaye-1888 | Qatar Digital Library 403 | QDL/BL erişimi (Chrome ile) | açık |
+| B-UMIT-1218-3 | 18.12 | UMIT 18 ARALIK | antlasma10-rus-iran-hazar-dogusu-1869 | Iranica 403 | Iranica Chrome ile okunur | açık |
+| B-UMIT-1218-4 | 18.12 | UMIT 18 ARALIK | antlasma10-toro-1900 | OAPEN bağlantı hatası, bağımsız kaynak bulunamadı | İspanyolca/Fransızca akademik kaynak | açık |
+| B-UMIT-1218-5 | 18.12 | UMIT 18 ARALIK | antlasma10-varese-1752 | bağımsız kaynak bulunamadı | İtalyanca akademik kaynak | açık |
+| B-UMIT-1218-6 | 18.12 | UMIT 18 ARALIK | antlasma10-torino-sinir-1861 | CNIG, UNITO, core.ac.uk PDF'leri 403; AISDUE yalnız içindekiler | İtalyanca tam metin (Chrome ile) | açık |
