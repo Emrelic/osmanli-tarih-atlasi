@@ -1958,16 +1958,55 @@ def _cakisma_denetle(parcalar, govdeler=None):
     return n, km
 
 
+# M5a (MOTOR-TASARIM-1218, #246 kararı "a"): MÖ'de 100 km sınırı YALNIZ deniz şeridinde kalır
+# (`DENIZ_YARICAP_KM` her tarihte geçerli). `MOTOR_DOLGU_MO_YARICAP_KM=0` + `MOTOR_DOLGU_MO_YALNIZ_ESIK=1`:
+# MÖ'de kapanış yarıçapı kısılmaz, yalnız ince yarık eşiği (`MO_ESIK_KM2`) korunur. Bayrak yokken eski.
+MO_YALNIZ_ESIK = os.environ.get("MOTOR_DOLGU_MO_YALNIZ_ESIK") == "1"
+# M5b/M5c/M5d (MOTOR-TASARIM-1218): kapanıştan SONRA ek dolgu adımları `arac/dolgu_ek.py`de. Üçü de
+# kapalıyken modül yüklenmez, kesit sonucu BİREBİR eski.
+EK_ARA = os.environ.get("MOTOR_DOLGU_ARA_PAYLASIM") == "1"
+EK_GIRINTI = os.environ.get("MOTOR_DOLGU_GIRINTI") == "1"
+EK_ENKLAV_YOL = os.environ.get("MOTOR_DOLGU_ENKLAV_YOL") == "1"
+_EK_MOD = []
+
+
+def _ek_uygula(sonuc, govdeler, kara, kara_hazir, kw):
+    if not (EK_ARA or EK_GIRINTI or EK_ENKLAV_YOL):
+        return sonuc
+    if not _EK_MOD:
+        import dolgu_ek
+        _EK_MOD.append(dolgu_ek)
+    parcalar, rapor = sonuc
+    try:
+        parcalar = _EK_MOD[0].uygula(
+            list(parcalar), govdeler, kara, kara_hazir, rapor,
+            izgara=kw.get("izgara"), duvar=kw.get("duvar"), engel=kw.get("engel"),
+            ara=EK_ARA, girinti=EK_GIRINTI, enklav_yol=EK_ENKLAV_YOL, ufuk_km=UFUK_KM,
+            esik_km2=ESIK_KM2, sade_tol=SADE_TOL)
+    except Exception as e:              # ek adım düşerse kesit eski dolguyla kalır — adıyla sayılır
+        _hata("ek_dolgu", "-", e)
+    return parcalar, rapor
+
+
 def kesit_dolgu_cagli(tarih, govdeler, kara=None, kara_hazir=None, r_km=None, **kw):
     """`kesit_dolgu` + MÖ kısıtı (bkz. `MO_YARICAP_KM`). MS günlerinde birebir `kesit_dolgu`."""
     global ESIK_KM2
-    if not (MO_YARICAP_KM > 0 and _gk(tarih) < _gk("0001-01-01")):
-        return kesit_dolgu(govdeler, kara, kara_hazir, r_km=r_km, **kw)
+    _mo = _gk(tarih) < _gk("0001-01-01")
+    if not ((MO_YARICAP_KM > 0 or MO_YALNIZ_ESIK) and _mo):
+        return _ek_uygula(kesit_dolgu(govdeler, kara, kara_hazir, r_km=r_km, **kw),
+                          govdeler, kara, kara_hazir, kw)
     eski = ESIK_KM2
     ESIK_KM2 = MO_ESIK_KM2
     try:
-        return kesit_dolgu(govdeler, kara, kara_hazir,
-                           r_km=min(YARICAP_KM if r_km is None else r_km, MO_YARICAP_KM), **kw)
+        _r = YARICAP_KM if r_km is None else r_km
+        if MO_YARICAP_KM > 0:
+            _r = min(_r, MO_YARICAP_KM)
+        else:
+            # Eşik anahtarda YOK, yarıçap var (MÖ kayıtları zaten yarıçapla ayrılıyordu): MS eşikli eski
+            # kayıtla çakışmasın diye yarıçap 0,1 m kaydırılır (geometride etkisiz, anahtarda ayrı).
+            _r = _r - 0.0001
+        return _ek_uygula(kesit_dolgu(govdeler, kara, kara_hazir, r_km=_r, **kw),
+                          govdeler, kara, kara_hazir, kw)
     finally:
         ESIK_KM2 = eski
 
@@ -2548,6 +2587,8 @@ def anlik_yaz(dizin, araliklar, kara, cikti, tarihler, ufuk_gun, izgara_fn, duva
                 if sabit is None:
                     sabit, sabit_sahip = s, izg["sahip"]
                     np.save(os.path.join(dizin, "izgara.npy"), sabit_sahip)
+                    if izg.get("uzak") is not None:      # M5b-d: sürtünmeli mesafe (saat), isteğe bağlı
+                        np.save(os.path.join(dizin, "uzak.npy"), izg["uzak"])
                 elif s != sabit or izg["sahip"] is not sabit_sahip:
                     raise RuntimeError("ızgara kesitten kesite değişiyor (%s) — görüntü bunu taşımaz" % a)
                 kim = izg["kim"]
@@ -2612,6 +2653,11 @@ def _anlik_baglam(dizin, meta, sahip):
     import pickle
     kf = open(os.path.join(dizin, "kesit.pkl"), "rb")
     durum = {"kim": None, "duvar": {}}
+    _uy = os.path.join(dizin, "uzak.npy")
+    uzak = None
+    if os.path.exists(_uy) and (EK_ARA or EK_GIRINTI or EK_ENKLAV_YOL):
+        import numpy as np
+        uzak = np.load(_uy, mmap_mode="r")
 
     def _baglam(n, a):
         while True:
@@ -2633,6 +2679,8 @@ def _anlik_baglam(dizin, meta, sahip):
             x0, y0, ad, goz = meta["sabit"]
             izg = {"sahip": sahip, "x0": x0, "y0": y0, "adim": ad, "kim": durum["kim"],
                    "grid_oz": goz, "devlet_oz": ip[-1]}
+            if uzak is not None:
+                izg["uzak"] = uzak
         return izg, (durum["duvar"][di] if di is not None else None), en
     return kf, _baglam
 

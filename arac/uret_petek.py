@@ -2223,6 +2223,7 @@ _YR_UZAK_AGAC = _YR_IZGARA_AGAC = None
 _YR_BANT_UZAK = {}
 _BTB = []                           # boş toprak bölüşümü ayarı — [pay_km, esik_km]
 _YR_SAHIP = None                    # ny×nx int32, Dijkstra sahibi (−1: karar yok)
+_DG_UZAK_SAAT = None                # M5b-d: ny×nx float32, en yakın yerleşime sürtünmeli saat (bayrakla)
 _YR_KARAR = None                    # ny×nx bool, ızgaranın karar verdiği hücre
 _YR_KORUMA = []                     # bütçe kesimi tohumun kendi yerini kesseydi → korunan adlar
 if MOTOR_YURUYUS:
@@ -2573,6 +2574,11 @@ if MOTOR_YURUYUS:
               f" · kontur parçaları "
               f"{', '.join(str(len(_YR_BANT_UZAK[b][0])) for b in sorted(_YR_BANT_UZAK))}"
               f" · {time.time() - _bt:.1f} sn")
+    # M5b-d (MOTOR-TASARIM-1218): ek dolgu bayraklarından biri açıksa mesafe alanı SAAT olarak saklanır
+    # (`_dg_izgara` dolguya verir). Kapalıyken None — bellek ve çıktı eski.
+    if any(os.environ.get(_k) == "1" for _k in (
+            "MOTOR_DOLGU_ARA_PAYLASIM", "MOTOR_DOLGU_GIRINTI", "MOTOR_DOLGU_ENKLAV_YOL")):
+        _DG_UZAK_SAAT = (_yr_u / NEHIR_KM_SAAT).astype(_np.float32)
     del _yr_u, _yr_F, _yr_pF, _yr_Kf, _yr_R, _yr_U
     if _YR_ESIK is not None:
         del _yr_F_ham
@@ -8041,6 +8047,88 @@ if MOTOR_YURUYUS and _YR_SAHIP is not None:
           f"ortalama erişilen tohum {sum(len(v) for v in _YR_PUAN_SAAT.values()) / max(1, len(_YR_PUAN_SAAT)):.1f} · "
           f"{time.time() - _t_yp:,.0f} sn")
 
+# ═══ MOTOR-SINIR-KISIT-1015 yaka kurulumu — İŞLEV (MOTOR-TASARIM-1218 M3) ═══
+# A'nın kısıt hattı ve (M3b, `MOTOR_DOLGU_DUVAR_A=1`) dolgu duvarı AYNI yakayı buradan alır.
+# Bayraklar kapalıyken işlem sırası 1015'teki satır içi kodla BİREBİR aynıdır.
+# M3a `MOTOR_SK_UC_KARARSIZ=1`: tek yanlı tampon hattın AÇIK UCUNUN ötesine dolanıyordu (ölçüldü,
+# d1923-de-at: Bodensee'de biten hat Friedrichshafen'i — Alman kıyısı — Avusturya yakasına koyuyordu).
+# Çare "en yakın hat noktası": hat 1 km'de bir örneklenir, örneklerin Voronoi'sinde hücresi bir UÇ
+# noktaya ait olan yer (en yakın hat noktası uç) bu hat için KARARSIZDIR: yakaya da kuyruğa da girmez,
+# "ortak"a girer (kesilmez, verilmez; komşu hat ya da petek karar verir).
+SK_UC_KARARSIZ = os.environ.get("MOTOR_SK_UC_KARARSIZ") == "1"
+SK_UC_ORNEK_KM = 1.0
+
+
+def _sk_uc_bolgesi(parcalar_km, yaricap_km):
+    """km uzayındaki hat parçaları için: en yakın hat noktası bir UÇ olan bölge (yarıçapla sınırlı)."""
+    pts, uc = [], []
+    gor = set()
+    uclar = set()
+    for ln in parcalar_km:
+        cs = list(ln.coords)
+        uclar.add((round(cs[0][0], 3), round(cs[0][1], 3)))
+        uclar.add((round(cs[-1][0], 3), round(cs[-1][1], 3)))
+    for ln in parcalar_km:
+        for xy in shapely.segmentize(ln, SK_UC_ORNEK_KM).coords:
+            r = (round(xy[0], 3), round(xy[1], 3))
+            if r in gor:
+                continue
+            gor.add(r)
+            pts.append(Point(r))
+            uc.append(r in uclar)
+    if not any(uc):
+        return Polygon()
+    kutu = MultiPoint(pts).envelope.buffer(yaricap_km + 10.0)
+    vor = shapely.voronoi_polygons(MultiPoint(pts), extend_to=kutu)
+    agac = STRtree(pts)
+    hucre = [h for h in vor.geoms if uc[int(agac.nearest(h.representative_point()))]]
+    if not hucre:
+        return Polygon()
+    disk = unary_union([pts[i].buffer(yaricap_km) for i in range(len(pts)) if uc[i]])
+    return temiz(unary_union(hucre).intersection(disk))
+
+
+def _sk_yaka_kur(skp, M, Mi, km, kuyruk_km, uc_kararsiz=None):
+    """Hat parçaları (derece) → (sol yaka, sağ yaka, ortak, sol kuyruk, sağ kuyruk), derece uzayında."""
+    from shapely.affinity import affine_transform as _aff
+    if uc_kararsiz is None:
+        uc_kararsiz = SK_UC_KARARSIZ
+
+    def _sk_tampon(w):
+        return temiz(unary_union([temiz(_aff(LineString(p), M).buffer(w, single_sided=True))
+                                  for p in skp]))
+    # ÇOK ÖLÇEKLİ YAKA: iki koridorun çakıştığı yer (dönemeç / menderes) önce DAR
+    # tamponla çözülür — hatta yakın nokta yakasını en yakın parçadan alır; yalnız
+    # en dar ölçekte bile iki yana düşen yer "ortak" kalır. Tek ölçek (80 km)
+    # Cenevre/Basel gibi sıkı kıvrımlarda hattın kendisini de ortak sayıyordu
+    # (ölçüldü: Alp kutusu ikinci sürüm, kalan 6 birimin 4'ü).
+    _SOL, _SAG = Polygon(), Polygon()
+    for _w in [w for w in (2.0, 5.0, 10.0, 25.0, 50.0) if w < km] + [km]:
+        _l, _r = _sk_tampon(_w), _sk_tampon(-_w)
+        _o = _l.intersection(_r)
+        _SOL = temiz(unary_union([_SOL, _l.difference(_o).difference(_SAG)]))
+        _SAG = temiz(unary_union([_SAG, _r.difference(_o).difference(_SOL)]))
+    _ort = temiz(unary_union([_l, _r]).difference(unary_union([_SOL, _SAG])))
+    if uc_kararsiz:
+        _uc = _sk_uc_bolgesi([_aff(LineString(p), M) for p in skp], kuyruk_km)
+        if not _uc.is_empty:
+            _SOL = temiz(_SOL.difference(_uc))
+            _SAG = temiz(_SAG.difference(_uc))
+            _ort = temiz(unary_union([_ort, _uc.intersection(_sk_tampon(km).union(_sk_tampon(-km)))]))
+    _sold, _sagd = temiz(_aff(_SOL, Mi)), temiz(_aff(_SAG, Mi))
+    # KUYRUK ZARFI: koridorun ÖTESİ, yine hattın o yakasında (düz uçlu tek yanlı
+    # tampon ⇒ hattın UCUNUN ötesine dolanmaz — birim sınavı S1/S2 bunu yakaladı).
+    _SOLb, _SAGb = _sk_tampon(kuyruk_km), _sk_tampon(-kuyruk_km)
+    _ortb = _SOLb.intersection(_SAGb)
+    _icb = temiz(unary_union([_SOL, _SAG, _ort, _ortb]))
+    if uc_kararsiz and not _uc.is_empty:
+        _icb = temiz(unary_union([_icb, _uc]))
+    _kys = temiz(_aff(_SOLb.difference(_icb), Mi))
+    _kyg = temiz(_aff(_SAGb.difference(_icb), Mi))
+    _ortd = temiz(_aff(_ort, Mi))
+    return _sold, _sagd, _ortd, _kys, _kyg
+
+
 # ═══ 🆕 MOTOR-SINIR-KISIT-1015 — hatların hazırlanması (bayrak kapalıyken BOŞ) ═══
 # Her hat için: yerel eşit-uzaklık izdüşümü (denetle.py `_d8_izdusum` ile AYNI),
 # hattın iki yanında SINIR_KISIT_KM genişliğinde tek yanlı koridor (sol = +W,
@@ -8110,31 +8198,9 @@ if SINIR_KISIT:
         #    `unary_union` TopologyException verdi) ⇒ her tampon `temiz`den geçer, ve yine de
         #    düşerse HAT ATLANIR, ADIYLA sayılır — 7-8 saatlik koşu bir hat yüzünden ölmez.
         try:
-            def _sk_tampon(w):
-                return temiz(unary_union([temiz(_sk_aff(LineString(p), _M).buffer(w, single_sided=True))
-                                          for p in _skp]))
             _cz = _sk_aff(MultiLineString(_skp) if len(_skp) > 1 else LineString(_skp[0]), _M)
-            # ÇOK ÖLÇEKLİ YAKA: iki koridorun çakıştığı yer (dönemeç / menderes) önce DAR
-            # tamponla çözülür — hatta yakın nokta yakasını en yakın parçadan alır; yalnız
-            # en dar ölçekte bile iki yana düşen yer "ortak" kalır. Tek ölçek (80 km)
-            # Cenevre/Basel gibi sıkı kıvrımlarda hattın kendisini de ortak sayıyordu
-            # (ölçüldü: Alp kutusu ikinci sürüm, kalan 6 birimin 4'ü).
-            _SOL, _SAG = Polygon(), Polygon()
-            for _w in [w for w in (2.0, 5.0, 10.0, 25.0, 50.0) if w < SINIR_KISIT_KM] + [SINIR_KISIT_KM]:
-                _l, _r = _sk_tampon(_w), _sk_tampon(-_w)
-                _o = _l.intersection(_r)
-                _SOL = temiz(unary_union([_SOL, _l.difference(_o).difference(_SAG)]))
-                _SAG = temiz(unary_union([_SAG, _r.difference(_o).difference(_SOL)]))
-            _ort = temiz(unary_union([_l, _r]).difference(unary_union([_SOL, _SAG])))
-            _sold, _sagd = temiz(_sk_aff(_SOL, _Mi)), temiz(_sk_aff(_SAG, _Mi))
-            # KUYRUK ZARFI: koridorun ÖTESİ, yine hattın o yakasında (düz uçlu tek yanlı
-            # tampon ⇒ hattın UCUNUN ötesine dolanmaz — birim sınavı S1/S2 bunu yakaladı).
-            _SOLb, _SAGb = _sk_tampon(SINIR_KISIT_KUYRUK_KM), _sk_tampon(-SINIR_KISIT_KUYRUK_KM)
-            _ortb = _SOLb.intersection(_SAGb)
-            _icb = temiz(unary_union([_SOL, _SAG, _ort, _ortb]))
-            _kys = temiz(_sk_aff(_SOLb.difference(_icb), _Mi))
-            _kyg = temiz(_sk_aff(_SAGb.difference(_icb), _Mi))
-            _ortd = temiz(_sk_aff(_ort, _Mi))
+            _sold, _sagd, _ortd, _kys, _kyg = _sk_yaka_kur(_skp, _M, _Mi, SINIR_KISIT_KM,
+                                                           SINIR_KISIT_KUYRUK_KM)
         except Exception as _ske:
             _sk_atla["geometri hatası"] = _sk_atla.get("geometri hatası", 0) + 1
             print(f"  ⚠️ SINIR-KISIT: {_skr['id']} UYGULANMADI — koridor kurulamadı "
@@ -8311,6 +8377,11 @@ def _sk_hata_yaz(did, a, L, adim, e):
                     f"{type(e).__name__} {str(e)[:160]}")
 
 
+# M4 (MOTOR-TASARIM-1218, #236 Cenevre): hatta değmeyen ve kesilen parçaya dokunmayan karşı yaka
+# adaları da kesilir/eklenir. Tohumlu parça (karşı yakada o devlete yazılı nokta) korunur.
+SK_KOPUK_KES = os.environ.get("MOTOR_SK_KOPUK_KES") == "1"
+
+
 def _sk_degiyor(L, c):
     """Parça hatta ≥ ~2 km boyunca değiyor mu (nokta teması ve eksklav SAYILMAZ)."""
     return _sk_onarli("intersection", _sk_aff(c, L["M"]), L["degme"]).area >= SINIR_KISIT_DEGME_KM2
@@ -8374,7 +8445,10 @@ def _sk_pay(L, X, Y, a, kim, pe):
     _dlo = 400.0 / (111.32 * max(0.15, math.cos(math.radians(min(89.0, max(abs(y0), abs(y1)) + _dla)))))
     js = [int(q) for q in _TUM_AGAC.query(box(x0 - _dlo, y0 - _dla, x1 + _dlo, y1 + _dla))
           if kim.get(int(q)) == X]
-    hucre = [pe[j] for j in js if pe[j] is not None and not pe[j].is_empty and pe[j].intersects(T)]
+    _TK = T
+    if SK_KOPUK_KES:      # M4: kuyruktaki kopuk ada da ancak hücresi alınırsa eklenebilir (`_sk_ic` keser)
+        _TK = _sk_birlesim([T, _sk_kis(L["kuyruk"][Y], bol)])
+    hucre = [pe[j] for j in js if pe[j] is not None and not pe[j].is_empty and pe[j].intersects(_TK)]
     if not hucre:
         return T, Polygon()
     U = _sk_birlesim(hucre)
@@ -8385,15 +8459,20 @@ def _sk_pay(L, X, Y, a, kim, pe):
         U = poligonal(_sk_onarli("intersection", U, _pb)) if _pb is not None else Polygon()
     if U.is_empty:
         return T, Polygon()
-    pp = [c for c in _sk_parcalar(_sk_onarli("intersection", U, T)) if _sk_degiyor(L, c)]
-    if not pp:
-        return T, Polygon()
-    PPb = _sk_birlesim(pp).buffer(1e-7)
     Xk = set(js)
+    # M4 (MOTOR_SK_KOPUK_KES): karşı yakada (koridor + kuyruk) kalan, X'in kendi noktasını taşımayan
+    # HER parça değme şartı aranmadan Y'ye geçer; `_sk_ic` aynı ölçütle keser (simetri).
+    pp = [c for c in _sk_parcalar(_sk_onarli("intersection", U, T))
+          if _sk_degiyor(L, c) or (SK_KOPUK_KES and not _sk_tohumlu(c, Xk))]
+    if not pp and not SK_KOPUK_KES:
+        return T, Polygon()
+    PPb = _sk_birlesim(pp).buffer(1e-7) if pp else Polygon()
     for c in _sk_parcalar(_sk_kis(_sk_onarli("intersection", U, L["kuyruk"][Y]), bol)):
-        if c.intersects(PPb) and not _sk_tohumlu(c, Xk):
+        if (SK_KOPUK_KES or c.intersects(PPb)) and not _sk_tohumlu(c, Xk):
             pp.append(c)
             _SK_SAYAC["yetim_ekle"] += 1
+    if not pp:
+        return T, Polygon()
     return T, poligonal(temiz(_sk_birlesim(pp)))
 
 
@@ -8469,7 +8548,7 @@ def _sk_ic(did, aktif, a, g, hl):
             kes.append(P)             # komşunun eklediği pay — gövde adımı düşse de kesilir
         try:
             for c in _sk_parcalar(_sk_onarli("intersection", g, T)):
-                if _sk_degiyor(L, c):
+                if _sk_degiyor(L, c) or (SK_KOPUK_KES and not _sk_tohumlu(c, aks)):
                     kes.append(c)
             kuy.append(_sk_kis(L["kuyruk"][K], _sk_bolge(L, a)))
         except Exception as _e:
@@ -8479,14 +8558,14 @@ def _sk_ic(did, aktif, a, g, hl):
             if j in aks and T.contains(noktalar[j]):
                 _SK_CELISKI.setdefault(L["id"], set()).add(YERLER[j]["ad"])
     g1 = g
-    if kes:
+    if kes or (SK_KOPUK_KES and kuy):
         _once = g
-        g1 = _sk_fark(g, kes, did, a, "kes")
+        g1 = _sk_fark(g, kes, did, a, "kes") if kes else g
         try:
-            KESb = _sk_birlesim(kes).buffer(1e-7)
+            KESb = _sk_birlesim(kes).buffer(1e-7) if kes else Polygon()
             KUY = _sk_birlesim(kuy) if kuy else Polygon()
             yetim = [c for c in _sk_parcalar(_sk_onarli("intersection", g1, KUY))
-                     if c.intersects(KESb) and not _sk_tohumlu(c, aks)]
+                     if (SK_KOPUK_KES or c.intersects(KESb)) and not _sk_tohumlu(c, aks)]
         except Exception as _e:
             _sk_hata_yaz(did, a, None, "yetim kuyruk", _e)
             yetim = []
@@ -10518,6 +10597,9 @@ if _BANT_HAM and len(_BANT_HAM) > 1 and _bant_kayit:
 # `MOTOR_SINIR_KISIT=1` değilse hat verisi yüklenmez ⇒ duvar YOK (ve log söyler).
 # ═══════════════════════════════════════════════════════════════════════════
 _DG_DUVAR_KM = 250.0        # dolgu yarıçapı ≤201,6 km (10 gün) ⇒ 250 km karşı-yaka tamponu yeter
+# M3b (MOTOR-TASARIM-1218): duvar A'nın yakasından (`_sk_yaka_kur`). NOT: duvar A sürecinde kurulup
+# anlık görüntüye yazılır ⇒ bu bayrak değişince Ⓑ görüntüsü (A'nın sonu) yeniden yazılmalı.
+DG_DUVAR_A = os.environ.get("MOTOR_DOLGU_DUVAR_A") == "1"
 _DG_HATLAR = None
 _DG_DUVAR_EZBER = {}
 _DG_GRID_OZ = None
@@ -10575,11 +10657,18 @@ def _dg_duvar_hazirla():
         _M = [_ka, 0, 0, 111.32, -_lon0 * _ka, -_lat0 * 111.32]
         _Mi = [1 / _M[0], 0, 0, 1 / _M[3], -_M[4] / _M[0], -_M[5] / _M[3]]
         try:
-            def _tp(w):
-                return temiz(unary_union([temiz(_sk_aff(LineString(q), _M).buffer(w, single_sided=True))
-                                          for q in _p]))
-            _sy = temiz(_sk_aff(_tp(_DG_DUVAR_KM), _Mi))       # hattın SOL yakası (sol_taraf'ın)
-            _gy = temiz(_sk_aff(_tp(-_DG_DUVAR_KM), _Mi))      # hattın SAĞ yakası
+            if DG_DUVAR_A:
+                # M3b: A'nın çok ölçekli yakası + kuyruk zarfı (250 km), menderes/uç "ortak"ı iki yana
+                # da yazılmaz ⇒ dolgu deliği yok. Hattın SOL yakası = sol yaka ∪ sol kuyruk.
+                _a1, _a2, _a3, _a4, _a5 = _sk_yaka_kur(_p, _M, _Mi, SINIR_KISIT_KM, _DG_DUVAR_KM)
+                _sy = temiz(unary_union([_a1, _a4]))
+                _gy = temiz(unary_union([_a2, _a5]))
+            else:
+                def _tp(w):
+                    return temiz(unary_union([temiz(_sk_aff(LineString(q), _M).buffer(w, single_sided=True))
+                                              for q in _p]))
+                _sy = temiz(_sk_aff(_tp(_DG_DUVAR_KM), _Mi))       # hattın SOL yakası (sol_taraf'ın)
+                _gy = temiz(_sk_aff(_tp(-_DG_DUVAR_KM), _Mi))      # hattın SAĞ yakası
         except Exception as _e:
             _atla["geometri hatası"] = _atla.get("geometri hatası", 0) + 1
             print(f"  ⚠️ DOLGU DUVARI: {r.get('id')} KURULAMADI ({type(_e).__name__}: {str(_e)[:80]})")
@@ -10631,8 +10720,14 @@ def _dg_izgara(a):
     for j in sorted(kim):
         gr.setdefault(kim[j], []).append(j)
     d_oz = {d: _hl.sha1(repr(js).encode()).hexdigest()[:12] for d, js in gr.items()}
-    return {"sahip": _YR_SAHIP, "x0": _kvx0, "y0": _kvy0, "adim": KV_ADIM, "kim": kim,
-            "grid_oz": _DG_GRID_OZ, "devlet_oz": d_oz}
+    v = {"sahip": _YR_SAHIP, "x0": _kvx0, "y0": _kvy0, "adim": KV_ADIM, "kim": kim,
+         "grid_oz": _DG_GRID_OZ, "devlet_oz": d_oz}
+    # M5b-d (MOTOR-TASARIM-1218): sürtünmeli EN YAKIN yerleşime mesafe, SAAT (float32). `_YR_SAHIP`
+    # sınırsız çok kaynaklı Dijkstra'nın sahibidir; mesafe alanı aynı koşudan (`_yr_u`, km-eşdeğeri).
+    # İkinci (80 sa) Dijkstra GEREKMEZ. Yalnız ek dolgu bayraklarından biri açıkken verilir.
+    if _DG_UZAK_SAAT is not None:
+        v["uzak"] = _DG_UZAK_SAAT
+    return v
 
 
 def _dg_engel(a):
