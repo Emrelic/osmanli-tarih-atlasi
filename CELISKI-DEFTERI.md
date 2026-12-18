@@ -1187,3 +1187,23 @@ Not: DEĞİŞTİR kararları VERİYE UYGULANMADI: her birinde madde + ilgili yer
 | Ç-UMIT-GUN-1933-01-01 | 17.12 | UMIT 17 ARALIK | Özerk anayasa iptal edildi (yalnız yıl) / Nâdir Şah öldürüldü, oğlu Zâhir Şah tahta çıktı  | atlas 1933-01-01 / kaynak Managua: 1933-01-02: Gün bulundu: ABD deniz piyadelerinin çekilişi 2.1.1933. Tek kaynak. Cimma 1932/1933 (Gemeda; muse doğrulama duvarı, okunmadı). | HAKEM GEREKİR (atlas günü değişmedi) | açık |
 | Ç-UMIT-GUN-1958-01-01 | 17.12 | UMIT 17 ARALIK | Üye topraklar özerk cumhuriyet olunca federasyon dağıldı (yıl) / Ifni İspanyol eyaleti old | atlas 1958-01-01 / kaynak 1958-11-28: Gün bulundu: Kongo Cumhuriyeti 28.11.1958de ilan edildi. Federasyonun hukuki tasfiye günü ayrıca aranmadı. Tek kaynak. | HAKEM GEREKİR (atlas günü değişmedi) | açık |
 | Ç-UMIT-GUN-1961-01-01 | 17.12 | UMIT 17 ARALIK | Ocak 1961'de Ruanda'da Belçika yetkililerinin örtülü onayıyla yapılan darbe Tutsi monarşis | atlas 1961-01-01 / kaynak 1961-06-01: Gün bulundu: Kuzey Kamerun 1.6.1961de Nijeryaya katıldı (BM Kararı 1608). Çift teyit. | HAKEM GEREKİR (atlas günü değişmedi) | açık |
+
+## UMIT 19.12.2026 — teyit2 parti 5 (sebep-sonuç/antlaşma): hakem bekleyen çelişkiler
+
+Hiçbir kartın günü kaynak çifti olmadan DEĞİŞTİRİLMEDİ; hepsi kartın ic_not'unda "TEYİT2-3" notuyla beyanlı.
+
+| No | Tarih | Oturum | Konu | Kaynaklar | Çelişen iddialar | Hakemli araştırma durumu | Karar |
+|---|---|---|---|---|---|---|---|
+| Ç-UMIT-1219-tinos-1715 | 19.12 | UMIT 19 ARALIK (venedik-istendil-tinos-1715) | Tinos'un teslimi | Özçelik 2025 | kart 5 Haziran ↔ 7 Haziran 1715 | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-kefe-1475 | 19.12 | UMIT 19 ARALIK (kirim-eminek-kefe-1475) | Kefe'nin teslimi ve donanma | Akbaş 2017 | kart 6 Haziran, 100 parça ↔ 9 Haziran 1475, 300 gemi ve ~70.000 asker | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-gelibolu-1403 | 19.12 | UMIT 19 ARALIK (gelibolu-1403) | Gelibolu antlaşması günü | Mollaoğlu, AÜ DTCF Tarih Araştırmaları 49/2 (2009): Ocak/Şubat 1403, Manuel onayı 9 Haziran (Dennis'e dayanır, bağımsızlığı sınırlı) | kart olay 1403-06-01 ve 06-15 | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-orseolo-1000 | 19.12 | UMIT 19 ARALIK (orseolo kartı) | Orseolo seferi, Rialto bayrağı | Ortalli (Hırvatça çeviri): bayrak Rialto'da 26 Mayıs 1000; unvan 'dux Veneticorum et Dalmaticorum' | kartta 'doğrudan yönetim yok' ile gerilim | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-sevr-1920 | 19.12 | UMIT 19 ARALIK (sebep-sonuc-sevr-1920) | San Remo ilk toplantısı | Umar-Yenisu, Atatürk Araştırma Merkezi Dergisi 101 (2020): Vakit'e göre 19 Nisan 1920; karar organı 'Yüksek Konsey' | kart 18-26 Nisan, 'Onlar Konseyi' | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-zeyla-1520 | 19.12 | UMIT 19 ARALIK (habesistan-zeyla) | Zeyla'nın alınışı | Özkan 2023, ESAM 4/2: Zeyla 1520'de Özdemir Paşa'since; Habeş Eyaleti Temmuz 1555 | TDV tarihiyle çelişebilir | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-aynalikavak-1779 | 19.12 | UMIT 19 ARALIK | Aynalıkavak hükümleri | Yüksel, Asya Araştırmaları 3/2: 21 Mart 1779 uyumlu; Bug-Dinyester Osmanlı'ya | kart İbrâil-Hotin-Bender, Eflak-Boğdan, Mora hükümleri kaynakta yok | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-kapitulasyon | 19.12 | UMIT 19 ARALIK | Kapitülasyon 'tek taraflı' genellemesi | Delilbaşı, Belleten 1983: 1419 sonrası ahidnameler karşılıklı | kart 'XVIII. yüzyıla kadar tek taraflı'; 1352 tarihi kaynakta yok | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-manastir-1540 | 19.12 | UMIT 19 ARALIK (ingiltere-manastirlar) | Waltham manastırının kapanışı | VCH Essex (kartın kendi kaynağı, yeniden okundu): Mart 1540 | atlas m-010973 '1541' | KAYNAK TEK | 1540'a düzeltme önerisi (KASA/hakem) |
+
+Çift teyitli (kart değişikliği gerektirmez, beyanlı): antlasma4-bukovina-1775 (Ungureanu 2025) · ingiltere-armada-1588 (Adams 1988) · antlasma4-memluk-1491 (yalnız yıl düzeyinde; Tunus elçisi Molla Arap, '15 yıl' hükmü ve 1491-05-01 günü teyitsiz).
+
+BORÇ — parti 5'te ikinci kaynağı OKUNAMAYAN 15 kart (tekrar denenmez): fatimi · danimarka ×2 (kopenhag-1658 ve bir başkası; bu turda yeni kaynak aranmadı) · topkapi · bocskai · sian · antlasma4-venedik-1503 · zuo · japonya · hb2-friedrich-silezya-notlari-1740 (aranmadı) · ziyadi · hindistan-1858 · üstünlük-1534 · çin-ahmed-1282 (parliament.uk 403) · manastir dışı. Nedenler: TDV 403, ham PDF'in metin katmanı çıkmadı, Setton zaman aşımı, bağımsız kaynak bulunamadı.

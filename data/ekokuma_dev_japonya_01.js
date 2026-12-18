@@ -149,7 +149,7 @@ window.EKOKUMA_DEVJAPONYA01 = [
     "■ TARİHÇİLER BUGÜN NE DİYOR\n" +
     "İlhakın hukukî geçerliliği ve niteliği bugün de Japonya ile Kore arasında tartışma konusudur. Bu kart o hukuk tartışmasını değil, ilhaktan önce dolaşan fikirleri anlatır.",
   kaynak:"Lionel Babicz, \"Race, Civilization, and National Security: The Meiji Intellectual Origins of the Annexation of Korea\", ICU Asian Cultural Studies 36, s. 319-329 — https://icu.repo.nii.ac.jp/record/2892/files/ACS36_15Babicz.pdf",
-  ic_not:"Tam metin okundu. Son paragraftaki 'hukukî geçerlilik tartışmalı' cümlesinin dayanağı olan apjjf/Caprio ve uluslararası hukuk yazıları OKUNMADI (apjjf 403); cümle yalnız tartışmanın varlığını söyler." },
+  ic_not:"Tam metin okundu. Son paragraftaki 'hukukî geçerlilik tartışmalı' cümlesinin dayanağı olan apjjf/Caprio ve uluslararası hukuk yazıları OKUNMADI (apjjf 403); cümle yalnız tartışmanın varlığını söyler. || 18.12 TEYİT2-3 [okunmadi]: Babicz dışında erişilebilir ikinci metin bulunamadı: Caprio (apjjf) 403, Cambridge makaleleri paywall, Ankara Üniversitesi/Peter Lang sonuçları yalnız arama özetinde (okundu sayılmadı). Kartın 1910-08-29 günü ve Babicz'in üç görüşü (stratejik, medeniyet, ırk) ikinci kaynakta doğrulanmadı. [k2: Yeni bağımsız hakemli tam metin okunamadı (Gökçe-Gökmen DTCF 2016 ve Peter Lang bölümü yalnız arama özeti)]" },
 
 // ── 8 · Bushido ────────────────────────────────────────────────────────────
 { id:"japonya-tartisma-bushido-icat", tur:"tartisma",
