@@ -1311,6 +1311,9 @@ YURUYUS_16 = os.environ.get("MOTOR_YURUYUS_16") == "1"
 #      (k0 = "kademe yazılmamış"; MÖ Sümer 21 noktasının hepsi k:0 — dışlansa
 #      MÖ haritası boşalırdı).
 MO_SINIR = os.environ.get("MOTOR_MO_SINIR", "1281-01-01")
+# M2 (MOTOR-TASARIM-1218): _yasakli_mi ve devir_kumesi okur — erken tanımlı.
+MOTOR_SAHIPSIZ_DEVIR = os.environ.get("MOTOR_SAHIPSIZ_DEVIR") == "1"
+_BILINEN_BOS = frozenset({"kabile", "devletsiz", "insansiz", "col"})
 MO_YURUYUS_GUN = float(os.environ.get("MOTOR_MO_YURUYUS_GUN", "10"))
 MO_SAAT = MO_YURUYUS_GUN * 8.0
 MERKEZ_KURALI = os.environ.get("MOTOR_TARIH_BASI_MERKEZ", "mo")
@@ -3736,7 +3739,11 @@ def _yasakli_mi(alan, sahip_ix):
         alan = alan.buffer(0)
         ic = [int(q) for q in _TUM_AGAC.query(alan) if alan.contains(noktalar[int(q)])]
     for q in ic:
-        if YERLER[q].get("kasitli_bosluk") or YERLER[q].get("bos"):
+        # M2 (MOTOR_SAHIPSIZ_DEVIR): yalnız bilinen yokluk yasaktır; veri-yok/hata noktası
+        # toprak tutmadığı için delik doldurmayı da durdurmaz. Bayrak kapalı ⇒ eski (her `bos`).
+        _b = YERLER[q].get("bos")
+        if YERLER[q].get("kasitli_bosluk") or (
+                _b and (not MOTOR_SAHIPSIZ_DEVIR or _b in _BILINEN_BOS)):
             return "kb"
     if sahip_ix is not None:
         for q in ic:
@@ -5886,6 +5893,53 @@ def _merkez_disi(g, sahne_disi=frozenset()):
 # yazılı olmasa da devredilir. Env değişkeni önbellek tuzuna girer.
 MOTOR_KUR_DEVIR = os.environ.get("MOTOR_KUR_DEVIR") == "1"
 
+# 🆕 MOTOR-TASARIM-1218 M1/M2 (Emre K1, 18 Aralık 2026): "ölü ya da sahipsiz noktanın toprağı
+# komşuya geçer (kaynaksız sahip yazılmaz)". Bayraklar kapalıyken devir kümesi BİREBİR eski.
+#  M1 MOTOR_OLU_DEVIR=1      — `bit ≤ g` olan nokta sahibi yazılı olmasa da devredilir (ölü nokta
+#     toprak tutamaz; #265'in `__BOSLUK__` hilesinin ilacı). Tasarımdaki "KUR_DEVIR koluna
+#     `kasitli_bosluk` istisnası" UYGULANMADI (ölçüldü 18.12: 49–52 henüz kurulmamış kasıtlı nokta
+#     devirden düşüp kuruluşundan ÖNCE delik tutuyordu — M1'in düzelttiği kusurun aynısı).
+#  M2 MOTOR_SAHIPSIZ_DEVIR=1 — o gün sahibi yazılı olmayan, `bos` ∈ {yok, veri-yok, hata} nokta
+#     toprak tutmaz: peteği komşuya geçer, nokta haritada sahipsiz pin olarak kalır.
+#  İkisinde de MUAF: `kasitli_bosluk` ve bilinen yokluk `bos` ∈ {kabile, devletsiz, insansiz, col}
+#  ("biliyoruz: devlet yok" — toprak boş kalır).
+MOTOR_OLU_DEVIR = os.environ.get("MOTOR_OLU_DEVIR") == "1"
+# (MOTOR_SAHIPSIZ_DEVIR ve _BILINEN_BOS dosya başındaki bayrak bloğunda: _yasakli_mi de okur)
+_DEVIR_SAYAC = {"olu": 0, "sahipsiz": 0}
+_SAHIP_ARALIK = None   # M2: nokta başına (f, t) sahiplik aralıkları (gün sayısı), bir kez kurulur
+
+
+def _devir_muaf(y):
+    """M1/M2: toprağı komşuya verilmeyecek nokta (kasıtlı ya da bilinen yokluk)."""
+    return bool(y.get("kasitli_bosluk")) or y.get("bos") in _BILINEN_BOS
+
+
+def _sahipli_n(i, n):
+    """`_sahipli(YERLER[i], g)` ile aynı soru, gün sayısıyla ve önceden kurulmuş aralıklarla."""
+    global _SAHIP_ARALIK
+    if _SAHIP_ARALIK is None:
+        _SAHIP_ARALIK = [tuple((gn(p["f"]), gn(p["t"])) for kat in ("d", "v", "s") for p in y[kat])
+                         for y in YERLER]
+    return any(f <= n < t for f, t in _SAHIP_ARALIK[i])
+
+
+def _devir_ek(g, v):
+    """M1/M2 bayraklarının devir kümesine eklediği noktalar (v'de olmayanlar)."""
+    if not (MOTOR_OLU_DEVIR or MOTOR_SAHIPSIZ_DEVIR):
+        return frozenset()
+    n = gn(g)
+    ek = set()
+    for i, y in enumerate(YERLER):
+        if i in v or _devir_muaf(y) or _sahipli_n(i, n):
+            continue
+        if MOTOR_OLU_DEVIR and y.get("bit") and gn(y["bit"]) <= n:
+            ek.add(i)
+            _DEVIR_SAYAC["olu"] += 1
+        elif MOTOR_SAHIPSIZ_DEVIR and y.get("bos") in (None, "", "veri-yok", "hata"):
+            ek.add(i)
+            _DEVIR_SAYAC["sahipsiz"] += 1
+    return frozenset(ek)
+
 
 def devir_kumesi(g):
     """g tarihinde SAHNEDE OLMAYAN ve peteği devredilecek yerleşimler:
@@ -5907,6 +5961,7 @@ def devir_kumesi(g):
             or (((y.get("kur") and gn(y["kur"]) > gn(g)) or (y.get("bit") and gn(y["bit"]) <= gn(g)))
                 and _sahipli(y, g))))
     v = yazili | _kusatilmis(g)
+    v = v | _devir_ek(g, v)                 # M1/M2 — bayraklar kapalıyken boş küme
     # 🏺 MO-MOTOR-1020: MÖ sahnesi + tarih başı merkez kuralı (varsayılanda CE günlerinde
     #    ikisi de boş küme ⇒ CE devir kümesi BİREBİR aynı).
     if _mo_gunu(g):
