@@ -1,22 +1,23 @@
-# HAVVA raporu — 17.12 21:20 — HAVVA 17 ARALIK koordinatörü [76d591]
+# HAVVA raporu — 18.12 11:25 — HAVVA 18 ARALIK [06de08] (açılış 18.12)
 
 ## Yapılan (dal + commit)
-- Devralındı. [881aef] işi bitti (süreç/ajan/itilmemiş commit yok); emekli edilebilir. havva-teyit-1215 ve hizli-yol-ac-havva-1216 yamaları main'de.
-- havva-hakem3 / P6 içeriği havva-p12ustu-1217 ile main'de: yeniden tabanlama gerekmiyor. havva-cev4 KASA kapısından geçti.
-- B-HAVVA-1215-14 (1949 iki maddenin Türkçe d: iç notu): main'deki metinde not yok (çeviriler ölçülmedi).
-
-- 21:45: Kore 2 kart teyit (uyuşur, tek kaynak); worktree-havva-teyit-1217-gece @b266af3d8 itildi, KASA'ya bildirildi. Kart teyidi GENEL 21:20 gereği UMIT'te; kalan 16 dosyaya HAVVA devam etmiyor.
-- Sıradaki: sahipsiz post-it'ler (yeni oturum + /postit; Emre açacak), sonra 99 devletsiz madde.
+- HAVVA 17 ARALIK [76d591] oturumundan devralındı (cevap verdi; süren süreç/ajan yok).
+- KASA kapısında bekleyen: origin/worktree-havva-ortak-akil-1218 @d29f174a7 (T1, T4, K6) · origin/worktree-agent-a176bbc60eeb36bfe @bbf9b941f (#229, veri). İkisinin de itildiği ölçüldü.
+- 47 post-it arşivlendi (önceki oturumun beyanı; toplu doğrulama T7 koşudan sonra).
 
 ## Yapılmakta / yarım
-- post-it #226 (MÖ İtalya'nın Roma boyanması): sahip [c1cb06], dal postit-226, henüz commit yok; bitiş koşulu dal itilip KASA'ya bildirilmesi.
-- havva-kartnot-1217: 227 metin parçasının 220'si main'de, 7'si farklı (incelenmedi; dal main ile çatışıyor).
+- Devletsiz madde: 45 kaldı (olaylar 19, kronoloji_cok 18, kronoloji_tek 8; node arac/devletsiz_olc.js çıkış 1, main'in 1 commit gerisindeki ağaçta). Sahip: bu oturum. Bitiş: çıkış 0 ya da kalanların gerekçesi borçta.
+- #260: veri dalı main'de; fiilî/tanınmayan devlet gösterimi (js/app.js) uygulanmadı. Yaslama (D) işiyle aynı dosya olabilir: Mac ile sıra gerekir.
+- #239 #245 #249: işlenmedi; T1/D işine bağlı.
 
 ## Yapılacak
-- B-HAVVA-1215-13 teyit turu (kalan 16 dosya) ve hızlı yol örneklemi: UMIT'e devredildi sayılır (GENEL 21:20).
+- T7 koşu sonrası toplu doğrulama. M main'e girince #265 BOŞLUK dönemleri geri alınacak.
+- Sahipsiz: T4'teki 113 eksik hat çifti (önceki oturumun sayısı), fas künyesi.
 
 ## Emre'den beklenen
-- Project MUSE doğrulama kutusu (açık sekme), Brill/MUSE/OUP girişi; Chrome tarayıcı seçimi (Windows/macOS); [881aef] arşivi.
+- Eski HAVVA pencerelerini kapatmak (arşiv aracı bu oturumda yok): HAVVA 14, 16, 17 ARALIK; #239, #245, #247, #260 post-it.
+- ek-okuma-alman-1214: commit'siz veri-kaynak/geoboundaries-adm0 (silinmedi).
 
 ## Ölçülemeyen
-- Haftalık kullanım (get_usage yok); oturum adı/arşiv araçları yok. ek-okuma-alman-1214'te 34 MB commit'siz geoboundaries-adm0 (bırakıldı); C:\atlas'taki KOSU38 txt'nin yedeği origin'de.
+- Haftalık kullanım, oturum arşivi ve Remote Control durumu (araçlar terminal oturumunda yok; süreç --remote-control ile açıldı).
+- borc-dagitici-1217: 1 itilmemiş borç satırı (D-HAVVA-DAGITICI-1217); gece betikle dağıtım yapıldığı için bayat görünüyor, itilmedi.
