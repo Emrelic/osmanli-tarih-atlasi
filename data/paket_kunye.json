@@ -165,8 +165,8 @@
    "kaynak": [
     {
      "yol": "data/devirler.js",
-     "sha": "da64294b5d3ef938",
-     "bayt": 232473
+     "sha": "726a11e6c557c80f",
+     "bayt": 233145
     },
     {
      "yol": "data/devletler.js",
@@ -174,7 +174,7 @@
      "bayt": 6761909
     }
    ],
-   "bayt": 5992239
+   "bayt": 5992911
   },
   {
    "paket": "data/paket_06.js",

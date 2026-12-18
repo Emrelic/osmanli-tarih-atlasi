@@ -127,7 +127,7 @@ def main():
                 r = gv._parca(1, p)
                 if r is None:
                     continue
-                k = r[0]
+                k = r   # _parca artık kutuyu (x0,y0,x1,y1) doğrudan döndürür (denetle: tepe bellek düzeltmesi)
                 if k[2] < x0 or k[0] > x1 or k[3] < y0 or k[1] > y1:
                     continue
                 g = gv._geo(1, p)
