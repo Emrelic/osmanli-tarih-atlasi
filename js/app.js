@@ -1448,7 +1448,6 @@ function etiketAdiTarihte(hid, fallback, t) {
   // "Kutsal Roma / Almanya"dır. Kutsal Roma 6 Ağustos 1806'da ilga edildi: o günden
   // sonra etikete yalnız "Almanya" yazılır.
   if (hid === "almanya" && t >= gunIdx("1806-08-06")) return "Almanya";
-  if (!_ETIKET_TARIHLI[hid]) return fallback;
   if (!_KUNYE_DNM) {
     _KUNYE_DNM = {};
     (window.DEVLETLER || []).forEach(function (d) {
@@ -1463,6 +1462,14 @@ function etiketAdiTarihte(hid, fallback, t) {
   }
   var L = _KUNYE_DNM[hid];
   if (!L) return fallback;
+  if (!_ETIKET_TARIHLI[hid]) {
+    // K6 (ortak akıl 18.12; #266 #275 #276): ortak boya anahtarında o gün YALNIZ BİR künye
+    // yaşıyorsa ve o anahtarın kendi künyesi değil bir ardılsa, ardılın adı yazılır
+    // (2000'de "Polonya (II. Cumhuriyet)" yerine III. Cumhuriyet). Aynı gün birden çok künye
+    // yaşıyorsa (İngiltere + sömürgeleri) eski ad kalır: hangisi olduğu gövdeden bilinmez.
+    var canli = L.filter(function (x) { return aktifAralik(x.fi, x.ti, t); });
+    return canli.length === 1 && !canli[0].oz ? canli[0].ad : fallback;
+  }
   var en = null;
   for (var i = 0; i < L.length; i++) {
     if (aktifAralik(L[i].fi, L[i].ti, t) && (!en || L[i].oz > en.oz)) en = L[i];
