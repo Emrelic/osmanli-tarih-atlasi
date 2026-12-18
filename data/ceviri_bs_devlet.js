@@ -8,6 +8,7 @@ Ceviri.ekle("bs","devlet",{
 "abdulkadir":["Država emira Abdul-Kadira", "19f46d28"],
 "abe-mutsu":["Uprava klana Abe u Mutsuu (Oku no Rokugun)", "5f45c772"],
 "abenaki":["Abenaki (Wabanaki)", "06d1be07"],
+"abhazya-cumhuriyeti":["Republika Abhazija (de facto)", "e1a89175"],
 "abhazya-krallik":["Abhaško kraljevstvo", "9830c12e"],
 "abhazya-prensligi":["Kneževina Abhazija (Šervašidze / Čačba)", "f31b35a3"],
 "abna-yemen":["Abna (sasanidsko namjesništvo Jemena)", "32f7ba40"],

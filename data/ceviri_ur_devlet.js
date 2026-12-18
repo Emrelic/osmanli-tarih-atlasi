@@ -8,6 +8,7 @@ Ceviri.ekle("ur","devlet",{
 "abdulkadir":["امیر عبدالقادر کی ریاست", "19f46d28"],
 "abe-mutsu":["آبے قبیلے کی موتسو حکومت (Oku no Rokugun)", "5f45c772"],
 "abenaki":["Abenaki (Wabanaki)", "06d1be07"],
+"abhazya-cumhuriyeti":["جمہوریہ ابخازیہ (بالفعل)", "e1a89175"],
 "abhazya-krallik":["ابخازیہ مملکت", "9830c12e"],
 "abhazya-prensligi":["ابخازیہ (Şervaşidze / Çaçba) ریاست", "f31b35a3"],
 "abna-yemen":["ابناء (ساسانی یمن کی گورنری)", "32f7ba40"],

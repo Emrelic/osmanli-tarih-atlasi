@@ -8,6 +8,7 @@ Ceviri.ekle("id","devlet",{
 "abdulkadir":["Negara Emir Abdelkader", "19f46d28"],
 "abe-mutsu":["Pemerintahan Mutsu Klan Abe (Oku no Rokugun)", "5f45c772"],
 "abenaki":["Abenaki (Wabanaki)", "06d1be07"],
+"abhazya-cumhuriyeti":["Republik Abkhazia (de facto)", "e1a89175"],
 "abhazya-krallik":["Kerajaan Abkhazia", "9830c12e"],
 "abhazya-prensligi":["Kepangeranan Abkhazia (Shervashidze / Chachba)", "f31b35a3"],
 "abna-yemen":["Abna (Gubernuran Sasaniyah Yaman)", "32f7ba40"],

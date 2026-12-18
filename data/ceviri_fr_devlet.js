@@ -8,6 +8,7 @@ Ceviri.ekle("fr","devlet",{
 "abdulkadir":["l'État de l'émir Abd el-Kader", "19f46d28"],
 "abe-mutsu":["l'administration du clan Abe à Mutsu (Oku no Rokugun)", "5f45c772"],
 "abenaki":["les Abénaquis (Wabanaki)", "06d1be07"],
+"abhazya-cumhuriyeti":["République d'Abkhazie (de facto)", "e1a89175"],
 "abhazya-krallik":["le royaume d'Abkhazie", "9830c12e"],
 "abhazya-prensligi":["la principauté d'Abkhazie (Chervachidzé / Tchatchba)", "f31b35a3"],
 "abna-yemen":["les Abnâ' (gouvernorat sassanide du Yémen)", "32f7ba40"],

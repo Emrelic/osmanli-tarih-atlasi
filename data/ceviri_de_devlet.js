@@ -8,6 +8,7 @@ Ceviri.ekle("de","devlet",{
 "abdulkadir":["Staat des Emirs Abd al-Qadir", "19f46d28"],
 "abe-mutsu":["Herrschaft des Abe-Klans in Mutsu (Oku no Rokugun)", "5f45c772"],
 "abenaki":["Abenaki (Wabanaki)", "06d1be07"],
+"abhazya-cumhuriyeti":["Republik Abchasien (de facto)", "e1a89175"],
 "abhazya-krallik":["Königreich Abchasien", "9830c12e"],
 "abhazya-prensligi":["Fürstentum Abchasien (Schervaschidse / Tschatschba)", "f31b35a3"],
 "abna-yemen":["Abnāʾ (sasanidische Statthalterschaft im Jemen)", "32f7ba40"],

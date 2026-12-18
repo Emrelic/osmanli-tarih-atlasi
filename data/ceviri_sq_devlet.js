@@ -8,6 +8,7 @@ Ceviri.ekle("sq","devlet",{
 "abdulkadir":["Shteti i Emirit Abdylkadir", "19f46d28"],
 "abe-mutsu":["Qeverisja e klanit Abe në Mutsu (Oku no Rokugun)", "5f45c772"],
 "abenaki":["Abenaki (Wabanaki)", "06d1be07"],
+"abhazya-cumhuriyeti":["Republika e Abhazisë (de facto)", "e1a89175"],
 "abhazya-krallik":["Mbretëria e Abhazisë", "9830c12e"],
 "abhazya-prensligi":["Principata e Abhazisë (Shervashidze / Chachba)", "f31b35a3"],
 "abna-yemen":["Ebna (guvernatorati sasanid i Jemenit)", "32f7ba40"],

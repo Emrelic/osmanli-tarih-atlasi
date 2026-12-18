@@ -8,6 +8,7 @@ Ceviri.ekle("sw","devlet",{
 "abdulkadir":["Dola ya Emir Abdelkader", "19f46d28"],
 "abe-mutsu":["Utawala wa Ukoo wa Abe wa Mutsu (Oku no Rokugun)", "5f45c772"],
 "abenaki":["Abenaki (Wabanaki)", "06d1be07"],
+"abhazya-cumhuriyeti":["Jamhuri ya Abkhazia (kwa kweli)", "e1a89175"],
 "abhazya-krallik":["Ufalme wa Abkhazia", "9830c12e"],
 "abhazya-prensligi":["Utemi wa Abkhazia (Shervashidze / Chachba)", "f31b35a3"],
 "abna-yemen":["Abna (Ugavana wa Kisasani wa Yemen)", "32f7ba40"],

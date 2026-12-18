@@ -8,6 +8,7 @@ Ceviri.ekle("ku","devlet",{
 "abdulkadir":["Dewleta Mîr Ebdulqadir", "19f46d28"],
 "abe-mutsu":["Rêveberiya Mutsu ya Klana Abe (Oku no Rokugun)", "5f45c772"],
 "abenaki":["Abenaki (Wabanaki)", "06d1be07"],
+"abhazya-cumhuriyeti":["Komara Abxazyayê (de facto)", "e1a89175"],
 "abhazya-krallik":["Qraliyeta Abxazyayê", "9830c12e"],
 "abhazya-prensligi":["Prensîtiya Abxazyayê (Şervaşidze / Çaçba)", "f31b35a3"],
 "abna-yemen":["Ebna (Walîtiya Yemenê ya Sasanî)", "32f7ba40"],

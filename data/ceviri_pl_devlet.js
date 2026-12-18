@@ -8,6 +8,7 @@ Ceviri.ekle("pl","devlet",{
 "abdulkadir":["Państwo Emira Abdelkadera", "19f46d28"],
 "abe-mutsu":["Rządy rodu Abe w Mutsu (Oku no Rokugun)", "5f45c772"],
 "abenaki":["Abenakowie (Wabanaki)", "06d1be07"],
+"abhazya-cumhuriyeti":["Republika Abchazji (de facto)", "e1a89175"],
 "abhazya-krallik":["Królestwo Abchazji", "9830c12e"],
 "abhazya-prensligi":["Księstwo Abchazji (Szerwaszydze / Czaczba)", "f31b35a3"],
 "abna-yemen":["Abna (sasanidzkie namiestnictwo w Jemenie)", "32f7ba40"],

@@ -8,6 +8,7 @@ Ceviri.ekle("az","devlet",{
 "abdulkadir":["Əmir Əbdülqadir Dövləti", "19f46d28"],
 "abe-mutsu":["Abe Klanı Mutsu İdarəsi (Oku no Rokugun)", "5f45c772"],
 "abenaki":["Abenaki (Wabanaki)", "06d1be07"],
+"abhazya-cumhuriyeti":["Abxaziya Respublikası (faktiki)", "e1a89175"],
 "abhazya-krallik":["Abxaziya Krallığı", "9830c12e"],
 "abhazya-prensligi":["Abxaziya (Şervaşidze / Çaçba) Knyazlığı", "f31b35a3"],
 "abna-yemen":["Əbna (Sasani Yəmən Canişinliyi)", "32f7ba40"],

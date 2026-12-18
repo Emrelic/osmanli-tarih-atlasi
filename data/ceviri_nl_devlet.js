@@ -8,6 +8,7 @@ Ceviri.ekle("nl","devlet",{
 "abdulkadir":["Staat van Emir Abdelkader", "19f46d28"],
 "abe-mutsu":["Bestuur van de Abe-clan over Mutsu (Oku no Rokugun)", "5f45c772"],
 "abenaki":["Abenaki (Wabanaki)", "06d1be07"],
+"abhazya-cumhuriyeti":["Republiek Abchazië (de facto)", "e1a89175"],
 "abhazya-krallik":["Koninkrijk Abchazië", "9830c12e"],
 "abhazya-prensligi":["Vorstendom Abchazië (Sjervasjidze / Tsjatsjba)", "f31b35a3"],
 "abna-yemen":["Abna (Sassanidisch gouverneurschap Jemen)", "32f7ba40"],

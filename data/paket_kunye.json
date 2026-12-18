@@ -170,11 +170,11 @@
     },
     {
      "yol": "data/devletler.js",
-     "sha": "9eff50df7a2f212e",
-     "bayt": 6759068
+     "sha": "eab551da53c0a270",
+     "bayt": 6761909
     }
    ],
-   "bayt": 5990041
+   "bayt": 5992239
   },
   {
    "paket": "data/paket_06.js",
@@ -2153,7 +2153,7 @@
     },
     {
      "yol": "data/olaylar_ki117.js",
-     "sha": "a4862ee6e09b738e",
+     "sha": "9c68ef18f292b428",
      "bayt": 16102
     }
    ],

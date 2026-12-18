@@ -8,6 +8,7 @@ Ceviri.ekle("ko","devlet",{
 "abdulkadir":["아미르 압드 알카디르의 국가", "19f46d28"],
 "abe-mutsu":["아베씨의 무쓰 지배(오쿠 6군)", "5f45c772"],
 "abenaki":["아베나키족(와바나키)", "06d1be07"],
+"abhazya-cumhuriyeti":["압하지야 공화국 (사실상)", "e1a89175"],
 "abhazya-krallik":["압하지아 왕국", "9830c12e"],
 "abhazya-prensligi":["압하지아(셰르바시제 / 차치바) 공국", "f31b35a3"],
 "abna-yemen":["아브나(사산 왕조의 예멘 총독부)", "32f7ba40"],

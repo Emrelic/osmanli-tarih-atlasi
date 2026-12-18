@@ -8,6 +8,7 @@ Ceviri.ekle("ja","devlet",{
 "abdulkadir":["アミール・アブド・アルカーディルの国家", "19f46d28"],
 "abe-mutsu":["安倍氏の陸奥統治(奥六郡)", "5f45c772"],
 "abenaki":["アベナキ（Wabanaki）", "06d1be07"],
+"abhazya-cumhuriyeti":["アブハジア共和国（事実上）", "e1a89175"],
 "abhazya-krallik":["アブハジア王国", "9830c12e"],
 "abhazya-prensligi":["アブハジア(シェルヴァシゼ家 / チャチバ家)侯国", "f31b35a3"],
 "abna-yemen":["アブナー(ササン朝イエメン総督領)", "32f7ba40"],

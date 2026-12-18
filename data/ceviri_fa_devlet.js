@@ -8,6 +8,7 @@ Ceviri.ekle("fa","devlet",{
 "abdulkadir":["دولت امیر عبدالقادر", "19f46d28"],
 "abe-mutsu":["حکومت طایفهٔ آبه در موتسو (Oku no Rokugun)", "5f45c772"],
 "abenaki":["آبناکی (Wabanaki)", "06d1be07"],
+"abhazya-cumhuriyeti":["جمهوری آبخازیا (دوفاکتو)", "e1a89175"],
 "abhazya-krallik":["پادشاهی آبخازیا", "9830c12e"],
 "abhazya-prensligi":["شاهزاده‌نشین آبخازیا (شروشیدزه / چاچبا)", "f31b35a3"],
 "abna-yemen":["ابناء (فرمانداری ساسانی یمن)", "32f7ba40"],

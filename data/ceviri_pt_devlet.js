@@ -8,6 +8,7 @@ Ceviri.ekle("pt","devlet",{
 "abdulkadir":["Estado do Emir Abdelkader", "19f46d28"],
 "abe-mutsu":["Domínio do Clã Abe em Mutsu (Oku no Rokugun)", "5f45c772"],
 "abenaki":["Abenaki (Wabanaki)", "06d1be07"],
+"abhazya-cumhuriyeti":["República da Abecásia (de facto)", "e1a89175"],
 "abhazya-krallik":["Reino da Abecásia", "9830c12e"],
 "abhazya-prensligi":["Principado da Abecásia (Shervashidze / Chachba)", "f31b35a3"],
 "abna-yemen":["Abna (Governadoria Sassânida do Iémen)", "32f7ba40"],

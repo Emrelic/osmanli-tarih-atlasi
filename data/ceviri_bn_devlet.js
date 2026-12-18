@@ -8,6 +8,7 @@ Ceviri.ekle("bn","devlet",{
 "abdulkadir":["আমির আবদেলকাদের রাষ্ট্র", "19f46d28"],
 "abe-mutsu":["আবে বংশের মুৎসু শাসন (Oku no Rokugun)", "5f45c772"],
 "abenaki":["আবেনাকি (Wabanaki)", "06d1be07"],
+"abhazya-cumhuriyeti":["আবখাজিয়া প্রজাতন্ত্র (প্রকৃতপক্ষে)", "e1a89175"],
 "abhazya-krallik":["আবখাজিয়া রাজ্য", "9830c12e"],
 "abhazya-prensligi":["আবখাজিয়া (শারভাশিদ্জে / চাচবা) প্রিন্সিপ্যালিটি", "f31b35a3"],
 "abna-yemen":["আবনা (সাসানীয় ইয়েমেন গভর্নরেট)", "32f7ba40"],

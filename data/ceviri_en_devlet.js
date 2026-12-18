@@ -8,6 +8,7 @@ Ceviri.ekle("en","devlet",{
 "abdulkadir":["State of Emir Abd al-Qadir", "19f46d28"],
 "abe-mutsu":["Abe Clan Mutsu Rule (Oku no Rokugun)", "5f45c772"],
 "abenaki":["Abenaki (Wabanaki)", "06d1be07"],
+"abhazya-cumhuriyeti":["Republic of Abkhazia (de facto)", "e1a89175"],
 "abhazya-krallik":["Kingdom of Abkhazia", "9830c12e"],
 "abhazya-prensligi":["Principality of Abkhazia (Shervashidze / Chachba)", "f31b35a3"],
 "abna-yemen":["Abna (Sasanian Governorate of Yemen)", "32f7ba40"],

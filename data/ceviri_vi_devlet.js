@@ -8,6 +8,7 @@ Ceviri.ekle("vi","devlet",{
 "abdulkadir":["Nhà nước của Emir Abd al-Qadir", "19f46d28"],
 "abe-mutsu":["Chính quyền dòng họ Abe ở Mutsu (Oku no Rokugun)", "5f45c772"],
 "abenaki":["Người Abenaki (Wabanaki)", "06d1be07"],
+"abhazya-cumhuriyeti":["Cộng hòa Abkhazia (trên thực tế)", "e1a89175"],
 "abhazya-krallik":["Vương quốc Abkhazia", "9830c12e"],
 "abhazya-prensligi":["Công quốc Abkhazia (dòng Shervashidze / Chachba)", "f31b35a3"],
 "abna-yemen":["Abna (chính quyền tổng đốc Sassanid tại Yemen)", "32f7ba40"],

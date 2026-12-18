@@ -8,6 +8,7 @@ Ceviri.ekle("zh","devlet",{
 "abdulkadir":["阿卜杜·卡迪尔埃米尔国", "19f46d28"],
 "abe-mutsu":["阿倍氏陆奥统治（奥六郡）", "5f45c772"],
 "abenaki":["阿本纳基人（Wabanaki）", "06d1be07"],
+"abhazya-cumhuriyeti":["阿布哈兹共和国（事实上的）", "e1a89175"],
 "abhazya-krallik":["阿布哈兹王国", "9830c12e"],
 "abhazya-prensligi":["阿布哈兹（舍尔瓦希泽/恰奇巴）公国", "f31b35a3"],
 "abna-yemen":["阿布纳（萨珊也门总督辖区）", "32f7ba40"],

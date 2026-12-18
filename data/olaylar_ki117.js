@@ -74,7 +74,7 @@ window.OLAYLAR_KI117 = [
   d:"26 Ocak 1699 Karlofça Antlaşması'nın gereği olarak Podolya'nın tahliyesi eylülde tamamlandı; Kamaniçe'nin anahtarları 22 Eylül 1699'da Leh komisyonuna teslim edildi. Sancağın bağlı kaleleri (Bar, Meciboj, Yazlofça) ile birlikte Lehistan'a geçiş fiilen bu günle gerçekleşti.",
   ic_not_d:"Stolicki, 'Powrót Podola do Polski', Balcanica Posnaniensia 13 (2003) s.135-148 (Kołodziejczyk 1994 s.130-131'e dayanır). TDV kamanice yalnız 'Karlofça ile tahliye edildi' der; atlas önceden geçişi imza günü 26 Ocak 1699'a koyuyordu.",
   kaynak:"kamanice", duygu:["😔"] },
-{ kimlik:"m-039467", taraflar: ["osmanli"], "toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1684-06-30", k:"kayip", etiket:["toprak-kayip","konu-askeri"],
+{ kimlik:"m-039473", taraflar: ["osmanli"], "toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1684-06-30", k:"kayip", etiket:["toprak-kayip","konu-askeri"],
   b:"Vaç ve Peşte'nin Habsburg ordusunca alınması", gun:"27-30 Haziran 1684", yer:"Vaç · Peşte", yer_id:"Peşte", kisiler:"Karl von Lothringen",
   d:"Budin üzerine yürüyen Habsburg ordusu 27 Haziran 1684'te Vaç önünde Osmanlı kuvvetini yenip şehri aldı, 30 Haziran'da da büyük ölçüde boşaltılmış Peşte'ye girdi. İki şehir de aynı yılın kasımında yeniden Osmanlı'ya geçecektir.",
   ic_not_d:"Bánlaky J., A magyar nemzet hadtörténelme (MEK 09477) 0017/1381 ve 1382: 27 ve 30 Haziran. K. Magyar (2013) Peşte için gün vermez, temmuz başını anar.",
