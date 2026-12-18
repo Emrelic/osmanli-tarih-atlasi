@@ -303,6 +303,10 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 | B-DEVLETSIZ-1218-C1 | 18.12 | HAVVA devletsiz gece oturumu | **44 madde hâlâ devletsiz** (99'dan; B-DEVLETSIZ-1217-C1'in devamı). Satır satır gerekçe: `denetim/DEVLETSIZ-KALAN-1218.tsv`. Çoğu yeni künye ister (arkaik Yunan polisleri, devlet öncesi kültürler). Arkeoloji dışı kronoloji_* maddeleri 🏺 sekmesine etiketlenemiyor | künye oturumu | Açık |
 | B-DEVLETSIZ-1218-C2 | 18.12 | HAVVA devletsiz gece oturumu | **gece kararı:** 27 künye ucu genişletildi (devletler.js `ic_not_gece_f/t`: eski → yeni + gerekçe); Sui maddesi 01.01 → 23.11.581, Gyges MÖ 685 → 680, Utu-hegal MÖ 2111 → 2119; 9 arkeoloji maddesi 🏺 sekmesine etiketlendi (zincir dosyası üretici betikle yeniden üretilirse etiket kaybolur). Gerekçelerin çoğu maddenin kendi kaynağına dayanır; kaynaklar bu gece yeniden okunmadı (yalnız Suishu c.1 okundu; TDV 403 verdi). Koordinatör/Emre gözden geçirsin | gözden geçirme | Açık — gece kararı |
 
+- **B-GECE-1218-225** (HAVVA post-it #225, cevaplandı): Denizli ve Muğla'nın MS 1 sahipliği yazılı değil (kaynak araştırılmadı); basamak düzeltmesi (d5509cf97) gerçek ızgarada doğrulanmadı, koşu 1218 sonrası bakılacak.
+
+- **B-GECE-1218-269** (post-it #269): `js/d_katman.js` yaslaması hat çiftlerini ikişer ele alıyor; üçlü noktanın ötesine taşan üçüncü devlet rengi kesilmiyor (2000, Longwy). Düzeltilmedi.
+
 ## D. HATA VEREN · YAPILAMAYAN · ŞÜPHELİ/TEYİTSİZ
 
 | No | Tarih | Oturum | Ne | Ayrıntı | Durum |
