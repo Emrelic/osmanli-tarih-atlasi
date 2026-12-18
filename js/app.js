@@ -1261,6 +1261,8 @@ function tabiYazisi(id, t) {
   for (var i = 0; i < l.length; i++) {
     if (gunIdx(l[i].f) <= t && t < gunIdx(l[i].t)) {
       if (l[i].yazi) return l[i].yazi;
+      if (l[i].tur === "himaye")
+        return devletAdi(l[i].ust).replace(/\s*\(.*\)\s*$/, "") + " himayesinde";
       return tabiUstEki(devletAdi(l[i].ust).replace(/\s*\(.*\)\s*$/, "")) + " tâbi";
     }
   }
@@ -1281,12 +1283,90 @@ function tabiGovdeRengi(id, t, asil) {
   var l = _TABI_IX[id];
   for (var i = 0; i < l.length; i++) {
     if (gunIdx(l[i].f) <= t && t < gunIdx(l[i].t)) {
+      // HİMAYE (Emre, 17 Aralık 2026): iç renk yerel devletin KENDİ rengi kalır;
+      // süzeren "himaye-hat" dış çizgisiyle gösterilir (aşağıda).
+      if (l[i].tur === "himaye") return asil;
       var ust = l[i].ust, r = _DEVLET_RENK[ust];
       if (!r) { var d = _cDevletIx()[ust]; r = d && d.harita && _DEVLET_RENK[d.harita]; }
       return r ? acikTon(r) : asil;
     }
   }
   return asil;
+}
+
+// ── HİMAYE DIŞ HATTI (Emre, 17 Aralık 2026) ─────────────────────────────
+// Künyesinde tabi:[{…, ust, tur:"himaye"}] olan yerel devlet kendi renginde
+// boyanır; YALNIZ himaye toprağının DIŞ kenarı süzerenin rengiyle kalın
+// çizilir (Emre, 17.12: "Daralt" — süzeren gövdesi çerçeveye katılmaz). Yalnız TARAYICI çizimi: motor, d_sinirlar, A-F sınıfları ve
+// duvarlar bundan habersizdir. Geometri devlet-kenar verisinden (A ∪ dolgu) gelir.
+var _himayeImza = "", _himayeListe = null, _himayeGun = null;
+function _himayeler(t) {
+  if (!_himayeListe) {
+    _himayeListe = [];
+    (window.DEVLETLER || []).forEach(function (d) {
+      (d && d.tabi || []).forEach(function (x) {
+        if (x.tur === "himaye" && x.ust)
+          _himayeListe.push({ id: d.id, harita: d.harita, ust: x.ust, fi: gunIdx(x.f), ti: gunIdx(x.t) });
+      });
+    });
+  }
+  return _himayeListe.filter(function (h) { return h.fi <= t && t < h.ti; });
+}
+function himayeHatGuncelle(veri) {
+  var kaynak = harita.getSource("himaye-hat");
+  if (!kaynak || !window.polygonClipping || _himayeGun === null) return;
+  var govde = {};
+  veri.features.forEach(function (f) {
+    var id = f.properties && f.properties.id;
+    if (id) govde[id] = (govde[id] || []).concat(_kenarMP(f.geometry));
+  });
+  var gruplar = {};
+  _himayeler(_himayeGun).forEach(function (h) {
+    var kim = govde[h.id] ? h.id : h.harita;
+    if (govde[kim] && govde[kim].length) (gruplar[h.ust] = gruplar[h.ust] || []).push(kim);
+  });
+  var imza = Object.keys(gruplar).map(function (u) {
+    return u + ":" + gruplar[u].map(function (id) {
+      return id + "/" + _kenarImza(govde[id] || []); }).join(",");
+  }).join(";");
+  if (imza === _himayeImza) return;
+  _himayeImza = imza;
+  var fs = Object.keys(gruplar).map(function (ust) {
+    var yerel = gruplar[ust].map(function (id) { return govde[id]; });
+    // YALNIZ dış halka: iç boşluklar (enklav, boyasız bozkır) kalın hatla çevrilmez.
+    var birlesim = _kenarBirlestir(yerel).map(function (p) { return [p[0]]; });
+    var ix = _cDevletIx()[ust];
+    var r = _DEVLET_RENK[ust] || (ix && ix.harita && _DEVLET_RENK[ix.harita]) || "#333333";
+    return { type: "Feature", properties: { id: ust, renk: koyuTon(r, 0.35) },
+             geometry: { type: "MultiPolygon", coordinates: birlesim } };
+  });
+  kaynak.setData({ type: "FeatureCollection", features: fs });
+}
+
+// ── PAYLAŞIM HATLARI (Emre, 17 Aralık 2026) ─────────────────────────────
+// Sömürgeci hattı yerel devletin içinden geçer, onu BOYAMADAN böler: iç renk
+// yerel devletin kalır. Her yan kendi gücünün rengiyle kalın çizilir
+// (data/paylasim_hatlari.js; sag/sol hattın gidiş yönüne göre).
+var _paylasimImza = null;
+function paylasimHatGuncelle(t) {
+  var kaynak = harita.getSource("paylasim-hat");
+  if (!kaynak) return;
+  var acik = (window.PAYLASIM_HATLARI || []).filter(function (k) {
+    return gunIdx(k.f) <= t && t < gunIdx(k.t);
+  });
+  var imza = acik.map(function (k) { return k.id; }).join(",");
+  if (imza === _paylasimImza) return;
+  _paylasimImza = imza;
+  var fs = [];
+  acik.forEach(function (k) {
+    [["sag", 1], ["sol", -1]].forEach(function (y) {
+      var ix = _cDevletIx()[k[y[0]]];
+      var r = _DEVLET_RENK[k[y[0]]] || (ix && ix.harita && _DEVLET_RENK[ix.harita]) || "#333333";
+      fs.push({ type: "Feature", properties: { id: k.id, renk: koyuTon(r, 0.15), yan: y[1] },
+                geometry: { type: "LineString", coordinates: k.hat } });
+    });
+  });
+  kaynak.setData({ type: "FeatureCollection", features: fs });
 }
 
 // 🔴 POSTIT #112 — iki devletin gövdesi AYNI toprağı örtmesin. Motor çıktısında
@@ -1438,6 +1518,8 @@ function devletGuncelle(t) {
   // hâl (henüz kurulmadı / Fetret) aynı imzayı üretirdi.
   imza += "|dn:" + (typeof aktifDonem === "undefined" ? "?" : aktifDonem);
   imza += "|r:" + rotusImza(t);           // P84-ROTUS — rötuş kümesi değişince yeniden çiz
+  _himayeGun = t;
+  paylasimHatGuncelle(t);
   if (imza === devletImza) return;
   devletImza = imza;
   // Kaynağa yazılan SON hâl (tâbi tonu + çakışma giderme + rötuş): d_katman yaslaması bunu taban alır.
@@ -1710,6 +1792,7 @@ function kenarHesapla() {
              _kenarImza(_kenarMP(f.geometry));
     }).join(";");
     if (kaynak._kenarImza !== imza) { kaynak._kenarImza = imza; kaynak.setData(v); }
+    if (ad === "devlet") himayeHatGuncelle(v);
   }
 }
 // Dolgu kutusu açılıp kapanınca kenar da değişir (`setLayoutProperty` → styledata).
@@ -3196,6 +3279,20 @@ harita.on("load", function () {
   // örtünce dışarıda kalan kısım bir dış çerçeve gibi görünür; iç sınırlar
   // dolgunun altında kaldığı için silinir. Union'ın görsel karşılığı budur ve
   // 442 dönem için ek geometri üretmeye gerek kalmaz.
+  harita.addSource("himaye-hat", agirKaynak());
+  harita.addLayer({ id: "himaye-hat", type: "line", source: "himaye-hat",
+    layout: { "line-cap": "round", "line-join": "round" },
+    paint: { "line-color": ["get", "renk"], "line-opacity": 1,
+      "line-width": ["interpolate", ["linear"], ["zoom"], 3, 3, 6, 5, 9, 7] } });
+
+  harita.addSource("paylasim-hat", agirKaynak());
+  harita.addLayer({ id: "paylasim-hat", type: "line", source: "paylasim-hat",
+    layout: { "line-join": "round" },
+    paint: { "line-color": ["get", "renk"],
+      "line-width": ["interpolate", ["linear"], ["zoom"], 3, 2, 6, 4, 9, 6],
+      "line-offset": ["interpolate", ["linear"], ["zoom"],
+        3, ["*", ["get", "yan"], 1], 6, ["*", ["get", "yan"], 2], 9, ["*", ["get", "yan"], 3]] } });
+
   harita.addSource("imparatorluk", agirKaynak());
   harita.addSource("imparatorluk-kenar", agirKaynak());
   kenarBagla("imparatorluk");
@@ -4082,6 +4179,9 @@ harita.on("load", function () {
     // ile AYNI oran (eskiden tersti). 4 Ekim 2026 (0076/H-0123): %66,7 / %33,3 = 2:1.
     '<span><i style="background:linear-gradient(-45deg,#555 0 66.7%,#8e0b22 66.7% 100%);background-size:9px 9px"></i> İşgal altında (nominal sahibi değişmemiş)</span>' +
     '<span><i style="background:none;border-top:3px solid #6d0d1c;height:0;align-self:center"></i> İmparatorluk sınırı (ikisini birlikte)</span>' +
+    // HİMAYE ve PAYLAŞIM HATTI (Emre, 17 Aralık 2026) — himaye-hat / paylasim-hat.
+    '<span><i style="background:#c096f0;border:3px solid #001b51;box-sizing:border-box"></i> Himaye: iç renk yerel devletin, kalın dış hat koruyan devletin rengi</span>' +
+    '<span><i style="background:linear-gradient(#27408b 0 50%,#b5651d 50% 100%);height:8px;align-self:center"></i> Sömürge paylaşım hattı (yerel devleti böler; her yan bir gücün rengi)</span>' +
     // 🔴 SÖNEN KENAR — ÖLÇÜLMÜŞ BİR ŞİKÂYETİ KAPATIYOR.
     // Kullanıcı 1326 ve 1331'de "iki ayrı kırmızı" gördü ve kusur sandı; ayrıca
     // "soluk kırmızı oka benzeyen yapılar" ve "Karadeniz köşesinde yuvarlak

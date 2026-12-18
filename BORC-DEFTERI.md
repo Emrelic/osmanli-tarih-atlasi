@@ -1650,3 +1650,30 @@ Bulut oturumunda WebFetch/curl islamansiklopedisi.org.tr, archive.org, dergipark
 | B-POSTIT-278-1218 | 18.12 | post-it #278 | gece karari: 2000 Barents (Varanger) Norveç toprağı DOĞRU (Vardø 1905-06-07 çıpası, ek8; SNL Kirkenes: Sør-Varanger Finnmark, Norveç). Veri değişmedi. Açık: Pasvik/Kirkenes (≈69.73K 30.05D) noktası yok, Norveç-Rusya sınırı Vardø/Petsamo peteğine kalıyor; görsel kontrol yapılamadı (yerel harita bayat, d-katman dalı bakılmadı). Kirkenes noktası + maske/mükerrer ölçümü KASA/MAC koşusunda | görsel teyit + Kirkenes noktası | ACIK |
 
 - gece karari: #279 Voru noktasi eklendi (dal postit-279, 1da1b1f29); Valga/Valka noktasi YOK, kaynak okunmadi (Estonya-Letonya 1920 bolunme) - BORC. Gorsel kontrol yapilmadi; denetle/paketle KASA kapisinda; haritada MAC kosusundan sonra.
+
+## Himaye hattı ve Sevr nüfuz bölgeleri — 17.12.2026 (dal himaye-hat-1217, MAC yan oturum)
+
+| No | Tarih | Konu | Ayrıntı | Durum |
+|---|---|---|---|---|
+| A-HIMAYE-1217-1 | 17.12 | **Emre onayı: iki görünüm** | (a) süzeren için kapsayıcı kalın dış hat (Tunus); (b) yerel devleti bölen renkli hat (Kazembe, Ruanda). Görüntüler denetim/HIMAYE-HAT-1217/. Onaydan önce yaygınlaştırma yok. | ONAYLANDI 17.12 (koordinatör ekranında Emre: «tamam görünüm bu şekilde olsun», aktarım; itme onayı değil) |
+| A-HIMAYE-1217-2 | 17.12 | **Dalın itilmesi** | Emre 17.12 bu oturumda onayladı («Evet, it»); dal origin'de. main'e inmesi KASA kapısında. | ÖDENDİ |
+| C-HIMAYE-1217-1 | 17.12 | Sınanmadı | denetle, denetle_yayin, paketle topla koşturulmadı; paylasim_hatlari.js paket dışı ayrı script. (Lejant ve telefon görünümü sonradan yapıldı.) | AÇIK |
+| C-HIMAYE-1217-2 | 17.12 | Yaygınlaştırma | Kuveyt, Katar yapıldı (C-HIMAYE-1217-3); Şan B-HIMAYE-1217-4'te. EMRELIC'in kalan Kongo hatları eklenmedi (geometri depoda yok). | AÇIK |
+| B-HIMAYE-1217-1 | 17.12 | Okunmayan kaynak | Hertslet II No.145/149/163 bu oturumda okunmadı (EMRELIC okudu). Luapula geometrisi Natural Earth vekili. | AÇIK |
+| B-HIMAYE-1217-2 | 17.12 | TDV «Sevr Antlaşması» okunmadı | islamansiklopedisi.org.tr/sevr-antlasmasi 403 / Cloudflare engeli (WebFetch ve yerleşik tarayıcı). Helmreich, Montgomery 1972, YÖK tezleri denenmedi; BAILII 403. | AÇIK |
+
+**Sevr bulgusu (10.8.1920, İtalyan ve Fransız bölgeleri):** ilhak ya da toprak devri değil; toprak Türkiye'de kalıyor,
+üç devletin kendi aralarında tanıdığı «special interests» (yardım ve imtiyazda öncelik). Kaynak: Tripartite Agreement, AJIL 15 Suppl.
+(1921) s.153-159, md.1-11 (https://archive.org/details/jstor-2212979; md.11: onaya ve Sevr ile birlikte yürürlüğe girmeye bağlı,
+gerçekleşmedi). Ek: FRUS Paris 1919 c.13 editör notu; Y. Güçlü, Belleten 65/244 (2001) 1079-1114; M. Çelebi, Belleten 62/233 (1998).
+Güneydoğuda Suriye'ye bırakılan şerit (Sevr md.27) ayrı konu. Okuma alt ajanla yapıldı.
+
+### Himaye yaygınlaştırma — 17.12 (görünüm onayı koordinatör aktarımıyla)
+
+| No | Tarih | Konu | Ayrıntı | Durum |
+|---|---|---|---|---|
+| B-HIMAYE-1217-3 | 17.12 | Himaye günü kaynaksız, eklenmedi | Kronoloji maddesinde kaynak yok: Nguyen (Huế 1884-06-06), Kamboç (1863-08-11), Brunei (1888-09-17), Buhara (1868), Zengibar (1890-11-04), Tonga (1900-05-18), Buganda (1894-06-18). | AÇIK |
+| B-HIMAYE-1217-4 | 17.12 | Kaynak zayıf / eksik, eklenmedi | Sikkim 1861 (kaynak sınav sitesi), Maldivler 1887 (bitiş günü künyede yok, gün teyitsiz), Şan 1888 (tabi kaydı var, yalnız «standart akademik»), Hint prenslikleri, Tsvana, Becuanaland/Basutoland vb. taranmadı. | AÇIK |
+| C-HIMAYE-1217-3 | 17.12 | Yaygınlaştırmada sınananlar | tur:"himaye": Tunus, Fas (Fr., İsp.), Mısır Sultanlığı, Kuveyt, Katar, Lahic, Mahra, Kuaytî, Hive. 1900 ve 1920 görünümü ve 375 px telefon bakıldı. Katar/Kuveyt günleri künyedeki eski tabi kaydından; bu oturumda kaynak okunmadı. | AÇIK |
+| C-HIMAYE-1217-4 | 17.12 | Büyük süzeren | Hive için kalın hat bütün Rus gövdesini çevreliyor (kapsayıcı kural). Karar 17.12 (koordinatör aktarımı): «Daralt». Uygulandı: hat yalnız himaye toprağının çevresinde. | ÖDENDİ |
+| C-HIMAYE-1217-5 | 17.12 | Dal çakışması | origin/postit-216 aynı js/app.js, index.html, BORC-DEFTERI.md'ye; emrelic-hat-ft/elle ve mac-hat-* index.html ve defterlere dokunuyor. Üretilmiş damga çatışmasını kapı çözer; app.js birleşimi kapıda bakılmalı. | KAPIYA NOT |

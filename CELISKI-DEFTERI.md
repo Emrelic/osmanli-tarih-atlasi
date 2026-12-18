@@ -76,6 +76,8 @@ araştırılmasın.** Borç defterinin (`BORC-DEFTERI.md`) kardeşidir; Emre'den
 | Ç-ROMA-1217-2 | 17.12 | MACAIR 17 ARALIK (Roma parçaları) | Allia savaşının yılı (olaylar_antik_akdeniz) | Livius 6.1.11 (Varro düzeni) / Polybios 1.6.1-2 (okundu) | atlas MÖ 389 / Varro 390 / Polybios 387-386 | SÜRÜYOR (Varro yılı atlasın 753/509 düzeniyle uyumlu; düzeltme Emre onayında) | atlas değişmedi |
 | Ç-ROMA-1217-3 | 17.12 | MACAIR 17 ARALIK (Roma parçaları) | Zenobia'nın Mısır'ı alışı | B. Nakamura, GRBS (kısmen okundu); Livius.org «Zenobia» / atlasın iki maddesi | 270 / 269 (atlasta ikisi de var) | SÜRÜYOR (269 diyen kaynak okunmadı) | atlas değişmedi |
 
+| SEVR-BOLGE-1217 | 17.12 | MAC yan (himaye) | Sevr'deki Fransız/İtalyan nüfuz bölgelerini hangi metin verir, niteliği | Tripartite Agreement, AJIL 15 Suppl. 1921 s.153-159 · Y. Güçlü, Belleten 65/244 (2001) · M. Çelebi, Belleten 62/233 (1998) | Metin: ayrı Üçlü Anlaşma, yalnız özel çıkar, egemenlik devri yok. Güçlü: bölgeleri Sevr Antlaşması'nın verdiği biçiminde anlatıyor (alt ajan okuması) | HAKEM SONUCU VAR (birincil metin) | Antlaşma metni esas |
+
 ## Kapalı çelişkiler (hakem sonucu çıktı — tekrar araştırılmaz)
 
 | No | Kapanış | Konu | Kaynaklar | Karar ve gerekçe | Kanıt (commit/dal) |
