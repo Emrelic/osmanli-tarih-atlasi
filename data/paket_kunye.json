@@ -238,8 +238,8 @@
    "kaynak": [
     {
      "yol": "data/kronoloji_ingiltere.js",
-     "sha": "825b25c91a258118",
-     "bayt": 268597
+     "sha": "8b92756ef42ae35d",
+     "bayt": 269143
     },
     {
      "yol": "data/kronoloji_fransa.js",
@@ -577,8 +577,8 @@
     },
     {
      "yol": "data/kronoloji_balkan.js",
-     "sha": "b751fe11bdc72f03",
-     "bayt": 149167
+     "sha": "c16887d38a777190",
+     "bayt": 149210
     },
     {
      "yol": "data/kronoloji_dogu_afrika.js",
@@ -672,8 +672,8 @@
     },
     {
      "yol": "data/kronoloji_orta_asya.js",
-     "sha": "ca35288dd4a287bf",
-     "bayt": 201039
+     "sha": "5295fa0b3b96074e",
+     "bayt": 201107
     },
     {
      "yol": "data/kronoloji_rodos_sovalyeleri.js",
@@ -701,7 +701,7 @@
      "bayt": 173288
     }
    ],
-   "bayt": 2021877
+   "bayt": 2021987
   },
   {
    "paket": "data/paket_13.js",
@@ -2219,8 +2219,8 @@
     },
     {
      "yol": "data/olaylar_ortacag_italya_dogu_avrupa.js",
-     "sha": "28c31b70916052b5",
-     "bayt": 156539
+     "sha": "df10f9e5e4026d53",
+     "bayt": 156558
     },
     {
      "yol": "data/olaylar_ortacag_anadolu_kafkasya.js",
@@ -2259,8 +2259,8 @@
     },
     {
      "yol": "data/olaylar_antik_yakin_dogu.js",
-     "sha": "aca5f43d09de4d46",
-     "bayt": 203169
+     "sha": "c029e125610f593e",
+     "bayt": 203188
     },
     {
      "yol": "data/olaylar_antik_akdeniz.js",
@@ -2278,7 +2278,7 @@
      "bayt": 6682
     }
    ],
-   "bayt": 1477302
+   "bayt": 1477338
   },
   {
    "paket": "data/paket_34.js",
@@ -2416,11 +2416,11 @@
     },
     {
      "yol": "data/olay_taraf.js",
-     "sha": "b556b5fe3a25f3d3",
-     "bayt": 287866
+     "sha": "f4a0bae8830cf9dc",
+     "bayt": 288483
     }
    ],
-   "bayt": 508395
+   "bayt": 509012
   },
   {
    "paket": "data/paket_31.js",

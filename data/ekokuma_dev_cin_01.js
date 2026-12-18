@@ -174,7 +174,7 @@ window.EKOKUMA_DEVCIN01 = [
   kesinlik:"tartismali",
   teyit:"teyitli",
   kaynak:"Abdullah Oğuz - Ömer Kul, \"Qing Hanedanlığı Döneminde Çin'in Ekonomik Durumu ve İlk Dış Borçlanmaları (1800-1875)\", Avrasya İncelemeleri Dergisi 14/2 (2025), s. 157-179, DOI 10.26650/jes.2025.1729364: https://dergipark.org.tr/en/pub/iuavid/article/1729364",
-  ic_not:"Özet, gümrük bölümü, Zuo/kredi bölümü (s.170-173) ve sonuç okundu. Yazarlar Yakup Bey'in zehirlenerek öldürüldüğünü yazıyor; bu iddia tartışmalı olduğu için karta kesin diye alınmadı. 'Tartışma konusudur' ifadesi için ikinci kaynak okunmadı (Kim Hodong okunmadı)." },
+  ic_not:"Özet, gümrük bölümü, Zuo/kredi bölümü (s.170-173) ve sonuç okundu. Yazarlar Yakup Bey'in zehirlenerek öldürüldüğünü yazıyor; bu iddia tartışmalı olduğu için karta kesin diye alınmadı. 'Tartışma konusudur' ifadesi için ikinci kaynak okunmadı (Kim Hodong okunmadı). || 18.12 TEYİT2-3 [okunmadi]: Kartın tek kaynağı Oğuz-Kul 2025 (s.157-179; aralığı 1800-1875, ancak kart 1877 HSBC kredisi ve 1878 olayını anlatıyor). İkinci bağımsız metin okunamadı: iki PDF metin katmanı çıkarılamadı, Cambridge core-reader paywall. Kartın 1877 HSBC kredisi iddiası ve olay günü 1878-03-16 ikinci kaynakta doğrulanmadı; Yakup Bey'in ölüm şekli tartışmalı olarak bırakıldı. Düzeltme önerisi yok. [k2: Liu Zenghe (Jinan Üniversitesi lsx.jnu.edu.cn PDF) metni çıkarılamadı; DergiPark article-file/5000225 ham PDF okunamadı]" },
 
 { id:"cin-1894-tahta-baski-savasi", tur:"dis-yankilar",
   baslik:"1894 Savaşı'nı Japonya nasıl \"gördü\"? Günde on yeni resim",

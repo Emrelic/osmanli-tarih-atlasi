@@ -85,7 +85,7 @@
 #hakkinda-pencere button, #yapim-pencere button { margin-top: 4px; padding: 6px 16px; border-radius: 6px; border: 1px solid #f3e6c8; background: #5c1020; color: #f3e6c8; cursor: pointer; font: 14px "Segoe UI", sans-serif; }
 </style>
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.css" integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous">
-<script>window.SURUM="r19552";</script>
+<script>window.SURUM="r19572";</script>
 <script>/* ACILIS-HIZI-1214: perde, açılış maddesi uygulanana kadar tutulur (app.js ATLAS_HAZIR_ISARETLE, js/acilis.js). ?acilis=yok kapatır. */window.ACILIS_BEKLE = typeof location === "undefined" || !/[?&]acilis=yok(&|$)/i.test(location.search);</script>
 <link rel="stylesheet" href="css/style.css?v=r224265107">
 <link rel="stylesheet" href="css/auth.css?v=r69715004">  <!-- ÜYELİK penceresi (GIRIS-1124) — js/auth.js -->
@@ -156,6 +156,8 @@
 
 
 
+
+
 <!-- ONYUKLE-BAS (arac/surum_damgala.py uretir; elle duzenleme) -->
 <link rel="preload" as="script" href="data/acilis_ulke.js?v=r267575792">
 <link rel="preload" as="script" href="data/acilis_siluet.js?v=r32875126">
@@ -167,7 +169,7 @@
 <link rel="preload" as="script" href="data/paket_05.js?v=r105943246">
 <link rel="preload" as="script" href="data/paket_06.js?v=r142883479">
 <link rel="preload" as="script" href="data/paket_07.js?v=r67027354">
-<link rel="preload" as="script" href="data/paket_08.js?v=r157255085">
+<link rel="preload" as="script" href="data/paket_08.js?v=r112288815">
 <link rel="preload" as="script" href="data/paket_09.js?v=r257753315">
 <link rel="preload" as="script" href="data/paket_41.js?v=r113191615">
 <link rel="preload" as="script" href="data/paket_30.js?v=r33997839">
@@ -175,7 +177,7 @@
 <link rel="preload" as="script" href="data/paket_32.js?v=r79308832">
 <link rel="preload" as="script" href="data/paket_10.js?v=r100763326">
 <link rel="preload" as="script" href="data/paket_11.js?v=r35421597">
-<link rel="preload" as="script" href="data/paket_12.js?v=r44736396">
+<link rel="preload" as="script" href="data/paket_12.js?v=r170882166">
 <link rel="preload" as="script" href="data/paket_13.js?v=r190063227">
 <link rel="preload" as="script" href="data/paket_14.js?v=r67215227">
 <link rel="preload" as="script" href="data/yerlesimler_epir.js?v=r139931720">
@@ -190,18 +192,18 @@
 <link rel="preload" as="script" href="data/paket_22.js?v=r84032468">
 <link rel="preload" as="script" href="data/paket_23.js?v=r226395438">
 <link rel="preload" as="script" href="data/paket_24.js?v=r155621334">
-<link rel="preload" as="script" href="data/paket_33.js?v=r21696685">
+<link rel="preload" as="script" href="data/paket_33.js?v=r19726822">
 <link rel="preload" as="script" href="data/paket_34.js?v=r231968904">
 <link rel="preload" as="script" href="data/olaylar_ok107.js?v=r143913891">
 <link rel="preload" as="script" href="data/seferler_ok103.js?v=r201577003">
 <link rel="preload" as="script" href="data/olaylar_ok109.js?v=r18805408">
 <link rel="preload" as="script" href="data/olaylar_ok106.js?v=r15121132">
 <link rel="preload" as="script" href="data/olaylar_h7_asama.js?v=r135836581">
-<link rel="preload" as="script" href="data/paket_35.js?v=r246132350">
+<link rel="preload" as="script" href="data/paket_35.js?v=r58551181">
 <link rel="preload" as="script" href="data/paket_42.js?v=r90364399">
 <link rel="preload" as="script" href="data/olaylar_lab19_2s.js?v=r126678206">
 <link rel="preload" as="script" href="data/olaylar_umit19_asiret_1119.js?v=r235777225">
-<link rel="preload" as="script" href="data/olaylar_lab19_bos_1119.js?v=r173586356">
+<link rel="preload" as="script" href="data/olaylar_lab19_bos_1119.js?v=r95135301">
 <link rel="preload" as="script" href="data/olaylar_devletsiz_1217.js?v=r94515768">
 <link rel="preload" as="script" href="data/olaylar_lab19_bos_1119_sibirya.js?v=r202168319">
 <link rel="preload" as="script" href="data/olaylar_lab19_bos_1119_d.js?v=r8115466">
@@ -212,7 +214,7 @@
 <link rel="preload" as="script" href="data/olaylar_din_muhammed_mekke_1119.js?v=r196639308">
 <link rel="preload" as="script" href="data/olaylar_din_isa_1120.js?v=r131642019">
 <link rel="preload" as="script" href="data/olaylar_din_musa_1120.js?v=r188201199">
-<link rel="preload" as="script" href="data/olaylar_dunya_avrupa_mo.js?v=r118613950">
+<link rel="preload" as="script" href="data/olaylar_dunya_avrupa_mo.js?v=r240995154">
 <link rel="preload" as="script" href="data/paket_36.js?v=r122468258">
 <link rel="preload" as="script" href="data/paket_37.js?v=r109743426">
 <link rel="preload" as="script" href="data/paket_25.js?v=r136564320">
@@ -366,13 +368,13 @@
 <link rel="preload" as="script" href="data/kronoloji_ingiltere_birlesik.js?v=r15009920">
 <link rel="preload" as="script" href="data/kronoloji_ingiltere_birlesik2.js?v=r95386613">
 <link rel="preload" as="script" href="data/kronoloji_ingiltere_cukur.js?v=r162628857">
-<link rel="preload" as="script" href="data/kronoloji_ingiltere_heptarsi.js?v=r250428828">
+<link rel="preload" as="script" href="data/kronoloji_ingiltere_heptarsi.js?v=r179806156">
 <link rel="preload" as="script" href="data/kronoloji_ingiltere_orta.js?v=r25718477">
 <link rel="preload" as="script" href="data/kronoloji_iran_a1.js?v=r76936318">
 <link rel="preload" as="script" href="data/kronoloji_iran_a2.js?v=r207066926">
 <link rel="preload" as="script" href="data/kronoloji_iran_b1.js?v=r13206566">
 <link rel="preload" as="script" href="data/kronoloji_iran_b2.js?v=r72686985">
-<link rel="preload" as="script" href="data/kronoloji_ispanya_a.js?v=r12109159">
+<link rel="preload" as="script" href="data/kronoloji_ispanya_a.js?v=r202264955">
 <link rel="preload" as="script" href="data/kronoloji_ispanya_b.js?v=r214506657">
 <link rel="preload" as="script" href="data/kronoloji_polonya.js?v=r36140892">
 <link rel="preload" as="script" href="data/kronoloji_portekiz_a.js?v=r243190696">
@@ -385,7 +387,7 @@
 <link rel="preload" as="script" href="js/ceviri.js?v=r90432557">
 <link rel="preload" as="script" href="data/bolge_etiket_tanim.js?v=r214542328">
 <link rel="preload" as="script" href="js/bolge_kronoloji.js?v=r226340679">
-<link rel="preload" as="script" href="js/app.js?v=r146687928">
+<link rel="preload" as="script" href="js/app.js?v=r138591438">
 <link rel="preload" as="script" href="data/devlet_ardil.js?v=r180698976">
 <link rel="preload" as="script" href="data/paylasim_hatlari.js?v=r95148049">
 <link rel="preload" as="script" href="data/paket_28.js?v=r27296518">
@@ -1831,7 +1833,7 @@
        data/kronoloji_ingiltere.js
        data/kronoloji_fransa.js
        data/kronoloji_almanya.js -->
-<script src="data/paket_08.js?v=r157255085"></script>
+<script src="data/paket_08.js?v=r112288815"></script>
 <!-- 17 Eylül 2026 — çok taraflı sınır kronolojisi (GERIYE-SARMA-0916 ADIM 3); app.js cokTarafliKronolojiEkle her tarafa ekler -->
 <!-- ▼ data/paket_09.js — aşağıdaki 48 dosya buraya PAKETLENDİ (arac/paketle.py).
      Sıra korunmuştur; uç uca ekleme klasik betiklerin anlamını
@@ -2063,7 +2065,7 @@
        data/kronoloji_sirbistan.js
        data/kisiler.js
        data/savaslar.js -->
-<script src="data/paket_12.js?v=r44736396"></script>
+<script src="data/paket_12.js?v=r170882166"></script>
 <!-- YERLESIM PARTILERI - hepsi yuklenir ve TEK diziye birlestirilir.
      2 Agustos 2026: kutu acildiginda 789 nokta (afrika 186 - asya 344 -
      avrupa 237 - ek 15 - ortaasya2 7) TOPRAGI CIZILIYOR ama ADI GORUNMUYORDU
@@ -2387,7 +2389,7 @@
        data/kronoloji_cok_antik_akad.js
        data/kronoloji_cok_antik_sumer.js
        data/olay_taraf.js -->
-<script src="data/paket_33.js?v=r21696685"></script>
+<script src="data/paket_33.js?v=r19726822"></script>
   <!-- OLAY_TARAF: OLAYLAR* dış maddesi -> künye eşlemesi (Emre 10 Kasım 2026) -->
 
 <!-- ▼ data/paket_34.js — aşağıdaki 15 dosya buraya PAKETLENDİ (arac/paketle.py).
@@ -2467,7 +2469,7 @@
        data/olaylar_antik_akdeniz.js
        data/olaylar_ortacag_bekleyen_acik.js
        data/olaylar_kunfuze_1016.js -->
-<script src="data/paket_35.js?v=r246132350"></script>
+<script src="data/paket_35.js?v=r58551181"></script>
 <!-- DEGISMEZ2-TARAMA-1019 (19 Ekim 2026; KASA 1 Kasım seçerek aldı, 36/67 madde): kronolojisiz toprak değişimlerinin maddeleri (Değişmez 2s/2i evreni) — window.OLAYLAR_2S1019 -->
 <!-- ▼ data/paket_42.js — aşağıdaki 10 dosya buraya PAKETLENDİ (arac/paketle.py).
      Sıra korunmuştur; uç uca ekleme klasik betiklerin anlamını
@@ -2488,7 +2490,7 @@
 <script src="data/olaylar_lab19_2s.js?v=r126678206"></script>
 <script src="data/olaylar_umit19_asiret_1119.js?v=r235777225"></script>
 <!-- LAB 19 F2 PİLOT (19 Kasım 2026): devletsiz yerleşimlerin kronolojisi (Dir'iye, Riyad, Bingazi, Hâil) — window.OLAYLAR_LAB19_BOS_1119 -->
-<script src="data/olaylar_lab19_bos_1119.js?v=r173586356"></script>
+<script src="data/olaylar_lab19_bos_1119.js?v=r95135301"></script>
 <script src="data/olaylar_devletsiz_1217.js?v=r94515768"></script>
 <!-- LAB 19 F2 SİBİRYA (19 Kasım 2026): Biysk, Kirensk — window.OLAYLAR_LAB19_BOS_1119_SIBIRYA -->
 <script src="data/olaylar_lab19_bos_1119_sibirya.js?v=r202168319"></script>
@@ -2501,7 +2503,7 @@
 <script src="data/olaylar_din_isa_1120.js?v=r131642019"></script>
 <script src="data/olaylar_din_musa_1120.js?v=r188201199"></script>
 <!-- GÖREV-DÜNYA-1102 hücre 1 (KASA, 2 Kasım 2026): Avrupa MÖ 3500–500 eksik maddeleri — window.OLAYLAR_DUNYA_AVRUPA_MO -->
-<script src="data/olaylar_dunya_avrupa_mo.js?v=r118613950"></script>
+<script src="data/olaylar_dunya_avrupa_mo.js?v=r240995154"></script>
 <!-- GÖREV-DÜNYA-1102 hücre 2 (KASA, 2 Kasım 2026): Avrupa MÖ 500–MS 500 eksik maddeleri — window.OLAYLAR_DUNYA_AVRUPA2 -->
 <!-- ▼ data/paket_36.js — aşağıdaki 2 dosya buraya PAKETLENDİ (arac/paketle.py).
      Sıra korunmuştur; uç uca ekleme klasik betiklerin anlamını
@@ -3061,13 +3063,13 @@
 <script src="data/kronoloji_ingiltere_birlesik.js?v=r15009920"></script>
 <script src="data/kronoloji_ingiltere_birlesik2.js?v=r95386613"></script>
 <script src="data/kronoloji_ingiltere_cukur.js?v=r162628857"></script>
-<script src="data/kronoloji_ingiltere_heptarsi.js?v=r250428828"></script>
+<script src="data/kronoloji_ingiltere_heptarsi.js?v=r179806156"></script>
 <script src="data/kronoloji_ingiltere_orta.js?v=r25718477"></script>
 <script src="data/kronoloji_iran_a1.js?v=r76936318"></script>
 <script src="data/kronoloji_iran_a2.js?v=r207066926"></script>
 <script src="data/kronoloji_iran_b1.js?v=r13206566"></script>
 <script src="data/kronoloji_iran_b2.js?v=r72686985"></script>
-<script src="data/kronoloji_ispanya_a.js?v=r12109159"></script>
+<script src="data/kronoloji_ispanya_a.js?v=r202264955"></script>
 <script src="data/kronoloji_ispanya_b.js?v=r214506657"></script>
 <script src="data/kronoloji_polonya.js?v=r36140892"></script>
 <script src="data/kronoloji_portekiz_a.js?v=r243190696"></script>
@@ -3088,7 +3090,7 @@
     title="Haritaya tıklayarak poligon çiz · çift tık / Enter bitirir · Esc iptal · Backspace son noktayı siler">✏️ Rötuş teklif et</button><em id="rotus-teklif-durum"></em>
   <label><input type="checkbox" data-katman="rotus" checked> <span>Rötuşlar</span><em id="kat-sayi-rotus"></em></label>
 </div>
-<script src="js/app.js?v=r146687928"></script>
+<script src="js/app.js?v=r138591438"></script>
 <script src="data/devlet_ardil.js?v=r180698976"></script>  <!-- ARDIL-1217: devlet ardıllığı -->
 <script src="data/paylasim_hatlari.js?v=r95148049"></script>
 <!-- A-F ALTI KADEME · D/E/F KATMANI + ANTLAŞMA HARİTASI (GORUNUM-ABCD-0916, D-KATMAN).

@@ -1291,6 +1291,70 @@ Not: DEĞİŞTİR kararları VERİYE UYGULANMADI: her birinde madde + ilgili yer
 | Ç-K6-T2I-10, Ç-K6-T2L-29 | TEYİTSİZ | 11 Mart 1867 takrir (5 Zilkade 1283) ve 8 Nisan 1867 kapudan paşalığın sonu (3 Zilhicce 1283) Pamir'de ayrı aşamalar; 12 Mart Düzcü. 17 Mart okunan hiçbir kaynakta yok ama TDV okunamadı | değişmedi |
 | Ç-K6-T2M-6 | TEYİTSİZ | Azak saldırısının günü için okunmuş kaynak yok. A. Başer, TİD 28/2 (2013) s.377-378 teslimi 20 Haziran 1736 verir (takvim yazılmamış). Güler 2008 Azak'ı değil 1737 Özi'yi konu alır, PDF görüntü: okunmadı | değişmedi |
 | Ç-K6-T2K-2 | HAKEM (giriş günü tek kaynak) | Ubeyyid 19 Ocak 1883, Hicks ordusu 5 Kasım 1883: Ohrwalder (1892) + Barlak (2022). Hartum 26 Ocak 1885'te düştü, Mehdî 30 Ocak Cuma girdi: Barlak (Holt'a atıfla) + takvim (26 Ocak pazartesi) | uygulandı: kart mehdi-hareketi-sudan-1881 |
+| Ç-K6-T2L-13 / Ç-K6-P123456-6 | HAKEM (19.12) | Goa 1510: ilk giriş mart başı, kayıp mayıs (17 Mayıs), kesin alınış 25 Kasım. Stephens, Albuquerque (1892) + Whiteway (1899) s. 133-139; 15 Ağustos filonun limandan çıkışıdır | uygulandı: kart portekiz-d-goa-1510-uc-kez |
+| Ç-K6-T2L-14 | HAKEM (19.12) | Hürmüz'ün kesin alınışı 1515 (atlas günü 1 Nisan 1515 değişmedi): Whiteway (1899) s. 161-163 + Stephens (1892) + EB1911; TDV 1514 | uygulandı: kart portekiz-d-hurmuz-1507-1515-tartisma |
+| Ç-K6-T2L-39 | AÇIK (19.12 ek okuma) | 1724 antlaşması: Latsabidze 2024 dn. 3 «12 (23) Haziran», Çayıcıoğlu 24 Haziran (2 Şevval 1136), Sacmali 2021 s. 231 onayı 22 Haziran. 24 Temmuz'u bu üçü desteklemiyor; 23 mü 24 mü belirsiz, kart değişmedi. Tiflis'in alınışı Sacmali'ye göre 10 Haziran 1723, ikinci kaynak okunmadı | değişmedi |
 | Feshâne taşınması (kart teknik-osmanli-ilk-fabrikalar-atolyeler) | HAKEM | 1833: Kabadayı, IRSH 54 (2009) + Boyacıoğlu, İTÜ tezi (2013, BOA belgeli); TDV 1839. Kabadayı 18.12'de yalnız arama özetiyle, ikisinin tam okuması önceki turda | uygulandı: kart ve m-015172 |
 | Ç-K6-T2K-3 | HAKEM (16.12 kararı) | Metinde kalan '12-21 Temmuz' 12-23 yapıldı; Guildhall şöleni 18 Temmuz | uygulandı: kart seyahat-abdulaziz-1867-ingiltere; ezilen ikinci ic_not birleştirildi |
 | Ç-K6-T2L-15, Ç-K6-DN2-1217-1, Ç-K6-T2L-28 | KAPANDI | Aynı konular Ç-K6-T2A-1 (Misivri-Terkos) ve Ç-K6-T2I-9 (Kânûn-ı Esâsî md. 35) kararlarıyla çözülmüş; kartlar düzeltilmiş | değişiklik gerekmez |
+
+## UMIT 18.12.2026 teyit2 parti 1 (antlasma10) — açık çelişki
+
+| No | Tarih | Oturum | Konu | Kaynaklar | Çelişen iddialar | Hakemli araştırma durumu | Karar |
+|---|---|---|---|---|---|---|---|
+| Ç-UMIT-1218-habsburg-1562 | 18.12 | UMIT 18 ARALIK (kart antlasma10-habsburg-baris-1562) | 1562 Osmanlı–Habsburg ahidnamesi günü | (1) TDV (kartın k1'i; hicrî 969 Ramazan, Mayıs 1562 → kartta 1562-05-05, Ramazan ilk günü varsayımı) · (2) Dumlupınar Üniv. Sosyal Bilimler Dergisi 74 (2022) s. 193-210, DOI 10.51290/dpusbe.1130657 (Jorga 2017:60-62 ve Gökbilgin 1979:143-144 atfıyla: 1 Haziran 1562) · (3) J. D. Tracy, Austrian History Yearbook 52 (2021) s. 85-101 (sekiz yıllık barış; Habsburg nihai metni Petritsch Regesten no. 385 = 2 Ağustos 1562) | atlas 1562-05-05 (hicrî varsayım) ↔ DPÜ SBD 74: 1 Haziran 1562 ↔ Habsburg metni: 2 Ağustos 1562. 1 Haziran de 969 Ramazanı içinde (yaklaşık 5 Mayıs-3 Haziran), hicrî aralıkla uyumlu. | SÜRÜYOR — üçüncü bağımsız kaynak aranacak (Gökbilgin 1979 / Schaendlinger 1983 s. 67-70 / Jorga 2017 birincil okunmadı) | HAKEM GEREKİR; atlas günü DEĞİŞMEDİ (tek kaynak) |
+
+## UMIT 19.12.2026 — teyit2 parti 3 (savaş/antlaşma/olay): hakem bekleyen gün çelişkileri
+
+Hiçbir kartın günü kaynak çifti olmadan DEĞİŞTİRİLMEDİ; her biri kartın ic_not'unda "TEYİT2-3" notuyla beyanlı. Üçüncü bağımsız kaynak aranacak.
+
+| No | Tarih | Oturum | Konu | Kaynaklar | Çelişen iddialar | Hakemli araştırma durumu | Karar |
+|---|---|---|---|---|---|---|---|
+| Ç-UMIT-1219-rodos-1522 | 19.12 | UMIT 19 ARALIK (savas-rodos-1522) | Rodos teslim günü | TDV (başlık 20 Aralık) · Doğan, SDÜ Sosyal Bilimler Dergisi 30 (2013) | kart: başlık 20 Aralık, olay 1522-12-21 ↔ Doğan: antlaşma 21 Aralık, fet 22 Aralık | ARAŞTIRILMADI (üçüncü kaynak) | HAKEM GEREKİR; kart değişmedi |
+| Ç-UMIT-1219-centla-1519 | 19.12 | UMIT 19 ARALIK (centla kartı, uyuşmaz) | Centla muharebesi günü | Moreno Amador, UCM 2020 (15 Mart 1519; Bernal Díaz 12 Mart+3 gün ↔ 25 Mart tartışması) | kart 25 Mart ↔ ikinci kaynak 15 Mart 1519 | ARAŞTIRILMADI | HAKEM GEREKİR; kart değişmedi |
+| Ç-UMIT-1219-otranto-1481 | 19.12 | UMIT 19 ARALIK (otranto kartı, uyuşmaz) | Otranto tahliye günü | Eroğlu, Mediterranean Journal of Humanities 2011 (10 Ağustos 1481) | kart 10 Eylül 1481 ↔ 10 Ağustos 1481 (bir ay hatası olabilir) | ARAŞTIRILMADI | HAKEM GEREKİR; kart değişmedi |
+| Ç-UMIT-1219-kasrisirin-1639 | 19.12 | UMIT 19 ARALIK | Kasr-ı Şirin tasdik günü | Kılıç, Fırat Ü. İlahiyat Dergisi 5 (2000): tasdik Evâil-i Şevvâl 1049 / Ocak 1640 | kart ic_not: Şâban 1049 başı / Kasım 1639 sonu (imza 17 Mayıs 1639 uyumlu) | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-canakkale-1656 | 19.12 | UMIT 19 ARALIK | Çanakkale (Bozcaada) 1656 günleri | Bostan, Tarih Dergisi 71 (2020): savaş 26 Haziran, Bozcaada teslimi 13 Temmuz (21 Ramazan 1066) · Katib Çelebi: 25 Haziran | kart 13 Temmuz'u savaş günü sayıyor | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-atina-1687 | 19.12 | UMIT 19 ARALIK | Atina kuşatma başlangıcı | ikinci kaynak: 19 Eylül (patlama 26/27 Eylül, Venedik çekilişi 4-8 Nisan 1688 uyumlu) | kart 21 Eylül | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-lugos-1695 | 19.12 | UMIT 19 ARALIK | Lugos seferi hareket günü | Akgül: 20 Haziran 1695 Edirne | kart 30 Haziran | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-karmati-971 | 19.12 | UMIT 19 ARALIK (fatimi-ek1-karmati-kahire-onunde) | Karmatî–Fâtımî savaş günü | Erbaş, DEÜİFD LIX (2024) s.134: 1 Rebîülevvel 361 = 22 Aralık 971 (bozgun 3 Rebîülevvel = 24 Aralık; makale '4 Aralık' yazıyor, yazım hatası görünüyor) · Cengiz, İhya s.866 | kart olay 0971-01-01 (yıl varsayılanı) | ÇİFT KAYNAK VAR (Erbaş+Cengiz) — kart günü KASA/hakem onayıyla 0971-12-22'ye çekilebilir | ÖNERİ |
+
+BORÇ — ikinci kaynağı OKUNAMAYAN 11 kart (parti 3; tekrar denenmez): hin14-mysore-cocuk-raca-1799 · venedik-antlasma-girit-iskan-1211 (Wisconsin/Setton zaman aşımı, Gasparis 403) · japonya-savas-baski-muhabirleri · savas-adranos-1323 (İSAM güvenlik doğrulaması; engel aşılmadı) · Kallergis · Cremona · Curzola (Treccani yanlış kişi) · Alesia · Crécy (Cambridge paywall) · Japonya kartpostalı (kaynaklar MIT/Dower ailesi, bağımsız değil) · Ayasofya (TDV 403).
+
+## UMIT 19.12.2026 — teyit2 parti 4 (sebep-sonuç/antlaşma4): hakem bekleyen gün çelişkileri
+
+Hiçbir kartın günü kaynak çifti olmadan DEĞİŞTİRİLMEDİ; her biri kartın ic_not'unda "TEYİT2-3" notuyla beyanlı.
+
+| No | Tarih | Oturum | Konu | Kaynaklar | Çelişen iddialar | Hakemli araştırma durumu | Karar |
+|---|---|---|---|---|---|---|---|
+| Ç-UMIT-1219-ahmedpasa-1732 | 19.12 | UMIT 19 ARALIK (antlasma4-ahmed-pasa-1732) | Ahmed Paşa antlaşması günü | KMÜ EFAD 6/2 (2023) s.188 | kart 8 Ocak 1732 ↔ 10 Ocak 1732 | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-belgrad-1521 | 19.12 | UMIT 19 ARALIK (belgrad-1456-1521-yarim-kalan-hedef) | Belgrad'ın düşüşü | Deniz (2025) dn.1 | kart 29 Ağustos 1521 ↔ 30 Ağustos 1521 | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-tebriz-1603 | 19.12 | UMIT 19 ARALIK (sebep-sonuc-tebriz-1603) | Tebriz'in Safevîlerce alınışı | Küpeli, Cihannüma 1/1 (2015) s.98 ↔ Aydoğmuşoğlu | 21 Ekim 1603 ↔ 29 Ekim 1603 | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-hemedan-1730 | 19.12 | UMIT 19 ARALIK (antlasma4-hemedan-1727) | Hemedan'ın kaybı | Demlikoğlu (2014) s.285 (imza 4 Ekim 1727 uyumlu) | kart 2 Temmuz 1730 ↔ 7 Temmuz 1730; eyalet listesi farklı | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-misir-kudus-1516 | 19.12 | UMIT 19 ARALIK (mısır seferi kartı) | Selim I Kudüs ziyareti ve Kahire girişi | Mecitzade FSMVÜ tezi 2024 (Ridâniye 22 Ocak, Kahire 26 Ocak 1517) · TDV 30 · Tercanlı 28 · Yördem/Kadızâde 31 Aralık 1516 | kart Kudüs 29 Aralık, Kahire 24 Ocak | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-habesistan-1541 | 19.12 | UMIT 19 ARALIK (habeşistan kartı) | Gama çıkarması | Whiteway, Hakluyt 1902: Estêvão Massawa 10 Şubat 1541, Cristóvão iç bölge 9 Temmuz 1541 | kart olay 1541-04-10 hiçbir kaynakta yok | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-habsburg-1533 | 19.12 | UMIT 19 ARALIK (Habsburg 1533 kartı) | 1533 ilk antlaşma | Aktaş Kütükçü, DPÜSBD 74 (2022): 22 Haziran 1533, sözlü | kart sonuc.t 1533-01 (elçi kabulü) | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-dulkadir-1522 | 19.12 | UMIT 19 ARALIK (Dulkadir kartı, uyuşmaz) | Dulkadir Eyaleti kuruluşu | Solak, Türkiyat Araştırmaları Dergisi (DergiPark 165249): Ali Bey Haziran 1522'de öldü, Maraş 1523-1531 Karaman Eyaleti'ne bağlı, Dulkadir Eyaleti 1531 sonrası; Köker: Ördekli 13 Haziran 1515 | kart: 1522'de 'Maraş merkezli eyalet'; 'Artukova' üç makalede de yok | ARAŞTIRILMADI | HAKEM GEREKİR (Solak tek kaynak) |
+| Ç-UMIT-1219-bizans-1424 | 19.12 | UMIT 19 ARALIK (antlasma4-bizans-1424, ÇİFT) | Bizans 1424 hükümleri | Delilbaşı, Belleten 40/160 (1976) s.573-588 | kartta 'Silivri ve Terkos hariç' ↔ 'Misivri ve Terkos' | ÇİFT KAYNAK | kart metni düzeltilebilir |
+
+BORÇ — parti 4'te ikinci kaynağı OKUNAMAYAN 15 kart (tekrar denenmez): sened-i-ittifak-1808 (Özkul 2021 gün vermiyor) · portekiz-d-malaka-1511 · timar-sistemi-1432-1827 · antlasma4-nasuh-pasa-1612 · antlasma4-serav-1618 · rusya-petro-baltik-penceresi-1703-1721 (core.ac.uk 403) · ve parti 4-b'den 9 kart (OAPEN Anubis bot denetimi, 403/404/429; engel aşılmadı).
+
+## UMIT 19.12.2026 — teyit2 parti 5 (sebep-sonuç/antlaşma): hakem bekleyen çelişkiler
+
+Hiçbir kartın günü kaynak çifti olmadan DEĞİŞTİRİLMEDİ; hepsi kartın ic_not'unda "TEYİT2-3" notuyla beyanlı.
+
+| No | Tarih | Oturum | Konu | Kaynaklar | Çelişen iddialar | Hakemli araştırma durumu | Karar |
+|---|---|---|---|---|---|---|---|
+| Ç-UMIT-1219-tinos-1715 | 19.12 | UMIT 19 ARALIK (venedik-istendil-tinos-1715) | Tinos'un teslimi | Özçelik 2025 | kart 5 Haziran ↔ 7 Haziran 1715 | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-kefe-1475 | 19.12 | UMIT 19 ARALIK (kirim-eminek-kefe-1475) | Kefe'nin teslimi ve donanma | Akbaş 2017 | kart 6 Haziran, 100 parça ↔ 9 Haziran 1475, 300 gemi ve ~70.000 asker | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-gelibolu-1403 | 19.12 | UMIT 19 ARALIK (gelibolu-1403) | Gelibolu antlaşması günü | Mollaoğlu, AÜ DTCF Tarih Araştırmaları 49/2 (2009): Ocak/Şubat 1403, Manuel onayı 9 Haziran (Dennis'e dayanır, bağımsızlığı sınırlı) | kart olay 1403-06-01 ve 06-15 | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-orseolo-1000 | 19.12 | UMIT 19 ARALIK (orseolo kartı) | Orseolo seferi, Rialto bayrağı | Ortalli (Hırvatça çeviri): bayrak Rialto'da 26 Mayıs 1000; unvan 'dux Veneticorum et Dalmaticorum' | kartta 'doğrudan yönetim yok' ile gerilim | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-sevr-1920 | 19.12 | UMIT 19 ARALIK (sebep-sonuc-sevr-1920) | San Remo ilk toplantısı | Umar-Yenisu, Atatürk Araştırma Merkezi Dergisi 101 (2020): Vakit'e göre 19 Nisan 1920; karar organı 'Yüksek Konsey' | kart 18-26 Nisan, 'Onlar Konseyi' | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-zeyla-1520 | 19.12 | UMIT 19 ARALIK (habesistan-zeyla) | Zeyla'nın alınışı | Özkan 2023, ESAM 4/2: Zeyla 1520'de Özdemir Paşa'since; Habeş Eyaleti Temmuz 1555 | TDV tarihiyle çelişebilir | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-aynalikavak-1779 | 19.12 | UMIT 19 ARALIK | Aynalıkavak hükümleri | Yüksel, Asya Araştırmaları 3/2: 21 Mart 1779 uyumlu; Bug-Dinyester Osmanlı'ya | kart İbrâil-Hotin-Bender, Eflak-Boğdan, Mora hükümleri kaynakta yok | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-kapitulasyon | 19.12 | UMIT 19 ARALIK | Kapitülasyon 'tek taraflı' genellemesi | Delilbaşı, Belleten 1983: 1419 sonrası ahidnameler karşılıklı | kart 'XVIII. yüzyıla kadar tek taraflı'; 1352 tarihi kaynakta yok | ARAŞTIRILMADI | HAKEM GEREKİR |
+| Ç-UMIT-1219-manastir-1540 | 19.12 | UMIT 19 ARALIK (ingiltere-manastirlar) | Waltham manastırının kapanışı | VCH Essex (kartın kendi kaynağı, yeniden okundu): Mart 1540 | atlas m-010973 '1541' | KAYNAK TEK | 1540'a düzeltme önerisi (KASA/hakem) |
+
+Çift teyitli (kart değişikliği gerektirmez, beyanlı): antlasma4-bukovina-1775 (Ungureanu 2025) · ingiltere-armada-1588 (Adams 1988) · antlasma4-memluk-1491 (yalnız yıl düzeyinde; Tunus elçisi Molla Arap, '15 yıl' hükmü ve 1491-05-01 günü teyitsiz).
+
+BORÇ — parti 5'te ikinci kaynağı OKUNAMAYAN 15 kart (tekrar denenmez): fatimi · danimarka ×2 (kopenhag-1658 ve bir başkası; bu turda yeni kaynak aranmadı) · topkapi · bocskai · sian · antlasma4-venedik-1503 · zuo · japonya · hb2-friedrich-silezya-notlari-1740 (aranmadı) · ziyadi · hindistan-1858 · üstünlük-1534 · çin-ahmed-1282 (parliament.uk 403) · manastir dışı. Nedenler: TDV 403, ham PDF'in metin katmanı çıkmadı, Setton zaman aşımı, bağımsız kaynak bulunamadı.

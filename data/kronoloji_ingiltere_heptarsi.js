@@ -23,7 +23,7 @@
 // ---------------------------------------------------------------------------
 window.KRONOLOJI_INGILTERE_HEPTARSI = [
 
-{ kimlik:"m-038190","toprak":false,  t:"0449-01-01", b:"Hengist ve Horsa Britanya'ya çıktı (geleneksel tarih)", tur:"isgal", onem:4, dunya:2, kapsam:"ic",
+{ taraflar: ["kent-kralligi"], "kunye_disi":true, kimlik:"m-038190","toprak":false,  t:"0449-01-01", b:"Hengist ve Horsa Britanya'ya çıktı (geleneksel tarih)", tur:"isgal", onem:4, dunya:2, kapsam:"ic",
   etiket:["siyaset","goc","konu-siyasi"], yer_id:"",
   d:"Bede'e göre Martian'ın imparator olduğu 449'da Vortigern'in çağrısıyla Saksonlar Britanya'ya geçti; ilk komutanları Hengist ve Horsa kabul edilir. Anglo-Saxon Chronicle de aynı gelişi kaydeder; bu, Roma sonrası Britanya'da Germen yerleşiminin geleneksel başlangıcıdır.",
   kaynak:"Bede, Historia Ecclesiastica I.15 (Fordham çevirisi, https://sourcebooks.web.fordham.edu/basis/bede-book1.asp): \"In the year of our Lord 449 ... The two first commanders are said to have been Hengist and Horsa\"; Anglo-Saxon Chronicle 449 (Ingram, https://avalon.law.yale.edu/medieval/ang05.asp): \"Hengest and Horsa, invited by Wurtgern ... landed in Britain\"",

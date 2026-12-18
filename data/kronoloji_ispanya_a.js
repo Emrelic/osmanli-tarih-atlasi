@@ -29,7 +29,7 @@ window.KRONOLOJI_ISPANYA_A = [
   d:"Târık'ın Berberî ordusu ile Kral Rodrigo'nun Vizigot ordusu sekiz gün süren bir savaşa tutuştu; Vizigot ordusu ağır bir yenilgiye uğradı. Rodrigo'nun akıbeti kaynaklarda ihtilâflıdır; zaferin ardından Toledo ve ülkenin çoğu kısa sürede Müslümanların eline geçti.",
   kaynak:"TDV İslâm Ansiklopedisi, 'TÂRIK b. ZİYÂD': «İki ordu arasında sekiz gün devam eden savaş sonunda Vizigot ordusu ağır bir yenilgiye uğradı (5 Şevval 92 / 26 Temmuz 711)»; Lane-Poole, The Moors in Spain, bölüm I-II (Gutenberg #37223): savaş 'Guadalete yakınında Wady Bekka'da' (gün yok).",
   ic_not:"Gün TDV'den (5 Şevval 92 / 26 Temmuz 711), savaşın SEKİZ gün sürdüğü ve bu günün sonuç günü olduğu TDV cümlesinden anlaşılır; savaşın başlangıç günü okunmadı. Savaşın günü ve yeri (Guadalete/Wady Bekka) için başka rivayetler bulunabilir; okunmadı. ÖNERİ (koordinatöre): s: zincirlerindeki yıl hassasiyetli 0711-01-01 ucunun 0711-07-26'ya taşınması değerlendirilsin; künye değişikliği bu dosyada YAPILMADI." },
-{ kimlik:"m-038231", t:"0755-08-14", b:"Abdurrahman b. Muâviye Endülüs'e çıktı (Münekkeb/Almuñécar)", tur:"hanedan", onem:4, dunya:3, kapsam:"ic",
+{ taraflar: ["endulus-emevi"], "kunye_disi":true, kimlik:"m-038231", t:"0755-08-14", b:"Abdurrahman b. Muâviye Endülüs'e çıktı (Münekkeb/Almuñécar)", tur:"hanedan", onem:4, dunya:3, kapsam:"ic",
   etiket:["siyaset","endulus","emevi","hanedan"],
   yer_id:"Almuñécar",
   d:"Abbâsîlerden kaçan Emevî şehzâdesi Abdurrahman b. Muâviye, Endülüs'teki Emevî mevâlîsinin vaadi üzerine bir gemiyle Gırnata sahilinde Münekkeb'e çıktı ve kısa sürede taraftar topladı. Bir yıl sonra Kurtuba'da iktidarı ele geçirerek Endülüs Emevî emirliğini kuracaktır.",

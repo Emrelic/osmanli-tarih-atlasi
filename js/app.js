@@ -19102,7 +19102,7 @@ function kronoTemsilEdiliyor(k, derin) {
       // `t` yok = devlet ufuktan sonra da sürüyor (açık uç): `mg > null` tuzağı pencereyi yanlış kapatırdı.
       var fg = kronoGun(d.f), tg = kronoGun(d.t);
       if (mg === null) olculemedi++;
-      else if ((fg !== null && mg < fg) || (tg !== null && mg > tg)) {
+      else if (!m.kunye_disi && ((fg !== null && mg < fg) || (tg !== null && mg > tg))) {
         pencereDisi.push("OLAY_TARAF " + m.t + " → " + id + " [" + d.f + ", " + d.t + "]");
         return;
       }
