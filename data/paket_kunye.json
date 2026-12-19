@@ -567,8 +567,8 @@
     },
     {
      "yol": "data/kronoloji_arabistan.js",
-     "sha": "9a2eb530f0d57f1b",
-     "bayt": 54228
+     "sha": "0aa13eee3dfcfb71",
+     "bayt": 54270
     },
     {
      "yol": "data/kronoloji_atina_dukaligi.js",
@@ -701,7 +701,7 @@
      "bayt": 173288
     }
    ],
-   "bayt": 2021987
+   "bayt": 2022031
   },
   {
    "paket": "data/paket_13.js",
