@@ -296,7 +296,7 @@ window.KRONOLOJI_GURCISTAN = [
   etiket:["toprak-kayip","siyaset","konu-askeri","konu-siyasi","konu-darbe"],
   yer_id:"Kutaisi",
   d:"Artan Rus baskısına direnmeye devam eden İmereti Krallığı'nın son kralı II. Solomon, Rus birliklerinin başkent Kutaisi'yi ele geçirmesiyle tahttan indirildi. İmereti böylece fiilen sona erdi ve doğrudan Rus idaresine bağlandı; Solomon, Osmanlı topraklarına kaçarak sürgünde öldü (1815).",
-  kaynak:"devletler.js imereti künyesi + data/olaylar_ek16.js (standart akademik kaynak, zaten doğrulanmış)" },
+  kaynak:"ESBE «Имеретия», https://ru.wikisource.org/wiki/ЭСБЕ/Имеретия: Kutaisi 20 Şubat 1810'da (Jülyen) = 4 Mart 1810'da Rusya'ya yemin etti · EB1911 «Imeretia», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Imeretia: 1803'te vasal, 1810'da ilhak (19.12.2026 okundu)" },
 
 // === F) RUS İDARESİ DÖNEMİ — kısa köprü (1811-1829) ===========================
 { kimlik:"m-014637","toprak":false,  t:"1811-01-01", b:"Gürcü Ortodoks Kilisesi'nin otosefalisinin kaldırılması", tur:"din", onem:4, dunya:1, kapsam:"dis",

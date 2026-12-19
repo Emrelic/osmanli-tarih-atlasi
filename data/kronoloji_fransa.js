@@ -697,7 +697,7 @@ window.KRONOLOJI_FRANSA = [
 { kimlik:"m-014588","toprak":true,  t:"1809-05-17", b:"Papalık topraklarının Fransa'ya ilhakı", tur:"isgal", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["isgal","din","konu-askeri","konu-din"],
   d:"Napolyon, Kıta Ablukası'na direnen Papa VII. Pius'un topraklarını imparatorluğa ilhak etti; Papa'yı aforoz etmesi üzerine Fransız kuvvetleri onu tutuklayıp 1814'e kadar hapsetti.", ic_not_d:"Olay, `data/devletler.js`teki Papalık Devleti kaydında zaten işlenmiştir; bu maddede Fransa cephesinden özetlenir.",
-  kaynak:"data/devletler.js (Papalık Devleti kaydı) — Ambrogio Caiani, 'To Kidnap a Pope' (Yale UP, 2021)", yer_id:"Viyana" },
+  kaynak:"Enciclopedia dei Papi (Treccani) «Pio VII», https://www.treccani.it/enciclopedia/pio-vii_(Enciclopedia-dei-Papi)/ (19.12.2026 okundu). Kaynağın verdiği: 17 Mayıs 1809 (Viyana'da imzalanan ilhak kararı)", yer_id:"Viyana" },
 
 { kimlik:"m-014671","toprak":false,  t:"1812-06-24", b:"Napolyon'un Rusya Seferi'nin başlaması", tur:"savas", onem:5, dunya:5, kapsam:"dis", yer_id:"Moskova",
   etiket:["askeri","savas","kayip","konu-askeri"],
