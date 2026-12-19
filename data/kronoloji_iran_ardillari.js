@@ -422,7 +422,7 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
   onem:3, dunya:3, kapsam:"ic", etiket:["mimari","kultur","din","imar","konu-din","konu-kultur","konu-imar"],
   yer_id:"Sultâniye",
   d:"Olcaytu'nun Sultâniye'de yaptırdığı türbe İlhanlı sanatının bugüne ulaşan en görkemli eseridir; şehir hânedanın yıkılışından sonra hızla küçülmüş, geriye bu türbe kalmıştır.", ic_not_d:"🔴 KAYNAK HAKKINDA — AÇIKÇA: TDV'de Sultâniye ŞEHRİ maddesi BULUNAMADI. `sultaniyye` slug'ı HTTP 200 döndürüyor ve başlığı 'SULTÂNİYYE' yazıyor, ama açılan madde MEMLÜK ORDUSUNDAKİ KAPIKULU BİRLİKLERİDİR — şehirle ilgisi yoktur (`CLAUDE.md §4` ② tuzağı, gövde okunarak yakalandı). `sultaniye` · `sultaniye--sehir` · `sultaniyye--sehir` · `sultaniye-sehri` · `olcaytu-turbesi` sluglarının hepsi 302'dir. ⚠️ TARİH HAKKINDA: 1313 yılı bir BEYANDIR, TDV'den alınmamıştır.",
-  kaynak:"bulunamadı — TDV'de Sultâniye şehri/Olcaytu Türbesi maddesi yok; beş slug sınandı" },
+  kaynak:"bulunamadı — TDV'de Sultâniye şehri/Olcaytu Türbesi maddesi yok; beş slug sınandı; 19.12.2026: EB1911 ve açık erişimli temel kitaplarda arandı, bulunamadı" },
 
 { kimlik:"m-007984","toprak":false,  taraflar:["ilhanli"], t:"1310-01-01", b:"Reşîdüddin Fazlullāh Câmiu't-tevârîh'i tamamlayıp Olcaytu'ya sundu", gun:"1310", ic_not_gun:"1310 — yıl hassasiyeti · TDV `ilhanlilar`, `celayirliler`, `muzafferiler`, `serbedariler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"bilim",
   onem:4, dunya:4, kapsam:"ic", etiket:["bilim","tarih","kultur","kitap","konu-bilim","konu-kultur"],

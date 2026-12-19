@@ -145,7 +145,7 @@ window.KRONOLOJI_PORTEKIZ = [
 { kimlik:"m-010274","toprak":false,  t:"1495-10-25", b:"I. Manuel tahta çıktı", tur:"hukumdar", onem:4, dunya:1, kapsam:"ic", yer_id:"Lizbon",
   etiket:["hanedan","konu-hanedan"],
   d:"II. João'nun vârissiz ölümüyle uzak akrabası Manuel tahta çıktı; otuz yıl sürecek saltanatı boyunca Vasco da Gama'nın Hindistan yolu, Kalikut'tan Malaka'ya bütün Hint Okyanusu imparatorluğunun kuruluşu ve Manuelino sanat üslubunun altın çağı yaşandı — tarihyazımında bu dönem 'I. Manuel'in Altın Çağı' olarak anılır.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI, yıl standart akademik kronolojiyle teyitli" },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Emanuel I.», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Emanuel_I. (19.12.2026 okundu). Kaynağın verdiği: 1495 (EB); 25 Ekim EB'de yok [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-010279","toprak":false,  t:"1496-12-05", b:"Yahudi ve Müslümanların sürgün fermanı", tur:"din", onem:4, dunya:2, kapsam:"ic", yer_id:"Lizbon",
   etiket:["din","sosyal","konu-din","konu-sosyal","konu-demografi"],
@@ -215,7 +215,7 @@ window.KRONOLOJI_PORTEKIZ = [
 { kimlik:"m-010520","toprak":false,  odak_yer:["Lizbon"], t:"1512-01-01", b:"Ordenações Manuelinas — birleşik hukuk kodu yürürlüğe girdi", tur:"reform", onem:3, dunya:1, kapsam:"ic", yer_id:"", kapsam_genis:true,
   etiket:["reform","konu-islahat","konu-hukuk"],
   d:"I. Manuel, Portekiz'in dağınık örfî hukukunu ve kraliyet fermanlarını beş kitap hâlinde tek bir kodda topladı (Ordenações Manuelinas). Kod, matbaanın yaygınlaşmasından yararlanarak krallığın her yerinde aynı hukukun uygulanmasını sağlayan ilk basılı Portekiz hukuk derlemesiydi.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI, TDV bu taneciği kapsamıyor, dayanak: standart akademik kaynak" },
+  kaynak:"bulunamadı — gün DOĞRULANMADI, TDV bu taneciği kapsamıyor, dayanak: standart akademik kaynak; 19.12.2026: EB1911 ve açık erişimli temel kitaplarda arandı, bulunamadı" },
 
 { kimlik:"m-010550","toprak":false,  t:"1514-01-01", b:"Belém Kulesi'nin inşaatı başladı", tur:"kultur", onem:3, dunya:1, kapsam:"ic", yer_id:"Lizbon",
   etiket:["kultur","konu-kultur","konu-imar"],
