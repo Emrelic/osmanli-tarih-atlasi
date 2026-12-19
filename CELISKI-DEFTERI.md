@@ -1456,3 +1456,15 @@ BORÇ — parti 5'te ikinci kaynağı OKUNAMAYAN 15 kart (tekrar denenmez): fati
 · Mevcut madde ↔ kaynak: tairona 1050 maddesi, kaynaklardaki 900 ve 1000 ile çelişiyor · kedah-kadaram 1068 ve 1069 maddeleri aynı olay gibi (mükerrer şüphesi) · inuit mevcut 3 maddeye gün/kaynak güncellemesi önerildi (1721-07-03, 1771-08-12, 1576 Ağustos sonu) — uygulanmadı · tikal-mutul m-020646: gün 0682-05-03 (Calvin/FAMSI) — mevcut madde güncellemesi, uygulanmadı.
 · Gün çelişkileri: chamorro 1684 ayaklanması Hezel 13 Temmuz, bir Guampedia özeti 23 Temmuz (özet okunamadı) · tahiti Te Feipi günü Newbury 11 Kasım, mevcut madde 12 Kasım; II. Pomare'nin ölümü Newbury içinde 1821/1822 dalgalanması · buton Bungaya: Velthoen 1669 anlatımı, genel kabul 18 Kasım 1667 imza günü · sipsong-panna Tao Sida Kham'ın ölümü Li Fuyi 1413, Gao Lishi 1430.
 Ayrıntı: oturum scratchpad'i bosluk-A/bosluk-B (kalıcı değil); özetler ilgili maddelerin ic_not_d alanında.
+
+### BOŞLUK DALGA 2 (EMRELIC, 20 Aralık 2026, dal emrelic-kron-bosluk2-1220)
+
+Kaynak–künye ve kaynak–kaynak çelişkileri (hakem bekliyor; yazılmış maddelerde gün/yıl düzeyi korunmuştur):
+- **frigya:** künye özeti Midas'ı c. MÖ 738-696'ya ve ölümünü Kimmer saldırısına bağlar; DeVries ve ark., Antiquity 77 (2003): Yıkım Tabakası ~MÖ 800, Kimmer-Midas bağı çözülmüş sayılır, Midas MÖ 709'da hâlâ aktif. Künye özeti gözden geçirilmeli (düzeltme uygulanmadı).
+- **ispanyol-oran-1:** Oran'ın düşüşü 17 Mayıs 1509 (TDV/künye) ↔ 18 Mayıs 1509 (Centro Virtual Cervantes, özetten). TDV günü kaldı.
+- **doğu-anglia:** Danelaw yerleşimi 879 sonrası ↔ 880 (Hadley & Richards 2016); hakemli teyit yok. Künye sonu 927 ↔ 917 Edward ilhakı okunmadı.
+- **shs-devleti:** Narodno Vijeće'nin iktidarı alışı 19 Ekim (Ivašković 2024) ↔ 6 Ekim (Vikipedi, kullanılmadı); madde yazılmadı.
+- **maldivler:** Gan devri 29 Mart 1976 (Hansard) ↔ 31 Mart (FRUS) ↔ 1 Nisan (ikincil); 1965 anlaşmasının sonu Hansard Haziran 1976 'yürürlükte' ↔ Nasir mektubu 9 Mayıs ↔ Hansard 7 Ekim 1976 (madde hukuki sonla yazıldı). 1968-11-11 günü künyeden, teyitsiz.
+- **timor-leste:** işgal günü 5 (NAA) / 7 (çoğunluk) / 8 Aralık 1975 (EBSCO), hakemsiz; bu madde yazılmadı. Santa Cruz can kaybı 50-100 (Amnesty) ↔ ~250-271 (ETAN/CAVR); maddede sayı yok.
+- **tazmanya:** Flinders Adası varışı 1835 (ADB) ↔ 1830/1832-33 (diğer); Oyster Cove 1847 (ADB) ↔ 1856 (Vikipedi, reddedildi); Risdon Cove ölü sayısı 3 / 5-6 / 30 / 40-50+.
+- **yanomami:** 1992 homologasyon günü 24 / 25 / 26 Mayıs (Brasil de Fato 25, hükûmet raporu 26/05, UnB 24 Haziran kaydı); madde yıl düzeyinde.

@@ -5108,7 +5108,24 @@ window.DEVLETLER = [
     { kimlik:"m-029614", odak_yer:["Varşova"], t:"1939-10-06", tur:"son", b:"Son Polonya birliklerinin direnişi sona erdi", kaynak:"USHMM invasion-of-poland-fall-1939" }
   ]
 },
-{ id:"shs-devleti", ad:"Slovenler, Hırvatlar ve Sırplar Devleti (Država SHS)", tur:"devlet", bolge:"balkanlar", harita:"yugoslavya", f:"1918-10-29", t:"1918-12-01", ozet:"Habsburg monarşisinin dağılışında Zagreb Saboru'nun 29 Ekim 1918'de kopuşuyla kurulan Güney Slav devleti; 1 Aralık 1918'de Sırbistan Krallığı ile birleşip Sırp-Hırvat-Sloven Krallığı'nı oluşturdu.", kaynak:"HAYALET-UYGULA EMRELİC gece-125 (KASA PAZAR 6 Kasım 2026); 1918-10-29 ve 1918-12-01 kronoloji maddeleri (olaylar_ok109, olaylar_sessiz_borc_0919)" },
+{ id:"shs-devleti", ad:"Slovenler, Hırvatlar ve Sırplar Devleti (Država SHS)", tur:"devlet", bolge:"balkanlar", harita:"yugoslavya", f:"1918-10-29", t:"1918-12-01", ozet:"Habsburg monarşisinin dağılışında Zagreb Saboru'nun 29 Ekim 1918'de kopuşuyla kurulan Güney Slav devleti; 1 Aralık 1918'de Sırbistan Krallığı ile birleşip Sırp-Hırvat-Sloven Krallığı'nı oluşturdu.", kaynak:"HAYALET-UYGULA EMRELİC gece-125 (KASA PAZAR 6 Kasım 2026); 1918-10-29 ve 1918-12-01 kronoloji maddeleri (olaylar_ok109, olaylar_sessiz_borc_0919)",
+  kronoloji: [
+    { kimlik:"m-039573",
+      t: "1918-10-29",
+      tur: "kurulus",
+      b: "Zagreb'de Hırvat Sabor'u Habsburg'dan kopuşu ve Slovenler, Hırvatlar ve Sırplar Devleti'ni ilan etti; yetki Narodno Vijeće'ye devredildi.",
+      kaynak: "Igor Ivašković, Law and History Review 42/4 (2024), s.893-913 (okundu)",
+      ic_not_d: "Kaynak 29 Ekim tarihli Sabor kararını verir. Narodno Vijeće'nin iktidarı alışı için 19 Ekim (Ivašković) / 6 Ekim (Vikipedi, kullanılmadı) farkı var; o madde yazılmadı."
+    },
+    { kimlik:"m-039574",
+      t: "1918-12-01",
+      tur: "birlesme",
+      b: "Narodno Vijeće heyeti Adres'i sundu, Prens Aleksandar Proklamasyon'u okudu; Sırbistan ile SHS Devleti birleşip Sırp-Hırvat-Sloven Krallığı kuruldu.",
+      kaynak: "Igor Ivašković, Law and History Review 42/4 (2024), s.893-913 (okundu)",
+      ic_not_d: "Ante Pavelić Adres'i okudu; Gregoryen tarih."
+    }
+  ]
+},
 { id:"yugoslavya", ad:"Sırp-Hırvat-Sloven Krallığı (SHS)", tur:"krallik", bolge:"balkanlar",
   f:"1918-12-01", t:"1945-11-29", ic_not_t:"pencere ucu, ölçüm değil (D210): 1945 ufkundan sonra bitti — krallığa son: TDV yugoslavya '29 Kasım 1943' (AVNOJ) — 1945 değil, kaynak ÇELİŞKİSİ bildirildi. 1941-04-17 teslim ve bölünme ARADA: [[hirvatistan-bagimsiz]] vb. Künye ülke sürekliliğidir (② GENİŞLET)", baskent:"Belgrad", harita:"yugoslavya",
   ozet:"Sırbistan Krallığı ile Avusturya-Macaristan'ın güney Slav topraklarının birleşmesinden doğan krallık; 1929'da \"Yugoslavya\" adını aldı. (1945 ufkundan sonra da sürdü — t: pencere ucu.)",
@@ -19966,7 +19983,31 @@ window.DEVLETLER = [
     { kimlik:"m-019359", odak_yer:["Sart"], t:"-0584-05-28", tur:"antlasma", b:"Güneş tutulması sonrası Alyattes ile Kyaxares barış yapar; Halys sınır olur.", kaynak:"Livius 'Cappadocia' (livius.org/articles/place/cappadocia/); 28 Mayıs MÖ 585 = -0584-05-28" },
     { kimlik:"m-019376", odak_yer:["Sart"], t:"-0545-01-01", tur:"son", b:"Kyros Kroisos'u yener, Sardes düşer (MÖ 546).", kaynak:"Britannica 'Lydia' (britannica.com/EBchecked/topic/352634/Lydia); Livius 'Cappadocia' c. MÖ 547" }
   ] },
-{ id:"frigya", ad:"Frigya Krallığı (Gordion, Midas)", tur:"krallik", bolge:"anadolu", f:"-0799-01-01", ic_not_gece_f:"gece kararı (18.12.2026, devletsiz): künye f -0739-01-01 → -0799-01-01. Gordion Erken Frig kalesi ve MÖ ~800 yıkım tabakası (DeVries ve ark., Antiquity 77, 2003).", t:"-0675-01-01", baskent:"Gordion", ozet:"Midas’ın Gordion’daki iktidarı (c. MÖ 738-696, Asur kayıtlarındaki Mit-ta-a ile özdeşliği tartışmalı) – Lidya’nın Kimmerleri geri püskürtüp Frigya’yı alması (c. MÖ 625). Kesinlik yüzyıl/onyıl; Gordion ana yanık tabakasının MÖ ~800’e çekilmesi (radyokarbon/dendrokronoloji) ve Kimmer yıkımı anlatısı tartışmalıdır — f ve t Midas/Lidya literatüründen yaklaşık sınırlardır, kuruluş tarihi değildir.", kaynak:"TDV Islam Ansiklopedisi, ANADOLU maddesi (https://islamansiklopedisi.org.tr/anadolu); Treccani Dizionario di Storia 'Frigia' (https://www.treccani.it/enciclopedia/frigia_(Dizionario-di-Storia)/) — «Frig Devleti’nin, Kafkaslar üzerinden gelen göçebe Kimmerler tarafından milâttan önce 676 yılında yıkılmasından sonra ... [Treccani:] Il regno di F. cadde per l’invasione dei cimmeri (680-670 a.C.)»", ic_not:"DUNYA-1102 hücre 7 (KASA, 2 Kasım 2026): teyit çift teyit. Önceki kaynak (worldhistory.org Phrygia timeline (Midas c. 738-696, Lidya c. 625); Eusebius Chr) dayanak olamaz, değiştirildi. ÇELISKI: atlas t=-0624 (MO 625, Lidya'nin Frigya'yi almasi; worldhistory/Eusebius dayanakli). TDV Frig devletinin Kimmerlerce MO 676'da yikildigini yazar (esas); Treccani bagimsiz olarak Kimmer istilasi 680-670 der. Oneri t=-0675 (MO 676, TDV). Atlas t=625 yalniz Lidya-etkisi/Kimmer sonrasi evre; Eusebius'un Midas olumu 695/696 gelenegi ayri bir gorus (okunmadi). f=-0737 (Midas c. 738) bu turda akademik kaynakla teyit edilemedi -> f 'okunmadi'. Uygulamadan once Frigya sonrasi Lidya toprak devri kronolojisi (Degismez 2) kontrol edilmeli; karar caller'da. ANTIK-FRIG-1113 (13 Kasım 2026): f -0737 → -0739: Midas c.738 teyitsizdi; Gordion Tümülüs MM iç oda kerestesi dendrokronolojiyle MÖ ~740 (Darbyshire, Expedition 57/3, 2015; DeVries/Kuniholm/Sams/Voigt, Antiquity 77/296, 2003; olaylar_arkeoloji_d2-anadolu-ege.js maddesi -0739; KASA kararı: f -0739 KALIR — daha erken olabilir (Kealhofer vd. 2019: başkent MÖ 9. yy başı, yüzyıl hassasiyeti). Gordion'da Kimmer yıkımından Pers'e (MÖ 676-546) Lidya etkisi belirsiz: Penn Gordion kronolojisi Orta Frig ~800-540 / Geç Frig 540-330 böler, Küçük Höyük'te Lidya çanak çömleği Lidya kontrolünü gösterir, başlangıç tarihi hakemli kaynakta yok; bu dilim Gordion'da beyanlı __BOSLUK__) — Gordion'da MÖ ~740'ta kral düzeyinde Frig iktidarının ilk kaynaklı tanığı; f 'ilk kaynaklı tanık', kuruluş tarihi DEĞİL. Kealhofer/Grave/Voigt 2019 Radiocarbon 61(2): Frig başkentinin MÖ 9. yy başında doğuşu — künye f bu yüzden yüzyıl kadar geç olabilir (YÜKSEK/DÜŞÜK kronoloji farkı; karar Emre'de). t=-0675 TDV esas; Gordion'da Kimmer yıkımı kanıtı yok (Amrhein vd. 2015), yıkım tabakası MÖ ~800.", boya_gerekli:true, kronoloji:[] },
+{ id:"frigya", ad:"Frigya Krallığı (Gordion, Midas)", tur:"krallik", bolge:"anadolu", f:"-0799-01-01", ic_not_gece_f:"gece kararı (18.12.2026, devletsiz): künye f -0739-01-01 → -0799-01-01. Gordion Erken Frig kalesi ve MÖ ~800 yıkım tabakası (DeVries ve ark., Antiquity 77, 2003).", t:"-0675-01-01", baskent:"Gordion", ozet:"Midas’ın Gordion’daki iktidarı (c. MÖ 738-696, Asur kayıtlarındaki Mit-ta-a ile özdeşliği tartışmalı) – Lidya’nın Kimmerleri geri püskürtüp Frigya’yı alması (c. MÖ 625). Kesinlik yüzyıl/onyıl; Gordion ana yanık tabakasının MÖ ~800’e çekilmesi (radyokarbon/dendrokronoloji) ve Kimmer yıkımı anlatısı tartışmalıdır — f ve t Midas/Lidya literatüründen yaklaşık sınırlardır, kuruluş tarihi değildir.", kaynak:"TDV Islam Ansiklopedisi, ANADOLU maddesi (https://islamansiklopedisi.org.tr/anadolu); Treccani Dizionario di Storia 'Frigia' (https://www.treccani.it/enciclopedia/frigia_(Dizionario-di-Storia)/) — «Frig Devleti’nin, Kafkaslar üzerinden gelen göçebe Kimmerler tarafından milâttan önce 676 yılında yıkılmasından sonra ... [Treccani:] Il regno di F. cadde per l’invasione dei cimmeri (680-670 a.C.)»", ic_not:"DUNYA-1102 hücre 7 (KASA, 2 Kasım 2026): teyit çift teyit. Önceki kaynak (worldhistory.org Phrygia timeline (Midas c. 738-696, Lidya c. 625); Eusebius Chr) dayanak olamaz, değiştirildi. ÇELISKI: atlas t=-0624 (MO 625, Lidya'nin Frigya'yi almasi; worldhistory/Eusebius dayanakli). TDV Frig devletinin Kimmerlerce MO 676'da yikildigini yazar (esas); Treccani bagimsiz olarak Kimmer istilasi 680-670 der. Oneri t=-0675 (MO 676, TDV). Atlas t=625 yalniz Lidya-etkisi/Kimmer sonrasi evre; Eusebius'un Midas olumu 695/696 gelenegi ayri bir gorus (okunmadi). f=-0737 (Midas c. 738) bu turda akademik kaynakla teyit edilemedi -> f 'okunmadi'. Uygulamadan once Frigya sonrasi Lidya toprak devri kronolojisi (Degismez 2) kontrol edilmeli; karar caller'da. ANTIK-FRIG-1113 (13 Kasım 2026): f -0737 → -0739: Midas c.738 teyitsizdi; Gordion Tümülüs MM iç oda kerestesi dendrokronolojiyle MÖ ~740 (Darbyshire, Expedition 57/3, 2015; DeVries/Kuniholm/Sams/Voigt, Antiquity 77/296, 2003; olaylar_arkeoloji_d2-anadolu-ege.js maddesi -0739; KASA kararı: f -0739 KALIR — daha erken olabilir (Kealhofer vd. 2019: başkent MÖ 9. yy başı, yüzyıl hassasiyeti). Gordion'da Kimmer yıkımından Pers'e (MÖ 676-546) Lidya etkisi belirsiz: Penn Gordion kronolojisi Orta Frig ~800-540 / Geç Frig 540-330 böler, Küçük Höyük'te Lidya çanak çömleği Lidya kontrolünü gösterir, başlangıç tarihi hakemli kaynakta yok; bu dilim Gordion'da beyanlı __BOSLUK__) — Gordion'da MÖ ~740'ta kral düzeyinde Frig iktidarının ilk kaynaklı tanığı; f 'ilk kaynaklı tanık', kuruluş tarihi DEĞİL. Kealhofer/Grave/Voigt 2019 Radiocarbon 61(2): Frig başkentinin MÖ 9. yy başında doğuşu — künye f bu yüzden yüzyıl kadar geç olabilir (YÜKSEK/DÜŞÜK kronoloji farkı; karar Emre'de). t=-0675 TDV esas; Gordion'da Kimmer yıkımı kanıtı yok (Amrhein vd. 2015), yıkım tabakası MÖ ~800.", boya_gerekli:true, kronoloji:[
+    { kimlik:"m-039562",
+      t: "-0800-01-01",
+      tur: "savas",
+      b: "Gordion'da Erken Frig kalesi büyük bir yangınla yıkıldı (Yıkım Tabakası); radyokarbonla yaklaşık MÖ 800 dolayı tarihlendi.",
+      kaynak: "DeVries, Kuniholm, Sams, Voigt, 'New dates for Iron Age Gordion', Antiquity 77/296 (2003), s.1-4 (okundu)",
+      kaynak_turu: "arkeoloji",
+      ic_not_d: "Aralık: tohum MÖ 827-803 (2σ), kamış ~845-800; eski tahmin ~700 idi. Neden (kaza/saldırı) bu kaynakta hükme bağlanmadı; 'savas' etiketi kuşkulu, 'idari' de seçilebilir. [yalnız yıl teyitli; gün teyitsiz]"
+    },
+    { kimlik:"m-039563",
+      t: "-0740-01-01",
+      tur: "kultur-sanat",
+      b: "Gordion'daki Tümülüs MM'nin ahşap mezar odasının ağaçları bu yıl dolayında kesildi; mezar uzun süre Midas'a atfedilmişti.",
+      kaynak: "DeVries, Kuniholm, Sams, Voigt, Antiquity 77/296 (2003), s.1-4 (okundu)",
+      kaynak_turu: "arkeoloji",
+      ic_not_d: "Kesim tarihi MÖ 740 (+7/-3), 743-741 olasılığı yüksek; 718 ±1 eski tarihtir. Bu tarih MM'nin Midas'a ait olma ihtimalini ortadan kaldırır. [yalnız yıl teyitli; gün teyitsiz]"
+    },
+    { kimlik:"m-039564",
+      t: "-0709-01-01",
+      tur: "hukumdar",
+      b: "Midas MÖ 709'da hâlâ Asur kayıtlarında etkin Frig kralı olarak anılır.",
+      kaynak: "DeVries, Kuniholm, Sams, Voigt, Antiquity 77/296 (2003), s.1-4 (okundu; Asur kayıtlarına dolaylı atıf)",
+      ic_not_d: "Asur kayıt yayınından (Sargon II) doğrulanmadı; DENENMEDİ. [yalnız yıl teyitli; gün teyitsiz]"
+    }
+  ] },
 { id:"urartu", ad:"Urartu Krallığı", tur:"krallik", bolge:"anadolu", f:"-0859-01-01", t:"-0589-01-01", baskent:"Tuspa (Van)", ozet:"Aramu MO ~860-840 – Med fethi MO ~590 (baska gorus: Ahamenis MO 547). Kesinlik yil, guven orta.", kaynak:"Encyclopaedia Iranica, 'URARTU IN IRAN' (W. Kleiss; https://iranicaonline.org/articles/urartu-in-iran/); Treccani Dizionario di Storia 'Urartu' (https://www.treccani.it/enciclopedia/urartu_(Dizionario-di-Storia)/); TDV ASYA/AGRI maddeleri — «They achieved political unity in the middle of the 9th century B.C.E. King Sarduri established the Urartian kingdom ... Urartu vanished around 590 B.C.E.»", ic_not:"DUNYA-1102 hücre 7 (KASA, 2 Kasım 2026): teyit çift teyit. Önceki kaynak (worldhistory.org/Urartu; Wikipedia Urartu (ipucu); Salvini 2008; Zimansky 1985) dayanak olamaz, değiştirildi. Iranica: birlik 9. yy ortasi, Sarduri krallik kurdu; yok olus c. 590. Treccani: Sarduris I, Salmanassar III (858-824) ile cagdas. TDV ASYA: Urartular (856-610); TDV AGRI: (m.o. 900-600) -> TDV ici dagilim, bitis 610 vs Iranica 590 ihtilafi (20 yil); atlas -0589 (MO 590) Iranica ile uyumlu, TDV 610'u beyan ediyorum, karar yok. f=-0859 (MO 860) onyil kesinligiyle uyumlu.", kronoloji:[
     { kimlik:"m-019220", odak_yer:["Van"], t:"-0859-01-01", tur:"kurulus", b:"Aramu ile Urartu krallığı başlar (c. MÖ 860).", kaynak:"worldhistory.org/Urartu; Salvini 2008; Zimansky 1985; MÖ 860 = -0859" },
     { kimlik:"m-019228", odak_yer:["Van"], t:"-0839-01-01", tur:"hukumdar", b:"I. Sarduri tahta çıkar (c. MÖ 840).", kaynak:"Livius 'Urartu' (livius.org/articles/place/urartu/); MÖ 840 = -0839" },
@@ -21590,7 +21631,38 @@ window.DEVLETLER = [
     { kimlik:"m-020817", odak_yer:["Chichester"], t:"0771-01-01", tur:"toprak-kayip", b:"Mercia Kralı Offa Hastings halkını boyunduruk altına alır; Sussex Mercia'ya tâbi olur.", kaynak:"Anglo-Saxon Chronicle, yıl 771 girdisi; Oxford Companion to British History, 'Sussex, kingdom of'" },
     { kimlik:"m-020936", odak_yer:["Chichester"], t:"0825-01-01", tur:"toprak-kayip", b:"Wessex Kralı Egbert Ellendun'da Mercia'yı yener; Sussex Wessex denetimine girer.", kaynak:"Anglo-Saxon Chronicle, yıl 823 (825) girdisi; Oxford Companion to British History, 'Sussex, kingdom of'" }
   ] },
-{ id:"dogu-anglia", ad:"Doğu Anglia Krallığı (Anglosakson)", tur:"krallik", bolge:"bati-avrupa", f:"0616-01-01", t:"0927-01-01", baskent:"Rendlesham / Dunwich (Suffolk)", ozet:"Britannica: Raedwald (öl. 616/627) Doğu Anglia'nın ilk kralıdır; 616 dolayı River Idle'da Aethelfrith'i yenip Humber güneyinde üstünlük kurdu (Sutton Hoo gemi mezarı onunla ilişkilendirilir). 865'te Büyük Pagan Ordu çıktı, 869'da Edmund öldü, Guthrum 880-890 arasında kısmen Hıristiyan bir devlet kurdu (Danelaw künyesi ayrı); 927'de Athelstan krallıkları Wessex yönetiminde birleştirdi. t: Doğu Anglia'ya özgü ilhak yılı Britannica'da yok, 927 birleşme yılıdır (Anglo-Sakson Kroniği 917 civarı der, doğrulanmadı). Raedwald öncesi Wuffingas dönemi için yıl yok.", kaynak:"Oxford Companion to British History, 'East Anglia' (encyclopedia.com/.../east-anglia-kingdom) — «Its last king, St Edmund, was martyred in November 870.»", ic_not:"DUNYA-1102 hücre 3 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (Britannica 'Raedwald' (britannica.com/biography/Raedwald); 'East Anglia' (britan) dayanak olamaz, değiştirildi. Kaynak: Edmund Kasım 870'te şehit, sonra İskandinav krallar (Guthrum 870-80); sonrasında Edward the Elder/Athelstan ile İngiliz sistemine katılma (tarih verilmiyor). Atlas t=927 'son Anglosakson kral' değil 'İngiltere'ye katılış'; sınıflandırma: 870 sonrası Danimarka denetimi ayrı ardıl yapı — uygulayıcı karar. f=616 için sayfa: yerleşim '5. yy sonu-6. yy başı'; Raedwald ayrı madde (okunamadı). f teyitsiz." },
+{ id:"dogu-anglia", ad:"Doğu Anglia Krallığı (Anglosakson)", tur:"krallik", bolge:"bati-avrupa", f:"0616-01-01", t:"0927-01-01", baskent:"Rendlesham / Dunwich (Suffolk)", ozet:"Britannica: Raedwald (öl. 616/627) Doğu Anglia'nın ilk kralıdır; 616 dolayı River Idle'da Aethelfrith'i yenip Humber güneyinde üstünlük kurdu (Sutton Hoo gemi mezarı onunla ilişkilendirilir). 865'te Büyük Pagan Ordu çıktı, 869'da Edmund öldü, Guthrum 880-890 arasında kısmen Hıristiyan bir devlet kurdu (Danelaw künyesi ayrı); 927'de Athelstan krallıkları Wessex yönetiminde birleştirdi. t: Doğu Anglia'ya özgü ilhak yılı Britannica'da yok, 927 birleşme yılıdır (Anglo-Sakson Kroniği 917 civarı der, doğrulanmadı). Raedwald öncesi Wuffingas dönemi için yıl yok.", kaynak:"Oxford Companion to British History, 'East Anglia' (encyclopedia.com/.../east-anglia-kingdom) — «Its last king, St Edmund, was martyred in November 870.»", ic_not:"DUNYA-1102 hücre 3 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (Britannica 'Raedwald' (britannica.com/biography/Raedwald); 'East Anglia' (britan) dayanak olamaz, değiştirildi. Kaynak: Edmund Kasım 870'te şehit, sonra İskandinav krallar (Guthrum 870-80); sonrasında Edward the Elder/Athelstan ile İngiliz sistemine katılma (tarih verilmiyor). Atlas t=927 'son Anglosakson kral' değil 'İngiltere'ye katılış'; sınıflandırma: 870 sonrası Danimarka denetimi ayrı ardıl yapı — uygulayıcı karar. f=616 için sayfa: yerleşim '5. yy sonu-6. yy başı'; Raedwald ayrı madde (okunamadı). f teyitsiz.",
+  kronoloji: [
+    { kimlik:"m-039565",
+      t: "0616-01-01",
+      tur: "savas",
+      b: "Raedwald, River Idle kıyısında Northumbria kralı Aethelfrith'i yenip öldürdü; Edwin'i Northumbria tahtına çıkardı.",
+      kaynak: "Audrey MacDonald, 'Raedwald', The Oxford Companion to British History (okundu, encyclopedia.com aktarımı)",
+      ic_not_d: "Kaynak 'c.616' der; savaş yılı ayrıca verilmemiş (616 sığınma yılı). Dolaylı: Bede/ASC'den doğrulanmadı. [yalnız yıl teyitli; gün teyitsiz]"
+    },
+    { kimlik:"m-039566",
+      t: "0865-01-01",
+      tur: "savas",
+      b: "Viking Büyük Ordusu Doğu Anglia'ya çıktı.",
+      kaynak: "Hadley & Richards, The Antiquaries Journal 96 (2016), s.23-67, 'The Viking Great Army' bölümü (okundu)",
+      ic_not_d: "[yalnız yıl teyitli; gün teyitsiz]"
+    },
+    { kimlik:"m-039567",
+      t: "0869-01-01",
+      tur: "son",
+      b: "Doğu Anglia kralı Edmund öldü; Büyük Ordu krallığı ele geçirdi.",
+      kaynak: "Hadley & Richards, The Antiquaries Journal 96 (2016), s.23-67, 'What happened next?' bölümü (okundu)",
+      ic_not_d: "Kaynak 'd. 869' der, gün yok; bazı özetler 869/870 verir. [yalnız yıl teyitli; gün teyitsiz]"
+    },
+    { kimlik:"m-039568",
+      t: "0880-01-01",
+      tur: "bolunme",
+      b: "Danimarkalı ordu (Guthrum bağlamı) Doğu Anglia'ya yerleşip toprağı paylaştı.",
+      kaynak: "Hadley & Richards, The Antiquaries Journal 96 (2016), s.23-67 (okundu)",
+      ic_not_d: "Kaynak 880'i Edington (878) sonrası bağlamında verir; 879/880 ayrımı teyitsiz. [yalnız yıl teyitli; gün teyitsiz]"
+    }
+  ]
+},
 { id:"danelaw", ad:"Danelaw (Guthrum'un Doğu Anglia'sı ve Danimarkalı Bölge)", tur:"krallik", bolge:"bati-avrupa", f:"0878-01-01", t:"0918-01-01", baskent:"Doğu Anglia (belirli başkent yok)", ozet:"878 Wedmore barışıyla Guthrum'a verilen Doğu Anglia ve Essex'i, sonra Alfred-Guthrum anlaşmasıyla (886) sınırlanan Danimarka hukuku bölgesini kapsar; I. Edward 918'de Danelaw'ın fethini tamamlar. Kuzeyde Jorvik krallığı ayrı kayıttır (954'e kadar).", kaynak:"Oxford Companion to British History: 'East Anglia, kingdom of', 'Essex, kingdom of', 'Danelaw' (encyclopedia.com/history/modern-europe/british-and-irish-history/danelaw)", kronoloji:[
     { kimlik:"m-021073", odak_yer:["Edington"], t:"0878-01-01", tur:"savas", b:"Alfred Edington (Ethandun) savaşında Guthrum'un ordusunu yener.", kaynak:"Asser, Life of King Alfred; Anglo-Saxon Chronicle, yıl 878 girdisi" },
     { kimlik:"m-021077", odak_yer:["Thetford"], t:"0878-01-01", tur:"antlasma", b:"Wedmore barışı: Guthrum vaftiz edilir, Wessex'ten çekilir; Doğu Anglia'da yerleşir.", kaynak:"Asser, Life of King Alfred (barışın tek çağdaş anısı; 'Wedmore antlaşması' adı sonraki gelenek)" },
@@ -29507,7 +29579,57 @@ window.DEVLETLER = [
   },
   boya_gerekli: true,
   ic_not: "maldivler-sultanligi künyesi t=1968-11-11 ile ardıl. t=2000-12-31 yalnız UFUK işaretidir (cumhuriyet sürüyor; künye uygulanırken t kaldırılmalı). TDV yalnız yıl (1968) verir; 11 Kasım gün olarak Cumhurbaşkanlığı Ofisi resmî sayfasındaki yemin gününden alındı (cumhuriyetin fiilî başlangıcı); referandum 15 Mart 1968 açılan akademik kaynakta okunmadı. 1953 kısa cumhuriyeti sultanlık künyesi içinde sayılmış (TDV: 1953 cumhuriyet ilânı, 1954 sultanlığa dönüş).",
-  kronoloji: []
+  kronoloji: [
+    { kimlik:"m-039575",
+      t: "1965-07-26",
+      tur: "antlasma",
+      b: "Maldivler İngiltere ile imzalanan anlaşmayla bağımsızlığını kazandı; İngiltere Gan ve Hitaddu tesislerini kullanmayı sürdürdü.",
+      kaynak: "Helen Chapin Metz (ed.), Maldives: A Country Study, Library of Congress, 1994 (countrystudies.us/maldives/1.htm) — okundu: 'On July 26, 1965, Maldives gained independence under an agreement signed with Britain'",
+      ic_not_d: "Gün LoC metninde yazılı. Künye 1968'den başladığı için madde künye öncesi (bağlam) maddesidir; ekleme yeri karar bekliyor. Anlaşmanın Colombo'da imzalandığı yalnız ikincil kaynakta; yazılmadı."
+    },
+    { kimlik:"m-039576",
+      t: "1968-01-01",
+      tur: "kurulus",
+      b: "Ulusal referandumda Maldivliler sultanlığı kaldırıp cumhuriyeti kabul etti.",
+      kaynak: "Helen Chapin Metz (ed.), Maldives: A Country Study, LoC, 1994 (countrystudies.us/maldives/1.htm) — okundu: 'In a national referendum in March 1968, Maldivians abolished the sultanate and established a republic'",
+      ic_not_d: "[yalnız yıl teyitli; gün teyitsiz] LoC 'Mart 1968' der (ay teyitli); '15 Mart' günü yalnız Vikipedi/ikincil kaynakta, akademik/birincil teyit bulunamadı. Madde tarihi künyeden (1968-11-11) önce olduğu için ekleme yeri karar bekliyor."
+    },
+    { kimlik:"m-039577",
+      t: "1968-11-11",
+      tur: "kurulus",
+      b: "Sultanlık kaldırılıp İkinci Cumhuriyet ilan edildi; İbrahim Nasir ilk cumhurbaşkanı oldu.",
+      kaynak: "Helen Chapin Metz (ed.), Maldives: A Country Study, LoC, 1994 (countrystudies.us/maldives/1.htm) — okundu: 'Second Republic proclaimed in November 1968 under Ibrahim Nasir'; gün: factsanddetails.com derlemesi (ikincil)",
+      ic_not_d: "Ay-yıl LoC ile teyitli; '11 Kasım' günü künyede ve ikincil derlemede var, akademik/birincil kaynakta gün teyidi BULUNAMADI (TDV açılamadı). Gün teyit edilene dek 1968-11-11 künye günüyle uyumlu, gün teyitsiz kabul edilmeli."
+    },
+    { kimlik:"m-039580",
+      t: "1976-03-29",
+      tur: "idari",
+      b: "İngiliz Kraliyet Hava Kuvvetleri Gan üssünü kapatıp havaalanını Maldivler hükümetine devretti.",
+      kaynak: "UK Parliament, HC Deb 7 June 1976, vol. 912 c575W (Peter Blaker sorusu, Evan Luard cevabı) — api.parliament.uk/historic-hansard/written-answers/1976/jun/07/gan — okundu",
+      ic_not_d: "Birincil belge: 'airfield on Gan island was handed over to the Maldivian Government on 29th March 1976'. ÇELİŞKİ: FRUS 1969-76 E-8 belge 95 (19 Nis 1976) '31 Mart' çekilişi der; ikincil kaynaklar 1 Nisan der. Hansard (resmî devir beyanı) seçildi."
+    },
+    { kimlik:"m-039581",
+      t: "1976-10-07",
+      tur: "antlasma",
+      b: "1965 İngiliz-Maldiv Anlaşması Malé görüşmeleriyle sona erdirildi; İngiltere'nin Maldivler'de savunma tesisi kalmadı.",
+      kaynak: "UK Parliament, HC Deb 12 November 1976, vol. 919 c280W (Evan Luard) — api.parliament.uk/historic-hansard/written_answers/1976/nov/12/anglo-maldivian-agreement-1965 — okundu",
+      ic_not_d: "Birincil belge: 'the Anglo-Maldivian Agreement of 1965 was terminated on 7th October'. ÇELİŞKİ: FRUS E-8 belge 95/97'ye göre Nasir 9 Mayıs'ta anlaşmanın sona erdiğini bildirdi; Hansard Haziran'da 'yürürlükte' diyordu. Hukuki sona erme günü Hansard'a göre."
+    },
+    { kimlik:"m-039582",
+      t: "1978-01-01",
+      tur: "hukumdar",
+      b: "Maumoon Abdul Gayoom, Nasir'in yerine cumhurbaşkanı seçildi; Nasir Singapur'a gitti.",
+      kaynak: "Helen Chapin Metz (ed.), Maldives: A Country Study, LoC, 1994 (countrystudies.us/maldives/1.htm) — okundu: 'Elected to replace Nasir for a five-year presidential term in 1978 was Maumoon Abdul Gayoom'",
+      ic_not_d: "[yalnız yıl teyitli; gün teyitsiz] '11 Kasım 1978' görev başlangıcı yalnız Vikipedi'de; akademik/birincil teyit BULUNAMADI. Künye de 'Gayoom 1978-' der; hiçbir ayrıntı eklenmedi."
+    },
+    { kimlik:"m-039586",
+      t: "1988-01-01",
+      tur: "savas",
+      b: "Sri Lanka'dan gelen yaklaşık seksen silahlı Tamil paralı asker Malé'ye çıkarak darbe girişiminde bulundu; Gayoom'un isteğiyle gelen Hint birlikleri girişimi bastırdı.",
+      kaynak: "Helen Chapin Metz (ed.), Maldives: A Country Study, LoC, 1994 (countrystudies.us/maldives/1.htm) — okundu: 'About eighty armed Tamil mercenaries landed on Male...'; Hint müdahalesi 'Indian troops were sent at Gayoom's request'",
+      ic_not_d: "[yalnız yıl teyitli; gün teyitsiz] '3 Kasım 1988' (Operation Cactus) yalnız haber/Vikipedi kaynaklarında ve Sushant Singh kitabının tanıtımında (kitap okunmadı); akademik/birincil gün teyidi BULUNAMADI. Künye de 1988 darbe girişimini 'Hindistan müdahalesi' diye anar."
+    }
+  ]
 },
 // ==== DOGU-500-1281 KÜNYE BLOĞU SONU ====
 
@@ -30029,7 +30151,22 @@ window.DEVLETLER = [
   ozet:"İspanya Oran'ı 17 Mayıs 1509'da aldı; Osmanlı (Cezayir beylerbeyliği) 1708'de geri aldı. Mers el-Kebir 1505'ten İspanyol elindeydi.",
   kaynak:"TDV İslâm Ansiklopedisi, VEHRÂN, https://islamansiklopedisi.org.tr/vehran (Oran 17 Mayıs 1509; Osmanlı fethi 1708; yıl) ; Mers el-Kebir 1505: HCA Tizi-Ouzou 2010 (ikincil, Fransızca)",
   ic_not_t:"29 Ekim 2026 (DENETIM-MAGRIB): [yalnız yıl teyitli; gün teyitsiz] 1708 fethi TDV'de yıl düzeyinde; 1732 dönüşü ayrı künye ispanyol-oran-2. BOYALAR'da yok: boya_gerekli (denetim/BOYA-magrib-1029.tsv). s:/d: dönemi yazılmadı (boya yok).",
-  kronoloji:[] },
+  kronoloji:[
+    { kimlik:"m-039569",
+      t: "1509-05-17",
+      tur: "kurulus",
+      b: "İspanya, Kardinal Cisneros'un finanse ettiği seferle (Pedro Navarro) Oran'ı aldı.",
+      kaynak: "TDV İslâm Ansiklopedisi, VEHRÂN (künyedeki alıntı; doğrudan AÇILAMADI, 403); yıl: Terki Hassaine, Oran: Une Ville d'Algérie 23-24 (2004), s.197-222 (okundu: 1509)",
+      ic_not_d: "ÇELİŞKİ: TDV/künye 17 Mayıs; Centro Virtual Cervantes (özetten) 18 Mayıs 1509 (Mazalquivir'e çıkarma 18 sabahı, 16 Mayıs hareket). Hakemli üçüncü kaynak okunamadığı için TDV günü korunur. Mers el-Kebir 1505 (Eylül) ayrı öncül, künye f dışında."
+    },
+    { kimlik:"m-039570",
+      t: "1708-01-01",
+      tur: "son",
+      b: "Cezayir (Bey Mustafa Bouchelaghem) Oran'ı İspanya'dan geri aldı; Mers el-Kebir aynı yıl Nisan'da alındı.",
+      kaynak: "Ismet Terki Hassaine, Oran: Une Ville d'Algérie 23-24 (2004), s.197-222 (okundu, özet sayfa); TDV VEHRÂN (künye alıntısı, açılamadı)",
+      ic_not_d: "Terki Hassaine yalnız 1708 yılı ve Mers el-Kebir için 'Nisan' verir, Oran günü yok. [yalnız yıl teyitli; gün teyitsiz]. 1732'de İspanya geri aldı (2. dönem, bu kayıt dışı)."
+    }
+  ] },
 { id:"ispanyol-oran-2", ad:"İspanyol Oran (II. dönem)", tur:"somurge", bolge:"kuzey-afrika", boya_gerekli:true,
   f:"1732-01-01", t:"1792-09-12", kesinlik:{ f:"yil" }, baskent:"Oran (Vehrân)",
   ozet:"İspanya 1732'de Oran'ı yeniden aldı; 1792'de Cezayir Dayılığı'na bırakıldı (1708-1732 arası Osmanlı/Cezayir idaresi).",
@@ -30059,7 +30196,36 @@ window.DEVLETLER = [
     { kimlik:"m-025846", odak_yer:["Hanoi (Thăng Long)"], t:"1673-01-01", tur:"savas", ic_not_ham_b:"Son Trịnh seferinin başarısızlığı; ardından yaklaşık yüz yıllık fiilî ateşkes, ülke fiilen ikiye bölünmüş kaldı. [yalnız yıl teyitli; gün teyitsiz]", b:"Son Trịnh seferinin başarısızlığı; ardından yaklaşık yüz yıllık fiilî ateşkes, ülke fiilen ikiye bölünmüş kaldı. (yalnız yılı doğrulanabildi; günü doğrulanamadı)", kaynak:"Britannica, ‘Vietnam — Trịnh and Nguyễn lords’ (1673 son sefer; 100 yıllık barış)" },
     { kimlik:"m-026489", odak_yer:["Hanoi (Thăng Long)"], t:"1786-01-01", tur:"son", ic_not_ham_b:"Tây Sơn’un yükselişiyle Trịnh iktidarı silindi (Britannica ‘1771–1786 arası’). [yalnız yıl teyitli; gün teyitsiz; son lord Trịnh Bồng’un düşüşü 1786-87 arasında kaynaklara göre ayrışır]", b:"Tây Sơn’un yükselişiyle Trịnh iktidarı silindi (Britannica ‘1771–1786 arası’). (yalnız yılı doğrulanabildi; günü doğrulanamadı; son lord Trịnh Bồng’un düşüşü 1786-87 arasında kaynaklara göre ayrışır)", kaynak:"Britannica, ‘Trinh family’; ‘Tay Son brothers’, https://www.britannica.com/topic/Tay-Son-brothers" }
   ] },
-{ id:"timor-leste", harita:"untaet", ad:"Doğu Timor Demokratik Cumhuriyeti (Timor-Leste)", tur:"cumhuriyet", bolge:"guneydogu-asya", f:"2002-05-20", baskent:"Dili", ozet:"BM Doğu Timor Geçici İdaresi'nin (UNTAET) ardılı bağımsız devlet; Xanana Gusmão ilk cumhurbaşkanı, başkent Dili.", ic_not:"KUNYE-NIHAI-1108 (9 Kasım 2026): UNTAET t=2002-05-20 ardılsız bitiyordu. f gün teyitli (BM + devlet metni); akademik monografi teyidi yapılmadı [tek tür kaynak]. harita:'untaet' = mevcut boya anahtarı (renkler.py'ye dokunulmadı); kendi rengi denetim/DUNYA-1102/renk_bekleyen.md'de.", kaynak:"United Nations, UNTAET (Res. 1272/1999) ve UNMISET (Res. 1410/2002) belgeleri, un.org; Timor-Leste hükûmeti, timor-leste.gov.tl ('Restoration of Independence 20 May 2002').", halef:[], kronoloji:[] },
+{ id:"timor-leste", harita:"untaet", ad:"Doğu Timor Demokratik Cumhuriyeti (Timor-Leste)", tur:"cumhuriyet", bolge:"guneydogu-asya", f:"2002-05-20", baskent:"Dili", ozet:"BM Doğu Timor Geçici İdaresi'nin (UNTAET) ardılı bağımsız devlet; Xanana Gusmão ilk cumhurbaşkanı, başkent Dili.", ic_not:"KUNYE-NIHAI-1108 (9 Kasım 2026): UNTAET t=2002-05-20 ardılsız bitiyordu. f gün teyitli (BM + devlet metni); akademik monografi teyidi yapılmadı [tek tür kaynak]. harita:'untaet' = mevcut boya anahtarı (renkler.py'ye dokunulmadı); kendi rengi denetim/DUNYA-1102/renk_bekleyen.md'de.", kaynak:"United Nations, UNTAET (Res. 1272/1999) ve UNMISET (Res. 1410/2002) belgeleri, un.org; Timor-Leste hükûmeti, timor-leste.gov.tl ('Restoration of Independence 20 May 2002').", halef:[], kronoloji:[
+    { kimlik:"m-039588",
+      t: "1991-11-12",
+      tur: "savas",
+      b: "Endonezya askerleri Dili'deki Santa Cruz mezarlığında bağımsızlık yanlısı gösterilere ateş açtı; yüzlerce kişi öldü.",
+      kaynak: "ETAN, 'Santa Cruz Massacre' (etan.org/timor/SntaCRUZ.htm) — okundu (271 ölü, 278 yaralı, ~270 kayıp; Amnesty doğrulamalı liste atfı); Amnesty International ASA 21/23/91 (14 Kas 1991) ve ASA 21/24/91 (21 Kas 1991) — tarih/başlık görüldü, PDF metni okunamadı; ICJ fact-finding raporu (1992) — okunmadı, arama özeti; CAVR Chega! 2005 (özetten)",
+      ic_not_d: "Gün (12 Kasım 1991) tüm kaynaklarda tutarlı. ÇELİŞKİ (can kaybı): Amnesty ilk raporları 50-100 / ~100; ETAN 271 + ~270 kayıp; Vikipedi ≥250. Madde sayı vermiyor; hakem bekliyor."
+    },
+    { kimlik:"m-039591",
+      t: "1999-05-05",
+      tur: "antlasma",
+      b: "Endonezya ve Portekiz, BM gözetiminde Doğu Timor'da halk danışması düzenlenmesine ilişkin anlaşmaları imzaladı.",
+      kaynak: "BM GK S/RES/1272 (1999) önsöz (S/1999/513 ekleri I-III atfı) — hrlibrary.umn.edu/resolutions/SC99/1272SC99.html — okundu",
+      ic_not_d: "Birincil belge: 'the Agreement between Indonesia and Portugal on the question of East Timor of 5 May 1999' ve BM ile iki hükümet arasındaki aynı tarihli anlaşmalar."
+    },
+    { kimlik:"m-039592",
+      t: "1999-08-30",
+      tur: "kurulus",
+      b: "Doğu Timor halkı BM gözetimindeki danışmada, BM geçişi altında bağımsızlığa yönelme isteğini gösterdi.",
+      kaynak: "BM GK S/RES/1272 (1999) önsöz ('popular consultation ... of 30 August 1999', 'clear expression of the wish ... transition under UN authority toward independence') — hrlibrary.umn.edu/resolutions/SC99/1272SC99.html — okundu",
+      ic_not_d: "Oy oranı (%78,5) bu okumada doğrulanmadı, maddeye yazılmadı."
+    },
+    { kimlik:"m-039593",
+      t: "1999-10-25",
+      tur: "idari",
+      b: "BM Güvenlik Konseyi 1272 sayılı kararla Doğu Timor'da BM Geçici İdaresi'ni (UNTAET) kurdu.",
+      kaynak: "BM GK S/RES/1272 (1999), 4057. toplantı, 25 Ekim 1999 — hrlibrary.umn.edu/resolutions/SC99/1272SC99.html ve imj-prg.fr kopyası — okundu",
+      ic_not_d: "Birincil belge; Bölüm VII kapsamında. BM'nin bir dizin sayfasındaki '22 Ekim' kayıt hatası sayıldı; karar metni 25 Ekim der."
+    }
+  ] },
 { id:"nurnberg-imparatorluk-sehri", harita:"almanya", ad:"Nürnberg Özgür İmparatorluk Şehri", tur:"devlet", bolge:"orta-avrupa", f:"1219-01-01", t:"1806-01-01", baskent:"Nürnberg", ozet:"Kutsal Roma İmparatorluğu'nun özgür imparatorluk şehri (Reichsstadt); 1806'da Bavyera'ya katıldı. f ve t yıl hassasiyetinde (gün okunmadı).", ic_not:"ALM-1115B (UMIT, 15 Kasım 2026): f ve t YALNIZ YIL teyitli (Treccani); 8 Kasım 1219 'Büyük Özgürlük Belgesi' günü okunmadı → YYYY-01-01. 1806 gün kaynakta yok. harita:'almanya' = mevcut boya anahtarı (renkler.py'ye dokunulmadı); kendi rengi denetim/RENK-ONERI-1115-almanyab.md'de. Künye yerleşim penceresi (Nürnberg) denetim/YERLESIMLER-JS-KUYRUK-1115b-almanya.md'de HAZIR bekliyor, çünkü yeni kimlik renkler.py BOYALAR'da olmadan haritada delik açar.", kaynak:"Treccani Enciclopedia on line, 'Norimberga' (treccani.it/enciclopedia/norimberga/, 15.11.2026 okundu): «Città libera dell'Impero dal 1219»; «nel 1806 fu annessa alla Baviera»", halef:[], kronoloji:[
     { kimlik:"m-023085", odak_yer:["Nürnberg"], t:"1219-01-01", tur:"kurulus", b:"Nürnberg özgür imparatorluk şehri statüsünü alır (yalnız yılı biliniyor).", kaynak:"Treccani 'Norimberga' (treccani.it/enciclopedia/norimberga/): «Città libera dell'Impero dal 1219»" },
     { kimlik:"m-026815", odak_yer:["Nürnberg"], t:"1806-01-01", tur:"toprak-kayip", b:"Nürnberg Bavyera'ya katılır; özgür imparatorluk şehri statüsü sona erer (yalnız yılı biliniyor).", kaynak:"Treccani 'Norimberga' (treccani.it/enciclopedia/norimberga/): «nel 1806 fu annessa alla Baviera»" }
@@ -30210,7 +30376,29 @@ window.DEVLETLER = [
   ic_not_t:"topluluk atlas ufkunda sürüyor; bitiş yazılmadı — ilk temas/sömürge iddiası siyasî bitiş sayılmadı (HAVVA kararı, 18 Kasım 2026).",
   ozet:"Tazmanya'da anakaradan ~10.000 yıl önce ayrılmış Aborijin Tazmanyalılar. Merkezî devlet kaydı yok; klan/band/köy düzeyinde örgütlü topluluk alanı (halk sahası).",
   kaynak:"AIATSIS, 'Map of Indigenous Australia' (aiatsis.gov.au) ve 'Our Societies' (lryb.aiatsis.gov.au): Aborijin toplumları devletsiz, klan/soy grupları ve akrabalık yükümlülükleriyle örgütlü ayrı dil toplulukları olarak tarif edilir. Grup adları yerleşim kayıtlarındaki bölgesel atıftan devralındı; AIATSIS sayfaları BU TURDA AÇILMADI (önceki oturum alıntısı).",
-  kronoloji:[] },
+  kronoloji:[
+    { kimlik:"m-039571",
+      t: "1804-05-03",
+      tur: "savas",
+      b: "Risdon Cove'da İngiliz asker ve yerleşimciler Aborijin topluluğuna ateş açtı; ölü sayısı kaynaklarda 3'ten 50'ye değişir.",
+      kaynak: "Univ. of Newcastle, Colonial Frontier Massacres in Australia 1788-1930, kayıt 462 (L. Ryan vd., 2024) — c21ch.newcastle.edu.au/colonialmassacres/detail.php?r=462 — okundu (kaynakçası: HRA III/1 s.237-8; Nicholls 1977; Windschuttle 2002; Refshauge 2016; Seymour-Brown-Karge 2022)",
+      ic_not_d: "Gün projede 3 Mayıs 1804. ÇELİŞKİ (can kaybı): resmî rapor 'en az 3', Knopwood 5-6, Kelly/Fawkner 40-50+; proje kayıtlı sayısı 30. Maddede sayı yok. Olayın yorumu tartışmalıdır (Windschuttle/Refshauge ↔ Ryan/Seymour-Brown-Karge); madde yalnız olayı kaydeder."
+    },
+    { kimlik:"m-039572",
+      t: "1876-05-08",
+      tur: "hukumdar",
+      b: "Truganini Hobart'ta öldü; sağ kalan son Tazmanyalı Aborijin kadın olarak anıldı.",
+      kaynak: "ADB, Trugernanner (Truganini), Lyndall Ryan & Neil Smith, ADB cilt 6, 1976 — özetten (yaşam özeti: ölüm 8 Mayıs 1876, Hobart); Nat. Portrait Gallery Canberra (portrait.gov.au) — okundu (yalnız '1876')",
+      ic_not_d: "Gün ADB yaşam özetinde; tam metin okunamadı. 'Son Aborijin' deyimi yaygın yanılgıdır (NPG sayfası: 'wrongly considered the last'); madde bunu iddia etmiyor, 'son tam kan' ifadesi kullanılmadı. 1869'da ölen William Lanne'in 'son erkek' anlatısı kaynaklanmadı."
+    },
+    { kimlik:"m-039590",
+      t: "1995-11-14",
+      tur: "idari",
+      b: "Tazmanya Parlamentosu, Tazmanya Aborijin topluluğuyla uzlaşma ve belirli tarihî-kültürel arazilerin devri için Aboriginal Lands Act 1995'i onayladı.",
+      kaynak: "Aboriginal Lands Act 1995 (No. 98 of 1995), Tasmania — legislation.tas.gov.au/view/whole/html/inforce/current/act-1995-098 — okundu: 'An Act to promote reconciliation with the Tasmanian Aboriginal community'; Royal Assent 14 Kasım 1995",
+      ic_not_d: "Birincil belge. Act numarası URL kimliğinden (act-1995-098) çıkarıldı. Yürürlük günü ('proclaimed') sayfada yok. Wybalenna ayrı değişiklikle (1999) devredildi; ayrıntı okunamadı, yazılmadı."
+    }
+  ] },
 { id:"xingu-halklari", ad:"Xingu Halkları (Yukarı ve Orta Xingu)", tur:"devlet", bolge:"guney-amerika",
   f:"1281-01-01", t:"2000-12-31", baskent:"—", boya_gerekli:true,
   ic_not_f:"f = ATLAS UFKU, kuruluş yılı DEĞİL; topluluğun kökeni bu künyede iddia edilmez.",
@@ -30273,7 +30461,57 @@ window.DEVLETLER = [
   ic_not_t:"topluluk atlas ufkunda sürüyor; bitiş yazılmadı — ilk temas/sömürge iddiası siyasî bitiş sayılmadı (HAVVA kararı, 18 Kasım 2026).",
   ozet:"Yukarı Rio Branco / Parima bölgesinde Guaharibo, Waica, Shiriana. Merkezî devlet kaydı yok; klan/band/köy düzeyinde örgütlü topluluk alanı (halk sahası).",
   kaynak:"HSAI c.3 (Handbook of South American Indians, Julian H. Steward ed., Smithsonian Institution, Bureau of American Ethnology, Bulletin 143) — yerleşim kayıtlarındaki alıntılardan devralındı; cilt BU TURDA yeniden AÇILMADI. TDV kapsamıyor.",
-  kronoloji:[] },
+  kronoloji:[
+    { kimlik:"m-039578",
+      t: "1973-01-01",
+      tur: "idari",
+      b: "Perimetral Norte (BR-210) karayolunun inşasına başlandı; yol işçileri, jeologlar ve arayıcıların Yanomami topraklarına girmesine yol açtı.",
+      kaynak: "Brezilya Casa Civil, 'TI Yanomami' — okundu: 'Em 1973 iniciou-se a abertura da Rodovia Perimetral Norte (BR-210)'; IACHR Res. 12/85 (5 Mart 1985), 'Considering' par. 10(a) — okundu: yolun 1973'te başlaması Yanomami topraklarının işgaline yol açtı",
+      ic_not_d: "[yalnız yıl teyitli; gün teyitsiz] İki bağımsız resmî kaynak (Brezilya hükümeti + OAS/IACHR) aynı yılı verir (çift teyit, yıl düzeyinde). Salgınlar (grip, verem, kızamık) IACHR par. 10(b)."
+    },
+    { kimlik:"m-039579",
+      t: "1976-01-01",
+      tur: "savas",
+      b: "Yanomami topraklarında maden keşiflerinin ardından arayıcılar ve madenciler ile Yanomami arasında şiddetli çatışmalar başladı.",
+      kaynak: "IACHR (OAS), Resolution No. 12/85, Case 7615 (Brazil), 5 Mart 1985, par. 2(g) ve 10(d) — hrlibrary.umn.edu/iachr/indig-annex1.html — okundu ('after ore discoveries in 1976')",
+      ic_not_d: "[yalnız yıl teyitli; gün teyitsiz] Metin kalay ve başka madenlerden söz eder, altından değil; 'altın' maddeye yazılmadı."
+    },
+    { kimlik:"m-039583",
+      t: "1980-01-01",
+      tur: "savas",
+      b: "Garimpeiro (altın arayıcısı) gruplar Uraricoera Nehri'nin Furo Santa Rosa bölgesinde Yanomami topraklarına girmeye başladı.",
+      kaynak: "Brezilya Casa Civil, 'TI Yanomami' — okundu: '(garimpeiros) invadiram o Furo Santa Rosa do Rio Uraricoera em 1980'",
+      ic_not_d: "[yalnız yıl teyitli; gün teyitsiz] Kaynak 1980-1989 arasını ardışık işgaller olarak anlatır."
+    },
+    { kimlik:"m-039584",
+      t: "1985-03-05",
+      tur: "antlasma",
+      b: "OAS İnsan Hakları Komisyonu, Brezilya'nın Yanomami'yi korumakta geciktiğini ve yeterli önlem almadığını saptayıp Yanomami Parkı'nın sınırlandırılmasını önerdi.",
+      kaynak: "IACHR (OAS), Resolution No. 12/85, Case 7615 (Brazil), 5 March 1985 — hrlibrary.umn.edu/iachr/indig-annex1.html — okundu: par. 11 ('failed to take timely and effective measures'), Resolves par. 1 ve 3(a)-(d); dilekçe 15 Aralık 1980",
+      ic_not_d: "Birincil belge; Brezilya o tarihte Amerikan Sözleşmesi'ni onaylamamış, karar Amerikan Bildirgesi'ne dayanır (arama özeti). Yerli halk lehine ilk hükümetlerarası demarkasyon talebi."
+    },
+    { kimlik:"m-039585",
+      t: "1987-01-01",
+      tur: "savas",
+      b: "Yanomami topraklarındaki garimpo (altın arayıcılığı) işgali zirveye ulaştı.",
+      kaynak: "Brezilya Casa Civil, 'TI Yanomami' — okundu: 'Na segunda metade da década de 1980, começa a maior invasão garimpeira à TIY'; zirve 1987",
+      ic_not_d: "[yalnız yıl teyitli; gün teyitsiz] Zirve yılı kaynak metinde 1987."
+    },
+    { kimlik:"m-039587",
+      t: "1989-01-01",
+      tur: "idari",
+      b: "Yanomami topraklarındaki garimpeiroları çıkarmak için 'Selva Livre' operasyonu başlatıldı.",
+      kaynak: "Brezilya Casa Civil, 'TI Yanomami' — okundu: 'em 1989 foi deflagrada a operação Selva Livre'",
+      ic_not_d: "[yalnız yıl teyitli; gün teyitsiz] Operasyonun sonucu kaynaktan okunmadığı için yazılmadı. Aynı yılın (16 Şubat 1989) Demini/Marauiá vb. ayrı homologasyon kararnameleri arama sonuçlarında göründü; okunmadı."
+    },
+    { kimlik:"m-039589",
+      t: "1992-01-01",
+      tur: "kurulus",
+      b: "Yanomami Yerli Toprağı (yaklaşık 9,66 milyon hektar), cumhurbaşkanlığı kararnamesiyle onaylanıp (homologasyon) sınırlandırıldı.",
+      kaynak: "Brezilya Casa Civil, 'TI Yanomami' — okundu: 'foi homologado por decreto presidencial em 1992'; 'A TIY tem 9.664.975 hectares'",
+      ic_not_d: "[yalnız yıl teyitli; gün teyitsiz] ÇELİŞKİ (gün): haber kaynakları 25 Mayıs 1992 (Brasil de Fato), bir hükûmet raporu 26/05/1992 der; UnB TCC 24 Haziran 1992 (kayıt) anar. Karar metni (planalto.gov.br) okunamadı. IACHR 1985 önerisini 1992 kararı karşılar. Prosedür: Portaria 580 (15 Kas 1991) iddiası okunmadı, yazılmadı."
+    }
+  ] },
 { id:"guney-konu-kanal-halklari", ad:"Güney Koni ve Kanal Halkları (Yahgan · Alacaluf · Chono · Ona · Tehuelche)", tur:"devlet", bolge:"guney-amerika",
   f:"1281-01-01", t:"2000-12-31", baskent:"—", boya_gerekli:true,
   ic_not_f:"f = ATLAS UFKU, kuruluş yılı DEĞİL; topluluğun kökeni bu künyede iddia edilmez.",
