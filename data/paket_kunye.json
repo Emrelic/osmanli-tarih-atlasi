@@ -536,8 +536,8 @@
     },
     {
      "yol": "data/kronoloji_japonya.js",
-     "sha": "fdb3c87190b59314",
-     "bayt": 64450
+     "sha": "95c135ad8526530d",
+     "bayt": 73356
     },
     {
      "yol": "data/kronoloji_misir.js",
@@ -555,7 +555,7 @@
      "bayt": 28383
     }
    ],
-   "bayt": 337004
+   "bayt": 345910
   },
   {
    "paket": "data/paket_12.js",
