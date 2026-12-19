@@ -170,11 +170,11 @@
     },
     {
      "yol": "data/devletler.js",
-     "sha": "82a6bd9c208fb072",
-     "bayt": 6793784
+     "sha": "0d81ba0abf211328",
+     "bayt": 6840699
     }
    ],
-   "bayt": 6022958
+   "bayt": 6069458
   },
   {
    "paket": "data/paket_06.js",
@@ -319,8 +319,8 @@
     },
     {
      "yol": "data/kronoloji_italya.js",
-     "sha": "daf3417065bf3c9e",
-     "bayt": 173490
+     "sha": "1a6411b4fdaf16ed",
+     "bayt": 174471
     },
     {
      "yol": "data/kronoloji_ispanya.js",
@@ -498,7 +498,7 @@
      "bayt": 21176
     }
    ],
-   "bayt": 3828171
+   "bayt": 3828770
   },
   {
    "paket": "data/paket_10.js",
