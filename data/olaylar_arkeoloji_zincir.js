@@ -787,7 +787,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "gun": "MÖ 86",
   "yer": "Atina",
   "d": "Atina: Roma Cumhuriyeti dönemi başlıyor. Bu tarih ayrı bir olay değil, bu dönemin başlangıcını gösterir; ayrıntı ve kaynaklar aşağıdadır.",
-  "kaynak": "künye roma-cumhuriyeti — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js",
+  "kaynak": "künye roma-cumhuriyeti kaynağı (devletler.js kaynak:): t: Cassius Dio 53.16 (Augustus unvanı, Senato düzenlemesi MÖ 27); gün 16 Ocak için Fasti Praenestini / Ovidius Fasti 1.587 ff. geleneği — bu oturumda okunmadı. f: roma-kralligi ile aynı (Livius 2.1; Cornell 1995). | nokta kaynağı: yerlesimler_mo_*.js (nokta başına aktarılmadı)",
   "kaynak_turu": "yazili",
   "kesinlik": "yil",
   "odak_yer": [
@@ -829,7 +829,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "gun": "MÖ 132",
   "yer": "Urfa (Edessa / Orhai / Vodina)",
   "d": "Urfa (Edessa / Orhai / Vodina): Osrhoene (Edessa) Krallığı dönemi başlıyor. Bu tarih ayrı bir olay değil, bu dönemin başlangıcını gösterir; ayrıntı ve kaynaklar aşağıdadır.",
-  "kaynak": "künye osrhoene — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js",
+  "kaynak": "künye osrhoene kaynağı (devletler.js kaynak:): Encyclopaedia Iranica, 'Abgar' (J. B. Segal; Vol. I/2, 210-213) — https://www.iranicaonline.org/articles/abgar/ (okundu, Wayback): kral listesi 'the early names and dates should be regarded with caution': Aryu 132-127 B.C. ... Abgar X Frahad 240-42 · Encyclopaedia Iranica, 'Edessa' (okundu): Seleukos gücü II. yy sonunda çökünce küçük krallık | nokta kaynağı: yerlesimler_mo_*.js (nokta başına aktarılmadı)",
   "kaynak_turu": "yazili",
   "kesinlik": "yil",
   "odak_yer": [
@@ -914,7 +914,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "gun": "MÖ 282",
   "yer": "Bergama / Pergamon",
   "d": "Bergama, Pergamon: Bergama (Attalos) Krallığı dönemi başlıyor. Bu tarih ayrı bir olay değil, bu dönemin başlangıcını gösterir; ayrıntı ve kaynaklar aşağıdadır.",
-  "kaynak": "künye bergama — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js", "ic_not_d":"DUNYA-1102 Perseus turu (KASA, 2 Kasım 2026): teyit tek kaynak. Strabon 13.4.1: Pergamon Lysimakhos'un hazine kalesiydi, bekçisi Tieion'lu Philetairos'tu; Appianos Syr. 63: Philetairos 'Pergamon prensi' olarak Selevkos'un cesedini satın aldı (MÖ 281). 'Attalos Krallığı' MÖ 282 başlangıcı Philetairos'un Lysimakhos'tan kopuşuna dayanır; bu kopuş yılı Perseus metninde okunmadı.",
+  "kaynak": "künye bergama kaynağı (devletler.js kaynak:): TDV İslâm Ansiklopedisi, ANADOLU — «eski Pergamon Krallığı’nın toprakları üzerinde ilk Roma eyaleti kuruldu (Provincia Asia; m.ö. 129)» | nokta kaynağı: yerlesimler_mo_*.js (nokta başına aktarılmadı)", "ic_not_d":"DUNYA-1102 Perseus turu (KASA, 2 Kasım 2026): teyit tek kaynak. Strabon 13.4.1: Pergamon Lysimakhos'un hazine kalesiydi, bekçisi Tieion'lu Philetairos'tu; Appianos Syr. 63: Philetairos 'Pergamon prensi' olarak Selevkos'un cesedini satın aldı (MÖ 281). 'Attalos Krallığı' MÖ 282 başlangıcı Philetairos'un Lysimakhos'tan kopuşuna dayanır; bu kopuş yılı Perseus metninde okunmadı.",
   "kaynak_turu": "yazili",
   "kesinlik": "yil",
   "odak_yer": [
@@ -928,7 +928,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "gun": "MÖ 303",
   "yer": "Dura-Europos",
   "d": "Dura-Europos: Selevkos İmparatorluğu dönemi başlıyor. Bu tarih ayrı bir olay değil, bu dönemin başlangıcını gösterir; ayrıntı ve kaynaklar aşağıdadır.",
-  "kaynak": "künye selevkos — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js",
+  "kaynak": "künye selevkos kaynağı (devletler.js kaynak:): TDV İslâm Ansiklopedisi, ANTAKYA ve İRAN maddeleri — «Selefki Devleti’ne son verilerek doğrudan Roma hâkimiyeti tesis edildi. / ... milâttan önce 69’da Roma’nın egemenliği altına girdi.» | nokta kaynağı: yerlesimler_mo_*.js (nokta başına aktarılmadı)",
   "kaynak_turu": "yazili",
   "kesinlik": "yil",
   "odak_yer": [
@@ -984,7 +984,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "gun": "MÖ 338",
   "yer": "Capua",
   "d": "Capua: Roma Cumhuriyeti dönemi başlıyor. Bu tarih ayrı bir olay değil, bu dönemin başlangıcını gösterir; ayrıntı ve kaynaklar aşağıdadır.",
-  "kaynak": "künye roma-cumhuriyeti — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js",
+  "kaynak": "künye roma-cumhuriyeti kaynağı (devletler.js kaynak:): t: Cassius Dio 53.16 (Augustus unvanı, Senato düzenlemesi MÖ 27); gün 16 Ocak için Fasti Praenestini / Ovidius Fasti 1.587 ff. geleneği — bu oturumda okunmadı. f: roma-kralligi ile aynı (Livius 2.1; Cornell 1995). | nokta kaynağı: yerlesimler_mo_*.js (nokta başına aktarılmadı)",
   "kaynak_turu": "yazili",
   "kesinlik": "yil",
   "odak_yer": [
@@ -1026,7 +1026,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "gun": "MÖ 518",
   "yer": "Persepolis",
   "d": "Persepolis: Ahameniş (Pers) İmparatorluğu dönemi başlıyor. Bu tarih ayrı bir olay değil, bu dönemin başlangıcını gösterir; ayrıntı ve kaynaklar aşağıdadır.",
-  "kaynak": "künye ahamenis — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js",
+  "kaynak": "künye ahamenis kaynağı (devletler.js kaynak:): Encyclopaedia Iranica, 'ACHAEMENID DYNASTY' (Vol. I, Fasc. 4, 1983; https://iranicaonline.org/articles/achaemenid-dynasty-i/) — «In 550 B.C. Cyrus (called “the Great” by the Greeks) overthrew the Median empire under Astyages ... ACHAEMENID DYNASTY ... ruled ca. 700 to 330 B.C.» | nokta kaynağı: yerlesimler_mo_*.js (nokta başına aktarılmadı)",
   "kaynak_turu": "yazili",
   "kesinlik": "yil",
   "odak_yer": [
@@ -1040,7 +1040,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "gun": "MÖ 525",
   "yer": "Memphis (Men-nefer / Mit Rahina)",
   "d": "Memphis (Men-nefer / Mit Rahina): Ahameniş Mısır'ı (27. Hanedan, 1. Pers egemenliği) dönemi başlıyor. Bu tarih ayrı bir olay değil, bu dönemin başlangıcını gösterir; ayrıntı ve kaynaklar aşağıdadır.",
-  "kaynak": "künye ahamenis-misir — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js",
+  "kaynak": "künye ahamenis-misir kaynağı (devletler.js kaynak:): TDV İslâm Ansiklopedisi, 'Mısır' (islamansiklopedisi.org.tr/misir) — «Mısır milâttan önce 525’te Pers Kralı Kambises tarafından işgal edildi» | nokta kaynağı: yerlesimler_mo_*.js (nokta başına aktarılmadı)",
   "kaynak_turu": "yazili",
   "kesinlik": "yil",
   "odak_yer": [
@@ -1066,7 +1066,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "gun": "MÖ 546",
   "yer": "Pasargad",
   "d": "Pasargad: Ahameniş (Pers) İmparatorluğu dönemi başlıyor. Bu tarih ayrı bir olay değil, bu dönemin başlangıcını gösterir; ayrıntı ve kaynaklar aşağıdadır.",
-  "kaynak": "künye ahamenis — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js",
+  "kaynak": "künye ahamenis kaynağı (devletler.js kaynak:): Encyclopaedia Iranica, 'ACHAEMENID DYNASTY' (Vol. I, Fasc. 4, 1983; https://iranicaonline.org/articles/achaemenid-dynasty-i/) — «In 550 B.C. Cyrus (called “the Great” by the Greeks) overthrew the Median empire under Astyages ... ACHAEMENID DYNASTY ... ruled ca. 700 to 330 B.C.» | nokta kaynağı: yerlesimler_mo_*.js (nokta başına aktarılmadı)",
   "kaynak_turu": "yazili",
   "kesinlik": "yil",
   "odak_yer": [
@@ -1080,7 +1080,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "gun": "MÖ 575",
   "yer": "Veii",
   "d": "Veii: Etrüsk Şehir Devletleri (Oniki Şehir Birliği) dönemi başlıyor. Bu tarih ayrı bir olay değil, bu dönemin başlangıcını gösterir; ayrıntı ve kaynaklar aşağıdadır.",
-  "kaynak": "künye etrusk-sehir-devletleri — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js",
+  "kaynak": "künye etrusk-sehir-devletleri kaynağı (devletler.js kaynak:): R. Ostman, 'Etruscan Italy', Ancient Europe 8000 B.C. to A.D. 1000: Encyclopedia of the Barbarian World (encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/etruscan-italy); Gale Encyclopedia of World History: Governments, 'Etruscan Civilization' | nokta kaynağı: yerlesimler_mo_*.js (nokta başına aktarılmadı)",
   "kaynak_turu": "yazili",
   "kesinlik": "yil",
   "odak_yer": [
@@ -1094,7 +1094,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "gun": "MÖ 586",
   "yer": "Kudüs",
   "d": "Kudüs: Yahuda Krallığı dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir; ayrıntı ve kaynaklar aşağıdadır.",
-  "kaynak": "künye yahuda — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js",
+  "kaynak": "künye yahuda kaynağı (devletler.js kaynak:): Encyclopaedia Judaica, 'Kings, Book of' (https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/kings-book); Encyclopaedia Judaica, 'Zedekiah' (https://www.encyclopedia.com/people/philosophy-and-religion/biblical-proper-names-biographies/zedekiah) — «the end of the latter in 723 b.c.e. and of the former in 586 b.c.e. ... When the city was breached on Tammuz 9 (587 or 586 b.c.e.)» | nokta kaynağı: yerlesimler_mo_*.js (nokta başına aktarılmadı)",
   "kaynak_turu": "yazili",
   "kesinlik": "yil",
   "odak_yer": [
@@ -1108,7 +1108,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "gun": "MÖ 590",
   "yer": "Eski Van (Tuşpa) / Tuşpa (Van Kalesi)",
   "d": "Eski Van (Tuşpa), Tuşpa (Van Kalesi): Urartu Krallığı dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir; ayrıntı ve kaynaklar aşağıdadır.",
-  "kaynak": "künye urartu — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js",
+  "kaynak": "künye urartu kaynağı (devletler.js kaynak:): Encyclopaedia Iranica, 'URARTU IN IRAN' (W. Kleiss; https://iranicaonline.org/articles/urartu-in-iran/); Treccani Dizionario di Storia 'Urartu' (https://www.treccani.it/enciclopedia/urartu_(Dizionario-di-Storia)/); TDV ASYA/AGRI maddeleri — «They achieved political unity in the middle of the 9th century B.C.E. King Sarduri established the Urartian kingdom ... Urartu vanished around 590 B.C.E.» | nokta kaynağı: yerlesimler_mo_*.js (nokta başına aktarılmadı)",
   "kaynak_turu": "yazili",
   "kesinlik": "yil",
   "odak_yer": [
@@ -1122,7 +1122,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "gun": "MÖ 600",
   "yer": "Marsilya / Massalia",
   "d": "Marsilya, Massalia: Massalia (Marsilya) dönemi başlıyor. Bu tarih ayrı bir olay değil, bu dönemin başlangıcını gösterir; ayrıntı ve kaynaklar aşağıdadır.",
-  "kaynak": "künye massalia — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js",
+  "kaynak": "künye massalia kaynağı (devletler.js kaynak:): Treccani 'Marsiglia' (treccani.it/enciclopedia/marsiglia/): «fu fondata intorno al 600 a.C. da coloni provenienti da Focea»; «Distrutta da Cesare nel 49 a.C.»; Justinus (Trogus) Epit. 43.3.4; Caesar, Bellum Civile 2.22 (şehir yıkılmadı, bağımsızlık/topraklar elinden alındı). | nokta kaynağı: yerlesimler_mo_*.js (nokta başına aktarılmadı)",
   "kaynak_turu": "yazili",
   "kesinlik": "yil",
   "odak_yer": [
@@ -1136,7 +1136,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "gun": "MÖ 609",
   "yer": "Cerablus / Karkamış / Megiddo / Samiriye (Samaria / Sebaste) / Şam",
   "d": "Cerablus, Karkamış, Megiddo, Samiriye (Samaria / Sebaste), Şam: Yeni Asur İmparatorluğu dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir; ayrıntı ve kaynaklar aşağıdadır.",
-  "kaynak": "künye yeni-asur — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js",
+  "kaynak": "künye yeni-asur kaynağı (devletler.js kaynak:): Encyclopaedia Iranica, 'ASSYRIA i. The Kingdom of Assyria and its Relations with Iran' (https://iranicaonline.org/articles/assyria-i/) — «The Assyrian king Adad-nirari II (911-891 B.C.) undertook an expedition from the Lesser Zāb ... Nineveh fell, mainly under the blows of the Median warriors [August, 612].» | nokta kaynağı: yerlesimler_mo_*.js (nokta başına aktarılmadı)",
   "kaynak_turu": "yazili",
   "kesinlik": "yil",
   "yer_id": "Şam"
@@ -1176,7 +1176,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "gun": "MÖ 717",
   "yer": "Cerablus / Karkamış",
   "d": "Cerablus, Karkamış: Yeni Asur İmparatorluğu dönemi başlıyor. Bu tarih ayrı bir olay değil, bu dönemin başlangıcını gösterir; ayrıntı ve kaynaklar aşağıdadır.",
-  "kaynak": "künye yeni-asur — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js",
+  "kaynak": "künye yeni-asur kaynağı (devletler.js kaynak:): Encyclopaedia Iranica, 'ASSYRIA i. The Kingdom of Assyria and its Relations with Iran' (https://iranicaonline.org/articles/assyria-i/) — «The Assyrian king Adad-nirari II (911-891 B.C.) undertook an expedition from the Lesser Zāb ... Nineveh fell, mainly under the blows of the Median warriors [August, 612].» | nokta kaynağı: yerlesimler_mo_*.js (nokta başına aktarılmadı)",
   "kaynak_turu": "yazili",
   "kesinlik": "yil",
   "odak_yer": [
@@ -1190,7 +1190,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "gun": "MÖ 734",
   "yer": "Sirakuza / Syrakusai",
   "d": "Sirakuza, Syrakusai: Sirakuza (Syrakousai) dönemi başlıyor. Bu tarih ayrı bir olay değil, bu dönemin başlangıcını gösterir; ayrıntı ve kaynaklar aşağıdadır.",
-  "kaynak": "künye sirakuza — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js",
+  "kaynak": "künye sirakuza kaynağı (devletler.js kaynak:): Treccani, Enciclopedia on line 'Siracusa' (treccani.it/enciclopedia/siracusa/): «S. fu fondata nel 734-33 a.C. da coloni greci di Corinto nell'isola di Ortigia»; «conquista romana nel 212 a.C.»; Livius 25.31 (Marcellus; konsüller Q. Fulvius Flaccus ve Ap. Claudius = MÖ 212); Thukydides 6.3.2 (Arkhias, Korintli). | nokta kaynağı: yerlesimler_mo_*.js (nokta başına aktarılmadı)",
   "kaynak_turu": "yazili",
   "kesinlik": "yil",
   "odak_yer": [
@@ -1204,7 +1204,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "gun": "MÖ 753",
   "yer": "Roma",
   "d": "Roma: Roma Krallığı dönemi başlıyor. Bu tarih ayrı bir olay değil, bu dönemin başlangıcını gösterir; ayrıntı ve kaynaklar aşağıdadır.",
-  "kaynak": "künye roma-kralligi — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js",
+  "kaynak": "künye roma-kralligi kaynağı (devletler.js kaynak:): Varro 753 (Dionysios Hal. Rom. Ant. 1.74-75 aktarımı); Livius 1.59-60, 2.1; Polybios 3.22; Cornell, The Beginnings of Rome (Routledge 1995) s. 215-226. Treccani 'Roma' sayfası çekilemedi. | nokta kaynağı: yerlesimler_mo_*.js (nokta başına aktarılmadı)",
   "kaynak_turu": "yazili",
   "kesinlik": "yil",
   "odak_yer": [
@@ -1218,7 +1218,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "gun": "MÖ 800",
   "yer": "Korint",
   "d": "Korint: Korint dönemi başlıyor. Bu tarih ayrı bir olay değil, bu dönemin başlangıcını gösterir; ayrıntı ve kaynaklar aşağıdadır.",
-  "kaynak": "künye korint — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js",
+  "kaynak": "künye korint kaynağı (devletler.js kaynak:): t: Treccani 'Corinto' (treccani.it/enciclopedia/corinto/): «la regione fu ridotta a provincia e C. distrutta (146)»; Eutropius 4.14 ve Strabon 8 Loeb dipnotu (146 MÖ) zincirde. f: Hansen&Nielsen 2004 bu oturumda çekilemedi; Treccani yalnız 'Dor kenti' diyor, yıl yok. | nokta kaynağı: yerlesimler_mo_*.js (nokta başına aktarılmadı)",
   "kaynak_turu": "yazili",
   "kesinlik": "yil",
   "odak_yer": [
@@ -1232,7 +1232,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "gun": "MÖ 814",
   "yer": "Karthago",
   "d": "Karthago: Kartaca (Pön) Devleti dönemi başlıyor. Bu tarih ayrı bir olay değil, bu dönemin başlangıcını gösterir; ayrıntı ve kaynaklar aşağıdadır.",
-  "kaynak": "künye kartaca — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js",
+  "kaynak": "künye kartaca kaynağı (devletler.js kaynak:): Enciclopedia Italiana (Treccani), «Cartagine» — «La fondazione risale, secondo l'erudito storico siciliano Timeo di Tauromenio all'814 a. C.» | nokta kaynağı: yerlesimler_mo_*.js (nokta başına aktarılmadı)",
   "kaynak_turu": "yazili",
   "kesinlik": "yil",
   "odak_yer": [
@@ -1246,7 +1246,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "gun": "MÖ 860",
   "yer": "Eski Van (Tuşpa) / Tuşpa (Van Kalesi)",
   "d": "Eski Van (Tuşpa), Tuşpa (Van Kalesi): Urartu Krallığı dönemi başlıyor. Bu tarih ayrı bir olay değil, bu dönemin başlangıcını gösterir; ayrıntı ve kaynaklar aşağıdadır.",
-  "kaynak": "künye urartu — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js",
+  "kaynak": "künye urartu kaynağı (devletler.js kaynak:): Encyclopaedia Iranica, 'URARTU IN IRAN' (W. Kleiss; https://iranicaonline.org/articles/urartu-in-iran/); Treccani Dizionario di Storia 'Urartu' (https://www.treccani.it/enciclopedia/urartu_(Dizionario-di-Storia)/); TDV ASYA/AGRI maddeleri — «They achieved political unity in the middle of the 9th century B.C.E. King Sarduri established the Urartian kingdom ... Urartu vanished around 590 B.C.E.» | nokta kaynağı: yerlesimler_mo_*.js (nokta başına aktarılmadı)",
   "kaynak_turu": "yazili",
   "kesinlik": "yil",
   "odak_yer": [
@@ -1260,7 +1260,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "gun": "MÖ 930",
   "yer": "Kudüs / Samiriye (Samaria / Sebaste)",
   "d": "Kudüs: Yahuda Krallığı dönemi başlıyor. Bu tarih ayrı bir olay değil, bu dönemin başlangıcını gösterir; ayrıntı ve kaynaklar aşağıdadır.",
-  "kaynak": "künye yahuda — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js",
+  "kaynak": "künye yahuda kaynağı (devletler.js kaynak:): Encyclopaedia Judaica, 'Kings, Book of' (https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/kings-book); Encyclopaedia Judaica, 'Zedekiah' (https://www.encyclopedia.com/people/philosophy-and-religion/biblical-proper-names-biographies/zedekiah) — «the end of the latter in 723 b.c.e. and of the former in 586 b.c.e. ... When the city was breached on Tammuz 9 (587 or 586 b.c.e.)» | nokta kaynağı: yerlesimler_mo_*.js (nokta başına aktarılmadı)",
   "kaynak_turu": "yazili",
   "kesinlik": "yil",
   "odak_yer": [
@@ -1274,7 +1274,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "gun": "MÖ 940",
   "yer": "Şam",
   "d": "Şam: Aram-Sam (Dimask) Krallığı dönemi başlıyor. Bu tarih ayrı bir olay değil, bu dönemin başlangıcını gösterir; ayrıntı ve kaynaklar aşağıdadır.",
-  "kaynak": "künye aram-sam — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js",
+  "kaynak": "künye aram-sam kaynağı (devletler.js kaynak:): TDV Islam Ansiklopedisi, 'Aramiler' maddesi (islamansiklopedisi.org.tr/aramiler) — «Aram-Damaskus ve Hadrah'ın bağımsızlıklarına son verip (Tiglat-pileser III, 745-727)» | nokta kaynağı: yerlesimler_mo_*.js (nokta başına aktarılmadı)",
   "kaynak_turu": "yazili",
   "kesinlik": "yil",
   "yer_id": "Şam"
@@ -1301,7 +1301,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "gun": "MÖ 1190",
   "yer": "Ugarit (Ras Şamra)",
   "d": "Ugarit (Ras Şamra): Ugarit Krallığı dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir; ayrıntı ve kaynaklar aşağıdadır.",
-  "kaynak": "künye ugarit — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js",
+  "kaynak": "künye ugarit kaynağı (devletler.js kaynak:): Treccani Dizionario di Storia 'Ugarit' (https://www.treccani.it/enciclopedia/ugarit_(Dizionario-di-Storia)/); Encyclopaedia Judaica 'Ugarit' (https://www.encyclopedia.com/history/asia-and-africa/ancient-history-middle-east/ugarit) — «Durante il regno di Niqmadu II (1350 a.C. ca.) ... Sotto l’ultimo re ‘Ammurapi (1200-1190 ca.), U. fu distrutta» | nokta kaynağı: yerlesimler_mo_*.js (nokta başına aktarılmadı)",
   "kaynak_turu": "yazili",
   "kesinlik": "yil",
   "odak_yer": [
@@ -1345,7 +1345,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "gun": "MÖ 1350",
   "yer": "Ugarit (Ras Şamra)",
   "d": "Ugarit (Ras Şamra): Ugarit Krallığı dönemi başlıyor. Bu tarih ayrı bir olay değil, bu dönemin başlangıcını gösterir; ayrıntı ve kaynaklar aşağıdadır.",
-  "kaynak": "künye ugarit — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js",
+  "kaynak": "künye ugarit kaynağı (devletler.js kaynak:): Treccani Dizionario di Storia 'Ugarit' (https://www.treccani.it/enciclopedia/ugarit_(Dizionario-di-Storia)/); Encyclopaedia Judaica 'Ugarit' (https://www.encyclopedia.com/history/asia-and-africa/ancient-history-middle-east/ugarit) — «Durante il regno di Niqmadu II (1350 a.C. ca.) ... Sotto l’ultimo re ‘Ammurapi (1200-1190 ca.), U. fu distrutta» | nokta kaynağı: yerlesimler_mo_*.js (nokta başına aktarılmadı)",
   "kaynak_turu": "yazili",
   "kesinlik": "yil",
   "odak_yer": [
@@ -1359,7 +1359,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "gun": "MÖ 1740",
   "yer": "Uruk",
   "d": "Uruk: Eski Babil (Amorit) Krallığı dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir; ayrıntı ve kaynaklar aşağıdadır.",
-  "kaynak": "künye babil-eski — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js",
+  "kaynak": "künye babil-eski kaynağı (devletler.js kaynak:): TDV Islam Ansiklopedisi, 'Babil' maddesi (islamansiklopedisi.org.tr/babil) ; Bryce, The Kingdom of the Hittites, 2. bs., Oxford UP 2005 (Hittite Kings tablosu; PDF metni okundu) — «Amurrular (Eski Bâbil Krallığı, m.ö. 1894-1595) | Bryce: dated to c.1595 on the basis of the so-called 'Middle Chronology'» | nokta kaynağı: yerlesimler_mo_*.js (nokta başına aktarılmadı)",
   "kaynak_turu": "yazili",
   "kesinlik": "yil",
   "odak_yer": [
@@ -1373,7 +1373,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "gun": "MÖ 1776",
   "yer": "Aşşur",
   "d": "Aşşur: Ust Mezopotamya Krallığı (Samsi-Adad I) dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir; ayrıntı ve kaynaklar aşağıdadır.",
-  "kaynak": "künye samsi-adad — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js",
+  "kaynak": "künye samsi-adad kaynağı (devletler.js kaynak:): Met Museum Old Assyrian Period essay; Wikipedia Old Assyrian period infobox (ipucu); Charpin | nokta kaynağı: yerlesimler_mo_*.js (nokta başına aktarılmadı)",
   "kaynak_turu": "yazili",
   "kesinlik": "yil",
   "odak_yer": [
@@ -1401,7 +1401,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "gun": "MÖ 2019",
   "yer": "Nippur",
   "d": "Nippur: Ur III (Üçüncü Ur Hanedanı) dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir; ayrıntı ve kaynaklar aşağıdadır.",
-  "kaynak": "künye ur-3 — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js",
+  "kaynak": "künye ur-3 kaynağı (devletler.js kaynak:): Frayne, RIME 3/2 'Ur III Period (2112-2004 BC)'; Sallaberger 1999; Wikipedia 'Third Dynasty of Ur' (ipucu) | nokta kaynağı: yerlesimler_mo_*.js (nokta başına aktarılmadı)",
   "kaynak_turu": "yazili",
   "kesinlik": "yil",
   "odak_yer": [
@@ -1415,7 +1415,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "gun": "MÖ 2022",
   "yer": "Girsu (Lagaş devletinin merkezi) / Umma",
   "d": "Girsu (Lagaş devletinin merkezi), Umma: Ur III (Üçüncü Ur Hanedanı) dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir; ayrıntı ve kaynaklar aşağıdadır.",
-  "kaynak": "künye ur-3 — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js",
+  "kaynak": "künye ur-3 kaynağı (devletler.js kaynak:): Frayne, RIME 3/2 'Ur III Period (2112-2004 BC)'; Sallaberger 1999; Wikipedia 'Third Dynasty of Ur' (ipucu) | nokta kaynağı: yerlesimler_mo_*.js (nokta başına aktarılmadı)",
   "kaynak_turu": "yazili",
   "kesinlik": "yil",
   "odak_yer": [
@@ -1430,7 +1430,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "gun": "MÖ 2154",
   "yer": "Kiş / Ur",
   "d": "Kiş, Ur: Akad İmparatorluğu dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir; ayrıntı ve kaynaklar aşağıdadır.",
-  "kaynak": "künye akad — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js",
+  "kaynak": "künye akad kaynağı (devletler.js kaynak:): TDV Islam Ansiklopedisi, 'Asya' maddesi (islamansiklopedisi.org.tr/asya) ; Enciclopedia Italiana (Treccani), 'Sumeri' — «fondatore della prima dinastia semita (2350-2150) Sargon di Akkad | Akkad İmparatorluğu (2350-2050)» | nokta kaynağı: yerlesimler_mo_*.js (nokta başına aktarılmadı)",
   "kaynak_turu": "yazili",
   "kesinlik": "yil",
   "yer_id": "Kiş (Tell Uhaimir)"
@@ -1442,7 +1442,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "gun": "MÖ 2295",
   "yer": "Mari",
   "d": "Mari: Mari Şehir Krallığı (Mari II, Erken Hanedan-Akad) dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir; ayrıntı ve kaynaklar aşağıdadır.",
-  "kaynak": "künye mari-erken — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js",
+  "kaynak": "künye mari-erken kaynağı (devletler.js kaynak:): Treccani Dizionario di Storia 'Mari' (https://www.treccani.it/enciclopedia/mari_(Dizionario-di-Storia)/) — «La città più antica venne fondata alla metà del 3° millennio ... Sconfitta Ebla, M. fu a sua volta battuta e distrutta da Sargon di Akkad.» | nokta kaynağı: yerlesimler_mo_*.js (nokta başına aktarılmadı)",
   "kaynak_turu": "yazili",
   "kesinlik": "yil",
   "odak_yer": [
@@ -1468,7 +1468,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "gun": "MÖ 2310",
   "yer": "Ebla",
   "d": "Ebla: Ebla Birinci Krallığı dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir; ayrıntı ve kaynaklar aşağıdadır.",
-  "kaynak": "künye ebla-1 — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js",
+  "kaynak": "künye ebla-1 kaynağı (devletler.js kaynak:): Enciclopedia dell'Arte Antica (Treccani), 'Ebla' — «Nella fase di Mardikh II B1 (c.a 2400-2300 a.C.) | La distruzione di questa dinastia ebbe luogo a opera di Sargon di Akkad verso il 2300 a.C.» | nokta kaynağı: yerlesimler_mo_*.js (nokta başına aktarılmadı)",
   "kaynak_turu": "yazili",
   "kesinlik": "yil",
   "odak_yer": [
@@ -1494,7 +1494,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "gun": "MÖ 2400",
   "yer": "Ebla",
   "d": "Ebla: Ebla Birinci Krallığı dönemi başlıyor. Bu tarih ayrı bir olay değil, bu dönemin başlangıcını gösterir; ayrıntı ve kaynaklar aşağıdadır.",
-  "kaynak": "künye ebla-1 — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js",
+  "kaynak": "künye ebla-1 kaynağı (devletler.js kaynak:): Enciclopedia dell'Arte Antica (Treccani), 'Ebla' — «Nella fase di Mardikh II B1 (c.a 2400-2300 a.C.) | La distruzione di questa dinastia ebbe luogo a opera di Sargon di Akkad verso il 2300 a.C.» | nokta kaynağı: yerlesimler_mo_*.js (nokta başına aktarılmadı)",
   "kaynak_turu": "yazili",
   "kesinlik": "yil",
   "odak_yer": [
@@ -1522,7 +1522,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "gun": "MÖ 2475",
   "yer": "Girsu (Lagaş devletinin merkezi)",
   "d": "Girsu (Lagaş devletinin merkezi): Lagas I. Hanedan (sehir devleti) dönemi başlıyor. Bu tarih ayrı bir olay değil, bu dönemin başlangıcını gösterir; ayrıntı ve kaynaklar aşağıdadır.",
-  "kaynak": "künye sumer-lagas-1 — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js",
+  "kaynak": "künye sumer-lagas-1 kaynağı (devletler.js kaynak:): https://www.britannica.com/biography/UruKAgina ; https://cdli.ox.ac.uk/wiki/early_dynastic_iiib ; Frayne RIME 1 | nokta kaynağı: yerlesimler_mo_*.js (nokta başına aktarılmadı)",
   "kaynak_turu": "yazili",
   "kesinlik": "yil",
   "odak_yer": [
@@ -1536,7 +1536,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "gun": "MÖ 2550",
   "yer": "Mari",
   "d": "Mari: Mari Şehir Krallığı (Mari II, Erken Hanedan-Akad) dönemi başlıyor. Bu tarih ayrı bir olay değil, bu dönemin başlangıcını gösterir; ayrıntı ve kaynaklar aşağıdadır.",
-  "kaynak": "künye mari-erken — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js",
+  "kaynak": "künye mari-erken kaynağı (devletler.js kaynak:): Treccani Dizionario di Storia 'Mari' (https://www.treccani.it/enciclopedia/mari_(Dizionario-di-Storia)/) — «La città più antica venne fondata alla metà del 3° millennio ... Sconfitta Ebla, M. fu a sua volta battuta e distrutta da Sargon di Akkad.» | nokta kaynağı: yerlesimler_mo_*.js (nokta başına aktarılmadı)",
   "kaynak_turu": "yazili",
   "kesinlik": "yil",
   "odak_yer": [
@@ -1597,7 +1597,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "gun": "MS 242",
   "yer": "Urfa (Edessa / Orhai / Vodina)",
   "d": "Urfa (Edessa / Orhai / Vodina): Osrhoene (Edessa) Krallığı dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir; ayrıntı ve kaynaklar aşağıdadır.",
-  "kaynak": "künye osrhoene — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js",
+  "kaynak": "künye osrhoene kaynağı (devletler.js kaynak:): Encyclopaedia Iranica, 'Abgar' (J. B. Segal; Vol. I/2, 210-213) — https://www.iranicaonline.org/articles/abgar/ (okundu, Wayback): kral listesi 'the early names and dates should be regarded with caution': Aryu 132-127 B.C. ... Abgar X Frahad 240-42 · Encyclopaedia Iranica, 'Edessa' (okundu): Seleukos gücü II. yy sonunda çökünce küçük krallık | nokta kaynağı: yerlesimler_mo_*.js (nokta başına aktarılmadı)",
   "kaynak_turu": "yazili",
   "kesinlik": "yil",
   "odak_yer": [
@@ -1667,7 +1667,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
   "gun": "MS 439",
   "yer": "Zhangye (Ganzhou)",
   "d": "Zhangye (Ganzhou): Kuzey Liang (北涼) dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir; ayrıntı ve kaynaklar aşağıdadır.",
-  "kaynak": "künye kuzey-liang — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js",
+  "kaynak": "künye kuzey-liang kaynağı (devletler.js kaynak:): Fang Xuanling vd., Jin shu, juan 129 — zh.wikisource.org/wiki/晉書/卷129 (okundu) «Zaiji 29 Juqu Mengxun»: 推光建康太守段業為使持節、大都督、龍驤大將軍、涼州牧、建康公，改呂光龍飛二年為神璽元年 · Fang Xuanling vd., Jin shu, juan 10 — zh.wikisource.org/wiki/晉書/卷010 (okundu): 隆安元年 光建康太守段業自號涼州牧; 隆安五年 沮渠蒙遜殺段業，自號大都督、北涼州牧 · Wei Shou, Wei shu, juan 4 shang «Shizu ji» 太延五年: 九月丙戌…牧犍與左右文武五千人面縛軍門 — zh.wikisource.org/wiki/魏書/卷4上 (okundu) | nokta kaynağı: yerlesimler_mo_*.js (nokta başına aktarılmadı)",
   "kaynak_turu": "yazili",
   "kesinlik": "yil",
   "odak_yer": [
