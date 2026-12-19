@@ -224,7 +224,8 @@ window.KRONOLOJI_BALKAN = [
 { kimlik:"m-014330","toprak":false,  taraflar:["karadag"], t:"1798-01-01", b:"Petar I Petrović-Njegoš Karadağ'ın ilk yazılı kanunu Zakonik'i çıkardı", tur:"siyaset",
   onem:3, dunya:1, kapsam:"ic", etiket:["kanun","idari","konu-siyasi","konu-idari","konu-hukuk"], yer_id:"Cetinje",
   d:"Kabileler arası kan davalarını ve mülkiyet anlaşmazlıklarını sınırlı da olsa yazılı kurallara bağlayan Zakonik, Karadağ'ın ilk kodifiye hukuk metniydi.",
-  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Montenegro», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Montenegro (19.12.2026 okundu). Kaynağın verdiği: 1796 (kanunlaştırma Petar I eliyle ilk kez 1796'da); madde 1798 [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
+  ic_not:"HAKEM 19.12.2026 (HAVVA): EB1911 1796 ↔ madde 1798 gerçek çelişki değil, iki ayrı metin: 1796 'Stega' (6 maddelik ant/disiplin belgesi, ilk yasal metin), 1798 'Zakonik opšči crnogorski i brdski' (Cetinje meclisi, genel kanun; 1803'te gözden geçirildi) — Crna Gora Tarih Müzesi (en.narodnimuzej.me, Istorijski muzej) metni ve Mirović, Istorijski zapisi 2025/1-2. Madde Zakonik'i anlattığı için 1798 kalır. Not: arama özetinden okundu, tam metin sayfası açılmadı.",
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Montenegro», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Montenegro (19.12.2026 okundu). EB'nin 1796'sı Stega'dır; Zakonik 1798 [çelişki kapandı, bkz. CELISKI-DEFTERI]" },
 
 { kimlik:"m-015076","toprak":false,  taraflar:["karadag"], t:"1830-01-01", b:"Petar II Petrović-Njegoš 'Karadağlılar'ın hükümdarı' unvanını ilk kez aldı", tur:"hukumdar",
   onem:4, dunya:2, kapsam:"ic", etiket:["hukumdar","siyaset","konu-siyasi","konu-hanedan"], yer_id:"Cetinje",
@@ -531,11 +532,12 @@ window.KRONOLOJI_BALKAN = [
   d:"Battenberg'in 1886'daki zorla tahttan indirilişinin ardından bir yıl süren prenssiz dönemin sonunda, Sakson-Coburg-Gotha hanedanından Ferdinand, Millet Meclisi'nce yeni prens seçildi; Osmanlı ve büyük güçlerin resmî tanıması gecikmeli geldi. Ferdinand, 1908'de bağımsızlığı ilan edip çar olacak isimdir.",
   kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/bulgaria_(Enciclopedia-Italiana)/); Cambridge Modern History vol. XII (The Latest Age), Cambridge UP 1910; archive.org in.ernet.dli.2015.529903 s.410 (yalnız yıl) — okunan: Treccani: 25 Haziran 1887; CMoH: 1887 [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
-{ kimlik:"m-016381","toprak":false,  taraflar:["bulgaristan-prensligi"], t:"1888-10-01", b:"Sofya Yüksek Okulu kuruldu — Bulgaristan'ın ilk üniversitesi", tur:"siyaset",
+{ kimlik:"m-016381","toprak":false,  taraflar:["bulgaristan-prensligi"], t:"1888-10-13", b:"Sofya Yüksek Okulu kuruldu — Bulgaristan'ın ilk üniversitesi", tur:"siyaset",
   onem:3, dunya:1, kapsam:"ic", etiket:["bilim","idari","islahat","konu-siyasi","konu-idari","konu-bilim","konu-egitim","konu-islahat"],
   yer_id:"Sofya",
   d:"Prensliğin ilk yükseköğretim kurumu olan 'Yüksek Okul' (Vissche Uchilishte) Sofya'da açıldı; başlangıçta tarih-filoloji ve fizik-matematik bölümleriyle kurulan okul 1904'te resmen Sofya Üniversitesi adını aldı ve Bulgaristan'ın bilimsel-idari kadrolarının yerli olarak yetiştirilmesinde merkezi rol oynadı.",
-  kaynak:"Treccani Enciclopedia Italiana «Bulgaria», https://www.treccani.it/enciclopedia/bulgaria_(Enciclopedia-Italiana)/ · Treccani Enciclopedia Italiana «Sofia», https://www.treccani.it/enciclopedia/sofia_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1889 (EI Bulgaria «fondata nel 1889»); EI Sofia: 1904'te devlet üniversitesi, öncesi yüksek okul; madde 1888-10-01 [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
+  ic_not:"HAKEM 19.12.2026 (HAVVA): EI Bulgaria 'fondata nel 1889' ↔ Sofya Üniv. resmî tarihçesi (uni-sofia.bg/eng/the_university/history/opening: Yüksek Pedagoji Kursu 1 (13) Ekim 1888'de açıldı; 18 Aralık 1888 yasası Yüksek Okul yaptı) + us4bg.org (1 Ekim 1888) + Az-buki ulusal yayınevi (1888). Yıl 1888 seçildi, EI 1889 azınlıkta. GÜN: 1 Ekim Jülyen (Bulgaristan 1916'ya dek Jülyen) = 13 Ekim Gregoryen; 1582 sonrası kuralı gereği t 1888-10-01 → 1888-10-13. Not: kaynaklar kurum sitesi/dernek düzeyinde; hakemli ikinci kaynak okunmadı.",
+  kaynak:"Treccani Enciclopedia Italiana «Bulgaria», https://www.treccani.it/enciclopedia/bulgaria_(Enciclopedia-Italiana)/ · Treccani Enciclopedia Italiana «Sofia», https://www.treccani.it/enciclopedia/sofia_(Enciclopedia-Italiana)/ (19.12.2026 okundu) · Sofya Üniversitesi tarihçesi https://www.uni-sofia.bg/index.php/eng/the_university/history/opening. EI 1889 diyor (aykırı); 1888 teyitli [çelişki kapandı, bkz. CELISKI-DEFTERI]" },
 
 // ═══════════════════════════════════════════════════════════════════
 // BULGARİSTAN KRALLIĞI / ÇARLIĞI (1908-1923) — tam bağımsız

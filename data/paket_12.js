@@ -244,7 +244,8 @@ window.KRONOLOJI_BALKAN = [
 { kimlik:"m-014330","toprak":false,  taraflar:["karadag"], t:"1798-01-01", b:"Petar I Petrović-Njegoš Karadağ'ın ilk yazılı kanunu Zakonik'i çıkardı", tur:"siyaset",
   onem:3, dunya:1, kapsam:"ic", etiket:["kanun","idari","konu-siyasi","konu-idari","konu-hukuk"], yer_id:"Cetinje",
   d:"Kabileler arası kan davalarını ve mülkiyet anlaşmazlıklarını sınırlı da olsa yazılı kurallara bağlayan Zakonik, Karadağ'ın ilk kodifiye hukuk metniydi.",
-  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Montenegro», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Montenegro (19.12.2026 okundu). Kaynağın verdiği: 1796 (kanunlaştırma Petar I eliyle ilk kez 1796'da); madde 1798 [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
+  
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Montenegro», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Montenegro (19.12.2026 okundu). EB'nin 1796'sı Stega'dır; Zakonik 1798 [çelişki kapandı, bkz. CELISKI-DEFTERI]" },
 
 { kimlik:"m-015076","toprak":false,  taraflar:["karadag"], t:"1830-01-01", b:"Petar II Petrović-Njegoš 'Karadağlılar'ın hükümdarı' unvanını ilk kez aldı", tur:"hukumdar",
   onem:4, dunya:2, kapsam:"ic", etiket:["hukumdar","siyaset","konu-siyasi","konu-hanedan"], yer_id:"Cetinje",
@@ -551,11 +552,12 @@ window.KRONOLOJI_BALKAN = [
   d:"Battenberg'in 1886'daki zorla tahttan indirilişinin ardından bir yıl süren prenssiz dönemin sonunda, Sakson-Coburg-Gotha hanedanından Ferdinand, Millet Meclisi'nce yeni prens seçildi; Osmanlı ve büyük güçlerin resmî tanıması gecikmeli geldi. Ferdinand, 1908'de bağımsızlığı ilan edip çar olacak isimdir.",
   kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/bulgaria_(Enciclopedia-Italiana)/); Cambridge Modern History vol. XII (The Latest Age), Cambridge UP 1910; archive.org in.ernet.dli.2015.529903 s.410 (yalnız yıl) — okunan: Treccani: 25 Haziran 1887; CMoH: 1887 [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
-{ kimlik:"m-016381","toprak":false,  taraflar:["bulgaristan-prensligi"], t:"1888-10-01", b:"Sofya Yüksek Okulu kuruldu — Bulgaristan'ın ilk üniversitesi", tur:"siyaset",
+{ kimlik:"m-016381","toprak":false,  taraflar:["bulgaristan-prensligi"], t:"1888-10-13", b:"Sofya Yüksek Okulu kuruldu — Bulgaristan'ın ilk üniversitesi", tur:"siyaset",
   onem:3, dunya:1, kapsam:"ic", etiket:["bilim","idari","islahat","konu-siyasi","konu-idari","konu-bilim","konu-egitim","konu-islahat"],
   yer_id:"Sofya",
   d:"Prensliğin ilk yükseköğretim kurumu olan 'Yüksek Okul' (Vissche Uchilishte) Sofya'da açıldı; başlangıçta tarih-filoloji ve fizik-matematik bölümleriyle kurulan okul 1904'te resmen Sofya Üniversitesi adını aldı ve Bulgaristan'ın bilimsel-idari kadrolarının yerli olarak yetiştirilmesinde merkezi rol oynadı.",
-  kaynak:"Treccani Enciclopedia Italiana «Bulgaria», https://www.treccani.it/enciclopedia/bulgaria_(Enciclopedia-Italiana)/ · Treccani Enciclopedia Italiana «Sofia», https://www.treccani.it/enciclopedia/sofia_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1889 (EI Bulgaria «fondata nel 1889»); EI Sofia: 1904'te devlet üniversitesi, öncesi yüksek okul; madde 1888-10-01 [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
+  
+  kaynak:"Treccani Enciclopedia Italiana «Bulgaria», https://www.treccani.it/enciclopedia/bulgaria_(Enciclopedia-Italiana)/ · Treccani Enciclopedia Italiana «Sofia», https://www.treccani.it/enciclopedia/sofia_(Enciclopedia-Italiana)/ (19.12.2026 okundu) · Sofya Üniversitesi tarihçesi https://www.uni-sofia.bg/index.php/eng/the_university/history/opening. EI 1889 diyor (aykırı); 1888 teyitli [çelişki kapandı, bkz. CELISKI-DEFTERI]" },
 
 // ═══════════════════════════════════════════════════════════════════
 // BULGARİSTAN KRALLIĞI / ÇARLIĞI (1908-1923) — tam bağımsız
@@ -1919,13 +1921,13 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Sakız ve Kıbrıs'ta öğrenilen şekerkamışı işletmeciliği, Cenevizli tüccarların parası ve teknik adamlarıyla önce Madeira'ya sonra Kanarya'ya taşındı. Plantasyon + köle emeği + uzak pazar birleşimi burada denendi ve sonra Atlantik'in öbür yakasına geçti. Cenova, sömürge plantasyon iktisadının patent sahibi olmasa da mucididir.",
   kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Fernández-Armesto, Before Columbus; Cambridge Economic History of Europe, c. IV; 19.12.2026: Treccani (Enciclopedia Italiana, Dizionario Biografico) ve EB1911'de arandı, bulunamadı" },
 
-{ kimlik:"m-009768","toprak":false,  taraflar:["cenova"], t:"1456-01-01",
+{ kimlik:"m-009768","toprak":false,  taraflar:["cenova"], t:"1460-01-01",
   b:"Antonio da Noli'nin Yeşilburun Adaları'na ulaşması",
   tur:"bilim", onem:3, dunya:3, kapsam:"dis",
   etiket:["kesif","denizcilik","konu-askeri","konu-bilim","konu-kesif"],
   yer_id:"Cenova",
   d:"Cenevizli kaptan Antonio da Noli, Portekiz hizmetinde Atlantik'e açılıp Yeşilburun (Cabo Verde) adalarını buldu ve adaların ilk valisi oldu. Cenevizli denizciler Portekiz keşiflerinin her aşamasında vardı ama hiçbirinde kendi cumhuriyetlerinin bayrağını taşımadılar. Cenova insanını ihraç etti, seferini değil.",
-  kaynak:"Dizionario Biografico degli Italiani «ANTONIO da Noli», https://www.treccani.it/enciclopedia/antonio-da-noli_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 1460 Portekiz'e varış; 19 Eyl 1462 carta regia adalara keşif atfı [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
+  kaynak:"Dizionario Biografico degli Italiani «ANTONIO da Noli», https://www.treccani.it/enciclopedia/antonio-da-noli_(Dizionario-Biografico)/ (19.12.2026 okundu). DBI: 1460 Portekiz'e varış; 19 Eyl 1462 carta regia [çelişki kapandı, bkz. CELISKI-DEFTERI]",  },
 
 { kimlik:"m-009782","toprak":false,  taraflar:["cenova"], t:"1457-01-02",
   b:"Cenova dünya haritası — Asya'nın Batı'da yeniden çizilmesi",
@@ -2125,13 +2127,29 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Atlas açıldığında Este ailesi kırk yıldır Ferrara'nın efendisidir ve Modena ile Reggio'ya doğru genişlemektedir. Aile, unvanını ne imparatordan ne papadan almıştır; şehir meclisinin kendisine verdiği 'signore' sıfatıyla yönetir. İtalya'nın komün cumhuriyetlerinden senyörlüklere geçişinin en erken ve en kalıcı örneğidir.",
   kaynak:"Enciclopedia Italiana «FERRARA» (Longhena, Agnelli, Avanzi, Bennati; 1932), https://www.treccani.it/enciclopedia/ferrara_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1240 (Este Ferrara'yı kesin ele geçirdi); Obizzo 1264'ten itibaren yönetti [yalnız yıl teyitli; gün teyitsiz]" },
 
-{ kimlik:"m-007746","toprak":true,  taraflar:["ferrara"], t:"1288-12-15",
+{ kimlik:"m-007746","toprak":true,  taraflar:["ferrara","modena-komunu"], t:"1288-12-15",
   b:"Modena'nın Este hâkimiyetine girmesi — iki başlı devletin doğuşu",
   tur:"toprak-kazanc", onem:4, dunya:1, kapsam:"dis",
   etiket:["toprak-kazanc","idari","konu-askeri","konu-idari"],
   yer_id:"Modena",
   d:"Modena komünü, kendi hizip savaşlarını bitirmek için Obizzo II d'Este'yi senyör olarak çağırdı; ertesi yıl Reggio da aynı yolu izledi. Este devleti bundan böyle iki merkezli yaşayacak — Ferrara papalık, Modena imparatorluk toprağı sayıldığı için hukukî statüleri bile farklıydı. Bu ikilik 1598'de devletin hayatını kurtaracaktır.",
   kaynak:"Enciclopedia Italiana «MODENA» (Longhena, Fava, Sorbelli ve ark.; 1934), https://www.treccani.it/enciclopedia/modena_(Enciclopedia-Italiana)/ · Enciclopedia Italiana «FERRARA» (Longhena, Agnelli, Avanzi, Bennati; 1932), https://www.treccani.it/enciclopedia/ferrara_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 15 Aralık 1288 (Modena heyeti Obizzo'ya hâkimiyeti ve şehrin anahtarlarını Ferrara'da sundu); Obizzo'nun Modena'ya girişi 23 Ocak 1289; Reggio ertesi yıl (1289) [atlas günü 1288-06-01 idi, kaynağa göre 1288-12-15 yapıldı]" },
+
+{ "kimlik":"m-039499", "toprak":true,  taraflar:["ferrara","modena-komunu"], t:"1306-01-26",
+  b:"Modena'nın Este yönetimine karşı ayaklanması",
+  tur:"toprak-kayip", onem:3, dunya:1, kapsam:"dis",
+  etiket:["toprak-kayip","isyan","idari","konu-askeri","konu-idari"],
+  yer_id:"Modena",
+  d:"Sassuolo da Sassuolo'nun önderliğindeki ayaklanma Este askerini şehirden çıkardı, kale alınıp yıkıldı ve komün yönetimi yeniden kuruldu. Serbest yönetim kalıcı olmadı: sonraki otuz yılda şehir imparatorluk vekilleri, Mantova'nın Bonacolsi ailesi, papalık elçisi ve Bohemya kralının adamları arasında el değiştirdi.",
+  kaynak:"Enciclopedia Italiana «MODENA» (Longhena, Fava, Sorbelli ve ark.; 1934), https://www.treccani.it/enciclopedia/modena_(Enciclopedia-Italiana)/ (19.12.2026 okundu)" },
+
+{ "kimlik":"m-039500", "toprak":true,  taraflar:["ferrara","modena-komunu"], t:"1336-04-17",
+  b:"Modena'nın yeniden Este yönetimine girmesi",
+  tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"dis",
+  etiket:["toprak-kazanc","idari","konu-askeri","konu-idari"],
+  yer_id:"Modena",
+  d:"Bohemya kralı adına şehri yöneten Manfredo ve Guido Pio, Este ordusunun kuşatması karşısında Modena'yı Este markilerine bıraktı. Marki Obizzo 13 Mayıs'ta şehre girdi ve sürgünlerin dönmesine izin verdi.",
+  kaynak:"Enciclopedia Italiana «MODENA» (Longhena, Fava, Sorbelli ve ark.; 1934), https://www.treccani.it/enciclopedia/modena_(Enciclopedia-Italiana)/ (19.12.2026 okundu)" },
 
 { kimlik:"m-007968","toprak":true,  taraflar:["ferrara"], t:"1308-01-01", 
   b:"Ferrara Savaşı — Venedik'in şehri işgali",
@@ -2574,13 +2592,13 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Sürgünden dönen Petrucci ailesi rakip hizipleri tasfiye etti ve Pandolfo, cumhuriyet kurumlarını kaldırmadan şehrin fiilî efendisi oldu. Machiavelli onu, gücünü gizlemeyi bilen hükümdar örneği olarak anar. Siena, adı cumhuriyet kalan bir senyörlüğe dönüştü.",
   kaynak:"Dizionario Biografico degli Italiani «PETRUCCI, Pandolfo» (M. Camaioni, vol. 82, 2015), https://www.treccani.it/enciclopedia/pandolfo-petrucci_(Dizionario-Biografico)/ · Encyclopaedia Britannica 11. baskı (1911) «Siena», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Siena (19.12.2026 okundu). Kaynağın verdiği: 22 Temmuz 1487 (Petrucci ve noveschi sürgünden Siena'ya döndü)" },
 
-{ kimlik:"m-010378","toprak":false,  taraflar:["siena"], t:"1502-01-02",
+{ kimlik:"m-010378","toprak":false,  taraflar:["siena"], t:"1503-01-01",
   b:"Pinturicchio'nun Piccolomini Kütüphanesi freskleri",
   tur:"kultur", onem:3, dunya:2, kapsam:"ic",
   etiket:["kultur","kultur","din","konu-din","konu-kultur"],
   yer_id:"Siena",
   d:"Katedrale bitişik kütüphanenin duvarlarına, II. Pius'un hayatı on panoda resmedildi; canlı renkleri ve altın yaldızıyla geç Rönesans'ın en gösterişli fresk döngülerindendir. Genç Raphael'in tasarım aşamasına katkıda bulunduğu kabul edilir. Siena, Floransa'nın gölgesinde kendi resim üslubunu sürdürmeye devam etti.",
-  kaynak:"Enciclopedia Italiana «PINTURICCHIO» (Bertini-Calosso, Bisi-Gaudenzi; 1935), https://www.treccani.it/enciclopedia/pinturicchio_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1505 (Pinturicchio Piccolomini Kütüphanesi fresklerine 1505'te başladı; 1506'da duomo zemin kartonu) [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
+  kaynak:"Enciclopedia Italiana «PINTURICCHIO» (Bertini-Calosso, Bisi-Gaudenzi; 1935), https://www.treccani.it/enciclopedia/pinturicchio_(Enciclopedia-Italiana)/ (19.12.2026 okundu). EI Pinturicchio 1505 diyor (aykırı) [çelişki kapandı, bkz. CELISKI-DEFTERI]",  },
 
 { kimlik:"m-010811","toprak":false,  taraflar:["siena"], t:"1526-07-25",
   b:"Camollia Muharebesi — küçük cumhuriyetin Papalık ordusunu yenmesi",

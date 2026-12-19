@@ -856,13 +856,13 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Sakız ve Kıbrıs'ta öğrenilen şekerkamışı işletmeciliği, Cenevizli tüccarların parası ve teknik adamlarıyla önce Madeira'ya sonra Kanarya'ya taşındı. Plantasyon + köle emeği + uzak pazar birleşimi burada denendi ve sonra Atlantik'in öbür yakasına geçti. Cenova, sömürge plantasyon iktisadının patent sahibi olmasa da mucididir.",
   kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Fernández-Armesto, Before Columbus; Cambridge Economic History of Europe, c. IV; 19.12.2026: Treccani (Enciclopedia Italiana, Dizionario Biografico) ve EB1911'de arandı, bulunamadı" },
 
-{ kimlik:"m-009768","toprak":false,  taraflar:["cenova"], t:"1456-01-01",
+{ kimlik:"m-009768","toprak":false,  taraflar:["cenova"], t:"1460-01-01",
   b:"Antonio da Noli'nin Yeşilburun Adaları'na ulaşması",
   tur:"bilim", onem:3, dunya:3, kapsam:"dis",
   etiket:["kesif","denizcilik","konu-askeri","konu-bilim","konu-kesif"],
   yer_id:"Cenova",
   d:"Cenevizli kaptan Antonio da Noli, Portekiz hizmetinde Atlantik'e açılıp Yeşilburun (Cabo Verde) adalarını buldu ve adaların ilk valisi oldu. Cenevizli denizciler Portekiz keşiflerinin her aşamasında vardı ama hiçbirinde kendi cumhuriyetlerinin bayrağını taşımadılar. Cenova insanını ihraç etti, seferini değil.",
-  kaynak:"Dizionario Biografico degli Italiani «ANTONIO da Noli», https://www.treccani.it/enciclopedia/antonio-da-noli_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 1460 Portekiz'e varış; 19 Eyl 1462 carta regia adalara keşif atfı [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
+  kaynak:"Dizionario Biografico degli Italiani «ANTONIO da Noli», https://www.treccani.it/enciclopedia/antonio-da-noli_(Dizionario-Biografico)/ (19.12.2026 okundu). DBI: 1460 Portekiz'e varış; 19 Eyl 1462 carta regia [çelişki kapandı, bkz. CELISKI-DEFTERI]", ic_not:"HAKEM 19.12.2026: atlas 1456 ↔ DBI (1460 varış, 1462 carta regia) + H. da Luz Rodrigues, 'A presença de António da Noli em Cabo Verde', RiME (CNR) 2024: adalar 'desabitado entre 1460 e 1462' bulundu (HAVVA 18 okuması; bu turda PDF metni çıkarılamadı, yeniden okunmadı). 1456 bu aralığın dışında (Cadamosto seferi yılı olabilir). t 1456-01-01 → 1460-01-01 (yıl hassasiyeti, 1460 aralığın ilk yılı; gün yok)." },
 
 { kimlik:"m-009782","toprak":false,  taraflar:["cenova"], t:"1457-01-02",
   b:"Cenova dünya haritası — Asya'nın Batı'da yeniden çizilmesi",
@@ -1527,13 +1527,13 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Sürgünden dönen Petrucci ailesi rakip hizipleri tasfiye etti ve Pandolfo, cumhuriyet kurumlarını kaldırmadan şehrin fiilî efendisi oldu. Machiavelli onu, gücünü gizlemeyi bilen hükümdar örneği olarak anar. Siena, adı cumhuriyet kalan bir senyörlüğe dönüştü.",
   kaynak:"Dizionario Biografico degli Italiani «PETRUCCI, Pandolfo» (M. Camaioni, vol. 82, 2015), https://www.treccani.it/enciclopedia/pandolfo-petrucci_(Dizionario-Biografico)/ · Encyclopaedia Britannica 11. baskı (1911) «Siena», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Siena (19.12.2026 okundu). Kaynağın verdiği: 22 Temmuz 1487 (Petrucci ve noveschi sürgünden Siena'ya döndü)" },
 
-{ kimlik:"m-010378","toprak":false,  taraflar:["siena"], t:"1502-01-02",
+{ kimlik:"m-010378","toprak":false,  taraflar:["siena"], t:"1503-01-01",
   b:"Pinturicchio'nun Piccolomini Kütüphanesi freskleri",
   tur:"kultur", onem:3, dunya:2, kapsam:"ic",
   etiket:["kultur","kultur","din","konu-din","konu-kultur"],
   yer_id:"Siena",
   d:"Katedrale bitişik kütüphanenin duvarlarına, II. Pius'un hayatı on panoda resmedildi; canlı renkleri ve altın yaldızıyla geç Rönesans'ın en gösterişli fresk döngülerindendir. Genç Raphael'in tasarım aşamasına katkıda bulunduğu kabul edilir. Siena, Floransa'nın gölgesinde kendi resim üslubunu sürdürmeye devam etti.",
-  kaynak:"Enciclopedia Italiana «PINTURICCHIO» (Bertini-Calosso, Bisi-Gaudenzi; 1935), https://www.treccani.it/enciclopedia/pinturicchio_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1505 (Pinturicchio Piccolomini Kütüphanesi fresklerine 1505'te başladı; 1506'da duomo zemin kartonu) [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
+  kaynak:"Enciclopedia Italiana «PINTURICCHIO» (Bertini-Calosso, Bisi-Gaudenzi; 1935), https://www.treccani.it/enciclopedia/pinturicchio_(Enciclopedia-Italiana)/ (19.12.2026 okundu). EI Pinturicchio 1505 diyor (aykırı) [çelişki kapandı, bkz. CELISKI-DEFTERI]", ic_not:"HAKEM 19.12.2026: atlas 1502-01-02 ↔ EI 1505 ↔ Opera della Metropolitana di Siena (operaduomo.siena.it/en/piccolomini-library/, bu turda okundu): fresk 'between 1503 and 1508' + Musei Capitolini Pintoricchio kronolojisi: sözleşme 29 Haziran 1502 (HAVVA 18 okuması). Hakem: başlangıç 1503; 1502 yalnız sipariş. t 1502-01-02 → 1503-01-01 (yıl hassasiyeti). EI 1505 yalnız tek kaynak, azınlık." },
 
 { kimlik:"m-010811","toprak":false,  taraflar:["siena"], t:"1526-07-25",
   b:"Camollia Muharebesi — küçük cumhuriyetin Papalık ordusunu yenmesi",
