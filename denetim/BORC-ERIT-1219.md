@@ -76,4 +76,8 @@ Tahminler "tahmin"dir; ölçülmedi.
 
 ## 6. C ve E — Faz 2'de ödenenler
 
-Aşağıdaki Faz 2 bölümüne işlenir (ödenen satır listesi + kanıt).
+23 satır `BORC-DEFTERI.md` "19.12.2026 — borc-erit-1219 taşıdı" altına taşındı (22 C + 1 E; açık 1388 → 1365):
+- C (22): A8, A-KRONSIRA-1129, B-POSTIT-195, C46, D4, A-KASA-1204-8, C-KASA-1204-9, D-ROMA-1210-3, D-R5B-1210-1, D-R5C-1210-1, D-TEK-1210-1, A-BOLGE-1211-1, A-KASA-1211-1, D-UMIT-1211-1, D-EKOKUMA-1212-14, D-IRAN-1213-1, D-MISIR-1214-2, D-MISIR-1214-3, D-MAC-1214-6k, A-HIMAYE-1217-1, A-HIMAYE-1217-2, C-HIMAYE-1217-4. Kanıt: sahibinin kendi KAPANDI/ÖDENDİ/ONAYLANDI durumu (satırda commit/dal anılanlar `git merge-base --is-ancestor` ile origin/main atası çıktı); bu oturum içeriği yeniden doğrulamadı — yalnız defter muhasebesi.
+- E (1): C36 — `603fc29fe` origin/main atası (git ile ölçüldü), "KASA kapısında bekliyor" bayat.
+- Elle çıkarılanlar (ödenmedi): D-HAVVA-1127 (koşu kapandı, akıbet kararı A'da), C-HAVVA-1205f, D-POSTIT187-1, C65, C-KASA-1123 (hash main'de ama asıl borç sürüyor / ölçülmedi).
+Eski E adayı sayısı: araç kuralı "hash main'de" tek başına yetmedi; 5 yanlış pozitif elendi.
