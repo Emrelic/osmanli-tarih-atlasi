@@ -199,7 +199,7 @@ window.KRONOLOJI_PORTEKIZ = [
 { kimlik:"m-010480","toprak":false,  t:"1509-02-03", b:"Diu Deniz Savaşı — Hint Okyanusu'nda Portekiz üstünlüğü kesinleşti", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"Diu",
   etiket:["askeri","toprak-kazanc","ticaret","konu-askeri","konu-ekonomi"],
   d:"Vali Francisco de Almeida, oğlunun Chaul'daki ölümünün intikamını almak için Memlük-Gücerat-Kalikut birleşik donanmasını Diu açıklarında kesin bir yenilgiye uğrattı. Zafer, Kızıldeniz-Akdeniz baharat güzergâhının Memlük tekelini kalıcı olarak kırdı ve Portekiz'e bir asır sürecek Hint Okyanusu deniz üstünlüğünü kazandırdı.",
-  kaynak:"Cameron Winter (2024), 'Giving the Devil His Diu…', SAGE Journals (hakemli akademik makale) — `data/kronoloji_memluk.js:326` ile `t:` ve `dunya:` birebir hizalı. Dikkat: `data/kronoloji_hindistan.js:513` aynı olaya `dunya:3` vermiş, ÇELİŞKİ var" },
+  kaynak:"R. S. Whiteway, The Rise of Portuguese Power in India 1497-1550 (1899), https://archive.org/stream/riseofportuguese00whituoft/riseofportuguese00whituoft_djvu.txt (19.12.2026 okundu). Kaynağın verdiği: 3 Şubat 1509 [ansiklopedi düzeyi; güncel akademik kaynak aranmalı]" },
 
 { kimlik:"m-010502","toprak":true,  t:"1510-11-25", b:"Goa'nın fethi — Estado da Índia'nın başkenti", tur:"toprak-kazanc", onem:5, dunya:3, kapsam:"dis", yer_id:"Goa",
   etiket:["askeri","toprak-kazanc","konu-askeri"],

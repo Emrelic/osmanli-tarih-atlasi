@@ -312,7 +312,7 @@ window.KRONOLOJI_ALTINORDA = [
   etiket:["askeri","toprak-kayip","siyaset","konu-askeri","konu-siyasi"],
   yer_id:"",
   d:"Ahmed Han'ın kuvvetleriyle III. İvan'ın orduları Ugra ırmağı kıyısında aylarca karşı karşıya durdu; çatışma olmadan Ahmed Han geri çekildi.", ic_not_d:"🔴 Bir muharebe yaşanmadan bir imparatorluk ilişkisi sona erdi: 1237'den beri süren Rus knezliklerinin haraç yükümlülüğü fiilen bitti. Rus tarihyazımı bu günü 'Tatar boyunduruğunun sonu' ve Moskova'nın bağımsız bir güç olarak doğuşu sayar. Altın Orda mirası açısından ise gelir kaynaklarının sonuncusunun da kaybedilmesidir. yer_id boş: ırmak boyunun atlasta yerleşim karşılığı yok (aynı olay `kronoloji_rusya.js`te de yer_id'siz).",
-  kaynak:"data/kronoloji_rusya.js:98 (Riasanovsky & Steinberg, A History of Russia); dunya:3 aynı kayıttan OKUNDU" },
+  kaynak:"Mikhail M. Krom, 'Ugra River, Battle of', Encyclopedia of Russian History (Macmillan Reference, 2004), https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/ugra-river-battle (19.12.2026 okundu). Kaynağın verdiği: 11 Kasım 1480 (Jülyen; Han Ahmed çekildi)" },
 
 { kimlik:"m-010097","toprak":false,  t:"1481-01-01", b:"Şeyh Ahmed Han tahta çıktı — devleti buhrandan çıkaramayan son hükümdar", tur:"hukumdar", onem:4, dunya:2, kapsam:"ic",
   etiket:["siyaset","hukumdar","konu-siyasi","konu-hanedan","konu-din"],

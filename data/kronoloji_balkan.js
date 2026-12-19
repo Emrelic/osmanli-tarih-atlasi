@@ -326,12 +326,12 @@ window.KRONOLOJI_BALKAN = [
 { kimlik:"m-016838","toprak":false,  odak_yer:["Cetinje","Sofya"], taraflar:["karadag"], t:"1912-08-01", b:"Karadağ-Bulgaristan ittifakı imzalandı", tur:"ittifak",
   onem:2, dunya:2, kapsam:"dis", etiket:["ittifak","diplomasi","konu-diplomasi"], yer_id:"", odak_kimlik:["karadag"], kapsam_genis:true,
   d:"Balkan İttifakı'nın parçalarından Karadağ-Bulgaristan antlaşması ağustosta imzalandı.",
-  kaynak:"Yerel veri (data/olaylar_ek10.js, 1912-10-08 maddesi): 'ağustosta Karadağ-Bulgaristan' ittifakından bahsediyor." },
+  kaynak:"Sinan Koçak, Journal of Universal History Studies 2(1) (2019), s.154-172 (Çalık 2015'e atıfla), https://dergipark.org.tr/en/download/article-file/741217 · İbrahim Kamil, I. Balkan Savaşı ve Bulgar Ordusunda Ermeni Bölüğü (Karadeniz Araştırmaları, Güz 2016, s.1-18), https://dergipark.org.tr/en/download/article-file/1888198 (19.12.2026 okundu). Kaynağın verdiği: 26 Ağustos 1912 (sözlü ittifak); Ağustos 1912 ikinci kaynakta" },
 
 { kimlik:"m-016842","toprak":false,  odak_yer:["Cetinje","Belgrad"], taraflar:["karadag"], t:"1912-10-06", b:"Karadağ-Sırbistan ittifakı imzalandı", tur:"ittifak",
   onem:2, dunya:2, kapsam:"dis", etiket:["ittifak","diplomasi","konu-diplomasi"], yer_id:"", odak_kimlik:["karadag"], kapsam_genis:true,
   d:"Savaşın patlak vermesinden iki gün önce imzalanan Karadağ-Sırbistan ittifakı Balkan cephesinin son parçasını tamamladı.",
-  kaynak:"Yerel veri (data/olaylar_ek10.js, 1912-10-08 maddesi): '6 Ekim'de Karadağ-Sırbistan' ittifakından bahsediyor." },
+  kaynak:"Sinan Koçak, Journal of Universal History Studies 2(1) (2019), s.154-172, https://dergipark.org.tr/en/download/article-file/741217 (19.12.2026 okundu). Kaynağın verdiği: 6 Ekim 1912" },
 
 { kimlik:"m-016844","toprak":false,  taraflar:["karadag"], t:"1912-10-08", b:"Osmanlı'ya savaş ilan eden ilk Balkan devleti oldu — I. Balkan Savaşı başladı", tur:"savas",
   onem:5, dunya:4, kapsam:"dis", etiket:["savas","ittifak","konu-askeri","konu-diplomasi"], yer_id:"", odak_kimlik:["karadag"], kapsam_genis:true,
@@ -660,7 +660,7 @@ window.KRONOLOJI_BALKAN = [
 { taraflar: ["bosna-kralligi"], kimlik:"m-008929","toprak":false,  t:"1391-01-01", b:"Tvrtko I'in ölümü — taht kavgalarının başlaması", tur:"bolunme",
   onem:5, dunya:2, kapsam:"ic", etiket:["hukumdar","idari","konu-siyasi","konu-idari","konu-kisiler","konu-hanedan"], yer_id:"", kapsam_genis:true,
   d:"Krallığın en güçlü hükümdarı I. Tvrtko'nun ölümüyle merkezî otorite hızla zayıfladı; taht bir dizi kısa ömürlü kral arasında el değiştirdi ve büyük derebeyler (başta Hrvoje Vukčić Hrvatinić) fiilî iktidarı ele geçirdi. Krallığın 1390'da ulaştığı Dalmaçya kıyısı birkaç yıl içinde elden çıktı.",
-  kaynak:"veri (mevcut data/devletler.js kaydı, t:'1391-01-01') · standart akademik kaynak (Fine, The Late Medieval Balkans)." },
+  kaynak:"Hrvatska enciklopedija (Leksikografski zavod Miroslav Krleža), 'Tvrtko I. Kotromanić', https://www.enciklopedija.hr/clanak/tvrtko-i-kotromanic (19.12.2026 okundu). Kaynağın verdiği: 10 Mart 1391 (ölüm); atlas yalnız yıl 1391 [ansiklopedi düzeyi; güncel akademik kaynak aranmalı]" },
 
 { kimlik:"m-008980","toprak":false,  odak_yer:["Ösek (Osijek)","Visoko"], taraflar:["bosna-kralligi"], t:"1394-07-01", ic_not_t:"ÇELİŞKİ: Hrvatski biografski leksikon 'Kotromanići': Đakovo buluşması Mayıs 1393'te beklendi ama olmadı ('do sastanka nije došlo'); 1394'te Dobor anlaşması. Madde metni ve günü ikinci akademik kaynakla (Fine 1994) karşılaştırılmalı. (KASA SALI kuyruğu L2-12; KASA PAZAR 4 Kasım 2026)", b:"Đakovo Antlaşması — Macar veraseti kabul edildi, sonra tanınmadı", tur:"antlasma",
   onem:3, dunya:1, kapsam:"dis", etiket:["diplomasi","idari","konu-idari","konu-diplomasi"], yer_id:"", odak_kimlik:["bosna-kralligi"], kapsam_genis:true,
@@ -770,7 +770,7 @@ window.KRONOLOJI_BALKAN = [
 { kimlik:"m-014986","toprak":true,  odak_yer:["Atina"], taraflar:["yunanistan"], t:"1826-04-22", b:"Missolonghi'nin düşüşü", tur:"savas",
   onem:4, dunya:3, kapsam:"dis", etiket:["askeri","kayip","konu-askeri"], yer_id:"",
   d:"Yunan direnişinin sembol kalelerinden Missolonghi, uzun bir kuşatmanın ardından Osmanlı-Mısır kuvvetlerinin eline geçti; halkın büyük bölümü açlıktan öldü ya da bir çıkış harekâtı sırasında kırıldı. Lord Byron'ın bir yıl önce burada ölmüş olması olayın Avrupa'daki sempatiyi artırmasında etkili oldu.",
-  kaynak:"data/savaslar.js:256 ('Missolonghi kuşatması', 1826-04-22, galip: osmanli) — zaten doğrulanmış kayıt." },
+  kaynak:"Akyay, 'Georgios Zalokostas ve 1826 Mesolongi Kuşatması', Trakya Üniv. Balkan Araştırma Enstitüsü Dergisi 11(2) (Aralık 2022), https://dergipark.org.tr/tr/download/issue-full-file/74861 (19.12.2026 okundu). Kaynağın verdiği: 10/22 Nisan 1826 gecesi (Jülyen/Gregoryen) çıkış ve düşüş" },
 
 { kimlik:"m-015010","toprak":false,  odak_yer:["Anabolu (Nauplion)","Atina"], taraflar:["yunanistan"], t:"1827-07-06", b:"Londra Protokolü imzalandı", tur:"diplomasi",
   onem:4, dunya:4, kapsam:"dis", etiket:["diplomasi","konu-diplomasi"], yer_id:"", odak_kimlik:["yunanistan"], kapsam_genis:true,
@@ -995,7 +995,7 @@ window.KRONOLOJI_BALKAN = [
 { kimlik:"m-017702","toprak":false,  odak_yer:["Atina"], taraflar:["yunanistan"], t:"1922-08-26", b:"Büyük Taarruz'un başlaması", tur:"savas",
   onem:5, dunya:3, kapsam:"dis", etiket:["askeri","savas","toprak-kayip","konu-askeri"], yer_id:"",
   d:"Mustafa Kemal Paşa önderliğindeki Türk ordusunun Afyon-Dumlupınar hattında başlattığı taarruz, üç haftada Yunan cephesini tamamen çökertti. Yunanistan için savaşın kaderini belirleyen dönüm noktasıydı.",
-  kaynak:"data/savaslar.js:685 ('Büyük Taarruz (1922)', f:'1922-08-26', t:'1922-09-18') — zaten doğrulanmış kayıt, Yunanistan perspektifine uyarlandı.", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-48) BULUNDU, tek kaynak, çift teyit YOK: 26 Ağustos 1922; \"26 Ağustos 1922 sabahı ... emir verdi\"; Atatürk Ansiklopedisi, https://ataturkansiklopedisi.gov.tr/detay/4929/Büyük-Taarruz" },
+  kaynak:"Güzin Çaykıran, 'Büyük Taarruz’un Kalpgâhı: 4’üncü Kolordu (26-30 Ağustos 1922)', Askerî Tarih Araştırmaları Dergisi 34 (2022), s.257-285, https://dergipark.org.tr/en/download/article-file/2535329 (19.12.2026 okundu). Kaynağın verdiği: 26 Ağustos 1922", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-48) BULUNDU, tek kaynak, çift teyit YOK: 26 Ağustos 1922; \"26 Ağustos 1922 sabahı ... emir verdi\"; Atatürk Ansiklopedisi, https://ataturkansiklopedisi.gov.tr/detay/4929/Büyük-Taarruz" },
 
 { kimlik:"m-017711","toprak":true,  taraflar:["yunanistan"], t:"1922-09-09", b:"İzmir'in Türk ordusunca geri alınması — 'Küçükasya Felâketi'", tur:"savas",
   onem:5, dunya:4, kapsam:"dis", etiket:["askeri","toprak-kayip","konu-askeri"], yer_id:"İzmir",
