@@ -602,8 +602,8 @@
     },
     {
      "yol": "data/kronoloji_italya_sehir.js",
-     "sha": "765d7de566cd634e",
-     "bayt": 143794
+     "sha": "d49ed06e4f879138",
+     "bayt": 160170
     },
     {
      "yol": "data/kronoloji_katalan.js",
@@ -701,7 +701,7 @@
      "bayt": 173288
     }
    ],
-   "bayt": 2022031
+   "bayt": 2038407
   },
   {
    "paket": "data/paket_13.js",
