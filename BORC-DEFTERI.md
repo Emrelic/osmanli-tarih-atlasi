@@ -1758,3 +1758,15 @@ Hakem bekleyen gün çelişkileri (kartlar DEĞİŞMEDİ, ic_not'ta beyanlı; ü
 | No | Tarih | Makine/oturum | Başlık | Ayrıntı | Bekleyen (kişi/koşul) | Durum |
 |---|---|---|---|---|---|---|
 | C-UMIT-1219-kart683 | 19.12 | UMIT 19 ARALIK | 851 kartlık ikinci onay teyidinden 168'i yapıldı (27 çift, 77 kısmi, 7 uyuşmaz, 57 okunamadı); kalan 683 kart BU HAFTA tam teyide sokulmuyor (MACAIR 18 ARALIK-B kararı; çift oranı %16, ~13-14 bin token/kart) | Gün/sınır etkili öncelik listesi: denetim/KART-TEYIT-KALAN-GUN-SINIR-1219.tsv (27 sebep-sonuç kartı); tamamı: denetim/KART-TEYIT-KALAN-TUMU-1219.tsv. Kısmi/okunmadı çıkan kartlar tekrar denenmez (okunamayan: Chrome ile TDV/Cambridge/OUP gerekir). | Haftalık token payı (genel koordinatör ölçer) · hakem listesi Emre'ye | açık |
+
+
+## FORUM-KONU 19.12.2026 — forum/blog konu taraması borçları (oturum forum-konu-1219)
+
+| No | Tarih | Makine/oturum | Başlık | Ayrıntı | Bekleyen (kişi/koşul) | Durum |
+|---|---|---|---|---|---|---|
+| C-FORUM-1219-1 | 19.12 | forum-konu-1219 | reddit/historum/ekşi/quora OKUNAMADI | reddit erişim yok; historum 402 (tollbit); ekşi/quora 403. Koordinatör kararıyla ②③'te denenmedi | Gerekirse Claude in Chrome ile Emre'nin oturumunda | Açık |
+| C-FORUM-1219-2 | 19.12 | forum-konu-1219 | DENENMEDİ: turkcetarih.com, tarihvemedeniyet.org, Academia.edu, Türkçe tarih blogları, forum.donanimhaber.com (İran/Bizans başlıkları yalnız arama özeti) | "bulunamadı" değil "denenmedi" | Sonraki tur | Açık |
+| C-FORUM-1219-3 | 19.12 | forum-konu-1219 | iranicaonline.org ?p=9971, ?p=1324 okunamadı (403) | Ardeşir ve Nadir Şah maddeleri | Başka erişim yolu | Açık |
+| C-FORUM-1219-4 | 19.12 | forum-konu-1219 | Çelişki defteri adayları (gün hakemi) | Anadolu Selçuklu kuruluşu 1074/77/78; Vaka-i Hayriye günü 15-19 Haz; Kanuni gizleme 42/48 gün; IV. Haçlı giriş 12/13 Nisan; Pelekanon 10/11/15 Haz 1329; Babil'in alınışı 12/29 Ekim 539; Nadir ölümü 19/20 Haz 1747; Kuruş ölümü 4 Ara 530; Hippo antlaşması 30 Oca/11 Şub 435 | Hakemli araştırma (ayrı iş) | Açık |
+| C-FORUM-1219-5 | 19.12 | forum-konu-1219 | Yeni madde adayları (YAZILMADI) | Osman doğum yılı; 1895-96 Ermeni katliamları; Malazgirt antlaşması/fidye; Nika 10-14 Ocak; Baudouin seçimi 1204-05-09; İznik/Laskaris taç 1208-04-06; Odoaker'in öldürülmesi 493-03-15; Hüsrev II devrilme günü 628-02; Yezdgerd III ölümü 651; Nadir Muğan kurultayı 1736 | Araştırma+yazma ayrı iş (kaynak sırası TDV→İSAM→…) | Açık |
+| C-FORUM-1219-6 | 19.12 | forum-konu-1219 | Kart taraması kaba | Kart sütunundaki "KONTROL/?" satırları `ekKartBagliMi` bağ kuralı uygulanarak doğrulanmadı | Bağ kuralıyla ölçüm | Açık |

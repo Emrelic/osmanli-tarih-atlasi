@@ -51,7 +51,7 @@ Açılıp okunan tek forum: forum.donanimhaber.com (5 sayfa; kaynaksız, yer yer
 | Konu | Site (durum) | Neden tartışmalı | Kronoloji | Kart | Yeni madde adayı? |
 |---|---|---|---|---|---|
 | Selçuklu/Gazneli Türk mü Fars mı | donanimhaber (AÇILDI) | ölçüt: kurucu/ordu vs saray dili | YOK (yorum) | YOK | hayır (yorum; kart adayı) |
-| Anadolu Selçuklu resmî dil / 1277 Türkçe fermanı | donanimhaber (AÇILDI) | Karamanoğlu fermanı | YOK | YOK | **evet** (kaynak sırası şart) |
+| Anadolu Selçuklu resmî dil / 1277 Türkçe fermanı | donanimhaber (AÇILDI) | Karamanoğlu fermanı | VAR m-007602 (1277-05-14; DÜZELTME 2. tur: ilk taramada İ/ı yüzünden YOK görünmüştü) | YOK | hayır |
 | Malazgirt 1071 (amaç, "kapılar") | donanimhaber (AÇILDI) | Alp Arslan'ın hedefi | VAR m-004768/4769/4770 | VAR bizans-malazgirt-yolu-1068-1081 | hayır |
 | Malazgirt ordu sayıları | donanimhaber (AÇILDI) | 20-30 bin / 200 bin | VAR m-004768 (sayı içeriği doğrulanmadı) | KONTROL | hayır |
 | Malazgirt'te Kürt süvarileri | ekşi (ARAMA) | siyasi yüklü iddia | YOK | YOK | hayır |
@@ -61,8 +61,8 @@ Açılıp okunan tek forum: forum.donanimhaber.com (5 sayfa; kaynaksız, yer yer
 | İlhanlı vesayeti / Osman Moğol vassalı mı | donanimhaber (AÇILDI) | kaynaksız iddia | KISMEN (m-007036/7037 komşu vassallık maddeleri) | YOK | belki |
 | Kayı/Ertuğrul/Gündüz Alp, Keykubad toprağı | DergiPark (ARAMA) | geç kronik | VAR m-007636 (Ertuğrul ölümü) | KONTROL | hayır |
 | Selçuk Bey / Hazar-Cend | donanimhaber (AÇILDI) | kaynaksız | YOK | YOK | hayır |
-| Nizamülmülk/Hasan Sabbah/Alamut | donanimhaber (AÇILDI) | doğum yılı, anekdot | VAR m-004991, m-005000 (Alamut); suikast 1092 ayrı madde doğrulanmadı | KONTROL | belki (suikast 1092-10-14) |
-| Katvan 1141 | wikipedia/KÜRE (ARAMA) | tarih 9.9.1141 | KISMEN m-005574 (1141-01-01, yıl hassasiyeti) | YOK | **evet** (gün kaynakla) |
+| Nizamülmülk/Hasan Sabbah/Alamut | donanimhaber (AÇILDI) | doğum yılı, anekdot | VAR m-004991, m-005000 (Alamut); suikast VAR m-038385 (1092-10-14) (DÜZELTME) | KONTROL | hayır |
+| Katvan 1141 | wikipedia/KÜRE (ARAMA) | tarih 9.9.1141 | VAR m-005577 (1141-09-09; DÜZELTME: ilk raporda KISMEN/aday yazıldı, yanlıştı) | YOK | hayır |
 | Büyük Selçuklu sonu 1118/1141/1194 | wikipedia/EBSCO (ARAMA) | son tarih | VAR m-006236, m-006244 | YOK | hayır |
 | Anadolu Selçuklu kuruluşu 1074/77/78 | quora/worldhistory (ARAMA) | kurucu/yıl | KISMEN m-004886, m-004938 (kuruluş maddesi doğrulanmadı) | KONTROL | belki |
 | "Rum" adı | Wikipedia Talk (ARAMA) | adlandırma | YOK | YOK | hayır (terim) |
@@ -74,7 +74,8 @@ Açılıp okunan tek forum: forum.donanimhaber.com (5 sayfa; kaynaksız, yer yer
 
 Selçuklu özeti: 21 konu; kronolojide VAR 9, KISMEN 6, YOK 6 (çoğu yorum/terim). Gerçek aday: 1277 Türkçe ferman, Katvan günü, Nizamülmülk suikastı günü, Malazgirt antlaşması/fidye.
 
-## Genel özet (grup ①): 50 konu · kronolojide YOK ≈ 12 (gerçek yeni madde adayı ≈ 6)
+## Genel özet (grup ①): 50 konu · kronolojide YOK ≈ 10 · gerçek yeni madde adayı ≈ 4
+**DÜZELTME (2. tur, sınama betiği İ/ı normalleştirmesiyle yeniden koşuldu):** 1277 Türkçe ferman, Katvan 1141-09-09 ve Nizamülmülk suikastı 1092-10-14 kronolojide VARDIR; adaylıktan çıktı. Kalan gerçek adaylar: Osman doğum yılı, 1895-96 katliamları, Malazgirt antlaşması/fidye, Kıpçak/Peçenek taraf değiştirme (belki).
 "KONTROL" = kart taraması gürültülü (alternatifli regex); elle doğrulanmadı. Kronoloji VAR/YOK hükmü elle örneklenmiştir ama bağ kuralı (`ekKartBagliMi`) uygulanmadı.
 
 ## BORÇ önerileri (BORC-DEFTERI.md'ye; dosyaya yazılmadı)
