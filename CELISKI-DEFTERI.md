@@ -1461,3 +1461,4 @@ Kaynak çelişkileri maddelerde `ic_not`ta beyanlıdır; ayrıntılı kayıtlar:
 
 ### BOŞLUK DALGA 2 (UMIT, 19 Aralık 2026, dal umit-kron-bosluk-1219)
 Ayrıntılı kayıtlar: denetim/BOSLUK-1219/c_celiski.md (18 kayıt: Cizre-Botan teslimi 27/30 Haziran 1847 ↔ atlas 4 Temmuz, halkulvad 12/13 Eylül 1574, tanca 1684…), denetim/BOSLUK-1219/d_celiski.md (9 kayıt: II. Toruń Barışı atlas 19 Ekim 1466 ↔ Britannica 14 Ekim; Dadeshkeliani'nin sonu atlasta 'sürgün' ↔ Urushadze 31 Ekim 1857 kurşuna dizildi…). Hakem kararı verilmedi; mevcut atlas kayıtlarına dokunulmadı.
+ÇELİŞKİ (enklav P2, 19.12.2026, açık): Gyula düşüş günü 1566-09-02 (atlas) / 1566-09-10 (MNL arşiv listesi, okunmadı) · Ada Kaleh devri Trianon 1920 / Lozan 1923 · Kaliningrad kopukluk başlangıcı 1990-03-11 / 1991-09 / 1991-12 · Freiburg Fransa 1677-1679 (atlas) / 1677-1697 (Nimwegen 1679, Ryswick 1697). Hakemli okuma yapılmadı (kaynaklar okunamadı).
