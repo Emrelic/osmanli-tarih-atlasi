@@ -1447,6 +1447,21 @@ Kaynak çelişkileri maddelerde `ic_not`ta beyanlıdır; ayrıntılı kayıtlar:
 ### BOŞLUK DALGA 2 (UMIT, 19 Aralık 2026, dal umit-kron-bosluk-1219)
 Ayrıntılı kayıtlar: denetim/BOSLUK-1219/c_celiski.md (18 kayıt: Cizre-Botan teslimi 27/30 Haziran 1847 ↔ atlas 4 Temmuz, halkulvad 12/13 Eylül 1574, tanca 1684…), denetim/BOSLUK-1219/d_celiski.md (9 kayıt: II. Toruń Barışı atlas 19 Ekim 1466 ↔ Britannica 14 Ekim; Dadeshkeliani'nin sonu atlasta 'sürgün' ↔ Urushadze 31 Ekim 1857 kurşuna dizildi…). Hakem kararı verilmedi; mevcut atlas kayıtlarına dokunulmadı.
 ### BOŞLUK DALGA 3 (UMIT, 20 Aralık 2026, dal umit-kron-bosluk-1219)
-- Terek kalesi: TDV 'ÇERKEZLER' 1563; atlas kabartay m-039680 1567 (Sunja ağzında Terek şehri). Hakem verilmedi; iki kayıt da yerinde.
-- Terek Kalesi'ni 1574'te yıkanın kim olduğu TDV cümlesinde belirsiz okunuyor (m-039753); ikinci akademik kaynak okunmadı.
-- Anapa Kalesi inşa yılı (m-039756 1784) TDV cümlesinden çıkarım; açık yıl yazmıyor.
+- Terek kalesi: TDV 'ÇERKEZLER' 1563; atlas kabartay m-039721 1567 (Sunja ağzında Terek şehri). Hakem verilmedi; iki kayıt da yerinde.
+- Terek Kalesi'ni 1574'te yıkanın kim olduğu TDV cümlesinde belirsiz okunuyor (m-039726); ikinci akademik kaynak okunmadı.
+- Anapa Kalesi inşa yılı (m-039795 1784) TDV cümlesinden çıkarım; açık yıl yazmıyor.
+## FORUM-TEYIT 19.12.2026 — forum taramasından çıkan çelişkiler (hepsi TEYİTSİZ KALDI; hakemli araştırma sürmedi: TDV/Iranica 403)
+
+| No | Tarih | Oturum | Konu | Kaynaklar | Çelişen iddialar | Hakemli araştırma durumu | Karar |
+|---|---|---|---|---|---|---|---|
+| CE-FORUM-1219-1 | 19.12 | forum-konu-1219 | Vak'a-i Hayriye günü | KÜRE Ansiklopedi "Vak'a-i Hayriyye" (kureansiklopedi.com/tr/detay/vaka-i-hayriyye) vs kronoloji m-014990 (1826-06-15) | KÜRE: ayaklanma 13 Haz akşamı, ocak ilgası 17 Haz; atlas 15 Haz | TEYİTSİZ KALDI (TDV Beydilli maddesi okunamadı) | — |
+| CE-FORUM-1219-2 | 19.12 | forum-konu-1219 | Kanuni ölümü ve gizlenmesi | haber/gazete (sayılmaz), TDV Sigetvar özeti | 6 vs 7 Eyl 1566; gizleme 42 vs 48 gün | TEYİTSİZ KALDI | — |
+| CE-FORUM-1219-3 | 19.12 | forum-konu-1219 | Nadir Şah'ın ölümü | royalark (19 Haz, Fathabad), Vikipedi (20 Haz, Kuçan); atlas m-026211 (19) / m-013612 (20) | 19 vs 20 Haz 1747 | TEYİTSİZ KALDI (Iranica 403) | — |
+| CE-FORUM-1219-4 | 19.12 | forum-konu-1219 | Babil'in alınışı | Nabonid Kroniği (livius.org özeti), Vikipedi "539 BC" | 12 Ekim (Gobryas, 16 Tişrit) vs 29 Ekim (Kuruş, 3 Arahsamna) — iki ayrı olay olabilir | TEYİTSİZ KALDI (kronik metni 404) | — |
+| CE-FORUM-1219-5 | 19.12 | forum-konu-1219 | Kuruş'un ölümü | Cambridge Ancient Persia özeti vs Vikipedi | Ağustos 530 MÖ vs 4 Aralık 530 MÖ | TEYİTSİZ KALDI | — |
+| CE-FORUM-1219-6 | 19.12 | forum-konu-1219 | IV. Haçlı girişi / Pelekanon / Hippo / II. Hüsrev / Laskaris taç / Urfa / Sason ölü sayısı | bkz. denetim/FORUM-TEYIT-1219.md satır 3, 5, 11, 13, 18, 16 | gün çelişkileri (12/13 Nisan 1204; 10/11/15 Haz 1329; 30 Oca/11 Şub 435; 23/28 Şub 628; 20 Mart/6 Nisan 1208; 28/29 Ara 1895; 900-4000) | TEYİTSİZ KALDI | — |
+19.12.2026 EMRELIC — kronoloji boşluk dalgası 1 (emrelic-kron-bosluk-1219) çelişkileri (kayıt; karar verilmedi, künyelere dokunulmadı):
+· Künye ömrü ↔ akademik kaynak: langkasuka t=1400 (Wheatley 1511'i anıyor; Coedès son tanık 1365) · chamorro f=0800 (Carson 2012: latte 900-1000 başı) · moche f=0001 (Quilter 3.-4. yy; Koons ≈350-520) · tui-tonga-imparatorlugu f=1000 (arkeolojik tarihleme 1200 sonrası) · inuit f=1000 (Kanada Arktik'inde Thule 13. yy'dan önce yok) · lavo t=1388 (Coedès: 1350'de Ayutthaya'ya katıldı) · cholula/kataban kaynakları yukarıda.
+· Mevcut madde ↔ kaynak: tairona 1050 maddesi, kaynaklardaki 900 ve 1000 ile çelişiyor · kedah-kadaram 1068 ve 1069 maddeleri aynı olay gibi (mükerrer şüphesi) · inuit mevcut 3 maddeye gün/kaynak güncellemesi önerildi (1721-07-03, 1771-08-12, 1576 Ağustos sonu) — uygulanmadı · tikal-mutul m-020646: gün 0682-05-03 (Calvin/FAMSI) — mevcut madde güncellemesi, uygulanmadı.
+· Gün çelişkileri: chamorro 1684 ayaklanması Hezel 13 Temmuz, bir Guampedia özeti 23 Temmuz (özet okunamadı) · tahiti Te Feipi günü Newbury 11 Kasım, mevcut madde 12 Kasım; II. Pomare'nin ölümü Newbury içinde 1821/1822 dalgalanması · buton Bungaya: Velthoen 1669 anlatımı, genel kabul 18 Kasım 1667 imza günü · sipsong-panna Tao Sida Kham'ın ölümü Li Fuyi 1413, Gao Lishi 1430.
+Ayrıntı: oturum scratchpad'i bosluk-A/bosluk-B (kalıcı değil); özetler ilgili maddelerin ic_not_d alanında.

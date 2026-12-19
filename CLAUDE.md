@@ -301,6 +301,21 @@ dersler/                 kuralların vakaları (DIZIN.md) · denetim/ teslimler 
 - **İslâm dünyası, Osmanlı ve komşuları: TDV İslâm Ansiklopedisi ilk başvuru;** tarih çelişkisinde
   TDV esastır (çelişki `ic_not`ta iki kaynağıyla beyan edilir). **Vikipedi tek dayanak
   olamaz.** Forum, blog, içerik çiftliği, YZ metni, popüler tarih sitesi, YouTube kullanılmaz.
+- 🔴 **TEYİTSİZ KAYNAKTAN VERİ ALINMAZ** (Emre, 19 Aralık 2026 — KURAL): forum, blog, Vikipedi, sosyal
+  medya, herkesin bilgi yazabildiği ya da teyide muhtaç her site (r/AskHistorians, Historum, Ekşi,
+  Quora, popüler tarih siteleri, YZ özetleri dahil) **konu keşfi içindir, veri kaynağı değildir.**
+  Oradan gelen bir olay, tarih, sahiplik, sınır ya da sayı **akademik-bilimsel kaynaktan teyit
+  edilmeden atlasa girmez** — kronoloji, künye, yerleşim/dönem, ek okuma kartı, çeviri, harita.
+  İş akışı: ① keşif listesi "ADAY" adıyla tutulur (örn. `denetim/FORUM-KONU-*.md`); ② kronolojide ve
+  kartlarda var mı bakılır; ③ **yoksa/çelişiyorsa** "Kaynak sırası"ndaki akademik basamaklardan
+  teyit aranır; ④ teyit yoksa aday **atlasa girmez**, `BORC-DEFTERI.md`ye "teyitsiz aday" yazılır;
+  ⑤ teyitli olan `kaynak:`a akademik kaynağın adıyla yazılır — forum/Vikipedi/blog **kaynak olarak
+  yazılmaz**, "bkz." dipnotu olarak da sayılmaz. **Akademik-bilimsel kaynak:** hakemli dergi, akademik
+  yayınevi monografisi, tez, ansiklopedi maddesi (TDV, Treccani, HLS, Iranica gibi yazarlı ve
+  atıflı), birincil belgenin neşri. Akademik kaynak gibi görünen ama kopya olan (Vikipedi'den
+  aktaran) metin sayılmaz; "çift teyit" iki **bağımsız** kaynakla verilir. Teyit çıkmazsa uydurma,
+  "muhtemelen" ya da ortalama yazma. Forum konularını teyitsiz kartlara, çeviriye, künyeye
+  sokmak Değişmez ihlali ağırlığında sayılır; oturum fark ederse maddeyi geri alır ve borca yazar.
 - **Kaynak sırası — TDV'de durma** (Emre, 18 Ekim 2026). TDV yer-kişi ansiklopedisidir, çoğu
   zaman yalnız yıl verir. TDV maddeyi kapsamıyorsa, **yalnız yıl veriyorsa** ya da tarihin neyi
   tarihlediği belirsizse sıradaki basamağa geçmek **zorunludur**; bulunan her kaynak `kaynak:`a
