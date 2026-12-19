@@ -1446,3 +1446,7 @@ Kaynak çelişkileri maddelerde `ic_not`ta beyanlıdır; ayrıntılı kayıtlar:
 
 ### BOŞLUK DALGA 2 (UMIT, 19 Aralık 2026, dal umit-kron-bosluk-1219)
 Ayrıntılı kayıtlar: denetim/BOSLUK-1219/c_celiski.md (18 kayıt: Cizre-Botan teslimi 27/30 Haziran 1847 ↔ atlas 4 Temmuz, halkulvad 12/13 Eylül 1574, tanca 1684…), denetim/BOSLUK-1219/d_celiski.md (9 kayıt: II. Toruń Barışı atlas 19 Ekim 1466 ↔ Britannica 14 Ekim; Dadeshkeliani'nin sonu atlasta 'sürgün' ↔ Urushadze 31 Ekim 1857 kurşuna dizildi…). Hakem kararı verilmedi; mevcut atlas kayıtlarına dokunulmadı.
+### BOŞLUK DALGA 3 (UMIT, 20 Aralık 2026, dal umit-kron-bosluk-1219)
+- Terek kalesi: TDV 'ÇERKEZLER' 1563; atlas kabartay m-039680 1567 (Sunja ağzında Terek şehri). Hakem verilmedi; iki kayıt da yerinde.
+- Terek Kalesi'ni 1574'te yıkanın kim olduğu TDV cümlesinde belirsiz okunuyor (m-039753); ikinci akademik kaynak okunmadı.
+- Anapa Kalesi inşa yılı (m-039756 1784) TDV cümlesinden çıkarım; açık yıl yazmıyor.
