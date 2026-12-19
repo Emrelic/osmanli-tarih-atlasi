@@ -97,7 +97,7 @@ window.DEVLETLER = [
     { kimlik:"m-024424", t:"1422-06-10", tur:"savas", b:"II. Murad İstanbul'u kuşattı, kaldırdı", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 10 Haziran 1422 (dayanak bulunamadı); TDV bizans: kuşatma 8 Haziran 1422'de başladı; TDV istanbul: 15 Haziran 1422 muhasara teşebbüsü (aynı yayıncı, TDV içi çelişki). Gün değiştirilmedi. LAB denetimi: DOĞRU (kısmen)" },
     { kimlik:"m-024502", t:"1439-07-06", tur:"ittifak", b:"Floransa Konsili'nde Katolik-Ortodoks birliği ilan edildi (Batı yardımı arayışı)" },
     { kimlik:"m-024544", t:"1449-01-06", tur:"hukumdar", b:"XI. Konstantinos Palaiologos son imparator oldu" },
-    { kimlik:"m-024587", t:"1453-05-29", tur:"son", b:"İstanbul'un fethi; Bizans İmparatorluğu sona erdi" },
+    { kimlik:"m-024587", t:"1453-05-29", tur:"son", b:"İstanbul'un fethi; Bizans İmparatorluğu sona erdi", kaynak:"gün künyeden: TDV «Bizans»: 29 Mayıs 1453" },
     { kimlik:"m-024624", t:"1460-05-30", tur:"toprak-kayip", b:"Mora Despotluğu (son Bizans artığı) Osmanlı'ya katıldı", kaynak:"TDV mezistre: Mistra «30 Mayıs 1460»da teslim oldu. ÇELİŞKİ-1113 K3: atlas eski günü 31 Mayıs kaynaksızdı; bağımsız ≥2 akademik kaynak TDV'ye karşı çıkmadı (Chalkokondyles, Sphrantzes, Kritoboulos, Setton, Zakythinos, Runciman, Babinger OKUNMADI; Vikipedi 29/30/31 Mayıs yan yana, dayanaksız) → TDV günü." },
     { kimlik:"m-024631", odak_yer:["Trabzon"], t:"1461-08-15", tur:"son", b:"Trabzon Rum İmparatorluğu düştü — Bizans mirasının son parçası", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 15 Ağustos 1461 (K. Inan, dergipark.org.tr/tr/download/article-file/219243, fetih tarihi olarak 15 Ağustos 1461'i destekler); aynı makalede Uzunçarşılı 26 Ekim 1461 (Venedik vesikası tarihinden). Gün tartışmalı, atlas günü kaldı. LAB denetimi: DOĞRU" }
   ]
@@ -215,7 +215,7 @@ window.DEVLETLER = [
     { kimlik:"m-024119", t:"1380-09-08", tur:"toprak-kayip", b:"Kulikovo'da Moskova Knezliği'ne yenildi — Rus bağımsızlığının başlangıcı" },
     { kimlik:"m-024242", t:"1395-04-15", tur:"isgal", b:"Timur'un istilası, Saray tahrip edildi", kaynak:"ÇELİŞKİ-1113 ALTIN-ORDA: TDV «Toktamış Han»: Terek muharebesi 15 Nisan 1395 (23 Cemâziyelâhir 797); TDV «Altın Orda Hanlığı» «Nisan 1395». Atlasın yıl yer tutucusu 1395-01-01 → 15 Nisan. «Saray tahrip edildi» ifadesi TDV «Toktamış Han»da YOK (kaynaksız, ikinci akademik kaynak OKUNMADI) [gün: TDV Terek]." },
     { kimlik:"m-024515", t:"1441-01-01", tur:"bolunme", b:"Kırım, Kazan, Astrahan ve Sibir hanlıkları ayrıştı" },
-    { kimlik:"m-024880", t:"1502-01-01", tur:"son", b:"Büyük Orda, Kırım Hanlığı tarafından dağıtıldı" }
+    { kimlik:"m-024880", t:"1502-01-01", tur:"son", b:"Büyük Orda, Kırım Hanlığı tarafından dağıtıldı", kaynak:"yıl künyeden: TDV «Altın Orda Hanlığı» (1241-1502) [yalnız yıl teyitli; gün teyitsiz]" }
   ]
 },
 
@@ -461,11 +461,11 @@ window.DEVLETLER = [
   ozet:"Manisa merkezli Ege beyliği (hanedan ömrü, iki dönem); 1390'da Yıldırım Bayezid ilhak etti, beylik 1402'de Timur tarafından diriltildi ve 1410'da (Hızır Şah dönemi sonu) kesin olarak Osmanlı'ya geçti; 1416 Torlak Kemal isyanı ayrı bir olaydır. Künye dış zarfı verir — arada 12 yıllık Osmanlı dönemi vardır.",
   kaynak:"saruhanogullari",
   kronoloji:[
-    { kimlik:"m-023723", odak_yer:["Manisa"], t:"1313-01-01", tur:"kurulus", b:"Saruhan Bey tarafından kuruldu" },
+    { kimlik:"m-023723", odak_yer:["Manisa"], t:"1313-01-01", tur:"kurulus", b:"Saruhan Bey tarafından kuruldu", kaynak:"yıl künyeden: H. Akyol, MCBÜ Sosyal Bilimler Dergisi 16/1 (2018): 1313-1413 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-024148", odak_yer:["Manisa"], t:"1385-01-01", tur:"hukumdar", b:"İshak Bey tahta çıktı, Manisa'da imar faaliyetleriyle beyliğin altın çağını yaşattı", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 1385; TDV saruhanogullari: Uluçay'a göre İshak Bey 759/1358'de, Uzunçarşılı'ya göre 764/1362-63 sikkesiyle tahta çıktı; 767/1366 (Haziran) mektubu İshak Bey'in o tarihte zaten bey olduğunu gösterir (üst sınır 1366). Tek yıl seçilemedi (1358 / 1362-63); tarih değiştirilmedi. LAB denetimi: DOĞRU" },
     { kimlik:"m-024197", odak_yer:["Manisa"], t:"1390-01-01", tur:"toprak-kayip", b:"Yıldırım Bayezid tarafından ilhak edildi" },
     { kimlik:"m-024304", odak_yer:["Manisa"], t:"1402-08-17", tur:"kurulus", b:"Timur sonrası kısa süreli yeniden kuruldu", ic_not:"Düzeltme 9 Aralık 2026: 1402-07-28 (Ankara Savaşı günü)→1402-08-17 (Orhan Bey Timur'un desteğiyle beyliğin başına geçti); dayanak: islamansiklopedisi.org.tr/saruhanogullari; LAB denetimi: DOĞRU" },
-    { kimlik:"m-024357", odak_yer:["Manisa"], t:"1410-01-01", tur:"son", b:"Timur sonrası kısa dirilişten sonra kesin ilhak", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 1410; TDV saruhanogullari: Saruhan ülkesinin Çelebi Mehmed'in idaresine girişi 1411'den sonra, 1415'ten önce (1411-1415 arası). Kesin gün/yıl yok; tarih değiştirilmedi. LAB denetimi: DOĞRU" }
+    { kimlik:"m-024357", odak_yer:["Manisa"], t:"1410-01-01", tur:"son", b:"Timur sonrası kısa dirilişten sonra kesin ilhak", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 1410; TDV saruhanogullari: Saruhan ülkesinin Çelebi Mehmed'in idaresine girişi 1411'den sonra, 1415'ten önce (1411-1415 arası). Kesin gün/yıl yok; tarih değiştirilmedi. LAB denetimi: DOĞRU", kaynak:"yıl künyeden: H. Acun, Manisa'daki Türbe Mimarisi; Ceylan, CBÜ Sosyal Bilimler Dergisi 11/3 (2013): 1410 [yalnız yıl teyitli; gün teyitsiz]" }
   ]
 },
 { id:"mentese", ad:"Menteşeoğulları", tur:"beylik", bolge:"anadolu",
@@ -476,7 +476,7 @@ window.DEVLETLER = [
     { kimlik:"m-023441", odak_yer:["Marmaris"], t:"1280-01-01", tur:"kurulus", b:"Menteşe Bey tarafından kuruldu" },
     { kimlik:"m-024195", odak_yer:["Marmaris"], t:"1390-01-01", tur:"toprak-kayip", b:"Yıldırım Bayezid tarafından ilhak edildi" },
     { kimlik:"m-024301", odak_yer:["Marmaris"], t:"1402-07-28", tur:"kurulus", b:"Timur sonrası yeniden kuruldu" },
-    { kimlik:"m-024429", odak_yer:["Marmaris"], t:"1424-01-01", tur:"son", b:"II. Murad tarafından kesin ilhak edildi" }
+    { kimlik:"m-024429", odak_yer:["Marmaris"], t:"1424-01-01", tur:"son", b:"II. Murad tarafından kesin ilhak edildi", kaynak:"yıl künyeden: TDV «Menteşe»; Kayapınar (ed.), Anadolu Beylikleri (2018): 1424 [yalnız yıl teyitli; gün teyitsiz]" }
   ]
 },
 { id:"hamid", ad:"Hamîdoğulları", tur:"beylik", bolge:"anadolu",
@@ -484,7 +484,7 @@ window.DEVLETLER = [
   ozet:"Göller bölgesinde kurulmuş beylik (hanedan ömrü); 1297'de Hamîd Bey'in Uluborlu'yu merkez yapmasıyla doğdu; 1381-82'de bazı şehirler 80.000 altına satıldı, kalanı 1391'de ilhak edildi.",
   kaynak:"hamidogullari",
   kronoloji:[
-    { kimlik:"m-023626", odak_yer:["Uluborlu"], t:"1297-01-01", tur:"kurulus", b:"Hamîd Bey tarafından Uluborlu merkezli kuruldu (yıl muhtemelen)", ic_not:"Düzeltme 9 Aralık 2026: kurucu 'Feleküddin Dündar Bey'→'Hamîd Bey' (Dündar sonraki hükümdar); yıl 1297 'muhtemelen' beyanıyla; dayanak: islamansiklopedisi.org.tr/hamidogullari; LAB denetimi: DOĞRU" },
+    { kimlik:"m-023626", odak_yer:["Uluborlu"], t:"1297-01-01", tur:"kurulus", b:"Hamîd Bey tarafından Uluborlu merkezli kuruldu (yıl muhtemelen)", ic_not:"Düzeltme 9 Aralık 2026: kurucu 'Feleküddin Dündar Bey'→'Hamîd Bey' (Dündar sonraki hükümdar); yıl 1297 'muhtemelen' beyanıyla; dayanak: islamansiklopedisi.org.tr/hamidogullari; LAB denetimi: DOĞRU", kaynak:"yıl künyeden: TDV «Hamîdoğulları»: muhtemelen 1297 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-023756", odak_yer:["Antalya"], t:"1321-01-01", tur:"bolunme", b:"Antalya kolu ayrılıp Tekeoğulları beyliğini kurdu", ic_not_b:"eski b: Antalya kolu ayrılıp Tekeoğulları beyliğini kurdu (bkz. [[teke]])" },
     { kimlik:"m-024125", odak_yer:["Beyşehir","Akşehir"], t:"1381-01-01", tur:"toprak-kayip", b:"Akşehir-Beyşehir kesimi I. Murad'a satıldı" },
     { kimlik:"m-024202", odak_yer:["Uluborlu"], t:"1391-01-01", tur:"son", b:"Yıldırım Bayezid geri kalanını ilhak etti" }
@@ -729,7 +729,7 @@ window.DEVLETLER = [
   ozet:"Doğu Gilân'da (Biyepîş) Zeydî bir seyyid ailesinin kurduğu yerel hanedan; TDV `gilan` maddesi kuruluşu İlhanlı Hükümdarı Olcaytu'nun 1306-07'deki başarısız ilhak girişiminden sonra diye tarihsiz anlatıyor, kesin yıl (773/1371-72, Emîr Kiyâ'nın oğlu Ali Kiyâ'nın bölgeye dönüp hâkimiyeti tesis etmesi) Encyclopaedia Iranica'nın `KĀR KIĀ` maddesinden alındı. Safevî Şahı I. Abbas'ın 1592'de bölgeyi doğrudan hâkimiyetine almasıyla sona erdi (TDV `gilan` maddesiyle BİREBİR tarihli). ⚠️ f:1371, İlhanlı'nın çöküşünden (1335) 36 yıl SONRAdır — bu aralıkta veride `ilhanli` köprüsü kullanılacak (künye tarafında ek işlem gerekmiyor).",
   kaynak:"gilan (TDV, bitiş tarihi) + Encyclopaedia Iranica, madde: KĀR KIĀ (kuruluş tarihi, 773/1371-72)",
   kronoloji:[
-    { kimlik:"m-024070", odak_yer:["Lâhîcan"], t:"1371-01-01", tur:"kurulus", b:"Ali Kiyâ, babası Emîr Kiyâ'nın ailesiyle Doğu Gilân'a dönüp hâkimiyeti tesis etti (773 AH)", ic_not_b:"eski b: Ali Kiyâ, babası Emîr Kiyâ'nın ailesiyle Doğu Gilân'a dönüp hâkimiyeti tesis etti (773 AH, tam gün yok)" },
+    { kimlik:"m-024070", odak_yer:["Lâhîcan"], t:"1371-01-01", tur:"kurulus", b:"Ali Kiyâ, babası Emîr Kiyâ'nın ailesiyle Doğu Gilân'a dönüp hâkimiyeti tesis etti (773 AH)", ic_not_b:"eski b: Ali Kiyâ, babası Emîr Kiyâ'nın ailesiyle Doğu Gilân'a dönüp hâkimiyeti tesis etti (773 AH, tam gün yok)", kaynak:"yıl künyeden: Encyclopaedia Iranica «Kār Kiā»: 773/1371-72 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-024110", odak_yer:["Kazvin"], t:"1379-04-19", tur:"toprak-kazanc", b:"Kiyâlar yedi yıl (781-88 h./1379-86) sürecek şekilde Kazvin'i denetimlerine aldı (781 h.; hicrî yılın ilk günü alındı).", kaynak:"https://www.iranicaonline.org/articles/kia-kar-kia/ (Encyclopaedia Iranica, Kiā, Kār-Kiā)" },
     { kimlik:"m-024184", odak_yer:["Lâhîcan"], t:"1389-01-01", tur:"ic-savas", b:"Ali Kiyâ ile kardeşleri Mehdi Kiyâ ve Hasan Kiyâ, Biyepes emirleriyle yapılan savaşlarda öldürüldü (791 h./1389).", kaynak:"https://www.iranicaonline.org/articles/kia-kar-kia/ (Encyclopaedia Iranica, Kiā, Kār-Kiā)" },
     { kimlik:"m-024236", odak_yer:["Lâhîcan"], t:"1394-10-27", tur:"hukumdar", b:"Emîr Seyyid Muhammed hükümdar oldu ve 833 h.'ye (1430) kadar hüküm sürdü (797 h./1394; hicrî yılın ilk günü alındı).", kaynak:"https://www.iranicaonline.org/articles/kia-kar-kia/ (Encyclopaedia Iranica, Kiā, Kār-Kiā)" },
@@ -857,7 +857,7 @@ window.DEVLETLER = [
   kaynak:"Aldo Gallotta, «Ceneviz», TDV İslâm Ansiklopedisi, c.7 (İstanbul 1993), s.363-365 (islamansiklopedisi.org.tr/ceneviz) — «Bağımsızlığına 1099'da kavuştuktan sonra…»",
   ic_not:"KUNYE-KAYNAK-1108 (9 Kasım 2026): f yılı (1099) TDV «Ceneviz» maddesinde okunarak teyit edildi; gün yok, f=YYYY-01-01 yıl düzeyidir [yalnız yıl teyitli; gün teyitsiz]. TEK KAYNAK. t (1797-06-14) bu işte teyit edilmedi, dokunulmadı.",
   kronoloji:[
-    { kimlik:"m-022285", odak_yer:["Cenova"], t:"1099-01-01", tur:"kurulus", b:"Konsüllük yönetimiyle özerk deniz cumhuriyeti hâline geldi" },
+    { kimlik:"m-022285", odak_yer:["Cenova"], t:"1099-01-01", tur:"kurulus", b:"Konsüllük yönetimiyle özerk deniz cumhuriyeti hâline geldi", kaynak:"yıl künyeden: A. Gallotta, TDV «Ceneviz», c. 7 (1993), s. 363-365: 1099 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-023334", odak_yer:["Cenova"], t:"1261-03-13", tur:"antlasma", b:"Nymphaeum Antlaşması ile Bizans'tan Karadeniz'de ticaret ayrıcalığı aldı — Kırım kolonizasyonunun önünü açtı" },
     { kimlik:"m-023913", odak_yer:["Kefe"], t:"1346-01-01", tur:"toprak-kazanc", b:"Kefe kolonisi kuruldu (Kırım kıyısı)", ic_not:"Çelişki beyanı 9 Aralık 2026: atlas 1346; TDV kefe: Cenevizliler Kefe'ye 1266 civarı geldi; Treccani (caffa, Enciclopedia Italiana): poco dopo il 1266, 1289-1290'da koloni örgütlü. Kesin kuruluş yılı yok; tarih değiştirilmedi. LAB denetimi: DOĞRU (kısmen)" },
     { kimlik:"m-024118", odak_yer:["Venedik"], t:"1380-06-24", tur:"savas", b:"Chioggia Savaşı'nda Venedik'e yenildi, deniz üstünlüğü Venedik'e geçti" },
@@ -1399,7 +1399,7 @@ window.DEVLETLER = [
   ozet:"Osmanlı beylerbeyiliğinden özerk hanedanlığa evrilen Kuzey Afrika ocağı; Fransız protektorasıyla fiilen sona erdi.",
   kaynak:"tunus",
   kronoloji:[
-    { kimlik:"m-025353", odak_yer:["Tunus"], t:"1574-01-01", tur:"kurulus", b:"Osmanlı, İspanya'dan Tunus'u kesin olarak aldı" },
+    { kimlik:"m-025353", odak_yer:["Tunus"], t:"1574-01-01", tur:"kurulus", b:"Osmanlı, İspanya'dan Tunus'u kesin olarak aldı", kaynak:"yıl künyeden: TDV «Tunus»: Tunus'un alınışı 12 Eylül 1574 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-026000", odak_yer:["Tunus"], t:"1705-07-12", tur:"hukumdar", b:"Hüseyin bin Ali, kalıcı bey hanedanını kurdu (Osmanlı'ya bağlı özerklik)", kaynak:"TDV: huseyin-pasa-tunus-beyi: '20 Rebîülevvel 1117 (12 Temmuz 1705) tarihinde … Hüseyin'i de bey seçti'" },
     { kimlik:"m-026457", odak_yer:["Tunus"], t:"1782-05-31", tur:"hukumdar", b:"Babası Ali Bey'in ölümüyle Hammûde Paşa beyliğin yönetimini tamamen ele alır (kaynaklar 26 Mayıs da verir).", kaynak:"TDV İslâm Ansiklopedisi, HAMMÛDE PAŞA https://islamansiklopedisi.org.tr/hammude-pasa" },
     { kimlik:"m-026724", odak_yer:["Tunus"], t:"1802-03-04", tur:"antlasma", b:"Hammûde Paşa, Mısır seferi yüzünden 1798'de başlayan savaş durumuna son vererek Fransa ile yeniden barış yapar.", kaynak:"TDV İslâm Ansiklopedisi, HAMMÛDE PAŞA https://islamansiklopedisi.org.tr/hammude-pasa" },
@@ -1427,10 +1427,10 @@ window.DEVLETLER = [
   ozet:"Sûs bölgesinde cihad emirliğiyle başlayıp (1511) Vattâsîleri yenerek Fas'a hâkim olan (1549), Ahmed el-Mansûr döneminde Tondibi zaferiyle Songhay'ı yıkan şerif hanedanı; iç taht kavgalarıyla 1659'da sona erdi, yerini Alevî (Filalî) hanedanı aldı (bkz. [[fas]] — aynı ülke kimliğinin devamı). HANEDAN ÖMRÜ kimliğidir; `fas` künyesi 1549'dan 1923'e ÜLKE SÜREKLİLİĞİ olarak aynı toprağı kapsıyor, bu ikisi ÇELİŞMEZ — `fas` şemsiye kimlik, `sadi` onun ilk 110 yılının hanedan katmanıdır. ⚠️ `fas`ın kendi kronolojisi Alevî geçişini \"1666\" diye veriyor, TDV `sadiler` maddesi \"1069/1659\" diyor — bu 7 yıllık fark ayrıca not düşülüyor, `fas`a dokunulmadı.",
   kaynak:"sadiler — f: TDV başlık «Fas’ta hüküm süren bir İslâm hânedanı (1511-1659)», gövde «Sûs bölgesinin cihad emîri olarak biat aldı (916/1511)» · «1541’de Agādîr’i ele geçirdi» — YIL. Eski f 1549 = Fas şehrine giriş, hanedanın doğumu değil (§3.5 sınıf ②: aynı polity sürüyor → künye genişletildi) · KUNYE-DORT 19 Eyl 2026",
   kronoloji:[
-    { kimlik:"m-024937", odak_yer:["Fas"], t:"1511-01-01", tur:"kurulus", b:"Muhammed, elli kadar kabile reisinden Sûs bölgesinin cihad emîri olarak biat aldı (916)" },
+    { kimlik:"m-024937", odak_yer:["Fas"], t:"1511-01-01", tur:"kurulus", b:"Muhammed, elli kadar kabile reisinden Sûs bölgesinin cihad emîri olarak biat aldı (916)", kaynak:"yıl künyeden: TDV «Sa'dîler»: 916/1511 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-025210", odak_yer:["Fas"], t:"1549-01-01", tur:"toprak-kazanc", b:"Fas şehrine girip Vattâsî hâkimiyetine son verdi (956)" },
     { kimlik:"m-025415", odak_yer:["Fas"], t:"1591-03-13", tur:"toprak-kazanc", b:"Ahmed el-Mansûr'un ordusu Tondibi zaferiyle Songhay İmparatorluğu'nu yıktı", ic_not:"HAKEM 17.12 (HAVVA): gün 1591-04-13 -> 1591-03-13. Kaynak: Hunwick, Timbuktu and the Songhay Empire (2003) s.189-192 (17 Cemaziyelevvel 999); Kaba, JAH 22/4 (1981) s.457. Tarih es-Sudan (Houdas) 12 Nisan okuması seçilmedi." },
-    { kimlik:"m-025772", odak_yer:["Fas"], t:"1659-01-01", tur:"son", b:"İç çekişmeler sonucu son Sâdî sultanı öldürüldü, hanedan sona erdi (1069)" }
+    { kimlik:"m-025772", odak_yer:["Fas"], t:"1659-01-01", tur:"son", b:"İç çekişmeler sonucu son Sâdî sultanı öldürüldü, hanedan sona erdi (1069)", kaynak:"yıl künyeden: TDV «Sa'dîler» (1511-1659) [yalnız yıl teyitli; gün teyitsiz]" }
   ]
 },
 { id:"fas", ad:"Fas (Sâdî / Alevî Şerifleri)", tur:"krallik", bolge:"kuzey-afrika",
@@ -1692,12 +1692,12 @@ window.DEVLETLER = [
   ozet:"Bükreş sonrası Bulgaristan'a bırakılan Batı Trakya'da yerel Müslüman halkın kurduğu, elli yedi gün yaşayan kısa ömürlü özerk yönetim; Osmanlı Devleti büyük devletlerin baskısıyla resmî destek veremedi.",
   kaynak:"TDV `bati-trakya` — \"31 Ağustos 1913'te kuruldu... Müderris Sâlih Efendi hükümet başkanlığında... 29 Eylül 1913 tarihli İstanbul Muahedesi ile Batı Trakya Bulgarlar'a bırakıldı. 25 Ekim 1913'e kadar Bulgaristan'a teslimi şart koşulan Garbî Trakya Hükûmet-i Müstakillesi varlığını ancak elli yedi gün sürdürebildi.\"",
   kronoloji:[
-    { kimlik:"m-028851", odak_yer:["Dedeağaç"], t:"1913-08-31", tur:"kurulus", b:"Dedeağaç'ın alınmasının ardından Müderris Sâlih Efendi başkanlığında bağımsızlığını ilan etti" },
+    { kimlik:"m-028851", odak_yer:["Dedeağaç"], t:"1913-08-31", tur:"kurulus", b:"Dedeağaç'ın alınmasının ardından Müderris Sâlih Efendi başkanlığında bağımsızlığını ilan etti", kaynak:"gün künyeden: TDV «Batı Trakya»: 31 Ağustos 1913" },
     { kimlik:"m-028852", odak_yer:["Ferecik","Sofulu","Meriç"], t:"1913-09-22", tur:"savas", b:"Meriç'in batısında Ferecik-Sofulu çevresinde Garbî Trakya kuvvetleri ile Bulgar kuvvetleri arasında muharebeler başladı (22-23 Eylül).", kaynak:"Duygu Şahinler, \"Batı Trakya Cumhuriyeti\", Kure Ansiklopedi (Ali Onur Kara, MSGSÜ yüksek lisans tezi, 2019'a dayanır): https://kureansiklopedi.com/tr/detay/bati-trakya-cumhuriyeti-4700a" },
     { kimlik:"m-028853", odak_yer:["Gümülcine"], t:"1913-09-25", tur:"siyaset", b:"Gümülcine'de bağımsızlık bildirgesi hazırlanıp büyük devletlerin elçiliklerine gönderildi; hükûmet Müstakil Garbî Trakya adını aldı.", kaynak:"Şahinler, \"Batı Trakya Cumhuriyeti\", Kure Ansiklopedi: https://kureansiklopedi.com/tr/detay/bati-trakya-cumhuriyeti-4700a ; TDV İslâm Ansiklopedisi, \"Batı Trakya\" (Halaçoğlu-Eren): https://islamansiklopedisi.org.tr/bati-trakya" },
     { kimlik:"m-028854", odak_yer:["İstanbul"], t:"1913-09-29", tur:"antlasma", b:"İstanbul Antlaşması ile Batı Trakya Bulgaristan'a bırakıldı; Osmanlı Devleti müstakil hükûmeti desteklemedi.", kaynak:"TDV İslâm Ansiklopedisi, \"Batı Trakya\" (Yusuf Halaçoğlu-Halit Eren): https://islamansiklopedisi.org.tr/bati-trakya ; Kure Ansiklopedi: https://kureansiklopedi.com/tr/detay/bati-trakya-cumhuriyeti-4700a" },
     { kimlik:"m-028855", odak_yer:["Dedeağaç"], t:"1913-10-03", tur:"toprak-kazanc", b:"Dedeağaç, Garbî Trakya Cumhuriyeti'ne dahil edildi.", kaynak:"TDV İslâm Ansiklopedisi, «Batı Trakya» https://islamansiklopedisi.org.tr/bati-trakya — «hükümet Dedeağaç’ın alınmasından sonra Garbî Trakya Hükûmet-i Müstakillesi adıyla bağımsızlığını ilân etti» [yalnız yıl teyitli; gün teyitsiz] ; Şahinler, \"Batı Trakya Cumhuriyeti\", Kure Ansiklopedi: https://kureansiklopedi.com/tr/detay/bati-trakya-cumhuriyeti-4700a" },
-    { kimlik:"m-028856", odak_yer:["Gümülcine"], t:"1913-10-25", tur:"son", b:"İstanbul Muahedesi'nin (29 Eylül 1913) şart koştuğu teslim süresi doldu, bölge fiilen Bulgaristan'a devredildi" }
+    { kimlik:"m-028856", odak_yer:["Gümülcine"], t:"1913-10-25", tur:"son", b:"İstanbul Muahedesi'nin (29 Eylül 1913) şart koştuğu teslim süresi doldu, bölge fiilen Bulgaristan'a devredildi", kaynak:"gün künyeden: TDV «Batı Trakya»: teslim süresi 25 Ekim 1913" }
   ]
 },
 { id:"bulgaristan-kralligi", ad:"Bulgaristan Krallığı (Çarlık)", tur:"krallik", bolge:"balkanlar",
@@ -1799,7 +1799,7 @@ window.DEVLETLER = [
     { kimlik:"m-025154", t:"1538-08-04", tur:"savas", b:"Hadım Süleyman Paşa'nın Diu kuşatması — Osmanlı-Portekiz savaşlarının zirvesi" },
     { kimlik:"m-025228", t:"1552-01-01", tur:"savas", b:"Pîrî Reis'in Hürmüz seferi" },
     { kimlik:"m-025734", odak_yer:["Maskat"], t:"1650-01-26", tur:"toprak-kayip", b:"Umman, Maskat'ı geri aldı" },
-    { kimlik:"m-022270", odak_yer:["Lizbon"], t:"1097-01-01", tur:"kurulus", b:"VI. Alfonso Terra Portucalensis'i Henri ve Teresa'ya irsî kontluk olarak verdi" },
+    { kimlik:"m-022270", odak_yer:["Lizbon"], t:"1097-01-01", tur:"kurulus", b:"VI. Alfonso Terra Portucalensis'i Henri ve Teresa'ya irsî kontluk olarak verdi", kaynak:"yıl künyeden: Gran Enciclopèdia Catalana «Portugal»: 1097 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-022454", odak_yer:["Lizbon"], t:"1128-01-01", tur:"hukumdar", b:"Afonso Henriques kontluğun yönetimini annesi Teresa'dan aldı" },
     { kimlik:"m-030064", odak_yer:["Lizbon"], t:"1949-04-04", tur:"ittifak", b:"Portekiz, NATO'nun kurucu üyeleri arasında Washington Antlaşması'nı imzaladı.", kaynak:"NATO, Washington Treaty 1949 (nato.int); Portekiz'in kurucu olduğu ikinci kaynakla doğrulanmalı" },
     { kimlik:"m-030521", odak_yer:["Lizbon"], t:"1961-12-19", tur:"toprak-kayip", b:"Hindistan Goa, Daman ve Diu'yu ilhak etti.", kaynak:"TDV, «Diû» maddesi (islamansiklopedisi.org.tr/diu), okundu 15 Kasım 2026: «19 Aralık 1961 tarihine kadar Portekiz yönetiminde kalan Diû»; «14 Mart 1962’de bu üç şehir resmen Goa-Dâmân-Diû adı altında» Hindistan’a katıldı (fiilî işgal 19 Aralık 1961, hukukî katılma 14 Mart 1962); ikinci akademik kaynak okunmadı" },
@@ -2548,7 +2548,7 @@ window.DEVLETLER = [
   ozet:"Kontes Matilda'nın ölümüyle özerk bir komün/cumhuriyet olarak örgütlenen, yün ve bankacılık zenginliğiyle Rönesans'ın merkezlerinden biri olan şehir cumhuriyeti; Medici hanedanının fiilî iktidara gelmesiyle 1 Mayıs 1532'de dükalığa dönüştü (bkz. [[toskana]]).",
   kaynak:"Treccani, Dizionario Biografico, 'Alessandro de' Medici, primo duca di Firenze'; Treccani Dizionario di Storia 'Firenze' — «Nel 1532, infine, procurò un rimaneggiamento della costituzione ... A. subentrava al gonfaloniere, col titolo ereditario di \"duca della Repubblica Fiorentina\"»", ic_not:"DUNYA-1102 hücre 4 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (🟢 DÜZELTİLDİ (KITA 4'ün bulduğu gün, KITA 1 uyguladı) — eski 'bulunamadı' hükmü ) dayanak olamaz, değiştirildi. t yalniz YIL teyitli (1532); 1 Mayis gunu akademik sayfada yok (DBI yalniz yil verir). f: Treccani 'Firenze' Matilde'nin 1115 olumunde komun ozerkligi der; 1115 yil duzeyinde (Matilde olumu 24 Temmuz 1115 Enc. Dantesca, yalniz arama ozetinden, sayfa acilmadi).",
   kronoloji:[
-    { kimlik:"m-022385", odak_yer:["Floransa"], t:"1115-01-01", tur:"kurulus", b:"Kontes Matilda'nın ölümüyle Floransa özerk bir cumhuriyet olarak örgütlendi" },
+    { kimlik:"m-022385", odak_yer:["Floransa"], t:"1115-01-01", tur:"kurulus", b:"Kontes Matilda'nın ölümüyle Floransa özerk bir cumhuriyet olarak örgütlendi", kaynak:"yıl künyeden: Treccani «Firenze»: Matilde'nin 1115'te ölümü [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-023603", odak_yer:["Floransa"], t:"1293-01-01", tur:"antlasma", b:"Adalet Kararnâmeleri (Ordinances of Justice) ile popolo yönetimi pekişti" },
     { kimlik:"m-024485", odak_yer:["Floransa"], t:"1434-09-26", tur:"hukumdar", b:"Cosimo de' Medici sürgünden dönüp şehrin fiilî hâkimi oldu" },
     { kimlik:"m-025113", odak_yer:["Floransa"], t:"1532-05-01", tur:"son", b:"Alessandro de' Medici'nin dük olarak fiilî saltanatı başladı, Cumhuriyet resmen dükalığa dönüştü (1 Mayıs 1532)", kaynak:"Britannica \"Alessandro | Duke of Florence\" + Wikipedia \"Duke of the Florentine Republic\"" }
@@ -2562,7 +2562,7 @@ window.DEVLETLER = [
     { kimlik:"m-025112", odak_yer:["Floransa"], t:"1532-05-01", tur:"kurulus", b:"Floransa Cumhuriyeti, Medici hanedanı altında dükalığa dönüştü (1 Mayıs 1532)", kaynak:"Britannica \"Alessandro | Duke of Florence\" + Wikipedia \"Duke of the Florentine Republic\"" },
     { kimlik:"m-025327", odak_yer:["Floransa"], t:"1569-08-27", tur:"hukumdar", b:"I. Cosimo, Papa V. Pius tarafından Toskana Büyük Dükü ilan edildi" },
     { kimlik:"m-026167", odak_yer:["Floransa"], t:"1737-07-09", tur:"bolunme", b:"Medici hanedanı sönünce taç Habsburg-Lorraine hanedanına geçti" },
-    { kimlik:"m-027726", odak_yer:["Floransa"], t:"1860-03-22", tur:"son", b:"Halkoylamasıyla Sardinya-Piyemonte'ye (yakında İtalya Krallığı'na) katıldı" }
+    { kimlik:"m-027726", odak_yer:["Floransa"], t:"1860-03-22", tur:"son", b:"Halkoylamasıyla Sardinya-Piyemonte'ye (yakında İtalya Krallığı'na) katıldı", kaynak:"yıl künyeden: Treccani «Granducato di Toscana»: 1860 halkoylaması ve Sardinya'ya katılma [yalnız yıl teyitli; gün teyitsiz]" }
   ]
 },
 // VERİ DEVLET (7 Ağustos 2026) — DALGA 2 araştırma teslimi (Akdeniz-İtalya-
@@ -2651,7 +2651,7 @@ window.DEVLETLER = [
   kaynak:"Rıza Kurtuluş, «Zendler», TDV İslâm Ansiklopedisi (islamansiklopedisi.org.tr/zendler) — Kerim Han'ın 1751'in ilk aylarında İran'da iktidara gelip son Safevî III. İsmâil adına vekil olduğu",
   ic_not:"KUNYE-KAYNAK-1108 (9 Kasım 2026): f yılı (1751) TDV «Zendler» maddesinde okunarak teyit edildi; gün verilmiyor, f=YYYY-01-01 yıl düzeyidir [yalnız yıl teyitli; gün teyitsiz]. TEK KAYNAK. t (1794) bu işte teyit edilmedi, dokunulmadı. P4-ZEND-1113 (13 Kasım 2026): künye f=1751 TDV «Zendler» ile uyumlu ve KALDI; postit-173-a (main) Zend hayaletini İran çekirdeğinde zaten kaldırdı (Afşar 1751'e dek, Zend 1751'den); main versiyonu esas alındı. Kafkas/Azerbaycan kenarında kalan 6 yerleşim dönemi (Tarki, Ağraham burnu, Culfa, Kasr-ı Şîrîn, Kliçatak…) 1747-06-20'den başlıyordu (dayanak yok) → zend 1751-01-01'e kısaltıldı, 1747-06-20→1751-01-01 beyanlı `__BOSLUK__` (1747-51 İran çok başlı). Üstteki ozet'teki 'pencere 1747-06-20→1796' ifadesi bu karardan önceki koordinatör ölçümüdür. t=1794-01-01 TDV'ye göre erken (Lütfali'nin ölümü Cemâziyelâhir 1209 ≈ Aralık 1794; hicrî kesişimin ilk günü ~1794-12-15) — D4c işi, burada dokunulmadı.",
   kronoloji:[
-    { kimlik:"m-026240", odak_yer:["Şiraz"], t:"1751-01-01", tur:"kurulus", b:"Kerim Han Zend, Nadir Şah sonrası kargaşada İran'ın büyük bölümünü ele geçirdi" },
+    { kimlik:"m-026240", odak_yer:["Şiraz"], t:"1751-01-01", tur:"kurulus", b:"Kerim Han Zend, Nadir Şah sonrası kargaşada İran'ın büyük bölümünü ele geçirdi", kaynak:"yıl künyeden: R. Kurtuluş, TDV «Zendler»: 1751'in ilk ayları [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-026330", odak_yer:["Basra","Şiraz"], t:"1765-01-01", tur:"hukumdar", b:"Şiraz'ı başkent yaparak imar etti, Basra ile ticareti geliştirdi" },
     { kimlik:"m-026436", odak_yer:["Şiraz"], t:"1779-01-01", tur:"hukumdar", b:"Kerim Han öldü, halefleri arasında taht kavgaları başladı" },
     { kimlik:"m-026564", odak_yer:["Kirman"], t:"1794-01-01", tur:"son", b:"Ağa Muhammed Han Kaçar, son hükümdar Lütfali Han'ı Kirman'da yenip idam etti" }
@@ -2732,7 +2732,7 @@ window.DEVLETLER = [
     { kimlik:"m-025223", odak_yer:["Moskova"], t:"1551-01-01", tur:"siyaset", b:"Çocuk yaşta han ilan edilen Ütemiş Giray ile annesi Süyünbike Moskova'ya teslim edilir (1548-1551).", kaynak:"https://islamansiklopedisi.org.tr/kazan-hanligi (TDV, Kazan Hanlığı)" },
     { kimlik:"m-025230", odak_yer:["Kazan"], t:"1552-01-01", tur:"hukumdar", b:"Astarhan Hanı Kâsım'ın oğlu Yâdigâr Kazan tahtına davet edilir; Kazan'ın son hanı olur.", kaynak:"https://islamansiklopedisi.org.tr/kazan-hanligi (TDV, Kazan Hanlığı)" },
     { kimlik:"m-025232", odak_yer:["Kazan"], t:"1552-08-23", tur:"savas", b:"IV. İvan'ın ordusu Kazan'a ulaştıktan (20 Ağustos) üç gün sonra şehir kuşatılır.", kaynak:"https://islamansiklopedisi.org.tr/kazan-hanligi (TDV, Kazan Hanlığı)" },
-    { kimlik:"m-025233", odak_yer:["Kazan"], t:"1552-10-02", tur:"son", b:"IV. İvan'ın kuşatması sonucu Kazan düştü, hanlık Rusya'ya ilhak edildi", ic_not_b:"eski b: IV. İvan'ın kuşatması sonucu Kazan düştü, hanlık Rusya'ya ilhak edildi (bkz. [[rusya]])" }
+    { kimlik:"m-025233", odak_yer:["Kazan"], t:"1552-10-02", tur:"son", b:"IV. İvan'ın kuşatması sonucu Kazan düştü, hanlık Rusya'ya ilhak edildi", ic_not_b:"eski b: IV. İvan'ın kuşatması sonucu Kazan düştü, hanlık Rusya'ya ilhak edildi (bkz. [[rusya]])", kaynak:"gün künyeden: D. A. Kotlyarov, Vestnik Udmurtskogo Universiteta (2012); H. Ertürk, MANAS Sosyal Araştırmalar 15/2 (2026): 2 Ekim 1552 (Jülyen)" }
   ]
 },
 { id:"astarhan", ad:"Astarhan (Ejderhan) Hanlığı", tur:"hanlik", bolge:"sibirya-bozkir",
@@ -2888,7 +2888,7 @@ window.DEVLETLER = [
   ozet:"Merinî ve Hafsî baskısı arasında sıkışan Tilimsan merkezli Berberî (Abdülvâdî) hanedanı; İspanya-Osmanlı çekişmesinin ardından Osmanlı'ya katıldı. (kaynak: TDV, madde: zeyyaniler)",
   kaynak:"tilimsan",
   kronoloji:[
-    { kimlik:"m-023170", odak_yer:["Tilimsan"], t:"1235-01-01", tur:"kurulus", b:"Yağmurasen b. Zeyyân, Tilimsan'da hanedanını kurdu (632/1235)" },
+    { kimlik:"m-023170", odak_yer:["Tilimsan"], t:"1235-01-01", tur:"kurulus", b:"Yağmurasen b. Zeyyân, Tilimsan'da hanedanını kurdu (632/1235)", kaynak:"yıl künyeden: TDV «Tilimsan»: 632/1235 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-023843", odak_yer:["Tilimsan"], t:"1337-01-01", tur:"toprak-kayip", b:"Merinîler Tilimsan'ı kısa süreliğine ele geçirdi" },
     { kimlik:"m-024922", odak_yer:["Tilimsan"], t:"1509-01-01", tur:"antlasma", b:"İspanya'nın baskısıyla haraca bağlandı" },
     { kimlik:"m-025235", odak_yer:["Tilimsan"], t:"1553-01-01", tur:"son", b:"Osmanlı beylerbeyi Salih Reis Tilimsan'ı alarak hanedana son verdi", kaynak:"TDV: tilimsan: '960'ta (1553) … kesin biçimde ele geçirildi. Böylece … Zeyyânî hâkimiyeti sona ermiş' — YIL (H.960 = Ara 1552-Ara 1553)" }
@@ -3000,7 +3000,7 @@ window.DEVLETLER = [
   ozet:"Viyana Kongresi'nin Varşova Dukalığı topraklarından kurduğu, Rus çarının aynı zamanda Polonya kralı olduğu krallık; 1830 ve 1863 ayaklanmalarından sonra özerkliği kademeli olarak kaldırıldı ve Vistül Ülkesi'ne çevrildi. Bkz. [[varsova-dukaligi]] (öncülü) ve [[polonya]] (1918).",
   kaynak:"polonya — TDV; kuruluş günü TDV'nin kendi verdiği «Viyana Kongresi'nin 9 Haziran 1815 tarihli nihaî belgesi». ⚠️ BİTİŞ GÜNÜ TDV'DE YOK: gövde taramasında «1867» hiç geçmiyor. `t` 29 Ekim 2026'da 1917-03-15'ten 1915-08-05'e çekildi (LEHISTAN-KRON): Rus idaresi Büyük Geri Çekilme'yle Varşova'yı boşalttığı günde fiilen bitti (Alman/Avusturya-Macar askerî idaresi 1915-18); 1916-11-05 Beyannamesi ile Naiplik Krallığı doğdu → bkz. polonya-naiplik-kralligi. Eski 1917-03-15 ucu atlasın Rus Çarlığı modelinden türetilmişti, Kongre Polonyası künyesi hiçbir yerleşim dilimini bu uca taşımıyordu.",
   kronoloji:[
-    { kimlik:"m-027022", odak_yer:["Varşova","Viyana"], t:"1815-06-09", tur:"kurulus", b:"Viyana Kongresi nihaî senedi — Varşova Dukalığı toprakları üzerinde krallık kuruldu" },
+    { kimlik:"m-027022", odak_yer:["Varşova","Viyana"], t:"1815-06-09", tur:"kurulus", b:"Viyana Kongresi nihaî senedi — Varşova Dukalığı toprakları üzerinde krallık kuruldu", kaynak:"gün künyeden: TDV «Polonya»: 9 Haziran 1815" },
     { kimlik:"m-027033", odak_yer:["Varşova"], t:"1815-11-27", tur:"siyaset", b:"I. Aleksandr Czartoryski'nin hazırladığı Polonya Krallığı Anayasası'nı (Anayasa Fermanı) yayımladı.", kaynak:"https://en.wikipedia.org/wiki/Constitution_of_the_Kingdom_of_Poland ; https://ejournals.eu (Namiestnik çalışması, ejournals.eu/en/journal_article_files/full_text/018ecee2-3ce3-73a0-8520-e75a9ef68c53/download)" },
     { kimlik:"m-027258", odak_yer:["Varşova"], t:"1830-11-29", tur:"isyan", b:"Kasım Ayaklanması başladı" },
     { kimlik:"m-027274", odak_yer:["Varşova"], t:"1831-09-08", tur:"savas", b:"Paskeviç komutasındaki Rus ordusu Varşova'yı aldı; Kasım Ayaklanması fiilen bastırıldı (kaynaklar 7-8 Eylül verir).", kaynak:"https://ebsco.com/research-starters/history/polish-rebellion-1830-1831 ; https://warhistory.org/ko/article/polish-insurgency" },
@@ -3098,7 +3098,7 @@ window.DEVLETLER = [
   ozet:"Fûlânî cihadıyla Gine yaylalarında kurulan, Almami unvanlı imamların yönettiği konfederatif İslâm devleti; Timbo başşehir, Labe eyalet merkeziydi. TDV gine maddesine dayanır.",
   kaynak:"gine — TDV gövdesi bu turda okundu. TDV gine: Yaklaşık 1747'de İbrâhim Mûsâ önderliğinde bağımsız bir İslâm devleti; merkezi Timbo, Labe eyalet merkezi. Fransız himayesi 1896.",
   kronoloji:[
-    { kimlik:"m-026204", odak_yer:["Timbo"], t:"1747-01-01", tur:"kurulus", b:"İbrâhim Mûsâ önderliğinde Fûlânî imamlığı kuruldu" },
+    { kimlik:"m-026204", odak_yer:["Timbo"], t:"1747-01-01", tur:"kurulus", b:"İbrâhim Mûsâ önderliğinde Fûlânî imamlığı kuruldu", kaynak:"yıl künyeden: TDV «Gine»: yaklaşık 1747 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-026241", odak_yer:["Timbo"], t:"1751-01-01", tur:"hukumdar", b:"Kurucu Karamoko Alfa öldü, yerine kuzeni İbrahima Sori geçip Fûlânî askerî otoritesini pekiştirdi", kaynak:"TDV gine (okundu, kurulus maddesinde İbrâhim Mûsâ/Karamoko Alfa adı geçiyor) + standart akademik kaynak, çevrimiçi ikincil kaynaklarla ('Karamokho Alfa', 'Ibrahima Sori') doğrulandı." },
     { kimlik:"m-027104", odak_yer:["Freetown","Timbo"], t:"1820-01-01", tur:"antlasma", b:"Brian O'Beirne'in Timbo seferi, almamy'den Freetown-Futa ticaret yolunu açık tutma sözü aldı.", kaynak:"J. Harris, History of Fouta Diallon, bölüm 5, https://webfuuta.site/bibliotheque/joseph_harris/fouta_diallon_history/chap5.html" },
     { kimlik:"m-028149", odak_yer:["Timbo"], t:"1881-01-01", tur:"antlasma", b:"Bayol heyeti Almami Ibrâhîm Sorî ile antlaşma yaptı; Fransızca metin Fransız himayesi ve ticarette inhisar öngörürken Arapça metinde yalnız 'yakın ittifak' vardı.", kaynak:"Fula Resistance to French Expansion into Futa Jallon 1889-1896, Journal of African History, https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/fula-resistance-to-french-expansion-into-futa-jallon-18891896/D126B7C90CCB5A3A3826EE12438FB697 ; J. Harris, https://webfuuta.site/bibliotheque/joseph_harris/fouta_diallon_history/chap5.html" },
@@ -3111,7 +3111,7 @@ window.DEVLETLER = [
   ozet:"Senegal nehri boyunca Tekrûr halkının kurduğu, Almami seçimiyle yönetilen İslâm devleti; kendinden önceki Fûlânî Denyanke hânedanının yerini aldı. TDV senegal maddesine dayanır.",
   kaynak:"senegal — TDV gövdesi bu turda okundu. TDV senegal: Fûlânî hânedanı 1512-1776, Tekrûr halkı 1776'da İslâmî yönetimi kurdu. Fransız fethi 1881. ⚠️ Mevcut `tekrur` künyesi BAŞKA şeydir (Umarî devleti 1852-1893).",
   kronoloji:[
-    { kimlik:"m-026408", odak_yer:["Podor"], t:"1776-01-01", tur:"kurulus", b:"Süleyman Bal hareketiyle Almami idaresi kuruldu" },
+    { kimlik:"m-026408", odak_yer:["Podor"], t:"1776-01-01", tur:"kurulus", b:"Süleyman Bal hareketiyle Almami idaresi kuruldu", kaynak:"yıl künyeden: TDV «Senegal»: 1776 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-028147", odak_yer:["Podor"], t:"1881-01-01", tur:"son", b:"Fransız fethi tamamlandı" }
   ,
     { kimlik:"m-026484", odak_yer:["Podor"], t:"1786-01-01", tur:"savas", b:"Almamy Abdül Kâdir Kân'ın Cayor seferi, Damel Amari Ngoné Ndella Coumba Fall karşısında yenilgiyle sonuçlandı", kaynak:"bulunamadı (TDV) — standart akademik kaynak, çevrimiçi ikincil kaynaklarla ('Abdul Kader (almami)') doğrulandı." },
@@ -3149,7 +3149,7 @@ window.DEVLETLER = [
   ic_not:"KUNYE-AFRIKA-1110: Atlas t=1855-02-25 ile yıl uyumlu; GHA Ocak-Haziran 1855 seferlerinin toplamından söz eder, 25 Şubat günü verilmez. Atlas f=1287; GHA Waalo'nun Jolof'tan kopuşunu 16. yy Senegambia dağılması bağlamında verir, 1287 desteklenmez. [yalnız yıl teyitli; gün teyitsiz]",
   kronoloji:[
     { kimlik:"m-023559", odak_yer:["Nder"], t:"1287-01-01", tur:"kurulus", b:"Volof krallığı olarak teşkilatlandı" },
-    { kimlik:"m-027644", odak_yer:["Nder"], t:"1855-02-25", tur:"son", b:"Fransa tarafından ilhak edildi" }
+    { kimlik:"m-027644", odak_yer:["Nder"], t:"1855-02-25", tur:"son", b:"Fransa tarafından ilhak edildi", kaynak:"yıl künyeden: UNESCO General History of Africa, c. VI (1989), Y. Person: Ocak-Haziran 1855 seferleri [yalnız yıl teyitli; gün teyitsiz]" }
   ,
     { kimlik:"m-027488", odak_yer:["Nder"], t:"1846-10-01", tur:"hukumdar", b:"Ndaté Yalla Mbodj, Nder'de Valo'nun Lingeer'i (kraliçesi) olarak taç giydi", kaynak:"bulunamadı (TDV) — standart akademik kaynak, GÜN hassasiyeti (1 Ekim 1846) çevrimiçi ikincil kaynaklarla ('Ndaté Yalla Mbodj') doğrulandı." },
     { kimlik:"m-027645", odak_yer:["Nder"], t:"1855-02-25", tur:"savas", b:"Dioubouldou Muharebesi'nde Fransız kuvvetleri (Faidherbe) Valo-Trarza ittifakını yendi; bu yenilgi krallığın ilhakıyla aynı güne denk düşüyor", kaynak:"bulunamadı (TDV) — standart akademik kaynak; künyenin kendi 'son' tarihiyle (1855-02-25) BİREBİR örtüşüyor — aynı muharebenin iki yüzü (savaş + siyasi son)." }
@@ -3246,7 +3246,7 @@ window.DEVLETLER = [
   ic_not:"KUNYE-AFRIKA-1110: Atlas f=1720; GHA Solimana'yı 1762'de var, 19. yy başında Falaba çevresinde örgütlenmiş olarak anar, 1720 yazmaz. Atlas t=1884; Samori'nin 1884'te Falaba'yı işgali yıl düzeyinde uyumlu. [yalnız yıl teyitli; gün teyitsiz]",
   kronoloji:[
     { kimlik:"m-026073", odak_yer:["Falaba"], t:"1720-01-01", tur:"kurulus", b:"Solima krallığı teşekkül etti" },
-    { kimlik:"m-028198", odak_yer:["Falaba"], t:"1884-01-01", tur:"son", b:"Samori kuvvetlerince yıkıldı" }
+    { kimlik:"m-028198", odak_yer:["Falaba"], t:"1884-01-01", tur:"son", b:"Samori kuvvetlerince yıkıldı", kaynak:"yıl künyeden: UNESCO General History of Africa, c. VII (1985), böl. 6, M. Gueye ve A. A. Boahen: Falaba'nın işgali 1884 [yalnız yıl teyitli; gün teyitsiz]" }
   ,
     { kimlik:"m-026681", odak_yer:["Falaba"], t:"1800-01-01", tur:"birlesme", b:"Samura klanına mensup Yalunka boyları Falaba merkezli Solimana devletini kurmak üzere birleşti", kaynak:"bulunamadı (TDV) — standart akademik kaynak, çevrimiçi ikincil kaynaklarla ('Solimana (state)') doğrulandı." },
     { kimlik:"m-028202", odak_yer:["Falaba"], t:"1884-01-01", tur:"savas", b:"Samori'nin generali N'fa Ali'nin başlattığı beş aylık Falaba kuşatması sonunda Kral Manga Sewa barut deposunu ateşleyip kendini ve kalan halkı yok etti, şehir düştü", kaynak:"bulunamadı (TDV) — standart akademik kaynak, çevrimiçi ikincil kaynaklarla ('Manga Sewa', 'Falaba') doğrulandı. Ay/gün kaynakta yok — YYYY-01-01." }
@@ -3314,7 +3314,7 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-023448", odak_yer:["Fada Ngurma"], t:"1281-01-01", tur:"kurulus", b:"Gurma krallığı teşekkül etti" },
     { kimlik:"m-028486", odak_yer:["Fada Ngurma"], t:"1896-01-01", tur:"isgal", b:"Fransızlar Gurma krallıklarını ele geçirdi, bölge Fransız Yukarı Volta kolonisine katıldı.", kaynak:"Encyclopaedia Britannica 'Gurma' — WebSearch özetinden (403 nedeniyle doğrudan açılamadı)" },
-    { kimlik:"m-028512", odak_yer:["Fada Ngurma"], t:"1897-01-01", tur:"son", b:"Fransız işgali tamamlandı" }
+    { kimlik:"m-028512", odak_yer:["Fada Ngurma"], t:"1897-01-01", tur:"son", b:"Fransız işgali tamamlandı", kaynak:"yıl künyeden: TDV «Burkina Faso»: Fransız işgali 1897'de tamamlandı [yalnız yıl teyitli; gün teyitsiz]" }
   ]
 },
 { id:"liptako", ad:"Liptako Emirliği (Dori)", tur:"emirlik", bolge:"bati-afrika",
@@ -3440,7 +3440,7 @@ window.DEVLETLER = [
   kaynak:"UNESCO General History of Africa, cilt VI (Africa in the Nineteenth Century until the 1880s, ed. J.F.A. Ajayi, 1989), ch.26 'Dahomey, Yorubaland, Borgu and Benin in the nineteenth century' (A.I. Asiwaju), yak. s.707: 'The foundation of Ibadan as a camp ... at Owu in c. 1829'; UNESCO General History of Africa, cilt VII (Africa under Colonial Domination 1880-1935, ed. A.A. Boahen, 1985), ch.6 (M. Gueye & A.A. Boahen), yak. s.132: 'between 1893 and 1899 Abeokuta, Ibadan, Ekiti-Ijesa and Oyo readily agreed to negotiate treaties and accepted British residents'.",
   ic_not:"KUNYE-AFRIKA-1110: Atlas f=1829-01-01; kaynak 'c. 1829' (uyuşuyor). Atlas t=1893-08-15; kaynak 1893-1899 aralığı (kesin 1893 anlaşma günü yok). [yalnız yıl teyitli; gün teyitsiz] Sayfa numaraları OCR metninde olmadığından bölüm içi konumdan tahmindir (yak.).",
   kronoloji:[
-    { kimlik:"m-027222", odak_yer:["İbadan"], t:"1829-01-01", tur:"kurulus", b:"Yoruba savaşçıları İbadan'ı devlet merkezi yaptı" },
+    { kimlik:"m-027222", odak_yer:["İbadan"], t:"1829-01-01", tur:"kurulus", b:"Yoruba savaşçıları İbadan'ı devlet merkezi yaptı", kaynak:"yıl künyeden: UNESCO General History of Africa, c. VI (1989), böl. 26, A. I. Asiwaju: yaklaşık 1829 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-028411", odak_yer:["İbadan"], t:"1893-08-15", tur:"son", b:"İngiliz himayesi kabul edildi" }
   ,
     { kimlik:"m-027404", odak_yer:["İlorin","İbadan"], t:"1840-01-01", tur:"savas", b:"İbadan, Osogbo Muharebesi'nde İlorin Emirliği'ni kesin biçimde yenerek Yoruba ardıl devletleri arasında askerî üstünlüğünü kanıtladı", kaynak:"S. Johnson, The History of the Yorubas (1921), Bölüm XV 'The Osogbo War', https://archive.org/stream/historyofyorubas00john/historyofyorubas00john_djvu.txt (19.12.2026 okundu). Kaynağın verdiği: tarih verilmiyor (Osogbo'da Ibadan Ilorin ordusunu bozdu; yıl yok) [olay teyitli; tarih teyitsiz]" },
@@ -3642,7 +3642,7 @@ window.DEVLETLER = [
   ozet:"Tunciler'in ardından Abdülkerim'in kurduğu, Vara'dan sonra Abeşe'yi başşehir yapan Sahra-altı sultanlığı. TDV cad ve veday maddelerine dayanır.",
   kaynak:"cad — TDV gövdesi bu turda okundu. TDV cad: 'Vara ve Abeşe başlıca merkezler'; 'Râbih b. Zübeyr döneminde (1878-1900) bölgenin en güçlü devleti'. · t: TDV veday başlığı 'Çad’da hüküm süren bir sultanlık (1635-1909)' ve gövdesi 'Fransızlar 2 Haziran 1909’da Ebîşe’yi ele geçirerek Vedây Sultanlığı’na son verdiler' (SENUSI-NOKTA 19 Eyl 2026; eski t 1912-01-01 kaynaksızdı). Sınıf ③: Borku-Ennedi'de ardıl sahip Senûsîler (bkz. senusi künyesi), 1913'te Fransa.",
   kronoloji:[
-    { kimlik:"m-025608", odak_yer:["Abeşe"], t:"1635-01-01", tur:"kurulus", b:"Abdülkerim Vaday sultanlığını kurdu" },
+    { kimlik:"m-025608", odak_yer:["Abeşe"], t:"1635-01-01", tur:"kurulus", b:"Abdülkerim Vaday sultanlığını kurdu", kaynak:"yıl künyeden: TDV «Vedây» (1635-1909) [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-025882", odak_yer:["Abeşe"], t:"1681-01-01", tur:"hukumdar", b:"Sultan Ya'kūb Arûs (1681-1707) tahta çıktı; Dârfûr ordularını yenip Dârfûr'a ödenen yıllık vergiyi kesti (TDV bunu yıl olarak 1681 saltanat başlangıcıyla verir).", kaynak:"TDV İslâm Ansiklopedisi, Vedây (Ahmet Kavas) (https://islamansiklopedisi.org.tr/veday)" },
     { kimlik:"m-026523", odak_yer:["Darfur"], t:"1790-01-01", tur:"toprak-kazanc", b:"Uzun süre Darfur'a bağlı olan Vaday Sultanlığı 1790'larda bağımsızlaştı, Bornu aleyhine hızlı toprak genişlemesine girdi.", kaynak:"Encyclopaedia Britannica 'Wadai' — WebSearch üzerinden alıntı, sayfa bizzat ikinci kez açılmadı" },
     { kimlik:"m-026797", odak_yer:["Abeşe"], t:"1805-01-01", tur:"hukumdar", b:"Abdülkerîm Sâbûn (1805-1813) tahta çıktı; Vedây'ın en etkili sultanlarından biri olarak kuzeyde yeni ticaret yolu açtı, kendi adına para bastırdı ve Osmanlı'dan askerî eğitmen getirtti.", kaynak:"TDV İslâm Ansiklopedisi, Vedây (Ahmet Kavas) (https://islamansiklopedisi.org.tr/veday)" },
@@ -3948,7 +3948,7 @@ window.DEVLETLER = [
   ic_not:"KUNYE-AFRIKA-1110: Atlas f=1850, t=1898-07-19. Redmayne yıl olarak 1898'i doğruluyor; 19 Temmuz günü okunan kaynakta yok (arama sonuçlarında 19 Temmuz/19 Haziran ayrılığı var, okunmadı). Kuruluş: Munyigumba 19. yy ortası, 1850 kesin doğrulanmadı.",
   kronoloji:[
     { kimlik:"m-027557", odak_yer:["Kalenga"], t:"1850-01-01", tur:"kurulus", b:"Munyigumba Hehe birliğini kurdu" },
-    { kimlik:"m-028556", odak_yer:["Kalenga"], t:"1898-07-19", tur:"son", b:"Mkvava'nın ölümüyle direniş sona erdi" }
+    { kimlik:"m-028556", odak_yer:["Kalenga"], t:"1898-07-19", tur:"son", b:"Mkvava'nın ölümüyle direniş sona erdi", kaynak:"yıl künyeden: A. Redmayne, Mkwawa and the Hehe Wars, Journal of African History 9/3 (1968), s. 409-436: 1898 [yalnız yıl teyitli; gün teyitsiz]" }
   ,
     { kimlik:"m-028379", odak_yer:["Kalenga"], t:"1891-08-17", tur:"savas", b:"Hehe savaşçıları Lugalo'da (Rugaro) Alman sömürge kolonuna baskın düzenledi", kaynak:"bulunamadı (TDV) — standart akademik kaynak, GÜN hassasiyeti çevrimiçi ikincil kaynaklarla ('German Counterinsurgency Operations in East Africa: The Hehe War') doğrulandı." },
     { kimlik:"m-028443", odak_yer:["Kalenga"], t:"1894-10-28", tur:"savas", b:"Alman kuvvetleri Mkwawa'nın Kalenga kalesini ele geçirdi; Mkwawa kaçmayı başarıp gerilla savaşına devam etti", kaynak:"bulunamadı (TDV) — standart akademik kaynak, GÜN hassasiyeti çevrimiçi ikincil kaynaklarla doğrulandı." }
@@ -3985,7 +3985,7 @@ window.DEVLETLER = [
   ozet:"Nyasa gölü güneyinde Kalonga unvanlı hükümdarların kurduğu, Chewa halkına dayanan konfederasyon. TDV malavi maddesine dayanır.",
   kaynak:"malavi — TDV gövdesi bu turda okundu. TDV malavi: Malavi Konfederasyonu 1480'de kuruldu ve XVI. yüzyılda orta ve güney Malavi'nin çoğuna hâkimdi.",
   kronoloji:[
-    { kimlik:"m-024756", odak_yer:["Mankhamba"], t:"1480-01-01", tur:"kurulus", b:"Maravi konfederasyonu kuruldu" },
+    { kimlik:"m-024756", odak_yer:["Mankhamba"], t:"1480-01-01", tur:"kurulus", b:"Maravi konfederasyonu kuruldu", kaynak:"yıl künyeden: TDV «Malavi»: 1480 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-025418", odak_yer:["Mankhamba"], t:"1592-01-01", tur:"savas", b:"Maravi'nin müttefiki Zimba savaşçıları Portekizlileri yendi (1592-1593); Lundu, Zimba ile ittifak kurmuştu.", kaynak:"Klein-Arendt 2005, Encyclopedia of African History; Phiri 1988 (aktaran https://en.wikipedia.org/wiki/Maravi)" },
     { kimlik:"m-025489", odak_yer:["Mankhamba"], t:"1608-01-01", tur:"ittifak", b:"Kalonga Muzura, Mwenemutapa'nın rakibi Gatsi Rusere'nin yenilmesinde Portekizlilere yardım etti.", kaynak:"Juwayeyi, Archaeology and Oral Tradition in Malawi (2020): https://boydellandbrewer.com/9781847012531" },
     { kimlik:"m-025524", odak_yer:["Mankhamba"], t:"1616-01-01", tur:"siyaset", b:"Muzura, Portekizli gezgin Gaspar Bocarro'yu ağırladı; Bocarro Maravi'nin ilk tarihsel anlatımını yazdı.", kaynak:"Juwayeyi, Archaeology and Oral Tradition in Malawi (2020): https://boydellandbrewer.com/9781847012531" },
@@ -4041,7 +4041,7 @@ window.DEVLETLER = [
   kaynak:"Ian Cunnison, 'Kazembe and the Portuguese 1798-1832', Journal of African History 2(1), 1961, s.61-76 (Cambridge Core özeti okundu: 'About 1740 he established his own capital near Lake Mweru in the lower Luapula valley')",
   ic_not:"KUNYE-AFRIKA-1110: f=1740 yıl olarak Cunnison'la uyumlu ('About 1740'). t=1899 okunan kaynakta doğrulanmadı.",
   kronoloji:[
-    { kimlik:"m-026179", odak_yer:["Mvansabombve"], t:"1740-01-01", tur:"kurulus", b:"Mvata Kazembe krallığı kuruldu" },
+    { kimlik:"m-026179", odak_yer:["Mvansabombve"], t:"1740-01-01", tur:"kurulus", b:"Mvata Kazembe krallığı kuruldu", kaynak:"yıl künyeden: I. Cunnison, Kazembe and the Portuguese, Journal of African History 2/1 (1961), s. 61-76: yaklaşık 1740 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-026440", odak_yer:["Mvansabombve"], t:"1780-01-01", tur:"hukumdar", b:"Kazembe III İlunga Lukveza döneminde krallık zirvesine ulaşıp Portekizli tüccarlarla doğrudan temasa geçti", kaynak:"bulunamadı (TDV) — standart akademik kaynak; kesin yıl belirsiz ('18. yüzyıl sonu'), YYYY-01-01 kalıbı belirsizlik AÇIKÇA yazılarak kullanıldı. Çevrimiçi ikincil kaynaklarla ('Kazembe') doğrulandı." },
     { kimlik:"m-026630", odak_yer:["Mvansabombve"], t:"1798-01-01", tur:"siyaset", b:"Portekizli Lacerda e Almeida Kazembe'nin başkentine ulaştı ve birkaç hafta sonra orada öldü; günlüğü krallığın en eski yazılı tanığıdır.", kaynak:"https://www.quaritch.com/books/burton-richard-francis-editor-and-translator/the-lands-of-cazembe-lacerda-s-journey-to-cazembe/T5058.91/ (Burton 1873, The Lands of Cazembe); https://en.wikipedia.org/wiki/Kazembe" },
     { kimlik:"m-027262", odak_yer:["Mvansabombve"], t:"1831-01-01", tur:"siyaset", b:"Monteiro ve Gamitto Portekiz seferi Kazembe'nin başkentine ulaştı; krallık doğudaki Bemba komşuları üzerindeki denetimi o zamana dek yitirmişti.", kaynak:"https://www.kaowarsom.be/documents/bbom/Tome_V/Gamitto.Antoine_Candido_Pedroso.pdf ; Gamitto, King Kazembe (Cunnison çev. 1960)" },
@@ -4090,7 +4090,7 @@ window.DEVLETLER = [
     { kimlik:"m-028262", odak_yer:["Bunkeya"], t:"1886-02-14", tur:"siyaset", b:"İskoç misyoner F. S. Arnot Bunkeya'ya ulaşır; Msiri onu sıcak karşılar ama misyonerliği engeller.", kaynak:"https://en.wikipedia.org/wiki/Msiri ; https://en.wikipedia.org/wiki/Frederick_Stanley_Arnot (Arnot, Garenganze, 1889)" },
     { kimlik:"m-028335", odak_yer:["Bunkeya"], t:"1890-01-01", tur:"siyaset", b:"Alfred Sharpe Kasım 1890'da maden imtiyazı ve himaye antlaşması için Msiri'ye gelir; Msiri antlaşmanın içeriğini öğrenince Sharpe'ı eli boş geri çevirir.", kaynak:"https://en.wikipedia.org/wiki/Msiri ; Britannica Msiri: https://www.britannica.com/biography/Msiri" },
     { kimlik:"m-028381", odak_yer:["Bunkeya"], t:"1891-12-14", tur:"siyaset", b:"Stairs seferi yaklaşık 400 kişiyle Bunkeya'ya varır ve Msiri'den Leopold'ün egemenliğini kabul etmesini ister.", kaynak:"https://en.wikipedia.org/wiki/Stairs_Expedition_to_Katanga ; Britannica Msiri: https://www.britannica.com/biography/Msiri" },
-    { kimlik:"m-028382", odak_yer:["Bunkeya"], t:"1891-12-20", tur:"son", b:"Msiri öldürüldü, devlet dağıldı" }
+    { kimlik:"m-028382", odak_yer:["Bunkeya"], t:"1891-12-20", tur:"son", b:"Msiri öldürüldü, devlet dağıldı", kaynak:"gün künyeden: M. Couttenier, The Yeke and the Congo Free State, Royal Museum for Central Africa (2018): 20 Aralık 1891" }
   ]
 },
 { id:"kenya-kuzey-halklari", ad:"Kuzey Kenya Halkları (Borana · Rendille · Turkana · Somali klanları)", tur:"devlet", bolge:"dogu-afrika",
@@ -4178,7 +4178,7 @@ window.DEVLETLER = [
     { kimlik:"m-027735", odak_yer:["Tjate"], t:"1861-01-01", tur:"hukumdar", b:"Sekhukhune Pedi krallığının başına geçti", kaynak:"South African History Online, 'Pedi & Anglo-Pedi Wars 1876-1879' — «When Sekhukhune succeeded to the chieftainship in 1861»." },
     { kimlik:"m-028067", odak_yer:["Tjate"], t:"1876-01-01", tur:"savas", b:"Sekhukhune'nin Pedi nüfuzunu genişletme çabaları üzerine Güney Afrika Cumhuriyeti Pedi krallığına savaş ilân etti", kaynak:"South African History Online, 'Pedi & Anglo-Pedi Wars 1876-1879' — «his attempts at expanding Bapedi influence caused the South African Republic to declare war in 1876»." },
     { kimlik:"m-028134", odak_yer:["Tjate"], t:"1879-11-28", tur:"savas", b:"Sir Garnet Wolseley'in yönettiği taarruzda Pedi kalesi düştü ve krallığın askerî direnci kırıldı", kaynak:"South African History Online, 'Pedi & Anglo-Pedi Wars 1876-1879' — «A massive assault was made on the Bapedi stronghold on 28 November 1879; the Bapedi suffered a crushing defeat and the chief himself was captured»." },
-    { kimlik:"m-028135", odak_yer:["Tjate"], t:"1879-12-02", tur:"son", b:"Sekhukhune esir alındı" }
+    { kimlik:"m-028135", odak_yer:["Tjate"], t:"1879-12-02", tur:"son", b:"Sekhukhune esir alındı", kaynak:"yıl künyeden: South African History Online «Anglo-Pedi Wars 1876-1879»: Sekhukhune 1879'da yakalandı [yalnız yıl teyitli; gün teyitsiz]" }
   ]
 },
 { id:"venda", ad:"Venda Krallığı", tur:"krallik", bolge:"guney-afrika",
@@ -4215,7 +4215,7 @@ window.DEVLETLER = [
     { kimlik:"m-027686", odak_yer:["Thaba Bosiu"], t:"1858-03-19", tur:"savas", b:"Oranj Hür Devleti'nin savaş ilânıyla Birinci Basotho (Senekal) Savaşı başladı", kaynak:"South African History Online, 'Basotho Wars 1858-1868'. (Aynı kaynak ikinci bir gün olarak 22 Mart 1858'i de anıyor.)" },
     { kimlik:"m-027822", odak_yer:["Thaba Bosiu"], t:"1865-01-01", tur:"savas", b:"Oranj Hür Devleti'nin taarruzuyla İkinci Basotho (Seqiti) Savaşı başladı", kaynak:"South African History Online, 'Basotho Wars 1858-1868' — «In 1865, the Orange Free State launched the Second Basotho War known in Sesotho as the Seqiti War»." },
     { kimlik:"m-027844", odak_yer:["Thaba Bosiu"], t:"1866-04-11", tur:"toprak-kayip", b:"Thaba Bosiu Barışı ile Moshoeshoe önceki kazanımlarının çoğunu Oranj Hür Devleti'ne bırakmak zorunda kaldı", kaynak:"South African History Online — «He was forced to give up most of his earlier gains at the Treaty of Thaba Bosiu in 1866»; gün (11 Nisan 1866) aynı gövdeden." },
-    { kimlik:"m-027918", odak_yer:["Thaba Bosiu"], t:"1868-03-12", tur:"son", b:"Moshoeshoe'nin ölümüyle İngiliz idaresine geçti" }
+    { kimlik:"m-027918", odak_yer:["Thaba Bosiu"], t:"1868-03-12", tur:"son", b:"Moshoeshoe'nin ölümüyle İngiliz idaresine geçti", kaynak:"gün künyeden: South African History Online «The three Basotho Wars»: ilhak 12 Mart 1868 (başlıktaki ölüm olayı bu alıntıda yok)" }
   ]
 },
 { id:"griqua", ad:"Griqua Devletleri (Griqualand Batı ve Doğu)", tur:"devlet", bolge:"guney-afrika",
@@ -4407,7 +4407,7 @@ window.DEVLETLER = [
   ic_not:"KUNYE-AFRIKA-1110: Atlas t=1902-05-07; kaynak metinde gün verilmiş: 7 May 1902 (Tit) — gün uyuşuyor. Atlas f=1281 atlas ufku, kuruluş yılı değil; GHA'da kuruluş yılı yok (confederation 19. yy'da birleşik eylem). Sayfa numaraları OCR metninde olmadığından bölüm içi konumdan tahmindir (yak.).",
   kronoloji:[
     { kimlik:"m-023476", odak_yer:["Hoggar"], t:"1281-01-01", tur:"kurulus", b:"Kel Ahaggar Tuareg'i Hoggar yaylasında", ic_not_b:"eski b: Kel Ahaggar Tuareg'i Hoggar yaylasında (atlas ufku)" },
-    { kimlik:"m-028658", odak_yer:["Tamanrasset"], t:"1902-05-07", tur:"savas", b:"Tit muharebesinde Fransız kuvvetlerine yenildi" }
+    { kimlik:"m-028658", odak_yer:["Tamanrasset"], t:"1902-05-07", tur:"savas", b:"Tit muharebesinde Fransız kuvvetlerine yenildi", kaynak:"gün künyeden: UNESCO General History of Africa, c. VII (1985), böl. 5, A. Laroui: 7 Mayıs 1902" }
   ]
 },
 { id:"tuareg-accer", ad:"Kel Accer Tuareg Konfederasyonu", tur:"devlet", bolge:"kuzey-afrika",
@@ -5236,7 +5236,7 @@ window.DEVLETLER = [
   ozet:"Muvahhidler'in Zenâte kökenli vezirliğinden bağımsızlaşan, Fas'ı başkent yapan Berberî hanedan; Endülüs Nasrî Krallığı'na destek verdi, Portekiz'in kıyı şehirlerini almasıyla zayıflayıp Vattâsî vezirlerine, sonra Sâdîlere devretti (bkz. [[fas]]). (kaynak: TDV, madde: meriniler)",
   kaynak:"meriniler",
   kronoloji:[
-    { kimlik:"m-022914", odak_yer:["Fas"], t:"1196-01-01", tur:"kurulus", b:"Abdülhak b. Mahyû, Zenâte Merînî boyunun beyliğini kurdu (henüz Muvahhid hizmetinde)" },
+    { kimlik:"m-022914", odak_yer:["Fas"], t:"1196-01-01", tur:"kurulus", b:"Abdülhak b. Mahyû, Zenâte Merînî boyunun beyliğini kurdu (henüz Muvahhid hizmetinde)", kaynak:"yıl künyeden: TDV «Merînîler» (1196-1465) [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-023379", odak_yer:["Fas"], t:"1269-01-01", tur:"toprak-kazanc", b:"Ebû Yûsuf Ya'kūb, Marakeş'i alarak Muvahhid devletine son verdi" },
     { kimlik:"m-023866", odak_yer:["Fas"], t:"1340-01-01", tur:"savas", b:"Rio Salado'da Kastilya-Portekiz ittifakına yenilip Endülüs'e müdahalesi zayıfladı" },
     { kimlik:"m-024393", odak_yer:["Fas"], t:"1415-01-01", tur:"toprak-kayip", b:"Portekiz Septe'yi (Ceuta) aldı, kıyı şehirleri kaybı başladı" },
@@ -5353,7 +5353,7 @@ window.DEVLETLER = [
     { kimlik:"m-029344", odak_yer:["Mudanya"], t:"1922-10-11", tur:"antlasma", b:"Mudanya Mütarekesi imzalandı" },
     { kimlik:"m-029346", odak_yer:["Ankara"], t:"1922-11-01", tur:"bolunme", b:"Saltanat kaldırıldı, Osmanlı Devleti fiilen sona erdi" },
     { kimlik:"m-029365", odak_yer:["Lozan"], t:"1923-07-24", tur:"antlasma", b:"Lozan Antlaşması ile bağımsızlık uluslararası tanındı" },
-    { kimlik:"m-029370", odak_yer:["Ankara"], t:"1923-10-29", tur:"son", b:"Cumhuriyet ilan edildi, TBMM Hükûmeti yerini Türkiye Cumhuriyeti'ne bıraktı" }
+    { kimlik:"m-029370", odak_yer:["Ankara"], t:"1923-10-29", tur:"son", b:"Cumhuriyet ilan edildi, TBMM Hükûmeti yerini Türkiye Cumhuriyeti'ne bıraktı", kaynak:"gün künyeden: TDV «Türkiye»: 29 Ekim 1923" }
   ]
 },
 
@@ -5390,7 +5390,7 @@ window.DEVLETLER = [
     { kimlik:"m-027906", odak_yer:["Buhara"], t:"1868-01-01", tur:"antlasma", b:"Rusya'ya yenilip himaye altına girdi, toprak kaybetti" },
     { kimlik:"m-029222", odak_yer:["Buhara"], t:"1920-09-02", tur:"savas", b:"Kızıl Ordu Buhara şehrine girdi; emir Doğu Buhara'ya (Düşenbe) çekildi" },
     { kimlik:"m-029230", odak_yer:["Buhara"], t:"1920-10-06", tur:"bolunme", b:"Emirlik resmen ilga edildi; batıda Buhara Halk Sovyet Cumhuriyeti kuruldu", ic_not:"Düzeltme 9 Aralık 2026: 'Hanlık'→'Emirlik'; çelişki: atlas 6 Ekim 1920 (Belleten 85/302, dergipark.org.tr/tr/download/article-file/1706957: 1. Genel Buhara Halk Vekilleri Kurultayı günü); TDV tacikistan: BHSC 8 Ekim 1920 (IJAR 10/19 de 8 Ekim). Gün değiştirilmedi (hakemlik gerekir). LAB denetimi: DOĞRU" },
-    { kimlik:"m-029267", odak_yer:["Buhara"], t:"1921-02-21", tur:"son", b:"Kızıl Ordu Düşenbe'yi aldı; emir doğuya, oradan Afganistan'a geçti" }
+    { kimlik:"m-029267", odak_yer:["Buhara"], t:"1921-02-21", tur:"son", b:"Kızıl Ordu Düşenbe'yi aldı; emir doğuya, oradan Afganistan'a geçti", kaynak:"gün künyeden: Encyclopaedia Iranica «Dushanbe»: 21 Şubat 1921" }
   ]
 },
 { id:"hive", tabi:[{f:"1873-06-10", t:"1917-03-15", ust:"rusya", tur:"himaye", yazi:"Rusya himayesinde", kaynak:"TDV Hive Hanligi (f). t: Rusya kunyesinin sonu, BEYANLI"}], ad:"Hive Hanlığı", tur:"hanlik", bolge:"orta-asya",
@@ -5460,7 +5460,7 @@ window.DEVLETLER = [
     { kimlik:"m-025607", odak_yer:["Gulca"], t:"1634-01-01", tur:"kurulus", b:"Erdeni Batur, Oyrat boylarını birleştirip Cungar Hanlığı'nı kurdu" },
     { kimlik:"m-025950", odak_yer:["Taşkent"], t:"1697-01-01", tur:"hukumdar", b:"Tsevang Rabtan döneminde hanlık Taşkent'e kadar genişleyip zirveye ulaştı" },
     { kimlik:"m-026255", odak_yer:["Gulca"], t:"1755-01-01", tur:"savas", b:"Qing İmparatoru Qianlong'un seferleri başladı" },
-    { kimlik:"m-026279", odak_yer:["Gulca"], t:"1758-01-01", tur:"son", b:"Qing orduları Cungar nüfusunu büyük ölçüde kırıp hanlığı ortadan kaldırdı" }
+    { kimlik:"m-026279", odak_yer:["Gulca"], t:"1758-01-01", tur:"son", b:"Qing orduları Cungar nüfusunu büyük ölçüde kırıp hanlığı ortadan kaldırdı", kaynak:"yıl künyeden: TDV «Kalmuklar»: 1758 [yalnız yıl teyitli; gün teyitsiz]" }
   ]
 },
 { id:"yakub-beg", ad:"Doğu Türkistan (Yâkub Bey Kâşgar Emirliği)", tur:"devlet", bolge:"orta-asya",
@@ -5493,7 +5493,7 @@ window.DEVLETLER = [
   kaynak:"TDV İslâm Ansiklopedisi, «Delhi Sultanlığı» (islamansiklopedisi.org.tr/delhi-sultanligi; WebFetch ile okundu 15 Kasım 2026): «21 Nisan 1526» Pânîpet; dönem aralığı 1206-1526; hanedan listesi Memlûk, Halacî, Tuğluk, Seyyid, Lûdî",
   ic_not:"HINT-1115b (UMIT, 15 Kasım 2026): önceki kaynak alanı «TDV'de müstakil maddesi yok» YANLIŞTI — TDV'de /delhi-sultanligi, /seyyidler, /ludiler, /hizir-han, /firuz-sah-halaci, /giyaseddin-tugluk, /aybeg-kutbuddin maddeleri var ve okundu. Künye f=1206-01-01 YIL hassasiyetli (TDV: «1206»); Aybeg'in Lahor'da tahta çıkışı 25 Haziran 1206 (TDV aybeg-kutbuddin). Hanedan künyeleri (delhi-memluk … delhi-ludi) bu künyenin ALT kümesidir; yerleşim pencerelerinde yalnız Delhi şehri hanedan künyelerine bağlandı, öteki yerleşimler bu künyede kaldı.",
   kronoloji:[
-    { kimlik:"m-022998", odak_yer:["Delhi"], t:"1206-01-01", tur:"kurulus", b:"Kutbüddin Aybek, Delhi'de bağımsızlığını ilan etti (Memlûk/Köle hanedanı)" },
+    { kimlik:"m-022998", odak_yer:["Delhi"], t:"1206-01-01", tur:"kurulus", b:"Kutbüddin Aybek, Delhi'de bağımsızlığını ilan etti (Memlûk/Köle hanedanı)", kaynak:"yıl künyeden: TDV «Delhi Sultanlığı» (1206-1526) [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-023577", odak_yer:["Delhi"], t:"1290-01-01", tur:"bolunme", b:"Halacî hanedanı iktidara geçti", kaynak:"TDV, «Hindistan» maddesi (islamansiklopedisi.org.tr/hindistan), okundu 15 Kasım 2026: «Delhi Halacîleri dönemini başlattı (1290)» [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-023749", odak_yer:["Delhi"], t:"1320-01-01", tur:"bolunme", b:"Tuğluk hanedanı iktidara geçti, sultanlık en geniş sınırlarına ulaştı", kaynak:"TDV, «Hindistan» maddesi (islamansiklopedisi.org.tr/hindistan), okundu 15 Kasım 2026: «Tuğluklular dönemi başladı» (Kutbüddin Mübârek Halacî’nin 1320’deki sonundan sonra) [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-024260", odak_yer:["Delhi"], t:"1398-01-01", tur:"isgal", b:"Timur'un Delhi'yi yağmalamasıyla sultanlık ağır darbe aldı" },
@@ -5593,10 +5593,10 @@ window.DEVLETLER = [
   ozet:"Dekken sultanlıklarına karşı Hindu direnişini örgütleyen, güney Hindistan'a hâkim olan büyük Hindu imparatorluğu; Talikota Savaşı'nda Dekken sultanlıkları ittifakına yenilip başkenti yağmalandı, küçülmüş hâliyle bir asır daha sürdü. TDV'de ayrı madde yok; standart akademik kaynağa göre yazıldı.",
   kaynak:"bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik kaynak",
   kronoloji:[
-    { kimlik:"m-023832", odak_yer:["Vijayanagara"], t:"1336-01-01", tur:"kurulus", b:"Harihara ve Bukka kardeşler, Vijayanagara'yı kurdu" },
+    { kimlik:"m-023832", odak_yer:["Vijayanagara"], t:"1336-01-01", tur:"kurulus", b:"Harihara ve Bukka kardeşler, Vijayanagara'yı kurdu", kaynak:"yıl künyeden: R. Sewell, A Forgotten Empire; Cambridge History of India c. III: geleneksel yıl 1336 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-024921", odak_yer:["Vijayanagara"], t:"1509-01-01", tur:"hukumdar", b:"Krişnadevaraya döneminde imparatorluk zirvesine ulaştı" },
     { kimlik:"m-025295", odak_yer:["Vijayanagara"], t:"1565-01-05", tur:"savas", b:"Talikota (Rakshasi-Tangadi) Savaşı'nda Dekken sultanlıkları ittifakına yenildi, başkent yağmalandı", kaynak:"TDV «Hüseyin Nizamşah» (islamansiklopedisi.org.tr/huseyin-nizamsah): «kalabalık Hindu kuvvetleri bozguna uğradı (5 Ocak 1565)»; Cambridge History of India III (Haig, ch. XVII) s.449: «January 5, 1565»; çelişki: Sewell 23 Ocak (UMIT TOP100-1103 73-vijayanagara.md, KASA 4 Kasım 2026)" },
-    { kimlik:"m-025692", odak_yer:["Vijayanagara"], t:"1646-01-01", tur:"son", b:"Küçülmüş hanedan son kalıntılarını da kaybedip tarihe karıştı" }
+    { kimlik:"m-025692", odak_yer:["Vijayanagara"], t:"1646-01-01", tur:"son", b:"Küçülmüş hanedan son kalıntılarını da kaybedip tarihe karıştı", kaynak:"yıl künyeden: TDV «Hindistan», hanedan listesi (1339-1646) [yalnız yıl teyitli; gün teyitsiz]" }
   ]
 },
 { id:"maratha", ad:"Maratha Konfederasyonu", tur:"devlet", bolge:"guney-asya",
@@ -5970,7 +5970,7 @@ window.DEVLETLER = [
   ozet:"Chao Phraya vadisinde kurulan, Güneydoğu Asya'nın en güçlü krallıklarından biri olan Siyam devleti; Birmanya Konbaung ordularınca başkenti yakılıp yıkıldı (bkz. [[siyam-chakri]]).",
   kaynak:"tayland",
   kronoloji:[
-    { kimlik:"m-023963", odak_yer:["Ayutthaya"], t:"1351-01-01", tur:"kurulus", b:"U Thong (I. Ramathibodi), Ayutthaya'yı kurdu" },
+    { kimlik:"m-023963", odak_yer:["Ayutthaya"], t:"1351-01-01", tur:"kurulus", b:"U Thong (I. Ramathibodi), Ayutthaya'yı kurdu", kaynak:"yıl künyeden: C. Baker ve P. Phongpaichit, A History of Ayutthaya (2017); M. Vickery, Journal of the Siam Society 67 (1979): 1351 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-025317", odak_yer:["Toungoo"], t:"1569-01-01", tur:"toprak-kayip", b:"Birmanya Toungoo hanedanına yenilip geçici olarak vasal oldu" },
     { kimlik:"m-026348", odak_yer:["Ayutthaya"], t:"1767-04-07", tur:"son", b:"Konbaung orduları başkenti yakıp yıktı" }
   ,
@@ -6131,7 +6131,7 @@ window.DEVLETLER = [
   ozet:"Güney Filipinler ve kuzey Borneo'da kurulan, İspanyol ve ABD sömürgeciliğine uzun süre direnen İslâm sultanlığı; ABD ile imzalanan Carpenter Antlaşması siyasi egemenliğine son verdi (dinî otorite olarak sürdü).",
   kaynak:"sulu",
   kronoloji:[
-    { kimlik:"m-024549", odak_yer:["Colo (Jolo)"], t:"1450-01-01", tur:"kurulus", b:"Şerif ül-Hâşim sultanlığı kurdu" },
+    { kimlik:"m-024549", odak_yer:["Colo (Jolo)"], t:"1450-01-01", tur:"kurulus", b:"Şerif ül-Hâşim sultanlığı kurdu", kaynak:"yıl künyeden: TDV «Filipinler»: 1450 [?] (kaynakta soru işaretli) [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-025366", odak_yer:["Colo (Jolo)"], t:"1578-01-01", tur:"savas", b:"İspanya'ya karşı uzun direniş dönemi başladı" },
     { kimlik:"m-028896", odak_yer:["Colo (Jolo)"], t:"1915-03-22", tur:"son", b:"Carpenter Antlaşması ile ABD'ye siyasi egemenlik devredildi" }
   ,
@@ -6178,7 +6178,7 @@ window.DEVLETLER = [
   ozet:"Sundiata Keita'nın Gana İmparatorluğu'nun mirasını devralarak kurduğu, Mansa Musa'nın efsanevi hac yolculuğuyla tanınan Batı Afrika İslâm imparatorluğu; Songhay ve komşu baskılarıyla kademeli çözüldü. TDV'de ayrı madde yok; standart akademik kaynağa göre yazıldı.",
   kaynak:"f: TDV İslâm Ansiklopedisi «Mali» (https://islamansiklopedisi.org.tr/mali), 2. turda okundu: «1235 yılında Susu Kralı Sumaoro Kante’ye karşı Suncata Keita’nın yaptığı … Kirina savaşı Mali İmparatorluğu’nun asıl kuruluş tarihi olarak kabul edilmektedir» · Mense Mûsâ 1312-1337. ⚠️ t=1670: TDV Mali maddesinde YOK; TDV aksine «Tevârikler’in 1430’da Tinbüktü, Velâte, Aravuan ve Gao’yu ele geçirmesi üzerine ortadan kalktı» der. 1670 (Niani/Kangaba çekirdeğinin sonu) akademik gelenektir, bu turda doğrulanamadı — kuzey şehirleri için pencere 1430/1464’te biter (Valata 1430, Gao 1464), Mande çekirdeği (Niani) 1670 BEYANLI.",
   kronoloji:[
-    { kimlik:"m-023171", odak_yer:["Niani"], t:"1235-01-01", tur:"kurulus", b:"Sundiata Keita, Kirina Savaşı'nda zafer kazanıp imparatorluğu kurdu" },
+    { kimlik:"m-023171", odak_yer:["Niani"], t:"1235-01-01", tur:"kurulus", b:"Sundiata Keita, Kirina Savaşı'nda zafer kazanıp imparatorluğu kurdu", kaynak:"yıl künyeden: TDV «Mali»: Kirina Savaşı 1235 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-023767", odak_yer:["Kahire","Mekke"], t:"1324-01-01", tur:"antlasma", b:"Mansa Musa, Kahire ve Mekke'ye görkemli hac yolculuğuna çıktı" },
     { kimlik:"m-024674", odak_yer:["Timbuktu"], t:"1468-01-01", tur:"toprak-kayip", b:"Songhay, Timbuktu'yu alarak Mali'nin gerilemesini hızlandırdı" },
     { kimlik:"m-025830", odak_yer:["Niani"], t:"1670-01-01", tur:"son", b:"Küçülen imparatorluk komşu güçler arasında dağılıp tarihe karıştı" }
@@ -6219,7 +6219,7 @@ window.DEVLETLER = [
     { kimlik:"m-023954", odak_yer:["Kano"], t:"1350-01-01", tur:"hukumdar", b:"İslâmiyet ticaret yollarıyla şehirlere yayılmaya başladı" },
     { kimlik:"m-026787", odak_yer:["Kano"], t:"1804-06-21", tur:"savas", b:"Gobir ordusu Tabkin Kwatto'da Osman b. Fûdî'nin kuvvetlerine yenildi ve cihad karşısındaki ilk büyük kaybını verdi", kaynak:"TDV: `osman-b-fudi` — «21 Haziran 1804: Tabkin Kwatto muharebesinde zafer» (kazanan taraf anlatımıyla). GÜN KAYNAKTAN." },
     { kimlik:"m-026820", odak_yer:["Sokoto","Zaria"], t:"1806-01-01", tur:"toprak-kayip", b:"Zaria, Sokoto cihad kuvvetlerinin eline geçti", kaynak:"TDV: `osman-b-fudi` — 1806: Zaria'nın ele geçirilmesi." },
-    { kimlik:"m-026875", odak_yer:["Sokoto"], t:"1808-01-01", tur:"son", b:"Osman dan Fodio'nun cihad hareketi şehirleri fethedip Sokoto Halifeliği'ne kattı", ic_not_b:"eski b: Osman dan Fodio'nun cihad hareketi şehirleri fethedip Sokoto Halifeliği'ne kattı (bkz. [[sokoto]])" },
+    { kimlik:"m-026875", odak_yer:["Sokoto"], t:"1808-01-01", tur:"son", b:"Osman dan Fodio'nun cihad hareketi şehirleri fethedip Sokoto Halifeliği'ne kattı", ic_not_b:"eski b: Osman dan Fodio'nun cihad hareketi şehirleri fethedip Sokoto Halifeliği'ne kattı (bkz. [[sokoto]])", kaynak:"yıl künyeden: UNESCO General History of Africa, c. VI (1989), böl. 22, M. Last: 1807-1808 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-026876", odak_yer:["Kano"], t:"1808-01-01", tur:"savas", b:"Gobir'in başşehri Alkalava düştü ve Hausa şehir devletlerinin örgütlü direnci sona erdi", kaynak:"TDV: `osman-b-fudi` — «1808: Alkalava'nın fethi»; TDV `sokoto` aynı yılı bağımsız olarak veriyor." }
   ]
 },
@@ -6247,7 +6247,7 @@ window.DEVLETLER = [
   kaynak:"UNESCO General History of Africa, cilt V (Africa from the Sixteenth to the Eighteenth Century, ed. B. A. Ogot, UNESCO/Heinemann 1992), ch. 14 (The states and cultures of the Lower Guinean coast, A. A. Boahen): 'the defeat and overthrow of the Denkyira empire in a series of wars (1699-1701) by the young Asante confederation of states'; UNESCO General History of Africa, cilt VII (Africa under Colonial Domination 1880-1935, ed. A. A. Boahen, UNESCO/Heinemann 1985), ch. 2 (European partition and conquest of Africa: an overview, G. N. Uzoigwe): 'The last Kumasi expedition (1900) was followed up in 1901 by the annexation of Asante, and Nana Prempeh was exiled to the Seychelles'",
   ic_not:"KUNYE-AFRIKA-1110: Atlas f=1701; GHA Asante konfederasyonunun Denkyira'yı 1699-1701 savaşlarıyla yıktığını söyler (yükseliş, kuruluş ilanı değil). Atlas t=1902-01-01; GHA ilhakı 1901 olarak verir, 1 yıl fark. [yalnız yıl teyitli; gün teyitsiz]",
   kronoloji:[
-    { kimlik:"m-025986", odak_yer:["Kumasi"], t:"1701-01-01", tur:"kurulus", b:"Osei Tutu, Denkyira'yı yenerek Aşanti Birliği'ni kurdu" },
+    { kimlik:"m-025986", odak_yer:["Kumasi"], t:"1701-01-01", tur:"kurulus", b:"Osei Tutu, Denkyira'yı yenerek Aşanti Birliği'ni kurdu", kaynak:"yıl künyeden: UNESCO General History of Africa, c. V (1992), böl. 14, A. A. Boahen: 1699-1701 savaşları [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-027160", odak_yer:["Kumasi"], t:"1824-01-01", tur:"savas", b:"Birinci Anglo-Aşanti Savaşı'nda İngiliz valisini yendi" },
     { kimlik:"m-027192", odak_yer:["Kumasi"], t:"1826-01-01", tur:"savas", b:"Aşanti baskısı altındaki Fante ve Ga kabilelerinin desteğini alan İngilizler Aşanti ordusunu geri püskürttü", kaynak:"Encyclopaedia Britannica, 'Asante empire' — «The British (with the help of tribes oppressed by the Asante, including the Fante and the Ga) beat the Asante back in 1826»." },
     { kimlik:"m-028033", odak_yer:["Kumasi"], t:"1874-01-01", tur:"toprak-kayip", b:"Kumasi'nin yıkılmasının ardından güneybatı Gana Altın Sahili adıyla İngiliz sömürgesi hâline getirildi", kaynak:"TDV: `gana` (200, gövde okundu) — «Bu seferler sonunda Aşantiler’in merkezi olan Kumasi şehri tahrip edildi ve ülkenin güneybatı tarafı Altın Sahili adıyla sömürge haline getirildi (1874).»; Britannica 'Asante empire' bağımsız olarak «a British force under General Sir Garnet Wolseley … defeated the Ashanti army and burned their capital of Kumasi» diyor." },
@@ -6316,7 +6316,7 @@ window.DEVLETLER = [
   kaynak:"UNESCO General History of Africa, cilt V (Africa from the Sixteenth to the Eighteenth Century, ed. B. A. Ogot, UNESCO/Heinemann 1992), ch. 19 (The Kongo kingdom and its neighbours, J. Vansina): 'the State of Ndongo... was taking shape about 1500'; 'In 1671 the last vestige of Ndongo was conquered'",
   ic_not:"KUNYE-AFRIKA-1110: [yalnız yıl teyitli; gün teyitsiz]",
   kronoloji:[
-    { kimlik:"m-024854", odak_yer:["Kabasa"], t:"1500-01-01", tur:"kurulus", b:"Ngola hanedanı Ndongo Krallığı'nı kurdu" },
+    { kimlik:"m-024854", odak_yer:["Kabasa"], t:"1500-01-01", tur:"kurulus", b:"Ngola hanedanı Ndongo Krallığı'nı kurdu", kaynak:"yıl künyeden: UNESCO General History of Africa, c. V (1992), böl. 19, J. Vansina: yaklaşık 1500 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-024993", odak_yer:["Kabasa"], t:"1518-01-01", tur:"siyaset", b:"Ngola Kiluanje'nin elçileri Kongo kralı Afonso'ya, oradan Portekiz'e giderek Hristiyanlık için rahip istedi; Ndongo ile Portekiz arasındaki ilk temas.", kaynak:"African History Extra, 'The kingdom of Ndongo and the Portuguese' (isaac Samuel; Thornton ve Heywood'a dayanır) (https://www.africanhistoryextra.com/p/the-kingdom-of-ndongo-and-the-portuguese)" },
     { kimlik:"m-025362", odak_yer:["Luanda"], t:"1576-01-01", tur:"siyaset", b:"Paulo Dias de Novais Kwanza ağzında Luanda'yı kurdu ve Ndongo ngolası Kilombo kia Kasenda ile ittifak yaptı; Portekiz'in Ndongo'ya komşu kalıcı üssü.", kaynak:"EBSCO Research Starters, Ndongo Wars (https://www.ebsco.com/research-starters/history/ndongo-wars/); LoC Angola: A Country Study (Collelo 1991) (http://countrystudies.us/angola/6.htm)" },
     { kimlik:"m-025376", odak_yer:["Kabasa"], t:"1579-01-01", tur:"savas", b:"Ndongo kralı Kabasa'da Portekizli tüccarları ve elçilik heyetini öldürttü; Portekiz-Ndongo savaşı başladı (kaynaklar ay olarak Eylül'ü anar, yıl 1579).", kaynak:"Cadornega, Historia geral das guerras angolanas; Heywood & Thornton, Central Africans, Atlantic Creoles (2007); özet: EBSCO Research Starters, Ndongo Wars (https://www.ebsco.com/research-starters/history/ndongo-wars/)" },
@@ -6328,7 +6328,7 @@ window.DEVLETLER = [
     { kimlik:"m-025716", odak_yer:["Luanda"], t:"1648-08-24", tur:"savas", b:"Salvador Correia de Sá e Benevides Luanda'yı Hollandalılardan geri aldı; Njinga'nın Hollandalı ittifakı çöktü.", kaynak:"EBSCO Research Starters, Ndongo Wars (https://www.ebsco.com/research-starters/history/ndongo-wars/); LoC Angola: A Country Study, Dutch Interregnum (Mayıs 1648 teslim notu farklıdır) (http://countrystudies.us/angola/8.htm)" },
     { kimlik:"m-025760", odak_yer:["Matamba","Luanda"], t:"1656-10-12", tur:"antlasma", b:"Njinga Luanda valisiyle barış antlaşması imzaladı; Matamba'da ticaret ve Hristiyan misyonlarına izin verildi.", kaynak:"EBSCO Research Starters, Ndongo Wars (https://www.ebsco.com/research-starters/history/ndongo-wars/); African History Extra (1656) (https://www.africanhistoryextra.com/p/the-kingdom-of-ndongo-and-the-portuguese)" },
     { kimlik:"m-025792", odak_yer:["Kabasa"], t:"1663-12-17", tur:"hukumdar", b:"Kraliçe Njinga öldü.", kaynak:"EBSCO Research Starters, Ndongo Wars (https://www.ebsco.com/research-starters/history/ndongo-wars/); LoC Angola: A Country Study (1663) (http://countrystudies.us/angola/8.htm)" },
-    { kimlik:"m-025836", odak_yer:["Pungo Andongo"], t:"1671-01-01", tur:"son", b:"Portekiz, Pungo Andongo kalesini alarak krallığı fiilen sona erdirdi" }
+    { kimlik:"m-025836", odak_yer:["Pungo Andongo"], t:"1671-01-01", tur:"son", b:"Portekiz, Pungo Andongo kalesini alarak krallığı fiilen sona erdirdi", kaynak:"yıl künyeden: UNESCO General History of Africa, c. V (1992), böl. 19, J. Vansina: 1671 [yalnız yıl teyitli; gün teyitsiz]" }
   ]
 },
 { id:"loango", ad:"Loango Krallığı", tur:"krallik", bolge:"orta-afrika",
@@ -6446,7 +6446,7 @@ window.DEVLETLER = [
   kaynak:"TDV İslâm Ansiklopedisi, «Zengibar» (islamansiklopedisi.org.tr/zengibar) — 12 Ocak 1964 ihtilâli, Zengibar Halk Cumhuriyeti'nin ilânı",
   ic_not:"KUNYE-AFRIKA-1110: t günü (1964-01-12) TDV «Zengibar» maddesinde okunarak teyit edildi. f=1698 ÇELİŞKİLİ: TDV 1698'de yalnız Portekiz işgalinin bittiğini söyler; Said b. Sultan 1837'de Mombasa'yı alıp 1840'ta başkenti Zengibar'a taşıdı, Umman'dan ayrılış 1861 (1862 İngiliz-Fransız bildirisi). Künye 1698-1861 birlikte ve 1861 sonrası ayrı ele alınmalı (künye sahibine bildirildi, f/t değişmedi). TEK KAYNAK.",
   kronoloji:[
-    { kimlik:"m-025959", odak_yer:["Maskat"], t:"1698-01-01", tur:"kurulus", b:"Umman kuvvetleri Doğu Afrika kıyısını Portekiz'den aldı", ic_not_b:"eski b: Umman kuvvetleri Doğu Afrika kıyısını Portekiz'den aldı (bkz. [[svahili-sehirleri]])" },
+    { kimlik:"m-025959", odak_yer:["Maskat"], t:"1698-01-01", tur:"kurulus", b:"Umman kuvvetleri Doğu Afrika kıyısını Portekiz'den aldı", ic_not_b:"eski b: Umman kuvvetleri Doğu Afrika kıyısını Portekiz'den aldı (bkz. [[svahili-sehirleri]])", kaynak:"yıl künyeden: TDV «Zengibar»: Portekiz işgalinin sonu 1698 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-027279", odak_yer:["Maskat"], t:"1832-01-01", tur:"hukumdar", b:"Said bin Sultan başkentini Zengibar'a taşıdı" },
     { kimlik:"m-027661", odak_yer:["Maskat"], t:"1856-10-19", tur:"bolunme", b:"Said bin Sultan'ın ölümüyle Umman ve Zengibar iki ayrı sultanlığa bölündü" },
     { kimlik:"m-028353", odak_yer:["Maskat"], t:"1890-11-04", tur:"antlasma", b:"Zengibar, İngiliz himaye antlaşmasını imzaladı" },
@@ -6673,7 +6673,7 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-028408", odak_yer:["Honolulu"], t:"1893-01-17", tur:"kurulus", b:"Güvenlik Komitesi, Kraliçe Liliuokalani'nin devrilmesiyle Geçici Hükümet'i ilan etti", kaynak:"Public Law 103-150, 107 Stat. 1510 (govinfo.gov/content/pkg/STATUTE-107/pdf/STATUTE-107-Pg1510.pdf)" },
     { kimlik:"m-028441", odak_yer:["Honolulu"], t:"1894-07-04", tur:"siyaset", b:"Sanford Dole ve arkadaşları, geçici hükümetin yerine Hawaii Cumhuriyeti'ni ilan etti ve Dole cumhurbaşkanı oldu.", kaynak:"https://www.britannica.com/biography/Sanford-Ballard-Dole" },
-    { kimlik:"m-028557", odak_yer:["Honolulu"], t:"1898-08-12", tur:"son", b:"ABD, Hawaii'yi resmen ilhak etti" }
+    { kimlik:"m-028557", odak_yer:["Honolulu"], t:"1898-08-12", tur:"son", b:"ABD, Hawaii'yi resmen ilhak etti", kaynak:"gün künyeden: ABD Dışişleri Bakanlığı Tarihçi Ofisi «Hawaii»: 12 Ağustos 1898" }
   ]
 },
 { id:"tonga-kralligi", ad:"Tonga Krallığı", tur:"krallik", bolge:"okyanusya",
@@ -6869,7 +6869,7 @@ window.DEVLETLER = [
     { kimlik:"m-020981", odak_yer:["Perth (İskoçya)"], t:"0843-01-01", tur:"kurulus", b:"Kenneth MacAlpin, Pikte ve İskoç krallıklarını birleştirdi" },
     { kimlik:"m-023732", odak_yer:["Perth (İskoçya)"], t:"1314-06-24", tur:"savas", b:"Bannockburn Savaşı'nda İngiltere'ye karşı bağımsızlığını pekiştirdi" },
     { kimlik:"m-025472", odak_yer:["Perth (İskoçya)"], t:"1603-04-03", tur:"birlesme", b:"VI. James, İngiltere tahtına da geçip iki krallık kişisel birlik kurdu", ic_not_takvim:"GREGORYEN 3 Nisan 1603 — kaynak günü 24 Mart 1603 eski üslup (CLAUDE.md Takvim; UMIT EK-julyen-oneri #3)" },
-    { kimlik:"m-026009", odak_yer:["Perth (İskoçya)"], t:"1707-05-12", tur:"son", b:"Birlik Yasası ile İngiltere'yle birleşip Büyük Britanya Krallığı'nı oluşturdu", ic_not_takvim:"GREGORYEN 12 Mayıs 1707 — kaynak günü 1 Mayıs 1707 eski üslup (CLAUDE.md Takvim; UMIT EK-julyen-oneri #24)" }
+    { kimlik:"m-026009", odak_yer:["Perth (İskoçya)"], t:"1707-05-12", tur:"son", b:"Birlik Yasası ile İngiltere'yle birleşip Büyük Britanya Krallığı'nı oluşturdu", ic_not_takvim:"GREGORYEN 12 Mayıs 1707 — kaynak günü 1 Mayıs 1707 eski üslup (CLAUDE.md Takvim; UMIT EK-julyen-oneri #24)", kaynak:"gün künyeden: Union with Scotland Act 1706, md. I (legislation.gov.uk): 1 Mayıs 1707 (Jülyen) = 12 Mayıs 1707 Gregoryen" }
   ]
 },
 { id:"irlanda", ad:"İrlanda (Gal Beylikleri ve Krallığı)", tur:"krallik", bolge:"bati-avrupa",
@@ -6928,7 +6928,7 @@ window.DEVLETLER = [
     { kimlik:"m-021845", odak_yer:["Dijon"], t:"1032-01-01", tur:"kurulus", b:"Burgonya Dükalığı, Fransa Krallığı'nın bir hâs toprağı olarak şekillendi" },
     { kimlik:"m-024028", odak_yer:["Dijon"], t:"1363-01-01", tur:"hukumdar", b:"Valois kolu (Cesur Philippe) dükalığı devraldı" },
     { kimlik:"m-024732", odak_yer:["Dijon"], t:"1477-01-05", tur:"savas", b:"Nancy Savaşı'nda Cesur Charles öldürüldü, veraset krizi başladı" },
-    { kimlik:"m-024774", odak_yer:["Arras"], t:"1482-03-27", ic_not_t:"İTALYA-P2 (13 Kasım 2026): metin düzeltildi — eski metin 27 Mart 1482 gününe Arras Antlaşması'nı bağlıyordu; 27 Mart Düşes Mary'nin ölüm günüdür (Blockmans, NCMH I ch.VIII s.~231 — künye ic_not'ta kayıtlı), antlaşma aynı yılın sonundadır (Britannica 1911 'Burgundy': «In the same year the treaty of Arras confirmed Louis XI. in possession of the duchy»; Britannica 'treaties of Arras' okunamadı/403 — antlaşma günü yazılmadı). t DEĞİŞMEDİ. BORÇ: asıl dükalık toprağı (Dijon) 1477'de Fransız işgaline geçti (künye ic_not NCMH VII ch.20 s.~455); künye t=1482 Hollanda tarafını izler — Dijon dilimi için 1477 kırılması ayrı künye ister (renkler.py tuz; bu işte açılmadı).", tur:"son", b:"Düşes Mary öldü (27 Mart 1482); miras Habsburg (Hollanda/Flandre) ve Fransa (asıl Burgonya) arasında paylaşıldı, aynı yıl Arras Antlaşması Fransa'nın dükalık topraklarındaki hâkimiyetini teyit etti" }
+    { kimlik:"m-024774", odak_yer:["Arras"], t:"1482-03-27", ic_not_t:"İTALYA-P2 (13 Kasım 2026): metin düzeltildi — eski metin 27 Mart 1482 gününe Arras Antlaşması'nı bağlıyordu; 27 Mart Düşes Mary'nin ölüm günüdür (Blockmans, NCMH I ch.VIII s.~231 — künye ic_not'ta kayıtlı), antlaşma aynı yılın sonundadır (Britannica 1911 'Burgundy': «In the same year the treaty of Arras confirmed Louis XI. in possession of the duchy»; Britannica 'treaties of Arras' okunamadı/403 — antlaşma günü yazılmadı). t DEĞİŞMEDİ. BORÇ: asıl dükalık toprağı (Dijon) 1477'de Fransız işgaline geçti (künye ic_not NCMH VII ch.20 s.~455); künye t=1482 Hollanda tarafını izler — Dijon dilimi için 1477 kırılması ayrı künye ister (renkler.py tuz; bu işte açılmadı).", tur:"son", b:"Düşes Mary öldü (27 Mart 1482); miras Habsburg (Hollanda/Flandre) ve Fransa (asıl Burgonya) arasında paylaşıldı, aynı yıl Arras Antlaşması Fransa'nın dükalık topraklarındaki hâkimiyetini teyit etti", kaynak:"gün künyeden: W. Blockmans, NCMH I, böl. VIII, s. ~231 (künye kaydındaki atıf): 27 Mart 1482" }
   ]
 },
 { id:"kastilya", ad:"Kastilya Tacı", tur:"krallik", bolge:"iberya",
@@ -6940,7 +6940,7 @@ window.DEVLETLER = [
     { kimlik:"m-023871", odak_yer:["Toledo"], t:"1340-10-30", tur:"savas", b:"Río Salado Savaşı'nda Merînî-Gırnata ittifakını yendi" },
     { kimlik:"m-024687", odak_yer:["Toledo"], t:"1469-10-19", tur:"birlesme", b:"İsabel, Aragon veliaht prensi Fernando ile evlendi" },
     { kimlik:"m-024751", odak_yer:["Toledo"], t:"1479-01-19", tur:"son", ic_not_ham_b:"Fernando Aragon tahtına çıkınca iki taç fiilen birleşti (bkz. [[aragon]], [[ispanya]])", b:"Fernando Aragon tahtına çıkınca iki taç fiilen birleşti", kaynak:"DBE (RAH), 'Juan II de Aragón y de Navarra': «Barcelona, 19.I.1479» — gün 14 Ekim 2026 Emre kararıyla düzeltildi (eski: 1479-01-20)" },
-    { kimlik:"m-021863", odak_yer:["Toledo"], t:"1035-01-01", tur:"kurulus", b:"III. Sancho'nun ölümüyle I. Fernando Kastilya kralı unvanını aldı" }
+    { kimlik:"m-021863", odak_yer:["Toledo"], t:"1035-01-01", tur:"kurulus", b:"III. Sancho'nun ölümüyle I. Fernando Kastilya kralı unvanını aldı", kaynak:"yıl künyeden: TDV «İspanya»: 1035 [yalnız yıl teyitli; gün teyitsiz]" }
   ]
 },
 { id:"aragon", ad:"Aragon Tacı", tur:"krallik", bolge:"iberya",
@@ -6951,7 +6951,7 @@ window.DEVLETLER = [
     { kimlik:"m-022704", odak_yer:["Barselona"], t:"1164-01-01", tur:"birlesme", b:"II. Alfonso, Aragon Krallığı ile Barselona Kontluğu'nu birleştirdi" },
     { kimlik:"m-023525", odak_yer:["Zaragoza"], t:"1282-01-01", tur:"toprak-kazanc", b:"Sicilya Akşamı sonrası Sicilya'yı ele geçirdi" },
     { kimlik:"m-024750", odak_yer:["Zaragoza"], t:"1479-01-19", tur:"son", b:"II. Fernando'nun Kastilya ile evliliği tacı fiilen birleştirdi", kaynak:"DBE (RAH), 'Juan II de Aragón y de Navarra': «Barcelona, 19.I.1479» — gün 14 Ekim 2026 Emre kararıyla düzeltildi (eski: 1479-01-20)" },
-    { kimlik:"m-021860", odak_yer:["Zaragoza"], t:"1035-01-01", tur:"kurulus", b:"III. Sancho'nun ölümüyle Aragon krallık olarak I. Ramiro'ya kaldı" }
+    { kimlik:"m-021860", odak_yer:["Zaragoza"], t:"1035-01-01", tur:"kurulus", b:"III. Sancho'nun ölümüyle Aragon krallık olarak I. Ramiro'ya kaldı", kaynak:"yıl künyeden: TDV «İspanya»: 1035 [yalnız yıl teyitli; gün teyitsiz]" }
   ]
 },
 { id:"navarra", ad:"Navarra Krallığı", tur:"krallik", bolge:"iberya",
@@ -7133,7 +7133,7 @@ window.DEVLETLER = [
   ozet:"Gonzaga hanedanının kurduğu, Rönesans sanatına (Mantegna) büyük destek veren küçük ama zengin dükalık; hanedanın soyu tükenince İspanya Veraset Savaşı sırasında Avusturya Habsburglarına geçti.",
   kaynak:"bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik kaynak",
   kronoloji:[
-    { kimlik:"m-023788", odak_yer:["Mantova"], t:"1328-01-01", tur:"kurulus", b:"Gonzaga ailesi Mantua'da iktidarı ele geçirdi" },
+    { kimlik:"m-023788", odak_yer:["Mantova"], t:"1328-01-01", tur:"kurulus", b:"Gonzaga ailesi Mantua'da iktidarı ele geçirdi", kaynak:"yıl künyeden: Treccani «Gonzaga»: 16 Ağustos 1328 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-024477", odak_yer:["Mantova"], t:"1433-01-01", tur:"hukumdar", b:"İmparator Sigismund, 120.000 florin karşılığında Gianfrancesco Gonzaga'ya Mantua markilik unvanını verdi; hanedanın ilk markisi oldu.", kaynak:"https://en.wikipedia.org/wiki/Duchy_of_Mantua ; https://www.britannica.com/print/article/238599 (Gonzaga dynasty)" },
     { kimlik:"m-025106", odak_yer:["Mantova"], t:"1530-04-08", tur:"hukumdar", b:"İmparator V. Karl, Gonzaga'ya dükalık unvanı verdi", ic_not:"ITALYA-1115: eski t 1530-01-01 (yalnız yıl). Gün: Treccani DBI «Federico II Gonzaga, duca di Mantova e marchese del Monferrato» (G. Benzoni, okundu): unvan 8 Nisan 1530'da katedral önünde törenle verildi (25 Mart 1530 imparatorun Mantova girişi). Tek kaynak", kaynak:"Treccani DBI «Federico II Gonzaga» (Benzoni 1995; okundu)" },
     { kimlik:"m-025132", odak_yer:["Mantova"], t:"1536-11-03", tur:"toprak-kazanc", b:"II. Federico Gonzaga, Paleolog hanedanının sönmesiyle Monferrato Markizliği'ni Mantua'ya kattı; Monferrato 1707'ye dek Gonzagalarda kaldı (Wikipedia 1531 yazar, Britannica 1536).", ic_not:"ITALYA-1115: eski t 1536-01-01 (yalnız yıl). Gün: Treccani DBI «Federico II Gonzaga» (okundu): Karl V hakem hükmü «formulata a Genova il 3 novembre» (yıl metinde yok; dava 1533-36, bağlam 1536; DBI «Luigi Gonzaga» arama özeti 1536 hükmünü doğrular); Federico 25 Kasım'da Casale'ye girdi. 1531 (Wikipedia) ile çelişki: 1536 seçildi. Tek tam-metin kaynak", kaynak:"Treccani DBI «Federico II Gonzaga» (Benzoni 1995; okundu) · https://www.britannica.com/print/article/238599 ; https://en.wikipedia.org/wiki/Duchy_of_Mantua" },
@@ -7246,7 +7246,7 @@ window.DEVLETLER = [
   kaynak:"bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik kaynak",
   ic_not:"P4-KUME2-1113 (D4d): 9 Bengal/Bihar yerleşiminin sur-hanedani dönemi 1538-01-01'den başlıyordu (künye f=1540-05-17'den ~2,4 yıl önce); TDV suriler hânedanı yalnız 1540'ta kurulmuş sayar (947/1540) → dönem künye f'ye kısaltıldı, 1538-01-01→1540-05-17 beyanlı __BOSLUK__ (Şîr Şah'ın Bengal'e hâkimiyeti 1538 TDV'de günlenmez; Vikipedi Gaur 6 Nisan 1538 verir, tek dayanak olamaz). Not: TDV suriler Şîr Şah unvanının 941/1535'te alındığını da yazar (künye f 1540 Bilgram günüdür; çelişki beyan, dokunulmadı). HAKEMLİ KURAL (KASA): iki bağımsız akademik kaynak çıkmadı → TDV günü + beyan; unvan tarihi üç ayrı: TDV suriler 941/1535, Britannica «Battle of Chausa» 26 Haziran 1539 (unvan Farid al-Din Şîr Şah), resmî taç giyme Kannauc 17 Mayıs 1540 (Vikipedi, tek dayanak olamaz); künye f=1540-05-17 hânedanın tesisidir (TDV 947/1540) ve unvan alma günüyle aynı soru değildir. Iranica okunamadı. TDV sir-sah (okundu): «944’te (1538) bütün Bengal’i egemenliği altına aldı», Kannevc «10 Muharrem 947’de (17 Mayıs 1540)». ÇAUSA GÜNÜ (TDV iç çelişkisi): TDV sir-sah «Çavsa’da mağlûp oldu (9 Safer 946 / 26 Haziran 1539)» ↔ TDV baburluler md. 27 Haziran 1539 (LAB/KASA okuması; bu oturumda baburluler'de savaş günü okunamadı); atlas kronoloji_hindistan.js 1539-06-26 yazar (TDV sir-sah ile uyumlu, Britannica 26 Haziran 1539 ile de aynı), DEĞİŞTİRİLMEDİ. Bengal 1538: sahip Şîr Şah olduğu TDV sir-sah'tan okunur (yıl, gün yok); künye f genişletme (1538) ikinci akademik kaynak bekliyor (KASA: beyanlı __BOSLUK__ kalır). TDV maskat/uman/baburluler maddeleri LAB tarafından insan gözüyle sayfada okundu (13 Kasım 2026).",
   kronoloji:[
-    { kimlik:"m-025166", odak_yer:["Kannauc","Delhi"], t:"1540-05-17", tur:"kurulus", b:"Kannauc (Bilgram) Savaşı'nda Hümâyun'u yenen Şîr Şah Sûr Delhi'ye hâkim oldu" },
+    { kimlik:"m-025166", odak_yer:["Kannauc","Delhi"], t:"1540-05-17", tur:"kurulus", b:"Kannauc (Bilgram) Savaşı'nda Hümâyun'u yenen Şîr Şah Sûr Delhi'ye hâkim oldu", kaynak:"gün künyeden: TDV «Şîr Şah»: 10 Muharrem 947 / 17 Mayıs 1540" },
     { kimlik:"m-025192", odak_yer:["Delhi"], t:"1545-05-22", tur:"hukumdar", b:"Şîr Şah Kalincar kuşatmasında öldü, yerine oğlu İslâm Şah geçti" },
     { kimlik:"m-025252", odak_yer:["Delhi"], t:"1555-07-23", tur:"toprak-kayip", b:"Hümâyun Delhi'yi geri aldı, hânedanın başkentteki hâkimiyeti bitti" },
     { kimlik:"m-025286", odak_yer:["Delhi"], t:"1564-01-01", tur:"son", b:"Bengal'deki son Sûrî hükümdarın düşmesiyle hânedan tarihe karıştı" }
@@ -7291,7 +7291,7 @@ window.DEVLETLER = [
   kaynak:"nizamsahiler",
   ic_not:"GUNEY-ASYA-DENETIM-1029 ÇELİŞKİ BEYANI: TDV «behmeniler» Nizamşâhîler 1490-1633 verir; künye t=1636 (Pûne/Raygad/Nâsik dönemleri 1636'da biter, Devagiri/Evrengâbâd 1633-06-28). 1633 = Devletâbâd'ın düşüşü ve Hüseyin Şah'ın esareti, 1636 = Şâhcihân-Âdilşâhî antlaşmasıyla devletin fiilî sonu; TDV esastır ⇒ asıl devlet bitişi 1633, 1633-1636 Şahcî Bhonsle himayesindeki kukla Nizamşâhî kalıntısıdır (künye 1636'da bırakıldı, dönemler korundu).",
   kronoloji:[
-    { kimlik:"m-024809", odak_yer:["Ahmednagar"], t:"1490-01-01", tur:"kurulus", b:"Melik Ahmed Nizamşah bağımsızlığını ilân etti" },
+    { kimlik:"m-024809", odak_yer:["Ahmednagar"], t:"1490-01-01", tur:"kurulus", b:"Melik Ahmed Nizamşah bağımsızlığını ilân etti", kaynak:"yıl künyeden: TDV «Behmenîler»: Nizamşâhîler 1490-1633 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-024830", odak_yer:["Ahmednagar"], t:"1495-01-01", tur:"kurulus", b:"Ahmednagar şehri kurulup başkent yapıldı" },
     { kimlik:"m-025296", odak_yer:["Vijayanagara"], t:"1565-01-05", tur:"savas", b:"Talikota'da Dekken ittifakının içinde Vijayanagara'ya karşı savaştı", kaynak:"TDV «Hüseyin Nizamşah» (islamansiklopedisi.org.tr/huseyin-nizamsah): «kalabalık Hindu kuvvetleri bozguna uğradı (5 Ocak 1565)»; Cambridge History of India III (Haig, ch. XVII) s.449: «January 5, 1565»; çelişki: Sewell 23 Ocak (UMIT TOP100-1103 73-vijayanagara.md, KASA 4 Kasım 2026)" },
     { kimlik:"m-025624", odak_yer:["Ahmednagar"], t:"1636-01-01", tur:"son", b:"Son sultan III. Murtaza Nizamşah Bâbürlülere teslim edildi, devlet ilhak olundu" }
@@ -7430,7 +7430,7 @@ window.DEVLETLER = [
         { kimlik:"m-024651", odak_yer:["Hotan"], t:"1465-01-01", tur:"isyan", b:"Mirza Ebû Bekir Dughlat Yunus Han'a isyan edip Yarkend ve Hotan'ı aldı", kaynak:"Wikipedia 'Yunus Khan' (ikincil); Kaşgar'ın alınışı 1465 ya da 1480 sonrası, çelişkili" },
         { kimlik:"m-024707", odak_yer:["Almalık"], t:"1472-01-01", tur:"hukumdar", b:"Yunus Han Moğolistan'ın tek hükümdarı oldu", kaynak:"Wikipedia 'Yunus Khan' (ikincil)" },
         { kimlik:"m-024923", odak_yer:["Almalık"], t:"1509-01-01", tur:"isyan", b:"Tarim havzasındaki Dughlatlar Moğolistan'dan ayrıldı", kaynak:"Wikipedia 'Yarkent Khanate' (ikincil)" },
-    { kimlik:"m-023927", odak_yer:["Almalık"], t:"1347-01-01", tur:"bolunme", b:"Tuğluk Timur, Çağatay ulusunun doğu kanadında han ilân edildi" },
+    { kimlik:"m-023927", odak_yer:["Almalık"], t:"1347-01-01", tur:"bolunme", b:"Tuğluk Timur, Çağatay ulusunun doğu kanadında han ilân edildi", kaynak:"yıl künyeden: Encyclopaedia Iranica «Central Asia v»: 747-48/1347 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-024451", odak_yer:["Almalık"], t:"1428-01-01", tur:"hukumdar", b:"Veys Han öldü.", kaynak:"TDV İslâm Ansiklopedisi, Çağatay Hanlığı maddesi, https://islamansiklopedisi.org.tr/cagatay-hanligi" },
     { kimlik:"m-024796", odak_yer:["Almalık"], t:"1487-01-01", tur:"hukumdar", b:"Yûnus Han öldü.", kaynak:"TDV İslâm Ansiklopedisi, Çağatay Hanlığı maddesi, https://islamansiklopedisi.org.tr/cagatay-hanligi" },
     { kimlik:"m-024961", odak_yer:["Yarkent"], t:"1514-01-01", tur:"bolunme", b:"Sultan Said Han batı ucunda Yarkent Hanlığı'nı kurdu", ic_not_b:"eski b: Sultan Said Han batı ucunda Yarkent Hanlığı'nı kurdu (bkz. [[yarkent-hanligi]])" },
@@ -7483,7 +7483,7 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-024802", odak_yer:["Bîdar"], t:"1489-01-01", tur:"kurulus", b:"Kāsım Berîd, Behmenî sultanı adına Bîdar'da fiilî iktidarı ele geçirdi" },
     { kimlik:"m-025294", odak_yer:["Vijayanagara"], t:"1565-01-05", tur:"savas", b:"Talikota'da Dekken ittifakının içinde Vijayanagara'ya karşı savaştı", kaynak:"TDV «Hüseyin Nizamşah» (islamansiklopedisi.org.tr/huseyin-nizamsah): «kalabalık Hindu kuvvetleri bozguna uğradı (5 Ocak 1565)»; Cambridge History of India III (Haig, ch. XVII) s.449: «January 5, 1565»; çelişki: Sewell 23 Ocak (UMIT TOP100-1103 73-vijayanagara.md, KASA 4 Kasım 2026)" },
-    { kimlik:"m-025537", odak_yer:["Bîdar"], t:"1619-01-01", tur:"son", b:"Bîcâpûr Âdilşâhîleri Bîdar'ı ilhak etti" }
+    { kimlik:"m-025537", odak_yer:["Bîdar"], t:"1619-01-01", tur:"son", b:"Bîcâpûr Âdilşâhîleri Bîdar'ı ilhak etti", kaynak:"yıl künyeden: TDV «Berîdşâhîler»: 1619 [yalnız yıl teyitli; gün teyitsiz]" }
   ,
     { kimlik:"m-024893", odak_yer:["Bîdar"], t:"1504-01-01", ic_not_t:"ÇELİŞKİ (tek kaynak): Britannica 'Amīr Barīd': 'upon his father's death in 1505'; atlas 1504. EI/Cambridge okunamadı. (KASA SALI kuyruğu L2-29; KASA PAZAR 4 Kasım 2026)", tur:"hukumdar", b:"Kurucu Kasım Barîd öldü; yerine oğlu Emîr Barîd I geçti", kaynak:"Cambridge History of India, vol. III (1928), Bahmanî ardılları bölümü (yerel kopya), archive.org düz metni (19.12.2026 okundu). Kaynağın verdiği: 1504 [yalnız yıl teyitli; gün teyitsiz]" }
   ]
@@ -7693,7 +7693,7 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-023538", odak_yer:["Angkor"], t:"1283-01-01", tur:"vassal", b:"Kral Jayavarman VIII, Kubilay Han'ın baskısı karşısında savaşmak yerine haraç ödemeyi kabul etti; Angkor bir Moğol istilasından bu şekilde kurtuldu", ic_not_b:"eski b: Kral Jayavarman VIII, Kubilay Han'ın baskısı karşısında savaşmak yerine haraç ödemeyi kabul etti; Angkor bir Moğol istilasından bu şekilde kurtuldu (standart akademik kaynak: Cœdès, 'The Indianized States of Southeast Asia')" },
     { kimlik:"m-023616", odak_yer:["Angkor"], t:"1296-01-01", tur:"hukumdar", b:"Çinli elçi Zhou Daguan'ın Angkor'u anlattığı ziyaret gerçekleşti" },
-    { kimlik:"m-024471", odak_yer:["Ayutthaya","Angkor"], t:"1431-01-01", tur:"son", b:"Ayutthaya kuşatmasının ardından Angkor terk edildi, merkez güneye taşındı" }
+    { kimlik:"m-024471", odak_yer:["Ayutthaya","Angkor"], t:"1431-01-01", tur:"son", b:"Ayutthaya kuşatmasının ardından Angkor terk edildi, merkez güneye taşındı", kaynak:"yıl künyeden: G. Coedès, The Indianized States of Southeast Asia (1968), böl. XIV: 1431 [yalnız yıl teyitli; gün teyitsiz]" }
   ,
     { kimlik:"m-022806", odak_yer:["Angkor"], t:"1181-01-01", tur:"hukumdar", b:"Jayavarman VII tahta çıktı (1181-1215); Angkor Thom, Bayon ve Ta Prohm tapınaklarını inşa ettirip imparatorluğu Budist bir krallığa dönüştürdü, Çamlıları geri püskürttü", kaynak:"bulunamadı (TDV) — standart akademik kaynak, çevrimiçi ikincil kaynaklarla ('Jayavarman VII') doğrulandı. 🔴 NOT: künyenin f: alanı 1281, bu olay 1181 — 100 yıl ÖNCE. Muhtemelen künyenin f:'si (bu bölgedeki birçok künyede görülen desen) gerçek kuruluş değil 'atlas ufku' (1281 = atlasın başlangıç yılı) — künye sahibine bildiriliyor.; 19.12.2026: açık erişimli kaynaklarda arandı, bulunamadı" },
     { kimlik:"m-020876", odak_yer:["Angkor"], t:"0802-01-01", tur:"kurulus", b:"II. Jayavarman Kulen dağında kutsanıp Kmer krallığını Cava'dan bağımsız ilan etti", kaynak:"Coedès 1968 · Chandler 2008" }
@@ -7707,7 +7707,7 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-024702", odak_yer:["Vijaya"], t:"1471-03-01", tur:"toprak-kayip", b:"Lê hükümdarı Thánh Tông başkent Vijaya'yı aldı, krallık güneye sıkıştı" },
     { kimlik:"m-025951", odak_yer:["Vijaya"], t:"1697-01-01", tur:"toprak-kayip", b:"Nguyễn beyleri Panduranga'yı tâbi bir beyliğe indirdi" },
-    { kimlik:"m-027281", odak_yer:["Vijaya"], t:"1832-01-01", tur:"son", b:"Minh Mạng kalan Cham beyliğini ilhak etti" }
+    { kimlik:"m-027281", odak_yer:["Vijaya"], t:"1832-01-01", tur:"son", b:"Minh Mạng kalan Cham beyliğini ilhak etti", kaynak:"yıl künyeden: TDV «Çamlar»: Panduranga'nın ele geçirilişi 1832 [yalnız yıl teyitli; gün teyitsiz]" }
   ,
     { kimlik:"m-024703", odak_yer:["Vijaya"], t:"1471-03-22", ic_not_t:"[gün teyitsiz] Cambridge World History of Genocide c.20 (Dutton) s.523-546: kuşatma 18 Mart 1471'de başladı; düşüş günü yok. (KASA SALI kuyruğu L2-18; KASA PAZAR 4 Kasım 2026)", tur:"toprak-kayip", b:"Başkent Vijaya, Vietnam İmparatoru Lê Thánh Tông'un ordularınca alındı; şehir tamamen yıkılıp on binlerce Cham öldürüldü — Champa'nın fiilî çöküşü sayılır", kaynak:"bulunamadı (TDV) — standart akademik kaynak, GÜN hassasiyeti çevrimiçi ikincil kaynaklarla ('Vijaya (Champa)') doğrulandı.; 19.12.2026: açık erişimli kaynaklarda arandı, bulunamadı" },
     { kimlik:"m-025577", odak_yer:["Vijaya"], t:"1627-01-01", tur:"hukumdar", b:"Po Rome tahta çıktı (1627-1651), küçülmüş Champa'nın son güçlü döneminde hüküm sürdü", kaynak:"bulunamadı (TDV) — standart akademik kaynak, çevrimiçi ikincil kaynaklarla ('Po Rome') doğrulandı.; 19.12.2026: açık erişimli kaynaklarda arandı, bulunamadı" },
@@ -8104,7 +8104,7 @@ window.DEVLETLER = [
   ozet:"Altın Orda'nın dağılmasından sonra Tura, Tobul ve İşim nehirleri arasında kurulan Şeybânî hanlığı; başşehrin Sibir (İsker) şehrine taşınmasıyla bu adı aldı. Tayboğa ve Şeybânî hânedanları arasındaki çekişme 1563'te Küçüm Han'ın tahtı ele geçirmesiyle sonuçlandı. Stroganovlar'ın 1581'de gönderdiği Yermak önderliğindeki Kazak birliği hanlığın sonunu getiren süreci başlattı; Rusya'nın Sibirya'ya açılan kapısı burasıydı. ⚠️ VERİ DEVLET (7 Ağustos 2026) BİRLEŞTİRDİ: aynı devleti temsil eden mükerrer kayıt `sibir` (f:1420-01-01, t:1598-01-01, harita:'siz, renk YOK, veride 0 kullanım) kaldırıldı — bu kayıt zaten `harita:`/`kaynak:` ile bağlıydı ve TDV'nin verdiği \"1593-1604\" tamamlanma aralığıyla tutarlı, o yüzden bu kayıt tutuldu.",
   kaynak:"sibir-hanligi",
   kronoloji:[
-    { kimlik:"m-024462", odak_yer:["Abalak"], t:"1430-01-01", tur:"kurulus", b:"Şeybânî Hacı Muhammed'in oğlu Mahmutek döneminde hanlık şekillendi" },
+    { kimlik:"m-024462", odak_yer:["Abalak"], t:"1430-01-01", tur:"kurulus", b:"Şeybânî Hacı Muhammed'in oğlu Mahmutek döneminde hanlık şekillendi", kaynak:"yıl künyeden: TDV «Sibir Hanlığı»: Mahmutek 1430'dan itibaren [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-025282", odak_yer:["Abalak"], t:"1563-01-01", tur:"hukumdar", b:"Şeybânî Küçüm Han Tayboğa soyunu yenip tahtı ele geçirdi" },
     { kimlik:"m-025387", odak_yer:["Abalak"], t:"1581-01-01", tur:"savas", b:"Stroganovlar'ın gönderdiği Yermak'ın Kazak birliği Küçüm Han üzerine yürüdü" },
     { kimlik:"m-025440", odak_yer:["Abalak"], t:"1598-08-20", tur:"son", b:"Küçüm Han'ın son yenilgisi — hanlık sona erdi, Batı Sibirya Rusya'ya geçti", kaynak:"TDV İslâm Ansiklopedisi, Küçüm Han maddesi, https://islamansiklopedisi.org.tr/kucum-han («20 Ağustos 1598» son yenilgi)" }
@@ -8268,7 +8268,7 @@ window.DEVLETLER = [
     { kimlik:"m-024706", odak_yer:["Thaton"], t:"1472-01-01", tur:"hukumdar", b:"Dhammazedi tahta çıktı (1472-92); Peygu bu dönemde Güneydoğu Asya'nın önemli bir Theravada Budist ilim/ticaret merkezi olup krallığın altın çağını yaşadı", ic_not_b:"eski b: Dhammazedi tahta çıktı (1472-92); Peygu bu dönemde Güneydoğu Asya'nın önemli bir Theravada Budist ilim/ticaret merkezi olup krallığın altın çağını yaşadı (Britannica, Maung Htin Aung)" },
     { kimlik:"m-025158", odak_yer:["Toungoo"], t:"1539-01-01", tur:"isgal", b:"Toungoo Hanedanı (Tabinshwehti) Mon Krallığı'nı ilhak etti; Peygu 1599'a (ve 1613-1634 arası tekrar) birleşik Toungoo krallığının başkenti oldu", ic_not_b:"eski b: Toungoo Hanedanı (Tabinshwehti) Mon Krallığı'nı ilhak etti; Peygu 1599'a (ve 1613-1634 arası tekrar) birleşik Toungoo krallığının başkenti oldu — bkz. yukarıdaki YAPISAL ÇELİŞKİ notu (Britannica 'Pegu')" },
     { kimlik:"m-026182", odak_yer:["Toungoo"], t:"1740-01-01", tur:"isyan", b:"Ava/Toungoo yönetimine karşı Mon isyanı Peygu'yu yeniden bağımsız, kısa ömürlü bir krallığın başkenti yaptı; bu 'restore edilmiş' Hanthawaddy 1757'de Alaungpaya'ca ortadan kaldırıldı", ic_not_b:"eski b: Ava/Toungoo yönetimine karşı Mon isyanı Peygu'yu yeniden bağımsız, kısa ömürlü bir krallığın başkenti yaptı; bu 'restore edilmiş' Hanthawaddy 1757'de Alaungpaya'ca ortadan kaldırıldı (Britannica 'Pegu'/'The unification of Myanmar')" },
-    { kimlik:"m-026273", odak_yer:["Thaton"], t:"1757-05-06", tur:"son", b:"Alaungpaya'nın Konbaung ordusu Peygu'yu alıp krallığa son verdi" }
+    { kimlik:"m-026273", odak_yer:["Thaton"], t:"1757-05-06", tur:"son", b:"Alaungpaya'nın Konbaung ordusu Peygu'yu alıp krallığa son verdi", kaynak:"yıl künyeden: Historical Dictionary of Burma (Myanmar) «Pegu»: 1757 [yalnız yıl teyitli; gün teyitsiz]" }
   ]
 },
 { id:"kakatiya", ad:"Kakatiya Hanedanı (Warangal)", tur:"hanedanlik", bolge:"guney-asya",
@@ -11294,7 +11294,7 @@ window.DEVLETLER = [
   ozet:"Sanhâce Berberîleri'nin Abdullah b. Yâsîn'in ribâtından doğan, Mağrib'i ve Endülüs'ü Mâlikî çizgide birleştiren hânedanı; Muvahhidler Merakeş'i alınca sona erdi. (kaynak: TDV, madde: murabitlar)",
   kaynak:"TDV: murabitlar (MURÂBITLAR, İsmail Yiğit)",
   kronoloji:[
-    { kimlik:"m-021983", odak_yer:["Merakeş"], t:"1056-01-01", tur:"kurulus", b:"Murâbıtlar Ağmât'ı Zenâte'den alıp geçici başşehir yaptı; devlet kuruldu" },
+    { kimlik:"m-021983", odak_yer:["Merakeş"], t:"1056-01-01", tur:"kurulus", b:"Murâbıtlar Ağmât'ı Zenâte'den alıp geçici başşehir yaptı; devlet kuruldu", kaynak:"yıl künyeden: TDV «Murâbıtlar»: 448/1056 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-022018", odak_yer:["Merakeş"], t:"1061-01-26", tur:"hukumdar", b:"Fas bölgesinin yönetimi Yûsuf b. Tâşfîn'e bırakıldı (453, 1061).", kaynak:"https://islamansiklopedisi.org.tr/murabitlar" },
     { kimlik:"m-022028", odak_yer:["Merakeş"], t:"1062-01-15", tur:"kurulus", b:"Ebû Bekir b. Ömer Merakeş şehrinin inşasına başladı (454, 1062).", kaynak:"https://islamansiklopedisi.org.tr/murabitlar" },
     { kimlik:"m-022133", odak_yer:["Merakeş"], t:"1076-08-05", tur:"toprak-kazanc", b:"Murâbıtlar Gāne devletinin başşehrini ele geçirdi (469, 1076-77).", kaynak:"https://islamansiklopedisi.org.tr/murabitlar" },
@@ -11306,7 +11306,7 @@ window.DEVLETLER = [
     { kimlik:"m-022565", odak_yer:["Merakeş"], t:"1143-01-01", tur:"hukumdar", b:"Ali b. Yûsuf öldü; oğlu Tâşfîn tahta geçti (537, 1143).", kaynak:"https://islamansiklopedisi.org.tr/murabitlar" },
     { kimlik:"m-022570", odak_yer:["Merakeş"], t:"1144-01-01", tur:"savas", b:"Muvahhidler Murâbıtlar'ı yendi (538, 1144).", kaynak:"https://islamansiklopedisi.org.tr/murabitlar" },
     { kimlik:"m-022576", odak_yer:["Merakeş"], t:"1145-03-01", tur:"hukumdar", b:"Tâşfîn b. Ali öldü (Ramazan 539, Mart 1145).", kaynak:"https://islamansiklopedisi.org.tr/murabitlar" },
-    { kimlik:"m-022588", odak_yer:["Merakeş"], t:"1147-03-23", tur:"son", b:"Muvahhidler Merakeş'i alıp İshak b. Ali ile İbrâhim b. Tâşfîn'i öldürdü; Murâbıt devleti sona erdi" }
+    { kimlik:"m-022588", odak_yer:["Merakeş"], t:"1147-03-23", tur:"son", b:"Muvahhidler Merakeş'i alıp İshak b. Ali ile İbrâhim b. Tâşfîn'i öldürdü; Murâbıt devleti sona erdi", kaynak:"gün künyeden: TDV «Murâbıtlar»: 18 Şevval 541 / 23 Mart 1147" }
   ]
 },
 { id:"muvahhidler", ad:"Muvahhidler Devleti", tur:"devlet", bolge:"kuzey-afrika",
@@ -11359,7 +11359,7 @@ window.DEVLETLER = [
   ozet:"Zîrî soyundan Hammâd b. Bulukkîn'in Mağrib-i Evsat'ta kurduğu hânedan; merkezini Kal‘a'dan Bicâye'ye taşıdı, Muvahhid Abdülmü'min el-Kûmî'nin seferiyle sona erdi. (kaynak: TDV, madde: hammadiler)",
   kaynak:"TDV: hammadiler (HAMMÂDÎLER)",
   kronoloji:[
-    { kimlik:"m-021756", odak_yer:["Bicâye"], t:"1015-01-01", tur:"kurulus", b:"Hammâd b. Bulukkîn, Zîrîler'den ayrılıp Kal‘atü Benî Hammâd merkezli bağımsız devletini kurdu" },
+    { kimlik:"m-021756", odak_yer:["Bicâye"], t:"1015-01-01", tur:"kurulus", b:"Hammâd b. Bulukkîn, Zîrîler'den ayrılıp Kal‘atü Benî Hammâd merkezli bağımsız devletini kurdu", kaynak:"yıl künyeden: TDV «Zîrîler»: 405/1015 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-021826", odak_yer:["Bicâye"], t:"1028-01-01", tur:"hukumdar", b:"Hammâd b. Bulukkîn öldü; yerine oğlu Kāid geçti.", kaynak:"https://islamansiklopedisi.org.tr/hammadiler" },
     { kimlik:"m-021977", odak_yer:["Bicâye"], t:"1054-04-12", tur:"hukumdar", b:"Muhsin b. Kāid dokuz aylık saltanatın ardından öldürüldü (446, 1054).", kaynak:"https://islamansiklopedisi.org.tr/hammadiler" },
     { kimlik:"m-022029", odak_yer:["Bicâye"], t:"1062-01-15", tur:"toprak-kazanc", b:"Bulukkîn b. Muhammed Fas'ı ele geçirdi (454, 1062).", kaynak:"https://islamansiklopedisi.org.tr/hammadiler" },
@@ -11383,7 +11383,7 @@ window.DEVLETLER = [
     { kimlik:"m-021614", odak_yer:["Sicilmâse"], t:"0985-01-01", tur:"savas", b:"Mansûr b. Bulukkîn'in Fas ve Sicilmâse'ye gönderdiği ordu başarısız oldu (374, 985).", kaynak:"https://islamansiklopedisi.org.tr/ziriler" },
     { kimlik:"m-021681", odak_yer:["Sicilmâse"], t:"1000-01-01", tur:"toprak-kazanc", b:"Vânüdîn Sicilmâse'yi geri aldı (390, 1000).", kaynak:"https://islamansiklopedisi.org.tr/magrave" },
     { kimlik:"m-021767", odak_yer:["Sicilmâse"], t:"1016-06-10", tur:"siyaset", b:"Vânüdîn bağımsızlığını ilan edip Melviye ve Sufrûy'a yayıldı; Sicilmâse en güçlü Mağrâve emirliği oldu (407, 1016).", kaynak:"https://islamansiklopedisi.org.tr/magrave" },
-    { kimlik:"m-021965", odak_yer:["Sicilmâse"], t:"1053-01-01", tur:"son", b:"Murâbıtlar Sicilmâse'yi ele geçirdi" }
+    { kimlik:"m-021965", odak_yer:["Sicilmâse"], t:"1053-01-01", tur:"son", b:"Murâbıtlar Sicilmâse'yi ele geçirdi", kaynak:"yıl künyeden: TDV «Sicilmâse»: 445/1053 [yalnız yıl teyitli; gün teyitsiz]" }
   ]
 },
 { id:"gane", ad:"Gāne (Gana) Devleti", tur:"devlet", bolge:"bati-afrika",
@@ -11395,7 +11395,7 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-021968", odak_yer:["Kumbî Sâlih"], t:"1054-01-01", tur:"toprak-kayip", b:"Murâbıtlar Sanhâce Emirliği'nin eski başşehri Evdeguşt'u (Avdagost) aldı" },
     { kimlik:"m-022059", odak_yer:["Kumbî Sâlih"], t:"1068-01-01", tur:"siyaset", b:"Endülüslü coğrafyacı el-Bekrî, Gāne krallığını ve hükümdarı Tunka Manin'i anlatan Kitâbü'l-Mesâlik ve'l-Memâlik'i yazdı (460 hicrî ile 1067/68; gün bilinmiyor).", kaynak:"TDV İslâm Ansiklopedisi, Gāne https://islamansiklopedisi.org.tr/gane ; Tunka Manin, el-Bekrî atfı https://en.wikipedia.org/wiki/Tunka_Manin" },
-    { kimlik:"m-022126", odak_yer:["Kumbî Sâlih"], t:"1076-01-01", tur:"son", b:"Murâbıtlar başşehir Gāne'yi ele geçirdi; Batı Sudan'ın ilk büyük devleti çöktü" }
+    { kimlik:"m-022126", odak_yer:["Kumbî Sâlih"], t:"1076-01-01", tur:"son", b:"Murâbıtlar başşehir Gāne'yi ele geçirdi; Batı Sudan'ın ilk büyük devleti çöktü", kaynak:"yıl künyeden: TDV «Gāne» ve «Mali»: 1076 [yalnız yıl teyitli; gün teyitsiz]" }
   ]
 },
 { id:"susu-kralligi", ad:"Susu (Sosso) Krallığı", tur:"krallik", bolge:"bati-afrika",
@@ -11405,9 +11405,9 @@ window.DEVLETLER = [
   ozet:"Gāne'ye vergi ödeyen Susu hâkimlerinin Gāne'nin düşüşüyle bağımsızlaşarak kurduğu, XIII. yüzyıl başında Gāne başşehrini de alan krallık; Suncata Keita'nın Kirina zaferiyle yerini Mali'ye bıraktı. (kaynak: TDV, madde: gane · mali)",
   kaynak:"TDV: gane (GĀNE) + TDV: mali (MALİ)",
   kronoloji:[
-    { kimlik:"m-022122", odak_yer:["Kumbî Sâlih"], t:"1076-01-01", tur:"kurulus", b:"Gāne'nin düşmesi üzerine Susu hâkimleri bağımsızlıklarını ilân etti" },
+    { kimlik:"m-022122", odak_yer:["Kumbî Sâlih"], t:"1076-01-01", tur:"kurulus", b:"Gāne'nin düşmesi üzerine Susu hâkimleri bağımsızlıklarını ilân etti", kaynak:"yıl künyeden: TDV «Gāne»: 1076 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-022966", odak_yer:["Valata","Cenne"], t:"1203-01-01", tur:"toprak-kazanc", b:"Susu (Kaniaga) hükümdarı Sumanguru, Gāne İmparatorluğu'nun başkenti Kumbi'yi yaklaşık bu tarihte ele geçirdi; Soninke ve Kuzey Afrikalı tüccarlar Cenne ve Valata'ya göçtü (yıl yaklaşık).", kaynak:"https://www.britannica.com/biography/Sumanguru" },
-    { kimlik:"m-023176", odak_yer:["Kirina (Mali)"], t:"1235-01-01", tur:"son", b:"Kirina Savaşı'nda Suncata Keita, Susu Kralı Sumaoro Kante'yi yendi" },
+    { kimlik:"m-023176", odak_yer:["Kirina (Mali)"], t:"1235-01-01", tur:"son", b:"Kirina Savaşı'nda Suncata Keita, Susu Kralı Sumaoro Kante'yi yendi", kaynak:"yıl künyeden: TDV «Mali»: Kirina Savaşı 1235 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-023177", odak_yer:["Kirina (Mali)"], t:"1235-01-01", tur:"toprak-kayip", b:"Kirina zaferinin ardından Sundiata Keita Susu başkentini yıktı; Kaniaga bölgesinin tamamı Mali İmparatorluğu'na katıldı (yıl yaklaşık).", kaynak:"https://www.britannica.com/biography/Sumanguru ; Shillington, History of Africa (2012), s. 93, 101" }
   ]
 },
@@ -11432,7 +11432,7 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-021720", odak_yer:["Gao"], t:"1009-01-01", tur:"hukumdar", b:"Zâ hânedanının on beşinci hükümdarı Kosoy müslüman olup idare merkezini Kukia'dan Gao'ya taşıdı", gun:"400 (1009-10) — TDV yıl verir", kaynak:"TDV: gao — «Zâ hânedanının on beşinci hükümdarı Kosoy’un müslüman olduktan sonra idare merkezini Kukia’dan Gao’ya taşıması (400/1009-10)»" },
     { kimlik:"m-022060", odak_yer:["Gao"], t:"1068-01-01", tur:"siyaset", b:"Endülüslü coğrafyacı el-Bekrî, Kitâbü'l-Mesâlik adlı eserinde (1068) Kavkav'ı (Gao) iki şehirden oluşan, hükümdarı Müslüman olan ama halkı henüz Müslüman olmayan bir krallık olarak anlattı.", kaynak:"el-Bekrî, Kitâb el-Mesâlik (1068); Insoll ve ark., 'Discovery of the earliest royal palace in Gao and its implications for the history of West Africa', ResearchGate; https://www.africanhistoryextra.com/p/a-complete-history-of-the-old-city" },
-    { kimlik:"m-023769", odak_yer:["Gao"], t:"1324-01-01", tur:"son", b:"Songay Sultanı Asibay, Mali Sultanı Mense Mûsâ'ya biat etti" }
+    { kimlik:"m-023769", odak_yer:["Gao"], t:"1324-01-01", tur:"son", b:"Songay Sultanı Asibay, Mali Sultanı Mense Mûsâ'ya biat etti", kaynak:"yıl künyeden: TDV «Gao»: 1324 [yalnız yıl teyitli; gün teyitsiz]" }
   ]
 },
 { id:"zagve", ad:"Zague (Zagwe) Hânedanı — Etiyopya", tur:"hanedanlik", bolge:"dogu-afrika",
@@ -11442,11 +11442,11 @@ window.DEVLETLER = [
   ozet:"1137-1270 arasında Etiyopya Krallığı'nı yöneten hıristiyan hânedan; Lalibela kaya kiliseleri bu dönemin eseridir. 1270'te Süleymanî hânedan iktidarı devraldı (bkz. `habesistan`). (kaynak: TDV, madde: etiyopya)",
   kaynak:"TDV: etiyopya (ETİYOPYA); yardımcı: UNESCO Dünya Mirası 'Rock-Hewn Churches, Lalibela' (whc.unesco.org/en/list/18)",
   kronoloji:[
-    { kimlik:"m-022517", odak_yer:["Lalibela"], t:"1137-01-01", tur:"kurulus", b:"Zague hânedanı Etiyopya Krallığı'nın yönetimini ele geçirdi" },
+    { kimlik:"m-022517", odak_yer:["Lalibela"], t:"1137-01-01", tur:"kurulus", b:"Zague hânedanı Etiyopya Krallığı'nın yönetimini ele geçirdi", kaynak:"yıl künyeden: TDV «Etiyopya»: 1137 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-022803", odak_yer:["Lalibela"], t:"1181-01-01", tur:"hukumdar", b:"Lalibela tahta çıkar (yaklaşık; hüküm c. 1181-c. 1221) ve Roha'da kayaya oyulmuş kiliselerin yapımı bu dönemde gerçekleşir.", kaynak:"https://www.ebsco.com/research-starters/religion-and-philosophy/lalibela-founds-christian-capital-ethiopia" },
     { kimlik:"m-023092", odak_yer:["Lalibela"], t:"1221-01-01", tur:"hukumdar", b:"Lalibela'nın yeğeni Na'akuto La'ab tahta çıkar (yaklaşık; c. 1221-1260, kaynaklarda 1250'ye dek de gösterilir).", kaynak:"https://www.ebsco.com/research-starters/religion-and-philosophy/lalibela-founds-christian-capital-ethiopia" },
     { kimlik:"m-023319", odak_yer:["Lalibela"], t:"1260-01-01", tur:"hukumdar", b:"Lalibela'nın oğlu Yitbarek tahta çıkar (yaklaşık; 1260-1268, bazı kaynaklara göre 1270'e dek); Taddesse Tamrat son Zague hükümdarının bu kral olduğunu düşünür.", kaynak:"https://www.ebsco.com/research-starters/religion-and-philosophy/lalibela-founds-christian-capital-ethiopia ; https://en.wikipedia.org/wiki/Zagwe_dynasty" },
-    { kimlik:"m-023388", odak_yer:["Lalibela"], t:"1270-01-01", tur:"son", b:"Yönetim Şüve'de hüküm süren Süleymanî hânedana geçti" }
+    { kimlik:"m-023388", odak_yer:["Lalibela"], t:"1270-01-01", tur:"son", b:"Yönetim Şüve'de hüküm süren Süleymanî hânedana geçti", kaynak:"yıl künyeden: TDV «Etiyopya»: 1270 [yalnız yıl teyitli; gün teyitsiz]" }
   ]
 },
 { id:"suve-emirligi", ad:"Şüve (Shoa) Mahzûmî Emirliği", tur:"beylik", bolge:"dogu-afrika",
@@ -11456,10 +11456,10 @@ window.DEVLETLER = [
   ozet:"Emevî baskısından kaçan Mahzûmîler'in Harar'ın kuzeybatısında kurduğu, TDV'nin 'Afrika'daki ilk müslüman devlet' dediği emirlik; XIII. yüzyıldaki iç karışıklıklarla zayıflayıp Evfât'a katıldı (bkz. `evfat`). (kaynak: TDV, madde: etiyopya · evfat)",
   kaynak:"TDV: etiyopya (ETİYOPYA) + TDV: evfat (EVFÂT)",
   kronoloji:[
-    { kimlik:"m-021135", odak_yer:["Harar"], t:"0896-01-01", tur:"kurulus", b:"Mahzûmîler Harar'ın kuzeybatısında Şüve Emirliği'ni kurdu" },
+    { kimlik:"m-021135", odak_yer:["Harar"], t:"0896-01-01", tur:"kurulus", b:"Mahzûmîler Harar'ın kuzeybatısında Şüve Emirliği'ni kurdu", kaynak:"yıl künyeden: TDV «Etiyopya»: 896 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-023390", odak_yer:["Ankober","Debre Berhan"], t:"1271-01-01", tur:"ittifak", b:"Şevâ (Şüve) sultanı Dilmârrah, Vâlî Asma'yı evlilik yoluyla yatıştırmaya çalıştı (gün kaynakta yok).", kaynak:"Labadie, Le Dikr at-tawarih; Kelly (ed.), A Companion to Medieval Ethiopia and Eritrea (Brill), s. 94, 99 (aktaran: africanhistoryextra.com 'A Muslim Kingdom in the Ethiopian Highlands')" },
     { kimlik:"m-023424", odak_yer:["Ankober","Debre Berhan"], t:"1277-01-01", tur:"toprak-kayip", b:"Vâlî Asma'nın orduları Şevâ'ya saldırıp Mahzûmî hükümdarlarını tahttan indirdi (gün kaynakta yok; TDV'de Evfât'ın kuruluşu 1285 verilir, aradaki fark bırakıldı).", kaynak:"Kelly (ed.), A Companion to Medieval Ethiopia and Eritrea (Brill), s. 94, 99 (aktaran: africanhistoryextra.com); karşılaştır: TDV İslâm Ansiklopedisi, Evfât" },
-    { kimlik:"m-023553", odak_yer:["Ankober","Zeyla"], t:"1285-01-01", tur:"son", b:"Ömer Veleşma'ın oğlu Ali, Şüve'yi topraklarına katarak Evfât Emirliği'ni kurdu" }
+    { kimlik:"m-023553", odak_yer:["Ankober","Zeyla"], t:"1285-01-01", tur:"son", b:"Ömer Veleşma'ın oğlu Ali, Şüve'yi topraklarına katarak Evfât Emirliği'ni kurdu", kaynak:"yıl künyeden: TDV «Evfât»: 684/1285 [yalnız yıl teyitli; gün teyitsiz]" }
   ]
 },
 { id:"mapungubwe", ad:"Mapungubwe Krallığı", tur:"krallik", bolge:"guney-afrika",
@@ -13567,7 +13567,7 @@ window.DEVLETLER = [
   ozet:"I. Abdurrahman'ın 756'da Kurtuba'da kurduğu, 929'da III. Abdurrahman'ın halifelik unvanı almasıyla hilâfete dönüşen Endülüs devleti; 1009'dan itibaren iç savaşa (fitne) düştü ve 1031'de Kurtuba halkının hilâfeti ilgasıyla sona erdi.",
   kaynak:"TDV İslâm Ansiklopedisi — 'ENDÜLÜS' — https://islamansiklopedisi.org.tr/endulus ; 'ABDURRAHMAN I' — https://islamansiklopedisi.org.tr/abdurrahman-i ; 'ABDURRAHMAN III' — https://islamansiklopedisi.org.tr/abdurrahman-iii",
   kronoloji:[
-    { kimlik:"m-020795", odak_yer:["Kurtuba"], t:"0756-05-15", tur:"kurulus", b:"I. Abdurrahman Musâre'de Yûsuf el-Fihrî'yi yendi, Kurtuba'ya girdi: Endülüs Emevî emirliği kuruldu" },
+    { kimlik:"m-020795", odak_yer:["Kurtuba"], t:"0756-05-15", tur:"kurulus", b:"I. Abdurrahman Musâre'de Yûsuf el-Fihrî'yi yendi, Kurtuba'ya girdi: Endülüs Emevî emirliği kuruldu", kaynak:"gün künyeden: TDV «Abdurrahman I»: Musâre Savaşı 15 Mayıs 756" },
     { kimlik:"m-021227", odak_yer:["Kurtuba"], t:"0912-10-16", tur:"hukumdar", b:"III. Abdurrahman, dedesi Emir Abdullah'ın yerine emir oldu ve dağılmakta olan merkezî otoriteyi yeniden kurmaya girişti.", kaynak:"https://islamansiklopedisi.org.tr/abdurrahman-iii" },
     { kimlik:"m-021317", odak_yer:["Kurtuba"], t:"0928-01-17", tur:"isyan", b:"Son direniş merkezi Hafs'ın teslimiyle İbn Hafsûn isyanı tümüyle bastırıldı.", kaynak:"https://islamansiklopedisi.org.tr/abdurrahman-iii" },
     { kimlik:"m-021323", odak_yer:["Kurtuba"], t:"0929-01-01", tur:"hukumdar", b:"III. Abdurrahman 'halife' ve 'emîrü'l-mü'minîn' unvanını aldı: Kurtuba Hilâfeti" },
@@ -13580,7 +13580,7 @@ window.DEVLETLER = [
     { kimlik:"m-021728", odak_yer:["Kurtuba"], t:"1009-11-08", tur:"hukumdar", b:"Süleyman el-Müstaîn halife oldu; kısa sürede tahtın el değiştirmeleri başladı.", kaynak:"https://islamansiklopedisi.org.tr/hisam-ii" },
     { kimlik:"m-021737", odak_yer:["Kurtuba"], t:"1010-07-23", tur:"hukumdar", b:"Mehdî'nin öldürülmesinin ardından II. Hişâm yeniden tahta çıkarıldı.", kaynak:"https://islamansiklopedisi.org.tr/hisam-ii" },
     { kimlik:"m-021747", odak_yer:["Kurtuba"], t:"1013-01-01", tur:"isgal", b:"Süleyman el-Müstaîn ve taraftarları Kurtuba'ya girip II. Hişâm'ı yeniden tahttan indirdi; şehirde en az altmış âlim öldürüldü (403/1013; kaynak yılı verir, gün yok).", kaynak:"https://islamansiklopedisi.org.tr/hisam-ii" },
-    { kimlik:"m-021843", odak_yer:["Kurtuba"], t:"1031-01-01", tur:"son", b:"Kurtuba ileri gelenleri hilâfeti ilga etti, Emevî sülâlesi sürgün edildi" }
+    { kimlik:"m-021843", odak_yer:["Kurtuba"], t:"1031-01-01", tur:"son", b:"Kurtuba ileri gelenleri hilâfeti ilga etti, Emevî sülâlesi sürgün edildi", kaynak:"yıl künyeden: TDV «Endülüs»: Endülüs Emevîleri 756-1031 [yalnız yıl teyitli; gün teyitsiz]" }
   ]
 },
 { id:"endulus-tavaif", ad:"Mülûkü't-tavâif (Endülüs tâife emirlikleri)", tur:"emirlik", bolge:"iberya",
@@ -13592,7 +13592,7 @@ window.DEVLETLER = [
   ozet:"Endülüs Emevî otoritesinin 1009'da çöküşüyle ortaya çıkan, 1031'den sonra Endülüs'ü paylaşan yirmi civarında küçük devletin toplu künyesi: İşbîliye Abbâdîleri, Tuleytula Zünnûnîleri, Sarakusta Hûdîleri, Batalyevs Eftasîleri, Gırnata Zîrîleri, Belensiye Âmirîleri, Kurtuba Cehverîleri vb. 1090-1110 arasında Murâbıtlar tarafından ilhak edildiler.",
   kaynak:"TDV İslâm Ansiklopedisi — 'MÜLÛKÜ’t-TAVÂİF' — https://islamansiklopedisi.org.tr/mulukut-tavaif ; 'SARAKUSTA' — https://islamansiklopedisi.org.tr/sarakusta",
   kronoloji:[
-    { kimlik:"m-021722", odak_yer:["Kurtuba"], t:"1009-01-01", tur:"kurulus", b:"Âmirîlerin düşüşü ve Kurtuba fitnesi: Endülüs'te bağımsız emirlikler ortaya çıkmaya başladı" },
+    { kimlik:"m-021722", odak_yer:["Kurtuba"], t:"1009-01-01", tur:"kurulus", b:"Âmirîlerin düşüşü ve Kurtuba fitnesi: Endülüs'te bağımsız emirlikler ortaya çıkmaya başladı", kaynak:"yıl künyeden: TDV «Mülûkü't-tavâif»: 1009 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-021802", odak_yer:["Kurtuba"], t:"1023-01-01", tur:"siyaset", b:"Abbâdîler İşbîliye'de bağımsızlıklarını ilan etti.", kaynak:"https://islamansiklopedisi.org.tr/abbadiler" },
     { kimlik:"m-021842", odak_yer:["Kurtuba"], t:"1031-01-01", tur:"bolunme", b:"Emevî hilâfetinin ilgası: Kurtuba da tâifelerden biri oldu, mülûkü't-tavâif dönemi tam başladı" },
     { kimlik:"m-021861", odak_yer:["Kurtuba"], t:"1035-01-01", tur:"siyaset", b:"Abbâdîler, Halef el-Husrî adlı birini İşbîliye'de halife ilan ettirdi (426/1035).", kaynak:"https://islamansiklopedisi.org.tr/mulukut-tavaif" },
@@ -13607,7 +13607,7 @@ window.DEVLETLER = [
     { kimlik:"m-022222", odak_yer:["Kurtuba"], t:"1090-03-12", tur:"isgal", b:"Yûsuf b. Tâşfîn üçüncü geçişinde Gırnata ve Mâleka'yı Murâbıtlar adına aldı (483/1090); tâifelerin tasfiyesi başladı.", kaynak:"https://islamansiklopedisi.org.tr/murabitlar" },
     { kimlik:"m-022239", odak_yer:["Kurtuba"], t:"1092-01-01", tur:"son", b:"Murâbıtlar Karmûne, Kurtuba ve İşbîliye'yi zaptederek Abbâdîler hânedanına son verdi.", kaynak:"https://islamansiklopedisi.org.tr/abbadiler" },
     { kimlik:"m-022322", odak_yer:["Kurtuba"], t:"1102-01-01", tur:"isgal", b:"Belensiye (Valencia) zaptedildi (495/1102).", kaynak:"https://islamansiklopedisi.org.tr/hudiler" },
-    { kimlik:"m-022366", odak_yer:["Kurtuba"], t:"1110-01-01", tur:"son", b:"Sarakusta Murâbıtlara geçti: son büyük tâife de ilhak edildi" }
+    { kimlik:"m-022366", odak_yer:["Kurtuba"], t:"1110-01-01", tur:"son", b:"Sarakusta Murâbıtlara geçti: son büyük tâife de ilhak edildi", kaynak:"yıl künyeden: TDV «Hûdîler»: 503/1110 [yalnız yıl teyitli; gün teyitsiz]" }
   ]
 },
 { id:"leon-kralligi", ad:"León Krallığı", tur:"krallik", bolge:"iberya",
@@ -13619,7 +13619,7 @@ window.DEVLETLER = [
   ozet:"Asturias Krallığı'nın Duero vadisine uzanan devamı olarak 910'da III. Alfonso'nun ölümüyle ayrı krallık oldu; 1037-1157 arası (1065-1072 hariç) Kastilya ile aynı hükümdar altındaydı, 1157-1230 arası yeniden bağımsızdı ve 1230'da III. Fernando döneminde Kastilya ile kesin olarak birleşti.",
   kaynak:"Gran Enciclopèdia Catalana — 'regne de Lleó' — https://www.enciclopedia.cat/gran-enciclopedia-catalana/regne-de-lleo",
   kronoloji:[
-    { kimlik:"m-021212", odak_yer:["Zamora"], t:"0910-01-01", tur:"kurulus", b:"III. Alfonso'nun ölümüyle Asturias bölündü, I. García León kralı oldu" },
+    { kimlik:"m-021212", odak_yer:["Zamora"], t:"0910-01-01", tur:"kurulus", b:"III. Alfonso'nun ölümüyle Asturias bölündü, I. García León kralı oldu", kaynak:"yıl künyeden: Gran Enciclopèdia Catalana «regne de Lleó»: 910 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-021377", odak_yer:["Simancas","Kurtuba"], t:"0939-08-01", tur:"savas", b:"Simancas'ta Kurtuba hilâfeti ordusu Leon Krallığı karşısında yenildi; III. Abdurrahman'ın son bizzat komuta ettiği sefer oldu.", kaynak:"https://islamansiklopedisi.org.tr/abdurrahman-iii" },
     { kimlik:"m-021876", odak_yer:["Zamora"], t:"1037-09-04", tur:"savas", b:"Kastilya Kontu Fernando, Tamarón'da Leon Kralı III. Bermudo'yu yendi ve öldürdü.", kaynak:"https://en.wikipedia.org/wiki/Battle_of_Tamar%C3%B3n ; https://britannica.com/print/article/204412" },
     { kimlik:"m-021886", odak_yer:["Zamora"], t:"1038-06-22", tur:"hukumdar", b:"I. Fernando Leon'da kral olarak taç giydi ve kutsandı; Leon ile Kastilya aynı hükümdarın eline geçti.", kaynak:"https://en.wikipedia.org/wiki/Battle_of_Tamar%C3%B3n" },
@@ -13640,7 +13640,7 @@ window.DEVLETLER = [
   ozet:"801'de Frank fethiyle kurulan sınır kontluğu (marka); 878'den itibaren I. Guifré soyunda babadan oğula geçti, 10. yüzyıl sonunda Frank krallığıyla bağını fiilen kopardı ve çevresindeki Katalan kontluklarını topladı. 1137'de Aragon ile hanedan birliğine girdi; 1164'te kontluk unvanı Aragon Tacı'nın içinde ikinci plana düştü.",
   kaynak:"Gran Enciclopèdia Catalana — 'comtat de Barcelona' — https://www.enciclopedia.cat/gran-enciclopedia-catalana/comtat-de-barcelona ; 'Peronella I d’Aragó' — https://www.enciclopedia.cat/gran-enciclopedia-catalana/peronella-i-darago",
   kronoloji:[
-    { kimlik:"m-020871", odak_yer:["Barselona"], t:"0801-01-01", tur:"kurulus", b:"Dindar Louis Barselona'yı aldı: Frank sınır kontluğu kuruldu" },
+    { kimlik:"m-020871", odak_yer:["Barselona"], t:"0801-01-01", tur:"kurulus", b:"Dindar Louis Barselona'yı aldı: Frank sınır kontluğu kuruldu", kaynak:"yıl künyeden: Gran Enciclopèdia Catalana «comtat de Barcelona»: 801 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-021076", odak_yer:["Barselona","Troyes"], t:"0878-01-01", tur:"hanedan", b:"Troyes'ta Barselona kontluğu Guifré I'e verildi; kontluk bu soyda babadan oğula geçti" },
     { kimlik:"m-021422", odak_yer:["Barselona","Girona"], t:"0947-01-01", tur:"hukumdar", b:"II. Borrell Barselona, Girona ve Osona kontu oldu (Urgell 948'de eklendi).", kaynak:"https://www.enciclopedia.cat/gran-enciclopedia-catalana/borrell-ii-de-barcelona" },
     { kimlik:"m-021617", odak_yer:["Barselona"], t:"0985-07-06", tur:"isgal", b:"Mansûr b. Ebû Âmir (Almanzor) Barselona'yı kuşatıp ele geçirdi ve yağmaladı; Borrell II kaçtı. Frank yardımı gelmedi.", kaynak:"https://www.enciclopedia.cat/gran-enciclopedia-catalana/borrell-ii-de-barcelona ; https://en.wikipedia.org/wiki/Sack_of_Barcelona_(985)" },
@@ -13652,7 +13652,7 @@ window.DEVLETLER = [
     { kimlik:"m-022602", odak_yer:["Lleida"], t:"1149-01-01", tur:"toprak-kazanc", b:"Lleida ve Fraga aynı gün alındı, Mequinenza kısa süre sonra düştü; Katalonya'nın güney sınırı belirlendi (kaynak yılı verir, gün yok).", kaynak:"https://www.enciclopedia.cat/gran-enciclopedia-catalana/ramon-berenguer-iv-de-barcelona" },
     { kimlik:"m-022627", odak_yer:["Barselona"], t:"1153-01-01", tur:"toprak-kazanc", b:"Siurana ve Prades dağları sonbaharda ele geçirildi (kaynak mevsim verir, gün yok).", kaynak:"https://www.enciclopedia.cat/gran-enciclopedia-catalana/ramon-berenguer-iv-de-barcelona" },
     { kimlik:"m-022694", odak_yer:["Barselona"], t:"1162-01-01", tur:"hukumdar", b:"IV. Ramon Berenguer Piyemonte'deki Borgo San Dalmazzo'da öldü (kaynak yılı verir, gün yok).", kaynak:"https://www.enciclopedia.cat/gran-enciclopedia-catalana/ramon-berenguer-iv-de-barcelona" },
-    { kimlik:"m-022710", odak_yer:["Barselona"], t:"1164-01-01", tur:"birlesme", b:"Peronella haklarını devretti; Barselona kontu aynı zamanda tam yetkili Aragon kralı oldu" }
+    { kimlik:"m-022710", odak_yer:["Barselona"], t:"1164-01-01", tur:"birlesme", b:"Peronella haklarını devretti; Barselona kontu aynı zamanda tam yetkili Aragon kralı oldu", kaynak:"yıl künyeden: Gran Enciclopèdia Catalana «Peronella I d'Aragó»: 1164 (aynı eserin Alfons maddesi 1163) [yalnız yıl teyitli; gün teyitsiz]" }
   ]
 },
 { id:"normandiya", ad:"Normandiya Dükalığı", tur:"dukalik", bolge:"bati-avrupa",
@@ -13664,7 +13664,7 @@ window.DEVLETLER = [
   ozet:"Fransa kralı III. Charles'ın Saint-Clair-sur-Epte Antlaşması'yla (911) Viking reisi Rollo'ya bıraktığı Aşağı Seine toprağı; 1066'dan sonra İngiltere tacıyla birleşik, 1204'te Philippe Auguste tarafından Fransa'ya ilhak edildi.",
   kaynak:"Enciclopedia Italiana (Treccani), 'Normandia' (1934), C. Emiliani, G. Bourgin, L. Gillet; treccani.it/enciclopedia/normandia_(Enciclopedia-Italiana)/ — «L'accordo è concluso nell'autunno del 911 ... (assedio di Rouen, 24 giugno 1204)»", ic_not:"DUNYA-1102 hücre 3 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (Encyclopaedia Britannica — 'Normandy' — https://www.britannica.com/place/Normand) dayanak olamaz, değiştirildi. f yalnız yıl (sonbahar 911), gün yok. t: Rouen kuşatması 24 Haziran 1204 EI'de geçer; fetih tamamlanma günü olarak okunmadı, künyedeki gün bununla uyumlu ama 'ilhak' günü olarak EI vermiyor.",
   kronoloji:[
-    { kimlik:"m-021218", odak_yer:["Rouen"], t:"0911-01-01", tur:"kurulus", b:"Saint-Clair-sur-Epte Antlaşması: Rouen ve Seine ağzı Rollo'ya bırakılır" },
+    { kimlik:"m-021218", odak_yer:["Rouen"], t:"0911-01-01", tur:"kurulus", b:"Saint-Clair-sur-Epte Antlaşması: Rouen ve Seine ağzı Rollo'ya bırakılır", kaynak:"yıl künyeden: Enciclopedia Italiana «Normandia» (1934): 911 sonbaharı [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-021391", odak_yer:["Rouen"], t:"0942-12-17", tur:"hukumdar", b:"Dük Guillaume Longue-Épée Picquigny'de Flandre kontu Arnulf'un adamlarınca pusuya düşürülüp öldürülür; oğlu I. Richard küçük yaşta dük olur.", kaynak:"Dudo of Saint-Quentin, De moribus; Britannica, 'William I Longsword'" },
     { kimlik:"m-021657", odak_yer:["Rouen"], t:"0996-11-20", tur:"hukumdar", b:"Dük I. Richard ölür; oğlu II. Richard dük olur.", kaynak:"Britannica, 'Normandy'; D. Bates, Normandy before 1066 (1982)" },
     { kimlik:"m-021862", odak_yer:["Rouen"], t:"1035-01-01", tur:"hukumdar", b:"Guillaume (sonraki Fatih William) Normandiya dükü olur" },
@@ -13701,7 +13701,7 @@ window.DEVLETLER = [
     { kimlik:"m-024059", odak_yer:["Gent"], t:"1369-06-19", tur:"siyaset", b:"Flandre varisi Marguerite de Male, Gent'te Burgonya dükü Philippe le Hardi ile evlenir; Flandre'nin Burgonya'ya geçişinin yolu açılır.", kaynak:"Britannica, 'Philip the Bold'; R. Vaughan, Philip the Bold (1962)" },
     { kimlik:"m-024136", odak_yer:["Brüj"], t:"1382-05-03", tur:"savas", b:"Beverhoutsveld Savaşı: Philip van Artevelde komutasındaki Gentliler, Louis de Male'ın Brugge güçlerini yener; kont Flandre'den kaçar.", kaynak:"Wikipedia 'Battle of Roosebeke' https://en.wikipedia.org/wiki/Battle_of_Roosebeke ; Sumption, The Hundred Years War III" },
     { kimlik:"m-024137", odak_yer:["Gent"], t:"1382-11-27", tur:"savas", b:"Roosebeke Savaşı: VI. Charles'ın ordusu Gent isyanını bastırır; Philip van Artevelde ölür.", kaynak:"Wikipedia 'Battle of Roosebeke' https://en.wikipedia.org/wiki/Battle_of_Roosebeke ; Britannica, 'Battle of Roosebeke'" },
-    { kimlik:"m-024147", odak_yer:["Brüj"], t:"1384-01-30", tur:"son", b:"II. Louis ölür; Flandre Burgonya dükü Philippe le Hardi'ye geçer" }
+    { kimlik:"m-024147", odak_yer:["Brüj"], t:"1384-01-30", tur:"son", b:"II. Louis ölür; Flandre Burgonya dükü Philippe le Hardi'ye geçer", kaynak:"yıl künyeden: Enciclopedia Italiana «Fiandra» (1932): Filippo l'Ardito 1384-1404 [yalnız yıl teyitli; gün teyitsiz]" }
   ]
 },
 { id:"toulouse", ad:"Toulouse Kontluğu", tur:"kontluk", bolge:"bati-avrupa",
@@ -13761,7 +13761,7 @@ window.DEVLETLER = [
     { kimlik:"m-023431", odak_yer:["Aberffraw"], t:"1277-11-09", tur:"antlasma", b:"Aberconwy Antlaşması: I. Edward'ın fethinden sonra Llywelyn'in toprakları Snowdonia ile sınırlanır.", kaynak:"Dictionary of Welsh Biography, 'Llywelyn ap Gruffudd' https://biography.wales/ ; Britannica, 'Llywelyn ap Gruffudd'" },
     { kimlik:"m-023531", odak_yer:["Aberffraw"], t:"1282-03-22", tur:"isyan", b:"Dafydd ap Gruffudd Hawarden Kalesi'ne saldırarak Galler ayaklanmasını başlatır.", kaynak:"Dictionary of Welsh Biography, 'Dafydd ap Gruffudd' https://biography.wales/ ; Britannica, 'Edward I'" },
     { kimlik:"m-023536", odak_yer:["Aberffraw"], t:"1282-12-11", tur:"hukumdar", b:"Llywelyn ap Gruffudd Cilmeri'de İngiliz askerlerince öldürülür.", kaynak:"Dictionary of Welsh Biography, 'Llywelyn ap Gruffudd' https://biography.wales/ ; castlewales.com https://castlewales.com/llywel2.html" },
-    { kimlik:"m-023544", odak_yer:["Shrewsbury"], t:"1283-10-03", tur:"son", b:"Son prens Dafydd ap Gruffudd Shrewsbury'de idam edilir; Gwynedd İngiltere'ye geçer" }
+    { kimlik:"m-023544", odak_yer:["Shrewsbury"], t:"1283-10-03", tur:"son", b:"Son prens Dafydd ap Gruffudd Shrewsbury'de idam edilir; Gwynedd İngiltere'ye geçer", kaynak:"gün künyeden: Dictionary of Welsh Biography «Dafydd ap Gruffydd»: 3 Ekim 1283" }
   ]
 },
 { id:"glyndwr-galler", ad:"Galler Prensliği (Owain Glyndŵr ayaklanması)", tur:"prenslik", bolge:"bati-avrupa",
@@ -13785,7 +13785,7 @@ window.DEVLETLER = [
   ozet:"Fâtımîler adına yarı bağımsız yöneten Kelbî valileri (947-1053) ve onların yıkılışından sonra adayı bölüşen mahallî emirlikler; Normanlar 1061-1091 arasında adayı aldı.",
   kaynak:"TDV İslâm Ansiklopedisi — 'KELBÎLER' (İ. Altan) — https://islamansiklopedisi.org.tr/kelbiler · TDV İslâm Ansiklopedisi — 'SİCİLYA' (M. H. Şakiroğlu) — https://islamansiklopedisi.org.tr/sicilya",
   kronoloji:[
-    { kimlik:"m-021418", odak_yer:["Palermo"], t:"0947-01-01", tur:"kurulus", b:"Hasan b. Ali el-Kelbî Sicilya valisi: Kelbî emirliği başlar" },
+    { kimlik:"m-021418", odak_yer:["Palermo"], t:"0947-01-01", tur:"kurulus", b:"Hasan b. Ali el-Kelbî Sicilya valisi: Kelbî emirliği başlar", kaynak:"yıl künyeden: İ. Altan, TDV «Kelbîler»: 335/947 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-021456", odak_yer:["Palermo"], t:"0953-01-01", tur:"hukumdar", b:"Hasan el-Kelbî, yeni halife Muiz'in yanına gidip başkomutanı olur; Sicilya'da oğlu Ahmed'i vekil bırakır.", kaynak:"TDV İslâm Ansiklopedisi, KELBÎLER https://islamansiklopedisi.org.tr/kelbiler" },
     { kimlik:"m-021499", odak_yer:["Taormina"], t:"0962-01-01", tur:"toprak-kazanc", b:"Ahmed b. Hasan el-Kelbî yedi aylık kuşatmadan sonra Bizans'ın Taormina kalesini alıp adını Muizziye koyar.", kaynak:"TDV İslâm Ansiklopedisi, MUİZ-LİDÎNİLLÂH https://islamansiklopedisi.org.tr/muiz-lidinillah ; KELBÎLER https://islamansiklopedisi.org.tr/kelbiler" },
     { kimlik:"m-021523", odak_yer:["Palermo"], t:"0965-01-01", tur:"savas", b:"Hasan el-Kelbî Bizans'a karşı büyük seferde Rametta'yı alır ve kuşatma sırasında ölür.", kaynak:"TDV İslâm Ansiklopedisi, KELBÎLER https://islamansiklopedisi.org.tr/kelbiler" },
@@ -13797,7 +13797,7 @@ window.DEVLETLER = [
     { kimlik:"m-022066", odak_yer:["Palermo"], t:"1068-01-01", tur:"siyaset", b:"Zîrî donanmasıyla gelen Eyyûb'un adamları, ada Müslümanlarının önde gelen emiri İbnü'l-Havvâs'ı öldürür (460).", kaynak:"TDV İslâm Ansiklopedisi, İBNÜ'l-HAVVÂS https://islamansiklopedisi.org.tr/ibnul-havvas" },
     { kimlik:"m-022086", odak_yer:["Katanya"], t:"1071-01-01", tur:"toprak-kayip", b:"I. Ruggero Katanya'yı (Catania) alır.", kaynak:"TDV İslâm Ansiklopedisi, SİCİLYA https://islamansiklopedisi.org.tr/sicilya" },
     { kimlik:"m-022096", odak_yer:["Palermo"], t:"1072-01-01", tur:"toprak-kayip", b:"I. Ruggero, ağabeyi Roberto Guiscardo adına Palermo'yu alır.", kaynak:"TDV İslâm Ansiklopedisi, SİCİLYA https://islamansiklopedisi.org.tr/sicilya" },
-    { kimlik:"m-022230", odak_yer:["Palermo"], t:"1091-01-01", tur:"son", b:"Noto'nun Normanlarca alınışı: Sicilya'da İslâm hâkimiyetinin sonu" }
+    { kimlik:"m-022230", odak_yer:["Palermo"], t:"1091-01-01", tur:"son", b:"Noto'nun Normanlarca alınışı: Sicilya'da İslâm hâkimiyetinin sonu", kaynak:"yıl künyeden: TDV «Sicilya»; Treccani «Ruggero I»: Noto'nun alınışı 1091 [yalnız yıl teyitli; gün teyitsiz]" }
   ]
 },
 { id:"apulya-dukaligi", ad:"Apulya ve Calabria Dükalığı (Norman)", tur:"dukalik", bolge:"italya",
@@ -13809,7 +13809,7 @@ window.DEVLETLER = [
   ozet:"Hauteville (Altavilla) Normanlarının Güney İtalya'daki dükalığı; Robert Guiscard 1059'da papaca dük tanındı, 1127'de soyu tükenince dükalık Sicilya kontu II. Roger'e geçti.",
   kaynak:"Treccani Enciclopedia on line — 'Altavilla' — https://www.treccani.it/enciclopedia/altavilla/ · Treccani Enciclopedia on line — 'Ruggero II re di Sicilia' — https://www.treccani.it/enciclopedia/ruggero-ii-re-di-sicilia/",
   kronoloji:[
-    { kimlik:"m-021999", odak_yer:["Melfi"], t:"1059-01-01", tur:"kurulus", b:"Robert Guiscard papaca Apulya ve Calabria dükü tanınır" },
+    { kimlik:"m-021999", odak_yer:["Melfi"], t:"1059-01-01", tur:"kurulus", b:"Robert Guiscard papaca Apulya ve Calabria dükü tanınır", kaynak:"yıl künyeden: Treccani «Altavilla»: 1059 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-022169", odak_yer:["Melfi"], t:"1085-01-01", tur:"isyan", b:"Bohemund, babasının mirasında dışlanınca isyan edip dükalık topraklarının bir kısmını ele geçirir; çatışma 1095'e dek sürer.", kaynak:"Britannica, 'Roger', https://www.britannica.com/biography/Roger-duke-of-Apulia" },
     { kimlik:"m-022176", odak_yer:["Kefalonya"], t:"1085-07-17", tur:"hukumdar", b:"Robert Guiscard Kefalonya'da ölür; vâris tayin ettiği Roger Borsa Apulya dükü olur.", kaynak:"Britannica, 'Robert', https://www.britannica.com/biography/Robert-duke-of-Apulia ; Britannica, 'Roger', https://www.britannica.com/biography/Roger-duke-of-Apulia" },
     { kimlik:"m-022194", odak_yer:["Taranto"], t:"1088-01-01", tur:"toprak-kayip", b:"Roger Borsa ile Bohemund arasındaki barışla Bohemund'a Taranto prensliği verilir; dükalıktan ayrılır.", kaynak:"Università di Bari, 'Taranto: da università feudale a università demaniale', https://www.uniba.it/it/elenco-siti-tematici/altri-siti-tematici/ius-regni/taranto-da-universita-feudale-a-universita-demaniale ; Les Mondes normands, https://mondes-normands.caen.fr/angleterre/histoires/medit/6/medit6_2.htm" },
@@ -13836,7 +13836,7 @@ window.DEVLETLER = [
     { kimlik:"m-023306", odak_yer:["Palermo"], t:"1258-08-10", tur:"hukumdar", b:"Manfred Palermo'da Sicilya kralı olarak taç giyer.", kaynak:"Britannica, 'Manfred, king of Sicily', https://www.britannica.com/biography/Manfred-king-of-Sicily" },
     { kimlik:"m-023364", odak_yer:["Benevento"], t:"1266-02-26", tur:"savas", b:"Benevento Savaşı: Anjou'lu Charles Manfred'i yener, Manfred savaşta ölür; krallık Anjou'ya geçer.", kaynak:"Britannica, 'Manfred, king of Sicily', https://www.britannica.com/biography/Manfred-king-of-Sicily ; World Encompassed, Chronology of the War of the Sicilian Vespers, https://worldencompassed.net/warsicilianvespers/infowsv/chronology.html" },
     { kimlik:"m-023374", odak_yer:["Palermo"], t:"1268-08-23", tur:"savas", b:"Tagliacozzo Savaşı: Charles of Anjou, Hohenstaufen'li Conradin'i yenip esir alır; Alman Hohenstaufen hâkimiyeti biter.", kaynak:"Cambridge University Press, 'The Battle of Tagliacozzo, 23 August 1268', https://www.cambridge.org/core/books/roger-of-lauria-c12501305/battle-of-tagliacozzo-23-august-1268/ECBA8169E2F1C06E9CA4139B5F199A6B ; War History, https://warhistory.org/@msw/article/battle-of-tagliacozzo-23-august-1268" },
-    { kimlik:"m-023533", odak_yer:["Palermo"], t:"1282-03-30", tur:"son", b:"Sicilya Vesperleri: ada Anjou yönetiminden kopar" }
+    { kimlik:"m-023533", odak_yer:["Palermo"], t:"1282-03-30", tur:"son", b:"Sicilya Vesperleri: ada Anjou yönetiminden kopar", kaynak:"yıl künyeden: Treccani «Vespri siciliani»: 1282 Paskalya pazartesisi (Treccani «Regno di Sicilia» 31 Mart der) [yalnız yıl teyitli; gün teyitsiz]" }
   ]
 },
 { id:"avusturya-dukaligi", harita:"avusturya", ad:"Avusturya Dükalığı (Babenberg ve II. Ottokar dönemi)", tur:"dukalik", bolge:"orta-avrupa",
@@ -13848,7 +13848,7 @@ window.DEVLETLER = [
   ozet:"Babenberg uç beyliğinin 1156'da Bavyera'dan ayrılarak dükalığa yükseltilmesiyle doğan Avusturya Dükalığı; 1192'den Steiermark'ı da kapsadı, 1246'da Babenberg soyu sönünce 1251'den Bohemya kralı II. Ottokar'ın eline geçti, 1276 Viyana barışıyla Ottokar Avusturya'dan vazgeçti.",
   kaynak:"f: Deutsche Biographie (ADB) — 'Heinrich II. Jasomirgott' — https://www.deutsche-biographie.de/sfz70077.html · t: Deutsche Biographie (NDB) — 'Přemysl Otakar II.' — https://www.deutsche-biographie.de/sfz74566.html",
   kronoloji:[
-    { kimlik:"m-022648", odak_yer:["Viyana"], t:"1156-09-17", tur:"kurulus", b:"Privilegium Minus: Avusturya Bavyera'dan ayrılıp dükalık oldu" },
+    { kimlik:"m-022648", odak_yer:["Viyana"], t:"1156-09-17", tur:"kurulus", b:"Privilegium Minus: Avusturya Bavyera'dan ayrılıp dükalık oldu", kaynak:"gün künyeden: Allgemeine Deutsche Biographie «Heinrich II. Jasomirgott» ve «Friedrich I.»: 17 Eylül 1156" },
     { kimlik:"m-022850", odak_yer:["Viyana"], t:"1186-08-17", tur:"antlasma", b:"Georgenberg Paktı: çocuksuz Stiriya Dükü IV. Otakar, dükalığını Avusturya Dükü V. Leopold'a ve oğlu Friedrich'e bıraktı; iki ülke bir hânedan altında birleşecekti.", kaynak:"https://austria-forum.org/af/AEIOU/Georgenberger_Handfeste/Georgenberger_Handfeste_english ; https://www.landesarchiv.steiermark.at/cms/dokumente/12113758_77967720/8e0dde2d/Handouts_A4_Aussagen-Georgenberger-HF.pdf" },
     { kimlik:"m-022892", odak_yer:["Viyana"], t:"1192-05-08", tur:"toprak-kazanc", b:"IV. Otakar'ın ölümüyle Georgenberg Paktı gereği Stiriya Dükalığı, Avusturya Dükü V. Leopold'a geçti.", kaynak:"https://austria-forum.org/af/AustriaWiki/Leopold_V._%28%C3%96sterreich%29 ; https://www.deutsche-biographie.de/sfz57434.html" },
     { kimlik:"m-022893", odak_yer:["Graz"], t:"1192-05-24", tur:"hukumdar", b:"Worms Hoftag'ında Kral VI. Heinrich, V. Leopold ve oğlu Friedrich'i Stiriya Dükalığı ile resmen tımarladı; ardından Graz'da ülke meclisi toplandı.", kaynak:"https://austria-forum.org/af/AustriaWiki/Leopold_V._%28%C3%96sterreich%29" },
@@ -13870,7 +13870,7 @@ window.DEVLETLER = [
   ozet:"Kralsız, yıllık Althing meclisi ve dört 'çeyrek' mahkemesiyle yönetilen İzlanda toplumu; 1220-1262 Sturlung çağı iç savaşlarından sonra Gamli sáttmáli ile Norveç kralına tâbi oldu.",
   kaynak:"f: Store norske leksikon — 'Islands historie' — https://snl.no/Islands_historie · t: Store norske leksikon — 'Gamli sáttmáli' — https://snl.no/Gamli_s%C3%A1ttm%C3%A1li",
   kronoloji:[
-    { kimlik:"m-021329", odak_yer:["Þingvellir"], t:"0930-01-01", tur:"kurulus", b:"İlk Althing toplandı, Ulfljótr yasaları kabul edildi" },
+    { kimlik:"m-021329", odak_yer:["Þingvellir"], t:"0930-01-01", tur:"kurulus", b:"İlk Althing toplandı, Ulfljótr yasaları kabul edildi", kaynak:"yıl künyeden: Store norske leksikon «Islands historie»: geleneksel yıl 930 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-021677", odak_yer:["Þingvellir"], t:"1000-01-01", tur:"siyaset", b:"Althing, hukuk sözcüsü Þorgeir Ljósvetningagoði'nin 'tek yasa, tek din' önerisiyle Hristiyanlığı resmî din olarak kabul etti (yıl).", kaynak:"Store norske leksikon, «Hjalte Skeggjason» https://snl.no/Hjalte_Skeggjason — «utvirket alltingsvedtaket om innføringen av kristendommen i Island i år 1000» ; https://en.wikipedia.org/wiki/Christianization_of_Iceland ; https://www.worldhistory.org/trans/fr/2-2670/christianisation-de-lislande/" },
     { kimlik:"m-021986", odak_yer:["Þingvellir"], t:"1056-01-01", tur:"siyaset", b:"Ísleifur Gissurarson, Bremen Başpiskoposu tarafından İzlanda'nın ilk piskoposu olarak takdis edildi; Skálholt piskoposluk merkezi oldu (yıl).", kaynak:"Store norske leksikon, «Skálholt» https://snl.no/Sk%C3%A1lholt — «hans sønn Isleiv Gissursson ble landets første biskop i 1056 og fikk sete der» ; https://en.wikipedia.org/wiki/%C3%8Dsleifur_Gissurarson ; https://en.wikipedia.org/wiki/Church_of_Iceland" },
     { kimlik:"m-022264", odak_yer:["Þingvellir"], t:"1096-01-01", tur:"siyaset", b:"Piskopos Gissur Ísleifsson'un çabasıyla Althing, İzlanda'nın ilk gerçek vergisi olan kilise ondalığını kabul etti (1096-97 Althing'leri; yıl).", kaynak:"https://www.ASNC.cam.ac.uk/publications/Chadwick/HMC Vol 15 2004 Foote.pdf ; https://en.wikipedia.org/wiki/Gissur_%C3%8Dsleifsson" },
@@ -13879,7 +13879,7 @@ window.DEVLETLER = [
     { kimlik:"m-023223", odak_yer:["Þingvellir"], t:"1241-09-23", tur:"siyaset", b:"Snorri Sturluson, Norveç Kralı IV. Hákon'un emriyle Gissur Þorvaldsson'un adamlarınca Reykholt'ta öldürüldü.", kaynak:"https://snl.no/Snorre_Sturlason" },
     { kimlik:"m-023250", odak_yer:["Þingvellir"], t:"1246-04-19", tur:"ic-savas", b:"Haugsnes Muharebesi'nde Þórður kakali Sighvatsson, Ásbirningar'ın başındaki Brandur Kolbeinsson'u yendi; İzlanda tarihinin en kanlı muharebesi sayılır.", kaynak:"Store norske leksikon, «Tord Sigvatsson Kakale» https://snl.no/Tord_Sigvatsson_Kakale — «Hærene møttes ved Haugsnes 19. april 1246» ; https://en.wikipedia.org/wiki/Battle_of_Haugsnes ; https://timarit.is/page/6803149?lang=en" },
     { kimlik:"m-023285", odak_yer:["Þingvellir"], t:"1253-10-22", tur:"ic-savas", b:"Flugumýri'de Gissur Þorvaldsson'un düğün şölenindeki evi, Eyjólfur ofsi ve Hrafn Oddsson önderliğindeki muhalifler tarafından ateşe verildi.", kaynak:"https://en.wikipedia.org/wiki/Timeline_of_Icelandic_history" },
-    { kimlik:"m-023346", odak_yer:["Þingvellir"], t:"1262-01-01", tur:"son", b:"Serbest Devlet sona erdi: İzlanda bir vergi ülkesi (skattland) olarak Norveç tacına bağlandı" }
+    { kimlik:"m-023346", odak_yer:["Þingvellir"], t:"1262-01-01", tur:"son", b:"Serbest Devlet sona erdi: İzlanda bir vergi ülkesi (skattland) olarak Norveç tacına bağlandı", kaynak:"yıl künyeden: Store norske leksikon «Gamli sáttmáli»: 1262 [yalnız yıl teyitli; gün teyitsiz]" }
   ]
 },
 { id:"teuton-devleti", ad:"Töton Şövalyeleri Devleti (Prusya)", tur:"tarikat-devleti", bolge:"orta-avrupa",
@@ -13919,7 +13919,7 @@ window.DEVLETLER = [
   ozet:"Riga piskoposu Albert'in kurduğu Kılıç Kardeşleri tarikatı ve 1237'den onun ardılı olan, Töton Tarikatı'nın özerk kolu Livonya Tarikatı; Livonya ve Kurland'ın büyük kısmına hükmetti, 1561'de Litvanya'ya teslim oldu.",
   kaynak:"f: Den Store Danske (lex.dk) — 'Albert af Riga' — https://lex.dk/Albert_af_Riga · t: Visuotinė lietuvių enciklopedija — 'Livonijos ordinas' — https://www.vle.lt/straipsnis/livonijos-ordinas/",
   kronoloji:[
-    { kimlik:"m-022956", odak_yer:["Riga"], t:"1202-01-01", tur:"kurulus", b:"Piskopos Albert Riga'da Kılıç Kardeşleri tarikatını kurdu" },
+    { kimlik:"m-022956", odak_yer:["Riga"], t:"1202-01-01", tur:"kurulus", b:"Piskopos Albert Riga'da Kılıç Kardeşleri tarikatını kurdu", kaynak:"yıl künyeden: Store norske leksikon ve Visuotinė lietuvių enciklopedija: 1202 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-023186", odak_yer:["Riga"], t:"1236-09-22", tur:"savas", b:"Saule Muharebesi: Kılıç Kardeşleri Semigalyalı ve Samogitya güçlerine yenildi; Büyük Üstat Volkwin ve 48-60 şövalye öldü.", kaynak:"Visuotinė lietuvių enciklopedija, «Šiaulių mūšis» https://www.vle.lt/straipsnis/siauliu-musis/ — «įvykęs per pirmąjį kryžiaus žygį į Lietuvą 1236 09 22 Šiaulių (Saulės) žemėje» ; https://en.wikipedia.org/wiki/Battle_of_Saule ; https://warhistory.org/@msw/article/order-of-sword-brothers" },
     { kimlik:"m-023189", odak_yer:["Riga"], t:"1237-01-01", tur:"birlesme", b:"Kılıç Kardeşleri'nin kalıntısı Töton Tarikatı'nın özerk kolu olarak Livonya Tarikatı adıyla yeniden örgütlendi (Hermann Balk; Mayıs 1237).", kaynak:"Большая советская энциклопедия, 3-е изд., «Ливонский орден» https://gufo.me/dict/bse/Ливонский_орден — «Образован в 1237 после разгрома Ордена меченосцев в битве при Сауле (1236)» ; https://en.wikipedia.org/wiki/Livonian_Order ; https://warhistory.org/@msw/article/order-of-sword-brothers" },
     { kimlik:"m-023203", odak_yer:["Riga"], t:"1238-06-07", tur:"antlasma", b:"Stensby Antlaşması: Tarikat, kuzey Estonya vilayetlerini (Reval, Jerwia, Harria) Danimarka Kralı'na bıraktı.", kaynak:"Den Store Danske / Danmarkshistorien (lex.dk), «Danmark og Estland, ca. 1200-1645» https://lex.dk/Danmark_og_Estland,_ca._1200-1645 — «Stensby-traktaten, 7. juni 1238» ; https://en.wikipedia.org/wiki/Treaty_of_Stensby" },
@@ -13975,7 +13975,7 @@ window.DEVLETLER = [
     { kimlik:"m-022486", odak_yer:["Kiev"], t:"1132-01-01", tur:"bolunme", b:"Mstislav I'in ölümü: Kiev Rus'u knezliklere dağılmaya başladı" },
     { kimlik:"m-022733", odak_yer:["Kiev"], t:"1169-03-08", tur:"isgal", b:"Andrey Bogolyubskiy'nin müttefik knezleri Kiev'i basıp yağmaladı; şehrin başkentlik ağırlığı azaldı.", kaynak:"https://www.britannica.com/biography/Andrey-Bogolyubsky" },
     { kimlik:"m-023109", odak_yer:["Kiev"], t:"1223-05-31", tur:"savas", b:"Kalka Nehri'nde Rus knezlerinin birleşik ordusu Moğollarca yenildi.", kaynak:"https://www.britannica.com/event/Battle-of-the-Kalka-River" },
-    { kimlik:"m-023217", odak_yer:["Kiev"], t:"1240-12-06", tur:"son", b:"Batu Han Kiev'i aldı ve halkını kılıçtan geçirdi" }
+    { kimlik:"m-023217", odak_yer:["Kiev"], t:"1240-12-06", tur:"son", b:"Batu Han Kiev'i aldı ve halkını kılıçtan geçirdi", kaynak:"gün künyeden: Encyclopedia of Ukraine «Tatars»: 6 Aralık 1240" }
   ]
 },
 { id:"galicya-volhinya", ad:"Galiçya-Volhinya Knezliği (Rus Krallığı)", tur:"knezlik", bolge:"dogu-avrupa",
@@ -13987,7 +13987,7 @@ window.DEVLETLER = [
   ozet:"Volhinya knezi Roman Mstislaviç'in 1199'da Galiçya ile Volhinya'yı birleştirerek kurduğu devlet; Danilo Romanoviç 1253'te papadan taç aldı. Romanoviç hanedanı 1340'ta sona erince toprakları Polonya-Litvanya rekabetine düştü.",
   kaynak:"Encyclopedia of Ukraine — 'Galicia-Volhynia, Principality of' — https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CG%5CA%5CGalicia6VolhyniaPrincipalityof.htm",
   kronoloji:[
-    { kimlik:"m-022934", odak_yer:["Chełm"], t:"1199-01-01", tur:"kurulus", b:"Roman Mstislaviç Galiçya ile Volhinya'yı birleştirdi" },
+    { kimlik:"m-022934", odak_yer:["Chełm"], t:"1199-01-01", tur:"kurulus", b:"Roman Mstislaviç Galiçya ile Volhinya'yı birleştirdi", kaynak:"yıl künyeden: Encyclopedia of Ukraine «Galicia-Volhynia» ve «Roman Mstyslavych»: 1199 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-022959", odak_yer:["Kiev"], t:"1202-01-01", tur:"toprak-kazanc", b:"Roman Mstislaviç Kiev'i ve çevresini ele geçirip nüfuzunu Dinyeper'e dek genişletti.", kaynak:"https://www.encyclopediaofukraine.com/pages/G/A/Galicia6VolhyniaPrincipalityof.htm" },
     { kimlik:"m-022992", odak_yer:["Chełm"], t:"1205-01-01", tur:"hukumdar", b:"Roman Mstislaviç Krakow knezi Leszek'le savaşırken Zawichost'ta öldü.", kaynak:"https://www.encyclopediaofukraine.com/pages/G/A/Galicia6VolhyniaPrincipalityof.htm" },
     { kimlik:"m-022997", odak_yer:["Chełm"], t:"1205-06-19", tur:"hukumdar", b:"Roman Mstislaviç Vistula kıyısındaki Zawichost Muharebesi'nde Polonyalıların pususunda öldü; birleşik devlet onun ölümüyle iç karışıklığa girdi.", kaynak:"BRE 'Roman Mstislavich' (19.6.1205); Entsiklopediya istorii Ukrainy (19.06.1205); EoU 'Roman Mstyslavych' 14 Ekim der (hakem: 19 Haziran, bkz. data/kronoloji_cok_once1281_avrupa.js ic_not_t)" },
@@ -14007,7 +14007,7 @@ window.DEVLETLER = [
     { kimlik:"m-023661", odak_yer:["Lublin"], t:"1301-01-01", tur:"hukumdar", b:"Yuri Lvoviç tahta çıktı ve Galiçya ile Volhinya'yı resmen yeniden birleştirdi; Zakarpatya ile Lublin bölgesini kaybetti (1301-1315).", kaynak:"Encyclopedia of Ukraine, 'Galicia-Volhynia, Principality of', https://www.encyclopediaofukraine.com/pages/G/A/Galicia6VolhyniaPrincipalityof.htm" },
     { kimlik:"m-023733", odak_yer:["Chełm"], t:"1315-01-01", tur:"hukumdar", b:"Lev ve Andrii Yuriyoviç ortak hükümdarlığa başladı (1315-1323); ağırlıklı olarak Alman kolonizasyonunu teşvik ettiler.", kaynak:"https://www.encyclopediaofukraine.com/pages/G/A/Galicia6VolhyniaPrincipalityof.htm" },
     { kimlik:"m-023765", odak_yer:["Chełm"], t:"1323-01-01", tur:"hukumdar", b:"II. Yuri Boleslav tahta çıktı (1323-1340); 1315'ten beri ortak yöneten Lev ve Andrey Yurieviç dönemi kapandı.", kaynak:"Encyclopedia of Ukraine, 'Galicia-Volhynia, Principality of', https://www.encyclopediaofukraine.com/pages/G/A/Galicia6VolhyniaPrincipalityof.htm" },
-    { kimlik:"m-023868", odak_yer:["Litvanya"], t:"1340-01-01", tur:"son", b:"Romanoviç hanedanı sona erdi; Polonya-Litvanya çekişmesi başladı" }
+    { kimlik:"m-023868", odak_yer:["Litvanya"], t:"1340-01-01", tur:"son", b:"Romanoviç hanedanı sona erdi; Polonya-Litvanya çekişmesi başladı", kaynak:"yıl künyeden: Encyclopedia of Ukraine «Galicia-Volhynia»: 1340 [yalnız yıl teyitli; gün teyitsiz]" }
   ]
 },
 { id:"birinci-bulgar", ad:"Birinci Bulgar Devleti (Tuna Bulgar Devleti; Samuil dönemi)", tur:"devlet", bolge:"balkanlar",
@@ -14019,7 +14019,7 @@ window.DEVLETLER = [
   ozet:"Asparuh'un 681'de Bizans'a kabul ettirdiği Tuna Bulgar devleti; 971'de doğu toprakları Bizans'a geçince batıda Samuil'in devleti olarak sürdü. 1014 yenilgisinin ardından 1018'de II. Basileios'un Ohri'ye girmesiyle Bizans'a ilhak edildi.",
   kaynak:"TDV — 'BULGARİSTAN' — https://islamansiklopedisi.org.tr/bulgaristan · Hrvatska enciklopedija — 'Samuilo' — https://www.enciklopedija.hr/clanak/samuilo",
   kronoloji:[
-    { kimlik:"m-020644", odak_yer:["Preslav"], t:"0681-01-01", tur:"kurulus", b:"Bizans, Asparuh'un Slav-Bulgar devletini tanıyıp vergi ödemeyi kabul etti" },
+    { kimlik:"m-020644", odak_yer:["Preslav"], t:"0681-01-01", tur:"kurulus", b:"Bizans, Asparuh'un Slav-Bulgar devletini tanıyıp vergi ödemeyi kabul etti", kaynak:"yıl künyeden: TDV «İdil Bulgar Hanlığı»: 681 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-020886", odak_yer:["Sofya"], t:"0809-01-01", tur:"toprak-kazanc", b:"Han Krum Serdika'yı (Sofya) ele geçirdi.", kaynak:"https://en.wikipedia.org/wiki/First_Bulgarian_Empire (Fine 1983; Theophanes Confessor)" },
     { kimlik:"m-020894", odak_yer:["Preslav"], t:"0811-07-26", tur:"savas", b:"Krum Varbitsa Geçidi'nde Bizans imparatoru I. Nikephoros'un ordusunu bozguna uğrattı; imparator öldü.", kaynak:"https://en.wikipedia.org/wiki/Battle_of_Varbitsa_Pass (Theophanes Confessor, Chronographia; Hupchick 2017; Sophoulis 2012)" },
     { kimlik:"m-020902", odak_yer:["Preslav"], t:"0814-04-13", tur:"hukumdar", b:"Han Krum öldü; Omurtag Bulgar tahtına geçti.", kaynak:"Encyclopaedia Britannica «Krum» (died April 13, 814); Fine 1983", ic_not_t:"eski gün 0814-04-14 (Vikipedi); Britannica 13 Nisan 814; KRONOLOJI_COK_MS1_1000_IBER_BALKAN aynı günü taşıyor (kron-balkan, 28 Eki 2026)" },
@@ -14033,7 +14033,7 @@ window.DEVLETLER = [
     { kimlik:"m-021663", odak_yer:["Preslav"], t:"0997-01-01", tur:"hukumdar", b:"Roman'ın ölümünün ardından Samuil Bulgar imparatoru ilan edildi.", kaynak:"Larousse, Encyclopédie, «Ohrid» https://www.larousse.fr/encyclopedie/ville/Ohrid/135945 — «siège d'un patriarcat du règne du tsar Samuel (997-1014)» ; https://en.wikipedia.org/wiki/First_Bulgarian_Empire (Whittow 1996)" },
     { kimlik:"m-021752", odak_yer:["Preslav"], t:"1014-01-01", tur:"savas", b:"Kleidion Savaşı'nda Nikephoros Xiphias Bulgar savunmasını arkadan aşıp Samuil'in ordusunu yendi.", kaynak:"A. Kazhdan (ed.), The Oxford Dictionary of Byzantium, Oxford University Press 1991, «Samuel of Bulgaria» (A. Kazhdan, C. M. Brand) https://www.oxfordreference.com/display/10.1093/acref/9780195046526.001.0001/acref-9780195046526-e-4811 — «The decisive blow fell in July 1014, when Basil annihilated the Bulgarian army at Belasica» ; https://en.wikipedia.org/wiki/Battle_of_Kleidion (Savvidis 1994)", ic_not_t:"gün yalnız güvensiz kaynakta: 1014-07-29; güvenilir kaynağın tarihi: 1014-07; 14 Ekim 2026 Emre kararıyla yıla indirildi (TEYIT-KARAR-1014)" },
     { kimlik:"m-021755", odak_yer:["Preslav"], t:"1014-10-06", tur:"hukumdar", b:"Samuil, Kleidion'da esir alınan askerlerinin kör edilmiş hâlini görmenin etkisiyle öldü; yerine Gavril Radomir geçti.", kaynak:"https://en.wikipedia.org/wiki/Battle_of_Kleidion (Runciman 1930, History of the First Bulgarian Empire, s.242; Dobrev 2004, Palaeobulgarica)" },
-    { kimlik:"m-021775", odak_yer:["Ohri"], t:"1018-01-01", tur:"son", b:"II. Basileios Ohri'ye girdi; Bulgar toprakları Bizans'a ilhak edildi" }
+    { kimlik:"m-021775", odak_yer:["Ohri"], t:"1018-01-01", tur:"son", b:"II. Basileios Ohri'ye girdi; Bulgar toprakları Bizans'a ilhak edildi", kaynak:"yıl künyeden: TDV «Bulgaristan»; Hrvatska enciklopedija «Samuilo»: 1018 [yalnız yıl teyitli; gün teyitsiz]" }
   ]
 },
 { id:"duklja", ad:"Duklja (Zeta) Prensliği/Krallığı", tur:"krallik", bolge:"balkanlar",
@@ -14045,7 +14045,7 @@ window.DEVLETLER = [
   ozet:"Bugünkü Karadağ'da Stefan Vojislav'ın Bizans'a karşı kurduğu Sırp-Slav devleti; 1077'de krallık oldu, Kral Bodin döneminde Bosna ve Raşka'ya uzandı. Stefan Nemanja 1186'da Duklja şehirlerini alarak ülkeyi Raşka'ya kattı.",
   kaynak:"TDV — 'SIRBİSTAN' — https://islamansiklopedisi.org.tr/sirbistan · Hrvatska enciklopedija — 'Vojislav, Stefan' — https://www.enciklopedija.hr/clanak/vojislav-stefan · Hrvatska enciklopedija — 'Stefan Nemanja' — https://www.enciklopedija.hr/clanak/stefan-nemanja · Hrvatska enciklopedija — 'Duklja' — https://www.enciklopedija.hr/clanak/duklja",
   kronoloji:[
-    { kimlik:"m-021865", odak_yer:["Doclea (Podgorica yakını)"], t:"1036-01-01", tur:"kurulus", b:"Stefan Vojislav Bizans'a bağlılığı reddetti, Duklja'da Slav boylarını topladı" },
+    { kimlik:"m-021865", odak_yer:["Doclea (Podgorica yakını)"], t:"1036-01-01", tur:"kurulus", b:"Stefan Vojislav Bizans'a bağlılığı reddetti, Duklja'da Slav boylarını topladı", kaynak:"yıl künyeden: TDV «Sırbistan»: 1036 (Hrvatska enciklopedija yaklaşık 1031 der) [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-021910", odak_yer:["Doclea (Podgorica yakını)"], t:"1042-01-01", tur:"savas", b:"Stefan Vojislav, Bizans destekli Slav beylerinin birleşik ordusunu yenip Duklja'nın bağımsızlığını pekiştirdi.", kaynak:"https://en.wikipedia.org/wiki/Duklja (Curta 2006; Fine 1983)" },
     { kimlik:"m-022092", odak_yer:["Makedonya"], t:"1072-01-01", tur:"isyan", b:"Bodin Makedonya'daki Bulgar ayaklanmasına katıldı; Duklja Kronikası onun 'Çar III. Petar' ilan edildiğini anlatır.", kaynak:"https://en.wikipedia.org/wiki/Duklja (Curta 2006; Fine 1983; Skylitzes Continuatus)" },
     { kimlik:"m-022136", odak_yer:["Doclea (Podgorica yakını)"], t:"1077-01-01", tur:"hukumdar", b:"Duklja (Zeta) Konstantin Bodin yönetiminde krallık oldu" },
@@ -14054,7 +14054,7 @@ window.DEVLETLER = [
     { kimlik:"m-022314", odak_yer:["Doclea (Podgorica yakını)"], t:"1101-01-01", tur:"hukumdar", b:"Kral Bodin öldü (yaklaşık); ardından Dobroslav II ve veraset kavgaları başladı, Duklja zayıfladı.", kaynak:"https://en.wikipedia.org/wiki/Duklja (Curta 2006; Fine 1983)" },
     { kimlik:"m-022581", odak_yer:["Doclea (Podgorica yakını)"], t:"1146-01-01", tur:"hukumdar", b:"Gradinja öldü; Radoslav yalnızca knez unvanıyla yönetmeye başladı, Duklja Bizans-Raşka mücadelesinin sahası oldu.", kaynak:"https://en.wikipedia.org/wiki/Duklja (Fine 1987)" },
     { kimlik:"m-022722", odak_yer:["Doclea (Podgorica yakını)"], t:"1166-01-01", tur:"toprak-kayip", b:"Raşka (Nemanjić) Duklja topraklarının büyük bölümünü işgal etti.", kaynak:"https://en.wikipedia.org/wiki/Duklja (Fine 1987)" },
-    { kimlik:"m-022846", odak_yer:["Doclea (Podgorica yakını)"], t:"1186-01-01", tur:"son", b:"Stefan Nemanja Duklja'nın fethini tamamladı; ülke Raşka'ya katıldı" }
+    { kimlik:"m-022846", odak_yer:["Doclea (Podgorica yakını)"], t:"1186-01-01", tur:"son", b:"Stefan Nemanja Duklja'nın fethini tamamladı; ülke Raşka'ya katıldı", kaynak:"yıl künyeden: Hrvatska enciklopedija «Stefan Nemanja»: 1186 [yalnız yıl teyitli; gün teyitsiz]" }
   ]
 },
 { id:"hirvatistan-kralligi", ad:"Hırvatistan Krallığı", tur:"krallik", bolge:"balkanlar",
@@ -14066,7 +14066,7 @@ window.DEVLETLER = [
   ozet:"Tomislav'ın papa mektubunda 'Hırvatların kralı' diye anıldığı 925'ten itibaren krallık; Trpimirović ve Svetoslavić hanedanları yönetti. Son kral Petar'ın 1097'de Gvozd'da ölümünden sonra Macar kralı Koloman 1102'de Biograd'da Hırvatistan ve Dalmaçya kralı olarak taç giydi.",
   kaynak:"Hrvatska enciklopedija — 'Tomislav' — https://www.enciklopedija.hr/clanak/tomislav · Hrvatska enciklopedija — 'Koloman' — https://www.enciklopedija.hr/clanak/koloman · Hrvatska enciklopedija — 'Pacta conventa' — https://www.enciklopedija.hr/clanak/pacta-conventa",
   kronoloji:[
-    { kimlik:"m-021290", odak_yer:["Knin"], t:"0925-01-01", tur:"kurulus", b:"Papa X. Ioannes'in mektubunda Tomislav 'Hırvatların kralı' diye anıldı" },
+    { kimlik:"m-021290", odak_yer:["Knin"], t:"0925-01-01", tur:"kurulus", b:"Papa X. Ioannes'in mektubunda Tomislav 'Hırvatların kralı' diye anıldı", kaynak:"yıl künyeden: Hrvatska enciklopedija «Tomislav»: 925 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-022009", odak_yer:["Hırvatistan","Dalmaçya"], t:"1060-01-01", tur:"toprak-kazanc", b:"Petar Krešimir IV Dalmaçya şehirlerinin denetimini aldı; krallık adı resmen Hırvatistan ve Dalmaçya Krallığı oldu.", kaynak:"https://en.wikipedia.org/wiki/Kingdom_of_Croatia_(925%E2%80%931102) (Margetić 1999, s.204; Fine 1991, s.279)" },
     { kimlik:"m-022108", odak_yer:["Knin"], t:"1074-01-01", tur:"hanedan", b:"Trpimirović hanedanının kesintisiz ana kolu sona erdi" },
     { kimlik:"m-022121", odak_yer:["Hırvatistan","Dalmaçya","Solin"], t:"1075-10-08", tur:"hukumdar", b:"Dmitar Zvonimir Solin'deki kilisede Hırvatistan ve Dalmaçya kralı olarak taç giydi.", kaynak:"https://en.wikipedia.org/wiki/Kingdom_of_Croatia_(925%E2%80%931102) (Margetić 1999, s.205-206)" },
@@ -14074,7 +14074,7 @@ window.DEVLETLER = [
     { kimlik:"m-022229", odak_yer:["Knin"], t:"1091-01-01", tur:"isgal", b:"Macar kralı I. László Drava'yı aşıp Slavonya'yı fethetti; ilerleyişi Gvozd Dağı'nda durdu. Aynı yıl Trpimirović hanedanının son kralı II. Stjepan öldü.", kaynak:"https://en.wikipedia.org/wiki/Kingdom_of_Croatia_(925%E2%80%931102) (Thomas Archidiaconus ch.17; Margetić 1999, s.213; Budak 1994, s.77)" },
     { kimlik:"m-022244", odak_yer:["Knin"], t:"1093-01-01", tur:"hukumdar", b:"Hırvat soyluları Petar Snačić'i kral seçti.", kaynak:"https://en.wikipedia.org/wiki/Kingdom_of_Croatia_(925%E2%80%931102) (Klaić 1975, s.508-509)" },
     { kimlik:"m-022271", odak_yer:["Knin"], t:"1097-01-01", tur:"savas", b:"Macar kralı Kálmán Gvozd Dağı Savaşı'nda Petar'ın ordusunu yendi; Petar öldü.", kaynak:"https://en.wikipedia.org/wiki/Kingdom_of_Croatia_(925%E2%80%931102) (Thomas Archidiaconus; Klaić 1975)" },
-    { kimlik:"m-022321", odak_yer:["Knin"], t:"1102-01-01", tur:"son", b:"Hırvat tacı Arpad hanedanına geçti; Macaristan ile şahsi birlik" }
+    { kimlik:"m-022321", odak_yer:["Knin"], t:"1102-01-01", tur:"son", b:"Hırvat tacı Arpad hanedanına geçti; Macaristan ile şahsi birlik", kaynak:"yıl künyeden: Hrvatska enciklopedija «Koloman»: 1102 [yalnız yıl teyitli; gün teyitsiz]" }
   ]
 },
 // ── ONCE1281-AVRUPA (birleştiren KUNYE-1945-0930, 30 Eylül 2026) ──
@@ -14086,7 +14086,7 @@ window.DEVLETLER = [
   ozet:"Kiev Rus'unun kuzeydoğusunda, Andrey Bogolyubski'nin 1157'de Rostov-Suzdal'ı alıp Vladimir'i başkent yaptığı knezlik; 1169'da Kiev'i yağmaladı, 1238'de Tatarlarca yakıldı ve Altın Orda tâbiiyetinde 'Büyük Vladimir Knezliği' olarak sürdü.",
   kaynak:"Hrvatska enciklopedija — 'Vladimir (grad)' — https://www.enciklopedija.hr/clanak/vladimir-grad · Encyclopedia of Ukraine — 'Andrei Bogoliubskii' — https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CA%5CN%5CAndreiBogoliubskii.htm",
   kronoloji:[
-    { kimlik:"m-022649", odak_yer:["Vladimir","Rostov","Suzdal"], t:"1157-01-01", tur:"kurulus", b:"Andrey Bogolyubski Rostov-Suzdal'ı birleştirdi, Vladimir başkent oldu" },
+    { kimlik:"m-022649", odak_yer:["Vladimir","Rostov","Suzdal"], t:"1157-01-01", tur:"kurulus", b:"Andrey Bogolyubski Rostov-Suzdal'ı birleştirdi, Vladimir başkent oldu", kaynak:"yıl künyeden: Hrvatska enciklopedija «Vladimir (grad)»: 1157 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-022729", odak_yer:["Vladimir","Kiev"], t:"1169-01-01", tur:"isgal", b:"Andrey Bogolyubski'nin kurduğu koalisyon Kiev'i yağmaladı; Kiev'in eski başkentlik statüsü fiilen Vladimir'e geçti (kaynaklar Mart 1169 der).", kaynak:"https://www.encyclopediaofukraine.com/pages%5CA%5CN%5CAndreiBogoliubskii.htm ; https://en.wikipedia.org/wiki/Andrey_Bogolyubsky" },
     { kimlik:"m-022758", odak_yer:["Vladimir"], t:"1174-01-01", tur:"hukumdar", b:"Andrey Bogolyubski boyarları tarafından Bogolyubovo'da öldürüldü; 1174-1177 arası taht mücadelesi başladı (kesin gün kaynaklarda 28/29 Haziran olarak çelişir).", kaynak:"https://www.encyclopediaofukraine.com/pages%5CA%5CN%5CAndreiBogoliubskii.htm ; https://en.wikipedia.org/wiki/Vladimir-Suzdal" },
     { kimlik:"m-022779", odak_yer:["Ryazan","Murom"], t:"1176-01-01", tur:"hukumdar", b:"Vsevolod Büyük Yuva taht mücadelesini kazandı; 1212'ye dek süren saltanatında Andrey'in merkezileştirme siyasetini sürdürüp Murom ve Ryazan'ı itaat altına aldı.", kaynak:"https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/vsevolod-iii ; https://en.wikipedia.org/wiki/Vladimir-Suzdal" },
