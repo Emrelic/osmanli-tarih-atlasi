@@ -1,14 +1,13 @@
-﻿# EMRELIC raporu — 19.12.2026 — EMRELIC 19 ARALIK (devir)
-## Yapılan
-Ölçüm: ana ağaç C:\atlas main'de 4647 commit geride, 2205 commit'siz dosya (eski, kirli); 98 worktree, itilmemiş commit 0. Silme yapılmadı.
-Yaslama "kesim hatası" araştırması (emrelic-yaslama-wip-1219 @524927b10, yerel sunucu, ?gun=1923-09-01): bu günde "kesilemedi" uyarısı ÇIKMADI; 356 kayıt önbellekte, 97 atlanan (96 "yön doğrulanamadı", 1 "kaba hat işgal"), kesim hatası 0. Yani 355/497 bu günde yeniden üretilemedi — MAC hangi günde ölçtü bilmek gerek.
-Bulunan gerçek hata: polygon-clipping 0.15.7 "Unable to find segment ... in SweepLine tree" (union/difference, kıl payı çakışan kenar); 'gövdesi birleştirilemedi' olarak 6+ devlette (tbmm-turkiye, sovyet-rusya, yugoslavya, irak-kralligi, fransa-cumhuriyet) ve 21 şerit "kurulamadı" (d1923/d1950 küçük/uzak hatlar). _dYaslaAdim'in catch'i her istisnayı "kesim hatası"na çeviriyor (TypeError dahil), ayrım yok.
-En uzun tek adım 21 sn (adimMax 21025 ms) → sekme donması.
+# EMRELIC raporu — 19.12.2026 23:35 — EMRELIC 19 ARALIK
+## Yapılan (dal + commit)
+- Kronoloji boşluk dalgası 1: emrelic-kron-bosluk-1219 @d2baf7b52 (origin'de): 16 devlete 85 madde; KASA reddi giderildi (25 odak_yer kaldırıldı, paket yenile + damga); odak_olc 0, denetle_yayin temiz (çıkış 0). Tavan açılmadı.
+- Eski EMRELIC CLI oturumları 14/16/17/18 Aralık kapatıldı (PID 4184, 13264, 7280, 2708; Emre "kapat" dedi). 19 Aralık (8892) açık.
 ## Yapılmakta / yarım
-Kök neden kesinleşmedi (yalnız 1923-09-01 denendi). Sahip: EMRELIC; bitiş: MAC'in ölçtüğü gün + konsol 'kesilemedi' iletisi.
+- Yok (dal KASA'ya yeniden bildirilmeyi bekliyor: kapı kararı KASA'nın).
+- 98 eski worktree: commit'siz dosyalı (çoğu 33-40 dosya, agent-*), itilmemiş commit 0; ana checkout C:\atlas 2205 commit'siz dosya. Silinmedi, sahibi Emre kararı.
 ## Yapılacak
-catch'e istisna iletisini atlanan metnine yaz (küçük değişiklik, worktree'de); MAC'ten ölçüm günü; hat yazma 113'lük liste gelene kadar bekler.
+- Yaslama "kesim hatası" araştırması (MAC 1923-09-01 ve 2000-01-01); dalga 2 (Aborijin/Amazon). İkisi de koordinatör emrini bekliyor.
 ## Emre'den beklenen
-#229 a/b · Cambridge/Brill
+- künye f/t çelişki kararları (CELISKI-DEFTERI); luwu Matano kaynak s.5 kontrolü; worktree silme onayı (emrelic-kron-bosluk-1219 yerel worktree'si ExitWorktree'de silinemedi: yerel dal adı farklı).
 ## Ölçülemeyen
-Oturum araçları (list_sessions/archive/RemoteControl) bu ortamda yok: oturum listeleme, emekli etme, ad verme, Remote Control YAPILMADI. Haftalık kullanım.
+- Remote Control, oturum başlığı, arşivleme: bu ortamda oturum araçları yok (yapılamadı); uzaktaki eski oturumları arşivleyemedim.
