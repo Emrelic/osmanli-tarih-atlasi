@@ -44,3 +44,8 @@ Claude in Chrome ile Treccani okundu (açılıyor); yalnız 3 olgu teyit edildi,
 | O20 Franche-Comté | GERÇEK (kısmen); t=1674 fiilî / 1678 hukukî çelişkisi | Treccani "Franca contea" |
 
 Prusya (O05/O06) sayfası metin kesildiği için okunamadı. TDV/HLS/DergiPark/ICTY denenmedi.
+
+### Chrome turu 2 (19.12.2026, koordinatör onayıyla)
+- O05/O06 Prusya: Treccani "Prussia" 1618 şahsî birlik (bitişik olmayan iki devlet) ve Ren-Vestfalya varlıklarını doğruluyor; 1772 ve 1815/1866 köprüsü bulunamadı (Treccani slug tahminleri 404/boş; DB/HLS denenmedi). Çift teyit YOK.
+- O25 Gyula: TDV "Tımışvar" Göle sancağını ve 1566 fethini veriyor; gün (2 mi 10 Eylül mü) bulunamadı.
+- O45/O46 (ICTY), O52 (İspanya), O09 Tirol, O10 Freiburg: bu turda okunmadı (zaman/bütçe). Kalan her şey OKUNAMADI.
