@@ -393,7 +393,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-015728","toprak":true,  devlet:"napoli", t:"1861-02-13", b:"Gaeta'nın düşüşü — Bourbon direnişinin sonu", tur:"son", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["napoli","askeri","son","konu-askeri","konu-siyasi"],
   d:"II. Francesco'nun sığındığı son kale Gaeta, üç aylık kuşatmanın ardından İtalyan-Piyemonte kuvvetlerine teslim oldu; kral sürgüne çıktı. İki Sicilya Krallığı'nın altı yüzyıllık kesintisiz siyasî varlığı böylece fiilen sona erdi.",
-  kaynak:"data/devletler.js `napoli` (t:\"1861-02-13\") — dosyanın kendi kapanış tarihiyle birebir uyumlu", yer_kon:[41.213,13.571], ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: DBI: \"capitolazione, conclusa il 13 febbr. 1861\" cümlesi okundu; atlas günüyle uyumlu. Tek kaynak; ikinci kaynak okunmadı." },
+  kaynak:"Enciclopedia Italiana (1933), «Gaeta», Treccani, https://www.treccani.it/enciclopedia/gaeta_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 13 Şubat (1860-61 kuşatması)", yer_kon:[41.213,13.571], ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: DBI: \"capitolazione, conclusa il 13 febbr. 1861\" cümlesi okundu; atlas günüyle uyumlu. Tek kaynak; ikinci kaynak okunmadı." },
 
 // ══════════════════════════════════════════════════════════════════
 // III. CENOVA (CENEVİZ) CUMHURİYETİ (Cenova)
@@ -412,12 +412,12 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-007848","toprak":false,  devlet:"cenova", t:"1298-09-08", b:"Curzola deniz zaferi — Venedik rekabetinin zirvesi", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["ceneviz","askeri","konu-askeri"],
   d:"Dalmaçya açıklarında Venedik donanmasını ağır yenilgiye uğratan Cenova, esirler arasında yakaladığı Marco Polo'yu Cenova zindanına attı — Polo seyahatnâmesini burada bir hücre arkadaşına dikte ettirdi. İki cumhuriyetin bir asrı aşan deniz rekabeti bu zaferle zirveye çıktı.",
-  kaynak:"data/kronoloji_venedik.js aynı olayı `dunya:2` ile kaydediyor — burada aynı değer kullanıldı; gün ayrıca DOĞRULANMADI", yer_id:"Korçula (Kurzola)" },
+  kaynak:"Enciclopedia Italiana (Treccani) «Curzola», https://www.treccani.it/enciclopedia/curzola_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 8 Eylül 1298", yer_id:"Korçula (Kurzola)" },
 
 { kimlik:"m-008374","toprak":true,  devlet:"cenova", t:"1266-01-01", b:"Kefe kolonisinin kurulması", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["ceneviz","ekonomi","toprak-kazanc","konu-askeri","konu-ekonomi"],
   d:"Cenova, Kırım'ın güney kıyısında Kefe (Caffa) kolonisini kurdu; koloni bir buçuk asır boyunca cumhuriyetin Karadeniz-İpek Yolu ticaretindeki en kârlı üssü ve Doğu Avrupa köle ticaretinin ana limanı olacaktı.",
-  kaynak:"TDV «Kefe»: 1266 civarı (önceki oturumda okundu) · Enciclopedia Italiana (1930) «Caffa», https://www.treccani.it/enciclopedia/caffa_(Enciclopedia-Italiana)/ · Encyclopaedia Britannica 11. baskı (1911) «Theodosia», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Theodosia (19.12.2026 okundu). Kaynağın verdiği: 1266'dan kısa süre sonra [yalnız yıl düzeyinde, yaklaşık; gün teyitsiz]", ic_not:"Hakemli karar 19.12.2026 (HAVVA, #193): 1346-01-01 → 1266-01-01. TDV, Enciclopedia Italiana ve EB1911 1266 civarını verir; harita da Kefe'yi 1266'dan Ceneviz gösterir.", yer_id:"Kefe" },
+  kaynak:"A. T. Özcan, «Altın Orda Hanlığı Zamanında Karadeniz'in Kafkasya Sahillerinde Cenovalı Tüccarlar», Marmara Türkiyat Araştırmaları Dergisi VII/1 (2020), s. 91-105, doi:10.16985/mtad.752865, https://dergipark.org.tr/en/download/article-file/1151076 (19.12.2026 okundu; hakemli): yerleşme izni 1266 ile 1268 arasında · TDV «Kefe»: 1266 civarı (önceki oturumda okundu) · Enciclopedia Italiana (1930) «Caffa», https://www.treccani.it/enciclopedia/caffa_(Enciclopedia-Italiana)/ · Encyclopaedia Britannica 11. baskı (1911) «Theodosia», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Theodosia (19.12.2026 okundu). Kaynağın verdiği: 1266'dan kısa süre sonra [yalnız yıl düzeyinde, yaklaşık; gün teyitsiz]", ic_not:"Hakemli karar 19.12.2026 (HAVVA, #193): Ölçüt yeniden bakıldı: hakemli güncel kaynak Özcan 2020 izni 1266-1268 arasına koyar, kesin yıl tartışmalıdır; 1266 alt sınırdır. 1346-01-01 → 1266-01-01. TDV, Enciclopedia Italiana ve EB1911 1266 civarını verir; harita da Kefe'yi 1266'dan Ceneviz gösterir.", yer_id:"Kefe" },
 
 { kimlik:"m-008390","toprak":false,  devlet:"cenova", t:"1347-01-01", b:"Kefe kuşatması ve Kara Ölüm'ün Avrupa'ya taşınması", tur:"salgin", onem:3, dunya:4, ic_not_dunya:"KRON-DUNYA-BOLGE-1109: 5→4 — Kara Ölüm 1346 Altın Orda maddesinde 5; aynı salgının tekrarları 4", kapsam:"dis", yer_id:"",
   etiket:["ceneviz","kriz","salgin","konu-siyasi","afet","afet-salgin"],
@@ -427,7 +427,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-008759","toprak":true,  devlet:"cenova", t:"1379-08-16", b:"Chioggia'nın ele geçirilmesi — Venedik lagününe girilmesi", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["ceneviz","askeri","konu-askeri"],
   d:"Macaristan ve Padova ile ittifak hâlindeki Cenova donanması Chioggia'yı ele geçirip Venedik lagününün içine kadar girdi — cumhuriyet tarihinin Venedik'e en yaklaştığı andır. Ama Venedik'in çaresizlik içinde topladığı yeni donanma bir yıl içinde dengeyi tersine çevirecekti.",
-  kaynak:"data/kronoloji_venedik.js aynı kuşatmayı anlatıyor (Venedik perspektifinden); gün DOĞRULANMADI, dunya değeri Venedik dosyasıyla uyumlu tutuldu (dunya:2)", yer_kon:[45.219,12.279] },
+  kaynak:"Storia di Venezia (Treccani) «La lotta contro Genova», https://www.treccani.it/enciclopedia/la-lotta-contro-genova_(Storia-di-Venezia)/ (19.12.2026 okundu). Kaynağın verdiği: 16 Ağustos 1379", yer_kon:[45.219,12.279] },
 
 { kimlik:"m-008788","toprak":false,  devlet:"cenova", t:"1381-08-08", b:"Torino Barışı — Chioggia Savaşı'nın sona ermesi", tur:"antlasma", onem:4, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["ceneviz","antlasma","konu-diplomasi"],
@@ -443,7 +443,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-009757", devlet:"cenova", t:"1346-06-15", b:"Sakız Adası'nın Maona şirketi idaresine geçmesi", tur:"idari", onem:3, dunya:2, kapsam:"ic", yer_id:"",
   etiket:["ceneviz","ekonomi","konu-idari","konu-ekonomi"],
   d:"Cenova'nın Ege'deki en değerli kolonisi Sakız (Chios), doğrudan devlet yönetimi yerine Giustiniani ailesinin başını çektiği bir hissedarlar şirketi olan Maona'nın idaresine bırakıldı — ortaçağ Avrupa'sının erken bir özel-sermaye sömürgecilik modelidir.",
-  kaynak:"TDV «Sakız Adası» (A. F. Örenç, c. 36, s. 6-10): 15-21 Haziran 1346 (önceki oturumda okundu) · Encyclopaedia Britannica 11. baskı (1911) «Chios», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Chios · Enciclopedia Italiana (1933) «Genova», https://www.treccani.it/enciclopedia/genova_(Enciclopedia-Italiana)/ (19.12.2026 okundu): 1346", ic_not:"Hakemli karar 19.12.2026 (HAVVA, #193): 1455-01-01 → 1346-06-15. TDV günü, EB1911 ve Enciclopedia Italiana yılı verir; 1455 için dayanak bulunamadı; harita da 1346-06-15 gösterir.", yer_id:"Sakız" },
+  kaynak:"Frankika (École française d'Athènes) «Occupation de Chios (1346-1566)», https://frankika.efa.gr/en/node/14709 (19.12.2026 okundu; Argenti 1958'in Ceneviz arşiv belgeleri) · TDV «Sakız Adası» (A. F. Örenç, c. 36, s. 6-10): 15-21 Haziran 1346 (önceki oturumda okundu) · Encyclopaedia Britannica 11. baskı (1911) «Chios», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Chios · Enciclopedia Italiana (1933) «Genova», https://www.treccani.it/enciclopedia/genova_(Enciclopedia-Italiana)/ (19.12.2026 okundu): 1346", ic_not:"Hakemli karar 19.12.2026 (HAVVA, #193): Ölçüt yeniden bakıldı: 1346 yılı güncel akademik kaynakta (École française d'Athènes) teyitli; 15 Haziran günü yalnız TDV'dendir. 1455-01-01 → 1346-06-15. TDV günü, EB1911 ve Enciclopedia Italiana yılı verir; 1455 için dayanak bulunamadı; harita da 1346-06-15 gösterir.", yer_id:"Sakız" },
 
 { kimlik:"m-009810","toprak":true,  devlet:"cenova", t:"1459-06-20", b:"Amasra kolonisinin Osmanlı'ya düşmesi", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["ceneviz","toprak-kayip","konu-askeri"],
@@ -497,7 +497,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-008996", devlet:"milano-dukaligi", t:"1395-05-11", b:"Gian Galeazzo Visconti'nin dük unvanını alması", tur:"kurulus", onem:5, dunya:3, kapsam:"ic", yer_id:"Milano",
   etiket:["milano","hanedan","kurulus","konu-siyasi","konu-hanedan"],
   d:"Visconti hanedanının başındaki Gian Galeazzo, İmparator Wenceslaus'tan büyük bir meblağ karşılığında \"Milano Dükü\" unvanını satın aldı; şehir devletinden hanedanlığa geçiş resmileşti. Gian Galeazzo, ölümüne kadar (1402) dükalığı Kuzey ve Orta İtalya'nın en güçlü devletine dönüştürecekti.",
-  kaynak:"data/devletler.js `milano-dukaligi` embedded kronoloji: \"Gian Galeazzo Visconti, İmparator Wenceslaus'tan dük unvanını satın aldı\"", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-52) BULUNDU, tek kaynak, çift teyit YOK: 11 Mayıs 1395; \"L'11 maggio 1395 ... l'atteso riconoscimento fu concesso\"; DBI Gian Galeazzo Visconti, T gian-galeazzo-visconti-duca-di-milano_(Dizionario-Biografico)/" },
+  kaynak:"Dizionario Biografico degli Italiani, «Gian Galeazzo Visconti», Treccani, https://www.treccani.it/enciclopedia/gian-galeazzo-visconti-duca-di-milano_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 11 Mayıs 1395", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-52) BULUNDU, tek kaynak, çift teyit YOK: 11 Mayıs 1395; \"L'11 maggio 1395 ... l'atteso riconoscimento fu concesso\"; DBI Gian Galeazzo Visconti, T gian-galeazzo-visconti-duca-di-milano_(Dizionario-Biografico)/" },
 
 { kimlik:"m-009117","toprak":false,  devlet:"milano-dukaligi", t:"1402-09-03", b:"Gian Galeazzo'nun ölümü — genişlemenin durması", tur:"olum", onem:4, dunya:2, kapsam:"ic", yer_id:"Milano",
   etiket:["milano","hanedan","konu-kisiler","konu-hanedan","afet","afet-salgin"],
@@ -562,7 +562,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-010970","toprak":true,  devlet:"milano-dukaligi", t:"1535-11-01", b:"Son Sforza dükünün ölümü — Milano'nun İspanyol tacına katılması", tur:"bolunme", onem:5, dunya:4, kapsam:"dis", yer_id:"Milano",
   etiket:["milano","hanedan","toprak-kayip","konu-askeri","konu-siyasi","konu-kisiler","konu-hanedan"],
   d:"Francesco II Sforza'nın varissiz ölümüyle hanedan sona erdi; İmparator V. Karl dükalığı doğrudan kendi tacına (sonradan oğlu İspanya Kralı II. Felipe'ye) kattı. Milano bundan sonra bağımsız bir hanedanlık değil, İspanyol-Habsburg imparatorluğunun bir eyaleti olarak yönetilecekti.",
-  kaynak:"data/devletler.js `milano-dukaligi` embedded kronoloji: \"Son Sforza dükü öldü, V. Karl dükalığı İspanyol tacına kattı\"", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-54) BULUNDU, tek kaynak, çift teyit YOK: 1/2 Kasım 1535 gecesi ölüm; \"nella notte tra il 1° e il 2 nov. 1535\"; DBI Francesco II Sforza, T francesco-ii-sforza-duca-di-milano_(Dizionario-Biografico)/" },
+  kaynak:"G. Benzoni, Dizionario Biografico degli Italiani (Treccani) «Francesco II Sforza», https://www.treccani.it/enciclopedia/francesco-ii-sforza-duca-di-milano_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 1 Kasım'ı 2 Kasım 1535'e bağlayan gece", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-54) BULUNDU, tek kaynak, çift teyit YOK: 1/2 Kasım 1535 gecesi ölüm; \"nella notte tra il 1° e il 2 nov. 1535\"; DBI Francesco II Sforza, T francesco-ii-sforza-duca-di-milano_(Dizionario-Biografico)/" },
 
 { kimlik:"m-011362", devlet:"milano-dukaligi", t:"1559-04-03", b:"Cateau-Cambrésis Antlaşması — İspanyol Milano'sunun teyidi", tur:"antlasma", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["milano","antlasma","diplomasi","konu-diplomasi"],
@@ -765,7 +765,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-007355","toprak":false,  devlet:"siena", t:"1260-09-04", b:"Montaperti Savaşı — Siena'nın Floransa'yı ağır yenilgiye uğratması", tur:"savas", onem:5, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["siena","askeri","konu-askeri"],
   d:"Ghibelline (İmparator yanlısı) Siena, sürgündeki Floransalı Ghibellinelerin ve Napoli Kralı Manfred'in desteğiyle Guelph (Papa yanlısı) Floransa ordusunu Montaperti'de ağır bir yenilgiye uğrattı— Dante bu savaşın kanla kızaran Arbia nehrini \\\"İlahi Komedya\\\"da anacaktı. Zafer kısa sürdü: dokuz yıl sonra Floransa aynı ittifak dengesiyle intikamını alacaktı.", ic_not_d:"(Bu olay `data/devletler.js`de zaten kayıtlı; pencere öncesi (1260) olduğu için açılış madde olarak, sonraki dönemin arka planını vermek üzere alındı.)",
-  kaynak:"data/devletler.js `siena` embedded kronoloji: \"Montaperti Savaşı'nda Floransa'yı ağır yenilgiye uğrattı\"", yer_kon:[43.32,11.451], ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-60) BULUNDU, tek kaynak, çift teyit YOK: 4 Eylül 1260; \"Il 4 settembre 1260 a Montaperti\"; DBI Provenzano Salvani, T provenzano-salvani_(Dizionario-Biografico)/" },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911), «Siena», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Siena (19.12.2026 okundu). Kaynağın verdiği: 4 Eylül 1260", yer_kon:[43.32,11.451], ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-60) BULUNDU, tek kaynak, çift teyit YOK: 4 Eylül 1260; \"Il 4 settembre 1260 a Montaperti\"; DBI Provenzano Salvani, T provenzano-salvani_(Dizionario-Biografico)/" },
 
 { kimlik:"m-008411","toprak":false,  devlet:"siena", t:"1348-01-01", b:"Kara Ölüm'ün Siena'yı vurması — katedral genişletme projesinin terki", tur:"salgin", onem:4, dunya:2, kapsam:"ic", yer_id:"",
   etiket:["siena","kriz","mimari","konu-siyasi","konu-imar","afet","afet-salgin"],
@@ -775,7 +775,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-011277","toprak":true,  devlet:"siena", t:"1555-04-17", b:"Siena'nın Floransa-İspanyol kuvvetlerine teslimi", tur:"son", onem:5, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["siena","askeri","son","konu-askeri","konu-siyasi"],
   d:"Cosimo I'in Floransa'sı ile İspanya'nın müttefik kuvvetleri, on dört ay süren açlık kuşatmasının ardından cumhuriyeti teslim aldı; birkaç yıl sonra Cateau-Cambrésis Antlaşması Siena'yı resmen Toskana Büyük Dükalığı'na kattı. Üç yüz elli yıllık bağımsız cumhuriyet tarihi böylece sona erdi.",
-  kaynak:"data/devletler.js `siena` (t:\"1555-04-17\"): \"Uzun kuşatma sonunda Floransa-İspanya kuvvetlerine teslim oldu\"", yer_id:"Siena", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-61) BULUNDU, tek kaynak, çift teyit YOK: 17 Nisan 1555; \"si arrese a C. I il 17 apr. 1555\"; DBI Cosimo I, T cosimo-i-de-medici-duca-di-firenze-granduca-di-toscana_(Dizionario-Biografico)/" },
+  kaynak:"Enciclopedia Italiana (1936), «Siena», Treccani, https://www.treccani.it/enciclopedia/siena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 17 Nisan 1555", yer_id:"Siena", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-61) BULUNDU, tek kaynak, çift teyit YOK: 17 Nisan 1555; \"si arrese a C. I il 17 apr. 1555\"; DBI Cosimo I, T cosimo-i-de-medici-duca-di-firenze-granduca-di-toscana_(Dizionario-Biografico)/" },
 
 { kimlik:"m-006983","toprak":true,  devlet:"ferrara", t:"1240-01-01", b:"Este ailesinin Ferrara'da beyliğini kurması", tur:"kurulus", onem:4, dunya:1, kapsam:"ic", yer_id:"",
   etiket:["ferrara","este","kurulus","konu-siyasi"],
@@ -844,7 +844,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-015443","toprak":false,  devlet:"sardinya-piyemonte", t:"1848-03-23", b:"I. Bağımsızlık Savaşı'nın başlaması", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["piyemonte","askeri","milliyetcilik","konu-askeri","konu-siyasi"],
   d:"Milano'nun Avusturya'ya karşı ayaklanmasından cesaret alan Carlo Alberto, Lombardiya'yı \"kurtarma\" gerekçesiyle Avusturya'ya savaş açtı; savaş bir yıl sonra Piyemonte'nin Novara'da ağır yenilgisiyle sonuçlanacak olsa da, İtalyan milliyetçi hareketinin ilk düzenli ordu-devlet girişimiydi.",
-  kaynak:"data/devletler.js `sardinya-piyemonte` embedded kronoloji: \"I. Bağımsızlık Savaşı'nda Avusturya'ya karşı savaştı\" (t:\"1848-03-23\")", yer_id:"Torino", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-68) BULUNDU, tek kaynak, çift teyit YOK: 23 Mart 1848 (savaş kararı); \"il 23 marzo ... decideva l'entrata in guerra\"; DBI Carlo Alberto, T carlo-alberto-re-di-sardegna_(Dizionario-Biografico)/" },
+  kaynak:"Enciclopedia Italiana (1933), «Italia», Treccani, https://www.treccani.it/enciclopedia/italia_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 23 Mart 1848", yer_id:"Torino", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-68) BULUNDU, tek kaynak, çift teyit YOK: 23 Mart 1848 (savaş kararı); \"il 23 marzo ... decideva l'entrata in guerra\"; DBI Carlo Alberto, T carlo-alberto-re-di-sardegna_(Dizionario-Biografico)/" },
 
 { kimlik:"m-015471","toprak":false,  devlet:"sardinya-piyemonte", t:"1849-03-23", b:"Novara Savaşı yenilgisi — Carlo Alberto'nun tahttan çekilmesi", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["piyemonte","askeri","konu-askeri"],

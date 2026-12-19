@@ -341,7 +341,7 @@ window.KRONOLOJI_BALKAN = [
 { taraflar: ["karadag", "shs-devleti"], kimlik:"m-017410","toprak":true,  t:"1918-11-26", b:"Podgorica Meclisi Sırbistan'la birleşmeyi oyladı — Karadağ Krallığı sona erdi", tur:"son",
   onem:5, dunya:3, kapsam:"dis", etiket:["son","siyaset","konu-siyasi"], yer_id:"Podgorica",
   d:"Avusturya-Macaristan işgaline uğrayan ve kralı sürgüne giden Karadağ'da, Podgorica'da toplanan olağanüstü meclis Kral Nikola'yı tahttan indirip Sırbistan Krallığı ile koşulsuz birleşmeyi oyladı.",
-  kaynak:"Yerel veri (data/devletler.js `karadag`, t:'1918-11-26') + kronoloji_sirbistan.js (1918-12-01, dunya:3) ile hizalandı." },
+  kaynak:"Hrvatska enciklopedija (Leksikografski zavod Miroslav Krleža), madde: crna-gora, https://www.enciklopedija.hr/clanak/crna-gora (19.12.2026 okundu). Kaynağın verdiği: 26 Kasım 1918 (Podgorica Büyük Millî Meclisi birleşmeyi ilan etti)" },
 
 // ═══════════════════════════════════════════════════════════════════
 // BULGAR ÇARLIĞI / İKİNCİ BULGAR İMPARATORLUĞU (1185-1396) — Asen hanedanı
@@ -980,7 +980,7 @@ window.KRONOLOJI_BALKAN = [
 { taraflar: ["osmanli", "yunanistan"], kimlik:"m-017463","toprak":true,  t:"1919-05-15", b:"İzmir'in işgali", tur:"savas",
   onem:5, dunya:4, kapsam:"dis", etiket:["askeri","savas","konu-askeri"], yer_id:"İzmir",
   d:"İtilâf devletlerinin onayıyla Yunan ordusu İzmir'e çıkarma yaptı; Hasan Tahsin'in attığı ilk kurşunla başlayan direniş, Türk Millî Mücadelesi'nin fitilini ateşledi. Yunanistan için bu işgal, 'Megali İdea' siyasetinin en ileri noktasıydı.",
-  kaynak:"data/olaylar_ek.js:86 ile birebir aynı olay, 1919-05-15 tarihiyle zaten doğrulanmış." },
+  kaynak:"W. Miller, The Ottoman Empire and its Successors 1801-1922 (1923), https://archive.org/stream/ottomanempireitsmill/ottomanempireitsmill_djvu.txt (19.12.2026 okundu). Kaynağın verdiği: Mayıs 1919 (Yunanlılar İzmir'e çıktı; şiddetli karşılık gördü) [yalnız yıl ve ay teyitli; gün teyitsiz]" },
 
 { kimlik:"m-017582","toprak":true,  odak_yer:["Edirne","İzmir"], taraflar:["yunanistan"], t:"1920-08-10", b:"Sevr Antlaşması", tur:"antlasma",
   onem:5, dunya:4, kapsam:"dis", etiket:["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"], yer_id:"", odak_kimlik:["yunanistan"], kapsam_genis:true,
