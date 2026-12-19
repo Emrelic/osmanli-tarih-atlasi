@@ -443,7 +443,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["egitim","bilim","kurulus","konu-siyasi","konu-bilim","konu-egitim"],
   yer_id:"Cenova",
   d:"Ligurya asıllı Papa IV. Sixtus'un beratıyla şehirde ilâhiyat derecesi verme yetkisi tanındı; Cenova Üniversitesi kuruluşunu bu tarihe bağlar. Cumhuriyet uzun süre kendi hukukçularını Bologna ve Pavia'ya göndermişti. Ticaret şehri, geç de olsa kendi eğitim kurumunu kurdu.",
-  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Epstein, Genoa and the Genoese ve Università di Genova kuruluş tarihçesi (kurum yayını)" },
+  kaynak:"Enciclopedia Italiana (1932) «GENOVA», https://www.treccani.it/enciclopedia/genova_(Enciclopedia-Italiana)/ · Enciclopedia dei Papi «SISTO IV», https://www.treccani.it/enciclopedia/sisto-iv_(Enciclopedia-dei-Papi)/ (19.12.2026 okundu). Kaynağın verdiği: Sisto IV 'XV. yy'da' Collegi'ye derece verme yetkisi; yıl verilmiyor; Sisto IV 9 Ağu 1471'de seçildi (t=1471-01-01 ondan önce) [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
 
 { kimlik:"m-010009","toprak":true,  taraflar:["cenova"], t:"1475-06-06",
   b:"Kefe'nin düşüşü — Ceneviz Karadeniz imparatorluğunun sonu",
@@ -533,7 +533,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["mimari","kultur","imar","konu-kultur","konu-imar"],
   yer_id:"Cenova",
   d:"Andrea Doria'nın Fassolo'daki sarayı, Perino del Vaga'nın freskleriyle donatıldı ve İtalya dışındaki hükümdarlara da örnek olan bir 'deniz kenarı prens konağı' tipi yarattı. Yapı, bir cumhuriyet vatandaşının krallara denk görünme iddiasıdır. Cenova soyluları bundan sonra sarayla rekabet edecekti.",
-  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: George L. Gorse, 'The Villa of Andrea Doria in Genoa', Art Bulletin 68 (1986)" },
+  kaynak:"Dizionario Biografico degli Italiani «DORIA, Andrea», https://www.treccani.it/enciclopedia/andrea-doria_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 1529 (ilk inşa evresi tamam); Perin del Vaga 1528-36 [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-010963","toprak":false,  taraflar:["cenova"], t:"1535-06-14",
   b:"Tunus seferine Ceneviz donanmasının katılması",
@@ -557,7 +557,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["mimari","denizcilik","teknoloji","imar","konu-askeri","konu-bilim","konu-imar"],
   yer_id:"Cenova",
   d:"Limanın girişindeki fener kulesi, 1514'te top ateşiyle yıkıldıktan sonra bugünkü hâliyle yeniden yapıldı; yetmiş yedi metrelik gövdesiyle yüzyıllarca dünyanın en yüksek deniz feneri kaldı. Yapı hem seyir yardımcısı hem de cumhuriyetin arması oldu. Lanterna bugün de Cenova'nın simgesidir.",
-  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Kirk, Genoa and the Sea" },
+  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Kirk, Genoa and the Sea; 19.12.2026: Treccani (Enciclopedia Italiana, Dizionario Biografico) ve EB1911'de arandı, bulunamadı" },
 
 { kimlik:"m-011137","toprak":false,  taraflar:["cenova"], t:"1547-01-02",
   b:"Fieschi Komplosu — Doria düzenine karşı başarısız darbe",
@@ -589,7 +589,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["mimari","sehircilik","kultur","imar","konu-kultur","konu-imar"],
   yer_id:"Cenova",
   d:"Cumhuriyet, en zengin ailelerin saraylarını tek bir eksende toplamak için Galeazzo Alessi'nin planına göre yeni bir cadde açtı; bugünkü Via Garibaldi. Cadde, bir şehrin soylu konutlarını devlet eliyle planladığı ilk Avrupa örneğidir ve Rubens'in 1622'de yayımladığı albümle bütün kıtaya yayıldı. Saraylar, resmî konuk ağırlama sırasına göre kayda geçirildi — 'Rolli' sistemi.",
-  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Ennio Poleggi, Strada Nuova, una lottizzazione del Cinquecento a Genova (Genova, 1968)" },
+  kaynak:"Enciclopedia Italiana (1932) «GENOVA», https://www.treccani.it/enciclopedia/genova_(Enciclopedia-Italiana)/ · Dizionario Biografico degli Italiani «ALESSI, Galeazzo», https://www.treccani.it/enciclopedia/galeazzo-alessi_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 1550 (plan uygulamaya konuldu); 1558 Cantone dilekçesi [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
 
 { kimlik:"m-011373","toprak":false,  taraflar:["cenova"], t:"1560-05-11",
   b:"Cerbe bozgunu — Ceneviz kadırgalarının Osmanlı donanmasına kaybedilmesi",
@@ -671,7 +671,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["kultur","kultur","konu-kultur"],
   yer_id:"Cenova",
   d:"Peter Paul Rubens Cenova'da soylu ailelerin portrelerini yaptı ve şehrin saraylarını inceledi. 1622'de Anvers'te yayımladığı 'Palazzi di Genova' albümü, Ceneviz saray tipini Kuzey Avrupa'ya taşıdı. Bir mimarlık üslubunun kitapla ihraç edildiği erken bir örnektir.",
-  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Poleggi, Strada Nuova; Rubens, Palazzi di Genova (Antwerpen, 1622)" },
+  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Poleggi, Strada Nuova; Rubens, Palazzi di Genova (Antwerpen, 1622); 19.12.2026: Treccani (Enciclopedia Italiana, Dizionario Biografico) ve EB1911'de arandı, bulunamadı" },
 
 { kimlik:"m-012196","toprak":false,  taraflar:["cenova"], t:"1621-01-01",
   b:"Van Dyck'in Cenova yılları — aristokrat portreciliğin zirvesi",
@@ -679,7 +679,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["kultur","kultur","konu-kultur"],
   yer_id:"Cenova",
   d:"Anthony van Dyck altı yıl boyunca Cenova'da yaşadı ve Brignole-Sale, Doria, Lomellini ailelerinin tam boy portrelerini yaptı. Bu tablolar, sonradan İngiliz aristokrat portreciliğinin şablonu oldu. Cenova'nın kültürel etkisi, siyasî gücünün çok ötesine geçti.",
-  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Susan J. Barnes vd., Van Dyck: A Complete Catalogue (Yale UP, 2004)" },
+  kaynak:"Enciclopedia Italiana «VAN DYCK, Anton», https://www.treccani.it/enciclopedia/anton-van-dyck_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: Cenova'ya varış 20 Kasım 1621; 1623 sonu-1627 asıl ikamet [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-012230","toprak":false,  taraflar:["cenova"], t:"1625-03-28",
   b:"Savoya-Fransız saldırısının püskürtülmesi",
@@ -695,7 +695,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["mimari","askeri","sehircilik","imar","konu-askeri","konu-imar"],
   yer_id:"Cenova",
   d:"1625 saldırısından sonra başlatılan yeni surlar, şehrin arkasındaki tepeleri de içine alarak yaklaşık yirmi kilometrelik bir hat oluşturdu. Maliyet, cumhuriyetin yıllık gelirinin katlarına ulaştı ve borçlanmayla karşılandı. Sur bir daha ciddi bir kuşatmaya uğramadı; en pahalı yatırımı hiç sınanmadı.",
-  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Kirk, Genoa and the Sea" },
+  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Kirk, Genoa and the Sea; 19.12.2026: Treccani (Enciclopedia Italiana, Dizionario Biografico) ve EB1911'de arandı, bulunamadı" },
 
 { kimlik:"m-012365","toprak":false,  taraflar:["cenova"], t:"1637-03-25",
   b:"Meryem Ana'nın Cenova Kraliçesi ilan edilmesi — taçsız cumhuriyetin tacı",
@@ -737,7 +737,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["isyan","koloni","askeri","konu-askeri","konu-siyasi","konu-isyan"],
   yer_id:"Bastia (Korsika)",
   d:"Yeni bir vergi yüzünden başlayan köylü ayaklanması bütün adaya yayıldı ve Cenova'nın Korsika'daki iki yüz yıllık idaresini sarstı. Cumhuriyet isyanı kendi gücüyle bastıramadı, önce Avusturya sonra Fransa'dan asker istedi. Adayı elde tutmanın maliyeti, adadan alınan gelirin katlarına çıktı.",
-  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Kirk, Genoa and the Sea; Antoine-Marie Graziani, Histoire de Gênes (Fayard, 2009)" },
+  kaynak:"Enciclopedia Italiana (1932) «GENOVA», https://www.treccani.it/enciclopedia/genova_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1729 [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-013462","toprak":true,  taraflar:["cenova"], t:"1735-01-30",
   b:"Korsikalıların bağımsızlık ilanı — Corte anayasası",
@@ -745,7 +745,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["isyan","koloni","anayasa","islahat","konu-siyasi","konu-isyan","konu-islahat","konu-hukuk"],
   yer_id:"Bastia (Korsika)",
   d:"Corte'de toplanan Korsika meclisi Cenova'dan ayrıldığını ilan etti ve kendi anayasasını kabul etti. Cumhuriyet ilanı Avrupa'da tanınmadı ama ada fiilen elden çıktı. Cenova bundan sonra yalnız kıyı kalelerini tutabildi.",
-  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Graziani, Histoire de Gênes" },
+  kaynak:"Enciclopedia Italiana «CORSICA», https://www.treccani.it/enciclopedia/corsica_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1735 başı ('al principio del 1735'); gün verilmiyor [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-013605","toprak":true,  taraflar:["cenova"], t:"1746-09-06",
   b:"Avusturya ordusunun Cenova'yı işgali",
@@ -777,7 +777,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["koloni","anayasa","isyan","islahat","konu-siyasi","konu-isyan","konu-islahat","konu-hukuk"],
   yer_id:"Bastia (Korsika)",
   d:"Pasquale Paoli, Korsika'da genel oy ve kuvvetler ayrılığı ilkelerine dayanan bir anayasa yürürlüğe koydu; Rousseau ve Aydınlanma çevreleri bunu örnek olarak andı. Cenova ada üzerindeki hâkimiyetini fiilen tamamen kaybetti. Cumhuriyet, kendi sömürgesinde kendisinden daha modern bir anayasanın doğuşunu seyretti.",
-  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Graziani, Histoire de Gênes" },
+  kaynak:"Dizionario Biografico degli Italiani «PAOLI, Pasquale», https://www.treccani.it/enciclopedia/pasquale-paoli_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 16-18 Kasım 1755" },
 
 { taraflar: ["cenova", "fransa"], kimlik:"m-013796","toprak":true,  t:"1768-05-15",
   b:"Korsika'nın Fransa'ya devredilmesi — son toprağın satılması",
@@ -830,7 +830,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["teknoloji","denizcilik","bilim","konu-askeri","konu-bilim"],
   yer_id:"Cenova",
   d:"Cenevizli haritacı Pietro Vesconte, elimizdeki en eski imzalı ve tarihli portolan haritasını çizdi. Rüzgârgülü ağıyla örülmüş bu haritalar, pusulayla birlikte kullanıldığında açık denizde rota tutmayı mümkün kılıyordu. Vesconte ve ardılları Akdeniz kıyı çizgisini öyle doğru verdiler ki, çizimleri XVIII. yüzyıla kadar aşılamadı.",
-  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Tony Campbell, 'Portolan Charts from the Late Thirteenth Century to 1500', The History of Cartography, c. I (University of Chicago Press, 1987)" },
+  kaynak:"Dizionario Biografico degli Italiani «VESCONTE, Pietro», https://www.treccani.it/enciclopedia/pietro-vesconte_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 1311 [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-008081","toprak":false,  taraflar:["cenova"], t:"1320-01-01",
   b:"Ceneviz kadife ve ipekçiliğinin kurumsallaşması",
@@ -838,7 +838,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["zanaat","ticaret","lonca","konu-ekonomi","konu-sanat"],
   yer_id:"Cenova",
   d:"Lucca'dan gelen usta göçüyle Cenova'da ipek dokumacılığı lonca düzenine kavuştu; 'velluto di Genova' Avrupa saraylarında aranan bir mal oldu. Şehir bundan böyle yalnız taşıyıcı değil üretici olarak da kazanıyordu. Dokuma, XIX. yüzyıla kadar limandan sonraki en büyük istihdam alanı olarak kaldı.",
-  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Cambridge Economic History of Europe, c. II; Epstein, Genoa and the Genoese" },
+  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Cambridge Economic History of Europe, c. II; Epstein, Genoa and the Genoese; 19.12.2026: Treccani (Enciclopedia Italiana, Dizionario Biografico) ve EB1911'de arandı, bulunamadı" },
 
 { kimlik:"m-008790","toprak":false,  taraflar:["cenova"], t:"1381-09-01",
   b:"Savaş borçlarının tek bir gövdede toplanması — 'compere' sisteminin olgunlaşması",
@@ -854,7 +854,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["ticaret","finans","teknoloji","konu-bilim","konu-ekonomi"],
   yer_id:"Cenova",
   d:"Sakız ve Kıbrıs'ta öğrenilen şekerkamışı işletmeciliği, Cenevizli tüccarların parası ve teknik adamlarıyla önce Madeira'ya sonra Kanarya'ya taşındı. Plantasyon + köle emeği + uzak pazar birleşimi burada denendi ve sonra Atlantik'in öbür yakasına geçti. Cenova, sömürge plantasyon iktisadının patent sahibi olmasa da mucididir.",
-  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Fernández-Armesto, Before Columbus; Cambridge Economic History of Europe, c. IV" },
+  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Fernández-Armesto, Before Columbus; Cambridge Economic History of Europe, c. IV; 19.12.2026: Treccani (Enciclopedia Italiana, Dizionario Biografico) ve EB1911'de arandı, bulunamadı" },
 
 { kimlik:"m-009768","toprak":false,  taraflar:["cenova"], t:"1456-01-01",
   b:"Antonio da Noli'nin Yeşilburun Adaları'na ulaşması",
@@ -862,7 +862,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["kesif","denizcilik","konu-askeri","konu-bilim","konu-kesif"],
   yer_id:"Cenova",
   d:"Cenevizli kaptan Antonio da Noli, Portekiz hizmetinde Atlantik'e açılıp Yeşilburun (Cabo Verde) adalarını buldu ve adaların ilk valisi oldu. Cenevizli denizciler Portekiz keşiflerinin her aşamasında vardı ama hiçbirinde kendi cumhuriyetlerinin bayrağını taşımadılar. Cenova insanını ihraç etti, seferini değil.",
-  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Fernández-Armesto, Before Columbus" },
+  kaynak:"Dizionario Biografico degli Italiani «ANTONIO da Noli», https://www.treccani.it/enciclopedia/antonio-da-noli_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 1460 Portekiz'e varış; 19 Eyl 1462 carta regia adalara keşif atfı [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
 
 { kimlik:"m-009782","toprak":false,  taraflar:["cenova"], t:"1457-01-02",
   b:"Cenova dünya haritası — Asya'nın Batı'da yeniden çizilmesi",
@@ -870,7 +870,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["teknoloji","kesif","bilim","konu-bilim","konu-kesif"],
   yer_id:"Cenova",
   d:"Bugün Floransa'da saklanan ve 'Cenova haritası' diye anılan dünya haritası, Niccolò de' Conti'nin Hint Okyanusu anlatısını kullanarak Afrika'nın güneyden dolaşılabileceğini gösterdi. Harita, Ptolemaios'un kapalı Hint Okyanusu tasavvurunu terk eden ilk örneklerdendir. Kolomb kuşağının coğrafî hayal gücü bu tür haritalarla beslendi.",
-  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Campbell, The History of Cartography, c. I" },
+  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Campbell, The History of Cartography, c. I; 19.12.2026: Treccani (Enciclopedia Italiana, Dizionario Biografico) ve EB1911'de arandı, bulunamadı" },
 
 { kimlik:"m-009963","toprak":false,  taraflar:["cenova"], t:"1471-06-01",
   b:"Cenova'da matbaanın kurulması",
@@ -878,7 +878,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["teknoloji","kultur","bilim","imar","islahat","konu-bilim","konu-kultur","konu-imar","konu-islahat"],
   yer_id:"Cenova",
   d:"Alman gezgin basımcılar Ligurya'ya gelip ilk baskıları yaptı; şehir Venedik'in gerisinde kalsa da matbaayı erken tanıdı. Cenova'nın basım hayatı ticarî oldu: kanun derlemeleri, hesap kitapları, deniz hukuku metinleri. Edebî yayıncılıkta hiçbir zaman Venedik'e yaklaşamadı.",
-  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Epstein, Genoa and the Genoese" },
+  kaynak:"Enciclopedia Italiana (1932) «GENOVA», https://www.treccani.it/enciclopedia/genova_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1471-73 Anversli Antonio Mathia Cenova'da faal; bilinen ilk kesin basma kitap 1474 (Summa Pisanella) [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
 
 { kimlik:"m-010227","toprak":false,  taraflar:["cenova"], t:"1492-08-02",
   b:"İspanya'dan sürülen Yahudilerin Cenova limanına gelmesi",
@@ -886,7 +886,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["goc","din","sosyal","konu-din","konu-sosyal","konu-demografi"],
   yer_id:"Cenova",
   d:"Alhambra Fermanı'yla sürülen Sefarad Yahudilerinin bir bölümü Cenova'ya sığındı; cumhuriyet onlara yalnız birkaç günlük konaklama izni verdi ve iskele üzerinde bekletti. Kalıcı yerleşime izin verilmedi, gemiler doğuya yönlendirildi. Aynı kafileleri Osmanlı Devleti kabul edip iskân etti — iki devletin aynı olaya verdiği cevap keskin biçimde ayrışır.",
-  kaynak:"bulunamadı — TDV 'yahudiler' maddesi bu ayrıntıyı vermiyor; dayanak: Rossana Urbani – Guido Nathan Zazzu, The Jews in Genoa (Brill, 1999)" },
+  kaynak:"bulunamadı — TDV 'yahudiler' maddesi bu ayrıntıyı vermiyor; dayanak: Rossana Urbani – Guido Nathan Zazzu, The Jews in Genoa (Brill, 1999); 19.12.2026: Treccani (Enciclopedia Italiana, Dizionario Biografico) ve EB1911'de arandı, bulunamadı" },
 
 { kimlik:"m-010500","toprak":false,  taraflar:["cenova"], t:"1510-09-15",
   b:"Cenovalı Katerina'nın ölümü — hastane hizmetinin azizeye dönüşmesi",
@@ -918,7 +918,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["din","sosyal","goc","konu-din","konu-sosyal","konu-demografi"],
   yer_id:"Cenova",
   d:"Senato, kısa süre önce yerleşmelerine izin verdiği Yahudi ailelerin cumhuriyet topraklarını terk etmesine karar verdi. Karar tüccar loncalarının rekabet kaygısıyla alındı, dinî gerekçe ikincildi. Yüz yıldan uzun bir aradan sonra 1660'ta bir getto düzeniyle geri dönüşe izin verilecekti.",
-  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Urbani – Zazzu, The Jews in Genoa" },
+  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Urbani – Zazzu, The Jews in Genoa; 19.12.2026: Treccani (Enciclopedia Italiana, Dizionario Biografico) ve EB1911'de arandı, bulunamadı" },
 
 { kimlik:"m-011217","toprak":false,  taraflar:["cenova"], t:"1552-01-02",
   b:"Carignano Bazilikası'nın inşasına başlanması — Alessi'nin merkezî planı",
@@ -926,7 +926,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["mimari","din","kultur","imar","konu-din","konu-kultur","konu-imar"],
   yer_id:"Cenova",
   d:"Sauli ailesinin bağışıyla, Galeazzo Alessi'nin tasarladığı merkezî planlı Santa Maria Assunta kilisesinin temeli atıldı. Yapı, Bramante'nin Aziz Petrus için düşündüğü Yunan haçı şemasının gerçekten inşa edilmiş en olgun örneklerindendir. Bir ailenin parasıyla dikilen kilise, cumhuriyette servetin nasıl prestije çevrildiğini gösterir.",
-  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Poleggi, Strada Nuova; standart Rönesans mimarlığı el kitapları" },
+  kaynak:"Dizionario Biografico degli Italiani «ALESSI, Galeazzo», https://www.treccani.it/enciclopedia/galeazzo-alessi_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 1552 [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-011431","toprak":false,  taraflar:["cenova"], t:"1565-01-01",
   b:"Luca Cambiaso'nun freskleri — Ceneviz resim okulunun doğuşu",
@@ -934,7 +934,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["kultur","kultur","konu-sanat","konu-kultur","konu-egitim"],
   yer_id:"Cenova",
   d:"Luca Cambiaso, Strada Nuova saraylarının tavanlarını geometrik biçimlere indirgenmiş figürleriyle donattı; bu 'kübik' çizimler dört yüz yıl sonra modern ressamların ilgisini çekecekti. Cenova ilk kez ithal değil kendi yetiştirdiği ustayla anılır oldu. Cambiaso ömrünün sonunda İspanya'ya çağrıldı ve Escorial'de öldü.",
-  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Jonathan Bober (ed.), Luca Cambiaso 1527-1585 (Silvana, 2006)" },
+  kaynak:"Dizionario Biografico degli Italiani «CAMBIASO, Luca» (B. Suida Manning), https://www.treccani.it/enciclopedia/luca-cambiaso_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 1565 (Portoria cappella freskleri); Escorial'de ölüm 6 Eylül 1585 [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-011805","toprak":false,  taraflar:["cenova"], t:"1590-06-01",
   b:"Serbest liman uygulaması — tahılın gümrüksüz girişi",
@@ -942,7 +942,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["ticaret","idari","kitlik","konu-idari","konu-ekonomi","afet","afet-kitlik"],
   yer_id:"Cenova",
   d:"Kıtlık sırasında cumhuriyet, tahıl getiren her gemiye gümrük muafiyeti tanıyarak limanı fiilen serbest bölgeye çevirdi. Uygulama kalıcılaştı ve Cenova'yı Livorno ile rekabet edebilir kıldı. Bir acil durum tedbirinin kalıcı bir iktisat siyasetine dönüşmesidir.",
-  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Kirk, Genoa and the Sea" },
+  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Kirk, Genoa and the Sea; 19.12.2026: Treccani (Enciclopedia Italiana, Dizionario Biografico) ve EB1911'de arandı, bulunamadı" },
 
 { kimlik:"m-011946","toprak":false,  taraflar:["cenova"], t:"1600-01-01",
   b:"Ceneviz bankerlerinin İspanyol asientolarındaki tekeli",
@@ -966,7 +966,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["kultur","kultur","goc","konu-kultur","konu-demografi"],
   yer_id:"Cenova",
   d:"Kapuçin rahibi ve ressam Bernardo Strozzi, cumhuriyetle arası bozulunca Venedik'e yerleşti ve orada Barok resmin önde gelen ismi oldu. Cenova, yetiştirdiği sanatçıyı Venedik'e kaptırdı. Kültürel sermaye de tıpkı malî sermaye gibi şehri terk edebiliyordu.",
-  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: standart İtalyan Barok resmi el kitapları (Rudolf Wittkower, Art and Architecture in Italy 1600-1750)" },
+  kaynak:"Enciclopedia Italiana (1936) «STROZZI, Bernardo» (G. Fiocco), https://www.treccani.it/enciclopedia/bernardo-strozzi_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1630 [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-012380","toprak":false,  taraflar:["cenova"], t:"1638-01-02",
   b:"Baliani'nin 'De motu naturali gravium' kitabı — emme tulumbasının sınırı",
@@ -974,7 +974,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["bilim","teknoloji","konu-bilim"],
   yer_id:"Cenova",
   d:"Cenevizli senatör ve fizikçi Giovanni Battista Baliani, düşen cisimler üzerine kitabını yayımladı ve Galileo'ya yazdığı mektupta emme tulumbalarının suyu belirli bir yükseklikten fazla çekemediğini bildirdi. Bu gözlem, havanın ağırlığı fikrinin ve Torricelli'nin barometresinin doğrudan öncülüdür. Cenova'nın bilim tarihine en açık katkısı budur.",
-  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: W. E. Knowles Middleton, The History of the Barometer (Johns Hopkins Press, 1964)" },
+  kaynak:"Dizionario Biografico degli Italiani «BALIANI, Giovanni Battista», https://www.treccani.it/enciclopedia/giovanni-battista-baliani_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 1638 [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-012484","toprak":false,  taraflar:["cenova"], t:"1647-10-01",
   b:"Üçüncü İspanyol iflasının Cenova'ya yansıması",
@@ -990,7 +990,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["din","sosyal","ticaret","konu-ekonomi","konu-din","konu-sosyal"],
   yer_id:"Cenova",
   d:"Livorno'nun serbest limanına akan ticareti geri çekmek isteyen cumhuriyet, belirli bir mahalle ile sınırlı kalmak şartıyla Yahudi tüccarların dönüşüne izin verdi. Karar ticarî hesapla alındı, tıpkı 1550'deki çıkarma kararı gibi. Cenova'nın hoşgörüsü de hoşgörüsüzlüğü de aynı kaynaktan beslenir.",
-  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Urbani – Zazzu, The Jews in Genoa" },
+  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Urbani – Zazzu, The Jews in Genoa; 19.12.2026: Treccani (Enciclopedia Italiana, Dizionario Biografico) ve EB1911'de arandı, bulunamadı" },
 
 { kimlik:"m-012695","toprak":false,  taraflar:["cenova"], t:"1667-02-04",
   b:"Alessandro Magnasco'nun doğumu — geç Ceneviz resminin son büyük adı",
@@ -998,7 +998,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["kultur","kultur","konu-kisiler","konu-kultur"],
   yer_id:"Cenova",
   d:"Fırtınalı manzaraları, dilenci ve keşiş kalabalıklarıyla tanınan Magnasco Cenova'da doğdu; hayatının çoğunu Milano'da geçirip yaşlılığında memleketine döndü. Resimlerindeki karanlık ve tedirgin atmosfer, çöküş hâlindeki bir cumhuriyetin ruh hâline benzetilir. Cenova'nın büyük ressamlar çıkardığı çağ onunla kapanır.",
-  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Wittkower, Art and Architecture in Italy 1600-1750" },
+  kaynak:"Dizionario Biografico degli Italiani «MAGNASCO, Alessandro» (F. Franchini Guelfi), https://www.treccani.it/enciclopedia/alessandro-magnasco_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 4 Şubat 1667" },
 
 { kimlik:"m-012850","toprak":false,  taraflar:["cenova"], t:"1684-06-01",
   b:"Bombardıman sonrası şehrin yeniden inşası",
@@ -1006,7 +1006,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["mimari","sehircilik","kriz","imar","konu-siyasi","konu-imar"],
   yer_id:"Cenova",
   d:"Fransız güllelerinin yıktığı mahalleler, Banco di San Giorgio'nun açtığı krediyle yeniden yapıldı ve bu vesileyle bazı dar sokaklar genişletildi. Yıkım, şehircilik açısından istemeden bir yenilenme fırsatı oldu. Ama borç yükü cumhuriyetin son yüzyılına miras kaldı.",
-  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Graziani, Histoire de Gênes" },
+  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Graziani, Histoire de Gênes; 19.12.2026: Treccani (Enciclopedia Italiana, Dizionario Biografico) ve EB1911'de arandı, bulunamadı" },
 
 { kimlik:"m-013114","toprak":false,  taraflar:["cenova"], t:"1704-01-02",
   b:"İspanya Veraset Savaşı'nda tarafsızlık kararı",
@@ -1014,15 +1014,15 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["diplomasi","savunma","konu-askeri","konu-diplomasi"],
   yer_id:"Cenova",
   d:"Cumhuriyet, iki yüz yıllık İspanya bağlılığına rağmen savaşta taraf tutmayıp tarafsızlığını ilan etti ve limanını her iki tarafa da kapattı. Karar ticareti korudu ama Cenova'yı büyük güçlerin gözünde önemsizleştirdi. Tarafsızlık, güçlü olanın değil güçsüzün siyasetidir ve korunma garantisi getirmez — 1746 işgali bunu gösterecekti.",
-  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Graziani, Histoire de Gênes; Kirk, Genoa and the Sea" },
+  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Graziani, Histoire de Gênes; Kirk, Genoa and the Sea; 19.12.2026: Treccani (Enciclopedia Italiana, Dizionario Biografico) ve EB1911'de arandı, bulunamadı" },
 
-{ kimlik:"m-013202","toprak":true,  taraflar:["cenova"], t:"1713-01-02",
+{ kimlik:"m-013202","toprak":true,  taraflar:["cenova"], t:"1713-08-20",
   b:"Finale Ligure'nin satın alınması — cumhuriyetin son toprak kazancı",
   tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis",
   etiket:["toprak-kazanc","finans","diplomasi","konu-askeri","konu-diplomasi","konu-ekonomi"],
   yer_id:"Cenova",
   d:"Cenova, Ligurya kıyısındaki İspanyol markiliği Finale'yi İmparator VI. Karl'dan büyük bir meblağ ödeyerek satın aldı ve kıyı hattındaki son boşluğu kapattı. Toprağın savaşla değil parayla alınması, cumhuriyetin geç dönemdeki karakterini özetler. Bu, Cenova'nın tarihindeki son toprak kazancıdır; bundan sonra yalnız kaybedecektir.",
-  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Graziani, Histoire de Gênes" },
+  kaynak:"Enciclopedia Italiana «FINALE LIGURE», https://www.treccani.it/enciclopedia/finale-ligure_(Enciclopedia-Italiana)/ · Enciclopedia Italiana (1932) «GENOVA», https://www.treccani.it/enciclopedia/genova_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 20 Ağustos 1713 (satın alma) [atlas günü 1713-01-02 idi, kaynağa göre 1713-08-20 yapıldı]" },
 
 { kimlik:"m-013645","toprak":false,  taraflar:["cenova"], t:"1751-01-02",
   b:"Accademia Ligustica'nın kurulması — sanat eğitiminin kurumsallaşması",
@@ -1030,7 +1030,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["egitim","kultur","kurulus","konu-siyasi","konu-kultur","konu-egitim"],
   yer_id:"Cenova",
   d:"Soylu bir grubun girişimiyle güzel sanatlar akademisi kuruldu; resim, heykel ve mimarlık eğitimi lonca çıraklığından çıkıp okula taşındı. Kurum, cumhuriyetin son yarım yüzyılındaki en dikkate değer kültür yatırımıdır. Bugün de aynı adla faaliyettedir.",
-  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Graziani, Histoire de Gênes" },
+  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Graziani, Histoire de Gênes; 19.12.2026: Treccani (Enciclopedia Italiana, Dizionario Biografico) ve EB1911'de arandı, bulunamadı" },
 
 { kimlik:"m-014053","toprak":false,  taraflar:["cenova"], t:"1786-01-02",
   b:"Cumhuriyetin son nüfus ve gelir dökümü — küçülmüş bir devletin bilançosu",
@@ -1038,7 +1038,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["demografi","idari","ekonomi","konu-idari","konu-ekonomi","konu-demografi"],
   yer_id:"Cenova",
   d:"XVIII. yüzyılın sonunda Cenova şehrinin nüfusu yaklaşık seksen bin, bütün cumhuriyetinki beş yüz bin dolayındaydı; devlet gelirinin büyük kısmı gümrük ve tuz tekelinden geliyordu. Donanma birkaç kadırgaya inmişti. Bir zamanlar Karadeniz'i işleten devlet, artık kendi kıyısını zor koruyordu.",
-  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Graziani, Histoire de Gênes; Bitossi, Il governo dei magnifici" },
+  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Graziani, Histoire de Gênes; Bitossi, Il governo dei magnifici; 19.12.2026: Treccani (Enciclopedia Italiana, Dizionario Biografico) ve EB1911'de arandı, bulunamadı" },
 
 /* ════════════════════════════════════════════════════════════════════════════
  * TUR 2 — FERRARA / ESTE DEVLETİ  (künye `ferrara`, 1240-01-01 → 1859-01-01)
@@ -1060,15 +1060,15 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["kurulus","idari","konu-siyasi","konu-idari"],
   yer_id:"Ferrara",
   d:"Atlas açıldığında Este ailesi kırk yıldır Ferrara'nın efendisidir ve Modena ile Reggio'ya doğru genişlemektedir. Aile, unvanını ne imparatordan ne papadan almıştır; şehir meclisinin kendisine verdiği 'signore' sıfatıyla yönetir. İtalya'nın komün cumhuriyetlerinden senyörlüklere geçişinin en erken ve en kalıcı örneğidir.",
-  kaynak:"bulunamadı — TDV'de `ferrara`/`este` maddesi YOK (302, ölçüldü); dayanak: Trevor Dean, Land and Power in Late Medieval Ferrara (Cambridge UP, 1988)" },
+  kaynak:"Enciclopedia Italiana «FERRARA» (Longhena, Agnelli, Avanzi, Bennati; 1932), https://www.treccani.it/enciclopedia/ferrara_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1240 (Este Ferrara'yı kesin ele geçirdi); Obizzo 1264'ten itibaren yönetti [yalnız yıl teyitli; gün teyitsiz]" },
 
-{ kimlik:"m-007746","toprak":true,  taraflar:["ferrara"], t:"1288-06-01",
+{ kimlik:"m-007746","toprak":true,  taraflar:["ferrara"], t:"1288-12-15",
   b:"Modena'nın Este hâkimiyetine girmesi — iki başlı devletin doğuşu",
   tur:"toprak-kazanc", onem:4, dunya:1, kapsam:"dis",
   etiket:["toprak-kazanc","idari","konu-askeri","konu-idari"],
   yer_id:"Modena",
   d:"Modena komünü, kendi hizip savaşlarını bitirmek için Obizzo II d'Este'yi senyör olarak çağırdı; ertesi yıl Reggio da aynı yolu izledi. Este devleti bundan böyle iki merkezli yaşayacak — Ferrara papalık, Modena imparatorluk toprağı sayıldığı için hukukî statüleri bile farklıydı. Bu ikilik 1598'de devletin hayatını kurtaracaktır.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Dean, Land and Power in Late Medieval Ferrara" },
+  kaynak:"Enciclopedia Italiana «MODENA» (Longhena, Fava, Sorbelli ve ark.; 1934), https://www.treccani.it/enciclopedia/modena_(Enciclopedia-Italiana)/ · Enciclopedia Italiana «FERRARA» (Longhena, Agnelli, Avanzi, Bennati; 1932), https://www.treccani.it/enciclopedia/ferrara_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 15 Aralık 1288 (Modena heyeti Obizzo'ya hâkimiyeti ve şehrin anahtarlarını Ferrara'da sundu); Obizzo'nun Modena'ya girişi 23 Ocak 1289; Reggio ertesi yıl (1289) [atlas günü 1288-06-01 idi, kaynağa göre 1288-12-15 yapıldı]" },
 
 { kimlik:"m-007968","toprak":true,  taraflar:["ferrara"], t:"1308-01-01", ic_not_t:"[yalnız yıl teyitli; gün teyitsiz] Treccani DBI 'Este, Francesco d'': Ferrara 5 Ağustos 1308 gecesi kapılarını papalık legatlarına açtı; 'Il 27 novembre Ferrara si accordò col governo della Serenissima'. Eski gün 1 Eylül ve 'Venedik işgali' günü kaynakta yok; Venedik müdahalesi 1308 içinde (Ağustos-Kasım). (KASA SALI kuyruğu L2-5; KASA PAZAR 4 Kasım 2026)",
   b:"Ferrara Savaşı — Venedik'in şehri işgali",
@@ -1076,7 +1076,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["askeri","rekabet","kriz","konu-askeri","konu-siyasi"],
   yer_id:"Ferrara",
   d:"Este hânedanında veraset kavgası çıkınca Venedik, Po ağzındaki tuz ve nehir ticaretini denetlemek için Ferrara'ya asker soktu. Papalık şehri kendi tımarı sayıyordu ve müdahaleyi tanımadı. Venedik'in kara İtalyası'na ilk büyük müdahalesi budur ve ağır bir bedelle sonuçlanacaktır.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Dean, Land and Power in Late Medieval Ferrara" },
+  kaynak:"Enciclopedia Italiana «FERRARA» (Longhena, Agnelli, Avanzi, Bennati; 1932), https://www.treccani.it/enciclopedia/ferrara_(Enciclopedia-Italiana)/ · Enciclopedia dei Papi «CLEMENTE V» (A. Paravicini Bagliani, 2000), https://www.treccani.it/enciclopedia/clemente-v_(Enciclopedia-dei-Papi)/ (19.12.2026 okundu). Kaynağın verdiği: 1308 (Azzo VIII 31 Ocak 1308'de öldü; papalık elçileri 5 Ekim 1308'de Ferrara'ya girdi; Fresco 10 Ekim 1308'de Ferrara'yı Venedik'e devretti) [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-007978","toprak":true,  taraflar:["ferrara"], t:"1309-03-27",
   b:"Venedik'in aforoz edilmesi ve Ferrara'dan çıkarılması",
@@ -1084,7 +1084,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["din","diplomasi","askeri","konu-askeri","konu-diplomasi","konu-din"],
   yer_id:"Ferrara",
   d:"Papa V. Clement Venedik'i aforoz etti, Venedikli tüccarların malını bütün Hıristiyan âleminde haczedilebilir ilan etti ve şehre karşı haçlı seferi çağrısı yaptı. Venedik ertesi yıl Ferrara'yı boşaltmak zorunda kaldı. Dinî yaptırımın bir ticaret devletini dize getirdiği ender vakalardandır.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Dean, Land and Power in Late Medieval Ferrara; Frederic C. Lane, Venice: A Maritime Republic (Johns Hopkins UP, 1973)" },
+  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Dean, Land and Power in Late Medieval Ferrara; Frederic C. Lane, Venice: A Maritime Republic (Johns Hopkins UP, 1973); 19.12.2026: Treccani (Enciclopedia Italiana, Dizionario Biografico) ve EB1911'de arandı, bulunamadı" },
 
 { kimlik:"m-008202", taraflar:["ferrara"], t:"1332-01-02",
   b:"Este'lerin papalık vekili olarak tanınması — hukukî statünün kurulması",
@@ -1092,7 +1092,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["idari","hukuk","din","konu-idari","konu-din","konu-hukuk"],
   yer_id:"Ferrara",
   d:"Uzun çekişmeden sonra papalık, Este'leri Ferrara'nın 'vicarius' u olarak tanıdı; aile artık kilisenin kiracısı sıfatıyla, yıllık vergi ödeyerek meşru biçimde yönetiyordu. Statü hem koruma hem tuzaktı: erkek soy tükenirse toprak papalığa dönecekti. 1598'de tam bu madde işleyecektir.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Dean, Land and Power in Late Medieval Ferrara" },
+  kaynak:"Enciclopedia Italiana «FERRARA» (Longhena, Agnelli, Avanzi, Bennati; 1932), https://www.treccani.it/enciclopedia/ferrara_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1332 (Este'ler Ferrara'nın papalık vekilliğini/investitürünü aldı) [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-008933","toprak":false,  taraflar:["ferrara"], t:"1391-03-04",
   b:"Ferrara Üniversitesi'nin kurulması",
@@ -1100,7 +1100,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["egitim","bilim","kurulus","konu-siyasi","konu-bilim","konu-egitim"],
   yer_id:"Ferrara",
   d:"Papalık beratıyla Ferrara'da hukuk, tıp ve sanat okutan bir studium generale açıldı. Küçük bir devletin üniversite kurması, Este siyasetinin özetidir: askerî güçle yarışamayacağı için itibarla yarışacaktır. Üniversite bir asır içinde Avrupa'nın en aranan tıp okullarından biri olacaktı.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Dean, Land and Power in Late Medieval Ferrara; Hilde de Ridder-Symoens (ed.), A History of the University in Europe, c. I (Cambridge UP, 1992)" },
+  kaynak:"Enciclopedia Italiana «FERRARA» (Longhena, Agnelli, Avanzi, Bennati; 1932), https://www.treccani.it/enciclopedia/ferrara_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 4 Mart 1391 (üniversite kuruluş bülleri)" },
 
 { kimlik:"m-009418","toprak":false,  taraflar:["ferrara"], t:"1425-05-21",
   b:"Parisina Malatesta ve Ugo d'Este'nin idamı — hânedan içi trajedi",
@@ -1108,7 +1108,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["hanedan","kriz","konu-siyasi","konu-kisiler","konu-hanedan"],
   yer_id:"Ferrara",
   d:"Marki Niccolò III, karısı Parisina ile üvey oğlu Ugo'nun ilişkisini öğrenince ikisini de kale zindanında başlattı. Olay bütün İtalya'da anlatıldı ve yüzyıllar boyunca şiire, operaya, romana konu oldu. Byron'ın 'Parisina'sı bu vakadır.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Dean, Land and Power in Late Medieval Ferrara" },
+  kaynak:"Enciclopedia Italiana «FERRARA» (Longhena, Agnelli, Avanzi, Bennati; 1932), https://www.treccani.it/enciclopedia/ferrara_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1425 (Niccolò III karısı Parisina Malatesta'yı ve oğlu Ugo'yu idam ettirdi) [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-009456","toprak":false,  taraflar:["ferrara"], t:"1429-12-01", ic_not_t:"[yalnız ay teyitli] Treccani DBI 'Este, Leonello d'': Guarino'nun 'arrivo a Ferrara (dicembre 1429)'. ÇELİŞKİ: DBI 'Guarini, Guarino' '23 aprile era già a Ferrara' der (yıl bağlamı net değil). Eski gün 2 Ocak desteksiz. (KASA SALI kuyruğu L2-14; KASA PAZAR 4 Kasım 2026)",
   b:"Guarino da Verona'nın Ferrara'ya çağrılması — hümanist sarayın kuruluşu",
@@ -1116,7 +1116,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["egitim","kultur","felsefe","konu-din","konu-kultur","konu-imar","konu-egitim"],
   yer_id:"Ferrara",
   d:"Niccolò III, Yunanca bilen hümanist Guarino'yu oğlu Leonello'nun hocası olarak getirtti; Guarino Ferrara'da otuz yıl ders verdi ve bütün Avrupa'dan öğrenci çekti. Buradan yetişenler İngiltere'den Macaristan'a kadar saraylara dağıldı. Ferrara, İtalyan hümanizminin Floransa'dan sonraki ikinci merkezidir.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Ridder-Symoens (ed.), A History of the University in Europe, c. I; Dean, Land and Power" },
+  kaynak:"Enciclopedia Italiana «GUARINO Veronese» (R. Sabbadini, 1933), https://www.treccani.it/enciclopedia/guarino-veronese_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: Aralık 1429 (Guarino Ferrara'ya yerleşti; ilk altı yıl Leonello'nun özel eğitimi) [yalnız yıl ve ay teyitli; gün teyitsiz]" },
 
 { kimlik:"m-009548","toprak":false,  taraflar:["ferrara"], t:"1438-01-08",
   b:"Ferrara Konsili'nin açılması — Doğu ve Batı kiliselerinin şehirde buluşması",
@@ -1124,7 +1124,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["din","diplomasi","kultur","konu-diplomasi","konu-din","konu-kultur","konu-kesif"],
   yer_id:"Ferrara",
   d:"Bizans İmparatoru VIII. Ioannes, Patrik II. Iosephos ve yedi yüz kişilik Doğu heyeti Ferrara'ya geldi; kilise birliği görüşmeleri burada başladı. Veba yüzünden konsil ertesi yıl Floransa'ya taşındı ama açılış ve ilk oturumlar Ferrara'nındır. Küçük bir markilik, birkaç ay boyunca Hıristiyan dünyasının merkezi oldu.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Joseph Gill, The Council of Florence (Cambridge UP, 1959)" },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Ferrara-Florence, Council of», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Ferrara-Florence,_Council_of (19.12.2026 okundu). Kaynağın verdiği: Ocak 1438 (konsil Ferrara'da resmen açıldı); Doğu heyeti 1438 Mart başında Ferrara'ya ulaştı [yalnız yıl ve ay teyitli; gün teyitsiz]" },
 
 { kimlik:"m-009705","toprak":true,  taraflar:["ferrara"], t:"1452-05-18",
   b:"Borso d'Este'nin Modena ve Reggio dükü ilan edilmesi",
@@ -1132,7 +1132,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["hanedan","diplomasi","idari","konu-idari","konu-diplomasi","konu-hanedan"],
   yer_id:"Modena",
   d:"İmparator III. Friedrich, Roma'ya taç giymeye giderken Ferrara'da ağırlandı ve Borso'yu imparatorluk toprağı olan Modena ile Reggio'nun dükü ilan etti. Este ailesi böylece ilk kez hükümdar unvanı taşıdı. Borso, unvanı satın almış olmaktan gurur duyar ve bunu resmî tarihlerine yazdırırdı.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Dean, Land and Power in Late Medieval Ferrara" },
+  kaynak:"Enciclopedia Italiana «MODENA» (Longhena, Fava, Sorbelli ve ark.; 1934), https://www.treccani.it/enciclopedia/modena_(Enciclopedia-Italiana)/ · Encyclopaedia Britannica 11. baskı (1911) «Modena», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Modena (19.12.2026 okundu). Kaynağın verdiği: 18 Mayıs 1452 (III. Friedrich Borso'ya Modena ve Reggio dükalığı unvanını verdi)" },
 
 { kimlik:"m-009944","toprak":false,  taraflar:["ferrara"], t:"1470-01-02",
   b:"Schifanoia Sarayı'nın Aylar Salonu — Rönesans'ın en büyük seküler fresk döngüsü",
@@ -1140,7 +1140,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["kultur","kultur","bilim","konu-bilim","konu-kultur","konu-imar"],
   yer_id:"Ferrara",
   d:"Cosmè Tura, Francesco del Cossa ve Ercole de' Roberti, Borso'nun köşkünde on iki ayı burçlar, tanrılar ve saray hayatı sahneleriyle resmetti. Dinî değil astrolojik ve dünyevî bir program izleyen bu döngü, Rönesans resminin en özgün işlerindendir. Aby Warburg'un ikonografi yöntemi bu duvarlar üzerinde doğdu.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Aby Warburg, 'Italienische Kunst und internationale Astrologie im Palazzo Schifanoia zu Ferrara' (1912); Wittkower ve standart Rönesans el kitapları" },
+  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Aby Warburg, 'Italienische Kunst und internationale Astrologie im Palazzo Schifanoia zu Ferrara' (1912); Wittkower ve standart Rönesans el kitapları; 19.12.2026: Treccani (Enciclopedia Italiana, Dizionario Biografico) ve EB1911'de arandı, bulunamadı" },
 
 { kimlik:"m-009961", taraflar:["ferrara"], t:"1471-04-14",
   b:"Ferrara dükalığının papalıkça tanınması",
@@ -1148,7 +1148,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["hanedan","din","idari","konu-idari","konu-hanedan","konu-din"],
   yer_id:"Ferrara",
   d:"Papa II. Paul, Borso'yu Ferrara dükü ilan etti; aile böylece hem imparatorluk hem papalık tarafından hükümdar sayıldı. Borso törenden birkaç ay sonra öldü ve yerine kardeşi Ercole geçti. İki efendiye birden bağlı olmak Este'nin hem gücü hem kırılganlığıydı.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Dean, Land and Power in Late Medieval Ferrara" },
+  kaynak:"Enciclopedia Italiana «FERRARA» (Longhena, Agnelli, Avanzi, Bennati; 1932), https://www.treccani.it/enciclopedia/ferrara_(Enciclopedia-Italiana)/ · Enciclopedia Italiana «MODENA» (Longhena, Fava, Sorbelli ve ark.; 1934), https://www.treccani.it/enciclopedia/modena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 14 Nisan 1471 (Papa II. Paulus Borso'yu Ferrara dükü yaptı)" },
 
 { kimlik:"m-010120","toprak":false,  taraflar:["ferrara"], t:"1482-01-01", ic_not_t:"[yalnız yıl teyitli; gün teyitsiz] Treccani DBI 'Ercole I d'Este': 'guerra di Ferrara (1482-1484)' — yalnız yıl; eski gün 05-03 teyitsiz (KASA SALI kuyruğu, teyit kampanyası kuralı, KASA 4 Kasım 2026)",
   b:"Tuz Savaşı — Venedik ve Papalığın Ferrara'ya saldırması",
@@ -1156,7 +1156,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["askeri","ticaret","ittifak","konu-askeri","konu-diplomasi","konu-ekonomi"],
   yer_id:"Ferrara",
   d:"Comacchio tuzlalarının işletilmesi yüzünden Venedik, Papa IV. Sixtus'la birleşip Ferrara'ya savaş açtı; şehir kuşatıldı, kırsalı yakıldı. Dük Ercole I ölümcül hastalanırken karısı Eleonora d'Aragona savunmayı yönetti. Bir tuz anlaşmazlığının bütün İtalya'yı savaşa sokması, yarımadanın denge sisteminin ne kadar kırılgan olduğunu gösterir.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Dean, Land and Power; Lane, Venice: A Maritime Republic" },
+  kaynak:"Enciclopedia dei Papi «SISTO IV» (G. Lombardi, 2000), https://www.treccani.it/enciclopedia/sisto-iv_(Enciclopedia-dei-Papi)/ (19.12.2026 okundu). Kaynağın verdiği: Nisan 1482 (savaş başladı; Venedik+Roma Ferrara'ya karşı) [yalnız yıl ve ay teyitli; gün teyitsiz]" },
 
 { kimlik:"m-010148","toprak":true,  taraflar:["ferrara"], t:"1484-08-07",
   b:"Bagnolo Barışı — Polesine'nin Venedik'e bırakılması",
@@ -1172,7 +1172,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["sehircilik","mimari","teknoloji","islahat","imar","konu-bilim","konu-imar","konu-islahat"],
   yer_id:"Ferrara",
   d:"Dük Ercole I, mimar Biagio Rossetti'ye şehri kuzeye doğru iki katına çıkaran bir plan yaptırdı: geniş ve düz caddeler, planlı meydanlar, yeni surlar. Ortaçağ şehrine yamanan değil baştan tasarlanan bu genişleme, modern şehirciliğin ilk örneği sayılır ve Ferrara'nın UNESCO listesine girmesinin sebebidir. Bir dükalığın en kalıcı eseri savaşı değil planı oldu.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Bruno Zevi, Saper vedere l'urbanistica: Ferrara di Biagio Rossetti (Torino, 1960)" },
+  kaynak:"Enciclopedia Italiana «FERRARA» (Longhena, Agnelli, Avanzi, Bennati; 1932), https://www.treccani.it/enciclopedia/ferrara_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1492 (Biagio Rossetti Addizione Erculea planını çizdi ve surlarla çevirdi) [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-010235","toprak":false,  taraflar:["ferrara"], t:"1492-11-20",
   b:"İspanya'dan sürülen Yahudilerin Ferrara'ya kabul edilmesi",
@@ -1180,7 +1180,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["goc","din","sosyal","ticaret","konu-ekonomi","konu-din","konu-sosyal","konu-demografi"],
   yer_id:"Ferrara",
   d:"Dük Ercole I, Alhambra Fermanı'yla sürülen Sefarad ailelerini davet edip yerleşme, ticaret ve ibadet izni verdi. Ferrara böylece İtalya'daki en büyük Sefarad merkezlerinden biri oldu; 1553'te İbranice ve Ladino basımevleri burada çalışıyordu. Aynı yıl aynı kafileleri Cenova iskelede bekletip geri çevirmişti — iki İtalyan devletinin aynı olaya verdiği cevap taban tabana zıttır.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Robert Bonfil, Jewish Life in Renaissance Italy (University of California Press, 1994)" },
+  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Robert Bonfil, Jewish Life in Renaissance Italy (University of California Press, 1994); 19.12.2026: Treccani (Enciclopedia Italiana, Dizionario Biografico) ve EB1911'de arandı, bulunamadı" },
 
 { kimlik:"m-010243","toprak":false,  taraflar:["ferrara"], t:"1493-01-02",
   b:"Palazzo dei Diamanti'nin inşası — cephe mimarisinde bir buluş",
@@ -1188,7 +1188,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["mimari","kultur","sehircilik","imar","konu-kultur","konu-imar","konu-kesif"],
   yer_id:"Ferrara",
   d:"Rossetti'nin planladığı yeni mahallenin köşesine, cephesi sekiz binden fazla elmas kesimli mermer blokla kaplı saray dikildi. Işığı köşegen kıran bu yüzey, bir sokağın perspektifini bilerek vurgulayan ilk tasarımlardandır. Yapı bugün Ferrara'nın simgesidir.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Zevi, Saper vedere l'urbanistica" },
+  kaynak:"Enciclopedia Italiana «FERRARA» (Longhena, Agnelli, Avanzi, Bennati; 1932), https://www.treccani.it/enciclopedia/ferrara_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1493 (Palazzo dei Diamanti, Sigismondo d'Este için Biagio Rossetti tarafından başlandı) [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-010380","toprak":false,  taraflar:["ferrara"], t:"1502-02-02",
   b:"Lucrezia Borgia'nın Ferrara'ya gelin gelmesi",
@@ -1196,7 +1196,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["hanedan","diplomasi","kultur","konu-diplomasi","konu-hanedan","konu-kultur"],
   yer_id:"Ferrara",
   d:"Papa VI. Alexander'ın kızı Lucrezia, veliaht Alfonso d'Este ile evlendirildi; Este ailesi bu evliliği papalık baskısı altında kabul etti. Beklenenin aksine Lucrezia Ferrara'da sevilen bir düşes oldu, sarayı şair ve müzisyenlerle doldurdu. Siyasî bir mecburiyet, kültürel bir kazanca dönüştü.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Dean, Land and Power; standart Rönesans İtalyası el kitapları" },
+  kaynak:"Enciclopedia Italiana «BORGIA, Lucrezia» (A. Sorbelli, 1930), https://www.treccani.it/enciclopedia/lucrezia-borgia_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 2 Şubat 1502 (Lucrezia'nın Ferrara'ya girişi; 6 Ocak 1502'de Roma'dan ayrıldı)" },
 
 { kimlik:"m-010399","toprak":false,  taraflar:["ferrara"], t:"1503-05-31",
   b:"Kopernik'in Ferrara'da doktora alması",
@@ -1204,7 +1204,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["egitim","bilim","konu-bilim","konu-egitim"],
   yer_id:"Ferrara",
   d:"Nicolaus Copernicus, Bologna ve Padova'daki öğreniminin ardından kanon hukuku doktorasını Ferrara Üniversitesi'nden aldı; küçük üniversite hem ucuz hem hızlıydı. Güneş merkezli sistemin kurucusu, resmî diplomasını bu şehirden taşıdı. Ferrara'nın bilim tarihindeki en tanınmış mezunudur.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Ridder-Symoens (ed.), A History of the University in Europe, c. I; Edward Rosen, Copernicus and His Successors (Hambledon, 1995)" },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Copernicus, Nicolaus», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Copernicus,_Nicolaus (19.12.2026 okundu). Kaynağın verdiği: 31 Mayıs 1503 (Ferrara'da kanon hukuku doktorası)" },
 
 { kimlik:"m-010489","toprak":false,  taraflar:["ferrara"], t:"1509-12-22",
   b:"Polesella Deniz Savaşı — Venedik nehir filosunun topla imhası",
@@ -1212,7 +1212,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["askeri","teknoloji","denizcilik","konu-askeri","konu-bilim"],
   yer_id:"Ferrara",
   d:"Dük Alfonso I, Po kıyısına gizlice yerleştirdiği toplarla Venedik nehir donanmasını birkaç saatte batırdı. Alfonso topçuluğa saplantı derecesinde meraklıydı, kendi tunç dökümhanesini kurmuştu ve topları bizzat tasarlıyordu. Savaş, sahra topçuluğunun bir donanmayı tek başına yok edebildiği ilk açık örneklerdendir.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Dean, Land and Power; Bert S. Hall, Weapons and Warfare in Renaissance Europe (Johns Hopkins UP, 1997)" },
+  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Dean, Land and Power; Bert S. Hall, Weapons and Warfare in Renaissance Europe (Johns Hopkins UP, 1997); 19.12.2026: Treccani (Enciclopedia Italiana, Dizionario Biografico) ve EB1911'de arandı, bulunamadı" },
 
 { kimlik:"m-010524","toprak":false,  taraflar:["ferrara"], t:"1512-04-11",
   b:"Ravenna Savaşı'nda Ferrara topçusunun belirleyici rolü",
@@ -1220,7 +1220,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["askeri","teknoloji","ittifak","konu-askeri","konu-diplomasi","konu-bilim"],
   yer_id:"Ferrara",
   d:"Fransız ordusunun yanında savaşan Alfonso I, toplarını İspanyol siperlerinin yanına sürerek düşman saflarını biçti; savaş kazanıldı ama Fransız komutan Gaston de Foix öldü. Çağdaşlar bu muharebeyi topçunun meydan savaşını belirlediği ilk gün olarak andı. Küçük bir dükalık, teknolojiyle büyük güçlerin dengesine ağırlık koyabiliyordu.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Hall, Weapons and Warfare in Renaissance Europe" },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Ravenna», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Ravenna (19.12.2026 okundu). Kaynağın verdiği: 1512 (Ravenna Savaşı; Ferrara Dükü Fransız sağ kanadını komuta etti, seyyar sahra topçusunu kurmuştu; Gaston de Foix düştü) [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-010602","toprak":false,  taraflar:["ferrara"], t:"1516-04-22",
   b:"Ariosto'nun 'Çılgın Orlando'sunun Ferrara'da basılması",
@@ -1228,7 +1228,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["edebiyat","kultur","konu-kultur"],
   yer_id:"Ferrara",
   d:"Este sarayının memuru Ludovico Ariosto, kırk canto'luk destanının ilk baskısını Ferrara'da yayımladı; eser yüzyılın en çok okunan İtalyanca kitabı oldu ve Avrupa edebiyatını Cervantes'e kadar besledi. Şair, patronlarının cimriliğinden yakınarak yazdı. Ferrara'nın dünya kültürüne en büyük katkısı bu kitaptır.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: standart İtalyan edebiyatı el kitapları (Cambridge History of Italian Literature)" },
+  kaynak:"Enciclopedia Italiana «FERRARA» (Longhena, Agnelli, Avanzi, Bennati; 1932), https://www.treccani.it/enciclopedia/ferrara_(Enciclopedia-Italiana)/ · Dizionario Biografico degli Italiani «ARIOSTO, Ludovico» (N. Sapegno, vol. 4, 1962), https://www.treccani.it/enciclopedia/ludovico-ariosto_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 1516 (Orlando Furioso ilk baskısı Ferrara'da, Mazzocchi/Mazocco matbaası) [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-010851","toprak":false,  taraflar:["ferrara"], t:"1528-06-28",
   b:"Fransa Prensesi Renée'nin gelin gelmesi — sarayda Protestan sığınağı",
@@ -1236,7 +1236,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["din","diplomasi","hanedan","konu-diplomasi","konu-hanedan","konu-din","konu-imar"],
   yer_id:"Ferrara",
   d:"XII. Louis'nin kızı Renée, Ercole II ile evlenip Ferrara'ya geldi ve sarayında reform yanlılarını korudu; Jean Calvin 1536'da takma adla onu ziyaret etti. Engizisyon baskısı artınca düşes önce direndi, sonunda Fransa'ya döndü. Katolik İtalya'nın göbeğinde bir Protestan salonun on yıllarca yaşaması, küçük devletlerin sağladığı manevra alanını gösterir.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Bonfil, Jewish Life in Renaissance Italy; standart Reform tarihi el kitapları (Diarmaid MacCulloch, Reformation, 2003)" },
+  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Bonfil, Jewish Life in Renaissance Italy; standart Reform tarihi el kitapları (Diarmaid MacCulloch, Reformation, 2003); 19.12.2026: Treccani (Enciclopedia Italiana, Dizionario Biografico) ve EB1911'de arandı, bulunamadı" },
 
 { kimlik:"m-011068","toprak":false,  taraflar:["ferrara"], t:"1541-01-02",
   b:"Canano'nun anatomi atlası — kasların bakırbaskıyla resmedilmesi",
@@ -1244,7 +1244,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["bilim","tip","teknoloji","konu-bilim"],
   yer_id:"Ferrara",
   d:"Ferraralı hekim Giovanni Battista Canano, kol kaslarını gravürle gösteren küçük bir atlas yayımladı; toplardamar kapakçıklarını fark eden ilk anatomistlerdendir. Kitap Vesalius'un büyük eserinden iki yıl önce çıktı ve baskı tekniğiyle onu etkiledi. Ferrara tıp okulunun Avrupa çapındaki itibarı bu kuşakta zirveye çıktı.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Charles D. O'Malley, Andreas Vesalius of Brussels (University of California Press, 1964)" },
+  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Charles D. O'Malley, Andreas Vesalius of Brussels (University of California Press, 1964); 19.12.2026: Treccani (Enciclopedia Italiana, Dizionario Biografico) ve EB1911'de arandı, bulunamadı" },
 
 { kimlik:"m-011521","toprak":false,  taraflar:["ferrara"], t:"1570-11-17",
   b:"Ferrara depremi — şehrin ve sarayın sarsılması",
@@ -1252,7 +1252,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["felaket","sehircilik","demografi","konu-imar","konu-demografi","afet","afet-deprem"],
   yer_id:"Ferrara",
   d:"Aylarca süren bir deprem dizisi şehri vurdu; saraylar ve kiliseler hasar gördü, halkın büyük kısmı bahçelerde çadırda yaşadı ve birçok aile şehri terk etti. Este sarayının parlak dönemi bu sarsıntıyla fiilen sona erdi. Nüfus bir daha eski düzeyine çıkmadı.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Emanuela Guidoboni, Catalogue of Ancient Earthquakes in the Mediterranean Area (ING-SGA, Roma)" },
+  kaynak:"Enciclopedia Italiana «FERRARA» (Longhena, Agnelli, Avanzi, Bennati; 1932), https://www.treccani.it/enciclopedia/ferrara_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1570 (Ferrara depremi) [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-011701","toprak":false,  taraflar:["ferrara"], t:"1581-01-02",
   b:"Tasso'nun 'Kurtarılmış Kudüs'ü ve şairin Ferrara'da hapsi",
@@ -1260,7 +1260,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["edebiyat","kultur","konu-sanat","konu-kultur"],
   yer_id:"Ferrara",
   d:"Torquato Tasso'nun Haçlı seferini anlatan destanı, şair Sant'Anna hastanesinde kapalıyken izinsiz basıldı; Alfonso II onu yedi yıl akıl hastası olarak alıkoymuştu. Eser Avrupa'da hemen ün kazandı ve opera librettolarının en verimli kaynağı oldu. Ferrara sarayı hem en büyük iki İtalyan destanını doğurdu hem de ikinci şairini hapsetti.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Cambridge History of Italian Literature" },
+  kaynak:"Dizionario Biografico degli Italiani «TASSO, Torquato» (C. Gigante, vol. 95, 2019), https://www.treccani.it/enciclopedia/torquato-tasso_(Dizionario-Biografico)/ · Encyclopaedia Britannica 11. baskı (1911) «Ferrara», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Ferrara (19.12.2026 okundu). Kaynağın verdiği: 1581 (Gerusalemme liberata eksiksiz ilk basımı; ilk Ferrara basımı Febo Bonnà); Tasso Sant'Anna'da 1579 Mart'ından 1586 Temmuz'una kadar [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-011858","toprak":false,  taraflar:["ferrara"], t:"1594-01-02",
   b:"Concerto delle donne — profesyonel kadın şarkıcı topluluğunun kurumsallaşması",
@@ -1268,7 +1268,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["muzik","kultur","sosyal","konu-sanat","konu-kultur","konu-sosyal"],
   yer_id:"Ferrara",
   d:"Alfonso II'nin sarayında ücretli profesyonel kadın şarkıcılardan oluşan bir topluluk kuruldu; virtüöz süslemeleriyle söyledikleri madrigaller bütün İtalya'da taklit edildi. Kadın icracının saray hizmetlisi değil sanatçı sayılması müzik tarihinde bir dönüm noktasıdır. Monteverdi kuşağının üslubu bu deneyden beslendi.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Anthony Newcomb, The Madrigal at Ferrara 1579-1597 (Princeton UP, 1980)" },
+  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Anthony Newcomb, The Madrigal at Ferrara 1579-1597 (Princeton UP, 1980); 19.12.2026: Treccani (Enciclopedia Italiana, Dizionario Biografico) ve EB1911'de arandı, bulunamadı" },
 
 { kimlik:"m-011915","toprak":true,  taraflar:["ferrara"], t:"1598-01-28",
   b:"Ferrara'nın papalığa devri — devletin başkentini kaybetmesi",
@@ -1278,13 +1278,13 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Alfonso II meşru erkek vâris bırakmadan ölünce papalık, 1332 vekâletindeki hükmü işletip Ferrara'yı doğrudan kendine bağladı; Este ailesi imparatorluk toprağı olan Modena'ya çekildi. Şehir bir hânedan başkenti olmaktan çıkıp taşra kasabasına döndü, saray ve kütüphane taşındı. İki farklı hukukî statüye sahip olmak, devleti yarı yarıya kurtardı.",
   kaynak:"Treccani DBI CESARE d'Este (https://www.treccani.it/enciclopedia/cesare-d-este-duca-di-modena-e-reggio_(Dizionario-Biografico)/) — «Il 28 gennaio, dopo aver sentito messa in duomo ed essere stato ribenedetto dal vescovo, lasciò Ferrara» (KASA SALI kuyruğu L2-45; KASA PAZAR 4 Kasım 2026) · önceki: bulunamadı — TDV kapsamıyor; dayanak: Dean, Land and Power; standart erken modern İtalya el kitapları" },
 
-{ kimlik:"m-011916","toprak":true,  taraflar:["ferrara"], t:"1598-02-01",
+{ kimlik:"m-011916","toprak":true,  taraflar:["ferrara"], t:"1598-01-30",
   b:"Modena'nın başkent olması — küçülmüş Este devletinin yeniden kurulması",
   tur:"kurulus", onem:5, dunya:1, kapsam:"ic",
   etiket:["idari","kurulus","sehircilik","konu-siyasi","konu-idari","konu-imar"],
   yer_id:"Modena",
   d:"Este hânedanı Modena'yı başkent yaptı ve devlet dairelerini, kütüphaneyi, koleksiyonları oraya taşıdı. Yeni dükalık eskisinin yarısı büyüklüğündeydi ama 1859'a kadar yaşadı. Bir devletin başkent değiştirerek hayatta kalması İtalya'da ender görülmüştür.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: standart erken modern İtalya el kitapları" },
+  kaynak:"Enciclopedia Italiana «MODENA» (Longhena, Fava, Sorbelli ve ark.; 1934), https://www.treccani.it/enciclopedia/modena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 28 Ocak 1598 (Cesare d'Este Ferrara'dan ayrıldı, Modena'ya gitti); EI Ferrara 29 Ocak, EI Modena Modena'ya sığınış 30 Ocak; arşiv, müze, kütüphane Modena'ya taşındı; aynı EI maddesi Modena'ya sığınışı 30 Ocak'a koyar, atlas bunu alır [atlas günü 1598-02-01 idi, kaynağa göre 1598-01-30 yapıldı]" },
 
 { kimlik:"m-012327","toprak":false,  taraflar:["ferrara"], t:"1634-01-02",
   b:"Modena Dük Sarayı'nın inşasına başlanması",
@@ -1292,7 +1292,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["mimari","kultur","imar","konu-kultur","konu-imar"],
   yer_id:"Modena",
   d:"Francesco I, Bartolomeo Avanzini'ye yeni başkente yakışır bir saray yaptırdı; yapı, taşra kasabası görünümündeki Modena'yı bir hükümdar şehrine çevirmeyi amaçlıyordu. Bernini ve Borromini'nin tasarıma görüş verdiği kaydedilir. Este'nin küçülen gücü, mimarîde telafi arıyordu.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Wittkower, Art and Architecture in Italy 1600-1750" },
+  kaynak:"Enciclopedia Italiana «MODENA» (Longhena, Fava, Sorbelli ve ark.; 1934), https://www.treccani.it/enciclopedia/modena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1635 (EI Modena: saray 1635'te başlandı; Francesco I 1634'te kaleyi yaptırdı) [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
 
 { kimlik:"m-012533","toprak":false,  taraflar:["ferrara"], t:"1650-01-02",
   b:"Bernini'nin Francesco I büstü — Barok portre heykelinin şaheseri",
@@ -1300,7 +1300,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["kultur","kultur","konu-sanat","konu-kultur"],
   yer_id:"Modena",
   d:"Gian Lorenzo Bernini, dükü hiç görmeden yalnızca tablolara bakarak mermer büstünü yaptı ve eser Modena'ya gönderildi. Rüzgârda dalgalanan pelerin ve kıvrılan bakış, Barok heykelin hareket anlayışını özetler. Küçük bir dükalık, çağın en pahalı heykeltıraşını ısmarlayacak kadar itibar peşindeydi.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Rudolf Wittkower, Gian Lorenzo Bernini (Phaidon, 1955)" },
+  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Rudolf Wittkower, Gian Lorenzo Bernini (Phaidon, 1955); 19.12.2026: Treccani (Enciclopedia Italiana, Dizionario Biografico) ve EB1911'de arandı, bulunamadı" },
 
 { kimlik:"m-013093","toprak":false,  taraflar:["ferrara"], t:"1702-08-15",
   b:"Luzzara Muharebesi — Este topraklarının savaş alanına dönmesi",
@@ -1308,7 +1308,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["askeri","isgal","konu-askeri"],
   yer_id:"Modena",
   d:"İspanya Veraset Savaşı'nda Fransız ve Avusturya orduları Modena topraklarında çarpıştı; dük ülkesini terk edip Bologna'ya sığındı. Küçük devletin tarafsızlığı hiçbir tarafça tanınmadı. Este dükalığı XVIII. yüzyıl boyunca büyük güçlerin geçiş yolu olarak kaldı.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: standart erken modern Avrupa el kitapları" },
+  kaynak:"Enciclopedia Italiana «LUZZARA» (Longhena, Baldini; 1934), https://www.treccani.it/enciclopedia/luzzara_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 15 Ağustos 1702 (Luzzara muharebesi, İspanya Veraset Savaşı)" },
 
 { kimlik:"m-013496","toprak":false,  taraflar:["ferrara"], t:"1737-01-02",
   b:"Muratori ve Este Kütüphanesi — modern tarih yönteminin doğduğu yer",
@@ -1316,15 +1316,15 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["bilim","kultur","egitim","imar","konu-kisiler","konu-bilim","konu-kultur","konu-imar","konu-egitim"],
   yer_id:"Modena",
   d:"Este arşivinin kütüphanecisi Ludovico Antonio Muratori, ortaçağ İtalyası'nın kaynaklarını 'Rerum Italicarum Scriptores' adıyla toplu hâlde yayımlıyordu; belgeyi eleştirerek kullanma ilkesini kurdu. Modern tarih yazımının belge temelli yöntemi bu masada olgunlaştı. Bir dükalığın arşivi, bir bilim dalının doğum yeri oldu.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: standart tarih yazımı el kitapları (Ernst Breisach, Historiography, University of Chicago Press)" },
+  kaynak:"Dizionario Biografico degli Italiani «MURATORI, Ludovico Antonio» (G. Imbruglia, vol. 77, 2012), https://www.treccani.it/enciclopedia/ludovico-antonio-muratori_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 1723-1738 (Rerum Italicarum Scriptores; Muratori 1700'den beri Modena'da Estense kütüphanecisi) [yalnız yıl teyitli; gün teyitsiz]" },
 
-{ kimlik:"m-014287","toprak":true,  taraflar:["ferrara"], t:"1796-06-19",
+{ kimlik:"m-014287","toprak":true,  taraflar:["ferrara"], t:"1796-10-06",
   b:"Napolyon'un Modena'yı işgali ve Cispadan Cumhuriyeti",
   tur:"isgal", onem:5, dunya:3, kapsam:"ic",
   etiket:["isgal","son","anayasa","konu-askeri","konu-siyasi","konu-islahat","konu-hukuk"],
   yer_id:"Modena",
   d:"Fransız ordusu dükalığı işgal etti, dük kaçtı ve topraklar ertesi yıl Cispadan Cumhuriyeti'ne katıldı; İtalyan üç renkli bayrağı ilk kez bu cumhuriyette kabul edildi. Este devleti beş yüz elli altı yıl sonra ilk kez ortadan kalktı. Napolyon Este koleksiyonlarının bir bölümünü Paris'e taşıttı.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: standart Napolyon dönemi İtalya el kitapları" },
+  kaynak:"Enciclopedia Italiana «MODENA» (Longhena, Fava, Sorbelli ve ark.; 1934), https://www.treccani.it/enciclopedia/modena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: Dük Ercole III 7 Mayıs 1796'da Venedik'e kaçtı; Fransız işgali 6 Ekim 1796; Bonaparte kararnamesi 4 Ekim; Cispadana birliği oylaması 16 Ekim 1796 [atlas günü 1796-06-19 idi, kaynağa göre 1796-10-06 yapıldı]" },
 
 { kimlik:"m-014746","toprak":true,  taraflar:["ferrara"], t:"1814-07-15",
   b:"Este-Habsburg hânedanının Modena'da restorasyonu",
@@ -1332,15 +1332,15 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["restorasyon","hanedan","konu-siyasi","konu-hanedan","konu-imar"],
   yer_id:"Modena",
   d:"Viyana düzeniyle dükalık yeniden kuruldu ama tahta bu kez Avusturya arşidükü IV. Francesco geçti — eski Este soyu kadın hattından Habsburglara bağlanmıştı. Yeni dük İtalya'nın en sert muhafazakâr yöneticilerinden oldu. Bağımsız görünen dükalık artık fiilen bir Avusturya uydusuydu.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: standart Risorgimento el kitapları (Denis Mack Smith, The Making of Italy, 1968)" },
+  kaynak:"Enciclopedia Italiana «MODENA» (Longhena, Fava, Sorbelli ve ark.; 1934), https://www.treccani.it/enciclopedia/modena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 19 Temmuz 1814 (Francesco IV Modena'ya coşkuyla girdi); Avusturyalılar 7 Şubat 1814'te Modena'yı işgal edip onu ilan etti; buna karşı DBI «FRANCESCO IV d'Austria-Este» ve Enciclopedia Italiana'nın IV. Francesco maddesi şehre girişi 15 Temmuz 1814'e koyar, atlas günü bu iki kaynakla korunur (https://www.treccani.it/enciclopedia/francesco-iv-d-austria-este-duca-di-modena-e-reggio_(Dizionario-Biografico)/)" },
 
-{ kimlik:"m-015113","toprak":false,  taraflar:["ferrara"], t:"1831-02-04",
+{ kimlik:"m-015113","toprak":false,  taraflar:["ferrara"], t:"1831-02-03",
   b:"Modena ayaklanması ve Ciro Menotti'nin idamı",
   tur:"isyan", onem:4, dunya:2, kapsam:"ic",
   etiket:["isyan","siyaset","konu-siyasi","konu-kisiler","konu-isyan"],
   yer_id:"Modena",
   d:"Dükün önce desteklediği sonra ihanet ettiği liberal komplo bastırıldı; elebaşı Ciro Menotti tutuklanıp asıldı. Avusturya birlikleri düzeni yeniden kurdu. Menotti, İtalyan birleşme hareketinin ilk şehitlerinden sayıldı ve Garibaldi oğluna onun adını verdi.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Mack Smith, The Making of Italy" },
+  kaynak:"Dizionario Biografico degli Italiani «MENOTTI, Ciro» (vol. 73, 2009), https://www.treccani.it/enciclopedia/ciro-menotti_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: Ayaklanma 3 Şubat 1831 akşamı başladı (Dük sabah birkaç komplocuyu tutuklatmıştı); Dük 5 Şubat'ta kaçtı; 9 Şubat'ta hükümetin düştüğü ilan edildi; Menotti 26 Mayıs 1831'de Modena kalesinde asıldı; madde ayaklanmanın başladığı günü tarihler [atlas günü 1831-02-04 idi, kaynağa göre 1831-02-03 yapıldı]" },
 
 { taraflar: ["modena"], kimlik:"m-015669","toprak":true,  t:"1859-06-11",
   b:"Son dükün kaçışı — Este devletinin sonu",
@@ -1348,7 +1348,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["son","birlesme","konu-siyasi"],
   yer_id:"Modena",
   d:"II. Bağımsızlık Savaşı'nda Avusturya ordusu geri çekilince Dük V. Francesco başkenti terk etti ve geçici hükümet kuruldu; ertesi yıl halkoylamasıyla Sardinya-Piyemonte'ye katılım onaylandı. Altı yüz on dokuz yıllık Este hâkimiyeti böylece bitti. Aile, İtalya dışında hânedan unvanını taşımayı sürdürdü.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Mack Smith, The Making of Italy" },
+  kaynak:"Enciclopedia Italiana «MODENA» (Longhena, Fava, Sorbelli ve ark.; 1934), https://www.treccani.it/enciclopedia/modena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 11 Haziran 1859 (Dük V. Francesco Modena'dan çekildi/Mantova'ya gitti); Mart 1860 plebisiti" },
 
 /* ════════════════════════════════════════════════════════════════════════════
  * TUR 2b — SİENA CUMHURİYETİ  (künye `siena`, 1125-01-01 → 1555-04-17)
@@ -1365,7 +1365,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["kurulus","finans","idari","konu-siyasi","konu-idari","konu-ekonomi"],
   yer_id:"Siena",
   d:"Atlas açıldığında Siena, papalığın parasını işleten bankerleriyle Avrupa'nın en zengin şehirlerinden biridir; Bonsignori ailesinin 'Gran Tavola'sı kıtanın en büyük bankasıdır. Şehir Floransa ile toprak ve yol rekabeti içindedir. Altı yıl sonra kurulacak Dokuzlar hükümeti, cumhuriyetin altın çağını açacaktır.",
-  kaynak:"bulunamadı — TDV'de `siena` maddesi YOK (302, ölçüldü); dayanak: William M. Bowsky, A Medieval Italian Commune: Siena under the Nine, 1287-1355 (University of California Press, 1981)" },
+  kaynak:"Treccani Enciclopedia on line «Siena», https://www.treccani.it/enciclopedia/siena/ · Dizionario Biografico degli Italiani «BONSIGNORI, Giuliano» (G. Catoni, vol. 12, 1971), https://www.treccani.it/enciclopedia/bonsignori_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: Dokuzlar 1287; Gran Tavola XIII. yy'ın en güçlü Avrupa bankası [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-007743","toprak":false,  taraflar:["siena"], t:"1287-01-02",
   b:"Dokuzlar hükümetinin kurulması — Siena'nın altın çağı",
@@ -1373,7 +1373,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["anayasa","idari","kurulus","konu-siyasi","konu-idari","konu-islahat","konu-hukuk"],
   yer_id:"Siena",
   d:"Şehir, iki ayda bir değişen dokuz kişilik bir kurul tarafından yönetilmeye başlandı; büyük soylu aileler ve en yoksul zanaatkârlar kurulun dışında tutuldu, yönetim orta tabaka tüccarlara bırakıldı. Altmış sekiz yıl süren bu rejim Siena'nın en istikrarlı ve en yaratıcı dönemidir. Katedral, Campo meydanı ve büyük fresk döngüleri hep bu hükümetin eseridir.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Bowsky, Siena under the Nine" },
+  kaynak:"Treccani Enciclopedia on line «Siena», https://www.treccani.it/enciclopedia/siena/ · Encyclopaedia Britannica 11th ed. «Siena», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Siena (19.12.2026 okundu). Kaynağın verdiği: 1287 (EB1911: 1285 ve 1287) [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-007850","toprak":false,  taraflar:["siena"], t:"1298-10-01",
   b:"Gran Tavola'nın iflası — ortaçağın en büyük bankasının çöküşü",
@@ -1381,7 +1381,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["finans","kriz","ticaret","konu-siyasi","konu-ekonomi"],
   yer_id:"Siena",
   d:"Bonsignori ailesinin bankası, Fransa kralına ve papalığa açtığı krediler geri dönmeyince ödemelerini durdurdu. Avrupa'nın en büyük finans kuruluşunun batışı Siena'nın uluslararası bankacılıktaki üstünlüğünü bitirdi ve o üstünlük Floransa'ya geçti. Siena bundan sonra bir finans merkezi değil, bir bölge devleti olarak yaşayacaktır.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Cambridge Economic History of Europe, c. III; Bowsky, Siena under the Nine" },
+  kaynak:"Dizionario Biografico degli Italiani «BONSIGNORI, Giuliano» (G. Catoni, vol. 12, 1971), https://www.treccani.it/enciclopedia/bonsignori_(Dizionario-Biografico)/ · Enciclopedia Italiana «SIENA», https://www.treccani.it/enciclopedia/siena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 8 Ağustos 1298 (kriz); EI Siena 'fallimento' 1309 [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
 
 { kimlik:"m-007981","toprak":false,  taraflar:["siena"], t:"1309-11-02",
   b:"1309 Costituto'su — halkın okuyabilmesi için İtalyanca yazılan ilk devlet anayasası",
@@ -1389,7 +1389,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["hukuk","anayasa","kultur","islahat","konu-kultur","konu-islahat","konu-hukuk"],
   yer_id:"Siena",
   d:"Dokuzlar, şehrin kanunlarını Latince değil halk dilinde yazdırdı ve gerekçesini metne koydu: yoksullar ve okuma bilmeyenler kendi haklarını öğrenebilsin diye. Bir devletin resmî hukuk metnini bilerek halk diline çevirmesi Avrupa'da ilklerdendir. Metin bugün de İtalyanca'nın en erken resmî belgelerinden sayılır.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Bowsky, Siena under the Nine" },
+  kaynak:"Enciclopedia Italiana «SIENA», https://www.treccani.it/enciclopedia/siena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1309-10 (Costituto volgarizzato) [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-008000","toprak":false,  taraflar:["siena"], t:"1311-06-09",
   b:"Duccio'nun Maestà'sının katedrale taşınması — şehrin tabloyla yürüyüşü",
@@ -1397,7 +1397,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["kultur","din","kultur","konu-din","konu-kultur"],
   yer_id:"Siena",
   d:"Duccio di Buoninsegna'nın üç yılda tamamladığı dev sunak panosu, bütün şehir halkının katıldığı bir alayla atölyeden katedrale taşındı; dükkânlar kapandı, çanlar çaldı. Eser, Bizans ikonasının katılığından çıkıp figürlere hacim ve duygu veren Siena okulunun manifestosudur. Şehir kendini Meryem'in mülkü sayardı; tablo bu inancın resmî belgesiydi.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: John White, Duccio: Tuscan Art and the Medieval Workshop (Thames & Hudson, 1979)" },
+  kaynak:"Dizionario Biografico degli Italiani «DUCCIO di Buoninsegna», https://www.treccani.it/enciclopedia/duccio-di-buoninsegna_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: Haziran 1311 (Maestà katedrale taşındı); iş 9 Ekim 1308 - 9 Haziran 1311 [yalnız yıl ve ay teyitli; gün teyitsiz]" },
 
 { kimlik:"m-008043","toprak":false,  taraflar:["siena"], t:"1315-06-01",
   b:"Simone Martini'nin Palazzo Pubblico Maestà'sı — dinî resmin devlet dairesine girmesi",
@@ -1405,7 +1405,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["kultur","siyaset","kultur","konu-siyasi","konu-kultur"],
   yer_id:"Siena",
   d:"Simone Martini, belediye sarayının meclis salonuna Meryem'i taht üzerinde resmetti ve Meryem'in ağzından yöneticilere adalet öğüdü veren dizeler yazdı. Kutsal figürün bir hükümet salonunda, siyasî bir uyarıyla konuşturulması yenidir. Siena'da sanat, süs değil yönetim aracıydı.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Diana Norman, Siena and the Virgin: Art and Politics in a Late Medieval City State (Yale UP, 1999)" },
+  kaynak:"Dizionario Biografico degli Italiani «MARTINI, Simone», https://www.treccani.it/enciclopedia/simone-martini_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 1315 [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-008281","toprak":false,  taraflar:["siena"], t:"1338-02-01",
   b:"Lorenzetti'nin İyi ve Kötü Yönetim freskleri — siyaset felsefesinin duvara yazılması",
@@ -1413,7 +1413,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["kultur","felsefe","siyaset","konu-siyasi","konu-din","konu-kultur"],
   yer_id:"Siena",
   d:"Ambrogio Lorenzetti, Dokuzlar'ın toplandığı odanın üç duvarına iyi yönetimin ve zorbalığın sonuçlarını resmetti: bir yanda ekilen tarlalar, dans eden şehirliler, güvenli yollar; öbür yanda yakılmış köyler ve zincirlenmiş Adalet. Ortaçağın en kapsamlı seküler fresk programıdır ve bir yönetim kurulunun kendi kendine astığı uyarı levhasıdır. Siyasal düşünce tarihinin görsel başyapıtı sayılır.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Quentin Skinner, 'Ambrogio Lorenzetti: The Artist as Political Philosopher', Proceedings of the British Academy 72 (1986)" },
+  kaynak:"Dizionario Biografico degli Italiani «LORENZETTI, Ambrogio», https://www.treccani.it/enciclopedia/ambrogio-lorenzetti_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: Şubat-Nisan 1338 ilk ödeme; ödemeler Mayıs 1339'a dek [yalnız yıl ve ay teyitli; gün teyitsiz]" },
 
 { kimlik:"m-008289","toprak":false,  taraflar:["siena"], t:"1339-01-23",
   b:"Duomo Nuovo'nun başlaması — Hıristiyan âleminin en büyük katedrali iddiası",
@@ -1421,7 +1421,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["mimari","din","sehircilik","imar","konu-din","konu-imar"],
   yer_id:"Siena",
   d:"Siena, mevcut katedrali yeni bir devasa yapının yalnızca yan kanadı yapacak bir genişletmeye girişti; amaç Floransa'yı geçmekti. Kara Ölüm ve yapısal hesap hataları yüzünden inşaat 1357'de durdu ve yarım kalan duvarlar bugün de ayakta. Bitirilememiş bu iskelet, bir şehir devletinin gücünün sınırını taş üzerinde gösteren en açık anıttır.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Norman, Siena and the Virgin" },
+  kaynak:"Treccani Enciclopedia on line «Siena», https://www.treccani.it/enciclopedia/siena/ (19.12.2026 okundu). Kaynağın verdiği: 1339 [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-008429","toprak":false,  taraflar:["siena"], t:"1348-06-01",
   b:"Kara Ölüm'ün Siena'yı vurması — Dokuzlar rejiminin can damarının kesilmesi",
@@ -1429,7 +1429,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["salgin","demografi","kriz","konu-siyasi","konu-demografi","afet","afet-salgin"],
   yer_id:"Siena",
   d:"Salgın birkaç ay içinde şehir nüfusunun yarısından fazlasını öldürdü; vakanüvis Agnolo di Tura kendi beş çocuğunu eliyle gömdüğünü yazdı. Katedral genişletmesi durdu, vergi tabanı çöktü, Dokuzlar'ı ayakta tutan orta tabaka eridi. Siena, Kara Ölüm'ün Avrupa'da en ağır vurduğu büyük şehirdir ve ortaçağdaki nüfusuna bir daha hiç ulaşmadı.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Bowsky, Siena under the Nine; William M. Bowsky, 'The Impact of the Black Death upon Sienese Government and Society', Speculum 39 (1964)" },
+  kaynak:"Enciclopedia Italiana «SIENA», https://www.treccani.it/enciclopedia/siena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1348 [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-008517","toprak":false,  taraflar:["siena"], t:"1355-01-01", ic_not_t:"[yalnız yıl teyitli; gün teyitsiz] Treccani, Enciclopedia Italiana 'Siena': 1355 (Dokuzlar rejiminin sonu; gün yok) — eski gün 03-25 (KASA SALI kuyruğu, teyit kampanyası kuralı, KASA 4 Kasım 2026)",
   b:"Dokuzlar rejiminin devrilmesi — altın çağın sonu",
@@ -1437,7 +1437,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["isyan","siyaset","kriz","konu-siyasi","konu-isyan"],
   yer_id:"Siena",
   d:"İmparator IV. Karl'ın şehre gelişini fırsat bilen soylular ve halk birleşip Dokuzlar'ı devirdi, saray yağmalandı. Altmış sekiz yıllık istikrar bitti; Siena bundan sonra iki yüz yıl boyunca birbirini deviren rejimlerle yönetilecek. Kara Ölüm'ün yıkımı, siyasî çöküşü yedi yıl geriden takip etti.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Bowsky, Siena under the Nine" },
+  kaynak:"Enciclopedia Italiana «SIENA», https://www.treccani.it/enciclopedia/siena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1355 [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-008733","toprak":false,  taraflar:["siena"], t:"1377-01-02",
   b:"Sienalı Katerina'nın papalığı Roma'ya döndürmesi",
@@ -1445,7 +1445,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["din","diplomasi","kultur","konu-diplomasi","konu-din","konu-kultur"],
   yer_id:"Siena",
   d:"Bir boyacının kızı olan Caterina Benincasa, Avignon'a giderek Papa XI. Gregory'yi Roma'ya dönmeye ikna eden çevrenin başında yer aldı. Okuma yazması sınırlı bir kadının Avrupa siyasetinin en üst düzeyinde etkili olması çağı için olağanüstüdür. Mektupları İtalyan nesrinin klasikleri arasındadır; 1461'de aziz, 1970'te kilise doktoru ilan edildi.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Catherine of Siena, The Letters (standart neşir, Suzanne Noffke); Norman, Siena and the Virgin" },
+  kaynak:"Dizionario Biografico degli Italiani «CATERINA da Siena, santa», https://www.treccani.it/enciclopedia/caterina-da-siena-santa_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 1377 (papa 17 Ocak 1377'de Roma'ya girdi) [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-009051","toprak":true,  taraflar:["siena"], t:"1399-09-06", ic_not_t:"Treccani DBI 'Gian Galeazzo Visconti': 'il 6 settembre seguente fu la volta di Siena, datasi al duca di Milano' — eski gün 11 Eylül desteksiz. (KASA SALI kuyruğu L2-13; KASA PAZAR 4 Kasım 2026)",
   b:"Şehrin Milano dükü Gian Galeazzo Visconti'ye teslim olması",
@@ -1453,7 +1453,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["siyaset","isgal","konu-askeri","konu-siyasi","konu-idari"],
   yer_id:"Siena",
   d:"Floransa baskısından bunalan Siena, kendi kendini yönetmekten vazgeçip Milano dükünün himayesine girdi. Visconti'nin 1402'de ölmesiyle şehir bağımsızlığını geri aldı. Küçük cumhuriyetlerin büyük bir efendi seçerek hayatta kalma taktiği Cenova'da olduğu gibi burada da denendi.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: standart geç ortaçağ İtalyası el kitapları (John Larner, Italy in the Age of Dante and Petrarch)" },
+  kaynak:"Dizionario Biografico degli Italiani «GIAN GALEAZZO Visconti», https://www.treccani.it/enciclopedia/gian-galeazzo-visconti-duca-di-milano_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 6 Eylül 1399" },
 
 { kimlik:"m-009342","toprak":false,  taraflar:["siena"], t:"1419-10-20",
   b:"Jacopo della Quercia'nın Fonte Gaia'sı — Campo'nun anıtsal çeşmesi",
@@ -1461,7 +1461,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["kultur","mimari","sehircilik","konu-kultur","konu-imar"],
   yer_id:"Siena",
   d:"On yıl süren çalışmadan sonra şehrin ana meydanına, Erdemler ve Yaratılış sahneleriyle bezenmiş mermer çeşme yerleştirildi. Suyu, on dördüncü yüzyılda kazılan yeraltı kanalları (bottini) getiriyordu. Heykeltıraşın kabartmaları Michelangelo'nun gençliğinde incelediği eserler arasındadır.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: James H. Beck, Jacopo della Quercia (Columbia UP, 1991)" },
+  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: James H. Beck, Jacopo della Quercia (Columbia UP, 1991); 19.12.2026: Treccani (Enciclopedia Italiana, Dizionario Biografico) ve EB1911'de arandı, bulunamadı" },
 
 { kimlik:"m-009436","toprak":false,  taraflar:["siena"], t:"1427-08-15",
   b:"Bernardino'nun Campo vaazları — meydanın açık hava mahkemesine dönmesi",
@@ -1469,7 +1469,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["din","sosyal","hukuk","konu-din","konu-sosyal","konu-hukuk"],
   yer_id:"Siena",
   d:"Fransisken vaiz Bernardino, Campo meydanında haftalarca süren vaazlar verdi; hizipleşmeye, tefeciliğe ve kan davasına karşı konuştu, dinleyiciler stenografla kaydedildi. Vaazlarından sonra şehir kanunlarında değişiklik yapıldı. Bir vaizin doğrudan yasama etkisi doğurması, Siena'da dinî ve siyasî hayatın ne kadar iç içe olduğunu gösterir.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Franco Mormando, The Preacher's Demons: Bernardino of Siena (University of Chicago Press, 1999)" },
+  kaynak:"Dizionario Biografico degli Italiani «BERNARDINO da Siena, santo», https://www.treccani.it/enciclopedia/bernardino-da-siena-santo_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 15 Ağustos 1427" },
 
 { kimlik:"m-009495","toprak":false,  taraflar:["siena"], t:"1433-01-02",
   b:"Taccola'nın 'De ingeneis' defterleri — makine mühendisliğinin resimli doğuşu",
@@ -1477,7 +1477,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["teknoloji","bilim","muhendislik","konu-bilim","konu-sanat"],
   yer_id:"Siena",
   d:"Mariano di Jacopo, lakabıyla Taccola, su pompalarından kuşatma makinelerine ve dalgıç donanımına kadar yüzlerce düzeneği çizip anlattı. Makineyi metinle değil çizimle anlatma geleneği burada kurumsallaştı ve Leonardo da Vinci'nin defterlerinin doğrudan öncülüdür. Siena, XV. yüzyılda İtalya'nın mühendislik okuluydu.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Bertrand Gille, Les ingénieurs de la Renaissance (Paris, 1964); Frank D. Prager – Gustina Scaglia, Mariano Taccola and His Book De Ingeneis (MIT Press, 1972)" },
+  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Bertrand Gille, Les ingénieurs de la Renaissance (Paris, 1964); Frank D. Prager – Gustina Scaglia, Mariano Taccola and His Book De Ingeneis (MIT Press, 1972); 19.12.2026: Treccani (Enciclopedia Italiana, Dizionario Biografico) ve EB1911'de arandı, bulunamadı" },
 
 { kimlik:"m-009803","toprak":false,  taraflar:["siena"], t:"1458-08-19",
   b:"Sienalı Piccolomini'nin papa seçilmesi — II. Pius",
@@ -1485,7 +1485,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["din","siyaset","kultur","konu-siyasi","konu-din","konu-kultur"],
   yer_id:"Siena",
   d:"Hümanist şair ve diplomat Enea Silvio Piccolomini papa oldu ve doğduğu köyü Pienza adıyla planlı bir Rönesans kasabasına çevirtti. Siena, papalık nezdinde ilk kez doğrudan bir kayırma kanalına kavuştu. Piccolomini'nin kendi hayatını anlattığı 'Commentarii', bir papanın kaleminden çıkmış tek otobiyografidir.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: R. J. Mitchell, The Laurels and the Tiara: Pope Pius II (Doubleday, 1963)" },
+  kaynak:"Enciclopedia dei Papi «PIO II» (M. Pellegrini, 2000), https://www.treccani.it/enciclopedia/pio-ii_(Enciclopedia-dei-Papi)/ (19.12.2026 okundu). Kaynağın verdiği: 19 Ağustos 1458 (Piccolomini konklavda üçte iki oyla seçildi)" },
 
 { kimlik:"m-009974","toprak":false,  taraflar:["siena"], t:"1472-03-04",
   b:"Monte dei Paschi'nin kurulması — bugün ayakta olan en eski banka",
@@ -1493,7 +1493,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["finans","sosyal","kurulus","konu-siyasi","konu-ekonomi","konu-sosyal"],
   yer_id:"Siena",
   d:"Cumhuriyet, yoksulları tefecilere karşı korumak için rehin karşılığı düşük faizli kredi veren bir 'monte di pietà' kurdu; sonradan devletin Maremma otlaklarından (paschi) aldığı gelirle güvenceye bağlandığı için bu adı aldı. Kurum beş buçuk asırdır kesintisiz çalışmaktadır ve dünyanın hâlâ faaliyette olan en eski bankasıdır. Bir sosyal yardım fikri, bir bankacılık kurumuna dönüştü.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Cambridge Economic History of Europe, c. III; Monte dei Paschi di Siena kurumsal tarihçesi (arşiv yayını)" },
+  kaynak:"Enciclopedia on line Treccani «Monte dei Paschi di Siena», https://www.treccani.it/enciclopedia/monte-dei-paschi-di-siena/ (19.12.2026 okundu). Kaynağın verdiği: 4 Mart 1472 (Siena'da genel konsey kararıyla monte di pietà kuruldu; 'dei Paschi' kurumu 2 Kasım 1624)" },
 
 { kimlik:"m-010084","toprak":false,  taraflar:["siena"], t:"1480-01-02",
   b:"Francesco di Giorgio'nun mimarlık ve mühendislik risalesi",
@@ -1501,7 +1501,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["teknoloji","mimari","bilim","imar","konu-bilim","konu-imar"],
   yer_id:"Siena",
   d:"Sienalı mimar, heykeltıraş ve askerî mühendis Francesco di Giorgio Martini, şehir planlamasından tabya tasarımına ve makinelere uzanan risalesini yazdı. Top ateşine dayanıklı alçak ve eğimli burç fikrini geliştiren kuşağın başındadır. Leonardo eserinin bir nüshasını satın alıp kenarına notlar düşmüştür.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Gille, Les ingénieurs de la Renaissance; standart Rönesans mimarlığı el kitapları" },
+  kaynak:"Dizionario Biografico degli Italiani «FRANCESCO di Giorgio di Martino» (Fiore, Cieri Via, vol. 49, 1997), https://www.treccani.it/enciclopedia/francesco-di-giorgio-di-martino_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 1479-81 ile 1484 arası (risalenin ilk grubu: codice L ve T; ikinci grup 1485-92) [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-010168","toprak":false,  taraflar:["siena"], t:"1487-07-22",
   b:"Pandolfo Petrucci'nin iktidarı ele geçirmesi — cumhuriyetin perde arkası hükümdarı",
@@ -1509,7 +1509,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["siyaset","hizip","konu-siyasi","konu-isyan","konu-hanedan"],
   yer_id:"Siena",
   d:"Sürgünden dönen Petrucci ailesi rakip hizipleri tasfiye etti ve Pandolfo, cumhuriyet kurumlarını kaldırmadan şehrin fiilî efendisi oldu. Machiavelli onu, gücünü gizlemeyi bilen hükümdar örneği olarak anar. Siena, adı cumhuriyet kalan bir senyörlüğe dönüştü.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Judith Hook, Siena: A City and Its History (Hamish Hamilton, 1979)" },
+  kaynak:"Dizionario Biografico degli Italiani «PETRUCCI, Pandolfo» (M. Camaioni, vol. 82, 2015), https://www.treccani.it/enciclopedia/pandolfo-petrucci_(Dizionario-Biografico)/ · Encyclopaedia Britannica 11. baskı (1911) «Siena», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Siena (19.12.2026 okundu). Kaynağın verdiği: 22 Temmuz 1487 (Petrucci ve noveschi sürgünden Siena'ya döndü)" },
 
 { kimlik:"m-010378","toprak":false,  taraflar:["siena"], t:"1502-01-02",
   b:"Pinturicchio'nun Piccolomini Kütüphanesi freskleri",
@@ -1517,7 +1517,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["kultur","kultur","din","konu-din","konu-kultur"],
   yer_id:"Siena",
   d:"Katedrale bitişik kütüphanenin duvarlarına, II. Pius'un hayatı on panoda resmedildi; canlı renkleri ve altın yaldızıyla geç Rönesans'ın en gösterişli fresk döngülerindendir. Genç Raphael'in tasarım aşamasına katkıda bulunduğu kabul edilir. Siena, Floransa'nın gölgesinde kendi resim üslubunu sürdürmeye devam etti.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Norman, Siena and the Virgin; standart Rönesans resmi el kitapları" },
+  kaynak:"Enciclopedia Italiana «PINTURICCHIO» (Bertini-Calosso, Bisi-Gaudenzi; 1935), https://www.treccani.it/enciclopedia/pinturicchio_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1505 (Pinturicchio Piccolomini Kütüphanesi fresklerine 1505'te başladı; 1506'da duomo zemin kartonu) [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
 
 { kimlik:"m-010811","toprak":false,  taraflar:["siena"], t:"1526-07-25",
   b:"Camollia Muharebesi — küçük cumhuriyetin Papalık ordusunu yenmesi",
@@ -1525,7 +1525,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["askeri","savunma","konu-askeri"],
   yer_id:"Siena",
   d:"Papa VII. Clement'in Floransa destekli ordusu şehrin Camollia kapısı önünde beklenmedik bir yenilgiye uğradı; Sienalılar zaferi Meryem'e adadı ve her yıl andı. Bu, cumhuriyetin son askerî başarısıdır. Otuz yıl sonra aynı kapılardan İspanyol topları girecekti.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Hook, Siena: A City and Its History" },
+  kaynak:"Enciclopedia Italiana «SIENA» (Mori, Bacci, Ciaranfi ve ark.; 1932-37), https://www.treccani.it/enciclopedia/siena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1526 (Papa ordusu Camollia'da bozguna uğradı) [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-011220","toprak":true,  taraflar:["siena"], t:"1552-07-26",
   b:"İspanyol garnizonunun kovulması — son bağımsızlık hamlesi",
@@ -1533,7 +1533,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["isyan","savunma","diplomasi","konu-askeri","konu-diplomasi","konu-isyan"],
   yer_id:"Siena",
   d:"Sienalılar, Fransa'nın desteğiyle ayaklanıp şehre yerleşmiş İspanyol askerlerini kovdu ve onların yaptırdığı kaleyi taş taş yıktı. Karar cesurdu ama şehri V. Karl'ın doğrudan hedefi hâline getirdi. Bu isyan, cumhuriyetin ölüm fermanını kendi eliyle imzalamasıydı.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Hook, Siena: A City and Its History" },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Siena», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Siena · Enciclopedia Italiana «SIENA» (Mori, Bacci, Ciaranfi ve ark.; 1932-37), https://www.treccani.it/enciclopedia/siena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 26 Temmuz 1552 (Strozzi/Piccolomini Fransız yardımıyla Siena'ya girdi, halk ayaklandı); İspanyollar 28 Temmuz'da kaleye çekildi, 5 Ağustos 1552'de gönderildi" },
 
 { kimlik:"m-011259","toprak":false,  taraflar:["siena"], t:"1554-01-26",
   b:"Siena kuşatmasının başlaması — on beş aylık açlık",
@@ -1541,7 +1541,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["askeri","kusatma","sosyal","konu-askeri","konu-sosyal"],
   yer_id:"Siena",
   d:"Floransa Dükü Cosimo I'in İspanyol destekli ordusu şehri kuşattı; kadınlar surlarda çalıştı, kuşatma boyunca nüfusun büyük kısmı açlıktan ya da hastalıktan öldü. Savunmayı Fransız hizmetindeki Piero Strozzi yönetti. Kuşatma, Rönesans İtalyası'nın son bağımsız cumhuriyetinin son direnişidir.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Hook, Siena: A City and Its History" },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Siena», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Siena · Enciclopedia Italiana «SIENA» (Mori, Bacci, Ciaranfi ve ark.; 1932-37), https://www.treccani.it/enciclopedia/siena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 26 Ocak 1554 (Marignano Porta Camollia tahkimatını alıp şehri kuşattı); EI Siena kuşatmanın başlangıcını Mart 1554 gösteriyor" },
 
 { taraflar: ["siena", "ispanya"], kimlik:"m-011278","toprak":true,  t:"1555-04-17",
   b:"Siena'nın teslim olması — bir cumhuriyetin sonu",
@@ -1557,6 +1557,6 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["son","birlesme","diplomasi","konu-siyasi","konu-diplomasi"],
   yer_id:"Siena",
   d:"Cateau-Cambrésis düzeninde İspanya, Siena'yı Floransa Dükü Cosimo I'e devretti; Montalcino'daki sürgün cumhuriyet de teslim oldu. Siena, Toskana Büyük Dükalığı'nın ikinci şehri olarak varlığını sürdürdü ama bir daha kendi dış siyasetini yapmadı. Şehrin bugünkü ortaçağ dokusunun bu kadar bozulmadan kalmasının sebebi, o tarihten sonra hiç zenginleşmemesidir.",
-  kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Hook, Siena: A City and Its History" },
+  kaynak:"Enciclopedia Italiana «SIENA» (Mori, Bacci, Ciaranfi ve ark.; 1932-37), https://www.treccani.it/enciclopedia/siena_(Enciclopedia-Italiana)/ · Encyclopaedia Britannica 11. baskı (1911) «Siena», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Siena (19.12.2026 okundu). Kaynağın verdiği: Temmuz 1559 (Montalcino'daki cumhuriyetin sonu); Siena'nın Cosimo'ya devri ise 3 Temmuz 1557 (Philip II'nin patenti), fiilen 19 Temmuz 1557 [yalnız yıl ve ay teyitli; gün teyitsiz]" },
 
 ];

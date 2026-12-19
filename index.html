@@ -85,7 +85,7 @@
 #hakkinda-pencere button, #yapim-pencere button { margin-top: 4px; padding: 6px 16px; border-radius: 6px; border: 1px solid #f3e6c8; background: #5c1020; color: #f3e6c8; cursor: pointer; font: 14px "Segoe UI", sans-serif; }
 </style>
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.css" integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous">
-<script>window.SURUM="r19572";</script>
+<script>window.SURUM="r19588";</script>
 <script>/* ACILIS-HIZI-1214: perde, açılış maddesi uygulanana kadar tutulur (app.js ATLAS_HAZIR_ISARETLE, js/acilis.js). ?acilis=yok kapatır. */window.ACILIS_BEKLE = typeof location === "undefined" || !/[?&]acilis=yok(&|$)/i.test(location.search);</script>
 <link rel="stylesheet" href="css/style.css?v=r224265107">
 <link rel="stylesheet" href="css/auth.css?v=r69715004">  <!-- ÜYELİK penceresi (GIRIS-1124) — js/auth.js -->
@@ -158,14 +158,15 @@
 
 
 
+
 <!-- ONYUKLE-BAS (arac/surum_damgala.py uretir; elle duzenleme) -->
 <link rel="preload" as="script" href="data/acilis_ulke.js?v=r267575792">
 <link rel="preload" as="script" href="data/acilis_siluet.js?v=r32875126">
 <link rel="preload" as="script" href="data/kosu_damga.js?v=r246523037">
 <link rel="preload" as="script" href="data/paket_01.js?v=r220998525">
 <link rel="preload" as="script" href="data/paket_02.js?v=r102054351">
-<link rel="preload" as="script" href="data/paket_03.js?v=r144375775">
-<link rel="preload" as="script" href="data/paket_04.js?v=r56006897">
+<link rel="preload" as="script" href="data/paket_03.js?v=r9439296">
+<link rel="preload" as="script" href="data/paket_04.js?v=r51681001">
 <link rel="preload" as="script" href="data/paket_05.js?v=r105943246">
 <link rel="preload" as="script" href="data/paket_06.js?v=r142883479">
 <link rel="preload" as="script" href="data/paket_07.js?v=r67027354">
@@ -176,10 +177,10 @@
 <link rel="preload" as="script" href="data/paket_31.js?v=r223117247">
 <link rel="preload" as="script" href="data/paket_32.js?v=r79308832">
 <link rel="preload" as="script" href="data/paket_10.js?v=r100763326">
-<link rel="preload" as="script" href="data/paket_11.js?v=r35421597">
-<link rel="preload" as="script" href="data/paket_12.js?v=r170882166">
+<link rel="preload" as="script" href="data/paket_11.js?v=r1769323">
+<link rel="preload" as="script" href="data/paket_12.js?v=r243222874">
 <link rel="preload" as="script" href="data/paket_13.js?v=r190063227">
-<link rel="preload" as="script" href="data/paket_14.js?v=r67215227">
+<link rel="preload" as="script" href="data/paket_14.js?v=r220764439">
 <link rel="preload" as="script" href="data/yerlesimler_epir.js?v=r139931720">
 <link rel="preload" as="script" href="data/olaylar_serhat.js?v=r262836970">
 <link rel="preload" as="script" href="data/paket_15.js?v=r24269756">
@@ -192,7 +193,7 @@
 <link rel="preload" as="script" href="data/paket_22.js?v=r84032468">
 <link rel="preload" as="script" href="data/paket_23.js?v=r226395438">
 <link rel="preload" as="script" href="data/paket_24.js?v=r155621334">
-<link rel="preload" as="script" href="data/paket_33.js?v=r19726822">
+<link rel="preload" as="script" href="data/paket_33.js?v=r236565989">
 <link rel="preload" as="script" href="data/paket_34.js?v=r231968904">
 <link rel="preload" as="script" href="data/olaylar_ok107.js?v=r143913891">
 <link rel="preload" as="script" href="data/seferler_ok103.js?v=r201577003">
@@ -1758,7 +1759,7 @@
        data/olaylar_ek14.js
        data/olaylar_ek15.js
        data/olaylar_ek16.js -->
-<script src="data/paket_03.js?v=r144375775"></script>
+<script src="data/paket_03.js?v=r9439296"></script>
 <!-- ek17: yuvarlak-gün yığınları (10 gün · 107 yerleşim) + Anabolu · Semendire ·
      Munkács · Ayamavra. 🔴 Bu satır UNUTULURSA denetim TEMİZ kalır ama madde
      yayında GÖRÜNMEZ: denetle.py `glob("olaylar*.js")` ile okur, tarayıcı
@@ -1774,7 +1775,7 @@
        data/olaylar_ek22.js
        data/olaylar_ek19.js
        data/olaylar_senkron_0930.js -->
-<script src="data/paket_04.js?v=r56006897"></script>
+<script src="data/paket_04.js?v=r51681001"></script>
 <!-- hatalar 8.docx madde 1: antlasmalarda taralı devir alanları. Uretici: arac/uret_devirler.py -->
 <!-- ▼ data/paket_05.js — aşağıdaki 2 dosya buraya PAKETLENDİ (arac/paketle.py).
      Sıra korunmuştur; uç uca ekleme klasik betiklerin anlamını
@@ -2031,7 +2032,7 @@
        data/kronoloji_misir.js
        data/kronoloji_ozbek.js
        data/kronoloji_timurlu.js -->
-<script src="data/paket_11.js?v=r35421597"></script>
+<script src="data/paket_11.js?v=r1769323"></script>
 <!-- 22 Agu 2026 · ikinci dalga kronoloji teslimleri. Sema denetimi "ekranda var mi" diye SORMUYOR — bu satirlar o yuzden elle sayilip eklendi. -->
 <!-- ▼ data/paket_12.js — aşağıdaki 28 dosya buraya PAKETLENDİ (arac/paketle.py).
      Sıra korunmuştur; uç uca ekleme klasik betiklerin anlamını
@@ -2065,7 +2066,7 @@
        data/kronoloji_sirbistan.js
        data/kisiler.js
        data/savaslar.js -->
-<script src="data/paket_12.js?v=r170882166"></script>
+<script src="data/paket_12.js?v=r243222874"></script>
 <!-- YERLESIM PARTILERI - hepsi yuklenir ve TEK diziye birlestirilir.
      2 Agustos 2026: kutu acildiginda 789 nokta (afrika 186 - asya 344 -
      avrupa 237 - ek 15 - ortaasya2 7) TOPRAGI CIZILIYOR ama ADI GORUNMUYORDU
@@ -2133,7 +2134,7 @@
        data/yerlesimler_ek27.js
        data/yerlesimler_ek28.js
        data/yerlesimler_ek29.js -->
-<script src="data/paket_14.js?v=r67215227"></script>
+<script src="data/paket_14.js?v=r220764439"></script>
 <!-- NOKTA EPİR, 22 Ağu 2026 — Parga'nın 3.701 km²'lik peteğini bölen iki nokta.
      `girdi.py`ye de eklendi; ikisi AYRI kapıdır (§5: bir dosya motorda olup
      arayüzde olmayabilir, bu sabah yedi kronoloji dosyası öyle kaybolmuştu). -->
@@ -2389,7 +2390,7 @@
        data/kronoloji_cok_antik_akad.js
        data/kronoloji_cok_antik_sumer.js
        data/olay_taraf.js -->
-<script src="data/paket_33.js?v=r19726822"></script>
+<script src="data/paket_33.js?v=r236565989"></script>
   <!-- OLAY_TARAF: OLAYLAR* dış maddesi -> künye eşlemesi (Emre 10 Kasım 2026) -->
 
 <!-- ▼ data/paket_34.js — aşağıdaki 15 dosya buraya PAKETLENDİ (arac/paketle.py).
