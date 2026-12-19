@@ -424,13 +424,13 @@ window.KRONOLOJI_ARABISTAN = [
 
 // ═══════════════════════ BENÎ HÂLİD EMİRLİĞİ (LAHSA) (1670-1830) ═══════
 
-{ taraflar: ["osmanli"], kimlik:"m-011135","toprak":true,  t:"1547-01-01", b:"Osmanlı, Lahsa'yı Basra beylerbeyiliğine bağladı", tur:"isgal",
+{ taraflar: ["osmanli"], kimlik:"m-011135", es_madde:"m-011170","toprak":true,  t:"1547-01-01", b:"Osmanlı, Lahsa'yı Basra beylerbeyiliğine bağladı", tur:"isgal",
   onem:2, dunya:1, kapsam:"dis", etiket:["idari","osmanli","konu-askeri","konu-idari"],
   yer_id:"",
   d:"Osmanlı Devleti, doğu Arabistan'daki Lahsa (el-Hasâ) bölgesini idari olarak Basra beylerbeyiliğine bağladı — bu, Benî Hâlid emirliğinin 1670'te bu topraktan Osmanlı'yı çıkarana kadar sürecek ilk doğrudan Osmanlı idaresi dönemidir.",
   kaynak:"TDV `lahsa`: 1547: Osmanlı Devleti bölgeyi Basra beylerbeyiliğine bağladı.", yer_id:"Lahsa" },
 
-{ taraflar: ["osmanli"], kimlik:"m-011238","toprak":false,  t:"1553-01-01", b:"Lahsa beylerbeyiliğe yükseltildi", tur:"idari",
+{ taraflar: ["osmanli"], kimlik:"m-011238", es_madde:"m-011170","toprak":false,  t:"1553-01-01", b:"Lahsa beylerbeyiliğe yükseltildi", tur:"idari",
   onem:2, dunya:1, kapsam:"dis", etiket:["idari","konu-idari"],
   yer_id:"",
   d:"Lahsa'nın idari statüsü beylerbeyiliğe yükseltildi ve yerel Âl-i Hamîd kabilesi yönetimde söz sahibi oldu — Osmanlı'nın bölgeyi doğrudan değil yerel aracılar üzerinden yönetme eğiliminin bir örneği; bu eğilim on yedi yıl sonra Benî Hâlid'in bağımsızlığını ilan etmesini kolaylaştıracaktı.",

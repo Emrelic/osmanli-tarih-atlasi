@@ -4,7 +4,8 @@
 // bağlama kodunu (KRONOLOJI_ID_OZEL → güvensiz gizlemeden öncesi) KESİP çalıştırır ve hiçbir
 // devlet sekmesine düşmeyen maddeleri sayar. Osmanlı sekmesi = ana liste (OLAYLAR*), bağı "osmanli".
 // Bağlı sayılan: (a) bir künyenin kronolojisinde (aynı t+b) ya da
-//                (b) OLAYLAR* maddesi olup sahipleri arasında "osmanli" var.
+//                (b) OLAYLAR* maddesi olup sahipleri arasında "osmanli" var ya da
+//                (d) es_madde:"m-…" ile gösterdiği OLAYLAR* maddesi (a) ya da (b) ile bağlı.
 //   node arac/devletsiz_olc.js [--json <yol>]      çıkış: 0 devletsiz yok · 1 var · 2 ölçülemedi
 "use strict";
 const fs = require("fs"), path = require("path"), vm = require("vm");
@@ -64,6 +65,8 @@ function main() {
     return Array.isArray(ids) ? ids : ids ? [ids] : [];
   };
 
+  const bagliMi = (m) => bagli.has(anahtar(m)) || taraf(m).includes("osmanli");
+  const anaMadde = new Map(sb.olaylar.filter((m) => m && m.kimlik).map((m) => [m.kimlik, m]));
   const devletsiz = [], bozuk = [];
   let toplam = 0;
   for (const ad of olayAd.concat(kronoAd)) {
@@ -76,6 +79,8 @@ function main() {
       // (c) arkeoloji etiketli OLAYLAR* maddesi app.js'in "🏺 Arkeoloji" sekmesindedir (ARKEOLOJI_SYNTH).
       if (bagli.has(anahtar(m)) || (olayMi && ids.includes("osmanli"))) return;
       if (olayMi && m.etiket && m.etiket.indexOf("arkeoloji") >= 0) return;
+      // (d) ana listedeki eşi bağlıysa sayılmaz; kimlik yoksa ya da eşi de devletsizse sayılır.
+      if (m.es_madde && anaMadde.has(m.es_madde) && bagliMi(anaMadde.get(m.es_madde))) return;
       devletsiz.push({
         dosya: dosya.get(ad), ad, i, t: m.t, b: m.b_tr || m.b, kapsam: m.kapsam || null,
         yer_id: m.yer_id || null, taraflar: m.taraflar || null, devletler: m.devletler || null,

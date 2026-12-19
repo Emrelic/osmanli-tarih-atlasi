@@ -372,6 +372,8 @@ partileri. Toplam 799 madde. Hepsi `js/app.js`'te tek listede birleştirilir.
 
 **`kunye_disi: true`** (18 Aralık 2026): `KRONOLOJI_*` maddesinin (19 Aralık 2026'dan beri `OLAYLAR*` maddesinin de) günü, `taraflar`daki ya da `data/olay_taraf.js`teki devletin künye penceresinin (`f`/`t`) BİLEREK dışındadır: devletin doğuşunu hazırlar (Ahomların yola çıkışı) ya da çöküşünü anlatır (Tibet'in beyliklere bölünmesi). Madde yine o devletin sekmesine iner; alan yoksa pencere dışı madde inmez. Künye günü yanlışsa bu alanla örtülmez, künye düzeltilir.
 
+**`es_madde: "m-000123"`** (19 Aralık 2026): `KRONOLOJI_*` maddesi, ana listede (`OLAYLAR*`) zaten bulunan olayı anlatır; değer o maddenin `kimlik`idir. Yalnız okuma: `arac/devletsiz_olc.js` eşi devlete bağlı maddeyi devletsiz saymaz; site davranışı değişmez. Tarih çelişkisini çözmez (ilk vaka: Lahsa 1547 ve 1553, eşi 1550).
+
 ### 🆕 Üç skala: `onem` · `bolge_onem` · `dunya` ve `puan_s:"v2"` damgası *(Emre, 10 Kasım 2026 · KRON-ALAN-1108)*
 
 Her kronoloji maddesi üç ayrı önem puanı (1-5) taşıyabilir: **`onem`** olayın kendi devleti/bağlamı için ağırlığı · **`bolge_onem`** 🆕 olayın *ilgili devletleri (taraflar) ve bölgedeki komşu/yakın devletler* için ağırlığı (Macaristan'daki olay Polonya/Sırbistan/Avusturya için önemli, Çin için değil) · **`dunya`** bütün dünya için ağırlığı. Rubrik: `denetim/KRON-ALAN-1108/RUBRIK-3-SKALA.md`. Mantık: `dunya ≥ 4` ise `bolge_onem ≥ 4`; `dunya > bolge_onem` olmaz. `bolge_onem` ESKİ `bolge` alanıyla (dis olayların Osmanlı'ya yakınlığı) karışmasın; ikisi ayrı.
