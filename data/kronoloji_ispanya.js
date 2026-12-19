@@ -188,7 +188,7 @@ window.KRONOLOJI_ISPANYA = [
 { kimlik:"m-010529","toprak":true,  t:"1512-07-25", b:"Navarra'nın güney (İber) kısmı İspanya'ya ilhak edildi", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Fernando, Papa'nın aforoz tehdidini gerekçe göstererek Navarra Krallığı'nın güney (bugünkü İspanyol) kısmını işgal edip Kastilya'ya kattı; kuzeydeki Béarn/Fransız kolu 1620'ye dek ayrı sürdü.", ic_not_d:"`data/devletler.js`teki `navarra` künyesinin `t:` alanı zaten bu tarihi taşıyordu.",
-  kaynak:"`data/devletler.js` `navarra` künyesi (tarih korunuyor) · standart akademik kaynak", yer_id:"Pamplona" },
+  kaynak:"Mª Isabel Ostolaza Elizondo, 'La expedición de documentos reales en Navarra tras la conquista e incorporación a Castilla' (Huarte de San Juan. Geografía e Historia, Univ. Pública de Navarra), https://revista-hsj-historia.unavarra.es/article/download/3267/3763/8548 (19.12.2026 okundu). Kaynağın verdiği: 25 Temmuz 1512 (Pamplona'nın teslimi)", yer_id:"Pamplona" },
 
 { kimlik:"m-010533","toprak":false,  odak_yer:["Burgos","Santo Domingo"], t:"1512-12-27", b:"Burgos Kanunları — Amerika yerlilerine yönelik ilk kodifiye hukuk", tur:"hukuk", onem:3, dunya:3, kapsam:"dis", yer_id:"", kapsam_genis:true,
   etiket:["hukuk","sosyal","konu-sosyal","konu-hukuk"],
@@ -272,7 +272,7 @@ window.KRONOLOJI_ISPANYA = [
 { kimlik:"m-011027","toprak":false,  t:"1538-09-28", b:"Preveze Deniz Savaşı — Osmanlı'nın Akdeniz'de üstünlüğü", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Preveze",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"Ceneviz amirali Andrea Doria komutasındaki, İspanya'nın da donanma gücü verdiği Haçlı filosu, Barbaros Hayreddin Paşa karşısında Preveze'de bozguna uğradı. Yenilgi, doğu Akdeniz'de deniz üstünlüğünün otuz yıl boyunca Osmanlı'da kalmasını sağladı — İspanya'nın kendi Akdeniz cephesini de doğrudan zayıflattı.",
-  kaynak:"`data/kronoloji_venedik.js` ile BİREBİR hizalı (t: ve dunya: aynı) · depo `data/savaslar.js` (1538-09-28)" },
+  kaynak:"Zoltán Korpás, 'History is Written by Victorious Battles: Glorious Lepanto (1571) and Forgotten Preveza (1538)', Tarih Dergisi 76 (2022), s.63-94, https://dergipark.org.tr/en/download/article-file/2314725 (19.12.2026 okundu). Kaynağın verdiği: 28 Eylül 1538" },
 
 { kimlik:"m-011035","toprak":false,  t:"1539-01-01", b:"Francisco de Vitoria'nın \"De Indis\" derslerî — uluslararası hukukun temeli", tur:"felsefe", onem:4, dunya:3, kapsam:"ic", yer_id:"Valladolid",
   etiket:["felsefe","hukuk","bilim","konu-bilim","konu-din","konu-hukuk"],
@@ -349,7 +349,7 @@ window.KRONOLOJI_ISPANYA = [
 { kimlik:"m-011578","toprak":true,  t:"1573-10-10", b:"İspanya Tunus'u yeniden ele geçirdi", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"Tunus",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Don Juan de Austria, İnebahtı zaferinin ardından bir sefer düzenleyerek Tunus'u Osmanlı'ya bağlı yönetimden aldı; ancak işgal kısa ömürlü oldu.", ic_not_d:"`data/yerlesimler.js` bu dönemi zaten kayıtlı tutuyor (f:1573-10-10, t:1574-08-25).",
-  kaynak:"`data/yerlesimler.js` Tunus kaydı (tarih korunuyor) · standart akademik kaynak" },
+  kaynak:"Emrah Naki, '1574 Tunus Seferi Üzerine Yeni Bir Bakış', OTAM 40 (Güz 2016), s.129-144, https://dergipark.org.tr/en/download/article-file/2160306 (19.12.2026 okundu). Kaynağın verdiği: 11 Ekim 1573 (Don Juan Tunus'u ele geçirdi; 8 Ekim Halkulvâd önü, 9 Ekim çıkarma) [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
 
 { kimlik:"m-011591","toprak":true,  t:"1574-09-12", gun:"12 Eylül 1574 Tunus (TDV); Halkulvâdî 24 Ağustos 1574", b:"Osmanlı Tunus'u kesin olarak geri aldı", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis", yer_id:"Tunus",
   etiket:["askeri","toprak-kayip","konu-askeri"],
@@ -374,7 +374,7 @@ window.KRONOLOJI_ISPANYA = [
 { kimlik:"m-011688","toprak":false,  t:"1580-06-01", b:"Osmanlı ile fiilî ateşkes", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["antlasma","diplomasi","konu-diplomasi"],
   d:"Uzun süredir aralıklarla savaşan İspanya ve Osmanlı, İtalyan diplomat Giovanni Margliani'nin arabuluculuğuyla fiilî bir ateşkese vardı; bu, iki gücün Akdeniz'deki doğrudan çatışmasının fiilen sonu oldu ve her ikisinin de dikkatini başka cephelere (İspanya'nın Atlantik'e, Osmanlı'nın İran'a) çevirmesine imkân verdi.", ic_not_d:"`data/devletler.js` `ispanya` künyesi bu tarihi zaten taşıyordu.",
-  kaynak:"`data/devletler.js` `ispanya` künyesi (tarih korunuyor) · standart akademik kaynak", yer_id:"İstanbul" },
+  kaynak:"Emrah Naki, '1574 Tunus Seferi Sonrası İspanya-Osmanlı İlişkileri ve Osmanlı Sarayındaki Gayri Resmi Müzakereci Jaime de Losada', Avrasya İncelemeleri Dergisi 7(1) (2018), s.53-90, https://dergipark.org.tr/en/download/article-file/498439 (19.12.2026 okundu). Kaynağın verdiği: 7 Şubat 1578 (İspanya-Osmanlı ateşkes antlaşması) [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]", yer_id:"İstanbul" },
 
 { kimlik:"m-011743","toprak":false,  t:"1584-09-13", b:"El Escorial'in tamamlanması", tur:"kultur", onem:3, dunya:2, kapsam:"ic", yer_id:"Madrid",
   etiket:["kultur","mimari","imar","konu-kultur","konu-imar"],
@@ -458,7 +458,7 @@ window.KRONOLOJI_ISPANYA = [
 { kimlik:"m-012495","toprak":true,  t:"1648-01-30", b:"Münster Antlaşması — Hollanda'nın bağımsızlığı tanındı", tur:"antlasma", onem:5, dunya:4, kapsam:"dis", yer_id:"Amsterdam",
   etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
   d:"Vestfalya barış sürecinin parçası olan bu antlaşmayla İspanya, seksen yıldır süren savaşın ardından Birleşik Eyaletler'in (Hollanda) bağımsızlığını resmen tanıdı.", ic_not_d:"`data/devletler.js` `hollanda` künyesi bu tarihi zaten taşıyordu; genel Vestfalya barışının (Habsburg-Fransa/İsveç, 24 Ekim 1648) `dunya:5` aldığı `kronoloji_habsburg.js`ten FARKLI bir belge olduğu için burada ayrı `dunya:4` değerlendirildi.",
-  kaynak:"`data/devletler.js` `hollanda` künyesi (tarih korunuyor) · standart akademik kaynak" },
+  kaynak:"Enciclopedia Italiana (1934), 'Olanda', https://www.treccani.it/enciclopedia/olanda_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 30 Ocak 1648 (m-012496 ile aynı olay, aynı kaynak) [ansiklopedi düzeyi; güncel akademik kaynak aranmalı]" },
 
 { kimlik:"m-012574","toprak":false,  t:"1656-01-01", b:"Velázquez, Las Meninas'ı tamamladı", tur:"kultur", onem:3, dunya:3, kapsam:"ic", yer_id:"Madrid",
   etiket:["kultur","kultur","konu-kultur"],
