@@ -1443,3 +1443,6 @@ BORÇ — parti 5'te ikinci kaynağı OKUNAMAYAN 15 kart (tekrar denenmez): fati
 
 ### BOŞLUK DALGA 1 (UMIT, 19 Aralık 2026, dal umit-kron-bosluk-1219)
 Kaynak çelişkileri maddelerde `ic_not`ta beyanlıdır; ayrıntılı kayıtlar: denetim/BOSLUK-1219/a_celiski.md (10 kayıt), denetim/BOSLUK-1219/b_celiski.md (11 kayıt: Ernst 29/31 Ocak 1581, Erard 1505/1506, Jobst 18/17 Ocak 1411, Wallenstein 1628/1629, Tilly 20 Mart/20 Mayıs…). Mevcut kayıt önerisi (DOKUNULMADI): m-025599 (Magdeburg, Tilly) 1631-01-01 → NDB 20 Mayıs 1631 veriyor; Benin Şehri'nin alınışı EB1911 17 Şubat 1897, atlas 18 Şubat (ikinci kaynak çıkana kadar atlas günü kalır).
+
+### BOŞLUK DALGA 2 (UMIT, 19 Aralık 2026, dal umit-kron-bosluk-1219)
+Ayrıntılı kayıtlar: denetim/BOSLUK-1219/c_celiski.md (18 kayıt: Cizre-Botan teslimi 27/30 Haziran 1847 ↔ atlas 4 Temmuz, halkulvad 12/13 Eylül 1574, tanca 1684…), denetim/BOSLUK-1219/d_celiski.md (9 kayıt: II. Toruń Barışı atlas 19 Ekim 1466 ↔ Britannica 14 Ekim; Dadeshkeliani'nin sonu atlasta 'sürgün' ↔ Urushadze 31 Ekim 1857 kurşuna dizildi…). Hakem kararı verilmedi; mevcut atlas kayıtlarına dokunulmadı.
