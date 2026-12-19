@@ -1439,3 +1439,7 @@ Hiçbir kartın günü kaynak çifti olmadan DEĞİŞTİRİLMEDİ; hepsi kartın
 Çift teyitli (kart değişikliği gerektirmez, beyanlı): antlasma4-bukovina-1775 (Ungureanu 2025) · ingiltere-armada-1588 (Adams 1988) · antlasma4-memluk-1491 (yalnız yıl düzeyinde; Tunus elçisi Molla Arap, '15 yıl' hükmü ve 1491-05-01 günü teyitsiz).
 
 BORÇ — parti 5'te ikinci kaynağı OKUNAMAYAN 15 kart (tekrar denenmez): fatimi · danimarka ×2 (kopenhag-1658 ve bir başkası; bu turda yeni kaynak aranmadı) · topkapi · bocskai · sian · antlasma4-venedik-1503 · zuo · japonya · hb2-friedrich-silezya-notlari-1740 (aranmadı) · ziyadi · hindistan-1858 · üstünlük-1534 · çin-ahmed-1282 (parliament.uk 403) · manastir dışı. Nedenler: TDV 403, ham PDF'in metin katmanı çıkmadı, Setton zaman aşımı, bağımsız kaynak bulunamadı.
+
+
+### BOŞLUK DALGA 1 (UMIT, 19 Aralık 2026, dal umit-kron-bosluk-1219)
+Kaynak çelişkileri maddelerde `ic_not`ta beyanlıdır; ayrıntılı kayıtlar: denetim/BOSLUK-1219/a_celiski.md (10 kayıt), denetim/BOSLUK-1219/b_celiski.md (11 kayıt: Ernst 29/31 Ocak 1581, Erard 1505/1506, Jobst 18/17 Ocak 1411, Wallenstein 1628/1629, Tilly 20 Mart/20 Mayıs…). Mevcut kayıt önerisi (DOKUNULMADI): m-025599 (Magdeburg, Tilly) 1631-01-01 → NDB 20 Mayıs 1631 veriyor; Benin Şehri'nin alınışı EB1911 17 Şubat 1897, atlas 18 Şubat (ikinci kaynak çıkana kadar atlas günü kalır).
