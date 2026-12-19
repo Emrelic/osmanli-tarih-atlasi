@@ -1,0 +1,84 @@
+# İtalya şehirleri: metin sorunları (19.12.2026, HAVVA, #193)
+
+Alt ajan okuması: bir kısmı gerçek metin hatası, bir kısmı yalnız 'bu ayrıntı kaynakta okunmadı' notu. Metin değişmedi; düzeltmeden önce ilgili kaynak yeniden okunur. Bu dosyanın çeviri anahtarı bulunamadı (19.12 ölçümü), düzeltme çeviri kuyruğu açmaz.
+
+- **m-009959**: Kaynak: yetki 'ilahiyat' değil yargıç ve hekim Collegi'sine (hukuk/tıp) verildi; 'gerçek kamusal üniversite' 1773 Cizvit kapanışından sonra; 1471 yılı kaynakta yok ve 1 Ocak 1471 Sisto IV seçiminden önce.
+- **m-010861**: Kaynak 1529'u yalnız 'ilk evre' biter diye veriyor; sarayın bir yüzyıl büyüdüğü, Perino'nun freskleri 1536'ya kadar sürdü ('tamamlanması' kesin değil). Gorse 1986 okunmadı.
+- **m-011095**: Treccani Lanterna maddesi (genel ansiklopedi) Cenova fenerini içermiyor; EI Genova yalnız tepe adı olarak anıyor. 1543/1514/77 m okunmadı bulunamadı.
+- **m-011341**: DBI Alessi: Strada Nuova aplikasyonunu Bernardino Cantone yaptı (Vasari'nin Alessi'ye atfı 'gerçekte' bu); 1558 yalnız Cantone'nin ödeme dilekçesi, açılış 1550. Rolli ve Rubens 1622 albümü okunmadı.
+- **m-012060**: 1607 yılı ve 'Palazzi di Genova' (1622) okunan kaynakta yok; EB1911 Rubens maddesinde 1607 geçmiyor.
+- **m-012196**: 'Altı yıl' abartı: 1621'de varış, 1622'de Roma/Venedik gezisi, ikamet esas 1623 sonu-1627.
+- **m-012307**: Mura Nuove (1625-32) EI Genova'da bulunamadı; EI yalnız 1155 ve eski surları anıyor.
+- **m-013414**: Ay (Aralık) kaynakta yok; yalnız yıl. 'Yeni vergi' gerekçesi okunmadı.
+- **m-013462**: EI Corte meclisinin anayasa kabulünü 1735 başında verir ama gün (30 Ocak) yok; kaynak 'Cenova'dan ayrılma/bağımsızlık ilanı' değil, yetkinin Giafferi ve G. Paoli'de toplanması der.
+- **m-013672**: Kaynak 16-18 Kasım der (t=18 Kasım son gün); 'genel oy ve kuvvetler ayrılığı' bu DBI pasajında yok; Cenova'nın egemenlik devri 1768 Versailles (EI Corsica) — 1755'te 'tamamen kaybetti' fazla.
+- **m-007996**: Gün kaynakta yok. 'Elimizdeki en eski imzalı ve tarihli' için DBI 'ilk bilinen harita' diyor; 'XVIII. yy'a dek aşılamadı' okunmadı.
+- **m-008081**: İpek/kadife loncası 1320 okunan Treccani kaynaklarında yok.
+- **m-009230**: Atlantik şeker plantasyonları 1410: EI Genova'da yok (Fernández-Armesto okunmadı).
+- **m-009768**: DBI 1456 vermiyor: Portekiz'e 1460'ta gitti, keşif belgesi 1462; Alvise da Mosto 4 adayı daha önce görmüş olabilir. 'İlk vali' okunmadı.
+- **m-009782**: 1457 Cenova dünya haritası okunan kaynaklarda yok (DBI Conti Floransa BNC 1447 haritasını anar; aynı harita olduğu kanıtlanmadı).
+- **m-009963**: 'Alman' yanlış: kaynak Anversa/Delft/Olmütz kökenli basımcıları anar; 1471'de edisyon bilinmiyor, ilk kesin kitap 1474 (Mattia Moravo); Haziran ayı yok.
+- **m-010227**: 1492 Sefarad göçmenleri Cenova'da: EI Ebrei ve Genova'da yok (Urbani-Zazzu okunmadı).
+- **m-011182**: 1550 Yahudilerin çıkarılması okunan Treccani kaynaklarında yok.
+- **m-011431**: 'Resim okulunun doğuşu' yorum; DBI 1565'i belgeli bir sipariş yılı olarak verir. Geometrik figürler DBI bibliyografyasında (Profumo Müller, Le opere geometrizzate) geçer.
+- **m-011805**: 1590 serbest liman/tahıl muafiyeti okunan kaynaklarda yok.
+- **m-012280**: Kaynak 'cumhuriyetle arası bozulunca' demiyor: Kapuçin manastırından/rahiplerden kaçtı. Strozzi rahibi 1581 doğumlu, 1644 Venedik'te öldü.
+- **m-012380**: Sifon/emme tulumbası sorusu kitapta değil 17 Temmuz 1630 tarihli Galileo mektubunda; 'Torricelli'nin doğrudan öncülü' okunmadı.
+- **m-012621**: 1660 getto düzeni okunan kaynaklarda yok.
+- **m-012695**: 'Yaşlılığında memleketine döndü' ve 'çöküş ruh hâli' bu okunan bölümlerde doğrulanmadı.
+- **m-012850**: Yalnız bombardımanın tarihi doğrulandı; yeniden inşa, kredi ve yol genişletme iddiası bulunamadı.
+- **m-013114**: 1704 tarafsızlık kararı EI/EB1911'de yok (EI yalnız Avusturya Veraset Savaşı başında tarafsızlığı anar).
+- **m-013202**: Kaynak günü 20 Ağustos 1713 verir; t=1713-01-02 yıl işareti sayılırsa uyumlu, tam gün ise çelişir. Karl VI satıcı doğrulandı (1 milyon 20.000 scudo). 'Son toprak kazancı' okunmadı (EI: 1743 Worms ile Savoya'ya devredildi).
+- **m-013645**: Accademia Ligustica 1751 okunan kaynaklarda yok.
+- **m-014053**: 1786 nüfus/gelir dökümü okunan kaynaklarda yok.
+- **m-007662**: Madde olay değil bağlam; 1281'e özgü gün yok.
+- **m-007743**: EB1911 kesin onayı 1285 ve 1287 diye verir; EI 1287. Rejim 1287-1355 = 68 yıl uyumlu.
+- **m-007850**: DBI: 8 Ağu 1298 moratoryum talebi, nedeni ortaklar arası anlaşmazlık ve alacak tahsil güçlüğü; Fransa kralına/papalığa verilen kredilerin batması gerekçesi kaynakta bu biçimde yok (Philippe le Bel borcu ödendi). EI fallimento'yu 1309'a koyar.
+- **m-007981**: Yalnız bibliyografya başlığı (Lisini neşri) doğrulandı; 'ilk devlet anayasası' ve halk gerekçesi okunmadı.
+- **m-008000**: DBI 9 Haziran 1311'i işin bitiş tarihi olarak 'eleştirice tartışılmamış' verir, bitiş tarihinin ileri alınabileceğini söyler; alay günü olarak kesin 9 Haziran açıkça yazılmıyor. 'Üç yıl' uyumlu.
+- **m-008043**: Ay kaynakta yok; 1315 tamamlanma yılı, başlangıç değil.
+- **m-008289**: EI proje yılı 1339 (Treccani 'Siena' metninde 'Del 1339'); 23 Ocak günü bulunamadı; 'en büyük katedral' iddiası okunmadı.
+- **m-008429**: Ay (Haziran) kaynakta yok; nüfus 1/3 değil ~2/3 ölümü.
+- **m-008517**: Gün kaynakta yok.
+- **m-008733**: DBI Caterina'yı papanın dönüşünün tek faili yapmaz: Gregorius XI kararı kendi vermişti, Caterina yalnız ısrar etti; 'döndürmesi' yorum.
+- **m-009342**: Fonte Gaia 1419: Treccani Siena maddesi yalnız Quercia kabartmalarını anar; DBI Quercia slug'ı bulunamadı (161 karakter).
+- **m-009436**: 'Açık hava mahkemesi' yorumu okunmadı.
+- **m-007661**: Metindeki 'signore sıfatını şehir meclisi verdi, ne imparator ne papa' iddiası bu kaynaklarda okunmadı (doğrulanmadı).
+- **m-007746**: Atlas 1288-06-01; kaynak 15 Aralık 1288 veriyor. Ayrıca Este hâkimiyeti Modena'da 1306'da kesildi, 1336'ya kadar el değiştirdi (EI Modena, EB Modena); metindeki 'bundan böyle iki merkezli' süreklilik anlatısı kesintiyi görmezden geliyor.
+- **m-007968**: Kaynaklara göre Venedik, 1308'de önce Este tarafında Ferrara'ya yardıma gelip Fresco'nun devriyle şehri aldı; papalık elçileri teslim olmak zorunda kaldı (Aralık 1308). Metindeki 'veraset kavgası -> Venedik asker soktu' sırası kısmen doğru; atlas tarihi 01-01 yıl yer tutucusu.
+- **m-007978**: Metin 'Venedik ertesi yıl Ferrara'yı boşaltmak zorunda kaldı' diyor; kaynaklara göre Venedik'in yenilgisi 28 Ağustos 1309'da, yani aforozla (Mart 1309 ise) aynı yıl. Lane ve Dean okunmadı.
+- **m-008202**: Metindeki 'yıllık vergi', 'erkek soy tükenirse papalığa döner' ayrıntıları okunan kaynakta yok; 1598'de Ferrara'nın devri EI'da bolla De non alienandis'e bağlanıyor.
+- **m-008933**: EI Ferrara üniversiteyi 'Alberto V d'Este'ye atfediyor; metindeki 'papalık beratıyla' bülle uyumlu.
+- **m-009418**: Metin 'üvey oğlu Ugo' diyor; kaynak Niccolò'nun 'figlio Ugo'sunu veriyor (Ugo'nun Niccolò'nun oğlu olduğu; Parisina'nın üvey oğlu). 'kale zindanında başlattı' ifadesi anlamsız (idam ettirdi olmalı). Gün (21 Mayıs) kaynakta yok.
+- **m-009548**: Gün (8 Ocak) kaynakta yok. EB1911'e göre ~700 kişilik Bizans heyeti Ferrara'ya 1438 Mart başında ulaştı; metin ve atlas tarihi (8 Ocak) Doğu heyetinin gelişini Ocak'a koyuyor.
+- **m-009705**: 'Unvanı satın almış olmaktan gurur duyar' iddiası okunan kaynaklarda yok.
+- **m-009944**: Metindeki Warburg/ikonografi iddiası okunmadı.
+- **m-010120**: Kaynaklara göre savaşın nedeni Girolamo Riario'nun Napoli planı ve Ferrara'nın Venedik'e vaadiydi; Comacchio tuzlaları ve Eleonora'nın savunması bu kaynaklarda okunmadı. Atlas tarihi 01-01 yıl yer tutucusu.
+- **m-010231**: EI: Addizione surların çevresini 'üç katına çıkardı' (triplicava la sua cinta); metin 'iki katına' diyor.
+- **m-010235**: Yalnız 1551-58 İbranice matbaa (Usque, 1553 İspanyolca İncil) doğrulandı; Ercole I'in Sefarad ailelerini davet ettiği iddiası ve Cenova ayrıntısı bulunamadı (Bonfil okunmadı).
+- **m-010243**: Kaynak yalnızca başlangıç yılını veriyor; sekiz bin blok sayısı okunmadı.
+- **m-010399**: EB1911'e göre doktora Padova tıp eğitimi sırasında (1503-1505 arası) alındı, 'Bologna ve Padova'daki öğreniminin ardından' değil.
+- **m-010489**: Treccani EI/Papi (Giulio II) ve EB1911 bakıldı; Polesella geçmiyor.
+- **m-010524**: Gün (11 Nisan) okunan kaynakta yok. EB1911'e göre İspanyol tarafında da seyyar topçu vardı (Navarro).
+- **m-010851**: Evlilik/geliş günü ve Calvin'in 1536 ziyareti bulunamadı (Renata için DBI/EI sayfası açılamadı).
+- **m-011068**: Treccani DBI/EI için 4 slug denendi (404 benzeri boş sayfa); O'Malley okunmadı.
+- **m-011521**: Gün (17 Kasım) bulunamadı; 'sarayın parlak dönemi sona erdi' ve nüfus iddiaları okunmadı. Guidoboni/INGV kataloğu açılmadı.
+- **m-011701**: Metin 'izinsiz basıldı' diyor; DBI'ye göre ilk Ferrara basımı (1581) Alfonso II'nin onayıyla yapıldı, yazarın rızası yalnız biçimseldi; izinsiz olanlar önceki Venedik basımlarıdır (1580 Goffredo vb.).
+- **m-011858**: Newcomb okunmadı.
+- **m-011916**: Atlas 1598-02-01; kaynak 28-30 Ocak 1598 veriyor (EI Ferrara 29 Ocak, EI Modena 28 ve 30 Ocak: kaynaklar kendi aralarında da farklı). 'Eski dükalığın yarısı' okunmadı.
+- **m-012327**: Atlas 1634 ile EI 1635 farklı. Bernini/Borromini'nin görüş verdiği iddiası okunmadı.
+- **m-012533**: 'Dükü hiç görmeden' iddiası okunmadı; Wittkower okunmadı.
+- **m-013093**: Metindeki 'Fransız ve Avusturya orduları Modena topraklarında çarpıştı; dük Bologna'ya sığındı' okunmadı; EI Luzzara Modena dükalığından söz etmiyor.
+- **m-013496**: 1737 tek bir olay değil; seri 1723-1738 arasında çıktı (28 cilt). Metindeki 'yayımlıyordu' ifadesi bu aralıkla uyumlu.
+- **m-014287**: Atlas 1796-06-19; kaynak hiçbir olayı 19 Haziran'a koymuyor. Metin 'topraklar ertesi yıl Cispadana'ya katıldı' diyor; EI'ya göre birleşme oylaması aynı yıl (16 Ekim 1796), Cisalpina'ya geçiş Temmuz 1797. Üç renkli bayrak ve Paris'e koleksiyon ayrıntıları okunmadı.
+- **m-014746**: Atlas 1814-07-15; EI 19 Temmuz veriyor. Viyana Kongresi öncesi bir tarih olduğundan 'Viyana düzeniyle' ifadesi de kaynaktan farklı (işgal 1814 Şubat'ında).
+- **m-015113**: Atlas 1831-02-04 ayaklanma+idamı tek tarihe bağlıyor; kaynak ayaklanmayı 3 Şubat, idamı 26 Mayıs veriyor. 'Garibaldi oğluna onun adını verdi' DBI'da okunmadı.
+- **m-009495**: Treccani DBI için 3 slug denendi; EI 'Taccola' maddesi kuş maddesi çıktı. Prager-Scaglia ve Gille okunmadı.
+- **m-009803**: Pienza ve Commentarii iddiaları okunmadı.
+- **m-009974**: Treccani'ye göre 'Paschi' adı 1624'te kurulan Monte non vacabile de' Paschi'den geliyor (Maremma otlaklarının gelirleriyle güvence); 1472 kurumu başlangıçta Monte Pio idi. 'Dünyanın en eski faal bankası' iddiası okunmadı.
+- **m-010084**: Leonardo, DBI'ya göre Francesco'nun risalelerini 'incelemiş ve not almış olabilir' (avrebbe studiato e annotato); 'bir nüshasını satın alıp' ifadesi okunmadı.
+- **m-010378**: Atlas 1502-01-02; EI freskin başlangıcını 1505 veriyor. Metin 'genç Raphael tasarıma katkıda bulundu kabul edilir' diyor; EI Raffaello'nun işbirliğine dair iz bulunmadığını söylüyor. Panolar sayısı (on) okunmadı.
+- **m-010811**: Gün (25 Temmuz) okunan kaynakta yok.
+- **m-011220**: 'Kaleyi taş taş yıktı' ayrıntısı okunan kaynakta yok (EB: Sienalılar kaleyi devraldı).
+- **m-011259**: Kaynaklar arası fark: EB 26 Ocak (kuşatma/yatırım), EI Mart 1554 (kuşatma başlangıcı). Metin 'savunmayı Piero Strozzi yönetti' diyor; EB'ye göre Strozzi dışarıdaki Fransız-Sienalı ordunun komutanıydı (2 Ağustos 1554'te Marciano'da yenildi), şehirdeki Fransız temsilcisi Blaise de Monluc'tu. 'On beş ay' EI'ya göre (Mart 1554-17 Nisan 1555) yaklaşık 13 ay.
+- **m-011365**: Metin devrin Cateau-Cambrésis düzeninde (1559) olduğunu söylüyor; EB1911'e göre Cosimo Siena'yı 1557'de devraldı, Montalcino 1559'a kadar sürdü. 'Büyük dükalığın ikinci şehri' ve 'zenginleşmedi' okunmadı.
