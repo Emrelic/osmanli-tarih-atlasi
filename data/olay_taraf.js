@@ -1116,7 +1116,7 @@ window.OLAY_TARAF = {
  "1061-01-01|Kont Roger Messina'yı ele geçirdi (1061)": ["sicilya-emirligi"],
  "1061-01-01|Musul yeniden Ukaylîler'de": ["ukayli"],
  "1062-07-01|Kavurd Bey Fazlûye'yi yenip Şîraz'a girdi; Büveyhî toprakları tümüyle Selçuklular'a geçti": ["kirman-selcuklu","buyuk-selcuklu"],
- "1063-09-04|Tuğrul Bey Rey'de öldü; yerine Alp Arslan geçti": ["buyuk-selcuklu"],
+ "1063-09-04|Tuğrul Bey Rey'de öldü; vezir Süleyman'ı tahta çıkardı, Alp Arslan karşı çıktı": ["buyuk-selcuklu"],
  "1064-01-01|Alparslan Bizans'a tâbi Arpaçayı kıyısındaki Ani'yi aldı ve Gürcü Kralı Bagrat'ı vergiye bağladı": ["buyuk-selcuklu","bizans","gurcistan"],
  "1064-01-01|Alparslan Nahcıvan şahlığına son verdi": ["buyuk-selcuklu"],
  "1064-01-01|Sultan Alparslan Ani'yi fethetti ve şehrin idaresini Şeddâdî Ebû Şücâ‘ Menûçihr'e verdi": ["buyuk-selcuklu","seddadiler-ani"],

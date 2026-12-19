@@ -8,7 +8,7 @@ window.EKOKUMA_ISLAM_K = [
 
 { id:"islam-k-tugrul-ve-alparslan-1063-1064-tahta-gecis", tur:"tartisma", yayin_adayi:false,
   baslik:"Tuğrul Bey ölünce tahta kim oturdu? Süleyman'ın kısa boşluğu ve Alparslan'ın tasdiki (27 Nisan 1064)",
-  olay:["1063-09-04|Tuğrul Bey öldü; Alparslan tahtı ele geçirdi"],
+  olay:["1063-09-04|Tuğrul Bey öldü; vezir Süleyman'ı tahta çıkardı, Alparslan buna karşı çıktı"],
   kisa:"TDV'ye göre Tuğrul Bey 8 Ramazan 455'te (4 Eylül 1063) Rey'de öldü; vezir önce Süleyman'ı tahta çıkardı, Alparslan'ın saltanatı halife tarafından 7 Cemâziyelevvel 456'da (27 Nisan 1064) tasdik edildi.",
   metin:"TDV 'Tuğrul Bey' maddesine göre çocuğu olmayan Tuğrul Bey, kardeşi Çağrı Bey'in oğlu Süleyman'ı veliaht ilân etmişti ve yaklaşık yetmiş yaşında Rey'de öldü (8 Ramazan 455 / 4 Eylül 1063). TDV 'Alparslan' maddesi ise Tuğrul'un ölümünden hemen sonra veziri Amîdülmülk el-Kündürî'nin Süleyman'ı tahta çıkardığını, Süleyman'ın aleyhine harekete geçmeye hazırlanan Alparslan'ın ağabeyi Kavurd, amcası İnanç Yabgu ve Kutalmış gibi rakiplerle uğraşmak zorunda kaldığını anlatır. Alparslan'ın Rey'de tahta çıkıp adına hutbe okuttuktan sonra saltanatı Abbâsî Halifesi Kāim-Biemrillâh tarafından da tasdik ve ilân edildi (7 Cemâziyelevvel 456 / 27 Nisan 1064). TDV Alparslan'ın hükümdarlığını 1064-1072 olarak verir.",
   kesinlik:"kesin",
