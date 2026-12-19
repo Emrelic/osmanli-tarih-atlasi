@@ -414,10 +414,10 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"Dalmaçya açıklarında Venedik donanmasını ağır yenilgiye uğratan Cenova, esirler arasında yakaladığı Marco Polo'yu Cenova zindanına attı — Polo seyahatnâmesini burada bir hücre arkadaşına dikte ettirdi. İki cumhuriyetin bir asrı aşan deniz rekabeti bu zaferle zirveye çıktı.",
   kaynak:"data/kronoloji_venedik.js aynı olayı `dunya:2` ile kaydediyor — burada aynı değer kullanıldı; gün ayrıca DOĞRULANMADI", yer_id:"Korçula (Kurzola)" },
 
-{ kimlik:"m-008374","toprak":true,  devlet:"cenova", t:"1346-01-01", b:"Kefe kolonisinin kurulması", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-008374","toprak":true,  devlet:"cenova", t:"1266-01-01", b:"Kefe kolonisinin kurulması", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["ceneviz","ekonomi","toprak-kazanc","konu-askeri","konu-ekonomi"],
   d:"Cenova, Kırım'ın güney kıyısında Kefe (Caffa) kolonisini kurdu; koloni bir buçuk asır boyunca cumhuriyetin Karadeniz-İpek Yolu ticaretindeki en kârlı üssü ve Doğu Avrupa köle ticaretinin ana limanı olacaktı.",
-  kaynak:"data/devletler.js `cenova` embedded kronoloji: \"Kefe kolonisi kuruldu (Kırım kıyısı)\"", yer_id:"Kefe" },
+  kaynak:"TDV «Kefe»: 1266 civarı (önceki oturumda okundu) · Enciclopedia Italiana (1930) «Caffa», https://www.treccani.it/enciclopedia/caffa_(Enciclopedia-Italiana)/ · Encyclopaedia Britannica 11. baskı (1911) «Theodosia», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Theodosia (19.12.2026 okundu). Kaynağın verdiği: 1266'dan kısa süre sonra [yalnız yıl düzeyinde, yaklaşık; gün teyitsiz]", ic_not:"Hakemli karar 19.12.2026 (HAVVA, #193): 1346-01-01 → 1266-01-01. TDV, Enciclopedia Italiana ve EB1911 1266 civarını verir; harita da Kefe'yi 1266'dan Ceneviz gösterir.", yer_id:"Kefe" },
 
 { kimlik:"m-008390","toprak":false,  devlet:"cenova", t:"1347-01-01", b:"Kefe kuşatması ve Kara Ölüm'ün Avrupa'ya taşınması", tur:"salgin", onem:3, dunya:4, ic_not_dunya:"KRON-DUNYA-BOLGE-1109: 5→4 — Kara Ölüm 1346 Altın Orda maddesinde 5; aynı salgının tekrarları 4", kapsam:"dis", yer_id:"",
   etiket:["ceneviz","kriz","salgin","konu-siyasi","afet","afet-salgin"],
@@ -440,10 +440,10 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"II. Mehmed'in İstanbul'u fethiyle, Haliç karşısındaki Ceneviz kolonisi Galata (Pera) tarafsızlığını koruyamayıp teslim oldu; Osmanlı yönetimi kolonizasyon ayrıcalıklarının çoğunu tanısa da, cumhuriyetin Boğaz'daki bağımsız siyasî varlığı fiilen sona erdi. Bu, Cenova'nın Doğu Akdeniz koloni ağının çözülüşünün ilk büyük halkasıdır.",
   kaynak:"TDV İslâm Ansiklopedisi, 'Galata' (Fatih ahidnâmesi, 857 Cemâziyelevvel sonu = 1453 Haziran başı)", ic_not_kaynak:"`dunya` hizalaması 5 korundu", ic_not_t:"UMIT 15.12.2026 (koordinatör görevi, A1): t 1453-05-29 → 1453-06-01. Eski gün İstanbul'un fetih gününün (29 Mayıs) devralınmasıydı; Galata teslimi ayrı olay: TDV 'Galata' maddesi Fatih ahidnâmesini 857 Cemâziyelevvel sonu (Haziran başı) verir. 1 Haziran = 'Haziran başı' için ayın ilk günü (tam gün TDV'de yok, hicrî sonu 7-8 Haziran'a düşebilir; yaklaşıklık beyanlı). Ikinci bağımsız akademik kaynak okunmadı. Ikiz kayıtlar DOKUNULMADI: m-009731 (kronoloji_italya_sehir.js, anahtarların teslimi 1453-05-29, TDV 'Ceneviz' 29 Mayıs okuması) ve m-024586 (devletler.js galata-pera künye, 1453-05-29): bu ikisi teslim günü, m-009727 ise ahidnâme/bağlanma. Künye t (devletler.js galata-pera 1453-05-29) ve ceviri_*: KRONOLOJI_ITALYA:1453-05-29 anahtarı yok (grep 0), çeviri dizini değişikliği gerekmiyor; kapı ölçer.", yer_id:"İstanbul" },
 
-{ kimlik:"m-009757", devlet:"cenova", t:"1455-01-01", b:"Sakız Adası'nın Maona şirketi idaresine geçmesi", tur:"idari", onem:3, dunya:2, kapsam:"ic", yer_id:"",
+{ kimlik:"m-009757", devlet:"cenova", t:"1346-06-15", b:"Sakız Adası'nın Maona şirketi idaresine geçmesi", tur:"idari", onem:3, dunya:2, kapsam:"ic", yer_id:"",
   etiket:["ceneviz","ekonomi","konu-idari","konu-ekonomi"],
   d:"Cenova'nın Ege'deki en değerli kolonisi Sakız (Chios), doğrudan devlet yönetimi yerine Giustiniani ailesinin başını çektiği bir hissedarlar şirketi olan Maona'nın idaresine bırakıldı — ortaçağ Avrupa'sının erken bir özel-sermaye sömürgecilik modelidir.",
-  kaynak:"data/devletler.js `cenova` embedded kronoloji: \"Sakız Adası Maona şirketi idaresine geçti\"", yer_id:"Sakız" },
+  kaynak:"TDV «Sakız Adası» (A. F. Örenç, c. 36, s. 6-10): 15-21 Haziran 1346 (önceki oturumda okundu) · Encyclopaedia Britannica 11. baskı (1911) «Chios», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Chios · Enciclopedia Italiana (1933) «Genova», https://www.treccani.it/enciclopedia/genova_(Enciclopedia-Italiana)/ (19.12.2026 okundu): 1346", ic_not:"Hakemli karar 19.12.2026 (HAVVA, #193): 1455-01-01 → 1346-06-15. TDV günü, EB1911 ve Enciclopedia Italiana yılı verir; 1455 için dayanak bulunamadı; harita da 1346-06-15 gösterir.", yer_id:"Sakız" },
 
 { kimlik:"m-009810","toprak":true,  devlet:"cenova", t:"1459-06-20", b:"Amasra kolonisinin Osmanlı'ya düşmesi", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["ceneviz","toprak-kayip","konu-askeri"],
