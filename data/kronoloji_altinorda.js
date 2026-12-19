@@ -78,7 +78,7 @@ window.KRONOLOJI_ALTINORDA = [
   etiket:["kultur","edebiyat","din","ekonomi","konu-ekonomi","konu-din","konu-kultur"],
   yer_id:"Sudak (Suğdak)",
   d:"İtalyan tüccarlar ve Fransisken misyonerler, Altın Orda'nın Kırım limanı Suğdak'ta Kıpçak Türkçesi-Latince-Farsça bir sözlük ve metin derlemesi hazırladı. İki sebeple yazılmıştı ve ikisi de hanlığın ne olduğunu anlatır: Kıpçakça Karadeniz'den Çin'e uzanan kervan yolunun ticaret diliydi, ve misyonerlerin bozkırda karşılaştığı dildi. Derleme bugün Kıpçak Türkçesinin en eski ve en kapsamlı dil âbidesi sayılır — Altın Orda'dan geriye kalan en somut kültürel miras, bir devlet arşivi değil bir sözlüktür.", ic_not_d:"⚠️ TDV'nin `codex-cumanicus` diye müstakil maddesi YOKTUR (arandı, arama sayfasına düşüyor); yalnız başka maddelerin içinde 'Suğdak'ta hazırlanmış olan Codex Cumanicus' diye geçer. 1303 tarihi TDV'den değil, yazmanın ilk bölümünün kendi tarihlemesinden gelir.",
-  kaynak:"bulunamadı — TDV'de müstakil `codex-cumanicus` maddesi YOK (302, arama sayfası). Suğdak'ta hazırlandığı TDV'nin `kipcaklar` ve `seyf-i-sarayi` maddelerinden alındı; 1303 tarihi için dayanak: standart akademik kaynak (yazmanın ilk bölümünün tarihlemesi)" },
+  kaynak:"bulunamadı — TDV'de müstakil `codex-cumanicus` maddesi YOK (302, arama sayfası). Suğdak'ta hazırlandığı TDV'nin `kipcaklar` ve `seyf-i-sarayi` maddelerinden alındı; 1303 tarihi için dayanak: standart akademik kaynak (yazmanın ilk bölümünün tarihlemesi); 19.12.2026: EB1911 ve açık erişimli temel kitaplarda arandı, bulunamadı" },
 
 { kimlik:"m-008020","toprak":false,  t:"1313-01-01", b:"Tokta Han öldü, yerine yeğeni Özbek Han geçti", tur:"hukumdar", onem:5, dunya:2, kapsam:"ic",
   etiket:["siyaset","hukumdar","konu-siyasi","konu-kisiler","konu-hanedan"],
@@ -156,7 +156,7 @@ window.KRONOLOJI_ALTINORDA = [
   etiket:["sosyal","salgin","ekonomi","konu-kisiler","konu-ekonomi","konu-sosyal","afet","afet-salgin"],
   yer_id:"Kefe",
   d:"Altın Orda kuvvetlerinin Ceneviz kolonisi Kefe'yi kuşatması sırasında ordugâhta veba çıktı; kaçan Ceneviz gemileri hastalığı Konstantinopolis'e, oradan Messina ve Marsilya üzerinden bütün Avrupa'ya taşıdı. Kara Ölüm 1347-1351 arasında Avrupa nüfusunun yaklaşık üçte birini götürdü, feodal düzeni ve emek piyasasını kalıcı biçimde değiştirdi.", ic_not_d:"🔴 `dunya:5` — bu, Altın Orda tarihinin dünya tarihine en geniş dokunduğu andır; hanlığın bir kuşatması, bir kıtanın demografisini değiştirdi. ⚠️ Salgının Kefe'den yayılışını çağdaş tanık Gabriele de' Mussi anlatır; kuşatma-bulaşma zincirinin ayrıntısı tarihçiler arasında tartışmalıdır, yayılışın Kefe üzerinden olduğu ise kabul görür.",
-  kaynak:"bulunamadı — TDV `kefe` maddesi 1346 kuşatmasını ve vebayı HİÇ ANMIYOR (metin okundu, geçmiyor). Dayanak: standart akademik kaynak (Benedictow, The Black Death 1346-1353; Cambridge History of Inner Asia)" },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Plague», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Plague (19.12.2026 okundu). Kaynağın verdiği: EB1911 Plague: veba Kırım'dan Cenova'ya, 1347 sonunda; Kefe kuşatması ve 1346 tarihi EB'de geçmiyor [olay teyitli; tarih teyitsiz]" },
 
 { kimlik:"m-008539","toprak":false,  t:"1357-01-01", b:"Berdibek Han tahta çıktı — ikinci ve yıkıcı kargaşa devrinin başlangıcı", tur:"hukumdar", onem:4, dunya:2, kapsam:"ic",
   etiket:["siyaset","hukumdar","taht-kavgasi","konu-siyasi","konu-hanedan"],

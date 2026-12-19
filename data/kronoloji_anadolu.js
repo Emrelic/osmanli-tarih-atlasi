@@ -1022,7 +1022,7 @@ window.KRONOLOJI_ANADOLU = [
   onem:3, dunya:2, kapsam:"ic", etiket:["mimari","kopru","Silvan","Timurtaş","imar","konu-imar","konu-ulastirma"],
   yer_id:"",
   d:"Mardin Artuklu hükümdarı Timurtaş b. İlgazi, Batman Suyu üzerinde inşa ettirdiği ve kitâbesine göre 542 (1147-48) yılında tamamlanan Malabadi Köprüsü'nü yaptırdı; İbnü'l-Ezrak inşaatın 541'de (1146) başladığını yazar. Tek gözlü, dönemine göre olağanüstü büyük kemerli köprü, güneş-aslan kabartmaları ve insan figürleriyle Artuklu taş işçiliğinin en özgün örneklerinden biridir.",
-  kaynak:"bulunamadı — TDV'de Malabadi köprüsü için müstakil madde bulunamadı; dayanak: T.C. Kültür ve Turizm Bakanlığı Kültür Portalı ve İnşaat Mühendisleri Odası Su Yapıları Sempozyumu bildirisi", yer_kon:[38.1394,41.0125] },
+  kaynak:"bulunamadı — TDV'de Malabadi köprüsü için müstakil madde bulunamadı; dayanak: T.C. Kültür ve Turizm Bakanlığı Kültür Portalı ve İnşaat Mühendisleri Odası Su Yapıları Sempozyumu bildirisi; 19.12.2026: EB1911 ve açık erişimli temel kitaplarda arandı, bulunamadı", yer_kon:[38.1394,41.0125] },
 
 { kimlik:"m-005648", taraflar:["artuklu"], t:"1147-06-01", b:"Musul Atabegi Seyfeddin Gazi Mardin'e saldırdı", tur:"savas",
   onem:3, dunya:1, kapsam:"dis", etiket:["savas", "Musul", "Seyfeddin Gazi", "konu-askeri"],
@@ -1190,7 +1190,7 @@ window.KRONOLOJI_ANADOLU = [
   onem:2, dunya:2, kapsam:"ic", etiket:["ekonomi","ticaret","Dicle","kopru","imar","konu-ekonomi","konu-imar","konu-ulastirma"],
   yer_id:"", odak_kimlik:["artuklu"], kapsam_genis:true,
   d:"Hasankeyf ve Malabadi köprüleri gibi Artuklu döneminde inşa edilen geçitler, Dicle ve kollarını aşan kervan yollarını güvenli hâle getirerek Doğu Anadolu-Kuzey Mezopotamya arasındaki İpek Yolu koluna hizmet etti. Bu altyapı, Diyarbakır-Mardin-Hasankeyf üçgeninin bölgesel ticaret merkezi olarak üç asır boyunca önemini korumasını sağladı.",
-  kaynak:"bulunamadı — TDV'de müstakil ekonomik değerlendirme yok; genel çıkarım, dayanak: artuklular ve hasankeyf maddelerindeki mimari/ticarî bağlam" },
+  kaynak:"bulunamadı — TDV'de müstakil ekonomik değerlendirme yok; genel çıkarım, dayanak: artuklular ve hasankeyf maddelerindeki mimari/ticarî bağlam; 19.12.2026: EB1911 ve açık erişimli temel kitaplarda arandı, bulunamadı" },
 
 { kimlik:"m-008833","toprak":false,  taraflar:["artuklu"], t:"1385-01-01", b:"Sultan Îsâ Medresesi tamamlandı", tur:"mimari",
   onem:3, dunya:2, kapsam:"ic", etiket:["mimari","medrese","Mardin","imar","konu-imar","konu-egitim"],

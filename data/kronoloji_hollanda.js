@@ -81,7 +81,7 @@ window.KRONOLOJI_HOLLANDA = [
 { kimlik:"m-011751","toprak":true,  t:"1585-08-17", b:"Anvers'in düşüşü ve kuzeye göç", tur:"toprak-kayip", onem:5, dunya:3, kapsam:"dis", etiket:["askeri","ekonomi","sosyal","konu-askeri","konu-ekonomi","konu-sosyal","konu-demografi"], yer_id:"Anvers (Antwerpen)",
   gun:"17 Ağustos 1585 Gregoryen",
   d:"İspanyol ordusu Anvers'i geri aldı ve Schelde nehri kapatıldı. Şehrin tüccarları, zanaatkârları ve sermayesi kuzeye — özellikle Amsterdam'a — göç etti; Altın Çağ'ın sermaye birikimi büyük ölçüde bu göçle kuruldu. Güneyin kaybı, kuzeyin zenginliğinin sebebidir.",
-  kaynak:"bulunamadı — GÜN DOĞRULANMADI" },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Antwerp (city)», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Antwerp_(city) (19.12.2026 okundu). Kaynağın verdiği: 1585 (Parma Anvers'i aldı); 17 Ağustos EB'de yok [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-011779","toprak":false,  t:"1588-08-08", b:"İspanyol Armadası'nın bozgunu", tur:"savas", onem:4, dunya:5, ic_not_dunya:"KRON-BOLGE-1110 (Emre, 10 Kasım 2026, öneri listesi onayı): 4→5 — Armada — Atlantik deniz gücünün İspanya'dan İngiltere/Hollanda'ya kayışı", kapsam:"dis", etiket:["askeri","konu-askeri"], yer_id:"", odak_yer:["Calais","Dover"],
   gun:"8 Ağustos 1588 Gregoryen (Gravelines; İngiliz takviminde 29 Temmuz)",
@@ -193,14 +193,14 @@ window.KRONOLOJI_HOLLANDA = [
 { kimlik:"m-012546","toprak":true,  t:"1652-04-06", b:"Kap kolonisinin kurulması", tur:"kurulus", onem:4, dunya:3, kapsam:"dis", etiket:["toprak-kazanc","ekonomi","konu-askeri","konu-siyasi","konu-ekonomi"], yer_id:"Kap (Cape Town)",
   gun:"6 Nisan 1652 Gregoryen",
   d:"VOC, Doğu Hindistan yolundaki gemilere ikmal için Ümit Burnu'nda bir istasyon kurdu. İstasyon zamanla yerleşimci kolonisine dönüştü; Afrikaner toplumunun ve dilinin kökeni buradadır.",
-  kaynak:"bulunamadı — GÜN DOĞRULANMADI" },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Cape Colony», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Cape_Colony (19.12.2026 okundu). Kaynağın verdiği: 1652 (Van Riebeeck'in garnizonu); 6 Nisan EB'de yok [yalnız yıl teyitli; gün teyitsiz]" },
 
 // III. DENİZ HÂKİMİYETİ, FELAKET YILI VE İNGİLTERE TACI (1650-1700)
 
 { kimlik:"m-012548","toprak":false,  odak_yer:["Hollanda"], t:"1652-07-10", b:"Birinci İngiliz-Hollanda Savaşı", tur:"savas", onem:4, dunya:3, kapsam:"dis", etiket:["askeri","ekonomi","konu-askeri","konu-ekonomi"], yer_id:"",
   gun:"10 Temmuz 1652", ic_not_gun:"10 Temmuz 1652 — takvimi ÖLÇÜLEMEDİ (İngiliz ilânı Jülyen olabilir; kaynak bulunamadı)",
   d:"İngiltere'nin Seyrüsefer Kanunu'yla Hollanda taşımacılığını dışlaması savaşa yol açtı. İki deniz cumhuriyeti, ticaret yollarının denetimi için üç savaştan ilkine girdi.",
-  kaynak:"bulunamadı — GÜN DOĞRULANMADI" },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Dutch Wars», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Dutch_Wars (19.12.2026 okundu). Kaynağın verdiği: 1652-53 (EB: iki saf deniz savaşından ilki); ilk çatışma 19 Mayıs 1652 (Blake-Tromp); 10 Temmuz EB'de yok [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-012698","toprak":false,  t:"1667-06-19", b:"Medway baskını — Thames'te Hollanda donanması", tur:"savas", onem:4, dunya:3, kapsam:"dis", etiket:["askeri","konu-askeri"], yer_id:"", odak_yer:["Londra","Dover"],
   gun:"19 Haziran 1667 Gregoryen",
@@ -231,7 +231,7 @@ window.KRONOLOJI_HOLLANDA = [
 { kimlik:"m-013209","toprak":true,  t:"1713-04-11", b:"Utrecht Antlaşması — büyük güçlükten çıkış", tur:"antlasma", onem:4, dunya:4, kapsam:"dis", etiket:["antlasma","diplomasi","konu-diplomasi"], yer_id:"Utrecht",
   gun:"11 Nisan 1713 Gregoryen",
   d:"İspanya Veraset Savaşı'nı bitiren antlaşmalar Utrecht'te imzalandı ve cumhuriyet güney sınırında bir kale hattı (Barrière) kazandı. Ama savaşın borcu devleti tüketmişti; Hollanda bundan sonra büyük güç siyasetinden çekildi ve ikinci sıra bir devlet oldu.",
-  kaynak:"bulunamadı — GÜN DOĞRULANMADI" },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Utrecht, Treaty of», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Utrecht,_Treaty_of (19.12.2026 okundu). Kaynağın verdiği: 11 Nisan 1713 (Utrecht ana antlaşmaları imzalandı)" },
 
 { kimlik:"m-014255","toprak":true,  t:"1795-01-19", b:"Batavya Cumhuriyeti — Fransız işgali ve eski düzenin sonu", tur:"son", onem:5, dunya:3, kapsam:"ic", etiket:["anayasa","isyan","konu-siyasi","konu-isyan","konu-islahat","konu-hukuk"], yer_id:"Amsterdam",
   d:"Fransız orduları donmuş nehirleri geçerek ülkeyi işgal etti; stadhouder İngiltere'ye kaçtı ve Birleşik Provinsler sona erdi. Yerine kurulan Batavya Cumhuriyeti, 1579 Utrecht Birliği'nin iki yüz on altı yıllık düzenini kaldırıp merkezî bir üniter devlet kurdu.",

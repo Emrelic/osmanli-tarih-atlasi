@@ -95,7 +95,7 @@ window.KRONOLOJI_TIMURLU = [
 { kimlik:"m-009086","toprak":false,  t:"1401-06-01", b:"Bağdat'ın ikinci yağması", tur:"savas", onem:3, dunya:3, kapsam:"dis", yer_id:"Bağdat",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"Timur, sekiz yıl önce (1393) bir kez aldığı Bağdat'ı Celâyirli hükümdarı Ahmed'in isyanı üzerine ikinci kez kuşatıp ele geçirdi; bu seferki yıkım çok daha ağırdı — halkın büyük kısmı kılıçtan geçirildi, Abbâsî devrinden kalma pek çok yapı tahrip edildi. Şehir bu darbeden on yıllarca toparlanamadı.",
-  kaynak:"bulunamadı — TDV `timur` maddesi yalnız 1393'teki ilk alınışı ayrıntılı veriyor, dayanak: standart akademik kaynak (Celâyirli hânedanı tarihi üzerine çoklu akademik özet)" },
+  kaynak:"bulunamadı — TDV `timur` maddesi yalnız 1393'teki ilk alınışı ayrıntılı veriyor, dayanak: standart akademik kaynak (Celâyirli hânedanı tarihi üzerine çoklu akademik özet); 19.12.2026: EB1911 ve açık erişimli temel kitaplarda arandı, bulunamadı" },
 
 { kimlik:"m-009106","toprak":false,  t:"1402-07-28", b:"Ankara Savaşı — Osmanlı'yı Fetret'e sürükledi", tur:"savas", onem:5, dunya:5, kapsam:"dis", yer_id:"Ankara",
   etiket:["askeri","toprak-kazanc","hanedan","konu-askeri","konu-hanedan"],
