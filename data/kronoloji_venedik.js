@@ -438,15 +438,15 @@ window.KRONOLOJI_VENEDIK = [
   kaynak:"TDV `kandiye` slug CANLI", ic_not_kaynak:"depo `data/savaslar.js` (1648-05-01)",
   ic_not:"GÜN OKUNMADI (venedik-HK2, MACAIR 9 Aralık): t 1648-05-01 atlas günüdür; TDV «Kandiye» ve «Girit» maddelerinde kuşatma başlangıç günü YOK (Kandiye: «yaklaşık yirmi üç yıl süren abluka ve kuşatma»); kuşatma başlangıcı ~1645/46 anlatılır, 1648 kaynakta okunmadı. t değişmedi." },
 
-{ kimlik:"m-012580","toprak":false,  t:"1656-06-26", b:"Çanakkale deniz zaferi — Boğaz'ın ablukası", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Çanakkale",
+{ kimlik:"m-012580","toprak":false,  t:"1656-06-26", kaynak:"Treccani, Dizionario Biografico degli Italiani, «Lorenzo Marcello»: «il 26 giugno, poco dopo mezzogiorno» Osmanlı filosu boğaza ilerledi (19.12.2026 okundu)", ic_not:"G4 19.12.2026: 26 Haziran tek akademik kaynakla teyitli; DBI «Lazzaro Mocenigo» ana metni 23 Haziran der, kaynakçası 26 Haziran — çelişki, 26 kaldı", b:"Çanakkale deniz zaferi — Boğaz'ın ablukası", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Çanakkale",
   etiket:["askeri","konu-askeri"],
   d:"Venedik donanması Çanakkale Boğazı'nın çıkışında Osmanlı donanmasını bozguna uğrattı ve Boğaz'ı kapattı. İstanbul'da yiyecek sıkıntısı baş gösterdi; abluka, Köprülü Mehmed Paşa'nın sadrazamlığa getirilmesinin doğrudan sebeplerinden biri sayılır.",
-  kaynak:"depo `data/savaslar.js` (1656-06-26, kayıtta 'Çanakkale bozgunu' — Osmanlı bakışıyla adlandırılmış)" },
+  },
 
-{ kimlik:"m-012589","toprak":false,  t:"1657-07-19", b:"Çanakkale'de ablukanın kırılması", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Çanakkale",
+{ kimlik:"m-012589","toprak":false,  t:"1657-07-19", kaynak:"Treccani, Dizionario Biografico degli Italiani, «Lazzaro Mocenigo»: 17-19 Temmuz 1657 çarpışma, 19'unda amiral gemisi patladı (19.12.2026 okundu)", ic_not:"G4 19.12.2026: tek akademik kaynak; Bostan (DergiPark) okunmadı", b:"Çanakkale'de ablukanın kırılması", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Çanakkale",
   etiket:["askeri","konu-askeri"],
   d:"Köprülü Mehmed Paşa'nın donanması Boğaz ablukasını kırdı ve Venedik'in İstanbul'u tehdit etme imkânı sona erdi. Girit Savaşı'nda inisiyatif kalıcı olarak Osmanlı'ya geçti.",
-  kaynak:"depo `data/savaslar.js` (1657-07-19, 'Çanakkale zaferi')" },
+  },
 
 { kimlik:"m-012720","toprak":true,  t:"1669-09-06", b:"Kandiye'nin teslimi — Girit'in kaybı", tur:"toprak-kayip", onem:5, dunya:3, kapsam:"dis", yer_id:"Kandiye (Girit)",
   etiket:["askeri","toprak-kayip","konu-askeri"],

@@ -677,7 +677,7 @@ window.KRONOLOJI_BALKAN = [
   d:"1385-1390 arası süren mücadelenin ardından Split, Trogir, Šibenik gibi Dalmaçya kıyı şehirleri ile Brač, Hvar, Korčula adaları Tvrtko I'in hâkimiyetine girdi; kral unvanını 'Sırplar, Bosna, Dalmaçya, Hırvatistan ve Kıyı Ülkesi Kralı'na genişletti. Bu, Kotromanić hanedanının eriştiği en geniş sınırdır — 1391'de kralın ölümüyle bu genişleme kalıcı olamadı.",
   kaynak:"standart akademik kaynak (Fine, The Late Medieval Balkans) — TDV `bosna-hersek` bu genişlemeyi doğrudan doğrulamıyor; gün/ay düzeyi ikincil kaynaklardan, 'yaz 1390' için 06-01 kullanıldı." },
 
-{ taraflar: ["bosna-kralligi"], kimlik:"m-008929","toprak":false,  t:"1391-01-01", b:"Tvrtko I'in ölümü — taht kavgalarının başlaması", tur:"bolunme",
+{ taraflar: ["bosna-kralligi"], kimlik:"m-008929","toprak":false,  t:"1391-03-10",  b:"Tvrtko I'in ölümü — taht kavgalarının başlaması", tur:"bolunme",
   onem:5, dunya:2, kapsam:"ic", etiket:["hukumdar","idari","konu-siyasi","konu-idari","konu-kisiler","konu-hanedan"], yer_id:"", kapsam_genis:true,
   d:"Krallığın en güçlü hükümdarı I. Tvrtko'nun ölümüyle merkezî otorite hızla zayıfladı; taht bir dizi kısa ömürlü kral arasında el değiştirdi ve büyük derebeyler (başta Hrvoje Vukčić Hrvatinić) fiilî iktidarı ele geçirdi. Krallığın 1390'da ulaştığı Dalmaçya kıyısı birkaç yıl içinde elden çıktı.",
   kaynak:"Hrvatska enciklopedija (Leksikografski zavod Miroslav Krleža), 'Tvrtko I. Kotromanić', https://www.enciklopedija.hr/clanak/tvrtko-i-kotromanic (19.12.2026 okundu). Kaynağın verdiği: 10 Mart 1391 (ölüm); atlas yalnız yıl 1391 [ansiklopedi düzeyi; güncel akademik kaynak aranmalı]" },

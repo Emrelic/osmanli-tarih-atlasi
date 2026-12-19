@@ -196,8 +196,8 @@
     },
     {
      "yol": "data/kronoloji_venedik.js",
-     "sha": "1d56e1a0ea6be36f",
-     "bayt": 91526
+     "sha": "4a58428f46cc1dff",
+     "bayt": 91915
     },
     {
      "yol": "data/kronoloji_iran.js",
@@ -210,7 +210,7 @@
      "bayt": 78655
     }
    ],
-   "bayt": 445126
+   "bayt": 445271
   },
   {
    "paket": "data/paket_07.js",
@@ -319,8 +319,8 @@
     },
     {
      "yol": "data/kronoloji_italya.js",
-     "sha": "b9a59a93a0fa4b02",
-     "bayt": 179627
+     "sha": "8a04af9180687e9e",
+     "bayt": 179761
     },
     {
      "yol": "data/kronoloji_ispanya.js",
@@ -577,8 +577,8 @@
     },
     {
      "yol": "data/kronoloji_balkan.js",
-     "sha": "bdcdc80ca0c6073f",
-     "bayt": 152648
+     "sha": "a34b349e930573f6",
+     "bayt": 152828
     },
     {
      "yol": "data/kronoloji_dogu_afrika.js",
@@ -701,7 +701,7 @@
      "bayt": 173288
     }
    ],
-   "bayt": 2048297
+   "bayt": 2048298
   },
   {
    "paket": "data/paket_13.js",
