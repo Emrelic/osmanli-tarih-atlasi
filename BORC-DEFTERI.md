@@ -1770,3 +1770,12 @@ Hakem bekleyen gün çelişkileri (kartlar DEĞİŞMEDİ, ic_not'ta beyanlı; ü
 | C-FORUM-1219-4 | 19.12 | forum-konu-1219 | Çelişki defteri adayları (gün hakemi) | Anadolu Selçuklu kuruluşu 1074/77/78; Vaka-i Hayriye günü 15-19 Haz; Kanuni gizleme 42/48 gün; IV. Haçlı giriş 12/13 Nisan; Pelekanon 10/11/15 Haz 1329; Babil'in alınışı 12/29 Ekim 539; Nadir ölümü 19/20 Haz 1747; Kuruş ölümü 4 Ara 530; Hippo antlaşması 30 Oca/11 Şub 435 | Hakemli araştırma (ayrı iş) | Açık |
 | C-FORUM-1219-5 | 19.12 | forum-konu-1219 | Yeni madde adayları (YAZILMADI) | Osman doğum yılı; 1895-96 Ermeni katliamları; Malazgirt antlaşması/fidye; Nika 10-14 Ocak; Baudouin seçimi 1204-05-09; İznik/Laskaris taç 1208-04-06; Odoaker'in öldürülmesi 493-03-15; Hüsrev II devrilme günü 628-02; Yezdgerd III ölümü 651; Nadir Muğan kurultayı 1736 | Araştırma+yazma ayrı iş (kaynak sırası TDV→İSAM→…) | Açık |
 | C-FORUM-1219-6 | 19.12 | forum-konu-1219 | Kart taraması kaba | Kart sütunundaki "KONTROL/?" satırları `ekKartBagliMi` bağ kuralı uygulanarak doğrulanmadı | Bağ kuralıyla ölçüm | Açık |
+
+
+## FORUM-TEYIT 19.12.2026 — teyitsiz aday ve okunamayan kaynaklar
+
+| No | Tarih | Makine/oturum | Başlık | Ayrıntı | Bekleyen (kişi/koşul) | Durum |
+|---|---|---|---|---|---|---|
+| C-TEYIT-1219-1 | 19.12 | forum-konu-1219 | Teyitsiz aday (13): Nika günleri, Baudouin 1204-05-09/16, Odoaker 493-03-15, Yezdgerd III ay, Nadir Muğan Ocak/8 Mart 1736, Babil 12/29 Ekim 539 (ikincil), IV. Haçlı 12/13 Nisan, Pelekanon 10-11 Haz 1329, Osman doğum (kesin yıl yok), Trabzon/Erzurum/Zeytun/Van 1895-96 günleri, Malazgirt fidye/taraf değiştirme, Anadolu Selçuklu kuruluş 1075/1077 | denetim/FORUM-TEYIT-1219.md | TDV/Iranica erişimi + PDF metin aracı | Açık |
+| C-TEYIT-1219-2 | 19.12 | forum-konu-1219 | OKUNAMADI: TDV (tüm islamansiklopedisi.org.tr 403), iranicaonline.org (403), De Gruyter BZ (405), Wisconsin Wolff bölümü (zaman aşımı), 6 yerel PDF (metin aracı yok) | "bulunamadı" değil "okunamadı" | Claude in Chrome / `brew install poppler` (Emre onayı) | Açık |
+| C-TEYIT-1219-3 | 19.12 | forum-konu-1219 | Sason 1894 (1895-96 değil) | EAC makalesi tek kaynak; kronolojide Sason maddesi YOK | ikinci akademik kaynak (Kieser/Deringil/Kévorkian) | Açık |

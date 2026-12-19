@@ -1439,3 +1439,15 @@ Hiçbir kartın günü kaynak çifti olmadan DEĞİŞTİRİLMEDİ; hepsi kartın
 Çift teyitli (kart değişikliği gerektirmez, beyanlı): antlasma4-bukovina-1775 (Ungureanu 2025) · ingiltere-armada-1588 (Adams 1988) · antlasma4-memluk-1491 (yalnız yıl düzeyinde; Tunus elçisi Molla Arap, '15 yıl' hükmü ve 1491-05-01 günü teyitsiz).
 
 BORÇ — parti 5'te ikinci kaynağı OKUNAMAYAN 15 kart (tekrar denenmez): fatimi · danimarka ×2 (kopenhag-1658 ve bir başkası; bu turda yeni kaynak aranmadı) · topkapi · bocskai · sian · antlasma4-venedik-1503 · zuo · japonya · hb2-friedrich-silezya-notlari-1740 (aranmadı) · ziyadi · hindistan-1858 · üstünlük-1534 · çin-ahmed-1282 (parliament.uk 403) · manastir dışı. Nedenler: TDV 403, ham PDF'in metin katmanı çıkmadı, Setton zaman aşımı, bağımsız kaynak bulunamadı.
+
+
+## FORUM-TEYIT 19.12.2026 — forum taramasından çıkan çelişkiler (hepsi TEYİTSİZ KALDI; hakemli araştırma sürmedi: TDV/Iranica 403)
+
+| No | Tarih | Oturum | Konu | Kaynaklar | Çelişen iddialar | Hakemli araştırma durumu | Karar |
+|---|---|---|---|---|---|---|---|
+| CE-FORUM-1219-1 | 19.12 | forum-konu-1219 | Vak'a-i Hayriye günü | KÜRE Ansiklopedi "Vak'a-i Hayriyye" (kureansiklopedi.com/tr/detay/vaka-i-hayriyye) vs kronoloji m-014990 (1826-06-15) | KÜRE: ayaklanma 13 Haz akşamı, ocak ilgası 17 Haz; atlas 15 Haz | TEYİTSİZ KALDI (TDV Beydilli maddesi okunamadı) | — |
+| CE-FORUM-1219-2 | 19.12 | forum-konu-1219 | Kanuni ölümü ve gizlenmesi | haber/gazete (sayılmaz), TDV Sigetvar özeti | 6 vs 7 Eyl 1566; gizleme 42 vs 48 gün | TEYİTSİZ KALDI | — |
+| CE-FORUM-1219-3 | 19.12 | forum-konu-1219 | Nadir Şah'ın ölümü | royalark (19 Haz, Fathabad), Vikipedi (20 Haz, Kuçan); atlas m-026211 (19) / m-013612 (20) | 19 vs 20 Haz 1747 | TEYİTSİZ KALDI (Iranica 403) | — |
+| CE-FORUM-1219-4 | 19.12 | forum-konu-1219 | Babil'in alınışı | Nabonid Kroniği (livius.org özeti), Vikipedi "539 BC" | 12 Ekim (Gobryas, 16 Tişrit) vs 29 Ekim (Kuruş, 3 Arahsamna) — iki ayrı olay olabilir | TEYİTSİZ KALDI (kronik metni 404) | — |
+| CE-FORUM-1219-5 | 19.12 | forum-konu-1219 | Kuruş'un ölümü | Cambridge Ancient Persia özeti vs Vikipedi | Ağustos 530 MÖ vs 4 Aralık 530 MÖ | TEYİTSİZ KALDI | — |
+| CE-FORUM-1219-6 | 19.12 | forum-konu-1219 | IV. Haçlı girişi / Pelekanon / Hippo / II. Hüsrev / Laskaris taç / Urfa / Sason ölü sayısı | bkz. denetim/FORUM-TEYIT-1219.md satır 3, 5, 11, 13, 18, 16 | gün çelişkileri (12/13 Nisan 1204; 10/11/15 Haz 1329; 30 Oca/11 Şub 435; 23/28 Şub 628; 20 Mart/6 Nisan 1208; 28/29 Ara 1895; 900-4000) | TEYİTSİZ KALDI | — |
