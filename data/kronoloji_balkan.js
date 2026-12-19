@@ -118,7 +118,7 @@ window.KRONOLOJI_BALKAN = [
 { kimlik:"m-010127","toprak":false,  odak_yer:["İstanbul","Cetinje"], taraflar:["zeta"], t:"1482-06-01", b:"Stanko Crnojević İstanbul'a gönderildi, İslam'a girip İskender Bey oldu", tur:"siyaset",
   onem:3, dunya:1, kapsam:"dis", etiket:["diplomasi","saray","konu-siyasi","konu-diplomasi","konu-hanedan"], yer_id:"", kapsam_genis:true,
   d:"İvan Crnojević, oğlu Stanko'yu sadakat rehinesi olarak Osmanlı sarayına (II. Bayezid dönemi) gönderdi; Stanko orada İslam'a girip İskender adını aldı. Otuz iki yıl sonra aynı kişi, 1514'te Karadağ Sancağı'nın ilk beyi olacaktı.",
-  kaynak:"bulunamadı — TDV `karadag` İskender Bey'in kimliğini doğruluyor ama dönüşüm hikâyesini anlatmıyor; dayanak: standart akademik kaynak (Crnojević hanedanı literatürü)." },
+  kaynak:"bulunamadı — TDV `karadag` İskender Bey'in kimliğini doğruluyor ama dönüşüm hikâyesini anlatmıyor; dayanak: standart akademik kaynak (Crnojević hanedanı literatürü).; 19.12.2026: EB1911, Treccani ve Hrvatska enciklopedija'da arandı, bulunamadı" },
 
 { kimlik:"m-010142","toprak":false,  taraflar:["zeta"], t:"1484-01-01", b:"Cetinje Manastırı kuruldu", tur:"siyaset",
   onem:3, dunya:1, kapsam:"ic", etiket:["mimari","kultur","imar","konu-siyasi","konu-kultur","konu-imar"], yer_id:"Cetinje",
@@ -189,7 +189,7 @@ window.KRONOLOJI_BALKAN = [
 { kimlik:"m-013027","toprak":true,  taraflar:["karadag"], t:"1697-01-01", b:"Danilo I Petrović-Njegoš vladika seçildi — kalıtsal piskopos-prenslik başladı", tur:"hukumdar",
   onem:5, dunya:2, kapsam:"ic", etiket:["hukumdar","siyaset","konu-siyasi","konu-hanedan"], yer_id:"Cetinje",
   d:"Danilo Petrović, Cetinje vladikası olarak seçildi ve unvanı ailesinde kalıtsal kıldı; Petrović-Njegoš hanedanının (1697-1918) başlangıcı. Ruhban evlenemediği için taç amcadan yeğene geçecek, ama hanedan sürekliliği 221 yıl bozulmayacaktı.",
-  kaynak:"bulunamadı — TDV `karadag` Danilo I'in adını anmıyor; dayanak: Britannica, 'Danilo I' maddesi." },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Montenegro», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Montenegro (19.12.2026 okundu). Kaynağın verdiği: 1696 (EB Montenegro: Danilo Petrović 1696'da vladika atandı); madde 1697 [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
 
 { kimlik:"m-013113","toprak":false,  taraflar:["karadag"], t:"1704-01-01", b:"Çetine yeniden imar edildi", tur:"siyaset",
   onem:2, dunya:1, kapsam:"ic", etiket:["imar","konu-siyasi","konu-imar"], yer_id:"Cetinje",
@@ -224,7 +224,7 @@ window.KRONOLOJI_BALKAN = [
 { kimlik:"m-014330","toprak":false,  taraflar:["karadag"], t:"1798-01-01", b:"Petar I Petrović-Njegoš Karadağ'ın ilk yazılı kanunu Zakonik'i çıkardı", tur:"siyaset",
   onem:3, dunya:1, kapsam:"ic", etiket:["kanun","idari","konu-siyasi","konu-idari","konu-hukuk"], yer_id:"Cetinje",
   d:"Kabileler arası kan davalarını ve mülkiyet anlaşmazlıklarını sınırlı da olsa yazılı kurallara bağlayan Zakonik, Karadağ'ın ilk kodifiye hukuk metniydi.",
-  kaynak:"bulunamadı — TDV `karadag` bu kanunnameden bahsetmiyor; dayanak: standart akademik kaynak (Z. Rašović, 'The History of the Codification of Civil Law in Montenegro')." },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Montenegro», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Montenegro (19.12.2026 okundu). Kaynağın verdiği: 1796 (kanunlaştırma Petar I eliyle ilk kez 1796'da); madde 1798 [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
 
 { kimlik:"m-015076","toprak":false,  taraflar:["karadag"], t:"1830-01-01", b:"Petar II Petrović-Njegoš 'Karadağlılar'ın hükümdarı' unvanını ilk kez aldı", tur:"hukumdar",
   onem:4, dunya:2, kapsam:"ic", etiket:["hukumdar","siyaset","konu-siyasi","konu-hanedan"], yer_id:"Cetinje",
@@ -234,7 +234,7 @@ window.KRONOLOJI_BALKAN = [
 { kimlik:"m-015123","toprak":false,  taraflar:["karadag"], t:"1831-10-01", b:"Praviteljstvujušči Senat (Yönetici Meclis) kuruldu", tur:"siyaset",
   onem:3, dunya:1, kapsam:"ic", etiket:["idari","kanun","konu-siyasi","konu-idari","konu-hukuk"], yer_id:"Cetinje",
   d:"Petar II, on iki kabile reisinden oluşan ve vladikanın başkanlık ettiği bir yönetici-yargı meclisi kurdu; merkezî devlet yapısına doğru ilk somut adım.",
-  kaynak:"bulunamadı — TDV bu kurumdan bahsetmiyor; dayanak: standart akademik kaynak (Karadağ anayasa/idare tarihi literatürü)." },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Montenegro», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Montenegro (19.12.2026 okundu). Kaynağın verdiği: 1831 (seçilmiş senato; Petar II) [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-015252","toprak":true,  odak_yer:["Herseknovi (Herceg Novi)","Trebinye","Cetinje"], taraflar:["karadag"], t:"1838-01-01", b:"Grahova tarafsız bölge ilan edildi", tur:"antlasma",
   onem:2, dunya:1, kapsam:"dis", etiket:["antlasma","konu-diplomasi"], yer_id:"", kapsam_genis:true,
@@ -290,7 +290,7 @@ window.KRONOLOJI_BALKAN = [
 { kimlik:"m-016097","toprak":false,  odak_yer:["Cetinje","Trebinye","Podgorica"], taraflar:["karadag"], t:"1876-07-18", b:"Vučji Do Savaşı — Osman ve Selim Paşa'nın esir düşmesi", tur:"savas",
   onem:4, dunya:2, kapsam:"dis", etiket:["savas","konu-askeri"], yer_id:"", kapsam_genis:true,
   d:"Prens Nikola'nın bizzat komuta ettiği Karadağ-Hersek kabile kuvvetleri, Ahmed Muhtar Paşa'nın ordusunu Vučji Do'da yendi; Osman ve Selim Paşa esir alındı/öldürüldü.",
-  kaynak:"bulunamadı — TDV `karadag` bu savaşı ayrıca anmıyor; dayanak: standart akademik kaynak (Balkan savaşları askerî tarihi literatürü)." },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Montenegro», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Montenegro (19.12.2026 okundu). Kaynağın verdiği: 28 Temmuz 1876 (EB Montenegro; takvim belirtilmemiş, kaynakta yazan gün bu); madde 18 Temmuz [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
 
 { kimlik:"m-016133","toprak":true,  taraflar:["karadag"], t:"1877-09-01", b:"Nikšić, Podgorica ve Bar alındı, Ülgün ele geçirildi", tur:"toprak-kazanc",
   onem:4, dunya:2, kapsam:"dis", etiket:["toprak-kazanc","savas","konu-askeri"], yer_id:"Podgorica",
@@ -316,7 +316,7 @@ window.KRONOLOJI_BALKAN = [
 { kimlik:"m-016697","toprak":false,  taraflar:["karadag"], t:"1905-12-19", b:"İlk anayasa (Ustav) ilan edildi — meşruti prenslik", tur:"siyaset",
   onem:4, dunya:2, kapsam:"ic", etiket:["kanun","idari","islahat","konu-siyasi","konu-idari","konu-islahat","konu-hukuk"], yer_id:"Cetinje",
   d:"1905 Rus Devrimi'nin dalgasıyla halkın baskısı sonucu Prens Nikola 222 maddelik ilk yazılı anayasayı ilan etti; Karadağ meşruti monarşiye dönüştü, Cetinje'de ilk parlamento açıldı.",
-  kaynak:"bulunamadı — TDV `karadag` anayasadan bahsetmiyor; dayanak: standart akademik kaynak (worldstatesmen.org anayasa metni, Karadağ Meclisi resmî tarihçesi)." },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Montenegro», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Montenegro (19.12.2026 okundu). Kaynağın verdiği: 19 Aralık 1905 (yeni anayasa ilan edildi, 62 seçilmiş mebuslu Skupshtina)" },
 
 { taraflar: ["karadag"], kimlik:"m-016776","toprak":true,  t:"1910-08-28", b:"I. Nikola kral ilan edildi — prenslik krallığa dönüştü", tur:"hukumdar",
   onem:4, dunya:2, kapsam:"ic", etiket:["hukumdar","konu-hanedan"], yer_id:"Cetinje",
@@ -505,7 +505,7 @@ window.KRONOLOJI_BALKAN = [
   onem:4, dunya:2, kapsam:"ic", etiket:["siyaset","idari","konu-siyasi","konu-idari","konu-hanedan"],
   yer_id:"Tırnova",
   d:"Tırnova'daki Kurucu Millet Meclisi, Rus Çarı II. Aleksandr'ın yeğeni Alman asıllı Prens Aleksandr von Battenberg'i Bulgaristan'ın ilk prensi seçti; seçim, Berlin Antlaşması'nın öngördüğü Avrupa devletlerinin onayı ve Osmanlı'nın tasdiki sürecinden geçti.", ic_not_d:"TDV `bulgaristan` genel anlatısı 'Prens Ferdinand'ın yönetiminde' derken aslında ilk prensin Battenberg olduğunu atlıyor — bu madde o boşluğu dolduruyor.",
-  kaynak:"bulunamadı — TDV özet metninde ilk prens (Battenberg) adı geçmiyor, doğrudan Ferdinand'a atlıyor; dayanak: akademik (Crampton, A Concise History of Bulgaria, 2005)." },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Bulgaria: History», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Bulgaria/History (19.12.2026 okundu). Kaynağın verdiği: 29 Nisan 1879 (Tırnova Meclisi, EB metninde yazan gün; takvim belirtilmemiş)" },
 
 { taraflar: ["bulgaristan-prensligi", "sarki-rumeli"], kimlik:"m-016335","toprak":true,  t:"1885-09-18", b:"Doğu Rumeli ilhak edildi — Bulgaristan birleşti", tur:"toprak-kazanc",
   onem:5, dunya:3, kapsam:"dis", etiket:["siyaset","toprak-kazanc","konu-askeri","konu-siyasi"],
@@ -535,7 +535,7 @@ window.KRONOLOJI_BALKAN = [
   onem:3, dunya:1, kapsam:"ic", etiket:["bilim","idari","islahat","konu-siyasi","konu-idari","konu-bilim","konu-egitim","konu-islahat"],
   yer_id:"Sofya",
   d:"Prensliğin ilk yükseköğretim kurumu olan 'Yüksek Okul' (Vissche Uchilishte) Sofya'da açıldı; başlangıçta tarih-filoloji ve fizik-matematik bölümleriyle kurulan okul 1904'te resmen Sofya Üniversitesi adını aldı ve Bulgaristan'ın bilimsel-idari kadrolarının yerli olarak yetiştirilmesinde merkezi rol oynadı.",
-  kaynak:"bulunamadı — TDV `bulgaristan` maddesi bu kuruma değinmiyor; dayanak: akademik (Crampton, A Concise History of Bulgaria, 2005)." },
+  kaynak:"Treccani Enciclopedia Italiana «Bulgaria», https://www.treccani.it/enciclopedia/bulgaria_(Enciclopedia-Italiana)/ · Treccani Enciclopedia Italiana «Sofia», https://www.treccani.it/enciclopedia/sofia_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1889 (EI Bulgaria «fondata nel 1889»); EI Sofia: 1904'te devlet üniversitesi, öncesi yüksek okul; madde 1888-10-01 [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
 
 // ═══════════════════════════════════════════════════════════════════
 // BULGARİSTAN KRALLIĞI / ÇARLIĞI (1908-1923) — tam bağımsız
@@ -600,7 +600,7 @@ window.KRONOLOJI_BALKAN = [
   onem:5, dunya:4, kapsam:"dis", etiket:["askeri","siyaset","konu-askeri","konu-siyasi"],
   yer_id:"", kapsam_genis:true,
   d:"1913'teki toprak kayıplarının rövanşını almak isteyen Bulgaristan, Sırbistan'a savaş ilan ederek Almanya-Avusturya-Macaristan-Osmanlı ittifakına katıldı; Bulgar ordusu kısa sürede Sırbistan'ı işgal ederek 1913'te kaybettiği Makedonya topraklarını geri aldı. Bu ittifak dört yıl sonra Bulgaristan'ın yenilgi tarafında savaşı bitirmesiyle sonuçlanacaktı.",
-  kaynak:"bulunamadı — TDV `bulgaristan` maddesi savaşa giriş tarihini ayrıntılı vermiyor; dayanak: akademik (Crampton, A Concise History of Bulgaria, 2005)." },
+  kaynak:"Treccani Enciclopedia Italiana «Guerra mondiale», https://www.treccani.it/enciclopedia/guerra-mondiale_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 14 Ekim 1915 (Bulgaristan-Sırbistan savaş ilanı/müdahale)" },
 
 { taraflar: ["bulgaristan-kralligi"], kimlik:"m-017340","toprak":false,  t:"1918-09-29", b:"Selanik Mütarekesi — Bulgaristan savaştan çekildi", tur:"antlasma",
   onem:5, dunya:4, kapsam:"dis", etiket:["antlasma","askeri","konu-askeri","konu-diplomasi"],
@@ -670,17 +670,17 @@ window.KRONOLOJI_BALKAN = [
 { kimlik:"m-009002","toprak":false,  odak_yer:["Visoko"], taraflar:["bosna-kralligi"], t:"1395-09-08", b:"Kraliçe Jelena'nın seçilmesi — Bosna'nın tek kadın hükümdarı", tur:"hukumdar",
   onem:3, dunya:1, kapsam:"ic", etiket:["hukumdar","idari","konu-idari","konu-hanedan"], yer_id:"", odak_kimlik:["bosna-kralligi"], kapsam_genis:true,
   d:"Kral Stjepan Dabiša'nın ölümü üzerine, Đakovo Antlaşması'nın öngördüğü Macar verasetini tanımayan soylular meclisi (stanak) dul kraliçe Jelena'yı tahta çıkardı — Bosna tarihinin bilinen tek kadın devlet başkanı. Gerçek iktidar yine büyük dük Hrvoje Vukčić Hrvatinić gibi derebeylerin elindeydi; Jelena 1398'de tahttan çekilmek zorunda kaldı.",
-  kaynak:"bulunamadı — TDV'de yok; standart akademik kaynak (Fine, The Late Medieval Balkans) — DÜŞÜK-ORTA güven." },
+  kaynak:"Hrvatska enciklopedija «Jelena Gruba», https://www.enciklopedija.hr/clanak/jelena-gruba (19.12.2026 okundu). Kaynağın verdiği: 1395 (Dabiša öldü, Jelena Gruba tahta çıktı; gün yok); 1398 Ostoja kral oldu [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-009064","toprak":false,  odak_yer:["Visoko"], taraflar:["bosna-kralligi"], t:"1400-01-01", b:"Stećci mezar taşları geleneğinin altın çağı", tur:"kultur",
   onem:2, dunya:1, kapsam:"ic", etiket:["kultur","konu-kultur"], yer_id:"", odak_kimlik:["bosna-kralligi"], kapsam_genis:true,
   d:"Bosna Krallığı'nın soylu aileleri, statülerini ve aile hafızalarını taşa kazınmış anıtsal mezar taşlarıyla (stećci) ölümsüzleştirdi; bu gelenek Kotromanić hanedanı döneminde üretim ve sanatsal nitelik bakımından zirveye ulaştı.",
-  kaynak:"bulunamadı — TDV'de müstakil madde yok; kurumsal/akademik kaynak: UNESCO Dünya Mirası Merkezi (whc.unesco.org/en/list/1504/, 2016 Dünya Mirası kaydı) — tarih kesin gün taşımaz, sembolik olarak 1400 kullanıldı." },
+  kaynak:"Hrvatska enciklopedija «Stećci», https://www.enciklopedija.hr/clanak/stecci (19.12.2026 okundu). Kaynağın verdiği: 12.-16. yy. (stećci); «1400 zirve» ifadesi kaynakta yok, 14. yy. ortasından sandık/sljemenjak biçimleri [olay teyitli; tarih teyitsiz]" },
 
 { kimlik:"m-009151","toprak":false,  odak_yer:["Yayça (Jajce)","Visoko"], taraflar:["bosna-kralligi"], t:"1404-01-01", b:"Büyük Dük Hrvoje Vukčić Hrvatinić'in yükselişi — derebeylerin krallar üzerindeki gücü", tur:"idari",
   onem:3, dunya:1, kapsam:"ic", etiket:["idari","sosyal","konu-idari","konu-sosyal"], yer_id:"", odak_kimlik:["bosna-kralligi"], kapsam_genis:true,
   d:"Kral Ostoja'yı tahttan indirip yerine genç Tvrtko II'yi geçiren büyük dük Hrvoje Vukčić Hrvatinić, bu dönemde krallık içindeki en güçlü aktör hâline geldi — merkezî krallığın soylu sınıfının (vlastelin) elinde neredeyse bir kukla olduğu bir yapıyı somutlaştırdı.",
-  kaynak:"bulunamadı — TDV'de yok; standart akademik kaynak (Fine, The Late Medieval Balkans) — DÜŞÜK-ORTA güven." },
+  kaynak:"Hrvatska enciklopedija «Stjepan Ostoja», https://www.enciklopedija.hr/clanak/stjepan-ostoja (19.12.2026 okundu). Kaynağın verdiği: 1404 (Hrvoje önderliğindeki soylular Ostoja'yı indirip Tvrtko II'yi seçti) [yalnız yıl teyitli; gün teyitsiz]" },
 
 { taraflar: ["bosna-kralligi", "osmanli"], kimlik:"m-009282","toprak":true,  t:"1414-01-01", b:"Osmanlı'ya ilk haraç kabulü", tur:"antlasma",
   onem:4, dunya:2, kapsam:"dis", etiket:["diplomasi","askeri","konu-askeri","konu-diplomasi"], yer_id:"", kapsam_genis:true,
@@ -700,7 +700,7 @@ window.KRONOLOJI_BALKAN = [
 { kimlik:"m-009466","toprak":false,  odak_yer:["İzvornik (Zvornik)","Vişegrad","Foça (Foča)"], taraflar:["bosna-kralligi"], t:"1430-01-01", b:"Ortodoks Sırp göçünün hızlanması — üç dinli bir krallık", tur:"sosyal",
   onem:2, dunya:1, kapsam:"ic", etiket:["sosyal","din","konu-din","konu-sosyal","konu-demografi"], yer_id:"", odak_kimlik:["bosna-kralligi"], kapsam_genis:true,
   d:"1430'lardan itibaren Ortodoks Sırp nüfusu, özellikle doğu ve güneydoğu Bosna'ya belirgin biçimde göç etti; bu, krallığı Katolik hanedan-soylu sınıfı, heretik sayılan yerli Bosna Kilisesi ve artan Ortodoks nüfusun bir arada yaşadığı üç dinli bir toplum hâline getirdi.",
-  kaynak:"bulunamadı — TDV'de yok; standart akademik kaynak (Noel Malcolm, A Concise History of Bosnia, Cambridge University Press)." },
+  kaynak:"bulunamadı — TDV'de yok; standart akademik kaynak (Noel Malcolm, A Concise History of Bosnia, Cambridge University Press).; 19.12.2026: EB1911, Treccani ve Hrvatska enciklopedija'da arandı, bulunamadı" },
 
 { kimlik:"m-009516","toprak":true,  odak_yer:["Mostar","Foça (Foča)"], taraflar:["bosna-kralligi"], t:"1435-01-01", b:"Stjepan Vukčić Kosača'nın fiilî özerkliği — krallığın parçalanması hızlanıyor", tur:"bolunme",
   onem:4, dunya:2, kapsam:"ic", etiket:["idari","toprak-kayip","konu-askeri","konu-siyasi","konu-idari"], yer_id:"", odak_kimlik:["bosna-kralligi"], kapsam_genis:true,
@@ -827,10 +827,10 @@ window.KRONOLOJI_BALKAN = [
   d:"Kral Otto'nun adına 'Othonian Üniversitesi' olarak kurulan okul, hem yeni Yunan devletinin hem de bütün Balkanlar ve Doğu Akdeniz bölgesinin ilk üniversitesiydi. 1932'de ilk valiye (Kapodistrias) atfen bugünkü adını aldı.",
   kaynak:"Douglas Dakin, The Unification of Greece 1770-1923 (1972), archive.org/details/unificationofgre0000unse (tam metin okundu) — okunan: 1836-12-31 kararname; Mayıs 1837 açılış [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
-{ kimlik:"m-015366","toprak":false,  taraflar:["yunanistan"], t:"1843-09-03", b:"Anayasa ayaklanması", tur:"idari",
+{ kimlik:"m-015366","toprak":false,  taraflar:["yunanistan"], t:"1843-09-15", b:"Anayasa ayaklanması", tur:"idari",
   onem:4, dunya:2, kapsam:"ic", etiket:["idari","reform","konu-idari","konu-isyan","konu-islahat"], yer_id:"Atina",
   d:"Bağımsızlık Savaşı gazilerinin önderliğindeki Atina garnizonu, halkın geniş desteğiyle Kral Otto'nun mutlakiyetçi yönetimine ve Bavyeralı memurların devleti domine etmesine karşı ayaklandı. Neredeyse kansız geçen bu darbe, Otto'yu bir anayasa vermeye zorladı.",
-  kaynak:"bulunamadı — TDV `yunanistan` 1843 hareketini doğrudan anmıyor; dayanak: standart akademik kaynak (Britannica, 'Revolution of 1843')." },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Greece», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Greece (19.12.2026 okundu). Kaynağın verdiği: 15 Eylül 1843 (Gregoryen; EB Greece); madde 3 Eylül = 15 Eylül'ün Jülyen karşılığı [atlas günü 1843-09-03 idi, kaynağa göre 1843-09-15 yapıldı]" },
 
 { kimlik:"m-015375","toprak":false,  taraflar:["yunanistan"], t:"1844-03-30", b:"1844 Anayasası'nın kabulü", tur:"idari",
   onem:4, dunya:2, kapsam:"ic", etiket:["idari","reform","konu-idari","konu-islahat"], yer_id:"Atina",
@@ -860,7 +860,7 @@ window.KRONOLOJI_BALKAN = [
 { kimlik:"m-015808","toprak":true,  odak_yer:["Atina"], taraflar:["yunanistan"], t:"1864-06-02", ic_not_t:"eski gün 1864-05-21 = Jülyen → Gregoryen 2 Haziran (Archontology; History Today) (kron-balkan, 28 Eki 2026)", b:"İyon adalarının Yunanistan'a katılması", tur:"savas",
   onem:4, dunya:2, kapsam:"ic", etiket:["toprak-kazanc","diplomasi","konu-askeri","konu-diplomasi"], yer_id:"",
   d:"İngiltere'nin 1815'ten beri koruyuculuğunda tuttuğu İyon Adaları (Korfu, Kefalonya, Zanta vd.), Kral Georgios'un tahta çıkışına 'düğün hediyesi' olarak Yunanistan'a devredildi.",
-  kaynak:"bulunamadı — TDV `yunanistan` maddesinde İyon adalarının katılımı ayrı bir olay olarak anılmıyor; dayanak: standart akademik kaynak (Treaty of London 1864, antlaşma 29 Mart 1864, yürürlük 21 Mayıs 1864)." },
+  kaynak:"bulunamadı — TDV `yunanistan` maddesinde İyon adalarının katılımı ayrı bir olay olarak anılmıyor; dayanak: standart akademik kaynak (Treaty of London 1864, antlaşma 29 Mart 1864, yürürlük 21 Mayıs 1864).; 19.12.2026: EB1911, Treccani ve Hrvatska enciklopedija'da arandı, bulunamadı" },
 
 { kimlik:"m-014924","toprak":false,  odak_yer:["Atina"], taraflar:["yunanistan"], t:"1823-01-01", b:"Solomos'un 'Özgürlüğe İlahi' şiirini yazması", tur:"kultur",
   onem:3, dunya:2, kapsam:"ic", etiket:["kultur","edebiyat","konu-kultur"], yer_id:"",
@@ -870,7 +870,7 @@ window.KRONOLOJI_BALKAN = [
 { kimlik:"m-015826","toprak":false,  odak_yer:["Atina"], taraflar:["yunanistan"], t:"1865-01-01", b:"'Özgürlüğe İlahi'nin millî marş olarak kabulü", tur:"kultur",
   onem:2, dunya:1, kapsam:"ic", etiket:["kultur","konu-kultur"], yer_id:"",
   d:"Solomos'un 1823'te yazdığı şiirin ilk kıtaları, Nikolaos Mantzaros'un bestesiyle Yunanistan'ın resmî millî marşı olarak kabul edildi.",
-  kaynak:"bulunamadı — TDV bu konuyu anmıyor; dayanak: standart akademik kaynak (Britannica, 'Hymn to Liberty')." },
+  kaynak:"bulunamadı — TDV bu konuyu anmıyor; dayanak: standart akademik kaynak (Britannica, 'Hymn to Liberty').; 19.12.2026: EB1911, Treccani ve Hrvatska enciklopedija'da arandı, bulunamadı" },
 
 { kimlik:"m-016225","toprak":true,  odak_yer:["Yenişehir (Larissa)","Arta","Golos (Volos)"], taraflar:["yunanistan"], t:"1881-05-24", b:"Tesalya'nın Yunanistan'a devri", tur:"antlasma",
   onem:4, dunya:2, kapsam:"dis", etiket:["toprak-kazanc","antlasma","konu-askeri","konu-diplomasi"], yer_id:"", odak_kimlik:["yunanistan"], kapsam_genis:true,
@@ -890,7 +890,7 @@ window.KRONOLOJI_BALKAN = [
 { kimlik:"m-016515","toprak":false,  taraflar:["yunanistan"], t:"1896-04-06", b:"İlk modern Olimpiyat Oyunları'nın Atina'da açılması", tur:"kultur",
   onem:5, dunya:4, ic_not_dunya:"KRON-DUNYA-BOLGE-1109: 5→4 — spor — önemli ama çağ açan 5 değil", kapsam:"ic", etiket:["kultur","spor","konu-kultur","konu-spor"], yer_id:"Atina",
   d:"Panathinaiko Stadyumu'nda Kral I. Georgios'un açılışını yaptığı oyunlar, antik Yunan mirasını modern ulus kimliğiyle birleştiren en görünür uluslararası vitrin oldu ve kalıcı bir dünya kurumunun (modern Olimpiyatlar) başlangıcı sayılır.",
-  kaynak:"bulunamadı — TDV `yunanistan` bu olayı anmıyor; dayanak: standart akademik/resmî kaynak (Uluslararası Olimpiyat Komitesi resmî sitesi olympics.com, Britannica)." },
+  kaynak:"bulunamadı — TDV `yunanistan` bu olayı anmıyor; dayanak: standart akademik/resmî kaynak (Uluslararası Olimpiyat Komitesi resmî sitesi olympics.com, Britannica).; 19.12.2026: EB1911, Treccani ve Hrvatska enciklopedija'da arandı, bulunamadı" },
 
 { kimlik:"m-016540","toprak":true,  odak_yer:["Yenişehir (Larissa)","Atina","Hanya"], taraflar:["yunanistan"], t:"1897-04-17", b:"1897 Osmanlı-Yunan Savaşı'nın başlaması", tur:"savas",
   onem:5, dunya:3, kapsam:"dis", etiket:["askeri","savas","konu-askeri"], yer_id:"", odak_kimlik:["yunanistan"], kapsam_genis:true,

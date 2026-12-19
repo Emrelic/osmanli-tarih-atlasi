@@ -89,7 +89,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-007639","toprak":false,  odak_yer:["Roma","Ravenna"], devlet:"papalik", t:"1281-01-01", b:"Papalık — XIII. yüzyıl sonunda Orta İtalya'daki durum", ic_not_b:"eski b: Papalık — atlas açılışında Orta İtalya'daki durum", tur:"kurulus", onem:3, dunya:2, kapsam:"ic", yer_id:"", kapsam_genis:true,
   etiket:["papalik","kurulus","konu-siyasi"],
   d:"Atlas penceresi açıldığında Papalık Devleti, Ravenna'dan Roma çevresine uzanan bir toprak şeridine sahip dünyevi bir hükümdarlıktır (756'da Frank kralı Pepin'in bağışıyla doğmuştu). Ama papaların çoğu bu dönemde Roma soylularının çekişmeleriyle boğuşur ve sık sık Orvieto, Viterbo ya da Perugia'da ikamet eder — kurumun kendi başkentinde güvende olmadığı bir çağdır.",
-  kaynak:"bulunamadı — standart akademik konsensüs (13. yy sonu papalığının Roma-dışı ikametleri); birincil metin OKUNMADI" },
+  kaynak:"Treccani Enciclopedia dei Papi «Martino IV», https://www.treccani.it/enciclopedia/martino-iv_(Enciclopedia-dei-Papi)/ (19.12.2026 okundu). Kaynağın verdiği: 1281 (Martin IV Orvieto'da kutsandı, 23 Mart 1281; hiç Roma'ya yerleşmedi; papalar Orvieto/Perugia/Viterbo'yu tercih etti) [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-007803","toprak":false,  devlet:"papalik", t:"1294-12-13", b:"Celestine V'in istifası — tarihte ilk gönüllü papalık istifası", tur:"olum", onem:4, dunya:2, kapsam:"ic", yer_id:"",
   etiket:["papalik","kriz","konu-siyasi","konu-kisiler"],
@@ -293,7 +293,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-010410","toprak":true,  devlet:"napoli", t:"1504-01-01", b:"Napoli'nin İspanyol vicekrallığına dönüşmesi", tur:"idari", onem:4, dunya:3, kapsam:"ic", yer_id:"Napoli",
   etiket:["napoli","idari","konu-idari"],
   d:"Aragon Kralı II. Ferdinand, Napoli'yi doğrudan İspanyol tacına bağlı bir vicekrallık statüsüne aldı; kendi kralı olan bağımsız Napoli dönemi burada sona erdi ve iki asır sürecek İspanyol valilikleri dönemi başladı.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI, standart akademik konsensüs" },
+  kaynak:"Treccani Enciclopedia Italiana «Napoli», https://www.treccani.it/enciclopedia/napoli_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 14 Mayıs 1503 (Gonzalo de Córdoba Napoli'yi tuttu, şehir İspanyol eyaleti oldu); madde 1504 [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
 
 { kimlik:"m-012483","toprak":false,  devlet:"napoli", t:"1647-07-07", b:"Masaniello İsyanı — Napoli'de halk ayaklanması", tur:"isyan", onem:4, dunya:2, kapsam:"ic", yer_id:"Napoli",
   etiket:["napoli","isyan","sosyal","konu-isyan","konu-sosyal"],
@@ -432,7 +432,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-008788","toprak":false,  devlet:"cenova", t:"1381-08-08", b:"Torino Barışı — Chioggia Savaşı'nın sona ermesi", tur:"antlasma", onem:4, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["ceneviz","antlasma","konu-diplomasi"],
   d:"Savoya Kontu'nun arabuluculuğuyla imzalanan barış, Cenova'nın lagüne girmesine rağmen savaşı kesin bir zaferle bitiremediğini tescil etti; iki cumhuriyet arasındaki üstünlük mücadelesi bundan sonra giderek Venedik lehine dönecekti.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı", yer_id:"Torino" },
+  kaynak:"Treccani Enciclopedia Italiana «Chioggia», https://www.treccani.it/enciclopedia/chioggia_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1381 (Torino antlaşması ile sona erdi; gün verilmiyor) [yalnız yıl teyitli; gün teyitsiz]", yer_id:"Torino" },
 
 { kimlik:"m-009727","toprak":true,  devlet:"cenova", t:"1453-06-01", gun:"Haziran 1453 başı (857 Cemaziyelevvel sonu); gün TDV ifadesi", b:"İstanbul'un fethi — Galata'nın (Pera) Osmanlı'ya bağlanması", tur:"toprak-kayip", onem:5, dunya:5, kapsam:"dis", yer_id:"",
   ic_not_gun:"HAKEM (LAB 15.12.2026, Ç-LAB-1215-5 kapandı): 29 Mayıs fetih günüdür, Galata'nın bağlanma günü değil. TDV GALATA (İ. Ortaylı, c.13 s.303-307) ahidnâme '857 Cemâziyelevveli sonlarında (1453 Haziran başları)'; Cemâziyelevvel 857 = 12 Mayıs–10 Haziran 1453 (tablo) ∩ Haziran → 1453-06-01; İnalcık, Ottoman Galata 1453-1553 (2010) özeti 'ahd-name of June 1, 1453'. Karar 1453-06-01; t taşıma (çeviri anahtarı + kırılma ±30 gün) yazıcı işi, borç.",
@@ -532,7 +532,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-010269","toprak":false,  devlet:"milano-dukaligi", t:"1495-04-02", b:"Leonardo da Vinci'nin 'Son Akşam Yemeği'ne başlaması", tur:"kultur", onem:4, dunya:3, kapsam:"ic", yer_id:"Milano",
   etiket:["milano","kultur","kultur","konu-kultur"],
   d:"Ludovico Sforza'nın himayesinde Milano'da çalışan Leonardo, Santa Maria delle Grazie manastırının yemekhane duvarına \"Son Akşam Yemeği\" freskini yapmaya başladı; üç yıl sürecek eser, Batı resim sanatının en çok incelenen ve kopyalanan yapıtlarından biri olacaktı.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI, standart akademik konsensüs (çalışmanın 1495-1498 arasında yapıldığı yaygın kabul)" },
+  kaynak:"Treccani Dizionario Biografico «Leonardo da Vinci», https://www.treccani.it/enciclopedia/leonardo-da-vinci_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: yaklaşık 1494-1498 (DBI: Cenacolo yürütme süresi «circa 1494-98»; 9 Şubat 1498'de bitmiş ilan edildi) [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
 
 { kimlik:"m-010322","toprak":true,  devlet:"milano-dukaligi", t:"1499-10-06", b:"Fransız Kralı XII. Louis'nin Milano'yu işgal etmesi", tur:"isgal", onem:4, dunya:4, kapsam:"dis", yer_id:"Milano",
   etiket:["milano","isgal","askeri","konu-askeri"],
@@ -542,7 +542,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-010526","toprak":true,  devlet:"milano-dukaligi", t:"1512-06-01", b:"Massimiliano Sforza'nın dükalığa dönüşü", tur:"hukumdar", onem:3, dunya:2, kapsam:"dis", yer_id:"Milano",
   etiket:["milano","hanedan","konu-hanedan"],
   d:"İsviçre ve Kutsal İttifak kuvvetleri Fransızları geçici olarak Milano'dan çıkarınca, Ludovico'nun oğlu Massimiliano Sforza dük ilan edildi; ama bu geri dönüş kısa ömürlü olacak, üç yıl sonra Marignano'da Fransızlar şehri yeniden alacaktı.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı" },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Milan», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Milan (19.12.2026 okundu). Kaynağın verdiği: Ravenna Savaşı'ndan (1512) sonra Massimiliano yeniden tahta; 1515'e dek İsviçre desteğiyle tuttu; gün yok [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-010585","toprak":true,  devlet:"milano-dukaligi", t:"1515-09-13", b:"Marignano Savaşı — Fransa'nın Milano'yu geri alması", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["milano","askeri","toprak-kayip","konu-askeri"],
@@ -552,7 +552,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-010742","toprak":true,  devlet:"milano-dukaligi", t:"1521-11-19", b:"İmparator-Papa ittifakının Fransızları Milano'dan çıkarması", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"Milano",
   etiket:["milano","askeri","konu-askeri"],
   d:"V. Karl ve Papa X. Leo'nun kurduğu ittifak, Milano'yu Fransızlardan geri alıp Francesco II Sforza'yı yeniden dük ilan etti; ama dükalık artık fiilen İmparator'un vesayeti altında bir taşra yönetimine dönüşmüştü.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı" },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Milan», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Milan (19.12.2026 okundu). Kaynağın verdiği: 1522 (EB Milan: «In 1522 the imperialists entered Milan and proclaimed Francesco Sforza»); madde 1521-11-19 [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
 
 { kimlik:"m-010797","toprak":false,  devlet:"milano-dukaligi", t:"1525-02-24", b:"Pavia Savaşı — Fransa Kralı'nın esir düşmesi", tur:"savas", onem:5, dunya:5, kapsam:"dis", yer_id:"",
   etiket:["milano","askeri","toprak-kayip","konu-askeri"],
@@ -711,7 +711,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-010996","toprak":true,  devlet:"toskana", t:"1537-01-06", b:"Cosimo I'in dük olması", tur:"hukumdar", onem:4, dunya:2, kapsam:"ic", yer_id:"Floransa",
   etiket:["floransa","hanedan","konu-hanedan"],
   d:"Alessandro'nun bir akrabası tarafından suikastle öldürülmesinin ardından on yedi yaşındaki Cosimo dük ilan edildi; kısa sürede rakip cumhuriyetçileri Montemurlo'da yenip iktidarını pekiştirdi ve Toskana'yı otuz yedi yıl boyunca merkezî bir bürokratik devlete dönüştürecekti.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI, standart akademik konsensüs" },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Italy», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Italy (19.12.2026 okundu). Kaynağın verdiği: 1537 (Alessandro'nun öldürülmesi üzerine Cosimo dük yapıldı; gün yok) [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-011509", devlet:"toskana", t:"1569-08-27", b:"Toskana Büyük Dükalığı unvanının kabulü", tur:"kurulus", onem:5, dunya:3, kapsam:"ic", yer_id:"Floransa",
   etiket:["floransa","toskana","hanedan","konu-siyasi","konu-hanedan"],
@@ -741,7 +741,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-014749","toprak":true,  devlet:"toskana", t:"1814-09-01", b:"Habsburg-Lorraine restorasyonu", tur:"kurulus", onem:3, dunya:1, kapsam:"dis", yer_id:"Floransa",
   etiket:["floransa","toskana","diplomasi","konu-siyasi","konu-diplomasi"],
   d:"Napolyon'un düşüşüyle Viyana Kongresi, Toskana Büyük Dükalığı'nı Habsburg-Lorraine hanedanına iade etti; büyük dükalık, İtalyan yarımadasının en istikrarlı ve göreceli olarak reformcu yönetimlerinden biri olarak bir kez daha kırk beş yıl sürecekti.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı" },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Italy», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Italy (19.12.2026 okundu). Kaynağın verdiği: 1814-15 Paris/Viyana düzenlemesi (Paris Antlaşması 12 Haziran 1814, Viyana Nihai Senedi 9 Haziran 1815); gün yok [olay teyitli; tarih teyitsiz]" },
 
 { kimlik:"m-015660","toprak":true,  devlet:"toskana", t:"1859-04-27", b:"Büyük Dük II. Leopold'un devrilmesi", tur:"isyan", onem:5, dunya:3, kapsam:"ic", yer_id:"Floransa",
   etiket:["floransa","toskana","milliyetcilik","konu-siyasi","konu-isyan"],
@@ -829,7 +829,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-014735","toprak":true,  devlet:"sardinya-piyemonte", t:"1814-05-20", b:"Viyana sonrası restorasyon — Cenova'nın eklenmesi", tur:"kurulus", onem:4, dunya:2, kapsam:"dis", yer_id:"Torino",
   etiket:["piyemonte","diplomasi","konu-siyasi","konu-diplomasi"],
   d:"Napolyon'un düşüşüyle Savoya hanedanı Torino'ya döndü; Viyana Kongresi krallığı yalnız eski sınırlarına iade etmekle kalmayıp eski Ceneviz Cumhuriyeti topraklarını da katarak genişletti — krallık böylece Kuzeybatı İtalya'nın en güçlü devleti hâline geldi.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı" },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Italy», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Italy (19.12.2026 okundu). Kaynağın verdiği: 9 Haziran 1815 (Viyana Nihai Senedi; Cenova'nın Sardunya Krallığı'na eklenmesi); Paris Antlaşması 12 Haziran 1814; madde 1814-05-20 [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
 
 { kimlik:"m-014880","toprak":false,  devlet:"sardinya-piyemonte", t:"1821-03-10", b:"Piyemonte İsyanı — anayasa talebi", tur:"isyan", onem:4, dunya:2, kapsam:"ic", yer_id:"Torino",
   etiket:["piyemonte","isyan","anayasa","konu-isyan","konu-islahat","konu-hukuk"],
@@ -894,7 +894,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-015718","toprak":true,  devlet:"sardinya-piyemonte", t:"1860-11-04", b:"Orta İtalya plebisitlerinin sonuçlanması", tur:"birlesme", onem:4, dunya:4, kapsam:"ic", yer_id:"Torino",
   etiket:["piyemonte","milliyetcilik","anayasa","konu-siyasi","konu-islahat","konu-hukuk"],
   d:"Toskana, Parma, Modena ve Papalık'ın kuzey eyaletleri (Romagna, Marche, Umbria) halkoylamalarıyla art arda Piyemonte'ye katıldı; birleşme, Garibaldi'nin güneydeki askerî fetihleriyle eşzamanlı olarak kuzeyde diplomatik-anayasal yoldan tamamlanıyordu.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı" },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Victor Emmanuel II.», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Victor_Emmanuel_II. (19.12.2026 okundu). Kaynağın verdiği: 1859-60 (Toskana, dükalıklar ve Romagna Piyemonte'ye katıldı); 4 Kasım günü doğrulanmadı [olay teyitli; tarih teyitsiz]" },
 
 { kimlik:"m-015733","toprak":true,  devletler:["sardinya-piyemonte","italya"], t:"1861-03-17", b:"İtalya Krallığı'nın ilanı", tur:"kurulus", onem:5, dunya:5, kapsam:"ic", yer_id:"Torino",
   etiket:["italya-birlik","milliyetcilik","kurulus","konu-siyasi"],
@@ -929,7 +929,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-015990","toprak":false,  devlet:"italya", t:"1871-07-02", b:"Roma'nın resmen başkent olması", tur:"idari", onem:4, dunya:3, kapsam:"ic", yer_id:"Roma",
   etiket:["italya-birlik","idari","konu-idari"],
   d:"Roma'nın önceki yıl alınmasının ardından kral II. Vittorio Emanuele şehre resmî girişini yaptı ve başkent Floransa'dan Roma'ya taşındı; İtalya Krallığı'nın toprak ve idari birleşmesi böylece fiilen tamamlandı.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı" },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Victor Emmanuel II.», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Victor_Emmanuel_II. (19.12.2026 okundu). Kaynağın verdiği: 2 Temmuz 1871 (EB Victor Emmanuel II); aynı ansiklopedinin «Italy» maddesi Temmuz 1872 yazıyor (iç tutarsızlık)" },
 
 { kimlik:"m-016249","toprak":false,  devlet:"italya", t:"1882-05-20", b:"Üçlü İttifak'ın imzalanması", tur:"ittifak", onem:5, dunya:5, kapsam:"dis", yer_id:"",
   etiket:["italya-birlik","ittifak","diplomasi","konu-diplomasi"],
@@ -959,7 +959,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-016805","toprak":true,  devlet:"italya", t:"1911-10-05", b:"Trablus'un işgali", tur:"isgal", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["italya-birlik","askeri","kolonyalizm","konu-askeri","konu-siyasi"],
   d:"İtalyan donanmasının bombardımanının ardından deniz piyadeleri Trablus şehrine çıkarma yaptı; kısa sürede kıyı şeridi ele geçirilse de iç bölgelerdeki (Osmanlı destekli, Mustafa Kemal'in de gönüllü katıldığı) direniş yıllarca sürecekti.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı", yer_id:"Trablus" },
+  kaynak:"Treccani Enciclopedia Italiana «Tripoli», https://www.treccani.it/enciclopedia/tripoli_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 5 Ekim 1911 (Trablus şehri İtalyanlarca işgal edildi)", yer_id:"Trablus" },
 
 { kimlik:"m-016833","toprak":true,  devlet:"italya", t:"1912-05-04", b:"Rodos ve Oniki Ada'nın işgali", tur:"isgal", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["italya-birlik","askeri","kolonyalizm","konu-askeri","konu-siyasi"],
@@ -974,7 +974,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-016963","toprak":false,  devlet:"italya", t:"1914-08-03", b:"Tarafsızlık ilanı", tur:"diplomasi", onem:4, dunya:3, kapsam:"dis", yer_id:"Roma",
   etiket:["italya-birlik","diplomasi","konu-diplomasi"],
   d:"I. Dünya Savaşı patlak verince İtalya, Üçlü İttifak'ın yalnız savunma savaşlarında geçerli olduğunu ileri sürerek (Avusturya-Macaristan'ın Sırbistan'a saldırısı saldırgan bir hareketti) tarafsızlığını ilan etti; hükümet aslında hangi tarafa katılırsa daha çok toprak kazanacağını hesaplayan gizli pazarlıklara girmişti.",
-  kaynak:"bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; ikincil doğrulama yapılmadı" },
+  kaynak:"Treccani Dizionario Biografico «Antonio Salandra», https://www.treccani.it/enciclopedia/antonio-salandra_(Dizionario-Biografico)/ · Treccani Enciclopedia Italiana «Guerra mondiale», https://www.treccani.it/enciclopedia/guerra-mondiale_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 3 Ağustos 1914 (DBI Salandra); EI «Guerra mondiale» 2 Ağustos 1914 yazıyor" },
 
 { kimlik:"m-017055", devlet:"italya", t:"1915-04-26", b:"Londra Gizli Antlaşması", tur:"antlasma", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["italya-birlik","antlasma","diplomasi","konu-diplomasi"],
@@ -1038,7 +1038,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-011724","toprak":false,  devlet:"papalik", t:"1582-10-04", b:"Gregoryen takviminin ilanı", tur:"bilim", onem:5, dunya:5, kapsam:"dis", yer_id:"Roma",
   etiket:["papalik","bilim","reform","konu-bilim","konu-islahat"],
   d:"Papa XIII. Gregory, Jülyen takviminin astronomik yılla biriken sapmasını düzeltmek için hazırlanan yeni takvimi bir fermanla yürürlüğe koydu; 4 Ekim'i izleyen gün doğrudan 15 Ekim ilan edildi. Katolik Avrupa'nın çoğu birkaç yıl içinde, Protestan ve Ortodoks dünyası ise yüzyıllar sonra benimseyecekti — bugün dünyanın neredeyse tamamının kullandığı sivil takvimin kaynağı, papalığın bilimsel-idarî otoritesinin en kalıcı mirasıdır.",
-  kaynak:"bulunamadı — gün YAYGIN KABUL, standart akademik konsensüs; ikincil doğrulama yapılmadı" },
+  kaynak:"Treccani Enciclopedia Italiana «Calendario», https://www.treccani.it/enciclopedia/calendario_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 4 Ekim 1582'den 15 Ekim'e geçiş (Gregorius XIII)" },
 
 { kimlik:"m-011176","toprak":false,  devlet:"toskana", t:"1550-01-01", b:"Vasari'nin 'Sanatçıların Hayatları'nı yayımlaması", tur:"kultur", onem:4, dunya:3, kapsam:"ic", yer_id:"Floransa",
   etiket:["floransa","kultur","kultur","konu-kultur"],
@@ -1060,10 +1060,10 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"Dünya tarihini değiştirecek 1492 seferinin kaptanı, bir Cenevizli dokumacı ailesinin oğlu olarak dünyaya geldi (kesin doğum günü belgelenmemiştir, yıl tarihçilerce yaygın kabul görür). Kolomb'un Cenova'da denizcilik ve haritacılık öğrenmesi, cumhuriyetin uzun deniz ticareti geleneğinin dolaylı ama en kalıcı mirası sayılır — kendisi İspanya adına sefer yapacak, doğduğu cumhuriyetin bu keşiften doğrudan payı olmayacaktı.",
   kaynak:"Fuson, The Log of Christopher Columbus (1987/1992): 'born circa 1451, by his own testimony in Genoa'; The Truth about Columbus (1957) doğum yılı 'uncertain'; Guinness Book of Records 1492: 'probably in 1451 or early in 1452' (archive.org tam metin arama alıntısı; kitap gövdesi açılamadı)" },
 
-{ kimlik:"m-013500","toprak":false,  devlet:"napoli", t:"1737-05-04", b:"San Carlo Operası'nın açılışı", tur:"kultur", onem:3, dunya:2, kapsam:"ic", yer_id:"Napoli",
+{ kimlik:"m-013500","toprak":false,  devlet:"napoli", t:"1737-11-04", b:"San Carlo Operası'nın açılışı", tur:"kultur", onem:3, dunya:2, kapsam:"ic", yer_id:"Napoli",
   etiket:["napoli","kultur","kultur","konu-sanat","konu-kultur"],
   d:"Bourbon Kralı Carlos'un emriyle inşa edilen Teatro di San Carlo, dönemin Avrupa'sının en büyük opera binası olarak açıldı; Napoli bu tarihten itibaren, kendi bestecileriyle (Neapolitan opera okulu — Alessandro Scarlatti, Pergolesi, Cimarosa) 18. yüzyıl Avrupa müziğinin en etkili merkezlerinden birine dönüştü.",
-  kaynak:"bulunamadı — gün YAYGIN KABUL, standart akademik konsensüs; ikincil doğrulama yapılmadı" },
+  kaynak:"Treccani Enciclopedia Italiana «Napoli», https://www.treccani.it/enciclopedia/napoli_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 4 Kasım 1737 (EI Napoli: açılış 4 Kasım 1737); madde 4 Mayıs [atlas günü 1737-05-04 idi, kaynağa göre 1737-11-04 yapıldı]" },
 
 { kimlik:"m-013616","toprak":false,  devlet:"napoli", t:"1748-01-01", b:"Pompeii kazılarının başlaması", tur:"bilim", onem:4, dunya:4, kapsam:"ic", yer_id:"Napoli",
   etiket:["napoli","bilim","kultur","konu-bilim","konu-kultur"],
