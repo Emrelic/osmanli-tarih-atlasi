@@ -145,7 +145,7 @@ window.KRONOLOJI_PORTEKIZ = [
 { kimlik:"m-010274","toprak":false,  t:"1495-10-25", b:"I. Manuel tahta çıktı", tur:"hukumdar", onem:4, dunya:1, kapsam:"ic", yer_id:"Lizbon",
   etiket:["hanedan","konu-hanedan"],
   d:"II. João'nun vârissiz ölümüyle uzak akrabası Manuel tahta çıktı; otuz yıl sürecek saltanatı boyunca Vasco da Gama'nın Hindistan yolu, Kalikut'tan Malaka'ya bütün Hint Okyanusu imparatorluğunun kuruluşu ve Manuelino sanat üslubunun altın çağı yaşandı — tarihyazımında bu dönem 'I. Manuel'in Altın Çağı' olarak anılır.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI, yıl standart akademik kronolojiyle teyitli" },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Emanuel I.», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Emanuel_I. (19.12.2026 okundu). Kaynağın verdiği: 1495 (EB); 25 Ekim EB'de yok [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-010279","toprak":false,  t:"1496-12-05", b:"Yahudi ve Müslümanların sürgün fermanı", tur:"din", onem:4, dunya:2, kapsam:"ic", yer_id:"Lizbon",
   etiket:["din","sosyal","konu-din","konu-sosyal","konu-demografi"],
@@ -199,7 +199,7 @@ window.KRONOLOJI_PORTEKIZ = [
 { kimlik:"m-010480","toprak":false,  t:"1509-02-03", b:"Diu Deniz Savaşı — Hint Okyanusu'nda Portekiz üstünlüğü kesinleşti", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"Diu",
   etiket:["askeri","toprak-kazanc","ticaret","konu-askeri","konu-ekonomi"],
   d:"Vali Francisco de Almeida, oğlunun Chaul'daki ölümünün intikamını almak için Memlük-Gücerat-Kalikut birleşik donanmasını Diu açıklarında kesin bir yenilgiye uğrattı. Zafer, Kızıldeniz-Akdeniz baharat güzergâhının Memlük tekelini kalıcı olarak kırdı ve Portekiz'e bir asır sürecek Hint Okyanusu deniz üstünlüğünü kazandırdı.",
-  kaynak:"Cameron Winter (2024), 'Giving the Devil His Diu…', SAGE Journals (hakemli akademik makale) — `data/kronoloji_memluk.js:326` ile `t:` ve `dunya:` birebir hizalı. Dikkat: `data/kronoloji_hindistan.js:513` aynı olaya `dunya:3` vermiş, ÇELİŞKİ var" },
+  kaynak:"R. S. Whiteway, The Rise of Portuguese Power in India 1497-1550 (1899), https://archive.org/stream/riseofportuguese00whituoft/riseofportuguese00whituoft_djvu.txt (19.12.2026 okundu). Kaynağın verdiği: 3 Şubat 1509 [ansiklopedi düzeyi; güncel akademik kaynak aranmalı]" },
 
 { kimlik:"m-010502","toprak":true,  t:"1510-11-25", b:"Goa'nın fethi — Estado da Índia'nın başkenti", tur:"toprak-kazanc", onem:5, dunya:3, kapsam:"dis", yer_id:"Goa",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
@@ -215,7 +215,7 @@ window.KRONOLOJI_PORTEKIZ = [
 { kimlik:"m-010520","toprak":false,  odak_yer:["Lizbon"], t:"1512-01-01", b:"Ordenações Manuelinas — birleşik hukuk kodu yürürlüğe girdi", tur:"reform", onem:3, dunya:1, kapsam:"ic", yer_id:"", kapsam_genis:true,
   etiket:["reform","konu-islahat","konu-hukuk"],
   d:"I. Manuel, Portekiz'in dağınık örfî hukukunu ve kraliyet fermanlarını beş kitap hâlinde tek bir kodda topladı (Ordenações Manuelinas). Kod, matbaanın yaygınlaşmasından yararlanarak krallığın her yerinde aynı hukukun uygulanmasını sağlayan ilk basılı Portekiz hukuk derlemesiydi.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI, TDV bu taneciği kapsamıyor, dayanak: standart akademik kaynak" },
+  kaynak:"bulunamadı — gün DOĞRULANMADI, TDV bu taneciği kapsamıyor, dayanak: standart akademik kaynak; 19.12.2026: EB1911 ve açık erişimli temel kitaplarda arandı, bulunamadı" },
 
 { kimlik:"m-010550","toprak":false,  t:"1514-01-01", b:"Belém Kulesi'nin inşaatı başladı", tur:"kultur", onem:3, dunya:1, kapsam:"ic", yer_id:"Lizbon",
   etiket:["kultur","konu-kultur","konu-imar"],

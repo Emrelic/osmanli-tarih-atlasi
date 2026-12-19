@@ -458,7 +458,7 @@ window.KRONOLOJI_CIN = [
   onem:4, dunya:2, kapsam:"ic", etiket:["isyan","askeri","konu-askeri","konu-isyan"],
   yer_id:"Kunming",
   d:"Qing'e fetihte yardım eden üç Han Çinli senyör (Wu Sangui başta), Kangxi'nin senyörlükleri kaldırma kararına karşı ayaklandı. Sekiz yıl süren isyan Kunming merkezliydi ve bastırılması Qing'in güneyi tam denetime alışının kesin dönüm noktası oldu.",
-  kaynak:"bulunamadı — arandı, yok (\"toga-timur\" ve San Fan/Wu Sangui'ye özgü TDV maddesi bulunamadı); dayanak: The Cambridge History of China, cilt 9 (Cambridge UP)" },
+  kaynak:"bulunamadı — arandı, yok (\"toga-timur\" ve San Fan/Wu Sangui'ye özgü TDV maddesi bulunamadı); dayanak: The Cambridge History of China, cilt 9 (Cambridge UP); 19.12.2026: EB1911 ve açık erişimli temel kitaplarda arandı, bulunamadı" },
 
 { kimlik:"m-012826","toprak":true,  taraflar:["qing-hanedani"], t:"1683-08-01", b:"Qing, Tayvan'ı fethetti — Zheng hanedanı teslim oldu", tur:"toprak-kazanc",
   onem:4, dunya:2, kapsam:"dis", etiket:["askeri","toprak-kazanc","konu-askeri","konu-hanedan"],

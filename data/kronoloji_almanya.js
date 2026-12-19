@@ -149,7 +149,7 @@ window.KRONOLOJI_ALMANYA = [
 { kimlik:"m-010518","toprak":false,  t:"1512-01-01", devlet:"almanya", b:"Reichskreise sisteminin on çevreye genişletilmesi", tur:"idari", onem:2, dunya:1, kapsam:"ic", yer_id:"Trier",
   etiket:["idari","kutsal-roma","konu-idari"],
   d:"Köln Diyeti'nde imparatorluk çevreleri sayısı on ikiye (fiilen on aktif çevreye) çıkarıldı; Avusturya ve Bohemya toprakları ile seçici prensliklerin bazıları da sisteme dahil edildi. Bu genişleme, imparatorluğun idarî haritasını 1806'ya kadar geçerli kalacak şekilde sabitledi.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI, yıl 1512 standart akademik anlatının verdiği tarih" },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Austria-Hungary», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Austria-Hungary (19.12.2026 okundu). Kaynağın verdiği: 1512 (EB: imparatorluk çevreleri 1512'de kuruldu); 'on çevre/Köln Diyeti' ayrıntısı EB'de yok [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-010687","toprak":false,  t:"1519-06-28", devlet:"almanya", b:"Fugger ailesinin V. Karl'ın imparator seçimini finanse etmesi", tur:"ekonomi", onem:3, dunya:2, kapsam:"ic", yer_id:"Augsburg",
   etiket:["ekonomi","siyaset","kutsal-roma","konu-siyasi","konu-ekonomi"],
@@ -494,7 +494,7 @@ window.KRONOLOJI_ALMANYA = [
 { kimlik:"m-015618","toprak":false,  t:"1856-08-01", devlet:"prusya", b:"Neandertal insan fosilinin keşfi", tur:"bilim", onem:3, dunya:2, kapsam:"ic", yer_id:"",
   etiket:["bilim","brandenburg-prusya","konu-bilim","konu-kesif"],
   d:"Düsseldorf yakınındaki Neander Vadisi'nde bir kireç taşı ocağında bulunan iskelet parçaları, Homo neanderthalensis türünün bilim dünyasınca tanınan ilk örneğiydi. Keşif, insan evrimi tartışmasının Darwin'in \"Türlerin Kökeni\"nden üç yıl önce başlamasını sağladı.",
-  kaynak:"bulunamadı — keşif tarihi Ağustos 1856 standart bilim tarihi kabulüdür, gün DOĞRULANMADI. Düsseldorf yerleşim kaydı yok", yer_kon:[51.2225,6.9497] },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Neanderthal», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Neanderthal (19.12.2026 okundu). Kaynağın verdiği: 1856 (EB: keşif 1856); Ağustos EB'de yok [yalnız yıl teyitli; gün teyitsiz]", yer_kon:[51.2225,6.9497] },
 
 { kimlik:"m-015759","toprak":false,  t:"1862-03-20", devlet:"prusya", b:"Zollverein-Osmanlı gümrük muahedesi", tur:"antlasma", onem:2, dunya:1, kapsam:"dis", yer_id:"",
   etiket:["ekonomi","diplomasi","brandenburg-prusya","konu-diplomasi","konu-ekonomi"],

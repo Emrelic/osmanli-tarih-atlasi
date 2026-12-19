@@ -86,7 +86,7 @@ window.KRONOLOJI_GURCISTAN = [
   etiket:["kultur","edebiyat","konu-kultur"],
   yer_id:"Tiflis",
   d:"Kraliçe Tamar'a ithaf edilen 'Vepkhistqaosani' (Kaplan Postlu Şövalye) destanı, Gürcü edebiyatının kurucu eseri ve millî kimliğin edebi temel taşı olarak kabul edilir. Kesin yazım tarihi belgelenmemiştir; tarihyazımı eseri Tamar'ın saltanatına (yaklaşık 1184-1213) tarihler.",
-  kaynak:"bulunamadı — TDV bu konuyu (Hıristiyan Gürcü edebiyatı) kapsamıyor; dayanak standart akademik kaynak, ikinci bir kaynakla doğrulanamadı (Britannica/Iranica 403 hatası verdi) — tarih YAKLAŞIK olarak işaretlidir" },
+  kaynak:"ESBE (Brockhaus-Efron) «Руставели, Шота», https://ru.wikisource.org/wiki/%D0%AD%D0%A1%D0%91%D0%95/%D0%A0%D1%83%D1%81%D1%82%D0%B0%D0%B2%D0%B5%D0%BB%D0%B8,_%D0%A8%D0%BE%D1%82%D0%B0 (19.12.2026 okundu). Kaynağın verdiği: XII. yüzyıl, Tamar'ın hazinedarı (1190 tarihli belgede imzası); eserin yazım yılı yok [olay teyitli; tarih teyitsiz]" },
 
 // === B) MOĞOL VE TİMUR İSTİLALARI (1231-1403) ================================
 { kimlik:"m-006851","toprak":true,  odak_yer:["Tiflis","Gence"], t:"1231-01-01", b:"Moğol istilası başladı", tur:"isgal", onem:5, dunya:3, kapsam:"dis",
@@ -277,7 +277,7 @@ window.KRONOLOJI_GURCISTAN = [
   etiket:["hukumdar","konu-kisiler","konu-hanedan"],
   yer_id:"Tiflis",
   d:"II. Herakli'nin ölümüyle Kartli-Kaheti tahtına oğlu XII. Georgi geçti; kısa süren bu son saltanat, üç yıl sonra Rusya'nın doğrudan ilhakıyla sona erecekti.",
-  kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak standart akademik kaynak, ikinci bir kaynakla doğrulanamadı (Britannica/Iranica 403 hatası verdi)" },
+  kaynak:"ESBE (Brockhaus-Efron) «Грузия», https://ru.wikisource.org/wiki/%D0%AD%D0%A1%D0%91%D0%95/%D0%93%D1%80%D1%83%D0%B7%D0%B8%D1%8F (19.12.2026 okundu). Kaynağın verdiği: 1798 (ESBE: Ираклию († 1798) наследовал Георгий XIII — ESBE sayısı XIII; gün yok) [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-014416","toprak":true,  t:"1801-09-24", b:"Kartli-Kaheti Çarlığı'nın Rusya tarafından ilhakı", tur:"son", onem:5, dunya:4, kapsam:"dis",
   etiket:["toprak-kayip","siyaset","konu-askeri","konu-siyasi"],
@@ -296,14 +296,14 @@ window.KRONOLOJI_GURCISTAN = [
   etiket:["toprak-kayip","siyaset","konu-askeri","konu-siyasi","konu-darbe"],
   yer_id:"Kutaisi",
   d:"Artan Rus baskısına direnmeye devam eden İmereti Krallığı'nın son kralı II. Solomon, Rus birliklerinin başkent Kutaisi'yi ele geçirmesiyle tahttan indirildi. İmereti böylece fiilen sona erdi ve doğrudan Rus idaresine bağlandı; Solomon, Osmanlı topraklarına kaçarak sürgünde öldü (1815).",
-  kaynak:"devletler.js imereti künyesi + data/olaylar_ek16.js (standart akademik kaynak, zaten doğrulanmış)" },
+  kaynak:"ESBE «Имеретия», https://ru.wikisource.org/wiki/ЭСБЕ/Имеретия: Kutaisi 20 Şubat 1810'da (Jülyen) = 4 Mart 1810'da Rusya'ya yemin etti · EB1911 «Imeretia», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Imeretia: 1803'te vasal, 1810'da ilhak (19.12.2026 okundu)" },
 
 // === F) RUS İDARESİ DÖNEMİ — kısa köprü (1811-1829) ===========================
 { kimlik:"m-014637","toprak":false,  t:"1811-01-01", b:"Gürcü Ortodoks Kilisesi'nin otosefalisinin kaldırılması", tur:"din", onem:4, dunya:1, kapsam:"dis",
   etiket:["din","konu-din"],
   yer_id:"Tiflis",
   d:"Rus İmparatorluğu, ilhaktan on yıl sonra bin yılı aşkın süredir bağımsız olan Gürcü Ortodoks Kilisesi'nin otosefalisini kaldırıp Rus Ortodoks Kilisesi'ne bağladı; Gürcü kimliğinin dinî boyutunun da doğrudan Rus idaresine tâbi kılındığı bir dönüm noktasıdır.",
-  kaynak:"bulunamadı — TDV bu konuyu kapsamıyor; dayanak standart akademik kaynak, ikinci bir kaynakla doğrulanamadı (Britannica/Iranica 403 hatası verdi)" },
+  kaynak:"ESBE (Brockhaus-Efron) «Грузинский экзархат», https://ru.wikisource.org/wiki/%D0%AD%D0%A1%D0%91%D0%95/%D0%93%D1%80%D1%83%D0%B7%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%8D%D0%BA%D0%B7%D0%B0%D1%80%D1%85%D0%B0%D1%82 (19.12.2026 okundu). Kaynağın verdiği: 1811 (katolikos Antoni II görevden alındı, katolikos unvanı kaldırıldı; 1783'ten beri kilise Sinod'a bağlıydı) [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-015065","toprak":true,  t:"1829-09-14", b:"Edirne Antlaşması — Ahıska ve Ahılkelek Rusya'ya terkedildi", tur:"toprak-kayip", onem:5, dunya:3, kapsam:"dis",
   etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],

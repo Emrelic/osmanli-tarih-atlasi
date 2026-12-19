@@ -85,7 +85,7 @@
 #hakkinda-pencere button, #yapim-pencere button { margin-top: 4px; padding: 6px 16px; border-radius: 6px; border: 1px solid #f3e6c8; background: #5c1020; color: #f3e6c8; cursor: pointer; font: 14px "Segoe UI", sans-serif; }
 </style>
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.css" integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous">
-<script>window.SURUM="r19588";</script>
+<script>window.SURUM="r19621";</script>
 <script>/* ACILIS-HIZI-1214: perde, açılış maddesi uygulanana kadar tutulur (app.js ATLAS_HAZIR_ISARETLE, js/acilis.js). ?acilis=yok kapatır. */window.ACILIS_BEKLE = typeof location === "undefined" || !/[?&]acilis=yok(&|$)/i.test(location.search);</script>
 <link rel="stylesheet" href="css/style.css?v=r224265107">
 <link rel="stylesheet" href="css/auth.css?v=r69715004">  <!-- ÜYELİK penceresi (GIRIS-1124) — js/auth.js -->
@@ -159,6 +159,7 @@
 
 
 
+
 <!-- ONYUKLE-BAS (arac/surum_damgala.py uretir; elle duzenleme) -->
 <link rel="preload" as="script" href="data/acilis_ulke.js?v=r267575792">
 <link rel="preload" as="script" href="data/acilis_siluet.js?v=r32875126">
@@ -167,18 +168,18 @@
 <link rel="preload" as="script" href="data/paket_02.js?v=r102054351">
 <link rel="preload" as="script" href="data/paket_03.js?v=r9439296">
 <link rel="preload" as="script" href="data/paket_04.js?v=r51681001">
-<link rel="preload" as="script" href="data/paket_05.js?v=r105943246">
-<link rel="preload" as="script" href="data/paket_06.js?v=r142883479">
-<link rel="preload" as="script" href="data/paket_07.js?v=r67027354">
-<link rel="preload" as="script" href="data/paket_08.js?v=r112288815">
-<link rel="preload" as="script" href="data/paket_09.js?v=r257753315">
+<link rel="preload" as="script" href="data/paket_05.js?v=r99179660">
+<link rel="preload" as="script" href="data/paket_06.js?v=r77632418">
+<link rel="preload" as="script" href="data/paket_07.js?v=r153005207">
+<link rel="preload" as="script" href="data/paket_08.js?v=r122424930">
+<link rel="preload" as="script" href="data/paket_09.js?v=r8648985">
 <link rel="preload" as="script" href="data/paket_41.js?v=r113191615">
 <link rel="preload" as="script" href="data/paket_30.js?v=r33997839">
-<link rel="preload" as="script" href="data/paket_31.js?v=r223117247">
+<link rel="preload" as="script" href="data/paket_31.js?v=r104924722">
 <link rel="preload" as="script" href="data/paket_32.js?v=r79308832">
 <link rel="preload" as="script" href="data/paket_10.js?v=r100763326">
-<link rel="preload" as="script" href="data/paket_11.js?v=r1769323">
-<link rel="preload" as="script" href="data/paket_12.js?v=r243222874">
+<link rel="preload" as="script" href="data/paket_11.js?v=r247419358">
+<link rel="preload" as="script" href="data/paket_12.js?v=r196646607">
 <link rel="preload" as="script" href="data/paket_13.js?v=r190063227">
 <link rel="preload" as="script" href="data/paket_14.js?v=r220764439">
 <link rel="preload" as="script" href="data/yerlesimler_epir.js?v=r139931720">
@@ -1783,7 +1784,7 @@
      (tazeliği yayın kapısı sınar). İçindekiler:
        data/devirler.js
        data/devletler.js -->
-<script src="data/paket_05.js?v=r105943246"></script>
+<script src="data/paket_05.js?v=r99179660"></script>
 <!-- ÇOK SEKMELİ ARAYÜZ (20 Ağustos 2026, KOORDİNATÖR görevi) — devletlerin
      DERİN kronolojileri. `data/devletler.js`teki habsburg/rusya/lehistan
      künyeleri hâlâ eski/kısa listeyi taşıyor (14/15/12 madde, çoğu Osmanlı
@@ -1806,7 +1807,7 @@
        data/kronoloji_venedik.js
        data/kronoloji_iran.js
        data/kronoloji_bizans.js -->
-<script src="data/paket_06.js?v=r142883479"></script>
+<script src="data/paket_06.js?v=r77632418"></script>
 <!-- 21 Ağustos: iki YENİ dosya diskte hazır ama BAĞLI DEĞİLDİ (Kırım ·
      Macaristan) — aynı sınıftan üçüncü vaka, bulunur bulunmaz eklendi. -->
 <!-- ▼ data/paket_07.js — aşağıdaki 3 dosya buraya PAKETLENDİ (arac/paketle.py).
@@ -1816,7 +1817,7 @@
        data/kronoloji_memluk.js
        data/kronoloji_kirim.js
        data/kronoloji_macaristan.js -->
-<script src="data/paket_07.js?v=r67027354"></script>
+<script src="data/paket_07.js?v=r153005207"></script>
 <!-- 🔴 21 Ağustos, ON DOSYA BİRDEN BAĞLANDI — aynı sınıfın BEŞİNCİ vakası.
      Diskte 19 kronoloji dosyası vardı, `index.html`de yalnız 9'u; on
      oturumun teslim ettiği on devlet TARAYICIDA HİÇ GÖRÜNMÜYORDU.
@@ -1834,7 +1835,7 @@
        data/kronoloji_ingiltere.js
        data/kronoloji_fransa.js
        data/kronoloji_almanya.js -->
-<script src="data/paket_08.js?v=r112288815"></script>
+<script src="data/paket_08.js?v=r122424930"></script>
 <!-- 17 Eylül 2026 — çok taraflı sınır kronolojisi (GERIYE-SARMA-0916 ADIM 3); app.js cokTarafliKronolojiEkle her tarafa ekler -->
 <!-- ▼ data/paket_09.js — aşağıdaki 48 dosya buraya PAKETLENDİ (arac/paketle.py).
      Sıra korunmuştur; uç uca ekleme klasik betiklerin anlamını
@@ -1888,7 +1889,7 @@
        data/kronoloji_sinir_antik_hitit.js
        data/kronoloji_sinir_antik_frig.js
        data/kronoloji_sinir_antik_bizans_komsu.js -->
-<script src="data/paket_09.js?v=r257753315"></script>
+<script src="data/paket_09.js?v=r8648985"></script>
 <!-- ▼ data/paket_41.js — aşağıdaki 2 dosya buraya PAKETLENDİ (arac/paketle.py).
      Sıra korunmuştur; uç uca ekleme klasik betiklerin anlamını
      değiştirmez. Kaynak değişirse: py arac/paketle.py yenile
@@ -1999,7 +2000,7 @@
        data/kronoloji_cok_ince_kuzey_amerika.js
        data/kronoloji_cok_kuzey_amerika_k2.js
        data/kronoloji_cok_ince_misir_orta_asya.js -->
-<script src="data/paket_31.js?v=r223117247"></script>
+<script src="data/paket_31.js?v=r104924722"></script>
 <!-- ▼ data/paket_32.js — aşağıdaki 4 dosya buraya PAKETLENDİ (arac/paketle.py).
      Sıra korunmuştur; uç uca ekleme klasik betiklerin anlamını
      değiştirmez. Kaynak değişirse: py arac/paketle.py yenile
@@ -2032,7 +2033,7 @@
        data/kronoloji_misir.js
        data/kronoloji_ozbek.js
        data/kronoloji_timurlu.js -->
-<script src="data/paket_11.js?v=r1769323"></script>
+<script src="data/paket_11.js?v=r247419358"></script>
 <!-- 22 Agu 2026 · ikinci dalga kronoloji teslimleri. Sema denetimi "ekranda var mi" diye SORMUYOR — bu satirlar o yuzden elle sayilip eklendi. -->
 <!-- ▼ data/paket_12.js — aşağıdaki 28 dosya buraya PAKETLENDİ (arac/paketle.py).
      Sıra korunmuştur; uç uca ekleme klasik betiklerin anlamını
@@ -2066,7 +2067,7 @@
        data/kronoloji_sirbistan.js
        data/kisiler.js
        data/savaslar.js -->
-<script src="data/paket_12.js?v=r243222874"></script>
+<script src="data/paket_12.js?v=r196646607"></script>
 <!-- YERLESIM PARTILERI - hepsi yuklenir ve TEK diziye birlestirilir.
      2 Agustos 2026: kutu acildiginda 789 nokta (afrika 186 - asya 344 -
      avrupa 237 - ek 15 - ortaasya2 7) TOPRAGI CIZILIYOR ama ADI GORUNMUYORDU

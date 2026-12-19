@@ -1565,11 +1565,11 @@ window.SEHIR_TARIHCE_AFRIKA_MAGRIP = [
     "kaynak": "TDV İslâm Ansiklopedisi, 'TUNUS', https://islamansiklopedisi.org.tr/tunus"
    },
    {
-    "t": "1573-10-10",
-    "gun": "10 Ekim 1573",
+    "t": "1573-10-11",
+    "gun": "11 Ekim 1573",
     "k": "isgal",
     "b": "İspanyollar şehri yeniden ele geçirdi.",
-    "kaynak": "TDV İslâm Ansiklopedisi, 'TUNUS', https://islamansiklopedisi.org.tr/tunus"
+    "kaynak": "Emrah Naki, '1574 Tunus Seferi Üzerine Yeni Bir Bakış', OTAM 40 (Güz 2016), s.129-144, https://dergipark.org.tr/en/download/article-file/2160306 · TDV İslâm Ansiklopedisi, 'TUNUS', https://islamansiklopedisi.org.tr/tunus"
    },
    {
     "t": "1574-09-12",

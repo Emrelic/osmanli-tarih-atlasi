@@ -216,7 +216,7 @@ window.KRONOLOJI_HABSBURG = [
 { kimlik:"m-012084","toprak":false,  t:"1609-07-09", b:"Majestätsbrief — Bohemya'ya mezhep özgürlüğü beratı", tur:"antlasma", onem:3, dunya:1, kapsam:"ic", yer_id:"Prag",
   etiket:["din","anayasa","konu-diplomasi","konu-din","konu-islahat","konu-hukuk"],
   d:"II. Rudolf, Bohemya meclisinin baskısıyla Protestanlara ibadet ve kilise inşa hakkı tanıyan bir berat verdi. Beratın sonraki yıllarda çiğnendiği iddiası, 1618 isyanının doğrudan gerekçesi oldu.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI" },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Bohemia», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Bohemia (19.12.2026 okundu). Kaynağın verdiği: 9 Temmuz 1609 (Rudolf Majestätsbrief'i imzaladı; EB Gregoryen tarih)" },
 
 { kimlik:"m-012168","toprak":false,  t:"1618-05-23", b:"Prag Pencereden Atılma Vakası", tur:"isyan", onem:4, dunya:5, ic_not_dunya:"KRON-BOLGE-1110 (Emre, 10 Kasım 2026, öneri listesi onayı): 4→5 — Otuz Yıl Savaşları'nın başlangıcı — Avrupa çapında savaş, Vestfalya düzenine giden yol", kapsam:"ic", yer_id:"Prag",
   etiket:["isyan","din","konu-isyan","konu-din"],
@@ -270,7 +270,7 @@ window.KRONOLOJI_HABSBURG = [
 { kimlik:"m-012731","toprak":false,  t:"1671-04-30", b:"Wesselényi tertibinin bastırılması ve Macar anayasasının askıya alınması", tur:"isyan", onem:4, dunya:2, kapsam:"ic", yer_id:"Viyana",
   etiket:["isyan","anayasa","konu-isyan","konu-islahat","konu-hukuk"],
   d:"Vasvár'a öfkelenen Macar büyüklerinin tertibi açığa çıkarıldı ve önderleri idam edildi. Viyana bunun ardından Macaristan'da anayasal düzeni askıya alıp doğrudan idare kurdu; bu, Thököly ayaklanmasına ve Macar muhaliflerin Osmanlı'ya sığınmasına yol açtı.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI" },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Hungary», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hungary (19.12.2026 okundu). Kaynağın verdiği: 30 Nisan 1671 (Zrinyi ve üç soylunun idamı); anayasal hükümetin askıya alınması EB'de 3 Mart 1673 patent" },
 
 { kimlik:"m-012825","toprak":false,  t:"1683-07-14", b:"II. Viyana Kuşatmasının başlaması", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Viyana",
   etiket:["askeri","kusatma","konu-askeri"],
@@ -466,7 +466,7 @@ window.KRONOLOJI_HABSBURG = [
 { kimlik:"m-014033","toprak":false,  t:"1784-01-01", b:"Almancanın idare dili yapılması", tur:"reform", onem:3, dunya:1, kapsam:"ic", yer_id:"", kapsam_genis:true,
   etiket:["reform","milliyetcilik","konu-siyasi","konu-islahat"],
   d:"II. Joseph, Latince yerine Almancayı monarşinin tek idare dili ilan etti. Verimlilik amacı taşıyan bu adım, Macaristan ve Bohemya'da güçlü bir tepki doğurdu ve 19. yüzyıl milliyetçiliklerinin ilk kıvılcımlarından biri sayılır.",
-  kaynak:"bulunamadı — Wien Geschichte Wiki 'Josephinismus' idare reformlarını sayıyor ama dil fermanının GÜNÜNÜ vermiyor", yer_id:"Viyana" },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Hungary», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hungary (19.12.2026 okundu). Kaynağın verdiği: 1784 (Dil Fermanı); gün kaynakta yok [yalnız yıl teyitli; gün teyitsiz]", yer_id:"Viyana" },
 
 { kimlik:"m-014042","toprak":false,  t:"1784-08-16", b:"Allgemeines Krankenhaus — tıbbî bakımın yoksul bakımından ayrılması", tur:"reform", onem:4, dunya:2, kapsam:"ic", etiket:["reform","bilim","sosyal","konu-bilim","konu-islahat","konu-sosyal"], yer_id:"Viyana",
   d:"II. Joseph'in kurduğu Genel Hastane ile tıbbî bakım, yoksul bakımından kurumsal olarak ayrıldı. Hastane Avrupa'nın en büyük tıp kurumlarından biri oldu ve Viyana Tıp Okulu'nun yükselişinin altyapısını kurdu; devletin sağlığı bir kamu görevi sayması bu tarihten başlar.",
@@ -553,7 +553,7 @@ window.KRONOLOJI_HABSBURG = [
 { kimlik:"m-014866","toprak":false,  odak_yer:["Napoli","Torino"], t:"1821-01-01", b:"İtalya'daki ayaklanmaların bastırılması", tur:"isyan", onem:2, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["askeri","isyan","konu-askeri","konu-isyan"],
   d:"Napoli ve Piyemonte'deki anayasa hareketleri Avusturya ordusu tarafından bastırıldı. Avusturya, kutsal ittifak düzeninin jandarması rolünü üstlenmiş oldu.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI (yıl damgası)", kapsam_genis:true },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Italy», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Italy (19.12.2026 okundu). Kaynağın verdiği: 7 Mart 1821 (Napoli: General Pepe Rieti'de Avusturya'ca yenildi); Piyemonte kısmı kaynakta aranmadı/bulunmadı", kapsam_genis:true },
 
 { kimlik:"m-015213","toprak":false,  t:"1835-03-02", b:"I. Franz'ın ölümü ve devlet konferansı idaresi", tur:"hanedan", onem:2, dunya:1, kapsam:"ic", yer_id:"Viyana",
   etiket:["hanedan","konu-diplomasi","konu-kisiler","konu-hanedan"],
@@ -625,7 +625,7 @@ window.KRONOLOJI_HABSBURG = [
 { kimlik:"m-015856","toprak":true,  t:"1866-10-03", b:"Viyana Barışı — Venedik'in kaybı", tur:"toprak-kayip", onem:3, dunya:4, kapsam:"dis", yer_id:"Viyana",
   etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
   d:"Savaşın sonunda Venedik İtalya'ya bırakıldı ve Habsburg'un İtalya'daki varlığı sona erdi. İki yenilgi (1859 ve 1866) imparatorluğu iç düzenini değiştirmeye zorladı.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI" },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Italy», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Italy (19.12.2026 okundu). Kaynağın verdiği: 1866 savaşı sonrası Venedik İtalya'ya; EB: 5 Temmuz 1866'da Avusturya Venedik'i Napolyon'a bıraktı; 3 Ekim Viyana Barışı günü EB'de yok [yalnız yıl teyitli; gün teyitsiz]" },
 
 // ══════════════════════════════════════════════════════════════════
 // VIII. İKİLİ MONARŞİ VE ÇÖKÜŞ (1867-1918)

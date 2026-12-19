@@ -81,12 +81,12 @@ window.KRONOLOJI_HOLLANDA = [
 { kimlik:"m-011751","toprak":true,  t:"1585-08-17", b:"Anvers'in düşüşü ve kuzeye göç", tur:"toprak-kayip", onem:5, dunya:3, kapsam:"dis", etiket:["askeri","ekonomi","sosyal","konu-askeri","konu-ekonomi","konu-sosyal","konu-demografi"], yer_id:"Anvers (Antwerpen)",
   gun:"17 Ağustos 1585 Gregoryen",
   d:"İspanyol ordusu Anvers'i geri aldı ve Schelde nehri kapatıldı. Şehrin tüccarları, zanaatkârları ve sermayesi kuzeye — özellikle Amsterdam'a — göç etti; Altın Çağ'ın sermaye birikimi büyük ölçüde bu göçle kuruldu. Güneyin kaybı, kuzeyin zenginliğinin sebebidir.",
-  kaynak:"bulunamadı — GÜN DOĞRULANMADI" },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Antwerp (city)», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Antwerp_(city) (19.12.2026 okundu). Kaynağın verdiği: 1585 (Parma Anvers'i aldı); 17 Ağustos EB'de yok [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-011779","toprak":false,  t:"1588-08-08", b:"İspanyol Armadası'nın bozgunu", tur:"savas", onem:4, dunya:5, ic_not_dunya:"KRON-BOLGE-1110 (Emre, 10 Kasım 2026, öneri listesi onayı): 4→5 — Armada — Atlantik deniz gücünün İspanya'dan İngiltere/Hollanda'ya kayışı", kapsam:"dis", etiket:["askeri","konu-askeri"], yer_id:"", odak_yer:["Calais","Dover"],
   gun:"8 Ağustos 1588 Gregoryen (Gravelines; İngiliz takviminde 29 Temmuz)",
   d:"Manş'ta dağıtılan Armada, İspanya'nın Hollanda isyanını denizden boğma planını sona erdirdi. Cumhuriyet için bu, hayatta kalma ile yok olma arasındaki eşiktir.",
-  kaynak:"depo `data/kronoloji_ispanya.js:375` — `dunya:4` oradan devralındı, mükerrer değil Hollanda tarafı", ic_not_kaynak:"(İSPANYA KRONOLOJİ oturumu)" },
+  kaynak:"bulunamadı (19.12.2026 arandı; eski kayıt yalnız atlas dosyasını gösteriyordu, o dayanak sayılmaz)", ic_not_kaynak:"(İSPANYA KRONOLOJİ oturumu)" },
 
 { kimlik:"m-011991","toprak":false,  t:"1602-03-20", b:"VOC'nin kurulması — dünyanın ilk anonim şirketi", tur:"ekonomi", onem:5, dunya:5, kapsam:"dis", etiket:["ekonomi","teknoloji","konu-bilim","konu-ekonomi"], yer_id:"Amsterdam",
   gun:"20 Mart 1602 Gregoryen",
@@ -153,12 +153,12 @@ window.KRONOLOJI_HOLLANDA = [
 { kimlik:"m-012200","toprak":false,  t:"1621-04-09", b:"On İki Yıllık Ateşkesin sona ermesi — savaşın yeniden başlaması", tur:"savas", onem:4, dunya:3, kapsam:"dis", etiket:["askeri","konu-askeri"], yer_id:"Amsterdam",
   gun:"9 Nisan 1621 Gregoryen",
   d:"Ateşkes yenilenmedi ve İspanya ile savaş yeniden başladı. Bu ikinci evrede cumhuriyet artık isyancı bir vilâyet değil, denizaşırı imparatorluğu olan bir deniz gücüydü.",
-  kaynak:"depo `data/kronoloji_ispanya.js:414` — `dunya:3` oradan devralındı", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-80) KISMEN, tek kaynak, çift teyit YOK: (yıl); 1621; 9 Nisan görülmedi; \"Allo scadere della tregua nel 1621\"; EI Olanda, T olanda_(Enciclopedia-Italiana)/ [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
+  kaynak:"Enciclopedia Italiana (1934), 'Olanda', https://www.treccani.it/enciclopedia/olanda_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1621 (yalnız yıl; 9 Nisan görülmedi) [yalnız yıl teyitli; gün teyitsiz] [ansiklopedi düzeyi; güncel akademik kaynak aranmalı]", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-80) KISMEN, tek kaynak, çift teyit YOK: (yıl); 1621; 9 Nisan görülmedi; \"Allo scadere della tregua nel 1621\"; EI Olanda, T olanda_(Enciclopedia-Italiana)/ [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
 
 { kimlik:"m-012233","toprak":true,  t:"1625-06-05", b:"Breda'nın kaybı", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis", etiket:["askeri","kusatma","konu-askeri"], yer_id:"", odak_yer:["Rotterdam","Anvers","Utrecht"],
   gun:"5 Haziran 1625 Gregoryen",
   d:"Spínola'nın uzun kuşatması Breda'yı düşürdü; Velázquez'in tablosu teslim sahnesini İspanyol zaferinin simgesi yaptı. Kale 1637'de geri alındı.",
-  kaynak:"depo `data/kronoloji_ispanya.js:419` — `dunya:2` oradan devralındı · Dikkat: yer_id BOŞ: Breda yok", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-81) BULUNDU, tek kaynak, çift teyit YOK: 5 Haziran 1625; \"costrinse la città ... a capitolare, il 5 giugno 1625\"; DBI Ambrogio Spinola, T ambrogio-spinola_(Dizionario-Biografico)/" },
+  kaynak:"Dizionario Biografico degli Italiani, 'Spinola, Ambrogio' (Treccani), https://www.treccani.it/enciclopedia/ambrogio-spinola_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 5 Haziran 1625", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-81) BULUNDU, tek kaynak, çift teyit YOK: 5 Haziran 1625; \"costrinse la città ... a capitolare, il 5 giugno 1625\"; DBI Ambrogio Spinola, T ambrogio-spinola_(Dizionario-Biografico)/" },
 
 { kimlik:"m-012262","toprak":false,  t:"1629-04-14", b:"Christiaan Huygens'in doğumu", tur:"kultur", onem:3, dunya:4, kapsam:"ic", etiket:["bilim","konu-kisiler","konu-bilim","konu-kultur"], yer_id:"", odak_yer:"Rotterdam",
   gun:"14 Nisan 1629 Gregoryen",
@@ -178,29 +178,29 @@ window.KRONOLOJI_HOLLANDA = [
 { kimlik:"m-012397","toprak":false,  t:"1639-10-21", b:"Downs Deniz Savaşı — İspanyol donanmasının imhası", tur:"savas", onem:4, dunya:3, kapsam:"dis", etiket:["askeri","konu-askeri"], yer_id:"", odak_yer:"Dover",
   gun:"21 Ekim 1639 Gregoryen",
   d:"Tromp komutasındaki Hollanda donanması İspanyol filosunu Downs açıklarında imha etti. İspanya'nın denizden Hollanda'ya asker taşıma imkânı bitti; deniz üstünlüğü kesin olarak el değiştirdi.",
-  kaynak:"depo `data/kronoloji_ispanya.js:429` — `dunya:3` oradan devralındı", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-82) KISMEN, tek kaynak, çift teyit YOK: Ekim 1639; 21'i okunan sayfada görülmedi; \"quella del 1639 (ottobre)\"; EI Downs, T downs_(Enciclopedia-Italiana)/ [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
+  kaynak:"Enciclopedia Italiana (1934), 'Downs', https://www.treccani.it/enciclopedia/downs_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: Ekim 1639 (gün görülmedi) [yalnız yıl ve ay teyitli; gün teyitsiz] [ansiklopedi düzeyi; güncel akademik kaynak aranmalı]", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-82) KISMEN, tek kaynak, çift teyit YOK: Ekim 1639; 21'i okunan sayfada görülmedi; \"quella del 1639 (ottobre)\"; EI Downs, T downs_(Enciclopedia-Italiana)/ [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
 
 { kimlik:"m-012496","toprak":true,  t:"1648-01-30", b:"Münster Antlaşması — bağımsızlığın tanınması", tur:"antlasma", onem:5, dunya:4, kapsam:"dis", etiket:["antlasma","anayasa","konu-diplomasi","konu-islahat","konu-hukuk"], yer_id:"Münster",
   gun:"30 Ocak 1648 Gregoryen",
   d:"İspanya, Birleşik Provinsler'in bağımsızlığını resmen tanıdı ve seksen yıllık savaş sona erdi. Schelde'nin kapalı kalması da kabul edildi; Anvers'in ticaretinin Amsterdam'a akışı antlaşmayla kalıcılaştırıldı.",
-  kaynak:"depo `data/kronoloji_ispanya.js:449` — `dunya:4` oradan devralındı", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-83) BULUNDU, tek kaynak, çift teyit YOK: 30 Ocak 1648; \"il 30 gennaio 1648 fu firmata a Münster\"; EI Olanda (E-80 adresi)" },
+  kaynak:"Enciclopedia Italiana (1934), 'Olanda', https://www.treccani.it/enciclopedia/olanda_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 30 Ocak 1648 [ansiklopedi düzeyi; güncel akademik kaynak aranmalı]", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-83) BULUNDU, tek kaynak, çift teyit YOK: 30 Ocak 1648; \"il 30 gennaio 1648 fu firmata a Münster\"; EI Olanda (E-80 adresi)" },
 
 { kimlik:"m-012513","toprak":true,  t:"1648-10-24", b:"Vestfalya Barışı — Avrupa düzeninde cumhuriyetin yeri", tur:"antlasma", onem:4, dunya:5, kapsam:"dis", etiket:["antlasma","diplomasi","konu-diplomasi"], yer_id:"Münster",
   gun:"24 Ekim 1648 Gregoryen",
   d:"Genel barışla Birleşik Provinsler, İmparatorluk'tan ayrılmış egemen bir devlet olarak Avrupa sistemine girdi. Bir tüccar cumhuriyeti, kral hanedanlarının kurduğu düzende eşit taraf sayıldı.",
-  kaynak:"depo `data/kronoloji_habsburg.js` (aynı çalışma)", ic_not_kaynak:"`dunya:5`, daha önce ilan edilen değerle birebir", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Okundu: 'Done, pass'd and concluded at Munster in Westphalia, the 24th Day of October, 1648.' Atlas günü (1648-10-24) ile uyumlu. Tek okunmuş kaynak; çift teyit yok." },
+  kaynak:"Treaty of Westphalia (Treaty of Münster, İmparator-Fransa), Yale Law School Avalon Project (Lillian Goldman Law Library), https://avalon.law.yale.edu/17th_century/westphal.asp (19.12.2026 okundu). Kaynağın verdiği: 24 Ekim 1648", ic_not_kaynak:"`dunya:5`, daha önce ilan edilen değerle birebir", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Okundu: 'Done, pass'd and concluded at Munster in Westphalia, the 24th Day of October, 1648.' Atlas günü (1648-10-24) ile uyumlu. Tek okunmuş kaynak; çift teyit yok." },
 
 { kimlik:"m-012546","toprak":true,  t:"1652-04-06", b:"Kap kolonisinin kurulması", tur:"kurulus", onem:4, dunya:3, kapsam:"dis", etiket:["toprak-kazanc","ekonomi","konu-askeri","konu-siyasi","konu-ekonomi"], yer_id:"Kap (Cape Town)",
   gun:"6 Nisan 1652 Gregoryen",
   d:"VOC, Doğu Hindistan yolundaki gemilere ikmal için Ümit Burnu'nda bir istasyon kurdu. İstasyon zamanla yerleşimci kolonisine dönüştü; Afrikaner toplumunun ve dilinin kökeni buradadır.",
-  kaynak:"bulunamadı — GÜN DOĞRULANMADI" },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Cape Colony», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Cape_Colony (19.12.2026 okundu). Kaynağın verdiği: 1652 (Van Riebeeck'in garnizonu); 6 Nisan EB'de yok [yalnız yıl teyitli; gün teyitsiz]" },
 
 // III. DENİZ HÂKİMİYETİ, FELAKET YILI VE İNGİLTERE TACI (1650-1700)
 
 { kimlik:"m-012548","toprak":false,  odak_yer:["Hollanda"], t:"1652-07-10", b:"Birinci İngiliz-Hollanda Savaşı", tur:"savas", onem:4, dunya:3, kapsam:"dis", etiket:["askeri","ekonomi","konu-askeri","konu-ekonomi"], yer_id:"",
   gun:"10 Temmuz 1652", ic_not_gun:"10 Temmuz 1652 — takvimi ÖLÇÜLEMEDİ (İngiliz ilânı Jülyen olabilir; kaynak bulunamadı)",
   d:"İngiltere'nin Seyrüsefer Kanunu'yla Hollanda taşımacılığını dışlaması savaşa yol açtı. İki deniz cumhuriyeti, ticaret yollarının denetimi için üç savaştan ilkine girdi.",
-  kaynak:"bulunamadı — GÜN DOĞRULANMADI" },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Dutch Wars», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Dutch_Wars (19.12.2026 okundu). Kaynağın verdiği: 1652-53 (EB: iki saf deniz savaşından ilki); ilk çatışma 19 Mayıs 1652 (Blake-Tromp); 10 Temmuz EB'de yok [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-012698","toprak":false,  t:"1667-06-19", b:"Medway baskını — Thames'te Hollanda donanması", tur:"savas", onem:4, dunya:3, kapsam:"dis", etiket:["askeri","konu-askeri"], yer_id:"", odak_yer:["Londra","Dover"],
   gun:"19 Haziran 1667 Gregoryen",
@@ -231,7 +231,7 @@ window.KRONOLOJI_HOLLANDA = [
 { kimlik:"m-013209","toprak":true,  t:"1713-04-11", b:"Utrecht Antlaşması — büyük güçlükten çıkış", tur:"antlasma", onem:4, dunya:4, kapsam:"dis", etiket:["antlasma","diplomasi","konu-diplomasi"], yer_id:"Utrecht",
   gun:"11 Nisan 1713 Gregoryen",
   d:"İspanya Veraset Savaşı'nı bitiren antlaşmalar Utrecht'te imzalandı ve cumhuriyet güney sınırında bir kale hattı (Barrière) kazandı. Ama savaşın borcu devleti tüketmişti; Hollanda bundan sonra büyük güç siyasetinden çekildi ve ikinci sıra bir devlet oldu.",
-  kaynak:"bulunamadı — GÜN DOĞRULANMADI" },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Utrecht, Treaty of», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Utrecht,_Treaty_of (19.12.2026 okundu). Kaynağın verdiği: 11 Nisan 1713 (Utrecht ana antlaşmaları imzalandı)" },
 
 { kimlik:"m-014255","toprak":true,  t:"1795-01-19", b:"Batavya Cumhuriyeti — Fransız işgali ve eski düzenin sonu", tur:"son", onem:5, dunya:3, kapsam:"ic", etiket:["anayasa","isyan","konu-siyasi","konu-isyan","konu-islahat","konu-hukuk"], yer_id:"Amsterdam",
   d:"Fransız orduları donmuş nehirleri geçerek ülkeyi işgal etti; stadhouder İngiltere'ye kaçtı ve Birleşik Provinsler sona erdi. Yerine kurulan Batavya Cumhuriyeti, 1579 Utrecht Birliği'nin iki yüz on altı yıllık düzenini kaldırıp merkezî bir üniter devlet kurdu.",

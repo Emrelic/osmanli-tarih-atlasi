@@ -289,7 +289,7 @@ window.KRONOLOJI_SIRBISTAN = [
   onem:4, dunya:2, kapsam:"ic", etiket:["siyaset","hukumdar","darbe-askeri","konu-siyasi","konu-darbe","konu-hanedan"],
   yer_id:"Belgrad",
   d:"Bir grup subay Kral I. Aleksandar Obrenović ile eşi Kraliçe Draga'yı saray baskınında öldürdü; taht, Kara Yorgi'nin torunu I. Petar Karađorđević'e geçti. Darbe, Sırbistan'ın dış politikasını Avusturya-Macaristan'dan uzaklaştırıp Rusya'ya yaklaştıran bir dönüm noktası oldu.", ic_not_d:"TDV `sirbistan` bu olaydan bahsetmiyor — `CLAUDE.md §4` taneciklik kuralı gereği standart akademik kaynağa dayanıldı.",
-  kaynak:"bulunamadı — TDV bu ayrıntıyı kapsamıyor; dayanak: akademik (B. Jelavich, History of the Balkans, 1983)." },
+  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Servia», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Servia (19.12.2026 okundu). Kaynağın verdiği: 11 Haziran 1903 (EB Gregoryen; suikast gecenin ilk saatlerinde)" },
 
 { taraflar: ["habsburg", "sirbistan-kralligi", "osmanli"], kimlik:"m-016746","toprak":true,  t:"1908-10-06", b:"Bosna-Hersek'in ilhakı — Sırbistan'ın savaş tehdidi", tur:"kriz",
   onem:5, dunya:4, kapsam:"dis", etiket:["kriz","diplomasi","konu-siyasi","konu-diplomasi"],

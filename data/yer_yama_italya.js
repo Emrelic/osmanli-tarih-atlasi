@@ -201,7 +201,7 @@ window.YER_YAMA_ITALYA = [
   yer_id:"İstanbul",
   kaynak:"TDV galata — Galata/Pera Istanbul icindedir" },
 
-{ dosya:"kronoloji_italya.js", t:"1455-01-01",
+{ dosya:"kronoloji_italya.js", t:"1346-06-15",
   b:"Sakız Adası'nın Maona şirketi idaresine geçmesi",
   yer_id:"Sakız",
   kaynak:"TDV sakiz-adasi" },
@@ -411,7 +411,7 @@ window.YER_YAMA_ITALYA = [
   yer_id:"Padova",
   kaynak:"Villa Giusti PADOVA yakinindadir; metin Avusturya-Macaristan'i anlatir (ikincil yer tuzagi) — standart akademik cografi referans + maddenin kendi kaynak alani" },
 
-{ dosya:"kronoloji_italya.js", t:"1919-04-28",
+{ dosya:"kronoloji_italya.js", t:"1919-03-28",
   b:"Antalya ve çevresinin işgali",
   yer_id:"Antalya",
   kaynak:"TDV antalya" },

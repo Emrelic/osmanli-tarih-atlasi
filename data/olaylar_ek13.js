@@ -72,13 +72,13 @@ window.OLAYLAR_EK13 = [
 // A-2 — Don Juan de Austria'nın Tunus'u geri alışı
 // ---------------------------------------------------------------------------
 // TDV `tunus` GÜN VERİYOR: "10 Ekim 1573". Yer tutucu gerekmedi.
-{ taraflar: ["osmanli"], kimlik:"m-011577","toprak":true,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1573-10-10", k:"kayip", etiket:["toprak-kayip","konu-askeri"],
+{ taraflar: ["osmanli"], kimlik:"m-011577","toprak":true,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1573-10-11", k:"kayip", etiket:["toprak-kayip","konu-askeri"],
   b:"Don Juan de Austria'nın Tunus'u geri alışı — İnebahtı'nın karadaki tek karşılığı",
-  gun:"10 Ekim 1573",
+  gun:"11 Ekim 1573",
   yer:"Tunus, Halkulvâdî", yer_id:"Tunus",
   kisiler:"Don Juan de Austria, Kılıç Ali Paşa, Ramazan Paşa, Haydar Paşa",
   d:"İnebahtı'dan (1571) sonra Kutsal İttifak dağıldığı hâlde İspanya tek başına Kuzey Afrika'ya yüklendi: TDV'nin ifadesiyle \"10 Ekim 1573'te İspanyollar, Tunus'ta kontrolü ele geçirmek amacıyla yeni bir harekâta giriştiler. Tunus'u alıp burada 8000 asker bıraktılar.\" Don Juan de Austria kumandasındaki bu harekât, İnebahtı zaferinin karada karşılık bulduğu tek yerdir; ne var ki kalıcı olmadı ve şehir on bir ay sonra geri alındı. İşgalin devirdiği şey kurulmuş bir Osmanlı idaresiydi: 2 Zilhicce 980'de (5 Nisan 1573) Tunus kumandanı Kılıç Ali Paşa, kaymakamı Ramazan Paşa, beylerbeyi Haydar Paşa idi.",
-  kaynak:"tunus", duygu:["😔"] },
+  kaynak:"tunus", ic_not:"Hakemli karar 19.12.2026 (HAVVA, #193): 1573-10-10 → 1573-10-11. Çift teyit: Naki (OTAM 40, 2016) ve Dizionario Biografico 'Serbelloni' Tunus'un alınışını 11 Ekim 1573 verir. TDV 'tunus' maddesinin 10 Ekim'i harekâtın başlangıcını tarihler; Dizionario Biografico 'Cardona' da 9 Ekim'de Halkulvâdî önüne varıldığını, ertesi gün karaya çıkıldığını yazar.", duygu:["😔"] },
 
 // ===========================================================================
 // İŞ ② — PORTEKİZ FASI KRONOLOJİSİ (D3'ün borcu)

@@ -170,19 +170,19 @@
     },
     {
      "yol": "data/devletler.js",
-     "sha": "4557054d3beccffb",
-     "bayt": 6768249
+     "sha": "b7adb73c6a5235df",
+     "bayt": 6867861
     }
    ],
-   "bayt": 5997430
+   "bayt": 6092846
   },
   {
    "paket": "data/paket_06.js",
    "kaynak": [
     {
      "yol": "data/kronoloji_habsburg.js",
-     "sha": "f34f4d150455ea62",
-     "bayt": 97195
+     "sha": "b2ab1d55d1eafdc4",
+     "bayt": 98323
     },
     {
      "yol": "data/kronoloji_rusya.js",
@@ -196,8 +196,8 @@
     },
     {
      "yol": "data/kronoloji_venedik.js",
-     "sha": "de85bb68d68875a8",
-     "bayt": 90009
+     "sha": "1d56e1a0ea6be36f",
+     "bayt": 91526
     },
     {
      "yol": "data/kronoloji_iran.js",
@@ -210,15 +210,15 @@
      "bayt": 78655
     }
    ],
-   "bayt": 442481
+   "bayt": 445126
   },
   {
    "paket": "data/paket_07.js",
    "kaynak": [
     {
      "yol": "data/kronoloji_memluk.js",
-     "sha": "ecdfcebf24404a5c",
-     "bayt": 139570
+     "sha": "c0e9771b24a80f89",
+     "bayt": 139896
     },
     {
      "yol": "data/kronoloji_kirim.js",
@@ -231,7 +231,7 @@
      "bayt": 99909
     }
    ],
-   "bayt": 257511
+   "bayt": 257837
   },
   {
    "paket": "data/paket_08.js",
@@ -243,16 +243,16 @@
     },
     {
      "yol": "data/kronoloji_fransa.js",
-     "sha": "efc266d98f6b2918",
-     "bayt": 159016
+     "sha": "45935091693c8346",
+     "bayt": 159125
     },
     {
      "yol": "data/kronoloji_almanya.js",
-     "sha": "0990f4649322caf0",
-     "bayt": 115260
+     "sha": "bc652ef55dfe9171",
+     "bayt": 115622
     }
    ],
-   "bayt": 484375
+   "bayt": 484846
   },
   {
    "paket": "data/paket_09.js",
@@ -319,28 +319,28 @@
     },
     {
      "yol": "data/kronoloji_italya.js",
-     "sha": "80dd47b926d9007e",
-     "bayt": 170257
+     "sha": "b9a59a93a0fa4b02",
+     "bayt": 179627
     },
     {
      "yol": "data/kronoloji_ispanya.js",
-     "sha": "33eaf5babf3068ae",
-     "bayt": 119987
+     "sha": "20e802b2230aa9a8",
+     "bayt": 121185
     },
     {
      "yol": "data/kronoloji_portekiz.js",
-     "sha": "7b946341defac2cc",
-     "bayt": 77846
+     "sha": "16445ac97180f921",
+     "bayt": 78107
     },
     {
      "yol": "data/kronoloji_cin.js",
-     "sha": "d1927f77c479422b",
-     "bayt": 106832
+     "sha": "891db972bf488fe5",
+     "bayt": 106910
     },
     {
      "yol": "data/kronoloji_hindistan.js",
-     "sha": "65a421a02c8c65f6",
-     "bayt": 116425
+     "sha": "ed62febc441e8985",
+     "bayt": 119258
     },
     {
      "yol": "data/kronoloji_sinir_polonya_1915.js",
@@ -439,8 +439,8 @@
     },
     {
      "yol": "data/kronoloji_sinir_karayip_adalar.js",
-     "sha": "7655def3c198899c",
-     "bayt": 14257
+     "sha": "1fe77254714ac720",
+     "bayt": 18129
     },
     {
      "yol": "data/kronoloji_sinir_adalar_dogu_asya.js",
@@ -498,7 +498,7 @@
      "bayt": 21176
     }
    ],
-   "bayt": 3818157
+   "bayt": 3834647
   },
   {
    "paket": "data/paket_10.js",
@@ -521,13 +521,13 @@
    "kaynak": [
     {
      "yol": "data/kronoloji_altinorda.js",
-     "sha": "438886bbbcb08d32",
-     "bayt": 44736
+     "sha": "e94e04b0b85dfc19",
+     "bayt": 45088
     },
     {
      "yol": "data/kronoloji_hollanda.js",
-     "sha": "ceb36ff09b199694",
-     "bayt": 40262
+     "sha": "cbf80df2197f85d6",
+     "bayt": 42095
     },
     {
      "yol": "data/kronoloji_isvec.js",
@@ -536,13 +536,13 @@
     },
     {
      "yol": "data/kronoloji_japonya.js",
-     "sha": "95c135ad8526530d",
-     "bayt": 73356
+     "sha": "26b7635738021833",
+     "bayt": 74202
     },
     {
      "yol": "data/kronoloji_misir.js",
-     "sha": "81c51984203baa5d",
-     "bayt": 109927
+     "sha": "3c63cbb52c6732b4",
+     "bayt": 111271
     },
     {
      "yol": "data/kronoloji_ozbek.js",
@@ -551,19 +551,19 @@
     },
     {
      "yol": "data/kronoloji_timurlu.js",
-     "sha": "f390cc722aaf0285",
-     "bayt": 28383
+     "sha": "fd22171ce2641049",
+     "bayt": 28461
     }
    ],
-   "bayt": 345910
+   "bayt": 349969
   },
   {
    "paket": "data/paket_12.js",
    "kaynak": [
     {
      "yol": "data/kronoloji_anadolu.js",
-     "sha": "8154089b4d91c573",
-     "bayt": 176159
+     "sha": "8a3890aabe2372b4",
+     "bayt": 176315
     },
     {
      "yol": "data/kronoloji_arabistan.js",
@@ -577,33 +577,33 @@
     },
     {
      "yol": "data/kronoloji_balkan.js",
-     "sha": "c16887d38a777190",
-     "bayt": 149210
+     "sha": "bdcdc80ca0c6073f",
+     "bayt": 152648
     },
     {
      "yol": "data/kronoloji_dogu_afrika.js",
-     "sha": "f4e819d94796261b",
-     "bayt": 236340
+     "sha": "a5ed8e09318892c3",
+     "bayt": 236401
     },
     {
      "yol": "data/kronoloji_guney_asya.js",
-     "sha": "ee4776184c242af8",
-     "bayt": 128190
+     "sha": "9d05c9ec5e606b0e",
+     "bayt": 133503
     },
     {
      "yol": "data/kronoloji_gurcistan.js",
-     "sha": "5b02c4c7d4230998",
-     "bayt": 35951
+     "sha": "8c65afb07e8a1a2e",
+     "bayt": 36744
     },
     {
      "yol": "data/kronoloji_iran_ardillari.js",
-     "sha": "0cc41bfd81d5a98a",
-     "bayt": 160552
+     "sha": "c2417276887510f6",
+     "bayt": 160630
     },
     {
      "yol": "data/kronoloji_italya_sehir.js",
-     "sha": "d49ed06e4f879138",
-     "bayt": 160170
+     "sha": "12740dbae8726f47",
+     "bayt": 160426
     },
     {
      "yol": "data/kronoloji_katalan.js",
@@ -672,8 +672,8 @@
     },
     {
      "yol": "data/kronoloji_orta_asya.js",
-     "sha": "5295fa0b3b96074e",
-     "bayt": 201107
+     "sha": "3725e2b939da9c42",
+     "bayt": 201185
     },
     {
      "yol": "data/kronoloji_rodos_sovalyeleri.js",
@@ -687,8 +687,8 @@
     },
     {
      "yol": "data/kronoloji_sirbistan.js",
-     "sha": "1bf9bb577b59d925",
-     "bayt": 35255
+     "sha": "3e82ab7219bff106",
+     "bayt": 35376
     },
     {
      "yol": "data/kisiler.js",
@@ -701,7 +701,7 @@
      "bayt": 173288
     }
    ],
-   "bayt": 2038407
+   "bayt": 2048297
   },
   {
    "paket": "data/paket_13.js",
@@ -2462,8 +2462,8 @@
     },
     {
      "yol": "data/kronoloji_cok_once1281_dogu_asya.js",
-     "sha": "c43b4c3a6d077c90",
-     "bayt": 133915
+     "sha": "67159b3fa460c0c9",
+     "bayt": 134569
     },
     {
      "yol": "data/kronoloji_cok_ms1_1000_ortaavrupa_italya.js",
@@ -2542,8 +2542,8 @@
     },
     {
      "yol": "data/kronoloji_cok_ince_bati_afrika.js",
-     "sha": "8bb2036c693278ab",
-     "bayt": 20632
+     "sha": "e0b7ff40ea98f401",
+     "bayt": 20710
     },
     {
      "yol": "data/kronoloji_cok_safrika_denetim_1028.js",
@@ -2586,7 +2586,7 @@
      "bayt": 29879
     }
    ],
-   "bayt": 3549061
+   "bayt": 3549793
   },
   {
    "paket": "data/paket_32.js",
