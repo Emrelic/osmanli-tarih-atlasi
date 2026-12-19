@@ -1281,6 +1281,56 @@ function _dYaslaHazirla(gun) {
 // Hesabın kendisi (üreteç). Gövdesi 24 Eylül öncesindeki `_dYaslaGuncelle`nin
 // hesap kısmıyla BİREBİR aynıdır; fark: forEach → for (yield edebilmek için) ve
 // her ağır adımdan sonra `yield`.
+// 18 Aralık 2026 — YASLAMA HIZI: şerit ∩ ülke gövdesi, gövdenin (Rusya gibi yüz bin
+// köşeli) tamamını polygon-clipping'e sokuyordu; 2000-01-01'de ~359 hat × 4 kesişim
+// dakikalar sürüyordu. Kesişim yalnız şerit kutusunda anlamlıdır:
+// A ∩ B = kırp(A, kutu(B)) ∩ B. Kutuya 1° pay verilir (kırpma kenarı B'ye değmesin).
+// Kutuya değmeyen poligon atılır; büyük halkalar Sutherland–Hodgman ile kırpılır.
+function _dKutuyaKirp(mp, kt, pay) {
+  var x0 = kt[0] - pay, y0 = kt[1] - pay, x1 = kt[2] + pay, y1 = kt[3] + pay;
+  function halka(r) {
+    var o = r;
+    for (var e = 0; e < 4; e++) {
+      var gir = o.slice(0, o.length - 1), cik = [];
+      if (gir.length < 3) return null;
+      for (var i = 0; i < gir.length; i++) {
+        var a = gir[i], b = gir[(i + 1) % gir.length];
+        var da = e === 0 ? a[0] - x0 : e === 1 ? x1 - a[0] : e === 2 ? a[1] - y0 : y1 - a[1];
+        var db = e === 0 ? b[0] - x0 : e === 1 ? x1 - b[0] : e === 2 ? b[1] - y0 : y1 - b[1];
+        if (da >= 0) cik.push(a);
+        if ((da >= 0) !== (db >= 0)) {
+          var t = da / (da - db);
+          cik.push([a[0] + t * (b[0] - a[0]), a[1] + t * (b[1] - a[1])]);
+        }
+      }
+      if (cik.length < 3) return null;
+      o = cik.concat([cik[0]]);
+    }
+    return o;
+  }
+  var sonuc = [];
+  for (var pi = 0; pi < mp.length; pi++) {
+    var poly = mp[pi], d = poly[0];
+    var a0 = Infinity, b0 = Infinity, a1 = -Infinity, b1 = -Infinity;
+    for (var i = 0; i < d.length; i++) {
+      var c = d[i];
+      if (c[0] < a0) a0 = c[0]; if (c[0] > a1) a1 = c[0];
+      if (c[1] < b0) b0 = c[1]; if (c[1] > b1) b1 = c[1];
+    }
+    if (a1 < x0 || a0 > x1 || b1 < y0 || b0 > y1) continue;
+    if (d.length < 64 || (a0 >= x0 && a1 <= x1 && b0 >= y0 && b1 <= y1)) { sonuc.push(poly); continue; }
+    var dis = halka(d);
+    if (!dis) continue;
+    var yeni = [dis];
+    for (var h = 1; h < poly.length; h++) { var ic = halka(poly[h]); if (ic) yeni.push(ic); }
+    sonuc.push(yeni);
+  }
+  return sonuc;
+}
+function _dKesisimKirpik(serit, govde) {
+  if (!serit.length || !govde.length) return _dPc("intersection", [serit, govde]);
+  return _dPc("intersection", [serit, _dKutuyaKirp(govde, _dKutu(serit), 1)]);
+}
 function* _dYaslaAdim(gun, isler, atlanan, imza, sonucAnahtari) {
   // 1) kayıt başına ham yamalar (gövde+hat+küme değişmedikçe önbellekten)
   var yamalar = [], govde = {}, yaslanan = {}, kume = null, yamaAtlanan = [];
@@ -1299,15 +1349,15 @@ function* _dYaslaAdim(gun, isler, atlanan, imza, sonucAnahtari) {
                                           isgal.slice(0, 5).join(", ") + ")" };
         }
         // sağ tarafın sol şeride taşan gövdesi → sol tarafa geçer
-        var a = _dPc("intersection", [s.sol, x.gr.poli]);
+        var a = _dKesisimKirpik(s.sol, x.gr.poli);
         // sol tarafın sağ şeride taşan gövdesi → sağ tarafa geçer
-        var b = _dPc("intersection", [s.sag, x.gs.poli]);
+        var b = _dKesisimKirpik(s.sag, x.gs.poli);
         yield;
         // YÖN DOĞRULAMASI: `sol_taraf` beyanı ters ya da hat yanlış yöne
         // çizilmişse yaslama gövdeleri TAKAS ederdi. Her iki tarafın gövdesi
         // kendi yanında, öbür yandakinden BÜYÜK olmalı; değilse dokunulmaz.
-        var solDogru = _dAlanKm2(_dPc("intersection", [s.sol, x.gs.poli])), solYanlis = _dAlanKm2(b);
-        var sagDogru = _dAlanKm2(_dPc("intersection", [s.sag, x.gr.poli])), sagYanlis = _dAlanKm2(a);
+        var solDogru = _dAlanKm2(_dKesisimKirpik(s.sol, x.gs.poli)), solYanlis = _dAlanKm2(b);
+        var sagDogru = _dAlanKm2(_dKesisimKirpik(s.sag, x.gr.poli)), sagYanlis = _dAlanKm2(a);
         // Tek yan taşması ters beyan DEĞİLDİR (Emre, 24 Eylül — AT–HU/FR–CH
         // 1923): Burgenland'de Avusturya noktası yok ⇒ Macar gövdesi hattın öbür
         // yanında kendi yanındakinden BÜYÜK; eski kural tam da düzeltilmesi
