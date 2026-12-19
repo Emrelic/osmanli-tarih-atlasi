@@ -1,13 +1,13 @@
-# EMRELIC raporu — 19.12.2026 23:35 — EMRELIC 19 ARALIK
+# EMRELIC raporu — 20.12.2026 — EMRELIC 19 ARALIK
 ## Yapılan (dal + commit)
-- Kronoloji boşluk dalgası 1: emrelic-kron-bosluk-1219 @d2baf7b52 (origin'de): 16 devlete 85 madde; KASA reddi giderildi (25 odak_yer kaldırıldı, paket yenile + damga); odak_olc 0, denetle_yayin temiz (çıkış 0). Tavan açılmadı.
-- Eski EMRELIC CLI oturumları 14/16/17/18 Aralık kapatıldı (PID 4184, 13264, 7280, 2708; Emre "kapat" dedi). 19 Aralık (8892) açık.
+- ① Yaslama ölçümü (Windows/Chrome, origin/main 34bae3a62; eski WIP 524927b10): 1923-09-01 261 kayıt/121 atlanan/kesim hatası 0 (84,5 sn); 2000-01-01 431 kayıt/91 atlanan/kesim hatası 0 (225 sn). MAC'in 355/497'si burada yok ⇒ ortam/sürüm farkı; sebep MAC konsolundan okunmalı (borçta tarif). Motor dosyalarına dokunulmadı.
+- ② Dalga 2: emrelic-kron-bosluk2-1220 (yerel commit, itme bekliyor): 8 devlete 32 madde (frigya 3, dogu-anglia 4, shs 2, oran-1 2, maldivler 7, tazmanya 3, timor 4, yanomami 7); denetle 0, odak_olc 0, denetle_yayin 0. 11 madde yalnız özetten okunduğu için alınmadı.
+- Dalga 1 (emrelic-kron-bosluk-1219 d2baf7b52) main'e girmiş.
 ## Yapılmakta / yarım
-- Yok (dal KASA'ya yeniden bildirilmeyi bekliyor: kapı kararı KASA'nın).
-- 98 eski worktree: commit'siz dosyalı (çoğu 33-40 dosya, agent-*), itilmemiş commit 0; ana checkout C:\atlas 2205 commit'siz dosya. Silinmedi, sahibi Emre kararı.
+- Dalga 2 dalı origin'e itilmedi (itme onayı bekleniyor).
 ## Yapılacak
-- Yaslama "kesim hatası" araştırması (MAC 1923-09-01 ve 2000-01-01); dalga 2 (Aborijin/Amazon). İkisi de koordinatör emrini bekliyor.
+- 18 sıfır maddeli kayıt (ma-in, kataban, 7 Aborijin, 9 Amazon/Güney Koni): hakemli kaynak havuzu dar; koordinatör kararı.
 ## Emre'den beklenen
-- künye f/t çelişki kararları (CELISKI-DEFTERI); luwu Matano kaynak s.5 kontrolü; worktree silme onayı (emrelic-kron-bosluk-1219 yerel worktree'si ExitWorktree'de silinemedi: yerel dal adı farklı).
-## Ölçülemeyen
-- Remote Control, oturum başlığı, arşivleme: bu ortamda oturum araçları yok (yapılamadı); uzaktaki eski oturumları arşivleyemedim.
+- Dal itme onayı (emrelic-kron-bosluk2-1220); künye çelişki kararları (CELISKI-DEFTERI); luwu Matano s.5.
+## Ölçülemeyen / uyarı
+- UMIT dalı (umit-kron-bosluk-1219) kimlikleri m-039477…m-039744 main ve bu dalla çakışıyor; UMIT rebase + yeniden kimlik atamalı.
