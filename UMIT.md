@@ -1,11 +1,11 @@
-# UMIT raporu — 19.12.2026 15:40 — UMIT koordinatör devri [72d48e]
-## Yapılan
-Devralındı: GENEL.md (19.12 15:30) + UMIT.md (18.12 11:15) okundu; devir.py olc --ad UMIT koşuldu. Önceki iş: umit-hat-1217, umit-kart-liste-1217 (851 kart / GENEL'de 683 kart bekler).
+# UMIT raporu — 19.12.2026 23:30 — UMIT 19 ARALIK [72d48e]
+## Yapılan (dal + commit)
+umit-kron-bosluk-1219 @dcbc9d42d, origin'de (Emre onayıyla 2 kez itildi; main'e DEĞİL). BOŞLUK DALGA 1 (14 devlet, 149 madde) + DALGA 2 (19 devlet, 120 madde; C 75, D 45) + Mecklenburg künyesi t→1918-11-14 (5359caa7d) + odak düzeltmesi (80 çözülmeyen yer_id → 0; 29 çevrildi, 51 kaldırıldı). denetle temiz (çıkış 0); tavan uyarıları (556>436, 6711>5938) main 835138fa7'de aynı, dalın değil. denetle_yayin: yeni odak 0; kalan ✗ yalnız üretilmiş (paket_05, damga) → KASA kapısı üretir. KASA 19 ARALIK'a bildirildi. Emekli (Emre onayıyla, PID alt ağacıyla): UMIT 14/16/17/18 ARALIK.
 ## Yapılmakta / yarım
-Süren süreç 0, stash 0, itilmemiş commit 0, tek worktree (atlas main, HEAD 7f4692430; origin/main'in 3086 commit gerisinde değil—ölçüm fetch sonrası HEAD..origin/main=3086, yerel main bayat). Commit'siz 5 dosya: umit19_2s_belirsiz.tsv, umit19_2t.tsv, umit19_2t_lab.tsv, umit19_uclu.tsv, bash.exe.stackdump — izlenmiyor, silinmedi (silme Emre kararı).
+Süren süreç 0, stash 0, itilmemiş commit 0. Commit'siz yalnız C:\atlas (main): umit19_2s_belirsiz.tsv, umit19_2t.tsv, umit19_2t_lab.tsv, umit19_uclu.tsv, bash.exe.stackdump (silme Emre kararı).
 ## Yapılacak
-Kart teyidi (kapsam/pay bekleniyor) ve 1878-85 sınır dilimi: görev bekleniyor.
+Dalga 3 YOK (TDV/Chrome erişimi bekler): cerkez %17, tenuh %11, yenisey-kirgiz 0 madde, kraliyet-prusyasi %23, Benin %17. Künye önerileri (cizre-botan, urgell, halkulvad, oran-2) BORC-DEFTERI'nde, uygulanmadı.
 ## Emre'den beklenen
-umit19_*.tsv + bash.exe.stackdump silinsin mi · kart teyidi kapsamı · GitHub anahtarı.
+umit19_*.tsv + bash.exe.stackdump silinsin mi · 683 kart (bu hafta beklesin) · TDV/Chrome erişimi.
 ## Ölçülemeyen
-list_sessions/get_usage/set_remote_control/archive_session araçları bu oturumda yüklü değil: oturum adı, Remote Control, bu makinedeki eski oturumların emekli edilmesi, haftalık kullanım ölçülemedi. ListAgents'te bu makineye ait eski UMIT oturumları ([0d85a8] waiting, [2029d4] idle, [70c562] idle) makine ayrımı yapılamadığı için dokunulmadı.
+list_sessions/archive_session/set_remote_control araçları bu oturumda yok: Remote Control bu oturumda `--remote-control` bayrağıyla açık (pid 11340) ama araçla teyit edilemedi; eski offline oturumların (8/9/11/12 ARALIK, KASIM) arşivi yapılamadı; `remote-control --name UMIT` (17700) eczane sunucusu olabilir, dokunulmadı.
