@@ -1292,7 +1292,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["mimari","kultur","imar","konu-kultur","konu-imar"],
   yer_id:"Modena",
   d:"Francesco I, Bartolomeo Avanzini'ye yeni başkente yakışır bir saray yaptırdı; yapı, taşra kasabası görünümündeki Modena'yı bir hükümdar şehrine çevirmeyi amaçlıyordu. Bernini ve Borromini'nin tasarıma görüş verdiği kaydedilir. Este'nin küçülen gücü, mimarîde telafi arıyordu.",
-  kaynak:"Enciclopedia Italiana «MODENA» (Longhena, Fava, Sorbelli ve ark.; 1934), https://www.treccani.it/enciclopedia/modena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1635 (EI Modena: saray 1635'te başlandı; Francesco I 1634'te kaleyi yaptırdı) [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
+  kaynak:"Dizionario Biografico degli Italiani, AVANZINI, Bartolomeo Luigi (Treccani), https://www.treccani.it/enciclopedia/bartolomeo-luigi-avanzini_(Dizionario-Biografico)/ (19.12.2026 okundu): 1634 (Vedriani: 1634te saray başlamıştı) · Önceki: Enciclopedia Italiana «MODENA» (Longhena, Fava, Sorbelli ve ark.; 1934), https://www.treccani.it/enciclopedia/modena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1635 (EI Modena: saray 1635'te başlandı; Francesco I 1634'te kaleyi yaptırdı)", ic_not: "Hakemli karar 19.12.2026 (HAVVA, #193): atlas tarihi kaldı. 1634 teyitli." },
 
 { kimlik:"m-012533","toprak":false,  taraflar:["ferrara"], t:"1650-01-02",
   b:"Bernini'nin Francesco I büstü — Barok portre heykelinin şaheseri",
