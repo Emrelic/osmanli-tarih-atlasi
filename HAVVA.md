@@ -1,15 +1,15 @@
-# HAVVA raporu — 2026-12-19 (4) — HAVVA 18 ARALIK
+# HAVVA raporu — 2026-12-19 (5) — HAVVA 18 ARALIK
 ## Yapılan
-- main'de: Lahsa, #193 ana liste, İtalya, Japonya, Hint-Akdeniz ve kalan 48 maddenin kaynak dalları.
-- KASA'ya hazır, ikisi de denetle 0 ve odak 0: havva-kunye-kaynak-1219 (9d6295e6a) ve üstünde havva-kunye-uc-1219 (89baf1f97). Sonuncusu ikisini de getirir.
-- #193, künye kronolojisi: 177 'bulunamadı' maddenin 66'sına kaynak, 56'sı bulunamadı, 55'ine bakılmadı. Toplam 'bulunamadı' 493'ten 199'a indi.
-- Günü künye ucuyla aynı olan 868 boş kaynaklı madde: 103'üne künyenin kaynağı yazıldı (19 gün, 84 yıl düzeyinde), 765'ine dokunulmadı (denetim/KUNYE-UC-1219.md).
-- Modena 1281-1336 sahibi düzeltildi; koşu 1219'un dalında (havva-kosu1219-veri-1218, b743ff026). denetle 2: ihlal yok, ölçülemeyen yalnız Rusya-Abhazya hattı. main'e alınmaz, koşuyu bekler.
+- main'de (KASA bildirdi, fbb66b7e): dokuz dalın hepsi; sonuncusu havva-kunye-uc-1219.
+- KASA'ya hazır: havva-italya-balkan-1219 (12fd5bace), denetle 0 ve odak 0. İtalya ve Balkanlar künyelerindeki 184 boş kaynaklı maddenin 152'sine kaynak (51 gün, 11 ay, 53 yıl, 9 olay düzeyinde, 28 çelişkili), 31'i bulunamadı, 1'ine bakılmadı.
+- Hakemli karar: Kefe kolonisi 1346 → 1266, Sakız Maona idaresi 1455 → 1346-06-15 (dört madde; harita zaten doğruydu). Venedik'in Kıbrıs'ı alışında atlas yılı 1489 kaldı.
+- Modena 1281-1336 sahibi koşu 1219'un dalında (havva-kosu1219-veri-1218, b743ff026). denetle 2: ihlal yok, ölçülemeyen yalnız Rusya-Abhazya hattı. main'e alınmaz, koşuyu bekler.
 ## Yapılmakta / yarım
-- #193 bu oturumda. 45 çelişki ikinci kaynak bekliyor (Ç-ITALYA, JAPONYA, HINT, AKDENIZ, KALAN, KUNYE-1219).
+- #193 bu oturumda. 70 çelişki ikinci kaynak bekliyor (Ç-ITALYA, JAPONYA, HINT, AKDENIZ, KALAN, KUNYE, BOS-1219).
 ## Yapılacak
-- Kaynağı boş 1.734 künye maddesi araştırma ister; sıra B-KAYNAK-1219h'de (önce Balkanlar, Anadolu, İran, Doğu Avrupa, İtalya).
-- İtalya şehirleri metin notları (denetim/ITALYA-METIN-1219.md); Menorka ve Gakusei metinleri.
+- Kaynağı boş 1.551 künye maddesi (B-KAYNAK-1219h). Anadolu ve İran'ı koordinatör TDV'yi açabilen makineye verecek, HAVVA başlamaz.
+- 107 madde kaynak olarak yalnız atlasın kendi dosyasını gösteriyor (B-OZKAYNAK-1219).
+- Metin sorunları: B-METIN-1219, denetim/ITALYA-METIN-1219.md, Menorka, Gakusei. Çeviri kuyruğu açar, toplu yapılmalı.
 - Koşu inişinde paketlemeden hemen sonra çeviri turu (D-HAVVA-POLIS-1219a, B-KAYNAK-1219).
 - Koşudan sonra: Transdinyester, Abhazya ve Filistin kareleri; T7; #265.
 ## Emre'den beklenen
