@@ -2329,7 +2329,7 @@ window.OLAY_TARAF = {
  "1862-05-16|El-Hâc Ömer Hamdullahi'yi aldı — Mâsînâ Devleti'nin sonu": ["tekrur","massina"],
  "1866-07-03|Königgrätz (Sadowa) Muharebesi: Prusya Avusturya ve Saksonya'yı yendi": ["prusya","habsburg","saksonya","alman-konfederasyonu"],
  "1866-08-23|Prag Barışı: Avusturya Venedik dışındaki topraklarını korudu, Prusya Schleswig-Holstein'ı aldı": ["prusya","habsburg","alman-konfederasyonu"],
- "1866-10-18|Cizzah'ın (Jizzakh) Rusya'ya düşüşü — Buhara Emirliği'nin Sirderya hattındaki son kalesi": ["buhara","rusya"],
+ "1866-10-30|Cizzah'ın (Jizzakh) Rusya'ya düşüşü — Buhara Emirliği'nin Sirderya hattındaki son kalesi": ["buhara","rusya"],
  "1867-02-17|Macar anayasal hükûmeti yeniden kuruldu — Andrássy Gyula başbakan": ["habsburg","macaristan-habsburg"],
  "1867-06-08|Franz Joseph ve Elisabeth Buda'da Macaristan kralı ve kraliçesi olarak taç giydi": ["habsburg","macaristan-habsburg"],
  "1867-06-08|I. Franz Joseph Budapeşte'de Macaristan kralı olarak taç giydi — ikili monarşi (Avusturya-Macaristan) tamamlandı": ["habsburg","macaristan-habsburg"],
