@@ -33,3 +33,14 @@ Teyit için **Claude in Chrome (Emre'nin Chrome'u)** ile Treccani/HLS/TDV/DergiP
 
 ## Maliyet
 Haftalık: başlangıç %38. İki ajan ~200 bin token; bu oturum ~190 bin bağlam. Haftalık % sonda ölçülür.
+
+## Chrome teyit eki (19.12.2026)
+Claude in Chrome ile Treccani okundu (açılıyor); yalnız 3 olgu teyit edildi, her biri TEK kaynakla (çift teyit değil). Kalan olgular hâlâ OKUNAMADI.
+
+| Olgu | Hüküm | Kaynak |
+|---|---|---|
+| O12 Benevento 1809-14 | GERÇEK DEĞİL (sahip papalık değil; Talleyrand prensliği 1806) | Treccani "Benevento" |
+| O11 Avignon+Comtat | GERÇEK (kısmen); Avignon f=1281 erken, 1348 olmalı | Treccani "Avignone" |
+| O20 Franche-Comté | GERÇEK (kısmen); t=1674 fiilî / 1678 hukukî çelişkisi | Treccani "Franca contea" |
+
+Prusya (O05/O06) sayfası metin kesildiği için okunamadı. TDV/HLS/DergiPark/ICTY denenmedi.
