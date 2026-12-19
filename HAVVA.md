@@ -1,14 +1,13 @@
-# HAVVA raporu — 2026-12-19 15:45 — HAVVA koordinatör [40e8b3]
-## Yapılan
-- Devralındı: HAVVA 18 ARALIK raporu (09:30) okundu; önceki işler: havva-ozkaynak-1219 main'de, havva-dogu-avrupa-1219 + havva-hakem-1219 KASA'ya bildirilmişti.
-- Kayıp taraması: havva-kosu1219-veri-1218 (802df4434) origin'e itildi; borc-dagitici-1217 (1 commit) yedek-havva-1219/borc-dagitici-1217 olarak yedeklendi.
-## Yapılmakta / yarım
-- 2 denetle.py süreci HAVVA'da çalışıyor (PID 197380/198740, benim değil — dokunulmadı).
-- 46 açık çelişkinin 22'sine bakılmadı (B-HAKEM-1219). #193.
-- Commit'siz: ana ağaçta denetim/KOSU38-DENETLE-1115.txt, veri-kaynak/geoboundaries-adm0/ (sahibi belirsiz, dokunulmadı); ek-okuma-alman-1214'te 1 commit'siz dosya.
+# HAVVA raporu — 2026-12-19 23:30 — HAVVA 19 ARALIK [40e8b3]
+## Yapılan (dal + commit)
+- havva-kosu1219-veri-1218 ucu abc459a22, origin'de (itilmemiş yok); koşu 1219'u bekler, main'e girmez. İçinde: Tunus 11 Ekim 1573, 22 çelişki turu (9 kapandı, 13 teyitsiz), 35 arkeoloji kaynağı.
+- borc-dagitici-1217 → yedek-havva-1219/borc-dagitici-1217.
+- Eski oturumlar Emre onayıyla kapatıldı (9: remote-control HAVVA, HAVVA 14/16/17/18, #239 #245 #247 #260; yalnız PID ve alt ağaç). Kalan: HAVVA 19. [c82882] bu makinede süreç olarak yok; ListAgents'te görünüyorsa araç yok, arşivlenemedi.
+## Yarım
+- Commit'siz: ana ağaçta 1 dosya (denetim/KOSU38-DENETLE-1115.txt), ek-okuma-alman-1214'te 1 dosya; sahibi belirsiz, dokunulmadı. Süren atlas süreci 0.
 ## Yapılacak
-- Koşu 1219 tarihi gelince Tunus 11 Ekim 1573 madde+harita birlikte; TDV'li makineye 4 madde (Bucaş, Küçük Kaynarca, 93 Harbi, Azak).
+- 13 teyitsiz çelişki TDV'li makine bekliyor; arkeoloji nokta kaynakları + üretici betik onarımı (B-OZKAYNAK-1219).
 ## Emre'den beklenen
-- Koşu 1219 tarihi; #224 a/b; #194 #206 #260 arşivi; #247; ek-okuma-alman-1214 commit'siz klasör.
+- Koşu 1219 tarihi; #224 a/b; #194 #206 #260 arşivi.
 ## Ölçülemeyen
-- Bu oturumda list_sessions/get_usage/set_session_title/set_remote_control araçları yok: başlık, Remote Control, haftalık kullanım ve eski oturum arşivi yapılamadı.
+- Oturum arşiv/başlık/RC/get_usage araçları yok.
