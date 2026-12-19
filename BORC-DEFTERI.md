@@ -1758,3 +1758,12 @@ Hakem bekleyen gün çelişkileri (kartlar DEĞİŞMEDİ, ic_not'ta beyanlı; ü
 | No | Tarih | Makine/oturum | Başlık | Ayrıntı | Bekleyen (kişi/koşul) | Durum |
 |---|---|---|---|---|---|---|
 | C-UMIT-1219-kart683 | 19.12 | UMIT 19 ARALIK | 851 kartlık ikinci onay teyidinden 168'i yapıldı (27 çift, 77 kısmi, 7 uyuşmaz, 57 okunamadı); kalan 683 kart BU HAFTA tam teyide sokulmuyor (MACAIR 18 ARALIK-B kararı; çift oranı %16, ~13-14 bin token/kart) | Gün/sınır etkili öncelik listesi: denetim/KART-TEYIT-KALAN-GUN-SINIR-1219.tsv (27 sebep-sonuç kartı); tamamı: denetim/KART-TEYIT-KALAN-TUMU-1219.tsv. Kısmi/okunmadı çıkan kartlar tekrar denenmez (okunamayan: Chrome ile TDV/Cambridge/OUP gerekir). | Haftalık token payı (genel koordinatör ölçer) · hakem listesi Emre'ye | açık |
+
+## Enklav/eksklav taraması (19.12.2026, dal claude/enklav-tarama-1219-9e9bb9)
+
+| No | Tarih | Makine/oturum | Başlık | Ayrıntı | Bekleyen (kişi/koşul) | Durum |
+|---|---|---|---|---|---|---|
+| C-ENKLAV-1219-1 | 19.12 | MAC enklav taraması | Karada kopuk 651 satırın gerçekliği **denenmedi** | Parça 2 (Avrupa/Akdeniz 1500–2000) 159, Parça 3 (öteki kıtalar) 251, Parça 4 (1500 öncesi) 241. Liste `denetim/ENKLAV-TARAMA-1219.tsv`, `gerceklik=SINANMADI` | Genel koordinatörün devam kararı, haftalık token payı | açık |
+| C-ENKLAV-1219-2 | 19.12 | MAC enklav taraması | 90 dar koridorun gerçekliği **denenmedi** | `denetim/ENKLAV-TARAMA-1219-koridor.tsv` | Parça 2–4 ile birlikte | açık |
+| C-ENKLAV-1219-3 | 19.12 | MAC enklav taraması | San Marino 1463–2000: Urbino çevresi San Marino boyalı | Ölçüm: 3.437 km², içinde San Marino noktası yok; düzeltme yapılmadı | Ayrı düzeltme işi | açık |
+| C-ENKLAV-1219-4 | 19.12 | MAC enklav taraması | Atlasta noktası olmayan enklav adayları | Campione, Llivia, Baarle, Musandam, Temburong, Cabinda, Vatikan; kaynak **denenmedi** | Akademik kaynak | açık |
