@@ -1439,3 +1439,5 @@ Hiçbir kartın günü kaynak çifti olmadan DEĞİŞTİRİLMEDİ; hepsi kartın
 Çift teyitli (kart değişikliği gerektirmez, beyanlı): antlasma4-bukovina-1775 (Ungureanu 2025) · ingiltere-armada-1588 (Adams 1988) · antlasma4-memluk-1491 (yalnız yıl düzeyinde; Tunus elçisi Molla Arap, '15 yıl' hükmü ve 1491-05-01 günü teyitsiz).
 
 BORÇ — parti 5'te ikinci kaynağı OKUNAMAYAN 15 kart (tekrar denenmez): fatimi · danimarka ×2 (kopenhag-1658 ve bir başkası; bu turda yeni kaynak aranmadı) · topkapi · bocskai · sian · antlasma4-venedik-1503 · zuo · japonya · hb2-friedrich-silezya-notlari-1740 (aranmadı) · ziyadi · hindistan-1858 · üstünlük-1534 · çin-ahmed-1282 (parliament.uk 403) · manastir dışı. Nedenler: TDV 403, ham PDF'in metin katmanı çıkmadı, Setton zaman aşımı, bağımsız kaynak bulunamadı.
+
+ÇELİŞKİ (enklav P2, 19.12.2026, açık): Gyula düşüş günü 1566-09-02 (atlas) / 1566-09-10 (MNL arşiv listesi, okunmadı) · Ada Kaleh devri Trianon 1920 / Lozan 1923 · Kaliningrad kopukluk başlangıcı 1990-03-11 / 1991-09 / 1991-12 · Freiburg Fransa 1677-1679 (atlas) / 1677-1697 (Nimwegen 1679, Ryswick 1697). Hakemli okuma yapılmadı (kaynaklar okunamadı).
