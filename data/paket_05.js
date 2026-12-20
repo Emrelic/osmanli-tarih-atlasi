@@ -1761,8 +1761,8 @@ window.DEVLETLER = [
     { kimlik:"m-029936", odak_yer:["Bükreş"], t:"1947-02-10", tur:"antlasma", b:"Paris Barış Antlaşması: Romanya Besarabya ve Kuzey Bukovina kaybını onayladı, Kuzey Erdel'i geri aldı", kaynak:"https://api.parliament.uk/uk-treaties/ (Paris barış antlaşmaları; doğrudan sayfa doğrulanmadı)" }
   ]
 },
-{ id:"arnavutluk-bagimsiz", ad:"Arnavutluk Prensliği (Bağımsız)", tur:"devlet", bolge:"balkanlar",
-  f:"1912-11-28", t:"1939-04-07",  baskent:"Vlorë (Avlonya) → Tiran", harita:"arnavutluk",
+{ id:"arnavutluk-bagimsiz", ad:"Arnavutluk Krallığı (Bağımsız Devlet: Prenslik → Cumhuriyet 1925 → Krallık 1928)", tur:"devlet", bolge:"balkanlar",
+  f:"1912-11-28", t:"1939-04-07",   baskent:"Vlorë (Avlonya) → Tiran", harita:"arnavutluk",
   ozet:"Balkan Savaşları sırasında ilan edilen bağımsızlık; büyük güçlerin Londra Konferansı'yla sınırları çizildi. Ortaçağ İskender Bey direnişinden (bkz. [[arnavutluk-iskenderbey]]) ayrı, modern ulus-devlet kaydı. (1939'da İtalya'ca işgal ve ilhak edildi — USHMM; 1925 cumhuriyet, 1928 krallık aynı künyede. Ardılı [[arnavutluk-halk-cumhuriyeti]].)",
   kaynak:"arnavutluk",
   kronoloji:[
@@ -5353,6 +5353,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"macaristan-naiplik", ad:"Macaristan (1918 Sonrası: Cumhuriyet → Naiplik)", tur:"devlet", bolge:"orta-avrupa",
+  
   f:"1918-11-16", t:"1946-02-01",  baskent:"Budapeşte", harita:"macaristan",
   ozet:"Avusturya-Macaristan'ın dağılmasıyla önce demokratik cumhuriyet, ardından kısa ömürlü bir Sovyet cumhuriyeti olarak kurulan, Romanya işgali sonrası kralsız bir krallığa (Horthy naipliği) dönüşen devlet (1923 sonrasında da sürdü, 1944'e dek). (1945 ufkundan sonra da sürdü — t: pencere ucu.)",
   kaynak:"macaristan",
