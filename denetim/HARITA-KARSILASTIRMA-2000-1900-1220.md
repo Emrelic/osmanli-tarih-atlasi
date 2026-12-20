@@ -16,14 +16,14 @@ değişim tarihleri (1918, 1923, 1945, 1947, 1960, 1975...).
 | 3 | 1938-09 | Arnavutluk | Etiket "Principality of Albania"; 1928'den beri Krallık (Zog) | orta |
 | 4 | 1938-09 | Yugoslavya | Dalmaçya-Balkan bölgesinde "ITALY" etiketi, Yugoslavya Krallığı etiketi görünmüyor; renk İtalya'ya benziyor | yüksek, teyit şart |
 | 5 | 1938-09 | Bremen | "Free Hanseatic City of Bremen" ayrı devlet gibi etiketli; 1938'de Reich içinde | orta |
-| 6 | 1938-09 | Paraguay | "Under occupation: Republic of Paraguay"; Çako Savaşı 1935'te bitti | orta |
-| 7 | 2000-01 | Yemen | "Republic of Yemen" iki farklı renkte (güney sarı, kuzey pembe); 1990'dan beri tek devlet | yüksek |
+| 6 | 1938-09 | Paraguay | ~~"Under occupation: Paraguay" hata~~ → KASITLI: hukukî sahip Bolivya, sınır 1938-10-10'da çizilene dek Paraguay fiilen elinde tuttu (B oturumu) | HATA DEĞİL |
+| 7 | 2000-01 | Yemen | ~~iki renk~~ → #299-305 oturumu canlı sitede tek renk (sarı) gördü; gözlemim yanlış | HATA DEĞİL |
 | 8 | 2000-01 | Rub' el-Hali | Suudi-Umman-Yemen arasında boyasız/ayırt edilemeyen krem alan | yüksek |
 | 9 | 2000-01 | Polonya | Haritada boyalı ama ülke etiketi görünmedi (etiket çakışması olabilir) | düşük |
 | 10 | 2000-01 | Orta Asya | Hazar'da "KAZAKHSTAN" ve "TURKMENISTAN" etiketleri iki kez | düşük |
 | 11 | 2000-01 | Sorgu | Portekiz, Norveç, Suudi, Afganistan, Angola, Kabil noktaları katman sorgusunda boş döndü (ekranda boyalı); sorgu katmanları ayrı, hata değil olabilir | bilgi |
 | 12 | 2000-01 | Genel | Etiketler İngilizce arayüzde Türkçe/İngilizce karışık (Danimarka Krallığı, Fransa Cumhuriyeti, Yunanistan, İsveç...) | düşük |
-| 13 | tüm | Künye aşımı | Devlet kimlikleri künye ömrünün dışında kullanılıyor (ör. 2000'de `irak-kralligi`, `sovyet-rusya` 1989'da, `macaristan-naiplik` 2000'de, `meiji-japonya` 2000'de); görünen etiket doğru ama kimlik ve künye yanlış | orta |
+| 13 | tüm | Künye aşımı | ~~hata~~ → hata değil: kimlik boya anahtarıdır, görünen etiket doğru (A oturumu) | HATA DEĞİL |
 | 14 | 2000-01 | Hong Kong, Aden (1989) | Sorguda boş; ekranda doğrulanmadı | bilgi |
 
 ## Notlar
