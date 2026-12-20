@@ -708,13 +708,13 @@
    "kaynak": [
     {
      "yol": "data/yerlesimler.js",
-     "sha": "6272dc059dd6860f",
-     "bayt": 3361503
+     "sha": "363cd1099a866a2f",
+     "bayt": 3363875
     },
     {
      "yol": "data/yerlesimler_afrika.js",
-     "sha": "62c3e30a1ac7d3cd",
-     "bayt": 672820
+     "sha": "0bd9034e3b103f96",
+     "bayt": 689282
     },
     {
      "yol": "data/yerlesimler_avrupa.js",
@@ -772,7 +772,7 @@
      "bayt": 26238
     }
    ],
-   "bayt": 1524106
+   "bayt": 1525866
   },
   {
    "paket": "data/paket_14.js",
@@ -1384,13 +1384,13 @@
     },
     {
      "yol": "data/yerlesimler_odak_yedek_1023.js",
-     "sha": "89bb7223950011af",
-     "bayt": 103461
+     "sha": "19563a33b6d471fb",
+     "bayt": 103799
     },
     {
      "yol": "data/yerlesimler_once1281_yt_avrupa.js",
-     "sha": "29128c4254af5bf5",
-     "bayt": 375373
+     "sha": "8a19be8468cf3e54",
+     "bayt": 376074
     },
     {
      "yol": "data/yerlesimler_once1281_yt_anadolu_kafkas.js",
@@ -1483,7 +1483,7 @@
      "bayt": 10147
     }
    ],
-   "bayt": 769745
+   "bayt": 769874
   },
   {
    "paket": "data/paket_25.js",
