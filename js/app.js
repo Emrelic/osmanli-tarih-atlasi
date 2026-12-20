@@ -14649,7 +14649,7 @@ var _EKOKUMA_DOSYA_ADLARI = [
   "ekokuma_islam_g_1214", "ekokuma_islam_h_1214", "ekokuma_islam_i_1214", "ekokuma_islam_j_1214",
   "ekokuma_islam_k_1214", "ekokuma_islam_l_1214", "ekokuma_islam_m_1214", "ekokuma_ispanya_1214",
   "ekokuma_isvec_1214", "ekokuma_isvec_2_1214", "ekokuma_italya_papalik_1214", "ekokuma_lehistan_1214",
-  "ekokuma_lehistan_2_1214", "ekokuma_misir_a", "ekokuma_muvahhidler_ek1", "ekokuma_osmanli_hakem_1214",
+  "ekokuma_lehistan_2_1214", "ekokuma_misir_a", "ekokuma_muvahhidler_ek1", "ekokuma_osmanli_g2_1220", "ekokuma_osmanli_hakem_1214",
   "ekokuma_osmanli_tdv_1214", "ekokuma_papalik_a_1214", "ekokuma_portekiz_1214", "ekokuma_roma_antik_b_1212",
   "ekokuma_roma_bizans_b_1212", "ekokuma_roma_c_1213", "ekokuma_roma_d_1214", "ekokuma_rusya_1214",
   "ekokuma_samani_ek1", "ekokuma_venedik_macar_1214",
