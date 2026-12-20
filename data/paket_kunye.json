@@ -904,8 +904,8 @@
     },
     {
      "yol": "data/yerlesimler_ek25.js",
-     "sha": "ca702314fc1eb30b",
-     "bayt": 70813
+     "sha": "0857c642bcda0c14",
+     "bayt": 70943
     },
     {
      "yol": "data/yerlesimler_ek26.js",
@@ -928,7 +928,7 @@
      "bayt": 431515
     }
    ],
-   "bayt": 511257
+   "bayt": 511403
   },
   {
    "paket": "data/paket_15.js",

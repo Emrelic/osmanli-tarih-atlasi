@@ -777,4 +777,6 @@ GIRDI_DOSYALARI = [
     "yerlesimler_postit_308.js",
     # POSTIT-312 (20 Aralik 2026): Sirp yakasi (Kladovo, Negotin, D. Milanovac, Majdanpek, Golubac) — Adakale emilmesini onler (5)
     "yerlesimler_postit_312.js",
+    # POSTIT-309-331 (20 Aralik 2026): Aras, Turkiye-Suriye-Irak (1960), Irak-Iran (1914), Afganistan (1914) sinir bisektorleri
+    "yerlesimler_postit_309_331.js",
 ]
