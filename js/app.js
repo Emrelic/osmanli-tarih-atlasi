@@ -2701,6 +2701,12 @@ function donemBul(t) {
   // Veri olmayan günde Osmanlı gövdesi ÇİZİLMEZ (Fetret dalının boşaltma
   // işi aynen kullanılır, yalnız etiket farklı — `tepeEtiketGuncelle`).
   if (t < VERI_BASI || t > VERI_SONU) return -3;
+  // 🆕 TEPE-ÇUBUĞU-1220 — dönem listesinin KENDİ ucunun dışı da -3'tür.
+  // Kusur ölçüldü (kronoatlas.com, 1960-05-27): son dönem 1923'te biter, ama
+  // VERI_UFKU 2000'e uzar; liste dışı her gün aşağıdaki "iç boşluk" (-2 =
+  // Fetret) dalına düşüyor, tepe çubuğunda "Fetret Devri — şehzade payları"
+  // yazıyordu. -2 YALNIZ ilk ve son dönem ARASINDAki boşluktur.
+  if (donemler.length && (t < donemler[0].fi || t >= donemler[donemler.length - 1].ti)) return -3;
   // ⚠️ İÇ BOŞLUK — bugün yalnız Fetret Devri (1402-07-28 → 1413-07-05).
   // O aralıkta tek bir Osmanlı gövdesi yoktur; ülke şehzade payları arasında
   // bölünmüştür ve paylar devletler_harita.js'ten kendi renkleriyle çizilir.
