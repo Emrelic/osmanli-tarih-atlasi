@@ -775,4 +775,6 @@ GIRDI_DOSYALARI = [
     "yerlesimler_postit_290_298.js",
     # POSTIT-308 (20 Aralik 2026): Yunanistan-Yugoslavya(Makedonya) sinir seridi kapsama noktalari (18)
     "yerlesimler_postit_308.js",
+    # POSTIT-312 (20 Aralik 2026): Sirp yakasi (Kladovo, Negotin, D. Milanovac, Majdanpek, Golubac) — Adakale emilmesini onler (5)
+    "yerlesimler_postit_312.js",
 ]
