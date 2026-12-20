@@ -708,8 +708,8 @@
    "kaynak": [
     {
      "yol": "data/yerlesimler.js",
-     "sha": "5b357de7a21d5a5b",
-     "bayt": 3355139
+     "sha": "690525ae86e668ae",
+     "bayt": 3355733
     },
     {
      "yol": "data/yerlesimler_afrika.js",
@@ -753,8 +753,8 @@
     },
     {
      "yol": "data/yerlesimler_ek3.js",
-     "sha": "e2ccaffaacba93bd",
-     "bayt": 46022
+     "sha": "52eb30b043c96337",
+     "bayt": 46309
     },
     {
      "yol": "data/yerlesimler_ek4.js",
@@ -772,7 +772,7 @@
      "bayt": 26238
     }
    ],
-   "bayt": 1516876
+   "bayt": 1516991
   },
   {
    "paket": "data/paket_14.js",
@@ -869,8 +869,8 @@
     },
     {
      "yol": "data/yerlesimler_h2_kuzeyafrika.js",
-     "sha": "7e04af2c8935e793",
-     "bayt": 162976
+     "sha": "8620167e7a818389",
+     "bayt": 164371
     },
     {
      "yol": "data/yerlesimler_gdasya.js",
@@ -928,7 +928,7 @@
      "bayt": 428169
     }
    ],
-   "bayt": 509233
+   "bayt": 509507
   },
   {
    "paket": "data/paket_15.js",
