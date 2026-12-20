@@ -8821,6 +8821,9 @@ function haritaBaslikYazisi(o) {
     // "kocaman bir paragraf ile ekran dolsun istemiyorum". Başlık en çok 2 satır (CSS).
     var t = o.b || "";
     if (!t) return;
+    // Emre, 20 Aralık 2026: maddenin TARİHİ başlığın önüne (listedeki mevcut gösterim; yalnız yıl
+    // biliniyorsa yalnız yıl — olayTarihYazi hassasiyete göre yazar).
+    try { var tr = olayTarihYazi(o); if (tr) t = tr + " · " + t; } catch (e) { /* tarihsiz kalır */ }
     if (t === _basYaziSon && el.classList.contains("gor")) return;
     _basYaziSon = t;
     var bEl = el.querySelector(".hby-b");
@@ -15881,6 +15884,25 @@ function tamEkranSor() {
     ort.querySelector(".tamekran-evet").focus();
   })();
 }
+
+// Telefonda ekran uyanık kalsın (Emre, 20 Aralık 2026). Screen Wake Lock API; destek yoksa sessizce atlanır.
+// Sekme gizlenince tarayıcı kilidi bırakır → görünür olunca yeniden alınır. Masaüstünde açılmaz.
+(function () {
+  var kilit = null;
+  function al() {
+    try {
+      if (!window.ATLAS_TELEFON || !navigator.wakeLock || document.visibilityState !== "visible" || kilit) return;
+      navigator.wakeLock.request("screen").then(function (k) {
+        kilit = k;
+        k.addEventListener("release", function () { kilit = null; });
+      }).catch(function () { /* pil tasarrufu vb.: sessiz */ });
+    } catch (e) { /* destek yok */ }
+  }
+  al();
+  document.addEventListener("visibilitychange", al);
+  // Bazı tarayıcılar kilidi kullanıcı hareketi olmadan vermez → ilk dokunuşta bir kez daha dene.
+  document.addEventListener("pointerup", al, { once: true, capture: true });
+})();
 
 document.addEventListener("fullscreenchange", function () {
   document.getElementById("btn-tamekran").textContent = document.fullscreenElement ? "⤢ Küçült" : "⛶ Tam ekran";
