@@ -25787,14 +25787,15 @@ window.DEVLETLER = [
   tur:"dukalik",
   bolge:"orta-avrupa",
   f:"1167-01-01",
-  t:"1918-11-01",
+  t:"1918-11-14",
+  
   baskent:"Schwerin / Güstrow",
   ozet:"Pribislav ile Obotrit soyundan gelen hanedan 1167'de Mecklenburg hükümdarlığını sürdürdü; 1348'de dukalık, 1815'te Büyük Dukalık; 1918 Kasım'da hanedan devrildi.",
   kaynak:"Enciclopedia Italiana (Treccani, 1929-37), «Meclemburgo», https://www.treccani.it/enciclopedia/meclemburgo_(Enciclopedia-Italiana)/",
-  kesinlik:{"f": "yil", "t": "ay"},
+  kesinlik:{"f": "yil", "t": "gun"},
   boya_gerekli:true,
   
-  kronoloji:[{ kimlik:"m-022724", odak_yer:["Schwerin"], t:"1167-01-01", tur:"kurulus", b:"Mecklenburg (Lordluk → Dukalık → Büyük Dukalık) kuruldu / ilk kaynaklı tanık (yalnız yılı biliniyor)", kaynak:"Enciclopedia Italiana (Treccani, 1929-37), «Meclemburgo», https://www.treccani.it/enciclopedia/meclemburgo_(Enciclopedia-Italiana)/" }, { kimlik:"m-029015", odak_yer:["Schwerin"], t:"1918-11-01", tur:"son", b:"Mecklenburg (Lordluk → Dukalık → Büyük Dukalık) sona erdi (yalnız yılı biliniyor)", kaynak:"Enciclopedia Italiana (Treccani, 1929-37), «Meclemburgo», https://www.treccani.it/enciclopedia/meclemburgo_(Enciclopedia-Italiana)/" }] },
+  kronoloji:[{ kimlik:"m-022724", odak_yer:["Schwerin"], t:"1167-01-01", tur:"kurulus", b:"Mecklenburg (Lordluk → Dukalık → Büyük Dukalık) kuruldu / ilk kaynaklı tanık (yalnız yılı biliniyor)", kaynak:"Enciclopedia Italiana (Treccani, 1929-37), «Meclemburgo», https://www.treccani.it/enciclopedia/meclemburgo_(Enciclopedia-Italiana)/" }, { kimlik:"m-029015", odak_yer:["Schwerin"], t:"1918-11-14", tur:"son", b:"Mecklenburg (Lordluk → Dukalık → Büyük Dukalık) sona erdi: Friedrich Franz IV iki büyükdükalıkta da tahttan feragat etti", kaynak:"Enciclopedia Italiana (Treccani, 1929-37), «Meclemburgo», https://www.treccani.it/enciclopedia/meclemburgo_(Enciclopedia-Italiana)/ | NDB 16 (1990), 'Mecklenburg', deutsche-biographie.de/sfz59704.html (AÇILDI) — «Am 14.11.1918 verzichtete er für sich und sein Haus auf den Thron in den beiden Großherzogtümern»" }] },
 { id:"tirol-kontlugu",
   ad:"Tirol Kontluğu",
   tur:"kontluk",
