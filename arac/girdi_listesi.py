@@ -771,4 +771,6 @@ GIRDI_DOSYALARI = [
     "yerlesimler_sinir_dobruca.js",
     # HARITA-ERA-A-1220 (20 Aralik 2026): 2000-1960 karsilastirmasi - Laos, BAE, Nepal, Libya, Uganda, Nijer kapsam noktalari (41)
     "yerlesimler_harita_a_1220.js",
+    # POSTIT-290-298 (20 Aralik 2026): 1999 sinir bisektorleri — Ukrayna/Rusya, Baltik, Andorra, San Marino, Melilla/Ceuta, Sahra
+    "yerlesimler_postit_290_298.js",
 ]
