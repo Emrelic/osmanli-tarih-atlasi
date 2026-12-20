@@ -21385,7 +21385,7 @@ var IPUCU_EK = [
     return "\"" + (el.textContent || "").trim() + "\" ayarlarını açar/kapatır.";
   }],
   ["#ayar-genislik-km", "Görüş genişliği: bir olaya gidildiğinde ekranın sağdan sola kaç km göstereceği (orta enlemde)."],
-  ["#ayar-kamera-kip", "Kamera yüksekliği: Otomatik, her maddeyi türüne ve büyüklüğüne göre uygun yükseklikten gösterir; Benim tercihim hepsini aşağıdaki görüş genişliğinde gösterir."],
+  ["#ayar-kamera-kip", "Zoom: Otomatik, her maddeyi türüne ve devletin büyüklüğüne göre uygun yükseklikten gösterir; Elle seçilirse hepsi aşağıdaki görüş genişliğinde gösterilir."],
   ["#ayar-kamera-kaydir", "Yakın ↔ Uzak: otomatik yüksekliği her madde için biraz yaklaştırır ya da uzaklaştırır."],
   ["#ayar-konum-kip", "Kamera konumu: Otomatik, sınır olaylarını devletin hangi yanındaysa ekranın o yanına, merkez olaylarını ortaya koyar; Elle seçilirse aşağıdaki Yerleşim ayarı geçerlidir."],
   ["#ayar-merkez-km", "Merkez olaylarında ekranın sağdan sola en çok kaç km göstereceği."],
