@@ -16641,7 +16641,8 @@ function _odakZoomSar() {
 // TEK KAPI — `gezGit` çağırır. Kapalıysa / gövde kimliği yoksa `is()` aynen koşar.
 // `m` = gezilen madde (ilgili ülke ondan çözülür; bir kez, bağlamda önbellekli).
 function odakZoomKapisi(d, gi, is, m) {
-  if (!d || d.id === "osmanli" || !odakZoomAcik() || typeof gi !== "number") return is();
+  // OTO-KAMERA-1220: otomatik konumda 1/8 kuralı kararın içindedir; ikinci süzgeç kadrajı bozardı.
+  if (!d || d.id === "osmanli" || !odakZoomAcik() || typeof gi !== "number" || otoKonumAcik()) return is();
   try { _odakZoomSar(); } catch (e) { return is(); }
   var onceki = ODAK_ZOOM_BAG;
   ODAK_ZOOM_BAG = { id: d.harita || d.id, gi: gi, d: d, m: m || null, mb: null };
@@ -16810,7 +16811,183 @@ function kardesMaskesiKur(o) {
   if (window.PETEK_GOVDE && window.PETEK_GOVDE_PARCA) ciz(); else _petekGovdeYukle(ciz);   // PETEK-GOVDE-YARIS-1111
 }
 
-function haritayiOlayaGotur(o, zorla) {
+// ═══════════════════════════════════════════════════════════════════════════
+// 🆕 OTO-KAMERA-1220 — KONUM VE ZOOM'A ATLAS KARAR VERİR (Emre, 20 Aralık 2026)
+// Olay devletin hangi yanındaysa ekranın o yanına oturur, devletin gövdesi karşı tarafı doldurur.
+// Saf kural `js/oto_kamera.js`; burada yalnız girdisi toplanır. İki ayrı anahtar (✈ Uçuş ayarları):
+//   `ayar-konum-kip`   otomatik | elle (elle: `ayar-yerlesim` + `ayar-kenarpay`)
+//   `ayar-kamera-kip`  zoom otomatik | elle (elle: `ayar-genislik-km`)
+// KAREYE HANGİ DEVLET GİRER (Emre, aynı gün): Osmanlı'nın taraf olduğu meselede Osmanlı ile olayın
+// geçtiği ülke birlikte (1720 Paris elçiliği); tek taraflı meselede yalnız o ülke (Fransız İhtilali).
+function otoKonumAcik() { return !!window.OTO_KAMERA && _ayarMetin("ayar-konum-kip", "oto") !== "elle"; }
+function otoZoomAcik() { return !!window.OTO_KAMERA && kameraKipOto(); }
+var _otoSon = null;                          // son otomatik karenin devleti + kademesi (S2 kuralı okur)
+function _otoBaskent(id, gi) {
+  var ad = null;
+  if (id === "osmanli") {
+    for (var i = 0; i < OSMANLI_BASKENT.length; i++)
+      if (gi >= OSMANLI_BASKENT[i].fi && gi < OSMANLI_BASKENT[i].ti) ad = OSMANLI_BASKENT[i].ad;
+  } else {
+    // `baskent:` dizgisi AYRIŞTIRILMAZ (VERI-YAPISI `bk:` kuralı ③): yalnız tek ad olup o gün
+    // gerçekten o devletin elindeyse kullanılır; değilse referans yalnız alan merkezidir.
+    var kn = _cDevletIx()[id];
+    if (kn && kn.baskent && yabanciBaskentMi(kn.baskent, gi)) ad = kn.baskent;
+  }
+  var p = ad ? adKonumBul(ad) : null;
+  return p ? [p.lon, p.lat] : null;
+}
+var _otoGovdeOnb = {};
+function _otoGovde(id, gi) {
+  var g = odakZoomGovdesi(_ozHaritaId(id), gi);
+  if (id === "osmanli") return g;
+  var c = _otoGovdeOnb[id];
+  if (c && c.ham === g && c.gi === gi) return c.g;
+  // Tembel havuz gövdeyi kısmen kurabiliyor (bkz. `_kameraGovdeKm`); yerleşim kutusu belirgin büyükse
+  // o kullanılır. Denizaşırı imparatorluğun dünya boyu kutusu gövde yerine geçmez (60° sınırı).
+  var sonuc = g;
+  try {
+    var yk = maddeOdakKutusu({ t: _khGunStr(gi), gi: gi, odak_kimlik: [id] });
+    var kg = yk && yk.kutu && (yk.kutu[2] - yk.kutu[0]) < 60 ? ODAK_ZOOM.odakKutuGovde(yk.kutu) : null;
+    if (kg && (!g || (g.kutu[2] - g.kutu[0]) * (g.kutu[3] - g.kutu[1]) <
+                     0.4 * (kg.kutu[2] - kg.kutu[0]) * (kg.kutu[3] - kg.kutu[1]))) sonuc = kg;
+  } catch (e) { /* yalnız çizilen gövde */ }
+  _otoGovdeOnb[id] = { ham: g, gi: gi, g: sonuc };
+  return sonuc;
+}
+// Kronolojisi süren ama o gün gövdesi ardılının adıyla çizilen devlet (Fransa Krallığı sekmesinde 1815,
+// 1854): gövde ardılından okunur (data/devlet_ardil.js). Bulunamazsa kimliğin kendisi döner.
+function _otoArdil(id, gi) {
+  var sira = [id], gor = {};
+  for (var i = 0; i < sira.length && i < 8; i++) {
+    if (gor[sira[i]]) continue;
+    gor[sira[i]] = 1;
+    if (odakZoomGovdesi(_ozHaritaId(sira[i]), gi)) return sira[i];
+    (window.DEVLET_ARDIL || []).forEach(function (a) { if (a.onceki === sira[i]) sira = sira.concat(a.ardil || []); });
+  }
+  return id;
+}
+// Karenin dayanacağı devlet kimlikleri, tercih sırasıyla. İlki kareye sığmazsa sıradaki denenir.
+function _otoDevletler(o, olay, gi) {
+  var sahip = KAMERA_SAHIP && KAMERA_SAHIP.m === o ? KAMERA_SAHIP.d.id : null;
+  var ids = (o._dunyaSahip || maddeSahipleri(o)).map(function (d) { return d.id; });
+  var osm = ids.indexOf("osmanli") >= 0 || String(o.b_tr || o.b || "").indexOf("Osmanlı") >= 0 ||
+            (!sahip && o.kapsam === "ic");
+  function icinde(id) { return !!olay && OTO_KAMERA.govdeIcinde(_otoGovde(id, gi), olay); }
+  var L = [];
+  function ekle(id) { if (id && L.indexOf(id) < 0) L.push(id); }
+  if (sahip && sahip !== "osmanli" && (osm || !ids.length || ids.some(function (id) {
+        return _ozHaritaId(id) === _ozHaritaId(sahip); }))) {
+    // Devletin kendi kronolojisi. Osmanlı da tarafsa ve olay Osmanlı toprağında değilse kare
+    // Osmanlı'dan bu yana kurulur; Osmanlı toprağındaysa bu devletten o yana. İkisi de görünür.
+    if (osm && olay && !icinde("osmanli")) ekle("osmanli");
+    ekle(_otoArdil(sahip, gi));
+  } else if (osm) {
+    ekle("osmanli");
+  } else {
+    ids.filter(icinde).concat(ids).forEach(ekle);
+  }
+  // Son çare: olay yerinin o günkü sahibi.
+  var y = _ozYerBul(o.yer_id || [].concat(o.odak_yer || [])[0]);
+  if (y && window.SUZGEC && SUZGEC.sahipAnahtari) _ozSahipKimlik(SUZGEC.sahipAnahtari(y, _khGunStr(gi))).forEach(ekle);
+  return L;
+}
+// Dönüş: { center:[lon,lat], zoom, x, y, kademe, devlet … } ya da null (eski kamera yolu geçerli).
+function otoKameraBul(o, kutuBilgi) {
+  try {
+    var konum = otoKonumAcik(), zoom = otoZoomAcik();
+    if (!o || !window.ODAK_ZOOM || !window.KAMERA_KM || !(konum || zoom)) return null;
+    // Açık hukukî kutu (`odak:`) elle seçilmiş bir kadrajdır — dokunulmaz.
+    if (kutuBilgi && String(kutuBilgi.anahtar || "").indexOf("odak:") === 0) return null;
+    var gi = (o.gi != null) ? o.gi : gunIdx(o.t), kap = _haritaKutu(), olay = null, kutu = null;
+    if (kutuBilgi && kutuBilgi.kutu) {
+      var k = kutuBilgi.kutu;
+      olay = [(k[0] + k[2]) / 2, (k[1] + k[3]) / 2];
+      if (!(kutuBilgi.yer && kutuBilgi.n === 1)) kutu = k;
+    } else {
+      var h = olayKonumu(o);
+      if (h) olay = [h.lon, h.lat];
+    }
+    var tr = KAMERA_KM.kural(o, _kameraGovdeKm(o));
+    var ayar = { merkezUst: +_ayar("ayar-merkez-km", 1200), sinirUst: +_ayar("ayar-sinir-km", 1800),
+                 otesiUst: +_ayar("ayar-otesi-km", 4500), sinirKenar: _ayar("ayar-sinir-kenar", 33) / 100 };
+    if (ayar.sinirKenar === 0.33) ayar.sinirKenar = 1 / 3;
+    ayar.altKm = Math.min(OTO_KAMERA.VARSAYILAN.altKm, ayar.merkezUst, ayar.sinirUst);
+    var ids = _otoDevletler(o, olay, gi), r = null, id = null;
+    for (var i = 0; i <= ids.length; i++) {
+      var gv = i < ids.length ? _otoGovde(ids[i], gi) : null;
+      if (!gv && i < ids.length) continue;
+      var q = OTO_KAMERA.karar({ govde: gv, baskent: gv ? _otoBaskent(ids[i], gi) : null, olay: olay, kutu: kutu,
+        tabanKm: tr ? tr.km : 400, W: kap.width, H: kap.height, telefon: !!window.ATLAS_TELEFON, ayar: ayar,
+        kaydir: zoom ? +_ayar("ayar-kamera-kaydir", 0) : 0, sabitKm: zoom ? 0 : +_ayar("ayar-genislik-km", 750) });
+      if (q && (!r || q.kademe !== "uzak")) { r = q; id = gv ? ids[i] : null; }
+      if (r && r.kademe !== "uzak") break;
+    }
+    if (!r) return null;
+    r.devlet = id; r.konum = konum; r.kip = "oto"; r.t = o.t; r.b = o.b;
+    KAMERA_SON = r; window.KAMERA_SON = r;
+    return r;
+  } catch (e) { console.error("[oto-kamera]", e); return null; }
+}
+// GÖVDE GELMEDEN KARAR YOK. Devlet gövdeleri yıl yıl parça iner (js/geo_coz.js); ölçüldü: uzak bir yıla
+// atlarken karar anında Osmanlı'nın eşdeğer yarıçapı 61 km görünüyordu (gerçeği ~1400) ve kare yanlış
+// kuruluyordu. Parçalar inene kadar, en çok 2,5 sn beklenir; oynatmada komşu yıllar önden indiği için
+// bekleme çoğu zaman yoktur. true = hazır, devam et · false = `sonra` kendisi çağrılacak.
+// "Parça indi" yetmez: gövde, inişten sonra ayrı bir adımda yeniden kurulur (Estergon 1543'te arada
+// kalındı). Ölçüt: kareye girebilecek devletlerin o günkü halkaları çizilen gövdede eksiksiz mi.
+function _otoGovdeTam(id, gi) {
+  var dizi = null, halka = null, geo = null;
+  if (id === "osmanli") {
+    var di = donemBul(gi);
+    if (di < 0 || !donemler[di] || !window.DONEMLER || !DONEMLER[di]) return true;
+    dizi = DONEMLER[di].o; halka = PARCA_HALKA; geo = donemler[di].o;
+  } else {
+    var hid = _ozHaritaId(id), s = null;
+    for (var i = 0; i < devletler2.length; i++) if (devletler2[i].id === hid) { s = devletler2[i]; break; }
+    var p = s && devletAktifDonem(s, gi);
+    if (!p || !p.ft) return true;
+    dizi = p.g; halka = DEVLET_PARCA_HALKA; geo = p.ft.geometry;
+  }
+  if (!dizi || !halka || !halka.length) return true;
+  var beklenen = 0, var_ = 0;
+  dizi.forEach(function (q) { if (typeof q === "number" && halka[q]) beklenen += halka[q].length; });
+  ((geo && geo.coordinates) || []).forEach(function (pl) { if (pl) var_ += pl.length; });
+  return var_ >= beklenen;
+}
+var _otoSira = 0;
+function _otoHazir(o, sonra) {
+  var sira = ++_otoSira;
+  if (!ucusAcik() || !(otoKonumAcik() || otoZoomAcik()) || typeof window.parcaHazirMi !== "function") return true;
+  var gi = (o.gi != null) ? o.gi : gunIdx(o.t), yil = idxTarih(gi).y, ids = ["osmanli"];
+  try { ids = ids.concat(_otoDevletler(o, null, gi)); } catch (e) { /* yalnız Osmanlı ölçülür */ }
+  function tamam() {
+    return window.parcaHazirMi(yil) && ids.every(function (id) { return _otoGovdeTam(id, gi); });
+  }
+  if (tamam()) return true;
+  var bas = performance.now();
+  (function yokla() {
+    setTimeout(function () {
+      if (sira !== _otoSira) return;                     // kullanıcı başka maddeye geçti
+      if (!tamam() && performance.now() - bas < 2500) { yokla(); return; }
+      sonra();
+    }, 60);
+  })();
+  return false;
+}
+// Nokta yeri olmayan maddeler (odak kutusu · ülke görünümü): kamerayı otomatik kareye uçurur.
+// true = uçtu; false = çağıran eski yolunu koşsun.
+function otoKameraUc(o, kutuBilgi) {
+  if (!otoKonumAcik()) return false;
+  var r = otoKameraBul(o, kutuBilgi);
+  if (!r) return false;
+  _otoSon = { devlet: r.devlet, kademe: r.kademe };
+  var c = harita.getCenter(), u = kmArasi(c.lat, c.lng, r.center[1], r.center[0]);
+  harita.flyTo({ center: r.center, zoom: r.zoom, duration: ucusSuresiMs(u), curve: ucusYayi(u),
+                 offset: [0, 0], essential: ucusAcik() });
+  return true;
+}
+
+function haritayiOlayaGotur(o, zorla, _hazir) {
+  if (!_hazir && !_otoHazir(o, function () { haritayiOlayaGotur(o, zorla, true); })) return;
   try { kardesMaskesiKur(o); } catch (eKm) { console.error("[kardeş maskesi]", eKm); }
   // 🔴 `pasif` kip HER YOLU kapatır — `zorla` DÂHİL. Gerekçesi Emre'nin
   // tanımı: *"harita o şekilde kalacaktır."* (Ayrıntı: index.html.)
@@ -16921,6 +17098,8 @@ function haritayiOlayaGotur(o, zorla) {
                                       { padding: kenar });
       } catch (e) { _kam = null; }
       if (_kam && _odakKG) _kam = kameraSinirla(_kam, o, _odakKG);   // KAMERA-YUKSEKLIK-1201
+      var _otoG = otoKonumAcik() ? otoKameraBul(o, _odakKG) : null;   // OTO-KAMERA-1220
+      if (_otoG) { _kam = { center: _otoG.center, zoom: _otoG.zoom }; _otoSon = { devlet: _otoG.devlet, kademe: _otoG.kademe }; }
       if (_kam && _kam.center) {
         var _mc = harita.getCenter();
         var _km = kmArasi(_mc.lat, _mc.lng,
@@ -17022,6 +17201,7 @@ function haritayiOlayaGotur(o, zorla) {
         // kullanıyoruz — `kapsam_genis` dalıyla AYNI desen (yukarıda), iki
         // ayrı bbox-kamera yolu olsaydı biri düzelirken öteki bayatlardı.
         var _obKam = null;
+        if (!otoKameraUc(o, _odakK)) {             // OTO-KAMERA-1220: elle kipte ve hukukî kutuda eski yol
         try {
           _obKam = harita.cameraForBounds([[_obKutu[0], _obKutu[1]], [_obKutu[2], _obKutu[3]]], { padding: 40 });
         } catch (eOb) { _obKam = null; }
@@ -17032,6 +17212,7 @@ function haritayiOlayaGotur(o, zorla) {
         } else {
           harita.fitBounds([[_obKutu[0], _obKutu[1]], [_obKutu[2], _obKutu[3]]],
                            { padding: 40, duration: 1200, essential: ucusAcik() });
+        }
         }
       }
       // KUTU-D-1014 (0088/H-0049): varış = uçuşun BİTİŞİ, çağrı anı değil.
@@ -17052,7 +17233,9 @@ function haritayiOlayaGotur(o, zorla) {
   //    üçüncüde yine atlanmıştı. Bu sefer dallar SAYILDI.
   // ⚠️ Kamera yine oynamıyor (doğrusu bu — zaten oradayız); değişen tek
   //    şey, varışın İŞLENMESİ.
-  if (konumAnahtari === sonUcusKonumAnahtari) { _varista(); return; }
+  // OTO-KAMERA-1220: otomatik konumda aynı yer aynı KARE demek değildir (Paris 1854 Osmanlı'yla birlikte,
+  // Paris 1789 yalnız Fransa) ⇒ karar aşağıdaki "ekranda mı · aynı devlet mi" sınamasına bırakılır.
+  if (konumAnahtari === sonUcusKonumAnahtari && !otoKonumAcik()) { _varista(); return; }
   sonUcusKonumAnahtari = konumAnahtari;
 
   var simdi = performance.now();
@@ -17076,6 +17259,15 @@ function haritayiOlayaGotur(o, zorla) {
                           hedef.lat, hedef.lon);
   var _sureMs = ucusSuresiMs(_kmMesafe);
   var ofset = odakOfseti(hedef, _kap);
+  // OTO-KAMERA-1220: konum ve zoom ayrı ayrı otomatiktir; hangisi elleyse yukarıdaki eski değer kalır.
+  var _oto = otoKameraBul(o, null), _otoKonum = !!(_oto && _oto.konum);
+  if (_oto) yakinlik = _oto.zoom;
+  if (_otoKonum) ofset = [(_oto.x - 0.5) * _kap.width, (_oto.y - 0.5) * _kap.height];
+  // Aynı devlette art arda olaylarda küçük zoom farkı için kamera oynatılmaz; sınır ötesi karede ve
+  // devlet değişince kare yeniden kurulur (yoksa yalnız Fransa beklenirken Osmanlı karede kalırdı).
+  var _otoYeni = _otoKonum && (!_otoSon || _otoSon.devlet !== _oto.devlet ||
+                 (_otoSon.kademe !== _oto.kademe && (_oto.kademe === "otesi" || _otoSon.kademe === "otesi")));
+  if (_otoKonum) _otoSon = { devlet: _oto.devlet, kademe: _oto.kademe };
 
   // 🔴 S2 — Emre'nin hükmü, birebir: *"Eğer ekran içinde ise ve uzaktan
   // bakma ayarı belli ise bir şey yapmasına gerek yok, sadece ilgili
@@ -17137,8 +17329,8 @@ function haritayiOlayaGotur(o, zorla) {
     _sahneBitince(_simgeVeAnlati);
   }
 
-  if (_ekrandaMi(hedef, _kap) &&
-      Math.abs(harita.getZoom() - yakinlik) < 0.25) {
+  if (!_otoYeni && _ekrandaMi(hedef, _kap, _otoKonum) &&
+      Math.abs(harita.getZoom() - yakinlik) < (_otoKonum ? 0.35 : 0.25)) {
     _varista();                         // kamera oynamıyor ⇒ varış ZATEN oldu
     return;
   }
@@ -17154,7 +17346,8 @@ function haritayiOlayaGotur(o, zorla) {
     // MapLibre yeni çağrıyı DEVRALIYOR. Sıçratmaya gerek YOKTU.
     // 📌 `hizliGecis` ölü bir değişken değil — aşağıda SÜREYİ KISALTMAKTA
     //    kullanılıyor: hızlı ⏭'de uçuş kısalır ama YİNE DE UÇAR.
-    harita.jumpTo({ center: [hedef.lon, hedef.lat], zoom: yakinlik, offset: ofset });
+    // `jumpTo` `offset` tanımaz (CameraOptions'ta yok) — kayma merkeze katılarak verilir.
+    harita.jumpTo({ center: _ofsetiMerkezeKat(hedef.lon, hedef.lat, yakinlik, ofset), zoom: yakinlik });
     _varista();                         // ani kipte varış ANINDA
   } else {
     // KİP B — uçuş. ⚠️ `flyTo` kendi içinde ÖNCEKİ animasyonu KESER
@@ -17619,6 +17812,8 @@ function ucusSuresiMs(kmMesafe) {
   //      10.880 km → 4,78 sn
   var sure = Math.min(tavan, ham);
   if (ham > tavan) sure = Math.min(7, tavan + Math.log(ham / tavan) / Math.LN2 * 1.4);
+  // OTO-KAMERA-1220: uzun atlamada olay ekranın bir yanından ötekine geçer; göz izleyebilsin.
+  if (kmMesafe > 2000 && otoKonumAcik()) sure = Math.max(sure, Math.min(tavan, 2.5));
   return Math.max(taban, sure) * 1000;
 }
 
@@ -17692,7 +17887,7 @@ function ucusYayi(kmMesafe) {
 // onu oraya asla koymazdı. İki ayrı sayı = iki ayrı otorite = ayrışırlar.
 // 📌 Bu, `§11`in *"bir alan tasarlamadan önce zaten var olup olmadığını ölç"*
 // dersinin küçük hâli: yeni bir eşik icat etmek yerine var olanı okuduk.
-function _ekrandaMi(hedef, kap) {
+function _ekrandaMi(hedef, kap, oto) {
   var p;
   try { p = harita.project([hedef.lon, hedef.lat]); } catch (e) { return false; }
   var oran = Math.max(0.02, Math.min(0.45, _ayar("ayar-kenarpay", 18) / 100));
@@ -17700,7 +17895,7 @@ function _ekrandaMi(hedef, kap) {
   // 📱 Telefonda "ekranda" = üst üçte bir (alt kısım alt yazının) — dışındaysa kamera oraya kayar.
   if (window.ATLAS_TELEFON) {
     return p.x >= payX && p.x <= kap.width - payX &&
-           p.y >= kap.height * 0.06 && p.y <= kap.height / 3;
+           p.y >= kap.height * 0.06 && p.y <= kap.height * (oto ? 0.6 : 1 / 3);
   }
   return p.x >= payX && p.x <= kap.width - payX &&
          p.y >= payY && p.y <= kap.height - payY;
@@ -18255,6 +18450,10 @@ function odakOfseti(hedef, kap) {
     "ayar-yatay-esik":  function (v) { return v + " km"; },
     "ayar-kenarpay":    function (v) { return "%" + v; },
     "ayar-imparatorluk-pay": function (v) { return v + " px"; },
+    "ayar-merkez-km":   function (v) { return v + " km"; },
+    "ayar-sinir-km":    function (v) { return v + " km"; },
+    "ayar-otesi-km":    function (v) { return v + " km"; },
+    "ayar-sinir-kenar": function (v) { return "%" + v; },
     "ayar-irtifa":      function (v) { return v; }
     // 🔴 "ayar-hiz" (eski soyut 0.3-3 hız sürgüsü) BURADAN KALDIRILDI —
     // hiçbir uçuş hesabında okunmuyordu, ölçüldü (bkz. index.html'deki not).
@@ -18265,6 +18464,8 @@ function odakOfseti(hedef, kap) {
    ["ayar-imparatorluk-pay", "ayarImparatorlukPay"],
    ["ayar-genislik-km", "ayarGenislikKm"], ["ayar-kamera-kaydir", "ayarKameraKaydir"], ["ayar-hiz-kms", "ayarHizKms"],
    ["ayar-sure-taban", "ayarSureTaban"], ["ayar-sure-tavan", "ayarSureTavan"],
+   ["ayar-merkez-km", "ayarMerkezKm"], ["ayar-sinir-km", "ayarSinirKm"],   // OTO-KAMERA-1220
+   ["ayar-otesi-km", "ayarOtesiKm"], ["ayar-sinir-kenar", "ayarSinirKenar"],
    ["ayar-yatay-esik", "ayarYatayEsik"]].forEach(function (p) {
     // 🔴 TEK SEFERLİK GEÇİŞ — `kmDanZoom` sabiti düzeltildi (yukarı bak) ve
     // kayıtlı "görüş genişliği" tercihi KUSURLU davranışa göre seçilmişti.
@@ -18297,7 +18498,8 @@ function odakOfseti(hedef, kap) {
   // hesapta okunmuyordu — Emre sordu, ölçüldü, cevap HİÇBİR ŞEY çıktı ve
   // sürgü kaldırıldı. Aynı hataya düşülmüyor.
   [["ayar-yerlesim", "ayarYerlesim"], ["ayar-hareket", "ayarHareket"],
-   ["ayar-genislik-kip", "ayarGenislikKip"], ["ayar-kamera-kip", "ayarKameraKip"], ["ayar-oto-odak", "ayarOtoOdak"]]
+   ["ayar-genislik-kip", "ayarGenislikKip"], ["ayar-kamera-kip", "ayarKameraKip"],
+   ["ayar-konum-kip", "ayarKonumKip"], ["ayar-oto-odak", "ayarOtoOdak"]]
     .forEach(function (p) {
       var e = document.getElementById(p[0]);
       if (!e) return;
@@ -18324,6 +18526,19 @@ function odakOfseti(hedef, kap) {
   // (ölü SAVUNMA dalı kalır — o ayrım `YASALAR A4`te).
   // 24 Kasım 2026: ✈ Uçuş ayarları (şeritteki tek düğme) → #ucus-pencere; ⚙ Ayarlar (☰ Butonlar) → genel pencere.
   var ucusPencere = document.getElementById("ucus-pencere");
+  // OTO-KAMERA-1220 — "Varsayılan ayarlar": penceredeki her ayar HTML'deki ilk değerine döner (konum ve
+  // zoom otomatik). Uçuş kipi (Pasif/Ani/Uçuş) bir ayar değil seçimdir, olduğu gibi kalır.
+  var varsayilanBtn = document.getElementById("btn-ucus-varsayilan");
+  if (varsayilanBtn) varsayilanBtn.addEventListener("click", function () {
+    ucusPencere.querySelectorAll(".ayar-satir input, .ayar-satir select").forEach(function (e) {
+      if (e.type === "checkbox") e.checked = e.defaultChecked;
+      else if (e.tagName === "SELECT") {
+        for (var i = 0; i < e.options.length; i++) if (e.options[i].defaultSelected) e.selectedIndex = i;
+      } else e.value = e.defaultValue;
+      e.dispatchEvent(new Event("input", { bubbles: true }));
+      e.dispatchEvent(new Event("change", { bubbles: true }));
+    });
+  });
   function _pAc(p) { ucusPencere.classList.add("gizli"); pencere.classList.add("gizli"); p.classList.remove("gizli"); }
   document.getElementById("btn-ucus-ayar").addEventListener("click", function () { _pAc(ucusPencere); });
   document.getElementById("btn-genel-ayar").addEventListener("click", function () { _pAc(pencere); });
@@ -20789,10 +21004,11 @@ function kronoTemsilEdiliyor(k, derin) {
     // 🆕 26 Ekim 2026 (KRONOLOJI-KONUM) — `yer_kon` tek başına da nokta.
     // Eski koşul yalnız `yer_id`ye bakıyordu ⇒ `yer_id`siz `yer_kon`lu 748
     // madde (savaş meydanları vb.) sekmede kıpırdamıyordu (odak_olc OKUNMAYAN).
-    var hedefYer = (m.yer_id || (m.yer_kon && m.yer_kon.length === 2)) ? olayKonumu(m) : null;
     KAMERA_SAHIP = { m: m, d: d };   // KAMERA-YUKSEKLIK-1201: kural gövdeyi bu devletten okur
+    function _kameraKur() {                       // OTO-KAMERA-1220: gövde inmeden kare kurulmaz
+    var hedefYer = (m.yer_id || (m.yer_kon && m.yer_kon.length === 2)) ? olayKonumu(m) : null;
     if (hedefYer) {
-      try { haritayiOlayaGotur(m, true); } catch (e) { /* harita hazır değil */ }
+      try { haritayiOlayaGotur(m, true, true); } catch (e) { /* harita hazır değil */ }
     } else if (!m.kapsam_genis) {
       // 🔴 22 Ağustos — Osmanlı listesinde uygulanan kuralın AYNISI, ve
       // burada evren daha da büyük. Ölçüldü (26 `KRONOLOJI_*` değişkeni):
@@ -20818,6 +21034,7 @@ function kronoTemsilEdiliyor(k, derin) {
       var _dsOdak2 = null;
       try { _dsOdak2 = ucusAcik() ? maddeOdakKutusu(m) : null; } catch (eDs2) { _dsOdak2 = null; }
       if (_dsOdak2 && _dsOdak2.kutu) {
+        if (!otoKameraUc(m, _dsOdak2)) {           // OTO-KAMERA-1220
         var _k2 = _dsOdak2.kutu, _kam2 = null;
         try { _kam2 = harita.cameraForBounds([[_k2[0], _k2[1]], [_k2[2], _k2[3]]], { padding: 40 }); } catch (eK2) { _kam2 = null; }
         _kam2 = kameraSinirla(_kam2, m, _dsOdak2);   // KAMERA-YUKSEKLIK-1201
@@ -20826,12 +21043,13 @@ function kronoTemsilEdiliyor(k, derin) {
         } else {
           harita.fitBounds([[_k2[0], _k2[1]], [_k2[2], _k2[3]]], { padding: 40, duration: 1200, essential: ucusAcik() });
         }
+        }
         if (obYerYokEl) obYerYokEl.textContent = _dsOdak2.yer
           ? "📍 Bu olay tek bir yerde geçmedi — kamera olayın odak yerine getirildi."
           : "📍 Bu olayın tek bir nokta yeri yok — ilgili bölgeye odaklanıldı.";
       } else if (m.yer_id && ucusAcik()) {
         var _ulke = false;
-        try { _ulke = devletiYay(d.harita || d.id); } catch (eU) { _ulke = false; }
+        try { _ulke = otoKameraUc(m, null) || devletiYay(d.harita || d.id); } catch (eU) { _ulke = false; }
         if (obYerYokEl) obYerYokEl.textContent = _ulke
           ? "📍 “" + m.yer_id + "” atlasta nokta olarak yok — " + (d.ad || d.id) + " ülke görünümüne geçildi."
           : "📍 “" + m.yer_id + "” atlasta nokta olarak yok ve bu tarihte " + (d.ad || d.id) + " haritada çizili değil — harita yerinde kaldı.";
@@ -20875,7 +21093,9 @@ function kronoTemsilEdiliyor(k, derin) {
         //    görünmezdi (`§11`: "denetim var ≠ o soruyu soruyor").
         var _dsOdak = null;
         try { _dsOdak = maddeOdakKutusu(m); } catch (eDs) { _dsOdak = null; }
-        if (_dsOdak && _dsOdak.kutu) {
+        if (otoKameraUc(m, _dsOdak)) {
+          // OTO-KAMERA-1220: odak kutusu ya da (yeri yoksa) devletin genel görünümü otomatik kuruldu.
+        } else if (_dsOdak && _dsOdak.kutu) {
           // Kamera yolu 12866 ile BİREBİR AYNI (cameraForBounds → flyTo,
           // düşerse fitBounds). Dördüncü bir yol açmıyoruz.
           var _dsK = _dsOdak.kutu, _dsKam = null;
@@ -20920,6 +21140,8 @@ function kronoTemsilEdiliyor(k, derin) {
         }
       }
     }
+    }
+    if (_otoHazir(m, _kameraKur)) _kameraKur();
   }
 
   // ---- Osmanlı'ya (varsayılana) dönüş — olayDom[] GERİ TAKILIR -----------
@@ -21171,6 +21393,12 @@ var IPUCU_EK = [
   ["#ayar-genislik-km", "Görüş genişliği: bir olaya gidildiğinde ekranın sağdan sola kaç km göstereceği (orta enlemde)."],
   ["#ayar-kamera-kip", "Kamera yüksekliği: Otomatik, her maddeyi türüne ve büyüklüğüne göre uygun yükseklikten gösterir; Benim tercihim hepsini aşağıdaki görüş genişliğinde gösterir."],
   ["#ayar-kamera-kaydir", "Yakın ↔ Uzak: otomatik yüksekliği her madde için biraz yaklaştırır ya da uzaklaştırır."],
+  ["#ayar-konum-kip", "Kamera konumu: Otomatik, sınır olaylarını devletin hangi yanındaysa ekranın o yanına, merkez olaylarını ortaya koyar; Elle seçilirse aşağıdaki Yerleşim ayarı geçerlidir."],
+  ["#ayar-merkez-km", "Merkez olaylarında ekranın sağdan sola en çok kaç km göstereceği."],
+  ["#ayar-sinir-km", "Sınır olaylarında ekranın sağdan sola en çok kaç km göstereceği."],
+  ["#ayar-otesi-km", "Devletin sınırları dışındaki olaylarda ekranın en çok kaç km göstereceği; devlet buna sığmazsa yalnız olay yeri gösterilir."],
+  ["#ayar-sinir-kenar", "Sınır olayının ekranın kenarından ne kadar içeride duracağı; devletin gövdesi karşı tarafta kalır."],
+  ["#btn-ucus-varsayilan", "Bu penceredeki bütün ayarları varsayılana döndürür: konum ve zoom otomatik olur."],
   ["#ayar-genislik-kip", "Genişlik kipi: odak devlet büyüdükçe görüş alanı da büyüsün mü, yoksa hep aynı km mi kalsın."],
   ["#ayar-oto-odak", "Otomatik odaklama: toprak değişince harita devletin sınırlarına sıçrasın mı. Kapalı önerilir; adaptif genişlik bunun yumuşak hâlidir."],
   ["#ayar-yerlesim", "Yerleşim: olay mahalli ekranın ortasına mı gelsin, kenardan mı girsin."],
