@@ -773,4 +773,6 @@ GIRDI_DOSYALARI = [
     "yerlesimler_harita_a_1220.js",
     # POSTIT-290-298 (20 Aralik 2026): 1999 sinir bisektorleri — Ukrayna/Rusya, Baltik, Andorra, San Marino, Melilla/Ceuta, Sahra
     "yerlesimler_postit_290_298.js",
+    # POSTIT-309-331 (20 Aralik 2026): Aras, Turkiye-Suriye-Irak (1960), Irak-Iran (1914), Afganistan (1914) sinir bisektorleri
+    "yerlesimler_postit_309_331.js",
 ]

@@ -1480,3 +1480,6 @@ Kaynak çelişkileri maddelerde `ic_not`ta beyanlıdır; ayrıntılı kayıtlar:
 
 ### BOŞLUK DALGA 2 (UMIT, 19 Aralık 2026, dal umit-kron-bosluk-1219)
 Ayrıntılı kayıtlar: denetim/BOSLUK-1219/c_celiski.md (18 kayıt: Cizre-Botan teslimi 27/30 Haziran 1847 ↔ atlas 4 Temmuz, halkulvad 12/13 Eylül 1574, tanca 1684…), denetim/BOSLUK-1219/d_celiski.md (9 kayıt: II. Toruń Barışı atlas 19 Ekim 1466 ↔ Britannica 14 Ekim; Dadeshkeliani'nin sonu atlasta 'sürgün' ↔ Urushadze 31 Ekim 1857 kurşuna dizildi…). Hakem kararı verilmedi; mevcut atlas kayıtlarına dokunulmadı.
+
+### Ç-HADRAMUT-1914 (C grubu postit, 20 Aralık 2026, #330)
+Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresinde bulunan Şibâm ile Şihr 1919 yılına kadar Osmanlı hâkimiyetinde kaldı» ↔ atlas künyesi `kuayti-sultanligi tabi İngiltere 1888` (TDV Hadramut: 1888 himaye antlaşması, yalnız yıl). İkisi aynı TDV maddesindedir; fiilî/hukukî Osmanlı iddiası ile Britanya himayesi ayrımı olabilir. Bağımsız ikinci/üçüncü akademik kaynak OKUNMADI (Aitchison, Ingrams, Serjeant/Hadramut makaleleri; TDV 403). Hakem sonuçlanmadı; atlasa dokunulmadı.
