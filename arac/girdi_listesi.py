@@ -769,4 +769,6 @@ GIRDI_DOSYALARI = [
     "yerlesimler_iskandinav_1115c.js",
     # DOBRUCA-1913-SINIR (11 Aralik 2026, post-it #214 'a'): Guney Dobruca 1913-1940 kara hatti sinir koyleri (35)
     "yerlesimler_sinir_dobruca.js",
+    # HARITA-ERA-A-1220 (20 Aralik 2026): 2000-1960 karsilastirmasi - Laos, BAE, Nepal, Libya, Uganda, Nijer kapsam noktalari (41)
+    "yerlesimler_harita_a_1220.js",
 ]

@@ -42,3 +42,23 @@ Sütunlar: tarih · yer · gerçek (kaynak) · sitede ne var · ağırlık · du
 `data/yerlesimler_gamerika.js`: 3 Beyan noktası (`Beyan K4.5 B59.5`, `K3.5 B56.5`, `K3.5 B54.5`), dönem ikiye ayrıldı;
 kaynak CShapes 2.0 gwcode 110/115 başlangıç günleri (+ `devletler.js` künye f ucu 1966-05-26 / 1975-11-25).
 **Ölçülmedi:** koşu sonrası görüntü (koşu MAC'te, tam koşu yapılmadı); `denetle` sonucu aşağıda/raporda.
+
+## D. 2. parça (20 Aralık 2026, aynı gün)
+**Yöntem:** 1960–1999 arası 12 kesitte (1960-12-31 … 1999-12-31) CShapes ülke başına 6 iç nokta ↔ `devletler_harita.js` dökümü; "bir kimlik iki ülkeyi boyuyor" sızıntı taraması + civar yerleşim sahipleri.
+
+| # | Yer | Gerçek | Sitede | Durum |
+|---|---|---|---|---|
+| 14 | Cibuti 1977 | Cibuti 1977-06-27 | Cibûtî/Obok/Tacûra yerleşimleri 1977-06-28'de `cibuti`; tarayıcıdaki `-` örnek gürültüsüydü | **HATA DEĞİL** (ölçüldü: veri sahibi doğru) |
+| 15 | Brunei 1965-1999 | Brunei gw835 | Brunei iç noktası `ingiliz-malaya` (tek Brunei yerleşimi doğuda; batı Baram/Sarawak peteklerine emiliyor) | **DÜZELTİLDİ (veri):** Seria, Tutong, Bangar (Temburong) noktaları `brunei-sultanligi` (koordinat YAKLAŞIK, beyanlı); koşu bekler |
+| 16 | Maldivler 1965-1999 | Maldivler gw781 | güney atol noktası `-` (tek yerleşim Malé) | **DÜZELTİLDİ (veri):** Hithadhoo (Addu), Kulhudhuffushi (YAKLAŞIK koordinat, beyanlı); koşu bekler |
+| 17 | BAE 1965-1999 | BAE | BAE iç noktası `umman` (1971 öncesi de) | **DÜZELTİLDİ (veri):** Al Ayn, Dubai, Al Fujayrah (NE 10m; mevcut: Abu Dabi, Şârika, Ras el-Hayme, Ümmü'l-Kuveyn) |
+| 18 | Laos 1953-2000 | Laos | orta/güney Laos `vietnam-dc` | **DÜZELTİLDİ (veri):** Thakhek, Saravan, Pakxe, Louang Namtha, Ban Houayxay, Xaignabouri (`laos-kralligi` 1953-10-22 → `laos-demokratik-halk-cumhuriyeti` 1975-12-02) |
+| 19 | Nepal 1923-2000 | Nepal gw790 | batı/orta Nepal boyasız (tek yerleşim Katmandu) | **DÜZELTİLDİ (veri):** 13 NE 10m noktası (kur 1923-10-29, şırnak kalıbı) |
+| 20 | Libya, Uganda, Nijer | gw620/500/436 | iç kesimler boyasız (petek 200 km tavanı) | **KISMEN DÜZELTİLDİ:** Libya 6, Uganda 7, Nijer 4 NE noktası; Libya merkez-güney (17E,26N) hâlâ >200 km'de olabilir — koşu sonrası ölçülecek |
+| 21 | Moritanya-Batı Sahra | — | Moritanya (-11.5,21.0) noktası `sahra-arap-demokratik-cumhuriyeti` | postit-290-298'in alanı (17 Sahra dolgu noktası); dokunulmadı |
+| 22 | Çin/Qinghai, Suudi iç | — | delikler | postit-299-305'in alanı (22 nokta eklendi); dokunulmadı |
+| 23 | Mikro devletler | — | CShapes'te bulunanlar (Barbados, Bahamalar, Malta, Komorlar, Mauritius, Katar, Bahreyn, Singapur, Fiji, Solomon…) doğru kimlikte; Grenada, Dominika, St Lucia, Tonga, Kiribati vb. CShapes'te YOK, karşılaştırılamadı | OKUNMADI (referans yok) |
+| 24 | Sızıntı taraması 1960-1999 | — | Sömürge kimlikleri (ingiltere/fransa/portekiz/belçika) koloni noktalarını boyuyor = tasarım; ayrıca Ekv. Gine→`kamerun` (1960-65), Gambiya→`senegal` (1962), Banglades→`hindistan` (1971-90), Papua Y.G.→`avustralya`, Gazze→Mısır | iç noktalar ilgili devlete geçmemiş; yerleşim kapsamı sorunu, ölçülecek (açık) |
+
+**Kayıt:** 47 yeni nokta `data/yerlesimler_harita_a_1220.js` (+ `arac/girdi_listesi.py`, `index.html`); mükerrer ≤5 km olanlar atlandı (29 aday).
+Doğrulama: koordinat NE 10m (kamu malı) ya da YAKLAŞIK (Brunei 3, Maldivler 2 — beyanlı); sahiplik CShapes 2.0.
