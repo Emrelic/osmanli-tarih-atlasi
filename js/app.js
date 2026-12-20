@@ -2313,6 +2313,22 @@ function devletiYay(id) {
 // harf aralığı dahil). Eski sabit 11px'te 5.4px'ti; oran korunuyor ki çakışma
 // elemesinin bugüne kadar ayarlanmış davranışı bozulmasın.
 var KARAKTER = 5.4 / 11;
+// #329 (post-it, Emre 20 Aralık 2026): KARAKTER=0.49, uppercase + 0.08em aralıklı devlet adının GERÇEK
+// genişliğini ~%30 eksik tahmin ediyordu (ölçüm: canlı DOM 0.61–0.73 px/punto/harf) — çakışma kutusu dar
+// kaldığı için üst üste binen adlar elenmiyor ya da kaydırılmıyordu. Devlet adı kutusu artık tarayıcının
+// kendi metin ölçümüyle (canvas measureText + CSS harf aralığı) hesaplanır; canvas yoksa ölçülen
+// ortalamaya (0.68) düşer.
+var _etiketCtx = null;
+function etiketGenisligi(yazi, punto, agirlik, aralik, buyukHarf) {
+  try {
+    if (!_etiketCtx) _etiketCtx = document.createElement("canvas").getContext("2d");
+    var s = buyukHarf ? yazi.toLocaleUpperCase() : yazi;
+    _etiketCtx.font = agirlik + " " + punto + "px system-ui, sans-serif";
+    var w = _etiketCtx.measureText(s).width + s.length * aralik * punto;
+    if (w > 0) return w;
+  } catch (eEg) { /* canvas yok: aşağıdaki ortalama */ }
+  return yazi.length * 0.68 * punto;
+}
 
 // ---------- İKİNCİ KADEME: bölge (eyalet) adları — md.21'in ikinci yarısı ----
 // ⚠️ Görev tanımı "bölge isimleri hâlâ sabit puntoda" diyordu; ölçünce öyle
@@ -2501,7 +2517,7 @@ function etiketleriYerlestir() {
     var punto = 10 + 1.6 * (Math.log(e.alan / 0.5) / Math.LN2);
     punto = Math.max(10, Math.min(26, Math.min(punto, sigmaTavan)));
     var eyazi = e.tb ? e.ad + " · " + e.tb : e.ad;
-    var g = eyazi.length * KARAKTER * punto + 8, y = punto * 1.36;
+    var g = etiketGenisligi(eyazi, punto, 600, 0.08, true) + 8, y = punto * 1.36;
     var kutu = { x0: pt.x - g / 2, x1: pt.x + g / 2, y0: pt.y - y / 2, y1: pt.y + y / 2 };
     var kaydir = [0, y, -y, 2 * y, -2 * y], secilen = null, dyS = 0, yedek = null, dyY = 0;
     for (var j = 0; j < kaydir.length; j++) {
