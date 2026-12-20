@@ -773,4 +773,6 @@ GIRDI_DOSYALARI = [
     "yerlesimler_harita_a_1220.js",
     # POSTIT-290-298 (20 Aralik 2026): 1999 sinir bisektorleri — Ukrayna/Rusya, Baltik, Andorra, San Marino, Melilla/Ceuta, Sahra
     "yerlesimler_postit_290_298.js",
+    # POSTIT-312 (20 Aralik 2026): Sirp yakasi (Kladovo, Negotin, D. Milanovac, Majdanpek, Golubac) — Adakale emilmesini onler (5)
+    "yerlesimler_postit_312.js",
 ]
