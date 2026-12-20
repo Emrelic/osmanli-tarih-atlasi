@@ -1742,8 +1742,8 @@ window.DEVLETLER = [
     { kimlik:"m-029936", odak_yer:["Bükreş"], t:"1947-02-10", tur:"antlasma", b:"Paris Barış Antlaşması: Romanya Besarabya ve Kuzey Bukovina kaybını onayladı, Kuzey Erdel'i geri aldı", kaynak:"https://api.parliament.uk/uk-treaties/ (Paris barış antlaşmaları; doğrudan sayfa doğrulanmadı)" }
   ]
 },
-{ id:"arnavutluk-bagimsiz", ad:"Arnavutluk Prensliği (Bağımsız)", tur:"devlet", bolge:"balkanlar",
-  f:"1912-11-28", t:"1939-04-07", ic_not_t:"USHMM-KD: 'April 7–15, 1939 Fascist Italy invades and annexes Albania.' · ⚠️ TDV arnavutluk (özet) 6 Nisan der — ÇELİŞKİ bildirildi", baskent:"Vlorë (Avlonya) → Tiran", harita:"arnavutluk",
+{ id:"arnavutluk-bagimsiz", ad:"Arnavutluk Krallığı (Bağımsız Devlet: Prenslik → Cumhuriyet 1925 → Krallık 1928)", tur:"devlet", bolge:"balkanlar",
+  f:"1912-11-28", t:"1939-04-07", ic_not:"AD GENİŞLETİLDİ (harita karşılaştırması B, 20 Aralık 2026): künye 1912-1939 boyunca TEK polity'dir; Prenslik 1914-03-07'den (Wied), Cumhuriyet 1925-01-31'den (Zogu cumhurbaşkanı), Krallık 1928-09-01'den (Zog I; FRUS 1928 cilt I d703, d705, d707 telgrafları ve Origins/Ohio State «Albania's First Republic»; gün ikincil kaynakla, FRUS metni tam okunmadı). 1938'de görünen etiket Krallık olmalıdır. Diller bayat: çeviri tavanı için /ceviri-yenile gerekir.", ic_not_t:"USHMM-KD: 'April 7–15, 1939 Fascist Italy invades and annexes Albania.' · ⚠️ TDV arnavutluk (özet) 6 Nisan der — ÇELİŞKİ bildirildi", baskent:"Vlorë (Avlonya) → Tiran", harita:"arnavutluk",
   ozet:"Balkan Savaşları sırasında ilan edilen bağımsızlık; büyük güçlerin Londra Konferansı'yla sınırları çizildi. Ortaçağ İskender Bey direnişinden (bkz. [[arnavutluk-iskenderbey]]) ayrı, modern ulus-devlet kaydı. (1939'da İtalya'ca işgal ve ilhak edildi — USHMM; 1925 cumhuriyet, 1928 krallık aynı künyede. Ardılı [[arnavutluk-halk-cumhuriyeti]].)",
   kaynak:"arnavutluk",
   kronoloji:[
@@ -5334,6 +5334,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"macaristan-naiplik", ad:"Macaristan (1918 Sonrası: Cumhuriyet → Naiplik)", tur:"devlet", bolge:"orta-avrupa",
+  ic_not:"ANTLAŞMA-GÜNÜ KONVANSİYONU (harita karşılaştırması B, 20 Aralık 2026; CShapes 2.0 ile aynı): Trianon (1920-06-04) ile devredilen topraklar haritada antlaşma gününe dek bu künyede kalır. FİİLÎ durum farklıdır ve beyan edilir: Hırvatistan-Slavonya Sabor kararıyla 1918-10-29'da Macaristan'dan ayrıldı, SHS Krallığı 1918-12-01 (bkz. Zagreb); Slovakya'da Çek birlikleri Ocak 1919'dan işgal etti (Bratislava); Karpat Ruteni'nde Kızıl Ordu 1944-10-27'de girdi, devir antlaşması 1945-06-29 (Ungvár, Munkács; Kassa ise 1945-04-04'te Çek yazılı — kendi içinde tutarsız, BORÇ). Bu günler akademik kaynakla bu turda teyit EDİLMEDİ; konvansiyon politika kararı olarak korunur.",
   f:"1918-11-16", t:"1946-02-01", ic_not_t:"pencere ucu, ölçüm değil (D210): 1945 ufkundan sonra bitti — 1946 cumhuriyeti ölçülemedi (OH hungary vermiyor)", baskent:"Budapeşte", harita:"macaristan",
   ozet:"Avusturya-Macaristan'ın dağılmasıyla önce demokratik cumhuriyet, ardından kısa ömürlü bir Sovyet cumhuriyeti olarak kurulan, Romanya işgali sonrası kralsız bir krallığa (Horthy naipliği) dönüşen devlet (1923 sonrasında da sürdü, 1944'e dek). (1945 ufkundan sonra da sürdü — t: pencere ucu.)",
   kaynak:"macaristan",

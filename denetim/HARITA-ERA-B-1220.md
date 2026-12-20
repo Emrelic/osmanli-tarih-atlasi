@@ -60,3 +60,19 @@ Gana/Gine/Senegal/Mali/Fildişi/Kongo-Brazzaville/Nijerya/Tunus/Fas/Cezayir/Suda
 
 Ekran görüntüsü karşılaştırması; Amerika, Okyanusya; 1918-1923 Sevr/Lozan ayrıntı sınırları (Doğu Trakya, İzmir bölgesi gün gün);
 İkinci Dünya Savaşı işgal bölgeleri (`isg:` katmanı) ayrıntısı; sınır çizgisi hassasiyeti (yalnız sahip karşılaştırıldı, hat konumu değil).
+
+## Parça 2 (20 Aralık 2026) — yukarıdaki satırların güncel durumu (bu bölüm üstteki «Durum» sütununun yerine geçer)
+
+| # | Durum | Yapılan / bulgu |
+|---|---|---|
+| 8 Vichy | **DÜZELTİLDİ** | 78 metropol Fransa yerleşimi (Paris, Lyon, Marsilya, Bordo, Korsika dahil) 1940-07-10 → 1944-08-20 `vichy-fransasi` (hukukî egemenlik bütün metropol Fransa; künye f/t aynı; Légifrance 9 Ağustos 1944 ordonansı). BEYAN: Alman işgal bölgesi (1940-06-22 mütareke) ve 1942-11-11 güney işgali `isg:` yazılmadı (BORÇ); sömürgeler kapsam dışı; Alsace-Moselle'e (zaten `almanya`) dokunulmadı |
+| 7 Addis | **DÜZELTİLDİ (yalnız Addis)** | Addis Ababa `habesistan` 1941-05-05'ten (Carlson/OSU, kronoloji m-018174, kaynak okundu). Öteki 55 yerleşim 1941-11-30'da kalır (atlasın önceki beyanı); orta Etiyopya şehirlerinin (Debre Berhan, Nazret, Harar…) Nisan-Haziran 1941 gün teyidi BORÇ |
+| 3 Arnavutluk | **DÜZELTİLDİ (ad)** | künye adı «Arnavutluk Krallığı (Bağımsız Devlet: Prenslik → Cumhuriyet 1925 → Krallık 1928)»; kaynak FRUS 1928 I d703/d705/d707 + Origins/OSU (tam okunmadı). **ÇEVİRİ BAYATLIĞI:** `devlet-is.json` Türkçe metne bağlı; bütün dillerde bu künye adı bayat → `/ceviri-yenile` koşmalı, çeviri tavanı aşılırsa yayın kapısı durdurur |
+| 4 Bremen | **DÜZELTİLDİ** | `bremen-sehri` 1813 → 1934-01-30; 1934-01-30 → 1945-06-05 `almanya` (RGBl. 1934 I S. 75 md. 2(1): Länder'in egemenlik hakları Reich'a geçti; transkripsiyon servat.unibe.ch, resmî tarama okunmadı). Kronolojide 1934-01-30 maddesi YOK → Değişmez 2s «açık» sayısı +1 olabilir (tavan inf, ihlal değil); madde yazılmadı |
+| 9-11 Zagreb/Slovakya/Ruten | **BEYAN YAZILDI** | `macaristan-naiplik` künyesine `ic_not` (antlaşma-günü konvansiyonu = CShapes); fiilî günler beyan edildi, teyit EDİLMEDİ |
+| 5 Paraguay | **DOĞRU** | HARITA-KARSILASTIRMA-2000-1900-1220.md #6 için gerekçe: Chaco savaşı 1935-06-12 ateşkes, 1938-07-21 barış antlaşması; hukukî sahip Bolivya, sınır hakem kararıyla 1938-10-10'da çizilene dek Paraguay toprağı fiilen elinde tuttu → 1938-09'da «işgal» kutusu kasıtlı (KASA-1112 notu, Pilcomayo kaydı) |
+| 13 Lomé | **DÜZELTİLMEDİ — satır yanlış çıktı** | Hansard 1 Temmuz 1920 (Commons): Lomé, Palime, Misahohe «British administration»dan çekilip 10 Temmuz 1919 Bildirgesi uyarınca Fransız bölgesine verildi → Lomé'nin 1919-06-28 → 1920 arası İngiliz idaresinde olması MÜMKÜN; devir günü ve 1920-1922-07-20 arası kaynaklı bulunamadı. «ingiltere» etiketi kısmen doğru olabilir; devir günü BORÇ |
+| 12 Rodos | **DÜZELTİLMEDİ** | İtalyan işgali 1912 Mayıs (Yunan Parlamento Vakfı); Uşi 1912-10-18; Lozan md. 15, 1923-07-24 (hepsi arama özeti, akademik tam metin okunmadı; 4 Mayıs günü yalnız Türkiye Today). Gün teyitsiz ⇒ atlasa girmedi; BORÇ |
+| 14 Hanoi | **DÜZELTİLMEDİ** | DVC 1945-09-02; Hanoi'nin el değişimleri (Fransız dönüşü 1946-03, savaş 1946-12-19) bu turda kaynaklanmadı; BORÇ |
+| 15 Tebriz | **DÜZELTİLMEDİ** | Azerbaycan Halk Hükûmeti kuruluş günü kaynakta çelişiyor (1945-11/12), çöküş 1946-12-11/12/13 (FRUS 1946 VII d425: 13 Aralık akşamı Tebriz'de İran ordusu). Hakemli karar yapılmadı; BORÇ |
+| renk_olc | **DALIN PAYI YOK** | `origin/main`de de «75 > 72» (aynı komut, ayrı worktree). |
