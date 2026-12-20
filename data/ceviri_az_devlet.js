@@ -112,7 +112,7 @@ Ceviri.ekle("az","devlet",{
 "arles-kralligi":["Burqundiya (Arles) Krallığı", "f9a7e225"],
 "arma":["Arma Paşalığı (Timbuktu)", "59dc0f4e"],
 "arnavutluk-alman-himayesi":["Albaniya (Alman İşğalı və Müstəqil Albaniya Krallığı 1943-44)", "9c6d752c"],
-"arnavutluk-bagimsiz":["Albaniya Knyazlığı (Müstəqil)", "fe3bb510"],
+"arnavutluk-bagimsiz":["Albaniya Krallığı (Müstəqil dövlət: Knyazlıq → Respublika 1925 → Krallıq 1928)", "0247efa4"],
 "arnavutluk-cumhuriyeti":["Albaniya Respublikası", "97a6575a"],
 "arnavutluk-halk-cumhuriyeti":["Albaniya (Kommunist İdarə → Xalq Respublikası)", "563899ce"],
 "arnavutluk-iskenderbey":["Albaniya (Kastrioti Müqaviməti)", "b23de787"],

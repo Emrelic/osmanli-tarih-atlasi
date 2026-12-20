@@ -112,7 +112,7 @@ Ceviri.ekle("ku","devlet",{
 "arles-kralligi":["Qraliyeta Burgonyayê (Arles)", "f9a7e225"],
 "arma":["Paşatiya Arma (Tîmbuktu)", "59dc0f4e"],
 "arnavutluk-alman-himayesi":["Albanya (Dagirkirina Almanî û Qraliyeta Albanyayê ya Serbixwe 1943-44)", "9c6d752c"],
-"arnavutluk-bagimsiz":["Prensîtiya Albanyayê (Serbixwe)", "fe3bb510"],
+"arnavutluk-bagimsiz":["Qraltiya Albanyayê (Dewleta Serbixwe: Mîrîtî → Komar 1925 → Qraltî 1928)", "0247efa4"],
 "arnavutluk-cumhuriyeti":["Komara Albanyayê", "97a6575a"],
 "arnavutluk-halk-cumhuriyeti":["Albanya (Rêveberiya Komunîst → Komara Gel)", "563899ce"],
 "arnavutluk-iskenderbey":["Albanya (Berxwedana Kastriota)", "b23de787"],

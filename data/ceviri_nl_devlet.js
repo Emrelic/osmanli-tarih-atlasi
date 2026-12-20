@@ -112,7 +112,7 @@ Ceviri.ekle("nl","devlet",{
 "arles-kralligi":["Koninkrijk Bourgondië (Arles)", "f9a7e225"],
 "arma":["Pasjalik Arma (Timboektoe)", "59dc0f4e"],
 "arnavutluk-alman-himayesi":["Albanië (Duitse bezetting en Onafhankelijk Koninkrijk Albanië 1943-44)", "9c6d752c"],
-"arnavutluk-bagimsiz":["Vorstendom Albanië (onafhankelijk)", "fe3bb510"],
+"arnavutluk-bagimsiz":["Koninkrijk Albanië (Onafhankelijke staat: Vorstendom → Republiek 1925 → Koninkrijk 1928)", "0247efa4"],
 "arnavutluk-cumhuriyeti":["Republiek Albanië", "97a6575a"],
 "arnavutluk-halk-cumhuriyeti":["Albanië (Communistisch bewind → Volksrepubliek)", "563899ce"],
 "arnavutluk-iskenderbey":["Albanië (Kastriota-verzet)", "b23de787"],

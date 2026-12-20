@@ -112,7 +112,7 @@ Ceviri.ekle("ur","devlet",{
 "arles-kralligi":["برگنڈی (آرل) مملکت", "f9a7e225"],
 "arma":["ارمہ پاشالک (تمبکتو)", "59dc0f4e"],
 "arnavutluk-alman-himayesi":["البانیہ (جرمن قبضہ اور آزاد مملکتِ البانیہ 1943-44)", "9c6d752c"],
-"arnavutluk-bagimsiz":["البانیہ کی امارت (آزاد)", "fe3bb510"],
+"arnavutluk-bagimsiz":["مملکتِ البانیہ (آزاد ریاست: امارت ← جمہوریہ 1925 ← بادشاہت 1928)", "0247efa4"],
 "arnavutluk-cumhuriyeti":["جمہوریہ البانیہ", "97a6575a"],
 "arnavutluk-halk-cumhuriyeti":["البانیہ (کمیونسٹ حکومت → عوامی جمہوریہ)", "563899ce"],
 "arnavutluk-iskenderbey":["البانیہ (Kastriota کی مزاحمت)", "b23de787"],

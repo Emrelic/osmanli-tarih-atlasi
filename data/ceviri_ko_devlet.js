@@ -112,7 +112,7 @@ Ceviri.ekle("ko","devlet",{
 "arles-kralligi":["부르군트(아를) 왕국", "f9a7e225"],
 "arma":["아르마 파샤령(팀북투)", "59dc0f4e"],
 "arnavutluk-alman-himayesi":["알바니아(독일 점령과 독립 알바니아 왕국 1943-44)", "9c6d752c"],
-"arnavutluk-bagimsiz":["알바니아 공국(독립)", "fe3bb510"],
+"arnavutluk-bagimsiz":["알바니아 왕국 (독립 국가: 공국 → 공화국 1925 → 왕국 1928)", "0247efa4"],
 "arnavutluk-cumhuriyeti":["알바니아 공화국", "97a6575a"],
 "arnavutluk-halk-cumhuriyeti":["알바니아(공산 정권 → 인민공화국)", "563899ce"],
 "arnavutluk-iskenderbey":["알바니아(카스트리오티 가문의 저항)", "b23de787"],

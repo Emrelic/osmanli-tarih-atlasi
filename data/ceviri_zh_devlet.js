@@ -112,7 +112,7 @@ Ceviri.ekle("zh","devlet",{
 "arles-kralligi":["勃艮第（阿尔勒）王国", "f9a7e225"],
 "arma":["阿尔马帕夏国（廷巴克图）", "59dc0f4e"],
 "arnavutluk-alman-himayesi":["阿尔巴尼亚（德国占领与独立的阿尔巴尼亚王国1943-44）", "9c6d752c"],
-"arnavutluk-bagimsiz":["阿尔巴尼亚公国（独立）", "fe3bb510"],
+"arnavutluk-bagimsiz":["阿尔巴尼亚王国（独立国家：公国 → 共和国 1925 → 王国 1928）", "0247efa4"],
 "arnavutluk-cumhuriyeti":["阿尔巴尼亚共和国", "97a6575a"],
 "arnavutluk-halk-cumhuriyeti":["阿尔巴尼亚（共产党统治→人民共和国）", "563899ce"],
 "arnavutluk-iskenderbey":["阿尔巴尼亚（卡斯特里奥蒂抵抗）", "b23de787"],

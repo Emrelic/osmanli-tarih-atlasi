@@ -112,7 +112,7 @@ Ceviri.ekle("pl","devlet",{
 "arles-kralligi":["Królestwo Burgundii (Arles)", "f9a7e225"],
 "arma":["Paszalik Arma (Timbuktu)", "59dc0f4e"],
 "arnavutluk-alman-himayesi":["Albania (okupacja niemiecka i niezależne Królestwo Albanii 1943–44)", "9c6d752c"],
-"arnavutluk-bagimsiz":["Księstwo Albanii (niezależne)", "fe3bb510"],
+"arnavutluk-bagimsiz":["Królestwo Albanii (Państwo niepodległe: Księstwo → Republika 1925 → Królestwo 1928)", "0247efa4"],
 "arnavutluk-cumhuriyeti":["Republika Albanii", "97a6575a"],
 "arnavutluk-halk-cumhuriyeti":["Albania (rządy komunistyczne → Republika Ludowa)", "563899ce"],
 "arnavutluk-iskenderbey":["Albania (opór Kastrioty)", "b23de787"],
