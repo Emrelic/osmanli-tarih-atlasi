@@ -474,8 +474,8 @@
     },
     {
      "yol": "data/yerlesimler_halef_1946.js",
-     "sha": "3dd4b935a3979068",
-     "bayt": 121315
+     "sha": "5253df592a1adf8c",
+     "bayt": 158693
     },
     {
      "yol": "data/kronoloji_sinir_antik_roma.js",
@@ -498,7 +498,7 @@
      "bayt": 21176
     }
    ],
-   "bayt": 3834647
+   "bayt": 3845687
   },
   {
    "paket": "data/paket_10.js",
@@ -708,7 +708,7 @@
    "kaynak": [
     {
      "yol": "data/yerlesimler.js",
-     "sha": "ed9aba5ebe59b667",
+     "sha": "5b357de7a21d5a5b",
      "bayt": 3355139
     },
     {
@@ -772,7 +772,7 @@
      "bayt": 26238
     }
    ],
-   "bayt": 1516874
+   "bayt": 1516876
   },
   {
    "paket": "data/paket_14.js",
