@@ -81,10 +81,10 @@ window.YERLESIMLER_EK4 = [
 // riski yok.
 // 🔴 GECİKME: bu kayıt çalışan üretim koşusuna (PID 7788) girmez — girdi
 // koşu başında fotoğraflandı. Bir sonraki koşuda görünür.
-{ ad:"Widyân (el-Widyân)", tur:"bolge", lat:31.20, lon:41.50, g:0, k:0, d:[], kasitli_bosluk:true, bos:"kabile",
+{ ad:"Widyân (el-Widyân)", tur:"bolge", bit:"1932-10-03", lat:31.20, lon:41.50, g:0, k:0, d:[], kasitli_bosluk:true, bos:"kabile",
   kaynak:"USGS Bulletin 2202-E, 'Petroleum Geology and Total Petroleum Systems of the...' (pubs.usgs.gov) — 'Widyan Basin includes the Western and Southwestern Deserts of Iraq... extends from Al-Anbar province... across the deserts of Karbala and Najaf to the borders with Saudi Arabia'",
   neden:"Necef'in güneybatısındaki bu çöl platosu (Widyan havzası) yerleşik devlet idaresi taşımaz, göçer bedevi aşiretlerin denetimindeydi — Hamâd/Vâdî Sirhân ile aynı sınıf." },
-{ ad:"Nuhayb (Nukhayb)", tur:"bolge", lat:32.04, lon:42.25, g:0, k:0, d:[], kasitli_bosluk:true, bos:"kabile",
+{ ad:"Nuhayb (Nukhayb)", tur:"bolge", bit:"1932-10-03", lat:32.04, lon:42.25, g:0, k:0, d:[], kasitli_bosluk:true, bos:"kabile",
   kaynak:"coğrafi konum: 32°02'28\"K 42°15'17\"D (genel coğrafi bilgi, tartışmasız) + Darb Zübeyde hac güzergâhı akademik literatürü (UNESCO Dünya Mirası aday listesi, whc.unesco.org) — Nuhayb bölgesi tarihen Şammar/Aneze aşiret denetimindeydi (en.wikipedia.org/wiki/Nukhayb, TEK BAŞINA dayanak SAYILMADI, yalnız tarafları doğrulamak için kullanıldı); Osmanlı dönemine ÖZGÜ doğrudan akademik kaynak BULUNAMADI",
   neden:"Necef'in peteğinin 221 km'ye kadar yetiştiği bölgede gerçek, tarihî bir vaha/kuyu; yerleşik idare yoktu, göçer aşiret denetimindeydi." },
 

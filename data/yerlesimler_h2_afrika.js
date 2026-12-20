@@ -737,7 +737,7 @@ window.YERLESIMLER_H2_AFRIKA = [
 // ⚠️ 18,500/51,000 → 18,800/52,300: ilk koordinat YEMEN'e düşüyordu ve
 // Yemen bu oturumun bölgesi DEĞİL (halka 1, başka oturumun işi). Umman
 // yakasına alındı; ölçüldü.
-{ ad:"Rub'ul Hâlî güneybatısı", tur:"bolge", lat:18.800, lon:52.300, g:0, k:0,
+{ ad:"Rub'ul Hâlî güneybatısı", tur:"bolge", bit:"1932-09-18", lat:18.800, lon:52.300, g:0, k:0,
   kasitli_bosluk:true,bos:"devletsiz", neden:"Rub'ul Hâlî — hiçbir devletin fiilî idaresi yoktu; mevcut çöl dolgularıyla aynı sınıf",
   s:[], d:[], v:[] },
 
@@ -1140,7 +1140,7 @@ window.YERLESIMLER_H2_AFRIKA = [
   s:[{f:"1281-01-01",t:"1515-04-01",d:"nebhani"},{f:"1515-04-01",t:"1624-01-01",d:"__BOSLUK__",kesinlik:"yil",kaynak:"BOŞLUK BEYANI (arandı, bulunamadı): Zufâr/Mirbât/Salâle/Masîre/Şisr/Dukm kıyısının 1515-04-01→1624-01-01 sahibi kaynakta okunamadı. Eski atlas dönemi `umman` 1515-04-01'den başlıyordu → umman künye f=1624-01-01'e KISALTILDI (D4d); önceki `nebhani` zinciri de iç Umman'a aittir. ABİ MERKEZ ARANDI, KAYNAKLI BAĞ BULUNAMADI: TDV uman yalnız «Portekizliler 1507'den itibaren Uman sahil şehirlerini ele geçirdiler» der, Zufâr/Mirbât/Masîre'yi anmaz; TDV hurmuz--iran Hürmüz'ün Portekiz 1514 / Şah Abbas 1622'sini verir, Umman-Zufâr kıyısıyla bağ kurmaz; TDV zafar: şehrin Resûlîler sonrası Kesîrîler'e geçtiğini söyler (Zafâr'ın Umman mı Yemen mi olduğu ve 1515-1624 tarihi belirsiz, bağ kurulamadı). Nebhani merkezine (Bahlâ) ya da Hürmüz/Maskat'a bağlayan kaynak yok → mekanik beyanlı boşluk · P4-KUME2-1113"},{f:"1624-01-01",t:"2000-12-31",d:"umman"}], d:[] },
 
 // 🔴 KASTEN SAHİPSİZ — Umman'ın iç çölü; §15'teki güneybatı dolgusunun eşi.
-{ ad:"Umman iç çölü", tur:"bolge", lat:20.100, lon:55.300, g:0, k:0,
+{ ad:"Umman iç çölü", tur:"bolge", bit:"1932-09-18", lat:20.100, lon:55.300, g:0, k:0,
   kasitli_bosluk:true,bos:"devletsiz", neden:"Rub'ul Hâlî'nin Umman yakası — hiçbir devletin fiilî idaresi yoktu",
   s:[], d:[], v:[] },
 
