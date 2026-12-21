@@ -474,8 +474,8 @@
     },
     {
      "yol": "data/yerlesimler_halef_1946.js",
-     "sha": "5253df592a1adf8c",
-     "bayt": 158693
+     "sha": "fa26ce000d6c4961",
+     "bayt": 161080
     },
     {
      "yol": "data/kronoloji_sinir_antik_roma.js",
@@ -498,7 +498,7 @@
      "bayt": 21176
     }
    ],
-   "bayt": 3846155
+   "bayt": 3846753
   },
   {
    "paket": "data/paket_10.js",
@@ -1389,8 +1389,8 @@
     },
     {
      "yol": "data/yerlesimler_once1281_yt_avrupa.js",
-     "sha": "8a19be8468cf3e54",
-     "bayt": 376074
+     "sha": "0139d82560740fce",
+     "bayt": 377101
     },
     {
      "yol": "data/yerlesimler_once1281_yt_anadolu_kafkas.js",
@@ -1409,8 +1409,8 @@
     },
     {
      "yol": "data/yerlesimler_once1281_yt_yer3.js",
-     "sha": "4f1f927b089af0d7",
-     "bayt": 121182
+     "sha": "4200166cc9601e87",
+     "bayt": 123554
     },
     {
      "yol": "data/yerlesimler_mo_boya_bekleyen.js",
@@ -1483,7 +1483,7 @@
      "bayt": 10147
     }
    ],
-   "bayt": 769874
+   "bayt": 770867
   },
   {
    "paket": "data/paket_25.js",
