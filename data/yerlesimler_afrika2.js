@@ -1469,14 +1469,14 @@ window.YERLESIMLER_AFRIKA2 = [
 { ad:"Karonga", tur:"sehir", lat:-9.9300, lon:33.9300, g:0, k:0,
   kur:"1880-01-01",
   s:[{f:"1880-01-01",t:"1895-01-01",d:"umman-zengibar"},
-     {f:"1895-01-01",t:"1964-07-06",d:"ingiltere"},{f:"1964-07-06",t:"2000-12-31",d:"malavi",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye malavi f ucunun kaynağı — Malawi Independence Act 1964 (c.46), legislation.gov.uk/ukpga/1964/46/section/1 — «On and after 6th July 1964 (in this act referred to as “the appointed day”) the territories» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
+     {f:"1895-01-01",t:"1964-07-06",d:"ingiliz-nyasaland"},{f:"1964-07-06",t:"2000-12-31",d:"malavi",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye malavi f ucunun kaynağı — Malawi Independence Act 1964 (c.46), legislation.gov.uk/ukpga/1964/46/section/1 — «On and after 6th July 1964 (in this act referred to as “the appointed day”) the territories» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
   kaynak:"bulunamadı — standart akademik el kitabı; TDV bu taneciği kapsamıyor (§4)" },
 
 { ad:"Mbande (Ngonde)", tur:"sehir", lat:-9.9800, lon:33.8500, g:0, k:0,
   kur:"1600-01-01",
   s:[{f:"1600-01-01",t:"1887-01-01",d:"ngonde"},
      {f:"1887-01-01",t:"1895-01-01",d:"umman-zengibar"},
-     {f:"1895-01-01",t:"1964-07-06",d:"ingiltere"},{f:"1964-07-06",t:"2000-12-31",d:"malavi",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye malavi f ucunun kaynağı — Malawi Independence Act 1964 (c.46), legislation.gov.uk/ukpga/1964/46/section/1 — «On and after 6th July 1964 (in this act referred to as “the appointed day”) the territories» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
+     {f:"1895-01-01",t:"1964-07-06",d:"ingiliz-nyasaland"},{f:"1964-07-06",t:"2000-12-31",d:"malavi",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye malavi f ucunun kaynağı — Malawi Independence Act 1964 (c.46), legislation.gov.uk/ukpga/1964/46/section/1 — «On and after 6th July 1964 (in this act referred to as “the appointed day”) the territories» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
   kaynak:"bulunamadı — Kyungu'nun makamı Mbande tepesi. 🔴 KARONGA'YA DOKUNULMADI: o 1880'ler Stevenson yolu karakolu, kur: çekilmedi. TDV malavi'nin 1887'si (Mlozi'nin sultanlık ilânı) zincirde" },
 
 { ad:"Lindi", tur:"sehir", lat:-10.0000, lon:39.7200, g:0, k:0,
@@ -1489,7 +1489,7 @@ window.YERLESIMLER_AFRIKA2 = [
 { ad:"Kasama (Bemba)", tur:"sehir", lat:-10.2100, lon:31.1800, g:0, k:0,
   kur:"1700-01-01",
   s:[{f:"1700-01-01",t:"1899-01-01",d:"bemba"},
-     {f:"1899-01-01",t:"1964-10-24",d:"ingiltere"},{f:"1964-10-24",t:"2000-12-31",d:"zambiya",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye zambiya f ucunun kaynağı — Zambia Independence Act 1964 (c.65), legislation.gov.uk/ukpga/1964/65/section/1 ; history.state.gov/countries/zambia — «On 24th October 1964 (in this Act referred to as \"the appointed day\")» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
+     {f:"1899-01-01",t:"1964-10-24",d:"ingiliz-kuzey-rodezya"},{f:"1964-10-24",t:"2000-12-31",d:"zambiya",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye zambiya f ucunun kaynağı — Zambia Independence Act 1964 (c.65), legislation.gov.uk/ukpga/1964/65/section/1 ; history.state.gov/countries/zambia — «On 24th October 1964 (in this Act referred to as \"the appointed day\")» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
   kaynak:"zambiya" },
 
 { ad:"Mikindani", tur:"sehir", lat:-10.2800, lon:40.1200, g:0, k:0,
@@ -1542,7 +1542,7 @@ window.YERLESIMLER_AFRIKA2 = [
 { ad:"Mpika", tur:"sehir", lat:-11.8300, lon:31.4500, g:0, k:0,
   kur:"1700-01-01",
   s:[{f:"1700-01-01",t:"1899-01-01",d:"bemba"},
-     {f:"1899-01-01",t:"1964-10-24",d:"ingiltere"},{f:"1964-10-24",t:"2000-12-31",d:"zambiya",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye zambiya f ucunun kaynağı — Zambia Independence Act 1964 (c.65), legislation.gov.uk/ukpga/1964/65/section/1 ; history.state.gov/countries/zambia — «On 24th October 1964 (in this Act referred to as \"the appointed day\")» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
+     {f:"1899-01-01",t:"1964-10-24",d:"ingiliz-kuzey-rodezya"},{f:"1964-10-24",t:"2000-12-31",d:"zambiya",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye zambiya f ucunun kaynağı — Zambia Independence Act 1964 (c.65), legislation.gov.uk/ukpga/1964/65/section/1 ; history.state.gov/countries/zambia — «On 24th October 1964 (in this Act referred to as \"the appointed day\")» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
   kaynak:"zambiya" },
 
 { ad:"Kazombo", tur:"sehir", lat:-11.9000, lon:22.9200, g:0, k:0,
@@ -1554,7 +1554,7 @@ window.YERLESIMLER_AFRIKA2 = [
 { ad:"Solwezi", tur:"sehir", lat:-12.1700, lon:26.3800, g:0, k:0,
   kur:"1700-01-01",
   s:[{f:"1700-01-01",t:"1899-01-01",d:"bemba"},
-     {f:"1899-01-01",t:"1964-10-24",d:"ingiltere"},{f:"1964-10-24",t:"2000-12-31",d:"zambiya",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye zambiya f ucunun kaynağı — Zambia Independence Act 1964 (c.65), legislation.gov.uk/ukpga/1964/65/section/1 ; history.state.gov/countries/zambia — «On 24th October 1964 (in this Act referred to as \"the appointed day\")» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
+     {f:"1899-01-01",t:"1964-10-24",d:"ingiliz-kuzey-rodezya"},{f:"1964-10-24",t:"2000-12-31",d:"zambiya",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye zambiya f ucunun kaynağı — Zambia Independence Act 1964 (c.65), legislation.gov.uk/ukpga/1964/65/section/1 ; history.state.gov/countries/zambia — «On 24th October 1964 (in this Act referred to as \"the appointed day\")» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
   kaynak:"zambiya" },
 
 { ad:"Bailundo", tur:"sehir", lat:-12.1900, lon:15.8300, g:0, k:0,
@@ -1599,13 +1599,13 @@ window.YERLESIMLER_AFRIKA2 = [
 { ad:"Nkhotakota (Cumbe)", tur:"sehir", lat:-12.9300, lon:34.3000, g:0, k:0,
   kur:"1840-01-01",
   s:[{f:"1840-01-01",t:"1895-01-01",d:"umman-zengibar"},
-     {f:"1895-01-01",t:"1964-07-06",d:"ingiltere"},{f:"1964-07-06",t:"2000-12-31",d:"malavi",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye malavi f ucunun kaynağı — Malawi Independence Act 1964 (c.46), legislation.gov.uk/ukpga/1964/46/section/1 — «On and after 6th July 1964 (in this act referred to as “the appointed day”) the territories» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
+     {f:"1895-01-01",t:"1964-07-06",d:"ingiliz-nyasaland"},{f:"1964-07-06",t:"2000-12-31",d:"malavi",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye malavi f ucunun kaynağı — Malawi Independence Act 1964 (c.46), legislation.gov.uk/ukpga/1964/46/section/1 — «On and after 6th July 1964 (in this act referred to as “the appointed day”) the territories» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
   kaynak:"bulunamadı — standart akademik el kitabı; TDV bu taneciği kapsamıyor (§4)" },
 
 { ad:"Ndola", tur:"sehir", lat:-12.9700, lon:28.6400, g:0, k:0,
   kur:"1700-01-01",
   s:[{f:"1700-01-01",t:"1899-01-01",d:"bemba"},
-     {f:"1899-01-01",t:"1964-10-24",d:"ingiltere"},{f:"1964-10-24",t:"2000-12-31",d:"zambiya",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye zambiya f ucunun kaynağı — Zambia Independence Act 1964 (c.65), legislation.gov.uk/ukpga/1964/65/section/1 ; history.state.gov/countries/zambia — «On 24th October 1964 (in this Act referred to as \"the appointed day\")» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
+     {f:"1899-01-01",t:"1964-10-24",d:"ingiliz-kuzey-rodezya"},{f:"1964-10-24",t:"2000-12-31",d:"zambiya",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye zambiya f ucunun kaynağı — Zambia Independence Act 1964 (c.65), legislation.gov.uk/ukpga/1964/65/section/1 ; history.state.gov/countries/zambia — «On 24th October 1964 (in this Act referred to as \"the appointed day\")» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
   kaynak:"zambiya" },
 
 { ad:"Montepuez", tur:"sehir", lat:-13.1300, lon:39.0000, g:0, k:0,
@@ -1616,7 +1616,7 @@ window.YERLESIMLER_AFRIKA2 = [
 { ad:"Serence (Serenje)", tur:"sehir", lat:-13.2400, lon:30.2400, g:0, k:0,
   kur:"1700-01-01",
   s:[{f:"1700-01-01",t:"1899-01-01",d:"bemba"},
-     {f:"1899-01-01",t:"1964-10-24",d:"ingiltere"},{f:"1964-10-24",t:"2000-12-31",d:"zambiya",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye zambiya f ucunun kaynağı — Zambia Independence Act 1964 (c.65), legislation.gov.uk/ukpga/1964/65/section/1 ; history.state.gov/countries/zambia — «On 24th October 1964 (in this Act referred to as \"the appointed day\")» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
+     {f:"1899-01-01",t:"1964-10-24",d:"ingiliz-kuzey-rodezya"},{f:"1964-10-24",t:"2000-12-31",d:"zambiya",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye zambiya f ucunun kaynağı — Zambia Independence Act 1964 (c.65), legislation.gov.uk/ukpga/1964/65/section/1 ; history.state.gov/countries/zambia — «On 24th October 1964 (in this Act referred to as \"the appointed day\")» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
   kaynak:"zambiya" },
 
 { ad:"Licinga", tur:"sehir", lat:-13.3100, lon:35.2400, g:0, k:0,
@@ -1626,24 +1626,24 @@ window.YERLESIMLER_AFRIKA2 = [
 
 { ad:"Kasempa", tur:"sehir", lat:-13.4600, lon:25.8300, g:0, k:0,
   s:[{f:"1281-01-01",t:"1900-01-01",d:"kaonde-ila"},
-     {f:"1900-01-01",t:"1964-10-24",d:"ingiltere",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin kapanış kırılmasını anlatan kronoloji maddesi «Kuzey Rodezya, Zambiya adıyla bağımsız oldu; Kazembe (Mvansabombve) bölgesi Zambiya'ya geçti.» (1964-10-24, taraf kolu) kaynağı — Zambia Independence Act 1964 (UK); Library of Congress Country Studies, Zambia · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},{f:"1964-10-24",t:"2000-12-31",d:"zambiya",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye zambiya f ucunun kaynağı — Zambia Independence Act 1964 (c.65), legislation.gov.uk/ukpga/1964/65/section/1 ; history.state.gov/countries/zambia — «On 24th October 1964 (in this Act referred to as \"the appointed day\")» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
+     {f:"1900-01-01",t:"1964-10-24",d:"ingiliz-kuzey-rodezya",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin kapanış kırılmasını anlatan kronoloji maddesi «Kuzey Rodezya, Zambiya adıyla bağımsız oldu; Kazembe (Mvansabombve) bölgesi Zambiya'ya geçti.» (1964-10-24, taraf kolu) kaynağı — Zambia Independence Act 1964 (UK); Library of Congress Country Studies, Zambia · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},{f:"1964-10-24",t:"2000-12-31",d:"zambiya",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye zambiya f ucunun kaynağı — Zambia Independence Act 1964 (c.65), legislation.gov.uk/ukpga/1964/65/section/1 ; history.state.gov/countries/zambia — «On 24th October 1964 (in this Act referred to as \"the appointed day\")» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
   kaynak:"bulunamadı" },
 
 { ad:"Zambezi (Balovale)", tur:"sehir", lat:-13.5500, lon:23.1000, g:0, k:0,
   kur:"1600-01-01",
   s:[{f:"1600-01-01",t:"1890-06-27",d:"lozi"},
-     {f:"1890-06-27",t:"1964-10-24",d:"ingiltere"},{f:"1964-10-24",t:"2000-12-31",d:"zambiya",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye zambiya f ucunun kaynağı — Zambia Independence Act 1964 (c.65), legislation.gov.uk/ukpga/1964/65/section/1 ; history.state.gov/countries/zambia — «On 24th October 1964 (in this Act referred to as \"the appointed day\")» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
+     {f:"1890-06-27",t:"1964-10-24",d:"ingiliz-kuzey-rodezya"},{f:"1964-10-24",t:"2000-12-31",d:"zambiya",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye zambiya f ucunun kaynağı — Zambia Independence Act 1964 (c.65), legislation.gov.uk/ukpga/1964/65/section/1 ; history.state.gov/countries/zambia — «On 24th October 1964 (in this Act referred to as \"the appointed day\")» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
   kaynak:"zambiya" },
 
 { ad:"Kabompo", tur:"sehir", lat:-13.6000, lon:24.2000, g:0, k:0,
   kur:"1600-01-01",
   s:[{f:"1600-01-01",t:"1890-06-27",d:"lozi"},
-     {f:"1890-06-27",t:"1964-10-24",d:"ingiltere"},{f:"1964-10-24",t:"2000-12-31",d:"zambiya",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye zambiya f ucunun kaynağı — Zambia Independence Act 1964 (c.65), legislation.gov.uk/ukpga/1964/65/section/1 ; history.state.gov/countries/zambia — «On 24th October 1964 (in this Act referred to as \"the appointed day\")» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
+     {f:"1890-06-27",t:"1964-10-24",d:"ingiliz-kuzey-rodezya"},{f:"1964-10-24",t:"2000-12-31",d:"zambiya",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye zambiya f ucunun kaynağı — Zambia Independence Act 1964 (c.65), legislation.gov.uk/ukpga/1964/65/section/1 ; history.state.gov/countries/zambia — «On 24th October 1964 (in this Act referred to as \"the appointed day\")» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
   kaynak:"zambiya" },
 
 { ad:"Çipata (Fort Jameson)", tur:"sehir", lat:-13.6400, lon:32.6500, g:0, k:0,
   kur:"1899-01-01",
-  s:[{f:"1899-01-01",t:"1964-10-24",d:"ingiltere"},{f:"1964-10-24",t:"2000-12-31",d:"zambiya",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye zambiya f ucunun kaynağı — Zambia Independence Act 1964 (c.65), legislation.gov.uk/ukpga/1964/65/section/1 ; history.state.gov/countries/zambia — «On 24th October 1964 (in this Act referred to as \"the appointed day\")» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
+  s:[{f:"1899-01-01",t:"1964-10-24",d:"ingiliz-kuzey-rodezya"},{f:"1964-10-24",t:"2000-12-31",d:"zambiya",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye zambiya f ucunun kaynağı — Zambia Independence Act 1964 (c.65), legislation.gov.uk/ukpga/1964/65/section/1 ; history.state.gov/countries/zambia — «On 24th October 1964 (in this Act referred to as \"the appointed day\")» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
   kaynak:"bulunamadı — standart akademik el kitabı; TDV bu taneciği kapsamıyor (§4)" },
 
 { ad:"Kangamba", tur:"sehir", lat:-13.7000, lon:19.8700, g:0, k:0,
@@ -1667,12 +1667,12 @@ window.YERLESIMLER_AFRIKA2 = [
   kur:"1480-01-01",
   s:[{f:"1480-01-01",t:"1800-01-01",d:"maravi"},
      {f:"1800-01-01",t:"1891-05-14",d:"umman-zengibar"},
-     {f:"1891-05-14",t:"1964-07-06",d:"ingiltere",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin kapanış kırılmasını anlatan kronoloji maddesi «Malavi (eski Nyasaland), Birleşik Krallık'tan bağımsız oldu; Blantyre, Zomba, Karonga ve Nkhotakota bağımsız devlete …» (1964-07-06, taraf kolu) kaynağı — Malawi Independence Act 1964 (UK); Library of Congress Country Studies, Malawi · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},{f:"1964-07-06",t:"2000-12-31",d:"malavi",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye malavi f ucunun kaynağı — Malawi Independence Act 1964 (c.46), legislation.gov.uk/ukpga/1964/46/section/1 — «On and after 6th July 1964 (in this act referred to as “the appointed day”) the territories» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
+     {f:"1891-05-14",t:"1964-07-06",d:"ingiliz-nyasaland",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin kapanış kırılmasını anlatan kronoloji maddesi «Malavi (eski Nyasaland), Birleşik Krallık'tan bağımsız oldu; Blantyre, Zomba, Karonga ve Nkhotakota bağımsız devlete …» (1964-07-06, taraf kolu) kaynağı — Malawi Independence Act 1964 (UK); Library of Congress Country Studies, Malawi · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},{f:"1964-07-06",t:"2000-12-31",d:"malavi",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye malavi f ucunun kaynağı — Malawi Independence Act 1964 (c.46), legislation.gov.uk/ukpga/1964/46/section/1 — «On and after 6th July 1964 (in this act referred to as “the appointed day”) the territories» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
   kaynak:"bulunamadı — Kalonga'nın başkenti; dayanak standart akademik kaynak. ⚠️ koordinat yaklaşık (~10 km), arkeolojik saha" },
 
 { ad:"Mangoçi", tur:"sehir", lat:-14.4800, lon:35.2600, g:0, k:0,
   kur:"1891-01-01",
-  s:[{f:"1891-01-01",t:"1964-07-06",d:"ingiltere"},{f:"1964-07-06",t:"2000-12-31",d:"malavi",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye malavi f ucunun kaynağı — Malawi Independence Act 1964 (c.46), legislation.gov.uk/ukpga/1964/46/section/1 — «On and after 6th July 1964 (in this act referred to as “the appointed day”) the territories» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
+  s:[{f:"1891-01-01",t:"1891-05-14",d:"ingiltere"},{f:"1891-05-14",t:"1964-07-06",d:"ingiliz-nyasaland"},{f:"1964-07-06",t:"2000-12-31",d:"malavi",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye malavi f ucunun kaynağı — Malawi Independence Act 1964 (c.46), legislation.gov.uk/ukpga/1964/46/section/1 — «On and after 6th July 1964 (in this act referred to as “the appointed day”) the territories» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
   kaynak:"bulunamadı — standart akademik el kitabı; TDV bu taneciği kapsamıyor (§4)" },
 
 { ad:"Menongue", tur:"sehir", lat:-14.6600, lon:17.6900, g:0, k:0,
@@ -1684,7 +1684,7 @@ window.YERLESIMLER_AFRIKA2 = [
 { ad:"Kaoma (Mankoya)", tur:"sehir", lat:-14.8000, lon:24.8000, g:0, k:0,
   kur:"1600-01-01",
   s:[{f:"1600-01-01",t:"1890-06-27",d:"lozi"},
-     {f:"1890-06-27",t:"1964-10-24",d:"ingiltere"},{f:"1964-10-24",t:"2000-12-31",d:"zambiya",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye zambiya f ucunun kaynağı — Zambia Independence Act 1964 (c.65), legislation.gov.uk/ukpga/1964/65/section/1 ; history.state.gov/countries/zambia — «On 24th October 1964 (in this Act referred to as \"the appointed day\")» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
+     {f:"1890-06-27",t:"1964-10-24",d:"ingiliz-kuzey-rodezya"},{f:"1964-10-24",t:"2000-12-31",d:"zambiya",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye zambiya f ucunun kaynağı — Zambia Independence Act 1964 (c.65), legislation.gov.uk/ukpga/1964/65/section/1 ; history.state.gov/countries/zambia — «On 24th October 1964 (in this Act referred to as \"the appointed day\")» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
   kaynak:"zambiya" },
 
 { ad:"Kuamba", tur:"sehir", lat:-14.8000, lon:36.5400, g:0, k:0,
@@ -1701,12 +1701,12 @@ window.YERLESIMLER_AFRIKA2 = [
 { ad:"Kalabo", tur:"sehir", lat:-14.9700, lon:22.6800, g:0, k:0,
   kur:"1600-01-01",
   s:[{f:"1600-01-01",t:"1890-06-27",d:"lozi"},
-     {f:"1890-06-27",t:"1964-10-24",d:"ingiltere"},{f:"1964-10-24",t:"2000-12-31",d:"zambiya",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye zambiya f ucunun kaynağı — Zambia Independence Act 1964 (c.65), legislation.gov.uk/ukpga/1964/65/section/1 ; history.state.gov/countries/zambia — «On 24th October 1964 (in this Act referred to as \"the appointed day\")» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
+     {f:"1890-06-27",t:"1964-10-24",d:"ingiliz-kuzey-rodezya"},{f:"1964-10-24",t:"2000-12-31",d:"zambiya",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye zambiya f ucunun kaynağı — Zambia Independence Act 1964 (c.65), legislation.gov.uk/ukpga/1964/65/section/1 ; history.state.gov/countries/zambia — «On 24th October 1964 (in this Act referred to as \"the appointed day\")» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
   kaynak:"zambiya" },
 
 { ad:"Mumbva", tur:"sehir", lat:-14.9800, lon:27.0600, g:0, k:0,
   s:[{f:"1281-01-01",t:"1900-01-01",d:"kaonde-ila"},
-     {f:"1900-01-01",t:"1964-10-24",d:"ingiltere",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin kapanış kırılmasını anlatan kronoloji maddesi «Kuzey Rodezya, Zambiya adıyla bağımsız oldu; Kazembe (Mvansabombve) bölgesi Zambiya'ya geçti.» (1964-10-24, taraf kolu) kaynağı — Zambia Independence Act 1964 (UK); Library of Congress Country Studies, Zambia · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},{f:"1964-10-24",t:"2000-12-31",d:"zambiya",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye zambiya f ucunun kaynağı — Zambia Independence Act 1964 (c.65), legislation.gov.uk/ukpga/1964/65/section/1 ; history.state.gov/countries/zambia — «On 24th October 1964 (in this Act referred to as \"the appointed day\")» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
+     {f:"1900-01-01",t:"1964-10-24",d:"ingiliz-kuzey-rodezya",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin kapanış kırılmasını anlatan kronoloji maddesi «Kuzey Rodezya, Zambiya adıyla bağımsız oldu; Kazembe (Mvansabombve) bölgesi Zambiya'ya geçti.» (1964-10-24, taraf kolu) kaynağı — Zambia Independence Act 1964 (UK); Library of Congress Country Studies, Zambia · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},{f:"1964-10-24",t:"2000-12-31",d:"zambiya",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye zambiya f ucunun kaynağı — Zambia Independence Act 1964 (c.65), legislation.gov.uk/ukpga/1964/65/section/1 ; history.state.gov/countries/zambia — «On 24th October 1964 (in this Act referred to as \"the appointed day\")» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
   kaynak:"bulunamadı" },
 
 { ad:"Kuito Kuanavale", tur:"sehir", lat:-15.1700, lon:19.1700, g:0, k:0,
@@ -1723,12 +1723,12 @@ window.YERLESIMLER_AFRIKA2 = [
 { ad:"Lealui (Lozi)", tur:"sehir", lat:-15.2000, lon:23.1000, g:0, k:0,
   kur:"1600-01-01",
   s:[{f:"1600-01-01",t:"1890-06-27",d:"lozi"},
-     {f:"1890-06-27",t:"1964-10-24",d:"ingiltere"},{f:"1964-10-24",t:"2000-12-31",d:"zambiya",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye zambiya f ucunun kaynağı — Zambia Independence Act 1964 (c.65), legislation.gov.uk/ukpga/1964/65/section/1 ; history.state.gov/countries/zambia — «On 24th October 1964 (in this Act referred to as \"the appointed day\")» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
+     {f:"1890-06-27",t:"1964-10-24",d:"ingiliz-kuzey-rodezya"},{f:"1964-10-24",t:"2000-12-31",d:"zambiya",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye zambiya f ucunun kaynağı — Zambia Independence Act 1964 (c.65), legislation.gov.uk/ukpga/1964/65/section/1 ; history.state.gov/countries/zambia — «On 24th October 1964 (in this Act referred to as \"the appointed day\")» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
   kaynak:"zambiya" },
 
 { ad:"Zomba", tur:"sehir", lat:-15.3900, lon:35.3200, g:0, k:0,
   kur:"1891-01-01",
-  s:[{f:"1891-01-01",t:"1964-07-06",d:"ingiltere"},{f:"1964-07-06",t:"2000-12-31",d:"malavi",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye malavi f ucunun kaynağı — Malawi Independence Act 1964 (c.46), legislation.gov.uk/ukpga/1964/46/section/1 — «On and after 6th July 1964 (in this act referred to as “the appointed day”) the territories» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
+  s:[{f:"1891-01-01",t:"1891-05-14",d:"ingiltere"},{f:"1891-05-14",t:"1964-07-06",d:"ingiliz-nyasaland"},{f:"1964-07-06",t:"2000-12-31",d:"malavi",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye malavi f ucunun kaynağı — Malawi Independence Act 1964 (c.46), legislation.gov.uk/ukpga/1964/46/section/1 — «On and after 6th July 1964 (in this act referred to as “the appointed day”) the territories» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
   kaynak:"bulunamadı — standart akademik el kitabı; TDV bu taneciği kapsamıyor (§4)" },
 
 { ad:"Maroantsetra", tur:"sehir", lat:-15.4300, lon:49.7400, g:0, k:0,
@@ -1750,7 +1750,7 @@ window.YERLESIMLER_AFRIKA2 = [
 
 { ad:"Blantyre", tur:"sehir", lat:-15.7900, lon:35.0100, g:0, k:0,
   kur:"1876-01-01",
-  s:[{f:"1876-01-01",t:"1964-07-06",d:"ingiltere",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin kapanış kırılmasını anlatan kronoloji maddesi «Malavi (eski Nyasaland), Birleşik Krallık'tan bağımsız oldu; Blantyre, Zomba, Karonga ve Nkhotakota bağımsız devlete …» (1964-07-06, yer kolu) kaynağı — Malawi Independence Act 1964 (UK); Library of Congress Country Studies, Malawi · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},{f:"1964-07-06",t:"2000-12-31",d:"malavi",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye malavi f ucunun kaynağı — Malawi Independence Act 1964 (c.46), legislation.gov.uk/ukpga/1964/46/section/1 — «On and after 6th July 1964 (in this act referred to as “the appointed day”) the territories» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
+  s:[{f:"1876-01-01",t:"1891-05-14",d:"ingiltere"},{f:"1891-05-14",t:"1964-07-06",d:"ingiliz-nyasaland",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin kapanış kırılmasını anlatan kronoloji maddesi «Malavi (eski Nyasaland), Birleşik Krallık'tan bağımsız oldu; Blantyre, Zomba, Karonga ve Nkhotakota bağımsız devlete …» (1964-07-06, yer kolu) kaynağı — Malawi Independence Act 1964 (UK); Library of Congress Country Studies, Malawi · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},{f:"1964-07-06",t:"2000-12-31",d:"malavi",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye malavi f ucunun kaynağı — Malawi Independence Act 1964 (c.46), legislation.gov.uk/ukpga/1964/46/section/1 — «On and after 6th July 1964 (in this act referred to as “the appointed day”) the territories» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
   kaynak:"bulunamadı — standart akademik el kitabı; TDV bu taneciği kapsamıyor (§4)" },
 
 { ad:"Mavinga", tur:"sehir", lat:-15.8300, lon:20.3600, g:0, k:0,
@@ -1762,7 +1762,7 @@ window.YERLESIMLER_AFRIKA2 = [
 { ad:"Senanga", tur:"sehir", lat:-16.1200, lon:23.2700, g:0, k:0,
   kur:"1600-01-01",
   s:[{f:"1600-01-01",t:"1890-06-27",d:"lozi"},
-     {f:"1890-06-27",t:"1964-10-24",d:"ingiltere"},{f:"1964-10-24",t:"2000-12-31",d:"zambiya",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye zambiya f ucunun kaynağı — Zambia Independence Act 1964 (c.65), legislation.gov.uk/ukpga/1964/65/section/1 ; history.state.gov/countries/zambia — «On 24th October 1964 (in this Act referred to as \"the appointed day\")» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
+     {f:"1890-06-27",t:"1964-10-24",d:"ingiliz-kuzey-rodezya"},{f:"1964-10-24",t:"2000-12-31",d:"zambiya",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye zambiya f ucunun kaynağı — Zambia Independence Act 1964 (c.65), legislation.gov.uk/ukpga/1964/65/section/1 ; history.state.gov/countries/zambia — «On 24th October 1964 (in this Act referred to as \"the appointed day\")» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
   kaynak:"zambiya" },
 
 { ad:"Tete", tur:"sehir", lat:-16.1600, lon:33.5900, g:0, k:0,
@@ -1796,7 +1796,7 @@ window.YERLESIMLER_AFRIKA2 = [
 { ad:"Seşeke (Sesheke)", tur:"sehir", lat:-17.4800, lon:24.3000, g:0, k:0,
   kur:"1600-01-01",
   s:[{f:"1600-01-01",t:"1890-06-27",d:"lozi"},
-     {f:"1890-06-27",t:"1964-10-24",d:"ingiltere"},{f:"1964-10-24",t:"2000-12-31",d:"zambiya",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye zambiya f ucunun kaynağı — Zambia Independence Act 1964 (c.65), legislation.gov.uk/ukpga/1964/65/section/1 ; history.state.gov/countries/zambia — «On 24th October 1964 (in this Act referred to as \"the appointed day\")» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
+     {f:"1890-06-27",t:"1964-10-24",d:"ingiliz-kuzey-rodezya"},{f:"1964-10-24",t:"2000-12-31",d:"zambiya",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye zambiya f ucunun kaynağı — Zambia Independence Act 1964 (c.65), legislation.gov.uk/ukpga/1964/65/section/1 ; history.state.gov/countries/zambia — «On 24th October 1964 (in this Act referred to as \"the appointed day\")» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
   kaynak:"zambiya" },
 
 { ad:"Katima Mulilo", tur:"sehir", lat:-17.5000, lon:24.2700, g:0, k:0,
