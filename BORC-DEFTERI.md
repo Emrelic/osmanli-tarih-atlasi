@@ -331,6 +331,8 @@ bölümüne taşınır (tarih + kanıt: commit/dal).
 | C-DEVIR-2112g | 21.12 | MACAIR 21 ARALIK | **Makinelerdeki eski offline oturumlar arşivlenemedi** (KASA/HAVVA/UMIT/EMRELIC oturumlarında arşiv aracı yok; UMIT'te ~15). Mac'te 3 günü geçen 5 oturum içerik denetimi yapılmadan arşivlendi (Atlas token sorunu, Kronoloji odağı, künye sağ tık, devlet zincirleme, GitHub token); gerekirse unarchive | Emre ya da MAC araçlarıyla | MACAIR | AÇIK |
 | C-DEVIR-2112h | 21.12 | MACAIR 21 ARALIK | **kosu-inis-1206 worktree'sindeki 534 commit'siz dosya (07.12 eski koşu çıktısı: 517 data/dilim, 15 data, motor_kara.geojson, BORC 2 satır [zaten main'de])** repo dışına yedeklendi: ~/Documents/atlas-kaynaklar/kosu-inis-1206-yedek-2112/ (izlenen-degisiklikler.patch 432 MB, izlenmeyen.tgz 31 MB). Worktree silme Emre onayında | Emre onayı | Emre | AÇIK |
 
+| C-DEVIR-2112i | 21.12 | MACAIR 21 ARALIK (veritabanı istişaresi) | **Emre kararı bekleyen 3 madde** (rapor: dal claude/veritabani-istisare-2112-78f28b, denetim/VERITABANI-ISTISARE-2112.md; Claude+Antigravity ortak öneri: B/C/Neon yok, önce yayın ayrımı + çizgi havuzu denemesi): (1) yeni public yayın deposu + kronoatlas.com taşıma onayı (önce github.io denemesi) · (2) telefon ölçümü (4× CPU + 4G, JS belleği) araçla yapılamadı, Emre DevTools ile ya da cihazda · (3) Aşama 0'ın hangi makine/oturumda başlatılacağı. Sonra: Aşama 1 çizgi havuzu denemesi (betik, motor koşusuz). Dal main'in 96 gerisinde; içinde tahta-bekci/ aracı var. | Emre | ölçülmedi |
+
 ## D. HATA VEREN · YAPILAMAYAN · ŞÜPHELİ/TEYİTSİZ
 
 | No | Tarih | Oturum | Ne | Ayrıntı | Durum |
