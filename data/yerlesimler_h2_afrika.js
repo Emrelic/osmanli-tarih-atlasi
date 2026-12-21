@@ -902,7 +902,7 @@ window.YERLESIMLER_H2_AFRIKA = [
   kasitli_bosluk:true,bos:"devletsiz", neden:"kurumuş vadi — fiilî idare yok",
   s:[], d:[], v:[] },
 
-{ ad:"Cebel Ûveynât", tur:"bolge", lat:21.870, lon:25.020, g:0, k:0,
+{ ad:"Cebel Ûveynât", tur:"bolge", bit:"1934-07-20", ic_not:"bit: Libya-Sudan hattı 1934-07-20 Roma nota teatisi (Mısır-İngiltere-İtalya): Cebel Uweynat'tan 25°D boyunca güneyde 20°K'ye; Sarra Üçgeni İtalya'ya — ICJ, Libya/Chad, 1994, §32; tarih Török 2011 ile teyit; UK Cmd.4694 metni okunmadı. Üçlü nokta 25°D/22°K (IBS-61 s.3). Öncesi: Milner-Scialoja 1919 sözde, hat yok (IBS-61 s.2).", lat:21.870, lon:25.020, g:0, k:0,
   kasitli_bosluk:true,bos:"devletsiz", neden:"Mısır-Libya-Sudan üçgeni; fiilî idare yok",
   s:[], d:[], v:[] },
 
