@@ -167,8 +167,12 @@ sabitli; sürüm değişikliği bilinçli yapılır).
   `main`e push yalnız buradan) · **EMRELİC** araştırma, yazma, çapraz denetim · **UMIT** eczane işi önde,
   hafif düzeltme · **LAB** EczAsist'e ayrıldı (atlas işi verilmez).
   Oturum adı "<MAKİNE> <gün> <AY>". Yazan taraf işini dalda commit'ler, `origin`e iter
-  (main'e değil), dal adını KASA'ya bildirir. Post-it dağıtıcı/yürütücü HAVVA'dadır; en çok 1 eşzamanlı
-  post-it oturumu (motor notu Opus, öteki Sonnet), **yazma-makinesi kipinde**: denetle / paketle /
+  (main'e değil), dal adını KASA'ya bildirir. **Post-it yönetimi** (Emre, 21 Aralık 2026; ayrıntı
+  `koordinasyon/POSTIT-YONETIMI.md`): bilgisayar başına 1 dağıtıcı oturum (varsayılan HAVVA); aynı işle
+  ilgili notları gruplayıp bir yürütücüye verir, yeni notu mevcut grubun meselesiyse o oturuma paslar,
+  biteni emekli eder; HAVVA/UMIT'e yalnız hafif (yazma-makinesi kipi) iş, mesaide HAVVA ≤1, UMIT 0
+  (≤%25 CPU, boş RAM ≥4 GB koşuluyla 1). Eşzamanlı yürütücü: motor notu Opus, öteki Sonnet,
+  **yazma-makinesi kipinde**: denetle / paketle /
   surum_damgala / push_kapisi koşturmaz, `postit-<no>` dalını iter
   (`.claude/skills/postit/SKILL.md` 0. adım). Dal bir günden uzun yaşamaz; post-it yalnız `not.py al`
   ile alan oturumda çözülür.
