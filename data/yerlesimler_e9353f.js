@@ -342,7 +342,8 @@ window.YERLESIMLER_E9353F = [
 //   Sahipsiz nokta hiç değilse "burada kimse yok" diyor; noktasızlık
 //   "burada komşum var" diye YALAN söylüyor.
 { ad:"İfe (Ile-Ife)", tur:"sehir", lat:7.467, lon:4.567, g:0, k:3,
-  s:[], d:[], v:[],
+  s:[{f:"1914-01-01", t:"1960-10-01", d:"ingiliz-nijerya", kaynak:"POSTIT-333 (21 Aralık 2026): 1914-01-01 HARİTADA GÖRÜNME ALT SINIRI, İfe'nin katılış günü DEĞİL — devletler.js ingiliz-nijerya künyesi (Kuzey+Güney birleşmesi 1914-01-01); İfe'nin bu çatı içinde olduğu Güneybatı Nijerya'da 1914'te bilinen gerçektir, kaynak okunmadı. 1914 öncesi sahipsiz bırakıldı (künye yok)."},
+     {f:"1960-10-01", t:"2000-12-31", d:"nijerya", kaynak:"POSTIT-333: devletler.js nijerya künyesi; komşu kayıtlarla aynı zincir"}], d:[], v:[],
   bos:"veri-yok",
   neden:"kunye-yok — Ife 1281'de mevcut ve Yoruba dunyasinin merkezi bir kralligiydi; kaynak SUSMUYOR. Ama devletler.js'te `ife` kunyesi YOK, o yuzden §3.5 geregi hicbir kimlik yazilmadi. oyo-imparatorlugu (f:1400) buraya yazilamaz: hem 1281'de yok hem baska devlet. KOORDINATORE ISTEK: ife kunyesi." },
 
@@ -357,8 +358,10 @@ window.YERLESIMLER_E9353F = [
 // ⚠️ 1836 sonrası sahipsiz: şehir terk edildi ve künye de orada bitiyor.
 //   `bit:` alanı var ama terk yılı için kaynaklı tarihim YOK, o yüzden
 //   `bit:` YAZMADIM — sahipsiz bırakmak, uydurma bir terk tarihinden iyidir.
+// POSTIT-333 (21 Aralık 2026): bit:1836-01-01 KÜNYEYE BAĞLI (oyo-imparatorlugu t:1836-01-01); terk yılının kendisi kaynaklı DEĞİL (Law, The Oyo Empire, 1977 — okunmadı). 1914'te sahipsiz delik açıyordu (Borgu/Kwara).
 { ad:"Oyo-İle (Eski Oyo)", tur:"sehir", lat:8.983, lon:4.383, g:0, k:1,
   kur:"1400-01-01",
+  bit:"1836-01-01",
   s:[{f:"1400-01-01", t:"1836-01-01", d:"oyo-imparatorlugu", kaynak:"bulunamadi"}],
   d:[], v:[],
   bos:"veri-yok",
@@ -512,7 +515,7 @@ window.YERLESIMLER_E9353F = [
 
 // UBANGİ-UELE havzası — havzanın kuzey kenarı, Sudan kuşağının güneyi.
 { ad:"Ubangi-Uele havzası", tur:"bolge", lat:3.500, lon:22.000, g:0, k:0,
-  s:[], d:[], v:[],
+  s:[{f:"1908-11-15", t:"1960-06-30", d:"belcika-kongo", kaynak:"POSTIT-334 (21 Aralık 2026): bölge noktası (dolgu) Belçika Kongosu içinde; çevresi Belçika Kongosu yerleşimleriyle kapalı (Gemena, Businga, Buta, Aketi) ve içinde başka devlet/yerleşim yok — Emre kararı: tek devletle kapalı boşluk o devlete boyanır. Dönem künyeden (devletler.js belcika-kongo f:1908-11-15 t:1960-06-30); 1908 öncesi ve 1960 sonrası sahipsiz bırakıldı. Kaynak okunmadı (Vanthemsche, Belgium and the Congo, 1885–1980, CUP 2012 — sayfa yok)."}], d:[], v:[],
   bos:"veri-yok",
   neden:"veri-yok — kaynak SUSUYOR. TDV kongo-demokratik-cumhuriyeti maddesinin bu kusakta verdigi tek sey Mangbetu Kralligi (1815) — yani 1281'den 534 yil sonrasi. DOLGU NOKTASIDIR. Kuzeydeki komsulari (Yambio, Tembura, Maridi) `kabile` kovasinda; ben `veri-yok` yazdim cunku kaynagim bu havza icin KONUSMUYOR, oysa `kabile` diyebilmek icin kaynagin kabile duzeninden SOZ ETMESI gerekirdi." },
 
