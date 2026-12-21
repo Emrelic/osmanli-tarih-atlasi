@@ -237,3 +237,24 @@ Kaynağı SQLite/Postgres/Neon'a taşımak · kaynak biçimini JS'ten JSON'a çe
 > **Seçenekler:** (A) yalnız sunum katmanı iyileştirmesi; (B) elle kaynağı DB'ye (SQLite) taşı; (C) sunucu Postgres (GitHub Pages bedava yayını biter); Neon (sunucusuz Postgres); baştan kurulumsa: şemalı kaynak → derleme → ara DuckDB (git'e girmez) → parçalı çıktı (PMTiles/zaman dilimli).
 > **Benim ön görüşüm:** A'nın kalanı + brotli + kaynak şeması (DB'siz); B/C/Neon yapılmaz; DB gerekirse yalnız git'e girmeyen türev ara katman olarak. Gerekçe: ikili DB git diff/merge düzenini bozar; yavaşlık veri boyutundan çok JS-global biçiminden ve istek sayısından; motor girdi biçimi değişirse 7-8 saatlik yeniden inşa; C bedava yayını bitirir.
 > **Senden istediğim:** (1) **Karşı çık;** eksik riski, yanlış varsayımı, atladığım seçeneği bul (ör. PMTiles/FlatGeobuf/Arrow ile sunum biçimi geçişi, service worker önbelleği, Cloudflare Pages/R2). (2) Neon/Antigravity'nin kendi araçlarının A/B/C'den birine ya da "kaynak/sunum ayrımı"na gerçekte ne kattığını, maliyetini söyle. (3) Çok-ajanlı worktree düzeninde ikili ya da DB tabanlı kaynağın diff/merge sorununu nasıl çözerdin? (4) "A yeter" demem yanlışsa hangi ölçüm beni çürütür? Kısa, maddeli, kanıt/ölçüm ayrımıyla cevap ver; bilmediğine "bilmiyorum" de.
+
+
+## 12. Dal toplama ve kesim planı (Claude + Antigravity, 22.12.2026, tahta M-0011…M-0014)
+
+Ölçüm (21.12 gece): 1.963 dal; main'de görünmeyen 1.036; kaynak değiştiren iş dalı 505 (son 2 hafta 210, 1 aydan eski 270); app.js/geo_coz.js/kodla.py/yayin_paketle.py'ye dokunan 128. EMRELIC'te 2.205 commit'siz dosya ve yedeksiz 3 büyük dal (+726/+384/+353). Süreler aşağıda TAHMİN olarak işaretlidir; ölçülmedi.
+
+**Ortak öneri (Emre'ye, ≤15 satır):**
+KABUL EDİLEN
+1. Aşama 0 ve 1 kesimi beklemeden başlar; Aşama 2 ve olay_id kesimden sonra gelir.
+2. Eski dallar silinmez, arşiv ref'i altında dondurulur; silme Emre'nin kararı. EMRELIC'in 2.205 dosyası toplu commit edilmez, önce 3 sepete ayrılır: elle kaynak · denetim · üretilmiş/geçici. Yalnız ilk sepet kurtarılır (kasa-p317'nin 39 dosyası da böyle).
+3. Kök sorun tek tek çalışan kapıdır. Çözüm toplu trendir: dosya kümeleri ayrık 10–20 dal tek geçici dalda birleşir; paketle yenile + surum_damgala + denetle + denetle_yayin en sonda bir kez koşar; patlarsa bisect bozuk dalı ayırır. Hızlanma 15–20×, TAHMİN.
+İTİRAZ EDİLEN (Antigravity → plan değişti)
+4. 24.12 kesim günü tutmaz: 210 dal × 12–15 dk = 42–52 saat (TAHMİN). Kesin gün, eleme raporu çıkıp ilk 2 trenin hızı ölçülünce konur; öngörü 28–30.12.
+5. "Farklı dal" ölçümü sahte pozitif üretir. Eleme sırası: git cherry (patch-id) → merge-base..D diff → main'de bulunmayan kimlik/satır raporu. 270 eski dal bu rapordan geçmeden "eskime" sayılmaz.
+6. Yedek normal dal (yedek-*) olarak itilmez, refs/yedek/<makine>-2212/<dal> altına itilir; dizin dosyası (makine · dal · SHA · commit sayısı · tarih) ve geri yükleme komutu yazılır. EMRELIC'in büyük dalları ve ana klasörü için ek olarak git bundle (yerel + harici).
+EKLENEN
+7. Ortak dosyalara (index.html, js/app.js, arac/girdi_listesi.py…) dokunan dal trene girmez, tekli şeritten geçer. Tren koşarken main kilidi KASA'dadır. Main'e tek yazıcı KASA'dır; ikinci kapı makinesi kurulmaz, MAC/HAVVA yalnız ön-denetim yapar.
+8. Dalı kısa tutan kurallar: kuyruğa yalnız hızlı ön-denetimden geçen dal girer · makine başına en çok 5 açık kaynak dalı · 72 saat TTL: kuyruğa girmeyen dal refs/arsiv/'e taşınır. TTL betiği KASA'da günde bir kez koşar, ilk hafta --dry-run. Canlıya alma Emre'nin onayıyla.
+9. Yeni sıra: (0) eleme + benzersiz-veri raporu → (1) refs/yedek yedeği + Aşama 0/1 (önce 128 dal içinde yayin_paketle.py'ye dokunan var mı bakılır) → (2) trenle gerçek kaynak dallarını eritme → (3) arşiv + kesim → (4) Aşama 2 + olay_id.
+
+Emre'den beklenen kararlar: refs/yedek yedeğinin başlatılması · tren betiğinin yazılması · TTL'nin canlıya alınması · kesim günü (ilk ölçümden sonra).
