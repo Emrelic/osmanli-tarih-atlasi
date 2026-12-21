@@ -1403,6 +1403,9 @@ BEKLENEN_BOSLUK = 0
 BEYAN_EDILEN_BOSLUK = {
     # 18.12 KASA (post-it #265): 759 ile 1281 arasinda Kunduz icin sahip yazilmadi (okunmus kaynak yok); borc D-KASA-KUNDUZ-1218.
     ("Kunduz", "0759-01-01", "1281-01-01"),
+    # 21.12 sad-hypatia (çöl sahipliği): Tibesti 1958→1960 — AEF künyesi t=1958-01-01 (yıl hassasiyeti), Çad künyesi f=1960-08-11;
+    # arası Çad'ın Fransız Topluluğu'nda özerk cumhuriyet dönemi (28.11.1958, gün teyitsiz). Borç COL-1221-3.
+    ("Tibesti", "1958-01-01", "1960-08-11"),
     # 18.12 KASA (post-it #259 noktalari): aralikta sahibi gosteren okunmus kaynak yok; borc D-KASA-LORIKAPAN-1218.
     ("Lori", "1101-01-01", "1281-01-01"),
     ("Kapan", "1170-01-01", "1281-01-01"),
