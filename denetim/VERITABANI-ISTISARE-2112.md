@@ -110,7 +110,7 @@ Yazan: Claude Opus 5.5, 21 Aralık 2026. Ölçümler origin/main ve canlı sited
 
 **Veri küçük, türevleri büyük.** Elle yazılan çekirdek 537 dosya, 38,5 MB: 6.071 yerleşim, 32.990 sahiplik dönemi, kabaca 21 bin madde. Her veritabanı için küçük bir iştir. Büyüklük üç yerden geliyor:
 
-1. **Aynı toprak tekrar tekrar çiziliyor.** Motor her devletin her dönemdeki birleşik gövdesini ayrı yazıyor. `devlet_parcalar` 96 MB, `dolgu_*` 88 MB, `donem_parcalar` 15 MB, `dilim/` 107 MB. Buna karşılık bütün peteklerin tek seferlik geometrisi (`petek_govde_parca.js`) **2,3 MB**. Bu 2,3 MB zamansızdır (`kur:`/`bit:` devirlerini taşımaz), yani tam karşılık değildir; yine de tekrarın büyüklüğünü gösterir.
+1. **Aynı toprak tekrar tekrar çiziliyor.** Motor her devletin her dönemdeki birleşik gövdesini ayrı yazıyor. `devlet_parcalar` 96 MB, `dolgu_*` 88 MB, `donem_parcalar` 15 MB, `dilim/` 111 MB. Buna karşılık bütün peteklerin tek seferlik geometrisi (`petek_govde_parca.js`) **2,3 MB**. Bu 2,3 MB zamansızdır (`kur:`/`bit:` devirlerini taşımaz), yani tam karşılık değildir; yine de tekrarın büyüklüğünü gösterir.
    `MIMARI.md` §3.2 bu çözümü zaten yazmış: petek geometrisi bir kez, sahiplik ayrı küçük tablo, tahminî 10-15 kat küçülme. Uygulanmamış.
 2. **Üretilmiş çıktı git'e giriyor.** Geçmişte üretilmiş `data/` dosyaları 1,2 GB tutuyor.
 3. **Geçmişin en büyük kalemi emekli tahta.** `oturumlar/TAHTA.md` 6.912 sürümle **1,25 GB**, toplam 3,24 GB'ın %39'u. 150 sürümlük örnek yeniden paketlenince 33,3 MB'tan 5,5 MB'a indi. Geçmişi yeniden yazmadan küçülebilir; tamamı için denenmedi.
