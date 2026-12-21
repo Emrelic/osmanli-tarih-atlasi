@@ -1,14 +1,12 @@
-# KASA raporu — 19.12.2026 — KASA (devir makine)
+# KASA raporu — 21.12.2026 — KASA 21 ARALIK (devir makine)
 ## Yapılan
-- Ölçüm: yerel main 92 commit geride (origin/main 835138fa); kapıda iş yok, süren süreç 0.
-- İtilmemiş tek commit 24c2fcac3 (beceri: /devir tam) yedeklendi: origin/yedek-kasa-1219/devir-beceri.
+- Ana ağaç origin/main'e güncellendi. Ölçüm: süren atlas süreci 0; itilmemiş iş: kasa-hypatia-2112 (3 commit, henüz yedeklenmedi).
 ## Yapılmakta / yarım
-- kasa-demet-1217y: 22 commit'siz dosya, hepsi üretilmiş paket_*.js/paket_kunye.json (yeniden üretilir, değer taşımaz) — silme Emre onayında.
-- 4 stash (defter.json yerel ölçümleri) duruyor; silinmedi.
-- Kökte izlenmeyen metallica-dinlenme-tablosu.md (atlas işi değil gibi; dokunulmadı).
+- kasa-demet-1217y (22 üretilmiş dosya), kasa-p317-2112 (39 commit'siz dosya): incelenecek; silme Emre onayında. 4 stash duruyor.
+- GENEL.md'deki 6 dal MAC'te yerel; origin'de görünürlüğü ölçülmedi.
 ## Yapılacak
-- Hazır dal gelirse demet hâlinde kapıdan main'e (önce ana ağacı origin/main'e güncelle).
+- Hazır dal gelince demet hâlinde kapıdan main'e.
 ## Emre'den beklenen
-- Eski worktree'lerin (olcum/atlas-push-*, kasa-*) silme onayı.
+- Eski worktree silme onayı; MAC'ten dalların itilmesi.
 ## Ölçülemeyen
-- Oturum araçları (list_sessions, get_usage, başlık, Remote Control) bu oturumda yüklü değil: eski "KASA 17 ARALIK" ve [63074d] arşivlenemedi, kullanım yüzdesi ölçülemedi.
+- Oturum yönetim araçları (get_usage, başlık, Remote Control, archive) bu oturumda yok: kullanım yüzdesi ölçülemedi, eski KASA oturumları arşivlenemedi.
