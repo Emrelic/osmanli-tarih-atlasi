@@ -122,6 +122,9 @@ function sahiplen(dosya) {
 }
 
 for (const m of HTML.matchAll(/<script([^>]*)>([\s\S]*?)<\/script>/g)) {
+  // SEO-STATIK-1117: <script type="application/ld+json"> JSON-LD'dir, JS değil — tarayıcı da koşturmaz.
+  const tm = m[1].match(/\btype\s*=\s*"([^"]*)"/i);
+  if (tm && !/^(text\/javascript|application\/javascript|module)$/i.test(tm[1].trim())) continue;
   const sm = m[1].match(/\bsrc="([^"?#]*)/);
   const src = sm ? sm[1] : null;
   if (src === "js/app.js") { appGoruldu = true; continue; }
@@ -621,6 +624,7 @@ if (G.yay_dogrula) {
   console.log = function () {};
   console.error = function () { _yuk.push([].join.call(arguments, " ")); };
   W.DEVLET_PARCALAR = undefined;                                   // katman 1 değil, TAM havuz
+  W.__PARCA_KAPALI = true;                                         // zaman dilimli parça kipi DEĞİL (P1 ②)
   try { geval(oku(path.join(KOK, "js", "geo_coz.js"))); } catch (e) { olculemedi("js/geo_coz.js koşmadı: " + e.message); }
   console.log = _log; console.error = _err;
   if (_ael) global.addEventListener = _ael;

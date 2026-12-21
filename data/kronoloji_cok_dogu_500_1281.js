@@ -8246,7 +8246,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-500-1281"
   ],
-  "t": "1565-01-01",
+  "t": "1565-04-27",
   "tur": "isgal",
   "b": "Legazpi Cebu'ya çıkıp ilk İspanyol yerleşimini kurdu",
   "taraflar": [
@@ -8256,9 +8256,9 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "yer": "Cebu",
   "d": "Hall: Miguel Lopez de Legaspi 1564 sonunda Meksika'dan yola çıktı ve izleyen Nisan'da Cebu'ya çıkıp ilk İspanyol yerleşimini kurdu; 1572'deki ölümünden önce Cebu, Leyte, Panay, Mindoro ve Luzon ovasında İspanyol denetimini yaydı.",
   "kaynak": "Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni bu oturumda okundu), Bölüm İspanyollar Filipinler'de: «late in 1564, Miguel Lopez de Legaspi» · «landed on Cebu and planted the first Spanish settlement there»",
-  "gun": "1565 (Nisan; gün yok)",
-  "kesinlik": "yil",
-  "ic_not": "Gün yok."
+  "gun": "1565-04-27 (Cuma)",
+  "kesinlik": "gun",
+  "ic_not": "UMIT-1115 maritim: gün Legazpi'nin kendi seyir raporundan (Blair & Robertson, The Philippine Islands 1493-1803, cilt 2, Project Gutenberg #13280: «we reached the port of Çibu on Friday, April 27, 1565») ve aynı ciltteki Legazpi seferi anlatısından («did not reach their destination until the twenty-seventh and thirtieth of April»); iki ayrı belge, tam metin okundu. Hall yalnız 'Nisan' der, TDV filipinler yalnız 1565. Cebu kasabasının ele geçirilişi 28 Nisan (aynı cilt, özet)."
  },
  { "odak_yer":["Kaifeng"], 
   "onem": 2,
@@ -8932,6 +8932,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
  },
  {
   "t": "0401-01-01",
+  "yer_id": "Kaveripattinam",
   "b": "Kalabhra kralı Acyutavikranta Çola ülkesini Kaveripattinam'dan yönetiyor",
   "tur": "siyaset",
   "onem": 3,
@@ -12321,6 +12322,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
  },
  {
   "t": "1015-01-01",
+  "yer_id": "Pattikera",
   "b": "Pattikera şehri 1015 tarihli Nepal elyazmasında anılır",
   "tur": "baskent",
   "onem": 2,
@@ -12361,6 +12363,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
  },
  {
   "t": "1044-01-01",
+  "yer_id": "Pattikera",
   "b": "Burma kroniklerine göre Anoratha'nın krallığının batı sınırı Patikkara idi",
   "tur": "siyaset",
   "onem": 2,
@@ -13024,6 +13027,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
  },
  {
   "t": "1253-01-01",
+  "yer_id": "Charaideo",
   "b": "Ahomlar Charaideo'ya yerleşti",
   "tur": "baskent",
   "onem": 3,
@@ -13711,6 +13715,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "konu-siyasi"
   ],
   "t": "0551-07-19",
+  "yer_id": "Xi'an (Chang'an)",
   "b": "Western Wei Changle Prensesi’ni Tumen’e gelin verdi",
   "tur": "ittifak",
   "taraflar": [
@@ -14194,7 +14199,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "etiket": [
    "konu-siyasi"
   ],
-  "t": "0710-01-01",
+  "t": "0709-01-01",
   "b": "Eftalit Prensi Tarhan Nîzek yabgunun desteğiyle Belh’i aldı; Kuteybe onu yok etti",
   "tur": "isyan",
   "taraflar": [
@@ -14705,6 +14710,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
  },
  {
   "t": "1210-06-25",
+  "yer_id": "Kaşgar",
   "b": "Doğu Karahanlı son hükümdarı III. Muhammed Kâşgar yolunda öldürüldü; Küçlüğ Kâşgar'ı aldı, Doğu Karahanlılar sona erdi",
   "tur": "son",
   "onem": 3,
@@ -15825,7 +15831,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-500-1281"
   ],
-  "t": "1059-01-01",
+  "t": "1059-02-17",
   "b": "Batı Karahanlı Tamgaç Han İbrâhim Şâş'ı Doğu Karahanlılardan aldı",
   "tur": "savas",
   "taraflar": [
@@ -18125,6 +18131,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
  },
  {
   "t": "0650-01-01",
+  "yer_id": "Teyuna",
   "b": "Ciudad Perdida (Teyuna): bilinen en eski konut alanları (≈650)",
   "tur": "kurulus",
   "onem": 2,
@@ -18378,7 +18385,29 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "yer": "Dos Pilas",
   "ic_not": "Aguateca'nin tam terk yili makalede 'around 810' dalga olarak verilir; Dos Pilas'in 761 yenilgisi ms1 kunyesinde son maddesi olarak HAZIR (yeniden yazilmadi)."
  },
- { "odak_yer":["Cobá"], 
+ { "odak_yer":["Cobá"],
+  "t": "0613-05-12",
+  "b": "Cobá Stela 6: Initial Series 9.9.0.0.0 (Ruler A)",
+  "tur": "hukumdar",
+  "onem": 2,
+  "dunya": 1,
+  "kapsam": "dis",
+  "etiket": [
+   "konu-siyasi",
+   "dogu-500-1281"
+  ],
+  "taraflar": [
+   "coba"
+  ],
+  "d": "Cobá Stela 6, 9.9.0.0.0, 3 Ajaw 2 Sotz' Initial Series tarihiyle açılır; ikinci tarih 9.9.10.0.0 (2 Ajaw 13 Pohp, 21 Mart 623) ile birlikte Gronemeyer'in dizisinde Ruler A'ya bağlanır. Cobá Krallığı'nın künyesi bu yazıt tarihinden başlatılır.",
+  "kaynak": "Gronemeyer, S., 'A Preliminary Ruling Sequence of Coba, Quintana Roo', Wayeb Notes No. 14, 2004, https://www.wayeb.org/notes/wayeb_notes0014.pdf (pdftotext ile okundu, 14.11.2026) | «Stela 6 (Figure 1) opens in blocks A1-B7 with an Initial Series date 9.9.0.0.0, 3 Ajaw 2 Sotz' (May 12, 613).»",
+  "gun": "9.9.0.0.0, 3 Ajaw 2 Sotz' (May 12, 613)",
+  "kesinlik": "gun",
+  "yer": "Cobá",
+  "ic_not": "D2S-ACIK-1114: olay niteliği kaynakta yalnız yazıt tarihi (monument date); hükümdar adı okunmadı. Cobá'nın 613 öncesi siyasi durumu bu işte okunmadı.",
+  "ic_not_takvim": "Maya Uzun Sayim tarihi: kaynak Bati takvimi karsiligini ('May 12, 613' vb.) verir, hangi takvim (Julyen/Gregoryen) oldugunu belirtmez; kaynagin gunu aynen alindi, cevirisi yapilmadi."
+ },
+ { "odak_yer":["Cobá"],
   "t": "0653-01-31",
   "b": "Cobá Stela 1: Ruler B (9.11.0.5.9)",
   "tur": "hukumdar",
@@ -18443,6 +18472,31 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "yer": "Cobá",
   "ic_not": "GRONEMEYER'IN KENDI OKUMASI (Thompson'un 3 secenegi arasindan); okuma tartismali olabilir; olay niteligi belirsiz.",
   "ic_not_takvim": "Maya Uzun Sayim tarihi: kaynak Bati takvimi karsiligini ('May 12, 613' vb.) verir, hangi takvim (Julyen/Gregoryen) oldugunu belirtmez; kaynagin gunu aynen alindi, cevirisi yapilmadi."
+ },
+ {
+  "odak_yer": [
+   "Cobá"
+  ],
+  "t": "0780-12-02",
+  "b": "Cobá Stela 20: Initial Series 9.17.10.0.0 (Ruler C; k'atun sonu)",
+  "tur": "hukumdar",
+  "onem": 2,
+  "dunya": 1,
+  "kapsam": "dis",
+  "etiket": [
+   "konu-siyasi",
+   "dogu-500-1281"
+  ],
+  "taraflar": [
+   "coba"
+  ],
+  "d": "Cobá Stela 20, en iyi korunmuş Cobá anıtı, 9.17.10.0.0, 12 Ajaw 8 Pax Initial Series tarihiyle açılır; metin aşınmıştır, k'atun sonu kutlamalarını anlattığı sanılır; Ruler C'nin adı yazıtta okunur. Atlasın Cobá Krallığı künyesi bu yazıt tarihinde sona erer (künye ucu; krallığın yıkımı bu kaynakta anlatılmaz).",
+  "kaynak": "Gronemeyer, S., 'A Preliminary Ruling Sequence of Coba, Quintana Roo', Wayeb Notes No. 14, 2004, https://www.wayeb.org/notes/wayeb_notes0014.pdf (pdftotext ile okundu, 14.11.2026) | «The Initial Series date in blocks A2-D1 can clearly be identified as 9.17.10.0.0, 12 Ajaw 8 Pax (December 2, 780).»",
+  "gun": "9.17.10.0.0, 12 Ajaw 8 Pax (December 2, 780)",
+  "kesinlik": "gun",
+  "yer": "Cobá",
+  "ic_not": "D2S-ACIK-1114: olay niteliği kaynakta yalnız yazıt tarihi (monument date: k'atun sonu); Kaynak 780'in Cobá krallığının sonu olduğunu söylemez; atlas künye ucu bu yazıt tarihine bağlanmıştır. Cobá'nın 780 sonrası siyasi durumu okunmadı.",
+  "ic_not_takvim": "Maya Uzun Sayim tarihi: kaynak Bati takvimi karsiligini ('December 2, 780') verir, hangi takvim (Julyen/Gregoryen) oldugunu belirtmez; kaynagin gunu aynen alindi, cevirisi yapilmadi."
  },
  { "odak_yer":["Tula (Tollan)"], 
   "t": "0950-01-01",

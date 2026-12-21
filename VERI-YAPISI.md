@@ -367,6 +367,12 @@ partileri. Toplam 799 madde. Hepsi `js/app.js`'te tek listede birleştirilir.
 
 `tur` (isteğe bağlı) kronoloji maddesinin ince türüdür; 70'ten fazla dağınık değer taşır (savas, toprak-kazanc, hukumdar, siyaset…). **Ana tür** okuma tablosu `window.TUR_SINIFLARI = {tur: ana_tur}` (+ görünen adlar `window.TUR_ANA_ADLARI`): askeri · toprak-degisimi · siyasi · hanedan-kisi · diplomasi · hukuk-idari · ekonomi · din · bilim-teknoloji · kultur-sanat · mimari · toplumsal · doga-felaket · spor · diger. Maddedeki `tur`/`k`/`etiket` DEĞİŞMEZ; ana tür türetilir. 🔴 Yeni bir `tur` değeri yazan, `data/tur_siniflari.js`e de eşlemesini ekler (yoksa ana türsüz kalır). Boş `tur` doldurma yalnız ≥%95 saflıkta kuralla yapıldı (holdout %95,5 ince / %97,4 ana); geri kalan, `onem`, `dunya` boşlukları güvenilir ölçütle doldurulamadı: `denetim/KRON-ALAN-1108/BELIRSIZ.md`. `bolge_onem` yalnız öneridir: `denetim/KRON-ALAN-1108/BOLGE-ONEM-ONERI.md`.
 
+### 🆕 Üç skala: `onem` · `bolge_onem` · `dunya` ve `puan_s:"v2"` damgası *(Emre, 10 Kasım 2026 · KRON-ALAN-1108)*
+
+Her kronoloji maddesi üç ayrı önem puanı (1-5) taşıyabilir: **`onem`** olayın kendi devleti/bağlamı için ağırlığı · **`bolge_onem`** 🆕 olayın *ilgili devletleri (taraflar) ve bölgedeki komşu/yakın devletler* için ağırlığı (Macaristan'daki olay Polonya/Sırbistan/Avusturya için önemli, Çin için değil) · **`dunya`** bütün dünya için ağırlığı. Rubrik: `denetim/KRON-ALAN-1108/RUBRIK-3-SKALA.md`. Mantık: `dunya ≥ 4` ise `bolge_onem ≥ 4`; `dunya > bolge_onem` olmaz. `bolge_onem` ESKİ `bolge` alanıyla (dis olayların Osmanlı'ya yakınlığı) karışmasın; ikisi ayrı.
+
+**`puan_s:"v2"` = bu maddenin puanı 10 Kasım 2026 üç-skala rubriğiyle verildi:** o parti `bolge_onem`'i ve o anda BOŞ olan `onem`/`dunya`'yı yazdı (iki bağımsız Sonnet puanlayıcı, ayrılıkta üçüncünün medyanı: 2.921 madde). **`puan_s` olmayan maddenin `onem`/`dunya`'sı ESKİ ölçekle yazılmıştır** (dosya başına farklı kalibrasyon; pilotta eski etiketle yeni puanlayıcı tam uyumu %44/%55) ve `bolge_onem`'i yoktur. Yeni hafta gözden geçirme: `denetim/KRON-ALAN-1108/PUAN-GOZDEN-GECIR.md`. 🔴 Yeni madde yazan, rubriğe göre üçünü de yazar; puanlayan `puan_s` değerini rubrik sürümüyle günceller.
+
 ### 🆕 Arkeoloji alanları — `kaynak_turu` · `aralik` *(Emre, 18 Ekim 2026 · tam kural: `denetim/ARKEOLOJI-KATMANI-SARTNAME-1018.md`)*
 
 Arkeolojik tarihlemeyle ortaya çıkan devlet/şehir/olay maddesi `etiket:["arkeoloji"]` (arayüz süzgeci) **ve** `kaynak_turu:"arkeoloji"` (kural tetikleyici) taşır. Alan yoksa `kaynak_turu` = `"yazili"`.
@@ -687,6 +693,9 @@ başkentken** yıldıza dönüşecek — bunun için zaman penceresi şart.
    ikincisi yanlış reddetti). Tesadüf değil, **işaret.**
    🔜 Çare bir eşanlamlı sözlüğü (`data/ad_esanlam.js`) — üç aleti birden
    düzeltir. Ayrı kalem, **kaydedildi**, açılmadı.
+   ✅ **Yazıldı (10 Kasım 2026, Emre kararı):** alias VERİDE tutulur — `data/ad_esanlam.js` `esanlam`
+   (anahtar = atlas adı, değer = öteki yazımlar; `kaynak` bölümü dayanağı). Yerleşime `diger_ad` alanı AÇILMAZ.
+   Okuyanlar: `arac/ad_esanlam.py` (tek otorite) · `silsile_olc.py` · `once1281_envanter.py` · `_bk_nobetci.py`.
 ⑤ Dönemler çakışmaz, ters olmaz, sıfır uzunlukta olmaz — `d:`/`s:` ile
    aynı disiplin.
 ```
@@ -956,6 +965,10 @@ Denetim ve JS üretimi: `py arac/sehir_tarihce.py denetle <dosya.js>` · `yaz <j
 { id:"konya", ad:"Konya", atlas_ad:"Konya",          // atlas_ad: 3 km içindeki atlas noktası, yoksa null
   lat:37.872, lon:32.492, kat1900:2,                 // kat1900: 1 başkent · 2 eyalet · 3 sancak boyu
   adlar:["Kawania","İkonion","Iconium","Konya"],     // tarih sırasıyla; aynı koordinat = aynı şehir
+  ad_kaynak:[ { ad:"İkonion", dil:"el", donem:"-0400…", kaynak:"Ksenophon, Anabasis 1.2.19", kanit:"…okunan sayfadan alıntı…" } ],
+                                                     // OPSİYONEL (Aşama 2, LAB pilotu 17 Kasım 2026): `adlar`daki bir adın
+                                                     // dili/dönemi/kaynağı + kaynaktan okunan kanıt; yazı sistemli adlar (ar/fa/hi/zh…)
+                                                     // `ad`da kendi yazısıyla, `dil` ISO kodu (ar, fa, hi, zh…) ile yazılır
   ilk:{ t:"-0400-01-01", gun:"MÖ 401", nicelik:"ilk_anilis", kesinlik:"yil",
         kaynak:"Ksenophon, Anabasis 1.2.19 (Perseus)", tanik:"to Iconium, the last city of Phrygia" },
   kur:null,                                          // yalnız KURULUŞA tanıklık varsa {t,gun,kesinlik,kaynak,tanik}
@@ -967,7 +980,16 @@ Denetim ve JS üretimi: `py arac/sehir_tarihce.py denetle <dosya.js>` · `yaz <j
 ```
 
 **Kurallar** (`arac/sehir_tarihce.py denetle` hepsini sınar; çıkış 0 temiz · 1 ihlal · 2 ölçülemedi):
-- `ilk.nicelik`: `kurulus` | `ilk_anilis` | `arkeolojik`. Haritanın başlangıcı `ilk.t`dir ve
+- **`ad_kaynak`** *(opsiyonel, 17 Kasım 2026)*: `[{ad, dil, donem, kaynak, kanit}]`. `adlar` listesindeki ad
+  için dil (ISO kod), dönem ve KAYNAK + kaynaktan okunan `kanit`. **Şimdilik KONVANSİYON:** `arac/sehir_tarihce.py`
+  bu alanı DENETLEMEZ, yalnız tanımadığı alan diye reddetmez (ölçüldü 17 Kasım: aracın kodunda `ad_kaynak` yok;
+  `kanit` boş olmama kuralı yazılmışsa da zorlanmaz — önerilen denetim kuralı `ad_kaynak` ekleme işinde).
+  Çıplak belirsiz ad (Haydarâbâd) parantezli atlas adıyla yazılır (`Haydarâbâd (Dekken)`).
+  ⚠️ BİLİNEN KÖR NOKTA: `arac/ad_esanlam.sadelestir()` ASCII dışı yazıyı atar; Arapça/Devanagari/Bengal/Çince
+  adlar `data/ad_esanlam.js` sözlük eşlemesinde çözülmez (boş dizeye düşer) — çözümleme ayrı bir iştir.
+- **Tarihsiz tanık** (Emre, 17 Kasım 2026; Roma vb. yıl vermeyen kaynak): `ilk:{nicelik:"tarihsiz_tanik", kaynak, ic_not:"tarihsiz tanık: <kaynak, sayfa>"}`,
+  `t` BOŞ (yıl uydurulmaz), `sahip:[]`. Yalnız tarihçe metni tanıktır; sınır/boyama kanıt sayılmaz. Denetim `sehir_tarihce.py`dedir (istisna kalıbı, tavan değil).
+- `ilk.nicelik`: `kurulus` | `ilk_anilis` | `arkeolojik` (| `tarihsiz_tanik`, yukarı). Haritanın başlangıcı `ilk.t`dir ve
   `sahip[0].f == ilk.t`. Öncelik: yazılı tanık (kuruluş ya da ilk anılış) varsa o; `arkeolojik` yalnız
   yazılı tanık HİÇ yoksa. İlk anılıştan `kur` TÜRETİLMEZ (yukarıda `kesinlik` sınırı).
 - Aralık veren kaynakta **güvenli uç** alınır (ilk anılış için aralığın SON ucu) ve `ic_not`a yazılır.

@@ -60,23 +60,90 @@ DILLER = [("tr", "Türkçe"), ("en", "English"), ("ar", "العربية"), ("es"
 # [Polo, İbn Battûta, Rubruck, Evliya, Kolomb, Gama, Macellan, Cook…] + 124 yoldan taşınan yolculuk) ve
 # 6 yeni arayüz gün kalıbı ("<Ay> # (ay hassasiyeti)": Ocak/Mayıs/Temmuz/Ağustos/Ekim/Aralık).
 # Eski değerler: eksik arayüz 6, olay en/ar/es/de 36, pt 1153, ru 3250, fr 4150. Her dilde olay +249, arayüz +6.
+# 10 Kasım 2026 (KRON-BOLGE-1110): tavan AÇILDI — 11 yeni dış olay (olaylar_dunya_bolge_1109.js: Krewo,
+# Timur Halep, Ugra, Şarlken'in çekilmesi, Romanov, Sarı Sular, Austerlitz, Kanlı Pazar, Rıza Han, Kutsal
+# İttifak, Zweibund) + 1 arayüz gün kalıbı. Çeviri işleri Emre'nin 4 Kasım kararıyla bekliyor.
+# Eski değerler: eksik arayüz 12, olay en/ar/es/de 285, pt 1402, ru 3499, fr 4399.
+# 11 Kasım 2026 (OSMANLI-LISTE-ONEM): tavan AÇILDI — arayüz eksik 13 -> 17: ⚙ Ayarlar'da iki etiket
+# yeniden yazıldı (Bölgesel olaylar · Dünya olayları eşiği; 4 dizge). Çeviri işleri Emre'nin 4 Kasım
+# kararıyla bekliyor. Eski değer: eksik arayüz 13.
+# 11 Kasım 2026 (KRON-ETIKET): arayüz eksik 17 -> 16 — "Dünya olayları eşiği" etiketi "Devletlerin dünya
+# kronolojilerini göster" diye birleşti ve 7 dile çevrildi (+ KRON-ETIKET'in 26 bölge/çip dizgesi). İner.
+# 11 Kasım 2026 (KRON-UC-OLAY-1111): tavan AÇILDI — 3 yeni dış olay (olaylar_dunya_bolge_1109.js: Petro'nun
+# çar ilanı 1682, Üç İmparator Ligi 1881, Fransız-Rus İttifakı 1894) + 1 arayüz gün kalıbı. Çeviri işleri
+# Emre'nin 4 Kasım kararıyla bekliyor. Eski değerler (arayüz/olay): en 16/296, ar 16/296, es 16/296, de 16/296, pt 16/1413, ru 16/3510, fr 16/4410.
+# 13 Kasım 2026 (POSTIT-156, oturum-397a34): tavan AÇILDI (Emre 1 Kasım kararı: önce ölç, aç, raporla) — Lugos kronoloji maddesinin Türkçe metni değişti (1716-10-13 -> 18, olaylar_senusi_0919.js): çevrilmiş dillerde (en/ar/es/de/pt) eski metin yetim, yeni metin eksik: olay +1. arayüz eksik 17 -> 18 ise taban main'den geliyor (bu dalın değiştirmediği bir dizge). Eski değerler: arayüz 17; olay en/ar/es/de 299, pt 1416.
+# 13 Kasım 2026 (KASA UMIT gece partisi, oturum-009bcc): tavan AÇILDI (Emre 1 Kasım kararı) — UMIT B/B2 kronoloji maddeleri: Kırım 1954-02-19, RSFSR 1990-06-12, Alma-Ata 1991-12-21, SSCB sonu 1991-12-25/26 yeniden yazımı, Fransa Troyes/Arras/Pireneler/Basel, Hîve 1740, Estergon 1683, Ryswick 1697: her dilde olay eksik +7. Çeviri işleri Emre'nin 4 Kasım kararıyla bekliyor. Eski değerler: olay en/ar/es/de 300, pt 1417, ru 3513, fr 4413.
+# 13 Kasım 2026 (KASA 13 KASIM, dondurma partisi): tavan AÇILDI (Emre 1 Kasım kararı: önce ölç, aç, raporla)
+# — postit-173-a (İran 1747-1763): 3 yeni dış olay maddesi (1750-01-01 Kaçar bağımsızlığı, 1751-01-01
+# Zend/İsfahan, 1759-02-13 Kaçar yenilgisi; data/olaylar_2s_0919.js) + 1 yeni devlet adı (kacar-esterabad).
+# Her dilde olay +3, devlet +1. Çeviri işleri site bitince yapılacak (Emre, 13 Kasım). Eski değerler:
+# devlet 1 (her dil); olay en/ar/es/de 307, pt 1424, ru 3520, fr 4420.
+# 13 Kasım 2026 (KASA 13 KASIM, altıncı parti: P2 + Lozan-Sevr + ÇELİŞKİ-1113): tavan AÇILDI (Emre 1 Kasım
+# kararı: önce ölç, aç, raporla) — arayüz +10: Lozan-Sevr mikro oynatıcısı (Başa, İleri, Oynat / duraklat,
+# "adım)", "▶ Maddeleri tek tek oynat (", "⚠ İÇERİK DOĞRULANMADI —"), P2 "kayıt yok (boşluk beyanı)" ve hakemli
+# çözümlerden çıkan yeni gün-kalıpları (Lozan/Sevr karşılaştırma, Ekim/Ocak/Mayıs/Temmuz/Aralık ay hassasiyeti,
+# "# ilkbahar (…)"); olay +2: "Lozan–Sevr farkları" maddesi ve hakemli çözümde yeniden yazılan bir madde.
+# Çeviri işleri site bitince yapılacak (Emre, 13 Kasım). Eski değerler: arayüz 18 (her dil); olay en/ar/es/de 310,
+# pt 1427, ru 3523, fr 4423.
+# 13 Kasım 2026 (KASA 13 KASIM, sekizinci parti: EMRELİC künye/antik/Roma dalları + UMIT ÇELİŞKİ-2 + LAB kaynak-avrupa):
+# tavan AÇILDI (Emre 1 Kasım kararı) — arayüz +5: hakemli çözümlerden çıkan yeni gün-kalıpları (UMIT ÇELİŞKİ-2: Altın
+# Orda/Beylikler/Memlûk/Balkan-Halef/İsveç/Timurlu açıklamaları); olay +1 (UMIT ÇELİŞKİ-2'de yeniden yazılan bir madde;
+# EMRELİC'in yeni antik/Roma maddeleri data/kronoloji_sinir_antik_*.js çeviri evreninde değil). Çeviri işleri site
+# bitince tek seferde (Emre, 13 Kasım). Eski değerler: arayüz 28 (her dil); olay en/ar/es/de 312, pt 1429, ru 3525, fr 4425.
+# 13 Kasım 2026 (KASA 13 KASIM, dokuzuncu parti): tavan AÇILDI (Emre 1 Kasım kararı) — arayüz +15: antlaşma
+# oynatıcısı genellemesi (EMRELİC: SAVAŞ ÖNCESİ/ANTLAŞMA ÖNCESİ/SONRA modları, taraf seçici, Farka odaklan, ✕ ve
+# yeni düğme/etiket dizgeleri); olay en/ar/es/de +7 (bayat +5), pt +4 (bayat +4), fr +1, ru +1: UMIT/LAB
+# kaynak ve çelişki çözümlerinde yeniden yazılan olay metinleri (Rovine, Bosna, Mistra, Menteşe/Saruhan/Karaman
+# vb.) ve Roma/Hitit düzeltmeleri. Çeviri işleri site bitince tek seferde (Emre, 13 Kasım). Eski değerler: arayüz 33;
+# eksik olay en/ar/es/de 313, pt 1430, ru 3526, fr 4426; bayat olay en/ar/es/de 65, pt 53.
+# 13 Kasım 2026 (KASA 13 KASIM, on üçüncü parti): tavan AÇILDI (Emre 1 Kasım kararı) — olay +5 her dilde, bayat +1
+# (en/ar/es/de): HAVVA Avrupa koordinatörü (Groningen 1594 bölünmesi, Litvanya 1940-08-03, Sion/Martigny +4 madde,
+# İtalya veri +5 madde, Mellifont Gregoryen 1603-04-09) ve UMIT antlaşma partileri (Refah/Katar madde metinleri)
+# yeni/yeniden yazılan Türkçe maddeler. Çeviri işleri site bitince tek seferde (Emre, 13 Kasım). Eski değerler:
+# eksik olay en/ar/es/de 320, pt 1434, ru 3527, fr 4427; bayat olay en/ar/es/de 70.
+# 14 Kasım 2026 (KASA batch 16): ÖLÇÜM — eksik arayuz 48→51 (+3 yeni arayüz metni), eksik olay +3 (UMIT Rus/İki Sicilya 1799 yeni
+# maddeleri, EMRELİC Kolhapûr 1675 yeni maddesi), bayat olay +1 (Kütahya Uzlaşması yeniden adlandırma, Yergöğü/Yûsuf düzeltmesi,
+# 1547 gün). Çeviri işi site bitince (Emre, 13 Kasım). Eski: eksik arayuz 48, olay en/ar/es/de 325, pt 1439, ru 3532, fr 4432;
+# bayat olay en/ar/es/de 72, pt 57, ru 31, fr 7.
+# 16 Kasım 2026 (KASA 16 KASIM, koşu 39 inişi + UMIT 1115c birleşimi): tavan AÇILDI (Emre 1 Kasım kararı: önce ölç, aç, raporla)
+# — kaynak: main'e göre eklenen yeni künyeler (Delhi hanedanları, Qing Halha, Lan Xang ardılları, İngiliz Guyanası vb.) ve 3 yeni olay
+# metni (UMIT 1115c 7 dalı + kasa-1115-umit-birlesim). ÖLÇÜM: devlet eksik 21->24, olay eksik +3 her dilde. Eski değerler: devlet 21;
+# olay en/ar/es/de 426, pt 1539, ru 3631, fr 4531. Çeviri işi site bitince (Emre, 13 Kasım).
+# 16 Kasım 2026 (EMRELİC postit-resim, Emre 1 Kasım kararı): ÖLÇÜM — eksik arayuz 72->78 her dilde. Kaynak: js/gelistirici.js
+# "Resim ekle → çerçeveli ekran görüntüsü" penceresinin 6 yeni düğme/ipucu dizgisi (✓ Ekle, ✕ Vazgeç, Tamamı, "Fareyle / parmakla
+# çerçeve çiz", "Beğenmediysen yeniden çiz · Enter: ekle", "Yalnız harita yakalandı …"); geliştirici kipini yalnız Emre görür.
+# 17 Kasım 2026 (KASA 16 KASIM, post-it/kronoloji birleşimi): tavan AÇILDI (Emre 1 Kasım kuralı: önce ölç, aç, raporla)
+# — ÖLÇÜM: arayüz eksik 78->79 (post-it Resim ekleme: js/gelistirici.js yeni dış dizge; dal tavanı 78 ölçmüştu, birleşimde +1),
+# olay eksik +1 her dilde (postit-194 Yalova-Karamürsel 1323->1326 madde metni/günü değişti). Eski: arayüz 78; olay en/ar/es/de 429, pt 1542, ru 3634, fr 4534.
+# 17 Kasım 2026 (KASA 16 KASIM, F3 yama partisi): tavan AÇILDI (Emre 1 Kasım kuralı: önce ölç, aç, raporla)
+# — ÖLÇÜM: LAB F3 yamaları (64 yama; hicrî yıl kuralı + gün kesinleştirme) kronoloji maddelerinin t değerini değiştirdi;
+# çeviri olay kimliği <dizi>:<t>:<sıra> olduğundan çevrilmiş dillerde eski kimlik yetim, yeni kimlik eksik: olay eksik en/ar/es/de 430->442,
+# pt 1543->1553; bayat en/ar/es/de 113->116, pt 92->95 (fr/ru aynı). Çeviri işi site bitince (Emre, 13 Kasım).
+# 17 Kasım 2026 (KASA 17, tavan AÇILDI: önce ölç, aç, raporla): arayüz eksik 79 -> 80 her dilde = +1 yeni gün kalıbı;
+# kaynak: kapı 5 birleşimi (lab-yama-1117 ve/veya umit-17-kasim kronoloji metni); tek kalıp ayrıca izole edilmedi. Eski: arayüz 79.
+# 18 Kasım 2026 (ceviri-79-1118): IZOLE EDILDI — +1 arayüz kalıbı "# Temmuz # (# Şâban #)" (olaylar_2s_1019.js gün: 6 Temmuz 969 (17 Şâban 358));
+# 7 dile çevrildi, arayüz tavanı 80 -> 79.
+# 18 Kasım 2026 (KASA 17, tavan AÇILDI: önce ölç, aç, raporla): devlet eksik 24 -> 27 her 7 dilde (texas mükerrer künye silinince 28 -> 27) = boyalar +3 yeni künye (devletler.js); çeviri işi site bitince.
 BEKLENEN_CEVIRI_EKSIK = {
-    "en": {"arayuz": 12, "devlet": 1, "olay": 285},
-    "ar": {"arayuz": 12, "devlet": 1, "olay": 285},
-    "es": {"arayuz": 12, "devlet": 1, "olay": 285},
-    "de": {"arayuz": 12, "devlet": 1, "olay": 285},
-    "pt": {"arayuz": 12, "devlet": 1, "olay": 1402},
-    "ru": {"arayuz": 12, "devlet": 1, "olay": 3499},
-    "fr": {"arayuz": 12, "devlet": 1, "olay": 4399},
+    "en": {"arayuz": 79, "devlet": 27, "olay": 442},
+    "ar": {"arayuz": 79, "devlet": 27, "olay": 442},
+    "es": {"arayuz": 79, "devlet": 27, "olay": 442},
+    "de": {"arayuz": 79, "devlet": 27, "olay": 442},
+    "pt": {"arayuz": 79, "devlet": 27, "olay": 1553},
+    "ru": {"arayuz": 79, "devlet": 27, "olay": 3635},
+    "fr": {"arayuz": 79, "devlet": 27, "olay": 4535},
 }
+# 13 Kasım 2026 (KASA batch 15): bayat olay en/ar/es/de 71→72 (ÖLÇÜM) — UMIT p08 / EMRELİC ant17 ana maddelere `antlasma_id` yazdı
+# (Zitvatorok/Buçaş/Vasvar/İstanbul 1700, Yergöğü, İngiliz 1799). Kaynak ölçüldü; çeviri işi site bitince (Emre, 13 Kasım).
 BEKLENEN_CEVIRI_BAYAT = {
-    "en": {"arayuz": 0, "devlet": 1, "olay": 65},
-    "ar": {"arayuz": 0, "devlet": 1, "olay": 65},
-    "es": {"arayuz": 0, "devlet": 1, "olay": 65},
-    "de": {"arayuz": 0, "devlet": 1, "olay": 65},
-    "pt": {"arayuz": 0, "devlet": 1, "olay": 53},
-    "ru": {"arayuz": 0, "devlet": 1, "olay": 31},
-    "fr": {"arayuz": 0, "devlet": 1, "olay": 7},
+    "en": {"arayuz": 0, "devlet": 1, "olay": 116},
+    "ar": {"arayuz": 0, "devlet": 1, "olay": 116},
+    "es": {"arayuz": 0, "devlet": 1, "olay": 116},
+    "de": {"arayuz": 0, "devlet": 1, "olay": 116},
+    "pt": {"arayuz": 0, "devlet": 1, "olay": 95},
+    "ru": {"arayuz": 0, "devlet": 1, "olay": 63},
+    "fr": {"arayuz": 0, "devlet": 1, "olay": 26},
 }
 
 

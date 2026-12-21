@@ -403,7 +403,14 @@ def iz_kapsami():
             if not os.path.exists(kyol):
                 fark.append(ad + " (girdi diskte YOK)")
                 continue
-            simdi = hashlib.sha256(open(kyol, "rb").read()).hexdigest()
+            _b = open(kyol, "rb").read()
+            simdi = hashlib.sha256(_b).hexdigest()
+            # 🔴 12 Kasım 2026 (KRON-ETIKET, ölçüldü): iz özeti HAM BAYTtır; LF makinede yazılan iz
+            #   (e6e71892c) CRLF çalışma kopyalı makinede (EMRELİC, core.autocrlf) bütün girdileri
+            #   "değişmiş" sayıyordu — içerik aynı, yalnız satır sonu. Site dosyası değiştiren her push
+            #   bu yüzden düşüyordu. Ham tutmazsa CRLF→LF özeti de denenir; içerik değiştiyse yine bayat.
+            if simdi != ozet and b"\r\n" in _b:
+                simdi = hashlib.sha256(_b.replace(b"\r\n", b"\n")).hexdigest()
             if simdi != ozet:
                 fark.append(ad)
         # ─── ÜÇ KOVA (Emre onayı, 1 Ekim 2026) — eskiden hepsi "BAYAT"tı ──────
@@ -943,8 +950,13 @@ def inline_sozdizimi():
     # ⇒ Bir dersin BİR ÇAĞRI YERİNDE uygulanması, ÖĞRENİLDİĞİ anlamına
     #   gelmiyor. Çare yazıldığında "bu kusur BAŞKA NEREDE olabilir?" diye
     #   sorulmadıkça, düzeltme kendi satırında hapis kalıyor.
-    bloklar = re.findall(r"<script(?![^>]*\bsrc=)[^>]*>(.*?)</script>",
-                         _yorumsuz_html(h), re.S)
+    # SEO-STATIK-1117 (18 Kasım 2026): `<script type="application/ld+json">` JSON-LD'dir, JS
+    # değil — tarayıcı koşturmaz; `node --check` onu `"@context":` satırında haksız düşürüyordu.
+    # JS olmayan `type`lı bloklar elenir (type yok / text/javascript / module = JS).
+    bloklar = [g for a, g in re.findall(r"<script(?![^>]*\bsrc=)([^>]*)>(.*?)</script>",
+                                        _yorumsuz_html(h), re.S)
+               if not re.search(r'\btype\s*=\s*"(?!\s*(?:text/javascript|application/javascript|module)\s*")',
+                                a, re.I)]
     gec = os.path.join(tempfile.gettempdir(), "_yayin_blok.js")
     bulgular = []
     for i, b in enumerate(bloklar, 1):
@@ -1392,6 +1404,17 @@ def main():
         "data/yerlesimler_4ff22b.js":    "Arap-Iran nokta partisi; girdi.py'ye "
                                          "hic baglanmadi ⇒ 6. kosunun ILK isi",
     }
+    # 17 KASIM 2026 (KASA 16 KASIM, DUNYA SEHIR KRONOLOJISI): data/sehir_tarihce_*.js
+    # TOPLU muafiyet. Her dosya 'sehir_tarihce semasi' arastirma birikimidir: motor,
+    # denetle.py ve site OKUMAZ (VERI-YAPISI.md son bolum; denetci arac/sehir_tarihce.py);
+    # onkosul AKTARIM + Emre. 5 makinede dalga dalga yeni dosya geliyor (11 dosya tek
+    # birlesimde) — her biri icin satir yazmak yerine kural: bu desende olan HER dosya
+    # kasitli yuklenmez. Zaten yazilmis satirlar (k3, k12, arkeoloji...) kendi metinlerini korur.
+    for _f in sorted(os.listdir(os.path.join(KOK, "data"))):
+        if _f.startswith("sehir_tarihce_") and _f.endswith(".js"):
+            BEKLEYEN.setdefault("data/" + _f,
+                "sehir tarihcesi (DUNYA SEHIR KRONOLOJISI, 17 Kasim 2026); kasitli YUKLENMEZ: "
+                "sehir_tarihce semasi, motor/site okumaz; onkosul AKTARIM + Emre")
 
     # 🔴 EMEKLİ ≠ BEKLEYEN. Bekleyen "önkoşul kapanınca BAĞLANACAK" vaadi
     # taşır; emekli "HİÇ bağlanmayacak" hükmü. kimlikler.js bir dönem
@@ -2134,7 +2157,20 @@ def main():
         _ceviri_ihlali = True
         print("\n✗  ÇEVİRİ TAVANI ÖLÇÜLEMEDİ: %s" % str(_e)[:90])
 
-    if (_kapi_ihlali or _ceviri_ihlali or yoklar or izlenmeyenler or kayitsiz or damga_tutarsiz
+    # 🆕 ANTLAŞMA VERİ SÖZLEŞMESİ (EMRELIC 13 Kasım 2026): data/antlasma_madde_*.js şema/kaynak/kronoloji
+    # bağı. Çıkış 0 temiz · 1 ihlal · 2 ölçülemedi (ikisi de yayını durdurur; 2 temiz değildir).
+    try:
+        _ant = subprocess.run([sys.executable, os.path.join(KOK, "arac", "antlasma_dogrula.py")],
+                              cwd=KOK, capture_output=True, timeout=300)
+        _antlasma_ihlali = _ant.returncode != 0
+        _ant_son = (_ant.stdout.decode("utf-8", "replace").strip().splitlines() or ["(çıktı yok)"])[-1]
+        print()
+        print("%s  ANTLAŞMA VERİ SÖZLEŞMESİ (çıkış %d): %s" % ("✗" if _antlasma_ihlali else "✓", _ant.returncode, _ant_son))
+    except Exception as _e:                                 # noqa: BLE001
+        _antlasma_ihlali = True
+        print("\n✗  ANTLAŞMA DOĞRULAMA ÖLÇÜLEMEDİ: %s" % str(_e)[:90])
+
+    if (_kapi_ihlali or _ceviri_ihlali or _antlasma_ihlali or yoklar or izlenmeyenler or kayitsiz or damga_tutarsiz
             # 🔴 `iz_kosu` ve `iz_olculemedi` BİLEREK YOK (Emre onayı, 1 Ekim
             #   2026): biri `D229`un yapısal koşu bayatı, öteki `D204`ün
             #   ölçülemeyeni. İkisi de basılır, ikisi de BLOKE ETMEZ. Bloke

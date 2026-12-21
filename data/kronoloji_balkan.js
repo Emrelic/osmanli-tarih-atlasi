@@ -491,7 +491,7 @@ window.KRONOLOJI_BALKAN = [
   d:"Bulgar İç Devrimci Örgütü'nün örgütlediği ayaklanma özellikle Filibe vilâyeti kırsalında patlak verdi; Türk köyleri yakıldı, isyan yaklaşık 18.000 kişilik bir kuvvetle bastırılırken Batak kasabasında sivillerin katledilmesi Avrupa basınında büyük yankı uyandırdı ('Bulgarian Horrors'). Bu tepki, bir yıl sonra Rusya'nın savaş ilanının uluslararası zeminini hazırladı. Gün Julian takvimine göre 20 Nisan'dır, Gregoryen'e çevrildi.",
   kaynak:"TDV `bulgaristan`: 'Nisan 1876'da büyük bir isyanın çıkmasına sebep oldu ... 18.000 kişilik bir askerî kuvvet gönderilerek isyan bastırıldı.' Gün: akademik (Crampton, 2005)." },
 
-{ t:"1877-04-24", b:"93 Harbi başladı — Rusya Osmanlı'ya savaş ilan etti", tur:"savas",
+{ taraflar:["rusya"], t:"1877-04-24", b:"93 Harbi başladı — Rusya Osmanlı'ya savaş ilan etti", tur:"savas",
   onem:5, dunya:5, kapsam:"dis", etiket:["askeri","siyaset","konu-askeri","konu-siyasi"],
   yer_id:"", kapsam_genis:true,
   odak_yer:["Bender","Bükreş","Rusçuk"],   // PAKET-0083-D (H-0001·H-0011)
@@ -770,7 +770,7 @@ window.KRONOLOJI_BALKAN = [
   d:"Son Bosna kralı Stjepan Tomašević, babası Tomaš'ın ölümüyle tahta çıktı ve selefinin ikircikli dengesini terk ederek doğrudan Batı'ya (Papalık, Macaristan, Venedik) yaslanmayı seçti — Osmanlı'ya haraç ödemeyi reddetti.",
   kaynak:"veri (mevcut data/devletler.js kaydı, t:'1461-11-01') · TDV `bosna-hersek`: '...Tomašević (1461-1463), Batı desteğine güvenerek Osmanlılar'a haraç ödemeyi reddedince...'" },
 
-{ t:"1463-05-01", b:"Bosna Krallığı'nın yıkılışı — Bobovac, Ključ ve Kral Tomašević'in idamı", tur:"son",
+{ t:"1463-06-01", b:"Bosna Krallığı'nın yıkılışı — Bobovac, Ključ ve Kral Tomašević'in idamı", tur:"son", gun:"1463 (Mayıs sonu–Haziran başı; yalnız yıl teyitli, gün teyitsiz — ÇELİŞKİ-1113 B1)",
   onem:5, dunya:3, kapsam:"dis", etiket:["askeri","toprak-kayip","hukumdar","konu-askeri","konu-siyasi","konu-kisiler","konu-hanedan"], yer_id:"Yayça (Jajce)",
   d:"Fâtih Sultan Mehmed idaresindeki ordu, haracı reddeden Bosna'ya karşı hızlı bir sefer düzenledi; eski kraliyet kalesi Bobovac kısa bir kuşatmadan sonra düştü, kaçan Kral Tomašević Ključ'ta yakalanıp Yayça'da (Jajce) Fâtih'in huzuruna getirildi ve idam edildi. Krallığın yıkılışı ile Bosna'nın tamamının fethi aynı şey değildir: ova zaten on beş yıldır fiilen Osmanlı ucundaydı, buna karşılık kuzeyde Yayça'yı Aralık 1463'te Macar kralı geri aldı ve bölge 1528'e kadar Macar elinde kaldı.",
   kaynak:"veri (mevcut data/devletler.js kaydı, t:'1463-05-01'; data/olaylar_ek.js t:'1463-06-01' ile tutarlı) · TDV `bosna-hersek`: ...Fâtih Sultan Mehmed'in ordusunun Bosna'nın fethini tamamladı... · TDV `mehmed-ii`: 'Macar kralı Bosna'nın pâyitahtı Yayça'yı (Jajce) zaptetti (4 Rebîülâhir 868 / 16 Aralık 1463).' Bobovac/Ključ günleri (19-22 Mayıs 1463) yalnızca ikincil kaynaklarda bulundu, akademik birincil doğrulama yapılamadı." },
@@ -785,9 +785,9 @@ window.KRONOLOJI_BALKAN = [
   d:"Filiki Eterya'nın lideri Aleksandros İpsilantis, küçük bir kuvvetle Prut nehrini geçerek Osmanlı'ya tâbi Eflak-Boğdan'a girdi ve Rusya'nın desteğini ima eden bir bildiri yayımladı. Mora'daki asıl patlamadan bir ay önce isyanın ilk cephesi burada açıldı; Rus desteği gelmeyince hareket kısa sürede bastırıldı.",
   kaynak:"TDV `yunanistan` (M. Hacısalihoğlu): 'Nihayet 1821'de Fenerli beyler tarafından yönetilen Eflak-Boğdan'da ve ardından Mora'da Yunan isyanı başladı.' Gün TDV'de yok; dayanak: standart akademik kaynak (Britannica, 'War of Greek Independence')." },
 
-{ taraflar:["yunanistan"], t:"1821-03-25", b:"Mora İsyanı başladı", tur:"isyan",
+{ taraflar:["yunanistan"], t:"1821-04-02", b:"Mora İsyanı başladı", tur:"isyan",
   onem:5, dunya:5, kapsam:"dis", etiket:["isyan","kurulus","konu-siyasi","konu-isyan"], yer_id:"", odak_kimlik:["yunanistan"], kapsam_genis:true,
-  d:"Filiki Eterya'nın örgütlediği ayaklanma Mora yarımadasında patlak verdi; kısa sürede Mora'nın büyük bölümüne ve Kiklad adalarına yayıldı. Bu tarih hem Yunanistan'ın modern devlet olarak doğuş anı hem de Yunan millî bayramı olarak kutlanır.",
+  d:"Filiki Eterya'nın örgütlediği ayaklanma Mora yarımadasında patlak verdi; kısa sürede Mora'nın büyük bölümüne ve Kiklad adalarına yayıldı. Mora'daki ilk silahlı eylem Kalavrita'da 21 Mart (Jülyen) = 2 Nisan 1821 (Gregoryen); Yunan millî bayramı 25 Mart (Jülyen = 6 Nisan) bir anma geleneğidir, olay günü değil (hakem: denetim/HAKEM-YUNAN-1821-1114.md).",
   kaynak:"TDV `yunanistan` + data/olaylar.js:133 ile zaten doğrulanmış, data/devletler.js embedded kronolojisiyle birebir uyumlu." },
 
 { taraflar:["yunanistan"], t:"1821-04-22", b:"Patrik V. Grigorios'un idamı", tur:"kayip",
@@ -825,7 +825,7 @@ window.KRONOLOJI_BALKAN = [
   d:"1827-1829 Osmanlı-Rus Savaşı, Rus ordularının Edirne'ye kadar ilerlemesiyle sona erdi. İmzalanan antlaşmayla Osmanlı Devleti, Yunan bağımsızlığını öngören Londra düzenlemelerini fiilen kabul etmek zorunda kaldı.",
   kaynak:"TDV `yunanistan`: 'Rusya, Osmanlı Devleti'ne karşı savaş açtı ve 1827-1829 savaşında Rus orduları Edirne'ye kadar ilerleyerek bu şehri ele geçirdi.' Antlaşmanın tam tarihi TDV'de yok; dayanak: standart akademik kaynak (Britannica, 'Treaty of Adrianople')." },
 
-{ t:"1830-02-03", b:"Bağımsızlığın Londra Protokolü ile tanınması", tur:"kurulus",
+{ taraflar:["yunanistan"], t:"1830-02-03", b:"Bağımsızlığın Londra Protokolü ile tanınması", tur:"kurulus",
   onem:5, dunya:5, kapsam:"dis", etiket:["diplomasi","kurulus","konu-siyasi","konu-diplomasi"], yer_id:"", kapsam_genis:true,
   d:"Osmanlı yenilgisi üzerine büyük güçler, Mora ve Attika'dan Tesalya'ya uzanan toprakları kapsayan bir Yunan Devleti'nin tam bağımsızlığını Londra Protokolü ile ilan etti. Yeni devlet, Osmanlı idaresindeki yaklaşık iki milyonluk Rum nüfusun yarısından azını içeriyordu.",
   kaynak:"TDV `yunanistan`: 'Osmanlı yenilgisi üzerine Mora yarımadasında ve Atina'yı da içine alan, Attika'dan Tesalya'ya kadar uzanan bir Yunan Devleti kuruldu (1829). Osmanlı Devleti 1830'da bu devleti tanımak zorunda kaldı.' + data/devletler.js embedded kronolojisi." },
@@ -840,7 +840,7 @@ window.KRONOLOJI_BALKAN = [
   d:"Büyük güçlerin onayıyla Bavyera Kralı'nın henüz reşit olmayan oğlu Otto, Londra Antlaşması ile 'Helenler'in kralı' sıfatıyla Yunanistan tahtına davet edildi; reşit oluncaya kadar bir naiblik konseyi kurulması da kararlaştırıldı.",
   kaynak:"TDV `yunanistan`: '1832'de büyük güçlerin onayıyla Yunan Millî Meclisi, Bavyera kralının henüz reşid olmayan oğlu Otto'yu \"Helenler'in kralı\" sıfatıyla Yunanistan'a davet etti.' Tam tarih TDV'de yok; dayanak: standart akademik kaynak (Britannica/Treaty of Constantinople 1832)." },
 
-{ odak_yer:["Arta","Golos (Volos)","Anabolu (Nauplion)"], taraflar:["yunanistan"], t:"1832-07-21", b:"İstanbul Antlaşması — Arta-Volos sınırının çizilmesi", tur:"antlasma",
+{ odak_yer:["Arta","Golos (Volos)","Anabolu (Nauplion)"], taraflar:["yunanistan"], t:"1832-07-21", antlasma_id:"arta-volos-1832", b:"İstanbul Antlaşması — Arta-Volos sınırının çizilmesi", tur:"antlasma",
   onem:4, dunya:3, kapsam:"dis", etiket:["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"], yer_id:"", odak_kimlik:["yunanistan"], kapsam_genis:true,
   d:"Osmanlı Devleti, büyük güçlerle imzaladığı antlaşmayla yeni Yunan Krallığı'nı resmen tanıdı ve kuzey sınırını Arta-Volos hattı olarak belirledi.",
   kaynak:"TDV `yunanistan`: 'Ülkenin ilk çekirdeği, Mora yarımadasından Golos (Volos) ve Arta körfezleri boyunca çekilecek bir çizginin güney kısmı ile Eğriboz ve Kiklad adalarını kapsar.' Antlaşmanın tam tarihi TDV'de yok; dayanak: standart akademik kaynak." },
@@ -1050,7 +1050,7 @@ window.KRONOLOJI_BALKAN = [
   d:"Lozan görüşmeleri sürerken Türkiye ve Yunanistan, dinî mensubiyet esasına göre zorunlu bir nüfus mübadelesini öngören sözleşmeyi imzaladı. Yaklaşık 500.000 Türk/müslüman Yunanistan'dan Türkiye'ye, 1,5 milyon Rum-Ortodoks Anadolu'dan Yunanistan'a göç ettirildi.",
   kaynak:"TDV `yunanistan`: '1923 Lozan Antlaşması sonucunda gerçekleşen nüfus mübadelesiyle ülke nüfusunun etnik ve dinî yapısı önemli ölçüde değişmiştir.' İmza tarihi TDV'de ayrıca verilmiyor; dayanak: birincil kaynak (T.C. Dışişleri Bakanlığı resmî sitesi)." },
 
-{yer_id:"Lozan",  t:"1923-07-24", b:"Lozan Antlaşması'nın imzalanması", tur:"antlasma",
+{ taraflar:["tbmm-turkiye","yunanistan"], yer_id:"Lozan",  t:"1923-07-24", b:"Lozan Antlaşması'nın imzalanması", tur:"antlasma",
   onem:5, dunya:5, kapsam:"dis", etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"], yer_id:"", kapsam_genis:true,
   d:"Sevr'in öngördüğü bütün kazanımları geçersiz kılan Lozan Antlaşması, Yunanistan'ın kuruluşundan beri sürdürdüğü toprak genişlemesini kesin olarak durdurdu. Venizelos, Yunanistan'ın Anadolu bozgunundan en az kayıpla çıkması için görüşmelerde bizzat yer aldı.",
   kaynak:"TDV `yunanistan`: 'Lozan Antlaşması, Sevr Antlaşması'nın Yunanistan'a sağladığı kazanımları ortadan kaldırdığından Yunanistan'ın kurulduğu tarihten beri sürdürdüğü genişlemeyi durduran bir antlaşma oldu.' dunya:5 değeri data/kronoloji_fransa.js:1012 ile birebir çapraz doğrulandı." },

@@ -331,9 +331,9 @@ window.EKOKUMA_ANTLASMA4 = [
   metin:"Batıda sağlanan sükûnet sırasında Kanûnî doğuya yöneldi (1548 İran seferi). Barış Erdel'deki gelişmelerle sarsıldı: János Zsigmond'un vasisi Martinuzzi'nin (Frater György) entrikaları sonucu ilişkiler bozuldu; Osmanlı kuvvetleri Becs, Beçkerek, Çanad ve Lipva'yı alarak sınır boyunda yeni bir harekâta girişti. Avusturya maddesine göre Habsburglar bu ödemeyi uzun süre yapmak zorunda kaldı.",
   kesinlik:"kesin",
   zincir:[],
-  olay:["1547-06-18|Habsburg","1547-01-01|İstanbul Mütarekesi"],
+  olay:["1547-06-19|Habsburg","1547-01-01|İstanbul Mütarekesi"],
   kaynak:"TDV: suleyman-i (Veltwyck ve Sicco, Kasım 1545 mütarekesi, 18 Haziran 1547 divan kabulü, beş yıllık antlaşma, haraç hükmü, antlaşmanın önemi, Martinuzzi) · TDV: avusturya ('haraç' / 'munus honoriarium')",
-  ic_not:"TDV haraç MİKTARINI vermiyor (literatürdeki yıllık 30.000 duka OKUNMADI, yazılmadı). Madde t:1547-06-18 elçilerin divana kabul günüdür; imza günü TDV'de 'Haziran 1547'." },
+  ic_not:"TDV haraç MİKTARINI vermiyor (literatürdeki yıllık 30.000 duka OKUNMADI, yazılmadı). Madde t:1547-06-19 ahidname/imza günüdür (Petritsch 1985/2015 s.263 + Aktaş Kütükçü 2022 s.194; hakemli karar 13 Kasım 2026); 18 Haziran elçilerin divana kabul günüdür (TDV); TDV imza gününü yalnız 'Haziran 1547' verir." },
 
 // ── 1553 OSMANLI-FRANSIZ İTTİFAKI ──────────────────────────────────────────
 { id:"antlasma4-fransa-1553", tur:"sebep-sonuc",
@@ -619,7 +619,7 @@ window.EKOKUMA_ANTLASMA4 = [
   baslik:"Aynalıkavak Tenkihnâmesi (1779)",
   kisa:"Küçük Kaynarca'nın 'bağımsız Kırım'ı bir savaşa dönüşmek üzereydi; bir açıklama metni savaşı erteledi ama Kırım'ı Rusya'ya bir adım daha yaklaştırdı.",
   sebep:{ b:"Kırım hanlığına Rusya'nın Şâhin Giray'ı, Osmanlı'nın III. Selim Giray'ı çıkarmak istemesi", t:"1778" },
-  sonuc:{ b:"Aynalıkavak Kasrı'nda Tenkihnâme", t:"1779-03-10" },
+  sonuc:{ b:"Aynalıkavak Kasrı'nda Tenkihnâme", t:"1779-03-21" },
   bag:"Önemi: TDV'ye göre bu antlaşmayla Ruslar yalnız Kırım'da değil, Balkanlardaki bütün Hıristiyan ve özellikle Ortodoks tebaa üzerindeki hâmi rollerini de güçlendirdiler. Osmanlı'nın Rus adayını han tanıması, dört yıl sonraki ilhakın (1783) önünü açtı.",
   surec:"1774 Küçük Kaynarca Antlaşması Kırım'ı bağımsız ilân etmişti. Ruslar Şâhin Giray'ı hanlığa getirmek istedi; I. Abdülhamid ona hanlık menşuru göndermeyip III. Selim Giray'ı han yapmak istedi. Şâhin Giray, Kefe ve öteki limanları işgal eden Rusların desteğiyle 1777 kışında duruma hâkim oldu ve 1778'de III. Selim Giray'ın teşebbüslerini boşa çıkardı; pek çok Kırımlı Osmanlı topraklarına göç etti. İki devlet savaşın eşiğine gelmişken Fransızlar araya girdi. İki devletin temsilcileri, Küçük Kaynarca'nın bazı maddelerini açıklığa kavuşturmak için İstanbul'da Haliç kıyısındaki Aynalıkavak Kasrı'nda bir araya geldi.",
   hukumler:[
@@ -633,9 +633,9 @@ window.EKOKUMA_ANTLASMA4 = [
   metin:"TDV şâhin-giray maddesine göre tenkihnâme Şâhin Giray için önemli bir başarıydı, çünkü Ruslar da kuvvetlerini çekmişti; ama han halkın desteğini kazanmak yerine reformlarını hızlandırdı. Rusların asıl amacı artık Kırım'da doğrudan hâkimiyetti ve Rusya 1783'te yarımadayı ilhak etti. Osmanlı ise Rus siyasetine karşı Kafkasya'nın güneyini nüfuzu altına almayı düşünerek Doğu Karadeniz'de Soğucak ve Anapa kalelerini tamir ve tahkim etti.",
   kesinlik:"kesin",
   zincir:[],
-  olay:["1779-03-10|Aynalıkavak"],
+  olay:["1779-03-21|Aynalıkavak"],
   kaynak:"TDV: abdulhamid-i (menşur meselesi, Fransız aracılığı, Aynalıkavak Kasrı, hükümler, Rus hâmiliğinin güçlenmesi, Soğucak-Anapa) · TDV: sahin-giray (1777-1778 olayları, göç, 1779'da hanlığın tanınması, Rus askerinin çekilmesi) · TDV: aynalikavak-sarayi (Küçük Kaynarca maddelerinin açıklığa kavuşturulması için görüşmeler)",
-  ic_not:"TDV yalnız YIL veriyor (1779); madde t:1779-03-10 gün kaynaksız. Mora iadesi hükmü TDV'de 'Küçük Kaynarca Antlaşması'yla Mora'da ele geçirilen arazi' diye geçiyor; kartta anlam korunarak özetlendi." },
+  ic_not:"TDV yalnız YIL veriyor (1779); madde t:1779-03-21 (Jülyen 10 Mart 1779 = Gregoryen 21 Mart; bkz. olaylar_ek5 ic_not_gun). Mora iadesi hükmü TDV'de 'Küçük Kaynarca Antlaşması'yla Mora'da ele geçirilen arazi' diye geçiyor; kartta anlam korunarak özetlendi." },
 
 // ── 1790 OSMANLI-PRUSYA İTTİFAKI ───────────────────────────────────────────
 { id:"antlasma4-prusya-1790", tur:"sebep-sonuc",
@@ -777,7 +777,7 @@ window.EKOKUMA_ANTLASMA4 = [
   metin:"Karar 1829-1832 arasındaki görüşme ve protokollerle uygulamaya kondu. Yeni devletin merkezi 1833'e kadar Anabolu'ydu, sonra Atina'ya taşındı ve eski Yunanistan'a atıfla Hellas adını aldı. TDV'ye göre bağımsız Yunan devleti, Osmanlı idaresindeki yaklaşık 2 milyonluk Rum nüfusun yarısından azını içeriyordu. Mora'daki Müslümanlar isyanın başında büyük kayıplar vermiş (Tripoliçe), İbrâhim Paşa'nın çekilmesinden sonra geride kalanlar da yok edilmişti.",
   kesinlik:"kesin",
   zincir:[],
-  olay:["1827-07-06|Londra Antlaşması","1830-02-03|Londra Protokolü", "1829-04-01|İnebahtı", "1833-03-31|Atina"],
+  olay:["1827-07-06|Londra Antlaşması","1830-02-03|Londra Protokolü", "1829-04-01|İnebahtı", "1833-04-12|Atina"],
   kaynak:"TDV: yunanistan (Sakız yankısı, 4 Nisan 1826 Petersburg, 6 Temmuz 1827 Londra, Müslümanların çıkarılması maddesi ve değerlendirmesi, Navarin, 1828-1830, Anabolu-Atina, nüfus, Tripoliçe) · TDV: navarin (20 Ekim 1827 baskını, kayıplar) · TDV: mahmud-ii--osmanli (Navarin, Rus savaşı)",
   ic_not:"OKUR METNİNDEN TAŞINDI: protokolün öteki maddeleri TDV'de okunmadı. Osmanlı iki metnin de TARAFI DEĞİL (D111 yazılı madde için geçerli; burada var olan iki çekirdek maddeye kart bağlandı, yeni madde yazılmadı). TDV yunanistan 1827 metnine de 'Londra Protokolü' diyor; çekirdek 1827 maddesi 'Londra Antlaşması', 1830 maddesi 'Londra Protokolü'. 1830 protokolünün gününü (3 Şubat) TDV vermiyor; yalnız 'Osmanlı 1830'da tanımak zorunda kaldı'. Kartın `sonuc.t`i maddenin gününü taşıyor — kaynağı madde dosyası." },
 

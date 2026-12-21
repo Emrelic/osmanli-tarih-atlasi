@@ -52,8 +52,8 @@
  ],
  "_olcum": {
   "kaynak": "kutu/emeklilik.py",
-  "kosan": 14,
-  "z": "2026-10-16 01:01"
+  "kosan": 7,
+  "z": "2026-11-26 22:57"
  },
  "oturumlar": {
   "local_00691593-a2d5-460f-8d58-77df71e4dca9": {
@@ -1850,14 +1850,14 @@
    "nobetciler": [],
    "olcum": {
     "baglam": 123824,
-    "bosta_dk": 2861,
+    "bosta_dk": 2834,
     "hukum": "🟡 SESSİZ",
     "istek": 66,
     "rol": "isci",
-    "sebep": "47.7 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 124 K",
-    "z": "2026-10-07 17:51"
+    "sebep": "47.2 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 124 K",
+    "z": "2026-11-13 15:13"
    },
-   "olcum_zamani": "2026-10-07 17:51"
+   "olcum_zamani": "2026-11-13 15:13"
   },
   "local_21706fd2-b30f-4f23-b73c-93da7913a45e": {
    "ad": "Sonnet hazır kıta 8",
@@ -2040,6 +2040,27 @@
     "z": "2026-09-22 11:36"
    },
    "olcum_zamani": "2026-09-22 11:36"
+  },
+  "local_24fd970c-2a8a-41f0-b4b2-fda4085c6e56": {
+   "ad": "Kronoloji maddeleri etiketleme sistemi",
+   "dizin": "C:\\atlas",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_24fd970c-2a8a-41f0-b4b2-fda4085c6e56",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 103141,
+    "bosta_dk": 2458,
+    "hukum": "✅ sürdür",
+    "istek": 547,
+    "rol": "koordinator",
+    "sebep": "bağlam 103 K < 208 K",
+    "z": "2026-11-13 19:34"
+   },
+   "olcum_zamani": "2026-11-13 19:34"
   },
   "local_25303526-8dc4-4112-83eb-04bd287e040a": {
    "ad": "BALKAN-MACAR-0081",
@@ -2564,14 +2585,14 @@
    "nobetciler": [],
    "olcum": {
     "baglam": 308540,
-    "bosta_dk": 2859,
+    "bosta_dk": 2809,
     "hukum": "🟡 SESSİZ",
     "istek": 289,
     "rol": "isci",
-    "sebep": "47.7 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 309 K",
-    "z": "2026-10-07 17:51"
+    "sebep": "46.8 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 309 K",
+    "z": "2026-11-13 19:34"
    },
-   "olcum_zamani": "2026-10-07 17:51"
+   "olcum_zamani": "2026-11-13 19:34"
   },
   "local_32285801-d06d-4f37-aac2-25275a79fb6d": {
    "ad": "KIRILMASIZ-9 · haritada karşılığı olmayan maddeler (Opus)",
@@ -2653,6 +2674,27 @@
     "Sonnet hazır kıta 3",
     "VERI COL BAYRAK"
    ]
+  },
+  "local_327022bb-e7b8-4e32-972e-47af5a297d9b": {
+   "ad": "Postit mesajları oturum denetimi",
+   "dizin": "C:\\atlas",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_327022bb-e7b8-4e32-972e-47af5a297d9b",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 154541,
+    "bosta_dk": 1635,
+    "hukum": "🟡 SESSİZ",
+    "istek": 50,
+    "rol": "isci",
+    "sebep": "27.3 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 155 K",
+    "z": "2026-11-12 13:16"
+   },
+   "olcum_zamani": "2026-11-12 13:16"
   },
   "local_327e44ed-b812-465a-82ba-54a587e93f1b": {
    "ad": "AVRUPA-TEYID-0082",
@@ -3282,6 +3324,27 @@
    },
    "olcum_zamani": "2026-09-15 03:51"
   },
+  "local_3dee5b2b-9a8a-498a-b0f1-ab9d9b937408": {
+   "ad": "Devletlerin kronolojileri ve enklav/eksklav araştırması",
+   "dizin": "C:\\atlas",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_3dee5b2b-9a8a-498a-b0f1-ab9d9b937408",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 115350,
+    "bosta_dk": 2666,
+    "hukum": "🟡 SESSİZ",
+    "istek": 280,
+    "rol": "isci",
+    "sebep": "44.4 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 115 K",
+    "z": "2026-10-31 17:29"
+   },
+   "olcum_zamani": "2026-10-31 17:29"
+  },
   "local_3e561171-259c-48d8-8107-154d1a0a6cbf": {
    "ad": "SESSIZ-BORC-2 · kullanılmayan künyeler (Opus)",
    "dizin": "C:\\Users\\emrem\\OneDrive\\Desktop\\TARİH COĞRAFYA SİTESİ",
@@ -3381,6 +3444,27 @@
     "z": "2026-10-01 16:08"
    },
    "olcum_zamani": "2026-10-01 16:08"
+  },
+  "local_4049dcb8-b6f7-492a-9fd1-3ab7ef0c91fc": {
+   "ad": "Kronoloji textbox ve filtreleme",
+   "dizin": "C:\\atlas",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_4049dcb8-b6f7-492a-9fd1-3ab7ef0c91fc",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 216347,
+    "bosta_dk": 2493,
+    "hukum": "🟡 SESSİZ",
+    "istek": 206,
+    "rol": "isci",
+    "sebep": "41.6 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 216 K",
+    "z": "2026-11-09 20:51"
+   },
+   "olcum_zamani": "2026-11-09 20:51"
   },
   "local_410104a1-0484-4841-9485-23b8c1397b6f": {
    "ad": "EKO-RIVAYET Tarih Atlası",
@@ -3597,6 +3681,27 @@
     "KORİDOR TASARIM"
    ]
   },
+  "local_43d19d9f-6243-4442-a9ea-5714667a1894": {
+   "ad": "Kronoloji maddesi alt yazısı mobil görünümde",
+   "dizin": "C:\\atlas",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "CALISIYORUM",
+   "kimlik": "local_43d19d9f-6243-4442-a9ea-5714667a1894",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 217394,
+    "bosta_dk": 0,
+    "hukum": "🟡 İŞ BÖLÜNMELİ",
+    "istek": 231,
+    "rol": "isci",
+    "sebep": "iş bitmedi, 0 dk boşta, bağlam 217 K ≥ 216 K — kalan işi TAZE bir işçiye vermek daha ucuz",
+    "z": "2026-11-26 22:57"
+   },
+   "olcum_zamani": "2026-11-26 22:57"
+  },
   "local_44714e9d-a694-4c62-bbc0-2660851ade3d": {
    "ad": "TEKRAR-OLCULECEK-0930",
    "dizin": "C:\\atlas",
@@ -3744,6 +3849,27 @@
     "z": "2026-09-22 15:39"
    },
    "olcum_zamani": "2026-09-22 15:39"
+  },
+  "local_47e0e50f-ad84-4958-8bd9-d2a9d9d4bb56": {
+   "ad": "#134 Kamaniçe/Lehistan cephesi 1699 — sancak",
+   "dizin": "C:\\atlas",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_47e0e50f-ad84-4958-8bd9-d2a9d9d4bb56",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 188117,
+    "bosta_dk": 2230,
+    "hukum": "🟡 SESSİZ",
+    "istek": 86,
+    "rol": "isci",
+    "sebep": "37.2 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 188 K",
+    "z": "2026-11-12 13:16"
+   },
+   "olcum_zamani": "2026-11-12 13:16"
   },
   "local_47eb8f9b-223c-4244-8de0-daafc3890db9": {
    "ad": "Yıldırım Bayezid koordinatör hesabı",
@@ -4866,6 +4992,27 @@
    },
    "olcum_zamani": "2026-10-13 01:47"
   },
+  "local_59c583ef-eca0-4605-8a93-57be3d53fcba": {
+   "ad": "#113 Zaporijya iki mavi renk",
+   "dizin": "C:\\atlas",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_59c583ef-eca0-4605-8a93-57be3d53fcba",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 181038,
+    "bosta_dk": 2527,
+    "hukum": "🟡 SESSİZ",
+    "istek": 137,
+    "rol": "isci",
+    "sebep": "42.1 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 181 K",
+    "z": "2026-11-12 13:16"
+   },
+   "olcum_zamani": "2026-11-12 13:16"
+  },
   "local_5a21cf9b-3f7a-4360-abe8-3cb0339d9f8e": {
    "ad": "OPUS HAZIR KITA 401",
    "dizin": "C:\\Users\\emrem\\OneDrive\\Desktop\\TARİH COĞRAFYA SİTESİ",
@@ -5160,6 +5307,27 @@
    },
    "olcum_zamani": "2026-10-07 17:51"
   },
+  "local_5f7c7b14-2d3e-4bb5-bb2b-b2eb089e5fbb": {
+   "ad": "EMRELİC Cuma oturumu devamı",
+   "dizin": "C:\\atlas",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_5f7c7b14-2d3e-4bb5-bb2b-b2eb089e5fbb",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 168644,
+    "bosta_dk": 420,
+    "hukum": "✅ çalışıyor",
+    "istek": 420,
+    "rol": "isci",
+    "sebep": "bağlam 169 K · 420 istek",
+    "z": "2026-11-13 19:34"
+   },
+   "olcum_zamani": "2026-11-13 19:34"
+  },
   "local_5fb75f0d-3ffa-43c7-905d-fcd869e821d0": {
    "ad": "GÜRCİSTAN KRONOLOJİ",
    "dizin": "C:\\Users\\emrem\\OneDrive\\Desktop\\TARİH COĞRAFYA SİTESİ",
@@ -5337,14 +5505,14 @@
    "nobetciler": [],
    "olcum": {
     "baglam": 206296,
-    "bosta_dk": 1470,
+    "bosta_dk": 2834,
     "hukum": "🟡 SESSİZ",
     "istek": 202,
     "rol": "isci",
-    "sebep": "24.5 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 206 K",
-    "z": "2026-10-16 01:01"
+    "sebep": "47.2 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 206 K",
+    "z": "2026-11-13 15:13"
    },
-   "olcum_zamani": "2026-10-16 01:01"
+   "olcum_zamani": "2026-11-13 15:13"
   },
   "local_63ad2174-f653-4332-86b3-7fae798cf28d": {
    "ad": "D-KAYNAK · eksik kronoloji (Afrika-Amerika) (Sonnet)",
@@ -5366,6 +5534,48 @@
     "z": "2026-09-19 02:41"
    },
    "olcum_zamani": "2026-09-19 02:41"
+  },
+  "local_63c18a0f-423b-48df-8f37-3adafa94380b": {
+   "ad": "Google Maps topografik harita kullanımı",
+   "dizin": "C:\\atlas",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_63c18a0f-423b-48df-8f37-3adafa94380b",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 84625,
+    "bosta_dk": 2868,
+    "hukum": "🟡 SESSİZ",
+    "istek": 2,
+    "rol": "isci",
+    "sebep": "47.8 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 85 K",
+    "z": "2026-11-06 17:32"
+   },
+   "olcum_zamani": "2026-11-06 17:32"
+  },
+  "local_63d627b5-f53c-4a8a-a7c2-c0ccae179862": {
+   "ad": "Atlas projesi oturum bilgisayar tanımlaması",
+   "dizin": "C:\\atlas",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_63d627b5-f53c-4a8a-a7c2-c0ccae179862",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 87060,
+    "bosta_dk": 2868,
+    "hukum": "🟡 SESSİZ",
+    "istek": 6,
+    "rol": "isci",
+    "sebep": "47.8 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 87 K",
+    "z": "2026-11-06 17:32"
+   },
+   "olcum_zamani": "2026-11-06 17:32"
   },
   "local_63e9c5d0-72f6-4067-b16f-aded1830b2b6": {
    "ad": "SEFER-OK-0070 · harekât okları (Opus)",
@@ -5431,6 +5641,27 @@
     "z": "2026-09-14 10:00"
    },
    "olcum_zamani": "2026-09-14 10:00"
+  },
+  "local_64df77df-3bfd-4a8a-9be0-ecd3e1dd4a10": {
+   "ad": "EMRELİC 1 Kasım sonrası oturum durumları",
+   "dizin": "C:\\atlas",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_64df77df-3bfd-4a8a-9be0-ecd3e1dd4a10",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 144677,
+    "bosta_dk": 2779,
+    "hukum": "🟡 SESSİZ",
+    "istek": 44,
+    "rol": "isci",
+    "sebep": "46.3 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 145 K",
+    "z": "2026-11-13 19:34"
+   },
+   "olcum_zamani": "2026-11-13 19:34"
   },
   "local_65777c6b-e52f-4bbb-bc45-69f557715614": {
    "ad": "Osmanlı Tarih Atlası hazır kita",
@@ -5817,14 +6048,14 @@
    "nobetciler": [],
    "olcum": {
     "baglam": 132201,
-    "bosta_dk": 1653,
+    "bosta_dk": 2834,
     "hukum": "🟡 SESSİZ",
     "istek": 70,
     "rol": "isci",
-    "sebep": "27.6 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 132 K",
-    "z": "2026-10-16 01:01"
+    "sebep": "47.2 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 132 K",
+    "z": "2026-11-13 15:13"
    },
-   "olcum_zamani": "2026-10-16 01:01"
+   "olcum_zamani": "2026-11-13 15:13"
   },
   "local_6b91260f-e712-488b-abd1-a57002b7e730": {
    "ad": "EKO-ILGI-0073 · kart ↔ madde ilgisi + kategori (Opus)",
@@ -5961,6 +6192,27 @@
     "z": "2026-09-22 15:39"
    },
    "olcum_zamani": "2026-09-22 15:39"
+  },
+  "local_6f34bdb1-58e2-4ab7-9f73-a2ba9f5c254a": {
+   "ad": "Kronoloji maddesi açıklama satırı",
+   "dizin": "C:\\atlas",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_6f34bdb1-58e2-4ab7-9f73-a2ba9f5c254a",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 125674,
+    "bosta_dk": 1132,
+    "hukum": "🟡 SESSİZ",
+    "istek": 84,
+    "rol": "isci",
+    "sebep": "18.9 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 126 K",
+    "z": "2026-11-26 22:57"
+   },
+   "olcum_zamani": "2026-11-26 22:57"
   },
   "local_6f4a0887-83bf-4edb-b701-478a143605aa": {
    "ad": "ŞEHİR -KARTI",
@@ -6119,6 +6371,27 @@
     "z": "2026-09-29 16:16"
    },
    "olcum_zamani": "2026-09-29 16:16"
+  },
+  "local_710619f6-f0c2-49a9-a9a0-3b3c4ec18a4f": {
+   "ad": "Açık oturumları tamamlama planı",
+   "dizin": "C:\\atlas",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_710619f6-f0c2-49a9-a9a0-3b3c4ec18a4f",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 133682,
+    "bosta_dk": 420,
+    "hukum": "✅ çalışıyor",
+    "istek": 241,
+    "rol": "isci",
+    "sebep": "bağlam 134 K · 241 istek",
+    "z": "2026-11-13 19:34"
+   },
+   "olcum_zamani": "2026-11-13 19:34"
   },
   "local_713edc18-b94a-421b-9cee-e3460a0e8a2f": {
    "ad": "DUNYA-KRONO-0081",
@@ -6357,6 +6630,27 @@
    },
    "olcum_zamani": "2026-09-18 15:36"
   },
+  "local_7602cbef-a607-47a6-85b0-2816c40f0591": {
+   "ad": "Uçuş ayarlarının tutarlılığı",
+   "dizin": "C:\\atlas",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_7602cbef-a607-47a6-85b0-2816c40f0591",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 154180,
+    "bosta_dk": 1361,
+    "hukum": "🟡 SESSİZ",
+    "istek": 45,
+    "rol": "isci",
+    "sebep": "22.7 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 154 K",
+    "z": "2026-11-26 22:57"
+   },
+   "olcum_zamani": "2026-11-26 22:57"
+  },
   "local_767848ed-4153-4df9-95dc-23b093bfb34e": {
    "ad": "KITA 6 — C KAPSAMA POLİGONU",
    "dizin": "C:\\Users\\emrem\\OneDrive\\Desktop\\TARİH COĞRAFYA SİTESİ",
@@ -6591,6 +6885,27 @@
    },
    "olcum_zamani": "2026-10-02 17:53"
   },
+  "local_79a230dd-1763-4603-acfe-df0b528f3891": {
+   "ad": "Tüm işler commit ve push",
+   "dizin": "C:\\atlas",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_79a230dd-1763-4603-acfe-df0b528f3891",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 96438,
+    "bosta_dk": 1786,
+    "hukum": "🟡 SESSİZ",
+    "istek": 26,
+    "rol": "isci",
+    "sebep": "29.8 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 96 K",
+    "z": "2026-11-01 23:34"
+   },
+   "olcum_zamani": "2026-11-01 23:34"
+  },
   "local_7a12e8b3-73e5-49a5-b813-8536ae931eb7": {
    "ad": "VERİ KRONOLOJİ",
    "calisiyor": false,
@@ -6669,14 +6984,35 @@
    "nobetciler": [],
    "olcum": {
     "baglam": 180169,
-    "bosta_dk": 2825,
+    "bosta_dk": 2834,
     "hukum": "🟡 SESSİZ",
     "istek": 170,
     "rol": "isci",
-    "sebep": "47.1 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 180 K",
-    "z": "2026-09-26 00:11"
+    "sebep": "47.2 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 180 K",
+    "z": "2026-11-13 15:13"
    },
-   "olcum_zamani": "2026-09-26 00:11"
+   "olcum_zamani": "2026-11-13 15:13"
+  },
+  "local_7ceda4b0-6cef-4fa8-b8d8-e8d8a3ec4675": {
+   "ad": "Kronoloji kontrol yerleşimi tasarımı",
+   "dizin": "C:\\atlas",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_7ceda4b0-6cef-4fa8-b8d8-e8d8a3ec4675",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 98926,
+    "bosta_dk": 2388,
+    "hukum": "🟡 SESSİZ",
+    "istek": 573,
+    "rol": "isci",
+    "sebep": "39.8 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 99 K",
+    "z": "2026-11-13 19:34"
+   },
+   "olcum_zamani": "2026-11-13 19:34"
   },
   "local_7e5303b1-fe1a-4443-abb8-3a031a69d753": {
    "ad": "SINIR-UZAKDOGU-0078",
@@ -6834,6 +7170,27 @@
    },
    "olcum_zamani": "2026-10-02 12:33"
   },
+  "local_810187fc-f1d8-4c46-b6b2-6c2d24a43070": {
+   "ad": "Harita renklendirmesi yüklenmeme sorunu",
+   "dizin": "C:\\atlas",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_810187fc-f1d8-4c46-b6b2-6c2d24a43070",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 218309,
+    "bosta_dk": 2840,
+    "hukum": "🟡 SESSİZ",
+    "istek": 253,
+    "rol": "isci",
+    "sebep": "47.3 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 218 K",
+    "z": "2026-11-13 13:43"
+   },
+   "olcum_zamani": "2026-11-13 13:43"
+  },
   "local_8125bfe0-f522-40bb-9857-529355b47280": {
    "ad": "TK Bulgaristan 1923 sınırları renklendirmesi",
    "dizin": "C:\\atlas",
@@ -6980,6 +7337,27 @@
     "z": "2026-09-13 02:33"
    },
    "olcum_zamani": "2026-09-13 02:33"
+  },
+  "local_8534c8d0-665a-443c-8542-368b694143f2": {
+   "ad": "Kronoloji maddesinde resim alanı gösterimi",
+   "dizin": "C:\\atlas",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_8534c8d0-665a-443c-8542-368b694143f2",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 124083,
+    "bosta_dk": 1236,
+    "hukum": "🟡 SESSİZ",
+    "istek": 70,
+    "rol": "isci",
+    "sebep": "20.6 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 124 K",
+    "z": "2026-11-26 22:57"
+   },
+   "olcum_zamani": "2026-11-26 22:57"
   },
   "local_859e85b3-c7ee-4072-b9be-e1da7b0cd1c7": {
    "ad": "SINIR-GDASYA-0078",
@@ -7133,6 +7511,27 @@
     "z": "2026-09-28 00:12"
    },
    "olcum_zamani": "2026-09-28 00:12"
+  },
+  "local_8a0a5b08-0c11-4ffb-87ba-ccaaaf45953f": {
+   "ad": "Klasik dünya yol ağları",
+   "dizin": "C:\\atlas",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_8a0a5b08-0c11-4ffb-87ba-ccaaaf45953f",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 102380,
+    "bosta_dk": 2354,
+    "hukum": "🟡 SESSİZ",
+    "istek": 1408,
+    "rol": "isci",
+    "sebep": "39.2 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 102 K",
+    "z": "2026-11-13 19:34"
+   },
+   "olcum_zamani": "2026-11-13 19:34"
   },
   "local_8aae7ac2-1d69-49dd-8bf7-5908724bae6c": {
    "acilis": "2026-09-04 10:24",
@@ -8678,6 +9077,27 @@
     "OPUS HAZIR KITA 50"
    ]
   },
+  "local_a0d185b8-c17c-48a6-9ab0-41c536e839d8": {
+   "ad": "EMRELİC 1 KASIM",
+   "dizin": "C:\\atlas",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_a0d185b8-c17c-48a6-9ab0-41c536e839d8",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 164482,
+    "bosta_dk": 2854,
+    "hukum": "🟡 SESSİZ",
+    "istek": 3535,
+    "rol": "isci",
+    "sebep": "47.6 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 164 K",
+    "z": "2026-11-12 11:16"
+   },
+   "olcum_zamani": "2026-11-12 11:16"
+  },
   "local_a16e387b-a4f3-464a-991a-2ead397dbf12": {
    "ad": "D1923-CIZGI-0920 · 1923 sınır çizgileri (Opus)",
    "dizin": "C:\\Users\\emrem\\OneDrive\\Desktop\\TARİH COĞRAFYA SİTESİ",
@@ -8932,6 +9352,27 @@
    },
    "olcum_zamani": "2026-10-07 17:51"
   },
+  "local_a5b2485a-4a40-4600-90e8-24213a67e01a": {
+   "ad": "Yarım kalan işler ve bekleyen onaylar",
+   "dizin": "C:\\atlas",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_a5b2485a-4a40-4600-90e8-24213a67e01a",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 258471,
+    "bosta_dk": 2869,
+    "hukum": "🟡 SESSİZ",
+    "istek": 177,
+    "rol": "isci",
+    "sebep": "47.8 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 258 K",
+    "z": "2026-11-13 16:13"
+   },
+   "olcum_zamani": "2026-11-13 16:13"
+  },
   "local_a6016e23-a53e-464e-be25-7b550a49a741": {
    "acilis": "2026-08-15 00:39",
    "ad": "ÖLÇÜM GEOMETRİ",
@@ -8968,6 +9409,27 @@
     "z": "2026-10-07 17:51"
    },
    "olcum_zamani": "2026-10-07 17:51"
+  },
+  "local_a68c9ba0-bbfb-4e3f-b7e9-513023e9b18d": {
+   "ad": "Bulut tabanlı geliştirme ortamı",
+   "dizin": "C:\\atlas",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_a68c9ba0-bbfb-4e3f-b7e9-513023e9b18d",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 111274,
+    "bosta_dk": 2866,
+    "hukum": "🟡 SESSİZ",
+    "istek": 16,
+    "rol": "isci",
+    "sebep": "47.8 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 111 K",
+    "z": "2026-11-13 16:13"
+   },
+   "olcum_zamani": "2026-11-13 16:13"
   },
   "local_a6ba9533-f4c9-425c-8896-97862b727773": {
    "ad": "PAKET  0019 TASNİF",
@@ -9345,6 +9807,27 @@
     "RENK-2"
    ]
   },
+  "local_ace33345-891d-42cc-95c5-29718521406a": {
+   "ad": "Giriş butonu yapılandırılmadı hatası",
+   "dizin": "C:\\atlas",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_ace33345-891d-42cc-95c5-29718521406a",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 112291,
+    "bosta_dk": 1381,
+    "hukum": "🟡 SESSİZ",
+    "istek": 13,
+    "rol": "isci",
+    "sebep": "23.0 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 112 K",
+    "z": "2026-11-26 22:57"
+   },
+   "olcum_zamani": "2026-11-26 22:57"
+  },
   "local_ace4c10c-340a-4f77-96b3-7c20d9d095a3": {
    "ad": "UYGULAMA-2",
    "canli": "gorulmedi",
@@ -9388,6 +9871,27 @@
     "z": "2026-09-30 03:46"
    },
    "olcum_zamani": "2026-09-30 03:46"
+  },
+  "local_ad5cd9c2-5c93-49c2-9233-a31563bc5ad0": {
+   "ad": "GitHub 403 postit yanıt hatası",
+   "dizin": "C:\\atlas",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_ad5cd9c2-5c93-49c2-9233-a31563bc5ad0",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 99149,
+    "bosta_dk": 1526,
+    "hukum": "🟡 SESSİZ",
+    "istek": 29,
+    "rol": "isci",
+    "sebep": "25.4 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 99 K",
+    "z": "2026-11-26 22:57"
+   },
+   "olcum_zamani": "2026-11-26 22:57"
   },
   "local_ad8b5597-5627-4eaf-823c-528d53a8e1e4": {
    "ad": "INCE-GUNEY-ASYA",
@@ -9533,6 +10037,27 @@
     "z": "2026-09-15 03:51"
    },
    "olcum_zamani": "2026-09-15 03:51"
+  },
+  "local_b12db483-abfb-4d87-9d0c-9cb8c1fe473d": {
+   "ad": "#182 Katalan seferi harita odağı",
+   "dizin": "C:\\atlas",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_b12db483-abfb-4d87-9d0c-9cb8c1fe473d",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 139800,
+    "bosta_dk": 2228,
+    "hukum": "🟡 SESSİZ",
+    "istek": 65,
+    "rol": "isci",
+    "sebep": "37.1 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 140 K",
+    "z": "2026-11-12 13:16"
+   },
+   "olcum_zamani": "2026-11-12 13:16"
   },
   "local_b1a45763-c3ea-4230-a76e-197d27fab052": {
    "ad": "KRONO-BAGLAMA-0929",
@@ -10257,6 +10782,27 @@
    },
    "olcum_zamani": "2026-09-09 04:51"
   },
+  "local_bf5dd063-2f85-4b96-800e-b91101e98c41": {
+   "ad": "Laptop güç seçenekleri uygulaması",
+   "dizin": "C:\\atlas",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_bf5dd063-2f85-4b96-800e-b91101e98c41",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 173061,
+    "bosta_dk": 313,
+    "hukum": "✅ çalışıyor",
+    "istek": 71,
+    "rol": "isci",
+    "sebep": "bağlam 173 K · 71 istek",
+    "z": "2026-11-13 19:34"
+   },
+   "olcum_zamani": "2026-11-13 19:34"
+  },
   "local_c07656e1-a8ca-4af5-b6d1-2155a6e2f743": {
    "ad": "YETIM-MADDE-1005",
    "dizin": "C:\\atlas",
@@ -10342,6 +10888,27 @@
     "z": "2026-09-22 15:39"
    },
    "olcum_zamani": "2026-09-22 15:39"
+  },
+  "local_c0e30e8e-c61b-45fc-8b9f-2e2592643c59": {
+   "ad": "Site yavaş yükleniyor",
+   "dizin": "C:\\atlas",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_c0e30e8e-c61b-45fc-8b9f-2e2592643c59",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 281717,
+    "bosta_dk": 2209,
+    "hukum": "🟡 SESSİZ",
+    "istek": 329,
+    "rol": "isci",
+    "sebep": "36.8 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 282 K",
+    "z": "2026-11-05 11:26"
+   },
+   "olcum_zamani": "2026-11-05 11:26"
   },
   "local_c16540f4-bfe7-43d1-81b1-2fa19e09166b": {
    "acilis": "2026-09-22 14:01",
@@ -10702,6 +11269,27 @@
    },
    "olcum_zamani": "2026-10-01 18:59"
   },
+  "local_c8bdb1c9-99bc-4a75-aedd-5cf4747aa458": {
+   "ad": "#178 Diyarbakır — Moğol vesayeti etiketi",
+   "dizin": "C:\\atlas",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_c8bdb1c9-99bc-4a75-aedd-5cf4747aa458",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 153825,
+    "bosta_dk": 2230,
+    "hukum": "🟡 SESSİZ",
+    "istek": 68,
+    "rol": "isci",
+    "sebep": "37.2 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 154 K",
+    "z": "2026-11-12 13:16"
+   },
+   "olcum_zamani": "2026-11-12 13:16"
+  },
   "local_c95d7fa6-5126-4a0a-acb3-8ca09fc4eed4": {
    "ad": "HARITA-DURUM-0074 · boş toprak · üst üste binme · Edirne (Opus)",
    "dizin": "C:\\Users\\emrem\\OneDrive\\Desktop\\TARİH COĞRAFYA SİTESİ",
@@ -11022,6 +11610,27 @@
    },
    "olcum_zamani": "2026-10-11 21:03"
   },
+  "local_cc773b33-0dc0-4df1-ab32-1773017b8eff": {
+   "ad": "Arkeoloji maddeleri devlet gruplandırması",
+   "dizin": "C:\\atlas",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_cc773b33-0dc0-4df1-ab32-1773017b8eff",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 299427,
+    "bosta_dk": 2493,
+    "hukum": "🟡 SESSİZ",
+    "istek": 549,
+    "rol": "isci",
+    "sebep": "41.6 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 299 K",
+    "z": "2026-11-13 19:34"
+   },
+   "olcum_zamani": "2026-11-13 19:34"
+  },
   "local_cc784a2f-54a5-4e2b-a156-171db6d7b35c": {
    "ad": "SİCİL İNŞA",
    "dizin": "C:\\Users\\emrem\\OneDrive\\Desktop\\TARİH COĞRAFYA SİTESİ",
@@ -11198,6 +11807,27 @@
     "z": "2026-09-13 02:33"
    },
    "olcum_zamani": "2026-09-13 02:33"
+  },
+  "local_d02fb214-2581-4764-b2db-c5b018665afb": {
+   "ad": "Harita devlet görünümleri denetimi",
+   "dizin": "C:\\atlas",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_d02fb214-2581-4764-b2db-c5b018665afb",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 128239,
+    "bosta_dk": 2311,
+    "hukum": "🟡 SESSİZ",
+    "istek": 177,
+    "rol": "isci",
+    "sebep": "38.5 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 128 K",
+    "z": "2026-11-12 13:16"
+   },
+   "olcum_zamani": "2026-11-12 13:16"
   },
   "local_d03096a2-6db9-48dc-92e8-db96fc71bcfa": {
    "ad": "KITA 12 — Güven Kuşakları Gösterimi",
@@ -12044,6 +12674,27 @@
    },
    "olcum_zamani": "2026-09-14 09:00"
   },
+  "local_df53af1a-c62c-424c-8971-d53dc609c687": {
+   "ad": "Site açılış hızı: 133 MB JS yükünü küçült",
+   "dizin": "C:\\atlas",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_df53af1a-c62c-424c-8971-d53dc609c687",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 255748,
+    "bosta_dk": 2493,
+    "hukum": "🟡 SESSİZ",
+    "istek": 266,
+    "rol": "isci",
+    "sebep": "41.6 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 256 K",
+    "z": "2026-11-09 20:51"
+   },
+   "olcum_zamani": "2026-11-09 20:51"
+  },
   "local_df5e5ae3-111c-4453-b907-21232d5790d5": {
    "ad": "YAPI DENETİM 3",
    "calisiyor": false,
@@ -12160,6 +12811,27 @@
     "z": "2026-10-02 20:03"
    },
    "olcum_zamani": "2026-10-02 20:03"
+  },
+  "local_e0e7a394-74b9-4b8c-9c69-9f7471614f0e": {
+   "ad": "Osmanlı kronolojisi kara ölümü maddeleri",
+   "dizin": "C:\\atlas",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_e0e7a394-74b9-4b8c-9c69-9f7471614f0e",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 102177,
+    "bosta_dk": 2871,
+    "hukum": "🟡 SESSİZ",
+    "istek": 19,
+    "rol": "isci",
+    "sebep": "47.9 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 102 K",
+    "z": "2026-11-12 11:16"
+   },
+   "olcum_zamani": "2026-11-12 11:16"
   },
   "local_e14b7fae-0fd4-4073-9d9a-7b51ab449364": {
    "ad": "KUTU-GERI-0930",
@@ -12317,14 +12989,14 @@
    "nobetciler": [],
    "olcum": {
     "baglam": 84117,
-    "bosta_dk": 2861,
+    "bosta_dk": 2834,
     "hukum": "🟡 SESSİZ",
     "istek": 15,
     "rol": "isci",
-    "sebep": "47.7 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 84 K",
-    "z": "2026-10-07 17:51"
+    "sebep": "47.2 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 84 K",
+    "z": "2026-11-13 15:13"
    },
-   "olcum_zamani": "2026-10-07 17:51"
+   "olcum_zamani": "2026-11-13 15:13"
   },
   "local_e453b64d-40d5-4413-9a44-4018e94f1680": {
    "ad": "INCE-DOGU-GUNEY-AFRIKA",
@@ -12497,14 +13169,35 @@
    "nobetciler": [],
    "olcum": {
     "baglam": 237697,
-    "bosta_dk": 1431,
+    "bosta_dk": 2859,
     "hukum": "🟡 SESSİZ",
     "istek": 136,
     "rol": "isci",
-    "sebep": "23.9 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 238 K",
-    "z": "2026-10-16 01:01"
+    "sebep": "47.7 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 238 K",
+    "z": "2026-11-13 15:13"
    },
-   "olcum_zamani": "2026-10-16 01:01"
+   "olcum_zamani": "2026-11-13 15:13"
+  },
+  "local_ea8c577b-8f5b-4d87-afac-b5bf4447bd4a": {
+   "ad": "EMRELIC 13 KASIM OTURUMU",
+   "dizin": "C:\\atlas",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_ea8c577b-8f5b-4d87-afac-b5bf4447bd4a",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 266020,
+    "bosta_dk": 46,
+    "hukum": "🟡 İŞ BÖLÜNMELİ",
+    "istek": 1346,
+    "rol": "isci",
+    "sebep": "iş bitmedi, 46 dk boşta, bağlam 266 K ≥ 216 K — kalan işi TAZE bir işçiye vermek daha ucuz",
+    "z": "2026-11-13 19:34"
+   },
+   "olcum_zamani": "2026-11-13 19:34"
   },
   "local_eaacc651-3aa9-4785-afce-d88a681ceced": {
    "ad": "OPUS HAZIR KITA 2309 0055 /kita",
@@ -12518,14 +13211,14 @@
    "nobetciler": [],
    "olcum": {
     "baglam": 102808,
-    "bosta_dk": 1653,
+    "bosta_dk": 2834,
     "hukum": "🟡 SESSİZ",
     "istek": 23,
     "rol": "isci",
-    "sebep": "27.6 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 103 K",
-    "z": "2026-10-16 01:01"
+    "sebep": "47.2 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 103 K",
+    "z": "2026-11-13 15:13"
    },
-   "olcum_zamani": "2026-10-16 01:01"
+   "olcum_zamani": "2026-11-13 15:13"
   },
   "local_ec2dabdb-42c2-4d3a-9b45-fb0d24b5baa7": {
    "ad": "KUNYE-BORC-0920 · sessiz borç + künyesiz kimlikler",
@@ -13160,6 +13853,27 @@
    },
    "olcum_zamani": "2026-09-30 03:36"
   },
+  "local_fa12c6bf-f572-4dfb-b076-dfcfff7f32e7": {
+   "ad": "Osmanlı kronolojisi kapsamlılığı denetimi",
+   "dizin": "C:\\atlas",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_fa12c6bf-f572-4dfb-b076-dfcfff7f32e7",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 107430,
+    "bosta_dk": 2285,
+    "hukum": "🟡 SESSİZ",
+    "istek": 527,
+    "rol": "isci",
+    "sebep": "38.1 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 107 K",
+    "z": "2026-11-13 19:34"
+   },
+   "olcum_zamani": "2026-11-13 19:34"
+  },
   "local_fa3ae48f-9cf3-43ac-93d7-ad6146603386": {
    "ad": "GORSEL-0907",
    "dizin": "C:\\Users\\emrem\\OneDrive\\Desktop\\TARİH COĞRAFYA SİTESİ",
@@ -13324,6 +14038,27 @@
     "z": "2026-09-21 01:39"
    },
    "olcum_zamani": "2026-09-21 01:39"
+  },
+  "local_fe8a3e9e-a759-4c1b-b2ab-a7784cc3f1ea": {
+   "ad": "Kronoloji mobil görünümü",
+   "dizin": "C:\\atlas",
+   "gecmis": [],
+   "gorev": "",
+   "hal": "BOSTA",
+   "kimlik": "local_fe8a3e9e-a759-4c1b-b2ab-a7784cc3f1ea",
+   "kova": "gorevde",
+   "model": "?",
+   "nobetciler": [],
+   "olcum": {
+    "baglam": 127224,
+    "bosta_dk": 1361,
+    "hukum": "🟡 SESSİZ",
+    "istek": 91,
+    "rol": "isci",
+    "sebep": "22.7 saattir hareket yok, bitti beyanı da YOK — canlı mı ölü mü SORULMALI (F15) · bağlam 127 K",
+    "z": "2026-11-26 22:57"
+   },
+   "olcum_zamani": "2026-11-26 22:57"
   },
   "local_fe942ee1-5107-4075-8242-0e1a199e7709": {
    "acilis": "2026-09-22 14:01",

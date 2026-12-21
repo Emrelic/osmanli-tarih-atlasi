@@ -519,14 +519,14 @@ window.KRONOLOJI_INGILTERE = [
   kaynak:"The Oxford Companion to British History (OUP), «Mary», encyclopedia.com https://www.encyclopedia.com/people/history/british-and-irish-history-biographies/mary-queen-scots — «her execution at Fotheringhay on 8 February 1587» ; el-kitabi", yer_kon:[52.542,-0.419] },
 
 { t:"1588-08-08", b:"İspanyol Armadası yenilgiye uğratıldı", tur:"savas",
-  onem:5, dunya:4, kapsam:"dis", etiket:["askeri","savas","ingiltere","konu-askeri"],
+  onem:5, dunya:5, ic_not_dunya:"KRON-BOLGE-1110 (Emre, 10 Kasım 2026, öneri listesi onayı): 4→5 — Armada — Atlantik deniz gücünün İspanya'dan İngiltere/Hollanda'ya kayışı", kapsam:"dis", etiket:["askeri","savas","ingiltere","konu-askeri"],
   yer_id:"",
   gun:"8 Ağustos 1588 GREGORYEN (Gravelines; İngiliz takviminde 29 Temmuz) — Dikkat: dosyanın öteki 1582-1752 günleri Jülyen",
   d:"II. Felipe'nin İngiltere'yi istila etmek üzere gönderdiği 130 gemilik büyük donanma, İngiliz filosunun taktikleri ve ardından gelen fırtınalarla ağır kayıplar vererek dağıldı; Gravelines açıklarındaki çarpışma dönüm noktası oldu. Zafer, İngiltere'nin bağımsızlığını pekiştirdi ve deniz gücü olarak yükselişinin sembolü hâline geldi.",
   kaynak:"The Oxford Companion to British History (OUP), «Armada, Spanish» https://www.oxfordreference.com/display/10.1093/acref/9780199677832.001.0001/acref-9780199677832-e-208 — «fireship attack on the night of 7 August, and on the following day» ; el-kitabi", yer_kon:[51.009,2.098] },
 
 { t:"1601-01-10", b:"Doğu Hindistan Şirketi'ne kraliyet fermanı verildi", tur:"kurulus",
-  onem:5, dunya:3, kapsam:"dis", etiket:["ekonomi","kurulus","ingiltere","konu-siyasi","konu-ekonomi"],
+  onem:5, dunya:5, ic_not_dunya:"KRON-BOLGE-1110 (Emre, 10 Kasım 2026, öneri listesi onayı): 3→5 — İngiliz Doğu Hindistan Şirketi — sömürge çağının kurucu kuruluşu", kapsam:"dis", etiket:["ekonomi","kurulus","ingiltere","konu-siyasi","konu-ekonomi"],
   yer_id:"Londra",
   gun:"GREGORYEN 10 Ocak 1601 (CLAUDE.md Takvim, Emre 4 Kasım 2026; UMIT EK-julyen-oneri) — kaynak günü 31 Aralık 1600 Jülyen/eski üslup · eski not: 31 Aralık 1600 JÜLYEN (İngiliz eski takvimi; Gregoryen 10 Ocak 1601)",
   d:"Elizabeth, Asya ile ticareti tekelinde toplayan Doğu Hindistan Şirketi'ne on beş yıllık bir ferman verdi. Şirket, sonraki iki buçuk yüzyılda salt bir ticaret kuruluşundan Hindistan'ın fiilî hükümdarına dönüşecek bir yapının temelini attı.",
@@ -895,10 +895,11 @@ window.KRONOLOJI_INGILTERE = [
   d:"Amiral Nelson komutasındaki İngiliz filosu, Napolyon'un Mısır Seferi'ni destekleyen Fransız donanmasını Ebûkīr Körfezi'nde neredeyse tamamen imha etti. Zafer, Napolyon'un ordusunu Mısır'da tecrit ederek Doğu Akdeniz'deki Fransız stratejik planlarını çökertti.",
   kaynak:"A Dictionary of World History (OUP), «Nile, Battle of the (1 August 1798)» https://www.oxfordreference.com/display/10.1093/acref/9780199685691.001.0001/acref-9780199685691-e-2621 — «Nile, Battle of the (1 August 1798) A naval battle fought at Aboukir Bay» ; el-kitabi" },
 
-{ t:"1799-01-01", b:"Napolyon'un Mısır Seferi'ne karşı Osmanlı ile ittifak kuruldu", tur:"ittifak",
+{ t:"1799-01-05", antlasma_id:"ingiliz-ittifaki-1799", b:"Napolyon'un Mısır Seferi'ne karşı Osmanlı ile ittifak kuruldu", tur:"ittifak",
   onem:4, dunya:3, kapsam:"dis", etiket:["ittifak","askeri","buyuk-britanya","konu-askeri","konu-diplomasi"],
   yer_id:"İstanbul",
-  gun:"Ocak 1799 (TDV `ingiltere`: \"Ocak 1799’da\"; gün yok)",
+  gun:"28 Receb 1213 / 5 Ocak 1799",
+  ic_not:"Gün: Noradounghian, Recueil d'actes internationaux de l'Empire ottoman, c. II, Textes n° 8 (28 Receb 1213 = 5 Ocak 1799); TDV `ingiltere` ve III. Selim maddeleri yalnız 'Ocak 1799' verir (tarihi gün yok; çelişki değil, kesinlik farkı). Eskiden YYYY-01-01 yıl hassasiyetiyle yazılıydı. Jülyen/Gregoryen çeviri anahtarı KASA takvim partisinde toplu doğrulanacak.",
   d:"Napolyon'un Mısır'ı işgali karşısında Britanya ve Osmanlı Devleti, ortak düşmana karşı ilk resmî siyasî ve askerî ittifaklarını kurdu. İttifak, iki devletin daha önce Levant ticaretiyle sınırlı ilişkisini doğrudan askerî iş birliğine taşıdı.",
   kaynak:"ingiltere (TDV)" },
 
@@ -1135,7 +1136,7 @@ window.KRONOLOJI_INGILTERE = [
   kaynak:"Government of India Act 1858 (21 & 22 Vict. c. 106), legislation.gov.uk https://www.legislation.gov.uk/ukpga/Vict/21-22/106 — «The Government of India Act 1858» (onay: 2 August 1858) ; el-kitabi" },
 
 { t:"1859-11-24", b:"Darwin'in Türlerin Kökeni'i yayımlandı", tur:"bilim",
-  onem:5, dunya:4, kapsam:"ic", etiket:["bilim","birlesik-krallik","konu-bilim"],
+  onem:5, dunya:5, ic_not_dunya:"KRON-BOLGE-1110 (Emre, 10 Kasım 2026, öneri listesi onayı): 4→5 — Türlerin Kökeni — bilim tarihinde çağ açan eser", kapsam:"ic", etiket:["bilim","birlesik-krallik","konu-bilim"],
   yer_id:"Londra",
   d:"Charles Darwin, doğal seçilim yoluyla evrim kuramını sistematik biçimde ortaya koyan On the Origin of Species'i yayımladı; ilk baskı aynı gün tükendi. Eser, biyoloji bilimini kökten dönüştürdü ve din, felsefe ile toplum üzerine tartışmaları derinden etkiledi.",
   kaynak:"Darwin Correspondence Project (Cambridge University Library), «The \"wicked book\": Origin at 157» https://www.darwinproject.ac.uk/wicked-book-origin-157 — «the most famous book in science was published on 24 November 1859» ; el-kitabi" },
@@ -1197,7 +1198,7 @@ window.KRONOLOJI_INGILTERE = [
   d:"Disraeli hükümetinin çıkardığı yasayla Kraliçe Victoria'ya Hindistan İmparatoriçesi unvanı verildi; unvan resmen 1 Ocak 1877'de Delhi'de düzenlenen büyük bir törenle ilan edildi. Unvan, Britanya'nın Hindistan üzerindeki hâkimiyetini sembolik olarak da pekiştirdi.",
   kaynak:"el-kitabi" },
 
-{ t:"1878-06-04", b:"Kıbrıs Sözleşmesi — adanın idaresi Britanya'ya devredildi", tur:"toprak-kazanc",
+{ t:"1878-06-04", antlasma_id:"kibris-1878", b:"Kıbrıs Sözleşmesi — adanın idaresi Britanya'ya devredildi", tur:"toprak-kazanc",
   onem:4, dunya:2, kapsam:"dis", etiket:["diplomasi","toprak-kazanc","birlesik-krallik","konu-askeri","konu-diplomasi"],
   yer_id:"Lefkoşa",
   d:"Berlin Kongresi öncesinde imzalanan gizli sözleşmeyle Osmanlı Devleti, Rusya'ya karşı Britanya desteği karşılığında Kıbrıs'ın idaresini (egemenlik Osmanlı'da kalmak üzere) Britanya'ya devretti. Ada, 1914'te Osmanlı'nın Almanya yanında savaşa girmesiyle resmen ilhak edilecekti.",
@@ -1413,7 +1414,7 @@ window.KRONOLOJI_INGILTERE = [
 
 { t:"1923-07-24", b:"Lozan Antlaşması imzalandı", tur:"antlasma",
   onem:5, dunya:5, kapsam:"dis", etiket:["antlasma","diplomasi","birlesik-krallik","konu-diplomasi"],
-  yer_id:"Lozan",
+  odak_yer:["Edirne","Rodos"],
   d:"Britanya'nın da imzacıları arasında bulunduğu antlaşma, Sevr'in dayattığı paylaşım planını fiilen ortadan kaldırıp yeni Türkiye Cumhuriyeti'nin bugünkü sınırlarını uluslararası olarak tanıdı; boğazlar rejimi de yeniden düzenlendi. Antlaşma, üç buçuk yüzyıl süren İngiliz-Osmanlı ilişkisinin kapanışını ve modern Türkiye ile Britanya arasındaki ilişkinin başlangıcını simgeler.",
   kaynak:"ingiltere (TDV)" },
 

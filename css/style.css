@@ -128,6 +128,8 @@
 #ob-kaynakca .kc-c { color: #c62828; }
 /* ARAYUZ-0077-B · H-79:16 — devlet seçicide "↺ Yalnız Osmanlı" sıfırlama satırı */
 .devlet-secici-satir.dss-sifirla { font-style: italic; border-bottom: 1px solid var(--altin); }
+/* ACILIS-MADDESI-1110 — "🌍 Tüm dünya kronolojisi" satırı: seçicinin en üstünde, belirgin. */
+.devlet-secici-satir.dss-dunya { font-weight: 600; border-bottom: 1px solid var(--altin); }
 /* Emre 27 Eyl: "ek devlet ilan edemiyorum" — rol artık görünür düğmeden */
 .dss-havuz {
   position: sticky; top: 0; z-index: 1;
@@ -932,6 +934,12 @@ body {
   flex: 0 0 auto;
   white-space: nowrap;
 }
+/* 🏷 Etiket çipleri (Emre, 10 Kasım 2026): sahip devlet (künye rengi) · 🌍 Dünya · bölge. */
+.o-cip { font-size: .72em; margin-left: .45em; padding: 0 .45em; border-radius: .6em;
+  white-space: nowrap; display: inline-block; line-height: 1.5; vertical-align: baseline; }
+.o-cip-devlet { color: #fff; font-weight: bold; }
+.o-cip-dunya { border: 1px solid currentColor; opacity: .85; }
+.o-cip-bolge { border: 1px dashed currentColor; opacity: .7; }
 /* ODAK'ın kendi maddeleri (`ek-odak`) Osmanlı kırmızısıyla ayırt edilir —
    ekrandaki "bu ANA kronoloji, ötekiler EK" ayrımının görsel karşılığı. */
 .olay.ek-odak { border-left-color: var(--osmanli-kirmizi); }
@@ -3483,23 +3491,61 @@ html.atlas-hazir::before, html.atlas-hazir::after, html.atlas-hazir body::before
    ARKASINDAN çıkar. */
 html.acilis-js::after, html.acilis-js body::before { display: none; }
 #acilis { position: fixed; inset: 0; z-index: 9000; pointer-events: none; overflow: hidden; contain: strict; }
+/* ACILIS-PERDESI-1117: küre N dikey banttan kurulur; her bandın içindeki doku cos(θ)
+   ile sıkışıp aynı periyotla kayar ⇒ kenarlar küre gibi daralır (data/acilis_siluet.js). */
 #acilis .acilis-kure {
   position: absolute; z-index: 2; border-radius: 50%; overflow: hidden;
-  background: #2c6e9e; box-shadow: 0 0 40px rgba(120,180,255,.25);
+  background: radial-gradient(circle at 38% 34%, #2f7fb5 0%, #1b5684 55%, #0f3556 100%);
 }
-#acilis .acilis-serit {
+#acilis .acilis-sahne { position: absolute; left: 50%; top: 50%; width: 0; height: 0; }
+#acilis .acilis-kure-doku { position: absolute; inset: 0; }
+#acilis .acilis-bant { position: absolute; top: 0; height: 100%; overflow: hidden; }
+#acilis .acilis-bant-ic {
   position: absolute; left: 0; top: 0; height: 100%;
-  background-repeat: repeat-x; background-position: 0 50%;
-  will-change: transform;
+  background-repeat: repeat-x; transform-origin: 0 0; will-change: transform;
 }
-#acilis .acilis-golge {
+#acilis .acilis-isik {   /* güneş sol üstten: parlama + sağ altta gece tarafı */
   position: absolute; inset: 0; border-radius: 50%;
-  box-shadow: inset -28px -18px 40px rgba(0,0,0,.55), inset 10px 8px 24px rgba(255,255,255,.18);
+  background: radial-gradient(circle at 32% 28%, rgba(255,255,255,.28) 0%, rgba(255,255,255,0) 38%),
+              radial-gradient(circle at 30% 30%, rgba(0,0,0,0) 50%, rgba(0,0,0,.55) 88%, rgba(0,0,0,.75) 100%);
 }
-#acilis .acilis-sil, .acilis-final {
+#acilis .acilis-atmo {
+  position: absolute; z-index: 2; border-radius: 50%;
+  box-shadow: 0 0 34px 6px rgba(110,180,255,.38), 0 0 90px 20px rgba(80,150,255,.12);
+}
+#acilis .acilis-baslik {
+  position: absolute; width: 400px; z-index: 3; height: 22px; text-align: center;
+  font: italic 15px/22px Georgia, "Times New Roman", serif; color: #d9c79e; letter-spacing: .04em;
+}
+#acilis .acilis-baslik span { position: absolute; left: 0; right: 0; opacity: 0; }
+#acilis .acilis-sil, .acilis-final, #acilis .acilis-kisi {
   position: absolute; z-index: 1; opacity: 0; will-change: transform, opacity;
   /* filter: drop-shadow YOK — uçan katmanda her kare yeniden hesaplanıyor,
      ölçüldü: atlas-hazir'ı ~2 sn geciktirdi. Gölge SVG'nin içine gömülü. */
+}
+/* TARİH DUVARI karosu: harita (+ üstünde bayrak/simge) · portre · simge. Karo VİTRİN
+   boyutunda kurulur, bölmede 1/ZOOM ölçekte durur: katman büyük çizilip küçültülür,
+   vitrinde (büyükken) bulanık olmaz. Ülkesinin ÜSTÜNDEN fırlar (küre z 2'nin önünde). */
+#acilis .acilis-karo {
+  position: absolute; z-index: 4; opacity: 0; will-change: transform, opacity;
+  text-align: center;
+}
+#acilis .acilis-karo img { display: block; }
+#acilis .acilis-karo i { display: block; margin: 0 auto; background-repeat: no-repeat; }
+#acilis .acilis-karo .acilis-ust { position: absolute; margin: 0; }
+#acilis .acilis-yuz {
+  /* Emre, 17 Kas: kişiler yuvarlak değil DÖRT KÖŞE resim (fotoğraf baskısı gibi) */
+  border-radius: .2em; background-color: #2a2a2a;
+  box-shadow: 0 0 0 .2em #efe6d2, 0 .3em .7em .2em rgba(0,0,0,.55);
+}
+#acilis .acilis-karo span {
+  display: block; margin: .25em -2em 0; color: #f3ead7; white-space: nowrap;
+  font-weight: 600; font-family: Georgia, "Times New Roman", serif; line-height: 1.15;
+  text-shadow: 0 .1em .2em #000, 0 0 .4em #000;
+}
+#acilis .acilis-kivilcim {
+  position: absolute; z-index: 3; width: 28px; height: 28px; border-radius: 50%;
+  border: 2px solid #fff; box-sizing: border-box; opacity: 0;
 }
 .acilis-final { position: fixed; z-index: 9003; pointer-events: none; }
 /* app.js acilisBitir() çağıramazsa (hata) perde yine de kalkar: */
@@ -3830,6 +3876,17 @@ body.gn-oge-kipi * { cursor: crosshair !important; }
   position: absolute; top: -6px; right: -6px; width: 18px; height: 18px; padding: 0; border-radius: 9px;
   border: 1px solid #a33; background: #fff; color: #a33; font-size: 11px; line-height: 16px; cursor: pointer;
 }
+/* Resim ekle → galeri / çerçeveli ekran görüntüsü (POSTIT-RESIM-1113) */
+.gn-resim-secim { gap: 6px; flex-wrap: wrap; }
+#gn-kirp { position: fixed; inset: 0; z-index: 9700; background: rgba(20, 20, 20, .88); display: flex; flex-direction: column; touch-action: none; user-select: none; }
+.gn-kirp-ust { flex: 0 0 auto; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: center; padding: 6px 12px; color: #fff; font: 14px system-ui, sans-serif; }
+.gn-kirp-ust button { padding: 4px 12px; border-radius: 4px; border: 1px solid #888; background: #fff; color: #222; cursor: pointer; font-size: 14px; }
+.gn-kirp-ust button.gn-ana { background: #2bd10f; border-color: #1a8f08; color: #000; font-weight: 600; }
+.gn-kirp-ust button:disabled { opacity: .45; cursor: default; }
+.gn-kirp-sahne { position: relative; flex: 1 1 auto; display: flex; align-items: center; justify-content: center; overflow: hidden; cursor: crosshair; }
+.gn-kirp-sar { position: relative; line-height: 0; }
+.gn-kirp-tuval { display: block; box-shadow: 0 0 0 1px #555; }
+.gn-kirp-kutu { position: absolute; border: 2px dashed #2bd10f; box-shadow: 0 0 0 9999px rgba(0, 0, 0, .45); pointer-events: none; }
 
 
 /* ═══ TANITIM TURU (js/tanitim.js, Emre 7 Kasım 2026) ═══
@@ -3873,4 +3930,16 @@ body.gn-oge-kipi * { cursor: crosshair !important; }
   min-height: 48px; min-width: 96px; padding: 12px 28px; font-size: 18px; font-weight: 700;
   border: 2px solid var(--osmanli-kirmizi); background: #fff; color: var(--osmanli-kirmizi);
   border-radius: 8px; touch-action: manipulation;
+}
+
+/* P2 · 13 Kasım 2026 (EMRELIC; LAB/Eksen 6 gözlemi, 375 px telefon) — DOSYANIN SONU: önceki
+   kuralları ezer. ① üst çubuk taşıyordu (#dil-secici x 327-414 > 375) → satır kırılır, dil
+   seçici daralır ② lejant haritanın alt yarısını örtüyordu → yüksekliği %38'e iner (kendi
+   kaydırması + kapat düğmesi var) ③ atıf kutusu 4 satırdı → kısa ve küçük. Yalnız ≤480 px;
+   masaüstü ve tablet DEĞİŞMEZ. Görsel doğrulama: LAB telefon genişliğinde bakacak. */
+@media (max-width: 480px) {
+  #ustbar { flex-wrap: wrap; gap: 6px; padding: 4px 8px; }
+  #ustbar #dil-secici { max-width: 5.5em; margin-left: 4px; }
+  .lejant { max-height: 38%; font-size: 11px; padding: 4px 8px; }
+  .maplibregl-ctrl-attrib { max-width: calc(100% - 16px); font-size: 10px; line-height: 1.25; }
 }

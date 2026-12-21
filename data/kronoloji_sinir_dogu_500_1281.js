@@ -577,7 +577,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": []
  },
  {
-  "t": "0895-01-01",
+  "t": "0896-01-01",
   "devlet": "tang-jin-shatuo-prensligi",
   "taraflar": [
    "tang-jin-shatuo-prensligi",
@@ -596,10 +596,10 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-500-1281"
   ],
   "d": "Wang Xingyu’nun yenilgisinin ardından Tang sarayı Hedong valisi Li Keyong’un unvanını Jin Prensi’ne yükseltti; Taiyuan (Jinyang) Shatuo prensliğinin merkezi oldu. (Taiyuan sahibi tang → tang-jin-shatuo-prensligi)",
-  "kaynak": "Sima Guang, Zizhi tongjian, juan 260 (zh.wikisource.org/wiki/資治通鑑/卷260; açıldı, okundu; Qianning 2 / 895 bölümü): «乙未，進李克用爵晉王，加李罕之兼侍中。»; Xin Wudai shi, juan 4 (zh.wikisource.org/wiki/新五代史/卷04; okundu): «拜克用「忠正平難功臣」，封晉王。»",
-  "gun": "895 (Qianning 2) — ay/gün yok (乙未 günü kaynakta ay belirtilmeden)",
-  "kesinlik": "yil",
-  "ic_not": "Ay/gün kaynakta yok; yıl 895. Künye (ms1) f=0902-01-01 diyor: künye f 0895-01-01 olmalı (öneri). Li Keyong Hedong valisi olarak 883’ten beri Taiyuan’dadır; Tang resmî egemen kaldı — BEYANLI YAKLAŞIKLIK.",
+  "kaynak": "Sima Guang, Zizhi tongjian, juan 260 (zh.wikisource.org/wiki/資治通鑑/卷260; açıldı, okundu; Qianning 2 (895) 12. ay, Jülyen 0896-01-01): «乙未，進李克用爵晉王，加李罕之兼侍中。»; Xin Wudai shi, juan 4 (zh.wikisource.org/wiki/新五代史/卷04; okundu): «拜克用「忠正平難功臣」，封晉王。»",
+  "gun": "1 Ocak 896 (Jülyen; Qianning 2, 12. ay, 乙未)",
+  "kesinlik": "gun",
+  "ic_not": "D4D-2 (14 Kasım 2026): ZZTJ juan 260 乾寧二年 12. ay 乙未 (aynı ayın 甲申'i Jülyen 895-12-21; gan-zhi→JDN) = Jülyen 0896-01-01; künye f 0902-01-01 → 0896-01-01 genişletildi (devletler.js ic_not_f). Eski not: yıl 895 (Çin yılı Qianning 2). Li Keyong Hedong valisi olarak 883’ten beri Taiyuan’dadır; Tang resmî egemen kaldı — BEYANLI YAKLAŞIKLIK. D4D-3 (14 Kasım 2026) HAKEMLİ KARAR (kaynak çelişkisi): Jiu Tangshu juan 20 上 (zh.wikisource.org/wiki/舊唐書/卷20上, okundu) 乾寧二年 «十二月甲申朔，制以李克用守太師、中書令，進封晉王» → ay başı = Jülyen 0895-12-21 (gan-zhi JDN formülüyle yeniden hesaplandı: 甲申 = 0895-12-21, 乙未 = 0896-01-01; ortalama yeni ay ≈ 20 Ara 895, 甲申朔'la uyumlu; NAOJ/Sinocal sorgulanamadı). Jiu Wudai shi juan 26 (Wuhuang ji; okundu) 乾寧二年 «乙未，天子賜武皇為忠貞平難功臣，進封晉王» ve ZZTJ 乙未 verir; Xin Wudai shi juan 4 yalnız «封晉王» (ay 11 diye okunur, gün yok); Xin Tangshu juan 10 (Zhaozong ji, okundu) 895 yazısında Jin wang cümlesi YOKTUR. Sonuç: 12. ay ay-başı fermanı 甲申朔 (0895-12-21, JTS) ile 乙未 (0896-01-01, ZZTJ + JWDS, gün 12) arasında 11 gün fark; ZZTJ ve JWDS aynı gün (ikisi de Shilu'dan türer — bağımsız çift teyit sayılmaz), JTS bir tek kaynak olarak 甲申 verir, gün eşitliği teyit çıkmadığından kayıttaki 乙未 = 0896-01-01 KALIR; 11 gün farkı, unvanın ferman günü (甲申朔?) ile ilanı/işlenişi (乙未) arasındaki fark olabilir — kesin hüküm verilemedi. Cambridge HC c.3/5, Wang Gungwu okunmadı. Karar DEĞİŞMEDİ (künye f 0896-01-01).",
   "sinir_id": []
  },
  {
@@ -3484,7 +3484,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   ],
   "sinir_id": [],
   "yer_id": "Hanoi (Thăng Long)",
-  "t": "0939-01-01",
+  "t": "0938-01-01",
   "devlet": "ngo-hanedani",
   "taraflar": [
    "ngo-hanedani",
@@ -5621,7 +5621,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": []
  },
  {
-  "t": "0711-01-01",
+  "t": "0711-10-19",
   "devlet": "emevi",
   "taraflar": [
    "emevi",
@@ -9371,7 +9371,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Egemenlik devri 17 Madde imza günü (1951-05-23) olarak yazıldı; Tibet yerel hükûmeti 1959’a dek yaşadı (künye ile çakışan ömür). Dalai Lama telgrafla onay 24 Ekim 1951."
  },
  {
-  "t": "1350-01-01",
+  "t": "1351-01-01",
   "devlet": "ayutthaya",
   "taraflar": [
    "ayutthaya"
@@ -9392,7 +9392,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "G. Coedès, The Indianized States of Southeast Asia (East-West Center Press, Honolulu 1968; archive.org george-coedes-the-indianized-states-of-southeast-asia-east-west-center-press-1968; açıldı, okundu): «Ayutthaya … founded in 1350, and Bangkok, founded in 1782. We will see later that Ayutthaya was founded following the abandonment of a town situated in the region of Suphan»; W. A. R. Wood, A History of Siam (1924; archive.org in.ernet.dli.2015.505353; açıldı, okundu; OCR gürültüsü alıntıda düzeltildi), Ayutthaya’nın düşüşü: «on Tuesday, April 7th, 1767, a tremendous effort was made by the besiegers … the Burmese fought their way in, and the city fell into their hands» | BEYANLI YAKLAŞIKLIK: Nakhon Pathom için 1350–1767 yer-özgü tanık yok; Coedès’deki gelenek Phra Pathom’u U Thong/Ayutthaya kurucusunun akrabalık çevresine bağlar; Ayutthaya çekirdek bölgesi sayıldı.",
   "kesinlik": "yil",
   "sinir_id": [],
-  "ic_not": "Kaynak Ayutthaya’nın kuruluşunu 1350 verir (Coedès; Wood); atlas künyesi ayutthaya f=1351: künye düzeltme önerisi 1350."
+  "ic_not": "KASA HAKEMLİ KARARI (UMIT-1115 ikinci tur): gün TEK KAYNAK: Baker-Pasuk, A History of Ayutthaya (CUP 2017) «equivalent to March 4, 1351» (Luang Prasoet kroniği, hesaplanan hafta günü Cuma ✓) — ikinci bağımsız akademik kaynak bulunamadı: Vickery JSS 67 (1979) tam metni okundu, yalnız «cula 712, traditional date» / «1351» yılını verir, gün yok ve aynı kronik geleneğine dayanır (Baker-Pasuk'tan bağımsız gün teyidi sayılmaz); Charnvit JSS 80 (1992) yalnız 1351; Wyatt/Coedès-Fr/Cushman okunmadı. Bu yüzden künye f yıl hassasiyetinde 1351-01-01. YIL 1351 üç kaynakta (Baker-Pasuk, Vickery, Charnvit) TDV/Coedès/Wood 1350'ye karşı. Gün adayı 4 Mart 1351 yalnız Ayutthaya'nın kendi yerleşim penceresinde (1351-03-04) ve Lopburi geçişinde kalır. | ÖNCEKİ TUR (geçersiz kılındı): HAKEMLİ KARAR (UMIT-1115 Çinhindi denetimi): Ayutthaya kuruluşu 1350 → 1351-03-04 (Jülyen; 1582 öncesi kaynak günü). Çelişen kaynaklar: TDV «Tayland» (1350, yalnız yıl), G. Coedès, The Indianized States of Southeast Asia (1968) (1350), W. A. R. Wood, A History of Siam (1924) (1350). Teyit edenler (üç bağımsız akademik kaynak, açıldı, okundu): (1) Chris Baker & Pasuk Phongpaichit, A History of Ayutthaya (Cambridge University Press, 2017), böl. 2 «Ayutthaya Rising»: «The date of establishing the city in the chronicle is equivalent to March 4, 1351» ve «The Thai chronicles report that Ayutthaya was founded … in 1351»; (2) Michael Vickery, review article, Journal of the Siam Society 67/2 (1979): «Ayudhya … suddenly founded in 1351» ve «cula 712, traditional date of the founding of Ayudhya» (712 = 1351); (3) Charnvit Kasetsiri, «Ayudhya: Capital-Port of Siam and its Chinese Connection», Journal of the Siam Society 80/1 (1992): «Ayudhya, founded in 1351»; «King Uthong ruled … (1351-1369)». Gün: Luang Prasoet kroniği «712 … Friday, the sixth waning day of the fifth month» = Jülyen 4 Mart 1351; hesaplanan hafta günü Cuma ✓ (kronik metniyle tutarlı). Gün tek kaynakta açık yazıyor (Baker-Pasuk); yıl üç kaynakta. Gerekçe: TDV günü yalnız yıl veriyor, üç bağımsız akademik kaynak 1351'de birleşiyor ve atlasın kendi Ayutthaya yerleşim penceresi zaten 1351-03-04 idi; önceki künye genişletmesi (f 1350) yalnız Nakhon Pathom penceresine uymak içindi. (Nakhon Pathom penceresi Ayutthaya çekirdek bölgesi sayıldı, BEYANLI YAKLAŞIKLIK.) ESKİ NOT (geçersiz): Kaynak Ayutthaya’nın kuruluşunu 1350 verir (Coedès; Wood); künye düzeltme önerisi 1350.",
  },
  {
   "t": "1350-01-01",
