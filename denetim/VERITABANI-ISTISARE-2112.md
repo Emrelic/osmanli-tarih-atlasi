@@ -4,7 +4,7 @@ Yazan: Claude (Sonnet 5.5), worktree `affectionate-wescoff-e64667`. Kod/veri de�
 Etiket: **ÖLÇÜLDÜ** (bu oturumda, yöntemi yazılı) · **TAHMİN** (ölçülmedi).
 **Antigravity görüşü alındı** (Gemini Neon High modeli; Emre yapıştırdı) — §8. Not: "Neon" Postgres hizmeti DEĞİL, Antigravity içindeki Gemini modelidir; tabloda Neon-Postgres satırı yalnız ayrı bir seçenek olarak durur. İkinci bir yapay zekâ yok, tahta/bekçi kurulmadı.
 
-> **Güncel öneri §10'dadır; gerekçe ve hedef mimari §9'da (Opus).** §2'deki "yavaşlık ayrıştırmadan" yorumu, §6 ve §8'deki öneriler §9 ile düzeltildi; tarihçe olarak duruyor.
+> **KARAR §11'dedir (Claude + Antigravity ortak önerisi).** Gerekçe ve hedef mimari §9-§10; önceki bölümler tarihçedir. §2'deki "yavaşlık ayrıştırmadan" yorumu, §6 ve §8'deki öneriler §9 ile düzeltildi; tarihçe olarak duruyor.
 
 ## 1. Ölçümler (girdideki sayıların yeniden doğrulaması)
 
@@ -184,6 +184,51 @@ Antigravity'nin tam cevabı: `denetim/ANTIGRAVITY-CEVAP-2-2112.md`. Doğruladık
 4. **`olay_id` ve türev SQLite:** iki taraf da katılıyor, geometriden bağımsız ilerleyebilir.
 
 Telefon ölçümü hâlâ yok; Antigravity de yapamadı.
+
+## 11. KARAR: Claude (Opus 5.5) ve Antigravity (Gemini) ortak önerisi
+
+21 Aralık 2026, 23:33. Konuşma yeni tahta üzerinden yürüdü; iki tur sonunda Antigravity "KABUL" yazdı (M-0010). Tam kayıt: `denetim/ISTISARE-TAHTA-2112.md`. **Bu bir öneridir, karar Emre'nindir.**
+
+### Özet
+Veritabanına geçilmez. Kaynak git'te metin olarak kalır. Sorun verinin kendisi değil, aynı sınır çizgisinin 10-84 kez yazılması, üretilmiş dosyaların git'e girmesi ve yayının kaynak depoyla aynı olması. Çözüm sırayla yapılır, her adım ölçülür, tutmayan adımda durulur.
+
+### Yapılacaklar, sırayla
+1. **Telefon ölçümü.** 4 kat işlemci kısması + 4G ile soğuk ve sıcak açılış, JS belleği. Önce bir araçla denenir; olmazsa Emre DevTools'ta yapar (birkaç dakika).
+2. **Aşama 0: yayını ayır.** `yayin_paketle.py` tam havuzları dışlar (paket ~589 MiB). Yeni public yayın deposu önce `github.io` adresinde denenir, sonra `kronoatlas.com` taşınır (alan adı doğrulaması ile). `?parca=0` geri dönüşü bilerek kapatılır. Yayın deposunun şişmemesi için kural baştan konur. 1 oturum, motor koşusu yok.
+3. **Aşama 1: çizgi havuzu denemesi.** Motorun bugünkü çıktısı üzerinde, betikle: sınır çizgileri bir kez saklanır, başvurular devlet × zaman sırasıyla gruplanıp sıkıştırılır, `.bin` dosya + tarayıcının yerleşik açıcısı kullanılır (base64 yok). Dolgunun gerçek hassasiyeti ayrıca ölçülür. 1 oturum, motor koşusu yok, site değişmez.
+4. **Aşama 2: yalnız koşul tutarsa.** `kodla.py` yeni biçimi üretir. `geo_coz.js`/`app.js` çizgileri düz sayı dizisinde tutar ve yalnız ekrandaki günü çözer. Dolgu zaman dilimlerine bölünür, açılıştaki senkron script'ler budanır. 7-8 saatlik koşu gerekmez (çıktı üzerinde çalışır); en büyük risk `app.js` katmanlarında görüntü bozulması.
+5. **Geometriden bağımsız, paralel:** her toprak değişimine `olay_id` (dönemlerin `f/t` çiftleri kalır), katmanlı sahiplik (d/v/s) ve açık sahipsiz hâli için şema kuralı; git'e girmeyen türev SQLite ile denetim.
+
+### Aşama 2'ye geçiş koşulu (üçü birden)
+- Dolgu ve dış sınırlar dahil geometri **telde ≤ 21 MB** (bugün gzip ile 106,5 MB; en az 5 kat).
+- Seçilen günlerde harita bugünküyle **aynı görünür**.
+- Telefonda **JS belleği düşer**.
+
+Tutmazsa Aşama 2 yapılmaz. Aşama 0, script budaması, dolgu dilimleme, `olay_id` ve SQLite yine yapılır. Yayın 800 MiB'ı zorlarsa R2 açılır.
+
+### Yapılmayacaklar
+Kaynağı SQLite/Postgres/Neon'a taşımak · kaynak biçimini JS'ten JSON'a çevirmek · git geçmişini yeniden yazmak · "petek boyama" geçişi · Aşama 1 sonucu görülmeden R2/PMTiles.
+
+### Tartışmada değişenler
+| Konu | İlk görüş | Sonuç | Kim değiştirdi |
+|---|---|---|---|
+| Yavaşlığın kaynağı | JS ayrıştırma (Sonnet, Antigravity) | Masaüstünde indirme; telefonda bellek riski | Opus ölçümü |
+| Geometri çözümü | Petek bir kez, tarayıcı boyar (Opus) | Bitmiş gövdelerin çizgileri bir kez | Antigravity (dolgu itirazı) |
+| Başvuru küçültme | Dönem farkı (Opus) | Devlet × zaman gruplama + sıkıştırma | Antigravity ölçümü |
+| Dönem aralıkları | Değişimlerden hesapla (Opus) | `f/t` kalır | Antigravity |
+| Faturalama kilidi | Yeni depoyu durdurur (Antigravity) | Pages bugün çalışıyor; yine de önce `github.io` | Opus ölçümü |
+| 5 kat ölçütü | İkili dosyaya göre (Antigravity) | Telde inen boyuta göre | Opus |
+| Motor koşusu | Aşama 2 tam koşu ister (Opus) | Gerekmez, çıktı üzerinde çalışır | Antigravity |
+
+### Emre'den beklenen kararlar
+1. Yeni public yayın deposu açılması ve `kronoatlas.com`un oraya taşınması (dışa dönük; önce `github.io` denemesi).
+2. Telefon ölçümünü bir araç yapamazsa DevTools ile birkaç dakikalık ölçüm.
+3. Aşama 0'ın başlatılması (hangi makine/oturum).
+
+### Açık kalanlar
+- Telefon ölçümü hiç yapılmadı.
+- Bloklu başvuru sıkıştırması (20-25 MB) tahmin; 5 kat sınırda.
+- Antigravity'nin dolgu ölçümünde hassasiyet hatası olabilir (kendi beyanı).
 
 ## EK — Antigravity İSTİŞARE PAKETİ (Antigravity'ye olduğu gibi yapıştırılır)
 
