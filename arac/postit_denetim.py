@@ -87,6 +87,7 @@ def olc():
         emre_son = emre[-1]["created_at"] if emre else (i["created_at"] if son_c < 0 else "")
         satir = {"no": no, "baslik": i["title"], "son": son, "durum": NOT.coz(i)[1],
                  "sahip": ",".join(sahipler) or "-", "emre_son": emre_son,
+                 "grup": ",".join(g[len(NOT.GRUP):] for g in NOT.grup_etiketleri(i)) or None,
                  "oturum": None, "oturum_baslik": None, "oturum_son": None, "arsivli": None,
                  "beklenen": ""}
         o = next((kayit[s] for s in sahipler if s in kayit), None)
@@ -140,9 +141,17 @@ def main():
                 ek = " · oturum:%s bu makinede yok" % s["sahip"]
             if s["kova"] in ("UYUYAN", "CALISIYOR") and s["emre_son"]:
                 ek += " · Emre'nin cevabı %s" % s["emre_son"]
+            if s.get("grup"):
+                ek += " · grup:%s" % s["grup"]
             print("#%-4d %s%s" % (s["no"], s["baslik"][:70], ek))
             if s["beklenen"]:
                 print("       senden beklenen: %s" % s["beklenen"][:160])
+    gr = {}
+    for s in cik:
+        if s.get("grup"):
+            gr.setdefault((s["grup"], s["sahip"]), []).append(s["no"])
+    for (g, o), l in sorted(gr.items()):
+        print("GRUP %s (oturum:%s): %s" % (g, o, ", ".join("#%d" % n for n in sorted(l))))
     print("— %d açık not" % len(cik))
     return 0
 

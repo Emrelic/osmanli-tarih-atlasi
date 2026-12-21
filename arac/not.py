@@ -22,6 +22,9 @@ POST-İT KUYRUĞU (Emre 16 Ekim 2026 — `/postit` skill'i, 1 not = 1 oturum):
     py arac/not.py son-doldur                        eski notlara `son:` etiketini bir kez yaz
     py arac/not.py bekle 123                         ARKA PLANDA: Emre cevap yazana kadar bekle
                                                      (0 cevap · 10 arşiv · 11 artık bu oturumda değil)
+    py arac/not.py al 12 --grup <ad>                 GRUP (Emre 21 Aralık 2026): aynı işle ilgili notlar tek
+                                                     oturumda; `oturum:<id>` + `grup:<ad>`. Grup dışı 1 not kuralı sürer.
+    py arac/not.py bekle --grup                      oturumun bütün notlarından birine cevap gelene kadar bekle
 
 Etiketler: `son:claude` | `son:emre` = son sözü kim söyledi (site listede gösterir) ·
 `oturum:<id>` = notun sahibi oturum (id = CLAUDE_CODE_SESSION_ID'nin ilk 6 hanesi,
@@ -64,6 +67,7 @@ ONEK = "🤖 **Claude** — "
 SON = "son:"
 YENI = "yeni:claude"   # Emre'nin okumadığı Claude mesajı (js/gelistirici.js aynı ad)
 OTURUM = "oturum:"
+GRUP = "grup:"      # aynı işle ilgili notlar tek yürütücüde: `oturum:<id>` + `grup:<ad>` (POSTIT-YONETIMI.md)
 SURE_SAAT = 7 * 24
 MODEL_OPUS = "model:opus"   # motor/geometri notu: Sonnet oturumu almaz, sitede 🧠 Opus rozeti
 BOS_YOK = 3          # `al`: alınacak not yok (hata değil)
@@ -143,6 +147,21 @@ def son_yazan(issue):
 
 def sahip_etiketleri(issue):
     return [ad for ad in etiketler(issue) if ad.startswith(OTURUM)]
+
+
+def grup_etiketleri(issue):
+    return [ad for ad in etiketler(issue) if ad.startswith(GRUP)]
+
+
+def grup_adi(ad):
+    """Etiket güvenli ad: küçük harf, rakam, tire; en çok 40 karakter."""
+    t = (ad or "").strip().lower()
+    for k, v in (("ı", "i"), ("ş", "s"), ("ğ", "g"), ("ü", "u"), ("ö", "o"), ("ç", "c")):
+        t = t.replace(k, v)
+    t = re.sub(r"[^a-z0-9]+", "-", t).strip("-")[:40]
+    if not t:
+        raise ValueError("--grup adı boş/geçersiz")
+    return t
 
 
 def ben():
@@ -227,6 +246,8 @@ def almaya_calis(issue, kim):
     for s in sahip_etiketleri(issue):
         if s != ben_et:
             etiket_sil(no, s)               # alinabilir_mi bayat dedi
+            for g in grup_etiketleri(issue):  # düşen sahibin grubu da düşer
+                etiket_sil(no, g)
     gh("/issues/%d/labels" % no, "POST", {"labels": [ben_et]}, yazma=True)
     simdi = set(sahip_etiketleri(gh("/issues/%d" % no)))
     ol = etiket_olaylari(no)
@@ -301,11 +322,13 @@ def k_liste(a):
         if a.durum and d != a.durum:
             continue
         sahip = ",".join(s[len(OTURUM):] for s in sahip_etiketleri(i)) or "-"
+        g = ",".join(x[len(GRUP):] for x in grup_etiketleri(i))
         satir.append((v.get("gun") if v else "?", i["number"], d, i["state"],
-                      i.get("comments", 0), son_yazan(i) or "?", sahip, hedef_yazi(v), i["title"]))
+                      i.get("comments", 0), son_yazan(i) or "?", sahip + (" grup:" + g if g else ""),
+                      hedef_yazi(v), i["title"]))
     satir.sort()
     for gun, no, d, st, yc, son, sahip, hd, bas in satir:
-        print("#%-4d %-10s %-14s %s yorum:%d son:%-6s oturum:%-6s  %s  ·  %s" %
+        print("#%-4d %-10s %-14s %s yorum:%d son:%-6s oturum:%s  %s  ·  %s" %
               (no, gun, d, "" if st == "open" else "[ARŞİV]", yc, son, sahip, hd, bas))
     print("— %d not" % len(satir))
 
@@ -389,12 +412,20 @@ def ad_hatirlat(no, devam=False):
 
 def k_al(a):
     kim = kim_coz(a)
+    grup = GRUP + grup_adi(a.grup) if a.grup else None
+    if a.grup and not a.no:
+        raise ValueError("--grup yalnız `al <no> --grup <ad>` ile kullanılır")
     if a.no:
-        # 1 oturum = 1 not: bu oturumun başka bir notu varsa yenisini alma.
-        diger = [i["number"] for i in notlar()
-                 if OTURUM + kim in sahip_etiketleri(i) and i["number"] != a.no]
-        if diger:
-            print("Bu oturumun zaten notu var: #%d — ikinci not alınmaz (yeni oturum aç)." % diger[0])
+        # Grup dışı: 1 oturum = 1 not. Grup (--grup): yalnız AYNI gruptaki notlar birlikte alınır.
+        digerleri = [i for i in notlar()
+                     if OTURUM + kim in sahip_etiketleri(i) and i["number"] != a.no]
+        if digerleri and not (grup and all(grup in etiketler(i) for i in digerleri)):
+            d0 = digerleri[0]["number"]
+            if grup:
+                print("Bu oturumun #%d notu başka grupta/grupsuz — farklı grup alınmaz (yeni oturum aç)." % d0)
+            else:
+                print("Bu oturumun zaten notu var: #%d — ikinci not alınmaz (yeni oturum aç; "
+                      "aynı işse: al %d --grup <ad>)." % (d0, a.no))
             return BOS_YOK
         adaylar = [gh("/issues/%d" % a.no)]
     else:
@@ -403,6 +434,9 @@ def k_al(a):
         benim = [i for i in adaylar if OTURUM + kim in sahip_etiketleri(i)]
         if benim:
             i = min(benim, key=lambda x: x["number"])
+            if len(benim) > 1:
+                print("GRUP NOTLARI (oturum:%s): %s" % (kim, ", ".join(
+                    "#%d" % x["number"] for x in sorted(benim, key=lambda x: x["number"]))))
             print("#%d bu oturumun notu (oturum:%s) — devam\n" % (i["number"], kim))
             r = k_oku(argparse.Namespace(no=i["number"]))
             ad_hatirlat(i["number"], devam=True)
@@ -413,6 +447,8 @@ def k_al(a):
                                                  son_yazan(i) != "emre", i["number"]))
     for i in adaylar:
         if OTURUM + kim in sahip_etiketleri(i):
+            if grup and grup not in etiketler(i):
+                gh("/issues/%d/labels" % i["number"], "POST", {"labels": [grup]}, yazma=True)
             print("#%d zaten bu oturumda (oturum:%s) — devam\n" % (i["number"], kim))
             r = k_oku(argparse.Namespace(no=i["number"]))
             ad_hatirlat(i["number"], devam=True)
@@ -424,7 +460,10 @@ def k_al(a):
                 return BOS_YOK
             continue
         if almaya_calis(i, kim):
-            print("ALINDI #%d · oturum:%s%s\n" % (i["number"], kim, (" · " + neden) if neden else ""))
+            if grup:
+                gh("/issues/%d/labels" % i["number"], "POST", {"labels": [grup]}, yazma=True)
+            print("ALINDI #%d · oturum:%s%s%s\n" % (i["number"], kim, (" · " + grup) if grup else "",
+                                                  (" · " + neden) if neden else ""))
             r = k_oku(argparse.Namespace(no=i["number"]))
             ad_hatirlat(i["number"])
             return r
@@ -435,6 +474,8 @@ def k_al(a):
 
 def k_birak(a):
     etiket_sil(a.no, OTURUM + kim_coz(a))
+    for g in grup_etiketleri(gh("/issues/%d" % a.no)):
+        etiket_sil(a.no, g)
     print("#%d bırakıldı" % a.no)
 
 
@@ -469,6 +510,10 @@ def k_bekle(a):
     bu oturumda değil (Emre sahipsiz bıraktı / devralındı)."""
     import time
     kim = kim_coz(a)
+    if a.grup:
+        return k_bekle_grup(a, kim)
+    if a.no is None:
+        raise ValueError("bekle <no> ya da bekle --grup")
     sayi = None
     while True:
         try:
@@ -493,6 +538,45 @@ def k_bekle(a):
         time.sleep(a.aralik)
 
 
+def grup_notlari(kim):
+    """Bu oturumun sahip olduğu AÇIK notlar (grup ya da tek) — {no: issue}."""
+    return {i["number"]: i for i in notlar() if OTURUM + kim in sahip_etiketleri(i)}
+
+
+def k_bekle_grup(a, kim):
+    """GRUP BEKLEMESİ: oturumun bütün notlarını izler; HERHANGİ birine Emre cevap yazınca biter.
+    Çıkış: 0 cevap geldi (hangi not basılır) · 10 grubun bütün notları arşivde ·
+    11 oturumun hiç notu kalmadı (sahipsiz bırakıldı/devralındı). Gruptaki notlar tek tek
+    cevaplandıkça `sayilar` sayaçları her notun yorum sayısını ayrı izler."""
+    import time
+    sayilar, gordu = {}, False
+    while True:
+        try:
+            benim = grup_notlari(kim)
+            if benim:
+                gordu = True
+            elif gordu:
+                print("SAHİPSİZ/ARŞİV — oturum:%s'in artık açık notu yok." % kim)
+                return 10
+            else:
+                print("SAHİPSİZ — oturum:%s'in hiç notu yok." % kim)
+                return 11
+            for no, i in sorted(benim.items()):
+                if i.get("comments") != sayilar.get(no):
+                    ilk = no not in sayilar
+                    sayilar[no] = i.get("comments")
+                    yeni = emre_cevaplari(no)
+                    if yeni:
+                        print("CEVAP GELDİ — #%d (%d yorum)\n" % (no, len(yeni)))
+                        for c in yeni:
+                            print("--- %s · %s\n%s\n" % (c["user"]["login"], c["created_at"], c["body"]))
+                        return 0
+        except (Olculemedi, RuntimeError) as e:
+            print("geçici hata, sürüyor: %s" % e, file=sys.stderr)
+        sys.stdout.flush()
+        time.sleep(a.aralik)
+
+
 def sahipsiz_adaylar(atla=()):
     """Dağıtıcının (yazma makinesi) alacağı notlar: AÇIK · `oturum:` etiketi YOK ·
     `not:karar-bekliyor` YOK · sırası Emre'de değil (`son:claude` YOK: Claude son yazdıysa
@@ -508,6 +592,17 @@ def sahipsiz_adaylar(atla=()):
             continue
         cik.append(i)
     return sorted(cik, key=lambda i: (son_yazan(i) != "emre", i["number"]))
+
+
+def acik_gruplar():
+    """{grup adı: (oturum id, [not no'ları])} — dağıtıcı paslama için hangi gruplar açık görsün."""
+    cik = {}
+    for i in notlar():
+        ses = sahip_etiketleri(i)
+        for g in grup_etiketleri(i):
+            o, l = cik.setdefault(g[len(GRUP):], (ses[0][len(OTURUM):] if ses else "?", []))
+            l.append(i["number"])
+    return cik
 
 
 def k_sahipsiz_bekle(a):
@@ -535,6 +630,10 @@ def k_sahipsiz_bekle(a):
                       son_yazan(i) or "?", (i.get("title") or "").strip()[:80]))
                 if len(ad) > 1:
                     print("SIRADA: " + ", ".join("#%d" % x["number"] for x in ad[1:8]))
+                g = acik_gruplar()
+                if g:
+                    print("GRUPLAR: " + " · ".join("%s=%s (oturum:%s)" % (k, ",".join("#%d" % n for n in v[1]), v[0])
+                                                   for k, v in sorted(g.items())))
                 return 0
             if a.bir_kez:
                 print("Sahipsiz (alınabilir) not yok.")
@@ -589,13 +688,15 @@ def main():
     s.add_argument("--kim"); s.set_defaults(f=k_yanit)
     s = alt.add_parser("al"); s.add_argument("no", type=int, nargs="?"); s.add_argument("--kim")
     s.add_argument("--zorla", action="store_true"); s.add_argument("--model", choices=["opus", "sonnet", "haiku"])
+    s.add_argument("--grup", help="aynı işle ilgili notları bu oturumda topla (grup:<ad> etiketi)")
     s.set_defaults(f=k_al)
     s = alt.add_parser("opus"); s.add_argument("no", type=int); s.add_argument("--kim"); s.add_argument("--dosya")
     s.set_defaults(f=k_opus)
     s = alt.add_parser("birak"); s.add_argument("no", type=int); s.add_argument("--kim")
     s.set_defaults(f=k_birak)
     s = alt.add_parser("son-doldur"); s.set_defaults(f=k_son_doldur)
-    s = alt.add_parser("bekle"); s.add_argument("no", type=int); s.add_argument("--kim")
+    s = alt.add_parser("bekle"); s.add_argument("no", type=int, nargs="?"); s.add_argument("--kim")
+    s.add_argument("--grup", action="store_true", help="oturumun bütün notlarını bekle")
     s.add_argument("--aralik", type=int, default=60); s.set_defaults(f=k_bekle)
     s = alt.add_parser("sahipsiz-bekle"); s.add_argument("--aralik", type=int, default=240)
     s.add_argument("--atla", help="virgüllü not numaraları: bu turda zaten işleme alınmışlar")

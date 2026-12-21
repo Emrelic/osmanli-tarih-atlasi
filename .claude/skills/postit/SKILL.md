@@ -1,13 +1,15 @@
 ---
 name: postit
-description: Haritadaki post-it notlarından (GitHub Issues, etiket harita-notu) sahipsiz BİR notu bu oturuma alır; not arşive gidene kadar bu oturumun uhdesinde kalır. Önceki Claude yorumlarını okuyup devralır, araştırır, düzeltir, raporu ya da soruyu post-it'in altına yazar ve Emre'nin cevabını arka planda bekler (cevap gelince kendiliğinden devam eder). Emre "/postit", "/postit 12" ya da aynı oturumda "devam" yazınca çalışır. 1 not = 1 oturum; iş bitince oturum kendini emekli eder (arşivler).
+description: Haritadaki post-it notlarından (GitHub Issues, etiket harita-notu) sahipsiz BİR notu ya da aynı işle ilgili bir GRUP notu (al N --grup ad) bu oturuma alır; notlar arşive gidene kadar bu oturumun uhdesinde kalır. Önceki Claude yorumlarını okuyup devralır, araştırır, düzeltir, raporu ya da soruyu post-it'in altına yazar ve Emre'nin cevabını arka planda bekler (cevap gelince kendiliğinden devam eder). Emre "/postit", "/postit 12" ya da aynı oturumda "devam" yazınca çalışır. 1 grup = 1 oturum (grupsuz: 1 not = 1 oturum); iş bitince oturum kendini emekli eder (arşivler).
 ---
 
-# /postit — bir post-it, bir oturum
+# /postit — bir grup, bir oturum
 
-Bu oturum **tek bir notun sahibidir** ve not arşive gidene kadar sahibi kalır. Cevap yazmak notu
-bırakmaz. Koordinatör yoktur, koordinasyonu etiketler yapar: `oturum:<id>` notun sahibini,
-`son:claude|emre` sıranın kimde olduğunu gösterir.
+Bu oturum **tek bir notun ya da aynı işle ilgili bir grup notun sahibidir** (Emre, 21 Aralık 2026;
+tasarım: `koordinasyon/POSTIT-YONETIMI.md`) ve notlar arşive gidene kadar sahibi kalır. Cevap yazmak
+notu bırakmaz. Koordinatör yoktur, koordinasyonu etiketler yapar: `oturum:<id>` notun sahibini,
+`grup:<ad>` notun grubunu, `son:claude|emre` sıranın kimde olduğunu gösterir. Grup oturumunda her
+not ayrı ayrı cevaplanır, ayrı `durum` alır.
 
 ## 0 · Yazma-makinesi kipi (HAVVA / EMRELİC / UMIT — 13 Kasım 2026; 2 Aralık 2026'da post-it sahibi HAVVA)
 
@@ -26,29 +28,36 @@ YERİNE şunlar uygulanır:
 - Veri değiştiyse raporda "denetle/paketle KASA kapısında ölçülecek" yaz; haritaya yansıması yine
   MAC koşusunu (yedekte HAVVA) bekler.
 
-### Dağıtıcı (yazma makinesinde TEK, uzun ömürlü oturum) — yeni post-it'e yeni oturum açar
-Bu bir `/postit` oturumu DEĞİLDİR; notu kendisi çözmez, yalnız oturum açar. Döngü:
+### Dağıtıcı (bilgisayar başına TEK, uzun ömürlü oturum) — gruplar, paslama, emeklilik
+Bu bir `/postit` oturumu DEĞİLDİR; notu kendisi çözmez, yalnız yönetir. Tam tasarım:
+`koordinasyon/POSTIT-YONETIMI.md`. Döngü:
 1. `py arac/not.py sahipsiz-bekle --atla "<işlenen numaralar>"` — **Bash `run_in_background: true`**
-   (3-5 dk aralıkla yalnız GitHub'a bakar; model çalışmaz). Çıkış 0 ve `SAHIPSIZ #N model=…` satırı
-   → uygulama dağıtıcıyı uyandırır.
-2. **Eşzamanlılık: en çok 1 post-it oturumu.** `mcp__ccd_session_mgmt__list_sessions`
-   `{"linked": true}` ile dağıtıcının başlattığı oturumlardan **çalışan (`isRunning`)** ya da
-   notunu hâlâ işleyen (başlığı `#<no>` ile başlayan, arşivlenmemiş) var mı bak. Varsa yenisini
-   açma ve o numarayı `--atla`ya EKLEME (sıra ona geri gelecek): 1. adımı
-   `--gecikme 10` ile (10 dk sustuktan sonra bak) yeniden başlat — aksi hâlde sahipsiz not
-   hemen yine bulunur ve dağıtıcı boşuna uyanır. (Çalışan oturumun notu `oturum:` etiketiyle
-   sahipli olduğundan listeye girmez; liste yalnız sıradaki sahipsizleri gösterir.)
-3. Yoksa `mcp__ccd_session__start_session` (yüklü değilse `ToolSearch`
-   `select:mcp__ccd_session__start_session`): `initiation: "user_asked"` (Emre post-it
-   oturumlarını açtırmayı kalıcı olarak istedi; dağıtıcı 2 Aralık 2026'dan beri HAVVA'dadır) · `context: "fresh"` ·
-   `model:` not `model=opus` ise güncel Opus kimliği, değilse `claude-sonnet-5-5` ·
-   `title: "#<no> post-it"` · `prompt:` `Skill aracıyla postit skill'ini args "<no>" ile çağır.
-   Bu bir yazma makinesi oturumu: skill'in 0. adımındaki yazma-makinesi kipini uygula.`
-   Not numarasını `--atla` listesine ekle, 1. adıma dön.
-4. `start_session` **reddedilirse** (uzaktan kumandalı/Remote Control oturumunda olabilir —
-   UMIT'te oldu): dağıtıcıyı masaüstü uygulaması oturumundan çalıştır; olmuyorsa KASA'ya yaz.
-5. Pilot ölçüm (ilk gerçek sahipsiz notta): oturum açılmadan önce ve işin ortasında CPU / RAM /
-   disk boşluğunu ölç, KASA'ya yaz.
+   (3-5 dk aralıkla yalnız GitHub'a bakar; model çalışmaz). Çıkış 0 ve `SAHIPSIZ #N model=…`
+   (+ `GRUPLAR: <ad>=#a,#b (oturum:<id>)` satırı: açık gruplar) → uygulama dağıtıcıyı uyandırır.
+2. **Gruplama (betik):** `py arac/postit_grupla.py` açık/sahipsiz notları gün + merkez koordinat +
+   sınır kutusu + alan sahipleri + anahtar kelimeye göre kümeler ve öneri basar (≤~500 km, aynı sorun
+   sınıfı). Öneriyi kısa model kararıyla onayla/böl.
+3. **Paslama:** önce AÇIK ve yaşayan yürütücülerin gruplarına bak (`GRUPLAR:` satırı +
+   `list_sessions {"linked": true}`). Yeni not bir grubun meselesiyse (aynı bölge+sorun ya da kök neden)
+   o oturuma `SendMessage` ile pasla: `py arac/not.py al <no> --grup <ad>` komutunu o oturum koşturur.
+   Aynı olay için yeni oturum AÇMA. `--zorla` yalnız Emre dediyse.
+4. **Yeni oturum:** hiçbir gruba uymuyorsa `mcp__ccd_session__start_session` (yüklü değilse `ToolSearch`
+   `select:mcp__ccd_session__start_session`): `initiation: "user_asked"` · `context: "fresh"` ·
+   `model:` motor notu (`model=opus`) ise Opus, değilse `claude-sonnet-5-5` ·
+   `title: "#<no>[+N] <grup> post-it"` · `prompt:` notlar + ortak kök neden varsayımı + `Skill aracıyla
+   postit skill'ini args "<no> --grup <ad>" ile çağır. Bu bir yazma makinesi oturumu: skill'in
+   0. adımındaki yazma-makinesi kipini uygula.` Numaraları `--atla` listesine ekle.
+5. **Emeklilik:** yürütücü iş bitirip rapor verince (grubun bütün notları cevaplandı/çözüldü) o oturum
+   arşivlenir; Emre'nin cevabını bekleyen not için oturum açık kalmaz — cevap gelince `bekle` uyandırır
+   ya da yeni oturum alır.
+6. **Kaynak ve token sınırı:** eşzamanlı yürütücü ≤2 (MAC dahil toplam); mesai (Pzt-Cmt 09-19) HAVVA'da
+   en çok 1, UMIT'te hiç (yalnız ≤%25 CPU ve boş RAM ≥4 GB ise 1 hafif); mesai sonrası/Pazar HAVVA 2,
+   UMIT 1; eczane programı açıksa öncelik ona. Başlamadan `uyandir.py durum` + RAM/CPU ölç. Ağır iş
+   (coz-c, denetle, koşu) HAVVA/UMIT'e verilmez. Haftalık token tavanı: başlamadan kullanım ölç; aşılacaksa
+   başlatma, kalanı `BORC-DEFTERI.md`ye yaz. `list_sessions` yalnız gerekince.
+7. `start_session` **reddedilirse** (uzaktan kumandalı oturumda olabilir): dağıtıcıyı masaüstü uygulaması
+   oturumundan çalıştır; olmuyorsa KASA'ya yaz. Her dönüşte tek satır durum: kaç grup, kaç yürütücü,
+   kaç sahipsiz not.
 
 ## 1 · Notu al (ya da kendi notuna dön)
 
@@ -57,9 +66,14 @@ Kendi modelini bil (sistem isteminde yazar) ve `--model`e ver: `opus` ya da `son
 py arac/not.py al --model sonnet            # bu oturumun notu varsa onu, yoksa sıradaki sahipsiz not
 py arac/not.py al 12 --model sonnet         # Emre numara verdiyse
 py arac/not.py al 12 --zorla --model opus   # Emre "/postit 12 zorla" dediyse: başka oturumdan devral
+py arac/not.py al 12 --grup drina-1912      # GRUP: aynı işle ilgili notlar bu oturumda toplanır (her biri için bir kez)
 ```
-- Bu oturumun zaten bir notu varsa `al` YENİ NOT ALMAZ, kendi notunu basar ("— devam"). Emre
-  aynı oturumda "devam" ya da yeniden `/postit` yazdıysa yaptığın budur: notu oku, son yoruma bak.
+- Bu oturumun zaten bir notu varsa `al` (N'siz) YENİ NOT ALMAZ, kendi notunu basar ("— devam"; grupta
+  `GRUP NOTLARI:` satırı bütün notları sayar, en küçük numaralıyı basar, ötekileri `oku N` ile oku).
+  Emre aynı oturumda "devam" ya da yeniden `/postit` yazdıysa yaptığın budur: notu oku, son yoruma bak.
+- **Grup kuralı:** grupsuz oturumda ikinci not alınmaz (`al` reddeder). `--grup <ad>` ile alınan notlar
+  `grup:<ad>` etiketi taşır ve YALNIZ aynı gruptaki notlar bir oturumda birleşir; başka grup/grupsuz
+  reddedilir. Dağıtıcı pasladığı notu bu komutla sana verir (args `"<no> --grup <ad>"`).
 - `--zorla` YALNIZ Emre "zorla" yazdıysa ve yalnız numaralı notta kullanılır. Tek istisna:
   oturumu bir Opus oturumu **Sonnet devri** için başlattıysa (ilk mesajı `postit` skill'ini
   `<no> devral` ile çağırır) `al <no> --zorla --model sonnet` kullanılır — notu devreden oturum
@@ -71,7 +85,10 @@ py arac/not.py al 12 --zorla --model opus   # Emre "/postit 12 zorla" dediyse: b
   işe girişme, soruyu kısaltıp şıklı olarak yeniden sor (3. adım, `karar-bekliyor`) ve bekle.
 - Çıkış **3** → alınacak not yok → **5. adım (emekli ol)**.
 - Çıkış 0 → çıktı notun TAMAMIDIR (metin, bağlam JSON'u, bütün yorumlar). Bağlamı yeniden kurma.
-- Başka oturumun notuna **dokunma**. Bu oturumda ikinci not alma.
+- Başka oturumun notuna **dokunma**. Grup dışında bu oturumda ikinci not alma.
+- Grup oturumunda beklemek: her not için ayrı `bekle <no>` yerine tek `py arac/not.py bekle --grup`
+  (**Bash `run_in_background: true`**) — grubun herhangi bir notuna Emre cevap yazınca biter ve hangi
+  notu basar (0), bütün notlar arşive/başkasına geçince 10 verir → emekli ol.
 
 ### Model kapısı — oturum kendi modeline bakar
 Notu okuyunca, işe girişmeden önce **notun türüne** ve **kendi modeline** (sistem isteminde yazar) bak.
