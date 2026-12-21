@@ -15993,6 +15993,11 @@ if (PANEL_DOKUNMATIK) {
   PANEL_BASLIK = { genis: "Kronolojiyi gizle (haritayı büyüt)", dar: "Kronolojiyi gizle (haritayı büyüt)", kapali: "Kronolojiyi göster" };
 }
 
+// Yatay telefon = css/telefon.css'teki yatay kuralla AYNI sorgu (kısa ekran, yatay).
+var TELEFON_YATAY_SORGU = "(orientation: landscape) and (max-height: 520px)";
+function telefonYatayMi() {
+  try { return !!(window.matchMedia && window.matchMedia(TELEFON_YATAY_SORGU).matches); } catch (e) { return false; }
+}
 function panelKademeUygula(kademe, tuvaliTazele) {
   if (PANEL_KADEMELER.indexOf(kademe) === -1) kademe = "genis";
   if (PANEL_DOKUNMATIK && kademe === "dar") kademe = "genis";
@@ -16028,7 +16033,19 @@ function panelKademeUygula(kademe, tuvaliTazele) {
   // varsayılan olarak başlasın; kronoloji düğmesine basınca kapansın, tam ekran harita olsun."
   // Telefonda açılış HER ZAMAN açık kronolojiyle; düğmeyle kapatmak yalnız o ziyaret içindir.
   if (PANEL_DOKUNMATIK) k = "genis";
+  // 21 Aralık 2026 — Emre: telefonda YATAY tutuşta site önce tam sayfa harita olarak açılsın; kronoloji
+  // (solda, yan panel) "▴ Kronoloji" düğmesine basınca açılsın. Dikey davranış aynen kalır.
+  if (PANEL_DOKUNMATIK && telefonYatayMi()) k = "kapali";
   panelKademeUygula(k, k !== "genis");
+  // Çevirince: dikeyden yataya geçişte kronoloji kapanır (harita tam), yataydan dikeye geçişte açılır.
+  if (PANEL_DOKUNMATIK && window.matchMedia) {
+    try {
+      var yatayMq = window.matchMedia(TELEFON_YATAY_SORGU);
+      var yatayDegisti = function () { panelKademeUygula(yatayMq.matches ? "kapali" : "genis"); };
+      if (yatayMq.addEventListener) yatayMq.addEventListener("change", yatayDegisti);
+      else if (yatayMq.addListener) yatayMq.addListener(yatayDegisti);
+    } catch (e) { /* medya sorgusu yok */ }
+  }
 })();
 
 btnPanel.addEventListener("click", function () {
