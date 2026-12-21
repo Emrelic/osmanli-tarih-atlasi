@@ -61,4 +61,4 @@ anahtarına dokunması, tam koşuyu sessizce bozabilir. Küçük/gerekçeli değ
 ## 6. Ölçülmedi / bir sonraki adım
 - Bileşen sayıları/km² (1914): taze gövde yok ⇒ ölçülmedi. Öneri: koşu makinesinde `kesit_dolgu` çıktısına
   `kara − ∪gövdeler` bileşen-komşu tablosu üreten salt-okur betik (`denetim/ARAC-KBK-OLC-*.py`) koşulsun, sonra uygula.
-- Belgeli çağ eşiği (1884) bir ÖNERİDİR; Emre/koordinatör onayı bekler (Kyakhta 1727 / Aygun-Pekin 1858-60 için bölge istisnası).
+- Belgeli çağ eşiği: **1884 (Berlin Konferansı), Emre itirazına açık varsayılan** (KASA vekili, 21.12.2026). İtiraz gelirse değişir; Kyakhta 1727 / Aygun-Pekin 1858-60 için bölge istisnası ayrıca açıktır. CLAUDE.md'ye kural olarak YAZILMADI (Emre kararı gerekir).
