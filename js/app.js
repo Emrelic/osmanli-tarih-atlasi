@@ -14704,7 +14704,9 @@ var _EKOKUMA_DOSYA_ADLARI = [
   "ekokuma_tartisma_1216u1", "ekokuma_tartisma_1216u2", "ekokuma_tartisma_1216u3", "ekokuma_tartisma_1216u4", "ekokuma_tartisma_1216u5",
   "ekokuma_tartisma_1216u6", "ekokuma_tartisma_1216u7", "ekokuma_tartisma_1216u8", "ekokuma_tartisma_1216u9", "ekokuma_tartisma_1216u10",
   // Main'e ulaşmamış dallardan 18.12'de devralınan kartlar (MAC 16.12 ve HAVVA 15.12).
-  "ekokuma_mac_kart_cift_1216", "ekokuma_havva_avrupa_1215", "ekokuma_havva_avrupa2_1215", "ekokuma_havva_islam_1215"
+  "ekokuma_mac_kart_cift_1216", "ekokuma_havva_avrupa_1215", "ekokuma_havva_avrupa2_1215", "ekokuma_havva_islam_1215",
+  // 21 Aralık 2026 — post-it #322: Avusturya-Macaristan ayrı devlet mi (1 kart, iki tam metin kaynak).
+  "ekokuma_habsburg_ikili_322"
 ];
 // 🔴🔴 13 Eylül 2026 — SONSUZ ÖZ-ÖZYİNELEME (D029, canlı tarayıcıda
 // yakalandı, "Maximum call stack size exceeded"). ESKİ HÂLİ: `deneniyor`
