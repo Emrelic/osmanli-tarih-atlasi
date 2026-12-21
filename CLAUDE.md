@@ -275,6 +275,18 @@ dersler/                 kuralların vakaları (DIZIN.md) · denetim/ teslimler 
   birlikte hareket ettiği büyük merkezi seç ve onun zincirini izle; `kaynak:`a "zincir X'ten
   devralındı" yaz. Merkezin kendisi `__BOSLUK__` ise o dilimde yer de boşluk kalır. *(Emre,
   post-it #30, Palu→Harput, 17 Ekim 2026)*
+- 🔴 **Çöl/bozkır/ıssız alan sahipliği** (Emre, 21 Aralık 2026): ① **Sınırların belgeli olduğu çağda**
+  (modern devletler, antlaşmalı ya da milimetrik sınırlar: Libya–Mısır–Cezayir… çöl paylaşımları)
+  çöl, **belgeye (antlaşma/protokol) göre** bölünür; "fiilî idare yok, boş kalsın" **geçerli değil**.
+  ② **Eski devirlerde** (ör. Osmanlı'nın Libya/Cezayir'den güneye çöl payı) sahipliği gösteren evrak,
+  kayıt, antlaşma ya da harita **yoksa** gösterim **~5 günlük sürtünmeli yürüyüş menzilinin ötesine
+  uzatılmaz**; ötesi boş kalabilir. Aynı ilke Sahra, Suudi Arabistan çölleri ve Karadeniz kuzeyi
+  bozkırları için de geçerlidir. Belge/antlaşma varlığı sorgulanır, `kaynak:`a yazılır.
+  ③ **Çevresi tek devletle kapalı** olan ve içinde başka devletin toprağı ya da yerleşim bulunmayan
+  boşluk, boşluk doldurma kapsamında o devletin rengine boyanır (B dolgu ~403 km sınırı bunu
+  engelliyorsa kural kapsam açığı olarak kapatılır; motor değişikliği KOŞU kuralına tabidir).
+  ④ **Himaye:** prenslik/şeyhlik/sultanlık fiilen İngiliz (ya da başka devletin) himayesindeyse
+  künyesine `tabi:`/himaye etiketi yazılır; himayede olmayan yazılmaz (kaynakla sınanır).
 - Ayrı dosya ≠ ayrı ad alanı: `data/<tur>_<kisaltma>.js` → `window.<TUR>_<KISALTMA>`.
 - Türkçe metinde `sed` ve toplu `replace(…, 1)` kullanma; `"İ".lower()` iki kod noktası verir
   (`denetim/ARAC-NORMAL-0903.py`).
