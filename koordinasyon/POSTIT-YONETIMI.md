@@ -18,6 +18,11 @@ post-it koordinasyonunun tamamını yönetsin. Eczane mesaisini kastırmadan HAV
 2. **Gruplama (betik + kısa model kararı):** her yeni notun **gün + merkez koordinat + sınır kutusu + alan sahipleri +
    anahtar kelime** özetini çıkar (betikle; `not.py oku` bağlamı). Aynı **bölge** (≤~500 km) ve aynı **sorun sınıfı**
    (sınır hattı, boşluk, devlet var mı, etiket…) olanlar bir grup.
+   **Grup kuralları (Emre, 21 Aralık 2026):** ① aynı bölge + aynı sorun türü tek oturumda, üst sınır 8 not
+   (`not.py al --grup` reddeder) · ② oturum bağlamı %50'yi geçtiyse (`get_usage` context.percentUsed) yeni
+   not o oturuma PASLANMAZ, yeni oturum açılır (gerekirse kısa devir notuyla) · ③ konu/bölge değişince yeni
+   oturum, ilgisiz iş yığılmaz · ④ grup bitince oturum rapor verip emekli olur · ⑤ pasla kararını dağıtıcı
+   verir: önce bölge+sorun oturumun mevcut işiyle aynı mı, sonra bağlam yüzdesi <%50 mi.
 3. **Paslama:** önce AÇIK ve yaşayan yürütücülerin gruplarına bak (`list_sessions {"linked":true}` + `oturum:` etiketleri).
    Yeni not o grubun meselesiyle aynıysa (aynı bölge+sorun, ya da aynı kök neden) `SendMessage` ile o oturuma pasla
    (`py arac/not.py al <no>` o oturumdan; ya da `--zorla` yalnız Emre dediyse). Aynı olaysa yeni oturum AÇMA.

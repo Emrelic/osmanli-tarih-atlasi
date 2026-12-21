@@ -37,6 +37,12 @@ Bu bir `/postit` oturumu DEĞİLDİR; notu kendisi çözmez, yalnız yönetir. T
 2. **Gruplama (betik):** `py arac/postit_grupla.py` açık/sahipsiz notları gün + merkez koordinat +
    sınır kutusu + alan sahipleri + anahtar kelimeye göre kümeler ve öneri basar (≤~500 km, aynı sorun
    sınıfı). Öneriyi kısa model kararıyla onayla/böl.
+   **Grup kuralları (Emre, 21 Aralık 2026):** ① aynı bölge + aynı sorun türü tek oturumda, **en çok 8 not**
+   (`al` dokuzuncuyu reddeder) · ② oturumun bağlamı **%50'yi geçtiyse** (`get_usage` `context.percentUsed`)
+   yeni not PASLANMAZ, yeni oturum açılır (gerekirse kısa devir notuyla) · ③ konu/bölge değişince yeni
+   oturum; ilgisiz iş aynı oturuma yığılmaz · ④ grup bitince oturum rapor verip emekli olur · ⑤ paslama
+   kararını dağıtıcı verir: önce notun bölge+sorunu oturumun mevcut işiyle aynı mı, sonra oturumun bağlam
+   yüzdesi <%50 mi.
 3. **Paslama:** önce AÇIK ve yaşayan yürütücülerin gruplarına bak (`GRUPLAR:` satırı +
    `list_sessions {"linked": true}`). Yeni not bir grubun meselesiyse (aynı bölge+sorun ya da kök neden)
    o oturuma `SendMessage` ile pasla: `py arac/not.py al <no> --grup <ad>` komutunu o oturum koşturur.

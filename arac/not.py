@@ -67,7 +67,9 @@ ONEK = "🤖 **Claude** — "
 SON = "son:"
 YENI = "yeni:claude"   # Emre'nin okumadığı Claude mesajı (js/gelistirici.js aynı ad)
 OTURUM = "oturum:"
-GRUP = "grup:"      # aynı işle ilgili notlar tek yürütücüde: `oturum:<id>` + `grup:<ad>` (POSTIT-YONETIMI.md)
+GRUP_UST = 8        # bir grup oturumunda en çok not (Emre kararı, 21 Aralık 2026)
+GRUP_BAGLAM_ESIK = 50   # oturum bağlamı bu yüzdeyi geçtiyse not PASLANMAZ (dağıtıcı get_usage ile bakar)
+GRUP = "grup:"     # aynı işle ilgili notlar tek yürütücüde: `oturum:<id>` + `grup:<ad>` (POSTIT-YONETIMI.md)
 SURE_SAAT = 7 * 24
 MODEL_OPUS = "model:opus"   # motor/geometri notu: Sonnet oturumu almaz, sitede 🧠 Opus rozeti
 BOS_YOK = 3          # `al`: alınacak not yok (hata değil)
@@ -427,6 +429,9 @@ def k_al(a):
                 print("Bu oturumun zaten notu var: #%d — ikinci not alınmaz (yeni oturum aç; "
                       "aynı işse: al %d --grup <ad>)." % (d0, a.no))
             return BOS_YOK
+        if grup and len(digerleri) >= GRUP_UST and not any(i["number"] == a.no for i in digerleri):
+            print("Grup dolu: %d not (üst sınır %d) — yeni oturum aç." % (len(digerleri) + 1, GRUP_UST))
+            return BOS_YOK
         adaylar = [gh("/issues/%d" % a.no)]
     else:
         adaylar = notlar()
@@ -464,6 +469,9 @@ def k_al(a):
                 gh("/issues/%d/labels" % i["number"], "POST", {"labels": [grup]}, yazma=True)
             print("ALINDI #%d · oturum:%s%s%s\n" % (i["number"], kim, (" · " + grup) if grup else "",
                                                   (" · " + neden) if neden else ""))
+            if grup:
+                print(">>> GRUP SINIRI: en çok %d not; bağlamın %%%d'ini geçtiysen yeni not alma — "
+                      "dağıtıcıya bildir (yeni oturum açılır)." % (GRUP_UST, GRUP_BAGLAM_ESIK))
             r = k_oku(argparse.Namespace(no=i["number"]))
             ad_hatirlat(i["number"])
             return r

@@ -93,6 +93,14 @@ class T(unittest.TestCase):
         r, o = al(self.s, "aaaaaa")               # N'siz: grup notları listelenir, kendi notu basılır
         self.assertIn("GRUP NOTLARI", o)
 
+    def test_grup_ust_siniri_8(self):
+        self.s = Sahte(range(1, 11))
+        for n in range(1, 9):
+            self.assertEqual(al(self.s, "aaaaaa", n, "g")[0], 0)
+        r, o = al(self.s, "aaaaaa", 9, "g")
+        self.assertEqual(r, NOT.BOS_YOK)
+        self.assertIn("Grup dolu", o)
+
     def test_grupsuz_nota_grup_eklenemez_ikinci(self):
         al(self.s, "aaaaaa", 1)                    # grupsuz
         r, o = al(self.s, "aaaaaa", 2, "g")
