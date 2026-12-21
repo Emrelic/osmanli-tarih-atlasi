@@ -779,4 +779,6 @@ GIRDI_DOSYALARI = [
     "yerlesimler_postit_312.js",
     # POSTIT-309-331 (20 Aralik 2026): Aras, Turkiye-Suriye-Irak (1960), Irak-Iran (1914), Afganistan (1914) sinir bisektorleri
     "yerlesimler_postit_309_331.js",
+    # POSTIT-314 (21 Aralik 2026): Pljevlja (Taslica) 1914'te Habsburg'a emiliyordu; Karadag noktasi
+    "yerlesimler_postit_314.js",
 ]
