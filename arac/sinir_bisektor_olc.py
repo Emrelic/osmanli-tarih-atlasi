@@ -33,6 +33,15 @@ SENARYO = {
         "IRN": "iran", "ARM": "sovyet-rusya", "AZE": "sovyet-rusya", "GEO": "sovyet-rusya"}),
     "1914-irn": dict(gun="1914-01-01", kutu=(29.0, 39.5, 43.0, 49.5), ulke={
         "TUR": "OSMANLI", "IRQ": "OSMANLI", "SYR": "OSMANLI", "IRN": "kacar", "ARM": "rusya", "AZE": "rusya", "GEO": "rusya"}),
+    # Güney Amerika 1914 (post-it #362/#363/#364-#367, 21 Aralık 2026). Bugünkü sınır 1914'ten SAPAN kesimler:
+    # Ekvador-Peru (1942 Rio Protokolü), Kolombiya-Peru (Leticia 1922/34), Bolivya-Paraguay (Chaco 1938),
+    # Guyana-Surinam (Yeni Nehir Üçgeni ihtilaflı). Bu kesimlerde çıkan uyuşmazlık sınır hatası SAYILMAZ.
+    "1914-gam": dict(gun="1914-01-04", kutu=(-56.0, 13.0, -82.0, -34.0), ulke={
+        "ARG": "arjantin-cumhuriyeti", "CHL": "sili-cumhuriyeti", "PRY": "paraguay-cumhuriyeti",
+        "BRA": "brezilya-cumhuriyeti", "URY": "uruguay-cumhuriyeti", "BOL": "bolivya-cumhuriyeti",
+        "PER": "peru-cumhuriyeti", "ECU": "ekvador-cumhuriyeti", "COL": "kolombiya-cumhuriyeti",
+        "VEN": "venezuela-cumhuriyeti", "GUY": "ingiliz-guyanasi", "SUR": "hollanda-guyanasi",
+        "GUF": "fransiz-guyanasi"}),
     "1914-afg": dict(gun="1914-01-01", kutu=(28.0, 38.5, 60.0, 75.0), ulke={
         "AFG": "afganistan", "IRN": "kacar"}),
 }
@@ -65,7 +74,10 @@ def ana():
     sc = SENARYO[ad]
     gun = sc["gun"]
     la0, la1, lo0, lo1 = sc["kutu"]
+    if "--kutu" in sys.argv:  # senaryo kutusunu daralt: --kutu enlem0,enlem1,boylam0,boylam1
+        la0, la1, lo0, lo1 = [float(v) for v in sys.argv[sys.argv.index("--kutu") + 1].split(",")]
     aday = None
+    pop_min = int(sys.argv[sys.argv.index("--pop-min") + 1]) if "--pop-min" in sys.argv else 0
     en = 40
     if "--aday" in sys.argv:
         aday = sys.argv[sys.argv.index("--aday") + 1]
@@ -134,6 +146,8 @@ def ana():
         la, lo = float(c[4]), float(c[5])
         if not (la0 <= la <= la1 and lo0 <= lo <= lo1):
             continue
+        if pop_min and not (c[14].isdigit() and int(c[14]) >= pop_min):
+            continue  # --pop-min: bugunku nufusu az olan yerler 1914'te var olmayabilir
         p = Point(lo, la)
         for a3, pg in poly.items():
             if pg.contains(p):
