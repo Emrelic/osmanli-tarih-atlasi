@@ -1,5 +1,7 @@
 # Antigravity'ye yapıştırılacak istişare istemi (21 Aralık 2026)
 
+**DÜZELTME (21.12 akşam):** Aşağıdaki "Neon ile haberleşme" bölümü HATALIYDI. "Gemini Neon" Antigravity içindeki bir modeldir; ayrı ajan/Postgres yok, tahta kurulmayacak. Antigravity cevabı alındı, VERITABANI-ISTISARE-2112.md §8'e işlendi. Bu dosya yalnız tarihçedir.
+
 Kullanım: aşağıdaki "BAŞLA" ile "BİTTİ" arasını Antigravity'ye yapıştır. İçindeki "NEON'A İLETİLECEK METİN" bölümünü Antigravity sana ya da Neon'a taşıtır; Neon'a da aynen ver. Claude (Atlas oturumu) Antigravity'ye de Neon'a da doğrudan ulaşamaz; taşıyıcı Emre'dir. Cevapları Atlas oturumuna getirirsen `denetim/VERITABANI-ISTISARE-2112.md` güncellenir; gelmezse "görüş alınmadı" kalır.
 
 **Not:** Atlas deposunda eski tahta/bekçi sistemi EMEKLİ (CLAUDE.md). Aşağıdaki sistem Atlas'ın içine kurulmaz; Antigravity ile Neon arasında, Atlas'tan bağımsız, küçük bir haberleşme kanalıdır.

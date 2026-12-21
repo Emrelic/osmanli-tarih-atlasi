@@ -2,7 +2,7 @@
 
 Yazan: Claude (Sonnet 5.5), worktree `affectionate-wescoff-e64667`. Kod/veri değişmedi; yalnız ölçüm ve yazı.
 Etiket: **ÖLÇÜLDÜ** (bu oturumda, yöntemi yazılı) · **TAHMİN** (ölçülmedi).
-**Antigravity görüşü henüz alınmadı** (bkz. §6 paket). Bu rapor yalnız Claude görüşüdür.
+**Antigravity görüşü alındı** (Gemini Neon High modeli; Emre yapıştırdı) — §8. Not: "Neon" Postgres hizmeti DEĞİL, Antigravity içindeki Gemini modelidir; tabloda Neon-Postgres satırı yalnız ayrı bir seçenek olarak durur. İkinci bir yapay zekâ yok, tahta/bekçi kurulmadı.
 
 ## 1. Ölçümler (girdideki sayıların yeniden doğrulaması)
 
@@ -48,7 +48,7 @@ Yorum: 8,9 MB / 48 MB açılış bir **veri tabanı sorunu değil, "çok script 
 | **Risk** | Düşük: görsel regresyon (perde/ertele sıralaması), `denetle_yayin` yakalar | **Yüksek:** kaynak kaybı, çatışma, kapı kuralları, tüm oturumların çalışma biçimi | **Yüksek:** yayın kesintisi, güvenlik, maliyet sürprizi | Yüksek: vendor kilidi + gizlilik + gecikme | Orta-yüksek: bir seferde bitmez, yarım kalırsa iki sistem paralel yaşar |
 
 ## 5. Antigravity ile ayrışma
-Antigravity görüşü alınmadı; ayrışma analizi yapılamaz. Önceden **bekleyebileceğim** karşı çıkışlar (TAHMİN): (a) "A zaten yapıldı, asıl sorun JS-global biçimi; ikili sütunlu biçime (PMTiles/Arrow/FlatGeobuf) geç" — makul, ama bu sunum biçimi değişikliğidir, B/C değil; (b) "veri kaynağı için bir şema + doğrulayıcı şart" — katılırım ama dosya-dosya JSON/JS şemasıyla, DB'siz.
+(Gerçek cevap §8'de.) Cevaptan önce beklediğim karşı çıkışlar (TAHMİN): (a) "A zaten yapıldı, asıl sorun JS-global biçimi; ikili sütunlu biçime (PMTiles/Arrow/FlatGeobuf) geç" — makul, ama bu sunum biçimi değişikliğidir, B/C değil; (b) "veri kaynağı için bir şema + doğrulayıcı şart" — katılırım ama dosya-dosya JSON/JS şemasıyla, DB'siz.
 
 ## 6. Tek net öneri
 **A'nın kalanını yap; B, C, Neon yapılmasın. Kaynak/sunum ayrımı zaten var (elle yazılan 39 MB kaynak ↔ üretilen çıktı); onu şemalaştırmak (DB değil, `VERI-YAPISI.md` şemasını `denetle.py`'de zorlayıcı yapmak) yeterli.**
@@ -64,6 +64,32 @@ Antigravity görüşü alınmadı; ayrışma analizi yapılamaz. Önceden **bekl
 Yok zorunlu. İsteğe bağlı: brotli için barındırma önü (dış hizmet = dışa dönük) — Emre onayı gerekir; ölçüm önce yapılır.
 
 ---
+
+## 8. Antigravity görüşü (Gemini Neon High) ve doğrulamam
+
+Antigravity ön görüme **kısmen karşı çıkıyor**: B/C/Neon-Postgres'e katılıyor, "yalnız A + brotli yeter"e katılmıyor. İddiaları origin/main'de yeniden ölçtüm:
+
+| İddia | Sonuç |
+|---|---|
+| Depo 42.123 dosya, ≈1,2 GB | **DOĞRULANDI**: 42.123 dosya, 1259,9 MB. **Raporum eksikti**: yalnız `data/` (560 MB) ölçmüştüm. Öteki: `denetim/` 14.091 dosya 417 MB, `veri-kaynak/` 90 MB, `m/` 16.329 dosya 75 MB, `assets/` 43 MB |
+| `.git` 4,7 GiB | **DOĞRULANDI** (bu Mac, `du`) |
+| `devlet_parcalar.js` 91,3 MB, GitHub 100 MB tek-dosya sınırına yakın | **DOĞRULANDI**: origin/main'de 95,7 MB (95.722.401 B), sınırın ≈%96'sı — acil |
+| `yayin.yml` faturalama kilidi yüzünden pasif | **DOĞRULANDI**: dosya başında "PASİF (16 Kasım 2026)… billing issue", `on: workflow_dispatch` |
+| Pages 1 GB sınırı "aşılmış" | **KISMEN**: depo 1,26 GB ve eski kip (branch-deploy) tüm depoyu yayınlar; ama canlı site çalışıyor, sınırın fiilen uygulandığı ÖLÇÜLMEDİ. Risk gerçek |
+| `sw.js`, `data/dilim/`, `yayin_paketle.py` var | **DOĞRULANDI** (dosya olarak; sw.js içeriğini okumadım) |
+| 365 senkron `<script>`, 0 defer/async | **DOĞRULANDI**. 52,4 MB toplamı ölçmedim; benim tarayıcı ölçümüm açılışta 246 script/48,1 MB decoded |
+| Projede Supabase var | **DOĞRULANDI**: `data/auth_ayar.js`, `forum/ayar.js` (üyelik/forum; harita verisi değil). "DB yok" ifadem harita verisi için doğru, bütün proje için eksikti |
+| 176.029 devlet halkası | **ÖLÇÜLMEDİ** (`parca_manifest.js` 22 KB; sayıyı doğrulamadım) |
+| R2 10 GB ücretsiz/0 egress; CF Pages 20.000 dosya/25 MiB; Neon Free 1 GB/100 CU-saat | Doğrulamadım — TAHMİN. 20.000 dosya sınırı bizim 42.123 dosyaya takılır ⇒ makul |
+
+**Ayrışma ve nedeni.** Ben "açılış/parse darboğazı, A'nın kalanı yeter" dedim; Antigravity iki şey ekliyor ve haklı: (1) **depo/yayın boyutu acil bir duvar** (95,7 MB tek dosya, 1,26 GB depo, `denetim/` 417 MB yayına gidiyor) — bu performans değil **barındırma sağlığı**; ben yalnız `data/`ya baktığım için kaçırdım; (2) mobilde 48-52 MB JS ayrıştırma brotliyle çözülmez (aynı bulgu, ağırlığı daha yüksek). Ayrışmayan: B/C/Neon-Postgres yok; kaynak metin kalır, DB yalnız git-dışı türev. Ortak çizgi **"A+"** = A + türev çıktıyı git/Pages'ten çıkarma. Durma koşulları iki tarafta da aynı mantıkta.
+
+**GÜNCEL TEK ÖNERİ (A+).**
+1. Acil: `devlet_parcalar.js` (95,7 MB) 100 MB'a dayanmadan bölünür/yayından çıkarılır; `denetim/` (417 MB) yayın paketinden çıkarılır (`arac/yayin_paketle.py` + yayın kilidinin açılması).
+2. Ölçüm: orta seviye mobil + 4G soğuk açılış ve RAM (ölçülemedi, şart); 365 senkron script'ten açılışta şart olmayanlar isteğe bağlı yüklemeye.
+3. Durma ölçütü: mobil soğuk açılış <4 sn, RAM çökmesi 0, yayın paketi <500 MB, en büyük dosya <25 MB ise **dur**; değilse türev çıktı R2/CDN'e (PMTiles/dilim) alınır. Kaynak DB'ye taşınmaz; git-dışı türev SQLite/DuckDB yalnız `denetle.py` hızlandırması için.
+
+**Emre'den kritik karar:** GitHub faturalama kilidi ve Pages kaynağı (Actions) — para/dışa dönük.
 
 ## EK — Antigravity İSTİŞARE PAKETİ (Antigravity'ye olduğu gibi yapıştırılır)
 
