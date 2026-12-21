@@ -170,11 +170,11 @@
     },
     {
      "yol": "data/devletler.js",
-     "sha": "0c339c068cf11442",
-     "bayt": 6962687
+     "sha": "8d2947a0489f6433",
+     "bayt": 6962732
     }
    ],
-   "bayt": 6155614
+   "bayt": 6155659
   },
   {
    "paket": "data/paket_06.js",
@@ -2199,8 +2199,8 @@
     },
     {
      "yol": "data/olaylar_ortacag_iran_turan.js",
-     "sha": "8fb6311c33702724",
-     "bayt": 165323
+     "sha": "cd5433ffad847bfb",
+     "bayt": 165669
     },
     {
      "yol": "data/olaylar_ortacag_iberya_magrib.js",
@@ -2278,7 +2278,7 @@
      "bayt": 6682
     }
    ],
-   "bayt": 1477338
+   "bayt": 1477409
   },
   {
    "paket": "data/paket_34.js",
