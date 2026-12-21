@@ -112,7 +112,7 @@ Ceviri.ekle("sq","devlet",{
 "arles-kralligi":["Mbretëria e Burgonjës (Arlit)", "f9a7e225"],
 "arma":["Pashallëku Arma (Timbuktu)", "59dc0f4e"],
 "arnavutluk-alman-himayesi":["Shqipëria (Pushtimi Gjerman dhe Mbretëria e Pavarur Shqiptare 1943-44)", "9c6d752c"],
-"arnavutluk-bagimsiz":["Principata e Shqipërisë (e Pavarur)", "fe3bb510"],
+"arnavutluk-bagimsiz":["Mbretëria e Shqipërisë (Shtet i pavarur: Principatë → Republikë 1925 → Mbretëri 1928)", "0247efa4"],
 "arnavutluk-cumhuriyeti":["Republika e Shqipërisë", "97a6575a"],
 "arnavutluk-halk-cumhuriyeti":["Shqipëria (sundimi komunist → Republika Popullore)", "563899ce"],
 "arnavutluk-iskenderbey":["Shqipëria (Qëndresa e Kastriotëve)", "b23de787"],

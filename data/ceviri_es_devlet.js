@@ -112,7 +112,7 @@ Ceviri.ekle("es","devlet",{
 "arles-kralligi":["Reino de Borgoña (Arlés)", "f9a7e225"],
 "arma":["Pachalato de Arma (Tombuctú)", "59dc0f4e"],
 "arnavutluk-alman-himayesi":["Albania (ocupación alemana y Reino independiente de Albania 1943-44)", "9c6d752c"],
-"arnavutluk-bagimsiz":["Principado de Albania (independiente)", "fe3bb510"],
+"arnavutluk-bagimsiz":["Reino de Albania (Estado independiente: Principado → República 1925 → Reino 1928)", "0247efa4"],
 "arnavutluk-cumhuriyeti":["República de Albania", "97a6575a"],
 "arnavutluk-halk-cumhuriyeti":["Albania (régimen comunista → República Popular)", "563899ce"],
 "arnavutluk-iskenderbey":["Albania (resistencia de Kastrioti)", "b23de787"],

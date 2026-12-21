@@ -112,7 +112,7 @@ Ceviri.ekle("hi","devlet",{
 "arles-kralligi":["बर्गंडी (आर्ल) राज्य", "f9a7e225"],
 "arma":["अरमा पाशालिक (टिंबकटू)", "59dc0f4e"],
 "arnavutluk-alman-himayesi":["अल्बानिया (जर्मन क़ब्ज़ा और स्वतंत्र अल्बानिया राज्य 1943-44)", "9c6d752c"],
-"arnavutluk-bagimsiz":["अल्बानिया रियासत (स्वतंत्र)", "fe3bb510"],
+"arnavutluk-bagimsiz":["अल्बानिया साम्राज्य (स्वतंत्र राज्य: रियासत → गणराज्य 1925 → राजशाही 1928)", "0247efa4"],
 "arnavutluk-cumhuriyeti":["अल्बानिया गणराज्य", "97a6575a"],
 "arnavutluk-halk-cumhuriyeti":["अल्बानिया (कम्युनिस्ट शासन → जन गणराज्य)", "563899ce"],
 "arnavutluk-iskenderbey":["अल्बानिया (कास्त्रियोटी प्रतिरोध)", "b23de787"],
