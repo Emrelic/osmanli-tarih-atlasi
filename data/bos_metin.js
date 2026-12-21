@@ -23,14 +23,14 @@ window.BOS_METIN = {
   "1744 öncesi Necid'de merkezî devlet denetimi yoktu; yerleşim vardı ama hiçbir devletin idaresinde değildi.",
 "Rub'ul Hâlî — hiçbir devletin fiilî idaresi yoktu; mevcut çöl dolgularıyla aynı sınıf":
   "Rub'ul Hâlî — hiçbir devletin fiilî idaresi yoktu",
-"devletsiz — Anadır'la aynı gerekçe (Çukçiler hiç fethedilmedi, haraç hiç ödenmedi); yarımadanın doğu ucunu Anadır'ın peteğinin taşmasına karşı kapatıyor":
-  "Devletsiz: Çukçiler hiç fethedilmedi, haraç hiç ödenmedi.",
+"devletsiz — Anadır'la aynı gerekçe (Çukçiler fiilen bağımsızdı; 1822 tüzüğüne göre haraçlarını gönüllü öderlerdi — Sablin 2013, s.118); yarımadanın doğu ucunu Anadır'ın peteğinin taşmasına karşı kapatıyor":
+  "Devletsiz: Çukçiler fiilen bağımsızdı; haraçlarını gönüllü öderlerdi.",
 "1281-1610 arasi Pueblo koyleri siyaseten OZERKTI: Ispanyol somurgeciliginden once var olan 70ten fazla koyun her biri, dini topluluklarin baskanlarindan olusan bir konseyle yonetiliyordu; ustlerinde merkezi bir devlet YOKTU. Ispanyol yerlesimi 1598te Onate ile basladi. kaynak: NPS (ABD Milli Park Se":
   "1281-1610 arası Pueblo köyleri siyaseten özerkti: 70'ten fazla köyün her biri dinî toplulukların başkanlarından oluşan bir konseyle yönetiliyordu; üstlerinde merkezî devlet yoktu. İspanyol yerleşimi 1598'de Oñate ile başladı. Kaynak: NPS.",
 "Anuak/Nuer ülkesi — devlet teşkilâtı ve kimlik yok":
   "Anuak/Nuer ülkesi; devlet teşkilâtı yok.",
-"devletsiz — kale 1649'da kuruldu ama Çukçiler hiç boyun eğmedi, haraç hiç ödenmedi (kaynağın kendi ifadesiyle \"salt biçimsel bile değil\"), 1764'te kale TERK edildi; resmî ilhak ancak Sovyet döneminde (1923 ufkunun dışında)":
-  "Devletsiz: kale 1649'da kuruldu ama Çukçiler hiç boyun eğmedi, haraç hiç ödenmedi; 1764'te kale terk edildi. Resmî ilhak ancak Sovyet döneminde (1923'ten sonra) oldu.",
+"devletsiz — kale 1649'da kuruldu, 1764'te TERK edildi; Çukçiler fiilen bağımsızdı: 1822 tüzüğüne göre 'hükümete tam bağlı olmayan' özel bir gruptu, haraçlarını kendi istekleriyle öder ve kendi işlerini kendileri yönetirdi (Sablin, Social Evolution & History 12/1, 2013, s.118); 1900-1919'da Çukotka'da gerçek devlet otoritesi yoktu; resmî ilhak ancak Sovyet döneminde (1923 ufkunun dışında). EMRE KARARI (21 Aralık 2026): Sablin esas alındı; eski 'haraç hiç ödenmedi' cümlesi kaldırıldı":
+  "Devletsiz: kale 1649'da kuruldu, 1764'te terk edildi. Çukçiler fiilen bağımsızdı; 1822 tüzüğüne göre hükümete tam bağlı değil, haraçlarını gönüllü öder, kendi işlerini kendileri yönetirdi. Resmî ilhak ancak Sovyet döneminde (1923'ten sonra) oldu.",
 "Arsi Oromo — devlet teşkilâtı ve kimlik yok":
   "Arsi Oromo; devlet teşkilâtı yok.",
 "Dinka ülkesi — devlet teşkilâtı ve kimlik yok":
