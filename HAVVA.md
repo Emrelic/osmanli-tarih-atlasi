@@ -1,13 +1,13 @@
-# HAVVA raporu — 2026-12-19 23:30 — HAVVA 19 ARALIK [40e8b3]
-## Yapılan (dal + commit)
-- havva-kosu1219-veri-1218 ucu abc459a22, origin'de (itilmemiş yok); koşu 1219'u bekler, main'e girmez. İçinde: Tunus 11 Ekim 1573, 22 çelişki turu (9 kapandı, 13 teyitsiz), 35 arkeoloji kaynağı.
-- borc-dagitici-1217 → yedek-havva-1219/borc-dagitici-1217.
-- Eski oturumlar Emre onayıyla kapatıldı (9: remote-control HAVVA, HAVVA 14/16/17/18, #239 #245 #247 #260; yalnız PID ve alt ağaç). Kalan: HAVVA 19. [c82882] bu makinede süreç olarak yok; ListAgents'te görünüyorsa araç yok, arşivlenemedi.
+# HAVVA raporu — 2026-12-21 15:40 — HAVVA çok makineli koordinatör devri [c8dbd0]
+## Yapılan
+- devir.py olc --ad HAVVA ölçüldü (40 worktree, süren atlas süreci 0, stash 0).
+- havva-alparslan-1219 (2 itilmemiş commit: 192e0b192, 6091e609b; Alparslan düzeltmesi) origin/yedek-havva-2112/havva-alparslan-1219 olarak yedeklendi; main'e girmedi, KASA kapıdan geçirmeli.
 ## Yarım
-- Commit'siz: ana ağaçta 1 dosya (denetim/KOSU38-DENETLE-1115.txt), ek-okuma-alman-1214'te 1 dosya; sahibi belirsiz, dokunulmadı. Süren atlas süreci 0.
+- ana ağaçta commit'siz denetim/KOSU38-DENETLE-1115.txt (sahibi belirsiz, dokunulmadı); ek-okuma-alman-1214'te 1 commit'siz dosya.
+- ana ağaç main'in 441 commit gerisinde (yazma yapılmadı).
 ## Yapılacak
-- 13 teyitsiz çelişki TDV'li makine bekliyor; arkeoloji nokta kaynakları + üretici betik onarımı (B-OZKAYNAK-1219).
+- 13 teyitsiz çelişki (TDV'li makine), arkeoloji kaynakları B-OZKAYNAK-1219 (19.12 raporundan).
 ## Emre'den beklenen
-- Koşu 1219 tarihi; #224 a/b; #194 #206 #260 arşivi.
+- Alparslan dalının main'e alınması (KASA); eski HAVVA oturumlarının arşivi (araç yok).
 ## Ölçülemeyen
-- Oturum arşiv/başlık/RC/get_usage araçları yok.
+- Oturum başlık/arşiv/RC/get_usage araçları bu oturumda yok.
