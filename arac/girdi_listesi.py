@@ -781,4 +781,6 @@ GIRDI_DOSYALARI = [
     "yerlesimler_postit_309_331.js",
     # POSTIT-314 (21 Aralik 2026): Pljevlja (Taslica) 1914'te Habsburg'a emiliyordu; Karadag noktasi
     "yerlesimler_postit_314.js",
+    # POSTIT-316-321 (21 Aralik 2026): 1914 Luksemburg/Belcika/Almanya, Hollanda-Belcika, Lubeck, Bremen sinir bisektorleri (22)
+    "yerlesimler_postit_316_321.js",
 ]
