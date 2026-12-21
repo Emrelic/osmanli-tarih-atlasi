@@ -4,6 +4,8 @@ Yazan: Claude (Sonnet 5.5), worktree `affectionate-wescoff-e64667`. Kod/veri de�
 Etiket: **ÖLÇÜLDÜ** (bu oturumda, yöntemi yazılı) · **TAHMİN** (ölçülmedi).
 **Antigravity görüşü alındı** (Gemini Neon High modeli; Emre yapıştırdı) — §8. Not: "Neon" Postgres hizmeti DEĞİL, Antigravity içindeki Gemini modelidir; tabloda Neon-Postgres satırı yalnız ayrı bir seçenek olarak durur. İkinci bir yapay zekâ yok, tahta/bekçi kurulmadı.
 
+> **Güncel öneri §9'dadır (Opus).** §2'deki "yavaşlık ayrıştırmadan" yorumu, §6 ve §8'deki öneriler §9 ile düzeltildi; tarihçe olarak duruyor.
+
 ## 1. Ölçümler (girdideki sayıların yeniden doğrulaması)
 
 | Olgu | Girdi iddiası | Ölçülen | Yöntem |
@@ -73,7 +75,7 @@ Antigravity ön görüme **kısmen karşı çıkıyor**: B/C/Neon-Postgres'e kat
 |---|---|
 | Depo 42.123 dosya, ≈1,2 GB | **DOĞRULANDI**: 42.123 dosya, 1259,9 MB. **Raporum eksikti**: yalnız `data/` (560 MB) ölçmüştüm. Öteki: `denetim/` 14.091 dosya 417 MB, `veri-kaynak/` 90 MB, `m/` 16.329 dosya 75 MB, `assets/` 43 MB |
 | `.git` 4,7 GiB | **DOĞRULANDI** (bu Mac, `du`) |
-| `devlet_parcalar.js` 91,3 MB, GitHub 100 MB tek-dosya sınırına yakın | **DOĞRULANDI**: origin/main'de 95,7 MB (95.722.401 B), sınırın ≈%96'sı — acil |
+| `devlet_parcalar.js` 91,3 MB, GitHub 100 MB tek-dosya sınırına yakın | **DOĞRULANDI**: origin/main'de 95,7 MB (95.722.401 B = 91,3 MiB), 100 MiB sınırının %91'i |
 | `yayin.yml` faturalama kilidi yüzünden pasif | **DOĞRULANDI**: dosya başında "PASİF (16 Kasım 2026)… billing issue", `on: workflow_dispatch` |
 | Pages 1 GB sınırı "aşılmış" | **KISMEN**: depo 1,26 GB ve eski kip (branch-deploy) tüm depoyu yayınlar; ama canlı site çalışıyor, sınırın fiilen uygulandığı ÖLÇÜLMEDİ. Risk gerçek |
 | `sw.js`, `data/dilim/`, `yayin_paketle.py` var | **DOĞRULANDI** (dosya olarak; sw.js içeriğini okumadım) |
@@ -90,6 +92,69 @@ Antigravity ön görüme **kısmen karşı çıkıyor**: B/C/Neon-Postgres'e kat
 3. Durma ölçütü: mobil soğuk açılış <4 sn, RAM çökmesi 0, yayın paketi <500 MB, en büyük dosya <25 MB ise **dur**; değilse türev çıktı R2/CDN'e (PMTiles/dilim) alınır. Kaynak DB'ye taşınmaz; git-dışı türev SQLite/DuckDB yalnız `denetle.py` hızlandırması için.
 
 **Emre'den kritik karar:** GitHub faturalama kilidi ve Pages kaynağı (Actions) — para/dışa dönük.
+
+## 9. Opus analizi: baştan kurulsa hangi mimari, bugün geçilir mi?
+
+Yazan: Claude Opus 5.5, 21 Aralık 2026. Ölçümler origin/main ve canlı sitede yapıldı. "TAHMİN" yazmayan sayı ölçümdür.
+
+### 9.1 Önceki iki analizde düzelttiklerim
+
+| Önceki ifade | Ölçüm |
+|---|---|
+| "Yavaşlığın kaynağı JS ayrıştırma" (Sonnet, Antigravity) | **Bu Mac'te yanlış.** Aynı 246 dosya ağdan gelince `DOMContentLoaded` 6,5-7,9 sn, tamamı önbellekten gelince **1,07 sn**. Sürenin çoğu indirme. Önbellekli turda tarayıcının derleme önbelleği de yardım etmiş olabilir. Telefonda işlemci payı büyür; ölçülmedi |
+| "`devlet_parcalar.js` sınırın %96'sında" (§8) | GitHub sınırı 100 **MiB**. Dosya 91,3 MiB, yani **%91**. Push kapısı 95 MiB'da durur, kalan pay 3,7 MiB |
+| "Pages 1 GB sınırı aşıldı" | Depo 1,26 GB, ama bugünkü Pages derlemeleri başarılı (son: 21.12, 18:54 UTC). Sınır şu an yayını durdurmuyor; ileride durdurmayacağının güvencesi yok |
+| Bellek: "200 MB'ı aşarsa A yetmez" (Antigravity ölçütü) | Masaüstünde JS belleği iki turda **343 ve 576 MB**. Eşik masaüstünde aşıldı; telefonda ölçülmedi |
+
+### 9.2 Asıl teşhis: sorun veritabanı eksikliği değil
+
+**Veri küçük, türevleri büyük.** Elle yazılan çekirdek 537 dosya, 38,5 MB: 6.071 yerleşim, 32.990 sahiplik dönemi, kabaca 21 bin madde. Her veritabanı için küçük bir iştir. Büyüklük üç yerden geliyor:
+
+1. **Aynı toprak tekrar tekrar çiziliyor.** Motor her devletin her dönemdeki birleşik gövdesini ayrı yazıyor. `devlet_parcalar` 96 MB, `dolgu_*` 88 MB, `donem_parcalar` 15 MB, `dilim/` 107 MB. Buna karşılık bütün peteklerin tek seferlik geometrisi (`petek_govde_parca.js`) **2,3 MB**. Bu 2,3 MB zamansızdır (`kur:`/`bit:` devirlerini taşımaz), yani tam karşılık değildir; yine de tekrarın büyüklüğünü gösterir.
+   `MIMARI.md` §3.2 bu çözümü zaten yazmış: petek geometrisi bir kez, sahiplik ayrı küçük tablo, tahminî 10-15 kat küçülme. Uygulanmamış.
+2. **Üretilmiş çıktı git'e giriyor.** Geçmişte üretilmiş `data/` dosyaları 1,2 GB tutuyor.
+3. **Geçmişin en büyük kalemi emekli tahta.** `oturumlar/TAHTA.md` 6.912 sürümle **1,25 GB**, toplam 3,24 GB'ın %39'u. 150 sürümlük örnek yeniden paketlenince 33,3 MB'tan 5,5 MB'a indi. Geçmişi yeniden yazmadan küçülebilir; tamamı için denenmedi.
+
+### 9.3 En başta olsaydım vereceğim karar
+
+| Katman | Karar | Neden |
+|---|---|---|
+| **Doğruluk kaynağı** | Git'te şemalı düz metin (varlık başına JSON), canlı veritabanı yok | Birçok oturum paralel yazıyor; fark, inceleme, geri alma ve birleştirme git'te hazır |
+| **Veri modeli** | Tek "değişim" kaydı: tarih, yerleşim, yeni sahip, **`olay_id`**, `kaynak_id` | Harita ve kronoloji aynı kayıttan türer. Bugün ±30 gün yakınlıkla aranan bağ (Değişmez 2) kimlikle kurulur; sessiz toprak değişimi yazılamaz olur |
+| **Dönemler** | Başlangıç-bitiş çifti elle yazılmaz, değişimlerden hesaplanır | Çakışan, ters ve sıfır uzunlukta dönem (Tebriz vakası) oluşamaz |
+| **Kaynaklar** | Ayrı tablo, kimlikle bağ | Kaynak ve not metni 15,3 milyon karakter, tekili 9,9 milyon. Yer kazancı orta, asıl kazanç tek yerden düzeltme |
+| **Sorgu ve denetim** | Metinden saniyeler içinde kurulan SQLite, git'e girmez | Yabancı anahtar ve tekillik kurallarını veritabanı zorlar |
+| **Geometri** | Petek bir kez (devir başına), sahiplik ayrı tablo; tarayıcı peteği sahibinin rengine boyar | Boyut, motor süresi ve bellek birlikte düşer |
+| **Motor** | Bölge × devir parçalı, yalnız değişeni hesaplayan üretim | Bir şehir eklemek bütün dünyayı yeniden kurdurmaz |
+| **Depolar** | Üç ayrı yer: kaynak + kod · yayın çıktısı · araştırma arşivi (`denetim/`) | Yayın ve arşiv, kaynağın geçmişini şişirmez |
+| **Sunum** | Statik site + CDN, zaman dilimli ikili karo | Sunucu nöbeti ve sorgu ücreti yok |
+
+Postgres/PostGIS'i yalnız insanlar web formundan canlı veri girecekse seçerdim. Üyelik ve forum için Supabase yerinde kalır.
+
+### 9.4 Bugün geçilebilir mi?
+
+**Evet, ama tek seferde değil.** 537 kaynak dosyanın 537'si hatasız okundu; 533'ünde işlev ya da hesap yok, saf veri. Dönüştürme betikle yapılabilir. Zor olan biçim değil, motorun ve `app.js`in yeni geometriye geçmesidir.
+
+| Aşama | İş | Zorluk | Bedel | Risk | Geri dönüş |
+|---|---|---|---|---|---|
+| **0. Yayını ayır** | `yayin_paketle.py` çıktısı ayrı yayın deposuna/dalına itilir. Actions gerekmez, faturalama kilidini beklemez. Tam havuzlar pakete girmez | Düşük | 1 oturum, motor koşusu yok | Eksik dosya → 404; alan adı geçişinde kısa kesinti | Pages kaynağını `main`e çevir |
+| **1. Petek prototipi** | Tek bölge ve 1281-1923 için "petek bir kez + sahiplik tablosu", ayrı deneme sayfasında | Orta | 1-2 oturum, tam koşu yok | Bitişik peteklerde ince dikiş izi; devir değişimleri; dolgu ve tâbi katmanları | Deneme silinir, site etkilenmez |
+| **2. Geometri geçişi** | Yalnız prototip geçerse: motor çıktısı ve boyama değişir | **Yüksek** | Birkaç oturum + en az bir tam koşu (7-8 saat) | En riskli adım: `app.js` 1,29 MB, birçok katman gövdeye bağlı | Eski çıktı yan yana durur |
+| **3. `olay_id` bağı** | Yeni kayıtta zorunlu; eskiler betikle eşlenir, belirsizler elle | Orta | Betik kısa; elle kısım eşleşmeyen sayısına bağlı, ölçülmedi | Yanlış olaya bağlama | Alan ektir, eski düzen çalışır |
+| **4. Türev SQLite** | `denetle.py` kuralları parça parça sorguya taşınır | Orta | Birkaç oturum | İki denetim farklı sonuç verebilir; bir süre ikisi de koşar | Eski denetim durur |
+| **5. Git temizliği** | Üretilmiş dosyalar git'e girmez; yerelde yeniden paketleme. Geçmişi yeniden yazma ayrı karar | Düşük / yüksek | Düşük | Geçmiş yeniden yazılırsa bütün makineler ve dallar yeniden kurulur | Yeniden yazma geri alınamaz, önermiyorum |
+
+Oturum sayıları TAHMİN. Kaynak biçimini JS'ten JSON'a çevirmek listede yok: kazancı az, bütün oturumların düzenini bozar.
+
+### 9.5 Öneri
+
+**Baştan yazma yok, veritabanına taşıma yok. Önce aşama 0, sonra aşama 1.** Hız ve yer için asıl kaldıraç geometri tekrarını kaldırmak; doğruluk için `olay_id` bağı.
+
+- **Aşama 2'ye geçme koşulu:** prototipte geometri en az 5 kat küçülür, seçilen günlerde harita bugünküyle aynı görünür, orta sınıf telefonda akıcı çalışır.
+- **Durma koşulu:** bunlardan biri tutmazsa geometri geçişi yapılmaz; aşama 0, 3 ve 4 yine değerlidir.
+- **R2 ve PMTiles şimdi değil.** Tekrarlanan veriyi başka yere taşımak tekrarı çözmez. Küçülen çıktı Pages'e sığarsa ikisine de gerek kalmaz.
+
+**Üç analizin ayrıştığı yer.** Üçü de B, C ve Neon-Postgres'e hayır diyor. Sonnet açılış dosyalarına, Antigravity barındırma sınırlarına baktı; ikisi de büyüklüğü veri olarak kabul edip nereye konacağını tartıştı. Opus büyüklüğün sebebini hedef alıyor. Yeni bir görüş turu gerekmez; belirsizliği artık prototip azaltır.
 
 ## EK — Antigravity İSTİŞARE PAKETİ (Antigravity'ye olduğu gibi yapıştırılır)
 
