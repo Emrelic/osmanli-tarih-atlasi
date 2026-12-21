@@ -4,7 +4,7 @@ Yazan: Claude (Sonnet 5.5), worktree `affectionate-wescoff-e64667`. Kod/veri de�
 Etiket: **ÖLÇÜLDÜ** (bu oturumda, yöntemi yazılı) · **TAHMİN** (ölçülmedi).
 **Antigravity görüşü alındı** (Gemini Neon High modeli; Emre yapıştırdı) — §8. Not: "Neon" Postgres hizmeti DEĞİL, Antigravity içindeki Gemini modelidir; tabloda Neon-Postgres satırı yalnız ayrı bir seçenek olarak durur. İkinci bir yapay zekâ yok, tahta/bekçi kurulmadı.
 
-> **Güncel öneri §9'dadır (Opus).** §2'deki "yavaşlık ayrıştırmadan" yorumu, §6 ve §8'deki öneriler §9 ile düzeltildi; tarihçe olarak duruyor.
+> **Güncel öneri §10'dadır; gerekçe ve hedef mimari §9'da (Opus).** §2'deki "yavaşlık ayrıştırmadan" yorumu, §6 ve §8'deki öneriler §9 ile düzeltildi; tarihçe olarak duruyor.
 
 ## 1. Ölçümler (girdideki sayıların yeniden doğrulaması)
 
@@ -155,6 +155,35 @@ Oturum sayıları TAHMİN. Kaynak biçimini JS'ten JSON'a çevirmek listede yok:
 - **R2 ve PMTiles şimdi değil.** Tekrarlanan veriyi başka yere taşımak tekrarı çözmez. Küçülen çıktı Pages'e sığarsa ikisine de gerek kalmaz.
 
 **Üç analizin ayrıştığı yer.** Üçü de B, C ve Neon-Postgres'e hayır diyor. Sonnet açılış dosyalarına, Antigravity barındırma sınırlarına baktı; ikisi de büyüklüğü veri olarak kabul edip nereye konacağını tartıştı. Opus büyüklüğün sebebini hedef alıyor. Yeni bir görüş turu gerekmez; belirsizliği artık prototip azaltır.
+
+## 10. Antigravity ikinci tur ve düzeltilmiş sonuç
+
+Antigravity'nin tam cevabı: `denetim/ANTIGRAVITY-CEVAP-2-2112.md`. Doğruladıklarım aşağıda; ötekiler onun beyanıdır.
+
+**Haklı olduğu nokta.** §9'daki "petek bir kez çizilir, tarayıcı boyar" önerisi tek başına yetmez:
+- Dolgu katmanı, birleşmiş gövdelerin "kapanışı" olarak hesaplanıyor (`arac/dolgu.py` başlığı, okudum). Petek boyayarak üretilemez.
+- Petek kenarından sınır çizmek daha önce denenmiş; Karpat sırtında köşeler çakışmadığı için reddedilmiş (`js/app.js:6539`, okudum).
+- Dolgu (88 MB) olduğu gibi kalırsa toplam küçülme onun hesabıyla 2-3 kat. Bu, §9'daki 5 kat koşulunun altında.
+
+**Üçüncü yol: petek değil, çizgi bir kez.** Bugünkü bitmiş gövdelerde her sınır çizgisi bir kez saklanır, gövdeler çizgilere başvurur. Dolgu ve dış sınır görünümü değişmez, motor hesabı aynı kalır. origin/main'de ölçtüm:
+
+| Havuz | Aynı kenar kaç kez yazılmış | Bugün (ikili) | Çizgiler bir kez | Başvurular, sade kodlama (TAHMİN) | Toplam küçülme |
+|---|---|---|---|---|---|
+| `devlet_parcalar` | 23 | 71,8 MB | 8,2 MB | 22-43 MB | 1,4-2,4 kat |
+| `dolgu_parcalar` | 10 | 54,3 MB | 9,7 MB | 9-18 MB | 1,9-2,9 kat |
+| `donem_parcalar` | 84 | 10,7 MB | 0,3 MB | 3-5 MB | 1,9-3,5 kat |
+
+Çizgilerin kendisi 137 MB'tan yaklaşık 18 MB'a iniyor (7,5 kat; üst sınır budur). Kazancın çoğunu başvuru listeleri yiyor. Bir gövde bir önceki döneme göre yalnız değişen kısmıyla yazılırsa liste küçülür; ne kadar küçüleceği **ölçülmedi**. Yani 5 kat bugün kanıtlı değil, olasıdır.
+
+**Katılmadığım nokta.** Faturalama kilidinin yeni yayın deposunu durdurması olası görünmüyor: bu hesapta `pages-build-deployment` bugün beş kez başarıyla koştu. Yine de önce `github.io` adresinde deneme önerisi doğru, benimsiyorum.
+
+**Güncel öneri**
+1. **Aşama 0:** yayını ayır. Önce `github.io` adresinde dene, alan adını sonra taşı. İki taraf da katılıyor.
+2. **Aşama 1 değişti:** petek boyama yerine çizgi havuzu + dönem farkı denenir. Bu, üretilmiş dosyalar üzerinde çalışan bir betikle ölçülür; motor koşusu ve `app.js` değişikliği gerekmez.
+3. **Aşama 2 koşulu:** dolgu ve dış sınırlar dahil en az 5 kat küçülme, aynı görünüm, telefonda daha düşük bellek. Tutmazsa geometri geçişi yapılmaz.
+4. **`olay_id` ve türev SQLite:** iki taraf da katılıyor, geometriden bağımsız ilerleyebilir.
+
+Telefon ölçümü hâlâ yok; Antigravity de yapamadı.
 
 ## EK — Antigravity İSTİŞARE PAKETİ (Antigravity'ye olduğu gibi yapıştırılır)
 
