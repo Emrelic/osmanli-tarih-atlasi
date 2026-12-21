@@ -1855,3 +1855,11 @@ Hakem bekleyen gün çelişkileri (kartlar DEĞİŞMEDİ, ic_not'ta beyanlı; ü
 | B-1221-360-KALAN | 21.12 | #360 | Gambiya şeridi: nehrin iki yakasında ~10 km şerit (1889 anlaşması) petek yarıçapıyla çözülemiyor (Janjanbureh/Basse/Kerewan noktaları eklendi, 29 hücre kaldı: Casamance–Bissau, Gambiya nehri kıyısı). Bolama (ada) NE sınaması ülke vermediği için EKLENMEDİ. Motor/kural (dar şerit koruması) gerekiyorsa: motor/koşu bekliyor. | AÇIK |
 | B-1221-357-HIMALAYA | 21.12 | #357 | Tibet–Himalaya kutusu (28–37°K, 78–96°D, 703 kara hücresi): 538 hücrede en yakın nokta >150 km. Emre'nin çöl kuralı (Osmanlı devrinde belge yoksa ~5 günlük yürüyüş ötesi gösterilmez) Tibet platosu/Karakurum için BOŞ kalabilir; ama Kumaon–Garhwal–Batı Nepal–Sikkim–Arunaçal hattında yerleşik vadiler var, 55+24+40 hücre İngiliz Hindistanı/Nepal peteğine taşıyor — nokta EKLENMEDİ (Nepal–Tibet 1856/1904 hattı ve Tibet bağımsızlığı 1913-1950 kaynakla OKUNMADI). Tibet [sahipsiz] künye/dönem kararı Emre'de. | AÇIK |
 | B-1221-NOT-TOKEN | 21.12 | not.py | `py arac/not.py oku/yanit` UMIT'te HTTP 401 "Bad credentials" veriyor (~/.atlas_gh_token geçersiz/süresi dolmuş; token içeriği okunmadı). Notlar `gh issue view` ile okundu; yanıtlar post-it'e YAZILAMADI (dosyalar hazır: scratchpad/yanit-357..360.md). Yeni token Emre'den. | AÇIK (Emre) |
+
+## DEVAM NOTU — UMIT (22.12.2026, toplama emri) — yarım işler
+
+- **Dalga 3 artığı (kraliyet-prusyasi, benin):** başlanmadı; sahibi yeni UMIT oturumu `[abd125]`. Dal: `umit-kron-bosluk-1219` (origin `1c39a0a1f`).
+- **4 künye önerisi (cizre-botan, urgell, halkulvad, oran-2):** başlanmadı; sahibi `[abd125]`.
+- **#357–#360 yanıtları:** hazır metinler (yanit-357..360) yazılmadı/gönderilmedi; `not.py` 401 (bkz. B-1221-NOT-TOKEN). Yeni token Emre'den; sonra `not.py yanit N --dosya <yol> --durum kismen-cozuldu`.
+- **`4ae50d116` (45 kapsama noktası):** yalnız `origin/yedek-umit-2112/umit-bati-afrika-1221`de; kendi adıyla itilmedi, `main`de değil. İtme/kapı kararı Emre'nin (kendi ekranında).
+- **Çevrimdışı UMIT oturumlarının arşivi:** bu oturumda `archive_session` aracı yok; MACAIR/arşiv aracı olan oturum yapmalı.
