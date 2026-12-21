@@ -16270,7 +16270,9 @@ function ucusKipEsitle() {
   var d = document.getElementById("btn-ucus-ayar");
   if (d) {
     d.setAttribute("data-kip", k);
-    d.title = "Uçuş ayarları — şimdiki kip: " + (k === "pasif" ? "Pasif" : k === "ani" ? "Ani" : "Uçuş");
+    // Üç bütün cümle: çeviri sözlüğü birleştirilen parçayı bulamıyordu.
+    d.title = k === "pasif" ? "Uçuş ayarları — şimdiki kip: Pasif"
+      : k === "ani" ? "Uçuş ayarları — şimdiki kip: Ani geçiş" : "Uçuş ayarları — şimdiki kip: Uçuş";
   }
 }
 
@@ -21424,7 +21426,7 @@ var IPUCU_EK = [
     return "\"" + (el.textContent || "").trim() + "\" ayarlarını açar/kapatır.";
   }],
   ["#ayar-genislik-km", "Görüş genişliği: bir olaya gidildiğinde ekranın sağdan sola kaç km göstereceği (orta enlemde)."],
-  ["#ayar-kamera-kip", "Kamera yüksekliği: Otomatik, her maddeyi türüne ve büyüklüğüne göre uygun yükseklikten gösterir; Benim tercihim hepsini aşağıdaki görüş genişliğinde gösterir."],
+  ["#ayar-kamera-kip", "Zoom: Otomatik, her maddeyi türüne ve devletin büyüklüğüne göre uygun yükseklikten gösterir; Elle seçilirse hepsi aşağıdaki görüş genişliğinde gösterilir."],
   ["#ayar-kamera-kaydir", "Yakın ↔ Uzak: otomatik yüksekliği her madde için biraz yaklaştırır ya da uzaklaştırır."],
   ["#ayar-konum-kip", "Kamera konumu: Otomatik, sınır olaylarını devletin hangi yanındaysa ekranın o yanına, merkez olaylarını ortaya koyar; Elle seçilirse aşağıdaki Yerleşim ayarı geçerlidir."],
   ["#ayar-merkez-km", "Merkez olaylarında ekranın sağdan sola en çok kaç km göstereceği."],

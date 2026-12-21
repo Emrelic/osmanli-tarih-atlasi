@@ -97,7 +97,7 @@
     { hedef: ["#ucus-grup"], baslik: "✈ Uçuş ayarları",
       p: ["Sıradaki olaya geçilince haritanın ne yapacağını burada seçersiniz; uçuşun ince ayarları da aynı pencerededir."],
       m: [["Pasif", "Harita yerinden kıpırdamaz, siz nerede bıraktıysanız orada kalır."],
-          ["Ani", "Olay yerine bir anda atlar."],
+          ["Ani geçiş", "Olay yerine bir anda atlar."],
           ["Uçuş", "Olay yerine süzülerek uçar."]] },
     { hedef: ["#devlet-secici"], baslik: "Hangi devletin kronolojisi?",
       p: ["Sütunun tepesindeki seçici, kronolojisini okuyacağınız devleti belirler.",

@@ -262,11 +262,12 @@
 <link rel="preload" as="script" href="js/kaynak_damga.js?v=r261291561">
 <link rel="preload" as="script" href="js/odak_zoom.js?v=r126728536">
 <link rel="preload" as="script" href="js/kamera_km.js?v=r6115043">
+<link rel="preload" as="script" href="js/oto_kamera.js?v=r121884007">
 <link rel="preload" as="script" href="data/kronoloji_sinir_italya_1115b.js?v=r247239417">
 <link rel="preload" as="script" href="data/kronoloji_sinir_maritim_1115b.js?v=r255536772">
 <link rel="preload" as="script" href="data/kronoloji_sinir_sehir_kuzey_avrupa_1116.js?v=r61695456">
 <link rel="preload" as="script" href="data/kronoloji_sinir_sehir_yakin_dogu_balkan_1116.js?v=r265934925">
-<link rel="preload" as="script" href="data/ceviri_dizin.js?v=r38370478">
+<link rel="preload" as="script" href="data/ceviri_dizin.js?v=r13788643">
 <link rel="preload" as="script" href="data/kisiler_roma_r1a.js?v=r43258786">
 <link rel="preload" as="script" href="data/kisiler_roma_r2a.js?v=r192032655">
 <link rel="preload" as="script" href="data/kisiler_roma_r5_atina.js?v=r45593962">
@@ -405,7 +406,7 @@
 <link rel="preload" as="script" href="js/ceviri.js?v=r90432557">
 <link rel="preload" as="script" href="data/bolge_etiket_tanim.js?v=r214542328">
 <link rel="preload" as="script" href="js/bolge_kronoloji.js?v=r226340679">
-<link rel="preload" as="script" href="js/app.js?v=r220511229">
+<link rel="preload" as="script" href="js/app.js?v=r246637753">
 <link rel="preload" as="script" href="data/devlet_ardil.js?v=r180698976">
 <link rel="preload" as="script" href="data/paylasim_hatlari.js?v=r95148049">
 <link rel="preload" as="script" href="data/paket_28.js?v=r27296518">
@@ -521,7 +522,7 @@
 <link rel="preload" as="script" href="js/gelistirici.js?v=r3678116">
 <link rel="preload" as="script" href="data/tur_siniflari.js?v=r197039638">
 <link rel="preload" as="script" href="js/album.js?v=r82959085">
-<link rel="preload" as="script" href="js/tanitim.js?v=r235323973">
+<link rel="preload" as="script" href="js/tanitim.js?v=r238921765">
 <link rel="preload" as="script" href="data/auth_ayar.js?v=r208973148">
 <link rel="preload" as="script" href="js/auth.js?v=r191465274">
 <link rel="preload" as="script" href="data/acilis_tablosu.js?v=r262169018">
@@ -1319,12 +1320,12 @@
     <fieldset class="ucus-kip-grup">
       <legend>Harita olaya nasıl gitsin?</legend>
       <label class="ucus-kip-sec"><input type="radio" name="ucus-kip-r" value="pasif"><span class="uks-ad">Pasif</span><span class="uks-acik">Harita yerinden kıpırdamaz, siz nerede bıraktıysanız orada kalır.</span></label>
-      <label class="ucus-kip-sec"><input type="radio" name="ucus-kip-r" value="ani"><span class="uks-ad">Ani</span><span class="uks-acik">Olay yerine bir anda atlar.</span></label>
+      <label class="ucus-kip-sec"><input type="radio" name="ucus-kip-r" value="ani"><span class="uks-ad">Ani geçiş</span><span class="uks-acik">Olay yerine bir anda atlar.</span></label>
       <label class="ucus-kip-sec"><input type="radio" name="ucus-kip-r" value="ucus"><span class="uks-ad">Uçuş</span><span class="uks-acik">Olay yerine süzülerek uçar.</span></label>
     </fieldset>
     <select id="ucus-kip" hidden title="Sıradaki olaya geçilince harita ne yapsın">
       <option value="pasif">Pasif</option>
-      <option value="ani">Ani</option>
+      <option value="ani">Ani geçiş</option>
       <option value="ucus" selected>Uçuş</option>
     </select>
     <!-- 🔴 ODAKLAMA MOTORU — Emre'nin 20 Ağustos tarifi, İNSAN BİRİMİNDE.
@@ -1341,14 +1342,43 @@
            Ekvator'da 2 kat geniş görünür. Ölçüldü — 1500 km ayarı 41°K'de
            zoom 6,01 · 15°K'de 6,37 · 50°K'de 5,78 veriyor. Düzeltme olmasa
            ayar KULLANICIYA YALAN SÖYLERDİ. -->
-      <!-- KAMERA-YUKSEKLIK-1201 (Emre, 1 Aralık 2026): madde başına otomatik yükseklik (js/kamera_km.js) ya da
-           kullanıcının kendi tercihi. "Benim tercihim"de aşağıdaki km sürgüsü HER maddeye uygulanır. -->
+      <!-- OTO-KAMERA-1220 (Emre, 20 Aralık 2026): konum ve zoom ayrı ayrı otomatik ya da elle; varsayılan
+           ikisi de otomatik (js/oto_kamera.js). Rötuş sürgüleri otomatik kuralın sınırlarını değiştirir.
+           Zoom "Elle" iken aşağıdaki km sürgüsü HER maddeye uygulanır (KAMERA-YUKSEKLIK-1201). -->
+      <p class="ucus-genel-satir"><button id="btn-ucus-varsayilan" type="button">↺ Varsayılan ayarlar</button></p>
       <div class="ayar-satir">
-        <label for="ayar-kamera-kip">Kamera yüksekliği</label>
-        <select id="ayar-kamera-kip">
-          <option value="oto" selected>Otomatik varsayılan</option>
-          <option value="benim">Benim tercihim</option>
+        <label for="ayar-konum-kip">Kamera konumu</label>
+        <select id="ayar-konum-kip">
+          <option value="oto" selected>Otomatik seçim</option>
+          <option value="elle">Elle ayar</option>
         </select>
+      </div>
+      <div class="ayar-satir">
+        <label for="ayar-kamera-kip">Zoom (yakınlık)</label>
+        <select id="ayar-kamera-kip">
+          <option value="oto" selected>Otomatik seçim</option>
+          <option value="benim">Elle ayar</option>
+        </select>
+      </div>
+      <div class="ayar-satir">
+        <label for="ayar-merkez-km">Merkez olayı <span class="ayar-ipucu">(otomatik zoom: ekranda en çok kaç km)</span></label>
+        <input type="range" id="ayar-merkez-km" min="400" max="3000" step="100" value="1200">
+        <span id="ayar-merkez-km-deger" class="ayar-deger"></span>
+      </div>
+      <div class="ayar-satir">
+        <label for="ayar-sinir-km">Sınır olayı <span class="ayar-ipucu">(otomatik zoom: ekranda en çok kaç km)</span></label>
+        <input type="range" id="ayar-sinir-km" min="600" max="4500" step="100" value="1800">
+        <span id="ayar-sinir-km-deger" class="ayar-deger"></span>
+      </div>
+      <div class="ayar-satir">
+        <label for="ayar-otesi-km">Sınır ötesi olay <span class="ayar-ipucu">(otomatik zoom: ekranda en çok kaç km)</span></label>
+        <input type="range" id="ayar-otesi-km" min="1500" max="9000" step="100" value="4500">
+        <span id="ayar-otesi-km-deger" class="ayar-deger"></span>
+      </div>
+      <div class="ayar-satir">
+        <label for="ayar-sinir-kenar">Sınır olayının yeri <span class="ayar-ipucu">(otomatik konum: ekranın kenarından uzaklık — %)</span></label>
+        <input type="range" id="ayar-sinir-kenar" min="15" max="50" step="1" value="33">
+        <span id="ayar-sinir-kenar-deger" class="ayar-deger"></span>
       </div>
       <div class="ayar-satir">
         <label for="ayar-kamera-kaydir">Yakın ↔ Uzak</label>
@@ -2952,6 +2982,7 @@
 <!-- ODAK-ZOOM-1016 — saf hesap (DOM'suz), app.js'ten ÖNCE: `window.ODAK_ZOOM`. -->
 <script src="js/odak_zoom.js?v=r126728536"></script>
 <script src="js/kamera_km.js?v=r6115043"></script>
+<script src="js/oto_kamera.js?v=r121884007"></script>
 <script src="data/kronoloji_sinir_italya_1115b.js?v=r247239417"></script>
 <script src="data/kronoloji_sinir_maritim_1115b.js?v=r255536772"></script>
 <script src="data/kronoloji_sinir_sehir_kuzey_avrupa_1116.js?v=r61695456"></script>
@@ -2960,7 +2991,7 @@
      app.js'ten HEMEN ÖNCE ve bütün data/*.js'ten SONRA: seçili dil Türkçe değilse
      data/ceviri_<dil>_*.js'i document.write ile araya ekler ve OLAYLAR*/DEVLETLER
      metnini app.js `olaylar`ı kurmadan çevirir. Türkçede hiçbir çeviri dosyası inmez. -->
-<script src="data/ceviri_dizin.js?v=r38370478"></script>
+<script src="data/ceviri_dizin.js?v=r13788643"></script>
 <!-- ROMA/BIZANS PROGRAMI (ROMA-BAGLA-1208, EMRELIC): kisiler -> data/roma_birlestir.js window.KISILER'e katar;
      savaslar SAVASLAR_* ve kronoloji KRONOLOJI_COK_* desenleriyle app.js'te kendiliginden okunur;
      ek okuma + gorsel dosyalari js/app.js _EKOKUMA_DOSYA_ADLARI listesinden yuklenir -->
@@ -3119,7 +3150,7 @@
     title="Haritaya tıklayarak poligon çiz · çift tık / Enter bitirir · Esc iptal · Backspace son noktayı siler">✏️ Rötuş teklif et</button><em id="rotus-teklif-durum"></em>
   <label><input type="checkbox" data-katman="rotus" checked> <span>Rötuşlar</span><em id="kat-sayi-rotus"></em></label>
 </div>
-<script src="js/app.js?v=r220511229"></script>
+<script src="js/app.js?v=r246637753"></script>
 <script src="data/devlet_ardil.js?v=r180698976"></script>  <!-- ARDIL-1217: devlet ardıllığı -->
 <script src="data/paylasim_hatlari.js?v=r95148049"></script>
 <!-- A-F ALTI KADEME · D/E/F KATMANI + ANTLAŞMA HARİTASI (GORUNUM-ABCD-0916, D-KATMAN).
@@ -3347,7 +3378,7 @@
 <script src="data/tur_siniflari.js?v=r197039638"></script>
   <!-- TUR SINIFLARI: tur -> ana tur (KRON-ALAN-1108) -->
 <script src="js/album.js?v=r82959085"></script>  <!-- ALBÜM düğmesi (DALGA-0059 H-0001) — obGoster sarmalar, app.js SONRASI -->
-<script src="js/tanitim.js?v=r235323973"></script>  <!-- TANITIM TURU — açılışta + ☰ Butonlar → ℹ Siteyi tanı; app.js SONRASI -->
+<script src="js/tanitim.js?v=r238921765"></script>  <!-- TANITIM TURU — açılışta + ☰ Butonlar → ℹ Siteyi tanı; app.js SONRASI -->
 <!-- ÜYELİK (GIRIS-1124): giriş / üye ol. Ayar (adres + herkese açık anahtar) data/auth_ayar.js'te; kimlik
      kütüphanesi (supabase-js) js/auth.js içinde TEMBEL yüklenir — açılışta inmez. Tasarım: denetim/GIRIS-TASARIM-1124.md -->
 <script src="data/auth_ayar.js?v=r208973148"></script>
