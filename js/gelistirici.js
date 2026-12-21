@@ -236,20 +236,21 @@
     var v = null;
     if (m) { try { v = JSON.parse(m[1]); } catch (e) { v = null; } }
     if (!v) return null;
-    var durum = "acik", son = null, oturum = [], opus = false, yeni = false;
+    var durum = "acik", son = null, oturum = [], opus = false, yeni = false, grup = [];
     (is.labels || []).forEach(function (l) {
       var n = typeof l === "string" ? l : l.name;
       if (n && n.indexOf("not:") === 0 && DURUM[n.slice(4)]) durum = n.slice(4);
       // POST-İT KUYRUĞU (arac/not.py): son sözü kim söyledi · notu hangi oturum aldı
       if (n && n.indexOf("son:") === 0) son = n.slice(4);
       if (n && n.indexOf("oturum:") === 0) oturum.push(n.slice(7));
+      if (n && n.indexOf("grup:") === 0) grup.push(n.slice(5));
       if (n === "model:opus") opus = true;
       if (n === YENI) yeni = true;
     });
     if (!son && !is.comments) son = "emre";
     var gi = gunIdx(v.gun);
     return {
-      no: is.number, baslik: is.title, durum: durum, url: is.html_url, son: son, oturum: oturum, opus: opus, yeni: yeni,
+      no: is.number, baslik: is.title, durum: durum, url: is.html_url, son: son, oturum: oturum, grup: grup, opus: opus, yeni: yeni,
       yorum: is.comments || 0, veri: v, gi: gi,
       fi: v.gorunur ? gunIdx(v.gorunur.f) : gi,
       ti: v.gorunur ? gunIdx(v.gorunur.t) : gi
@@ -1130,17 +1131,39 @@
   function oturumCip(n) {
     var f = document.createDocumentFragment();
     if (n.opus) { var o = el("span", "gn-oturum gn-opus", "🧠 Opus"); o.title = "Motor/geometri notu — Opus oturumu aç"; f.appendChild(o); }
-    if (n.oturum && n.oturum.length) f.appendChild(el("span", "gn-oturum", "🔒 " + n.oturum.join(", ")));
+    if (n.oturum && n.oturum.length) {
+      var g = n.grup && n.grup[0];
+      var kac = g ? G.notlar.filter(function (x) { return x.grup && x.grup.indexOf(g) >= 0; }).length : 0;
+      var c = el("span", "gn-oturum", "🔒 " + (g ? "grup:" + g + " (" + kac + " not) · " : "") + n.oturum.join(", "));
+      c.title = g ? "Bu not bir gruba alındı: aynı işle ilgili notlar tek oturumda" : "Bu notu bir oturum aldı";
+      f.appendChild(c);
+    }
     return f.childNodes.length ? f : null;
   }
 
   // Sayaçlar (Emre 16 Ekim 2026): ⏳ cevabımı bekleyen = son sözü Claude söyledi ve not
   // çözülmüş/doğru bulunmuş değil · ✉ okunmamış = `yeni:claude` etiketi (bütün makinelerde aynı).
   function bekliyor(n) { return n.son === "claude" && n.durum !== "cozuldu" && n.durum !== "dogru-bulundu"; }
+  // 21 Aralık 2026: ⏳ ikiye bölündü. ❓ Emre kararı = durum `karar-bekliyor` (gerçekten senin kararın) ·
+  // ⏳ Claude raporu = son sözü Claude, karar istemiyor (oku, gerekirse cevapla) · 🕓 Claude cevabı
+  // bekleyen = son söz Emre'de, Claude henüz cevap vermedi (oturumda ya da sahipsiz).
+  function cozulduMu(n) { return n.durum === "cozuldu" || n.durum === "dogru-bulundu"; }
+  function karar(n) { return n.durum === "karar-bekliyor"; }
+  function rapor(n) { return bekliyor(n) && !karar(n); }
+  function claudeBekleyen(n) { return n.son === "emre" && !cozulduMu(n); }
+  var SUZGEC = {
+    karar: karar, rapor: rapor, claudebekleyen: claudeBekleyen, bekleyen: bekliyor,
+    okunmamis: function (n) { return n.yeni; }, sahipsiz: function (n) { return sahipsiz(n); }
+  };
+  function sayim(id, k) {
+    var e = $(id); if (!e) return;
+    var c = G.notlar.filter(k).length;
+    e.textContent = c; e.parentNode.classList.toggle("gn-sifir", !c);
+  }
   function sayaclar() {
-    var b = G.notlar.filter(bekliyor).length, o = G.notlar.filter(function (n) { return n.yeni; }).length;
+    var o = G.notlar.filter(function (n) { return n.yeni; }).length;
     var s = $("gn-sayi"); if (s) s.textContent = G.notlar.length;
-    var sb = $("gn-bekleyen"); if (sb) { sb.textContent = b; sb.parentNode.classList.toggle("gn-sifir", !b); }
+    sayim("gn-karar", karar); sayim("gn-rapor", rapor); sayim("gn-claudebekleyen", claudeBekleyen);
     var so = $("gn-okunmamis"); if (so) { so.textContent = o; so.parentNode.classList.toggle("gn-sifir", !o); }
     var sh = G.notlar.filter(sahipsiz).length;   // /postit ile yeni oturum açılması gereken not sayısı
     var ss = $("gn-sahipsiz"); if (ss) { ss.textContent = sh; ss.parentNode.classList.toggle("gn-sifir", !sh); }
@@ -1400,16 +1423,15 @@
     var kapat = el("button", "gn-kapat", "✕"); kapat.type = "button";
     kapat.onclick = function () { l.style.display = "none"; };
     l.appendChild(kapat);
-    var bek = G.notlar.filter(bekliyor).length;
-    var oku = G.notlar.filter(function (n) { return n.yeni; }).length;
+    var say = function (k) { return G.notlar.filter(k).length; };
     var alinan = G.notlar.filter(function (n) { return n.oturum && n.oturum.length; }).length;
-    var gosterilen = G.filtre === "bekleyen" ? G.notlar.filter(bekliyor)
-                   : G.filtre === "okunmamis" ? G.notlar.filter(function (n) { return n.yeni; })
-                   : G.filtre === "sahipsiz" ? G.notlar.filter(sahipsiz)
-                   : G.notlar;
-    var bas = { bekleyen: "⏳ Kararını bekleyen", okunmamis: "✉ Okunmamış", sahipsiz: "🔓 Sahipsiz (yeni /postit oturumu bekliyor)" }[G.filtre] || "Açık notlar";
-    l.appendChild(el("div", "gn-panel-bas", bas + " (" + gosterilen.length + ") · ⏳ bekleyen " + bek +
-      " · ✉ okunmamış " + oku + " · 🔒 oturumda " + alinan + (G.filtre ? " · hepsi " + G.notlar.length : "")));
+    var gosterilen = SUZGEC[G.filtre] ? G.notlar.filter(SUZGEC[G.filtre]) : G.notlar;
+    var bas = { karar: "❓ Emre kararı bekleyen", rapor: "⏳ Claude raporu (okunacak)", claudebekleyen: "🕓 Claude cevabı bekleyen",
+                bekleyen: "⏳ Son sözü Claude'da", okunmamis: "✉ Okunmamış",
+                sahipsiz: "🔓 Sahipsiz (yeni /postit oturumu bekliyor)" }[G.filtre] || "Açık notlar";
+    l.appendChild(el("div", "gn-panel-bas", bas + " (" + gosterilen.length + ") · ❓ karar " + say(karar) +
+      " · ⏳ rapor " + say(rapor) + " · 🕓 Claude'u bekleyen " + say(claudeBekleyen) +
+      " · ✉ okunmamış " + say(SUZGEC.okunmamis) + " · 🔒 oturumda " + alinan + (G.filtre ? " · hepsi " + G.notlar.length : "")));
     if (G.filtre) {
       var hep = el("button", "gn-filtre-kaldir", "hepsini göster"); hep.type = "button";
       hep.onclick = function () { G.filtre = null; listeCiz(); };
@@ -1480,9 +1502,11 @@
       var s = el("span"); s.id = id; b.appendChild(s);
     }
     sayac("📋", "Açık notlar", "gn-sayi", null);
-    sayac("⏳", "Cevabını / kararını bekleyen notlar (son sözü Claude söyledi)", "gn-bekleyen", "bekleyen");
+    sayac("❓", "Emre kararı: Claude sana karar sorusu sordu (durum: karar-bekliyor). SEN cevap yazmalısın.", "gn-karar", "karar");
+    sayac("⏳", "Claude raporu: Claude yazdı, karar istemiyor. Oku; itirazın varsa cevap yaz, yoksa çözüldü işaretle.", "gn-rapor", "rapor");
+    sayac("🕓", "Claude cevabı bekleyen: son sözü sen söyledin, Claude henüz cevap vermedi (oturumda ya da sahipsiz). Yapman gereken yok.", "gn-claudebekleyen", "claudebekleyen");
     sayac("✉", "Okunmamış Claude mesajları", "gn-okunmamis", "okunmamis");
-    sayac("🔓", "Sahipsiz notlar = açılması gereken yeni /postit oturumu sayısı", "gn-sahipsiz", "sahipsiz");
+    sayac("🔓", "Sahipsiz: henüz hiçbir oturum almadı (gruba ya da oturuma alınan notlar sayılmaz). Dağıtıcı oturum açar; yapman gereken yok.", "gn-sahipsiz", "sahipsiz");
     if ($("gn-rotus")) a.appendChild($("gn-rotus"));   // rötuş teklifi: düğmeyi app.js id ile bağlar, yalnız yeri değişir
     d("⟳", "Notları yeniden yükle", function () {
       notlariYukle().then(function (l) { bildir(l.length + " açık not"); }).catch(function (e) { bildir(e.message, true); });
