@@ -112,7 +112,7 @@ Ceviri.ekle("sw","devlet",{
 "arles-kralligi":["Ufalme wa Burgundy (Arles)", "f9a7e225"],
 "arma":["Pashalik ya Arma (Timbuktu)", "59dc0f4e"],
 "arnavutluk-alman-himayesi":["Albania (Uvamizi wa Kijerumani na Ufalme Huru wa Albania 1943-44)", "9c6d752c"],
-"arnavutluk-bagimsiz":["Utemi wa Albania (Huru)", "fe3bb510"],
+"arnavutluk-bagimsiz":["Ufalme wa Albania (Dola Huru: Utawala wa Kifalme → Jamhuri 1925 → Ufalme 1928)", "0247efa4"],
 "arnavutluk-cumhuriyeti":["Jamhuri ya Albania", "97a6575a"],
 "arnavutluk-halk-cumhuriyeti":["Albania (Utawala wa Kikomunisti → Jamhuri ya Watu)", "563899ce"],
 "arnavutluk-iskenderbey":["Albania (Upinzani wa Kastrioti)", "b23de787"],

@@ -55,11 +55,11 @@ window.YERLESIMLER_NOKTA_ORTADOGU_0917 = [
 // Kaynak sahiplik ZİNCİRİ vermiyor ⇒ s:[] + kasitli_bosluk + bos. Komşu peteğe (Necran/Ebhâ/Eflâc)
 // emilmesin diye konuldu. Mükerrer taraması (ad + 3 km): eşleşme yok; en yakın kayıt "Necid güneyi"
 // (yerlesimler_seyrek.js, yorum satırında) 59 km. Değişmez 1 sahipsiz sayısı +2 (ikisi de BELGELİ).
-{ ad:"Vâdi'd-Devâsir", tur:"bolge", lat:20.4917, lon:45.1567, g:0, k:0, s:[], d:[], v:[], kasitli_bosluk:true, bos:"kabile",
+{ ad:"Vâdi'd-Devâsir", tur:"bolge", bit:"1932-09-18", lat:20.4917, lon:45.1567, g:0, k:0, s:[], d:[], v:[], kasitli_bosluk:true, bos:"kabile",
   neden:"BEYANLI BOŞLUK (KARAR-UYG-1015): Lorimer'e göre Vâdi'd-Devâsir, merkezi Dam olan, nüfusu hemen tamamen Devâsir kabilesinden bir emirliktir; Dam emîri bölgenin 'paramount chief'i, köylerden vergi alır, dış ilişkilerde bölgeyi temsil eder. Vehhâbî (Suûd) devletine 'but slightly attached': zekât Suûd hanedanına ödenmiş, Reşîdî üstünlüğünde kesilmiş; 'the Wahhabis have never … meddled in the internal affairs'. Emirliğin künyesi YOK ve 1281-1923 arasında hiçbir devlete bağlılık yılı kaynakta YOK ⇒ zincir yazılmadı (kabile: adlı ama künyesiz emirlik).",
   kaynak:"J. G. Lorimer, Gazetteer of the Persian Gulf, 'Oman and Central Arabia II (Geographical and Statistical), Calcutta 1908, madde DAWASIR (WIDYAN) s.397-405 (siyasî teşkilât s.404-405: 'The Amir of Dam is paramount chief of Widyan Dawasir' · 'regard themselves as independent of outside control') ve DAWASIR TRIBE ('is but slightly attached to the Wahhabi state') · KONUM: GeoNames 'Wadi ad-Dawasir' (populated place) 20.491727/45.15665" },
 
-{ ad:"Bîşe", tur:"bolge", lat:20.0005, lon:42.6052, g:0, k:0, s:[], d:[], v:[], kasitli_bosluk:true, bos:"veri-yok",
+{ ad:"Bîşe", tur:"bolge", bit:"1932-09-18", lat:20.0005, lon:42.6052, g:0, k:0, s:[], d:[], v:[], kasitli_bosluk:true, bos:"veri-yok",
   neden:"BEYANLI BOŞLUK (KARAR-UYG-1015): Lorimer Bîşe vadisi için 'but little has as yet been ascertained' der; vadide Bukum Arapları ve siyahîlerin oturduğu büyük Bîşe köyünü anar, siyasî bağlılık vermez. TDV'de bise/tarabe maddesi yok; TDV asir Bîşe'yi anmıyor (B1/KUTU-COZUM-1014). 1281-1923 arası sahiplik zinciri kaynakta YOK ⇒ veri-yok.",
   kaynak:"J. G. Lorimer, Gazetteer of the Persian Gulf, 'Oman and Central Arabia II (Geographical and Statistical), Calcutta 1908, madde SABAI' (WADI) s.1629 (Wadi Bishah: 'little has as yet been ascertained … a large village named Bishah') · bağlam: aynı eser DAWASIR (WIDYAN) s.397-405 · KONUM: GeoNames 'Bisha' (populated place) 20.000538/42.605203" },
 

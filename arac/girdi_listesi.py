@@ -769,4 +769,18 @@ GIRDI_DOSYALARI = [
     "yerlesimler_iskandinav_1115c.js",
     # DOBRUCA-1913-SINIR (11 Aralik 2026, post-it #214 'a'): Guney Dobruca 1913-1940 kara hatti sinir koyleri (35)
     "yerlesimler_sinir_dobruca.js",
+    # HARITA-ERA-A-1220 (20 Aralik 2026): 2000-1960 karsilastirmasi - Laos, BAE, Nepal, Libya, Uganda, Nijer kapsam noktalari (41)
+    "yerlesimler_harita_a_1220.js",
+    # POSTIT-290-298 (20 Aralik 2026): 1999 sinir bisektorleri — Ukrayna/Rusya, Baltik, Andorra, San Marino, Melilla/Ceuta, Sahra
+    "yerlesimler_postit_290_298.js",
+    # POSTIT-308 (20 Aralik 2026): Yunanistan-Yugoslavya(Makedonya) sinir seridi kapsama noktalari (18)
+    "yerlesimler_postit_308.js",
+    # POSTIT-312 (20 Aralik 2026): Sirp yakasi (Kladovo, Negotin, D. Milanovac, Majdanpek, Golubac) — Adakale emilmesini onler (5)
+    "yerlesimler_postit_312.js",
+    # POSTIT-309-331 (20 Aralik 2026): Aras, Turkiye-Suriye-Irak (1960), Irak-Iran (1914), Afganistan (1914) sinir bisektorleri
+    "yerlesimler_postit_309_331.js",
+    # POSTIT-314 (21 Aralik 2026): Pljevlja (Taslica) 1914'te Habsburg'a emiliyordu; Karadag noktasi
+    "yerlesimler_postit_314.js",
+    # POSTIT-316-321 (21 Aralik 2026): 1914 Luksemburg/Belcika/Almanya, Hollanda-Belcika, Lubeck, Bremen sinir bisektorleri (22)
+    "yerlesimler_postit_316_321.js",
 ]

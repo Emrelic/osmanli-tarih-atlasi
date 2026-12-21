@@ -112,7 +112,7 @@ Ceviri.ekle("fr","devlet",{
 "arles-kralligi":["le royaume de Bourgogne (Arles)", "f9a7e225"],
 "arma":["le pachalik des Arma (Tombouctou)", "59dc0f4e"],
 "arnavutluk-alman-himayesi":["l'Albanie (occupation allemande et royaume d'Albanie indépendant 1943-44)", "9c6d752c"],
-"arnavutluk-bagimsiz":["la principauté d'Albanie (indépendante)", "fe3bb510"],
+"arnavutluk-bagimsiz":["Royaume d'Albanie (État indépendant : Principauté → République 1925 → Royaume 1928)", "0247efa4"],
 "arnavutluk-cumhuriyeti":["la République d'Albanie", "97a6575a"],
 "arnavutluk-halk-cumhuriyeti":["l'Albanie (régime communiste → République populaire)", "563899ce"],
 "arnavutluk-iskenderbey":["l'Albanie (résistance de Kastriota)", "b23de787"],

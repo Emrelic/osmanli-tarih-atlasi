@@ -112,7 +112,7 @@ Ceviri.ekle("ar","devlet",{
 "arles-kralligi":["مملكة برغندية (آرل)", "f9a7e225"],
 "arma":["باشوية الأرما (تمبكتو)", "59dc0f4e"],
 "arnavutluk-alman-himayesi":["ألبانيا (الاحتلال الألماني ومملكة ألبانيا المستقلة 1943-44)", "9c6d752c"],
-"arnavutluk-bagimsiz":["إمارة ألبانيا (المستقلة)", "fe3bb510"],
+"arnavutluk-bagimsiz":["مملكة ألبانيا (دولة مستقلة: إمارة ← جمهورية 1925 ← مملكة 1928)", "0247efa4"],
 "arnavutluk-cumhuriyeti":["جمهورية ألبانيا", "97a6575a"],
 "arnavutluk-halk-cumhuriyeti":["ألبانيا (الحكم الشيوعي ← الجمهورية الشعبية)", "563899ce"],
 "arnavutluk-iskenderbey":["ألبانيا (مقاومة كاستريوتا)", "b23de787"],

@@ -112,7 +112,7 @@ Ceviri.ekle("id","devlet",{
 "arles-kralligi":["Kerajaan Burgundy (Arles)", "f9a7e225"],
 "arma":["Pasyalik Arma (Timbuktu)", "59dc0f4e"],
 "arnavutluk-alman-himayesi":["Albania (Pendudukan Jerman dan Kerajaan Albania Merdeka 1943-44)", "9c6d752c"],
-"arnavutluk-bagimsiz":["Kepangeranan Albania (Merdeka)", "fe3bb510"],
+"arnavutluk-bagimsiz":["Kerajaan Albania (Negara Merdeka: Kepangeranan → Republik 1925 → Kerajaan 1928)", "0247efa4"],
 "arnavutluk-cumhuriyeti":["Republik Albania", "97a6575a"],
 "arnavutluk-halk-cumhuriyeti":["Albania (Pemerintahan Komunis → Republik Rakyat)", "563899ce"],
 "arnavutluk-iskenderbey":["Albania (Perlawanan Kastrioti)", "b23de787"],

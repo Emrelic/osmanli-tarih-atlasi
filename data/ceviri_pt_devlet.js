@@ -112,7 +112,7 @@ Ceviri.ekle("pt","devlet",{
 "arles-kralligi":["Reino da Borgonha (Arles)", "f9a7e225"],
 "arma":["Paxalique dos Arma (Tombuctu)", "59dc0f4e"],
 "arnavutluk-alman-himayesi":["Albânia (Ocupação Alemã e Reino Independente da Albânia 1943-44)", "9c6d752c"],
-"arnavutluk-bagimsiz":["Principado da Albânia (Independente)", "fe3bb510"],
+"arnavutluk-bagimsiz":["Reino da Albânia (Estado independente: Principado → República 1925 → Reino 1928)", "0247efa4"],
 "arnavutluk-cumhuriyeti":["República da Albânia", "97a6575a"],
 "arnavutluk-halk-cumhuriyeti":["Albânia (Regime Comunista → República Popular)", "563899ce"],
 "arnavutluk-iskenderbey":["Albânia (Resistência de Castrioti)", "b23de787"],

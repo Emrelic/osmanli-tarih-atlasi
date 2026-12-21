@@ -112,7 +112,7 @@ Ceviri.ekle("vi","devlet",{
 "arles-kralligi":["Vương quốc Bourgogne (Arles)", "f9a7e225"],
 "arma":["Lãnh địa pasha của người Arma (Timbuktu)", "59dc0f4e"],
 "arnavutluk-alman-himayesi":["Albania (Đức chiếm đóng và Vương quốc Albania độc lập 1943-44)", "9c6d752c"],
-"arnavutluk-bagimsiz":["Công quốc Albania (độc lập)", "fe3bb510"],
+"arnavutluk-bagimsiz":["Vương quốc Albania (Quốc gia độc lập: Công quốc → Cộng hòa 1925 → Vương quốc 1928)", "0247efa4"],
 "arnavutluk-cumhuriyeti":["Cộng hòa Albania", "97a6575a"],
 "arnavutluk-halk-cumhuriyeti":["Albania (chính quyền cộng sản → Cộng hòa Nhân dân)", "563899ce"],
 "arnavutluk-iskenderbey":["Albania (cuộc kháng chiến của dòng họ Kastrioti)", "b23de787"],

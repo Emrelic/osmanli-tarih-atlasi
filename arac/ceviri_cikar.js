@@ -91,5 +91,8 @@ for (const b of (win.BOLGE_ETIKET_TANIM || {}).bolge || []) {
 // Bölge kipinin bilgi satırı metinleri (js/app.js `bolgeBilgiYaz`): parçalı kurulur, ayrıca sayılır.
 for (const s of ["Bir bölge seç: oradaki bütün devletlerin kronolojisi tek listede akar.", "Bölge kronolojisi",
   "Bölge verisi yüklenemedi; yeniden deneyin.", "# devlet", "# / # madde", "önem #+"]) aday.add(s);
+// Uçuş kipi etiketi: Türkçe harfi olmayan tek sözcük, "ekle" onu kimlik sanıp eler. Öteki kip bu yüzden
+// "Ani" değil "Ani geçiş"tir: sözlük bütün sayfaya uygulanır, "Ani" anahtarı Ani ŞEHRİNİN adını da çevirirdi.
+aday.add("Pasif");
 for (const g of gunKalip) if (g.length <= 400) aday.add(g);
 process.stdout.write(JSON.stringify({ hatalar, olay, devlet, arayuz: [...aday].sort() }));
