@@ -1863,3 +1863,4 @@ Hakem bekleyen gün çelişkileri (kartlar DEĞİŞMEDİ, ic_not'ta beyanlı; ü
 - **#357–#360 yanıtları:** hazır metinler (yanit-357..360) yazılmadı/gönderilmedi; `not.py` 401 (bkz. B-1221-NOT-TOKEN). Yeni token Emre'den; sonra `not.py yanit N --dosya <yol> --durum kismen-cozuldu`.
 - **`4ae50d116` (45 kapsama noktası):** yalnız `origin/yedek-umit-2112/umit-bati-afrika-1221`de; kendi adıyla itilmedi, `main`de değil. İtme/kapı kararı Emre'nin (kendi ekranında).
 - **Çevrimdışı UMIT oturumlarının arşivi:** bu oturumda `archive_session` aracı yok; MACAIR/arşiv aracı olan oturum yapmalı.
+- **22.12 toplama emri kararı (UMIT `[abd125]`):** `umit-bati-afrika-1221` kendi adıyla `origin`e itildi (genel koordinatör aracılığıyla gelen Emre emri; kapıya girişi Mac'te). Commit'siz `arac/not.py` COMMİTLENMEDİ: içeriği `origin/claude/postit-grup-kod-1221`deki sürümle birebir aynı (ölçüldü), yani zaten origin'de ve başkasının işi. Eski satırdaki "kendi adıyla itilmedi" artık geçersiz.
