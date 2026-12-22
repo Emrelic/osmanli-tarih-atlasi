@@ -92,3 +92,9 @@ UYUMSUZ sınıfları: ARAC 4, TUR 10, DEGISIM-YOK 12, B 6, YON 4
 - KRONOLOJI_SINIR_ASYA3_1024[15] -0221-01-01 zhao-devleti
 - KRONOLOJI_SINIR_ASYA3_1024[16] -0220-01-01 qin-hanedani
 - OLAYLAR_ARKEOLOJI_ZINCIR[93] -1196-01-01 shang
+
+## EK (23.12, MÖ desteği eklendi): 36 ÖLÇÜLEMEDİ → ölçüldü
+
+`arac/olay_harita_uyum.py` negatif yılı artık okur (`iso()` bütün yılları +4000 kaydırır; dönem sınırları da `iso()` ile karşılaştırılır; grup 5 yeniden koşuldu, sonuç değişmedi: 89/21/1).
+Grup 14 yeniden koşusu (ESKİ HARİTA): madde 354 · UYUMLU 311 · UYUMSUZ 43 · ÖLÇÜLEMEDİ 0. Yani 36 MÖ maddenin 29'u UYUMLU, 7'si UYUMSUZ.
+MÖ UYUMSUZ 7 (hepsi yer tutucu gün YYYY-01-01 ve `alan 0`: dönem sınırı yok): Han Devleti/Wei/Zhao -0402 `kurulus` (Savaşan Devletler bölünmesi, 3 madde), Doğu Zhou -0255 `siyaset`, Chu -0222 ve Zhao -0221 `toprak-kayip` (Qin fethi), Shang -1196 (Anyang). MÖ yıllık tarihler zaten yıl hassasiyetinde; sınıf: B-gün/TASARIM (haritada o yıl ayrı dönem yok ya da `01-01` sınırı ±14 gün payına girmiyor). Derin araştırma yapılmadı.

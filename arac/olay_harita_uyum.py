@@ -54,13 +54,19 @@ GRUPLAR = {
 }
 
 
+YIL_KAYDIR = 4000  # MÖ yıllar (-0206) için: bütün tarihler aynı kaydırmayla date'e çevrilir (farklar korunur)
+
+
 def iso(t):
-    m = re.match(r"^(\d{4})-(\d{2})-(\d{2})", str(t or ""))
+    m = re.match(r"^(-?\d{4})-(\d{2})-(\d{2})", str(t or ""))
     if not m:
         return None
     y, mo, d = int(m.group(1)), int(m.group(2)), int(m.group(3))
+    y += YIL_KAYDIR
     if y < 1:
         return None
+    if y > 9999:
+        return datetime.date.max
     try:
         return datetime.date(y, mo, d)
     except ValueError:
@@ -146,9 +152,9 @@ def main():
 
     def govde(did, gun):
         """gun anındaki dönem gövdesi: (dönem dizini, geometri) ya da None."""
-        g = gun.isoformat()
         for k, p in enumerate(donemler.get(did, [])):
-            if p["f"] <= g < p["t"]:
+            f_, t_ = iso(p["f"]), iso(p["t"])
+            if f_ is not None and t_ is not None and f_ <= gun < t_:
                 key = (did, k)
                 if key not in onbellek:
                     polys = E.govde(p.get("g"), par, ph)
