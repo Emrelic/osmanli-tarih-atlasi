@@ -1,13 +1,13 @@
-# EMRELIC raporu — 23.12.2026 02:30 — "Çok bilgisayarlı koordinatör devri" [96b2c7]
+# EMRELIC raporu — 23.12.2026 gece — "Çok bilgisayarlı koordinatör devri" [96b2c7]
 ## Yapılan (dal + commit)
-- Devralındı. Ana ağaç (9497 girdi) + stash: origin'de olmayan içerik 0; silme yok.
-- Eski oturum [513d72] bitti dedi: B2 parti dosyaları e5ec2e020, savaş pilotu ek-pilot-emrelic-1223 @9552898a8.
-- B2 durduruldu, borç B-EMRELIC-1223-B2 (171/223 aranmadı).
+- Savaş anlatısı payı (mod 3 = 2) BİTTİ: 152 kart (137 yayin_adayi true / 15 false), mükerrer kimlik yok. Dallar: savas-anlati-emrelic-1223 (3abe44c21, 43) · -t1b (1fff2001f, 30) · -t1c (d84770f32, 11) · -t2 (86e852648, 38) · -t3 (6f90c6951, 30 + borç 7 savaş). Yükleyici kaydı MACAIR'de: 5 ayrı dosya/değişken.
+- Çin grup 14 incelemesi: cin-gezi-inceleme-emrelic-1223 (c9c8c59fe). B2 borca yazıldı.
 ## Yapılmakta / yarım
-- Savaş anlatısı mod 3 ≡2 payı (103 savaş), dal savas-anlati-emrelic-1223; ilk 10 savaş Sonnet alt ajanda. Bitiş: 103 savaş işlenir ya da atlanma nedeni yazılır. Sahip: bu oturum.
+- Mohaç çelişkisi + Osmanlı gezisi: olay-harita-osmanli-emrelic-1223 (alt ajan).
+- Gizli tartışma kartı teyidi, ilk 200: ekokuma-teyit-gizli-emrelic-1223 (alt ajan).
 ## Yapılacak
-- Kalan partiler sırayla; her 20 savaşta genel koordinatöre ≤3 satır.
+- Teyit turu devamı (tartışma, sonra sebep-sonuç).
 ## Emre'den beklenen
-- Bu makine için yeni bir şey yok.
+- Yok.
 ## Ölçülemeyen
-- Kota; oturum adı, Remote Control, eski oturum arşivi (araçlar bu CLI oturumunda yok).
+- Savaş kartlarında tam denetle koşturulmadı (söz dizimi + olay eşleşmesi ölçüldü); TDV 403, okunamadı.
