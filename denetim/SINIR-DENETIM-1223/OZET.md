@@ -47,5 +47,13 @@ sınaması (`ulke-2000-01-01.tsv`, `supheli-2000-01-01.tsv`). Yalnız tarama: ve
   BOYALAR (2277 anahtar) ile karşılaştırıldı: **boyası olmayan sahip 0**. `devletler.js` künyesi olup BOYALAR'da olmayan tek kayıt:
   `abhazya-cumhuriyeti` (sahip olarak kullanılmıyor → haritaya yansımaz; boya gerekirse eklenir). 17 sahip kimliği `devletler.js`te yok, doğrudan BOYALAR anahtarı (beyanlı biçim).
   Not: ilk taramada `harita:` takmasını çözmeden 63 "eksik" görünmüştü (Türkiye, Rusya Federasyonu vb.): yanlış alarmdı, takma ad çözülünce 0.
-- **ÖLÇÜLMEDİ — renk bölgesi ↔ D/E/F hat oturumu (geometri):** `data/devletler_harita.js` 504 MB; KASA'da Python yüklemesi pagefile/MemoryError
-  riskli (hafıza: kasa-bellek-coz-c). Bu ölçüm HAVVA/MAC'ta ya da parçalı okumayla yapılmalı; KASA'da ölçülmedi.
+- **Renk bölgesi ↔ D/E/F hat oturumu — ÖLÇÜLDÜ (2000-06-15 kesiti, ESKİ harita; MACAIR 22 "parçalı okumayı dene" emri):**
+  `data/devletler_harita.js` (521 MB tek satır havuz) bayt olarak okunup yalnız kesitte etkin 217 devletin halkaları ayrıştırıldı
+  (bellek bekçili, 8,9 GB boş RAM, 21 sn; betik scratchpad'de `renk_hat.py`, çıktı `renk-hat-2000-06-15.tsv`).
+  Her hat (`data/d_sinirlar_2000.js`, 125 hat) için hat noktalarının iki tarafın renk-bölgesi sınırına uzaklığı: ≤5 km kapsama.
+  **UYUMLU (≥%90) 91 · KISMI (%50-90) 22 · UYUMSUZ (<%50) 12.** UYUMSUZ 12: Moğolistan|Rusya (p95 162 km), Kırgızistan|Kazakistan (75),
+  Guyana|Brezilya (247), Afganistan|İran (166), İran|Pakistan (96), Lesotho|Güney Afrika (35), Ürdün|Suudi (92), Papua Y. Gine|Endonezya (155),
+  Umman|Suudi (116), Surinam|Guyana (263), Surinam|Brezilya (256), Rusya|Çin (44,5; yalnız 65 km hat).
+  Yorum: Çoğu seyrek noktalı bölge (Amazon, çöl, tayga); petek motoru "noktası olmayan bölgeyi en yakın peteğe emer" (CLAUDE.md),
+  bu yüzden renk sınırı hattan sapıyor. Düzeltme yerleşim noktası ekleme/boşluk doldurma işi ve KOŞU sonrası görünür; **bu dilimde veri değişmedi.**
+  Kapsam sınırı: yalnız 2000-06-15 ve yalnız 2000 pilotundaki hatlar (D/E/F hattı olan başka kesitler ölçülmedi).
